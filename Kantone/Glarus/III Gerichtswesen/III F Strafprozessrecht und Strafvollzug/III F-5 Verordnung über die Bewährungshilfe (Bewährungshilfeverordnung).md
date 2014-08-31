@@ -4,130 +4,134 @@ nr: "III F/5"
 title: "Verordnung über die Bewährungshilfe"
 short: "Bewährungshilfeverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-F.5"
-version_date: "2007-01-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "2007-02-06"
 in_force_since: "1997-07-01"
 source_format: "lexwork"
 ---
 
-# Verordnung über den Bewährungsdienst
+# Verordnung über die Bewährungshilfe
 
-Vom 06.02.2007 (Stand 01.01.2007)
+(Bewährungshilfeverordnung)
+
+Vom 06.02.2007 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 99 Buchstabe b Kantonsverfassung[^preamble-1], Artikel 93 und 376 Strafgesetzbuch (StGB), Artikel 31 Einführungsgesetz zum Schweizerischen Strafgesetzbuch (EG StGB)[^preamble-2] sowie Artikel 13 Gesetz über die öffentliche Sozialhilfe[^preamble-3],
+gestützt auf Artikel 99 Buchstabe b Kantonsverfassung[^preamble-1], Artikel 93 ff. und 376 Strafgesetzbuch (StGB) sowie Artikel 31 Einführungsgesetz zum Schweizerischen Strafgesetzbuch (EG StGB)[^preamble-2],
 
-beschliesst:
+verordnet:
 
 [^preamble-1]: GS [I A/1/1](https://gesetze.gl.ch/data/I-A.1.1/de)
 [^preamble-2]: GS [III E/1](https://gesetze.gl.ch/data/III-E.1/de)
-[^preamble-3]: GS [VIII E/21/3](https://gesetze.gl.ch/data/VIII-E.21.3/de)
 
-## 1. Organisation
+## 1.
 
-### Art. 1 Zuständigkeit <a id="art-1"></a>
+### Art. 1 Zweck <a id="art-1"></a>
 
-<sup>1</sup> Der Bewährungsdienst wird vom kantonalen Sozialdienst ausgeübt.
+<sup>1</sup> Die Fachstelle Bewährungshilfe (Fachstelle) gewährleistet und vollzieht die Bewährungshilfe sowie die Kontrolle von Weisungen und von ambulanten Massnahmen.
 
-<sup>2</sup> Fallen die Leitung des Sozialdienstes und des Bewährungsdienstes personell zusammen, so übernimmt die Leitung der Hauptabteilung Soziales dessen Funktion im Sinne dieser Verordnung.
+<sup>2</sup> Ziel und Inhalt orientieren sich am StGB und an den Richtlinien der Ostschweizer Strafvollzugskommission. Die Fachstelle arbeitet nach den neuesten Erkenntnissen in der Rückfallprävention.
 
-### Art. 2 Fallführung <a id="art-2"></a>
+### Art. 2 Geltungsbereich <a id="art-2"></a>
 
-<sup>1</sup> Die Leitung des kantonalen Sozialdienstes teilt die zu betreuende Person einem Mitarbeiter zur selbstständigen Beratung und Betreuung zu.
+<sup>1</sup> Die Fachstelle besorgt ihre Aufgaben gegenüber Personen mit Wohnsitz im Kanton Glarus, insbesondere auch die von ausserkantonalen Behörden angeordneten und den Glarner Behörden übertragenen bewährungsdienstlichen Aufgaben.
 
-<sup>2</sup> Der Mitarbeiter kann für die Beratung und Betreuung freiwillige Helfer beiziehen. Sie haben die gleichen Rechte und Pflichten wie die amtlichen Bewährungshelfer.
+<sup>2–3</sup> …
 
-<sup>3</sup> Dem freiwilligen Helfer werden die Spesen entschädigt.
+## 2.
 
-## 2. Aufgaben
+### Art. 3 Aufgaben <a id="art-3"></a>
 
-### Art. 3 <a id="art-3"></a>
+<sup>1</sup> Die Fachstelle hat namentlich folgende Aufgaben:
 
-<sup>1</sup> Der Bewährungsdienst übt insbesondere folgende Aufgaben aus:
+- a. Überwachung der Einhaltung von Weisungen im Sinne des Artikels 94 StGB sowie der ambulanten Massnahmen im Sinne von Artikel 4 Absatz 2 der Vollzugsverordnung zum Strafprozess, zum Straf- und Massnahmenvollzug und zur Opferhilfe[^art_3-1];
+- b. Bewährungshilfe im Sinne von Artikel 93 sowie soziale Betreuung gemäss Artikel 96 StGB;
+- c. Erstberatung nach häuslicher Gewalt im Sinne von Artikel 16a Absatz 2 Polizeigesetz[^art_3-2];
+- d. Durchführung von Kursen bei Bedarf.
+- e.
 
-- a. Überwachung der Einhaltung der ambulanten Massnahmen im Rahmen des Bewährungsdienstes und gestützt auf einen Vollzugsauftrag sowie von Weisungen;
-- b. soziale Betreuung der erwachsenen Insassen im Gefängnis Glarus auf Ansuchen des Betroffenen oder der zuständigen Behörde;
-- c. Erstberatung nach häuslicher Gewalt auf Ansuchen der betroffenen Person;
-- d. Durchführung spezieller Trainingskurse bei Bedarf;
-- e. freiwillige soziale Betreuung für die Dauer des Strafverfahrens und des Strafvollzugs.
+<sup>2</sup> Die Fachstelle hilft insbesondere bei der Suche nach Unterkunft und Arbeit sowie bei der Sanierung der finanziellen Verhältnisse.
 
-<sup>2</sup> Der Bewährungsdienst arbeitet mit Untersuchungs-, Gerichts- und Strafvollzugsbehörden sowie mit anderen Sozialdiensten zusammen.
+[^art_3-1]: GS [III F/7](https://gesetze.gl.ch/data/III-F.7/de)
+[^art_3-2]: GS [V A/11/1](https://gesetze.gl.ch/data/V-A.11.1/de)
 
-## 3. Bewährungsdienst
+## 3.
 
-### Art. 4 Allgemeines <a id="art-4"></a>
+### Art. 4 Art und Umfang der Betreuung <a id="art-4"></a>
 
-<sup>1</sup> Der Bewährungsdienst richtet sich nach dem Schweizerischen Strafgesetzbuch.
+<sup>1</sup> Eigenständigkeit und Eigenverantwortung der verurteilten Person sowie die Eingliederung in die Gesellschaft werden gezielt gefördert.
 
-<sup>2</sup> Er besteht für die von den zuständigen Glarner Behörden in Urteilen und Entscheiden angeordneten Bewährungsdienste sowie für von auswärtigen kantonalen oder eidgenössischen Behörden angeordnete Bewährungsdienste gegenüber Personen, die im Kanton Glarus Wohnsitz haben und den Bewährungsdienst den Glarner Behörden übertragen haben.
+<sup>2</sup> Die Betreuung ist so rasch als möglich aufzunehmen. In Fällen, in denen die Anordnung der Bewährungshilfe als wahrscheinlich erscheint, kann die Betreuung bereits vor der rechtskräftigen Anordnung aufgenommen werden.
 
-<sup>3</sup> Eigenständigkeit und Eigenverantwortung der verurteilten Person sowie die Eingliederung in die Gesellschaft werden gezielt gefördert. Die Betreuung ist so rasch als möglich aufzunehmen. Der Bewährungsdienst hilft insbesondere bei der Suche nach Unterkunft und Arbeit sowie bei der Sanierung der finanziellen Verhältnisse. Er stimmt die Entlassungsvorbereitung mit den Einrichtungen des Straf- und Massnahmenvollzugs ab.
+<sup>3–5</sup> …
 
-<sup>4</sup> Die Betreuung kann nach Ablauf der Probezeit ausnahmsweise fortgesetzt werden, wenn die verurteilte Person es wünscht und die Leitung des Sozialdienstes zustimmt.
+### Art. 5 Dauer der Bewährungshilfe <a id="art-5"></a>
 
-<sup>5</sup> Die Strafverfolgungs-, Untersuchungs- und Vollzugsbehörden sowie die Gerichte weisen die verurteilte Person wo nötig auf die Möglichkeiten der sozialen Betreuung hin.
+<sup>1</sup> Die Bewährungshilfe dauert bis zum Ende der vom Gericht oder von der zuständigen Vollzugsbehörde festgesetzten Probezeit, einschliesslich allfälliger Verlängerung.
 
-### Art. 5 Weitergehende Betreuung <a id="art-5"></a>
+<sup>2</sup> Der Widerruf des bedingten Strafvollzuges oder der bedingten Entlassung zieht die Beendigung der Bewährungshilfe nach sich.
 
-<sup>1</sup> In Fällen, in denen die Anordnung des Bewährungsdienstes als wahrscheinlich erscheint, kann die Betreuung bereits vor der förmlichen Anordnung aufgenommen werden.
-
-<sup>2</sup> Untersuchungs- und Strafgefangene können sich jederzeit an den Kantonalen Sozialdienst wenden.
-
-<sup>3</sup> Der Bewährungsdienst sowie die mit der vorzeitigen Betreuung beauftragten Personen haben jederzeit Zutritt zu Untersuchungs- und Strafgefangenen, wobei der Besuch vorgängig dem Verhörrichter bzw. dem Gefangenenwart zu melden ist.
+<sup>3</sup> Erachtet die Fachstelle aufgrund des guten Betreuungsverlaufs eine Weiterführung als unnötig, so kann sie bei der zuständigen Behörde die Aufhebung der Bewährungshilfe beantragen.
 
 ### Art. 6 Materielle Hilfe <a id="art-6"></a>
 
-<sup>1</sup> Zur Überbrückung von Notfällen kann die Leitung des Sozialdienstes der verurteilten Person nach freien Ermessen Beiträge bis zum Betrag von 3000 Franken ausrichten; sie entscheidet über zu leistende Sicherheiten. Höhere Beiträge sind von der Hauptabteilung Soziales zu bewilligen. Alle Beiträge unterliegen der Rückerstattungspflicht.
+<sup>1</sup> Zur Überbrückung von Notfällen kann die Fachstelle der verurteilten Person nach Ermessen Beiträge bis zum Betrag von 3000 Franken ausrichten. Die Beiträge unterliegen der Rückerstattungspflicht.
 
-<sup>2</sup> Gewöhnliche materielle Sozialhilfe ist bei der Sozialbehörde der Wohnsitzgemeinde der verurteilten Person geltend zu machen.
+<sup>2</sup> Die Abteilung Soziale Dienste entscheidet über zu leistende Sicherheiten und über die Ausrichtung höherer Beiträge.
 
-### Art. 7 Kontrolle von ambulanten Massnahmen und Weisungen <a id="art-7"></a>
+### Art. 7 Abklärungen für Behörden <a id="art-7"></a>
 
-<sup>1</sup> Der Bewährungsdienst klärt in regelmässigen Abständen ab, ob die verurteilte Person die ambulante Massnahme oder die Weisung einhält.
+<sup>1</sup> Die Fachstelle klärt auf Verlangen von Gerichten und Behörden die soziale Situation der verurteilten Person ab und erstattet Bericht.
 
-<sup>2</sup> Hält sie die ambulante Massnahme oder die Weisung nicht ein, verwarnt sie der Bewährungsdienst und macht dem Gericht oder der Vollzugsbehörde Mitteilung.
+<sup>2–3</sup> …
 
-<sup>3</sup> Der Bewährungsdienst berichtet der Vollzugsbehörde über den Verlauf der ambulanten Massnahme und stellt Antrag, wenn die unter Bewährungsdienst stehende Person ihre Zuwiderhandlungen fortsetzt.
+### Art. 8 Aufenthaltsnachforschung und Zuführung <a id="art-8"></a>
 
-### Art. 8 Abklärungen für Behörden <a id="art-8"></a>
+<sup>1</sup> Entzieht sich die verurteilte Person der Bewährungshilfe oder ist ihr Aufenthalt unbekannt oder beides, kann die Fachstelle sie zur Aufenthaltserforschung polizeilich ausschreiben lassen und ihre polizeiliche Zuführung verlangen.
 
-<sup>1</sup> Der Bewährungsdienst klärt auf Verlangen von Gerichten und Behörden die soziale Situation der verurteilten Person ab und erstattet Bericht.
+### Art. 9 Kontrolle von ambulanten Massnahmen und Weisungen <a id="art-9"></a>
 
-### Art. 9 Aufenthaltsnachforschung und Zuführung <a id="art-9"></a>
+<sup>1</sup> Die Fachstelle überwacht die Einhaltung von ambulanten Massnahmen und Weisungen gestützt auf den Vollzugsauftrag.
 
-<sup>1</sup> Entzieht sich die verurteilte Person dem Bewährungsdienst und ist ihr Aufenthalt unbekannt, kann sie die Leitung des Sozialdienstes zur Aufenthaltserforschung polizeilich ausschreiben lassen und/oder ihre polizeiliche Zuführung verlangen.
+<sup>2</sup> Hält die verurteilte Person die ambulante Massnahme oder die Weisung nicht ein, verwarnt die Fachstelle sie und macht dem Gericht oder der Vollzugsbehörde Mitteilung.
 
-### Art. 10 Dauer des Bewährungsdienstes <a id="art-10"></a>
+<sup>3</sup> Die Fachstelle berichtet der Vollzugsbehörde über den Verlauf der ambulanten Massnahme und die Weisungsbefolgung und empfiehlt das weitere Vorgehen, wenn die unter Bewährungshilfe stehende Person ihre Widerhandlungen fortsetzt.
 
-<sup>1</sup> Der Bewährungsdienst dauert bis zum Ende der vom Gericht oder von der zuständigen Vollzugsbehörde festgesetzten Probezeit.
+### Art. 10 Bewährungshilfe bei bedingter Entlassung <a id="art-10"></a>
 
-<sup>2</sup> Der Widerruf des bedingten Strafvollzuges oder der bedingten Entlassung zieht die Beendigung des Bewährungsdienstes nach sich.
+<sup>1</sup> Die Fachstelle stimmt ihre Entlassungsvorbereitung mit den zuständigen Behörden des Straf- und Massnahmenvollzugs ab.
 
-<sup>3</sup> Erachtet der Bewährungsdienst aufgrund des guten Betreuungsverlaufs eine Weiterführung als unnötig, so zeigt er dies der Leitung des Sozialdienstes an, welche ihrerseits der zuständigen Behörde die Aufhebung des Bewährungsdienstes beantragen kann.
+<sup>2–3</sup> …
 
-### Art. 11 Bewährungsdienst bei bedingter Entlassung <a id="art-11"></a>
+### Art. 11 Zutritt zum Gefängnis <a id="art-11"></a>
 
-<sup>1</sup> Der Bewährungsdienst bei bedingter Entlassung ist nach Massgabe der entsprechenden Richtlinien der Ostschweizer Strafvollzugskommission durchzuführen.
+<sup>1</sup> Die Fachstelle hat zu den Gefangenen gemäss den Vorschriften der Schweizerischen Strafprozessordnung und den Vorschriften der Vollzugsanstalten Zutritt, wobei der Besuch vorgängig der Staatsanwaltschaft und dem Gefängnispersonal zu melden ist.
 
-### Art. 12 Aufsicht <a id="art-12"></a>
+### Art. 12 Zuständigkeit <a id="art-12"></a>
 
-<sup>1</sup> Die Leitung des Sozialdienstes überwacht die Mandatsführung des Bewährungsdienstes. Diese hat der Leitung des Sozialdienstes alljährlich über ihre Tätigkeit im Vorjahr schriftlich Bericht zu erstatten. Die Leitung des Sozialdienstes erstattet alljährlich im Februar schriftlich Bericht über alle durchgeführten Bewährungsdienste an die Leitung der Hauptabteilung Soziales.
+<sup>1</sup> Die Fachstelle ist Teil der Sozialen Dienste und untersteht der oder dem Fachstellenverantwortlichen.
 
-<sup>2</sup> Die Leitung des Sozialdienstes unterstützt den Bewährungsdienst in fachtechnischen Fragen.
+<sup>2</sup> …
 
-<sup>3</sup> Die Hauptabteilung Soziales erstattet dem Departementsvorsteher oder der Departementsvorsteherin alljährlich Bericht.
+<sup>3</sup> Die Fachstelle arbeitet mit Untersuchungs-, Gerichts- und Strafvollzugsbehörden sowie mit anderen Sozialbehörden zusammen.
 
-### Art. 13 Rechtsschutz <a id="art-13"></a>
+### Art. 13 Fallführung <a id="art-13"></a>
 
-<sup>1</sup> Der Rechtsschutz gegen Handlungen oder Unterlassungen der Bewährungshelfer richtet sich nach dem Verwaltungsrechtspflegegesetz[^art_13-1].
-
-[^art_13-1]: GS [III G/1](https://gesetze.gl.ch/data/III-G.1/de)
+<sup>1</sup> Die Fallführung der zu betreuenden Personen wird von der Fachstelle selbständig organisiert.
 
 ## 4. Schlussbestimmung
 
-### Art. 14 <a id="art-14"></a>
+### Art. 14 … <a id="art-14"></a>
+
+### Art. 15 Aufsicht <a id="art-15"></a>
+
+<sup>1</sup> Die Fachstelle erstattet der Hauptabteilung Soziales jährlich über ihre Tätigkeit schriftlich Bericht.
+
+<sup>2</sup> Die Hauptabteilung Soziales erstattet dem Departementsvorsteher oder der Departementsvorsteherin jährlich Bericht.
+
+### Art. 16 <a id="art-16"></a>
 
 <sup>1</sup> Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 

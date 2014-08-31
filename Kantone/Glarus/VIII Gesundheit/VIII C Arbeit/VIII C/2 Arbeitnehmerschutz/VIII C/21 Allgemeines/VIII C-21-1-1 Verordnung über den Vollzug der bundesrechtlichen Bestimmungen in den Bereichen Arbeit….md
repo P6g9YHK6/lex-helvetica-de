@@ -3,58 +3,60 @@ canton: "GL"
 nr: "VIII C/21/1/1"
 title: "Verordnung über den Vollzug der bundesrechtlichen Bestimmungen in den Bereichen Arbeit, Unfallverhütung und Produktesicherheit"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-C.21.1.1"
-version_date: "2006-05-07"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
 source_format: "lexwork"
 ---
 
-# Vollzugsverordnung zu den bundesrechtlichen Bestimmungen in den Bereichen Arbeit, Unfallverhütung und Sicherheit von technischen Einrichtungen und Geräten
+# Verordnung über den Vollzug der bundesrechtlichen Bestimmungen in den Bereichen Arbeit, Unfallverhütung und Produktesicherheit
 
-Vom 21.03.2006 (Stand 07.05.2006)
+Vom 21.03.2006 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^preamble-1], das Einführungsgesetz vom 3.Mai 1992 zu den bundesrechtlichen Bestimmungen in den Bereichen Arbeit, Unfallverhütung und Sicherheit von technischen Einrichtungen und Geräten[^preamble-2] und das Einführungsgesetz vom 5. Mai 1996 über die Unfallversicherung[^preamble-3],
+gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^preamble-1], das Einführungsgesetz vom 3. Mai 1992 zu den bundesrechtlichen Bestimmungen in den Bereichen Arbeit, Unfallverhütung und Sicherheit von technischen Einrichtungen und Geräten[^preamble-2] und das Einführungsgesetz vom 5. Mai 1996 über die Unfallversicherung[^preamble-3],
 
 verordnet:
 
 [^preamble-1]: GS [I A/1/1](https://gesetze.gl.ch/data/I-A.1.1/de)
 [^preamble-2]: GS [VIII C/21/1](https://gesetze.gl.ch/data/VIII-C.21.1/de)
-[^preamble-3]: GS VIII D/22/1
+[^preamble-3]: GS [VIII D/22/1](https://gesetze.gl.ch/data/VIII-D.22.1/de)
 
-## Art. 1 Departement für Volkswirtschaft und Inneres <a id="art-1"></a>
+## Art. 1 Aufsicht <a id="art-1"></a>
 
-<sup>1</sup> Dem Departement für Volkswirtschaft und Inneres obliegt die Aufsicht über den kantonalen Vollzug der bundesrechtlichen Bestimmungen in den Bereichen Arbeit, Unfallverhütung und Sicherheit von technischen Einrichtungen und Geräten.
+<sup>1</sup> Dem Departement für Volkswirtschaft und Inneres obliegt die Aufsicht über den kantonalen Vollzug der bundesrechtlichen Bestimmungen in den Bereichen Arbeit, Unfallverhütung und Produktesicherheit.
 
-## Art. 2 Gesundheitsvorsorge und Unfallverhütung <a id="art-2"></a>
+## Art. 2 Gesundheitsvorsorge und Berufsunfallverhütung <a id="art-2"></a>
 
-<sup>1</sup> Mit der Gesundheitsvorsorge für Arbeitnehmer und der Berufsunfallverhütung im Allgemeinen befasst sich, soweit dies Sache des Kantons ist, das Arbeitsinspektorat.
+<sup>1</sup> Das Arbeitsinspektorat ist für die Gesundheitsvorsorge für Arbeitnehmende und für die Berufsunfallverhütung zuständig, soweit dies Sache des Kantons ist.
 
 ## Art. 3 Plangenehmigung <a id="art-3"></a>
 
-<sup>1</sup> Gesuche um Erteilung der in Artikel 7 des Arbeitsgesetzes vorgesehenen Genehmigung zur Errichtung oder Umgestaltung eines industriellen Betriebes sind dem Arbeitsinspektorat einzureichen.
+<sup>1</sup> Gesuche um Genehmigungen gemäss Artikel 7 des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (ArG) sind dem Arbeitsinspektorat einzureichen.
 
 ## Art. 4 Betriebsbewilligung <a id="art-4"></a>
 
-<sup>1</sup> Betriebsbewilligungen für industrielle Betriebe werden vom Arbeitsinspektorat erteilt. Dieses kann auch vor Beendigung der Bauarbeiten provisorische Bewilligungen zur Eröffnung eines Betriebes oder einzelner Betriebsteile ausstellen.
+<sup>1</sup> Betriebsbewilligungen für industrielle Betriebe werden vom Arbeitsinspektorat erteilt. Dieses kann vor Beendigung der Bauarbeiten provisorische Bewilligungen zur Eröffnung eines Betriebes oder einzelner Betriebsteile erteilen.
 
 ## Art. 5 Planbegutachtung <a id="art-5"></a>
 
 <sup>1</sup> Die Begutachtung im Sinne der Gesundheitsvorsorge nach Artikel 6 des Arbeitsgesetzes und der Unfallverhütung nach Artikel 82 des Bundesgesetzes über die Unfallversicherung erfolgt durch das Arbeitsinspektorat.
 
-## Art. 6 Druckbehälter, Dampfkessel <a id="art-6"></a>
+## Art. 6 Druckgeräte <a id="art-6"></a>
 
-<sup>1</sup> Soweit der Kanton zuständig ist, erteilt das Arbeitsinspektorat die Bewilligungen für Aufstellung und Betrieb von Druckbehältern (bundesrätliche Verordnung vom 19. März 1938) sowie von Dampfkesseln und Dampfgefässen (bundesrätliche Verordnung vom 9. April 1925).
+<sup>1</sup> Geräte, für welche die eidgenössische Druckgeräteverwendungsverordnung (DGVV) gilt, unterliegen der Zuständigkeit der Schweizerischen Unfallversicherungsanstalt.
 
-## Art. 7 Sicherheit von technischen Einrichtungen und Geräten <a id="art-7"></a>
+<sup>2</sup> Druckgeräte, welche der Wärmeerzeugung dienen und die nicht unter die DGVV fallen, sind von der kantonalen Sachversicherung zu bewilligen.
 
-<sup>1</sup> Die dem Kanton obliegenden Vollzugsaufgaben gemäss der Bundesgesetzgebung über die Sicherheit von technischen Einrichtungen und Geräten werden vom Arbeitsinspektorat wahrgenommen.
+## Art. 7 Sicherheit von Produkten <a id="art-7"></a>
+
+<sup>1</sup> Das Arbeitsinspektorat vollzieht die dem Kanton obliegenden Aufgaben gemäss Bundesgesetz vom 12. Juni 2009 über die Produktesicherheit.
 
 ## Art. 8 Arbeits- und Ruhezeiten <a id="art-8"></a>
 
-<sup>1</sup> Gesuche um Arbeitszeitbewilligungen in Abweichung von ordentlichen Arbeits- und Ruhezeiten nach Arbeitsgesetz sind vom Arbeitgeber begründet und rechtzeitig einzureichen. Bewilligungsinstanz für den Zuständigkeitsbereich des Kantons ist das Arbeitsinspektorat.
+<sup>1</sup> Das Arbeitsinspektorat ist zuständig für Gesuche um Arbeitszeitbewilligungen in Abweichung von ordentlichen Arbeits- und Ruhezeiten gemäss ArG. Die Gesuche sind zu begründen.
 
 ## Art. 9 Beschäftigung Jugendlicher unter 15 Jahren <a id="art-9"></a>
 

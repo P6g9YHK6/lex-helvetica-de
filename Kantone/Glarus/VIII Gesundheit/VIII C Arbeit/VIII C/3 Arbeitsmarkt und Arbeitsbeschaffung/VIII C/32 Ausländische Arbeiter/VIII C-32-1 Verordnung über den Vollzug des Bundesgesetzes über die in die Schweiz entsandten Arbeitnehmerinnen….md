@@ -3,16 +3,16 @@ canton: "GL"
 nr: "VIII C/32/1"
 title: "Verordnung über den Vollzug des Bundesgesetzes über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-C.32.1"
-version_date: "2006-05-07"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "2003-12-16"
 in_force_since: "2004-06-01"
 source_format: "lexwork"
 ---
 
-# Vollzugsverordnung zum Bundesgesetz über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen
+# Verordnung über den Vollzug des Bundesgesetzes über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen
 
-Vom 16.12.2003 (Stand 07.05.2006)
+Vom 16.12.2003 (Stand 01.09.2014)
 
 Der Regierungsrat,
 

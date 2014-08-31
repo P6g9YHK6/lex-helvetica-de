@@ -3,238 +3,227 @@ canton: "GL"
 nr: "VIII E/23/2"
 title: "Verordnung über Beiträge an Bauten und Betriebseinrichtungen für Behinderte"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.23.2"
-version_date: "2010-11-16"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "2000-12-05"
 in_force_since: "2001-01-01"
 source_format: "lexwork"
 ---
 
-# Verordnung über die Beitragsleistungen an Bauten und Betriebseinrichtungen für Behinderte
+# Verordnung über Beiträge an Bauten und Betriebseinrichtungen für Behinderte
 
-Vom 05.12.2000 (Stand 16.11.2010)
+Vom 05.12.2000 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 39 des Gesetzes über die öffentliche Sozialhilfe (Sozialhilfegesetz),[^preamble-1]
+gestützt auf Artikel 99 Absatz 1 Buchstabe b der Kantonsverfassung[^preamble-1] und Artikel 39 Absatz 5 des Gesetzes über die öffentliche Sozialhilfe (SHG)[^preamble-2],
 
-beschliesst:
+verordnet:
 
-[^preamble-1]: GS [VIII E/21/3](https://gesetze.gl.ch/data/VIII-E.21.3/de)
+[^preamble-1]: GS [I A/1/1](https://gesetze.gl.ch/data/I-A.1.1/de)
+[^preamble-2]: GS [VIII E/21/3](https://gesetze.gl.ch/data/VIII-E.21.3/de)
 
 ## 1. Allgemeines
 
-### Art. 1 Geltungsbereich; anwendbares Recht <a id="art-1"></a>
+### Art. 1 Geltungsbereich; Rechtsgrundlagen <a id="art-1"></a>
 
-<sup>1</sup> Diese Verordnung legt die Voraussetzungen und das Verfahren zur Geltendmachung von Bau- und Einrichtungsbeiträgen für Behinderteneinrichtungen gemäss Artikel 39 des Sozialhilfegesetzes fest.
+<sup>1</sup> Diese Verordnung legt die Voraussetzungen und das Antragsverfahren für Bau- und Einrichtungsbeiträge für Behinderteneinrichtungen gemäss Artikel 39 des Gesetzes über die öffentliche Sozialhilfe (SHG) sowie für die Beiträge an Institutionen gemäss Bundesgesetz über die Institutionen zur Förderung der Eingliederung von invaliden Personen fest.
 
-<sup>2</sup> Subsidiär gelten die Bestimmungen und Richtlinien des Bundes.
+<sup>2</sup> Ergänzend gelten die Vorschriften des Bundes.
 
-### Art. 2 Gegenstand <a id="art-2"></a>
+### Art. 2 Begriff <a id="art-2"></a>
 
-<sup>1</sup> Behinderteneinrichtungen sind Bauten und Einrichtungen, die Menschen mit einer geistigen, psychischen oder körperlichen Behinderung Unterkunft, Verpflegung, Beschäftigung, Schulung, Pflege und/oder Betreuung anbieten und vom Kanton als beitragsberechtigt anerkannt sind, d. h. Sonderschulen, Sonderschulheime, Pflegeheime für hilflose Minderjährige, berufliche oder medizinische Eingliederungsstätten, geschützte Werkstätten, Tagesstätten, Dauerwohnheime und Wohnheime zu Ferien- und Freizeitzwecken.
+<sup>1</sup> Behinderteneinrichtungen im Sinne des SHG sind Institutionen mit mindestens zwölf Plätzen, die Menschen mit einer geistigen, psychischen oder körperlichen Behinderung Unterkunft, Verpflegung, Beschäftigung, Schulung, Pflege oder Betreuung anbieten und die im Sinne von Artikel 44 SHG bewilligt sind; insbesondere Sonderschulen, Sonderschulheime, Pflegeheime für hilflose Minderjährige, berufliche oder medizinische Eingliederungsstätten, geschützte Werkstätten, Tagesstätten, Dauerwohnheime und Wohnheime zu Ferien- und Freizeitzwecken.
 
-<sup>2</sup> Heimähnliche Einrichtungen sind Institutionen im Sinne des Absatzes 1, die gesamthaft mindestens zwölf Plätze für Behinderte anbieten.
+<sup>2</sup> …
 
 ## 2. Voraussetzungen
 
-### Art. 3 Trägerschaft <a id="art-3"></a>
-
-<sup>1</sup> Anspruch auf Beiträge haben Institutionen, deren Träger eine öffentlichrechtliche Körperschaft oder eine gemeinnützige private Organisation (Stiftung, Verein, Genossenschaft) ist.
+### Art. 3 … <a id="art-3"></a>
 
 ### Art. 4 Baubeiträge <a id="art-4"></a>
 
-<sup>1</sup> Baubeiträge sind Beiträge, die an behindertengerechte Neubauten, Erneuerungen und Instandsetzungen sowie an die Erweiterung und den Erwerb von gebäudebezogenen Einrichtungen für Behinderte ausgerichtet werden.
+<sup>1</sup> Beitragsberechtigt sind Neubauten, Erneuerungen und Instandsetzungen sowie die Erweiterung und der Erwerb von gebäudebezogenen Einrichtungen für Behinderte.
 
-<sup>2</sup> Unter den Oberbegriff «Erneuerungen» fallen Anpassungen, Umbauten und Erweiterungen, die eine wesentliche Veränderung der Nutzung und/oder des ursprünglichen Wertes zum Ziel haben. Unter «Instandsetzung» versteht sich das Wiederherstellen der Funktions- und Gebrauchstauglichkeit mit ausreichender Sicherheit und vereinbarter Dauerhaftigkeit.
+<sup>2</sup> Als Erneuerungen gelten Anpassungen, Umbauten und Erweiterungen, die eine wesentliche Veränderung der Nutzung oder des Wertes zum Ziel haben. Als Instandsetzung gilt das Wiederherstellen der vorschriftsmässigen Funktions- und Gebrauchstauglichkeit für eine bestimmte Lebensdauer.
 
-<sup>3</sup> Keine Baubeiträge werden an die Instandhaltung (reine Unterhaltsarbeiten) und an Restaurierungen gewährt.
+<sup>3</sup> Keine Baubeiträge werden an die einfache Instandhaltung und an Restaurierungen gewährt.
 
 ### Art. 5 Einrichtungsbeiträge <a id="art-5"></a>
 
-<sup>1</sup> Beitragsberechtigt im Zusammenhang mit Bauvorhaben ist die erstmalige Ausstattung einer Institution gemäss Baukostenplan (BKP), Hauptgruppe 9, der Schweizerischen Zentralstelle für Baurationalisierung (CRB), mit Ausnahme von Verbrauchs- und Reserve material, Textilien, Kleininventar sowie künstlerischem Schmuck.
+<sup>1</sup> Beitragsberechtigt im Zusammenhang mit Bauvorhaben ist die erstmalige Ausstattung einer Institution gemäss Hauptgruppe 9 des Baukostenplans (BKP) der Schweizerischen Zentralstelle für Baurationalisierung (CRB).
 
-<sup>2</sup> Bei Erneuerung und Ergänzung von Einrichtungen in bestehenden Institutionen sind folgende Anschaffungen im Gesamtbetrag von mehr als 10'000 Franken beitragsberechtigt:
+<sup>2</sup> Bei Erneuerung und Ergänzung von Einrichtungen in bestehenden Institutionen sind folgende Anschaffungen ab einem Gesamtbetrag von mehr als 10'000 Franken beitragsberechtigt:
 
-- a. Möbel für Unterricht, Beschäftigung, Arbeit, Therapie, Unterkunft, Freizeit, Infrastruktur mit einem Beschaffungswert pro Einzelstück von mehr als 3'000 Franken;
+- a. Möbel für Unterricht, Beschäftigung, Arbeit, Therapie, Unterkunft, Freizeit sowie weitere Infrastruktur mit einem Beschaffungswert von mehr als 3000 Franken pro Einzelstück;
 - b. Beleuchtungskörper;
-- c. Geräte und Apparate für Unterricht, Beschäftigung, Arbeit, Turnen und Sport, Unterkunft, Freizeit, Transport von Behinderten und Waren, Infrastruktur mit einem Beschaffungswert pro Einzelstück von mehr als 3'000 Franken.
+- c. Geräte und Apparate für Unterricht, Beschäftigung, Arbeit, Turnen und Sport, Unterkunft, Freizeit, Transport von Behinderten und Waren, sowie weitere Infrastruktur mit einem Beschaffungswert von mehr als 3000 Franken pro Einzelstück.
 
-<sup>3</sup> Nicht beitragsberechtigt sind die Beschaffung von Textilien, Kleininventar (Geschirr und Ähnliches) und künstlerischem Schmuck sowie Anschaffungen mit einem Beschaffungswert von weniger als 3'000 Franken pro Einzelstück.
+<sup>3</sup> Nicht beitragsberechtigt sind die Beschaffung von Textilien und Kleininventar, insbesondere Geschirr und künstlerischer Schmuck sowie Anschaffungen mit einem Beschaffungswert von weniger als 3000 Franken pro Einzelstück.
 
 ### Art. 6 Allgemeine Voraussetzungen <a id="art-6"></a>
 
-<sup>1</sup> Für eine Beitragsgewährung an Bauten nach Massgabe von Artikel 4 sind folgende allgemeine Voraussetzungen zu erfüllen:
+<sup>1</sup> Für Baubeiträge nach Massgabe von Artikel 4 gelten folgende Voraussetzungen:
 
-- a. ordnungsgemässe und vollständige Einreichung des Beitragsgesuches;
+- a. ordnungsgemässe Einreichung des Beitragsgesuches;
 - b. Bedarfsnachweis im Rahmen der kantonalen Bedarfsplanung für Behinderteneinrichtungen;
 - c. behindertengerechtes Betreuungskonzept;
 - d. Finanzierungsplan mit gesicherter Finanzierung des Vorhabens;
-- e. mutmasslicher Versicherungswert nach Bauabschluss;
-- f. Nachweis über getätigte Instandhaltungsarbeiten in den letzten zehn Jahren;
-- g. Ausschreibung und Arbeitsvergebung nach den Grundsätzen der kantonalen Submissionsgesetzgebung[^art_6-1].
+- e. Angabe des mutmasslichen Versicherungswerts nach Bauabschluss;
+- f. bei bestehenden Bauten der Nachweis der Instandhaltung während der letzten zehn Jahre;
+- g. Ausschreibung und Arbeitsvergabe nach den Grundsätzen der kantonalen Submissionsgesetzgebung.
 
-<sup>2</sup> Für Einrichtungsbeiträge nach Massgabe von Artikel 5 gelten vorstehende Voraussetzungen sinngemäss.
-
-[^art_6-1]: GS [II G](https://gesetze.gl.ch/data/II-G/de)
+<sup>2</sup> Für Einrichtungsbeiträge gelten vorstehende Voraussetzungen sinngemäss.
 
 ### Art. 7 … <a id="art-7"></a>
 
 ## 3. Beitragsgesuch
 
-### Art. 8 Gesuch <a id="art-8"></a>
+### Art. 8 Zuständigkeit, Voranmeldung und Eingabetermin <a id="art-8"></a>
 
-<sup>1</sup> Beitragsgesuche für Bauvorhaben und Einrichtungen sind dem Departement Volkswirtschaft und Inneres einzureichen.
+<sup>1</sup> Gesuche sind dem Departement Volkswirtschaft und Inneres (Departement) einzureichen.
 
-<sup>2</sup> Bereits in der Phase «Vorprojekt», also vor Eingabe des Baugesuchs, muss das Vorhaben dem Departement Volkswirtschaft und Inneres gemeldet werden.
+<sup>2</sup> Das Vorhaben muss dem Departement vor Gesuchseingabe in der Phase Vorprojekt gemäss SIA-Norm gemeldet werden, wenn um Baubeiträge ersucht wird.
 
-<sup>3</sup> Das Beitragsgesuch ist rechtzeitig, mindestens jedoch sechs Monate vor Beginn der Bauausführung bzw. drei Monate vor der Beschaffung von Einrichtungsgegenständen, der zuständigen Stelle einzureichen.
+<sup>3</sup> Das Beitragsgesuch ist mindestens sechs Monate vor Baubeginn oder drei Monate vor Beschaffung der Einrichtungsgegenstände einzureichen.
 
-<sup>4</sup> Das Departement Volkswirtschaft und Inneres kann in begründeten Fällen auf schriftliches Gesuch hin einen vorzeitigen Baubeginn bzw. eine sofortige Beschaffung von Einrichtungsgegenständen bewilligen.
+<sup>4</sup> Das Departement kann in begründeten Fällen auf schriftliches Gesuch hin einen vorzeitigen Baubeginn oder eine sofortige Beschaffung von Einrichtungsgegenständen bewilligen.
 
 ### Art. 9 Unterlagen <a id="art-9"></a>
 
-<sup>1</sup> Dem Gesuch sind normalerweise folgende Unterlagen beizulegen:
+<sup>1</sup> Dem Gesuch sind folgende Unterlagen beizulegen:
 
-- a. Beitragsgesuch mittels offiziellem Formular;
+- a. Gesuchsformular;
 - b. Kostenzusammenstellung mit Offerten;
-- c. bei Bauvorhaben (mit Ausnahme von Neubauten) der Nachweis über getätigte Instandhaltungsarbeiten;
-- d. bei Bauvorhaben bis 300'000 Franken eine Planskizze eines Architekten oder eines Bauleiters mit Projektbeschrieb (Studium von Lösungsmöglichkeiten gemäss SIA-Honorarordnung).
+- c. bei Bauvorhaben (mit Ausnahme von Neubauten) der Nachweis von Instandhaltungsarbeiten;
+- d. bei Bauvorhaben bis 300‘000 Franken eine Planskizze einer Fachperson mit Projektbeschrieb gemäss Art. 4.31 SIA 102 (Studium von Lösungsmöglichkeiten) SIA-Honorarordnung (Jahr 2003).
 
-<sup>2</sup> Bei Neubauten, Erneuerungen und Instandsetzungen mit Kosten über 300'000 Franken sind in der Regel folgende Unterlagen zusätzlich einzureichen:
+<sup>2</sup> Bei Bauvorhaben mit Kosten über 300'000 Franken sind folgende weiteren Unterlagen einzureichen:
 
 - a. Bedarfsnachweis gemäss kantonaler Planung;
 - b. detailliertes Raumprogramm mit Angabe von Grösse und Zweckbestimmung der Räume;
-- c. Projekt mit detailliertem Kostenvoranschlag (gem. BKP) inkl. Situations-, Grundriss-, Schnitt- und Fassadenplänen, Erläuterungsbericht mit Baubeschrieb und kubischer Berechnung gemäss SIA, in Absprache mit dem Departement Volkswirtschaft und Inneres und dem Departement Bau und Umwelt, mindestens jedoch Vorprojekt mit Kostenschätzung;
+- c. Vorprojekt mit Kostenschätzung; in Absprache mit dem Departement Volkswirtschaft und Inneres und dem Departement Bau und Umwelt Projekt mit Kostenvoranschlag gemäss BKP einschliesslich Situations-, Grundriss-, Schnitt- und Fassadenplänen, Erläuterungsbericht mit Baubeschrieb und kubischer Berechnung gemäss SIA-Norm;
 - d. Finanzierungsplan mit entsprechenden Zusicherungen.
 
-<sup>3</sup> Bei Beitragsgesuchen an den Erwerb von Liegenschaften (Art. 13 Abs. 1 Bst. a) sind sämtliche Konditionen (Schätzungsberichte, Kaufverträge usw.) offenzulegen und das genehmigte Projekt vorzulegen. Soweit die Bauherrschaft oder die Baukommission mehrheitlich vom Kanton beherrscht wird und der Standort feststeht, ersetzt die grundsätzliche Zustimmung des Regierungsrates zum Vorhaben die Projektgenehmigung.
+<sup>3</sup> Bei Gesuchen um Beiträge für den Erwerb von Liegenschaften (Art. 13 Abs. 1 Bst. a) sind sämtliche Konditionen, insbesondere Schätzungsberichte und Kaufverträge offenzulegen und das genehmigte Projekt vorzulegen. Soweit die Bauherrschaft oder die Baukommission mehrheitlich vom Kanton beherrscht wird und der Standort feststeht, ersetzt die grundsätzliche Zustimmung des Regierungsrates zum Vorhaben die Projektgenehmigung.
 
-<sup>4</sup> Das Departement Volkswirtschaft und Inneres und/oder das Departement Bau und Umwelt können weitere Unterlagen wie Schätzungsberichte, Kaufverträge für Liegenschaften, Betriebskonzepte, Stellenpläne und dergleichen bei Projekten von grösserer finanzieller Bedeutung zur Beurteilung einfordern, und ihm/ihnen sind auf Verlangen Einsicht in die Submissionsunterlagen und in die Arbeitsvergebungen zu gewähren.
+<sup>4</sup> Bei Projekten von grosser finanzieller Bedeutung können das Departement Volkswirtschaft und Inneres und das Departement Bau und Umwelt weitere Unterlagen wie insbesondere Schätzungsberichte, Kaufverträge, Betriebskonzepte und Stellenpläne einfordern und auf Verlangen ist Einsicht in die Submissionsunterlagen und in die Arbeitsvergabe zu gewähren.
 
-### Art. 10 Beitragsgesuche für Betriebseinrichtungen <a id="art-10"></a>
+### Art. 10 Gesuche um Einrichtungsbeiträge <a id="art-10"></a>
 
-<sup>1</sup> Anschaffungen von Betriebseinrichtungen, die mit Neubauten, Erneuerungen und Instandsetzungen oder mit einem Gebäudeerwerb im Zusammenhang stehen, werden gemeinsam mit dem betreffenden Vorhaben behandelt.
+<sup>1</sup> Gesuche um Einrichtungsbeiträge im Sinne von Artikel 5 Absatz 1 (Erstausstattung) sind gemeinsam mit dem Gesuch um Baubeiträge einzureichen.
 
-<sup>2</sup> Für übrige Anschaffungen ist das Beitragsgesuch gemäss Artikel 8 Absatz 1 einzureichen.
+<sup>2</sup> …
 
-<sup>3</sup> Beitragsgesuche, deren Betrag 30'000 Franken gesamthaft nicht übersteigt, können ohne vorgängiges Gesuch zusammen mit einer Begründung der Anschaffung, der Kostenzusammenstellung und den Originalrechnungen samt Zahlungsbelegen direkt zur Ausrichtung eines Beitrages dem Departement Volkswirtschaft und Inneres eingereicht werden.
+<sup>3</sup> Gesuche, deren Betrag 30'000 Franken nicht übersteigt, können ohne vorgängige Meldung direkt dem Departement eingereicht werden, zusammen mit der Begründung der Anschaffung, der Kostenzusammenstellung und den Originalrechnungen samt Zahlungsbelegen.
 
-### Art. 11 Invalideneinrichtungen <a id="art-11"></a>
+### Art. 11 … <a id="art-11"></a>
 
-<sup>1</sup> Die Geltendmachung eines Kantonsbeitrages hat nach den regierungsrätlichen Richtlinien betreffend Gesuche um Baubeiträge zu erfolgen.
-
-<sup>2</sup> Dabei sind insbesondere folgende Verfahrensschritte einzuhalten:
-
-- a. Anmeldung des Projektes;
-- b. Vorprojekt;
-- c. Beitragsgesuch und definitives Projekt.
-
-## 4. Beitragszusicherung und Auszahlung
+## 4. Beitragszusicherung
 
 ### Art. 12 Vorprüfung <a id="art-12"></a>
 
-<sup>1</sup> Das Departement Volkswirtschaft und Inneres und das Departement Bau und Umwelt prüfen die Gesuche, deren Betrag 30'000 Franken gesamthaft übersteigt, insbesondere in Bezug auf Bedürfnis, Eignung und Dringlichkeit des Projektes sowie auf die Höhe der Kosten. Sie erstatten anschliessend der Kommission für Behinderteneinrichtungen Bericht und Antrag.
+<sup>1</sup> Das Departement Volkswirtschaft und Inneres und das Departement Bau und Umwelt prüfen die Gesuche, deren Betrag 30'000 Franken gesamthaft übersteigt, insbesondere in Bezug auf Bedürfnis, Eignung und Dringlichkeit des Projektes sowie auf die Höhe der Kosten. Sie erstatten der Kommission für Behindertenbauten (Kommission) Bericht und stellen Antrag.
 
 ### Art. 13 Anrechenbare Kosten <a id="art-13"></a>
 
-<sup>1</sup> Als anrechenbar in Betracht fallen die Kosten für:
+<sup>1</sup> Als anrechenbare Kosten fallen in Betracht:
 
-- a. den Erwerb von Liegenschaften, mit Ausnahme des Landerwerbs;
-- b. die Errichtung, die Erneuerung und die Instandsetzung von Bauten, einschliesslich der Wohnungen des für den Heimbetrieb unerlässlichen Personals;
+- a. der Erwerb von Liegenschaften, mit Ausnahme des Landerwerbs;
+- b. die Errichtung, die Erneuerung und die Instandsetzung von Bauten, einschliesslich der Wohnungen des unerlässlichen Heimpersonals;
 - c. die Anschaffung unerlässlicher Einrichtungen.
 
-<sup>2</sup> Aufwendungen, die nur teilweise den Zwecken für Behinderte dienen, werden anteilsmässig berücksichtigt.
+<sup>2</sup> Aufwendungen, die teilweise für die Zwecke der Behinderten gemacht wurden, werden anteilsmässig berücksichtigt.
 
 <sup>3</sup> Nicht anrechenbar sind:
 
-- a. Kosten des Landerwerbs, Minderwertentschädigungen, Vermessungs- und Fertigungskosten, Provisorien sowie alle Nebenkosten unter BKP 5, ausser Vervielfältigungen;
+- a. Kosten des Landerwerbs, Minderwertentschädigungen, Vermessungs- und Fertigungskosten, Provisorien sowie die Nebenkosten gemäss BKP 5, ausser der Vervielfältigungen;
 - b. Anschaffungen für Nebenbetriebe, soweit sie nicht unmittelbar dem Zweck des Hauptbetriebes dienen;
-- c. Arbeiten ausserhalb des Baugrundstückes (Erschliessungen usw.);
-- d. nicht notwendige, insbesondere den Verhältnissen nicht angemessene Ausführungen und Ausstattungen der Bauten und Einrichtungen;
-- e. Mehrkosten infolge von Arbeitsvergebungen, die nicht nach den kantonalen Submissionsbestimmungen erfolgt sind.
+- c. Arbeiten ausserhalb des Baugrundstückes, insbesondere Erschliessung;
+- d. nicht notwendige, unangemessene Ausführungen und Ausstattungen der Bauten und Einrichtungen;
+- e. Mehrkosten infolge einer Arbeitsvergabe, die nicht nach den kantonalen Submissionsbestimmungen erfolgt ist.
 
-### Art. 14 Verrechnung der getätigten Instandhaltungsarbeiten <a id="art-14"></a>
+### Art. 14 Verrechnung fehlender Instandhaltungsarbeiten <a id="art-14"></a>
 
-<sup>1</sup> Kann der Antragsteller den Nachweis, nach Massgabe von Artikel 6 Absatz 1 Buchstabe f, über die getätigten Instandhaltungsarbeiten in den letzten zehn Jahren nicht erbringen, so wird die fehlende Instandhaltungsleistung von den anrechenbaren Kosten in Abzug gebracht.
+<sup>1</sup> Kann die gesuchstellende Partei den Nachweis der Instandhaltungsarbeiten gemäss (Art. 6 Abs. 1 Bst. f) nicht erbringen, wird die entsprechende Instandhaltungsleistung von den anrechenbaren Kosten abgezogen.
 
-<sup>2</sup> Die regierungsrätliche Kommission legt zuhanden des Regierungsrates den Betrag fest, der in Abzug gebracht wird. Als Richtgrösse gilt eine Instandhaltung von mindestens 1 Prozent pro Jahr des Versicherungswertes.
+<sup>2</sup> Die Kommission legt zuhanden des Regierungsrates den Kürzungsbetrag fest. Als Richtgrösse gilt ein Instandhaltungsaufwand von mindestens einem Prozent des Versicherungswertes pro Jahr.
 
 ### Art. 15 Maximal anrechenbare Kosten <a id="art-15"></a>
 
-<sup>1</sup> Der Gesamtanlagewert (Versicherungswert) darf den Betrag von 250'000 Franken pro Bett nicht übersteigen.
+<sup>1</sup> Der Gesamtwert der Anlage im Sinne der Hauptgruppen 1–8 BKP darf den Betrag von 300'000 Franken pro Bett oder betreuter Person nicht übersteigen. Der Betrag ist jährlich anzupassen, die Anpassung basiert auf dem Index der Wohnbaupreise der Stadt Zürich, Stand April 2013, 101.8 Indexpunkte (Basis April 2010 = 100 Punkte).
 
-### Art. 16 Kommission für Betagten- und Behindertenbauten <a id="art-16"></a>
+### Art. 16 Zuständigkeit für den Zusicherungsentscheid <a id="art-16"></a>
 
-<sup>1</sup> Die regierungsrätliche Kommission für Behindertenbauten prüft und beurteilt die eingegangenen Gesuche und erstattet dem Regierungsrat Bericht und Antrag.
+<sup>1</sup> Die Kommission prüft und beurteilt die Gesuche, erstattet dem Regierungsrat Bericht und stellt Antrag.
 
-<sup>2</sup> Über Beitragsgesuche mit Gesamtkosten bis 100'000 Franken entscheidet die Kommission direkt.
+<sup>2</sup> Über Gesuche mit Gesamtkosten bis 100'000 Franken entscheidet die Kommission in eigener Kompetenz.
 
-### Art. 17 Beitragszusicherung <a id="art-17"></a>
+### Art. 17 Voraussetzungen <a id="art-17"></a>
 
-<sup>1</sup> Ein Kantonsbeitrag gemäss Artikel 39 Sozialhilfegesetz wird durch den Regierungsrat zugesichert, wenn das Projekt den gestellten Anforderungen entspricht und die Aufwendungen angemessen sind sowie wenn bei einem Liegenschaftenerwerb die Voraussetzungen nach Artikel 9 Absatz 3 erfüllt sind.
+<sup>1</sup> Der Regierungsrat sichert den Beitrag gemäss Artikel 39 SHG zu, wenn das Projekt den gestellten Anforderungen entspricht und die Aufwendungen angemessen sind sowie wenn ein Liegenschaftenerwerb die Voraussetzungen nach Artikel 9 Absatz 3 erfüllt.
 
-<sup>2</sup> Die Zusicherung der Beiträge erfolgt unter Vorbehalt der endgültigen Abrechnung durch das Departement Volkswirtschaft und Inneres und unter Vorbehalt der gemäss Budget verfügbaren Mittel.
+<sup>2</sup> Die Zusicherung des Beitrags erfolgt unter Vorbehalt der endgültigen Abrechnung durch das Departement und unter Vorbehalt genügender Mittel gemäss Budget.
 
-<sup>3</sup> Die Zusicherung von Kantonsbeiträgen kann mit Bedingungen und Auflagen verknüpft werden. Auflagen können sein:
+<sup>3</sup> Die Zusicherung von Beiträgen kann insbesondere mit folgenden Auflagen verknüpft werden:
 
-- a. Bei grösseren Bauvorhaben müssen in der Regel je ein Vertreter des Departements Bau und Umwelt und des Departements Volkswirtschaft und Inneres als Berater der Baukommission beigezogen werden. Der Entscheid, beratend tätig zu werden, liegt bei den Departementen.
-- b. Sofern das Departement Volkswirtschaft und Inneres und/oder das Departement Bau und Umwelt eine Beratung als erforderlich erachten, sind jeweils sämtliche Unterlagen, welche die Mitglieder der Baukommission erhalten (z. B. Sitzungseinladungen, Protokolle), den erwähnten beiden Departementen zuzustellen.
+- a. Bei grösseren Bauvorhaben muss die Baukommission in der Regel je eine Vertretung des Departements Volkswirtschaft und Inneres und des Departements Bau und Umwelt als Beratung beiziehen. Die Departemente entscheiden über die Ausübung des Beratungsrechts.
+- b. Wenn die Departemente Beratung anordnen, sind ihnen alle aktuellen Unterlagen der Mitglieder der Baukommission zuzustellen, insbesondere Sitzungseinladungen und Protokolle.
 
 ## 5. Beitragsauszahlung
 
 ### Art. 18 Abrechnung von Bauten <a id="art-18"></a>
 
-<sup>1</sup> Nach Ausführung des Projektes bzw. nach dem grundbuchlichen Vollzug des Liegenschaftenerwerbs (Art. 9 Abs. 3) ist eine detaillierte Abrechnung mit folgenden Unterlagen dem Departement Volkswirtschaft und Inneres einzureichen:
+<sup>1</sup> Nach Ausführung des Projektes und nach dem grundbuchlichen Vollzug des Liegenschaftenerwerbs (Art. 9 Abs. 3) ist dem Departement eine detaillierte Abrechnung mit folgenden Unterlagen einzureichen:
 
-- a. genehmigte und revidierte Bauabrechnung gemäss BKP der Schweizerischen Zentralstelle für Baurationalisierung, dreistellig gegliedert;
+- a. genehmigte und revidierte, dreistellig gegliederte Bauabrechnung gemäss BKP;
 - b. quittierte, gemäss BKP geordnete Rechnungsbelege;
 - c. Ausführungspläne, sofern diese von den Projektplänen abweichen.
 
 <sup>2</sup> Das Departement Bau und Umwelt prüft die Unterlagen und legt die anrechenbaren Kosten fest.
 
-<sup>3</sup> Aufgrund der ausgewiesenen anrechenbaren Kosten wird der Beitrag wie folgt endgültig festgesetzt:
+<sup>3</sup> Aufgrund der ausgewiesenen anrechenbaren Kosten wird der Beitrag endgültig festgesetzt:
 
-- a. falls die Bauabrechnung den zugesicherten Betrag nicht übersteigt, entscheidet direkt das Departement Volkswirtschaft und Inneres;
-- b. falls die Bauabrechnung den zugesicherten Betrag übersteigt, entscheidet die regierungsrätliche Kommission für Behindertenbauten über einen allfälligen zusätzlichen Beitrag; Artikel 16 gilt analog.
+- a. durch das Departement Volkswirtschaft und Inneres, falls der Beitrag gemäss Bauabrechnung den zugesicherten Betrag nicht übersteigt;
+- b. durch die Kommission, falls der Beitrag gemäss Bauabrechnung den zugesicherten Betrag übersteigt; für den Entscheid über einen allfälligen zusätzlichen Beitrag gilt Artikel 16 sinngemäss.
 
 <sup>4</sup> Für Beiträge an den Erwerb von Liegenschaften gilt Vorstehendes sinngemäss.
 
 ### Art. 19 Abrechnung von Einrichtungsbeiträgen <a id="art-19"></a>
 
-<sup>1</sup> Nach erfolgter Anschaffung sind dem Departement Volkswirtschaft und Inneres eine Abrechnung samt quittierten Abrechnungsbelegen zuzustellen. Artikel 18 Absätze 2 und 3 sind sinngemäss anwendbar.
+<sup>1</sup> Nach der Anschaffung ist dem Departement eine Abrechnung samt quittierten Belegen zuzustellen. Artikel 18 Absätze 2 und 3 sind sinngemäss anwendbar.
 
 ### Art. 20 Bauteuerung <a id="art-20"></a>
 
-<sup>1</sup> Die in der Zeit zwischen dem der Kostenberechnung zugrunde gelegten Preisstand und dem Baubeginn eingetretene Teuerung wird gemäss Zürcher Baukostenindex berücksichtigt.
+<sup>1</sup> Die Teuerung seit dem Preisstand der Kostenberechnung wird gemäss Index der Wohnbaupreise der Stadt Zürich berücksichtigt.
 
 ### Art. 21 Projektänderungen <a id="art-21"></a>
 
-<sup>1</sup> An die Kosten für zusätzliche, im genehmigten Projekt nicht vorgesehene grössere Arbeiten und Einrichtungen, kann ein Kantonsbeitrag nur ausgerichtet werden, wenn das in den Artikeln 8 ff. vorgesehene Gesuchsprozedere eingehalten wird.
+<sup>1</sup> Für Beiträge an die Kosten nicht vorgesehener grösserer Arbeiten und Einrichtungen ist zusätzlich ein weiteres Gesuch gemäss Artikel 8 ff. zu stellen.
 
-<sup>2</sup> Desgleichen sind Überschreitungen des Kostenvoranschlages um mehr als 10 Prozent mit entsprechender Begründung frühzeitig dem Departement Volkswirtschaft und Inneres zu melden, ansonsten die Mehrkosten nicht mehr als beitragsberechtigt anerkannt werden können.
+<sup>2</sup> Überschreitungen des Kostenvoranschlages um mehr als 10 Prozent sind dem Departement frühzeitig zu melden und zu begründen, ansonsten die Mehrkosten nicht als beitragsberechtigt anerkannt werden.
 
 ### Art. 22 Akontozahlungen <a id="art-22"></a>
 
-<sup>1</sup> Akontozahlungen können vom Departement Volkswirtschaft und Inneres auf Gesuch hin entsprechend dem jeweiligen durch den bauleitenden Architekten zu bestätigenden Wert der ausgeführten Arbeiten und der angeschafften Einrichtungen gewährt werden.
+<sup>1</sup> Das Departement gewährt auf Gesuch hin Akontozahlungen entsprechend dem jeweiligen durch die Bauleitung zu bestätigenden Wert der ausgeführten Arbeiten und der angeschafften Einrichtungen.
 
-<sup>2</sup> Akontozahlungen unter 50'000 Franken werden keine ausgerichtet.
+<sup>2</sup> Akontozahlungen unter 50'000 Franken werden nicht ausgerichtet.
 
 ### Art. 23 … <a id="art-23"></a>
 
 ### Art. 24 Rückerstattung der Beiträge <a id="art-24"></a>
 
-<sup>1</sup> Werden Bauten, für die Beiträge ausgerichtet wurden, vor Ablauf von 25 Jahren seit der Schlusszahlung ihrer Zweckbestimmung entfremdet oder auf einen nicht gemeinnützigen Rechtsträger übertragen, so sind die Beiträge vollumfänglich zurückzuerstatten.
+<sup>1</sup> Werden geförderte Bauten vor Ablauf von 25 Jahren seit der Schlusszahlung zweckentfremdet oder auf eine nicht gemeinnützige Trägerschaft übertragen, sind die Beiträge vollumfänglich zurückzuerstatten.
 
-<sup>2</sup> Die Rückforderung ist vom Departement Volkswirtschaft und Inneres binnen einer Frist von fünf Jahren seit der Entfremdung geltend zu machen.
+<sup>2</sup> Die Rückforderung ist vom Departement binnen fünf Jahren seit der Zweckentfremdung geltend zu machen.
 
-<sup>3</sup> Bei privaten Trägerschaften kann der Kantonsbeitrag grundpfandrechtlich gesichert werden.
+<sup>3</sup> Gegenüber privaten Trägerschaften kann der Beitrag grundpfandrechtlich gesichert werden.
 
 ## 6. Schluss- und Übergangsbestimmungen
 
 ### Art. 25 Rechtsschutz <a id="art-25"></a>
 
-<sup>1</sup> Entscheide der regierungsrätlichen Kommission für Behindertenbauten gemäss Artikel 16 Absatz 2 unterliegen der Beschwerde an den Regierungsrat. Im Übrigen richtet sich der Rechtsschutz gegen Verfügungen der beteiligten Organe, Behörden und Amtsstellen nach dem Verwaltungsrechtspflegegesetz[^art_25-1].
+<sup>1</sup> Entscheide der Kommission gemäss Artikel 16 Absatz 2 unterliegen der Beschwerde an den Regierungsrat. Im Übrigen richtet sich der Rechtsschutz gegen Verfügungen der beteiligten Organe, Behörden und Amtsstellen nach dem Verwaltungsrechtspflegegesetz[^art_25-1].
 
 [^art_25-1]: GS [III G/1](https://gesetze.gl.ch/data/III-G.1/de)
 
