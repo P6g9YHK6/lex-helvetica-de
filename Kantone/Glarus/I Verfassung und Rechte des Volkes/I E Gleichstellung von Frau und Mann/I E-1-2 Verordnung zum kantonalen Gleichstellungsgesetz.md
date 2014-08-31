@@ -3,7 +3,7 @@ canton: "GL"
 nr: "I E/1/2"
 title: "Verordnung zum kantonalen Gleichstellungsgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/I-E.1.2"
-version_date: "2014-06-25"
+version_date: "2014-09-01"
 type: "Dekret"
 adopted: "1996-06-26"
 in_force_since: "1996-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum kantonalen Gleichstellungsgesetz
 
-Vom 26.06.1996 (Stand 25.06.2014)
+Vom 26.06.1996 (Stand 01.09.2014)
 
 Der Landrat,
 
@@ -24,7 +24,7 @@ verordnet:
 
 ## 1. Gleichstellungskommission
 
-### Art. 1 Aufgaben <a id="art-1"></a>
+### Art. 1 Beratungstätigkeit; Berichterstattung <a id="art-1"></a>
 
 <sup>1</sup> Im Rahmen ihrer beratenden Tätigkeit obliegen der Gleichstellungskommission namentlich:
 
@@ -32,7 +32,7 @@ verordnet:
 - b. die Unterbreitung von Vorschlägen für die angemessene Frauenvertretung in ausserparlamentarischen, verwaltungsexternen Kommissionen sowie
 - c. die selbstständige Ausarbeitung von Vorschlägen zur tatsächlichen Gleichstellung von Frau und Mann.
 
-<sup>2</sup> Vorbehalten bleiben spezielle Aufgaben gemäss Artikel 3 Absatz 2 des Gesetzes.
+<sup>2</sup> …
 
 <sup>3</sup> Die Gleichstellungskommission erstattet dem Landrat jeweils auf das Ende einer Amtsperiode Bericht über ihre Tätigkeit.
 
@@ -52,13 +52,11 @@ verordnet:
 
 ### Art. 4 Entschädigung; Budget <a id="art-4"></a>
 
-<sup>1</sup> Die Entschädigung der Gleichstellungskommission richtet sich nach dem Beschluss über die Taggelder und Reiseentschädigungen für Behörden und Kommissionsmitglieder[^art_4-1].
+<sup>1</sup> Die Entschädigung der Gleichstellungskommission richtet sich nach der Lohnverordnung.
 
-<sup>2</sup> Die Gleichstellungskommission kann bei besonders aufwändigen Vorhaben spezielle Entschädigungen beantragen. Darüber entscheidet der Regierungsrat im Rahmen seiner verfassungsmässigen Ausgabenkompetenz.
+<sup>2</sup> …
 
 <sup>3</sup> Die Gleichstellungskommission unterbreitet dem Regierungsrat aufgrund jährlicher Tätigkeitsprogramme rechtzeitig ein Jahresbudget für die voraussichtlichen Entschädigungskosten.
-
-[^art_4-1]: GS [II C/1/2 (nun Vollzugsverordnung zur Lohnverordnung)](https://gesetze.gl.ch/data/II-C.1.2-(nun-Vollzugsverordnung-zur-Lohnverordnung)/de)
 
 ### Art. 5 Vorläufige Befristung der Tätigkeit <a id="art-5"></a>
 
@@ -74,7 +72,7 @@ verordnet:
 
 ### Art. 7 Entschädigung <a id="art-7"></a>
 
-<sup>1</sup> Die Entschädigung der Schlichtungsstelle richtet sich nach dem Beschluss über die Taggelder und Reiseentschädigungen für Behörden- und Kommissionsmitglieder.
+<sup>1</sup> Die Entschädigung der Schlichtungsstelle richtet sich nach der Lohnverordnung.
 
 ## 3. Schlussbestimmungen
 
