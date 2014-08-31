@@ -1,24 +1,30 @@
 ---
 canton: "GL"
 nr: "VIII D/6/2/1"
-title: "Kantonaler Gebührentarif zum Arbeitsvermittlungsgesetz"
+title: "Verordnung über die Gebühren zum Arbeitsvermittlungsgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.6.2.1"
-version_date: "2003-04-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "1991-12-23"
 in_force_since: "2003-04-01"
 source_format: "lexwork"
 ---
 
-# Kantonaler Gebührentarif zum Arbeitsvermittlungsgesetz
+# Verordnung über die Gebühren zum Arbeitsvermittlungsgesetz
 
-Vom 23.12.1991 (Stand 01.04.2003)
+Vom 23.12.1991 (Stand 01.09.2014)
 
-(Erlassen vom Regierungsrat am 23. Dezember 1991)
+Der Regierungsrat,
+
+gestützt auf Artikel 99 Absatz 1 Buchstabe b der Kantonsverfassung[^preamble-1],
+
+verordnet:
+
+[^preamble-1]: GS [I A/1/1](https://gesetze.gl.ch/data/I-A.1.1/de)
 
 ## Art. 1 <a id="art-1"></a>
 
-<sup>1</sup> Für Verfügungen, welche vom Kantonalen Arbeitsamt aufgrund des Bundesgesetzes über die Arbeitsvermittlung und den Personalverleih erlassen werden, werden gemäss bundesrätlicher Verordnung vom 16. Januar 1991 über Gebühren, Provisionen und Kautionen im Bereich des Arbeitsvermittlungsgesetzes folgende Gebühren erhoben:
+<sup>1</sup> Das Arbeitsamt erhebt für Verfügungen, welche aufgrund des Bundesgesetzes über die Arbeitsvermittlung und den Personalverleih erlassen werden, Gebühren gemäss der bundesrätlichen Verordnung vom 16. Januar 1991 über Gebühren, Provisionen und Kautionen im Bereich des Arbeitsvermittlungsgesetzes:
 
 - a. Bewilligung Vermittler (neue Betriebe) · 850 Franken
 - b. Bewilligung Vermittler (bestehende Betriebe) · 500 Franken
@@ -35,17 +41,11 @@ Vom 23.12.1991 (Stand 01.04.2003)
 
 ## Art. 3 <a id="art-3"></a>
 
-<sup>1</sup> Die Gebühren fliessen in die Staatskasse.
-
 ## Art. 4 <a id="art-4"></a>
-
-<sup>1</sup> Erhebt das Bundesamt für Industrie, Gewerbe und Arbeit[^art_4-1] eine Gebühr, so entfällt die kantonale Gebühr.
-
-[^art_4-1]: Nun Staatssekretariat für Wirtschaft (Seco)
 
 ## Art. 5 <a id="art-5"></a>
 
-<sup>1</sup> Dieser Gebührentarif tritt am 1. Januar 1992 in Kraft.
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 1992 in Kraft.
 
 SBE V/2 97
 
@@ -55,3 +55,9 @@ SBE V/2 97
 |---|---|---|---|---|
 | 23.12.1991 | 01.01.1992 | Erlass | Erstfassung | SBE V/2 97 |
 | 01.04.2003 | 01.04.2003 | Art. 1 | totalrevidiert | SBE VIII/7 402 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Ingress | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 1 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 3 Abs. 1 | aufgehoben | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 4 Abs. 1 | aufgehoben | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 26 |
