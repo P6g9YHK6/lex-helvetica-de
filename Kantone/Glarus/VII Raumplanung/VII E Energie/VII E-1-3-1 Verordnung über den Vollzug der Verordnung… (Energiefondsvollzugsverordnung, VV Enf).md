@@ -4,16 +4,16 @@ nr: "VII E/1/3/1"
 title: "Verordnung über den Vollzug der Verordnung über den Energiefonds"
 short: "Energiefondsvollzugsverordnung, VV Enf"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-E.1.3.1"
-version_date: "2014-08-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "2018-03-06"
 in_force_since: "2011-01-01"
 source_format: "lexwork"
 ---
 
-# Vollzugsverordnung über den Energiefonds
+# Verordnung über den Vollzug der Verordnung über den Energiefonds
 
-Vom 21.12.2010 (Stand 01.08.2014)
+Vom 21.12.2010 (Stand 01.09.2014)
 
 Der Regierungsrat,
 

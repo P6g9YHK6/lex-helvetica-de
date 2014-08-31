@@ -3,22 +3,22 @@ canton: "GL"
 nr: "IV G/1/4"
 title: "Verordnung über den Fonds für Natur- und Landschaftsschutz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-G.1.4"
-version_date: "2009-01-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "2009-05-05"
 in_force_since: "2009-01-01"
 source_format: "lexwork"
 ---
 
-# Reglement über den Fonds für Natur- und Landschaftsschutz
+# Verordnung über den Fonds für Natur- und Landschaftsschutz
 
-Vom 05.05.2009 (Stand 01.01.2009)
+Vom 05.05.2009 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 16 Absatz 2 des Gesetzes vom 2. Mai 1971 über den Natur- und Heimatschutz,[^preamble-1]
+gestützt auf Artikel 16 Absatz 2 des Gesetzes vom 2. Mai 1971 über den Natur- und Heimatschutz[^preamble-1],
 
-beschliesst:
+verordnet:
 
 [^preamble-1]: GS [IV G/1/1](https://gesetze.gl.ch/data/IV-G.1.1/de)
 
@@ -52,6 +52,6 @@ beschliesst:
 
 ## Art. 7 Inkrafttreten <a id="art-7"></a>
 
-<sup>1</sup> Dieses Reglement tritt am 1. Januar 2009 in Kraft.
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
 SBE XI/3 240
