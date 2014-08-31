@@ -1,9 +1,9 @@
 ---
 canton: "GL"
 nr: "VI C/2/4/1"
-title: "Vollzugsverordnung zur Wehrpflichtersatzabgabe"
+title: "Verordnung über den Vollzug der Vorschiften zur Wehrpflichtersatzabgabe"
 link: "https://www.lexfind.ch/fe/de/tol/7432"
-version_date: "2006-05-07"
+version_date: "2014-09-01"
 type: "Verordnung"
 in_force_since: "2006-05-07"
 source_format: "pdf"
@@ -11,18 +11,18 @@ source_format: "pdf"
 
 # VI C/2/4/1
 
-## Vollzugsverordnung zur Wehrpflichtersatzabgabe
+## Verordnung über den Vollzug der Vorschiften zur Wehrpflichtersatzabgabe *
 
-Vom 21. März 2006 (Stand 7. Mai 2006)
+Vom 21. März 2006 (Stand 1. September 2014)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^vollzugsverordnung_zur_wehrpflichtersatz-1], die Artikel 22 und 44 des Bundesgesetzes vom 12. Juni 1959 über die Wehrpflichtersatzabgabe (WPEG) und die Einführungsverordnung vom 22. Januar 1997 zum Bundesgesetz über die Wehrpflichtersatzabgabe (Einführungsverordnung)[^vollzugsverordnung_zur_wehrpflichtersatz-2],
+gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^verordnung_über_den_vollzug_der_vorschif-1], die Artikel 22 und 44 des Bundesgesetzes vom 12. Juni 1959 über die Wehrpflichtersatzabgabe (WPEG) und die Einführungsverordnung vom 22. Januar 1997 zum Bundesgesetz über die Wehrpflichtersatzabgabe (Einführungsverordnung)[^verordnung_über_den_vollzug_der_vorschif-2],
 
 verordnet:
 
-[^vollzugsverordnung_zur_wehrpflichtersatz-1]: GS I A/1/1
-[^vollzugsverordnung_zur_wehrpflichtersatz-2]: GS VI C/2/4 SBE IX/7 364
+[^verordnung_über_den_vollzug_der_vorschif-1]: GS I A/1/1
+[^verordnung_über_den_vollzug_der_vorschif-2]: GS VI C/2/4 SBE IX/7 364
 
 ### Art. 1 Departement für Sicherheit und Justiz <a id="art-1"></a>
 
@@ -36,7 +36,7 @@ verordnet:
 
 <sup>3</sup> Es ist Bezugsbehörde für ersatzpflichtige Auslandurlauber.
 
-<sup>4</sup> Es erlässt Strafverfügungen nach Massgabe von Artikel 44 WPEG.
+<sup>4</sup> Es erlässt Strafverfügungen nach Massgabe von Artikel 44 WPEG.
 
 ### Art. 3 Sektionschefs <a id="art-3"></a>
 
@@ -48,12 +48,28 @@ verordnet:
 
 ### Art. 4 Stundungs- und Erlassgesuche <a id="art-4"></a>
 
-<sup>1</sup> Stundungs- und Erlassgesuche im Sinne von Artikel 37 Absatz 2 WPEG sind beim zuständigen Sektionschef einzureichen. Dieser leitet sie nach Abklärung der persönlichen und finanziellen Verhältnisse mit Bericht und Antrag an das Kreiskommando weiter.
+<sup>1</sup> Stundungs- und Erlassgesuche im Sinne von Artikel 37 Absatz 2 WPEG sind beim zuständigen Sektionschef einzureichen. Dieser leitet sie nach Abklärung der persönlichen und finanziellen Verhältnisse mit Bericht und Antrag an das Kreiskommando weiter.
 
 ### Art. 5 Mahngebühren <a id="art-5"></a>
 
-<sup>1</sup> Für die zweite Mahnung von Ersatzpflichtigen im Zahlungsverzug wird eine Gebühr von 50 Franken erhoben.
+<sup>1</sup> Für die zweite Mahnung von Ersatzpflichtigen im Zahlungsverzug wird eine Gebühr von 50 Franken erhoben.
 
 ### Art. 6 Inkrafttreten <a id="art-6"></a>
 
 <sup>1</sup> Diese Verordnung tritt nach der Landsgemeinde 2006 sofort in Kraft.
+
+## VI C/2/4/1
+
+Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 27 |
+
+## VI C/2/4/1
+
+Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 27 |

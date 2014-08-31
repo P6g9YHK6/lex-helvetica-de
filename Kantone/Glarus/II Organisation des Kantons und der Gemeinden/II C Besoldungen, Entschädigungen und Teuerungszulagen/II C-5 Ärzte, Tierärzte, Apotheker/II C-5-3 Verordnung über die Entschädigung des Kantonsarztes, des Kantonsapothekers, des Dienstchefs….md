@@ -1,9 +1,9 @@
 ---
 canton: "GL"
 nr: "II C/5/3"
-title: "Beschluss über die Entschädigung des Kantonsarztes, des Kantonsapothekers, des Dienstchefs des Koordinierten Sanitätsdienstes und der Bezirksärzte"
+title: "Verordnung über die Entschädigung des Kantonsarztes, des Kantonsapothekers, des Dienstchefs des Koordinierten Sanitätsdienstes und der Bezirksärzte"
 link: "https://www.lexfind.ch/fe/de/tol/6725"
-version_date: "2012-01-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 in_force_since: "1997-01-01"
 source_format: "pdf"
@@ -11,9 +11,9 @@ source_format: "pdf"
 
 # II C/5/3
 
-## Beschluss über die Entschädigung des Kantonsarztes, des Kantonsapothekers, des Dienstchefs des Koordinierten Sanitätsdienstes und der Bezirksärzte
+## Verordnung über die Entschädigung des Kantonsarztes, des Kantonsapothekers, des Dienstchefs des Koordinierten Sanitätsdienstes und der Bezirksärzte *
 
-Vom 6. September 2011 (Stand 1. Januar 2012)
+Vom 6. September 2011 (Stand 1. September 2014)
 
 (Erlassen vom Regierungsrat am 6. September 2011)
 
@@ -39,6 +39,24 @@ Vom 6. September 2011 (Stand 1. Januar 2012)
 
 ### Art. 5 Inkrafttreten, Aufhebung bisherigen Rechts <a id="art-5"></a>
 
-<sup>1</sup> Dieser Beschluss tritt am 1. Januar 2012 in Kraft.
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2012 in Kraft. *
 
 <sup>2</sup> Der Beschluss vom 24. August 2010 über die Entschädigung des Kantonsarztes, des Kantonsapothekers, des Dienstchefs des Koordinierten Sanitätsdienstes und der Bezirksärzte wird damit aufgehoben.
+
+## II C/5/3
+
+Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.09.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 23 |
+
+## II C/5/3
+
+Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
+| Art. 5 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
