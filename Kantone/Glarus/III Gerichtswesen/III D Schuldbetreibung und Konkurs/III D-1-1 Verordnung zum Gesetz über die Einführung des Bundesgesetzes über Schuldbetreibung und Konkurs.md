@@ -3,7 +3,7 @@ canton: "GL"
 nr: "III D/1/1"
 title: "Verordnung zum Gesetz über die Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-D.1.1"
-version_date: "2006-05-07"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-03-21"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum Gesetz über die Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs
 
-Vom 21.03.2006 (Stand 07.05.2006)
+Vom 21.03.2006 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -25,13 +25,23 @@ verordnet:
 
 ## Art. 1 Departement Sicherheit und Justiz <a id="art-1"></a>
 
-<sup>1</sup> Dem Departement Sicherheit und Justiz obliegt die Führung des Betreibungs- und Konkursamtes und die Aufsicht über dasselbe gemäss den Artikeln 4 Absatz 1 und 9 EG SchKG.
+<sup>1</sup> Das Departement Sicherheit und Justiz ist das zuständige Departement in SchKG-Sachen.
+
+<sup>2</sup> Es führt Disziplinarverfahren gegen Mitarbeitende des Betreibungs- und Konkursamtes und entscheidet über Disziplinarmassnahmen.
+
+## Art. 1a Aufsicht <a id="art-1a"></a>
+
+<sup>1</sup> Die Hauptabteilung Justiz hat die administrative, fachliche und organisatorische Aufsicht über das Betreibungs- und Konkursamt wahrzunehmen, soweit Aufsichtskompetenzen nicht anderen Behörden übertragen sind.
+
+<sup>2</sup> Sie überprüft insbesondere die Geschäftsführung des Betreibungs- und Konkursamtes mittels Inspektionen und beurteilt aufsichtsrechtliche Anzeigen.
+
+<sup>3</sup> Die administrative Aufsichtsbehörde und das Kantonsgerichtspräsidium koordinieren ihre Tätigkeiten und übermitteln einander jeweils ihre Entscheide.
 
 ## Art. 2 Rechnungsführung des Betreibungs- und Konkursamtes <a id="art-2"></a>
 
 <sup>1</sup> Das Betreibungs- und Konkursamt besorgt seine Rechnungsführung selbst.
 
-<sup>2</sup> Die Rechnungsführung ist jährlich durch eine geeignete externe Revisionsstelle zu prüfen, welche vom Departement Sicherheit und Justiz bestimmt wird.
+<sup>2</sup> Die Rechnungsführung ist jährlich durch die Finanzkontrolle des Kantons zu prüfen; sie erstellt einen Bericht zuhanden der kantonalen administrativen Aufsichtsbehörde.
 
 ## Art. 3 Inkrafttreten <a id="art-3"></a>
 
@@ -44,3 +54,7 @@ SBE IX/7 343
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 21.03.2006 | 07.05.2006 | Erlass | Erstfassung | SBE IX/7 343 |
+| 03.07.2014 | 01.09.2014 | Art. 1 Abs. 1 | geändert | SBE 2014 57 |
+| 03.07.2014 | 01.09.2014 | Art. 1 Abs. 2 | eingefügt | SBE 2014 57 |
+| 03.07.2014 | 01.09.2014 | Art. 1a | eingefügt | SBE 2014 57 |
+| 03.07.2014 | 01.09.2014 | Art. 2 Abs. 2 | geändert | SBE 2014 57 |
