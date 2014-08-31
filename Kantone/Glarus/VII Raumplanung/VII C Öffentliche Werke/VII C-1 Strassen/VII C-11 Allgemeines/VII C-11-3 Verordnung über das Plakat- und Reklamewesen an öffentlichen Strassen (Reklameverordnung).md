@@ -4,7 +4,7 @@ nr: "VII C/11/3"
 title: "Verordnung über das Plakat- und Reklamewesen an öffentlichen Strassen"
 short: "Reklameverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-C.11.3"
-version_date: "2006-05-07"
+version_date: "2014-09-01"
 type: "Dekret"
 adopted: "1981-04-22"
 in_force_since: "2003-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Reklameverordnung)
 
-Vom 22.04.1981 (Stand 07.05.2006)
+Vom 22.04.1981 (Stand 01.09.2014)
 
 Der Landrat,
 
@@ -47,7 +47,7 @@ verordnet:
 
 <sup>2</sup> Für Reklamen an Kantonsstrassen ist zusätzlich eine Bewilligung der zuständigen kantonalen Verwaltungsbehörde und für Reklamen in oder an geschützten und schützenswerten Objekten bzw. in deren Umgebung die Bewilligung einer mit dem Heimatschutz befassten kantonalen Verwaltungsbehörde erforderlich.
 
-<sup>3</sup> Bewilligungen für Reklamen an Motorfahrzeugen erteilt die zuständige kantonale Verwaltungsbehörde; sie sind nur gültig, solange das Fahrzeug für den Verkehr zugelassen und gelöst ist.
+<sup>3</sup> Bewilligungen für Reklamen an Motorfahrzeugen und Anhängern erteilt die zuständige kantonale Verwaltungsbehörde; sie sind nur gültig, solange das Fahrzeug für den Verkehr zugelassen und gelöst ist.
 
 <sup>4</sup> Für die Ausstellung von Bewilligungen können Gebühren bis höchstens 500 Franken erhoben werden.
 
@@ -99,3 +99,4 @@ SBE II/1 27
 | 15.02.2006 | 07.05.2006 | Art. 5 | aufgehoben | SBE IX/6 304 |
 | 15.02.2006 | 07.05.2006 | Art. 7 | totalrevidiert | SBE IX/6 304 |
 | 15.02.2006 | 07.05.2006 | Art. 9 | totalrevidiert | SBE IX/6 304 |
+| 25.06.2014 | 01.09.2014 | Art. 4 Abs. 3 | geändert | SBE 2014 53 |
