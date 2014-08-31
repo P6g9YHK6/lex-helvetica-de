@@ -4,7 +4,7 @@ nr: "III G/1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 short: "Verwaltungsrechtspflegegesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-G.1"
-version_date: "2013-01-01"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "1986-05-04"
 in_force_since: "2004-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Verwaltungsrechtspflegegesetz)
 
-Vom 04.05.1986 (Stand 01.01.2013)
+Vom 04.05.1986 (Stand 01.09.2014)
 
 Die Landsgemeinde,
 
@@ -250,7 +250,7 @@ beschliesst:
 - b. den Geschäftsgang stören oder verfahrensleitende Anordnungen missachten;
 - c. trotz gehöriger Vorladung ohne ausreichende Entschuldigung zu einer Verhandlung nicht oder verspätet erscheinen.
 
-<sup>2</sup> Vorbehalten bleibt die Anordnung einer Strafe wegen Ungehorsams nach Artikel 292 des Strafgesetzbuches.
+<sup>2</sup> Vorbehalten bleibt die Androhung einer Strafe wegen Ungehorsams nach Artikel 292 des Strafgesetzbuches.
 
 ##### Art. 27 Polizeiliche Zuführung <a id="art-27"></a>
 
@@ -288,7 +288,9 @@ beschliesst:
 
 <sup>2</sup> Wenn der Empfänger ausserhalb des Kantons seinen Wohnsitz, Sitz oder regelmässigen Aufenthalt hat, kann die Behörde die am Ort zuständige Instanz ersuchen, die Zustellung vorzunehmen.
 
-<sup>3</sup> Parteien mit Wohnsitz, Sitz oder regelmässigem Aufenthalt im Ausland müssen auf Verlangen der Behörde im Kanton ein Zustelldomizil bezeichnen. Leistet eine Partei dieser Aufforderung nicht Folge, können die Zustellungen unterbleiben oder durch öffentliche Bekanntmachung erfolgen.
+<sup>3</sup> Parteien mit Wohnsitz, Sitz oder regelmässigem Aufenthalt im Ausland müssen auf Verlangen der Behörde in der Schweiz ein Zustelldomizil bezeichnen. Leistet eine Partei dieser Aufforderung nicht Folge, können die Zustellungen unterbleiben oder durch öffentliche Bekanntmachung erfolgen.
+
+<sup>3a</sup> Sind an einem Verfahren mehrere Parteien beteiligt, die eine gemeinsame Eingabe oder inhaltlich gleiche Eingaben eingereicht haben, kann die Behörde sie verpflichten, ein gemeinsames Zustelldomizil oder einen gemeinsamen Vertreter zu bezeichnen. Leisten die Beteiligten dieser Aufforderung nicht Folge, kann die Verwaltungsbehörde entweder ein Zustelldomizil bezeichnen oder einen Vertreter bestimmen.
 
 <sup>4</sup> Der Empfänger muss auf Verlangen den Empfang bestätigen.
 
@@ -572,7 +574,7 @@ beschliesst:
 
 <sup>1</sup> Die Parteien können Tatsachen vorbringen, Beweismittel anbieten und sich zur Rechtslage äussern.
 
-<sup>2</sup> Die Behörde muss alle erheblichen und rechtzeitigen Vorbringen der Parteien zum Sachverhalt und zur Rechtslage würdigen sowie die ihr angebotenen Beweise annehmen, wenn diese zur Abklärung des Sachverhalts tauglich und erheblich sind. Verspätete Vorbringen, die ausschlaggebend erscheinen, sind soweit möglich noch zu berücksichtigen.
+<sup>2</sup> Die Behörde muss alle erheblichen und rechtzeitigen Vorbringen der Parteien zum Sachverhalt und zur Rechtslage würdigen sowie die ihr angebotenen Beweise annehmen, wenn diese zur Abklärung des Sachverhalts tauglich und erheblich sind.
 
 <sup>3</sup> Haben die Parteien Anträge und Erklärungen versehentlich oder aus Unkenntnis unrichtig vorgebracht oder unterlassen, so gibt ihnen die Behörde Gelegenheit zur Verbesserung.
 
@@ -723,7 +725,7 @@ beschliesst:
 
 <sup>1</sup> Die Einsprache verpflichtet die erstinstanzlich tätige Behörde, ihren angefochtenen Entscheid umfassend zu überprüfen und über die Sache nochmals zu entscheiden.
 
-<sup>2</sup> Die Einsprache ist dort zulässig, wo sie durch kantonales Recht vorgesehen ist.
+<sup>2</sup> Die Einsprache ist dort zulässig, wo sie nach besonderer gesetzlicher Vorschrift vorgesehen ist.
 
 <sup>3</sup> In diesem Fall muss der Entscheid auf das Recht zur Einsprache hinweisen sowie darauf, dass die Einsprache Voraussetzung für das Beschwerdeverfahren ist.
 
@@ -801,7 +803,7 @@ beschliesst:
 
 #### Art. 90 Stillstand der Fristen <a id="art-90"></a>
 
-<sup>1</sup> Im Beschwerdeverfahren vor dem Regierungsrat und vor den Departementen sowie in den Verfahren vor Verwaltungsgericht und den verwaltungsunabhängigen Rekurskommissionen stehen die durch Gesetz bestimmten oder durch die Behördenangesetzten Fristen still:
+<sup>1</sup> Im Beschwerdeverfahren vor dem Regierungsrat und vor den Departementen sowie in den Verfahren vor Verwaltungsgericht und den verwaltungsunabhängigen Rekurskommissionen stehen die durch Gesetz bestimmten oder durch die Behörden angesetzten Fristen still:
 
 - a. vom siebten Tag vor Ostern bis und mit dem siebten Tag nach Ostern;
 - b. vom 15. Juli bis und mit 15. August;
@@ -819,7 +821,7 @@ beschliesst:
 - b. eine Begründung der Beschwerde und die Beweisanträge;
 - c. die Unterschrift der Partei oder ihres Vertreters.
 
-<sup>2</sup> Der angefochtene Entscheid ist genau zu bezeichnen oder beizulegen. Ebenso müssen die Beweismittel bezeichnet und soweit möglich schon beigelegt werden.
+<sup>2</sup> Der angefochtene Entscheid ist genau zu bezeichnen und beizulegen. Ebenso müssen die Beweismittel bezeichnet und soweit möglich schon beigelegt werden.
 
 <sup>3</sup> Genügt die Beschwerdeschrift den gesetzlichen Anforderungen nicht oder fehlt dem Rechtsbegehren oder der Begründung die notwendige Klarheit, so setzt die Beschwerdeinstanz eine kurze Frist zur Behebung der Mängel, unter der Androhung, dass sonst auf die Beschwerde nicht eingetreten oder diese aufgrund der vorliegenden Akten entschieden werde.
 
@@ -1098,7 +1100,7 @@ beschliesst:
 
 ##### Art. 122 <a id="art-122"></a>
 
-<sup>1</sup> Ist ein Entscheid unklar, unvollständig oder zweideutig oder stehen seine Bestimmungen untereinander oder mit den Entscheidungsgründen im Widerspruch oder enthält er Redaktions- oder Rechnungsfehler, so nimmt die entscheidende Behörde auf Antrag einer Partei die Erläuterung oder Berichtigung vor. Die anderen Parteien müssen nicht angehört werden.
+<sup>1</sup> Ist ein Entscheid unklar, unvollständig oder zweideutig oder stehen seine Bestimmungen untereinander oder mit den Entscheidungsgründen im Widerspruch oder enthält er Redaktions- oder Rechnungsfehler, so nimmt die entscheidende Behörde von Amtes wegen oder auf Antrag einer Partei die Erläuterung oder Berichtigung vor. Die anderen Parteien müssen nicht angehört werden.
 
 <sup>2</sup> Das Begehren um Erläuterung oder Berichtigung ist binnen 30 Tagen seit Eröffnung des Entscheides zu stellen.
 
@@ -1224,11 +1226,11 @@ beschliesst:
 
 #### Art. 135 Kostenpflicht von Behörden <a id="art-135"></a>
 
-<sup>1</sup> Bund und Kanton sind für ihre Behörden nicht kostenpflichtig, es sei denn, besondere Umstände rechtfertigen dies.
+<sup>1</sup> Der Kanton ist für seine Behörden nicht kostenpflichtig, es sei denn, besondere Umstände rechtfertigen dies.
 
 <sup>2</sup> Gemeinden und weitere öffentlich-rechtliche Körperschaften sowie Anstalten der Gemeinden sind gegenüber den kantonalen Behörden dann kostenpflichtig, wenn sie im Verfahren als Partei beteiligt und an der Angelegenheit wirtschaftlich interessiert sind.
 
-<sup>3</sup> Im Übrigen können die Rechtsmittelinstanzen den Gemeinden und anderen dem Kanton nachgeordneten Behörden amtliche Kosten auferlegen, wenn diesen grobe Verfahrensfehler und offensichtliche Rechtsverletzungen unterlaufen sind.
+<sup>3</sup> Im Übrigen können die Rechtsmittelinstanzen den Gemeinden und anderen dem Kanton nachgeordneten Behörden amtliche Kosten auferlegen, wenn diesen grobe Verfahrensfehler oder offensichtliche Rechtsverletzungen unterlaufen sind.
 
 #### Art. 135a Kostenlose Verfahren <a id="art-135a"></a>
 
@@ -1236,7 +1238,7 @@ beschliesst:
 
 - a. staatsrechtliche Streitigkeiten;
 - b. Streitigkeiten aus öffentlich-rechtlichem Arbeitsverhältnis bis zu einem Streitwert von 30 000 Franken;
-- c. Sozialversicherungssachen, soweit die Bundesgesetzgebung nichts anderes vorsieht;
+- c. …
 - d. Sozialhilfe und Gewährung der unentgeltlichen Rechtspflege und Rechtsvertretung;
 - e. Erläuterung oder Berichtigung von Entscheiden.
 
@@ -1385,3 +1387,13 @@ SBE III/1 32
 | 06.05.2012 | 01.01.2013 | Art. 107 Abs. 2, f. | geändert | SBE XII/4 280 |
 | 06.05.2012 | 01.01.2013 | Art. 107 Abs. 2, g. | eingefügt | SBE XII/4 280 |
 | 06.05.2012 | 01.01.2013 | Art. 21 Abs. 2, b. | geändert | SBE XII/4 282 |
+| 04.05.2014 | 01.09.2014 | Art. 26 Abs. 2 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 30 Abs. 3 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 30 Abs. 3a | eingefügt | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 65 Abs. 2 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 81 Abs. 2 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 91 Abs. 2 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 122 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 135 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 135 Abs. 3 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 135a Abs. 1, c. | aufgehoben | SBE 2014 41 |

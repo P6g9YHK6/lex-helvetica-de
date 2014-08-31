@@ -4,7 +4,7 @@ nr: "I C/21/2"
 title: "Einführungsgesetz zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister"
 short: "Einführungsgesetz zum Registerharmonisierungsgesetz, EG RHG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/I-C.21.2"
-version_date: "2009-05-03"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "2009-05-03"
 in_force_since: "1994-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Einführungsgesetz zum Registerharmonisierungsgesetz, EG RHG)
 
-Vom 03.05.2009 (Stand 03.05.2009)
+Vom 03.05.2009 (Stand 01.09.2014)
 
 Die Landsgemeinde
 
@@ -63,7 +63,7 @@ beschliesst:
 
 <sup>2</sup> Ebenfalls innerhalb von 14 Tagen haben Beherberger alle meldepflichtigen Gäste zu melden.
 
-<sup>3</sup> Die Leiter von Kollektivhaushalten haben jeweils per Monatsende alle meldepflichtigen Bewohner zu erheben und bis am 15. Tag des Folgemonats zu melden.
+<sup>3</sup> …
 
 <sup>4</sup> Die Meldepflicht Dritter ersetzt nicht die persönliche Meldepflicht nach Artikel 4.
 
@@ -117,11 +117,11 @@ beschliesst:
 
 ### Art. 14 Lieferung von Daten an Kanton <a id="art-14"></a>
 
-<sup>1</sup> Die Daten der Einwohnerregister werden durch die Einwohnerkontrollen dem Kanton unentgeltlich und elektronisch zur Verfügung gestellt.
+<sup>1</sup> Die Daten der Einwohnerregister werden durch die Einwohnerkontrollen dem Kanton ohne Anfrage unentgeltlich und elektronisch zur Verfügung gestellt.
 
 <sup>2</sup> Der Kanton kann die Personendaten sowie die Daten anderer amtlicher Personenregister für die Erfüllung seiner Verwaltungsaufgaben nutzen und hierzu eine zentrale elektronische Datenplattform errichten. Er kann auch Datenplattformen für bestimmte Register in Zusammenarbeit mit anderen Kantonen oder durch Dritte errichten und betreiben lassen.
 
-<sup>3</sup> Der Regierungsrat regelt die Einzelheiten, insbesondere welche Verwaltungsstellen den Zugriff auf die Daten der zentralen Datenplattform erhalten und regelt die Auswirkungen auf die Meldepflichten. Er kann auch den Gemeinden entsprechend Zugriff für die Erfüllung ihrer Verwaltungsaufgaben gewähren.
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten, insbesondere welche Verwaltungsstellen einen Online-Zugriff auf die Daten der zentralen Datenplattform erhalten, und regelt die Auswirkungen auf die Meldepflichten. Er kann auch den Gemeinden entsprechend Zugriff für die Erfüllung ihrer Verwaltungsaufgaben gewähren.
 
 ### Art. 15 Bekanntgabe von Daten <a id="art-15"></a>
 
@@ -159,15 +159,11 @@ beschliesst:
 
 ### Art. 20 <a id="art-20"></a>
 
-<sup>1</sup> Der Regierungsrat bezeichnet die gebührenpflichtigen Tätigkeiten und legt den Gebührentarif fest.
+<sup>1</sup> Die Gemeinden bezeichnen die gebührenpflichtigen Tätigkeiten und legen die Tarifordnung fest.
 
 ## 6. Rechtsschutz und Sanktionen
 
-### Art. 21 Rechtsschutz <a id="art-21"></a>
-
-<sup>1</sup> Der Rechtsschutz richtet sich nach dem Verwaltungsrechtspflegegesetz[^art_21-1].
-
-[^art_21-1]: GS [III G/1](https://gesetze.gl.ch/data/III-G.1/de)
+### Art. 21 … <a id="art-21"></a>
 
 ### Art. 22 Strafbestimmung <a id="art-22"></a>
 
@@ -194,3 +190,8 @@ SBE XI/2 159
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 03.05.2009 | 03.05.2009 | Erlass | Erstfassung | SBE XI/2 159 |
+| 04.05.2014 | 01.09.2014 | Art. 5 Abs. 3 | aufgehoben | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 14 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 14 Abs. 3 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 20 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 21 | aufgehoben | SBE 2014 41 |

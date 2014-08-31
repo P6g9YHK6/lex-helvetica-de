@@ -4,7 +4,7 @@ nr: "VII D/4/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt"
 short: "Kantonales Schifffahrtsgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-D.4.1"
-version_date: "2006-05-07"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "1980-05-04"
 in_force_since: "1987-10-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonales Schifffahrtsgesetz)
 
-Vom 04.05.1980 (Stand 07.05.2006)
+Vom 04.05.1980 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 4. Mai 1980)
 
@@ -71,11 +71,13 @@ Vom 04.05.1980 (Stand 07.05.2006)
 
 ## Art. 9 Strafbestimmung <a id="art-9"></a>
 
-<sup>1</sup> Zuwiderhandlungen gegen dieses Gesetz und die gestützt darauf erlassenen Beschlüsse und Verfügungen werden vom Richter mit Haft oder Busse bestraft, soweit nicht die Strafbestimmungen des Bundes oder interkantonales Recht zur Anwendung kommen.
+<sup>1</sup> Zuwiderhandlungen gegen dieses Gesetz und die gestützt darauf erlassenen Verordnungen, Beschlüsse und Verfügungen werden mit Busse bestraft, soweit nicht die Strafbestimmungen des Bundes oder interkantonales Recht zur Anwendung gelangen.
 
 ## Art. 10 Rechtsschutz <a id="art-10"></a>
 
-<sup>1</sup> Der Rechtsschutz gegen Verfügungen im Anwendungsbereich dieses Gesetzes richtet sich unter Vorbehalt der nachfolgenden Abweichung nach dem Verwaltungsrechtspflegegesetz[^art_10-1].
+<sup>1</sup> Der Rechtsschutz gegen Verfügungen im Anwendungsbereich dieses Gesetzes richtet sich unter Vorbehalt der nachfolgenden Abweichungen nach dem Verwaltungsrechtspflegegesetz[^art_10-1].
+
+<sup>1a</sup> Gegen Verfügungen über die Beschränkung oder das Verbot der freien Schiffbarkeit von Gewässern kann innert 30 Tagen Einsprache bei der verfügenden Behörde erhoben werden.
 
 <sup>2</sup> Verfügungen betreffend des Entzugs und der Wiedererteilung von Ausweisen sowie Verwarnungen unterliegen unmittelbar der Beschwerde an das Verwaltungsgericht; es kann auch die Angemessenheit dieser Verfügungen überprüfen.
 
@@ -105,3 +107,6 @@ SBE I/11 365
 | 07.05.2006 | 07.05.2006 | Art. 5a | aufgehoben | SBE X/1 61 |
 | 07.05.2006 | 07.05.2006 | Art. 6 | aufgehoben | SBE X/1 61 |
 | 07.05.2006 | 07.05.2006 | Art. 10 | totalrevidiert | SBE X/1 61 |
+| 04.05.2014 | 01.09.2014 | Art. 9 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 10 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 10 Abs. 1a | eingefügt | SBE 2014 41 |

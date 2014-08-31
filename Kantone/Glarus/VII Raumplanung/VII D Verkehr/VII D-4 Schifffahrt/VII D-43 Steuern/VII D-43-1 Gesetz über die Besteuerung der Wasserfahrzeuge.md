@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII D/43/1"
 title: "Gesetz über die Besteuerung der Wasserfahrzeuge"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-D.43.1"
-version_date: "2006-05-07"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "1977-05-01"
 in_force_since: "1987-10-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Gesetz über die Besteuerung der Wasserfahrzeuge
 
-Vom 01.05.1977 (Stand 07.05.2006)
+Vom 01.05.1977 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 1. Mai 1977)
 
@@ -22,11 +22,11 @@ Vom 01.05.1977 (Stand 07.05.2006)
 
 ## Art. 2 Besteuerte Fahrzeuge <a id="art-2"></a>
 
-<sup>1</sup> Der Steuer unterliegen die Wasserfahrzeuge:
+<sup>1</sup> Der Steuer unterliegen Fahrzeuge, für deren Inverkehrsetzung eine Betriebsbewilligung (Schiffsausweis) des Kantons Glarus erforderlich ist, und die
 
-- a. für deren Inverkehrsetzung eine Betriebsbewilligung des Kantons Glarus erforderlich ist;
-- b. die im Kanton Glarus ihren Standort haben;
-- c. die ihren Standort in einem anderen Kanton haben und länger als einen Monat auf den schiffbaren Gewässern des Kantons Glarus in Verkehr gesetzt werden (Wanderboote).
+- a. im Kanton Glarus ihren Standort haben, oder
+- b. die ihren Standort in einem anderen Kanton haben und länger als einen Monat auf den schiffbaren Gewässern des Kantons Glarus in Verkehr gesetzt werden (Wanderboote).
+- c. …
 
 ## Art. 3 Ausnahmen von der Besteuerung <a id="art-3"></a>
 
@@ -93,11 +93,9 @@ Vom 01.05.1977 (Stand 07.05.2006)
 
 ## Art. 11 Strafbestimmung <a id="art-11"></a>
 
-<sup>1</sup> Widerhandlungen gegen Bestimmungen dieses Gesetzes oder der Vollzugsvorschriften werden mit Haft oder Busse bestraft.
+<sup>1</sup> Widerhandlungen gegen Bestimmungen dieses Gesetzes oder der Vollzugsbestimmungen werden mit Busse bestraft.
 
-## Art. 12 Vollzugsvorschriften <a id="art-12"></a>
-
-<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Vorschriften. Er bestimmt die zuständigen Verwaltungsbehörden.
+## Art. 12 … <a id="art-12"></a>
 
 ## Art. 13 Inkrafttreten <a id="art-13"></a>
 
@@ -122,3 +120,9 @@ SBE I/2 54
 | 07.05.2006 | 07.05.2006 | Art. 9a | aufgehoben | SBE X/1 62 |
 | 07.05.2006 | 07.05.2006 | Art. 9b | totalrevidiert | SBE X/1 62 |
 | 07.05.2006 | 07.05.2006 | Art. 12 | totalrevidiert | SBE X/1 62 |
+| 04.05.2014 | 01.09.2014 | Art. 2 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 2 Abs. 1, a. | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 2 Abs. 1, b. | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 2 Abs. 1, c. | aufgehoben | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 11 Abs. 1 | geändert | SBE 2014 41 |
+| 04.05.2014 | 01.09.2014 | Art. 12 | aufgehoben | SBE 2014 41 |

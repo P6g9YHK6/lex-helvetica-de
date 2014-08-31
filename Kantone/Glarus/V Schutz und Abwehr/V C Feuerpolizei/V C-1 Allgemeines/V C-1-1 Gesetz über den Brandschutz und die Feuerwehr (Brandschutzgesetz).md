@@ -4,7 +4,7 @@ nr: "V C/1/1"
 title: "Gesetz über den Brandschutz und die Feuerwehr"
 short: "Brandschutzgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-C.1.1"
-version_date: "2014-01-01"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "1995-05-07"
 in_force_since: "2004-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Brandschutzgesetz)
 
-Vom 07.05.1995 (Stand 01.01.2014)
+Vom 07.05.1995 (Stand 01.09.2014)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1995)
 
@@ -395,7 +395,7 @@ Vom 07.05.1995 (Stand 01.01.2014)
 - d. die freiwillige Verbesserung des Brandschutzes in Gebäuden;
 - e. Institutionen und Personen, die auf dem Gebiet der Schadenverhütung und -bekämpfung tätig sind.
 
-<sup>4</sup> Die für die Aufsicht über die Glarnersach zuständige Behörde regelt die Anspruchsberechtigung.
+<sup>4</sup> Der Verwaltungsrat der Glarnersach regelt die Anspruchsberechtigung.
 
 ### Art. 46 Mittelverwendung durch die Feuerwehr <a id="art-46"></a>
 
@@ -606,3 +606,4 @@ SBE VI/1 48
 | 05.05.2013 | 01.01.2014 | Art. 49 Abs. 2 | aufgehoben | SBE 2013 22 |
 | 05.05.2013 | 01.01.2014 | Art. 49 Abs. 3 | aufgehoben | SBE 2013 22 |
 | 05.05.2013 | 01.01.2014 | Art. 49a | eingefügt | SBE 2013 22 |
+| 04.05.2014 | 01.09.2014 | Art. 45 Abs. 4 | geändert | SBE 2014 41 |
