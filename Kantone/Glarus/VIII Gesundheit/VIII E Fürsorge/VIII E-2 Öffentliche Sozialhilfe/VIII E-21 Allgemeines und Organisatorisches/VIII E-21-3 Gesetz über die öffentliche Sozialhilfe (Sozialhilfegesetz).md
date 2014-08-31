@@ -4,7 +4,7 @@ nr: "VIII E/21/3"
 title: "Gesetz über die öffentliche Sozialhilfe"
 short: "Sozialhilfegesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.21.3"
-version_date: "2014-07-01"
+version_date: "2014-09-01"
 type: "Gesetz"
 adopted: "1995-05-07"
 in_force_since: "2004-06-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Sozialhilfegesetz)
 
-Vom 07.05.1995 (Stand 01.07.2014)
+Vom 07.05.1995 (Stand 01.09.2014)
 
 Die Landsgemeinde,
 
@@ -163,9 +163,7 @@ beschliesst:
 
 <sup>3</sup> Der Kanton koordiniert die vorbeugende Hilfe der öffentlichen und privaten Organisationen.
 
-#### Art. 18 Selbsthilfe <a id="art-18"></a>
-
-<sup>1</sup> Die Sozialhilfeorgane fördern die Selbsthilfe von Einzelnen oder Gruppen.
+#### Art. 18 … <a id="art-18"></a>
 
 ### 3.2. Persönliche Hilfe
 
@@ -210,7 +208,7 @@ beschliesst:
 
 <sup>2</sup> Sie hat die notwendige medizinische Pflege zu Hause, in einem Heim oder im Spital zu gewährleisten.
 
-<sup>3</sup> Für die Bemessung sind in der Regel die Richtlinien der Schweizerischen Konferenz für öffentliche Fürsorge massgebend; über Ausnahmen entscheidet das Departement.
+<sup>3</sup> Für die Bemessung sind in der Regel die Richtlinien der Schweizerischen Konferenz für Sozialhilfe massgebend; über Ausnahmen entscheidet das Departement.
 
 #### Art. 24 Inhalt <a id="art-24"></a>
 
@@ -269,7 +267,7 @@ beschliesst:
 - d. Weisungen über die richtige Verwendung der wirtschaftlichen Hilfe oder über die Aufnahme einer Arbeit;
 - e. andere Verhaltensregeln, die durch die Umstände geboten sind.
 
-<sup>3</sup> Bei Missachtung von Auflagen oder Weisungen können unter vorhergehender schriftlicher Androhung Unterstützungsleistungen gekürzt werden.
+<sup>3</sup> Bei Missachtung von Auflagen oder Weisungen können unter vorhergehender schriftlicher Androhung Unterstützungsleistungen gekürzt oder verweigert bzw. eingestellt werden.
 
 #### Art. 29 Nicht realisierbare Vermögenswerte <a id="art-29"></a>
 
@@ -283,7 +281,7 @@ beschliesst:
 
 <sup>2</sup> Änderungen der wirtschaftlichen oder sich auf die materielle Hilfeleistung auswirkenden persönlichen Verhältnisse sind der unterstützenden Stelle unverzüglich mitzuteilen.
 
-<sup>3</sup> Hilfesuchenden, die ihre Mitwirkungspflichten verletzen, kann nach erfolgloser Mahnung die wirtschaftliche Hilfe gekürzt oder verweigert werden.
+<sup>3</sup> Hilfesuchenden, die ihre Mitwirkungspflichten verletzen, kann nach erfolgloser Mahnung die wirtschaftliche Hilfe gekürzt oder verweigert bzw. eingestellt werden.
 
 #### Art. 30a Sozialinspektion <a id="art-30a"></a>
 
@@ -379,11 +377,11 @@ beschliesst:
 
 <sup>1</sup> Der Kanton koordiniert die kommunale Aufgabenerfüllung in der Betagten- und in der Behindertenhilfe.
 
-<sup>2</sup> Der Regierungsrat gewährt anerkannten öffentlichen oder privaten Institutionen mit gemeinnützigem Charakter an Neubauten, wesentliche Erweiterungsbauten und Umbauten von Behinderteneinrichtungen, die nach früherem Recht von der eidgenössischen Invalidenversicherung als beitragsberechtigt anerkannt waren, Beiträge oder zinslose Darlehen. Sie betragen 30 Prozent der anerkannten Kosten, die nach Abzug der vom Kanton zu übernehmenden bisherigen Bundessubventionen (Art. 59 Abs. 4) und allfälligen anderen kantonalen Subventionen verbleiben.
+<sup>2</sup> Der Regierungsrat gewährt anerkannten öffentlichen oder privaten Institutionen mit gemeinnützigem Charakter an Neubauten, wesentliche Erweiterungsbauten und Umbauten von Behinderteneinrichtungen Beiträge oder zinslose Darlehen. Sie betragen 55 Prozent der anerkannten Kosten, die nach Abzug allfälliger Drittleistungen verbleiben.
 
 <sup>3</sup> Der Regierungsrat gewährt im Weiteren an wesentliche Betriebseinrichtungen, die nicht im Rahmen von grösseren Neubau-, Erweiterungs- oder Umbauprojekten gemäss Absatz 2 dieses Artikels beschafft werden, Beiträge von 20 Prozent der anerkannten Kosten.
 
-<sup>4</sup> Der Regierungsrat kann Beiträge gemäss den Absätzen 2 und 3 auch ausser kantonalen gemeinnützigen Institutionen gewähren.
+<sup>4</sup> Der Regierungsrat kann Beiträge gemäss den Absätzen 2 und 3 auch ausserkantonalen gemeinnützigen Institutionen gewähren.
 
 <sup>5</sup> Die Beitragszusicherungen können mit Auflagen und Bedingungen verbunden werden. Die Einzelheiten regelt eine regierungsrätliche Verordnung.
 
@@ -393,11 +391,11 @@ beschliesst:
 
 <sup>2</sup> Dieses definiert zudem den Begriff der Invalidität und der Behinderung, legt die Grundsätze der Behindertenpolitik fest, gilt für Wohn- und Tagesstrukturen sowie die ambulanten Dienstleistungen und regelt Verfahren und Zuständigkeiten.
 
-#### Art. 39b Beiträge <a id="art-39b"></a>
+#### Art. 39b Beiträge und Kostenbeteiligungen <a id="art-39b"></a>
 
 <sup>1</sup> Eine kantonale Betriebsbewilligung nach Artikel 44 bildet Voraussetzung der Beitragsgewährung.
 
-<sup>2</sup> Soweit nicht die erwachsenen Menschen mit Behinderung oder Dritte die Kosten tragen, leistet der Kanton Beiträge im Rahmen der Vereinbarungen mit anerkannten Einrichtungen und ambulanten Dienstleistungserbringern und trägt die Kosten der bewilligten Leistungen von ausserkantonalen Einrichtungen.
+<sup>2</sup> Soweit nicht die erwachsenen Menschen mit Behinderung oder Dritte die Kosten tragen, beteiligt sich der Kanton im Rahmen der Vereinbarungen mit anerkannten Einrichtungen und ambulanten Dienstleistungserbringern. An den Kosten einer ausserkantonalen Unterbringung beteiligt sich der Kanton, soweit diese notwendig ist und er dem Eintritt vorgängig zustimmt.
 
 #### Art. 39c Leistungsvereinbarungen <a id="art-39c"></a>
 
@@ -531,7 +529,7 @@ beschliesst:
 
 <sup>3</sup> Eine Betriebsbewilligung gemäss Artikel 44 Absatz 1 wird ohne formelles Bewilligungsverfahren allen Heimen erteilt, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes bestehen, unter den Geltungsbereich der Heimaufsicht fallen und noch über keine Bewilligung verfügen.
 
-<sup>4</sup> Der Kanton übernimmt die bisherigen Leistungen der Invalidenversicherung an Anstalten, Werkstätten und Wohnheime, bis ein genehmigtes Behindertenkonzept vorliegt, welches auch die Gewährung kantonaler Beiträge an Bau und Betrieb überregionaler Institutionen beinhaltet, mindestens jedoch während dreier Jahre.
+<sup>4</sup> …
 
 <sup>5</sup> Der Kanton richtet die bisherigen Leistungen gemäss Artikel 101<sup>bis</sup> AHVG an die Hilfe und Pflege zu Hause für Betagte und Behinderte weiter aus, bis eine kantonale Finanzierungsregelung für die Hilfe und Pflege zu Hause in Kraft tritt.
 
@@ -671,3 +669,12 @@ SBE VI/1 59
 | 06.05.2012 | 01.08.2013 | Art. 37 Abs. 1 | geändert | SBE XII/4 287 |
 | 06.05.2012 | 01.08.2013 | Art. 37 Abs. 2 | aufgehoben | SBE XII/4 287 |
 | 04.05.2014 | 01.07.2014 | Art. 39d | eingefügt | SBE 2014 29 |
+| 04.05.2014 | 01.09.2014 | Art. 18 | aufgehoben | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 23 Abs. 3 | geändert | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 28 Abs. 3 | geändert | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 30 Abs. 3 | geändert | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 39 Abs. 2 | geändert | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 39 Abs. 4 | geändert | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 39b | Sachüberschrift geänd. | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 39b Abs. 2 | geändert | SBE 2014 40 |
+| 04.05.2014 | 01.09.2014 | Art. 59 Abs. 4 | aufgehoben | SBE 2014 40 |
