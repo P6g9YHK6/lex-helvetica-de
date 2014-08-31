@@ -1,27 +1,27 @@
 ---
 canton: "LU"
 nr: "520b"
-title: "Statut der Fachhochschule Zentralschweiz - Hochschule Luzern"
+title: "Statut der Hochschule Luzern, FH Zentralschweiz"
 short: "FHZ-Statut"
 link: "https://srl.lu.ch/app/de/texts_of_law/520b"
-version_date: "2013-09-01"
+version_date: "2014-09-01"
 type: "Anderes"
 adopted: "2021-08-26"
 in_force_since: "2001-01-01"
 source_format: "pdf"
 ---
 
-# Nr. 520b Statut der Fachhochschule Zentralschweiz – Hochschule Luzern (FHZ-Statut) 
+# Nr. 520b Statut der Hochschule Luzern, FH Zentralschweiz (FHZ-Statut) 
 
-## vom 7. Juni 2013* (Stand 1. September 2013)
+## vom 7. Juni 2013* (Stand 1. September 2014)
 
 Der Fachhochschulrat,
 
-gestützt auf die Artikel 11 Absatz 3, 14 Absatz 1, 22 Unterabsätze c und k und 23 Absatz 2 der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 2011[^vom_7_juni_2013_stand_1_september_2013-1],
+gestützt auf die Artikel 11 Absatz 3, 14 Absatz 1, 22 Unterabsätze c und k und 23 Absatz 2 der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 2011[^vom_7_juni_2013_stand_1_september_2014-1],
 
 beschliesst:
 
-[^vom_7_juni_2013_stand_1_september_2013-1]: SRL Nr. 520
+[^vom_7_juni_2013_stand_1_september_2014-1]: SRL Nr. 520
 
 ## I. Allgemeines
 
@@ -37,7 +37,9 @@ Mission, Vision, Strategie und Werterahmen Der Fachhochschulrat genehmigt auf An
 
 <sup>1</sup> Alle Angehörigen der Hochschule Luzern achten bei der Weiterentwicklung und beim Austausch von Wissen auf Offenheit, Selbstdisziplin, selbstkritisches Urteil und ethische Reflexion. 2
 
-<sup>2</sup> Forschende an der Hochschule Luzern wahren die wissenschaftliche Integrität und halten sich an die Regeln der guten wissenschaftlichen Praxis.
+<sup>2</sup> Angehörige der Hochschule Luzern, welche in der Lehre und Forschung tätig sind, wahren die wissenschaftliche Integrität und halten sich an die Regeln der guten wissenschaftlichen Praxis.[^art_3-1]
+
+[^art_3-1]: Fassung gemäss Änderung vom 13. Juni 2014, in Kraft seit dem 1. September 2014 (G 2014 287).
 
 ### Art. 4 <a id="art-4"></a>
 
@@ -291,7 +293,9 @@ Rechte und Pflichten Der Fachhochschulrat regelt im Statut die Information und d
 
 <sup>1</sup> Die Studierendenvertretungen setzen sich für die Anliegen und Interessen der Studierenden in den jeweiligen Departementen Wirtschaft, Technik und Architektur, Design und Kunst, Soziale Arbeit und Musik ein.
 
-<sup>2</sup> Pro Departement wird je eine Studierendenvertretung gewählt, die sich aus mindestens fünf Vertreterinnen und Vertretern aller Studierenden zusammensetzt. Im Übrigen organisieren sich die Studierendenvertretungen unter Berücksichtigung der Mitwirkungsstandards der Hochschule Luzern selber. 13
+<sup>2</sup> Pro Departement wird je eine Studierendenvertretung gewählt, die sich aus mindestens drei Vertreterinnen und Vertretern aller Studierenden zusammensetzt. Im Übrigen organisieren sich die Studierendenvertretungen unter Berücksichtigung der Mitwirkungsstandards der Hochschule Luzern selber.[^art_40-1] 13
+
+[^art_40-1]: Fassung gemäss Änderung vom 13. Juni 2014, in Kraft seit dem 1. September 2014 (G 2014 287).
 
 ### Art. 41 <a id="art-41"></a>
 
@@ -307,253 +311,424 @@ Anerkennung durch die Hochschule Luzern Der Studierendenrat und die Studierenden
 
 ## IV. Schlussbestimmungen
 
-### A
-
-### A
-
-### A
-
-### M A
-
-### M A
-
-### M Durch die Hochschulleitung werden die strukturellen Rahmenbedingungen festgelegt, innerhalb deren sich die Abteilungen/Einheiten der HSLU selbständig organisieren können. K E
-
-### Die Anstellungen der Rektorin/des Rektors, der Direktoren sowie der Dozierenden sind in der Personalverordnung geregelt. Die Mitwirkung wird im Rahmen der Beratungen der Findungskommission gewährleistet. Durch den Fachhochschulrat werden die strukturellen Rahmenbedingungen festgelegt (Statut), innerhalb deren sich die Departemente/Abteilungen/Einheiten der HSLU selbständig organisieren können. Delegation eines Mitglieds in die Findungskommission, vorausgesetzt, dass ein HSL-Mitglied und ein Mitglied des Mitwirkungsrates der Mitarbeitenden delegiert wird. Delegation eines Mitglieds in die Findungskommission, vorausgesetzt, dass auch ein Mitglied der Mitwirkungskommission der Mitarbeitenden delegiert wird.
-
-#### Art. 43 <a id="art-43"></a>
+### Art. 43 <a id="art-43"></a>
 
 Das Statut der Hochschule Luzern tritt am 1. September 2013 in Kraft. Es ist zu veröffentlichen.
 
 Luzern, 7. Juni 2013
 
-Im Namen des Fachhochschulrates Der Präsident: Anton Lauber Die Leiterin des Rechtsdienstes: Marija Bucher-Djordjevic 14 15
+Im Namen des Fachhochschulrates Der Präsident: Anton Lauber Die Leiterin des Rechtsdienstes: Marija Bucher-Djordjevic Anhang 1
 
-Anhang 1 Leiter/in M&K
+Kompetenzenregelung der Führungsorgane und -personen der Hochschule Luzern
 
-Verwaltungsdirektor/in A
+A = Antrag <sup>KR = Konkordatsrat</sup>
 
-Direktor/in A
+E = Erlass oder Entscheid <sup>FHR = Fachhochschulrat</sup>
 
-Kompetenzenregelung der Führungsorgane und -personen der Hochschule Luzern 16
+HSL = Hochschulleitung E* = Entscheid mit Genehmigungsvorbehalt G = Genehmigung <sup>Leiter/in M&K = Leiter/in Marketing & Kommunikation</sup>
 
-Leiter/in M&K
+K = Kenntnisnahme <sup>Supportdienste = F&S, M&K</sup> M = Mitsprache <sup>R-/GHSA-Leiter/in = Leiter/in Ressort / gesamthochschulische Aufgabe</sup>
 
-| E* | E* | E |
-|---|---|---|
+M 1 = Mitsprache per Delegation
 
-Verwaltungsdirektor/in
+R-/GSA- <sup>Verwaltungs-</sup>
 
-| E* | E* | E |
-|---|---|---|
-
-Direktor/in
-
-| E* | E* | E | A A E* E* E* | E |
-|---|---|---|---|---|
-
-R-/GSA- <sup>Leiter/in</sup>
-
-| E* A | E* | A | M M M K M M M |
-|---|---|---|---|
-
-HSL
-
-| M M M | M | M | M G M M M E | M | E | M | M K M | M |
-|---|---|---|---|---|---|---|---|---|
-
-Rektor/in E*
-
-| A A A G E | A G G | G E E | E | A | G | G A | A | A A A | A |
-|---|---|---|---|---|---|---|---|---|---|
-
-FHR
-
-| A  E* | E* | E* | | | |
-|---|---|---|---|---|---|
-| A | E | G | E | A A | E |
-
-KR
-
-| E G E | G | E E G | K |
-|---|---|---|---|
-
-Organisation Ressorts / gesamthochschulische Aufgaben (Bereiche) Prozesse Ressorts / gesamthochschulische Aufgaben (Bereiche) 2.4 Entwicklungs- und Finanzplan / Leistungsauftrag Jahresziele Ressorts, gesamthochschulische Aufgaben Erteilung und Erfüllung mehrjähriger Leistungsauftrag <sup>Berichterstattung zum mehrjährigen Leistungsauftrag</sup> Prozesse innerhalb Organisationseinheiten <sup>Festlegung interdisziplinäre Schwerpunkte</sup> Neuer Bachelor- oder Masterstudiengang Jahresziele Departemente, F&S, M&K Jährlicher Tätigkeitsbericht der HSLU Prozesse HSLU (OE-übergreifend) <sup>Genehmigung der Jahresrechnung</sup> Rollende 4-jährige Finanzplanung Entwicklungs- und Finanzplan Organisation Supportdienste Organisation Departemente Zusprache Förderbeiträge Organisation Stabsdienste <sup>Forschungsschwerpunkte</sup> <sup>Richtlinien Förderbeiträge</sup> 4. Leistungserbringung Neues MAS-Programm <sup>Neues DAS-Programm</sup> <sup>Neues CAS-Programm</sup> 5. Berichterstattung Organisation  HSLU <sup>6.1 Finanzplanung</sup> Organisation F&S
-
-- 3. Organisation
-
-Zielvorgaben <sup>6. Finanzen</sup> Aufgabe 17
-
-Leiter/in M&K E <sup>E</sup>
-
-Verwaltungsdirektor/in
-
-| M M M | M | E | M | M | | | | |
-|---|---|---|---|---|---|---|---|---|
-| A | A A A A | A | E | A | E | A A | E | A E |
-
-Direktor/in
-
-| M | E* E* | E* | M M | | | |
+| Aufgabe | KR | FHR | Rektor/in | HSL | Direktor/in | Leiter/in M&K |
 |---|---|---|---|---|---|---|
-| A | A | E E | A | K | E K | K |
+| Leiter/in | direktor/in |
 
-Leiter/in R-/GSA-
+<sup>1.</sup> Rechtsetzung / normative Entscheide
 
-| HSL | M1 M1 | M1 | | | |
-|---|---|---|---|---|---|
-| M M M M M | M |
-| K | E | K K | E | E | E |
+| Änderungen des Konkordats, Abschluss FHZ-Vereinbarung | E | M | M | |
+|---|---|---|---|---|
+| Erlass der Fachhochschulverordnung | E | M | M |
+| Erlass Personalverordnung | E | A | A | M |
+| Erlass Ausführungsbestimmungen zur Personalverordnung | M | E |
+| Erlass von Zulassungsbeschränkungen (numerus clausus) | E | A | A | M |
+| Regelung der Organisation der Hochschule durch Statut (inkl. Mitwirkung der Angehörigen) | E | A | M |
+| Erlass von Reglementen | E | A | M |
+| Erlass Gebührenverordnung | E | A | A | M |
+| Erlass übrige Gebühren | E | M | A | A |
+| Festlegung Vergütung Fachhochschulrat | E | A |
+| Unterschriftsreglement | E | A | A |
 
-Rektor/in
+<sup>2.</sup> Strategische Steuerungsprozesse
 
-| E A | E A A E A A | G G E | M | A G E E E A | K | A A | K | K |
-|---|---|---|---|---|---|---|---|---|
+2.1 Werterahmen
 
-FHR
-
-| A A | A A | E | M A E E | K E | A A |
-|---|---|---|---|---|---|
-| KR | G |
-| E | E E | E E | E E |
-
-Raumbeschaffung/Miete inkl. Umbau (> CHF 200'000 Jahresmiete)
-
-| Grobbudget Departemente, F&S, Support- und Stabsdienste | Operative HR-Konzepte und Service-Level-Agreement (SLA) | IT-Konzept inkl. Service-Level-Agreements und Datenschutz |
-|---|---|---|
-
-Bildung und Auflösung Rückstellungen Departemente Auflösung freie Reserven  > CHF 250'000 pro Jahr) <sup>Auflösung freie Reserven  < CHF 250'000 pro Jahr)</sup> Bildung und Auflösung Rückstellungen Rektorat Langfristige strategische Infrastrukturplanung 6.3 Budget und Rechnung Departemente <sup>Hausdienst Service-Level-Agreement (SLA)</sup> Mitglieder Hochschulleitung mit Stimmrecht Mitglieder und Präsident/in des FHR Abteilungs-, Instituts-, Stabsleiter/in 6.2 Budget und Rechnung HSLU <sup>Budgetierungsmethodik/-vorgaben</sup> Jahresabschluss Departemente Rechnungslegungsgrundsätze Vizedirektor/in Departemente Ausserordentliche Beiträge <sup>Reglement Professorentitel</sup> HR-Richtlinien (operativ)
-
-| Jahresabschluss HSLU | 8. Übrige Ressourcen | Infrastruktur-Richtlinien |
-|---|---|---|
-
-8.2 I+K-Technologien Budget Departemente 8.1 Infrastruktur <sup>Raumverwaltung</sup> Revisionsstelle
-
-| Budget HSLU | Mitarbeitende Leiter/in M&K | IT-Richtlinien |
-|---|---|---|
-
-- 7. Personal
-
-Aufgabe <sup>Rektor/in</sup> 18
-
-Abschluss bringt. Muss dieser Entscheid aber noch von einem anderen Organ genehmigt werden, dann ist der rechtsverbindliche Akt die Genehmigung und nicht der Entscheid. Mit anderen Worten bedarf es für die Rechtsverbindlichkeit eines Leiter/in M&K A <sup>A</sup> <sup>A</sup> <sup>A</sup> <sup>E</sup> <sup>A</sup> <sup>E</sup> <sup>M</sup> <sup>A</sup> <sup>Ein Entscheid ist im Normalfall der Akt, mit dem das Organ oder die Behörde, die dafür zuständig ist bzw. die entsprechende Kompetenz hat, eine ganz bestimmte Angelegenheit mit</sup><sup>rechtsverbindlicher Wirkung</sup><sup>“entscheidet” bzw. zum</sup> Entscheidet der Rektor/die Rektorin gegen die Mehrheit der Hochschulleitung, so begründet er/sie den Entscheid schriftlich und informiert den Fachhochschulrat. Dieser Grundsatz gilt analog auch auf Stufe Departementsleitung. Verwaltungsdirektor/in
-
-| A E | A | E |
-|---|---|---|
-
-Direktor/in
-
-| K | K K | K | E |
+| Beschluss/Anpassung Werterahmen der HSLU | E | A | M |
 |---|---|---|---|
 
-R-/GSA- <sup>Leiter/in</sup>
+2.2 Vision/Mission
 
-HSL
-
-| M | M | M | M E E M | M | K | M | M |
-|---|---|---|---|---|---|---|---|
-
-Rektor/in
-
-| E K | A | A E K | A | E K E K | E | E | A |
-|---|---|---|---|---|---|---|---|
-
-FHR
-
-| E | E | E | K | E |
+| Beschluss/Anpassung Vision/Mission der HSLU | K | E | A | M |
 |---|---|---|---|---|
 
-KR
+2.3 Strategien (inkl. Indikatoren, Zielwerte und Controllinginstrumente)
 
-“normalen” Entscheides manchmal zusätzlich der Entscheids-Genehmigung. Die Abgrenzung Entscheid - Genehmigung bedeutet Folgendes: Jahresplan Marketing und Kommunikation (Basis und Profilierung)
+| Strategie HSLU | K | E | A | M | | |
+|---|---|---|---|---|---|---|
+| Teilstrategien Departemente | G | E* | A |
+| Teilstrategien (Ressorts, Finanzen, Controlling, HR, Marketing, QM usw.) | G | E* | A | A | A |
+| R-/GSA- | Verwaltungs- |
+| Aufgabe | KR | FHR | Rektor/in | HSL | Direktor/in | Leiter/in M&K |
+| Leiter/in | direktor/in |
 
-- 9. Controlling, Qualitätsmanagement und Risk Management Operative Reglemente, Ordnungen und Weisungen HSLU
+2.4 Entwicklungs- und Finanzplan / Leistungsauftrag
 
-Operative Marketing- und Kommunikations-Konzepte Neukonzept Corporate Design und Wording Operatives Controllingkonzept HSLU <sup>10. Marketing und Kommunikation</sup> Qualitätsmanagementsystem HSLU <sup>Operatives Konzept Marktforschung</sup> 11. Operative Reglemente HSLU Konzepte Riskmanagement / IKS Risk-Management-Richtlinien 12. Kompetenzenregelung 9.2 Qualitätsmanagement Operatives Konzept CRM
-
-| 9.3 Risk-Management | Detaillierter Jahresplan | Kompetenzenregelung |
-|---|---|---|
-| Controlling-Richtlinien | Führungsgrundsatz: |
-
-Krisenkommunikation Produkt-Marketing 9.1 Controlling IKS-Richtlinien Richtlinien Aufgabe 19
-
-Anhang 2 ter/innen Mitarbei-
-
-| K | K | K | K |
-|---|---|---|---|
-| I | I | I I |
-
-kommis<sup>-</sup> Mitwir- <sup>kungs-</sup> sion <sup>A/K</sup> M
-
-| K  K | K | K | K | K | K |
+| Zielvorgaben | E | A | A | M | |
 |---|---|---|---|---|---|
-| I | I | I | I |
+| Entwicklungs- und Finanzplan | G | E* | A | M |
+| Erteilung und Erfüllung mehrjähriger Leistungsauftrag | E | A | A | M |
+| Jahresziele Departemente, F&S, M&K | G | E* | E* | E* | E* |
+| Jahresziele Ressorts, gesamthochschulische Aufgaben | E | M | A |
 
-Ressortleitung Departemente / Rektorat und Services A <sup>K</sup>
+<sup>3.</sup> Organisation
 
-bzw. Bereichs- und Abteilungsleitung Departements-, e*
+| Organisation  HSLU | E | A | M | |
+|---|---|---|---|---|
+| Organisation Departemente | G | E* |
+| Organisation F&S | G | M | E* |
+| Organisation Ressorts / gesamthochschulische Aufgaben (Bereiche) | G | E* |
+| Organisation Supportdienste | G | M | E* |
+| Organisation Stabsdienste | E | M |
+| Prozesse HSLU (OE-übergreifend) | E | M |
+| Prozesse Ressorts / gesamthochschulische Aufgaben (Bereiche) | E | A |
+| Prozesse innerhalb Organisationseinheiten | E | E | E | E |
 
-| K  K | A | A | K |
+<sup>4.</sup> Leistungserbringung
+
+| Neuer Bachelor- oder Masterstudiengang | G | E* | A | M | M | A |
+|---|---|---|---|---|---|---|
+| Neues MAS-Programm | G | E* | M | A |
+| Neues DAS-Programm | G | M | E* |
+| Neues CAS-Programm | K | E* |
+| Forschungsschwerpunkte | G | M | E* |
+| Richtlinien Förderbeiträge | A | E | M |
+| Zusprache Förderbeiträge | M | E |
+| Festlegung interdisziplinäre Schwerpunkte | E | A | M |
+
+<sup>5.</sup> Berichterstattung
+
+| Berichterstattung zum mehrjährigen Leistungsauftrag | E | A | A | M |
+|---|---|---|---|---|
+| Genehmigung der Jahresrechnung | E | A | A | K |
+| Jährlicher Tätigkeitsbericht der HSLU | G | E* | A | M |
+
+<sup>6.</sup> Finanzen
+
+6.1 Finanzplanung
+
+| Rollende 4-jährige Finanzplanung | K | E | A | M | | |
+|---|---|---|---|---|---|---|
+| R-/GSA- | Verwaltungs- |
+| Aufgabe | KR | FHR | Rektor/in | HSL | Direktor/in | Leiter/in M&K |
+| Leiter/in | direktor/in |
+
+6.2 Budget und Rechnung HSLU
+
+| Budgetierungsmethodik/-vorgaben | E | M | A | | | |
+|---|---|---|---|---|---|---|
+| Budget HSLU | G | A | A | M |
+| Ausserordentliche Beiträge | E | A | M |
+| Grobbudget Departemente, F&S, Support- und Stabsdienste | E | M | A |
+| Rechnungslegungsgrundsätze | E | A | A | M | A |
+| Jahresabschluss HSLU | E | A | A | K | M | A |
+| Bildung und Auflösung Rückstellungen Rektorat | E | A |
+| Auflösung freie Reserven  > CHF 250'000 pro Jahr) | E | A | M |
+| Auflösung freie Reserven  < CHF 250'000 pro Jahr) | A | E | A | A |
+
+6.3 Budget und Rechnung Departemente
+
+| Budget Departemente | G | E* | M |
+|---|---|---|---|
+| Jahresabschluss Departemente | G | E* | M |
+| Bildung und Auflösung Rückstellungen Departemente | E | A | M |
+
+<sup>7.</sup> Personal
+
+| Mitglieder und Präsident/in des FHR | E | M | | | |
+|---|---|---|---|---|---|
+| Revisionsstelle | E | A | M | M |
+| Rektor/in | E | M1 |
+| Mitglieder Hochschulleitung mit Stimmrecht | E | A | M1 |
+| Vizedirektor/in Departemente | G | K | E* |
+| Abteilungs-, Instituts-, Stabsleiter/in | E | K | E | E | E |
+| Mitarbeitende | E | E | E | E |
+| Leiter/in M&K | K | E | M1 |
+| Reglement Professorentitel | E | A | A |
+| Operative HR-Konzepte und Service-Level-Agreement (SLA) | E | A |
+| HR-Richtlinien (operativ) | K | K | E |
+
+<sup>8.</sup> Übrige Ressourcen
+
+8.1 Infrastruktur
+
+| Langfristige strategische Infrastrukturplanung | E | A | A | M | M |
+|---|---|---|---|---|---|
+| Raumbeschaffung/Miete inkl. Umbau (> CHF 200'000 Jahresmiete) | E | A | A | M | A |
+| Hausdienst Service-Level-Agreement (SLA) | E | A |
+| Raumverwaltung | E | M |
+| Infrastruktur-Richtlinien | K | K | E |
+
+8.2 I+K-Technologien
+
+| IT-Konzept inkl. Service-Level-Agreements und Datenschutz | E | A | | | | |
+|---|---|---|---|---|---|---|
+| IT-Richtlinien | K | K | E |
+| R-/GSA- | Verwaltungs- |
+| Aufgabe | KR | FHR | Rektor/in | HSL | Direktor/in | Leiter/in M&K |
+| Leiter/in | direktor/in |
+
+<sup>9.</sup> Controlling, Qualitätsmanagement und Risk Management
+
+9.1 Controlling
+
+| Operatives Controllingkonzept HSLU | E | M | A |
+|---|---|---|---|
+| Controlling-Richtlinien | K | K | E |
+
+9.2 Qualitätsmanagement
+
+| Qualitätsmanagementsystem HSLU | E | A | M |
 |---|---|---|---|
 
-Rechte und Pflichten sowie Formen der Mitwirkung der Mitarbeitenden 20
+9.3 Risk-Management
 
-Um die inflationäre und damit unübersichtliche Verwendung dieses Kürzels im Diagramm zu verhindern, wird die Pflicht zur Information namentlich im Hinblick auf die Mitwirkungsgremien sowie die Mitarbeitenden Pflicht zur Beteiligung eines Gremiums oder Personenkreises an der Bearbeitung eines Sachgeschäfts <sup>Entscheidungsrecht bei Sachgeschäften</sup> <sup>mit Genehmigungsvorbehalt durch die übergeordnete Instanz</sup> Recht eines Gremiums auf Stellung eines Antrags zuhanden des jeweils übergeordneten Entschei- <sup>Entscheidungsrecht</sup> <sup>bei Sachgeschäften gemäss den Entscheidungsregeln im jeweiligen Entschei-</sup> Pflicht zur mündlichen oder schriftlichen Konsultation eines Gremiums oder Personenkreises Pflicht zur rechtzeitigen Information eines Gremiums oder Personenkreises
+| Konzepte Riskmanagement / IKS | E | A | M | A |
+|---|---|---|---|---|
+| Risk-Management-Richtlinien | E | K |
+| IKS-Richtlinien | K | K | E |
+
+<sup>10.</sup> Marketing und Kommunikation
+
+| Neukonzept Corporate Design und Wording | E | A | M | A |
+|---|---|---|---|---|
+| Operative Marketing- und Kommunikations-Konzepte | E | A |
+| Operatives Konzept CRM | E | A |
+| Operatives Konzept Marktforschung | E | M | A |
+| Richtlinien | K | K | E |
+| Jahresplan Marketing und Kommunikation (Basis und Profilierung) | E | M | A |
+| Detaillierter Jahresplan | K | E |
+| Produkt-Marketing | E | M |
+| Krisenkommunikation | K | E | K | A |
+
+<sup>11.</sup> Operative Reglemente HSLU
+
+| Operative Reglemente, Ordnungen und Weisungen HSLU | E | M |
+|---|---|---|
+
+<sup>12.</sup> Kompetenzenregelung
+
+| Kompetenzenregelung | E | A | M |
+|---|---|---|---|
+
+Die Abgrenzung Entscheid - Genehmigung bedeutet Folgendes:
+
+Ein Entscheid ist im Normalfall der Akt, mit dem das Organ oder die Behörde, die dafür zuständig ist bzw. die entsprechende Kompetenz hat, eine ganz bestimmte Angelegenheit mit <sup>rechtsverbindlicher Wirkung</sup><sup>“entscheidet” bzw. zum</sup> Abschluss bringt. Muss dieser Entscheid aber noch von einem anderen Organ genehmigt werden, dann ist der rechtsverbindliche Akt die Genehmigung und nicht der Entscheid. Mit anderen Worten bedarf es für die Rechtsverbindlichkeit eines “normalen” Entscheides manchmal zusätzlich der Entscheids-Genehmigung.
+
+Führungsgrundsatz: Entscheidet der Rektor/die Rektorin gegen die Mehrheit der Hochschulleitung, so begründet er/sie den Entscheid schriftlich und informiert den Fachhochschulrat. Dieser Grundsatz gilt analog auch auf Stufe Departementsleitung. Anhang 2
+
+Rechte und Pflichten sowie Formen der Mitwirkung der Mitarbeitenden
+
+Departemente / Rektorat und Services Hochschule Luzern
+
+| KR | FHR | Rektor/in | Hochschul- | Verwaltungsdi- | Ressort- | Mitwir- | Direktor/in Departements-, | Ressort- | Mitwir- | Mitarbei- |
+|---|---|---|---|---|---|---|---|---|---|---|
+| leitung | rektor | leitung | kungsrat | bzw. Bereichs- und leitung | kungs- | ter/innen |
+| Abteilungsleitung | kommis- |
+
+sion
+
+Normative Ebene
+
+| Werterahmen | E | e* | M | K | K | K | |
+|---|---|---|---|---|---|---|---|
+| Vision/Mission | K | E | e* | M | K | K | I |
+
+Strategische Ebene
+
+| Strategie HSLU | K | E | e* | M | K | A | I | I |
+|---|---|---|---|---|---|---|---|---|
+
+Teilstrategien
+
+| G | e* | A | K |
+|---|---|---|---|
+
+Departemente
+
+Teilstrategien Ressorts,
+
+| G | e* | A | K | A | I |
+|---|---|---|---|---|---|
+
+Services
+
+Operative Ebene
+
+<sup>1</sup>
+
+| Organisation HSLU | E | e* | M | K | I | I |
+|---|---|---|---|---|---|---|
+| Organisation Departemente | G | e* | M | I |
+
+Organisation Ressorts
+
+| G | M | e* | K | I |
+|---|---|---|---|---|
+
+(HSLU)
+
+Organisation der Mitwir-
+
+| E | M | M | M | A/K |
+|---|---|---|---|---|
+
+kung
+
+| Personalpolitik | G | e* | M | K | K |
+|---|---|---|---|---|---|
+
+Personalrecht
+
+| E | A | A | M | M | K | K |
+|---|---|---|---|---|---|---|
+
+(Verordnung)
+
+Personalrecht (Ausfüh-
+
+| M | E | M | K | K |
+|---|---|---|---|---|
+
+rungsbestimmungen)
+
+| HR-Richtlinien | K | E | K | K |
+|---|---|---|---|---|
+| Spesenreglement | E | M | K |
+
+Anstellung M <sup>M</sup> Direktor/Direktorin
+
+Anstellung Kader 2a
+
+| G | K | e* | K | M |
+|---|---|---|---|---|
+
+(Departemente)
+
+Angebote/Projekte
+
+| E | M | A | A |
+|---|---|---|---|
+
+AB/WB/aF+E
+
+Durch die Hochschulleitung werden die strukturellen Rahmenbedingungen festgelegt, innerhalb deren sich die Abteilungen/Einheiten der HSLU selbständig organisieren können. Legende:
+
+| Mitwirkungsform | Abk. | Beschreibung der Mitwirkungsform |
+|---|---|---|
 
 <sup>2</sup>
 
-Recht auf Genehmigung eines Entscheides einer unterstellten Instanz allgemein aufgeführt. Es versteht sich von selbst, dass die Linien- und Querschnittsgremien bei allen relevanten Geschäften informiert werden. Beschreibung der Mitwirkungsform dungsgremiums dungsgremium
-
-Abk.
-
-| M | e* | G |
+| Information | I | Pflicht zur rechtzeitigen Information eines Gremiums oder Personenkreises |
 |---|---|---|
-| A | K | E |
+| A | Recht eines Gremiums auf Stellung eines Antrags zuhanden des jeweils übergeordneten Entschei- |
 
-I
+Antrag dungsgremiums
 
-genehmigungspflichtiger Mitwirkungsform Genehmigung Konsultation Information
+| Konsultation | K | Pflicht zur mündlichen oder schriftlichen Konsultation eines Gremiums oder Personenkreises |
+|---|---|---|
+| Mitarbeit | M | Pflicht zur Beteiligung eines Gremiums oder Personenkreises an der Bearbeitung eines Sachgeschäfts |
+| Entscheid | E | Entscheidungsrecht bei Sachgeschäften gemäss den Entscheidungsregeln im jeweiligen Entschei- |
 
-| Legende: | Entscheid | Entscheid |
+dungsgremium
+
+genehmigungspflichtiger  <sup>e*</sup> <sup>Entscheidungsrecht bei Sachgeschäften</sup> <sup>mit Genehmigungsvorbehalt durch die übergeordnete Instanz</sup> Entscheid
+
+| Genehmigung | G | Recht auf Genehmigung eines Entscheides einer unterstellten Instanz |
 |---|---|---|
 
-Mitarbeit Antrag 21
+Anhang 3
 
-Anhang 3 Studierende K M
+Rechte und Pflichten sowie Formen der Mitwirkung der Studierenden
 
-<sup>3</sup> <sup>9</sup>
+Departemente Hochschule Luzern
 
-| I | I I I I I | I I I | I | I | I |
-|---|---|---|---|---|---|
+| KR | FHR | Rektor/in | Hochschul- | Ressort | Studierenden- | Direktor/in Departements-, bzw. | Studierenden- | Studierende |
+|---|---|---|---|---|---|---|---|---|
+| leitung | Ausbildung | rat | Bereichs- und Abteilungs- | vertretung |
 
-Studierendenvertretung A/K <sup>M</sup> M
+leitung
 
-| M | 2 | 8 | | |
+Politische Themen
+
+Bildungspolitik
+
+| E | M | M | I |
+|---|---|---|---|
+
+(studienspezifische Themen)
+
+Strategische Themen
+
+| Werterahmen | E | A | M | K | K | I | | |
+|---|---|---|---|---|---|---|---|---|
+| Vision/Mission | K | E | A | M | M | K | M | I |
+| Globalstrategie HSLU | K | E | A | M | K | A | I |
+| Teilstrategien Departemente | G | e* | A | A | K | I |
+| Teilstrategie Ressort Ausbildung | G | e* | A | K | I |
+
+Operative Themen
+
+<sup>1</sup>
+
+| Organisation HSLU | K | E | A | M | I | K | I | I |
+|---|---|---|---|---|---|---|---|---|
+| Organisation Departemente | G | e* | M | I | I |
+| Organisation Ressorts (HSLU) | G | M | e* | I |
+| 2 | 3 |
+| Mitwirkungsmodell 2013 | G | e* | M | M | M |
+| Studienrecht HSLU (APO Ausbildung) | E | M | M | K | K | I |
+
+Studienrecht Departemente
+
+| G | M | E | A/K | I |
 |---|---|---|---|---|
-| K | K | K | K | K |
 
-I  <sup>I</sup>
+(Studienreglemente)
 
-Bereichs- und Abteilungs- Departements-, bzw. leitung
+| Gebührenverordnung | E | A | A | M | M | K | K | I |
+|---|---|---|---|---|---|---|---|---|
+| 4 | 5 | 6 |
+| Wahl Rektorin/Rektor | E | M | M |
+| 7 | 8 |
+| Wahl Direktorin/Direktor | E | A | M | M |
 
-| Departemente | M | M |
+<sup>9</sup>
+
+| Wahl von Dozierenden | E | M | K |
+|---|---|---|---|
+| Ausbildungskonzepte | Gemäss Kompetenzenregelung im Anhang 1 | K |
+
+Legende:
+
+| Mitwirkungsform | Abk. | Beschreibung der Mitwirkungsform |
 |---|---|---|
-| K  A A | K |
+| Information | I | Pflicht zur rechtzeitigen Information eines Gremiums oder Personenkreises |
+| Antrag | A | Recht eines Gremiums auf Stellung eines Antrags zuhanden des jeweils übergeordneten Entschei- |
 
-Rechte und Pflichten sowie Formen der Mitwirkung der Studierenden 22
+dungsgremiums
 
-Pflicht zur Beteiligung eines Gremiums oder Personenkreises an der Bearbeitung eines Sachgeschäfts Recht eines Gremiums auf Stellung eines Antrags zuhanden des jeweils übergeordneten Entschei- Pflicht zur mündlichen oder schriftlichen Konsultation eines Gremiums oder Personenkreises Pflicht zur rechtzeitigen Information eines Gremiums oder Personenkreises Entscheid unter Genehmigungsvorbehalt des übergeordneten Organs <sup>Recht auf Genehmigung eines Entscheides einer unterstellten Instanz</sup> Entscheidungskompetenz/Erlasskompetenz Beschreibung der Mitwirkungsform dungsgremiums
+| Konsultation | K | Pflicht zur mündlichen oder schriftlichen Konsultation eines Gremiums oder Personenkreises |
+|---|---|---|
+| Mitarbeit | M | Pflicht zur Beteiligung eines Gremiums oder Personenkreises an der Bearbeitung eines Sachgeschäfts |
+| Entscheid | E | Entscheidungskompetenz/Erlasskompetenz |
+| genehmigungspflichtiger | e* | Entscheid unter Genehmigungsvorbehalt des übergeordneten Organs |
 
-Abk. e* M <sup>G</sup>
+Entscheid
 
-| A | K | E |
+| Genehmigung | G | Recht auf Genehmigung eines Entscheides einer unterstellten Instanz |
 |---|---|---|
 
-I
-
-genehmigungspflichtiger Mitwirkungsform Genehmigung Konsultation Information
-
-| Legende: | Entscheid | Entscheid |
-|---|---|---|
-
-Mitarbeit Antrag
+\* G 2013 344. Fassung des Titels gemäss Änderung vom 13. Juni 2014, in Kraft seit dem 1. September
