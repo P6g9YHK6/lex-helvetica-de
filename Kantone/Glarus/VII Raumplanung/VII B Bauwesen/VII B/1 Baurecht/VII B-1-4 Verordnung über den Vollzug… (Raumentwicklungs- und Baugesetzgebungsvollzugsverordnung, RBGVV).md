@@ -4,16 +4,16 @@ nr: "VII B/1/4"
 title: "Verordnung über den Vollzug der Raumentwicklungs- und Baugesetzgebung"
 short: "Raumentwicklungs- und Baugesetzgebungsvollzugsverordnung, RBGVV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-B.1.4"
-version_date: "2014-05-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "2011-06-07"
 in_force_since: "1989-10-01"
 source_format: "lexwork"
 ---
 
-# Vollzugsverordnung zur Bauverordnung
+# Verordnung über den Vollzug der Raumentwicklungs- und Baugesetzgebung
 
-Vom 07.06.2011 (Stand 01.05.2014)
+Vom 07.06.2011 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -42,7 +42,7 @@ verordnet:
 
 ### Art. 4 Waldabstand und Gewässerabstand <a id="art-4"></a>
 
-<sup>1</sup> Zuständig für die Genehmigung von Baulinien betreffend besonderer Wald- und Gewässerabstände gemäss den Artikeln 53 Absatz 2 und 54 Absatz 3 RBG und für die Zustimmung für Ausnahmen zum Waldabstand bzw. Gewässerabstand gemäss Artikel 60 Absatz 3 RBG ist das Departement.
+<sup>1</sup> Zuständig für die Genehmigung von Baulinien betreffend besonderer Wald- und Gewässerabstände gemäss den Artikeln 53 Absatz 2 und 54 Absatz 3 RBG und für die Zustimmung für Ausnahmen zum Waldabstand gemäss Artikel 60 Absatz 3 RBG sowie für die Zustimmung für Bauten und Anlagen im Gewässerraum nach Artikel 54 Absatz 3 RBG ist das Departement.
 
 ## 2. Baugesuchsunterlagen
 
