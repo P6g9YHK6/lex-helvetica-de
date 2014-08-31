@@ -1,24 +1,24 @@
 ---
 canton: "GL"
 nr: "VII B/1/5"
-title: "Gebührentarif für die Bearbeitung der Baugesuche durch die kantonalen Instanzen"
+title: "Verordnung über die Gebühren für die Bearbeitung der Baugesuche durch die kantonalen Instanzen"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-B.1.5"
-version_date: "2011-07-01"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "2011-06-07"
 in_force_since: "2004-07-01"
 source_format: "lexwork"
 ---
 
-# Gebührentarif für die Bearbeitung der Baugesuche durch die kantonalen Instanzen
+# Verordnung über die Gebühren für die Bearbeitung der Baugesuche durch die kantonalen Instanzen
 
-Vom 07.06.2011 (Stand 01.07.2011)
+Vom 07.06.2011 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 84 Absatz 2 des Raumentwicklungs- und Baugesetzes,[^preamble-1]
+gestützt auf Artikel 84 Absatz 2 des Raumentwicklungs- und Baugesetzes[^preamble-1],
 
-beschliesst:
+verordnet:
 
 [^preamble-1]: GS [VII B/1/1](https://gesetze.gl.ch/data/VII-B.1.1/de)
 
@@ -50,7 +50,7 @@ beschliesst:
 
 ## Art. 5 Inkrafttreten <a id="art-5"></a>
 
-<sup>1</sup> Dieser Gebührentarif tritt am 1. Juli 2011 in Kraft und ersetzt denjenigen vom 29. Juni 2004.
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 2011 in Kraft und ersetzt den Gebührentarif vom 29. Juni 2004.
 
 SBE XII/2 144
 
@@ -59,3 +59,6 @@ SBE XII/2 144
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 07.06.2011 | 01.07.2011 | Erlass | Erstfassung | SBE XII/2 144 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 25 |
+| 22.04.2014 | 01.09.2014 | Ingress | geändert | SBE 2014 25 |
+| 22.04.2014 | 01.09.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 25 |

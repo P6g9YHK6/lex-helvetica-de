@@ -1,18 +1,18 @@
 ---
 canton: "GL"
 nr: "IV G/1/3"
-title: "Vollzugsverordnung zur Natur- und Heimatschutzgesetzgebung"
+title: "Verordnung über den Vollzug der Natur- und Heimatschutzgesetzgebung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-G.1.3"
-version_date: "2006-05-07"
+version_date: "2014-09-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
 source_format: "lexwork"
 ---
 
-# Vollzugsverordnung zur Natur- und Heimatschutzgesetzgebung
+# Verordnung über den Vollzug der Natur- und Heimatschutzgesetzgebung
 
-Vom 21.03.2006 (Stand 07.05.2006)
+Vom 21.03.2006 (Stand 01.09.2014)
 
 Der Regierungsrat,
 
@@ -42,7 +42,7 @@ verordnet:
 
 ## Art. 5 Fachstelle für Fuss- und Wanderwege <a id="art-5"></a>
 
-<sup>1</sup> Die Kantonale Fachstelle für Fuss- und Wanderwege gemäss der Vollzugsverordnung zur Verordnung über Fuss- und Wanderwege[^art_5-1] ist auch die Fachstelle für historische Wege.
+<sup>1</sup> Die Kantonale Fachstelle für Fuss- und Wanderwege gemäss der Verordnung über den Vollzug der Verordnung über die Fuss- und Wanderwege[^art_5-1] ist auch die Fachstelle für historische Wege.
 
 [^art_5-1]: GS [VII C/11/9](https://gesetze.gl.ch/data/VII-C.11.9/de)
 
@@ -63,3 +63,5 @@ SBE IX/7 351
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 21.03.2006 | 07.05.2006 | Erlass | Erstfassung | SBE IX/7 351 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 25 |
+| 22.04.2014 | 01.09.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 25 |
