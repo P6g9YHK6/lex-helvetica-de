@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [II E/2](II%20E-2%20Gemeindegesetz%20%28GG%29.md) | Gemeindegesetz | GG | 2002-08-01 | 2013-05-05 ([GL 2013 21](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/29/pdf_file)) |
+| [II E/2](II%20E-2%20Gemeindegesetz%20%28GG%29.md) | Gemeindegesetz | GG | 2002-08-01 | 2014-09-01 ([GL SBE 2014 39](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/119/pdf_file)) |
