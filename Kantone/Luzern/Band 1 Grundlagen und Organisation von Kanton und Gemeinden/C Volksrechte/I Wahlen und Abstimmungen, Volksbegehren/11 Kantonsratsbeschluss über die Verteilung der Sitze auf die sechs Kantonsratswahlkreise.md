@@ -3,48 +3,56 @@ canton: "LU"
 nr: "11"
 title: "Kantonsratsbeschluss über die Verteilung der Sitze auf die sechs Kantonsratswahlkreise"
 link: "https://srl.lu.ch/app/de/texts_of_law/11"
-version_date: "2010-12-12"
+version_date: "2014-09-14"
 type: "Anderes"
 adopted: "2026-10-20"
 in_force_since: "2002-09-09"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 11 Kantonsratsbeschluss über die Verteilung der Sitze auf die sechs Kantonsratswahlkreise 
+# Kantonsratsbeschluss über die Verteilung der Sitze auf die sechs Kantonsratswahlkreise
 
-## vom 6. Dezember 2010* (Stand 12. Dezember 2010)
+vom 08.09.2014 (Stand 14.09.2014)
 
-Der Kantonsrat des Kantons Luzern,
+Der Kantonsratsrat des Kantons Luzern,
 
-gestützt auf § 19 Absatz 3 der Kantonsverfassung vom 17. Juni 2007[^vom_6_dezember_2010_stand_12_dezember_20-1] und § 95 Absatz 3 des Stimmrechtsgesetzes vom 25. Oktober 1988[^vom_6_dezember_2010_stand_12_dezember_20-2] , nach Einsicht in die Botschaft des Regierungsrates vom 19. Oktober 2010[^vom_6_dezember_2010_stand_12_dezember_20-3] ,
+gestützt auf § 19 Absatz 3 der Kantonsverfassung vom 17. Juni 2007[^preamble-1] und § 95 Absatz 3 des Stimmrechtsgesetzes vom 25. Oktober 1988[^preamble-2],
+
+nach Einsicht in die Botschaft des Regierungsrates vom 19. August 2014[^preamble-3],
 
 beschliesst:
 
-1\. Die 120 Sitze des Kantonsrates werden für die Kantonsratswahlen von 2011 wie folgt auf die sechs Wahlkreise verteilt:
+[^preamble-1]: SRL Nr. [1](https://srl.lu.ch/data/1/de)
+[^preamble-2]: SRL Nr. [10](https://srl.lu.ch/data/10/de)
+[^preamble-3]: KR 2014 1430
 
-| Wahlkreis | ständige | Sitzzahl |
+## § 1 <a id="art-1"></a>
+
+<sup>1</sup> Die 120 Sitze des Kantonsrates werden für die Kantonsratswahlen von 2015 wie folgt auf die sechs Wahlkreise verteilt:
+
+| Wahlkreis | ständige Wohnbevölkerung | Sitzzahl |
 |---|---|---|
+| Luzern-Stadt | 80'501 | 25 |
+| Luzern-Land | 97'958 | 30 |
+| Hochdorf | 68'692 | 21 |
+| Sursee | 69'213 | 21 |
+| Willisau | 51'009 | 16 |
+| Entlebuch | 22'976 | 7 |
 
-Wohnbevölkerung
+## § 2 <a id="art-2"></a>
 
-| Luzern-Stadt | 76 702 | 25 |
-|---|---|---|
-| Luzern-Land | 94 197 | 30 |
-| Hochdorf | 65 462 | 21 |
-| Sursee | 65 252 | 21 |
-| Willisau | 48 634 | 16 |
-| Entlebuch | 22 606 | 7 |
+<sup>1</sup> Der Kantonsratsbeschluss über die Verteilung der Sitze auf die sechs Kantonsratswahlkreise vom 6. Dezember 2010[^art_2-1] wird aufgehoben.
 
-2
+[^art_2-1]: G 2010 342 (SRL Nr. 11)
 
-2\. Der Grossratsbeschluss über die Verteilung der Grossratsmandate auf die sechs Grossratswahlkreise vom 7. November 2006[^vom_6_dezember_2010_stand_12_dezember_20-4]  wird aufgehoben. 3. Dieser Kantonsratsbeschluss tritt sofort in Kraft. Er ist zu veröffentlichen.[^vom_6_dezember_2010_stand_12_dezember_20-5]
+## § 3 <a id="art-3"></a>
 
-Luzern, 6. Dezember 2010
+<sup>1</sup> Dieser Kantonsratsbeschluss tritt sofort in Kraft. Er ist zu veröffentlichen.
 
-Im Namen des Kantonsrates Der Präsident: Hans Luternauer Der Staatsschreiber: Markus Hodel
+K 2014 2578 | G 2014 349
 
-[^vom_6_dezember_2010_stand_12_dezember_20-1]: SRL Nr. 1
-[^vom_6_dezember_2010_stand_12_dezember_20-2]: SRL Nr. 10
-[^vom_6_dezember_2010_stand_12_dezember_20-3]: Erscheint in den Verhandlungen des Kantonsrates 2010.
-[^vom_6_dezember_2010_stand_12_dezember_20-4]: G 2006 329 (SRL Nr. 11)
-[^vom_6_dezember_2010_stand_12_dezember_20-5]: Dieser Beschluss wurde am 11. Dezember 2010 im Luzerner Kantonsblatt publiziert (K 2010 3532) und trat damit am 12. Dezember 2010 in Kraft. 
+## Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 08.09.2014 | 14.09.2014 | Erlass | Erstfassung | K 2014 2578 \| G 2014 349 |
