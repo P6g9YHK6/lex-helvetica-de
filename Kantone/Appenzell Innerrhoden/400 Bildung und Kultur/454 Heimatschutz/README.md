@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [454.001](454.001%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Moorlandschaften%20Schw%C3%A4galp%20und%20F%C3%A4hnerenspitz.md) | Standeskommissionsbeschluss über die Moorlandschaften Schwägalp und Fähnerenspitz |  | 2001-04-03 | 2006-08-14 |
+| [454.001](454.001%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Moorlandschaften%20Schw%C3%A4galp%20und%20F%C3%A4hnerenspitz.md) | Standeskommissionsbeschluss über die Moorlandschaften Schwägalp und Fähnerenspitz |  | 2001-04-03 | 2014-09-16 |
