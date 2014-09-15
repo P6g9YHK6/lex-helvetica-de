@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [744.301](744.301%20Standeskommissionsbeschluss%20zur%20eidg.%20Automobilkonzessionsverordnung.md) | Standeskommissionsbeschluss zur eidg. Automobilkonzessionsverordnung |  | 2004-08-16 | 2004-08-16 |
+| [744.301](744.301%20Standeskommissionsbeschluss%20zur%20eidg.%20Automobilkonzessionsverordnung.md) | Standeskommissionsbeschluss zur eidg. Automobilkonzessionsverordnung |  | 2004-08-16 | 2014-09-16 |
