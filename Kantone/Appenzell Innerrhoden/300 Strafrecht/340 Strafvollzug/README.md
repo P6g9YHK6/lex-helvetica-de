@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [340.001](340.001%20Standeskommissionsbeschluss%20%C3%BCber%20das%20Kantonsgef%C3%A4ngnis.md) | Standeskommissionsbeschluss über das Kantonsgefängnis |  | 1995-04-04 | 2006-08-14 |
+| [340.001](340.001%20Standeskommissionsbeschluss%20%C3%BCber%20das%20Kantonsgef%C3%A4ngnis.md) | Standeskommissionsbeschluss über das Kantonsgefängnis |  | 1995-04-04 | 2014-09-16 |
 | [340.002](340.002%20Standeskommissionsbeschluss%20%C3%BCber%20den%20tageweisen%20Strafvollzug%20und%20die%20Halbgefangenschaft.md) | Standeskommissionsbeschluss über den tageweisen Strafvollzug und die Halbgefangenschaft |  | 1995-04-04 | 2006-08-14 |
 | [340.003](340.003%20Standeskommissionsbeschluss%20%C3%BCber%20die%20gemeinn%C3%BCtzige%20Arbeit%20im%20Strafvollzug.md) | Standeskommissionsbeschluss über die gemeinnützige Arbeit im Strafvollzug |  | 1996-10-01 | 2006-08-14 |
 | [340.910](340.910%20Konkordat%20%C3%BCber%20die%20Kosten%20des%20Strafvollzugs.md) | Konkordat über die Kosten des Strafvollzugs |  | 1948-02-11 | 1948-02-11 |
