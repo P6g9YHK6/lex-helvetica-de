@@ -1,23 +1,23 @@
 ---
 canton: "GL"
 nr: "VIII D/13/2"
-title: "Verordnung über den Vollzug des kantonalen Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
+title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 short: "Ergänzungsleistungsverordnung, ELV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.13.2"
-version_date: "2014-09-01"
+version_date: "2014-09-23"
 type: "Verordnung"
 adopted: "2007-11-27"
 in_force_since: "1990-01-01"
 source_format: "lexwork"
 ---
 
-# Verordnung über den Vollzug des kantonalen Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
+# Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
 
-Vom 27.11.2007 (Stand 01.09.2014)
+Vom 27.11.2007 (Stand 23.09.2014)
 
 Der Regierungsrat,
 
-gestützt auf die Artikel 2, 4, 6 und 7 des Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^preamble-1],
+gestützt auf die Artikel 2, 4, 6 und 7 des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^preamble-1],
 
 verordnet:
 
@@ -344,3 +344,5 @@ SBE X/6 414
 | 29.10.2013 | 01.01.2014 | Art. 15 | aufgehoben | SBE 2013 39 |
 | 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 26 |
 | 03.07.2014 | 01.01.2014 | Art. 16 Abs. 4 | geändert | SBE 2014 32 |
+| 23.09.2014 | 23.09.2014 | Erlasstitel | geändert | SBE 2014 63 |
+| 23.09.2014 | 23.09.2014 | Ingress | geändert | SBE 2014 63 |
