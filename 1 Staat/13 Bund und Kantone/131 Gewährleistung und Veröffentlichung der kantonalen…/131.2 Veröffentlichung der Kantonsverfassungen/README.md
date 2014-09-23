@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [131.211](131.211%20Verfassung%20des%20Kantons%20Z%C3%BCrich.md) | Verfassung des Kantons Zürich, vom 27. Februar 2005 |  | 2006-01-01 | 2011-09-29 |
+| [131.211](131.211%20Verfassung%20des%20Kantons%20Z%C3%BCrich.md) | Verfassung des Kantons Zürich, vom 27. Februar 2005 |  | 2006-01-01 | 2014-09-24 |
 | [131.212](131.212%20Verfassung%20des%20Kantons%20Bern%20%28KV%29.md) | Verfassung des Kantons Bern, vom 6. Juni 1993 (KV) | KV | 1995-01-01 | 2014-09-24 |
 | [131.213](131.213%20Verfassung%20des%20Kantons%20Luzern.md) | Verfassung des Kantons Luzern, vom 17. Juni 2007 |  | 2008-01-01 | 2008-01-01 ([fga/2008/359](https://fedlex.data.admin.ch/eli/fga/2008/359)) |
 | [131.214](131.214%20Verfassung%20des%20Kantons%20Uri.md) | Verfassung des Kantons Uri, vom 28. Oktober 1984 |  | 1985-01-01 | 2013-09-23 |
