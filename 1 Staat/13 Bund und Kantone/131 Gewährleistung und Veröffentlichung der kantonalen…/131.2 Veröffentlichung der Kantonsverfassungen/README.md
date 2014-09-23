@@ -25,7 +25,7 @@
 | [131.224.1](131.224.1%20Verfassung%20des%20Kantons%20Appenzell%20A.%20Rh.md) | Verfassung des Kantons Appenzell A. Rh., vom 30. April 1995 |  | 1996-05-01 | 2011-09-29 ([fga/1996/1_1021_965_841](https://fedlex.data.admin.ch/eli/fga/1996/1_1021_965_841)) |
 | [131.224.2](131.224.2%20Verfassung%20f%C3%BCr%20den%20Eidgen%C3%B6ssischen%20Stand%20Appenzell%20I.%20Rh.md) | Verfassung für den Eidgenössischen Stand Appenzell I. Rh., vom 24. November 1872 |  | 1873-04-27 | 2013-03-11 |
 | [131.225](131.225%20Verfassung%20des%20Kantons%20St.%20Gallen.md) | Verfassung des Kantons St. Gallen, vom 10. Juni 2001 |  | 2003-01-01 | 2010-06-08 |
-| [131.226](131.226%20Verfassung%20des%20Kantons%20Graub%C3%BCnden.md) | Verfassung des Kantons Graubünden, vom 14. September 2003 |  | 2004-01-01 | 2013-09-23 |
+| [131.226](131.226%20Verfassung%20des%20Kantons%20Graub%C3%BCnden.md) | Verfassung des Kantons Graubünden, vom 14. September 2003 |  | 2004-01-01 | 2014-09-24 |
 | [131.227](131.227%20Verfassung%20des%20Kantons%20Aargau.md) | Verfassung des Kantons Aargau, vom 25. Juni 1980 |  | 1982-01-01 | 2013-09-23 |
 | [131.228](131.228%20Verfassung%20des%20Kantons%20Thurgau.md) | Verfassung des Kantons Thurgau, vom 16. März 1987 |  | 1990-01-01 | 2013-03-11 |
 | [131.229](131.229%20Verfassung%20von%20Republik%20und%20Kanton%20Tessin.md) | Verfassung von Republik und Kanton Tessin, vom 14. Dezember 1997 |  | 1998-01-01 | 2006-06-12 |
