@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [232.923](232.923%20Kantonsratsbeschluss%20%C3%BCber%20die%20Finanzierung%20von%20Ausr%C3%BCstung%20und%20Miete%20f%C3%BCr%20das%20Berufs%E2%80%A6.md) | Kantonsratsbeschluss über die Finanzierung von Ausrüstung und Miete für das Berufs- und Weiterbildungszentrum für Gesundheitsberufe St.Gallen sowie für das Berufs- und Weiterbildungszentrum Sarganserland |  | 2004-06-29 | 2004-06-29 |
 | [232.924](232.924%20Kantonsratsbeschluss%20%C3%BCber%20Erwerb%20und%20Erweiterung%20der%20Sporthallen%20f%C3%BCr%20die%20Kantonsschule%20Sargans%20sowie%E2%80%A6.md) | Kantonsratsbeschluss über Erwerb und Erweiterung der Sporthallen für die Kantonsschule Sargans sowie das Berufs- und Weiterbildungszentrum Sarganserland |  | 2008-01-22 | 2008-01-22 |
 | [232.925](232.925%20Kantonsratsbeschluss%20%C3%BCber%20Erweiterung%20und%20Sanierung%20des%20Berufs-%20und%20Weiterbildungszentrums%E2%80%A6.md) | Kantonsratsbeschluss über Erweiterung und Sanierung des Berufs- und Weiterbildungszentrums Rorschach-Rheintal in Altstätten |  | 2008-02-24 | 2008-02-24 |
+| [232.926](232.926%20Kantonsratsbeschluss%20%C3%BCber%20den%20Teilabbruch%20und%20Ersatzneubau%20der%20Landwirtschaftsschule%20am%E2%80%A6.md) | Kantonsratsbeschluss über den Teilabbruch und Ersatzneubau der Landwirtschaftsschule am Landwirtschaftlichen Zentrum St.Gallen in Salez |  | 2014-09-29 | 2014-09-29 |
