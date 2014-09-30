@@ -4,7 +4,7 @@ nr: "854"
 title: "Gesetz über die Betreuung und Pflege im Alter"
 short: "GeBPA"
 link: "https://www.lexfind.ch/fe/de/tol/3412"
-version_date: "2013-01-01"
+version_date: "2014-10-01"
 type: "Verordnung"
 in_force_since: "2006-01-01"
 source_format: "pdf"
@@ -14,21 +14,19 @@ source_format: "pdf"
 
 # Gesetz über die Betreuung und Pflege im Alter (GeBPA)
 
-Vom 20. Oktober 2005
+Vom 20. Oktober 2005 (Stand 1. Oktober 2014)
 
-GS 35.0828 – Vademekum dieses Erlasses
+Der Landrat,
 
-Der Landrat, gestützt auf § 63 Absatz 1, § 107 Absatz 2 und § 111 der Verfassung vom 17. Mai 1984[^preamble-1] des Kantons Basel-Landschaft, beschliesst:
+gestützt auf § 63 Absatz 1, § 107 Absatz 2 und § 111 der Verfassung vom 17. Mai 1984<sup>1)</sup> des Kantons Basel-Landschaft,
 
-[^preamble-1]: GS 29.276, SGS 100
+beschliesst:
 
-## A. Allgemeine Bestimmungen
+## 1 Allgemeine Bestimmungen
 
-### § 1[^art_1-1] Zweck <a id="art-1"></a>
+### § 1 <sup>*</sup> Zweck <a id="art-1"></a>
 
-Dieses Gesetz bezweckt die Sicherstellung einer bedarfsgerechten, wirtschaftlichen und qualitativ bestmöglichen Betreuung und Pflege alter Menschen, die Hilfe beanspruchen.
-
-[^art_1-1]: Fassung vom 21. Juni 2007 (GS 36.272), in Kraft seit 1. Januar 2008.
+<sup>1</sup> Dieses Gesetz bezweckt die Sicherstellung einer bedarfsgerechten, wirtschaftlichen und qualitativ bestmöglichen Betreuung und Pflege alter Menschen, die Hilfe beanspruchen.
 
 ### § 2 Persönlichkeitsschutz <a id="art-2"></a>
 
@@ -42,61 +40,35 @@ Dieses Gesetz bezweckt die Sicherstellung einer bedarfsgerechten, wirtschaftlich
 
 <sup>2</sup> Er arbeitet mit den Gemeinden und privaten Organisationen zusammen.
 
-<sup>3</sup> Der Kanton hat insbesondere folgende Aufgaben:
+<sup>3</sup> Der Kanton hat insbesondere folgende Aufgaben: a. Er stellt in den Kantonsspitälern und der Kantonalen Psychiatrischen Klinik die Behandlung von Einwohnerinnen und Einwohnern sicher, die einer besonderen Spitalbehandlung im Alter bedürfen;
 
-a. Er stellt in den Kantonsspitälern und der Kantonalen Psychiatrischen Klinik die Behandlung von Einwohnerinnen und Einwohnern sicher, die einer besonderen Spitalbehandlung im Alter bedürfen; b. er stellt den psychogeriatrischen Konsiliardienst zugunsten und im Auftrag der Gemeinden sicher;
+1\) <sup>SGS</sup><sup>100</sup><sup>, GS 29.276</sup>
 
-c. er erhebt zuhanden insbesondere der Gemeinden die demografischen Grundlagen und erstellt fachliche Grundlagen für die Planung und die Bewirtschaftung der Alters- und Pflegeeinrichtungen;
+GS 35.0828 2
 
-d. er leistet Investitionsbeiträge an stationäre Alters- und Pflegeeinrichtungen, sofern diese bedarfsgerecht sind;
-
-e. er leistet gemeinnützigen Organisationen Beiträge für die Durchführung von Kursen in der Grundpflege;
-
-f. er übt die gesundheitspolizeiliche Aufsicht über die stationären Alters- und Pflegeeinrichtungen aus;
-
-g. er beteiligt sich personell an der Schulung der kommunalen Auskunftspersonen für Altersfragen.
+b. er stellt den psychogeriatrischen Konsiliardienst zugunsten und im Auftrag der Gemeinden sicher; c. er erhebt zuhanden insbesondere der Gemeinden die demografischen Grundlagen und erstellt fachliche Grundlagen für die Planung und die Bewirtschaftung der Alters- und Pflegeeinrichtungen; d. er leistet Investitionsbeiträge an stationäre Alters- und Pflegeeinrichtungen, sofern diese bedarfsgerecht sind; e. er leistet gemeinnützigen Organisationen Beiträge für die Durchführung von Kursen in der Grundpflege; f. er übt die gesundheitspolizeiliche Aufsicht über die stationären Alters- und Pflegeeinrichtungen aus; g. er beteiligt sich personell an der Schulung der kommunalen Auskunftspersonen für Altersfragen.
 
 ### § 4 Generelle Aufgaben der Gemeinden <a id="art-4"></a>
 
-<sup>1</sup> Die Gemeinden haben folgende Aufgaben:
-
-a. Sie erstellen für ihre Einwohnerinnen und Einwohner ein Konzept zur Betreuung und Pflege im Alter;
-
-b. sie sorgen auf der Basis der kantonalen Grundlagen für eine ausreichende ambulante und stationäre Betreuungs- und Pflegestruktur im Alter für ihre Einwohnerinnen und Einwohner;
-
-c. sie stellen die Koordination in den Bereichen der Betreuung und Pflege im Alter auf Stufe Gemeinde sicher;
-
-d. sie berücksichtigen die Anliegen der mit diesem Gesetz angesprochenen Personengruppe;
-
-e. sie regeln für alle stationären Alters- und Pflegeeinrichtungen gemeinsam die Qualitätskontrolle und legen die für die Durchführung der Kontrollen zuständige Organisation fest.
+<sup>1</sup> Die Gemeinden haben folgende Aufgaben: a. Sie erstellen für ihre Einwohnerinnen und Einwohner ein Konzept zur Betreuung und Pflege im Alter; b. sie sorgen auf der Basis der kantonalen Grundlagen für eine ausreichende ambulante und stationäre Betreuungs- und Pflegestruktur im Alter für ihre Einwohnerinnen und Einwohner; c. sie stellen die Koordination in den Bereichen der Betreuung und Pflege im Alter auf Stufe Gemeinde sicher; d. sie berücksichtigen die Anliegen der mit diesem Gesetz angesprochenen Personengruppe; e. sie regeln für alle stationären Alters- und Pflegeeinrichtungen gemeinsam die Qualitätskontrolle und legen die für die Durchführung der Kontrollen zuständige Organisation fest.
 
 <sup>2</sup> Die Gemeinden sind frei, Betreuungsformen anzubieten oder abzugelten, die in diesem Gesetz keine spezielle Erwähnung finden.
 
-<sup>3</sup> Die Gemeinden können ihre Aufgaben nach Massgabe des Gemeindegesetzes[^art_4-1] gemeinsam wahrnehmen. Sie können private gemeinnützige Institutionen damit betrauen.
-
-[^art_4-1]: GS 24.293, SGS 180
+<sup>3</sup> Die Gemeinden können ihre Aufgaben nach Massgabe des Gemeindegesetzes<sup>1)</sup> gemeinsam wahrnehmen. Sie können private gemeinnützige Institutionen damit betrauen.
 
 ### § 5 Spezielle Aufgaben der Gemeinden <a id="art-5"></a>
 
-Die Gemeinden haben insbesondere folgende Aufgaben:
+<sup>1</sup> Die Gemeinden haben insbesondere folgende Aufgaben: a. Sie stehen für Auskünfte in Altersfragen zur Verfügung und stellen die diesbezügliche Information sicher; b. <sup>*</sup> ... c. <sup>*</sup> ...
 
-a. Sie stehen für Auskünfte in Altersfragen zur Verfügung und stellen die diesbezügliche Information sicher; 3
+1\) <sup>SGS</sup><sup>180</sup><sup>, GS 24.293</sup>
 
-b. sie leisten bei Bedarf Beiträge an ihre Einwohnerinnen und Einwohner in den Alters- und Pflegeeinrichtungen der Pflegeheimliste[^art_5-1] sowie in weiteren anerkannten Einrichtungen (§ 26 Buchstabe b);
+GS 35.0828 3
 
-c. sie leisten ihren Einwohnerinnen und Einwohnern bei Bedarf Beiträge an die Kosten der Betreuung in anderen Betreuungs- oder Pflegeeinrichtungen, soweit das Gemeinderecht das vorsieht;
-
-d. sie schliessen mit den Alters- und Pflegeeinrichtungen auf ihrem Gemeindegebiet, deren Bedarf sie bejaht haben, eine Leistungsvereinbarung ab;
-
-e. sie beteiligen sich durch eine vom Verband Basellandschaftlicher Gemeinden bestimmten Vertretung an den Tarifverhandlungen mit den Krankenversicherern;
-
-f. sie schulen die Auskunftspersonen für Altersfragen.
-
-[^art_5-1]: Fassung vom 21. Juni 2007 (GS 36.270), in Kraft seit 1. Januar 2008.
+d. sie schliessen mit den Alters- und Pflegeeinrichtungen auf ihrem Gemeindegebiet, deren Bedarf sie bejaht haben, eine Leistungsvereinbarung ab; e. <sup>*</sup> sie beteiligen sich durch eine vom Verband Basellandschaftlicher Gemeinden bestimmte Vertretung an den Verhandlungen mit den Krankenversicherern; f. sie schulen die Auskunftspersonen für Altersfragen.
 
 ### § 6 Private, gemeinnützige Institutionen <a id="art-6"></a>
 
-Werden private, gemeinnützige Institutionen mit einer in diesem Gesetz vorgesehenen Aufgabe betraut, so ist mit ihnen eine Leistungsvereinbarung abzuschliessen.
+<sup>1</sup> Werden private, gemeinnützige Institutionen mit einer in diesem Gesetz vorgesehenen Aufgabe betraut, so ist mit ihnen eine Leistungsvereinbarung abzuschliessen.
 
 ### § 7 Schweigepflicht und Datenschutz <a id="art-7"></a>
 
@@ -110,25 +82,19 @@ Werden private, gemeinnützige Institutionen mit einer in diesem Gesetz vorgeseh
 
 <sup>1</sup> Die Gemeinden können zur Überprüfung der Angaben, die beitragsbeanspruchende Personen zu ihrer finanziellen Leistungskraft gemacht haben, in die eigenen und kantonalen Steuerdaten Einblick nehmen, insbesondere auch in das Schenkungsregister der kantonalen Steuerverwaltung. Die Gemeinden können bei Bedarf und nach Möglichkeit auch auf ausserkantonale Daten zurückgreifen.
 
-<sup>2</sup> Die Alters- und Pflegeheime gewähren den kommunalen Rechnungsprüfungskommissionen Einblick in die Abrechnung der Gemeindebeiträge.
+<sup>2</sup> … <sup>*</sup>
 
-### § 9 Direkte Rechnungsstellung und Zahlung <a id="art-9"></a>
+### § 9 <sup>*</sup> … <a id="art-9"></a>
 
-<sup>1</sup> Die Alters- und Pflegeheime sowie die ihnen gleichgestellten Leistungserbringer (kurz: stationäre Leistungserbringer) stellen für die Beiträge, die ihren Bewohnerinnen und Bewohnern an die Kosten des Aufenthalts, der Pflege und der Betreuung von der Gemeinde und den Krankenversicherungen zustehen, den Krankenversicherern und den Gemeinden je direkt Sammelrechnungen. Krankenversicherer und Gemeinden bezahlen ihre Beiträge rechtsgültig direkt den stationären Leistungserbringern.
+### § 10 <sup>*</sup> Abtretung von Forderungen <a id="art-10"></a>
 
-### § 10[^art_10-1] Abtretung von Forderungen <a id="art-10"></a>
+<sup>1</sup> Werden die periodischen Rechnungen einer stationären Alters- und Pflegeeinrichtung trotz Mahnungen nicht beglichen, so kann diese verlangen, dass ihr Forderungen der Bewohnerin oder des Bewohners bis zum Umfang der Pensions- und Betreuungskosten abzüglich der Bei-träge der Sozialversicherungen abzutreten sind oder dass im Falle unabtretbarer Forderungen die Schuldnerin oder der Schuldner zur Auszahlung an den Leistungserbringer zu ermächtigen ist.
 
-Werden die periodischen Rechnungen einer stationären Alters- und Pflegeeinrichtung trotz Mahnungen nicht beglichen, so kann diese verlangen, dass ihr Forderungen der Bewohnerin oder des Bewohners bis zum Umfang der Pensions- und Betreuungskosten abzüglich der Bei-träge der Sozialversicherungen abzutreten sind oder dass im Falle unabtretbarer Forderungen die Schuldnerin oder der Schuldner zur Auszahlung an den Leistungserbringer zu ermächtigen ist.
+GS 35.0828 4
 
-[^art_10-1]: Fassung vom 21. Juni 2007 (GS 36.270), in Kraft seit 1. Januar 2008.
+### § 11 <sup>*</sup> Hilfestellung durch die stationären Alters- und Pflegeeinrichtungen <a id="art-11"></a>
 
-### § 11[^art_11-1] Hilfestellung durch die stationären Alters- und <a id="art-11"></a>
-
-[^art_11-1]: Fassung vom 21. Juni 2007 (GS 36.270), in Kraft seit 1. Januar 2008.
-
-## Pflegeeinrichtungen
-
-Die stationären Alters- und Pflegeeinrichtungen helfen ihren Bewohnerinnen und Bewohnern bei der Geltendmachung der Beiträge der Sozialversicherungen und anderer Kostengaranten.
+<sup>1</sup> Die stationären Alters- und Pflegeeinrichtungen helfen ihren Bewohnerinnen und Bewohnern bei der Geltendmachung der Beiträge der Sozialversicherungen und anderer Kostengaranten.
 
 ### § 12 Mitwirkungspflicht beitragsbeanspruchender Personen <a id="art-12"></a>
 
@@ -138,83 +104,57 @@ Die stationären Alters- und Pflegeeinrichtungen helfen ihren Bewohnerinnen und 
 
 ### § 13 Vertretung beitragsbeanspruchender Personen <a id="art-13"></a>
 
-<sup>1</sup> Für eine beitragsbeanspruchende Person können handeln:
+<sup>1</sup> Für eine beitragsbeanspruchende Person können handeln: a. die gesetzliche Vertretung; b. Personen, die über eine persönliche Vollmacht verfügen.
 
-a. die gesetzliche Vertretung;
+<sup>2</sup> Für beitragsbeanspruchende Personen können auch Personen aus dem Familienkreis handeln, die über eine Bankvollmacht zur Bezahlung der Kosten verfügen und die bereits das Beitragsgesuch eingereicht und unterzeichnet haben.
 
-b. Personen, die über eine persönliche Vollmacht verfügen.
+## 2 Stationäre Alters- und Pflegeeinrichtungen
 
-<sup>2</sup> Für beitragsbeanspruchende Personen können auch Personen aus dem Familienkreis handeln, die über eine Bankvollmacht zur Bezahlung der Kosten verfügen und die bereits das Beitragsgesuch eingereicht und unterzeichnet haben. 5
+### 2.1 Allgemeines
 
-## B. Stationäre Alters- und Pflegeeinrichtungen
+#### § 14 Definition stationäre Alters- und Pflegeeinrichtung <a id="art-14"></a>
 
-## I. Allgemeines
+<sup>1</sup> Stationäre Alters- und Pflegeeinrichtungen im Sinne dieses Gesetzes sind: a. Alters- und Pflegeheime; b. Pflegeabteilungen von Heimen; c. Tages- oder Nachtangebote als Abteilungen von Heimen; d. Pflegewohnungen.
 
-### § 14 Definition stationäre Alters- und Pflegeeinrichtung <a id="art-14"></a>
+GS 35.0828 5
 
-Stationäre Alters- und Pflegeeinrichtungen im Sinne dieses Gesetzes sind:
-
-a. Alters- und Pflegeheime;
-
-b. Pflegeabteilungen von Heimen;
-
-c. Tages- oder Nachtangebote als Abteilungen von Heimen;
-
-d. Pflegewohnungen.
-
-### § 15 Gesundheitspolizeiliche Aufsicht <a id="art-15"></a>
+#### § 15 Gesundheitspolizeiliche Aufsicht <a id="art-15"></a>
 
 <sup>1</sup> Die stationären Alters- und Pflegeeinrichtungen stehen unter der gesundheitspolizeilichen Aufsicht des Kantons.
 
 <sup>2</sup> Diese beinhaltet insbesondere die Überprüfung, ob die bestehenden Einrichtungen und das vorgesehene Personal die Betreuung und Pflege der Bewohnerinnen und Bewohner im Sinne dieses Gesetzes gewährleisten können.
 
-<sup>2bis</sup> Im Weiteren umfasst sie die Überprüfung, ob die Betreuungsverträge im Sinne von Artikel 382 Absatz 1 ZGB und die Protokolle über die Einschränkung der Bewegungsfreiheit im Sinne von Artikel 384 Absatz 1 ZGB vorhanden sind und den gesetzlichen Vorgaben entsprechen.[^art_15-1]
+<sup>2bis</sup> Im Weiteren umfasst sie die Überprüfung, ob die Betreuungsverträge im Sinne von Artikel 382 Absatz 1 ZGB und die Protokolle über die Einschränkung der Bewegungsfreiheit im Sinne von Artikel 384 Absatz 1 ZGB vorhanden sind und den gesetzlichen Vorgaben entsprechen. <sup>*</sup>
 
 <sup>3</sup> Die stationären Alters- und Pflegeeinrichtungen werden periodisch überprüft. Genügen sie den Anforderungen nicht, können Massnahmen bis hin zur Schliessung verfügt werden.
 
-[^art_15-1]: Ergänzung vom 8. März 2012 (wg. GS 37.893), in Kraft seit 1. Januar 2013.
-
-### § 16 Leistungsvereinbarungen <a id="art-16"></a>
+#### § 16 Leistungsvereinbarungen <a id="art-16"></a>
 
 <sup>1</sup> Die Gemeinden legen in der Leistungsvereinbarung mit den stationären Alters- und Pflegeeinrichtungen auf ihrem Gebiet den Grad ihrer Mitbestimmung fest.
 
-<sup>2</sup> In der Leistungsvereinbarung sind insbesondere zu regeln:
+<sup>2</sup> In der Leistungsvereinbarung sind insbesondere zu regeln: a. die Qualitätssicherung; b. das Controlling; c. die Budget-, Rechnungs- und Tarifgenehmigung.
 
-a. die Qualitätssicherung;
+<sup>3</sup> Die Leistungsvereinbarung führt zur Aufnahme in die Pflegeheimliste des Kantons.
 
-b. das Controlling;
+### 2.2 Investitionsbeiträge des Kantons
 
-c. die Budget-, Rechnungs- und Tarifgenehmigung.
+#### § 17 Grundsatz <a id="art-17"></a>
 
-<sup>3</sup> Die Leistungsvereinbarung führt zur Aufnahme in die Pflegeheimliste des Kantons. 6
+<sup>1</sup> Der Kanton gewährt - sofern die nachfolgenden Voraussetzungen erfüllt sind - an die stationären Alters- und Pflegeeinrichtungen abgestufte Investitionsbeiträge.
 
-## II. Investitionsbeiträge des Kantons
+#### § 18 Voraussetzungen <a id="art-18"></a>
 
-### § 17 Grundsatz <a id="art-17"></a>
+<sup>1</sup> Beitragsberechtigt sind stationäre Alters- und Pflegeeinrichtungen, wenn sie: a. einem von einer oder von mehreren Gemeinden anerkannten Bedarf entsprechen und zeitgemäss und zweckmässig sind, b. von Gemeinden oder von privaten gemeinnützigen Institutionen erstellt, getragen und betrieben werden, und c. im AHV-Alter stehende pflege-, jedoch nicht spitalbehandlungsbedürftige Personen aufnehmen.
 
-Der Kanton gewährt - sofern die nachfolgenden Voraussetzungen erfüllt sind - an die stationären Alters- und Pflegeeinrichtungen abgestufte Investitionsbeiträge.
+GS 35.0828 6
 
-### § 18 Voraussetzungen <a id="art-18"></a>
-
-<sup>1</sup> Beitragsberechtigt sind stationäre Alters- und Pflegeeinrichtungen, wenn sie:
-
-a. einem von einer oder von mehreren Gemeinden anerkannten Bedarf entsprechen und zeitgemäss und zweckmässig sind,
-
-b. von Gemeinden oder von privaten gemeinnützigen Institutionen erstellt, getragen und betrieben werden, und
-
-c. im AHV-Alter stehende pflege-, jedoch nicht spitalbehandlungsbedürftige Personen aufnehmen.
-
-<sup>2</sup> Die Alters- und Pflegeheime müssen zudem
-
-a. über die baulichen Voraussetzungen für gemeinsame Aktivitäten sowie für die Betreuung von zunehmend unruhigen oder desorientierten Pflegebedürftigen (Demenzkranke) verfügen und
-
-b. eine in ihrem Einzugsgebiet noch fehlende Stützpunktfunktion vorsehen und die dafür notwendigen baulichen Voraussetzungen schaffen sowie Entlastungsbetten aufweisen.
+<sup>2</sup> Die Alters- und Pflegeheime müssen zudem a. über die baulichen Voraussetzungen für gemeinsame Aktivitäten sowie für die Betreuung von zunehmend unruhigen oder desorientierten Pflegebedürftigen (Demenzkranke) verfügen und b. eine in ihrem Einzugsgebiet noch fehlende Stützpunktfunktion vorsehen und die dafür notwendigen baulichen Voraussetzungen schaffen sowie Entlastungsbetten aufweisen.
 
 <sup>3</sup> Gemeinnützigen, privaten Institutionen wird der Investitionsbeitrag des Kantons nur dann gewährt, wenn diese mit der Standortgemeinde eine Leistungsvereinbarung abschliessen.
 
 <sup>4</sup> Im Einzelfall wird der Investitionsbeitrag des Kantons nur gewährt, wenn die Trägerschaft der Alters- und Pflegeeinrichtung die Finanzierung des Investitionsvorhabens gewährleisten kann.
 
-### § 19 Private, nicht gemeinnützige Alters- und Pflegeheime <a id="art-19"></a>
+#### § 19 Private, nicht gemeinnützige Alters- und Pflegeheime <a id="art-19"></a>
 
 <sup>1</sup> Private, nicht gemeinnützige stationäre Alters- und Pflegeeinrichtungen haben auch mit der Leistungsvereinbarung der Standortgemeinde keinen Anspruch auf Investitionsbeiträge des Kantons.
 
@@ -222,160 +162,265 @@ b. eine in ihrem Einzugsgebiet noch fehlende Stützpunktfunktion vorsehen und di
 
 <sup>3</sup> Die Leistungsvereinbarung der Standortgemeinde führt jedoch zur Aufnahme auf die Pflegeheimliste des Kantons.
 
-### § 20 Beitragshöhe <a id="art-20"></a>
+#### § 20 Beitragshöhe <a id="art-20"></a>
 
-<sup>1</sup> Der Kanton gewährt Investitionsbeiträge in folgender Höhe: 7
+<sup>1</sup> Der Kanton gewährt Investitionsbeiträge in folgender Höhe: a. CHF 200'000 pro neu geschaffenes Bett in einem bestehenden oder einem neuen Alters- und Pflegeheim; b. CHF 220'000 pro neu geschaffenes Bett in einer Abteilung für Demenzkranke in einem bestehenden oder einem neuen Alters- und Pflegeheim; c. CHF 30'000 pro neu geschaffenem Bett in einer bestehenden, einem Alters- und Pflegeheim angegliederten Pflegewohnung, oder in einer eigenständig betriebenen Pflegewohnung einer gemeinnützigen Institution.
 
-a. 200'000 Fr. pro neu geschaffenes Bett in einem bestehenden oder einem neuen Alters- und Pflegeheim;
+<sup>2</sup> Für Nachtstrukturen wird in Alters- und Pflegeheimen in Verbindung mit Tagesstrukturen pro Bett der entsprechende Investitionsbeitrag gewährt; für Tagesstrukturen in Verbindung mit Nachtstrukturen wird ein vom Regierungsrat festzulegender Beitrag pro m³ gewährt.
 
-b. 220'000 Fr. pro neu geschaffenes Bett in einer Abteilung für Demenzkranke in einem bestehenden oder einem neuen Alters- und Pflegeheim;
-
-c. 30'000 Fr. pro neu geschaffenem Bett in einer bestehenden, einem Alters- und Pflegeheim angegliederten Pflegewohnung, oder in einer eigenständig betriebenen Pflegewohnung einer gemeinnützigen Institution.
-
-<sup>2</sup> Für Nachtstrukturen wird in Alters- und Pflegeheimen in Verbindung mit Tagesstrukturen pro Bett der entsprechende Investitionsbeitrag gewährt; für Tagesstrukturen in Verbindung mit Nachtstrukturen wird ein vom Regierungsrat festzulegender Beitrag pro[^art_20-1] m gewährt.
-
-[^art_20-1]: Aufgehoben am 21. Juni 2007 (GS 36.270), mit Wirkung ab 1. Januar 2008.
-
-### § 21 Verfahren <a id="art-21"></a>
+#### § 21 Verfahren <a id="art-21"></a>
 
 <sup>1</sup> Der Regierungsrat regelt die Berechnung der anerkannten Betten und das Beitragsverfahren.
 
+GS 35.0828 7
+
 <sup>2</sup> Die Beitragshöhe in Abhängigkeit der anerkannten Betten wird von der zuständigen Direktion verfügt.
 
-<sup>3</sup> Die Auszahlung wird entsprechend dem Baufortschritt getätigt, sofern die Ankündigung des Baubeginns im ersten Quartal des Vorjahres erfolgt ist.
+<sup>3</sup> Die Auszahlung wird entsprechend dem Baufortschritt getätigt, sofern die Ankündigung des Baubeginns im 1. Quartal des Vorjahres erfolgt ist.
 
-### § 22 Rückerstattungspflicht <a id="art-22"></a>
+#### § 22 Rückerstattungspflicht <a id="art-22"></a>
 
 <sup>1</sup> Werden Bauten vor Ablauf von 25 Jahren (Alters- und Pflegeheime) oder von 10 Jahren (Pflegewohnungen) seit der Schlusszahlung zweckentfremdet oder auf eine nicht gemeinnützige Trägerschaft übertragen, so sind die Investitionsbeiträge zurückzuerstatten.
 
-<sup>2</sup> Der zurückzuerstattende Betrag vermindert sich pro Jahr bestimmungsgemässer Nutzung bei Alters- und Pflegeheimen um 4 Prozent, bei Pflegewohnungen um 10 Prozent.
+<sup>2</sup> Der zurückzuerstattende Betrag vermindert sich pro Jahr bestimmungsgemässer Nutzung bei Alters- und Pflegeheimen um 4%, bei Pflegewohnungen um 10%.
 
 <sup>3</sup> Diese Rückerstattungspflicht ist bei Alters- und Pflegeheimen im Grundbuch oder im Katasterbuch anzumerken.
 
-### § 23 Verzinsung der Investitionsbeiträge <a id="art-23"></a>
+#### § 23 Verzinsung der Investitionsbeiträge <a id="art-23"></a>
 
-<sup>1</sup> Heimbewohnerinnen und Heimbewohner, die einen vom Kanton subventionierten Pflegeplatz beanspruchen und zwischen der Vollendung des 20. Lebensjahres und dem Heimeintritt nicht mindestens fünf Jahre im Kanton Wohnsitz hatten, haben bis zur Erfüllung dieser Frist den auf ihren Pflegeplatz entfallenden Betrag pauschal zu Gunsten des Kantons zu verzinsen.[^art_23-1]
+<sup>1</sup> Heimbewohnerinnen und Heimbewohner, die einen vom Kanton subventionierten Pflegeplatz beanspruchen und zwischen der Vollendung des 20. Lebensjahres und dem Heimeintritt nicht mindestens 5 Jahre im Kanton Wohnsitz hatten, haben bis zur Erfüllung dieser Frist den auf ihren Pflegeplatz entfallenden Betrag pauschal zugunsten des Kantons zu verzinsen. <sup>*</sup>
 
 <sup>2</sup> Der Regierungsrat legt die Pauschale fest.
 
-<sup>3</sup> Die Alters- und Pflegeeinrichtungen stellen der zuständigen kantonalen Behörde die zum Vollzug dieser Bestimmung erforderlichen Daten zur Verfügung. 8
+<sup>3</sup> Die Alters- und Pflegeeinrichtungen stellen der zuständigen kantonalen Behörde die zum Vollzug dieser Bestimmung erforderlichen Daten zur Verfügung.
 
-Die Gemeinden können in den Leistungsvereinbarungen für allfällige Gemeindeinvestitionsbeiträge dieselbe Regelung zu Gunsten der Gemeinden vorsehen.
+<sup>4</sup> Die Gemeinden können in den Leistungsvereinbarungen für allfällige Gemeindeinvestitionsbeiträge dieselbe Regelung zugunsten der Gemeinden vorsehen.
 
-[^art_23-1]: Fassung vom 21. Juni 2007 (GS 36.270), in Kraft seit 1. Januar 2008.
+### 2.3 Tarife
 
-## III. Tarife
-
-### § 24 Kostendeckende Heim-Tarife <a id="art-24"></a>
+#### § 24 Kostendeckende Heim-Tarife <a id="art-24"></a>
 
 <sup>1</sup> Die nicht kantonalen Alters- und Pflegeeinrichtungen, die in der Pflegeheimliste aufgeführt sind, erheben zur Deckung ihrer Pensions-, Betreuungs- und Pflegekosten kostendeckende Tarife.
 
-<sup>2</sup> …[^art_24-1]
+<sup>2</sup> ... <sup>*</sup>
 
 <sup>3</sup> Die Tarife sind für mindestens ein Kalenderjahr festzulegen.
 
 <sup>4</sup> In den Pensionskosten ist der Finanzierungsbedarf für künftige Umbauten, Renovationen und Ersatzanschaffungen von Mobiliar vorzusehen.
 
-[^art_24-1]: Aufgehoben am 21. Juni 2007 (GS 36.270), mit Wirkung ab 1. Januar 2008.
+GS 35.0828 8
 
-### § 25 Abstufungen <a id="art-25"></a>
+#### § 25 Abstufungen <a id="art-25"></a>
 
-Die Pflegekosten werden nach den bundesrechtlichen Vorschriften, die für die Leistungen der Krankenversicherer Geltung haben, abgestuft. Für die Abstufung der Betreuungskosten ist diese Abstufung der Pflegekosten massgebend.
+<sup>1</sup> Die Pflegekosten werden nach den bundesrechtlichen Vorschriften, die für die Leistungen der Krankenversicherer Geltung haben, abgestuft. Für die Abstufung der Betreuungskosten ist diese Abstufung der Pflegekosten massgebend.
 
-## IV. Beiträge der Gemeinden an die Pensions- und Betreuungskosten[^iv_beiträge_der_gemeinden_an_die_pension-1]
+### 2.4 Beiträge der Gemeinden an die Pensions- und Betreuungskosten <sup>*</sup>
 
-[^iv_beiträge_der_gemeinden_an_die_pension-1]: Fassung vom 21. Juni 2007 (GS 36.270), in Kraft seit 1. Januar 2008.
+#### § 26 <sup>*</sup> … <a id="art-26"></a>
 
-## §§ 26 – 37[^26_373-1]
+#### § 27 <sup>*</sup> … <a id="art-27"></a>
 
-[^26_373-1]: Aufgehoben am 21. Juni 2007 (GS 36.270), mit Wirkung ab 1. Januar 2008.
+#### § 28 <sup>*</sup> ... <a id="art-28"></a>
 
-### § 38[^art_38-1] Gemeindebeiträge <a id="art-38"></a>
+#### § 29 <sup>*</sup> ... <a id="art-29"></a>
 
-<sup>1</sup> Die Gemeinden richten Bewohnerinnen und Bewohnern, die keine oder reduzierte Ergänzungsleistungen erhalten und deren finanzielle Leistungskraft nicht ausreicht, Beiträge zur Deckung der Heimkosten aus. Zuständig ist die Gemeinde, in welcher die Bewohnerin oder der Bewohner vor dem Heimeintritt Wohnsitz gehabt hat.
+#### § 30 <sup>*</sup> ... <a id="art-30"></a>
 
-<sup>2</sup> Sie können die Beiträge, die sie wegen eines Einkünfte- oder Vermögenswerteverzichts auszurichten haben, bei den Begünstigten zurückfordern. Der zulässige Umfang der Rückforderung nimmt in demjenigen Mass ab, wie die Bundesgesetzgebung über die Ergänzungsleistungen die Abnahme der Anrechnung von verzichteten Einkünften und Vermögenswerten regelt. Für nicht zurückerhaltene Beiträge hat die Gemeinde eine Forderung gegenüber dem Nachlass. 9
+#### § 31 <sup>*</sup> ... <a id="art-31"></a>
 
-[^art_38-1]: Fassung vom 21. Juni 2007 (GS 36.270), in Kraft seit 1. Januar 2008.
+#### § 32 <sup>*</sup> ... <a id="art-32"></a>
 
-### § 39 Rückerstattungen <a id="art-39"></a>
+#### § 33 <sup>*</sup> ... <a id="art-33"></a>
 
-<sup>1</sup> Widerrechtlich bezogene Gemeindebeiträge sind samt Zinsen von den Empfängerinnen und den Empfängern oder deren Erben zurückzuerstatten.
+#### § 34 <sup>*</sup> ... <a id="art-34"></a>
 
-<sup>2</sup> Zurückzuerstatten sind ferner Gemeindebeiträge, die ohne Berücksichtigung nachträglich ausgerichteter Leistungen wie beispielsweise Ergänzungsleistungen, Hilflosenentschädigungen und Pflegeleistungen der Krankenversicherung oder Privatversicherung bereits geleistet wurden.
+#### § 35 <sup>*</sup> ... <a id="art-35"></a>
 
-<sup>3</sup> Die Rückerstattung wird von der beitragspflichtigen Gemeinde verfügt.[^art_39-1]
+#### § 36 <sup>*</sup> ... <a id="art-36"></a>
 
-[^art_39-1]: Fassung vom 21. Juni 2007 (GS 36.270), in Kraft seit 1. Januar 2008.
+#### § 37 <sup>*</sup> ... <a id="art-37"></a>
 
-## C. ...[^c_2-1]
+#### § 38 <sup>*</sup> Gemeindebeiträge <a id="art-38"></a>
 
-[^c_2-1]: Aufgehoben am 21. Juni 2007 (GS 36.270), mit Wirkung ab 1. Januar 2008.
+<sup>1</sup> Die Gemeinde richtet Bewohnerinnen und Bewohnern, deren Einkommen und Barvermögen unter Berücksichtigung allfälliger Ergänzungsleitungen nicht ausreicht, rückzahlbare Beiträge zur Deckung der Heimkosten aus.
 
-### § 40[^art_40-1] <a id="art-40"></a>
+<sup>2</sup> Zuständig ist die Gemeinde, in welcher die Bewohnerin oder der Bewohner vor dem Heimeintritt Wohnsitz gehabt hat.
 
-[^art_40-1]: Aufgehoben am 21. Juni 2007 (GS 36.270), mit Wirkung ab 1. Januar 2008.
+<sup>3</sup> Gemeindebeiträge sind gegenüber Ergänzungsleistungen subsidiär.
+
+GS 35.0828 9
+
+#### § 38a <sup>*</sup> Rückforderung von Gemeindebeiträgen <a id="art-38a"></a>
+
+<sup>1</sup> Die Gemeinde kann die an die Deckung der Heimkosten ausgerichteten Beiträge gemäss § 38 samt Zinsen bei der Bewohnerin oder beim Bewohner zurückfordern.
+
+<sup>2</sup> Beiträge, die die Gemeinde wegen eines Einkünfte- oder Vermögenswerteverzichts ausgerichtet hat, kann sie samt Zinsen bei den Begünstigten zurückfordern.
+
+<sup>3</sup> Werden Beiträge weder von der Bewohnerin oder dem Bewohner noch von den Begünstigten zurückerstattet, so hat die Gemeinde eine Forderung gegenüber dem Nachlass der Bewohnerin oder des Bewohners.
+
+<sup>4</sup> Die Höhe des Zinses entspricht dem kantonalen Vergütungszins für Vorauszahlungen bei der Staatssteuer.
+
+#### § 39 <sup>*</sup> … <a id="art-39"></a>
+
+## 3 ... <sup>*</sup>
+
+### § 40 <sup>*</sup> … <a id="art-40"></a>
 
 ### § 41 Strafen <a id="art-41"></a>
 
-<sup>1</sup> Wer vorsätzlich oder fahrlässig seine Mitwirkungspflicht nach § 12 verletzt, kann mit Busse bis zu 50'000 Franken bestraft werden.
+<sup>1</sup> Wer vorsätzlich oder fahrlässig seine Mitwirkungspflicht nach § 12 verletzt, kann mit Busse bis zu CHF 50'000 bestraft werden.
 
 <sup>2</sup> Vorbehalten bleiben die Bestimmungen des Strafgesetzbuches.
 
 <sup>3</sup> Die Busse fliesst in die Kasse der betroffenen Gemeinde(n).
 
-## D. Schlussbestimmungen
+## 4 Schlussbestimmungen
 
 ### § 42 Übergangsrecht <a id="art-42"></a>
 
 <sup>1</sup> Der Regierungsrat regelt nach Anhören der Gemeinden den Übergang der Berechnung der finanziellen Leistungskraft und der Gemeindebeiträge von der Direktion auf die Gemeinden. Er sorgt für eine Instruktion des kommunalen Fachpersonals durch das kantonale Fachpersonal.
 
-<sup>2</sup> Die Investitionsbeiträge des Kantons werden für die Dauer von 5 Jahren ab Inkrafttreten dieses Gesetzes wahlweise auf Wunsch des Heimträgers nach diesem Gesetz oder aber nach den bisher geltenden Bestimmungen der §§ 3-5
+<sup>2</sup> Die Investitionsbeiträge des Kantons werden für die Dauer von 5 Jahren ab Inkrafttreten dieses Gesetzes wahlweise auf Wunsch des Heimträgers nach diesem Gesetz oder aber nach den bisher geltenden Bestimmungen der §§ 3-5 des Alters- und Pflegeheimdekretes vom 19. Februar 1990<sup>1)</sup> gewährt.
 
-<sup>4</sup> des Alters- und Pflegeheimdekretes vom 19. Februar 1990 gewährt.
+1\) <sup>SGS</sup><sup>854.1</sup><sup>, GS 30.250</sup>
 
-### § 43[^art_43-1] <a id="art-43"></a>
+GS 35.0828 10
 
-[^art_43-1]: Aufgehoben am 21. Juni 2007 (GS 36.270), mit Wirkung ab 1. Januar 2008.
+### § 43 <sup>*</sup> … <a id="art-43"></a>
 
 ### § 44 Änderung des Spitexgesetzes <a id="art-44"></a>
 
-Das Spitexgesetz vom 19. September 1996[^art_44-1] wird wie folgt geändert: ...[^art_44-2] 10
-
-[^art_44-1]: GS 32.799, SGS 903
-[^art_44-2]: GS 35.840
+<sup>1</sup> Das Spitexgesetz vom 19. September 1996<sup>1)</sup> wird wie folgt geändert: ...<sup>2)</sup>
 
 ### § 45 Änderung des Spitalgesetzes <a id="art-45"></a>
 
-Das Spitalgesetz vom 24. Juni 1976[^art_45-1] wird wie folgt geändert: ...[^art_45-2]
-
-[^art_45-1]: GS 26.187, SGS 930
-[^art_45-2]: GS 35.840
+<sup>1</sup> Das Spitalgesetz vom 24. Juni 1976<sup>3)</sup> wird wie folgt geändert: ...<sup>4)</sup>
 
 ### § 46 Änderung des Gesetzes über die Staats- und Gemeindesteuern (Steuergesetz) <a id="art-46"></a>
 
-Das Gesetz vom 7. Februar 1974[^art_46-1] über die Staats- und Gemeindesteuern (Steuergesetz) wird wie folgt geändert: ...[^art_46-2]
-
-[^art_46-1]: GS 25.427, SGS 331
-[^art_46-2]: GS 35.841
+<sup>1</sup> Das Gesetz vom 7. Februar 1974<sup>5)</sup> über die Staats- und Gemeindesteuern (Steuergesetz) wird wie folgt geändert: ...<sup>6)</sup>
 
 ### § 47 Aufhebung bisherigen Rechts <a id="art-47"></a>
 
-Das Alters- und Pflegeheimdekret vom 19. Februar 1990[^art_47-1] wird aufgehoben.
+<sup>1</sup> Das Alters- und Pflegeheimdekret vom 19. Februar 1990<sup>7)</sup> wird aufgehoben.
 
-[^art_47-1]: GS 30.250, SGS 854.1
+### § 48 Inkrafttreten <a id="art-48"></a>
 
-### 6
+<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes<sup>8)</sup>.
 
-#### § 48 Inkrafttreten <a id="art-48"></a>
+1\) <sup>SGS</sup><sup>903</sup><sup>, GS 32.799</sup> 2) <sup>GS 35.840</sup> 3) <sup>SGS</sup><sup>930</sup><sup>, GS 26.187</sup> 4) <sup>GS 35.840</sup> 5) <sup>SGS</sup><sup>331</sup><sup>, GS 25.427</sup> 6) <sup>GS 35.841</sup> 7) <sup>GS 30.250, SGS 854.1</sup> 8) <sup>Vom Regierungsrat am 13. Dezember 2005 auf den 1. Januar 2006 in Kraft gesetzt.</sup>
 
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes .
+GS 35.0828 11
 
-## Vademekum
+Änderungstabelle - Nach Beschluss
 
-## Erlasstitel Gesetz über die Betreuung und Pflege im Alter (GeBPA)
+| Beschluss | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 20.10.2005 | 01.01.2006 | Erlass | Erstfassung | GS 35.0828 |
+| 21.06.2007 | 01.01.2008 | § 10 | totalrevidiert | GS 36.270 |
+| 21.06.2007 | 01.01.2008 | § 11 | totalrevidiert | GS 36.270 |
+| 21.06.2007 | 01.01.2008 | § 23 Abs. 1 | geändert | GS 36.270 |
+| 21.06.2007 | 01.01.2008 | § 24 Abs. 2 | aufgehoben | GS 36.270 |
+| 21.06.2007 | 01.01.2008 | Titel 2.4 | geändert | GS 36.270 |
+| 21.06.2007 | 01.01.2008 | § 26 | aufgehoben | GS 36.270 |
+| 21.06.2007 | 01.01.2008 | § 27 | aufgehoben | GS 36.270 |
+| 21.06.2007 | 01.01.2008 | § 28 | aufgehoben | GS 36.270 |
+| 21.06.2007 | 01.01.2008 | § 29 | aufgehoben | GS 36.270 |
+| 21.06.2007 | 01.01.2008 | § 30 | aufgehoben | GS 36.270 |
+| 21.06.2007 | 01.01.2008 | § 31 | aufgehoben | GS 36.270 |
+| 21.06.2007 | 01.01.2008 | § 32 | aufgehoben | GS 36.270 |
+| 21.06.2007 | 01.01.2008 | § 33 | aufgehoben | GS 36.270 |
+| 21.06.2007 | 01.01.2008 | § 34 | aufgehoben | GS 36.270 |
+| 21.06.2007 | 01.01.2008 | § 35 | aufgehoben | GS 36.270 |
+| 21.06.2007 | 01.01.2008 | § 36 | aufgehoben | GS 36.270 |
+| 21.06.2007 | 01.01.2008 | § 37 | aufgehoben | GS 36.270 |
+| 21.06.2007 | 01.01.2008 | § 38 | totalrevidiert | GS 36.270 |
+| 21.06.2007 | 01.01.2008 | § 39 Abs. 3 | geändert | GS 36.270 |
+| 21.06.2007 | 01.01.2008 | Titel 3 | aufgehoben | GS 36.270 |
+| 21.06.2007 | 01.01.2008 | § 40 | aufgehoben | GS 36.270 |
+| 21.06.2007 | 01.01.2008 | § 43 | aufgehoben | GS 36.270 |
+| 21.06.2007 | 01.01.2008 | § 1 | totalrevidiert | GS 36.272 |
+| 08.03.2012 | 01.01.2013 | § 15 Abs. 2bis | eingefügt | wg. GS 37.893 |
+| 20.02.2014 | 01.10.2014 | § 5 Abs. 1, lit. b. | aufgehoben | GS 2014.091 |
+| 20.02.2014 | 01.10.2014 | § 5 Abs. 1, lit. c. | aufgehoben | GS 2014.091 |
+| 20.02.2014 | 01.10.2014 | § 5 Abs. 1, lit. e. | geändert | GS 2014.091 |
+| 20.02.2014 | 01.10.2014 | § 8 Abs. 2 | aufgehoben | GS 2014.091 |
+| 20.02.2014 | 01.10.2014 | § 9 | aufgehoben | GS 2014.091 |
+| 20.02.2014 | 01.10.2014 | § 38 | totalrevidiert | GS 2014.091 |
+| 20.02.2014 | 01.10.2014 | § 38a | eingefügt | GS 2014.091 |
+| 20.02.2014 | 01.10.2014 | § 39 | aufgehoben | GS 2014.091 |
 
-SGS-Nr. 854
+GS 35.0828 * Änderungstabellen am Schluss des Erlasses 12
+
+Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 20.10.2005 | 01.01.2006 | Erstfassung | GS 35.0828 |
+
+### § 1 <sup>21.06.2007</sup> <sup>01.01.2008</sup> <sup>totalrevidiert</sup> <sup>GS 36.272</sup> <a id="art-1-2"></a>
+
+| § 5 Abs. 1, lit. b. | 20.02.2014 | 01.10.2014 | aufgehoben | GS 2014.091 |
+|---|---|---|---|---|
+| § 5 Abs. 1, lit. c. | 20.02.2014 | 01.10.2014 | aufgehoben | GS 2014.091 |
+| § 5 Abs. 1, lit. e. | 20.02.2014 | 01.10.2014 | geändert | GS 2014.091 |
+| § 8 Abs. 2 | 20.02.2014 | 01.10.2014 | aufgehoben | GS 2014.091 |
+
+### § 9 <sup>20.02.2014</sup> <sup>01.10.2014</sup> <sup>aufgehoben</sup> <sup>GS 2014.091</sup> <a id="art-9-2"></a>
+
+### § 10 <sup>21.06.2007</sup> <sup>01.01.2008</sup> <sup>totalrevidiert</sup> <sup>GS 36.270</sup> <a id="art-10-2"></a>
+
+### § 11 <sup>21.06.2007</sup> <sup>01.01.2008</sup> <sup>totalrevidiert</sup> <sup>GS 36.270</sup> <a id="art-11-2"></a>
+
+| § 15 Abs. 2bis | 08.03.2012 | 01.01.2013 | eingefügt | wg. GS 37.893 |
+|---|---|---|---|---|
+| § 23 Abs. 1 | 21.06.2007 | 01.01.2008 | geändert | GS 36.270 |
+| § 24 Abs. 2 | 21.06.2007 | 01.01.2008 | aufgehoben | GS 36.270 |
+| Titel 2.4 | 21.06.2007 | 01.01.2008 | geändert | GS 36.270 |
+
+### § 26 <sup>21.06.2007</sup> <sup>01.01.2008</sup> <sup>aufgehoben</sup> <sup>GS 36.270</sup> <a id="art-26-2"></a>
+
+### § 27 <sup>21.06.2007</sup> <sup>01.01.2008</sup> <sup>aufgehoben</sup> <sup>GS 36.270</sup> <a id="art-27-2"></a>
+
+### § 28 <sup>21.06.2007</sup> <sup>01.01.2008</sup> <sup>aufgehoben</sup> <sup>GS 36.270</sup> <a id="art-28-2"></a>
+
+### § 29 <sup>21.06.2007</sup> <sup>01.01.2008</sup> <sup>aufgehoben</sup> <sup>GS 36.270</sup> <a id="art-29-2"></a>
+
+### § 30 <sup>21.06.2007</sup> <sup>01.01.2008</sup> <sup>aufgehoben</sup> <sup>GS 36.270</sup> <a id="art-30-2"></a>
+
+### § 31 <sup>21.06.2007</sup> <sup>01.01.2008</sup> <sup>aufgehoben</sup> <sup>GS 36.270</sup> <a id="art-31-2"></a>
+
+### § 32 <sup>21.06.2007</sup> <sup>01.01.2008</sup> <sup>aufgehoben</sup> <sup>GS 36.270</sup> <a id="art-32-2"></a>
+
+### § 33 <sup>21.06.2007</sup> <sup>01.01.2008</sup> <sup>aufgehoben</sup> <sup>GS 36.270</sup> <a id="art-33-2"></a>
+
+### § 34 <sup>21.06.2007</sup> <sup>01.01.2008</sup> <sup>aufgehoben</sup> <sup>GS 36.270</sup> <a id="art-34-2"></a>
+
+### § 35 <sup>21.06.2007</sup> <sup>01.01.2008</sup> <sup>aufgehoben</sup> <sup>GS 36.270</sup> <a id="art-35-2"></a>
+
+### § 36 <sup>21.06.2007</sup> <sup>01.01.2008</sup> <sup>aufgehoben</sup> <sup>GS 36.270</sup> <a id="art-36-2"></a>
+
+### § 37 <sup>21.06.2007</sup> <sup>01.01.2008</sup> <sup>aufgehoben</sup> <sup>GS 36.270</sup> <a id="art-37-2"></a>
+
+### § 38 <sup>21.06.2007</sup> <sup>01.01.2008</sup> <sup>totalrevidiert</sup> <sup>GS 36.270</sup> <a id="art-38-2"></a>
+
+### § 38 <sup>20.02.2014</sup> <sup>01.10.2014</sup> <sup>totalrevidiert</sup> <sup>GS 2014.091</sup> <a id="art-38-3"></a>
+
+### § 38a <sup>20.02.2014</sup> <sup>01.10.2014</sup> <sup>eingefügt</sup> <sup>GS 2014.091</sup> <a id="art-38a-2"></a>
+
+### § 39 <sup>20.02.2014</sup> <sup>01.10.2014</sup> <sup>aufgehoben</sup> <sup>GS 2014.091</sup> <a id="art-39-2"></a>
+
+| § 39 Abs. 3 | 21.06.2007 | 01.01.2008 | geändert | GS 36.270 |
+|---|---|---|---|---|
+| Titel 3 | 21.06.2007 | 01.01.2008 | aufgehoben | GS 36.270 |
+
+### § 40 <sup>21.06.2007</sup> <sup>01.01.2008</sup> <sup>aufgehoben</sup> <sup>GS 36.270</sup> <a id="art-40-2"></a>
+
+### § 43 <sup>21.06.2007</sup> <sup>01.01.2008</sup> <sup>aufgehoben</sup> <sup>GS 36.270</sup> <a id="art-43-2"></a>
+
+GS 35.0828 * Änderungstabellen am Schluss des Erlasses Erlasstitel Gesetz über die Betreuung und Pflege im Alter (GeBPA)
+
+SGS-Nr.
 
 GS-Nr. 35.828
 
@@ -391,9 +436,6 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
+| 20.02.2014 | 2014.091 | 01.10.2014 |
 | 08.03.2012 | 37.893 | 01.01.2013 | wg. Kindesschutz; EG ZGB |
-| 21.06.2007 | 36.272 | 01.01.2008 | LRV 2007-021 |
-
-<sup>1</sup> GS 32.345, SGS 854.13
-
-<sup>6</sup> Vom Regierungsrat am 13. Dezember 2005 auf den 1. Januar 2006 in Kraft gesetzt.
+| 21.06.2007 | 36.270 | 01.01.2008 | LRV 2007-021 |
