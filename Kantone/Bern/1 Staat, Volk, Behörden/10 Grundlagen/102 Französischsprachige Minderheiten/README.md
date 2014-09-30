@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [102.1](102.1%20Gesetz%20%C3%BCber%20das%20Sonderstatut%20des%20Berner%20Juras%E2%80%A6%20%28Sonderstatutsgesetz%2C%20SStG%29.md) | Gesetz über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel | Sonderstatutsgesetz, SStG | 2006-01-01 | 2014-06-01 |
 | [102.111](102.111%20Verordnung%20%C3%BCber%20das%20Sonderstatut%20des%20Berner%20Juras%E2%80%A6%20%28Sonderstatutsverordnung%2C%20SStV%29.md) | Verordnung über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel | Sonderstatutsverordnung, SStV | 2006-01-01 | 2013-09-01 |
+| [102.111.2](102.111.2%20Gesch%C3%A4ftsordnung%20des%20Rats%20f%C3%BCr%20franz%C3%B6sischsprachige%20Angelegenheiten%20des%20zweisprachigen%E2%80%A6%20%28GO%20RFB%29.md) | Geschäftsordnung des Rats für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel | GO RFB | 2014-10-01 | 2014-10-01 |
