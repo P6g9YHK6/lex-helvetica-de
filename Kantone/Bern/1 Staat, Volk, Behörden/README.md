@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 160](https://img.shields.io/badge/Erlasse-160-A3261F)
+![Erlasse: 161](https://img.shields.io/badge/Erlasse-161-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [10](10%20Grundlagen/) | Grundlagen | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="10%20Grundlagen/101%20Verfassung/">101</a> Verfassung (1)<br>📂 <a href="10%20Grundlagen/102%20Franz%C3%B6sischsprachige%20Minderheiten/">102</a> Französischsprachige Minderheiten (3)<br>📂 <a href="10%20Grundlagen/103%20Amtliche%20Ver%C3%B6ffentlichungen/">103</a> Amtliche Veröffentlichungen (2)<br>📂 <a href="10%20Grundlagen/105%20Kantonsgebiet/">105</a> Kantonsgebiet (2)<br>📂 <a href="10%20Grundlagen/107%20Information%20der%20Bev%C3%B6lkerung/">107</a> Information der Bevölkerung (2)<br>📂 <a href="10%20Grundlagen/108%20Archivierung/">108</a> Archivierung (2)</details> |
+| [10](10%20Grundlagen/) | Grundlagen | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="10%20Grundlagen/101%20Verfassung/">101</a> Verfassung (1)<br>📂 <a href="10%20Grundlagen/102%20Franz%C3%B6sischsprachige%20Minderheiten/">102</a> Französischsprachige Minderheiten (4)<br>📂 <a href="10%20Grundlagen/103%20Amtliche%20Ver%C3%B6ffentlichungen/">103</a> Amtliche Veröffentlichungen (2)<br>📂 <a href="10%20Grundlagen/105%20Kantonsgebiet/">105</a> Kantonsgebiet (2)<br>📂 <a href="10%20Grundlagen/107%20Information%20der%20Bev%C3%B6lkerung/">107</a> Information der Bevölkerung (2)<br>📂 <a href="10%20Grundlagen/108%20Archivierung/">108</a> Archivierung (2)</details> |
 | [12](12%20B%C3%BCrgerrecht%2C%20Niederlassung%2C%20Aufenthalt/) | Bürgerrecht, Niederlassung, Aufenthalt | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="12%20B%C3%BCrgerrecht%2C%20Niederlassung%2C%20Aufenthalt/121%20B%C3%BCrgerrecht/">121</a> Bürgerrecht (2)<br>📂 <a href="12%20B%C3%BCrgerrecht%2C%20Niederlassung%2C%20Aufenthalt/122%20Niederlassung%20und%20Aufenthalt/">122</a> Niederlassung und Aufenthalt (7)<br>📂 <a href="12%20B%C3%BCrgerrecht%2C%20Niederlassung%2C%20Aufenthalt/123%20Ausweisschriften/">123</a> Ausweisschriften (1)</details> |
 | [14](14%20Politische%20Rechte/) | Politische Rechte | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="14%20Politische%20Rechte/141%20Wahlen%20und%20Abstimmungen/">141</a> Wahlen und Abstimmungen (6)</details> |
 | [15](15%20Beh%C3%B6rden/) | Behörden | <details><summary>73 Erlasse, Inhalt anzeigen</summary>📂 <a href="15%20Beh%C3%B6rden/151%20Grosser%20Rat/">151</a> Grosser Rat (6)<br>📂 <a href="15%20Beh%C3%B6rden/152%20Regierungsrat%20und%20Verwaltung/">152</a> Regierungsrat und Verwaltung (44)<br>📂 <a href="15%20Beh%C3%B6rden/153%20Dienstrecht/">153</a> Dienstrecht (17)<br>📂 <a href="15%20Beh%C3%B6rden/154%20Geb%C3%BChren%2C%20Mehrwertsteuer/">154</a> Gebühren, Mehrwertsteuer (5)<br>📂 <a href="15%20Beh%C3%B6rden/155%20Verwaltungsverfahren%20und%20Verwaltungsrechtspflege/">155</a> Verwaltungsverfahren und Verwaltungsrechtspflege (1)</details> |
