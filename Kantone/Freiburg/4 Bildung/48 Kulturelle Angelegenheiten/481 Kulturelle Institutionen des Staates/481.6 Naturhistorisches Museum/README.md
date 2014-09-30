@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [481.6.11](481.6.11%20Reglement%20des%20Naturhistorischen%20Museums.md) | Reglement des Naturhistorischen Museums |  | 2003-01-01 | 2003-01-01 |
+| [481.6.11](481.6.11%20Reglement%20des%20Naturhistorischen%20Museums.md) | Reglement des Naturhistorischen Museums |  | 2003-01-01 | 2014-10-01 |
