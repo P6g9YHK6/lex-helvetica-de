@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [169.221](169.221%20Verordnung%20%C3%BCber%20die%20Notariatspr%C3%BCfung%20%28NPV%29.md) | Verordnung über die Notariatsprüfung | NPV | 2003-01-01 | 2010-11-01 |
+| [169.221](169.221%20Verordnung%20%C3%BCber%20die%20Notariatspr%C3%BCfung%20%28NPV%29.md) | Verordnung über die Notariatsprüfung | NPV | 2003-01-01 | 2014-10-01 |
