@@ -4,7 +4,7 @@ nr: "II A/6/2"
 title: "Personalverordnung"
 short: "PV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.6.2"
-version_date: "2014-07-01"
+version_date: "2014-10-01"
 type: "Verordnung"
 adopted: "2017-07-06"
 in_force_since: "2007-01-01"
@@ -13,11 +13,11 @@ source_format: "lexwork"
 
 # Personalverordnung
 
-Vom 12.12.2006 (Stand 01.07.2014)
+Vom 12.12.2006 (Stand 01.10.2014)
 
 Der Regierungsrat,
 
-gestützt auf die Artikel 10, 19, 20, 24, 29 und 56 des Personalgesetzes vom 1. Juli 2002[^preamble-1],
+gestützt auf die Artikel 10, 19, 20, 24, 28, 29 und 56 des Personalgesetzes vom 1. Juli 2002[^preamble-1],
 
 beschliesst:
 
@@ -209,6 +209,13 @@ beschliesst:
 <sup>1</sup> Nebenbeschäftigungen, die nicht der Bewilligungspflicht gemäss Artikel 27 Absatz 2 des Personalgesetzes unterstehen, dürfen die Aufgabenerfüllung der Anstellung nicht beeinträchtigen.
 
 <sup>2</sup> Über solche Nebenbeschäftigungen haben die Mitarbeiterinnen und Mitarbeiter dem oder der Vorgesetzten auf Nachfrage aus begründetem Anlass insoweit Auskunft zu geben, als es um eine mögliche Beeinträchtigung der Aufgabenerfüllung geht.
+
+### Art. 15d Unvereinbarkeit mit dem Landratsamt <a id="art-15d"></a>
+
+<sup>1</sup> Nebst den in Artikel 28 Absatz 1 des Personalgesetzes aufgeführten Angestellten dürfen dem Landrat die folgenden Angestellten der Staatskanzlei nicht angehören:
+
+- a. die juristischen Mitarbeiterinnen und Mitarbeiter des Rechtsdienstes;
+- b. die Sekretärin oder der Sekretär des Landrates.
 
 ## 4. Zusätzliche Entschädigungen, Spesen
 
@@ -516,3 +523,5 @@ SBE X/3 142
 | 20.05.2014 | 01.07.2014 | Art. 15a | eingefügt | SBE 2014 19 |
 | 20.05.2014 | 01.07.2014 | Art. 15b | eingefügt | SBE 2014 19 |
 | 20.05.2014 | 01.07.2014 | Art. 15c | eingefügt | SBE 2014 19 |
+| 16.09.2014 | 01.10.2014 | Ingress | geändert | SBE 2014 62 |
+| 16.09.2014 | 01.10.2014 | Art. 15d | eingefügt | SBE 2014 62 |
