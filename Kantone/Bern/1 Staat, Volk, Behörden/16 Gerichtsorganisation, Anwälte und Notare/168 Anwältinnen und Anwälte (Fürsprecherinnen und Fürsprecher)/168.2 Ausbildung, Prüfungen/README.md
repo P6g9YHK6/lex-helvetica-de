@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [168.221.1](168.221.1%20Verordnung%20%C3%BCber%20die%20Anwaltspr%C3%BCfung%20%28APV%29.md) | Verordnung über die Anwaltsprüfung | APV | 2003-03-01 | 2011-01-01 |
+| [168.221.1](168.221.1%20Verordnung%20%C3%BCber%20die%20Anwaltspr%C3%BCfung%20%28APV%29.md) | Verordnung über die Anwaltsprüfung | APV | 2003-03-01 | 2014-10-01 |
