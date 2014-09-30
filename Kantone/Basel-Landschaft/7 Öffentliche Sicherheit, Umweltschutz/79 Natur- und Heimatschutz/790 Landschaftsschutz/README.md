@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 129](https://img.shields.io/badge/Erlasse-129-A3261F)
+![Erlasse: 130](https://img.shields.io/badge/Erlasse-130-A3261F)
 
 ## Erlasse
 
@@ -31,6 +31,7 @@
 | [790.417](790.417%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABWildenstein%C2%BB%2C%20Bubendorf.md) | Verordnung über das Naturschutzgebiet «Wildenstein», Bubendorf |  | 2007-01-01 | 2007-01-01 |
 | [790.418](790.418%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABD%C3%BCrstelberg%C2%BB%2C%20Langenbruck.md) | Verordnung über das Naturschutzgebiet «Dürstelberg», Langenbruck |  | 2007-01-01 | 2007-01-01 |
 | [790.419](790.419%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABOltme%C2%BB%2C%20Liesberg.md) | Verordnung über das Naturschutzgebiet «Oltme», Liesberg |  | 2007-01-01 | 2007-01-01 |
+| [790.420](790.420%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABEichen%C2%BB%2C%20Bretzwil.md) | Verordnung über das Naturschutzgebiet «Eichen», Bretzwil |  | 2014-10-01 | 2014-10-01 |
 | [790.421](790.421%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABTenniker%20Fluh%20-%20Sangeten%C2%BB%2C%20Tenniken.md) | Verordnung über das Naturschutzgebiet «Tenniker Fluh - Sangeten», Tenniken |  | 1998-11-01 | 1998-11-01 |
 | [790.422](790.422%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABStellih%C3%BCbel%20-%20Furtboden%C2%BB%2C%20Seltisberg.md) | Verordnung über das Naturschutzgebiet «Stellihübel - Furtboden», Seltisberg |  | 2007-01-01 | 2007-01-01 |
 | [790.423](790.423%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABD%C3%BCrrain%C2%BB%2C%20Muttenz.md) | Verordnung über das Naturschutzgebiet «Dürrain», Muttenz |  | 2007-01-01 | 2007-01-01 |
