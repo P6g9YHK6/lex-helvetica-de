@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [0.142.40](0.142.40%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Rechtsstellung%20der%20Staatenlosen%20%281954%29.md) | Übereinkommen vom 28. September 1954 über die Rechtsstellung der Staatenlosen (mit Anhang und Muster) |  | 1972-10-01 | 2012-11-05 ([AS 2013 271](https://fedlex.data.admin.ch/eli/oc/2013/36)) |
+| [0.142.40](0.142.40%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Rechtsstellung%20der%20Staatenlosen%20%281954%29.md) | Übereinkommen vom 28. September 1954 über die Rechtsstellung der Staatenlosen (mit Anhang und Muster) |  | 1972-10-01 | 2014-10-01 ([AS 2014 3271](https://fedlex.data.admin.ch/eli/oc/2014/563)) |
