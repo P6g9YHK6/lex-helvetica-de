@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [731.2](731.2%20Gesetz%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28%C3%96BG%29.md) | Gesetz über das öffentliche Beschaffungswesen | ÖBG | 2003-01-01 | 2014-10-01 |
-| [731.21](731.21%20Verordnung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28%C3%96BV%29.md) | Verordnung über das öffentliche Beschaffungswesen | ÖBV | 2004-08-01 | 2012-01-01 |
+| [731.21](731.21%20Verordnung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28%C3%96BV%29.md) | Verordnung über das öffentliche Beschaffungswesen | ÖBV | 2004-08-01 | 2014-10-01 |
 | [731.2-1](731.2-1%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20mit%20%C3%84nderungen%20%28IV%C3%B6B%29.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen vom 25. November 1994 mit Änderungen vom 15. März 2001 | IVöB | 2010-07-01 | 2010-07-01 |
