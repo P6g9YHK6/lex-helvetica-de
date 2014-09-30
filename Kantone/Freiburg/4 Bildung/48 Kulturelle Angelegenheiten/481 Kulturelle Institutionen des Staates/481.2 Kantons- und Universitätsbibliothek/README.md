@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [481.2.11](481.2.11%20Reglement%20der%20Kantons-%20und%20Universit%C3%A4tsbibliothek.md) | Reglement der Kantons- und Universitätsbibliothek |  | 2003-01-01 | 2003-01-01 |
+| [481.2.11](481.2.11%20Reglement%20der%20Kantons-%20und%20Universit%C3%A4tsbibliothek.md) | Reglement der Kantons- und Universitätsbibliothek |  | 2003-01-01 | 2014-10-01 |
