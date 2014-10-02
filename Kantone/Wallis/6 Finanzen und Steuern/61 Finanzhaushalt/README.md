@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [611.5](611.5%20Rahmenvereinbarung%20f%C3%BCr%20die%20interkantonale%20Zusammenarbeit%20mit%20Lastenausgleich%20%28Rahmenvereinbarung%2C%20IRV%29.md) | Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich | Rahmenvereinbarung, IRV | 2007-06-01 | 2007-06-01 |
 | [612.1](612.1%20Gesetz%20%C3%BCber%20die%20Ausgaben-%20und%20Schuldenbremse.md) | Gesetz über die Ausgaben- und Schuldenbremse |  | 2005-01-01 | 2005-01-01 |
 | [612.5](612.5%20Gesetz%20betreffend%20die%20Finanzierung%20der%20Infrastrukturgrossprojekte%20des%2021.%20Jahrhunderts.md) | Gesetz betreffend die Finanzierung der Infrastrukturgrossprojekte des 21. Jahrhunderts |  | 2011-12-31 | 2012-02-01 |
+| [612.500](612.500%20Dekret%20zur%20Schaffung%20eines%20Finanzierungsfonds%20f%C3%BCr%20das%20Projekt%20der%203.%20Rhonekorrektion.md) | Dekret zur Schaffung eines Finanzierungsfonds für das Projekt der 3. Rhonekorrektion |  | 2014-10-03 | 2014-10-03 |
 | [613.1](613.1%20Gesetz%20%C3%BCber%20den%20interkommunalen%20Finanzausgleich%20%28GIFA%29.md) | Gesetz über den interkommunalen Finanzausgleich | GIFA | 2012-01-01 | 2012-01-01 |
 | [613.100](613.100%20Verordnung%20%C3%BCber%20den%20interkommunalen%20Finanzausgleich%20%28VIFA%29.md) | Verordnung über den interkommunalen Finanzausgleich | VIFA | 2005-07-01 | 2012-01-01 |
 | [614.100](614.100%20Reglement%20betreffend%20das%20kantonale%20Finanzinspektorat%20%28RKFI%29.md) | Reglement betreffend das kantonale Finanzinspektorat | RKFI | 1995-09-29 | 1995-09-29 |
