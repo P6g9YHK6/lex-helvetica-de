@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [721.1](721.1%20Gesetz%20%C3%BCber%20die%20Naturgefahren%20und%20den%20Wasserbau%20%28GNGWB%29.md) | Gesetz über die Naturgefahren und den Wasserbau | GNGWB | 1996-05-01 | 2014-01-01 |
+| [721.1](721.1%20Gesetz%20%C3%BCber%20den%20Wasserbau%20%28GNGWB%29.md) | Gesetz über den Wasserbau | GNGWB | 1996-05-01 | 2014-10-03 |
 | [721.100](721.100%20Verordnung%20%C3%BCber%20den%20Wasserbau%20%28VNGWB%29.md) | Verordnung über den Wasserbau | VNGWB | 2008-01-01 | 2011-07-01 |
 | [721.200](721.200%20Verordnung%20%C3%BCber%20die%20Bestimmung%20des%20Gew%C3%A4sserraums%20bei%20grossen%20Fliessgew%C3%A4ssern.md) | Verordnung über die Bestimmung des Gewässerraums bei grossen Fliessgewässern |  | 2014-07-04 | 2014-07-04 |
 | [721.8](721.8%20Gesetz%20%C3%BCber%20die%20Nutzbarmachung%20der%20Wasserkr%C3%A4fte%20%28kWRG%29.md) | Gesetz über die Nutzbarmachung der Wasserkräfte | kWRG | 2005-06-01 | 2012-01-01 |
