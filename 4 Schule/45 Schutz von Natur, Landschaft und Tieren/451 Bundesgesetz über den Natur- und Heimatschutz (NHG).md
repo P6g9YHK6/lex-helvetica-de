@@ -3,8 +3,8 @@ sr: "451"
 title: "Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz (NHG)"
 short: "NHG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20140901/de"
-version_date: "2014-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20141012/de"
+version_date: "2014-10-12"
 type: "Bundesgesetz"
 adopted: "1966-07-01"
 in_force_since: "1967-01-01"
@@ -15,32 +15,34 @@ source_format: "pdf-a"
 
 ## (NHG)[^nhg_1-1]
 
-vom 1. Juli 1966 (Stand am 1. September 2014)
+vom 1. Juli 1966 (Stand am 12. Oktober 2014)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf Artikel 24<sup>sexies</sup> der Bundesverfassung[^nhg_1-2],[^nhg_1-3] nach Einsicht in eine Botschaft des Bundesrates vom 12. November 1965[^nhg_1-4],
+gestützt auf Artikel 78 Absatz 4 der Bundesverfassung[^nhg_1-2], in Ausführung des Protokolls von Nagoya vom 29. Oktober 2010[^nhg_1-3] über den Zugang zu genetischen Ressourcen und die ausgewogene und gerechte Aufteilung der sich aus ihrer Nutzung ergebenden Vorteile zum Übereinkommen über die biologische Vielfalt (Protokoll von Nagoya), nach Einsicht in die Botschaft des Bundesrates vom 12. November 1965[^nhg_1-4],[^nhg_1-5]
 
 beschliesst:
 
 [^nhg_1-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214; BBl 1991 III 1121). 
-[^nhg_1-2]: [AS 1962 749, 1988 352]. Der genannten Bestimmung entspricht heute Art. 78 der BV vom 18. April 1999 (SR 101). 
-[^nhg_1-3]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214; BBl 1991 III 1121). 
+[^nhg_1-2]: SR 101 
+[^nhg_1-3]: SR 0.451.432; BBl 2013 3063 
 [^nhg_1-4]: BBl 1965 III 89 
+[^nhg_1-5]: Fassung gemäss Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit 12. Okt. 2014 (AS 2014 2629; BBl 2013 3009). 
 
 ### Art. 1[^art_1-1] <a id="art-1"></a>
 
-Zweck Dieses Gesetz hat zum Zweck, im Rahmen der Zuständigkeit des Bundes nach Artikel 24<sup>sexies</sup> Absätze 2–5 der Bundesverfassung[^art_1-2]:
+Zweck Dieses Gesetz hat zum Zweck, im Rahmen der Zuständigkeit des Bundes nach Artikel 78 Absätze 2‒5 der Bundesverfassung:[^art_1-2]
 
 - a. das heimatliche Landschafts- und Ortsbild, die geschichtlichen Stätten sowie die Natur- und Kulturdenkmäler des Landes zu schonen, zu schützen sowie ihre Erhaltung und Pflege zu fördern;
 - b. die Kantone in der Erfüllung ihrer Aufgaben im Bereich des Naturschutzes, des Heimatschutzes sowie der Denkmalpflege zu unterstützen und die Zusammenarbeit mit ihnen sicherzustellen;
 - c. die Bestrebungen von Organisationen, die im Bereich des Naturschutzes, des Heimatschutzes oder der Denkmalpflege tätig sind, zu unterstützen;
-- d.[^art_1-3] die einheimische Tier- und Pflanzenwelt sowie ihre biologische Vielfalt und ihren natürlichen Lebensraum zu schützen;
+- d.[^art_1-3] die einheimische Tier- und Pflanzenwelt sowie ihre biologische Vielfalt und ihren natürlichen Lebensraum zu schützen; d<sup>bis</sup>.[^art_1-4] die Erhaltung der biologischen Vielfalt und die nachhaltige Nutzung ihrer Bestandteile durch die ausgewogene und gerechte Aufteilung der sich aus der Nutzung der genetischen Ressourcen ergebenden Vorteile zu fördern;
 - e. die Lehre und Forschung sowie die Aus- und Weiterbildung von Fachleuten im Bereich des Naturschutzes, des Heimatschutzes und der Denkmalpflege zu fördern.
 
 [^art_1-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214; BBl 1991 III 1121). 
-[^art_1-2]: [AS 1962 749, 1988 352]. Heute: Art. 78 Abs. 2–5 der BV vom 18. April 1999 (SR 101). 
+[^art_1-2]: Fassung gemäss Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit 12. Okt. 2014 (AS 2014 2629; BBl 2013 3009). 
 [^art_1-3]: Fassung gemäss Anhang Ziff. 2 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391). 
+[^art_1-4]: Eingefügt durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit 12. Okt. 2014 (AS 2014 2629; BBl 2013 3009). 
 
 ## 1. Abschnitt: Naturschutz, Heimatschutz und Denkmalpflege bei Erfüllung von Bundesaufgaben[^1_abschnitt-1] 
 
@@ -167,6 +169,8 @@ Bei militärischen Bauten und Anlagen, die nach Artikel 126 Absatz 4 des Militä
 [^art_11-2]: Fassung gemäss Anhang Ziff. 6 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4093; BBl 1993 IV 1). 
 
 ### Beschwerderecht der Gemeinden und der Organisationen
+
+### 1. Beschwerdeberechtigung
 
 #### Art. 12[^art_12-1] <a id="art-12"></a>
 
@@ -481,9 +485,9 @@ Das Ansiedeln von Tieren und Pflanzen landes- oder standortfremder Arten, Untera
 
 [^art_23-1]: Fassung gemäss Art. 27 Ziff. 2 des Jagdgesetzes vom 20. Juni 1986, in Kraft seit 1. April 1988 (AS 1988 506; BBl 1983 II 1197). 
 
-### Abschnitt 3a:[^abschnitt_3a_66-1]
+### Abschnitt 3a:[^abschnitt_3a_68-1]
 
-[^abschnitt_3a_66-1]: Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214; BBl 1991 III 1121). 
+[^abschnitt_3a_68-1]: Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214; BBl 1991 III 1121). 
 
 ### Moore und Moorlandschaften von besonderer Schönheit und von nationaler Bedeutung 
 
@@ -516,7 +520,7 @@ Für den Schutz der Moore von besonderer Schönheit und von nationaler Bedeutung
 
 <sup>2</sup> Die Kantone sorgen für die Konkretisierung und Durchsetzung der Schutzziele. Sie treffen rechtzeitig die zweckmässigen Schutz- und Unterhaltsmassnahmen. Die Artikel 18a Absatz 3 und 18c sind sinngemäss anwendbar.
 
-<sup>3</sup> Der Bund gewährt den Kantonen im Rahmen der bewilligten Kredite und auf der Grundlage von Programmvereinbarungen globale Abgel tungen für die Schutz- und Unterhaltsmassnahmen.[^art_23c-1]
+<sup>3</sup> Der Bund gewährt den Kantonen im Rahmen der bewilligten Kredite und auf der Grundlage von Programmvereinbarungen globale Abgeltungen für die Schutz- und Unterhaltsmassnahmen.[^art_23c-1]
 
 <sup>4</sup> Ausnahmsweise kann er für Projekte, die eine Beurteilung durch den  Bund im Einzelfall erfordern, Abgeltungen durch Verfügung gewähren.[^art_23c-2]
 
@@ -542,9 +546,9 @@ Für den Schutz der Moore von besonderer Schönheit und von nationaler Bedeutung
 - c. Massnahmen zum Schutz von Menschen vor Naturereignissen;
 - d. die für die Anwendung der Buchstaben a–c notwendigen Infrastrukturanlagen.
 
-### Abschnitt 3b:[^abschnitt_3b_71_pärke_von_nationaler_bed-1] Pärke von nationaler Bedeutung
+### Abschnitt 3b:[^abschnitt_3b_73_pärke_von_nationaler_bed-1] Pärke von nationaler Bedeutung
 
-[^abschnitt_3b_71_pärke_von_nationaler_bed-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2006, in Kraft seit 1. Dez. 2007 (AS 2007 5237; BBl 2005 2151). 
+[^abschnitt_3b_73_pärke_von_nationaler_bed-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2006, in Kraft seit 1. Dez. 2007 (AS 2007 5237; BBl 2005 2151). 
 
 #### Begriff und Kategorien
 
@@ -554,7 +558,8 @@ Für den Schutz der Moore von besonderer Schönheit und von nationaler Bedeutung
 
 <sup>2</sup> Sie gliedern sich in die Kategorien:
 
-- a. Nationalpark; b. Regionaler Naturpark;
+- a. Nationalpark;
+- b. Regionaler Naturpark;
 - c. Naturerlebnispark.
 
 #### Nationalpark
@@ -631,10 +636,13 @@ Für den Schutz der Moore von besonderer Schönheit und von nationaler Bedeutung
 
 <sup>2</sup> Die Höhe der Finanzhilfen richtet sich nach der Wirksamkeit der Massnahmen.
 
+#### Vorschriften des Bundesrates
+
 ##### Art. 23l <a id="art-23l"></a>
 
-Der Bundesrat erlässt Vorschriften über: a. die Anforderungen für die Erteilung von Park- und Produktelabels an Pärke von nationaler Bedeutung, insbesondere über die Grösse des Gebiets, die zulässigen Nutzungen, die Schutzmassnahmen und die langfristige Sicherung der Pärke;
+Der Bundesrat erlässt Vorschriften über:
 
+- a. die Anforderungen für die Erteilung von Park- und Produktelabels an Pärke von nationaler Bedeutung, insbesondere über die Grösse des Gebiets, die zulässigen Nutzungen, die Schutzmassnahmen und die langfristige Sicherung der Pärke;
 - b. die Verleihung und Verwendung der Park- und Produktelabel;
 - c. den Abschluss von Programmvereinbarungen und die Kontrolle der Wirksamkeit der globalen Finanzhilfen des Bundes;
 - d. die Unterstützung der wissenschaftlichen Forschung über Pärke von nationaler Bedeutung.
@@ -651,6 +659,64 @@ Der Bundesrat erlässt Vorschriften über: a. die Anforderungen für die Erteilu
 
 [^art_23m-1]: SR 454 
 
+### Abschnitt 3c:[^abschnitt_3c_75_genetische_ressourcen-1] Genetische Ressourcen
+
+[^abschnitt_3c_75_genetische_ressourcen-1]: Eingefügt durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit 12. Okt. 2014 (AS 2014 2629; BBl 2013 3009). 
+
+#### Sorgfaltspflicht
+
+##### Art. 23n[^art_23n-1] <a id="art-23n"></a>
+
+<sup>1</sup> Wer gemäss dem Protokoll von Nagoya genetische Ressourcen nutzt oder unmittelbar Vorteile aus deren Nutzung erzielt (Nutzende), muss die nach den Umständen gebotene Sorgfalt anwenden, um zu gewährleisten, dass:
+
+- a. der Zugang zu den genetischen Ressourcen rechtmässig erfolgt ist; und
+- b. einvernehmlich festgelegte Bedingungen zur ausgewogenen und gerechten Aufteilung der erzielten Vorteile vereinbart worden sind.
+
+<sup>2</sup> Nicht unter die Sorgfaltspflicht fallen genetische Ressourcen, die:
+
+- a. aus einem Land stammen, das nicht Vertragspartei des Protokolls von Nagoya ist;
+- b. aus einem Land stammen, in dem innerstaatliche Vorschriften über den Zugang und die Aufteilung der Vorteile fehlen;
+- c. aus einem Gebiet stammen, das sich ausserhalb des nationalen Hoheitsbereichs einer Vertragspartei des Protokolls von Nagoya befindet;
+- d. für die spezifische Nutzung von einer besonderen inter-nationalen Regelung nach Artikel 4 des Protokolls von Nagoya erfasst sind;
+- e. humangenetisch sind;
+- f. als Handels- oder Verbrauchsgut nicht im Sinne des Protokolls von Nagoya genutzt werden.
+
+<sup>3</sup> Die Nutzung genetischer Ressourcen nach Absatz 1 bedeutet das Durchführen von Forschungs- und Entwicklungstätigkeiten an der genetischen oder biochemischen Zusammensetzung genetischer Ressourcen, einschliesslich durch die Anwendung von Biotechnologie.
+
+<sup>4</sup> Der Zugang nach Absatz 1 Buchstabe a ist rechtmässig, wenn er gemäss dem Protokoll von Nagoya im Einklang mit den innerstaatlichen Vorschriften über den Zugang und die Aufteilung der Vorteile derjenigen Vertragspartei des Protokolls von Nagoya steht, welche die Ressource zur Verfügung stellt.
+
+<sup>5</sup> Sind die Anforderungen nach Absatz 1 Buchstabe a und b nicht erfüllt, so hat der Nutzende für deren nachträgliche Erfüllung zu sorgen oder darauf zu verzichten, die betroffenen genetischen Ressourcen zu nutzen oder unmittelbar Vorteile aus deren Nutzung zu erzielen. Für Notstandssituationen kann der Bundesrat vorsehen, dass die Anforderungen für genetische Ressourcen, die pathogene Organismen oder Schadorganismen sind, verzögert erfüllt werden können.
+
+<sup>6</sup> Der Bundesrat regelt, welche Informationen über die genutzten genetischen Ressourcen aufgezeichnet und an nachfolgende Nutzende weitergegeben werden müssen.
+
+[^art_23n-1]: Siehe auch: Art. 25d. 
+
+#### Meldepflicht
+
+##### Art. 23o[^art_23o-1] <a id="art-23o"></a>
+
+<sup>1</sup> Die Einhaltung der Sorgfaltspflicht muss vor der Marktzulassung oder, falls eine solche nicht erforderlich ist, vor der Vermarktung von Produkten, deren Entwicklung auf genutzten genetischen Ressourcen basiert, dem BAFU gemeldet werden.
+
+<sup>2</sup> Informationen im Zusammenhang mit der Einhaltung der Sorgfaltspflicht können an die internationale Informationsstelle nach Artikel 14 des Protokolls von Nagoya und an zuständige nationale Behörden von Vertragsparteien des Protokolls von Nagoya weitergeleitet werden. Der Name der meldenden Person, das zu vermarktende Produkt, die genutzte genetische Ressource, der Zeitpunkt des Zugangs zu derselben sowie deren Quelle werden öffentlich zugänglich gemacht.
+
+<sup>3</sup> Der Bundesrat bezeichnet die zuständigen Stellen, welche die Einhaltung der Meldepflicht überprüfen. Er kann Ausnahmen von der Meldepflicht vorsehen, wenn die Überprüfung oder die Einhaltung der Sorgfaltspflicht auf andere Weise sichergestellt ist.
+
+[^art_23o-1]: Siehe auch: Art. 25d. 
+
+#### Traditionelles Wissen
+
+##### Art. 23p <a id="art-23p"></a>
+
+Die Artikel 23n und 23o gelten auch für traditionelles Wissen indigener und ortsansässiger Gemeinschaften, das sich auf genetische Ressourcen bezieht, solange dieses traditionelle Wissen der Öffentlichkeit nicht bereits frei zugänglich ist.
+
+#### Genetische Ressourcen im Inland
+
+##### Art. 23q <a id="art-23q"></a>
+
+<sup>1</sup> Der Bundesrat kann den Zugang zu genetischen Ressourcen im Inland von einer Meldung oder Bewilligung sowie zusätzlich von einer Vereinbarung, welche die Nutzung der genetischen Ressourcen und die Aufteilung der sich daraus ergebenden Vorteile regelt, abhängig machen.
+
+<sup>2</sup> Der Bund kann die Erhaltung und die nachhaltige Nutzung der genetischen Ressourcen unterstützen.
+
 ## 4. Abschnitt: Strafbestimmungen
 
 ### Vergehen
@@ -662,7 +728,7 @@ Der Bundesrat erlässt Vorschriften über: a. die Anforderungen für die Erteilu
 - a.[^art_24-3] ein aufgrund dieses Gesetzes geschütztes Natur- oder Kulturdenkmal, eine geschützte geschichtliche Stätte, eine geschützte Naturlandschaft oder ein geschütztes Biotop zerstört oder schwer beschädigt;
 - b. Ufervegetation im Sinne von Artikel 21 rodet, überschüttet oder auf andere Weise zum Absterben bringt;
 - c.[^art_24-4] im Boden enthaltene Naturkörper oder Altertümer von wissenschaftlichem Wert[^art_24-5] (Art. 724 Abs. 1 ZGB[^art_24-6] zerstört oder schwer beschädigt;
-- d. …[^art_24-7]
+- d.[^art_24-7] …
 
 <sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 40 000 Franken.[^art_24-8]
 
@@ -679,14 +745,17 @@ Der Bundesrat erlässt Vorschriften über: a. die Anforderungen für die Erteilu
 
 #### Art. 24a[^art_24a-1] <a id="art-24a"></a>
 
-Mit Busse bis zu 20 000 Franken wird bestraft, wer:
+<sup>1</sup> Mit Busse bis zu 20 000 Franken wird bestraft, wer:
 
 - a. eine Bedingung oder eine Auflage nicht erfüllt, die unter Hinweis auf diese Strafbestimmung an die Gewährung eines Bundesbeitrages geknüpft wurde;
 - b.[^art_24a-2] gegen eine Ausführungsvorschrift verstösst, die aufgrund der Artikel 16, 18, 18a, 18b, 18c, 19, 20, 23c, 23d und 25a erlassen und deren Übertretung als strafbar erklärt worden ist.
 - c. unbefugt eine Handlung vornimmt, für die nach den Artikeln 19, 22 Absatz 1 oder 23 eine Bewilligung erforderlich ist.
 
+<sup>2</sup> Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich keine oder falsche Angaben nach Artikel 23o macht; handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 40 000 Franken. Der Richter kann die Veröffentlichung des Urteils anordnen.[^art_24a-3]
+
 [^art_24a-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254; BBl 1985 II 1445). 
 [^art_24a-2]: Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. Juli 1997 (AS 1997 1152; BBl 1995 IV 629). 
+[^art_24a-3]: Eingefügt durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit 12. Okt. 2014 (AS 2014 2629; BBl 2013 3009). 
 
 ### Anwendung auf juristische
 
@@ -749,7 +818,7 @@ Die Kantone vollziehen dieses Gesetz, soweit es den Vollzug nicht dem Bund über
 
 <sup>2</sup> Er koordiniert die Vollzugsmassnahmen der Kantone und der betroffenen Bundesstellen.
 
-[^art_24g-1]: Eingefügt durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit 1. Sept. 2014 (AS 2014 2629; BBl 2013 3009). 
+[^art_24g-1]: Eingefügt durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit 1. Sept. 2014, Abs. 3 in Kraft seit 12. Okt. 2014 (AS 2014 2629; BBl 2013 3009). 
 
 ### Vollzugskompetenzen des Bundes
 
@@ -759,13 +828,12 @@ Die Kantone vollziehen dieses Gesetz, soweit es den Vollzug nicht dem Bund über
 
 <sup>2</sup> Eignet sich das Verfahren nach Absatz 1 für bestimmte Aufgaben nicht, so regelt der Bundesrat den Vollzug durch die betroffenen Bundesstellen.
 
-<sup>3</sup> …[^art_24h-3]
+<sup>3</sup> Der Bund vollzieht die Vorschriften über genetische Ressourcen (Art. 23n−23q); er kann für bestimmte Teilaufgaben die Kantone beiziehen.
 
 <sup>4</sup> Die Vollzugsbehörden des Bundes berücksichtigen die Natur- und Heimatschutzmassnahmen der Kantone.
 
 [^art_24h-1]: Eingefügt durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit 1. Sept. 2014 (AS 2014 2629; BBl 2013 3009). 
-[^art_24h-2]: SR 172.010 
-[^art_24h-3]: In Kraft seit 12. Okt. 2014 (AS 2014 2629; BBl 2013 3009). 
+[^art_24h-2]: SR 172.010
 
 ### Organisation[^organisation-1]
 
@@ -789,9 +857,9 @@ Die Kantone vollziehen dieses Gesetz, soweit es den Vollzug nicht dem Bund über
 
 [^art_25a-1]: Eingefügt durch Anhang Ziff. 1 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445). 
 
-## 6. Abschnitt: Schlussbestimmungen[^6_abschnitt_schlussbestimmungen99-1]
+## 6. Abschnitt: Schlussbestimmungen[^6_abschnitt_schlussbestimmungen104-1]
 
-[^6_abschnitt_schlussbestimmungen99-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214; BBl 1991 III 1121). 
+[^6_abschnitt_schlussbestimmungen104-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214; BBl 1991 III 1121). 
 
 ### Wiederherstellung von Mooren und Moorlandschaften
 
@@ -811,6 +879,14 @@ Die Kantone vollziehen dieses Gesetz, soweit es den Vollzug nicht dem Bund über
 
 [^art_25c-1]: Eingefügt durch Anhang Ziff. I des Gentechnikgesetzes vom 21. März 2003 (AS 2003 4803; BBl 2000 2391). Aufgehoben durch Anhang Ziff. 43 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
 
+### Übergangsbestimmung zur Änderung vom 21. März 2014
+
+#### Art. 25d[^art_25d-1] <a id="art-25d"></a>
+
+Die Artikel 23n und 23o sind auf Tatbestände anwendbar, die sich auf einen Zugang zu genetischen Ressourcen beziehen, der nach Inkrafttreten der genannten Bestimmungen erfolgt ist.
+
+[^art_25d-1]: Eingefügt durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit 12. Okt. 2014 (AS 2014 2629; BBl 2013 3009). 
+
 ### Inkrafttreten[^inkrafttreten-1]
 
 [^inkrafttreten-1]: Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214; BBl 1991 III 1121). 
@@ -819,6 +895,6 @@ Die Kantone vollziehen dieses Gesetz, soweit es den Vollzug nicht dem Bund über
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes. Er erlässt die erforderlichen Ausführungsvorschriften.
 
-Datum des Inkrafttretens: 1. Januar 1967105
+Datum des Inkrafttretens: 1. Januar 1967111
 
-<sup>105</sup> BRB vom 27. Dez. 1966 
+<sup>111</sup> BRB vom 27. Dez. 1966 
