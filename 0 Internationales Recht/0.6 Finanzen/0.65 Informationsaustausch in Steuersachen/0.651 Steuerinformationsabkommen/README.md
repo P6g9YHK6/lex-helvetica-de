@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.651.367.31](0.651.367.31%20Abkommen%20mit%20Guernsey%20%C3%BCber%20den%20Informationsaustausch%20in%20Steuersachen%20%282013%29.md) | Abkommen vom 11. September 2013 zwischen der Schweizerischen Eidgenossenschaft und Guernsey über den Informationsaustausch in Steuersachen |  | 2014-10-14 | 2014-10-14 ([AS 2014 3391](https://fedlex.data.admin.ch/eli/oc/2014/589)) |
 | [0.651.367.52](0.651.367.52%20Abkommen%20mit%20Jersey%20%C3%BCber%20den%20Informationsaustausch%20in%20Steuersachen%20%282013%29.md) | Abkommen vom 16. September 2013 zwischen der Schweizerischen Eidgenossenschaft und Jersey über den Informationsaustausch in Steuersachen |  | 2014-10-14 | 2014-10-14 ([AS 2014 3391](https://fedlex.data.admin.ch/eli/oc/2014/589)) |
