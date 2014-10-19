@@ -26,4 +26,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [600.000](600.000%20Landsgemeindebeschluss%20betreffend%20den%20%C3%9Cbergang%20des%20Verm%C3%B6gens%20des%20Inneren%20Landes%20und%20des%20%C3%84usseren%E2%80%A6.md) | Landsgemeindebeschluss betreffend den Übergang des Vermögens des Inneren Landes und des Äusseren Landes |  | 1997-01-01 | 1997-01-01 |
-| [600.010](600.010%20Verordnung%20%C3%BCber%20das%20fakultative%20Finanzreferendum.md) | Verordnung über das fakultative Finanzreferendum |  | 2003-06-23 | 2003-06-23 |
+| [600.010](600.010%20Verordnung%20%C3%BCber%20das%20fakultative%20Finanzreferendum.md) | Verordnung über das fakultative Finanzreferendum |  | 2003-06-23 | 2014-10-20 |
