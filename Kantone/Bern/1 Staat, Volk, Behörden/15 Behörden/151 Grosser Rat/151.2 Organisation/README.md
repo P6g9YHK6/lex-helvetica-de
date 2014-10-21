@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [151.21](151.21%20Gesetz%20%C3%BCber%20den%20Grossen%20Rat%20%28Grossratsgesetz%2C%20GRG%29.md) | Gesetz über den Grossen Rat | Grossratsgesetz, GRG | 2006-06-01 | 2014-01-01 |
 | [151.211](151.211%20Gesch%C3%A4ftsordnung%20des%20Grossen%20Rates%20%28GO%29.md) | Geschäftsordnung des Grossen Rates | GO | 2014-06-01 | 2014-06-01 |
+| [151.212](151.212%20Gesch%C3%A4ftsordnung%20der%20Deputation%20des%20Berner%20Juras%20und%20Welschbiels.md) | Geschäftsordnung der Deputation des Berner Juras und Welschbiels |  | 2014-10-22 | 2014-10-22 |
