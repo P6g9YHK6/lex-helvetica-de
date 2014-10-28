@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
+![Erlasse: 41](https://img.shields.io/badge/Erlasse-41-A3261F)
 
 ## Erlasse
 
@@ -25,7 +25,6 @@
 | [748.127.6](748.127.6%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Anwendbarkeit%20von%20EG-Vorschriften%20im%20Bereich%20der%20Flugsicherheit.md) | Verordnung des UVEK vom 20. November 2006 über die Anwendbarkeit von EG-Vorschriften im Bereich der Flugsicherheit |  | 2006-12-01 | 2006-12-01 ([AS 2006 4663](https://fedlex.data.admin.ch/eli/oc/2006/710)) |
 | [748.127.7](748.127.7%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Umsetzung%20der%20Vorschriften%20%C3%BCber%20den%20Flugbetrieb%20nach%20der%20Verordnung%E2%80%A6.md) | Verordnung des UVEK vom 17. Dezember 2013 über die Umsetzung der Vorschriften über den Flugbetrieb nach der Verordnung (EU) Nr. 965/2012 |  | 2014-02-01 | 2014-02-01 ([AS 2014 181](https://fedlex.data.admin.ch/eli/oc/2014/25)) |
 | [748.127.8](748.127.8%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Flug-%20und%20Dienstzeiten%20sowie%E2%80%A6%20%28Flug-%20und%20Dienstzeitenverordnung%29.md) | Verordnung des UVEK vom 26. September 2008 über die Flug- und Dienstzeiten sowie die Arbeitszeitorganisation im gewerbsmässigen Luftverkehr mit Flugzeugen (Flug- und Dienstzeitenverordnung) |  | 2008-10-01 | 2011-04-01 ([AS 2011 1155](https://fedlex.data.admin.ch/eli/oc/2011/168)) |
-| [748.127.9](748.127.9%20Verordnung%20des%20UVEK%20%C3%BCber%20den%20Betrieb%20von%20Helikoptern%20zur%20gewerbsm%C3%A4ssigen%20Bef%C3%B6rderung%E2%80%A6%20%28VJAR-OPS%203%29.md) | Verordnung des UVEK vom 14. Oktober 2008 über den Betrieb von Helikoptern zur gewerbsmässigen Beförderung von Personen oder Gütern (VJAR-OPS 3) | VJAR-OPS 3 | 2008-11-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [748.128](748.128%20Verordnung%20%C3%BCber%20die%20Abgrenzung%20des%20Linienverkehrs%20vom%20%C3%BCbrigen%20gewerbsm%C3%A4ssigen%20Luftverkehr.md) | Verordnung vom 11. August 1993 über die Abgrenzung des Linienverkehrs vom übrigen gewerbsmässigen Luftverkehr |  | 1993-09-01 | 1993-09-01 ([AS 1993 2417](https://fedlex.data.admin.ch/eli/oc/1993/2417_2417_2417)) |
 | [748.131.1](748.131.1%20Verordnung%20%C3%BCber%20die%20Infrastruktur%20der%20Luftfahrt%20%28VIL%29.md) | Verordnung vom 23. November 1994 über die Infrastruktur der Luftfahrt (VIL) | VIL | 1995-01-01 | 2014-09-01 ([AS 2014 1339](https://fedlex.data.admin.ch/eli/oc/2014/286)) |
 | [748.131.121.8](748.131.121.8%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Flugplatzleiterin%20oder%20den%20Flugplatzleiter%20%28Flugplatzleiterverordnung%29.md) | Verordnung des UVEK vom 13. Februar 2008 über die Flugplatzleiterin oder den Flugplatzleiter (Flugplatzleiterverordnung) |  | 2008-03-15 | 2011-04-01 ([AS 2011 1155](https://fedlex.data.admin.ch/eli/oc/2011/168)) |
