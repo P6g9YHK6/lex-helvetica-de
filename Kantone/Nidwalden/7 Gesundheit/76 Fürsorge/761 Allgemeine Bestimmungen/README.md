@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [761.1](761.1%20Gesetz%20%C3%BCber%20die%20Sozialhilfe%20%28Sozialhilfegesetz%29.md) | Gesetz über die Sozialhilfe | Sozialhilfegesetz | 1998-01-01 | 2009-03-01 |
+| [761.1](761.1%20Gesetz%20%C3%BCber%20die%20Sozialhilfe%20%28Sozialhilfegesetz%2C%20SHG%29.md) | Gesetz über die Sozialhilfe | Sozialhilfegesetz, SHG | 1998-01-01 | 2014-11-01 |
 | [761.11](761.11%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Sozialhilfe%20%28Sozialhilfeverordnung%201%2C%20SHV%201%29.md) | Vollziehungsverordnung zum Gesetz über die Sozialhilfe | Sozialhilfeverordnung 1, SHV 1 | 1998-01-01 | 2013-01-01 |
 | [761.12](761.12%20Vollziehungsverordnung%20zum%20Sozialhilfegesetz%20betreffend%20die%20Leistung%E2%80%A6%20%28Sozialhilfeverordnung%202%29.md) | Vollziehungsverordnung zum Sozialhilfegesetz betreffend die Leistung von Investitionsbeiträgen an Heime | Sozialhilfeverordnung 2 | 1992-01-01 | 2012-01-01 |
 | [761.3](761.3%20Interkantonale%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%20%28IVSE%29.md) | Interkantonale Vereinbarung für soziale Einrichtungen | IVSE | 2008-01-01 | 2008-01-01 |
