@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [835.150](835.150%20Verordnung%20betreffend%20Zust%C3%A4ndigkeit%20und%20Organisation%20beim%20Vollzug%20der%20Arbeitslosenversicherung%E2%80%A6.md) | Verordnung betreffend Zuständigkeit und Organisation beim Vollzug der Arbeitslosenversicherung im Kanton Basel-Stadt |  | 2004-07-11 | 2012-04-24 |
+| [835.150](835.150%20Verordnung%20betreffend%20Zust%C3%A4ndigkeit%20und%20Organisation%20beim%20Vollzug%20der%20Arbeitslosenversicherung%E2%80%A6.md) | Verordnung betreffend Zuständigkeit und Organisation beim Vollzug der Arbeitslosenversicherung im Kanton Basel-Stadt |  | 2004-07-11 | 2014-11-02 |
 | [835.200](835.200%20Gesetz%20betreffend%20den%20Fonds%20zur%20Bek%C3%A4mpfung%20der%20Arbeitslosigkeit.md) | Gesetz betreffend den Fonds zur Bekämpfung der Arbeitslosigkeit |  | 2003-12-23 | 2012-12-30 |
 | [835.210](835.210%20Verordnung%20zum%20Gesetz%20betreffend%20den%20Fonds%20zur%20Bek%C3%A4mpfung%20der%20Arbeitslosigkeit.md) | Verordnung zum Gesetz betreffend den Fonds zur Bekämpfung der Arbeitslosigkeit |  | 1996-01-21 | 2009-01-01 |
 | [835.350](835.350%20Beschluss%20des%20Regierungsrates%20betreffend%20den%20Erlass%20eines%20Kassenreglements%20der%20%C3%96ffentlichen%E2%80%A6.md) | Beschluss des Regierungsrates betreffend den Erlass eines Kassenreglements der Öffentlichen Arbeitslosenkasse Basel-Stadt |  | 1985-01-01 | 2012-03-25 |
