@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -21,6 +21,7 @@
 | [916.408](916.408%20Verordnung%20%C3%BCber%20die%20Informationssysteme%20f%C3%BCr%20den%20%C3%B6ffentlichen%20Veterin%C3%A4rdienst%20%28ISVet-V%29.md) | Verordnung vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst (ISVet-V) | ISVet-V | 2014-07-01 | 2014-07-01 ([AS 2014 1691](https://fedlex.data.admin.ch/eli/oc/2014/325)) |
 | [916.441.22](916.441.22%20Verordnung%20%C3%BCber%20die%20Entsorgung%20von%20tierischen%20Nebenprodukten%20%28VTNP%29.md) | Verordnung über die Entsorgung von tierischen Nebenprodukten (VTNP) | VTNP | 2011-07-01 | 2014-07-01 ([AS 2014 1691](https://fedlex.data.admin.ch/eli/oc/2014/325)) |
 | [916.443.10](916.443.10%20Verordnung%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Tieren%20und%20Tierprodukten%20%28EDAV%29.md) | Verordnung vom 18. April 2007 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten (EDAV) | EDAV | 2007-05-01 | 2014-08-01 ([AS 2014 2243](https://fedlex.data.admin.ch/eli/oc/2014/376)) |
+| [916.443.102](916.443.102%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Avi%C3%A4ren%20Influenza%20aus%E2%80%A6.md) | Verordnung des BLV vom 11. November 2014 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus Deutschland |  | 2014-11-12 | 2014-11-12 ([AS 2014 3703](https://fedlex.data.admin.ch/eli/oc/2014/642)) |
 | [916.443.105](916.443.105%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Bek%C3%A4mpfung%20der%20infekti%C3%B6sen%20An%C3%A4mie%20der%20Einhufer%20bei%20Equiden%E2%80%A6.md) | Verordnung des BLV vom 13. September 2010 über Massnahmen zur Bekämpfung der infektiösen Anämie der Einhufer bei Equiden aus Rumänien |  | 2010-10-01 | 2013-07-01 ([AS 2013 2127](https://fedlex.data.admin.ch/eli/oc/2013/452)) |
 | [916.443.106](916.443.106%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Kontrolle%20der%20Ein-%20und%20Durchfuhr%20von%20Tieren%E2%80%A6%20%28EDAV-Kontrollverordnung%29.md) | Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung) |  | 2007-07-01 | 2014-10-09 ([AS 2014 3191](https://fedlex.data.admin.ch/eli/oc/2014/541)) |
 | [916.443.107](916.443.107%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Afrikanischen%20Schweinepest%E2%80%A6.md) | Verordnung des BLV vom 21. Oktober 2014 über Massnahmen zur Verhinderung der Einschleppung der Afrikanischen Schweinepest aus bestimmten Mitgliedstaaten der Europäischen Union |  | 2014-10-22 | 2014-10-22 ([AS 2014 3355](https://fedlex.data.admin.ch/eli/oc/2014/583)) |
