@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [140.1](140.1%20Staatsverwaltungsgesetz%20%28StVG%29.md) | Staatsverwaltungsgesetz | StVG | 2003-01-01 | 2012-06-01 |
+| [140.1](140.1%20Staatsverwaltungsgesetz%20%28StVG%29.md) | Staatsverwaltungsgesetz | StVG | 2003-01-01 | 2014-11-18 ([SG 2015-003](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1496/pdf_file)) |
+| [140.2](140.2%20%C3%96ffentlichkeitsgesetz%20%28OeffG%29.md) | Öffentlichkeitsgesetz | OeffG | 2014-11-18 | 2014-11-18 ([SG 2015-003](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1496/pdf_file)) |
