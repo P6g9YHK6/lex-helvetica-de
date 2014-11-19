@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
+![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
 
 ## Bereiche
 
@@ -16,5 +16,3 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [414.20](414.20%20Verordnung%20%C3%BCber%20die%20Studiengeb%C3%BChren%20an%20der%20Z%C3%BCrcher%20Fachhochschule%20%28GVF%29.md) | Verordnung über die Studiengebühren an der Zürcher Fachhochschule | GVF | 2005-01-01 | 2012-05-01 |
-| [414.235](414.235%20Reglement%20%C3%BCber%20die%20Finanzkontrolle%20des%20Interkantonalen%20Technikums%20Rapperswil%20%28Ingenieurschule%29.md) | Reglement über die Finanzkontrolle des Interkantonalen Technikums Rapperswil (Ingenieurschule) |  | 1973-07-01 | 1973-07-01 |
-| [414.236](414.236%20Verordnung%20%C3%BCber%20Organisation%20und%20Verfahren%20der%20Rekurskommission%20des%20Interkantonalen%E2%80%A6%20%28Ingenieurschule%29.md) | Verordnung über Organisation und Verfahren der Rekurskommission des Interkantonalen Technikums Rapperswil (Ingenieurschule) |  | 1980-06-11 | 1980-06-11 |
