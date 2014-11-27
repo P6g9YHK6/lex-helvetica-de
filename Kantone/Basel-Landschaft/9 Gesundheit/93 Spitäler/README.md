@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -23,4 +23,3 @@
 | [934.12](934.12%20Vereinbarung%20%C3%BCber%20Dienstleistungen%20der%20Sanit%C3%A4t%20Basel%20auf%20dem%20Gebiet%E2%80%A6%20%28Vereinbarung%20Sanit%C3%A4tsdienst%29.md) | Vereinbarung über Dienstleistungen der Sanität Basel auf dem Gebiet des Kantons Basel-Landschaft | Vereinbarung Sanitätsdienst | 2001-01-01 | 2014-01-01 |
 | [934.13](934.13%20Vereinbarung%20zwischen%20dem%20Kanton%20Basel-Landschaft%20und%20dem%20Kanton%20Basel-Stadt%20%C3%BCber%20die%20gegenseitige%E2%80%A6.md) | Vereinbarung zwischen dem Kanton Basel-Landschaft und dem Kanton Basel-Stadt über die gegenseitige Benützung von Einrichtungen des koordinierten Sanitätsdienstes |  | 1978-02-01 | 1978-02-01 |
 | [934.400](934.400%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20von%20Patientinnen%20und%20Patienten%20aus%E2%80%A6%20%28Vereinbarung%20Chrischonaklinik%29.md) | Vereinbarung über die Aufnahme von Patientinnen und Patienten aus dem Kanton Basel-Landschaft in die Chrischonaklinik | Vereinbarung Chrischonaklinik | 2009-01-01 | 2009-01-01 |
-| [934a](934a%20Vereinbarung%20zwischen%20dem%20Kanton%20Basel-Landschaft%20und%20dem%20Kanton%20Basel-Stadt%20%C3%BCber%20die%20gegenseitige%E2%80%A6.md) | Vereinbarung zwischen dem Kanton Basel-Landschaft und dem Kanton Basel-Stadt über die gegenseitige Benützung von Einrichtungen des koordinierten Sanitätsdienstes |  | 1978-02-01 | 1978-02-01 |
