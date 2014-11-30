@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Erlasse
 
@@ -36,4 +36,5 @@
 | [321.951.2](321.951.2%20Grossratsbeschluss%20%C3%BCber%20den%20Ausbau%20der%20Radiologie%20im%20kantonalen%20Spital%20Grabs.md) | Grossratsbeschluss über den Ausbau der Radiologie im kantonalen Spital Grabs |  | 1993-06-17 | 1993-06-17 |
 | [321.951.3](321.951.3%20Kantonsratsbeschluss%20%C3%BCber%20die%20Erneuerung%20und%20Erweiterung%20des%20Spitals%20Grabs.md) | Kantonsratsbeschluss über die Erneuerung und Erweiterung des Spitals Grabs |  | 2014-12-01 | 2014-12-01 ([SG 2015-029](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1525/pdf_file)) |
 | [321.961.1](321.961.1%20Kantonsratsbeschluss%20%C3%BCber%20Erneuerung%20und%20Sanierung%20des%20Spitals%20Linth.md) | Kantonsratsbeschluss über Erneuerung und Sanierung des Spitals Linth |  | 2005-04-19 | 2005-04-19 |
+| [321.961.2](321.961.2%20Kantonsratsbeschluss%20%C3%BCber%20die%20Erneuerung%20und%20Erweiterung%20des%20Spitals%20Linth%20%282.%20Etappe%29.md) | Kantonsratsbeschluss über die Erneuerung und Erweiterung des Spitals Linth (2. Etappe) |  | 2014-12-01 | 2014-12-01 ([SG 2015-030](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1526/pdf_file)) |
 | [321.971.1](321.971.1%20Kantonsratsbeschluss%20%C3%BCber%20die%20Erneuerung%20und%20Erweiterung%20des%20Spitals%20Wattwil.md) | Kantonsratsbeschluss über die Erneuerung und Erweiterung des Spitals Wattwil |  | 2014-12-01 | 2014-12-01 |
