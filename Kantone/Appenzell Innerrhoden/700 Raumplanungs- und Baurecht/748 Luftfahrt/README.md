@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [748.010](748.010%20Verordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Luftfahrt.md) | Verordnung zur Bundesgesetzgebung über die Luftfahrt |  | 2004-02-16 | 2004-02-16 |
+| [748.010](748.010%20Verordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Luftfahrt.md) | Verordnung zur Bundesgesetzgebung über die Luftfahrt |  | 2004-02-16 | 2014-12-01 |
