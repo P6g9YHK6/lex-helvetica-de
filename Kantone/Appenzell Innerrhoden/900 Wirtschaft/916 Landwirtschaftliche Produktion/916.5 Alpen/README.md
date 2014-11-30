@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [916.500](916.500%20Alpgesetz.md) | Alpgesetz |  | 2005-04-24 | 2011-01-01 |
-| [916.510](916.510%20Verordnung%20zum%20Alpgesetz%20%28Alpverordnung%29.md) | Verordnung zum Alpgesetz | Alpverordnung | 2005-10-31 | 2005-10-31 |
+| [916.510](916.510%20Verordnung%20zum%20Alpgesetz%20%28Alpverordnung%29.md) | Verordnung zum Alpgesetz | Alpverordnung | 2005-10-31 | 2014-12-01 |
 | [916.520](916.520%20Verordnung%20%C3%BCber%20die%20Gemeinen%20Alpen%20%28Alpb%C3%BCchlein%29.md) | Verordnung über die Gemeinen Alpen | Alpbüchlein | 2005-10-31 | 2007-01-01 |
