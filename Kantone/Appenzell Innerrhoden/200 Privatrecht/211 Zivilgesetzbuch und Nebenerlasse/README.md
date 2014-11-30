@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [211.000](211.000%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch%20%28EG%20ZGB%29.md) | Einführungsgesetz zum Schweizerischen Zivilgesetzbuch | EG ZGB | 2005-10-31 | 2014-09-01 |
-| [211.010](211.010%20Grossratsbeschluss%20%C3%BCber%20die%20Beschr%C3%A4nkung%20der%20Taxen%20f%C3%BCr%20den%20Einkauf%20in%20Korporationen.md) | Grossratsbeschluss über die Beschränkung der Taxen für den Einkauf in Korporationen |  | 2003-06-23 | 2003-06-23 |
+| [211.010](211.010%20Grossratsbeschluss%20%C3%BCber%20die%20Beschr%C3%A4nkung%20der%20Taxen%20f%C3%BCr%20den%20Einkauf%20in%20Korporationen.md) | Grossratsbeschluss über die Beschränkung der Taxen für den Einkauf in Korporationen |  | 2003-06-23 | 2014-12-01 |
 | [211.110](211.110%20Zivilstandsverordnung.md) | Zivilstandsverordnung | ZiV | 2004-07-01 | 2012-12-03 |
 | [211.210](211.210%20Adoptions-%20und%20Pflegekinderverordnung%20%28APV%29.md) | Adoptions- und Pflegekinderverordnung | APV | 2003-06-23 | 2013-06-24 |
 | [211.310](211.310%20Verordnung%20%C3%BCber%20die%20F%C3%BChrung%20der%20Waisen-%20und%20Erbschaftslade.md) | Verordnung über die Führung der Waisen- und Erbschaftslade |  | 2003-06-23 | 2014-12-01 |
