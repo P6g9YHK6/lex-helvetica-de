@@ -15,4 +15,4 @@
 | [411.510](411.510%20Verordnung%20%C3%BCber%20die%20gesundheitlichen%20Dienste%20in%20den%20Schulen%20%28VGD%29.md) | Verordnung über die gesundheitlichen Dienste in den Schulen | VGD | 2007-01-01 | 2014-12-01 |
 | [411.511](411.511%20Standeskommissionsbeschluss%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Kosten%20der%20Zahnbehandlung%20der%20Schulkinder.md) | Standeskommissionsbeschluss über Beiträge an die Kosten der Zahnbehandlung der Schulkinder |  | 2004-08-16 | 2004-08-16 |
 | [411.910](411.910%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1970-12-07 | 1970-12-07 |
-| [411.911](411.911%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Grossratsbeschluss über den Beitritt zum Konkordat über die Schulkoordination |  | 2006-10-23 | 2006-10-23 |
+| [411.911](411.911%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Grossratsbeschluss über den Beitritt zum Konkordat über die Schulkoordination |  | 2006-10-23 | 2014-12-01 |
