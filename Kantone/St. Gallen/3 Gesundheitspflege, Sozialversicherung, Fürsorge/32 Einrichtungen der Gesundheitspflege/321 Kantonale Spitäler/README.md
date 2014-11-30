@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
@@ -30,6 +30,8 @@
 | [321.921.5](321.921.5%20Kantonsratsbeschluss%20%C3%BCber%20die%20Erweiterung%20der%20Notfallstation%20am%20Spital%20Walenstadt.md) | Kantonsratsbeschluss über die Erweiterung der Notfallstation am Spital Walenstadt |  | 2008-06-10 | 2008-06-10 |
 | [321.931.1](321.931.1%20Grossratsbeschluss%20%C3%BCber%20Ausbau%20und%20Erneuerung%20des%20kantonalen%20Spitals%20Flawil.md) | Grossratsbeschluss über Ausbau und Erneuerung des kantonalen Spitals Flawil |  | 1990-09-23 | 1990-09-23 |
 | [321.941.1](321.941.1%20Grossratsbeschluss%20%C3%BCber%20bauliche%20Massnahmen%20im%20kantonalen%20Spital%20Altst%C3%A4tten.md) | Grossratsbeschluss über bauliche Massnahmen im kantonalen Spital Altstätten |  | 1991-01-10 | 1991-01-10 |
+| [321.941.2](321.941.2%20Kantonsratsbeschluss%20%C3%BCber%20die%20Erneuerung%20und%20Erweiterung%20des%20Spitals%20Altst%C3%A4tten.md) | Kantonsratsbeschluss über die Erneuerung und Erweiterung des Spitals Altstätten |  | 2014-12-01 | 2014-12-01 |
 | [321.951.1](321.951.1%20Grossratsbeschluss%20%C3%BCber%20bauliche%20Massnahmen%20im%20kantonalen%20Spital%20Grabs.md) | Grossratsbeschluss über bauliche Massnahmen im kantonalen Spital Grabs |  | 1991-06-21 | 1991-06-21 |
 | [321.951.2](321.951.2%20Grossratsbeschluss%20%C3%BCber%20den%20Ausbau%20der%20Radiologie%20im%20kantonalen%20Spital%20Grabs.md) | Grossratsbeschluss über den Ausbau der Radiologie im kantonalen Spital Grabs |  | 1993-06-17 | 1993-06-17 |
 | [321.961.1](321.961.1%20Kantonsratsbeschluss%20%C3%BCber%20Erneuerung%20und%20Sanierung%20des%20Spitals%20Linth.md) | Kantonsratsbeschluss über Erneuerung und Sanierung des Spitals Linth |  | 2005-04-19 | 2005-04-19 |
+| [321.971.1](321.971.1%20Kantonsratsbeschluss%20%C3%BCber%20die%20Erneuerung%20und%20Erweiterung%20des%20Spitals%20Wattwil.md) | Kantonsratsbeschluss über die Erneuerung und Erweiterung des Spitals Wattwil |  | 2014-12-01 | 2014-12-01 |
