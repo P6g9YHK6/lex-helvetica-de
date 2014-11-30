@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [910.12](910.12%20Verordnung%20%C3%BCber%20den%20Schutz%20von%20Ursprungsbezeichnungen%20und%20geografischen%20Angaben%E2%80%A6%20%28GUB-GGA-Verordnung%29.md) | Verordnung  vom 28. Mai 1997 über den Schutz von Ursprungsbezeichnungen und geografischen Angaben für landwirtschaftliche Erzeugnisse, verarbeitete landwirtschaftliche Erzeugnisse, waldwirtschaftliche Erzeugnisse und verarbeitete waldwirtschaftliche Erzeugnisse (GUB/GGA-Verordnung) |  | 1997-07-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [910.124](910.124%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Mindestanforderungen%20an%20die%20Kontrolle%20der%20gesch%C3%BCtzten%E2%80%A6.md) | Verordnung des WBF vom 11. Juni 1999 über die Mindestanforderungen an die Kontrolle der geschützten Ursprungsbezeichnungen und geografischen Angaben (Verordnung über die Kontrolle der GUB und GGA) |  | 1999-07-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [910.13](910.13%20Verordnung%20%C3%BCber%20die%20Direktzahlungen%20an%20die%20Landwirtschaft%20%28Direktzahlungsverordnung%2C%20DZV%29.md) | Verordnung vom 23. Oktober 2013 über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV) | DZV | 2014-01-01 | 2014-01-01 ([AS 2013 4145](https://fedlex.data.admin.ch/eli/oc/2013/765)) |
+| [910.132.81](910.132.81%20Verordnung%20des%20BLW%20%C3%BCber%20den%20Faktor%20zur%20Berechnung%20des%20%C3%9Cbergangsbeitrages.md) | Verordnung des BLW vom 30. Oktober 2014 über den Faktor zur Berechnung des Übergangsbeitrages |  | 2014-12-01 | 2014-12-01 ([AS 2014 3695](https://fedlex.data.admin.ch/eli/oc/2014/638)) |
 | [910.133.2](910.133.2%20Verordnung%20des%20BLW%20%C3%BCber%20die%20Bewirtschaftung%20von%20S%C3%B6mmerungsbetrieben.md) | Verordnung des BLW vom 29. März 2000 über die Bewirtschaftung von Sömmerungsbetrieben |  | 2000-05-01 | 2004-05-01 ([AS 2004 2087](https://fedlex.data.admin.ch/eli/oc/2004/240)) |
 | [910.15](910.15%20Verordnung%20%C3%BCber%20die%20Koordination%20der%20Kontrollen%20auf%20Landwirtschaftsbetrieben%20%28VKKL%29.md) | Verordnung vom 23. Oktober 2013 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben (VKKL) | VKKL | 2014-01-01 | 2014-04-23 ([AS 2014 951](https://fedlex.data.admin.ch/eli/oc/2014/209)) |
 | [910.16](910.16%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20von%20Qualit%C3%A4t%20und%20Nachhaltigkeit%20in%20der%20Land%E2%80%A6%20%28QuNaV%29.md) | Verordnung vom 23. Oktober 2013 über die Förderung von Qualität und Nachhaltigkeit in der Land- und Ernährungswirtschaft (QuNaV) | QuNaV | 2014-01-01 | 2014-01-01 ([AS 2013 3879](https://fedlex.data.admin.ch/eli/oc/2013/713)) |
