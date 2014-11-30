@@ -3,31 +3,31 @@ sr: "251"
 title: "Bundesgesetz vom 6. Oktober 1995 über Kartelle und andere Wettbewerbsbeschränkungen (Kartellgesetz, KG)"
 short: "KG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20130501/de"
-version_date: "2013-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20141201/de"
+version_date: "2014-12-01"
 type: "Bundesgesetz"
 adopted: "1995-10-06"
 in_force_since: "1996-02-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Bundesgesetz über Kartelle und andere Wettbewerbsbeschränkungen 
+# Bundesgesetz über Kartelle und andere Wettbewerbsbeschränkungen
 
-## (Kartellgesetz, KG)
+(Kartellgesetz, KG)
 
-vom 6. Oktober 1995 (Stand am 1. Mai 2013)
+vom 6. Oktober 1995 (Stand am 1. Dezember 2014)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Artikel 27 Absatz 1, 96[^kartellgesetz_kg-1], 97 Absatz 2 und 122[^kartellgesetz_kg-2] der Bundesverfassung[^kartellgesetz_kg-3],[^kartellgesetz_kg-4] in Ausführung der wettbewerbsrechtlichen Bestimmungen internationaler Abkommen, nach Einsicht in die Botschaft des Bundesrates vom 23. November 1994[^kartellgesetz_kg-5],
+gestützt auf die Artikel 27 Absatz 1, 96[^preamble-1], 97 Absatz 2 und 122[^preamble-2] der Bundesverfassung[^preamble-3],[^preamble-4] in Ausführung der wettbewerbsrechtlichen Bestimmungen internationaler Abkommen, nach Einsicht in die Botschaft des Bundesrates vom 23. November 1994[^preamble-5],
 
 beschliesst:
 
-[^kartellgesetz_kg-1]: Dieser Bestimmung entspricht Art. 31bis der BV vom 29. Mai 1874 [BS 1 3]. 
-[^kartellgesetz_kg-2]: Dieser Bestimmung entspricht Art. 64 der BV vom 29. Mai 1874 [BS 1 3]. 
-[^kartellgesetz_kg-3]: SR 101 
-[^kartellgesetz_kg-4]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
-[^kartellgesetz_kg-5]: BBl 1995 I 468 
+[^preamble-1]: Dieser Bestimmung entspricht Art. 31<sup>bis</sup> der BV vom 29. Mai 1874 [BS **1** 3].
+[^preamble-2]: Dieser Bestimmung entspricht Art. 64 der BV vom 29. Mai 1874 [BS **1** 3].
+[^preamble-3]: [SR **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-4]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 ([AS **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [BBl **2002** 2022](https://fedlex.data.admin.ch/eli/fga/2002/265)[5506](https://fedlex.data.admin.ch/eli/fga/2002/848)).
+[^preamble-5]: [BBl **1995** I 468](https://fedlex.data.admin.ch/eli/fga/1995/1_468_472_389)
 
 ## 1. Kapitel: Allgemeine Bestimmungen
 
@@ -43,7 +43,7 @@ Dieses Gesetz bezweckt, volkswirtschaftlich oder sozial schädliche Auswirkungen
 
 <sup>2</sup> Das Gesetz ist auf Sachverhalte anwendbar, die sich in der Schweiz auswirken, auch wenn sie im Ausland veranlasst werden.
 
-[^art_2-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
+[^art_2-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 ([AS **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [BBl **2002** 2022](https://fedlex.data.admin.ch/eli/fga/2002/265)[5506](https://fedlex.data.admin.ch/eli/fga/2002/848)).
 
 ### Art. 3 Verhältnis zu anderen Rechtsvorschriften <a id="art-3"></a>
 
@@ -56,8 +56,8 @@ Dieses Gesetz bezweckt, volkswirtschaftlich oder sozial schädliche Auswirkungen
 
 <sup>3</sup> Verfahren zur Beurteilung von Wettbewerbsbeschränkungen nach diesem Gesetz gehen Verfahren nach dem Preisüberwachungsgesetz vom 20. Dezember 1985[^art_3-2] vor, es sei denn die Wettbewerbskommission und der Preisüberwacher treffen gemeinsam eine gegenteilige Regelung.
 
-[^art_3-1]: Satz eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
-[^art_3-2]: SR 942.20 
+[^art_3-1]: Satz eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 ([AS **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [BBl **2002** 2022](https://fedlex.data.admin.ch/eli/fga/2002/265)[5506](https://fedlex.data.admin.ch/eli/fga/2002/848)).
+[^art_3-2]: [SR **942.20**](https://fedlex.data.admin.ch/eli/cc/1986/895_895_895)
 
 ### Art. 4 Begriffe <a id="art-4"></a>
 
@@ -70,7 +70,7 @@ Dieses Gesetz bezweckt, volkswirtschaftlich oder sozial schädliche Auswirkungen
 - a. die Fusion von zwei oder mehr bisher voneinander unabhängigen Unternehmen;
 - b. jeder Vorgang, wie namentlich der Erwerb einer Beteiligung oder der Abschluss eines Vertrages, durch den ein oder mehrere Unternehmen unmittelbar oder mittelbar die Kontrolle über ein oder mehrere bisher unabhängige Unternehmen oder Teile von solchen erlangen.
 
-[^art_4-1]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
+[^art_4-1]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 ([AS **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [BBl **2002** 2022](https://fedlex.data.admin.ch/eli/fga/2002/265)[5506](https://fedlex.data.admin.ch/eli/fga/2002/848)).
 
 ## 2. Kapitel: Materiellrechtliche Bestimmungen
 
@@ -82,7 +82,7 @@ Dieses Gesetz bezweckt, volkswirtschaftlich oder sozial schädliche Auswirkungen
 
 <sup>2</sup> Wettbewerbsabreden sind durch Gründe der wirtschaftlichen Effizienz gerechtfertigt, wenn sie:
 
-- a. notwendig sind, um die Herstellungs- oder Vertriebskosten zu senken, Pro-dukte oder Produktionsverfahren zu verbessern, die Forschung oder die Verbreitung von technischem oder beruflichem Wissen zu fördern oder um Ressourcen rationeller zu nutzen; und
+- a. notwendig sind, um die Herstellungs- oder Vertriebskosten zu senken, Produkte oder Produktionsverfahren zu verbessern, die Forschung oder die Verbreitung von technischem oder beruflichem Wissen zu fördern oder um Ressourcen rationeller zu nutzen; und
 - b. den beteiligten Unternehmen in keinem Fall Möglichkeiten eröffnen, wirksamen Wettbewerb zu beseitigen.
 
 <sup>3</sup> Die Beseitigung wirksamen Wettbewerbs wird bei folgenden Abreden vermutet, sofern sie zwischen Unternehmen getroffen werden, die tatsächlich oder der Möglichkeit nach miteinander im Wettbewerb stehen:
@@ -93,7 +93,7 @@ Dieses Gesetz bezweckt, volkswirtschaftlich oder sozial schädliche Auswirkungen
 
 <sup>4</sup> Die Beseitigung wirksamen Wettbewerbs wird auch vermutet bei Abreden zwischen Unternehmen verschiedener Marktstufen über Mindest- oder Festpreise sowie bei Abreden in Vertriebsverträgen über die Zuweisung von Gebieten, soweit Verkäufe in diese durch gebietsfremde Vertriebspartner ausgeschlossen werden.[^art_5-1]
 
-[^art_5-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
+[^art_5-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 ([AS **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [BBl **2002** 2022](https://fedlex.data.admin.ch/eli/fga/2002/265)[5506](https://fedlex.data.admin.ch/eli/fga/2002/848)).
 
 #### Art. 6 Gerechtfertigte Arten von Wettbewerbsabreden <a id="art-6"></a>
 
@@ -109,7 +109,7 @@ Dieses Gesetz bezweckt, volkswirtschaftlich oder sozial schädliche Auswirkungen
 
 <sup>3</sup> Allgemeine Bekanntmachungen werden von der Wettbewerbskommission im Bundesblatt veröffentlicht. Verordnungen im Sinne der Absätze 1 und 2 werden vom Bundesrat erlassen.
 
-[^art_6-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
+[^art_6-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 ([AS **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [BBl **2002** 2022](https://fedlex.data.admin.ch/eli/fga/2002/265)[5506](https://fedlex.data.admin.ch/eli/fga/2002/848)).
 
 #### Art. 7 Unzulässige Verhaltensweisen marktbeherrschender Unternehmen <a id="art-7"></a>
 
@@ -148,9 +148,9 @@ Wettbewerbsabreden und Verhaltensweisen marktbeherrschender Unternehmen, die von
 - a. die Grenzbeträge in den Absätzen 1–3 den veränderten Verhältnissen anpassen;
 - b. für die Meldepflicht von Unternehmenszusammenschlüssen in einzelnen Wirtschaftszweigen besondere Voraussetzungen schaffen.
 
-[^art_9-1]: Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
-[^art_9-2]: SR 952.0 
-[^art_9-3]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
+[^art_9-1]: Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. April 2004 ([AS **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [BBl **2002** 2022](https://fedlex.data.admin.ch/eli/fga/2002/265)[5506](https://fedlex.data.admin.ch/eli/fga/2002/848)).
+[^art_9-2]: [SR **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
+[^art_9-3]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 ([AS **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [BBl **2002** 2022](https://fedlex.data.admin.ch/eli/fga/2002/265)[5506](https://fedlex.data.admin.ch/eli/fga/2002/848)).
 
 #### Art. 10 Beurteilung von Zusammenschlüssen <a id="art-10"></a>
 
@@ -165,8 +165,8 @@ Wettbewerbsabreden und Verhaltensweisen marktbeherrschender Unternehmen, die von
 
 <sup>4</sup> Bei der Beurteilung der Auswirkungen eines Zusammenschlusses auf die Wirksamkeit des Wettbewerbs berücksichtigt die Wettbewerbskommission auch die Marktentwicklung sowie die Stellung der Unternehmen im internationalen Wettbewerb.
 
-[^art_10-1]: SR 952.0 
-[^art_10-2]: Fassung gemäss Anhang Ziff. 8 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829). 
+[^art_10-1]: [SR **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
+[^art_10-2]: Fassung gemäss Anhang Ziff. 8 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 ([AS **2008** 5207](https://fedlex.data.admin.ch/eli/oc/2008/736); [BBl **2006** 2829](https://fedlex.data.admin.ch/eli/fga/2006/303)).
 
 #### Art. 11 Ausnahmsweise Zulassung aus überwiegenden öffentlichen Interessen <a id="art-11"></a>
 
@@ -178,14 +178,15 @@ Unternehmenszusammenschlüsse, die nach Artikel 10 untersagt wurden, können vom
 
 <sup>1</sup> Wer durch eine unzulässige Wettbewerbsbeschränkung in der Aufnahme oder Ausübung des Wettbewerbs behindert wird, hat Anspruch auf:
 
-- a. Beseitigung oder Unterlassung der Behinderung; b. Schadenersatz und Genugtuung nach Massgabe des Obligationenrechts[^art_12-1];
+- a. Beseitigung oder Unterlassung der Behinderung;
+- b. Schadenersatz und Genugtuung nach Massgabe des Obligationenrechts[^art_12-1];
 - c. Herausgabe eines unrechtmässig erzielten Gewinns nach Massgabe der Bestimmungen über die Geschäftsführung ohne Auftrag.
 
 <sup>2</sup> Als Wettbewerbsbehinderung fallen insbesondere die Verweigerung von Geschäftsbeziehungen sowie Diskriminierungsmassnahmen in Betracht.
 
 <sup>3</sup> Die in Absatz 1 genannten Ansprüche hat auch, wer durch eine zulässige Wettbewerbsbeschränkung über das Mass hinaus behindert wird, das zur Durchsetzung der Wettbewerbsbeschränkung notwendig ist.
 
-[^art_12-1]: SR 220 
+[^art_12-1]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
 ### Art. 13 Durchsetzung des Beseitigungs- und Unterlassungsanspruchs <a id="art-13"></a>
 
@@ -196,7 +197,7 @@ Zur Durchsetzung des Beseitigungs- und Unterlassungsanspruchs kann das Gericht a
 
 ### Art. 14[^art_14-1] <a id="art-14"></a>
 
-[^art_14-1]: Aufgehoben durch Anhang 1 Ziff. II 16 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221). 
+[^art_14-1]: Aufgehoben durch Anhang 1 Ziff. II 16 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ### Art. 15 Beurteilung der Zulässigkeit einer Wettbewerbsbeschränkung <a id="art-15"></a>
 
@@ -206,7 +207,7 @@ Zur Durchsetzung des Beseitigungs- und Unterlassungsanspruchs kann das Gericht a
 
 ### Art. 16 und 17[^art_16-1] <a id="art-16"></a>
 
-[^art_16-1]: Aufgehoben durch Anhang 1 Ziff. II 16 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221). 
+[^art_16-1]: Aufgehoben durch Anhang 1 Ziff. II 16 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ## 4. Kapitel: Verwaltungsrechtliches Verfahren
 
@@ -222,8 +223,8 @@ Zur Durchsetzung des Beseitigungs- und Unterlassungsanspruchs kann das Gericht a
 
 <sup>3</sup> Die Wettbewerbskommission trifft die Entscheide und erlässt die Verfügungen, die nicht ausdrücklich einer anderen Behörde vorbehalten sind. Sie gibt Empfehlungen (Art. 45 Abs. 2) und Stellungnahmen (Art. 46 Abs. 2) an die politischen Behörden ab und erstattet Gutachten (Art. 47 Abs. 1).
 
-[^art_18-1]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
-[^art_18-2]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
+[^art_18-1]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 ([AS **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [BBl **2002** 2022](https://fedlex.data.admin.ch/eli/fga/2002/265)[5506](https://fedlex.data.admin.ch/eli/fga/2002/848)).
+[^art_18-2]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 ([AS **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [BBl **2002** 2022](https://fedlex.data.admin.ch/eli/fga/2002/265)[5506](https://fedlex.data.admin.ch/eli/fga/2002/848)).
 
 #### Art. 19 Organisation <a id="art-19"></a>
 
@@ -231,7 +232,7 @@ Zur Durchsetzung des Beseitigungs- und Unterlassungsanspruchs kann das Gericht a
 
 <sup>2</sup> Die Wettbewerbskommission ist administrativ dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF)[^art_19-1] zugeordnet.
 
-[^art_19-1]: Ausdruck gemäss Ziff. I 6 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt. 
+[^art_19-1]: Ausdruck gemäss Ziff. I 6 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 ([AS **2012** 3655](https://fedlex.data.admin.ch/eli/oc/2012/419)). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 
 #### Art. 20 Geschäftsreglement <a id="art-20"></a>
 
@@ -253,7 +254,7 @@ Zur Durchsetzung des Beseitigungs- und Unterlassungsanspruchs kann das Gericht a
 
 <sup>3</sup> Ist der Ausstand streitig, so entscheidet die Wettbewerbskommission oder die entsprechende Kammer unter Ausschluss des betreffenden Mitgliedes.
 
-[^art_22-1]: SR 172.021 
+[^art_22-1]: [SR **172.021**](https://fedlex.data.admin.ch/eli/cc/1969/737_757_755)
 
 #### Art. 23 Aufgaben des Sekretariats <a id="art-23"></a>
 
@@ -293,7 +294,7 @@ Zur Durchsetzung des Beseitigungs- und Unterlassungsanspruchs kann das Gericht a
 
 <sup>2</sup> Die Wettbewerbskommission entscheidet, welche der eröffneten Untersuchungen vorrangig zu behandeln sind.
 
-[^art_27-1]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
+[^art_27-1]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 ([AS **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [BBl **2002** 2022](https://fedlex.data.admin.ch/eli/fga/2002/265)[5506](https://fedlex.data.admin.ch/eli/fga/2002/848)).
 
 #### Art. 28 Bekanntgabe <a id="art-28"></a>
 
@@ -327,8 +328,8 @@ Zur Durchsetzung des Beseitigungs- und Unterlassungsanspruchs kann das Gericht a
 
 <sup>4</sup> Der Bundesrat kann eine Zulassung auf Gesuch hin verlängern, wenn die Voraussetzungen dafür weiterhin erfüllt sind.
 
-[^art_31-1]: Fassung des Satzes gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202). 
-[^art_31-2]: Fassung gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202). 
+[^art_31-1]: Fassung des Satzes gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 ([AS **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)[1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [BBl **2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
+[^art_31-2]: Fassung gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 ([AS **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)[1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [BBl **2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 ### 3. Abschnitt: Prüfung von Unternehmenszusammenschlüssen
 
@@ -362,8 +363,8 @@ Wurde ein meldepflichtiger Unternehmenszusammenschluss ohne Meldung vollzogen, s
 
 <sup>3</sup> Der Bundesrat entscheidet über den Antrag möglichst innerhalb von vier Monaten seit Eingang des Antrages.
 
-[^art_36-1]: Fassung des Satzes gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202). 
-[^art_36-2]: Fassung gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202). 
+[^art_36-1]: Fassung des Satzes gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 ([AS **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)[1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [BBl **2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
+[^art_36-2]: Fassung gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 ([AS **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)[1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [BBl **2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 #### Art. 37 Wiederherstellung wirksamen Wettbewerbs <a id="art-37"></a>
 
@@ -395,41 +396,54 @@ Wurde ein meldepflichtiger Unternehmenszusammenschluss ohne Meldung vollzogen, s
 
 Auf die Verfahren sind die Bestimmungen des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^art_39-1] anwendbar, soweit dieses Gesetz nicht davon abweicht.
 
-[^art_39-1]: SR 172.021 
+[^art_39-1]: [SR **172.021**](https://fedlex.data.admin.ch/eli/cc/1969/737_757_755)
 
 #### Art. 40 Auskunftspflicht <a id="art-40"></a>
 
-Beteiligte an Abreden, marktmächtige Unternehmen, Beteiligte an Zusammenschlüssen sowie betroffene Dritte haben den Wettbewerbsbehörden alle für deren Abklärungen erforderlichen Auskünfte zu erteilen und die notwendigen Urkunden vorzulegen. Das Recht zur Verweigerung der Auskunft richtet sich nach den Artikeln 16 und 17 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^art_40-1] [^art_40-2].
+Beteiligte an Abreden, marktmächtige Unternehmen, Beteiligte an Zusammenschlüssen sowie betroffene Dritte haben den Wettbewerbsbehörden alle für deren Abklärungen erforderlichen Auskünfte zu erteilen und die notwendigen Urkunden vorzulegen. Das Recht zur Verweigerung der Auskunft richtet sich nach den Artikeln 16 und 17 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^art_40-1][^art_40-2].
 
-[^art_40-1]: SR 172.021 
-[^art_40-2]: Fassung des zweiten Satzes gemäss Ziff. I 3 des BG vom 28. Sept. 2012 über die Anpassung von verfahrensrechtlichen Bestimmungen zum anwaltlichen Berufsgeheimnis, in Kraft seit 1. Mai 2013 (AS 2013 847; BBl 2011 8181). 
+[^art_40-1]: [SR **172.021**](https://fedlex.data.admin.ch/eli/cc/1969/737_757_755)
+[^art_40-2]: Fassung des zweiten Satzes gemäss Ziff. I 3 des BG vom 28. Sept. 2012 über die Anpassung von verfahrensrechtlichen Bestimmungen zum anwaltlichen Berufsgeheimnis, in Kraft seit 1. Mai 2013 ([AS **2013** 847](https://fedlex.data.admin.ch/eli/oc/2013/177); [BBl **2011** 8181](https://fedlex.data.admin.ch/eli/fga/2011/1435)).
 
 #### Art. 41 Amtshilfe <a id="art-41"></a>
 
 Amtsstellen des Bundes und der Kantone sind verpflichtet, an Abklärungen der Wettbewerbsbehörden mitzuwirken und die notwendigen Unterlagen zur Verfügung zu stellen.
 
-#### Art. 42[^art_42-1] <a id="art-42"></a>
-
-Untersuchungsmassnahmen
+#### Art. 42[^art_42-1] Untersuchungsmassnahmen <a id="art-42"></a>
 
 <sup>1</sup> Die Wettbewerbsbehörden können Dritte als Zeugen einvernehmen und die von einer Untersuchung Betroffenen zur Beweisaussage verpflichten. Artikel 64 des Bundesgesetzes vom 4. Dezember 1947[^art_42-2] über den Bundeszivilprozess ist sinngemäss anwendbar.
 
 <sup>2</sup> Die Wettbewerbsbehörden können Hausdurchsuchungen anordnen und Beweisgegenstände sicherstellen. Für diese Zwangsmassnahmen sind die Artikel 45–50 des Bundesgesetzes vom 22. März 1974[^art_42-3] über das Verwaltungsstrafrecht sinngemäss anwendbar. Hausdurchsuchungen und Beschlagnahmen werden auf Grund eines Antrages des Sekretariats von einem Mitglied des Präsidiums angeordnet.
 
-[^art_42-1]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
-[^art_42-2]: SR 273 
-[^art_42-3]: SR 313.0 
+[^art_42-1]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 ([AS **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [BBl **2002** 2022](https://fedlex.data.admin.ch/eli/fga/2002/265)[5506](https://fedlex.data.admin.ch/eli/fga/2002/848)).
+[^art_42-2]: [SR **273**](https://fedlex.data.admin.ch/eli/cc/1948/485_473_421)
+[^art_42-3]: [SR **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
 
-#### Art. 42a[^art_42a-1] <a id="art-42a"></a>
-
-Untersuchungen in Verfahren nach dem Luftverkehrsabkommen Schweiz–EG
+#### Art. 42*a*[^art_42a-1] Untersuchungen in Verfahren nach dem Luftverkehrsabkommen Schweiz–EG <a id="art-42a"></a>
 
 <sup>1</sup> Die Wettbewerbskommission ist die schweizerische Behörde, die für die Zusammenarbeit mit den Organen der Europäischen Gemeinschaft nach Artikel 11 des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft vom 21. Juni 1999[^art_42a-2] über den Luftverkehr zuständig ist.
 
 <sup>2</sup> Widersetzt sich ein Unternehmen in einem auf Artikel 11 des Abkommens gestützten Verfahren der Nachprüfung, so können auf Ersuchen der Kommission der Europäischen Gemeinschaft Untersuchungsmassnahmen nach Artikel 42 vorgenommen werden; Artikel 44 ist anwendbar.
 
-[^art_42a-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
-[^art_42a-2]: SR 0.748.127.192.68 
+[^art_42a-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 ([AS **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [BBl **2002** 2022](https://fedlex.data.admin.ch/eli/fga/2002/265)[5506](https://fedlex.data.admin.ch/eli/fga/2002/848)).
+[^art_42a-2]: [SR **0.748.127.192.68**](https://fedlex.data.admin.ch/eli/cc/2002/258)
+
+#### Art. 42*b*[^art_42b-1] Bekanntgabe von Daten an eine ausländische Wettbewerbsbehörde <a id="art-42b"></a>
+
+<sup>1</sup> Eine Bekanntgabe von Daten an eine ausländische Wettbewerbsbehörde ist nur zulässig gestützt auf ein Gesetz, ein internationales Abkommen oder mit Zustimmung der betroffenen Unternehmen.
+
+<sup>2</sup> Ohne Zustimmung der betroffenen Unternehmen können die Wettbewerbsbehörden einer ausländischen Wettbewerbsbehörde vertrauliche Daten, insbesondere Geschäftsgeheimnisse, gestützt auf ein internationales Abkommen nur bekannt geben, wenn:
+
+- a. die im empfangenden Staat untersuchten Verhaltensweisen auch nach schweizerischem Recht unzulässig sind;
+- b. beide Wettbewerbsbehörden dieselben oder miteinander verbundene Verhaltensweisen oder Rechtsgeschäfte untersuchen;
+- c. die Daten von der ausländischen Wettbewerbsbehörde nur für Zwecke der Anwendung kartellrechtlicher Bestimmungen sowie als Beweismittel in Bezug auf den Untersuchungsgegenstand verwendet werden, für den die Wettbewerbsbehörde das Auskunftsbegehren gestellt hat;
+- d. die Daten nicht in einem Straf- oder Zivilverfahren verwendet werden;
+- e. die Parteirechte und das Amtsgeheimnis im ausländischen Verfahrensrecht gewahrt sind; und
+- f. die vertraulichen Daten der ausländischen Wettbewerbsbehörde nicht im Rahmen einer einvernehmlichen Regelung (Art. 29) oder der Mitwirkung an der Aufdeckung und der Beseitigung einer Wettbewerbsbeschränkung (Art. 49*a* Abs. 2) bekannt gegeben werden.
+
+<sup>3</sup> Die Wettbewerbsbehörden informieren die betroffenen Unternehmen und laden diese zur Stellungnahme ein, bevor sie der ausländischen Wettbewerbsbehörde die Daten übermitteln.
+
+[^art_42b-1]: Eingefügt durch Anhang des BB vom 20. Juni 2014 über die Genehmigung des Abk. zwischen der Schweiz und der EU über die Zusammenarbeit bei der Anwendung ihres Wettbewerbsrechts und über die Umsetzung, in Kraft seit 1. Dez. 2014 ([AS **2014** 3711](https://fedlex.data.admin.ch/eli/oc/2014/645); [BBl **2013** 3959](https://fedlex.data.admin.ch/eli/fga/2013/859)).
 
 #### Art. 43 Beteiligung Dritter an der Untersuchung <a id="art-43"></a>
 
@@ -445,13 +459,13 @@ Untersuchungen in Verfahren nach dem Luftverkehrsabkommen Schweiz–EG
 
 <sup>4</sup> Im Verfahren der Prüfung von Unternehmenszusammenschlüssen haben nur die beteiligten Unternehmen Parteirechte.
 
-[^art_43-1]: SR 172.021 
+[^art_43-1]: [SR **172.021**](https://fedlex.data.admin.ch/eli/cc/1969/737_757_755)
 
 #### Art. 44[^art_44-1] <a id="art-44"></a>
 
-[^art_44-1]: Aufgehoben durch Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202). 
+[^art_44-1]: Aufgehoben durch Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 ([AS **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)[1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [BBl **2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-### 5. Abschnitt: Übrige Aufgaben und Befugnisse der Wettbewerbsbehörden 
+### 5. Abschnitt: Übrige Aufgaben und Befugnisse der Wettbewerbsbehörden
 
 #### Art. 45 Empfehlungen an Behörden <a id="art-45"></a>
 
@@ -471,7 +485,7 @@ Untersuchungen in Verfahren nach dem Luftverkehrsabkommen Schweiz–EG
 
 <sup>2</sup> …[^art_47-1]
 
-[^art_47-1]: Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
+[^art_47-1]: Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. April 2004 ([AS **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [BBl **2002** 2022](https://fedlex.data.admin.ch/eli/fga/2002/265)[5506](https://fedlex.data.admin.ch/eli/fga/2002/848)).
 
 #### Art. 48 Veröffentlichung von Entscheiden und Urteilen <a id="art-48"></a>
 
@@ -485,13 +499,11 @@ Untersuchungen in Verfahren nach dem Luftverkehrsabkommen Schweiz–EG
 
 <sup>2</sup> Die Wettbewerbskommission erstattet dem Bundesrat jährlich einen Tätigkeitsbericht.
 
-### 6. Abschnitt: Verwaltungssanktionen[^6_abschnitt_verwaltungssanktionen40-1]
+### 6. Abschnitt: Verwaltungssanktionen**[^6_abschnitt_verwaltungssanktionen-1]**
 
-[^6_abschnitt_verwaltungssanktionen40-1]: Ursprünglich vor Art. 50. 
+[^6_abschnitt_verwaltungssanktionen-1]: Ursprünglich vor Art. 50.
 
-#### Art. 49a[^art_49a-1] <a id="art-49a"></a>
-
-Sanktion bei unzulässigen Wettbewerbsbeschränkungen
+#### Art. 49*a*[^art_49a-1] Sanktion bei unzulässigen Wettbewerbsbeschränkungen <a id="art-49a"></a>
 
 <sup>1</sup> Ein Unternehmen, das an einer unzulässigen Abrede nach Artikel 5 Absätze 3 und 4 beteiligt ist oder sich nach Artikel 7 unzulässig verhält, wird mit einem Betrag bis zu 10 Prozent des in den letzten drei Geschäftsjahren in der Schweiz erzielten Umsatzes belastet. Artikel 9 Absatz 3 ist sinngemäss anwendbar. Der Betrag bemisst sich nach der Dauer und der Schwere des unzulässigen Verhaltens. Der mutmassliche Gewinn, den das Unternehmen dadurch erzielt hat, ist angemessen zu berücksichtigen.
 
@@ -503,15 +515,13 @@ Sanktion bei unzulässigen Wettbewerbsbeschränkungen
 - b. die Wettbewerbsbeschränkung bei Eröffnung der Untersuchung länger als fünf Jahre nicht mehr ausgeübt worden ist;
 - c. der Bundesrat eine Wettbewerbsbeschränkung nach Artikel 8 zugelassen hat.
 
-[^art_49a-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). Siehe auch die SchlB am Ende dieses Erlasses. 
+[^art_49a-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 ([AS **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [BBl **2002** 2022](https://fedlex.data.admin.ch/eli/fga/2002/265)[5506](https://fedlex.data.admin.ch/eli/fga/2002/848)). Siehe auch die SchlB am Ende dieses Erlasses.
 
-#### Art. 50[^art_50-1] <a id="art-50"></a>
-
-Verstösse gegen einvernehmliche Regelungen und behördliche Anordnungen
+#### Art. 50[^art_50-1] Verstösse gegen einvernehmliche Regelungen und behördliche Anordnungen <a id="art-50"></a>
 
 Verstösst ein Unternehmen zu seinem Vorteil gegen eine einvernehmliche Regelung, eine rechtskräftige Verfügung der Wettbewerbsbehörden oder einen Entscheid der Rechtsmittelinstanzen, so wird es mit einem Betrag bis zu 10 Prozent des in den letzten drei Geschäftsjahren in der Schweiz erzielten Umsatzes belastet. Artikel 9 Absatz 3 ist sinngemäss anwendbar. Bei der Bemessung des Betrages ist der mutmassliche Gewinn, den das Unternehmen durch das unzulässige Verhalten erzielt hat, angemessen zu berücksichtigen.
 
-[^art_50-1]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
+[^art_50-1]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 ([AS **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [BBl **2002** 2022](https://fedlex.data.admin.ch/eli/fga/2002/265)[5506](https://fedlex.data.admin.ch/eli/fga/2002/848)).
 
 #### Art. 51 Verstösse im Zusammenhang mit Unternehmenszusammenschlüssen <a id="art-51"></a>
 
@@ -529,19 +539,19 @@ Ein Unternehmen, das die Auskunftspflicht oder die Pflichten zur Vorlage von Urk
 
 <sup>2</sup> …[^art_53-2]
 
-[^art_53-1]: Fassung gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202). 
-[^art_53-2]: Aufgehoben durch Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202). 
+[^art_53-1]: Fassung gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 ([AS **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)[1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [BBl **2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
+[^art_53-2]: Aufgehoben durch Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 ([AS **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)[1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [BBl **2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-### 7. Abschnitt:[^7_abschnitt_45_gebühren-1] Gebühren
+### 7. Abschnitt:**[^7_abschnitt_gebühren-1]** Gebühren
 
-[^7_abschnitt_45_gebühren-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
+[^7_abschnitt_gebühren-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 ([AS **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [BBl **2002** 2022](https://fedlex.data.admin.ch/eli/fga/2002/265)[5506](https://fedlex.data.admin.ch/eli/fga/2002/848)).
 
-#### Art. 53a <a id="art-53a"></a>
+#### Art. 53*a* <a id="art-53a"></a>
 
 <sup>1</sup> Die Wettbewerbsbehörden erheben Gebühren für:
 
 - a. Verfügungen über die Untersuchung von Wettbewerbsbeschränkungen nach den Artikeln 26–31;
-- b. die Prüfung von Unternehmenszusammenschlüssen nach den Artikeln 32– 38;
+- b. die Prüfung von Unternehmenszusammenschlüssen nach den Artikeln 32–38;
 - c. Gutachten und sonstige Dienstleistungen.
 
 <sup>2</sup> Die Gebühr bemisst sich nach dem Zeitaufwand.
@@ -550,9 +560,7 @@ Ein Unternehmen, das die Auskunftspflicht oder die Pflichten zur Vorlage von Urk
 
 ## 5. Kapitel: Strafsanktionen
 
-### Art. 54 <a id="art-54"></a>
-
-Widerhandlungen gegen einvernehmliche Regelungen und behördliche Anordnungen
+### Art. 54 Widerhandlungen gegen einvernehmliche Regelungen und behördliche Anordnungen <a id="art-54"></a>
 
 Wer vorsätzlich einer einvernehmlichen Regelung, einer rechtskräftigen Verfügung der Wettbewerbsbehörden oder einem Entscheid der Rechtsmittelinstanzen zuwiderhandelt, wird mit Busse bis zu 100 000 Franken bestraft.
 
@@ -572,7 +580,7 @@ Wer vorsätzlich Verfügungen der Wettbewerbsbehörden betreffend die Auskunftsp
 
 <sup>2</sup> Verfolgende Behörde ist das Sekretariat im Einvernehmen mit einem Mitglied des Präsidiums. Urteilende Behörde ist die Wettbewerbskommission.
 
-[^art_57-1]: SR 313.0 
+[^art_57-1]: [SR **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
 
 ## 6. Kapitel: Ausführung internationaler Abkommen
 
@@ -588,11 +596,11 @@ Wer vorsätzlich Verfügungen der Wettbewerbsbehörden betreffend die Auskunftsp
 
 <sup>2</sup> Kommt eine einvernehmliche Regelung nicht rechtzeitig zustande und drohen der Schweiz von der Vertragspartei Schutzmassnahmen, so kann das WBF im Einvernehmen mit dem Eidgenössischen Departement für auswärtige Angelegenheiten die Massnahmen verfügen, die zur Beseitigung der Wettbewerbsbeschränkung erforderlich sind.
 
-## 6a. Kapitel:[^6a_kapitel_47_evaluation-1] Evaluation
+## 6*a*. Kapitel:**[^6a_kapitel_evaluation-1]** Evaluation
 
-[^6a_kapitel_47_evaluation-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506). 
+[^6a_kapitel_evaluation-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 ([AS **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [BBl **2002** 2022](https://fedlex.data.admin.ch/eli/fga/2002/265)[5506](https://fedlex.data.admin.ch/eli/fga/2002/848)).
 
-### Art. 59a <a id="art-59a"></a>
+### Art. 59*a* <a id="art-59a"></a>
 
 <sup>1</sup> Der Bundesrat sorgt für die Evaluation der Wirksamkeit der Massnahmen und des Vollzugs dieses Gesetzes.
 
@@ -608,7 +616,7 @@ Der Bundesrat erlässt die Ausführungsbestimmungen.
 
 Das Kartellgesetz vom 20. Dezember 1985[^art_61-1] wird aufgehoben.
 
-[^art_61-1]: [AS 1986 874, 1992 288 Anhang Ziff. 12] 
+[^art_61-1]: [[AS **1986** 874](https://fedlex.data.admin.ch/eli/oc/1986/874_874_874), [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)Anhang Ziff. 12]
 
 ### Art. 62 Übergangsbestimmungen <a id="art-62"></a>
 
@@ -618,7 +626,7 @@ Das Kartellgesetz vom 20. Dezember 1985[^art_61-1] wird aufgehoben.
 
 <sup>3</sup> Rechtskräftige Verfügungen und angenommene Empfehlungen nach dem Kartellgesetz vom 20. Dezember 1985[^art_62-1] unterstehen auch bezüglich der Sanktionen dem bisherigen Recht.
 
-[^art_62-1]: [AS 1986 874, 1992 288 Anhang Ziff. 12] 
+[^art_62-1]: [[AS **1986** 874](https://fedlex.data.admin.ch/eli/oc/1986/874_874_874), [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)Anhang Ziff. 12]
 
 ### Art. 63 Referendum und Inkrafttreten <a id="art-63"></a>
 
@@ -626,22 +634,21 @@ Das Kartellgesetz vom 20. Dezember 1985[^art_61-1] wird aufgehoben.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-### Schlussbestimmung zur Änderung vom 20. Juni 2003[^schlussbestimmung_zur_änderung_vom_20_ju-1]
+## Schlussbestimmung zur Änderung vom 20. Juni 2003**[^schlussbestimmung_zur_änderung_vom_20_ju-1]**
 
-Wird eine bestehende Wettbewerbsbeschränkung innert eines Jahres nach Inkrafttreten von Artikel 49a gemeldet oder aufgelöst, so entfällt eine Belastung nach dieser Bestimmung. Anhang
+[^schlussbestimmung_zur_änderung_vom_20_ju-1]: [AS **2004** 1385](https://fedlex.data.admin.ch/eli/oc/2004/172); [BBl **2002** 2022](https://fedlex.data.admin.ch/eli/fga/2002/265)[5506](https://fedlex.data.admin.ch/eli/fga/2002/848)
 
-[^schlussbestimmung_zur_änderung_vom_20_ju-1]: AS 2004 1385; BBl 2002 2022 5506 
+Wird eine bestehende Wettbewerbsbeschränkung innert eines Jahres nach Inkrafttreten von Artikel 49*a* gemeldet oder aufgelöst, so entfällt eine Belastung nach dieser Bestimmung.
+
+Datum des Inkrafttretens: Artikel 18–25 am 1. Februar 1996[^schlussbestimmung_zur_änderung_vom_20_ju-2] alle übrigen Bestimmungen am 1. Juli 1996[^schlussbestimmung_zur_änderung_vom_20_ju-3]
+
+## Anhang
+
+[^schlussbestimmung_zur_änderung_vom_20_ju-2]: BRB vom 24. Jan. 1996
+[^schlussbestimmung_zur_änderung_vom_20_ju-3]: V vom 17. Juni 1996 ([AS **1996** 1805](https://fedlex.data.admin.ch/eli/oc/1996/1805_1805_1805))
 
 ### Änderung von Bundesgesetzen
 
-…<sup>53</sup>
+…[^änderung_von_bundesgesetzen-1]
 
-<sup>53</sup> Die Änderungen können unter AS 1996 546 konsultiert werden.
-
-Datum des Inkrafttretens:
-
-alle übrigen Bestimmungen am 1. Juli 199652
-
-<sup>51</sup> BRB vom 24. Jan. 1996 
-
-<sup>52</sup> V vom 17. Juni 1996 (AS 1996 1805) 
+[^änderung_von_bundesgesetzen-1]: Die Änderungen können unter [AS **1996** 546](https://fedlex.data.admin.ch/eli/oc/1996/546_546_546)konsultiert werden.
