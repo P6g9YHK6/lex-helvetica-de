@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [132.100](132.100%20Grossratsbeschluss%20%C3%BCber%20die%20Landesteile.md) | Grossratsbeschluss über die Landesteile |  | 1997-01-01 | 1997-01-01 |
+| [132.100](132.100%20Grossratsbeschluss%20%C3%BCber%20die%20Landesteile.md) | Grossratsbeschluss über die Landesteile |  | 1997-01-01 | 2014-12-01 |
 | [132.200](132.200%20Vertr%C3%A4ge%20%C3%BCber%20die%20Kantonsgrenze.md) | Verträge über die Kantonsgrenze |  | 1987-02-09 | 2014-01-07 |
