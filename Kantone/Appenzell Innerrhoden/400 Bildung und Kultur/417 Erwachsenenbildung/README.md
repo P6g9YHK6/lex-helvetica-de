@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [417.410](417.410%20Verordnung%20%C3%BCber%20die%20Erwachsenenbildung.md) | Verordnung über die Erwachsenenbildung |  | 2004-06-21 | 2006-10-23 |
+| [417.410](417.410%20Verordnung%20%C3%BCber%20die%20Erwachsenenbildung.md) | Verordnung über die Erwachsenenbildung |  | 2004-06-21 | 2014-12-01 |
