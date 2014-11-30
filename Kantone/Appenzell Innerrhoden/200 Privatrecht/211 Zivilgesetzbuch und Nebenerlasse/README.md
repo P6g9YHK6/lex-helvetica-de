@@ -16,7 +16,7 @@
 | [211.400](211.400%20Gesetz%20%C3%BCber%20die%20Verpf%C3%A4ndung%20der%20Liegenschaften%20%28Zeddelgesetz%3B%20ZeG%29.md) | Gesetz über die Verpfändung der Liegenschaften | Zeddelgesetz; ZeG | 2003-04-27 | 2003-04-27 |
 | [211.410](211.410%20Grossratsbeschluss%20betreffend%20Erl%C3%A4uterung%20des%20Zeddelgesetzes.md) | Grossratsbeschluss betreffend Erläuterung des Zeddelgesetzes |  | 2002-11-18 | 2014-12-01 |
 | [211.430](211.430%20Verordnung%20%C3%BCber%20die%20Viehverpf%C3%A4ndung%20%28VVP%29.md) | Verordnung über die Viehverpfändung | VVP | 2003-06-23 | 2014-12-01 |
-| [211.450](211.450%20Verordnung%20%C3%BCber%20die%20Viehverpf%C3%A4ndung.md) | Verordnung über die Viehverpfändung |  | 1998-06-15 | 2007-02-26 |
+| [211.450](211.450%20Verordnung%20%C3%BCber%20die%20Sch%C3%A4tzung%20von%20Grundst%C3%BCcken.md) | Verordnung über die Schätzung von Grundstücken |  | 1998-06-15 | 2014-12-01 |
 | [211.451](211.451%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Sch%C3%A4tzung%20von%20Grundst%C3%BCcken.md) | Standeskommissionsbeschluss über die Schätzung von Grundstücken |  | 1998-03-04 | 2014-03-11 |
 | [211.500](211.500%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%20im%20Ausland%20%28EG%20BewG%29.md) | Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland | EG BewG | 2003-04-27 | 2011-01-01 |
 | [211.501](211.501%20Standeskommissionsbeschluss%20%C3%BCber%20Geb%C3%BChren%20beim%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%20im%20Ausland.md) | Standeskommissionsbeschluss über Gebühren beim Erwerb von Grundstücken durch Personen im Ausland |  | 2003-07-01 | 2003-07-01 |
