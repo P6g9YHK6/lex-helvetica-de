@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Bereiche
 
@@ -17,7 +17,6 @@
 | [660](660%20Wehrpflichtersatz/) | Wehrpflichtersatz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="660%20Wehrpflichtersatz/660.010%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Wehrpflichtersatzabgabe%20%28EV%20WPEG%29.md">660.010</a> Einführungsverordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe</details> |
 | [671](671%20Steuerabkommen/) | Steuerabkommen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="671%20Steuerabkommen/671.910%20Konkordat%20zwischen%20den%20Kantonen%20der%20Schweizerischen%20Eidgenossenschaft%20%C3%BCber%20den%20Ausschluss%E2%80%A6.md">671.910</a> Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen<br>📄 <a href="671%20Steuerabkommen/671.911%20Standeskommissionsbeschluss%20betreffend%20Beitritt%20des%20Kantons%20Appenzell%20I.%20Rh.%20zum%20Konkordat%E2%80%A6.md">671.911</a> Standeskommissionsbeschluss betreffend Beitritt des Kantons Appenzell I. Rh. zum Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen</details> |
 | [672](672%20Pauschale%20Steueranrechnung/) | Pauschale Steueranrechnung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="672%20Pauschale%20Steueranrechnung/672.001%20Standeskommissionsbeschluss%20%C3%BCber%20die%20pauschale%20Steueranrechnung.md">672.001</a> Standeskommissionsbeschluss über die pauschale Steueranrechnung</details> |
-| [685](685%20Regalien%20und%20Konzessionen/) | Regalien und Konzessionen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="685%20Regalien%20und%20Konzessionen/685.910%20Konkordat%20%C3%BCber%20die%20Sch%C3%BCrfung%20und%20Ausbeutung%20von%20Erd%C3%B6l.md">685.910</a> Konkordat über die Schürfung und Ausbeutung von Erdöl<br>📄 <a href="685%20Regalien%20und%20Konzessionen/685.911%20Grossratsbeschluss%20betreffend%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Sch%C3%BCrfung%20und%20Ausbeutung%20von%20Erd%C3%B6l.md">685.911</a> Grossratsbeschluss betreffend Beitritt zum Konkordat über die Schürfung und Ausbeutung von Erdöl</details> |
 | [688](688%20Radio-%20und%20Fernsehprogramm/) | Radio- und Fernsehprogramm | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="688%20Radio-%20und%20Fernsehprogramm/688.000%20Gesetz%20%C3%BCber%20die%20Versorgung%20mit%20Radio-%20und%20Fernsehprogrammen.md">688.000</a> Gesetz über die Versorgung mit Radio- und Fernsehprogrammen</details> |
 | [690](690%20Salz/) | Salz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="690%20Salz/690.910%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Salzverkauf%20in%20der%20Schweiz.md">690.910</a> Interkantonale Vereinbarung über den Salzverkauf in der Schweiz<br>📄 <a href="690%20Salz/690.911%20Grossratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20den%20Salzverkauf%E2%80%A6.md">690.911</a> Grossratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über den Salzverkauf in der Schweiz</details> |
 
