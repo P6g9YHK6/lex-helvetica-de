@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV G/1/2"
 title: "Kantonale Natur- und Heimatschutzverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-G.1.2"
-version_date: "2014-09-01"
+version_date: "2014-12-03"
 type: "Verordnung"
 adopted: "1991-10-02"
 in_force_since: "2006-05-07"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Kantonale Natur- und Heimatschutzverordnung
 
-Vom 02.10.1991 (Stand 01.09.2014)
+Vom 02.10.1991 (Stand 03.12.2014)
 
 Der Landrat,
 
@@ -306,13 +306,15 @@ beschliesst:
 
 #### Art. 36 Bewirtschaftungsbeiträge bei Biotopen <a id="art-36"></a>
 
-<sup>1</sup> Die Bewirtschaftungsbeiträge aufgrund dieser Verordnung bilden für den Bewirtschafter einen Anreiz für eine den Zielen des Naturschutzes angepasste Bewirtschaftung von naturschützerisch bedeutsamen Flächen. Sie werden zusätzlich zu den Beiträgen für extensiv genutzte Flächen gemäss der eidgenössischen Direktzahlungsverordnung ausgerichtet.
+<sup>1</sup> Die Bewirtschaftungsbeiträge aufgrund dieser Verordnung bilden für den Bewirtschafter einen Anreiz für eine den Zielen des Naturschutzes angepasste Bewirtschaftung von naturschützerisch bedeutsamen Flächen. Sie werden zusätzlich zu den Beiträgen für extensiv genutzte Flächen gemäss der eidgenössischen Direktzahlungsverordnung ausgerichtet, sofern zusätzliche, nicht bereits anderweitig abgegoltene Leistungen erbracht werden.
 
-<sup>2</sup> Die Beiträge für trockene und feuchte Magerstandorte werden in Form von Zuschlägen für eine vielfältige Flora und Fauna und für besonderen Bewirtschaftungsaufwand ausgerichtet. Sie betragen 8 bis 15 Franken pro Are und Jahr. Diese Beitragssätze können durch das zuständige Departement periodisch der Teuerung angepasst werden.
+<sup>2</sup> Die Beiträge werden in Form von Zuschlägen für eine vielfältige Flora und Fauna und für die Abgeltung besonderer Aufwendungen oder Verpflichtungen ausgerichtet. Sie betragen höchstens 8 Franken pro Are und Jahr. Der Regierungsrat regelt das Nähere zur Ausrichtung der Beiträge in einer Verordnung.
 
 <sup>3</sup> Für Flächen, für die trotz angepasster Bewirtschaftung keine flächenbezogenen ökologischen Direktzahlungen ausgerichtet werden, können die Beiträge nach Absatz 2 um den Betrag erhöht werden, den diese Direktzahlungen ausmachen würden.
 
 <sup>4</sup> Ist in Biotopen von nationaler Bedeutung eine minimale Bewirtschaftung auch unter Berücksichtigung der Bewirtschaftungsbeiträge gemäss Absatz 2 sowie einer allfälligen Einzelhilfe des Bundes nicht mehr gewährleistet, so können die Bewirtschaftungsbeiträge so erhöht werden, dass dem Bewirtschafter der ungedeckte Aufwand abgegolten wird.
+
+<sup>5</sup> Die Beitragssätze gemäss Absatz 2 gelten ab dem Bewirtschaftungsjahr 2014. Der Besitzstand der Vertragspartner bleibt bis zum ordentlichen Ablauf der bisherigen Verträge gewahrt.
 
 #### Art. 37 Abgeltungen beim Biotopschutz <a id="art-37"></a>
 
@@ -415,3 +417,6 @@ SBE V/2 59
 | 24.11.2010 | 01.01.2011 | Art. 31 Abs. 2 | geändert | SBE XI/7 490 |
 | 24.11.2010 | 01.01.2011 | Art. 34 Abs. 2 | geändert | SBE XI/7 490 |
 | 25.06.2014 | 01.09.2014 | Art. 25 Abs. 2 | geändert | SBE 2014 49 |
+| 03.12.2014 | 03.12.2014 | Art. 36 Abs. 1 | geändert | SBE 2014 68 |
+| 03.12.2014 | 03.12.2014 | Art. 36 Abs. 2 | geändert | SBE 2014 68 |
+| 03.12.2014 | 03.12.2014 | Art. 36 Abs. 5 | eingefügt | SBE 2014 68 |
