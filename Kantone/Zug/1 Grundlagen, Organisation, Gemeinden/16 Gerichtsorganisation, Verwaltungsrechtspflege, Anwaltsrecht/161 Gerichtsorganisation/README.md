@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [161.1](161.1%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20Zivil-%20und%20Strafrechtspflege%20%28Gerichtsorganisationsgesetz%2C%20GOG%29.md) | Gesetz über die Organisation der Zivil- und Strafrechtspflege | Gerichtsorganisationsgesetz, GOG | 2006-04-01 | 2013-10-01 ([ZG 2013/052](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2240/pdf_file)) |
+| [161.1](161.1%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20Zivil-%20und%20Strafrechtspflege%20%28Gerichtsorganisationsgesetz%2C%20GOG%29.md) | Gesetz über die Organisation der Zivil- und Strafrechtspflege | Gerichtsorganisationsgesetz, GOG | 2006-04-01 | 2014-12-06 ([ZG 2014/062](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2330/pdf_file)) |
 | [161.111](161.111%20Gesch%C3%A4ftsordnung%20des%20Kantonsgerichts%20%28GO%20KG%29.md) | Geschäftsordnung des Kantonsgerichts | GO KG | 2001-01-01 | 2012-09-08 ([ZG 31/154](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/10/pdf_file)) |
 | [161.112](161.112%20Gesch%C3%A4ftsordnung%20des%20Obergerichts%20%28GO%20OG%29.md) | Geschäftsordnung des Obergerichts | GO OG | 2001-04-07 | 2011-01-01 ([ZG 30/172](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/641/pdf_file)) |
 | [161.113](161.113%20Gesch%C3%A4ftsordnung%20des%20Strafgerichts%20%28GO%20SG%29.md) | Geschäftsordnung des Strafgerichts | GO SG | 2001-04-07 | 2011-01-01 ([ZG 30/174](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/643/pdf_file)) |
