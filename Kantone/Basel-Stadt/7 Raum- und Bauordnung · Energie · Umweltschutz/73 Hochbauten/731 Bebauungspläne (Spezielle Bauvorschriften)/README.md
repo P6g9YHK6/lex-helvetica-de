@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 87](https://img.shields.io/badge/Erlasse-87-A3261F)
+![Erlasse: 88](https://img.shields.io/badge/Erlasse-88-A3261F)
 
 ## Erlasse
 
@@ -70,6 +70,7 @@
 | [731.150.183](731.150.183%20Bebauungsplan%20183%20-%20Basel%20Alterssiedlung%E2%80%A6%20%28BP%20183%29.md) | Bebauungsplan 183: Basel Alterssiedlung Rheinfelderstrasse / Wettsteinallee / Rheinfelderstrasse / Chrischonaweglein | BP 183 | 2008-06-29 | 2008-06-29 |
 | [731.150.185](731.150.185%20Bebauungsplan%20185%20-%20Basel%E2%80%A6%20%28Areal%20Wildensteinerstrasse%2C%20BP%20185%29.md) | Bebauungsplan 185: Basel Wildensteinerstrasse / Baldeggerstrasse / Bechburgerstrasse (Areal Wildensteinerstrasse) | BP 185 | 2008-07-20 | 2008-07-20 |
 | [731.150.186](731.150.186%20Bebauungsplan%20186%20-%20Basel%20Lautengartenstrasse-Malzgasse-Beim%20Goldenen%E2%80%A6%20%28Areal%20Lautengarten%2C%20BP%20186%29.md) | Bebauungsplan 186: Basel Lautengartenstrasse / Malzgasse / Beim Goldenen Löwen (Areal Lautengarten) | BP 186 | 2008-09-07 | 2008-09-07 |
+| [731.150.187](731.150.187%20Bebauungsplan%20187%20-%20Areal%20Novartis%20Campus%20Teil%201%20und%20Teil%202%20%28Hochhauszone%20Novartis%20Campus%20Plus%E2%80%A6%20%28BP%20187%29.md) | Bebauungsplan 187: Areal Novartis Campus Teil 1 und Teil 2 (Hochhauszone Novartis Campus Plus Elsässerstrasse / Hüningerstrasse / Lichtstrasse) | BP 187 | 2014-12-07 | 2014-12-07 |
 | [731.150.190](731.150.190%20Bebauungsplan%20190%20-%20Basel%20Fasanenstrasse-Schorenweg-Egliseeweglein-In%E2%80%A6%20%28Areal%20Schoren%2C%20BP%20190%29.md) | Bebauungsplan 190: Basel Fasanenstrasse / Schorenweg / Egliseeweglein / In den Schorenmatten (Areal Schoren) | BP 190 | 2010-04-25 | 2010-04-25 |
 | [731.150.191](731.150.191%20Bebauungsplan%20191%20-%20Basel%20RailCity-Bahnhof%20SBB-Centralbahnstrasse%20%28BP%20191%29.md) | Bebauungsplan 191: Basel RailCity / Bahnhof SBB / Centralbahnstrasse | BP 191 | 2010-07-04 | 2010-07-04 |
 | [731.150.192](731.150.192%20Bebauungsplan%20192%20-%20Basel%20St.%20Alban-Anlage-Sevogelstrasse%20%28Gellert-Garage%2C%20BP%20192%29.md) | Bebauungsplan 192: Basel St. Alban-Anlage / Sevogelstrasse (Gellert-Garage) | BP 192 | 2010-07-25 | 2010-07-25 |
