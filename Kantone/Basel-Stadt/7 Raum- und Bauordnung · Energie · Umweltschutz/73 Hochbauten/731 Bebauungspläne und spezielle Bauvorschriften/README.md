@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 86](https://img.shields.io/badge/Erlasse-86-A3261F)
+![Erlasse: 87](https://img.shields.io/badge/Erlasse-87-A3261F)
 
 ## Erlasse
 
@@ -59,6 +59,7 @@
 | [731.150.169](731.150.169%20Bebauungsplan%20169%20-%20Basel%20St.%20Jakobs-Turm%20und%20Stadion-Garage-Birsstrasse-St.%E2%80%A6%20%28BP%20169%29.md) | Bebauungsplan 169: Basel St. Jakobs-Turm und Stadion-Garage / Birsstrasse / St. Jakobs-Strasse / Stadion | BP 169 | 2005-01-23 | 2005-01-23 |
 | [731.150.170](731.150.170%20Bebauungsplan%20170%20-%20Basel%20Areal%20S.%20Karger%20AG-Allschwilerstrasse-Friedrichstrasse%20%28BP%20170%29.md) | Bebauungsplan 170: Basel Areal S. Karger AG / Allschwilerstrasse / Friedrichstrasse | BP 170 | 2005-03-06 | 2005-03-06 |
 | [731.150.171](731.150.171%20Bebauungsplan%20171%20-%20Basel%20Liegenschaft%20Picassoplatz%208-Ecke%20Dufourstrasse-Brunng%C3%A4sslein%20%28BP%20171%29.md) | Bebauungsplan 171: Basel Liegenschaft Picassoplatz 8 / Ecke Dufourstrasse / Brunngässlein | BP 171 | 2005-04-14 | 2005-04-14 |
+| [731.150.172](731.150.172%20Bebauungsplan%20172%20-%20Basel%20Gebiet%20Erlenmatt%20%28ehemaliges%20DB-G%C3%BCterbahnhofareal%29%2C%20Geviert%E2%80%A6%20%28BP%20172%29.md) | Bebauungsplan 172: Basel Gebiet Erlenmatt (ehemaliges DB-Güterbahnhofareal), Geviert Schwarzwaldallee / Erlenstrasse / Riehenring / Wiese | BP 172 | 2014-12-07 | 2014-12-07 |
 | [731.150.173](731.150.173%20Bebauungsplan%20173%20-%20Basel%20Areal%20Markthalle%20Steinentorberg-Viaduktstrasse-Innere%E2%80%A6%20%28BP%20173%29.md) | Bebauungsplan 173: Basel Areal Markthalle Steinentorberg / Viaduktstrasse / Innere Margarethenstrasse | BP 173 | 2009-01-01 | 2009-01-01 |
 | [731.150.174](731.150.174%20Bebauungsplan%20174%20-%20Basel%20Flughafenstrasse-Neudorfstrasse-Im%E2%80%A6%20%28Areal%20Flughafenstrasse%2C%20BP%20174%29.md) | Bebauungsplan 174: Basel Flughafenstrasse / Neudorfstrasse / Im Wasenboden (Areal Flughafenstrasse) | BP 174 | 2005-12-25 | 2005-12-25 |
 | [731.150.175](731.150.175%20Bebauungsplan%20175%20-%20Basel%20Industrieareal%E2%80%A6%20%28BP%20175%29.md) | Bebauungsplan 175: Basel Industrieareal «Stückfärberei» / Hochbergerstrasse / Badenstrasse / Neuhausstrasse | BP 175 | 2009-01-01 | 2009-01-01 |
