@@ -16,5 +16,5 @@
 | [414.243](414.243%20Disziplinarordnung%20der%20P%C3%A4dagogischen%20Hochschule%20Thurgau.md) | Disziplinarordnung der Pädagogischen Hochschule Thurgau |  | 2010-12-11 | 2010-12-11 |
 | [414.25](414.25%20Reglement%20%C3%BCber%20den%20Studiengang%20Sekundarstufe%20II%20der%20P%C3%A4dagogischen%20Hochschule%20Thurgau.md) | Reglement über den Studiengang Sekundarstufe II der Pädagogischen Hochschule Thurgau |  | 2007-09-21 | 2010-11-13 |
 | [414.26](414.26%20Reglement%20%C3%BCber%20den%20Studiengang%20Sekundarstufe%20I%20der%20P%C3%A4dagogischen%20Hochschule%20Thurgau.md) | Reglement über den Studiengang Sekundarstufe I der Pädagogischen Hochschule Thurgau |  | 2011-03-19 | 2013-03-09 |
-| [414.27](414.27%20Personalreglement%20der%20P%C3%A4dagogischen%20Hochschule%20Thurgau.md) | Personalreglement der Pädagogischen Hochschule Thurgau |  | 2004-09-25 | 2010-05-08 |
+| [414.27](414.27%20Personalreglement%20der%20P%C3%A4dagogischen%20Hochschule%20Thurgau.md) | Personalreglement der Pädagogischen Hochschule Thurgau |  | 2004-09-25 | 2014-12-13 |
 | [414.28](414.28%20Gesch%C3%A4ftsreglement%20der%20P%C3%A4dagogischen%20Hochschule%20Thurgau.md) | Geschäftsreglement der Pädagogischen Hochschule Thurgau |  | 2004-09-25 | 2004-09-25 |
