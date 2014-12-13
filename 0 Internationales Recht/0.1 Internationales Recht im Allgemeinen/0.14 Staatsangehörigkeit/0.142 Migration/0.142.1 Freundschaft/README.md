@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 206](https://img.shields.io/badge/Erlasse-206-A3261F)
+![Erlasse: 207](https://img.shields.io/badge/Erlasse-207-A3261F)
 
 ## Bereiche
 
@@ -179,6 +179,7 @@
 | [0.142.116.545](0.142.116.545%20Notenaustausch%20mit%20Portugal%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%20%281975%29.md) | Notenaustausch vom 1. Juli 1975 zwischen der Schweiz und Portugal über die gegenseitige Aufhebung der Visumpflicht |  | 1975-08-01 | 1986-02-01 ([AS 1986 449](https://fedlex.data.admin.ch/eli/oc/1986/449_449_449)) |
 | [0.142.116.546](0.142.116.546%20Briefwechsel%20mit%20Portugal%20%C3%BCber%20die%20administrative%20Stellung%20der%20Staatsangeh%C3%B6rigen%20aus%20einem%E2%80%A6%20%281990%29.md) | Briefwechsel vom 12. April 1990 zwischen der Schweiz und Portugal über die administrative Stellung der Staatsangehörigen aus einem der beiden Länder im andern nach einer ordnungsgemässen und ununterbrochenen Aufenthaltsdauer von fünf Jahren |  | 1990-07-01 | 1990-07-01 ([AS 1990 1297](https://fedlex.data.admin.ch/eli/oc/1990/1297_1297_1297)) |
 | [0.142.116.547](0.142.116.547%20Abkommen%20mit%20Portugal%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281993%29.md) | Abkommen vom 7. Juli 1993 zwischen der Schweiz und Portugal über den Austausch von Stagiaires |  | 1994-01-01 | 1994-01-01 ([AS 1993 3399](https://fedlex.data.admin.ch/eli/oc/1993/3399_3399_3399)) |
+| [0.142.116.562](0.142.116.562%20Abkommen%20mit%20der%20Regierung%20des%20Staates%20Katar%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%E2%80%A6%20%282014%29.md) | Abkommen vom 29. Mai 2014 zwischen dem Schweizerischen Bundesrat und der Regierung des Staates Katar über die gegenseitige Aufhebung der Visumpflicht in Bezug auf die Einreise, den Aufenthalt und die Ausreise für Inhaberinnen und Inhaber eines Diplomaten-, Dienst- oder Sonderpasses |  | 2014-12-14 | 2014-12-14 ([AS 2014 4325](https://fedlex.data.admin.ch/eli/oc/2014/710)) |
 | [0.142.116.631](0.142.116.631%20Niederlassungsabkommen%20mit%20Rum%C3%A4nien%20%28mit%20Unterzeichnungsprotokoll%29.md) | Niederlassungsabkommen vom 19. Juli 1933 zwischen der Schweiz und Rumänien (mit Unterzeichnungsprotokoll) |  | 1934-08-25 | 1934-08-25 ([AS 50 618](https://fedlex.data.admin.ch/eli/oc/50/618_638_698)) |
 | [0.142.116.632](0.142.116.632%20Abkommen%20mit%20der%20Regierung%20von%20Rum%C3%A4nien%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%E2%80%A6%20%281996%29.md) | Abkommen vom 9. Februar 1996 zwischen dem Schweizerischen Bundesrat und der Regierung von Rumänien über die gegenseitige Aufhebung der Visumpflicht für Inhaber eines Diplomaten-, Dienst- oder Sonderpasses |  | 1996-07-13 | 2004-02-22 ([AS 2004 3653](https://fedlex.data.admin.ch/eli/oc/2004/498)) |
 | [0.142.116.632.1](0.142.116.632.1%20Abkommen%20mit%20der%20Regierung%20von%20Rum%C3%A4nien%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%20%282003%29.md) | Abkommen vom 15. Dezember 2003 zwischen dem Schweizerischen Bundesrat und der Regierung von Rumänien über die gegenseitige Aufhebung der Visumpflicht (mit Anhang) |  | 2004-02-22 | 2004-02-22 ([AS 2004 3653](https://fedlex.data.admin.ch/eli/oc/2004/498)) |
