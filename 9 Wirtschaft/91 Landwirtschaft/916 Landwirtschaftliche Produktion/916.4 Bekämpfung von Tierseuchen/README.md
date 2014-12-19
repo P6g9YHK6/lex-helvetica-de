@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Erlasse
 
@@ -28,6 +28,7 @@
 | [916.443.102](916.443.102%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Avi%C3%A4ren%20Influenza%20aus%E2%80%A6%20%282014%29.md) | Verordnung des BLV vom 11. November 2014 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus Deutschland |  | 2014-11-12 | 2014-12-06 ([AS 2014 4513](https://fedlex.data.admin.ch/eli/oc/2014/753)) |
 | [916.443.102.2](916.443.102.2%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Avi%C3%A4ren%20Influenza%20aus%E2%80%A6%20%282014%29.md) | Verordnung des BLV vom 21. November 2014 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus dem Vereinigten Königreich |  | 2014-11-22 | 2014-11-22 ([AS 2014 4223](https://fedlex.data.admin.ch/eli/oc/2014/704)) |
 | [916.443.102.3](916.443.102.3%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Avi%C3%A4ren%20Influenza%20aus%E2%80%A6.md) | Verordnung des BLV vom 1. Dezember 2014 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus den Niederlanden |  | 2014-12-03 | 2014-12-03 ([AS 2014 4403](https://fedlex.data.admin.ch/eli/oc/2014/726)) |
+| [916.443.102.4](916.443.102.4%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Avi%C3%A4ren%20Influenza%20aus%E2%80%A6.md) | Verordnung des BLV vom 19. Dezember 2014 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus Italien |  | 2014-12-20 | 2014-12-20 ([AS 2015 39](https://fedlex.data.admin.ch/eli/oc/2015/12)) |
 | [916.443.104](916.443.104%20Verordnung%20des%20BVET%20%C3%BCber%20Massnahmen%20zur%20Bek%C3%A4mpfung%20des%20porcinen%20reproduktiven%20und%20respiratorischen%E2%80%A6.md) | Verordnung des BVET vom 5. Dezember 2012 über Massnahmen zur Bekämpfung des porcinen reproduktiven und respiratorischen Syndroms |  | 2012-12-05 | 2012-12-05 ([AS 2012 7177](https://fedlex.data.admin.ch/eli/oc/2012/872)) |
 | [916.443.105](916.443.105%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Bek%C3%A4mpfung%20der%20infekti%C3%B6sen%20An%C3%A4mie%20der%20Einhufer%20bei%20Equiden%E2%80%A6%20%282010%29.md) | Verordnung des BLV vom 13. September 2010 über Massnahmen zur Bekämpfung der infektiösen Anämie der Einhufer bei Equiden aus Rumänien |  | 2010-10-01 | 2013-07-01 ([AS 2013 2127](https://fedlex.data.admin.ch/eli/oc/2013/452)) |
 | [916.443.106](916.443.106%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Kontrolle%20der%20Ein-%20und%20Durchfuhr%20von%20Tieren%E2%80%A6%20%28EDAV-Kontrollverordnung%29%20%282007%29.md) | Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung) |  | 2007-07-01 | 2014-12-18 ([AS 2014 4683](https://fedlex.data.admin.ch/eli/oc/2014/783)) |
