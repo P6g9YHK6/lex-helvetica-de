@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,5 @@
 | [442.100](442.100%20Finanzordnung%20der%20Universit%C3%A4t%20Basel.md) | Finanzordnung der Universität Basel |  | 2003-06-22 | 2006-10-01 |
 | [442.200](442.200%20Vereinbarung%20zwischen%20dem%20Bund%20und%20den%20Universit%C3%A4tskantonen%20%C3%BCber%20die%20Zusammenarbeit%20im%20universit%C3%A4ren%E2%80%A6.md) | Vereinbarung zwischen dem Bund und den Universitätskantonen über die Zusammenarbeit im universitären Hochschulbereich |  | 2001-01-01 | 2001-01-01 |
 | [442.300](442.300%20Interkantonale%20Universit%C3%A4tsvereinbarung%20%28IUV%29.md) | Interkantonale Universitätsvereinbarung | IUV | 1999-01-01 | 2013-04-01 |
-| [442.350](442.350%20Interkantonales%20Konkordat%20%C3%BCber%20universit%C3%A4re%20Koordination.md) | Interkantonales Konkordat über universitäre Koordination |  | 2000-12-31 | 2000-12-31 |
 | [442.400](442.400%20Vertrag%20zwischen%20den%20Kantonen%20Basel-Landschaft%20und%20Basel-Stadt%20%C3%BCber%20die%20gemeinsame%20Tr%C3%A4gerschaft%E2%80%A6.md) | Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die gemeinsame Trägerschaft der Universität Basel |  | 2001-01-01 | 2007-01-01 |
 | [442.600](442.600%20Ordnung%20betreffend%20die%20Erhebung%20von%20Geb%C3%BChren%20an%20der%20Universit%C3%A4t%20Basel%20%28Geb%C3%BChrenordnung%29.md) | Ordnung betreffend die Erhebung von Gebühren an der Universität Basel | Gebührenordnung | 2003-06-29 | 2014-08-01 |
