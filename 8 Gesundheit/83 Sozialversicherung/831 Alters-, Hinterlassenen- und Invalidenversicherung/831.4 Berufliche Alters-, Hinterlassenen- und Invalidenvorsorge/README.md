@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,5 @@
 | [831.432.1](831.432.1%20Verordnung%20%C3%BCber%20den%20Sicherheitsfonds%20BVG%20%28SFV%29.md) | Verordnung vom 22. Juni 1998 über den Sicherheitsfonds BVG (SFV) | SFV | 1998-07-01 | 2012-01-01 ([AS 2011 3435](https://fedlex.data.admin.ch/eli/oc/2011/461)) |
 | [831.434](831.434%20Verordnung%20%C3%BCber%20die%20Anspr%C3%BCche%20der%20Auffangeinrichtung%20der%20beruflichen%20Vorsorge.md) | Verordnung vom 28. August 1985 über die Ansprüche der Auffangeinrichtung der beruflichen Vorsorge |  | 1985-01-01 | 1985-01-01 ([AS 1985 1256](https://fedlex.data.admin.ch/eli/oc/1985/1256_1256_1256)) |
 | [831.435.1](831.435.1%20Verordnung%20%C3%BCber%20die%20Aufsicht%20in%20der%20beruflichen%20Vorsorge%20%28BVV%201%29.md) | Verordnung vom 22. Juni 2011 über die Aufsicht in der beruflichen Vorsorge (BVV 1) | BVV 1 | 2012-01-01 | 2014-01-01 ([AS 2013 1349](https://fedlex.data.admin.ch/eli/oc/2013/317)) |
-| [831.435.2](831.435.2%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Beaufsichtigung%20von%20Einrichtungen%20der%20beruflichen%20Vorsorge%20%28VGBV%29.md) | Verordnung vom 17. Oktober 1984 über die Gebühren für die Beaufsichtigung von Einrichtungen der beruflichen Vorsorge (VGBV) | VGBV | 1984-10-17 | 2005-01-01 ([AS 2004 4279](https://fedlex.data.admin.ch/eli/oc/2004/644)) |
 | [831.441.1](831.441.1%20Verordnung%20%C3%BCber%20die%20berufliche%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenvorsorge%20%28BVV%202%29.md) | Verordnung vom 18. April 1984 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2) | BVV 2 | 1985-01-01 | 2014-07-01 ([AS 2014 1585](https://fedlex.data.admin.ch/eli/oc/2014/316)) |
 | [831.461.3](831.461.3%20Verordnung%20%C3%BCber%20die%20steuerliche%20Abzugsberechtigung%20f%C3%BCr%20Beitr%C3%A4ge%20an%20anerkannte%20Vorsorgeformen%20%28BVV%203%29.md) | Verordnung vom 13. November 1985 über die steuerliche Abzugsberechtigung für Beiträge an anerkannte Vorsorgeformen (BVV 3) | BVV 3 | 1987-01-01 | 2009-01-01 ([AS 2008 4651](https://fedlex.data.admin.ch/eli/oc/2008/650)) |
