@@ -3,7 +3,7 @@ canton: "LU"
 nr: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 link: "https://srl.lu.ch/app/de/texts_of_law/37"
-version_date: "2014-07-01"
+version_date: "2015-01-01"
 type: "Verordnung"
 adopted: "2003-05-06"
 in_force_since: "2006-04-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 37 Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen 
 
-## vom 6. Mai 2003* (Stand 1. Juli 2014)
+## vom 6. Mai 2003* (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 24 Absatz 1, 27 und 33 Absatz 2 des Organisationsgesetzes vom 13. März 1995[^vom_6_mai_2003_stand_1_juli_2014-1], auf Antrag der Staatskanzlei,
+gestützt auf die §§ 24 Absatz 1, 27 und 33 Absatz 2 des Organisationsgesetzes vom 13. März 1995[^vom_6_mai_2003_stand_1_januar_2015-1], auf Antrag der Staatskanzlei,
 
 beschliesst:
 
-[^vom_6_mai_2003_stand_1_juli_2014-1]: SRL Nr. 20
+[^vom_6_mai_2003_stand_1_januar_2015-1]: SRL Nr. 20
 
 ## I. Allgemeine Aufgaben
 
@@ -108,34 +108,33 @@ c. Finanzdepartement 1. Departementssekretariat[^art_8-5]
 
 d. Gesundheits- und Sozialdepartement 1. Departementssekretariat
 
-- 2. Dienststelle Gesundheit
-- 3. Dienststelle Lebensmittelkontrolle und Verbraucherschutz[^art_8-9] 3<sup>bis</sup> Veterinärdienst[^art_8-10]
+- 2. Dienststelle Gesundheit und Sport[^art_8-9]
+- 3. Dienststelle Lebensmittelkontrolle und Verbraucherschutz[^art_8-10] 3<sup>bis</sup> Veterinärdienst[^art_8-11]
 - 4. Dienststelle Soziales und Gesellschaft
-- 5. Dienststelle Wirtschaft und Arbeit[^art_8-11]
+- 5. Dienststelle Wirtschaft und Arbeit[^art_8-12]
 
-e. Justiz- und Sicherheitsdepartement 1. Departementssekretariat[^art_8-12]
+e. Justiz- und Sicherheitsdepartement 1. Departementssekretariat[^art_8-13]
 
-- 2. Dienststelle Gemeinden, Handelsregister und Staatsarchiv[^art_8-13]
-- 3. …[^art_8-14]
-- 4. …[^art_8-15]
-- 5. Luzerner Polizei; Leitung: Polizeikommandant oder -kommandantin[^art_8-16]
+- 2. Dienststelle Gemeinden, Handelsregister und Staatsarchiv[^art_8-14]
+- 3. …[^art_8-15]
+- 4. …[^art_8-16]
+- 5. Luzerner Polizei; Leitung: Polizeikommandant oder -kommandantin[^art_8-17]
 - 6. Amt für Migration
 - 7. Strassenverkehrsamt
-- 8. Dienststelle Militär, Zivilschutz und Justizvollzug[^art_8-17]
+- 8. Dienststelle Militär, Zivilschutz und Justizvollzug[^art_8-18]
 
-9.–11. …[^art_8-18] 7
+9.–11. …[^art_8-19] 7
 
-Dienstaufsicht:
+Dienstaufsicht: 12. …[^art_8-20]
 
-- 12. …[^art_8-19]
-- 13. …[^art_8-20]
-- 14. …[^art_8-21]
-- 15. Staatsanwaltschaft[^art_8-22]
+- 13. …[^art_8-21]
+- 14. …[^art_8-22]
+- 15. Staatsanwaltschaft[^art_8-23]
 
 f. Staatskanzlei administrativ zugeordnet:
 
 - Finanzkontrolle
-- kantonaler Datenschutzbeauftragter oder kantonale Datenschutzbeauftragte[^art_8-23]
+- kantonaler Datenschutzbeauftragter oder kantonale Datenschutzbeauftragte[^art_8-24]
 
 [^art_8-1]: Fassung gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567).
 [^art_8-2]: Aufgehoben durch Änderung vom 5. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 177).
@@ -145,21 +144,22 @@ f. Staatskanzlei administrativ zugeordnet:
 [^art_8-6]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 497).
 [^art_8-7]: Aufgehoben durch Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle vom 15. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 208). 
 [^art_8-8]: Fassung von Unterabsatz c gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33). 
-[^art_8-9]: Fassung gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563).
-[^art_8-10]: Eingefügt durch Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563).
-[^art_8-11]: Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
-[^art_8-12]: Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt. 
-[^art_8-13]: Fassung gemäss Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286).
-[^art_8-14]: Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt. 
-[^art_8-15]: Aufgehoben durch Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286).
-[^art_8-16]: Fassung gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
-[^art_8-17]: Gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde Ziffer 8 neu gefasst und die Ziffern 9–11 wurden aufgehoben. 
+[^art_8-9]: Fassung gemäss Änderung vom 28. Oktober 2014, in Kraft seit dem 1. Januar 2015 (G 2014 369).
+[^art_8-10]: Fassung gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563).
+[^art_8-11]: Eingefügt durch Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563).
+[^art_8-12]: Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
+[^art_8-13]: Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt. 
+[^art_8-14]: Fassung gemäss Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286).
+[^art_8-15]: Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt. 
+[^art_8-16]: Aufgehoben durch Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286).
+[^art_8-17]: Fassung gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
 [^art_8-18]: Gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde Ziffer 8 neu gefasst und die Ziffern 9–11 wurden aufgehoben. 
-[^art_8-19]: Aufgehoben durch Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286).
-[^art_8-20]: Aufgehoben durch Verordnung über die Gemeindeaufsicht vom 7. April 2014, in Kraft seit dem 1. Juli 2014 (G 2014 181). 
-[^art_8-21]: Aufgehoben durch Änderung vom 9. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 395). 
-[^art_8-22]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
-[^art_8-23]: Fassung gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324).
+[^art_8-19]: Gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde Ziffer 8 neu gefasst und die Ziffern 9–11 wurden aufgehoben. 
+[^art_8-20]: Aufgehoben durch Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286).
+[^art_8-21]: Aufgehoben durch Verordnung über die Gemeindeaufsicht vom 7. April 2014, in Kraft seit dem 1. Juli 2014 (G 2014 181). 
+[^art_8-22]: Aufgehoben durch Änderung vom 9. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 395). 
+[^art_8-23]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
+[^art_8-24]: Fassung gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324).
 
 ## IV. Schlussbestimmungen
 

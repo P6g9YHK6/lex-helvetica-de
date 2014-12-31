@@ -3,53 +3,62 @@ canton: "LU"
 nr: "801a"
 title: "Vollzugsverordnung zur Durchführung des straflosen Schwangerschaftsabbruchs"
 link: "https://srl.lu.ch/app/de/texts_of_law/801a"
-version_date: "2011-02-01"
+version_date: "2015-01-01"
 type: "Verordnung"
 adopted: "2002-10-25"
 in_force_since: "2002-10-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 801a Vollzugsverordnung zur Durchführung des straflosen Schwangerschaftsabbruchs 
+# Vollzugsverordnung zur Durchführung des straflosen Schwangerschaftsabbruchs
 
-## vom 25. Oktober 2002 * (Stand 1. Februar 2011)
+vom 25.10.2002 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 119 Absätze 4 und 5 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^vom_25_oktober_2002_stand_1_februar_2011-1] , auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf Artikel 119 Absätze 4 und 5 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^preamble-1],
+
+auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_25_oktober_2002_stand_1_februar_2011-1]: SR 311.0
+[^preamble-1]: SR [311.0](https://db.clex.ch/link/Bund/311.0/de)
 
-### § 1 Bewilligung <a id="art-1"></a>
+## § 1 Bewilligung <a id="art-1"></a>
 
-<sup>1</sup> Die Dienststelle Gesundheit[^art_1-1] bezeichnet die Praxen und Spitäler, welche berechtigt sind, den straflosen Schwangerschaftsabbruch durchzuführen.[^art_1-2]
+<sup>1</sup> Die Dienststelle Gesundheit und Sport[^art_1-1] bezeichnet die Praxen und Spitäler, welche berechtigt sind, den straflosen Schwangerschaftsabbruch durchzuführen.
 
-<sup>2</sup> Die Bewilligung wird erteilt, wenn a. die dort tätigen Ärztinnen und Ärzte, welche den Schwangerschaftsabbruch vornehmen, im Kanton Luzern zur Berufsausübung zugelassen sind, b. eine fachgerechte Durchführung von Schwangerschaftsabbrüchen und eine eingehende Beratung der Schwangeren sichergestellt sind.
+<sup>2</sup> Die Bewilligung wird erteilt, wenn
+
+- a. die dort tätigen Ärztinnen und Ärzte, welche den Schwangerschaftsabbruch vornehmen, im Kanton Luzern zur Berufsausübung zugelassen sind,
+- b. eine fachgerechte Durchführung von Schwangerschaftsabbrüchen und eine eingehende Beratung der Schwangeren sichergestellt sind.
 
 <sup>3</sup> Die Bewilligung kann befristet und mit Auflagen versehen werden.
 
-[^art_1-1]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde in den §§ 1 und 2 die Bezeichnung «Kantonsarzt oder Kantonsärztin» durch «Dienststelle Gesundheit» ersetzt. 
-[^art_1-2]: Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 455).
+[^art_1-1]: Gemäss Änderung der SRL Nr. 37 vom 28. Oktober 2014, in Kraft seit dem 1. Januar 2015 (G 2014 369), wurde in den §§ 1 und 2 die Bezeichnung «Dienststelle Gesundheit» durch «Dienststelle Gesundheit und Sport» ersetzt.
 
-### § 2 Meldung <a id="art-2"></a>
+## § 2 Meldung <a id="art-2"></a>
 
-<sup>1</sup> Schwangerschaftsabbrüche sind der Dienststelle Gesundheit mit dem offiziellen Formular innert einer Woche nach erfolgter Durchführung zu melden. 2
+<sup>1</sup> Schwangerschaftsabbrüche sind der Dienststelle Gesundheit und Sport mit dem offiziellen Formular innert einer Woche nach erfolgter Durchführung zu melden.
 
 <sup>2</sup> Bei der Meldung sind die Anonymität der betroffenen Frau und das Arztgeheimnis zu wahren.
 
-### § 3[^art_3-1] <a id="art-3"></a>
+## § 3 Entzug und Erlöschen <a id="art-3"></a>
 
-Entzug und Erlöschen Für den Entzug und das Erlöschen der Bewilligung gemäss § 1 gelten die §§ 19 und 20 des Gesundheitsgesetzes vom 13. September 2005[^art_3-2]  sinngemäss.
+<sup>1</sup> Für den Entzug und das Erlöschen der Bewilligung gemäss § 1 gelten die §§ 19 und 20 des Gesundheitsgesetzes vom 13. September 2005[^art_3-1] sinngemäss.
 
-[^art_3-1]: Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 455).
-[^art_3-2]: SRL Nr. 800
+[^art_3-1]: SRL Nr. [800](https://srl.lu.ch/data/800/de)
 
-### § 4 <a id="art-4"></a>
+## § 4 Inkrafttreten <a id="art-4"></a>
 
-Inkrafttreten Die Verordnung tritt rückwirkend auf den 1. Oktober 2002 in Kraft. Sie ist zu veröffentlichen.
+<sup>1</sup> Die Verordnung tritt rückwirkend auf den 1. Oktober 2002 in Kraft. Sie ist zu veröffentlichen.
 
-Luzern, 25. Oktober 2002
+K 2002 2644 | G 2002 496
 
-Im Namen des Regierungsrates Der Schultheiss: Ulrich Fässler Der Staatsschreiber: Viktor Baumeler
+## Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 25.10.2002 | 01.10.2002 | Erlass | Erstfassung | K 2002 2644 \| G 2002 496 |
+| 09.12.2008 | 01.01.2009 | § 1 Abs. 1 | geändert | G 2008 455 |
+| 09.12.2008 | 01.01.2009 | § 3 | geändert | G 2008 455 |
