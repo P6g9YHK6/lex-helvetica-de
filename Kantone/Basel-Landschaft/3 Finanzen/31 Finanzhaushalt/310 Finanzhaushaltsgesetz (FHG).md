@@ -4,7 +4,7 @@ nr: "310"
 title: "Finanzhaushaltsgesetz"
 short: "FHG"
 link: "https://bl.clex.ch/app/de/texts_of_law/310"
-version_date: "2014-10-01"
+version_date: "2015-01-01"
 type: "Gesetz"
 adopted: "2017-06-01"
 in_force_since: "2006-01-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Finanzhaushaltsgesetz
 
-Vom 18.06.1987 (Stand 01.10.2014)
+Vom 18.06.1987 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -30,7 +30,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Dieses Gesetz regelt die Führung des Finanzhaushaltes.
 
-<sup>2</sup> Es gilt für den Landrat, den Regierungsrat, die kantonale Verwaltung, die Gerichte und die unselbständigen öffentlich-rechtlichen Anstalten, mit Ausnahme der Basellandschaftlichen Beamtenversicherungskasse.
+<sup>2</sup> Es gilt für den Landrat, den Regierungsrat, die kantonale Verwaltung, die Gerichte und die unselbständigen öffentlich-rechtlichen Anstalten.
 
 <sup>3</sup> Unter Vorbehalt abweichender Bestimmungen gilt dieses Gesetz sinngemäss für die Beteiligung des Kantons an der Motorfahrzeugprüfstation beider Basel und der Ingenieurschule beider Basel sowie für die Stiftung Kirchen- und Schulgut.
 
@@ -383,7 +383,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Ein Aufwandüberschuss im Voranschlag der Erfolgsrechnung ist in einem ersten Schritt durch Massnahmen auf der Aufwandseite auszugleichen. Der Regierungsrat weist in der Vorlage zum Budget nach, dass der Handlungsspielraum auf der Aufwandseite ausgeschöpft ist.
 
-<sup>2</sup> Ein Aufwandüberschuss im Voranschlag der Erfolgsrechnung ist durch Eigenkapital zu decken, soweit dieses 100 Mio. Fr. übersteigt.
+<sup>2</sup> Ein Aufwandüberschuss im Voranschlag der Erfolgsrechnung ist durch Eigenkapital zu decken, soweit dieses 100 Millionen Franken übersteigt. Der Bilanzfehlbetrag, der durch die im Jahr 2013 beschlossene Reform der beruflichen Vorsorge für den Kanton Basel-Landschaft entsteht, wird im Eigenkapital ausserhalb der Defizitbremse ausgewiesen. § 16a findet darauf keine Anwendung.
 
 <sup>3</sup> Reicht das gemäss Absatz 2 verfügbare Eigenkapital zur Deckung aus, muss der Landrat den Steuerfuss bei 100% festlegen.
 
@@ -414,7 +414,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Die §§ 33c - 33f gelten für den Zahlungsverkehr zwischen dem Kanton und den Einwohnergemeinden im Bereich unübertragbarer Aufgaben (kurz: allgemeiner Zahlungsverkehr).
 
-<sup>2</sup> Sie gelten nicht für Zahlungen zur Abgeltung übertragener Aufgaben wie Steuerveranlagung, Steuerbezug oder Gemeindepolizei.
+<sup>2</sup> Sie gelten nicht für Zahlungen zur Abgeltung übertragener Aufgaben wie Steuerveranlagung oder Steuerbezug.
 
 ### § 33c Konto <a id="art-33c"></a>
 
@@ -574,7 +574,7 @@ Fundstelle: GS 29.492
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/542)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/717)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -675,4 +675,9 @@ Fundstelle: GS 29.492
 | 17.11.2011 | 01.01.2012 | § 15 Abs. 8 | aufgehoben | GS 37.877 |
 | 17.11.2011 | 01.01.2012 | § 30a | aufgehoben | GS 37.877 |
 | 01.11.2012 | 01.01.2013 | § 15 Abs. 4 | geändert | GS 38.72 |
+| 16.05.2013 | 01.01.2015 | § 1 Abs. 2 | geändert | GS 38.0273 |
+| 16.05.2013 | 01.01.2015 | § 32b Abs. 2 | geändert | GS 38.0273 |
+| 16.05.2013 | 01.01.2015 | Anhang 1 | Inhalt geändert | GS 38.0273 |
 | 27.06.2013 | 01.10.2014 | § 36 | totalrevidiert | GS 2014.087 |
+| 16.01.2014 | 01.01.2015 | § 33b Abs. 2 | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.045 |
