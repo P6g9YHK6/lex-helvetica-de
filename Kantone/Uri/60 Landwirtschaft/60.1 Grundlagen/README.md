@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [60.1111](60.1111%20Kantonale%20Landwirtschaftsverordnung%20%28KLWV%29.md) | Kantonale Landwirtschaftsverordnung | KLWV | 2003-01-01 | 2014-01-01 |
-| [60.1113](60.1113%20Kantonales%20Landwirtschaftsreglement%20%28KLWR%29.md) | Kantonales Landwirtschaftsreglement | KLWR | 2003-05-01 | 2012-06-01 |
+| [60.1113](60.1113%20Kantonales%20Landwirtschaftsreglement%20%28KLWR%29.md) | Kantonales Landwirtschaftsreglement | KLWR | 2003-05-01 | 2015-01-01 |
 | [60.1131](60.1131%20Konkordat%20betreffend%20die%20Schweizerische%20Hochschule%20f%C3%BCr%20Landwirtschaft.md) | Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft |  | 1975-09-01 | 2002-01-01 |
