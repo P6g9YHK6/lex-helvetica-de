@@ -12,7 +12,7 @@
 | [871.11](871.11%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20den%20Feuerschutz%20%28FSV%29.md) | Vollzugsverordnung zum Gesetz über den Feuerschutz | FSV | 2003-01-01 | 2010-12-21 |
 | [871.12](871.12%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digungen%20der%20Kaminfeger.md) | Verordnung über die Entschädigungen der Kaminfeger |  | 2002-05-01 | 2013-01-01 |
 | [871.13](871.13%20Verordnung%20%C3%BCber%20die%20Blitzschutzkontrolle.md) | Verordnung über die Blitzschutzkontrolle |  | 2002-01-01 | 2011-01-01 |
-| [871.14](871.14%20Beschluss%20des%20Interkantonalen%20Organs%20betreffend%20Brandschutzvorschriften.md) | Beschluss des Interkantonalen Organs betreffend Brandschutzvorschriften |  | 2005-01-01 | 2005-01-01 |
+| [871.14](871.14%20Beschluss%20des%20Interkantonalen%20Organs%20betreffend%20Brandschutzvorschriften.md) | Beschluss des Interkantonalen Organs betreffend Brandschutzvorschriften |  | 2005-01-01 | 2015-01-01 ([SG 2015-045](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1541/pdf_file)) |
 | [871.15](871.15%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digungen%20f%C3%BCr%20Feuerwehrdienst%20im%20regionalen%20St%C3%BCtzpunkt.md) | Verordnung über die Entschädigungen für Feuerwehrdienst im regionalen Stützpunkt |  | 1992-01-01 | 2007-01-01 |
 | [871.16](871.16%20Tarif%20f%C3%BCr%20die%20Schadenbek%C3%A4mpfung.md) | Tarif für die Schadenbekämpfung |  | 1992-01-01 | 1992-01-01 |
 | [871.3](871.3%20Geb%C3%BChrentarif%20f%C3%BCr%20den%20Feuerschutz%20%28VGTE%29.md) | Gebührentarif für den Feuerschutz | VGTE | 1992-01-01 | 1992-01-01 |
