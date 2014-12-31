@@ -15,4 +15,4 @@
 | [310.14](310.14%20Verordnung%20%C3%BCber%20die%20Bewertung%20und%20Abschreibung%20des%20Verwaltungsverm%C3%B6gens.md) | Verordnung über die Bewertung und Abschreibung des Verwaltungsvermögens |  | 2010-10-01 | 2014-01-01 |
 | [311](311%20Finanzkontrollgesetz%20Basel-Landschaft.md) | Finanzkontrollgesetz Basel-Landschaft |  | 2009-07-01 | 2014-04-01 ([BL 2014.024](https://bl.clex.ch/api/de/change_documents/file_dictionaries/28/pdf_file)) |
 | [311.111](311.111%20Pflichtenheft%20f%C3%BCr%20den%20Begleitausschuss%20Finanzkontrolle.md) | Pflichtenheft für den Begleitausschuss Finanzkontrolle |  | 2009-08-19 | 2009-08-19 ([BL 2018.060](https://bl.clex.ch/api/de/change_documents/file_dictionaries/486/pdf_file)) |
-| [314.51](314.51%20Verordnung%20%C3%BCber%20das%20Controlling%20der%20Beteiligungen.md) | Verordnung über das Controlling der Beteiligungen |  | 2009-07-01 | 2009-07-01 |
+| [314.51](314.51%20Richtlinie%20zu%20den%20Beteiligungen%20%28Public%20Corporate%20Governance%29.md) | Richtlinie zu den Beteiligungen (Public Corporate Governance) |  | 2009-07-01 | 2015-01-01 |
