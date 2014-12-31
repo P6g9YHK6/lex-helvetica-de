@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [952.260](952.260%20Reglement%20%C3%BCber%20Wunschkontrollschilder.md) | Reglement über Wunschkontrollschilder |  | 2010-08-01 | 2010-08-01 |
 | [952.300](952.300%20Verordnung%20betreffend%20die%20ausnahmsweise%20Zufahrt%20in%20die%20Innenstadt%20%28Zufahrtsverordnung%29.md) | Verordnung betreffend die ausnahmsweise Zufahrt in die Innenstadt | Zufahrtsverordnung | 2014-01-01 | 2014-08-24 |
 | [952.560](952.560%20Verordnung%20%C3%BCber%20die%20Parkraumbewirtschaftung%20%28Parkraumbewirtschaftungsverordnung%2C%20PRBV%29.md) | Verordnung über die Parkraumbewirtschaftung | Parkraumbewirtschaftungsverordnung, PRBV | 1994-03-20 | 2015-01-01 |
+| [952.570](952.570%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Landschaft%20und%20Basel-Stadt%20%C3%BCber%20die%20gemeinsame%20Ausgabe%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die gemeinsame Ausgabe von Gewerbeparkkarten |  | 2015-01-01 | 2015-01-01 |
 | [952.600](952.600%20Verordnung%20%C3%BCber%20den%20Betrieb%20der%20Parkgaragen%20Elisabethen%2C%20Steinen%2C%20City%20und%20St.%E2%80%A6%20%28Parkgaragenverordnung%29.md) | Verordnung über den Betrieb der Parkgaragen Elisabethen, Steinen, City und St. Jakob sowie des Parkplatzes St. Jakob | Parkgaragenverordnung | 2001-04-01 | 2007-07-01 |
 | [952.601](952.601%20Vorschriften%20%C3%BCber%20die%20Benutzung%20der%20Parkh%C3%A4user%20City%2C%20Elisabethen%20und%20Steinen%20sowie%20St.%E2%80%A6%20%28Hausordnung%29.md) | Vorschriften über die Benutzung der Parkhäuser City, Elisabethen und Steinen sowie St. Jakob mit Aussenparkfläche | Hausordnung | 2001-04-01 | 2007-07-01 |
 | [952.610](952.610%20Tarifordnung%20betreffend%20die%20Parkh%C3%A4user%20Basel-Stadt.md) | Tarifordnung betreffend die Parkhäuser Basel-Stadt |  | 2003-07-01 | 2006-04-01 ([BS 2015-109](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/133/pdf_file)) |
