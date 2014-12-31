@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 217](https://img.shields.io/badge/Erlasse-217-A3261F)
+![Erlasse: 216](https://img.shields.io/badge/Erlasse-216-A3261F)
 
 ## Erlasse
 
@@ -158,7 +158,6 @@
 | [412.101.221.56](412.101.221.56%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Oberfl%C3%A4chenveredlerin%20Uhren%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 15. Dezember 2010 über die berufliche Grundbildung Oberflächenveredlerin Uhren und Schmuck/Oberflächenveredler Uhren und Schmuck mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-02-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.221.57](412.101.221.57%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Assistentin%20Gesundheit%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 20. Dezember 2010 über die berufliche Grundbildung Assistentin Gesundheit und Soziales/Assistent Gesundheit und Soziales mit eidgenössischem Berufsattest (EBA) |  | 2010-08-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.221.58](412.101.221.58%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 1. Februar 2011 über die berufliche Grundbildung Veranstaltungsfachfrau/Veranstaltungsfachmann mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-03-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
-| [412.101.221.59](412.101.221.59%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20Aufhebung%20des%20Reglements%20%C3%BCber%20die%20Ausbildung%E2%80%A6.md) | Verordnung des SBFI vom 19. Januar 2011 über die Aufhebung des Reglements über die Ausbildung und die Lehrabschlussprüfung der Cheministen und des Lehrplans für den beruflichen Unterricht |  | 2011-02-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.221.60](412.101.221.60%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Matrosin-Matrose%20der%20Binnenschifffahrt%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 21. April 2011 über die berufliche Grundbildung Matrosin/Matrose der Binnenschifffahrt mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-06-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.221.61](412.101.221.61%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Printmedienpraktikerin-Printmedienpraktiker%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 3. Mai 2011 über die berufliche Grundbildung Printmedienpraktikerin/Printmedienpraktiker mit eidgenössischem Berufsattest (EBA) |  | 2012-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.221.62](412.101.221.62%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Fachfrau%20Leder%20und%20Textil-Fachmann%20Leder%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 5. Mai 2011 über die berufliche Grundbildung Fachfrau Leder und Textil/Fachmann Leder und Textil mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2012-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
