@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [631.13](631.13%20Verordnung%20%C3%BCber%20die%20F%C3%A4lligkeit%20und%20den%20Bezug%20der%20Steuerforderungen.md) | Verordnung über die Fälligkeit und den Bezug der Steuerforderungen |  | 2001-01-01 | 2011-01-01 ([FR 2010_153](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1155/pdf_file)) |
 | [631.131](631.131%20Verordnung%20FIND%20%C3%BCber%20den%20Bezug%20der%20Steuerforderungen.md) | Verordnung FIND über den Bezug der Steuerforderungen |  | 2006-01-01 | 2015-01-01 ([FR 2014_082](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4055/pdf_file)) |
 | [631.14](631.14%20Verordnung%20%C3%BCber%20die%20Einsichtnahme%20in%20die%20Steuerregister.md) | Verordnung über die Einsichtnahme in die Steuerregister |  | 2002-07-01 | 2002-07-01 ([FR 2002_068](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1597/pdf_file)) |
+| [631.15](631.15%20Verordnung%20%C3%BCber%20die%20elektronische%20Abgabe%20der%20Steuererkl%C3%A4rung%20der%20nat%C3%BCrlichen%20Personen.md) | Verordnung über die elektronische Abgabe der Steuererklärung der natürlichen Personen |  | 2015-01-01 | 2015-01-01 ([FR 2014_099](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4093/pdf_file)) |
 | [631.16](631.16%20Tarif%20der%20Geb%C3%BChren%20der%20Kantonalen%20Steuerverwaltung.md) | Tarif der Gebühren der Kantonalen Steuerverwaltung |  | 2014-01-01 | 2015-01-01 ([FR 2014_093](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4079/pdf_file)) |
 | [631.31](631.31%20Beschluss%20%C3%BCber%20die%20Besteuerung%20nach%20dem%20Aufwand.md) | Beschluss über die Besteuerung nach dem Aufwand |  | 2001-01-01 | 2014-01-01 ([FR 2013_114](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3845/pdf_file)) |
 | [631.32](631.32%20Verordnung%20%C3%BCber%20die%20Quellensteuer.md) | Verordnung über die Quellensteuer |  | 2006-01-01 | 2014-01-01 ([FR 2013_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3857/pdf_file)) |
