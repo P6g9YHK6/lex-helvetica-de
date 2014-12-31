@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -26,7 +26,6 @@
 | [121.2](121.2%20Verordnung%20%C3%BCber%20die%20Informationssysteme%20des%20Nachrichtendienstes%20des%20Bundes%20%28ISV-NDB%29.md) | Verordnung vom 8. Oktober 2014 über die Informationssysteme des Nachrichtendienstes des Bundes (ISV-NDB) | ISV-NDB | 2014-11-01 | 2014-11-01 ([AS 2014 3231](https://fedlex.data.admin.ch/eli/oc/2014/554)) |
 | [121.22](121.22%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Datenfelder%20und%20die%20Abfrageberechtigungen%20in%20den%20Informationssystemen%E2%80%A6.md) | Verordnung des VBS vom 27. September 2010 über die Datenfelder und die Abfrageberechtigungen in den Informationssystemen ISAS und ISIS |  | 2010-11-01 | 2012-01-01 ([AS 2011 6085](https://fedlex.data.admin.ch/eli/oc/2011/840)) |
 | [122](122%20Bundesgesetz%20%C3%BCber%20das%20Verbot%20der%20Gruppierungen%20%C2%ABAl-Qa%C3%AFda%C2%BB%20und%20%C2%ABIslamischer%20Staat%C2%BB%20sowie%20verwandter%E2%80%A6.md) | Bundesgesetz vom 12. Dezember 2014 über das Verbot der Gruppierungen «Al-Qaïda» und «Islamischer Staat» sowie verwandter Organisationen |  | 2015-01-01 | 2015-01-01 ([AS 2014 4565](https://fedlex.data.admin.ch/eli/oc/2014/764)) |
-| [122](122%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20das%20Verbot%20der%20Gruppierung%20Al-Qa%C3%AFda%20und%20verwandter%E2%80%A6%20%282011%29.md) | Verordnung der Bundesversammlung vom 23. Dezember 2011 über das Verbot der Gruppierung Al-Qaïda und verwandter Organisationen |  | 2012-01-01 | - |
 | [122.2](122.2%20Verordnung%20%C3%BCber%20das%20Verbot%20der%20Gruppierung%20%C2%ABIslamischer%20Staat%C2%BB%20und%20verwandter%20Organisationen.md) | Verordnung vom 8. Oktober 2014 über das Verbot der Gruppierung «Islamischer Staat» und verwandter Organisationen |  | 2014-10-09 | 2014-10-09 ([AS 2014 3255](https://fedlex.data.admin.ch/eli/oc/2014/555)) |
 | [124](124%20Verordnung%20%C3%BCber%20den%20Einsatz%20privater%20Sicherheitsfirmen%20durch%20den%20Bund%20%28Verordnung%20%C3%BCber%20den%20Einsatz%E2%80%A6.md) | Verordnung vom 31. Oktober 2007 über den Einsatz privater Sicherheitsfirmen durch den Bund (Verordnung über den Einsatz privater Sicherheitsfirmen, VES) | VES | 2007-12-01 | 2007-12-01 ([AS 2007 5225](https://fedlex.data.admin.ch/eli/oc/2007/739)) |
 | [125](125%20Verordnung%20%C3%BCber%20das%20Tragen%20ausl%C3%A4ndischer%20Uniformen%20in%20der%20Schweiz%20und%20schweizerischer%E2%80%A6.md) | Verordnung vom 4. November 1970 über das Tragen ausländischer Uniformen in der Schweiz und schweizerischer Militäruniformen im Ausland |  | 1971-01-01 | 2001-10-01 ([AS 2001 2323](https://fedlex.data.admin.ch/eli/oc/2001/338)) |
