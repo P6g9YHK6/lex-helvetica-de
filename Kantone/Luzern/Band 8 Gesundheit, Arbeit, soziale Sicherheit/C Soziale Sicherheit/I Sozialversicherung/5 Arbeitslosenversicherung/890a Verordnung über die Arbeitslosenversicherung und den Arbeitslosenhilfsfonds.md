@@ -3,131 +3,112 @@ canton: "LU"
 nr: "890a"
 title: "Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds"
 link: "https://srl.lu.ch/app/de/texts_of_law/890a"
-version_date: "2013-01-01"
+version_date: "2015-01-01"
 type: "Verordnung"
 adopted: "2002-11-05"
 in_force_since: "2006-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 890a Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds 
+# Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds
 
-## vom 5. November 2002* (Stand 1. Januar 2013)
+vom 05.11.2002 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1, 2 und 3 Absatz 4 des Gesetzes über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds vom 18. Januar 2000[^vom_5_november_2002_stand_1_januar_2013-1], auf Antrag des Wirtschaftsdepartementes,
+gestützt auf die §§ 1, 2, 3 Absatz 4, 12 Absatz 2 und 14 Absätze 3 und 5 des Gesetzes über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds vom 18. Januar 2000[^preamble-1],
+
+auf Antrag des Wirtschaftsdepartementes,
 
 beschliesst:
 
-[^vom_5_november_2002_stand_1_januar_2013-1]: SRL Nr. 890
+[^preamble-1]: SRL Nr. [890](https://srl.lu.ch/data/890/de)
 
-## I. Vollzug der Arbeitslosenversicherung
+## 1 Vollzug der Arbeitslosenversicherung
 
-### § 1 <a id="art-1"></a>
+### § 1 Dienststelle Wirtschaft und Arbeit <a id="art-1"></a>
 
-2
+<sup>1</sup> Die Dienststelle Wirtschaft und Arbeit ist die Behörde im Sinn von Artikel 85 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 25. Juni 1982[^art_1-1] (AVIG) und die zuständige Dienststelle gemäss dem Gesetz über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds vom 18. Januar 2000[^art_1-2].
 
-c. die Lösungssuche bei Massenentlassungen nach Artikel 335g OR<sup>7</sup>, d. die Koordination der Tätigkeiten der tripartiten Kommission<sup>8</sup>.
+<sup>2</sup> Neben der Erfüllung der ihr durch das Bundesgesetz übertragenen Aufgaben ist die Dienststelle Wirtschaft und Arbeit zuständig für
 
-<sup>3</sup> Die Dienststelle Wirtschaft und Arbeit<sup>9</sup> informiert die tripartite Kommission periodisch über die Tätigkeiten in den regionalen Arbeitsvermittlungszentren, insbesondere über das Angebot an vorübergehender Beschäftigung.
+- a. die Aufsicht über die Gemeindearbeitsämter,
+- b. die vertragliche Regelung der Zusammenarbeit zwischen den privaten Stellenvermittlungen und den regionalen Arbeitsvermittlungszentren,
+- c. die Lösungssuche bei Massenentlassungen nach Artikel 335g OR[^art_1-3],
+- d. die Koordination der Tätigkeiten der tripartiten Kommission.
 
-### § 2 <a id="art-2"></a>
+<sup>3</sup> Die Dienststelle Wirtschaft und Arbeit[^art_1-4] informiert die tripartite Kommission periodisch über die Tätigkeiten in den regionalen Arbeitsvermittlungszentren, insbesondere über das Angebot an vorübergehender Beschäftigung.
 
-Arbeitsvermittlungsregionen Der Kanton ist in fünf Arbeitsvermittlungsregionen eingeteilt:
+[^art_1-1]: SR [837.0](https://db.clex.ch/link/Bund/837.0/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_1-2]: SRL Nr. [890](https://db.clex.ch/link/Bund/890/de)
+[^art_1-3]: SR [220](https://db.clex.ch/link/Bund/220/de)
+[^art_1-4]: Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde in den §§ 1 und 3 die Bezeichnung «Kantonales Arbeitsamt» durch «Dienststelle Wirtschaft und Arbeit» ersetzt.
 
-| a. | Arbeitsvermittlungsregion I: | bestehend aus der Gemeinde Luzern |
-|---|---|---|
+### § 2 Arbeitsvermittlungsregionen <a id="art-2"></a>
 
-(exkl. Ortsteil Littau)<sup>10</sup>
+<sup>1</sup> Der Kanton ist in fünf Arbeitsvermittlungsregionen eingeteilt:
 
-| b. | Arbeitsvermittlungsregion II a: | bestehend aus den Gemeinden Aesch, Altwis, |
-|---|---|---|
+- a. Arbeitsvermittlungsregion I: bestehend aus der Gemeinde Luzern (exkl. Ortsteil Littau)
+- b. Arbeitsvermittlungsregion II a: bestehend aus den Gemeinden Aesch, Altwis, Ballwil, Emmen, Ermensee, Eschenbach, Hitzkirch, Hochdorf, Hohenrain, Inwil, Ortsteil Littau der Gemeinde Luzern, Rain, Römerswil, Rothenburg, Schongau
+- c. Arbeitsvermittlungsregion II b: bestehend aus den Gemeinden Adligenswil, Buchrain, Dierikon, Ebikon, Gisikon, Greppen, Honau, Horw, Kriens, Meggen, Meierskappel, Root, Udligenswil, Vitznau, Weggis
+- d. Arbeitsvermittlungsregion III: bestehend aus den Gemeinden Altishofen, Beromünster, Büron, Dagmersellen, Ebersecken, Egolzwil, Eich, Ettiswil, Geuensee, Hildisrieden, Knutwil, Mauensee, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden, Rickenbach, Roggliswil, Schenkon, Schlierbach, Schötz, Sempach, Sursee, Triengen, Wauwil, Wikon
+- e. Arbeitsvermittlungsregion IV: bestehend aus den Gemeinden Alberswil, Altbüron, Buttisholz, Doppleschwand, Entlebuch, Escholzmatt-Marbach, Fischbach, Flühli, Gettnau, Grossdietwil, Grosswangen, Hasle, Hergiswil, Luthern, Malters, Menznau, Romoos, Ruswil, Schüpfheim, Schwarzenberg, Ufhusen, Werthenstein, Wolhusen, Willisau, Zell
 
-Ballwil, Emmen, Ermensee, Eschenbach, Hitzkirch, Hochdorf, Hohenrain, Inwil, Ortsteil Littau der Gemeinde Luzern, Rain, Römerswil, Rothenburg, Schongau<sup>11</sup>
-
-| c. | Arbeitsvermittlungsregion II b: | bestehend aus den Gemeinden Adligenswil, |
-|---|---|---|
-
-Buchrain, Dierikon, Ebikon, Gisikon, Greppen, Honau, Horw, Kriens, Meggen, Meierskappel, Root, Udligenswil, Vitznau, Weggis<sup>12</sup>
-
-| d. | Arbeitsvermittlungsregion III: | bestehend aus den Gemeinden Altishofen, |
-|---|---|---|
-
-Beromünster, Büron, Dagmersellen, Ebersecken, Egolzwil, Eich, Ettiswil, Geuensee, Hildisrieden, Knutwil, Mauensee, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden, Rickenbach, Roggliswil, Schenkon, Schlierbach, Schötz, Sempach, Sursee, Triengen, Wauwil, Wikon<sup>13</sup>
-
-| e. | Arbeitsvermittlungsregion IV: | bestehend aus den Gemeinden Alberswil, |
-|---|---|---|
-
-Altbüron, Buttisholz, Doppleschwand, Entlebuch, Escholzmatt-Marbach, Fischbach, Flühli, Gettnau, Grossdietwil, Grosswangen, Hasle, Hergiswil, Luthern, Malters, Menznau,
-
-<sup>7</sup> <sup>SR 220</sup>
-
-<sup>8</sup> <sup>Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 250).</sup>
-
-<sup>9</sup> <sup>Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und</sup> der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde in den §§ 1 und 3 die Bezeichnung «Kantonales Arbeitsamt» durch «Dienststelle Wirtschaft und Arbeit» ersetzt.
-
-<sup>10</sup> <sup>Fassung gemäss Änderung vom 20. Oktober 2009, in Kraft seit dem 1. Januar 2010 (G 2009 319).</sup>
-
-<sup>11</sup> <sup>Fassung gemäss Änderung vom 20. Oktober 2009, in Kraft seit dem 1. Januar 2010 (G 2009 319).</sup>
-
-<sup>12</sup> <sup>Fassung gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. April 2007 (G 2007 40).</sup>
-
-<sup>13</sup> <sup>Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 349).</sup> 3
-
-Romoos, Ruswil, Schüpfheim, Schwarzenberg, Ufhusen, Werthenstein, Wolhusen, Willisau, Zell<sup>14</sup>
-
-### § 3 <a id="art-3"></a>
-
-Regionale Arbeitsvermittlungszentren
+### § 3 Regionale Arbeitsvermittlungszentren <a id="art-3"></a>
 
 <sup>1</sup> Die regionalen Arbeitsvermittlungszentren sind Abteilungen der Dienststelle Wirtschaft und Arbeit.
 
-<sup>2</sup> Die regionalen Arbeitsvermittlungszentren treffen in ihrem Zuständigkeitsbereich im Namen der Dienststelle Wirtschaft und Arbeit folgende Entscheide gemäss Artikel 85b AVIG:<sup>15</sup> a. Sie stellen die Versicherten in der Anspruchsberechtigung ein,
+<sup>2</sup> Die regionalen Arbeitsvermittlungszentren treffen in ihrem Zuständigkeitsbereich im Namen der Dienststelle Wirtschaft und Arbeit folgende Entscheide gemäss Artikel 85b AVIG:
 
-- wenn sie sich persönlich nicht genügend um zumutbare Arbeit bemühen (Art. 30 Abs. 1c AVIG),
-- wenn sie die Kontrollvorschriften oder Weisungen der Arbeitsmarktbehörden nicht befolgen oder einen Kurs, zu dessen Besuch sie angewiesen worden sind, ohne entschuldbaren Grund nicht antreten oder diesen abbrechen (Art. 30 Abs. 1d AVIG); davon ausgenommen ist die Einstellung bei Ablehnung einer zugewiesenen zumutbaren Arbeit.
+- a. Sie stellen die Versicherten in der Anspruchsberechtigung ein,
+  - 1. wenn sie sich persönlich nicht genügend um zumutbare Arbeit bemühen (Art. 30 Abs. 1c AVIG),
+  - 2. wenn sie die Kontrollvorschriften oder Weisungen der Arbeitsmarktbehörden nicht befolgen oder einen Kurs, zu dessen Besuch sie angewiesen worden sind, ohne entschuldbaren Grund nicht antreten oder diesen abbrechen (Art. 30 Abs. 1d AVIG); davon ausgenommen ist die Einstellung bei Ablehnung einer zugewiesenen zumutbaren Arbeit.
+- b. Sie können Versicherte zum Besuch von Kursen zur Umschulung, Weiterbildung oder Eingliederung anhalten (Art. 59 ff. AVIG).
+- c. Sie entscheiden über Gesuche
+  - 1. für den Besuch eines Kurses (Art. 60 Abs. 2 AVIG),
+  - 2. für den Besuch eines Kurses von Personen, die weder die Beitragszeit erfüllen noch von der Erfüllung der Beitragszeit befreit sind (Art. 60 Abs. 4 AVIG), nur mit Zustimmung der Dienststelle Wirtschaft und Arbeit,
+  - 3. um Einarbeitungs- und Ausbildungszuschüsse (Art. 67 Abs. 1 AVIG),
+  - 4. um Pendlerkostenbeiträge und Beiträge an Wochenaufenthalter (Art. 68 Abs. 1 AVIG),
+  - 5. um vorübergehende Beschäftigung und Berufspraktika (Art. 72a AVIG).
+- d. Sie treffen Anordnungen zur Erleichterung der Beratung und Kontrolle (Art. 25 der Verordnung über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 31. August 1983[^art_3-1] [AVIV]).
+- e. Sie sind zuständig für die monatliche Erhebung der Kontrolldaten gemäss Artikel 23 Absatz 1 AVIV und die Abmeldung der Versicherten von der Arbeitsvermittlung.
 
-b. Sie können Versicherte zum Besuch von Kursen zur Umschulung, Weiterbildung oder Eingliederung anhalten (Art. 59 ff. AVIG). c. Sie entscheiden über Gesuche
+[^art_3-1]: SR [837.02](https://db.clex.ch/link/Bund/837.02/de). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
-- für den Besuch eines Kurses (Art. 60 Abs. 2 AVIG),
-- für den Besuch eines Kurses von Personen, die weder die Beitragszeit erfüllen noch von der Erfüllung der Beitragszeit befreit sind (Art. 60 Abs. 4 AVIG), nur mit Zustimmung der Dienststelle Wirtschaft und Arbeit,
-- um Einarbeitungs- und Ausbildungszuschüsse (Art. 67 Abs. 1 AVIG),
-- um Pendlerkostenbeiträge und Beiträge an Wochenaufenthalter (Art. 68 Abs. 1 AVIG),
-- um vorübergehende Beschäftigung und Berufspraktika (Art. 72a AVIG).
+### § 4 Arbeitsämter der Gemeinden <a id="art-4"></a>
 
-d. Sie treffen Anordnungen zur Erleichterung der Beratung und Kontrolle (Art. 25 der Verordnung über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 31. August 1983<sup>16</sup> [AVIV]).<sup>17</sup> e. Sie sind zuständig für die monatliche Erhebung der Kontrolldaten gemäss Artikel 23 Absatz 1 AVIV und die Abmeldung der Versicherten von der Arbeitsvermittlung.
+<sup>1</sup> Die Arbeitsämter der Gemeinden weisen die gemeldeten Arbeitslosen zur Durchführung einer Standortbestimmung an das zuständige regionale Arbeitsvermittlungszentrum.
 
-<sup>14</sup> <sup>Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 349).</sup>
+### § 5 Tripartite Kommission <a id="art-5"></a>
 
-<sup>15</sup> <sup>Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 250).</sup>
+<sup>1</sup> Der Regierungsrat wählt die tripartite Kommission und ihre Präsidentin oder ihren Präsidenten auf die Dauer von vier Jahren und bezeichnet das Sekretariat.
 
-<sup>16</sup> <sup>SR 837.02</sup><sup>. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.</sup>
+## 2 Arbeitslosenhilfsfonds
 
-<sup>17</sup> <sup>Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 250).</sup> 4
+### § 6 Arbeitgeberbeitrag <a id="art-6"></a>
 
-### § 4 <a id="art-4"></a>
+<sup>1</sup> Der jährlich zu entrichtende Arbeitgeberbeitrag beträgt 0,07 Promille der jährlichen AHV-pflichtigen Lohnsumme, die für die Erhebung der Beiträge für die Familienzulagen massgebend ist.
 
-Arbeitsämter der Gemeinden Die Arbeitsämter der Gemeinden weisen die gemeldeten Arbeitslosen zur Durchführung einer Standortbestimmung an das zuständige regionale Arbeitsvermittlungszentrum.
+### § 6a Überweisung der Beiträge <a id="art-6a"></a>
 
-### § 5 <a id="art-5"></a>
+<sup>1</sup> Die Ausgleichskasse Luzern überweist der Dienststelle Wirtschaft und Arbeit die eingegangenen Beiträge jeweils bis spätestens am 30. Juni.
 
-Tripartite Kommission Der Regierungsrat wählt die tripartite Kommission und ihre Präsidentin oder ihren Präsidenten auf die Dauer von vier Jahren und bezeichnet das Sekretariat.
+### § 6b Entschädigung <a id="art-6b"></a>
 
-## ...[^18-1]
+<sup>1</sup> Die Entschädigung der im Kanton Luzern tätigen Familienausgleichskassen und der Ausgleichskasse Luzern für die Beitragserhebung besteht aus einer Grundpauschale von 500 Franken sowie einem variablen Anteil von 0,005 Promille der bei der jeweiligen Kasse abzurechnenden jährlichen AHV-pflichtigen Lohnsumme.
 
-[^18-1]: Der Zwischentitel «II. Arbeitslosenhilfsfonds» und § 6 wurden durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 250), aufgehoben. 
+## 3 Schlussbestimmungen
 
-### § 6[^art_6-1] <a id="art-6"></a>
+### § 7 Aufhebung eines Erlasses <a id="art-7"></a>
 
-[^art_6-1]: Der Zwischentitel «II. Arbeitslosenhilfsfonds» und § 6 wurden durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 250), aufgehoben. 
-
-## III. Schlussbestimmungen
-
-### § 7 <a id="art-7"></a>
-
-Aufhebung eines Erlasses Die Verordnung über die regionale Arbeitsvermittlung vom 2. Juli 1996[^art_7-1] wird aufgehoben.
+<sup>1</sup> Die Verordnung über die regionale Arbeitsvermittlung vom 2. Juli 1996[^art_7-1] wird aufgehoben.
 
 [^art_7-1]: G 1996 157 (SRL Nr. 890a)
 
-### § 8 <a id="art-8"></a>
+### § 8 Inkrafttreten <a id="art-8"></a>
+
+<sup>1</sup> Die Verordnung tritt vorbehältlich der Genehmigung des Bundes[^art_8-1] am 1. Dezember 2002 in Kraft. Sie ist zu veröffentlichen.
+
+[^art_8-1]: Vom Bund genehmigt am 26. November 2002.
+
+G 2002 548
