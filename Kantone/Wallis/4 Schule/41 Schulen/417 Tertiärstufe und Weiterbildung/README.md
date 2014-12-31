@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [417.02](417.02%20Gesetz%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20des%20Personals%20der%20Fachhochschule%20Wallis%20%28FH-Wallis%29.md) | Gesetz über das Dienstverhältnis des Personals der Fachhochschule Wallis (FH-Wallis) |  | 2001-11-01 | 2015-01-01 |
-| [417.03](417.03%20Gesetz%20%C3%BCber%20die%20Besoldung%20des%20Lehrpersonals%20der%20Lehranstalten%20f%C3%BCr%20eine%20h%C3%B6here%20berufliche%20Ausbildung.md) | Gesetz über die Besoldung des Lehrpersonals der Lehranstalten für eine höhere berufliche Ausbildung |  | 2001-11-01 | 2012-09-01 |
+| [417.03](417.03%20Gesetz%20%C3%BCber%20die%20Besoldung%20des%20Lehrpersonals%20der%20Lehranstalten%20f%C3%BCr%20eine%20h%C3%B6here%20berufliche%20Ausbildung.md) | Gesetz über die Besoldung des Lehrpersonals der Lehranstalten für eine höhere berufliche Ausbildung |  | 2001-11-01 | 2015-01-01 |
 | [417.030](417.030%20Verordnung%20%C3%BCber%20die%20Besoldung%20des%20Personals%20der%20Lehranstalten%20des%20Kantons%20Wallis%20f%C3%BCr%20eine%20h%C3%B6here%E2%80%A6.md) | Verordnung über die Besoldung des Personals der Lehranstalten des Kantons Wallis für eine höhere Berufsausbildung |  | 2005-01-01 | 2011-09-01 |
 | [417.10](417.10%20Gesetz%20%C3%BCber%20den%20Beitrag%20der%20Standortgemeinden%20an%20die%20Bildungs-%20und%20Forschungsinstitutionen%E2%80%A6%20%28GBSG%29.md) | Gesetz über den Beitrag der Standortgemeinden an die Bildungs- und Forschungsinstitutionen der Tertiärstufe | GBSG | 2000-04-01 | 2012-01-01 |
 | [417.4](417.4%20Weiterbildungsgesetz%20%28WBG%29.md) | Weiterbildungsgesetz | WBG | 2001-07-01 | 2001-07-01 |
