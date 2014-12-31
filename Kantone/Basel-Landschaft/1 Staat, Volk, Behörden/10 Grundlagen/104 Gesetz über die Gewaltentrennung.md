@@ -3,7 +3,7 @@ canton: "BL"
 nr: "104"
 title: "Gesetz über die Gewaltentrennung"
 link: "https://bl.clex.ch/app/de/texts_of_law/104"
-version_date: "2003-07-01"
+version_date: "2015-01-01"
 type: "Gesetz"
 adopted: "1999-06-23"
 in_force_since: "2003-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Gesetz über die Gewaltentrennung
 
-Vom 23.06.1999 (Stand 01.07.2003)
+Vom 23.06.1999 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -29,7 +29,7 @@ beschliesst:[^preamble-2]
 
 ## § 2 Selbständige kantonale Betriebe <a id="art-2"></a>
 
-<sup>1</sup> Die Mitglieder des Bankrates und der Direktion der Basellandschaftlichen Kantonalbank, der Verwaltungskommission und der Direktion der Basellandschaftlichen Gebäudeversicherung, der Verwaltungskommission und der Geschäftsführung der Basellandschaftlichen Pensionskasse sowie der Aufsichtskommission und der Geschäftsleitung der Sozialversicherungsanstalt Basel-Landschaft, der Geschäftsleitung der BLT Baselland Transport AG, der Fachhochschuldirektion sowie der Direktion des Universitäts-Kinderspitals beider Basel können dem Landrat nicht angehören.
+<sup>1</sup> Die Mitglieder des Bankrates und der Direktion der Basellandschaftlichen Kantonalbank, der Verwaltungskommission und der Direktion der Basellandschaftlichen Gebäudeversicherung, des Verwaltungsrates und der Geschäftsleitung der Basellandschaftlichen Pensionskasse sowie der Aufsichtskommission und der Geschäftsleitung der Sozialversicherungsanstalt Basel-Landschaft, der Geschäftsleitung der BLT Baselland Transport AG, der Fachhochschuldirektion sowie der Direktion des Universitäts-Kinderspitals beider Basel können dem Landrat nicht angehören.
 
 ## § 3 Kantonale Verwaltung <a id="art-3"></a>
 
@@ -68,10 +68,12 @@ Fundstelle: GS 33.0823
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/579)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/720)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 23.06.1999 | 01.07.2003 | Erlass | Erstfassung | GS 33.0823 |
+| 16.05.2013 | 01.01.2015 | § 2 Abs. 1 | geändert | GS 38.0273 |
+| 16.05.2013 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 38.0273 |
