@@ -3,7 +3,7 @@ canton: "BL"
 nr: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 link: "https://bl.clex.ch/app/de/texts_of_law/100"
-version_date: "2014-04-01"
+version_date: "2015-01-01"
 type: "Verfassung"
 adopted: "1984-05-17"
 in_force_since: "2005-06-06"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verfassung des Kantons Basel-Landschaft
 
-Vom 17.05.1984 (Stand 01.04.2014)
+Vom 17.05.1984 (Stand 01.01.2015)
 
 Das Baselbieter Volk, eingedenk seiner Verantwortung vor Gott für Mensch, Gemeinschaft und Umwelt, im Willen, Freiheit und Recht im Rahmen seiner demokratischen Tradition und Ordnung zu schützen, gewiss, dass die Stärke des Volkes sich misst am Wohle der Schwachen, in der Absicht, die Entfaltung des Menschen als Individuum und als Glied der Gemeinschaft zu erleichtern, entschlossen, den Kanton als souveränen Stand in der Eidgenossenschaft zu festigen und ihn in seiner Vielfalt zu erhalten, gibt sich folgende Verfassung:[^preamble-1]
 
@@ -1068,6 +1068,8 @@ medizinischen Lehre und ordnet die Ausübung der Heilberufe.
 
 <sup>2</sup> Er übt die Hoheit über Gewässer und Kantonsstrassen aus.
 
+<sup>3</sup> Der Kanton kann im Gesetz Parkierungserleichterungen für gewerblich genutzte Fahrzeuge vorsehen, die für alle Gemeinde- und Kantonsstrassen gelten; er regelt die Gebührenerhebung.
+
 #### § 119 Bau- und Vermessungswesen <a id="art-119"></a>
 
 <sup>1</sup> Der Kanton ordnet das Bauwesen sowie das Vermessungs- und Katasterwesen.
@@ -1388,7 +1390,7 @@ Fundstelle: GS 29.276
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/40)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/621)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1456,3 +1458,5 @@ Fundstelle: GS 29.276
 | 09.02.2014 | 01.03.2014 | § 106a Abs. 2 | geändert | GS 2014.023 |
 | 09.02.2014 | 01.03.2014 | § 106a Abs. 4 | geändert | GS 2014.023 |
 | 09.02.2014 | 01.03.2014 | § 106a Abs. 5 | eingefügt | GS 2014.023 |
+| 13.02.2014 | 01.01.2015 | § 118 Abs. 3 | eingefügt | GS 2014.059 |
+| 13.02.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.059 |
