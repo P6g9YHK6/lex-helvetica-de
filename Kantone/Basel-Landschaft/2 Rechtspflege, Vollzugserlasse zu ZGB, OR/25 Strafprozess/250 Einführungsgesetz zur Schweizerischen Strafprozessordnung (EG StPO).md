@@ -4,7 +4,7 @@ nr: "250"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 short: "EG StPO"
 link: "https://bl.clex.ch/app/de/texts_of_law/250"
-version_date: "2013-01-01"
+version_date: "2015-01-01"
 type: "Gesetz"
 adopted: "2009-03-12"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EG StPO)
 
-Vom 12.03.2009 (Stand 01.01.2013)
+Vom 12.03.2009 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -27,7 +27,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>1</sup> Dieses Gesetz regelt den Vollzug der Schweizerischen Strafprozessordnung (StPO[^art_1-1]).
 
-[^art_1-1]: SR 312.0
+[^art_1-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
 
 ### § 2 Widerhandlungen gegen das kantonale Strafrecht <a id="art-2"></a>
 
@@ -35,15 +35,15 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>2</sup> Vorbehalten bleiben besondere Verfahrensvorschriften.
 
-[^art_2-1]: SR 312.0
+[^art_2-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
 
 ## 2 Staatsanwaltschaft
 
 ### § 3 Unabhängigkeit <a id="art-3"></a>
 
-<sup>1</sup> Die Staatsanwaltschaft ist in der Rechtsanwendung unabhängig und allein Recht und Gerechtigkeit verpflichtet (Artikel 4 Absatz 1 StPO[^art_3-1]).
+<sup>1</sup> Die Staatsanwaltschaft ist in der Rechtsanwendung unabhängig und allein Recht und Gerechtigkeit verpflichtet (Art. 4 Absatz 1 StPO[^art_3-1]).
 
-[^art_3-1]: SR 312.0
+[^art_3-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
 
 ### § 4 Aufsicht <a id="art-4"></a>
 
@@ -67,7 +67,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 ### § 6 Gebühren <a id="art-6"></a>
 
-<sup>1</sup> Die Staatsanwaltschaft kann für ihre Verrichtungen Gebühren bis 60'000 Franken, ausnahmsweise bis 500'000 Franken erheben.
+<sup>1</sup> Die Staatsanwaltschaft kann für ihre Verrichtungen Gebühren bis CHF 60'000, ausnahmsweise bis CHF 500'000 erheben.
 
 <sup>2</sup> Die Höhe der Gebühren richtet sich nach dem Arbeitsaufwand.
 
@@ -120,6 +120,8 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>1</sup> Die Untersuchungsbeauftragten sind befugt, unter der Leitung oder im Auftrag der Staatsanwältinnen und Staatsanwälte Untersuchungshandlungen vorzunehmen.
 
+<sup>2</sup> Untersuchungsbeauftragte haben im Pikettdienst ausserhalb der Bürozeiten (Arbeitstage 8-12 Uhr und 13.30-18 Uhr) die Kompetenz, Zwangsmassnahmen anzuordnen beziehungsweise dem Zwangsmassnahmengericht Haft zu beantragen und die Pikettfälle vor diesem zu vertreten.
+
 ### § 13 Dienstordnung <a id="art-13"></a>
 
 <sup>1</sup> Der Regierungsrat erlässt die Dienstordnung der Staatsanwaltschaft.
@@ -128,20 +130,20 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 ### § 14 Erstinstanzliches Gericht und Zwangsmassnahmengericht <a id="art-14"></a>
 
-<sup>1</sup> Als erstinstanzliches Gericht beurteilt
+<sup>1</sup> Als erstinstanzliches Gericht beurteilt:
 
-- a. das Präsidium des Strafgerichts Straftaten, für welche die Staatsanwaltschaft
+- a. das Präsidium des Strafgerichts Straftaten, für welche die Staatsanwaltschaft:
   - 1. eine Geldstrafe bis höchstens 360 Tagessätze oder
   - 2. gemeinnützige Arbeit oder
   - 3. eine Freiheitsstrafe bis zu 1 Jahr oder
-  - 4. eine Busse bis zu 1'000'000 Franken oder
-  - 5. eine Massnahme, ausgenommen solche nach den Artikeln 64 und 59 Absatz 3 des Schweizerischen Strafgesetzbuchs[^art_14-1] (Artikel 19 StPO[^art_14-2]), oder
+  - 4. eine Busse bis zu CHF 1'000'000 oder
+  - 5. eine Massnahme, ausgenommen solche nach den Art. 64 und 59 Absatz 3 des Schweizerischen Strafgesetzbuchs[^art_14-1] (Art. 19 StPO[^art_14-2]), oder
   - 6. den Widerruf einer früheren bedingten Strafe oder die Rückversetzung in den Strafvollzug beantragt und die gesamte Strafdauer zusammen mit der neuen Strafe insgesamt höchstens 18 Monate Freiheitsstrafe oder 540 Tagessätze Geldstrafe beträgt oder
   - 7. die Rückversetzung in den Vollzug einer Massnahme gemäss Ziffer 5 hiervor beantragt.
-- b. die Dreierkammer des Strafgerichts Straftaten, für welche die Staatsanwaltschaft
+- b. die Dreierkammer des Strafgerichts Straftaten, für welche die Staatsanwaltschaft:
   - 1. eine Freiheitsstrafe von mehr als 1 Jahr und bis zu 5 Jahren oder
-  - 2. eine Busse von 1'000'001 bis 2'500'000 Franken oder
-  - 3. eine Massnahme, ausgenommen eine Verwahrung nach Artikel 64 des Schweizerischen Strafgesetzbuchs[^art_14-3], oder
+  - 2. eine Busse von CHF 1'000'001 bis 2'500'000 oder
+  - 3. eine Massnahme, ausgenommen eine Verwahrung nach Art. 64 des Schweizerischen Strafgesetzbuchs[^art_14-3], oder
   - 4. den Widerruf einer früheren bedingten Strafe oder die Rückversetzung in den Strafvollzug beantragt und die gesamte Strafdauer zusammen mit der neuen Strafe insgesamt höchstens 7 Jahre und 6 Monate Freiheitsstrafe beträgt oder
   - 5. die Rückversetzung in den Vollzug einer Massnahme gemäss Ziffer 3 hiervor beantragt.
 - c. die Fünferkammer des Strafgerichts alle übrigen Straftaten.
@@ -152,24 +154,24 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>4</sup> Das Zwangsmassnahmengericht nimmt folgende Aufgaben wahr:
 
-- a. Aufgaben gemäss Artikel 18 StPO[^art_14-4];
+- a. Aufgaben gemäss Art. 18 StPO[^art_14-4];
 - b. weitere durch Gesetz übertragene Aufgaben.
 
-[^art_14-1]: SR 311.0
-[^art_14-2]: SR 312.0
-[^art_14-3]: SR 311.0
-[^art_14-4]: SR 312.0
+[^art_14-1]: SR [311.0](https://db.clex.ch/link/Bund/311.0/de)
+[^art_14-2]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
+[^art_14-3]: SR [311.0](https://db.clex.ch/link/Bund/311.0/de)
+[^art_14-4]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
 
 ### § 15 Berufungsgericht, Beschwerdeinstanz <a id="art-15"></a>
 
-<sup>1</sup> Als Berufungsgericht beurteilt
+<sup>1</sup> Als Berufungsgericht beurteilt:
 
-- a. die Dreierkammer des Kantonsgerichts, Abteilung Strafrecht, Übertretungen sowie Verbrechen und Vergehen, für welche eine Massnahme nach den Artikel 59-63 des Schweizerischen Strafgesetzbuchs (StGB)[^art_15-1], eine Freiheitsstrafe von bis zu 3 Jahren, eine Geldstrafe, gemeinnützige Arbeit, eine Busse oder, bei gleichzeitig zu widerrufenden bedingten Sanktionen, ein Freiheitsentzug bis zu 3 Jahren, eine Geldstrafe, gemeinnützige Arbeit oder eine Busse beantragt wird;
+- a. die Dreierkammer des Kantonsgerichts, Abteilung Strafrecht, Übertretungen sowie Verbrechen und Vergehen, für welche eine Massnahme nach den Art. 59 bis 63 des Schweizerischen Strafgesetzbuchs (StGB)[^art_15-1], eine Freiheitsstrafe von bis zu 3 Jahren, eine Geldstrafe, gemeinnützige Arbeit, eine Busse oder, bei gleichzeitig zu widerrufenden bedingten Sanktionen, ein Freiheitsentzug bis zu 3 Jahren, eine Geldstrafe, gemeinnützige Arbeit oder eine Busse beantragt wird;
 - b. die Fünferkammer des Kantonsgerichts, Abteilung Strafrecht, alle anderen Verbrechen und Vergehen.
 
 <sup>2</sup> Die Funktion der Beschwerdeinstanz übt die Dreierkammer des Kantonsgerichts, Abteilung Strafrecht, aus.
 
-[^art_15-1]: SR 311.0
+[^art_15-1]: SR [311.0](https://db.clex.ch/link/Bund/311.0/de)
 
 ## 4 Rechtshilfe
 
@@ -187,7 +189,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>2</sup> Betrifft der ausländische Strafentscheid ein Kind oder eine jugendliche Person, richtet sich die Zuständigkeit für die Vollstreckbarerklärung nach den Bestimmungen der Jugendstrafrechtspflege.
 
-[^art_17-1]: SR 351.1
+[^art_17-1]: SR [351.1](https://db.clex.ch/link/Bund/351.1/de)
 
 ### § 18 Verfahren <a id="art-18"></a>
 
@@ -201,37 +203,51 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 ### § 20 Benutzung einer Anstalt durch das Ausland <a id="art-20"></a>
 
-<sup>1</sup> Zuständige Behörde für die Bewilligung der Benutzung einer vom Kanton Basel-Landschaft geführten Anstalt durch das Ausland gemäss Artikel 99 des Bundesgesetzes über internationale Rechtshilfe in Strafsachen (IRSG)[^art_20-1] ist die Sicherheitsdirektion.
+<sup>1</sup> Zuständige Behörde für die Bewilligung der Benutzung einer vom Kanton Basel-Landschaft geführten Anstalt durch das Ausland gemäss Art. 99 des Bundesgesetzes über internationale Rechtshilfe in Strafsachen (IRSG)[^art_20-1] ist die Sicherheitsdirektion.
 
-[^art_20-1]: SR 351.1
+[^art_20-1]: SR [351.1](https://db.clex.ch/link/Bund/351.1/de)
 
 ## 5 Besondere Bestimmungen
 
-### § 21 Ausserprozessualer Schutz von Beweispersonen (Artikel 156 StPO[^5_besondere_bestimmungen-1]) <a id="art-21"></a>
+### § 20a Rechtsbeistand im Übertretungsstrafverfahren (Art. 127 Absatz 5 StPO) <a id="art-20a"></a>
 
-<sup>1</sup> Bis zum rechtskräftigen Abschluss des Verfahrens ist die Verfahrensleitung zuständig für anderweitige Schutzmassnahmen im Sinne von Artikel 156 StPO[^art_21-1].
+<sup>1</sup> Die beschuldigte Person kann im Übertretungsstrafverfahren jede handlungsfähige, gut beleumundete und vertrauenswürdige Person als Rechtsbeistand bestellen.
 
-<sup>2</sup> Die zu schützenden Personen können insbesondere mit einer Legende im Sinne von Artikel 288 Absatz 1 StPO[^art_21-2] und den dafür notwendigen Urkunden ausgestattet werden.
+### § 20b Zeugeneinvernahmen durch die Polizei Basel-Landschaft (Art. 142 Absatz 2 StPO) <a id="art-20b"></a>
 
-[^5_besondere_bestimmungen-1]: SR 312.0
-[^art_21-1]: SR 312.0
-[^art_21-2]: SR 312.0
+<sup>1</sup> Die Staatsanwaltschaft beauftragt im Einzelfall namentlich bezeichnete Angehörige der Polizei Basel-Landschaft mit der Durchführung von Zeugeneinvernahmen.
 
-### § 22 Belohnungen für die Mithilfe der Öffentlichkeit (Artikel 211 StPO[^art_21-3]) <a id="art-22"></a>
+### § 21 Ausserprozessualer Schutz von Beweispersonen (Art. 156 StPO[^art_20b-1]) <a id="art-21"></a>
+
+<sup>1</sup> Bis zum rechtskräftigen Abschluss des Verfahrens ist die Verfahrensleitung zuständig für anderweitige Schutzmassnahmen im Sinne von Art. 156 StPO[^art_21-1].
+
+<sup>2</sup> Die zu schützenden Personen können insbesondere mit einer Legende im Sinne von Art. 288 Absatz 1 StPO[^art_21-2] und den dafür notwendigen Urkunden ausgestattet werden.
+
+[^art_20b-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
+[^art_21-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
+[^art_21-2]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
+
+### § 22 Belohnungen für die Mithilfe der Öffentlichkeit (Art. 211 StPO[^art_21-3]) <a id="art-22"></a>
 
 <sup>1</sup> Die Verfahrensleitung oder die Polizei können Belohnungen für die Mithilfe der Öffentlichkeit bei der Fahndung aussetzen.
 
-<sup>2</sup> Belohnungen von mehr als 10'000 Franken müssen genehmigt werden:
+<sup>2</sup> Belohnungen von mehr als CHF 10'000 müssen genehmigt werden:
 
 - a. bei Aussetzung durch die Polizei von der Sicherheitsdirektion;
 - b. bei Aussetzung durch die Staatsanwaltschaft durch den Regierungsrat;
 - c. bei Aussetzung durch ein Gericht vom Präsidium des Kantonsgerichts.
 
-[^art_21-3]: SR 312.0
+[^art_21-3]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
+
+### § 22a Vorgehen der Polizei Basel-Landschaft bei vorläufiger Festnahme (Art. 219 Absatz 5 StPO[^art_22-1]) <a id="art-22a"></a>
+
+<sup>1</sup> Für die Anordnung einer länger als 3-stündigen Festhaltung aufgrund einer Übertretung ist jedes Kadermitglied der Polizei Basel-Landschaft zuständig.
+
+[^art_22-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
 
 ## 6 Vollzug von Untersuchungs- und Sicherheitshaft
 
-### § 23 Vollzug der Haft (Artikel 235 Absatz 5 StPO[^6_vollzug_von_untersuchungs_und_sicherhe-1]) <a id="art-23"></a>
+### § 23 Vollzug der Haft (Art. 235 Absatz 5 StPO[^6_vollzug_von_untersuchungs_und_sicherhe-1]) <a id="art-23"></a>
 
 <sup>1</sup> Untersuchungshaft wird in den kantonalen Gefängnissen vollzogen. Ausnahmsweise und für längstens 7 Tage können verhaftete Personen auf einem Polizeiposten untergebracht werden.
 
@@ -243,7 +259,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>5</sup> Der Regierungsrat erlässt Vorschriften über den Vollzug der Untersuchungs- und Sicherheitshaft.
 
-[^6_vollzug_von_untersuchungs_und_sicherhe-1]: SR 312.0
+[^6_vollzug_von_untersuchungs_und_sicherhe-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
 
 ### § 24 Gefangenenbetreuung <a id="art-24"></a>
 
@@ -251,7 +267,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>2</sup> Die Verfahrensleitung kann Einschränkungen in der Betreuung anordnen, wenn durch den Verkehr verhafteter Personen mit betreuenden Personen Kollusions-, Fluchthilfe- oder Fortsetzungsgefahr droht.
 
-### § 25 Medizinische Versorgung (Artikel 234 Absatz 2 StPO[^art_24-1]) <a id="art-25"></a>
+### § 25 Medizinische Versorgung (Art. 234 Absatz 2 StPO[^art_24-1]) <a id="art-25"></a>
 
 <sup>1</sup> Die Sicherheitsdirektion sorgt für die medizinische Versorgung der verhafteten Personen.
 
@@ -259,32 +275,33 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>3</sup> Kann die Hafterstehungsfähigkeit auch mit Massnahmen nach Absatz 1 und 2 nicht gewährleistet werden, ordnet die Verfahrensleitung die Haftentlassung an.
 
-[^art_24-1]: SR 312.0
+[^art_24-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
 
-### § 26 Vorzeitiger Massnahmenvollzug (Artikel 236 Absatz 3 StPO) <a id="art-26"></a>
+### § 26 Vorzeitiger Massnahmenvollzug (Art. 236 Absatz 3 StPO[^art_25-1]) <a id="art-26"></a>
 
 <sup>1</sup> Der vorzeitige Massnahmenvollzug nach den Bestimmungen des Schweizerischen Strafgesetzbuchs[^art_26-1] sowie der Schweizerischen Strafprozessordnung[^art_26-2] erfolgt in Absprache mit der Vollzugsbehörde. Die Verfahrensleitung übermittelt ihr bei Bedarf die erforderlichen Akten.
 
-[^art_26-1]: SR 311.0
-[^art_26-2]: SR 312.0
+[^art_25-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
+[^art_26-1]: SR [311.0](https://db.clex.ch/link/Bund/311.0/de)
+[^art_26-2]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
 
 ## 7 Strafanzeige, Meldung von Strafurteilen, Schutz von Berufsgeheimnissen
 
-### § 27 Pflicht zur Anzeige (Artikel 302 Absatz 2 StPO[^7_strafanzeige_meldung_von_strafurteilen-1]) <a id="art-27"></a>
+### § 27 Pflicht zur Anzeige (Art. 302 Absatz 2 StPO[^7_strafanzeige_meldung_von_strafurteilen-1]) <a id="art-27"></a>
 
 <sup>1</sup> Die Mitglieder, Mitarbeiterinnen und Mitarbeiter der kantonalen und kommunalen Behörden sind in ihrem Zuständigkeitsbereich verpflichtet, konkrete Anzeichen, die auf eine strafbare Handlung oder deren Täterschaft hindeuten, der Staatsanwaltschaft mitzuteilen. Erfolgt die Mitteilung an ein Polizeiorgan, leitet es diese unverzüglich an die Staatsanwaltschaft weiter.
 
 <sup>2</sup> Von der Anzeigepflicht sind ausgenommen:
 
-- a. Personen, denen ein Zeugnisverweigerungsrecht gemäss Artikel 168, 169, 172 oder 173 StPO[^art_27-1] zusteht;
+- a. Personen, denen ein Zeugnisverweigerungsrecht gemäss Art. 168, 169, 172 oder 173 StPO[^art_27-1] zusteht;
 - b. Personen, deren amtliche Tätigkeit ein besonderes Vertrauensverhältnis zu einer an der Straftat beteiligten oder von ihr betroffenen Person voraussetzt;
 - c. Inhaberinnen und Inhaber von Mandaten des Kindes- und Erwachsenenschutzes über die angeschuldigte Person, Mitglieder und Mitarbeitende der Behörden des Kindes- und Erwachsenenschutzes sowie Mitarbeitende der Berufsbeistandschaft;
 - d. im Rahmen von Mandaten gemäss Buchstabe c beigezogene Hilfspersonen.
 
 <sup>3</sup> Bei Übertretungen können die Mitglieder, Mitarbeiterinnen und Mitarbeiter von Behörden von einer Anzeige absehen, wenn das Verschulden der Täterschaft besonders gering ist und die Folgen der Tat unbedeutend sind.
 
-[^7_strafanzeige_meldung_von_strafurteilen-1]: SR 312.0
-[^art_27-1]: SR 312.0
+[^7_strafanzeige_meldung_von_strafurteilen-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
+[^art_27-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
 
 ### § 28 Mitwirkung von Verwaltungsbehörden <a id="art-28"></a>
 
@@ -296,14 +313,14 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>4</sup> Im Anklage- und Gerichtsverfahren kommen der Verwaltungsbehörde dieselben Informationsrechte zu wie der Privatklägerschaft. Allfällige Mitwirkungs- und Antragsrechte nimmt sie über die Staatsanwaltschaft wahr.
 
-### § 29 Meldung von Strafverfahren und Strafurteilen an weitere Behörden (Artikel 75 StPO[^art_28-1]) <a id="art-29"></a>
+### § 29 Meldung von Strafverfahren und Strafurteilen an weitere Behörden (Art. 75 StPO[^art_28-1]) <a id="art-29"></a>
 
 <sup>1</sup> Die Strafbehörden informieren andere Behörden über hängige oder abgeschlossene Strafverfahren, soweit diese die Information zur Erfüllung einer gesetzlichen Aufgabe benötigen.
 
-<sup>2</sup> Die verfahrenserledigende Strafbehörde stellt das Dispositiv des rechtskräftigen Urteils oder Entscheids der allfälligen Anstellungs-, Aufsichts- oder Bewilligungsbehörde zu, wenn
+<sup>2</sup> Die verfahrenserledigende Strafbehörde stellt das Dispositiv des rechtskräftigen Urteils oder Entscheids der allfälligen Anstellungs-, Aufsichts- oder Bewilligungsbehörde zu, wenn:
 
 - a. es zum Schutz von Personen, die in einem Erziehungs-, Betreuungs- oder Arbeitsverhältnis zu der verurteilten Person stehen oder auf andere Weise von dieser abhängig sind, erforderlich ist und eine strafbare Handlung gegen die körperliche oder sexuelle Integrität vorliegt;
-- b. die verurteilte Person eine Unterrichts-, Erziehungs- oder Betreuungstätigkeit gegenüber Minderjährigen ausübt und eine strafbare Handlung gemäss Artikel 197 Ziffer 1 StGB[^art_29-1] oder im Bereich Kinderpornografie gemäss Artikel 197 Ziffer 3 und 3<sup>bis</sup> StGB verübt wurde, sofern ein schwerwiegender Fall vorliegt;
+- b. die verurteilte Person eine Unterrichts-, Erziehungs- oder Betreuungstätigkeit gegenüber Minderjährigen ausübt und eine strafbare Handlung gemäss Art. 197 Ziffer 1 StGB[^art_29-1] oder im Bereich Kinderpornografie gemäss Art. 197 Ziffer 3 und 3<sup>bis</sup> StGB verübt wurde, sofern ein schwerwiegender Fall vorliegt;
 - c. bereits eine Meldung gemäss § 30 erfolgt ist.
 
 <sup>3</sup> Bei rechtskräftiger Verfahrenseinstellung oder einem rechtskräftigen Freispruch erfolgt eine Meldung nur, wenn
@@ -313,16 +330,16 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>4</sup> Jedem Empfänger und jeder Empfängerin der Meldung ist es untersagt, diese Informationen an unberechtigte Dritte weiterzugeben.
 
-<sup>5</sup> Auf Ersuchen übermittelt das Gericht oder die Strafbehörde den Empfängern oder den Empfängerinnen der Meldung die notwendigen Angaben. Soweit erforderlich kann Akteneinsicht gewährt werden.
+<sup>5</sup> Auf Ersuchen übermittelt das Gericht oder die Strafbehörde den Empfängerinnen oder den Empfängern der Meldung die notwendigen Angaben. Soweit erforderlich kann Akteneinsicht gewährt werden.
 
-[^art_28-1]: SR 312.0
-[^art_29-1]: SR 311.0
+[^art_28-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
+[^art_29-1]: SR [311.0](https://db.clex.ch/link/Bund/311.0/de)
 
 ### § 30 Meldung während des Strafverfahrens <a id="art-30"></a>
 
 <sup>1</sup> Über ein hängiges Strafverfahren erfolgt eine Meldung gemäss § 29 Absätze 2-5, wenn dessen Voraussetzungen sinngemäss erfüllt sind und von einer unmittelbaren Gefährdung auszugehen ist.
 
-<sup>2</sup> Über ein hängiges Strafverfahren kann eine Meldung gemäss § 29 Absatz 2 Buchstabe b erfolgen, wenn dessen Voraussetzungen sinngemäss erfüllt sind und das Strafverfahren Delikte nach Artikel 197 Ziffer 1 StGB[^art_30-1] oder Kinderpornografie gemäss Artikel 197 Ziffer 3 und 3<sup>bis</sup> StGB[^art_30-2] zum Gegenstand hat.
+<sup>2</sup> Über ein hängiges Strafverfahren kann eine Meldung gemäss § 29 Absatz 2 Buchstabe b erfolgen, wenn dessen Voraussetzungen sinngemäss erfüllt sind und das Strafverfahren Delikte nach Art. 197 Ziffer 1 StGB[^art_30-1] oder Kinderpornografie gemäss Art. 197 Ziffer 3 und 3<sup>bis</sup> StGB[^art_30-2] zum Gegenstand hat.
 
 <sup>3</sup> Die Staatsanwaltschaft reicht dem Präsidium des Strafgerichts einen Antrag samt den Akten und einer kurzen Begründung zur Genehmigung ein. Das Präsidium leitet der betroffenen Person den Antrag mit einer kurzen, nicht erstreckbaren Frist zur Stellungnahme weiter.
 
@@ -334,14 +351,14 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>7</sup> Jedem Empfänger und jeder Empfängerin der Meldung ist es untersagt, diese Informationen an unberechtigte Dritte weiterzugeben.
 
-<sup>8</sup> Auf Ersuchen übermittelt das Gericht oder die Staatsanwaltschaft den Empfängern oder den Empfängerinnen der Meldung die notwendigen Angaben.
+<sup>8</sup> Auf Ersuchen übermittelt das Gericht oder die Staatsanwaltschaft den Empfängerinnen oder den Empfängern der Meldung die notwendigen Angaben.
 
-[^art_30-1]: SR 311.0
-[^art_30-2]: SR 311.0
+[^art_30-1]: SR [311.0](https://db.clex.ch/link/Bund/311.0/de)
+[^art_30-2]: SR [311.0](https://db.clex.ch/link/Bund/311.0/de)
 
 ### § 31 Aufführen der Meldungen <a id="art-31"></a>
 
-<sup>1</sup> Meldungen nach § 29 Absätze 2-5 und § 30 sind aufgeführt
+<sup>1</sup> Meldungen nach § 29 Absätze 2-5 und § 30 sind aufgeführt:
 
 - a. in der Nichtanhandnahmeverfügung;
 - b. in der Anklageschrift;
@@ -349,12 +366,12 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 - d. im Einstellungsbeschluss;
 - e. im Urteilsdispositiv.
 
-### § 32 Schutz von Berufsgeheimnissen (Artikel 271 StPO[^art_31-1]) <a id="art-32"></a>
+### § 32 Schutz von Berufsgeheimnissen (Art. 271 StPO[^art_31-1]) <a id="art-32"></a>
 
-<sup>1</sup> Das zuständige Gericht im Sinne von Artikel 271 StPO[^art_32-1] ist das Strafgericht.
+<sup>1</sup> Bei einer Überwachung von Berufsgeheimnisträgerinnen oder Berufsgeheimnisträgern nach Art. 170 bis 173 StPO[^art_32-1] leitet das Präsidium des Zwangsmassnahmengerichts die Triage.
 
-[^art_31-1]: SR 312.0
-[^art_32-1]: SR 312.0
+[^art_31-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
+[^art_32-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
 
 ## 8 Änderung und Aufhebung bisherigen Rechts
 
@@ -482,8 +499,8 @@ Fundstelle: GS 37.0085
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/528)
-- [Anhang 2: Alte StPO](https://bl.clex.ch/api/annex_document_dictionaries/529)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3001)
+- [Anhang 2: Alte StPO](https://bl.clex.ch/api/annex_document_dictionaries/3002)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -494,3 +511,10 @@ Fundstelle: GS 37.0085
 | 08.03.2012 | 01.01.2013 | § 27 Abs. 2, Bst. c. | geändert | GS 37.912 |
 | 22.03.2012 | 01.01.2013 | § 14 Abs. 1, Bst. b., 1. | geändert | GS 37.1007 |
 | 22.03.2012 | 01.01.2013 | § 14 Abs. 1, Bst. b., 4. | geändert | GS 37.1007 |
+| 16.01.2014 | 01.01.2015 | § 12 Abs. 2 | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 20a | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 20b | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 22a | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 32 | Titel geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 32 Abs. 1 | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.045 |
