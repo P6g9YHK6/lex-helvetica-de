@@ -3,7 +3,7 @@ canton: "BL"
 nr: "382"
 title: "Gesetz über das Salzregal"
 link: "https://bl.clex.ch/app/de/texts_of_law/382"
-version_date: "2007-01-01"
+version_date: "2015-01-01"
 type: "Gesetz"
 adopted: "1971-06-07"
 in_force_since: "1972-01-01"
@@ -12,21 +12,22 @@ source_format: "lexwork"
 
 # Gesetz über das Salzregal
 
-Vom 07.06.1971 (Stand 01.01.2007)
+Vom 07.06.1971 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
-gestützt auf Artikel 31 Absatz 2 der Bundesverfassung und § 44 der Staatsverfassung,
+gestützt auf Artikel 94 Absatz 4 der Bundesverfassung vom 18. April 1999[^preamble-1] der Schweizerischen Eidgenossenschaft sowie § 126 der Verfassung vom 17. Mai 1984[^preamble-2] des Kantons Basel-Landschaft,
 
-beschliesst als Gesetz:[^preamble-1]
+beschliesst:
 
-[^preamble-1]: In der Volksabstimmung vom 26. September 1971 angenommen.
+[^preamble-1]: SR 101
+[^preamble-2]: SGS [100](https://bl.clex.ch/data/100/de), GS 29.276
 
 ## § 1 Salzregal <a id="art-1"></a>
 
 <sup>1</sup> Das Recht auf Ausbeutung der natürlichen Salzvorkommen, die Einfuhr in den Kanton und der Verkauf von Salz stehen als Regal ausschliesslich dem Kanton zu.
 
-<sup>2</sup> Konzessionserteilung: Der Landrat kann die Ausbeutung der Salzvorkommen im Rahmen dieses Gesetzes durch Konzession an Unternehmen übertragen. Die zwischen dem Kanton und der Aktiengesellschaft Vereinigte Schweizerische Rheinsalinen geltenden Vereinbarungen bleiben ausdrücklich vorbehalten.
+<sup>2</sup> Der Landrat kann die Ausbeutung der Salzvorkommen im Rahmen dieses Gesetzes durch Konzession an Unternehmen übertragen. Die zwischen dem Kanton und der Schweizer Rheinsalinen AG geltenden Vereinbarungen bleiben ausdrücklich vorbehalten.
 
 <sup>3</sup> Interkantonale Vereinbarungen: Allfällige Vereinbarungen des Regierungsrates mit anderen Kantonen bedürfen der Genehmigung des Landrates.
 
@@ -36,7 +37,7 @@ beschliesst als Gesetz:[^preamble-1]
 
 ## § 2 Organisation <a id="art-2"></a>
 
-<sup>1</sup> Die Verwaltung des Salzregals obliegt unter der Aufsicht des Regierungsrates der Finanzdirektion.
+<sup>1</sup> Die Verwaltung des Salzregals obliegt unter der Aufsicht des Regierungsrats der Finanz- und Kirchendirektion.
 
 ## § 3 Lagerhaltung <a id="art-3"></a>
 
@@ -89,7 +90,7 @@ Fundstelle: GS 24.384
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/766)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/794)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -97,3 +98,7 @@ Fundstelle: GS 24.384
 |---|---|---|---|---|
 | 07.06.1971 | 01.01.1972 | Erlass | Erstfassung | GS 24.384 |
 | 21.04.2005 | 01.01.2007 | § 5 | totalrevidiert | GS 35.1085 |
+| 13.02.2014 | 01.01.2015 | Ingress | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 1 Abs. 2 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 2 Abs. 1 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.067 |

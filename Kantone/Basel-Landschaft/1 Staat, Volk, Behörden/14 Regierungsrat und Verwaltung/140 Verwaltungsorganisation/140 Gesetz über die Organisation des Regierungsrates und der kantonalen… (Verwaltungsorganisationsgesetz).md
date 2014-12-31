@@ -4,7 +4,7 @@ nr: "140"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 short: "Verwaltungsorganisationsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/140"
-version_date: "2014-01-01"
+version_date: "2015-01-01"
 type: "Gesetz"
 adopted: "2017-09-28"
 in_force_since: "2002-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Verwaltungsorganisationsgesetz)
 
-Vom 06.06.1983 (Stand 01.01.2014)
+Vom 06.06.1983 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -273,9 +273,9 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 ### 3.3 Stabsstellen der Direktionen
 
-#### § 35 Das Direktionssekretariat <a id="art-35"></a>
+#### § 35 Das Generalsekretariat <a id="art-35"></a>
 
-<sup>1</sup> Das Direktionssekretariat ist die allgemeine Stabsstelle der Direktion.
+<sup>1</sup> Das Generalsekretariat ist die allgemeine Stabsstelle der Direktion.
 
 <sup>2</sup> Es können ihm auch andere als Stabsaufgaben übertragen werden.
 
@@ -413,7 +413,7 @@ Fundstelle: GS 28.436
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/581)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/810)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -441,3 +441,6 @@ Fundstelle: GS 28.436
 | 22.03.2012 | 01.01.2014 | § 45 | aufgehoben | GS 37.1080 |
 | 22.03.2012 | 01.01.2014 | § 46 | aufgehoben | GS 37.1080 |
 | 22.03.2012 | 01.01.2014 | § 47 | aufgehoben | GS 37.1080 |
+| 13.02.2014 | 01.01.2015 | § 35 | Titel geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 35 Abs. 1 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.067 |

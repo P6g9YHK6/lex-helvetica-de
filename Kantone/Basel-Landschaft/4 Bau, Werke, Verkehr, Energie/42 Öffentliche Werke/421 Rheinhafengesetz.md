@@ -3,7 +3,7 @@ canton: "BL"
 nr: "421"
 title: "Rheinhafengesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/421"
-version_date: "2008-05-01"
+version_date: "2015-01-01"
 type: "Gesetz"
 adopted: "1992-03-30"
 in_force_since: "2003-01-07"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Rheinhafengesetz
 
-Vom 30.03.1992 (Stand 01.05.2008)
+Vom 30.03.1992 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -260,7 +260,7 @@ beschliesst:[^preamble-2]
 
 #### § 33 Verkehrsbeschränkungen <a id="art-33"></a>
 
-<sup>1</sup> Die Justiz-, Polizei- und Militärdirektion in Verbindung mit der Bau- und Umweltschutzdirektion sind zuständig für den Erlass von Fahrverboten, Verkehrsbeschränkungen und Anordnungen gestützt auf das Bundesgesetz über den Strassenverkehr[^art_33-1]. Die Hafenverwaltung und die Standortgemeinden sind anzuhören. Auf ihre Interessen ist gebührend Rücksicht zu nehmen.
+<sup>1</sup> Die Sicherheitsdirektion in Verbindung mit der Bau- und Umweltschutzdirektion sind zuständig für den Erlass von Fahrverboten, Verkehrsbeschränkungen und Anordnungen gestützt auf das Strassenverkehrsgesetz[^art_33-1]. Die Hafenverwaltung und die Standortgemeinden sind anzuhören. Auf ihre Interessen ist gebührend Rücksicht zu nehmen.
 
 [^art_33-1]: SR 741.01
 
@@ -268,7 +268,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Lastwagen und Anhänger dürfen auf öffentlichen Strassen und Plätzen nur parkieren, sofern sie das Hafengebiet zwecks Güterumschlag befahren.
 
-<sup>2</sup> Die Justiz-, Polizei- und Militärdirektion kann nach Anhören der Hafenverwaltung und des Gemeinderates der Standortgemeinden Parkierungsvorschriften erlassen.
+<sup>2</sup> Die Sicherheitsdirektion kann nach Anhören der Hafenverwaltung und des Gemeinderates der Standortgemeinden Parkierungsvorschriften erlassen.
 
 #### § 35 Betriebsfremde Veranstaltungen <a id="art-35"></a>
 
@@ -369,8 +369,8 @@ Fundstelle: GS 31.323
 
 ## Anhänge
 
-- [Anhang 1: Situationsplan](https://bl.clex.ch/api/annex_document_dictionaries/770)
-- [Anhang 2: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/771)
+- [Anhang 1: Situationsplan](https://bl.clex.ch/api/annex_document_dictionaries/798)
+- [Anhang 2: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/799)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -384,3 +384,6 @@ Fundstelle: GS 31.323
 | 31.10.2002 | 07.01.2003 | § 27 | totalrevidiert | GS 34.791 |
 | 21.04.2005 | 01.01.2007 | § 40 Abs. 1 | geändert | GS 35.1085 |
 | 24.01.2008 | 01.05.2008 | § 12 | totalrevidiert | GS 36.579 |
+| 13.02.2014 | 01.01.2015 | § 33 Abs. 1 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 34 Abs. 2 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | Anhang 2 | Inhalt geändert | GS 2014.067 |
