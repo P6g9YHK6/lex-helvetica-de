@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [340.100](340.100%20Verordnung%20%C3%BCber%20die%20Rechte%20und%20Pflichten%20von%20inhaftierten%20Personen.md) | Verordnung über die Rechte und Pflichten von inhaftierten Personen |  | 2014-01-01 | 2014-01-01 |
+| [340.100](340.100%20Verordnung%20%C3%BCber%20die%20Rechte%20und%20Pflichten%20von%20Gefangenen.md) | Verordnung über die Rechte und Pflichten von Gefangenen |  | 2014-01-01 | 2015-01-01 |
 | [343.3](343.3%20Konkordat%20%C3%BCber%20den%20Vollzug%20der%20Freiheitsstrafen%20und%20Massnahmen%20an%20Erwachsenen%20und%20jungen%20Erwachsenen%E2%80%A6.md) | Konkordat über den Vollzug der Freiheitsstrafen und Massnahmen an Erwachsenen und jungen Erwachsenen in den Kantonen der lateinischen Schweiz | Konkordat über den strafrechtlichen Freiheitsentzug an Erwachsenen | 1989-01-01 | 2007-11-01 |
 | [343.300](343.300%20Reglement%20%C3%BCber%20die%20Gew%C3%A4hrung%20von%20Ausgangsbewilligungen%20f%C3%BCr%20erwachsene%20und%20junge%20erwachsene%E2%80%A6.md) | Reglement über die Gewährung von Ausgangsbewilligungen für erwachsene und junge erwachsene Verurteilte |  | 2008-12-26 | 2014-04-04 |
 | [343.301](343.301%20Reglement%20%C3%BCber%20die%20Stiftung%20der%20lateinischen%20Schweiz%20Pilotprojekte%20-%20Sucht.md) | Reglement über die Stiftung der lateinischen Schweiz Pilotprojekte - Sucht |  | 1989-01-01 | 2014-06-01 |
