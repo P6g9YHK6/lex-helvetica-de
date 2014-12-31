@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [768.1](768.1%20Kantonale%20Luftfahrtverordnung%20%28KLFV%29.md) | Kantonale Luftfahrtverordnung | KLFV | 2000-03-01 | 2011-01-01 |
+| [768.1](768.1%20Kantonale%20Luftfahrtverordnung%20%28KLFV%29.md) | Kantonale Luftfahrtverordnung | KLFV | 2000-03-01 | 2015-01-01 |
