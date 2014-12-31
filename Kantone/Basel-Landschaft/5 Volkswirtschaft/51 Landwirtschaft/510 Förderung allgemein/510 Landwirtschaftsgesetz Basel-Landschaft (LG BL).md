@@ -4,7 +4,7 @@ nr: "510"
 title: "Landwirtschaftsgesetz Basel-Landschaft"
 short: "LG BL"
 link: "https://bl.clex.ch/app/de/texts_of_law/510"
-version_date: "2010-08-01"
+version_date: "2015-01-01"
 type: "Gesetz"
 adopted: "1998-01-08"
 in_force_since: "2006-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (LG BL)
 
-Vom 08.01.1998 (Stand 01.08.2010)
+Vom 08.01.1998 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -502,7 +502,7 @@ beschliesst:[^preamble-2]
 
 ### § 48 Vollzug durch die Gemeinden <a id="art-48"></a>
 
-<sup>1</sup> Die Gemeinden unterstützen den Kanton bei der Durchführung von agrarpolitischen Massnahmen des Bundes und des Kantons, namentlich bei der Erhebung von Daten, den Feldkontrollen und soweit möglich bei der Beratung.
+<sup>1</sup> Die Gemeinden unterstützen den Kanton bei der Durchführung von agrarpolitischen Massnahmen des Bundes und des Kantons, namentlich bei der Erhebung von Daten, den Feldkontrollen, der Bekämpfung von Schadorganismen und, soweit möglich, bei der Beratung.
 
 <sup>2</sup> Die Gemeinden bezeichnen und entschädigen insbesondere:
 
@@ -565,7 +565,7 @@ Fundstelle: GS 33.0073
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/556)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/560)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -618,3 +618,5 @@ Fundstelle: GS 33.0073
 | 28.01.2010 | 01.08.2010 | § 43a | eingefügt | GS 37.119 |
 | 28.01.2010 | 01.08.2010 | § 46 Abs. 5 | geändert | GS 37.119 |
 | 28.01.2010 | 01.08.2010 | § 47 Abs. 2 | geändert | GS 37.119 |
+| 16.01.2014 | 01.01.2015 | § 48 Abs. 1 | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.045 |
