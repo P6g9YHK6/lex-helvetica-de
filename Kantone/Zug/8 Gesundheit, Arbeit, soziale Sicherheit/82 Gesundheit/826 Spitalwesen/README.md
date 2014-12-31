@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [826.11](826.11%20Spitalgesetz.md) | Spitalgesetz |  | 1999-01-01 | 2012-01-01 ([ZG 31/83](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/783/pdf_file)) |
 | [826.113](826.113%20Verordnung%20%C3%BCber%20die%20station%C3%A4re%20und%20ambulante%20Langzeitpflege%20%28Langzeitpflege-Verordnung%2C%20LpfV%29.md) | Verordnung über die stationäre und ambulante Langzeitpflege | Langzeitpflege-Verordnung, LpfV | 2004-06-05 | 2015-01-01 ([ZG 2014/070](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2337/pdf_file)) |
-| [826.117](826.117%20Verordnung%20%C3%BCber%20Investitionsbeitr%C3%A4ge%20an%20die%20%C3%B6ffentlich%20subventionierten%20Spit%C3%A4ler%20und%20die%20Pflegeheime%E2%80%A6.md) | Verordnung über Investitionsbeiträge an die öffentlich subventionierten Spitäler und die Pflegeheime mit regionalem Leistungsprogramm |  | 2000-08-26 | 2000-08-26 |
 | [826.12](826.12%20Gesetz%20%C3%BCber%20das%20Zuger%20Kantonsspital.md) | Gesetz über das Zuger Kantonsspital |  | 1999-10-30 | 2009-03-01 ([ZG 30/1](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/471/pdf_file)) |
 | [826.14](826.14%20Kantonsratsbeschluss%20betreffend%20%C3%9Cbernahme%20des%20B%C3%BCrgerspitals%20und%20der%20Schwesternschule%20am%20B%C3%BCrgerspital%E2%80%A6.md) | Kantonsratsbeschluss betreffend Übernahme des Bürgerspitals und der Schwesternschule am Bürgerspital Zug |  | 1981-01-01 | 1981-01-01 ([ZG 22/4](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2187/pdf_file)) |
 | [826.153](826.153%20Vereinbarung%20der%20Innerschweizer%20Kantone%20%C3%BCber%20Ausbildungen%20f%C3%BCr%20Berufe%20des%20Gesundheitswesens.md) | Vereinbarung der Innerschweizer Kantone über Ausbildungen für Berufe des Gesundheitswesens |  | 1999-01-01 | 1999-01-01 |
