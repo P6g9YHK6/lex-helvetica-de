@@ -4,7 +4,7 @@ nr: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 short: "Regierungs- und Verwaltungsorganisationsverordnung; RVOV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.3.3"
-version_date: "2014-09-01"
+version_date: "2015-01-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.09.2014)
+Vom 21.03.2006 (Stand 01.01.2015)
 
 Der Regierungsrat,
 
@@ -414,7 +414,7 @@ verordnet:
 - b. Wirtschafts- und Tourismusförderung,
 - c. Regionalpolitik,
 - d. Europafragen,
-- e. Landwirtschaft einschliesslich Pflanzenschutz,
+- e. Landwirtschaft einschliesslich Pflanzenschutz und Weinbau,
 - f. …
 - g. wirtschaftliche Landesversorgung,
 - h. Handelsregister,
@@ -599,9 +599,8 @@ verordnet:
   - 2. Abteilung Arbeitsvermittlung (RAV)
   - 3. Abteilung Landwirtschaft
   - 3.1. Kommission für Strukturverbesserungen und Betriebshilfe (administrativ zugewiesen)
-  - 3.2. Kommission für Einsprachen im Pachtwesen (administrativ zugewiesen)
-  - 3.3. Liegenschaftenschätzungskommission
-  - 3.4. Kantonale Alpkommission
+  - 3.2. Landwirtschaftskommission (administrativ zugewiesen)
+  - 3.3.–3.4. …
   - 4. Abteilung Grundbuchamt
 - c. Hauptabteilung Soziales
   - 0.1. Zentrale Dienste
