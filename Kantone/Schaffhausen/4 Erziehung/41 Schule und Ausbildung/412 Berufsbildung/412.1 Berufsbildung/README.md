@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [412.100](412.100%20Einf%C3%BChrungsgesetz%20zum%20Berufsbildungsgesetz.md) | Einführungsgesetz zum Berufsbildungsgesetz |  | 2005-01-01 | 2008-01-01 |
-| [412.101](412.101%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Berufsbildungsgesetz.md) | Verordnung zum Einführungsgesetz vom 28. März 1983 zum Berufsbildungsgesetz |  | 2006-02-01 | 2014-05-01 |
+| [412.101](412.101%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Berufsbildungsgesetz.md) | Verordnung zum Einführungsgesetz vom 28. März 1983 zum Berufsbildungsgesetz |  | 2006-02-01 | 2015-01-01 |
 | [412.102](412.102%20Verordnung%20%C3%BCber%20die%20Schul-%20bzw.%20Studiengelder%20und%20die%20Geb%C3%BChren%20im%20Berufsbildungswesen.md) | Verordnung über die Schul- bzw. Studiengelder und die Gebühren im Berufsbildungswesen |  | 2002-01-01 | 2012-08-01 |
 | [412.103](412.103%20Verordnung%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20das%20Schul-%20bzw.%20Studiengeld%E2%80%A6%20%28Schulgeldbeitragsverordnung%29.md) | Verordnung über die Beiträge an das Schul- bzw. Studiengeld für den Besuch ausserkantonaler Schulen und Kurse im Bereich der Berufsbildung | Schulgeldbeitragsverordnung | 1995-08-01 | 2008-01-01 |
 | [412.104](412.104%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6%20%28Berufsfachschulvereinbarung%2C%20BFSV%29.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung | Berufsfachschulvereinbarung, BFSV | 2002-08-01 | 2007-08-28 |
