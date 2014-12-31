@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [141.11](141.11%20B%C3%BCrgerrechtsverordnung%20%28B%C3%BCV%29.md) | Bürgerrechtsverordnung | BüV | 2006-01-01 | 2013-01-01 |
+| [141.11](141.11%20B%C3%BCrgerrechtsverordnung%20%28B%C3%BCV%29.md) | Bürgerrechtsverordnung | BüV | 2006-01-01 | 2015-01-01 |
