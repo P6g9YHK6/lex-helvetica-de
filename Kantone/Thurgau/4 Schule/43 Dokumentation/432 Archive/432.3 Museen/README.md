@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [432.311](432.311%20Verordnung%20%C3%BCber%20die%20kantonalen%20Museen%20%28Museumsverordnung%29.md) | Verordnung über die kantonalen Museen | Museumsverordnung | 1999-01-01 | 1999-01-01 |
+| [432.311](432.311%20Verordnung%20%C3%BCber%20die%20kantonalen%20Museen%20%28Museumsverordnung%29.md) | Verordnung über die kantonalen Museen | Museumsverordnung | 1999-01-01 | 2015-01-01 |
