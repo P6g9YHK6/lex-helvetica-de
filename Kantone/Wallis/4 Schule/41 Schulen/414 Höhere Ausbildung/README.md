@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [414.1](414.1%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Bildungsg%C3%A4nge%20der%20h%C3%B6heren%20Fachschulen%20%28HFSV%29.md) | Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen | HFSV | 2014-01-01 | 2014-01-01 |
+| [414.2](414.2%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20schweizerischen%20Hochschulbereich%20%28Hochschulkonkordat%29.md) | Interkantonale Vereinbarung über den schweizerischen Hochschulbereich | Hochschulkonkordat | 2015-01-01 | 2015-01-01 |
 | [414.3](414.3%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung |  | 1999-03-01 | 2011-12-01 |
 | [414.30](414.30%20Interkantonale%20Fachschulvereinbarung%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung | FSV | 2002-10-21 | 2002-10-21 |
 | [414.300](414.300%20Studienreglement%20f%C3%BCr%20die%20HF-Studieng%C3%A4nge%20%28H%C3%B6here%20Fachschule%29%20f%C3%BCr%20Soziales%E2%80%A6%20%28Reglement%20HF%20Soziales%29.md) | Studienreglement für die HF-Studiengänge (Höhere Fachschule) für Soziales Wallis | Reglement HF Soziales | 2013-09-01 | 2013-09-01 |
