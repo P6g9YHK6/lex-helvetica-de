@@ -3,7 +3,7 @@ canton: "LU"
 nr: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 link: "https://srl.lu.ch/app/de/texts_of_law/37"
-version_date: "2014-07-01"
+version_date: "2015-01-01"
 type: "Verordnung"
 adopted: "2003-05-06"
 in_force_since: "2006-04-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 37 Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen 
 
-## vom 6. Mai 2003* (Stand 1. Juli 2014)
+## vom 6. Mai 2003* (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 24 Absatz 1, 27 und 33 Absatz 2 des Organisationsgesetzes vom 13. März 1995[^vom_6_mai_2003_stand_1_juli_2014-1], auf Antrag der Staatskanzlei,
+gestützt auf die §§ 24 Absatz 1, 27 und 33 Absatz 2 des Organisationsgesetzes vom 13. März 1995[^vom_6_mai_2003_stand_1_januar_2015-1], auf Antrag der Staatskanzlei,
 
 beschliesst:
 
-[^vom_6_mai_2003_stand_1_juli_2014-1]: SRL Nr. 20
+[^vom_6_mai_2003_stand_1_januar_2015-1]: SRL Nr. 20
 
 ## I. Allgemeine Aufgaben
 
@@ -100,22 +100,22 @@ c. Finanzdepartement 1. Departementssekretariat<sup>21</sup>
 
 d. Gesundheits- und Sozialdepartement 1. Departementssekretariat
 
-- 2. Dienststelle Gesundheit
-- 3. Dienststelle Lebensmittelkontrolle und Verbraucherschutz<sup>25</sup> 3<sup>bis</sup> Veterinärdienst<sup>26</sup>
+- 2. Dienststelle Gesundheit und Sport<sup>25</sup>
+- 3. Dienststelle Lebensmittelkontrolle und Verbraucherschutz<sup>26</sup> 3<sup>bis</sup> Veterinärdienst<sup>27</sup>
 - 4. Dienststelle Soziales und Gesellschaft
-- 5. Dienststelle Wirtschaft und Arbeit<sup>27</sup>
+- 5. Dienststelle Wirtschaft und Arbeit<sup>28</sup>
 
-e. Justiz- und Sicherheitsdepartement 1. Departementssekretariat<sup>28</sup>
+e. Justiz- und Sicherheitsdepartement 1. Departementssekretariat<sup>29</sup>
 
-- 2. Dienststelle Gemeinden, Handelsregister und Staatsarchiv<sup>29</sup>
-- 3. …<sup>30</sup>
-- 4. …<sup>31</sup>
-- 5. Luzerner Polizei; Leitung: Polizeikommandant oder -kommandantin<sup>32</sup>
+- 2. Dienststelle Gemeinden, Handelsregister und Staatsarchiv<sup>30</sup>
+- 3. …<sup>31</sup>
+- 4. …<sup>32</sup>
+- 5. Luzerner Polizei; Leitung: Polizeikommandant oder -kommandantin<sup>33</sup>
 - 6. Amt für Migration
 - 7. Strassenverkehrsamt
-- 8. Dienststelle Militär, Zivilschutz und Justizvollzug<sup>33</sup>
+- 8. Dienststelle Militär, Zivilschutz und Justizvollzug<sup>34</sup>
 
-9.–11. …<sup>34</sup>
+9.–11. …[^art_8-1]
 
 <sup>21</sup> <sup>Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 497).</sup>
 
@@ -125,41 +125,41 @@ e. Justiz- und Sicherheitsdepartement 1. Departementssekretariat<sup>28</sup>
 
 <sup>24</sup> <sup>Fassung von Unterabsatz c gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007</sup> (G 2007 33).
 
-<sup>25</sup> <sup>Fassung gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563).</sup>
+<sup>25</sup> <sup>Fassung gemäss Änderung vom 28. Oktober 2014, in Kraft seit dem 1. Januar 2015 (G 2014 369).</sup>
 
-<sup>26</sup> <sup>Eingefügt durch Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563).</sup>
+<sup>26</sup> <sup>Fassung gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563).</sup>
 
-<sup>27</sup> <sup>Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).</sup>
+<sup>27</sup> <sup>Eingefügt durch Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563).</sup>
 
-<sup>28</sup> <sup>Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde</sup> Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt.
+<sup>28</sup> <sup>Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).</sup>
 
-<sup>29</sup> <sup>Fassung gemäss Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286).</sup>
+<sup>29</sup> <sup>Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde</sup> Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt.
 
-<sup>30</sup> <sup>Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde</sup> Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt.
+<sup>30</sup> <sup>Fassung gemäss Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286).</sup>
 
-<sup>31</sup> <sup>Aufgehoben durch Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286).</sup>
+<sup>31</sup> <sup>Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde</sup> Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt.
 
-<sup>32</sup> <sup>Fassung gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).</sup>
+<sup>32</sup> <sup>Aufgehoben durch Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286).</sup>
 
-<sup>33</sup> <sup>Gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde Ziffer 8</sup> neu gefasst und die Ziffern 9–11 wurden aufgehoben.
+<sup>33</sup> <sup>Fassung gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).</sup>
 
-<sup>34</sup> <sup>Gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde Ziffer 8</sup> neu gefasst und die Ziffern 9–11 wurden aufgehoben. Dienstaufsicht:
+<sup>34</sup> <sup>Gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde Ziffer 8</sup> neu gefasst und die Ziffern 9–11 wurden aufgehoben. Dienstaufsicht: 12. …[^art_8-2]
 
-- 12. …[^art_8-1]
-- 13. …[^art_8-2]
-- 14. …[^art_8-3]
-- 15. Staatsanwaltschaft[^art_8-4]
+- 13. …[^art_8-3]
+- 14. …[^art_8-4]
+- 15. Staatsanwaltschaft[^art_8-5]
 
 f. Staatskanzlei administrativ zugeordnet:
 
 - Finanzkontrolle
-- kantonaler Datenschutzbeauftragter oder kantonale Datenschutzbeauftragte[^art_8-5]
+- kantonaler Datenschutzbeauftragter oder kantonale Datenschutzbeauftragte[^art_8-6]
 
-[^art_8-1]: Aufgehoben durch Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286).
-[^art_8-2]: Aufgehoben durch Verordnung über die Gemeindeaufsicht vom 7. April 2014, in Kraft seit dem 1. Juli 2014 (G 2014 181). 
-[^art_8-3]: Aufgehoben durch Änderung vom 9. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 395). 
-[^art_8-4]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
-[^art_8-5]: Fassung gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324).
+[^art_8-1]: Gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde Ziffer 8 neu gefasst und die Ziffern 9–11 wurden aufgehoben. 
+[^art_8-2]: Aufgehoben durch Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286).
+[^art_8-3]: Aufgehoben durch Verordnung über die Gemeindeaufsicht vom 7. April 2014, in Kraft seit dem 1. Juli 2014 (G 2014 181). 
+[^art_8-4]: Aufgehoben durch Änderung vom 9. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 395). 
+[^art_8-5]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
+[^art_8-6]: Fassung gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324).
 
 ## IV. Schlussbestimmungen
 

@@ -4,38 +4,47 @@ nr: "865a"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 short: "Kantonale Zulassungsverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/865a"
-version_date: "2013-07-01"
+version_date: "2015-01-01"
 type: "Verordnung"
 adopted: "2012-05-22"
 in_force_since: "2005-07-04"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 865a Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung 
+# Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung
 
-## vom 22. Mai 2012* (Stand 1. Juli 2013)
+vom 22.05.2012 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 3 Absatz 2m und 5a Absatz 7 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung vom 23. März 1998[^vom_22_mai_2012_stand_1_juli_2013-1], auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf die §§ 3 Absatz 2m und 5a Absatz 7 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung vom 23. März 1998[^preamble-1],
+
+auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_22_mai_2012_stand_1_juli_2013-1]: SRL Nr. 865
+[^preamble-1]: SRL Nr. [865](https://srl.lu.ch/data/865/de)
 
-## I. Revisionsstelle
+## 1 Revisionsstelle
 
 ### § 1 <a id="art-1"></a>
 
-2
+<sup>1</sup> Revisionsstelle im Sinn von Artikel 64a Absatz 3 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^art_1-1] ist die externe Revisionsstelle des Versicherers gemäss Artikel 86 der Verordnung über die Krankenversicherung vom 27. Juni 1995[^art_1-2].
 
-## II. Liste säumiger Prämienzahlerinnen und -zahler
+[^art_1-1]: SR [832.10](https://db.clex.ch/link/Bund/832.10/de)
+[^art_1-2]: SR [832.102](https://db.clex.ch/link/Bund/832.102/de)
 
-### § 2 <a id="art-2"></a>
+## 2 Liste säumiger Prämienzahlerinnen und -zahler
 
-Zugriffsberechtigung
+### § 2 Zugriffsberechtigung <a id="art-2"></a>
 
-<sup>1</sup> Zum Zugriff auf die Liste säumiger Prämienzahlerinnen und -zahler (im Folgenden Liste genannt) sind berechtigt a. die Luzerner Gemeinden, b. die Leistungserbringer gemäss Artikel 35 Absatz 2 KVG, c. die Dienststelle Gesundheit, d. das Amt für Migration,[^art_2-1] e. die Ausgleichskasse Luzern.
+<sup>1</sup> Zum Zugriff auf die Liste säumiger Prämienzahlerinnen und -zahler (im Folgenden Liste genannt) sind berechtigt
+
+- a. die Luzerner Gemeinden,
+- b. die Leistungserbringer gemäss Artikel 35 Absatz 2 KVG,
+- c. die Dienststelle Gesundheit und Sport[^art_2-1],
+- d. das Amt für Migration,
+- e. die Ausgleichskasse Luzern.
 
 <sup>2</sup> Die Zugriffsberechtigung wird nur jenen natürlichen Personen erteilt, die bei den gemäss Absatz 1 berechtigten Benutzerinnen und Benutzern Aufgaben erfüllen, die eine Einsicht in die Liste notwendig machen können. Der Stelle für ausstehende Prämien und Kostenbeteiligungen sind Name, Vorname, Funktion und Adresse dieser Personen am Arbeitsplatz anzugeben. Die Leistungserbringer gemäss Absatz 1b haben zudem ihre Zahlstellennummer mitzuteilen.
 
@@ -43,43 +52,43 @@ Zugriffsberechtigung
 
 <sup>4</sup> Die Stelle für ausstehende Prämien und Kostenbeteiligungen löscht Zugriffsberechtigungen, wenn davon mehr als ein Jahr lang kein Gebrauch gemacht wird.
 
-[^art_2-1]: Eingefügt durch Änderung vom 11. Juni 2013, in Kraft seit dem 1. Juli 2013 (G 2013 275). Der bisherige Absatz 1d wurde neu zu Absatz 1e. 
-[^art_2-2]: SRL Nr. 38
+[^art_2-1]: Gemäss Änderung der SRL Nr. [37](https://srl.lu.ch/data/37/de) vom 28. Oktober 2014, in Kraft seit dem 1. Januar 2015 (G 2014 369), wurde die Bezeichnung «Dienststelle Gesundheit» durch «Dienststelle Gesundheit und Sport» ersetzt.
+[^art_2-2]: SRL Nr. [38](https://srl.lu.ch/data/38/de)
 
-### § 3 <a id="art-3"></a>
-
-Einsichtnahme
+### § 3 Einsichtnahme <a id="art-3"></a>
 
 <sup>1</sup> Die Einsichtnahme in die Liste erfolgt elektronisch im Abrufverfahren mit einem Benutzernamen und einem Passwort.
 
 <sup>2</sup> Bei der Einsichtnahme sind Name, Vorname und Geburtsdatum der versicherten Person oder deren Versichertennummer anzugeben.
 
-### § 4 <a id="art-4"></a>
+### § 4 Protokollierung <a id="art-4"></a>
 
-Protokollierung Sämtliche Einsichtnahmen werden durch die Stelle für ausstehende Prämien und Kostenbeteiligungen elektronisch protokolliert und periodisch kontrolliert.
+<sup>1</sup> Sämtliche Einsichtnahmen werden durch die Stelle für ausstehende Prämien und Kostenbeteiligungen elektronisch protokolliert und periodisch kontrolliert.
 
-### 3
+### § 5 Kostenloser Zugriff <a id="art-5"></a>
 
-#### § 5 <a id="art-5"></a>
+<sup>1</sup> Der Zugriff auf die Liste säumiger Prämienzahlerinnen und -zahler ist kostenlos.
 
-Nr. 856a
+### § 6 Missbrauch <a id="art-6"></a>
 
-#### § 6 <a id="art-6"></a>
+<sup>1</sup> Die Stelle für ausstehende Prämien und Kostenbeteiligungen kann Zugriffsberechtigungen bei Missbrauch entziehen.
 
-Missbrauch Die Stelle für ausstehende Prämien und Kostenbeteiligungen kann Zugriffsberechtigungen bei Missbrauch entziehen.
+### § 7 Notfallbehandlung <a id="art-7"></a>
 
-#### § 7 <a id="art-7"></a>
+<sup>1</sup> Ein Notfall im Sinn von § 5a Absatz 6 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung vom 23. März 1998[^art_7-1] liegt vor, wenn ohne sofortige Behandlung erhebliche gesundheitliche Schäden oder der Tod der versicherten Person zu befürchten sind.
 
-Notfallbehandlung Ein Notfall im Sinn von § 5a Absatz 6 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung vom 23. März 1998[^art_7-1] liegt vor, wenn ohne sofortige Behandlung erhebliche gesundheitliche Schäden oder der Tod der versicherten Person zu befürchten sind.
+[^art_7-1]: SRL Nr. [865](https://srl.lu.ch/data/865/de)
 
-[^art_7-1]: SRL Nr. 865
+## 3 Schlussbestimmungen
 
-## III. Schlussbestimmungen
+### § 8 Aufhebung eines Erlasses <a id="art-8"></a>
 
-### § 8 <a id="art-8"></a>
-
-Aufhebung eines Erlasses Die Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung vom 19. Dezember 2006[^art_8-1] wird aufgehoben.
+<sup>1</sup> Die Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung vom 19. Dezember 2006[^art_8-1] wird aufgehoben.
 
 [^art_8-1]: G 2006 473 (SRL Nr. 865c)
 
-### § 9 <a id="art-9"></a>
+### § 9 Inkrafttreten <a id="art-9"></a>
+
+<sup>1</sup> Die Verordnung tritt am 1. Oktober 2012 in Kraft. Sie ist zu veröffentlichen.
+
+K 2012 1606 | G 2012 125
