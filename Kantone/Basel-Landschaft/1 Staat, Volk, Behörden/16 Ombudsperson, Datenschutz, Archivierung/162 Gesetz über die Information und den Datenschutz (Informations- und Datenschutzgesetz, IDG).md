@@ -4,7 +4,7 @@ nr: "162"
 title: "Gesetz über die Information und den Datenschutz"
 short: "Informations- und Datenschutzgesetz, IDG"
 link: "https://bl.clex.ch/app/de/texts_of_law/162"
-version_date: "2013-01-01"
+version_date: "2015-01-01"
 type: "Gesetz"
 adopted: "2011-02-10"
 in_force_since: "1998-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Informations- und Datenschutzgesetz, IDG)
 
-Vom 10.02.2011 (Stand 01.01.2013)
+Vom 10.02.2011 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -23,8 +23,8 @@ gestützt auf § 63 Absatz 1 sowie § 6 Absatz 2 Buchstabe g und § 56 Absätze 
 
 beschliesst:[^preamble-2]
 
-[^preamble-1]: GS 29.276, SGS 100
-[^preamble-2]: Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 14. April 2011.
+[^preamble-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de/art63)
+[^preamble-2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 14. April 2011.
 
 ## 1 Allgemeine Bestimmungen
 
@@ -32,7 +32,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Dieses Gesetz regelt den Umgang der öffentlichen Organe mit Informationen.
 
-<sup>2</sup> Es bezweckt,
+<sup>2</sup> Es bezweckt:
 
 - a. das Handeln der öffentlichen Organe transparent zu gestalten und damit die freie Meinungsbildung und die Wahrnehmung der demokratischen Rechte zu fördern, soweit nicht überwiegende öffentliche oder private Interessen entgegen stehen, und
 - b. die Grundrechte von Personen zu schützen, über welche die öffentlichen Organe Personendaten bearbeiten.
@@ -362,7 +362,7 @@ beschliesst:[^preamble-2]
 
 <sup>3</sup> Der Landrat übt die Oberaufsicht über die Aufsichtsstelle aus.
 
-<sup>4</sup> Die Aufsichtsstelle ist administrativ der Sicherheitsdirektion zugeordnet.
+<sup>4</sup> Die Aufsichtsstelle ist administrativ der Landeskanzlei zugeordnet.
 
 ### § 37 Leitung, Wahl <a id="art-37"></a>
 
@@ -394,6 +394,8 @@ beschliesst:[^preamble-2]
 <sup>1</sup> Die Aufsichtsstelle kann bei öffentlichen Organen und bei Drittpersonen, die von einem öffentlichen Organ mit dem Bearbeiten von Personendaten beauftragt sind oder von ihm Personendaten erhalten haben, ungeachtet allfälliger Geheimhaltungspflichten, schriftlich oder mündlich Auskunft über Datenbearbeitungen einholen, Einsicht in alle Unterlagen nehmen, Besichtigungen durchführen und sich Bearbeitungen vorführen lassen.
 
 <sup>2</sup> Die öffentlichen Organe und die beauftragten Dritten sind verpflichtet, die Aufsichtsstelle bei der Erfüllung ihrer Aufgaben zu unterstützen. Sie wirken insbesondere an der Feststellung des Sachverhalts mit.
+
+<sup>3</sup> Die Berichte, welche die Aufsichtsstelle im Rahmen der Kontrolltätigkeit erstellt oder erstellen lässt, sind samt den ihnen zugrunde liegenden Materialien nicht öffentlich im Sinne von § 23 Absatz 1.
 
 ### § 42 Aufforderung <a id="art-42"></a>
 
@@ -468,21 +470,21 @@ beschliesst:[^preamble-2]
 - 7. Gemeindegesetz: Das Gesetz vom 28. Mai 1970[^art_50-13] über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...[^art_50-14]
 - 8. Polizeigesetz: Das Polizeigesetz vom 28. November 1996[^art_50-15] wird wie folgt geändert: ...[^art_50-16]
 
-[^art_50-1]: GS 36.685, SGS 107
+[^art_50-1]: GS 36.685, SGS [107](https://bl.clex.ch/data/107/de)
 [^art_50-2]: Vgl. GS 37.1165.
-[^art_50-3]: GS 36.752, SGS 111
+[^art_50-3]: GS 36.752, SGS [111](https://bl.clex.ch/data/111/de)
 [^art_50-4]: Vgl. GS 37.1165.
-[^art_50-5]: GS 32.58, SGS 131
+[^art_50-5]: GS 32.58, SGS [131](https://bl.clex.ch/data/131/de)
 [^art_50-6]: Vgl. GS 37.1165.
-[^art_50-7]: GS 28.436, SGS 140
+[^art_50-7]: GS 28.436, SGS [140](https://bl.clex.ch/data/140/de)
 [^art_50-8]: Vgl. GS 37.1165.
-[^art_50-9]: GS 32.1008, SGS 150
+[^art_50-9]: GS 32.1008, SGS [150](https://bl.clex.ch/data/150/de)
 [^art_50-10]: Vgl. GS 37.1165.
-[^art_50-11]: GS 35.948, SGS 163
+[^art_50-11]: GS 35.948, SGS [163](https://bl.clex.ch/data/163/de)
 [^art_50-12]: Vgl. GS 37.1165.
-[^art_50-13]: GS 24.293, SGS 180
+[^art_50-13]: GS 24.293, SGS [180](https://bl.clex.ch/data/180/de)
 [^art_50-14]: Vgl. GS 37.1165.
-[^art_50-15]: GS 32.778, SGS 700
+[^art_50-15]: GS 32.778, SGS [700](https://bl.clex.ch/data/700/de)
 [^art_50-16]: Vgl. GS 37.1165.
 
 ### § 51 Aufhebung bisherigen Rechts <a id="art-51"></a>
@@ -509,10 +511,13 @@ Fundstelle: GS 37.1165
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/477)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2511)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 10.02.2011 | 01.01.2013 | Erlass | Erstfassung | GS 37.1165 |
+| 18.09.2014 | 01.01.2015 | § 36 Abs. 4 | geändert | GS 2014.120 |
+| 18.09.2014 | 01.01.2015 | § 41 Abs. 3 | eingefügt | GS 2014.120 |
+| 18.09.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.120 |
