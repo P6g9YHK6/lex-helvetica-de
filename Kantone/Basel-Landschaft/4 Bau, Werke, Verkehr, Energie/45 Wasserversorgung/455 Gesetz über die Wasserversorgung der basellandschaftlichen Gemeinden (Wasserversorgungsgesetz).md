@@ -4,7 +4,7 @@ nr: "455"
 title: "Gesetz über die Wasserversorgung der basellandschaftlichen Gemeinden"
 short: "Wasserversorgungsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/455"
-version_date: "2007-01-01"
+version_date: "2015-01-01"
 type: "Gesetz"
 adopted: "1967-04-03"
 in_force_since: "1977-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Wasserversorgungsgesetz)
 
-Vom 03.04.1967 (Stand 01.01.2007)
+Vom 03.04.1967 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -52,7 +52,7 @@ beschliesst als Gesetz:[^preamble-1]
 
 <sup>2</sup> Für die technischen, hygienischen, rechtlichen und finanziellen Belange der Gemeindewasserversorgung haben die Gemeinden den kantonalen Normalien angepasste Reglemente zu erlassen.
 
-<sup>3</sup> Die Gemeinden haben ihre Wasserbeschaffungsprojekte und -anlagen den Plänen des Kantons anzupassen. Zu diesem Zwecke sind die entsprechenden Projekte der Baudirektion zur Genehmigung zu unterbeiten.
+<sup>3</sup> Die Gemeinden haben ihre Wasserbeschaffungsprojekte und -anlagen den Plänen des Kantons anzupassen. Zu diesem Zwecke sind die entsprechenden Projekte der Bau- und Umweltschutzdirektion zur Genehmigung zu unterbreiten.
 
 <sup>4</sup> Die Gemeinden und von ihnen gegründeten Zweckverbände sind verpflichtet, zugunsten regionaler Bedürfnisse und Mangel leidender Gemeinden Wasser, das sie nicht selbst benötigen, gegen angemessene Entschädigungen abzugeben. Kann zwischen einzelnen Gemeinden oder Zweckverbänden keine Einigung erzielt werden, so entscheidet der Regierungsrat.
 
@@ -72,9 +72,9 @@ beschliesst als Gesetz:[^preamble-1]
 
 <sup>1</sup> Die Inhaber von privaten Wasserversorgungen sind verpflichtet, Wasserüberschüsse dem Staat, den Gemeinden oder den von ihnen mit der regionalen Wasserbeschaffung betrauten Organisationen gegen angemessene Entschädigung zur Verfügung zu stellen, sofern es das öffentliche Wohl erfordert.
 
-<sup>2</sup> Projekte und Anlagen von privaten Wasserversorgungen müssen den Plänen des Kantons und der Gemeinden angepasst werden. Zu diesem Zwecke sind die Projekte der Baudirektion und der Gemeinde zur Genehmigung zu unterbreiten.
+<sup>2</sup> Projekte und Anlagen von privaten Wasserversorgungen müssen den Plänen des Kantons und der Gemeinden angepasst werden. Zu diesem Zwecke sind die Projekte der Bau- und Umweltschutzdirektion und der Gemeinde zur Genehmigung zu unterbreiten.
 
-<sup>3</sup> Für die Messung der Wasserstände, des Wasserbezuges und der Wasserabgabe haben die Inhaber der privaten Wasserversorgungen die erforderlichen Einrichtungen auf eigene Kosten einzubauen, zu betreiben und zu unterhalten. Sie haben ihre Messresultate der Baudirektion und der Gemeinde zuzustellen. Die privaten Messeinrichtungen unterstehen der Kontrolle des Kantons.
+<sup>3</sup> Für die Messung der Wasserstände, des Wasserbezuges und der Wasserabgabe haben die Inhaber der privaten Wasserversorgungen die erforderlichen Einrichtungen auf eigene Kosten einzubauen, zu betreiben und zu unterhalten. Sie haben ihre Messresultate der Bau- und Umweltschutzdirektion und der Gemeinde zuzustellen. Die privaten Messeinrichtungen unterstehen der Kontrolle des Kantons.
 
 <sup>4</sup> Die Gemeinden sind berechtigt, die Kosten für die Untersuchung des aus privaten Anlagen geförderten Trinkwasser gemäss § 3 Absatz 6 ganz oder teilweise deren Inhabern in Rechnung zu stellen.
 
@@ -104,7 +104,7 @@ beschliesst als Gesetz:[^preamble-1]
 
 <sup>1</sup> Sofern dieses Gesetz nicht ausdrücklich etwas anderes bestimmt, entscheidet über alle mit dem Vollzug zusammenhängenden Fragen nicht privatrechtlicher Natur die Baudirektion.
 
-<sup>2</sup> Gegen Verfügungen der Bau- und Landwirtschaftsdirektion kann innert 10 Tagen beim Regierungsrat Beschwerde erhoben werden.
+<sup>2</sup> Gegen Verfügungen der Bau- und Umweltschutzdirektion kann innert 10 Tagen beim Regierungsrat Beschwerde erhoben werden.
 
 <sup>3</sup> Vorbehalten bleibt das Gesetz über die Enteignung vom 19. Juni 1950.
 
@@ -114,7 +114,7 @@ beschliesst als Gesetz:[^preamble-1]
 
 <sup>2</sup> Bei fahrlässigen Übertretungen kann eine Busse bis zu 10'000 Fr. ausgesprochen werden.
 
-<sup>3</sup> Die Gerichte sind verpflichtet, in allen Fällen auch die Vernehmlassung der Bau- und Sanitätsdirektion einzuholen und ihnen von ihren Urteilen Kenntnis zu geben.
+<sup>3</sup> Die Gerichte sind verpflichtet, in allen Fällen auch die Vernehmlassung der Bau- und Umweltschutzdirektion sowie der Volkswirtschafts- und Gesundheitsdirektion einzuholen und ihnen von ihren Urteilen Kenntnis zu geben.
 
 ## § 13 Aufhebung früherer Vorschriften <a id="art-13"></a>
 
@@ -132,7 +132,7 @@ Fundstelle: GS 23.434
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/776)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/804)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -144,3 +144,9 @@ Fundstelle: GS 23.434
 | 13.06.1988 | 01.01.1989 | § 11 Abs. 2 | geändert | GS 29.695 |
 | 21.04.2005 | 01.01.2007 | § 12 Abs. 1 | geändert | GS 35.1086 |
 | 21.04.2005 | 01.01.2007 | § 12 Abs. 2 | geändert | GS 35.1086 |
+| 13.02.2014 | 01.01.2015 | § 3 Abs. 3 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 5 Abs. 2 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 5 Abs. 3 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 11 Abs. 2 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 12 Abs. 3 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.067 |
