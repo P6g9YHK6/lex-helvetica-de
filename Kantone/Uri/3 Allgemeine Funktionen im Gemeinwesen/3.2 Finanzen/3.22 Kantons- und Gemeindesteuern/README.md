@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [3.2214](3.2214%20Reglement%20%C3%BCber%20die%20Quellensteuer%20und%20das%20vereinfachte%E2%80%A6%20%28Quellensteuerreglement%2C%20QStR%29.md) | Reglement über die Quellensteuer und das vereinfachte Abrechnungsverfahren | Quellensteuerreglement, QStR | 2001-01-01 | 2014-01-01 |
 | [3.2215](3.2215%20Verordnung%20%C3%BCber%20die%20steueramtliche%20Sch%C3%A4tzung%20der%20Grundst%C3%BCcke%20%28Sch%C3%A4tzungsverordnung%2C%20Sch%C3%A4V%29.md) | Verordnung über die steueramtliche Schätzung der Grundstücke | Schätzungsverordnung, SchäV | 2003-09-01 | 2011-01-01 |
 | [3.2216](3.2216%20Reglement%20%C3%BCber%20die%20vorl%C3%A4ufige%20Anpassung%20des%20kantonalen%20Steuergesetzes%E2%80%A6.md) | Reglement über die vorläufige Anpassung des kantonalen Steuergesetzes an das Steuerharmonisierungsgesetz des Bundes |  | 2013-01-01 | 2014-01-01 |
+| [3.2218](3.2218%20Reglement%20%C3%BCber%20die%20Entsch%C3%A4digung%20und%20die%20Kostenbeteiligung%20der%20Gemeinden%20im%20Steuerwesen%20%28EKoR%29.md) | Reglement über die Entschädigung und die Kostenbeteiligung der Gemeinden im Steuerwesen | EKoR | 2015-01-01 | 2015-01-01 |
