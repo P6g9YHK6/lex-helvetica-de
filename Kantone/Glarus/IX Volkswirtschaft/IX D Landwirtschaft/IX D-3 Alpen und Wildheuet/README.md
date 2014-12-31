@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [IX D/3/1](IX%20D-3-1%20Beschluss%20%C3%BCber%20die%20Bemessung%20des%20h%C3%B6chstzul%C3%A4ssigen%20Pachtzinses%20f%C3%BCr%20Alpen%20%28Pachtzins-Verordnung%29.md) | Beschluss über die Bemessung des höchstzulässigen Pachtzinses für Alpen | Pachtzins-Verordnung | 2002-01-01 | 2002-01-01 |
+| [IX D/3/1](IX%20D-3-1%20Verordnung%20%C3%BCber%20die%20Bemessung%20des%20h%C3%B6chstzul%C3%A4ssigen%20Pachtzinszuschlags%E2%80%A6%20%28Pachtzins-Verordnung%29.md) | Verordnung über die Bemessung des höchstzulässigen Pachtzinszuschlags für Sömmerungsbetriebe | Pachtzins-Verordnung | 2002-01-01 | 2015-01-01 ([GL SBE 2015 28](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/181/pdf_file)) |
