@@ -4,7 +4,7 @@ nr: "243"
 title: "Notariatsgebührenverordnung"
 short: "NotGebV"
 link: "https://www.lexfind.ch/fe/de/tol/23069"
-version_date: "2013-03-01"
+version_date: "2015-01-01"
 type: "Verordnung"
 in_force_since: "2003-07-01"
 source_format: "pdf"
@@ -210,6 +210,8 @@ Rechtskräftige Rechnungen über die Notariats- und Grundbuchgebühren sowie den
 
 ## Ansatz/Fr.
 
+## 712
+
 ## Ansatz/Fr.
 
 ## Ansatz/Fr.
@@ -242,12 +244,14 @@ Enthält ein zu beurkundendes Rechtsgeschäft weitere damit im Zusammenhang steh
 
 1.1.2.2 Abtretung an öffentliches Strassengebiet 2.2.3.2 pro Abtretungsobjekt 50
 
+1.1.3<sup>11</sup> Steuerbefreite Eigentumsänderung bei 2.2.9 Vermögensübertragungen und Sacheinlagen pro Stunde 120 Ansatz/Fr.
+
 #### 1.2 Grundpfandrechte
 
 | 1.2.1 | Errichtung und Erhöhung | 2.3.1 |
 |---|---|---|
 
-von der Pfandsumme oder vom Erhöhungsbetrag 1‰ mindestens 100 Ansatz/Fr.
+von der Pfandsumme oder vom Erhöhungsbetrag 1‰ mindestens 100
 
 | 1.2.2 | Errichtung und Erhöhung von Pfandrechten | 2.3.2 |
 |---|---|---|
@@ -278,6 +282,8 @@ zinsfusses sofern nicht gleichzeitig Gebühren nach den Ziff. 1.2.1, 1.2.2 oder 
 |---|---|---|
 | pro aufgeteiltes Grundstück mindestens | 1000 |
 
+Ansatz/Fr.
+
 #### 1.4 Einräumung und Änderung anderer dinglicher oder persönlicher Rechte
 
 | 1.4.1 | Dienstbarkeiten und Grundlasten | 2.1, 2.4 |
@@ -285,7 +291,7 @@ zinsfusses sofern nicht gleichzeitig Gebühren nach den Ziff. 1.2.1, 1.2.2 oder 
 
 1.4.1.1 Begründung und Ausdehnung –  vom Wert der Gegenleistung (bei wiederkehrenden Leistungen höchstens vom 20-fachen Wert der Jahresleistung) 1‰ mindestens 150 –  beim Fehlen einer Gegenleistung 150–1000
 
-1.4.1.2 Änderung 150–1000 Ansatz/Fr.
+1.4.1.2 Änderung 150–1000
 
 1.4.2 Aufhebung und Änderung privatrechtlicher Eigentumsbeschränkungen
 
@@ -341,10 +347,7 @@ der Aufnahme eines Baurechts oder der Löschung eines aufgenommenen Baurechts vo
 
 2.2.8 Umwandlung eines Gesamthandverhältnisses in ein anderes ohne Veränderung im Personenbestand (Erbengemeinschaft, einfache Gesellschaft, Kollektivgesellschaft, Kommanditgesellschaft, Gütergemeinschaft) pro Grundstück 50 im Rahmen von 100–300
 
-| 2.2.9 | Steuerbefreite Eigentumsänderung durch Fusion, | 1.1.1 |
-|---|---|---|
-
-Spaltung, Vermögensübertragung oder Sacheinlage, oder infolge entsprechender Tatbestände nach öffentlichem Recht pro Grundstück –  bis fünf Grundstücke 250 –  jedes weitere Grundstück 100 mindestens 500
+2.2.9<sup>12</sup> Steuerbefreite Eigentumsänderung durch Fusion, 1.1.3, Spaltung, Vermögensübertragung oder Sach- 4.4.3.2 einlage oder infolge entsprechender Tatbestände nach öffentlichem Recht pro Grundstück –  bis fünf Grundstücke 250 –  jedes weitere Grundstück 100 mindestens 500
 
 2.2.10 Eigentumsänderung durch Zusammenschluss oder Bildung von Gemeinden pro Grundstück 50 höchstens 1000 Ansatz/Fr.
 
@@ -485,9 +488,9 @@ vom Inventarwert aller Aktiven, pro angefangenen oder ganzen Monat –  durch 
 
 3.3.2 unter Mitwirkung von Dritten –  vom erzielten oder erzielbaren Miet- oder Pachtzins 1% –  bei Beträgen über Fr. 200000 pro Jahr und Gebäude 0,5–1% auf das Jahr gerechnet mindestens 2000
 
-#### 3.4 Verwertungen
+#### 3.4<sup>12</sup> Verwertungen
 
-von den Bruttoerlösen –  der Grundstücke 1‰ –  der Fahrhabe 1% mindestens 50 –  der Wertschriften 1‰ –  der Guthaben und sonstigen Ansprüche 0,5‰ pro Inventarposition mindestens 20 Erfordert die Verwertung, gemessen am Erlös, erhebliche Umtriebe, wird die Hälfte des Zeitaufwands zusätzlich verrechnet.
+von den Bruttoerlösen –  der Grundstücke 1‰ –  der Fahrhabe 1% mindestens 50 –  der Wertschriften 1‰ –  der Guthaben und sonstigen Ansprüche 0,5% pro Inventarposition mindestens 20 Erfordert die Verwertung, gemessen am Erlös, erhebliche Umtriebe, wird die Hälfte des Zeitaufwands zusätzlich verrechnet.
 
 #### 3.5 Besondere Entschädigung in Fällen, die durch die Ziff. 3.1–3.4 nicht erfassbar sind
 
@@ -508,6 +511,8 @@ Stiftung –  bei Grundstücken, vom Verkehrswert 1‰ –  vom übrigen Ver
 | 4.2.2 | Inventar mit Urkunde über die Vermögenswerte |
 
 der Ehegatten bzw. der eingetragenen Partnerinnen oder Partner 150–1000
+
+4.2.3<sup>11</sup> Vorsorgeauftrag (Beratung, Errichtung, Widerruf) pro Stunde 180
 
 #### 4.3 Erbrecht
 
@@ -569,9 +574,9 @@ die nicht unter § 3 fallen
 
 die nicht unter § 3 fällt pro Stunde 180
 
-### 7 Mündliche Auskunft
+## Mündliche Auskunft
 
-die nicht unter § 3 fällt und für die nicht eine Gebühr nach Ziff. 4.3.1 (Testamentsentwurf) erhoben wird, samt den dafür nötigen Nachschlagungen die erste halbe Stunde ist unentgeltlich für jede weitere Stunde 90
+die nicht unter § 3 fällt und für die nicht eine Gebühr nach Ziff. 4.3.1 (Testamentsentwurf) oder Ziff. 4.2.3 (Vorsorgeauftrag) erhoben wird, samt den dafür nötigen Nachschlagungen die erste halbe Stunde ist unentgeltlich für jede weitere Stunde 90
 
 ### 8 Urkundsausfertigungen und -kopien
 
