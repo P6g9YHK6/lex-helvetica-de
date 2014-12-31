@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -12,4 +12,3 @@
 | [831.300](831.300%20Gesetz%20%C3%BCber%20Erg%C3%A4nzungsleistungen%20zur%20Alters%E2%80%A6%20%28Erg%C3%A4nzungsleistungsgesetz%20Aargau%2C%20ELG-AG%29.md) | Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung im Kanton Aargau | Ergänzungsleistungsgesetz Aargau, ELG-AG | 2008-01-01 | 2013-01-01 ([AG 2016/7-13](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1005/pdf_file)) |
 | [831.315](831.315%20Verordnung%20%C3%BCber%20die%20Verg%C3%BCtung%20von%20Krankheits-%20und%20Behinderungskosten%20bei%E2%80%A6%20%28ELKV-AG%29.md) | Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen | ELKV-AG | 2011-01-01 | 2012-09-01 ([AG 2012/5-12](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/406/pdf_file)) |
 | [831.917](831.917%20Organisationsreglement%20der%20SVA%20Aargau.md) | Organisationsreglement der SVA Aargau |  | 2013-06-04 | 2014-06-01 |
-| [831.971](831.971%20Anstellungsreglement%20f%C3%BCr%20die%20Angestellten%20der%20SVA%20Aargau.md) | Anstellungsreglement für die Angestellten der SVA Aargau |  | 1998-10-30 | 2009-07-01 |
