@@ -1,25 +1,25 @@
 ---
 canton: "GL"
 nr: "VI C/1/3"
-title: "Beschluss über die Pauschalierung von Berufsauslagen bei unselbstständiger Erwerbstätigkeit und Gewinnungskosten bei Nebenerwerbstätigkeit"
+title: "Verordnung über die Pauschalierung von Berufsauslagen bei unselbstständiger Erwerbstätigkeit und Gewinnungskosten bei Nebenerwerbstätigkeit"
 short: "Berufskostenverordnung, BKV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-C.1.3"
-version_date: "2001-01-01"
+version_date: "2015-01-01"
 type: "Verordnung"
 adopted: "2000-11-21"
 in_force_since: "2001-01-01"
 source_format: "lexwork"
 ---
 
-# Beschluss über die Pauschalierung von Berufsauslagen bei unselbstständiger Erwerbstätigkeit und Gewinnungskosten bei Nebenerwerbstätigkeit
+# Verordnung über die Pauschalierung von Berufsauslagen bei unselbstständiger Erwerbstätigkeit und Gewinnungskosten bei Nebenerwerbstätigkeit
 
-Vom 21.11.2000 (Stand 01.01.2001)
+Vom 21.11.2000 (Stand 01.01.2015)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 26 Steuergesetz (StG) vom 7. Mai 2000,[^preamble-1]
+gestützt auf Artikel 26 Steuergesetz (StG) vom 7. Mai 2000[^preamble-1],
 
-beschliesst:
+verordnet:
 
 [^preamble-1]: GS [VI C/1/1](https://gesetze.gl.ch/data/VI-C.1.1/de)
 
@@ -35,11 +35,9 @@ beschliesst:
 
 ## Art. 3 Festlegung der Pauschalansätze <a id="art-3"></a>
 
-<sup>1</sup> Der Regierungsrat setzt die Pauschalansätze (Art. 4 Abs. 3, 5 Abs. 1 und 2, 6 Abs. 1, 8 Abs. 2 sowie 9) für jedes Bemessungsjahr fest und gibt sie in einem Anhang zu diesem Beschluss bekannt.[^art_3-1]
+<sup>1</sup> Der Regierungsrat setzt die Pauschalansätze (Art. 4 Abs. 3, 5 Abs. 1 und 2, 6 Abs. 1, 8 Abs. 2 sowie 9) fest und gibt sie in einem Anhang zu dieser Verordnung bekannt.
 
 <sup>2</sup> Wird anstelle einer Pauschale nach den Artikeln 4 Absatz 3, 6 Absatz 1 und 9 der Nachweis höherer Kosten angetreten, so sind die gesamten tatsächlichen Auslagen und deren berufliche Notwendigkeit nachzuweisen.
-
-[^art_3-1]: Der für das Folgejahr geltende Anhang wird jeweils Ende Jahr im Amtsblatt veröffentlicht.
 
 ## Art. 4 Fahrkosten <a id="art-4"></a>
 
@@ -96,6 +94,37 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung tritt auf den 1. Januar 2001 in Kraft.
 
+## A1. Anhang
+
+### Art. A1-1 Fahrkosten privater Fahrzeuge
+
+<sup>1</sup> Die Pauschalansätze für die Fahrkosten privater Fahrzeuge (Art. 4 Abs. 3) betragen:
+
+| Kategorie | Berechnungseinheit | Pauschale |
+|---|---|---|
+| Fahrräder, Motorfahrräder, Motorräder mit gelbem Kontrollschild | im Jahr | 700 Fr. |
+| Motorräder mit weissem Kontrollschild | pro Fahrkilometer | 0.40 Fr. |
+| Autos | pro Fahrkilometer | 0.70 Fr. |
+
+### Art. A1-2 Mehrkosten für Verpflegung
+
+<sup>1</sup> Die Pauschalansätze für die Mehrkosten für Verpflegung (Art. 5 Abs. 1 und 2) betragen:
+
+| Kategorie | Abzug | pro Hauptmahlzeit bzw. Tag | im Jahr |
+|---|---|---|---|
+| Bei auswärtiger Verpflegung bzw. Schicht- oder Nachtarbeit | Voller Abzug | 15.00 Fr. | 3200 Fr. |
+| Bei auswärtiger Verpflegung bzw. Schicht- oder Nachtarbeit | Halber Abzug | 7.50 Fr. | 1600 Fr. |
+| Bei auswärtigem Wochenaufenthalt | Voller Abzug | 30.00 Fr. | 6400 Fr. |
+| Bei auswärtigem Wochenaufenthalt | Gekürzter Abzug | 22.50 Fr. | 4800 Fr. |
+
+### Art. A1-3 Übrige Berufskosten
+
+<sup>1</sup> Die Pauschale für die übrigen Berufskosten (Art. 6 Abs. 1) beträgt 3 Prozent des Nettolohnes, mindestens jedoch 2000 und höchstens 4000 Franken im Jahr.
+
+### Art. A1-4 Gelegentlicher Nebenerwerb
+
+<sup>1</sup> Der Pauschalabzug für die mit gelegentlicher Nebenerwerbstätigkeit verbundenen Berufskosten (Art. 9) beträgt 20 Prozent der Nettoeinkünfte, mindestens jedoch 800 und höchstens 2400 Franken im Jahr.
+
 \-
 
 ## Änderungstabelle - Nach Beschluss
@@ -103,3 +132,12 @@ beschliesst:
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 21.11.2000 | 01.01.2001 | Erlass | Erstfassung | - |
+| 22.04.2014 | 01.01.2015 | Erlasstitel | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.01.2015 | Ingress | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.01.2015 | Art. 3 Abs. 1 | geändert | SBE 2014 23 |
+| 25.11.2014 | 01.01.2015 | Art. 3 Abs. 1 | geändert | SBE 2014 66 |
+| 25.11.2014 | 01.01.2015 | Titel A1. | eingefügt | SBE 2014 66 |
+| 25.11.2014 | 01.01.2015 | Art. A1-1 | eingefügt | SBE 2014 66 |
+| 25.11.2014 | 01.01.2015 | Art. A1-2 | eingefügt | SBE 2014 66 |
+| 25.11.2014 | 01.01.2015 | Art. A1-3 | eingefügt | SBE 2014 66 |
+| 25.11.2014 | 01.01.2015 | Art. A1-4 | eingefügt | SBE 2014 66 |
