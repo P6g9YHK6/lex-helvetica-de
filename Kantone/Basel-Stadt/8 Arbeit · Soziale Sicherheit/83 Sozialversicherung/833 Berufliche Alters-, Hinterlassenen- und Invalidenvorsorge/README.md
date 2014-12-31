@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [833.100](833.100%20Vertrag%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Basel-Landschaft%E2%80%A6%20%28BVG-%20und%20Stiftungsaufsichtsvertrag%29.md) | Vertrag zwischen den Kantonen Basel-Stadt und Basel-Landschaft über die BVG- und Stiftungsaufsicht beider Basel | BVG- und Stiftungsaufsichtsvertrag | 2005-03-01 | 2012-01-01 |
-| [833.110](833.110%20Ordnung%20%C3%BCber%20die%20berufliche%20Vorsorge.md) | Ordnung über die berufliche Vorsorge |  | 2012-01-01 | 2012-01-01 |
+| [833.110](833.110%20Ordnung%20%C3%BCber%20die%20berufliche%20Vorsorge.md) | Ordnung über die berufliche Vorsorge |  | 2012-01-01 | 2015-01-01 |
