@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [173.32](173.32%20Bundesgesetz%20%C3%BCber%20das%20Bundesverwaltungsgericht%20%28Verwaltungsgerichtsgesetz%2C%20VGG%29.md) | Bundesgesetz vom 17. Juni 2005 über das Bundesverwaltungsgericht (Verwaltungsgerichtsgesetz, VGG) | VGG | 2007-01-01 | 2013-07-01 ([AS 2013 1603](https://fedlex.data.admin.ch/eli/oc/2013/375)) |
+| [173.32](173.32%20Bundesgesetz%20%C3%BCber%20das%20Bundesverwaltungsgericht%20%28Verwaltungsgerichtsgesetz%2C%20VGG%29.md) | Bundesgesetz vom 17. Juni 2005 über das Bundesverwaltungsgericht (Verwaltungsgerichtsgesetz, VGG) | VGG | 2007-01-01 | 2015-01-01 ([AS 2014 4073](https://fedlex.data.admin.ch/eli/oc/2014/685)) |
 | [173.320.1](173.320.1%20Gesch%C3%A4ftsreglement%20f%C3%BCr%20das%20Bundesverwaltungsgericht%20%28VGR%29.md) | Geschäftsreglement vom 17. April 2008 für das Bundesverwaltungsgericht (VGR) | VGR | 2008-06-01 | 2014-04-01 ([AS 2014 695](https://fedlex.data.admin.ch/eli/oc/2014/145)) |
 | [173.320.11](173.320.11%20Reglement%20%C3%BCber%20die%20Schlichtungsstelle%20des%20Bundesverwaltungsgerichts.md) | Reglement vom 6. August 2007 über die Schlichtungsstelle des Bundesverwaltungsgerichts |  | 2007-01-01 | 2013-01-01 ([AS 2012 5799](https://fedlex.data.admin.ch/eli/oc/2012/675)) |
 | [173.320.2](173.320.2%20Reglement%20%C3%BCber%20die%20Kosten%20und%20Entsch%C3%A4digungen%20vor%20dem%20Bundesverwaltungsgericht%20%28VGKE%29.md) | Reglement vom 21. Februar 2008 über die Kosten und Entschädigungen vor dem Bundesverwaltungsgericht (VGKE) | VGKE | 2008-06-01 | 2010-04-01 ([AS 2010 945](https://fedlex.data.admin.ch/eli/oc/2010/150)) |
