@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [446.1](446.1%20Gesetz%20%C3%BCber%20den%20Steuerausgleich%20unter%20den%20katholischen%20Kirchgemeinden%20des%20Kantons%20Zug.md) | Gesetz über den Steuerausgleich unter den katholischen Kirchgemeinden des Kantons Zug |  | 2005-01-01 | 2005-01-01 ([ZG 28/1](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2/pdf_file)) |
-| [446.21](446.21%20Reglement%20%C3%BCber%20den%20Steuerausgleich%20unter%20den%20katholischen%20Kirchgemeinden%20des%20Kantons%20Zug.md) | Reglement über den Steuerausgleich unter den katholischen Kirchgemeinden des Kantons Zug |  | 2003-08-12 | 2013-01-01 ([ZG 31/159](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/701/pdf_file)) |
+| [446.21](446.21%20Reglement%20%C3%BCber%20den%20Steuerausgleich%20unter%20den%20katholischen%20Kirchgemeinden%20des%20Kantons%20Zug.md) | Reglement über den Steuerausgleich unter den katholischen Kirchgemeinden des Kantons Zug |  | 2003-08-12 | 2015-01-01 ([ZG 2015/024](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2369/pdf_file)) |
