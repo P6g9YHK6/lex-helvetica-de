@@ -4,7 +4,7 @@ nr: "180"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 short: "Gemeindegesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/180"
-version_date: "2014-01-01"
+version_date: "2015-01-01"
 type: "Gesetz"
 adopted: "1970-05-28"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gemeindegesetz)
 
-Vom 28.05.1970 (Stand 01.01.2014)
+Vom 28.05.1970 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -560,7 +560,7 @@ beschliesst:[^preamble-2]
 <sup>1</sup> Der Einwohnergemeinde kommen im eigenen Wirkungskreis insbesondere die folgenden Aufgaben zu:
 
 - 1. Sie dient der allgemeinen Wohlfahrt.
-- 2. Sie handhabt die Gemeindepolizei.
+- 2. Sie wahrt die öffentliche Ordnung auf dem gesamten Gemeindegebiet, ausgenommen Nationalstrassen und Hochleistungsstrassen.
 - 3. Sie gibt sich im Rahmen der Gesetzgebung die zweckdienliche Organisation und bestellt die Behörden, die Kontroll- und die Hilfsorgane.
 - 4. Sie führt einen auf die Dauer ausgeglichenen Finanzhaushalt.
 
@@ -580,39 +580,59 @@ beschliesst:[^preamble-2]
 - 6. die Wasserversorgung
 - 7. die Abwasserbeseitigung.
 
-#### § 42 Gemeindepolizei <a id="art-42"></a>
+#### § 42 Öffentliche Ordnung, Ordnungsbussen und Gemeindepolizei <a id="art-42"></a>
 
-<sup>1</sup> Unter Vorbehalt des Bundesrechts und des kantonalen Rechts umfasst die Gemeindepolizei namentlich die folgenden Zweige:
+<sup>1</sup> Die Gemeinden stellen die öffentliche Ordnung nach Massgabe von § 44 sicher.
 
-- 1. die Ordnungs- und Sittenpolizei;
-- 2. die Gesundheitspolizei;
-- 3. die Feuerpolizei;
-- 4. die Flurpolizei;
-- 5. die Sicherheitspolizei, wenn Leben und Eigentum durch Naturgewalten oder durch mangelhaft unterhaltene Bauten und Einrichtungen bedroht werden;
-- 6. die Gewerbepolizei.
+- 1. …
+- 2. …
+- 3. …
+- 4. …
+- 5. …
+- 6. …
 
-<sup>2</sup> Der Gemeindepolizei obliegen ferner die Aufgaben, die ihr durch die Gesetzgebung zugewiesen sind.
+<sup>2</sup> Die Gemeinden können nach Massgabe des Polizeigesetzes[^art_42-1] Übertretungen von Strassenverkehrsvorschriften im Ordnungsbussenverfahren ahnden.
 
-#### § 43 Verhältnis zur Kantonspolizei <a id="art-43"></a>
+<sup>3</sup> Die Gemeinden können nach Massgabe des Polizeigesetzes eine Gemeindepolizei führen.
 
-<sup>1</sup> Kantonspolizei und Gemeindepolizei unterstützen sich gegenseitig.
+[^art_42-1]: GS 32.778, SGS [700](https://bl.clex.ch/data/700/de)
 
-<sup>2</sup> Die Verhinderung, Bekämpfung und Verfolgung von Verbrechen und Vergehen ist in erster Linie Sache der Kantonspolizei.
+#### § 43 … <a id="art-43"></a>
 
-#### § 44 Aufgaben der einzelnen Zweige der Gemeindepolizei <a id="art-44"></a>
+#### § 44 Öffentliche Ordnung <a id="art-44"></a>
 
-<sup>1</sup> Die Ordnungs- und Sittenpolizei bezweckt die Verhinderung, Beseitigung und Ahndung ordnungs- und sittenwidriger Zustände und Verhaltensweisen, sofern die Öffentlichkeit davon in Mitleidenschaft gezogen wird. Insbesondere obliegen ihr
+<sup>1</sup> Die Gemeinde schützt die Einwohnerinnen und Einwohner vor Personen, die unangemessen lärmen, sich anstössig benehmen, Unfug treiben, streiten oder in anderer Weise die öffentliche Ordnung stören.
 
-- 1. der Schutz der Bevölkerung vor Unfug, Lärm und anderen nachteiligen Einwirkungen
-- 2. das Einschreiten gegen anstössiges, die gute Sitte verletzendes Benehmen
-- 3. der Schutz der öffentlichen Einrichtungen (Wege, Strassen, Anlagen, Gebäude usw.) vor Beeinträchtigungen irgendwelcher Art und vor ordnungswidrigem Gebrauch
-- 4. der Ordnungsdienst bei öffentlichen Anlässen.
+- 1. …
+- 2. …
+- 3. …
+- 4. …
 
-<sup>2</sup> Die Ordnungs- und Sittenpolizei schreitet ferner ein bei Familien-, Nachbar-und Wirtschaftsstreitigkeiten, wenn dadurch Unbeteiligte gestört werden oder wenn Gefahr besteht, dass die Beteiligten tätlich werden oder in eine unzumutbare Lage geraten.
+<sup>2</sup> Sie kann zur Wahrung der öffentlichen Ordnung (Absatz 1) sowie zur Verhinderung von Straftaten und zur Beweismittelsicherung für die Strafverfolgungsbehörden:
 
-<sup>3</sup> Für die Handhabung der Gesundheits- und der Feuerpolizei sind die Bestimmungen der einschlägigen Gesetze und Verordnungen massgebend.
+- a. einen Patrouillendienst mit den Kompetenzen gemäss den Absätzen 3 und 4 betreiben,
+- b. den öffentlichen Raum nach Massgabe der Polizeigesetzgebung mit Videokameras überwachen.
 
-<sup>4</sup> Der Flurpolizei obliegen die Bekämpfung des Feld- und Gartenfrevels sowie die Anordnung und gegebenenfalls die Durchführung von Massnahmen zur Bekämpfung pflanzlicher und tierischer Schädlinge im Kulturland.
+<sup>3</sup> Die Personen, die mit der Wahrung der öffentlichen Ordnung betraut sind,
+
+- a. fordern auf, ermahnen, vermitteln, schlichten und regeln;
+- b. sind befugt, Privatgrundstücke zu betreten;
+- c. sind befugt, die Bekanntgabe der Identität störender Personen zu verlangen und im Weigerungsfalle die Straffolgen von Artikel 292 des Strafgesetzbuches[^art_44-1] anzudrohen;
+- d. können gegen störende Personen, deren Verhalten als strafbar erscheint, Strafanzeige bei der kantonalen Strafverfolgungsbehörde oder beim Gemeinderat einreichen;
+- e. können uniformiert werden; die Uniform muss sich deutlich von derjenigen der Polizei Basel-Landschaft unterscheiden;
+- f. können aus den in § 41 Absatz 1 Buchstaben a und b Polizeigesetz[^art_44-2] umschriebenen Gründen zum Selbst- und Drittschutz mit folgenden Waffen und Geräten ausgestattet werden:
+  - 1. Schlagstöcke (Artikel 4 Absatz 1 Buchstabe d Waffengesetz[^art_44-3]);
+  - 2. Geräte, die nicht unter das Waffengesetz fallen (Pfefferspray usw.).
+
+<sup>4</sup> Besteht eine Gemeindepolizei, so verfügt diese für die Wahrung der öffentlichen Ordnung über die gemeindepolizeilichen Mittel und Kompetenzen gemäss Polizeigesetz .
+
+<sup>5</sup> Die Gemeinde wählt den Behördenbegriff frei, jedoch ohne den Wortbestandteil «Polizei».
+
+<sup>6</sup> Für den Leistungseinkauf beim Kanton gilt § 4a des Polizeigesetzes.
+
+[^art_44-1]: SR 311.0
+[^art_44-2]: GS 32.778, SGS [700](https://bl.clex.ch/data/700/de)
+[^art_44-3]: SR 514.54
 
 #### § 45 Gemeindeordnung <a id="art-45"></a>
 
@@ -630,16 +650,24 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Die Reglemente enthalten alle grundlegenden und wichtigen Bestimmungen.
 
-#### § 46a Bussen <a id="art-46a"></a>
+#### § 46a Bussen und Ersatzfreiheitsstrafen sowie gemeinnützige Arbeit <a id="art-46a"></a>
 
-<sup>1</sup> Die Reglemente und Verordnungen können Übertretungen ihrer Vorschriften unter Strafe stellen. Darin können folgende Bussenhöhen angedroht werden:
+<sup>1</sup> Reglemente können für Übertretungen ihrer Vorschriften folgende Strafen vorsehen:
 
-- a. in Reglementen bis 5'000 Fr.,
-- b. in Verordnungen bis 2'500 Fr.
+- a. Bussen bis maximal 5'000 Franken;
+- b. Ersatzfreiheitsstrafen von maximal 50 Tagen für den Fall der Nichtbezahlung der Busse;
+- c. gemeinnützige Arbeit bis 200 Stunden anstelle der ausgesprochenen Busse, sofern der oder die Betroffene zustimmt.
 
-<sup>2</sup> Die Höhe der gestützt auf dieses Gesetz ausgesprochenen Ordnungsbussen beträgt höchstens 1'000 Fr.
+<sup>2</sup> Bei Übertretungen durch Jugendliche sind die Artikel 21-24 Jugendstrafgesetz[^art_46a-1] sinngemäss anwendbar, wobei
 
-<sup>3</sup> Für Strafen gegen Jugendliche sind die Art. 21 - 24 JStG sinngemäss anwendbar. Die maximale Bussenhöhe beträgt 1'000 Fr.
+- a. die maximale Bussenhöhe 500 Franken und
+- b. die maximale,persönliche Leistung 5 Tage beträgt.
+
+<sup>3</sup> Die Höhe der gestützt auf dieses Gesetz ausgesprochenen Ordnungsbussen beträgt maximal 1'000 Franken; die Bestimmungen über die Ersatzfreiheitsstrafe und die gemeinnützige Arbeit finden keine Anwendung.
+
+<sup>4</sup> Bei der Bemessung der Strafen und der Umrechnung von Bussen in Ersatzfreiheitsstrafen oder in gemeinnützige Arbeit sind die persönlichen und wirtschaftlichen Verhältnisse sowie das Verschulden zu berücksichtigen; in der Regel entsprechen 100 Franken Busse 1 Tag Ersatzfreiheitsstrafe oder 4 Stunden gemeinnütziger Arbeit.
+
+[^art_46a-1]: SR 311.1
 
 #### § 46b Publikation der Gemeindeerlasse <a id="art-46b"></a>
 
@@ -963,16 +991,12 @@ beschliesst:[^preamble-2]
 <sup>1</sup> Als vollziehender Behörde obliegen dem Gemeinderat insbesondere
 
 - 1. der Vollzug der Gemeindereglemente und der Gemeindeversammlungsbeschlüsse
-- 2. die Handhabung der Gemeindepolizei
+- 2. die Handhabung der öffentlichen Ordnung auf dem gesamten Gemeindegebiet, ausgenommen Nationalstrassen und Hochleistungsstrassen,
 - 3. die Aufsicht über das gesamte Gemeindepersonal.
 
 <sup>2</sup> Im übertragenen Wirkungskreis vollzieht der Gemeinderat die eidgenössischen und die kantonalen Erlasse, soweit deren Vollzug den Einwohnergemeinden übertragen ist.
 
-###### § 73 Handhabung der Gemeindepolizei <a id="art-73"></a>
-
-<sup>1</sup> Der Gemeinderat und die einzelnen Gemeinderatsmitglieder können, wenn Gefahr droht, bei der Erfüllung gemeindepolizeilicher Aufgaben die Hilfe von Privatpersonen in Anspruch nehmen.
-
-<sup>2</sup> Werden durch ortspolizeiliche Massnahmen Eingriffe in das Privateigentum nötig oder wird die Hilfe von Privatpersonen in Anspruch genommen, so ist die Gemeinde entschädigungspflichtig. Wird jedoch die in Anspruch genommene Person nur in einem zumutbaren geringfügigen Masse belastet, so kann der Gemeinderat von der Ausrichtung einer Entschädigung absehen.
+###### § 73 … <a id="art-73"></a>
 
 ###### § 74 … <a id="art-74"></a>
 
@@ -1010,19 +1034,23 @@ beschliesst:[^preamble-2]
 
 ###### § 81 Strafverfahren vor dem Gemeinderat <a id="art-81"></a>
 
-<sup>1</sup> Bevor eine Busse ausgesprochen wird, ist der oder die Verzeigte anzuhören. Diese Bestimmung gilt nicht für Ordnungsbussen.
+<sup>1</sup> Bevor eine Strafe gemäss § 46a ausgesprochen wird, ist der oder die Verzeigte anzuhören. Diese Bestimmung gilt nicht für Ordnungsbussen nach diesem Gesetz.
 
-<sup>2</sup> Erscheint der oder die Verzeigte auf Vorladung hin unentschuldigt nicht, so kann die Busse ohne Anhörung ausgesprochen werden.
+<sup>2</sup> Erscheint der oder die Verzeigte auf Vorladung hin unentschuldigt nicht, kann die Strafe ohne Anhörung ausgesprochen werden.
 
-<sup>3</sup> Die Busse wird in der Regel vom oder von der Vorsitzenden an der Sitzung mündlich eröffnet. Abwesenden wird die schriftliche Bussenverfügung entweder durch einen oder eine Gemeindeangestellte oder durch eingeschriebenen Brief zugestellt. In jedem Falle ist eine Rechtsmittelbelehrung erforderlich.
+<sup>3</sup> Die Strafe wird in der Regel vom oder von der Vorsitzenden an der Sitzung mündlich eröffnet. Abwesenden wird der schriftliche Strafbefehl entweder durch einen Gemeindeangestellten oder eine Gemeindeangestellte oder durch eingeschriebenen Brief zugestellt. In jedem Falle ist eine Rechtsmittelbelehrung erforderlich.
 
-<sup>3<sup>bis</sup></sup> Mit Zustimmung des oder der Verzeigten kann die Busse in gemeinnützige Arbeit umgewandelt werden, wobei 100 Franken Busse 4 Stunden gemeinnütziger Arbeit entsprechen.
+<sup>3<sup>bis</sup></sup> …
 
 <sup>4</sup> Durch Reglement kann vorgesehen werden, dass anstelle des Gemeinderates ein Ausschuss von mindestens 2 Behördemitgliedern zusammen mit einem Protokollführer oder einer Protokollführerin die Einvernahme des oder der Verzeigten durchführt und die Beurteilung gemäss § 70b Absatz 1 vornimmt. Für den Ausschuss gelten die gleichen Verfahrensbestimmungen wie für den Gemeinderat.
 
 <sup>5</sup> …
 
 <sup>6</sup> Bei Strafverfahren gegen Jugendliche sind die Grundsätze von Art. 4 JStPO zu beachten.
+
+<sup>7</sup> Bestimmt dieses Gesetz nichts anderes, sind sowohl für Erwachsene als auch für Jugendliche die Vorschriften betreffend das Übertretungsstrafverfahren (Artikel 357 StPO[^art_81-1]) sinngemäss anwendbar.
+
+[^art_81-1]: SR 312.0
 
 ###### § 81a Bussenanerkennungsverfahren <a id="art-81a"></a>
 
@@ -1034,21 +1062,52 @@ beschliesst:[^preamble-2]
 
 <sup>4</sup> Wird die Busse samt den Urteilsgebühren nicht oder nicht vollständig innert der gesetzten Frist bezahlt oder wird sie bestritten, fällt die provisorische Bussenverfügung dahin, und es ist das Verfahren gemäss § 81 durchzuführen.
 
-###### § 82 Rechtsmittel <a id="art-82"></a>
+###### § 81b Vollzug der Gemeindestrafen <a id="art-81b"></a>
 
-<sup>1</sup> Gegen Bussenverfügungen des Gemeinderates oder des hiefür bestimmten Ausschusses kann der oder die Betroffene innert 10 Tagen beim Strafgerichtspräsidium die Appellation erklären. Dieses entscheidet endgültig.
+<sup>1</sup> Die Gemeinden nehmen den Busseneinzug selbst vor.
 
-<sup>2</sup> Berufungsinstanz bei Strafverfügungen gegen Jugendliche ist das Jugendgerichtspräsidium.
+<sup>2</sup> Für den Vollzug von Ersatzfreiheitsstrafen beauftragt der Gemeinderat die Vollzugsbehörde gemäss Strafvollzugsgesetz[^art_81b-1], wobei die Vollzugskosten zu Lasten der Gemeinde gehen.
 
-###### § 83 Wirkung rechtskräftiger Urteile <a id="art-83"></a>
+<sup>3</sup> Den Vollzug von gemeinnütziger Arbeit kann die Gemeinde
 
-<sup>1</sup> Zuständiges Gericht für die Umwandlung von Bussen in Ersatzfreiheitsstrafen gemäss Artikel 36 Absatz 2 StGB[^art_83-1] ist das Strafgerichtspräsidium.
+- a. selbst vornehmen oder
+- b. der Vollzugsbehörde gemäss Strafvollzugsgesetz auf Kosten der Gemeinde übertragen.
 
-<sup>1<sup>bis</sup></sup> Zuständig für die Umwandlung von Bussen in Ersatzfreiheitsstrafen bei Jugendlichen ist das Jugendgerichtspräsidium.
+<sup>4</sup> Der Vollzug der persönlichen Leistung bei Jugendlichen obliegt der Gemeinde.
 
-<sup>2</sup> Ordnungsbussen werden nicht in Haft oder gemeinnützige Arbeit umgewandelt.
+[^art_81b-1]: GS 35.1092, SGS [261](https://bl.clex.ch/data/261/de)
 
-[^art_83-1]: SR 311.0
+###### § 82 Einsprache, gerichtliche Beurteilung, Berufung <a id="art-82"></a>
+
+<sup>1</sup> Gegen den Strafbefehl des Gemeinderats (§ 46a und § 83a) kann innert 10 Tagen seit Zustellung Einsprache beim Gemeinderat erhoben werden; dieser entscheidet unter sinngemässer Anwendung der Artikel 354 ff. StPO[^art_82-1], ob er:
+
+- a. am Strafbefehl festhält und die Akten an das Strafgerichtspräsidium oder Jugendgerichtspräsidium überweist;
+- b. das Verfahren einstellt;
+- c. einen neuen Strafbefehl erlässt.
+
+<sup>2</sup> Das Strafgerichtspräsidium oder Jugendgerichtspräsidium entscheidet als erstinstanzliches Gericht im Sinne von Artikel 355 ff. StPO.
+
+<sup>3</sup> Berufungsgericht gegen den Entscheid des Strafgerichtspräsidiums oder Jugendgerichtspräsidiums ist die Dreierkammer des Kantonsgerichts (Abteilung Strafrecht), wobei die Artikel 398 ff. StPO sinngemäss anwendbar sind.
+
+[^art_82-1]: SR 312.0
+
+###### § 83 Ersatzfreiheitsstrafen <a id="art-83"></a>
+
+<sup>1</sup> Ist die Busse auf dem Betreibungsweg uneinbringlich, stellt dies das Strafgerichtspräsidium auf begründeten Antrag des Gemeinderats fest und ordnet den Vollzug der Ersatzfreiheitsstrafe an.
+
+<sup>1<sup>bis</sup></sup> …
+
+<sup>2</sup> Kann der oder die Verurteilte die Busse nicht bezahlen, weil sich ohne sein oder ihr Verschulden die für die Bemessung massgebenden Verhältnisse seit der Bussenverfügung erheblich verschlechtert haben, kann sie oder er dem Strafgerichtspräsidium beantragen, den Vollzug der Ersatzfreiheitsstrafe zu sistieren und stattdessen:
+
+- a. die Zahlungsfrist bis zu 24 Monate zu verlängern oder
+- b. die Busse zu reduzieren oder
+- c. gemeinnützige Arbeit anzuordnen.
+
+###### § 83a Gemeinnützige Arbeit <a id="art-83a"></a>
+
+<sup>1</sup> Leistet der oder die Verurteilte die gemeinnützige Arbeit trotz Mahnung nicht oder nicht entsprechend der Strafverfügung, stellt dies der Gemeinderat oder der Ausschuss (§ 81 Absatz 4) fest und ordnet die Vollstreckung der Busse an.
+
+<sup>2</sup> Ist auch diese Vollstreckung nicht erfolgreich, so gilt das Vorgehen gemäss § 83.
 
 ###### 3.3.1.3.2 Der Gemeindepräsident bzw. die Gemeindepräsidentin
 
@@ -1901,7 +1960,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> …
 
-<sup>2</sup> Für den Vollzug ist die Gemeinde zuständig. Soweit notwendig, ist die Kantonspolizei der Gemeinde dabei behilflich. Die Gemeinde entschädigt der Kantonspolizei die vollen Kosten.
+<sup>2</sup> Für den Vollzug ist die Gemeinde zuständig. Soweit notwendig, ist die Polizei Basel-Landschaft der Gemeinde dabei ohne Kostenverrechnung behilflich.
 
 <sup>3</sup> Für den Vollzug gelten § 45 Absatz 1 sowie § 46 Absätze 1 und 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^art_171p-1] sinngemäss.
 
@@ -2135,7 +2194,7 @@ Fundstelle: GS 24.293
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/510)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/526)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -2556,3 +2615,69 @@ Fundstelle: GS 24.293
 | 08.03.2012 | 01.01.2013 | § 168 Abs. 1, Bst. c<sup>ter</sup>. | eingefügt | wg. GS 37.893 |
 | 08.03.2012 | 01.01.2013 | § 175a | aufgehoben | wg. GS 37.893 |
 | 22.03.2012 | 01.01.2014 | § 35 | totalrevidiert | GS 37.1081 |
+| 16.01.2014 | 01.01.2015 | § 40 Abs. 1, Bst. 2. | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 42 | Titel geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 42 Abs. 1 | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 42 Abs. 1, Bst. 1. | aufgehoben | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 42 Abs. 1, Bst. 2. | aufgehoben | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 42 Abs. 1, Bst. 3. | aufgehoben | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 42 Abs. 1, Bst. 4. | aufgehoben | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 42 Abs. 1, Bst. 5. | aufgehoben | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 42 Abs. 1, Bst. 6. | aufgehoben | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 42 Abs. 2 | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 42 Abs. 3 | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 43 | aufgehoben | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 44 | Titel geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 44 Abs. 1 | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 44 Abs. 1, Bst. 1. | aufgehoben | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 44 Abs. 1, Bst. 2. | aufgehoben | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 44 Abs. 1, Bst. 3. | aufgehoben | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 44 Abs. 1, Bst. 4. | aufgehoben | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 44 Abs. 2 | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 44 Abs. 2, Bst. a. | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 44 Abs. 2, Bst. b. | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 44 Abs. 3 | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 44 Abs. 3, Bst. a. | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 44 Abs. 3, Bst. b. | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 44 Abs. 3, Bst. c. | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 44 Abs. 3, Bst. d. | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 44 Abs. 3, Bst. e. | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 44 Abs. 3, Bst. f. | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 44 Abs. 4 | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 44 Abs. 5 | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 44 Abs. 6 | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 46a | Titel geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 46a Abs. 1 | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 46a Abs. 1, Bst. a. | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 46a Abs. 1, Bst. b. | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 46a Abs. 1, Bst. c. | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 46a Abs. 2 | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 46a Abs. 2, Bst. a. | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 46a Abs. 2, Bst. b. | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 46a Abs. 3 | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 46a Abs. 4 | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 72 Abs. 1, Bst. 2. | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 73 | aufgehoben | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 81 Abs. 1 | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 81 Abs. 2 | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 81 Abs. 3 | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 81 Abs. 3<sup>bis</sup> | aufgehoben | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 81 Abs. 7 | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 81b | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 82 | Titel geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 82 Abs. 1 | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 82 Abs. 1, Bst. a. | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 82 Abs. 1, Bst. b. | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 82 Abs. 1, Bst. c. | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 82 Abs. 2 | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 82 Abs. 3 | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 83 | Titel geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 83 Abs. 1 | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 83 Abs. 1<sup>bis</sup> | aufgehoben | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 83 Abs. 2 | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 83 Abs. 2, Bst. a. | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 83 Abs. 2, Bst. b. | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 83 Abs. 2, Bst. c. | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 83a | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 171p Abs. 2 | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.045 |
