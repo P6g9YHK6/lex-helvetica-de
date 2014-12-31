@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 51](https://img.shields.io/badge/Erlasse-51-A3261F)
+![Erlasse: 52](https://img.shields.io/badge/Erlasse-52-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [172.220.111.310.2](172.220.111.310.2%20Verordnung%20des%20VBS%20%C3%BCber%20das%20milit%C3%A4rische%20Personal%20%28V%20Mil%20Pers%29%20%282003%29.md) | Verordnung des VBS vom 9. Dezember 2003 über das militärische Personal (V Mil Pers) | V Mil Pers | 2004-01-01 | 2014-10-01 ([AS 2014 2813](https://fedlex.data.admin.ch/eli/oc/2014/487)) |
 | [172.220.111.310.3](172.220.111.310.3%20Verordnung%20des%20EFD%20%C3%BCber%20Hypothekardarlehen%20aus%20Mitteln%20von%20PUBLICA%20%28Hypothekardarlehensverordnung%20EFD%29.md) | Verordnung des EFD vom 10. Dezember 2001 über Hypothekardarlehen aus Mitteln von PUBLICA (Hypothekardarlehensverordnung EFD) |  | 2002-01-01 | 2006-01-01 ([AS 2005 2321](https://fedlex.data.admin.ch/eli/oc/2005/392)) |
 | [172.220.111.331](172.220.111.331%20Verordnung%20des%20VBS%20%C3%BCber%20die%20K%C3%BCrzung%20der%20Lohnfortzahlung%20im%20Vorruhestandsurlaub.md) | Verordnung des VBS vom 25. April 2013 über die Kürzung der Lohnfortzahlung im Vorruhestandsurlaub |  | 2013-05-15 | 2013-05-15 ([AS 2013 1249](https://fedlex.data.admin.ch/eli/oc/2013/278)) |
+| [172.220.111.332](172.220.111.332%20Verordnung%20des%20EFD%20%C3%BCber%20die%20K%C3%BCrzung%20der%20Lohnfortzahlung%20im%20Vorruhestandsurlaub.md) | Verordnung des EFD vom 24. November 2014 über die Kürzung der Lohnfortzahlung im Vorruhestandsurlaub |  | 2015-01-01 | 2015-01-01 ([AS 2014 4337](https://fedlex.data.admin.ch/eli/oc/2014/712)) |
 | [172.220.111.342.1](172.220.111.342.1%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Zulagen%20im%20Flug-%20und%20Fallschirmsprungdienst%E2%80%A6%20%28Flugzulagenverordnung%20VBS%29%20%282003%29.md) | Verordnung des VBS vom 15. Mai 2003 über die Zulagen im Flug- und Fallschirmsprungdienst des VBS (Flugzulagenverordnung VBS) |  | 2003-06-01 | 2008-07-01 ([AS 2008 2741](https://fedlex.data.admin.ch/eli/oc/2008/383)) |
 | [172.220.111.342.2](172.220.111.342.2%20Verordnung%20des%20VBS%20%C3%BCber%20Lohnmassnahmen%20zu%20Gunsten%20des%20milit%C3%A4rischen%20Personals%20in%20den%20Jahren%E2%80%A6.md) | Verordnung des VBS vom 11. November 2005 über Lohnmassnahmen zu Gunsten des militärischen Personals in den Jahren 20062010 |  | 2006-01-01 | 2008-07-01 ([AS 2008 2743](https://fedlex.data.admin.ch/eli/oc/2008/384)) |
 | [172.220.111.342.3](172.220.111.342.3%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Abgeltung%20der%20Betriebsfeuerwehrdienste%E2%80%A6%20%28Abgeltungsverordnung%20BFw%29.md) | Verordnung des VBS vom 25. Oktober 2013 über die Abgeltung der Betriebsfeuerwehrdienste von Angestellten des VBS (Abgeltungsverordnung BFw) |  | 2014-01-01 | 2014-01-01 ([AS 2013 3699](https://fedlex.data.admin.ch/eli/oc/2013/693)) |
