@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [153.41](153.41%20Gesetz%20%C3%BCber%20die%20kantonalen%20Pensionskassen%20%28PKG%29.md) | Gesetz über die kantonalen Pensionskassen | PKG | 2005-07-01 | 2014-01-01 |
+| [153.41](153.41%20Gesetz%20%C3%BCber%20die%20kantonalen%20Pensionskassen%20%28PKG%29.md) | Gesetz über die kantonalen Pensionskassen | PKG | 2005-07-01 | 2015-01-01 |
 | [153.411.101](153.411.101%20Vorsorgereglement%20BPK.md) | Vorsorgereglement BPK |  | 2006-01-01 | 2015-01-01 |
 | [153.411.102](153.411.102%20Organisationsreglement%20BPK.md) | Organisationsreglement BPK |  | 2015-01-01 | 2015-01-01 |
 | [153.411.103](153.411.103%20Hypothekenreglement.md) | Hypothekenreglement |  | 2015-01-01 | 2015-01-01 |
