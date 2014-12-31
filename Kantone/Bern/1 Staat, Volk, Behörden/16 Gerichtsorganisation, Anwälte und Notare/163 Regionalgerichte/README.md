@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [163.21](163.21%20Gesch%C3%A4ftsreglement%20des%20Regionalgerichts%20Berner%20Jura-Seeland%20%28GeschR%20RG%20BJS%29.md) | Geschäftsreglement des Regionalgerichts Berner Jura-Seeland | GeschR RG BJS | 1997-02-24 | 2011-01-01 |
+| [163.21](163.21%20Gesch%C3%A4ftsreglement%20des%20Regionalgerichts%20Berner%20Jura-Seeland%20%28GeschR%20RG%20BJS%29.md) | Geschäftsreglement des Regionalgerichts Berner Jura-Seeland | GeschR RG BJS | 1997-02-24 | 2015-01-01 |
 | [163.22](163.22%20Gesch%C3%A4ftsreglement%20des%20Regionalgerichts%20Emmental-Oberaargau%20%28GeschR%20RG%20EO%29.md) | Geschäftsreglement des Regionalgerichts Emmental-Oberaargau | GeschR RG EO | 1997-02-24 | 2012-05-01 |
 | [163.23](163.23%20Gesch%C3%A4ftsreglement%20des%20Regionalgerichts%20Bern-Mittelland%20%28GeschR%20RG%20BM%29.md) | Geschäftsreglement des Regionalgerichts Bern-Mittelland | GeschR RG BM | 1997-02-24 | 2011-01-01 |
 | [163.24](163.24%20Gesch%C3%A4ftsreglement%20des%20Regionalgerichts%20Oberland%20%28GeschR%20RG%20OL%29.md) | Geschäftsreglement des Regionalgerichts Oberland | GeschR RG OL | 1997-02-24 | 2011-01-01 |
