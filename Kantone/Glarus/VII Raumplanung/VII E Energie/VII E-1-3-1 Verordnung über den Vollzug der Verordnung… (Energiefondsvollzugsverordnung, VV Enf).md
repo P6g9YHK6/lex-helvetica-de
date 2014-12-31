@@ -4,7 +4,7 @@ nr: "VII E/1/3/1"
 title: "Verordnung über den Vollzug der Verordnung über den Energiefonds"
 short: "Energiefondsvollzugsverordnung, VV Enf"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-E.1.3.1"
-version_date: "2014-09-01"
+version_date: "2015-01-01"
 type: "Verordnung"
 adopted: "2018-03-06"
 in_force_since: "2011-01-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verordnung über den Vollzug der Verordnung über den Energiefonds
 
-Vom 21.12.2010 (Stand 01.09.2014)
+Vom 21.12.2010 (Stand 01.01.2015)
 
 Der Regierungsrat,
 
@@ -27,13 +27,15 @@ verordnet:
 
 ### Art. 1 Energetische Teil- und Gesamtsanierungen von Gebäuden <a id="art-1"></a>
 
-<sup>1</sup> Die Beiträge des nationalen Gebäudeprogramms der Kantone werden für Vorhaben in den Gemeinden Glarus Nord und Glarus um 40 Prozent und in der Gemeinde Glarus Süd um 50 Prozent erhöht. Voraussetzung ist, dass die Anforderungen des nationalen Gebäudeprogramms eingehalten werden.
+<sup>1</sup> Die Beiträge des nationalen Gebäudeprogramms der Kantone werden für Vorhaben in den Gemeinden Glarus Nord und Glarus um 40 Prozent und in der Gemeinde Glarus Süd um 50 Prozent erhöht. Der Maximalbeitrag wird auf 30‘000 Franken pro Gesuch beschränkt. Voraussetzung ist, dass die Anforderungen des nationalen Gebäudeprogramms eingehalten werden.
 
 <sup>2</sup> Als Gesamtsanierungsbonus wird ein Pauschalbeitrag von 10'000 Franken für Ein- und Zweifamilienhäuser bzw. 15'000 Franken für Mehrfamilienhäuser ausbezahlt, falls 80 Prozent der Aussenhülle (Dach, Wand, Fenster) gleichzeitig saniert werden. Beiträge nach Absatz 1 entfallen. Der Förderbetrag ist in Glarus Süd um 25 Prozent erhöht. Voraussetzung ist die Einhaltung der Anforderungen des nationalen Gebäudeprogramms.
 
 ### Art. 1a Ersatzneubauten <a id="art-1a"></a>
 
-<sup>1</sup> Für Ersatzneubauten, welche die Anforderungen von Artikel 7 und 10 der Verordnung über den Energiefonds erfüllen, wird ein Pauschalbetrag von 10‘000 Franken und ein Flächenbeitrag von 100 Franken pro Quadratmeter Energiebezugsfläche, maximal 30‘000 Franken, gewährt.
+<sup>1</sup> Für Ersatzneubauten, welche die Anforderungen von Artikel 7 und 10 der Verordnung über den Energiefonds erfüllen, wird ein Pauschalbetrag von 10‘000 Franken pro abgebrochenes Gebäude und ein Flächenbeitrag von 100 Franken pro Quadratmeter Energiebezugsfläche (bezogen auf die Energiebezugsfläche des abgebrochenen Gebäudes), maximal 30‘000 Franken pro Gebäude, gewährt.
+
+<sup>2</sup> Werden bei Überbauungen mehr als drei Gebäude abgebrochen bzw. bei Bauvorhaben mit mehreren Abbruchobjekten wird der Förderbeitrag im Einzelfall pauschal festgelegt.
 
 ### Art. 2 Minergiebauten, Neubauten <a id="art-2"></a>
 
@@ -69,20 +71,22 @@ verordnet:
 
 <sup>2</sup> Für den Ersatz der Beleuchtung in Industrie, Gewerbe, Bürobauten und Verkaufslokalen wird ein Beitrag von 15 Prozent bzw. maximal 10'000 Franken gewährt.
 
-<sup>3</sup> Für Betriebe mit einem Elektrizitätsverbrauch von mehr als 60'000 kWh pro Jahr kann der Kanton an die Kosten einer Energieberatung nach den Vorgaben der mit der Umsetzung und dem Monitoring von Zielvereinbarungen und bei der CO2-Abgabebefreiung betrauten Organisationen 25 Prozent, im Maximum 2000 Franken, an die Beratungskosten leisten. Diese Fördermassnahme ist befristet bis zum 31. Dezember 2014.
+<sup>3</sup> …
 
-<sup>4</sup> Für Betriebe, die als Grossverbraucher gelten, kann der Kanton an die Kosten für eine Bestandesaufnahme (Energie-Check-up) nach den Vorgaben der mit der Umsetzung und dem Monitoring von Zielvereinbarungen und bei der CO2-Abgabebefreiung betrauten Organisationen einen Beitrag leisten. Der Beitrag beträgt 50 Prozent der Kosten der Bestandesaufnahme, im Maximum 8000 Franken. Diese Fördermassnahme ist befristet bis zum 31. Dezember 2014.
+<sup>4</sup> Für Betriebe, die als Grossverbraucher gelten, kann der Kanton an die Kosten für eine Bestandesaufnahme (Energie-Check-up) nach den Vorgaben der mit der Umsetzung und dem Monitoring von Zielvereinbarungen und bei der CO2-Abgabebefreiung betrauten Organisationen einen Beitrag leisten. Der Beitrag beträgt 50 Prozent der Kosten der Bestandesaufnahme, im Maximum 8000 Franken. Diese Fördermassnahme ist bis zum 31. Dezember 2015 befristet.
 
 ### Art. 3b * Energieeffizienz-Gebäudetechnik <a id="art-3b"></a>
 
 <sup>1</sup> Für Massnahmen im Bereich der Gebäudeautomatik (GA) und dem technischen Gebäudemanagement (TGM) nach der Norm SIA 386.110 (EN 15232) wird ein Beitrag gewährt.
 
-<sup>2</sup> Der Beitrag wird wie folgt festgelegt:
+<sup>2</sup> …
 
-- a. Neubauten: Planung der einzelnen Gewerke in der GA-Effizienzklasse B, 10 Prozent der Investitionen pro Gewerk · max. 5000 Franken
-- b. Neubauten: Planung der einzelnen Gewerke in der GA-Effizienzklasse A, 20 Prozent der Investitionen pro Gewerk · max. 10'000 Franken
-- c. Sanierungen: Verbesserung um eine GA-Effizienzklasse A, 10 Prozent der Investitionen pro Gewerk · max. 5000 Franken
-- d. Sanierungen: Verbesserung um zwei GA-Effizienzklassen A, 20 Prozent der Investitionen pro Gewerk · max. 10'000 Franken
+<sup>3</sup> Der Beitrag wird pro Quadratmeter Energiebezugsfläche in den in der Norm bezeichneten sieben Gewerken festgelegt und gilt pro Gewerk:
+
+|  | D -> B | D -> A | C -> B | C -> A | Max. pro Objekt (über alle Gewerke) |
+|---|---|---|---|---|---|
+| Neubauten |  |  | 3.00 Fr. | 5.00 Fr. | 15'000 Fr. |
+| Sanierungen | 4.00 Fr. | 6.00 Fr. | 3.00 Fr. | 5.00 Fr. | 20'000 Fr. |
 
 ### Art. 4 Energiecoaching <a id="art-4"></a>
 
@@ -114,9 +118,9 @@ verordnet:
 
 ### Art. 7 Ersatz von Elektroheizungen <a id="art-7"></a>
 
-<sup>1</sup> Für den Ersatz von Elektroheizungen durch Holzfeuerungen, Sole/Wasser- oder Wasser/Wasser-Wärmepumpen wird bis zum 31. Dezember 2014 ein Beitrag von 4000 Franken gewährt.
+<sup>1</sup> Für den Ersatz von Elektroheizungen durch Holzfeuerungen, Sole/Wasser- oder Wasser/Wasser-Wärmepumpen wird bis zum 31. Dezember 2015 ein Beitrag von 4000 Franken gewährt.
 
-<sup>2</sup> Falls aufgrund geologischer Verhältnisse eine Wasser/Wasser- bzw. Sole/Wasser-Wärmepumpe nicht möglich ist, wird auch für eine Luft/Wasser-Wärmepumpe ein entsprechender Beitrag gewährt.
+<sup>2</sup> …
 
 <sup>3</sup> Beim Ersatz von Elektro-Einzelspeicher durch Wärmepumpen oder Holzzentralheizungen wird an den Einbau des hydraulischen Systems ein Beitrag von 10 Prozent der Investitionen, maximal 5000 Franken für Ein- und Zweifamilienhäuser oder 3000 Franken pro Wohnung in einem Mehrfamilienhaus gewährt.
 
@@ -131,6 +135,10 @@ verordnet:
 <sup>2</sup> Für Mehrfamilienhäuser (ab drei Wohneinheiten) und für Nicht-Wohnbauten beträgt der Beitrag 2000 Franken pro kW elektrischer Leistung. Der maximale Beitrag pro Anlage beträgt 50'000 Franken. Im Sinne einer Förderung von Pilotanlagen werden maximal zehn Anlagen bis Ende 2015 unterstützt.
 
 <sup>3</sup> Ein Zusatzbeitrag soll ausbezahlt werden, wenn auch das hydraulische System (Wärmeverteilung im Haus, Radiatoren in den einzelnen Räumen) neu erstellt wird. Es gelten hier dieselben Bedingungen bezüglich des Einsatzes von erneuerbaren Energien wie beim Ersatz von Elektroheizungen (Art. 7 Abs. 2).
+
+### Art. 7c Eisspeicher-Wärmepumpenanlagen <a id="art-7c"></a>
+
+<sup>1</sup> Es werden vier Pilotanlagen mit einem Beitrag gefördert. Die Anlagen müssen über eine geeignete Messausrüstung für den Nachweis der Anlageneffizienz verfügen und es wird eine mindestens zweijährige Optimierungsphase verlangt. Der Förderbeitrag beträgt 20 Prozent der Anlagekosten, maximal 25‘000 Franken.
 
 ### Art. 8 Einzelfallweise Festlegung von Beiträgen <a id="art-8"></a>
 
@@ -189,3 +197,13 @@ SBE XI/8 527
 | 23.12.2013 | 01.01.2014 | Art. 7b * | eingefügt | SBE 2014 02 |
 | 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 25 |
 | 03.07.2014 | 01.08.2014 | Art. 1a | eingefügt | SBE 2014 31 |
+| 23.12.2014 | 01.01.2015 | Art. 1 Abs. 1 | geändert | SBE 2014 71 |
+| 23.12.2014 | 01.01.2015 | Art. 1a Abs. 1 | geändert | SBE 2014 71 |
+| 23.12.2014 | 01.01.2015 | Art. 1a Abs. 2 | eingefügt | SBE 2014 71 |
+| 23.12.2014 | 01.01.2015 | Art. 3a Abs. 3 | aufgehoben | SBE 2014 71 |
+| 23.12.2014 | 01.01.2015 | Art. 3a Abs. 4 | geändert | SBE 2014 71 |
+| 23.12.2014 | 01.01.2015 | Art. 3b * Abs. 2 | aufgehoben | SBE 2014 71 |
+| 23.12.2014 | 01.01.2015 | Art. 3b * Abs. 3 | eingefügt | SBE 2014 71 |
+| 23.12.2014 | 01.01.2015 | Art. 7 Abs. 1 | geändert | SBE 2014 71 |
+| 23.12.2014 | 01.01.2015 | Art. 7 Abs. 2 | aufgehoben | SBE 2014 71 |
+| 23.12.2014 | 01.01.2015 | Art. 7c | eingefügt | SBE 2014 71 |
