@@ -4,7 +4,7 @@ nr: "211"
 title: "Gesetz über die Einführung des Zivilgesetzbuches"
 short: "EG ZGB"
 link: "https://bl.clex.ch/app/de/texts_of_law/211"
-version_date: "2014-01-01"
+version_date: "2015-01-01"
 type: "Gesetz"
 adopted: "2006-11-16"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EG ZGB)
 
-Vom 16.11.2006 (Stand 01.01.2014)
+Vom 16.11.2006 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -23,10 +23,10 @@ gestützt auf Artikel 52 Schlusstitel des Schweizerischen Zivilgesetzbuches vom 
 
 beschliesst:[^preamble-4]
 
-[^preamble-1]: SR 210
-[^preamble-2]: SR 211.231
+[^preamble-1]: SR [210](https://db.clex.ch/link/Bund/210/de)
+[^preamble-2]: SR [211.231](https://db.clex.ch/link/Bund/211.231/de)
 [^preamble-3]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de)
-[^preamble-4]: Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 18. Januar 2007.
+[^preamble-4]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 18. Januar 2007.
 
 ## 1 Allgemeine Bestimmungen
 
@@ -36,8 +36,8 @@ beschliesst:[^preamble-4]
 
 <sup>2</sup> Es enthält die dem kantonalen Recht vorbehaltenen Bestimmungen.
 
-[^art_1-1]: SR 210
-[^art_1-2]: SR 211.231
+[^art_1-1]: SR [210](https://db.clex.ch/link/Bund/210/de)
+[^art_1-2]: SR [211.231](https://db.clex.ch/link/Bund/211.231/de)
 
 ### § 2 Zuständigkeiten <a id="art-2"></a>
 
@@ -45,7 +45,7 @@ beschliesst:[^preamble-4]
 
 <sup>2</sup> Die Zuständigkeit der Gerichtsbehörden aufgrund des ZGB und des PartG richtet sich nach dem Einführungsgesetz zur Schweizerischen Zivilprozessordnung[^art_2-1].
 
-[^art_2-1]: GS 37.256, SGS [221](https://bl.clex.ch/data/221/de)
+[^art_2-1]: GS 37.0256, SGS [221](https://bl.clex.ch/data/221/de)
 
 ### § 3 Amtsblatt <a id="art-3"></a>
 
@@ -113,6 +113,15 @@ beschliesst:[^preamble-4]
 
 ## 3 Personenrecht
 
+### § 47a Ausweisung aus der gemeinsamen Wohnung <a id="art-47a"></a>
+
+<sup>1</sup> Für die Ausweisung gemäss Artikel 28b Absatz 4 des Schweizerischen Zivilgesetzbuchs[^art_47a-1] ist die Sicherheitsdirektion zuständig.
+
+<sup>2</sup> Das Verfahren richtet sich nach dem Polizeigesetz[^art_47a-2].
+
+[^art_47a-1]: SR [210](https://db.clex.ch/link/Bund/210/de)
+[^art_47a-2]: GS 32.778, SGS [700](https://bl.clex.ch/data/700/de)
+
 ### § 48 Namensänderung <a id="art-48"></a>
 
 <sup>1</sup> Die Sicherheitsdirektion ist zuständig für die Bewilligung von Namensänderungen (Artikel 30 Absätze 1 und 2 ZGB).
@@ -129,7 +138,7 @@ beschliesst:[^preamble-4]
 
 <sup>2</sup> Das Dekret[^art_50-1] regelt die Einteilung der Zivilstandskreise, die Organisation und die Aufsicht über die Zivilstandsämter.
 
-[^art_50-1]: GS 33.140, SGS [211.1A](https://bl.clex.ch/data/211.1A/de)
+[^art_50-1]: GS 33.0140, SGS [211.1](https://bl.clex.ch/data/211.1/de)
 
 ### § 51 Vereine <a id="art-51"></a>
 
@@ -166,26 +175,26 @@ beschliesst:[^preamble-4]
 - c. die Genossenschaft für die Durchführung einer Bodenverbesserung sowie die Genossenschaft für den Unterhalt von in Bodenverbesserungen erstellten Objekten gemäss § 26 Absatz 2 Buchstabe a des Landwirtschaftsgesetzes Basel-Landschaft vom 8. Januar 1998[^art_53-3] (LG BL) mit der Genehmigung der Statuten durch den Regierungsrat.
 
 [^art_53-1]: GS 23.434, SGS [455](https://bl.clex.ch/data/455/de)
-[^art_53-2]: GS 33.289, SGS [400](https://bl.clex.ch/data/400/de)
-[^art_53-3]: GS 33.73, SGS [510](https://bl.clex.ch/data/510/de)
+[^art_53-2]: GS 33.0289, SGS [400](https://bl.clex.ch/data/400/de)
+[^art_53-3]: GS 33.0073, SGS [510](https://bl.clex.ch/data/510/de)
 
 ### § 54 Anstalten und Körperschaften des kantonalen Rechts <a id="art-54"></a>
 
-<sup>1</sup> Folgende Anstalten und Körperschaften des kantonalen Rechts erlangen die juristische Persönlichkeit auf Grund besonderer kantonaler Erlasse und werden ins Handelsregister eingetragen:
+<sup>1</sup> Folgende Anstalten und Körperschaften des kantonalen Rechts erlangen die juristische Persönlichkeit aufgrund besonderer kantonaler Erlasse und werden ins Handelsregister eingetragen:
 
 - a. die Basellandschaftliche Kantonalbank gemäss § 3 des Kantonalbankgesetzes vom 24. Juni 2004[^art_54-1];
 - b. die Basellandschaftliche Gebäudeversicherung gemäss § 2 des Gesetzes vom 12. Januar 1981[^art_54-2] über die Versicherung von Gebäuden und Grundstücken (Sachversicherungsgesetz);
-- c. die Basellandschaftliche Pensionskasse gemäss § 1 des Dekrets vom 22. April 2004[^art_54-3] über die berufliche Vorsorge durch die Basellandschaftliche Pensionskasse (BLPK Dekret);
+- c. die Basellandschaftliche Pensionskasse gemäss § 1 des Gesetzes vom 16. Mai 2013[^art_54-3] über die berufliche Vorsorge durch die Basellandschaftliche Pensionskasse (Pensionskassengesetz);
 - d. die Sozialversicherungsanstalt des Kantons Basel-Landschaft gemäss § 1 des Einführungsgesetzes vom 22. September 1994[^art_54-4] zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG-BL).
 - e. das Kantonsspital Baselland gemäss § 8 Absatz 1 des Spitalgesetzes vom 17. November 2011[^art_54-5];
 - f. die Psychiatrie Baselland gemäss § 8 Absatz 2 des Spitalgesetzes vom 17. November 2011[^art_54-6].
 
-[^art_54-1]: GS 35.241, SGS [371](https://bl.clex.ch/data/371/de)
+[^art_54-1]: GS 35.0241, SGS [371](https://bl.clex.ch/data/371/de)
 [^art_54-2]: GS 27.690, SGS [350](https://bl.clex.ch/data/350/de)
-[^art_54-3]: GS 35.93, SGS [834.2](https://bl.clex.ch/data/834.2/de)
+[^art_54-3]: GS 38.0273, SGS [834](https://bl.clex.ch/data/834/de)
 [^art_54-4]: GS 31.882, SGS [831](https://bl.clex.ch/data/831/de)
-[^art_54-5]: GS 37.867, SGS [930](https://bl.clex.ch/data/930/de)
-[^art_54-6]: GS 37.867, SGS [930](https://bl.clex.ch/data/930/de)
+[^art_54-5]: GS 37.0867, SGS [930](https://bl.clex.ch/data/930/de)
+[^art_54-6]: GS 37.0867, SGS [930](https://bl.clex.ch/data/930/de)
 
 ### § 55 Burgerkorporationen <a id="art-55"></a>
 
@@ -797,7 +806,7 @@ beschliesst:[^preamble-4]
 
 <sup>1</sup> In Bezug auf Grabungen, Aufschüttungen und Bauten sind die Vorschriften des Raumplanungs- und Baugesetzes vom 8. Januar 1998[^art_128-1] anzuwenden.
 
-[^art_128-1]: GS 33.289, SGS [400](https://bl.clex.ch/data/400/de)
+[^art_128-1]: GS 33.0289, SGS [400](https://bl.clex.ch/data/400/de)
 
 ### § 129 Nachbarliche Zutrittsrechte <a id="art-129"></a>
 
@@ -813,7 +822,7 @@ beschliesst:[^preamble-4]
 
 <sup>2</sup> Für andere Einfriedungen gelten die Bestimmungen des Raumplanungs- und Baugesetzes vom 8. Januar 1998[^art_130-1] (RBG).
 
-[^art_130-1]: GS 33.289, SGS [400](https://bl.clex.ch/data/400/de)
+[^art_130-1]: GS 33.0289, SGS [400](https://bl.clex.ch/data/400/de)
 
 ### § 131 Pflanzen <a id="art-131"></a>
 
@@ -940,14 +949,14 @@ beschliesst:[^preamble-4]
 - h. die an Kanton oder Gemeinden zu bezahlenden Beiträge an Wasserleitungen und Kanalisationen;
 - i. die an den Kanton und die Gemeinden zu bezahlenden Beiträge und Anschlussgebühren an öffentliche Erschliessungswerke gemäss § 94 des Gesetzes vom 19. Juni 1950[^art_148-5] über die Enteignung;
 - j. die Umlegungskosten und Ausgleichszahlungen gemäss § 71 und für die Kosten der Ersatzvornahme gemäss § 138 des Raumplanungs- und Baugesetzes vom 8. Januar 1998[^art_148-6] (RBG);
-- k. die Restkosten bei Bodenverbesserungen zu Gunsten der durchführenden Körperschaft sowie für die Unterhaltsbeiträge zu Gunsten der Unterhaltsgenossenschaft.
+- k. die Restkosten bei Bodenverbesserungen zugunsten der durchführenden Körperschaft sowie für die Unterhaltsbeiträge zu Gunsten der Unterhaltsgenossenschaft.
 
 [^art_148-1]: GS 25.427, SGS [331](https://bl.clex.ch/data/331/de)
 [^art_148-2]: GS 27.476, SGS [334](https://bl.clex.ch/data/334/de)
 [^art_148-3]: GS 27.690, SGS [350](https://bl.clex.ch/data/350/de)
-[^art_148-4]: GS 35.316, SGS [445](https://bl.clex.ch/data/445/de)
-[^art_148-5]: GS 29.169, SGS [410](https://bl.clex.ch/data/410/de)
-[^art_148-6]: GS 33.289, SGS [400](https://bl.clex.ch/data/400/de)
+[^art_148-4]: GS 35.0316, SGS [445](https://bl.clex.ch/data/445/de)
+[^art_148-5]: GS 20.169, SGS [410](https://bl.clex.ch/data/410/de)
+[^art_148-6]: GS 33.0289, SGS [400](https://bl.clex.ch/data/400/de)
 
 ### § 149 Gesetzliche Grundpfandrechte, Rangordnung, Verwertung <a id="art-149"></a>
 
@@ -955,7 +964,7 @@ beschliesst:[^preamble-4]
 
 <sup>2</sup> Soweit die gesetzlichen Grundpfandrechte verfallene Forderungen betreffen, werden diese gerechnet im Falle der Grundpfandverwertung von der Stellung des Verwertungsbegehrens, im Falle des Konkurses von der Konkurseröffnung.
 
-[^art_149-1]: GS 27.729, SGS [334](https://bl.clex.ch/data/334/de)
+[^art_149-1]: GS 27.476, SGS [334](https://bl.clex.ch/data/334/de)
 
 ### § 150 Schuldbrief, amtliche Schätzung <a id="art-150"></a>
 
@@ -977,11 +986,11 @@ beschliesst:[^preamble-4]
 
 <sup>2</sup> Die Bewerberin oder der Bewerber muss Gewähr für eine klaglose Geschäftsführung bieten.
 
-<sup>3</sup> Die Inhaberin oder der Inhaber des Pfandleihgewerbes hat für die Einhaltung der ihr oder ihm obliegenden Verpflichtungen bei der Staatskasse eine Kaution von 2000 Fr. zu hinterlegen.
+<sup>3</sup> Die Inhaberin oder der Inhaber des Pfandleihgewerbes hat für die Einhaltung der ihr oder ihm obliegenden Verpflichtungen bei der Staatskasse eine Kaution von CHF 2000 zu hinterlegen.
 
 <sup>4</sup> Die Inhaberin oder der Inhaber eines Pfandleihgewerbes ist zur Führung von Geschäftsbüchern verpflichtet.
 
-<sup>5</sup> Es kann ein Zins bis zu einem Prozent per Monat berechnet und für Ausstellung eines Pfandleihscheins eine Gebühr erhoben werden.
+<sup>5</sup> Es kann ein Zins bis zu 1% per Monat berechnet und für Ausstellung eines Pfandleihscheins eine Gebühr erhoben werden.
 
 <sup>6</sup> Der Polizei ist jederzeit Zutritt zu den Geschäftslokalen und Einsicht in die Bücher und Besichtigung der Pfänder zu gestatten. Werden Gegenstände zum Versatz angeboten, welche Verdacht erregen, so hat die Inhaberin oder der Inhaber eines Pfandleihgewerbes sofort die Polizei zu benachrichtigen.
 
@@ -1186,7 +1195,7 @@ beschliesst:[^preamble-4]
 
 <sup>1</sup> Die gemäss den §§ 18 Absatz 2, 19 und 133 des Gesetzes vom 30. Mai 1911[^art_179-1] betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB) erworbenen Fähigkeitsausweise berechtigen weiterhin zur Übernahme oder Ausübung eines Amtes als Notarin oder Notar.
 
-[^art_179-1]: GS 16.104, SGS [211](https://bl.clex.ch/data/211/de)
+[^art_179-1]: SGS 211, GS 16.104
 
 ### § 179a Übergangsbestimmung betreffend das Amtsnotariat <a id="art-179a"></a>
 
@@ -1198,7 +1207,7 @@ beschliesst:[^preamble-4]
 
 <sup>1</sup> Die gemäss § 29 Buchstabe a des Gesetzes vom 30. Mai 1911[^art_180-1] betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB) entstandenen Viehversicherungskassen und Zuchtgenossenschaften bleiben weiterhin als dem kantonalen Recht unterstehende Genossenschaften bestehen.
 
-[^art_180-1]: GS 16.104, SGS [211](https://bl.clex.ch/data/211/de)
+[^art_180-1]: SGS 211, GS 16.104
 
 ### § 181 Übergangsbestimmung betreffend Anstalten und Körperschaften des kantonalen Rechts <a id="art-181"></a>
 
@@ -1212,13 +1221,13 @@ beschliesst:[^preamble-4]
 
 <sup>1</sup> Der bisherige Grenzabstand von 3 m gemäss § 81 Absatz 2 des Gesetzes vom 30. Mai 1911[^art_183-1] betreffend die Einführung des Zivilgesetzbuches (EG ZGB) für bestehende Waldbäume an öffentlichen Plätzen in Ortschaften und in Gartenanlagen um Wohnhäuser richtet sich weiterhin nach dem bisherigen Recht.
 
-[^art_183-1]: GS 16.104, SGS [211](https://bl.clex.ch/data/211/de)
+[^art_183-1]: SGS 211, GS 16.104
 
 ### § 184 Übergangsbestimmung betreffend bisherige Kreisgeometerbüros <a id="art-184"></a>
 
 <sup>1</sup> Die gemäss § 150 des Gesetzes vom 30. Mai 1911[^art_184-1] betreffend die Einführung des Zivilgesetzbuches (EG ZGB) bestehenden Kreisgeometerbüros sind für die Nachführung der ihnen verbleibenden amtlichen Vermessungen weiterhin bis spätestens 31. Dezember 2014 zuständig.
 
-[^art_184-1]: GS 16.104, SGS [211](https://bl.clex.ch/data/211/de)
+[^art_184-1]: SGS 211, GS 16.104
 
 ### § 184a Einführung der Neuorganisation der Behörden im Kindes- und Erwachsenenschutzbereich gemäss Änderung vom ... <a id="art-184a"></a>
 
@@ -1234,7 +1243,7 @@ beschliesst:[^preamble-4]
 
 <sup>6</sup> Die Amtsperiode der besonderen Vormundschaftsbehörden, die am 30. Juni 2012 enden würde, dauert bis zum 31. Dezember 2012.
 
-[^art_184a-1]: GS 24.293, SGS 180
+[^art_184a-1]: GS 24.293, SGS [180](https://bl.clex.ch/data/180/de)
 
 ## 9.2 Änderung bisherigen Rechts
 
@@ -1256,21 +1265,21 @@ beschliesst:[^preamble-4]
 
 <sup>1</sup> Das Dekret vom 12. März 1998[^art_187-1] über das Zivilstandswesen wird wie folgt geändert: ...[^art_187-2]
 
-[^art_187-1]: GS 33.140, SGS [211.1A](https://bl.clex.ch/data/211.1A/de)
+[^art_187-1]: GS 33.0140, SGS [211.1](https://bl.clex.ch/data/211.1/de)
 [^art_187-2]: GS 36.204
 
 ### § 188 Änderung der Zivilprozessordnung <a id="art-188"></a>
 
 <sup>1</sup> Das Gesetz betreffend die Zivilprozessordnung (ZPO) vom 21. September 1961[^art_188-1] wird wie folgt geändert: ...[^art_188-2]
 
-[^art_188-1]: GS 22.34, SGS [221](https://bl.clex.ch/data/221/de)
+[^art_188-1]: SGS 221, GS 22.34
 [^art_188-2]: GS 36.204
 
 ### § 189 Änderung des Notariatsgesetzes <a id="art-189"></a>
 
 <sup>1</sup> Das Notariatsgesetz vom 28. September 1997[^art_189-1] wird wie folgt geändert: ...[^art_189-2]
 
-[^art_189-1]: GS 33.98, SGS [217](https://bl.clex.ch/data/217/de)
+[^art_189-1]: SGS 217, GS 33.98
 [^art_189-2]: GS 36.211
 
 ### § 190 Änderung des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG) <a id="art-190"></a>
@@ -1284,7 +1293,7 @@ beschliesst:[^preamble-4]
 
 <sup>1</sup> Das Gesetz vom 3. Juni 1999[^art_191-1] betreffend die Strafprozessordnung (StPO) wird wie folgt geändert: ...[^art_191-2]
 
-[^art_191-1]: GS 33.825, SGS [251](https://bl.clex.ch/data/251/de)
+[^art_191-1]: SGS 251, GS 33.825
 [^art_191-2]: GS 36.213
 
 ### § 192 Änderung des Steuergesetzes <a id="art-192"></a>
@@ -1298,14 +1307,14 @@ beschliesst:[^preamble-4]
 
 <sup>1</sup> Das Dekret vom 19. September 1974[^art_193-1] zum Steuer- und Finanzgesetz wird wie folgt geändert: ...[^art_193-2]
 
-[^art_193-1]: GS 25.541, SGS [331.1](https://bl.clex.ch/data/331.1/de)
+[^art_193-1]: SGS 331.1, GS 25.541
 [^art_193-2]: GS 36.213
 
 ### § 194 Änderung des Raumplanungs- und Baugesetzes <a id="art-194"></a>
 
 <sup>1</sup> Das Raumplanungs- und Baugesetz vom 8. Januar 1998[^art_194-1] (RBG) wird wie folgt geändert: ...[^art_194-2]
 
-[^art_194-1]: GS 33.289, SGS [400](https://bl.clex.ch/data/400/de)
+[^art_194-1]: GS 33.0289, SGS [400](https://bl.clex.ch/data/400/de)
 [^art_194-2]: GS 36.214
 
 ### § 195 Änderung des Polizeigesetzes (PolG) <a id="art-195"></a>
@@ -1344,7 +1353,7 @@ Fundstelle: GS 36.0153
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/516)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2035)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1462,3 +1471,8 @@ Fundstelle: GS 36.0153
 | 22.03.2012 | 01.01.2014 | § 158 Abs. 3 | geändert | GS 37.1072 |
 | 22.03.2012 | 01.01.2014 | § 158 Abs. 4 | aufgehoben | GS 37.1072 |
 | 22.03.2012 | 01.01.2014 | § 179a | eingefügt | GS 37.1072 |
+| 16.05.2013 | 01.01.2015 | § 54 Abs. 1 | geändert | GS 38.0273 |
+| 16.05.2013 | 01.01.2015 | § 54 Abs. 1, Bst. c. | geändert | GS 38.0273 |
+| 16.05.2013 | 01.01.2015 | Anhang 1 | Inhalt geändert | GS 38.0273 |
+| 16.01.2014 | 01.01.2015 | § 47a | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.045 |
