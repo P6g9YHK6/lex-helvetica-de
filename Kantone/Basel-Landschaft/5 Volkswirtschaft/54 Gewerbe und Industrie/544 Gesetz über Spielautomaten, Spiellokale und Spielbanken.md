@@ -3,7 +3,7 @@ canton: "BL"
 nr: "544"
 title: "Gesetz über Spielautomaten, Spiellokale und Spielbanken"
 link: "https://www.lexfind.ch/fe/de/tol/2188"
-version_date: "2007-01-01"
+version_date: "2015-01-01"
 type: "Gesetz"
 in_force_since: "2001-01-01"
 source_format: "pdf"
@@ -13,7 +13,7 @@ source_format: "pdf"
 
 # Gesetz über Spielautomaten, Spiellokale und Spielbanken
 
-Vom 18. Mai 2000 (Stand 1. Januar 2007)
+Vom 18. Mai 2000 (Stand 1. Januar 2015)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:<sup>1)</sup>
 
@@ -33,7 +33,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:<sup>1)</sup>
 
 ### § 3 Verbotene Spielautomaten <a id="art-3"></a>
 
-<sup>1</sup> Das Aufstellen von Spielautomaten zum öffentlichen Gebrauch und gegen Entgelt ist verboten, wenn Geld- oder Warengewinne abgegeben werden. Vorbehalten bleibt Absatz 2.
+<sup>1</sup> Das Aufstellen von Spielautomaten zum öffentlichen Gebrauch und gegen Entgelt ist verboten, wenn Geld- oder Warengewinne abgegeben werden. Vorbehalten bleibt Absatz 2.
 
 <sup>2</sup> In Spielbanken ist das Aufstellen von Spielautomaten zum öffentlichen Gebrauch und gegen Entgelt nach Massgabe des Bundesgesetzes vom 18. Dezember 1998<sup>2)</sup> über das Glücksspiel und die Spielbanken (Spielbankengesetz) und dessen Ausführungsbestimmungen zulässig.
 
@@ -45,19 +45,19 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:<sup>1)</sup>
 
 GS 33.1366 2
 
-<sup>2</sup> Die Bewilligung wird für Spielautomaten in Spiellokalen nach § 6 Absatz 1 und für Spielautomaten in Gastwirtschaften nach § 6 Absatz 2 durch die Justiz-, Polizei- und Militärdirektion erteilt.
+<sup>2</sup> Die Bewilligung wird für Spielautomaten in Spiellokalen nach § 6 Absatz 1 und für Spielautomaten in Gastwirtschaften nach § 6 Absatz 2 durch die Sicherheitsdirektion erteilt. <sup>*</sup>
 
 <sup>3</sup> Die Bewilligung wird für die Dauer eines Kalenderjahres ausgestellt. Sie lautet auf einen bestimmten Apparat in einer bestimmten Lokalität und kann mit Auflagen verbunden werden.
 
 ### § 5 Funktionstüchtigkeit und Betriebssicherheit; Entzug der Bewilligung; Beschlagnahme von Spielautomaten <a id="art-5"></a>
 
-<sup>1</sup> Die Justiz-, Polizei- und Militärdirektion ist befugt, die Spielautomaten jederzeit auf ihre Funktionstüchtigkeit und Betriebssicherheit zu überprüfen.
+<sup>1</sup> Die Sicherheitsdirektion ist befugt, die Spielautomaten jederzeit auf ihre Funktionstüchtigkeit und Betriebssicherheit zu überprüfen. <sup>*</sup>
 
-<sup>2</sup> Fehlt die Funktionstüchtigkeit oder Betriebssicherheit des Spielautomaten oder ist eine Auflage der Bewilligung nicht erfüllt, so kann die Justiz-, Polizei- und Militärdirektion die Bewilligung vorübergehend oder dauernd entziehen.
+<sup>2</sup> Fehlt die Funktionstüchtigkeit oder Betriebssicherheit des Spielautomaten oder ist eine Auflage der Bewilligung nicht erfüllt, so kann die Sicherheitsdirektion die Bewilligung vorübergehend oder dauernd entziehen. <sup>*</sup>
 
-<sup>3</sup> Unzulässige, unbefugterweise aufgestellte oder nicht bewilligungsgemäss betriebene Spielautomaten können von der Justiz-, Polizei- und Militärdirektion mit den Spielgeldern beschlagnahmt werden. Wenn Gewähr für eine korrekte weitere Verwendung erbracht wird, werden die Spielautomaten, gegebenenfalls unter Auflagen, der berechtigten Person zurückgegeben; andernfalls kann die Justiz-, Polizei- und Militärdirektion sie verwerten, vernichten oder unbrauchbar machen lassen. Die Verwendung allfälliger beschlagnahmter Spielgelder oder des Verwertungserlöses regelt der Strafentscheid.
+<sup>3</sup> Unzulässige, unbefugterweise aufgestellte oder nicht bewilligungsgemäss betriebene Spielautomaten können von der Sicherheitsdirektion mit den Spielgeldern beschlagnahmt werden. Wenn Gewähr für eine korrekte, weitere Verwendung erbracht wird, werden die Spielautomaten, gegebenenfalls unter Auflagen, der berechtigten Person zurückgegeben; andernfalls kann die Sicherheitsdirektion sie verwerten, vernichten oder unbrauchbar machen lassen. Die Verwendung allfälliger, beschlagnahmter Spielgelder oder des Verwertungserlöses regelt der Strafentscheid. <sup>*</sup>
 
-<sup>4</sup> Die Bestimmungen von § 12 Absätze 2 - 4 gelten sinngemäss.
+<sup>4</sup> Die Bestimmungen von § 12 Absätze 2 - 4 gelten sinngemäss.
 
 ## 2 Spiellokale
 
@@ -105,9 +105,9 @@ GS 33.1366 3
 
 <sup>2</sup> Wird ein Spiellokal ohne Bewilligung oder nicht bewilligungsgemäss betrieben oder tritt durch seinen Betrieb eine Ruhestörung oder eine Gefährdung der öffentlichen Ordnung ein, so trifft die Bewilligungsbehörde die erforderlichen Verwaltungsmassnahmen, namentlich persönliche oder betriebliche Auflagen oder die vorübergehende oder dauernde Schliessung des Betriebs.
 
-<sup>3</sup> Die Bewilligungsbehörde kann Verfügungen nach Absatz 2 die aufschiebende Wirkung entziehen, wenn ein erhebliches öffentliches Interesse am sofortigen Vollzug besteht, namentlich bei schwerwiegender Störung der öffentlichen Ruhe, Ordnung oder Sicherheit, oder wenn der Jugendschutz es gebietet.
+<sup>3</sup> Die Bewilligungsbehörde kann Verfügungen nach Absatz 2 die aufschiebende Wirkung entziehen, wenn ein erhebliches öffentliches Interesse am sofortigen Vollzug besteht, namentlich bei schwerwiegender Störung der öffentlichen Ruhe, Ordnung oder Sicherheit, oder wenn der Jugendschutz es gebietet.
 
-<sup>4</sup> Unter den Voraussetzungen von Absatz 2 kann die Polizei geeignete Sofortmassnahmen ergreifen, wenn ein sofortiges Einschreiten erforderlich ist. Sie benachrichtigt unverzüglich die Bewilligungsbehörde, welche über Massnahmen nach Absatz 2 befindet.
+<sup>4</sup> Unter den Voraussetzungen von Absatz 2 kann die Polizei geeignete Sofortmassnahmen ergreifen, wenn ein sofortiges Einschreiten erforderlich ist. Sie benachrichtigt unverzüglich die Bewilligungsbehörde, welche über Massnahmen nach Absatz 2 befindet.
 
 GS 33.1366 4
 
@@ -131,11 +131,17 @@ GS 33.1366 4
 
 ### § 15 Abgaben <a id="art-15"></a>
 
-<sup>1</sup> An Abgaben erheben: a. der Kanton für Spielautomaten in Gastwirtschaften oder Spiellokalen pro Apparat jährlich bis 1'000 Fr. b. die Gemeinde für Spiellokale je nach Anzahl der Geräte jährlich bis 10'000 Fr. c. der Kanton für sich und zuhanden der Standortgemeinde für Spielbanken den nach der Gesetzgebung des Bundes zulässigen Höchstansatz.
+<sup>1</sup> An Abgaben erheben:
 
-<sup>2</sup> Der Regierungsrat bestimmt, welcher Anteil der Abgabe gemäss Absatz 1 Buchstabe c dem Kanton und der Standortgemeinde zukommt. Er erlässt Vorschriften über den Bezug der Abgaben und die Auszahlung an die Standortgemeinde.
+a. der Kanton für Spielautomaten in Gastwirtschaften oder Spiellokalen pro Apparat jährlich bis 1'000 Fr.
 
-<sup>3</sup> Der gemäss Absatz 1 Buchstabe c auf den Kanton entfallende Abgabenertrag ist insbesondere für die Förderung des Tourismus, für kulturelle Zwecke sowie für Massnahmen gegen die Spielsucht und deren Folgen zu verwenden.
+b. die Gemeinde für Spiellokale je nach Anzahl der Geräte jährlich bis 10'000 Fr.
+
+c. der Kanton für sich und zuhanden der Standortgemeinde für Spielbanken den nach der Gesetzgebung des Bundes zulässigen Höchstansatz.
+
+<sup>2</sup> Der Regierungsrat bestimmt, welcher Anteil der Abgabe gemäss Absatz 1 Buchstabe c dem Kanton und der Standortgemeinde zukommt. Er erlässt Vorschriften über den Bezug der Abgaben und die Auszahlung an die Standortgemeinde.
+
+<sup>3</sup> Der gemäss Absatz 1 Buchstabe c auf den Kanton entfallende Abgabenertrag ist insbesondere für die Förderung des Tourismus, für kulturelle Zwecke sowie für Massnahmen gegen die Spielsucht und deren Folgen zu verwenden.
 
 1\) <sup>SR 935.52</sup> 2) <sup>SR 935.52</sup> 3) <sup>SGS</sup><sup>180</sup><sup>, GS 24.293</sup>
 
@@ -143,7 +149,7 @@ GS 33.1366 5
 
 ### § 16 Gebühren <a id="art-16"></a>
 
-<sup>1</sup> Für Bewilligungen, Kontrollen, Verwaltungsmassnahmen, Entscheide und Dienstleistungen aller Art werden Gebühren von 40 Fr. bis 2'000 Fr. erhoben.
+<sup>1</sup> Für Bewilligungen, Kontrollen, Verwaltungsmassnahmen, Entscheide und Dienstleistungen aller Art werden Gebühren von 40 Fr. bis 2'000 Fr. erhoben.
 
 <sup>2</sup> Die Gebühren werden nach Aufwand festgelegt.
 
@@ -173,6 +179,11 @@ GS 33.1366 6
 |---|---|---|---|---|
 | 18.05.2000 | 01.01.2001 | Erlass | Erstfassung | GS 33.1366 |
 | 21.04.2005 | 01.01.2007 | § 17 | totalrevidiert | GS 35.1087 |
+| 13.02.2014 | 01.01.2015 | § 4 Abs. 2 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 5 Abs. 1 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 5 Abs. 2 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 5 Abs. 3 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.067 |
 
 GS 33.1366 * Änderungstabellen am Schluss des Erlasses 7
 
@@ -181,18 +192,27 @@ GS 33.1366 * Änderungstabellen am Schluss des Erlasses 7
 | Element | Beschluss | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 18.05.2000 | 01.01.2001 | Erstfassung | GS 33.1366 |
+| § 4 Abs. 2 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
+| § 5 Abs. 1 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
+| § 5 Abs. 2 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
+| § 5 Abs. 3 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
 
 ### § 17 <sup>21.04.2005</sup> <sup>01.01.2007</sup> <sup>totalrevidiert</sup> <sup>GS 35.1087</sup> <a id="art-17-2"></a>
 
-GS 33.1366 * Änderungstabellen am Schluss des Erlasses Erlasstitel Gesetz über Spielautomaten, Spiellokale und Spielbanken
+| Anhang 1 | 13.02.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.067 |
+|---|---|---|---|---|
 
-SGS-Nr.
+GS 33.1366 * Änderungstabellen am Schluss des Erlasses
+
+## Erlasstitel Gesetz über Spielautomaten, Spiellokale und Spielbanken
+
+SGS-Nr. 544
 
 GS-Nr. 33.1366
 
-Erlassdatum 18. Mai 2000 (Traktandum 8; LRV 2000-017)
+Erlassdatum 18.05.2000 (2000/017, Totalrevision)
 
-In Kraft seit 1. Januar 2001
+Dauer 01.01.2001–31.12.2020
 
 \> Übersicht Systematische Gesetzessammlung des Kantons BL
 
@@ -200,6 +220,14 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
-| 21.04.2005 | 35.1087 | 01.01.2007 | LRV 2004-236 |
+| Datum | GS-Nr. | In Kraft seit Bemerkungen |
+|---|---|---|
+
+10.09.2020 2020.100 01.01.2021 Aufhebung mit 2020/52, Erlass EG BGS
+
+13.02.2014 2014.067 01.01.2015 2013/198, Einführung Gewerbeparkkarte
+
+| 21.04.2005 | 35.1087 | 01.01.2007 2004/236, Rev. EG StGB / Erlass |
+|---|---|---|
+
+Übertretungsstrafgesetz
