@@ -4,7 +4,7 @@ nr: "362"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 short: "EG KVG"
 link: "https://bl.clex.ch/app/de/texts_of_law/362"
-version_date: "2014-01-01"
+version_date: "2015-01-01"
 type: "Gesetz"
 adopted: "1996-03-25"
 in_force_since: "2004-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EG KVG)
 
-Vom 25.03.1996 (Stand 01.01.2014)
+Vom 25.03.1996 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -89,20 +89,27 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>1</sup> Obligatorisch Krankenpflegeversicherte mit unteren und mittleren Einkommen haben Anspruch auf Prämienverbilligung.
 
+<sup>1<sup>bis</sup></sup> Junge Erwachsene bis 25 Jahre haben keinen Anspruch auf Prämienverbilligung, wenn ihre Eltern in günstigen wirtschaftlichen Verhältnissen leben und wenn für sie eine Ausbildungszulage nach dem Bundesgesetz über die Familienzulagen[^art_8-1] ausgerichtet wird. Dies gilt nicht für Personen, die verheiratet sind oder in eingetragener Partnerschaft leben oder denen bei der Staatssteuer ein Kinderabzug gewährt wird oder die Sozialhilfe beziehen.
+
 <sup>2</sup> Die Höhe der Prämienverbilligung entspricht der Differenz zwischen der Jahresrichtprämie und einem Prozentanteil am massgebenden Jahreseinkommen.
 
 <sup>2<sup>bis</sup></sup> Der ausbezahlte Betrag darf die tatsächlich bezahlte Prämie nicht übersteigen.
 
 <sup>3</sup> Für anspruchsberechtigte Kinder sowie anspruchsberechtigten jungen Erwachsenen bis 25 Jahre wird mindestens 50% der entsprechenden kantonalen Jahresrichtprämie ausgerichtet.
 
-### § 8a Einkommensobergrenzen, Prozentanteil und Jahresrichtprämie <a id="art-8a"></a>
+[^art_8-1]: SR 836.2
+
+### § 8a Einkommensobergrenzen, Prozentanteil, Jahresrichtprämie und günstige wirtschaftliche Verhältnisse <a id="art-8a"></a>
 
 <sup>1</sup> Der Landrat legt fest:
 
 - a. für verschiedene Berechnungseinheiten die anspruchsabschliessenden Obergrenzen des massgebenden Jahreseinkommens,
 - b. den Prozentanteil am massgebenden Jahreseinkommen.
 
-<sup>2</sup> Der Regierungsrat legt die Jahresrichtprämien für jede bundesrechtliche Prämienkategorie fest. Diejenige für Erwachsene legt er mindestens 20% unter dem kantonalen Prämiendurchschnitt für die obligatorische Krankenpflegeversicherung fest.
+<sup>2</sup> Der Regierungsrat legt fest:
+
+- a. die Jahresrichtprämien für jede bundesrechtliche Prämienkategorie, wobei diejenige für Erwachsene mindestens 20% unter dem kantonalen Prämiendurchschnitt für die obligatorische Krankenpflegeversicherung liegt;
+- b. die Untergrenzen des massgebenden Jahreseinkommens für günstige, wirtschaftliche Verhältnisse von Eltern junger Erwachsener, wobei diese mindestens um den Faktor 2,75 grösser sind als die anspruchsabschliessenden Obergrenzen des massgebenden Jahreinkommens der jeweiligen Berechnungseinheiten.
 
 ### § 9 Massgebendes Jahreseinkommen <a id="art-9"></a>
 
@@ -162,6 +169,8 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 ### § 12 Mitwirkung der Betroffenen <a id="art-12"></a>
 
 <sup>1</sup> Personen, die Anspruch auf Prämienverbilligung erheben, haben den Vollzugsbehörden alle zur Abklärung der Anspruchsberechtigung erforderlichen Angaben wahrheitsgetreu zu vermitteln. Dies gilt auch für Angaben zur Vermeidung von Mehrfachsubventionen.
+
+<sup>2</sup> Bei der Bearbeitung von Gesuchen von jungen Erwachsenen können zur Überprüfung der wirtschaftlichen Verhältnisse ihrer Eltern deren Steuerdaten beigezogen werden, wenn diese im Kanton Basel-Landschaft Wohnsitz haben.
 
 ### § 12a … <a id="art-12a"></a>
 
@@ -292,7 +301,7 @@ Fundstelle: GS 32.474
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/447)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/649)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -339,3 +348,10 @@ Fundstelle: GS 32.474
 | 31.10.2013 | 01.01.2014 | § 9 Abs. 2 | geändert | GS 2014.001 |
 | 14.11.2013 | 01.01.2014 | § 12b | eingefügt | GS 2014.013 |
 | 14.11.2013 | 01.01.2014 | § 12c | eingefügt | GS 2014.013 |
+| 08.05.2014 | 01.01.2015 | § 8 Abs. 1<sup>bis</sup> | eingefügt | GS 2014.078 |
+| 08.05.2014 | 01.01.2015 | § 8a | Titel geändert | GS 2014.078 |
+| 08.05.2014 | 01.01.2015 | § 8a Abs. 2 | geändert | GS 2014.078 |
+| 08.05.2014 | 01.01.2015 | § 8a Abs. 2, Bst. a. | eingefügt | GS 2014.078 |
+| 08.05.2014 | 01.01.2015 | § 8a Abs. 2, Bst. b. | eingefügt | GS 2014.078 |
+| 08.05.2014 | 01.01.2015 | § 12 Abs. 2 | eingefügt | GS 2014.078 |
+| 08.05.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.078 |
