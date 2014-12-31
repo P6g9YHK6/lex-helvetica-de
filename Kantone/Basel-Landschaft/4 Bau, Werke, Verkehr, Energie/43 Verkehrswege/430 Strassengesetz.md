@@ -3,7 +3,7 @@ canton: "BL"
 nr: "430"
 title: "Strassengesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/430"
-version_date: "2008-01-01"
+version_date: "2015-01-01"
 type: "Gesetz"
 adopted: "1986-03-24"
 in_force_since: "2003-05-19"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Strassengesetz
 
-Vom 24.03.1986 (Stand 01.01.2008)
+Vom 24.03.1986 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -290,7 +290,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 ### § 35 Festsetzung, Eröffnung und Fälligkeit der dem Kanton geschuldeten Beiträge <a id="art-35"></a>
 
-<sup>1</sup> Die dem Kanton geschuldeten Beiträge werden durch die Bau- und Landwirtschaftsdirektion aufgrund der in diesem Gesetz enthaltenen Kriterien festgesetzt.
+<sup>1</sup> Die dem Kanton geschuldeten Beiträge werden durch die Bau- und Umweltschutzdirektion aufgrund der in diesem Gesetz enthaltenen Kriterien festgesetzt.
 
 <sup>2</sup> Die Beiträge werden den betroffenen Gemeinden und Dritten mit der Projektvorlage eröffnet. Der definitive Beitrag ergibt sich aufgrund der Gesamtabrechnung. Die Fälligkeit von Teilzahlungen der Beiträge von Gemeinden und Dritten wird entsprechend dem Baufortschritt durch die Bau- und Umweltschutzdirekion bestimmt.
 
@@ -303,6 +303,102 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 ### § 37 Unterhalt und Betrieb von Strassenbeleuchtungsanlagen <a id="art-37"></a>
 
 <sup>1</sup> Die Kosten für Unterhalt und Betrieb von Beleuchtungsanlagen an Kantonsstrassen trägt der Kanton. Innerhalb des Baugebietes tragen die Gemeinden die Energiekosten.
+
+## 6<sup>bis</sup> Gewerbeparkkarte
+
+### § 37a Ausgabe <a id="art-37a"></a>
+
+<sup>1</sup> Der Kanton stellt eine Gewerbeparkkarte aus, mit welcher gewerblich genutzte Fahrzeuge erleichtert parkiert werden können.
+
+### § 37b Bezug der Gewerbeparkkarte <a id="art-37b"></a>
+
+<sup>1</sup> Für jedes gewerblich genutzte Fahrzeug kann eine Gewerbeparkkarte bezogen werden.
+
+<sup>2</sup> Gewerbeparkkarten sind weder unter den Firmenfahrzeugen noch auf andere Gewerbebetriebe übertragbar.
+
+<sup>3</sup> Der Bezug steht basellandschaftlichen, ausserkantonalen und ausländischen Gewerbetreibenden offen.
+
+### § 37c Fahrzeugeinsatz <a id="art-37c"></a>
+
+<sup>1</sup> Der Gewerbebetrieb muss im Antrag auf Erteilung einer Gewerbeparkkarte glaubhaft darlegen, dass er für den Transport von Material, Maschinen oder Werkzeug ein Fahrzeug benötigt und
+
+- a. ihm aufgrund des Gewichts, der Grösse oder der Beschaffenheit der Ladung der Transport in einem öffentlichen Verkehrsmittel nicht zugemutet werden kann oder
+- b. er auf die Mitführung eines Ersatzteil- oder Werkzeugsortiments angewiesen ist.
+
+<sup>2</sup> Für Fahrzeuge mit gewerbetypischen Karosserieformen (Lieferwagen, Kastenwagen, Kombi, vergleichbare Karosserieformen) bestätigen die Inhaberinnen oder Inhaber oder die Geschäftsführenden des Gewerbebetriebs mit ihrer Unterschrift die Richtigkeit der Angaben im Antrag auf Erteilung der Gewerbeparkkarte.
+
+<sup>3</sup> Bei Fahrzeugen mit anderen Karosserieformen kann die Amtsstelle eine Begutachtung des Fahrzeugs auf dem Amt verlangen.
+
+<sup>4</sup> Der Geschäftssitz gilt nicht als Einsatzort.
+
+### § 37d Fahrzeugbeschriftung <a id="art-37d"></a>
+
+<sup>1</sup> Während der Nutzung der Gewerbeparkkarte müssen die Fahrzeuge entweder von aussen mit der Unternehmensbezeichnung versehen sein, oder es muss ein Schild hinter die Fahrzeugscheibe gelegt werden.
+
+### § 37e Parkierberechtigungen <a id="art-37e"></a>
+
+<sup>1</sup> Es gelten folgende Parkierberechtigungen (inklusive Anhänger) auf öffentlichem Grund, ausgenommen mit Schranken abgesperrte Parkflächen oder Parkhäuser:
+
+- a. Zeitlich unbegrenztes Parkieren in der blauen Zone[^art_37e-1];
+- b. zeitlich unbegrenztes Parkieren auf Parkierungsflächen, die ein Parkieren von 2 Stunden und länger zulassen;
+- c. Parkieren bis maximal 4 Stunden an Stellen, für die ein Parkverbot gilt, wobei
+  - 1. Parkierverbote gemäss Artikel 19 Absätze 2-4 der Verkehrsregelnverordnung[^art_37e-2] zu beachten sind;
+  - 2. der Beginn der Parkzeit mit der Parkscheibe anzuzeigen ist;
+  - 3. Flächen mit der Aufschrift «Polizei», «Taxi» oder dergleichen ausgenommen sind.
+
+<sup>2</sup> Fahrzeuge, die berechtigterweise mit einer Gewerbeparkkarte parkiert sind, müssen keine weiteren, öffentlichen Parkierungsgebühren (Parkuhren usw.) entrichten.
+
+<sup>3</sup> Die Parkierberechtigung ist auf den notwendigen Fahrzeugeinsatz (§37c) und auf die Dauer des Arbeitseinsatzes beschränkt.
+
+<sup>4</sup> Die Gewerbeparkkarte ist von aussen gut sichtbar hinter der Frontscheibe anzubringen.
+
+[^art_37e-1]: Artikel 48 Absatz 2 Buchstabe a Strassensignalisationsverordnung (SR 741.21)
+[^art_37e-2]: Verkehrsregelnverordnung vom 13. November 1962 (VRV; SR 741.11)
+
+### § 37f Gebühren <a id="art-37f"></a>
+
+<sup>1</sup> Die Gebühr für die Gewerbeparkkarte beträgt 100 Franken pro Jahr.
+
+### § 37g Einnahmenverteilung <a id="art-37g"></a>
+
+<sup>1</sup> Der Kanton erhält 30 Franken für jede ausgestellte Gewerbeparkkarte.
+
+<sup>2</sup> 70 Franken werden im Verhältnis der Anzahl Einwohnerinnen und Einwohner unter den Gemeinden aufgeteilt.
+
+### § 37h Gewerbeparkkarten der Gemeinden <a id="art-37h"></a>
+
+<sup>1</sup> Die Gemeinden können für ihr Gebiet eigene Gewerbeparkkarten vorsehen.
+
+<sup>2</sup> Sie regeln den Bezug, die Berechtigungen und die Gebühren selbst.
+
+<sup>3</sup> Einschränkungen für ortsfremde Gewerbetreibende sind unzulässig.
+
+### § 37i Ausserkantonale Gewerbeparkkarten <a id="art-37i"></a>
+
+<sup>1</sup> Der Regierungsrat kann mit anderen Kantonen, mit ausserkantonalen Gemeinden oder mit ausländischen Behörden einen Staatsvertrag über die Ausstellung von Gewerbeparkkarten im Paket abschliessen.
+
+<sup>2</sup> Der Regierungsrat schliesst die Staatsverträge im Sinne von § 77 Absatz 1 Buchstabe d der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^art_37i-1] endgültig ab.
+
+<sup>3</sup> Ein Staatsvertrag darf abgeschlossen werden, sofern folgende Voraussetzungen erfüllt sind:
+
+- a. Der Fahrzeugeinsatz und die Parkierberechtigung sind im Vertragsgebiet mindestens im Umfang gemäss § 37c und § 37e auf allen Parkfeldern gewährleistet; es gibt keine weitergehenden Ausnahmen.
+- b. Die Gebühr für das Paket der Gewerbeparkkarten muss tiefer sein als die Summe der einzelnen Gewerbeparkkarten.
+- c. Der Gebührenanteil der Gemeinden von mindestens 70 Franken muss gewahrt bleiben.
+- d. Einnahmenverteilung: Nach Abzug von 30 Franken zugunsten der ausstellenden Behörde werden die Einnahmen im Verhältnis der Gebühren der Einzel-Gewerbeparkkarten der Vereinbarungspartner geteilt; die innerkantonale Verteilung richtet sich nach § 37g Absatz 2.
+- e. Der Bezug steht basellandschaftlichen, ausserkantonalen und ausländischen Gewerbebetrieben offen.
+
+[^art_37i-1]: SGS [100](https://bl.clex.ch/data/100/de), GS 29.276
+
+### § 37j Strafbestimmungen <a id="art-37j"></a>
+
+<sup>1</sup> Widerhandlungen gegen obige Vorschriften werden mit einer Busse in gleicher Höhe geahndet, wie sie die Ordnungsbussenverordnung[^art_37j-1] betreffend Parkscheiben (für die blaue Zone) vorsieht.
+
+<sup>2</sup> Das vereinfachte Verfahren gemäss Ordnungsbussengesetz[^art_37j-2] und Ordnungsbussenverordnung ist sinngemäss anwendbar.
+
+<sup>3</sup> Vorbehalten bleiben die eidgenössischen Strafbestimmungen.
+
+[^art_37j-1]: SR 741.031
+[^art_37j-2]: SR 741.03
 
 ## 7 Verwaltung und Benutzung der Strassen
 
@@ -327,7 +423,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 - a. von der Bau- und Umweltschutzdirektion für Kantonsstrassen,
 - b. vom Gemeinderat für Gemeindestrassen.
 
-<sup>3</sup> Der Regierungsrat setzt die Gebühren für die durch die Bau- und Landwirtschaftsdirektion ausgestellten Bewilligungen fest. Die Gebühren für Bewilligungen an Gemeindestrassen legt der Gemeinderat fest.
+<sup>3</sup> Der Regierungsrat setzt die Gebühren für die durch die Bau- und Umweltschutzdirektion ausgestellten Bewilligungen fest. Die Gebühren für Bewilligungen an Gemeindestrassen legt der Gemeinderat fest.
 
 ### § 41 Bauten und Anlagen im, über und unter dem Strassenareal <a id="art-41"></a>
 
@@ -408,7 +504,7 @@ Fundstelle: GS 29.252
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/616)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/780)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -440,3 +536,17 @@ Fundstelle: GS 29.252
 | 21.06.2007 | 01.01.2008 | § 38 Abs. 1 | geändert | GS 36.265 |
 | 21.06.2007 | 01.01.2008 | § 40 Abs. 2, Bst. a. | geändert | GS 36.265 |
 | 21.06.2007 | 01.01.2008 | § 41 Abs. 2, Bst. a. | geändert | GS 36.265 |
+| 13.02.2014 | 01.01.2015 | § 35 Abs. 1 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | Titel 6<sup>bis</sup> | eingefügt | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 37a | eingefügt | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 37b | eingefügt | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 37c | eingefügt | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 37d | eingefügt | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 37e | eingefügt | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 37f | eingefügt | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 37g | eingefügt | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 37h | eingefügt | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 37i | eingefügt | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 37j | eingefügt | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 40 Abs. 3 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.067 |
