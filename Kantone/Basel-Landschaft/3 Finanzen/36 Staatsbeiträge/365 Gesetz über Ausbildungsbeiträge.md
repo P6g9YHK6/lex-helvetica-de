@@ -3,7 +3,7 @@ canton: "BL"
 nr: "365"
 title: "Gesetz über Ausbildungsbeiträge"
 link: "https://bl.clex.ch/app/de/texts_of_law/365"
-version_date: "2014-08-01"
+version_date: "2015-01-01"
 type: "Gesetz"
 adopted: "1994-12-05"
 in_force_since: "1995-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Gesetz über Ausbildungsbeiträge
 
-Vom 05.12.1994 (Stand 01.08.2014)
+Vom 05.12.1994 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -114,7 +114,7 @@ folgende Beträge nicht übersteigen:
 - b. in Weiterbildung, in Zweitausbildung oder in Umschulung aus wirtschaftlichen, gesundheitlichen oder anderen achtenswerten Gründen nach erster, anerkannter Berufsausbildung und mindestens zweijähriger finanzieller Unabhängigkeit durch eigene Erwerbstätigkeit oder bei gleichwertiger Familientätigkeit: 120'000 Fr.
 - c. bei gesuchstellenden Personen, die verheiratet sind, sich in eingetragener Partnerschaft befinden oder in einer gefestigten Lebensgemeinschaft leben: 150'000 Fr.
 
-<sup>3</sup> Bei geschiedenen, gerichtlich getrennten oder ledigen Eltern kommt der Grundbetrag desjenigen Teils in Betracht, der die elterliche Gewalt innehat oder innehatte, vermehrt um die für den Bewerber oder die Bewerberin vereinbarten Kindesalimente. Bestand nie eine Regelung der elterlichen Gewalt, so bilden die anrechenbaren Einkommen beider Elternteile den Grundbetrag, wobei Mehrkosten in die Berechnung einbezogen werden.
+<sup>3</sup> Bei geschiedenen, gerichtlich getrennten oder ledigen Eltern kommt der Grundbetrag desjenigen Teils in Betracht, der die elterliche Sorge innehat oder innehatte, vermehrt um die für den Bewerber oder die Bewerberin vereinbarten Kindesalimente. Bestand nie eine Regelung der elterlichen Sorge, so bilden die anrechenbaren Einkommen beider Elternteile den Grundbetrag, wobei Mehrkosten in die Berechnung einbezogen werden.
 
 <sup>4</sup> Für jedes Kind der Familie, das zu einem Steuerabzug berechtigt, wird der Grundbetrag um 5'000 Fr. vermindert.
 
@@ -259,7 +259,7 @@ Fundstelle: GS 32.99
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/764)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/792)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -281,3 +281,5 @@ Fundstelle: GS 32.99
 | 31.10.2013 | 01.08.2014 | § 9 Abs. 1 | geändert | GS 2014.072 |
 | 31.10.2013 | 01.08.2014 | § 9 Abs. 2 | geändert | GS 2014.072 |
 | 31.10.2013 | 01.08.2014 | § 9 Abs. 4 | geändert | GS 2014.072 |
+| 13.02.2014 | 01.01.2015 | § 9 Abs. 3 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.067 |

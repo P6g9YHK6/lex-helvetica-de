@@ -4,7 +4,7 @@ nr: "454"
 title: "Gesetz über die Nutzung und den Schutz des Grundwassers"
 short: "Grundwassergesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/454"
-version_date: "2007-01-01"
+version_date: "2015-01-01"
 type: "Gesetz"
 adopted: "1967-04-03"
 in_force_since: "1995-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Grundwassergesetz)
 
-Vom 03.04.1967 (Stand 01.01.2007)
+Vom 03.04.1967 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:
 
@@ -41,7 +41,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:
 
 ### § 5 Bewilligung <a id="art-5"></a>
 
-<sup>1</sup> Die Baudirektion erteilt die Bewilligung für Sondierungen. Die Gemeinden sind vor der Erteilung der Bewilligung anzuhören.
+<sup>1</sup> Die Bau- und Umweltschutzdirektion erteilt die Bewilligung für Sondierungen. Die Gemeinden sind vor der Erteilung der Bewilligung anzuhören.
 
 <sup>2</sup> Die Bewilligung wird auf die Dauer von höchstens 2 Jahren ausgestellt und ist nicht übertragbar.
 
@@ -57,15 +57,17 @@ Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:
 
 ### § 8 Gesuch um Erteilung und Abänderung der Konzession <a id="art-8"></a>
 
-<sup>1</sup> Das Gesuch um Erteilung oder Abänderung und Erweiterung einer Konzession zur Erschliessung und Nutzung des Grundwassers ist der Baudirektion einzureichen.
+<sup>1</sup> Das Gesuch um Erteilung oder Abänderung und Erweiterung einer Konzession zur Erschliessung und Nutzung des Grundwassers ist der Bau- und Umweltschutzdirektion einzureichen.
 
-<sup>2</sup> Im Sinne von § 40 Absatz 3 des Enteignungsgesetzes lässt die Baudirektion das Gesuch in der betreffenden Gemeinde während 20 Tagen öffentlich auflegen. Einsprachen gegen die Erteilung einer Konzession müssen spätestens 10 Tage nach Ablauf der Planauflage beim Gemeinderat schriftlich eingereicht werden.
+<sup>2</sup> Im Sinne von § 40 Abs. 3 des Enteignungsgesetzes[^art_8-1] lässt die Bau- und Umweltschutzdirektion das Gesuch in der betreffenden Gemeinde während 20 Tagen öffentlich auflegen. Einsprachen gegen die Erteilung einer Konzession müssen spätestens 10 Tage nach Ablauf der Planauflage beim Gemeinderat schriftlich eingereicht werden.
+
+[^art_8-1]: [SGS 410](https://bl.clex.ch/data/410/de/art40)
 
 ### § 9 Erschliessung durch den Kanton <a id="art-9"></a>
 
 <sup>1</sup> Der Kanton kann Grundwasser selbst erschliessen. Der Entscheid über eine solche Erschliessung steht dem Landrat zu.
 
-<sup>2</sup> Planauflageverfahren und Einsprachen richten sich im übrigen nach § 8 Absatz 2.
+<sup>2</sup> Planauflageverfahren und Einsprachen richten sich im übrigen nach § 8 Abs. 2.
 
 ### § 10 Erteilung der Konzession <a id="art-10"></a>
 
@@ -79,7 +81,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:
 
 ### § 11 Verweigerung oder bedingte Erteilung <a id="art-11"></a>
 
-<sup>1</sup> Die Erteilung der Konzession kann aufgehoben, ganz oder teilweise verweigert, an Bedingungen geknüpft oder von der Leistung einer angemessenen Sicherheit abhängig gemacht werden, insbesondere wenn
+<sup>1</sup> Die Erteilung der Konzession kann aufgehoben, ganz oder teilweise verweigert, an Bedingungen geknüpft oder von der Leistung einer angemessenen Sicherheit abhängig gemacht werden, insbesondere wenn:
 
 - 1. eine Beeinträchtigung der bestehenden öffentlichen Rechte oder der bereits bewilligten oder zukünftigen öffentlichen Nutzungen zu befürchten ist;
 - 2. das Vorhaben die Fruchtbarkeit des Bodens oder den Wasserhaushalt eines grösseren Umkreises benachteiligt oder schädliche Bodensenkungen erwarten lässt;
@@ -87,7 +89,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:
 
 ### § 12 Dauer der Konzession <a id="art-12"></a>
 
-<sup>1</sup> Die Konzession zur Erschliessung und Nutzung von Grundwasser wird für private Wasserversorgungen auf die Dauer von 10 bis 30 Jahren, für öffentliche Werke auf die Dauer von 30 bis 50 Jahren erteilt. Sie kann erneuert werden.
+<sup>1</sup> Die Konzession zur Erschliessung und Nutzung von Grundwasser wird für private Wasserversorgungen auf die Dauer von 10–30 Jahren, für öffentliche Werke auf die Dauer von 30–50 Jahren erteilt. Sie kann erneuert werden.
 
 ### § 13 Nachträgliche Bedingungen <a id="art-13"></a>
 
@@ -123,7 +125,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:
 
 ### § 20 Übertragung der Konzession <a id="art-20"></a>
 
-<sup>1</sup> Eine Übertragung der Konzession bedarf der Genehmigung des Regierungsrates.
+<sup>1</sup> Eine Übertragung der Konzession bedarf der Genehmigung des Regierungsrats.
 
 ### § 21 Erlöschen der Konzession <a id="art-21"></a>
 
@@ -135,7 +137,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:
 
 ### § 22 Widerruf <a id="art-22"></a>
 
-<sup>1</sup> Eine Konzession kann jederzeit ohne Entschädigung widerrufen, ganz oder teilweise abgeändert werden, wenn
+<sup>1</sup> Eine Konzession kann jederzeit ohne Entschädigung widerrufen, ganz oder teilweise abgeändert werden, wenn:
 
 - 1. der Konzessionär trotz vorangegangener Verwarnung den in der Verleihungsurkunde aufgestellten Bestimmungen zuwiderhandelt oder gesetzliche Vorschriften verletzt;
 - 2. vorher bestehende Nutzungen durch die Konzession erheblich beeinträchtigt werden.
@@ -154,12 +156,14 @@ Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:
 
 ### § 26 Ableitung von Quellen und Grundwasser <a id="art-26"></a>
 
-<sup>1</sup> Die Ableitung oder Veränderung des Abflusses von Quell- und Grundwasser bedarf der Bewilligung des Regierungsrates (Artikel 705 ZGB), insbesondere wenn:
+<sup>1</sup> Die Ableitung oder Veränderung des Abflusses von Quell- und Grundwasser bedarf der Bewilligung des Regierungsrats (Art. 705 ZGB[^art_26-1]), insbesondere wenn:
 
-- 1. das Wasser über den häuslichen, landwirtschaftlichen oder gewerblichen Eigenbedarf des Ursprungsgrundstückes hinaus von einem grösseren Kreis von Anliegern benützt wird oder werden soll;
+- 1. das Wasser über den häuslichen, landwirtschaftlichen oder gewerblichen Eigenbedarf des Ursprungsgrundstücks hinaus von einem grösseren Kreis von Anliegern benützt wird oder werden soll;
 - 2. das Wasser für die Fruchtbarkeit des Bodens in einem grösseren Umkreis unentbehrlich ist;
 - 3. die Wasserführung eines öffentlichen Gewässers in erheblicher Weise beeinträchtigt würde;
 - 4. die Ableitung über die Kantonsgrenze hinaus erfolgen soll.
+
+[^art_26-1]: [SR 210](https://db.clex.ch/link/Bund/210/de)
 
 ### § 27 Entschädigung <a id="art-27"></a>
 
@@ -207,23 +211,23 @@ Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:
 
 ### § 35 Sicherheitsleistungen <a id="art-35"></a>
 
-<sup>1</sup> Die Baudirektion kann von Amtes wegen oder auf Antrag eines benachbarten Grundeigentümers oder Nutzungsberechtigten vom Bewerber eine angemessene Sicherheitsleistung verlangen, bevor sie eine Bewilligung zur Durchführung von Sondierungen oder eine Konzession zur Grundwassernutzung oder -anreicherung erteilt.
+<sup>1</sup> Die Bau- und Umweltschutzdirektion kann von Amtes wegen oder auf Antrag eines benachbarten Grundeigentümers oder Nutzungsberechtigten vom Bewerber eine angemessene Sicherheitsleistung verlangen, bevor sie eine Bewilligung zur Durchführung von Sondierungen oder eine Konzession zur Grundwassernutzung oder -anreicherung erteilt.
 
-<sup>2</sup> Der Umfang der Sicherheitsleistung wird von der Baudirektion festgesetzt.
+<sup>2</sup> Der Umfang der Sicherheitsleistung wird von der Bau- und Umweltschutzdirektion festgesetzt.
 
 ## 7 Zuständigkeit und Strafbestimmungen
 
 ### § 36 Zuständigkeit <a id="art-36"></a>
 
-<sup>1</sup> Sofern dieses Gesetz nicht ausdrücklich etwas anderes bestimmt, entscheidet über alle mit dem Vollzug zusammenhängenden Fragen nicht privatrechtlicher Natur die Baudirektion. Sie hat bei Trinkwasserfragen die Vernehmlassung der Sanitätsdirektion einzuholen.
+<sup>1</sup> Sofern dieses Gesetz nicht ausdrücklich etwas anderes bestimmt, entscheidet über alle mit dem Vollzug zusammenhängenden Fragen nicht privatrechtlicher Natur die Bau- und Umweltschutzdirektion. Sie hat bei Trinkwasserfragen die Vernehmlassung der Volkswirtschafts- und Gesundheitsdirektion einzuholen.
 
 ### § 37 Strafbestimmungen <a id="art-37"></a>
 
 <sup>1</sup> Wer den Bestimmungen dieses Gesetzes und der gestützt darauf erlassenen Vorschriften zuwiderhandelt, wird mit Busse bestraft.
 
-<sup>2</sup> Bei fahrlässigen Übertretungen kann eine Busse bis zu 10'000 Fr. ausgesprochen werden.
+<sup>2</sup> Bei fahrlässigen Übertretungen kann eine Busse bis zu CHF 10'000.– ausgesprochen werden.
 
-<sup>3</sup> Die Gerichte sind verpflichtet, in allen Fällen die Vernehmlassung der Bau- und Sanitätsdirektion einzuholen und ihnen von ihren Urteilen Kenntnis zu geben.
+<sup>3</sup> Die Gerichte sind verpflichtet, in allen Fällen die Vernehmlassung der Bau- und Umweltschutzdirektion sowie der Volkswirtschafts- und Gesundheitsdirektion einzuholen und ihnen von ihren Urteilen Kenntnis zu geben.
 
 <sup>4</sup> Unabhängig von der Strafverfolgung kann der Regierungsrat die Entfernung oder Abänderung vorschriftswidrig erstellter Anlagen verfügen und gegebenenfalls die Ersatzvornahme auf Kosten der Eigentümer anordnen.
 
@@ -241,7 +245,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:
 
 ### § 39 Wasserkataster <a id="art-39"></a>
 
-<sup>1</sup> Die Grundwassernutzungs- und -anreicherungsanlagen sind in einen Wasserkataster einzutragen, der von der Baudirektion zu führen ist. Er hat alle Angaben über die rechtlichen und technischen Verhältnisse der konzessionierten Anlagen zu enthalten.
+<sup>1</sup> Die Grundwassernutzungs- und -anreicherungsanlagen sind in einen Wasserkataster einzutragen, der von der Bau- und Umweltschutzdirektion zu führen ist. Er hat alle Angaben über die rechtlichen und technischen Verhältnisse der konzessionierten Anlagen zu enthalten.
 
 ### § 40 Auflage des Wasserkatasters <a id="art-40"></a>
 
@@ -249,7 +253,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:
 
 ### § 41 Interkantonale und internationale Vereinbarungen <a id="art-41"></a>
 
-<sup>1</sup> Der Landrat ist befugt, mit anderen Kantonen und, unter Vorbehalt des Bundesrechtes, mit anderen Staaten Vereinbarungen über gemeinsame Massnahmen zur Nutzung und zum Schutze des Grundwassers abzuschliessen.
+<sup>1</sup> Der Landrat ist befugt, mit anderen Kantonen und, unter Vorbehalt des Bundesrechts, mit anderen Staaten Vereinbarungen über gemeinsame Massnahmen zur Nutzung und zum Schutze des Grundwassers abzuschliessen.
 
 ## 9 Schluss- und Übergangsbestimmungen
 
@@ -267,7 +271,7 @@ Fundstelle: GS 23.439
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/774)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6735)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -280,3 +284,12 @@ Fundstelle: GS 23.439
 | 18.04.1994 | 01.01.1995 | § 31 | aufgehoben | GS 31.774 |
 | 21.04.2005 | 01.01.2007 | § 37 Abs. 1 | geändert | GS 35.1086 |
 | 21.04.2005 | 01.01.2007 | § 37 Abs. 2 | geändert | GS 35.1086 |
+| 13.02.2014 | 01.01.2015 | § 5 Abs. 1 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 8 Abs. 1 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 8 Abs. 2 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 35 Abs. 1 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 35 Abs. 2 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 36 Abs. 1 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 37 Abs. 3 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 39 Abs. 1 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.067 |
