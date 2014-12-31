@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [731.1](731.1%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 2002-01-01 | 2011-04-19 |
+| [731.1](731.1%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 2002-01-01 | 2015-01-01 ([SG 2015-040](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1536/pdf_file)) |
 | [731.10](731.10%20Regierungsbeschluss%20%C3%BCber%20den%20Vollzug%20von%20Art.%2077%20Abs.%202%20und%20Art.%2087bis%20des%20Baugesetzes.md) | Regierungsbeschluss über den Vollzug von Art. 77 Abs. 2 und Art. 87bis des Baugesetzes |  | 1996-07-01 | 2008-01-01 |
 | [731.11](731.11%20Verordnung%20zum%20Planungs-%20und%20Baugesetz%20%28PBV%29.md) | Verordnung zum Planungs- und Baugesetz | PBV | 2003-02-01 | 2007-10-30 |
 | [731.15](731.15%20Verordnung%20%C3%BCber%20die%20Beseitigung%20ausgedienter%20Motorfahrzeuge%20%28Altautoverordnung%29.md) | Verordnung über die Beseitigung ausgedienter Motorfahrzeuge | Altautoverordnung | 2002-01-01 | 2002-01-01 |
