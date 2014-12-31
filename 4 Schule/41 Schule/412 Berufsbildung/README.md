@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 218](https://img.shields.io/badge/Erlasse-218-A3261F)
+![Erlasse: 219](https://img.shields.io/badge/Erlasse-219-A3261F)
 
 ## Erlasse
 
@@ -216,6 +216,7 @@
 | [412.101.222.12](412.101.222.12%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Unterhaltspraktikerin-Unterhaltspraktiker%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 8. September 2014 über die berufliche Grundbildung Unterhaltspraktikerin/Unterhaltspraktiker mit eidgenössischem Berufsattest (EBA) |  | 2015-01-01 | 2015-01-01 ([AS 2014 3259](https://fedlex.data.admin.ch/eli/oc/2014/557)) |
 | [412.101.222.13](412.101.222.13%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Fachfrau-Fachmann%20%C3%B6ffentlicher%20Verkehr%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 10. September 2014 über die berufliche Grundbildung Fachfrau/Fachmann öffentlicher Verkehr mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2015-01-01 | 2015-01-01 ([AS 2014 3627](https://fedlex.data.admin.ch/eli/oc/2014/632)) |
 | [412.101.222.14](412.101.222.14%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20Aufhebung%20des%20Reglements%20%C3%BCber%20die%20Ausbildung%E2%80%A6.md) | Verordnung des SBFI vom 11. November 2014 über die Aufhebung des Reglements über die Ausbildung und die Lehrabschlussprüfung des Etuismachers / der Etuismacherin und des dazugehörigen Lehrplans für den beruflichen Unterricht |  | 2015-01-01 | 2015-01-01 ([AS 2014 4095](https://fedlex.data.admin.ch/eli/oc/2014/687)) |
+| [412.101.222.15](412.101.222.15%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20Aufhebung%20des%20Reglements%20%C3%BCber%20die%20Ausbildung%E2%80%A6.md) | Verordnung des SBFI vom 11. November 2014 über die Aufhebung des Reglements über die Ausbildung und die Lehrabschlussprüfung des Metalldrückers / der Metalldrückerin und des dazugehörigen Lehrplans für den beruflichen Unterricht |  | 2015-01-01 | 2015-01-01 ([AS 2014 4097](https://fedlex.data.admin.ch/eli/oc/2014/688)) |
 | [412.101.241](412.101.241%20Verordnung%20des%20SBFI%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Allgemeinbildung%20in%20der%20beruflichen%E2%80%A6.md) | Verordnung des SBFI vom 27. April 2006 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung |  | 2006-05-01 | 2014-03-04 ([AS 2014 557](https://fedlex.data.admin.ch/eli/oc/2014/115)) |
 | [412.101.61](412.101.61%20Verordnung%20des%20WBF%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Anerkennung%20von%20Bildungsg%C3%A4ngen%E2%80%A6%20%28MiVo-HF%29.md) | Verordnung des WBF vom 11. März 2005 über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen (MiVo-HF) | MiVo-HF | 2005-04-01 | 2014-02-01 ([AS 2014 59](https://fedlex.data.admin.ch/eli/oc/2014/3)) |
 | [412.103.1](412.103.1%20Verordnung%20%C3%BCber%20die%20eidgen%C3%B6ssische%20Berufsmaturit%C3%A4t%20%28Berufsmaturit%C3%A4tsverordnung%2C%20BMV%29.md) | Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) | BMV | 2009-08-01 | 2013-10-01 ([AS 2013 3093](https://fedlex.data.admin.ch/eli/oc/2013/599)) |
