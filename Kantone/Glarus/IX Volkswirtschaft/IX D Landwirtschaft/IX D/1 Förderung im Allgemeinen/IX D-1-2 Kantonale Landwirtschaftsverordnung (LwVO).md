@@ -4,318 +4,217 @@ nr: "IX D/1/2"
 title: "Kantonale Landwirtschaftsverordnung"
 short: "LwVO"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-D.1.2"
-version_date: "2009-05-01"
+version_date: "2015-01-01"
 type: "Verordnung"
 adopted: "2014-12-16"
 in_force_since: "2000-10-01"
 source_format: "lexwork"
 ---
 
-# Land- und Alpwirtschaftsverordnung
+# Kantonale Landwirtschaftsverordnung
 
-Vom 05.10.2004 (Stand 01.05.2009)
+(LwVO)
+
+Vom 16.12.2014 (Stand 01.01.2015)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^preamble-1] sowie Artikel 4 Absatz 2, 5 Absatz 1, 6, 19, 20 Absatz 2 und 21 Absatz 2 des Einführungsgesetzes vom 7. Mai 2000 zum Bundesgesetz über die Landwirtschaft (Kantonales Landwirtschaftsgesetz; Einführungsgesetz)[^preamble-2],
+gestützt auf Artikel 7 Absatz 2 und Artikel 13 Absatz 2 Einführungsgesetz zu den Bundesgesetzen über die Landwirtschaft, über das bäuerliche Bodenrecht und über die landwirtschaftliche Pacht (EG LwG)[^preamble-1],
 
 verordnet:
 
-[^preamble-1]: GS [I A/1/1](https://gesetze.gl.ch/data/I-A.1.1/de)
-[^preamble-2]: GS [IX D/1/1](https://gesetze.gl.ch/data/IX-D.1.1/de)
+[^preamble-1]: GS [IX D/1/1](https://gesetze.gl.ch/data/IX-D.1.1/de)
 
 ## 1. Allgemeine Bestimmungen
 
 ### Art. 1 Gegenstand <a id="art-1"></a>
 
-<sup>1</sup> Die Verordnung regelt die kantonal eigenständige Förderung der landwirtschaftlichen Produktion und der Vermarktung von landwirtschaftlichen Erzeugnissen durch Beiträge, die Bewirtschaftung der Alpen sowie die Duldungspflicht zur Bewirtschaftung von Brachland. Sie regelt zudem den Vollzug der eidgenössischen und kantonalen Agrargesetzgebung, soweit dieser nicht in Spezialverordnungen geregelt wird.
+<sup>1</sup> Die Verordnung regelt die Zuständigkeiten, Modalitäten der Beitragsgewährung, die Bewirtschaftung der Alpen sowie das Boden- und Pachtrecht.
 
-### Art. 2 Förderungsbereiche <a id="art-2"></a>
+<sup>2</sup> Sie regelt zudem den Vollzug der eidgenössischen und kantonalen Landwirtschaftsgesetzgebung, soweit dieser nicht in Spezialverordnungen geregelt wird.
 
-<sup>1</sup> Der Kanton kann spezielle umweltschonende Bewirtschaftungsmethoden, deren Verbreitung im öffentlichen Interesse liegt, mit Beitragsleistungen an bäuerliche Einzelbetriebe und Organisationen fördern.
+## 2. Zuständigkeiten
 
-<sup>2</sup> Er kann Selbsthilfemassnahmen von bäuerlichen Einzelbetrieben und Organisationen zur Verbesserung der Qualität von landwirtschaftlichen Erzeugnissen mit Beiträgen unterstützen.
+### Art. 2 Regierungsrat <a id="art-2"></a>
 
-<sup>3</sup> Er kann Selbsthilfemassnahmen von bäuerlichen Organisationen zur Förderung des Absatzes von landwirtschaftlichen Erzeugnissen mit Beiträgen unterstützen.
+<sup>1</sup> Der Regierungsrat:
 
-<sup>4</sup> Er kann Massnahmen kantonaler Tierzuchtorganisationen mit Beiträgen unterstützen.
+- a. legt die Strategie für den Vollzug der Landwirtschaftsgesetzgebung fest;
+- b. erlässt Vorschriften und trifft Massnahmen über den Pflanzenschutz.
 
-<sup>5</sup> Er fördert die nachhaltige Bewirtschaftung der Viehalpen gemäss dieser Verordnung durch Beratung sowie durch den Erlass und die Kontrolle von Bewirtschaftungsvorschriften. Überdies kann er förderungswürdige Bewirtschaftungsmethoden nach Absatz 1 und Massnahmen zur Qualitätsverbesserung von alpwirtschaftlichen Produkten nach Absatz 2 unterstützen.
+### Art. 3 Departement Volkswirtschaft und Inneres <a id="art-3"></a>
 
-<sup>6</sup> Die Förderung mit Beiträgen erfolgt im Rahmen der bewilligten Kredite.
+<sup>1</sup> Das Departement Volkswirtschaft und Inneres:
 
-### Art. 3 Zuständiges Departement <a id="art-3"></a>
+- a. überwacht den Vollzug der eidgenössischen und kantonalen Landwirtschaftsgesetzgebung und des bäuerlichen Boden- und Pachtrechts;
+- b. vertritt den Kanton in interkantonalen Institutionen der Landwirtschaft sowie des bäuerlichen Boden- und Pachtrechts;
+- c. erlässt Richtlinien für die Verwendung der Marke Glarnerland im Lebensmittelbereich;
+- d. ist die beschwerdeberechtigte Aufsichtsbehörde im Sinne von Artikel 90 Buchstabe b des Bundesgesetzes über das bäuerliche Bodenrecht (BGBB);
+- e. kann die Kontrolle für den Vollzug der Förderung der Biodiversität und der Landschaftsqualität Organisationen übertragen, die für eine sachgemässe und unabhängige Kontrolle Gewähr bieten;
+- f. kann für Beratungsangebote Leistungsvereinbarungen mit Dritten abschliessen;
+- g. kann Richtlinien erlassen.
 
-<sup>1</sup> Zuständiges Departement im Sinne des Einführungsgesetzes und dieser Verordnung ist das Departement für Volkswirtschaft und Inneres (Departement).
+### Art. 4 Abteilung Landwirtschaft <a id="art-4"></a>
 
-### Art. 3a Abteilung Landwirtschaft; Abteilung Wald <a id="art-3a"></a>
+<sup>1</sup> Soweit keine andere Zuständigkeit vorgesehen ist, ist die Abteilung Landwirtschaft die kantonale Vollzugsbehörde. Sie ist insbesondere die zuständige kantonale Fachstelle im Sinne der eidgenössischen Verordnung über die Direktzahlungen an die Landwirtschaft (DZV) und zuständig für:
 
-<sup>1</sup> Die Abteilung Landwirtschaft ist unter Vorbehalt von Absatz 2 die zuständige kantonale Verwaltungsbehörde im Sinne des Einführungsgesetzes und dieser Verordnung. Sie vollzieht zudem die Agrargesetzgebung des Bundes und des Kantons, soweit keine anderen Zuständigkeiten vorgesehen sind.
+- b. die Aufsicht über die Kontrollorganisationen gemäss DZV;
+- c. die Genehmigung der Alpordnung, die Führung des Alpurbars, Änderungen der höchstzulässigen Bestossung und der Bewirtschaftung sowie die Bewilligung des höchstzulässigen Pachtzinses;
+- d. die Bewilligungen nach Artikel 84 und 90 Buchstaben a, c, d und e BGBB sowie Artikel 49 und 53 des Bundesgesetzes über die landwirtschaftliche Pacht.
 
-<sup>2</sup> Die Abteilung Wald ist die zuständige kantonale Verwaltungsbehörde im Sinne von Artikel 17 Absatz 2 des Einführungsgesetzes.
+<sup>2</sup> Sie sorgt für die landwirtschaftliche Beratung:
 
-## 2. Förderung spezieller Bewirtschaftungsmethoden, Qualitäts- und Absatzförderung
+- a. zur Förderung der betriebswirtschaftlichen, technischen, ökologischen und sozialen Kenntnisse und Fähigkeiten in der Landwirtschaft;
+- b. zur Umsetzung der agrarpolitischen Massnahmen von Bund und Kantonen.
 
-### Art. 4 Förderung spezieller Bewirtschaftungsmethoden <a id="art-4"></a>
+<sup>3</sup> Sie kann zur Erfüllung ihrer Aufgaben mit anderen Organisationen und kantonalen Institutionen zusammenarbeiten und unter ihrer Kontrolle auch Arbeiten anderen Organisationen übertragen oder Aufträge Dritten vergeben, sofern hierzu keine Leistungsvereinbarung notwendig ist.
 
-<sup>1</sup> Als spezielle Bewirtschaftungsmethoden gelten solche, die über die Mindestanforderungen des ökologischen Leistungsnachweises im Sinne von Artikel 70 des Bundesgesetzes über die Landwirtschaft hinaus die Umwelt oder deren Elemente wie Boden, Vegetation, Landschaft, Wasser, Luft, Energie, Tiere besonders schonen oder für diese besonders förderlich sind.
+### Art. 5 Landwirtschaftskommission <a id="art-5"></a>
 
-<sup>2</sup> Der Kanton kann bäuerlichen Einzelbetrieben und Organisationen für innovative Projekte im Sinne von Absatz 1, deren Verbreitung im öffentlichen Interesse liegt, Beiträge gewähren. Die Förderung ist lediglich vorübergehend.
+<sup>1</sup> Die Landwirtschaftskommission bestimmt aus ihrem Kreis einen Präsidenten sowie einen Vizepräsidenten.
 
-### Art. 5 Qualitätsförderung <a id="art-5"></a>
+<sup>2</sup> Sie tagt nach Bedarf und fasst ihre Beschlüsse mit einem einfachen Mehr der teilnehmenden Mitglieder. Dem Präsidenten bzw. dem Vizepräsidenten steht der Stichentscheid zu. Sie kann in unstrittigen Fällen ihre Beschlüsse auf dem Zirkularweg treffen, welche als solche zu bezeichnen sind.
 
-<sup>1</sup> Die Förderung von Massnahmen zur Qualitätsverbesserung von land- und alpwirtschaftlichen Produkten mit Beiträgen bezieht sich auf Weiterbildungskurse, die Qualitätstaxierung von Alpprodukten, Qualitätsprämien für Alpprodukte und auf Projekte, welche die Qualitätsförderung von Land- und Alpwirtschaftsprodukten zum Inhalt haben und von überbetrieblicher Bedeutung sind.
+<sup>3</sup> Die Mitglieder der Landwirtschaftskommission müssen über fachliche Kompetenzen im landwirtschaftlichen Bereich verfügen. Bei deren Zusammensetzung ist eine angemessene Vertretung der Regionen des Kantons und der Betriebsformen anzustreben.
 
-### Art. 6 Absatzförderung <a id="art-6"></a>
+### Art. 6 Gemeinden <a id="art-6"></a>
 
-<sup>1</sup> Der Kanton kann innovative Projekte im Bereich der Direktvermarktung, der Werbung für spezielle Erzeugnisse aus Glarner Land- und Alpwirtschaftsbetrieben sowie entsprechende Ausstellungen mit Beiträgen an die verantwortlichen bäuerlichen Organisationen unterstützen.
+<sup>1</sup> Die Gemeinden unterstützen den Kanton bei der Durchführung von agrarpolitischen Massnahmen des Bundes und des Kantons, namentlich bei der Erhebung von Daten und bei Kontrollen.
 
-<sup>2</sup> Er kann an landwirtschaftliche Organisationen für die Durchführung von Viehabsatzmassnahmen Beiträge ausrichten.
+<sup>2</sup> Sie bezeichnen und entschädigen die für ihre landwirtschaftlichen Vollzugsaufgaben zuständigen Personen.
 
-<sup>3</sup> Massnahmen zum Abbau von strukturell bedingten Überschüssen werden nicht unterstützt.
+## 3. Kantonale Fördermassnahmen
 
-### Art. 7 Allgemeine Voraussetzungen <a id="art-7"></a>
+### Art. 7 Örtlicher Anwendungsbereich <a id="art-7"></a>
 
-<sup>1</sup> Beitragsempfänger nach den Artikeln 4–6 müssen grundsätzlich ihr Domizil im Kanton Glarus haben. Sofern ein Projekt oder eine Massnahme von wesentlicher Bedeutung für die Glarner Land- und Alpwirtschaft ist, können ausnahmsweise auch ausserkantonale Organisationen unterstützt werden.
+<sup>1</sup> Die Förderung der Biodiversität und der Landschaftsqualität durch Beiträge bezieht sich auf beitragsberechtigte Flächen im Kanton Glarus.
 
-<sup>2</sup> Beitragsleistungen nach den Artikeln 4–6 setzen in jedem Fall eine angemessene Leistung des Beitragsempfängers voraus. Als angemessen gilt eine Eigenleistung von mindestens 30 Prozent der Kosten. Die Eigenleistung kann in Form von eigener Arbeit, eigenem Material oder eigenen Geldmitteln erbracht werden.
+### Art. 8 Förderung spezieller Bewirtschaftungsmethoden <a id="art-8"></a>
 
-### Art. 8 Verfahren <a id="art-8"></a>
+<sup>1</sup> Als besonders umwelt- und standortgerechte sowie Energie und Produktionsmittel sparende Bewirtschaftungsmethoden gelten solche, die über die Mindestanforderungen des ökologischen Leistungsnachweises gemäss DZV hinaus den Zielen des Umwelt- oder Tierschutzes dienen.
 
-<sup>1</sup> Gesuche um Beiträge nach den Artikeln 4–6 sind dem Departement bis zum 31. März des laufenden Jahres schriftlich einzureichen. Sie müssen eine Projekt- oder Massnahmenbeschreibung sowie einen Kostenvoranschlag und einen Finanzierungsplan enthalten.
+### Art. 9 Unterstützung landwirtschaftlicher Organisationen <a id="art-9"></a>
 
-<sup>2</sup> …
+<sup>1</sup> Der jährliche Beitrag an eine landwirtschaftliche Organisation beträgt maximal 1000 Franken. Davon ausgenommen sind Mitgliederbeiträge an landwirtschaftliche Organisationen, bei welchen der Kanton Mitglied ist.
 
-<sup>3</sup> Die Beiträge können pauschal oder prozentual zu den ausgewiesenen Kosten gewährt werden.
+<sup>2</sup> Für weitergehende Beiträge ist eine Leistungsvereinbarung nötig.
 
-<sup>4</sup> An die Gewährung von Beiträgen können Voraussetzungen und Auflagen geknüpft werden. Werden diese nicht eingehalten, können die Beiträge durch die Bewilligungsbehörde zurückgefordert werden.
-
-<sup>5</sup> Die Auszahlung der Beiträge erfolgt nach Vorliegen der Abrechnung. Es können Akontozahlungen geleistet werden.
-
-## 3. Duldung der Bewirtschaftung von Brachland
-
-### Art. 9 <a id="art-9"></a>
-
-<sup>1</sup> Gesuche um die Bewirtschaftung und Pflege von Brachland im Sinne von Artikel 71 des Bundesgesetzes über die Landwirtschaft sind schriftlich an die Abteilung Landwirtschaft zu richten.
-
-<sup>2</sup> Der Gesuchsteller hat sich darüber auszuweisen, dass er Gewähr für eine ordentliche Bewirtschaftung bietet.
-
-<sup>3</sup> Die Abteilung Landwirtschaft hört vor ihrem Entscheid den betroffenen Grundeigentümer an und gibt dem Gemeinderat der Standortgemeinde der Brachlandparzelle sowie den für die Raumplanung, den Naturschutz und die Wildhut zuständigen kantonalen Verwaltungsbehörden Gelegenheit zur Stellungnahme.
-
-<sup>4</sup> Der Entscheid der Abteilung Landwirtschaft ist dem Gesuchsteller, dem Grundeigentümer sowie dem Gemeinderat zu eröffnen.
-
-## 4. Tierzuchtförderung
-
-### Art. 10 Grundsatz <a id="art-10"></a>
+### Art. 10 Tierzuchtförderung <a id="art-10"></a>
 
 <sup>1</sup> Die Organisation und Durchführung von Massnahmen zur Tierzuchtförderung obliegt den kantonalen Zuchtorganisationen.
 
-### Art. 11 Kantonale Rindvieh- und Kleinviehschau <a id="art-11"></a>
+<sup>2</sup> Sie veranstalten jährlich eine Rindvieh- und eine Kleinviehschau und erlassen die dazu nötigen Bestimmungen.
 
-<sup>1</sup> Der Kanton veranstaltet jährlich eine Rindvieh- und eine Kleinviehschau. Er überträgt deren Organisation und Durchführung den kantonalen Zuchtorganisationen.
+<sup>3</sup> Das Departement legt in einer Leistungsvereinbarung mit den kantonalen Zuchtorgansationen die Rahmenbedingungen und die finanzielle Abgeltung fest.
 
-<sup>2</sup> Das Departement legt in einer Leistungsvereinbarung mit den kantonalen Zuchtorganisationen die Rahmenbedingungen und die finanzielle Abgeltung fest. Es ist für den Erlass von Bestimmungen über die Durchführung der Viehschauen sowie für die Wahl der Schauexperten zuständig. Es kann die entsprechenden Kompetenzen auf die Zuchtorganisationen übertragen.
+### Art. 11 Qualitätsförderung <a id="art-11"></a>
 
-<sup>3</sup> …
+<sup>1</sup> Die Förderung von Massnahmen zur Qualitätsverbesserung von land- und alpwirtschaftlichen Produkten mit Beiträgen bezieht sich auf Weiterbildungskurse, Qualitätstaxierung, Qualitätsprämien und auf Projekte, welche die Qualitätsförderung von Land- und Alpwirtschaftsprodukten zum Inhalt haben und von überbetrieblicher Bedeutung sind.
 
-### Art. 12 Weitere Tierzuchtmassnahmen <a id="art-12"></a>
+### Art. 12 Absatzförderung <a id="art-12"></a>
 
-<sup>1</sup> Der Kanton kann weitere Massnahmen zur allgemeinen Förderung der Nutztierzucht mit Beiträgen unterstützen. Namentlich kann er an Tierausstellungen und Tiervorführungen von regionaler und interkantonaler Bedeutung Beiträge leisten und Zuchtprämien ausrichten.
+<sup>1</sup> Gefördert werden können innovative Projekte im Bereich der Direktvermarktung, der Werbung für spezielle Erzeugnisse aus Glarner Land-, Alpwirtschaftsbetrieben und von Glarner Ernährungshandwerkern. Es können entsprechende Ausstellungen unterstützt werden.
 
-<sup>2</sup> Für Basisleistungen wie Informationsveranstaltungen, Weiterbildungsanlässe, Koordinationsaufgaben zwischen Tierzüchtern, örtlichen Viehzuchtgenossenschaften und schweizerischen Viehzuchtverbänden kann den kantonalen Zuchtorganisationen ein Jahresbeitrag ausgerichtet werden.
+### Art. 13 Allgemeine Voraussetzungen <a id="art-13"></a>
 
-### Art. 13 Verfahren <a id="art-13"></a>
+<sup>1</sup> Beitragsberechtigt nach Artikel 9 bis 12 sind Organisationen mit Sitz im Kanton Glarus. Sofern ein Projekt oder eine Massnahme von wesentlicher Bedeutung für die Glarner Land- und Alpwirtschaft ist, können ausnahmsweise auch ausserkantonale Organisationen unterstützt werden.
 
-<sup>1</sup> Gesuche um Beiträge nach Artikel 12 Absatz 1 sind dem Departement bis zum 31. März des laufenden Jahres schriftlich einzureichen. Sie müssen eine Massnahmenbeschreibung und ein Budget enthalten.
+<sup>2</sup> Die Beitragsleistung setzt Eigenleistung von mindestens 30 Prozent der Projektkosten voraus.
 
-<sup>2</sup> Die für die Beitragsgewährung zuständige Behörde entscheidet aufgrund der Bedeutung der Massnahme für die Tierzuchtförderung und der zur Verfügung stehenden Mittel über die Höhe der Beiträge.
+### Art. 14 Verfahren <a id="art-14"></a>
 
-<sup>3</sup> Die Auszahlung der Beiträge erfolgt nach Vorliegen der Abrechnung.
+<sup>1</sup> Für Gesuche um Beiträge, für welche der Bund eine finanzielle Leistung erbringt und hierfür eine kantonale Leistung voraussetzt, legt die Vollzugsbehörde die Frist zur Einreichung fest.
 
-## 5. Bewirtschaftung der Alpen (Viehalpen)
+<sup>2</sup> Die übrigen Gesuche für kantonale Fördermassnahmen sind der Vollzugsbehörde bis zum 31. März des laufenden Jahres einzureichen.
 
-### Art. 14 Anforderungen an die Bewirtschaftung <a id="art-14"></a>
+<sup>3</sup> Die Gesuche müssen eine Projekt- oder Massnahmenbeschreibung sowie einen Kostenvoranschlag und einen Finanzierungsplan enthalten. Sofern eine Leistungsvereinbarung notwendig ist, müssen sie eine Massnahmenbeschreibung und ein Budget enthalten.
 
-<sup>1</sup> Die Alpen sind gemäss Artikel 12 des Einführungsgesetzes sowie nach den Bestimmungen der Alpordnung (Art. 15 Einführungsgesetz) zu bewirtschaften.
+<sup>4</sup> Die Auszahlung der Beiträge ist trotz Bewilligung von den zugesagten Krediten abhängig.
 
-<sup>2</sup> Soweit das kantonale Recht nicht einschränkendere Bestimmungen hinsichtlich Düngung (Art. 12 Abs. 2 und 3 Einführungsgesetz) und Wegfuhr von Raufutter und Dünger von Alpen (Art. 12 Abs. 4 Einführungsgesetz) vorsieht, gelten für alle Alpen die Anforderungen an die Bewirtschaftung gemäss Verordnung des Bundesrates über Sömmerungsbeiträge an die Landwirtschaft.
+### Art. 15 Auszahlung <a id="art-15"></a>
 
-<sup>3</sup> Die Förderung der Bewirtschaftung von Alpbetrieben mit kantonalen Beiträgen gemäss dieser Verordnung setzt eine nachhaltige Bewirtschaftung voraus. Diese Alpbetriebe haben die Anforderungen nach den Absätzen 1 und 2 zu erfüllen, sind rationell zu bewirtschaften und haben ihren gesetzlichen Verpflichtungen als Arbeitgeber gegenüber dem Alppersonal nachzukommen.
+<sup>1</sup> Die Beiträge für Qualitäts- und Absatzförderung können pauschal oder prozentual zu den ausgewiesenen Kosten gewährt werden.
 
-<sup>4</sup> Die Aufgabe der Bewirtschaftung von grösseren Weideflächen aus betrieblichen, ökologischen oder andern Gründen ist vom Alpeigentümer der Abteilung Landwirtschaft zu melden. Diese veranlasst die Überprüfung der höchstzulässigen Bestossung (Art. 13 Einführungsgesetz) durch die kantonale Alpkommission.
+<sup>2</sup> Die Auszahlung der Beiträge erfolgt nach Vorliegen der Abrechnung. Es können Akontozahlungen geleistet werden.
 
-<sup>5</sup> Auf jeder Alp ist ein Heuvorrat zu halten, der zur Überbrückung von witterungsbedingten Ausnahmesituationen ausreicht. Einzelheiten sind in der Alpordnung zu regeln.
+## 4. Alpwirtschaft
 
-### Art. 15 Alpordnung <a id="art-15"></a>
+### Art. 16 Klein- und Grossvieh <a id="art-16"></a>
 
-<sup>1</sup> Jede Änderung einer Alpordnung bedarf der Genehmigung der Abteilung Landwirtschaft. Die Genehmigung darf nur erteilt werden, wenn die Alpordnung mit dem übergeordneten Recht im Einklang steht.
+<sup>1</sup> Als Grossvieh gelten Tiere der Rinder-, der Pferdegattung und Wasserbüffel und als Kleinvieh Schafe, Ziegen, Alpakas und Lamas gemäss Anhang zu Artikel 27 der eidgenössischen Verordnung über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen (LBV).
 
-<sup>2</sup> Soweit bestehende Alpordnungen nicht mehr den Bestimmungen des Einführungsgesetzes und dieser Verordnung entsprechen, sind sie bis zur nächstfolgenden Alpsaison dem neuen Recht anzupassen und der Abteilung Landwirtschaft zur Genehmigung einzureichen.
+### Art. 17 Alpurbar <a id="art-17"></a>
 
-<sup>3</sup> Bei Pachtalpen bildet die Alpordnung Bestandteil des Pachtvertrages. Dem Pächter ist ein Exemplar der Alpordnung auszuhändigen.
+<sup>1</sup> Das Alpurbar ist das kantonale Verzeichnis aller Alpen.
 
-<sup>4</sup> Die Alpeigentümer und Alpbewirtschafter sind verpflichtet, den für Kontrollaufgaben betrauten Personen von Kanton und Gemeinde Einsicht in die Alpordnung zu geben.
+<sup>2</sup> Es hält die jeweilige höchstzulässige Bestossung mit Gross- und Kleinvieh und den Normalbesatz fest.
 
-### Art. 16 Höchstzulässige Bestossung <a id="art-16"></a>
+### Art. 18 Anforderungen an die Bewirtschaftung <a id="art-18"></a>
 
-<sup>1</sup> Die höchstzulässige Bestossung einer Alp darf zu keinem Zeitpunkt überschritten werden. Massgebend ist das Alter eines Tieres am 25. Juli.
+<sup>1</sup> Die Aufgabe der Bewirtschaftung von grösseren Weideflächen ist vom Alpeigentümer der Vollzugsbehörde zu melden. Diese veranlasst die Überprüfung der höchstzulässigen Bestossung.
 
-<sup>2</sup> Werden für eine Alp gemäss Urbar Gross- und Kleinviehstösse festgelegt, dürfen die Kleinviehstösse nicht mit Grossvieh, die Grossviehstösse nicht mit Kleinvieh genutzt werden.
+### Art. 19 Alpordnung <a id="art-19"></a>
 
-### Art. 17 Berechnung der Bestossung <a id="art-17"></a>
+<sup>1</sup> Geltendem Recht widersprechende Alpordnungen sind bis zur nächstfolgenden Alpsaison anzupassen und genehmigen zu lassen.
 
-<sup>1</sup> Für die Umrechnung der Tierkategorien in Stösse gelten die Faktoren für die Berechnung von Raufutter verzehrenden Grossvieheinheiten (RGVE) gemäss Anhang.
+### Art. 20 Berechnung der Bestossung <a id="art-20"></a>
 
-<sup>2</sup> Die nach Absatz 1 vom Departement für jede Alp festgelegte höchstzulässige Bestossung wird dem betreffenden Alpeigentümer eröffnet. Sofern die nach neuen Umrechnungsfaktoren berechnete höchstzulässige Stosszahl Änderungen bei der bisher zulässigen Bestossung zur Folge hat, besteht ein ordentliches Rechtsmittel.
+<sup>1</sup> Für die Umrechnung der Tierkategorien in Stösse gelten die Faktoren für die Berechnung von rauhfutterverzehrenden Grossvieheinheiten der LBV.
 
-<sup>3</sup> Nicht Raufutter verzehrende Grossvieheinheiten, namentlich Schweine, werden bei der Berechnung der Bestossung nicht berücksichtigt.
+<sup>2</sup> Das Ersetzen von Grossvieh durch Kleinvieh der Gattung Ziegen im Sinne von Artikel 4 Absatz 3 des EG LwG ist nur für Alpen erlaubt, die ausschliesslich mit Grossvieh und/oder Kleinvieh der Gattung Schafe bestossen sind.
 
-<sup>4</sup> Die ordnungsgemässe Haltung von Ziegen auf Alpbetrieben ohne bewilligte Bestossung mit Kleinvieh ist bis maximal zwei RGVE zulässig. Die Ziegen werden der Bestossung durch Grossvieh angerechnet.
-
-### Art. 18 Alpviehzählung <a id="art-18"></a>
+### Art. 21 Alpviehzählung <a id="art-21"></a>
 
 <sup>1</sup> Sofern es die technischen Möglichkeiten zulassen, wird der Alpviehbestand über die Tierverkehrsdatenbank ermittelt.
 
-<sup>2</sup> Die Abteilung für Landwirtschaft ist bei Bedarf ermächtigt, Alpviehzählungen durch die Gemeinden anzuordnen (Art. 3 Einführungsgesetz).
+<sup>2</sup> Die Vollzugsbehörde kann Alpviehzählungen durchführen oder durch die Gemeinde anordnen.
 
-<sup>3</sup> Die Alpbewirtschafter oder die von ihnen bevollmächtigten Stellvertreter sind verpflichtet, über alle aufgetriebenen Tiere Angaben über deren Alter und Eigentümer zu machen und im Zweifelsfall Beweismittel vorzulegen.
+### Art. 22 Höchstzulässigen Bestossung <a id="art-22"></a>
 
-### Art. 19 Befristete Änderungen der höchstzulässigen Bestossung <a id="art-19"></a>
+<sup>1</sup> Die höchstzulässige Bestossung wird auf Gesuch des Alpeigentümers oder des Bewirtschafters mit Zustimmung des Alpeigentümers oder auf Antrag der Landwirtschaftskommission, gestützt auf den alpeigenen Futterertrag bei umweltschonender Bewirtschaftung und die betriebsnotwendige Infrastruktur, befristet auf mindestens drei und maximal fünf Jahre, festgesetzt.
 
-<sup>1</sup> Das Departement kann auf schriftliches und begründetes Gesuch des Alpeigentümers hin eine zeitlich befristete Änderung der höchstzulässigen Bestossung bewilligen.
+<sup>2</sup> Einer befristeten Änderung kann eine weitere befristete Änderung der höchstzulässigen Bestossung folgen, wobei die Befristung insgesamt nicht länger als zehn Jahre dauern darf.
 
-<sup>2</sup> Es holt vor seinem Entscheid die Stellungnahme der kantonalen Alpkommission ein.
+<sup>3</sup> Die definitive Änderung der höchstzulässigen Bestossung setzt voraus, dass sich die befristete höchstzulässige Bestossung während einer Versuchsperiode von mindestens drei Jahren bewährt hat.
 
-<sup>3</sup> Eine Bewilligung des Departements zur befristeten Erhöhung der höchstzulässigen Bestossung setzt voraus, dass der Futterertrag der Alp bei einer umweltschonenden Bewirtschaftung voraussichtlich genügt und die betriebsnotwendige Infrastruktur vorhanden ist.
+<sup>4</sup> Vor ihrem Entscheid holt die Vollzugsbehörde die Stellungnahme der Landwirtschaftskommission ein. Diese kann eine Änderung der höchstzulässigen Bestossung beantragen.
 
-<sup>4</sup> Auf Antrag der kantonalen Alpkommission hin kann das Departement die höchstzulässige Stosszahl der Alp befristet herabsetzen, wenn der Futterertrag bei einer umweltschonenden Bewirtschaftung für die bisherige Bestossung nicht mehr ausreicht. Vor seinem Entscheid hat das Departement den Alpeigentümer und den Alpbewirtschafter anzuhören.
-
-<sup>5</sup> Provisorische Änderungen der höchstzulässigen Bestossung werden auf maximal zehn Jahre befristet.
-
-### Art. 20 Definitive Änderungen der höchstzulässigen Bestossung <a id="art-20"></a>
-
-<sup>1</sup> Eine definitive Änderung der im Alpurbar festgesetzten höchstzulässigen Bestossung einer Alp setzt voraus, dass sich während einer Versuchsperiode von mindestens vier Jahren die vom Departement befristet bewilligte höchstzulässige Bestossung bewährt hat.
-
-<sup>2</sup> Verantwortlich für die Nachführung des Alpurbars gemäss den Entscheiden des Departements ist die Abteilung Landwirtschaft.
-
-### Art. 21 Alpauf- und Alpabfahrt <a id="art-21"></a>
+### Art. 23 Alpauf- und Alpabfahrt <a id="art-23"></a>
 
 <sup>1</sup> Soweit in der Alpordnung nichts anderes geregelt ist, bestimmt der Alpbewirtschafter den Zeitpunkt der Alpauffahrt. Die genügende Futterversorgung der Tiere ist zu gewährleisten.
 
 <sup>2</sup> Das Auswechseln von Tieren während der Alpzeit ist zulässig, sofern die höchstzulässige Bestossung nicht überschritten wird.
 
-<sup>3</sup> Der späteste Alpabfahrtstermin ist nach den Bestimmungen von Artikel 14 des Einführungsgesetzes in der Alpordnung festzulegen.
+<sup>3</sup> Wird in der Alpordnung ein Alpabfahrtstermin festgelegt, hat er sich nach den durchschnittlichen Vegetationsverhältnissen mehrerer Jahre zu richten.
 
-<sup>4</sup> Gesuche um Verschiebung des in der Alpordnung festgesetzten Alpabfahrtstermins sind mindestens acht Tage vor diesem Termin vom Alpeigentümer schriftlich der Abteilung Landwirtschaft einzureichen.
+<sup>4</sup> Bei besonders günstigen Vegetationsverhältnissen und mit Zustimmung des Alpeigentümers kann die Alpabfahrt zu einem späteren, als dem in der Alpordnung festgelegten Zeitpunkt erfolgen, spätestens jedoch am 30. September.
 
-<sup>5</sup> Für Alpen, deren spätester Alpabfahrtstermin in der Alpordnung auf ein späteres Datum als der 27. September festgelegt ist, werden keine Verschiebungsgesuche bewilligt.
+## 5. Bodenrecht
 
-<sup>6</sup> …
+### Art. 24 Ortsüblicher Bewirtschaftungsbereich <a id="art-24"></a>
 
-### Art. 22 Vereinbarungen mit innerkantonalen Viehbesitzern <a id="art-22"></a>
+<sup>1</sup> Als ortsüblicher Bewirtschaftungsbereich beim Erwerb eines Grundstücks nach Artikel 63 Absatz 1 Buchstabe d BGBB gilt eine Fahrdistanz von weniger als fünfzehn Kilometer ab dem Betriebszentrum.
 
-<sup>1</sup> Vereinbarungen über die Alpsömmerung von Tieren von im Kanton ansässigen Viehbesitzern sind für beide Parteien verbindlich, sofern nicht vor dem 31. Dezember aus triftigen Gründen der Rücktritt erklärt wird.
+### Art. 25 Wohngebäude ausserhalb der Bauzone <a id="art-25"></a>
 
-<sup>2</sup> Im Vorjahr ausgeübte Sömmerungsrechte für im Kanton ansässige Viehbesitzer gelten für das folgende Alpjahr als erneuert, sofern nicht eine der beiden Parteien bis zum 31. Dezember ausdrücklich den Rücktritt erklärt.
+<sup>1</sup> Rechtmässig erstellte Wohngebäude ausserhalb der Bauzone sowie Bauten, welche einen unmittelbaren räumlichen und funktionalen Zusammenhang mit dem Wohngebäude haben, können nach Artikel 60 Absatz 1 Buchstabe a BGBB abparzelliert und aus dem Geltungsbereich des BGBB entlassen werden.
 
-### Art. 23 Zuweisung von Sömmerungsplätzen <a id="art-23"></a>
+<sup>2</sup> Bauten dürfen nur abparzelliert werden, sofern sie landwirtschaftlich nicht mehr benötigt werden.
 
-<sup>1</sup> Entstehen für die im Kanton Glarus ansässigen Viehbesitzer trotz eigener Bemühungen Schwierigkeiten für die Unterbringung ihres Viehs auf Glarner Alpen, können sie dies unter Angabe der zu sömmernden Tiere bis spätestens 15. Januar schriftlich der Abteilung Landwirtschaft melden.
+<sup>3</sup> Die abparzellierte Fläche, miteingeschlossen die Grundfläche des Wohngebäudes und allfälliger Bauten, darf bei Wohnhäusern höchstens 1000 m² und bei Ferienhäusern höchstens 400 m² betragen.
 
-<sup>2</sup> Die Abteilung Landwirtschaft weist für solches Vieh soweit möglich einen Sömmerungsplatz zu, wenn der betreffende Viehbesitzer seine Verpflichtungen gegenüber den Alpeigentümern oder Alppächtern erfüllt hat. Solche Zuteilungen können zu Lasten ausserkantonaler Sömmerungsrechte erfolgen.
+<sup>4</sup> In begründeten Fällen, insbesondere bei besonderen Parzellen- und Geländeformen oder Gebäudegrössen, kann eine grössere Fläche abparzelliert und aus dem Geltungsbereich des BGBB entlassen werden.
 
-### Art. 24 Ausserkantonales Vieh <a id="art-24"></a>
+### Art. 26 Ertragswertschätzung <a id="art-26"></a>
 
-<sup>1</sup> Ausserkantonalen Viehbesitzern dürfen Rechte zur Viehsömmerung erst nach dem 1. Februar eingeräumt werden. Früher abgeschlossene Vereinbarungen gehen Zuweisungen durch die Abteilung Landwirtschaft gemäss Artikel 23 Absatz 2 nach.
+<sup>1</sup> Verpächter und Pächter tragen die Kosten einer amtlichen Ertragswertschätzung je zur Hälfte.
 
-### Art. 25 Alpinspektionen <a id="art-25"></a>
+<sup>2</sup> In den übrigen Fällen wird dem Auftraggeber Rechnung gestellt.
 
-<sup>1</sup> Die mit Milchkühen bestossenen Alpen sind in der Regel im Turnus von zehn Jahren nach den Vorgaben des Departements durch die kantonale Alpkommission zu inspizieren (Art. 18 Abs. 2 Einführungsgesetz).
+<sup>3</sup> Die Kosten werden nach Aufwand berechnet.
 
-<sup>2</sup> Die übrigen Alpinspektionen sowie Kontrollen, die von Absatz 1 abweichen, werden durch die Kommission nach Auftrag des Departements vorgenommen.
+### Art. 27 Bewilligung für Erwerbsgeschäft <a id="art-27"></a>
 
-<sup>3</sup> Auf begründetes Gesuch eines Alpeigentümers oder Alpbewirtschafters hin kann das Departement Zwischeninspektionen oder Beratungen durch die Kommission veranlassen.
+<sup>1</sup> Der Erwerber hat für die Bewilligung eines Erwerbsgeschäftes gemäss den Bestimmungen des BGBB eine aktuelle Ertragswertschätzung beizulegen.
 
-## 6. Schlussbestimmungen
-
-### Art. 26 Aufhebung bisherigen Rechts <a id="art-26"></a>
-
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden Bestimmungen aufgehoben, namentlich die Verordnung vom 12. September 2000 über die Produktion und den Absatz landwirtschaftlicher Erzeugnisse, die Viehversicherung sowie die Bewirtschaftung der Alpen und von Brachland (Land- und Alpwirtschaftsverordnung). Die Artikel 2 Absatz 5 und 27 der Land- und Alpwirtschaftsverordnung vom 12. September 2000 werden rückwirkend auf den 1. Januar 2004 aufgehoben.
-
-### Art. 27 Inkrafttreten <a id="art-27"></a>
-
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2005 in Kraft.
-
-## A1. Anhang: Faktoren für die Umrechnung des Tierbestandes in Grossvieheinheiten (RGVE)
-
-### Art. A1-1
-
-<sup>1</sup> Tiere der Rindergattung (Gattung bos) und Wasserbüffel (bubalus bubalis): (Faktor je Tier)
-
-- a. Kühe
-  - 1. Milchkühe · 1,000
-  - 2. andere Kühe · 0,800
-- b. andere Tiere der Rindergattung
-  - 1. über 730 Tage alt · 0,600
-  - 2. über 365–730 Tage alt · 0,400
-  - 3. über 120–365 Tage alt · 0,300
-  - 4. bis 120 Tage alt · 0,100
-
-<sup>2</sup> Tiere der Pferdegattung: (Faktor je Tier)
-
-- a. säugende und trächtige Stuten · 1,000
-- b. Fohlen bei Fuss (im Faktor der Mutter eingerechnet) · 0,000
-- c. andere Pferde über 30 Monate alt · 0,700
-- d. andere Fohlen bis 30 Monate alt · 0,500
-- e. Maultiere und Maulesel jeden Alters · 0,400
-- f. Ponys, Kleinpferde und Esel jeden Alters · 0,250
-
-<sup>3</sup> Schafe: (Faktor je Tier)
-
-- a. Schafe gemolken · 0,250
-- b. andere Schafe über einjährig · 0,170
-- c. Jungschafe unter einjährig (in den Faktoren der weiblichen Tiere eingerechnet) · 0,000
-- d. Weidelämmer (Mast) unter halbjährig, welche nicht den Muttertieren anzurechnen sind (ganzjährige Weidelämmermast) · 0,030
-
-<sup>4</sup> Ziegen: (Faktor je Tier)
-
-- a. Ziegen gemolken · 0,200
-- b. andere Ziegen über einjährig · 0,170
-- c. Jungziegen unter einjährig (im Faktor des weiblichen Tieres eingerechnet) · 0,000
-
-<sup>5</sup> andere Raufutter verzehrende Nutztiere: (Faktor je Tier)
-
-- a. Bisons über dreijährig (erwachsene Zuchttiere) · 0,800
-- b. Bisons unter dreijährig (Aufzucht und Mast) · 0,400
-- c. Damhirsche jeden Alters · 0,100
-- d. Rothirsche jeden Alters · 0,200
-- e. Lamas über zweijährig · 0,170
-- f. Lamas unter zweijährig · 0,110
-- g. Alpakas über zweijährig · 0,110
-- h. Alpakas unter zweijährig · 0,070
-
-<sup>6</sup> Kaninchen: (Faktor je Tier)
-
-- a. Kaninchen jeden Alters · 0,009
-
-<sup>7</sup> Schweine: (Faktor je Tier)
-
-- a. säugende Zuchtsauen (4–8 Wochen Säugedauer; 5,7–10,4 Umtriebe pro Platz) · 0,550
-- b. Saugferkel (im Faktor der Mutter eingerechnet) · 0,000
-- c. nicht säugende Zuchtsauen über sechs Monate alt (etwa 3 Umtriebe pro Platz) · 0,260
-- d. Zuchteber · 0,250
-- e. abgesetzte Ferkel (ausgestallt mit etwa 25 kg, 8–12 Umtriebe pro Platz oder ausgestallt mit etwa 35 kg, 6–8 Umtriebe pro Platz) · 0,060
-- f. Remonten und Mastschweine (etwa 3 Umtriebe pro Platz) · 0,170
-
-<sup>8</sup> Nutzgeflügel: (Faktor je Tier)
-
-- a. Zuchthennen, Zuchthähne und Legehennen · 0,010
-- b. Junghennen, Junghähne und Küken (ohne Mastpoulets) · 0,004
-- c. Mastpoulets jeden Alters (Mastdauer etwa 40 Tage; 6,5–7,5 Umtriebe pro Platz) · 0,004
-- d. Truten jeden Alters (etwa 3 Umtriebe pro Platz) · 0,015
-- e. Trutenvormast (etwa 3 Umtriebe pro Platz) · 0,005
-- f. Trutenausmast · 0,028
-- g. Strausse bis 13 Monate · 0,140
-- h. Strausse älter als 13 Monate · 0,260
-
-SBE IX/3 165
+SBE 2014 69
