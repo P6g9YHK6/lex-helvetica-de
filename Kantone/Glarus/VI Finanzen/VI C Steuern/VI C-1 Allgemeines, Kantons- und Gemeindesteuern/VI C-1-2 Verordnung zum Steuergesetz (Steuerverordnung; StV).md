@@ -4,7 +4,7 @@ nr: "VI C/1/2"
 title: "Verordnung zum Steuergesetz"
 short: "Steuerverordnung; StV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-C.1.2"
-version_date: "2011-01-01"
+version_date: "2015-01-01"
 type: "Dekret"
 adopted: "2001-02-28"
 in_force_since: "2001-01-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verordnung zum Steuergesetz
 
-Vom 28.02.2001 (Stand 01.01.2011)
+Vom 28.02.2001 (Stand 01.01.2015)
 
 Der Landrat,
 
@@ -25,13 +25,9 @@ beschliesst:
 
 ## 1. Kantonssteuern
 
-### 1.1. Verfahrensbestimmungen
+### 1.1.
 
-#### Art. 1 <a id="art-1"></a>
-
-<sup>1</sup> Das Verfahren richtet sich nach den Bestimmungen des Steuergesetzes, sofern dieses besondere Vorschriften enthält, und im Übrigen nach den Bestimmungen des Gesetzes vom 4. Mai 1986 über die Verwaltungsrechtspflege[^art_1-1].
-
-[^art_1-1]: GS [III G/1](https://gesetze.gl.ch/data/III-G.1/de)
+#### Art. 1 … <a id="art-1"></a>
 
 ### 1.2. Verfahrensgrundsätze
 
@@ -379,3 +375,5 @@ SBE VII/9 417
 | 24.11.2010 | 01.01.2011 | Art. 50 | aufgehoben | SBE XI/7 491 |
 | 24.11.2010 | 01.01.2011 | Art. 51 | aufgehoben | SBE XI/7 491 |
 | 24.11.2010 | 01.01.2011 | Titel 4. | geändert | SBE XI/7 491 |
+| 25.06.2014 | 01.01.2015 | Titel 1.1. | aufgehoben | SBE 2014 48 |
+| 25.06.2014 | 01.01.2015 | Art. 1 | aufgehoben | SBE 2014 48 |
