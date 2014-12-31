@@ -3,7 +3,7 @@ canton: "LU"
 nr: "28b"
 title: "Statistikverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/28b"
-version_date: "2013-01-01"
+version_date: "2015-01-01"
 type: "Verordnung"
 adopted: "2007-12-11"
 in_force_since: "2008-01-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 28b Statistikverordnung 
 
-## vom 11. Dezember 2007* (Stand 1. Januar 2013)
+## vom 11. Dezember 2007* (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 2 Absatz 2, 12 Absatz 2, 13 Absätze 1 und 2 sowie 20 Absatz 2 des Statistikgesetzes vom 13. Februar 2006[^vom_11_dezember_2007_stand_1_januar_2013-1], auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 2 Absatz 2, 12 Absatz 2, 13 Absätze 1 und 2 sowie 20 Absatz 2 des Statistikgesetzes vom 13. Februar 2006[^vom_11_dezember_2007_stand_1_januar_2015-1], auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_11_dezember_2007_stand_1_januar_2013-1]: SRL Nr. 28a
+[^vom_11_dezember_2007_stand_1_januar_2015-1]: SRL Nr. 28a
 
 ### § 1 <a id="art-1"></a>
 
@@ -38,9 +38,9 @@ c. das Luzerner Kantonsspital und die Luzerner Psychiatrie im Rahmen der ihnen v
 
 ### § 3 <a id="art-3"></a>
 
-Statistische Tätigkeiten Als statistische Tätigkeiten der dem Statistikgesetz unterstellten Organe gelten jene statistischen Tätigkeiten, die einen öffentlichen Charakter haben. Nicht als statistische Tätigkeiten gelten Arbeiten, die ausschliesslich der internen administrativen Aufgabenerfüllung dienen, namentlich Tätigkeiten im Rahmen von Geschäftskontrollen oder von Controllingaufgaben, sowie wissenschaftliche medizinische Studien des Luzerner Kantonsspitals, der Luzerner Psychiatrie und der Dienststelle Gesundheit des Kantons[^art_3-1].
+Statistische Tätigkeiten Als statistische Tätigkeiten der dem Statistikgesetz unterstellten Organe gelten jene statistischen Tätigkeiten, die einen öffentlichen Charakter haben. Nicht als statistische Tätigkeiten gelten Arbeiten, die ausschliesslich der internen administrativen Aufgabenerfüllung dienen, namentlich Tätigkeiten im Rahmen von Geschäftskontrollen oder von Controllingaufgaben, sowie wissenschaftliche medizinische Studien des Luzerner Kantonsspitals, der Luzerner Psychiatrie und der Dienststelle Gesundheit und Sport[^art_3-1] des Kantons.
 
-[^art_3-1]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde die Bezeichnung «Kantonsärztliche Dienste» durch «Dienststelle Gesundheit des Kantons» ersetzt. 
+[^art_3-1]: Gemäss Änderung der SRL Nr. 37 vom 28. Oktober 2014, in Kraft seit dem 1. Januar 2015 (G 2014 369), wurde die Bezeichnung «Dienststelle Gesundheit» durch «Dienststelle Gesundheit und Sport» ersetzt. 
 
 ### § 4 <a id="art-4"></a>
 
@@ -54,9 +54,9 @@ Zentrale Statistikstelle Die öffentlich-rechtliche Anstalt «Lustat Statistik L
 
 <sup>3</sup> Die zentrale Statistikstelle legt dem Regierungsrat im zweitletzten Quartal der Legislaturperiode das Mehrjahresprogramm für die nächste Legislaturperiode zum Beschluss vor.
 
-<sup>4</sup> Die im Mehrjahresprogramm aufgeführten statistischen Tätigkeiten des Kantons werden vor Ablauf der Legislaturperiode in geeigneter Form veröffentlicht und zu Beginn der neuen Legislaturperiode dem Kantonsrat zur Kenntnis gebracht.
+<sup>4</sup> Die im Mehrjahresprogramm aufgeführten statistischen Tätigkeiten des Kantons werden vor Ablauf der Legislaturperiode in geeigneter Form veröffentlicht und zu Beginn der neuen Legislaturperiode dem Kantonsrat zur Kenntnis gebracht. 3
 
-<sup>5</sup> Der vom Regierungsrat mit dem Mehrjahresprogramm beschlossene Finanzbedarf wird in den Integrierten Finanz- und Aufgabenplan des Kantons aufgenommen. 3
+<sup>5</sup> Der vom Regierungsrat mit dem Mehrjahresprogramm beschlossene Finanzbedarf wird in den Integrierten Finanz- und Aufgabenplan des Kantons aufgenommen.
 
 ### § 6 Jährliche Aktualisierung des Mehrjahresprogramms <a id="art-6"></a>
 
@@ -86,11 +86,11 @@ Zentrale Statistikstelle Die öffentlich-rechtliche Anstalt «Lustat Statistik L
 
 <sup>3</sup> Der Aufbau und das Führen von Registern zu statistischen Zwecken, welche nicht auf einer anderen Rechtsgrundlage beruhen, sind in einer Verordnung zu regeln.
 
-<sup>4</sup> Anordnungen von Erhebungen gemäss § 13 Absätze 2 und 3 des Statistikgesetzes sind nicht zu veröffentlichen.
+<sup>4</sup> Anordnungen von Erhebungen gemäss § 13 Absätze 2 und 3 des Statistikgesetzes sind nicht zu veröffentlichen. 4
 
 ### § 10 Vollzug von Erhebungen des Bundes <a id="art-10"></a>
 
-<sup>1</sup> Die zentrale Statistikstelle ist in der Regel für die Durchführung und Koordination von Erhebungen des Bundes zuständig, an denen der Kanton für das Kantonsgebiet mitzuwirken hat. Dies gilt auch für kantonale Ergänzungen von Erhebungen des Bundes. 4
+<sup>1</sup> Die zentrale Statistikstelle ist in der Regel für die Durchführung und Koordination von Erhebungen des Bundes zuständig, an denen der Kanton für das Kantonsgebiet mitzuwirken hat. Dies gilt auch für kantonale Ergänzungen von Erhebungen des Bundes.
 
 <sup>2</sup> Ist nicht die zentrale Statistikstelle für die Durchführung oder Koordination einer Bundeserhebung zuständig, informiert die zuständige kantonale Stelle die zentrale Statistikstelle.
 
@@ -114,9 +114,9 @@ Zentrale Statistikstelle Die öffentlich-rechtliche Anstalt «Lustat Statistik L
 
 ### § 13 Veröffentlichungen <a id="art-13"></a>
 
-<sup>1</sup> Die dem Statistikgesetz unterstellten kantonalen Verwaltungsorgane sind verpflichtet, unter Beachtung der allgemeinen Grundsätze gemäss § 5 des Statistikgesetzes statistische Ergebnisse und Analysen von öffentlichem Interesse in Zusammenarbeit mit der zentralen Statistikstelle zu veröffentlichen und die Informationskanäle sowie die Infrastruktur der zentralen Statistikstelle zu nutzen.
+<sup>1</sup> Die dem Statistikgesetz unterstellten kantonalen Verwaltungsorgane sind verpflichtet, unter Beachtung der allgemeinen Grundsätze gemäss § 5 des Statistikgesetzes statistische Ergebnisse und Analysen von öffentlichem Interesse in Zusammenarbeit mit der zentralen Statistikstelle zu veröffentlichen und die Informationskanäle sowie die Infrastruktur der zentralen Statistikstelle zu nutzen. 5
 
-<sup>2</sup> Die dem Statistikgesetz unterstellten kantonalen Verwaltungsorgane sind verpflichtet, die zentrale Statistikstelle über geplante Veröffentlichungen statistischer Ergebnisse und Analysen zu informieren. 5
+<sup>2</sup> Die dem Statistikgesetz unterstellten kantonalen Verwaltungsorgane sind verpflichtet, die zentrale Statistikstelle über geplante Veröffentlichungen statistischer Ergebnisse und Analysen zu informieren.
 
 <sup>3</sup> Die zentrale Statistikstelle erstellt und aktualisiert laufend ein Verzeichnis der geplanten statistischen Veröffentlichungen und macht es in geeigneter Weise allgemein zugänglich.
 
