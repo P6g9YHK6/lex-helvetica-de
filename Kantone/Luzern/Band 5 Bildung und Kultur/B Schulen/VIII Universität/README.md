@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 51](https://img.shields.io/badge/Erlasse-51-A3261F)
+![Erlasse: 50](https://img.shields.io/badge/Erlasse-50-A3261F)
 
 ## Erlasse
 
@@ -58,4 +58,3 @@
 | [542n](542n%20Studien-%20und%20Pr%C3%BCfungsordnung%20f%C3%BCr%20den%20Masterstudiengang%20%C2%ABMaster%20of%20Arts%20in%20Health%20Sciences%C2%BB.md) | Studien- und Prüfungsordnung für den Masterstudiengang «Master of Arts in Health Sciences» |  | 2013-08-01 | 2013-08-01 |
 | [542o](542o%20Reglement%20%C3%BCber%20den%20Master%20of%20Advanced%20Studies%20in%20Philosophie%20%2B%20Medizin%20an%20der%20Fakult%C3%A4t%20II%E2%80%A6.md) | Reglement über den Master of Advanced Studies in Philosophie + Medizin an der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern |  | 2013-02-01 | 2013-02-01 ([LU 2013-10](https://srl.lu.ch/api/de/change_documents/file_dictionaries/154/pdf_file)) |
 | [543a](543a%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung | Interkantonale Universitätsvereinbarung, IUV | 1999-01-01 | 1999-01-01 |
-| [543b](543b%20Interkantonales%20Konkordat%20%C3%BCber%20universit%C3%A4re%20Koordination.md) | Interkantonales Konkordat über universitäre Koordination |  | 2006-02-09 | 2006-02-09 |
