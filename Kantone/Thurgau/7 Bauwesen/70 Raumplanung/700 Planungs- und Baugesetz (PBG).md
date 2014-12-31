@@ -4,7 +4,7 @@ nr: "700"
 title: "Planungs- und Baugesetz"
 short: "PBG"
 link: "https://www.rechtsbuch.tg.ch/app/de/texts_of_law/700"
-version_date: "2013-01-01"
+version_date: "2015-01-01"
 type: "Gesetz"
 adopted: "2011-12-21"
 in_force_since: "2002-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 Planungs- und Baugesetz (PBG)
 
-vom 21.12.2011 (Stand 01.01.2013)
+vom 21.12.2011 (Stand 01.01.2015)
 
 ## 1. Teil: Allgemeine Bestimmungen
 
@@ -273,6 +273,10 @@ vom 21.12.2011 (Stand 01.01.2013)
 <sup>1</sup> Die Gemeindebehörde kann den Beschluss über den Perimeter auch vorgängig fassen.
 
 <sup>2</sup> Der Beschluss ist den Eigentümern der einbezogenen und angrenzenden Grundstücke schriftlich mitzuteilen. Im Übrigen richtet sich das Verfahren nach den §§ 29 bis 31 sinngemäss.
+
+###### § 27a Planungskosten <a id="art-27a"></a>
+
+<sup>1</sup> Die Gemeindebehörde kann die Grundeigentümer je nach Interessenlage und Flächenanteil verpflichten, angemessene Beiträge an die Planungskosten zu leisten oder diese zu übernehmen.
 
 #### 2.2.3. Öffentliche Bekanntmachung und Planauflage
 
