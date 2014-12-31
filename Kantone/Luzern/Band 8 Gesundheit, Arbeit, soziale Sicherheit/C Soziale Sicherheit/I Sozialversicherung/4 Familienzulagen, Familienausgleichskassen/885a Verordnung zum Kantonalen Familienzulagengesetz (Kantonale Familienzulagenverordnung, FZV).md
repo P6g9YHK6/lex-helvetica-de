@@ -4,46 +4,44 @@ nr: "885a"
 title: "Verordnung zum Kantonalen Familienzulagengesetz"
 short: "Kantonale Familienzulagenverordnung, FZV"
 link: "https://srl.lu.ch/app/de/texts_of_law/885a"
-version_date: "2013-01-01"
+version_date: "2015-01-01"
 type: "Verordnung"
 adopted: "2008-11-28"
 in_force_since: "1995-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 885a Verordnung zum Kantonalen Familienzulagengesetz (Kantonale Familienzulagenverordnung) 
+# Verordnung zum Kantonalen Familienzulagengesetz
 
-## vom 28. November 2008* (Stand 1. Januar 2013)
+(Kantonale Familienzulagenverordnung, FZV)
+
+vom 28.11.2008 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 2 Absatz 4 und 12 Absatz 2 des Kantonalen Familienzulagengesetzes vom 8. September 2008[^vom_28_november_2008_stand_1_januar_2013-1],[^vom_28_november_2008_stand_1_januar_2013-2] auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf die §§ 2 Absatz 4 und 12 Absatz 2 des Kantonalen Familienzulagengesetzes vom 8. September 2008[^preamble-1],
+
+auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_28_november_2008_stand_1_januar_2013-1]: SRL Nr. 885
-[^vom_28_november_2008_stand_1_januar_2013-2]: Fassung des Ingresses gemäss Änderung vom 18. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 425). 
+[^preamble-1]: SRL Nr. [885](https://srl.lu.ch/data/885/de)
 
-## I. Allgemeine Bestimmungen
+## 1 Allgemeine Bestimmungen
 
-### § 1 <a id="art-1"></a>
+### § 1 ... <a id="art-1"></a>
 
-...[^art_1-1] Die Verordnung regelt a. die Einzelheiten über den Bezug der Familienzulagen durch Nichterwerbstätige,[^art_1-2] b. die Festsetzung der Arbeitgeberbeiträge an die Familienausgleichskasse des Kantons Luzern, c. die Einzelheiten zum Lastenausgleich.
+<sup>1</sup> Die Verordnung regelt
 
-[^art_1-1]: Gemäss Änderung vom 18. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 425), wurde die Sachüberschrift aufgehoben. 
-[^art_1-2]: Fassung gemäss Änderung vom 18. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 425).
+- a. die Einzelheiten über den Bezug der Familienzulagen durch Nichterwerbstätige,
+- b. die Festsetzung der Arbeitgeberbeiträge an die Familienausgleichskasse des Kantons Luzern,
+- c. die Einzelheiten zum Lastenausgleich.
 
-### § 2[^art_2-1] <a id="art-2"></a>
+### § 2 … <a id="art-2"></a>
 
-2
+## 2 Familienzulagen an Nichterwerbstätige
 
-[^art_2-1]: Aufgehoben durch Änderung vom 18. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 425).
-
-## II. Familienzulagen an Nichterwerbstätige
-
-### § 2a[^art_2a-1] <a id="art-2a"></a>
-
-Festsetzung und Überprüfung
+### § 2a Festsetzung und Überprüfung <a id="art-2a"></a>
 
 <sup>1</sup> Die Familienzulagen an Nichterwerbstätige werden durch die Familienausgleichskasse des Kantons Luzern festgesetzt und ausgerichtet.
 
@@ -51,37 +49,27 @@ Festsetzung und Überprüfung
 
 <sup>3</sup> Die Familienausgleichskasse des Kantons Luzern kann im Laufe des Bezugsjahres überprüfen, ob die Voraussetzungen für die Gewährung dieser Familienzulagen noch erfüllt sind.
 
-[^art_2a-1]: Eingefügt durch Änderung vom 18. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 425).
-
-### § 3 <a id="art-3"></a>
-
-Beginn und Ende des Anspruchs
+### § 3 Beginn und Ende des Anspruchs <a id="art-3"></a>
 
 <sup>1</sup> Bei Änderungen der Einkommensverhältnisse, insbesondere infolge Scheidung, Trennung, Aufnahme oder Beendigung einer Erwerbstätigkeit oder bei Beendigung eines Taggeldanspruchs der Arbeitslosenversicherung, beginnt oder endet der Anspruch von Nichterwerbstätigen auf Familienzulagen zu dem Zeitpunkt, in dem die Änderung eintritt.
 
 <sup>2</sup> Beginnt der Anspruch auf Familienzulagen im Lauf eines Bezugsjahres, muss der Gesuchsteller oder die Gesuchstellerin für dieses Jahr bei der AHV nicht als nichterwerbstätige Person gemäss Artikel 19 Absatz 1 des Bundesgesetzes über die Familienzulagen (Familienzulagengesetz) vom 24. März 2006[^art_3-1] erfasst sein.
 
-[^art_3-1]: SR 836.2
+[^art_3-1]: SR [836.2](https://db.clex.ch/link/Bund/836.2/de)
 
-### § 4 <a id="art-4"></a>
-
-Bemessung des Einkommens
+### § 4 Bemessung des Einkommens <a id="art-4"></a>
 
 <sup>1</sup> Für die Bemessung des Einkommens der Nichterwerbstätigen ist das steuerbare Einkommen nach dem Bundesgesetz über die direkte Bundessteuer vom 14. Dezember 1990[^art_4-1] gemäss der letzten rechtskräftigen Steuerveranlagung massgebend.
 
 <sup>2</sup> Der Gesuchsteller oder die Gesuchstellerin hat der Familienausgleichskasse des Kantons Luzern schriftlich zu bestätigen und nachzuweisen, dass sich das steuerbare Einkommen seit der letzten rechtskräftigen Steuerveranlagung nicht massgeblich verändert hat.
 
-[^art_4-1]: SR 642.11
+[^art_4-1]: SR [642.11](https://db.clex.ch/link/Bund/642.11/de)
 
-### 3
+### § 5 Abstellen auf die tatsächlichen wirtschaftlichen Verhältnisse <a id="art-5"></a>
 
-#### § 5 <a id="art-5"></a>
+<sup>1</sup> Liegt die letzte rechtskräftige Steuerveranlagung mehr als zwei Jahre zurück oder entsprechen deren Werte nicht den tatsächlichen wirtschaftlichen Verhältnissen, sind statt des steuerbaren Einkommens die tatsächlichen Einkommensverhältnisse massgebend. Der Gesuchsteller oder die Gesuchstellerin hat die zu deren Ermittlung notwendigen Unterlagen beizubringen. Vorbehalten bleibt § 6.
 
-Der Gesuchsteller oder die Gesuchstellerin hat die zu deren Ermittlung notwendigen Unterlagen beizubringen. Vorbehalten bleibt § 6.
-
-#### § 6 <a id="art-6"></a>
-
-Bezügerinnen und Bezüger von Sozialhilfe
+### § 6 Bezügerinnen und Bezüger von Sozialhilfe <a id="art-6"></a>
 
 <sup>1</sup> Für Bezügerinnen und Bezüger von wirtschaftlicher Sozialhilfe gemäss den §§ 28 Absatz 1, 29 Absatz 1 und 61 Absatz 1 des Sozialhilfegesetzes vom 24. Oktober 1989[^art_6-1] oder von Mutterschaftsbeihilfe gemäss § 54 des Sozialhilfegesetzes beginnt der Anspruch auf Familienzulagen in dem Monat, für den die Sozialhilfe erstmals gewährt wird. Vorbehalten bleibt ein anderweitiger Bezug der Familienzulagen.
 
@@ -91,39 +79,50 @@ Bezügerinnen und Bezüger von Sozialhilfe
 
 <sup>4</sup> Erfolgt innerhalb der Dauer des Anspruchs auf wirtschaftliche Sozialhilfe oder Mutterschaftsbeihilfe der Bezug der Familienzulagen künftig anderweitig, erlischt der Anspruch auf Familienzulagen auf diesen Zeitpunkt. Die zuständige Sozialbehörde meldet der Familienausgleichskasse des Kantons Luzern diese Veränderung.
 
-[^art_6-1]: SRL Nr. 892
+[^art_6-1]: SRL Nr. [892](https://srl.lu.ch/data/892/de)
 
-## ...[^10-1]
+## 3
 
-[^10-1]: Der Zwischentitel «III. Familienzulagen an Selbständigerwerbende» wurde durch Änderung vom 18. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 425), aufgehoben. 
+### § 7 … <a id="art-7"></a>
 
-## §§ 7–12[^7_1211-1]
+### § 8 … <a id="art-8"></a>
 
-[^7_1211-1]: Aufgehoben durch Änderung vom 18. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 425).
+### § 9 … <a id="art-9"></a>
 
-## IV. Arbeitgeberbeiträge der Familienausgleichskasse des Kantons Luzern 
+### § 10 … <a id="art-10"></a>
 
-### § 13[^art_13-1] <a id="art-13"></a>
+### § 11 … <a id="art-11"></a>
 
-4
+### § 12 … <a id="art-12"></a>
 
-[^art_13-1]: Fassung gemäss Änderung vom 16. November 2010, in Kraft seit dem 1. Januar 2011 (G 2010 288).
+## 4 Arbeitgeberbeiträge der Familienausgleichskasse des Kantons Luzern
 
-## V. Lastenausgleich
+### § 13 Beitragssatz <a id="art-13"></a>
+
+<sup>1</sup> Die Familienausgleichskasse des Kantons Luzern erhebt einen Arbeitgeberbeitrag von 1,45 Prozent des AHV-pflichtigen Einkommens.
+
+## 5 Lastenausgleich
 
 ### § 14 <a id="art-14"></a>
 
-Für die Berechnung des Lastenausgleichs gelten die durch die Familienausgleichskassen gemäss § 20 Absatz 4 des Kantonalen Familienzulagengesetzes[^art_14-1] bis zum 31. März des folgenden Jahres gemeldeten Zahlen. Allfällige nach dem 31. März gemeldete, durch die Revisionsstellen bestätigte Korrekturen werden in der Berechnung des Folgejahres berücksichtigt.
+<sup>1</sup> Für die Berechnung des Lastenausgleichs gelten die durch die Familienausgleichskassen gemäss § 20 Absatz 4 des Kantonalen Familienzulagengesetzes[^art_14-1] bis zum 31. März des folgenden Jahres gemeldeten Zahlen. Allfällige nach dem 31. März gemeldete, durch die Revisionsstellen bestätigte Korrekturen werden in der Berechnung des Folgejahres berücksichtigt.
 
-[^art_14-1]: SRL Nr. 885
+[^art_14-1]: SRL Nr. [885](https://srl.lu.ch/data/885/de)
 
-## VI. Schlussbestimmungen
+## 6 Schlussbestimmungen
 
-### § 15 <a id="art-15"></a>
+### § 15 Aufhebung von Erlassen <a id="art-15"></a>
 
-Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Vollzugsverordnung zum Gesetz über die Familienzulagen vom 13. Dezember 1994[^art_15-1], b. Beschluss über den Arbeitgeberbeitrag an die Familienausgleichskasse des Kantons Luzern vom 13. November 2007[^art_15-2].
+<sup>1</sup> Folgende Erlasse werden aufgehoben:
+
+- a. Vollzugsverordnung zum Gesetz über die Familienzulagen vom 13. Dezember 1994[^art_15-1],
+- b. Beschluss über den Arbeitgeberbeitrag an die Familienausgleichskasse des Kantons Luzern vom 13. November 2007[^art_15-2].
 
 [^art_15-1]: G 1994 496 (SRL Nr. 885a)
 [^art_15-2]: G 2007 326 (SRL Nr. 885b)
 
-### § 16 <a id="art-16"></a>
+### § 16 Inkrafttreten <a id="art-16"></a>
+
+<sup>1</sup> Die Verordnung tritt am 1. Januar 2009 in Kraft. Sie ist zu veröffentlichen.
+
+G 2008 428
