@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 219](https://img.shields.io/badge/Erlasse-219-A3261F)
+![Erlasse: 218](https://img.shields.io/badge/Erlasse-218-A3261F)
 
 ## Erlasse
 
@@ -57,7 +57,6 @@
 | [412.101.220.49](412.101.220.49%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Automobil-Assistentin-Automobil-Assistent%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 20. Dezember 2006 über die berufliche Grundbildung Automobil-Assistentin/Automobil-Assistent mit eidgenössischem Berufsattest (EBA) |  | 2007-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.50](412.101.220.50%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Automobil-Fachfrau-Automobil-Fachmann%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 20. Dezember 2006 über die berufliche Grundbildung Automobil-Fachfrau/Automobil-Fachmann mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2007-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.51](412.101.220.51%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 20. Dezember 2006 über die berufliche Grundbildung Automobil-Mechatronikerin/Automobil-Mechatroniker mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2007-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
-| [412.101.220.52](412.101.220.52%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20Aufhebung%20des%20Reglements%20%C3%BCber%20die%20Ausbildung%E2%80%A6.md) | Verordnung des SBFI vom 15. Juni 2007 über die Aufhebung des Reglements über die Ausbildung und die Lehrabschlussprüfung Bahnbetriebsdisponent/Bahnbetriebsdisponentin und des Lehrplans für den beruflichen Unterricht |  | 2010-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.55](412.101.220.55%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20Aufhebung%20des%20Reglements%20%C3%BCber%20die%20Ausbildung%E2%80%A6.md) | Verordnung des SBFI vom 15. Juni 2007 über die Aufhebung des Reglements über die Ausbildung und die Lehrabschlussprüfung Zugbegleiterin/Zugbegleiter und des Lehrplans für den beruflichen Unterricht |  | 2010-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.56](412.101.220.56%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Verpackungstechnologin-Verpackungstechnologe%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 12. Juli 2007 über die berufliche Grundbildung Verpackungstechnologin/Verpackungstechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2008-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.57](412.101.220.57%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 25. Juli 2007 über die berufliche Grundbildung Lebensmittelpraktikerin/Lebensmittelpraktiker mit eidgenössischem Berufsattest (EBA) |  | 2008-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
