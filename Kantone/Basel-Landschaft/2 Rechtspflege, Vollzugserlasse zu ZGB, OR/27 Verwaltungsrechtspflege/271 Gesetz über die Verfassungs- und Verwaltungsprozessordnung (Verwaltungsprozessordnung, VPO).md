@@ -4,7 +4,7 @@ nr: "271"
 title: "Gesetz über die Verfassungs- und Verwaltungsprozessordnung"
 short: "Verwaltungsprozessordnung, VPO"
 link: "https://bl.clex.ch/app/de/texts_of_law/271"
-version_date: "2014-04-01"
+version_date: "2015-01-01"
 type: "Gesetz"
 adopted: "1993-12-16"
 in_force_since: "2006-03-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Verwaltungsprozessordnung, VPO)
 
-Vom 16.12.1993 (Stand 01.04.2014)
+Vom 16.12.1993 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -23,7 +23,7 @@ gestützt auf § 87 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984
 
 beschliesst:[^preamble-2]
 
-[^preamble-1]: SGS [100](https://bl.clex.ch/data/100/de), GS 29.276
+[^preamble-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de)
 [^preamble-2]: In der Volksabstimmung vom 12. Juni 1994 angenommen.
 
 ## 1 Geltungsbereich und allgemeine Verfahrensbestimmungen
@@ -47,8 +47,8 @@ beschliesst:[^preamble-2]
 
 <sup>4</sup> Ist ein Rechtsmittel offensichtlich unbegründet, so kann das Kantonsgericht bei Einstimmigkeit im Zirkulationsverfahren entscheiden.
 
-[^art_1-1]: SR 830.1
-[^art_1-2]: SR 272
+[^art_1-1]: SR [830.1](https://db.clex.ch/link/Bund/830.1/de)
+[^art_1-2]: SR [272](https://db.clex.ch/link/Bund/272/de)
 
 ### § 2 Allgemeine Verfahrensbestimmungen <a id="art-2"></a>
 
@@ -152,7 +152,7 @@ beschliesst:[^preamble-2]
 
 <sup>3</sup> Für die Einvernahme von Zeugen und Zeuginnen und den Beizug von Sachverständigen gelten sinngemäss die Bestimmungen der Schweizerischen Zivilprozessordnung[^art_12-1].
 
-[^art_12-1]: SR 272
+[^art_12-1]: SR [272](https://db.clex.ch/link/Bund/272/de)
 
 ### § 13 Aktenzirkulation und Verhandlungstermin <a id="art-13"></a>
 
@@ -217,7 +217,7 @@ beschliesst:[^preamble-2]
 
 <sup>6</sup> Wenn nichts anderes bestimmt wird, haben mehrere Parteien die ihnen gemeinsam auferlegten Verfahrenskosten zu gleichen Teilen und in solidarischer Haftung zu tragen.
 
-[^art_20-1]: SGS [175](https://bl.clex.ch/data/175/de), GS 29.677
+[^art_20-1]: GS 29.677, SGS [175](https://bl.clex.ch/data/175/de)
 
 ### § 21 Parteientschädigung <a id="art-21"></a>
 
@@ -235,23 +235,23 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Unter den gleichen Voraussetzungen wird einer Partei der kostenlose Beizug eines Anwaltes bzw. einer Anwältin gewährt, sofern dies zur Wahrung ihrer Rechte notwendig erscheint.
 
-[^art_22-1]: SR 272
+[^art_22-1]: SR [272](https://db.clex.ch/link/Bund/272/de)
 
 ### § 23 Erläuterung, Revision und Wiederherstellung von Fristen <a id="art-23"></a>
 
 <sup>1</sup> Für die Erläuterung und die Revision der Urteile sowie für die Wiederherstellung von Fristen gelten sinngemäss die Bestimmungen des Verwaltungsverfahrensgesetzes[^art_23-1]. Eine Revision kann nur aus den in § 40 Absatz 2 Buchstaben a und c des Verwaltungsverfahrensgesetzes genannten Gründen verlangt werden.
 
-[^art_23-1]: SGS [175](https://bl.clex.ch/data/175/de), GS 29.677
+[^art_23-1]: GS 29.677, SGS [175](https://bl.clex.ch/data/175/de)
 
 ### § 24 Vollstreckung <a id="art-24"></a>
 
-<sup>1</sup> Die Justiz-, Polizei- und Militärdirektion ist für die Vollstreckung rechtskräftiger Urteile zuständig.
+<sup>1</sup> Die Sicherheitsdirektion ist für die Vollstreckung rechtskräftiger Urteile zuständig.
 
 <sup>2</sup> Der Regierungsrat regelt das Vollstreckungsverfahren.
 
 <sup>3</sup> Urteile, die Private zur Geldzahlung oder zur Sicherheitsleistung verpflichten, werden bei Verzug des bzw. der Pflichtigen nach den Bestimmungen des Bundesgesetzes über Schuldbetreibung und Konkurs[^art_24-1] vollzogen.
 
-[^art_24-1]: SR 281.1
+[^art_24-1]: SR [281.1](https://db.clex.ch/link/Bund/281.1/de)
 
 ## 2 Verfahren in Verfassungssachen
 
@@ -339,11 +339,10 @@ beschliesst:[^preamble-2]
 - d. Beschlüsse des Landrates über Planungen,
 - e. Urteile der Gerichte in Zivil- und Strafsachen,
 - f. Entscheide der Aufsichtsbehörde über Schuldbetreibung und Konkurs,
-- g. Entscheide der Beschwerdeinstanz im Sinne von Artikel 20 StPO[^art_32-1] (§ 15 Absatz 2 EG StPO[^art_32-2]),
+- g. Entscheide der Beschwerdeinstanz im Sinne von Artikel 20 StPO[^art_32-1] (§ 15 Absatz 2 EG StPO}}),
 - h. Nutzungspläne des Kantons und der Gemeinden.
 
-[^art_32-1]: SR 312.0
-[^art_32-2]: SR 312.0
+[^art_32-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
 
 ### § 33 Beschwerdebefugnis <a id="art-33"></a>
 
@@ -386,7 +385,7 @@ beschliesst:[^preamble-2]
 
 <sup>4</sup> Nicht angefochten werden kann die Dringlicherklärung eines Gesetzes.
 
-[^art_37-1]: SGS [120](https://bl.clex.ch/data/120/de), GS 27.820
+[^art_37-1]: GS 27.820, SGS [120](https://bl.clex.ch/data/120/de)
 
 ### § 38 Beschwerdebefugnis <a id="art-38"></a>
 
@@ -400,13 +399,13 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Betrifft die Beschwerde den Geltungsbereich des Gesetzes über die politischen Rechte[^art_39-1], ist sie innert 3 Tagen beim Verfassungsgericht einzureichen.
 
-[^art_39-1]: SGS [120](https://bl.clex.ch/data/120/de), GS 27.820
+[^art_39-1]: GS 27.820, SGS [120](https://bl.clex.ch/data/120/de)
 
 ### § 40 Wirkung der Beschwerdeeinreichung <a id="art-40"></a>
 
 <sup>1</sup> Die Einreichung der Beschwerde hat keine aufschiebende Wirkung, wenn sie den Geltungsbereich des Gesetzes über die politischen Rechte[^art_40-1] betrifft. Auf Antrag oder von Amtes wegen kann die präsidierende Person die aufschiebende Wirkung anordnen.
 
-[^art_40-1]: SGS [120](https://bl.clex.ch/data/120/de), GS 27.820
+[^art_40-1]: GS 27.820, SGS [120](https://bl.clex.ch/data/120/de)
 
 ## 2.4 Beschwerde wegen Verletzung der Gemeindeautonomie
 
@@ -468,7 +467,7 @@ beschliesst:[^preamble-2]
 
 <sup>3</sup> …
 
-[^art_44-1]: SR 0.101
+[^art_44-1]: SR [0.101](https://db.clex.ch/link/Bund/0.101/de)
 
 ### § 45 Umfang der Beurteilung <a id="art-45"></a>
 
@@ -525,7 +524,7 @@ beschliesst:[^preamble-2]
 - c. bei Streitigkeiten aus öffentlich-rechtlichen Arbeitsverträgen.
 - d. bei Streitigkeiten aus öffentlich-rechtlichen Verträgen im Zusammenhang mit Erschliessungsabgaben.
 
-[^art_50-1]: SGS [105](https://bl.clex.ch/data/105/de), GS 36.732
+[^art_50-1]: GS 36.732, SGS [105](https://bl.clex.ch/data/105/de)
 
 ### § 51 Widerklage <a id="art-51"></a>
 
@@ -559,13 +558,13 @@ beschliesst:[^preamble-2]
 - a. Beschwerden gegen Verfügungen von Familienausgleichskassen gemäss § 40 des Einführungsgesetzes vom 7. Mai 2009[^art_54-6] zum Bundesgesetz über die Familienzulagen;
 - b. Beschwerden gegen Einspracheentscheide der Ausgleichskasse des Kantons Basel-Landschaft gemäss § 15 des Einführungsgesetzes vom 25. März 1996[^art_54-7] zum Bundesgesetz über die Krankenversicherung (EG KVG).
 
-[^art_54-1]: SR 830.1
-[^art_54-2]: SR 831.20
-[^art_54-3]: SR 831.40
-[^art_54-4]: SR 832.10
-[^art_54-5]: SR 272
-[^art_54-6]: SGS [838](https://bl.clex.ch/data/838/de), GS 36.1200
-[^art_54-7]: SGS [362](https://bl.clex.ch/data/362/de), GS 32.474
+[^art_54-1]: SR [830.1](https://db.clex.ch/link/Bund/830.1/de)
+[^art_54-2]: SR [831.20](https://db.clex.ch/link/Bund/831.20/de)
+[^art_54-3]: SR [831.40](https://db.clex.ch/link/Bund/831.40/de)
+[^art_54-4]: SR [832.10](https://db.clex.ch/link/Bund/832.10/de)
+[^art_54-5]: SR [272](https://db.clex.ch/link/Bund/272/de)
+[^art_54-6]: GS 36.1200, SGS [838](https://bl.clex.ch/data/838/de)
+[^art_54-7]: GS 32.474, SGS [362](https://bl.clex.ch/data/362/de)
 
 ### § 55 Präsidialentscheid <a id="art-55"></a>
 
@@ -595,7 +594,7 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Die Artikel 38 - 41 des Bundesgesetzes vom 6. Oktober 2000[^art_57b-1] über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) sind sinngemäss anwendbar.
 
-[^art_57b-1]: SR 830.1
+[^art_57b-1]: SR [830.1](https://db.clex.ch/link/Bund/830.1/de)
 
 ### § 58 Änderung der angefochtenen Verfügung oder des Einspracheentscheides <a id="art-58"></a>
 
@@ -668,14 +667,14 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Das Gesetz vom 7. Februar 1974[^art_68-1] über die Staats- und Gemeindesteuern und den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...[^art_68-2]
 
-[^art_68-1]: GS 25.427, SGS 331
+[^art_68-1]: GS 25.427, SGS [331](https://bl.clex.ch/data/331/de)
 [^art_68-2]: GS 31.866
 
 ### § 69 Änderung des Enteignungsgesetzes <a id="art-69"></a>
 
 <sup>1</sup> Das Gesetz vom 19. Juni 1950[^art_69-1] über die Enteignung (Enteignungsgesetz) wird wie folgt geändert: ...[^art_69-2]
 
-[^art_69-1]: GS 20.169, SGS 410
+[^art_69-1]: GS 20.169, SGS [410](https://bl.clex.ch/data/410/de)
 [^art_69-2]: GS 31.867
 
 ### § 70 Änderung des Felderregulierungsgesetzes <a id="art-70"></a>
@@ -689,7 +688,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Das Gesetz vom 28. Mai 1970[^art_71-1] über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...[^art_71-2]
 
-[^art_71-1]: GS 24.293, SGS 180
+[^art_71-1]: GS 24.293, SGS [180](https://bl.clex.ch/data/180/de)
 [^art_71-2]: GS 31.867
 
 ### § 72 Änderung des EG ZGB <a id="art-72"></a>
@@ -703,7 +702,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Das Verwaltungsverfahrensgesetz vom 13. Juni 1988[^art_73-1]wird wie folgt geändert: ...[^art_73-2]
 
-[^art_73-1]: GS 29.677, SGS 175
+[^art_73-1]: GS 29.677, SGS [175](https://bl.clex.ch/data/175/de)
 [^art_73-2]: GS 31.868
 
 ### § 74 Änderung des Pflegekindergesetzes <a id="art-74"></a>
@@ -758,7 +757,7 @@ Fundstelle: GS 31.847
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/762)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2122)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -849,3 +848,5 @@ Fundstelle: GS 31.847
 | 21.06.2012 | 01.01.2013 | § 1 Abs. 3, Bst. h. | eingefügt | wg. GS 37.1049 |
 | 21.06.2012 | 01.01.2013 | § 1 Abs. 4 | eingefügt | wg. GS 37.1049 |
 | 21.06.2012 | 01.01.2013 | § 7 Abs. 2 | geändert | wg. GS 37.1049 |
+| 13.02.2014 | 01.01.2015 | § 24 Abs. 1 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.067 |
