@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -22,5 +22,4 @@
 | [211.61](211.61%20Verordnung%20%C3%BCber%20das%20EDV-Grundbuch%20%28GBV%20BL%29.md) | Verordnung über das EDV-Grundbuch | GBV BL | 2005-10-01 | 2015-01-01 ([BL 2014.107](https://bl.clex.ch/api/de/change_documents/file_dictionaries/114/pdf_file)) |
 | [211.62](211.62%20Verordnung%20%C3%BCber%20die%20Ver%C3%B6ffentlichung%20von%20Eigentums%C3%BCbertragungen.md) | Verordnung über die Veröffentlichung von Eigentumsübertragungen |  | 1994-01-01 | 2007-08-01 |
 | [211.71](211.71%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20zum%20Zivilrecht%20%28GebV%29.md) | Verordnung über die Gebühren zum Zivilrecht | GebV | 2006-01-01 | 2013-01-01 |
-| [211.81](211.81%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20f%C3%BCr%20Wegweisungen.md) | Verordnung über die Zuständigkeit für Wegweisungen |  | 2007-07-01 | 2007-07-01 |
 | [211.91](211.91%20Verordnung%20%C3%BCber%20das%20Fundwesen%20und%20das%20Verwertungswesen%20%28Vo%20FuV%29.md) | Verordnung über das Fundwesen und das Verwertungswesen | Vo FuV | 2007-08-01 | 2013-10-01 |

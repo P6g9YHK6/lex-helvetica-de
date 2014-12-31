@@ -15,7 +15,7 @@
 | [102](102%20Vereinbarung%20%C3%BCber%20die%20Anpassung%20des%20Laufentalvertrages.md) | Vereinbarung über die Anpassung des Laufentalvertrages vom 10. Februar 1983 |  | 1994-01-01 | 1994-01-01 |
 | [103](103%20Gesetz%20%C3%BCber%20die%20Aufnahme%20des%20Bezirks%20Laufen.md) | Gesetz über die Aufnahme des Bezirks Laufen |  | 1994-01-01 | 1994-01-01 |
 | [104](104%20Gesetz%20%C3%BCber%20die%20Gewaltentrennung.md) | Gesetz über die Gewaltentrennung |  | 2003-07-01 | 2015-01-01 |
-| [104.1](104.1%20Dekret%20zum%20Gesetz%20%C3%BCber%20die%20Gewaltentrennung.md) | Dekret zum Gesetz über die Gewaltentrennung |  | 2003-07-01 | 2009-07-01 |
+| [104.1](104.1%20Dekret%20zum%20Gesetz%20%C3%BCber%20die%20Gewaltentrennung.md) | Dekret zum Gesetz über die Gewaltentrennung |  | 2003-07-01 | 2015-01-01 |
 | [105](105%20Gesetz%20%C3%BCber%20die%20Haftung%20des%20Kantons%20und%20der%20Gemeinden%20%28Haftungsgesetz%29.md) | Gesetz über die Haftung des Kantons und der Gemeinden | Haftungsgesetz | 1995-01-01 | 2014-01-01 |
 | [106.11](106.11%20Verordnung%20%C3%BCber%20das%20Amtsblatt%20%28Vo%20PublG%29.md) | Verordnung über das Amtsblatt | Vo PublG | 2001-05-01 | 2013-01-01 |
 | [106.12](106.12%20Verordnung%20%C3%BCber%20das%20Internet-Amtsblatt.md) | Verordnung über das Internet-Amtsblatt |  | 2007-08-01 | 2007-08-01 |
