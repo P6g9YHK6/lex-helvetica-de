@@ -3,42 +3,46 @@ canton: "LU"
 nr: "800b"
 title: "Verordnung zum Spitalgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/800b"
-version_date: "2012-01-01"
+version_date: "2015-01-01"
 type: "Verordnung"
 adopted: "2011-11-22"
 in_force_since: "2007-07-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 800b Verordnung zum Spitalgesetz 
+# Verordnung zum Spitalgesetz
 
-## vom 22. November 2011* (Stand 1. Januar 2012)
+vom 22.11.2011 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 6 Absatz 4, 6c Absätze 2 und 3, 17 Absatz 4 und 29a Absatz 3 des Spitalgesetzes vom 11. September 2006[^vom_22_november_2011_stand_1_januar_2012-1] , auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf die §§ 6 Absatz 4, 6c Absätze 2 und 3, 17 Absatz 4 und 29a Absatz 3 des Spitalgesetzes vom 11. September 2006[^preamble-1],
+
+auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_22_november_2011_stand_1_januar_2012-1]: SRL Nr. 800a
+[^preamble-1]: SRL Nr. [800a](https://srl.lu.ch/data/800a/de)
 
-## I. Behörden
+## 1 Behörden
 
-### § 1 <a id="art-1"></a>
+### § 1 Dienststelle Gesundheit und Sport[^1_behörden-1] <a id="art-1"></a>
 
-Dienststelle Gesundheit Die Dienststelle Gesundheit erteilt die Bewilligung zur medizinisch begründeten Inanspruchnahme eines Spitals oder Geburtshauses gemäss Artikel 41 Absatz 3 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^art_1-1] .
+<sup>1</sup> Die Dienststelle Gesundheit und Sport erteilt die Bewilligung zur medizinisch begründeten Inanspruchnahme eines Spitals oder Geburtshauses gemäss Artikel 41 Absatz 3 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^art_1-1].
 
-[^art_1-1]: SR 832.10
+[^1_behörden-1]: Gemäss Änderung der SRL Nr. 37 vom 28. Oktober 2014, in Kraft seit dem 1. Januar 2015 (G 2014 369), wurde in den §§ 1, 6 und 12 die Bezeichnung «Dienststelle Gesundheit» durch «Dienststelle Gesundheit und Sport» ersetzt.
+[^art_1-1]: SR [832.10](https://db.clex.ch/link/Bund/832.10/de)
 
-## II. Spitalplanung und -finanzierung
+## 2 Spitalplanung und -finanzierung
 
-### 1. Beschwerdestelle zur Spitalaufnahme
+### 2.1 Beschwerdestelle zur Spitalaufnahme
 
-#### § 2 <a id="art-2"></a>
+#### § 2 Zuständigkeit <a id="art-2"></a>
 
-Zuständigkeit Die Beschwerdestelle zur Spitalaufnahme behandelt Beschwerden von Patientinnen und Patienten 2
+<sup>1</sup> Die Beschwerdestelle zur Spitalaufnahme behandelt Beschwerden von Patientinnen und Patienten
 
-a. denen die Aufnahme in ein Listenspital des Kantons verwehrt wurde, b. im Zusammenhang mit der Spitaleinweisung durch den Rettungsdienst.
+- a. denen die Aufnahme in ein Listenspital des Kantons verwehrt wurde,
+- b. im Zusammenhang mit der Spitaleinweisung durch den Rettungsdienst.
 
 #### § 3 Wahl und Organisation <a id="art-3"></a>
 
@@ -48,9 +52,9 @@ a. denen die Aufnahme in ein Listenspital des Kantons verwehrt wurde, b. im Zusa
 
 <sup>3</sup> Die Beschwerdestelle tagt unter dem Vorsitz des Präsidenten oder der Präsidentin oder deren Stellvertretung mindestens in Dreierbesetzung.
 
-#### § 4 <a id="art-4"></a>
+#### § 4 Einleitung des Verfahrens <a id="art-4"></a>
 
-Einleitung des Verfahrens Die Beschwerde ist schriftlich und begründet bei der Beschwerdestelle einzureichen.
+<sup>1</sup> Die Beschwerde ist schriftlich und begründet bei der Beschwerdestelle einzureichen.
 
 #### § 5 Verfahren <a id="art-5"></a>
 
@@ -62,55 +66,55 @@ Einleitung des Verfahrens Die Beschwerde ist schriftlich und begründet bei der 
 
 #### § 6 Abschluss des Verfahrens <a id="art-6"></a>
 
-<sup>1</sup> Hat die Beschwerdestelle in einem Verfahren einen Verstoss gegen die Aufnahmepflicht oder ein Fehlverhalten des Rettungsdienstes bei der Spitaleinweisung festgestellt, meldet sie dies dem Gesundheits- und Sozialdepartement. Das Departement prüft die Anordnung einer Sanktion nach § 6a des Spitalgesetzes vom 11. September 2006[^art_6-1] .
+<sup>1</sup> Hat die Beschwerdestelle in einem Verfahren einen Verstoss gegen die Aufnahmepflicht oder ein Fehlverhalten des Rettungsdienstes bei der Spitaleinweisung festgestellt, meldet sie dies dem Gesundheits- und Sozialdepartement. Das Departement prüft die Anordnung einer Sanktion nach § 6a des Spitalgesetzes vom 11. September 2006[^art_6-1].
 
-<sup>2</sup> Schwerwiegende Feststellungen sind der Dienststelle Gesundheit sofort mitzuteilen.
+<sup>2</sup> Schwerwiegende Feststellungen sind der Dienststelle Gesundheit und Sport sofort mitzuteilen.
 
-[^art_6-1]: SRL Nr. 800a
+[^art_6-1]: SRL Nr. [800a](https://srl.lu.ch/data/800a/de)
 
 #### § 7 Kosten <a id="art-7"></a>
 
-<sup>1</sup> Für die Patientinnen und Patienten ist das Verfahren vor der Beschwerdestelle kostenlos. Vorbehalten bleiben Fälle von mutwilliger Beschwerdeführung. 3
+<sup>1</sup> Für die Patientinnen und Patienten ist das Verfahren vor der Beschwerdestelle kostenlos. Vorbehalten bleiben Fälle von mutwilliger Beschwerdeführung.
 
 <sup>2</sup> Bei einem Verstoss gegen die Aufnahmepflicht oder einem Fehlverhalten des Rettungsdienstes bei der Spitaleinweisung trägt das Listenspital oder der Rettungsdienst die Kosten des Verfahrens vor der Beschwerdestelle.
 
 <sup>3</sup> Parteikosten werden nicht vergütet.
 
-#### § 8 <a id="art-8"></a>
+#### § 8 Rechtsverweis <a id="art-8"></a>
 
-Rechtsverweis Für das Verfahren vor der Beschwerdestelle gelten im Übrigen die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_8-1] .
+<sup>1</sup> Für das Verfahren vor der Beschwerdestelle gelten im Übrigen die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_8-1].
 
-[^art_8-1]: SRL Nr. 40
+[^art_8-1]: SRL Nr. [40](https://srl.lu.ch/data/40/de)
 
-#### § 9 <a id="art-9"></a>
+#### § 9 Tätigkeitsbericht <a id="art-9"></a>
 
-Tätigkeitsbericht Die Beschwerdestelle erstattet dem Gesundheits- und Sozialdepartement jährlich Bericht über ihre Tätigkeit.
+<sup>1</sup> Die Beschwerdestelle erstattet dem Gesundheits- und Sozialdepartement jährlich Bericht über ihre Tätigkeit.
 
-#### § 10 <a id="art-10"></a>
+#### § 10 Entschädigung der Beschwerdestelle <a id="art-10"></a>
 
-Entschädigung der Beschwerdestelle Die Entschädigung der Beschwerdestelle richtet sich nach Anhang 3 sowie § 30 der Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^art_10-1] .
+<sup>1</sup> Die Entschädigung der Beschwerdestelle richtet sich nach Anhang 3 sowie § 30 der Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^art_10-1].
 
-[^art_10-1]: SRL Nr. 73a
+[^art_10-1]: SRL Nr. [73a](https://srl.lu.ch/data/73a/de)
 
-#### § 11 <a id="art-11"></a>
+#### § 11 Geheimhaltungspflicht <a id="art-11"></a>
 
-Geheimhaltungspflicht Die Mitglieder der Beschwerdestelle und ihr behilfliche Personen halten Tatsachen, die sie bei der Erfüllung ihrer Aufgaben wahrnehmen, gemäss den Bestimmungen des Personalgesetzes vom 26. Juni 2001[^art_11-1]  geheim.
+<sup>1</sup> Die Mitglieder der Beschwerdestelle und ihr behilfliche Personen halten Tatsachen, die sie bei der Erfüllung ihrer Aufgaben wahrnehmen, gemäss den Bestimmungen des Personalgesetzes vom 26. Juni 2001[^art_11-1] geheim.
 
-[^art_11-1]: SRL Nr. 51
+[^art_11-1]: SRL Nr. [51](https://srl.lu.ch/data/51/de)
 
-### 2. Abgeltung der stationären Leistungen
+### 2.2 Abgeltung der stationären Leistungen
 
 #### § 12 Referenztarife <a id="art-12"></a>
 
-<sup>1</sup> Bei nicht medizinisch begründeter Inanspruchnahme eines ausserkantonalen Spitals oder Geburtshauses, das sich nicht auf der Spitalliste des Kantons Luzern, aber auf jener des Standortkantons befindet, übernehmen der Kanton und der Versicherer die Vergütung anteilsmässig höchstens nach dem Tarif, der für die betreffende Behandlung im Luzerner Kantonsspital (Leistungen der Akut- und Rehabilitationsmedizin) oder in der Luzerner Psychiatrie (Leistungen der Psychiatrie) gilt. 4
+<sup>1</sup> Bei nicht medizinisch begründeter Inanspruchnahme eines ausserkantonalen Spitals oder Geburtshauses, das sich nicht auf der Spitalliste des Kantons Luzern, aber auf jener des Standortkantons befindet, übernehmen der Kanton und der Versicherer die Vergütung anteilsmässig höchstens nach dem Tarif, der für die betreffende Behandlung im Luzerner Kantonsspital (Leistungen der Akut- und Rehabilitationsmedizin) oder in der Luzerner Psychiatrie (Leistungen der Psychiatrie) gilt.
 
 <sup>2</sup> Wird die betreffende Behandlung im Luzerner Kantonsspital oder in der Luzerner Psychiatrie nicht angeboten, wird höchstens der Tarif des für diese Behandlung beauftragten Listenspitals anteilsmässig vergütet. Ist mehr als ein Listenspital beauftragt, ist jeweils der höhere Tarif massgebend.
 
-<sup>3</sup> Die Dienststelle Gesundheit sorgt für die Publikation der Referenztarife.
+<sup>3</sup> Die Dienststelle Gesundheit und Sport sorgt für die Publikation der Referenztarife.
 
-## III. Kantonale Spitäler
+## 3 Kantonale Spitäler
 
-### 1. Spitalräte
+### 3.1 Spitalräte
 
 #### § 13 Wahl und Abberufung <a id="art-13"></a>
 
@@ -126,43 +130,45 @@ Geheimhaltungspflicht Die Mitglieder der Beschwerdestelle und ihr behilfliche Pe
 
 #### § 15 Entschädigung <a id="art-15"></a>
 
-<sup>1</sup> Die Mitglieder der Spitalräte erhalten eine jährliche Grundentschädigung von 5000 bis 15000 Franken, der Präsident oder die Präsidentin erhält eine solche von 20000 bis 35000 Franken sowie eine pauschale Entschädigung für Reisespesen bis maximal 3000 Franken. Zudem werden ein Sitzungsgeld von 500 Franken für Spitalratssitzungen und Sitzungen der Ausschüsse sowie eine pauschale Spesenentschädigung von maximal 150 Franken pro Sitzung ausgerichtet.
+<sup>1</sup> Die Mitglieder der Spitalräte erhalten eine jährliche Grundentschädigung von 5000 bis 15 000 Franken, der Präsident oder die Präsidentin erhält eine solche von 20 000 bis 35 000 Franken sowie eine pauschale Entschädigung für Reisespesen bis maximal 3000 Franken. Zudem werden ein Sitzungsgeld von 500 Franken für Spitalratssitzungen und Sitzungen der Ausschüsse sowie eine pauschale Spesenentschädigung von maximal 150 Franken pro Sitzung ausgerichtet.
 
-<sup>2</sup> Die Höhe der Grundentschädigung wird im Wahlakt festgelegt. 5
+<sup>2</sup> Die Höhe der Grundentschädigung wird im Wahlakt festgelegt.
 
-### 2. Investitionsplanung
+### 3.2 Investitionsplanung
 
 #### § 16 <a id="art-16"></a>
 
-<sup>1</sup> Zu ihren Spitalbauten erbringen die Unternehmen im Rahmen der jährlich aktualisierten Investitionsplanung folgende Nachweise: a. Abschreibungsbetrag (inkl. Abschreibungsbasis und Abschreibungssatz), Instandhaltungs- und Instandsetzungsbetrag und wertvermehrende Investitionen pro Gebäude und Jahr, b. Anlagenutzungsentschädigung pro Standort und Jahr, c. Amortisationszahlungen und Darlehensrückzahlungen sowie Kreditaufnahmen oder Darlehenserhöhungen pro Unternehmen und Jahr.
+<sup>1</sup> Zu ihren Spitalbauten erbringen die Unternehmen im Rahmen der jährlich aktualisierten Investitionsplanung folgende Nachweise:
 
-<sup>2</sup> Zu ihren Betriebseinrichtungen erbringen die Unternehmen jährlich folgende Nachweise: a. Abschreibungsbetrag (inkl. Abschreibungsbasis und Abschreibungssatz), Instandhaltungs- und Instandsetzungsbetrag, wertvermehrende Investitionen und Anlagenutzungsentschädigung pro Standort und Jahr, b. Amortisationszahlungen und Darlehensrückzahlungen sowie Kreditaufnahmen oder Darlehenserhöhungen pro Unternehmen und Jahr.
+- a. Abschreibungsbetrag (inkl. Abschreibungsbasis und Abschreibungssatz), Instandhaltungs- und Instandsetzungsbetrag und wertvermehrende Investitionen pro Gebäude und Jahr,
+- b. Anlagenutzungsentschädigung pro Standort und Jahr,
+- c. Amortisationszahlungen und Darlehensrückzahlungen sowie Kreditaufnahmen oder Darlehenserhöhungen pro Unternehmen und Jahr.
 
-## IV. Schlussbestimmungen
+<sup>2</sup> Zu ihren Betriebseinrichtungen erbringen die Unternehmen jährlich folgende Nachweise:
 
-### § 17 <a id="art-17"></a>
+- a. Abschreibungsbetrag (inkl. Abschreibungsbasis und Abschreibungssatz), Instandhaltungs- und Instandsetzungsbetrag, wertvermehrende Investitionen und Anlagenutzungsentschädigung pro Standort und Jahr,
+- b. Amortisationszahlungen und Darlehensrückzahlungen sowie Kreditaufnahmen oder Darlehenserhöhungen pro Unternehmen und Jahr.
 
-Aufhebung eines Erlasses Die Verordnung über die Spitalräte vom 29. Juni 2007[^art_17-1]  wird aufgehoben.
+## 4 Schlussbestimmungen
+
+### § 17 Aufhebung eines Erlasses <a id="art-17"></a>
+
+<sup>1</sup> Die Verordnung über die Spitalräte vom 29. Juni 2007[^art_17-1] wird aufgehoben.
 
 [^art_17-1]: G 2007 219 (SRL Nr. 800b)
 
-### § 18 <a id="art-18"></a>
+### § 18 Änderung eines Erlasses[^art_17-2] <a id="art-18"></a>
 
-Änderung eines Erlasses Die Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^art_18-1]  wird wie folgt geändert:
+[^art_17-2]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
 
-Anhang 3 Abschnitt Gesundheits- und Sozialdepartement, 9. und 10. Strich (neu)
+### § 19 Inkrafttreten <a id="art-19"></a>
 
-- Präsident oder Präsidentin der Beschwerdestelle Fr. 100.–/Std. zur Spitalaufnahme
-- Mitglieder der Beschwerdestelle zur Spitalaufnahme Fr.   80.–/Std.
+<sup>1</sup> Die Verordnung tritt am 1. Januar 2012 in Kraft. Sie ist zu veröffentlichen.
 
-6
+G 2011 340
 
-[^art_18-1]: SRL Nr. 73a
+## Änderungstabelle - nach Beschlussdatum
 
-### § 19 <a id="art-19"></a>
-
-Inkrafttreten Die Verordnung tritt am 1. Januar 2012 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 22. November 2011
-
-Im Namen des Regierungsrates Der Präsident: Marcel Schwerzmann Der Staatsschreiber: Markus Hodel
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 22.11.2011 | 01.01.2012 | Erlass | Erstfassung | G 2011 340 |
