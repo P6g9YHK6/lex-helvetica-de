@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -14,8 +14,9 @@
 | [414.300](414.300%20Studienreglement%20f%C3%BCr%20die%20HF-Studieng%C3%A4nge%20%28H%C3%B6here%20Fachschule%29%20f%C3%BCr%20Soziales%E2%80%A6%20%28Reglement%20HF%20Soziales%29.md) | Studienreglement für die HF-Studiengänge (Höhere Fachschule) für Soziales Wallis | Reglement HF Soziales | 2013-09-01 | 2013-09-01 |
 | [414.310](414.310%20Beschluss%20betreffend%20die%20Studiengeb%C3%BChren%2C%20die%20von%20den%20Studierenden%20der%20HF-Studieng%C3%A4nge%20%28H%C3%B6here%E2%80%A6.md) | Beschluss betreffend die Studiengebühren, die von den Studierenden der HF-Studiengänge (Höhere Fachschule) für Soziales im Wallis erhoben werden |  | 2013-09-01 | 2013-09-01 |
 | [414.7](414.7%20Interkantonale%20Vereinbarung%20der%20Fachhochschule%20der%20Westschweiz%20%28HES-SO%29.md) | Interkantonale Vereinbarung der Fachhochschule der Westschweiz | HES-SO | 2013-01-01 | 2013-01-01 |
+| [414.701](414.701%20Verordnung%20betreffend%20das%20Statut%20des%20Personals%20der%20Fachhochschule%20Westschweiz%E2%80%A6%20%28VSP-HES-SO%20Ws%29.md) | Verordnung betreffend das Statut des Personals der Fachhochschule Westschweiz Valais/Wallis | VSP-HES-SO Ws | 2015-01-01 | 2015-01-01 |
+| [414.702](414.702%20Verordnung%20betreffend%20die%20Besoldung%20des%20Personals%20der%20Fachhochschule%20Westschweiz%E2%80%A6%20%28VBP-HES-SO%20Ws%29.md) | Verordnung betreffend die Besoldung des Personals der Fachhochschule Westschweiz Valais/Wallis | VBP-HES-SO Ws | 2015-01-01 | 2015-01-01 |
 | [414.71](414.71%20Interkantonale%20Fachhochschulvereinbarung%20ab%202005%20%28FHV%29.md) | Interkantonale Fachhochschulvereinbarung ab 2005 | FHV | 2005-01-01 | 2005-01-01 |
-| [414.73](414.73%20Ausf%C3%BChrungsgesetz%20%C3%BCber%20die%20Fachhochschule%20Wallis%20%28FH-Wallis%29.md) | Ausführungsgesetz über die Fachhochschule Wallis (FH-Wallis) |  | 2000-02-01 | 2012-09-01 |
+| [414.73](414.73%20Ausf%C3%BChrungsgesetz%20%C3%BCber%20die%20Fachhochschule%20Wallis%20%28FH-Wallis%29.md) | Ausführungsgesetz über die Fachhochschule Wallis (FH-Wallis) |  | 2000-02-01 | 2015-01-01 |
 | [414.733](414.733%20Reglement%20%C3%BCber%20die%20Verwertung%20und%20Nutzung%20der%20Forschungsergebnisse%20der%20FH-Wallis%E2%80%A6%20%28RGEVHES%29.md) | Reglement über die Verwertung und Nutzung der Forschungsergebnisse der FH-Wallis und der FHW-GS | RGEVHES | 2007-01-01 | 2010-01-01 |
-| [414.734](414.734%20Beschluss%20betreffend%20die%20Studiengeb%C3%BChren%2C%20die%20von%20den%20Studierenden%20der%20Bachelorstudieng%C3%A4nge%E2%80%A6.md) | Beschluss betreffend die Studiengebühren, die von den Studierenden der Bachelorstudiengänge der HES-SO Wallis erhoben werden |  | 1998-08-01 | 2011-09-19 |
 | [414.75](414.75%20Interkantonales%20Abkommen%20betreffend%20die%20parlamentarische%20Kontrolle%20%C3%BCber%20die%20Fachhochschule%E2%80%A6%20%28HES-SO%29.md) | Interkantonales Abkommen betreffend die parlamentarische Kontrolle über die Fachhochschule der Westschweiz (HES-SO) |  | 2003-10-01 | 2003-10-01 |
