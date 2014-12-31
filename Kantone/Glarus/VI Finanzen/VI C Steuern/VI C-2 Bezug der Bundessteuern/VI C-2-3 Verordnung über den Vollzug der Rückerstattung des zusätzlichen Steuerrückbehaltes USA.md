@@ -1,24 +1,24 @@
 ---
 canton: "GL"
 nr: "VI C/2/3"
-title: "Vollziehungsverordnung über die Rückerstattung des zusätzlichen Steuerrückbehaltes USA"
+title: "Verordnung über den Vollzug der Rückerstattung des zusätzlichen Steuerrückbehaltes USA"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-C.2.3"
-version_date: "1994-01-01"
+version_date: "2015-01-01"
 type: "Verordnung"
 adopted: "1994-01-03"
 in_force_since: "1994-01-01"
 source_format: "lexwork"
 ---
 
-# Vollziehungsverordnung über die Rückerstattung des zusätzlichen Steuerrückbehaltes USA
+# Verordnung über den Vollzug der Rückerstattung des zusätzlichen Steuerrückbehaltes USA
 
-Vom 03.01.1994 (Stand 01.01.1994)
+Vom 03.01.1994 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Glarus,
 
 gestützt auf Artikel 20 der Verordnung vom 2. November 1951/26. November 1975 zum schweizerisch-amerikanischen Doppelbesteuerungsabkommen[^preamble-1] und Artikel 35 Absatz 3 des Bundesgesetzes vom 13. Oktober 1965 über die Verrechnungssteuer,
 
-erlässt folgende Vollziehungsverordnung:
+verordnet:
 
 [^preamble-1]: Nun Verordnung vom 15. Juni 1998 zum schweizerisch-amerikanischen Doppelbesteuerungsabkommen
 
@@ -51,3 +51,4 @@ SBE V/7 344
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 03.01.1994 | 01.01.1994 | Erlass | Erstfassung | SBE V/7 344 |
+| 22.04.2014 | 01.01.2015 | Erlasstitel | geändert | SBE 2014 23 |
