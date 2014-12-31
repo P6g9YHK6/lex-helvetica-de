@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [620](620%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2006-01-01 | 2014-07-01 |
-| [621](621%20Steuerverordnung%20%28StV%29.md) | Steuerverordnung | StV | 2005-01-01 | 2014-02-09 ([LU 2014-36](https://srl.lu.ch/api/de/change_documents/file_dictionaries/625/pdf_file)) |
+| [621](621%20Steuerverordnung%20%28StV%29.md) | Steuerverordnung | StV | 2005-01-01 | 2015-01-01 ([LU 2015-34](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1419/pdf_file)) |
 | [624](624%20Verordnung%20%C3%BCber%20die%20Quellensteuer%20%28QStV%29.md) | Verordnung über die Quellensteuer | QStV | 2001-01-01 | 2015-01-01 ([LU 2014-63](https://srl.lu.ch/api/de/change_documents/file_dictionaries/773/pdf_file)) |
