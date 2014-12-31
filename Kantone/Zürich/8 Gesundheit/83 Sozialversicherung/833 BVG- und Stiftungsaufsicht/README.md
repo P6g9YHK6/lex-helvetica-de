@@ -12,4 +12,4 @@
 | [833.12](833.12%20Organisationsreglement%20BVS%20%28OrgR-BVS%29.md) | Organisationsreglement BVS | OrgR-BVS | 2013-01-01 | 2013-01-01 |
 | [833.13](833.13%20Personalreglement%20BVS%20%28PersR-BVS%29.md) | Personalreglement BVS | PersR-BVS | 2013-01-01 | 2013-01-01 |
 | [833.14](833.14%20Finanzreglement%20BVS%20%28FinR-BVS%29.md) | Finanzreglement BVS | FinR-BVS | 2013-01-01 | 2013-01-01 |
-| [833.15](833.15%20Geb%C3%BChrenreglement%20BVS%20%28GebR-BVS%29.md) | Gebührenreglement BVS | GebR-BVS | 2013-01-01 | 2013-01-01 |
+| [833.15](833.15%20Geb%C3%BChrenreglement%20BVS%20%28GebR-BVS%29.md) | Gebührenreglement BVS | GebR-BVS | 2013-01-01 | 2015-01-01 |
