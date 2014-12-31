@@ -3,46 +3,50 @@ canton: "LU"
 nr: "830"
 title: "Heilmittelverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/830"
-version_date: "2014-01-01"
+version_date: "2015-01-01"
 type: "Verordnung"
 adopted: "2009-04-28"
 in_force_since: "1986-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 830 Heilmittelverordnung 
+# Heilmittelverordnung
 
-## vom 28. April 2009* (Stand 1. Januar 2014)
+vom 28.04.2009 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 5, 16 Absatz 1d, 31, 35, 36, 37 Absatz 1b, c und e, 38 Absatz 3, 57 Absatz 1 und 58 des Gesundheitsgesetzes vom 13. September 2005[^vom_28_april_2009_stand_1_januar_2014-1], auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf die §§ 5, 16 Absatz 1d, 31, 35, 36, 37 Absatz 1b, c und e, 38 Absatz 3, 57 Absatz 1 und 58 des Gesundheitsgesetzes vom 13. September 2005[^preamble-1],
+
+auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_28_april_2009_stand_1_januar_2014-1]: SRL Nr. 800
+[^preamble-1]: SRL Nr. [800](https://srl.lu.ch/data/800/de)
 
-## I. Allgemeine Bestimmungen
+## 1 Allgemeine Bestimmungen
 
-### § 1 <a id="art-1"></a>
+### § 1 Geltungsbereich <a id="art-1"></a>
 
-Geltungsbereich Die Verordnung regelt a. den Umgang mit Heilmitteln (Arzneimittel und Medizinprodukte), insbesondere deren Herstellung, Abgabe, Verschreibung und Lagerung, b. die Führung und den Betrieb von öffentlichen Apotheken, Privatapotheken, Spitalapotheken und Apotheken von Heimen und Institutionen (wie Gefängnissen und Arbeitsstätten) sowie von Drogerien und anderen Detailhandelsgeschäften im Sinn von Artikel 30 des Bundesgesetzes über Arzneimittel und Medizinprodukte (Heilmittelgesetz) vom 15. Dezember 2000[^art_1-1], c. die Aufgaben und die Organisation der kantonalen Ethikkommission.
+<sup>1</sup> Die Verordnung regelt
 
-[^art_1-1]: SR 812.21. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+- a. den Umgang mit Heilmitteln (Arzneimittel und Medizinprodukte), insbesondere deren Herstellung, Abgabe, Verschreibung und Lagerung,
+- b. die Führung und den Betrieb von öffentlichen Apotheken, Privatapotheken, Spitalapotheken und Apotheken von Heimen und Institutionen (wie Gefängnissen und Arbeitsstätten) sowie von Drogerien und anderen Detailhandelsgeschäften im Sinn von Artikel 30 des Bundesgesetzes über Arzneimittel und Medizinprodukte (Heilmittelgesetz) vom 15. Dezember 2000[^art_1-1],
+- c. die Aufgaben und die Organisation der kantonalen Ethikkommission.
+
+[^art_1-1]: SR [812.21](https://db.clex.ch/link/Bund/812.21/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ### § 2 Kantonsapotheker oder -apothekerin <a id="art-2"></a>
 
-<sup>1</sup> Der Kantonsapotheker oder die Kantonsapothekerin übt die Kontrollaufgaben aus, die sich aus der eidgenössischen Heilmittelgesetzgebung und der eidgenössischen Betäubungsmittelgesetzgebung ergeben, soweit nicht eine andere Stelle zuständig ist.[^art_2-1] 2
+<sup>1</sup> Der Kantonsapotheker oder die Kantonsapothekerin übt die Kontrollaufgaben aus, die sich aus der eidgenössischen Heilmittelgesetzgebung und der eidgenössischen Betäubungsmittelgesetzgebung ergeben, soweit nicht eine andere Stelle zuständig ist.
 
 <sup>2</sup> Er oder sie kontrolliert die öffentlichen Apotheken, die Versandapotheken, die ärztlichen und zahnärztlichen Privatapotheken, die Privatapotheken der Therapeutinnen und Therapeuten der Komplementärmedizin, die Spitalapotheken, die Apotheken von Heimen und anderen Institutionen sowie die Drogerien.
 
-[^art_2-1]: Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
+### § 3 Kantonstierarzt oder -ärztin <a id="art-3"></a>
 
-### § 3 <a id="art-3"></a>
+<sup>1</sup> Der Kantonstierarzt oder die Kantonstierärztin ist verantwortlich für die einschlägigen Kontrollen und Inspektionen sowie für den Vollzug der Heilmittelgesetzgebung gemäss den Artikeln 30 und 31 der Tierarzneimittelverordnung vom 18. August 2004[^art_3-1], inklusive der Betäubungsmittel.
 
-Kantonstierarzt oder -ärztin Der Kantonstierarzt oder die Kantonstierärztin ist verantwortlich für die einschlägigen Kontrollen und Inspektionen sowie für den Vollzug der Heilmittelgesetzgebung gemäss den Artikeln 30 und 31 der Tierarzneimittelverordnung vom 18. August 2004[^art_3-1], inklusive der Betäubungsmittel.
-
-[^art_3-1]: SR 812.212.27
+[^art_3-1]: SR [812.212.27](https://db.clex.ch/link/Bund/812.212.27/de)
 
 ### § 4 Kantonale Ethikkommission <a id="art-4"></a>
 
@@ -52,47 +56,49 @@ Kantonstierarzt oder -ärztin Der Kantonstierarzt oder die Kantonstierärztin is
 
 <sup>3</sup> Der Regierungsrat erlässt für die Tätigkeit der Kommission ein Reglement und eine Gebührenordnung.
 
-<sup>4</sup> Der Regierungsrat kann die Aufgaben der kantonalen Ethikkommission einer mit anderen Kantonen gemeinsam geführten Kommission übertragen.[^art_4-1]
+<sup>4</sup> Der Regierungsrat kann die Aufgaben der kantonalen Ethikkommission einer mit anderen Kantonen gemeinsam geführten Kommission übertragen.
 
-[^art_4-1]: Eingefügt durch Änderung vom 22. Oktober 2013, in Kraft seit dem 28. Oktober 2013 (G 2013 566).
+### § 5 Kontrollrecht und Beschlagnahme <a id="art-5"></a>
 
-### § 5 <a id="art-5"></a>
+<sup>1</sup> Das Kontrollrecht und die Beschlagnahme richten sich nach § 60 des Gesundheitsgesetzes vom 13. September 2005[^art_5-1].
 
-Kontrollrecht und Beschlagnahme Das Kontrollrecht und die Beschlagnahme richten sich nach § 60 des Gesundheitsgesetzes vom 13. September 2005[^art_5-1].
+[^art_5-1]: SRL Nr. [800](https://srl.lu.ch/data/800/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-[^art_5-1]: SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+## 2 Heilmittel
 
-## II. Heilmittel
-
-### 1. Arzneimittel
+### 2.1 Arzneimittel
 
 #### § 6 <a id="art-6"></a>
 
-<sup>1</sup> Die Dienststelle Gesundheit[^art_6-1] bewilligt die Herstellung von Arzneimitteln, die nach Formula magistralis, nach Formula officinalis oder nach eigener Formel gemäss Artikel 9 Absatz 2a, b und c des Heilmittelgesetzes hergestellt werden. 3
+<sup>1</sup> Die Dienststelle Gesundheit und Sport[^art_6-1] bewilligt die Herstellung von Arzneimitteln, die nach Formula magistralis, nach Formula officinalis oder nach eigener Formel gemäss Artikel 9 Absatz 2a, b und c des Heilmittelgesetzes hergestellt werden.
 
 <sup>2</sup> Die Voraussetzungen und der Umfang der Herstellungsbewilligung richten sich nach der Heilmittelgesetzgebung des Bundes.
 
-[^art_6-1]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde in den §§ 6–8, 11, 13, 16, 17, 20, 21, 27–29 und 33–35 die Bezeichnung «Kantonsapotheker oder Kantonsapothekerin» durch «Dienststelle Gesundheit» ersetzt. 
+[^art_6-1]: Gemäss Änderung der SRL Nr. [37](https://srl.lu.ch/data/37/de) vom 28. Oktober 2014, in Kraft seit dem 1. Januar 2015 (G 2014 369), wurde in den §§ 6–8, 11, 13, 16, 17, 20, 21, 27–29 und 33–35 die Bezeichnung «Dienststelle Gesundheit» durch «Dienststelle Gesundheit und Sport» ersetzt.
 
-#### § 7 <a id="art-7"></a>
+#### § 7 Lagerung von Blut und Blutprodukten <a id="art-7"></a>
 
-Lagerung von Blut und Blutprodukten Die Dienststelle Gesundheit erteilt Betrieben, wie Spitälern, welche Blut und Blutprodukte nur lagern, die Betriebsbewilligung, wenn die Voraussetzungen von § 38 Absatz 1 des Gesundheitsgesetzes erfüllt sind.
+<sup>1</sup> Die Dienststelle Gesundheit und Sport erteilt Betrieben, wie Spitälern, welche Blut und Blutprodukte nur lagern, die Betriebsbewilligung, wenn die Voraussetzungen von § 38 Absatz 1 des Gesundheitsgesetzes erfüllt sind.
 
 #### § 8 Hausspezialitäten nach eigener Formel <a id="art-8"></a>
 
-<sup>1</sup> Öffentliche Apotheken, Spitalapotheken und Drogerien, die über eine Herstellungsbewilligung verfügen, melden der Dienststelle Gesundheit vor dem Inverkehrbringen Arzneimittel, die sie im Sinn von Artikel 9 Absatz 2c des Heilmittelgesetzes selber herstellen. Mit der Meldung sind die für die Beurteilung erforderlichen Angaben und Unterlagen, insbesondere die Bezeichnung, die Zusammensetzung, die Kennzeichnung und die Arzneimittelinformation, einzureichen.
+<sup>1</sup> Öffentliche Apotheken, Spitalapotheken und Drogerien, die über eine Herstellungsbewilligung verfügen, melden der Dienststelle Gesundheit und Sport vor dem Inverkehrbringen Arzneimittel, die sie im Sinn von Artikel 9 Absatz 2c des Heilmittelgesetzes selber herstellen. Mit der Meldung sind die für die Beurteilung erforderlichen Angaben und Unterlagen, insbesondere die Bezeichnung, die Zusammensetzung, die Kennzeichnung und die Arzneimittelinformation, einzureichen.
 
 <sup>2</sup> Eine Meldung berechtigt zum Inverkehrbringen während zehn Jahren.
 
-<sup>3</sup> Die Dienststelle Gesundheit führt ein Verzeichnis der Meldungen. Sie löscht Meldungen nach zehn Jahren aus dem Verzeichnis.
+<sup>3</sup> Die Dienststelle Gesundheit und Sport führt ein Verzeichnis der Meldungen. Sie löscht Meldungen nach zehn Jahren aus dem Verzeichnis.
 
-#### § 9 <a id="art-9"></a>
+#### § 9 Anwendung <a id="art-9"></a>
 
-Anwendung Die Anwendung von Arzneimitteln durch a. Chiropraktorinnen und Chiropraktoren richtet sich nach der Verordnung über die universitären Medizinalberufe vom 28. April 2009[^art_9-1], b. Dentalhygienikerinnen und -hygieniker, Hebammen und Entbindungshelfer sowie durch Rettungssanitäterinnen und -sanitäter richtet sich nach der Verordnung über die anderen bewilligungspflichtigen Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten vom 28. April 2009[^art_9-2], c. Therapeutinnen und Therapeuten der Komplementärmedizin richtet sich nach der Verordnung über die Ausübung der Akupunktur und anderer Methoden der Komplementärmedizin vom 16. Dezember 2008[^art_9-3]. 4
+<sup>1</sup> Die Anwendung von Arzneimitteln durch
 
-[^art_9-1]: SRL Nr. 805 (G 2009 89). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^art_9-2]: SRL Nr. 806 (G 2009 97). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^art_9-3]: SRL Nr. 806b. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+- a. Chiropraktorinnen und Chiropraktoren richtet sich nach der Verordnung über die universitären Medizinalberufe vom 28. April 2009[^art_9-1],
+- b. Dentalhygienikerinnen und -hygieniker, Hebammen und Entbindungshelfer sowie durch Rettungssanitäterinnen und -sanitäter richtet sich nach der Verordnung über die anderen bewilligungspflichtigen Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten vom 28. April 2009[^art_9-2],
+- c. Therapeutinnen und Therapeuten der Komplementärmedizin richtet sich nach der Verordnung über die Ausübung der Akupunktur und anderer Methoden der Komplementärmedizin vom 16. Dezember 2008[^art_9-3].
+
+[^art_9-1]: SRL Nr. [805](https://srl.lu.ch/data/805/de) (G 2009 89). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^art_9-2]: SRL Nr. [806](https://srl.lu.ch/data/806/de) (G 2009 97). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^art_9-3]: SRL Nr. [806b](https://srl.lu.ch/data/806b/de). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
 #### § 10 Beschriftung <a id="art-10"></a>
 
@@ -102,26 +108,32 @@ Anwendung Die Anwendung von Arzneimitteln durch a. Chiropraktorinnen und Chiropr
 
 <sup>3</sup> Weitere Kennzeichnungen sind vorzunehmen, wenn es im Rezept verlangt wird.
 
-#### § 11 <a id="art-11"></a>
+#### § 11 Arzneimittelmissbrauch <a id="art-11"></a>
 
-Arzneimittelmissbrauch Personen, die Arzneimittel verordnen oder abgeben, haben jedem Arzneimittelmissbrauch entgegenzuwirken. Bei Verdacht auf Missbrauch ist die Verordnung und Abgabe von Arzneimitteln zu verweigern und der Dienststelle Gesundheit Meldung zu erstatten.
+<sup>1</sup> Personen, die Arzneimittel verordnen oder abgeben, haben jedem Arzneimittelmissbrauch entgegenzuwirken. Bei Verdacht auf Missbrauch ist die Verordnung und Abgabe von Arzneimitteln zu verweigern und der Dienststelle Gesundheit und Sport Meldung zu erstatten.
 
-### 2. Rezepte
+### 2.2 Rezepte
 
-#### § 12 <a id="art-12"></a>
+#### § 12 Ausstellung <a id="art-12"></a>
 
-Ausstellung Nur Ärztinnen und Ärzte, Zahnärztinnen und -ärzte sowie Tierärztinnen und -ärzte dürfen Rezepte ausstellen.
+<sup>1</sup> Nur Ärztinnen und Ärzte, Zahnärztinnen und -ärzte sowie Tierärztinnen und -ärzte dürfen Rezepte ausstellen.
 
 #### § 13 Verschreibung von Heilmitteln <a id="art-13"></a>
 
-<sup>1</sup> Rezepte für Heilmittel sind nur gültig, wenn sie folgende Angaben enthalten: a. den Namen der ausstellenden Person und deren Praxis- oder Betriebsadresse in Druckschrift, b. die eigenhändige Unterschrift der ausstellenden Person; eine qualifizierte elektronische Signatur im Sinn von Artikel 14 Absatz 2<sup>bis</sup> des schweizerischen Obligationenrechts[^art_13-1] ist der eigenhändigen Unterschrift gleichgestellt, c. den Namen und den Jahrgang des Patienten oder der Patientin, d. das Datum der Ausstellung, e. die Art und die Menge der abzugebenden Heilmittel.
+<sup>1</sup> Rezepte für Heilmittel sind nur gültig, wenn sie folgende Angaben enthalten:
 
-<sup>2</sup> Rezepte für Heilmittel sind, soweit nichts anderes verordnet wurde oder sich aus den Umständen ergibt, längstens ein Jahr gültig. Dauerrezepte sind längstens zwei Jahre gültig. 5
+- a. den Namen der ausstellenden Person und deren Praxis- oder Betriebsadresse in Druckschrift,
+- b. die eigenhändige Unterschrift der ausstellenden Person; eine qualifizierte elektronische Signatur im Sinn von Artikel 14 Absatz 2 bis des schweizerischen Obligationenrechts[^art_13-1] ist der eigenhändigen Unterschrift gleichgestellt,
+- c. den Namen und den Jahrgang des Patienten oder der Patientin,
+- d. das Datum der Ausstellung,
+- e. die Art und die Menge der abzugebenden Heilmittel.
 
-<sup>3</sup> Rezepte für Betäubungsmittel sind nach den Vorschriften von Artikel 43 der eidgenössischen Betäubungsmittelverordnung vom 29. Mai 1996[^art_13-2] auszustellen. Sie sind nur gültig, wenn sie auf den von der Dienststelle Gesundheit abgegebenen nummerierten Rezeptformularen ausgestellt werden.
+<sup>2</sup> Rezepte für Heilmittel sind, soweit nichts anderes verordnet wurde oder sich aus den Umständen ergibt, längstens ein Jahr gültig. Dauerrezepte sind längstens zwei Jahre gültig.
 
-[^art_13-1]: SR 220
-[^art_13-2]: SR 812.121.1
+<sup>3</sup> Rezepte für Betäubungsmittel sind nach den Vorschriften von Artikel 43 der eidgenössischen Betäubungsmittelverordnung vom 29. Mai 1996[^art_13-2] auszustellen. Sie sind nur gültig, wenn sie auf den von der Dienststelle Gesundheit und Sport abgegebenen nummerierten Rezeptformularen ausgestellt werden.
+
+[^art_13-1]: SR [220](https://db.clex.ch/link/Bund/220/de)
+[^art_13-2]: SR [812.121.1](https://db.clex.ch/link/Bund/812.121.1/de)
 
 #### § 14 Ausführung von Rezepten <a id="art-14"></a>
 
@@ -131,55 +143,60 @@ Ausstellung Nur Ärztinnen und Ärzte, Zahnärztinnen und -ärzte sowie Tierärz
 
 <sup>3</sup> Auf Rezepten für verschreibungspflichtige Arzneimittel (Abgabekategorien A und B) sind bei jeder Abgabe der Name der Apotheke und das Datum der Abgabe zu vermerken.
 
-[^art_14-1]: SR 832.10
+[^art_14-1]: SR [832.10](https://db.clex.ch/link/Bund/832.10/de)
 
-#### § 15 <a id="art-15"></a>
+#### § 15 Abgabe in begründeten Ausnahmefällen <a id="art-15"></a>
 
-Abgabe in begründeten Ausnahmefällen Apothekerinnen und Apotheker, die ein verschreibungspflichtiges Arzneimittel (Abgabekategorien A und B) in begründeten Ausnahmefällen im Sinn von Artikel 24 Absatz 1a des Heilmittelgesetzes ohne Rezept abgeben, dokumentieren dies unter Angabe des Grundes. Der behandelnde Arzt oder die behandelnde Ärztin ist so bald als möglich zu informieren.
+<sup>1</sup> Apothekerinnen und Apotheker, die ein verschreibungspflichtiges Arzneimittel (Abgabekategorien A und B) in begründeten Ausnahmefällen im Sinn von Artikel 24 Absatz 1a des Heilmittelgesetzes ohne Rezept abgeben, dokumentieren dies unter Angabe des Grundes. Der behandelnde Arzt oder die behandelnde Ärztin ist so bald als möglich zu informieren.
 
 #### § 16 Rückgabe und Zurückbehaltung des Rezeptes <a id="art-16"></a>
 
 <sup>1</sup> Rezepte sind der überbringenden Person auf Verlangen zurückzugeben.
 
-<sup>2</sup> Auffällige oder missbräuchlich verwendete Rezepte sind der Dienststelle Gesundheit beziehungsweise dem Veterinärdienst[^art_16-1] zuzustellen. 6
+<sup>2</sup> Auffällige oder missbräuchlich verwendete Rezepte sind der Dienststelle Gesundheit und Sport beziehungsweise dem Veterinärdienst[^art_16-1] zuzustellen.
 
-[^art_16-1]: Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563) wurde in den §§ 16, 17, 28 und 29 die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Veterinärdienst» ersetzt. 
+[^art_16-1]: Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563) wurde in den §§ 16, 17, 28 und 29 die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Veterinärdienst» ersetzt.
 
-## III. Detailhandelsgeschäfte
+## 3 Detailhandelsgeschäfte
 
-### 1. Allgemeine Bestimmungen
+### 3.1 Allgemeine Bestimmungen
 
-#### § 17 <a id="art-17"></a>
+#### § 17 Detailhandelsbewilligung <a id="art-17"></a>
 
-Detailhandelsbewilligung Wer Arzneimittel der Abgabekategorien A bis D abgibt, benötigt im Sinn von Artikel 30 Absatz 1 des Heilmittelgesetzes eine Detailhandelsbewilligung der Dienststelle Gesundheit beziehungsweise des Veterinärdienstes.
+<sup>1</sup> Wer Arzneimittel der Abgabekategorien A bis D abgibt, benötigt im Sinn von Artikel 30 Absatz 1 des Heilmittelgesetzes eine Detailhandelsbewilligung der Dienststelle Gesundheit und Sport beziehungsweise des Veterinärdienstes.
 
-#### § 18 <a id="art-18"></a>
+#### § 18 Qualitätssicherung <a id="art-18"></a>
 
-Qualitätssicherung Jedes Detailhandelsgeschäft hat ein Qualitätssicherungssystem zu unterhalten, das der Geschäftstätigkeit angemessen ist.
+<sup>1</sup> Jedes Detailhandelsgeschäft hat ein Qualitätssicherungssystem zu unterhalten, das der Geschäftstätigkeit angemessen ist.
 
-#### § 19 <a id="art-19"></a>
+#### § 19 Hygiene <a id="art-19"></a>
 
-Hygiene Hinsichtlich der Hygiene gelten die Artikel 7, 10, 11, 15 und 21 der Hygieneverordnung des EDI vom 23. November 2005[^art_19-1] als kantonales öffentliches Recht sinngemäss.
+<sup>1</sup> Hinsichtlich der Hygiene gelten die Artikel 7, 10, 11, 15 und 21 der Hygieneverordnung des EDI vom 23. November 2005[^art_19-1] als kantonales öffentliches Recht sinngemäss.
 
-[^art_19-1]: SR 817.024.1
+[^art_19-1]: SR [817.024.1](https://db.clex.ch/link/Bund/817.024.1/de)
 
-### 2. Öffentliche Apotheken
+### 3.2 Öffentliche Apotheken
 
 #### § 20 Betriebsbewilligung <a id="art-20"></a>
 
-<sup>1</sup> Die Dienststelle Gesundheit erteilt die Betriebsbewilligung für eine öffentliche Apotheke, wenn die Führung durch einen Apotheker oder eine Apothekerin mit einer Berufsausübungsbewilligung gewährleistet ist und durch Inspektion festgestellt worden ist, dass die öffentliche Apotheke den Vorschriften von § 22 entspricht.
+<sup>1</sup> Die Dienststelle Gesundheit und Sport erteilt die Betriebsbewilligung für eine öffentliche Apotheke, wenn die Führung durch einen Apotheker oder eine Apothekerin mit einer Berufsausübungsbewilligung gewährleistet ist und durch Inspektion festgestellt worden ist, dass die öffentliche Apotheke den Vorschriften von § 22 entspricht.
 
 <sup>2</sup> Die Betriebsbewilligung lautet auf den verantwortlichen Leiter oder die verantwortliche Leiterin der öffentlichen Apotheke. Sie ist nicht übertragbar und kann befristet werden.
 
-#### § 21 <a id="art-21"></a>
+#### § 21 Pläne <a id="art-21"></a>
 
-Pläne Pläne für den Neubau oder den Umbau einer öffentlichen Apotheke sind der Dienststelle Gesundheit zur Genehmigung vorzulegen. Vor der Genehmigung darf mit der Ausführung nicht begonnen werden. 7
+<sup>1</sup> Pläne für den Neubau oder den Umbau einer öffentlichen Apotheke sind der Dienststelle Gesundheit und Sport zur Genehmigung vorzulegen. Vor der Genehmigung darf mit der Ausführung nicht begonnen werden.
 
 #### § 22 Räume, Einrichtungen und Ausrüstung <a id="art-22"></a>
 
 <sup>1</sup> Räume, Einrichtungen und Ausrüstung der öffentlichen Apotheken müssen eine fachgerechte Herstellung, Prüfung, Lagerung und Abgabe der Arzneimittel gewährleisten.
 
-<sup>2</sup> Eine öffentliche Apotheke muss folgende Räume von zweckmässiger Grösse und Einrichtung aufweisen a. eine Verkaufsgelegenheit (Offizin), b. einen Bereich für die individuelle Beratung, c. einen abschliessbaren Raum oder Schrank für die Lagerung von Chemikalien und Giften, d. einen geeigneten Kühlschrank für nur gekühlt haltbare Arzneimittel.
+<sup>2</sup> Eine öffentliche Apotheke muss folgende Räume von zweckmässiger Grösse und Einrichtung aufweisen
+
+- a. eine Verkaufsgelegenheit (Offizin),
+- b. einen Bereich für die individuelle Beratung,
+- c. einen abschliessbaren Raum oder Schrank für die Lagerung von Chemikalien und Giften,
+- d. einen geeigneten Kühlschrank für nur gekühlt haltbare Arzneimittel.
 
 <sup>3</sup> Werden in der öffentlichen Apotheke Arzneimittel hergestellt, muss zusätzlich ein Herstellungsbereich vorhanden sein, der dem Publikum nicht direkt zugänglich ist.
 
@@ -197,33 +214,33 @@ Pläne Pläne für den Neubau oder den Umbau einer öffentlichen Apotheke sind d
 
 <sup>3</sup> Geschäfte, denen keine Betriebsbewilligung als öffentliche Apotheke erteilt wurde, dürfen nicht als Apotheke oder sonst in einer Weise bezeichnet werden, welche die Berechtigung zur Führung einer Apotheke vortäuschen kann.
 
-#### § 24 <a id="art-24"></a>
+#### § 24 Einbezug einer Drogerie <a id="art-24"></a>
 
-Einbezug einer Drogerie Eine öffentliche Apotheke kann ohne zusätzliche Bewilligung unter der Bezeichnung «Apotheke und Drogerie» betrieben werden.
+<sup>1</sup> Eine öffentliche Apotheke kann ohne zusätzliche Bewilligung unter der Bezeichnung «Apotheke und Drogerie» betrieben werden.
 
 #### § 25 Anwesenheitspflicht <a id="art-25"></a>
 
 <sup>1</sup> Der verantwortliche Leiter oder die verantwortliche Leiterin einer öffentlichen Apotheke muss in der Regel während der Öffnungszeiten des Betriebs anwesend sein.
 
-<sup>2</sup> Bei Abwesenheit muss er oder sie sich durch eine qualifizierte Stellvertretung gemäss § 16 der Verordnung über die universitären Medizinalberufe vertreten lassen. 8
+<sup>2</sup> Bei Abwesenheit muss er oder sie sich durch eine qualifizierte Stellvertretung gemäss § 16 der Verordnung über die universitären Medizinalberufe vertreten lassen.
 
 <sup>3</sup> Das Gesundheits- und Sozialdepartement kann darüber Weisungen erlassen.
 
-#### § 26 <a id="art-26"></a>
+#### § 26 Tätigkeitsbereich <a id="art-26"></a>
 
-Tätigkeitsbereich Der Tätigkeitsbereich der Apothekerinnen und Apotheker, die eine öffentliche Apotheke oder eine Spitalapotheke leiten, richtet sich nach § 14 der Verordnung über die universitären Medizinalberufe.
+<sup>1</sup> Der Tätigkeitsbereich der Apothekerinnen und Apotheker, die eine öffentliche Apotheke oder eine Spitalapotheke leiten, richtet sich nach § 14 der Verordnung über die universitären Medizinalberufe.
 
 #### § 27 Versandhandel <a id="art-27"></a>
 
-<sup>1</sup> Wer einen Versandhandel gemäss Artikel 27 des Heilmittelgesetzes betreiben will, benötigt eine Bewilligung der Dienststelle Gesundheit.
+<sup>1</sup> Wer einen Versandhandel gemäss Artikel 27 des Heilmittelgesetzes betreiben will, benötigt eine Bewilligung der Dienststelle Gesundheit und Sport.
 
 <sup>2</sup> Die Bewilligungsvoraussetzungen richten sich nach der Heilmittelgesetzgebung des Bundes.
 
-### 3. Privatapotheken
+### 3.3 Privatapotheken
 
 #### § 28 Betriebsbewilligung <a id="art-28"></a>
 
-<sup>1</sup> Die Dienststelle Gesundheit erteilt die Betriebsbewilligung für eine Privatapotheke, wenn die Führung durch einen Arzt oder eine Ärztin beziehungsweise durch einen Zahnarzt oder eine Zahnärztin mit einer Berufsausübungsbewilligung gewährleistet ist und durch Inspektion festgestellt worden ist, dass die Privatapotheke den Vorschriften von § 30 entspricht.
+<sup>1</sup> Die Dienststelle Gesundheit und Sport erteilt die Betriebsbewilligung für eine Privatapotheke, wenn die Führung durch einen Arzt oder eine Ärztin beziehungsweise durch einen Zahnarzt oder eine Zahnärztin mit einer Berufsausübungsbewilligung gewährleistet ist und durch Inspektion festgestellt worden ist, dass die Privatapotheke den Vorschriften von § 30 entspricht.
 
 <sup>2</sup> Tierärztinnen und -ärzte benötigen eine Betriebsbewilligung des Veterinärdienstes.
 
@@ -231,17 +248,19 @@ Tätigkeitsbereich Der Tätigkeitsbereich der Apothekerinnen und Apotheker, die 
 
 <sup>4</sup> Für die Anwesenheitspflicht gilt § 25 sinngemäss.
 
-#### § 29 <a id="art-29"></a>
+#### § 29 Pläne <a id="art-29"></a>
 
-Pläne Pläne für den Neubau oder den Umbau einer Privatapotheke sind der Dienststelle Gesundheit beziehungsweise dem Veterinärdienst zur Genehmigung vorzulegen. Vor der Genehmigung darf mit der Ausführung nicht begonnen werden.
+<sup>1</sup> Pläne für den Neubau oder den Umbau einer Privatapotheke sind der Dienststelle Gesundheit und Sport beziehungsweise dem Veterinärdienst zur Genehmigung vorzulegen. Vor der Genehmigung darf mit der Ausführung nicht begonnen werden.
 
 #### § 30 Räume, Einrichtungen und Ausrüstung <a id="art-30"></a>
 
 <sup>1</sup> Räume und Einrichtungen einer Privatapotheke müssen eine fachgerechte Lagerung, Überwachung und Abgabe der Arzneimittel gewährleisten.
 
-<sup>2</sup> Eine Privatapotheke muss folgende Räume von zweckmässiger Grösse und Einrichtungen aufweisen: 9
+<sup>2</sup> Eine Privatapotheke muss folgende Räume von zweckmässiger Grösse und Einrichtungen aufweisen:
 
-a. abschliessbare Räume oder Kästen zur Aufbewahrung von Arzneimitteln, zu denen Unbefugte keinen Zugang haben, b. einen geeigneten Kühlschrank für nur gekühlt haltbare Arzneimittel, c. Einrichtungen, in denen Betäubungsmittel und betäubungsmittelähnliche Arzneimittel gesondert und unter Verschluss aufbewahrt werden können.
+- a. abschliessbare Räume oder Kästen zur Aufbewahrung von Arzneimitteln, zu denen Unbefugte keinen Zugang haben,
+- b. einen geeigneten Kühlschrank für nur gekühlt haltbare Arzneimittel,
+- c. Einrichtungen, in denen Betäubungsmittel und betäubungsmittelähnliche Arzneimittel gesondert und unter Verschluss aufbewahrt werden können.
 
 <sup>3</sup> Für grössere Mengen von Betäubungsmitteln und betäubungsmittelähnlichen Arzneimitteln muss ein Tresor vorhanden sein.
 
@@ -253,35 +272,39 @@ a. abschliessbare Räume oder Kästen zur Aufbewahrung von Arzneimitteln, zu den
 
 <sup>3</sup> Es ist verboten, das Behandlungsverhältnis zu beenden, wenn der Patient oder die Patientin beziehungsweise der Tierhalter oder die Tierhalterin die Arzneimittel in einer öffentlichen Apotheke oder in einem anderen Detailhandelsgeschäft beziehen will.
 
-### 4. Privatapotheken von Therapeutinnen und Therapeuten der Komplementärmedizin 
+### 3.4 Privatapotheken von Therapeutinnen und Therapeuten der Komplementärmedizin
 
 #### § 32 <a id="art-32"></a>
 
-Die Einzelheiten für Privatapotheken von Therapeutinnen und Therapeuten der Komplementärmedizin richten sich nach der Verordnung über die Ausübung der Akupunktur und anderer Methoden der Komplementärmedizin.
+<sup>1</sup> Die Einzelheiten für Privatapotheken von Therapeutinnen und Therapeuten der Komplementärmedizin richten sich nach der Verordnung über die Ausübung der Akupunktur und anderer Methoden der Komplementärmedizin.
 
-### 5. Spitalapotheken und Apotheken in Heimen und anderen Institutionen 
+### 3.5 Spitalapotheken und Apotheken in Heimen und anderen Institutionen
 
 #### § 33 <a id="art-33"></a>
 
-<sup>1</sup> Die Dienststelle Gesundheit erteilt die Betriebsbewilligung für Spitalapotheken und Apotheken von Heimen und anderen Institutionen.
+<sup>1</sup> Die Dienststelle Gesundheit und Sport erteilt die Betriebsbewilligung für Spitalapotheken und Apotheken von Heimen und anderen Institutionen.
 
-<sup>2</sup> Im Übrigen gelten die §§ 20–22 und 25 sinngemäss. 10
+<sup>2</sup> Im Übrigen gelten die §§ 20–22 und 25 sinngemäss.
 
-### 6. Drogerien
+### 3.6 Drogerien
 
 #### § 34 Betriebsbewilligung <a id="art-34"></a>
 
-<sup>1</sup> Die Dienststelle Gesundheit erteilt die Betriebsbewilligung für eine Drogerie, wenn die Führung durch einen Drogisten oder eine Drogistin mit einer Berufsausübungsbewilligung gewährleistet ist und durch Inspektion festgestellt worden ist, dass die Drogerie den Vorschriften von § 36 entspricht.
+<sup>1</sup> Die Dienststelle Gesundheit und Sport erteilt die Betriebsbewilligung für eine Drogerie, wenn die Führung durch einen Drogisten oder eine Drogistin mit einer Berufsausübungsbewilligung gewährleistet ist und durch Inspektion festgestellt worden ist, dass die Drogerie den Vorschriften von § 36 entspricht.
 
 <sup>2</sup> Die Betriebsbewilligung lautet auf den verantwortlichen Drogisten oder die verantwortliche Drogistin. Sie ist nicht übertragbar und kann befristet werden.
 
-#### § 35 <a id="art-35"></a>
+#### § 35 Pläne <a id="art-35"></a>
 
-Pläne Pläne für den Neubau oder Umbau einer Drogerie sind der Dienststelle Gesundheit zur Genehmigung vorzulegen. Vor der Genehmigung darf mit der Ausführung nicht begonnen werden.
+<sup>1</sup> Pläne für den Neubau oder Umbau einer Drogerie sind der Dienststelle Gesundheit und Sport zur Genehmigung vorzulegen. Vor der Genehmigung darf mit der Ausführung nicht begonnen werden.
 
 #### § 36 Räume, Einrichtungen und Ausrüstung <a id="art-36"></a>
 
-<sup>1</sup> Eine Drogerie muss folgende Räume von zweckmässiger Grösse und Einrichtung aufweisen: a. eine Verkaufsgelegenheit, b. einen abschliessbaren Raum oder Schrank für die Lagerung von Chemikalien und Giften, c. einen geeigneten Kühlschrank für nur gekühlt haltbare Arzneimittel.
+<sup>1</sup> Eine Drogerie muss folgende Räume von zweckmässiger Grösse und Einrichtung aufweisen:
+
+- a. eine Verkaufsgelegenheit,
+- b. einen abschliessbaren Raum oder Schrank für die Lagerung von Chemikalien und Giften,
+- c. einen geeigneten Kühlschrank für nur gekühlt haltbare Arzneimittel.
 
 <sup>2</sup> Werden in der Drogerie Arzneimittel hergestellt, muss zusätzlich ein Herstellungsbereich vorhanden sein, der dem Publikum nicht direkt zugänglich ist.
 
@@ -291,7 +314,7 @@ Pläne Pläne für den Neubau oder Umbau einer Drogerie sind der Dienststelle Ge
 
 <sup>5</sup> Arzneimittel, Chemikalien und Gifte sind von der übrigen Ware getrennt aufzubewahren. Arzneimittel der Abgabekategorie D dürfen nicht in der Selbstbedienung angeboten werden.
 
-<sup>6</sup> Die zum Betrieb einer Drogerie erforderlichen Einrichtungsgegenstände, wie Apparate, Behälter und Geräte, müssen in genügender Zahl und zweckmässiger Form vorhanden sein. 11
+<sup>6</sup> Die zum Betrieb einer Drogerie erforderlichen Einrichtungsgegenstände, wie Apparate, Behälter und Geräte, müssen in genügender Zahl und zweckmässiger Form vorhanden sein.
 
 #### § 37 Bezeichnung <a id="art-37"></a>
 
@@ -307,34 +330,40 @@ Pläne Pläne für den Neubau oder Umbau einer Drogerie sind der Dienststelle Ge
 
 <sup>3</sup> Das Gesundheits- und Sozialdepartement kann darüber Weisungen erlassen.
 
-#### § 39 <a id="art-39"></a>
+#### § 39 Tätigkeitsbereich <a id="art-39"></a>
 
-Tätigkeitsbereich Der Tätigkeitsbereich der Drogistinnen und Drogisten, die eine Drogerie leiten, richtet sich nach § 19 der Verordnung über die anderen bewilligungspflichtige Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten.
+<sup>1</sup> Der Tätigkeitsbereich der Drogistinnen und Drogisten, die eine Drogerie leiten, richtet sich nach § 19 der Verordnung über die anderen bewilligungspflichtige Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten.
 
-#### § 40 <a id="art-40"></a>
+#### § 40 Abgabe aller nicht verschreibungspflichtigen Arzneimittel <a id="art-40"></a>
 
-Abgabe aller nicht verschreibungspflichtigen Arzneimittel Die Abgabe aller nicht verschreibungspflichtigen Arzneimittel durch eidgenössisch diplomierte Drogistinnen und Drogisten richtet sich nach § 58 Absätze 2a und 3 des Gesundheitsgesetzes.
+<sup>1</sup> Die Abgabe aller nicht verschreibungspflichtigen Arzneimittel durch eidgenössisch diplomierte Drogistinnen und Drogisten richtet sich nach § 58 Absätze 2a und 3 des Gesundheitsgesetzes.
 
-## IV. Schlussbestimmungen
+## 4 Schlussbestimmungen
 
-### § 41 <a id="art-41"></a>
+### § 41 Strafbestimmungen <a id="art-41"></a>
 
-Strafbestimmungen Wer vorsätzlich oder fahrlässig die Bestimmungen der §§ 6 Absatz 1, 7, 8 Absätze 1 und 2, 10–23, 25, 26, 27 Absatz 1, 28–31 und 33–38 übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft. 12
+<sup>1</sup> Wer vorsätzlich oder fahrlässig die Bestimmungen der §§ 6 Absatz 1, 7, 8 Absätze 1 und 2, 10–23, 25, 26, 27 Absatz 1, 28–31 und 33–38 übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft.
 
-### § 42 <a id="art-42"></a>
+### § 42 Bisherige Bewilligungen <a id="art-42"></a>
 
-Bisherige Bewilligungen Die vor dem Inkrafttreten dieser Verordnungen erteilten Bewilligungen bleiben in Kraft, soweit die Gesetzgebung nichts anderes vorsieht.
+<sup>1</sup> Die vor dem Inkrafttreten dieser Verordnungen erteilten Bewilligungen bleiben in Kraft, soweit die Gesetzgebung nichts anderes vorsieht.
 
-### § 43 <a id="art-43"></a>
+### § 43 Aufhebung eines Erlasses <a id="art-43"></a>
 
-Aufhebung eines Erlasses Die Heilmittelverordnung vom 17. Dezember 1985[^art_43-1] wird aufgehoben.
+<sup>1</sup> Die Heilmittelverordnung vom 17. Dezember 1985[^art_43-1] wird aufgehoben.
 
 [^art_43-1]: G 1985 239 (SRL Nr. 830)
 
-### § 44 <a id="art-44"></a>
+### § 44 Inkrafttreten <a id="art-44"></a>
 
-Inkrafttreten Die Verordnung tritt am 1. Juni 2009 in Kraft. Sie ist zu veröffentlichen.
+<sup>1</sup> Die Verordnung tritt am 1. Juni 2009 in Kraft. Sie ist zu veröffentlichen.
 
-Luzern, 28. April 2009
+G 2009 113
 
-Im Namen des Regierungsrates Der Präsident: Max Pfister Der Staatsschreiber: Markus Hodel
+## Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 28.04.2009 | 01.06.2009 | Erlass | Erstfassung | G 2009 113 |
+| 18.01.2011 | 01.02.2011 | § 2 Abs. 1 | geändert | G 2011 34 |
+| 22.10.2013 | 28.10.2013 | § 4 Abs. 4 | eingefügt | G 2013 566 |
