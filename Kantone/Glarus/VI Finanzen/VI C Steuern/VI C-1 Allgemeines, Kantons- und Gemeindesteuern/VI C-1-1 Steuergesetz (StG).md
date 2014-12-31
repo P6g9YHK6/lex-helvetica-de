@@ -4,7 +4,7 @@ nr: "VI C/1/1"
 title: "Steuergesetz"
 short: "StG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-C.1.1"
-version_date: "2014-01-01"
+version_date: "2015-01-01"
 type: "Gesetz"
 adopted: "2000-05-07"
 in_force_since: "2005-01-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Steuergesetz
 
-Vom 07.05.2000 (Stand 01.01.2014)
+Vom 07.05.2000 (Stand 01.01.2015)
 
 (Erlassen von der Landsgemeinde am 7. Mai 2000)
 
@@ -402,7 +402,7 @@ Vom 07.05.2000 (Stand 01.01.2014)
   - b. in einem kantonalen Parlament vertreten sind, oder
   - c. in einem Kanton bei den letzten Wahlen des kantonalen Parlaments mindestens 3 Prozent der Stimmen erreicht haben.
 
-<sup>2</sup> Gemeinsam steuerpflichtigen Ehegatten, die beide erwerbstätig sind, steht vom niedrigeren der beiden Erwerbseinkommen ein Abzug von 10 Prozent, mindestens 3500 Franken höchstens aber 10 000 Franken zu; ein gleicher Abzug bis zu 10 000 Franken wird bei erheblicher Mitarbeit eines Ehegatten im Beruf, Geschäft oder Gewerbe des andern Ehegatten gewährt.
+<sup>2</sup> Leben Ehegatten in rechtlich und tatsächlich ungetrennter Ehe und erzielen beide ein Erwerbseinkommen, so werden vom niedrigeren Erwerbseinkommen 10 Prozent, jedoch mindestens 3500 Franken und höchstens 10'000 Franken abgezogen. Als Erwerbseinkommen gelten die steuerbaren Einkünfte aus unselbständiger oder selbständiger Erwerbstätigkeit abzüglich der Aufwendungen nach den Artikeln 26–29 und der allgemeinen Abzüge nach Absatz 1 Ziffern 4–6. Bei erheblicher Mitarbeit eines Ehegatten im Beruf, Geschäft oder Gewerbe des andern Ehegatten oder bei gemeinsamer selbständiger Erwerbstätigkeit wird jedem Ehegatten die Hälfte des gemeinsamen Erwerbseinkommens zugewiesen. Eine abweichende Aufteilung ist vom Ehepaar nachzuweisen.
 
 ###### Art. 32 Nicht abziehbare Kosten und Aufwendungen <a id="art-32"></a>
 
@@ -587,6 +587,8 @@ Vom 07.05.2000 (Stand 01.01.2014)
 
 <sup>3</sup> Der Landrat behandelt und verabschiedet den Antrag spätestens zuhanden der Landsgemeinde der nächsten Steuerperiode.
 
+<sup>4</sup> Der Regierungsrat kann zwecks Koordination mit der direkten Bundessteuer bei Artikel 26 Absatz 1 Ziffer 3 und Artikel 31 eine Anpassung ungeachtet der Voraussetzungen von Absatz 1 vornehmen.
+
 #### 1.2.5. Zeitliche Bemessung
 
 ##### Art. 48 Steuerperiode <a id="art-48"></a>
@@ -642,7 +644,7 @@ Vom 07.05.2000 (Stand 01.01.2014)
 - 1. die Kapitalgesellschaften (Aktiengesellschaften, Kommanditaktiengesellschaften, Gesellschaften mit beschränkter Haftung) und die Genossenschaften;
 - 2. die Vereine, die Stiftungen und die übrigen juristischen Personen.
 
-<sup>2</sup> Den übrigen juristischen Personen gleichgestellt sind die Anlagefonds mit direktem Grundbesitz im Sinn von Artikel 36 Absatz 2 Buchstabe a des Bundesgesetzes vom 18. März 1994 über die Anlagefonds.
+<sup>2</sup> Den übrigen juristischen Personen gleichgestellt sind die Anlagefonds mit direktem Grundbesitz im Sinne von Artikel 58 des Bundesgesetzes über die kollektiven Kapitalanlagen vom 23. Juni 2006.
 
 <sup>3</sup> Ausländische juristische Personen sowie gemäss Artikel 8 Absatz 2 dieses Gesetzes steuerpflichtige ausländische Handelsgesellschaften und andere ausländische Personengesamtheiten ohne juristische Persönlichkeit werden den inländischen juristischen Personen gleichgestellt, denen sie rechtlich oder tatsächlich am ähnlichsten sind.
 
@@ -833,9 +835,7 @@ Vom 07.05.2000 (Stand 01.01.2014)
 
 <sup>1</sup> Ist eine Kapitalgesellschaft oder Genossenschaft zu mindestens 10 Prozent am Grund- oder Stammkapital oder am Gewinn und an den Reserven einer anderen Gesellschaft beteiligt oder haben ihre Beteiligungsrechte einen Verkehrswert von mindestens 1 Million Franken, so ermässigt sich die Gewinnsteuer im Verhältnis des Nettoertrages aus den Beteiligungsrechten zum gesamten Reingewinn.
 
-<sup>1a</sup> Die gleiche Ermässigung gilt auch für Kapitalgewinne aus dem Verkauf von Beteiligungen sowie auf Erlöse aus dazugehörigen Bezugsrechten, wenn die veräusserte Beteiligung mindestens 10 Prozent des Grund- oder Stammkapitals einer anderen Gesellschaft betrug oder einen Anspruch auf mindestens 10 Prozent des Gewinns und der Reserven einer anderen Gesellschaft begründete und während mindestens eines Jahres im Besitz der Kapitalgesellschaft oder Genossenschaft war. Fällt die Beteiligungsquote infolge Teilveräusserung unter 10 Prozent, so kann die Ermässigung für jeden folgenden Veräusserungsgewinn nur gewährt werden, wenn die Beteiligungsrechte am Ende des Steuerjahres vor dem Verkauf einen Verkehrswert von mindestens 1 Million Franken hatten.
-
-<sup>1b</sup> Bei der Berechnung der Ermässigung wird der Veräusserungserlös nur so weit berücksichtigt, als er die Gestehungskosten übersteigt. Wertberichtigungen sowie Abschreibungen auf den Gestehungskosten von Beteiligungen von mindestens 10 Prozent werden dem steuerbaren Gewinn zugerechnet, so weit sie nicht mehr begründet sind.
+<sup>1a–1b</sup> …
 
 <sup>2</sup> Der Nettoertrag aus Beteiligungen entspricht dem Ertrag aus Beteiligungen, vermindert um die anteiligen Verwaltungskosten von 5 Prozent oder um die nachgewiesenen tatsächlichen Verwaltungskosten sowie um die anteiligen Finanzierungskosten. Als Finanzierungskosten gelten Schuldzinsen sowie weitere Kosten, die wirtschaftlich den Schuldzinsen gleichzustellen sind.
 
@@ -843,14 +843,16 @@ Vom 07.05.2000 (Stand 01.01.2014)
 
 ###### Art. 72 Kapitalgewinne auf Beteiligungen <a id="art-72"></a>
 
-<sup>1</sup> Zum Ertrag aus Beteiligungen gehören, unter Vorbehalt der Absätze 2 und 3, auch die Kapitalgewinne auf diesen Beteiligungen, die Erlöse aus den dazugehörigen Bezugsrechten sowie die Buchgewinne infolge Aufwertung gemäss Artikel 670 OR.
+<sup>1</sup> Zum Ertrag aus Beteiligungen gehören, unter Vorbehalt der Absätze 2 bis 4, auch die Kapitalgewinne auf diesen Beteiligungen, die Erlöse aus den dazugehörigen Bezugsrechten sowie die Buchgewinne infolge Aufwertung gemäss Artikel 670 OR.
 
 <sup>2</sup> Kapitalgewinne und Buchgewinne infolge Aufwertung gemäss Artikel 670 OR werden bei der Berechnung der Ermässigung gemäss Artikel 71 dieses Gesetzes nur berücksichtigt:
 
 - 1. soweit der Erlös oder die Aufwertung die Gestehungskosten übersteigt;
-- 2. sofern die veräusserte oder aufgewertete Beteiligung wenigstens 20 Prozent des Grund- oder Stammkapitals der andern Gesellschaft ausmacht und als solche während wenigstens eines Jahres im Besitz der Kapitalgesellschaft oder Genossenschaft war.
+- 2. sofern die veräusserte oder aufgewertete Beteiligung wenigstens 10 Prozent des Grund- oder Stammkapitals der andern Gesellschaft ausmacht und als solche während wenigstens eines Jahres im Besitz der Kapitalgesellschaft oder Genossenschaft war.
 
-<sup>3</sup> Die Gestehungskosten werden um die vorgenommenen Abschreibungen herabgesetzt, soweit diese eine Kürzung der Ermässigung gemäss Artikel 71 Absatz 3 dieses Gesetzes zur Folge hatten. Nach einer Aufwertung gemäss Artikel 670 OR werden die Gestehungskosten entsprechend erhöht. Bei Beteiligungen, die bei einer erfolgsneutralen Umstrukturierung zu Buchwerten übertragen worden sind, wird auf die ursprünglichen Gestehungskosten abgestellt.
+<sup>3</sup> Fällt die Beteiligungsquote infolge Teilveräusserung unter 10 Prozent, kann die Ermässigung für jeden folgenden Veräusserungsgewinn nur gewährt werden, wenn die Beteiligungsrechte am Ende des Steuerjahrs vor dem Verkauf einen Verkehrswert von wenigstens 1 Million Franken hatten.
+
+<sup>4</sup> Die Gestehungskosten werden um die vorgenommenen Abschreibungen herabgesetzt, soweit diese eine Kürzung der Ermässigung gemäss Artikel 71 Absatz 3 dieses Gesetzes zur Folge hatten. Nach einer Aufwertung gemäss Artikel 670 OR werden die Gestehungskosten entsprechend erhöht. Bei Beteiligungen, die bei einer erfolgsneutralen Umstrukturierung zu Buchwerten übertragen worden sind, wird auf die ursprünglichen Gestehungskosten abgestellt.
 
 ###### Art. 73 Holdinggesellschaften <a id="art-73"></a>
 
@@ -971,7 +973,7 @@ Vom 07.05.2000 (Stand 01.01.2014)
 
 <sup>1</sup> Die kantonale Steuerverwaltung berechnet die Steuertarife entsprechend den für die Einkommenssteuer geltenden Steuersätzen und den Steuerfüssen. Die Tarife unterliegen der Genehmigung durch den Regierungsrat. Im ganzen Kanton gelten die gleichen Tarife.
 
-<sup>2</sup> Der Steuerabzug umfasst die Staats- und Gemeindesteuern, die kantonalen Zuschläge sowie die direkte Bundessteuer.
+<sup>2</sup> Der Steuerabzug umfasst die Kantons- und Gemeindesteuern, die kantonalen Zuschläge sowie die direkte Bundessteuer.
 
 <sup>3</sup> Der Anteil für die Gemeindesteuern berechnet sich nach dem arithmetischen Mittel der Gemeindesteuern im Kanton.
 
@@ -1068,18 +1070,9 @@ Vom 07.05.2000 (Stand 01.01.2014)
 
 ##### Art. 101 Pflichten des Schuldners der steuerbaren Leistung <a id="art-101"></a>
 
-<sup>1</sup> Der Schuldner der steuerbaren Leistung ist verpflichtet,
+<sup>1</sup> Die Pflichten des Schuldners der steuerbaren Leistung richten sich nach Artikel 91.
 
-- 1. bei Fälligkeit von Geldleistungen die geschuldete Steuer zurückzubehalten und bei anderen Leistungen (insbesondere Naturalleistungen und Trinkgeldern) die geschuldete Steuer vom Steuerpflichtigen einzufordern;
-- 2. dem Steuerpflichtigen eine Aufstellung oder eine Bestätigung über den Steuerabzug auszustellen;
-- 3. die Steuern periodisch der kantonalen Steuerverwaltung abzuliefern, mit ihr darüber abzurechnen und ihr zur Kontrolle der Steuererhebung Einblick in alle Unterlagen zu gewähren;
-- 4. die anteilsmässigen Steuern auf im Ausland ausgeübten Mitarbeiteroptionen zu entrichten; die Arbeitgeberin schuldet die anteilsmässige Steuer auch dann, wenn der geldwerte Vorteil von einer ausländischen Konzerngesellschaft ausgerichtet wird.
-
-<sup>2</sup> Der Steuerabzug kann auch dann vorgenommen werden, wenn der Gläubiger der steuerbaren Leistung in einem anderen Kanton steuerpflichtig ist.
-
-<sup>3</sup> Der Schuldner der steuerbaren Leistung haftet für die Entrichtung der Quellensteuer.
-
-<sup>4</sup> Er erhält eine Bezugsprovision, deren Höhe der Regierungsrat festlegt. Kommt der Schuldner der steuerbaren Leistungen seinen Mitwirkungspflichten nicht oder ungenügend nach, kann die Steuerbehörde die Bezugsprovision herabsetzen oder ausschliessen.
+<sup>2–4</sup> …
 
 ##### Art. 102 Verteilung der Steuer <a id="art-102"></a>
 
@@ -1615,10 +1608,10 @@ Vom 07.05.2000 (Stand 01.01.2014)
 
 <sup>2</sup> Zur Meldung verpflichtet ist die für die Auszahlung zuständige Behörde, insbesondere bei:
 
-- 1. Heimatschutzbeiträgen;
+- 1. Beiträgen im Bereich Denkmalpflege und Ortsbildschutz;
 - 2. Sport-Toto-Beiträgen;
-- 3. Beiträgen für Denkmalpflege;
-- 4. Kulturpreisen.
+- 3. Kulturpreisen;
+- 4. …
 
 ##### 1.8.3.1. Veranlagung
 
@@ -1704,29 +1697,27 @@ Vom 07.05.2000 (Stand 01.01.2014)
 
 <sup>1</sup> Willensvollstrecker und Erbschaftsverwalter gelten als Inhaber einer Vertretungsvollmacht des Steuerpflichtigen, für den sie handeln.
 
-#### 1.8.4a. Rekursverfahren
+#### 1.8.4a. Beschwerdeverfahren vor der Steuerrekurskommission
 
 ##### Art. 165a <a id="art-165a"></a>
 
-<sup>1</sup> Der Steuerpflichtige kann gegen den Einspracheentscheid innert 30 Tagen nach Zustellung bei einer von der Steuerbehörde unabhängigen Steuerrekurskommission schriftlich Rekurs erheben.
+<sup>1</sup> Der Steuerpflichtige kann gegen den Einspracheentscheid innert 30 Tagen nach Zustellung bei einer von der Steuerbehörde unabhängigen Steuerrekurskommission schriftlich Beschwerde erheben.
 
-<sup>2</sup> Der Rekurs ist zu begründen. Es können alle Mängel des angefochtenen Entscheides und des vorangegangenen Verfahrens gerügt werden.
+<sup>2</sup> Die Beschwerde ist zu begründen. Es können alle Mängel des angefochtenen Entscheides und des vorangegangenen Verfahrens gerügt werden.
 
-<sup>3</sup> Der Steuerpflichtige und die kantonale Steuerverwaltung können den Rekursentscheid an eine weitere verwaltungsunabhängige kantonale Instanz ziehen.
+<sup>3</sup> …
 
 <sup>4</sup> Die Steuerrekurskommission besteht aus fünf Mitgliedern, welche vom Landrat gewählt werden. Die Einzelheiten der Steuerrekurskommission regelt der Landrat in der Verordnung.
 
-#### 1.8.5. Beschwerdeverfahren
+#### 1.8.5. Beschwerdeverfahren vor Verwaltungsgericht
 
 ##### Art. 166 Beschwerdefrist und Klagebefugnis <a id="art-166"></a>
 
-<sup>1</sup> Gegen den Rekursentscheid der Steuerrekurskommission können der Steuerpflichtige und die Veranlagungsbehörde innert 30 Tagen nach Zustellung Verwaltungsgerichtsbeschwerde im Sinne von Artikel 105 des Gesetzes über die Verwaltungsrechtspflege erheben.
+<sup>1</sup> Gegen den Beschwerdeentscheid der Steuerrekurskommission können der Steuerpflichtige und die Veranlagungsbehörde innert 30 Tagen nach Zustellung Verwaltungsgerichtsbeschwerde im Sinne von Artikel 105 des Gesetzes über die Verwaltungsrechtspflege erheben.
 
 <sup>2</sup> Im Verfahren bei Erhebung der Quellensteuer steht das Beschwerderecht auch dem Schuldner der steuerbaren Leistung zu.
 
 ##### Art. 167 Verfahren <a id="art-167"></a>
-
-<sup>1</sup> Für das Beschwerdeverfahren gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege.
 
 ##### Art. 168 … <a id="art-168"></a>
 
@@ -1915,17 +1906,15 @@ Vom 07.05.2000 (Stand 01.01.2014)
 
 <sup>1</sup> In der Steuerperiode, bei vom Kalenderjahr abweichenden Steuerperioden im Kalenderjahr, in dem die Steuerperiode endet, wird eine Akontozahlung erhoben.
 
-<sup>2</sup> Zinsen im Zusammenhang mit der Akontozahlung werden mit der Schlussabrechnung in Rechnung gestellt.
+<sup>2</sup> …
 
 ##### Art. 189 Akontozahlung: Grundlage und Verfahren <a id="art-189"></a>
 
 <sup>1</sup> Grundlage für die Akontozahlung sind die Steuerfaktoren der letzten Steuererklärung oder der letzten Einschätzung oder der mutmassliche Steuerbetrag für die laufende Steuerperiode.
 
-<sup>2</sup> Gegen die Rechnung für die Akontozahlung kann bei der kantonalen Steuerverwaltung schriftlich Einsprache erhoben werden. Der Entscheid der kantonalen Steuerverwaltung kann mit Beschwerde beim Verwaltungsgericht angefochten werden[^art_189-1].
+<sup>2</sup> Gegen die Rechnung für die Akontozahlung kann bei der kantonalen Steuerverwaltung schriftlich Einsprache erhoben werden.
 
-<sup>3</sup> Mit der Einsprache kann nur die Steuerhoheit bestritten oder glaubhaft gemacht werden, dass der mutmassliche Steuerbetrag für die Steuerperiode tiefer ist als die in Rechnung gestellte Akontozahlung. Die Bestimmungen über das Einsprache- und Beschwerdeverfahren gelten sinngemäss.
-
-[^art_189-1]: Laut Artikel 165a Rekurskommission 2. Instanz
+<sup>3</sup> Mit der Einsprache kann nur die Steuerhoheit bestritten oder glaubhaft gemacht werden, dass der mutmassliche Steuerbetrag für die Steuerperiode tiefer ist als die in Rechnung gestellte Akontozahlung. Die Bestimmungen über das Einsprache- und Beschwerdeverfahren bei der Veranlagung gelten sinngemäss.
 
 ##### Art. 190 Schlussabrechnung <a id="art-190"></a>
 
@@ -1933,10 +1922,7 @@ Vom 07.05.2000 (Stand 01.01.2014)
 
 <sup>2</sup> Wird die Einschätzung im Rechtsmittelverfahren geändert, erfolgt eine neue Schlussabrechnung.
 
-<sup>3</sup> In der Schlussabrechnung werden die Ausgleichszinsen berechnet:
-
-- 1. noch ausstehende Beträge werden mit Zinsen ab Verfalltag nachbezogen (Steuernachzahlungen);
-- 2. zuviel bezahlte Beträge werden mit Zinsen ab Verfalltag zurückerstattet (Steuerrückerstattungen).
+<sup>3</sup> In der Schlussabrechnung werden die Ausgleichszinsen ab Verfalltag berechnet.
 
 <sup>4</sup> Vorbehalten bleibt Artikel 187 Absatz 3 dieses Gesetzes.
 
@@ -1996,7 +1982,7 @@ Vom 07.05.2000 (Stand 01.01.2014)
 
 <sup>1</sup> Gegen den Entscheid der kantonalen Steuerverwaltung kann der Steuerpflichtige innert 30 Tagen nach Zustellung unmittelbar Beschwerde beim Verwaltungsgericht erheben.
 
-<sup>2</sup> Die Bestimmungen über das Beschwerdeverfahren bei Veranlagungen gelten sinngemäss.
+<sup>2</sup> …
 
 ## 2. Gemeindesteuern
 
@@ -2309,7 +2295,7 @@ wird ohne Rücksicht auf die Strafbarkeit des Steuerpflichtigen mit Busse bestra
 
 <sup>2</sup> Das Verfahren richtet sich nach der Strafprozessordnung.
 
-<sup>3</sup> Letztinstanzliche Entscheide unterliegen der Nichtigkeitsbeschwerde an das Bundesgericht.
+<sup>3</sup> Letztinstanzliche Entscheide unterliegen der Beschwerde in Strafsachen an das Bundesgericht.
 
 #### Art. 239 Verjährung der Strafverfolgung <a id="art-239"></a>
 
@@ -2645,3 +2631,39 @@ SBE VII/6 197
 | 05.05.2013 | 01.01.2013 | Art. 115 Abs. 3 | geändert | SBE 2013 17 |
 | 05.05.2013 | 01.01.2013 | Art. 151 Abs. 3, 3. | geändert | SBE 2013 17 |
 | 05.05.2013 | 01.01.2013 | Art. 151 Abs. 3, 4 | eingefügt | SBE 2013 17 |
+| 04.05.2014 | 01.01.2015 | Art. 31 Abs. 2 | geändert | SBE 2014 37 |
+| 04.05.2014 | 01.01.2015 | Art. 53 Abs. 2 | geändert | SBE 2014 37 |
+| 04.05.2014 | 01.01.2015 | Art. 88 Abs. 2 | geändert | SBE 2014 37 |
+| 04.05.2014 | 01.01.2015 | Art. 101 Abs. 1 | geändert | SBE 2014 37 |
+| 04.05.2014 | 01.01.2015 | Art. 101 Abs. 1, 1. | aufgehoben | SBE 2014 37 |
+| 04.05.2014 | 01.01.2015 | Art. 101 Abs. 1, 2. | aufgehoben | SBE 2014 37 |
+| 04.05.2014 | 01.01.2015 | Art. 101 Abs. 1, 3. | aufgehoben | SBE 2014 37 |
+| 04.05.2014 | 01.01.2015 | Art. 101 Abs. 1, 4. | aufgehoben | SBE 2014 37 |
+| 04.05.2014 | 01.01.2015 | Art. 101 Abs. 2 | aufgehoben | SBE 2014 37 |
+| 04.05.2014 | 01.01.2015 | Art. 101 Abs. 3 | aufgehoben | SBE 2014 37 |
+| 04.05.2014 | 01.01.2015 | Art. 101 Abs. 4 | aufgehoben | SBE 2014 37 |
+| 04.05.2014 | 01.01.2015 | Art. 152a Abs. 2, 1. | geändert | SBE 2014 37 |
+| 04.05.2014 | 01.01.2015 | Art. 152a Abs. 2, 3. | geändert | SBE 2014 37 |
+| 04.05.2014 | 01.01.2015 | Art. 152a Abs. 2, 4. | aufgehoben | SBE 2014 37 |
+| 04.05.2014 | 01.01.2015 | Titel 1.8.4a. | geändert | SBE 2014 37 |
+| 04.05.2014 | 01.01.2015 | Art. 165a Abs. 1 | geändert | SBE 2014 37 |
+| 04.05.2014 | 01.01.2015 | Art. 165a Abs. 2 | geändert | SBE 2014 37 |
+| 04.05.2014 | 01.01.2015 | Art. 165a Abs. 3 | aufgehoben | SBE 2014 37 |
+| 04.05.2014 | 01.01.2015 | Titel 1.8.5. | geändert | SBE 2014 37 |
+| 04.05.2014 | 01.01.2015 | Art. 166 Abs. 1 | geändert | SBE 2014 37 |
+| 04.05.2014 | 01.01.2015 | Art. 167 Abs. 1 | aufgehoben | SBE 2014 37 |
+| 04.05.2014 | 01.01.2015 | Art. 188 Abs. 2 | aufgehoben | SBE 2014 37 |
+| 04.05.2014 | 01.01.2015 | Art. 189 Abs. 2 | geändert | SBE 2014 37 |
+| 04.05.2014 | 01.01.2015 | Art. 189 Abs. 3 | geändert | SBE 2014 37 |
+| 04.05.2014 | 01.01.2015 | Art. 190 Abs. 3 | geändert | SBE 2014 37 |
+| 04.05.2014 | 01.01.2015 | Art. 190 Abs. 3, 1. | aufgehoben | SBE 2014 37 |
+| 04.05.2014 | 01.01.2015 | Art. 190 Abs. 3, 2. | aufgehoben | SBE 2014 37 |
+| 04.05.2014 | 01.01.2015 | Art. 199 Abs. 2 | aufgehoben | SBE 2014 37 |
+| 04.05.2014 | 01.01.2015 | Art. 238 Abs. 3 | geändert | SBE 2014 37 |
+| 03.05.2015 | 01.01.2015 | Art. 47 Abs. 4 | eingefügt | SBE 2015 16 |
+| 03.05.2015 | 01.01.2015 | Art. 71 Abs. 1a | aufgehoben | SBE 2015 16 |
+| 03.05.2015 | 01.01.2015 | Art. 71 Abs. 1b | aufgehoben | SBE 2015 16 |
+| 03.05.2015 | 01.01.2015 | Art. 72 Abs. 1 | geändert | SBE 2015 16 |
+| 03.05.2015 | 01.01.2015 | Art. 72 Abs. 2, 2. | geändert | SBE 2015 16 |
+| 03.05.2015 | 01.01.2015 | Art. 72 Abs. 3 | geändert | SBE 2015 16 |
+| 03.05.2015 | 01.01.2015 | Art. 72 Abs. 4 | eingefügt | SBE 2015 16 |
