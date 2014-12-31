@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [701.1](701.1%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Raumplanung%20%28kRPG%29.md) | Ausführungsgesetz zum Bundesgesetz über die Raumplanung | kRPG | 1999-06-01 | 2015-01-01 |
 | [701.101](701.101%20Reglement%20betreffend%20die%20F%C3%B6rderungsmassnahmen%20in%20Sachen%20Raumplanung.md) | Reglement betreffend die Förderungsmassnahmen in Sachen Raumplanung |  | 1990-06-20 | 2012-01-01 |
-| [701.102](701.102%20Beschluss%20%C3%BCber%20die%20Genehmigung%20des%20kantonalen%20Raumentwicklungskonzepts.md) | Beschluss über die Genehmigung des kantonalen Raumentwicklungskonzepts |  | 1992-10-02 | 1992-10-02 |
+| [701.102](701.102%20Beschluss%20%C3%BCber%20die%20Genehmigung%20des%20kantonalen%20Raumentwicklungskonzepts.md) | Beschluss über die Genehmigung des kantonalen Raumentwicklungskonzepts |  | 1992-10-02 | 2015-01-01 |
 | [701.106](701.106%20Beschluss%20%C3%BCber%20die%20Erhaltung%20der%20Bausubstanz%20ausserhalb%20der%20Bauzonen.md) | Beschluss über die Erhaltung der Bausubstanz ausserhalb der Bauzonen |  | 1993-12-31 | 1993-12-31 |
 | [701.2](701.2%20Gesetz%20%C3%BCber%20die%20Landumlegung%20und%20die%20Grenzregulierung.md) | Gesetz über die Landumlegung und die Grenzregulierung |  | 1991-06-19 | 2007-07-01 |
 | [701.201](701.201%20Reglement%20zur%20Festlegung%20des%20Tarifs%20der%20kantonalen%20Leistungen%20in%20Sachen%20Baulandumlegungen.md) | Reglement zur Festlegung des Tarifs der kantonalen Leistungen in Sachen Baulandumlegungen |  | 2009-01-01 | 2009-01-01 |
