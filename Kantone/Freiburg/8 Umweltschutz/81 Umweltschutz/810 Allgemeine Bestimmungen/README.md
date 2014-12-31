@@ -19,4 +19,4 @@
 | [810.24](810.24%20Verordnung%20zur%20%C3%84nderung%20der%20kantonalen%20Abfallplanung.md) | Verordnung zur Änderung der kantonalen Abfallplanung |  | 2010-01-01 | 2010-01-01 ([FR 2009_143](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/701/pdf_file)) |
 | [810.3](810.3%20Gesetz%20%C3%BCber%20belastete%20Standorte%20%28AltlastG%29.md) | Gesetz über belastete Standorte | AltlastG | 2012-01-01 | 2013-01-01 ([FR 2012_016](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3359/pdf_file)) |
 | [810.31](810.31%20Reglement%20%C3%BCber%20belastete%20Standorte%20%28AltlastR%29.md) | Reglement über belastete Standorte | AltlastR | 2013-07-01 | 2013-07-01 ([FR 2013_041](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3697/pdf_file)) |
-| [810.46](810.46%20Verordnung%20%C3%BCber%20die%20Einsatzkosten%20bei%20Verschmutzungen.md) | Verordnung über die Einsatzkosten bei Verschmutzungen |  | 2003-01-01 | 2011-07-01 |
+| [810.46](810.46%20Verordnung%20%C3%BCber%20die%20Einsatzkosten%20bei%20Verschmutzungen.md) | Verordnung über die Einsatzkosten bei Verschmutzungen |  | 2003-01-01 | 2015-01-01 |
