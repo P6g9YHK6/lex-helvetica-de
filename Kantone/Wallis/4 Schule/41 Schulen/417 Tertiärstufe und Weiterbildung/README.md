@@ -2,19 +2,16 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [417.02](417.02%20Gesetz%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20des%20Personals%20der%20Fachhochschule%20Wallis%20%28FH-Wallis%29.md) | Gesetz über das Dienstverhältnis des Personals der Fachhochschule Wallis (FH-Wallis) |  | 2001-11-01 | 2012-09-01 |
-| [417.020](417.020%20Reglement%20betreffend%20das%20Anstellungsverh%C3%A4ltnis%20des%20Personals%20der%20Fachhochschule%20Wallis.md) | Reglement betreffend das Anstellungsverhältnis des Personals der Fachhochschule Wallis |  | 2005-10-15 | 2010-10-01 |
+| [417.02](417.02%20Gesetz%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20des%20Personals%20der%20Fachhochschule%20Wallis%20%28FH-Wallis%29.md) | Gesetz über das Dienstverhältnis des Personals der Fachhochschule Wallis (FH-Wallis) |  | 2001-11-01 | 2015-01-01 |
 | [417.03](417.03%20Gesetz%20%C3%BCber%20die%20Besoldung%20des%20Lehrpersonals%20der%20Lehranstalten%20f%C3%BCr%20eine%20h%C3%B6here%20berufliche%20Ausbildung.md) | Gesetz über die Besoldung des Lehrpersonals der Lehranstalten für eine höhere berufliche Ausbildung |  | 2001-11-01 | 2012-09-01 |
 | [417.030](417.030%20Verordnung%20%C3%BCber%20die%20Besoldung%20des%20Personals%20der%20Lehranstalten%20des%20Kantons%20Wallis%20f%C3%BCr%20eine%20h%C3%B6here%E2%80%A6.md) | Verordnung über die Besoldung des Personals der Lehranstalten des Kantons Wallis für eine höhere Berufsausbildung |  | 2005-01-01 | 2011-09-01 |
 | [417.10](417.10%20Gesetz%20%C3%BCber%20den%20Beitrag%20der%20Standortgemeinden%20an%20die%20Bildungs-%20und%20Forschungsinstitutionen%E2%80%A6%20%28GBSG%29.md) | Gesetz über den Beitrag der Standortgemeinden an die Bildungs- und Forschungsinstitutionen der Tertiärstufe | GBSG | 2000-04-01 | 2012-01-01 |
-| [417.101](417.101%20Studienreglement%20f%C3%BCr%20die%20Studieng%C3%A4nge%20der%20Fachhochschule%20Wallis.md) | Studienreglement für die Studiengänge der Fachhochschule Wallis |  | 2005-10-15 | 2012-09-17 |
-| [417.22](417.22%20Gesetz%20%C3%BCber%20die%20Schaffung%20eines%20sozialp%C3%A4dagogischen%20Ausbildungszentrums.md) | Gesetz über die Schaffung eines sozialpädagogischen Ausbildungszentrums |  | 1989-02-01 | 2012-09-01 |
 | [417.4](417.4%20Weiterbildungsgesetz%20%28WBG%29.md) | Weiterbildungsgesetz | WBG | 2001-07-01 | 2001-07-01 |
 | [417.400](417.400%20Beschluss%20%C3%BCber%20die%20Modalit%C3%A4ten%20der%20Finanzierung%20f%C3%BCr%20den%20Erhalt%20eines%20Titels%20der%20beruflichen%E2%80%A6.md) | Beschluss über die Modalitäten der Finanzierung für den Erhalt eines Titels der beruflichen Grundbildung für Erwachsene |  | 2011-01-01 | 2011-01-01 |
 | [417.401](417.401%20Reglement%20%C3%BCber%20die%20Anerkennung%20und%20die%20Unterst%C3%BCtzung%20der%20Weiterbildung%20Erwachsener.md) | Reglement über die Anerkennung und die Unterstützung der Weiterbildung Erwachsener |  | 2002-10-25 | 2002-10-25 |
