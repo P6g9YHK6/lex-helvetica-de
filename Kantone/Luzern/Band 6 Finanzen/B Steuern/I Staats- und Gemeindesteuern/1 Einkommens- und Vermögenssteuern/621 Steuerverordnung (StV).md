@@ -4,7 +4,7 @@ nr: "621"
 title: "Steuerverordnung"
 short: "StV"
 link: "https://srl.lu.ch/app/de/texts_of_law/621"
-version_date: "2014-02-09"
+version_date: "2015-01-01"
 type: "Verordnung"
 adopted: "2000-12-12"
 in_force_since: "2005-01-01"
@@ -13,18 +13,18 @@ source_format: "pdf"
 
 # Nr. 621 Steuerverordnung 
 
-## vom 12. Dezember 2000* (Stand 9. Februar 2014)
+## vom 12. Dezember 2000* (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 6 Unterabsatz e, 21 Absatz 4, 39 Absatz 4, 40 Absatz 1h, 125 Absatz 2, 145 Absatz 4, 160 Absatz 3, 192 Absätze 3 und 4, 193 Absatz 2, 194 Absatz 3, 201 Absatz 3, 239 Absatz 1 und 247 des Steuergesetzes (StG) vom 22. November 1999[^vom_12_dezember_2000_stand_9_februar_201-1], § 21 Absatz 3 des Gesetzes über die Handänderungssteuer vom 28. Juni 1983[^vom_12_dezember_2000_stand_9_februar_201-2] und § 31a Absatz 3 des Gesetzes über die Grundstückgewinnsteuer vom 31. Oktober 1961[^vom_12_dezember_2000_stand_9_februar_201-3],[^vom_12_dezember_2000_stand_9_februar_201-4] auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 6 Unterabsatz e, 21 Absatz 4, 39 Absatz 4, 40 Absatz 1h, 125 Absatz 2, 145 Absatz 4, 160 Absatz 3, 192 Absätze 3 und 4, 193 Absatz 2, 194 Absatz 3, 201 Absatz 3, 239 Absatz 1 und 247 des Steuergesetzes (StG) vom 22. November 1999[^vom_12_dezember_2000_stand_1_januar_2015-1], § 21 Absatz 3 des Gesetzes über die Handänderungssteuer vom 28. Juni 1983[^vom_12_dezember_2000_stand_1_januar_2015-2] und § 31a Absatz 3 des Gesetzes über die Grundstückgewinnsteuer vom 31. Oktober 1961[^vom_12_dezember_2000_stand_1_januar_2015-3],[^vom_12_dezember_2000_stand_1_januar_2015-4] auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_12_dezember_2000_stand_9_februar_201-1]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^vom_12_dezember_2000_stand_9_februar_201-2]: SRL Nr. 645
-[^vom_12_dezember_2000_stand_9_februar_201-3]: SRL Nr. 647
-[^vom_12_dezember_2000_stand_9_februar_201-4]: Fassung des Ingresses gemäss Änderung vom 18. November 2008, in Kraft seit dem 1. Januar 2009 (G 2008 409). 
+[^vom_12_dezember_2000_stand_1_januar_2015-1]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_12_dezember_2000_stand_1_januar_2015-2]: SRL Nr. 645
+[^vom_12_dezember_2000_stand_1_januar_2015-3]: SRL Nr. 647
+[^vom_12_dezember_2000_stand_1_januar_2015-4]: Fassung des Ingresses gemäss Änderung vom 18. November 2008, in Kraft seit dem 1. Januar 2009 (G 2008 409). 
 
 ## A. Staatssteuern
 
@@ -137,9 +137,17 @@ Unterhaltsbeiträge Als Unterhaltsbeiträge im Sinn von § 30 Unterabsatz f und 
 [^art_12a-1]: Eingefügt durch Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 580).
 [^art_12a-2]: SR 151.3
 
+#### § 12d[^art_12d-1] Sold der Milizfeuerwehrleute <a id="art-12d"></a>
+
+<sup>1</sup> Der Sold der Milizfeuerwehrleute für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr, namentlich Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeinen Schadenabwehr, Elementarschadenbewältigung und dergleichen, ist bis zum Betrag von jährlich 5000 Franken steuerfrei. 6
+
+<sup>2</sup> Zu versteuern sind Pauschalzulagen für Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt.
+
+[^art_12d-1]: Eingefügt durch Änderung vom 3. März 2015, rückwirkend in Kraft seit dem 1. Januar 2015 (G 2015 89). Die mit der gleichen Änderung beschlossenen neuen §§ 12b und 12c treten am 1. Januar 2016 in Kraft. 
+
 #### § 13 Berechnung des Zweitverdienerabzugs <a id="art-13"></a>
 
-<sup>1</sup> Als Erwerbseinkommen im Sinn von § 40 Absatz 2 StG gilt bei unselbständiger Erwerbstätigkeit das Nettoeinkommen nach Abzug der Beiträge an die Alters- und Hinterbliebenen-, Invaliden-, Arbeitslosen-, Nichtbetriebsunfallversicherung und Erwerbsersatzordnung sowie der Beiträge an die berufliche Vorsorge (2. Säule). Bei selbständiger Erwerbstätigkeit gilt als Erwerbseinkommen der Saldo der Gewinn- und Verlustrechnung nach Vornahme allfälliger steuerlicher Berichtigungen. 6
+<sup>1</sup> Als Erwerbseinkommen im Sinn von § 40 Absatz 2 StG gilt bei unselbständiger Erwerbstätigkeit das Nettoeinkommen nach Abzug der Beiträge an die Alters- und Hinterbliebenen-, Invaliden-, Arbeitslosen-, Nichtbetriebsunfallversicherung und Erwerbsersatzordnung sowie der Beiträge an die berufliche Vorsorge (2. Säule). Bei selbständiger Erwerbstätigkeit gilt als Erwerbseinkommen der Saldo der Gewinn- und Verlustrechnung nach Vornahme allfälliger steuerlicher Berichtigungen.
 
 <sup>2</sup> Bei der Berechnung des Abzugs sind Ersatzeinkünfte wie zum Beispiel Taggelder der Erwerbsersatzordnung, Invaliden-, Kranken-, Unfall- und Arbeitslosenversicherung dem Erwerbseinkommen gleichgestellt.
 
@@ -159,7 +167,9 @@ Teilung des Versicherungsabzugs für Kinder, des Kinderabzugs und des Steuerfrei
 
 #### § 14b[^art_14b-1] <a id="art-14b"></a>
 
-Kinderbetreuungskosten Erfüllen beide Elternteile die Voraussetzungen für den Abzug von Kinderbetreuungskosten, kann jeder Elternteil 1000 Franken für die eigene Betreuung abziehen; der Abzug erhöht sich auf höchstens 3350 Franken für Fremdbetreuungskosten, die infolge Berufstätigkeit der steuerpflichtigen Person entstehen. Eine andere Aufteilung der Fremdbetreuungskosten ist von den Elternteilen nachzuweisen. Betragen die dabei geltend gemachten Fremdbetreuungskosten beider Elternteile zusammen mehr als 4700 Franken, werden die Abzüge im Verhältnis der nachgewiesenen Kosten auf diesen Höchstbetrag gekürzt.
+Kinderbetreuungskosten Erfüllen beide Elternteile die Voraussetzungen für den Abzug von Kinderbetreuungskosten, kann jeder Elternteil 1000 Franken für die eigene Betreuung abziehen; der Abzug erhöht sich auf höchstens 3350 Franken für Fremdbetreuungskosten, die infolge 7
+
+Berufstätigkeit der steuerpflichtigen Person entstehen. Eine andere Aufteilung der Fremdbetreuungskosten ist von den Elternteilen nachzuweisen. Betragen die dabei geltend gemachten Fremdbetreuungskosten beider Elternteile zusammen mehr als 4700 Franken, werden die Abzüge im Verhältnis der nachgewiesenen Kosten auf diesen Höchstbetrag gekürzt.
 
 [^art_14b-1]: Eingefügt durch Änderung vom 8. Juni 2010, in Kraft seit dem 1. Januar 2011 (G 2010 101).
 
@@ -167,7 +177,7 @@ Kinderbetreuungskosten Erfüllen beide Elternteile die Voraussetzungen für den 
 
 <sup>1</sup> Das Geschäftsjahr umfasst bei Selbständigerwerbenden in der Regel 12 Monate.
 
-<sup>2</sup> Der Geschäftsabschluss kann ausnahmsweise aus sachlichen, wirtschaftlich vertretbaren Gründen verschoben werden. 7
+<sup>2</sup> Der Geschäftsabschluss kann ausnahmsweise aus sachlichen, wirtschaftlich vertretbaren Gründen verschoben werden.
 
 ### 3. Vermögenssteuer
 
@@ -189,19 +199,17 @@ Kinderbetreuungskosten Erfüllen beide Elternteile die Voraussetzungen für den 
 
 #### § 18 <a id="art-18"></a>
 
-Bemessung des Vermögens bei Aufnahme der selbständigen Erwerbstätigkeit Bei Aufnahme der selbständigen Erwerbstätigkeit im letzten Quartal der Steuerperiode bemisst sich das bewegliche Geschäftsvermögen für die Steuerperiode, in der die Erwerbstätigkeit aufgenommen wird, aufgrund der Eingangsbilanz.
+Bemessung des Vermögens bei Aufnahme der selbständigen Erwerbstätigkeit Bei Aufnahme der selbständigen Erwerbstätigkeit im letzten Quartal der Steuerperiode bemisst sich das bewegliche Geschäftsvermögen für die Steuerperiode, in der die Erwerbstätigkeit aufgenommen wird, aufgrund der Eingangsbilanz. 8
 
 §§ 19 und 20[^art_18-1]
 
 [^art_18-1]: Aufgehoben durch Änderung vom 3. April 2007, in Kraft seit dem 1. Januar 2007 (G 2007 42).
 
-### 4. Steuerberechnung[^4_steuerberechnung20-1]
+### 4. Steuerberechnung[^4_steuerberechnung21-1]
 
-[^4_steuerberechnung20-1]: Eingefügt durch Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 580).
+[^4_steuerberechnung21-1]: Eingefügt durch Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 580).
 
 #### § 20a[^art_20a-1] <a id="art-20a"></a>
-
-8
 
 [^art_20a-1]: Aufgehoben durch Änderung vom 27. Oktober 2009, in Kraft seit dem 1. Januar 2009 (G 2009 339).
 
@@ -232,13 +240,13 @@ Voraussetzungen der Steuerbefreiung Ein Anspruch auf Steuerbefreiung besteht nur
 
 <sup>1</sup> Der Geschäftsabschluss von juristischen Personen kann ausnahmsweise aus sachlichen, wirtschaftlich vertretbaren Gründen verschoben werden.
 
-<sup>2</sup> Die Kapitalsteuer ist bei Verlegung des Geschäftsabschlusses anteilsmässig geschuldet.
+<sup>2</sup> Die Kapitalsteuer ist bei Verlegung des Geschäftsabschlusses anteilsmässig geschuldet. 9
 
 ### § 24[^art_24-1] Bemessung des Eigenkapitals <a id="art-24"></a>
 
 <sup>1</sup> Für die Bemessung des Eigenkapitals ist das Eigenkapital am Bilanzstichtag des Geschäftsabschlusses nach Gewinnverwendung massgebend.
 
-<sup>2</sup> ...[^art_24-2] 9
+<sup>2</sup> …[^art_24-2]
 
 [^art_24-1]: Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 580).
 [^art_24-2]: Aufgehoben durch Änderung vom 18. November 2008, in Kraft seit dem 1. Januar 2009 (G 2008 409). 
@@ -253,7 +261,7 @@ Voraussetzungen der Steuerbefreiung Ein Anspruch auf Steuerbefreiung besteht nur
 
 <sup>2</sup> Die Dienststelle Steuern des Kantons wählt je Einwohnergemeinde mindestens eine Person als Veranlagungsbehörde. Sie bestimmt, inwieweit bestimmte Personenkategorien nicht von der Einwohnergemeinde veranlagt werden.
 
-<sup>3</sup> Die Einwohnergemeinden leisten die Vorbereitungsarbeiten im Einspracheverfahren und arbeiten einen Erledigungsvorschlag aus. Sie stellen für Einspracheverhandlungen geeignete Räumlichkeiten samt Infrastruktur kostenlos zur Verfügung.
+<sup>3</sup> Die Einwohnergemeinden leisten die Vorbereitungsarbeiten im Einspracheverfahren und arbeiten einen Erledigungsvorschlag aus. Sie stellen für Einspracheverhandlungen geeignete Räumlichkeiten samt Infrastruktur kostenlos zur Verfügung. 10
 
 <sup>4</sup> Betreiben mehrere Einwohnergemeinden zusammen ein regionales Steueramt, gelten die Bestimmungen der Absätze 1–3 sinngemäss.
 
@@ -261,7 +269,7 @@ Voraussetzungen der Steuerbefreiung Ein Anspruch auf Steuerbefreiung besteht nur
 
 #### § 26 Steuerkommission <a id="art-26"></a>
 
-<sup>1</sup> Zur Beschlussfassung der Steuerkommission sind mindestens zwei Mitglieder erforderlich. Vorbehältlich einer Einspracheverhandlung nach § 156 StG erfolgt die Erledigung von Einsprachen auf dem Zirkulationsweg.[^art_26-1] 10
+<sup>1</sup> Zur Beschlussfassung der Steuerkommission sind mindestens zwei Mitglieder erforderlich. Vorbehältlich einer Einspracheverhandlung nach § 156 StG erfolgt die Erledigung von Einsprachen auf dem Zirkulationsweg.[^art_26-1]
 
 <sup>2</sup> Die Steuerkommission trifft ihren Entscheid mit einfacher Stimmenmehrheit. Ergibt sich bei Abstimmungen keine Stimmenmehrheit, zählt die Stimme des Präsidiums doppelt.
 
@@ -286,7 +294,7 @@ Voraussetzungen der Steuerbefreiung Ein Anspruch auf Steuerbefreiung besteht nur
 
 <sup>2</sup> Einsprachen ohne einen bestimmten Antrag sind unter Ansetzung einer Frist von mindestens 10 Tagen zur Verbesserung zurückzuweisen, unter Androhung des Nichteintretens bei Unterlassung.
 
-<sup>3</sup> Kann den in der Einsprache gestellten Anträgen schon aufgrund der Einspracheschrift entsprochen werden, findet keine mündliche Einspracheverhandlung statt.
+<sup>3</sup> Kann den in der Einsprache gestellten Anträgen schon aufgrund der Einspracheschrift entsprochen werden, findet keine mündliche Einspracheverhandlung statt. 11
 
 #### § 29 Einigung <a id="art-29"></a>
 
@@ -294,7 +302,7 @@ Voraussetzungen der Steuerbefreiung Ein Anspruch auf Steuerbefreiung besteht nur
 
 <sup>2</sup> Das Protokoll hat die Steuerfaktoren und den anwendbaren Steuertarif zu enthalten und ist von der Steuerbehörde und der steuerpflichtigen Person zu unterzeichnen.
 
-<sup>3</sup> Die Veranlagung wird mit der Unterzeichnung rechtskräftig. Das Einspracherecht nach § 161 Absatz 2 StG bleibt vorbehalten. 11
+<sup>3</sup> Die Veranlagung wird mit der Unterzeichnung rechtskräftig. Das Einspracherecht nach § 161 Absatz 2 StG bleibt vorbehalten.
 
 #### § 30[^art_30-1] <a id="art-30"></a>
 
@@ -320,11 +328,13 @@ Für die Aufnahme des Inventars nach den §§ 182–188 StG gilt die Verordnung 
 
 <sup>2</sup> Die provisorische oder definitive Verrechnungssteuergutschrift wird ab 1. Juni der Veranlagungsperiode bis zur Fälligkeit der Abgabeforderung verzinst, wenn die steuerpflichtige Person das Wertschriftenverzeichnis bis zum 31. März der Veranlagungsperiode einreicht.
 
-<sup>3</sup> Wird das Wertschriftenverzeichnis nach dem 31. März der Veranlagungsperiode eingereicht, gilt die provisorische oder definitive Verrechnungssteuergutschrift ab Datum der Gutschrift bei der Einwohnergemeinde, frühestens ab 1. Juni der Veranlagungsperiode, als Vorauszahlung, die bis zur Fälligkeit der Abgabeforderung zu verzinsen ist.
+<sup>3</sup> Wird das Wertschriftenverzeichnis nach dem 31. März der Veranlagungsperiode eingereicht, gilt die provisorische oder definitive Verrechnungssteuergutschrift ab Datum der 12
+
+Gutschrift bei der Einwohnergemeinde, frühestens ab 1. Juni der Veranlagungsperiode, als Vorauszahlung, die bis zur Fälligkeit der Abgabeforderung zu verzinsen ist.
 
 ### § 34 <a id="art-34"></a>
 
-Verzinsung zu viel bezahlter Beträge Bezahlte Beträge, die den definitiven Rechnungsbetrag übersteigen, sind ab Fälligkeit oder späterem Zahlungseingang bis zur Rückzahlung zu verzinsen. 12
+Verzinsung zu viel bezahlter Beträge Bezahlte Beträge, die den definitiven Rechnungsbetrag übersteigen, sind ab Fälligkeit oder späterem Zahlungseingang bis zur Rückzahlung zu verzinsen.
 
 ### § 35 <a id="art-35"></a>
 
@@ -346,9 +356,9 @@ Akontorechnungen Akontorechnungen werden unter Berücksichtigung der bis zum 15.
 
 <sup>1</sup> Die Bezugsbehörde kann Vorauszahlungen, soweit sie die aufgrund der Steuererklärung, der letzten Veranlagung oder des mutmasslich geschuldeten Betrags berechneten Abgabebeträge übersteigen, sowie zu viel bezahlte Beträge ohne Antrag der steuerpflichtigen Person zurückerstatten. Vorauszahlungen werden auf Antrag der steuerpflichtigen Person so weit zurückerstattet, als eine Steuerrechnung vorliegt, die tiefer ist als die geleisteten Vorauszahlungen.
 
-<sup>2</sup> Verlegt die steuerpflichtige Person ihren Wohnsitz während der Steuerperiode in eine andere luzernische Gemeinde oder einen anderen Kanton mit Gegenwartsbesteuerung, werden ihr Vorauszahlungen, die der Wegzugsgemeinde entrichtet und der laufenden Steuerperiode gutgeschrieben worden sind, samt Zins zurückerstattet. Die Bezugsbehörde kann diese stattdessen direkt der Zuzugsgemeinde überweisen.
+<sup>2</sup> Verlegt die steuerpflichtige Person ihren Wohnsitz während der Steuerperiode in eine andere luzernische Gemeinde oder einen anderen Kanton mit Gegenwartsbesteuerung, werden ihr Vorauszahlungen, die der Wegzugsgemeinde entrichtet und der laufenden Steuerperiode gutgeschrieben worden sind, samt Zins zurückerstattet. Die Bezugsbehörde kann diese stattdessen direkt der Zuzugsgemeinde überweisen. 13
 
-<sup>3</sup> Ergibt eine aufgrund des Todes eines Ehegatten oder eines eingetragenen Partners erstellte Schlussrechnung einen Saldo zugunsten der Ehegatten oder zugunsten der eingetragenen Partner, kann die Bezugsbehörde diesen auf das Kontokorrent des überlebenden Ehegatten oder des überlebenden eingetragenen Partners übertragen.[^art_37-1] 13
+<sup>3</sup> Ergibt eine aufgrund des Todes eines Ehegatten oder eines eingetragenen Partners erstellte Schlussrechnung einen Saldo zugunsten der Ehegatten oder zugunsten der eingetragenen Partner, kann die Bezugsbehörde diesen auf das Kontokorrent des überlebenden Ehegatten oder des überlebenden eingetragenen Partners übertragen.[^art_37-1]
 
 [^art_37-1]: Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
 
@@ -376,7 +386,7 @@ Teilweise einbringliche Beträge Nur teilweise eingebrachte Steuerbeträge sind 
 
 <sup>4</sup> Bei Uneinigkeit über die Zuständigkeit der Erlassbehörde entscheidet die Dienststelle Steuern des Kantons endgültig über die Zuständigkeit.
 
-<sup>5</sup> Die Zuständigkeit der Eidgenössischen Erlasskommission für die direkte Bundessteuer bleibt vorbehalten.
+<sup>5</sup> Die Zuständigkeit der Eidgenössischen Erlasskommission für die direkte Bundessteuer bleibt vorbehalten. 14
 
 [^art_41-1]: Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juli 2013 (G 2013 169).
 
@@ -384,7 +394,7 @@ Teilweise einbringliche Beträge Nur teilweise eingebrachte Steuerbeträge sind 
 
 <sup>1</sup> Bei Behandlung von Erlassgesuchen ist die Verordnung über die Behandlung von Erlassgesuchen für die direkte Bundessteuer sinngemäss anzuwenden.
 
-<sup>2</sup> Ein Erlass ist für alle beteiligten Gemeinwesen im gleichen Verhältnis auszusprechen. 14
+<sup>2</sup> Ein Erlass ist für alle beteiligten Gemeinwesen im gleichen Verhältnis auszusprechen.
 
 <sup>3</sup> Der Entscheid über den Erlass kann an Bedingungen (Abschlagszahlungen, Sicherheitsleistungen usw.) geknüpft werden.
 
@@ -410,11 +420,11 @@ Teilweise einbringliche Beträge Nur teilweise eingebrachte Steuerbeträge sind 
 
 <sup>1</sup> Hat eine juristische Person ausserhalb der Gemeinde, in der sich am Ende der Steuerperiode oder der Steuerpflicht ihr Sitz befindet, Grundstücke, Betriebe oder Betriebsstätten, steht der Gemeinde, in deren Gebiet diese liegen, ein entsprechender Anteil am Steuerbetrag zu.
 
-<sup>2</sup> Im Übrigen gelten die Bestimmungen von § 43 sinngemäss.
+<sup>2</sup> Im Übrigen gelten die Bestimmungen von § 43 sinngemäss. 15
 
 #### § 45 <a id="art-45"></a>
 
-Land- oder forstwirtschaftliche Grundstücke Das Einkommen aus land- oder forstwirtschaftlichen Grundstücken, die sich in mehreren Gemeinden befinden, ist im Verhältnis der Steuerwerte zu verteilen, sofern diese auf Ertragswertschatzungen beruhen. 15
+Land- oder forstwirtschaftliche Grundstücke Das Einkommen aus land- oder forstwirtschaftlichen Grundstücken, die sich in mehreren Gemeinden befinden, ist im Verhältnis der Steuerwerte zu verteilen, sofern diese auf Ertragswertschatzungen beruhen.
 
 #### § 46 Einzelfirmen <a id="art-46"></a>
 
@@ -438,13 +448,13 @@ Land- oder forstwirtschaftliche Grundstücke Das Einkommen aus land- oder forstw
 
 <sup>1</sup> Erhebt eine Gemeinde Anspruch auf einen Steueranteil, hat sie dies der Gemeinde des Veranlagungsorts bis zum Ende der Steuerperiode, bei Erbfällen innerhalb von sechs Monaten seit Kenntnis der Ausscheidungsvoraussetzungen, mitzuteilen.
 
-<sup>2</sup> Erfolgt die Mitteilung nicht fristgerecht, unterbleibt die Ausscheidung, sofern die Veranlagungsgemeinde vom Ausscheidungsanspruch nicht sonst wie Kenntnis hat.
+<sup>2</sup> Erfolgt die Mitteilung nicht fristgerecht, unterbleibt die Ausscheidung, sofern die Veranlagungsgemeinde vom Ausscheidungsanspruch nicht sonst wie Kenntnis hat. 16
 
 #### § 49 Zuständigkeit <a id="art-49"></a>
 
 <sup>1</sup> Die Ausscheidung der Steueranteile an die anspruchsberechtigten Gemeinden ist Sache der Einwohnergemeinde am Wohnsitz der steuerpflichtigen Person.
 
-<sup>2</sup> Bei juristischen Personen und Selbständigerwerbenden erfolgt die Ausscheidung durch die Veranlagungsbehörde.[^art_49-1] 16
+<sup>2</sup> Bei juristischen Personen und Selbständigerwerbenden erfolgt die Ausscheidung durch die Veranlagungsbehörde.[^art_49-1]
 
 [^art_49-1]: Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juli 2013 (G 2013 169).
 
@@ -469,9 +479,9 @@ Land- oder forstwirtschaftliche Grundstücke Das Einkommen aus land- oder forstw
 
 ### § 52 <a id="art-52"></a>
 
-Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Beschluss über die Milderung der kalten Progression im Steuergesetz vom 23. September 1986[^art_52-1], b. Beschluss über die Milderung der kalten Progression im Steuergesetz vom 28. August 1990[^art_52-2], c. Beschluss über die Milderung der kalten Progression im Steuergesetz vom 22. September 1992[^art_52-3], d. Vollzugsverordnung zum Steuergesetz vom 7. April 1975[^art_52-4], e. Verordnung über die Gewährung besonderer Steuererleichterungen gemäss § 95 des Steuergesetzes vom 13. Februar 1961[^art_52-5], 17
+Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Beschluss über die Milderung der kalten Progression im Steuergesetz vom 23. September 1986[^art_52-1], b. Beschluss über die Milderung der kalten Progression im Steuergesetz vom 28. August 1990[^art_52-2], 17
 
-f. Verordnung über die Grundstückgewinnsteuer und die nachträgliche Vermögenssteuer bei der Veräusserung landwirtschaftlicher Grundstücke im Grenzgebiet vom
+c. Beschluss über die Milderung der kalten Progression im Steuergesetz vom 22. September 1992[^art_52-3], d. Vollzugsverordnung zum Steuergesetz vom 7. April 1975[^art_52-4], e. Verordnung über die Gewährung besonderer Steuererleichterungen gemäss § 95 des Steuergesetzes vom 13. Februar 1961[^art_52-5], f. Verordnung über die Grundstückgewinnsteuer und die nachträgliche Vermögenssteuer bei der Veräusserung landwirtschaftlicher Grundstücke im Grenzgebiet vom
 
 - 9. September 1986[^art_52-6],
 
@@ -487,7 +497,7 @@ g. Verordnung über den zusätzlichen Steuerrückbehalt USA vom 5. Oktober 1953[
 
 ### § 53 <a id="art-53"></a>
 
-Änderung von Erlassen Folgende Erlasse werden gemäss Anhang[^art_53-1] geändert: a. Verordnung über das Verfahren in Erbschaftsfällen vom 6. September 1965[^art_53-2], b. Verordnung zum Stipendiengesetz vom 4. September 1992[^art_53-3], c. Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsverordnung) vom 24. Juli 1967[^art_53-4], d. Verordnung über die Vollziehung des Gesetzes vom 27. Mai 1908 betreffend die Erbschaftssteuern vom 22. Juli 1908[^art_53-5], e. Verordnung zum Bundesgesetz über die direkte Bundessteuer vom 6. Dezember 1994[^art_53-6], f. Verordnung über die Entschädigung im Steuerwesen vom 5. Dezember 1995[^art_53-7], g. Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsverordnung) vom 12. Dezember 1995[^art_53-8], h. Verordnung über die berufliche Vorsorge vom 11. Juni 1996[^art_53-9], i. Sozialhilfeverordnung vom 13. Juli 1990[^art_53-10].
+Änderung von Erlassen Folgende Erlasse werden gemäss Anhang[^art_53-1] geändert: a. Verordnung über das Verfahren in Erbschaftsfällen vom 6. September 1965[^art_53-2], b. Verordnung zum Stipendiengesetz vom 4. September 1992[^art_53-3], c. Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsverordnung) vom 24. Juli 1967[^art_53-4], d. Verordnung über die Vollziehung des Gesetzes vom 27. Mai 1908 betreffend die Erbschaftssteuern vom 22. Juli 1908[^art_53-5], e. Verordnung zum Bundesgesetz über die direkte Bundessteuer vom 6. Dezember 1994[^art_53-6], f. Verordnung über die Entschädigung im Steuerwesen vom 5. Dezember 1995[^art_53-7], g. Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsverordnung) vom 12. Dezember 1995[^art_53-8], h. Verordnung über die berufliche Vorsorge vom 11. Juni 1996[^art_53-9], i. Sozialhilfeverordnung vom 13. Juli 1990[^art_53-10]. 18
 
 [^art_53-1]: Die Erlassänderungen, die der Regierungsrat am 12. Dezember 2000 zusammen mit der Steuerverordnung beschlossen hat, bilden gemäss § 53 einen Bestandteil dieser Verordnung. Sie wurden in einem Anhang wiedergegeben, der am 30. Dezember 2000 in der Gesetzessammlung veröffentlicht wurde (G 2000 448). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Erlassänderungen verzichtet. 
 [^art_53-2]: SRL Nr. 210
@@ -500,13 +510,11 @@ g. Verordnung über den zusätzlichen Steuerrückbehalt USA vom 5. Oktober 1953[
 [^art_53-9]: SRL Nr. 875
 [^art_53-10]: SRL Nr. 892a
 
-## ...[^57-1]
+## ...[^58-1]
 
-[^57-1]: Der Zwischentitel «II. Übergangsbestimmung» und § 54 wurden durch Änderung vom 3. April 2007, in Kraft seit dem 1. Januar 2007 (G 2007 42), aufgehoben. 
+[^58-1]: Der Zwischentitel «II. Übergangsbestimmung» und § 54 wurden durch Änderung vom 3. April 2007, in Kraft seit dem 1. Januar 2007 (G 2007 42), aufgehoben. 
 
 ### § 54[^art_54-1] <a id="art-54"></a>
-
-18
 
 [^art_54-1]: Der Zwischentitel «II. Übergangsbestimmung» und § 54 wurden durch Änderung vom 3. April 2007, in Kraft seit dem 1. Januar 2007 (G 2007 42), aufgehoben. 
 
