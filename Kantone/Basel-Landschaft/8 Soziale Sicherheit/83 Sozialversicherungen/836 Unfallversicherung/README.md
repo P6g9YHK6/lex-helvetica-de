@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [836.1](836.1%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Unfallversicherung.md) | Verordnung zum Bundesgesetz über die Unfallversicherung |  | 1984-01-01 | 1984-01-01 |
+| [836.1](836.1%20Dekret%20zum%20Bundesgesetz%20%C3%BCber%20die%20Unfallversicherung.md) | Dekret zum Bundesgesetz über die Unfallversicherung |  | 1984-01-01 | 2015-01-01 ([BL 2014.048](https://bl.clex.ch/api/de/change_documents/file_dictionaries/52/pdf_file)) |
