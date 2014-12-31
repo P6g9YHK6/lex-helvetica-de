@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [935.211](935.211%20Tourismusentwicklungsgesetz%20%28TEG%29.md) | Tourismusentwicklungsgesetz | TEG | 2006-01-01 | 2012-07-01 |
-| [935.211.1](935.211.1%20Tourismusentwicklungsverordnung%20%28TEV%29.md) | Tourismusentwicklungsverordnung | TEV | 2006-01-01 | 2013-01-01 |
+| [935.211.1](935.211.1%20Tourismusentwicklungsverordnung%20%28TEV%29.md) | Tourismusentwicklungsverordnung | TEV | 2006-01-01 | 2015-01-01 |
