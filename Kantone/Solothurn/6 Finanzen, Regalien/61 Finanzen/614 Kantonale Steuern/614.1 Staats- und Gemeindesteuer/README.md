@@ -15,7 +15,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [614.11](614.11%20Gesetz%20%C3%BCber%20die%20Staats-%20und%20Gemeindesteuern%20%28Steuergesetz%29.md) | Gesetz über die Staats- und Gemeindesteuern | Steuergesetz | 2004-01-01 | 2014-01-01 |
+| [614.11](614.11%20Gesetz%20%C3%BCber%20die%20Staats-%20und%20Gemeindesteuern%20%28Steuergesetz%29.md) | Gesetz über die Staats- und Gemeindesteuern | Steuergesetz | 2004-01-01 | 2015-01-01 ([SO GS 2014, 33](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1006/pdf_file)) |
 | [614.12](614.12%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Staats-%20und%20Gemeindesteuern.md) | Vollzugsverordnung zum Gesetz über die Staats- und Gemeindesteuern |  | 2004-01-01 | 2014-01-01 ([SO GS 2013, 33](https://bgs.so.ch/api/de/change_documents/file_dictionaries/944/pdf_file)) |
 | [614.131](614.131%20Wegleitung%20zur%20Bewertung%20von%20Wertpapieren%20ohne%20Kurswert%20f%C3%BCr%20die%20Verm%C3%B6genssteuer.md) | Wegleitung zur Bewertung von Wertpapieren ohne Kurswert für die Vermögenssteuer |  | 1995-01-01 | 1995-01-01 |
 | [614.132](614.132%20Verordnung%20%C3%BCber%20den%20Wechsel%20der%20zeitlichen%20Bemessung.md) | Verordnung über den Wechsel der zeitlichen Bemessung |  | 2001-01-01 | 2001-01-01 |
