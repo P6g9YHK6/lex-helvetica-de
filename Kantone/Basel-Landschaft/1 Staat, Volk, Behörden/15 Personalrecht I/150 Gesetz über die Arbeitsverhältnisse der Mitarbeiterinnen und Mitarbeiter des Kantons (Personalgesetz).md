@@ -4,7 +4,7 @@ nr: "150"
 title: "Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons"
 short: "Personalgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/150"
-version_date: "2013-07-01"
+version_date: "2015-01-01"
 type: "Gesetz"
 adopted: "1997-09-25"
 in_force_since: "2005-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalgesetz)
 
-Vom 25.09.1997 (Stand 01.07.2013)
+Vom 25.09.1997 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -23,7 +23,7 @@ gestützt auf § 81 Absatz 1 Buchstabe b der Verfassung des Kantons Basel-Landsc
 
 beschliesst:[^preamble-2]
 
-[^preamble-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de)
+[^preamble-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de/art81)
 [^preamble-2]: In der Volksabstimmung vom 23. November 1997 angenommen
 
 ## 1 Allgemeine Bestimmungen
@@ -50,7 +50,7 @@ beschliesst:[^preamble-2]
 
 #### § 2 Weitere Unterstellungen <a id="art-2"></a>
 
-<sup>1</sup> Unter Vorbehalt abweichender Regelungen in anderen Gesetzen gilt dieses Gesetz auch für
+<sup>1</sup> Unter Vorbehalt abweichender Regelungen in anderen Gesetzen gilt dieses Gesetz auch für:
 
 - a. die nebenamtlichen Richterinnen und Richter;
 - b. die Inhaberinnen und Inhaber anderer Nebenämter des Kantons.
@@ -261,13 +261,15 @@ beschliesst:[^preamble-2]
 
 #### § 23 Erreichen der Altersgrenze <a id="art-23"></a>
 
-<sup>1</sup> Das Arbeitsverhältnis endet grundsätzlich am letzten Tag des Monates, in dem die Mitarbeiterinnen und Mitarbeiter das 64. Altersjahr vollendet haben.
+<sup>1</sup> Das Arbeitsverhältnis endet grundsätzlich am letzten Tag des Monates, in dem die Mitarbeiterinnen und Mitarbeiter das 65. Altersjahr vollendet haben.
 
-<sup>2</sup> Das Arbeitsverhältnis kann im gegenseitigen Einvernehmen über die Altersgrenze hinaus bis zum Ende des laufenden Kalender- oder Schuljahres verlängert werden.
+<sup>2</sup> Das Arbeitsverhältnis kann im gegenseitigen Einvernehmen über die Altersgrenze hinaus bis höchstens zur Vollendung des 70. Altersjahres verlängert werden.
 
 <sup>3</sup> Lehrkräfte können durch die Anstellungsbehörde verpflichtet werden, das Schulsemester zu vollenden, in dem sie die Altersgrenze erreichen.
 
 <sup>4</sup> Für Mitarbeiterinnen und Mitarbeiter, die im Rahmen befristeter Arbeitsverhältnisse beschäftigt werden, gilt keine Altersgrenze.
+
+<sup>5</sup> Im Falle einer Teilpensionierung darf die Summe des Teilpensionierungs- und des Beschäftigungsgrads nicht höher als 100% sein.
 
 #### § 24 Beendigung im gegenseitigen Einvernehmen <a id="art-24"></a>
 
@@ -513,9 +515,9 @@ beschliesst:[^preamble-2]
 
 ### § 53 Sozialversicherungen <a id="art-53"></a>
 
-<sup>1</sup> Es besteht eine Vorsorgeeinrichtung als rechtsfähige Körperschaft des öffentlichen Rechts gemäss Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge.
+<sup>1</sup> …
 
-<sup>2</sup> Der Landrat regelt in den Statuten die Organisation, die Beitrittspflicht, die Beitragsleistungen der Versicherten und der angeschlossenen Arbeitgeberinnen und Arbeitgeber sowie die Leistungen der Vorsorgeeinrichtung.
+<sup>2</sup> …
 
 <sup>3</sup> Der Regierungsrat kann zur Absicherung der Folgen von Krankheit und Unfall Kollektivversicherungen abschliessen.
 
@@ -665,7 +667,7 @@ beschliesst:[^preamble-2]
 <sup>4</sup> Eine Beschwerde gegen die Kündigung eines öffentlich-rechtlichen Anstellungsverhältnisses hat keine aufschiebende Wirkung.
 
 [^art_71-1]: GS 31.847, SGS [271](https://bl.clex.ch/data/271/de)
-[^art_71-2]: GS 29.677, SGS [175](https://bl.clex.ch/data/175/de)
+[^art_71-2]: GS 29.677, SGS [175](https://bl.clex.ch/data/175/de/art20)
 
 ### § 72 Beschwerde gegen Entscheide der Disziplinarbehörde <a id="art-72"></a>
 
@@ -753,7 +755,7 @@ Fundstelle: GS 32.1008
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/709)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2533)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -795,6 +797,12 @@ Fundstelle: GS 32.1008
 | 14.06.2012 | 01.01.2013 | § 71 Abs. 4 | eingefügt | GS 37.1140 |
 | 21.06.2012 | 01.01.2013 | § 71 Abs. 3 | geändert | wg. GS 37.1049 |
 | 21.06.2012 | 01.01.2013 | § 72 Abs. 2 | geändert | wg. GS 37.1049 |
+| 16.05.2013 | 01.01.2015 | § 23 Abs. 1 | geändert | GS 38.0273 |
+| 16.05.2013 | 01.01.2015 | § 23 Abs. 2 | geändert | GS 38.0273 |
+| 16.05.2013 | 01.01.2015 | § 23 Abs. 5 | eingefügt | GS 38.0273 |
+| 16.05.2013 | 01.01.2015 | § 53 Abs. 1 | aufgehoben | GS 38.0273 |
+| 16.05.2013 | 01.01.2015 | § 53 Abs. 2 | aufgehoben | GS 38.0273 |
+| 16.05.2013 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 38.0273 |
 | 16.05.2013 | 01.07.2013 | § 1 | totalrevidiert | GS 38.223 |
 | 16.05.2013 | 01.07.2013 | § 6 | totalrevidiert | GS 38.223 |
 | 16.05.2013 | 01.07.2013 | § 7 | totalrevidiert | GS 38.223 |
