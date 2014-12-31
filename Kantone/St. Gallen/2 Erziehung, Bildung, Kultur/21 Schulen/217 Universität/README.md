@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -32,3 +32,4 @@
 | [217.91](217.91%20Interkantonales%20Konkordat%20%C3%BCber%20universit%C3%A4re%20Koordination.md) | Interkantonales Konkordat über universitäre Koordination |  | 2000-12-29 | 2000-12-29 |
 | [217.92](217.92%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Regierungsbeschlusses%E2%80%A6%20%28Hochschulkonkordat%29.md) | Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zur Interkantonalen Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat) |  | 2014-11-18 | 2014-11-18 ([SG 2015-007](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1500/pdf_file)) |
 | [217.920](217.920%20Regierungsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28Hochschulkonkordat%29.md) | Regierungsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat) |  | 2014-03-25 | 2014-03-25 ([SG 2015-008](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1501/pdf_file)) |
+| [217.921](217.921%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20schweizerischen%20Hochschulbereich%20%28Hochschulkonkordat%29.md) | Interkantonale Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat) | Hochschulkonkordat | 2015-01-01 | 2015-01-01 |
