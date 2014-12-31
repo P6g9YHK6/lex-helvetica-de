@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [414.71](414.71%20Bundesgesetz%20%C3%BCber%20die%20Fachhochschulen%20%28Fachhochschulgesetz%2C%20FHSG%29.md) | Bundesgesetz vom 6. Oktober 1995 über die Fachhochschulen (Fachhochschulgesetz, FHSG) | FHSG | 1996-10-01 | 2013-01-01 ([AS 2012 3655](https://fedlex.data.admin.ch/eli/oc/2012/419)) |
 | [414.711](414.711%20Verordnung%20%C3%BCber%20Aufbau%20und%20F%C3%BChrung%20von%20Fachhochschulen%20%28Fachhochschulverordnung%2C%20FHSV%29.md) | Verordnung vom 11. September 1996 über Aufbau und Führung von Fachhochschulen (Fachhochschulverordnung, FHSV) | FHSV | 1996-10-01 | 2014-07-01 ([AS 2014 1875](https://fedlex.data.admin.ch/eli/oc/2014/335)) |
 | [414.711.12](414.711.12%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Entwicklungspl%C3%A4ne%20der%20Fachhochschulen.md) | Verordnung des WBF vom 15. Mai 2002 über die Entwicklungspläne der Fachhochschulen |  | 2002-06-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [414.711.43](414.711.43%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Anerkennung%20von%20Agenturen%E2%80%A6%20%28FH-Akkreditierungsagenturenverordnung%29.md) | Verordnung des WBF vom 4. Mai 2007 über die Anerkennung von Agenturen zur Prüfung und Akkreditierung von Fachhochschulen und ihren Studiengängen (FH-Akkreditierungsagenturenverordnung) |  | 2007-05-15 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
