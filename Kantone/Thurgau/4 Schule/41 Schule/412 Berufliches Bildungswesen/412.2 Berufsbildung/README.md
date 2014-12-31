@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [412.211](412.211%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20Organisation%20des%20Berufsbildungswesens%20%28BbO%29.md) | Verordnung des Regierungsrates über die Organisation des Berufsbildungswesens | BbO | 2006-04-01 | 2015-01-01 |
 | [412.212](412.212%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20berufliche%20Grundbildung%20%28BbG%29.md) | Verordnung des Regierungsrates über die berufliche Grundbildung | BbG | 2015-01-01 | 2015-01-01 |
+| [412.213](412.213%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20h%C3%B6here%20Berufsbildung%20und%20die%20berufsorientierte%E2%80%A6%20%28BbW%29.md) | Verordnung des Regierungsrates über die höhere Berufsbildung und die berufsorientierte Weiterbildung (BbW) | BbW | 2015-01-01 | 2015-01-01 |
 | [412.221](412.221%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20Berufsmaturit%C3%A4t%20kaufm%C3%A4nnischer%20Richtung%20am%20Bildungszentrum%E2%80%A6.md) | Verordnung des Regierungsrates über die Berufsmaturität kaufmännischer Richtung am Bildungszentrum für Wirtschaft in Weinfelden |  | 2004-11-20 | 2004-11-20 |
 | [412.222](412.222%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20Berufsmaturit%C3%A4t%20gesundheitlicher%20und%20sozialer%20Richtung.md) | Verordnung des Regierungsrates über die Berufsmaturität gesundheitlicher und sozialer Richtung |  | 2006-09-09 | 2006-09-09 |
 | [412.223](412.223%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20Berufsmaturit%C3%A4t%20technischer%20Richtung.md) | Verordnung des Regierungsrates über die Berufsmaturität technischer Richtung |  | 2007-03-24 | 2007-03-24 |
