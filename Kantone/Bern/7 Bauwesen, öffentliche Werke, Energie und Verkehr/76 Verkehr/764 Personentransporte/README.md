@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [764.2](764.2%20Personentransportverordnung%20%28PTV%29.md) | Personentransportverordnung | PTV | 2003-04-01 | 2012-03-01 |
+| [764.2](764.2%20Personentransportverordnung%20%28PTV%29.md) | Personentransportverordnung | PTV | 2003-04-01 | 2015-01-01 |
