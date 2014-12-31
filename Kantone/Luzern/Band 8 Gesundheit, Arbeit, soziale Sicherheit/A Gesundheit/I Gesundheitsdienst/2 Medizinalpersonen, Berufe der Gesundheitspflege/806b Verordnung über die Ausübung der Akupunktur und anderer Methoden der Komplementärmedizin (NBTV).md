@@ -4,52 +4,55 @@ nr: "806b"
 title: "Verordnung über die Ausübung der Akupunktur und anderer Methoden der Komplementärmedizin"
 short: "NBTV"
 link: "https://srl.lu.ch/app/de/texts_of_law/806b"
-version_date: "2014-01-01"
+version_date: "2015-01-01"
 type: "Verordnung"
 adopted: "2008-12-16"
 in_force_since: "2009-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 806b Verordnung über die Ausübung der Akupunktur und anderer Methoden der Komplementärmedizin 
+# Verordnung über die Ausübung der Akupunktur und anderer Methoden der Komplementärmedizin
 
-## vom 16. Dezember 2008* (Stand 1. Januar 2014)
+vom 16.12.2008 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 16 Absätze 1c und 3 sowie 36 des Gesundheitsgesetzes vom 13. September 2005[^vom_16_dezember_2008_stand_1_januar_2014-1], auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf die §§ 16 Absätze 1c und 3 sowie 36 des Gesundheitsgesetzes vom 13. September 2005[^preamble-1],
+
+auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_16_dezember_2008_stand_1_januar_2014-1]: SRL Nr. 800
+[^preamble-1]: SRL Nr. [800](https://srl.lu.ch/data/800/de)
 
-## I. Allgemeines
+## 1 Allgemeines
 
 ### § 1 <a id="art-1"></a>
 
-Die Verordnung regelt die fachlich selbständige und gewerbsmässige Ausübung der Akupunktur und anderer Methoden der Komplementärmedizin durch Therapeutinnen und Therapeuten, die nicht Ärztinnen und Ärzte, Zahnärztinnen und -ärzte oder Tierärztinnen und -ärzte sind.
+<sup>1</sup> Die Verordnung regelt die fachlich selbständige und gewerbsmässige Ausübung der Akupunktur und anderer Methoden der Komplementärmedizin durch Therapeutinnen und Therapeuten, die nicht Ärztinnen und Ärzte, Zahnärztinnen und -ärzte oder Tierärztinnen und -ärzte sind.
 
-## II. Akupunktur
+## 2 Akupunktur
 
 ### § 2 Bewilligungspflicht <a id="art-2"></a>
 
-<sup>1</sup> Einer Berufsausübungsbewilligung (Bewilligung) der Dienststelle Gesundheit[^art_2-1] bedarf, wer an Menschen den Beruf als Akupunkteur oder Akupunkteurin fachlich selbständig und gewerbsmässig ausüben will. 2
+<sup>1</sup> Einer Berufsausübungsbewilligung (Bewilligung) der Dienststelle Gesundheit und Sport[^art_2-1] bedarf, wer an Menschen den Beruf als Akupunkteur oder Akupunkteurin fachlich selbständig und gewerbsmässig ausüben will.
 
 <sup>2</sup> Einer Bewilligung des Veterinärdienstes[^art_2-2] bedarf, wer an Tieren den Beruf als Akupunkteur oder Akupunkteurin fachlich selbständig und gewerbsmässig ausüben will.
 
-[^art_2-1]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurden in den §§ 2, 4, 11 und 13 die Bezeichnungen «Kantonsarzt oder Kantonsärztin» und «Kantonsapotheker oder Kantonsapothekerin» durch «Dienststelle Gesundheit» ersetzt. 
-[^art_2-2]: Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in den §§ 2–4, 11 und 13 die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Veterinärdienst» ersetzt. 
+[^art_2-1]: Gemäss Änderung der SRL Nr. 37 vom 28. Oktober 2014, in Kraft seit dem 1. Januar 2015 (G 2014 369), wurde in den §§ 2–4, 11 und 13 die Bezeichnung «Dienststelle Gesundheit» durch «Dienststelle Gesundheit und Sport» ersetzt.
+[^art_2-2]: Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in den §§ 2–4, 11 und 13 die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Veterinärdienst» ersetzt.
 
 ### § 3 Bewilligungsgesuch <a id="art-3"></a>
 
-<sup>1</sup> Das Bewilligungsgesuch ist bei der Dienststelle Gesundheit beziehungsweise beim Veterinärdienst einzureichen.[^art_3-1]
+<sup>1</sup> Das Bewilligungsgesuch ist bei der Dienststelle Gesundheit und Sport beziehungsweise beim Veterinärdienst einzureichen.
 
-<sup>2</sup> Dem Gesuch sind beizufügen: a. die erforderlichen Fähigkeitszeugnisse und gegebenenfalls die Bescheinigung der zuständigen Stelle über die Anerkennung eines ausländischen Fähigkeitsausweises, b. ein Auszug aus dem Zentralstrafregister oder ein gleichwertiges Dokument des Herkunftsstaates, c. die Unterlagen über eine genügende Berufshaftpflichtversicherung. Ausserdem ist die Praxisadresse anzugeben.
+<sup>2</sup> Dem Gesuch sind beizufügen:
 
-<sup>3</sup> Die Dienststelle Gesundheit beziehungsweise der Veterinärdienst können weitere Unterlagen verlangen.[^art_3-2]
+- a. die erforderlichen Fähigkeitszeugnisse und gegebenenfalls die Bescheinigung der zuständigen Stelle über die Anerkennung eines ausländischen Fähigkeitsausweises,
+- b. ein Auszug aus dem Zentralstrafregister oder ein gleichwertiges Dokument des Herkunftsstaates,
+- c. die Unterlagen über eine genügende Berufshaftpflichtversicherung.
 
-[^art_3-1]: Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
-[^art_3-2]: Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
+<sup>3</sup> Die Dienststelle Gesundheit und Sport beziehungsweise der Veterinärdienst können weitere Unterlagen verlangen.
 
 ### § 4 Bewilligungsvoraussetzungen <a id="art-4"></a>
 
@@ -59,17 +62,16 @@ Die Verordnung regelt die fachlich selbständige und gewerbsmässige Ausübung d
 
 <sup>3</sup> Die Ausbildung muss mindestens 1500 Stunden direkten Unterricht in Theorie und Praxis umfassen. Davon müssen für die Fächer Anatomie, Physiologie, Krankheitslehre und Hygiene mindestens 560 Stunden eingesetzt worden sein. Der Anteil der Akupunktur-Ausbildung muss mindestens 500 Stunden betragen. Die Mindestausbildung darf gesamthaft an höchstens drei Schulen erworben worden sein.
 
-<sup>4</sup> Liegt ein Abschluss in Pharmazie oder in einem andern Beruf im Gesundheitswesen vor, kann die Dienststelle Gesundheit beziehungsweise der Veterinärdienst ihn ganz oder teilweise an die Ausbildung anrechnen. 3
+<sup>4</sup> Liegt ein Abschluss in Pharmazie oder in einem andern Beruf im Gesundheitswesen vor, kann die Dienststelle Gesundheit und Sport beziehungsweise der Veterinärdienst ihn ganz oder teilweise an die Ausbildung anrechnen.
 
-### § 4a[^art_4a-1] Dienstleistungserbringerinnen und -erbringer <a id="art-4a"></a>
+### § 4a Dienstleistungserbringerinnen und -erbringer <a id="art-4a"></a>
 
-<sup>1</sup> Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen während längstens 90 Tagen pro Kalenderjahr den Beruf als Akupunkteur an Menschen oder Tieren in der Schweiz ohne Bewilligung selbständig ausüben dürfen, müssen sich gemäss dem Verfahren melden, das im Bundesgesetz über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen (BGMD) vom 14. Dezember 2012[^art_4a-2] festgelegt ist. Sie dürfen ihren Beruf erst ausüben, wenn die zuständige Dienststelle nach § 2 die Erfüllung der entsprechenden Voraussetzungen bestätigt hat.
+<sup>1</sup> Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen während längstens 90 Tagen pro Kalenderjahr den Beruf als Akupunkteur an Menschen oder Tieren in der Schweiz ohne Bewilligung selbständig ausüben dürfen, müssen sich gemäss dem Verfahren melden, das im Bundesgesetz über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und ‑erbringern in reglementierten Berufen (BGMD) vom 14. Dezember 2012[^art_4a-1] festgelegt ist. Sie dürfen ihren Beruf erst ausüben, wenn die zuständige Dienststelle nach § 2 die Erfüllung der entsprechenden Voraussetzungen bestätigt hat.
 
-<sup>2</sup> Die nach § 2 zuständige Dienststelle ist die zuständige kantonale Stelle für die Nachprüfung der Berufsqualifikationen im Sinn von Artikel 3 Absatz 1 BGMD und für die Durchführung der Eignungsprüfung. Sie kann Private, insbesondere Berufsverbände oder Ausbildungsstätten, mit der Durchführung der Eignungsprüfung beauftragen. Für das Verfahren gelten die Artikel 10ff. der Verordnung über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 26. Juni 2013[^art_4a-3] sinngemäss.
+<sup>2</sup> Die nach § 2 zuständige Dienststelle ist die zuständige kantonale Stelle für die Nachprüfung der Berufsqualifikationen im Sinn von Artikel 3 Absatz 1 BGMD und für die Durchführung der Eignungsprüfung. Sie kann Private, insbesondere Berufsverbände oder Ausbildungsstätten, mit der Durchführung der Eignungsprüfung beauftragen. Für das Verfahren gelten die Artikel 10ff. der Verordnung über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und ‑erbringern in reglementierten Berufen vom 26. Juni 2013[^art_4a-2] sinngemäss.
 
-[^art_4a-1]: Eingefügt durch Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Dezember 2013 (G 2013 570).
-[^art_4a-2]: SR 935.01
-[^art_4a-3]: SR 935.011
+[^art_4a-1]: SR [935.01](https://db.clex.ch/link/Bund/935.01/de)
+[^art_4a-2]: SR [935.011](https://db.clex.ch/link/Bund/935.011/de)
 
 ### § 5 Tätigkeitsbereich <a id="art-5"></a>
 
@@ -77,40 +79,54 @@ Die Verordnung regelt die fachlich selbständige und gewerbsmässige Ausübung d
 
 <sup>2</sup> Im Übrigen gelten die §§ 7–12 sinngemäss.
 
-## III. Andere Methoden der Komplementärmedizin
+## 3 Andere Methoden der Komplementärmedizin
 
 ### § 6 Grundsatz <a id="art-6"></a>
 
 <sup>1</sup> Keine Berufsausübungsbewilligung benötigt, wer unter eigener fachlicher Verantwortung und gewerbsmässig Krankheiten, Verletzungen oder sonstige Störungen der psychischen und physischen Gesundheit von Menschen und Tieren mit anderen Methoden der Komplementärmedizin als der Akupunktur feststellt und behandelt.
 
-<sup>2</sup> Weiter sind folgende Tätigkeiten im Sinn von § 16 Absatz 1c des Gesundheitsgesetzes vom 13. September 2005[^art_6-1] nicht bewilligungspflichtig: a. Baunscheidtieren, b. Blutegeltherapie, c. blutiges Schröpfen. 4
+<sup>2</sup> Weiter sind folgende Tätigkeiten im Sinn von § 16 Absatz 1c des Gesundheitsgesetzes vom 13. September 2005[^art_6-1] nicht bewilligungspflichtig:
+
+- a. Baunscheidtieren,
+- b. Blutegeltherapie,
+- c. blutiges Schröpfen.
 
 <sup>3</sup> Die Anwendung von Methoden, die das Wohlbefinden oder die Leistungsfähigkeit bei gesunden Personen oder Tieren steigern, ist nicht bewilligungspflichtig.
 
-[^art_6-1]: SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_6-1]: SRL Nr. [800](https://srl.lu.ch/data/800/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ### § 7 Allgemeine Rechte und Pflichten <a id="art-7"></a>
 
 <sup>1</sup> Therapeutinnen und Therapeuten der Komplementärmedizin haben sich bei der Berufsausübung an die anerkannten Grundsätze der von ihnen angewandten Methoden zu halten.
 
-<sup>2</sup> Sie haben a. alles zu unterlassen, was den Eindruck erweckt, einen universitären Medizinalberuf oder einen andern bewilligungspflichtigen Beruf im Gesundheitswesen auszuüben, b. alles zu unterlassen, was Personen, die sie aufsuchen, davon abhalten könnte, die Hilfe von Angehörigen eines universitären Medizinalberufes oder eines anderen bewilligungspflichtigen Berufes im Gesundheitswesen in Anspruch zu nehmen, c. die Personen, die sie aufsuchen, zu informieren, dass kein Anspruch auf Leistungen der obligatorischen Krankenpflegeversicherung besteht, d. über die berufliche Tätigkeit Aufzeichnungen zu machen; diese müssen Angaben zur Person oder zum Tier sowie über den Zeitpunkt und die Art der Behandlung, inklusive der angewandten und abgegebenen Arzneimittel, enthalten.
+<sup>2</sup> Sie haben
+
+- a. alles zu unterlassen, was den Eindruck erweckt, einen universitären Medizinalberuf oder einen andern bewilligungspflichtigen Beruf im Gesundheitswesen auszuüben,
+- b. alles zu unterlassen, was Personen, die sie aufsuchen, davon abhalten könnte, die Hilfe von Angehörigen eines universitären Medizinalberufes oder eines anderen bewilligungspflichtigen Berufes im Gesundheitswesen in Anspruch zu nehmen,
+- c. die Personen, die sie aufsuchen, zu informieren, dass kein Anspruch auf Leistungen der obligatorischen Krankenpflegeversicherung besteht,
+- d. über die berufliche Tätigkeit Aufzeichnungen zu machen; diese müssen Angaben zur Person oder zum Tier sowie über den Zeitpunkt und die Art der Behandlung, inklusive der angewandten und abgegebenen Arzneimittel, enthalten.
 
 <sup>3</sup> Hinsichtlich der Hygiene gelten die Artikel 7, 10, 11, 15 und 21 der Hygieneverordnung des EDI vom 23. November 2005[^art_7-1] als kantonales öffentliches Recht sinngemäss.
 
-[^art_7-1]: SR 817.024.1
+[^art_7-1]: SR [817.024.1](https://db.clex.ch/link/Bund/817.024.1/de)
 
 ### § 8 Melde- und Hinweispflicht <a id="art-8"></a>
 
 <sup>1</sup> Therapeutinnen und Therapeuten der Komplementärmedizin haben übertragbare Krankheiten im Sinn des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen vom 18. Dezember 1970[^art_8-1] und Seuchen nach dem Tierseuchengesetz vom 1. Juli 1966[^art_8-2] sowie den Verdacht auf solche Krankheiten und Seuchen sofort einem Arzt oder einer Ärztin beziehungsweise einem Tierarzt oder einer Tierärztin zu melden.
 
-<sup>2</sup> Sie haben Personen, die sie aufsuchen, bei anderen festgestellten Krankheiten, die einer ärztlichen, zahnärztlichen oder tierärztlichen Behandlung bedürfen, an einen Arzt oder eine Ärztin, an einen Zahnarzt oder eine Zahnärztin oder einen Tierarzt oder eine Tierärztin zu verweisen. 5
+<sup>2</sup> Sie haben Personen, die sie aufsuchen, bei anderen festgestellten Krankheiten, die einer ärztlichen, zahnärztlichen oder tierärztlichen Behandlung bedürfen, an einen Arzt oder eine Ärztin, an einen Zahnarzt oder eine Zahnärztin oder einen Tierarzt oder eine Tierärztin zu verweisen.
 
-[^art_8-1]: SR 818.101. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^art_8-2]: SR 916.40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_8-1]: SR [818.101](https://db.clex.ch/link/Bund/818.101/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_8-2]: SR [916.40](https://db.clex.ch/link/Bund/916.40/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-### § 9 <a id="art-9"></a>
+### § 9 Verbotene Tätigkeiten <a id="art-9"></a>
 
-Verbotene Tätigkeiten Therapeutinnen und Therapeuten der Komplementärmedizin dürfen keine Handlungen vornehmen, die Fachkenntnisse eines universitären Medizinalberufes oder eines anderen bewilligungspflichtigen Berufes im Gesundheitswesen voraussetzen. Darunter fallen insbesondere a. die Behandlung von übertragbaren Krankheiten im Sinn des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen und von Seuchen nach dem Tierseuchengesetz, b. die Behandlung von Geschlechtskrankheiten, c. chirurgische, geburtshilfliche und gynäkologische Eingriffe, d. Injektionen und diagnostische Massnahmen wie Röntgen, Ultraschalluntersuchungen und Blutentnahmen. Vorbehalten bleibt § 6 Absatz 2.
+<sup>1</sup> Therapeutinnen und Therapeuten der Komplementärmedizin dürfen keine Handlungen vornehmen, die Fachkenntnisse eines universitären Medizinalberufes oder eines anderen bewilligungspflichtigen Berufes im Gesundheitswesen voraussetzen. Darunter fallen insbesondere
+
+- a. die Behandlung von übertragbaren Krankheiten im Sinn des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen und von Seuchen nach dem Tierseuchengesetz,
+- b. die Behandlung von Geschlechtskrankheiten,
+- c. chirurgische, geburtshilfliche und gynäkologische Eingriffe,
+- d. Injektionen und diagnostische Massnahmen wie Röntgen, Ultraschalluntersuchungen und Blutentnahmen. Vorbehalten bleibt § 6 Absatz 2.
 
 ### § 10 Anwendung von Arzneimitteln <a id="art-10"></a>
 
@@ -120,34 +136,44 @@ Verbotene Tätigkeiten Therapeutinnen und Therapeuten der Komplementärmedizin d
 
 ### § 11 Abgabe von Arzneimitteln <a id="art-11"></a>
 
-<sup>1</sup> Therapeutinnen und Therapeuten der Komplementärmedizin dürfen nicht verschreibungspflichtige komplementärmedizinische Arzneimittel nur mit einer Bewilligung zur Führung einer Privatapotheke der Dienststelle Gesundheit beziehungsweise des Veterinärdienstes abgeben. Nicht unter die Bewilligungspflicht fällt die Abgabe in Notfällen, die nicht einer ärztlichen, zahnärztlichen oder tierärztlichen Behandlung bedürfen, und bei Hausbesuchen.
+<sup>1</sup> Therapeutinnen und Therapeuten der Komplementärmedizin dürfen nicht verschreibungspflichtige komplementärmedizinische Arzneimittel nur mit einer Bewilligung zur Führung einer Privatapotheke der Dienststelle Gesundheit und Sport beziehungsweise des Veterinärdienstes abgeben. Nicht unter die Bewilligungspflicht fällt die Abgabe in Notfällen, die nicht einer ärztlichen, zahnärztlichen oder tierärztlichen Behandlung bedürfen, und bei Hausbesuchen.
 
-<sup>2</sup> Die Bewilligung wird erteilt, wenn a. der Gesuchsteller oder die Gesuchstellerin das Diplom einer eidgenössisch anerkannten Ausbildung in Komplementärmedizin oder eine Registrierung im Erfahrungsmedizinischen Register (EMR) in einer Methode besitzt, welche die Abgabe komplementärmedizinischer Arzneimittel beinhaltet, und b. die fachgerechte Lagerung, Überwachung und Abgabe der komplementärmedizinischen Arzneimittel gewährleistet ist.
+<sup>2</sup> Die Bewilligung wird erteilt, wenn
 
-<sup>3</sup> Die Dienststelle Gesundheit legt fest, welche zugelassenen nicht verschreibungspflichtigen komplementärmedizinischen Arzneimittel durch Therapeutinnen und Therapeuten der Komplementärmedizin abgegeben werden dürfen. 6
+- a. der Gesuchsteller oder die Gesuchstellerin das Diplom einer eidgenössisch anerkannten Ausbildung in Komplementärmedizin oder eine Registrierung im Erfahrungsmedizinischen Register (EMR) in einer Methode besitzt, welche die Abgabe komplementärmedizinischer Arzneimittel beinhaltet, und
+- b. die fachgerechte Lagerung, Überwachung und Abgabe der komplementärmedizinischen Arzneimittel gewährleistet ist.
 
-<sup>4</sup> Die Bewilligung berechtigt nur zur Abgabe derjenigen nicht verschreibungspflichtigen komplementärmedizinischen Arzneimittel aus der Liste gemäss Absatz 3, welche für die angewandte Methode üblich und nötig sind. Den Bewilligungsinhaberinnen und -inhabern ist die Abgabe lediglich für den eigenen Praxisbedarf gestattet. Die Abgabe hat unter der Aufsicht des Bewilligungsinhabers oder der Bewilligungsinhaberin zu erfolgen. Der Handverkauf und die Belieferung von Wiederverkäuferinnen und -verkäufern sind verboten. Die Abgabe verschreibungspflichtiger Arzneimittel (Abgabekategorien A und B) ist verboten.
+<sup>3</sup> Die Dienststelle Gesundheit und Sport legt fest, welche zugelassenen nicht verschreibungspflichtigen komplementärmedizinischen Arzneimittel durch Therapeutinnen und Therapeuten der Komplementärmedizin abgegeben werden dürfen.
+
+<sup>4</sup> Die Bewilligung berechtigt nur zur Abgabe derjenigen nicht verschreibungspflichtigen komplementärmedizinischen Arzneimittel aus der Liste gemäss Absatz 3, welche für die angewandte Methode üblich und nötig sind. Den Bewilligungsinhaberinnen und ‑inhabern ist die Abgabe lediglich für den eigenen Praxisbedarf gestattet. Die Abgabe hat unter der Aufsicht des Bewilligungsinhabers oder der Bewilligungsinhaberin zu erfolgen. Der Handverkauf und die Belieferung von Wiederverkäuferinnen und ‑verkäufern sind verboten. Die Abgabe verschreibungspflichtiger Arzneimittel (Abgabekategorien A und B) ist verboten.
 
 <sup>5</sup> Für den Bewilligungsentzug, das Erlöschen der Bewilligung und die Publikation gelten die §§ 19, 20 und 21 des Gesundheitsgesetzes sinngemäss.
 
-### § 12 <a id="art-12"></a>
+### § 12 Werbung <a id="art-12"></a>
 
-Werbung Therapeutinnen und Therapeuten der Komplementärmedizin dürfen keine Werbung machen, mit der sie auf Tätigkeiten eines universitären Medizinalberufes oder eines andern bewilligungspflichtigen Berufes im Gesundheitswesen hinweisen.
+<sup>1</sup> Therapeutinnen und Therapeuten der Komplementärmedizin dürfen keine Werbung machen, mit der sie auf Tätigkeiten eines universitären Medizinalberufes oder eines andern bewilligungspflichtigen Berufes im Gesundheitswesen hinweisen.
 
-### § 13 <a id="art-13"></a>
+### § 13 Berufsverbot <a id="art-13"></a>
 
-Berufsverbot Die Dienststelle Gesundheit beziehungsweise der Veterinärdienst verbietet die Ausübung von nicht bewilligungspflichtigen Tätigkeiten, wenn diese Leib und Leben von Mensch oder Tier gefährden.
+<sup>1</sup> Die Dienststelle Gesundheit und Sport beziehungsweise der Veterinärdienst verbietet die Ausübung von nicht bewilligungspflichtigen Tätigkeiten, wenn diese Leib und Leben von Mensch oder Tier gefährden.
 
-## IV. Schlussbestimmungen
+## 4 Schlussbestimmungen
 
-### § 14 <a id="art-14"></a>
+### § 14 Strafbestimmungen <a id="art-14"></a>
 
-Strafbestimmungen Wer vorsätzlich oder fahrlässig die §§ 2, 7–10, 11 Absätze 1 und 4 sowie 12 dieser Verordnung übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft.
+<sup>1</sup> Wer vorsätzlich oder fahrlässig die §§ 2, 7–10, 11 Absätze 1 und 4 sowie 12 dieser Verordnung übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft.
 
-### § 15 <a id="art-15"></a>
+### § 15 Inkrafttreten <a id="art-15"></a>
 
-Inkrafttreten Die Verordnung tritt am 1. Januar 2009 in Kraft. Sie ist zu veröffentlichen.
+<sup>1</sup> Die Verordnung tritt am 1. Januar 2009 in Kraft. Sie ist zu veröffentlichen.
 
-Luzern, 16. Dezember 2008
+G 2008 491
 
-Im Namen des Regierungsrates Der Präsident: Markus Dürr Der Staatsschreiber: Markus Hodel
+## Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 16.12.2008 | 01.01.2009 | Erlass | Erstfassung | G 2008 491 |
+| 18.01.2011 | 01.02.2011 | § 3 Abs. 1 | geändert | G 2011 34 |
+| 18.01.2011 | 01.02.2011 | § 3 Abs. 3 | geändert | G 2011 34 |
+| 29.10.2013 | 01.12.2013 | § 4a | eingefügt | G 2013 570 |
