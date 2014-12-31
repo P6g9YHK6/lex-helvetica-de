@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 78](https://img.shields.io/badge/Erlasse-78-A3261F)
+![Erlasse: 79](https://img.shields.io/badge/Erlasse-79-A3261F)
 
 ## Bereiche
 
@@ -49,6 +49,7 @@
 | [439.24](439.24%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Hochschuldiplomen%20f%C3%BCr%20Lehrkr%C3%A4fte%20der%20Sekundarstufe%20I.md) | Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I |  | 2000-01-01 | 2000-01-01 |
 | [439.25](439.25%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20des%20Kantons%20Bern%20zum%20Interkantonalen%20Konkordat%E2%80%A6.md) | Grossratsbeschluss betreffend den Beitritt des Kantons Bern zum Interkantonalen Konkordat über universitäre Koordination vom 9. Dezember 1999 |  | 2001-01-01 | 2001-01-01 |
 | [439.26](439.26%20Regierungsratsbeschluss%20betreffend%20die%20Genehmigung%20der%20Vereinbarung%E2%80%A6%20%28Zusammenarbeitsvereinbarung%29.md) | Regierungsratsbeschluss betreffend die Genehmigung der Vereinbarung über die Zusammenarbeit von Bund und Kantonen im universitären Hochschulbereich | Zusammenarbeitsvereinbarung | 2001-01-01 | 2001-01-01 |
+| [439.27](439.27%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28Hochschulkonkordat%29.md) | Grossratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat) |  | 2015-01-01 | 2015-01-01 |
 | [439.28](439.28%20Gesetz%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Bern%E2%80%A6%20%28Haute%20Ecole%20P%C3%A9dagogique%2C%20HEP-BEJUNE%2C%20G%20Konkordat%20HEP-BEJUNE%29.md) | Gesetz über den Beitritt des Kantons Bern zum interkantonalen Konkordat zur Schaffung einer gemeinsamen Pädagogischen Hochschule der Kantone Bern, Jura und Neuenburg (Haute Ecole Pédagogique, HEP-BEJUNE) | G Konkordat HEP-BEJUNE | 2005-09-01 | 2005-09-01 |
 | [439.31](439.31%20Regierungsratsbeschluss%20betreffend%20die%20Genehmigung%20der%20Zusammenarbeitsvereinbarung%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Genehmigung der Zusammenarbeitsvereinbarung zwischen den Kantonen Bern und Jura mit dem Ziel, jungen Artistinnen und Artisten sowie jungen Sportlerinnen und Sportlern zu ermöglichen, Schulausbildung und Künstler- oder Sportlerkarriere zu vereinbaren |  | 2001-11-21 | 2001-11-21 |
 | [439.32](439.32%20Gesetz%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Bern%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Fachhochschule%E2%80%A6.md) | Gesetz über den Beitritt des Kantons Bern zur interkantonalen Vereinbarung über die Fachhochschule der Westschweiz und zur interkantonalen Vereinbarung über die Hochschule Arc Bern-Jura-Neuenburg |  | 2004-10-01 | 2014-08-01 |
