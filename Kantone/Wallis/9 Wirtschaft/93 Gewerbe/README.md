@@ -12,7 +12,7 @@
 | [930.100](930.100%20Verordnung%20betreffend%20das%20Gesetz%20%C3%BCber%20die%20Gewerbepolizei.md) | Verordnung betreffend das Gesetz über die Gewerbepolizei |  | 1986-01-01 | 2008-01-01 |
 | [930.106](930.106%20Beschluss%20%C3%BCber%20die%20Ab%C3%A4nderung%20des%20Beschlusses%20betreffend%20die%20Beteiligung%20des%20Staates%E2%80%A6.md) | Beschluss über die Abänderung des Beschlusses betreffend die Beteiligung des Staates an der Gewerbehilfe durch die gewerblichen Bürgschaftsgenossenschaften |  | 1950-12-23 | 1950-12-23 |
 | [931.1](931.1%20Gesetz%20%C3%BCber%20die%20Bergwerke%20und%20Steinbr%C3%BCche.md) | Gesetz über die Bergwerke und Steinbrüche |  | 1997-01-01 | 1997-01-01 |
-| [935.1](935.1%20Gesetz%20%C3%BCber%20den%20Tourismus.md) | Gesetz über den Tourismus |  | 1996-11-01 | 2013-01-01 |
+| [935.1](935.1%20Gesetz%20%C3%BCber%20den%20Tourismus.md) | Gesetz über den Tourismus |  | 1996-11-01 | 2015-01-01 |
 | [935.100](935.100%20Verordnung%20zum%20Gesetz%20%C3%BCber%20den%20Tourismus.md) | Verordnung zum Gesetz über den Tourismus |  | 1996-11-01 | 1996-11-01 |
 | [935.101](935.101%20Verordnung%20betreffend%20eine%20Befreiung%20von%20der%20Kurtaxe.md) | Verordnung betreffend eine Befreiung von der Kurtaxe |  | 1996-11-01 | 1996-11-01 |
 | [935.2](935.2%20Gesetz%20%C3%BCber%20das%20Bergf%C3%BChrerwesen%20und%20Anbieten%20weiterer%20Risikoaktivit%C3%A4ten%20%28GBR%29.md) | Gesetz über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten | GBR | 2008-05-01 | 2014-01-01 |
