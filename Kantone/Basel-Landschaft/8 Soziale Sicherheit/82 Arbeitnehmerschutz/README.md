@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,5 +11,4 @@
 | [822.10](822.10%20Verordnung%20zum%20Vollzug%20des%20eidgen%C3%B6ssischen%20Arbeitsgesetzes%20%28Arbeitsgesetzvollzugsverordnung%29.md) | Verordnung zum Vollzug des eidgenössischen Arbeitsgesetzes | Arbeitsgesetzvollzugsverordnung | 2005-05-01 | 2012-01-01 |
 | [822.12](822.12%20Weisungen%20betreffend%20die%20Besch%C3%A4ftigung%20von%20Jugendlichen%20unter%2015%20Jahren%20f%C3%BCr%20Arbeiten%20im%20Walde.md) | Weisungen betreffend die Beschäftigung von Jugendlichen unter 15 Jahren für Arbeiten im Walde |  | 1967-06-12 | 1967-09-12 |
 | [823.11](823.11%20Verordnung%20zu%20den%20Bundesverordnungen%20%C3%BCber%20die%20Arbeits-%20und%20Ruhezeit%20der%20berufsm%C3%A4ssigen%E2%80%A6.md) | Verordnung zu den Bundesverordnungen über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen sowie der Führer von leichten Motorwagen zum gewerbsmässigen Personentransport |  | 1996-03-01 | 1996-03-01 |
-| [823.12](823.12%20Verordnung%20zum%20Sonntags-%20und%20Nachtfahrverbot.md) | Verordnung zum Sonntags- und Nachtfahrverbot |  | 1992-04-01 | 2011-01-01 |
 | [824.1](824.1%20Dekret%20zum%20Bundesgesetz%20%C3%BCber%20die%20Heimarbeit.md) | Dekret zum Bundesgesetz über die Heimarbeit |  | 1984-01-01 | 2011-01-01 |
