@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -14,9 +14,7 @@
 | [152.221.121](152.221.121%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20die%20Aufgaben%E2%80%A6%20%28Organisationsverordnung%20GEF%2C%20OrV%20GEF%29.md) | Verordnung über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion | Organisationsverordnung GEF, OrV GEF | 2006-01-01 | 2015-01-01 |
 | [152.221.121.1](152.221.121.1%20Verordnung%20%C3%BCber%20die%20Fachkommissionen%20%28Fachkommissionenverordnung%2C%20FKV%29.md) | Verordnung über die Fachkommissionen | Fachkommissionenverordnung, FKV | 2002-01-01 | 2007-02-01 |
 | [152.221.121.2](152.221.121.2%20Direktionsverordnung%20%C3%BCber%20die%20Delegation%20von%20Befugnissen%20der%20Gesundheits%E2%80%A6%20%28DelDV%20GEF%29.md) | Direktionsverordnung über die Delegation von Befugnissen der Gesundheits- und Fürsorgedirektion | DelDV GEF | 2006-05-01 | 2008-03-01 |
-| [152.221.121.3](152.221.121.3%20Verordnung%20%C3%BCber%20die%20Kantonale%20Kommission%20f%C3%BCr%20die%20Integration%20der%20ausl%C3%A4ndischen%20Bev%C3%B6lkerung%20%28IKV%29.md) | Verordnung über die Kantonale Kommission für die Integration der ausländischen Bevölkerung | IKV | 2008-01-01 | 2009-01-01 |
 | [152.221.121.5](152.221.121.5%20Verordnung%20%C3%BCber%20das%20Sanit%C3%A4tskollegium.md) | Verordnung über das Sanitätskollegium |  | 2006-01-01 | 2007-01-01 |
-| [152.221.121.6](152.221.121.6%20Gesch%C3%A4ftsreglement%20der%20Familienkonferenz.md) | Geschäftsreglement der Familienkonferenz |  | 2010-08-01 | 2010-08-01 |
 | [152.221.131](152.221.131%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20die%20Aufgaben%20der%20Justiz%E2%80%A6%20%28Organisationsverordnung%20JGK%3B%20OrV%20JGK%29.md) | Verordnung über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion | Organisationsverordnung JGK; OrV JGK | 2005-08-01 | 2014-03-01 |
 | [152.221.131.1](152.221.131.1%20Direktionsverordnung%20%C3%BCber%20die%20Delegation%20von%20Befugnissen%20der%20Justiz-%2C%20Gemeinde%E2%80%A6%20%28DelDV%20JGK%29.md) | Direktionsverordnung über die Delegation von Befugnissen der Justiz-, Gemeinde- und Kirchendirektion | DelDV JGK | 2006-07-01 | 2012-01-01 |
 | [152.221.141](152.221.141%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20die%20Aufgaben%20der%20Polizei%E2%80%A6%20%28Organisationsverordnung%20POM%3B%20OrV%20POM%29.md) | Verordnung über die Organisation und die Aufgaben der Polizei- und Militärdirektion | Organisationsverordnung POM; OrV POM | 2005-01-01 | 2014-06-01 |
