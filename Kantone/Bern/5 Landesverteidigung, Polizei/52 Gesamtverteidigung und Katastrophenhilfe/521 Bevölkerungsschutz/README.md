@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [521.1](521.1%20Kantonales%20Bev%C3%B6lkerungsschutz-%20und%20Zivilschutzgesetz%20%28KBZG%29.md) | Kantonales Bevölkerungsschutz- und Zivilschutzgesetz | KBZG | 2005-01-01 | 2010-06-01 |
+| [521.1](521.1%20Kantonales%20Bev%C3%B6lkerungsschutz-%20und%20Zivilschutzgesetz%20%28KBZG%29.md) | Kantonales Bevölkerungsschutz- und Zivilschutzgesetz | KBZG | 2005-01-01 | 2015-01-01 |
 | [521.10](521.10%20Verordnung%20%C3%BCber%20den%20Bev%C3%B6lkerungsschutz.md) | Verordnung über den Bevölkerungsschutz | Kantonale Bevölkerungsschutzverordnung, BeV | 2006-01-01 | 2010-01-01 |
 | [521.11](521.11%20Kantonale%20Verordnung%20%C3%BCber%20den%20Zivilschutz%20%28Kantonale%20Zivilschutzverordnung%2C%20KZSV%29.md) | Kantonale Verordnung über den Zivilschutz | Kantonale Zivilschutzverordnung, KZSV | 2005-01-01 | 2015-01-01 |
 | [521.14](521.14%20Verordnung%20%C3%BCber%20die%20Einsatzkostenversicherung%20der%20Gemeinden%20bei%E2%80%A6%20%28Einsatzkostenverordnung%3B%20EKV%29.md) | Verordnung über die Einsatzkostenversicherung der Gemeinden bei Katastrophen und in Notlagen | Einsatzkostenverordnung; EKV | 2005-01-01 | 2010-01-01 |
