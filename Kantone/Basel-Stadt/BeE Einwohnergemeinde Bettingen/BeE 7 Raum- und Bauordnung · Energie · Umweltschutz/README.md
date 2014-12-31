@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [BeE 730.500](BeE%20730.500%20Reglement%20betreffend%20die%20Verwendung%20des%20Ertrages%20aus%20Mehrwertabgaben%20%28Fondsreglement%20Mehrwertabgabe%29.md) | Reglement betreffend die Verwendung des Ertrages aus Mehrwertabgaben | Fondsreglement Mehrwertabgabe | 2006-04-25 | 2006-04-25 |
 | [BeE 731.150.188](BeE%20731.150.188%20Bebauungsplan%20188%20-%20Bettingen%20Bebauungsplan%20Dorf%20%28Gebiet%2C%20BP%20188%29.md) | Bebauungsplan 188: Bettingen Bebauungsplan Dorf (Gebiet) | BP 188 | 2010-01-15 | 2010-01-15 |
 | [BeE 731.150.189](BeE%20731.150.189%20Bebauungsplan%20189%20-%20Bettingen%20Bebauungsplan%20Chrischona%20%28Gebiet%2C%20BP%20189%29.md) | Bebauungsplan 189: Bettingen Bebauungsplan Chrischona (Gebiet) | BP 189 | 2010-01-15 | 2010-01-15 |
+| [BeE 750.100](BeE%20750.100%20Ordnung%20betreffend%20Strassen-%20und%20Kanalisationsbeitr%C3%A4ge%20sowie%E2%80%A6%20%28Strassen-%20und%20Kanalisationsordnung%29.md) | Ordnung betreffend Strassen- und Kanalisationsbeiträge sowie Gebühren für die Ableitung von Abwasser | Strassen- und Kanalisationsordnung | 2015-01-01 | 2015-01-01 ([BS 2015-001](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/12/pdf_file)) |
 | [BeE 786.100](BeE%20786.100%20Ordnung%20der%20Abfallbehandlung%20in%20der%20Gemeinde%20Bettingen%20%28Abfallordnung%29.md) | Ordnung der Abfallbehandlung in der Gemeinde Bettingen | Abfallordnung | 2008-07-01 | 2008-07-01 |
 | [BeE 786.150](BeE%20786.150%20Geb%C3%BChrenreglement%20f%C3%BCr%20die%20Entsorgung%20von%20Hauskehricht%20und%20Sperrgut.md) | Gebührenreglement für die Entsorgung von Hauskehricht und Sperrgut |  | 2009-07-01 | 2009-07-01 |
 | [BeE 789.300](BeE%20789.300%20Ordnung%20%C3%BCber%20den%20Natur-%20und%20Landschaftsschutz%20und%20%C3%BCber%20Beitr%C3%A4ge%20f%C3%BCr%20%C3%B6kologische%E2%80%A6%20%28ONL%C3%96%29.md) | Ordnung über den Natur- und Landschaftsschutz und über Beiträge für ökologische Ausgleichsflächen | ONLÖ | 2007-01-01 | 2007-01-01 |
