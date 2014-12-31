@@ -4,40 +4,42 @@ nr: "405"
 title: "Verordnung zum Gesetz über die Volksschulbildung"
 short: "Volksschulbildungsverordnung, VBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/405"
-version_date: "2013-04-01"
+version_date: "2015-01-01"
 type: "Verordnung"
 adopted: "2008-12-16"
 in_force_since: "2005-08-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 405 Verordnung zum Gesetz über die Volksschulbildung (Volksschulbildungsverordnung) 
+# Verordnung zum Gesetz über die Volksschulbildung
 
-## vom 16. Dezember 2008* (Stand 1. April 2013)
+(Volksschulbildungsverordnung, VBV)
+
+vom 16.12.2008 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 37 und 62 Absatz 6 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_16_dezember_2008_stand_1_april_2013-1], auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf die §§ 37 und 62 Absatz 6 des Gesetzes über die Volksschulbildung vom 22. März 1999[^preamble-1],
+
+auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_16_dezember_2008_stand_1_april_2013-1]: SRL Nr. 400a
+[^preamble-1]: SRL Nr. [400a](https://srl.lu.ch/data/400a/de)
 
-## I. Schulorganisatorische Bestimmungen
+## 1 Schulorganisatorische Bestimmungen
 
-### § 1 <a id="art-1"></a>
-
-Schuljahr
+### § 1 Schuljahr <a id="art-1"></a>
 
 <sup>1</sup> Das Schuljahr beginnt am 1. August eines Kalenderjahres und endet am 31. Juli des folgenden Kalenderjahres.
 
-<sup>2</sup> Die Schulpflege entscheidet über den Zeitpunkt des Unterrichtsbeginns im Rahmen der kantonalen Vorgaben.[^art_1-1]
+<sup>2</sup> Die Schulpflege entscheidet über den Zeitpunkt des Unterrichtsbeginns im Rahmen der kantonalen Vorgaben.
 
-[^art_1-1]: Fassung gemäss Änderung vom 29. September 2009, in Kraft seit dem 1. Januar 2010 (G 2009 283).
+### § 2 Ferien und schulfreie Tage <a id="art-2"></a>
 
-### § 2[^art_2-1] <a id="art-2"></a>
+<sup>1</sup> Pro Schuljahr haben die Lernenden insgesamt 14 Wochen Ferien.
 
-2
+<sup>2</sup> Die Ferien dauern im Herbst zwei oder drei Wochen, an Weihnachten zwei Wochen, in der Fasnachtszeit zwei Wochen nacheinander oder aufgeteilt in eine Woche Fasnachtsferien und eine Woche Sportferien, im Frühjahr zwei Wochen und im Sommer fünf oder sechs Wochen.
 
 <sup>3</sup> Das Bildungs- und Kulturdepartement legt den Ferienplan mit den für alle Gemeinden verbindlichen Weihnachts- und Frühjahrsferien fest und bestimmt für die variablen Ferien im Herbst, in der Fasnachtszeit und im Sommer die Eckdaten. Die Schulpflege legt auf Antrag der Schulleitung die variablen Ferien fest.
 
@@ -45,11 +47,7 @@ Schuljahr
 
 <sup>5</sup> Die Schulpflege kann Lernenden erlauben, dem Unterricht während höchstens vier Halbtagen pro Schuljahr ohne Vorliegen von Dispensationsgründen fernzubleiben (Jokertage).
 
-[^art_2-1]: Fassung gemäss Änderung vom 29. September 2009, in Kraft seit dem 1. Januar 2010 (G 2009 283).
-
-### Unterrichtszeiten
-
-#### § 3 <a id="art-3"></a>
+### § 3 Unterrichtszeiten <a id="art-3"></a>
 
 <sup>1</sup> Die Schulpflege legt im Rahmen der kantonalen Vorgaben die wöchentlichen Schulhalbtage, die schulfreien Halbtage und allfällige Blockzeiten fest.
 
@@ -57,13 +55,9 @@ Schuljahr
 
 <sup>3</sup> Die Unterrichtszeit pro Lektion beträgt 45 Minuten. Zwischen zwei Lektionen ist eine Pause von fünf Minuten einzusetzen. Pausen dürfen nicht an die Lektionsdauer angerechnet werden.
 
-<sup>4</sup> Der Unterricht im Kindergarten und in der Primarschule findet am Vormittag in Blockzeiten statt.[^art_3-1]
+<sup>4</sup> Der Unterricht im Kindergarten und in der Primarschule findet am Vormittag in Blockzeiten statt.
 
-[^art_3-1]: Eingefügt durch Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 162).
-
-### Kindergarten
-
-#### § 3a[^art_3a-1] <a id="art-3a"></a>
+### § 3a Kindergarten <a id="art-3a"></a>
 
 <sup>1</sup> Der Kindergarten dauert zwei Jahre, wovon ein Jahr obligatorisch und das zweite Jahr freiwillig besucht wird.
 
@@ -71,17 +65,17 @@ Schuljahr
 
 <sup>3</sup> Der Eintritt in den Kindergarten ist halbjährlich möglich.
 
-[^art_3a-1]: Eingefügt durch Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 162).
+### § 3b Basisstufe <a id="art-3b"></a>
 
-### 3
+<sup>1</sup> Die Basisstufe umfasst den Kindergarten und die ersten beiden Jahre der Primarschule.
 
-#### § 3b[^art_3b-1] <a id="art-3b"></a>
+<sup>2</sup> Sie dauert in der Regel vier Jahre. Je nach individueller Entwicklung des oder der Lernenden kann die Dauer drei bis fünf Jahre betragen.
 
-[^art_3b-1]: Eingefügt durch Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 162).
+<sup>3</sup> Der Unterricht in der Basisstufe findet mindestens an fünf Vormittagen statt.
 
-### Gliederung und Modelle der Sekundarschule
+<sup>4</sup> Der Eintritt in die Basisstufe ist halbjährlich möglich.
 
-#### § 3c[^art_3c-1] <a id="art-3c"></a>
+### § 3c Gliederung und Modelle der Sekundarschule <a id="art-3c"></a>
 
 <sup>1</sup> Die Sekundarschule gliedert sich in die Niveaus A (höhere Anforderungen), B (erweiterte Anforderungen), C (grundlegende Anforderungen) und D (grundlegende Anforderungen mit individuellen Lernzielen).
 
@@ -93,27 +87,19 @@ Schuljahr
 
 <sup>5</sup> Beim integrierten Modell werden die Stammklassen niveauübergreifend geführt.
 
-<sup>6</sup> Die Lernenden des Niveaus D werden gemäss den Bestimmungen der Verordnung über die Förderangebote vom 12. April 2011[^art_3c-2] integrativ im Niveau C unterrichtet.
+<sup>6</sup> Die Lernenden des Niveaus D werden gemäss den Bestimmungen der Verordnung über die Förderangebote vom 12. April 2011[^art_3c-1] integrativ im Niveau C unterrichtet.
 
-[^art_3c-1]: Eingefügt durch Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 162).
-[^art_3c-2]: SRL Nr. 406 (G 2011 135)
+[^art_3c-1]: SRL Nr. [406](https://srl.lu.ch/data/406/de) (G 2011 135)
 
-### Organisation der Niveaufächer in der Sekundarschule
-
-#### § 3d[^art_3d-1] <a id="art-3d"></a>
+### § 3d Organisation der Niveaufächer in der Sekundarschule <a id="art-3d"></a>
 
 <sup>1</sup> Die Niveaufächer werden in Jahrgangsgruppen geführt.
 
-<sup>2</sup> Bei weniger als 6 Lernenden im Niveau A oder im Niveau B können die beiden Niveaus binnendifferenziert gemeinsam unterrichtet oder es kann die Lektionenzahl in den Niveaugruppen reduziert werden.[^art_3d-2]
+<sup>2</sup> Bei weniger als 6 Lernenden im Niveau A oder im Niveau B können die beiden Niveaus binnendifferenziert gemeinsam unterrichtet oder es kann die Lektionenzahl in den Niveaugruppen reduziert werden.
 
 <sup>3</sup> Deutsch kann auch bei mehr als 6 Lernenden binnendifferenziert unterrichtet werden.
 
-[^art_3d-1]: Eingefügt durch Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 162).
-[^art_3d-2]: Fassung gemäss Änderung vom 5. März 2013, in Kraft seit dem 1. April 2013 (G 2013 59).
-
-### Mindestgrössen für die Modellwahl der Sekundarschule
-
-#### § 3e[^art_3e-1] <a id="art-3e"></a>
+### § 3e Mindestgrössen für die Modellwahl der Sekundarschule <a id="art-3e"></a>
 
 <sup>1</sup> Für die Führung des getrennten Modells werden in der Sekundarschule mindestens 70 Lernende pro Jahrgang benötigt.
 
@@ -121,31 +107,23 @@ Schuljahr
 
 <sup>3</sup> Für die Führung des integrierten Modells werden in der Sekundarschule mindestens 15 Lernende pro Jahrgang benötigt.
 
-[^art_3e-1]: Eingefügt durch Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 162).
+### § 4 Schulkreise <a id="art-4"></a>
 
-#### § 4 <a id="art-4"></a>
+<sup>1</sup> Der Gemeinderat legt auf Antrag der Schulpflege die Schulkreise für die Kindergartenstufe und die Primarstufe fest.
 
-4
+### § 5 Wohnort <a id="art-5"></a>
 
-### Wohnort
+<sup>1</sup> Als Wohnort im Sinn des Gesetzes über die Volksschulbildung vom 22. März 1999[^art_5-1] gilt der Aufenthaltsort der Lernenden.
 
-#### § 5 <a id="art-5"></a>
+[^art_5-1]: SRL Nr. [400a](https://srl.lu.ch/data/400a/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-Als Wohnort im Sinn des Gesetzes über die Volksschulbildung vom 22. März 1999[^art_5-1] gilt der Aufenthaltsort der Lernenden.
-
-[^art_5-1]: SRL Nr. 400a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-### Eröffnung und Schliessung von Klassen und Zuteilung der Lernenden
-
-#### § 6 <a id="art-6"></a>
+### § 6 Eröffnung und Schliessung von Klassen und Zuteilung der Lernenden <a id="art-6"></a>
 
 <sup>1</sup> Die Schulpflege eröffnet und schliesst Klassen im Rahmen der kantonalen Vorgaben und des vom Gemeinderat genehmigten Leistungsauftrages.
 
 <sup>2</sup> Die Schulleitung teilt die Lernenden den Klassen und den Klassen die Klassen- und Fachlehrpersonen zu.
 
-### Schulpflicht fremdsprachiger Lernender
-
-#### § 6a[^art_6a-1] <a id="art-6a"></a>
+### § 6a Schulpflicht fremdsprachiger Lernender <a id="art-6a"></a>
 
 <sup>1</sup> In den Kanton Luzern einreisende und sich hier aufhaltende Kinder und Jugendliche sind schulpflichtig, wenn sie zum Zeitpunkt der Einreise das 15. Altersjahr noch nicht vollendet haben. Sie werden grundsätzlich in die dem Jahrgang entsprechende Klasse aufgenommen.
 
@@ -155,28 +133,31 @@ Als Wohnort im Sinn des Gesetzes über die Volksschulbildung vom 22. März 1999[
 
 <sup>4</sup> Kinder von Asylsuchenden werden bei längerem Aufenthalt in Durchgangsheimen in eine Regelklasse aufgenommen.
 
-[^art_6a-1]: Eingefügt durch Änderung vom 12. April 2011, in Kraft seit dem 1. August 2011 (G 2011 135).
+### § 7 Klassengrössen <a id="art-7"></a>
 
-### 5
+<sup>1</sup> Die Klassengrössen betragen
 
-#### § 7[^art_7-1] <a id="art-7"></a>
+- a. für Kindergartenklassen mindestens 12 und höchstens 22 Lernende,
+- b. für Basisstufenklassen mindestens 16 und höchstens 24 Lernende,
+- c. für Klassen der Primarschule mindestens 15 und höchstens 22 Lernende,
+- d. für Klassen der Niveaus A und B der Sekundarschule mindestens 15 und höchstens 24 Lernende,
+- e. für Klassen des Niveaus C der Sekundarschule mindestens 12 und höchstens 20 Lernende,
+- f. für Stammklassen im integrierten Modell mindestens 15 und höchstens 22 Lernende,
+- g. in den Fächern Technisches Gestalten und Hauswirtschaft mindestens 8 und höchstens 16 Lernende, für Klassen des Niveaus C mindestens 6 und höchstens 12 Lernende.
 
-<sup>2</sup> Bei integrativer Sonderschulung von behinderten Kindern gilt der Maximalbestand gemäss Verordnung über die Sonderschulung vom 11. Dezember 2007[^art_7-2].
+<sup>2</sup> Bei integrativer Sonderschulung von behinderten Kindern gilt der Maximalbestand gemäss Verordnung über die Sonderschulung vom 11. Dezember 2007[^art_7-1].
 
-<sup>3</sup> 3. bis 6. Klassen der Primarschule mit 20 und mehr Lernenden erhalten eine zusätzliche Lektion für den Fremdsprachenunterricht.
+<sup>3</sup> 3\. bis 6. Klassen der Primarschule mit 20 und mehr Lernenden erhalten eine zusätzliche Lektion für den Fremdsprachenunterricht.
 
 <sup>4</sup> Die Zahl der fremdsprachigen Lernenden mit keinen oder ungenügenden Kenntnissen der deutschen Sprache ist bei der Klassenbildung angemessen zu berücksichtigen.
 
 <sup>5</sup> Die Dienststelle Volksschulbildung kann Ausnahmen von den Höchst- und Mindestbeständen bewilligen.
 
-[^art_7-1]: Fassung gemäss Änderung vom 12. April 2011, in Kraft seit dem 1. August 2011 (G 2011 135).
-[^art_7-2]: SRL Nr. 409
+[^art_7-1]: SRL Nr. [409](https://srl.lu.ch/data/409/de)
 
-## II. Betriebliche Bestimmungen
+## 2 Betriebliche Bestimmungen
 
-### § 8 <a id="art-8"></a>
-
-Lehrmittel und Schulmaterial
+### § 8 Lehrmittel und Schulmaterial <a id="art-8"></a>
 
 <sup>1</sup> Lehrmittel und allgemeines Schulmaterial, die zum Erreichen der Lernziele im Rahmen der Volksschule notwendig sind, sind unentgeltlich.
 
@@ -188,33 +169,28 @@ Lehrmittel und Schulmaterial
 
 <sup>5</sup> Für die Verpflegung der Lernenden im Hauswirtschaftsunterricht sowie für die Herstellung von Gegenständen im Technischen Gestalten kann von den Erziehungsberechtigen ein angemessener Beitrag verlangt werden.
 
-### § 8a[^art_8a-1] <a id="art-8a"></a>
+### § 8a Kantonale Lehrmittelkommission <a id="art-8a"></a>
 
-6
+<sup>1</sup> Die Kantonale Lehrmittelkommission umfasst sieben bis neun Mitglieder, die durch den Regierungsrat gewählt werden.
 
-<sup>2</sup> Sie plant und koordiniert die gesamte Lehrmittelbeschaffung für die Volksschule und hat insbesondere folgende Aufgaben: – Beurteilung von neuen Lehrmitteln, – Planung der Einführung neuer Lehrmittel.
+<sup>2</sup> Sie plant und koordiniert die gesamte Lehrmittelbeschaffung für die Volksschule und hat insbesondere folgende Aufgaben:
 
-[^art_8a-1]: Eingefügt durch Änderung vom 29. November 2011, in Kraft seit dem 1. August 2012 (G 2011 369).
+- a. Beurteilung von neuen Lehrmitteln,
+- b. Planung der Einführung neuer Lehrmittel.
 
-### Hausaufgaben
-
-#### § 9 <a id="art-9"></a>
+### § 9 Hausaufgaben <a id="art-9"></a>
 
 <sup>1</sup> Die Hausaufgaben müssen von den Lernenden selbständig erledigt werden können.
 
 <sup>2</sup> Umfang, Inhalt, Schwierigkeit und Häufigkeit müssen den Leistungsmöglichkeiten der Lernenden angepasst sein.
 
-### Dispensationen vom Unterricht
-
-#### § 10 <a id="art-10"></a>
+### § 10 Dispensationen vom Unterricht <a id="art-10"></a>
 
 <sup>1</sup> Lernende können auf begründetes Gesuch der Erziehungsberechtigten hin vom Unterricht ganz oder teilweise dispensiert werden.
 
 <sup>2</sup> Für Dispensationen vom Unterricht ist bis zu drei Tagen die Klassenlehrperson, für längere Dispensationen sowie für generelle Dispensationen von einzelnen Fächern die Schulleitung zuständig. Die Schulpflege erlässt Richtlinien.
 
-### Abwesenheiten vom Unterricht
-
-#### § 11 <a id="art-11"></a>
+### § 11 Abwesenheiten vom Unterricht <a id="art-11"></a>
 
 <sup>1</sup> Unvorhersehbare unvermeidliche Abwesenheiten sind der zuständigen Lehrperson von den Erziehungsberechtigten unter Angabe des Grundes zu melden.
 
@@ -222,15 +198,15 @@ Lehrmittel und Schulmaterial
 
 <sup>3</sup> Abwesenheiten, die nicht innert vier Tagen seit Beginn begründet werden oder deren Begründung den Anforderungen der Absätze 1 und 2 nicht genügt, gelten als unentschuldigtes Schulversäumnis.
 
-### 7
+### § 12 Sicherheit <a id="art-12"></a>
 
-#### § 12 <a id="art-12"></a>
+<sup>1</sup> Die Schulleitung ist während der Unterrichtszeit für die betriebliche Sicherheit innerhalb der Schulanlage verantwortlich.
+
+<sup>2</sup> Schwimmen und Baden im schulischen Rahmen, insbesondere während des Schwimmunterrichts, auf Schulreisen, Ausflügen und Anlässen jeder Art, müssen von mindestens einer erwachsenen Person überwacht werden, die über ein Brevet im Rettungsschwimmen der Schweizerischen Lebensrettungs-Gesellschaft (SLRG) verfügt, dessen letzte Erneuerung im Rahmen eines Weiterbildungskurses nicht mehr als vier Jahre zurückliegt.
 
 <sup>3</sup> Die Schulpflege ordnet auf Antrag der Schulleitung ausserordentliche organisatorische Sicherheitsmassnahmen an.
 
-#### § 13 <a id="art-13"></a>
-
-Schulweg und Schultransporte
+### § 13 Schulweg und Schultransporte <a id="art-13"></a>
 
 <sup>1</sup> Für die Lernenden auf dem Schulweg sind die Erziehungsberechtigten verantwortlich. Vorbehalten bleibt der von der Gemeinde organisierte Schultransport.
 
@@ -238,95 +214,89 @@ Schulweg und Schultransporte
 
 <sup>3</sup> Die Gemeinden sorgen in ihrem Zuständigkeitsbereich für eine angemessene Verkehrssicherheit auf den regelmässig begangenen Schulwegen.
 
-#### § 14 <a id="art-14"></a>
-
-Schul- und familienergänzende Tagesstrukturen
+### § 14 Schul- und familienergänzende Tagesstrukturen <a id="art-14"></a>
 
 <sup>1</sup> Schul- und familienergänzende Tagesstrukturen sind Angebote, welche die Betreuung der Lernenden während der Schulzeiten ab dem Eintritt in die Volksschule als Ergänzung zum Unterricht und zur Betreuung durch die Familien sicherstellen.
 
 <sup>2</sup> Sie umfassen folgende Betreuungselemente:
 
-| – | Betreuungselement I: | Ankunftszeit vor dem Unterricht am Morgen (ab 7.00 |
-|---|---|---|
-
-Uhr),
-
-| – | Betreuungselement II: | Mittagsverpflegung, Ruhezeit/Bewegungszeit, |
-|---|---|---|
-| – | Betreuungselement III: | 13.30–15.30 Uhr (inkl. Unterstützung bei den Hausauf- |
-
-gaben),
-
-| – | Betreuungselement IV: | 15.30–18.00 Uhr (inkl. Unterstützung bei den Hausauf- |
-|---|---|---|
-
-gaben). Die Zeiten der vier Betreuungselemente können von den Gemeinden an die Stundenpläne ihrer Schulen angepasst werden.
+- a. Betreuungselement I: Ankunftszeit vor dem Unterricht am Morgen (ab 7.00 Uhr),
+- b. Betreuungselement II: Mittagsverpflegung, Ruhezeit/Bewegungszeit,
+- c. Betreuungselement III: 13.30–15.30 Uhr (inkl. Unterstützung bei den Hausaufgaben),
+- d. Betreuungselement IV: 15.30–18.00 Uhr (inkl. Unterstützung bei den Hausaufgaben).
 
 <sup>3</sup> Die Gemeinden erheben den Bedarf an schul- und familienergänzenden Tagesstrukturen einmal pro Jahr und stellen gestützt auf die Bedarfserhebung entsprechende Angebote zur Verfügung.
 
 <sup>4</sup> Die Gemeinden können die Angebote selbst oder mit anderen Gemeinden erbringen oder durch Private erbringen lassen.
 
-## III. Private Anbieterinnen
+## 3 Private Anbieterinnen
 
-### § 15 <a id="art-15"></a>
+### § 15 Bewilligung <a id="art-15"></a>
 
-8
+<sup>1</sup> Die Erteilung von Privatunterricht oder die Errichtung von Privatschulen wird vom Bildungs- und Kulturdepartement bewilligt.
 
-<sup>2</sup> Für die Erteilung einer Bewilligung gemäss Absatz 1 wird vorausgesetzt, dass a. die Trägerschaft der Privatschule oder die Privatunterricht erteilende Person die für die Ausübung dieser öffentlichen Aufgabe notwendige Vertrauenswürdigkeit besitzt, b. die Privatunterricht erteilende Person oder die an der Privatschule unterrichtenden Lehrpersonen eine gleichwertige pädagogische Ausbildung vorweisen können wie die der öffentlichen Schulen und c. der Lehrplan den kantonalen Vorschriften entspricht.
+<sup>2</sup> Für die Erteilung einer Bewilligung gemäss Absatz 1 wird vorausgesetzt, dass
+
+- a. die Trägerschaft der Privatschule oder die Privatunterricht erteilende Person die für die Ausübung dieser öffentlichen Aufgabe notwendige Vertrauenswürdigkeit besitzt,
+- b. die Privatunterricht erteilende Person oder die an der Privatschule unterrichtenden Lehrpersonen eine gleichwertige pädagogische Ausbildung vorweisen können wie die der öffentlichen Schulen und
+- c. der Lehrplan den kantonalen Vorschriften entspricht.
 
 <sup>3</sup> Eine Privatunterricht erteilende Person darf nicht mehr als vier Lernende unterrichten.
 
 <sup>4</sup> Die Dienststelle Volksschulbildung prüft, ob das für die öffentlichen Schulen vorgeschriebene Lernziel durch den Unterricht der privaten Anbieterinnen und Anbieter erreicht wird. Bei ungenügendem Unterricht wird die Bewilligung entzogen und die Einweisung der Lernenden in eine öffentliche Schule verfügt.
 
-### § 16 <a id="art-16"></a>
+### § 16 Leistungen der öffentlichen Volksschulen <a id="art-16"></a>
 
-Leistungen der öffentlichen Volksschulen Lernende, die eine Privatschule besuchen oder privat unterrichtet werden, haben an ihrem Wohnort Anspruch auf die Leistungen der Schuldienste, einschliesslich der dafür notwendigen Abklärungen.
+<sup>1</sup> Lernende, die eine Privatschule besuchen oder privat unterrichtet werden, haben an ihrem Wohnort Anspruch auf die Leistungen der Schuldienste, einschliesslich der dafür notwendigen Abklärungen.
 
-## IV. Disziplinar- und Strafordnung
+## 4 Disziplinar- und Strafordnung
 
-### § 17 <a id="art-17"></a>
+### § 17 Disziplinartatbestand <a id="art-17"></a>
 
-Disziplinartatbestand Gegen Lernende können Disziplinarmassnahmen verfügt werden, wenn sie den Schulbetrieb stören, mutwillig Sacheigentum der Schule zerstören oder beschädigen, gegen die Schul- oder Hausordnung und ähnliche Bestimmungen oder gegen Anordnungen der zuständigen Organe, Lehrpersonen oder Fachpersonen der Schuldienste verstossen.
+<sup>1</sup> Gegen Lernende können Disziplinarmassnahmen verfügt werden, wenn sie den Schulbetrieb stören, mutwillig Sacheigentum der Schule zerstören oder beschädigen, gegen die Schul- oder Hausordnung und ähnliche Bestimmungen oder gegen Anordnungen der zuständigen Organe, Lehrpersonen oder Fachpersonen der Schuldienste verstossen.
 
-### 9
+### § 18 Disziplinarmassnahmen <a id="art-18"></a>
 
-#### § 18 <a id="art-18"></a>
+<sup>1</sup> Es können folgende Disziplinarmassnahmen verfügt werden:
+
+- a. Verwarnung,
+- b. kurze Wegweisung vom Unterricht innerhalb des Schulhauses,
+- c. zusätzliche Hausaufgaben,
+- d. zusätzliche Arbeit (z.B. im Sozialbereich) in der schulfreien Zeit,
+- e. schriftlicher Verweis,
+- f. Versetzung in eine andere Klasse,
+- g. Unterrichtsausschluss bis höchstens vier Schulwochen pro Schuljahr bei gleichzeitiger Beschäftigung (Time-out),
+- h. auf mehrere Tage oder Wochen befristeter vollständiger oder teilweiser Schulausschluss.
 
 <sup>2</sup> Beim Time-out sorgt die Schule für eine angemessene Betreuung und Beschäftigung der Lernenden. Die Dienststelle Volksschulbildung erlässt Weisungen.
 
-<sup>3</sup> Der Schulausschluss dauert in der Regel höchstens sechs Schulwochen pro Schuljahr. Über einen vollständigen Ausschluss von mehr als zwei Wochen wird die zuständige Kindes- und Erwachsenenschutzbehörde informiert.[^art_18-1]
+<sup>3</sup> Der Schulausschluss dauert in der Regel höchstens sechs Schulwochen pro Schuljahr. Über einen vollständigen Ausschluss von mehr als zwei Wochen wird die zuständige Kindes- und Erwachsenenschutzbehörde informiert.
 
 <sup>4</sup> Der oder dem betroffenen Lernenden ist vor Anordnung einer Disziplinarmassnahme das rechtliche Gehör zu gewähren. Bei Disziplinarmassnahmen gemäss Absatz 1 d–h sind die Erziehungsberechtigten ebenfalls anzuhören.
 
 <sup>5</sup> Ist ein sofortiger Schulausschluss angezeigt, kann von einer vorgängigen Anhörung abgesehen werden. Die Anhörung ist so bald als möglich nachzuholen.
 
-[^art_18-1]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 353).
-
-### Zuständigkeit und Verfahren
-
-#### § 19 <a id="art-19"></a>
+### § 19 Zuständigkeit und Verfahren <a id="art-19"></a>
 
 <sup>1</sup> Die Lehrpersonen und die Fachpersonen der Schuldienste sind befugt, Verwarnungen zu erteilen, Lernende kurz vom Unterricht wegzuweisen, zusätzliche Hausaufgaben oder zusätzliche Arbeiten in der schulfreien Zeit sowie schriftliche Verweise zu verfügen.
 
 <sup>2</sup> Der Schulleitung stehen alle Disziplinarkompetenzen zu.
 
-### Einzug von Gegenständen
-
-#### § 20 <a id="art-20"></a>
+### § 20 Einzug von Gegenständen <a id="art-20"></a>
 
 <sup>1</sup> Die Lehrpersonen, die Fachpersonen der Schuldienste und die Schulleitung können Gegenstände einziehen, welche die körperliche, seelische oder geistige Gesundheit der Lernenden gefährden, den Schulbetrieb stören, gegen die Schul- oder Hausordnung verstossen oder als gefährlich eingestuft werden müssen.
 
 <sup>2</sup> Eingezogene Gegenstände sind zur Rückgabe an die Erziehungsberechtigten bereitzuhalten.
 
-#### § 21 <a id="art-21"></a>
+### § 21 Straftatbestände <a id="art-21"></a>
 
-10
+<sup>1</sup> Erziehungsberechtigte, die für unentschuldigte Schulversäumnisse von Lernenden verantwortlich sind oder die nicht an angeordneten Gesprächen teilnehmen, können von der Schulleitung mit einer Ordnungsbusse bis zu 1500 Franken gebüsst werden. Im Wiederholungsfall können die verantwortlichen Erziehungsberechtigten, sofern sie von der Schulleitung bereits mit einer Ordnungsbusse bestraft worden sind, von der Schulpflege mit einer Busse bis zu 3000 Franken bestraft werden.
 
-## V. Lehrpersonen
+<sup>2</sup> Die Trägerschaft oder die Leitung von Privatschulen sowie Privatunterricht erteilende Personen, die gegen die in der Betriebsbewilligung enthaltenen Bedingungen verstossen oder Anordnungen der zuständigen Behörden nicht befolgen, können vom Bildungs- und Kulturdepartement mit einer Busse bis zu 3000 Franken bestraft werden.
 
-### § 22 <a id="art-22"></a>
+## 5 Lehrpersonen
 
-Ausbildung
+### § 22 Ausbildung <a id="art-22"></a>
 
 <sup>1</sup> Lehrpersonen verfügen in der Regel über eine stufen- und fachgemässe Ausbildung.
 
@@ -334,76 +304,68 @@ Ausbildung
 
 <sup>3</sup> Die Dienststelle Volksschulbildung kann die Unterrichtstätigkeit von Lehrpersonen ohne stufen- oder fachgemässe Ausbildung im Einzelfall befristen oder verbieten.
 
-### § 23 <a id="art-23"></a>
-
-Verbot der Unterrichtstätigkeit
+### § 23 Verbot der Unterrichtstätigkeit <a id="art-23"></a>
 
 <sup>1</sup> Lehrpersonen, welchen die menschlichen Eigenschaften zur Erfüllung des Bildungs- und Erziehungsauftrags der Volksschule fehlen, wird die Unterrichtstätigkeit an Schulen im Kanton Luzern verboten.
 
 <sup>2</sup> Das Bildungs- und Kulturdepartement entscheidet auf Antrag der Schulpflege oder von Amtes wegen.
 
-## VI. Qualitätsmanagement
+## 6 Qualitätsmanagement
 
-### § 23a[^art_23a-1] <a id="art-23a"></a>
-
-Elemente des Qualitätsmanagements
+### § 23a Elemente des Qualitätsmanagements <a id="art-23a"></a>
 
 <sup>1</sup> Das Qualitätskonzept umfasst die Elemente Qualitätsgruppen, Selbstbeurteilung, Beurteilungs- und Fördergespräch, interne Evaluation sowie Weiterbildung.
 
 <sup>2</sup> Die Dienststelle Volksschulbildung kann für die einzelnen Elemente Mindeststandards festlegen.
 
-[^art_23a-1]: Eingefügt durch Änderung vom 29. September 2009, in Kraft seit dem 1. Januar 2010 (G 2009 283).
+### § 24 Interne Evaluation <a id="art-24"></a>
 
-### 11
+<sup>1</sup> Die zuständige Schulleitung führt die interne Evaluation im Rahmen der von der Schulpflege genehmigten mehrjährigen Planung durch.
 
-#### § 24 <a id="art-24"></a>
+<sup>2</sup> Sie berücksichtigt dabei die verschiedenen Bereiche der Schule und bezieht sowohl die an der Schule beteiligten als auch aussenstehende Personen mit ein.
 
-#### § 25 <a id="art-25"></a>
+<sup>3</sup> Die Ergebnisse der internen Evaluation werden zusammen mit einem daraus abgeleiteten Massnahmenplan in einem Bericht an die Schulpflege festgehalten.
 
-Externe Evaluation
+### § 25 Externe Evaluation <a id="art-25"></a>
 
-<sup>1</sup> Die Dienststelle Volksschulbildung führt alle fünf Jahre eine externe Evaluation der einzelnen Schule nach einem von ihr festgelegten Ablauf- und Zeitplan durch.[^art_25-1]
+<sup>1</sup> Die Dienststelle Volksschulbildung führt alle fünf Jahre eine externe Evaluation der einzelnen Schule nach einem von ihr festgelegten Ablauf- und Zeitplan durch.
 
 <sup>2</sup> Die Schulleitung stellt der Dienststelle Volksschulbildung die erforderlichen Unterlagen zur Verfügung und trifft schulintern die nötigen Vorbereitungen für die Durchführung der externen Evaluation.
 
-<sup>3</sup> Die Dienststelle Volksschulbildung erstellt zuhanden der Schulleitung und der Schulpflege einen Bericht über die Evaluationsergebnisse. Der Bericht ist zu veröffentlichen. Die Dienststelle entscheidet über den Inhalt und die Form der Veröffentlichung.[^art_25-2]
+<sup>3</sup> Die Dienststelle Volksschulbildung erstellt zuhanden der Schulleitung und der Schulpflege einen Bericht über die Evaluationsergebnisse. Der Bericht ist zu veröffentlichen. Die Dienststelle entscheidet über den Inhalt und die Form der Veröffentlichung.
 
 <sup>4</sup> Gestützt auf die Evaluationsergebnisse erstellt die Schulleitung in Absprache mit der Schulpflege einen Massnahmenplan, der von der Dienststelle Volksschulbildung zu genehmigen ist.
 
-[^art_25-1]: Fassung gemäss Änderung vom 5. März 2013, in Kraft seit dem 1. April 2013 (G 2013 59).
-[^art_25-2]: Fassung gemäss Änderung vom 5. März 2013, in Kraft seit dem 1. April 2013 (G 2013 59).
+## 7 Finanzielles
 
-## VII. Finanzielles
-
-### § 26[^art_26-1] <a id="art-26"></a>
-
-Berechnungsgrundlagen der Kantonsbeiträge
+### § 26 Berechnungsgrundlagen der Kantonsbeiträge <a id="art-26"></a>
 
 <sup>1</sup> Die Kantonsbeiträge werden gestützt auf die gesamten Betriebskosten der drei letzten verfügbaren Jahre von der Dienststelle Volksschulbildung jährlich neu berechnet.
 
 <sup>2</sup> Für die Berechnung der Kantonsbeiträge ist die Anzahl Lernender am 1. September des Vorjahres massgebend.
 
-[^art_26-1]: Fassung gemäss Änderung vom 5. März 2013, in Kraft seit dem 1. April 2013 (G 2013 59).
+### § 27 Kantonsbeiträge <a id="art-27"></a>
 
-### § 27 <a id="art-27"></a>
+<sup>1</sup> Die Kantonsbeiträge werden an die Wohnortsgemeinden der Lernenden, welche eine öffentliche Schule besuchen, ausgerichtet.
 
-12
+<sup>2</sup> Für Lernende, die auf das zweite Semester des Schuljahres in den Kindergarten oder die Basisstufe eintreten, wird den Wohnortsgemeinden die Hälfte des jährlichen Kantonsbeitrages ausgerichtet.
 
-### Beiträge an schul- und familienergänzende Tagesstrukturen
+<sup>3</sup> Die Beiträge werden monatlich ausgezahlt.
 
-### 1 Anteil 8 Anteile 5 Anteile 6 Anteile
-
-#### § 28 <a id="art-28"></a>
+### § 28 Beiträge an schul- und familienergänzende Tagesstrukturen <a id="art-28"></a>
 
 <sup>1</sup> Der Kanton leistet Beiträge an schul- und familienergänzende Tagesstrukturen in Form von Beiträgen an die zur Verfügung stehenden und durchschnittlich belegten Plätze (Stichtag 1. September), sofern die Vorgaben des Gesetzes über die Volksschulbildung und dieser Verordnung sowie die gemeinsam von der Dienststelle Volksschulbildung und dem Verband Luzerner Gemeinden erlassenen Richtlinien eingehalten werden.
 
-<sup>2</sup> Die Beiträge werden als Pauschalen geleistet. Die Pauschale für alle vier Betreuungselemente der schul- und familienergänzenden Tagesstrukturen umfasst 20 Anteile und wird wie folgt auf die einzelnen Elemente aufgeteilt: – Betreuungselement I: – Betreuungselement II: – Betreuungselement III: – Betreuungselement IV:
+<sup>2</sup> Die Beiträge werden als Pauschalen geleistet. Die Pauschale für alle vier Betreuungselemente der schul- und familienergänzenden Tagesstrukturen umfasst 20 Anteile und wird wie folgt auf die einzelnen Elemente aufgeteilt:
+
+- a. Betreuungselement I: · 1 Anteil
+- b. Betreuungselement II: · 8 Anteile
+- c. Betreuungselement III: · 5 Anteile
+- d. Betreuungselement IV: · 6 Anteile
 
 <sup>3</sup> Sofern Gemeinden schul- und familienergänzende Tagesstrukturen zusammen mit anderen Gemeinden anbieten, haben die Wohnortsgemeinden die Schulgeldkosten zu übernehmen.
 
-### Regionale Angebote
-
-#### § 29[^art_29-1] <a id="art-29"></a>
+### § 29 Regionale Angebote <a id="art-29"></a>
 
 <sup>1</sup> Die Dienststelle Volksschulbildung kann für die Führung von regionalen Angeboten Leistungsvereinbarungen abschliessen.
 
@@ -411,48 +373,50 @@ Berechnungsgrundlagen der Kantonsbeiträge
 
 <sup>3</sup> Die Wohnortsgemeinden übernehmen für ihre Lernenden die Schulgeldkosten, die nach Abzug des Kantonsbeitrags verbleiben.
 
-[^art_29-1]: Fassung gemäss Änderung vom 12. April 2011, in Kraft seit dem 1. August 2011 (G 2011 135).
+### § 30 Beiträge an private Anbieterinnen <a id="art-30"></a>
 
-### 13
+<sup>1</sup> Der Kanton kann Privatschulen auf Gesuch hin Beiträge ausrichten.
 
-#### § 30 <a id="art-30"></a>
+<sup>2</sup> Die jährlichen Kantonsbeiträge an Privatschulen betragen pro Lernende und Lernenden
 
-<sup>3</sup> Beiträge können gewährt werden, wenn die Privatschule a. einem öffentlichen Bedürfnis entspricht und die Volksschule entlastet, b. die in der Betriebsbewilligung aufgeführten Auflagen erfüllt, c. während mindestens vier Jahren nach Erteilung der Betriebsbewilligung erfolgreich tätig war.
+- a. der Kindergartenstufe höchstens 600 Franken,
+- b. der Primarstufe höchstens 800 Franken,
+- c. der Sekundarstufe I höchstens 1000 Franken.
 
-#### § 31 <a id="art-31"></a>
+<sup>3</sup> Beiträge können gewährt werden, wenn die Privatschule
 
-Spitalschulen Besuchen Lernende während eines längeren Spitalaufenthalts den Unterricht in einer Spitalschule, welche nicht als Sonderschule anerkannt ist, übernehmen der Kanton und die Wohnortsgemeinde die Kosten für den Unterricht gemäss der Kostenaufteilung für Regelklassen im Volksschulbereich.
+- a. einem öffentlichen Bedürfnis entspricht und die Volksschule entlastet,
+- b. die in der Betriebsbewilligung aufgeführten Auflagen erfüllt,
+- c. während mindestens vier Jahren nach Erteilung der Betriebsbewilligung erfolgreich tätig war.
 
-## VIII. Schlussbestimmungen
+### § 31 Spitalschulen <a id="art-31"></a>
 
-### § 32 <a id="art-32"></a>
+<sup>1</sup> Besuchen Lernende während eines Spitalaufenthalts den Unterricht in einer Spitalschule, übernehmen der Kanton und die Gesamtheit der Gemeinden die Kosten für den Unterricht gemäss den Bestimmungen zur Finanzierung der Sonderschulung.
 
-Rechtsmittel Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Volksschulbildung und des Gesetzes über die Verwaltungsrechtspflege[^art_32-1] schriftlich und begründet Beschwerde geführt werden.
+## 8 Schlussbestimmungen
 
-[^art_32-1]: SRL Nr. 40
+### § 32 Rechtsmittel <a id="art-32"></a>
 
-### § 33 <a id="art-33"></a>
+<sup>1</sup> Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Volksschulbildung und des Gesetzes über die Verwaltungsrechtspflege[^art_32-1] schriftlich und begründet Beschwerde geführt werden.
 
-Übergangsbestimmungen[^art_33-1]
+[^art_32-1]: SRL Nr. [40](https://srl.lu.ch/data/40/de)
+
+### § 33 Übergangsbestimmungen <a id="art-33"></a>
 
 <sup>1</sup> § 28 findet Anwendung, sobald die Gemeinden die schul- und familienergänzenden Tagesstrukturen gemäss den §§ 36 und 67 Absatz 4 des Volksschulbildungsgesetzes eingeführt haben.
 
-<sup>2</sup> Die Vorgaben gemäss den §§ 3c, 3d und 3e gelten ab Sekundarschuljahrgang 2012/2013.[^art_33-2]
+<sup>2</sup> Die Vorgaben gemäss den §§ 3c, 3d und 3e gelten ab Sekundarschuljahrgang 2012/2013.
 
-<sup>3</sup> Der halbjährliche Eintritt nach § 3a Absatz 3 ist möglich, sobald die Gemeinde den zweijährigen Kindergarten eingeführt hat.[^art_33-3]
+<sup>3</sup> Der halbjährliche Eintritt nach § 3a Absatz 3 ist möglich, sobald die Gemeinde den zweijährigen Kindergarten eingeführt hat.
 
-[^art_33-1]: Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 162).
-[^art_33-2]: Eingefügt durch Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 162).
-[^art_33-3]: Eingefügt durch Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 162).
+### § 34 Aufhebung eines Erlasses <a id="art-34"></a>
 
-### § 34 <a id="art-34"></a>
+<sup>1</sup> Die Verordnung zum Gesetz über die Volksschulbildung (Volksschulbildungsverordnung) vom 21. Dezember 1999[^art_34-1] wird aufgehoben.
 
-14
+[^art_34-1]: G 1999 369 (SRL Nr. 405)
 
-### § 35 <a id="art-35"></a>
+### § 35 Inkrafttreten <a id="art-35"></a>
 
-Inkrafttreten Die Verordnung tritt am 1. Januar 2009 in Kraft. Sie ist zu veröffentlichen.
+<sup>1</sup> Die Verordnung tritt am 1. Januar 2009 in Kraft. Sie ist zu veröffentlichen.
 
-Luzern, 16. Dezember 2008
-
-Im Namen des Regierungsrates Der Präsident: Markus Dürr Der Staatsschreiber: Markus Hodel
+G 2008 478
