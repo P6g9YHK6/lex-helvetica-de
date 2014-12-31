@@ -4,7 +4,7 @@ nr: "170"
 title: "Gesetz über die Organisation der Gerichte"
 short: "Gerichtsorganisationsgesetz, GOG"
 link: "https://bl.clex.ch/app/de/texts_of_law/170"
-version_date: "2014-04-01"
+version_date: "2015-01-01"
 type: "Gesetz"
 adopted: "2001-02-22"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gerichtsorganisationsgesetz, GOG)
 
-Vom 22.02.2001 (Stand 01.04.2014)
+Vom 22.02.2001 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -247,6 +247,8 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 <sup>1</sup> Das Zwangsmassnahmengericht besteht aus einem Präsidium.
 
 <sup>2</sup> Die Präsidien des Strafgerichts üben die Funktion des Zwangsmassnahmengerichts gemäss Art. 18 der Schweizerischen Strafprozessordnung[^art_21-1] im jährlichen Turnus aus. Diese Funktion wird als zur Aufgabe gehörend bezeichnet.
+
+<sup>3</sup> Die Präsidien sowie die Vizepräsidien des Strafgerichts können das Präsidium des Zwangsmassnahmengerichts vertreten.
 
 [^art_21-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
 
@@ -756,7 +758,7 @@ Fundstelle: GS 34.0161
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/4060)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4062)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -845,3 +847,5 @@ Fundstelle: GS 34.0161
 | 21.06.2012 | 01.01.2013 | § 47 Abs. 3 | eingefügt | GS 37.1049 |
 | 21.06.2012 | 01.01.2013 | Titel 3.9 | geändert | GS 37.1049 |
 | 21.06.2012 | 01.01.2013 | § 53a | eingefügt | GS 37.1049 |
+| 16.01.2014 | 01.01.2015 | § 21 Abs. 3 | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.045 |

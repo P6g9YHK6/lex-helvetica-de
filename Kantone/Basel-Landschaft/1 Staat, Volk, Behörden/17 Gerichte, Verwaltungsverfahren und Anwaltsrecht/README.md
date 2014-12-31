@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [170](170%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20Gerichte%20%28Gerichtsorganisationsgesetz%2C%20GOG%29.md) | Gesetz über die Organisation der Gerichte | Gerichtsorganisationsgesetz, GOG | 2006-08-01 | 2014-04-01 |
+| [170](170%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20Gerichte%20%28Gerichtsorganisationsgesetz%2C%20GOG%29.md) | Gesetz über die Organisation der Gerichte | Gerichtsorganisationsgesetz, GOG | 2006-08-01 | 2015-01-01 ([BL 2014.045](https://bl.clex.ch/api/de/change_documents/file_dictionaries/49/pdf_file)) |
 | [170.1](170.1%20Dekret%20zum%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20Gerichte%20%28Gerichtsorganisationsdekret%2C%20GOD%29.md) | Dekret zum Gesetz über die Organisation der Gerichte | Gerichtsorganisationsdekret, GOD | 2006-04-01 | 2014-04-01 |
 | [170.111](170.111%20Reglement%20%C3%BCber%20die%20Gerichtsverwaltung.md) | Reglement über die Gerichtsverwaltung |  | 2004-05-01 | 2014-07-01 |
 | [170.31](170.31%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Gerichte%20%28Geb%C3%BChrentarif%2C%20GebT%29.md) | Verordnung über die Gebühren der Gerichte | Gebührentarif, GebT | 2004-07-01 | 2012-11-01 |
