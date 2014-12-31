@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [415.111](415.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20gem%C3%A4ss%20Interkantonaler%20Fachschulvereinbarung%20anerkannten%E2%80%A6.md) | Ausführungsbestimmungen über die gemäss Interkantonaler Fachschulvereinbarung anerkannten Fachschulen |  | 2005-08-01 | 2007-08-01 ([OW OGS 2007, 018 - ABl 2007, 590](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/951/pdf_file)) |
 | [415.31](415.31%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung | Interkantonale Universitätsvereinbarung, IUV | 1999-01-01 | 2013-08-01 ([OW OGS 2013, 023 - ABl 2013, 698](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3866/pdf_file)) |
 | [415.32](415.32%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Heilp%C3%A4dagogik%20Z%C3%BCrich.md) | Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-02-07 | 2001-02-07 ([OW OGS 2001, 052 - ABl 2001, 864](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/367/pdf_file)) |
+| [415.34](415.34%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20schweizerischen%20Hochschulbereich%20%28Hochschulkonkordat%29.md) | Interkantonale Vereinbarung über den schweizerischen Hochschulbereich | Hochschulkonkordat | 2015-01-01 | 2015-01-01 ([OW OGS 2014, 044 - ABl 2014, 1863](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3939/pdf_file)) |
 | [415.41](415.41%20Interkantonale%20Fachhochschulvereinbarung%20%28FHV%29.md) | Interkantonale Fachhochschulvereinbarung | FHV | 2005-08-01 | 2005-08-01 ([OW OGS 2005, 046 - ABl 2005, 998](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/792/pdf_file)) |
 | [415.42](415.42%20Zentralschweizer%20Fachhochschul-Vereinbarung%20%28FHZ-Konkordat%29.md) | Zentralschweizer Fachhochschul-Vereinbarung | FHZ-Konkordat | 2001-01-01 | 2013-01-01 ([OW OGS 2012, 016 - ABl 2012, 469](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1237/pdf_file)) |
 | [415.421](415.421%20Zentralschweizer%20Fachhochschul-Verordnung%20%28ZFHVo%29.md) | Zentralschweizer Fachhochschul-Verordnung | ZFHVo | 2000-11-30 | 2013-01-01 ([OW OGS 2012, 085 - ABl 2012, 2209](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3842/pdf_file)) |
