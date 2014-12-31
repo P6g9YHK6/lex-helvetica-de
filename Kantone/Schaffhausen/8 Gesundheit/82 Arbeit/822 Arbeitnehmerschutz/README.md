@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [822.101](822.101%20Verordnung%20zum%20Arbeitsgesetz%20und%20zum%20Bundesgesetz%20%C3%BCber%20die%20Unfallversicherung.md) | Verordnung zum Arbeitsgesetz und zum Bundesgesetz über die Unfallversicherung | Arbeitsgesetz | 1987-01-01 | 2011-04-01 |
+| [822.101](822.101%20Verordnung%20zum%20Arbeitsgesetz%20und%20zum%20Bundesgesetz%20%C3%BCber%20die%20Unfallversicherung.md) | Verordnung zum Arbeitsgesetz und zum Bundesgesetz über die Unfallversicherung | Arbeitsgesetz | 1987-01-01 | 2015-01-01 |
 | [822.301](822.301%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Heimarbeit.md) | Verordnung zum Bundesgesetz über die Heimarbeit |  | 2000-01-01 | 2000-01-01 |
