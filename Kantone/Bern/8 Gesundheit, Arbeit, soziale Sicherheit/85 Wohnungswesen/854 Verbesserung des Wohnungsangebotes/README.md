@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [854.1](854.1%20Gesetz%20%C3%BCber%20die%20Verbesserung%20des%20Wohnungsangebotes.md) | Gesetz über die Verbesserung des Wohnungsangebotes |  | 2004-01-01 | 2012-01-01 |
 | [854.13](854.13%20Dekret%20%C3%BCber%20die%20Verbesserung%20der%20Wohnverh%C3%A4ltnisse%20in%20Berggebieten.md) | Dekret über die Verbesserung der Wohnverhältnisse in Berggebieten | Dekret II zum Gesetz über die Verbesserung des Wohnungsangebotes | 1998-01-01 | 1998-01-01 |
-| [854.15](854.15%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20des%20preisg%C3%BCnstigen%20Mietwohnungsangebots%20%28PMG%29.md) | Gesetz über die Förderung des preisgünstigen Mietwohnungsangebots | PMG | 2011-01-01 | 2011-01-01 |
 | [854.151](854.151%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20des%20preisg%C3%BCnstigen%20Mietwohnungsangebots%20%28PMV%29.md) | Verordnung über die Förderung des preisgünstigen Mietwohnungsangebots | PMV | 2003-05-01 | 2011-01-01 |
 | [854.17](854.17%20Dekret%20%C3%BCber%20die%20Wohnbau-%20und%20Eigentumsf%C3%B6rderung.md) | Dekret über die Wohnbau- und Eigentumsförderung | Dekret VI zum Gesetz über die Verbesserung des Wohnungsangebotes | 2004-01-01 | 2004-01-01 |
 | [854.171](854.171%20Verordnung%20%C3%BCber%20die%20Wohnbau-%20und%20Eigentumsf%C3%B6rderung.md) | Verordnung über die Wohnbau- und Eigentumsförderung |  | 2003-05-01 | 2003-05-01 |
