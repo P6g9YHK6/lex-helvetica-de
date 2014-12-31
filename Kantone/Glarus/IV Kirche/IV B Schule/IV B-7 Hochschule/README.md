@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
@@ -16,3 +16,4 @@
 |---|---|---|---|---|
 | [IV B/7/1](IV%20B-7-1%20Beschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Glarus%20zur%20Interkantonalen%20Universit%C3%A4tsvereinbarung.md) | Beschluss über den Beitritt des Kantons Glarus zur Interkantonalen Universitätsvereinbarung |  | 1998-05-03 | 1998-05-03 |
 | [IV B/7/2](IV%20B-7-2%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung | Interkantonale Universitätsvereinbarung, IUV | 1998-11-29 | 1999-01-01 |
+| [IV B/7/3](IV%20B-7-3%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20schweizerischen%20Hochschulbereich%20%28Hochschulkonkordat%29.md) | Interkantonale Vereinbarung über den schweizerischen Hochschulbereich | Hochschulkonkordat | 2015-01-01 | 2015-01-01 ([GL SBE 2019 35](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/372/pdf_file)) |
