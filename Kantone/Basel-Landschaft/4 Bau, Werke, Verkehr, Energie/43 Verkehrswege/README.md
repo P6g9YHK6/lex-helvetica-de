@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [430](430%20Strassengesetz.md) | Strassengesetz |  | 2003-05-19 | 2008-01-01 |
+| [430](430%20Strassengesetz.md) | Strassengesetz |  | 2003-05-19 | 2015-01-01 ([BL 2014.067](https://bl.clex.ch/api/de/change_documents/file_dictionaries/71/pdf_file)) |
 | [430.11](430.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20zum%20Strassengesetz.md) | Verordnung über die Gebühren zum Strassengesetz |  | 1997-07-22 | 2010-01-01 |
 | [435](435%20Verordnung%20%C3%BCber%20die%20Offenhaltung%20der%20Versorgungsrouten%20f%C3%BCr%20Ausnahmetransporte.md) | Verordnung über die Offenhaltung der Versorgungsrouten für Ausnahmetransporte |  | 1997-03-01 | 2008-01-01 |
 | [437](437%20Regierungsratsbeschluss%20betreffend%20Geb%C3%BChrenerhebung%20f%C3%BCr%20Sondertransporte.md) | Regierungsratsbeschluss betreffend Gebührenerhebung für Sondertransporte |  | 1976-07-01 | 1976-07-01 |
