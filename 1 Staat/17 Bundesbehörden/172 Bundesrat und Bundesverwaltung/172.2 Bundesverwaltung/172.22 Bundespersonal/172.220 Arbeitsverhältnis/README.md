@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
+![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
 
 ## Erlasse
 
@@ -28,7 +28,6 @@
 | [172.220.111.9](172.220.111.9%20Verordnung%20%C3%BCber%20das%20Personal%20f%C3%BCr%20die%20Friedensf%C3%B6rderung%2C%20die%20St%C3%A4rkung%20der%20Menschenrechte%E2%80%A6%20%28PVFMH%29.md) | Verordnung vom 2. Dezember 2005 über das Personal für die Friedensförderung, die Stärkung der Menschenrechte und die humanitäre Hilfe (PVFMH) | PVFMH | 2006-01-01 | 2013-07-01 ([AS 2013 1631](https://fedlex.data.admin.ch/eli/oc/2013/379)) |
 | [172.220.111.91](172.220.111.91%20Verordnung%20des%20VBS%20%C3%BCber%20das%20Personal%20f%C3%BCr%20die%20Friedensf%C3%B6rderung%2C%20die%20St%C3%A4rkung%E2%80%A6%20%28PVFMH-VBS%29.md) | Verordnung des VBS vom 25. August 2009 über das Personal für die Friedensförderung, die Stärkung der Menschenrechte und die humanitäre Hilfe (PVFMH-VBS) | PVFMH-VBS | 2009-10-01 | 2011-01-01 ([AS 2010 6099](https://fedlex.data.admin.ch/eli/oc/2010/871)) |
 | [172.220.113](172.220.113%20Verordnung%20des%20ETH-Rates%20%C3%BCber%20das%20Personal%20im%20Bereich%E2%80%A6%20%28Personalverordnung%20ETH-Bereich%2C%20PVO-ETH%29.md) | Verordnung des ETH-Rates vom 15. März 2001 über das Personal im Bereich der Eidgenössischen Technischen Hochschulen (Personalverordnung ETH-Bereich, PVO-ETH) | PVO-ETH | 2002-01-01 | 2014-01-01 ([AS 2014 409](https://fedlex.data.admin.ch/eli/oc/2014/67)) |
-| [172.220.113.11](172.220.113.11%20Verordnung%20%C3%BCber%20das%20wissenschaftliche%20Personal%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschule%20Z%C3%BCrich.md) | Verordnung vom 12. Dezember 2005 über das wissenschaftliche Personal der Eidgenössischen Technischen Hochschule Zürich |  | 2006-01-01 | 2014-01-01 ([AS 2014 161](https://fedlex.data.admin.ch/eli/oc/2014/22)) |
 | [172.220.113.40](172.220.113.40%20Verordnung%20des%20ETH-Rates%20%C3%BCber%20die%20Professorinnen%20und%20Professoren%E2%80%A6%20%28Professorenverordnung%20ETH%29.md) | Verordnung des ETH-Rates vom 18. September 2003 über die Professorinnen und Professoren der Eidgenössischen Technischen Hochschulen (Professorenverordnung ETH) |  | 2004-01-01 | 2014-01-01 ([AS 2014 409](https://fedlex.data.admin.ch/eli/oc/2014/67)) |
 | [172.220.113.41](172.220.113.41%20Verordnung%20%C3%BCber%20die%20parit%C3%A4tische%20%C3%9Cberpr%C3%BCfungskommission%20f%C3%BCr%20Funktionsbewertungen%20im%20ETH-Bereich.md) | Verordnung vom 11. April 2002 über die paritätische Überprüfungskommission für Funktionsbewertungen im ETH-Bereich |  | 2002-05-01 | 2002-05-01 ([AS 2002 1613](https://fedlex.data.admin.ch/eli/oc/2002/244)) |
 | [172.220.113.43](172.220.113.43%20Verordnung%20des%20ETH-Rates%20%C3%BCber%20den%20Ersatz%20von%20Auslagen%20im%20ETH-Bereich.md) | Verordnung des ETH-Rates vom 11. April 2002 über den Ersatz von Auslagen im ETH-Bereich |  | 2002-05-01 | 2010-01-01 ([AS 2010 3623](https://fedlex.data.admin.ch/eli/oc/2010/526)) |
