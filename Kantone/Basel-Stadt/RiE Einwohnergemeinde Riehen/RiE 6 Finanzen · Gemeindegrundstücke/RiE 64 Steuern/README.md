@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [RiE 640.100](RiE%20640.100%20Steuerordnung%20der%20Gemeinde%20Riehen.md) | Steuerordnung der Gemeinde Riehen |  | 2011-01-16 | 2014-01-01 |
+| [RiE 640.100](RiE%20640.100%20Steuerordnung%20der%20Gemeinde%20Riehen.md) | Steuerordnung der Gemeinde Riehen |  | 2011-01-16 | 2015-01-01 |
 | [RiE 640.110](RiE%20640.110%20Reglement%20zur%20Steuerordnung%20der%20Gemeinde%20Riehen%20%28Steuerreglement%29.md) | Reglement zur Steuerordnung der Gemeinde Riehen | Steuerreglement | 2008-03-30 | 2008-03-30 |
 | [RiE 640.200](RiE%20640.200%20Reglement%20betreffend%20R%C3%BCckerstattung%20der%20befristeten%20kantonalen%E2%80%A6%20%28Steuerr%C3%BCckerstattungsreglement%29.md) | Reglement betreffend Rückerstattung der befristeten kantonalen Kompensationszahlungen zur Milderung der steuerlichen Mehrbelastungen | Steuerrückerstattungsreglement | 2012-01-01 | 2012-01-01 |
