@@ -17,7 +17,7 @@
 | [381.51](381.51%20Regierungsratsbeschluss%20betreffend%20Sch%C3%BCrfkonzession.md) | Regierungsratsbeschluss betreffend Schürfkonzession |  | 1974-09-03 | 1974-09-03 |
 | [381.6](381.6%20Zusatz%20zum%20Konzessionsvertrag.md) | Zusatz zum Konzessionsvertrag |  | 1989-03-09 | 1989-03-09 |
 | [382](382%20Gesetz%20%C3%BCber%20das%20Salzregal.md) | Gesetz über das Salzregal |  | 1972-01-01 | 2007-01-01 |
-| [382.1](382.1%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20das%20Salzregal.md) | Vollziehungsverordnung zum Gesetz vom 7. Juni 1971 über das Salzregal |  | 1972-01-01 | 1972-01-01 |
+| [382.1](382.1%20Dekret%20zum%20Gesetz%20%C3%BCber%20das%20Salzregal.md) | Dekret zum Gesetz vom 7. Juni 1971 über das Salzregal |  | 1972-01-01 | 2015-01-01 ([BL 2014.048](https://bl.clex.ch/api/de/change_documents/file_dictionaries/52/pdf_file)) |
 | [382.11](382.11%20Regierungsratsbeschluss%20betreffend%20die%20Festsetzung%20der%20Salzverkaufspreise.md) | Regierungsratsbeschluss betreffend die Festsetzung der Salzverkaufspreise |  | 1973-05-15 | 1973-05-15 |
 | [382.2](382.2%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Salzverkauf%20in%20der%20Schweiz.md) | Interkantonale Vereinbarung über den Salzverkauf in der Schweiz |  | 1975-10-01 | 1975-10-01 |
 | [386.1](386.1%20Konzession%20zum%20Bau%20und%20Betrieb%20einer%20Eisenbahn%20von%20Liestal%20nach%20Waldenburg%20eventuell%20Langenbruck.md) | Konzession zum Bau und Betrieb einer Eisenbahn von Liestal nach Waldenburg eventuell Langenbruck |  | 1870-04-19 | 1870-04-19 |
