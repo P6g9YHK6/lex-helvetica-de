@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [643.21](643.21%20Verordnung%20%C3%BCber%20die%20Maturit%C3%A4tspr%C3%BCfungen.md) | Verordnung über die Maturitätsprüfungen |  | 2005-08-01 | 2014-08-01 |
 | [643.211](643.211%20Reglement%20%C3%BCber%20die%20Notengebung%20an%20den%20basellandschaftlichen%20Gymnasien.md) | Reglement über die Notengebung an den basellandschaftlichen Gymnasien |  | 2006-08-15 | 2014-08-01 |
 | [643.212](643.212%20Reglement%20%C3%BCber%20die%20Notengebung%20an%20den%20berufsbildenden%20Schulen%20des%20Kantons%20Basel-Landschaft.md) | Reglement über die Notengebung an den berufsbildenden Schulen des Kantons Basel-Landschaft |  | 2007-08-01 | 2007-08-01 |
+| [643.23](643.23%20Verordnung%20%C3%BCber%20die%20Berufsmaturit%C3%A4t%20des%20Kantons%20Basel-Landschaft%20%28Vo%20BM%29.md) | Verordnung über die Berufsmaturität des Kantons Basel-Landschaft | Vo BM | 2015-01-01 | 2015-01-01 ([BL 2015.015](https://bl.clex.ch/api/de/change_documents/file_dictionaries/157/pdf_file)) |
 | [643.24](643.24%20Zeugnis-%20und%20Promotionsordnung%20des%20Regionalen%20Gymnasiums%20Laufental-Thierstein.md) | Zeugnis- und Promotionsordnung des Regionalen Gymnasiums Laufental-Thierstein |  | 2000-08-14 | 2000-08-14 |
 | [643.31](643.31%20Verordnung%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20der%20Fachmittelschule%20an%20den%20Gymnasien.md) | Verordnung über die Abschlussprüfungen der Fachmittelschule an den Gymnasien |  | 2004-08-01 | 2013-08-01 |
 | [643.331](643.331%20Reglement%20%C3%BCber%20die%20interkantonalen%20und%20kantonalen%20Pr%C3%BCfungen%20an%20der%20DMS%202%20Muttenz.md) | Reglement über die interkantonalen und kantonalen Prüfungen an der DMS 2 Muttenz |  | 2002-08-01 | 2002-08-01 |
