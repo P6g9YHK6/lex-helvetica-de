@@ -4,7 +4,7 @@ nr: "400"
 title: "Raumplanungs- und Baugesetz"
 short: "RBG"
 link: "https://bl.clex.ch/app/de/texts_of_law/400"
-version_date: "2013-10-01"
+version_date: "2015-01-01"
 type: "Gesetz"
 adopted: "1998-01-08"
 in_force_since: "2006-09-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (RBG)
 
-Vom 08.01.1998 (Stand 01.10.2013)
+Vom 08.01.1998 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -244,13 +244,11 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Die Zonenpläne unterteilen das Gemeindegebiet in verschiedene Nutzungszonen und ordnen diesen die Lärmempfindlichkeitsstufen zu.
 
-<sup>3</sup> Die Zonenreglemente bestimmen Art und Mass der Nutzung, insbesondere die Bauweise, die Gebäudemasse (Gebäudelänge, Gebäudetiefe, Gebäudehöhe oder Geschosszahl), die maximal zulässige bauliche Nutzung sowie die Dachformen und ihre Ausgestaltung. Die maximal zulässige bauliche Nutzung wird mit der Bebauungs- und Nutzungsziffer, der Bebauungsziffer allein, der Nutzungsziffer allein, der Ausnützungsziffer nach ORL[^art_18-1] oder einem anderen System bestimmt.
+<sup>3</sup> Die Zonenreglemente bestimmen Art und Mass der Nutzung, insbesondere die Bauweise, die Gebäudemasse (Gebäudelänge, Gebäudetiefe, Gebäudehöhe oder Geschosszahl), die maximal zulässige, bauliche Nutzung sowie die Dachformen und ihre Ausgestaltung. Die maximal zulässige, bauliche Nutzung wird mit der Überbauungs-, Grünflächen- und / oder der Ausnützungsziffer bestimmt.
 
 <sup>4</sup> Die Zonenreglemente können im Interesse eines harmonischen Strassen-, Orts- und Landschaftsbildes Vorschriften über die Gestaltung, die Baumaterialien und Farbgebung der Bauten und Anlagen sowie über die Bepflanzung, den ökologischen Ausgleich und den Biotopverbund enthalten.
 
 <sup>5</sup> Die Zonenvorschriften sind für jedermann verbindlich.
-
-[^art_18-1]: Richtlinie des Instituts für Orts-, Regional- und Landesplanung der ETH Zürich.
 
 ###### § 19 Nutzungszonen <a id="art-19"></a>
 
@@ -529,7 +527,7 @@ beschliesst:[^preamble-2]
 
 ###### § 50 Ausnahmeüberbauung nach einheitlichem Plan <a id="art-50"></a>
 
-<sup>1</sup> Die Zonenvorschriften können vorsehen, dass der Gemeinderat bei Überbauungen nach einheitlichem Plan im Baubewilligungsverfahren Ausnahmen, unter anderem von den Bebauungs- und Nutzungsziffern, der Gebäudelänge und der Gebäudehöhe im Sinne der verdichteten Bauweise gestatten kann, sofern eine hohe Wohnqualität und gute Einfügung in die landschaftliche und bauliche Umgebung gewährleistet sind.
+<sup>1</sup> Die Zonenvorschriften können vorsehen, dass der Gemeinderat bei Überbauungen nach einheitlichem Plan im Baubewilligungsverfahren Ausnahmen, unter anderem von den Nutzungsmassen nach § 18 RBG, der Gebäudelänge und der Gebäudehöhe im Sinne der verdichteten Bauweise gestatten kann, sofern eine hohe Wohnqualität und gute Einfügung in die landschaftliche und bauliche Umgebung gewährleistet sind.
 
 <sup>2</sup> Die Zonenvorschriften regeln die Mindestfläche für eine solche Überbauung und legen die maximal zulässigen Abweichungen von den für dieses Gebiet geltenden Zonenvorschriften fest.
 
@@ -900,7 +898,7 @@ beschliesst:[^preamble-2]
 
 #### § 89 Nutzungsumlagerung <a id="art-89"></a>
 
-<sup>1</sup> Sofern eine Bebauungs- und Nutzungsziffer vorgesehen ist, können die Gemeinden eine Nutzungsumlagerung gestatten, wobei von der Bebauungsziffer abgewichen werden kann.
+<sup>1</sup> Sofern eine Überbauungsziffer in Kombination mit einer Ausnützungsziffer nach § 18 RBG vorgesehen ist, können die Gemeinden eine Nutzungsumlagerung gestatten, wobei von der Überbauungsziffer abgewichen werden kann.
 
 <sup>2</sup> Die Gemeinden regeln in den Zonenvorschriften die Voraussetzungen für die Nutzungsumlagerung.
 
@@ -910,9 +908,9 @@ beschliesst:[^preamble-2]
 
 ##### § 90 Grenzabstände <a id="art-90"></a>
 
-<sup>1</sup> Der Grenzabstand ist die kürzeste Entfernung zwischen Fassadenaussenfläche und Grundstücksgrenze.
+<sup>1</sup> Der Grenzabstand ist die Entfernung zwischen der projizierten Fassadenlinie und der Parzellengrenze. Fassadenüberragende Gebäudeteile nach § 53 RBV gelten als für die Ermittlung der projizierten Fassadenlinie unbedeutend vorspringende Gebäudeteile.
 
-<sup>2</sup> Fassaden mit oder ohne Öffnung müssen entsprechend ihrer Länge (FL) und Geschosszahl (GZ) folgende Grenzabstände gegenüber Nachbargrundstücken einhalten:
+<sup>2</sup> Fassadenabschnitte mit oder ohne Öffnung müssen entsprechend ihrer Länge (Fassadenlänge FL) und Geschosszahl (GZ) folgende Grenzabstände in Metern gegenüber Nachbargrundstücken einhalten:
 
 |  | GZ 1 | GZ 2 | GZ 3 | GZ 4 | GZ 5 |
 |---|---|---|---|---|---|
@@ -927,7 +925,7 @@ beschliesst:[^preamble-2]
 
 ##### § 91 Gebäudeabstand <a id="art-91"></a>
 
-<sup>1</sup> Der Gebäudeabstand ist gleich der Summe der beiden vorgeschriebenen Grenzabstände.
+<sup>1</sup> Der Gebäudeabstand ist die Entfernung zwischen den projizierten Fassadenlinien zweier Gebäude.
 
 <sup>2</sup> Bei Bauten auf demselben Grundstück ist er in gleicher Weise einzuhalten, wie wenn eine Grenze zwischen ihnen läge, sofern es sich nicht um eingeschossige, unbewohnbare Nebenbauten wie Garagen, Schöpfe und Kleinbauten handelt.
 
@@ -985,7 +983,7 @@ beschliesst:[^preamble-2]
 
 ##### § 96 Baulinien <a id="art-96"></a>
 
-<sup>1</sup> Baulinien bilden die Grenze, über die hinaus nicht gebaut werden darf.
+<sup>1</sup> Baulinien begrenzen die Bebauung und dienen insbesondere der Sicherung bestehender und geplanter Anlagen und Flächen sowie der baulichen Gestaltung.
 
 <sup>2</sup> Baulinien gehen den Vorschriften über den Abstand der Bauten von Verkehrswegen, Wäldern, Gewässern und Friedhöfen vor.
 
@@ -1183,7 +1181,7 @@ beschliesst:[^preamble-2]
 - e. für Bauten innerhalb von Industrie- und Gewerbezonen, unter Berücksichtigung feuerpolizeilicher Gesichtspunkte;
 - f. wenn auf der Nachbarparzelle bei Inkrafttreten dieses Gesetzes bereits ein Gebäude mit geringerem Abstand, als dieses Gesetz vorschreibt, steht;
 - g. bei nachträglichen, energietechnisch bedingten Aussendämmungen;
-- h. für unterirdische Einstellhallen und Garagen, welche das gewachsene Terrain geringfügig überragen.
+- h. für unterirdische Einstellhallen und Garagen, die das massgebende Terrain geringfügig überragen.
 
 <sup>2</sup> Die Baubewilligungsbehörde kann Ausnahmen von den Abstandsvorschriften für Stützmauern, Einfriedigungen, Abgrabungen und Aufschüttungen gestatten:
 
@@ -1476,6 +1474,16 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Die bei Inkrafttreten dieses Gesetzes hängigen Baugesuche werden nach dem neuen Recht, die hängigen Beschwerden nach dem alten Recht beurteilt.
 
+#### § 139a Übergangsbestimmungen der Änderung vom 22. Mai 2014 in Bezug auf die Umsetzung der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB) <a id="art-139a"></a>
+
+<sup>1</sup> Die Gemeinden müssen ihre Vorschriften innerhalb von 15 Jahren seit Inkrafttreten der mit der Übernahme der IVHB verbundenen Änderungen anpassen.
+
+<sup>2</sup> Der Regierungsrat kann diese Frist für Gemeinden auf deren Gesuch hin erstrecken.
+
+<sup>3</sup> Der Regierungsrat legt die notwendigen Anpassungen in der Verordnung vom 27. Oktober 1998[^art_139a-1] zum Raumplanungs- und Baugesetz fest. Für diejenigen Gemeinden, die ihre Zonenvorschriften noch nicht an die IVHB angepasst haben, gilt weiterhin das bisherige Recht.
+
+[^art_139a-1]: GS 33.340, SGS 400.11
+
 ### 7.2 Änderung bisherigen Rechts
 
 #### § 140 Änderung des Verwaltungsverfahrensgesetzes <a id="art-140"></a>
@@ -1587,7 +1595,8 @@ Fundstelle: GS 33.0289
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/481)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/705)
+- [Anhang 2: Skizzen IVHB-RBG](https://bl.clex.ch/api/annex_document_dictionaries/706)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1623,3 +1632,14 @@ Fundstelle: GS 33.0289
 | 27.06.2013 | 01.10.2013 | § 104b | eingefügt | GS 38.256 |
 | 27.06.2013 | 01.10.2013 | § 12a | eingefügt | GS 38.257 |
 | 27.06.2013 | 01.10.2013 | § 13 Abs. 2 | geändert | GS 38.257 |
+| 22.05.2014 | 01.01.2015 | § 18 Abs. 3 | geändert | GS 2014.105 |
+| 22.05.2014 | 01.01.2015 | § 50 Abs. 1 | geändert | GS 2014.105 |
+| 22.05.2014 | 01.01.2015 | § 89 Abs. 1 | geändert | GS 2014.105 |
+| 22.05.2014 | 01.01.2015 | § 90 Abs. 1 | geändert | GS 2014.105 |
+| 22.05.2014 | 01.01.2015 | § 90 Abs. 2 | geändert | GS 2014.105 |
+| 22.05.2014 | 01.01.2015 | § 91 Abs. 1 | geändert | GS 2014.105 |
+| 22.05.2014 | 01.01.2015 | § 96 Abs. 1 | geändert | GS 2014.105 |
+| 22.05.2014 | 01.01.2015 | § 113 Abs. 1, Bst. h. | geändert | GS 2014.105 |
+| 22.05.2014 | 01.01.2015 | § 139a | eingefügt | GS 2014.105 |
+| 22.05.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.105 |
+| 22.05.2014 | 01.01.2015 | Anhang 2 | eingefügt | GS 2014.105 |
