@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [140](140%20Gesetz%20%C3%BCber%20die%20Organisation%20des%20Regierungsrates%20und%20der%20kantonalen%E2%80%A6%20%28Verwaltungsorganisationsgesetz%29.md) | Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung | Verwaltungsorganisationsgesetz | 2002-04-01 | 2015-01-01 ([BL 2014.067](https://bl.clex.ch/api/de/change_documents/file_dictionaries/71/pdf_file)) |
-| [140.1](140.1%20Dekret%20zum%20Verwaltungsorganisationsgesetz.md) | Dekret zum Verwaltungsorganisationsgesetz |  | 2004-08-01 | 2013-07-01 |
+| [140.1](140.1%20Dekret%20zum%20Verwaltungsorganisationsgesetz.md) | Dekret zum Verwaltungsorganisationsgesetz |  | 2004-08-01 | 2015-01-01 |
 | [140.10](140.10%20Verordnung%20%C3%BCber%20die%20Verteilung%20der%20Direktionen.md) | Verordnung über die Verteilung der Direktionen |  | 2007-07-01 | 2013-07-01 |
 | [140.11](140.11%20Verordnung%20%C3%BCber%20die%20Zuordnung%20der%20Dienststellen.md) | Verordnung über die Zuordnung der Dienststellen | Regierungs- und Verwaltungsorganisationsverordnung Basel-Landschaft, RVOV BL | 2004-08-01 | 2013-08-01 |
 | [140.12](140.12%20Verordnung%20%C3%BCber%20die%20Generalsekret%C3%A4ren-Konferenz.md) | Verordnung über die Generalsekretären-Konferenz |  | 2002-01-01 | 2002-01-01 |
