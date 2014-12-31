@@ -4,7 +4,7 @@ nr: "331"
 title: "Gesetz über die Staats- und Gemeindesteuern"
 short: "Steuergesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/331"
-version_date: "2014-01-01"
+version_date: "2015-01-01"
 type: "Gesetz"
 adopted: "1974-02-07"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Steuergesetz)
 
-Vom 07.02.1974 (Stand 01.01.2014)
+Vom 07.02.1974 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:[^preamble-1]
 
@@ -442,7 +442,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:[^preamble-1]
 
 ##### § 28 II. Steuerfreie Einkünfte <a id="art-28"></a>
 
-<sup>1</sup> Der Einkommenssteuer nicht unterworfen sind
+<sup>1</sup> Der Einkommenssteuer nicht unterworfen sind:
 
 - a. Vermögenszuwachs infolge Erbschaft, Vermächtnis, Schenkung oder güterrechtlicher Auseinandersetzung;
 - b. Kapitalzahlungen aus rückkaufsfähigen privaten Lebensversicherungen, ausgenommen aus Freizügigkeitspolicen. Vorbehalten bleibt § 24 Buchstabe e<sup>quater</sup>;
@@ -450,12 +450,12 @@ Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:[^preamble-1]
 - d. Kapitalzahlungen bei Tod, soweit sie der Erbschaftssteuer unterliegen, sowie für bleibende körperliche oder gesundheitliche Nachteile, soweit sie nicht Ersatzeinkommen darstellen;
 - e. Kapitalleistungen, die bei Stellenwechsel vom Arbeitgeber oder von Einrichtungen der beruflichen Vorsorge ausgerichtet werden, wenn sie der Empfänger innert Jahresfrist zum Einkauf in eine Einrichtung der beruflichen Vorsorge oder zum Erwerb einer Freizügigkeitspolice verwendet;
 - f. Unterstützungen aus öffentlichen oder privaten Mitteln, die für den Lebensunterhalt notwendig sind;
-- g. Leistungen in Erfüllung familienrechtlicher Verpflichtungen, ausgenommen die Unterhaltsbeiträge für den geschiedenen oder getrennt lebenden Ehegatten sowie die Unterhaltsbeiträge, die ein Elternteil für die unter seiner elterlichen Gewalt stehenden Kinder erhält;
+- g. Leistungen in Erfüllung familienrechtlicher Verpflichtungen, ausgenommen die Unterhaltsbeiträge für den geschiedenen oder getrennt lebenden Ehegatten sowie die Unterhaltsbeiträge, die ein Elternteil für die unter seiner elterlichen Sorge stehenden Kinder erhält;
 - h. der Sold für Militär- und Zivilschutzdienst sowie der Sold der Milizfeuerwehrleute bis zum Betrag von 10'000 Franken für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr (Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeinen Schadenwehr, Elementarschadenbewältigung und dergleichen); ausgenommen sind Pauschalzulagen für Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt;
 - i. die Zuteilung von Gratisaktien und die Gratiserhöhung des Nennwertes von Aktien, sofern diese Vermögensrechte zum Privatvermögen gehören, und beim Geschäftsvermögen, sofern sie nicht verbucht worden sind. Eine Besteuerung als Einkommen erfolgt erst bei der Kapitalrückzahlung. Der Erlös aus Bezugsrechten ist steuerfrei, sofern die Vermögensrechte zum Privatvermögen gehören;
 - k. die Ergänzungsleistungen, Hilflosenentschädigungen und kantonale Beihilfen zur Alters-, Hinterlassenen- und Invalidenversicherung, sowie die Hilflosenrenten der Schweizerischen Unfallversicherungsanstalt;
-- l. die Zahlung von Genugtuungssummen.
-- m. die bei Glücksspielen in Spielbanken gemäss Bundesgesetz vom 18. Dezember 1998 über Glücksspiele und Spielbanken erzielten Gewinne.
+- l. die Zahlung von Genugtuungssummen;
+- m. die bei Glücksspielen in Spielbanken gemäss Bundesgesetz vom 18. Dezember 1998 über Glücksspiele und Spielbanken erzielten Gewinne;
 - n. die einzelnen Gewinne bis zu einem Betrag von 1'000 Franken aus einer Lotterie oder einer lotterieähnlichen Veranstaltung.
 
 ##### § 29 III. Ermittlung des Reineinkommens – 1. Abzüge <a id="art-29"></a>
@@ -882,7 +882,7 @@ Je nach Höhe des satzbestimmenden Einkommens wird der Steuerbetrag für das Ste
 
 ##### § 68a I. Natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt in der Schweiz – 1. Der Quellensteuer unterworfene Personen <a id="art-68a"></a>
 
-<sup>1</sup> Ausländische Arbeitnehmer, welche die fremdenpolizeiliche Niederlassungsbewilligung nicht besitzen, im Kanton jedoch steuerrechtlichen Wohnsitz oder Aufenthalt haben, werden für ihr Einkommen aus unselbständiger Erwerbstätigkeit einem Steuerabzug an der Quelle unterworfen. Davon ausgenommen sind Einkünfte, die der Besteuerung nach § 36<sup>ter</sup> unterstehen.
+<sup>1</sup> Ausländische Arbeitnehmer, welche die ausländerrechtliche Niederlassungsbewilligung nicht besitzen, im Kanton jedoch steuerrechtlichen Wohnsitz oder Aufenthalt haben, werden für ihr Einkommen aus unselbständiger Erwerbstätigkeit einem Steuerabzug an der Quelle unterworfen. Davon ausgenommen sind Einkünfte, die der Besteuerung nach § 36<sup>ter</sup> unterstehen.
 
 <sup>2</sup> Ehegatten, die in ungetrennter Ehe leben, werden im ordentlichen Verfahren veranlagt, wenn einer der Ehegatten das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt.
 
@@ -1839,7 +1839,7 @@ Je nach Höhe des satzbestimmenden Einkommens wird der Steuerbetrag für das Ste
 
 #### § 149 II. Allgemeine Bestimmungen <a id="art-149"></a>
 
-<sup>1</sup> Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^art_149-1] (Artikel 1–110) und des kantonalen Einführungsgesetzes vom 30. Oktober 1941[^art_149-2] (§§ 1–38) sind unter Vorbehalt nachstehender Vorschriften anwendbar.
+<sup>1</sup> Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^art_149-1] (Artikel 1-110) sind unter Vorbehalt nachstehender Vorschriften anwendbar.
 
 <sup>2</sup> In besonders leichten Fällen kann der Richter die Strafe nach freiem Ermessen mildern oder von einer Bestrafung Umgang nehmen.
 
@@ -1850,7 +1850,6 @@ Je nach Höhe des satzbestimmenden Einkommens wird der Steuerbetrag für das Ste
 <sup>5</sup> Die Strafverfolgung der Steuervergehen verjährt nach Ablauf von 10 Jahren, seitdem der Täter die letzte strafbare Tätigkeit ausgeführt hat. Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber dem Täter, dem Anstifter oder dem Gehilfen unterbrochen. Die Unterbrechung wirkt dabei gegenüber jeder der 3 genannten Personen. Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen; sie kann aber insgesamt nicht um mehr als 5 Jahre hinausgeschoben werden.
 
 [^art_149-1]: SR 311.0
-[^art_149-2]: GS 18.592, SGS [241](https://bl.clex.ch/data/241/de)
 
 #### § 150 III. Verfahren <a id="art-150"></a>
 
@@ -2233,7 +2232,7 @@ Fundstelle: GS 25.427
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/551)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/790)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -2625,3 +2624,11 @@ Fundstelle: GS 25.427
 | 25.04.2013 | 01.01.2014 | § 139b | totalrevidiert | GS 38.209 |
 | 25.04.2013 | 01.01.2014 | § 183 | totalrevidiert | GS 38.209 |
 | 25.04.2013 | 01.01.2013 | § 203 | eingefügt | GS 38.209 |
+| 16.01.2014 | 01.01.2015 | § 68a Abs. 1 | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 149 Abs. 1 | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.045 |
+| 13.02.2014 | 01.01.2015 | § 28 Abs. 1 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 28 Abs. 1, Bst. g. | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 28 Abs. 1, Bst. l. | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 28 Abs. 1, Bst. m. | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | Anhang 1 | Inhalt geändert | GS 2014.067 |
