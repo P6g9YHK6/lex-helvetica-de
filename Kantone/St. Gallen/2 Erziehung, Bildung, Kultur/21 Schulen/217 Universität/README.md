@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -28,8 +28,6 @@
 | [217.644](217.644%20Satzung%20f%C3%BCr%20den%20Master%20of%20Advanced%20Studies%20%28MAS%29%20in%20Taxation.md) | Satzung für den Master of Advanced Studies (MAS) in Taxation |  | 2008-08-01 | 2008-08-01 |
 | [217.8](217.8%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Universit%C3%A4tsvereinbarung.md) | Grossratsbeschluss über den Beitritt zur Interkantonalen Universitätsvereinbarung |  | 1998-11-30 | 1998-11-30 |
 | [217.81](217.81%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung |  | 1998-12-23 | 1998-12-23 |
-| [217.9](217.9%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Interkantonalen%20Konkordat%20%C3%BCber%20universit%C3%A4re%20Koordination.md) | Grossratsbeschluss über den Beitritt zum Interkantonalen Konkordat über universitäre Koordination |  | 2000-11-09 | 2000-11-09 |
-| [217.91](217.91%20Interkantonales%20Konkordat%20%C3%BCber%20universit%C3%A4re%20Koordination.md) | Interkantonales Konkordat über universitäre Koordination |  | 2000-12-29 | 2000-12-29 |
 | [217.92](217.92%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Regierungsbeschlusses%E2%80%A6%20%28Hochschulkonkordat%29.md) | Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zur Interkantonalen Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat) |  | 2014-11-18 | 2014-11-18 ([SG 2015-007](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1500/pdf_file)) |
 | [217.920](217.920%20Regierungsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28Hochschulkonkordat%29.md) | Regierungsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat) |  | 2014-03-25 | 2014-03-25 ([SG 2015-008](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1501/pdf_file)) |
 | [217.921](217.921%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20schweizerischen%20Hochschulbereich%20%28Hochschulkonkordat%29.md) | Interkantonale Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat) | Hochschulkonkordat | 2015-01-01 | 2015-01-01 |
