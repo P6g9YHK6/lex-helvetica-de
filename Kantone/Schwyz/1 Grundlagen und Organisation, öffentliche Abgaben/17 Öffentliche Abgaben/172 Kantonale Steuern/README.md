@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [172.113](172.113%20Gesetz%20%C3%BCber%20die%20steueramtliche%20Sch%C3%A4tzung%20nichtlandwirtschaftlicher%20Grundst%C3%BCcke.md) | Gesetz über die steueramtliche Schätzung nichtlandwirtschaftlicher Grundstücke |  | 2005-01-01 | 2014-01-01 |
 | [172.200](172.200%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2006-03-01 | 2015-01-01 |
 | [172.211](172.211%20Vollzugsverordnung%20zum%20Steuergesetz%20%28VVStG%29.md) | Vollzugsverordnung zum Steuergesetz | VVStG | 2005-01-01 | 2015-01-01 |
 | [172.212](172.212%20Steuerbezugsverordnung%20%28BezV%29.md) | Steuerbezugsverordnung | BezV | 2005-01-01 | 2015-01-01 |
