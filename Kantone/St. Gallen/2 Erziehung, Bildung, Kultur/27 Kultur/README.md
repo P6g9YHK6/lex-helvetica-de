@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Bereiche
 
@@ -14,3 +14,4 @@
 | [274](274%20Staatsbeitr%C3%A4ge/) | Staatsbeiträge | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="274%20Staatsbeitr%C3%A4ge/274.01%20Grossratsbeschluss%20%C3%BCber%20den%20Beitrag%20aus%20dem%20Lotteriefond%20an%20die%20Kosten%20des%20Kantonsjubil%C3%A4ums%20SG%202003.md">274.01</a> Grossratsbeschluss über den Beitrag aus dem Lotteriefond an die Kosten des Kantonsjubiläums SG 2003</details> |
 | [275](275%20Kulturf%C3%B6rderung/) | Kulturförderung | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="275%20Kulturf%C3%B6rderung/275.1%20Kulturf%C3%B6rderungsgesetz%20%28KFG%29.md">275.1</a> Kulturförderungsgesetz<br>📄 <a href="275%20Kulturf%C3%B6rderung/275.11%20Kulturf%C3%B6rderungsverordnung%20%28KFV%29.md">275.11</a> Kulturförderungsverordnung<br>📄 <a href="275%20Kulturf%C3%B6rderung/275.12%20Verordnung%20%C3%BCber%20Staatsbeitr%C3%A4ge%20an%20Massnahmen%20der%20Denkmalpflege%20%28VKG%29.md">275.12</a> Verordnung über Staatsbeiträge an Massnahmen der Denkmalpflege<br>📄 <a href="275%20Kulturf%C3%B6rderung/275.911%20Kantonsratsbeschluss%20%C3%BCber%20Erwerb%20und%20Umbau%20des%20Kulturzentrums%20Lokremise%20in%20St.Gallen.md">275.911</a> Kantonsratsbeschluss über Erwerb und Umbau des Kulturzentrums Lokremise in St.Gallen</details> |
 | [276](276%20Bibliotheken/) | Bibliotheken | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="276%20Bibliotheken/276.1%20Bibliotheksgesetz.md">276.1</a> Bibliotheksgesetz<br>📄 <a href="276%20Bibliotheken/276.11%20Bibliotheksverordnung%20%28BiblV%29.md">276.11</a> Bibliotheksverordnung</details> |
+| [277](277%20Kulturerbe/) | Kulturerbe | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="277%20Kulturerbe/277.3%20Vereinbarung%20%C3%BCber%20den%20Schutz%20und%20die%20Pflege%20des%20Weltkulturerbes%20Stiftsbezirk%20St.Gallen.md">277.3</a> Vereinbarung über den Schutz und die Pflege des Weltkulturerbes Stiftsbezirk St.Gallen</details> |
