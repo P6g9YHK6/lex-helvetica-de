@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 88](https://img.shields.io/badge/Erlasse-88-A3261F)
+![Erlasse: 89](https://img.shields.io/badge/Erlasse-89-A3261F)
 
 ## Erlasse
 
@@ -87,6 +87,7 @@
 | [0.192.122.931](0.192.122.931%20Abkommen%20mit%20der%20Vereinigung%20Eisenerz%20exportierender%20Staaten%20zur%20Regelung%20des%20rechtlichen%E2%80%A6%20%281976%29.md) | Abkommen vom 9. Dezember 1976 zwischen dem Schweizerischen Bundesrat und der Vereinigung Eisenerz exportierender Staaten zur Regelung des rechtlichen Statuts dieser Vereinigung in der Schweiz |  | 1976-12-28 | 1976-12-28 ([AS 1977 1580](https://fedlex.data.admin.ch/eli/oc/1977/1580_1580_1580)) |
 | [0.192.122.935](0.192.122.935%20Briefwechsel%20betreffend%20das%20rechtliche%20Statut%20in%20der%20Schweiz%20des%20Zwischenstaatlichen%20Komitees%E2%80%A6%20%281954%29.md) | Briefwechsel vom 7. April/3. Mai 1954 betreffend das rechtliche Statut in der Schweiz des Zwischenstaatlichen Komitees für Europäische Auswanderung |  | 1954-05-03 | 1954-05-03 ([AS 1956 1061](https://fedlex.data.admin.ch/eli/oc/1956/1061_1141_1153)) |
 | [0.192.122.936](0.192.122.936%20Briefwechsel%20mit%20der%20Internationalen%20Organisation%20f%C3%BCr%20Migrationen%20%C3%BCber%20den%20Status%E2%80%A6%20%28AHV-IV-EO%20und%20ALV%29.md) | Briefwechsel vom 26. Oktober/10. November 1994 zwischen der Schweizerischen Eidgenossenschaft und der Internationalen Organisation für Migrationen über den Status der internationalen Beamten schweizerischer Nationalität hinsichtlich der schweizerischen Sozialversicherungen (AHV/IV/EO und ALV) |  | 1996-07-03 | 1996-07-03 ([AS 1997 609](https://fedlex.data.admin.ch/eli/oc/1997/609_609_609)) |
+| [0.192.122.945.1](0.192.122.945.1%20Abkommen%20mit%20der%20Stiftung%20World%20Economic%20Forum%20zur%20Festlegung%20des%20Status%20der%20Stiftung%20World%E2%80%A6%20%282015%29.md) | Abkommen vom 23. Januar 2015 zwischen dem Schweizerischen Bundesrat und der Stiftung World Economic Forum zur Festlegung des Status der Stiftung World Economic Forum in der Schweiz |  | 2015-01-23 | 2015-01-23 ([AS 2015 519](https://fedlex.data.admin.ch/eli/oc/2015/73)) |
 | [0.192.122.971](0.192.122.971%20Abkommen%20%C3%BCber%20die%20Bank%20f%C3%BCr%20Internationalen%20Zahlungsausgleich%20%28mit%20Grundgesetz%20und%20Statuten%20der%20Bank%29.md) | Abkommen vom 20. Januar 1930 über die Bank für Internationalen Zahlungsausgleich (mit Grundgesetz und Statuten der Bank) |  | 1930-02-26 | 1969-12-10 ([AS 1970 463](https://fedlex.data.admin.ch/eli/oc/1970/463_464_464)) |
 | [0.192.122.971.1](0.192.122.971.1%20Protokoll%20%C3%BCber%20die%20Immunit%C3%A4ten%20der%20Bank%20f%C3%BCr%20Internationalen%20Zahlungsausgleich%20%281936%29.md) | Protokoll vom 30. Juli 1936 über die Immunitäten der Bank für Internationalen Zahlungsausgleich |  | 1937-05-24 | 2008-04-30 ([AS 2008 3699](https://fedlex.data.admin.ch/eli/oc/2008/487)) |
 | [0.192.122.971.3](0.192.122.971.3%20Abkommen%20mit%20der%20Bank%20f%C3%BCr%20Internationalen%20Zahlungsausgleich%20zur%20Regelung%20der%20rechtlichen%E2%80%A6%20%281987%29.md) | Abkommen vom 10. Februar 1987 zwischen dem Schweizerischen Bundesrat und der Bank für Internationalen Zahlungsausgleich zur Regelung der rechtlichen Stellung der Bank in der Schweiz |  | 1987-02-10 | 2003-01-13 ([AS 2004 763](https://fedlex.data.admin.ch/eli/oc/2004/79)) |
