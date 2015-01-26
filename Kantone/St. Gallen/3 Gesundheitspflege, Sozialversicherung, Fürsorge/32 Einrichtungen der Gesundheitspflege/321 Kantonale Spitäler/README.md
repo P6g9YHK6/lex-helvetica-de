@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Erlasse
 
@@ -38,3 +38,4 @@
 | [321.961.1](321.961.1%20Kantonsratsbeschluss%20%C3%BCber%20Erneuerung%20und%20Sanierung%20des%20Spitals%20Linth.md) | Kantonsratsbeschluss über Erneuerung und Sanierung des Spitals Linth |  | 2005-04-19 | 2005-04-19 |
 | [321.961.2](321.961.2%20Kantonsratsbeschluss%20%C3%BCber%20die%20Erneuerung%20und%20Erweiterung%20des%20Spitals%20Linth%20%282.%20Etappe%29.md) | Kantonsratsbeschluss über die Erneuerung und Erweiterung des Spitals Linth (2. Etappe) |  | 2014-12-01 | 2014-12-01 ([SG 2015-030](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1526/pdf_file)) |
 | [321.971.1](321.971.1%20Kantonsratsbeschluss%20%C3%BCber%20die%20Erneuerung%20und%20Erweiterung%20des%20Spitals%20Wattwil.md) | Kantonsratsbeschluss über die Erneuerung und Erweiterung des Spitals Wattwil |  | 2014-12-01 | 2014-12-01 |
+| [321.971.2](321.971.2%20Kantonsratsbeschluss%20%C3%BCber%20den%20Umbau%20und%20die%20Erweiterung%20des%20Spitals%20Wil%20%28Notfall%2C%20Labor%20und%20Verwaltung%29.md) | Kantonsratsbeschluss über den Umbau und die Erweiterung des Spitals Wil (Notfall, Labor und Verwaltung) |  | 2015-01-27 | 2015-01-27 |
