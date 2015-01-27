@@ -3,7 +3,7 @@ canton: "GL"
 nr: "III F/1/1"
 title: "Kantonale Ordnungsbussenverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-F.1.1"
-version_date: "2014-01-01"
+version_date: "2015-01-28"
 type: "Verordnung"
 adopted: "2013-09-17"
 in_force_since: "2014-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Kantonale Ordnungsbussenverordnung
 
-Vom 17.09.2013 (Stand 01.01.2014)
+Vom 17.09.2013 (Stand 28.01.2015)
 
 Der Regierungsrat,
 
@@ -217,12 +217,13 @@ verordnet:
 - 3. Betreten und Befischen von Schilfgebieten in stehenden Gewässern (Art. 14 Kantonales Fischereigesetz) · 100.–
 - 4. Das freie Laufenlassen von Enten und Gänsen in öffentlichen Gewässern vom 1. Oktober bis 31. März (Art. 16 Kantonales Fischereigesetz) · 100.–
 - 5. Nichtmitführen des Fischereipatentes (Art. 10 Abs. 1 Verordnung über die Fischerei)[^art_16-1] · 40.–
-- 6. Verstoss gegen die zulässige Anzahl Angelgeräte (Art. 1 Abs. 2 Ver-ordnung über die Fischerei; Art. 3, 8 Abs. 2 Vollzugsverordnung zur Fischereigesetzgebung[^art_16-2]) · 150.–
-- 7. Fischen von einem Boot oder einem anderen schwimmenden Gegenstand aus (ausser im Klöntalersee) (Art. 8 Abs. 1 Vollzugsverordnung zur Fischereigesetzgebung) · 100.–
-- 8. Verstoss gegen das Wat- und Betretungsverbot (Art. 12 Vollzugsverordnung zur Fischereigesetzgebung) · 200.–
-- 9. Verstoss gegen das Nachtfangverbot (Art. 13 Vollzugsverordnung zur Fischereigesetzgebung) · 100.–
-- 10. Unterschreitung des festgelegten Schonmasses bis 2 cm (Art. 16 Abs. 1 Vollzugsverordnung zur Fischereigesetzgebung) · 100.–
-- 11. Unkorrektes oder verspätetes Ausfüllen bzw. Rückgabe der Fischfangstatistik (Art. 19 Abs. 4, 5 und 6 Vollzugsverordnung zur Fischereigesetzgebung) · 50.–
+- 6. Verstoss gegen die zulässige Anzahl Angelgeräte (Art. 1 Abs. 2 Verordnung über die Fischerei; Art. 6 Abs. 2 Verordnung über den Vollzug zur Fischereigesetzgebung[^art_16-2]) · 150.–
+- 7. Fischen von einem Boot oder einem anderen schwimmenden Gegenstand aus (ausser im Klöntalersee) (Art. 9 Abs. 1 Verordnung über den Vollzug zur Fischereigesetzgebung) · 100.–
+- 8. Verstoss gegen das Wat- und Betretungsverbot (Art. 14 Abs. 2 Verordnung über den Vollzug zur Fischereigesetzgebung) · 200.–
+- 9. Verstoss gegen das Nachtfangverbot (Art. 14 Abs. 1 Verordnung über den Vollzug zur Fischereigesetzgebung) · 100.–
+- 10. Unterschreitung des festgelegten Schonmasses bis 2 cm (Art. 17 Abs. 1 Verordnung über den Vollzug zur Fischereigesetzgebung) · 100.–
+- 11. Nichtmitführen, unkorrektes oder verspätetes Ausfüllen bzw. Rückgabe der Fischfangstatistik (Art. 19 Abs. 1, 4, 5 und 6 Verordnung über den Vollzug zur Fischereigesetzgebung) · 50.–
+- 12. Verwendung unerlaubter Köder, Verwendung lebender Köderfische und Anfütterung der Fische (Art. 10 Abs. 1 bis 3 Verordnung über den Vollzug zur Fischereigesetzgebung) · 100.-
 
 [^art_16-1]: GS [VI E/31/2](https://gesetze.gl.ch/data/VI-E.31.2/de)
 [^art_16-2]: GS [VI E/31/3](https://gesetze.gl.ch/data/VI-E.31.3/de)
@@ -240,3 +241,10 @@ SBE 2013 36
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 17.09.2013 | 01.01.2014 | Erlass | Erstfassung | SBE 2013 36 |
+| 25.11.2014 | 28.01.2015 | Art. 16 Abs. 1, 6. | geändert | SBE 2015 01 |
+| 25.11.2014 | 28.01.2015 | Art. 16 Abs. 1, 7. | geändert | SBE 2015 01 |
+| 25.11.2014 | 28.01.2015 | Art. 16 Abs. 1, 8. | geändert | SBE 2015 01 |
+| 25.11.2014 | 28.01.2015 | Art. 16 Abs. 1, 9. | geändert | SBE 2015 01 |
+| 25.11.2014 | 28.01.2015 | Art. 16 Abs. 1, 10. | geändert | SBE 2015 01 |
+| 25.11.2014 | 28.01.2015 | Art. 16 Abs. 1, 11. | geändert | SBE 2015 01 |
+| 25.11.2014 | 28.01.2015 | Art. 16 Abs. 1, 12. | eingefügt | SBE 2015 01 |
