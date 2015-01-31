@@ -12,7 +12,7 @@
 | [772.110](772.110%20Verordnung%20zum%20Energiegesetz%20%28Energieverordnung%2C%20EnV%29.md) | Verordnung zum Energiegesetz | Energieverordnung, EnV | 2001-01-01 | 2012-06-24 |
 | [772.115](772.115%20Beschluss%20des%20Regierungsrates%20betreffend%20dezentrale%20Stromerzeugung%20im%20Kanton%20Basel-Stadt.md) | Beschluss des Regierungsrates betreffend dezentrale Stromerzeugung im Kanton Basel-Stadt |  | 1995-01-01 | 1995-01-01 |
 | [772.120](772.120%20Verordnung%20%C3%BCber%20Solarstrom.md) | Verordnung über Solarstrom |  | 2000-01-01 | 2012-06-24 |
-| [772.140](772.140%20Verordnung%20zur%20Lenkungsabgabe%20und%20zum%20Strompreis-Bonus.md) | Verordnung zur Lenkungsabgabe und zum Strompreis-Bonus |  | 2004-02-22 | 2013-01-01 |
+| [772.140](772.140%20Verordnung%20zur%20Lenkungsabgabe%20und%20zum%20Strompreis-Bonus.md) | Verordnung zur Lenkungsabgabe und zum Strompreis-Bonus |  | 2004-02-22 | 2015-02-01 ([BS 2015-011](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/16/pdf_file)) |
 | [772.150](772.150%20Beschluss%20des%20Regierungsrates%20betreffend%20Erhebung%20einer%20F%C3%B6rderabgabe%20zur%20Finanzierung%20der%20sich%20aus%E2%80%A6.md) | Beschluss des Regierungsrates betreffend Erhebung einer Förderabgabe zur Finanzierung der sich aus dem Energiegesetz ergebenden finanziellen Verpflichtungen |  | 2004-02-22 | 2012-07-01 |
 | [772.300](772.300%20Gesetz%20%C3%BCber%20die%20Industriellen%20Werke%20Basel%20%28IWB-Gesetz%29.md) | Gesetz über die Industriellen Werke Basel | IWB-Gesetz | 1999-04-01 | 2010-01-01 |
 | [772.301](772.301%20Verordnung%20zur%20Einf%C3%BChrung%20des%20neuen%20IWB-Gesetzes.md) | Verordnung zur Einführung des neuen IWB-Gesetzes |  | 2010-01-01 | 2010-01-01 |
