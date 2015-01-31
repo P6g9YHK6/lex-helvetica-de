@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [510.91](510.91%20Bundesgesetz%20%C3%BCber%20die%20milit%C3%A4rischen%20Informationssysteme%20%28MIG%29.md) | Bundesgesetz über die militärischen Informationssysteme (MIG) | MIG | 2010-01-01 | 2015-02-01 ([AS 2015 187](https://fedlex.data.admin.ch/eli/oc/2015/24)) |
-| [510.911](510.911%20Verordnung%20%C3%BCber%20die%20milit%C3%A4rischen%20Informationssysteme%20%28MIV%29.md) | Verordnung über die militärischen Informationssysteme (MIV) | MIV | 2010-01-01 | 2013-08-01 ([AS 2013 2209](https://fedlex.data.admin.ch/eli/oc/2013/467)) |
+| [510.911](510.911%20Verordnung%20%C3%BCber%20die%20milit%C3%A4rischen%20Informationssysteme%20%28MIV%29.md) | Verordnung über die militärischen Informationssysteme (MIV) | MIV | 2010-01-01 | 2015-02-01 ([AS 2015 195](https://fedlex.data.admin.ch/eli/oc/2015/25)) |
