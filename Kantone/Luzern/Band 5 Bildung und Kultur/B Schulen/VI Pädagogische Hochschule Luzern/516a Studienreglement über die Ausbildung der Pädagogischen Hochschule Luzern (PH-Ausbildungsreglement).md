@@ -4,39 +4,50 @@ nr: "516a"
 title: "Studienreglement über die Ausbildung der Pädagogischen Hochschule Luzern"
 short: "PH-Ausbildungsreglement"
 link: "https://srl.lu.ch/app/de/texts_of_law/516a"
-version_date: "2014-04-01"
+version_date: "2015-02-01"
 type: "Reglement"
 adopted: "2013-09-20"
 in_force_since: "2013-08-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 516a Studienreglement über die Ausbildung der Pädagogischen Hochschule Luzern (PH-Ausbildungsreglement) 
+# Studienreglement über die Ausbildung der Pädagogischen Hochschule Luzern
 
-## vom 20. September 2013* (Stand 1. April 2014)
+(PH-Ausbildungsreglement)
+
+vom 20.09.2013 (Stand 01.02.2015)
 
 Der Rektor der Pädagogischen Hochschule Luzern,
 
-gestützt auf § 14 Absatz 1j des Gesetzes über die Lehrerinnen- und Lehrerbildung und die Pädagogische Hochschule Luzern (PH-Gesetz) vom 10. Dezember 2012[^vom_20_september_2013_stand_1_april_2014-1] sowie auf Artikel 9 Absatz 2h des Statuts der Pädagogischen Hochschule Luzern (PH-Statut) vom 20. September 2013[^vom_20_september_2013_stand_1_april_2014-2],
+gestützt auf § 14 Absatz 1j des Gesetzes über die Lehrerinnen- und Lehrerbildung und die Pädagogische Hochschule Luzern (PH-Gesetz) vom 10. Dezember 2012[^preamble-1] sowie auf Artikel 9 Absatz 2h des Statuts der Pädagogischen Hochschule Luzern (PH-Statut) vom 20. September 2013[^preamble-2],
 
 beschliesst:
 
-[^vom_20_september_2013_stand_1_april_2014-1]: SRL Nr. 515
-[^vom_20_september_2013_stand_1_april_2014-2]: SRL Nr. 516
+[^preamble-1]: SRL Nr. [515](https://srl.lu.ch/data/515/de)
+[^preamble-2]: SRL Nr. [516](https://srl.lu.ch/data/516/de)
 
-## I. Allgemeine Bestimmungen
+## 1 Allgemeine Bestimmungen
 
 ### Art. 1 Geltungsbereich <a id="art-1"></a>
 
-<sup>1</sup> Dieses Reglement regelt a. das Verfahren für die Aufnahme von Bewerberinnen und Bewerbern in die Grundausbildung an der Pädagogischen Hochschule Luzern (im Folgenden: PH Luzern), b. die Voraussetzungen für das Bestehen von Studienleistungen und für den Abschluss des Studiums, c. die Aufgaben der für die Grundausbildung zuständigen Organe, d. das Disziplinarwesen.
+<sup>1</sup> Dieses Reglement regelt
 
-<sup>2</sup> Das Reglement gilt für die folgenden Studiengänge (Grundausbildungen): a. Ausbildung zur Lehrperson für Kindergarten und Unterstufe der Primarschule, b. Ausbildung zur Lehrperson der Primarstufe, c. Ausbildung zur Lehrperson der Sekundarstufe I, d. Ausbildung zur Lehrperson mit Lehrdiplom der Sekundarstufe II, 2
+- a. das Verfahren für die Aufnahme von Bewerberinnen und Bewerbern in die Grundausbildung an der Pädagogischen Hochschule Luzern (im Folgenden: PH Luzern),
+- b. die Voraussetzungen für das Bestehen von Studienleistungen und für den Abschluss des Studiums,
+- c. die Aufgaben der für die Grundausbildung zuständigen Organe,
+- d. das Disziplinarwesen.
 
-e. Ausbildung zur Lehrperson mit Diplom im Bereich Sonderpädagogik, Vertiefungsrichtung Schulische Heilpädagogik.
+<sup>2</sup> Das Reglement gilt für die folgenden Studiengänge (Grundausbildungen):
 
-### Art. 2 <a id="art-2"></a>
+- a. Ausbildung zur Lehrperson für Kindergarten und Unterstufe der Primarschule,
+- b. Ausbildung zur Lehrperson der Primarstufe,
+- c. Ausbildung zur Lehrperson der Sekundarstufe I,
+- d. Ausbildung zur Lehrperson mit Lehrdiplom der Sekundarstufe II für Maturitätsschulen,
+- e. Ausbildung zur Lehrperson mit Diplom im Bereich Sonderpädagogik, Vertiefungsrichtung Schulische Heilpädagogik.
 
-Studierende Wer von der PH Luzern in ein Angebot dieses Reglements aufgenommen wird, gilt als Studierende oder als Studierender nach diesem Reglement. Gleiches gilt für Mobilitätsstudierende.
+### Art. 2 Studierende <a id="art-2"></a>
+
+<sup>1</sup> Wer von der PH Luzern in ein Angebot dieses Reglements aufgenommen wird, gilt als Studierende oder als Studierender nach diesem Reglement. Gleiches gilt für Mobilitätsstudierende.
 
 ### Art. 3 Hörerinnen und Hörer <a id="art-3"></a>
 
@@ -44,26 +55,29 @@ Studierende Wer von der PH Luzern in ein Angebot dieses Reglements aufgenommen w
 
 <sup>2</sup> Sie können keine Leistungsnachweise ablegen und keine ECTS-Punkte erwerben. Auf Verlangen erhalten sie eine Bestätigung der besuchten Lehrveranstaltungen.
 
-## II. Aufnahme in die Ausbildung
+## 2 Aufnahme in die Ausbildung
 
-### 1. Allgemeine Bestimmungen
+### 2.1 Allgemeine Bestimmungen
 
-#### Art. 4[^art_4-1] <a id="art-4"></a>
+#### Art. 4 Grundsatz <a id="art-4"></a>
 
-Grundsatz Die Aufnahme in einen Studiengang an der PH Luzern richtet sich nach den massgebenden Anerkennungsreglementen sowie nach den massgebenden Richtlinien der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK)[^art_4-2], sofern diese im Folgenden nicht ergänzt werden. 3
+<sup>1</sup> Die Aufnahme in einen Studiengang an der PH Luzern richtet sich nach den massgebenden Anerkennungsreglementen sowie nach den massgebenden Richtlinien der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK)[^art_4-1], sofern diese im Folgenden nicht ergänzt werden.
 
-[^art_4-1]: Fassung gemäss Änderung vom 4. Juli 2014, rückwirkend in Kraft seit dem 1. April 2014 (G 2014 296).
-[^art_4-2]: Reglement über die Anerkennung der Lehrdiplome für Maturitätsschulen vom 4. Juni 1998 (Ziff. 4.2.2.1. Erlasssammlung der EDK); Reglement über die Anerkennung der Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik) vom 12. Juni 2008 (Ziff. 4.2.2.2. Erlasssammlung der EDK); Richtlinien für den Vollzug des Reglements über die Anerkennung der Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik) vom 11. September 2008 (Ziff. 4.2.2.2.1. Erlasssammlung der EDK); Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe vom 10. Juni 1999 (Ziff. 4.2.2.3. Erlasssammlung der EDK); Richtlinien für die Anerkennung von Lehrbefähigungen für zusätzliche Fächer und zusätzliche Klassenstufen der Vorschul- und Primarstufe sowie für zusätzliche Fächer der Sekundarstufe I vom 28. Oktober 2010 (Ziff. 4.2.2.3.1. Erlasssammlung der EDK); Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I vom 26. August 1999 (Ziff. 4.2.2.4. Erlasssammlung der EDK); Richtlinien für die Anerkennung einer Ausbildung zur Lehrperson der Sekundarstufe I auf Masterstufe für Lehrpersonen der Vorschul- und Primarstufe sowie der Primarstufe vom 28. Oktober 2010 (Ziff. 4.2.2.4.1. Erlasssammlung der EDK). Auf diese Erlasse wird im Folgenden nicht mehr hingewiesen. 
+[^art_4-1]: Reglement über die Anerkennung der Lehrdiplome für Maturitätsschulen vom 4. Juni 1998 (Ziff. 4.2.2.1. [Erlasssammlung der EDK](http://www.edk.ch)); Reglement über die Anerkennung der Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik) vom 12. Juni 2008 (Ziff. 4.2.2.2. Erlasssammlung der EDK); Richtlinien für den Vollzug des Reglements über die Anerkennung der Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik) vom 11. September 2008 (Ziff. 4.2.2.2.1. Erlasssammlung der EDK); Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe vom 10. Juni 1999 (Ziff. 4.2.2.3. Erlasssammlung der EDK); Richtlinien für die Anerkennung von Lehrbefähigungen für zusätzliche Fächer und zusätzliche Klassenstufen der Vorschul- und Primarstufe sowie für zusätzliche Fächer der Sekundarstufe I vom 28. Oktober 2010 (Ziff. 4.2.2.3.1. Erlasssammlung der EDK); Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I vom 26. August 1999 (Ziff. 4.2.2.4. Erlasssammlung der EDK); Richtlinien für die Anerkennung einer Ausbildung zur Lehrperson der Sekundarstufe I auf Masterstufe für Lehrpersonen der Vorschul- und Primarstufe sowie der Primarstufe vom 28. Oktober 2010 (Ziff. 4.2.2.4.1. Erlasssammlung der EDK). Auf diese Erlasse wird im Folgenden nicht mehr hingewiesen.
 
-#### Art. 5 <a id="art-5"></a>
+#### Art. 5 Ausländische Vorbildung <a id="art-5"></a>
 
-Ausländische Vorbildung Die Anerkennung von ausländischen Vorbildungen für die Aufnahme in einen Studiengang der PH Luzern richtet sich nach den Empfehlungen der Rektorenkonferenz der Schweizer Universitäten.
+<sup>1</sup> Die Anerkennung von ausländischen Vorbildungen für die Aufnahme in einen Studiengang der PH Luzern richtet sich nach den Empfehlungen der Rektorenkonferenz der Schweizer Universitäten.
 
-### 2. Voraussetzungen der prüfungsfreien Aufnahme
+### 2.2 Voraussetzungen der prüfungsfreien Aufnahme
 
-#### Art. 6 <a id="art-6"></a>
+#### Art. 6 Aufnahmevoraussetzung Studiengang Lehrdiplom Sekundarstufe II für Maturitätsschulen <a id="art-6"></a>
 
-Aufnahmevoraussetzung Studiengang Lehrdiplom Sekundarstufe II Die Zulassung zum Studium im Studiengang Lehrdiplom Sekundarstufe II setzt voraus: a. einen universitären Master- oder Lizenziatsabschluss in der entsprechenden Studienrichtung oder b. für an einer Universität immatrikulierte Studierende, die ein Studium in der entsprechenden Studienrichtung absolvieren, einen erfolgreichen Abschluss des Grundstudiums oder einen Bachelorabschluss im Hauptfach der entsprechenden Studienrichtung oder c. für Bewerberinnen und Bewerber, welche ein Lehrdiplom in einem Zusatzfach erlangen wollen, ein EDK-anerkanntes Lehrdiplom für Maturitätsschulen und fachwissenschaftliche Studienleistungen im Umfang von mindestens 30 ECTS-Punkten im Fach der entsprechenden Studienrichtung.
+<sup>1</sup> Die Zulassung zum Studium im Studiengang Lehrdiplom Sekundarstufe II für Maturitätsschulen setzt voraus:
+
+- a. einen universitären Master- oder Lizenziatsabschluss in der entsprechenden Studienrichtung oder
+- b. für an einer Universität immatrikulierte Studierende, die ein Studium in der entsprechenden Studienrichtung absolvieren, einen erfolgreichen Abschluss des Grundstudiums oder einen Bachelorabschluss im Hauptfach der entsprechenden Studienrichtung oder
+- c. für Bewerberinnen und Bewerber, welche ein Lehrdiplom in einem Zusatzfach erlangen wollen, ein EDK-anerkanntes Lehrdiplom für Maturitätsschulen und fachwissenschaftliche Studienleistungen im Umfang von mindestens 30 ECTS-Punkten im Fach der entsprechenden Studienrichtung.
 
 #### Art. 7 Aufnahmevoraussetzung Studiengang Schulische Heilpädagogik <a id="art-7"></a>
 
@@ -71,86 +85,106 @@ Aufnahmevoraussetzung Studiengang Lehrdiplom Sekundarstufe II Die Zulassung zum 
 
 <sup>2</sup> Bewerberinnen und Bewerber ohne EDK-anerkanntes Lehrdiplom haben insgesamt mindestens zwei Jahre unterrichtspraktische Erfahrung an Regelklassen der Vorschul-, Primar- oder Sekundarstufe I oder praktische Erfahrung in einem verwandten Studienbereich im Umfang von jährlich mindestens 50 Prozent Beschäftigungsgrad nachzuweisen. Die PH Luzern kann für das Studium Auflagen erteilen.
 
-<sup>3</sup> Die Zulassung zum Teilzeitstudium im Studiengang Schulische Heilpädagogik setzt eine Bestätigung über ein bestehendes Anstellungsverhältnis oder eine Absichtserklärung über ein ab Studienbeginn geplantes Anstellungsverhältnis im heilpädagogischen Bereich voraus. 4
+<sup>3</sup> Die Zulassung zum Teilzeitstudium im Studiengang Schulische Heilpädagogik setzt eine Bestätigung über ein bestehendes Anstellungsverhältnis oder eine Absichtserklärung über ein ab Studienbeginn geplantes Anstellungsverhältnis im heilpädagogischen Bereich voraus.
 
-#### Art. 8 <a id="art-8"></a>
+#### Art. 8 Sprachennachweis <a id="art-8"></a>
 
-Sprachennachweis Von Bewerberinnen und Bewerbern, deren Muttersprache nicht Deutsch ist, und welche die für die Aufnahme anerkannten Vorbildungsausweise nicht an einer Schule mit der Unterrichtssprache Deutsch erworben haben, wird ein Nachweis der Sprachkompetenz in Deutsch mündlich und schriftlich, in der Regel auf dem Niveau C2 des Europäischen Sprachenportfolios, verlangt.
+<sup>1</sup> Von Bewerberinnen und Bewerbern, deren Muttersprache nicht Deutsch ist und welche die für die Aufnahme anerkannten Vorbildungsausweise nicht an einer Schule mit der Unterrichtssprache Deutsch erworben haben, wird ein Nachweis der Sprachkompetenz in Deutsch mündlich und schriftlich, in der Regel auf dem Niveau C2 des gemeinsamen Europäischen Referenzrahmens für Sprachen, verlangt.
 
-#### Art. 9 <a id="art-9"></a>
+#### Art. 9 Aufnahme mit Karenzfrist <a id="art-9"></a>
 
-Aufnahme mit Karenzfrist Wer an einer pädagogischen Hochschule oder anerkannten Lehrerinnen- und Lehrerbildungsinstitution vom Weiterstudium ausgeschlossen worden ist, kann frühestens zwei Jahre nach einem Ausschluss zum Weiterstudium im gleichen Studiengang an der PH Luzern aufgenommen werden.
+<sup>1</sup> Wer an einer pädagogischen Hochschule oder anerkannten Lehrerinnen- und Lehrerbildungsinstitution vom Weiterstudium ausgeschlossen worden ist, kann frühestens zwei Jahre nach einem Ausschluss zum Weiterstudium im gleichen Studiengang an der PH Luzern aufgenommen werden.
 
-### 3. Erweitertes Aufnahmeverfahren
+### 2.3 Erweitertes Aufnahmeverfahren
 
-#### Art. 10 <a id="art-10"></a>
+#### Art. 10 Grundsatz <a id="art-10"></a>
 
-Grundsatz Bewerberinnen und Bewerber, die nicht prüfungsfrei an die PH Luzern aufgenommen werden können, werden zum Studium in einem Studiengang an der PH Luzern zugelassen, wenn sie das erweiterte Aufnahmeverfahren bestehen.
+<sup>1</sup> Bewerberinnen und Bewerber, die nicht prüfungsfrei an die PH Luzern aufgenommen werden können, werden zum Studium in einem Studiengang an der PH Luzern zugelassen, wenn sie das erweiterte Aufnahmeverfahren bestehen.
 
 #### Art. 11 Zulassung zum erweiterten Aufnahmeverfahren <a id="art-11"></a>
 
-<sup>1</sup> Bewerberinnen und Bewerber für die Studiengänge Kindergarten und Unterstufe der Primarschule sowie Primarstufe werden zum erweiterten Aufnahmeverfahren zugelassen, wenn sie einen der folgenden Ausbildungsabschlüsse ausweisen können: a. anerkannte Fachmaturität für das Berufsfeld Gesundheit, Soziales, Kommunikation und Information (Angewandte Linguistik), Gestaltung und Kunst, Musik und Theater oder Angewandte Psychologie, b. Diplom einer dreijährigen anerkannten Diplommittelschule (DMS), c. anerkannter Fachmittelschulausweis, d. Berufsmaturität, e. Diplom einer anerkannten Handelsmittelschule, f. Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit mindestens zweijähriger Arbeits- und Berufserfahrung.
+<sup>1</sup> Bewerberinnen und Bewerber für die Studiengänge Kindergarten und Unterstufe der Primarschule sowie Primarstufe werden zum erweiterten Aufnahmeverfahren zugelassen, wenn sie einen der folgenden Ausbildungsabschlüsse ausweisen können:
 
-<sup>2</sup> Bewerberinnen und Bewerber für den Studiengang Sekundarstufe I werden zum erweiterten Aufnahmeverfahren zugelassen, wenn sie einen der folgenden Ausbildungsabschlüsse ausweisen können: a. anerkannte Fachmaturität, b. anerkannter Fachmittelschulausweis, c. Berufsmaturität, 5
+- a. anerkannte Fachmaturität für das Berufsfeld Gesundheit, Soziales, Kommunikation und Information (Angewandte Linguistik), Gestaltung und Kunst, Musik und Theater oder Angewandte Psychologie,
+- b. Diplom einer dreijährigen anerkannten Diplommittelschule (DMS),
+- c. anerkannter Fachmittelschulausweis,
+- d. Berufsmaturität,
+- e. Diplom einer anerkannten Handelsmittelschule,
+- f. Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit mindestens zweijähriger Arbeits- und Berufserfahrung.
 
-d. EDK-anerkanntes Lehrdiplom für den Kindergarten oder EDK-anerkanntes Fachlehrdiplom für die Primarstufe, e. Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit mindestens zweijähriger Arbeits- und Berufserfahrung.
+<sup>2</sup> Bewerberinnen und Bewerber für den Studiengang Sekundarstufe I werden zum erweiterten Aufnahmeverfahren zugelassen, wenn sie einen der folgenden Ausbildungsabschlüsse ausweisen können:
 
-#### Art. 12[^art_12-1] Beratungs- und Zuweisungsgespräch <a id="art-12"></a>
+- a. anerkannte Fachmaturität,
+- b. anerkannter Fachmittelschulausweis,
+- c. Berufsmaturität,
+- d. EDK-anerkanntes Lehrdiplom für den Kindergarten oder EDK-anerkanntes Fachlehrdiplom für die Primarstufe,
+- e. Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit mindestens zweijähriger Arbeits- und Berufserfahrung.
 
-Im Beratungs- und Zuweisungsgespräch werden die individuellen Voraussetzungen der Bewerberin oder des Bewerbers abgeklärt und die zu prüfenden Fächer festgelegt. Der Bewerberin oder dem Bewerber werden die Möglichkeiten zur Vorbereitung auf die Aufnahmeprüfung aufgezeigt. Diese Bestimmung gilt nicht für Bewerberinnen und Bewerber ohne formalen Zulassungsausweis (Aufnahme «sur dossier»).
+#### Art. 12 Beratungs- und Zuweisungsgespräch <a id="art-12"></a>
 
-[^art_12-1]: Fassung gemäss Änderung vom 4. Juli 2014, rückwirkend in Kraft seit dem 1. April 2014 (G 2014 296).
+<sup>1</sup> Im Beratungs- und Zuweisungsgespräch werden die individuellen Voraussetzungen der Bewerberin oder des Bewerbers abgeklärt und die zu prüfenden Fächer festgelegt. Der Bewerberin oder dem Bewerber werden die Möglichkeiten zur Vorbereitung auf die Aufnahmeprüfung aufgezeigt. Diese Bestimmung gilt nicht für Bewerberinnen und Bewerber ohne formalen Zulassungsausweis (Aufnahme «sur dossier»).
 
 #### Art. 13 Vorbereitungskurs <a id="art-13"></a>
 
-<sup>1</sup> Bewerberinnen und Bewerber können zur Vorbereitung der Aufnahmeprüfung einen Vorbereitungskurs besuchen. Davon ausgenommen sind Bewerberinnen und Bewerber ohne formalen Zulassungsausweis (Aufnahme «sur dossier»).[^art_13-1]
+<sup>1</sup> Bewerberinnen und Bewerber können zur Vorbereitung der Aufnahmeprüfung einen Vorbereitungskurs besuchen.
 
 <sup>2</sup> Bewerberinnen und Bewerber für die Studiengänge Kindergarten und Unterstufe der Primarschule sowie Primarstufe mit einem Diplom einer dreijährigen anerkannten Diplommittelschule, mit einem anerkannten Fachmittelschulausweis oder mit einem Diplom einer anerkannten Handelsmittelschule sowie Bewerberinnen und Bewerber für den Studiengang Sekundarstufe I mit einem anerkannten Fachmittelschulausweis müssen den Vorbereitungskurs zwingend besuchen, wenn sie nicht eine mindestens zweijährige Arbeits- und Berufserfahrung vorweisen können.
-
-[^art_13-1]: Fassung gemäss Änderung vom 4. Juli 2014, rückwirkend in Kraft seit dem 1. April 2014 (G 2014 296).
 
 #### Art. 14 Aufnahmeprüfung <a id="art-14"></a>
 
 <sup>1</sup> Die Aufnahmeprüfung in die Studiengänge Kindergarten und Unterstufe der Primarschule, Primarstufe sowie Sekundarstufe I orientiert sich an den massgebenden Richtlinien und am massgebenden Reglement der EKD[^art_14-1], sofern diese im Folgenden nicht ergänzt werden.
 
-<sup>2</sup> Die Aufnahmeprüfung für Bewerberinnen und Bewerber mit formalem Zulassungsausweis umfasst a. Prüfungen in den Fachbereichen Deutsch und Mathematik, b. eine Prüfung in einer Fremdsprache: Französisch oder Englisch, c. Prüfungen in zwei Fächern aus dem Fachbereich Naturwissenschaften, d. Prüfungen in zwei Fächern aus dem Fachbereich Geistes- und Sozialwissenschaften, 6
+<sup>2</sup> Die Aufnahmeprüfung für Bewerberinnen und Bewerber mit formalem Zulassungsausweis umfasst
 
-e. Prüfungen in zwei Fächern aus dem Fachbereich Gestaltung, Musik, Bewegung und Sport sowie f. im erweiterten Aufnahmeverfahren für die Sekundarstufe I das Verfassen von zwei Vertiefungsarbeiten.[^art_14-2]
+- a. Prüfungen in den Fachbereichen Deutsch und Mathematik,
+- b. eine Prüfung in einer Fremdsprache: Französisch oder Englisch,
+- c. Prüfungen in zwei Fächern aus dem Fachbereich Naturwissenschaften,
+- d. Prüfungen in zwei Fächern aus dem Fachbereich Geistes- und Sozialwissenschaften,
+- e. Prüfungen in zwei Fächern aus dem Fachbereich Gestaltung, Musik, Bewegung und Sport sowie
+- f. im erweiterten Aufnahmeverfahren für die Sekundarstufe I das Verfassen von zwei Vertiefungsarbeiten.
 
 <sup>3</sup> Die Leiterin oder der Leiter Erweitertes Aufnahmeverfahren kann eine Bewerberin oder einen Bewerber von den Prüfungen gemäss Absatz 2b bis e aufgrund der Vorbildung befreien.
 
-<sup>4</sup> Die Aufnahmeprüfung für Bewerberinnen und Bewerber ohne formalen Zulassungsausweis (Aufnahme «sur dossier») umfasst a. ein Bewerbungsdossier, b. eine schriftliche Einzelarbeit und c. zwei Prüfungsgespräche.[^art_14-3]
+<sup>4</sup> Die Aufnahmeprüfung für Bewerberinnen und Bewerber ohne formalen Zulassungsausweis (Aufnahme «sur dossier») umfasst
 
-[^art_14-1]: Richtlinien über die zusätzlichen Leistungen für die Fachmaturität im Berufsfeld Pädagogik vom 11. Mai 2012 (Ziff. 4.2.1.2.2. Erlasssammlung der EDK); Reglement über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen vom 17. März 2011 (Ziff. 4.2.1.3. Erlasssammlung der EDK). 
-[^art_14-2]: Fassung gemäss Änderung vom 4. Juli 2014, rückwirkend in Kraft seit dem 1. April 2014 (G 2014 296).
-[^art_14-3]: Eingefügt durch Änderung vom 4. Juli 2014, rückwirkend in Kraft seit dem 1. April 2014 (G 2014 296).
+- a. ein Bewerbungsdossier,
+- b. eine schriftliche Einzelarbeit und
+- c. zwei Prüfungsgespräche.
+
+[^art_14-1]: Richtlinien über die zusätzlichen Leistungen für die Fachmaturität im Berufsfeld Pädagogik vom 11. Mai 2012 (Ziff. 4.2.1.2.2. [Erlasssammlung der EDK](http://www.edk.ch)); Reglement über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen vom 17. März 2011 (Ziff. 4.2.1.3. Erlasssammlung der EDK).
 
 #### Art. 15 Bestehen der Aufnahmeprüfung <a id="art-15"></a>
 
-<sup>1</sup> Die Aufnahmeprüfung ist bestanden, wenn a. der ungerundete Durchschnitt der Noten aller absolvierten Prüfungen mindestens 4,0 beträgt, b. höchstens zwei Noten ungenügend sind, c. die Summe der Notenabweichungen der Prüfungsfächer von 4,0 nach unten nicht mehr als 1 Punkt beträgt und d. die Vertiefungsarbeiten im erweiterten Aufnahmeverfahren für die Sekundarstufe I je mit mindestens der Note 4,0 bewertet wurden.
+<sup>1</sup> Die Aufnahmeprüfung ist bestanden, wenn
 
-<sup>1</sup> <sup>bis</sup> Die Aufnahmeprüfung «sur dossier» ist bestanden, wenn das Bewerbungsdossier, die Einzelarbeit und die Prüfungsgespräche mit «erfüllt» bewertet wurden.[^art_15-1]
+- a. der ungerundete Durchschnitt der Noten aller absolvierten Prüfungen mindestens 4,0 beträgt,
+- b. höchstens zwei Noten ungenügend sind,
+- c. die Summe der Notenabweichungen der Prüfungsfächer von 4,0 nach unten nicht mehr als 1 Punkt beträgt und
+- d. die Vertiefungsarbeiten im erweiterten Aufnahmeverfahren für die Sekundarstufe I je mit mindestens der Note 4,0 bewertet wurden.
 
-<sup>2</sup> Die Aufnahmeprüfung kann einmal wiederholt werden. Die Wiederholung muss spätestens im darauf folgenden Jahr absolviert werden. Bewerberinnen und Bewerber mit formalem Zulassungsausweis, die maximal drei Fächer nicht bestanden haben, können diese Prüfungen im selben Jahr vor Studienbeginn wiederholen.[^art_15-2]
+<sup>1<sup>bis</sup></sup> Die Aufnahmeprüfung «sur dossier» ist bestanden, wenn das Bewerbungsdossier, die Einzelarbeit und die Prüfungsgespräche mit «erfüllt» bewertet wurden.
 
-<sup>3</sup> Die Wiederholung der Aufnahmeprüfung für Bewerberinnen und Bewerber mit formalem Zulassungsausweis umfasst diejenigen Fächer oder Vertiefungsarbeiten, welche mit einer Note unter 4,0 bewertet wurden. Im Aufnahmeverfahren «sur dossier» ist die ganze Aufnahmeprüfung zu wiederholen.[^art_15-3] 7
+<sup>2</sup> Die Aufnahmeprüfung kann einmal wiederholt werden. Die Wiederholung muss spätestens im darauf folgenden Jahr absolviert werden. Bewerberinnen und Bewerber mit formalem Zulassungsausweis, die maximal drei Fächer nicht bestanden haben, können diese Prüfungen im selben Jahr vor Studienbeginn wiederholen.
 
-<sup>4</sup> Die Bestimmung über die Aufnahme mit Karenzfrist gilt für Bewerberinnen und Bewerber mit formalem Zulassungsausweis sinngemäss. Bewerberinnen und Bewerber ohne formalen Zulassungsausweis, welche die Wiederholungsprüfung nicht bestanden haben, können nicht mehr «sur dossier» aufgenommen werden.[^art_15-4]
+<sup>3</sup> Die Wiederholung der Aufnahmeprüfung für Bewerberinnen und Bewerber mit formalem Zulassungsausweis umfasst diejenigen Fächer oder Vertiefungsarbeiten, welche mit einer Note unter 4,0 bewertet wurden. Im Aufnahmeverfahren «sur dossier» ist die ganze Aufnahmeprüfung zu wiederholen.
 
-[^art_15-1]: Eingefügt durch Änderung vom 4. Juli 2014, rückwirkend in Kraft seit dem 1. April 2014 (G 2014 296).
-[^art_15-2]: Fassung gemäss Änderung vom 4. Juli 2014, rückwirkend in Kraft seit dem 1. April 2014 (G 2014 296).
-[^art_15-3]: Fassung gemäss Änderung vom 4. Juli 2014, rückwirkend in Kraft seit dem 1. April 2014 (G 2014 296).
-[^art_15-4]: Fassung gemäss Änderung vom 4. Juli 2014, rückwirkend in Kraft seit dem 1. April 2014 (G 2014 296).
+<sup>4</sup> Die Bestimmung über die Aufnahme mit Karenzfrist gilt für Bewerberinnen und Bewerber mit formalem Zulassungsausweis sinngemäss. Bewerberinnen und Bewerber ohne formalen Zulassungsausweis, welche die Wiederholungsprüfung nicht bestanden haben, können nicht mehr «sur dossier» aufgenommen werden.
 
-## III. Ausbildungen
+## 3 Ausbildungen
 
-### 1. Allgemeine Bestimmungen
+### 3.1 Allgemeine Bestimmungen
 
 #### Art. 16 Studienangebot und Regelstudiendauer <a id="art-16"></a>
 
-<sup>1</sup> Die PH Luzern bietet folgende Studiengänge an: a. Bachelorstudium Kindergarten und Unterstufe der Primarschule, b. Bachelorstudium Primarstufe, c. Bachelor- und Masterstudium Sekundarstufe I, d. Studium für Lehrdiplome der Sekundarstufe II, e. Masterstudium Schulische Heilpädagogik.
+<sup>1</sup> Die PH Luzern bietet folgende Studiengänge an:
 
-<sup>2</sup> Die Regelstudiendauer beträgt für die Studiengänge Kindergarten und Unterstufe der Primarschule, Primarstufe sowie für das berufsbegleitende Studium im Studiengang Schulische Heilpädagogik je sechs Semester, für das Vollzeitstudium im Studiengang Schulische Heilpädagogik vier Semester, für den Studiengang Sekundarstufe I neun Semester sowie für den Studiengang Lehrdiplom Sekundarstufe II zwei Semester. Das Studium muss spätestens ein Jahr nach Ablauf der doppelten Regelstudiendauer beendet sein. Studierende, welche das Studium bis dahin nicht beendet haben, werden von der PH Luzern ausgeschlossen. Aus wichtigen Gründen kann eine Verlängerung des Studiums bewilligt werden.
+- a. Bachelorstudium Kindergarten und Unterstufe der Primarschule,
+- b. Bachelorstudium Primarstufe,
+- c. Bachelor- und Masterstudium Sekundarstufe I,
+- d. Studium für Lehrdiplome der Sekundarstufe II für Maturitätsschulen,
+- e. Masterstudium Schulische Heilpädagogik.
+
+<sup>2</sup> Die Regelstudiendauer beträgt für die Studiengänge Kindergarten und Unterstufe der Primarschule, Primarstufe sowie für das berufsbegleitende Studium im Studiengang Schulische Heilpädagogik je sechs Semester, für das Vollzeitstudium im Studiengang Schulische Heilpädagogik vier Semester, für den Studiengang Sekundarstufe I neun Semester sowie für den Studiengang Lehrdiplom Sekundarstufe II für Maturitätsschulen zwei Semester. Das Studium muss spätestens ein Jahr nach Ablauf der doppelten Regelstudiendauer beendet sein. Studierende, welche das Studium bis dahin nicht beendet haben, werden von der PH Luzern ausgeschlossen. Aus wichtigen Gründen kann eine Verlängerung des Studiums bewilligt werden.
 
 #### Art. 17 Gliederung der Studiengänge <a id="art-17"></a>
 
@@ -158,11 +192,16 @@ e. Prüfungen in zwei Fächern aus dem Fachbereich Gestaltung, Musik, Bewegung u
 
 <sup>2</sup> Jedem Studiengang liegt ein Studienplan zugrunde. Dieser ist in Haupt- und Teilmodule gegliedert.
 
-<sup>3</sup> In jedem Studiengang wird während des ersten Studienjahres eine Eignungsabklärung vorgenommen. Das Nähere wird in den Ausführungsbestimmungen geregelt. 8
+<sup>3</sup> In jedem Studiengang wird während des ersten Studienjahres eine Eignungsabklärung vorgenommen. Das Nähere wird in den Ausführungsbestimmungen geregelt.
 
-#### Art. 18 <a id="art-18"></a>
+#### Art. 18 Studienpläne <a id="art-18"></a>
 
-Studienpläne Die Studienpläne a. legen die Studienbereiche und das Fächerangebot eines Studiengangs fest, b. legen die Pflicht- und Wahlpflichtfächer fest, c. legen die innerhalb der Studienbereiche und Fächer angebotenen Haupt- und Teilmodule fest, d. regeln den Inhalt und die Dauer der einzelnen Haupt- und Teilmodule, der Abschlussprüfungen und der Bachelor- und Masterarbeiten sowie den Umfang der erreichbaren ECTS-Punkte.
+<sup>1</sup> Die Studienpläne
+
+- a. legen die Studienbereiche und das Fächerangebot eines Studiengangs fest,
+- b. legen die Pflicht- und Wahlpflichtfächer fest,
+- c. legen die innerhalb der Studienbereiche und Fächer angebotenen Haupt- und Teilmodule fest,
+- d. regeln den Inhalt und die Dauer der einzelnen Haupt- und Teilmodule, der Abschlussprüfungen und der Bachelor- und Masterarbeiten sowie den Umfang der erreichbaren ECTS-Punkte.
 
 #### Art. 19 Hauptmodul und Teilmodule <a id="art-19"></a>
 
@@ -172,25 +211,36 @@ Studienpläne Die Studienpläne a. legen die Studienbereiche und das Fächerange
 
 <sup>3</sup> Jedem Teilmodul wird eine bestimmte Anzahl ECTS-Punkte zugeordnet. Ein Teilmodul kann mit oder ohne Leistungsnachweis abgeschlossen werden. Die ECTS-Punkte werden erteilt, wenn das Hauptmodul erfolgreich abgeschlossen ist.
 
-### 2. Studienleistungen
+### 3.2 Studienleistungen
 
 #### Art. 20 Anerkennung von Vorleistungen <a id="art-20"></a>
 
 <sup>1</sup> Vorleistungen können anerkannt werden, wenn sie gleichwertig zu erforderlichen Studienleistungen an der PH Luzern sind. Die Anerkennung richtet sich nach den massgebenden Richtlinien der EDK[^art_20-1].
 
-<sup>2</sup> Im Studiengang Lehrdiplom Sekundarstufe II müssen mindestens 30 ECTS-Punkte und in den übrigen Studiengängen mindestens 60 ECTS-Punkte an der PH Luzern erbracht werden.
+<sup>2</sup> Im Studiengang Lehrdiplom Sekundarstufe II für Maturitätsschulen müssen mindestens 30 ECTS-Punkte und in den übrigen Studiengängen mindestens 60 ECTS-Punkte an der PH Luzern erbracht werden.
 
-[^art_20-1]: Richtlinien für die Anrechnung bereits erbrachter Studienleistungen im Rahmen der Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschul- und Primarstufe, der Sekundarstufe I, für Maturitätsschulen und für Sonderpädagogik vom 28. Januar 2008. 
+[^art_20-1]: Richtlinien für die Anrechnung bereits erbrachter formaler Bildungsleistungen im Rahmen der Anerkennung von Hochschuldiplomen für die Vorschul- und Primarstufe, für die Sekundarstufe I sowie für Logopädie und Psychomotoriktherapie vom 18. März 2014; Richtlinien für die Anrechnung bereits erbrachter Studienleistungen im Rahmen der Anerkennung von Lehrdiplomen für Maturitätsschulen sowie von Hochschuldiplomen im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik) vom 18. März 2014.
 
-#### Art. 21 <a id="art-21"></a>
+#### Art. 21 Studienleistungen <a id="art-21"></a>
 
-Studienleistungen Für jedes Teilmodul werden die zu erbringenden Studienleistungen sowie die Form und der Umfang ihrer Überprüfung beschrieben und festgelegt. 9
+<sup>1</sup> Für jedes Teilmodul werden die zu erbringenden Studienleistungen sowie die Form und der Umfang ihrer Überprüfung beschrieben und festgelegt.
 
 #### Art. 22 Leistungsbewertungen <a id="art-22"></a>
 
-<sup>1</sup> Studienleistungen werden bewertet mit a. «erfüllt» oder «nicht erfüllt» oder b. der Bewertungsskala.
+<sup>1</sup> Studienleistungen werden bewertet mit
 
-<sup>2</sup> Die Bewertungsskala sieht folgende Bewertungen vor: A  hervorragend B  sehr gut C  gut D  befriedigend E  ausreichend FX nicht bestanden F  nicht bestanden (mit erheblichen Mängeln)
+- a. «erfüllt» oder «nicht erfüllt» oder
+- b. der Bewertungsskala.
+
+<sup>2</sup> Die Bewertungsskala sieht folgende Bewertungen vor:
+
+- a. A = hervorragend
+- b. B = sehr gut
+- c. C = gut
+- d. D = befriedigend
+- e. E = ausreichend
+- f. FX = nicht bestanden
+- g. F = nicht bestanden (mit erheblichen Mängeln)
 
 <sup>3</sup> Die Abschlussprüfung sowie die Bachelor- und die Masterarbeit müssen nach der Bewertungsskala bewertet werden.
 
@@ -212,29 +262,56 @@ Studienleistungen Für jedes Teilmodul werden die zu erbringenden Studienleistun
 
 <sup>1</sup> Ein nichtbestandener Leistungsnachweis, der als Anforderung für das Bestehen eines Teilmoduls gilt, kann zweimal wiederholt werden. Praktika sowie Teilmodule, die aufgrund verletzter Präsenzpflicht nicht bestanden werden, können einmal wiederholt werden.
 
-<sup>2</sup> In den Studiengängen Kindergarten und Unterstufe der Primarschule, Primarstufe so- wie Sekundarstufe I müssen Studierende alle Teilmodule, die zur Eignungsabklärung gehören, wiederholen, wenn ein Teilmodul nicht erfüllt ist. 10
+<sup>2</sup> In den Studiengängen Kindergarten und Unterstufe der Primarschule, Primarstufe sowie Sekundarstufe I müssen Studierende alle Teilmodule, die zur Eignungsabklärung gehören, wiederholen, wenn ein Teilmodul nicht erfüllt ist.
 
 <sup>3</sup> Studierende, welche einen Leistungsnachweis oder ein Teilmodul auch im Rahmen der letzten Wiederholungsmöglichkeit nicht bestehen, können das Studium nicht weiterführen. Vorbehalten bleibt der höchstens zweimalige Wechsel in einem Wahlpflichtfach des Studienbereichs «Fachwissenschaften und Fachdidaktiken».
 
-### 3. Abschluss des Studiums
+### 3.3 Abschluss des Studiums
 
 #### Art. 26 Prüfungen bei Studienabschluss <a id="art-26"></a>
 
 <sup>1</sup> Die Abschlussprüfung kann aus schriftlichen, mündlichen und praktischen Prüfungen bestehen. Der bewertete Abschluss eines Hauptmoduls kann als Prüfung für den Studienabschluss gelten.
 
-<sup>2</sup> Die Bachelorprüfung im Studiengang Kindergarten und Unterstufe der Primarschule besteht aus a. Prüfungen in den Fächern des Studienbereichs «Fachwissenschaften und Fachdidaktiken», b. einer Prüfung im Studienbereich «Berufsstudien», c. einer Prüfung im Studienbereich «Bildungs- und Sozialwissenschaften» und d. der Bachelorarbeit.
+<sup>2</sup> Die Bachelorprüfung im Studiengang Kindergarten und Unterstufe der Primarschule besteht aus
 
-<sup>3</sup> Die Bachelorprüfung im Studiengang Primarstufe besteht aus a. Prüfungen in den gewählten Fächern des Studienbereichs «Fachwissenschaften und Fachdidaktiken», b. einer Prüfung im Studienbereich «Berufsstudien», c. einer Prüfung im Studienbereich «Bildungs- und Sozialwissenschaften» und d. der Bachelorarbeit.
+- a. Prüfungen in den Fächern des Studienbereichs «Fachwissenschaften und Fachdidaktiken»,
+- b. einer Prüfung im Studienbereich «Berufsstudien»,
+- c. einer Prüfung im Studienbereich «Bildungs- und Sozialwissenschaften» und
+- d. der Bachelorarbeit.
 
-<sup>4</sup> Die Bachelorprüfung im Studiengang Sekundarstufe I besteht aus a. je einer Prüfung in den gewählten Fächern des Studienbereichs «Fachwissenschaften und Fachdidaktiken» und b. einer Prüfung im Studienbereich «Bildungs- und Sozialwissenschaften».
+<sup>3</sup> Die Bachelorprüfung im Studiengang Primarstufe besteht aus
 
-<sup>5</sup> Das Bestehen der Bachelorprüfung im Studiengang Sekundarstufe I ist Voraussetzung für den Übertritt ins Masterstudium im Studiengang Sekundarstufe I.
+- a. Prüfungen in den gewählten Fächern des Studienbereichs «Fachwissenschaften und Fachdidaktiken»,
+- b. einer Prüfung im Studienbereich «Berufsstudien»,
+- c. einer Prüfung im Studienbereich «Bildungs- und Sozialwissenschaften» und
+- d. der Bachelorarbeit.
 
-<sup>6</sup> Die Masterprüfung im Studiengang Sekundarstufe I besteht aus a. je einer Prüfungen in den gewählten Fächern des Studienbereichs «Fachwissenschaften und Fachdidaktiken», b. einer Prüfung im Studienbereich «Berufsstudien», c. einer Prüfung im Studienbereich «Bildungs- und Sozialwissenschaften» und d. der Masterarbeit. 11
+<sup>4</sup> Die Bachelorprüfung im Studiengang Sekundarstufe I besteht aus
 
-<sup>7</sup> Die Abschlussprüfung im Studiengang Lehrdiplom Sekundarstufe II setzt einen abgeschlossenen universitären Master- oder Lizenziatsabschluss in der entsprechenden Studienrichtung voraus. Die Abschlussprüfung besteht aus a. Prüfungen im Studienbereich «Berufsstudien», b. Prüfungen im Studienbereich «Fachdidaktiken» und c. einer Prüfung im Studienbereich «Erziehungswissenschaften».
+- a. je einer Prüfung in den gewählten Fächern des Studienbereichs «Fachwissenschaften und Fachdidaktiken» und
+- b. einer Prüfung im Studienbereich «Bildungs- und Sozialwissenschaften».
 
-<sup>8</sup> Die Masterprüfung im Teilzeitstudium Schulische Heilpädagogik setzt eine nachgewiesene, studienbegleitende Berufstätigkeit in einem heilpädagogischen Tätigkeitsfeld im Umfang von mindestens 600 Stunden voraus. Die Masterprüfung im Studiengang Schulische Heilpädagogik besteht aus a. einer Prüfung im Fach «Förderdiagnostik und heilpädagogische Psychologie» oder im Fach «Lehren und Lernen», b. je einer Prüfung in zwei gewählten Fächern aus den Fächern «Heilpädagogik und Heterogenität», «Förderdiagnostik und heilpädagogische Psychologie», «Lehren und Lernen», «Kooperation und Beratung» oder «Schul- und Unterrichtsentwicklung» sowie c. einer Prüfung im Fach «Individuelle Praxis» und d. der Masterarbeit.
+<sup>5</sup> …
+
+<sup>6</sup> Die Masterprüfung im Studiengang Sekundarstufe I besteht aus
+
+- a. je einer Prüfungen in den gewählten Fächern des Studienbereichs «Fachwissenschaften und Fachdidaktiken»,
+- b. einer Prüfung im Studienbereich «Berufsstudien»,
+- c. einer Prüfung im Studienbereich «Bildungs- und Sozialwissenschaften» und
+- d. der Masterarbeit.
+
+<sup>7</sup> Die Abschlussprüfung im Studiengang Lehrdiplom Sekundarstufe II für Maturitätsschulen besteht aus
+
+- a. Prüfungen im Studienbereich «Berufsstudien»,
+- b. Prüfungen im Studienbereich «Fachdidaktiken» und
+- c. einer Prüfung im Studienbereich «Erziehungswissenschaften».
+
+<sup>8</sup> Die Masterprüfung im Studiengang Schulische Heilpädagogik besteht aus
+
+- a. einer Prüfung in den Studienbereichen «Bildungs- und Sozialwissenschaften» und «Fachwissenschaften und Fachdidaktiken»,
+- b. je einer Prüfung in zwei gewählten Studienbereichen «Bildungs- und Sozialwissenschaften», «Fachwissenschaften und Fachdidaktiken» oder «Berufsstudien»,
+- c. einer praktischen Prüfung im Studienbereich «Berufsstudien» und
+- d. der Masterarbeit.
 
 #### Art. 27 Bachelor- oder Masterarbeit <a id="art-27"></a>
 
@@ -248,37 +325,48 @@ Studienleistungen Für jedes Teilmodul werden die zu erbringenden Studienleistun
 
 <sup>2</sup> Studierende, welche eine Prüfung oder eine Bachelor- oder Masterarbeit auch im Rahmen der Wiederholung nicht bestehen, können das Studium in diesem Studiengang nicht weiterführen. Vorbehalten bleibt der höchstens zweimalige Wechsel in einem Wahlpflichtfach des Studienbereichs «Fachwissenschaften und Fachdidaktiken».
 
-#### Art. 29 <a id="art-29"></a>
+#### Art. 29 Bestehen der Abschlussprüfung <a id="art-29"></a>
 
-Bestehen der Abschlussprüfung Die Abschlussprüfung ist bestanden, wenn sämtliche Prüfungen und die Bachelor- oder Masterarbeit mindestens mit dem Leistungswert E gemäss der Bewertungsskala bewertet werden. 12
+<sup>1</sup> Die Abschlussprüfung ist bestanden, wenn sämtliche Prüfungen und die Bachelor- oder Masterarbeit mindestens mit dem Leistungswert E gemäss der Bewertungsskala bewertet werden.
 
 #### Art. 30 Diplom <a id="art-30"></a>
 
 <sup>1</sup> Das Diplom bestätigt das Bestehen des Studiums in einem Studiengang der PH Luzern und die damit verbundene Lehrbefähigung für Kindergarten und Unterstufe der Primarschule, für die Primarstufe, für die Sekundarstufe I, für die Sekundarstufe II oder in Schulischer Heilpädagogik. Die Diplomurkunde wird von der Präsidentin oder vom Präsidenten des Rates der PH Luzern (PH-Rat) und von der Rektorin oder vom Rektor der PH Luzern unterzeichnet.
 
+<sup>1<sup>bis</sup></sup> Die Erteilung des Diploms im Studiengang Lehrdiplom Sekundarstufe II für Maturitätsschulen setzt einen Masterabschluss oder einen äquivalenten Abschluss einer Hochschule im zu unterrichtenden Fach sowie einen Umfang des absolvierten fachwissenschaftlichen Studiums von mindestens 120 ECTS-Punkten für das Erstfach und von mindestens 90 ECTS-Punkten für das Zweitfach voraus.
+
+<sup>1<sup>ter</sup></sup> Die Erteilung des Diploms im Studiengang Schulische Heilpädagogik setzt eine nachgewiesene studienbegleitende Berufstätigkeit in einem heilpädagogischen Tätigkeitsfeld im Umfang von mindestens 600 Stunden voraus.
+
 <sup>2</sup> Der mit dem Diplom verliehene Titel richtet sich nach den massgebenden Anerkennungsreglementen und nach den massgebenden Richtlinien sowie nach dem Titelreglement[^art_30-1] der EDK.
 
-<sup>3</sup> Zusätzlich zum Diplom werden folgende Dokumente ausgestellt: a. ein Diplomzeugnis, welches die Prüfungsleistungen der Abschlussprüfung sowie das Thema und die Bewertung der Bachelor- oder Masterarbeit enthält, b. ein Diplomzusatz, welcher den absolvierten Studiengang und die Ausbildungsziele näher beschreibt sowie eine Lern- und Leistungsdokumentation enthält und c. eine Bescheinigung über das Spezialisierungsstudium in den Studiengängen Kindergarten und Unterstufe der Primarschule, Primarstufe sowie Sekundarstufe I.
+<sup>3</sup> Zusätzlich zum Diplom werden folgende Dokumente ausgestellt:
 
-[^art_30-1]: Reglement über die Benennung der Diplome sowie der Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) vom 28. Oktober 2005 (Erlasssammlung der EDK Ziff. 4.2.2.6.). 
+- a. ein Diplomzeugnis, welches die Prüfungsleistungen der Abschlussprüfung sowie das Thema und die Bewertung der Bachelor- oder Masterarbeit enthält,
+- b. ein Diplomzusatz, welcher den absolvierten Studiengang und die Ausbildungsziele näher beschreibt sowie eine Lern- und Leistungsdokumentation enthält und
+- c. eine Bescheinigung über das Spezialisierungsstudium in den Studiengängen Kindergarten und Unterstufe der Primarschule, Primarstufe sowie Sekundarstufe I.
 
-## IV. Organe
+[^art_30-1]: Reglement über die Benennung der Diplome sowie der Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) vom 28. Oktober 2005 ([Erlasssammlung der EDK](http://www.edk.ch) Ziff. 4.2.2.6.).
+
+## 4 Organe
 
 ### Art. 31 Rektorin oder Rektor <a id="art-31"></a>
 
 <sup>1</sup> Im Rahmen der operativen Leitung der PH Luzern trägt die Rektorin oder der Rektor die Gesamtverantwortung über die angebotenen Ausbildungen.
 
-<sup>2</sup> Die Rektorin oder der Rektor hat insbesondere folgende Aufgaben. Sie oder er a. erlässt für jeden Studiengang einen Studienplan nach den Vorgaben der EDK und legt diesen dem Bildungs- und Kulturdepartement des Kantons Luzern zur Genehmigung vor, b. entscheidet über die Aufnahme in die Ausbildung an der PH Luzern.
+<sup>2</sup> Die Rektorin oder der Rektor hat insbesondere folgende Aufgaben. Sie oder er
+
+- a. erlässt für jeden Studiengang einen Studienplan nach den Vorgaben der EDK und legt diesen dem Bildungs- und Kulturdepartement des Kantons Luzern zur Genehmigung vor,
+- b. entscheidet über die Aufnahme in die Ausbildung an der PH Luzern.
 
 ### Art. 32 Prorektorin oder Prorektor Ausbildung <a id="art-32"></a>
 
 <sup>1</sup> Die Prorektorin oder der Prorektor Ausbildung ist für sämtliche Belange zuständig, welche den Leistungsbereich Ausbildung als Ganzes betreffen. Insbesondere legt sie oder er im Rahmen der Anforderungen der Studienpläne das Anspruchsniveau der Ausbildung fest und koordiniert die Studiengänge innerhalb der Ausbildung.
 
-<sup>2</sup> Sie oder er erlässt Ausführungsbestimmungen zu diesem Reglement. 13
+<sup>2</sup> Sie oder er erlässt Ausführungsbestimmungen zu diesem Reglement.
 
-### Art. 33 <a id="art-33"></a>
+### Art. 33 Studiengangsleiterin oder Studiengangsleiter <a id="art-33"></a>
 
-Studiengangsleiterin oder Studiengangsleiter Die Studiengangsleiterin oder der Studiengangsleiter ist für sämtliche Belange eines Studiengangs zuständig, soweit dieses Reglement keine andere Zuständigkeit vorsieht. Insbesondere legt sie oder er im Rahmen der Anforderungen des Studienplans das Anspruchsniveau des Studiengangs fest und koordiniert die Haupt- und Teilmodule innerhalb des Studiengangs.
+<sup>1</sup> Die Studiengangsleiterin oder der Studiengangsleiter ist für sämtliche Belange eines Studiengangs zuständig, soweit dieses Reglement keine andere Zuständigkeit vorsieht. Insbesondere legt sie oder er im Rahmen der Anforderungen des Studienplans das Anspruchsniveau des Studiengangs fest und koordiniert die Haupt- und Teilmodule innerhalb des Studiengangs.
 
 ### Art. 34 Fachleiterin oder Fachleiter <a id="art-34"></a>
 
@@ -286,15 +374,19 @@ Studiengangsleiterin oder Studiengangsleiter Die Studiengangsleiterin oder der S
 
 <sup>2</sup> Sie oder er entscheidet über Gesuche um Anerkennung von Vorleistungen. Diese Aufgabe kann an die Fachkoordinatorin oder den Fachkoordinator delegiert werden.
 
-### Art. 35 <a id="art-35"></a>
+### Art. 35 Dozentin oder Dozent <a id="art-35"></a>
 
-Dozentin oder Dozent Die zuständige Dozentin oder der zuständige Dozent entscheidet über das Bestehen eines Teilmoduls.
+<sup>1</sup> Die zuständige Dozentin oder der zuständige Dozent entscheidet über das Bestehen eines Teilmoduls.
 
 ### Art. 36 Prüfungskommission <a id="art-36"></a>
 
-<sup>1</sup> Die Prüfungskommission setzt sich aus der Rektorin oder dem Rektor, der Prorektorin oder dem Prorektor Ausbildung und den Studiengangsleiterinnen und Studiengangsleitern zusammen.
+<sup>1</sup> Die Prüfungskommission setzt sich aus der Rektorin oder dem Rektor, der Prorektorin oder dem Prorektor Ausbildung, den Studiengangsleiterinnen und Studiengangsleitern, der Leiterin oder dem Leiter Grundjahr und einer Vertreterin oder einem Vertreter einer anderen Hochschule zusammen.
 
-<sup>2</sup> Sie entscheidet a. über das Bestehen der Eignungsabklärung, b. über den Ausschluss aus dem Studium, wenn ein Hauptmodul definitiv nicht bestanden ist und kein Fachwechsel mehr möglich ist, c. am Ende des Studiums über das Bestehen der Abschlussprüfung sowie über die Erteilung des entsprechenden Lehrdiploms.
+<sup>2</sup> Sie entscheidet
+
+- a. über das Bestehen der Eignungsabklärung,
+- b. über den Ausschluss aus dem Studium, wenn ein Hauptmodul definitiv nicht bestanden ist und kein Fachwechsel mehr möglich ist,
+- c. am Ende des Studiums über das Bestehen der Abschlussprüfung sowie über die Erteilung des entsprechenden Lehrdiploms.
 
 <sup>3</sup> Die Prüfungskommission eröffnet den Entscheid über das Nichtbestehen eines Teilmoduls, wenn nur noch eine Möglichkeit zum Bestehen des Teilmoduls gegeben ist.
 
@@ -302,15 +394,18 @@ Dozentin oder Dozent Die zuständige Dozentin oder der zuständige Dozent entsch
 
 <sup>1</sup> Die Dozentinnen oder die Dozenten nehmen als Examinierende die Bachelor- oder Masterprüfungen ab.
 
-<sup>2</sup> Die Prüfungskommission setzt Fachexpertinnen und Fachexperten ein, die zusammen mit den Examinierenden die von den Studierenden erbrachten Leistungen beurteilen und bewerten. Bei Uneinigkeit entscheiden die Fachexpertinnen oder Fachexperten. 14
+<sup>2</sup> Die Prüfungskommission setzt Fachexpertinnen und Fachexperten ein, die zusammen mit den Examinierenden die von den Studierenden erbrachten Leistungen beurteilen und bewerten. Bei Uneinigkeit entscheiden die Fachexpertinnen oder Fachexperten.
 
 <sup>3</sup> Die Fachexpertinnen und Fachexperten wirken bei den Bachelor- oder Masterprüfungen mit und überwachen den ordnungsgemässen Verlauf der Prüfungen. Die Überwachung der schriftlichen Prüfungsteile kann stichprobenartig vorgenommen werden.
 
-### Art. 38 <a id="art-38"></a>
+### Art. 38 Leiterin oder Leiter Erweitertes Aufnahmeverfahren <a id="art-38"></a>
 
-Leiterin oder Leiter Erweitertes Aufnahmeverfahren Die Leiterin oder der Leiter Erweitertes Aufnahmeverfahren organisiert und leitet das erweiterte Aufnahmeverfahren. Sie oder er hat insbesondere folgende Aufgaben. Sie oder er a. führt das Beratungs- und Zuweisungsgespräch durch, b. entscheidet über die Zulassung zum erweiterten Aufnahmeverfahren.
+<sup>1</sup> Die Leiterin oder der Leiter Erweitertes Aufnahmeverfahren organisiert und leitet das erweiterte Aufnahmeverfahren. Sie oder er hat insbesondere folgende Aufgaben. Sie oder er
 
-## V. Disziplinarwesen
+- a. führt das Beratungs- und Zuweisungsgespräch durch,
+- b. entscheidet über die Zulassung zum erweiterten Aufnahmeverfahren.
+
+## 5 Disziplinarwesen
 
 ### Art. 39 Disziplinartatbestände <a id="art-39"></a>
 
@@ -324,9 +419,16 @@ Leiterin oder Leiter Erweitertes Aufnahmeverfahren Die Leiterin oder der Leiter 
 
 ### Art. 40 Disziplinarmassnahmen <a id="art-40"></a>
 
-<sup>1</sup> Disziplinarmassnahmen sind: a. mündliche Verwarnung, b. schriftlicher Verweis, c. Androhung des Ausschlusses von einzelnen Veranstaltungen oder von einzelnen Prüfungen, d. Ausschluss von einzelnen Veranstaltungen oder von einzelnen Prüfungen, e. Androhung des Ausschlusses aus der PH Luzern, f. Ausschluss aus der PH Luzern.
+<sup>1</sup> Disziplinarmassnahmen sind:
 
-<sup>2</sup> Der oder dem betroffenen Studierenden ist vor Anordnung einer Disziplinarmassnahme das rechtliche Gehör zu gewähren. 15
+- a. mündliche Verwarnung,
+- b. schriftlicher Verweis,
+- c. Androhung des Ausschlusses von einzelnen Veranstaltungen oder von einzelnen Prüfungen,
+- d. Ausschluss von einzelnen Veranstaltungen oder von einzelnen Prüfungen,
+- e. Androhung des Ausschlusses aus der PH Luzern,
+- f. Ausschluss aus der PH Luzern.
+
+<sup>2</sup> Der oder dem betroffenen Studierenden ist vor Anordnung einer Disziplinarmassnahme das rechtliche Gehör zu gewähren.
 
 <sup>3</sup> Art und Dauer der Disziplinarmassnahme richtet sich nach der Bedeutung der beeinträchtigten oder gefährdeten Interessen der PH Luzern sowie nach dem Verschulden, den Beweggründen und dem bisherigen Verhalten der oder des Studierenden.
 
@@ -336,7 +438,7 @@ Leiterin oder Leiter Erweitertes Aufnahmeverfahren Die Leiterin oder der Leiter 
 
 <sup>2</sup> Der Rektorin oder dem Rektor stehen alle Disziplinarkompetenzen zu.
 
-## VI. Schlussbestimmungen
+## 6 Schlussbestimmungen
 
 ### Art. 42 Verhinderung <a id="art-42"></a>
 
@@ -354,11 +456,11 @@ Leiterin oder Leiter Erweitertes Aufnahmeverfahren Die Leiterin oder der Leiter 
 
 <sup>1</sup> Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_44-1] beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
 
-<sup>2</sup> Die Beschwerdefrist beträgt 20 Tage. 16
+<sup>2</sup> Die Beschwerdefrist beträgt 20 Tage.
 
 <sup>3</sup> Die Rechtsmittelbefugnis gegen Entscheide über das Bestehen von Teilmodulen, welche die PH Luzern für andere Hochschulen zuhanden der Gesamtausbildung durchführt, richtet sich nach den massgebenden Bestimmungen der jeweiligen Hochschule.
 
-[^art_44-1]: SRL Nr. 40
+[^art_44-1]: SRL Nr. [40](https://srl.lu.ch/data/40/de)
 
 ### Art. 45 Übergangsbestimmung <a id="art-45"></a>
 
@@ -376,8 +478,35 @@ Leiterin oder Leiter Erweitertes Aufnahmeverfahren Die Leiterin oder der Leiter 
 
 <sup>2</sup> Das Ausbildungsreglement ist zu veröffentlichen.
 
-Luzern, 20. September 2013
-
-Im Namen der Pädagogischen Hochschule Luzern Der Rektor: Prof. Dr. Hans-Rudolf Schärer
-
 [^art_46-1]: Vom Bildungs- und Kulturdepartement des Kantons Luzern genehmigt am 20. September 2013.
+
+G 2013 452
+
+## Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 20.09.2013 | 01.08.2013 | Erlass | Erstfassung | G 2013 452 |
+| 04.07.2014 | 01.04.2014 | Art. 4 | geändert | G 2014 296 |
+| 04.07.2014 | 01.04.2014 | Art. 12 | geändert | G 2014 296 |
+| 04.07.2014 | 01.04.2014 | Art. 14 Abs. 2 | geändert | G 2014 296 |
+| 04.07.2014 | 01.04.2014 | Art. 14 Abs. 4 | eingefügt | G 2014 296 |
+| 04.07.2014 | 01.04.2014 | Art. 15 Abs. 1<sup>bis</sup> | eingefügt | G 2014 296 |
+| 04.07.2014 | 01.04.2014 | Art. 15 Abs. 2 | geändert | G 2014 296 |
+| 04.07.2014 | 01.04.2014 | Art. 15 Abs. 3 | geändert | G 2014 296 |
+| 04.07.2014 | 01.04.2014 | Art. 15 Abs. 4 | geändert | G 2014 296 |
+| 07.01.2015 | 01.02.2015 | Art. 1 Abs. 2, d. | geändert | G 2015 40 |
+| 07.01.2015 | 01.02.2015 | Art. 6 | Titel geändert | G 2015 40 |
+| 07.01.2015 | 01.02.2015 | Art. 6 Abs. 1 | geändert | G 2015 40 |
+| 07.01.2015 | 01.02.2015 | Art. 6 Abs. 1 | geändert | G 2015 40 |
+| 07.01.2015 | 01.02.2015 | Art. 8 | geändert | G 2015 40 |
+| 07.01.2015 | 01.02.2015 | Art. 13 Abs. 1 | geändert | G 2015 40 |
+| 07.01.2015 | 01.02.2015 | Art. 16 Abs. 1, d. | geändert | G 2015 40 |
+| 07.01.2015 | 01.02.2015 | Art. 16 Abs. 2 | geändert | G 2015 40 |
+| 07.01.2015 | 01.02.2015 | Art. 20 Abs. 2 | geändert | G 2015 40 |
+| 07.01.2015 | 01.02.2015 | Art. 26 Abs. 5 | aufgehoben | G 2015 40 |
+| 07.01.2015 | 01.02.2015 | Art. 26 Abs. 7 | geändert | G 2015 40 |
+| 07.01.2015 | 01.02.2015 | Art. 26 Abs. 8 | geändert | G 2015 40 |
+| 07.01.2015 | 01.02.2015 | Art. 30 Abs. 1<sup>bis</sup> | eingefügt | G 2015 40 |
+| 07.01.2015 | 01.02.2015 | Art. 30 Abs. 1<sup>ter</sup> | eingefügt | G 2015 40 |
+| 07.01.2015 | 01.02.2015 | Art. 36 Abs. 1 | geändert | G 2015 40 |
