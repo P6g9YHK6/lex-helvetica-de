@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [110](110%20B%C3%BCrgerrechtsgesetz%20%28B%C3%BCG%20BL%29.md) | Bürgerrechtsgesetz | BüG BL | 2001-01-01 | 2014-03-01 ([BL 2014.004](https://bl.clex.ch/api/de/change_documents/file_dictionaries/8/pdf_file)) |
 | [111](111%20Anmeldungs-%20und%20Registergesetz%20%28ARG%29.md) | Anmeldungs- und Registergesetz | ARG | 1972-07-01 | 2014-06-01 |
-| [111.11](111.11%20Anmeldungs-%20und%20Registerverordnung%20%28ARV%29.md) | Anmeldungs- und Registerverordnung | ARV | 1973-11-01 | 2014-11-01 ([BL 2014.103](https://bl.clex.ch/api/de/change_documents/file_dictionaries/109/pdf_file)) |
+| [111.11](111.11%20Anmeldungs-%20und%20Registerverordnung%20%28ARV%29.md) | Anmeldungs- und Registerverordnung | ARV | 1973-11-01 | 2015-02-01 ([BL 2015.006](https://bl.clex.ch/api/de/change_documents/file_dictionaries/147/pdf_file)) |
 | [112](112%20Kantonales%20Gesetz%20%C3%BCber%20die%20Zwangsmassnahmen%20im%20Ausl%C3%A4nderrecht.md) | Kantonales Gesetz über die Zwangsmassnahmen im Ausländerrecht |  | 2006-01-01 | 2011-01-01 |
 | [112.10](112.10%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Ausl%C3%A4nderinnen%20und%20Ausl%C3%A4nder.md) | Verordnung zum Bundesgesetz über die Ausländerinnen und Ausländer |  | 2003-06-01 | 2013-07-01 |
 | [112.11](112.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Ausl%C3%A4nderrecht.md) | Verordnung über die Gebühren im Ausländerrecht |  | 2003-09-01 | 2013-03-01 |
