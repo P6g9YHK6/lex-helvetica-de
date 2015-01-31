@@ -2,8 +2,8 @@
 sr: "861"
 title: "Bundesgesetz vom 4. Oktober 2002 über Finanzhilfen für familienergänzende Kinderbetreuung (KBFHG)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/31"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/31/20110201/de"
-version_date: "2011-02-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/31/20150201/de"
+version_date: "2015-02-01"
 type: "Bundesgesetz"
 adopted: "2002-10-04"
 in_force_since: "2003-02-01"
@@ -12,7 +12,7 @@ source_format: "pdf-a"
 
 # Bundesgesetz über Finanzhilfen für familienergänzende Kinderbetreuung 
 
-vom 4. Oktober 2002 (Stand am 1. Februar 2011)
+vom 4. Oktober 2002 (Stand am 1. Februar 2015)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -65,7 +65,7 @@ beschliesst:
 
 - a. das Projekt Modellcharakter für die Weiterentwicklung der familienergänzenden Betreuung von Kindern im Vorschulalter hat und zur Schaffung von Betreuungsplätzen beiträgt;
 - b. das Projekt von den Kantonen oder Gemeinden, in denen es realisiert wird, finanziell unterstützt wird; und
-- c. die Kantone oder Gemeinden, die ein Gesuch um Finanzhilfen stellen oder ein von Dritten durchgeführtes Projekt mit Innovationscharakter mitfinanzieren, die familienergänzende Betreuung von Kindern im Vorschulalter finanziell gesamthaft weiterhin mindestens im selben Umfang unterstützen wie im Kalenderjahr vor dem Projektbeginn.[^art_3-2] Finanzhilfen für familienergänzende Kinderbetreuung. BG
+- c. die Kantone oder Gemeinden, die ein Gesuch um Finanzhilfen stellen oder ein von Dritten durchgeführtes Projekt mit Innovationscharakter mitfinanzieren, die familienergänzende Betreuung von Kindern im Vorschulalter finanziell gesamthaft weiterhin mindestens im selben Umfang unterstützen wie im Kalenderjahr vor dem Projektbeginn.[^art_3-2]
 
 [^art_3-1]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft vom 1. Febr. 2011 bis 31. Jan. 2015 (AS 2011 307; BBl 2010 1627). 
 [^art_3-2]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2010, in Kraft vom 1. Febr. 2011 bis 31. Jan. 2015 (AS 2011 307; BBl 2010 1627). 
@@ -144,8 +144,11 @@ Der Bundesrat erlässt die Ausführungsbestimmungen nach Anhörung der zuständi
 
 <sup>4</sup> Die Geltungsdauer des Gesetzes wird bis zum 31. Januar 2015 letztmals verlängert.[^art_10-1]
 
+<sup>5</sup> In Abweichung von Absatz 4 wird die Geltungsdauer dieses Gesetzes bis zum 31. Januar 2019 verlängert.[^art_10-2]
+
 [^art_10-1]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2010, in Kraft vom 1. Febr. 2011 bis 31. Jan. 2015 (AS 2011 307; BBl 2010 1627). 
+[^art_10-2]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft vom 1. Febr. 2015 bis 31. Jan. 2019 (AS 2015 513; BBl 2014 6619 6643). 
 
-Datum des Inkrafttretens: 1. Febr. 200314
+Datum des Inkrafttretens: 1. Febr. 200315
 
-<sup>14</sup> BRB vom 9. Dez. 2002. Dieses Gesetz gilt bis zum 31. Jan. 2011. 
+<sup>15</sup> BRB vom 9. Dez. 2002 
