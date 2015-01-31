@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Bereiche
 
@@ -26,3 +26,4 @@
 | [416.142](416.142%20Notengebung%20an%20den%20Berufsfachschulen.md) | Notengebung an den Berufsfachschulen |  | 1993-04-30 | 2010-08-01 ([SO GS 105, 129](https://bgs.so.ch/api/de/change_documents/file_dictionaries/715/pdf_file)) |
 | [416.143](416.143%20Festlegung%20der%20Unterrichtssprache%20an%20den%20Berufsschulen.md) | Festlegung der Unterrichtssprache an den Berufsschulen |  | 1990-02-01 | 1990-02-01 |
 | [416.144](416.144%20Reglement%20%C3%BCber%20das%20Qualifikationsverfahren%20im%20Fach%20Allgemeinbildung%E2%80%A6%20%28ABU-Pr%C3%BCfungsreglement%29.md) | Reglement über das Qualifikationsverfahren im Fach Allgemeinbildung in der beruflichen Grundbildung | ABU-Prüfungsreglement | 2013-08-01 | 2013-08-01 ([SO GS 2013, 17](https://bgs.so.ch/api/de/change_documents/file_dictionaries/910/pdf_file)) |
+| [416.145](416.145%20Promotionsreglement%20der%20H%C3%B6heren%20Fachschule%20Pflege%20%28HF%20Pflege%29.md) | Promotionsreglement der Höheren Fachschule Pflege | HF Pflege | 2015-02-01 | 2015-02-01 ([SO GS 2015, 1](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1015/pdf_file)) |
