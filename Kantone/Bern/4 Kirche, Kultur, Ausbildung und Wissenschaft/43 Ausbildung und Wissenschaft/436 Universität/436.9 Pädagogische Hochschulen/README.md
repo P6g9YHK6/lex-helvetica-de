@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [436.91](436.91%20Gesetz%20%C3%BCber%20die%20deutschsprachige%20P%C3%A4dagogische%20Hochschule%20%28PHG%29.md) | Gesetz über die deutschsprachige Pädagogische Hochschule | PHG | 2005-09-01 | 2014-01-01 |
 | [436.911](436.911%20Verordnung%20%C3%BCber%20die%20deutschsprachige%20P%C3%A4dagogische%20Hochschule%20%28PHV%29.md) | Verordnung über die deutschsprachige Pädagogische Hochschule | PHV | 2006-09-01 | 2014-01-01 |
-| [436.911.0](436.911.0%20Reglemente%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule%20%28PHBern%2C%20PHSt%29.md) | Reglemente der deutschsprachigen Pädagogischen Hochschule (PHBern) | PHSt | 2005-09-01 | 2014-01-01 |
+| [436.911.0](436.911.0%20Reglemente%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule%20%28PHBern%2C%20PHSt%29.md) | Reglemente der deutschsprachigen Pädagogischen Hochschule (PHBern) | PHSt | 2005-09-01 | 2015-02-01 |
 | [436.911.1](436.911.1%20Reglement%20%C3%BCber%20die%20Aufnahmepr%C3%BCfung%20f%C3%BCr%20den%20Studiengang%20Vorschulstufe%E2%80%A6%20%28Aufnahmepr%C3%BCfungsreglement%29.md) | Reglement über die Aufnahmeprüfung für den Studiengang Vorschulstufe und Primarstufe sowie den Studiengang Sekundarstufe I | Aufnahmeprüfungsreglement | 2005-04-26 | 2014-01-01 |
 | [436.911.10](436.911.10%20Reglement%20%C3%BCber%20die%20Entsch%C3%A4digung%20von%20Praxislehrkr%C3%A4ften%20mit%20Grundauftrag%20f%C3%BCr%20die%20gleichzeitige%E2%80%A6.md) | Reglement vom 13. Dezember 2005 über die Entschädigung von Praxislehrkräften mit Grundauftrag für die gleichzeitige Betreuung von mehreren Studierenden sowie für die teilzeitliche Betreuung von Studierenden |  | 2005-12-13 | 2005-12-13 |
 | [436.911.11](436.911.11%20Studien-%20und%20Pr%C3%BCfungsreglement%20f%C3%BCr%20das%20Fachdiplomstudium%20Sekundarstufe%20I.md) | Studien- und Prüfungsreglement vom 22. November 2005 für das Fachdiplomstudium Sekundarstufe I |  | 2005-11-22 | 2013-08-01 |
@@ -18,6 +18,7 @@
 | [436.911.13](436.911.13%20Reglement%20%C3%BCber%20die%20Delegation%20von%20Personalbefugnissen%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule.md) | Reglement vom 26. September 2006 über die Delegation von Personalbefugnissen der deutschsprachigen Pädagogischen Hochschule |  | 2006-09-26 | 2007-01-01 |
 | [436.911.14](436.911.14%20Finanzreglement%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule.md) | Finanzreglement der deutschsprachigen Pädagogischen Hochschule vom 27. August 2013 |  | 2013-08-27 | 2014-01-01 |
 | [436.911.15](436.911.15%20Studienreglement%20f%C3%BCr%20die%20Weiterbildungslehrg%C3%A4nge%20Certificates%20of%20Advanced%20Studies%20%28CAS%29%E2%80%A6%20%28DAS%29.md) | Studienreglement vom 1. Juni 2010 für die Weiterbildungslehrgänge Certificates of Advanced Studies (CAS) und Diplomas of Advanced Studies (DAS) |  | 2010-06-01 | 2011-08-01 |
+| [436.911.16](436.911.16%20Reglement%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Instituts%20f%C3%BCr%20Medienbildung.md) | Reglement vom 13. November 2012 über die Gebühren des Instituts für Medienbildung |  | 2012-11-13 | 2015-02-01 |
 | [436.911.17](436.911.17%20Reglement%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Dienstleistungen%20f%C3%BCr%20Dritte%20sowie%20die%20Kanzlei%E2%80%A6.md) | Reglement über die Gebühren für die Dienstleistungen für Dritte sowie die Kanzlei- und Bearbeitungsgebühren der deutschsprachigen Pädagogischen Hochschule |  | 2011-05-27 | 2011-08-01 |
 | [436.911.18](436.911.18%20Studienreglement%20f%C3%BCr%20den%20Weiterbildungslehrgang%20Master%20of%20Advanced%20Studies%20%28MAS%29%E2%80%A6.md) | Studienreglement vom 29. Juni 2009 für den Weiterbildungslehrgang Master of Advanced Studies (MAS) in Bildungsmanagement sowie für die Certificates of Advanced Studies (CAS) in Schulen leiten und führen und in Schul- und Qualitätsentwicklung und das Diploma of Advanced Studies (DAS) in Schulleitung |  | 2009-06-29 | 2011-08-01 |
 | [436.911.19](436.911.19%20Studienreglement%20von%2016.%20August%202011%20f%C3%BCr%20die%20Grundkurse%20SAB%20f%C3%BCr%20Mitarbeitende%20in%20Gemeinde%E2%80%A6.md) | Studienreglement von 16. August 2011 für die Grundkurse SAB für Mitarbeitende in Gemeinde- oder Schulbibliotheken |  | 2011-08-16 | 2013-03-01 |
