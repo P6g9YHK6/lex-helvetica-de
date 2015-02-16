@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 69](https://img.shields.io/badge/Erlasse-69-A3261F)
+![Erlasse: 70](https://img.shields.io/badge/Erlasse-70-A3261F)
 
 ## Erlasse
 
@@ -77,3 +77,4 @@
 | [0.362.380.060](0.362.380.060%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%20Nr.%E2%80%A6%20%282014%29.md) | Notenaustausch vom 6. Juni 2014 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) Nr. 509/2014 zur Änderung der Verordnung (EG) Nr. 539/2001 zur Aufstellung der Liste der Drittländer, deren Staatsangehörige beim Überschreiten der Aussengrenzen im Besitz eines Visums sein müssen (Weiterentwicklung des Schengen-Besitzstands) |  | 2014-06-06 | 2014-06-06 ([AS 2014 1715](https://fedlex.data.admin.ch/eli/oc/2014/328)) |
 | [0.362.380.061](0.362.380.061%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%20Nr.%E2%80%A6%20%282014%29.md) | Notenaustausch vom 25. Juni 2014 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) Nr. 656/2014 zur Festlegung von Regelungen für die Überwachung der Seeaussengrenzen im Rahmen der von FRONTEX koordinierten operativen Zusammenarbeit (Weiterentwicklung des Schengen-Besitzstands) |  | 2014-06-25 | 2014-06-25 ([AS 2014 2347](https://fedlex.data.admin.ch/eli/oc/2014/395)) |
 | [0.362.380.062](0.362.380.062%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%20Nr.%E2%80%A6%20%282013%29.md) | Notenaustausch vom 7. November 2013 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) Nr. 1053/2013 zur Einführung eines Evaluierungs- und Überwachungsmechanismus für die Überprüfung der Anwendung des Schengen-Besitzstands (Weiterentwicklung des Schengen-Besitzstands) |  | 2015-01-20 | 2015-01-20 ([AS 2015 339](https://fedlex.data.admin.ch/eli/oc/2015/42)) |
+| [0.362.380.063](0.362.380.063%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%20Nr.%E2%80%A6%20%282013%29.md) | Notenaustausch vom 21. November 2013 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) Nr. 1051/2013 zur Änderung des Schengener Grenzkodex zwecks Festlegung einer gemeinsamen Regelung für die vorübergehende Wiedereinführung von Kontrollen an den Binnengrenzen (Weiterentwicklung des Schengen-Besitzstands) |  | 2015-02-17 | 2015-02-17 ([AS 2015 685](https://fedlex.data.admin.ch/eli/oc/2015/114)) |
