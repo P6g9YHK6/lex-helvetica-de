@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [330.11](330.11%20Verordnung%20%C3%BCber%20den%20Straf-%20und%20Massnahmenvollzug%20sowie%20die%20Bew%C3%A4hrungshilfe%20%28Strafvollzugsverordnung%29.md) | Verordnung über den Straf- und Massnahmenvollzug sowie die Bewährungshilfe | Strafvollzugsverordnung | 2000-09-01 | 2013-01-01 ([OW OGS 2012, 029 - ABl 2012, 798](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1250/pdf_file)) |
+| [330.11](330.11%20Verordnung%20%C3%BCber%20den%20Straf-%20und%20Massnahmenvollzug%20sowie%20die%20Bew%C3%A4hrungshilfe%20%28Strafvollzugsverordnung%29.md) | Verordnung über den Straf- und Massnahmenvollzug sowie die Bewährungshilfe | Strafvollzugsverordnung | 2000-09-01 | 2015-03-01 ([OW OGS 2014, 052 - ABl 2014, 2168](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3946/pdf_file)) |
 | [330.111](330.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Bew%C3%A4hrungshilfe%20im%20Strafvollzug.md) | Ausführungsbestimmungen über die Bewährungshilfe im Strafvollzug |  | 2007-01-01 | 2013-01-01 ([OW OGS 2012, 048 - ABl 2012, 1201](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1269/pdf_file)) |
 | [330.21](330.21%20Gef%C3%A4ngnisordnung.md) | Gefängnisordnung |  | 1985-04-01 | 2011-01-01 ([OW OGS 2010, 033 - ABl 2010, 1030](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/527/pdf_file)) |
 | [330.211](330.211%20Ausf%C3%BChrungsbestimmungen%20zur%20Gef%C3%A4ngnisordnung.md) | Ausführungsbestimmungen zur Gefängnisordnung |  | 2005-03-01 | 2013-01-01 ([OW OGS 2012, 048 - ABl 2012, 1201](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1269/pdf_file)) |
