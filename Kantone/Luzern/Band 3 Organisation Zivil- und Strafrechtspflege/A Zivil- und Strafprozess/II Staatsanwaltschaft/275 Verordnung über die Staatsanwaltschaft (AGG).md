@@ -4,7 +4,7 @@ nr: "275"
 title: "Verordnung über die Staatsanwaltschaft"
 short: "AGG"
 link: "https://srl.lu.ch/app/de/texts_of_law/275"
-version_date: "2014-01-01"
+version_date: "2015-03-01"
 type: "Verordnung"
 adopted: "2010-12-14"
 in_force_since: "2008-08-01"
@@ -13,17 +13,17 @@ source_format: "pdf"
 
 # Nr. 275 Verordnung über die Staatsanwaltschaft 
 
-## vom 14. Dezember 2010* (Stand 1. Januar 2014)
+## vom 14. Dezember 2010* (Stand 1. März 2015)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 64 Absatz 3, 70 Absatz 3, 74 Absatz 3, 78 Absatz 2 und 87 Absatz 4 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren vom 10. Mai 2010 (JusG)[^vom_14_dezember_2010_stand_1_januar_2014-1], auf Artikel 367 Absatz 5 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^vom_14_dezember_2010_stand_1_januar_2014-2] und auf Artikel 14 Absatz 2 der Verordnung über das Strafregister (Vostra-Verordnung) vom 29. September 2006[^vom_14_dezember_2010_stand_1_januar_2014-3], auf Antrag des Justiz- und Sicherheitsdepartementes,
+gestützt auf die §§ 64 Absatz 3, 70 Absatz 3, 74 Absatz 3, 78 Absatz 2 und 87 Absatz 4 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren vom 10. Mai 2010 (JusG)[^vom_14_dezember_2010_stand_1_märz_2015-1], auf Artikel 367 Absatz 5 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^vom_14_dezember_2010_stand_1_märz_2015-2] und auf Artikel 14 Absatz 2 der Verordnung über das Strafregister (Vostra-Verordnung) vom 29. September 2006[^vom_14_dezember_2010_stand_1_märz_2015-3], auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-[^vom_14_dezember_2010_stand_1_januar_2014-1]: SRL Nr. 260 (G 2010 129). Gemäss Kantonaler Betäubungsmittelverordnung vom 3. Dezember 2013, in Kraft seit dem 1. Januar 2014 (G 2013 624), wurden im Ingress sowie in den §§ 4, 5 und 7 der Titel und die Abkürzung «Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010 (OGB)» in «Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren vom 10. Mai 2010 (JusG)» abgeändert. 
-[^vom_14_dezember_2010_stand_1_januar_2014-2]: SR 311.0
-[^vom_14_dezember_2010_stand_1_januar_2014-3]: SR 331
+[^vom_14_dezember_2010_stand_1_märz_2015-1]: SRL Nr. 260 (G 2010 129). Gemäss Kantonaler Betäubungsmittelverordnung vom 3. Dezember 2013, in Kraft seit dem 1. Januar 2014 (G 2013 624), wurden im Ingress sowie in den §§ 4, 5 und 7 der Titel und die Abkürzung «Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010 (OGB)» in «Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren vom 10. Mai 2010 (JusG)» abgeändert. 
+[^vom_14_dezember_2010_stand_1_märz_2015-2]: SR 311.0
+[^vom_14_dezember_2010_stand_1_märz_2015-3]: SR 331
 
 ## I. Gliederung und Leitung
 
@@ -111,7 +111,15 @@ beschliesst:
 
 <sup>1</sup> Die Luzerner Polizei leitet im Ordnungsbussenverfahren das ordentliche Strafverfahren gegen Erwachsene beim Übertretungsstrafrichter oder der Übertretungsstrafrichterin der Zentralen Dienste, gegen Jugendliche bei der Jugendanwaltschaft ein.
 
-<sup>2</sup> Der Übertretungsstrafrichter oder die Übertretungsstrafrichterin bei den Zentralen Diensten verwaltet die Ordnungsbussenverfahren und entscheidet in klaren Fällen. Er oder sie übermittelt die Akten der zuständigen Abteilung der Staatsanwaltschaft, insbesondere wenn weiter gehende Untersuchungshandlungen erforderlich sind. 5
+<sup>2</sup> Die Übertretungsstrafrichterinnen und -richter bei den Zentralen Diensten verfolgen und beurteilen die von der Luzerner Polizei zur Anzeige gebrachten Übertretungen.[^art_11-1] 5
+
+<sup>3</sup> Sie entscheiden über Einsprachen gegen Strafbefehle.[^art_11-2]
+
+<sup>4</sup> In Verfahren vor Gericht überträgt der zuständige leitende Staatsanwalt oder die zuständige leitende Staatsanwältin den Fall einem Staatsanwalt oder einer Staatsanwältin.[^art_11-3]
+
+[^art_11-1]: Fassung gemäss Änderung vom 3. Februar 2015, in Kraft seit dem 1. März 2015 (G 2015 82).
+[^art_11-2]: Eingefügt durch Änderung vom 3. Februar 2015, in Kraft seit dem 1. März 2015 (G 2015 82).
+[^art_11-3]: Eingefügt durch Änderung vom 3. Februar 2015, in Kraft seit dem 1. März 2015 (G 2015 82).
 
 ### § 12 Strafregisterdaten <a id="art-12"></a>
 
@@ -131,17 +139,15 @@ beschliesst:
 
 <sup>2</sup> Die zuständigen Staatsanwältinnen und -anwälte, die Jugendanwältinnen und -anwälte sowie die Übertretungsstrafrichterinnen und -richter erteilen der Polizei fallbezogene Weisungen und Aufträge.
 
-<sup>3</sup> Das Polizeikommando legt Dienstbefehle, die das Vorgehen im Ermittlungsverfahren regeln, dem Oberstaatsanwalt oder der Oberstaatsanwältin zur Genehmigung vor.
+<sup>3</sup> Das Polizeikommando legt Dienstbefehle, die das Vorgehen im Ermittlungsverfahren regeln, dem Oberstaatsanwalt oder der Oberstaatsanwältin zur Genehmigung vor. 6
 
 ### § 14 Mitteilungen an Behörden <a id="art-14"></a>
 
-<sup>1</sup> Die Staatsanwaltschaft informiert über die Eröffnung und die Erledigung von Strafverfahren bei Verbrechen und Vergehen gemäss § 87 Absatz 2 JusG insbesondere[^art_14-1] a. das Bildungs- und Kulturdepartement, wenn eine Lehrperson eines strafbaren Verhaltens beschuldigt wird, welche ihre Lehrtätigkeit beeinträchtigen könnte, b. die zuständigen Aufsichtsbehörden im Gesundheits- und Sozialdepartement bei Widerhandlungen gegen Bestimmungen über Arzneimittel und Medizinprodukte und wenn Angehörige universitärer Medizinalberufe und anderer Berufe im Gesundheitswesen oder weitere Personen in bewilligungspflichtigen Betrieben gemäss dem Gesundheitsgesetz vom 13. September 2005[^art_14-2] gegen die Betäubungsmittelgesetzge- 6
-
-bung verstossen oder eines anderen strafbaren Verhaltens beschuldigt werden, durch welches sie Berufspflichten verletzen könnten,[^art_14-3] c. die Schulleitung, wenn ein Schüler oder eine Schülerin die physische, psychische oder sexuelle Integrität von Dritten beeinträchtigt oder gefährdet, d. das Gesundheits- und Sozialdepartement, wenn eine Person, die gestützt auf die §§ 60 und 61 des Sozialhilfegesetzes vom 24. Oktober 1989[^art_14-4] betreut wird, eines strafbaren Verhaltens beschuldigt wird, welches den Betreuungsauftrag beeinträchtigen könnte[^art_14-5].
+<sup>1</sup> Die Staatsanwaltschaft informiert über die Eröffnung und die Erledigung von Strafverfahren bei Verbrechen und Vergehen gemäss § 87 Absatz 2 JusG insbesondere[^art_14-1] a. das Bildungs- und Kulturdepartement, wenn eine Lehrperson eines strafbaren Verhaltens beschuldigt wird, welche ihre Lehrtätigkeit beeinträchtigen könnte, b. die zuständigen Aufsichtsbehörden im Gesundheits- und Sozialdepartement bei Widerhandlungen gegen Bestimmungen über Arzneimittel und Medizinprodukte und wenn Angehörige universitärer Medizinalberufe und anderer Berufe im Gesundheitswesen oder weitere Personen in bewilligungspflichtigen Betrieben gemäss dem Gesundheitsgesetz vom 13. September 2005[^art_14-2] gegen die Betäubungsmittelgesetzgebung verstossen oder eines anderen strafbaren Verhaltens beschuldigt werden, durch welches sie Berufspflichten verletzen könnten,[^art_14-3] c. die Schulleitung, wenn ein Schüler oder eine Schülerin die physische, psychische oder sexuelle Integrität von Dritten beeinträchtigt oder gefährdet, d. das Gesundheits- und Sozialdepartement, wenn eine Person, die gestützt auf die §§ 60 und 61 des Sozialhilfegesetzes vom 24. Oktober 1989[^art_14-4] betreut wird, eines strafbaren Verhaltens beschuldigt wird, welches den Betreuungsauftrag beeinträchtigen könnte[^art_14-5].
 
 <sup>2</sup> Der Luzerner Polizei ist in der Regel durch Entscheid mitzuteilen, wie das Strafverfahren erledigt wurde, wenn die Polizei a. Massnahmen zu vollziehen hat, b. in gewerblichen und anderen Angelegenheiten als Bewilligungs- und Kontrollbehörde Strafanzeige eingereicht hat oder gestützt auf Strafentscheide verwaltungsrechtliche Massnahmen anordnen kann. In den übrigen Fällen kann die Staatsanwaltschaft die Polizei auf Anfrage hin über die ergangenen Strafentscheide informieren.
 
-<sup>3</sup> Die Staatsanwaltschaft informiert die Luzerner Polizei über Fälle gemäss Artikel 13 Absatz 1e und f der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 2009[^art_14-6].[^art_14-7]
+<sup>3</sup> Die Staatsanwaltschaft informiert die Luzerner Polizei über Fälle gemäss Artikel 13 Absatz 1e und f der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 2009[^art_14-6].[^art_14-7] 7
 
 [^art_14-1]: Fassung gemäss Kantonaler Betäubungsmittelverordnung vom 3. Dezember 2013, in Kraft seit dem 1. Januar 2014 (G 2013 624). 
 [^art_14-2]: SRL Nr. 800
@@ -157,7 +163,7 @@ bung verstossen oder eines anderen strafbaren Verhaltens beschuldigt werden, dur
 
 <sup>1</sup> Die Aufsichtsbehörden informieren sich gegenseitig über wichtige aufsichtsrechtliche Belange.
 
-<sup>2</sup> Das Justiz- und Sicherheitsdepartement ist insbesondere zu informieren, wenn Anhaltspunkte dafür bestehen, dass Angehörige der Strafverfolgungsbehörden in Ermittlungs- oder Untersuchungsverfahren dienstrechtliche Pflichten verletzt haben. Das Departement kann dem Regierungsrat die Einleitung einer Administrativuntersuchung beantragen. 7
+<sup>2</sup> Das Justiz- und Sicherheitsdepartement ist insbesondere zu informieren, wenn Anhaltspunkte dafür bestehen, dass Angehörige der Strafverfolgungsbehörden in Ermittlungs- oder Untersuchungsverfahren dienstrechtliche Pflichten verletzt haben. Das Departement kann dem Regierungsrat die Einleitung einer Administrativuntersuchung beantragen.
 
 ### § 16 Berichterstattung <a id="art-16"></a>
 
@@ -175,7 +181,7 @@ bung verstossen oder eines anderen strafbaren Verhaltens beschuldigt werden, dur
 
 <sup>1</sup> Der Oberstaatsanwalt oder die Oberstaatsanwältin informiert die Öffentlichkeit über die Tätigkeit der Staatsanwaltschaft.
 
-<sup>2</sup> Er oder sie erlässt Richtlinien über die Information der Öffentlichkeit und der Medien durch die Staatsanwältinnen und -anwälte sowie die Jugendanwältinnen und -anwälte im polizeilichen Ermittlungsverfahren und im Untersuchungsverfahren. Vorbehalten bleibt Artikel 74 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^art_17-1].
+<sup>2</sup> Er oder sie erlässt Richtlinien über die Information der Öffentlichkeit und der Medien durch die Staatsanwältinnen und -anwälte sowie die Jugendanwältinnen und -anwälte im polizeilichen Ermittlungsverfahren und im Untersuchungsverfahren. Vorbehalten bleibt Artikel 74 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^art_17-1]. 8
 
 <sup>3</sup> Im Übrigen gilt das Reglement über die Information der Öffentlichkeit durch den Regierungsrat und die kantonale Verwaltung (Informationsrichtlinien) vom 21. November 1997[^art_17-2].
 
@@ -184,7 +190,7 @@ bung verstossen oder eines anderen strafbaren Verhaltens beschuldigt werden, dur
 
 ### § 18 <a id="art-18"></a>
 
-Medienstelle Die Staatsanwaltschaft betreibt mit der Luzerner Polizei eine Medienstelle. 8
+Medienstelle Die Staatsanwaltschaft betreibt mit der Luzerner Polizei eine Medienstelle.
 
 ## VII. Schlussbestimmungen
 
