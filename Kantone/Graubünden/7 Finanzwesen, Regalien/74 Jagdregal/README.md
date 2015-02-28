@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [740.050](740.050%20Verordnung%20%C3%BCber%20die%20Wildschadenverh%C3%BCtung%20und%20Wildschadenverg%C3%BCtung%20im%20Wald%20%28VWW%29.md) | Verordnung über die Wildschadenverhütung und Wildschadenvergütung im Wald | VWW | 1999-04-01 | 2010-01-01 ([GR 2009-065](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2086/pdf_file)) |
 | [740.060](740.060%20Verordnung%20%C3%BCber%20die%20Jagdpatentgeb%C3%BChren%20%28JPGV%29.md) | Verordnung über die Jagdpatentgebühren | JPGV | 2007-06-01 | 2011-06-01 ([GR 2011-022](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2413/pdf_file)) |
 | [740.100](740.100%20Kantonale%20Jagdpr%C3%BCfungsverordnung%20%28KJPV%29.md) | Kantonale Jagdprüfungsverordnung | KJPV | 2005-02-01 | 2013-12-01 ([GR 2013-030](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2803/pdf_file)) |
+| [740.110](740.110%20Verordnung%20%C3%BCber%20die%20jagdliche%20Schiesspflicht%20%28VJSP%29.md) | Verordnung über die jagdliche Schiesspflicht | VJSP | 2015-03-01 | 2015-03-01 ([GR 2015-009](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3004/pdf_file)) |
 | [740.300](740.300%20Kantonale%20Hegeverordnung%20%28KHV%29.md) | Kantonale Hegeverordnung | KHV | 1998-10-27 | 2010-12-01 ([GR 2010-030](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2221/pdf_file)) |
 | [740.330](740.330%20Kantonale%20Steinwildverordnung%20%28KStV%29.md) | Kantonale Steinwildverordnung | KStV | 2005-01-01 | 2010-01-01 ([GR 2009-068](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2095/pdf_file)) |
 | [740.350](740.350%20Kantonale%20Jagdhundeverordnung%20%28JHV%29.md) | Kantonale Jagdhundeverordnung | JHV | 2004-02-15 | 2015-01-01 ([GR 2014-030](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2935/pdf_file)) |
