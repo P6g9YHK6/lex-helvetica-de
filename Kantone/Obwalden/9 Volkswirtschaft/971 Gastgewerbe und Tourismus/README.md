@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -16,4 +16,3 @@
 | [971.311](971.311%20Ausf%C3%BChrungsbestimmungen%20zur%20Tourismusverordnung%20%28AB%20TV%29.md) | Ausführungsbestimmungen zur Tourismusverordnung | AB TV | 1998-01-16 | 2013-01-01 ([OW OGS 2012, 066 - ABl 2012, 2031](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3823/pdf_file)) |
 | [971.312](971.312%20Weisungen%20zur%20Meldung%20von%20%C3%9Cbernachtungen%20nach%20Tourismusgesetz.md) | Weisungen zur Meldung von Übernachtungen nach Tourismusgesetz |  | 1998-01-16 | 2014-09-01 ([OW OGS 2014, 035 - ABl 2014, 1584](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3930/pdf_file)) |
 | [971.4](971.4%20Gesetz%20%C3%BCber%20das%20Campieren.md) | Gesetz über das Campieren |  | 2015-03-01 | 2015-03-01 ([OW OGS 2014, 056 - ABl 2014, 2202](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3950/pdf_file)) |
-| [971.41](971.41%20Verordnung%20%C3%BCber%20das%20Kampieren.md) | Verordnung über das Kampieren |  | 1977-05-01 | 2007-08-01 |
