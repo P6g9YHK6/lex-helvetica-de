@@ -21,7 +21,7 @@
 | [150.11](150.11%20Verordnung%20zum%20Personalgesetz%20%28Personalverordnung%29.md) | Verordnung zum Personalgesetz | Personalverordnung | 2005-07-01 | 2015-01-01 ([BL 2015.010](https://bl.clex.ch/api/de/change_documents/file_dictionaries/150/pdf_file)) |
 | [150.21](150.21%20Verordnung%20%C3%BCber%20den%20Umgang%20mit%20Personaldaten.md) | Verordnung über den Umgang mit Personaldaten |  | 2013-05-01 | 2014-05-01 |
 | [151.11](151.11%20Verordnung%20%C3%BCber%20den%20Sozialplan.md) | Verordnung über den Sozialplan |  | 2012-07-01 | 2015-01-01 ([BL 2015.010](https://bl.clex.ch/api/de/change_documents/file_dictionaries/150/pdf_file)) |
-| [153.11](153.11%20Verordnung%20zur%20Arbeitszeit.md) | Verordnung zur Arbeitszeit |  | 2004-01-01 | 2013-01-01 |
+| [153.11](153.11%20Verordnung%20zur%20Arbeitszeit.md) | Verordnung zur Arbeitszeit |  | 2004-01-01 | 2015-03-01 ([BL 2015.002](https://bl.clex.ch/api/de/change_documents/file_dictionaries/152/pdf_file)) |
 | [153.12](153.12%20Verordnung%20%C3%BCber%20die%20Lohnanspr%C3%BCche%20der%20Mitarbeiterinnen%20und%20Mitarbeiter%20bei%20Arbeitsunf%C3%A4higkeit%E2%80%A6.md) | Verordnung über die Lohnansprüche der Mitarbeiterinnen und Mitarbeiter bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls |  | 2002-12-01 | 2013-04-01 |
 | [153.13](153.13%20Verordnung%20%C3%BCber%20den%20Elternurlaub.md) | Verordnung über den Elternurlaub |  | 2005-07-01 | 2011-05-01 |
 | [153.15](153.15%20Verordnung%20%C3%BCber%20den%20Auslagenersatz.md) | Verordnung über den Auslagenersatz |  | 2005-01-01 | 2014-07-01 |
