@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [430.250](430.250%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20der%20Hotel-%20und%20Gastrofachfrau%20und%20des%20Hotel%E2%80%A6.md) | Verordnung über die berufliche Grundbildung der Hotel- und Gastrofachfrau und des Hotel- und Gastrofachmannes |  | 2008-08-01 | 2008-08-01 |
 | [430.300](430.300%20Verordnung%20%C3%BCber%20die%20Defizitfinanzierung%20der%20Institutionen%20der%20Berufsbildung%E2%80%A6%20%28Defizitverordnung%29.md) | Verordnung über die Defizitfinanzierung der Institutionen der Berufsbildung und weiterführender Bildungsangebote | Defizitverordnung | 2008-01-01 | 2015-01-01 ([GR 2014-026](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2923/pdf_file)) |
 | [430.350](430.350%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20Leistungserbringende%20ohne%20Defizitfinanzierung%E2%80%A6%20%28Beitragsverordnung%29.md) | Verordnung über Beiträge an Leistungserbringende ohne Defizitfinanzierung in der Berufsbildung und weiterführenden Bildungsangeboten | Beitragsverordnung | 2008-01-01 | 2008-01-01 ([GR 2008-012](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1759/pdf_file)) |
+| [430.400](430.400%20Kantonale%20Berufsmaturit%C3%A4tsverordnung%20%28kBMV%29.md) | Kantonale Berufsmaturitätsverordnung | kBMV | 2015-03-01 | 2015-03-01 ([GR 2015-011](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3010/pdf_file)) |
 | [430.500](430.500%20Beteiligung%20des%20Kantons%20Graub%C3%BCnden%20am%20Neu-Technikum%20Buchs.md) | Beteiligung des Kantons Graubünden am Neu-Technikum Buchs |  | 2005-11-01 | 2005-11-01 |
 | [430.510](430.510%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Technik%20Buchs.md) | Vereinbarung über die Hochschule für Technik Buchs |  | 2001-10-20 | 2001-10-20 |
 | [430.520](430.520%20Vereinbarung%20%C3%BCber%20die%20Beteiligung%20des%20Landes%20Vorarlberg%20am%20Neu-Technikum%20Buchs.md) | Vereinbarung über die Beteiligung des Landes Vorarlberg am Neu-Technikum Buchs |  | 1977-01-01 | 1977-01-01 |
