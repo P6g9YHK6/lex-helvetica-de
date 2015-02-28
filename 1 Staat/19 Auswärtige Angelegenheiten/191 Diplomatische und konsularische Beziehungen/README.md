@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [191.1](191.1%20Reglement%20des%20schweizerischen%20diplomatischen%20und%20konsularischen%20Dienstes.md) | Reglement des schweizerischen diplomatischen und konsularischen Dienstes vom 24. November 1967 |  | 1968-01-01 | 2008-01-01 ([AS 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
+| [191.1](191.1%20Reglement%20des%20schweizerischen%20diplomatischen%20und%20konsularischen%20Dienstes.md) | Reglement des schweizerischen diplomatischen und konsularischen Dienstes vom 24. November 1967 |  | 1968-01-01 | 2015-03-01 ([AS 2015 357](https://fedlex.data.admin.ch/eli/oc/2015/47)) |
 | [191.11](191.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20diplomatischen%20und%20konsularischen%20Vertretungen%20der%20Schweiz.md) | Verordnung vom 29. November 2006 über die Gebühren der diplomatischen und konsularischen Vertretungen der Schweiz |  | 2007-01-01 | 2007-01-01 ([AS 2006 5321](https://fedlex.data.admin.ch/eli/oc/2006/803)) |
