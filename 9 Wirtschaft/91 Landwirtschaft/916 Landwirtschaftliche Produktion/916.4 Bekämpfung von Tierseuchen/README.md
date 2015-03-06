@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Erlasse
 
@@ -25,7 +25,6 @@
 | [916.408](916.408%20Verordnung%20%C3%BCber%20die%20Informationssysteme%20f%C3%BCr%20den%20%C3%B6ffentlichen%20Veterin%C3%A4rdienst%20%28ISVet-V%29%20%282014%29.md) | Verordnung vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst (ISVet-V) | ISVet-V | 2014-07-01 | 2014-07-01 ([AS 2014 1691](https://fedlex.data.admin.ch/eli/oc/2014/325)) |
 | [916.441.22](916.441.22%20Verordnung%20%C3%BCber%20tierische%20Nebenprodukte%20%28VTNP%29.md) | Verordnung vom 25. Mai 2011 über tierische Nebenprodukte (VTNP) | VTNP | 2011-07-01 | 2014-07-01 ([AS 2014 1691](https://fedlex.data.admin.ch/eli/oc/2014/325)) |
 | [916.443.10](916.443.10%20Verordnung%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Tieren%20und%20Tierprodukten%20%28EDAV%29%20%282007%29.md) | Verordnung vom 18. April 2007 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten (EDAV) | EDAV | 2007-05-01 | 2014-08-01 ([AS 2014 2243](https://fedlex.data.admin.ch/eli/oc/2014/376)) |
-| [916.443.102](916.443.102%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Avi%C3%A4ren%20Influenza%20aus%E2%80%A6%20%282014%29.md) | Verordnung des BLV vom 11. November 2014 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus Deutschland |  | 2014-11-12 | 2014-12-31 ([AS 2015 29](https://fedlex.data.admin.ch/eli/oc/2015/9)) |
 | [916.443.102.5](916.443.102.5%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Avi%C3%A4ren%20Influenza%20aus%E2%80%A6.md) | Verordnung des BLV vom 16. Februar 2015 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus Bulgarien |  | 2015-02-18 | 2015-02-18 ([AS 2015 625](https://fedlex.data.admin.ch/eli/oc/2015/98)) |
 | [916.443.102.6](916.443.102.6%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Avi%C3%A4ren%20Influenza%20aus%E2%80%A6%20%282015%29.md) | Verordnung des BLV vom 4. März 2015 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus Ungarn |  | 2015-03-06 | 2015-03-06 ([AS 2015 789](https://fedlex.data.admin.ch/eli/oc/2015/146)) |
 | [916.443.104](916.443.104%20Verordnung%20des%20BVET%20%C3%BCber%20Massnahmen%20zur%20Bek%C3%A4mpfung%20des%20porcinen%20reproduktiven%20und%20respiratorischen%E2%80%A6.md) | Verordnung des BVET vom 5. Dezember 2012 über Massnahmen zur Bekämpfung des porcinen reproduktiven und respiratorischen Syndroms |  | 2012-12-05 | 2012-12-05 ([AS 2012 7177](https://fedlex.data.admin.ch/eli/oc/2012/872)) |
