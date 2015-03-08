@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [RiE 152.100](RiE%20152.100%20Gesch%C3%A4ftsordnung%20des%20Einwohnerrats%20der%20Einwohnergemeinde%20Riehen.md) | Geschäftsordnung des Einwohnerrats der Einwohnergemeinde Riehen |  | 2010-06-07 | 2014-10-03 |
+| [RiE 152.100](RiE%20152.100%20Gesch%C3%A4ftsordnung%20des%20Einwohnerrats%20der%20Einwohnergemeinde%20Riehen.md) | Geschäftsordnung des Einwohnerrats der Einwohnergemeinde Riehen |  | 2010-06-07 | 2015-03-09 ([BS 2015-013](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/28/pdf_file)) |
