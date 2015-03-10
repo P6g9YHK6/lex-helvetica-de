@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [1.1101](1.1101%20Verfassung%20des%20Kantons%20Uri.md) | Verfassung des Kantons Uri |  | 1985-01-01 | 2013-09-23 |
+| [1.1101](1.1101%20Verfassung%20des%20Kantons%20Uri.md) | Verfassung des Kantons Uri |  | 1985-01-01 | 2015-03-11 |
