@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [VII B](VII%20B/) | Erlasse ohne SR-Nummer | <details><summary>25 Erlasse, Inhalt anzeigen</summary>📂 <a href="VII%20B/531%20Allgemeines/">VII B/531</a> Allgemeines (5)<br>📂 <a href="VII%20B/532%20Konzessionen/">VII B/532</a> Konzessionen (20)</details> |
+| [VII B](VII%20B/) | Erlasse ohne SR-Nummer | <details><summary>26 Erlasse, Inhalt anzeigen</summary>📂 <a href="VII%20B/531%20Allgemeines/">VII B/531</a> Allgemeines (5)<br>📂 <a href="VII%20B/532%20Konzessionen/">VII B/532</a> Konzessionen (21)</details> |
