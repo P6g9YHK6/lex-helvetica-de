@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [111.100](111.100%20Verfassung%20des%20Kantons%20Basel-Stadt%20%5B1%5D.md) | Verfassung des Kantons Basel-Stadt [1] |  | 2000-07-01 | 2014-06-22 |
+| [111.100](111.100%20Verfassung%20des%20Kantons%20Basel-Stadt%20%5B1%5D.md) | Verfassung des Kantons Basel-Stadt [1] |  | 2000-07-01 | 2015-03-15 |
