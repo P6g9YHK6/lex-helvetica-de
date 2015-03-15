@@ -4,7 +4,7 @@ nr: "362"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 short: "EG KVG"
 link: "https://bl.clex.ch/app/de/texts_of_law/362"
-version_date: "2015-01-01"
+version_date: "2015-03-16"
 type: "Gesetz"
 adopted: "1996-03-25"
 in_force_since: "2004-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EG KVG)
 
-Vom 25.03.1996 (Stand 01.01.2015)
+Vom 25.03.1996 (Stand 16.03.2015)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -51,13 +51,15 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 ### § 5 … <a id="art-5"></a>
 
+## 2<sup>bis</sup> Zahlungsverzug der Versicherten
+
 ### § 6 Zahlungsverzug der Versicherten <a id="art-6"></a>
 
-<sup>1</sup> Die Krankenversicherer melden dem Kantonalen Sozialamt unverzüglich und unaufgefordert diejenigen Schuldnerinnen und Schuldner, die wegen ausstehender Prämien oder Kostenbeteiligungen in der obligatorischen Krankenpflegeversicherung betrieben werden.
+<sup>1</sup> Die Krankenversicherer melden der zuständigen Behörde unverzüglich und unaufgefordert diejenigen Versicherten, die wegen ausstehender Prämien oder Kostenbeteiligungen in der obligatorischen Krankenpflegeversicherung betrieben werden. Die Meldung umfasst die im Bundesrecht vorgesehenen Daten.
 
-<sup>2</sup> Das Kantonale Sozialamt informiert die kommunalen Sozialhilfebehörden.
+<sup>2</sup> Die Behörde informiert das kantonale Sozialamt über den Eingang der Meldung nach Absatz 1. Sie kann diesem die gemeldeten Daten weitergeben. Das kantonale Sozialamt informiert die kommunale Sozialhilfebehörde.
 
-<sup>3</sup> Die Sozialhilfebehörde berät die Personen und unterstützt sie bei Bedürftigkeit gemäss der Sozialhilfegesetzgebung.
+<sup>3</sup> Die Sozialhilfebehörde berät die ihr gemeldeten Versicherten und unterstützt sie bei Bedürftigkeit gemäss der Sozialhilfegesetzgebung.
 
 ### § 6a … <a id="art-6a"></a>
 
@@ -301,7 +303,7 @@ Fundstelle: GS 32.474
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/649)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/650)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -355,3 +357,8 @@ Fundstelle: GS 32.474
 | 08.05.2014 | 01.01.2015 | § 8a Abs. 2, Bst. b. | eingefügt | GS 2014.078 |
 | 08.05.2014 | 01.01.2015 | § 12 Abs. 2 | eingefügt | GS 2014.078 |
 | 08.05.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.078 |
+| 23.10.2014 | 16.03.2015 | Titel 2<sup>bis</sup> | eingefügt | GS 2015.016 |
+| 23.10.2014 | 16.03.2015 | § 6 Abs. 1 | geändert | GS 2015.016 |
+| 23.10.2014 | 16.03.2015 | § 6 Abs. 2 | geändert | GS 2015.016 |
+| 23.10.2014 | 16.03.2015 | § 6 Abs. 3 | geändert | GS 2015.016 |
+| 23.10.2014 | 16.03.2015 | Anhang 1 | Inhalt geändert | GS 2015.016 |
