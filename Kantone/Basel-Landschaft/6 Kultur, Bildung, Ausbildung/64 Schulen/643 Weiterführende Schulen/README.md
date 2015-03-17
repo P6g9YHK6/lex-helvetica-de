@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,5 @@
 | [643.23](643.23%20Verordnung%20%C3%BCber%20die%20Berufsmaturit%C3%A4t%20des%20Kantons%20Basel-Landschaft%20%28Vo%20BM%29.md) | Verordnung über die Berufsmaturität des Kantons Basel-Landschaft | Vo BM | 2015-01-01 | 2015-01-01 ([BL 2015.015](https://bl.clex.ch/api/de/change_documents/file_dictionaries/157/pdf_file)) |
 | [643.24](643.24%20Zeugnis-%20und%20Promotionsordnung%20des%20Regionalen%20Gymnasiums%20Laufental-Thierstein.md) | Zeugnis- und Promotionsordnung des Regionalen Gymnasiums Laufental-Thierstein |  | 2000-08-14 | 2000-08-14 |
 | [643.31](643.31%20Verordnung%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20der%20Fachmittelschule%20an%20den%20Gymnasien.md) | Verordnung über die Abschlussprüfungen der Fachmittelschule an den Gymnasien |  | 2004-08-01 | 2013-08-01 |
-| [643.331](643.331%20Reglement%20%C3%BCber%20die%20interkantonalen%20und%20kantonalen%20Pr%C3%BCfungen%20an%20der%20DMS%202%20Muttenz.md) | Reglement über die interkantonalen und kantonalen Prüfungen an der DMS 2 Muttenz |  | 2002-08-01 | 2002-08-01 |
 | [643.332](643.332%20Reglement%20%C3%BCber%20die%20Anerkennung%20des%20Abschlusszeugnisses%20der%20Diplommittelschule%202%20%28DMS%202%29%E2%80%A6.md) | Reglement über die Anerkennung des Abschlusszeugnisses der Diplommittelschule 2 (DMS 2) der Handelsschule des Kaufmännischen Vereins Baselland als kantonales Diplom |  | 1984-08-31 | 1984-08-31 |
 | [643.49](643.49%20Verordnung%20%C3%BCber%20das%20Nachdiplomstudium%20zur%20Sekundarlehrerin%20oder%20zum%20Sekundarlehrer%20Kanton%E2%80%A6.md) | Verordnung über das Nachdiplomstudium zur Sekundarlehrerin oder zum Sekundarlehrer Kanton Basel-Landschaft, Niveau A |  | 2003-08-01 | 2003-08-01 |
