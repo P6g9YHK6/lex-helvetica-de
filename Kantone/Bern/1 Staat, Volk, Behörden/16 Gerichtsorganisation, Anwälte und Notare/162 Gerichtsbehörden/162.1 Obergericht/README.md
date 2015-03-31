@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -18,3 +18,4 @@
 | [162.14](162.14%20Reglement%20%C3%BCber%20die%20Aufgaben%20und%20Kompetenzen%20der%20als%20Gerichtsschreiberinnen%20und%20Gerichtsschreiber%E2%80%A6.md) | Reglement über die Aufgaben und Kompetenzen der als Gerichtsschreiberinnen und Gerichtsschreiber tätigen Personen der Zivil- und Strafgerichtsbarkeit |  | 2011-01-01 | 2011-01-01 |
 | [162.15](162.15%20Reglement%20%C3%BCber%20die%20Zuweisung%20der%20Laienrichterinnen%20und%20Laienrichter%E2%80%A6%20%28Zuweisungsreglement%2C%20ZuwR%20OG%29.md) | Reglement über die Zuweisung der Laienrichterinnen und Laienrichter und Fachrichterinnen und Fachrichter auf die Regionalgerichte und die regionalen Schlichtungsbehörden | Zuweisungsreglement, ZuwR OG | 2011-01-01 | 2013-01-01 |
 | [162.16](162.16%20Reglement%20%C3%BCber%20die%20Aufbewahrung%20der%20Unterlagen%20der%20erst%E2%80%A6%20%28Aufbewahrungsreglement%2C%20AR%20ZSG%29.md) | Reglement über die Aufbewahrung der Unterlagen der erst- und oberinstanzlichen Zivil- und Strafgerichte | Aufbewahrungsreglement, AR ZSG | 2011-01-01 | 2011-01-01 |
+| [162.17](162.17%20Reglement%20%C3%BCber%20die%20Delegation%20von%20Personalbefugnissen%20des%20Obergerichts%20%28DelR%20OG%29.md) | Reglement über die Delegation von Personalbefugnissen des Obergerichts | DelR OG | 2015-04-01 | 2015-04-01 |
