@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,5 +16,4 @@
 | [946.202.8](946.202.8%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20von%20Versandkontrollen.md) | Verordnung vom 17. Mai 1995 über die Durchführung von Versandkontrollen |  | 1995-07-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [946.203](946.203%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Personen%20und%20Organisationen%20mit%20Verbindungen%20zu%20Usama%20bin%E2%80%A6.md) | Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban |  | 2000-10-03 | 2015-03-25 ([AS 2015 983](https://fedlex.data.admin.ch/eli/oc/2015/181)) |
 | [946.206](946.206%20Verordnung%20%C3%BCber%20Wirtschaftsmassnahmen%20gegen%C3%BCber%20der%20Republik%20Irak.md) | Verordnung vom 7. August 1990 über Wirtschaftsmassnahmen gegenüber der Republik Irak |  | 1990-08-07 | 2013-02-01 ([AS 2013 255](https://fedlex.data.admin.ch/eli/oc/2013/35)) |
-| [946.207](946.207%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20bestimmten%20Personen%20aus%20der%20ehemaligen%20Bundesrepublik%E2%80%A6.md) | Verordnung vom 23. Juni 1999 über Massnahmen gegenüber bestimmten Personen aus der ehemaligen Bundesrepublik Jugoslawien |  | 1999-07-16 | 2013-02-01 ([AS 2013 255](https://fedlex.data.admin.ch/eli/oc/2013/35)) |
 | [946.209.2](946.209.2%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Simbabwe.md) | Verordnung vom 19. März 2002 über Massnahmen gegenüber Simbabwe |  | 2002-03-20 | 2014-03-12 ([AS 2014 633](https://fedlex.data.admin.ch/eli/oc/2014/137)) |
