@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [122.20](122.20%20Einf%C3%BChrungsgesetz%20zum%20Ausl%C3%A4nder-%20und%20zum%20Asylgesetz%20%28EG%20AuG%20und%20AsylG%29.md) | Einführungsgesetz zum Ausländer- und zum Asylgesetz | EG AuG und AsylG | 2010-01-01 | 2013-11-01 |
 | [122.201](122.201%20Einf%C3%BChrungsverordnung%20zum%20Ausl%C3%A4nder-%20und%20zum%20Asylgesetz%20%28EV%20AuG%20und%20AsylG%29.md) | Einführungsverordnung zum Ausländer- und zum Asylgesetz | EV AuG und AsylG | 2010-01-01 | 2015-01-01 |
+| [122.202](122.202%20Verordnung%20%C3%BCber%20den%20Vollzug%20freiheitsentziehender%20Zwangsmassnahmen%20des%20Ausl%C3%A4nderrechts%20%28VZAV%29.md) | Verordnung über den Vollzug freiheitsentziehender Zwangsmassnahmen des Ausländerrechts | VZAV | 2015-04-01 | 2015-04-01 |
 | [122.26](122.26%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20in%20Fremdenpolizeisachen%20%28EV%20GebV-AIG%29.md) | Verordnung über die Gebühren in Fremdenpolizeisachen | EV GebV-AIG | 2003-01-01 | 2011-03-01 |
