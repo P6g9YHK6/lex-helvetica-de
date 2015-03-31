@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [410.13](410.13%20Verordnung%20%C3%BCber%20die%20Ben%C3%BCtzung%20von%20R%C3%A4umlichkeiten%2C%20Anlagen%20und%20Einrichtungen%E2%80%A6%20%28Schulraumverordnung%29.md) | Verordnung über die Benützung von Räumlichkeiten, Anlagen und Einrichtungen kantonaler Schulen durch Dritte | Schulraumverordnung | 1998-08-01 | 1998-08-01 |
 | [410.3](410.3%20Gesetz%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Z%C3%BCrich%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Gesetz über den Beitritt des Kantons Zürich zum Konkordat über die Schulkoordination |  | 1971-06-06 | 1971-06-06 |
 | [410.31](410.31%20Gesetz%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%E2%80%A6%20%28HarmoS-Konkordat%29.md) | Gesetz über den Beitritt zur interkantonalen Vereinbarung über die Harmonisierung der obligatorischen Schule | HarmoS-Konkordat | 2009-08-01 | 2009-08-01 |
+| [410.32](410.32%20Gesetz%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28Sonderp%C3%A4dagogik-Konkordat%29.md) | Gesetz über den Beitritt zur Interkantonalen Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik | Sonderpädagogik-Konkordat | 2015-04-01 | 2015-04-01 |
 | [410.4](410.4%20Gesetz%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Z%C3%BCrich%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Gesetz über den Beitritt des Kantons Zürich zur Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1997-04-01 | 2008-01-01 |
 | [410.411](410.411%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Lehrdiplome%20f%C3%BCr%20Maturit%C3%A4tsschulen.md) | Reglement über die Anerkennung der Lehrdiplome für Maturitätsschulen |  | 1998-08-01 | 1998-08-01 |
 | [410.412](410.412%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Lehrdiplome%20in%20Schulischer%20Heilp%C3%A4dagogik.md) | Reglement über die Anerkennung der Lehrdiplome in Schulischer Heilpädagogik |  | 1999-01-01 | 1999-01-01 |
