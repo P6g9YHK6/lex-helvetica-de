@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 55](https://img.shields.io/badge/Erlasse-55-A3261F)
+![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
 
 ## Erlasse
 
@@ -34,7 +34,6 @@
 | [672.931.41](672.931.41%20Verordnung%20zum%20schweizerisch-d%C3%A4nischen%20Doppelbesteuerungsabkommen%20%28Einkommens-%20und%20Verm%C3%B6genssteuern%29.md) | Verordnung vom 18. Dezember 1974 zum schweizerisch-dänischen Doppelbesteuerungsabkommen (Einkommens- und Vermögenssteuern) |  | 1975-01-01 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [672.933.21](672.933.21%20Verordnung%20zum%20schweizerisch-spanischen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 6. September 2006 zum schweizerisch-spanischen Doppelbesteuerungsabkommen |  | 2007-06-01 | 2007-06-01 ([AS 2007 2075](https://fedlex.data.admin.ch/eli/oc/2007/295)) |
 | [672.933.6](672.933.6%20Bundesgesetz%20%C3%BCber%20die%20Umsetzung%20des%20FATCA-Abkommens%20mit%20den%20Vereinigten%20Staaten%20%28FATCA-Gesetz%29.md) | Bundesgesetz vom 27. September 2013 über die Umsetzung des FATCA-Abkommens zwischen der Schweiz und den Vereinigten Staaten (FATCA-Gesetz) |  | 2014-06-30 | 2014-06-30 ([AS 2014 1575](https://fedlex.data.admin.ch/eli/oc/2014/314)) |
-| [672.933.60](672.933.60%20FATCA-Verordnung.md) | FATCA-Verordnung vom 6. Juni 2014 |  | 2014-06-30 | 2014-06-30 ([AS 2014 1583](https://fedlex.data.admin.ch/eli/oc/2014/315)) |
 | [672.933.61](672.933.61%20Verordnung%20zum%20schweizerisch-amerikanischen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 15. Juni 1998 zum schweizerisch-amerikanischen Doppelbesteuerungsabkommen vom 2. Oktober 1996 |  | 1998-02-01 | 2011-11-30 ([AS 2011 5259](https://fedlex.data.admin.ch/eli/oc/2011/756)) |
 | [672.934.5](672.934.5%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 18. Juni 2010 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Finnland |  | 2010-12-19 | 2010-12-19 ([AS 2010 5949](https://fedlex.data.admin.ch/eli/oc/2010/852)) |
 | [672.934.50](672.934.50%20Bundesbeschluss%20%C3%BCber%20eine%20Erg%C3%A4nzung%20des%20Doppelbesteuerungsabkommens%20mit%20Finnland.md) | Bundesbeschluss vom 23. Dezember 2011 über eine Ergänzung des Doppelbesteuerungsabkommens zwischen der Schweiz und Finnland |  | 2013-02-03 | 2013-02-03 ([AS 2013 341](https://fedlex.data.admin.ch/eli/oc/2013/59)) |
