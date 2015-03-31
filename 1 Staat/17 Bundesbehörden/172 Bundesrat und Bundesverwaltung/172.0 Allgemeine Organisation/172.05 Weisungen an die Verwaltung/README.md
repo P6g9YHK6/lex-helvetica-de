@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [172.056.1](172.056.1%20Bundesgesetz%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28B%C3%B6B%29.md) | Bundesgesetz vom 16. Dezember 1994 über das öffentliche Beschaffungswesen (BöB) | BöB | 1996-01-01 | 2014-01-01 ([AS 2013 4395](https://fedlex.data.admin.ch/eli/oc/2013/779)) |
+| [172.056.1](172.056.1%20Bundesgesetz%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28B%C3%B6B%29.md) | Bundesgesetz vom 16. Dezember 1994 über das öffentliche Beschaffungswesen (BöB) | BöB | 1996-01-01 | 2015-04-01 ([AS 2015 773](https://fedlex.data.admin.ch/eli/oc/2015/140)) |
 | [172.056.11](172.056.11%20Verordnung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28V%C3%B6B%29.md) | Verordnung vom 11. Dezember 1995 über das öffentliche Beschaffungswesen (VöB) | VöB | 1996-01-01 | 2010-08-01 ([AS 2010 3175](https://fedlex.data.admin.ch/eli/oc/2010/427)) |
 | [172.056.111](172.056.111%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Nichtunterstellung%20unter%20das%20%C3%B6ffentliche%20Beschaffungswesen.md) | Verordnung des UVEK vom 18. Juli 2002 über die Nichtunterstellung unter das öffentliche Beschaffungswesen |  | 2002-09-01 | 2007-10-01 ([AS 2007 4519](https://fedlex.data.admin.ch/eli/oc/2007/634)) |
 | [172.056.12](172.056.12%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Anpassung%20der%20Schwellenwerte%20im%20%C3%B6ffentlichen%20Beschaffungswesen%E2%80%A6.md) | Verordnung des WBF vom 2. Dezember 2013 über die Anpassung der Schwellenwerte im öffentlichen Beschaffungswesen für die Jahre 2014 und 2015 |  | 2014-01-01 | 2014-01-01 ([AS 2013 4395](https://fedlex.data.admin.ch/eli/oc/2013/779)) |
