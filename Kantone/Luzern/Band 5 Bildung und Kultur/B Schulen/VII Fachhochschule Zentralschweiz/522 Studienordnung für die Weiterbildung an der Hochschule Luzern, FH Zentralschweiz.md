@@ -3,7 +3,7 @@ canton: "LU"
 nr: "522"
 title: "Studienordnung für die Weiterbildung an der Hochschule Luzern, FH Zentralschweiz"
 link: "https://srl.lu.ch/app/de/texts_of_law/522"
-version_date: "2014-09-01"
+version_date: "2015-04-01"
 type: "Interkantonale Vereinbarung"
 adopted: "2013-09-04"
 in_force_since: "2001-10-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 522 Studienordnung für die Weiterbildung an der Hochschule Luzern, FH Zentralschweiz 
 
-## vom 4. September 2013* (Stand 1. September 2014)
+## vom 4. September 2013* (Stand 1. April 2015)
 
 Der Fachhochschulrat der Hochschule Luzern,
 
-gestützt auf die Artikel 14 Absatz 1 und 22 Unterabsatz k der Zentralschweizer Fachhochschul-Vereinbarung (FHZ-Vereinbarung) vom 15. September 2011[^vom_4_september_2013_stand_1_september_2-1],
+gestützt auf die Artikel 14 Absatz 1 und 22 Unterabsatz k der Zentralschweizer Fachhochschul-Vereinbarung (FHZ-Vereinbarung) vom 15. September 2011[^vom_4_september_2013_stand_1_april_2015-1],
 
 beschliesst:
 
-[^vom_4_september_2013_stand_1_september_2-1]: SRL Nr. 520
+[^vom_4_september_2013_stand_1_april_2015-1]: SRL Nr. 520
 
 ## I. Allgemeines
 
@@ -182,14 +182,14 @@ CAS-Programm Während eines CAS-Programms sind mindestens 10 ECTS-Credits zu erw
 
 <sup>6</sup> Die DAS- und CAS-Urkunden werden von der Direktorin oder dem Direktor des zuständigen Departementes der Hochschule Luzern ausgestellt und gegebenenfalls von weiteren in den Studienreglementen bezeichneten Personen mitunterzeichnet. 8
 
-#### Art. 25 <a id="art-25"></a>
-
-Titel Die verliehenen Titel lauten: a. für ein eidgenössisch anerkanntes MAS-Programm der geschützte Titel
+#### Art. 25 Titel Die verliehenen Titel lauten: a. für ein MAS-Programm <a id="art-25"></a>
 
 - «Master of Advanced Studies Hochschule Luzern/FHZ in [Bezeichnung der Richtung]» (Abkürzung: MAS Hochschule Luzern/FHZ) oder
-- «Executive Master of Business Administration Hochschule Luzern/FHZ» (Abkürzung: EMBA Hochschule Luzern/FHZ),
+- «Executive Master of Business Administration Hochschule Luzern/FHZ» (Abkürzung: EMBA Hochschule Luzern/FHZ),[^art_25-1]
 
 b. für ein DAS-Programm «Diploma of Advanced Studies Hochschule Luzern/FHZ in [Bezeichnung der Richtung]» (Abkürzung: DAS Hochschule Luzern/FHZ), c. für ein CAS-Programm «Certificate of Advanced Studies Hochschule Luzern/FHZ in [Bezeichnung der Richtung]» (Abkürzung: CAS Hochschule Luzern/FHZ).
+
+[^art_25-1]: Fassung gemäss Änderung vom 1. April 2015, in Kraft seit dem 1. April 2015 (G 2015 165).
 
 ## IV. Rechte und Pflichten der Studierenden
 
