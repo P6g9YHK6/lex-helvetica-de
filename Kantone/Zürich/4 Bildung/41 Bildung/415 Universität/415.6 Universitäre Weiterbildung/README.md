@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Erlasse
 
@@ -32,9 +32,10 @@
 | [415.634](415.634%20Verordnung%20%C3%BCber%20den%20Weiterbildungsstudiengang%20DAS%20in%20kognitiv-verhaltenstherapeutischer%20Supervision%E2%80%A6.md) | Verordnung über den Weiterbildungsstudiengang DAS in kognitiv-verhaltenstherapeutischer Supervision an der Philosophischen Fakultät der Universität Zürich |  | 2011-06-01 | 2011-06-01 |
 | [415.635](415.635%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20Master%20in%20Public%20Health%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und Master in Public Health an den Medizinischen Fakultäten der Universitäten Basel, Bern und Zürich |  | 2011-06-01 | 2011-06-01 |
 | [415.636](415.636%20Verordnung%20%C3%BCber%20den%20Weiterbildungsstudiengang%20MAS%20in%20Kognitiver%20Verhaltenstherapie%20mit%20Schwerpunkt%E2%80%A6.md) | Verordnung über den Weiterbildungsstudiengang MAS in Kognitiver Verhaltenstherapie mit Schwerpunkt Kinder und Jugendliche an der Philosophischen Fakultät der Universität Zürich |  | 2011-09-01 | 2011-09-01 |
-| [415.637](415.637%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%20Grundlagen%20der%20Forensischen%20Psychiatrie%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS Grundlagen der Forensischen Psychiatrie und Vollzugsspezialisierung sowie DAS und MAS in Forensischen Wissenschaften an der Medizinischen Fakultät der Universität Zürich |  | 2011-09-01 | 2011-09-01 |
+| [415.637](415.637%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%20in%20Grundlagen%20der%20Forensischen%20Wissenschaften%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS in Grundlagen der Forensischen Wissenschaften sowie DAS und MAS in Forensischen Wissenschaften an der Medizinischen Fakultät der Universität Zürich |  | 2011-09-01 | 2015-04-01 |
 | [415.638](415.638%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20Executive%20Master%20in%20Art%20Market%20Studies%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und Executive Master in Art Market Studies an der Philosophischen Fakultät der Universität Zürich |  | 2011-09-01 | 2011-09-01 |
 | [415.639](415.639%20Verordnung%20%C3%BCber%20den%20Weiterbildungsstudiengang%20MAS%20in%20Schulpsychologie%20an%20der%20Philosophischen%E2%80%A6.md) | Verordnung über den Weiterbildungsstudiengang MAS in Schulpsychologie an der Philosophischen Fakultät der Universität Zürich |  | 2011-10-01 | 2011-10-01 |
 | [415.641](415.641%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20DAS%20und%20MAS%20in%20Head%20and%20Neck%20Oncology%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge DAS und MAS in Head and Neck Oncology an der Medizinischen Fakultät der Universität Zürich |  | 2012-10-01 | 2012-10-01 |
 | [415.642](415.642%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20DAS%20und%20MAS%20in%20%C3%84rztlicher%20Psychotherapie%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge DAS und MAS in Ärztlicher Psychotherapie an der Medizinischen Fakultät der Universität Zürich |  | 2012-12-01 | 2012-12-01 |
 | [415.643](415.643%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%20und%20DAS%20in%20Entwicklungsp%C3%A4diatrie%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS und DAS in Entwicklungspädiatrie an der Medizinischen Fakultät der Universität Zürich |  | 2012-12-01 | 2012-12-01 |
+| [415.644](415.644%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%20in%20Organizational%20Health%20Development%20sowie%20CAS%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS in Organizational Health Development sowie CAS, DAS und MAS in Work + Health an der Medizinischen Fakultä t der Universität Zürich und der Faculté de biologie et de médecine der Universität Lausanne |  | 2015-04-01 | 2015-04-01 |
