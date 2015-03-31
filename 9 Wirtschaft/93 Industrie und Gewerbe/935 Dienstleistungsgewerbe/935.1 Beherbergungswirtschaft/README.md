@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [935.12](935.12%20Bundesgesetz%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Beherbergungswirtschaft.md) | Bundesgesetz vom 20. Juni 2003 über die Förderung der Beherbergungswirtschaft |  | 2003-12-15 | 2013-01-01 ([AS 2012 3655](https://fedlex.data.admin.ch/eli/oc/2012/419)) |
-| [935.121](935.121%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Beherbergungswirtschaft.md) | Verordnung vom 26. November 2003 zum Bundesgesetz über die Förderung der Beherbergungswirtschaft |  | 2003-12-15 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
+| [935.121](935.121%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Beherbergungswirtschaft.md) | Verordnung vom 18. Februar 2015 über die Förderung der Beherbergungswirtschaft |  | 2015-04-01 | 2015-04-01 ([AS 2015 727](https://fedlex.data.admin.ch/eli/oc/2015/125)) |
