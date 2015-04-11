@@ -2,14 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [293](293%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Sursee%2C%20B%C3%BCron-Triengen%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Sursee, Büron-Triengen, Grosswangen, Knutwil-Mauensee und Buttisholz-Nottwil zu einem Betreibungskreis |  | 2014-08-31 | 2014-08-31 |
-| [295](295%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20Betreibungskreise%20Greppen%20und%20Weggis%20zu%20einem%E2%80%A6.md) | Grossratsbeschluss über die Vereinigung der Betreibungskreise Greppen und Weggis zu einem Betreibungskreis |  | 1991-06-30 | 1991-06-30 |
 | [298](298%20Beschluss%20%C3%BCber%20die%20Aufteilung%20des%20Betreibungskreises%20Gettnau-Ohmstal%20in%20die%20Betreibungskreise%E2%80%A6.md) | Beschluss über die Aufteilung des Betreibungskreises Gettnau-Ohmstal in die Betreibungskreise Gettnau und Ohmstal |  | 1997-09-23 | 2008-09-07 |
 | [670](670%20Gesetz%20%C3%BCber%20die%20Gewinnung%20von%20Bodensch%C3%A4tzen%20und%20die%20Nutzung%20des%20Untergrunds.md) | Gesetz über die Gewinnung von Bodenschätzen und die Nutzung des Untergrunds |  | 2002-01-01 | 2014-01-01 ([LU 2013-65](https://srl.lu.ch/api/de/change_documents/file_dictionaries/22/pdf_file)) |
 | [671](671%20Beschluss%20%C3%BCber%20die%20Zust%C3%A4ndigkeiten%20nach%20dem%20Gesetz%20%C3%BCber%20die%20Gewinnung%20von%20Bodensch%C3%A4tzen%E2%80%A6.md) | Beschluss über die Zuständigkeiten nach dem Gesetz über die Gewinnung von Bodenschätzen und die Nutzung des Untergrunds |  | 2014-01-01 | 2014-01-01 ([LU 2013-99](https://srl.lu.ch/api/de/change_documents/file_dictionaries/39/pdf_file)) |
