@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 99](https://img.shields.io/badge/Erlasse-99-A3261F)
+![Erlasse: 100](https://img.shields.io/badge/Erlasse-100-A3261F)
 
 ## Erlasse
 
@@ -40,6 +40,7 @@
 | [0.975.233.4](0.975.233.4%20Abkommen%20mit%20der%20Republik%20Estland%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281992%29.md) | Abkommen vom 21. Dezember 1992 zwischen der Schweizerischen Eidgenossenschaft und der Republik Estland über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1993-08-18 | 1993-08-18 ([AS 1996 1787](https://fedlex.data.admin.ch/eli/oc/1996/1787_1787_1787)) |
 | [0.975.234.1](0.975.234.1%20Abkommen%20mit%20der%20Demokratischen%20Bundesrepublik%20%C3%84thiopien%20%C3%BCber%20die%20F%C3%B6rderung%E2%80%A6%20%281998%29.md) | Abkommen vom 26. Juni 1998 zwischen der Schweizerischen Eidgenossenschaft und der Demokratischen Bundesrepublik Äthiopien über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1998-12-07 | 1998-12-07 ([AS 2001 1967](https://fedlex.data.admin.ch/eli/oc/2001/297)) |
 | [0.975.235.8](0.975.235.8%20Abkommen%20mit%20der%20Republik%20Gambia%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281993%29.md) | Abkommen vom 22. November 1993 zwischen der Schweizerischen Eidgenossenschaft und der Republik Gambia über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1994-03-30 | 1994-03-30 ([AS 1999 2173](https://fedlex.data.admin.ch/eli/oc/1999/343)) |
+| [0.975.236.0](0.975.236.0%20Abkommen%20mit%20Georgien%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%20von%20Investitionen%20%28mit%20Prot.%29.md) | Abkommen vom 3. Juni 2014 zwischen der Schweizerischen Eidgenossenschaft und Georgien über die Förderung und den gegenseitigen Schutz von Investitionen (mit Prot.) |  | 2015-04-17 | 2015-04-17 ([AS 2015 1375](https://fedlex.data.admin.ch/eli/oc/2015/286)) |
 | [0.975.236.3](0.975.236.3%20Abkommen%20mit%20der%20Republik%20Ghana%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281991%29.md) | Abkommen vom 8. Oktober 1991 zwischen der Schweizerischen Eidgenossenschaft und der Republik Ghana über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1993-06-16 | 1993-06-16 ([AS 1999 1640](https://fedlex.data.admin.ch/eli/oc/1999/249)) |
 | [0.975.237.6](0.975.237.6%20Abkommen%20mit%20der%20Republik%20Guatemala%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%282002%29.md) | Abkommen vom 9. September 2002 zwischen der Schweizerischen Eidgenossenschaft und der Republik Guatemala über die Förderung und den gegenseitigen Schutz von Investitionen |  | 2005-05-03 | 2005-05-03 ([AS 2006 2087](https://fedlex.data.admin.ch/eli/oc/2006/330)) |
 | [0.975.241.4](0.975.241.4%20Abkommen%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%20von%20Investitionen%20mit%20der%20Republik%E2%80%A6%20%281993%29.md) | Abkommen vom 14. Oktober 1993 über die Förderung und den gegenseitigen Schutz von Investitionen zwischen der Schweizerischen Eidgenossenschaft und der Republik Honduras |  | 1998-08-31 | 1998-08-31 ([AS 2004 4117](https://fedlex.data.admin.ch/eli/oc/2004/605)) |
