@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 89](https://img.shields.io/badge/Erlasse-89-A3261F)
+![Erlasse: 90](https://img.shields.io/badge/Erlasse-90-A3261F)
 
 ## Erlasse
 
@@ -95,5 +95,6 @@
 | [731.150.210](731.150.210%20Bebauungsplan%20210%20-%20Basel%20Aeschengraben%20%28Areal%29-Nauenstrasse-Parkweg%20%28BP%20210%29.md) | Bebauungsplan 210: Basel Aeschengraben (Areal) / Nauenstrasse / Parkweg | BP 210 | 2014-05-04 | 2014-05-04 |
 | [731.150.211](731.150.211%20Bebauungsplan%20211%20-%20Basel%20Dreispitz%20%28Depot%29-M%C3%BCnchensteinerstrasse-Walkeweg-Ir%C3%A8ne%E2%80%A6%20%28BP%20211%29.md) | Bebauungsplan 211: Basel Dreispitz (Depot) / Münchensteinerstrasse / Walkeweg / Irène Zurkinden-Platz | BP 211 | 2014-07-25 | 2014-07-25 |
 | [731.150.212](731.150.212%20Bebauungsplan%20212%20-%20Basel%20Friedrich%20Miescher-Strasse-Flughafenstrasse-Im%20Burgfelderhof%20%28BP%20212%29.md) | Bebauungsplan 212: Basel Friedrich Miescher-Strasse / Flughafenstrasse / Im Burgfelderhof | BP 212 | 2014-08-10 | 2014-08-10 |
+| [731.150.213](731.150.213%20Bebauungsplan%20213%20-%20Basel%E2%80%A6%20%28Areal%20VoltaOst%2C%20BP%20213%29.md) | Bebauungsplan 213: Basel Elsässerstrasse / Voltastrasse / Mülhauserstrasse / Wasserstrasse (Areal VoltaOst) | BP 213 | 2015-04-26 | 2015-04-26 |
 | [731.150.097.a](731.150.097.a%20Bebauungsplan%2097a%20-%20Basel%20Wittlingerstrasse-Rankstrasse-Allmendstrasse-Bahndamm%E2%80%A6%20%28BP%2097a%29.md) | Bebauungsplan 97a: Basel Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse / Hersbergerweg / Zeglingerweg / Ormalingerstrasse / Hirzbrunnen-Promenade | BP 97a | 1990-08-30 | 1990-08-30 |
 | [731.150.098.a](731.150.098.a%20Bebauungsplan%2098a%20-%20Basel%20Stadttheater%20Basel-Theaterstrasse%20%28BP%2098a%29.md) | Bebauungsplan 98a: Basel Stadttheater Basel / Theaterstrasse | BP 98a | 1990-08-30 | 1990-08-30 |
