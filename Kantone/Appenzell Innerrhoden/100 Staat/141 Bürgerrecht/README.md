@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [141.000](141.000%20Landsgemeindebeschluss%20%C3%BCber%20die%20Erteilung%20des%20B%C3%BCrgerrechtes.md) | Landsgemeindebeschluss über die Erteilung des Bürgerrechtes |  | 2003-04-27 | 2003-04-27 |
+| [141.000](141.000%20Landsgemeindebeschluss%20%C3%BCber%20die%20Erteilung%20des%20B%C3%BCrgerrechtes.md) | Landsgemeindebeschluss über die Erteilung des Bürgerrechtes |  | 2003-04-27 | 2015-04-26 |
 | [141.010](141.010%20Verordnung%20%C3%BCber%20das%20Landrecht%20und%20das%20Gemeindeb%C3%BCrgerrecht%20%28VLG%29.md) | Verordnung über das Landrecht und das Gemeindebürgerrecht | VLG | 2006-01-01 | 2014-12-01 |
