@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [640.000](640.000%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2005-04-25 | 2015-01-01 |
+| [640.000](640.000%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2005-04-25 | 2015-04-26 |
 | [640.010](640.010%20Steuerverordnung%20%28StV%29.md) | Steuerverordnung | StV | 2001-01-01 | 2014-12-01 |
 | [640.011](640.011%20Standeskommissionsbeschluss%20zum%20Steuergesetz%20und%20zur%20Steuerverordnung%20%28StKB%20Steuern%29.md) | Standeskommissionsbeschluss zum Steuergesetz und zur Steuerverordnung | StKB Steuern | 2001-01-01 | 2014-09-16 |
