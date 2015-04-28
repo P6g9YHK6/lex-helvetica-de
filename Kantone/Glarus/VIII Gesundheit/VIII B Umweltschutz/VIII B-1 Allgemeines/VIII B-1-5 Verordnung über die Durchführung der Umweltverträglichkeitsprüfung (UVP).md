@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII B/1/5"
 title: "Verordnung über die Durchführung der Umweltverträglichkeitsprüfung (UVP)"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-B.1.5"
-version_date: "2009-01-01"
+version_date: "2015-04-29"
 type: "Verordnung"
 adopted: "1996-03-25"
 in_force_since: "2003-10-14"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Durchführung der Umweltverträglichkeitsprüfung (UVP)
 
-Vom 25.03.1996 (Stand 01.01.2009)
+Vom 25.03.1996 (Stand 29.04.2015)
 
 Der Regierungsrat,
 
@@ -58,10 +58,9 @@ beschliesst:
 
 ## Art. 7 <a id="art-7"></a>
 
-<sup>1</sup> Bei Bauvorhaben, die der UVP unterstellt sind und die eine Nutzungsplanänderung bzw. ein Sondernutzungsplanverfahren gemäss kantonalem Raumplanungs- und Baugesetz (RBG)[^art_7-1] benötigen, ist der Regierungsrat im Rahmen seiner Genehmigung (Art. 16 RBG) Prüfbehörde[^art_7-2].
+<sup>1</sup> Bei Bauvorhaben, die der UVP unterstellt sind und die eine Nutzungsplanänderung bzw. ein Sondernutzungsplanverfahren gemäss Raumentwicklungs- und Baugesetz (RBG)[^art_7-1] benötigen, ist das Departement Bau und Umwelt im Rahmen seiner Genehmigung (Art. 28 RBG) Prüfbehörde.
 
-[^art_7-1]: GS [VII B/1/1](https://gesetze.gl.ch/data/VII-B.1.1/de); nun Raumentwicklungs- und Baugesetz
-[^art_7-2]: Nun ist laut Art. 28 RBG das Departement Prüfbehörde.
+[^art_7-1]: GS [VII B/1/1](https://gesetze.gl.ch/data/VII-B.1.1/de)
 
 ## Art. 8 <a id="art-8"></a>
 
@@ -73,7 +72,7 @@ SBE VI/3 217
 
 ## Anhänge
 
-- [Anhang 1: Massgebliches Verfahren für die UVP](https://gesetze.gl.ch/api/annex_document_dictionaries/61)
+- [Anhang 1: Massgebliches Verfahren für die UVP](https://gesetze.gl.ch/api/annex_document_dictionaries/124)
 
 ## Änderungstabelle - Nach Beschluss
 
@@ -90,3 +89,5 @@ SBE VI/3 217
 | 21.03.2006 | 07.05.2006 | Art. 8 Abs. 1 | geändert | SBE IX/7 386 |
 | 03.02.2009 | 01.01.2009 | Art. 2 Abs. 3 | geändert | SBE XI/2 100 |
 | 03.02.2009 | 01.01.2009 | Art. 7 | totalrevidiert | SBE XI/2 100 |
+| 20.01.2015 | 29.04.2015 | Art. 7 Abs. 1 | geändert | SBE 2015 11 |
+| 20.01.2015 | 29.04.2015 | Anhang 1 | Inhalt geändert | SBE 2015 11 |
