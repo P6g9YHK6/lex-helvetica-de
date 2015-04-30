@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV B/1/12/2"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.1.12.2"
-version_date: "2013-01-01"
+version_date: "2015-05-01"
 type: "Interkantonale Vereinbarung"
 adopted: "1993-02-18"
 in_force_since: "1995-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen
 
-Vom 18.02.1993 (Stand 01.01.2013)
+Vom 18.02.1993 (Stand 01.05.2015)
 
 (Beschlossen von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren)
 
@@ -180,23 +180,27 @@ Vom 18.02.1993 (Stand 01.01.2013)
 
 - a. Osteopathin und Osteopath mit interkantonalem Diplom GDK
 - b. Diplomierte Logopädin und diplomierter Logopäde (EDK)
-- c. Ernährungsberaterin und Ernährungsberater FH*
-- d. Ergotherapeutin und Ergotherapeut FH*
-- e. Hebamme FH*
-- f. Physiotherapeutin und Physiotherapeut FH*
-- g. Pflegefachfrau und Pflegefachmann (HF/FH*)
+- c. Bachelor of Science FH in Ernährung und Diätetik
+- d. Bachelor/Master of Science FH in Ergotherapie
+- e. Bachelor of Science FH in Hebamme
+- f. Bachelor/Master of Science FH in Physiotherapie
+- g. Pflegefachfrau und Pflegefachmann HF
 - h. Aktivierungsfachfrau und Aktivierungsfachmann HF
 - i. Biomedizinische Analytikerin und biomedizinischer Analytiker HF
 - j. Dentalhygienikerin und Deantalhygieniker HF
 - k. Drogistin und Drogist HF
-- l. Fachfrau und Fachmann für medizinisch-technische Radiologie HF/Bachelor of Science HES-SO en Technique en radiologie médicale* **
+- l. Fachfrau und Fachmann für medizinisch-technische Radiologie HF/Bachelor of Science HES-SO en Technique en radiologie médicale[^art_a1_1a-1]
 - m. Fachfrau und Fachmann Operationstechnik HF
 - n. Orthoptistin und Orthoptist HF
 - o. Podologin und Podologe HF
 - p. Rettungssanitäterin und Rettungssanitäter HF
 - q. Medizinische Masseurin und medizinischer Masseur mit eidg. Fachausweis
-- r. Augenoptikerin und Augenoptiker EFZ
-- s. Gesundheitsschwester und Gesundheitspfleger* ***
+- r. Augenoptikerin und Augenoptiker HFP
+- s. Bachelor/Master of Science FH in Pflege / Master of Science in Nursing[^art_a1_1a-2]
+- t. Bachelor/Master of Science FH in Optometrie
+
+[^art_a1_1a-1]: Bis zum Beginn des Wintersemesters 2014/15 befristet bewilligter, z.Zt. ausschliesslich an der Fachhochschule Westschweiz (HES-SO) angebotener Studiengang.
+[^art_a1_1a-2]: Institut für Pflegewissenschaft, Medizinische Fakultät der Universität Basel.
 
 Datum des Inkrafttretens: 1. Januar 1995
 
@@ -207,6 +211,15 @@ SBE V/7 408
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 18.02.1993 | 01.01.1995 | Erlass | Erstfassung | SBE V/7 408 |
+| 09.04.2005 | 01.05.2015 | Art. A1-1a Abs. 1, c. | geändert | SBE 2015 09 |
+| 09.04.2005 | 01.05.2015 | Art. A1-1a Abs. 1, d. | geändert | SBE 2015 09 |
+| 09.04.2005 | 01.05.2015 | Art. A1-1a Abs. 1, e. | geändert | SBE 2015 09 |
+| 09.04.2005 | 01.05.2015 | Art. A1-1a Abs. 1, f. | geändert | SBE 2015 09 |
+| 09.04.2005 | 01.05.2015 | Art. A1-1a Abs. 1, g. | geändert | SBE 2015 09 |
+| 09.04.2005 | 01.05.2015 | Art. A1-1a Abs. 1, l. | geändert | SBE 2015 09 |
+| 09.04.2005 | 01.05.2015 | Art. A1-1a Abs. 1, r. | geändert | SBE 2015 09 |
+| 09.04.2005 | 01.05.2015 | Art. A1-1a Abs. 1, s. | geändert | SBE 2015 09 |
+| 09.04.2005 | 01.05.2015 | Art. A1-1a Abs. 1, t. | eingefügt | SBE 2015 09 |
 | 19.05.2005 | 01.01.2013 | Art. A1-1 Abs. 1 | aufgehoben | SBE 2013 47 |
 | 19.05.2005 | 01.01.2013 | Art. A1-1a | eingefügt | SBE 2013 47 |
 | 19.05.2005 | 01.01.2008 | Art. 1 Abs. 1 | geändert | SBE X/4 232 |
