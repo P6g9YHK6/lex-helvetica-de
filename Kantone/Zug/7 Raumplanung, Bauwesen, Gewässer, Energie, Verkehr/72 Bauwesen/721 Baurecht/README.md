@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -14,5 +14,8 @@
 | [721.51](721.51%20Submissionsgesetz%20%28SubG%29.md) | Submissionsgesetz | SubG | 2005-10-01 | 2005-10-01 ([ZG 28/128](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/133/pdf_file)) |
 | [721.52](721.52%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28IV%C3%B6B%29.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen | IVöB | 2001-03-15 | 2010-07-01 ([ZG 28/129](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/134/pdf_file)) |
 | [721.53](721.53%20Submissionsverordnung%20%28SubV%29.md) | Submissionsverordnung | SubV | 2005-10-01 | 2015-02-28 ([ZG 2015/007](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2350/pdf_file)) |
+| [721.7](721.7%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%20%28IVHB%29.md) | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe | IVHB | 2015-05-01 | 2015-05-01 ([ZG 2018/057](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2619/pdf_file)) |
 | [721.52-A1](721.52-A1%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28Anhang%201%20-%20Schwellenwerte%E2%80%A6%20%28IV%C3%B6B%29.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen (Anhang 1: Schwellenwerte im Staatsvertragsbereich) | IVöB | 2010-07-01 | 2010-07-01 |
 | [721.52-A2](721.52-A2%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28Anhang%202%20-%20Schwellenwerte%E2%80%A6%20%28IV%C3%B6B%29.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen (Anhang 2: Schwellenwerte und Verfahren im von Staatsverträgen nicht erfassten Bereich) | IVöB | 2010-07-01 | 2010-07-01 |
+| [721.7-A1](721.7-A1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%E2%80%A6%20%28Anhang%201%20-%20Begriffe%20und%20Messweisen%2C%20IVHB%29.md) | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe (Anhang 1: Begriffe und Messweisen) | IVHB | 2015-05-01 | 2015-05-01 ([ZG 2018/057](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2619/pdf_file)) |
+| [721.7-A2](721.7-A2%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%20%28Anhang%202%20-%20Skizzen%2C%20IVHB%29.md) | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe (Anhang 2: Skizzen) | IVHB | 2015-05-01 | 2015-05-01 ([ZG 2018/057](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2619/pdf_file)) |
