@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -21,6 +21,7 @@
 | [140.25](140.25%20Verordnung%20%C3%BCber%20die%20Genehmigung%20der%20Gemeindereglemente.md) | Verordnung über die Genehmigung der Gemeindereglemente |  | 2003-10-15 | 2015-01-01 ([BL 2014.107](https://bl.clex.ch/api/de/change_documents/file_dictionaries/114/pdf_file)) |
 | [140.31](140.31%20Verordnung%20%C3%BCber%20das%20Mitberichtsverfahren%20und%20das%20Vernehmlassungsverfahren.md) | Verordnung über das Mitberichtsverfahren und das Vernehmlassungsverfahren |  | 2006-07-01 | 2014-09-01 |
 | [140.32](140.32%20Verordnung%20%C3%BCber%20die%20Anh%C3%B6rung%20der%20Gemeinden.md) | Verordnung über die Anhörung der Gemeinden |  | 2006-07-01 | 2006-07-01 |
+| [140.41](140.41%20Verordnung%20%C3%BCber%20die%20Zusammensetzung%20der%20regierungsr%C3%A4tlichen%20Kommissionen%20%28Kommissionsverordnung%2C%20KoV%29.md) | Verordnung über die Zusammensetzung der regierungsrätlichen Kommissionen | Kommissionsverordnung, KoV | 2015-05-01 | 2015-05-01 ([BL 2015.018](https://bl.clex.ch/api/de/change_documents/file_dictionaries/160/pdf_file)) |
 | [140.51](140.51%20Verordnung%20%C3%BCber%20die%20Informatik%20%28Informatikverordnung%29.md) | Verordnung über die Informatik | Informatikverordnung | 2003-01-01 | 2003-01-01 |
 | [140.551](140.551%20Benutzungsreglement%20Informatikmittel.md) | Benutzungsreglement Informatikmittel |  | 2003-01-01 | 2015-01-01 ([BL 2014.123](https://bl.clex.ch/api/de/change_documents/file_dictionaries/133/pdf_file)) |
 | [140.61](140.61%20Verordnung%20%C3%BCber%20das%20%C3%9Cbersetzungswesen.md) | Verordnung über das Übersetzungswesen |  | 2013-06-01 | 2013-06-01 |
