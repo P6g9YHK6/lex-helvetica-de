@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [300.100](300.100%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 1976-04-22 | 2014-01-01 |
+| [300.100](300.100%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 1976-04-22 | 2015-05-10 ([BS 2014-KB96/2249](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/45/pdf_file)) |
 | [300.400](300.400%20Vereinbarung%20%C3%BCber%20die%20Einsetzung%20einer%20gemeinsamen%20Ethikkommission%20Nordwest-%20und%20Zentralschweiz.md) | Vereinbarung über die Einsetzung einer gemeinsamen Ethikkommission Nordwest- und Zentralschweiz | Vereinbarung Ethikkommission Nordwest- und Zentralschweiz, EKNZ | 2004-10-01 | 2014-01-01 |
