@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -24,6 +24,7 @@
 | [VII B/532/22](VII%20B-532-22%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20der%20Linth%20zwischen%20der%20Einm%C3%BCndung%20des%20Brummbaches%E2%80%A6.md) | Konzession für die Ausnützung der Wasserkraft der Linth zwischen der Einmündung des Brummbaches und der Einmündung der Schüttenrunse |  | 2014-06-10 | 2014-06-10 ([GL SBE 2014 20](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/100/pdf_file)) |
 | [VII B/532/23](VII%20B-532-23%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20der%20Linth%20zwischen%20der%20Einm%C3%BCndung%20des%20Kraftwerks%E2%80%A6.md) | Konzession für die Ausnützung der Wasserkraft der Linth zwischen der Einmündung des Kraftwerks Legler in Diesbach und der Einmündung der Rufirunse |  | 2014-06-12 | 2014-06-12 ([GL SBE 2014 21](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/101/pdf_file)) |
 | [VII B/532/24](VII%20B-532-24%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Oberdorfbachs%20unterhalb%20der%20Bleiche%20in%20Glarus.md) | Konzession für die Ausnützung der Wasserkraft des Oberdorfbachs unterhalb der Bleiche in Glarus |  | 2015-03-12 | 2015-03-12 ([GL SBE 2015 13](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/166/pdf_file)) |
+| [VII B/532/25](VII%20B-532-25%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Tschudibergbachs%20und%20des%20Brummbachs%20unterhalb%E2%80%A6.md) | Konzession für die Ausnützung der Wasserkraft des Tschudibergbachs und des Brummbachs unterhalb einer Höhe von 1200 m ü.M. bis zur bisherigen Fassung der Spinnerei Linthal am Brummbach und der Quelle auf der Brächalp auf der Höhe von 1227 m ü.M. |  | 2015-05-10 | 2015-05-10 ([GL SBE 2015 14](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/167/pdf_file)) |
 | [VII B/532/4](VII%20B-532-4%20Konzessionserteilung%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Luchsingerbaches.md) | Konzessionserteilung zur Ausnützung der Wasserkraft des Luchsingerbaches |  | 1989-06-28 | 2013-02-06 |
 | [VII B/532/5](VII%20B-532-5%20Erteilung%20einer%20Nachkonzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkr%C3%A4fte%20des%20Luchsingerbaches%20%286.2.2013%29.md) | Erteilung einer Nachkonzession zur Ausnützung der Wasserkräfte des Luchsingerbaches | 6.2.2013 | 2003-09-24 | 2013-02-06 ([GL 2013 04](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/41/pdf_file)) |
 | [VII B/532/6](VII%20B-532-6%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20F%C3%A4tschbaches%20von%20der%20Kantonsgrenze%20%28Uri%29%20bis%E2%80%A6.md) | Konzession zur Ausnützung der Wasserkraft des Fätschbaches von der Kantonsgrenze (Uri) bis zur Wasserrückgabe in die Linth |  | 1989-06-28 | 1989-06-28 |
