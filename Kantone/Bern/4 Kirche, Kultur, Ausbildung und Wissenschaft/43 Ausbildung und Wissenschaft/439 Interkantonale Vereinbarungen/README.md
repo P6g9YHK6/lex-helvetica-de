@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 81](https://img.shields.io/badge/Erlasse-81-A3261F)
+![Erlasse: 82](https://img.shields.io/badge/Erlasse-82-A3261F)
 
 ## Bereiche
 
@@ -67,6 +67,7 @@
 | [439.13-1](439.13-1%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1988-11-22 | 1988-11-22 |
 | [439.175-1](439.175-1%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Bildungsg%C3%A4nge%20der%20h%C3%B6heren%20Fachschulen%20%28HFSV%29.md) | Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen | HFSV | 2014-10-01 | 2014-10-01 |
 | [439.179-1](439.179-1%20Interkantonale%20Vereinbarung%20zwischen%20dem%20Kanton%20Bern%20und%20dem%20Kanton%20Solothurn%20betreffend%E2%80%A6%20%28HFTM-AG%29.md) | Interkantonale Vereinbarung zwischen dem Kanton Bern und dem Kanton Solothurn betreffend Höhere Fachschule für Technik Mittelland (HFTM-AG) |  | 2012-08-01 | 2012-08-01 |
+| [439.18-1](439.18-1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%E2%80%A6%20%28Diplomanerkennungsvereinbarung%29.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen | Diplomanerkennungsvereinbarung | 2015-05-20 | 2015-05-20 |
 | [439.182.8-1](439.182.8-1%20Interkantonale%20Vereinbarung%20zur%20Harmonisierung%20von%20Ausbildungsbeitr%C3%A4gen.md) | Interkantonale Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen |  | 2011-08-01 | 2011-08-01 |
 | [439.20-1](439.20-1%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung | Interkantonale Universitätsvereinbarung, IUV | 1998-01-01 | 1998-01-01 |
 | [439.21-1](439.21-1%20Interkantonale%20Fachhochschulvereinbarung%20ab%202005%20%28FHV%29.md) | Interkantonale Fachhochschulvereinbarung ab 2005 | FHV | 2005-09-01 | 2005-09-01 ([BE 05-048](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/97/pdf_file)) |
