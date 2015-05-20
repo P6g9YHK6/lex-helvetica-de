@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 212](https://img.shields.io/badge/Erlasse-212-A3261F)
+![Erlasse: 213](https://img.shields.io/badge/Erlasse-213-A3261F)
 
 ## Bereiche
 
@@ -61,6 +61,7 @@
 | [0.142.111.762](0.142.111.762%20Abkommen%20mit%20der%20K%C3%B6niglichen%20Regierung%20von%20Bhutan%20%C3%BCber%20die%20Aufhebung%20der%20Visumpflicht%E2%80%A6%20%282014%29.md) | Abkommen vom 8. Oktober 2014 zwischen dem Schweizerischen Bundesrat und der Königlichen Regierung von Bhutan über die Aufhebung der Visumpflicht für Inhaberinnen und Inhaber eines Diplomaten-, offiziellen oder Dienstpasses |  | 2014-11-07 | 2014-11-07 ([AS 2014 3575](https://fedlex.data.admin.ch/eli/oc/2014/620)) |
 | [0.142.111.912](0.142.111.912%20Abkommen%20mit%20Bosnien%20und%20Herzegowina%20%C3%BCber%20die%20Erleichterung%20der%20Visaerteilung%20%282008%29.md) | Abkommen vom 3. November 2008 zwischen der Schweiz und Bosnien und Herzegowina über die Erleichterung der Visaerteilung |  | 2009-07-01 | 2009-07-01 ([AS 2009 3595](https://fedlex.data.admin.ch/eli/oc/2009/451)) |
 | [0.142.111.919](0.142.111.919%20Abkommen%20mit%20Bosnien%20und%20Herzegowina%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%E2%80%A6%20%28mit%20Durchf%C3%BChrungsprotokoll%20und%20Anh%C3%A4ngen%29.md) | Abkommen vom 3. November 2008 zwischen der Schweiz und Bosnien und Herzegowina über die Rückübernahme von Personen mit unbefugtem Aufenthalt (mit Durchführungsprotokoll und Anhängen) |  | 2009-07-01 | 2009-07-01 ([AS 2009 3607](https://fedlex.data.admin.ch/eli/oc/2009/452)) |
+| [0.142.111.982.1](0.142.111.982.1%20Briefwechsel%20mit%20Brasilien%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%20f%C3%BCr%20Inhaberinnen%E2%80%A6%20%282015%29.md) | Briefwechsel vom 21. April 2015 zwischen der Schweiz und Brasilien über die gegenseitige Aufhebung der Visumpflicht für Inhaberinnen und Inhaber von gewöhnlichen Pässen |  | 2015-05-21 | 2015-05-21 ([AS 2015 1593](https://fedlex.data.admin.ch/eli/oc/2015/314)) |
 | [0.142.112.142](0.142.112.142%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Bulgarien%20%C3%BCber%20die%20gegenseitige%20Aufhebung%E2%80%A6%20%282003%29.md) | Abkommen vom 30. Oktober 2003 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Bulgarien über die gegenseitige Aufhebung der Visumpflicht (mit Anhang) |  | 2003-11-29 | 2003-11-29 ([AS 2004 757](https://fedlex.data.admin.ch/eli/oc/2004/78)) |
 | [0.142.112.142.1](0.142.112.142.1%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Bulgarien%20%C3%BCber%20die%20gegenseitige%20Aufhebung%E2%80%A6%20%281994%29.md) | Abkommen vom 18. Juli 1994 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Republik Bulgarien über die gegenseitige Aufhebung der Visumpflicht für Inhaber eines Diplomaten-, Dienst- oder Sonderpasses |  | 1994-09-01 | 2003-11-29 ([AS 2004 757](https://fedlex.data.admin.ch/eli/oc/2004/78)) |
 | [0.142.112.147](0.142.112.147%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Bulgarien%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281995%29.md) | Abkommen vom 5. April 1995 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Republik Bulgarien über den Austausch von Stagiaires |  | 1995-07-10 | 2002-01-07 ([AS 2003 2500](https://fedlex.data.admin.ch/eli/oc/2003/376)) |
