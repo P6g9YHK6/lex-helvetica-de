@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV A/21/2"
 title: "Geschäftsreglement der Synode"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-A.21.2"
-version_date: "1996-01-01"
+version_date: "2015-05-28"
 type: "Reglement"
 adopted: "1995-11-09"
 in_force_since: "1996-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Geschäftsreglement der Synode
 
-Vom 09.11.1995 (Stand 01.01.1996)
+Vom 09.11.1995 (Stand 28.05.2015)
 
 (Beschlossen an der Synode vom 9. November 1995)
 
@@ -70,9 +70,11 @@ Dient einander als gute Verwalter der vielfältigen Gnade Gottes, jedes mit der 
 
 <sup>2</sup> Der Präsident oder die Präsidentin vertritt die Synode nach aussen, stellt die Verbindung zum kantonalen Kirchenrat her und leitet die Geschäfte der Synode.
 
-<sup>3</sup> Der Aktuar oder die Aktuarin führt das Protokoll der Synode.
+<sup>3</sup> Das Büro versammelt sich auf Einladung des Präsidenten oder der Präsidentin. Ueber die Verhandlungen wird ein Kurzprotokoll erstellt[^art_7-1].
 
-<sup>4</sup> Das Büro versammelt sich auf Einladung des Präsidenten oder der Präsidentin. Ueber die Verhandlungen wird ein Kurzprotokoll erstellt.
+<sup>4</sup> …
+
+[^art_7-1]: Nachträgliche Publikation, da Beschluss nicht gemeldet wurde
 
 ### Art. 8 Geschäftsprüfungskommission (GPK) <a id="art-8"></a>
 
@@ -94,7 +96,12 @@ Dient einander als gute Verwalter der vielfältigen Gnade Gottes, jedes mit der 
 
 ### Art. 10 Sekretariat <a id="art-10"></a>
 
-<sup>1</sup> Für Sekretariatsarbeiten kann das Synodalpräsidium nach Absprache mit dem Präsidium des kantonalen Kirchenrates das Sekretariat der Landeskirche in Anspruch nehmen.
+<sup>1</sup> Der Sekretär oder die Sekretärin der Landeskirche führt das Protokoll der Synode[^art_10-1].
+
+<sup>2</sup> Für Sekretariatsarbeiten kann das Synodalpräsidium nach Absprache mit dem Präsidium des kantonalen Kirchenrates das Sekretariat der Landeskirche in Anspruch nehmen[^art_10-2].
+
+[^art_10-1]: Nachträgliche Publikation, da Beschluss nicht gemeldet wurde
+[^art_10-2]: Nachträgliche Publikation, da Beschluss nicht gemeldet wurde
 
 ## 3. Gegenstand der Beratung
 
@@ -297,3 +304,7 @@ SBE VI/2 160
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 09.11.1995 | 01.01.1996 | Erlass | Erstfassung | SBE VI/2 160 |
+| 28.05.2015 | 28.05.2015 | Art. 7 Abs. 3 | geändert | SBE 2024 31 |
+| 28.05.2015 | 28.05.2015 | Art. 7 Abs. 4 | aufgehoben | SBE 2024 31 |
+| 28.05.2015 | 28.05.2015 | Art. 10 Abs. 1 | geändert | SBE 2024 31 |
+| 28.05.2015 | 28.05.2015 | Art. 10 Abs. 2 | eingefügt | SBE 2024 31 |
