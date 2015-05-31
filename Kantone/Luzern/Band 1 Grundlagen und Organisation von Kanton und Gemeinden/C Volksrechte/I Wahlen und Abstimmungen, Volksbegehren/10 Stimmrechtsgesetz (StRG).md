@@ -4,7 +4,7 @@ nr: "10"
 title: "Stimmrechtsgesetz"
 short: "StRG"
 link: "https://srl.lu.ch/app/de/texts_of_law/10"
-version_date: "2014-07-01"
+version_date: "2015-06-01"
 type: "Gesetz"
 adopted: "1988-10-25"
 in_force_since: "2005-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 10 Stimmrechtsgesetz 
 
-## vom 25. Oktober 1988* (Stand 1. Juli 2014)
+## vom 25. Oktober 1988* (Stand 1. Juni 2015)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 16. April 1985[^vom_25_oktober_1988_stand_1_juli_2014-1],[^vom_25_oktober_1988_stand_1_juli_2014-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 16. April 1985[^vom_25_oktober_1988_stand_1_juni_2015-1],[^vom_25_oktober_1988_stand_1_juni_2015-2]
 
 beschliesst:
 
-[^vom_25_oktober_1988_stand_1_juli_2014-1]: GR 1985 312
-[^vom_25_oktober_1988_stand_1_juli_2014-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_25_oktober_1988_stand_1_juni_2015-1]: GR 1985 312
+[^vom_25_oktober_1988_stand_1_juni_2015-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Allgemeines[^i_allgemeines3-1]
 
@@ -1742,9 +1742,10 @@ Rücktritt
 
 <sup>2</sup> Der Gesuchsteller hat nur Anspruch auf Entlassung, wenn ein Entlassungsgrund nach § 156 Absatz 2a oder c gegeben ist oder wenn die Entlassung im Interesse des Gemeinwesens liegt.[^art_157-1]
 
-<sup>3</sup> Über Entlassungsgesuche von Mitgliedern des Kantonsrates und des Regierungsrates entscheidet der Kantonsrat.
+<sup>3</sup> Über Entlassungsgesuche von Mitgliedern des Kantonsrates entscheidet der Kantonsrat.[^art_157-2]
 
 [^art_157-1]: Fassung gemäss Änderung vom 21. März 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 189).
+[^art_157-2]: Fassung gemäss Änderung vom 16. März 2015, in Kraft seit dem 1. Juni 2015 (G 2015 161).
 
 ### 3. Stimmrechtsbeschwerde
 
@@ -1784,13 +1785,13 @@ Beschwerdeinstanz Beschwerdeinstanz ist der Regierungsrat, soweit nicht der Kant
 
 58
 
-d. gegen Entscheide und Beschlüsse der Behörden von Gemeinden und Gemeindeverbänden, die das Nichtzustandekommen (§ 141), die Ungültigkeit (§ 141; §§ 39 und 43 des Gemeindegesetzes) oder den Rückzug eines Volksbegehrens (§ 146) feststellen,<sup>251</sup> e. wegen andern Unregelmässigkeiten bei der Behandlung von Volksbegehren.
+d. gegen Entscheide und Beschlüsse der Behörden von Gemeinden und Gemeindeverbänden, die das Nichtzustandekommen (§ 141), die Ungültigkeit (§ 141; §§ 39 und 43 des Gemeindegesetzes) oder den Rückzug eines Volksbegehrens (§ 146) feststellen,<sup>252</sup> e. wegen andern Unregelmässigkeiten bei der Behandlung von Volksbegehren.
 
-<sup>2</sup> Bei Referenden der Gemeinden ist die Stimmrechtsbeschwerde zulässig a. gegen den Entscheid des Regierungsrates, der das Nichtzustandekommen des Referendums feststellt (§ 146d), b. wegen anderen Unregelmässigkeiten bei der Behandlung des Referendums.<sup>252</sup>
+<sup>2</sup> Bei Referenden der Gemeinden ist die Stimmrechtsbeschwerde zulässig a. gegen den Entscheid des Regierungsrates, der das Nichtzustandekommen des Referendums feststellt (§ 146d), b. wegen anderen Unregelmässigkeiten bei der Behandlung des Referendums.<sup>253</sup>
 
-<sup>3</sup> Die Beschwerdefrist beträgt in den Fällen der Absätze 1a und b 10 Tage und im übrigen 20 Tage.<sup>253</sup>
+<sup>3</sup> Die Beschwerdefrist beträgt in den Fällen der Absätze 1a und b 10 Tage und im übrigen 20 Tage.<sup>254</sup>
 
-<sup>4</sup> Zur Stimmrechtsbeschwerde sind berechtigt a. wegen Ausschluss der Volksabstimmung oder des fakultativen Referendums jeder Stimmberechtigte der Gemeinde oder des Gemeindeverbandes, b. wegen Ungültigerklärung oder Änderung einer Unterschriftenliste bei der Vorprüfung das Initiativ- oder Referendumskomitee, c. wegen Verweigerung der Stimmrechtsbescheinigung der Betroffene und das Initiativ- oder Referendumskomitee, d. wegen Feststellung des Nichtzustandekommens, der Ungültigkeit oder des Rückzugs eines Volksbegehrens das Initiativ- oder Referendumskomitee und jeder Unterzeichner, e. wegen Unregelmässigkeiten bei der Behandlung des Referendums der Gemeinden die betroffenen Gemeinden.<sup>254</sup>
+<sup>4</sup> Zur Stimmrechtsbeschwerde sind berechtigt a. wegen Ausschluss der Volksabstimmung oder des fakultativen Referendums jeder Stimmberechtigte der Gemeinde oder des Gemeindeverbandes, b. wegen Ungültigerklärung oder Änderung einer Unterschriftenliste bei der Vorprüfung das Initiativ- oder Referendumskomitee, c. wegen Verweigerung der Stimmrechtsbescheinigung der Betroffene und das Initiativ- oder Referendumskomitee, d. wegen Feststellung des Nichtzustandekommens, der Ungültigkeit oder des Rückzugs eines Volksbegehrens das Initiativ- oder Referendumskomitee und jeder Unterzeichner, e. wegen Unregelmässigkeiten bei der Behandlung des Referendums der Gemeinden die betroffenen Gemeinden.<sup>255</sup>
 
 #### 59
 
@@ -1802,13 +1803,13 @@ Beginn der Beschwerdefrist
 
 <sup>2</sup> Vorbehalten bleibt ferner § 160 Absatz 2.
 
-<sup>251</sup> <sup>Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).</sup>
-
-<sup>252</sup> <sup>Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 247), wurden die</sup> Sachüberschrift neu gefasst und die Absätze 2 und 4e eingefügt. Die bisherigen Absätze 2 und 3 wurden zu den Absätzen 3 und 4.
+<sup>252</sup> <sup>Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).</sup>
 
 <sup>253</sup> <sup>Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 247), wurden die</sup> Sachüberschrift neu gefasst und die Absätze 2 und 4e eingefügt. Die bisherigen Absätze 2 und 3 wurden zu den Absätzen 3 und 4.
 
 <sup>254</sup> <sup>Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 247), wurden die</sup> Sachüberschrift neu gefasst und die Absätze 2 und 4e eingefügt. Die bisherigen Absätze 2 und 3 wurden zu den Absätzen 3 und 4.
+
+<sup>255</sup> <sup>Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 247), wurden die</sup> Sachüberschrift neu gefasst und die Absätze 2 und 4e eingefügt. Die bisherigen Absätze 2 und 3 wurden zu den Absätzen 3 und 4.
 
 #### Einreichung der Stimmrechtsbeschwerden
 
@@ -1842,9 +1843,9 @@ Stimmrechtsbeschwerden bei der Neuwahl des Kantonsrates und des Regierungsrates[
 [^art_167-2]: Fassung gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
 [^art_167-3]: SRL Nr. 31
 
-## IX. Kosten[^ix_kosten261-1]
+## IX. Kosten[^ix_kosten262-1]
 
-[^ix_kosten261-1]: Eingefügt durch Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
+[^ix_kosten262-1]: Eingefügt durch Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
 
 ### § 167a[^art_167a-1] <a id="art-167a"></a>
 
@@ -1860,33 +1861,33 @@ Stimmrechtsbeschwerden bei der Neuwahl des Kantonsrates und des Regierungsrates[
 
 61
 
-d. Gesetz über die unmittelbare Ausübung des Gesetzgebungsrechtes durch das Volk vom 29. Januar 1908<sup>266</sup>.
+d. Gesetz über die unmittelbare Ausübung des Gesetzgebungsrechtes durch das Volk vom 29. Januar 1908<sup>267</sup>.
 
-<sup>2</sup> Gemäss Anhang<sup>267</sup>, der einen Bestandteil dieses Gesetzes bildet, werden geändert: a. Gesetz über die Organisation und Geschäftsführung des Grossen Rates (Grossratsgesetz) vom 28. Juni 1976<sup>268</sup>, b. Gemeindegesetz vom 9. Oktober 1962<sup>269</sup>.
+<sup>2</sup> Gemäss Anhang<sup>268</sup>, der einen Bestandteil dieses Gesetzes bildet, werden geändert: a. Gesetz über die Organisation und Geschäftsführung des Grossen Rates (Grossratsgesetz) vom 28. Juni 1976<sup>269</sup>, b. Gemeindegesetz vom 9. Oktober 1962<sup>270</sup>.
 
-## §§ 169 und 169a<sup>270</sup>
+## §§ 169 und 169a<sup>271</sup>
 
 ### § 170 <a id="art-170"></a>
 
-Inkrafttreten Das Gesetz tritt am 1. Januar 1989 in Kraft. Es unterliegt dem fakultativen Volksreferendum<sup>271</sup>.
+Inkrafttreten Das Gesetz tritt am 1. Januar 1989 in Kraft. Es unterliegt dem fakultativen Volksreferendum<sup>272</sup>.
 
 Luzern, 25. Oktober 1988
 
 Im Namen des Grossen Rates Der Präsident: Erwin Bachmann Der Staatsschreiber: Viktor Baumeler
 
-<sup>266</sup> <sup>G IX 41 (SRL Nr. 16)</sup>
+<sup>267</sup> <sup>G IX 41 (SRL Nr. 16)</sup>
 
-<sup>267</sup> <sup>Die Änderungen des Grossratsgesetzes und des Gemeindegesetzes, die der Grosse Rat am</sup> 25. Oktober 1988 zusammen mit dem Stimmrechtsgesetz beschlossen hat, bilden gemäss § 168 Absatz 2 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 31. Dezember 1988 in der Gesetzessammlung veröffentlicht wurde (G 1988 251). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Gesetzesänderungen verzichtet.
+<sup>268</sup> <sup>Die Änderungen des Grossratsgesetzes und des Gemeindegesetzes, die der Grosse Rat am</sup> 25. Oktober 1988 zusammen mit dem Stimmrechtsgesetz beschlossen hat, bilden gemäss § 168 Absatz 2 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 31. Dezember 1988 in der Gesetzessammlung veröffentlicht wurde (G 1988 251). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Gesetzesänderungen verzichtet.
 
-<sup>268</sup> <sup>SRL Nr. 30</sup>
+<sup>269</sup> <sup>SRL Nr. 30</sup>
 
-<sup>269</sup> <sup>SRL Nr. 150</sup>
+<sup>270</sup> <sup>SRL Nr. 150</sup>
 
-<sup>270</sup> <sup>Aufgehoben durch Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).</sup>
+<sup>271</sup> <sup>Aufgehoben durch Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).</sup>
 
-<sup>271</sup> <sup>Die Referendumsfrist lief am 28. Dezember 1988 unbenützt ab (K 1988 1831).</sup> 62
+<sup>272</sup> <sup>Die Referendumsfrist lief am 28. Dezember 1988 unbenützt ab (K 1988 1831).</sup> 62
 
-Anhang<sup>272</sup>
+Anhang<sup>273</sup>
 
 ## Zuteilung der Gemeinden zu den Wahlkreisen (§ 95)
 
@@ -1931,7 +1932,7 @@ Wahlkreis Willisau
 | Ebersecken | Hergiswil | Roggliswil | Zell |
 | Egolzwil | Luthern | Schötz |
 
-<sup>272</sup> <sup>Fassung gemäss Änderungen vom 14. Mai 2012 (G 2012 124) bzw. vom 18. Juni 2012</sup> (G 2012 166, 168, 170), in Kraft seit dem 1. Januar 2013. 63
+<sup>273</sup> <sup>Fassung gemäss Änderungen vom 14. Mai 2012 (G 2012 124) bzw. vom 18. Juni 2012</sup> (G 2012 166, 168, 170), in Kraft seit dem 1. Januar 2013. 63
 
 Wahlkreis Entlebuch
 

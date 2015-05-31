@@ -4,7 +4,7 @@ nr: "51"
 title: "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis"
 short: "Personalgesetz, PG"
 link: "https://srl.lu.ch/app/de/texts_of_law/51"
-version_date: "2014-01-01"
+version_date: "2015-06-01"
 type: "Gesetz"
 adopted: "2001-06-26"
 in_force_since: "2003-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 51 Gesetz über das öffentlich-rechtliche Arbeitsverhältnis (Personalgesetz) 
 
-## vom 26. Juni 2001* (Stand 1. Januar 2014)
+## vom 26. Juni 2001* (Stand 1. Juni 2015)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 19. September 2000[^vom_26_juni_2001_stand_1_januar_2014-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 19. September 2000[^vom_26_juni_2001_stand_1_juni_2015-1],
 
 beschliesst:
 
-[^vom_26_juni_2001_stand_1_januar_2014-1]: GR 2001 429
+[^vom_26_juni_2001_stand_1_juni_2015-1]: GR 2001 429
 
 ## I. Allgemeine Bestimmungen
 
@@ -37,7 +37,7 @@ beschliesst:
 
 [^art_1-1]: Durch eine Dienstanweisung kann der oder dem Angestellten ein anderer zumutbarer Aufgaben-, Kompetenz- und Verantwortungsbereich zugewiesen werden, wenn das dienstliche Interesse dies verlangt und dadurch nicht ein wesentlicher Bestandteil des Arbeitsverhältnisses verändert wird. 
 [^art_1-2]: Tatbestand und Rechtsfolgen der fristlosen Auflösung richten sich nach den Bestimmungen des Obligationenrechts. Eine Abfindung nach § 25 bleibt vorbehalten. 
-[^art_1-3]: Die Abfindung wird nach den Umständen des Einzelfalls festgelegt. Angemessen berücksichtigt werden insbesondere die persönlichen Verhältnisse, die Dienstzeit, das Lebensalter, der Beendigungsgrund sowie der neue Lohn, falls die oder der Angestellte eine neue Erwerbstätigkeit ausübt. 
+[^art_1-3]: Eingaben der Personalorganisationen sind zu prüfen und zu beantworten.
 
 ### 3
 
@@ -217,9 +217,13 @@ Die zuständige Behörde kann das Arbeitsverhältnis durch Kündigung insbesonde
 
 ##### § 23 <a id="art-23"></a>
 
-<sup>2</sup> Es kann auf Gesuch der Angestellten auch während der Amtsdauer mit einer Frist von drei Monaten auf das Ende eines Monats beendet werden.
+<sup>2</sup> Es kann auf Gesuch der Angestellten auch während der Amtsdauer mit einer Frist von drei Monaten auf das Ende eines Monats beendet werden. Für Angestellte, die nach den Bestimmungen des § 7 Absatz 1 (Ersatzrichterinnen und -richter und Fachrichterinnen und -richter), der §§ 8 Absatz 1, 38 und 57 des Justizgesetzes vom 10. Mai 2010[^art_23-1] und nach § 38 Absatz 1 des Enteignungsgesetzes vom 29. Juni 1970[^art_23-2] vom Kantonsrat gewählt sind, beträgt die Frist sechs Monate.[^art_23-3]
 
 <sup>3</sup> Die §§ 19–22 gelten auch für die auf Amtsdauer gewählten Angestellten.
+
+[^art_23-1]: SRL Nr. 260
+[^art_23-2]: SRL Nr. 730
+[^art_23-3]: Fassung gemäss Änderung vom 16. März 2015, in Kraft seit dem 1. Juni 2015 (G 2015 161).
 
 ##### § 24 <a id="art-24"></a>
 
@@ -230,6 +234,8 @@ Beendigung zur Unzeit Die Bestimmungen des Obligationenrechts über die Kündigu
 #### § 25 <a id="art-25"></a>
 
 10
+
+<sup>5</sup> Die Abfindung wird nach den Umständen des Einzelfalls festgelegt. Angemessen berücksichtigt werden insbesondere die persönlichen Verhältnisse, die Dienstzeit, das Lebensalter, der Beendigungsgrund sowie der neue Lohn, falls die oder der Angestellte eine neue Erwerbstätigkeit ausübt.
 
 #### § 26 <a id="art-26"></a>
 
@@ -249,17 +255,19 @@ Personalakten
 
 <sup>2</sup> Sie können verlangen, dass falsche persönliche Daten berichtigt und unvollständige ergänzt werden. Enthalten die Personalakten Angaben, die mit dem Arbeitsverhältnis in keinem unmittelbaren Zusammenhang stehen, kann ihre Entfernung verlangt werden.
 
-### § 29 <a id="art-29"></a>
+### 11
 
-Bekanntgabe von Personendaten Personendaten der Angestellten dürfen bekannt gegeben werden, a. wenn eine gesetzliche Grundlage es erlaubt oder wenn es im Einzelfall zur Erfüllung einer öffentlichen Aufgabe der Empfänger notwendig ist, b. wenn die betroffene Person im Einzelfall eingewilligt hat, c. für den Staatskalender, Behördenverzeichnisse und ähnliche Publikationen im Sinn der Bestimmungen über den Datenschutz.
+#### § 29 <a id="art-29"></a>
 
 ## VI. Rechte
 
 ### 1. Grundsätzliches
 
-#### 11
+#### § 30 <a id="art-30"></a>
 
-##### § 30 <a id="art-30"></a>
+Schutz der Persönlichkeit
+
+<sup>1</sup> Die Gemeinwesen achten und schützen die Würde und die Persönlichkeit der Angestellten und nehmen auf deren Gesundheit gebührend Rücksicht.
 
 <sup>2</sup> Sie treffen die zum Schutz von Leben und persönlicher Integrität sowie zur Förderung der Gesundheit ihrer Angestellten erforderlichen Massnahmen.
 
@@ -279,15 +287,19 @@ Besoldung
 
 <sup>2</sup> Der Lohn richtet sich nach der Funktion, der nutzbaren Erfahrung und der Leistung. Der Arbeitsmarkt kann ergänzend berücksichtigt werden. Der Regierungsrat kann für bestimmte Angestelltengruppen einzelne dieser Kriterien weglassen.
 
-[^art_31-1]: Fassung gemäss Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 281).
+[^art_31-1]: Fassung gemäss Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 281). 
 
 #### § 32[^art_32-1] <a id="art-32"></a>
 
 12
 
+<sup>3</sup> Der Regierungsrat regelt die Ausgestaltung der Lohnklassen sowie die Grundsätze der Lohnfestlegung und der Lohnentwicklung.
+
+<sup>4</sup> Der Regierungsrat kann im Rahmen der bewilligten Mittel generelle, individuelle und strukturelle Lohnanpassungen vorsehen. Er berücksichtigt dabei die Nominallohnentwicklung, die Lage auf dem Arbeitsmarkt, die Erhaltung der Kaufkraft und die finanziellen Möglichkeiten des Kantons.
+
 §§ 33 und 34[^art_32-2]
 
-[^art_32-1]: Fassung gemäss Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 281).
+[^art_32-1]: Fassung gemäss Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 281). 
 [^art_32-2]: Aufgehoben durch Änderung vom 12. September 2011, in Kraft seit dem 1. Januar 2012 (G 2011 281). 
 
 #### § 35 <a id="art-35"></a>
@@ -306,23 +318,21 @@ Nicht lohnrelevante Zusatzleistungen Der Regierungsrat kann nicht lohnrelevante 
 
 ### 3. Sozialzulagen
 
-#### § 37 <a id="art-37"></a>
+#### 13
 
-<sup>1</sup> Die Angestellten haben Anspruch auf Geburts-, Kinder- und Ausbildungszulagen gemäss dem Gesetz über die Familienzulagen[^art_37-1].
-
-<sup>2</sup> Der Regierungsrat regelt eine besondere Sozialzulage.
-
-[^art_37-1]: SRL Nr. 885
+##### § 37 <a id="art-37"></a>
 
 ### 4. Vergütungen und Naturalentschädigungen
 
-#### 13
+#### § 38 <a id="art-38"></a>
 
-##### § 38 <a id="art-38"></a>
+Vergütungen
+
+<sup>1</sup> Der Regierungsrat regelt die Vergütung für a. Überstunden, b. Nacht- und Sonntagsarbeit sowie Pikettdienst, c. Spesen, d. Verbesserungsvorschläge, e. besondere Arbeitsleistungen.
 
 <sup>2</sup> Die Vergütungen für Überstunden, Nacht- und Sonntagsarbeit sowie Pikettdienst sind durch Zeit- oder Geldgutschriften auszugleichen.
 
-##### § 39 <a id="art-39"></a>
+#### § 39 <a id="art-39"></a>
 
 Vergütung für Erfindungen
 
@@ -330,7 +340,7 @@ Vergütung für Erfindungen
 
 <sup>2</sup> Die oberste Verwaltungsbehörde des Gemeinwesens spricht den Angestellten für Erfindungen von erheblicher wirtschaftlicher Bedeutung eine angemessene Vergütung zu oder überträgt ihnen die Erfindung zu Eigentum.
 
-##### § 40 <a id="art-40"></a>
+#### § 40 <a id="art-40"></a>
 
 Vergütung für urheberrechtlich geschützte Werke
 
@@ -338,7 +348,7 @@ Vergütung für urheberrechtlich geschützte Werke
 
 <sup>2</sup> Die oberste Verwaltungsbehörde des Gemeinwesens kann für die Rechte an urheberrechtlich geschützten Werken von erheblicher wirtschaftlicher Bedeutung eine angemessene Vergütung zusprechen, wenn besondere Umstände dies rechtfertigen.
 
-##### § 41 <a id="art-41"></a>
+#### § 41 <a id="art-41"></a>
 
 Naturalentschädigungen Der Regierungsrat regelt die Anrechnung von Naturalentschädigungen an den Lohn.
 
@@ -346,17 +356,19 @@ Naturalentschädigungen Der Regierungsrat regelt die Anrechnung von Naturalentsc
 
 #### § 42[^art_42-1] <a id="art-42"></a>
 
-Dienstaltersgeschenk
-
-<sup>1</sup> Die Angestellten erhalten nach 10, 20, 30 und 40 Dienstjahren 10 Arbeitstage besoldeten Urlaub.
+14
 
 <sup>2</sup> Der Regierungsrat regelt das Nähere, namentlich die Anrechnung von Dienstjahren und den Anspruch bei Teilzeitbeschäftigung. Er kann die Ausrichtung des Dienstaltersgeschenkes in Form von Geld vorsehen und den Anspruch bei tiefem Beschäftigungsgrad abweichend regeln.
 
 [^art_42-1]: Fassung gemäss Änderung vom 11. März 2013, in Kraft seit dem 1. Januar 2014 (G 2013 223).
 
-#### § 43 <a id="art-43"></a>
+#### Personalhilfsfonds
 
-14
+##### § 43 <a id="art-43"></a>
+
+<sup>1</sup> Der Kanton führt einen Personalhilfsfonds.
+
+<sup>2</sup> Aus dem Fonds können bei sozialer Not, in Härtefällen, als Prozesshilfe oder zur Deckung schwerwiegender materieller Schäden, die den Angestellten aus beruflicher Tätigkeit erwachsen, finanzielle Leistungen gewährt werden.
 
 <sup>3</sup> Der Regierungsrat regelt das Nähere.
 
@@ -378,15 +390,17 @@ Die Koalitionsfreiheit ist im Rahmen des Verfassungsrechts gewährleistet, insbe
 
 Die oberste Verwaltungsbehörde des Gemeinwesens kann das Streikrecht für bestimmte Gruppen von Angestellten beschränken oder aufheben, soweit höherrangige öffentliche Interessen das Interesse der Angestellten an der Durchsetzung von kollektiven Ansprüchen mit den Mitteln des Streiks überwiegen. Als höherrangige öffentliche Interessen gelten insbesondere die Aufrechterhaltung der öffentlichen Ruhe und Sicherheit und der Schutz der Gesundheit und des Eigentums der Bevölkerung.
 
-#### Ferien, Urlaub, Mutterschaft, öffentliche Dienstleistungen, Krankheit und Unfall
+#### 15
 
 ##### § 47 <a id="art-47"></a>
 
-Der Regierungsrat regelt a. den Ferienanspruch, b. den Anspruch auf besoldeten und unbesoldeten Urlaub, insbesondere im Zusammenhang mit familiären Verpflichtungen, Elternschaft und Weiterbildung, c. den Anspruch der Mitarbeiterinnen auf besoldeten Urlaub vor und nach der Geburt eines Kindes, d. die Rechte und Pflichten sowie den Anspruch auf Lohnzahlung bei Krankheit und Unfall, bei öffentlichen Dienstleistungen und bei humanitären Einsätzen.
-
-#### 15
-
 ##### § 48 <a id="art-48"></a>
+
+Wohnsitz
+
+<sup>1</sup> Die Angestellten können ihren Wohnsitz frei wählen.
+
+<sup>2</sup> Wenn die Tätigkeit es erfordert, kann die zuständige Behörde Angestellte für die Dauer des Arbeitsverhältnisses dazu verpflichten, a. den Wohnsitz an einem bestimmten Ort oder in einem bestimmten Gebiet zu nehmen oder b. eine Dienstwohnung zu beziehen.
 
 ##### § 49 <a id="art-49"></a>
 
@@ -414,39 +428,45 @@ Allgemeine Dienstpflichten
 
 ### § 51 <a id="art-51"></a>
 
-Gegenseitige Unterstützungspflicht
-
-<sup>1</sup> Die Angestellten sind verpflichtet, einander bei der Erfüllung ihrer dienstlichen Aufgaben zu unterstützen.
+16
 
 <sup>2</sup> Erfordern es die dienstlichen Bedürfnisse, können den Angestellten zumutbare Arbeiten, die nicht zu ihrem eigentlichen Aufgabenkreis gehören, vorübergehend übertragen werden.
 
-### § 52 <a id="art-52"></a>
+### Geheimhaltungspflicht
 
-16
+#### § 52 <a id="art-52"></a>
 
-### § 53 <a id="art-53"></a>
+<sup>1</sup> Die Angestellten sind zu Verschwiegenheit über dienstliche Angelegenheiten verpflichtet, die ihrer Natur nach oder gemäss besonderer Vorschrift geheim zu halten sind.
 
-Nebenbeschäftigung
+<sup>2</sup> Diese Verpflichtung bleibt nach Beendigung des Arbeitsverhältnisses bestehen.
+
+<sup>3</sup> Die Entbindung von der Geheimhaltungspflicht durch die zuständige Behörde bleibt vorbehalten.
+
+### Nebenbeschäftigung
+
+#### § 53 <a id="art-53"></a>
 
 <sup>1</sup> Nebenbeschäftigungen, welche die Erfüllung der Dienstpflichten beeinträchtigen können, sind untersagt. Die zuständige Behörde kann aus wichtigen Gründen Ausnahmen bewilligen.
 
 <sup>2</sup> Der Regierungsrat regelt das Nähere.
 
-### § 54 <a id="art-54"></a>
+### Verbot der Annahme von Geschenken
 
-Verbot der Annahme von Geschenken Die Angestellten dürfen keine Geschenke oder andere Vorteile für sich oder andere fordern, annehmen oder sich versprechen lassen, wenn es im Hinblick auf ihre dienstliche Stellung geschieht.
+#### § 54 <a id="art-54"></a>
 
-### § 55 <a id="art-55"></a>
+Die Angestellten dürfen keine Geschenke oder andere Vorteile für sich oder andere fordern, annehmen oder sich versprechen lassen, wenn es im Hinblick auf ihre dienstliche Stellung geschieht.
 
-Ablieferung von Gebühren und Entschädigungen
+### Ablieferung von Gebühren und Entschädigungen
+
+#### § 55 <a id="art-55"></a>
 
 <sup>1</sup> Gebühren und Entschädigungen für dienstliche Tätigkeiten und die von Dritten ausgerichteten Besoldungsbeiträge fallen in die Kasse des Gemeinwesens.
 
 <sup>2</sup> Die oberste Verwaltungsbehörde des Gemeinwesens bewilligt die Ausnahmen.
 
-### § 56 <a id="art-56"></a>
+### 17
 
-Vertrauensärztliche Untersuchung Die Angestellten können verpflichtet werden, sich einer vertrauensärztlichen Untersuchung zu unterziehen, wenn es zur Abklärung ihrer Arbeitsfähigkeit erforderlich ist.
+#### § 56 <a id="art-56"></a>
 
 ## VIII. Verschiedene Bestimmungen
 
@@ -460,13 +480,13 @@ Arbeitszeit
 
 <sup>2</sup> Er regelt die Arbeitszeit. Er erlässt Bestimmungen über Arbeitszeitformen und Teilzeitarbeit und berücksichtigt dabei die Vereinbarkeit von Familien- und Erwerbsarbeit.
 
-#### 17
+#### § 58 <a id="art-58"></a>
 
-##### § 58 <a id="art-58"></a>
+Personalförderung Die oberste Verwaltungsbehörde des Gemeinwesens fördert die berufliche Entwicklung und die Weiterbildung der Angestellten.
 
-### 2. Dienststelle Personal[^2_dienststelle_personal14-1]
+### 2. Dienststelle Personal[^2_dienststelle_personal17-1]
 
-[^2_dienststelle_personal14-1]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt. 
+[^2_dienststelle_personal17-1]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt. 
 
 #### § 59 <a id="art-59"></a>
 
@@ -490,21 +510,21 @@ Aufgaben
 
 18
 
+b. die Leistungen der Angestellten festzustellen und zu fördern, c. die Angestellten ihren Fähigkeiten gemäss einzusetzen, d. die guten Leistungen anzuerkennen.
+
+<sup>2</sup> Die vorgesetzte Person beurteilt in der Regel jährlich die Leistungen und das Verhalten jeder Angestellten und jedes Angestellten und bespricht das Ergebnis mit den Betreffenden.
+
+<sup>3</sup> Das Ergebnis des Beurteilungs- und Fördergesprächs ist von der zuständigen Behörde bei Entscheiden nach pflichtgemässem Ermessen zu berücksichtigen.
+
+<sup>4</sup> Der Regierungsrat regelt das Nähere, insbesondere die Beurteilung der vorgesetzten Personen und das Festlegen von Zielvereinbarungen.
+
+<sup>5</sup> Vorbehalten bleiben abweichende Bestimmungen für die Lehrpersonen und die Fachpersonen der schulischen Dienste.
+
 ### 4. Mitsprache der Personalorganisationen und einzelner Angestellter 
 
-#### § 61 <a id="art-61"></a>
+#### 19
 
-Information, Stellungnahme, Vorschlagsrecht
-
-<sup>1</sup> Das Mitspracherecht der Angestellten in Personalangelegenheiten ist gewährleistet. Die Personalorganisationen oder deren Delegationen sind als Verhandlungs- und Gesprächspartner anerkannt. Für Mitsprache und Verhandlungen besteht eine paritätische Personalkommission. Der Regierungsrat regelt in Zusammenarbeit mit den Personalverbänden das Nähere.
-
-<sup>2</sup> Die Personalorganisationen werden über geplante Änderungen des Personalrechts rechtzeitig informiert. Sie können dazu Stellung nehmen.
-
-<sup>3</sup> Die Personalorganisationen werden über wichtige allgemeine betriebliche und berufliche Angelegenheiten informiert. Die einzelnen Angestellten werden über betriebliche und berufliche Angelegenheiten, die sie betreffen, informiert; sie können dazu Stellung nehmen.
-
-<sup>4</sup> Die Personalorganisationen und die einzelnen Angestellten haben das Recht, zu betrieblichen und beruflichen Angelegenheiten Vorschläge zu machen. Die Angestellten können bei deren Umsetzung mitwirken.
-
-<sup>5</sup> Eingaben der Personalorganisationen sind zu prüfen und zu beantworten.
+##### § 61 <a id="art-61"></a>
 
 ### 5. Besondere Arbeitsplätze
 
@@ -516,51 +536,33 @@ Der Kanton stellt im Rahmen der verfügbaren Kredite eine beschränkte Anzahl Ar
 
 #### § 63[^art_63-1] <a id="art-63"></a>
 
-19
-
-b. eine selbständige, registrierte Vorsorgeeinrichtung im Sinn des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)<sup>17</sup>.
-
-<sup>2</sup> Die Luzerner Pensionskasse versichert die Angestellten des Kantons und seiner rechtsfähigen Anstalten und Körperschaften sowie die Lehrpersonen und Fachpersonen der schulischen Dienste der luzernischen Gemeinden im Sinn der beruflichen Vorsorge gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod. Es gelten folgende Abweichungen: a. Der Regierungsrat kann in besonderen Fällen klar umschriebene Gruppen von Angestellten bei einer anderen Vorsorgeeinrichtung versichern. b. Der Vorstand kann Arbeitgeber, die öffentliche Aufgaben erfüllen, durch Anschlussvertrag der Kasse anschliessen und dadurch deren Personal bei der Kasse versichern.
-
-<sup>3</sup> Der Vorstand a. ist das oberste Organ der Kasse und übt die Gesamtleitung aus, b. erlässt die reglementarischen Kassenbestimmungen, c. besteht aus zwölf Mitgliedern, von denen sechs als Arbeitnehmervertretung von der Mitgliederversammlung und sechs als Arbeitgebervertretung durch den Regierungsrat für je eine Amtsdauer gewählt werden, d. bestimmt das Präsidium für je eine Amtsdauer abwechslungsweise aus der Arbeitgeber- und aus der Arbeitnehmervertretung.
-
-<sup>4</sup> Der Regierungsrat instruiert die Arbeitgebervertretung.
+20
 
 [^art_63-1]: Fassung gemäss Änderung vom 9. September 2013, in Kraft seit dem 1. Januar 2014 (G 2013 582).
 
-#### § 63a<sup>18</sup> <a id="art-63a"></a>
+#### Höhe der Arbeitgeberbeiträge zur Finanzierung der beruflichen Vorsorge
 
-Höhe der Arbeitgeberbeiträge zur Finanzierung der beruflichen Vorsorge
+##### § 63a[^art_63a-1] <a id="art-63a"></a>
 
 <sup>1</sup> Die über alle Arbeitgeber berechneten Arbeitgeberbeiträge (ohne Sanierungsbeiträge) im Basisplan entsprechen a. höchstens 11,5 Prozent der AHV-pflichtigen Lohnsumme aller versicherten Angestellten, b. mindestens 55 und höchstens 60 Prozent der Gesamtbeiträge.
 
 <sup>2</sup> Im Fall einer Unterdeckung der Kasse können zusätzlich zu den Arbeitgeberbeiträgen gemäss Absatz 1 Sanierungsbeiträge erhoben werden. Diese dürfen 3 Prozent der AHVpflichtigen Lohnsumme aller versicherten Angestellten nicht übersteigen, und die versicherten Angestellten haben jeweils im gleichen Umfang Sanierungsmassnahmen zu tragen.
 
-#### § 63b<sup>19</sup> <a id="art-63b"></a>
+[^art_63a-1]: Eingefügt durch Änderung vom 9. September 2013, in Kraft seit dem 1. Januar 2014 (G 2013 582).
 
-Versicherte Besoldung
+#### Versicherte Besoldung
+
+##### § 63b[^art_63b-1] <a id="art-63b"></a>
 
 <sup>1</sup> Die versicherte Besoldung entspricht dem anrechenbaren Jahresverdienst vermindert um den Koordinationsabzug.
 
-<sup>17</sup> <sup>SR 831.40</sup>
-
-<sup>18</sup> <sup>Eingefügt durch Änderung vom 9. September 2013, in Kraft seit dem 1. Januar 2014 (G 2013 582).</sup>
-
-<sup>19</sup> <sup>Eingefügt durch Änderung vom 9. September 2013, in Kraft seit dem 1. Januar 2014 (G 2013 582).</sup> 20
-
 <sup>2</sup> Der Koordinationsabzug erfolgt unter Berücksichtigung des Beschäftigungsgrades der versicherten Angestellten.
 
-#### § 64 <a id="art-64"></a>
+[^art_63b-1]: Eingefügt durch Änderung vom 9. September 2013, in Kraft seit dem 1. Januar 2014 (G 2013 582).
 
-Versicherung gegen Unfall und Berufskrankheiten
+#### 21
 
-<sup>1</sup> Die Angestellten sind nach den Vorschriften des Bundesgesetzes über die Unfallversicherung (UVG)[^art_64-1] gegen Berufs- und Nichtberufsunfälle sowie gegen Berufskrankheiten versichert.
-
-<sup>2</sup> Die Prämien der Versicherung gegen Berufsunfälle und Berufskrankheiten gehen zulasten des Gemeinwesens.
-
-<sup>3</sup> Die oberste Verwaltungsbehörde des Gemeinwesens bestimmt, wer die Prämien für die Nichtberufsunfallversicherung trägt.
-
-[^art_64-1]: SR 832.20
+##### § 64 <a id="art-64"></a>
 
 ## IX. Verfahren, Zuständigkeit, Rechtsschutz
 
@@ -578,20 +580,16 @@ Grundsatz
 
 ### 2. Zuständigkeit
 
-#### 21
+#### § 66 <a id="art-66"></a>
 
-##### § 66 <a id="art-66"></a>
-
-legt durch Verordnung fest, welche personalrechtlichen Entscheide die ihm unterstellten Gerichte und Organisationseinheiten selber vornehmen,[^art_66-1] c. die oberste Verwaltungsbehörde eines Gemeinwesens für ihre Angestellten und für die Angestellten ihrer öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften, d. die Schulpflege oder ein anderes von der Gemeinde bestimmtes Organ für die Lehrpersonen und die Fachpersonen der schulischen Dienste an den öffentlichen Schulen der Gemeinden, die Schulkommissionen beziehungsweise andere vom Regierungsrat bezeichnete Organe für die Lehrpersonen der öffentlichen Schulen des Kantons[^art_66-2].
+Zuständige Behörde für die Wahl, die Beendigung und die Umgestaltung Zuständig für die Wahl sowie für die Beendigung und die Umgestaltung des Arbeitsverhältnisses ist unter Vorbehalt abweichender Bestimmungen: a. der Regierungsrat für die durch Verordnung bezeichneten Angestellten, die Vorsteherin oder der Vorsteher der Dienststellen für die übrigen Angestellten, b. das Kantonsgericht für seine Angestellten und für die Angestellten der dem Kantonsgericht unterstellten Gerichte und Organisationseinheiten; das Kantonsgericht legt durch Verordnung fest, welche personalrechtlichen Entscheide die ihm unterstellten Gerichte und Organisationseinheiten selber vornehmen,[^art_66-1] c. die oberste Verwaltungsbehörde eines Gemeinwesens für ihre Angestellten und für die Angestellten ihrer öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften, d. die Schulpflege oder ein anderes von der Gemeinde bestimmtes Organ für die Lehrpersonen und die Fachpersonen der schulischen Dienste an den öffentlichen Schulen der Gemeinden, die Schulkommissionen beziehungsweise andere vom Regierungsrat bezeichnete Organe für die Lehrpersonen der öffentlichen Schulen des Kantons[^art_66-2].
 
 [^art_66-1]: Fassung gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189). 
 [^art_66-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 
-##### § 67 <a id="art-67"></a>
+#### § 67 <a id="art-67"></a>
 
-Zuständige Behörde für die übrigen personalrechtlichen Entscheide
-
-<sup>1</sup> Die gemäss § 66 zuständige Behörde ist auch für die übrigen personalrechtlichen Entscheide zuständig.
+22
 
 <sup>2</sup> Wurde die oder der Angestellte durch den Regierungsrat gewählt, ist die Vorsteherin oder der Vorsteher des Departementes, dessen Dienstaufsicht die oder der Angestellte untersteht, für die übrigen personalrechtlichen Entscheide zuständig. Personalrechtliche Entscheide im Sinn von § 70 Absatz 1 erlässt der Regierungsrat.
 
@@ -609,7 +607,9 @@ Grundsatz Personalrechtliche Entscheide sind nach den Grundsätzen des Verwaltun
 
 #### § 69 <a id="art-69"></a>
 
-22
+Schlichtungsstelle
+
+<sup>1</sup> Die Schlichtungsstelle behandelt auf Gesuch der oder des Angestellten oder der zuständigen Behörde sämtliche Streitigkeiten aus einem Arbeitsverhältnis.
 
 <sup>2</sup> Sie versucht, zwischen den am Verfahren Beteiligten eine Einigung zu erzielen. Gelingt dies nicht, stellt sie dies schriftlich fest und kann Empfehlungen abgeben.
 
@@ -617,13 +617,9 @@ Grundsatz Personalrechtliche Entscheide sind nach den Grundsätzen des Verwaltun
 
 <sup>4</sup> Der Regierungsrat regelt das Nähere.
 
-#### Beschwerde gegen personalrechtliche Entscheide der Verwaltungsbehörden
+#### 23
 
 ##### § 70[^art_70-1] <a id="art-70"></a>
-
-<sup>1</sup> Personalrechtliche Entscheide, durch die ein Arbeitsverhältnis beendet oder umgestaltet wird, können mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht angefochten werden. Das Kantonsgericht prüft auch das Ermessen.
-
-<sup>2</sup> Andere personalrechtliche Entscheide können beim Regierungsrat mit Verwaltungsbeschwerde angefochten werden. Der Beschwerdeentscheid ist mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht anfechtbar.
 
 [^art_70-1]: Fassung gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189). 
 
@@ -645,15 +641,17 @@ Personalrechtliche Entscheide des Kantonsgerichtes und solche der ihm unterstell
 
 <sup>3</sup> Vorbehalten bleibt die Nichtigkeit einer Beendigung zur Unzeit.
 
-#### 23
+#### Aufschiebende Wirkung
 
 ##### § 73 <a id="art-73"></a>
 
+<sup>1</sup> Beschwerden gegen die Umgestaltung oder Beendigung eines Arbeitsverhältnisses, die an eine gerichtliche Beschwerdeinstanz gerichtet sind, haben keine aufschiebende Wirkung.
+
 <sup>2</sup> Bei anderen Beschwerden sind die Vorschriften des Gesetzes über die Verwaltungsrechtspflege betreffend die aufschiebende Wirkung anzuwenden.
 
-##### § 74 <a id="art-74"></a>
+#### Amtliche Kosten
 
-Amtliche Kosten
+##### § 74 <a id="art-74"></a>
 
 <sup>1</sup> Die amtlichen Kosten werden in einem personalrechtlichen Beschwerdeverfahren um die Hälfte ermässigt.
 
@@ -661,7 +659,7 @@ Amtliche Kosten
 
 ##### § 75 <a id="art-75"></a>
 
-Klage Im Klageverfahren beurteilt das Kantonsgericht Vermögensansprüche aus öffentlichrechtlichen Arbeitsverhältnissen sowie Streitsachen aus öffentlichen Arbeitsverhältnissen, die mit öffentlich-rechtlichem Vertrag begründet worden sind.
+24
 
 ## X. Übergangs- und Schlussbestimmungen
 
@@ -672,49 +670,30 @@ Aufhebung bisherigen Rechts Aufgehoben werden: a. Gesetz über das öffentlich-r
 [^art_76-1]: K 1988 1257 und G 1988 163 (SRL Nr. 51)
 [^art_76-2]: SRL Nr. 400
 
-### § 77 <a id="art-77"></a>
+### 25
 
-24
+#### § 77 <a id="art-77"></a>
 
-e. Gesetz über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden (Behördengesetz) vom 17. November 1970<sup>35</sup>, f. Besoldungsordnung für das Staatspersonal vom 29. November 1988<sup>36</sup>, g. Gemeindegesetz vom 9. Oktober 1962<sup>37</sup>, h. Grundbuch-Gesetz vom 14. Juli 1930<sup>38</sup>, i. Gesetz über die öffentlichen Beurkundungen (Beurkundungsgesetz) vom 18. September 1973<sup>39</sup>, k. Gesetz über die Gerichtsorganisation vom 28. Januar 1913<sup>40</sup>, l. Gesetz über die Schlichtungsstelle nach dem eidgenössischen Gleichstellungsgesetz vom 29. Juni 1998<sup>41</sup>, m. Erziehungsgesetz vom 28. Oktober 1953<sup>42</sup>, n. Gesetz über den Feuerschutz vom 5. November 1957<sup>43</sup>, o. Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 7. September 1992<sup>44</sup>, p. Gesetz über die Einführung des Bundesgesetzes über die Invalidenversicherung vom 7. September 1992<sup>45</sup>, q. Sozialhilfegesetz vom 24. Oktober 1989<sup>46</sup>.
+n. Gesetz über den Feuerschutz vom 5. November 1957[^art_77-1], o. Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 7. September 1992[^art_77-2], p. Gesetz über die Einführung des Bundesgesetzes über die Invalidenversicherung vom 7. September 1992[^art_77-3], q. Sozialhilfegesetz vom 24. Oktober 1989[^art_77-4].
 
-### § 78 <a id="art-78"></a>
+[^art_77-1]: SRL Nr. 740
+[^art_77-2]: SRL Nr. 880
+[^art_77-3]: SRL Nr. 882
+[^art_77-4]: SRL Nr. 892
 
-Beamte und Beamtinnen
+### Beamte und Beamtinnen
+
+#### § 78 <a id="art-78"></a>
 
 <sup>1</sup> In der kantonalen Personalgesetzgebung als Beamte und Beamtinnen bezeichnete Personen sind Angestellte, die nach heutiger oder früherer Gesetzgebung auf Amtsdauer gewählt wurden.
 
 <sup>2</sup> Das Arbeitsverhältnis der Beamtinnen und Beamten sowie der gewählten Lehrpersonen und der Fachpersonen der schulischen Dienste wird in ein unbefristetes Arbeitsverhältnis umgewandelt, sofern sie nicht von einem gesetzgebenden Organ gewählt wurden.
 
-### 25
+### Entscheide nach bisherigem Recht
 
 #### § 79 <a id="art-79"></a>
 
-Entscheide nach bisherigem Recht Entscheide nach bisherigem Recht bleiben bis zu ihrem Widerruf oder ihrer Abänderung in Kraft.
-
-<sup>35</sup> <sup>SRL Nr. 50</sup>
-
-<sup>36</sup> <sup>SRL Nr. 73</sup>
-
-<sup>37</sup> <sup>SRL Nr. 150</sup>
-
-<sup>38</sup> <sup>SRL Nr. 225</sup>
-
-<sup>39</sup> <sup>SRL Nr. 255</sup>
-
-<sup>40</sup> <sup>SRL Nr. 260</sup>
-
-<sup>41</sup> <sup>SRL Nr. 278</sup>
-
-<sup>42</sup> <sup>SRL Nr. 400</sup>
-
-<sup>43</sup> <sup>SRL Nr. 740</sup>
-
-<sup>44</sup> <sup>SRL Nr. 880</sup>
-
-<sup>45</sup> <sup>SRL Nr. 882</sup>
-
-<sup>46</sup> <sup>SRL Nr. 892</sup>
+Entscheide nach bisherigem Recht bleiben bis zu ihrem Widerruf oder ihrer Abänderung in Kraft.
 
 ### Hängige Verfahren
 
@@ -722,23 +701,34 @@ Entscheide nach bisherigem Recht Entscheide nach bisherigem Recht bleiben bis zu
 
 Für Verfahren, die bei Inkrafttreten dieses Gesetzes noch nicht durch rechtskräftigen Entscheid abgeschlossen sind, gelten in Bezug auf das Verfahren, die Zuständigkeit und den Rechtsschutz die bisherigen Bestimmungen.
 
-### Vollzug
-
 #### § 81 <a id="art-81"></a>
 
-<sup>1</sup> Der Regierungsrat erlässt die Vollzugsbestimmungen, soweit nicht andere Behörden als zuständig erklärt sind.
+26
 
-<sup>2</sup> Insoweit und solange neue Vollzugsverordnungen und Reglemente nicht erlassen sind, gelten die bisherigen Vorschriften weiter, sofern sie diesem Gesetz nicht widersprechen.
+#### § 81a<sup>50</sup> <a id="art-81a"></a>
 
-### Übergangsbestimmung der Änderung vom 9. September 2013
+Übergangsbestimmung der Änderung vom 9. September 2013
 
-#### § 81a[^art_81a-1] <a id="art-81a"></a>
-
-<sup>1</sup> Die §§ 65–67 und 70–72c der Verordnung über die Luzerner Pensionskasse vom 11. Mai 1999[^art_81a-2] sind in den reglementarischen Kassenbestimmungen der Luzerner Pensionskasse solange unverändert weiterzuführen, wie Versicherte der Luzerner Pensionskasse noch Ansprüche daraus ableiten können.
+<sup>1</sup> Die §§ 65–67 und 70–72c der Verordnung über die Luzerner Pensionskasse vom 11. Mai 1999<sup>51</sup> sind in den reglementarischen Kassenbestimmungen der Luzerner Pensionskasse solange unverändert weiterzuführen, wie Versicherte der Luzerner Pensionskasse noch Ansprüche daraus ableiten können.
 
 <sup>2</sup> Die bei Inkrafttreten der Änderung von § 63 Absatz 3c amtierenden Mitglieder des Vorstandes der Luzerner Pensionskasse sowie die bei Inkrafttreten der Änderung von § 63 Absatz 3d amtierende Präsidentin können ihre Funktionen bis zum Ablauf ihrer Amtsdauer am 30. Juni 2015 ausüben.
 
-[^art_81a-1]: Eingefügt durch Änderung vom 9. September 2013, in Kraft seit dem 1. Januar 2014 (G 2013 582).
-[^art_81a-2]: SRL Nr. 131
-
 #### § 82 <a id="art-82"></a>
+
+Inkrafttreten
+
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.<sup>52</sup>
+
+<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum.<sup>53</sup>
+
+Luzern, 26. Juni 2001
+
+Im Namen des Grossen Rates Der Präsident: Hans Walthert Der Staatsschreiber: Viktor Baumeler
+
+<sup>50</sup> <sup>Eingefügt durch Änderung vom 9. September 2013, in Kraft seit dem 1. Januar 2014 (G 2013 582).</sup>
+
+<sup>51</sup> <sup>SRL Nr. 131</sup>
+
+<sup>52</sup> <sup>Der Regierungsrat setzte das Gesetz mit Beschluss vom 24. September 2002 in Kraft, und zwar für das</sup> Staatspersonal (inkl. Lehrpersonen der Schulen im Gesundheitswesen und im landwirtschaftlichen Bildungswesen) auf den 1. Januar 2003, für die Lehrpersonen der höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2003 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2003 (K 2002 2587).
+
+<sup>53</sup> <sup>Die Referendumsfrist lief am 29. August 2001 unbenützt ab (K 2001 2239).</sup>
