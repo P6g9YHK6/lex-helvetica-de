@@ -11,7 +11,7 @@
 | [412.100](412.100%20Volksschulgesetz%20%28VSG%29.md) | Volksschulgesetz | VSG | 2006-08-21 | 2014-01-01 |
 | [412.100.1](412.100.1%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Inkraftsetzung%20des%20Volksschulgesetzes.md) | Beschluss des Regierungsrates über die Inkraftsetzung des Volksschulgesetzes |  | 2006-06-20 | 2006-06-20 |
 | [412.100.3](412.100.3%20%C3%9Cbergangsordnung%20zur%20Umsetzung%20von%20%C2%A7%2048%20Volksschulgesetz.md) | Übergangsordnung zur Umsetzung von § 48 Volksschulgesetz |  | 2013-08-01 | 2013-08-01 |
-| [412.101](412.101%20Volksschulverordnung%20%28VSV%29.md) | Volksschulverordnung | VSV | 2006-08-21 | 2012-08-01 |
+| [412.101](412.101%20Volksschulverordnung%20%28VSV%29.md) | Volksschulverordnung | VSV | 2006-08-21 | 2015-06-01 |
 | [412.101.3](412.101.3%20Reglement%20%C3%BCber%20die%20Aufnahme%20von%20Sch%C3%BClerinnen%20und%20Sch%C3%BClern%20in%20fremdsprachige%20Schulen.md) | Reglement über die Aufnahme von Schülerinnen und Schülern in fremdsprachige Schulen |  | 2014-08-18 | 2014-08-18 |
 | [412.101.6](412.101.6%20Reglement%20%C3%BCber%20die%20Aufsicht%20%C3%BCber%20den%20Privatunterricht.md) | Reglement über die Aufsicht über den Privatunterricht |  | 2009-08-17 | 2009-08-17 |
 | [412.103](412.103%20Verordnung%20%C3%BCber%20die%20sonderp%C3%A4dagogischen%20Massnahmen%20%28VSM%29.md) | Verordnung über die sonderpädagogischen Massnahmen | VSM | 2008-08-18 | 2014-01-01 |
