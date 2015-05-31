@@ -4,7 +4,7 @@ nr: "27"
 title: "Gesetz über die amtlichen Veröffentlichungen"
 short: "Publikationsgesetz, PubG"
 link: "https://srl.lu.ch/app/de/texts_of_law/27"
-version_date: "2014-01-01"
+version_date: "2015-06-01"
 type: "Gesetz"
 adopted: "1984-03-20"
 in_force_since: "2003-07-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 27 Gesetz über die amtlichen Veröffentlichungen (Publikationsgesetz) 
 
-## vom 20. März 1984* (Stand 1. Januar 2014)
+## vom 20. März 1984* (Stand 1. Juni 2015)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 28. Februar 1983[^vom_20_märz_1984_stand_1_januar_2014-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 28. Februar 1983[^vom_20_märz_1984_stand_1_juni_2015-1],
 
 beschliesst:
 
-[^vom_20_märz_1984_stand_1_januar_2014-1]: GR 1983 356
+[^vom_20_märz_1984_stand_1_juni_2015-1]: GR 1983 356
 
 ## I. Allgemeines
 
@@ -123,17 +123,15 @@ h. weitere Mitteilungen der Gemeinden und der Landeskirchen von allgemeinem Inte
 
 #### § 11[^art_11-1] <a id="art-11"></a>
 
-Bezeichnung und Inhalt Unter dem Titel «Verhandlungen des Kantonsrates des Kantons Luzern» werden die Protokolle der Beratungen des Kantonsrates nach den Vorschriften des Parlamentsrechts veröffentlicht.
+Veröffentlichung der Verhandlungen des Kantonsrates Die Verhandlungen des Kantonsrates werden nach den Vorschriften des Parlamentsrechts im Internet veröffentlicht.
 
-[^art_11-1]: Fassung gemäss Änderung vom 11. März 2013, in Kraft seit dem 1. Januar 2014 (G 2013 217).
+[^art_11-1]: Fassung gemäss Änderung des Kantonsratsgesetzes vom 16. März 2015, in Kraft seit dem 1. Juni 2015 (G 2015 121). 
 
-#### § 12 Erscheinungsweise <a id="art-12"></a>
+#### § 12[^art_12-1] <a id="art-12"></a>
 
-<sup>1</sup> Die Verhandlungen des Kantonsrates des Kantons Luzern werden fortlaufend im Inter-net publiziert.[^art_12-1]
+5
 
-<sup>2</sup> Zu jedem Jahrgang wird ein Sachregister erstellt. 5
-
-[^art_12-1]: Fassung gemäss Änderung vom 11. März 2013, in Kraft seit dem 1. Januar 2014 (G 2013 217).
+[^art_12-1]: Aufgehoben durch Änderung des Kantonsratsgesetzes vom 16. März 2015, in Kraft seit dem 1. Juni 2015 (G 2015 121). 
 
 ### 4. Luzerner Gerichts- und Verwaltungsentscheide[^4_luzerner_gerichts_und_verwaltungsentsc-1]
 
@@ -165,7 +163,7 @@ Bezeichnung und Inhalt Unter dem Titel «Verhandlungen des Kantonsrates des Kant
 
 #### § 16[^art_16-1] Herausgabe <a id="art-16"></a>
 
-<sup>1</sup> Die Staatskanzlei gibt das Luzerner Kantonsblatt, die Gesetzessammlung des Kantons Luzern und die Verhandlungen des Kantonsrates heraus.
+<sup>1</sup> Die Staatskanzlei gibt das Luzerner Kantonsblatt und die Gesetzessammlung des Kantons Luzern heraus und betreibt und pflegt im Internet eine Datenbank zur Veröffentlichung der Verhandlungen des Kantonsrates.[^art_16-2]
 
 <sup>2</sup> Das Kantonsgericht betreibt und pflegt im Internet eine Datenbank zur Veröffentlichung der Luzerner Gerichts- und Verwaltungsentscheide.
 
@@ -176,6 +174,7 @@ Bezeichnung und Inhalt Unter dem Titel «Verhandlungen des Kantonsrates des Kant
 <sup>5</sup> Der Regierungsrat legt den Abonnementspreis des Kantonsblattes fest und regelt die Abgabe von Freiexemplaren.
 
 [^art_16-1]: Fassung gemäss Änderung vom 11. März 2013, in Kraft seit dem 1. Januar 2014 (G 2013 217).
+[^art_16-2]: Fassung gemäss Änderung des Kantonsratsgesetzes vom 16. März 2015, in Kraft seit dem 1. Juni 2015 (G 2015 121). 
 
 #### § 17[^art_17-1] Auflage zur Einsicht <a id="art-17"></a>
 
@@ -201,11 +200,9 @@ Bezeichnung und Inhalt Unter dem Titel «Verhandlungen des Kantonsrates des Kant
 
 #### § 19 Herausgabe <a id="art-19"></a>
 
-<sup>1</sup> Die Staatskanzlei gibt die geltenden Erlasse mit rechtsetzendem Inhalt einzeln heraus. In den Einzelausgaben werden alle Änderungen nachgeführt.
+<sup>1</sup> Die Staatskanzlei gibt die geltenden Erlasse mit rechtsetzendem Inhalt einzeln heraus. In den Einzelausgaben werden alle Änderungen nachgeführt. 7
 
-<sup>2</sup> Ändert sich die Bezeichnung eines Verwaltungsorgans oder dessen Zuordnung zu einem Departement aufgrund von Organisationsentscheiden des Regierungsrates, passt die 7
-
-Staatskanzlei die Bezeichnungen in den Einzelausgaben der Erlasse an. Eine formelle Änderung der entsprechenden Erlasse ist nicht erforderlich.[^art_19-1]
+<sup>2</sup> Ändert sich die Bezeichnung eines Verwaltungsorgans oder dessen Zuordnung zu einem Departement aufgrund von Organisationsentscheiden des Regierungsrates, passt die Staatskanzlei die Bezeichnungen in den Einzelausgaben der Erlasse an. Eine formelle Änderung der entsprechenden Erlasse ist nicht erforderlich.[^art_19-1]
 
 <sup>3</sup> Die Departemente wirken bei der Nachführung von Erlassen ihres Zuständigkeitsbereichs mit. Sie melden die neuen Bezeichnungen und Zuordnungen umgehend der Staatskanzlei.[^art_19-2]
 
