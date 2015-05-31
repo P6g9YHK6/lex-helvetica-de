@@ -4,7 +4,7 @@ nr: "III B/1/6"
 title: "Verordnung über die Kindes- und Erwachsenenschutzbehörde"
 short: "VO KESB"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.1.6"
-version_date: "2014-07-01"
+version_date: "2015-06-01"
 type: "Verordnung"
 adopted: "2012-11-20"
 in_force_since: "2013-01-01"
@@ -13,13 +13,17 @@ source_format: "lexwork"
 
 # Verordnung über die Kindes- und Erwachsenenschutzbehörde
 
-Vom 20.11.2012 (Stand 01.07.2014)
+Vom 20.11.2012 (Stand 01.06.2015)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung vom 1. Mai 1988 sowie die Artikel 63b, 64, 91 und 104a des Gesetzes vom 7. Mai 1911 über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus (Einführungsgesetz zum Zivilgesetzbuch; EG ZGB)
+gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^preamble-1], Artikel 63b, 64, 91 und 104a des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus (Einführungsgesetz zum Zivilgesetzbuch; EG ZGB)[^preamble-2] sowie Artikel 51a des Gesetzes über das Gesundheitswesen[^preamble-3],
 
 verordnet:
+
+[^preamble-1]: GS [I A/1/1](https://gesetze.gl.ch/data/I-A.1.1/de)
+[^preamble-2]: GS [III B/1/1](https://gesetze.gl.ch/data/III-B.1.1/de)
+[^preamble-3]: GS [VIII A/1/1](https://gesetze.gl.ch/data/VIII-A.1.1/de)
 
 ## 1. Allgemeine Bestimmungen
 
@@ -33,6 +37,8 @@ verordnet:
 - d. die Berufsbeistandschaft;
 - e. die Entschädigung der Beistände und der Vorsorgebeauftragten;
 - f. die administrative Betreuung der KESB durch die kantonale Verwaltung in den erbrechtlichen Belangen.
+
+<sup>2</sup> Die KESB ist die nach Artikel 13 Absatz 4 des Bundesgesetzes über die Transplantation von Organen, Geweben und Zellen zuständige Instanz.
 
 ### Art. 2 Personenbezeichnungen <a id="art-2"></a>
 
@@ -225,3 +231,5 @@ SBE XII/5
 | 22.04.2014 | 01.07.2014 | Art. 16 Abs. 5, b. | aufgehoben | SBE 2014 13 |
 | 22.04.2014 | 01.07.2014 | Art. 17 Abs. 1 | geändert | SBE 2014 13 |
 | 22.04.2014 | 01.07.2014 | Art. 17 Abs. 2 | geändert | SBE 2014 13 |
+| 19.05.2015 | 01.06.2015 | Ingress | geändert | SBE 2015 10 |
+| 19.05.2015 | 01.06.2015 | Art. 1 Abs. 2 | eingefügt | SBE 2015 10 |
