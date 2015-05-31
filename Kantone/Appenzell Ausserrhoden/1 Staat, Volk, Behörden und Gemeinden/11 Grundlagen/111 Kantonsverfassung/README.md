@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [111.1](111.1%20Verfassung%20des%20Kantons%20Appenzell%20A.Rh%20%28Kantonsverfassung%3B%20KV%29.md) | Verfassung des Kantons Appenzell A.Rh. | Kantonsverfassung; KV | 1996-05-01 | 2011-01-01 |
+| [111.1](111.1%20Verfassung%20des%20Kantons%20Appenzell%20A.Rh%20%28Kantonsverfassung%3B%20KV%29.md) | Verfassung des Kantons Appenzell A.Rh. | Kantonsverfassung; KV | 1996-05-01 | 2015-06-01 |
 | [111.3](111.3%20Gesetz%20%C3%BCber%20den%20Eidschwur.md) | Gesetz über den Eidschwur |  | 1926-04-25 | 1997-09-28 |
