@@ -3,41 +3,41 @@ canton: "LU"
 nr: "898"
 title: "Gesetz über die Erhaltung von Wohnraum"
 link: "https://srl.lu.ch/app/de/texts_of_law/898"
-version_date: "2007-01-01"
+version_date: "2015-06-01"
 type: "Gesetz"
 adopted: "1990-02-06"
 in_force_since: "1990-05-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 898 Gesetz über die Erhaltung von Wohnraum 
+# Gesetz über die Erhaltung von Wohnraum
 
-## vom 6. Februar 1990 * (Stand 1. Januar 2007)
+vom 06.02.1990 (Stand 01.06.2015)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 10. Januar 1989[^vom_6_februar_1990_stand_1_januar_2007-1] ,
+nach Einsicht in die Botschaft des Regierungsrates vom 10. Januar 1989[^preamble-1],
 
 beschliesst:
 
-[^vom_6_februar_1990_stand_1_januar_2007-1]: GR 1989 239
+[^preamble-1]: GR 1989 239
 
-## I. Allgemeine Bestimmungen
+## 1 Allgemeine Bestimmungen
 
-### § 1 <a id="art-1"></a>
+### § 1 Zweck <a id="art-1"></a>
 
-Zweck Das Gesetz bezweckt, Wohnraum, insbesondere preisgünstigen Wohnraum, zu erhalten.
+<sup>1</sup> Das Gesetz bezweckt, Wohnraum, insbesondere preisgünstigen Wohnraum, zu erhalten.
 
 ### § 2 Preisgünstiger Wohnraum <a id="art-2"></a>
 
-<sup>1</sup> Preisgünstig ist der Wohnraum, wenn der Mietzins nicht höher ist als der Mietzins für Wohnungen, die gemäss eidgenössischem[^art_2-1] und kantonalem Wohnbau- und Eigentumsförderungsgesetz[^art_2-2]  grundverbilligt sind.
+<sup>1</sup> Preisgünstig ist der Wohnraum, wenn der Mietzins nicht höher ist als der Mietzins für Wohnungen, die gemäss eidgenössischem[^art_2-1] und kantonalem Wohnbau- und Eigentumsförderungsgesetz[^art_2-2] grundverbilligt sind.
 
 <sup>2</sup> Wird ohne öffentliche Hilfe gebaut, darf die Differenz zwischen dem für die Grundverbilligung massgebenden Kapitalzinssatz und dem geltenden Hypothekarzinssatz berücksichtigt werden.
 
-<sup>3</sup> Massgebend ist der Zinssatz für neue erste Hypotheken der Luzerner Kantonalbank für den Wohnungsbau. 2
+<sup>3</sup> Massgebend ist der Zinssatz für neue erste Hypotheken der Luzerner Kantonalbank für den Wohnungsbau.
 
-[^art_2-1]: SR 843.1
-[^art_2-2]: SRL Nr. 897
+[^art_2-1]: SR [843.1](https://db.clex.ch/link/Bund/843.1/de)
+[^art_2-2]: SRL Nr. [897](https://srl.lu.ch/data/897/de)
 
 ### § 3 Unterstellung <a id="art-3"></a>
 
@@ -59,11 +59,11 @@ Zweck Das Gesetz bezweckt, Wohnraum, insbesondere preisgünstigen Wohnraum, zu e
 
 <sup>3</sup> Vor jeder Verlängerung sind die in § 4 Absatz 2 erwähnten Organisationen anzuhören.
 
-### § 6 <a id="art-6"></a>
+### § 6 Aufhebung der Unterstellung <a id="art-6"></a>
 
-Aufhebung der Unterstellung Bei einer Normalisierung der Wohnungsmarktlage kann die Unterstellung im Verfahren nach § 4 vorzeitig aufgehoben werden.
+<sup>1</sup> Bei einer Normalisierung der Wohnungsmarktlage kann die Unterstellung im Verfahren nach § 4 vorzeitig aufgehoben werden.
 
-## II. Bewilligungen
+## 2 Bewilligungen
 
 ### § 7 Bewilligungspflicht <a id="art-7"></a>
 
@@ -71,27 +71,38 @@ Aufhebung der Unterstellung Bei einer Normalisierung der Wohnungsmarktlage kann 
 
 <sup>2</sup> Die Bewilligung ist nicht erforderlich, wenn die Massnahme aus polizeilichen Gründen verfügt wurde.
 
-<sup>3</sup> Als bewilligungspflichtige Umbauten gelten die Aufteilung und Zusammenlegung von Wohnungen sowie Erneuerungen, wenn sie zu einem wesentlich höheren Mietzins füh- 3
-
-ren. Die ordentlichen Unterhaltsarbeiten und die Anpassungen an den allgemein üblichen Stand der Wohnqualität sind bewilligungsfrei.
+<sup>3</sup> Als bewilligungspflichtige Umbauten gelten die Aufteilung und Zusammenlegung von Wohnungen sowie Erneuerungen, wenn sie zu einem wesentlich höheren Mietzins führen. Die ordentlichen Unterhaltsarbeiten und die Anpassungen an den allgemein üblichen Stand der Wohnqualität sind bewilligungsfrei.
 
 <sup>4</sup> Als bewilligungspflichtige Zweckänderung gilt die Aufhebung von Wohnraum.
 
-### § 8 <a id="art-8"></a>
+### § 8 Bewilligungsanspruch <a id="art-8"></a>
 
-Bewilligungsanspruch Die Bewilligung ist zu erteilen, wenn a. es sich um den Abbruch, den Umbau oder die Zweckänderung eines als Eigenheim bewohnten Hauses oder eines selbstbewohnten Stockwerkeigentums handelt, b. die Wohnnutzung der geltenden Nutzungsplanung widerspricht, c. durch den geplanten Bau oder Umbau mindestens gleich viel preisgünstiger Wohnraum bestehen bleibt.
+<sup>1</sup> Die Bewilligung ist zu erteilen, wenn
+
+- a. es sich um den Abbruch, den Umbau oder die Zweckänderung eines als Eigenheim bewohnten Hauses oder eines selbstbewohnten Stockwerkeigentums handelt,
+- b. die Wohnnutzung der geltenden Nutzungsplanung widerspricht,
+- c. durch den geplanten Bau oder Umbau mindestens gleich viel preisgünstiger Wohnraum bestehen bleibt.
 
 ### § 9 Bewilligungsmöglichkeit <a id="art-9"></a>
 
 <sup>1</sup> Die Bewilligung kann erteilt werden, wenn die Umstände es rechtfertigen.
 
-<sup>2</sup> Insbesondere kann eine Bewilligung erteilt werden, wenn a. die räumliche, ausstattungsmässige oder hygienische Beschaffenheit der Wohnräume selbst bescheidenen Ansprüchen der Mieter nicht mehr genügt und die notwendigen baulichen Verbesserungen unverhältnismässige Kosten verursachen würden, b. eine öffentliche Baute oder Anlage erstellt werden muss, c. es sich um ein vermietetes Einfamilienhaus handelt, d. ein langjähriger Eigentümer oder Mieter nachweist, dass er auf dem Grundstück Räumlichkeiten für den eigenen Betrieb schaffen will, e. es sich um ein Gebäude mit Wohnungen für den Luxusbedarf handelt, f. ein Gebäude wegen seines Standortes oder aus andern Gründen das Orts- oder Landschaftsbild beeinträchtigt, g. es sich um ein Gebäude mit Wohnungen mittlerer Preisklasse handelt und durch den geplanten Bau oder Umbau mindestens gleich viel Wohnraum der gleichen Preisklasse bestehen bleibt, h. Umbauten und Erneuerungsarbeiten wegen Energiesparmassnahmen ausgeführt werden.
+<sup>2</sup> Insbesondere kann eine Bewilligung erteilt werden, wenn
+
+- a. die räumliche, ausstattungsmässige oder hygienische Beschaffenheit der Wohnräume selbst bescheidenen Ansprüchen der Mieter nicht mehr genügt und die notwendigen baulichen Verbesserungen unverhältnismässige Kosten verursachen würden,
+- b. eine öffentliche Baute oder Anlage erstellt werden muss,
+- c. es sich um ein vermietetes Einfamilienhaus handelt,
+- d. ein langjähriger Eigentümer oder Mieter nachweist, dass er auf dem Grundstück Räumlichkeiten für den eigenen Betrieb schaffen will,
+- e. es sich um ein Gebäude mit Wohnungen für den Luxusbedarf handelt,
+- f. ein Gebäude wegen seines Standortes oder aus andern Gründen das Orts- oder Landschaftsbild beeinträchtigt,
+- g. es sich um ein Gebäude mit Wohnungen mittlerer Preisklasse handelt und durch den geplanten Bau oder Umbau mindestens gleich viel Wohnraum der gleichen Preisklasse bestehen bleibt,
+- h. Umbauten und Erneuerungsarbeiten wegen Energiesparmassnahmen ausgeführt werden.
 
 <sup>3</sup> Der Umstand, dass Wohnräume schlecht unterhalten sind, rechtfertigt für sich allein keine Bewilligung.
 
-<sup>4</sup> Die öffentlichen Interessen an der Erhaltung von Wohnraum sind gegen die privaten Interessen an dessen Abbruch, Umbau oder Zweckänderung abzuwägen. Die Zielsetzungen von allfälligen Wohnanteilzonen im Zonenplan oder in den Bebauungsplänen sind zu berücksichtigen. 4
+<sup>4</sup> Die öffentlichen Interessen an der Erhaltung von Wohnraum sind gegen die privaten Interessen an dessen Abbruch, Umbau oder Zweckänderung abzuwägen. Die Zielsetzungen von allfälligen Wohnanteilzonen im Zonenplan oder in den Bebauungsplänen sind zu berücksichtigen.
 
-## III. Verfahren, Rechtsschutz
+## 3 Verfahren, Rechtsschutz
 
 ### § 10 Gesuch <a id="art-10"></a>
 
@@ -109,57 +120,57 @@ Bewilligungsanspruch Die Bewilligung ist zu erteilen, wenn a. es sich um den Abb
 
 <sup>3</sup> Der Gemeinderat hat innert 30 Tagen über die Einsprachen zu entscheiden.
 
-### § 12 <a id="art-12"></a>
+### § 12 Beschwerdebefugnis <a id="art-12"></a>
 
-Beschwerdebefugnis Nebst den nach dem Verwaltungsrechtspflegegesetz[^art_12-1]  Beschwerdeberechtigten sind die von einer Bewilligung betroffenen Mieter beschwerdebefugt, sofern sie im vorinstanzlichen Verfahren Einsprache erhoben haben.
+<sup>1</sup> Nebst den nach dem Verwaltungsrechtspflegegesetz[^art_12-1] Beschwerdeberechtigten sind die von einer Bewilligung betroffenen Mieter beschwerdebefugt, sofern sie im vorinstanzlichen Verfahren Einsprache erhoben haben.
 
-[^art_12-1]: SRL Nr. 40
+[^art_12-1]: SRL Nr. [40](https://srl.lu.ch/data/40/de)
 
-### § 13 <a id="art-13"></a>
+### § 13 Verhältnis zur Baubewilligung <a id="art-13"></a>
 
-Verhältnis zur Baubewilligung Eine Baubewilligung darf erst erteilt werden, wenn eine rechtskräftige Bewilligung nach diesem Gesetz vorliegt.
+<sup>1</sup> Eine Baubewilligung darf erst erteilt werden, wenn eine rechtskräftige Bewilligung nach diesem Gesetz vorliegt.
 
-## IV. Vollzug, Strafen
+## 4 Vollzug, Strafen
 
 ### § 14 Massnahmen <a id="art-14"></a>
 
 <sup>1</sup> Der Gemeinderat verfügt, dass nicht bewilligte Abbruch- oder Umbauarbeiten eingestellt und nicht bewilligte Zweckänderungen von Wohnraum rückgängig gemacht werden.
 
-<sup>2</sup> Der Gemeinderat hat nach dem Verwaltungsrechtspflegegesetz[^art_14-1]  für die Wiederherstellung des gesetzmässigen Zustandes zu sorgen. 5
+<sup>2</sup> Der Gemeinderat hat nach dem Verwaltungsrechtspflegegesetz[^art_14-1] für die Wiederherstellung des gesetzmässigen Zustandes zu sorgen.
 
 <sup>3</sup> Er kann insbesondere die Wiederherstellung von Wohnraum anordnen und verlangen, dass die Mietzinse der Wohnungen auf der bisherigen Höhe festgesetzt werden.
 
-[^art_14-1]: SRL Nr. 40
+[^art_14-1]: SRL Nr. [40](https://srl.lu.ch/data/40/de)
 
-### § 15 <a id="art-15"></a>
+### § 15 Kontrollrecht <a id="art-15"></a>
 
-Kontrollrecht Der Gemeinderat ist berechtigt, Abbrüche, Bauarbeiten, Zweckänderungen und die Festsetzung der Mietzinse zu kontrollieren, die erforderlichen Auskünfte zu verlangen und Einsicht in die massgeblichen Bücher, Abrechnungen und Unterlagen zu nehmen.
+<sup>1</sup> Der Gemeinderat ist berechtigt, Abbrüche, Bauarbeiten, Zweckänderungen und die Festsetzung der Mietzinse zu kontrollieren, die erforderlichen Auskünfte zu verlangen und Einsicht in die massgeblichen Bücher, Abrechnungen und Unterlagen zu nehmen.
 
 ### § 16 Öffentlich-rechtliche Eigentumsbeschränkungen und ihre Anmerkung <a id="art-16"></a>
 
-<sup>1</sup> Der Gemeinderat kann Auflagen als öffentlich-rechtliche Eigentumsbeschränkungen verfügen und im Grundbuch anmerken lassen. Das gilt auch dann, wenn der Grundeigentümer nicht zugleich Gesuchsteller ist.
+<sup>1</sup> Verfügt der Gemeinderat Auflagen als öffentlich-rechtliche Eigentumsbeschränkungen gemäss Artikel 962 Absatz 1 des Schweizerischen Zivilgesetzbuches[^art_16-1], so müssen sie im Grundbuch angemerkt werden. Das gilt auch dann, wenn der Grundeigentümer nicht zugleich Gesuchsteller ist.
 
-<sup>2</sup> Er kann die öffentlich-rechtlichen Eigentumsbeschränkungen im Grundbuch löschen lassen, wenn die Voraussetzungen dahingefallen sind.
+<sup>2</sup> Der Gemeinderat lässt die öffentlich-rechtlichen Eigentumsbeschränkungen im Grundbuch löschen, wenn die Voraussetzungen dahingefallen sind.
 
 <sup>3</sup> Die Grundbuchgebühren sind vom Gesuchsteller zu tragen.
 
+[^art_16-1]: SR [210](https://db.clex.ch/link/Bund/210/de)
+
 ### § 17 Strafen <a id="art-17"></a>
 
-<sup>1</sup> Wer Wohnräume ohne eine Bewilligung nach § 7 abbricht, umbaut oder ihrem Zweck entzieht oder wer unrichtige oder unvollständige Angaben macht, um für sich oder einen Dritten eine Bewilligung im Sinn der §§ 8 und 9 zu erlangen, wird, wenn er vorsätzlich handelt, mit Busse von 10000 bis 200000 Franken bestraft.[^art_17-1]
+<sup>1</sup> Wer Wohnräume ohne eine Bewilligung nach § 7 abbricht, umbaut oder ihrem Zweck entzieht oder wer unrichtige oder unvollständige Angaben macht, um für sich oder einen Dritten eine Bewilligung im Sinn der §§ 8 und 9 zu erlangen, wird, wenn er vorsätzlich handelt, mit Busse von 10 000 bis 200 000 Franken bestraft.
 
-<sup>2</sup> Handelt jemand bei Abbruch, Umbau oder Zweckänderung fahrlässig, beträgt die Busse bis zu 50000 Franken.
+<sup>2</sup> Handelt jemand bei Abbruch, Umbau oder Zweckänderung fahrlässig, beträgt die Busse bis zu 50 000 Franken.
 
 <sup>3</sup> Versuch und Gehilfenschaft sind strafbar.
 
 <sup>4</sup> Wer das Kontrollrecht nach § 15 verunmöglicht, wird mit Busse bis zu 5000 Franken bestraft.
 
-[^art_17-1]: Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
+## 5 Schlussbestimmungen
 
-## V. Schlussbestimmungen
+### § 18 Aufhebung bisherigen Rechts <a id="art-18"></a>
 
-### § 18 <a id="art-18"></a>
-
-Aufhebung bisherigen Rechts Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Erhaltung von Wohnraum vom 2. Dezember 1974[^art_18-1]  aufgehoben. 6
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Erhaltung von Wohnraum vom 2. Dezember 1974[^art_18-1] aufgehoben.
 
 [^art_18-1]: G XVIII 627 (SRL Nr. 898)
 
@@ -169,12 +180,19 @@ Aufhebung bisherigen Rechts Mit dem Inkrafttreten dieses Gesetzes wird das Geset
 
 <sup>2</sup> Die beim Inkrafttreten dieses Gesetzes vom Gemeinderat noch nicht entschiedenen Gesuche und die beim Regierungsrat hängigen Verwaltungsbeschwerden sind nach dem neuen Recht, die hängigen Verwaltungsgerichtsbeschwerden nach dem bisherigen Recht zu beurteilen.
 
-### § 20 <a id="art-20"></a>
+### § 20 Inkrafttreten <a id="art-20"></a>
 
-Inkrafttreten Das Gesetz tritt am 1. Mai 1990 in Kraft. Es unterliegt dem fakultativen Referendum[^art_20-1] .
+<sup>1</sup> Das Gesetz tritt am 1. Mai 1990 in Kraft. Es unterliegt dem fakultativen Referendum[^art_20-1].
 
-Luzern, 6. Februar 1990
+[^art_20-1]: Das Gesetz wurde am 10. Februar 1990 im Kantonsblatt veröffentlicht (K 1990 264). Die Referendumsfrist lief am 18. April 1990 unbenützt ab.
 
-Im Namen des Grossen Rates Der Präsident: Joseph Hardegger Der Staatsschreiber: Viktor Baumeler
+K 1990 264 | G 1990 397
 
-[^art_20-1]: Das Gesetz wurde am 10. Februar 1990 im Kantonsblatt veröffentlicht (K 1990 264). Die Referendumsfrist lief am 18. April 1990 unbenützt ab. 
+## Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 06.02.1990 | 01.05.1990 | Erlass | Erstfassung | K 1990 264 \| G 1990 397 |
+| 11.09.2006 | 01.01.2007 | § 17 Abs. 1 | geändert | G 2006 277 |
+| 03.11.2014 | 01.06.2015 | § 16 Abs. 1 | geändert | G 2015 1 |
+| 03.11.2014 | 01.06.2015 | § 16 Abs. 2 | geändert | G 2015 1 |
