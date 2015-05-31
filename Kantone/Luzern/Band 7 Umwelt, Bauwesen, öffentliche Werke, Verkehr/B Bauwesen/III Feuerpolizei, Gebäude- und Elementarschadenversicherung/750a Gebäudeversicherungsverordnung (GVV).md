@@ -4,62 +4,79 @@ nr: "750a"
 title: "Gebäudeversicherungsverordnung"
 short: "GVV"
 link: "https://srl.lu.ch/app/de/texts_of_law/750a"
-version_date: "2011-01-01"
+version_date: "2015-06-01"
 type: "Verordnung"
 adopted: "1976-09-10"
 in_force_since: "1998-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-## Nr. 750a Gebäudeversicherungsverordnung 
+# Gebäudeversicherungsverordnung
 
-## vom 10. September 1976* (Stand 1. Januar 2011)
+(GVV)
+
+vom 10.09.1976 (Stand 01.06.2015)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf das Gebäudeversicherungsgesetz (GVG) vom 29. Juni 1976[^vom_10_september_1976_stand_1_januar_201-1] auf den Antrag des Finanzdepartementes,
+gestützt auf das Gebäudeversicherungsgesetz (GVG) vom 29. Juni 1976[^preamble-1],
+
+auf den Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_10_september_1976_stand_1_januar_201-1]: SRL Nr. 750
+[^preamble-1]: SRL Nr. [750](https://srl.lu.ch/data/750/de)
 
-## I. Rechtsstellung und Organisation
+## 1 Rechtsstellung und Organisation
 
-### ,
+### § 1 Mitwirkung staatlicher Institutionen und der Gemeinden <a id="art-1"></a>
 
-#### § 1 <a id="art-1"></a>
+<sup>1</sup> Die Gemeinden haben darüber zu wachen, dass alle Gebäude auf ihrem Gebiet versichert sind. Sie können zur Mitwirkung bei der Auszahlung von Entschädigungen verpflichtet werden.
 
-2
+<sup>2</sup> Die Grundbuchämter haben der Gebäudeversicherung die erforderlichen Grundbuchauszüge zu liefern.
 
-## II. Umfang der Versicherung
+<sup>3</sup> Die Polizei oder die Feuerwehr haben Schäden unverzüglich der Gebäudeversicherung telefonisch zu melden.
 
-### § 2 <a id="art-2"></a>
+<sup>4</sup> Die amtliche Untersuchung über die Schadenursache erfolgt nach den strafprozessualen Vorschriften.
 
-Gebäude
+<sup>5</sup> Die Gebäudeversicherung hat dem Kanton und den Gemeinden eine der Inanspruchnahme entsprechende Entschädigung auszurichten.
+
+## 2 Umfang der Versicherung
+
+### § 2 Gebäude <a id="art-2"></a>
 
 <sup>1</sup> Gebäude im Sinne des Gesetzes ist jede ober- oder unterirdische bauliche Anlage, die zur Aufnahme von Menschen, Tieren oder Sachen geeignet und einem bleibenden Zweck zu dienen bestimmt ist.
 
-<sup>2</sup> Nicht als Gebäude im Sinne des Gesetzes gelten: a. Fahrnisbauten; b. Bauten mit einem Versicherungswert unter 5000 Franken (vgl. § 7); c. Bauten mit einem Versicherungswert unter 20000 Franken, wenn sie ohne Baurecht auf fremdem Boden erstellt worden sind (vgl. § 7).
+<sup>2</sup> Nicht als Gebäude im Sinne des Gesetzes gelten:
 
-### § 3 <a id="art-3"></a>
+- a. Fahrnisbauten;
+- b. Bauten mit einem Versicherungswert unter 5000 Franken (vgl. § 7);
+- c. Bauten mit einem Versicherungswert unter 20 000 Franken, wenn sie ohne Baurecht auf fremdem Boden erstellt worden sind (vgl. § 7).
 
-Mit dem Gebäude versicherte Einrichtungen Mit dem Gebäude sind versichert: a. im Wohnhaus: alle Einrichtungen mit Ausnahme der Möblierung und kleinerer Haushaltapparate sowie mit Ausnahme aller Einrichtungen, die vom Mieter oder Pächter installiert worden sind und die nicht ins Eigentum des Gebäudeeigentümers übergehen; b. in allen andern Gebäuden: die gebäudevollendenden, ortsgebundenen sowie alle dem Eigentümer gehörenden und mit dem Gebäude fest verbundenen Einrichtungen, mit Ausnahme der ausschliesslich betrieblichen Zwecken dienenden Anlagen wie Maschinen und Apparate. Für Wohnungen in derartigen Gebäuden gilt lit. a sinngemäss.
+### § 3 Mit dem Gebäude versicherte Einrichtungen <a id="art-3"></a>
 
-### § 4 <a id="art-4"></a>
+<sup>1</sup> Mit dem Gebäude sind versichert:
 
-Nummerierung der Gebäude Die Gebäude sind zu nummerieren.
+- a. im Wohnhaus: alle Einrichtungen mit Ausnahme der Möblierung und kleinerer Haushaltapparate sowie mit Ausnahme aller Einrichtungen, die vom Mieter oder Pächter installiert worden sind und die nicht ins Eigentum des Gebäudeeigentümers übergehen;
+- b. in allen andern Gebäuden: die gebäudevollendenden, ortsgebundenen sowie alle dem Eigentümer gehörenden und mit dem Gebäude fest verbundenen Einrichtungen, mit Ausnahme der ausschliesslich betrieblichen Zwecken dienenden Anlagen wie Maschinen und Apparate. Für Wohnungen in derartigen Gebäuden gilt lit. a sinngemäss.
 
-### 3
+### § 4 Nummerierung der Gebäude <a id="art-4"></a>
 
-#### § 5 <a id="art-5"></a>
+<sup>1</sup> Die Gebäude sind zu nummerieren.
 
-<sup>5</sup> Ein vollständiger oder teilweiser Abbruch eines Gebäudes ist der Gebäudeversicherung vom Eigentümer zu melden. Die Gebäudeversicherung kann von der Gemeinde eine Bestätigung der Abbruchmeldung verlangen.[^art_5-1]
+### § 5 Beginn und Ende der Versicherung <a id="art-5"></a>
 
-[^art_5-1]: Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+<sup>1</sup> Die Baubewilligungsbehörden haben der Gebäudeversicherung eine Kopie der Baubewilligung oder der Bauanzeige zuzustellen.
 
-#### § 6 <a id="art-6"></a>
+<sup>2</sup> Gestützt darauf sendet die Gebäudeversicherung dem Eigentümer die Versicherungsbestätigung für die Bauversicherung (Versicherung zum steigenden Wert).
 
-Ausschluss, Verfahren
+<sup>3</sup> In der Bauversicherung sind Gebäudeteile und -einrichtungen von dem Zeitpunkt an mit dem Gebäude versichert, wo sie eingebaut oder sonst wie mit dem Gebäude dauernd verbunden sind.
+
+<sup>4</sup> Die Vollendung des Gebäudes hat der Eigentümer der Gebäudeversicherung zu melden (vgl. § 12). Als vollendet gilt ein Gebäude, wenn es bezogen ist oder beziehbar wäre.
+
+<sup>5</sup> Ein vollständiger oder teilweiser Abbruch eines Gebäudes ist der Gebäudeversicherung vom Eigentümer zu melden. Die Gebäudeversicherung kann von der Gemeinde eine Bestätigung der Abbruchmeldung verlangen.
+
+### § 6 Ausschluss, Verfahren <a id="art-6"></a>
 
 <sup>1</sup> Der Ausschluss eines Gebäudes darf erst verfügt werden, wenn der Eigentümer erfolglos aufgefordert worden ist, den Gefahrenzustand innert angemessener Frist zu beheben.
 
@@ -69,75 +86,72 @@ Ausschluss, Verfahren
 
 <sup>4</sup> Der Ausschluss und die Wiederaufnahme sind im Kantonsblatt zu veröffentlichen.
 
-#### § 7 <a id="art-7"></a>
+### § 7 Gebäudeähnliche Objekte <a id="art-7"></a>
 
-Gebäudeähnliche Objekte Als gebäudeähnliche Objekte gelten: a. selbständige bauliche Anlagen, die aus dauerhaftem Material erstellt sind, wie Brücken, Wasserzisternen, Brunnen, Treppen, Landungsstege, Schwimmbassins, Stützmauern und Einfriedungen; b. Bauten gemäss § 2 Abs. 2 lit. b und c.
+<sup>1</sup> Als gebäudeähnliche Objekte gelten:
 
-## III. Versicherungswerte
+- a. selbständige bauliche Anlagen, die aus dauerhaftem Material erstellt sind, wie Brücken, Wasserzisternen, Brunnen, Treppen, Landungsstege, Schwimmbassins, Stützmauern und Einfriedungen;
+- b. Bauten gemäss § 2 Abs. 2 lit. b und c.
 
-### § 8 <a id="art-8"></a>
+## 3 Versicherungswerte
 
-Ausnahmen von der Neuwertversicherung Wichtige Gründe im Sinne von § 13 Abs. 2 GVG liegen beispielsweise vor, wenn: a. der Zeitwert eines Gebäudes weniger als 50 % des Neuwertes beträgt; b. ein Gebäude nicht mehr oder wesentlich anders wiederhergestellt wird oder werden darf; c. es sich um historische und kulturell wertvolle Gebäude handelt.
+### § 8 Ausnahmen von der Neuwertversicherung <a id="art-8"></a>
 
-### § 9 <a id="art-9"></a>
+<sup>1</sup> Wichtige Gründe im Sinne von § 13 Abs. 2 GVG liegen beispielsweise vor, wenn:
 
-Neuwert Als Neuwert gelten die Kosten, die für die Erstellung des Gebäudes in gleicher Art, gleicher Grösse und gleichem Ausbau erforderlich sind.
+- a. der Zeitwert eines Gebäudes weniger als 50% des Neuwertes beträgt;
+- b. ein Gebäude nicht mehr oder wesentlich anders wiederhergestellt wird oder werden darf;
+- c. es sich um historische und kulturell wertvolle Gebäude handelt.
 
-### § 10 <a id="art-10"></a>
+### § 9 Neuwert <a id="art-9"></a>
 
-4
+<sup>1</sup> Als Neuwert gelten die Kosten, die für die Erstellung des Gebäudes in gleicher Art, gleicher Grösse und gleichem Ausbau erforderlich sind.
 
-### § 11 <a id="art-11"></a>
+### § 10 Zeitwert <a id="art-10"></a>
 
-Baukostenindex Die Verwaltungskommission bestimmt den massgebenden Baukostenindex.
+<sup>1</sup> Als Zeitwert gilt der Neuwert abzüglich der Wertverminderung, die seit der Erstellung des Gebäudes zufolge Alters und Abnützung eingetreten ist.
 
-### § 12 <a id="art-12"></a>
+### § 11 Baukostenindex <a id="art-11"></a>
 
-Meldepflicht
+<sup>1</sup> Die Verwaltungskommission bestimmt den massgebenden Baukostenindex.
+
+### § 12 Meldepflicht <a id="art-12"></a>
 
 <sup>1</sup> Der Eigentümer hat der Gebäudeversicherung nicht nur die Vollendung des Gebäudes zu melden (vgl. § 5 Abs. 4), sondern auch von allen sonstigen wertvermehrenden Um- und Ausbauten Kenntnis zu geben. Der Eigentümer ist von der Gebäudeversicherung in geeigneter Form auf diese Meldepflicht hinzuweisen.
 
 <sup>2</sup> Vom Zeitpunkt an, da die Meldung der Gebäudeversicherung der Gemeinde oder der Post übergeben worden ist, gelten die gemeldeten Mehrwerte als versichert.
 
-### § 13 <a id="art-13"></a>
+### § 13 Schatzungsgrundsatz <a id="art-13"></a>
 
-Schatzungsgrundsatz Bei der Ermittlung der Versicherungswerte ist auf mittlere ortsübliche Kosten abzustellen.
+<sup>1</sup> Bei der Ermittlung der Versicherungswerte ist auf mittlere ortsübliche Kosten abzustellen.
 
-### § 14 <a id="art-14"></a>
-
-Ermittlung der Versicherungswerte
+### § 14 Ermittlung der Versicherungswerte <a id="art-14"></a>
 
 <sup>1</sup> Wenn die Akten hiefür ausreichen, kann die Direktion die Versicherungswerte auf Grund der Akten festsetzen.
 
 <sup>2</sup> Fälle, welche die Direktion nicht nach Abs. 1 erledigt, überweist sie zur Ermittlung der Versicherungswerte an die zuständigen Gebäudeschätzer.
 
-### § 15 <a id="art-15"></a>
+### § 15 Überprüfung der Versicherungswerte <a id="art-15"></a>
 
-Überprüfung der Versicherungswerte Der Eigentümer und die Gebäudeversicherung sind jederzeit berechtigt, die Versicherungswerte eines Gebäudes überprüfen zu lassen.
+<sup>1</sup> Der Eigentümer und die Gebäudeversicherung sind jederzeit berechtigt, die Versicherungswerte eines Gebäudes überprüfen zu lassen.
 
-### § 16 <a id="art-16"></a>
+### § 16 Kosten <a id="art-16"></a>
 
-Kosten Der Eigentümer hat die Kosten der Schätzung zu tragen, wenn er eine beschleunigte Schätzung wünscht oder die Neubewertung nicht wenigstens 3 % von der bisherigen abweicht.
+<sup>1</sup> Der Eigentümer hat die Kosten der Schätzung zu tragen, wenn er eine beschleunigte Schätzung wünscht oder die Neubewertung nicht wenigstens 3 % von der bisherigen abweicht.
 
-## IV. Finanzierung
+## 4 Finanzierung
 
-### 5
+### § 17 Prämien und Prämienrückerstattung <a id="art-17"></a>
 
-### 8
-
-#### § 17 <a id="art-17"></a>
+<sup>1</sup> Die Gebäude werden nach der Bauart eingeteilt in massive und nichtmassive.
 
 <sup>2</sup> Als massiv gelten Gebäude, deren Umfassungswände, Bedachung und Decken als Ganzes zu 80 % aus nichtbrennbaren Bauelementen bestehen. Alle andern Gebäude gelten als nichtmassiv.
 
-<sup>3</sup> Die Prämie beträgt für massive Gebäude 0,59‰ des Versicherungswertes, für nichtmassive 0,72‰.[^art_17-1]
+<sup>3</sup> Die Prämie beträgt für massive Gebäude 0,59 ‰ des Versicherungswertes, für nicht-massive 0,72 ‰.
 
 <sup>4</sup> Wenn die finanzielle Lage der Gebäudeversicherung und das Jahresergebnis es erlauben, kann die Verwaltungskommission Prämienrückerstattungen anordnen.
 
-[^art_17-1]: Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 228).
-
-### Erhöhte Schadengefahr – Prämienzuschläge
-
-#### § 18 <a id="art-18"></a>
+### § 18 Erhöhte Schadengefahr – Prämienzuschläge <a id="art-18"></a>
 
 <sup>1</sup> Gebäude mit erhöhter Schadengefahr werden mit Prämienzuschlägen belastet.
 
@@ -145,21 +159,15 @@ Kosten Der Eigentümer hat die Kosten der Schätzung zu tragen, wenn er eine bes
 
 <sup>3</sup> Die Prämienzuschläge sind nach den Richtlinien der Vereinigung kantonaler Feuerversicherungen über die Risikoberechnung festzusetzen.
 
-### Massgebender Versicherungswert
+### § 19 Massgebender Versicherungswert <a id="art-19"></a>
 
-#### § 19 <a id="art-19"></a>
+<sup>1</sup> Die Prämien werden gestützt auf die nach § 13 GVG den Baukosten angepassten Versicherungswerte festgesetzt.
 
-Die Prämien werden gestützt auf die nach § 13 GVG den Baukosten angepassten Versicherungswerte festgesetzt.
+### § 20 Bauversicherung, freiwillige Versicherung <a id="art-20"></a>
 
-### Bauversicherung, freiwillige Versicherung
+<sup>1</sup> Für die Berechnung der Prämien der Bau- und der freiwilligen Versicherung gelten die §§ 17–19 sinngemäss.
 
-#### § 20 <a id="art-20"></a>
-
-Für die Berechnung der Prämien der Bau- und der freiwilligen Versicherung gelten die §§ 17–19 sinngemäss.
-
-### Prämienbezug
-
-#### § 21 <a id="art-21"></a>
+### § 21 Prämienbezug <a id="art-21"></a>
 
 <sup>1</sup> Die Prämien werden von der Direktion erhoben.
 
@@ -169,100 +177,97 @@ Für die Berechnung der Prämien der Bau- und der freiwilligen Versicherung gelt
 
 <sup>4</sup> Säumige haben nach Ablauf einer 14tägigen Nachfrist einen angemessenen Verzugszins zu bezahlen. Die Verwaltungskommission bestimmt die Höhe des Zinssatzes.
 
-#### § 22 <a id="art-22"></a>
+### § 22 Höhe des Reservefonds <a id="art-22"></a>
 
-6
+<sup>1</sup> Der Reservefonds ist so lange zu äufnen, bis er 3 ‰ des Versicherungskapitals erreicht.
 
-## V. Versicherte Gefahren
+## 5 Versicherte Gefahren
 
-### § 23 <a id="art-23"></a>
+### § 23 Hochwasser und Überschwemmung <a id="art-23"></a>
 
-Hochwasser und Überschwemmung Nicht als Hochwasser- oder Überschwemmungsschäden gelten Schäden, die im Innern des Gebäudes durch Rückstau aus Abwasserkanalisationen oder durch Grundwasser entstanden sind.
+<sup>1</sup> Nicht als Hochwasser- oder Überschwemmungsschäden gelten Schäden, die im Innern des Gebäudes durch Rückstau aus Abwasserkanalisationen oder durch Grundwasser entstanden sind.
 
-## VI. Versicherungsleistungen
+## 6 Versicherungsleistungen
 
-### § 24 <a id="art-24"></a>
-
-Wiederherstellung
+### § 24 Wiederherstellung <a id="art-24"></a>
 
 <sup>1</sup> Ein Gebäude ist wiederhergestellt, wenn es vom Eigentümer oder von einer ihm gleichzustellenden Person am alten Ort oder in der Umgebung, zum gleichen Zweck, in wenigstens gleicher Grösse und wenigstens in gleichwertigem Ausbau wiederhergestellt worden ist.
 
 <sup>2</sup> Erfolgt der Wiederaufbau an einem andern Ort oder zu einem andern Zweck und erwachsen dem Geschädigten daraus wesentliche wirtschaftliche Vorteile, sind ihm diese bei der Festsetzung der Entschädigung angemessen anzurechnen.
 
-<sup>3</sup> Die Anrechnung unterbleibt, wenn das Gebäude wegen nachträglicher öffentlichrechtlicher Baubeschränkung nicht mehr am alten Ort oder in der Nähe aufgebaut werden darf oder eine Verlegung im öffentlichen Interesse liegt.
+<sup>3</sup> Die Anrechnung unterbleibt, wenn das Gebäude wegen nachträglicher öffentlich-rechtlicher Baubeschränkung nicht mehr am alten Ort oder in der Nähe aufgebaut werden darf oder eine Verlegung im öffentlichen Interesse liegt.
 
-### § 25 <a id="art-25"></a>
+### § 25 Abbruchwert <a id="art-25"></a>
 
-Abbruchwert Als Abbruchwert gilt der Verkaufswert beschädigter Gebäudeteile, soweit dieser die Kosten ihres Abbruchs übersteigt.
+<sup>1</sup> Als Abbruchwert gilt der Verkaufswert beschädigter Gebäudeteile, soweit dieser die Kosten ihres Abbruchs übersteigt.
 
-### § 26 <a id="art-26"></a>
+### § 26 Selbstbehalt <a id="art-26"></a>
 
-Selbstbehalt Bei Elementarschaden hat der Eigentümer 10 % des Schadens, mindestens aber Fr. 200.– und höchstens Fr. 2000.– je Gebäude und Ereignis, selbst zu tragen.
+<sup>1</sup> Bei Elementarschaden hat der Eigentümer 10 % des Schadens, mindestens aber Fr. 200.– und höchstens Fr. 2000.– je Gebäude und Ereignis, selbst zu tragen.
 
-### 7
+### § 27 Verzinsung <a id="art-27"></a>
 
-#### § 27 <a id="art-27"></a>
+<sup>1</sup> Entschädigungen über Fr. 10 000.– sind dem Eigentümer in dem Umfang zu verzinsen, als er die Wiederaufbaukosten bevorschusst hat, längstens jedoch drei Jahre.
 
-## VII. Verfahren im Schadenfall
+<sup>2</sup> Massgebend für die Verzinsung ist der Zinssatz für erste Hypotheken der Luzerner Kantonalbank.
 
-### § 28 <a id="art-28"></a>
+## 7 Verfahren im Schadenfall
 
-Festsetzung der Schadensumme
+### § 28 Festsetzung der Schadensumme <a id="art-28"></a>
 
 <sup>1</sup> Wenn die Akten hiefür ausreichen, kann die Direktion die Schadensumme auf Grund der Akten festsetzen.
 
 <sup>2</sup> Schadenfälle, welche die Direktion nicht nach Abs. 1 erledigt, überweist sie zur Festsetzung der Schadensumme an die zuständigen Gebäudeschätzer.
 
-### § 29 <a id="art-29"></a>
+### § 29 Verwirkung und Kürzung <a id="art-29"></a>
 
-Verwirkung und Kürzung Ist der Schaden rechtskräftig ermittelt, so entscheidet die Direktion über die Verwirkung oder Kürzung der Entschädigung.
+<sup>1</sup> Ist der Schaden rechtskräftig ermittelt, so entscheidet die Direktion über die Verwirkung oder Kürzung der Entschädigung.
 
-### § 30 <a id="art-30"></a>
+### § 30 Behebung des Schadens <a id="art-30"></a>
 
-Behebung des Schadens Ein Schaden gilt als behoben, wenn das Gebäude oder beschädigte Teile davon wiederhergestellt sind.
+<sup>1</sup> Ein Schaden gilt als behoben, wenn das Gebäude oder beschädigte Teile davon wiederhergestellt sind.
 
-## VIII. Schlussbestimmungen
+## 8 Schlussbestimmungen
 
-### § 31 <a id="art-31"></a>
+### § 31 Feuerschutzbeiträge <a id="art-31"></a>
 
-Feuerschutzbeiträge
+<sup>1</sup> Feuerschutzbeiträge haben zu entrichten:
 
-<sup>1</sup> Feuerschutzbeiträge haben zu entrichten: a. die privaten Versicherungsgesellschaften, die im Kanton Luzern Fahrhabe gegen Feuerschaden versichern, und zwar 5 Rappen je 1000 Franken Versicherungssumme; b. die Gebäudeversicherung, und zwar 15 Rappen je 1000 Franken Versicherungswert der Gebäude.
+- a. die privaten Versicherungsgesellschaften, die im Kanton Luzern Fahrhabe gegen Feuerschaden versichern, und zwar 5 Rappen je 1000 Franken Versicherungssumme;
+- b. die Gebäudeversicherung, und zwar 15 Rappen je 1000 Franken Versicherungswert der Gebäude.
 
 <sup>2</sup> Die Feuerschutzbeiträge der privaten Versicherungsgesellschaften sind der Gebäudeversicherung zu bezahlen. Sie hat über die Feuerschutzbeiträge gesondert Rechnung zu führen und über deren Einnahmen und Verwendung jährlich Bericht zu erstatten.
 
-### § 32 <a id="art-32"></a>
+### § 32 Verwendung der Feuerschutzbeiträge <a id="art-32"></a>
 
-8
+<sup>1</sup> Die Feuerschutzbeiträge sind zu verwenden zur Förderung
+
+- a. des Brandschutzes in Gebäuden;
+- b. der Erstellung und des Ausbaus angemessener Löschwassereinrichtungen;
+- c. einer guten Ausbildung und Ausrüstung der Feuerwehren;
+- d. einer wirksamen Alarmierung der Feuerwehren;
+- e. anderer Bestrebungen im Interesse der Schadenverhütung und -bekämpfung.
 
 <sup>2</sup> Die Gebäudeversicherung erlässt ein Reglement über die Verwendung der Feuerschutzbeiträge.
 
-### § 33 <a id="art-33"></a>
+### § 33 Aufhebung bisherigen Rechts <a id="art-33"></a>
 
-Aufhebung bisherigen Rechts Durch diese Verordnung werden aufgehoben: a. die Vollziehungsverordnung zum Gesetze über die Brandversicherungsanstalt (Brandversicherungsgesetz) vom 17. Juli 1922, vom 8. November 1922<sup>9</sup> ; b. die Vollziehungsverordnung zum Brandversicherungsgesetz betreffend die Zusatz- Neuwertversicherung vom 6. März 1963 ;
+<sup>1</sup> Durch diese Verordnung werden aufgehoben:
 
-<sup>10</sup>
+- a. die Vollziehungsverordnung zum Gesetze über die Brandversicherungsanstalt (Brandversicherungsgesetz) vom 17. Juli 1922, vom 8. November 1922[^art_33-1];
+- b. die Vollziehungsverordnung zum Brandversicherungsgesetz betreffend die Zusatz-Neuwertversicherung vom 6. März 1963[^art_33-2];
+- c. die Verordnung über die Bauversicherung vom 12. Juli 1926[^art_33-3];
+- d. der Beschluss betreffend die Auszahlung der Brandentschädigungen vom 8. Oktober 1934[^art_33-4];
+- e. das Geschäftsreglement der kantonalen Brandversicherungsanstalt vom 12. Januar 1924[^art_33-5].
 
-c. die Verordnung über die Bauversicherung vom 12. Juli 1926 <sup>11</sup> ; d. der Beschluss betreffend die Auszahlung der Brandentschädigungen vom 8. Oktober 1934 ;
+[^art_33-1]: G X 415. Änderung: V XIII 530.
+[^art_33-2]: V XVI 630
+[^art_33-3]: V X 259
+[^art_33-4]: V XI 190. Änderung: V XVIII 325.
+[^art_33-5]: V X 77
 
-<sup>12</sup>
+### § 34 Inkrafttreten <a id="art-34"></a>
 
-e. das Geschäftsreglement der kantonalen Brandversicherungsanstalt vom 12. Januar 1924 <sup>13</sup> .
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 1977 in Kraft. Sie ist zu veröffentlichen.
 
-### § 34 <a id="art-34"></a>
-
-Inkrafttreten Diese Verordnung tritt am 1. Januar 1977 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 10. September 1976
-
-Im Namen des Regierungsrates Der Schultheiss: Gut Der Staatsschreiber: Schwegler
-
-<sup>9</sup> <sup>G X 415. Änderung: V XIII 530.</sup>
-
-<sup>10</sup> <sup>V XVI 630</sup>
-
-<sup>11</sup> <sup>V X 259</sup>
-
-<sup>12</sup> <sup>V XI 190. Änderung: V XVIII 325.</sup>
-
-<sup>13</sup> <sup>V X 77</sup>
+G 1976 179
