@@ -10,8 +10,8 @@
 |---|---|---|---|---|
 | [426](426%20Beschluss%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Angebote%20der%20Berufs-%20und%20Studienberatung.md) | Beschluss über die Gebühren für die Angebote der Berufs- und Studienberatung |  | 2005-04-01 | 2014-09-01 |
 | [625](625%20Mietwertverordnung.md) | Mietwertverordnung |  | 2005-01-01 | 2015-01-01 |
-| [626](626%20Gesetz%20%C3%BCber%20die%20amtliche%20Schatzung%20des%20unbeweglichen%20Verm%C3%B6gens%20%28Schatzungsgesetz%2C%20SchG%29.md) | Gesetz über die amtliche Schatzung des unbeweglichen Vermögens | Schatzungsgesetz, SchG | 2001-01-01 | 2013-06-01 |
-| [627](627%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20amtliche%20Schatzung%E2%80%A6%20%28Schatzungsverordnung%2C%20SchV%29.md) | Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens | Schatzungsverordnung, SchV | 2001-01-01 | 2008-06-03 |
+| [626](626%20Gesetz%20%C3%BCber%20die%20amtliche%20Schatzung%20des%20unbeweglichen%20Verm%C3%B6gens%20%28Schatzungsgesetz%2C%20SchG%29.md) | Gesetz über die amtliche Schatzung des unbeweglichen Vermögens | Schatzungsgesetz, SchG | 2001-01-01 | 2015-06-01 |
+| [627](627%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20amtliche%20Schatzung%E2%80%A6%20%28Schatzungsverordnung%2C%20SchV%29.md) | Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens | Schatzungsverordnung, SchV | 2001-01-01 | 2015-06-01 |
 | [720](720%20Fischereigesetz%20%28FiG%29.md) | Fischereigesetz | FiG | 2004-04-01 | 2011-01-01 ([LU 2010-39](https://srl.lu.ch/api/de/change_documents/file_dictionaries/430/pdf_file)) |
 | [721](721%20Fischereiverordnung%20%28FiV%29.md) | Fischereiverordnung | FiV | 2004-04-01 | 2015-01-01 ([LU 2014-72](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1374/pdf_file)) |
 | [722](722%20Konkordat%20betreffend%20den%20Fischfang%20im%20Hallwyler-See.md) | Konkordat betreffend den Fischfang im Hallwyler-See |  | 1904-05-29 | 1904-05-29 |
