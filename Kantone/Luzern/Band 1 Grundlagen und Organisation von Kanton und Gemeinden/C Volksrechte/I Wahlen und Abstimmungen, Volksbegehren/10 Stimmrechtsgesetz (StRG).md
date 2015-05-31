@@ -4,7 +4,7 @@ nr: "10"
 title: "Stimmrechtsgesetz"
 short: "StRG"
 link: "https://srl.lu.ch/app/de/texts_of_law/10"
-version_date: "2014-07-01"
+version_date: "2015-06-01"
 type: "Gesetz"
 adopted: "1988-10-25"
 in_force_since: "2005-01-01"
@@ -13,16 +13,16 @@ source_format: "pdf"
 
 # Nr. 10 Stimmrechtsgesetz 
 
-## vom 25. Oktober 1988* (Stand 1. Juli 2014)
+## vom 25. Oktober 1988* (Stand 1. Juni 2015)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 16. April 1985[^vom_25_oktober_1988_stand_1_juli_2014-1],[^vom_25_oktober_1988_stand_1_juli_2014-2]
+nach Einsicht in die Botschaft des Regierungsrates vom 16. April 1985[^vom_25_oktober_1988_stand_1_juni_2015-1],[^vom_25_oktober_1988_stand_1_juni_2015-2]
 
 beschliesst:
 
-[^vom_25_oktober_1988_stand_1_juli_2014-1]: GR 1985 312
-[^vom_25_oktober_1988_stand_1_juli_2014-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
+[^vom_25_oktober_1988_stand_1_juni_2015-1]: GR 1985 312
+[^vom_25_oktober_1988_stand_1_juni_2015-2]: Fassung des Ingresses gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256). 
 
 ## I. Allgemeines[^i_allgemeines3-1]
 
@@ -1726,9 +1726,10 @@ b. das gleiche Amt schon während einer vollen Amtsdauer ausgeübt hat oder c. g
 
 <sup>2</sup> Der Gesuchsteller hat nur Anspruch auf Entlassung, wenn ein Entlassungsgrund nach § 156 Absatz 2a oder c gegeben ist oder wenn die Entlassung im Interesse des Gemeinwesens liegt.[^art_157-1]
 
-<sup>3</sup> Über Entlassungsgesuche von Mitgliedern des Kantonsrates und des Regierungsrates entscheidet der Kantonsrat.
+<sup>3</sup> Über Entlassungsgesuche von Mitgliedern des Kantonsrates entscheidet der Kantonsrat.[^art_157-2]
 
 [^art_157-1]: Fassung gemäss Änderung vom 21. März 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 189).
+[^art_157-2]: Fassung gemäss Änderung vom 16. März 2015, in Kraft seit dem 1. Juni 2015 (G 2015 161).
 
 ### 3. Stimmrechtsbeschwerde
 
@@ -1830,9 +1831,9 @@ Stimmrechtsbeschwerden bei der Neuwahl des Kantonsrates und des Regierungsrates[
 [^art_167-2]: Fassung gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
 [^art_167-3]: SRL Nr. 31
 
-## IX. Kosten[^ix_kosten261-1]
+## IX. Kosten[^ix_kosten262-1]
 
-[^ix_kosten261-1]: Eingefügt durch Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
+[^ix_kosten262-1]: Eingefügt durch Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
 
 ### § 167a[^art_167a-1] <a id="art-167a"></a>
 
@@ -1862,9 +1863,9 @@ d. Gesetz über die unmittelbare Ausübung des Gesetzgebungsrechtes durch das Vo
 [^art_168-6]: SRL Nr. 30
 [^art_168-7]: SRL Nr. 150
 
-## §§ 169 und 169a[^169_und_169a270-1]
+## §§ 169 und 169a[^169_und_169a271-1]
 
-[^169_und_169a270-1]: Aufgehoben durch Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
+[^169_und_169a271-1]: Aufgehoben durch Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
 
 ### § 170 <a id="art-170"></a>
 
