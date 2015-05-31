@@ -4,167 +4,162 @@ nr: "255"
 title: "Gesetz über die öffentlichen Beurkundungen"
 short: "Beurkundungsgesetz, BeurkG"
 link: "https://srl.lu.ch/app/de/texts_of_law/255"
-version_date: "2013-06-01"
+version_date: "2015-06-01"
 type: "Gesetz"
 adopted: "1973-09-18"
 in_force_since: "2005-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 255 Gesetz über die öffentlichen Beurkundungen (Beurkundungsgesetz) 
+# Gesetz über die öffentlichen Beurkundungen
 
-## vom 18. September 1973* (Stand 1. Juni 2013)
+(Beurkundungsgesetz, BeurkG)
+
+vom 18.09.1973 (Stand 01.06.2015)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 9. Oktober 1972[^vom_18_september_1973_stand_1_juni_2013-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 9. Oktober 1972[^preamble-1],
 
 beschliesst:
 
-[^vom_18_september_1973_stand_1_juni_2013-1]: GR 1972 797
+[^preamble-1]: GR 1972 797
 
-## I. Begriffsbestimmungen und Organisation
+## 1 Begriffsbestimmungen und Organisation
 
-### und Check.
+### § 1 Begriffsbestimmungen <a id="art-1"></a>
 
-#### § 1 <a id="art-1"></a>
+<sup>1</sup> Für den Sprachgebrauch dieses Gesetzes gilt folgendes:
 
-2
+- a. Urkundspersonen sind die Notare, die Beglaubigungsbeamten und die Protestbeamten.
+- b. Öffentliche Urkunde ist die Urkunde, die von einer Urkundsperson im vorgeschriebenen Verfahren errichtet wurde.
+- c. Öffentliche Beurkundung ist das Verfahren, in dem eine öffentliche Urkunde errichtet wird.
+- d. Partei ist, wer eine ihn berührende öffentliche Beurkundung vornehmen lässt.
+- e. Urkundspartei ist die an der öffentlichen Beurkundung teilnehmende Partei oder der Stellvertreter einer Partei.
+- f. Nebenpersonen sind Zeugen, Sachverständige und Übersetzer.
+- g. Beurkundungsbefugnis bedeutet die Befugnis zur Vornahme öffentlicher Beurkundungen nach § 2 Abs. 1.
+- h. Beglaubigungsbefugnis bedeutet die Befugnis zur Vornahme amtlicher Beglaubigungen nach § 2 Abs. 1c.
+- i. Protestbefugnis bedeutet die Befugnis zur Aufnahme des Protestes beim Wechsel und Check.
 
-i. Protestbefugnis bedeutet die Befugnis zur Aufnahme des Protestes beim Wechsel
+### § 2 Geltungsbereich <a id="art-2"></a>
 
-### Geltungsbereich
+<sup>1</sup> Das Gesetz findet Anwendung auf:
 
-### lichen Beurkundung verlangen; andern Wiedergabe eines Schriftstückes oder einer Übersetzung (§§ 42 bis 44); nen und Lotterien, über andere Auslosungen und über Wettbewerbe (§ 45);
+- a. Geschäfte, für welche das Bundesrecht die öffentliche Beurkundung vorschreibt;
+- b. Geschäfte, für welche die Parteien ohne gesetzliche Vorschrift die Form der öffentlichen Beurkundung verlangen;
+- c. die amtliche Beglaubigung einer Unterschrift, einer Abschrift, eines Auszuges, einer andern Wiedergabe eines Schriftstückes oder einer Übersetzung (§§ 42 bis 44);
+- d. die Errichtung einer öffentlichen Urkunde über die Ziehung von Prämienobligationen und Lotterien, über andere Auslosungen und über Wettbewerbe (§ 45);
+- e. die Abnahme des Eides und der Erklärung an Eidesstatt (§ 46);
+- f. die Errichtung einer öffentlichen Urkunde über weitere Vorgänge und Zustände und die sich allenfalls zwingend daraus ergebende Rechtslage (§ 46a).
 
-### die sich allenfalls zwingend daraus ergebende Rechtslage (§ 46a).[^die_sich_allenfalls_zwingend_daraus_erge-1]
+<sup>2</sup> Das Gesetz findet keine Anwendung auf:
 
-[^die_sich_allenfalls_zwingend_daraus_erge-1]: Eingefügt durch Änderung vom 30. März 1998, in Kraft seit dem 1. September 1998 (G 1998 252).
+- a. öffentliche Urkunden, die von Behörden oder Beamten in amtlicher Eigenschaft ausgestellt werden;
+- b. die Legalisation der Unterschrift luzernischer Behörden, Beamten und Urkundspersonen durch die Staatskanzlei.
 
-### ausgestellt werden; sonen durch die Staatskanzlei.
-
-#### § 2 <a id="art-2"></a>
-
-<sup>1</sup> Das Gesetz findet Anwendung auf: a. Geschäfte, für welche das Bundesrecht die öffentliche Beurkundung vorschreibt; b. Geschäfte, für welche die Parteien ohne gesetzliche Vorschrift die Form der öffent-
-
-c. die amtliche Beglaubigung einer Unterschrift, einer Abschrift, eines Auszuges, einer
-
-d. die Errichtung einer öffentlichen Urkunde über die Ziehung von Prämienobligatio-
-
-e. die Abnahme des Eides und der Erklärung an Eidesstatt (§ 46); f. die Errichtung einer öffentlichen Urkunde über weitere Vorgänge und Zustände und
-
-<sup>2</sup> Das Gesetz findet keine Anwendung auf: a. öffentliche Urkunden, die von Behörden oder Beamten in amtlicher Eigenschaft
-
-b. die Legalisation der Unterschrift luzernischer Behörden, Beamten und Urkundsper-
-
-### Örtliche Zuständigkeit
-
-#### § 3 <a id="art-3"></a>
+### § 3 Örtliche Zuständigkeit <a id="art-3"></a>
 
 <sup>1</sup> Die Befugnis, auf dem Gebiet des Kantons Luzern öffentliche Beurkundungen vorzunehmen, steht den luzernischen Urkundspersonen zu.
 
 <sup>2</sup> Rechtsgeschäfte, deren Gegenstand die Einräumung eines dinglichen Rechtes an einem im Kanton Luzern gelegenen Grundstück bildet, können nur von einem luzernischen Notar öffentlich beurkundet werden.
 
-### 3
+### § 4 Sachliche Zuständigkeit <a id="art-4"></a>
 
-#### § 4 <a id="art-4"></a>
+<sup>1</sup> Die Notare sind zur Vornahme aller öffentlichen Beurkundungen im Sinne von § 2 Abs. 1 befugt.
 
-### Notare
+<sup>2</sup> Die Beglaubigungsbeamten sind zur Vornahme amtlicher Beglaubigungen im Sinne von § 2 Abs. 1c befugt.
 
-### a. Voraussetzungen
+<sup>3</sup> Die Protestbeamten sind zur Aufnahme des Protestes beim Wechsel und Check befugt.
 
-#### chen tätig sind; ten Substituten; deschreiberfunktionen, sofern ein Bedürfnis besteht[^chen_tätig_sind_ten_substituten_deschrei-1].
+### § 5 Notare a. Voraussetzungen <a id="art-5"></a>
 
-[^chen_tätig_sind_ten_substituten_deschrei-1]: Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).
+<sup>1</sup> Als Notare werden vom Präsidenten der Aufsichtsbehörde ernannt:
 
-##### § 5 <a id="art-5"></a>
+- a. Anwälte, die im Kanton Luzern ein Anwaltsbüro führen oder ständig in einem solchen tätig sind;
+- b. patentierte, im Amte stehende Gemeindeschreiber und ihre vollamtlichen, patentierten Substituten;
+- c. mit ganzer oder teilweiser Beurkundungsbefugnis weitere Angestellte mit Gemeindeschreiberfunktionen, sofern ein Bedürfnis besteht.
 
-<sup>1</sup> Als Notare werden vom Präsidenten der Aufsichtsbehörde ernannt:[^art_5-1] a. Anwälte, die im Kanton Luzern ein Anwaltsbüro führen oder ständig in einem sol-
+<sup>2</sup> Voraussetzungen sind:
 
-b. patentierte, im Amte stehende Gemeindeschreiber und ihre vollamtlichen, patentier-
+- a. eine vom Bewerber abgelegte Prüfung über seine Befähigung;
+- b. die Leistung der vorgeschriebenen Sicherheit;
+- c. die Beeidigung als Notar und
+- d. Wohnsitz im Kanton Luzern.
 
-c. mit ganzer oder teilweiser Beurkundungsbefugnis weitere Angestellte mit Gemein-
-
-<sup>2</sup> Voraussetzungen sind: a. eine vom Bewerber abgelegte Prüfung über seine Befähigung; b. die Leistung der vorgeschriebenen Sicherheit; c. die Beeidigung als Notar und d. Wohnsitz im Kanton Luzern.
-
-[^art_5-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 275).
-
-### b. Prüfung
-
-#### § 6 <a id="art-6"></a>
+### § 6 b. Prüfung <a id="art-6"></a>
 
 <sup>1</sup> Die Prüfung besteht aus einem schriftlichen und einem mündlichen Teil.
 
 <sup>2</sup> Zugelassen werden Inhaber eines kantonalen Anwaltspatentes oder des luzernischen Fähigkeitszeugnisses als Gemeindeschreiber.
 
-<sup>3</sup> Das Kantonsgericht[^art_6-1] wählt für eine Amtsdauer von vier Jahren eine Prüfungskommission von fünf Mitgliedern, darunter wenigstens zwei Notare, sowie Ersatzmitglieder.[^art_6-2]
+<sup>3</sup> Das Kantonsgericht[^art_6-1] wählt für eine Amtsdauer von vier Jahren eine Prüfungskommission von fünf Mitgliedern, darunter wenigstens zwei Notare, sowie Ersatzmitglieder.
 
 <sup>4</sup> Das Kantonsgericht bestimmt alles Nähere durch Verordnung.
 
-[^art_6-1]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde in den §§ 6, 8, 9, 12, 15, 16, 56, 60a, 62 und 63 die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt. 
-[^art_6-2]: Fassung gemäss Gesetz über die Gerichtsorganisation, Änderung vom 12. Februar 2001, in Kraft seit dem 1. Juni 2001 (G 2001 99). 
+[^art_6-1]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde in den §§ 6, 8, 9, 12, 15, 16, 56, 60a, 62 und 63 die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
 
-### c. Sicherheitsleistung
-
-#### § 7 <a id="art-7"></a>
+### § 7 c. Sicherheitsleistung <a id="art-7"></a>
 
 <sup>1</sup> Die Notare haben als Sicherheitsleistung eine Haftpflichtversicherung zur Deckung von Schäden aus der Ausübung der Beurkundungstätigkeit abzuschliessen.
 
 <sup>2</sup> Die Haftpflichtversicherung hat den Anforderungen zu genügen, welche durch Verordnung festzulegen sind.
 
-#### § 8 <a id="art-8"></a>
+### § 8 d. Beeidigung <a id="art-8"></a>
 
-4
+<sup>1</sup> Die Notare haben vor dem Kantonsgericht den Eid oder das Gelübde abzulegen.
 
-<sup>3</sup> Wer den Eid oder das Gelübde nicht leistet, verzichtet auf das Amt.[^art_8-1]
+<sup>2</sup> Der Kantonsrat legt die Eides- und Gelübdeformel durch Verordnung fest.
 
-[^art_8-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 276), wurde Absatz 2 neu gefasst und Absatz 3 eingefügt. 
+<sup>3</sup> Wer den Eid oder das Gelübde nicht leistet, verzichtet auf das Amt.
 
-### e. Veröffentlichung, Verzeichnis
-
-#### § 9 <a id="art-9"></a>
+### § 9 e. Veröffentlichung, Verzeichnis <a id="art-9"></a>
 
 <sup>1</sup> Die Ernennung zum Notar wird im Kantonsblatt veröffentlicht.
 
 <sup>2</sup> Das Kantonsgericht führt ein Verzeichnis der Notare.
 
-#### Beglaubigungsbeamte
+### § 10 Beglaubigungsbeamte <a id="art-10"></a>
 
-##### § 10 <a id="art-10"></a>
+<sup>1</sup> Beglaubigungsbeamte sind:
 
-Beglaubigungsbeamte sind: a. Der Staatsschreiber und die vom Regierungsrat bezeichneten Beamten der Staatskanzlei;[^art_10-1] b. die Gerichtsschreiber und ihre vollamtlichen Substituten; c. die im Amte stehenden Gemeindeschreiber und die von der Gemeinde bezeichneten Angestellten der Gemeindeverwaltung[^art_10-2].
+- a. Der Staatsschreiber und die vom Regierungsrat bezeichneten Beamten der Staatskanzlei;
+- b. die Gerichtsschreiber und ihre vollamtlichen Substituten;
+- c. die im Amte stehenden Gemeindeschreiber und die von der Gemeinde bezeichneten Angestellten der Gemeindeverwaltung.
 
-[^art_10-1]: Fassung gemäss Änderung vom 28. Juni 1983, in Kraft seit dem 1. September 1983 (G 1983 149).
-[^art_10-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+### § 11 Protestbeamte <a id="art-11"></a>
 
-#### Protestbeamte
+<sup>1</sup> Protestbeamte sind:
 
-##### § 11 <a id="art-11"></a>
+- a. …
+- b. die im Amte stehenden Gemeindeschreiber und die von der Gemeinde bezeichneten Angestellten der Gemeindeverwaltung.
 
-Protestbeamte sind: a. …[^art_11-1] b. die im Amte stehenden Gemeindeschreiber und die von der Gemeinde bezeichneten Angestellten der Gemeindeverwaltung[^art_11-2].
-
-[^art_11-1]: Aufgehoben durch Änderung vom 28. Juni 1983, in Kraft seit dem 1. September 1983 (G 1983 149).
-[^art_11-2]: Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
-
-#### Siegel, Stempel
-
-##### § 12 <a id="art-12"></a>
+### § 12 Siegel, Stempel <a id="art-12"></a>
 
 <sup>1</sup> Die Notare führen ein Siegel oder einen Stempel, die vom Kantonsgericht zu beziehen sind.
 
 <sup>2</sup> Beglaubigungsbeamte und Protestbeamte verwenden das Amtssiegel oder den Amtsstempel.
 
-##### § 13 <a id="art-13"></a>
+### § 13 Erlöschen und Suspendierung der Beurkundungsbefugnis a. Gründe <a id="art-13"></a>
 
-5
+<sup>1</sup> Die Beurkundungsbefugnis erlischt:
 
-d. mit ihrem dauernden Entzug nach § 58 Abs. 2d; e. mit dem Eintritt der Zahlungsunfähigkeit; f. bei Aufgabe des Wohnsitzes im Kanton Luzern; g. mit dem Dahinfallen genügender Sicherheitsleistung nach § 7; h. bei Beamten überdies mit dem Ausscheiden aus dem Amt; i. bei Anwälten überdies mit dem Dahinfallen der Voraussetzungen nach § 5 Abs. 1a<sup>14</sup>.
+- a. mit dem Verzicht;
+- b. mit dem Verlust der für ihre Ausübung erforderlichen Fähigkeiten;
+- c . …
+- d. mit ihrem dauernden Entzug nach § 58 Abs. 2d;
+- e. mit dem Eintritt der Zahlungsunfähigkeit;
+- f. bei Aufgabe des Wohnsitzes im Kanton Luzern;
+- g. mit dem Dahinfallen genügender Sicherheitsleistung nach § 7;
+- h. bei Beamten überdies mit dem Ausscheiden aus dem Amt;
+- i. bei Anwälten überdies mit dem Dahinfallen der Voraussetzungen nach § 5 Abs. 1a.
 
-<sup>2</sup> Die Beurkundungsbefugnis ist suspendiert: a. mit ihrem Entzug für begrenzte Zeit nach § 58 Abs. 2c; b. …<sup>15</sup> c. …<sup>16</sup>
+<sup>2</sup> Die Beurkundungsbefugnis ist suspendiert:
 
-##### § 14 <a id="art-14"></a>
+- a. mit ihrem Entzug für begrenzte Zeit nach § 58 Abs. 2c;
+- b . …
+- c . …
 
-- b. Entscheide
+### § 14 b. Entscheide <a id="art-14"></a>
 
 <sup>1</sup> Die Aufsichtsbehörde erlässt in den Fällen nach § 13 Abs. 1d und 2a einen Disziplinarentscheid, in den übrigen Fällen einen Feststellungsentscheid.
 
@@ -172,27 +167,13 @@ d. mit ihrem dauernden Entzug nach § 58 Abs. 2d; e. mit dem Eintritt der Zahlun
 
 <sup>3</sup> Der Entscheid ist mit der Eröffnung wirksam, für gutgläubige Parteien und Dritte jedoch erst mit dem Tage, welcher der Veröffentlichung folgt.
 
-##### § 15 <a id="art-15"></a>
-
-- c. Verfahren
+### § 15 c. Verfahren <a id="art-15"></a>
 
 <sup>1</sup> Das Kantonsgericht regelt durch Verordnung das Verfahren beim Erlöschen, bei der Suspendierung sowie bei der Wiedererteilung der Beurkundungsbefugnis.
 
-<sup>2</sup> Wenn Behörden und Beamte des Kantons oder der Gemeinden bei ihrer Amtstätigkeit Tatumstände feststellen, die für das Erlöschen oder die Suspendierung der Beurkundungsbefugnis bedeutsam sind, haben sie das der Aufsichtsbehörde über die Urkundspersonen ohne Verzug mitzuteilen.<sup>17</sup>
+<sup>2</sup> Wenn Behörden und Beamte des Kantons oder der Gemeinden bei ihrer Amtstätigkeit Tatumstände feststellen, die für das Erlöschen oder die Suspendierung der Beurkundungsbefugnis bedeutsam sind, haben sie das der Aufsichtsbehörde über die Urkundspersonen ohne Verzug mitzuteilen.
 
-<sup>13</sup> <sup>Aufgehoben durch Änderung der Strafprozessordnung vom 11. September 2006, in Kraft seit dem</sup> 1. Januar 2007 (G 2006 277).
-
-<sup>14</sup> <sup>Gemäss Anwaltsgesetz vom 4. März 2002, in Kraft seit dem 1. Juni 2002 (G 2002 129), wurde Absatz</sup> 1i neu gefasst und Absatz 2c aufgehoben.
-
-<sup>15</sup> <sup>Aufgehoben durch Personalgesetz vom 26. Juni 2001, in Kraft seit dem 1. Januar 2003</sup> (G 2002 305).
-
-<sup>16</sup> <sup>Gemäss Anwaltsgesetz vom 4. März 2002, in Kraft seit dem 1. Juni 2002 (G 2002 129), wurde Absatz</sup> 1i neu gefasst und Absatz 2c aufgehoben.
-
-<sup>17</sup> <sup>Fassung gemäss Anwaltsgesetz vom 4. März 2002, in Kraft seit dem 1. Juni 2002 (G 2002 129).</sup> 6
-
-##### § 16 <a id="art-16"></a>
-
-- d. Aufbewahrungs- und Ablieferungspflicht
+### § 16 d. Aufbewahrungs- und Ablieferungspflicht <a id="art-16"></a>
 
 <sup>1</sup> Der Notar ist auch nach Erlöschen der Beurkundungsbefugnis zur gehörigen Aufbewahrung des Protokollbuches und der Aktensammlung verpflichtet. Nötigenfalls kann die Aufsichtsbehörde die Ablieferung an das Kantonsgericht verfügen.
 
@@ -200,23 +181,24 @@ d. mit ihrem dauernden Entzug nach § 58 Abs. 2d; e. mit dem Eintritt der Zahlun
 
 <sup>3</sup> Die gleichen Pflichten obliegen den Erben eines verstorbenen Notars.
 
-##### § 17 <a id="art-17"></a>
+### § 17 Erlöschen und Suspendierung der Beglaubigungs- und Protestbefugnis <a id="art-17"></a>
 
-Erlöschen und Suspendierung der Beglaubigungs- und Protestbefugnis
+<sup>1</sup> Die Beglaubigungs- und Protestbefugnis erlischt:
 
-<sup>1</sup> Die Beglaubigungs- und Protestbefugnis erlischt: a. mit dem Verlust der für ihre Ausübung erforderlichen Fähigkeiten; b. mit dem Ausscheiden aus dem Amt; c. mit ihrem dauernden Entzug nach § 58 Abs. 2d.
+- a. mit dem Verlust der für ihre Ausübung erforderlichen Fähigkeiten;
+- b. mit dem Ausscheiden aus dem Amt;
+- c. mit ihrem dauernden Entzug nach § 58 Abs. 2d.
 
-<sup>2</sup> Die Beglaubigungs- und Protestbefugnis ist suspendiert: a. mit ihrem Entzug für begrenzte Zeit nach § 58 Abs. 2c; b. …[^art_17-1]
+<sup>2</sup> Die Beglaubigungs- und Protestbefugnis ist suspendiert:
+
+- a. mit ihrem Entzug für begrenzte Zeit nach § 58 Abs. 2c;
+- b . …
 
 <sup>3</sup> Die §§ 15 und 16 sind sinngemäss anwendbar.
 
-[^art_17-1]: Aufgehoben durch Personalgesetz vom 26. Juni 2001, in Kraft seit dem 1. Januar 2003 (G 2002 305). 
+### § 18 Unvereinbarkeit <a id="art-18"></a>
 
-##### § 18 <a id="art-18"></a>
-
-Unvereinbarkeit
-
-<sup>1</sup> Notare, welche Grundbuchinspektor, Grundbuchverwalter oder Grundbuchverwaltersubstituten sind, dürfen keine Rechtsgeschäfte über Grundstücke beurkunden.
+<sup>1</sup> Notare, die bei der kantonalen Grundbuchverwaltung angestellt sind, dürfen keine Rechtsgeschäfte über Grundstücke beurkunden.
 
 <sup>2</sup> Der Handelsregisterführer und sein Stellvertreter dürfen, auch wenn sie Notare sind, keine Rechtsgeschäfte beurkunden, für welche der Eintrag in das Handelsregister vorgeschrieben ist.
 
@@ -224,76 +206,79 @@ Unvereinbarkeit
 
 <sup>4</sup> Notaren ist die gewerbsmässige Vermittlung im Grundstückverkehr untersagt.
 
-## II. Allgemeine Grundsätze
+## 2 Allgemeine Grundsätze
 
-### § 19 <a id="art-19"></a>
+### § 19 Verschwiegenheit <a id="art-19"></a>
 
-7
+<sup>1</sup> Die Urkundsperson und ihre Hilfspersonen haben über ihre Tätigkeit und über Wahrnehmungen, welche sie dabei machen, Verschwiegenheit zu wahren.
 
 <sup>2</sup> Von der Urkundsperson erstellte öffentliche Urkunden sowie Abschriften, Auszüge und andere Wiedergaben von öffentlichen Urkunden dürfen nur Berechtigten herausgegeben werden, zur Aktensammlung gehörende Belege nur in Abschrift.
 
 <sup>3</sup> Vorbehalten bleiben die Editionspflicht und die Zeugnispflicht in einem amtlichen Verfahren.
 
-### § 20 <a id="art-20"></a>
-
-Urkundstätigkeit und Urkundspflicht
+### § 20 Urkundstätigkeit und Urkundspflicht <a id="art-20"></a>
 
 <sup>1</sup> Die Urkundsperson darf ihre Tätigkeit nur ausüben, wenn sie von einer Urkundspartei mit einer öffentlichen Beurkundung beauftragt wird.
 
-<sup>2</sup> Sie darf ein Begehren zur Vornahme einer öffentlichen Beurkundung nur aus vertretbaren Gründen ablehnen. Vertretbar ist die Ablehnung insbesondere dann, wenn die Beurkundung einer nicht rechtserheblichen Tatsache verlangt wird oder wenn kein schutzwürdiges Beurkundungsinteresse vorliegt.<sup>19</sup>
+<sup>2</sup> Sie darf ein Begehren zur Vornahme einer öffentlichen Beurkundung nur aus vertretbaren Gründen ablehnen. Vertretbar ist die Ablehnung insbesondere dann, wenn die Beurkundung einer nicht rechtserheblichen Tatsache verlangt wird oder wenn kein schutzwürdiges Beurkundungsinteresse vorliegt.
 
-<sup>3</sup> Die Urkundsperson hat die Beurkundung abzulehnen: a. wenn ein gesetzlicher Ausschliessungsgrund besteht; b. wenn sie sich aus einem andern sachlich vertretbaren Grund befangen fühlt; c. wenn das, was beurkundet werden soll, rechtlich unmöglich oder widerrechtlich ist oder gegen die guten Sitten verstösst; d. wenn Zweifel im Sinne von § 26 bestehen.
+<sup>3</sup> Die Urkundsperson hat die Beurkundung abzulehnen:
 
-### § 21 <a id="art-21"></a>
+- a. wenn ein gesetzlicher Ausschliessungsgrund besteht;
+- b. wenn sie sich aus einem andern sachlich vertretbaren Grund befangen fühlt;
+- c. wenn das, was beurkundet werden soll, rechtlich unmöglich oder widerrechtlich ist oder gegen die guten Sitten verstösst;
+- d. wenn Zweifel im Sinne von § 26 bestehen.
 
-Ausschliessungsgründe im allgemeinen
+### § 21 Ausschliessungsgründe im allgemeinen <a id="art-21"></a>
 
-<sup>1</sup> Die Urkundsperson darf nicht amten, wenn an der Beurkundung beteiligt oder unmittelbar interessiert sind: a. die Urkundsperson selber; b. eine Person, als deren Vertreter die Urkundsperson handelt; c. jemand der folgenden Angehörigen: 1. Ehegatte, eingetragener Partner oder Verlobter;
+<sup>1</sup> Die Urkundsperson darf nicht amten, wenn an der Beurkundung beteiligt oder unmittelbar interessiert sind:
 
-- 2. Verwandte in der geraden Linie; Stiefeltern oder Stiefkinder sowie eingetragene Partner der Eltern oder Kinder des eingetragenen Partners; Schwiegereltern oder Eltern des eingetragenen Partners, Schwiegersohn oder Schwiegertochter;
-- 3. Schwager und Schwägerin, Geschwister des eingetragenen Partners sowie die folgenden Verwandten in der Seitenlinie: Geschwister, Onkel und Tante, Nichte und Neffe, Geschwisterkinder (Cousin und Cousine);
-- 4. Ehegatten oder eingetragene Partner von Geschwistern des eigenen Ehegatten oder des eigenen eingetragenen Partners;
-- 5. Adoptiveltern oder Adoptivkinder; Pflegeeltern oder Pflegekinder;<sup>20</sup>
+- a. die Urkundsperson selber;
+- b. eine Person, als deren Vertreter die Urkundsperson handelt;
+- c. jemand der folgenden Angehörigen:
+  - 1. Ehegatte, eingetragener Partner oder Verlobter;
+  - 2. Verwandte in der geraden Linie; Stiefeltern oder Stiefkinder sowie eingetragene Partner der Eltern oder Kinder des eingetragenen Partners; Schwiegereltern oder Eltern des eingetragenen Partners, Schwiegersohn oder Schwiegertochter;
+  - 3. Schwager und Schwägerin, Geschwister des eingetragenen Partners sowie die folgenden Verwandten in der Seitenlinie: Geschwister, Onkel und Tante, Nichte und Neffe, Geschwisterkinder (Cousin und Cousine);
+  - 4. Ehegatten oder eingetragene Partner von Geschwistern des eigenen Ehegatten oder des eigenen eingetragenen Partners;
+  - 5. Adoptiveltern oder Adoptivkinder; Pflegeeltern oder Pflegekinder;
+- d. ihr Arbeitgeber;
+- e. eine juristische Person des privaten Rechtes, deren leitendem Organ (Stiftungsrat, Vorstand, Verwaltung usw.) oder deren Kontrollstelle eine der in diesem Absatz genannten Personen angehört;
+- f. eine juristische Person des öffentlichen Rechtes, deren Verwaltungsorgan oder deren Kontrollstelle eine der in diesem Absatz genannten Personen angehört;
+- g. eine Kollektiv- oder Kommanditgesellschaft, welcher eine der in diesem Absatz genannten Personen angehört.
 
-d. ihr Arbeitgeber;
-
-<sup>19</sup> <sup>Fassung gemäss Änderung vom 30. März 1998, in Kraft seit dem 1. September 1998 (G 1998 252).</sup>
-
-<sup>20</sup> <sup>Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007</sup> (G 2006 316). 8
-
-e. eine juristische Person des privaten Rechtes, deren leitendem Organ (Stiftungsrat, Vorstand, Verwaltung usw.) oder deren Kontrollstelle eine der in diesem Absatz genannten Personen angehört; f. eine juristische Person des öffentlichen Rechtes, deren Verwaltungsorgan oder deren Kontrollstelle eine der in diesem Absatz genannten Personen angehört; g. eine Kollektiv- oder Kommanditgesellschaft, welcher eine der in diesem Absatz genannten Personen angehört.
-
-<sup>2</sup> Der auf einer Ehe oder einer eingetragenen Partnerschaft beruhende Ausschliessungsgrund bleibt auch nach deren Auflösung weiter bestehen.[^art_21-1]
+<sup>2</sup> Der auf einer Ehe oder einer eingetragenen Partnerschaft beruhende Ausschliessungsgrund bleibt auch nach deren Auflösung weiter bestehen.
 
 <sup>3</sup> Abweichende Bestimmungen des Bundesrechtes sowie dieses Gesetzes bleiben vorbehalten.
 
 <sup>4</sup> Kein Ausschliessungsgrund besteht, wenn die Urkundsperson oder eine von ihr vertretene Person oder eine der in Absatz 1 genannten weiteren Personen Gläubiger einer Forderung ist, bezüglich der in einem Vertrag auf Übertragung von Grundeigentum Schuldübernahme vereinbart wird.
 
-[^art_21-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316). 
+### § 22 Ausschliessung bei Versammlungsbeschlüssen und gesellschaftsrechtlichen Feststellungen <a id="art-22"></a>
 
-### Ausschliessung bei Versammlungsbeschlüssen und gesellschaftsrechtlichen Feststellungen
+<sup>1</sup> Der Notar darf bei der Beurkundung nach den §§ 40 und 41 nicht amten:
 
-#### § 22 <a id="art-22"></a>
+- a. wenn an der Beurkundung beteiligt oder unmittelbar interessiert sind: der Notar selber oder eine Person, die er bei der Beurkundung zu vertreten hat;
+- b. wenn die Gesellschaft sein Arbeitgeber ist;
+- c. wenn eine der in § 21 genannten Personen dem leitenden Organ der Gesellschaft oder ihrer Kontrollstelle angehört.
 
-Der Notar darf bei der Beurkundung nach den §§ 40 und 41 nicht amten: a. wenn an der Beurkundung beteiligt oder unmittelbar interessiert sind: der Notar selber oder eine Person, die er bei der Beurkundung zu vertreten hat; b. wenn die Gesellschaft sein Arbeitgeber ist; c. wenn eine der in § 21 genannten Personen dem leitenden Organ der Gesellschaft oder ihrer Kontrollstelle angehört.
+### § 23 Ausschliessung bei Ziehungen <a id="art-23"></a>
 
-### Ausschliessung bei Ziehungen
+<sup>1</sup> Der Notar darf bei der Beurkundung nach § 45 nicht amten:
 
-#### § 23 <a id="art-23"></a>
+- a. wenn er Veranstalter ist oder diesen bei der Beurkundung zu vertreten hat;
+- b. wenn der Veranstalter sein Arbeitgeber ist;
+- c. wenn er Mitglied des leitenden Organs des Veranstalters oder seiner Kontrollstelle ist.
 
-Der Notar darf bei der Beurkundung nach § 45 nicht amten: a. wenn er Veranstalter ist oder diesen bei der Beurkundung zu vertreten hat; b. wenn der Veranstalter sein Arbeitgeber ist; c. wenn er Mitglied des leitenden Organs des Veranstalters oder seiner Kontrollstelle ist.
+### § 24 Nebenpersonen <a id="art-24"></a>
 
-### 9
+<sup>1</sup> Zeugen, Sachverständige und Übersetzer müssen handlungsfähig sein und die zur Wahrnehmung nötigen Sinne besitzen.
 
-#### § 24 <a id="art-24"></a>
+<sup>2</sup> Sie dürfen zu den Parteien und ihren Stellvertretern nicht in einer der in den §§ 21–23 angeführten Beziehungen stehen.
 
 <sup>3</sup> Der Übersetzer kann gleichzeitig Zeuge oder Sachverständiger sein.
 
 <sup>4</sup> Abweichende Bestimmungen des Bundesrechtes bleiben vorbehalten.
 
-### Feststellung der Identität
-
-#### § 25 <a id="art-25"></a>
+### § 25 Feststellung der Identität <a id="art-25"></a>
 
 <sup>1</sup> Wenn die Urkundsperson eine Urkundspartei oder Nebenperson nicht kennt, hat sie deren Identität auf geeignete Weise festzustellen.
 
@@ -301,47 +286,39 @@ Der Notar darf bei der Beurkundung nach § 45 nicht amten: a. wenn er Veranstalt
 
 <sup>3</sup> Vorbehalten bleiben ferner die Vorschriften über die Beurkundung von Versammlungsbeschlüssen und gesellschaftsrechtlichen Feststellungen (§§ 40 und 41).
 
-### Feststellung der erforderlichen Fähigkeiten
+### § 26 Feststellung der erforderlichen Fähigkeiten <a id="art-26"></a>
 
-#### § 26 <a id="art-26"></a>
+<sup>1</sup> Die Urkundsperson hat sich über die Fähigkeit und über die Berechtigung der Parteien und ihrer Stellvertreter zur Abgabe rechtsgeschäftlicher Erklärungen möglichst zuverlässige Kenntnis zu verschaffen, ebenso über das Vorhandensein der bei Nebenpersonen nötigen Eigenschaften.
 
-Die Urkundsperson hat sich über die Fähigkeit und über die Berechtigung der Parteien und ihrer Stellvertreter zur Abgabe rechtsgeschäftlicher Erklärungen möglichst zuverlässige Kenntnis zu verschaffen, ebenso über das Vorhandensein der bei Nebenpersonen nötigen Eigenschaften.
-
-### Wahrnehmung mit eigenen Sinnen
-
-#### § 27 <a id="art-27"></a>
+### § 27 Wahrnehmung mit eigenen Sinnen <a id="art-27"></a>
 
 <sup>1</sup> Die Urkundsperson darf vorbehältlich Absatz 2 nur beurkunden, was sie mit eigenen Sinnen wahrgenommen hat.
 
 <sup>2</sup> Die Urkundsperson kann den Protest beim Wechsel und Check durch einen Angestellten aufnehmen lassen und sich auf die Unterzeichnung der Protesturkunde beschränken.
 
-#### § 28 <a id="art-28"></a>
+### § 28 Sorgfaltspflicht <a id="art-28"></a>
 
-10
+<sup>1</sup> Die Urkundsperson hat die Beurkundung mit Sorgfalt vorzubereiten und auszuführen.
 
-### Anmeldungen und Mitteilungen
+<sup>2</sup> Der Notar hat namentlich den Willen der Parteien zu ermitteln, sie über die Form und rechtliche Tragweite des Geschäftes zu belehren, ihnen die zur Entschlussfassung nötigen Aufschlüsse zu erteilen, auf die Beseitigung von Widersprüchen und Unklarheiten zu dringen und dafür zu sorgen, dass der Wille der Parteien klar und vollständig zum Ausdruck kommt.
 
-#### § 29 <a id="art-29"></a>
+<sup>3</sup> Diese Pflichten gelten auch dann, wenn dem Notar eine vorbereitete Urkunde vorgelegt wird.
 
-<sup>1</sup> Der Notar hat von ihm beurkundete Rechtsgeschäfte, welche Grundstücke betreffen, von Amtes wegen ohne Verzug beim Grundbuchamt anzumelden, wenn die Urkundsparteien nichts anderes vereinbaren.[^art_29-1]
+### § 29 Anmeldungen und Mitteilungen <a id="art-29"></a>
+
+<sup>1</sup> Der Notar hat von ihm beurkundete Rechtsgeschäfte, welche Grundstücke betreffen, von Amtes wegen ohne Verzug beim Grundbuchamt anzumelden, wenn die Urkundsparteien nichts anderes vereinbaren.
 
 <sup>2</sup> Müssen Rechtsgeschäfte bei einer andern Amtsstelle angemeldet oder müssen Rechtsgeschäfte von einer Behörde genehmigt oder bewilligt werden, so hat der Notar die Urkundsparteien hierüber zu unterrichten.
 
 <sup>3</sup> Im übrigen richtet sich die Pflicht zu Mitteilungen an Registerführer nach den Vorschriften des Bundesrechtes.
 
-[^art_29-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 275). 
-
-### Protokollbuch
-
-#### § 30 <a id="art-30"></a>
+### § 30 Protokollbuch <a id="art-30"></a>
 
 <sup>1</sup> Die Urkundsperson hat alle Verrichtungen nach § 2 Abs. 1 in ein Protokollbuch einzutragen.
 
 <sup>2</sup> Die Aufsichtsbehörde kann in das Protokollbuch Einsicht nehmen.
 
-### Aktensammlung
-
-#### § 31 <a id="art-31"></a>
+### § 31 Aktensammlung <a id="art-31"></a>
 
 <sup>1</sup> Die Notare und Protestbeamten führen eine Aktensammlung.
 
@@ -349,33 +326,45 @@ Die Urkundsperson hat sich über die Fähigkeit und über die Berechtigung der P
 
 <sup>3</sup> Die Aufsichtsbehörde kann die Führung der Aktensammlung überprüfen.
 
-### 11
+### § 32 Nichtigkeit <a id="art-32"></a>
 
-#### § 32 <a id="art-32"></a>
+<sup>1</sup> Eine öffentliche Urkunde ist nichtig, wenn die Vorschriften über folgende Gegenstände verletzt wurden:
 
-## III. Beurkundungsverfahren
+- a. Zuständigkeit (§§ 3 und 4);
+- b. Unvereinbarkeit nach § 18 Abs. 1–3;
+- c. Ausschliessung (§§ 21–23, 24 Abs. 2);
+- d. Fähigkeit von Nebenpersonen (§ 24 Abs. 1);
+- e. Wahrnehmung mit eigenen Sinnen (§ 27 Abs. 1);
+- f. Verfahren nach den §§ 33, 34, 37–51.
 
-### 1. Gemeinsame Vorschriften
+<sup>2</sup> Bei fehlerhaften Änderungen oder Korrekturen sowie bei Rasuren (§§ 35 und 36) entscheidet der Richter, ob die öffentliche Urkunde ganz oder teilweise nichtig ist.
 
-#### § 33 <a id="art-33"></a>
+<sup>3</sup> Die Nichtigkeit ist von Amtes wegen zu beachten.
 
-Einheit des Beurkundungsvorganges
+<sup>4</sup> Vorbehalten bleiben die Vorschriften des Bundesrechtes über Formmängel einer öffentlichen Urkunde.
+
+## 3 Beurkundungsverfahren
+
+### 3.1 Gemeinsame Vorschriften
+
+#### § 33 Einheit des Beurkundungsvorganges <a id="art-33"></a>
 
 <sup>1</sup> Die Beurkundung ist ohne wesentliche Unterbrechung durchzuführen.
 
 <sup>2</sup> Sind Erklärungen mehrerer Urkundsparteien zu beurkunden, so müssen alle Urkundsparteien gleichzeitig anwesend sein.
 
-#### § 34 <a id="art-34"></a>
+#### § 34 Formale Bestandteile <a id="art-34"></a>
 
-Formale Bestandteile
+<sup>1</sup> Die öffentliche Urkunde muss als formale Bestandteile enthalten:
 
-<sup>1</sup> Die öffentliche Urkunde muss als formale Bestandteile enthalten: a. die Bescheinigung der Urkundsperson nach den §§ 37–51; b. Ort und Datum ihrer Errichtung; c. die Unterschrift der Urkundsperson; d. Siegel oder Stempel der Urkundsperson.
+- a. die Bescheinigung der Urkundsperson nach den §§ 37–51;
+- b. Ort und Datum ihrer Errichtung;
+- c. die Unterschrift der Urkundsperson;
+- d. Siegel oder Stempel der Urkundsperson.
 
 <sup>2</sup> Siegel oder Stempel können auch nachträglich angebracht werden.
 
-#### § 35 <a id="art-35"></a>
-
-Änderungen
+#### § 35 Änderungen <a id="art-35"></a>
 
 <sup>1</sup> Wollen die Urkundsparteien an der ihnen vorgelegten Urkunde Änderungen vornehmen, so sind diese am Rande, im Text oder am Schlusse der Urkunde anzubringen und in die Beurkundung einzubeziehen.
 
@@ -385,70 +374,80 @@ Formale Bestandteile
 
 <sup>4</sup> Die Urkundsperson hat die einzelnen Änderungen zu unterschreiben und zu datieren oder so in ihre Bescheinigung einzubeziehen, dass die Bescheinigung die Änderungen eindeutig deckt.
 
-#### § 36 <a id="art-36"></a>
+#### § 36 Korrekturen <a id="art-36"></a>
 
-12
+<sup>1</sup> Das Vorgehen bei der Streichung überflüssiger Buchstaben, Ziffern, Wörter oder Sätze und bei der Korrektur anderer Missschreibungen sowie von Auslassungen ist durch Verordnung zu regeln, desgleichen das Vorgehen beim Fehlen oder bei der Unrichtigkeit von Angaben, die nach den Vorschriften des materiellen Rechtes kein Gültigkeitserfordernis darstellen.
 
 <sup>2</sup> An der Urkunde darf nicht radiert werden.
 
-### 2. Ordentliche Verfahren
+#### § 36a Elektronische öffentliche Urkunden und Beglaubigungen <a id="art-36a"></a>
 
-#### § 37 <a id="art-37"></a>
+<sup>1</sup> Die elektronische Ausfertigung öffentlicher Urkunden und Beglaubigungen ist zulässig. Das Kantonsgericht regelt die Einzelheiten durch Verordnung.
 
-Vorgehen
+### 3.2 Ordentliche Verfahren
 
-<sup>1</sup> Die öffentliche Beurkundung ist folgendermassen vorzunehmen: a. Der Notar hat die Urkunde den Urkundsparteien vorzulesen, soweit nicht durch Verordnung für einzelne Teile Ausnahmen zugelassen sind. Die wesentlichen Bestandteile der zu beurkundenden Willenserklärung sind in jedem Fall vorzulesen.[^art_37-1] b. Die Urkundsparteien haben zu erklären, dass die Urkunde ihren Willen enthält. c. Die Urkundsparteien haben die Urkunde zu unterschreiben. d. Der Notar hat zu bescheinigen, dass er die Urkunde den Urkundsparteien, soweit erforderlich, vorgelesen hat, dass diese dem ihm von den Urkundsparteien mitgeteilten Willen entspricht und dass die Urkundsparteien die Urkunde in seiner Gegenwart unterschrieben haben.[^art_37-2] e. Der Notar hat die Urkunde zu unterschreiben.
+#### § 37 Vorgehen <a id="art-37"></a>
+
+<sup>1</sup> Die öffentliche Beurkundung ist folgendermassen vorzunehmen:
+
+- a. Der Notar hat die Urkunde den Urkundsparteien vorzulesen, soweit nicht durch Verordnung für einzelne Teile Ausnahmen zugelassen sind. Die wesentlichen Bestandteile der zu beurkundenden Willenserklärung sind in jedem Fall vorzulesen.
+- b. Die Urkundsparteien haben zu erklären, dass die Urkunde ihren Willen enthält.
+- c. Die Urkundsparteien haben die Urkunde zu unterschreiben.
+- d. Der Notar hat zu bescheinigen, dass er die Urkunde den Urkundsparteien, soweit erforderlich, vorgelesen hat, dass diese dem ihm von den Urkundsparteien mitgeteilten Willen entspricht und dass die Urkundsparteien die Urkunde in seiner Gegenwart unterschrieben haben.
+- e. Der Notar hat die Urkunde zu unterschreiben.
 
 <sup>2</sup> Vorbehalten bleiben die Beurkundungsformen des Bundesrechtes sowie die besonderen und die ausserordentlichen Beurkundungsverfahren dieses Gesetzes.
 
-[^art_37-1]: Fassung gemäss Änderung vom 30. März 1998, in Kraft seit dem 1. September 1998 (G 1998 252).
-[^art_37-2]: Fassung gemäss Änderung vom 30. März 1998, in Kraft seit dem 1. September 1998 (G 1998 252).
+#### § 38 Beurkundung der Erklärung einer einzigen Urkundspartei <a id="art-38"></a>
 
-#### § 38 <a id="art-38"></a>
+<sup>1</sup> Die Vorschriften nach § 37 gelten sinngemäss, wenn die Erklärung einer einzigen Urkundspartei zu beurkunden ist.
 
-Beurkundung der Erklärung einer einzigen Urkundspartei Die Vorschriften nach § 37 gelten sinngemäss, wenn die Erklärung einer einzigen Urkundspartei zu beurkunden ist.
+### 3.3 Besondere Verfahren
 
-### 3. Besondere Verfahren
+#### § 39 Form der Verfügung von Todes wegen <a id="art-39"></a>
 
-#### § 39 <a id="art-39"></a>
+<sup>1</sup> Ein Rechtsgeschäft unter Lebenden kann auch in der Form der Verfügung von Todes wegen beurkundet werden.
 
-Form der Verfügung von Todes wegen Ein Rechtsgeschäft unter Lebenden kann auch in der Form der Verfügung von Todes wegen beurkundet werden.
+#### § 40 Versammlungsbeschlüsse <a id="art-40"></a>
 
-#### § 40 <a id="art-40"></a>
+<sup>1</sup> Soweit nicht das Bundesrecht Unterzeichnung der Urkunde durch die Urkundspartei verlangt, können Beschlüsse von Versammlungen nach den folgenden Bestimmungen beurkundet werden.
 
-13
+<sup>2</sup> Der Notar hat an der Versammlung teilzunehmen.
 
-<sup>3</sup> Die öffentliche Urkunde hat zu enthalten: a. den Ort, das Datum sowie die Zeit des Beginns der Versammlung; b. die Konstituierung der Versammlung (Bestellung des Vorsitzenden, des Protokollführers und des oder der Stimmenzähler). Als Protokollführer oder Stimmenzähler kann auch der Notar amten; c. die Feststellungen des Vorsitzenden über: 1. die gesetzes- und statutenmässige Einberufung der Versammlung;
+<sup>3</sup> Die öffentliche Urkunde hat zu enthalten:
 
-- 2. die Anzahl der Teilnehmer und der durch sie vertretenen Rechte;
-- 3. die Verhandlungs- und Beschlussfähigkeit der Versammlung;
-- 4. allfällige Einwendungen zu diesen Feststellungen;
-
-d. die Feststellung der Identität der an der Versammlung teilnehmenden Personen, falls dies gefordert wird; e. die einzelnen Beschlüsse im Wortlaut, das Stimmenverhältnis und die Erwähnung der den Beschlüssen zu Grunde liegenden Belege; f. auf Verlangen von Teilnehmern: deren Anträge und sonstige zu Protokoll erklärte Äusserungen; g. die Zeit der Beendigung der Versammlung; h. die Unterschrift des Vorsitzenden und des Protokollführers; i. die Unterschrift des Notars mit der Bescheinigung, dass er an der Versammlung von Anfang an bis zum Ende teilgenommen hat.
+- a. den Ort, das Datum sowie die Zeit des Beginns der Versammlung;
+- b. die Konstituierung der Versammlung (Bestellung des Vorsitzenden, des Protokollführers und des oder der Stimmenzähler). Als Protokollführer oder Stimmenzähler kann auch der Notar amten;
+- c. die Feststellungen des Vorsitzenden über:
+  - 1. die gesetzes- und statutenmässige Einberufung der Versammlung;
+  - 2. die Anzahl der Teilnehmer und der durch sie vertretenen Rechte;
+  - 3. die Verhandlungs- und Beschlussfähigkeit der Versammlung;
+  - 4. allfällige Einwendungen zu diesen Feststellungen;
+- d. die Feststellung der Identität der an der Versammlung teilnehmenden Personen, falls dies gefordert wird;
+- e. die einzelnen Beschlüsse im Wortlaut, das Stimmenverhältnis und die Erwähnung der den Beschlüssen zu Grunde liegenden Belege;
+- f. auf Verlangen von Teilnehmern: deren Anträge und sonstige zu Protokoll erklärte Äusserungen;
+- g. die Zeit der Beendigung der Versammlung;
+- h. die Unterschrift des Vorsitzenden und des Protokollführers;
+- i. die Unterschrift des Notars mit der Bescheinigung, dass er an der Versammlung von Anfang an bis zum Ende teilgenommen hat.
 
 <sup>4</sup> Der Notar ist berechtigt, die Urkunde erst nach Abschluss der Versammlung zu verfassen und sie nach Einholen der Unterschriften des Vorsitzenden und des Protokollführers zu unterzeichnen. Verweigern Vorsitzender oder Protokollführer ihre Unterschrift, so hat der Notar dies am Schluss der Urkunde unter Angabe der ihm allenfalls genannten Gründe festzuhalten.
 
 <sup>5</sup> Der Notar hat die Beurkundung auch dann vorzunehmen, wenn er Zweifel an der Gültigkeit der Beschlüsse hat. Er kann seine Zweifel in der Urkunde zum Ausdruck bringen.
 
-#### § 41 <a id="art-41"></a>
+#### § 41 Gesellschaftsrechtliche Feststellungen <a id="art-41"></a>
 
-Gesellschaftsrechtliche Feststellungen Die öffentliche Urkunde über gesellschaftsrechtliche Feststellungen (Art. 734, 764 Abs. 2, 788 Abs. 2 und 874 Abs. 2 OR<sup>25</sup>, Art. 83 Abs. 2 Handelsregisterverordnung<sup>26</sup>) besteht in der Bescheinigung des Notars, dass die vom Bundesrecht verlangten Anforderungen nach seinen Feststellungen oder nach den ihm unterbreiteten Unterlagen erfüllt sind.
+<sup>1</sup> Die öffentliche Urkunde über gesellschaftsrechtliche Feststellungen (Art. 734, 764 Abs. 2, 788 Abs. 2 und 874 Abs. 2 OR[^art_41-1], Art. 83 Abs. 2 Handelsregisterverordnung[^art_41-2]) besteht in der Bescheinigung des Notars, dass die vom Bundesrecht verlangten Anforderungen nach seinen Feststellungen oder nach den ihm unterbreiteten Unterlagen erfüllt sind.
 
-<sup>25</sup> <sup>SR 220</sup>
+[^art_41-1]: SR [220](https://db.clex.ch/link/Bund/220/de)
+[^art_41-2]: SR [221.411](https://db.clex.ch/link/Bund/221.411/de)
 
-<sup>26</sup> <sup>SR 221.411</sup> 14
-
-#### Amtliche Beglaubigung einer Unterschrift
-
-##### § 42 <a id="art-42"></a>
+#### § 42 Amtliche Beglaubigung einer Unterschrift <a id="art-42"></a>
 
 <sup>1</sup> Die amtliche Beglaubigung einer Unterschrift besteht in der Bescheinigung der Urkundsperson, dass die Unterschrift in ihrer Gegenwart angebracht oder von demjenigen, der sie angebracht hat, als seine Unterschrift anerkannt worden ist.
 
 <sup>2</sup> Gleiches gilt für die amtliche Beglaubigung eines Handzeichens.
 
-#### Amtliche Beglaubigung einer Abschrift
-
-##### § 43 <a id="art-43"></a>
+#### § 43 Amtliche Beglaubigung einer Abschrift <a id="art-43"></a>
 
 <sup>1</sup> Die amtliche Beglaubigung einer Abschrift besteht in der Bescheinigung der Urkundsperson, dass die Abschrift mit einem der Urkundsperson vorgewiesenen oder von ihr selbst hergestellten Schriftstück übereinstimmt.
 
@@ -456,9 +455,7 @@ Gesellschaftsrechtliche Feststellungen Die öffentliche Urkunde über gesellscha
 
 <sup>3</sup> In gleicher Weise erfolgt die amtliche Beglaubigung einer andern Wiedergabe eines Schriftstückes oder eines Auszuges aus einem solchen.
 
-#### Amtliche Beglaubigung einer Übersetzung
-
-##### § 44 <a id="art-44"></a>
+#### § 44 Amtliche Beglaubigung einer Übersetzung <a id="art-44"></a>
 
 <sup>1</sup> Die amtliche Beglaubigung der Übersetzung einer Urkunde besteht in der Bescheinigung der Urkundsperson, dass die Übersetzung richtig ist.
 
@@ -466,15 +463,20 @@ Gesellschaftsrechtliche Feststellungen Die öffentliche Urkunde über gesellscha
 
 <sup>3</sup> Umfasst die Übersetzung mehrere Seiten, so ist dies in der Bescheinigung der Urkundsperson zu erwähnen, und es haben Urkundsperson und Übersetzer auf jeder Seite zu unterschreiben.
 
-#### 15
+#### § 45 Beurkundung von Ziehungen und dergleichen <a id="art-45"></a>
 
-##### § 45 <a id="art-45"></a>
+<sup>1</sup> Die öffentliche Urkunde über die Ziehung von Prämienobligationen und Lotterien, über andere Auslosungen und über Wettbewerbe hat zu enthalten:
+
+- a. die Personalien des Veranstalters;
+- b. die Personalien der mitwirkenden Personen;
+- c. den Ort, das Datum und die Zeit des Beginnes der Veranstaltung;
+- d. die Beschreibung der Vorgänge, die sich vor dem Notar abgewickelt haben, und die von ihm gemachten Feststellungen;
+- e. die Zeit der Beendigung der Veranstaltung;
+- f. die Unterschrift des Notars mit der Bescheinigung, dass er an der Veranstaltung von Anfang an bis zum Ende teilgenommen hat.
 
 <sup>2</sup> Der Notar ist berechtigt, die Urkunde erst nachträglich zu verfassen und zu unterzeichnen.
 
-##### § 46 <a id="art-46"></a>
-
-Eidesabnahme, Erklärung an Eidesstatt
+#### § 46 Eidesabnahme, Erklärung an Eidesstatt <a id="art-46"></a>
 
 <sup>1</sup> Die Abnahme des Eides und der Erklärung an Eidesstatt ist nur zulässig, wenn die Wahrung von Rechten im Ausland es erfordert.
 
@@ -482,27 +484,31 @@ Eidesabnahme, Erklärung an Eidesstatt
 
 <sup>3</sup> Der Notar hat zu bescheinigen, dass die Urkundspartei vor ihr geschworen bzw. an Eidesstatt erklärt hat, der Inhalt der Urkunde entspreche der Wahrheit.
 
-##### § 46a[^art_46a-1] <a id="art-46a"></a>
+#### § 46a Beurkundung von weiteren Vorgängen und Zuständen <a id="art-46a"></a>
 
-Beurkundung von weiteren Vorgängen und Zuständen
+<sup>1</sup> Die öffentliche Urkunde über weitere Vorgänge und Zustände hat zu enthalten:
 
-<sup>1</sup> Die öffentliche Urkunde über weitere Vorgänge und Zustände hat zu enthalten: a. die Personalien der Partei; b. den Ort, das Datum und nötigenfalls die Zeit des Beginns und der Beendigung des Vorgangs oder die Zeit der Feststellung des Zustands; c. die genaue Beschreibung des Vorgangs oder des Zustands; d. auf Verlangen der Partei die sich allenfalls aus dem Vorgang oder dem Zustand zwingend ergebende Rechtslage; e. die Unterschrift des Notars, im Fall der Feststellung eines Vorgangs versehen mit der Bescheinigung, dass er diesen von Anfang bis Ende wahrgenommen hat.
+- a. die Personalien der Partei;
+- b. den Ort, das Datum und nötigenfalls die Zeit des Beginns und der Beendigung des Vorgangs oder die Zeit der Feststellung des Zustands;
+- c. die genaue Beschreibung des Vorgangs oder des Zustands;
+- d. auf Verlangen der Partei die sich allenfalls aus dem Vorgang oder dem Zustand zwingend ergebende Rechtslage;
+- e. die Unterschrift des Notars, im Fall der Feststellung eines Vorgangs versehen mit der Bescheinigung, dass er diesen von Anfang bis Ende wahrgenommen hat.
 
 <sup>2</sup> Der Notar ist berechtigt, die Urkunde erst nachträglich zu verfassen und zu unterzeichnen.
 
-[^art_46a-1]: Eingefügt durch Änderung vom 30. März 1998, in Kraft seit dem 1. September 1998 (G 1998 252).
+### 3.4 Ausserordentliche Verfahren
 
-### 4. Ausserordentliche Verfahren
+#### § 47 Beurkundung ohne Unterschrift der Urkundspartei <a id="art-47"></a>
 
-#### § 47 <a id="art-47"></a>
+<sup>1</sup> Erklärt eine Urkundspartei, nicht unterschreiben zu können, so sind zwei Zeugen beizuziehen.
 
-16
+<sup>2</sup> Der Notar hat die Urkunde den Urkundsparteien in Gegenwart der Zeugen vorzulesen. Hierauf hat die Urkundspartei in Gegenwart der Zeugen zu erklären, dass die Urkunde ihren Willen enthält.
+
+<sup>3</sup> Die Zeugen haben die Vorlesung durch den Notar und die Erklärung der Urkundspartei auf der Urkunde unterschriftlich zu bestätigen.
 
 <sup>4</sup> Der Notar hat zu bescheinigen, dass so vorgegangen wurde. Im übrigen ist nach § 37 Abs. 1 zu verfahren.
 
-#### Verfahren mit tauber oder taubstummer Urkundspartei
-
-##### § 48 <a id="art-48"></a>
+#### § 48 Verfahren mit tauber oder taubstummer Urkundspartei <a id="art-48"></a>
 
 <sup>1</sup> Ist eine Urkundspartei taub oder taubstumm, so hat sie die Urkunde selber zu lesen und darauf unterschriftlich zu bestätigen, dass sie ihren Willen enthält.
 
@@ -510,9 +516,7 @@ Beurkundung von weiteren Vorgängen und Zuständen
 
 <sup>3</sup> Der Notar hat zu bescheinigen, dass so vorgegangen wurde. Im übrigen ist nach § 37 Abs. 1 zu verfahren.
 
-#### Verfahren mit stummer Urkundspartei
-
-##### § 49 <a id="art-49"></a>
+#### § 49 Verfahren mit stummer Urkundspartei <a id="art-49"></a>
 
 <sup>1</sup> Ist eine Urkundspartei stumm, so hat sie auf der Urkunde unterschriftlich zu bestätigen, dass die Urkunde ihren Willen enthält.
 
@@ -520,21 +524,23 @@ Beurkundung von weiteren Vorgängen und Zuständen
 
 <sup>3</sup> Der Notar hat zu bescheinigen, dass so vorgegangen wurde. Im übrigen ist nach § 37 Abs. 1 zu verfahren.
 
-#### Verfahren mit blinder Urkundspartei
+#### § 50 Verfahren mit blinder Urkundspartei <a id="art-50"></a>
 
-##### § 50 <a id="art-50"></a>
+<sup>1</sup> Ist eine Urkundspartei blind, so ist sinngemäss nach § 47 zu verfahren.
 
-Ist eine Urkundspartei blind, so ist sinngemäss nach § 47 zu verfahren.
+#### § 51 Übersetzungsverfahren <a id="art-51"></a>
 
-#### 17
+<sup>1</sup> Ist eine Urkundspartei der Sprache, in welcher die Urkunde abgefasst ist, nicht mächtig, so hat der Notar die Urkunde zu übersetzen.
 
-##### § 51 <a id="art-51"></a>
+<sup>2</sup> Wenn der Notar die Übersetzung nicht selber vornimmt oder wenn eine Urkundspartei es verlangt, ist ein Übersetzer beizuziehen. Dieser hat die Urkunde sowie die Erklärung der betreffenden Urkundspartei, dass die Urkunde ihren Willen enthalte, zu übersetzen; er hat auf der Urkunde unterschriftlich zu bestätigen, dass er den Inhalt der Urkunde und die Willenserklärung der betreffenden Urkundspartei gewissenhaft übersetzt hat.
 
-## IV. Vergütung
+<sup>3</sup> Der Notar hat zu bescheinigen, dass derart vorgegangen wurde. Im übrigen ist nach § 37 Abs. 1 zu verfahren.
 
-### § 52 <a id="art-52"></a>
+<sup>4</sup> Das Übersetzungsverfahren kann mit einem der Verfahren nach den §§ 47–50 verbunden werden.
 
-Grundsatz
+## 4 Vergütung
+
+### § 52 Grundsatz <a id="art-52"></a>
 
 <sup>1</sup> Die Urkundsperson hat für ihre Tätigkeit Anspruch auf Vergütung. Mehrere Parteien haften hiefür solidarisch.
 
@@ -542,13 +548,9 @@ Grundsatz
 
 <sup>3</sup> Die Urkundsperson kann einen angemessenen Vorschuss verlangen.
 
-<sup>4</sup> Die Gemeinden haben mit ihren Notaren gemäss § 5 Abs. 1b und c schriftliche Vereinbarungen über die Abgeltung der Notariatstätigkeit und der damit verbundenen weiteren Tätigkeiten abzuschliessen. Abzugelten sind die vollen Kosten, insbesondere für die Inanspruchnahme von Arbeitszeit, den Beizug von Gemeindepersonal, die Benützung der gemeindeeigenen Infrastruktur und die Verwendung von Büromaterial der Gemeinde.[^art_52-1]
+<sup>4</sup> Die Gemeinden haben mit ihren Notaren gemäss § 5 Abs. 1b und c schriftliche Vereinbarungen über die Abgeltung der Notariatstätigkeit und der damit verbundenen weiteren Tätigkeiten abzuschliessen. Abzugelten sind die vollen Kosten, insbesondere für die Inanspruchnahme von Arbeitszeit, den Beizug von Gemeindepersonal, die Benützung der gemeindeeigenen Infrastruktur und die Verwendung von Büromaterial der Gemeinde.
 
-[^art_52-1]: Eingefügt durch Änderung vom 30. März 1998, in Kraft seit dem 1. September 1998 (G 1998 252).
-
-### § 53 <a id="art-53"></a>
-
-Streitige Vergütungen
+### § 53 Streitige Vergütungen <a id="art-53"></a>
 
 <sup>1</sup> Die Aufsichtsbehörde entscheidet über streitige Vergütungen und damit zusammenhängende Einreden.
 
@@ -556,17 +558,19 @@ Streitige Vergütungen
 
 <sup>3</sup> Das Verfahren ist durch Verordnung zu regeln.
 
-[^art_53-1]: SR 281.1
+[^art_53-1]: SR [281.1](https://db.clex.ch/link/Bund/281.1/de)
 
-### § 54 <a id="art-54"></a>
+### § 54 Zurückbehaltungsrecht <a id="art-54"></a>
 
-18
+<sup>1</sup> Die Urkundsperson darf die von ihr errichtete öffentliche Urkunde sowie die ihr von den Urkundsparteien im Zusammenhang mit der Beurkundung anvertrauten Akten bis zur Bezahlung der Vergütung zurückbehalten.
 
-## V. Vermögensrechtliche Verantwortlichkeit der Urkundsperson 
+<sup>2</sup> Streitigkeiten hierüber werden von der Aufsichtsbehörde entschieden.
 
-### § 55 <a id="art-55"></a>
+<sup>3</sup> Das Verfahren ist durch Verordnung zu regeln.
 
-Haftung
+## 5 Vermögensrechtliche Verantwortlichkeit der Urkundsperson
+
+### § 55 Haftung <a id="art-55"></a>
 
 <sup>1</sup> Für die vermögensrechtliche Verantwortlichkeit der Urkundsperson finden die Vorschriften des Obligationenrechtes über unerlaubte Handlungen (Art. 41 ff. OR[^art_55-1]) sinngemässe Anwendung.
 
@@ -576,28 +580,23 @@ Haftung
 
 <sup>4</sup> Verantwortlichkeitsansprüche gegen eine Urkundsperson werden vom Zivilrichter beurteilt.
 
-[^art_55-1]: SR 220
+[^art_55-1]: SR [220](https://db.clex.ch/link/Bund/220/de)
 
-## VI. Aufsicht und Disziplinarwesen
+## 6 Aufsicht und Disziplinarwesen
 
-### § 56 <a id="art-56"></a>
-
-Aufsichtsbehörde
+### § 56 Aufsichtsbehörde <a id="art-56"></a>
 
 <sup>1</sup> Aufsichtsbehörde über die Urkundspersonen ist eine vom Kantonsgericht für eine Amtsperiode von vier Jahren gewählte Kommission, bestehend aus fünf Mitgliedern und vier Ersatzmitgliedern.
 
-<sup>2</sup> Den Vorsitz führt ein vom Kantonsgericht bezeichnetes Mitglied.[^art_56-1]
+<sup>2</sup> Den Vorsitz führt ein vom Kantonsgericht bezeichnetes Mitglied.
 
-<sup>3</sup> Je ein Mitglied und ein Ersatzmitglied ist aus den als Notare tätigen Anwälten und Gemeindeschreibern zu wählen. Dem Luzerner Notarenverband steht das Vorschlagsrecht zu.[^art_56-2]
+<sup>3</sup> Je ein Mitglied und ein Ersatzmitglied ist aus den als Notare tätigen Anwälten und Gemeindeschreibern zu wählen. Dem Luzerner Notarenverband steht das Vorschlagsrecht zu.
 
 <sup>4</sup> Der Aktuar ist vom Kantonsgericht aus der Mitte seiner Gerichtsschreiber zu bezeichnen.
 
-[^art_56-1]: Fassung gemäss Änderung vom 30. März 1998, in Kraft seit dem 1. September 1998 (G 1998 252).
-[^art_56-2]: Fassung gemäss Änderung vom 30. März 1998, in Kraft seit dem 1. September 1998 (G 1998 252).
+### § 57 Handeln der Aufsichtsbehörde, Anzeigen, Beschwerden <a id="art-57"></a>
 
-### 19
-
-#### § 57 <a id="art-57"></a>
+<sup>1</sup> Die Aufsichtsbehörde handelt auf Grund von Anzeigen, Beschwerden oder eigenen Feststellungen, im Falle von § 20 Abs. 2 nur auf Beschwerde hin; sie kann den Urkundspersonen allgemein und für den Einzelfall verbindliche Weisungen erteilen.
 
 <sup>2</sup> Alle Behörden und Beamten des Kantons und der Gemeinden haben der Aufsichtsbehörde grobe Pflichtverletzungen von Urkundspersonen, von denen sie in amtlicher Stellung erfahren, anzuzeigen.
 
@@ -605,17 +604,18 @@ Aufsichtsbehörde
 
 <sup>4</sup> Jedermann ist berechtigt, der Aufsichtsbehörde Pflichtverletzungen und Ordnungswidrigkeiten anzuzeigen.
 
-#### § 58 <a id="art-58"></a>
-
-Disziplinarische Ahndung
+### § 58 Disziplinarische Ahndung <a id="art-58"></a>
 
 <sup>1</sup> Wenn eine Urkundsperson ihre Pflichten verletzt oder sich sonstwie ordnungswidrig verhält, schreitet die Aufsichtsbehörde disziplinarisch gegen sie ein.
 
-<sup>2</sup> Disziplinarstrafen sind: a. Verweis; b. Geldbusse bis zu zweitausend Franken; c. Entzug der Befugnis bis zu einem Jahr; d. dauernder Entzug der Befugnis.
+<sup>2</sup> Disziplinarstrafen sind:
 
-#### § 59 <a id="art-59"></a>
+- a. Verweis;
+- b. Geldbusse bis zu zweitausend Franken;
+- c. Entzug der Befugnis bis zu einem Jahr;
+- d. dauernder Entzug der Befugnis.
 
-Anwendung von Disziplinarstrafen
+### § 59 Anwendung von Disziplinarstrafen <a id="art-59"></a>
 
 <sup>1</sup> Die Art der Disziplinarstrafe richtet sich, unter Berücksichtigung des bisherigen Verhaltens der Urkundsperson, nach der Schwere der Verletzung.
 
@@ -623,80 +623,69 @@ Anwendung von Disziplinarstrafen
 
 <sup>3</sup> Die disziplinarische Verantwortlichkeit besteht ohne Rücksicht auf ein Strafverfahren oder einen Verantwortlichkeitsprozess.
 
-#### § 60 <a id="art-60"></a>
+### § 60 Disziplinarverfahren <a id="art-60"></a>
 
-Disziplinarverfahren Das Verfahren in Disziplinarsachen ist durch Verordnung zu regeln.
+<sup>1</sup> Das Verfahren in Disziplinarsachen ist durch Verordnung zu regeln.
 
-## VII. Rechtsschutz[^vii_rechtsschutz33-1]
+## 7 Rechtsschutz
 
-[^vii_rechtsschutz33-1]: Eingefügt durch Anwaltsgesetz vom 4. März 2002, in Kraft seit dem 1. Juni 2002 (G 2002 129).
+### § 60a <a id="art-60a"></a>
 
-### § 60a[^art_60a-1] <a id="art-60a"></a>
+<sup>1</sup> Gegen die in Anwendung dieses Gesetzes ergangenen Entscheide ist die Verwaltungsgerichtsbeschwerde an das Kantonsgericht zulässig. Dem Kantonsgericht steht auch die Ermessenskontrolle zu, ausgenommen bei Beschwerden gegen Prüfungsentscheide.
 
-20
+<sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_60a-1].
 
-<sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_60a-2].
+<sup>3</sup> In Vergütungsstreitigkeiten (§§ 52 ff.) richtet sich das Verfahren nach den Bestimmungen der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^art_60a-2] (ZPO).
 
-<sup>3</sup> In Vergütungsstreitigkeiten (§§ 52 ff.) richtet sich das Verfahren nach den Bestimmungen der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^art_60a-3] (ZPO).[^art_60a-4]
+[^art_60a-1]: SRL Nr. [40](https://srl.lu.ch/data/40/de)
+[^art_60a-2]: SR [272](https://db.clex.ch/link/Bund/272/de)
 
-[^art_60a-1]: Eingefügt durch Anwaltsgesetz vom 4. März 2002, in Kraft seit dem 1. Juni 2002 (G 2002 129).
-[^art_60a-2]: SRL Nr. 40
-[^art_60a-3]: SR 272
-[^art_60a-4]: Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
+## 8 Übergangs- und Schlussbestimmungen
 
-## VIII. Übergangs- und Schlussbestimmungen
+### § 61 … <a id="art-61"></a>
 
-### § 61 <a id="art-61"></a>
+### § 62 Übergangsrecht <a id="art-62"></a>
 
-Vorbehalte Vorbehalten bleiben die Bestimmungen der kantonalen Bodenverbesserungsverordnung vom 21. Juli 1966 mit Änderungen vom 3. April 1967 und 16. Oktober 1969[^art_61-1], des § 46 Abs. 3 der Verordnung über die Einführung des eidgenössischen Grundbuches vom 27. Juni 1968 (Rechtsänderungen nach Bereinigung einer Liegenschaft)[^art_61-2], der §§ 86–88 EGzZGB (Markungsverfahren)[^art_61-3] sowie der §§ 6–18 der Vollziehungsverordnung zum Baugesetz des Kantons Luzern vom 21. Dezember 1970 (Baulandumlegung)[^art_61-4].
+<sup>1</sup> Wer beim Inkrafttreten dieses Gesetzes nach § 6 Abs. 1 Ziff. 2 und 4 des Gesetzes über die öffentlichen Beurkundungen vom 8. Mai 1944[^art_62-1] Urkundsperson ist, wird Notar, sofern er die vom neuen Recht verlangte Sicherheit leistet und dem Kantonsgericht mitteilt, die Beurkundungsbefugnis behalten zu wollen.
 
-[^art_61-1]: V XVII 167. Die Verordnung vom 21. Juli 1966 wurde durch die Bodenverbesserungsverordnung vom 2. Juni 1980 (SRL Nr. 921) aufgehoben. 
-[^art_61-2]: SRL Nr. 227
-[^art_61-3]: SRL Nr. 200
-[^art_61-4]: SRL Nr. 736
+<sup>2</sup> Erfolgen Sicherheitsleistung und Mitteilung nicht innert dreier Monate seit Inkrafttreten dieses Gesetzes, so erlischt die Beurkundungsbefugnis.
 
-### § 62 <a id="art-62"></a>
+<sup>3</sup> Wer beim Inkrafttreten dieses Gesetzes das luzernische Anwaltspatent oder das luzernische Fähigkeitszeugnis als Gemeindeschreiber besitzt, kann Notar werden, ohne die Prüfung nach § 5 Abs. 2a und § 6 abzulegen. Vorbehalten bleibt Absatz 1.
 
-21
+<sup>4</sup> Wer von der Möglichkeit nach Absatz 1 oder 3 Gebrauch macht, untersteht im übrigen dem neuen Recht.
 
-### § 63 <a id="art-63"></a>
+[^art_62-1]: G XIII 107
 
-Vollzug
+### § 63 Vollzug <a id="art-63"></a>
 
 <sup>1</sup> Das Kantonsgericht ordnet alles Weitere durch Verordnung.
 
 <sup>2</sup> Vorschriften der Verordnung, welche weitergehende Erfordernisse für den Inhalt der öffentlichen Urkunden oder das bei der Beurkundung einzuschlagende Verfahren enthalten, als sie sich aus diesem Gesetz oder dem Bundesrecht ergeben, haben Ordnungscharakter.
 
-### § 64 <a id="art-64"></a>
+### § 64 Aufhebung und Änderung von Erlassen <a id="art-64"></a>
 
-Aufhebung und Änderung von Erlassen
+<sup>1</sup> Durch dieses Gesetz werden aufgehoben:
 
-<sup>1</sup> Durch dieses Gesetz werden aufgehoben: a. das Gesetz über die öffentlichen Beurkundungen vom 8. Mai 1944<sup>44</sup>; b. § 26 des Grundbuchgesetzes vom 14. Juli 1930<sup>45</sup>; c. § 12 Abs. 3 der Vollziehungsverordnung des Regierungsrates vom 18. Januar 1926 zum Bundesgesetz betreffend die Lotterien und gewerbsmässigen Wetten vom
+- a. das Gesetz über die öffentlichen Beurkundungen vom 8. Mai 1944[^art_64-1];
+- b. § 26 des Grundbuchgesetzes vom 14. Juli 1930[^art_64-2];
+- c. § 12 Abs. 3 der Vollziehungsverordnung des Regierungsrates vom 18. Januar 1926 zum Bundesgesetz betreffend die Lotterien und gewerbsmässigen Wetten vom 8. Juni 1923[^art_64-3].
 
-- 8. Juni 1923<sup>46</sup>.
+<sup>2</sup> § 2 des Depositalkassengesetzes vom 27. Dezember 1927[^art_64-4] wird wie folgt geändert:[^art_64-5]
 
-<sup>2</sup> § 2 des Depositalkassengesetzes vom 27. Dezember 1927<sup>47</sup> wird wie folgt geändert: Die Depositalkasse dient zur Aufbewahrung von Gemeindevermögen sowie von privaten Vermögenswerten, die gemäss Gesetzesvorschrift, auf Grund behördlicher Verfügung oder nach dem Willen Privater zu hinterlegen sind, ferner von öffentlichen Urkunden sowie von eigenhändigen letztwilligen Verfügungen.
+<sup>3</sup> Das Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im Kanton Luzern vom 21. März 1911[^art_64-6] wird durch einen § 27a wie folgt ergänzt:[^art_64-7]
 
-<sup>3</sup> Das Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im Kanton Luzern vom 21. März 1911<sup>48</sup> wird durch einen § 27a wie folgt ergänzt: d. Anerkennung des ausserehelichen Kindes Zuständig zur Beurkundung der Kindesanerkennung sind: a. die Zivilstandsbeamten, soweit die Kindesanerkennung nicht durch Verfügung von Todes wegen erfolgt; b. die Notare.
+[^art_64-1]: G XIII 107
+[^art_64-2]: SRL Nr. [225](https://srl.lu.ch/data/225/de)
+[^art_64-3]: V X 238
+[^art_64-4]: G XI 96
+[^art_64-5]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
+[^art_64-6]: SRL Nr. [200](https://srl.lu.ch/data/200/de)
+[^art_64-7]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
 
-<sup>44</sup> <sup>G XIII 107</sup>
+### § 65 Inkrafttreten <a id="art-65"></a>
 
-<sup>45</sup> <sup>SRL Nr. 225</sup>
+<sup>1</sup> Das Gesetz tritt am 1. Januar 1974 in Kraft. Es ist zu veröffentlichen[^art_65-1].
 
-<sup>46</sup> <sup>V X 238</sup>
+[^art_65-1]: Dieses Gesetz wurde am 22. September 1973 im Kantonsblatt veröffentlicht (K 1973 1182 und 1254). Die Referendumsfrist lief am 21. November 1973 unbenützt ab.
 
-<sup>47</sup> <sup>G XI 96</sup>
-
-<sup>48</sup> <sup>SRL Nr. 200</sup> 22
-
-### § 65 <a id="art-65"></a>
-
-Inkrafttreten Das Gesetz tritt am 1. Januar 1974 in Kraft. Es ist zu veröffentlichen<sup>49</sup>.
-
-Luzern, 18. September 1973
-
-Im Namen des Grossen Rates Der Präsident: Erwin Müller Die Sekretäre: Josef Stöckli, Kurt Stalder
-
-Übergangsbestimmung der Änderung vom 28. Juni 1983 (G 1983 149) Die Missachtung von Ausschliessungsgründen ist nach Inkrafttreten dieser Gesetzesänderung nach dem neuen Recht zu beurteilen, auch wenn die Urkunde früher errichtet wurde.
-
-<sup>49</sup> <sup>Dieses Gesetz wurde am 22. September 1973 im Kantonsblatt veröffentlicht (K 1973 1182 und 1254).</sup> Die Referendumsfrist lief am 21. November 1973 unbenützt ab.
+G XVIII 361
