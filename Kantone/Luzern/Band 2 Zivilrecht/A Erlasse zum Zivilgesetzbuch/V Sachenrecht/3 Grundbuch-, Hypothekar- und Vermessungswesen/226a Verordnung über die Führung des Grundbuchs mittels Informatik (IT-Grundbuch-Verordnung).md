@@ -4,101 +4,99 @@ nr: "226a"
 title: "Verordnung über die Führung des Grundbuchs mittels Informatik"
 short: "IT-Grundbuch-Verordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/226a"
-version_date: "2013-06-01"
+version_date: "2015-06-01"
 type: "Verordnung"
 adopted: "1996-12-13"
 in_force_since: "2005-07-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 226a Verordnung über die Führung des Grundbuchs mittels Informatik (IT-Grundbuch-Verordnung) 
+# Verordnung über die Führung des Grundbuchs mittels Informatik
 
-## vom 13. Dezember 1996* (Stand 1. Juni 2013)
+(IT-Grundbuch-Verordnung)
+
+vom 13.12.1996 (Stand 01.06.2015)
 
 Das Obergericht des Kantons Luzern,
 
-in Ausführung des § 21 des Grundbuch-Gesetzes vom 14. Juli 1930[^vom_13_dezember_1996_stand_1_juni_2013-1] und gestützt auf die Grundbuchverordnung (GBV) vom 23. September 2011[^vom_13_dezember_1996_stand_1_juni_2013-2],[^vom_13_dezember_1996_stand_1_juni_2013-3]
+gestützt auf § 93b Absatz 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^preamble-1],
 
 beschliesst:
 
-[^vom_13_dezember_1996_stand_1_juni_2013-1]: SRL Nr. 225
-[^vom_13_dezember_1996_stand_1_juni_2013-2]: SR 211.432.1
-[^vom_13_dezember_1996_stand_1_juni_2013-3]: Fassung des Ingresses gemäss Änderung vom 18. Juni 2012, in Kraft seit dem 1. Dezember 2012 (G 2012 241). 
+[^preamble-1]: SRL Nr. [200](https://srl.lu.ch/data/200/de) (G 2015 1)
 
-### § 1[^art_1-1] <a id="art-1"></a>
+## § 1 Anlage und Führung <a id="art-1"></a>
 
-Anlage und Führung Für die Anlage und Führung des Grundbuchs mittels Informatik (IT-Grundbuch) sind die bundesrechtlichen Vorschriften über das Grundbuch (GBV[^art_1-2], TGBV[^art_1-3] massgebend, soweit diese Verordnung keine weiteren Vorschriften aufstellt.
+<sup>1</sup> Für die Anlage und Führung des Grundbuchs mittels Informatik (IT-Grundbuch) sind die bundesrechtlichen Vorschriften über das Grundbuch (GBV[^art_1-1], TGBV[^art_1-2]) massgebend, soweit diese Verordnung keine weiteren Vorschriften aufstellt.
 
-[^art_1-1]: Fassung gemäss Änderung vom 9. Juni 2009, in Kraft seit dem 11. Oktober 2009 (G 2009 281).
-[^art_1-2]: SR 211.432.1. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^art_1-3]: SR 211.432.11
+[^art_1-1]: SR [211.432.1](https://db.clex.ch/link/Bund/211.432.1/de). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^art_1-2]: SR [211.432.11](https://db.clex.ch/link/Bund/211.432.11/de)
 
-### § 2 Personendaten <a id="art-2"></a>
+## § 2 Personendaten <a id="art-2"></a>
 
-<sup>1</sup> Alle Personendaten nach Artikel 51 Absatz 1 GBV, die in den Anmeldungsbelegen enthalten sind, dürfen elektronisch gespeichert werden.[^art_2-1]
+<sup>1</sup> Alle Personendaten nach Artikel 51 Absatz 1 GBV, die in den Anmeldungsbelegen enthalten sind, dürfen elektronisch gespeichert werden.
 
-<sup>2</sup> Weitere Personendaten können elektronisch erfasst werden, wenn sie für die Identifikation und die Erfüllung der Aufgaben des Grundbuchamtes notwendig sind. 2
+<sup>2</sup> Weitere Personendaten können elektronisch erfasst werden, wenn sie für die Identifikation und die Erfüllung der Aufgaben des Grundbuchamtes notwendig sind.
 
-[^art_2-1]: Fassung gemäss Änderung vom 18. Juni 2012, in Kraft seit dem 1. Dezember 2012 (G 2012 241).
+## § 3 Personenregister <a id="art-3"></a>
 
-### § 3 <a id="art-3"></a>
+<sup>1</sup> In einem Hilfsregister dürfen auch dinglich oder real obligatorisch berechtigte oder am Eintragungsverfahren beteiligte Personen geführt werden.
 
-Personenregister In einem Hilfsregister dürfen auch dinglich oder real obligatorisch berechtigte oder am Eintragungsverfahren beteiligte Personen geführt werden.
+## § 4 Aufnahme von Grundstücken <a id="art-4"></a>
 
-### § 4[^art_4-1] <a id="art-4"></a>
+<sup>1</sup> Das Kantonsgericht[^art_4-1] erlässt eine Weisung darüber, ob Miteigentumsanteile an Grundstücken von Ehegatten oder eingetragenen Partnern sowie an Autoabstellplätzen und dergleichen als Grundstücke im informatisierten Grundbuch aufzunehmen sind.
 
-Aufnahme von Grundstücken Das Kantonsgericht[^art_4-2] erlässt eine Weisung darüber, ob Miteigentumsanteile an Grundstücken von Ehegatten oder eingetragenen Partnern sowie an Autoabstellplätzen und dergleichen als Grundstücke im informatisierten Grundbuch aufzunehmen sind.
+[^art_4-1]: Gemäss Änderung vom 26. März 2013, in Kraft seit dem 1. Juni 2013 (G 2013 127), wurde in den §§ 4, 6, 6a, 7 und 8 die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
 
-[^art_4-1]: Fassung gemäss Änderung vom 9. Juni 2009, in Kraft seit dem 11. Oktober 2009 (G 2009 281).
-[^art_4-2]: Gemäss Änderung vom 26. März 2013, in Kraft seit dem 1. Juni 2013 (G 2013 127), wurde in den §§ 4, 6, 6a, 7 und 8 die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt. 
-
-### § 5 Datenbezug <a id="art-5"></a>
+## § 5 Datenbezug <a id="art-5"></a>
 
 <sup>1</sup> Die Grundbuchämter können auf dem Weg der elektronischen Übermittlung Daten von andern Informationssystemen beziehen.
 
 <sup>2</sup> Der Datenbezug darf nur in dem von der Grundbuchverordnung vorgesehenen Rahmen und unter Berücksichtigung der Bestimmungen der Datenschutzgesetzgebung erfolgen.
 
-### § 6[^art_6-1] Datenzugriff <a id="art-6"></a>
+## § 6 Datenzugriff <a id="art-6"></a>
 
-<sup>1</sup> Das Kantonsgericht entscheidet über den Zugriff auf Daten des informatisierten Grundbuchs aufgrund eines von der Leitung Gruppe Grundbuch geprüften schriftlichen und begründeten Gesuchs.[^art_6-2]
+<sup>1</sup> Das Kantonsgericht entscheidet über den Zugriff auf Daten des informatisierten Grundbuchs aufgrund eines von der Leitung Gruppe Grundbuch geprüften schriftlichen und begründeten Gesuchs.
 
 <sup>2</sup> Der Datenzugriff erfolgt in dem von der Grundbuchverordnung vorgesehenen Rahmen.
 
-[^art_6-1]: Fassung gemäss Änderung vom 19. Mai 2005, in Kraft seit dem 1. Juli 2005 (G 2005 122).
-[^art_6-2]: Fassung gemäss Änderung vom 18. Juni 2012, in Kraft seit dem 1. Dezember 2012 (G 2012 241).
+## § 6a Veröffentlichung der Grundbuchdaten im Internet <a id="art-6a"></a>
 
-### § 6a[^art_6a-1] <a id="art-6a"></a>
+<sup>1</sup> Das Kantonsgericht entscheidet über die Veröffentlichung von Grundbuchdaten im Internet in dem von der Grundbuchverordnung vorgesehenen Rahmen.
 
-Veröffentlichung der Grundbuchdaten im Internet Das Kantonsgericht entscheidet über die Veröffentlichung von Grundbuchdaten im Internet in dem von der Grundbuchverordnung vorgesehenen Rahmen.
+## § 7 Datenschutz und Datensicherheit <a id="art-7"></a>
 
-[^art_6a-1]: Eingefügt durch Änderung vom 9. Juni 2009, in Kraft seit dem 11. Oktober 2009 (G 2009 281).
+<sup>1</sup> Für Datenschutz und Datensicherheit sind die vom Kantonsgericht unter Berücksichtigung der Grundbuchverordnung genehmigten Konzepte massgebend.
 
-### § 7 Datenschutz und Datensicherheit <a id="art-7"></a>
+<sup>2</sup> Im Übrigen gelten die Bestimmungen der Datenschutzgesetzgebung, wenn es sich um Personendaten handelt, die nicht der Identifikation einer Person dienen (Art. 90 Abs. 1 GBV), und der Datenbezüger oder die Datenbezügerin kein berechtigtes Interesse nach Artikel 970 Absatz 2 ZGB[^art_7-1] nachweist.
 
-<sup>1</sup> Für Datenschutz und Datensicherheit sind die vom Kantonsgericht unter Berücksichtigung der Grundbuchverordnung genehmigten Konzepte massgebend.[^art_7-1]
+[^art_7-1]: SR [210](https://db.clex.ch/link/Bund/210/de)
 
-<sup>2</sup> Im Übrigen gelten die Bestimmungen der Datenschutzgesetzgebung, wenn es sich um Personendaten handelt, die nicht der Identifikation einer Person dienen (Art. 90 Abs. 1 3
+## § 8 Systemänderungen <a id="art-8"></a>
 
-GBV), und der Datenbezüger oder die Datenbezügerin kein berechtigtes Interesse nach Artikel 970 Absatz 2 ZGB[^art_7-2] nachweist.[^art_7-3]
+<sup>1</sup> Beabsichtigte wesentliche Änderungen des IT-Grundbuch-Systems sind vom Kantonsgericht dem Eidgenössischen Amt für Grundbuch- und Bodenrecht zu melden.
 
-[^art_7-1]: Fassung gemäss Änderung vom 9. Juni 2009, in Kraft seit dem 11. Oktober 2009 (G 2009 281).
-[^art_7-2]: SR 210
-[^art_7-3]: Fassung gemäss Änderung vom 18. Juni 2012, in Kraft seit dem 1. Dezember 2012 (G 2012 241).
+## § 9 Inkrafttreten <a id="art-9"></a>
 
-### § 8[^art_8-1] <a id="art-8"></a>
-
-Systemänderungen Beabsichtigte wesentliche Änderungen des IT-Grundbuch-Systems sind vom Kantonsgericht dem Eidgenössischen Amt für Grundbuch- und Bodenrecht zu melden.
-
-[^art_8-1]: Fassung gemäss Änderung vom 9. Juni 2009, in Kraft seit dem 11. Oktober 2009 (G 2009 281).
-
-### § 9 <a id="art-9"></a>
-
-Inkrafttreten Diese Verordnung tritt nach der Genehmigung durch den Bund[^art_9-1] mit der Veröffentlichung in Kraft.
-
-Luzern, 13. Dezember 1996
-
-Im Namen des Obergerichts Der Präsident: Wey Der Gerichtsschreiber: Meier
+<sup>1</sup> Diese Verordnung tritt nach der Genehmigung durch den Bund[^art_9-1] mit der Veröffentlichung in Kraft.
 
 [^art_9-1]: Vom Bund genehmigt am 27. Januar 1997.
 
-\* G 1997 33. Fassung des Titels gemäss Änderung vom 9. Juni 2009, in Kraft seit dem
+G 1997 33
+
+## Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 13.12.1996 | 16.02.1997 | Erlass | Erstfassung | G 1997 33 |
+| 19.05.2005 | 01.07.2005 | § 6 | geändert | G 2005 122 |
+| 09.06.2009 | 11.10.2009 | Erlasstitel | geändert | G 2009 281 |
+| 09.06.2009 | 11.10.2009 | § 1 | geändert | G 2009 281 |
+| 09.06.2009 | 11.10.2009 | § 4 | geändert | G 2009 281 |
+| 09.06.2009 | 11.10.2009 | § 6a | eingefügt | G 2009 281 |
+| 09.06.2009 | 11.10.2009 | § 7 Abs. 1 | geändert | G 2009 281 |
+| 09.06.2009 | 11.10.2009 | § 8 | geändert | G 2009 281 |
+| 18.06.2012 | 01.12.2012 | § 2 Abs. 1 | geändert | G 2012 241 |
+| 18.06.2012 | 01.12.2012 | § 6 Abs. 1 | geändert | G 2012 241 |
+| 18.06.2012 | 01.12.2012 | § 7 Abs. 2 | geändert | G 2012 241 |
+| 18.05.2015 | 01.06.2015 | Ingress | geändert | G 2015 173 |
