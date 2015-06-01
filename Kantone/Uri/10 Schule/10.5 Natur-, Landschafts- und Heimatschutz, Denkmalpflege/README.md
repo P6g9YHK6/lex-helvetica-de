@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [10.5115](10.5115%20Reglement%20%C3%BCber%20den%20Schutz%20des%20Gebiets%20Wilerschachen%20%28%C2%ABPolenschachen%C2%BB%29%20in%20der%20Gemeinde%20Erstfeld.md) | Reglement über den Schutz des Gebiets Wilerschachen («Polenschachen») in der Gemeinde Erstfeld |  | 2011-08-01 | 2011-08-01 |
 | [10.5116](10.5116%20Reglement%20%C3%BCber%20den%20Schutz%20renaturierter%20B%C3%A4che%20in%20der%20unteren%20Urner%20Reussebene.md) | Reglement über den Schutz renaturierter Bäche in der unteren Urner Reussebene |  | 2012-01-01 | 2012-01-01 |
 | [10.5117](10.5117%20Reglement%20%C3%BCber%20das%20Naturschutzgebiet%20B%C3%A4z%20in%20Andermatt.md) | Reglement über das Naturschutzgebiet Bäz in Andermatt |  | 2012-01-01 | 2012-01-01 |
+| [10.5119](10.5119%20Reglement%20%C3%BCber%20den%20Schutz%20der%20Gew%C3%A4sser%20im%20Urserntal.md) | Reglement über den Schutz der Gewässer im Urserntal |  | 2015-06-02 | 2015-06-02 |
 | [10.5120](10.5120%20Reservat%20f%C3%BCr%20alpine%20Flora%20im%20Gebiet%20Waldnacht-Surenen.md) | Reservat für alpine Flora im Gebiet Waldnacht-Surenen |  | 1968-05-30 | 1968-05-30 |
 | [10.5121](10.5121%20Vollzugsbestimmungen%20betreffend%20Pflanzenschutz%20und%20Alpenblumenverkauf.md) | Vollzugsbestimmungen betreffend Pflanzenschutz und Alpenblumenverkauf |  | 1971-05-10 | 2009-07-01 |
 | [10.5131](10.5131%20Reglement%20%C3%BCber%20den%20Schutz%20wildwachsender%20Pilze.md) | Reglement über den Schutz wildwachsender Pilze |  | 1995-04-01 | 2007-05-01 |
