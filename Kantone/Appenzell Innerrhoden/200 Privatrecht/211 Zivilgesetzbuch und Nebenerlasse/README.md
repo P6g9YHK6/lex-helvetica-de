@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -25,7 +25,6 @@
 | [211.620](211.620%20Verordnung%20%C3%BCber%20das%20Grundbuch%20%28VGB%29.md) | Verordnung über das Grundbuch | VGB | 2005-10-31 | 2014-12-01 |
 | [211.640](211.640%20Verordnung%20%C3%BCber%20das%20Alpregister%20im%20Grundbuch.md) | Verordnung über das Alpregister im Grundbuch |  | 2004-11-22 | 2014-12-01 |
 | [211.701](211.701%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Stiftungsaufsicht%20%28StKB%20Stiftungsaufsicht%29.md) | Standeskommissionsbeschluss über die Stiftungsaufsicht | StKB Stiftungsaufsicht | 2003-07-01 | 2014-09-16 |
-| [211.901](211.901%20%C3%9Cbereinkommen%20zwischen%20den%20Regierungen%20der%20Kantone%20Appenzell%20A.%20Rh.%20und%20Appenzell%20I.%20Rh.%20betreffend%E2%80%A6.md) | Übereinkommen zwischen den Regierungen der Kantone Appenzell A. Rh. und Appenzell I. Rh. betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen |  | 1941-03-24 | 1941-03-24 |
 | [211.910](211.910%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Ostschweizer%20BVG-%20und%20Stiftungsaufsicht%20%28IVBSA%29.md) | Interkantonale Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht | IVBSA | 2007-02-26 | 2007-02-26 |
 | [211.911](211.911%20Grossratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Ostschweizer%20BVG%E2%80%A6.md) | Grossratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht |  | 2007-02-26 | 2014-12-01 |
 | [211.912](211.912%20Geb%C3%BChrentarif%20der%20Ostschweizer%20BVG-%20und%20Stiftungsaufsicht.md) | Gebührentarif der Ostschweizer BVG- und Stiftungsaufsicht |  | 2011-01-01 | 2011-01-01 |
