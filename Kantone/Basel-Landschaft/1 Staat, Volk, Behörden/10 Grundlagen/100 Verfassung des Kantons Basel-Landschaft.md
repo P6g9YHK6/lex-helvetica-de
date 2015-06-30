@@ -3,7 +3,7 @@ canton: "BL"
 nr: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 link: "https://bl.clex.ch/app/de/texts_of_law/100"
-version_date: "2015-01-01"
+version_date: "2015-07-01"
 type: "Verfassung"
 adopted: "1984-05-17"
 in_force_since: "2005-06-06"
@@ -12,11 +12,15 @@ source_format: "lexwork"
 
 # Verfassung des Kantons Basel-Landschaft
 
-Vom 17.05.1984 (Stand 01.01.2015)
+Vom 17.05.1984 (Stand 01.07.2015)
 
-Das Baselbieter Volk, eingedenk seiner Verantwortung vor Gott für Mensch, Gemeinschaft und Umwelt, im Willen, Freiheit und Recht im Rahmen seiner demokratischen Tradition und Ordnung zu schützen, gewiss, dass die Stärke des Volkes sich misst am Wohle der Schwachen, in der Absicht, die Entfaltung des Menschen als Individuum und als Glied der Gemeinschaft zu erleichtern, entschlossen, den Kanton als souveränen Stand in der Eidgenossenschaft zu festigen und ihn in seiner Vielfalt zu erhalten, gibt sich folgende Verfassung:[^preamble-1]
+Das Baselbieter Volk,
 
-[^preamble-1]: In der Volksabstimmung vom 4. November 1984 angenommen; mit Bundesbeschluss vom 11. Juni 1986 gewährleistet, § 115 Absatz 2 Satz 2 jedoch unter Vorbehalt von Artikel 24<sup>quinquies</sup> der Bundesverfassung und der darauf beruhenden Bundesgesetzgebung (BBI 1986 II 681); in Kraft seit 1. Januar 1987.
+eingedenk seiner Verantwortung vor Gott für Mensch, Gemeinschaft und Umwelt, im Willen, Freiheit und Recht im Rahmen seiner demokratischen Tradition und Ordnung zu schützen, gewiss, dass die Stärke des Volkes sich misst am Wohle der Schwachen, in der Absicht, die Entfaltung des Menschen als Individuum und als Glied der Gemeinschaft zu erleichtern, entschlossen, den Kanton als souveränen Stand in der Eidgenossenschaft zu festigen und ihn in seiner Vielfalt zu erhalten,
+
+gibt sich folgende Verfassung:[^preamble-1]
+
+[^preamble-1]: In der Volksabstimmung vom 4. November 1984 angenommen; mit Bundesbeschluss vom 11. Juni 1986 gewährleistet, § 115 Absatz 2 Satz 2 jedoch unter Vorbehalt von Artikel 24<sup>quinquies</sup> der [Bundesverfassung vom 29. Mai 1874](https://www.admin.ch/opc/de/classified-compilation/18740006/199902070000/101.pdf) (Art. 90 der [Bundesverfassung vom 18. April 1999](https://www.admin.ch/opc/de/classified-compilation/19995395/index.html#a90)) und der darauf beruhenden Bundesgesetzgebung (BBI 1986 II 681); in Kraft seit 1. Januar 1987.
 
 ## 1 Allgemeine Bestimmungen
 
@@ -194,7 +198,7 @@ Das Baselbieter Volk, eingedenk seiner Verantwortung vor Gott für Mensch, Gemei
 
 <sup>1</sup> Das Stimmrecht ist gewährleistet.
 
-<sup>2</sup> Stimmberechtigt ist, wer das Schweizerbürgerrecht besitzt, das 18. Altersjahr zurückgelegt hat, im Kanton Basel-Landschaftpolitischen Wohnsitz hat und nicht wegen Geisteskrankheit oder Geistesschwäche entmündigt ist.
+<sup>2</sup> Stimmberechtigt ist, wer das Schweizerbürgerrecht besitzt, das 18. Altersjahr zurückgelegt hat, im Kanton Basel-Landschaft politischen Wohnsitz hat und nicht wegen Geisteskrankheit oder Geistesschwäche entmündigt ist.
 
 <sup>3</sup> Das Stimmrecht der Auslandschweizer und die Stimmberechtigung in den Bürgergemeinden werden durch das Gesetz geregelt.
 
@@ -620,7 +624,7 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 #### § 68 Konstituierung <a id="art-68"></a>
 
-<sup>1</sup> Der Landrat wählt aus seiner Mitte den Präsidenten und den Vizepräsidenten für ein Jahr.
+<sup>1</sup> Der Landrat wählt aus seiner Mitte das Präsidium und 2 Vizepräsidien für ein Jahr.
 
 #### § 69 Kommissionen und Fraktionen <a id="art-69"></a>
 
@@ -914,7 +918,7 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 <sup>1</sup> Kanton und Gemeinden fördern das künstlerische und wissenschaftliche Schaffen sowie kulturelle Bestrebungen und Tätigkeiten.
 
-<sup>2</sup> Sie bemühen sich, Erkenntnisse und Leistungen.aus Kunst und Wissenschaft allen zugänglich zu machen.
+<sup>2</sup> Sie bemühen sich, Erkenntnisse und Leistungen aus Kunst und Wissenschaft allen zugänglich zu machen.
 
 <sup>3</sup> Sie können Einrichtungen der Kulturpflege unterhalten und Bestrebungen zur Gestaltung der Freizeit unterstützen.
 
@@ -1040,7 +1044,7 @@ medizinischen Lehre und ordnet die Ausübung der Heilberufe.
 
 <sup>3</sup> Kanton und Gemeinden können sich an Anlagen der Energieversorgung beteiligen und nötigenfalls solche Anlagen selbst erstellen und betreiben.
 
-[^art_115-1]: Satz 2 unter dem Vorbehalt von Art. 24<sup>quinquies</sup> der BV und der darauf beruhenden BG gewährleistet (BBI 1986 II 681).
+[^art_115-1]: Satz 2 unter dem Vorbehalt von Art. 24<sup>quinquies</sup> der [BV vom 29. Mai 1874](https://www.admin.ch/opc/de/classified-compilation/18740006/199902070000/101.pdf) (Art. 90 der [BV vom 18. April 1999](https://www.admin.ch/opc/de/classified-compilation/19995395/index.html#a90)) und der darauf beruhenden BG gewährleistet (BBI 1986 II 681).
 
 ### 6.7 Raumordnung und Verkehr
 
@@ -1319,7 +1323,7 @@ medizinischen Lehre und ordnet die Ausübung der Heilberufe.
 <sup>1</sup> Diese Verfassung tritt nach der Annahme durch das Volk[^art_146-1] und der Gewährleistung durch die Bundesversammlung[^art_146-2] am darauffolgenden 1. Januar in Kraft[^art_146-3].
 
 [^art_146-1]: In der Volksabstimmung vom 4. November 1984 angenommen.
-[^art_146-2]: Mit Bundesbeschluss vom 11. Juni 1986 gewährleistet, § 115 Absatz 2 Satz 2 jedoch unter dem Vorbehalt von Artikel 24<sup>quinquies</sup> der Bundesverfassung und der darauf beruhenden Bundesgesetzgebung (BBI 1986 II 681).
+[^art_146-2]: Mit Bundesbeschluss vom 11. Juni 1986 gewährleistet, § 115 Absatz 2 Satz 2 jedoch unter dem Vorbehalt von Artikel 24<sup>quinquies</sup> der [Bundesverfassung vom 29. Mai 1874](https://www.admin.ch/opc/de/classified-compilation/18740006/199902070000/101.pdf) (Art. 90 der [Bundesverfassung vom 18. April 1999](https://www.admin.ch/opc/de/classified-compilation/19995395/index.html#a90)) und der darauf beruhenden Bundesgesetzgebung (BBI 1986 II 681).
 [^art_146-3]: In Kraft seit 1. Januar 1987.
 
 ### § 147 Aufhebung bisherigen Rechts <a id="art-147"></a>
@@ -1390,7 +1394,7 @@ Fundstelle: GS 29.276
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/621)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2184)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1460,3 +1464,5 @@ Fundstelle: GS 29.276
 | 09.02.2014 | 01.03.2014 | § 106a Abs. 5 | eingefügt | GS 2014.023 |
 | 13.02.2014 | 01.01.2015 | § 118 Abs. 3 | eingefügt | GS 2014.059 |
 | 13.02.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.059 |
+| 10.04.2014 | 01.07.2015 | § 68 Abs. 1 | geändert | GS 2014.098 |
+| 10.04.2014 | 01.07.2015 | Anhang 1 | Inhalt geändert | GS 2014.098 |
