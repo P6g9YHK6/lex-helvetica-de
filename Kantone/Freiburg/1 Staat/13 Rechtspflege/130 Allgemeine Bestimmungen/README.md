@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [130.1](130.1%20Justizgesetz%20%28JG%29.md) | Justizgesetz | JG | 2007-01-01 | 2014-01-01 ([FR 2013_080](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3777/pdf_file)) |
+| [130.1](130.1%20Justizgesetz%20%28JG%29.md) | Justizgesetz | JG | 2007-01-01 | 2015-07-01 ([FR 2014_103](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4101/pdf_file)) |
 | [130.11](130.11%20Justizreglement%20%28JR%29.md) | Justizreglement | JR | 2008-01-01 | 2013-01-01 ([FR 2012_129](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3603/pdf_file)) |
 | [130.21](130.21%20Reglement%20des%20Justizrats%20%28JRR%29.md) | Reglement des Justizrats | JRR | 2008-01-01 | 2011-01-01 ([FR 2011_035](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/71/pdf_file)) |
 | [130.41](130.41%20Verordnung%20des%20Justizrates%20betreffend%20die%20Ver%C3%B6ffentlichung%20der%20internen%20Reglemente%E2%80%A6.md) | Verordnung des Justizrates betreffend die Veröffentlichung der internen Reglemente der Gerichtsbehörden |  | 2012-10-01 | 2012-10-01 ([FR 2013_031](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3677/pdf_file)) |
