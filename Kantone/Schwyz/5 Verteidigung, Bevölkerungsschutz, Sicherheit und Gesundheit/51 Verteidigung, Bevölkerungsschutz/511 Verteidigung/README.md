@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [511.310](511.310%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Wehrpflichtersatz.md) | Einführungsgesetz zum Bundesgesetz über den Wehrpflichtersatz |  | 2000-07-01 | 2014-01-01 |
+| [511.311](511.311%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Wehrpflichtersatzabgabe%20%28VVzWPEG%29.md) | Vollzugsverordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe | VVzWPEG | 2015-07-01 | 2015-07-01 |
