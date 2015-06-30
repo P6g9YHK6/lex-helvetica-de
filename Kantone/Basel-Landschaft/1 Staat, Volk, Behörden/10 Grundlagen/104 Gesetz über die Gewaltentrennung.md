@@ -3,7 +3,7 @@ canton: "BL"
 nr: "104"
 title: "Gesetz über die Gewaltentrennung"
 link: "https://bl.clex.ch/app/de/texts_of_law/104"
-version_date: "2015-01-01"
+version_date: "2015-07-01"
 type: "Gesetz"
 adopted: "1999-06-23"
 in_force_since: "2003-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Gesetz über die Gewaltentrennung
 
-Vom 23.06.1999 (Stand 01.01.2015)
+Vom 23.06.1999 (Stand 01.07.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -20,7 +20,7 @@ gestützt auf § 51 Absatz 3 der Kantonsverfassung[^preamble-1],
 
 beschliesst:[^preamble-2]
 
-[^preamble-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de)
+[^preamble-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de/art51)
 [^preamble-2]: In der Volksabstimmung vom 26. September 1999 angenommen.
 
 ## § 1 Erstinstanzliche Gerichte <a id="art-1"></a>
@@ -37,7 +37,7 @@ beschliesst:[^preamble-2]
 
 - a. dem direkten Weisungsrecht des Direktionsvorstehers oder der Direktionsvorsteherin unterstehen;
 - b. regelmässig an Vorlagen des Regierungsrates an den Landrat mitarbeiten;
-- c. den Parlamentsdiensten des Landrates (Landeskanzlei, Finanzkontrolle, Rechtsdienst des Regierungsrates) angehören.
+- c. den Parlamentsdiensten des Landrats (Landeskanzlei, Finanzkontrolle, Rechtsdienst von Regierungsrat und Landrat) angehören.
 
 <sup>2</sup> Insbesondere können dem Landrat nicht angehören:
 
@@ -68,7 +68,7 @@ Fundstelle: GS 33.0823
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/720)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2950)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -77,3 +77,4 @@ Fundstelle: GS 33.0823
 | 23.06.1999 | 01.07.2003 | Erlass | Erstfassung | GS 33.0823 |
 | 16.05.2013 | 01.01.2015 | § 2 Abs. 1 | geändert | GS 38.0273 |
 | 16.05.2013 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 38.0273 |
+| 10.04.2014 | 01.07.2015 | § 3 Abs. 1, Bst. c. | geändert | GS 2014.099 |
