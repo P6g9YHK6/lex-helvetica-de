@@ -4,7 +4,7 @@ nr: "140"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 short: "Verwaltungsorganisationsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/140"
-version_date: "2015-01-01"
+version_date: "2015-07-01"
 type: "Gesetz"
 adopted: "2017-09-28"
 in_force_since: "2002-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Verwaltungsorganisationsgesetz)
 
-Vom 06.06.1983 (Stand 01.01.2015)
+Vom 06.06.1983 (Stand 01.07.2015)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -192,7 +192,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>2</sup> Der Zeitpunkt des Inkrafttretens soll in der Regel nicht früher als 8 Tage nach der Veröffentlichung angesetzt werden.
 
-## 2 Die Landeskanzlei und weitere Stabsstellen des Regierungsrates
+## 2 Landeskanzlei, der Rechtsdienst von Regierungsrat und Landrat und weitere Stabstellen des Regierungsrates
 
 ### 2.1 Die Landeskanzlei
 
@@ -202,7 +202,15 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 #### § 27 Leitung <a id="art-27"></a>
 
-<sup>1</sup> Die Landeskanzlei wird vom Landschreiber geleitet. Sein Stellvertreter ist der 2. Landschreiber.
+<sup>1</sup> Die Landeskanzlei wird vom Landschreiber bzw. von der Landschreiberin geleitet. Sein Stellvertreter bzw. seine Stellvertreterin ist der 2. Landschreiber bzw. die 2. Landschreiberin.
+
+### 2.1<sup>bis</sup> Rechtsdienst von Regierungsrat und Landrat
+
+#### § 27a Aufgaben <a id="art-27a"></a>
+
+<sup>1</sup> Der Rechtsdienst von Regierungsrat und Landrat ist die Stabstelle des Regierungsrates und des Landrats in rechtlichen Belangen.
+
+<sup>2</sup> Regierungsrat und Landrat legen für ihre Bereiche die Aufgaben fest.
 
 ### 2.2 Weitere Stabsstellen des Regierungsrates
 
@@ -321,6 +329,15 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 #### § 47 … <a id="art-47"></a>
 
+## 4<sup>bis</sup> Beteiligungen
+
+### § 47a Beteiligungen <a id="art-47a"></a>
+
+<sup>1</sup> Der Regierungsrat legt die Eigentümerziele für folgende Beteiligungen fest:
+
+- a. Öffentlich-rechtliche Körperschaften und Anstalten;
+- b. privatrechtliche Institutionen, sofern sie vom Kanton kapital- und stimmenmässig beherrscht werden oder für den Kanton von grosser strategischer Bedeutung sind.
+
 ## 5 Schlussbestimmungen
 
 ### § 48 Verordnungskompetenz <a id="art-48"></a>
@@ -413,7 +430,7 @@ Fundstelle: GS 28.436
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/810)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/812)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -444,3 +461,10 @@ Fundstelle: GS 28.436
 | 13.02.2014 | 01.01.2015 | § 35 | Titel geändert | GS 2014.067 |
 | 13.02.2014 | 01.01.2015 | § 35 Abs. 1 | geändert | GS 2014.067 |
 | 13.02.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.067 |
+| 10.04.2014 | 01.07.2015 | Titel 2 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 27 Abs. 1 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | Titel 2.1<sup>bis</sup> | eingefügt | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 27a | eingefügt | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | Titel 4<sup>bis</sup> | eingefügt | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 47a | eingefügt | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | Anhang 1 | Inhalt geändert | GS 2014.099 |
