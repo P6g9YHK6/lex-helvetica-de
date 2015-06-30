@@ -3,59 +3,60 @@ canton: "GL"
 nr: "VI C/4/7"
 title: "Verordnung über die Gebühren der Arbeitsmarktbehörde"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-C.4.7"
-version_date: "2014-09-01"
+version_date: "2015-07-01"
 type: "Verordnung"
 adopted: "2011-10-18"
 in_force_since: "2003-04-01"
 source_format: "lexwork"
 ---
 
-# Verordnung über die Gebühren für Verfügungen des kantonalen Arbeitsamtes
+# Verordnung über die Gebühren der Arbeitsmarktbehörde
 
-Vom 18.10.2011 (Stand 01.09.2014)
+Vom 18.10.2011 (Stand 01.07.2015)
 
 der Regierungsrat,
 
-gestützt auf Artikel 99 Absatz 1 Buchstabe b der Kantonsverfassung[^preamble-1],
+gestützt auf Artikel 9 der eidgenössischen Gebührenverordnung (GebV-AuG) und Artikel 99 Absatz 1 Buchstabe b der Kantonsverfassung[^preamble-1],
 
 verordnet:
 
 [^preamble-1]: GS [I A/1/1](https://gesetze.gl.ch/data/I-A.1.1/de)
 
-## Art. 1 <a id="art-1"></a>
+## Art. 1 Gegenstand und Geltungsbereich <a id="art-1"></a>
 
-<sup>1</sup> Für Verfügungen, welche vom kantonalen Arbeitsamt aufgrund: des Bundesgesetzes vom 21. Juni 1999 über Ausländerinnen und Ausländer (AuG), des Freizügigkeitsabkommens vom 21. Juni 1999 (FZA), des Protokolls vom 26. Oktober 2004 über die Personenfreizügigkeit, des Protokolls vom 27. Mai 2008 der Freizügigkeit über die Republiken Bulgarien und Rumänien, der Verordnung vom 22. Mai 2002 über die Einführung des freien Personenverkehrs (VEP), des Asylgesetzes vom 26. Juni 1998, sowie der Verordnung vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE), ergehen, sind gemäss Artikel 9 der eidgenössischen Verordnung vom 24. Oktober 2007 über die Gebühren zum Bundesgesetz über die Ausländerinnen und Ausländer (GebV-AuG) folgende Gebühren festzulegen:
+<sup>1</sup> Für Verfügungen der Arbeitsmarktbehörde aufgrund der ausländerrechtlichen Bestimmungen, insbesondere für die arbeitsmarktlichen Vorentscheide, werden Gebühren erhoben.
 
-- a. arbeitsmarktlicher Vorentscheid gemäss (Art. 19a und 20a]] VZAE) · Fr. 95.–
-- b. Bewilligung gemäss (Art. 52 f. VZAE) · Fr. 95.–
-- c. arbeitsmarktlicher Vorentscheid gemäss (Art. 83 Abs. 1 Bst. a VZAE) · je Fr. 40.–
-- d. arbeitsmarktlicher Vorentscheid gemäss (Art. 83 Abs. 2 VZAE) · Fr. 40.–
-- e. Anordnung einer Sanktion (Art. 122 AuG) · Fr. 100.–
+## Art. 1a Gebühren <a id="art-1a"></a>
+
+<sup>1</sup>
+
+- a. Erstmaliger arbeitsmarktlicher Vorentscheid gemäss Artikel 40 Absatz 2 des eidgenössischen Ausländergesetzes (AuG) in Verbindung mit Artikel 83 Absatz 1 der eidgenössischen Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE): · Fr. 95.–
+- b. Arbeitsmarktlicher Vorentscheid zur Bewilligungsverlängerung oder -erneuerung, insbesondere gemäss Artikel 19, 19a, 20, 20a und 53 in Verbindung mit Artikel 83 Absatz 2 VZAE: · Fr. 95.–
+- c. Arbeitsmarktlicher Vorentscheid zur Verlängerung einer Bewilligung um sechs Monate gemäss Artikel 52 VZAE (Asylsuchende mit Bewilligung N) in Verbindung mit Artikel 83 Absatz 2 VZAE: · Fr. 50.–
+- d. Verfügung einer administrativen Sanktion gemäss Artikel 122 Absätze 1 und 2 AuG: · Fr. 95.–
 
 ## Art. 2–3 … <a id="art-2"></a>
 
 ## Art. 4 <a id="art-4"></a>
 
-<sup>1</sup> Die Gebühren sind vom gesuchstellenden Arbeitgeber zu tragen.
-
 ## Art. 5 <a id="art-5"></a>
-
-<sup>1</sup> In Härtefällen können die Gebühren herabgesetzt oder erlassen werden.
 
 ## Art. 6 <a id="art-6"></a>
 
-<sup>1</sup> Für ablehnende Entscheide können Gebühren erhoben werden. Deren Höhe bemisst sich gemäss Artikel 4 der GebV-AuG.
-
 ## Art. 7 <a id="art-7"></a>
 
-<sup>1</sup> Für Verfügungen und Dienstleistungen, die mehr als zwölf Personen gemeinsam veranlassen, wird eine einheitliche Gruppengebühr erhoben. Sie beträgt höchstens die Summe von zwölf Einzelgebühren.
+## Art. 8 Andere Kosten <a id="art-8"></a>
 
-## Art. 8 <a id="art-8"></a>
+<sup>1</sup> Soweit die Erhebung von Gebühren nicht durch diese Verordnung geregelt ist, richtet sie sich nach der Kostenverordnung[^art_8-1].
 
-<sup>1</sup> Soweit die Erhebung von Gebühren nicht durch diese Verordnung geregelt ist, richtet sie sich nach der Verordnung über amtliche Kosten im Verwaltungsverfahren und in der Verwaltungsrechtspflege.
+[^art_8-1]: GS [III G/2](https://gesetze.gl.ch/data/III-G.2/de)
 
-## Art. 9 <a id="art-9"></a>
+## Art. 9 Inkrafttreten <a id="art-9"></a>
 
 <sup>1</sup> Diese Verordnung tritt am 1. November 2011 in Kraft. Sie ersetzt den Gebührentarif vom 17. September 1990 für Verfügungen des Kantonalen Arbeitsamtes.
+
+## Art. 10 Übergangsbestimmung <a id="art-10"></a>
+
+<sup>1</sup> Für Gesuche, die zum Zeitpunkt des Inkrafttretens hängig sind, gilt der alte Gebührentarif.
 
 SBE XII/3 188
