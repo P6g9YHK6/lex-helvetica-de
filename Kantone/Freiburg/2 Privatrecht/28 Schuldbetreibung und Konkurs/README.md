@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [28.1](28.1%20Ausf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs%20%28AGSchKG%29.md) | Ausführungsgesetz zur Bundesgesetzgebung über Schuldbetreibung und Konkurs | AGSchKG | 1892-01-01 | 2013-01-01 ([FR 2012_052](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3437/pdf_file)) |
+| [28.1](28.1%20Ausf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs%20%28AGSchKG%29.md) | Ausführungsgesetz zur Bundesgesetzgebung über Schuldbetreibung und Konkurs | AGSchKG | 1892-01-01 | 2015-07-01 ([FR 2015_016](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4157/pdf_file)) |
 | [28.17](28.17%20Beschluss%20betreffend%20die%20Personen%2C%20die%20bef%C3%A4higt%20sind%2C%20gegen%20die%20an%20den%20Staat%20gerichteten%E2%80%A6.md) | Beschluss betreffend die Personen, die befähigt sind, gegen die an den Staat gerichteten Zahlungsbefehle Rechtsvorschlag zu erheben, gemäss Artikel 65 des Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkurs |  | 1996-07-01 | 2011-01-01 |
 | [28.41](28.41%20Beschluss%20zur%20Bezeichnung%20des%20Stundungs-%20und%20Konkursgerichtes%2C%20sowie%20der%20Nachlassbeh%C3%B6rden%E2%80%A6.md) | Beschluss zur Bezeichnung des Stundungs- und Konkursgerichtes, sowie der Nachlassbehörden im Bankwesen |  | 1935-04-26 | 1935-04-26 |
 | [28.81](28.81%20Gegenseitiges%20Konkurs-Recht%20zwischen%20dem%20Grossherzogtum%20Baden%20und%20der%20schweizerischen%E2%80%A6.md) | Gegenseitiges Konkurs-Recht zwischen dem Grossherzogtum Baden und der schweizerischen Eidgenossenschaft |  | 1808-07-09 | 1808-07-09 |
