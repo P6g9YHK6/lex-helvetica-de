@@ -4,7 +4,7 @@ nr: "400"
 title: "Raumplanungs- und Baugesetz"
 short: "RBG"
 link: "https://bl.clex.ch/app/de/texts_of_law/400"
-version_date: "2015-01-01"
+version_date: "2015-07-01"
 type: "Gesetz"
 adopted: "1998-01-08"
 in_force_since: "2006-09-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (RBG)
 
-Vom 08.01.1998 (Stand 01.01.2015)
+Vom 08.01.1998 (Stand 01.07.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -1103,6 +1103,16 @@ beschliesst:[^preamble-2]
 
 <sup>4</sup> Bewilligungsbehörde ist der Gemeinderat.
 
+#### § 105a Aushangdauer von Wahl- und Abstimmungsplakaten <a id="art-105a"></a>
+
+<sup>1</sup> Wahl- und Abstimmungsplakate für kantonale sowie eidgenössische Wahlen und Abstimmungen dürfen frühestens 6 Wochen vor dem Urnengang aufgestellt werden und müssen spätestens 1 Woche nach dem Urnengang vollständig entfernt sein.
+
+<sup>2</sup> Bei Widerhandlungen gegen Absatz 1 können die Wahl- und Abstimmungsplakate von der zuständigen Gemeindebehörde ohne vorherige Androhung der Ersatzvornahme unverzüglich auf Kosten der verantwortlichen Person oder Organisation entfernt werden.
+
+<sup>3</sup> Für kommunale Wahlen und Abstimmungen können die Gemeinden eigene Regelungen über die Aushangdauer von Wahl- und Abstimmungsplakaten erlassen.
+
+<sup>4</sup> Verzichten die Gemeinden auf den Erlass eigener Regelungen, gelten die Absätze 1 und 2 sinngemäss auch für kommunale Wahlen und Abstimmungen.
+
 ### 4.5 Ausstattung der Bauten und Anlagen
 
 #### § 106 Abstellplätze <a id="art-106"></a>
@@ -1595,8 +1605,8 @@ Fundstelle: GS 33.0289
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/705)
-- [Anhang 2: Skizzen IVHB-RBG](https://bl.clex.ch/api/annex_document_dictionaries/706)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/1110)
+- [Anhang 2: Skizzen IVHB-RBG](https://bl.clex.ch/api/annex_document_dictionaries/1111)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1643,3 +1653,5 @@ Fundstelle: GS 33.0289
 | 22.05.2014 | 01.01.2015 | § 139a | eingefügt | GS 2014.105 |
 | 22.05.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.105 |
 | 22.05.2014 | 01.01.2015 | Anhang 2 | eingefügt | GS 2014.105 |
+| 18.09.2014 | 01.07.2015 | § 105a | eingefügt | GS 2015.040 |
+| 18.09.2014 | 01.07.2015 | Anhang 1 | Inhalt geändert | GS 2015.040 |
