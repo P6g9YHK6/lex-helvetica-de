@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [180](180%20Gesetz%20%C3%BCber%20die%20Organisation%20und%20die%20Verwaltung%20der%20Gemeinden%20%28Gemeindegesetz%29.md) | Gesetz über die Organisation und die Verwaltung der Gemeinden | Gemeindegesetz | 2006-08-01 | 2015-01-01 ([BL 2014.045](https://bl.clex.ch/api/de/change_documents/file_dictionaries/49/pdf_file)) |
+| [180](180%20Gesetz%20%C3%BCber%20die%20Organisation%20und%20die%20Verwaltung%20der%20Gemeinden%20%28Gemeindegesetz%29.md) | Gesetz über die Organisation und die Verwaltung der Gemeinden | Gemeindegesetz | 2006-08-01 | 2015-07-01 ([BL 2015.038](https://bl.clex.ch/api/de/change_documents/file_dictionaries/181/pdf_file)) |
 | [180.10](180.10%20Verordnung%20%C3%BCber%20die%20Rechnungslegung%20der%20Einwohnergemeinden%20%28Gemeinderechnungsverordnung%29.md) | Verordnung über die Rechnungslegung der Einwohnergemeinden | Gemeinderechnungsverordnung | 2004-01-01 | 2015-01-01 ([BL 2014.049](https://bl.clex.ch/api/de/change_documents/file_dictionaries/53/pdf_file)) |
 | [180.12](180.12%20Regierungsratsbeschluss%20betreffend%20die%20Wappen%20der%20basellandschaftlichen%20Gemeinden.md) | Regierungsratsbeschluss betreffend die Wappen der basellandschaftlichen Gemeinden |  | 1952-11-06 | 1952-11-06 |
 | [180.13](180.13%20Verordnung%20%C3%BCber%20die%20Rechnungslegung%20der%20B%C3%BCrgergemeinden%E2%80%A6%20%28B%C3%BCrgergemeinderechnungsverordnung%29.md) | Verordnung über die Rechnungslegung der Bürgergemeinden und der Burgergemeinden | Bürgergemeinderechnungsverordnung | 2004-01-01 | 2014-01-01 |
