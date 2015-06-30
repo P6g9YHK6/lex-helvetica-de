@@ -1,48 +1,50 @@
 ---
 canton: "GL"
 nr: "VIII E/21/6"
-title: "Verordnung über die Erteilung von Betriebsbewilligungen für stationäre Einrichtungen"
+title: "Verordnung über die Erteilung von Betriebsbewilligungen für stationäre Einrichtungen und deren Haftung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.21.6"
-version_date: "2014-09-01"
+version_date: "2015-07-01"
 type: "Verordnung"
 adopted: "2002-05-07"
 in_force_since: "2002-05-07"
 source_format: "lexwork"
 ---
 
-# Verordnung über die Erteilung von Betriebsbewilligungen für stationäre Einrichtungen
+# Verordnung über die Erteilung von Betriebsbewilligungen für stationäre Einrichtungen und deren Haftung
 
-Vom 07.05.2002 (Stand 01.09.2014)
+Vom 07.05.2002 (Stand 01.07.2015)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 44 Absatz 2 des Gesetzes vom 7. Mai 1995 über die öffentliche Sozialhilfe (Sozialhilfegesetz; SHG)[^preamble-1] und die Bundesgesetzgebung über die Krankenversicherung, die Invalidenversicherung und die Aufnahme von Pflegekindern,
+gestützt auf Artikel 39d Absatz 2 und Artikel 44 Absatz 2 des Gesetzes über die öffentliche Sozialhilfe (Sozialhilfegesetz)[^preamble-1] und die Bundesgesetzgebung über die Krankenversicherung, die Invalidenversicherung und die Aufnahme von Pflegekindern,
 
 verordnet:
 
 [^preamble-1]: GS [VIII E/21/3](https://gesetze.gl.ch/data/VIII-E.21.3/de)
 
-## Art. 1 Geltungsbereich <a id="art-1"></a>
+## 1. Betriebsbewilligungen
 
-<sup>1</sup> Der Geltungsbereich dieser Verordnung richtet sich nach Artikel 44 Absatz 1 SHG.
+### Art. 1 Voraussetzungen <a id="art-1"></a>
+
+<sup>1</sup> …
 
 <sup>2</sup> Die Voraussetzungen für die Erteilung von Betriebsbewilligungen, namentlich für Behinderten-, Alters- und Pflege- sowie Kinderheime werden vom zuständigen Departement in Richtlinien festgelegt.
 
-## Art. 2 … <a id="art-2"></a>
+### Art. 2 … <a id="art-2"></a>
 
-## Art. 3 Zuständigkeit <a id="art-3"></a>
+### Art. 3 Zuständigkeit <a id="art-3"></a>
 
 <sup>1</sup> Das Departement für Volkswirtschaft und Inneres (Departement) erteilt und entzieht die Betriebsbewilligung und übt die Aufsicht aus.
 
 <sup>2</sup> Die Bewilligung kann mit Auflagen und Weisungen verbunden werden. Das Departement erlässt hierüber Richtlinien.
 
-<sup>3</sup> Es beauftragt die Hauptabteilung Soziales mit der Durchführung periodischer (in der Regel alle zwei bis drei Jahre) Aufsichtsbesuche (Inspektionen). Die Hauptabteilung Soziales berichtet dem Departement in schriftlicher Form über die durchgeführten Aufsichtsbesuche.
+<sup>3</sup> Es beauftragt die Hauptabteilung Soziales mit der Durchführung periodischer Aufsichtsbesuche. Diese erstattet dem Departement darüber schriftlich Bericht.
 
-## Art. 4 Rechenschaftsbericht <a id="art-4"></a>
+### Art. 4 Rechenschaftsbericht <a id="art-4"></a>
 
-<sup>1</sup> Die bewilligten Einrichtungen haben der Hauptabteilung Soziales jährlich innerhalb von fünf Monaten nach Ablauf des Geschäftsjahres den Jahresbericht mit revidierter Rechnung, die Personalliste und die Belegungsstatistik einzureichen.
+<sup>1</sup> Die Einrichtungen haben der Hauptabteilung Soziales jährlich innerhalb von fünf Monaten nach Ablauf des Geschäftsjahrs den Jahresbericht mit revidierter Rechnung, die Personalliste und die Belegungsstatistik einzureichen.
 
-## Art. 5 Gesuch um Erteilung einer Bewilligung <a id="art-5"></a>
+### Art. 5 Gesuch um Erteilung einer Bewilligung <a id="art-5"></a>
 
 <sup>1</sup> Gesuche sind rechtzeitig, mindestens drei Monate vor der geplanten Eröffnung, der zuständigen Stelle einzureichen.
 
@@ -63,7 +65,7 @@ verordnet:
 - m. Personalreglement,
 - n. Nachweis einer Ombudsstelle.
 
-## Art. 6 Betriebsbewilligung <a id="art-6"></a>
+### Art. 6 Betriebsbewilligung <a id="art-6"></a>
 
 <sup>1</sup> Die Einrichtung darf erst eröffnet werden, wenn die Bewilligung vorliegt. Die zuständige Behörde entscheidet innert zweier Monate.
 
@@ -71,17 +73,25 @@ verordnet:
 
 <sup>3</sup> Wechselt der verantwortliche Leiter / die verantwortliche Leiterin, so ist eine neue Bewilligung einzuholen.
 
-## Art. 7 Widerruf der Betriebsbewilligung <a id="art-7"></a>
+### Art. 7 Widerruf der Betriebsbewilligung <a id="art-7"></a>
 
 <sup>1</sup> Fallen die Voraussetzungen, unter denen die Bewilligung erteilt worden ist, weg oder werden Auflagen und Bedingungen nicht erfüllt, kann die Bewilligung widerrufen werden (Art. 45 Abs. 2 SHG).
 
-## Art. 8 … <a id="art-8"></a>
+## 2. Haftung
 
-## Art. 9 Übergangsbestimmungen <a id="art-9"></a>
+### Art. 8 … <a id="art-8"></a>
+
+### Art. 8a Haftungsbegehren gegen privatrechtliche Organisationen <a id="art-8a"></a>
+
+<sup>1</sup> Haftungsbegehren gegen Organisationen des Privatrechts, die mit stationärer Betagten- oder Behindertenhilfe beauftragt sind, werden beim Departement geltend gemacht. Dieses entscheidet durch Verfügung.
+
+<sup>2</sup> Den privatrechtlichen Organisationen steht das Beschwerderecht an das Verwaltungsgericht zu.
+
+### Art. 9 Übergangsbestimmungen <a id="art-9"></a>
 
 <sup>1</sup> Bereits in Kraft stehende Betriebsbewilligungen gelten bis zum nächsten Wechsel der Leitung als erteilt.
 
-## Art. 10 Inkrafttreten <a id="art-10"></a>
+### Art. 10 Inkrafttreten <a id="art-10"></a>
 
 <sup>1</sup> Diese Verordnung tritt sofort in Kraft.
 
@@ -109,3 +119,12 @@ SBE VIII/5 263
 | 22.04.2014 | 01.09.2014 | Art. 8 | aufgehoben | SBE 2014 26 |
 | 22.04.2014 | 01.09.2014 | Art. 9 Abs. 1 | geändert | SBE 2014 26 |
 | 22.04.2014 | 01.09.2014 | Art. 10 Abs. 1 | geändert | SBE 2014 26 |
+| 02.07.2015 | 01.07.2015 | Erlasstitel | geändert | SBE 2015 31 |
+| 02.07.2015 | 01.07.2015 | Ingress | geändert | SBE 2015 31 |
+| 02.07.2015 | 01.07.2015 | Titel 1. | eingefügt | SBE 2015 31 |
+| 02.07.2015 | 01.07.2015 | Art. 1 | Sachüberschrift geänd. | SBE 2015 31 |
+| 02.07.2015 | 01.07.2015 | Art. 1 Abs. 1 | aufgehoben | SBE 2015 31 |
+| 02.07.2015 | 01.07.2015 | Art. 3 Abs. 3 | geändert | SBE 2015 31 |
+| 02.07.2015 | 01.07.2015 | Art. 4 Abs. 1 | geändert | SBE 2015 31 |
+| 02.07.2015 | 01.07.2015 | Titel 2. | eingefügt | SBE 2015 31 |
+| 02.07.2015 | 01.07.2015 | Art. 8a | eingefügt | SBE 2015 31 |
