@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [210.100](210.100%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch%20und%20Partnerschaftsgesetz%20%28EG%20ZGB%29.md) | Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz | EG ZGB | 2003-09-01 | 2013-08-01 |
+| [210.100](210.100%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch%20und%20Partnerschaftsgesetz%20%28EG%20ZGB%29.md) | Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz | EG ZGB | 2003-09-01 | 2015-07-01 |
 | [210.114](210.114%20Reglement%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Mitglieder%20des%20Verwaltungsrats%E2%80%A6%20%28Entsch%C3%A4digungsreglement%20BVSA%29.md) | Reglement über die Entschädigung der Mitglieder des Verwaltungsrats der BVG- und Stiftungsaufsicht Aargau | Entschädigungsreglement BVSA | 2013-08-01 | 2013-08-01 |
 | [210.115](210.115%20Ausf%C3%BChrungsbestimmungen%20zur%20BVG-%20und%20Stiftungsaufsicht%20Aargau%20%28Ausf%C3%BChrungsbestimmungen%20BVSA%29.md) | Ausführungsbestimmungen zur BVG- und Stiftungsaufsicht Aargau | Ausführungsbestimmungen BVSA | 2013-08-01 | 2013-08-01 ([AG 2013/4-06](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/514/pdf_file)) |
 | [210.118](210.118%20Gesch%C3%A4ftsreglement%20der%20BVG-%20und%20Stiftungsaufsicht%20Aargau%20%28Gesch%C3%A4ftsreglement%20BVSA%29.md) | Geschäftsreglement der BVG- und Stiftungsaufsicht Aargau | Geschäftsreglement BVSA | 2011-11-21 | 2013-08-01 ([AG 2018/5-03](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1187/pdf_file)) |
