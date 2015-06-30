@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 108](https://img.shields.io/badge/Erlasse-108-A3261F)
+![Erlasse: 109](https://img.shields.io/badge/Erlasse-109-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [71](71%20Raumplanung%20und%20Bauwesen/) | Raumplanung und Bauwesen | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="71%20Raumplanung%20und%20Bauwesen/710%20Allgemeine%20Bestimmungen/">710</a> Allgemeine Bestimmungen (13)</details> |
+| [71](71%20Raumplanung%20und%20Bauwesen/) | Raumplanung und Bauwesen | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="71%20Raumplanung%20und%20Bauwesen/710%20Allgemeine%20Bestimmungen/">710</a> Allgemeine Bestimmungen (14)</details> |
 | [72](72%20NATUR-%20und%20Heimatschutz/) | NATUR- und Heimatschutz - Tierschutz | <details><summary>24 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20NATUR-%20und%20Heimatschutz/721%20Natur-%20und%20Heimatschutz/">721</a> Natur- und Heimatschutz (20)<br>📂 <a href="72%20NATUR-%20und%20Heimatschutz/725%20Tierschutz/">725</a> Tierschutz (4)</details> |
 | [73](73%20Schutz%20Gegen%20FEUER-%20und%20Elementarsch%C3%A4den/) | Schutz Gegen FEUER- und Elementarschäden | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="73%20Schutz%20Gegen%20FEUER-%20und%20Elementarsch%C3%A4den/731%20Verh%C3%BCtung%20und%20Bek%C3%A4mpfung/">731</a> Verhütung und Bekämpfung (9)<br>📂 <a href="73%20Schutz%20Gegen%20FEUER-%20und%20Elementarsch%C3%A4den/732%20Versicherungen/">732</a> Versicherungen (7)</details> |
 | [74](74%20%C3%96ffentliche%20Werke/) | Öffentliche Werke | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20%C3%96ffentliche%20Werke/741%20Strassen/">741</a> Strassen (8)<br>📂 <a href="74%20%C3%96ffentliche%20Werke/743%20Wasserbau/">743</a> Wasserbau (3)</details> |
