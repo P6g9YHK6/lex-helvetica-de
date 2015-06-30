@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 161](https://img.shields.io/badge/Erlasse-161-A3261F)
+![Erlasse: 162](https://img.shields.io/badge/Erlasse-162-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [10](10%20Verfassung/) | Verfassung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="10%20Verfassung/10.1%20Verfassung%20des%20Kantons%20Freiburg%20%28KV%29.md">10.1</a> Verfassung des Kantons Freiburg</details> |
+| [10](10%20Verfassung/) | Verfassung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="10%20Verfassung/10.1%20Verfassung%20des%20Kantons%20Freiburg%20%28KV%29.md">10.1</a> Verfassung des Kantons Freiburg<br>📄 <a href="10%20Verfassung/10.2%20Gesetz%20%C3%BCber%20den%20Tag%20der%20Zweisprachigkeit%20%28ASFZG%29.md">10.2</a> Gesetz über den Tag der Zweisprachigkeit</details> |
 | [11](11%20Volk%20und%20Gebiet/) | Volk und Gebiet | <details><summary>28 Erlasse, Inhalt anzeigen</summary>📂 <a href="11%20Volk%20und%20Gebiet/110%20Allgemeine%20Bestimmungen/">110</a> Allgemeine Bestimmungen (1)<br>📂 <a href="11%20Volk%20und%20Gebiet/111%20Bev%C3%B6lkerung/">111</a> Bevölkerung (3)<br>📂 <a href="11%20Volk%20und%20Gebiet/112%20Gebiet/">112</a> Gebiet (1)<br>📂 <a href="11%20Volk%20und%20Gebiet/113%20Wappen/">113</a> Wappen (1)<br>📂 <a href="11%20Volk%20und%20Gebiet/114%20B%C3%BCrgerrecht/">114</a> Bürgerrecht - Niederlassung und Aufenthalt (17)<br>📂 <a href="11%20Volk%20und%20Gebiet/115%20Politische%20Rechte/">115</a> Politische Rechte (4)<br>📂 <a href="11%20Volk%20und%20Gebiet/116%20Petitionsrecht/">116</a> Petitionsrecht (1)</details> |
 | [12](12%20Kantonsbeh%C3%B6rden%20und%20Verwaltung/) | Kantonsbehörden und Verwaltung | <details><summary>88 Erlasse, Inhalt anzeigen</summary>📂 <a href="12%20Kantonsbeh%C3%B6rden%20und%20Verwaltung/121%20Grosser%20Rat/">121</a> Grosser Rat (5)<br>📂 <a href="12%20Kantonsbeh%C3%B6rden%20und%20Verwaltung/122%20Staatsrat%20und%20Verwaltung/">122</a> Staatsrat und Verwaltung (67)<br>📂 <a href="12%20Kantonsbeh%C3%B6rden%20und%20Verwaltung/124%20Amtliche%20Ver%C3%B6ffentlichungen/">124</a> Amtliche Veröffentlichungen (5)<br>📂 <a href="12%20Kantonsbeh%C3%B6rden%20und%20Verwaltung/126%20Geb%C3%BChren/">126</a> Gebühren (3)<br>📂 <a href="12%20Kantonsbeh%C3%B6rden%20und%20Verwaltung/129%20Verschiedene%20Bestimmungen/">129</a> Verschiedene Bestimmungen (8)</details> |
 | [13](13%20Rechtspflege/) | Rechtspflege | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="13%20Rechtspflege/130%20Allgemeine%20Bestimmungen/">130</a> Allgemeine Bestimmungen (7)<br>📂 <a href="13%20Rechtspflege/131%20Kantonsgericht/">131</a> Kantonsgericht (1)<br>📂 <a href="13%20Rechtspflege/132%20Staatsanwaltschaft/">132</a> Staatsanwaltschaft (1)<br>📂 <a href="13%20Rechtspflege/134%20Mediation/">134</a> Mediation (1)<br>📂 <a href="13%20Rechtspflege/137%20Anw%C3%A4lte/">137</a> Anwälte (3)</details> |
