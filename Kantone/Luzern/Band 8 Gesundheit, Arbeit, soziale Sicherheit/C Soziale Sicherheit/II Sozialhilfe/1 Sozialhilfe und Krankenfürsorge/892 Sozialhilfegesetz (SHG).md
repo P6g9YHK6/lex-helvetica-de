@@ -4,7 +4,7 @@ nr: "892"
 title: "Sozialhilfegesetz"
 short: "SHG"
 link: "https://srl.lu.ch/app/de/texts_of_law/892"
-version_date: "2014-07-01"
+version_date: "2015-07-01"
 type: "Gesetz"
 adopted: "2015-03-16"
 in_force_since: "2005-02-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 892 Sozialhilfegesetz 
 
-## vom 24. Oktober 1989* (Stand 1. Juli 2014)
+## vom 24. Oktober 1989* (Stand 1. Juli 2015)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 23. Dezember 1988[^vom_24_oktober_1989_stand_1_juli_2014-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 23. Dezember 1988[^vom_24_oktober_1989_stand_1_juli_2015-1],
 
 beschliesst:
 
-[^vom_24_oktober_1989_stand_1_juli_2014-1]: GR 1989 172
+[^vom_24_oktober_1989_stand_1_juli_2015-1]: GR 1989 172
 
 ## I. Allgemeine Bestimmungen
 
@@ -494,37 +494,39 @@ c. Sozialhilfe für Personen aus dem Asylbereich[^art_59-5]
 
 <sup>1</sup> Der Kanton gewährt Asylsuchenden und Schutzbedürftigen persönliche und wirtschaftliche Sozialhilfe, soweit nicht der Bund zuständig ist.
 
-<sup>2</sup> Er kann die Aufgabe Hilfswerken oder, wenn die Umstände dies erfordern, ganz oder teilweise den Gemeinden übertragen.
+<sup>2</sup> Er kann die Erfüllung dieser Aufgabe ganz oder teilweise Dritten oder den Gemeinden übertragen. Eine Übertragung auf die Gemeinden ist nur möglich, wenn die Umstände dies erfordern.[^art_60-2]
 
 <sup>3</sup> Er trägt die Kosten, soweit sie nicht vom Bund erstattet werden.
 
 [^art_60-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+[^art_60-2]: Fassung gemäss Änderung vom 1. Dezember 2014, in Kraft seit dem 1. Juli 2015 (G 2015 72).
 
 #### § 61[^art_61-1] Sozialhilfe für vorläufig aufgenommene Personen und für Flüchtlinge <a id="art-61"></a>
 
 <sup>1</sup> Der Kanton gewährt in der Schweiz vorläufig aufgenommenen Personen und Flüchtlingen, die sich im Kanton aufhalten, persönliche und wirtschaftliche Sozialhilfe.
 
-<sup>2</sup> Er kann die Aufgabe Hilfswerken oder, wenn die Umstände dies erfordern, ganz oder teilweise den Gemeinden übertragen.
+<sup>2</sup> Er kann die Erfüllung dieser Aufgabe ganz oder teilweise Dritten oder den Gemeinden übertragen. Eine Übertragung auf die Gemeinden ist nur möglich, wenn die Umstände dies erfordern.[^art_61-2]
 
 <sup>3</sup> Er trägt die Kosten, soweit sie nicht vom Bund erstattet werden.
 
 <sup>4</sup> Halten sich vorläufig aufgenommene Personen oder Flüchtlinge mehr als zehn Jahre in der Schweiz auf, ist für die persönliche und wirtschaftliche Sozialhilfe die Einwohnergemeinde zuständig. 17
 
-…[^art_61-2]
+…[^art_61-3]
 
 [^art_61-1]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
-[^art_61-2]: Der Zwischentitel «d. Beiträge an die Baukosten von Justizheimen» sowie § 62 wurden durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), aufgehoben. 
+[^art_61-2]: Fassung gemäss Änderung vom 1. Dezember 2014, in Kraft seit dem 1. Juli 2015 (G 2015 72).
+[^art_61-3]: Der Zwischentitel «d. Beiträge an die Baukosten von Justizheimen» sowie § 62 wurden durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), aufgehoben. 
 
 #### § 62[^art_62-1] <a id="art-62"></a>
 
 [^art_62-1]: Der Zwischentitel «d. Beiträge an die Baukosten von Justizheimen» sowie § 62 wurden durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), aufgehoben. 
 
-## §§ 63–68[^63_6860-1]
+## §§ 63–68[^63_6862-1]
 
-e. Angebot der Gemeinden für Betagte und Pflegebedürftige[^63_6860-2]
+e. Angebot der Gemeinden für Betagte und Pflegebedürftige[^63_6862-2]
 
-[^63_6860-1]: Aufgehoben durch Änderung vom 30. Juni 1997, in Kraft seit dem 1. Januar 1998 (G 1997 295).
-[^63_6860-2]: Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). Der ursprüngliche Zwischentitel sowie der ursprüngliche § 69 wurden durch Änderung vom 23. März 1998 aufgehoben. 
+[^63_6862-1]: Aufgehoben durch Änderung vom 30. Juni 1997, in Kraft seit dem 1. Januar 1998 (G 1997 295).
+[^63_6862-2]: Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). Der ursprüngliche Zwischentitel sowie der ursprüngliche § 69 wurden durch Änderung vom 23. März 1998 aufgehoben. 
 
 ### § 69[^art_69-1] Angebot der Gemeinden <a id="art-69"></a>
 
