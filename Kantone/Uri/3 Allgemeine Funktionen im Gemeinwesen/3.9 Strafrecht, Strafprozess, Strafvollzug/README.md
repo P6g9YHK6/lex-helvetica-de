@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [3.9211](3.9211%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Schweizerischen%20Strafgesetzbuches.md) | Gesetz über die Einführung des Schweizerischen Strafgesetzbuches |  | 1995-06-01 | 2011-01-01 |
+| [3.9211](3.9211%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Schweizerischen%20Strafgesetzbuches.md) | Gesetz über die Einführung des Schweizerischen Strafgesetzbuches |  | 1995-06-01 | 2015-07-01 |
 | [3.9213](3.9213%20Reglement%20%C3%BCber%20den%20straflosen%20Schwangerschaftsabbruch.md) | Reglement über den straflosen Schwangerschaftsabbruch |  | 2002-11-01 | 2002-11-01 |
 | [3.9223](3.9223%20Reglement%20%C3%BCber%20die%20Erhebung%20von%20Ordnungsbussen%20%28Ordnungsbussenreglement%2C%20OBR%29.md) | Reglement über die Erhebung von Ordnungsbussen | Ordnungsbussenreglement, OBR | 2009-07-01 | 2012-06-01 |
 | [3.9321](3.9321%20Verordnung%20%C3%BCber%20den%20Straf-%20und%20Massnahmenvollzug%20%28VSMV%29.md) | Verordnung über den Straf- und Massnahmenvollzug | VSMV | 2001-05-01 | 2011-01-01 |
