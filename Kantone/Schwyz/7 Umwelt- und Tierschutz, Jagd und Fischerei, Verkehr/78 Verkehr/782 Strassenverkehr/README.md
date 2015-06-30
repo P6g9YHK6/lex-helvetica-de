@@ -11,4 +11,4 @@
 | [782.110](782.110%20Einf%C3%BChrungsgesetz%20zum%20Strassenverkehrsgesetz%20%28EGzSVG%29.md) | Einführungsgesetz zum Strassenverkehrsgesetz | EGzSVG | 1990-01-01 | 2014-01-01 |
 | [782.120](782.120%20Gesetz%20%C3%BCber%20die%20Verwendung%20von%20Motorfahrzeugen%20ausserhalb%20der%20%C3%B6ffentlichen%20Strassen%20und%20Wege.md) | Gesetz über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege |  | 1999-01-01 | 2014-01-01 |
 | [782.300](782.300%20Gesetz%20%C3%BCber%20die%20Motorfahrzeugabgaben.md) | Gesetz über die Motorfahrzeugabgaben |  | 2012-01-01 | 2014-01-01 |
-| [782.311](782.311%20Geb%C3%BChrenordnung%20f%C3%BCr%20Motorfahrzeuge%20und%20Motorfahrzeugf%C3%BChrer%20nach%20Strassenverkehrsgesetz.md) | Gebührenordnung für Motorfahrzeuge und Motorfahrzeugführer nach Strassenverkehrsgesetz |  | 2006-01-01 | 2014-01-01 |
+| [782.311](782.311%20Geb%C3%BChrenordnung%20f%C3%BCr%20Motorfahrzeuge%20und%20Motorfahrzeugf%C3%BChrer%20nach%20Strassenverkehrsgesetz.md) | Gebührenordnung für Motorfahrzeuge und Motorfahrzeugführer nach Strassenverkehrsgesetz |  | 2006-01-01 | 2015-07-01 |
