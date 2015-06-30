@@ -4,7 +4,7 @@ nr: "75"
 title: "Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 short: "BVOL"
 link: "https://srl.lu.ch/app/de/texts_of_law/75"
-version_date: "2014-08-01"
+version_date: "2015-07-01"
 type: "Verordnung"
 adopted: "2005-06-17"
 in_force_since: "2006-08-01"
@@ -13,17 +13,17 @@ source_format: "pdf"
 
 # Nr. 75 Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste 
 
-## vom 17. Juni 2005* (Stand 1. August 2014)
+## vom 17. Juni 2005* (Stand 1. Juli 2015)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1, 31 Absatz 2, 32, 35 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_17_juni_2005_stand_1_august_2014-1] und § 4 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai 2005[^vom_17_juni_2005_stand_1_august_2014-2],[^vom_17_juni_2005_stand_1_august_2014-3] auf Antrag des Bildungs- und Kulturdepartementes,
+gestützt auf die §§ 1, 31 Absatz 2, 32, 35 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_17_juni_2005_stand_1_juli_2015-1] und § 4 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai 2005[^vom_17_juni_2005_stand_1_juli_2015-2],[^vom_17_juni_2005_stand_1_juli_2015-3] auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
-[^vom_17_juni_2005_stand_1_august_2014-1]: SRL Nr. 51
-[^vom_17_juni_2005_stand_1_august_2014-2]: SRL Nr. 74
-[^vom_17_juni_2005_stand_1_august_2014-3]: Fassung des Ingresses gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 329). 
+[^vom_17_juni_2005_stand_1_juli_2015-1]: SRL Nr. 51
+[^vom_17_juni_2005_stand_1_juli_2015-2]: SRL Nr. 74
+[^vom_17_juni_2005_stand_1_juli_2015-3]: Fassung des Ingresses gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 329). 
 
 ## I. Allgemeines
 
@@ -33,64 +33,76 @@ beschliesst:
 
 <sup>2</sup> Sie gilt für die Fachpersonen der schulischen Dienste sinngemäss.
 
-### § 2[^art_2-1] <a id="art-2"></a>
+### § 2[^art_2-1] Rechtsverweis <a id="art-2"></a>
 
-Rechtsverweis Auf das öffentlich-rechtliche Arbeitsverhältnis der Lehrpersonen sind die folgenden Bestimmungen der Besoldungsverordnung für das Staatspersonal[^art_2-2] anzuwenden: 2
+<sup>1</sup> Auf das öffentlich-rechtliche Arbeitsverhältnis der Lehrpersonen sind die folgenden Bestimmungen der Besoldungsverordnung für das Staatspersonal[^art_2-2] anzuwenden:
 
-§ über die Lohnauszahlung und die Abrechnungen,
+[^art_2-1]: Fassung gemäss Änderung vom 31. März 2015, in Kraft seit dem 1. Juli 2015 (G 2015 118).
+[^art_2-2]: SRL Nr. 73a. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
 
-[^art_2-1]: Fassung gemäss Änderung vom 21. Mai 2013, in Kraft seit dem 1. Januar 2014 (G 2013 256).
-[^art_2-2]: SRL Nr. 73a
+### § 3 <a id="art-3"></a>
 
-### §
+über die Lohnauszahlung und die Abrechnungen, 2
 
-5 über den anteilmässigen Besoldungsanspruch,
+### § 5 <a id="art-5"></a>
 
-### §
+über den anteilmässigen Besoldungsanspruch,
 
-11 über die strukturellen Lohnanpassungen,
+### § 11 <a id="art-11"></a>
 
-### §
+über die strukturellen Lohnanpassungen,
 
-13a über die ausserordentliche Zulage zur Gewinnung oder Erhaltung, § 14 Abs. 1a  über die Leistungszulage (besonders anforderungs- und erfolgreiche und 2 Projektarbeit),
+### § 14a <a id="art-14a"></a>
 
-### §
+über die Anerkennung in Form von Naturalleistungen,
 
-15 über die besondere Sozialzulage,
+### § 15 <a id="art-15"></a>
 
-### §
+über die besondere Sozialzulage,
 
-20 über die Vergütung für Verbesserungsvorschläge, §§ 22–30 über den Spesenersatz,
+### § 20 <a id="art-20"></a>
 
-### §
+über die Vergütung für Verbesserungsvorschläge, §§ 22–30 über den Spesenersatz,
 
-32 über die Abfindung,
+### § 32 <a id="art-32"></a>
 
-### §
+über die Abfindung,
 
-33 über das Dienstaltersgeschenk,
+### § 33 <a id="art-33"></a>
 
-### §
+über das Dienstaltersgeschenk,
 
-34 über die Dienstjahre,
+### § 34 <a id="art-34"></a>
 
-### §
+über die Dienstjahre,
 
-35 über die Leistungen im Todesfall,
+### § 35 <a id="art-35"></a>
 
-### §
+über die Leistungen im Todesfall,
 
-36 über den Bezug der Sozialversicherungsprämien,
+### § 36 <a id="art-36"></a>
 
-### §
+über den Bezug der Sozialversicherungsprämien,
 
-37 über die Prämien für die Nichtberufsunfallversicherung,
+### § 37 <a id="art-37"></a>
 
-### §
+über die Prämien für die Nichtberufsunfallversicherung,
 
-38 über die Abtretung und Verpfändung von Besoldungsforderungen.
+### § 38 <a id="art-38"></a>
 
-### § 3[^art_3-1] <a id="art-3"></a>
+über die Abtretung und Verpfändung von Besoldungsforderungen.
+
+<sup>2</sup> Auf das öffentlich-rechtliche Arbeitsverhältnis der Lehrpersonen sind die folgenden Bestimmungen der Besoldungsverordnung für das Staatspersonal sinngemäss anzuwenden:
+
+### § 13a <a id="art-13a"></a>
+
+über die Arbeitsmarktzulage,
+
+### § 14 <a id="art-14"></a>
+
+über die Leistungszulage.
+
+### § 3[^art_3-1] <a id="art-3-2"></a>
 
 Generelle Lohnanpassung Die vom Regierungsrat beschlossene generelle Lohnanpassung erfolgt auf den 1. März eines Kalenderjahres.
 
@@ -102,13 +114,13 @@ Generelle Lohnanpassung Die vom Regierungsrat beschlossene generelle Lohnanpassu
 
 ## II. Besoldungen
 
-### § 5 Zuordnung der beruflichen Tätigkeiten <a id="art-5"></a>
+### § 5 Zuordnung der beruflichen Tätigkeiten <a id="art-5-2"></a>
 
 <sup>1</sup> Die beruflichen Tätigkeiten (Funktionen) werden gemäss Anhang 1 zu dieser Verordnung Funktionsgruppen und Lohnklassen zugeordnet.
 
 <sup>2</sup> Anhang 1 zu dieser Verordnung enthält auch eine Umschreibung der Funktionen.
 
-<sup>3</sup> Die Besoldungen für berufliche Tätigkeiten, die weder einer Lohnklasse zugeordnet noch in Anhang 1 zu dieser Verordnung geregelt sind, werden in sinngemässer Anwendung von § 6 festgelegt.[^art_5-1]
+<sup>3</sup> Die Besoldungen für berufliche Tätigkeiten, die weder einer Lohnklasse zugeordnet noch in Anhang 1 zu dieser Verordnung geregelt sind, werden in sinngemässer Anwendung von § 6 festgelegt.[^art_5-1] 3
 
 [^art_5-1]: Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).
 
@@ -158,15 +170,17 @@ b. Auszeichnung durch Lehrerfolg und Engagement und c. mindestens fünf Jahre ei
 [^art_8-1]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 329).
 [^art_8-2]: Aufgehoben durch Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 329). 
 
-### § 9 Funktionszulagen <a id="art-9"></a>
+### § 9[^art_9-1] Funktionszulage <a id="art-9"></a>
 
-<sup>1</sup> Der Lehrperson kann eine Funktionszulage zugesprochen werden, wenn ihr Arbeiten übertragen werden, die nicht mit ihrer Stelle verbunden sind.
+<sup>1</sup> Der Lehrperson kann eine Funktionszulage von bis zu 10 Prozent des Lohnes zugesprochen werden, wenn ihr umfangreiche und besonders qualifizierte Arbeiten übertragen werden, die nicht mit ihrer Stelle verbunden sind. 5
 
-<sup>2</sup> Die Höhe der Funktionszulage wird insbesondere durch den Wert der zusätzlichen Arbeit, durch eine allenfalls entstehende Mehrbelastung und durch eine allfällige Entlastung der Lehrperson in ihrem eigentlichen Aufgabenbereich bestimmt. 5
+<sup>2</sup> Die Höhe der Funktionszulage wird insbesondere durch die entstehende Mehrbelastung sowie den Wert der zusätzlichen Arbeit bestimmt.
 
-<sup>3</sup> Die Funktionszulage wird in der Regel für höchstens zwei Jahre zugesprochen. Sie kann erneut zugesprochen werden.
+<sup>3</sup> Die Funktionszulage wird auf die Dauer der zusätzlichen Arbeiten, höchstens aber auf ein Jahr befristet. Funktionszulagen, welche darüber hinaus verlängert werden, sind vom zuständigen Departement beziehungsweise bei Lehrpersonen der Volksschule von der Dienststelle Volksschulbildung zu bewilligen.
 
 <sup>4</sup> Anhang 2 zu dieser Verordnung regelt die Funktionszulagen, die unabhängig von der Person und vom eigentlichen Aufgabenbereich der Lehrperson für die Ausübung besonderer Funktionen zugesprochen werden.
+
+[^art_9-1]: Fassung gemäss Änderung vom 31. März 2015, in Kraft seit dem 1. Juli 2015 (G 2015 118).
 
 ### § 10[^art_10-1] Besoldung der Stellvertreterinnen und Stellvertreter <a id="art-10"></a>
 
@@ -178,7 +192,7 @@ b. Auszeichnung durch Lehrerfolg und Engagement und c. mindestens fünf Jahre ei
 
 [^art_10-1]: Fassung gemäss Änderung vom 3. April 2012, in Kraft seit dem 1. August 2012 (G 2012 91).
 
-### § 11[^art_11-1] <a id="art-11"></a>
+### § 11[^art_11-1] <a id="art-11-2"></a>
 
 Dienstjahre Ab 1. Januar 1990 gelten als Dienstjahre zwölf Monate öffentlich-rechtlichen Dienstes beim gleichen Gemeinwesen. Die Dienstjahre als Lehrperson im Sinn von § 1 der Personalverordnung[^art_11-2] gelten für die Berechnung des Dienstaltersgeschenkes als Dienstzeit beim Kanton. Bei der Begründung eines Arbeitsverhältnisses einer Lehrperson werden die beim Kanton als Angestellte oder Angestellter geleisteten Dienstjahre angerechnet. Nicht angerechnet werden Stellvertretungsaufträge von maximal viermonatiger Dauer. 6
 
@@ -209,11 +223,11 @@ Festsetzung der Besoldung per 1. August 2012 Für diejenigen Lehrpersonen in ein
 
 <sup>2</sup> Diese Lohnminima sind bei der Überführung der Lehrpersonen und der Fachpersonen der schulischen Dienste in das neue Besoldungsrecht sowie bei Neueinreihungen zu beachten. 7
 
-### § 14[^art_14-1] <a id="art-14"></a>
+### § 14[^art_14-1] <a id="art-14-2"></a>
 
 [^art_14-1]: Aufgehoben durch Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).
 
-### § 15 <a id="art-15"></a>
+### § 15 <a id="art-15-2"></a>
 
 Aufhebung eines Erlasses Die Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 27. April 1999[^art_15-1] wird aufgehoben.
 
@@ -941,13 +955,13 @@ Fahrtkostenvergütung für Stellvertreterinnen und Stellvertreter: Bei Stellvert
 
 [^a_volksschulen-1]: Gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229), wurde die Bezeichnung «Amt für Volksschulbildung» durch «Dienststelle Personal» ersetzt. 
 
-## B. Kantonale Schulen[^b_kantonale_schulen72-1]
+## B. Kantonale Schulen[^b_kantonale_schulen73-1]
 
 Die Funktionszulagen betragen für:
 
 | Sonderfunktionen an Kantonsschulen | pro Klasse und Jahr | Fr. 1410.– |
 |---|---|---|
-| Sonderfunktionen an Berufsfachschulen | pro Klasse und Jahr | Fr.   635.–[^b_kantonale_schulen72-2] |
+| Sonderfunktionen an Berufsfachschulen | pro Klasse und Jahr | Fr.   635.–[^b_kantonale_schulen73-2] |
 
 Die Schulleitung ist für die Verwendung dieser Mittel verantwortlich. Es sind darin alle schulbezogenen Funktionszulagen für Sonderfunktionen enthalten.
 
@@ -955,11 +969,11 @@ Der Wert dieser Funktionszulagen entspricht dem Stand im Jahr 2011. Sie erhöhen
 
 Fahrtkostenvergütung für Stellvertreterinnen und Stellvertreter: Bei Stellvertretungsaufträgen bis zu vier Monaten erhalten Stellvertreterinnen und Stellvertreter eine Fahrtkostenvergütung, wenn eine Wohnsitznahme am Schulstandort nicht zugemutet werden kann. Die Dienststelle Personal erlässt Weisungen.
 
-Kurzzeit-Stellvertretungen: Bei Stellvertretungen von maximal sieben aufeinanderfolgenden Kalendertagen beträgt der Lohn 80 Franken pro Lektion. Dieser Ansatz entspricht dem Stand im Jahr 2012. Er erhöht sich im Rahmen der gewährten generellen Lohnanpassungen. Die Dienststelle Personal regelt die allfällige Umrechnung in Zeitgutschriften.[^b_kantonale_schulen72-3] 29
+Kurzzeit-Stellvertretungen: Bei Stellvertretungen von maximal sieben aufeinanderfolgenden Kalendertagen beträgt der Lohn 80 Franken pro Lektion. Dieser Ansatz entspricht dem Stand im Jahr 2012. Er erhöht sich im Rahmen der gewährten generellen Lohnanpassungen. Die Dienststelle Personal regelt die allfällige Umrechnung in Zeitgutschriften.[^b_kantonale_schulen73-3] 29
 
-Stütz- und Freikurse Sekundarstufe II: Für Stütz- und Freikurse auf der Sekundarstufe II beträgt der Lohn 80 Franken pro Lektion. Dieser Ansatz entspricht dem Stand im Jahr 2012. Er erhöht sich im Rahmen der gewährten generellen Lohnanpassungen. Die Dienststelle Personal regelt die allfällige Umrechnung in Zeitgutschriften.[^b_kantonale_schulen72-4]
+Stütz- und Freikurse Sekundarstufe II: Für Stütz- und Freikurse auf der Sekundarstufe II beträgt der Lohn 80 Franken pro Lektion. Dieser Ansatz entspricht dem Stand im Jahr 2012. Er erhöht sich im Rahmen der gewährten generellen Lohnanpassungen. Die Dienststelle Personal regelt die allfällige Umrechnung in Zeitgutschriften.[^b_kantonale_schulen73-4]
 
-[^b_kantonale_schulen72-1]: Fassung von Abschnitt B gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 329). 
-[^b_kantonale_schulen72-2]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. August 2014 (G 2012 382).
-[^b_kantonale_schulen72-3]: Eingefügt durch Änderung vom 17. Januar 2012, in Kraft seit dem 1. Februar 2012 (G 2012 4).
-[^b_kantonale_schulen72-4]: Eingefügt durch Änderung vom 17. Januar 2012, in Kraft seit dem 1. Februar 2012 (G 2012 4).
+[^b_kantonale_schulen73-1]: Fassung von Abschnitt B gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 329). 
+[^b_kantonale_schulen73-2]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. August 2014 (G 2012 382).
+[^b_kantonale_schulen73-3]: Eingefügt durch Änderung vom 17. Januar 2012, in Kraft seit dem 1. Februar 2012 (G 2012 4).
+[^b_kantonale_schulen73-4]: Eingefügt durch Änderung vom 17. Januar 2012, in Kraft seit dem 1. Februar 2012 (G 2012 4).
