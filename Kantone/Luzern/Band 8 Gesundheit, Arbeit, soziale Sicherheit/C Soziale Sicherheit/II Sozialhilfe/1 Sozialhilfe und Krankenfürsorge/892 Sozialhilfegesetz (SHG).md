@@ -4,7 +4,7 @@ nr: "892"
 title: "Sozialhilfegesetz"
 short: "SHG"
 link: "https://srl.lu.ch/app/de/texts_of_law/892"
-version_date: "2014-07-01"
+version_date: "2015-07-01"
 type: "Gesetz"
 adopted: "2015-03-16"
 in_force_since: "2005-02-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 892 Sozialhilfegesetz 
 
-## vom 24. Oktober 1989* (Stand 1. Juli 2014)
+## vom 24. Oktober 1989* (Stand 1. Juli 2015)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 23. Dezember 1988[^vom_24_oktober_1989_stand_1_juli_2014-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 23. Dezember 1988[^vom_24_oktober_1989_stand_1_juli_2015-1],
 
 beschliesst:
 
-[^vom_24_oktober_1989_stand_1_juli_2014-1]: GR 1989 172
+[^vom_24_oktober_1989_stand_1_juli_2015-1]: GR 1989 172
 
 ## I. Allgemeine Bestimmungen
 
@@ -520,19 +520,19 @@ Sozialhilfe für Asylsuchende und Schutzbedürftige
 
 <sup>1</sup> Der Kanton gewährt Asylsuchenden und Schutzbedürftigen persönliche und wirtschaftliche Sozialhilfe, soweit nicht der Bund zuständig ist.
 
-<sup>2</sup> Er kann die Aufgabe Hilfswerken oder, wenn die Umstände dies erfordern, ganz oder teilweise den Gemeinden übertragen.
+<sup>2</sup> Er kann die Erfüllung dieser Aufgabe ganz oder teilweise Dritten oder den Gemeinden übertragen. Eine Übertragung auf die Gemeinden ist nur möglich, wenn die Umstände dies erfordern.<sup>57</sup>
 
 <sup>3</sup> Er trägt die Kosten, soweit sie nicht vom Bund erstattet werden.
 
 #### 17
 
-##### § 61<sup>57</sup> <a id="art-6157"></a>
+##### § 61<sup>58</sup> <a id="art-6158"></a>
 
 Sozialhilfe für vorläufig aufgenommene Personen und für Flüchtlinge
 
 <sup>1</sup> Der Kanton gewährt in der Schweiz vorläufig aufgenommenen Personen und Flüchtlingen, die sich im Kanton aufhalten, persönliche und wirtschaftliche Sozialhilfe.
 
-<sup>2</sup> Er kann die Aufgabe Hilfswerken oder, wenn die Umstände dies erfordern, ganz oder teilweise den Gemeinden übertragen.
+<sup>2</sup> Er kann die Erfüllung dieser Aufgabe ganz oder teilweise Dritten oder den Gemeinden übertragen. Eine Übertragung auf die Gemeinden ist nur möglich, wenn die Umstände dies erfordern.<sup>59</sup>
 
 <sup>3</sup> Er trägt die Kosten, soweit sie nicht vom Bund erstattet werden.
 
@@ -546,7 +546,11 @@ Sozialhilfe für vorläufig aufgenommene Personen und für Flüchtlinge
 
 <sup>56</sup> <sup>Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).</sup>
 
-<sup>57</sup> <sup>Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).</sup> ...[^art_61-1]
+<sup>57</sup> <sup>Fassung gemäss Änderung vom 1. Dezember 2014, in Kraft seit dem 1. Juli 2015 (G 2015 72).</sup>
+
+<sup>58</sup> <sup>Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).</sup>
+
+<sup>59</sup> <sup>Fassung gemäss Änderung vom 1. Dezember 2014, in Kraft seit dem 1. Juli 2015 (G 2015 72).</sup> ...[^art_61-1]
 
 [^art_61-1]: Der Zwischentitel «d. Beiträge an die Baukosten von Justizheimen» sowie § 62 wurden durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), aufgehoben. 
 
@@ -554,12 +558,12 @@ Sozialhilfe für vorläufig aufgenommene Personen und für Flüchtlinge
 
 [^art_62-1]: Der Zwischentitel «d. Beiträge an die Baukosten von Justizheimen» sowie § 62 wurden durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), aufgehoben. 
 
-## §§ 63–68[^63_6860-1]
+## §§ 63–68[^63_6862-1]
 
-e. Angebot der Gemeinden für Betagte und Pflegebedürftige[^63_6860-2]
+e. Angebot der Gemeinden für Betagte und Pflegebedürftige[^63_6862-2]
 
-[^63_6860-1]: Aufgehoben durch Änderung vom 30. Juni 1997, in Kraft seit dem 1. Januar 1998 (G 1997 295).
-[^63_6860-2]: Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). Der ursprüngliche Zwischentitel sowie der ursprüngliche § 69 wurden durch Änderung vom 23. März 1998 aufgehoben. 
+[^63_6862-1]: Aufgehoben durch Änderung vom 30. Juni 1997, in Kraft seit dem 1. Januar 1998 (G 1997 295).
+[^63_6862-2]: Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). Der ursprüngliche Zwischentitel sowie der ursprüngliche § 69 wurden durch Änderung vom 23. März 1998 aufgehoben. 
 
 ### § 69[^art_69-1] <a id="art-69"></a>
 
@@ -666,10 +670,10 @@ Aufhebung von Erlassen Es werden aufgehoben a. das Armengesetz vom 1. Oktober 19
 
 ### § 81 <a id="art-81"></a>
 
-Inkrafttreten Dieses Gesetz tritt am 1. Januar 1991 in Kraft. Es unterliegt dem fakultativen Referendum<sup>80</sup>.
+Inkrafttreten Dieses Gesetz tritt am 1. Januar 1991 in Kraft. Es unterliegt dem fakultativen Referendum<sup>82</sup>.
 
 Luzern, 24. Oktober 1989
 
 Im Namen des Grossen Rates Der Präsident: Martin Senn Der Staatsschreiber: Viktor Baumeler
 
-<sup>80</sup> <sup>Das Gesetz wurde am 28. Oktober 1989 im Kantonsblatt veröffentlicht (K 1989 2004). Die Referen-</sup> dumsfrist lief am 27. Dezember 1989 unbenützt ab.
+<sup>82</sup> <sup>Das Gesetz wurde am 28. Oktober 1989 im Kantonsblatt veröffentlicht (K 1989 2004). Die Referen-</sup> dumsfrist lief am 27. Dezember 1989 unbenützt ab.
