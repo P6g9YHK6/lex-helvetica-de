@@ -4,7 +4,7 @@ nr: "180"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 short: "Gemeindegesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/180"
-version_date: "2015-01-01"
+version_date: "2015-07-01"
 type: "Gesetz"
 adopted: "1970-05-28"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gemeindegesetz)
 
-Vom 28.05.1970 (Stand 01.01.2015)
+Vom 28.05.1970 (Stand 01.07.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -23,7 +23,7 @@ gestützt auf § 45 Absatz 1 der Verfassung des Kantons Basel-Landschaft vom 17.
 
 beschliesst:[^preamble-2]
 
-[^preamble-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de)
+[^preamble-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de/art45)
 [^preamble-2]: In der Volksabstimmung vom 27. September 1970 angenommen.
 
 ## 1 Grundlegende Bestimmungen
@@ -135,7 +135,7 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> …
 
-[^art_14-1]: GS 36.732, SGS [105](https://bl.clex.ch/data/105/de)
+[^art_14-1]: GS 36.0732, SGS [105](https://bl.clex.ch/data/105/de)
 
 ##### § 15 Disziplinarrecht <a id="art-15"></a>
 
@@ -147,8 +147,8 @@ beschliesst:[^preamble-2]
 
 <sup>4</sup> Disziplinarmassnahmen sind
 
-- 1. Verweis
-- 2. Geldbusse bis 1000 Fr.
+- 1. Verweis,
+- 2. Geldbusse bis CHF 1'000,
 - 3. Abberufung vom Amt.
 
 <sup>5</sup> Als Disziplinarmassnahme gegen eine Gesamtbehörde ist nur der Verweis zulässig.
@@ -203,9 +203,9 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Jedermann ist verpflichtet, auf Vorladung hin zur angegebenen Zeit an der Sitzung einer Gemeindebehörde zu erscheinen.
 
-<sup>2</sup> Unentschuldigte Nichtbefolgung der Vorladung und ungebührliches Benehmen an der Sitzung können von der Behörde mit Ordnungsbussen geahndet werden.
+<sup>2</sup> Unentschuldigte Nichtbefolgung der Vorladung und ungebührliches Benehmenan der Sitzung können von der Behörde mit Bussen geahndet werden.
 
-<sup>3</sup> Wer einer Vorladung auch nach Belegung mit einer Ordnungsbusse nicht Folge leistet, kann polizeilich vorgeführt werden, sofern dies zur Durchführung von behördlichen Beschlüssen als erforderlich und angemessen erscheint.
+<sup>3</sup> Wer einer Vorladung auch nach Belegung mit einer Busse nicht Folge leistet,kann polizeilich vorgeführt werden, sofern dies zur Durchführung von behördlichenBeschlüssen als erforderlich und angemessen erscheint.
 
 ##### § 21 Schweigepflicht <a id="art-21"></a>
 
@@ -251,7 +251,7 @@ beschliesst:[^preamble-2]
 
 <sup>3</sup> Für die Lehrerinnen und Lehrer gelten die Bestimmungen des Bildungsgesetzes[^art_26-1], des Personalgesetzes[^art_26-2] und der sich auf diese Gesetze stützenden Erlasse.
 
-[^art_26-1]: GS 34.637, SGS [640](https://bl.clex.ch/data/640/de)
+[^art_26-1]: GS 34.0637, SGS [640](https://bl.clex.ch/data/640/de)
 [^art_26-2]: GS 32.1008, SGS [150](https://bl.clex.ch/data/150/de)
 
 ##### § 26a Personalreglement <a id="art-26a"></a>
@@ -268,7 +268,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Die Haftung der Gemeindeangestellten richtet sich nach dem Haftungsgesetz vom 24. April 2008[^art_30-1].
 
-[^art_30-1]: GS 36.732, SGS [105](https://bl.clex.ch/data/105/de)
+[^art_30-1]: GS 36.0732, SGS [105](https://bl.clex.ch/data/105/de)
 
 ##### § 31 Schweige- und Ausstandspflicht <a id="art-31"></a>
 
@@ -286,11 +286,11 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Dritte, die zur Erfüllung von Aufgaben beigezogen werden, sowie deren beauftragte oder angestellte Personen unterliegen derselben Schweigepflicht wie die Gemeindeangestellten.
 
-<sup>2</sup> Personen gemäss Absatz 1, die die Schweigepflicht verletzen, werden mit Haft oder Busse bis zu 10'000 Fr. bestraft.
+<sup>2</sup> Personen gemäss Absatz 1, die die Schweigepflicht verletzen, werden mit Haft oder Busse bis zu CHF 10'000 bestraft.
 
 <sup>3</sup> Das Strafverfahren richtet sich nach der Schweizerischen Strafprozessordnung[^art_32a-1].
 
-[^art_32a-1]: SR 312.0
+[^art_32a-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
 
 ### 2. 3
 
@@ -353,7 +353,7 @@ beschliesst:[^preamble-2]
 
 <sup>6</sup> Ist die Berufsbeistandschaft in der Kindes- und Erwachsenenbehörde eingegliedert, besteht die Aufgabe der Mitarbeitenden der Berufsbeistandschaft ausschliesslich in der Führung von Mandaten.
 
-[^art_34bbis-1]: GS 36.153, SGS [211](https://bl.clex.ch/data/211/de)
+[^art_34bbis-1]: GS 36.0153, SGS [211](https://bl.clex.ch/data/211/de/art62)
 
 #### 2.4.2 Zweckverbände
 
@@ -369,7 +369,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Die Statuten des Zweckverbandes enthalten alle grundlegenden und wichtigen Bestimmungen.
 
-<sup>2</sup> Die Statuten können die Übertretung ihrer Vorschriften unter Strafe stellen und dabei Bussen bis 1'000 Fr. vorsehen. Die Durchführung des Strafverfahrens obliegt dem Gemeinderat des Ortes der Übertretung.
+<sup>2</sup> Die Statuten können die Übertretung ihrer Vorschriften unter Strafe stellen und dabei Bussen bis CHF 1'000 vorsehen. Die Durchführung des Strafverfahrens obliegt dem Gemeinderat des Ortes der Übertretung.
 
 <sup>3</sup> Statuten und ihre Änderungen bedürfen der Genehmigung der Gemeindeversammlungen aller beteiligten Gemeinden. Das fakultative Referendum bleibt vorbehalten.
 
@@ -630,9 +630,9 @@ beschliesst:[^preamble-2]
 
 <sup>6</sup> Für den Leistungseinkauf beim Kanton gilt § 4a des Polizeigesetzes.
 
-[^art_44-1]: SR 311.0
-[^art_44-2]: GS 32.778, SGS [700](https://bl.clex.ch/data/700/de)
-[^art_44-3]: SR 514.54
+[^art_44-1]: SR [311.0](https://db.clex.ch/link/Bund/311.0/de)
+[^art_44-2]: GS 32.778, SGS [700](https://bl.clex.ch/data/700/de/art41)
+[^art_44-3]: SR [514.54](https://db.clex.ch/link/Bund/514.54/de)
 
 #### § 45 Gemeindeordnung <a id="art-45"></a>
 
@@ -640,9 +640,9 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Änderungen der Gemeindeordnung, die die Behördenorganisation oder das Wahlverfahren betreffen, können nur auf eine neue Amtsperiode hin eingeführt werden und sind spätestens 6 Monate vor deren Beginn zu beschliessen.
 
-<sup>3</sup> Gemeinsame Behörden können während der Amtsperiode eingeführt werden. Die Amtsperiode der vormals gemeindeeigenen Behörden endet auf den Zeitpunkt der Einführung der gemeinsamen Behörde hin. Deren erste Amtsperiode dauert bis zum Ablauf der laufenden Amtsperiode.
+<sup>3</sup> Gemeinsame Behörden können während der Amtsperiode eingeführt werden. Die Amtsperiode der vormals gemeindeeigenen Behörden endet auf den Zeitpunkt der Einführung der gemeinsamen Behörde hin. Deren 1. Amtsperiode dauert bis zum Ablauf der laufenden Amtsperiode.
 
-<sup>4</sup> Sie können während der Amtsperiode aufgehoben werden. Ihre Amtsperiode endet auf den Zeitpunkt ihrer Aufhebung hin. Die erste Amtsperiode der gemeindeeigenen Behörden dauert bis zum Ablauf der laufenden Amtsperiode.
+<sup>4</sup> Sie können während der Amtsperiode aufgehoben werden. Ihre Amtsperiode endet auf den Zeitpunkt ihrer Aufhebung hin. Die 1. Amtsperiode der gemeindeeigenen Behörden dauert bis zum Ablauf der laufenden Amtsperiode.
 
 #### § 46 Gemeindereglemente <a id="art-46"></a>
 
@@ -654,20 +654,20 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Reglemente können für Übertretungen ihrer Vorschriften folgende Strafen vorsehen:
 
-- a. Bussen bis maximal 5'000 Franken;
+- a. Bussen bis maximal CHF 5'000;
 - b. Ersatzfreiheitsstrafen von maximal 50 Tagen für den Fall der Nichtbezahlung der Busse;
 - c. gemeinnützige Arbeit bis 200 Stunden anstelle der ausgesprochenen Busse, sofern der oder die Betroffene zustimmt.
 
 <sup>2</sup> Bei Übertretungen durch Jugendliche sind die Artikel 21-24 Jugendstrafgesetz[^art_46a-1] sinngemäss anwendbar, wobei
 
-- a. die maximale Bussenhöhe 500 Franken und
+- a. die maximale Bussenhöhe CHF 500 und
 - b. die maximale,persönliche Leistung 5 Tage beträgt.
 
-<sup>3</sup> Die Höhe der gestützt auf dieses Gesetz ausgesprochenen Ordnungsbussen beträgt maximal 1'000 Franken; die Bestimmungen über die Ersatzfreiheitsstrafe und die gemeinnützige Arbeit finden keine Anwendung.
+<sup>3</sup> Für Bussen nach den §§ 20 und 58 dieses Gesetzes sind die Bestimmungen über die Ersatzfreiheitsstrafe und die gemeinnützige Arbeit nicht anwendbar. Die maximale Bussenhöhe beträgt CHF 1'000.
 
-<sup>4</sup> Bei der Bemessung der Strafen und der Umrechnung von Bussen in Ersatzfreiheitsstrafen oder in gemeinnützige Arbeit sind die persönlichen und wirtschaftlichen Verhältnisse sowie das Verschulden zu berücksichtigen; in der Regel entsprechen 100 Franken Busse 1 Tag Ersatzfreiheitsstrafe oder 4 Stunden gemeinnütziger Arbeit.
+<sup>4</sup> Bei der Bemessung der Strafen und der Umrechnung von Bussen in Ersatzfreiheitsstrafen oder in gemeinnützige Arbeit sind die persönlichen und wirtschaftlichen Verhältnisse sowie das Verschulden zu berücksichtigen; in der Regel entsprechen CHF 100 Busse 1 Tag Ersatzfreiheitsstrafe oder 4 Stunden gemeinnütziger Arbeit.
 
-[^art_46a-1]: SR 311.1
+[^art_46a-1]: SR [311.1](https://db.clex.ch/link/Bund/311.1/de)
 
 #### § 46b Publikation der Gemeindeerlasse <a id="art-46b"></a>
 
@@ -717,7 +717,7 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Durch Gemeindereglement können der Gemeindeversammlung weitere Befugnisse eingeräumt werden, soweit sie nicht aufgrund der Gesetzgebung ausdrücklich einem anderen Gemeindeorgan zustehen.
 
-[^art_47-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de)
+[^art_47-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de/art49)
 
 ###### § 48 Obligatorisches Referendum <a id="art-48"></a>
 
@@ -745,7 +745,7 @@ beschliesst:[^preamble-2]
 - d. Ablehnungsbeschlüsse;
 - e. Verfahrensbeschlüsse (Protokollgenehmigung, Behandlungsreihenfolge, Eintreten, Rückweisung, Kenntnisnahme, Erheblicherklärung und dgl.).
 
-[^art_49-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de)
+[^art_49-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de/art49)
 
 ###### § 49a Initiative auf Einführung der ausserordentlichen Gemeindeorganisation <a id="art-49a"></a>
 
@@ -753,7 +753,7 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Die Einzelheiten der Initiative richten sich nach den §§ 122 Absatz 4 und 123. Zuständig anstelle des Einwohnerrates ist die Gemeindeversammlung.
 
-<sup>3</sup> Bei der Behandlung des Initiativbegehrens findet keine Erheblicherklärung ([[§ 68 Absatz 4]) statt.
+<sup>3</sup> Bei der Behandlung des Initiativbegehrens findet keine Erheblicherklärung (§ 68 Absatz 4) statt.
 
 ###### § 49b Initiative auf Gründung einer Bürgergemeinde <a id="art-49b"></a>
 
@@ -829,7 +829,7 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Zu Beginn der Versammlung bestimmt er bzw. sie eine oder mehrere Personen für das Stimmenzählen.
 
-<sup>3</sup> Er bzw. sie sorgt für Ruhe und Ordnung. Zu diesem Zweck kann er bzw. sie Personen, die die Verhandlungen stören, wegweisen und eine Versammlung, in der die Ordnung nicht wiederhergestellt werden kann, als aufgelöst erklären. Fehlbaren kann er bzw. sie eine Ordnungsbusse auferlegen.
+<sup>3</sup> Er bzw. sie sorgt für Ruhe und Ordnung. Zu diesem Zweck kann er bzw. sie Personen, die die Verhandlungen stören, wegweisen und eine Versammlung, in der die Ordnung nicht wiederhergestellt werden kann, als aufgelöst erklären. Fehlbaren kann er bzw. sie eine Busse auferlegen.
 
 ###### § 59 Protokoll <a id="art-59"></a>
 
@@ -903,7 +903,7 @@ beschliesst:[^preamble-2]
 
 ###### § 67a Schlussabstimmung an der Urne <a id="art-67a"></a>
 
-<sup>1</sup> Die Gemeindeordnung kann vorsehen, dass ein Drittel der anwesenden Stimmberechtigten beschliessen kann, dass die Schlussabstimmung über die Vorlage an der Urne stattfindet.
+<sup>1</sup> Die Gemeindeordnung kann vorsehen, dass 1/3 der anwesenden Stimmberechtigten beschliessen kann, dass die Schlussabstimmung über die Vorlage an der Urne stattfindet.
 
 ###### § 67b Wahlen <a id="art-67b"></a>
 
@@ -919,7 +919,7 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Bei Stimmengleichheit wird die Wahl durch das Los entschieden. Dieses wird durch den Versammlungsleiter oder die Versammlungsleiterin gezogen.
 
-[^art_67c-1]: GS 27.820, SGS [120](https://bl.clex.ch/data/120/de)
+[^art_67c-1]: GS 27.820, SGS [120](https://bl.clex.ch/data/120/de/art28)
 
 ###### § 68 Selbständige Anträge von Stimmberechtigten <a id="art-68"></a>
 
@@ -972,13 +972,17 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Er ist zur Kündigung interkommunaler Verpflichtungen zuständig, sofern diese keine andere Regelung treffen oder sofern sich im Einzelfall nicht die Gemeindeversammlung als zuständig erklärt.
 
-###### § 70b Strafverhängung <a id="art-70b"></a>
+###### § 70b Strafkompetenz, Ersatzvornahme <a id="art-70b"></a>
 
-<sup>1</sup> Der Gemeinderat oder der Ausschuss gemäss § 81 Absatz 4 beurteilt Verstösse gegen die Reglemente und Verordnungen der Gemeinde.
+<sup>1</sup> Der Gemeinderat oder der Ausschuss gemäss Absatz 2 beurteilt Verstösse gegen die Reglemente der Gemeinde und verhängt die dort angedrohten Bussen.
 
-<sup>2</sup> Er verhängt die dort angedrohten Bussen und kann Urteilsgebühren bis 200 Fr. auferlegen.
+<sup>2</sup> Durch Reglement kann vorgesehen werden, dass anstelle des Gemeinderates ein Ausschuss von mindestens 2 Behördemitgliedern zusammen mit einem Protokollführer oder einer Protokollführerin die Einvernahme des oder der Verzeigten durchführt und die Beurteilung vornimmt. Für den Ausschuss gelten die gleichen Verfahrensbestimmungen wie für den Gemeinderat.
 
-<sup>3</sup> Er kann in einer separaten Verfügung die Herstellung des rechtmässigen Zustandes auf Kosten der verurteilten Person anordnen.
+<sup>3</sup> Der Gemeinderat oder der Ausschuss gemäss Absatz 2 kann in einer separaten Verfügung die Herstellung des rechtmässigen Zustandes auf Kosten der verurteilten Person anordnen.
+
+<sup>4</sup> Der Gemeinderat oder der Ausschuss gemäss Absatz 2 kann Urteilsgebühren bis CHF 200 auferlegen.
+
+<sup>5</sup> Die Bestimmungen des Ordnungsbussenverfahrens bleiben vorbehalten.
 
 ###### § 71 Prozessführung <a id="art-71"></a>
 
@@ -1034,7 +1038,7 @@ beschliesst:[^preamble-2]
 
 ###### § 81 Strafverfahren vor dem Gemeinderat <a id="art-81"></a>
 
-<sup>1</sup> Bevor eine Strafe gemäss § 46a ausgesprochen wird, ist der oder die Verzeigte anzuhören. Diese Bestimmung gilt nicht für Ordnungsbussen nach diesem Gesetz.
+<sup>1</sup> Bevor eine Strafe gemäss § 46a ausgesprochen wird, ist der oder die Verzeigte anzuhören. Diese Bestimmung gilt nicht für Bussen nach den §§ 20 und 58 dieses Gesetzes.
 
 <sup>2</sup> Erscheint der oder die Verzeigte auf Vorladung hin unentschuldigt nicht, kann die Strafe ohne Anhörung ausgesprochen werden.
 
@@ -1042,7 +1046,7 @@ beschliesst:[^preamble-2]
 
 <sup>3<sup>bis</sup></sup> …
 
-<sup>4</sup> Durch Reglement kann vorgesehen werden, dass anstelle des Gemeinderates ein Ausschuss von mindestens 2 Behördemitgliedern zusammen mit einem Protokollführer oder einer Protokollführerin die Einvernahme des oder der Verzeigten durchführt und die Beurteilung gemäss § 70b Absatz 1 vornimmt. Für den Ausschuss gelten die gleichen Verfahrensbestimmungen wie für den Gemeinderat.
+<sup>4</sup> …
 
 <sup>5</sup> …
 
@@ -1056,7 +1060,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Durch Reglement kann das Bussenanerkennungsverfahren vorgesehen werden.
 
-<sup>2</sup> Der Gemeinderat oder der Ausschuss gemäss § 81 Absatz 4 erlässt gegenüber einer Person, die eine strafbare Verletzung eines Gemeindereglements begangen hat, eine provisorische Bussenverfügung.
+<sup>2</sup> Der Gemeinderat oder der Ausschuss gemäss § 70b Absatz 2 erlässt gegenüber einer Person, die eine strafbare Verletzung eines Gemeindereglements begangen hat, eine provisorische Bussenverfügung.
 
 <sup>3</sup> Wird die Busse samt den Urteilsgebühren innert der gesetzten Frist bezahlt, findet keine Anhörung statt, und die Bussenverfügung wird definitiv und rechtskräftig.
 
@@ -1077,6 +1081,22 @@ beschliesst:[^preamble-2]
 
 [^art_81b-1]: GS 35.1092, SGS [261](https://bl.clex.ch/data/261/de)
 
+###### § 81c Ordnungsbussenverfahren <a id="art-81c"></a>
+
+<sup>1</sup> Übertretungen von Gemeindereglementen können mit einer Ordnungsbusse geahndet werden, wenn sie samt Bussenbetrag in einem Reglement bezeichnet sind.
+
+<sup>2</sup> Voraussetzungen und Verfahren richten sich sinngemäss nach dem Ordnungsbussengesetz[^art_81c-1] und der Ordnungsbussenverordnung[^art_81c-2], soweit dieses Gesetz keine anderslautenden Bestimmungen enthält.
+
+<sup>3</sup> Die Gemeinden bezeichnen als Mitarbeitende, die ermächtigt sind, Ordnungsbussenzu erheben:
+
+- a. Inhaberinnen oder Inhaber von hoheitlicher polizeilicher Gewalt, oder
+- b. entsprechend ihrem Funktions- oder Fachbereich weitere Funktionsträgerinnen und -träger der Gemeinden, die hoheitliche Befugnisse ausüben, im Rahmen ihres Zuständigkeitsbereichs.
+
+<sup>4</sup> Die nach Absatz 3 ermächtigten Personen müssen nicht uniformiert sein, haben sich aber gegenüber der fehlbaren Person mit einem amtlichen Ausweis zu legitimieren. Die Gemeinden sorgen für die notwendige Ausbildung.
+
+[^art_81c-1]: SR [741.03](https://db.clex.ch/link/Bund/741.03/de)
+[^art_81c-2]: SR [741.031](https://db.clex.ch/link/Bund/741.031/de)
+
 ###### § 82 Einsprache, gerichtliche Beurteilung, Berufung <a id="art-82"></a>
 
 <sup>1</sup> Gegen den Strafbefehl des Gemeinderats (§ 46a und § 83a) kann innert 10 Tagen seit Zustellung Einsprache beim Gemeinderat erhoben werden; dieser entscheidet unter sinngemässer Anwendung der Artikel 354 ff. StPO[^art_82-1], ob er:
@@ -1089,7 +1109,7 @@ beschliesst:[^preamble-2]
 
 <sup>3</sup> Berufungsgericht gegen den Entscheid des Strafgerichtspräsidiums oder Jugendgerichtspräsidiums ist die Dreierkammer des Kantonsgerichts (Abteilung Strafrecht), wobei die Artikel 398 ff. StPO sinngemäss anwendbar sind.
 
-[^art_82-1]: SR 312.0
+[^art_82-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
 
 ###### § 83 Ersatzfreiheitsstrafen <a id="art-83"></a>
 
@@ -1180,7 +1200,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Hinsichtlich der Zusammensetzung und der Aufgaben der Sozialhilfebehörde gelten die Bestimmungen des Sozialhilfegesetzes[^art_92-1].
 
-[^art_92-1]: GS 34.143, SGS [850](https://bl.clex.ch/data/850/de)
+[^art_92-1]: GS 34.0143, SGS [850](https://bl.clex.ch/data/850/de)
 
 ###### § 93 … <a id="art-93"></a>
 
@@ -1264,7 +1284,7 @@ beschliesst:[^preamble-2]
 
 ###### § 102a Berichterstattung <a id="art-102a"></a>
 
-<sup>1</sup> Die Geschäftsprüfungskommission erstattet der Gemeindeversammlung jeweils im ersten Halbjahr Bericht über ihre Feststellungen im vergangenen Jahr.
+<sup>1</sup> Die Geschäftsprüfungskommission erstattet der Gemeindeversammlung jeweils im 1. Halbjahr Bericht über ihre Feststellungen im vergangenen Jahr.
 
 <sup>2</sup> Sie erstattet bei Feststellung schwerer Pflichtverletzung der zuständigen Aufsichtsinstanz Bericht.
 
@@ -1332,7 +1352,7 @@ beschliesst:[^preamble-2]
 
 <sup>3</sup> Durch Vereinbarung mit der Bürgergemeinde kann der Gemeindeschreiber bzw. die Gemeindeschreiberin mit der Schriftführung für die Bürgergemeinde beauftragt werden.
 
-[^art_108-1]: Instruktion vom 10. Dezember 1884 (SGS [180.10](https://bl.clex.ch/data/180.10/de)).
+[^art_108-1]: Instruktion vom 10. Dezember 1884 (SGS 180.10).
 
 ###### § 109 Aufgaben des Gemeindekassiers bzw. der Gemeindekassierin <a id="art-109"></a>
 
@@ -1414,7 +1434,7 @@ beschliesst:[^preamble-2]
 - g. Verfahrensbeschlüsse (Protokollgenehmigung, Traktandenliste, Eintreten, Überweisung, Rückweisung, Kenntnisnahme, Erheblicherklärung und dgl.).
 
 [^art_121-1]: GS 27.820, SGS [120](https://bl.clex.ch/data/120/de)
-[^art_121-2]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de)
+[^art_121-2]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de/art49)
 
 ##### § 122 Initiative <a id="art-122"></a>
 
@@ -1435,19 +1455,19 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Formulierte und nichtformulierte Begehren unterliegen der Urnenabstimmung nicht, wenn ihnen der Einwohnerrat Folge gibt. Vorbehalten bleiben das obligatorische und das fakultative Referendum.
 
-<sup>2</sup> Begehren, die der Einwohnerrat in der Sache ablehnt, sind innert eines Jahres seit Einreichung der Urnenabstimmung zu unterstellen. Der Einwohnerrat kann jedem Begehren einen Gegenvorschlag gegenüberstellen.
+<sup>2</sup> Begehren, die der Einwohnerrat in der Sache ablehnt, sind innert 1 Jahr seit Einreichung der Urnenabstimmung zu unterstellen. Der Einwohnerrat kann jedem Begehren einen Gegenvorschlag gegenüberstellen.
 
-<sup>3</sup> Hat das Volk einem nichtformulierten Begehren Folge gegeben, so hat der Einwohnerrat innert eines Jahres im Sinne des Begehrens zu beschliessen. Für diesen Beschluss bleiben das obligatorische und das fakultative Referendum vorbehalten.
+<sup>3</sup> Hat das Volk einem nichtformulierten Begehren Folge gegeben, so hat der Einwohnerrat innert 1 Jahr im Sinne des Begehrens zu beschliessen. Für diesen Beschluss bleiben das obligatorische und das fakultative Referendum vorbehalten.
 
 ##### § 124 Einzelinitiative <a id="art-124"></a>
 
-<sup>1</sup> Jeder oder jede Stimmberechtigte kann ein Initiativbegehren im Sinne von [[§ 122] stellen.
+<sup>1</sup> Jeder oder jede Stimmberechtigte kann ein Initiativbegehren im Sinne von § 122 stellen.
 
-<sup>2</sup> Der Einwohnerrat hat innert eines Jahres zu erklären, ob er das Initiativbegehren für erheblich erachtet.
+<sup>2</sup> Der Einwohnerrat hat innert 1 Jahr zu erklären, ob er das Initiativbegehren für erheblich erachtet.
 
 <sup>3</sup> Das unerheblich erklärte Initiativbegehren ist nicht weiter zu behandeln.
 
-<sup>4</sup> Das erheblich erklärte Initiativbegehren ist gemäss § 123 zu behandeln. Im Falle von § 123 Absatz 2 ist das Begehren innert eines Jahres seit der Erheblicherklärung der Urnenabstimmung zu unterstellen.
+<sup>4</sup> Das erheblich erklärte Initiativbegehren ist gemäss § 123 zu behandeln. Im Falle von § 123 Absatz 2 ist das Begehren innert 1 Jahr seit der Erheblicherklärung der Urnenabstimmung zu unterstellen.
 
 ##### § 125 Rechnungsprüfungs- und Geschäftsprüfungskommission <a id="art-125"></a>
 
@@ -1576,7 +1596,7 @@ beschliesst:[^preamble-2]
 
 #### § 138 Erlass und Handhabung von Strafbestimmungen <a id="art-138"></a>
 
-<sup>1</sup> Die Reglemente der Bürgergemeinde können Übertretungen ihrer Vorschriften unter Strafe stellen. Darin können Bussen bis 1000 Fr. angedroht werden.
+<sup>1</sup> Die Reglemente der Bürgergemeinde können Übertretungen ihrer Vorschriften unter Strafe stellen. Darin können Bussen bis CHF 1'000 angedroht werden.
 
 <sup>2</sup> Die Ahndung der Übertretungen obliegt dem Gemeinderat derjenigen Einwohnergemeinde, in deren Gebiet die Tat begangen worden ist. Hierbei sind die §§ 81 bis 83 anwendbar.
 
@@ -1630,7 +1650,7 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> …
 
-<sup>3</sup> Der Bürgerrat ist befugt, Ordnungsbussen auszusprechen.
+<sup>3</sup> Der Bürgerrat ist befugt, Bussen im Sinne der §§ 20 und 58 auszusprechen.
 
 ###### § 146 Bürgergemeindepräsident bzw. Bürgergemeindepräsidentin <a id="art-146"></a>
 
@@ -1680,7 +1700,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Die Gemeinden können Steuern nach Massgabe der einschlägigen gesetzlichen Vorschriften[^art_151-1] erheben.
 
-[^art_151-1]: Steuer- und Finanzgesetz vom 7. Februar 1974 (SGS [331](https://bl.clex.ch/data/331/de)); in Kraft seit 1. Januar 1975.
+[^art_151-1]: Steuer- und Finanzgesetz vom 7. Februar 1974 (GS 25.427, SGS [331](https://bl.clex.ch/data/331/de)); in Kraft seit 1. Januar 1975.
 
 #### § 152 Gebühren und weitere Abgaben <a id="art-152"></a>
 
@@ -1938,7 +1958,7 @@ beschliesst:[^preamble-2]
 
 <sup>3</sup> Die Kosten von Beweismassnahmen können einem bzw. einer Beteiligten auferlegt werden, wenn der Ausgang des Verfahrens dies rechtfertigt.
 
-<sup>4</sup> Verfahrenkosten können bis 5000 Fr. erhoben werden. Der Gemeinderat erlässt einen Gebührentarif.
+<sup>4</sup> Verfahrenkosten können bis CHF 5'000 erhoben werden. Der Gemeinderat erlässt einen Gebührentarif.
 
 <sup>5</sup> Die Gebührenhöhe bemisst sich grundsätzlich nach dem Verwaltungsaufwand, der nach dem Grundsatz der Gesamtkostendeckung zu berechnen ist.
 
@@ -1966,7 +1986,7 @@ beschliesst:[^preamble-2]
 
 <sup>4</sup> Bei Verfügungen, die nicht zur Geldzahlung oder Sicherheitsleistung verpflichten, lässt die Behörde bei Verzug des oder der Pflichtigen den durch die Verfügung angeordneten Zustand durch einen Dritten auf Kosten des Pflichtigen herstellen (Ersatzvornahme).
 
-[^art_171p-1]: GS 29.677, SGS [175](https://bl.clex.ch/data/175/de)
+[^art_171p-1]: GS 29.677, SGS [175](https://bl.clex.ch/data/175/de/art45)
 
 ## 8 Das Beschwerdeverfahren
 
@@ -1989,7 +2009,7 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Bei den übrigen Beschwerden gemäss § 172 Absatz 1 richtet sich die Kostenpflicht nach dem Verwaltungsverfahrensgesetz.
 
-[^art_172a-1]: GS 29.677, SGS [175](https://bl.clex.ch/data/175/de)
+[^art_172a-1]: GS 29.677, SGS [175](https://bl.clex.ch/data/175/de/art20)
 
 ### § 173 Legitimation <a id="art-173"></a>
 
@@ -2078,7 +2098,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Das Gesetz vom 7. September 1981[^art_182a-1] über die politischen Rechte wird wie folgt geändert: ...[^art_182a-2]
 
-[^art_182a-1]: GS 27.820, 30.763, SGS [120](https://bl.clex.ch/data/120/de)
+[^art_182a-1]: GS 27.820, SGS [120](https://bl.clex.ch/data/120/de), 30.763
 [^art_182a-2]: GS 32.285
 
 ### § 182b Änderung des Verwaltungsorganisationsgesetzes <a id="art-182b"></a>
@@ -2099,14 +2119,14 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Das Gesetz vom 30. Mai 1911[^art_182d-1] über die Einführung des Zivilgesetzbuches (EG ZGB) wird wie folgt geändert: ...[^art_182d-2]
 
-[^art_182d-1]: GS 16.104, SGS [211](https://bl.clex.ch/data/211/de)
+[^art_182d-1]: SGS 211, GS 16.104
 [^art_182d-2]: GS 32.285
 
 ### § 182e Änderung des Schulgesetzes <a id="art-182e"></a>
 
 <sup>1</sup> Das Schulgesetz vom 26. April 1979[^art_182e-1] wird wie folgt geändert: ...[^art_182e-2]
 
-[^art_182e-1]: GS 27.169, SGS [640](https://bl.clex.ch/data/640/de)
+[^art_182e-1]: SGS 640, GS 27.169
 [^art_182e-2]: GS 32.286
 
 ### § 182f Änderung des Feuerschutzgesetzes <a id="art-182f"></a>
@@ -2120,7 +2140,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Das Fürsorgegesetz vom 6. Mai 1974[^art_182g-1] wird wie folgt geändert: ...[^art_182g-2]
 
-[^art_182g-1]: GS 25.568, SGS [851](https://bl.clex.ch/data/851/de)
+[^art_182g-1]: SGS 851, GS 25.568
 [^art_182g-2]: GS 32.286
 
 ### § 182h Änderung des Bürgerrechtsgesetzes <a id="art-182h"></a>
@@ -2134,12 +2154,12 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Das Gesetz vom 7. März 1991[^art_182i-1] über den Schutz von Personendaten (Datenschutzgesetz) wird wie folgt geändert: ...[^art_182i-2]
 
-[^art_182i-1]: GS 30.625, SGS [162](https://bl.clex.ch/data/162/de)
+[^art_182i-1]: SGS 162, GS 30.625
 [^art_182i-2]: GS 32.287
 
 ### § 183 Stimm- und Wahlrecht der Frauen <a id="art-183"></a>
 
-<sup>1</sup> § 2 des Gesetzes über die Wahlen und Abstimmungen (Wahlgesetz) vom 26. November 1959[^art_183-1] erhält folgenden zweiten Absatz: ...[^art_183-2]
+<sup>1</sup> § 2 des Gesetzes über die Wahlen und Abstimmungen (Wahlgesetz) vom 26. November 1959[^art_183-1] erhält folgenden 2. Absatz: ...[^art_183-2]
 
 <sup>2</sup> § 3 des Gesetzes über die Wählbarkeit in Behörden und Beamtungen vom 4. April 1968[^art_183-3] wird aufgehoben.
 
@@ -2194,7 +2214,7 @@ Fundstelle: GS 24.293
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/526)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3334)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -2681,3 +2701,19 @@ Fundstelle: GS 24.293
 | 16.01.2014 | 01.01.2015 | § 83a | eingefügt | GS 2014.045 |
 | 16.01.2014 | 01.01.2015 | § 171p Abs. 2 | geändert | GS 2014.045 |
 | 16.01.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.045 |
+| 23.10.2014 | 01.07.2015 | § 20 Abs. 2 | geändert | GS 2015.038 |
+| 23.10.2014 | 01.07.2015 | § 20 Abs. 3 | geändert | GS 2015.038 |
+| 23.10.2014 | 01.07.2015 | § 46a Abs. 3 | geändert | GS 2015.038 |
+| 23.10.2014 | 01.07.2015 | § 58 Abs. 3 | geändert | GS 2015.038 |
+| 23.10.2014 | 01.07.2015 | § 70b | Titel geändert | GS 2015.038 |
+| 23.10.2014 | 01.07.2015 | § 70b Abs. 1 | geändert | GS 2015.038 |
+| 23.10.2014 | 01.07.2015 | § 70b Abs. 2 | geändert | GS 2015.038 |
+| 23.10.2014 | 01.07.2015 | § 70b Abs. 3 | geändert | GS 2015.038 |
+| 23.10.2014 | 01.07.2015 | § 70b Abs. 4 | eingefügt | GS 2015.038 |
+| 23.10.2014 | 01.07.2015 | § 70b Abs. 5 | eingefügt | GS 2015.038 |
+| 23.10.2014 | 01.07.2015 | § 81 Abs. 1 | geändert | GS 2015.038 |
+| 23.10.2014 | 01.07.2015 | § 81 Abs. 4 | aufgehoben | GS 2015.038 |
+| 23.10.2014 | 01.07.2015 | § 81a Abs. 2 | geändert | GS 2015.038 |
+| 23.10.2014 | 01.07.2015 | § 81c | eingefügt | GS 2015.038 |
+| 23.10.2014 | 01.07.2015 | § 145 Abs. 3 | geändert | GS 2015.038 |
+| 23.10.2014 | 01.07.2015 | Anhang 1 | Inhalt geändert | GS 2015.038 |
