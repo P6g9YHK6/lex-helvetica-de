@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Bereiche
 
@@ -18,6 +18,7 @@
 |---|---|---|---|---|
 | [413.21](413.21%20Mittelschulgesetz%20%28MSG%29.md) | Mittelschulgesetz | MSG | 2004-01-01 | 2014-08-01 |
 | [413.211](413.211%20Mittelschulverordnung%20%28MSV%29.md) | Mittelschulverordnung | MSV | 2005-05-01 | 2013-08-19 |
+| [413.211.1](413.211.1%20Disziplinarreglement%20der%20Mittelschulen.md) | Disziplinarreglement der Mittelschulen |  | 2015-08-01 | 2015-08-01 |
 | [413.212](413.212%20Verordnung%20%C3%BCber%20Subventionen%20an%20nichtstaatliche%20Mittelschulen.md) | Verordnung über Subventionen an nichtstaatliche Mittelschulen |  | 2003-08-18 | 2003-08-18 |
 | [413.222](413.222%20Schulordnung%20f%C3%BCr%20die%20Kantonale%20Maturit%C3%A4tsschule%20f%C3%BCr%20Erwachsene.md) | Schulordnung für die Kantonale Maturitätsschule für Erwachsene |  | 2005-08-22 | 2005-08-22 |
 | [413.227](413.227%20Vereinbarung%20zwischen%20dem%20Schweizerischen%20Bundesrat%2C%20im%20Namen%20der%20Regierung%20des%20Kantons%20Z%C3%BCrich%E2%80%A6.md) | Vereinbarung zwischen dem Schweizerischen Bundesrat, im Namen der Regierung des Kantons Zürich, und der Regierung der Italienischen Republik betreffend den Betrieb des schweizerisch-italienischen Liceo Artistico Zürich |  | 2006-01-16 | 2006-01-16 |
