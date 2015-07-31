@@ -4,36 +4,41 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2015-07-01"
+version_date: "2015-08-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 52 Verordnung zum Personalgesetz (Personalverordnung) 
+# Verordnung zum Personalgesetz
 
-## vom 24. September 2002* (Stand 1. Juli 2015)
+(Personalverordnung, PVO)
+
+vom 24.09.2002 (Stand 01.08.2015)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 22 Absatz 4, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^vom_24_september_2002_stand_1_juli_2015-1] sowie auf § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^vom_24_september_2002_stand_1_juli_2015-2],[^vom_24_september_2002_stand_1_juli_2015-3] auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 22 Absatz 4, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^preamble-1] sowie auf § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^preamble-2],
+
+auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_24_september_2002_stand_1_juli_2015-1]: SRL Nr. 51
-[^vom_24_september_2002_stand_1_juli_2015-2]: SRL Nr. 38
-[^vom_24_september_2002_stand_1_juli_2015-3]: Fassung des Ingresses gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 316). 
+[^preamble-1]: SRL Nr. [51](https://srl.lu.ch/data/51/de)
+[^preamble-2]: SRL Nr. [38](https://srl.lu.ch/data/38/de)
 
-## I. Allgemeine Bestimmungen
+## 1 Allgemeine Bestimmungen
 
-### § 1 <a id="art-1"></a>
+### § 1 Geltungsbereich <a id="art-1"></a>
 
-2
+<sup>1</sup> Diese Verordnung gilt für die Arbeitsverhältnisse der Angestellten gemäss § 1 des Personalgesetzes.
 
-### § 2 <a id="art-2"></a>
+<sup>2</sup> Soweit nichts anderes bestimmt ist, gelten für die Angestellten im Teilpensum sinngemäss dieselben Vorschriften wie für die Angestellten im Vollamt und berechnen sich die Ansprüche entsprechend dem Beschäftigungsgrad.
 
-Personalcontrolling
+<sup>3</sup> Besondere rechtsetzende Bestimmungen des Kantons und der übrigen Gemeinwesen bleiben vorbehalten.
+
+### § 2 Personalcontrolling <a id="art-2"></a>
 
 <sup>1</sup> Die Umsetzung der Personalpolitik wird durch das Personalcontrolling unterstützt. Der Regierungsrat, die Departemente, die Dienststellen und die Gerichte legen jährlich personalpolitische Ziele fest und überprüfen deren Wirksamkeit.
 
@@ -41,41 +46,42 @@ Personalcontrolling
 
 <sup>3</sup> Die Dienststellen und die Gerichte treffen die notwendigen Massnahmen.
 
-<sup>4</sup> Die Dienststelle Personal[^art_2-1] unterstützt die zuständigen Stellen bei der Umsetzung des Personalcontrollings. Sie ist für die Weiterentwicklung des Personalcontrolling- Konzeptes nach den Vorgaben des Regierungsrates zuständig.
+<sup>4</sup> Die Dienststelle Personal[^art_2-1] unterstützt die zuständigen Stellen bei der Umsetzung des Personalcontrollings. Sie ist für die Weiterentwicklung des Personalcontrolling-Konzeptes nach den Vorgaben des Regierungsrates zuständig.
 
 <sup>5</sup> Die Personalorganisationen sind gemäss § 61 des Personalgesetzes in das Personalcontrolling einzubeziehen.
 
-[^art_2-1]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 2, 11, 21, 27, 52, 53, 55–61c, 65, 70 und 77 die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt. 
+[^art_2-1]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde in den §§ 2, 11, 21, 27, 52, 53, 55–61c, 65, 70 und 77 die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt.
 
-## II. Arbeitsverhältnis
+## 2 Arbeitsverhältnis
 
-### 1. Begründung der Anstellung
+### 2.1 Begründung der Anstellung
 
-#### § 3 <a id="art-3"></a>
-
-Annahme der Wahl und Wahlurkunde
+#### § 3 Annahme der Wahl und Wahlurkunde <a id="art-3"></a>
 
 <sup>1</sup> Die Wahl kann schriftlich oder mündlich angenommen werden.
 
 <sup>2</sup> Die Angestellten erhalten nach der Begründung oder der Umgestaltung des Arbeitsverhältnisses eine Wahlurkunde, welche die wesentlichen Bestandteile des Arbeitsverhältnisses enthält.
 
-#### 3
+#### § 4 Begründung durch Vertrag <a id="art-4"></a>
 
-##### § 4 <a id="art-4"></a>
+<sup>1</sup> Ein Arbeitsverhältnis kann durch öffentlich-rechtlichen Vertrag begründet werden, wenn
 
-e. die Besoldung ganz oder teilweise aus Drittmitteln finanziert wird oder f. das Arbeitsverhältnis vom Gemeinwesen und von dritter Seite gemeinsam getragen wird.
+- a. eine inhaltlich und zeitlich begrenzte Aufgabe zu erfüllen ist,
+- b. der Arbeitsplatz wiederholt zu wechseln sein wird,
+- c. der Arbeitsraum durch die Angestellte oder den Angestellten zur Verfügung gestellt werden muss,
+- d. ein besonderer Arbeitsplatz gemäss § 62 des Personalgesetzes besetzt wird,
+- e. die Besoldung ganz oder teilweise aus Drittmitteln finanziert wird oder
+- f. das Arbeitsverhältnis vom Gemeinwesen und von dritter Seite gemeinsam getragen wird.
 
 <sup>2</sup> Wird im Vertrag vom Personalgesetz im Rahmen von § 8 Absatz 2 des Personalgesetzes abgewichen, sind die zwingenden Vorschriften des Obligationenrechts einzuhalten.
 
 <sup>3</sup> Der Vertrag bedarf zu seiner Gültigkeit der Schriftform.
 
-### 2. Dienstverhältnisse für besondere Funktionen
+### 2.2 Dienstverhältnisse für besondere Funktionen
 
-#### § 5[^art_5-1] <a id="art-5"></a>
+#### § 5 Kommissionsmitglieder und Angestellte mit bestimmten Funktionen im Nebenamt <a id="art-5"></a>
 
-Kommissionsmitglieder und Angestellte mit bestimmten Funktionen im Nebenamt
-
-<sup>1</sup> Kommissionsmitglieder und Angestellte, welche die im Anhang 3 der Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^art_5-2] aufgeführten Funktionen im Nebenamt ausüben, haben Anspruch auf Entschädigung ihrer Arbeitsleistung und auf Spesenersatz. Weitere vermögensrechtliche Ansprüche haben sie nicht. Soweit das Arbeitspensum der Kommissionsmitglieder und der Angestellten im Nebenamt im Kalenderjahr mehr als 180 Stunden beträgt, haben sie die gleichen Rechte wie die übrigen Angestellten.
+<sup>1</sup> Kommissionsmitglieder und Angestellte, welche die im Anhang 3 der Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^art_5-1] aufgeführten Funktionen im Nebenamt ausüben, haben Anspruch auf Entschädigung ihrer Arbeitsleistung und auf Spesenersatz. Weitere vermögensrechtliche Ansprüche haben sie nicht. Soweit das Arbeitspensum der Kommissionsmitglieder und der Angestellten im Nebenamt im Kalenderjahr mehr als 180 Stunden beträgt, haben sie die gleichen Rechte wie die übrigen Angestellten.
 
 <sup>2</sup> Ist nichts anderes bestimmt, werden Kommissionsmitglieder und die Angestellten im Nebenamt gemäss Absatz 1 auf eine Amtsdauer von vier Jahren gewählt. Die Bestimmungen über die Beendigung aus Altersgründen gemäss § 22 des Personalgesetzes sind auf sie nicht anwendbar.
 
@@ -83,60 +89,41 @@ Kommissionsmitglieder und Angestellte mit bestimmten Funktionen im Nebenamt
 
 <sup>4</sup> Gehört die Kommissionstätigkeit zum Aufgabenbereich eines oder einer Angestellten, gilt die Teilnahme als Arbeitszeit und es besteht kein Anspruch auf Entschädigung.
 
-[^art_5-1]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 316).
-[^art_5-2]: SRL Nr. 73a. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^art_5-1]: SRL Nr. [73a](https://srl.lu.ch/data/73a/de). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
-#### § 5a[^art_5a-1] <a id="art-5a"></a>
+#### § 5a … <a id="art-5a"></a>
 
-4
+#### § 6 Aushilfen <a id="art-6"></a>
 
-[^art_5a-1]: Aufgehoben durch Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 224).
+<sup>1</sup> Aushilfen für Arbeitseinsätze von bis zu sechs Monaten werden mit Vertrag angestellt, der sich nach den Bestimmungen des Einzelarbeitsvertrages des Obligationenrechts richtet. Dauert die Anstellung länger als sechs Monate oder wird sie über diesen Zeitraum hinaus verlängert, wird ein befristetes Arbeitsverhältnis gemäss Personalgesetz begründet. Es besteht kein Anspruch auf Dienstaltersgeschenke.
 
-#### Aushilfen
+#### § 7 Praktikantinnen und Praktikanten <a id="art-7"></a>
 
-##### § 6 <a id="art-6"></a>
+<sup>1</sup> Praktikantinnen und Praktikanten werden befristet in einem beiderseits auflösbaren Arbeitsverhältnis mit einer Probezeit von drei Monaten angestellt. Der Ferienanspruch beträgt fünf Wochen pro Kalenderjahr. Die Fortzahlung der Besoldung bei Krankheit und Unfall dauert im ersten Ausbildungsjahr einen Monat, ab dem zweiten Ausbildungsjahr drei Monate. Die Beendigungsfristen des Arbeitsverhältnisses richten sich nach den Bestimmungen des Einzelarbeitsvertrages des Obligationenrechts. Es besteht kein Anspruch auf Dienstaltersgeschenke.
 
-Aushilfen für Arbeitseinsätze von bis zu sechs Monaten werden mit Vertrag angestellt, der sich nach den Bestimmungen des Einzelarbeitsvertrages des Obligationenrechts richtet. Dauert die Anstellung länger als sechs Monate oder wird sie über diesen Zeitraum hinaus verlängert, wird ein befristetes Arbeitsverhältnis gemäss Personalgesetz begründet. Es besteht kein Anspruch auf Dienstaltersgeschenke.
+#### § 8 Auszubildende in einem Lehrverhältnis <a id="art-8"></a>
 
-#### Praktikantinnen und Praktikanten
+<sup>1</sup> Das Arbeitsverhältnis von Auszubildenden in einem Lehrverhältnis wird durch Vertrag mit einer Probezeit von drei Monaten begründet. Die zwingenden Bestimmungen des Obligationenrechts zum Lehrvertrag sind einzuhalten. Der Ferienanspruch beträgt fünf Wochen pro Kalenderjahr. Die Fortzahlung der Besoldung bei Krankheit und Unfall dauert im ersten Ausbildungsjahr einen Monat, ab dem zweiten Ausbildungsjahr drei Monate. Es besteht kein Anspruch auf Dienstaltersgeschenke.
 
-##### § 7 <a id="art-7"></a>
+#### § 8a Angestellte an einem besonderen Arbeitsplatz <a id="art-8a"></a>
 
-Praktikantinnen und Praktikanten werden befristet in einem beiderseits auflösbaren Arbeitsverhältnis mit einer Probezeit von drei Monaten angestellt. Der Ferienanspruch beträgt fünf Wochen pro Kalenderjahr. Die Fortzahlung der Besoldung bei Krankheit und Unfall dauert im ersten Ausbildungsjahr einen Monat, ab dem zweiten Ausbildungsjahr drei Monate. Die Beendigungsfristen des Arbeitsverhältnisses richten sich nach den Bestimmungen des Einzelarbeitsvertrages des Obligationenrechts. Es besteht kein Anspruch auf Dienstaltersgeschenke.
+<sup>1</sup> Für Angestellte an einem besonderen Arbeitsplatz gemäss § 62 des Personalgesetzes ist § 9 Absatz 2 des Personalgesetzes nicht anwendbar. Sie können befristet in einem beiderseits auflösbaren Arbeitsverhältnis von bis zu fünf Jahren angestellt werden. Die Befristung kann um maximal drei Jahre verlängert werden. Das Arbeitsverhältnis endet spätestens am Monatsende nach der Erfüllung des 63. Altersjahres. Die zuständige Behörde kann im Einzelfall Angestellte bis zur Erfüllung des 65. Altersjahres beschäftigen.
 
-#### Auszubildende in einem Lehrverhältnis
+#### § 9 Assistentinnen und Assistenten an den Hochschulen <a id="art-9"></a>
 
-##### § 8 <a id="art-8"></a>
+<sup>1</sup> Assistentinnen und Assistenten an den Hochschulen werden befristet in einem beiderseits auflösbaren Arbeitsverhältnis von bis zu fünf Jahren angestellt. Dieses kann nach einer Funktionsänderung für maximal fünf Jahre verlängert werden.
 
-Das Arbeitsverhältnis von Auszubildenden in einem Lehrverhältnis wird durch Vertrag mit einer Probezeit von drei Monaten begründet. Die zwingenden Bestimmungen des Obligationenrechts zum Lehrvertrag sind einzuhalten. Der Ferienanspruch beträgt fünf Wochen pro Kalenderjahr. Die Fortzahlung der Besoldung bei Krankheit und Unfall dauert im ersten Ausbildungsjahr einen Monat, ab dem zweiten Ausbildungsjahr drei Monate. Es besteht kein Anspruch auf Dienstaltersgeschenke.
+#### § 9a Befristete Anstellungen an Schulen der Tertiär- und Quartärstufe <a id="art-9a"></a>
 
-#### Angestellte an einem besonderen Arbeitsplatz
+<sup>1</sup> Auf befristete nebenamtliche Arbeitsverhältnisse von Lehrpersonen an Schulen der Tertiär- und Quartärstufe ist § 9 Absatz 2 des Personalgesetzes nicht anwendbar.
 
-##### § 8a[^art_8a-1] <a id="art-8a"></a>
+#### § 10 Rechtsnatur der Anstellung <a id="art-10"></a>
 
-Für Angestellte an einem besonderen Arbeitsplatz gemäss § 62 des Personalgesetzes ist § 9 Absatz 2 des Personalgesetzes nicht anwendbar. Sie können befristet in einem beiderseits auflösbaren Arbeitsverhältnis von bis zu fünf Jahren angestellt werden. Die Befristung kann um maximal drei Jahre verlängert werden. Das Arbeitsverhältnis endet spätestens am Monatsende nach der Erfüllung des 63. Altersjahres. Die zuständige Behörde kann im Einzelfall Angestellte bis zur Erfüllung des 65. Altersjahres beschäftigen.
+<sup>1</sup> Die Dienstverhältnisse für besondere Funktionen sind öffentlich-rechtlicher Natur. Soweit keine besonderen Vorschriften bestehen, sind die Bestimmungen des Personalgesetzes und seiner Verordnungen sinngemäss anwendbar.
 
-[^art_8a-1]: Eingefügt durch Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 316).
+## 3 Arbeitszeit
 
-#### 5
-
-##### § 9 <a id="art-9"></a>
-
-##### § 9a[^art_9a-1] <a id="art-9a"></a>
-
-Befristete Anstellungen an Schulen der Tertiär- und Quartärstufe Auf befristete nebenamtliche Arbeitsverhältnisse von Lehrpersonen an Schulen der Tertiär- und Quartärstufe ist § 9 Absatz 2 des Personalgesetzes nicht anwendbar.
-
-[^art_9a-1]: Fassung gemäss Änderung vom 1. Oktober 2010, in Kraft seit dem 1. November 2010 (G 2010 239).
-
-##### § 10 <a id="art-10"></a>
-
-Rechtsnatur der Anstellung Die Dienstverhältnisse für besondere Funktionen sind öffentlich-rechtlicher Natur. Soweit keine besonderen Vorschriften bestehen, sind die Bestimmungen des Personalgesetzes und seiner Verordnungen sinngemäss anwendbar.
-
-## III. Arbeitszeit
-
-### § 11 <a id="art-11"></a>
-
-Grundsatz
+### § 11 Grundsatz <a id="art-11"></a>
 
 <sup>1</sup> Die allgemeine wöchentliche Arbeitszeit der Angestellten im Vollamt beträgt im Jahresdurchschnitt 42 Stunden, die allgemeine tägliche Arbeitszeit 8,4 Stunden. Die Dienststelle Personal errechnet unter Berücksichtigung der allgemeinen wöchentlichen Arbeitszeit und der arbeitsfreien Tage die jährliche Soll-Arbeitszeit.
 
@@ -146,54 +133,58 @@ Grundsatz
 
 <sup>4</sup> Bei einer täglichen Arbeitszeit von mehr als 6 Stunden ist ein Unterbruch der Arbeit von mindestens 30 Minuten einzuhalten. Dieser gilt nicht als Arbeitszeit.
 
-### § 12 <a id="art-12"></a>
+### § 12 Besondere Regelung der Arbeitszeit <a id="art-12"></a>
 
-6
+<sup>1</sup> Die Vorsteherin oder der Vorsteher der Dienststelle kann unter Berücksichtigung der Mitspracherechte der Angestellten gemäss § 61 des Personalgesetzes abweichende schriftliche Weisungen erlassen, falls die Dienststelle
 
-<sup>3</sup> Von den §§ 11 Absätze 1 und 3, 14 Absatz 1, 15 Absätze 2–5 sowie 16–19 darf nicht abgewichen werden.[^art_12-1]
+- a. aus betrieblichen Gründen an feste Arbeitszeiten gebunden ist und der Dienstbetrieb nicht anders sichergestellt werden kann,
+- b. aus betrieblichen Gründen an Schichtarbeit oder Dienstpläne gebunden ist,
+- c. aufgrund saisonaler Schwankungen im Arbeitsanfall die Arbeitszeit anpassen muss,
+- d. aufgrund ihres Leistungsauftrags darauf angewiesen ist.
 
-[^art_12-1]: Fassung gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 412).
+<sup>2</sup> Die Befugnis zur besonderen Regelung der Arbeitszeit steht auch den Gerichten zu.
 
-### Allgemeine tägliche Arbeitszeit
+<sup>3</sup> Von den §§ 11 Absätze 1 und 3, 14 Absatz 1, 15 Absätze 2–5 sowie 16–19 darf nicht abgewichen werden.
 
-#### § 13 <a id="art-13"></a>
+### § 13 Allgemeine tägliche Arbeitszeit <a id="art-13"></a>
 
 <sup>1</sup> Die tägliche Arbeit ist von Montag bis Freitag zwischen 6.00 Uhr und 20.00 Uhr zu leisten. Aus betrieblichen Gründen können Blockzeiten definiert werden. Vorbehalten bleibt eine besondere Regelung der Arbeitszeit gemäss § 12.
 
 <sup>2</sup> Die Angestellten, die ihre Arbeitszeit frei wählen, haben keinen Anspruch auf eine Vergütung gemäss § 18 der Besoldungsverordnung für das Staatspersonal.
 
-### Arbeitszeitsaldo
-
-#### § 14 <a id="art-14"></a>
+### § 14 Arbeitszeitsaldo <a id="art-14"></a>
 
 <sup>1</sup> Ein positiver oder negativer Arbeitszeitsaldo errechnet sich aus der Differenz zwischen der tatsächlich geleisteten Arbeitszeit und der täglichen Soll-Arbeitszeit.
 
-<sup>2</sup> Der positive Arbeitszeitsaldo darf Ende Monat 75 Stunden nicht überschreiten. Ein höherer Saldo ist weder auf den nächsten Monat übertragbar noch wird er ausbezahlt. In begründeten Fällen kann die zuständige Behörde Ausnahmen bewilligen.[^art_14-1]
+<sup>2</sup> Der positive Arbeitszeitsaldo darf Ende Monat 75 Stunden nicht überschreiten. Ein höherer Saldo ist weder auf den nächsten Monat übertragbar noch wird er ausbezahlt. In begründeten Fällen kann die zuständige Behörde Ausnahmen bewilligen.
 
-<sup>3</sup> Der negative Arbeitszeitsaldo darf Ende Monat 30 Stunden nicht überschreiten. In begründeten Fällen kann die zuständige Behörde Ausnahmen oder unbesoldeten Urlaub bewilligen.[^art_14-2]
+<sup>3</sup> Der negative Arbeitszeitsaldo darf Ende Monat 30 Stunden nicht überschreiten. In begründeten Fällen kann die zuständige Behörde Ausnahmen oder unbesoldeten Urlaub bewilligen.
 
-[^art_14-1]: Fassung gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 412).
-[^art_14-2]: Fassung gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 412).
+### § 15 Ausgleich des Arbeitszeitsaldos <a id="art-15"></a>
 
-#### § 15 <a id="art-15"></a>
+<sup>1</sup> Ein positiver Arbeitszeitsaldo ist durch Verkürzung der täglichen Soll-Arbeitszeit zu kompensieren. Ein ganz- oder halbtägiger Ausgleich ist an insgesamt 20 Arbeitstagen pro Jahr möglich. § 36 Absatz 3 findet sinngemäss Anwendung.
 
-7
+<sup>2</sup> Die Vergütung eines positiven Arbeitszeitsaldos muss von der zuständigen Behörde bewilligt werden; vorbehalten bleiben die Absätze 3–5. Ein negativer Arbeitszeitsaldo führt spätestens im Zeitpunkt der Beendigung des Arbeitsverhältnisses zu einer Besoldungsrückforderung.
 
-<sup>4</sup> Angestellten der Funktionsgruppe II, die eine Fachleitungs- oder Leitungsfunktion gemäss Anhang 1 der Besoldungsverordnung für das Staatspersonal ausüben, darf die Vergütung eines positiven Arbeitszeitsaldos nur in den folgenden Fällen bewilligt werden: a. bei Beendigung des Arbeitsverhältnisses, b. bei ausserordentlichem Arbeitsanfall infolge umfangreicher Projekte und Aufgaben, c. bei Übernahme von Stellvertretungsaufgaben infolge vorübergehender Vakanzen.<sup>16</sup>
+<sup>3</sup> Angestellte der Funktionsgruppen Ia und Ib gemäss § 2 der Besoldungsordnung für das Staatspersonal vom 12. September 2011[^art_15-1] und Angestellte gemäss Anhang 2a der Besoldungsverordnung für das Staatspersonal vom 24. September 2002 haben keinen Anspruch auf Vergütung des positiven Arbeitszeitsaldos.
 
-<sup>5</sup> Die Vergütung eines positiven Arbeitszeitsaldos gemäss Absatz 4 muss vom zuständigen Departement, von der Staatskanzlei beziehungsweise vom obersten Gericht bewilligt werden, wenn eine einmalige Vergütung den Betrag von 5000 Franken oder die Vergütungen pro Kalenderjahr den Betrag von 10000 Franken übersteigen.<sup>17</sup>
+<sup>4</sup> Angestellten der Funktionsgruppe II, die eine Fachleitungs- oder Leitungsfunktion gemäss Anhang 1 der Besoldungsverordnung für das Staatspersonal ausüben, darf die Vergütung eines positiven Arbeitszeitsaldos nur in den folgenden Fällen bewilligt werden:
 
-#### § 16 <a id="art-16"></a>
+- a. bei Beendigung des Arbeitsverhältnisses,
+- b. bei ausserordentlichem Arbeitsanfall infolge umfangreicher Projekte und Aufgaben,
+- c. bei Übernahme von Stellvertretungsaufgaben infolge vorübergehender Vakanzen.
 
-Abwesenheiten
+<sup>5</sup> Die Vergütung eines positiven Arbeitszeitsaldos gemäss Absatz 4 muss vom zuständigen Departement, von der Staatskanzlei beziehungsweise vom obersten Gericht bewilligt werden, wenn eine einmalige Vergütung den Betrag von 5000 Franken oder die Vergütungen pro Kalenderjahr den Betrag von 10 000 Franken übersteigen.
+
+[^art_15-1]: SRL Nr. [73](https://srl.lu.ch/data/73/de)
+
+### § 16 Abwesenheiten <a id="art-16"></a>
 
 <sup>1</sup> Private Abwesenheiten sind nicht an die Arbeitszeit anzurechnen. Vorbehalten bleiben unaufschiebbare private Verpflichtungen nach § 42 Absatz 1.
 
 <sup>2</sup> Bei besoldeten Abwesenheiten, insbesondere bei Arbeitsverhinderung infolge Krankheit oder Unfall bei Schichtarbeit und bei Arbeit nach Dienstplan (inklusive Kompensationstagen), werden pro Tag maximal 8,4 Stunden und pro Halbtag 4,2 Stunden angerechnet.
 
-#### § 17 <a id="art-17"></a>
-
-Überstunden
+### § 17 Überstunden <a id="art-17"></a>
 
 <sup>1</sup> Als Überstunden gilt die Arbeitszeit, die bei der Arbeit nach Dienstplan oder bei Schichtarbeit auf Anordnung der vorgesetzten Person über die persönliche Arbeitsverpflichtung hinaus geleistet wird. Die oder der Angestellte ist verpflichtet, in besonderen Fällen Überstunden in zumutbarem Ausmass zu leisten.
 
@@ -203,45 +194,37 @@ Abwesenheiten
 
 <sup>4</sup> Der Anspruch auf Ausgleich oder Vergütung muss spätestens ein Jahr nach der Leistung der Überstunden geltend gemacht werden.
 
-<sup>16</sup> <sup>Gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 412), wurde</sup> Absatz 2 neu gefasst und die Absätze 3–5 wurden eingefügt.
-
-<sup>17</sup> <sup>Gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 412), wurde</sup> Absatz 2 neu gefasst und die Absätze 3–5 wurden eingefügt. 8
-
 <sup>5</sup> Die zuständige Behörde kann in begründeten Fällen zusätzlich zu den in Absatz 1 genannten Arbeitsverhältnissen einen positiven Arbeitssaldo als Überstunden bezeichnen.
 
-#### § 18 <a id="art-18"></a>
+### § 18 Arbeitsfreie Tage <a id="art-18"></a>
 
-Arbeitsfreie Tage
+<sup>1</sup> Arbeitsfrei sind
 
-<sup>1</sup> Arbeitsfrei sind a. Sonntage, b. Neujahr, Berchtoldstag, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Fronleichnam, 1. August, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis,
-
-- 24. Dezember, Weihnachten, Stephanstag, 31. Dezember, Patroziniumsfest der Kirchgemeinde des Arbeitsortes,
-
-c. Nachmittag des Schmutzigen Donnerstags, Nachmittag des Güdismontags.
+- a. Sonntage,
+- b. Neujahr, Berchtoldstag, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Fronleichnam, 1. August, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis, 24. Dezember, Weihnachten, Stephanstag, 31. Dezember, Patroziniumsfest der Kirchgemeinde des Arbeitsortes,
+- c. Nachmittag des Schmutzigen Donnerstags, Nachmittag des Güdismontags.
 
 <sup>2</sup> Vorbehalten bleibt die besondere Regelung der Arbeitszeit gemäss § 12 Absatz 1.
 
 <sup>3</sup> Die Angestellten, welche die arbeitsfreien Tage ganz oder teilweise nicht beziehen können, haben Anspruch auf regelmässige freie Tage, insbesondere auf mindestens ein arbeitsfreies Wochenende pro Monat.
 
-#### § 19 <a id="art-19"></a>
-
-Arbeitszeitkontrolle
+### § 19 Arbeitszeitkontrolle <a id="art-19"></a>
 
 <sup>1</sup> Die Angestellten haben über die geleisteten Arbeitsstunden eine Arbeitszeitkontrolle zu führen.
 
 <sup>2</sup> Die Organisation und die Überwachung der Arbeitszeitkontrolle werden von der Vorsteherin oder dem Vorsteher der Dienststelle oder vom Gericht festgelegt.
 
-## IV. Arbeitsverhinderung
+## 4 Arbeitsverhinderung
 
-### 1. Arbeitsverhinderung wegen Arbeitsunfähigkeit
+### 4.1 Arbeitsverhinderung wegen Arbeitsunfähigkeit
 
-#### § 20 <a id="art-20"></a>
+#### § 20 Arbeitsunfähigkeit <a id="art-20"></a>
 
-Arbeitsunfähigkeit Ganz oder teilweise arbeitsunfähig ist, wer infolge Krankheit oder Unfall seine berufliche Tätigkeit nicht oder nur teilweise ausüben kann.
+<sup>1</sup> Ganz oder teilweise arbeitsunfähig ist, wer infolge Krankheit oder Unfall seine berufliche Tätigkeit nicht oder nur teilweise ausüben kann.
 
-#### § 21 <a id="art-21"></a>
+#### § 21 Meldung und Abklärung <a id="art-21"></a>
 
-9
+<sup>1</sup> Die Arbeitsunfähigkeit und die Wiederaufnahme der Arbeit sind der vorgesetzten Person unverzüglich zu melden.
 
 <sup>2</sup> Dauert die Arbeitsunfähigkeit bei Krankheit länger als sieben und bei Unfall länger als drei aufeinander folgende Kalendertage, hat die oder der Angestellte der zuständigen Behörde ein Arztzeugnis einzureichen. Dauert die Arbeitsunfähigkeit an, muss regelmässig ein Arztzeugnis eingereicht werden.
 
@@ -251,9 +234,7 @@ Arbeitsunfähigkeit Ganz oder teilweise arbeitsunfähig ist, wer infolge Krankhe
 
 <sup>5</sup> Leistungen sowie jede Leistungsänderung von in- und ausländischen Sozialversicherungen sind der zuständigen Behörde bei deren Ankündigung oder Vollzug unverzüglich zu melden.
 
-#### § 22 <a id="art-22"></a>
-
-Vertrauensärztliche Untersuchung
+#### § 22 Vertrauensärztliche Untersuchung <a id="art-22"></a>
 
 <sup>1</sup> Die vertrauensärztliche Untersuchung dient der Abklärung des gesundheitlichen Zustands und der Arbeitsfähigkeit der oder des Angestellten.
 
@@ -263,9 +244,7 @@ Vertrauensärztliche Untersuchung
 
 <sup>4</sup> Die Kosten für die Untersuchung werden vom Gemeinwesen getragen.
 
-#### § 23 <a id="art-23"></a>
-
-Fortzahlung der Besoldung bei Arbeitsunfähigkeit
+#### § 23 Fortzahlung der Besoldung bei Arbeitsunfähigkeit <a id="art-23"></a>
 
 <sup>1</sup> Bei Arbeitsunfähigkeit wird der oder dem Angestellten ab dem ersten Tag der Arbeitsunfähigkeit während maximal 730 Kalendertagen die Besoldung inklusive allfälliger Sozialzulagen fortbezahlt.
 
@@ -273,19 +252,15 @@ Fortzahlung der Besoldung bei Arbeitsunfähigkeit
 
 <sup>3</sup> In der Probezeit wird die Besoldung während eines Monats fortbezahlt.
 
-<sup>4</sup> Für die Berechnung der Besoldung ist die tägliche Soll-Arbeitszeit und bei wiederholt wechselndem Beschäftigungsgrad die durchschnittliche Besoldung während der letzten zwölf Monate massgebend. 10
+<sup>4</sup> Für die Berechnung der Besoldung ist die tägliche Soll-Arbeitszeit und bei wiederholt wechselndem Beschäftigungsgrad die durchschnittliche Besoldung während der letzten zwölf Monate massgebend.
 
-#### Entschädigung bei dauernder Arbeitsunfähigkeit
-
-##### § 24 <a id="art-24"></a>
+#### § 24 Entschädigung bei dauernder Arbeitsunfähigkeit <a id="art-24"></a>
 
 <sup>1</sup> Wird das Arbeitsverhältnis bei dauernder Arbeitsunfähigkeit vor Ablauf der Frist gemäss § 23 Absatz 1 aufgelöst oder umgestaltet, wird bis zum Ablauf der Frist eine Entschädigung in der Höhe der Fortzahlung der Besoldung inklusive allfälliger Sozialzulagen ausgerichtet, sofern die Arbeitsunfähigkeit für die ganze Zeitdauer ausgewiesen ist und das Arbeitsverhältnis für diese Zeitdauer oder unbefristet eingegangen worden ist.
 
 <sup>2</sup> Wird das Arbeitsverhältnis der oder des auf Amtsdauer gewählten Angestellten bei dauernder Arbeitsunfähigkeit vor Ablauf der Frist von § 23 Absatz 1 aufgelöst oder endet es mit Ablauf der Amtsdauer, wird bis zum Ablauf der Frist im Sinn von Absatz 1 eine Entschädigung ausgerichtet.
 
-#### Fortzahlung der Besoldung bei erneuter Arbeitsunfähigkeit
-
-##### § 25 <a id="art-25"></a>
+#### § 25 Fortzahlung der Besoldung bei erneuter Arbeitsunfähigkeit <a id="art-25"></a>
 
 <sup>1</sup> Beträgt die Arbeitsfähigkeit zwischen zwei Perioden der Arbeitsunfähigkeit im Durchschnitt mindestens 90 Prozent des Beschäftigungsgrades und dauert sie zwölf oder mehr Monate, besteht bei der erneuten Arbeitsunfähigkeit wiederum Anspruch auf die Besoldung während maximal 730 Kalendertagen.
 
@@ -293,85 +268,108 @@ Fortzahlung der Besoldung bei Arbeitsunfähigkeit
 
 <sup>3</sup> Die zuständige Behörde kann die Frist nach Ablauf von 730 Tagen verlängern, wenn vertrauensärztlich festgestellt wird, dass die volle Arbeitsfähigkeit in der bisherigen Funktion in absehbarer Zeit wiedererlangt wird.
 
-#### 11
+#### § 26 Fortzahlung der Besoldung nach Umgestaltung des Arbeitsverhältnisses <a id="art-26"></a>
 
-##### § 26 <a id="art-26"></a>
+<sup>1</sup> Wird das Arbeitsverhältnis infolge Arbeitsunfähigkeit umgestaltet und beträgt die Arbeitsfähigkeit nach der Umgestaltung während zwölf Monaten im Durchschnitt mindestens 90 Prozent des Beschäftigungsgrades, besteht bei erneuter Arbeitsunfähigkeit wiederum Anspruch auf die Besoldung während maximal 730 Kalendertagen. Werden diese Voraussetzungen nicht erfüllt, reduziert sich der Anspruch auf Fortzahlung der Besoldung auf maximal 365 Kalendertage.
 
-##### § 27 <a id="art-27"></a>
+#### § 27 Abtretung Leistungen Dritter <a id="art-27"></a>
 
-Abtretung Leistungen Dritter Während der Dauer der Fortzahlung der Besoldung sowie der Ausrichtung einer Entschädigung gemäss § 24 fallen Taggeld- und Rentenleistungen in- und ausländischer Sozialversicherer an das Gemeinwesen und werden, sofern sie bereits ausbezahlt worden sind, mit dem Lohn verrechnet. Die Angestellten sind verpflichtet, entsprechende Ansprüche geltend zu machen und die Dienststelle Personal oder gegebenenfalls die Stelle gemäss § 61 umgehend darüber zu informieren.
+<sup>1</sup> Während der Dauer der Fortzahlung der Besoldung sowie der Ausrichtung einer Entschädigung gemäss § 24 fallen Taggeld- und Rentenleistungen in- und ausländischer Sozialversicherer an das Gemeinwesen und werden, sofern sie bereits ausbezahlt worden sind, mit dem Lohn verrechnet. Die Angestellten sind verpflichtet, entsprechende Ansprüche geltend zu machen und die Dienststelle Personal oder gegebenenfalls die Stelle gemäss § 61 umgehend darüber zu informieren.
 
-##### § 28 <a id="art-28"></a>
+#### § 28 Abschluss einer Versicherung <a id="art-28"></a>
 
-Abschluss einer Versicherung Die Leistungen gemäss den §§ 23–26 sind auch für den Fall geschuldet, dass das Gemeinwesen eine Versicherung betreffend seine Angestellten abschliesst. Anders lautende Erlasse des Gemeinwesens bleiben vorbehalten.
+<sup>1</sup> Die Leistungen gemäss den §§ 23–26 sind auch für den Fall geschuldet, dass das Gemeinwesen eine Versicherung betreffend seine Angestellten abschliesst. Anders lautende Erlasse des Gemeinwesens bleiben vorbehalten.
 
-### 2. Arbeitsverhinderung wegen Dienstleistung
+### 4.2 Arbeitsverhinderung wegen Dienstleistung
 
-#### § 29 <a id="art-29"></a>
+#### § 29 Dienstleistungen <a id="art-29"></a>
 
-Dienstleistungen Dienstleistungen im Sinn dieser Verordnung sind a. Militärdienst in der schweizerischen Armee und ziviler Ersatzdienst, b. Instruktions- und Pflichtdienste im Zivilschutz, c. humanitäre Einsätze (im Rahmen friedenserhaltender Aktionen und Guter Dienste des Bundes, des IKRK und im Schweizerischen Katastrophenhilfskorps), d. ausserschulische Jugendarbeit in einer kulturellen, sozialen oder sportlichen Organisation sowie die dazu notwendige Aus- und Weiterbildung, e. eidgenössische und kantonale Leiterinnen- und Leiterkurse von «Jugend und Sport», f. Kurse für Jungschützenleiterinnen und -leiter sowie Schützenmeisterinnen und - meister, g. Instruktions- und Feuerwehrdienst, h. freiwillige Dienstleistungen, sofern dafür Anspruch auf Erwerbsersatz besteht, i. Rapporte, Kurse und Übungen im Rahmen der Gesamtverteidigung.
+<sup>1</sup> Dienstleistungen im Sinn dieser Verordnung sind
 
-#### § 30 <a id="art-30"></a>
+- a. Militärdienst in der schweizerischen Armee und ziviler Ersatzdienst,
+- b. Instruktions- und Pflichtdienste im Zivilschutz,
+- c. humanitäre Einsätze (im Rahmen friedenserhaltender Aktionen und Guter Dienste des Bundes, des IKRK und im Schweizerischen Katastrophenhilfskorps),
+- d. ausserschulische Jugendarbeit in einer kulturellen, sozialen oder sportlichen Organisation sowie die dazu notwendige Aus- und Weiterbildung,
+- e. eidgenössische und kantonale Leiterinnen- und Leiterkurse von «Jugend und Sport»,
+- f. Kurse für Jungschützenleiterinnen und -leiter sowie Schützenmeisterinnen und -meister,
+- g. Instruktions- und Feuerwehrdienst,
+- h. freiwillige Dienstleistungen, sofern dafür Anspruch auf Erwerbsersatz besteht,
+- i. Rapporte, Kurse und Übungen im Rahmen der Gesamtverteidigung.
 
-12
+#### § 30 Meldung <a id="art-30"></a>
 
-#### Besoldungsanspruch
+<sup>1</sup> Die Angestellten haben der Vorsteherin oder dem Vorsteher der Dienststelle oder dem Gericht Dauer und Zeitpunkt der Dienstleistung zu melden, sobald sie bekannt sind.
 
-##### § 31 <a id="art-31"></a>
+<sup>2</sup> Können die Angestellten den Zeitpunkt der Dienstleistung beeinflussen, legen sie ihn im Einvernehmen mit der Vorsteherin oder dem Vorsteher der Dienststelle oder mit dem Gericht fest.
+
+#### § 31 Besoldungsanspruch <a id="art-31"></a>
 
 <sup>1</sup> Die Angestellten haben während der Zeit der Dienstleistungen Anspruch auf besoldeten Urlaub.
 
-<sup>2</sup> Der Besoldungsanspruch entfällt für die Zeit der zusätzlichen Dienstleistungen, a. wenn der Militärdienst oder der zivile Ersatzdienst während der letzten vier Jahre insgesamt länger als zwölf Monate gedauert hat, b. wenn Instruktions- und Pflichtdienste im Zivilschutz während des Kalenderjahres insgesamt länger als 15 Arbeitstage gedauert haben, c. wenn der humanitäre Einsatz während der letzten zwei Jahre insgesamt länger als vier Monate gedauert hat, d. wenn die ausserschulische Jugendarbeit während des Kalenderjahres länger als fünf Arbeitstage gedauert hat, e. wenn die übrigen Dienstleistungen im Sinne von § 29 Unterabsätze e–i während des Kalenderjahres insgesamt länger als zehn Arbeitstage gedauert haben.
+<sup>2</sup> Der Besoldungsanspruch entfällt für die Zeit der zusätzlichen Dienstleistungen,
+
+- a. wenn der Militärdienst oder der zivile Ersatzdienst während der letzten vier Jahre insgesamt länger als zwölf Monate gedauert hat,
+- b. wenn Instruktions- und Pflichtdienste im Zivilschutz während des Kalenderjahres insgesamt länger als 15 Arbeitstage gedauert haben,
+- c. wenn der humanitäre Einsatz während der letzten zwei Jahre insgesamt länger als vier Monate gedauert hat,
+- d. wenn die ausserschulische Jugendarbeit während des Kalenderjahres länger als fünf Arbeitstage gedauert hat,
+- e. wenn die übrigen Dienstleistungen im Sinne von § 29 Unterabsätze e–i während des Kalenderjahres insgesamt länger als zehn Arbeitstage gedauert haben.
 
 <sup>3</sup> Die Angestellten haben während der Zeit der zusätzlichen Dienstleistungen Anspruch auf unbesoldeten Urlaub, wenn der Dienstbetrieb sichergestellt ist.
 
-#### Bedingter Besoldungsanspruch und Rückerstattung der Besoldung
-
-##### § 32 <a id="art-32"></a>
+#### § 32 Bedingter Besoldungsanspruch und Rückerstattung der Besoldung <a id="art-32"></a>
 
 <sup>1</sup> Leisten die Angestellten einen zusammenhängenden Dienst von über zwei Monaten, wird ihnen der besoldete Urlaub im Rahmen der Höchstdauer gemäss § 31 Absatz 2a unter der Bedingung gewährt, dass sie anschliessend mindestens zwei Jahre beim gleichen Gemeinwesen angestellt bleiben und ihr Arbeitsverhältnis in dieser Zeit während maximal drei Monaten unterbrechen.
 
 <sup>2</sup> Wird diese Bedingung nicht erfüllt, muss die oder der Angestellte die Differenz zwischen der ausgerichteten Besoldung und dem Erwerbsersatz anteilsmässig zurückerstatten.
 
-#### 13
+#### § 33 Erwerbsersatz <a id="art-33"></a>
 
-##### § 33 <a id="art-33"></a>
+<sup>1</sup> Der Erwerbsersatz und allfällige weitere Entschädigungen fallen dem Gemeinwesen zu, das die Besoldung ausrichtet. Verdienen die Angestellten beim Gemeinwesen nur einen Teil ihres Erwerbseinkommens, haben sie einen anteilsmässigen Anspruch auf den Erwerbsersatz.
 
-## V. Ferien
+<sup>2</sup> Die Angestellten haben die Meldekarte für den Erwerbsersatz unverzüglich der Vorsteherin oder dem Vorsteher der Dienststelle oder dem Gericht einzureichen. Sie haften dem Gemeinwesen für Schaden, der wegen einer Meldepflichtverletzung entsteht.
 
-### Ferienanspruch: 25 Arbeitstage 20 Arbeitstage 25 Arbeitstage 30 Arbeitstage
+<sup>3</sup> Der Erwerbsersatz für Dienstleistungen während eines unbesoldeten Urlaubs verbleibt der oder dem Angestellten.
 
-#### § 34 <a id="art-34"></a>
+## 5 Ferien
 
-Ordentlicher Ferienanspruch
+### § 34 Ordentlicher Ferienanspruch <a id="art-34"></a>
 
 <sup>1</sup> Die Angestellten haben jedes Kalenderjahr Anspruch auf folgende Ferien:
 
-Massgebendes Alter: bis 20 ab 21 ab 50 ab 60
+| Massgebendes Alter: | Ferienanspruch: |
+|---|---|
+| bis 20 | 25 Arbeitstage |
+| ab 21 | 20 Arbeitstage |
+| ab 50 | 25 Arbeitstage |
+| ab 60 | 30 Arbeitstage |
 
 <sup>2</sup> Das massgebende Alter entspricht der Differenz zwischen dem laufenden Kalenderjahr und dem Geburtsjahr.
 
-#### § 35 <a id="art-35"></a>
+### § 35 Anteilsmässiger Ferienanspruch <a id="art-35"></a>
 
-Anteilsmässiger Ferienanspruch
+<sup>1</sup> Der Ferienanspruch besteht nur im Verhältnis zur Beschäftigungsdauer, wenn
 
-<sup>1</sup> Der Ferienanspruch besteht nur im Verhältnis zur Beschäftigungsdauer, wenn a. das Arbeitsverhältnis nicht während des ganzen Kalenderjahres besteht, b. die oder der Angestellte während insgesamt mindestens 20 Arbeitstagen unbesoldet beurlaubt war, c. die oder der Angestellte während insgesamt mindestens 60 Arbeitstagen arbeitsunfähig oder wegen Dienstleistung besoldet beurlaubt war.
+- a. das Arbeitsverhältnis nicht während des ganzen Kalenderjahres besteht,
+- b. die oder der Angestellte während insgesamt mindestens 20 Arbeitstagen unbesoldet beurlaubt war,
+- c. die oder der Angestellte während insgesamt mindestens 60 Arbeitstagen arbeitsunfähig oder wegen Dienstleistung besoldet beurlaubt war.
 
 <sup>2</sup> Die Frist gemäss Absatz 1b verlängert sich entsprechend, wenn der Urlaub teilweise besoldet war. Dies gilt auch für die Frist gemäss Absatz 1c, wenn eine teilweise Arbeitsunfähigkeit besteht.
 
 <sup>3</sup> Haben die Angestellten mehr Ferien bezogen als ihnen zustehen, erfolgt wahlweise eine entsprechende Lohnkürzung oder eine Kürzung des Ferienanspruchs im nächsten Kalenderjahr.
 
-#### § 36 <a id="art-36"></a>
+### § 36 Ferienbezug <a id="art-36"></a>
 
-14
+<sup>1</sup> Die Angestellten müssen ihre Ferien im laufenden Kalenderjahr beziehen.
 
-#### § 37 <a id="art-37"></a>
+<sup>2</sup> Ein Ferienbezug muss in der Regel mindestens eine Woche dauern. In der Regel können höchstens fünf Ferientage tage- oder halbtageweise bezogen werden.
 
-Krankheit oder Unfall während der Ferien Ferientage können nachbezogen werden, wenn die oder der Angestellte mit einem Arztzeugnis Krankheits- oder Unfalltage ausweisen kann, die Ferientage wegen der Krankheit oder des Unfalls nicht gemäss ihrem Zweck bezogen werden konnten und kein grobes Selbstverschulden vorliegt.
+<sup>3</sup> Die zuständige Behörde legt den Bezug der Ferien der Angestellten fest. Die Wünsche der Angestellten sind zu berücksichtigen, soweit es ohne Beeinträchtigung des geordneten Dienstbetriebes möglich ist. Eltern schulpflichtiger Kinder haben für die Zeit der Schulferien ein Vorrecht auf Ferienbezug.
 
-#### § 38 <a id="art-38"></a>
+### § 37 Krankheit oder Unfall während der Ferien <a id="art-37"></a>
 
-Nicht bezogene Ferien
+<sup>1</sup> Ferientage können nachbezogen werden, wenn die oder der Angestellte mit einem Arztzeugnis Krankheits- oder Unfalltage ausweisen kann, die Ferientage wegen der Krankheit oder des Unfalls nicht gemäss ihrem Zweck bezogen werden konnten und kein grobes Selbstverschulden vorliegt.
+
+### § 38 Nicht bezogene Ferien <a id="art-38"></a>
 
 <sup>1</sup> Ferien, die im laufenden Kalenderjahr nicht bezogen werden, können nicht nachbezogen werden.
 
@@ -379,53 +377,52 @@ Nicht bezogene Ferien
 
 <sup>3</sup> Bei Beendigung des Arbeitsverhältnisses wird der Ferienanspruch für das Austrittsjahr in Geld entschädigt, wenn die Ferien aus betrieblichen Gründen nicht bezogen werden können.
 
-#### § 39 <a id="art-39"></a>
-
-Ferienentschädigung
+### § 39 Ferienentschädigung <a id="art-39"></a>
 
 <sup>1</sup> Den Angestellten, die im Stundenlohn angestellt sind, wird zur Abgeltung des auf die Ferien entfallenden Besoldungsanspruchs eine Ferienentschädigung ausgerichtet.
 
 <sup>2</sup> Die Ferienentschädigung ist in den Vergütungen gemäss § 38 des Personalgesetzes enthalten und wird zu den Stundenlöhnen gemäss § 5 Absatz 2 der Besoldungsverordnung für das Staatspersonal hinzugerechnet.
 
-## VI. Urlaub
+## 6 Urlaub
 
-### 15
+### § 40 Besoldeter und unbesoldeter Urlaub <a id="art-40"></a>
 
-#### § 40 <a id="art-40"></a>
+<sup>1</sup> Durch die Gewährung von Urlaub werden die Angestellten ohne Veränderung ihres Arbeitsverhältnisses für beschränkte Zeit ganz oder teilweise von ihrer Pflicht zur Arbeitsleistung befreit.
 
-### Rechtsanspruch auf Urlaub
+<sup>2</sup> Bei besoldetem Urlaub bleibt der Besoldungsanspruch der Angestellten während des Urlaubs bestehen. Er wird für Angestellte mit unregelmässiger Teilzeitarbeit aufgrund der durchschnittlichen Besoldung während der letzten zwölf Monate berechnet.
 
-### 3 Arbeitstage[^3_arbeitstage_3_arbeitstage_1_arbeitstag-1] 3 Arbeitstage 1 Arbeitstag
+<sup>3</sup> Bei unbesoldetem oder teilweise besoldetem Urlaub entfällt der Besoldungsanspruch während des Urlaubs ganz oder teilweise.
 
-[^3_arbeitstage_3_arbeitstage_1_arbeitstag-1]: Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+### § 41 Rechtsanspruch auf Urlaub <a id="art-41"></a>
 
-### 1 Arbeitstag[^1_arbeitstag_1_arbeitstag_arbeitstag_tei-1] 1 Arbeitstag [^1_arbeitstag_1_arbeitstag_arbeitstag_tei-2]/[^1_arbeitstag_1_arbeitstag_arbeitstag_tei-3] Arbeitstag Teilnahme
+<sup>1</sup> Die Angestellten haben bei folgenden Ereignissen Anspruch auf einen besoldeten Urlaub:
 
-[^1_arbeitstag_1_arbeitstag_arbeitstag_tei-1]: Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
-[^1_arbeitstag_1_arbeitstag_arbeitstag_tei-2]: Ein Kurzurlaub gemäss § 42 Absatz 1 wird besoldet.
-[^1_arbeitstag_1_arbeitstag_arbeitstag_tei-3]: Ein längerer Urlaub wird besoldet, wenn der Grund für die Freistellung der oder des Angestellten im überwiegenden öffentlichen Interesse liegt. Die Besoldung wird in der Regel höchstens für drei Monate ausgerichtet. 
+- a. eigene zivile und kirchliche Trauung oder Eintragung der Partnerschaft insgesamt · 3 Arbeitstage
+- b. Todesfall im eigenen Haushalt und in der Familie · 3 Arbeitstage
+- c. Wohnungswechsel · 1 Arbeitstag
 
-### 1 Arbeitstag Teilnahme
+<sup>2</sup> Im Weiteren besteht bei folgenden Ereignissen, wenn diese in die Arbeitszeit fallen, Anspruch auf einen besoldeten Urlaub:
 
-#### § 41 <a id="art-41"></a>
-
-<sup>1</sup> Die Angestellten haben bei folgenden Ereignissen Anspruch auf einen besoldeten Urlaub: a. eigene zivile und kirchliche Trauung oder Eintragung der Partnerschaft insgesamt b. Todesfall im eigenen Haushalt und in der Familie c. Wohnungswechsel
-
-<sup>2</sup> Im Weiteren besteht bei folgenden Ereignissen, wenn diese in die Arbeitszeit fallen, Anspruch auf einen besoldeten Urlaub: a. Trauung oder Eintragung einer Partnerschaft in der Familie oder bei naher Verwandtschaft b. Tod von nahen Verwandten c. Tod von nahe stehenden Berufskolleginnen und –kollegen sowie von befreundeten Personen d. gerichtliche Vorladung als Partei oder Zeugin oder Zeuge e. Betreuung eines erkrankten Kindes oder der Lebenspartnerin oder des Lebenspartners, bis Betreuung durch Drittpersonen sichergestellt ist f. Mitarbeit in Personalorganisationen: bei offiziellen Anlässen und Sitzungen
+- a. Trauung oder Eintragung einer Partnerschaft in der Familie oder bei naher Verwandtschaft · 1 Arbeitstag
+- b. Tod von nahen Verwandten · 1 Arbeitstag
+- c. Tod von nahe stehenden Berufskolleginnen und –kollegen sowie von befreundeten Personen · ½ Arbeitstag
+- d. gerichtliche Vorladung als Partei oder Zeugin oder Zeuge · Teilnahme
+- e. Betreuung eines erkrankten Kindes oder der Lebenspartnerin oder des Lebenspartners, bis Betreuung durch Drittpersonen sichergestellt ist · 1 Arbeitstag
+- f. Mitarbeit in Personalorganisationen: bei offiziellen Anlässen und Sitzungen · Teilnahme
 
 <sup>3</sup> Der Anspruch gemäss Absatz 1 berechnet sich nach dem jeweiligen Beschäftigungsgrad.
 
-### Urlaub ohne Rechtsanspruch
-
-#### § 42 <a id="art-42"></a>
+### § 42 Urlaub ohne Rechtsanspruch <a id="art-42"></a>
 
 <sup>1</sup> Besteht kein Rechtsanspruch, kann die zuständige Behörde der oder dem Angestellten zur Erfüllung unaufschiebbarer privater Verpflichtungen einen Kurzurlaub bis zu drei Tagen bewilligen.
 
 <sup>2</sup> Die Erteilung eines längeren Urlaubs, insbesondere zum Zweck der Aus- und Weiterbildung, liegt im Ermessen der zuständigen Behörde. Diese gewährt den Urlaub, wenn der geordnete Dienstbetrieb gewährleistet bleibt und keine überwiegenden öffentlichen Interessen entgegenstehen.
 
-#### § 43 <a id="art-43"></a>
+### § 43 Besoldung während des Urlaubs ohne Rechtsanspruch <a id="art-43"></a>
 
-16
+<sup>1</sup> Ein Kurzurlaub gemäss § 42 Absatz 1 wird besoldet.
+
+<sup>2</sup> Ein längerer Urlaub wird besoldet, wenn der Grund für die Freistellung der oder des Angestellten im überwiegenden öffentlichen Interesse liegt. Die Besoldung wird in der Regel höchstens für drei Monate ausgerichtet.
 
 <sup>3</sup> Ein teilweise besoldeter Urlaub wird erteilt, wenn der Grund für die Freistellung der oder des Angestellten sowohl im öffentlichen Interesse als auch im Interesse der oder des Angestellten liegt.
 
@@ -433,13 +430,9 @@ Ferienentschädigung
 
 <sup>5</sup> Die zuständige Behörde kann Angestellten in einem unbefristeten Arbeitsverhältnis nach Erfüllung von mindestens fünf Dienstjahren beim gleichen Gemeinwesen einen teilweise besoldeten, in Ausnahmefällen einen ganz besoldeten Urlaub für insgesamt maximal sechs Monate bewilligen, sofern der Urlaubszweck im Interesse des Gemeinwesens liegt.
 
-## VII. Elternschaft
+## 7 Elternschaft
 
-### 17
-
-#### § 44<sup>20</sup> <a id="art-4420"></a>
-
-Mutterschaftsurlaub
+### § 44 Mutterschaftsurlaub <a id="art-44"></a>
 
 <sup>1</sup> Die Angestellte hat Anspruch auf einen besoldeten Mutterschaftsurlaub von insgesamt 16 Wochen, der frühestens zwei Wochen vor der Geburt beginnt. Wird die Tätigkeit wegen schwangerschaftsbedingter Beschwerden früher niedergelegt, werden die letzten zwei Wochen der Abwesenheit vor der Geburt an den Mutterschaftsurlaub angerechnet. Die Besoldung richtet sich nach dem Beschäftigungsgrad bei Antritt des Urlaubs.
 
@@ -451,21 +444,15 @@ Mutterschaftsurlaub
 
 <sup>5</sup> Der Bezug des Mutterschaftsurlaubs kürzt den Ferienanspruch nicht.
 
-<sup>6</sup> Schiebt die Angestellte den Anspruch auf die Mutterschaftsentschädigung gemäss Erwerbsersatzgesetz vom 25. September 1952<sup>21</sup> zufolge längeren Spitalaufenthalts des Neugeborenen auf, wird der besoldete Urlaub unterbrochen, und es wird für die betreffende Zeit unbesoldeter Urlaub gewährt.
+<sup>6</sup> Schiebt die Angestellte den Anspruch auf die Mutterschaftsentschädigung gemäss Erwerbsersatzgesetz vom 25. September 1952[^art_44-1] zufolge längeren Spitalaufenthalts des Neugeborenen auf, wird der besoldete Urlaub unterbrochen, und es wird für die betreffende Zeit unbesoldeter Urlaub gewährt.
 
 <sup>7</sup> Soweit nichts Abweichendes geregelt ist, gilt für die Anrechnung und Abtretung der Mutterschaftsentschädigung gemäss Erwerbsersatzgesetz § 33 dieser Verordnung.
 
-<sup>20</sup> <sup>Fassung gemäss Änderung vom 7. Juni 2005, in Kraft seit dem 1. Juli 2005 (G 2005 127).</sup>
+<sup>8</sup> Die Angestellte hat Anspruch auf 6 Monate unbesoldeten Urlaub unmittelbar anschliessend an den besoldeten Mutterschaftsurlaub gemäss Absatz 1.
 
-<sup>21</sup> <sup>SR 834.1</sup><sup>(AS 2005 1429)</sup>
+[^art_44-1]: SR [834.1](https://db.clex.ch/link/Bund/834.1/de) (AS 2005 1429)
 
-<sup>8</sup> Die Angestellte hat Anspruch auf 6 Monate unbesoldeten Urlaub unmittelbar anschliessend an den besoldeten Mutterschaftsurlaub gemäss Absatz 1.[^art_44-1]
-
-[^art_44-1]: Eingefügt durch Änderung vom 15. Mai 2007, in Kraft seit dem 1. Juli 2007 (G 2007 57).
-
-#### § 45[^art_45-1] <a id="art-45"></a>
-
-Vaterschaftsurlaub
+### § 45 Vaterschaftsurlaub <a id="art-45"></a>
 
 <sup>1</sup> Der Angestellte hat bei der Geburt eines eigenen Kindes Anspruch auf einen besoldeten Vaterschaftsurlaub von einer Woche, welcher innert acht Wochen nach der Geburt bezogen werden muss.
 
@@ -473,23 +460,29 @@ Vaterschaftsurlaub
 
 <sup>3</sup> Der Zeitpunkt des Bezugs ist mit der zuständigen Behörde frühzeitig festzulegen.
 
-[^art_45-1]: Fassung gemäss Änderung vom 15. Mai 2007, in Kraft seit dem 1. Juli 2007 (G 2007 57).
+### § 46 Urlaub bei Begründung eines Pflegekind-Verhältnisses <a id="art-46"></a>
 
-#### § 46 <a id="art-46"></a>
+<sup>1</sup> Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine spätere Adoption für ein nicht schulpflichtiges Kind kann die zuständige Behörde der oder dem Angestellten einen besoldeten Urlaub von maximal acht Wochen ab dem Zeitpunkt der Aufnahme des Kindes gewähren. Arbeiten beide Elternteile beim Kanton, kann ihnen für das gleiche Kind insgesamt nur ein Urlaub von maximal acht Wochen gewährt werden.
 
-Urlaub bei Begründung eines Pflegekind-Verhältnisses Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine spätere Adoption für ein nicht schulpflichtiges Kind kann die zuständige Behörde der oder dem Angestellten einen besoldeten Urlaub von maximal acht Wochen ab dem Zeitpunkt der Aufnahme des Kindes gewähren. Arbeiten beide Elternteile beim Kanton, kann ihnen für das gleiche Kind insgesamt nur ein Urlaub von maximal acht Wochen gewährt werden.
+## 8 Nebenbeschäftigung
 
-## VIII. Nebenbeschäftigung
+### § 47 Untersagte Nebenbeschäftigungen <a id="art-47"></a>
 
-### § 47 <a id="art-47"></a>
+<sup>1</sup> Untersagt sind insbesondere Nebenbeschäftigungen,
 
-18
+- a. welche die Angestellten bei der Ausübung ihrer Dienstpflicht als befangen erscheinen lassen,
+- b. bei deren Ausübung die Angestellten Kenntnisse verwerten können, die der Geheimhaltungspflicht gemäss § 52 des Personalgesetzes unterliegen,
+- c. welche die Vertrauenswürdigkeit der Angestellten hinsichtlich ihrer dienstlichen Tätigkeit beeinträchtigen können,
+- d. die zusammen mit der Anstellung beim Gemeinwesen ein Ausmass erreichen, das ein Vollamt wesentlich überschreitet.
 
-### Bewilligungspflichtige Nebenbeschäftigungen
+<sup>2</sup> Die besonderen Bestimmungen für Richterinnen und Richter sowie Mitglieder von Schlichtungsbehörden bleiben vorbehalten.
 
-#### § 48 <a id="art-48"></a>
+### § 48 Bewilligungspflichtige Nebenbeschäftigungen <a id="art-48"></a>
 
-<sup>1</sup> Die Angestellten dürfen ohne Bewilligung der zuständigen Behörde keine Nebenbeschäftigung ausüben, welche a. Arbeitszeit beansprucht, b. ihre Arbeitsleistung beeinträchtigen kann.
+<sup>1</sup> Die Angestellten dürfen ohne Bewilligung der zuständigen Behörde keine Nebenbeschäftigung ausüben, welche
+
+- a. Arbeitszeit beansprucht,
+- b. ihre Arbeitsleistung beeinträchtigen kann.
 
 <sup>2</sup> Das Gesuch um Bewilligung der Nebenbeschäftigung ist schriftlich einzureichen.
 
@@ -499,9 +492,7 @@ Urlaub bei Begründung eines Pflegekind-Verhältnisses Bei der Begründung eines
 
 <sup>5</sup> Die Verwendung von personellen Ressourcen und von Infrastruktur der Dienststelle oder des Gerichtes zur Ausübung von Nebenbeschäftigungen ist in der Regel bewilligungs- und entschädigungspflichtig.
 
-### Ausübung öffentlicher Ämter
-
-#### § 49 <a id="art-49"></a>
+### § 49 Ausübung öffentlicher Ämter <a id="art-49"></a>
 
 <sup>1</sup> Angestellten, denen die Nebenbeschäftigung in einem oder mehreren öffentlichen Ämtern bewilligt wurde, haben Anspruch auf einen Urlaub von maximal 15 Arbeitstagen pro Kalenderjahr, welcher in der Regel teilweise oder ganz besoldet ist.
 
@@ -509,17 +500,15 @@ Urlaub bei Begründung eines Pflegekind-Verhältnisses Bei der Begründung eines
 
 <sup>3</sup> Die zeitliche Beanspruchung für die Ausübung eines öffentlichen Amtes sowie die Höhe der Entschädigung, die dafür ausgerichtet wird, sind bei der Festsetzung der Dauer des Urlaubs wie auch des Besoldungsanspruchs während des Urlaubs zu berücksichtigen.
 
-### 19
+### § 50 Befristung der Bewilligung <a id="art-50"></a>
 
-#### § 50 <a id="art-50"></a>
+<sup>1</sup> Die Bewilligung zur Ausübung einer Nebenbeschäftigung wird für die Dauer von maximal vier Jahren erteilt. Wird sie zur Ausübung eines öffentlichen Amtes erteilt, ist sie auf die entsprechende Amtsdauer zu befristen. Bei Umgestaltung eines Arbeitsverhältnisses ist die den Angestellten im bisherigen Arbeitsverhältnis erteilte Bewilligung neu zu beurteilen.
 
-## IX. Entbindung von der Geheimhaltungspflicht[^ix_entbindung_von_der_geheimhaltungspfli-1]
+## 9 Entbindung von der Geheimhaltungspflicht
 
-[^ix_entbindung_von_der_geheimhaltungspfli-1]: Eingefügt durch Änderung vom 4. Mai 2010, in Kraft seit dem 1. Juli 2010 (G 2010 83).
+### § 50a <a id="art-50a"></a>
 
-### § 50a[^art_50a-1] <a id="art-50a"></a>
-
-<sup>1</sup> Zuständige Behörde für die Entbindung von der Geheimhaltungspflicht ist das Verwaltungsorgan, das die Aufsicht über das Organ ausübt, dem die oder der Angestellte angehört. Das Aufsichtsorgan kann diese Kompetenz an die Leiterin oder den Leiter des unterstellten Organs delegieren. Vorbehalten bleiben die Bestimmungen des Kantonsratsgesetzes vom 28. Juni 1976[^art_50a-2].
+<sup>1</sup> Zuständige Behörde für die Entbindung von der Geheimhaltungspflicht ist das Verwaltungsorgan, das die Aufsicht über das Organ ausübt, dem die oder der Angestellte angehört. Das Aufsichtsorgan kann diese Kompetenz an die Leiterin oder den Leiter des unterstellten Organs delegieren. Vorbehalten bleiben die Bestimmungen des Kantonsratsgesetzes vom 28. Juni 1976[^art_50a-1].
 
 <sup>2</sup> Sind in der gleichen Angelegenheit mehrere Angestellte verschiedener Organe von der Geheimhaltungspflicht zu entbinden, so ist das oberste betroffene oder bei Gleichrangigkeit das in der Hauptsache betroffene Aufsichtsorgan des Gemeinwesens für alle Entscheide zuständig. Ist die Zuständigkeit streitig, entscheidet die oberste Verwaltungsbehörde des Gemeinwesens.
 
@@ -527,164 +516,164 @@ Urlaub bei Begründung eines Pflegekind-Verhältnisses Bei der Begründung eines
 
 <sup>4</sup> Für die Entbindung von der Geheimhaltungspflicht nach Beendigung des Arbeitsverhältnisses gilt Absatz 1 sinngemäss.
 
-[^art_50a-1]: Eingefügt durch Änderung vom 4. Mai 2010, in Kraft seit dem 1. Juli 2010 (G 2010 83).
-[^art_50a-2]: SRL Nr. 30
+[^art_50a-1]: SRL Nr. [30](https://srl.lu.ch/data/30/de)
 
-## X. Schutz der Persönlichkeit
+## 10 Schutz der Persönlichkeit
 
-### § 51 <a id="art-51"></a>
+### § 51 Schutz der Gesundheit <a id="art-51"></a>
 
-Schutz der Gesundheit Für den Schutz der Gesundheit der Angestellten gelten nach Massgabe des Bundesrechts die entsprechenden Bestimmungen des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz) vom 13. März 1964[^art_51-1].
+<sup>1</sup> Für den Schutz der Gesundheit der Angestellten gelten nach Massgabe des Bundesrechts die entsprechenden Bestimmungen des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz) vom 13. März 1964[^art_51-1].
 
-[^art_51-1]: SR 822.11
+[^art_51-1]: SR [822.11](https://db.clex.ch/link/Bund/822.11/de)
 
-### § 52 <a id="art-52"></a>
+### § 52 Schutz vor sexueller Belästigung und Unterstützung in Konfliktsituationen <a id="art-52"></a>
 
-20
+<sup>1</sup> Der Regierungsrat sorgt durch geeignete präventive Massnahmen für den Schutz der Angestellten vor sexueller Belästigung und für die Wahrung ihrer Rechte in Konfliktsituationen.
 
-## XI. Personalhilfsfonds
+<sup>2</sup> Die Dienststelle Personal und die Stellen gemäss § 61 beraten und unterstützen Angestellte, vorgesetzte Personen und andere Betroffene. Sie vermitteln Hilfeleistungen, welche die Betroffenen bei der Wahrnehmung ihrer Rechte unterstützen.
 
-### § 53 <a id="art-53"></a>
+## 11 Personalhilfsfonds
 
-Führung des Personalhilfsfonds
+### § 53 Führung des Personalhilfsfonds <a id="art-53"></a>
 
 <sup>1</sup> Der Personalhilfsfonds wird durch Einlagen im Rahmen des Staatsvoranschlags geäufnet.
 
 <sup>2</sup> Der Regierungsrat wählt auf Amtsdauer eine Fonds-Kommission. Diese besteht aus je einer Vertretung der Dienststelle Personal und der Personalorganisationen sowie einer Vertretung der zuständigen Behörde. Die Personalorganisationen haben für die Wahl ihrer Vertretung ein Vorschlagsrecht.
 
-<sup>3</sup> Die Fonds-Kommission begutachtet die Hilfsgesuche und stellt Antrag. Über Gesuche um Leistungen bis 30000 Franken entscheidet die Dienststelle Personal, bis 100000 Franken das Finanzdepartement und über höhere Leistungen der Regierungsrat. Die Entscheide werden von der Dienststelle Personal vollzogen.
+<sup>3</sup> Die Fonds-Kommission begutachtet die Hilfsgesuche und stellt Antrag. Über Gesuche um Leistungen bis 30 000 Franken entscheidet die Dienststelle Personal, bis 100 000 Franken das Finanzdepartement und über höhere Leistungen der Regierungsrat. Die Entscheide werden von der Dienststelle Personal vollzogen.
 
-### § 54 <a id="art-54"></a>
-
-Leistungen des Personalhilfsfonds
+### § 54 Leistungen des Personalhilfsfonds <a id="art-54"></a>
 
 <sup>1</sup> Unter den Voraussetzungen des § 43 des Personalgesetzes können den Angestellten oder den Bezügerinnen und Bezügern einer Alters- oder Invalidenrente der Luzerner Pensionskasse zinslose Darlehen gewährt oder Geldleistungen ausgerichtet werden. Die Kombination beider Leistungsarten ist möglich.
 
 <sup>2</sup> Art und Höhe der Leistungen richten sich insbesondere nach dem Grund des Gesuchs, nach der wirtschaftlichen Lage der Gesuchstellerin oder des Gesuchstellers, nach den persönlichen Umständen, nach der bisherigen Dauer des Arbeitsverhältnisses und nach den zukünftigen Erwerbsmöglichkeiten.
 
-## XII. Dienststelle Personal
+## 12 Dienststelle Personal
 
-### 21
+### § 55 Aufgaben <a id="art-55"></a>
 
-#### § 55 <a id="art-55"></a>
+<sup>1</sup> Die Dienststelle Personal betreut als Stabsstelle das Personalwesen des Kantons. Sie wirkt auf den rechtsgleichen und wirtschaftlichen Vollzug des Personalrechts hin und nimmt insbesondere folgende Aufgaben wahr, soweit diese nicht in die Zuständigkeit einer anderen Stelle fallen:
 
-d. die Überwachung des rechtsgleichen und wirtschaftlichen Vollzugs des Personalrechts, e. die Beratung der Angestellten, f. die Zusammenarbeit mit den Personalorganisationen, g. das Erfassen, Auswerten und Speichern der Daten, die das Arbeitsverhältnis der Angestellten betreffen sowie den Datenschutz, h. die Lohnverwaltung und -auszahlung, i. die Organisation und Durchführung der beruflichen Aus- und Weiterbildung, j. die Unterstützung und Begleitung der Beurteilungs- und Fördergespräche, k. die Öffentlichkeitsarbeit, l. den Vollzug von Anordnungen vertrauensärztlicher Untersuchungen, m. die Stellungnahme zu Beschwerden gegen personalrechtliche Entscheide, n. die Berechnung der jährlichen Soll-Arbeitszeit.
+- a. die Vorbereitung der rechtsetzenden Erlasse und Weisungen auf dem Gebiet des Personalwesens,
+- b. den Erlass von Wegleitungen zum Vollzug des Personalrechts, insbesondere von Mustern für die Anstellungen gemäss den §§ 4 und 5 ff.,
+- c. die Unterstützung der mit der Personalführung betrauten Stellen durch Information und Beratung sowie durch Mithilfe beim Erlass und beim Vollzug der personalrechtlichen Entscheide,
+- d. die Überwachung des rechtsgleichen und wirtschaftlichen Vollzugs des Personalrechts,
+- e. die Beratung der Angestellten,
+- f. die Zusammenarbeit mit den Personalorganisationen,
+- g. das Erfassen, Auswerten und Speichern der Daten, die das Arbeitsverhältnis der Angestellten betreffen sowie den Datenschutz,
+- h. die Lohnverwaltung und -auszahlung,
+- i. die Organisation und Durchführung der beruflichen Aus- und Weiterbildung,
+- j. die Unterstützung und Begleitung der Beurteilungs- und Fördergespräche,
+- k. die Öffentlichkeitsarbeit,
+- l. den Vollzug von Anordnungen vertrauensärztlicher Untersuchungen,
+- m. die Stellungnahme zu Beschwerden gegen personalrechtliche Entscheide,
+- n. die Berechnung der jährlichen Soll-Arbeitszeit.
 
 <sup>2</sup> Weitere Aufgaben können sich aus dem vom Regierungsrat genehmigtem Leistungsauftrag der Dienststelle Personal ergeben.
 
-### Chancengleichheit von Frau und Mann
+### § 56 Chancengleichheit von Frau und Mann <a id="art-56"></a>
 
-#### § 56 <a id="art-56"></a>
+<sup>1</sup> Die Dienststelle Personal fördert und sichert die berufliche Chancengleichheit von Frau und Mann und die Vereinbarkeit von Beruf und Familie. Sie bereitet entsprechende Erlasse vor und trifft die erforderlichen Massnahmen. Sie berät die mit der Personalführung betrauten Stellen und die Angestellten in diesen Fragen.
 
-Die Dienststelle Personal fördert und sichert die berufliche Chancengleichheit von Frau und Mann und die Vereinbarkeit von Beruf und Familie. Sie bereitet entsprechende Erlasse vor und trifft die erforderlichen Massnahmen. Sie berät die mit der Personalführung betrauten Stellen und die Angestellten in diesen Fragen.
-
-### Informationsanspruch der Dienststelle Personal
-
-#### § 57 <a id="art-57"></a>
+### § 57 Informationsanspruch der Dienststelle Personal <a id="art-57"></a>
 
 <sup>1</sup> Die Angestellten und die mit der Personalführung betrauten Stellen haben der Dienststelle Personal alle für die Erfüllung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
 
 <sup>2</sup> Die Dienststelle Personal regelt das Meldewesen durch Wegleitungen und verkehrt mit allen Stellen direkt.
 
-#### § 58 <a id="art-58"></a>
+### § 58 Mitwirkung der Dienststelle Personal bei der Einstellung von Angestellten <a id="art-58"></a>
 
-22
+<sup>1</sup> Die Dienststelle Personal unterstützt die zuständigen Behörden bei der Suche und bei der Einstellung geeigneter Mitarbeiterinnen und Mitarbeiter.
 
-### Stellungnahme der Dienststelle Personal vor personalrechtlichen Entscheiden
+<sup>2</sup> Sie führt die öffentlichen Ausschreibungen durch, begleitet in der Regel die Anstellungsgespräche und bereitet die Wahlurkunden und die öffentlich-rechtlichen Verträge vor.
 
-#### § 59 <a id="art-59"></a>
+### § 59 Stellungnahme der Dienststelle Personal vor personalrechtlichen Entscheiden <a id="art-59"></a>
 
-<sup>1</sup> Die zuständige Behörde holt vor dem Erlass der folgenden Entscheide die Stellungnahme der Dienststelle Personal ein: a. Wahl, einschliesslich Festlegung der wesentlichen Bestandteile des Arbeitsverhältnisses gemäss § 12 Absatz 2 des Personalgesetzes, b. Beendigung eines Arbeitsverhältnisses durch Entscheid sowie Umgestaltung eines Arbeitsverhältnisses, sofern diese nicht in beidseitigem Einvernehmen erfolgen, c. Verpflichtung zu einem bestimmten Wohnsitz, d. besoldeter Urlaub ohne Rechtsanspruch von mehr als zehn Arbeitstagen, e. Lohnfestlegung infolge einer Funktionsänderung, f. unbesoldeter Urlaub von mehr als 30 Kalendertagen.
+<sup>1</sup> Die zuständige Behörde holt vor dem Erlass der folgenden Entscheide die Stellungnahme der Dienststelle Personal ein:
+
+- a. Wahl, einschliesslich Festlegung der wesentlichen Bestandteile des Arbeitsverhältnisses gemäss § 12 Absatz 2 des Personalgesetzes,
+- b. Beendigung eines Arbeitsverhältnisses durch Entscheid sowie Umgestaltung eines Arbeitsverhältnisses, sofern diese nicht in beidseitigem Einvernehmen erfolgen,
+- c. Verpflichtung zu einem bestimmten Wohnsitz,
+- d. besoldeter Urlaub ohne Rechtsanspruch von mehr als zehn Arbeitstagen,
+- e. Lohnfestlegung infolge einer Funktionsänderung,
+- f. unbesoldeter Urlaub von mehr als 30 Kalendertagen.
 
 <sup>2</sup> Dienststellen und erstinstanzliche Zivil- und Strafgerichte können von der Stellungnahme zu den Entscheiden gemäss Absatz 1a, b und e nur mit Zustimmung des zuständigen Departements oder der Staatskanzlei beziehungsweise des obersten Gerichtes abweichen.
 
-<sup>3</sup> Die zuständige Behörde holt vor der Begründung einer Anstellung durch öffentlichrechtlichen Vertrag die Stellungnahme der Dienststelle Personal ein.
+<sup>3</sup> Die zuständige Behörde holt vor der Begründung einer Anstellung durch öffentlich-rechtlichen Vertrag die Stellungnahme der Dienststelle Personal ein.
 
-### Lehrverhältnisse
+### § 60 Lehrverhältnisse <a id="art-60"></a>
 
-#### § 60 <a id="art-60"></a>
+<sup>1</sup> Die Dienststelle Personal schliesst die Lehrverträge mit den Auszubildenden ab.
 
-Die Dienststelle Personal schliesst die Lehrverträge mit den Auszubildenden ab.
+### § 61 Dezentrale Aufgabenerfüllung <a id="art-61"></a>
 
-### Dezentrale Aufgabenerfüllung
-
-#### § 61 <a id="art-61"></a>
-
-<sup>1</sup> …[^art_61-1]
+<sup>1</sup> …
 
 <sup>2</sup> Einzelne Aufgaben der Dienststelle Personal können durch Regierungsratsbeschluss Dienststellen zum Vollzug übertragen werden.
 
 <sup>3</sup> Die Dienststelle Personal ist weisungsberechtigt.
 
-[^art_61-1]: Aufgehoben durch Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
+### § 61a Auslagerung von Informatikdienstleistungen a. Zulässigkeit <a id="art-61a"></a>
 
-#### § 61a[^art_61a-1] <a id="art-61a"></a>
+<sup>1</sup> Die Auslagerung von Informatikdienstleistungen, welche das Personalinformationssystem betreffen, ist zulässig, sofern die Vorschriften über den Datenschutz sowie die Bestimmungen dieser Verordnung und der Informatikverordnung vom 10. Dezember 2002[^art_61a-1] eingehalten werden. Die finanzrechtlichen Vorschriften bleiben vorbehalten.
 
-23
+<sup>2</sup> Die Auslagerung setzt eine schriftliche Vereinbarung voraus, die mindestens folgende Punkte regelt:
 
-<sup>2</sup> Die Auslagerung setzt eine schriftliche Vereinbarung voraus, die mindestens folgende Punkte regelt: a. Inhalt der Dienstleistung, b. Wahrung des Amtsgeheimnisses sowie besonderer Geheimhaltungspflichten, c. Verantwortlichkeiten, d. verwendete Techniken, einschliesslich Entwicklung und Wartung, e. Zugriffs- und Zutrittsrechte, f. Sicherheitskonzept, g. Standorte der Hardware und der Datenbearbeitung, h. Kontrollrechte, i. Beizug von Dritten, j. Archivierung.
+- a. Inhalt der Dienstleistung,
+- b. Wahrung des Amtsgeheimnisses sowie besonderer Geheimhaltungspflichten,
+- c. Verantwortlichkeiten,
+- d. verwendete Techniken, einschliesslich Entwicklung und Wartung,
+- e. Zugriffs- und Zutrittsrechte,
+- f. Sicherheitskonzept,
+- g. Standorte der Hardware und der Datenbearbeitung,
+- h. Kontrollrechte,
+- i. Beizug von Dritten,
+- j. Archivierung.
 
 <sup>3</sup> Die Dienststelle Personal stellt durch organisatorische oder technische Massnahmen sowie vertraglich sicher, dass die staatliche Aufgabenerfüllung auch dann ohne wesentliche Beeinträchtigung gewährleistet ist, wenn der Auftragnehmer Abmachungen nicht einhält oder die Geschäftstätigkeit einstellt.
 
 <sup>4</sup> Die Auslagerung bedarf der Genehmigung des Regierungsrates.
 
-[^art_61a-1]: Eingefügt durch Änderung vom 18. Mai 2004, in Kraft seit dem 1. Juli 2004 (G 2004 318).
+[^art_61a-1]: SRL Nr. 39
 
-#### § 61b<sup>32</sup> <a id="art-61b"></a>
-
-- b. Pflichten des Auftragnehmers
+### § 61b b. Pflichten des Auftragnehmers <a id="art-61b"></a>
 
 <sup>1</sup> Dem Auftragnehmer einschliesslich dessen Mitarbeitenden und Hilfspersonen sind die Amts-, Berufs- und besonderen Geheimhaltungspflichten sowie die Pflichten zum Datenschutz und zur Informatiksicherheit zu übertragen, an welche die Dienststelle Personal gebunden ist.
 
 <sup>2</sup> Die Dienststelle Personal hat dafür zu sorgen, dass ihr und den von ihr beauftragten Personen, dem Beauftragten für den Datenschutz sowie der Finanzkontrolle Zutritt zu den Räumen und Anlagen, die erforderlichen Zugriffsrechte auf die entsprechenden Daten sowie eine angemessene Unterstützung gewährt werden.
 
-#### § 61c<sup>33</sup> <a id="art-61c"></a>
-
-- c. Kontrollrechte der betroffenen Person
+### § 61c c. Kontrollrechte der betroffenen Person <a id="art-61c"></a>
 
 <sup>1</sup> Als Inhaber der Datensammlung gilt die Dienststelle Personal.
 
 <sup>2</sup> Die betroffene Person hat ihre Kontrollrechte gemäss Datenschutzrecht bei der Dienststelle Personal geltend zu machen. Der Auftragnehmer ist nicht befugt, solche Begehren materiell zu bearbeiten.
 
-<sup>32</sup> <sup>Eingefügt durch Änderung vom 18. Mai 2004, in Kraft seit dem 1. Juli 2004 (G 2004 318).</sup>
+## 13 Beurteilungs- und Fördergespräch
 
-<sup>33</sup> <sup>Eingefügt durch Änderung vom 18. Mai 2004, in Kraft seit dem 1. Juli 2004 (G 2004 318).</sup> 24
+### § 62 Durchführung des Gesprächs <a id="art-62"></a>
 
-## XIII. Beurteilungs- und Fördergespräch
-
-### § 62 <a id="art-62"></a>
-
-Durchführung des Gesprächs
-
-<sup>1</sup> Die vorgesetzte Person führt jährlich sowie vor Ablauf der Probezeit mit der oder dem Angestellten ein Beurteilungs- und Fördergespräch durch. Gestützt auf dieses Gespräch legt sie einen Beurteilungswert fest, der sich aus der Beurteilung der Entwicklung der persönlichen Leistung, der Zielerreichung und des Verhaltens zusammensetzt.[^art_62-1]
+<sup>1</sup> Die vorgesetzte Person führt jährlich sowie vor Ablauf der Probezeit mit der oder dem Angestellten ein Beurteilungs- und Fördergespräch durch. Gestützt auf dieses Gespräch legt sie einen Beurteilungswert fest, der sich aus der Beurteilung der Entwicklung der persönlichen Leistung, der Zielerreichung und des Verhaltens zusammensetzt.
 
 <sup>2</sup> Sie bespricht die Beurteilung mit der oder dem Angestellten und händigt sie ihnen zur Einsichtnahme aus. Die Angestellten bestätigen die Einsichtnahme durch Unterschrift. Allfällige Stellungnahmen werden der Beurteilung beigefügt.
 
 <sup>3</sup> In der Regel vereinbart die vorgesetzte Person mit den Angestellten gestützt auf die Beurteilung die Jahresziele für das folgende Jahr.
 
-[^art_62-1]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 316).
-
-### § 63 <a id="art-63"></a>
-
-Weiterleitung und Verwendung der Beurteilung
+### § 63 Weiterleitung und Verwendung der Beurteilung <a id="art-63"></a>
 
 <sup>1</sup> Die vorgesetzte Person teilt der zuständigen Behörde den Beurteilungswert mit. Die zuständige Behörde kann Einsicht in die Unterlagen der Beurteilung nehmen.
 
-<sup>2</sup> Entscheide über den Bestand und den Inhalt des Arbeitsverhältnisses, die Zusprechung von Leistungszulagen sowie die Festlegung der individuellen Lohnanpassung sind unter Berücksichtigung der Beurteilungs- und Fördergespräche zu treffen.[^art_63-1]
+<sup>2</sup> Entscheide über den Bestand und den Inhalt des Arbeitsverhältnisses, die Zusprechung von Leistungszulagen sowie die Festlegung der individuellen Lohnanpassung sind unter Berücksichtigung der Beurteilungs- und Fördergespräche zu treffen.
 
-[^art_63-1]: Fassung gemäss Änderung vom 31. März 2015, in Kraft seit dem 1. Juli 2015 (G 2015 115).
-
-### § 64 <a id="art-64"></a>
-
-Rechtsschutz gegen die Beurteilung
+### § 64 Rechtsschutz gegen die Beurteilung <a id="art-64"></a>
 
 <sup>1</sup> Die Angestellten können eine Unterredung mit der Vorsteherin oder dem Vorsteher der Dienststelle oder mit dem vom Gericht bezeichneten Organ verlangen, wenn sie mit der Beurteilung durch die vorgesetzte Person nicht einverstanden sind. Hat die Vorsteherin oder der Vorsteher der Dienststelle die Beurteilung selber erstellt, können sich die Angestellten an die Vorsteherin oder den Vorsteher des Departements wenden.
 
 <sup>2</sup> Die Beurteilung kann nicht selbständig angefochten werden. Sie wird von der Rechtsmittelinstanz geprüft, wenn der Entscheid angefochten wird, dem die Beurteilung zugrunde liegt.
 
-### 25
+### § 65 Vorgesetztenbeurteilung <a id="art-65"></a>
 
-#### § 65 <a id="art-65"></a>
+<sup>1</sup> Die Vorgesetztenbeurteilung ist ein Instrument der Führungsentwicklung und soll der vorgesetzten Person helfen, ihre Führungsarbeit zu verbessern.
 
 <sup>2</sup> Die Dienststelle Personal berät und unterstützt die Departemente, die Dienststellen und die Gerichte bei der Erarbeitung und Einführung von Instrumenten, die es den Angestellten erlauben, das Führungsverhalten der ihnen direkt vorgesetzten Personen periodisch zu beurteilen.
 
@@ -692,51 +681,55 @@ Rechtsschutz gegen die Beurteilung
 
 <sup>4</sup> Die Vorsteherinnen und Vorsteher von Departementen und Dienststellen sowie die Gerichte können die Vorgesetztenbeurteilung nach einer Einführungsphase für obligatorisch erklären.
 
-## XIV. Zuständigkeit und Verfahren
+## 14 Zuständigkeit und Verfahren
 
-### § 66 <a id="art-66"></a>
+### § 66 Zuständige Behörde für die Wahl, die Beendigung und die Umgestaltung <a id="art-66"></a>
 
-Zuständige Behörde für die Wahl, die Beendigung und die Umgestaltung
+<sup>1</sup> Der Regierungsrat ist im Sinn von § 66 Unterabsatz a des Personalgesetzes für die Wahl, die Beendigung und die Umgestaltung der Arbeitsverhältnisse der Angestellten der Funktionsgruppe Ia zuständig.
 
-<sup>1</sup> Der Regierungsrat ist im Sinn von § 66 Unterabsatz a des Personalgesetzes für die Wahl, die Beendigung und die Umgestaltung der Arbeitsverhältnisse der Angestellten der Funktionsgruppe Ia zuständig.[^art_66-1]
+<sup>2</sup> Zuständige Behörden für die Lehrpersonen und die Fachpersonen der schulischen Dienste der kantonalen Schulen sind:
 
-<sup>2</sup> Zuständige Behörden für die Lehrpersonen und die Fachpersonen der schulischen Dienste der kantonalen Schulen sind: a. die Vorsteherin oder der Vorsteher der Dienststelle für die Schulleitungen, b. die Schulkommissionen für die Lehrpersonen und die Fachpersonen der schulischen Dienste der Kantonsschulen, c. die Schulleitungen für die Lehrpersonen und die Fachpersonen der schulischen Dienste der heilpädagogischen Zentren, der Berufsfachschulen, der Fachmittelschulen, der Wirtschaftsmittelschulen, der höheren Fachschulen und der Fachhochschulen.[^art_66-2]
+- a. die Vorsteherin oder der Vorsteher der Dienststelle für die Schulleitungen,
+- b. die Schulkommissionen für die Lehrpersonen und die Fachpersonen der schulischen Dienste der Kantonsschulen,
+- c. die Schulleitungen für die Lehrpersonen und die Fachpersonen der schulischen Dienste der heilpädagogischen Zentren, der Berufsfachschulen, der Fachmittelschulen, der Wirtschaftsmittelschulen, der höheren Fachschulen und der Fachhochschulen.
 
-<sup>3</sup> Die zuständige Behörde kann die Zeichnungsbefugnis für personalrechtliche Entscheide nach den Vorschriften der Organisationsverordnung vom 22. August 1995[^art_66-3] intern regeln oder übertragen.
+<sup>3</sup> Die zuständige Behörde kann die Zeichnungsbefugnis für personalrechtliche Entscheide nach den Vorschriften der Organisationsverordnung vom 22. August 1995[^art_66-1] intern regeln oder übertragen.
 
-[^art_66-1]: Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 316).
-[^art_66-2]: Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).
-[^art_66-3]: SRL Nr. 36
+[^art_66-1]: SRL Nr. [36](https://srl.lu.ch/data/36/de)
 
-### § 67 <a id="art-67"></a>
+### § 67 Form der personalrechtlichen Entscheide <a id="art-67"></a>
 
-26
+<sup>1</sup> Die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^art_67-1] sind auf den Erlass, die Ausfertigung und die Eröffnung der personalrechtlichen Entscheide anzuwenden.
 
 <sup>2</sup> Personalrechtliche Entscheide sind nach § 110 des Gesetzes über die Verwaltungsrechtspflege auszufertigen. Entscheide über die Beendigung oder die Umgestaltung eines Arbeitsverhältnisses von Amtes wegen sind sachlich hinreichend zu begründen.
 
 <sup>3</sup> Die zuständige Behörde kann auf die schriftliche Ausfertigung des personalrechtlichen Entscheids verzichten, wenn sie der oder dem Angestellten von Amtes wegen oder auf Gesuch eine Leistung zuspricht oder wenn der Entscheid zugunsten der oder des Angestellten lautet.
 
-<sup>4</sup> Ist die oder der Angestellte mit dem Entscheid nicht einverstanden, kann sie oder er innert zehn Tagen seit Kenntnis von der zuständigen Behörde eine schriftliche Ausfertigung im Sinn von § 110 des Gesetzes über die Verwaltungsrechtspflege verlangen und den Entscheid gemäss Rechtsmittelbelehrung anfechten.[^art_67-1]
+<sup>4</sup> Ist die oder der Angestellte mit dem Entscheid nicht einverstanden, kann sie oder er innert zehn Tagen seit Kenntnis von der zuständigen Behörde eine schriftliche Ausfertigung im Sinn von § 110 des Gesetzes über die Verwaltungsrechtspflege verlangen und den Entscheid gemäss Rechtsmittelbelehrung anfechten.
 
-[^art_67-1]: Fassung gemäss Änderung vom 13. Februar 2009, in Kraft seit dem 1. März 2009 (G 2009 55).
+[^art_67-1]: SRL Nr. [40](https://srl.lu.ch/data/40/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-## XV. Schlichtungsstelle
+## 15 Schlichtungsstelle
 
-### § 68 <a id="art-68"></a>
+### § 68 Zuständigkeit <a id="art-68"></a>
 
-Zuständigkeit Die Schlichtungsstelle kann bei Streitigkeiten aus einem öffentlich-rechtlichen Arbeitsverhältnis von den betroffenen Angestellten oder der zuständigen Behörde des Kantons angerufen werden.
+<sup>1</sup> Die Schlichtungsstelle kann bei Streitigkeiten aus einem öffentlich-rechtlichen Arbeitsverhältnis von den betroffenen Angestellten oder der zuständigen Behörde des Kantons angerufen werden.
 
-### § 69 <a id="art-69"></a>
+### § 69 Aufgaben <a id="art-69"></a>
 
-Aufgaben Die Schlichtungsstelle berät die Angestellten wie auch die zuständige Behörde. Sie versucht eine Einigung herbeizuführen.
+<sup>1</sup> Die Schlichtungsstelle berät die Angestellten wie auch die zuständige Behörde. Sie versucht eine Einigung herbeizuführen.
 
-### 27
+### § 70 Zusammensetzung, Wahl und Verfahrensleitung <a id="art-70"></a>
 
-#### § 70 <a id="art-70"></a>
+<sup>1</sup> Der Regierungsrat wählt für das Präsidium zwei Mitglieder sowie aus dem Kreis der Angestellten sechs Mitglieder der Schlichtungsstelle. Drei Mitglieder aus dem Kreis der Angestellten werden auf Vorschlag der Personalorganisationen gewählt. Die Amtsdauer beträgt vier Jahre.
 
-### Einleitung des Verfahrens
+<sup>2</sup> Die Schlichtungsstelle amtet in Dreierbesetzung, bestehend aus einer Präsidentin oder einem Präsidenten und zwei Mitgliedern aus dem Kreis der Angestellten, wovon ein Mitglied eine Vorgesetztenfunktion ausübt. Beide Geschlechter sind vertreten.
 
-#### § 71 <a id="art-71"></a>
+<sup>3</sup> Die Präsidentin oder der Präsident leitet das Verfahren.
+
+<sup>4</sup> Die Dienststelle Personal führt das Sekretariat der Schlichtungsstelle. Dieses nimmt mit beratender Stimme an den Verhandlungen der Schlichtungsstelle teil.
+
+### § 71 Einleitung des Verfahrens <a id="art-71"></a>
 
 <sup>1</sup> Das Schlichtungsverfahren ist freiwillig.
 
@@ -744,9 +737,7 @@ Aufgaben Die Schlichtungsstelle berät die Angestellten wie auch die zuständige
 
 <sup>3</sup> Die Schlichtungsstelle muss vor Ablauf einer allfälligen Beschwerdefrist oder vor Einreichung einer Klage angerufen werden.
 
-### Verhandlung
-
-#### § 72 <a id="art-72"></a>
+### § 72 Verhandlung <a id="art-72"></a>
 
 <sup>1</sup> Die Schlichtungsstelle lädt die oder den Angestellten, die zuständige Behörde und allenfalls weitere Betroffene zur Verhandlung vor. Die Verhandlung ist nicht öffentlich.
 
@@ -754,55 +745,78 @@ Aufgaben Die Schlichtungsstelle berät die Angestellten wie auch die zuständige
 
 <sup>3</sup> Die Schlichtungsstelle stellt den Sachverhalt fest. Sie würdigt allenfalls eingereichte Urkunden und kann insbesondere Amtsberichte und Beweisauskünfte einholen wie auch einen Augenschein durchführen.
 
-<sup>4</sup> Über die Verhandlung wird ein Protokoll geführt. Das Protokoll enthält a. den Ort und die Zeit der Verhandlung, b. die Zusammensetzung der Schlichtungsstelle, c. die Anwesenheit der Parteien und ihrer Vertretungen, d. die Begehren der Parteien, e. das Ergebnis der Schlichtungsverhandlung, f. die Unterschriften des Präsidenten oder der Präsidentin und der protokollführenden Person.[^art_72-1]
+<sup>4</sup> Über die Verhandlung wird ein Protokoll geführt. Das Protokoll enthält
 
-[^art_72-1]: Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
+- a. den Ort und die Zeit der Verhandlung,
+- b. die Zusammensetzung der Schlichtungsstelle,
+- c. die Anwesenheit der Parteien und ihrer Vertretungen,
+- d. die Begehren der Parteien,
+- e. das Ergebnis der Schlichtungsverhandlung,
+- f. die Unterschriften des Präsidenten oder der Präsidentin und der protokollführenden Person.
 
-#### § 73 <a id="art-73"></a>
+### § 73 Abschluss des Verfahrens <a id="art-73"></a>
 
-28
+<sup>1</sup> Bei einer Einigung im Schlichtungsverfahren erlässt die zuständige Behörde – sofern notwendig – einen entsprechenden Entscheid.
 
-#### § 74 <a id="art-74"></a>
+<sup>2</sup> Kommt keine Einigung zustande, hält die Schlichtungsstelle das Nichtzustandekommen der Einigung im Protokoll fest. Allfällige Rechtsmittelfristen beginnen mit der Zustellung des Protokolls neu zu laufen.
 
-Kosten Das Verfahren vor der Schlichtungsstelle ist kostenlos. Parteikosten werden nicht vergütet.
+<sup>3</sup> Bleiben die Vorgeladenen, welche die Schlichtungsstelle angerufen haben, der Schlichtungsverhandlung ohne genügende Entschuldigung fern, gilt das Begehren um Durchführung des Schlichtungsverfahrens als zurückgezogen.
 
-## XVI. Sonderbestimmungen
+### § 74 Kosten <a id="art-74"></a>
 
-### 1. Sonderbestimmungen für die Lehrpersonen und die Fachpersonen der schulischen Dienste 
+<sup>1</sup> Das Verfahren vor der Schlichtungsstelle ist kostenlos. Parteikosten werden nicht vergütet.
 
-#### § 75 <a id="art-75"></a>
+## 16 Sonderbestimmungen
 
-29
+### 16.1 Sonderbestimmungen für die Lehrpersonen und die Fachpersonen der schulischen Dienste
 
-#### § 76<sup>43</sup> <a id="art-7643"></a>
+#### § 75 Geltung der Personalverordnung <a id="art-75"></a>
 
-Berechnung der Soll-Arbeitszeit Für die Festsetzung der Besoldung der Lehrpersonen und der Fachpersonen der schulischen Dienste, die nicht ein volles Schuljahr im Einsatz stehen, errechnet die Dienststelle Personal unter Berücksichtigung der wöchentlichen Unterrichtsverpflichtung der entsprechenden Lehrpersonenkategorie, des Ferienanspruchs und der arbeitsfreien Tage eine jährliche Soll-Arbeitszeit.
+<sup>1</sup> Für die Lehrpersonen und die Fachpersonen der Schulischen Dienste sind die Bestimmungen dieser Verordnung anzuwenden, unter Vorbehalt der Ausnahmen gemäss den folgenden Absätzen sowie der Sonderbestimmungen der §§ 76 ff.
 
-#### § 77 <a id="art-77"></a>
+<sup>2</sup> Folgende Bestimmungen dieser Verordnung finden für die Lehrpersonen und die Fachpersonen der schulischen Dienste keine Anwendung:
 
-Arbeitszeit und Unterrichtsverpflichtung
+- a. § 11 Absätze 1–3 Grundsatz zur Arbeitszeit,
+- b. § 12 Besondere Regelung der Arbeitszeit,
+- c. § 13 Allgemeine tägliche Arbeitszeit,
+- d. § 14 Arbeitszeitsaldo,
+- e. § 15 Ausgleich des Arbeitszeitsaldos,
+- f. § 16 Abwesenheiten,
+- g. § 17 Überstunden,
+- h. § 18 Absatz 2 Arbeitsfreie Tage,
+- i. § 19 Arbeitszeitkontrolle,
+- j. § 34 Ordentlicher Ferienanspruch,
+- k. § 35 Anteilsmässiger Ferienanspruch.
+
+<sup>3</sup> Folgende Bestimmungen dieser Verordnung finden für die Lehrpersonen und die Fachpersonen der schulischen Dienste sinngemäss Anwendung:
+
+- a. § 36 Ferienbezug,
+- b. § 37 Krankheit oder Unfall während der Ferien,
+- c. § 38 Nicht bezogene Ferien,
+- d. § 41 Absatz 2 Rechtsanspruch auf Urlaub, sofern das Ereignis in die Unterrichtszeit fällt,
+- e. §§ 62–65 Beurteilungs- und Fördergespräch (wobei die Beurteilung nicht lohnwirksam ist).
+
+<sup>4</sup> Für die kommunalen Volksschulen finden die §§ 2 und 68–74 keine Anwendung.
+
+#### § 76 Berechnung der Soll-Arbeitszeit <a id="art-76"></a>
+
+<sup>1</sup> Für die Festsetzung der Besoldung der Lehrpersonen und der Fachpersonen der schulischen Dienste, die nicht ein volles Schuljahr im Einsatz stehen, errechnet die Dienststelle Personal unter Berücksichtigung der wöchentlichen Unterrichtsverpflichtung der entsprechenden Lehrpersonenkategorie, des Ferienanspruchs und der arbeitsfreien Tage eine jährliche Soll-Arbeitszeit.
+
+#### § 77 Arbeitszeit und Unterrichtsverpflichtung <a id="art-77"></a>
 
 <sup>1</sup> Die Arbeitszeit der Lehrpersonen besteht aus der Unterrichtszeit, der vorgegebenen Arbeitszeit ausserhalb des Unterrichts, der vereinbarten Arbeitszeit ausserhalb des Unterrichts und der frei gestaltbaren Arbeitszeit ausserhalb des Unterrichts.
 
-<sup>2</sup> Die Schulleitung kann im Rahmen der vorgegebenen Arbeitszeit festlegen, wann die Lehrpersonen ausserhalb des Unterrichts im Schulhaus anwesend sein müssen. In den Volksschulen darf diese angeordnete Anwesenheit 10 Prozent der Soll-Arbeitszeit nicht überschreiten, und davon dürfen maximal zehn Arbeitstage in den Schulferien angesetzt werden. Die Schulleitung gibt die vorgegebenen Arbeitszeiten mit Anwesenheitspflicht frühzeitig bekannt.<sup>44</sup>
+<sup>2</sup> Die Schulleitung kann im Rahmen der vorgegebenen Arbeitszeit festlegen, wann die Lehrpersonen ausserhalb des Unterrichts im Schulhaus anwesend sein müssen. In den Volksschulen darf diese angeordnete Anwesenheit 10 Prozent der Soll-Arbeitszeit nicht überschreiten, und davon dürfen maximal zehn Arbeitstage in den Schulferien angesetzt werden. Die Schulleitung gibt die vorgegebenen Arbeitszeiten mit Anwesenheitspflicht frühzeitig bekannt.
 
 <sup>3</sup> Die Jahresarbeitszeit einer Lehrperson im Vollamt entspricht der von der Dienststelle Personal errechneten jährlichen Soll-Arbeitszeit.
 
-<sup>4</sup> Im Anhang 1 zu dieser Verordnung wird der Rahmen der ordentlichen wöchentlichen Zahl der Unterrichtslektionen, die innerhalb der ordentlichen Arbeitszeit zu leisten sind, pro Lehrpersonenkategorie festgelegt. Auf der Sekundarstufe II und der Tertiärstufe kann die zuständige Behörde andere Arbeitszeitmodelle (z.B. Jahresarbeitszeit mit Stellenbeschrieb und umfassender Tätigkeitserfassung) bewilligen, die auf diesen Vorgaben basieren.<sup>45</sup>
+<sup>4</sup> Im Anhang 1 zu dieser Verordnung wird der Rahmen der ordentlichen wöchentlichen Zahl der Unterrichtslektionen, die innerhalb der ordentlichen Arbeitszeit zu leisten sind, pro Lehrpersonenkategorie festgelegt. Auf der Sekundarstufe II und der Tertiärstufe kann die zuständige Behörde andere Arbeitszeitmodelle (z.B. Jahresarbeitszeit mit Stellenbeschrieb und umfassender Tätigkeitserfassung) bewilligen, die auf diesen Vorgaben basieren.[^art_77-1]
 
-<sup>5</sup> Für die Aufteilung der Arbeitszeit der Lehrpersonen der Volksschulen und der kantonalen Schulen der Sekundarstufen I und II in die einzelnen Aufgabenbereiche des Berufsauftrags werden vom Bildungs- und Kulturdepartement Richtwerte festgelegt.<sup>46</sup>
+<sup>5</sup> Für die Aufteilung der Arbeitszeit der Lehrpersonen der Volksschulen und der kantonalen Schulen der Sekundarstufen I und II in die einzelnen Aufgabenbereiche des Berufsauftrags werden vom Bildungs- und Kulturdepartement Richtwerte festgelegt.
 
-<sup>43</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup>
+[^art_77-1]: Die Änderung tritt für die Lehrpersonen der Höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2006 in Kraft.
 
-<sup>44</sup> <sup>Eingefügt durch Änderung vom 5. März 2013, in Kraft seit dem 1. April 2013 (G 2013 57). Die bishe-</sup> rigen Absätze 2–4 wurden neu zu den Absätzen 3–5.
-
-<sup>45</sup> <sup>Fassung gemäss Änderung vom 17. Juni 2005 (G 2005 148). Die Änderung tritt für die Lehrpersonen</sup> der Höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2006 in Kraft.
-
-<sup>46</sup> <sup>Eingefügt durch Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup> 30
-
-#### Mehrlektionen
-
-##### § 78 <a id="art-78"></a>
+#### § 78 Mehrlektionen <a id="art-78"></a>
 
 <sup>1</sup> Als Mehrlektionen gelten jene Lektionen, die auf Anordnung der Schulleitung während eines ganzen Schuljahrs über die persönliche Unterrichtsverpflichtung hinaus geleistet werden. Lektionen, die bei Einsätzen an verschiedenen Schulen insgesamt über die ordentliche Unterrichtsverpflichtung gemäss Anhang 1 hinaus geleistet werden, gelten ebenfalls als Mehrlektionen.
 
@@ -810,30 +824,25 @@ Arbeitszeit und Unterrichtsverpflichtung
 
 <sup>3</sup> Sie werden nur bei einem Austritt der Lehrperson aus dem Schuldienst des bisherigen Gemeinwesens vergütet.
 
-#### Überstunden
-
-##### § 79 <a id="art-79"></a>
+#### § 79 Überstunden <a id="art-79"></a>
 
 <sup>1</sup> Als Überstunden gilt die Arbeitszeit, die auf Anordnung der Schulleitung über die persönliche Arbeitsverpflichtung hinaus für eine beschränkte Zeit geleistet wird. Die Lehrperson ist verpflichtet, in besonderen Fällen Überstunden in zumutbarem Ausmass zu leisten.
 
-<sup>2</sup> Die Überstunden sind durch Freizeit im gleichen Ausmass auszugleichen, sobald es betrieblich möglich ist. Überstunden, die aus betrieblichen Gründen nicht innerhalb von zwei Schuljahren ausgeglichen werden können, werden vergütet. Vorbehalten bleiben die Absätze 3 und 4.[^art_79-1]
+<sup>2</sup> Die Überstunden sind durch Freizeit im gleichen Ausmass auszugleichen, sobald es betrieblich möglich ist. Überstunden, die aus betrieblichen Gründen nicht innerhalb von zwei Schuljahren ausgeglichen werden können, werden vergütet. Vorbehalten bleiben die Absätze 3 und 4.
 
-<sup>3</sup> Angestellte, die einer kantonalen Schule als Dienststellenleiterin oder Dienststellenleiter vorstehen, haben keinen Anspruch auf Vergütung der Überstunden.[^art_79-2]
+<sup>3</sup> Angestellte, die einer kantonalen Schule als Dienststellenleiterin oder Dienststellenleiter vorstehen, haben keinen Anspruch auf Vergütung der Überstunden.
 
-<sup>4</sup> Den übrigen Schulleitungsmitgliedern der kantonalen Schulen und den Lehrpersonen auf der Tertiärstufe, Funktionsgruppe B gemäss § 2 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai  2005[^art_79-3], darf die zuständige Behörde die Vergütung eines positiven Arbeitszeitsaldos nur in den Fällen gemäss § 15 Absatz 4 bewilligen. § 15 Absatz 5 gilt sinngemäss.[^art_79-4]
+<sup>4</sup> Den übrigen Schulleitungsmitgliedern der kantonalen Schulen und den Lehrpersonen auf der Tertiärstufe, Funktionsgruppe B gemäss § 2 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai 2005[^art_79-1], darf die zuständige Behörde die Vergütung eines positiven Arbeitszeitsaldos nur in den Fällen gemäss § 15 Absatz 4 bewilligen. § 15 Absatz 5 gilt sinngemäss.
 
-[^art_79-1]: Gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 412), wurde Absatz 2 neu gefasst und die Absätze 3 und 4 wurden eingefügt. 
-[^art_79-2]: Gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 412), wurde Absatz 2 neu gefasst und die Absätze 3 und 4 wurden eingefügt. 
-[^art_79-3]: SRL Nr. 74
-[^art_79-4]: Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 173).
+[^art_79-1]: SRL Nr. [74](https://srl.lu.ch/data/74/de)
 
-#### 31
+#### § 80 Entlastungen <a id="art-80"></a>
 
-##### § 80 <a id="art-80"></a>
+<sup>1</sup> Lehrpersonen, die neben ihrer Unterrichtstätigkeit zusätzlich zum Berufsauftrag gemäss § 77 Absatz 1 Aufgaben im Dienst der Schule übernehmen, können durch Verfügung der zuständigen Behörde in ihrer wöchentlichen Unterrichtszeit entsprechend entlastet werden.
 
-##### § 81[^art_81-1] <a id="art-81"></a>
+<sup>2</sup> Die generellen Entlastungen werden im Anhang 2 zu dieser Verordnung geregelt.
 
-Altersentlastung
+#### § 81 Altersentlastung <a id="art-81"></a>
 
 <sup>1</sup> Lehrpersonen erhalten ab dem Schuljahr, in dem sie das 50. Altersjahr erfüllen, eine Altersentlastung, die einer Woche der jährlichen Soll-Arbeitszeit entspricht. Ab dem Schuljahr, in dem sie das 60. Altersjahr erfüllen, erhalten sie eine Altersentlastung, die zwei Wochen der jährlichen Soll-Arbeitszeit entspricht.
 
@@ -841,11 +850,7 @@ Altersentlastung
 
 <sup>3</sup> Über die Ausgestaltung und den Bezug der Altersentlastung entscheidet die zuständige Behörde gestützt auf Weisungen. Die Weisungen für die Volksschule werden von der Dienststelle Volksschulbildung in Zusammenarbeit mit der Dienststelle Personal erlassen. Für die kantonalen Schulen erlässt die Dienststelle Personal die Weisungen in Zusammenarbeit mit den zuständigen Dienststellen des Bildungs- und Kulturdepartementes.
 
-[^art_81-1]: Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. August 2013 (G 2012 377).
-
-##### § 82 <a id="art-82"></a>
-
-Ferien
+#### § 82 Ferien <a id="art-82"></a>
 
 <sup>1</sup> Lehrpersonen haben Anspruch auf 20 Arbeitstage Ferien pro Schuljahr.
 
@@ -853,262 +858,56 @@ Ferien
 
 <sup>3</sup> Die Ferien müssen nach Vorgabe der Schulleitung während der ordentlichen Schulferien bezogen werden.
 
-##### § 83 <a id="art-83"></a>
-
-Berufliche Weiterbildung und Berufseinführung der Lehrpersonen
+#### § 83 Berufliche Weiterbildung und Berufseinführung der Lehrpersonen <a id="art-83"></a>
 
 <sup>1</sup> Für die Lehrpersonen der Volksschulen sowie der Berufs- und der Mittelschulen findet die Verordnung über die berufliche Weiterbildung und die Berufseinführung der Lehrpersonen vom 22. Juni 2001[^art_83-1] Anwendung.
 
 <sup>2</sup> Absatz 1 findet für die Lehrpersonen der übrigen Schulen sinngemäss Anwendung.
 
-[^art_83-1]: SRL Nr. 497
+[^art_83-1]: SRL Nr. [497](https://srl.lu.ch/data/497/de)
 
-### 2. Sonderbestimmungen für die Angestellten in landwirtschaftlichen Betrieben und Haushalten 
+### 16.2 Sonderbestimmungen für die Angestellten in landwirtschaftlichen Betrieben und Haushalten
 
 #### § 84 <a id="art-84"></a>
 
-32
+<sup>1</sup> Die Arbeitszeit der Angestellten in landwirtschaftlichen Betrieben oder Haushalten richtet sich nach dem kantonalen Normalarbeitsvertrag für das landwirtschaftliche Arbeitsverhältnis vom 5. Mai 2000[^art_84-1].
 
-## XVII. Schlussbestimmungen
+[^art_84-1]: SRL Nr. [854a](https://srl.lu.ch/data/854a/de)
 
-### § 85 <a id="art-85"></a>
+## 17 Schlussbestimmungen
 
-Aufhebung von Erlassen Folgende Erlasse werden aufgehoben: a. Verordnung zum Personalgesetz (Personalverordnung) vom 11. Juli 1989[^art_85-1], b. Verordnung über die Vereidigung von Behörden sowie Mitarbeitern und Mitarbeiterinnen in einem öffentlich-rechtlichen Dienstverhältnis vom 22. August 1995[^art_85-2].
+### § 85 Aufhebung von Erlassen <a id="art-85"></a>
+
+<sup>1</sup> Folgende Erlasse werden aufgehoben:
+
+- a. Verordnung zum Personalgesetz (Personalverordnung) vom 11. Juli 1989[^art_85-1],
+- b. Verordnung über die Vereidigung von Behörden sowie Mitarbeitern und Mitarbeiterinnen in einem öffentlich-rechtlichen Dienstverhältnis vom 22. August 1995[^art_85-2].
 
 [^art_85-1]: K 1989 1378 und G 1990 77 (SRL Nr. 52)
 [^art_85-2]: G 1995 344 (SRL Nr. 56)
 
-### § 86 <a id="art-86"></a>
+### § 86 Änderung der Personal- und Besoldungsverordnung für die Lehrpersonen <a id="art-86"></a>
 
-Änderung der Personal- und Besoldungsverordnung für die Lehrpersonen Die Personal- und Besoldungsverordnung für die Lehrpersonen vom 27. April 1999[^art_86-1] wird gemäss Anhang[^art_86-2] geändert.
+<sup>1</sup> Die Personal- und Besoldungsverordnung für die Lehrpersonen vom 27. April 1999[^art_86-1] wird gemäss Anhang[^art_86-2] geändert.
 
 [^art_86-1]: SRL Nr. 75
-[^art_86-2]: Die Änderung der Personal- und Besoldungsverordnung für die Lehrpersonen, die der Regierungsrat am 24. September 2002 zusammen mit der Personalverordnung beschlossen hat, bildet gemäss § 86 einen Bestandteil dieser Verordnung. Sie wurde in einem Anhang wiedergegeben, der am 2. November 2002 in der Gesetzessammlung veröffentlicht wurde (G 2002 375). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs verzichtet. 
+[^art_86-2]: Die Änderung der Personal- und Besoldungsverordnung für die Lehrpersonen, die der Regierungsrat am 24. September 2002 zusammen mit der Personalverordnung beschlossen hat, bildet gemäss § 86 einen Bestandteil dieser Verordnung. Sie wurde in einem Anhang wiedergegeben, der am 2. November 2002 in der Gesetzessammlung veröffentlicht wurde (G 2002 375). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs verzichtet.
 
-### § 87 <a id="art-87"></a>
+### § 87 Lehrverträge und Praktikantinnen- und Praktikantenverträge <a id="art-87"></a>
 
-Lehrverträge und Praktikantinnen- und Praktikantenverträge Für Lehrverträge und Praktikantinnen- und Praktikantenverträge gilt bis zu ihrer Erfüllung das im Vertrag vereinbarte Recht.
+<sup>1</sup> Für Lehrverträge und Praktikantinnen- und Praktikantenverträge gilt bis zu ihrer Erfüllung das im Vertrag vereinbarte Recht.
 
-### § 88 <a id="art-88"></a>
+### § 88 Befristete Arbeitsverhältnisse <a id="art-88"></a>
 
-Befristete Arbeitsverhältnisse Anstellungsverhältnisse aus der Zeit vor Inkrafttreten des Personalgesetzes vom 26. Juni 2001 sind an die gemäss § 9 Absatz 2 des Personalgesetzes geltende Höchstdauer von Lehraufträgen und anderen befristeten Arbeitsverhältnissen nicht anrechenbar.
+<sup>1</sup> Anstellungsverhältnisse aus der Zeit vor Inkrafttreten des Personalgesetzes vom 26. Juni 2001 sind an die gemäss § 9 Absatz 2 des Personalgesetzes geltende Höchstdauer von Lehraufträgen und anderen befristeten Arbeitsverhältnissen nicht anrechenbar.
 
-### § 89 <a id="art-89"></a>
+### § 89 Inkrafttreten <a id="art-89"></a>
 
-33
+<sup>1</sup> Die Verordnung tritt für das Staatspersonal am 1. Januar 2003, für die Lehrpersonen der höheren Fachschulen, der Fachhochschulen und der Universität Luzern am 1. Oktober 2003 und für die übrigen Lehrpersonen und die Fachpersonen der schulischen Dienste am 1. August 2003 in Kraft. Sie ist zu veröffentlichen.
 
-Anhang 1<sup>58</sup>
+G 2002 342
 
-## Unterrichtsverpflichtungen (§ 77 Absatz 3)
+## Anhänge
 
-## A. Volksschulen
-
-Die wöchentliche Unterrichtsverpflichtung beträgt für
-
-- Lehrpersonen für den Kindergarten 29 Lektionen zu 45 Minuten
-- Lehrpersonen für die Primarschule 29 Lektionen zu 45 Minuten<sup>59</sup> (inkl. Lehrpersonen für die Sonderschulen)
-- Lehrpersonen für die Sekundarschule 28 Lektionen zu 45 Minuten<sup>60</sup> (inkl. Lehrpersonen für die Sonderschulen)
-- Lehrpersonen für die Fächer Technisches 29 Lektionen zu 45 Minuten<sup>61</sup> Gestalten, Hauswirtschaft und Sport
-- ...<sup>62</sup>
-- Lehrpersonen in Gruppen- und Einzelunterricht 29 Lektionen zu 45 Minuten<sup>63</sup>
-- Lehrpersonen für Integrative Förderung 29 Lektionen zu 45 Minuten<sup>64</sup> im Kindergarten und in der Primarschule
-- Lehrpersonen für Integrative Förderung 28 Lektionen zu 45 Minuten<sup>65</sup> in der Sekundarschule
-- Lehrpersonen für die Musikschule 28 Lektionen zu 60 Minuten<sup>66</sup>
-- Lehrpersonen für Musik und Bewegung 29 Lektionen zu 45 Minuten<sup>67</sup>
-- Für Fachpersonen der schulischen Dienste beträgt der Zeitanteil für den Aufgabenbereich Kind und Bezugspersonen 75 Prozent der Normalarbeitszeit.<sup>68</sup>
-
-<sup>58</sup> <sup>Fassung gemäss Änderung vom 17. Juni 2005 (G 2005 148). Die Änderung tritt für die Lehrpersonen</sup> der Höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2006 in Kraft.
-
-<sup>59</sup> <sup>Fassung gemäss Änderung vom 15. April 2014, in Kraft seit dem 1. August 2014 (G 2014 201).</sup>
-
-<sup>60</sup> <sup>Fassung gemäss Änderung vom 15. April 2014, in Kraft seit dem 1. August 2014 (G 2014 201).</sup>
-
-<sup>61</sup> <sup>Fassung gemäss Änderung vom 5. März 2013, in Kraft seit dem 1. April 2013 (G 2013 57).</sup>
-
-<sup>62</sup> <sup>Aufgehoben durch Änderung vom 5. März 2013, in Kraft seit dem 1. April 2013 (G 2013 57).</sup>
-
-<sup>63</sup> <sup>Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 173).</sup>
-
-<sup>64</sup> <sup>Fassung gemäss Änderung vom 15. April 2014, in Kraft seit dem 1. August 2014 (G 2014 201).</sup>
-
-<sup>65</sup> <sup>Fassung gemäss Änderung vom 15. April 2014, in Kraft seit dem 1. August 2014 (G 2014 201).</sup>
-
-<sup>66</sup> <sup>Eingefügt durch Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).</sup>
-
-<sup>67</sup> <sup>Eingefügt durch Änderung vom 3. April 2012, in Kraft seit dem 1. August 2012 (G 2012 89).</sup>
-
-<sup>68</sup> <sup>Gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77), wurde der bis-</sup> herige 8. Strich zum 10. Strich. 34
-
-Entlastung für Klassenlehrpersonen des Kindergartens, 2 Lektionen pro Woche<sup>69</sup> der 5. und 6. Primarklasse sowie der Sekundarschule 1 Lektion pro Woche<sup>70</sup> Entlastung für die übrigen Klassenlehrpersonen
-
-Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest.
-
-## B. Kantonale Schulen der Sekundarstufe I<sup>71</sup>
-
-Die wöchentliche Unterrichtsverpflichtung beträgt für
-
-- Lehrpersonen für die Fächer 33 Lektionen zu 45 Minuten Instrumentalunterricht und Sologesang
-- Lehrpersonen für die Fächer Technisches 28 Lektionen zu 45 Minuten Gestalten und Hauswirtschaft
-- Lehrpersonen für das Fach Sport 26 Lektionen zu 45 Minuten
-- Lehrpersonen an Untergymnasien 25 Lektionen zu 45 Minuten
-
-Entlastung für
-
-- Klassenlehrpersonen an Untergymnasien 1 Lektion pro Woche und Klasse
-- Klassenlehrpersonen an Kurzzeitgymnasien 1 Lektion pro Woche und Klasse (1. Klasse)
-
-Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest.
-
-## C. Brückenangebote<sup>72</sup>
-
-Die wöchentliche Unterrichtsverpflichtung beträgt für
-
-- Lehrpersonen für den Unterricht in 28 Lektionen zu 45 Minuten Brückenangeboten
-
-<sup>69</sup> <sup>Fassung gemäss Änderung vom 15. April 2014, in Kraft seit dem 1. August 2014 (G 2014 201).</sup>
-
-<sup>70</sup> <sup>Fassung gemäss Änderung vom 15. April 2014, in Kraft seit dem 1. August 2014 (G 2014 201).</sup>
-
-<sup>71</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup>
-
-<sup>72</sup> <sup>Eingefügt durch Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup> 35
-
-Entlastung für
-
-- Klassenlehrpersonen an Brückenangeboten – kombinierte Angebote <sup>1</sup>/<sup>4</sup> Lektion pro Woche und Klasse – schulische Angebote 1 Lektion pro Woche und Klasse
-
-Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest.
-
-## D. Kantonale Schulen der Sekundarstufe II<sup>73</sup>
-
-Die wöchentliche Unterrichtsverpflichtung beträgt für
-
-- Lehrpersonen in den Fächern 33 Lektionen zu 45 Minuten Instrumentalunterricht und Sologesang an Gymnasien
-- Lehrpersonen in den Fächern 31 Lektionen zu 45 Minuten Instrumentalunterricht und Sologesang an Gymnasien mit Schwerpunkt-, Ergänzungs- oder Grundlagenfach Musik im Hinblick auf die Musikmatura
-- Lehrpersonen für das Fach Sport an Gymnasien, 25 Lektionen zu 45 Minuten Fachmittelschulen und Berufsfachschulen
-- Lehrpersonen an Berufsfachschulen 24 Lektionen zu 45 Minuten
-- Lehrpersonen an Berufsmittelschulen 23 Lektionen zu 45 Minuten
-- Lehrpersonen an Fachmittelschulen 23 Lektionen zu 45 Minuten
-- Lehrpersonen an Gymnasien 23 Lektionen zu 45 Minuten
-- Lehrpersonen an der Maturitätsschule für 20 Lektionen zu 45 Minuten Erwachsene
-
-Entlastung für
-
-- Klassenlehrpersonen an Berufsmittelschulen <sup>1</sup>⁄<sup>4</sup> Lektion pro Woche und Klasse
-- Klassenlehrpersonen an Fachmittelschulen <sup>1</sup>⁄<sup>2</sup> Lektion pro Woche und Klasse
-- Klassenlehrpersonen an Obergymnasien 1 Lektion pro Woche und Klasse (3. Klasse)
-- Klassenlehrpersonen an Obergymnasien <sup>1</sup>⁄<sup>2</sup> Lektion pro Woche und Klasse (4. bis 6. Klasse)
-- Klassenlehrpersonen an Kurzzeitgymnasien <sup>1</sup>⁄<sup>2</sup> Lektion pro Woche und Klasse<sup>74</sup> (2. bis 4. Klasse)
-
-<sup>73</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup>
-
-<sup>74</sup> <sup>Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. August 2013 (G 2012 377).</sup> 36
-
-Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest.
-
-## E. Kantonale Schulen der Tertiärstufe
-
-Tertiärschulen im Nichthochschulbereich Der Leistungsauftrag der Lehrpersonen umfasst die Elemente Unterricht, Betreuung der Studierenden, Wissenstransfer sowie Führungsaufgaben. Die wöchentliche Lehrverpflichtung der einzelnen Lehrpersonen wird gemäss Weisung der zuständigen Behörde von der Schulleitung im Rahmen von 21–24 Lektionen, abzüglich der weiteren Elemente des Leistungsauftrags, festgelegt.
-
-Fachhochschulen Der Leistungsauftrag der Dozierenden umfasst die Elemente Lehre, Betreuung der Studierenden, angewandte Forschung und Entwicklung, Dienstleistungen, Wissens- und Technologietransfer sowie Führungsaufgaben. Die wöchentliche Lehrverpflichtung der einzelnen Dozierenden wird gemäss Weisung der zuständigen Behörde von der Schulleitung im Rahmen von 18–23 Lektionen, abzüglich der weiteren Elemente des Leistungsauftrags, festgelegt.
-
-Pädagogische Hochschule Zentralschweiz Dozierende in den Fächern Instrumentalunterricht und 31 Lektionen zu 45 Minuten Sologesang
-
-Universität Luzern Der Leistungsauftrag der Professorinnen und Professoren umfasst die Elemente Lehre und Forschung, Betreuung der Studierenden, Dienstleistungen sowie Führungsaufgaben. Die wöchentliche Lehrverpflichtung wird im Rahmen von 6–8 Semesterwochenstunden festgelegt. 37
-
-Anhang 2
-
-## Entlastungen an kantonalen Schulen (§ 80)
-
-## A. Kantonsschulen<sup>75</sup>
-
-Schulleitungen an Kantonsschulen:
-
-Die Basisentlastung beträgt
-
-- am Untergymnasium mit bis zu 10 Klassen 10 Lektionen
-- am Untergymnasium mit 11 bis 20 Klassen 12 Lektionen
-- am Untergymnasium mit 21 bis 30 Klassen 14 Lektionen
-- am Untergymnasium mit 31 und mehr Klassen 16 Lektionen
-- an Maturitätsschulen mit bis zu 20 Klassen 18 Lektionen
-- an Maturitätsschulen mit 21 bis 30 Klassen 20 Lektionen
-- an Maturitätsschulen mit 31 bis 40 Klassen 22 Lektionen
-- an Maturitätsschulen mit 41 bis 50 Klassen 24 Lektionen
-- an Maturitätsschulen mit 51 und mehr Klassen 26 Lektionen
-
-Die Zusatzentlastung beträgt pro Klasse 1 Lektion
-
-Sonderfunktionen an Kantonsschulen (Schulpool):
-
-Die Basisentlastung beträgt
-
-- am Untergymnasium mit bis zu 20 Klassen 8 Lektionen
-- am Untergymnasium mit 21 bis 30 Klassen 9 Lektionen
-- am Untergymnasium mit 31 und mehr Klassen 10 Lektionen
-- an Maturitätsschulen mit bis zu 20 Klassen 11 Lektionen
-- an Maturitätsschulen mit 21 bis 30 Klassen 12 Lektionen
-- an Maturitätsschulen mit 31 bis 40 Klassen 13 Lektionen
-- an Maturitätsschulen mit 41 bis 50 Klassen 14 Lektionen
-- an Maturitätsschulen mit 51 und mehr Klassen 15 Lektionen
-
-Die Zusatzentlastung beträgt pro Klasse <sup>1</sup>⁄<sup>3</sup> Lektion
-
-Die Schulleitung ist für die Verwendung des Schulpools verantwortlich.
-
-Abteilungsleiterinnen und -leiter, Fachvorstände:
-
-| – Abteilungsleiterin/-leiter | bis höchstens | 4 Lektionen |
-|---|---|---|
-| – Fachvorstände | bis höchstens | 1 Lektion |
-
-Die Entlastung wird im Einzelfall von der Schulleitung festgelegt.
-
-<sup>75</sup> <sup>Gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. Januar 2008 (G 2007 173), wurde der</sup> Ausdruck «und Seminare(n)» im ganzen Anhang 2 gestrichen. 38
-
-## B.<sup>76</sup> Berufsschulen
-
-Entlastungspool an Berufsschulen:
-
-Die Basisentlastung beträgt pro Vollzeitpensum
-
-| – an der Berufsschule mit bis zu 10 Vollzeitpensen | 1,8 | Lektionen |
-|---|---|---|
-| – an der Berufsschule mit 11 bis 20 Vollzeitpensen | 1,6 | Lektionen |
-| – an der Berufsschule mit 21 bis 30 Vollzeitpensen | 1,5 | Lektionen |
-| – an der Berufsschule mit 31 bis 40 Vollzeitpensen | 1,4 | Lektionen |
-| – an der Berufsschule mit 41 bis 50 Vollzeitpensen | 1,3 | Lektionen |
-| – an der Berufsschule mit über 50 Vollzeitpensen | 1,2 | Lektionen |
-
-Die Zusatzentlastung beträgt pro Lehrperson
-
-- an der Berufsschule mit bis zu 30 Lehrpersonen 0,25 Lektionen
-
-| – an der Berufsschule mit über 30 Lehrpersonen | 0,2 | Lektionen |
-|---|---|---|
-
-Bei der Berechnung der Basisentlastung entspricht ein Vollzeitpensum 25 Pflichtlektionen.
-
-Die Schulleitung ist für die Verwendung des Entlastungspools verantwortlich.
-
-## Entlastungen an Volksschulen (§ 80)
-
-Schulleitung
-
-1<sup>3</sup>⁄<sup>8</sup> Lektionen
-
-- pro Klasse
-
-Integrative Förderung, integrative Sonderschulung, Tagesstrukturen, schulische Dienste und Sonderschulen sind speziell zu berücksichtigen. Die Dienststelle Volksschulbildung erlässt Richtlinien.<sup>77</sup>
-
-Sonderfunktionen (Schulpool) <sup>78</sup>
-
-| – pro Klasse | 3/4 | Lektion |
-|---|---|---|
-
-Integrative Förderung, schulische Dienste und Sonderschulen sind speziell zu berücksichtigen. Die Schulleitung ist für die Verwendung des Schulpools verantwortlich.
-
-<sup>76</sup> <sup>Fassung von Abschnitt B gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. August 2014</sup> (G 2012 377).
-
-<sup>77</sup> <sup>Fassung gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 77).</sup>
-
-<sup>78</sup> <sup>Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 225).</sup>
+- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 3)](https://srl.lu.ch/api/annex_document_dictionaries/28)
+- [Anhang 2: Entlastungen an kantonalen Schulen (§ 80)](https://srl.lu.ch/api/annex_document_dictionaries/29)
