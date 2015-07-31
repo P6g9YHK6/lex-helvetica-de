@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [425.040](425.040%20Verordnung%20%C3%BCber%20die%20Aufsichtskommission%20im%20Mittelschulwesen.md) | Verordnung über die Aufsichtskommission im Mittelschulwesen |  | 2005-03-01 | 2005-03-01 ([GR 2005-014](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1024/pdf_file)) |
 | [425.050](425.050%20Verordnung%20%C3%BCber%20das%20Gymnasium%20%28GymVO%29.md) | Verordnung über das Gymnasium | GymVO | 2005-03-01 | 2013-08-01 ([GR 2013-016](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2761/pdf_file)) |
 | [425.060](425.060%20Verordnung%20%C3%BCber%20das%20Aufnahmeverfahren%20an%20den%20Mittelschulen%20%28AufnahmeVO%29.md) | Verordnung über das Aufnahmeverfahren an den Mittelschulen | AufnahmeVO | 2006-03-01 | 2014-10-01 ([GR 2014-018](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2899/pdf_file)) |
+| [425.080](425.080%20Verordnung%20%C3%BCber%20Beitragszahlungen%20und%20Geb%C3%BChren%20im%20Mittelschulwesen%20des%20Kantons%20Graub%C3%BCnden%20%28MSBGV%29.md) | Verordnung über Beitragszahlungen und Gebühren im Mittelschulwesen des Kantons Graubünden | MSBGV | 2015-08-01 | 2015-08-01 ([GR 2015-026](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3055/pdf_file)) |
 | [425.100](425.100%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20B%C3%BCndner%20Kantonsschule%20%28Mittelschulorganisationsverordnung%2C%20MSOV%29.md) | Verordnung über die Organisation der Bündner Kantonsschule | Mittelschulorganisationsverordnung, MSOV | 2005-09-01 | 2013-01-01 ([GR 2012-050](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2662/pdf_file)) |
 | [425.110](425.110%20Schulordnung%20f%C3%BCr%20die%20B%C3%BCndner%20Kantonsschule%20Chur%20%28Schulordnung%20BKS%29.md) | Schulordnung für die Bündner Kantonsschule Chur | Schulordnung BKS | 2005-09-01 | 2013-01-01 ([GR 2012-050](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2662/pdf_file)) |
 | [425.120](425.120%20Verordnung%20%C3%BCber%20das%20Schulgeld%20und%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Sch%C3%BCler%20der%20B%C3%BCndner%20Kantonsschule.md) | Verordnung über das Schulgeld und die Gebühren für die Schüler der Bündner Kantonsschule |  | 2004-08-01 | 2004-08-01 |
