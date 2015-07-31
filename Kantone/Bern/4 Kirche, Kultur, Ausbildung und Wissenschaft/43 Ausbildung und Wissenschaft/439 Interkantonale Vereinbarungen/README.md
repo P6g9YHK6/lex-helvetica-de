@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 83](https://img.shields.io/badge/Erlasse-83-A3261F)
+![Erlasse: 84](https://img.shields.io/badge/Erlasse-84-A3261F)
 
 ## Bereiche
 
@@ -65,6 +65,7 @@
 | [439.53](439.53%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Einf%C3%BChrung%E2%80%A6%20%28FEUV%29.md) | Grossratsbeschluss über den Beitritt zur interkantonalen Vereinbarung über die Einführung des Französischunterrichts ab dem 3. und des Englischunterrichts ab dem 5. Schuljahr sowie die gemeinsame Entwicklung des Fremdsprachenunterrichts (FEUV) |  | 2006-08-01 | 2006-08-01 |
 | [439.12-1](439.12-1%20Vertrag%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%20%C3%BCber%20die%20Sekundarschule%20La%20Courtine%20in%20Bellelay.md) | Vertrag zwischen den Kantonen Bern und Jura über die Sekundarschule La Courtine in Bellelay |  | 2002-01-01 | 2002-01-01 |
 | [439.13-1](439.13-1%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1988-11-22 | 1988-11-22 |
+| [439.14-1](439.14-1%20Regionales%20Schulabkommen%20%C3%BCber%20die%20gegenseitige%20Aufnahme%20von%20Auszubildenden%20und%20Ausrichtung%E2%80%A6%20%28RSA%202009%29.md) | Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen | RSA 2009 | 2015-08-01 | 2015-08-01 |
 | [439.17-1](439.17-1%20Interkantonale%20Fachschulvereinbarung%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung | FSV | 2015-08-01 | 2015-08-01 |
 | [439.175-1](439.175-1%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Bildungsg%C3%A4nge%20der%20h%C3%B6heren%20Fachschulen%20%28HFSV%29.md) | Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen | HFSV | 2014-10-01 | 2014-10-01 |
 | [439.179-1](439.179-1%20Interkantonale%20Vereinbarung%20zwischen%20dem%20Kanton%20Bern%20und%20dem%20Kanton%20Solothurn%20betreffend%E2%80%A6%20%28HFTM-AG%29.md) | Interkantonale Vereinbarung zwischen dem Kanton Bern und dem Kanton Solothurn betreffend Höhere Fachschule für Technik Mittelland (HFTM-AG) |  | 2012-08-01 | 2012-08-01 |
