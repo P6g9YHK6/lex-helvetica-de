@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 86](https://img.shields.io/badge/Erlasse-86-A3261F)
+![Erlasse: 87](https://img.shields.io/badge/Erlasse-87-A3261F)
 
 ## Bereiche
 
@@ -86,6 +86,7 @@
 | [439.34-1](439.34-1%20Vereinbarung%20zwischen%20dem%20Kanton%20Bern%20und%20der%20Interkantonalen%20Hochschule%20f%C3%BCr%20Heilp%C3%A4dagogik%20Z%C3%BCrich%20%28HfH%29.md) | Vereinbarung zwischen dem Kanton Bern und der Interkantonalen Hochschule für Heilpädagogik Zürich (HfH) |  | 2015-01-01 | 2015-01-01 |
 | [439.35-1](439.35-1%20Vereinbarung%20%C3%BCber%20die%20Mobilit%C3%A4t%20von%20Sch%C3%BClerinnen%20und%20Sch%C3%BClern%20in%20den%20Regionen%20Pays-d%27Enhaut%E2%80%A6.md) | Vereinbarung über die Mobilität von Schülerinnen und Schülern in den Regionen Pays-d'Enhaut und Saanenland |  | 2004-08-01 | 2004-08-01 |
 | [439.36-1](439.36-1%20Vereinbarung%20%C3%BCber%20die%20Vetsuisse-Fakult%C3%A4t%20der%20Universit%C3%A4ten%20Bern%20und%20Z%C3%BCrich.md) | Vereinbarung über die Vetsuisse-Fakultät der Universitäten Bern und Zürich |  | 2006-09-01 | 2006-09-01 |
+| [439.38-1](439.38-1%20Interkantonale%20Vereinbarung%20f%C3%BCr%20Schulen%20mit%20spezifisch-strukturierten%20Angeboten%20f%C3%BCr%20Hochbegabte.md) | Interkantonale Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte |  | 2015-08-01 | 2015-08-01 |
 | [439.51-1](439.51-1%20Vereinbarung%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%20zur%20Errichtung%20der%20interjurassischen%E2%80%A6%20%28IKOLAB%29.md) | Vereinbarung zwischen den Kantonen Bern und Jura zur Errichtung der interjurassischen Kommission für die land- und hauswirtschaftliche Berufsbildung (IKOLAB) |  | 2007-01-01 | 2007-01-01 |
 | [439.52-1](439.52-1%20Vertrag%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%20%C3%BCber%20das%20interjurassische%20MIKT-Zentrum.md) | Vertrag zwischen den Kantonen Bern und Jura über das interjurassische MIKT-Zentrum |  | 2007-03-01 | 2007-03-01 |
 | [439.53-1](439.53-1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Franz%C3%B6sischunterrichts%20ab%20dem%203.%E2%80%A6%20%28FEUV%29.md) | Interkantonale Vereinbarung über die Einführung des Französischunterrichts ab dem 3. und des Englischunterrichts ab dem 5. Schuljahr sowie die gemeinsame Entwicklung des Fremdsprachenunterrichts | FEUV | 2014-08-01 | 2014-08-01 |
