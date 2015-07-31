@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [211.41](211.41%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20obligatorischen%20Schule.md) | Interkantonale Vereinbarung über die Harmonisierung der obligatorischen Schule |  | 2009-08-01 | 2009-08-01 |
 | [211.5](211.5%20Gesetz%20%C3%BCber%20die%20staatlichen%20Stipendien%20und%20Studiendarlehen%20%28Stipendiengesetz%2C%20StipG%29.md) | Gesetz über die staatlichen Stipendien und Studiendarlehen (Stipendiengesetz) | StipG | 2002-01-10 | 2015-08-01 ([SG 2015-052](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1548/pdf_file)) |
 | [211.51](211.51%20Stipendienverordnung%20%28StipV%29.md) | Stipendienverordnung | StipV | 2003-08-01 | 2015-08-01 ([SG 2015-053](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1549/pdf_file)) |
+| [211.53](211.53%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Regierungsbeschlusses%20%C3%BCber%20den%20Beitritt%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zur Interkantonalen Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen |  | 2015-08-01 | 2015-08-01 ([SG 2015-054](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1550/pdf_file)) |
 | [211.530](211.530%20Regierungsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20zur%20Harmonisierung%E2%80%A6.md) | Regierungsbeschluss über den Beitritt zur Interkantonalen Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen |  | 2013-07-02 | 2013-07-02 ([SG 2015-055](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1551/pdf_file)) |
 | [211.6](211.6%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Hochschule%E2%80%A6.md) | Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-11-01 | 2001-11-01 |
 | [211.61](211.61%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Heilp%C3%A4dagogik%20Z%C3%BCrich.md) | Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-02-07 | 2001-02-07 |
