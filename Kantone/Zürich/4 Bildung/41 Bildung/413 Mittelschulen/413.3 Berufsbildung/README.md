@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -15,7 +15,8 @@
 | [413.312](413.312%20Verordnung%20%C3%BCber%20die%20Finanzierung%20von%20Leistungen%20der%20Berufsbildung%20%28VFin%20BBG%29.md) | Verordnung über die Finanzierung von Leistungen der Berufsbildung | VFin BBG | 2004-08-16 | 2015-05-16 |
 | [413.313](413.313%20Verordnung%20%C3%BCber%20den%20Berufsbildungsfonds%20%28VBBF%29.md) | Verordnung über den Berufsbildungsfonds | VBBF | 2011-01-01 | 2011-01-01 |
 | [413.319](413.319%20Verordnung%20%C3%BCber%20die%20Berufs-%2C%20Studien-%20und%20Laufbahnberatung%20%28V%20BSLB%29.md) | Verordnung über die Berufs-, Studien- und Laufbahnberatung | V BSLB | 2005-05-01 | 2014-03-01 |
-| [413.322](413.322%20Reglement%20%C3%BCber%20das%20Absenzenwesen%20und%20die%20Disziplinarordnung%20an%20den%20Berufsfach%E2%80%A6%20%28Disziplinarreglement%29.md) | Reglement über das Absenzenwesen und die Disziplinarordnung an den Berufsfach- und Berufsmaturitätsschulen | Disziplinarreglement | 2004-10-04 | 2011-01-01 |
+| [413.322](413.322%20Disziplinarreglement%20Berufsbildung.md) | Disziplinarreglement Berufsbildung | Disziplinarreglement | 2004-10-04 | 2015-08-01 |
+| [413.323](413.323%20Disziplinarreglement%20Berufsvorbereitungsjahr.md) | Disziplinarreglement Berufsvorbereitungsjahr |  | 2015-08-01 | 2015-08-01 |
 | [413.325](413.325%20Reglement%20%C3%BCber%20die%20Qualifikationsverfahren%20der%20beruflichen%20Grundbildung%20%28RQV%20BBG%29.md) | Reglement über die Qualifikationsverfahren der beruflichen Grundbildung | RQV BBG | 1990-01-01 | 2014-02-01 |
 | [413.326](413.326%20Berufsmaturit%C3%A4tsreglement%20%28BMR%29.md) | Berufsmaturitätsreglement | BMR | 2003-01-01 | 2015-01-01 |
 | [413.331](413.331%20Reglement%20%C3%BCber%20die%20Ausbildung%20von%20medizinischen%20Laboranten-Biologielaboranten%20im%20Kanton%20Z%C3%BCrich.md) | Reglement über die Ausbildung von medizinischen Laboranten/Biologielaboranten im Kanton Zürich |  | 1997-08-01 | 1997-08-01 |
