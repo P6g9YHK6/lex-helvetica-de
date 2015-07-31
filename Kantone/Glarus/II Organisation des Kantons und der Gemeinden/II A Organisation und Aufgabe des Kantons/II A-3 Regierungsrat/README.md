@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [II A/3/2](II%20A-3-2%20Gesetz%20%C3%BCber%20die%20Organisation%20des%20Regierungsrates%20und%20der%20Verwaltung.md) | Gesetz über die Organisation des Regierungsrates und der Verwaltung | Regierungs- und Verwaltungsorganisationsgesetz; RVOG | 2006-05-07 | 2014-09-01 |
-| [II A/3/3](II%20A-3-3%20Verordnung%20%C3%BCber%20die%20Organisation%20des%20Regierungsrates%20und%20der%20Verwaltung.md) | Verordnung über die Organisation des Regierungsrates und der Verwaltung | Regierungs- und Verwaltungsorganisationsverordnung; RVOV | 2006-05-07 | 2015-04-01 ([GL SBE 2015 02](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/154/pdf_file)) |
+| [II A/3/3](II%20A-3-3%20Verordnung%20%C3%BCber%20die%20Organisation%20des%20Regierungsrates%20und%20der%20Verwaltung.md) | Verordnung über die Organisation des Regierungsrates und der Verwaltung | Regierungs- und Verwaltungsorganisationsverordnung; RVOV | 2006-05-07 | 2015-08-01 ([GL SBE 2015 25](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/178/pdf_file)) |
