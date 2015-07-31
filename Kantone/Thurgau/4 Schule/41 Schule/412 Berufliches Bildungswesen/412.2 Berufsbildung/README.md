@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -12,5 +12,6 @@
 | [412.212](412.212%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20berufliche%20Grundbildung%20%28BbG%29.md) | Verordnung des Regierungsrates über die berufliche Grundbildung | BbG | 2015-01-01 | 2015-01-01 |
 | [412.213](412.213%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20h%C3%B6here%20Berufsbildung%20und%20die%20berufsorientierte%E2%80%A6%20%28BbW%29.md) | Verordnung des Regierungsrates über die höhere Berufsbildung und die berufsorientierte Weiterbildung (BbW) | BbW | 2015-01-01 | 2015-01-01 |
 | [412.214](412.214%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20Br%C3%BCckenangebote%20%28BbB%29.md) | Verordnung des Regierungsrates über die Brückenangebote (BbB) | BbB | 2015-01-01 | 2015-01-01 |
+| [412.215](412.215%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20Berufsmaturit%C3%A4t%20an%20den%20Berufsfachschulen%20%28BbM%29.md) | Verordnung des Regierungsrates über die Berufsmaturität an den Berufsfachschulen | BbM | 2015-08-01 | 2015-08-01 |
 | [412.225](412.225%20Reglement%20des%20Departementes%20f%C3%BCr%20Erziehung%20und%20Kultur%E2%80%A6%20%28Reglement%20HF%20Betriebswirtschaft%29.md) | Reglement des Departementes für Erziehung und Kultur über die Ausbildung zur diplomierten Betriebswirtschafterin HF beziehungsweise zum diplomierten Betriebswirtschafter HF | Reglement HF Betriebswirtschaft | 2011-01-29 | 2011-01-29 |
 | [412.227](412.227%20Reglement%20des%20Departementes%20f%C3%BCr%20Erziehung%20und%20Kultur%20%C3%BCber%20die%20Ausbildung%20zur%20diplomierten%E2%80%A6.md) | Reglement des Departementes für Erziehung und Kultur über die Ausbildung zur diplomierten Pflegefachperson HF |  | 2012-08-01 | 2012-08-01 |
