@@ -4,7 +4,7 @@ nr: "IV B/4/7"
 title: "Verordnung über die Behandlung der Schulversäumnisse an der Kantonsschule"
 short: "Absenzenverordnung Kantonsschule"
 link: "https://www.lexfind.ch/fe/de/tol/7396"
-version_date: "2014-09-01"
+version_date: "2015-08-01"
 type: "Verordnung"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -12,159 +12,114 @@ source_format: "pdf"
 
 # IV B/4/7
 
-## Verordnung über die Behandlung der Schulversäumnisse an der Kantonsschule *
+## Verordnung über die Behandlung der Schulversäumnisse an der Kantonsschule
 
-Vom 6. Juni 2000 (Stand 1. September 2014)
+## (Absenzenverordnung Kantonsschule)
+
+Vom 16. Juni 2015 (Stand 1. August 2015)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 93 Absatz 2 des Bildungsgesetzes vom 6. Mai 2001[^verordnung_über_die_behandlung_der-1], *
+gestützt auf Artikel 93 Absatz 2 des Bildungsgesetztes vom 6. Mai 2001[^absenzenverordnung_kantonsschule-1],
 
 verordnet:
 
-[^verordnung_über_die_behandlung_der-1]: GS IV B/1/3 SBE VII/5 188
+[^absenzenverordnung_kantonsschule-1]: GS IV B/1/3 SBE 2015 19
 
-### 1. Grundsätze
+### 1. Allgemeine Bestimmungen
 
-#### Art. 1 Unterrichtsbesuch <a id="art-1"></a>
+#### Art. 1 Gegenstand und Geltungsbereich <a id="art-1"></a>
 
-<sup>1</sup> Der Unterrichtsbesuch ist obligatorisch.
+<sup>1</sup> Diese Verordnung regelt das Absenzenwesen an der Kantonsschule.
 
-#### Art. 2 Kontingentsystem <a id="art-2"></a>
+<sup>2</sup> Sie gilt für alle Lernenden des Gymnasiums und der Fachmittelschule und erfasst neben dem eigentlichen Unterricht sämtliche obligatorischen Schulanlässe.
 
-<sup>1</sup> Die Schüler und Schülerinnen erhalten ein Kontingent von Halbtagen, das sie in eigener Verantwortung für Schulversäumnisse einsetzen. Bis zur 3. Klasse wird die Unterschrift der Eltern verlangt. *
+#### Art. 2 Teilnahmepflicht, Kontingentsystem <a id="art-2"></a>
 
-<sup>2</sup> Umfang des Kontingents: * a. 1.- 3. Klasse: fünf Halbtage pro Semester; b. 4.- 6. Klasse: sieben Halbtage pro Semester.
+<sup>1</sup> Die Lernenden sind zum Besuch des Unterrichts und von obligatorischen Schulanlässen (inkl. Freifächer, Exkursionen, Instrumentalunterricht) verpflichtet.
 
-<sup>3</sup> Das Kontingentsystem gilt für sämtliche obligatorischen Schulanlässe (inkl. Freifächer).
+<sup>2</sup> Für Absenzen gilt ein Kontingentsystem.
 
-#### Art. 3 Ausserordentliche Kontingentserweiterung; Ausnahmen <a id="art-3"></a>
+### 2. Kontingentsystem
 
-<sup>1</sup> Ausserordentliche Kontingentserweiterung: Für eine umfangreiche ausserschulische Tätigkeit (z. B. in Forschung, Kultur, Sport oder Jugendarbeit), welche den Rahmen des Kontingents übersteigt, kann die Schulleitung das Kontingent erweitern. *
+#### Art. 3 Umfang der Kontingente <a id="art-3"></a>
 
-<sup>2</sup> Gesuche für Kontingentserweiterungen müssen zu dem Zeitpunkt eingereicht werden, an welchem die entsprechenden Termine bekannt werden.
+<sup>1</sup> Die Lernenden erhalten ein Kontingent von Halbtagen. Es beträgt pro Semester: a. fünf Halbtage in der ersten bis dritten Klasse; b. sieben Halbtage in der vierten bis sechsten Klasse.
 
-<sup>3</sup> Als Sperrzeiten gelten: * a. Randtage vor und nach den Ferien, b. Spezialwochen, Brückentage, c. d. angesagte Klausuren.
+<sup>2</sup> Über die Erweiterung der Kontingente zur Ausübung umfangreicher ausserschulischer Tätigkeiten  entscheidet die Schulleitung.
 
-<sup>4</sup> Dispens während Sperrzeiten und ausserordentliche Kontingentserweiterungen können nur von der Schulleitung gewährt werden. *
+#### Art. 4 Bezug des Kontingents, Sperrzeiten <a id="art-4"></a>
 
-<sup>5</sup> Bei Todesfällen im engeren Familienkreis wird das Kontingent grundsätzlich nicht belastet. Dauert die Absenz länger als einen Tag, so entscheidet die Schulleitung über eine allfällige Belastung des Kontingents. *
-
-## IV B/4/7
-
-### 2. Durchführung
-
-#### Art. 4 Meldepflicht <a id="art-4"></a>
-
-<sup>1</sup> Vorhersehbare Absenzen sollen im Voraus der Klassenlehrperson gemeldet werden. *
-
-<sup>2</sup> Bei längerer Krankheit ist spätestens am dritten Tag das Sekretariat zu benachrichtigen.
-
-<sup>3</sup> Für eine vorhersehbare Absenz bei Exkursionen, Sporttagen usw. hat die Meldung bis zu dem von der Projektleitung festgesetzten Termin zu erfolgen. *
-
-#### Art. 5 * <a id="art-5"></a>
-
-Entschuldigungen
-
-<sup>1</sup> Für alle Absenzen ist der Klassenlehrperson eine begründete schriftliche Entschuldigung vorzulegen.
-
-#### Art. 6 * <a id="art-6"></a>
-
-Kontingentsbelastung
-
-<sup>1</sup> Werden Absenzen nicht bis spätestens eine Woche nach Wiedereintritt entschuldigt, werden sie dem Kontingent doppelt belastet.
-
-<sup>2</sup> Nach vier selbstverschuldeten Verspätungen wird dem Kontingent ein Halbtag belastet.
-
-<sup>3</sup> Bei Absenz wegen Krankheit oder Unfalls werden dem Kontingent max. zwei Halbtage belastet. Bei länger dauernder Turndispens sowie bei kieferorthopädischen Behandlungen beträgt die Belastung einen Halbtag. In besonderen Fällen entscheidet die Schulleitung in Absprache mit der Klassenlehrperson über die Belastung.
-
-<sup>4</sup> Studieninformationen im normalen Umfang werden dem Kontingent belastet.
-
-### 3. Kontrolle
-
-#### Art. 7 * <a id="art-7"></a>
-
-Klassenbuch, Absenzenstatistik
-
-<sup>1</sup> Fachlehrpersonen tragen die Absenzen im Klassenbuch ein. In den Stunden ohne Klassenbuch ist das entsprechende offizielle Formular zu benützen.
-
-<sup>2</sup> Die Klassenlehrperson überprüft wöchentlich die Absenzen und vergleicht sie mit dem Klassenbuch. Sie führt eine Absenzenstatistik und fügt sie dem Notenordner bei. Bei häufigen Absenzen nimmt sie mit der Schulleitung und den Eltern Kontakt auf.
+<sup>1</sup> Die Lernenden entscheiden in eigener Verantwortung, wann und wie sie ihr Kontingent für Absenzen vom Unterricht und obligatorischen Schulanlässen einsetzen.
 
 ## IV B/4/7
 
-### Art. 8 * <a id="art-8"></a>
+<sup>2</sup> Während Sperrzeiten ist der Bezug von Kontingenten unzulässig. Als Sperrzeiten gelten: a. letzter Tag vor und erster Tag nach den Ferien; b. Spezialwochen; c. Brückentage; d. Tage, an denen angesagte Klausuren stattfinden.
 
-Arztzeugnis
+<sup>3</sup> Über den ausnahmsweisen Bezug von Kontingenten während Sperrzeiten entscheidet die Schulleitung.
 
-<sup>1</sup> Bei krankheitsbedingter Absenz kann die Klassenlehrperson ein Arztzeugnis verlangen.
+### Art. 5 Belastung des Kontingents <a id="art-5"></a>
 
-### 4. Sanktionen bei Überschreitung des Kontingents
+<sup>1</sup> Unverschuldete Absenzen infolge Krankheit oder Unfall und wiederkehrende medizinische Vorkommnisse belasten das Kontingent maximal mit zwei Halbtagen.
 
-#### Art. 9 * <a id="art-9"></a>
+<sup>2</sup> Länger dauernde, ärztlich verordnete Turndispense belasten das Kontingent mit einem Halbtag.
 
-<sup>1</sup> Das Kontingent des nächsten Semesters wird um die Anzahl der versäumten Halbtage gekürzt. Diese Sanktionen gelten auch für nicht bewilligte Absenzen in Sperrzeiten.
+<sup>3</sup> Der Besuch von Studieninformationen wird dem Kontingent ordentlich belastet.
 
-<sup>2</sup> Eine erste nicht bewilligte Überschreitung des Kontingents hat ausserdem einen schriftlichen Verweis durch die Klassenlehrperson zur Folge. Eine zweite nicht bewilligte Überschreitung zieht ein Ultimatum durch den Klassenkonvent nach sich. Bei einer dritten nicht bewilligten Überschreitung des Kontingents beantragt der Klassenkonvent beim Kantonsschulrat den Ausschluss.
+<sup>4</sup> Vier Verspätungen belasten das Kontingent mit einem Halbtag.
 
-<sup>3</sup> Kontingentsüberschreitungen ausschliesslich auf Grund von Krankheit oder Unfall haben keine Sanktionen zur Folge.
+<sup>5</sup> Bei Todesfällen im engeren Familienkreis wird das Kontingent für den ersten Tag nicht belastet.
 
-### 5. Inkrafttreten; Aufhebung bisherigen Rechts
+<sup>6</sup> Über den Verzicht auf Belastungen in begründeten Fällen entscheidet die Schulleitung.
 
-#### Art. 10 <a id="art-10"></a>
+### Art. 6 Meldepflicht, Arztzeugnis <a id="art-6"></a>
 
-<sup>1</sup> Diese Verordnung tritt auf Beginn des Schuljahres 2000/2001 in Kraft. *
+<sup>1</sup> Die Lernenden sind verpflichtet, der Klassenlehrperson jede Absenz frühzeitig zu melden und zu begründen, spätestens jedoch bis zum Ende des ersten verpassten Halbtags.
 
-<sup>2</sup> Das Reglement vom 19. Mai 1998 über die Behandlung der Schulversäumnisse an der Kantonsschule wird damit aufgehoben.
+<sup>2</sup> Absenzen während Exkursionen, Sporttagen oder anderen obligatorischen Schulanlässen sind der Projektleitung fristgerecht zu melden.
 
-## IV B/4/7
+<sup>3</sup> Absenzen nach Artikel 5 Absätze 1 und 2 sind auf Verlangen der Klassenlehrperson mit einem Arztzeugnis zu belegen.
 
-Änderungstabelle - Nach Beschluss
+<sup>4</sup> Absenzen von Lernenden der ersten bis dritten Klasse sind gegenüber der Klassenlehrperson durch eine erziehungsberechtigte Person schriftlich zu bestätigen.
 
-| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
-|---|---|---|---|---|
-| 17.06.2003 | 01.08.2003 | Ingress | geändert | SBE VIII/8 478 |
-| 17.06.2003 | 01.08.2003 | Art. 2 Abs. 1 | geändert | SBE VIII/8 478 |
-| 17.06.2003 | 01.08.2003 | Art. 2 Abs. 2 | geändert | SBE VIII/8 478 |
-| 17.06.2003 | 01.08.2003 | Art. 3 Abs. 1 | geändert | SBE VIII/8 478 |
-| 17.06.2003 | 01.08.2003 | Art. 3 Abs. 3 | geändert | SBE VIII/8 478 |
-| 17.06.2003 | 01.08.2003 | Art. 3 Abs. 4 | geändert | SBE VIII/8 478 |
-| 17.06.2003 | 01.08.2003 | Art. 3 Abs. 5 | geändert | SBE VIII/8 478 |
-| 17.06.2003 | 01.08.2003 | Art. 4 Abs. 1 | geändert | SBE VIII/8 478 |
-| 17.06.2003 | 01.08.2003 | Art. 4 Abs. 3 | geändert | SBE VIII/8 478 |
-| 17.06.2003 | 01.08.2003 | Art. 5 | totalrevidiert | SBE VIII/8 478 |
-| 17.06.2003 | 01.08.2003 | Art. 6 | totalrevidiert | SBE VIII/8 478 |
-| 17.06.2003 | 01.08.2003 | Art. 7 | totalrevidiert | SBE VIII/8 478 |
-| 17.06.2003 | 01.08.2003 | Art. 8 | totalrevidiert | SBE VIII/8 478 |
-| 17.06.2003 | 01.08.2003 | Art. 9 | totalrevidiert | SBE VIII/8 478 |
-| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 24 |
-| 22.04.2014 | 01.09.2014 | Art. 10 Abs. 1 | geändert | SBE 2014 24 |
+### 3. Absenzenkontrolle
+
+#### Art. 7 Lehrpersonen und Projektleiter <a id="art-7"></a>
+
+<sup>1</sup> Die Fachlehrpersonen melden der Klassenlehrperson abwesende oder zu spät erschienene Lernende.
+
+<sup>2</sup> Bei Absenzen während Exkursionen, Sporttagen oder anderen obligatorischen Schulanlässen erfolgt die Meldung durch die Projektleitung.
 
 ## IV B/4/7
 
-Änderungstabelle - Nach Artikel
+### Art. 8 Klassenlehrperson <a id="art-8"></a>
 
-| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
-|---|---|---|---|---|
-| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 24 |
-| Ingress | 17.06.2003 | 01.08.2003 | geändert | SBE VIII/8 478 |
-| Art. 2 Abs. 1 | 17.06.2003 | 01.08.2003 | geändert | SBE VIII/8 478 |
-| Art. 2 Abs. 2 | 17.06.2003 | 01.08.2003 | geändert | SBE VIII/8 478 |
-| Art. 3 Abs. 1 | 17.06.2003 | 01.08.2003 | geändert | SBE VIII/8 478 |
-| Art. 3 Abs. 3 | 17.06.2003 | 01.08.2003 | geändert | SBE VIII/8 478 |
-| Art. 3 Abs. 4 | 17.06.2003 | 01.08.2003 | geändert | SBE VIII/8 478 |
-| Art. 3 Abs. 5 | 17.06.2003 | 01.08.2003 | geändert | SBE VIII/8 478 |
-| Art. 4 Abs. 1 | 17.06.2003 | 01.08.2003 | geändert | SBE VIII/8 478 |
-| Art. 4 Abs. 3 | 17.06.2003 | 01.08.2003 | geändert | SBE VIII/8 478 |
+<sup>1</sup> Die Klassenlehrperson führt eine Absenzenstatistik. Sie überprüft die Absenzen der Lernenden wöchentlich.
 
-### Art. 5 <sup>17.06.2003</sup> <sup>01.08.2003</sup> <sup>totalrevidiert</sup> <sup>SBE VIII/8 478</sup> <a id="art-5-2"></a>
+<sup>2</sup> Bei häufigen Absenzen informiert sie die Schulleitung und nimmt mit den Eltern Kontakt auf.
 
-### Art. 6 <sup>17.06.2003</sup> <sup>01.08.2003</sup> <sup>totalrevidiert</sup> <sup>SBE VIII/8 478</sup> <a id="art-6-2"></a>
+### 4. Sanktionen
 
-### Art. 7 <sup>17.06.2003</sup> <sup>01.08.2003</sup> <sup>totalrevidiert</sup> <sup>SBE VIII/8 478</sup> <a id="art-7-2"></a>
+#### Art. 9 Verspätetes Melden oder Erscheinen <a id="art-9"></a>
 
-### Art. 8 <sup>17.06.2003</sup> <sup>01.08.2003</sup> <sup>totalrevidiert</sup> <sup>SBE VIII/8 478</sup> <a id="art-8-2"></a>
+<sup>1</sup> Wer eine Absenz nicht oder verspätet meldet, muss drei Stunden Arbeit zum Wohle der Schule leisten.
 
-### Art. 9 <sup>17.06.2003</sup> <sup>01.08.2003</sup> <sup>totalrevidiert</sup> <sup>SBE VIII/8 478</sup> <a id="art-9-2"></a>
+<sup>2</sup> Bei häufigen Verspätungen ordnet die Klassenlehrperson Massnahmen an.
 
-| Art. 10 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 24 |
-|---|---|---|---|---|
+<sup>3</sup> Die Arbeitsleistung ist innert Wochenfrist während der unterrichtsfreien Zeit zu erbringen.
+
+#### Art. 10 Absenzen während Sperrzeiten <a id="art-10"></a>
+
+<sup>1</sup> Wer ohne Ausnahmebewilligung der Schulleitung (Art. 4 Abs. 3) während Sperrzeiten abwesend ist, wird durch die Schulleitung disziplinarisch bestraft.
+
+#### Art. 11 Überschreiten des Kontingents <a id="art-11"></a>
+
+[^n1]: Überschreiten Lernende das ihnen zustehende Kontingent, so spricht: a. beim ersten Mal die Klassenlehrperson einen schriftlichen Veweis; b. beim zweiten Mal die Schulleitung ein Ultimatum aus.
+
+[^n2]: Ab der dritten Überschreitung kann die Schulleitung dem Kantonsschulrat einen Ausschluss beantragen.
+
+[^n3]: Die über das Kontingent hinausgehenden Absenzen werden auf das nächste Semester übertragen, wobei auch ein gekürztes Kontingent noch mindestens vier Halbtage umfasst.
+
+[^n4]: Die Sanktionen von Absatz 1 und 2 finden keine Anwendung, wenn das Kontingent ausschliesslich aufgrund von Absenzen infolge Krankheit oder Unfalls überschritten worden ist.
+
+[^n5]: Der Verweis oder das Ultimatum nach Absatz 1 kann mit weiteren Massnahmen als Auflage versehen werden.

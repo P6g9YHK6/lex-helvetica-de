@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV G/5/7"
 title: "Beschluss über den Schutz des Hochplateaus Mutten, Gemeinde Linthal"
 link: "https://www.lexfind.ch/fe/de/tol/7564"
-version_date: "2010-05-01"
+version_date: "2015-08-01"
 type: "Anderes"
 in_force_since: "2010-05-01"
 source_format: "pdf"
@@ -13,7 +13,7 @@ source_format: "pdf"
 
 ## Beschluss über den Schutz des Hochplateaus Mutten, Gemeinde Linthal
 
-Vom 23. März 2010 (Stand 1. Mai 2010)
+Vom 23. März 2010 (Stand 1. August 2015)
 
 Der Regierungsrat,
 
@@ -87,6 +87,46 @@ beschliesst:
 
 ## IV G/5/7
 
-## Anhang: Plan
+Änderungstabelle - Nach Beschluss
 
-Stand: 15. Juli 1984
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 23.06.2015 | 01.08.2015 | Anhang 1 | Inhalt geändert | SBE 2015 38 |
+
+## IV G/5/7
+
+Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Anhang 1 | 23.06.2015 | 01.08.2015 | Inhalt geändert | SBE 2015 38 |
+
+SBE 2015 38
+
+## Änderung des Beschlusses über den Schutz des Hochplateaus Mutten
+
+(Vom 23. Juni 2015)
+
+(Erlassen vom Regierungsrat am 23. Juni 2015)
+
+## I.
+
+GS IV G/5/7, Beschluss über den Schutz des Hochplateaus Mutten, Gemeinde Linthal vom 23. März 2010 (Stand 1. Mai 2010), wird wie folgt geändert:
+
+## Anhänge
+
+### 1 Plan (geändert)
+
+## II.
+
+Keine anderen Erlasse geändert.
+
+## III.
+
+Keine anderen Erlasse aufgehoben.
+
+## IV.
+
+Diese Änderungen treten vorbehältlich der rechtskräftigen Erledigung allfälliger Einsprachen am 1. August 2015 in Kraft[^iv-1].
+
+[^iv-1]: Keine Einsprachen SBE
