@@ -4,7 +4,7 @@ nr: "IV B/31/2"
 title: "Verordnung über den Vollzug der Gesetzgebung zur Volksschule"
 short: "Volksschulvollzugsverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.31.2"
-version_date: "2014-09-01"
+version_date: "2015-08-01"
 type: "Verordnung"
 adopted: "2010-02-09"
 in_force_since: "2011-08-01"
@@ -15,11 +15,11 @@ source_format: "lexwork"
 
 (Volksschulvollzugsverordnung)
 
-Vom 09.02.2010 (Stand 01.09.2014)
+Vom 09.02.2010 (Stand 01.08.2015)
 
 Der Regierungsrat,
 
-gestützt auf die Artikel 49 Absatz 2, 50 Absatz 2, 51 Absatz 2, 54 Absatz 4, 79, 82 Absatz 3, 93 Absatz 2 und 94 Absatz 3 des Gesetzes vom 6. Mai 2001 über Schule und Bildung (Bildungsgesetz, BiG)[^preamble-1] sowie auf Artikel 3 der Volksschulverordnung vom 23. Dezember 2009[^preamble-2],
+gestützt auf die Artikel 49 Absatz 2, 50 Absatz 2, 51 Absatz 2, 54 Absatz 4, 79, 82 Absatz 3, 93 Absatz 2 und 94 Absatz 3 des Gesetzes über Schule und Bildung (Bildungsgesetz)[^preamble-1], Artikel 2 Absatz 2 Buchstabe a der eidgenössischen Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) sowie auf Artikel 3 der Volksschulverordnung[^preamble-2],
 
 verordnet:
 
@@ -112,21 +112,51 @@ verordnet:
 
 <sup>1</sup> Der besondere Förderbedarf und die Zweckmässigkeit der angeordneten Massnahmen sind im Rahmen von Standortgesprächen periodisch zu überprüfen und der Schulleitung entsprechend Antrag zu stellen.
 
-## 3. Tagesstrukturen
+## 3. Tagesstrukturen und Betreuung vorschulpflichtiger Kinder
 
 ### Art. 13 Trägerschaft <a id="art-13"></a>
 
 <sup>1</sup> Die Gemeinden können Angebote für Tagesstrukturen selber führen oder Dritte damit beauftragen.
 
-### Art. 14 Organisation <a id="art-14"></a>
+### Art. 14 … <a id="art-14"></a>
 
-<sup>1</sup> Die Angebote sind zeitlich und örtlich auf den Schulbetrieb abzustimmen.
+### Art. 14a Betriebsbewilligung, Zuständigkeit <a id="art-14a"></a>
 
-<sup>2</sup> An jedem Standort ist eine hauptverantwortliche Person tätig, welche über eine spezifische Ausbildung verfügt oder eine langjährige, erfolgreiche Berufspraxis ausweist.
+<sup>1</sup> Die Ausrichtung von Beiträgen nach Artikel 22 der Volksschulverordnung an Einrichtungen, die tagsüber vorschul- und schulpflichtige Kinder betreuen, setzt die Erteilung einer Betriebsbewilligung voraus.
+
+<sup>2</sup> Die Voraussetzungen für die Erteilung einer Betriebsbewilligung richten sich nach den Bestimmungen der eidgenössischen Pflegekinderverordnung.
+
+<sup>3</sup> Gesuche sind bei der Fachstelle Familie einzureichen.
+
+<sup>4</sup> Das Departement Bildung und Kultur entscheidet auf Antrag der Fachstelle.
+
+### Art. 14b Aufsicht <a id="art-14b"></a>
+
+<sup>1</sup> Die Fachstelle übt die Aufsicht über die Einrichtungen aus.
+
+<sup>2</sup> Stellt sie Mängel fest, beantragt sie beim Departement die notwendigen Massnahmen.
+
+### Art. 14c Bekanntmachung <a id="art-14c"></a>
+
+<sup>1</sup> Die Fachstelle führt ein kantonales Verzeichnis über die Angebote im Familienbereich.
+
+<sup>2</sup> Das Verzeichnis enthält sämtliche Betriebsbewilligungen und ist öffentlich zugänglich.
+
+### Art. 14d Sozialtarif <a id="art-14d"></a>
+
+<sup>1</sup> Bemessungsbasis für die Abstufung des Sozialtarifes gemäss Artikel 22 Absatz 3 der Volksschulverordnung bildet das anrechenbare Einkommen, welches der Summe des steuerbaren Einkommens zuzüglich zehn Prozent des steuerbaren Vermögens der Erziehungsberechtigten entspricht.
+
+<sup>2</sup> Bis zu einem anrechenbaren jährlichen Einkommen von 30'000 Franken wird eine volle Pauschale ausgerichtet.
+
+<sup>3</sup> Bei einem anrechenbaren jährlichen Einkommen von mehr als 30'000 Franken wird die Pauschale pro 10'000 Franken um jeweils zehn Prozent gekürzt.
+
+<sup>4</sup> Übertrifft das Einkommen 90'000 Franken, wird keine Pauschale mehr ausgerichtet.
 
 ### Art. 15 Benutzungsordnung <a id="art-15"></a>
 
-<sup>1</sup> Die Gemeinden erlassen eine Benutzungsordnung, welche namentlich über den Umfang und die Betriebszeiten aller Angebote, den Benutzungstarif sowie die Leistungen der Gemeinde Auskunft erteilt und die Verantwortlichkeiten und die Aufsicht regelt.
+<sup>1</sup> Die Gemeinden erlassen für ihre Tagesstrukturen gemäss Artikel 54 Absatz 2 des Bildungsgesetzes eine Benutzungsordnung.
+
+<sup>2</sup> Die Benutzungsordnung regelt insbesondere den Umfang, die Betriebszeiten sowie den Benutzungstarif des Angebots.
 
 ## 4. Absenzen, Dispensation und Urlaub der Lernenden
 
@@ -229,3 +259,12 @@ SBE XI/5 305
 | 09.02.2010 | 01.08.2011 | Erlass | Erstfassung | SBE XI/5 305 |
 | 08.03.2011 | 01.08.2011 | Art. 2 Abs. 3, a. | geändert | SBE XII/1 75 |
 | 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 24 |
+| 02.07.2015 | 01.08.2015 | Ingress | geändert | SBE 2015 25 |
+| 02.07.2015 | 01.08.2015 | Titel 3. | geändert | SBE 2015 25 |
+| 02.07.2015 | 01.08.2015 | Art. 14 | aufgehoben | SBE 2015 25 |
+| 02.07.2015 | 01.08.2015 | Art. 14a | eingefügt | SBE 2015 25 |
+| 02.07.2015 | 01.08.2015 | Art. 14b | eingefügt | SBE 2015 25 |
+| 02.07.2015 | 01.08.2015 | Art. 14c | eingefügt | SBE 2015 25 |
+| 02.07.2015 | 01.08.2015 | Art. 14d | eingefügt | SBE 2015 25 |
+| 02.07.2015 | 01.08.2015 | Art. 15 Abs. 1 | geändert | SBE 2015 25 |
+| 02.07.2015 | 01.08.2015 | Art. 15 Abs. 2 | eingefügt | SBE 2015 25 |
