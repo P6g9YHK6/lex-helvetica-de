@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV B/4/4"
 title: "Verordnung über die Aufnahme in die Kantonsschule"
 link: "https://www.lexfind.ch/fe/de/tol/6932"
-version_date: "2014-09-01"
+version_date: "2015-08-01"
 type: "Verordnung"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -13,7 +13,7 @@ source_format: "pdf"
 
 ## Verordnung über die Aufnahme in die Kantonsschule *
 
-## Vom 6. Juni 1995 (Stand 1. September 2014)
+## Vom 6. Juni 1995 (Stand 1. August 2015)
 
 ## Der Regierungsrat, gestützt auf Artikel 8 Absatz 2 der Schulordnung der Kantonsschule1), verordnet:
 
@@ -101,11 +101,11 @@ source_format: "pdf"
 
 #### Art. 7 Anmeldung; Durchführung der Aufnahmeprüfung <a id="art-7"></a>
 
-### 1 Der Anmeldetermin ist Mitte Februar und wird rechtzeitig im Amtsblatt des Kantons Glarus bekanntgegeben. Mit der Anmeldung ist die Beurteilung der abgebenden Stufe (Art. 5) sowie die schriftliche Wahlarbeit (Art. 6) einzureichen. *
+### 1 Die Schulleitung legt die Anmelde- und Prüfungstermine fest. Sie werden im Amtsblatt des Kantons Glarus bekannt gegeben. * 1a Mit der Anmeldung sind die Beurteilung der abgebenden Stufe (Art. 5) und die schriftliche Wahlarbeit (Art. 6) einzureichen. *
 
-### 2 Die Aufnahmeprüfung findet Mitte bis Ende März statt. Sie ist nicht öffentlich. Die Durchführung erfolgt in der Regel gemeinsam durch Lehrkräfte der Kantonsschule und der abgebenden Stufen. *
+### 2 Die Aufnahmeprüfung ist nicht öffentlich. Sie wird in der Regel von den Lehrkräften der Kantonsschule und der abgebenden Stufen durchgeführt. *
 
-### 3 Die Aufnahmeprüfung ist für Schülerinnen und Schüler mit Wohnsitz im Kanton Glarus grundsätzlich kostenlos. Bei Doppelanmeldungen (Gymnasium / FMS) sowie bei Ausserkantonalen wird jedoch mit der Anmeldung eine Prüfungsgebühr von 200 Franken erhoben. *
+### 3 Für Lernende mit Wohnsitz im Kanton Glarus ist die Aufnahmeprüfung kostenlos. Für Lernende mit ausserkantonalem Wohnsitz und bei Doppelanmeldungen (Gymnasium / FMS) beträgt die Prüfungsgebühr 200 Franken. *
 
 #### Art. 8 Entscheidungsinstanz <a id="art-8"></a>
 
@@ -191,6 +191,10 @@ source_format: "pdf"
 | 03.07.2014 | 01.09.2014 | Art. 14 | aufgehoben | SBE 2014 55 |
 | 03.07.2014 | 01.09.2014 | Art. 15 | aufgehoben | SBE 2014 55 |
 | 03.07.2014 | 01.09.2014 | Art. 16 Abs. 1 | geändert | SBE 2014 55 |
+| 16.06.2015 | 01.08.2015 | Art. 7 Abs. 1 | geändert | SBE 2015 18 |
+| 16.06.2015 | 01.08.2015 | Art. 7 Abs. 1a | eingefügt | SBE 2015 18 |
+| 16.06.2015 | 01.08.2015 | Art. 7 Abs. 2 | geändert | SBE 2015 18 |
+| 16.06.2015 | 01.08.2015 | Art. 7 Abs. 3 | geändert | SBE 2015 18 |
 
 ## IV B/4/4
 
@@ -236,8 +240,12 @@ source_format: "pdf"
 | Art. 6 Abs. 3 | 22.06.2004 | 01.08.2004 | geändert | SBE IX/2 133 |
 | Art. 6 Abs. 3 | 04.07.2013 | 01.08.2013 | geändert | SBE 2013 30 |
 | Art. 7 Abs. 1 | 04.07.2013 | 01.08.2013 | geändert | SBE 2013 30 |
+| Art. 7 Abs. 1 | 16.06.2015 | 01.08.2015 | geändert | SBE 2015 18 |
+| Art. 7 Abs. 1a | 16.06.2015 | 01.08.2015 | eingefügt | SBE 2015 18 |
 | Art. 7 Abs. 2 | 04.07.2013 | 01.08.2013 | geändert | SBE 2013 30 |
+| Art. 7 Abs. 2 | 16.06.2015 | 01.08.2015 | geändert | SBE 2015 18 |
 | Art. 7 Abs. 3 | 04.07.2013 | 01.08.2013 | eingefügt | SBE 2013 30 |
+| Art. 7 Abs. 3 | 16.06.2015 | 01.08.2015 | geändert | SBE 2015 18 |
 
 ### Art. 8a <a id="art-8a-2"></a>
 
@@ -280,3 +288,5 @@ source_format: "pdf"
 | 03.07.2014 | 01.09.2014 | aufgehoben | SBE 2014 55 | |
 |---|---|---|---|---|
 | Art. 16 Abs. 1 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 55 |
+
+## IV B/4/4
