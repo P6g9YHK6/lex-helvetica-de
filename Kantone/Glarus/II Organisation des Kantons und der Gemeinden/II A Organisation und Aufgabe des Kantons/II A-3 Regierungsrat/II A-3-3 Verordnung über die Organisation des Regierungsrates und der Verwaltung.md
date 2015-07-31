@@ -4,7 +4,7 @@ nr: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 short: "Regierungs- und Verwaltungsorganisationsverordnung; RVOV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.3.3"
-version_date: "2015-04-01"
+version_date: "2015-08-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.04.2015)
+Vom 21.03.2006 (Stand 01.08.2015)
 
 Der Regierungsrat,
 
@@ -386,6 +386,7 @@ verordnet:
 - n. Kulturpflege,
 - o. Ortsbildschutz und Denkmalpflege,
 - p. Archäologie und naturwissenschaftliche Sammlung.
+- q. Familienfragen
 
 ### Art. A1-4 Departement Bau und Umwelt
 
@@ -524,6 +525,7 @@ verordnet:
   - 0.2. Sonderpädagogik
   - 0.3. Beratung für Fremdsprachige/Integration
   - 0.4. Sportschule (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+  - 0.5. Familie
   - 1. Abteilung Volksschule
   - 1.1. Aufsicht und Qualitätsmanagement
   - 1.2. Lehrmittelverlag
@@ -721,3 +723,5 @@ SBE IX/6 318
 | 16.12.2014 | 01.01.2015 | Art. A2-5 Abs. 1, b., 3.3. | aufgehoben | SBE 2014 69 |
 | 16.12.2014 | 01.01.2015 | Art. A2-5 Abs. 1, b., 3.4. | aufgehoben | SBE 2014 69 |
 | 03.02.2015 | 01.04.2015 | Art. 26 Abs. 4 | eingefügt | SBE 2015 02 |
+| 02.07.2015 | 01.08.2015 | Art. A1-3 Abs. 1, q. | eingefügt | SBE 2015 25 |
+| 02.07.2015 | 01.08.2015 | Art. A2-3 Abs. 1, b., 0.5. | eingefügt | SBE 2015 25 |
