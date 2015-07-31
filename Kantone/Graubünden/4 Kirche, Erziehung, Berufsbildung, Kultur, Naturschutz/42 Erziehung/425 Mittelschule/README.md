@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [425.000](425.000%20Gesetz%20%C3%BCber%20die%20Mittelschulen%20im%20Kanton%20Graub%C3%BCnden%20%28Mittelschulgesetz%29.md) | Gesetz über die Mittelschulen im Kanton Graubünden | Mittelschulgesetz | 2006-01-01 | 2013-08-01 ([GR 2005-015](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1027/pdf_file)) |
+| [425.000](425.000%20Gesetz%20%C3%BCber%20die%20Mittelschulen%20im%20Kanton%20Graub%C3%BCnden%20%28Mittelschulgesetz%29.md) | Gesetz über die Mittelschulen im Kanton Graubünden | Mittelschulgesetz | 2006-01-01 | 2015-08-01 ([GR 2015-023](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3046/pdf_file)) |
 | [425.040](425.040%20Verordnung%20%C3%BCber%20die%20Aufsichtskommission%20im%20Mittelschulwesen.md) | Verordnung über die Aufsichtskommission im Mittelschulwesen |  | 2005-03-01 | 2005-03-01 ([GR 2005-014](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1024/pdf_file)) |
 | [425.050](425.050%20Verordnung%20%C3%BCber%20das%20Gymnasium%20%28GymVO%29.md) | Verordnung über das Gymnasium | GymVO | 2005-03-01 | 2013-08-01 ([GR 2013-016](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2761/pdf_file)) |
 | [425.060](425.060%20Verordnung%20%C3%BCber%20das%20Aufnahmeverfahren%20an%20den%20Mittelschulen%20%28AufnahmeVO%29.md) | Verordnung über das Aufnahmeverfahren an den Mittelschulen | AufnahmeVO | 2006-03-01 | 2014-10-01 ([GR 2014-018](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2899/pdf_file)) |
