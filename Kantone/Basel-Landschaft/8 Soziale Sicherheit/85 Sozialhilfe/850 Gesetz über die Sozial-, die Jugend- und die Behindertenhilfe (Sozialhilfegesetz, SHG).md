@@ -4,7 +4,7 @@ nr: "850"
 title: "Gesetz über die Sozial-, die Jugend- und die Behindertenhilfe"
 short: "Sozialhilfegesetz, SHG"
 link: "https://bl.clex.ch/app/de/texts_of_law/850"
-version_date: "2014-01-01"
+version_date: "2015-08-01"
 type: "Gesetz"
 adopted: "2001-06-21"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Sozialhilfegesetz, SHG)
 
-Vom 21.06.2001 (Stand 01.01.2014)
+Vom 21.06.2001 (Stand 01.08.2015)
 
 Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1, § 103, § 105 und § 107 Absatz 2 der Kantonsverfassung vom 17. Mai 1984[^preamble-1], beschliesst:
 
@@ -299,6 +299,10 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1, § 103, 
 
 <sup>1<sup>bis</sup></sup> Die Beteiligungspflicht gemäss Absatz 1 gilt auch für minderjährige Jugendliche, die ein eigenes Einkommen erzielen oder die Unterhaltsbeiträge oder Verwandtenunterstützung erhalten, sowie für volljährige Jugendliche.
 
+<sup>1<sup>ter</sup></sup> Die finanzielle Leistungskraft der Unterhaltspflichtigen bestimmt sich unter Einbezug des Beistands der gesetzlich verpflichteten Personen sowie einer anderen Person in einer gefestigten Lebensgemeinschaft.
+
+<sup>1<sup>quater</sup></sup> Eine Lebensgemeinschaft gilt als gefestigt, wenn sie seit mindestens zwei Jahren besteht oder wenn ihr eines oder mehrere Kinder entsprungen sind.
+
 <sup>2</sup> Der Regierungsrat legt eine obere Beteiligungsgrenze fest.
 
 #### § 29 Behindertenhilfe <a id="art-29"></a>
@@ -516,7 +520,7 @@ Fundstelle: GS 34.0143
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/234)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/9032)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -601,3 +605,6 @@ Fundstelle: GS 34.0143
 | 30.05.2013 | 01.01.2014 | § 33 | Titel geändert | GS 38.0229 |
 | 30.05.2013 | 01.01.2014 | § 33 Abs. 2 | geändert | GS 38.0229 |
 | 30.05.2013 | 01.01.2014 | § 33 Abs. 3 | geändert | GS 38.0229 |
+| 31.10.2013 | 01.08.2015 | § 28a Abs. 1<sup>ter</sup> | eingefügt | GS 2015.045 |
+| 31.10.2013 | 01.08.2015 | § 28a Abs. 1<sup>quater</sup> | eingefügt | GS 2015.045 |
+| 31.10.2013 | 01.08.2015 | Anhang 1 | Inhalt geändert | GS 2015.045 |
