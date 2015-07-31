@@ -3,36 +3,44 @@ canton: "LU"
 nr: "406"
 title: "Verordnung über die Förderangebote der Volksschule"
 link: "https://srl.lu.ch/app/de/texts_of_law/406"
-version_date: "2011-08-01"
+version_date: "2015-08-01"
 type: "Verordnung"
 adopted: "2011-04-12"
 in_force_since: "2005-08-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 406 Verordnung über die Förderangebote der Volksschule 
+# Verordnung über die Förderangebote der Volksschule
 
-## vom 12. April 2011* (Stand 1. August 2011)
+vom 12.04.2011 (Stand 01.08.2015)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 8 Absatz 4 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_12_april_2011_stand_1_august_2011-1] ,
+gestützt auf § 8 Absatz 4 des Gesetzes über die Volksschulbildung vom 22. März 1999[^preamble-1],
 
 beschliesst:
 
-[^vom_12_april_2011_stand_1_august_2011-1]: SRL Nr. 400a
+[^preamble-1]: SRL Nr. [400a](https://srl.lu.ch/data/400a/de)
 
-## I. Allgemeines
+## 1 Allgemeines
 
-### § 1 <a id="art-1"></a>
+### § 1 Zweck der Förderangebote <a id="art-1"></a>
 
-Zweck der Förderangebote Die Förderangebote dienen der bestmöglichen Ausbildung und Erziehung der Lernenden, die a. dem Unterricht in den Regelklassen der Volksschule ganz oder teilweise nicht zu folgen vermögen oder b. zu weiter gehenden Leistungen fähig sind.
+<sup>1</sup> Die Förderangebote dienen der bestmöglichen Ausbildung und Erziehung der Lernenden, die
+
+- a. dem Unterricht in den Regelklassen der Volksschule ganz oder teilweise nicht zu folgen vermögen oder
+- b. zu weiter gehenden Leistungen fähig sind.
 
 ### § 2 Angebote <a id="art-2"></a>
 
 <sup>1</sup> Förderangebote werden so konzipiert, dass sie eine ganzheitliche und integrative Förderung und den weitestgehenden Verbleib der Lernenden mit besonderen Bedürfnissen in der Regelklasse ermöglichen und dass die ganze Klasse gestärkt wird.
 
-<sup>2</sup> Förderangebote richten sich insbesondere an a. Lernende mit Lernschwierigkeiten und Teilleistungsschwächen, b. Lernende mit besonderen Begabungen, c. fremdsprachige Lernende, d. Lernende mit Verhaltensschwierigkeiten. 2
+<sup>2</sup> Förderangebote richten sich insbesondere an
+
+- a. Lernende mit Lernschwierigkeiten und Teilleistungsschwächen,
+- b. Lernende mit besonderen Begabungen,
+- c. fremdsprachige Lernende,
+- d. Lernende mit Verhaltensschwierigkeiten.
 
 <sup>3</sup> Förderangebote unterstützen die Lehrpersonen im Umgang mit der Heterogenität von Klassen und werden durch die Angebote der Schuldienste ergänzt.
 
@@ -40,21 +48,21 @@ Zweck der Förderangebote Die Förderangebote dienen der bestmöglichen Ausbildu
 
 <sup>5</sup> Die in dieser Verordnung genannten Angebote sind unentgeltlich.
 
-### § 3 <a id="art-3"></a>
+### § 3 Förderkonzept <a id="art-3"></a>
 
-Förderkonzept Jede Gemeinde verfügt über ein Förderkonzept für den Volksschulunterricht. Dieses ist der Dienststelle Volksschulbildung zur Genehmigung zu unterbreiten.
+<sup>1</sup> Jede Gemeinde verfügt über ein Förderkonzept für den Volksschulunterricht. Dieses ist der Dienststelle Volksschulbildung zur Genehmigung zu unterbreiten.
 
-## II. Integrative Förderung
+## 2 Integrative Förderung
 
 ### § 4 Grundsatz <a id="art-4"></a>
 
-<sup>1</sup> Integrative Förderung (IF) ist die Unterstützung von einzelnen Lernenden, der ganzen Klasse und der Lehrperson in der Regelklasse durch eine ausgebildete Fachperson (IF- Lehrperson).
+<sup>1</sup> Integrative Förderung (IF) ist die Unterstützung von einzelnen Lernenden, der ganzen Klasse und der Lehrperson in der Regelklasse durch eine ausgebildete Fachperson (IF-Lehrperson).
 
 <sup>2</sup> Ergänzend richtet sich die Integrative Förderung zur Prävention von Lern- und Entwicklungsschwierigkeiten an alle Lernenden der Klasse.
 
-### § 5 <a id="art-5"></a>
+### § 5 Organisation <a id="art-5"></a>
 
-Organisation Für die Organisation der Integrativen Förderung ist die Schulleitung zuständig. Sie genehmigt den Einsatz- und Stundenplan der IF-Lehrpersonen.
+<sup>1</sup> Für die Organisation der Integrativen Förderung ist die Schulleitung zuständig. Sie genehmigt den Einsatz- und Stundenplan der IF-Lehrpersonen.
 
 ### § 6 Sekundarschule <a id="art-6"></a>
 
@@ -66,9 +74,15 @@ Organisation Für die Organisation der Integrativen Förderung ist die Schulleit
 
 ### § 7 Massnahmen <a id="art-7"></a>
 
-<sup>1</sup> Die Integrative Förderung wird mit Hilfe verschiedener Massnahmen umgesetzt. Deren Einsatz beruht auf einer individuellen Förderplanung. 3
+<sup>1</sup> Die Integrative Förderung wird mit Hilfe verschiedener Massnahmen umgesetzt. Deren Einsatz beruht auf einer individuellen Förderplanung.
 
-<sup>2</sup> Massnahmen sind insbesondere a. Anpassung des Unterrichts in der Regelklasse, b. Erteilung von Förderunterricht, c. Anpassung der Lernziele in bestimmten Fächern, d. Wahl einer individuellen Beurteilungsform, e. Beratung der Lehrpersonen.
+<sup>2</sup> Massnahmen sind insbesondere
+
+- a. Anpassung des Unterrichts in der Regelklasse,
+- b. Erteilung von Förderunterricht,
+- c. Anpassung der Lernziele in bestimmten Fächern,
+- d. Wahl einer individuellen Beurteilungsform,
+- e. Beratung der Lehrpersonen.
 
 <sup>3</sup> Die Massnahmen können im Klassenunterricht sowie im Gruppen- oder Einzelunterricht in Zusammenarbeit von Klassenlehrperson und IF-Lehrperson durchgeführt werden.
 
@@ -90,13 +104,13 @@ Organisation Für die Organisation der Integrativen Förderung ist die Schulleit
 
 ### § 10 Zeugnis <a id="art-10"></a>
 
-<sup>1</sup> Bei Lernenden mit individuell reduzierten Lernzielen ersetzt in jenen Fächern, in welchen eine entsprechende Vereinbarung getroffen worden ist, ein Lernbericht die Noten. Das Zeugnis enthält den Eintrag «Integrative Förderung: Individuelle Lernziele». Bei den entsprechenden Fächern wird «besucht» eingetragen. 4
+<sup>1</sup> Bei Lernenden mit individuell reduzierten Lernzielen ersetzt in jenen Fächern, in welchen eine entsprechende Vereinbarung getroffen worden ist, ein Lernbericht die Noten. Das Zeugnis enthält den Eintrag «Integrative Förderung: Individuelle Lernziele». Bei den entsprechenden Fächern wird «besucht» eingetragen.
 
 <sup>2</sup> Bei Lernenden mit individuell erweiterten Lernzielen werden Noten gemäss den Lernzielen der jeweiligen Stufe erteilt. Die Noten werden durch einen Lernbericht ergänzt.
 
-<sup>3</sup> Bei Lernenden, die ohne individuelle Lernzielanpassung gefördert werden, werden die Leistungen gemäss der Verordnung über die Beurteilung der Lernenden in der Volksschule vom 15. Mai 2007[^art_10-1]  beurteilt.
+<sup>3</sup> Bei Lernenden, die ohne individuelle Lernzielanpassung gefördert werden, werden die Leistungen gemäss der Verordnung über die Beurteilung der Lernenden in der Volksschule vom 15. Mai 2007[^art_10-1] beurteilt.
 
-[^art_10-1]: SRL Nr. 405a
+[^art_10-1]: SRL Nr. [405a](https://srl.lu.ch/data/405a/de)
 
 ### § 11 Pensen <a id="art-11"></a>
 
@@ -104,7 +118,7 @@ Organisation Für die Organisation der Integrativen Förderung ist die Schulleit
 
 <sup>2</sup> Für die Integrative Förderung in der Sekundarschule werden pro 140 Lernende mindestens 100 Stellenprozente eingesetzt.
 
-## III. Besondere Angebote
+## 3 Besondere Angebote
 
 ### § 12 Grundsatz <a id="art-12"></a>
 
@@ -114,7 +128,7 @@ Organisation Für die Organisation der Integrativen Förderung ist die Schulleit
 
 <sup>3</sup> Über die Bereitstellung von Angeboten und die Aufnahme in ein Angebot entscheidet die Schulleitung, soweit diese Verordnung nichts anderes vorsieht.
 
-### 1. Deutsch als Zweitsprache
+### 3.1 Deutsch als Zweitsprache
 
 #### § 13 Grundsatz <a id="art-13"></a>
 
@@ -122,7 +136,7 @@ Organisation Für die Organisation der Integrativen Förderung ist die Schulleit
 
 <sup>2</sup> Die Angebote sind auf die Lernziele derjenigen Regelklasse ausgerichtet, welche die Lernenden besuchen oder später besuchen werden, und berücksichtigen die individuellen Bedürfnisse und Fähigkeiten der Lernenden.
 
-<sup>3</sup> Deutsch als Zweitsprache kann auch kombiniert mit der Integrativen Förderung angeboten werden. 5
+<sup>3</sup> Deutsch als Zweitsprache kann auch kombiniert mit der Integrativen Förderung angeboten werden.
 
 #### § 14 DaZ-Anfangsunterricht <a id="art-14"></a>
 
@@ -152,23 +166,25 @@ Organisation Für die Organisation der Integrativen Förderung ist die Schulleit
 
 <sup>2</sup> Eine Sprachstandserhebung bildet die Grundlage für den Entscheid, ob ein Lernender oder eine Lernende DaZ-Aufbauunterricht erhält. Sie dient als Grundlage für die individuelle Förderung.
 
-<sup>3</sup> Der DaZ-Aufbauunterricht findet integriert in die Klasse oder als Gruppen- oder Einzelunterricht statt. Findet er in einer Gruppe statt, umfasst diese maximal 6 Lernende. 6
+<sup>3</sup> Der DaZ-Aufbauunterricht findet integriert in die Klasse oder als Gruppen- oder Einzelunterricht statt. Findet er in einer Gruppe statt, umfasst diese maximal 6 Lernende.
 
 #### § 17 Pensen <a id="art-17"></a>
 
-<sup>1</sup> Der DaZ-Anfangsunterricht umfasst im Kindergarten und in der Unterstufe bei 1–3 Lernenden mindestens 3 Lektionen, ab der 3. Klasse mindestens 5 Lektionen pro Woche. Ab einer Gruppengrösse von 4 Lernenden wird pro Kind eine zusätzliche Lektion eingesetzt.
+<sup>1</sup> Der DaZ-Anfangsunterricht umfasst im Kindergarten sowie in der 1. und 2. Klasse bei 1–3 Lernenden 3 Lektionen pro Woche. Ab einer Gruppengrösse von 4 Lernenden wird pro zusätzlichen Lernenden oder zusätzliche Lernende eine weitere halbe Lektion eingesetzt.
 
-<sup>2</sup> Der DaZ-Aufbauunterricht umfasst bei 1–3 Lernenden mindestens 2 Lektionen pro Woche. Ab einer Gruppengrösse von 4 Lernenden wird pro Kind eine zusätzliche Lektion eingesetzt.
+<sup>2</sup> Der DaZ-Anfangsunterricht umfasst von der 3. bis zur 9. Klasse bei 1–3 Lernenden 4 Lektionen pro Woche. Ab einer Gruppengrösse von 4 Lernenden wird pro zusätzlichen Lernenden oder zusätzliche Lernende eine weitere halbe Lektion eingesetzt.
 
-#### § 18 <a id="art-18"></a>
+<sup>3</sup> Der DaZ-Aufbauunterricht umfasst auf allen Stufen bei 1–3 Lernenden 2 Lektionen pro Woche. Ab einer Gruppengrösse von 4 Lernenden wird pro zusätzlichen Lernenden oder zusätzliche Lernende eine weitere halbe Lektion eingesetzt.
 
-Beizug von Übersetzerinnen und Übersetzern Bei Gesprächen mit Erziehungsberechtigten von fremdsprachigen Lernenden sind wenn nötig Übersetzerinnen und Übersetzer beizuziehen.
+#### § 18 Beizug von Übersetzerinnen und Übersetzern <a id="art-18"></a>
 
-### 2. Weitere Angebote
+<sup>1</sup> Bei Gesprächen mit Erziehungsberechtigten von fremdsprachigen Lernenden sind wenn nötig Übersetzerinnen und Übersetzer beizuziehen.
 
-#### § 19 <a id="art-19"></a>
+### 3.2 Weitere Angebote
 
-Nachhilfeunterricht Nachhilfeunterricht wird Lernenden mit schulischen Defiziten erteilt, welche in der Regel durch längere krankheits- oder unfallbedingte Abwesenheiten oder durch einen Wechsel des Schulortes entstanden sind und innert kürzerer Zeit aufgeholt werden können. Damit wird diesen Lernenden der weitere Besuch der Regelklasse ermöglicht.
+#### § 19 Nachhilfeunterricht <a id="art-19"></a>
+
+<sup>1</sup> Nachhilfeunterricht wird Lernenden mit schulischen Defiziten erteilt, welche in der Regel durch längere krankheits- oder unfallbedingte Abwesenheiten oder durch einen Wechsel des Schulortes entstanden sind und innert kürzerer Zeit aufgeholt werden können. Damit wird diesen Lernenden der weitere Besuch der Regelklasse ermöglicht.
 
 #### § 20 Spezielle Angebote zur Förderung von Begabten <a id="art-20"></a>
 
@@ -178,11 +194,16 @@ Nachhilfeunterricht Nachhilfeunterricht wird Lernenden mit schulischen Defiziten
 
 <sup>3</sup> Sie können auch als regionale Angebote von einer Gemeinde, einem Verbund von Gemeinden oder von Privaten im Auftrag des Kantons geführt werden.
 
+<sup>4</sup> Im Rahmen der verfügbaren kantonalen Mittel kann die Dienststelle Volksschulbildung auf Gesuch der Wohngemeinde die Finanzierung der speziellen Förderung von Höchstbegabten im Einzelfall gemäss den Bestimmungen über die Sonderschulung bewilligen.
+
 #### § 21 Time-out-Klasse <a id="art-21"></a>
 
-<sup>1</sup> Lernende der Sekundarschule mit Verhaltensschwierigkeiten, welche den Unterricht durch ihr Verhalten unzumutbar belasten, können ganz oder teilzeitlich einer Time-out- Klasse zugewiesen werden. Über die Zuweisung in eine Time-out-Klasse entscheidet die Schulleitung der Schulortsgemeinde des oder der Lernenden. 7
+<sup>1</sup> Lernende der Sekundarschule mit Verhaltensschwierigkeiten, welche den Unterricht durch ihr Verhalten unzumutbar belasten, können ganz oder teilzeitlich einer Time-out-Klasse zugewiesen werden. Über die Zuweisung in eine Time-out-Klasse entscheidet die Schulleitung der Schulortsgemeinde des oder der Lernenden.
 
-<sup>2</sup> Time-out-Klassen sind insbesondere für folgende Lernende bestimmt: a. im sozialen Verhalten auffällige Lernende, b. im Arbeitsverhalten auffällige Lernende.
+<sup>2</sup> Time-out-Klassen sind insbesondere für folgende Lernende bestimmt:
+
+- a. im sozialen Verhalten auffällige Lernende,
+- b. im Arbeitsverhalten auffällige Lernende.
 
 <sup>3</sup> Time-out-Klassen sind darauf ausgerichtet, dass die Lernenden in eine Regelklasse zurückkehren können. Der Wechsel in die Time-out-Klasse und die Rückkehr in eine Regelklasse können während des Schuljahrs erfolgen. Lernende können höchstens ein Jahr in einer Time-out-Klasse bleiben.
 
@@ -198,34 +219,43 @@ Nachhilfeunterricht Nachhilfeunterricht wird Lernenden mit schulischen Defiziten
 
 <sup>1</sup> Lernende mit Verhaltensschwierigkeiten, welche den Unterricht durch ihr Verhalten unzumutbar belasten, können befristet in ein sozialpädagogisches Angebot aufgenommen werden, in dem sich die Förderung schwerpunktmässig auf die Sozial- und Selbstkompetenzen bezieht. Über die Zuweisung entscheidet die Schulleitung der Schulortsgemeinde des oder der Lernenden.
 
-<sup>2</sup> Time-out-Angebote sind insbesondere für folgende Lernende bestimmt: a. im sozialen Verhalten auffällige Lernende, b. im Arbeitsverhalten auffällige Lernende.
+<sup>2</sup> Time-out-Angebote sind insbesondere für folgende Lernende bestimmt:
+
+- a. im sozialen Verhalten auffällige Lernende,
+- b. im Arbeitsverhalten auffällige Lernende.
 
 <sup>3</sup> Time-out-Angebote können auch als regionale Angebote von einer Gemeinde, einem Verbund von Gemeinden oder von Privaten im Auftrag des Kantons geführt werden.
 
 #### § 23 Kurse in heimatlicher Sprache und Kultur <a id="art-23"></a>
 
-<sup>1</sup> Die Kurse in heimatlicher Sprache und Kultur werden von den zuständigen konsularischen Vertretungen oder privaten Trägerschaften bereitgestellt und durchgeführt. 8
+<sup>1</sup> Die Kurse in heimatlicher Sprache und Kultur werden von den zuständigen konsularischen Vertretungen oder privaten Trägerschaften bereitgestellt und durchgeführt.
 
 <sup>2</sup> Betroffene Gemeinden stellen zur Durchführung der Kurse nach Möglichkeit unentgeltlich Schullokale und Schulmaterial zur Verfügung und fördern die Zusammenarbeit zwischen den ausländischen und den einheimischen Lehrpersonen.
 
-## IV. Schlussbestimmungen
+## 4 Schlussbestimmungen
 
-### § 24 <a id="art-24"></a>
+### § 24 Richtlinien <a id="art-24"></a>
 
-Richtlinien Die Dienststelle Volksschulbildung kann zur näheren Bestimmung der Förderkonzepte, der Massnahmen und der Angebote verbindliche Richtlinien erlassen.
+<sup>1</sup> Die Dienststelle Volksschulbildung kann zur näheren Bestimmung der Förderkonzepte, der Massnahmen und der Angebote verbindliche Richtlinien erlassen.
 
 ### § 25 Rechtsmittel <a id="art-25"></a>
 
-<sup>1</sup> Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Volksschulbildung vom 22. März 1999[^art_25-1] und des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_25-2]  schriftlich und begründet Beschwerde geführt werden.
+<sup>1</sup> Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Volksschulbildung vom 22. März 1999[^art_25-1] und des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_25-2] schriftlich und begründet Beschwerde geführt werden.
 
 <sup>2</sup> Die Beschwerdefrist beträgt 20 Tage.
 
-[^art_25-1]: SRL Nr. 400a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^art_25-2]: SRL Nr. 40
+[^art_25-1]: SRL Nr. [400a](https://srl.lu.ch/data/400a/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_25-2]: SRL Nr. [40](https://srl.lu.ch/data/40/de)
 
-### § 26 <a id="art-26"></a>
+### § 26 Änderung von Erlassen <a id="art-26"></a>
 
-Änderung von Erlassen Folgende Erlasse werden gemäss Anhang geändert: a. Verordnung zum Gesetz über die Volksschulbildung vom 16. Dezember 2008[^art_26-1] , b. Verordnung über die Beurteilung der Lernenden in der Volksschule vom 15. Mai 2007[^art_26-2] , c. Verordnung über die Übertrittsverfahren in der Volksschule vom 15. Mai 2007[^art_26-3] , d. Verordnung über die Schuldienste vom 21. Dezember 1999[^art_26-4] , e. Verordnung über die Sonderschulung vom 11. Dezember 2007[^art_26-5] .
+<sup>1</sup> Folgende Erlasse werden gemäss Anhang geändert:
+
+- a. Verordnung zum Gesetz über die Volksschulbildung vom 16. Dezember 2008[^art_26-1],
+- b. Verordnung über die Beurteilung der Lernenden in der Volksschule vom 15. Mai 2007[^art_26-2],
+- c. Verordnung über die Übertrittsverfahren in der Volksschule vom 15. Mai 2007[^art_26-3],
+- d. Verordnung über die Schuldienste vom 21. Dezember 1999[^art_26-4],
+- e. Verordnung über die Sonderschulung vom 11. Dezember 2007[^art_26-5].
 
 [^art_26-1]: SRL Nr. 405
 [^art_26-2]: SRL Nr. 405a
@@ -233,25 +263,31 @@ Richtlinien Die Dienststelle Volksschulbildung kann zur näheren Bestimmung der 
 [^art_26-4]: SRL Nr. 408
 [^art_26-5]: SRL Nr. 409
 
-### § 27 <a id="art-27"></a>
+### § 27 Aufhebung eines Erlasses <a id="art-27"></a>
 
-Aufhebung eines Erlasses Die Verordnung über die Förderangebote der Volksschule vom 21. Dezember 1999[^art_27-1] wird aufgehoben. 9
+<sup>1</sup> Die Verordnung über die Förderangebote der Volksschule vom 21. Dezember 1999[^art_27-1] wird aufgehoben.
 
 [^art_27-1]: G 1999 378 (SRL Nr. 406)
 
 ### § 28 Übergangsbestimmungen <a id="art-28"></a>
 
-<sup>1</sup> Kleinklassen, die im Schuljahr 2011/2012 schon bestehen, können bis Ende Primarstufe, das Niveau D bis Ende Sekundarstufe I weitergeführt werden. Für sie gilt das bisherige Recht, insbesondere die Bestimmungen zu den Kleinklassen der Verordnung über die Förderangebote der Volksschule vom 21. Dezember 1999[^art_28-1] und für die Klassenbestände der bisherige § 7 der Volksschulbildungsverordnung vom 16. Dezember 2008[^art_28-2] . Auf das Schuljahr 2012/2013 werden keine neuen Kleinklassen mehr errichtet und keine neuen Lernenden mehr einer Kleinklasse zugewiesen.
+<sup>1</sup> Kleinklassen, die im Schuljahr 2011/2012 schon bestehen, können bis Ende Primarstufe, das Niveau D bis Ende Sekundarstufe I weitergeführt werden. Für sie gilt das bisherige Recht, insbesondere die Bestimmungen zu den Kleinklassen der Verordnung über die Förderangebote der Volksschule vom 21. Dezember 1999[^art_28-1] und für die Klassenbestände der bisherige § 7 der Volksschulbildungsverordnung vom 16. Dezember 2008[^art_28-2]. Auf das Schuljahr 2012/2013 werden keine neuen Kleinklassen mehr errichtet und keine neuen Lernenden mehr einer Kleinklasse zugewiesen.
 
 <sup>2</sup> Die Förderkonzepte der Gemeinden sind der Dienststelle Volksschulbildung bis spätestens Ende Schuljahr 2013/2014 zur Genehmigung zu unterbreiten.
 
 [^art_28-1]: G 1999 378 (SRL Nr. 406)
 [^art_28-2]: SRL Nr. 405
 
-### § 29 <a id="art-29"></a>
+### § 29 Inkrafttreten <a id="art-29"></a>
 
-Inkrafttreten Die Verordnung tritt am 1. August 2011 in Kraft. Sie ist zu veröffentlichen.
+<sup>1</sup> Die Verordnung tritt am 1. August 2011 in Kraft. Sie ist zu veröffentlichen.
 
-Luzern, 12. April 2011
+G 2011 135
 
-Im Namen des Regierungsrates Der Präsident: Marcel Schwerzmann Der Staatsschreiber: Markus Hodel
+## Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 12.04.2011 | 01.08.2011 | Erlass | Erstfassung | G 2011 135 |
+| 20.01.2015 | 01.08.2015 | § 17 | geändert | G 2015 44 |
+| 20.01.2015 | 01.08.2015 | § 20 Abs. 4 | eingefügt | G 2015 44 |
