@@ -3,7 +3,7 @@ canton: "BL"
 nr: "640"
 title: "Bildungsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/640"
-version_date: "2014-08-01"
+version_date: "2015-08-01"
 type: "Gesetz"
 adopted: "2002-06-06"
 in_force_since: "2005-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Bildungsgesetz
 
-Vom 06.06.2002 (Stand 01.08.2014)
+Vom 06.06.2002 (Stand 01.08.2015)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -1074,8 +1074,8 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 - a. an die Einrichtungen und Veranstaltungen der Berufsbildung, welche sich nach der Beitragsgewährung des Bundes richten. Vorbehalten bleiben Vereinbarungen mit Firmen und privatrechtlichen Organisationen;
 - b. an die Prüfungskosten bei Zwischen- und Lehrabschlussprüfungen;
-- c. an die Kosten von Überbetrieblichen Kursen durch Pro-Kopf- und Kurstag-Beiträge gemäss den im Anhang der Interkantonalen Berufsfachschulvereinbarung definierten Ansätzen;
-- d. an die Kosten für Baselbieter Lernende, deren Kurszentrum sich im Kanton Basel-Landschaft befindet, darüber hinaus durch einen Zuschlag von 100% auf die unter c. genannten Ansätze.
+- c. an die Kosten von Überbetrieblichen Kursen durch um 100% erhöhte Pro-Kopf- und Kurstag-Beiträge gemäss den im Anhang der interkantonalen Berufsfachschulvereinbarung vom 22. Juni 2006[^art_98-1] definierten Ansätzen.
+- d. …
 
 <sup>2</sup> Der Kanton kann zudem Beiträge leisten:
 
@@ -1086,6 +1086,8 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 <sup>3</sup> Der Kanton kann weitere Beiträge an Firmen und privatrechtliche Organisationen für die Führung von berufsvorbereitenden Angeboten, Lehrwerkstätten, beruflichen Grundschulen, Lehrlingsheimen und Fort- und Weiterbildungsveranstaltungen sowie an interkantonale Einrichtungen und Veranstaltungen ausrichten.
 
 <sup>4</sup> Das Nähere regelt die Verordnung.
+
+[^art_98-1]: SGS [681.22](https://bl.clex.ch/data/681.22/de), GS 36.0854
 
 #### § 99 Beiträge an Sonderschulbauten <a id="art-99"></a>
 
@@ -1364,7 +1366,7 @@ Fundstelle: GS 34.0637
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/1092)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/1096)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1491,3 +1493,6 @@ Fundstelle: GS 34.0637
 | 08.03.2012 | 01.01.2013 | § 90 Abs. 3 | geändert | wg. GS 37.893 |
 | 20.09.2012 | 01.08.2013 | § 11 Abs. 1 | geändert | GS 38.33 |
 | 20.09.2012 | 01.08.2013 | § 11 Abs. 4<sup>bis</sup> | eingefügt | GS 38.34 |
+| 25.06.2015 | 01.08.2015 | § 98 Abs. 1, Bst. c. | geändert | GS 2015.056 |
+| 25.06.2015 | 01.08.2015 | § 98 Abs. 1, Bst. d. | aufgehoben | GS 2015.056 |
+| 25.06.2015 | 01.08.2015 | Anhang 1 | Inhalt geändert | GS 2015.056 |
