@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [460.1](460.1%20Sportgesetz.md) | Sportgesetz | SportG | 2011-01-01 | 2015-07-01 ([FR 2015_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4173/pdf_file)) |
-| [460.11](460.11%20Reglement%20%C3%BCber%20den%20Sport%20%28SportR%29.md) | Reglement über den Sport | SportR | 2012-01-01 | 2012-01-01 ([FR 2011_147](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3305/pdf_file)) |
+| [460.11](460.11%20Reglement%20%C3%BCber%20den%20Sport%20%28SportR%29.md) | Reglement über den Sport | SportR | 2012-01-01 | 2015-08-01 ([FR 2015_072](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4275/pdf_file)) |
