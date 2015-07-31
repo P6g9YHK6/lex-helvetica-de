@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [411.001](411.001%20Verordnung%20des%20Erziehungsrates%20betreffend%20die%20Kinderg%C3%A4rten%20%28Kindergartenverordnung%29.md) | Verordnung des Erziehungsrates betreffend die Kindergärten | Kindergartenverordnung | 2004-08-01 | 2014-08-01 |
+| [411.001](411.001%20Verordnung%20des%20Erziehungsrates%20betreffend%20die%20Kinderg%C3%A4rten%20%28Kindergartenverordnung%29.md) | Verordnung des Erziehungsrates betreffend die Kindergärten | Kindergartenverordnung | 2004-08-01 | 2015-08-01 |

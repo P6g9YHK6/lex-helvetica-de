@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,5 @@
 | [410.301](410.301%20Gesch%C3%A4ftsordnung%20des%20Erziehungsrates%20des%20Kantons%20Schaffhausen.md) | Geschäftsordnung des Erziehungsrates des Kantons Schaffhausen |  | 1985-09-23 | 1985-09-23 |
 | [410.302](410.302%20Verordnung%20des%20Erziehungsrates%20%C3%BCber%20die%20Lehrerkonferenzen%20%28Konferenzreglement%29.md) | Verordnung des Erziehungsrates über die Lehrerkonferenzen | Konferenzreglement | 2004-09-01 | 2014-05-23 |
 | [410.303](410.303%20Verordnung%20des%20Erziehungsrates%20%C3%BCber%20das%20Schulinspektorat.md) | Verordnung des Erziehungsrates über das Schulinspektorat |  | 2005-11-11 | 2008-01-01 |
+| [410.304](410.304%20Verordnung%20%C3%BCber%20die%20Aufgaben%20der%20Abteilung%20Schulische%20Abkl%C3%A4rung%E2%80%A6%20%28Schulpsychologischer%20Dienst%29.md) | Verordnung über die Aufgaben der Abteilung Schulische Abklärung und Beratung (Schulpsychologischer Dienst) |  | 2015-08-01 | 2015-08-01 |
+| [410.305](410.305%20Verordnung%20%C3%BCber%20den%20schulischen%20Sozialdienst%20des%20Kantons%20Schaffhausen.md) | Verordnung über den schulischen Sozialdienst des Kantons Schaffhausen |  | 2015-08-01 | 2015-08-01 |
