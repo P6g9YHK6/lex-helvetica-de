@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 88](https://img.shields.io/badge/Erlasse-88-A3261F)
+![Erlasse: 87](https://img.shields.io/badge/Erlasse-87-A3261F)
 
 ## Bereiche
 
@@ -12,4 +12,4 @@
 | [VIII B](VIII%20B%20Umweltschutz/) | Umweltschutz | <details><summary>20 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20B%20Umweltschutz/VIII%20B-1%20Allgemeines/">VIII B/1</a> Allgemeines (5)<br>📂 <a href="VIII%20B%20Umweltschutz/VIII%20B-2%20Gew%C3%A4sserschutz/">VIII B/2</a> Gewässerschutz (9)<br>📂 <a href="VIII%20B%20Umweltschutz/VIII%20B-3%20Abfallbeseitigung/">VIII B/3</a> Abfallbeseitigung (4)<br>📂 <a href="VIII%20B%20Umweltschutz/VIII%20B-4%20L%C3%A4rmbek%C3%A4mpfung/">VIII B/4</a> Lärmbekämpfung (1)<br>📂 <a href="VIII%20B%20Umweltschutz/VIII%20B-6%20Schadendienst/">VIII B/6</a> Schadendienst (1)</details> |
 | [VIII C](VIII%20C%20Arbeit/) | Arbeit | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20C%20Arbeit/VIII%20C-1%20Arbeitsvertrag/">VIII C/1</a> Arbeitsvertrag (2)<br>📂 <a href="VIII%20C%20Arbeit/VIII%20C-2%20Arbeitnehmerschutz/">VIII C/2</a> Arbeitnehmerschutz (5)<br>📂 <a href="VIII%20C%20Arbeit/VIII%20C-3%20Arbeitsmarkt%20und%20Arbeitsbeschaffung/">VIII C/3</a> Arbeitsmarkt und Arbeitsbeschaffung (4)</details> |
 | [VIII D](VIII%20D%20Sozialversicherungen/) | Sozialversicherungen | <details><summary>21 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20D%20Sozialversicherungen/VIII%20D-1%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/">VIII D/1</a> Alters-, Hinterlassenen- und Invalidenversicherung (4)<br>📂 <a href="VIII%20D%20Sozialversicherungen/VIII%20D-2%20Kranken-%20und%20Unfallversicherung/">VIII D/2</a> Kranken- und Unfallversicherung (7)<br>📂 <a href="VIII%20D%20Sozialversicherungen/VIII%20D-3%20Milit%C3%A4rversicherung/">VIII D/3</a> Militärversicherung (1)<br>📂 <a href="VIII%20D%20Sozialversicherungen/VIII%20D-5%20Familien-%20und%20Kinderzulagen/">VIII D/5</a> Familien- und Kinderzulagen (2)<br>📂 <a href="VIII%20D%20Sozialversicherungen/VIII%20D-6%20Arbeitsvermittlung%20und%20Personalverleih%E2%80%A6/">VIII D/6</a> Arbeitsvermittlung und Personalverleih, Arbeitslosenversicherung und Ausgesteuertenhilfe (6)<br>📂 <a href="VIII%20D%20Sozialversicherungen/VIII%20D-7%20Erwerbsersatzleistungen%20f%C3%BCr%20einkommensschwache%20Eltern/">VIII D/7</a> Erwerbsersatzleistungen für einkommensschwache Eltern (1)</details> |
-| [VIII E](VIII%20E%20F%C3%BCrsorge/) | Fürsorge | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20E%20F%C3%BCrsorge/VIII%20E-2%20%C3%96ffentliche%20Sozialhilfe/">VIII E/2</a> Öffentliche Sozialhilfe (13)</details> |
+| [VIII E](VIII%20E%20F%C3%BCrsorge/) | Fürsorge | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20E%20F%C3%BCrsorge/VIII%20E-2%20%C3%96ffentliche%20Sozialhilfe/">VIII E/2</a> Öffentliche Sozialhilfe (12)</details> |
