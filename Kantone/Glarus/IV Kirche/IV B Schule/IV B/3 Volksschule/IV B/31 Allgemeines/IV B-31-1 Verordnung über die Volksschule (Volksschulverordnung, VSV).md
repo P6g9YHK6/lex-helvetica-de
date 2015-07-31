@@ -4,7 +4,7 @@ nr: "IV B/31/1"
 title: "Verordnung über die Volksschule"
 short: "Volksschulverordnung, VSV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.31.1"
-version_date: "2013-08-01"
+version_date: "2015-08-01"
 type: "Dekret"
 adopted: "2009-12-23"
 in_force_since: "2004-08-01"
@@ -13,15 +13,15 @@ source_format: "lexwork"
 
 # Verordnung über die Volksschule
 
-Vom 23.12.2009 (Stand 01.08.2013)
+Vom 23.12.2009 (Stand 01.08.2015)
 
 Der Landrat,
 
-gestützt auf die Artikel 25, 43, 104, 105 und 115 des Gesetzes vom 6. Mai 2001 über Schule und Bildung (Bildungsgesetz)[^preamble-1],
+gestützt auf die Artikel 25, 43, 104, 105, 105a und 115 des Gesetzes vom 6. Mai 2001 über Schule und Bildung (Bildungsgesetz)[^preamble-1],
 
 verordnet:
 
-[^preamble-1]: GS IV B/1/3
+[^preamble-1]: GS [IV B/1/3](https://gesetze.gl.ch/data/IV-B.1.3/de)
 
 ## 1. Allgemeine Bestimmungen
 
@@ -200,17 +200,17 @@ verordnet:
 
 ## 3. Finanzielle Bestimmungen
 
-### Art. 22 Kantonsbeiträge an die Kosten der Tagesstrukturen <a id="art-22"></a>
+### Art. 22 Bemessung der Beiträge an die Tagesstrukturen für Schulpflichtige und an die Betreuung vorschulpflichtiger Kinder <a id="art-22"></a>
 
-<sup>1</sup> Der Kanton richtet den Gemeinden jährlich für jedes betreute Kind einen pauschalen Beitrag an die Betreuungskosten aus.
+<sup>1</sup> Der Kanton richtet jährlich für jedes betreute Kind einen pauschalen Beitrag an die Betreuungskosten aus.
 
-<sup>2</sup> Die Beitragshöhe richtet sich nach dem Umfang der täglich in Anspruch genommenen Betreuungseinheiten vor dem Unterricht, über Mittag und am Nachmittag sowie nach der wirtschaftlichen Leistungsfähigkeit der Erziehungsberechtigten gemäss Sozialtarif.
+<sup>2</sup> Die Beitragshöhe richtet sich nach dem Umfang der täglich in Anspruch genommenen Betreuung und nach der wirtschaftlichen Leistungsfähigkeit der Erziehungsberechtigten gemäss Sozialtarif.
 
-<sup>3</sup> Der Regierungsrat bestimmt die Höhe der pauschalen Beiträge und legt die Abstufung der Sozialtarife fest.
+<sup>3</sup> Der Landrat bestimmt auf Antrag des Regierungsrates jährlich mit dem Budget den Höchstwert einer Beitragspauschale mit Wirkung auf Beginn des folgenden Schuljahres.
 
-<sup>4</sup> Die Ausrichtung der Beiträge erfolgt im Rahmen des vom Landrat bewilligten Budgets. Falls die Mittel nicht ausreichen, werden alle Beiträge prozentual gekürzt.
+<sup>4</sup> Der Regierungsrat legt die Abstufung der Sozialtarife fest.
 
-<sup>5</sup> Von den Gesamtkosten der Tagesstrukturen trägt jede Gemeinde einen Anteil in der Höhe von mindestens 10 Prozent.
+<sup>5</sup> Von den Gesamtkosten der Tagesstrukturen für Schulpflichtige trägt jede Gemeinde einen Anteil in der Höhe von mindestens 10 Prozent.
 
 ### Art. 23 Kosten der integrativen Sonderschulung <a id="art-23"></a>
 
