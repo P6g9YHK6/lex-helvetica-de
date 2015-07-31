@@ -4,31 +4,36 @@ nr: "26b"
 title: "Verordnung über die Informatiksicherheit"
 short: "Informatiksicherheitsverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/26b"
-version_date: "2013-08-01"
+version_date: "2015-08-01"
 type: "Verordnung"
 adopted: "2016-11-22"
 in_force_since: "2010-03-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 26b Verordnung über die Informatiksicherheit 
+# Verordnung über die Informatiksicherheit
 
-## vom 2. Februar 2010* (Stand 1. August 2013)
+vom 02.02.2010 (Stand 01.08.2015)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 19 Absatz 3 des Informatikgesetzes vom 7. März 2005[^vom_2_februar_2010_stand_1_august_2013-1] und § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^vom_2_februar_2010_stand_1_august_2013-2], auf Antrag des Finanzdepartementes,
+gestützt auf § 19 Absatz 3 des Informatikgesetzes vom 7. März 2005[^preamble-1] und § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^preamble-2],
+
+auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_2_februar_2010_stand_1_august_2013-1]: SRL Nr. 26
-[^vom_2_februar_2010_stand_1_august_2013-2]: SRL Nr. 38
+[^preamble-1]: SRL Nr. [26](https://srl.lu.ch/data/26/de)
+[^preamble-2]: SRL Nr. [38](https://srl.lu.ch/data/38/de)
 
-## I. Zweck und Geltungsbereich
+## 1 Zweck und Geltungsbereich
 
 ### § 1 Gegenstand und Zweck <a id="art-1"></a>
 
-<sup>1</sup> Die Verordnung bestimmt a. die Sicherheitsanforderungen, die bei der Bearbeitung von Daten mit Informatikmitteln einzuhalten sind, sowie b. das Verfahren, die Zuständigkeiten und Verantwortlichkeiten zur Gewährleistung der Sicherheit von Daten, die mit Informatikmitteln bearbeitet werden.
+<sup>1</sup> Die Verordnung bestimmt
+
+- a. die Sicherheitsanforderungen, die bei der Bearbeitung von Daten mit Informatikmitteln einzuhalten sind, sowie
+- b. das Verfahren, die Zuständigkeiten und Verantwortlichkeiten sowie den Vollzug zur Gewährleistung der Sicherheit von Daten, die mit Informatikmitteln bearbeitet werden.
 
 <sup>2</sup> Sie bezweckt eine geordnete, wirksame und wirtschaftliche Informatiksicherheit.
 
@@ -36,15 +41,11 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung gilt für die kantonale Verwaltung (einschliesslich kantonaler Schulen) und für die Gerichte.
 
-<sup>2</sup> Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung Luzern, die Luzerner Pensionskasse, die Lustat Sta- 2
-
-tistik Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler (Luzerner Kantonsspital, Luzerner Psychiatrie), die Pädagogische Hochschule Luzern und die Universität.[^art_2-1]
+<sup>2</sup> Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung Luzern, die Luzerner Pensionskasse, die Lustat Statistik Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler (Luzerner Kantonsspital, Luzerner Psychiatrie), die Pädagogische Hochschule Luzern und die Universität.
 
 <sup>3</sup> Sie gilt jedoch auch für die in Absatz 2 genannten sowie für weitere Stellen und Körperschaften, soweit diese Informatikmittel des Kantons Luzern benutzen.
 
-[^art_2-1]: Fassung gemäss Änderung vom 21. Mai 2013, in Kraft seit dem 1. August 2013 (G 2013 266).
-
-## II. Allgemeine Bestimmungen
+## 2 Allgemeine Bestimmungen
 
 ### § 3 Begriffe <a id="art-3"></a>
 
@@ -54,45 +55,75 @@ tistik Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler (Luzerner Ka
 
 <sup>3</sup> Der Begriff «Informationen» richtet sich nach der Verordnung über die Benutzung von Informatikmitteln am Arbeitsplatz vom 10. Dezember 2002[^art_3-3].
 
-[^art_3-1]: SRL Nr. 26. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^art_3-2]: SRL Nr. 38. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^art_3-3]: SRL Nr. 26c (bis 28. Februar 2009 Nr. 38c). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen. 
+[^art_3-1]: SRL Nr. [26](https://srl.lu.ch/data/26/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_3-2]: SRL Nr. [38](https://srl.lu.ch/data/38/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_3-3]: SRL Nr. [26c](https://srl.lu.ch/data/26c/de) (bis 28. Februar 2009 Nr. 38c). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
 ### § 4 Zuständigkeit <a id="art-4"></a>
 
 <sup>1</sup> Inhaber einer Datensammlung und Betreiber einer zentralen Datenbank sind verpflichtet, Informatikmittel gegen Verlust und unerwünschte Einwirkungen zu sichern und Personendaten vor unbefugtem Zugriff und unbefugter Bearbeitung zu schützen.
 
-<sup>2</sup> Die Organe sind in ihrem Zuständigkeitsbereich verantwortlich für a. die Bestimmung der Schutzziele für Informationen und Informatikmittel, b. die Klassifizierung der Informationen und Informatikmittel nach den Schutzzielen, c. die Erstellung eines Massnahmenplans zur Erreichung der Schutzziele und die Umsetzung der Sicherheitsanforderungen, d. die Sensibilisierung ihrer Angestellten, Auftragnehmer und Drittbenutzer hinsichtlich der Informatiksicherheit, e. die Kontrolle der Informatiksicherheit. 3
+<sup>2</sup> Die Organe sind in ihrem Zuständigkeitsbereich verantwortlich für
 
-<sup>3</sup> Die Dienststelle Informatik a. bewirtschaftet die Informatiksicherheitsprojekte, b. unterstützt in Zusammenarbeit mit den Organisations- und Informatikbeauftragten die Organe bei der Einrichtung einer sicheren Informatik und der Umsetzung und Kontrolle der Sicherheitsmassnahmen, c. überwacht die Einhaltung der technischen Sicherheitsanforderungen, d. dokumentiert den Stand  der Informatiksicherheit des Kantons Luzern, e. ist Ansprechpartnerin für die Organe in Fragen der Informatiksicherheit.
+- a. die Bestimmung der Schutzziele für Informationen und Informatikmittel,
+- b. die Klassifizierung der Informationen und Informatikmittel nach den Schutzzielen,
+- c. die Erstellung eines Massnahmenplans zur Erreichung der Schutzziele und die Umsetzung der Sicherheitsanforderungen,
+- d. die Sensibilisierung ihrer Angestellten, Auftragnehmer und Drittbenutzer hinsichtlich der Informatiksicherheit,
+- e. die Kontrolle der Informatiksicherheit.
+
+<sup>3</sup> Die Dienststelle Informatik
+
+- a. bewirtschaftet die Informatiksicherheitsprojekte,
+- b. unterstützt in Zusammenarbeit mit den Organisations- und Informatikbeauftragten die Organe bei der Einrichtung einer sicheren Informatik und der Umsetzung und Kontrolle der Sicherheitsmassnahmen,
+- c. überwacht die Einhaltung der technischen Sicherheitsanforderungen,
+- d. dokumentiert den Stand der Informatiksicherheit des Kantons Luzern,
+- e. ist Ansprechpartnerin für die Organe in Fragen der Informatiksicherheit.
 
 ### § 5 Schutzziele <a id="art-5"></a>
 
-<sup>1</sup> Für Informationen und Informatikmittel gelten folgende Schutzziele: a. Verfügbarkeit: Informationen und Informatikmittel sind zugänglich und nutzbar. Massgeblich sind die zulässige Ausfalldauer im Einzelfall und die Anzahl zulässiger Ausfälle pro Kalenderjahr. b. Vertraulichkeit: Daten sind nur den berechtigten Personen zugänglich. c. Integrität: Anwendungen und Daten sind vor unberechtigten Änderungen geschützt. Die Daten sind vollständig und richtig. d. Nachvollziehbarkeit: Eine Ereigniskette kann nachträglich nachvollzogen werden.
+<sup>1</sup> Für Informationen und Informatikmittel gelten folgende Schutzziele:
+
+- a. Verfügbarkeit: Informationen und Informatikmittel sind zugänglich und nutzbar. Massgeblich sind die zulässige Ausfalldauer im Einzelfall und die Anzahl zulässiger Ausfälle pro Kalenderjahr.
+- b. Vertraulichkeit: Daten sind nur den berechtigten Personen zugänglich.
+- c. Integrität: Anwendungen und Daten sind vor unberechtigten Änderungen geschützt. Die Daten sind vollständig und richtig.
+- d. Nachvollziehbarkeit: Eine Ereigniskette kann nachträglich nachvollzogen werden.
 
 <sup>2</sup> Die Organe und die Dienststelle Informatik sind befugt, für ihren Zuständigkeitsbereich die Schutzziele zu verfeinern und zusätzliche Weisungen zu erlassen.
 
 ### § 6 Klassifizierung <a id="art-6"></a>
 
-<sup>1</sup> Die Informationen und Informatikmittel sind nach folgenden Kriterien zu klassifizieren: a. Verfügbarkeit: während der Bürozeiten, während erweiterter Bürozeiten und 7 × 24 Stunden, b. Vertraulichkeit: öffentlich, intern und geheim, c. Integrität: unkritisch (bezüglich Abweichungen und Fehler tolerierbar), mittel (Grad der Integrität erkennbar, Fehler behebbar) und hoch (Integrität zwingend sicherzustellen), d. Nachvollziehbarkeit: keine Nachvollziehbarkeit, anonymisierte Nachvollziehbarkeit und personenbezogene Nachvollziehbarkeit.
+<sup>1</sup> Die Informationen und Informatikmittel sind nach folgenden Kriterien zu klassifizieren:
+
+- a. Verfügbarkeit: während der Bürozeiten, während erweiterter Bürozeiten und 7 × 24 Stunden,
+- b. Vertraulichkeit: öffentlich, intern und geheim,
+- c. Integrität: unkritisch (bezüglich Abweichungen und Fehler tolerierbar), mittel (Grad der Integrität erkennbar, Fehler behebbar) und hoch (Integrität zwingend sicherzustellen),
+- d. Nachvollziehbarkeit: keine Nachvollziehbarkeit, anonymisierte Nachvollziehbarkeit und personenbezogene Nachvollziehbarkeit.
 
 <sup>2</sup> Die Organe und die Dienststelle Informatik sind befugt, für ihren Zuständigkeitsbereich die Klassifikation zu verfeinern und zusätzliche Weisungen zu erlassen.
 
 ### § 7 Massnahmenplan <a id="art-7"></a>
 
-<sup>1</sup> Der Massnahmenplan dient der Erreichung der Schutzziele im Zuständigkeitsbereich des Organs. Die einzelnen Massnahmen richten sich nach den Sicherheitsanforderungen im dritten Teil dieser Verordnung. Dabei sind der Grundsatz der Verhältnismässigkeit, der Stand der Technik und die verfügbaren Mittel zu berücksichtigen. 4
+<sup>1</sup> Der Massnahmenplan dient der Erreichung der Schutzziele im Zuständigkeitsbereich des Organs. Die einzelnen Massnahmen richten sich nach den Sicherheitsanforderungen im dritten Teil dieser Verordnung. Dabei sind der Grundsatz der Verhältnismässigkeit, der Stand der Technik und die verfügbaren Mittel zu berücksichtigen.
 
-<sup>2</sup> Der Massnahmenplan enthält für jede Massnahme folgende Angaben: a. Schutzziele und Klassifizierung, b. Inhalt, c. Kosten, d. Verantwortlichkeiten, e. Umsetzungsschritte und Termine, f. Restrisiko, g. Dokumentation.
+<sup>2</sup> Der Massnahmenplan enthält für jede Massnahme folgende Angaben:
 
-### § 8 <a id="art-8"></a>
+- a. Schutzziele und Klassifizierung,
+- b. Inhalt,
+- c. Kosten,
+- d. Verantwortlichkeiten,
+- e. Umsetzungsschritte und Termine,
+- f. Restrisiko,
+- g. Dokumentation.
 
-Sensibilisierung Um die Risiken durch menschlichen Irrtum, Diebstahl, Betrug oder Missbrauch von Informationen und Informatikmittel zu verringern, sensibilisieren die Organe ihre Angestellten, Auftragnehmer und Drittbenutzer für die Informatiksicherheit. Sie stellen dabei sicher, dass diese ihre Verantwortlichkeiten in Bezug auf die Schutzziele verstehen und regelmässig über organisationseigene Regelungen und Verfahren zur Informatiksicherheit informiert werden.
+### § 8 Sensibilisierung <a id="art-8"></a>
 
-## III. Sicherheitsanforderungen
+<sup>1</sup> Um die Risiken durch menschlichen Irrtum, Diebstahl, Betrug oder Missbrauch von Informationen und Informatikmittel zu verringern, sensibilisieren die Organe ihre Angestellten, Auftragnehmer und Drittbenutzer für die Informatiksicherheit. Sie stellen dabei sicher, dass diese ihre Verantwortlichkeiten in Bezug auf die Schutzziele verstehen und regelmässig über organisationseigene Regelungen und Verfahren zur Informatiksicherheit informiert werden.
 
-### § 9 <a id="art-9"></a>
+## 3 Sicherheitsanforderungen
 
-Schutz der Organisationsinfrastruktur und der zugehörigen Informationen Zur Verhinderung von Verlust, Beschädigung und Missbrauch von Informatikmitteln und zur Verhinderung eines Unterbruchs von Geschäftsaktivitäten müssen die Gebäude, Räume und Geräte vor Sicherheitsbedrohungen und umgebungsbedingten Gefahren geschützt werden.
+### § 9 Schutz der Organisationsinfrastruktur und der zugehörigen Informationen <a id="art-9"></a>
+
+<sup>1</sup> Zur Verhinderung von Verlust, Beschädigung und Missbrauch von Informatikmitteln und zur Verhinderung eines Unterbruchs von Geschäftsaktivitäten müssen die Gebäude, Räume und Geräte vor Sicherheitsbedrohungen und umgebungsbedingten Gefahren geschützt werden.
 
 ### § 10 Zugriffsschutz <a id="art-10"></a>
 
@@ -102,7 +133,7 @@ Schutz der Organisationsinfrastruktur und der zugehörigen Informationen Zur Ver
 
 <sup>3</sup> Benutzerpasswörter für die Informatikmittel müssen den Angestellten, Auftragnehmern und Drittbenutzern in einem geregelten und kontrollierbaren Verfahren zugeteilt werden. Die Benutzerinnen und Benutzer müssen dabei auf ihre Verantwortung für die Aufrechterhaltung effektiver Zugangskontrollen, insbesondere in Bezug auf den Gebrauch des Passworts und die Sicherheit der Benutzergeräte, hingewiesen werden.
 
-<sup>4</sup> Privilegierte Zugriffsrechte dürfen nur zurückhaltend vergeben werden. Sie müssen registriert und periodisch überprüft werden. 5
+<sup>4</sup> Privilegierte Zugriffsrechte dürfen nur zurückhaltend vergeben werden. Sie müssen registriert und periodisch überprüft werden.
 
 ### § 11 Beendigung oder Änderung der Anstellung <a id="art-11"></a>
 
@@ -132,9 +163,9 @@ Schutz der Organisationsinfrastruktur und der zugehörigen Informationen Zur Ver
 
 <sup>3</sup> Es müssen Pläne entwickelt und umgesetzt werden, um bei Störungen den Betrieb aufrechtzuerhalten oder wieder herzustellen und um die Verfügbarkeit von Informatikmitteln nach Unterbrechungen oder Ausfällen von kritischen Geschäftsprozessen im erforderlichen Mass und im erforderlichen Zeitraum sicherzustellen.
 
-### § 15 <a id="art-15"></a>
+### § 15 Entsorgung von Datenträgern <a id="art-15"></a>
 
-Entsorgung von Datenträgern Bei der Entsorgung sämtlicher Datenträger ist sicherzustellen, dass vorher alle Informationen entfernt werden und lizenzierte Software irreversibel überschrieben ist. 6
+<sup>1</sup> Bei der Entsorgung sämtlicher Datenträger ist sicherzustellen, dass vorher alle Informationen entfernt werden und lizenzierte Software irreversibel überschrieben ist.
 
 ### § 16 Mobile Datenträger und Informatikmittel sowie Telearbeit <a id="art-16"></a>
 
@@ -144,11 +175,11 @@ Entsorgung von Datenträgern Bei der Entsorgung sämtlicher Datenträger ist sic
 
 <sup>3</sup> Bei Einrichtung und Nutzung eines Telearbeitsplatzes zu Hause muss die infrastrukturelle Sicherheit gewährleistet sein. Zum Schutz der Informationen vor unbefugtem Zugriff ist dabei insbesondere sicherzustellen, dass sichere Geräte und Telekommunikationsverbindung benutzt werden.
 
-### § 17 <a id="art-17"></a>
+### § 17 Schutz vor Schadsoftware <a id="art-17"></a>
 
-Schutz vor Schadsoftware Das Eindringen von Schadsoftware muss erkannt und soweit möglich verhindert werden. Es ist sicherzustellen, dass bei einem Schadensfall die Informationen und die Software wiederhergestellt werden können.
+<sup>1</sup> Das Eindringen von Schadsoftware muss erkannt und soweit möglich verhindert werden. Es ist sicherzustellen, dass bei einem Schadensfall die Informationen und die Software wiederhergestellt werden können.
 
-## IV. Kontrolle
+## 4 Kontrolle
 
 ### § 18 Meldung von Vorkommnissen und Schwachstellen <a id="art-18"></a>
 
@@ -160,9 +191,7 @@ Schutz vor Schadsoftware Das Eindringen von Schadsoftware muss erkannt und sowei
 
 ### § 19 Überprüfung <a id="art-19"></a>
 
-<sup>1</sup> Die Organe überprüfen regelmässig die Schutzziele und die Klassifizierung der Informationen und Informatikmittel sowie die Einhaltung und die Angemessenheit der Sicherheitsmassnahmen. Sie erstatten dem oder der Organisations- und Informatikbeauftragten darüber Bericht und passen den Massnahmenplan wenn nötig an. Die Prüfung ist umgehend vorzunehmen, wenn Aufgaben, Organisation oder eingesetzte Informatikmittel eines Organs ändern. Der oder die Organisations- und Informatikbeauftragte kann die 7
-
-Schutzziele und die Klassifizierung sowie die getroffenen Massnahmen zusätzlich durch eine qualifizierte unabhängige externe Stelle prüfen lassen.
+<sup>1</sup> Die Organe überprüfen regelmässig die Schutzziele und die Klassifizierung der Informationen und Informatikmittel sowie die Einhaltung und die Angemessenheit der Sicherheitsmassnahmen. Sie erstatten dem oder der Organisations- und Informatikbeauftragten darüber Bericht und passen den Massnahmenplan wenn nötig an. Die Prüfung ist umgehend vorzunehmen, wenn Aufgaben, Organisation oder eingesetzte Informatikmittel eines Organs ändern. Der oder die Organisations- und Informatikbeauftragte kann die Schutzziele und die Klassifizierung sowie die getroffenen Massnahmen zusätzlich durch eine qualifizierte unabhängige externe Stelle prüfen lassen.
 
 <sup>2</sup> Sicherheitsmassnahmen und Notfallkonzepte für Informationen und Informatikmittel mit der Klassifizierung geheim oder Verfügbarkeit 7 × 24 Stunden sind regelmässig durch die Organisations- und Informatikbeauftragten oder eine unabhängige externe Stelle zu überprüfen.
 
@@ -170,7 +199,7 @@ Schutzziele und die Klassifizierung sowie die getroffenen Massnahmen zusätzlich
 
 ### § 20 Protokollierung <a id="art-20"></a>
 
-<sup>1</sup> Es werden Protokolle erstellt, welche Benutzeraktivitäten, Systemfehler und sicherheitsrelevante Vorkommnisse festhalten. Dabei sind der Grundsatz der Verhältnismässigkeit, der Stand der Technik und die verfügbaren Mittel zu berücksichtigen. Die Pro-tokolle sind regelmässig von unabhängigen Personen oder maschinell auszuwerten, um sicherheitsrelevante Vorkommnisse zu identifizieren.
+<sup>1</sup> Es werden Protokolle erstellt, welche Benutzeraktivitäten, Systemfehler und sicherheitsrelevante Vorkommnisse festhalten. Dabei sind der Grundsatz der Verhältnismässigkeit, der Stand der Technik und die verfügbaren Mittel zu berücksichtigen. Die Protokolle sind regelmässig von unabhängigen Personen oder maschinell auszuwerten, um sicherheitsrelevante Vorkommnisse zu identifizieren.
 
 <sup>2</sup> Die Auswertung erfolgt anonym. Ist eine personenbezogene Auswertung notwendig, richtet sich diese nach den Vorschriften in der Verordnung über die Benutzung von Informatikmitteln am Arbeitsplatz.
 
@@ -178,24 +207,37 @@ Schutzziele und die Klassifizierung sowie die getroffenen Massnahmen zusätzlich
 
 <sup>4</sup> Die Protokolle sind während zweier Jahre aufzubewahren. Bei personenbezogenen Protokollen beträgt die Aufbewahrungsfrist sechs Monate.
 
-## V. Schlussbestimmungen
+## 4a Überprüfung des Vollzugs
 
-### § 21 <a id="art-21"></a>
+### § 20a <a id="art-20a"></a>
 
-Aufhebung bisherigen Recht Die Verordnung über die Sicherheitsgrundsätze und das Bewilligungsverfahren im Bereich des elektronischen Datenaustausches vom 23. April 1996[^art_21-1] wird aufgehoben.
+<sup>1</sup> Der Regierungsrat und der Präsident oder die Präsidentin des Kantonsgerichtes sind für die Überprüfung des Vollzugs dieser Verordnung zuständig.
+
+## 5 Schlussbestimmungen
+
+### § 21 Aufhebung bisherigen Recht <a id="art-21"></a>
+
+<sup>1</sup> Die Verordnung über die Sicherheitsgrundsätze und das Bewilligungsverfahren im Bereich des elektronischen Datenaustausches vom 23. April 1996[^art_21-1] wird aufgehoben.
 
 [^art_21-1]: G 1996 65 (SRL Nr. 39b)
 
-### § 22[^art_22-1] <a id="art-22"></a>
+### § 22 Übergangsbestimmung <a id="art-22"></a>
 
-Übergangsbestimmung Die Bestimmung der Schutzziele, die Klassifizierung von Informationen und Informatikmitteln und die Erstellung eines Massnahmenplans haben bis 28. Februar 2013 zu erfolgen. 8
+<sup>1</sup> Die Bestimmung der Schutzziele, die Klassifizierung von Informationen und Informatikmitteln und die Erstellung eines Massnahmenplans haben bis 28. Februar 2013 zu erfolgen.
 
-[^art_22-1]: Fassung gemäss Änderung vom 17. Januar 2012, in Kraft seit dem 1. März 2012 (G 2012 3).
+### § 23 Inkrafttreten <a id="art-23"></a>
 
-### § 23 <a id="art-23"></a>
+<sup>1</sup> Die Verordnung tritt am 1. März 2010 in Kraft. Sie ist zu veröffentlichen.
 
-Inkrafttreten Die Verordnung tritt am 1. März 2010 in Kraft. Sie ist zu veröffentlichen.
+G 2010 21
 
-Luzern, 2. Februar 2010
+## Änderungstabelle - nach Beschlussdatum
 
-Im Namen des Regierungsrates Der Präsident: Anton Schwingruber Der Staatsschreiber: Markus Hodel
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 02.02.2010 | 01.03.2010 | Erlass | Erstfassung | G 2010 21 |
+| 17.01.2012 | 01.03.2012 | § 22 | geändert | G 2012 3 |
+| 21.05.2013 | 01.08.2013 | § 2 Abs. 2 | geändert | G 2013 266 |
+| 03.07.2015 | 01.08.2015 | § 1 Abs. 1, b. | geändert | G 2015 209 |
+| 03.07.2015 | 01.08.2015 | Titel 4a | eingefügt | G 2015 209 |
+| 03.07.2015 | 01.08.2015 | § 20a | eingefügt | G 2015 209 |
