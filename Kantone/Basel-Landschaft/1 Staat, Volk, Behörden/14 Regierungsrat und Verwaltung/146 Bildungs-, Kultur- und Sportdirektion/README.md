@@ -20,5 +20,5 @@
 | [146.71](146.71%20Dienstordnung%20des%20Amts%20f%C3%BCr%20Kultur%20%28Do%20AfK%29.md) | Dienstordnung des Amts für Kultur | Do AfK | 2004-01-01 | 2012-07-01 |
 | [146.91](146.91%20Verordnung%20%C3%BCber%20die%20kantonale%20Bibliothekskommission.md) | Verordnung über die kantonale Bibliothekskommission |  | 1991-12-01 | 1991-12-01 |
 | [146.94](146.94%20Dienstordnung%20der%20Fachstelle%20Erwachsenenbildung.md) | Dienstordnung der Fachstelle Erwachsenenbildung |  | 2003-08-01 | 2015-01-01 |
-| [146.95](146.95%20Dienstordnung%20des%20Schulpsychologischen%20Dienstes.md) | Dienstordnung des Schulpsychologischen Dienstes |  | 2003-08-01 | 2003-08-01 |
+| [146.95](146.95%20Dienstordnung%20des%20Schulpsychologischen%20Dienstes.md) | Dienstordnung des Schulpsychologischen Dienstes |  | 2003-08-01 | 2015-08-01 |
 | [146.96](146.96%20Verordnung%20%C3%BCber%20den%20Jugendrat%20Baselland.md) | Verordnung über den Jugendrat Baselland |  | 1998-04-01 | 1998-04-01 |
