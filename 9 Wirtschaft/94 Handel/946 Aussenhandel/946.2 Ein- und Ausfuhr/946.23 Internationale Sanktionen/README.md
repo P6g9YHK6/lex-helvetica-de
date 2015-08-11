@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -26,6 +26,7 @@
 | [946.231.157.5](946.231.157.5%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Myanmar.md) | Verordnung vom 28. Juni 2006 über Massnahmen gegenüber Myanmar |  | 2006-06-29 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [946.231.16](946.231.16%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Liberia.md) | Verordnung vom 19. Januar 2005 über Massnahmen gegenüber Liberia |  | 2005-01-20 | 2015-04-22 ([AS 2015 1145](https://fedlex.data.admin.ch/eli/oc/2015/232)) |
 | [946.231.169.4](946.231.169.4%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Somalia.md) | Verordnung vom 13. Mai 2009 über Massnahmen gegenüber Somalia |  | 2009-05-25 | 2015-01-21 ([AS 2015 377](https://fedlex.data.admin.ch/eli/oc/2015/55)) |
+| [946.231.169.9](946.231.169.9%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20Republik%20S%C3%BCdsudan.md) | Verordnung vom 12. August 2015 über Massnahmen gegenüber der Republik Südsudan |  | 2015-08-12 | 2015-08-12 ([AS 2015 2847](https://fedlex.data.admin.ch/eli/oc/2015/532)) |
 | [946.231.172.7](946.231.172.7%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Syrien.md) | Verordnung vom 8. Juni 2012 über Massnahmen gegenüber Syrien |  | 2012-06-09 | 2015-07-01 ([AS 2015 2227](https://fedlex.data.admin.ch/eli/oc/2015/412)) |
 | [946.231.175.8](946.231.175.8%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%20gewisse%20Personen%20aus%20Tunesien.md) | Verordnung vom 19. Januar 2011 über Massnahmen gegen gewisse Personen aus Tunesien |  | 2011-01-19 | 2014-01-19 ([AS 2013 5503](https://fedlex.data.admin.ch/eli/oc/2013/881)) |
 | [946.231.176.7](946.231.176.7%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%20gewisse%20Personen%20aus%20der%20Ukraine.md) | Verordnung vom 26. Februar 2014 über Massnahmen gegen gewisse Personen aus der Ukraine |  | 2014-02-28 | 2015-07-01 ([AS 2015 2029](https://fedlex.data.admin.ch/eli/oc/2015/374)) |
