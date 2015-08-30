@@ -12,7 +12,7 @@
 | [144.12](144.12%20Dienstordnung%20der%20Bau-%20und%20Umweltschutzdirektion.md) | Dienstordnung der Bau- und Umweltschutzdirektion |  | 2005-01-01 | 2013-07-01 |
 | [144.211](144.211%20Pflichtenheft%20f%C3%BCr%20die%20Aufgaben%20des%20Amtes%20f%C3%BCr%20Orts-%20und%20Regionalplanung%20im%20Rahmen%20der%20Schulplanung.md) | Pflichtenheft für die Aufgaben des Amtes für Orts- und Regionalplanung im Rahmen der Schulplanung |  | 2004-08-01 | 2004-08-01 |
 | [144.221](144.221%20Weisung%20%C3%BCber%20die%20Energiesparmassnahmen%20in%20der%20kantonalen%20Verwaltung.md) | Weisung über die Energiesparmassnahmen in der kantonalen Verwaltung |  | 1978-01-01 | 1978-01-01 |
-| [144.271](144.271%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Sicherheitsinspektorates.md) | Verordnung über die Gebühren des Sicherheitsinspektorates |  | 1997-01-01 | 2009-10-01 |
+| [144.271](144.271%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Sicherheitsinspektorates.md) | Verordnung über die Gebühren des Sicherheitsinspektorates |  | 1997-01-01 | 2015-08-31 ([BL 2015.051](https://bl.clex.ch/api/de/change_documents/file_dictionaries/193/pdf_file)) |
 | [144.28](144.28%20Verordnung%20%C3%BCber%20das%20Parkieren%20auf%20Staatsareal.md) | Verordnung über das Parkieren auf Staatsareal |  | 1996-08-01 | 2012-06-01 |
 | [144.33](144.33%20Verordnung%20%C3%BCber%20die%20Kommission%20zur%20Beurteilung%20von%20Risikoermittlungen.md) | Verordnung über die Kommission zur Beurteilung von Risikoermittlungen |  | 1990-08-01 | 1990-08-01 |
 | [144.6](144.6%20Vereinbarung%20%C3%BCber%20das%20Lufthygieneamt%20beider%20Basel.md) | Vereinbarung über das Lufthygieneamt beider Basel |  | 1985-10-01 | 1985-10-01 |
