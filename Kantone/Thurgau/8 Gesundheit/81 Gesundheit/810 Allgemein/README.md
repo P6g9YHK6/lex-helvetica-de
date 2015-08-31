@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [810.1](810.1%20Gesundheitsgesetz%20%28GG%29.md) | Gesundheitsgesetz | GG | 2006-01-01 | 2015-01-01 |
+| [810.1](810.1%20Gesundheitsgesetz%20%28GG%29.md) | Gesundheitsgesetz | GG | 2006-01-01 | 2015-09-01 |
