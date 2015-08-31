@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -20,6 +20,7 @@
 | [784.102.11](784.102.11%20Verordnung%20des%20Bundesamtes%20f%C3%BCr%20Kommunikation%20%C3%BCber%20Frequenzmanagement%20und%20Funkkonzessionen.md) | Verordnung des Bundesamtes für Kommunikation über Frequenzmanagement und Funkkonzessionen |  | 2007-04-01 | 2015-09-01 ([AS 2015 2771](https://fedlex.data.admin.ch/eli/oc/2015/523)) |
 | [784.104](784.104%20Verordnung%20%C3%BCber%20die%20Adressierungselemente%20im%20Fernmeldebereich%20%28AEFV%29.md) | Verordnung vom 6. Oktober 1997 über die Adressierungselemente im Fernmeldebereich (AEFV) | AEFV | 1998-01-01 | 2015-07-01 ([AS 2014 4173](https://fedlex.data.admin.ch/eli/oc/2014/700)) |
 | [784.104.2](784.104.2%20Verordnung%20%C3%BCber%20Internet-Domains%20%28VID%29.md) | Verordnung vom 5. November 2014 über Internet-Domains (VID) | VID | 2015-01-01 | 2015-01-01 ([AS 2014 4179](https://fedlex.data.admin.ch/eli/oc/2014/701)) |
+| [784.104.253](784.104.253%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Internet-Domain%20%C2%AB.swiss%C2%BB.md) | Verordnung des UVEK vom 11. August 2015 über die Internet-Domain «.swiss» |  | 2015-09-01 | 2015-09-01 ([AS 2015 2797](https://fedlex.data.admin.ch/eli/oc/2015/525)) |
 | [784.106](784.106%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Fernmeldebereich%20%28Fernmeldegeb%C3%BChrenverordnung%2C%20GebV-FMG%29.md) | Verordnung vom 7. Dezember 2007 über die Gebühren im Fernmeldebereich (Fernmeldegebührenverordnung, GebV-FMG) | GebV-FMG | 2008-01-01 | 2013-01-01 ([AS 2012 6583](https://fedlex.data.admin.ch/eli/oc/2012/793)) |
 | [784.106.12](784.106.12%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Verwaltungsgeb%C3%BChrenans%C3%A4tze%E2%80%A6%20%28Fernmeldegeb%C3%BChrenverordnung%20UVEK%29.md) | Verordnung des UVEK vom 7. Dezember 2007 über die Verwaltungsgebührenansätze im Fernmeldebereich (Fernmeldegebührenverordnung UVEK) |  | 2008-01-01 | 2015-01-01 ([AS 2014 4379](https://fedlex.data.admin.ch/eli/oc/2014/720)) |
 | [784.11](784.11%20Bundesgesetz%20%C3%BCber%20die%20Organisation%20der%20Telekommunikationsunternehmung%20des%20Bundes%E2%80%A6.md) | Bundesgesetz vom 30. April 1997 über die Organisation der Telekommunikationsunternehmung des Bundes (Telekommunikationsunternehmungsgesetz, TUG) | TUG | 1998-01-01 | 2001-01-01 ([AS 1997 2480](https://fedlex.data.admin.ch/eli/oc/1997/2480_2480_2480)) |
