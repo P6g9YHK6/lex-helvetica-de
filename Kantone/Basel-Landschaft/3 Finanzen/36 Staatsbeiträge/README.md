@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [362.12](362.12%20Verordnung%20%C3%BCber%20die%20Pr%C3%A4mienverbilligung%E2%80%A6%20%28Pr%C3%A4mienverbilligungsverordnung%2C%20PVV%29.md) | Verordnung über die Prämienverbilligung in der Krankenpflegeversicherung | Prämienverbilligungsverordnung, PVV | 2004-01-01 | 2015-01-01 ([BL 2014.101](https://bl.clex.ch/api/de/change_documents/file_dictionaries/105/pdf_file)) |
 | [362.13](362.13%20Verordnung%20%C3%BCber%20die%20%C3%9Cbernahme%20der%20Verlustscheine%20in%20der%20obligatorischen%20Krankenpflegeversicherung.md) | Verordnung über die Übernahme der Verlustscheine in der obligatorischen Krankenpflegeversicherung |  | 2012-01-01 | 2012-01-01 |
 | [362.14](362.14%20Verordnung%20%C3%BCber%20die%20Finanzierung%20von%20Pflegeleistungen.md) | Verordnung über die Finanzierung von Pflegeleistungen |  | 2011-01-01 | 2014-01-01 |
+| [363](363%20Gesetz%20%C3%BCber%20die%20Nachzahlung%20von%20Pflegebeitr%C3%A4gen%20f%C3%BCr%20das%20Jahr%202011.md) | Gesetz über die Nachzahlung von Pflegebeiträgen für das Jahr 2011 |  | 2015-09-01 | 2015-09-01 ([BL 2015.053](https://bl.clex.ch/api/de/change_documents/file_dictionaries/195/pdf_file)) |
 | [365](365%20Gesetz%20%C3%BCber%20Ausbildungsbeitr%C3%A4ge.md) | Gesetz über Ausbildungsbeiträge |  | 1995-07-01 | 2015-01-01 ([BL 2014.067](https://bl.clex.ch/api/de/change_documents/file_dictionaries/71/pdf_file)) |
 | [365.11](365.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20Ausbildungsbeitr%C3%A4ge.md) | Verordnung zum Gesetz über Ausbildungsbeiträge |  | 1995-07-01 | 2014-08-01 |
 | [365.13](365.13%20Interkantonale%20Vereinbarung%20zur%20Harmonisierung%20von%20Ausbildungsbeitr%C3%A4gen%20%28Stipendien-Konkordat%29.md) | Interkantonale Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen | Stipendien-Konkordat | 2013-03-01 | 2013-03-01 |
