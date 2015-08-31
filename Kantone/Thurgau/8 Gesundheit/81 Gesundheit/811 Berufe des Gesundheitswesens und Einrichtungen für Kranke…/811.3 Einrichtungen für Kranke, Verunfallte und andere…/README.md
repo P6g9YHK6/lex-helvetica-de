@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [811.314](811.314%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20Rechtsstellung%20der%20Patienten%20und%20Patientinnen.md) | Verordnung des Regierungsrates über die Rechtsstellung der Patienten und Patientinnen |  | 2002-01-01 | 2013-01-01 |
+| [811.314](811.314%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20Rechtsstellung%20der%20Patienten%20und%20Patientinnen.md) | Verordnung des Regierungsrates über die Rechtsstellung der Patienten und Patientinnen |  | 2002-01-01 | 2015-09-01 |
 | [811.32](811.32%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20hochspezialisierte%20Medizin%20%28IVHSM%29.md) | Interkantonale Vereinbarung über die hochspezialisierte Medizin | IVHSM | 2009-01-01 | 2009-01-01 |
