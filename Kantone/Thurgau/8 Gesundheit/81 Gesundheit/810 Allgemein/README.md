@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [810.1](810.1%20Gesetz%20%C3%BCber%20das%20Gesundheitswesen%20%28Gesundheitsgesetz%29.md) | Gesetz über das Gesundheitswesen | Gesundheitsgesetz | 2006-01-01 | 2015-01-01 |
+| [810.1](810.1%20Gesetz%20%C3%BCber%20das%20Gesundheitswesen%20%28Gesundheitsgesetz%2C%20GG%29.md) | Gesetz über das Gesundheitswesen | Gesundheitsgesetz, GG | 2006-01-01 | 2015-09-01 |
