@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [432.12.1](432.12.1%20Gesetz%20%C3%BCber%20die%20Fachhochschule%20Westschweiz--Freiburg%20%28HES-SO--FRG%29.md) | Gesetz über die Fachhochschule Westschweiz//Freiburg | HES-SO//FRG | 2015-01-01 | 2015-01-01 ([FR 2014_049](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3989/pdf_file)) |
+| [432.12.11](432.12.11%20Reglement%20%C3%BCber%20die%20Organisation%20der%20Fachhochschule%20Westschweiz--Freiburg.md) | Reglement über die Organisation der Fachhochschule Westschweiz//Freiburg |  | 2015-09-01 | 2015-09-01 ([FR 2015_127](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4399/pdf_file)) |
 | [432.12.121](432.12.121%20Personalreglement%20der%20Fachhochschule%20Westschweiz--Freiburg.md) | Personalreglement der Fachhochschule Westschweiz//Freiburg |  | 2015-09-01 | 2015-09-01 |
 | [432.12.52](432.12.52%20Verordnung%20%C3%BCber%20die%20Einschreibe-%20und%20Studiengeb%C3%BChren%20und%20weitere%20Beitr%C3%A4ge%20zulasten%E2%80%A6.md) | Verordnung über die Einschreibe- und Studiengebühren und weitere Beiträge zulasten der immatrikulierten Studierenden der Hochschule für Technik und Architektur Freiburg |  | 2010-09-01 | 2010-09-01 |
 | [432.12.54](432.12.54%20Reglement%20%C3%BCber%20Zulassungsbedingungen%2C%20Promotion%20und%20Pr%C3%BCfungen%20an%20der%20Hochschule%20f%C3%BCr%20Wirtschaft%E2%80%A6.md) | Reglement über Zulassungsbedingungen, Promotion und Prüfungen an der Hochschule für Wirtschaft Freiburg |  | 2003-01-01 | 2003-01-01 |
