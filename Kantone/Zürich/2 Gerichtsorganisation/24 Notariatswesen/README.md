@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [242](242%20Notariatsgesetz%20%28NotG%29.md) | Notariatsgesetz | NotG | 1999-07-01 | 2011-01-01 |
+| [242](242%20Notariatsgesetz%20%28NotG%29.md) | Notariatsgesetz | NotG | 1999-07-01 | 2015-09-01 |
 | [242.1](242.1%20Verordnung%20%C3%BCber%20den%20Erwerb%20des%20Wahlf%C3%A4higkeitszeugnisses%20f%C3%BCr%20Notarinnen%20und%20Notare%20%28NotPV%29.md) | Verordnung über den Erwerb des Wahlfähigkeitszeugnisses für Notarinnen und Notare | NotPV | 2004-01-01 | 2014-01-01 |
 | [242.15](242.15%20Verordnung%20%C3%BCber%20die%20Voraussetzungen%20der%20Erteilung%20der%20erweiterten%20Befugnisse%E2%80%A6%20%28Weiterbildungsverordnung%29.md) | Verordnung über die Voraussetzungen der Erteilung der erweiterten Befugnisse an Beamte und Angestellte der Notariate sowie die Durchführung der Fachprüfungen | Weiterbildungsverordnung | 1992-01-01 | 1992-01-01 |
 | [242.2](242.2%20Verordnung%20des%20Obergerichtes%20%C3%BCber%20die%20Gesch%C3%A4ftsf%C3%BChrung%20der%20Notariate%20%28Notariatsverordnung%29.md) | Verordnung des Obergerichtes über die Geschäftsführung der Notariate | Notariatsverordnung | 1992-06-24 | 2013-04-01 |
