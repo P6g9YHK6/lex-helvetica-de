@@ -4,7 +4,7 @@ nr: "242"
 title: "Notariatsgesetz"
 short: "NotG"
 link: "https://www.lexfind.ch/fe/de/tol/22438"
-version_date: "2011-01-01"
+version_date: "2015-09-01"
 type: "Gesetz"
 in_force_since: "1999-07-01"
 source_format: "pdf"
@@ -381,13 +381,14 @@ Die Notariatsverwaltung obliegt dem Obergericht.
 
 <sup>1</sup> Dem Obergericht ist das Notariatsinspektorat angegliedert.
 
-<sup>2</sup> Das Notariatsinspektorat übt die unmittelbare Aufsicht über die Amtsführung der Notariate aus, insbesondere durch regelmässige Besuche, und kontrolliert das Rechnungswesen.
+<sup>2</sup> Das Notariatsinspektorat übt die unmittelbare Aufsicht über die Amtsführung der Notariate aus, insbesondere durch regelmässige Besuche.[^art_35-1]
 
 <sup>3</sup> Das Obergericht kann dem Notariatsinspektorat weitere Aufgaben übertragen.
 
-<sup>4</sup> Das Obergericht stellt die Notariatsinspektoren und ihre Adjunkte an.[^art_35-1] § 21 ist auch auf sie anwendbar.
+<sup>4</sup> Das Obergericht stellt die Notariatsinspektoren und ihre Adjunkte an.[^art_35-2] § 21 ist auch auf sie anwendbar.
 
-[^art_35-1]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
+[^art_35-1]: Fassung gemäss G vom 2. Februar 2015 (OS 70, 247; ABl 2014-07-25). In Kraft seit 1. September 2015.
+[^art_35-2]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
 
 ## VI. Schlussbestimmungen
 
