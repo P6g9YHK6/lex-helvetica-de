@@ -1,0 +1,183 @@
+---
+sr: "124"
+title: "Verordnung vom 24. Juni 2015 über den Einsatz von privaten Sicherheitsunternehmen für Schutzaufgaben durch Bundesbehörden (Verordnung über den Einsatz von Sicherheitsunternehmen, VES)"
+short: "VES"
+eli: "https://fedlex.data.admin.ch/eli/cc/2015/435"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2015/435/20150901/de"
+version_date: "2015-09-01"
+type: "Verordnung des Bundesrates"
+adopted: "2015-06-24"
+in_force_since: "2015-09-01"
+source_format: "doc"
+---
+
+# Verordnung über den Einsatz von privaten Sicherheitsunternehmen für Schutzaufgaben durch Bundesbehörden
+
+(Verordnung über den Einsatz von Sicherheitsunternehmen, VES)
+
+vom 24. Juni 2015 (Stand am 1. September 2015)
+
+Der Schweizerische Bundesrat,
+
+gestützt auf Artikel 182 Absatz 2 der Bundesverfassung[^preamble-1],
+
+verordnet:
+
+[^preamble-1]: SR 101
+
+## 1. Abschnitt: Allgemeine Bestimmungen
+
+### Art. 1 Geltungsbereich <a id="art-1"></a>
+
+<sup>1</sup> Diese Verordnung gilt für Bundesbehörden, die ein privates Sicherheitsunternehmen (Unternehmen) zur Wahrnehmung von Schutzaufgaben in der Schweiz oder im Ausland einsetzen (einsetzende Behörden).
+
+<sup>2</sup> Die Bestimmungen des Bundesgesetzes vom 27. September 2013[^art_1geltungsbereich-1] über die im Ausland erbrachten privaten Sicherheitsdienstleistungen bleiben vorbehalten, wenn die einsetzende Behörde ein Unternehmen zur Wahrnehmung von Schutzaufgaben in einem komplexen Umfeld nach Artikel 1 Absatz 1 der Verordnung vom 24. Juni 2015[^art_1geltungsbereich-2] über die im Ausland erbrachten privaten Sicherheitsdienstleistungen beizieht.
+
+[^art_1geltungsbereich-1]: SR 935.41
+[^art_1geltungsbereich-2]: SR 935.411
+
+### Art. 2 Gesetzliche Grundlage <a id="art-2"></a>
+
+Die einsetzende Behörde darf die Wahrnehmung einer Schutzaufgabe nur dann einem Unternehmen übertragen, wenn dafür eine gesetzliche Grundlage besteht.
+
+### Art. 3 Konsultation <a id="art-3"></a>
+
+<sup>1</sup> Die einsetzende Behörde, die ein Unternehmen zur Wahrnehmung von Schutzaufgaben in der Schweiz einsetzt, konsultiert die Sicherheitsbeauftragte oder den Sicherheitsbeauftragten ihres Departements.
+
+<sup>2</sup> Die einsetzende Behörde, die ein Unternehmen zur Wahrnehmung von Schutzaufgaben im Ausland einsetzt, konsultiert das Eidgenössische Departement für auswärtige Angelegenheiten (EDA) und das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport.
+
+## 2. Abschnitt: Anforderungen
+
+### Art. 4 Anforderungen an das Unternehmen <a id="art-4"></a>
+
+<sup>1</sup> Bevor die einsetzende Behörde ein Unternehmen einsetzt, vergewissert sie sich, dass dieses folgende Voraussetzungen erfüllt:
+
+- a. Es bietet die notwendigen Garantien hinsichtlich Rekrutierung, Ausbildung und Kontrolle seines Personals.
+- b. Sein guter Ruf und sein einwandfreies Geschäftsgebaren sind nachgewiesen insbesondere durch:
+  - 1. die Anwendung eines Verhaltenskodex;
+  - 2. seine Felderfahrung;
+  - 3. Referenzen; oder
+  - 4. seine Mitgliedschaft in einem Berufsverband.
+- c. Es ist zahlungsfähig.
+- d. Es verfügt über ein angemessenes internes Kontrollsystem, das sicherstellt, dass sein Personal die Verhaltensstandards einhält und dass bei einem Fehlverhalten Disziplinarmassnahmen ergriffen werden.
+- e. Das anwendbare Recht gestattet ihm die Ausübung einer Tätigkeit im privaten Sicherheitsbereich.
+- f. Es hat eine Haftpflichtversicherung mit einer dem Risiko entsprechenden Deckungssumme abgeschlossen.
+
+<sup>2</sup> Die einsetzende Behörde kann ausnahmsweise ein Unternehmen zur Wahrnehmung einer Schutzaufgabe im Ausland einsetzen, das keine Haftpflichtversicherung abgeschlossen hat, wenn:
+
+- a. ein Versicherungsabschluss für das Unternehmen mit unverhältnismässigen Kosten verbunden wäre; und
+- b. das Risiko einer Haftung sowie die Höhe allfälliger Schadenersatzleistungen des Bundes als gering einzustufen sind.
+
+<sup>3</sup> Absatz 1 findet keine Anwendung, wenn die Überwachung oder Bewachung militärischer Anlagen durch Personen wahrgenommen wird, die nach Artikel 6 Absatz 2 Buchstabe b der Anlageschutzverordnung vom 2. Mai 1990[^art_4anforderungen-1] vertraglich damit betraut sind.
+
+[^art_4anforderungen-1]: SR 510.518.1
+
+### Art. 5 Ausbildung des Personals <a id="art-5"></a>
+
+<sup>1</sup> Die einsetzende Behörde vergewissert sich, dass das Personal eine angemessene Ausbildung erhalten hat, die der Schutzaufgabe, die es zu erfüllen hat, entspricht und insbesondere folgende Aspekte einschliesst:
+
+- a. Grundrechte, Persönlichkeitsschutz und Verfahrensrecht;
+- b. Einsatz von körperlicher Gewalt und von Waffen für das Handeln in Notwehr oder in Notstandssituationen;
+- c. Umgang mit Widerstand leistenden oder gewaltbereiten Personen;
+- d. Leistung erster Hilfe;
+- e. Beurteilung gesundheitlicher Risiken einer Gewaltanwendung;
+- f. Korruptionsbekämpfung.
+
+<sup>2</sup> Wenn die Schutzaufgabe im Ausland erfüllt wird, vergewissert sich die einsetzende Behörde überdies, dass das Personal eine dem anwendbaren Völker- und Landesrecht entsprechende, angemessene Ausbildung erhalten hat.
+
+<sup>3</sup> Die einsetzende Behörde kann ausnahmsweise ein Unternehmen zur Wahrnehmung einer Schutzaufgabe im Ausland einsetzen, das den Anforderungen nach den Absätzen 1 und 2 nicht vollständig genügt, sofern am Ort der Leistungserbringung kein anderes Unternehmen diese Anforderungen erfüllt und die Schutzaufgabe nicht anders erfüllt werden kann.
+
+<sup>4</sup> Ein Vertrag nach Absatz 3 kann höchstens für sechs Monate abgeschlossen werden. Die einsetzende Behörde trifft Massnahmen, um sicherzustellen, dass das Unternehmen die Voraussetzungen nach den Absätzen 1 und 2 möglichst rasch erfüllt. Sie hält diese Massnahmen im Vertrag fest.
+
+### Art. 6 Identifizierbarkeit <a id="art-6"></a>
+
+Die einsetzende Behörde stellt sicher, dass das Personal bei der Ausübung seiner Funktion identifizierbar ist.
+
+### Art. 7 Ausrüstung des Personals in der Schweiz <a id="art-7"></a>
+
+<sup>1</sup> Die einsetzende Behörde legt vertraglich fest, ob das Personal im Hinblick auf Notwehr- oder Notstandssituationen bewaffnet sein muss.
+
+<sup>2</sup> Sie stellt sicher, dass das Personal über die erforderlichen Bewilligungen verfügt.
+
+<sup>3</sup> Die einschlägigen Bestimmungen zur Notwehr und zum Notstand bleiben vorbehalten.
+
+### Art. 8 Ausrüstung des Personals im Ausland <a id="art-8"></a>
+
+<sup>1</sup> Das Personal tritt grundsätzlich unbewaffnet auf.
+
+<sup>2</sup> Erfordert es die Lage im Ausland ausnahmsweise, dass das Personal Waffen trägt, um in Notwehr- oder Notstandssituationen handeln zu können, so hält die einsetzende Behörde dies vertraglich fest.
+
+<sup>3</sup> Die einsetzende Behörde stellt sicher, dass das Personal über die nach dem einschlägigen Recht erforderlichen Bewilligungen verfügt.
+
+<sup>4</sup> Die Waffengesetzgebung, die am Ort gilt, an dem die Schutzaufgabe erbracht werden soll, bleibt vorbehalten.
+
+### Art. 9 Polizeilicher Zwang und polizeiliche Massnahmen in der Schweiz <a id="art-9"></a>
+
+<sup>1</sup> Die einsetzende Behörde kann im Vertrag vorsehen, dass das Personal zur Wahrnehmung der Schutzaufgabe polizeilichen Zwang oder polizeiliche Massnahmen im Sinne des Zwangsanwendungsgesetzes vom 20. März 2008[^art_9polizeilicher-1] (ZAG) anwenden kann, wenn dafür eine gesetzliche Grundlage besteht.
+
+<sup>2</sup> Sie stellt sicher, dass das Personal die entsprechende Ausbildung erhalten hat.
+
+<sup>3</sup> Die Anwendung polizeilichen Zwangs und polizeilicher Massnahmen richtet sich nach den Bestimmungen des ZAG.
+
+[^art_9polizeilicher-1]: SR 364
+
+### Art. 10 Polizeilicher Zwang und polizeiliche Massnahmen im Ausland <a id="art-10"></a>
+
+<sup>1</sup> Kann die Schutzaufgabe nur erfüllt werden, indem polizeilicher Zwang oder polizeiliche Massnahmen im Sinne des ZAG[^art_10polizeilicher-1] angewendet werden, so kann der Bundesrat dies auch ausserhalb von Notwehr- oder Notstandssituationen gestatten, wenn dafür eine gesetzliche Grundlage besteht.
+
+<sup>2</sup> Der Bundesrat stellt sicher, dass das Personal die entsprechende Ausbildung erhalten hat.
+
+<sup>3</sup> Das am Einsatzort geltende Recht bleibt vorbehalten.
+
+[^art_10polizeilicher-1]: SR 364
+
+### Art. 11 Inhalt des Vertrags <a id="art-11"></a>
+
+<sup>1</sup> Der Vertrag mit dem Unternehmen verpflichtet dieses insbesondere zur:
+
+- a. Erteilung von Auskünften über den Stand der Vertragserfüllung auf Ersuchen der einsetzenden Behörde;
+- b. Offenlegung der Identität des eingesetzten Personals gegenüber der einsetzenden Behörde;
+- c. Erstellung eines Tätigkeitsberichts zuhanden der einsetzenden Behörde;
+- d. sofortigen Auswechslung von Personal, das nicht über die erforderlichen Kenntnisse verfügt oder die Erfüllung des Vertrags beeinträchtigt;
+- e. sofortigen Meldung an die einsetzende Behörde bei Umständen, welche die Erfüllung des Vertrags beeinträchtigen könnten;
+- f. sofortigen Meldung an die einsetzende Behörde von Vorfällen, bei denen das Personal polizeilichen Zwang oder polizeiliche Massnahmen angewendet oder in einer Notwehr- oder Notstandssituation gehandelt hat;
+- g. sofortigen Meldung an die einsetzende Behörde, dass die Anforderungen an das Unternehmen oder an die Ausbildung nicht mehr erfüllt sind;
+- h. vorgängigen Einholung der schriftlichen Zustimmung der einsetzenden Behörde bei vertraglicher Weitervergabe von Schutzaufgaben.
+
+<sup>2</sup> Er enthält zudem:
+
+- a. die Angaben nach den Artikeln 7–10 dieser Verordnung;
+- b. eine Konventionalstrafe für den Fall seiner Nichterfüllung.
+
+### Art. 12 Mustervertrag <a id="art-12"></a>
+
+<sup>1</sup> Das Eidgenössische Justiz- und Polizeidepartement erstellt einen Mustervertrag für die in der Schweiz zur Ausführung gelangenden Verträge. Der Mustervertrag ist online zugänglich.
+
+<sup>2</sup> Das EDA erstellt einen Mustervertrag nach Artikel 15 der Verordnung vom 24. Juni 2015[^art_12mustervertrag-1] über die im Ausland erbrachten privaten Sicherheitsdienstleistungen für die im Ausland zur Ausführung gelangenden Verträge.
+
+[^art_12mustervertrag-1]: SR 935.411
+
+### Art. 13 Mitteilung <a id="art-13"></a>
+
+<sup>1</sup> Die einsetzende Behörde übermittelt der oder dem Sicherheitsbeauftragten ihres Departements eine Kopie des mit dem Unternehmen abgeschlossenen Vertrags und informiert sie oder ihn über allfällige im Zusammenhang mit der Vertragserfüllung im Ausland entstandene Probleme.
+
+<sup>2</sup> Sie übermittelt dem EDA und der oder dem Sicherheitsbeauftragten ihres Departements eine Kopie des mit dem Unternehmen abgeschlossenen Vertrags und informiert diese über allfällige im Zusammenhang mit der Vertragserfüllung im Ausland entstandene Probleme.
+
+## 3. Abschnitt: Schlussbestimmungen
+
+### Art. 14 Aufhebung und Änderung anderer Erlasse <a id="art-14"></a>
+
+<sup>1</sup> Die Verordnung vom 31. Oktober 2007[^art_14aufhebung-1] über den Einsatz privater Sicherheitsfirmen wird aufgehoben.
+
+<sup>2</sup> …[^art_14aufhebung-2]
+
+[^art_14aufhebung-1]: [AS 2007 5225]
+[^art_14aufhebung-2]: Die Änderung kann unter AS 2015 2333 konsultiert werden.
+
+### Art. 15 Übergangsbestimmung <a id="art-15"></a>
+
+Die einsetzende Behörde passt laufende Verträge, welche die Anforderungen dieser Verordnung nicht erfüllen, bis zum 1. September 2018 an.
+
+### Art. 16 Inkrafttreten <a id="art-16"></a>
+
+Diese Verordnung tritt am 1. September 2015 in Kraft.
