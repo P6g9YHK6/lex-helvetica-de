@@ -58,4 +58,4 @@
 | [451.351](451.351%20Entscheid%20betreffend%20den%20Schutz%20der%20Ersatzbiotope%20Cleuson-Dixence%20auf%20Territorium%20der%20Gemeinden%E2%80%A6.md) | Entscheid betreffend den Schutz der Ersatzbiotope Cleuson-Dixence auf Territorium der Gemeinden Hérémence und Nendaz, zweite Serie |  | 2014-04-11 | 2014-04-11 |
 | [452.100](452.100%20Entscheid%20womit%20der%20Fang%20von%20Schmetterlingen%20im%20Laggintal%20verboten%20wird.md) | Entscheid womit der Fang von Schmetterlingen im Laggintal verboten wird |  | 1985-07-03 | 1985-07-03 |
 | [452.102](452.102%20Verordnung%20betreffend%20das%20Sammeln%20von%20Schnecken.md) | Verordnung betreffend das Sammeln von Schnecken |  | 1985-04-10 | 1985-04-10 |
-| [455.1](455.1%20Ausf%C3%BChrungsgesetz%20zum%20eidgen%C3%B6ssischen%20Tierschutzgesetz%20%28AGTSchG%29.md) | Ausführungsgesetz zum eidgenössischen Tierschutzgesetz | AGTSchG | 2004-01-01 | 2012-01-01 |
+| [455.1](455.1%20Ausf%C3%BChrungsgesetz%20zum%20eidgen%C3%B6ssischen%20Tierschutzgesetz%20%28AGTSchG%29.md) | Ausführungsgesetz zum eidgenössischen Tierschutzgesetz | AGTSchG | 2004-01-01 | 2015-09-01 |
