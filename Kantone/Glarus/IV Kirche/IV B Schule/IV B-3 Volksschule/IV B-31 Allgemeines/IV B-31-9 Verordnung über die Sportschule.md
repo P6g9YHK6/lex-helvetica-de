@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV B/31/9"
 title: "Verordnung über die Sportschule"
 link: "https://www.lexfind.ch/fe/de/tol/7533"
-version_date: "2012-01-01"
+version_date: "2015-10-01"
 type: "Verordnung"
 in_force_since: "2008-08-01"
 source_format: "pdf"
@@ -13,21 +13,21 @@ source_format: "pdf"
 
 ## Verordnung über die Sportschule
 
-Vom 22. Januar 2008 (Stand 1. Januar 2012)
+Vom 22. Januar 2008 (Stand 1. Oktober 2015)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 22a Absatz 4 des Gesetzes über Schule und Bildung (Bildungsgesetz)[^verordnung_über_die_sportschule-1],
+gestützt auf Artikel 22a Absatz 4 des Gesetzes über Schule und Bildung (Bildungsgesetz)[^verordnung_über_die_sportschule-1],
 
 verordnet:
 
-[^verordnung_über_die_sportschule-1]: GS IV B/1/3 SBE X/7 437
+[^verordnung_über_die_sportschule-1]: GS IV B/1/3 SBE X/7 437
 
 ### 1. Allgemeine Bestimmungen
 
 #### Art. 1 Gegenstand <a id="art-1"></a>
 
-<sup>1</sup> Diese Verordnung regelt die Organisation, den Betrieb und die Finanzierung der Sportschule gemäss Artikel 22a des Bildungsgesetzes.
+<sup>1</sup> Diese Verordnung regelt die Organisation, den Betrieb und die Finanzierung der Sportschule gemäss Artikel 22a des Bildungsgesetzes.
 
 #### Art. 2 Verweisung auf übergeordnetes Recht <a id="art-2"></a>
 
@@ -35,7 +35,7 @@ verordnet:
 
 #### Art. 3 Standort <a id="art-3"></a>
 
-<sup>1</sup> Der Standort der Sportschule ist in Netstal.
+<sup>1</sup> Der Standort der Sportschule ist in Glarus. *
 
 ### 2. Organisation
 
@@ -87,7 +87,7 @@ b. legt das Leitbild der Schule fest, c. erlässt eine ergänzende Schulordnung 
 
 <sup>1</sup> Die Sportschule finanziert sich über einen Grundbeitrag des Kantons, Gemeindebeiträge, Beiträge der Erziehungsberechtigten und über Zuwendungen Dritter.
 
-<sup>2</sup> Der Gemeindebeitrag beträgt pro Jahr für jeden Glarner Schüler und jede Glarner Schülerin 12 000 Franken, bei stipendienrechtlichem Wohnsitz ausserhalb des Kantons beträgt der Beitrag 15 000 Franken. Der Beitrag der Erziehungsberechtigten beträgt 2000 Franken pro Jahr. *
+<sup>2</sup> Der Gemeindebeitrag beträgt pro Jahr für jeden Glarner Schüler und jede Glarner Schülerin 12 000 Franken, bei stipendienrechtlichem Wohnsitz ausserhalb des Kantons beträgt der Beitrag 15 000 Franken. Der Beitrag der Erziehungsberechtigten beträgt 2000 Franken pro Jahr. *
 
 <sup>3</sup> Der Grundbeitrag des Kantons wird jährlich im Rahmen des Budgets so bemessen, dass zusammen mit den Beiträgen der Gemeinden und der Erziehungsberechtigten die voraussichtlichen Kosten des schulischen Teils abgedeckt werden können.
 
@@ -95,21 +95,21 @@ b. legt das Leitbild der Schule fest, c. erlässt eine ergänzende Schulordnung 
 
 #### Art. 11 Rechnungsführung * <a id="art-11"></a>
 
-<sup>1</sup> Für die Schule wird eine eigene Rechnung geführt. *
+<sup>1</sup> Für die Schule wird eine eigene Rechnung geführt. *
 
-<sup>2</sup> Die Rechnung wird jährlich durch die Finanzkontrolle revidiert, welche jeweils zuhanden des Departements einen Revisionsbericht erstellt. *
+<sup>2</sup> Die Rechnung wird jährlich durch die Finanzkontrolle revidiert, welche jeweils zuhanden des Departements einen Revisionsbericht erstellt. *
 
 ### 5. Inkrafttreten
 
 #### Art. 12 <a id="art-12"></a>
 
-<sup>1</sup> Diese Verordnung tritt am 1. August 2008 in Kraft.
+<sup>1</sup> Diese Verordnung tritt am 1. August 2008 in Kraft.
 
 #### Art. 13 * <a id="art-13"></a>
 
 Übergangsbestimmung
 
-<sup>1</sup> Die Anpassung der Beiträge gemäss Artikel 10 Absatz 2 erfolgt für Glarner Lernende auf den 1. Januar 2012, für ausserkantonale auf den Zeitpunkt der Änderung der sie betreffenden interkantonalen Vereinbarung.
+<sup>1</sup> Die Anpassung der Beiträge gemäss Artikel 10 Absatz 2 erfolgt für Glarner Lernende auf den 1. Januar 2012, für ausserkantonale auf den Zeitpunkt der Änderung der sie betreffenden interkantonalen Vereinbarung.
 
 ## IV B/31/9
 
@@ -122,6 +122,7 @@ b. legt das Leitbild der Schule fest, c. erlässt eine ergänzende Schulordnung 
 | 22.11.2011 | 01.01.2012 | Art. 11 Abs. 1 | geändert | SBE XII/3 209 |
 | 22.11.2011 | 01.01.2012 | Art. 11 Abs. 2 | geändert | SBE XII/3 209 |
 | 22.11.2011 | 01.01.2012 | Art. 13 | eingefügt | SBE XII/3 209 |
+| 17.03.2015 | 01.10.2015 | Art. 3 Abs. 1 | geändert | SBE 2015 06 |
 
 ## IV B/31/9
 
@@ -129,6 +130,7 @@ b. legt das Leitbild der Schule fest, c. erlässt eine ergänzende Schulordnung 
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
+| Art. 3 Abs. 1 | 17.03.2015 | 01.10.2015 | geändert | SBE 2015 06 |
 | Art. 10 Abs. 2 | 22.11.2011 | 01.01.2012 | geändert | SBE XII/3 209 |
 
 ### Art. 11 <sup>22.11.2011</sup> <sup>01.01.2012</sup> <sup>Sachüberschrift geänd.</sup> <sup>SBE XII/3 209</sup> <a id="art-11-2"></a>
