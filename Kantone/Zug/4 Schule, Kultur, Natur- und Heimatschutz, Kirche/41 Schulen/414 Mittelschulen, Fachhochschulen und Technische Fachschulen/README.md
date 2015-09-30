@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 47](https://img.shields.io/badge/Erlasse-47-A3261F)
+![Erlasse: 48](https://img.shields.io/badge/Erlasse-48-A3261F)
 
 ## Erlasse
 
@@ -55,3 +55,4 @@
 | [414.362-A1](414.362-A1%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Hochschule%E2%80%A6.md) | Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik, Zürich |  | 2001-08-11 | 2001-08-11 ([ZG 27/38](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1030/pdf_file)) |
 | [414.374-A1](414.374-A1%20Personalverordnung%20f%C3%BCr%20die%20P%C3%A4dagogische%20Hochschule%20Zentralschweiz%20%28Anhang%2C%20PHZ-Personalverordnung%29.md) | Personalverordnung für die Pädagogische Hochschule Zentralschweiz (Anhang) | PHZ-Personalverordnung | 2004-08-01 | 2004-08-01 |
 | [414.50-A1](414.50-A1%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20schweizerischen%20Hochschulbereich%20%28Anhang%2C%20Hochschulkonkordat%29.md) | Interkantonale Vereinbarung über den schweizerischen Hochschulbereich (Anhang) | Hochschulkonkordat | 2015-01-01 | 2015-01-01 ([ZG 2015/052](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2397/pdf_file)) |
+| [414.50-A2](414.50-A2%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28Hochschulkonkordat%29.md) | Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über den schweizerischen Hochschulbereich | Hochschulkonkordat | 2015-10-01 | 2015-10-01 ([ZG 2015/052](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2397/pdf_file)) |
