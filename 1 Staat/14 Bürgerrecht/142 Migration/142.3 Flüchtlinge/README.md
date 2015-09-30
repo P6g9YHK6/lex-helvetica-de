@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [142.31](142.31%20Asylgesetz%20%28AsylG%29.md) | Asylgesetz vom 26. Juni 1998 (AsylG) | AsylG | 1999-10-01 | 2015-09-29 ([AS 2012 5359](https://fedlex.data.admin.ch/eli/oc/2012/612)) |
+| [142.31](142.31%20Asylgesetz%20%28AsylG%29.md) | Asylgesetz vom 26. Juni 1998 (AsylG) | AsylG | 1999-10-01 | 2015-10-01 ([AS 2015 3023](https://fedlex.data.admin.ch/eli/oc/2015/570)) |
 | [142.311](142.311%20Asylverordnung%201%20%C3%BCber%20Verfahrensfragen%20%28Asylverordnung%201%2C%20AsylV%201%29.md) | Asylverordnung 1 vom 11. August 1999 über Verfahrensfragen (Asylverordnung 1, AsylV 1) | AsylV 1 | 1999-10-01 | 2015-09-29 ([AS 2013 3065](https://fedlex.data.admin.ch/eli/oc/2013/595)) |
 | [142.311.23](142.311.23%20Verordnung%20des%20EJPD%20%C3%BCber%20den%20Betrieb%20von%20Unterk%C3%BCnften%20des%20Bundes%20im%20Asylbereich.md) | Verordnung des EJPD vom 24. November 2007 über den Betrieb von Unterkünften des Bundes im Asylbereich |  | 2008-01-01 | 2015-09-29 ([AS 2013 3071](https://fedlex.data.admin.ch/eli/oc/2013/596)) |
 | [142.312](142.312%20Asylverordnung%202%20%C3%BCber%20Finanzierungsfragen%20%28Asylverordnung%202%2C%20AsylV%202%29.md) | Asylverordnung 2 vom 11. August 1999 über Finanzierungsfragen (Asylverordnung 2, AsylV 2) | AsylV 2 | 1999-10-01 | 2015-09-29 ([AS 2013 3065](https://fedlex.data.admin.ch/eli/oc/2013/595)) |
