@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [721.115](721.115%20Verordnung%20%C3%BCber%20die%20F%C3%BChrung%20des%20informatisierten%20Grundbuchs%20%28i-GBV%29.md) | Verordnung über die Führung des informatisierten Grundbuchs | i-GBV | 2009-07-01 | 2015-01-01 ([AG 2015/4-01](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/885/pdf_file)) |
+| [721.115](721.115%20Kantonale%20Grundbuchverordnung%20%28KGBV%29.md) | Kantonale Grundbuchverordnung | KGBV | 2009-07-01 | 2015-10-01 ([AG 2017/9-15](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1127/pdf_file)) |
