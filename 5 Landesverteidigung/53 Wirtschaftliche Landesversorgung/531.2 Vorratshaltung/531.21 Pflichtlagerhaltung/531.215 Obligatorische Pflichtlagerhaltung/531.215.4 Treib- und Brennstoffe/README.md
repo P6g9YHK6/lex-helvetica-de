@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [531.215.41](531.215.41%20Verordnung%20%C3%BCber%20die%20Pflichtlagerhaltung%20von%20fl%C3%BCssigen%20Treib-%20und%20Brennstoffen.md) | Verordnung vom 6. Juli 1983 über die Pflichtlagerhaltung von flüssigen Treib- und Brennstoffen |  | 1983-09-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
-| [531.215.42](531.215.42%20Verordnung%20%C3%BCber%20die%20Pflichtlagerhaltung%20von%20Erdgas%20%28Erdgaspflichtlagerverordnung%29.md) | Verordnung vom 9. Mai 2003 über die Pflichtlagerhaltung von Erdgas (Erdgaspflichtlagerverordnung) |  | 2003-07-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
+| [531.215.42](531.215.42%20Verordnung%20%C3%BCber%20die%20Pflichtlagerhaltung%20von%20Erdgas%20%28Erdgaspflichtlagerverordnung%29.md) | Verordnung vom 20. Mai 2015 über die Pflichtlagerhaltung von Erdgas (Erdgaspflichtlagerverordnung) |  | 2015-10-01 | 2015-10-01 ([AS 2015 1635](https://fedlex.data.admin.ch/eli/oc/2015/324)) |
