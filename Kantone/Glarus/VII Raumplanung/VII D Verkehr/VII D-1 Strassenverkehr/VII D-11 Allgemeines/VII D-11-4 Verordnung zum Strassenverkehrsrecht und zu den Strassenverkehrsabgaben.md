@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII D/11/4"
 title: "Verordnung zum Strassenverkehrsrecht und zu den Strassenverkehrsabgaben"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-D.11.4"
-version_date: "2006-05-07"
+version_date: "2015-10-01"
 type: "Verordnung"
 adopted: "1985-12-16"
 in_force_since: "1994-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum Strassenverkehrsrecht und zu den Strassenverkehrsabgaben
 
-Vom 16.12.1985 (Stand 07.05.2006)
+Vom 16.12.1985 (Stand 01.10.2015)
 
 Der Regierungsrat,
 
@@ -187,6 +187,14 @@ beschliesst:
 
 <sup>2</sup> Die von diesen Versicherungen Gebrauch machenden Privatpersonen haben dem Kanton eine entsprechende Prämie zu vergüten.
 
+## 5a. Datenbearbeitung
+
+### Art. 28a Verknüpfung von Informationssystemen <a id="art-28a"></a>
+
+<sup>1</sup> Das Informationssystem CARI des Strassenverkehrs- und Schifffahrtsamtes darf zum Zweck einer vollständigen und aktuellen Datenhaltung mittels automatischem Abgleichverfahren mit der kantonalen Datenplattform der Einwohnerregister verknüpft werden.
+
+<sup>2</sup> Der automatisierte Zugriff und Abgleich betrifft die Personendaten der Merkmalsgruppen 1, 3 und 4 gemäss Anhang 2 der Verordnung zum Betrieb einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz.
+
 ## 6. Inkrafttreten
 
 ### Art. 29 <a id="art-29"></a>
@@ -221,3 +229,5 @@ SBE II/10 468
 | 21.03.2006 | 07.05.2006 | Art. 28 Abs. 1 | geändert | SBE IX/7 376 |
 | 21.03.2006 | 07.05.2006 | Titel 6. | eingefügt | SBE IX/7 376 |
 | 21.03.2006 | 07.05.2006 | Art. 29 Abs. 1 | geändert | SBE IX/7 376 |
+| 15.09.2015 | 01.10.2015 | Titel 5a. | eingefügt | SBE 2015 39 |
+| 15.09.2015 | 01.10.2015 | Art. 28a | eingefügt | SBE 2015 39 |
