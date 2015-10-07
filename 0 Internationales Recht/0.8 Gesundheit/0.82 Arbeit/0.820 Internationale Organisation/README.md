@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [0.820.1](0.820.1%20Verfassung%20der%20Internationalen%20Arbeitsorganisation%20%281919%29.md) | Verfassung vom 28. Juni 1919 der Internationalen Arbeitsorganisation |  | 1920-05-16 | 2012-05-09 ([AS 2012 3049](https://fedlex.data.admin.ch/eli/oc/2012/355)) |
+| [0.820.1](0.820.1%20Verfassung%20der%20Internationalen%20Arbeitsorganisation%20%281919%29.md) | Verfassung vom 28. Juni 1919 der Internationalen Arbeitsorganisation |  | 1920-05-16 | 2015-10-08 ([AS 1948 913](https://fedlex.data.admin.ch/eli/oc/1948/913_889_859)) |
