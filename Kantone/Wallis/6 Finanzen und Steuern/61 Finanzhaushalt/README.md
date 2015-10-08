@@ -24,4 +24,4 @@
 | [613.100](613.100%20Verordnung%20%C3%BCber%20den%20interkommunalen%20Finanzausgleich%20%28VIFA%29.md) | Verordnung über den interkommunalen Finanzausgleich | VIFA | 2005-07-01 | 2012-01-01 |
 | [614.100](614.100%20Reglement%20betreffend%20das%20kantonale%20Finanzinspektorat%20%28RKFI%29.md) | Reglement betreffend das kantonale Finanzinspektorat | RKFI | 1995-09-29 | 1995-09-29 |
 | [616.1](616.1%20Subventionsgesetz%20%28SubG%29.md) | Subventionsgesetz | SubG | 1996-05-01 | 2011-01-01 |
-| [616.100](616.100%20Subventionsverordnung.md) | Subventionsverordnung |  | 1996-05-01 | 1996-05-01 |
+| [616.100](616.100%20Subventionsverordnung.md) | Subventionsverordnung |  | 1996-05-01 | 2015-10-09 |
