@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 86](https://img.shields.io/badge/Erlasse-86-A3261F)
+![Erlasse: 75](https://img.shields.io/badge/Erlasse-75-A3261F)
 
 ## Bereiche
 
@@ -24,17 +24,6 @@
 | [439.175](439.175%20Regierungsratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28HFSV%29.md) | Regierungsratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung über die Beiträge an die Bildungsgänge der höheren Fachschulen (HFSV) |  | 2014-10-01 | 2014-10-01 |
 | [439.179](439.179%20Regierungsratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28HFTM-AG%29.md) | Regierungsratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung zwischen dem Kanton Bern und dem Kanton Solothurn betreffend Höhere Fachschule für Technik Mittelland (HFTM-AG) |  | 2012-08-01 | 2012-08-01 |
 | [439.18](439.18%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20des%20Kantons%20Bern%E2%80%A6%20%28Diplomanerkennungsvereinbarung%29.md) | Grossratsbeschluss betreffend den Beitritt des Kantons Bern zur interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen (Diplomanerkennungsvereinbarung) | Diplomanerkennungsvereinbarung | 1994-03-17 | 2015-05-20 |
-| [439.181.1](439.181.1%20Verwaltungsvereinbarung%20mit%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Erziehungsdirektoren%20%28EDK%29%E2%80%A6.md) | Verwaltungsvereinbarung zwischen dem Schweizerischen Bundesrat und der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung von Maturitätszeugnissen |  | 1995-01-16 | 2011-04-01 |
-| [439.181.10](439.181.10%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Abschl%C3%BCsse%20von%20Fachmittelschulen.md) | Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003 |  | 2004-08-01 | 2004-08-01 |
-| [439.181.2](439.181.2%20Verordnung%20des%20Bundesrates-Reglement%20der%20EDK%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%E2%80%A6%20%28MAR%29.md) | Verordnung des Bundesrates/Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen (MAR) | MAR | 1995-08-01 | 2007-08-01 |
-| [439.181.3](439.181.3%20Reglement%20f%C3%BCr%20die%20Anerkennung%20der%20Diplome%20in%20bildender%20Kunst.md) | Reglement für die Anerkennung der Diplome in bildender Kunst |  | 1997-01-01 | 1997-01-01 |
-| [439.181.4](439.181.4%20Reglement%20f%C3%BCr%20die%20Anerkennung%20der%20Diplome%20der%20h%C3%B6heren%20Fachschulen%20f%C3%BCr%20Soziale%20Arbeit.md) | Reglement für die Anerkennung der Diplome der höheren Fachschulen für Soziale Arbeit |  | 1997-07-01 | 1997-07-01 |
-| [439.181.5](439.181.5%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Diplome%20f%C3%BCr%20h%C3%B6here%20Ausbildung%20in%20Musik.md) | Reglement über die Anerkennung der Diplome für höhere Ausbildung in Musik |  | 1997-09-01 | 1997-09-01 |
-| [439.181.511](439.181.511%20Rahmenstudienplan%20f%C3%BCr%20das%20musikp%C3%A4dagogisch-k%C3%BCnstlerische%20Diplom%20%28Jazz%29.md) | Rahmenstudienplan für das musikpädagogisch-künstlerische Diplom (Jazz) |  | 1997-08-28 | 1997-08-28 |
-| [439.181.512](439.181.512%20Rahmenstudienplan%20f%C3%BCr%20das%20instrumentale%20und%20vokale%20Lehrdiplom%20in%20Klassik%20%28musikp%C3%A4dagogisches%20Diplom%29.md) | Rahmenstudienplan für das instrumentale und vokale Lehrdiplom in Klassik (musikpädagogisches Diplom) |  | 1997-09-01 | 1997-09-01 |
-| [439.181.6](439.181.6%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Lehrdiplome%20f%C3%BCr%20Maturit%C3%A4tsschulen.md) | Reglement über die Anerkennung der Lehrdiplome für Maturitätsschulen |  | 1998-08-01 | 1998-08-01 |
-| [439.181.7](439.181.7%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Diplome%20f%C3%BCr%20Erwachsenenbildner%20und%20Erwachsenenbildnerin.md) | Reglement über die Anerkennung der Diplome für Erwachsenenbildner und Erwachsenenbildnerin |  | 1998-08-01 | 1998-08-01 |
-| [439.181.8](439.181.8%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Lehrdiplome%20in%20Schulischer%20Heilp%C3%A4dagogik.md) | Reglement über die Anerkennung der Lehrdiplome in Schulischer Heilpädagogik |  | 1999-01-01 | 1999-01-01 |
 | [439.182.2](439.182.2%20Reglement%20des%20SRK%20%C3%BCber%20die%20Anerkennung%20von%20ausl%C3%A4ndischen%20Ausbildungsabschl%C3%BCssen.md) | Reglement des SRK über die Anerkennung von ausländischen Ausbildungsabschlüssen |  | 1999-05-20 | 1999-05-20 |
 | [439.182.4](439.182.4%20Reglement%20des%20Schweizerischen%20Roten%20Kreuzes%20%28SRK%29%20%C3%BCber%20die%20Anerkennung%20kantonaler%E2%80%A6%20%28RAKA%29.md) | Reglement des Schweizerischen Roten Kreuzes (SRK) über die Anerkennung kantonaler Ausbildungsabschlüsse | RAKA | 1999-07-01 | 1999-07-01 |
 | [439.182.5](439.182.5%20Geb%C3%BChrenverordnung%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Gesundheitsdirektorinnen%E2%80%A6%20%28GDK%29.md) | Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) | GDK | 2007-01-01 | 2012-11-22 |
