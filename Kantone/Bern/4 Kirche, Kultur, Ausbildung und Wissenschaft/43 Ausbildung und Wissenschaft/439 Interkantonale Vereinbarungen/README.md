@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 75](https://img.shields.io/badge/Erlasse-75-A3261F)
+![Erlasse: 70](https://img.shields.io/badge/Erlasse-70-A3261F)
 
 ## Bereiche
 
@@ -24,8 +24,6 @@
 | [439.175](439.175%20Regierungsratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28HFSV%29.md) | Regierungsratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung über die Beiträge an die Bildungsgänge der höheren Fachschulen (HFSV) |  | 2014-10-01 | 2014-10-01 |
 | [439.179](439.179%20Regierungsratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28HFTM-AG%29.md) | Regierungsratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung zwischen dem Kanton Bern und dem Kanton Solothurn betreffend Höhere Fachschule für Technik Mittelland (HFTM-AG) |  | 2012-08-01 | 2012-08-01 |
 | [439.18](439.18%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20des%20Kantons%20Bern%E2%80%A6%20%28Diplomanerkennungsvereinbarung%29.md) | Grossratsbeschluss betreffend den Beitritt des Kantons Bern zur interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen (Diplomanerkennungsvereinbarung) | Diplomanerkennungsvereinbarung | 1994-03-17 | 2015-05-20 |
-| [439.182.2](439.182.2%20Reglement%20des%20SRK%20%C3%BCber%20die%20Anerkennung%20von%20ausl%C3%A4ndischen%20Ausbildungsabschl%C3%BCssen.md) | Reglement des SRK über die Anerkennung von ausländischen Ausbildungsabschlüssen |  | 1999-05-20 | 1999-05-20 |
-| [439.182.4](439.182.4%20Reglement%20des%20Schweizerischen%20Roten%20Kreuzes%20%28SRK%29%20%C3%BCber%20die%20Anerkennung%20kantonaler%E2%80%A6%20%28RAKA%29.md) | Reglement des Schweizerischen Roten Kreuzes (SRK) über die Anerkennung kantonaler Ausbildungsabschlüsse | RAKA | 1999-07-01 | 1999-07-01 |
 | [439.182.5](439.182.5%20Geb%C3%BChrenverordnung%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Gesundheitsdirektorinnen%E2%80%A6%20%28GDK%29.md) | Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) | GDK | 2007-01-01 | 2012-11-22 |
 | [439.182.6](439.182.6%20Reglement%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Gesundheitsdirektorinnen%20und%20-direktoren%E2%80%A6.md) | Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz |  | 2007-01-01 | 2012-11-22 |
 | [439.182.61](439.182.61%20Verordnung%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%E2%80%A6%20%28Verordnung%20Ausland%2C%20VO%20Ausland%29.md) | Verordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) über die Anerkennung und Nachprüfung von ausländischen Berufsqualifikationen in Osteopathie | Verordnung Ausland, VO Ausland | 2012-11-22 | 2013-05-01 |
@@ -33,9 +31,6 @@
 | [439.182.8](439.182.8%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20zur%20Harmonisierung%E2%80%A6.md) | Grossratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen |  | 2011-08-01 | 2011-08-01 |
 | [439.20](439.20%20Grossratsbeschluss%20Beitritt%20des%20Kantons%20Bern%20zur%20Interkantonalen%20Universit%C3%A4tsvereinbarung.md) | Grossratsbeschluss Beitritt des Kantons Bern zur Interkantonalen Universitätsvereinbarung vom 20. Februar 1997 |  | 1998-01-01 | 1998-01-01 |
 | [439.21](439.21%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Bern%20zur%20Interkantonalen%E2%80%A6%20%28FHV%29.md) | Grossratsbeschluss über den Beitritt des Kantons Bern zur Interkantonalen Fachhochschulvereinbarung vom 12. Juni 2003 | FHV | 2005-09-01 | 2005-09-01 |
-| [439.22](439.22%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Hochschuldiplomen%20f%C3%BCr%20Lehrkr%C3%A4fte%20der%20Vorschulstufe%E2%80%A6.md) | Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe |  | 1999-08-01 | 2008-01-01 |
-| [439.23](439.23%20Reglement%20%C3%BCber%20die%20Anerkennung%20kantonaler%20Fachhochschuldiplome.md) | Reglement über die Anerkennung kantonaler Fachhochschuldiplome |  | 1999-08-01 | 1999-08-01 |
-| [439.24](439.24%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Hochschuldiplomen%20f%C3%BCr%20Lehrkr%C3%A4fte%20der%20Sekundarstufe%20I.md) | Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I |  | 2000-01-01 | 2000-01-01 |
 | [439.25](439.25%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20des%20Kantons%20Bern%20zum%20Interkantonalen%20Konkordat%E2%80%A6.md) | Grossratsbeschluss betreffend den Beitritt des Kantons Bern zum Interkantonalen Konkordat über universitäre Koordination vom 9. Dezember 1999 |  | 2001-01-01 | 2001-01-01 |
 | [439.26](439.26%20Regierungsratsbeschluss%20betreffend%20die%20Genehmigung%20der%20Vereinbarung%E2%80%A6%20%28Zusammenarbeitsvereinbarung%29.md) | Regierungsratsbeschluss betreffend die Genehmigung der Vereinbarung über die Zusammenarbeit von Bund und Kantonen im universitären Hochschulbereich | Zusammenarbeitsvereinbarung | 2001-01-01 | 2001-01-01 |
 | [439.27](439.27%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28Hochschulkonkordat%29.md) | Grossratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat) |  | 2015-01-01 | 2015-01-01 |
