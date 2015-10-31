@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 70](https://img.shields.io/badge/Erlasse-70-A3261F)
+![Erlasse: 71](https://img.shields.io/badge/Erlasse-71-A3261F)
 
 ## Bereiche
 
@@ -24,6 +24,7 @@
 | [439.175](439.175%20Regierungsratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28HFSV%29.md) | Regierungsratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung über die Beiträge an die Bildungsgänge der höheren Fachschulen (HFSV) |  | 2014-10-01 | 2014-10-01 |
 | [439.179](439.179%20Regierungsratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28HFTM-AG%29.md) | Regierungsratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung zwischen dem Kanton Bern und dem Kanton Solothurn betreffend Höhere Fachschule für Technik Mittelland (HFTM-AG) |  | 2012-08-01 | 2012-08-01 |
 | [439.18](439.18%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20des%20Kantons%20Bern%E2%80%A6%20%28Diplomanerkennungsvereinbarung%29.md) | Grossratsbeschluss betreffend den Beitritt des Kantons Bern zur interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen (Diplomanerkennungsvereinbarung) | Diplomanerkennungsvereinbarung | 1994-03-17 | 2015-05-20 |
+| [439.181.1](439.181.1%20Erlasse%20der%20Organe%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Erziehungsdirektoren%20%28EDK%29.md) | Erlasse der Organe der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren | EDK | 2015-11-01 | 2015-11-01 ([BE 15-075](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2719/pdf_file)) |
 | [439.182.5](439.182.5%20Geb%C3%BChrenverordnung%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Gesundheitsdirektorinnen%E2%80%A6%20%28GDK%29.md) | Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) | GDK | 2007-01-01 | 2012-11-22 |
 | [439.182.6](439.182.6%20Reglement%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Gesundheitsdirektorinnen%20und%20-direktoren%E2%80%A6.md) | Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz |  | 2007-01-01 | 2012-11-22 |
 | [439.182.61](439.182.61%20Verordnung%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%E2%80%A6%20%28Verordnung%20Ausland%2C%20VO%20Ausland%29.md) | Verordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) über die Anerkennung und Nachprüfung von ausländischen Berufsqualifikationen in Osteopathie | Verordnung Ausland, VO Ausland | 2012-11-22 | 2013-05-01 |
