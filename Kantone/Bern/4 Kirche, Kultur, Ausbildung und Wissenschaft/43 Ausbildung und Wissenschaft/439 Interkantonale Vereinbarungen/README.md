@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 71](https://img.shields.io/badge/Erlasse-71-A3261F)
+![Erlasse: 72](https://img.shields.io/badge/Erlasse-72-A3261F)
 
 ## Bereiche
 
@@ -39,6 +39,7 @@
 | [439.31](439.31%20Regierungsratsbeschluss%20betreffend%20die%20Genehmigung%20der%20Zusammenarbeitsvereinbarung%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Genehmigung der Zusammenarbeitsvereinbarung zwischen den Kantonen Bern und Jura mit dem Ziel, jungen Artistinnen und Artisten sowie jungen Sportlerinnen und Sportlern zu ermöglichen, Schulausbildung und Künstler- oder Sportlerkarriere zu vereinbaren |  | 2001-11-21 | 2001-11-21 |
 | [439.32](439.32%20Gesetz%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Bern%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Fachhochschule%E2%80%A6.md) | Gesetz über den Beitritt des Kantons Bern zur interkantonalen Vereinbarung über die Fachhochschule der Westschweiz und zur interkantonalen Vereinbarung über die Hochschule Arc Bern-Jura-Neuenburg |  | 2004-10-01 | 2014-08-01 |
 | [439.321](439.321%20Verordnung%20%C3%BCber%20die%20Bezeichnung%20der%20kantonalen%20Beschwerdeinstanz%20f%C3%BCr%20die%20Fachhochschule%E2%80%A6%20%28FH-GS%29.md) | Verordnung über die Bezeichnung der kantonalen Beschwerdeinstanz für die Fachhochschule Westschweiz für Gesundheit und Soziale Arbeit (FH-GS) |  | 2003-10-01 | 2003-10-01 |
+| [439.322](439.322%20R%C3%A8glements%20de%20la%20Haute%20Ecole%20Sp%C3%A9cialis%C3%A9e%20de%20Suisse%20occidentale%20%28HES-SO%29.md) | Règlements de la Haute Ecole Spécialisée de Suisse occidentale | HES-SO | 2015-11-01 | 2015-11-01 ([BE 15-076](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2721/pdf_file)) |
 | [439.33](439.33%20Grossratsbeschluss%20Beitritt%20des%20Kantons%20Bern%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Herstellung%E2%80%A6.md) | Grossratsbeschluss Beitritt des Kantons Bern zur Interkantonalen Vereinbarung vom 27. September 2001 über die Herstellung und den Vertrieb von Informationsmitteln in der Studien- und Berufsberatung |  | 2003-04-01 | 2003-04-01 |
 | [439.34](439.34%20Grossratsbeschluss%20betreffend%20den%20Abschluss%20der%20Vereinbarung%20zwischen%20dem%20Kanton%20Bern%E2%80%A6%20%28HfH%29.md) | Grossratsbeschluss betreffend den Abschluss der Vereinbarung zwischen dem Kanton Bern und der Interkantonalen Hochschule für Heilpädagogik Zürich (HfH) |  | 2004-09-01 | 2015-01-01 |
 | [439.35](439.35%20Regierungsratsbeschluss%20betreffend%20die%20Vereinbarung%20%C3%BCber%20die%20Mobilit%C3%A4t%20von%20Sch%C3%BClerinnen%20und%20Sch%C3%BClern%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Vereinbarung über die Mobilität von Schülerinnen und Schülern in den Regionen Pays-d’Enhaut und Saanenland |  | 2004-08-01 | 2004-08-01 |
