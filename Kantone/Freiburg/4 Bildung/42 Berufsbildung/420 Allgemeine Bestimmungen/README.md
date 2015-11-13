@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,4 @@
 | [420.11](420.11%20Reglement%20%C3%BCber%20die%20Berufsbildung%20%28BBiR%29.md) | Reglement über die Berufsbildung | BBiR | 2004-01-01 | 2014-01-01 ([FR 2013_114](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3845/pdf_file)) |
 | [420.16](420.16%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20und%20Entsch%C3%A4digungen%20in%20der%20Berufsbildung%20%28GEBV%29.md) | Verordnung über die Gebühren und Entschädigungen in der Berufsbildung | GEBV | 2012-08-01 | 2014-01-01 ([FR 2013_067](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3751/pdf_file)) |
 | [420.24](420.24%20Reglement%20f%C3%BCr%20das%20Lehrpersonal%2C%20das%20der%20Volkswirtschafts-%20und%20Berufsbildungsdirektion%E2%80%A6%20%28LPR%20VWBD%29.md) | Reglement für das Lehrpersonal, das der Volkswirtschafts- und Berufsbildungsdirektion untersteht | LPR VWBD | 1996-07-01 | 2011-09-01 ([FR 2011_098](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3207/pdf_file)) |
-| [420.8](420.8%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6%20%28Berufsfachschulvereinbarung%2C%20BFSV%29.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung | Berufsfachschulvereinbarung, BFSV | 2002-08-01 | 2007-08-01 |
 | [420.81](420.81%20Statuten%20der%20Vereinigung%20des%20Kantonalen%20Berufsbildungszentrums.md) | Statuten der Vereinigung des Kantonalen Berufsbildungszentrums |  | 2010-08-17 | 2010-08-17 ([FR 2010_084](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/359/pdf_file)) |
-| [420.9](420.9%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Bildungsg%C3%A4nge%20der%20h%C3%B6heren%20Fachschulen%20%28HFSV%29.md) | Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen | HFSV | 2004-06-01 | 2015-06-01 |
