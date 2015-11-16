@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,3 @@
 |---|---|---|---|---|
 | [430.261.1](430.261.1%20Verordnung%20f%C3%BCr%20die%20Wahl%20der%20Delegierten%20der%20Bernischen%20Lehrerversicherungskasse%20%28BLVK%20WV%29.md) | Verordnung für die Wahl der Delegierten der Bernischen Lehrerversicherungskasse | BLVK WV | 2005-06-01 | 2015-01-01 |
 | [430.261.11](430.261.11%20Standardvorsorgereglement%20der%20Bernischen%20Lehrerversicherungskasse%20%28StVR-BLVK%29.md) | Standardvorsorgereglement der Bernischen Lehrerversicherungskasse | StVR-BLVK | 2006-01-01 | 2015-01-01 |
-| [430.261.12](430.261.12%20Anschlussreglement%20der%20Bernischen%20Lehrerversicherungskasse%20%28BLVK%29.md) | Anschlussreglement der Bernischen Lehrerversicherungskasse (BLVK) |  | 2005-06-01 | 2015-06-01 |
-| [430.261.13](430.261.13%20Lebensbescheinigungsreglement%20der%20Bernischen%20Lehrerversicherungskasse%20%28BLVK-LBR%29.md) | Lebensbescheinigungsreglement der Bernischen Lehrerversicherungskasse | BLVK-LBR | 2006-10-01 | 2006-10-01 |
-| [430.261.14](430.261.14%20Teilliquidationsreglement%20der%20Bernischen%20Lehrerversicherungskasse.md) | Teilliquidationsreglement der Bernischen Lehrerversicherungskasse |  | 2010-09-28 | 2010-09-28 |
-| [430.261.15](430.261.15%20Reglement%20betreffend%20Gew%C3%A4hrung%20von%20Hypotheken%20der%20Bernischen%20Lehrerversicherungskasse.md) | Reglement betreffend Gewährung von Hypotheken der Bernischen Lehrerversicherungskasse |  | 2012-10-01 | 2012-10-01 |
