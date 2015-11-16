@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [430.1](430.1%20Organisation%20des%20Schulwesens/) | Organisation des Schulwesens | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="430.1%20Organisation%20des%20Schulwesens/430.12%20Lehrmittel/">430.12</a> Lehrmittel (1)</details> |
-| [430.2](430.2%20Lehrer--innen/) | Lehrer/-innen | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="430.2%20Lehrer--innen/430.21%20Ausbildung%20und%20Fortbildung/">430.21</a> Ausbildung und Fortbildung (1)<br>📂 <a href="430.2%20Lehrer--innen/430.25%20Anstellung/">430.25</a> Anstellung (4)<br>📂 <a href="430.2%20Lehrer--innen/430.26%20Versicherung/">430.26</a> Versicherung (6)</details> |
+| [430.2](430.2%20Lehrer--innen/) | Lehrer/-innen | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="430.2%20Lehrer--innen/430.21%20Ausbildung%20und%20Fortbildung/">430.21</a> Ausbildung und Fortbildung (1)<br>📂 <a href="430.2%20Lehrer--innen/430.25%20Anstellung/">430.25</a> Anstellung (4)<br>📂 <a href="430.2%20Lehrer--innen/430.26%20Versicherung/">430.26</a> Versicherung (2)</details> |
 | [430.4](430.4%20Schul%C3%A4rztlicher%20Dienst/) | Schulärztlicher Dienst | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="430.4%20Schul%C3%A4rztlicher%20Dienst/430.41%20Verordnung%20%C3%BCber%20den%20schul%C3%A4rztlichen%20Dienst%20%28SDV%29.md">430.41</a> Verordnung über den schulärztlichen Dienst</details> |
