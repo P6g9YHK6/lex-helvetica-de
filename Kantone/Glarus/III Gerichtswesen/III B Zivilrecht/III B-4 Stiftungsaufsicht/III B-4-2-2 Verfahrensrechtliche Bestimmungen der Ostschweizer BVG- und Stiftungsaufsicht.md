@@ -3,7 +3,7 @@ canton: "GL"
 nr: "III B/4/2/2"
 title: "Verfahrensrechtliche Bestimmungen der Ostschweizer BVG- und Stiftungsaufsicht"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.4.2.2"
-version_date: "2011-01-01"
+version_date: "2015-11-17"
 type: "Interkantonale Vereinbarung"
 adopted: "2010-11-26"
 in_force_since: "2008-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verfahrensrechtliche Bestimmungen der Ostschweizer BVG- und Stiftungsaufsicht
 
-Vom 26.11.2010 (Stand 01.01.2011)
+Vom 26.11.2010 (Stand 17.11.2015)
 
 Die Verwaltungskommission der Ostschweizer BVG- und Stiftungsaufsicht,
 
@@ -37,7 +37,7 @@ erlässt folgende Bestimmungen:
 
 <sup>1</sup> Die Ostschweizer BVG- und Stiftungsaufsicht ist Aufsichtsbehörde.
 
-<sup>2</sup> Für die ihrer Aufsicht unterstellten klassischen Stiftungen ist sie zudem Änderungs- und Umwandlungsbehörde. Das gilt auch für die einer Gemeindeaufsicht unterstehenden klassischen Stiftung.
+<sup>2</sup> Für die ihrer Aufsicht unterstellten klassischen Stiftungen ist sie zudem Änderungs- und Umwandlungsbehörde. Das gilt auch für die einer Gemeindeaufsicht unterstehenden klassischen Stiftungen.
 
 ## 2. Aufgaben der Vorsorgeeinrichtung und der klassischen Stiftung
 
@@ -119,7 +119,7 @@ erlässt folgende Bestimmungen:
 
 <sup>1</sup> Die Aufsichtsbehörde verfügt die zur Behebung von Mängeln geeigneten Massnahmen, indem sie insbesondere:
 
-- a. der Vorsorgeeinrichtung, der klassischen Stiftung, der Kontrollstelle, der Revisionsstelle oder dem Experten für die berufliche Vorsorge Weisungen erteilt;
+- a. der Vorsorgeeinrichtung, der klassischen Stiftung, der Revisionsstelle oder dem Experten für die berufliche Vorsorge Weisungen erteilt;
 - b. Organe der Vorsorgeeinrichtung oder der klassischen Stiftung abberuft und interimistische Verwaltungen einsetzt;
 - c. Beschlüsse der Vorsorgeeinrichtung oder der klassischen Stiftung ändert oder aufhebt;
 - d. Expertisen einholt;
@@ -135,7 +135,7 @@ erlässt folgende Bestimmungen:
 
 <sup>2</sup> Das zuständige kantonale Gericht beurteilt im Klageverfahren Streitigkeiten zwischen Vorsorgeeinrichtungen, Arbeitgebern und Destinatären.
 
-<sup>3</sup> Gegen Verfügungen der Aufsichtsbehörde, die klassische Stiftungen betreffen, kann bei Stiftungen mit Sitz im Kanton St. Gallen Rekurs beim Finanzdepartement des Kantons St. Gallen, bei Stiftungen mit Sitz im Kanton Thurgau Beschwerde beim Verwaltungsgericht des Kantons Thurgau erhoben werden.
+<sup>3</sup> Gegen Verfügungen der Aufsichtsbehörde, die klassische Stiftungen betreffen, kann bei Stiftungen mit Sitz im Kanton St. Gallen Rekurs beim Finanzdepartement des Kantons St. Gallen, bei Stiftungen mit Sitz im Kanton Thurgau Beschwerde beim Departement für Finanzen und Soziales des Kantons Thurgau und bei den Stiftungen mit Sitz im Kanton Tessin beim Tribunale d'appello in Lugano Rekurs erhoben werden.
 
 ## 5. Schlussbestimmungen
 
@@ -145,9 +145,11 @@ erlässt folgende Bestimmungen:
 
 ### Art. 15 Vollzugsbeginn <a id="art-15"></a>
 
-<sup>1</sup> Dieser Erlass wird ab 1. Januar 2011 angewendet.
+<sup>1</sup> Dieser Erlass wird ab 1. Januar 2011[^art_15-1] angewendet.
 
 <sup>2</sup> Er wird nach Artikel 7 der Interkantonalen Vereinbarung vom 26. September 2005 über die Ostschweizer BVG- und Stiftungsaufsicht in den Vereinbarungskantonen publiziert.
+
+[^art_15-1]: Neu: ab 17. November 2015.
 
 SBE XII/1 3
 
@@ -156,3 +158,7 @@ SBE XII/1 3
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 26.11.2010 | 01.01.2011 | Erlass | Erstfassung | SBE XII/1 3 |
+| 16.11.2015 | 17.11.2015 | Art. 2 Abs. 2 | geändert | SBE 2015 51 |
+| 16.11.2015 | 17.11.2015 | Art. 12 Abs. 1, a. | geändert | SBE 2015 51 |
+| 16.11.2015 | 17.11.2015 | Art. 13 Abs. 3 | geändert | SBE 2015 51 |
+| 16.11.2015 | 17.11.2015 | Art. 15 Abs. 1 | geändert | SBE 2015 51 |
