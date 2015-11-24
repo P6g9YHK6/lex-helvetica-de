@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Bereiche
 
@@ -12,4 +12,3 @@
 | [422](422%20Bautechnischen%20Schule/) | Bautechnischen Schule | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="422%20Bautechnischen%20Schule/422.12%20Reglement%20%C3%BCber%20die%20Ausbildung%20zur%20Technikerin%20oder%20zum%20Techniker%20HF%20Bauf%C3%BChrung.md">422.12</a> Reglement über die Ausbildung zur Technikerin oder zum Techniker HF Bauführung<br>📄 <a href="422%20Bautechnischen%20Schule/422.16%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Bautechnischen%20Schule.md">422.16</a> Verordnung über die Gebühren der Bautechnischen Schule</details> |
 | [426](426%20Weiterbildung/) | Weiterbildung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="426%20Weiterbildung/426.11%20Reglement%20des%20Interprofessionellen%20Weiterbildungszentrums%20%28IWZR%29.md">426.11</a> Reglement des Interprofessionellen Weiterbildungszentrums</details> |
 | [427](427%20Interkantonale%20Zusammenarbeit/) | Interkantonale Zusammenarbeit | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="427%20Interkantonale%20Zusammenarbeit/427.1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6%20%28Berufsfachschulvereinbarung%2C%20BFSV%29.md">427.1</a> Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung<br>📄 <a href="427%20Interkantonale%20Zusammenarbeit/427.2%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Bildungsg%C3%A4nge%20der%20h%C3%B6heren%20Fachschulen%20%28HFSV%29.md">427.2</a> Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen</details> |
-| [428](428%20Fachhochschulen/) | Fachhochschulen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="428%20Fachhochschulen/428.4%20Gesetz%20%C3%BCber%20die%20Fachhochschule%20Freiburg%20f%C3%BCr%20Technik%20und%20Wirtschaft%20%28FHF-TWG%29.md">428.4</a> Gesetz über die Fachhochschule Freiburg für Technik und Wirtschaft</details> |
