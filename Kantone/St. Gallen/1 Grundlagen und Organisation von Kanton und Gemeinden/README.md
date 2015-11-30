@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 110](https://img.shields.io/badge/Erlasse-110-A3261F)
+![Erlasse: 111](https://img.shields.io/badge/Erlasse-111-A3261F)
 
 ## Bereiche
 
@@ -12,6 +12,6 @@
 | [12](12%20Volk/) | Volk | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="12%20Volk/121%20B%C3%BCrgerrecht/">121</a> Bürgerrecht (2)<br>📂 <a href="12%20Volk/125%20Volksrechte/">125</a> Volksrechte (5)</details> |
 | [13](13%20Kantonsrat/) | Kantonsrat | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="13%20Kantonsrat/131%20Kantonsrat/">131</a> Kantonsrat (2)</details> |
 | [14](14%20Staatsverwaltung/) | Staatsverwaltung | <details><summary>35 Erlasse, Inhalt anzeigen</summary>📂 <a href="14%20Staatsverwaltung/140%20Allgemein/">140</a> Allgemein (2)<br>📂 <a href="14%20Staatsverwaltung/141%20Allgemein/">141</a> Allgemein (12)<br>📂 <a href="14%20Staatsverwaltung/142%20Datenschutz%20und%20Informatik/">142</a> Datenschutz und Informatik (3)<br>📂 <a href="14%20Staatsverwaltung/143%20Staatspersonal/">143</a> Staatspersonal (14)<br>📂 <a href="14%20Staatsverwaltung/145%20Staatliche%20Kommissionen%20und%20weitere%20Gremien/">145</a> Staatliche Kommissionen und weitere Gremien (1)<br>📂 <a href="14%20Staatsverwaltung/146%20Statistik/">146</a> Statistik (2)<br>📂 <a href="14%20Staatsverwaltung/147%20Archiv/">147</a> Archiv (1)</details> |
-| [15](15%20Gemeinde-%20und%20Bezirksverwaltung/) | Gemeinde- und Bezirksverwaltung | <details><summary>24 Erlasse, Inhalt anzeigen</summary>📂 <a href="15%20Gemeinde-%20und%20Bezirksverwaltung/151%20Allgemein/">151</a> Allgemein (18)<br>📂 <a href="15%20Gemeinde-%20und%20Bezirksverwaltung/153%20Gemeinschaftliche%20Unternehmen/">153</a> Gemeinschaftliche Unternehmen (6)</details> |
+| [15](15%20Gemeinde-%20und%20Bezirksverwaltung/) | Gemeinde- und Bezirksverwaltung | <details><summary>25 Erlasse, Inhalt anzeigen</summary>📂 <a href="15%20Gemeinde-%20und%20Bezirksverwaltung/151%20Allgemein/">151</a> Allgemein (18)<br>📂 <a href="15%20Gemeinde-%20und%20Bezirksverwaltung/153%20Gemeinschaftliche%20Unternehmen/">153</a> Gemeinschaftliche Unternehmen (7)</details> |
 | [16](16%20Verantwortlichkeit/) | Verantwortlichkeit | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="16%20Verantwortlichkeit/161%20Verantwortlichkeit/">161</a> Verantwortlichkeit (4)</details> |
 | [17](17%20Staat%20und%20Kirche/) | Staat und Kirche | <details><summary>30 Erlasse, Inhalt anzeigen</summary>📂 <a href="17%20Staat%20und%20Kirche/171%20Allgemein/">171</a> Allgemein (3)<br>📂 <a href="17%20Staat%20und%20Kirche/173%20Katholische%20Konfession/">173</a> Katholische Konfession (23)<br>📂 <a href="17%20Staat%20und%20Kirche/175%20Evangelische%20Konfession/">175</a> Evangelische Konfession (4)</details> |
