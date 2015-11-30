@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [145.11](145.11%20Dienstordnung%20der%20Sicherheitsdirektion%20%28Do%20SID%29.md) | Dienstordnung der Sicherheitsdirektion | Do SID | 2003-01-01 | 2015-01-01 ([BL 2014.107](https://bl.clex.ch/api/de/change_documents/file_dictionaries/114/pdf_file)) |
 | [145.12](145.12%20Dienstordnung%20des%20Generalsekretariats%20der%20Sicherheitsdirektion.md) | Dienstordnung des Generalsekretariats der Sicherheitsdirektion |  | 2003-09-01 | 2012-10-01 |
-| [145.35](145.35%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Polizei%20Basel-Landschaft.md) | Verordnung über die Gebühren der Polizei Basel-Landschaft |  | 2005-03-01 | 2015-01-01 ([BL 2014.107](https://bl.clex.ch/api/de/change_documents/file_dictionaries/114/pdf_file)) |
+| [145.35](145.35%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Polizei%20Basel-Landschaft.md) | Verordnung über die Gebühren der Polizei Basel-Landschaft |  | 2005-03-01 | 2015-12-01 ([BL 2015.063](https://bl.clex.ch/api/de/change_documents/file_dictionaries/204/pdf_file)) |
 | [145.36](145.36%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20und%20besonderen%20Abgaben%20der%20Motorfahrzeugkontrolle.md) | Verordnung über die Gebühren und besonderen Abgaben der Motorfahrzeugkontrolle |  | 2006-04-01 | 2013-05-01 |
 | [145.37](145.37%20Vereinbarung%20%C3%BCber%20die%20interkantonalen%20Polizeieins%C3%A4tze%20%28IKAPOL%29.md) | Vereinbarung über die interkantonalen Polizeieinsätze | IKAPOL | 2001-01-01 | 2006-11-09 |
 | [145.38](145.38%20Verordnung%20%C3%BCber%20die%20Zuteilung%20von%20Kontrollschildern.md) | Verordnung über die Zuteilung von Kontrollschildern |  | 2005-01-01 | 2013-05-01 |
