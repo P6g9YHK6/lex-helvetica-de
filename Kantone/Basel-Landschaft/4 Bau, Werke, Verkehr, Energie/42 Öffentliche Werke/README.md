@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [420](420%20Gesetz%20%C3%BCber%20%C3%B6ffentliche%20Beschaffungen%20%28EG%20IV%C3%B6B%29.md) | Gesetz über öffentliche Beschaffungen | EG IVöB | 2000-02-01 | 2015-12-01 ([BL 2015.079](https://bl.clex.ch/api/de/change_documents/file_dictionaries/211/pdf_file)) |
-| [420.11](420.11%20Verordnung%20zum%20Beschaffungsgesetz%20%28Beschaffungsverordnung%29.md) | Verordnung zum Beschaffungsgesetz | Beschaffungsverordnung | 2005-01-01 | 2012-08-01 |
+| [420.11](420.11%20Verordnung%20zum%20Beschaffungsgesetz%20%28Beschaffungsverordnung%29.md) | Verordnung zum Beschaffungsgesetz | Beschaffungsverordnung | 2005-01-01 | 2015-12-01 ([BL 2015.076](https://bl.clex.ch/api/de/change_documents/file_dictionaries/219/pdf_file)) |
 | [420.12](420.12%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28IV%C3%B6B%29.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen | IVöB | 2003-01-01 | 2003-01-01 |
 | [421](421%20Rheinhafengesetz.md) | Rheinhafengesetz |  | 2003-01-07 | 2015-01-01 ([BL 2014.067](https://bl.clex.ch/api/de/change_documents/file_dictionaries/71/pdf_file)) |
 | [421.1](421.1%20Staatsvertrag%20%C3%BCber%20die%20Zusammenlegung%20der%20Rheinschifffahrtsdirektion%20Basel%E2%80%A6%20%28Rheinhafen-Vertrag%29.md) | Staatsvertrag über die Zusammenlegung der Rheinschifffahrtsdirektion Basel und der Rheinhäfen des Kantons Basel-Landschaft zu einer Anstalt öffentlichen Rechts mit eigener Rechtspersönlichkeit unter dem Namen «Schweizerische Rheinhäfen» («Ports Rhénans Suisses», «Swiss Rhine Ports») | Rheinhafen-Vertrag | 2008-01-01 | 2008-01-01 |
