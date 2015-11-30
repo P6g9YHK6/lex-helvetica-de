@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [420](420%20Gesetz%20%C3%BCber%20%C3%B6ffentliche%20Beschaffungen%20%28EG%20IV%C3%B6B%29.md) | Gesetz über öffentliche Beschaffungen | EG IVöB | 2000-02-01 | 2000-02-01 |
+| [420](420%20Gesetz%20%C3%BCber%20%C3%B6ffentliche%20Beschaffungen%20%28EG%20IV%C3%B6B%29.md) | Gesetz über öffentliche Beschaffungen | EG IVöB | 2000-02-01 | 2015-12-01 ([BL 2015.079](https://bl.clex.ch/api/de/change_documents/file_dictionaries/211/pdf_file)) |
 | [420.11](420.11%20Verordnung%20zum%20Beschaffungsgesetz%20%28Beschaffungsverordnung%29.md) | Verordnung zum Beschaffungsgesetz | Beschaffungsverordnung | 2005-01-01 | 2012-08-01 |
 | [420.12](420.12%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28IV%C3%B6B%29.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen | IVöB | 2003-01-01 | 2003-01-01 |
 | [421](421%20Rheinhafengesetz.md) | Rheinhafengesetz |  | 2003-01-07 | 2015-01-01 ([BL 2014.067](https://bl.clex.ch/api/de/change_documents/file_dictionaries/71/pdf_file)) |
