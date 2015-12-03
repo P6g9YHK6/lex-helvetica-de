@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [946.231.11](946.231.11%20Verordnung%20%C3%BCber%20den%20internationalen%20Handel%20mit%20Rohdiamanten%20%28Diamantenverordnung%29.md) | Verordnung vom 29. November 2002 über den internationalen Handel mit Rohdiamanten (Diamantenverordnung) |  | 2003-01-01 | 2015-11-15 ([AS 2015 4063](https://fedlex.data.admin.ch/eli/oc/2015/681)) |
 | [946.231.116.9](946.231.116.9%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Belarus.md) | Verordnung vom 28. Juni 2006 über Massnahmen gegenüber Belarus |  | 2006-06-29 | 2015-11-18 ([AS 2015 4817](https://fedlex.data.admin.ch/eli/oc/2015/790)) |
 | [946.231.12](946.231.12%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20Demokratischen%20Republik%20Kongo.md) | Verordnung vom 22. Juni 2005 über Massnahmen gegenüber der Demokratischen Republik Kongo |  | 2005-06-23 | 2015-03-11 ([AS 2015 803](https://fedlex.data.admin.ch/eli/oc/2015/151)) |
+| [946.231.121.8](946.231.121.8%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Burundi.md) | Verordnung vom 4. Dezember 2015 über Massnahmen gegenüber Burundi |  | 2015-12-04 | 2015-12-04 ([AS 2015 5303](https://fedlex.data.admin.ch/eli/oc/2015/849)) |
 | [946.231.123.6](946.231.123.6%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20Zentralafrikanischen%20Republik.md) | Verordnung vom 14. März 2014 über Massnahmen gegenüber der Zentralafrikanischen Republik |  | 2014-03-15 | 2015-10-29 ([AS 2015 4281](https://fedlex.data.admin.ch/eli/oc/2015/720)) |
 | [946.231.127.6](946.231.127.6%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20Demokratischen%20Volksrepublik%20Korea.md) | Verordnung vom 25. Oktober 2006 über Massnahmen gegenüber der Demokratischen Volksrepublik Korea |  | 2006-10-26 | 2015-10-01 ([AS 2015 3119](https://fedlex.data.admin.ch/eli/oc/2015/581)) |
 | [946.231.13](946.231.13%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20C%C3%B4te%20d%27Ivoire.md) | Verordnung vom 19. Januar 2005 über Massnahmen gegenüber Côte d'Ivoire |  | 2005-01-20 | 2015-03-11 ([AS 2015 805](https://fedlex.data.admin.ch/eli/oc/2015/152)) |
