@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,5 +15,4 @@
 | [700.110](700.110%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%20%28IVHB%29.md) | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe | IVHB | 2010-11-26 | 2010-11-26 |
 | [700.120](700.120%20Beschluss%20des%20Kantonsrates%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28IVHB%29.md) | Beschluss des Kantonsrates betreffend den Beitritt zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB) |  | 2010-09-10 | 2010-09-10 |
 | [700.210](700.210%20Beschluss%20des%20Kantonsrates%20des%20Kantons%20Schaffhausen%20%C3%BCber%20die%20Genehmigung%20des%20kantonalen%20Richtplanes.md) | Beschluss des Kantonsrates des Kantons Schaffhausen über die Genehmigung des kantonalen Richtplanes |  | 2000-10-30 | 2015-10-21 |
-| [700.230](700.230%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Anpassung%20des%20kantonalen%20Richtplans%20zum%20Agglomerationsprogramm%E2%80%A6.md) | Beschluss über die Genehmigung der Anpassung des kantonalen Richtplans zum Agglomerationsprogramm Schaffhausen |  | 2011-06-06 | 2011-06-06 |
 | [700.401](700.401%20Verordnung%20%C3%BCber%20den%20Energiehaushalt%20in%20Geb%C3%A4uden%20und%20Anlagen%20%28Energiehaushaltverordnung%2C%20EHV%29.md) | Verordnung über den Energiehaushalt in Gebäuden und Anlagen | Energiehaushaltverordnung, EHV | 2005-04-01 | 2011-01-01 |
