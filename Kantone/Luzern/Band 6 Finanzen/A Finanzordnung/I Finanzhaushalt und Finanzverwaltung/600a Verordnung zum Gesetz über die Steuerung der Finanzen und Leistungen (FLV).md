@@ -4,7 +4,7 @@ nr: "600a"
 title: "Verordnung zum Gesetz über die Steuerung der Finanzen und Leistungen"
 short: "FLV"
 link: "https://srl.lu.ch/app/de/texts_of_law/600a"
-version_date: "2013-08-01"
+version_date: "2015-12-31"
 type: "Verordnung"
 adopted: "2010-12-17"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FLV)
 
-vom 17.12.2010 (Stand 01.08.2013)
+vom 17.12.2010 (Stand 31.12.2015)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -597,9 +597,12 @@ beschliesst:
 <sup>2</sup> Die zu veranlagenden und in der Erfolgsrechnung n auszuweisenden Staatssteuern setzen sich zusammen aus
 
 - a. den im Jahr n den natürlichen und juristischen Personen für die Steuerperiode n in Rechnung gestellten Steuern,
-- b. den in den Jahren n+1 bis n+4 zu erwartenden Nach- und Rückträgen für die Steuerperiode n; diese Nach- und Rückträge ergeben sich aus dem Durchschnitt der tatsächlichen Nach- und Rückträge in den Jahren n–7 bis n; liegt das geschätzte Wachstum des nationalen Bruttoinlandprodukts im Jahr n mindestens 0,5 Prozentpunkte unter dem Durchschnitt der Jahre n–8 bis n–1, sind die zu erwartenden Nach- und Rückträge tiefer anzusetzen,
+- b. den in den Jahren n+1 bis n+4 zu erwartenden Nach- und Rückträgen für die Steuerperiode n,
+- b<sup>bis</sup>. allfälligen Korrekturen der in den Jahresrechnungen n–3 bis n–1 vorgenommenen Schätzungen der erwarteten Nach- und Rückträge,
 - c. der Differenz zwischen den in der Jahresrechnung n–4 berücksichtigten Nach- und Rückträgen für die Steuerperiode n–4 und den tatsächlichen Nach- und Rückträgen für die Steuerperiode n–4 in den Jahren n–3 bis n,
 - d. den tatsächlichen Nach- und Rückträgen für Steuerperioden vor dem Jahr n–4.
+
+<sup>3</sup> Die gemäss Absatz 2b zu erwartenden Nach- und Rückträge für die Steuerperiode n ergeben sich aus dem Durchschnitt der tatsächlichen Nach- und Rückträge in den Jahren n–7 bis n. Die zu erwartenden Nach- und Rückträge sind tiefer anzusetzen, wenn das geschätzte Wachstum des nationalen Bruttoinlandprodukts im Jahr n mindestens 0,5 Prozentpunkte unter dem Durchschnitt der Jahre n–8 bis n–1 liegt. Ist infolge Änderungen des Steuergesetzes oder der Staatssteuereinheiten mit einer erheblichen Ab- oder Zunahme der Nach- und Rückträge zu rechnen, sind diese entsprechend anzupassen.
 
 ##### § 53 Ausserordentlicher Aufwand und Ertrag <a id="art-53"></a>
 
@@ -670,8 +673,8 @@ G 2010 371
 
 ## Anhänge
 
-- [Anhang 1: Liste der massgeblichen Rechnungslegungsnormen und der Abweichungen davon (§ 37 Abs. 3)](https://srl.lu.ch/api/annex_document_dictionaries/16)
-- [Anhang 2: Bestimmungen gemäss § 32 Absatz 1c](https://srl.lu.ch/api/annex_document_dictionaries/17)
+- [Anhang 1: Liste der massgeblichen Rechnungslegungsnormen und der Abweichungen davon (§ 37 Abs. 3)](https://srl.lu.ch/api/annex_document_dictionaries/126)
+- [Anhang 2: Bestimmungen gemäss § 32 Absatz 1c](https://srl.lu.ch/api/annex_document_dictionaries/127)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -699,3 +702,6 @@ G 2010 371
 | 30.04.2013 | 01.06.2013 | § 53 Abs. 2 | geändert | G 2013 187 |
 | 21.05.2013 | 01.08.2013 | § 1 Abs. 2 | geändert | G 2013 266 |
 | 21.05.2013 | 01.08.2013 | Anhang 2 | Inhalt geändert | G 2013 266 |
+| 15.12.2015 | 31.12.2015 | § 52 Abs. 2, b. | geändert | G 2015 369 |
+| 15.12.2015 | 31.12.2015 | § 52 Abs. 2, b<sup>bis</sup>. | eingefügt | G 2015 369 |
+| 15.12.2015 | 31.12.2015 | § 52 Abs. 3 | eingefügt | G 2015 369 |
