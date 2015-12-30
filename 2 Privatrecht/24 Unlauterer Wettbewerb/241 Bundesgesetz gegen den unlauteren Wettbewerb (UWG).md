@@ -3,8 +3,8 @@ sr: "241"
 title: "Bundesgesetz vom 19. Dezember 1986 gegen den unlauteren Wettbewerb (UWG)"
 short: "UWG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20140701/de"
-version_date: "2014-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20151231/de"
+version_date: "2015-12-31"
 type: "Bundesgesetz"
 adopted: "1986-12-19"
 in_force_since: "1988-03-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (UWG)
 
-vom 19. Dezember 1986 (Stand am 1. Juli 2014)
+vom 19. Dezember 1986 (Stand am 31. Dezember 2015)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -69,7 +69,9 @@ i. die Beschaffenheit, die Menge, den Verwendungszweck, den Nutzen oder die Gef�
 
 k.[^art_3-2] es bei öffentlichen Auskündigungen über einen Konsumkredit unterlässt, seine Firma eindeutig zu bezeichnen oder den Nettobetrag des Kredits, die Gesamtkosten des Kredits und den effektiven Jahreszins deutlich anzugeben;
 
-l.[^art_3-3] es bei öffentlichen Auskündigungen über einen Konsumkredit zur Finanzierung von Waren oder Dienstleistungen unterlässt, seine Firma eindeutig zu bezeichnen oder den Barzahlungspreis, den Preis, der im Rahmen des Kreditvertrags zu bezahlen ist, und den effektiven Jahreszins deutlich anzugeben; m.[^art_3-4] im Rahmen einer geschäftlichen Tätigkeit einen Konsumkreditvertrag anbietet oder abschliesst und dabei Vertragsformulare verwendet, die unvollständige oder unrichtige Angaben über den Gegenstand des Vertrags, den Preis, die Zahlungsbedingungen, die Vertragsdauer, das Widerrufs- oder Kündigungsrecht des Kunden oder über sein Recht zu vorzeitiger Bezahlung der Restschuld enthalten;
+l.[^art_3-3] es bei öffentlichen Auskündigungen über einen Konsumkredit zur Finanzierung von Waren oder Dienstleistungen unterlässt, seine Firma eindeutig zu bezeichnen oder den Barzahlungspreis, den Preis, der im Rahmen des Kreditvertrags zu bezahlen ist, und den effektiven Jahreszins deutlich anzugeben;
+
+m.[^art_3-4] im Rahmen einer geschäftlichen Tätigkeit einen Konsumkreditvertrag anbietet oder abschliesst und dabei Vertragsformulare verwendet, die unvollständige oder unrichtige Angaben über den Gegenstand des Vertrags, den Preis, die Zahlungsbedingungen, die Vertragsdauer, das Widerrufs- oder Kündigungsrecht des Kunden oder über sein Recht zu vorzeitiger Bezahlung der Restschuld enthalten;
 
 n.[^art_3-5] es bei öffentlichen Auskündigungen über einen Konsumkredit (Bst. k) oder über einen Konsumkredit zur Finanzierung von Waren oder Dienstleistungen (Bst. l) unterlässt, darauf hinzuweisen, dass die Kreditvergabe verboten ist, falls sie zur Überschuldung der Konsumentin oder des Konsumenten führt;
 
@@ -84,7 +86,8 @@ p.[^art_3-7] mittels Offertformularen, Korrekturangeboten oder Ähnlichem für E
 
 q.[^art_3-8] für Eintragungen in Verzeichnisse jeglicher Art oder für Anzeigenaufträge Rechnungen verschickt, ohne vorgängig einen entsprechenden Auftrag erhalten zu haben;
 
-- r.[^art_3-9] jemandem die Lieferung von Waren, die Ausrichtung von Prämien oder andere Leistungen zu Bedingungen in Aussicht stellt, die für diesen hauptsächlich durch die Anwerbung weiterer Personen einen Vorteil bedeuten und weniger durch den Verkauf oder Verbrauch von Waren oder Leistungen (Schneeball-, Lawinen- oder Pyramidensystem);
+r.[^art_3-9] jemandem die Lieferung von Waren, die Ausrichtung von Prämien oder andere Leistungen zu Bedingungen in Aussicht stellt, die für diesen hauptsächlich durch die Anwerbung weiterer Personen einen Vorteil bedeuten und weniger durch den Verkauf oder Verbrauch von Waren oder Leistungen (Schneeball-, Lawinen- oder Pyramidensystem);
+
 - s.[^art_3-10] Waren, Werke oder Leistungen im elektronischen Geschäftsverkehr anbietet und es dabei unterlässt:
 - 1. klare und vollständige Angaben über seine Identität und seine Kontaktadresse einschliesslich derjenigen der elektronischen Post zu machen,
 - 2. auf die einzelnen technischen Schritte, die zu einem Vertragsabschluss führen, hinzuweisen,
@@ -114,8 +117,8 @@ q.[^art_3-8] für Eintragungen in Verzeichnisse jeglicher Art oder für Anzeigen
 Unlauter handelt insbesondere, wer:
 
 - a. Abnehmer zum Vertragsbruch verleitet, um selber mit ihnen einen Vertrag abschliessen zu können;
-- b.[^art_4-1] … c. Arbeitnehmer, Beauftragte oder andere Hilfspersonen zum Verrat oder zur Auskundschaftung von Fabrikations- oder Geschäftsgeheimnissen ihres Arbeitgebers oder Auftraggebers verleitet;
-- d.[^art_4-2] einen Konsumenten, der einen Konsumkreditvertrag abgeschlossen hat, veranlasst, den Vertrag zu widerrufen, um selber mit ihm einen solchen Vertrag abzuschliessen.
+- b.[^art_4-1] …
+- c. Arbeitnehmer, Beauftragte oder andere Hilfspersonen zum Verrat oder zur Auskundschaftung von Fabrikations- oder Geschäftsgeheimnissen ihres Arbeitgebers oder Auftraggebers verleitet; d.[^art_4-2] einen Konsumenten, der einen Konsumkreditvertrag abgeschlossen hat, veranlasst, den Vertrag zu widerrufen, um selber mit ihm einen solchen Vertrag abzuschliessen.
 
 [^art_4-1]: Aufgehoben durch Art. 2 Ziff. 1 des BB vom 7. Okt. 2005 über die Genehmigung und die Umsetzung des Strafrechtsübereink. und des Zusatzprot. des Europarates über Korruption, mit Wirkung seit 1. Juli 2006 (AS 2006 2371; BBl 2004 6983). 
 [^art_4-2]: Fassung gemäss Ziff. II des BG vom 13. Dez. 2013 (Aufhebung der Bestimmungen zum Vorauszahlungsvertrag), in Kraft seit 1. Juli 2014 (AS 2014 869; BBl 2013 4631 5793). 
@@ -127,11 +130,12 @@ Bestechen und sich bestechen lassen
 <sup>1</sup> Unlauter handelt, wer:
 
 - a. einem Arbeitnehmer, einem Gesellschafter, einem Beauftragten oder einer anderen Hilfsperson eines Dritten im privaten Sektor im Zusammenhang mit dessen dienstlicher oder geschäftlicher Tätigkeit für eine pflichtwidrige oder eine im Ermessen stehende Handlung oder Unterlassung zu dessen Gunsten oder zu Gunsten eines Dritten einen nicht gebührenden Vorteil anbietet, verspricht oder gewährt;
-- b. als Arbeitnehmer, als Gesellschafter, als Beauftragter oder als andere Hilfsperson eines Dritten im privaten Sektor im Zusammenhang mit seiner dienstlichen oder geschäftlichen Tätigkeit für eine pflichtwidrige oder eine im Ermessen stehende Handlung oder Unterlassung für sich oder einen Dritten einen nicht gebührenden Vorteil fordert, sich versprechen lässt oder annimmt.
+- b.[^art_4a-2] als Arbeitnehmer, als Gesellschafter, als Beauftragter oder als andere Hilfsperson eines Dritten im privaten Sektor im Zusammenhang mit seiner dienstlichen oder geschäftlichen Tätigkeit für eine pflichtwidrige oder eine im Ermessen stehende Handlung oder Unterlassung für sich oder einen Dritten einen nicht gebührenden Vorteil fordert, sich versprechen lässt oder annimmt.
 
 <sup>2</sup> Keine nicht gebührenden Vorteile sind vertraglich vom Dritten genehmigte sowie geringfügige, sozial übliche Vorteile.
 
 [^art_4a-1]: Eingefügt durch Art. 2 Ziff. 1 des BB vom 7. Okt. 2005 über die Genehmigung und die Umsetzung des Strafrechtsübereink. und des Zusatzprot. des Europarates über Korruption, in Kraft seit 1. Juli 2006 (AS 2006 2371; BBl 2004 6983). 
+[^art_4a-2]: Die Berichtigung der RedK der BVers vom 10. Dez. 2015, veröffentlicht am 31. Dez. 2015, betrifft nur den italienischen Text (AS 2015 5999). 
 
 #### Art. 5 Verwertung fremder Leistung <a id="art-5"></a>
 
@@ -182,9 +186,8 @@ Klageberechtigung von Kunden und Organisationen sowie des Bundes[^art_10-1]
 
 <sup>1</sup> Die Klagen gemäss Artikel 9 stehen ebenso den Kunden zu, die durch unlauteren Wettbewerb in ihren wirtschaftlichen Interessen bedroht oder verletzt sind.
 
-<sup>2</sup> Ferner können nach Artikel 9 Absätze 1 und 2 klagen:
+<sup>2</sup> Ferner können nach Artikel 9 Absätze 1 und 2 klagen: a. Berufs- und Wirtschaftsverbände, die nach den Statuten zur Wahrung der wirtschaftlichen Interessen ihrer Mitglieder befugt sind;
 
-- a. Berufs- und Wirtschaftsverbände, die nach den Statuten zur Wahrung der wirtschaftlichen Interessen ihrer Mitglieder befugt sind;
 - b. Organisationen von gesamtschweizerischer oder regionaler Bedeutung, die sich statutengemäss dem Konsumentenschutz widmen;
 - c.[^art_10-2] …
 
@@ -259,8 +262,7 @@ Werden Preise oder Preisreduktionen in der Werbung angezeigt, so richtet sich de
 
 Es ist unzulässig, in irreführender Weise:
 
-- a. Preise bekannt zu geben;
-- b. auf Preisreduktionen hinzuweisen oder
+- a. Preise bekannt zu geben; b. auf Preisreduktionen hinzuweisen oder
 - c. neben dem tatsächlich zu bezahlenden Preis weitere Preise aufzuführen.
 
 ### Art. 19 Auskunftspflicht <a id="art-19"></a>
@@ -288,9 +290,9 @@ Es ist unzulässig, in irreführender Weise:
 
 <sup>2</sup> Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-## 3a. Kapitel:[^3a_kapitel_40_zusammenarbeit_mit_ausländ-1] Zusammenarbeit mit ausländischen Aufsichtsbehörden
+## 3a. Kapitel:[^3a_kapitel_41_zusammenarbeit_mit_ausländ-1] Zusammenarbeit mit ausländischen Aufsichtsbehörden
 
-[^3a_kapitel_40_zusammenarbeit_mit_ausländ-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151). 
+[^3a_kapitel_41_zusammenarbeit_mit_ausländ-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151). 
 
 ### Art. 21 Zusammenarbeit <a id="art-21"></a>
 
@@ -334,9 +336,8 @@ Unlauterer Wettbewerb
 
 ### Art. 24 Verletzung der Pflicht zur Preisbekanntgabe an Konsumenten <a id="art-24"></a>
 
-<sup>1</sup> Wer vorsätzlich:
+<sup>1</sup> Wer vorsätzlich: a.[^art_24-1] die Pflicht zur Preisbekanntgabe (Art. 16) oder zur Grundpreisbekanntgabe (Art. 16a) verletzt;
 
-- a.[^art_24-1] die Pflicht zur Preisbekanntgabe (Art. 16) oder zur Grundpreisbekanntgabe (Art. 16a) verletzt;
 - b. den Vorschriften über die Preisbekanntgabe in der Werbung (Art. 17) zuwiderhandelt;
 - c. in irreführender Weise Preise bekannt gibt (Art. 18);
 - d. die Auskunftspflicht im Zusammenhang mit der Preisbekanntgabe (Art. 19) verletzt;
@@ -383,6 +384,6 @@ Das Bundesgesetz vom 30. September 1943[^art_28-1] über den unlauteren Wettbewe
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. März 198853
+Datum des Inkrafttretens: 1. März 198854
 
-<sup>53</sup> BRB vom 14. Dez. 1987 
+<sup>54</sup> BRB vom 14. Dez. 1987 
