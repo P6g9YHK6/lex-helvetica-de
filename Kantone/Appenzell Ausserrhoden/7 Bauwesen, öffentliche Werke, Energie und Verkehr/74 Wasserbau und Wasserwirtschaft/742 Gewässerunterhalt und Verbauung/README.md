@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [742.1](742.1%20Verordnung%20%C3%BCber%20die%20Grundeigent%C3%BCmerbeitr%C3%A4ge%20bei%20der%20Korrektion%20oder%20Verbauung%E2%80%A6%20%28Perimeterverordnung%29.md) | Verordnung über die Grundeigentümerbeiträge bei der Korrektion oder Verbauung öffentlicher Gewässer | Perimeterverordnung | 1981-06-15 | 2007-01-01 |
+| [742.1](742.1%20Verordnung%20%C3%BCber%20die%20Grundeigent%C3%BCmerbeitr%C3%A4ge%20bei%20der%20Korrektion%20oder%20Verbauung%E2%80%A6%20%28Perimeterverordnung%29.md) | Verordnung über die Grundeigentümerbeiträge bei der Korrektion oder Verbauung öffentlicher Gewässer | Perimeterverordnung | 1981-06-15 | 2016-01-01 |
