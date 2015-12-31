@@ -4,7 +4,7 @@ nr: "VI C/1/1"
 title: "Steuergesetz"
 short: "StG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-C.1.1"
-version_date: "2015-01-01"
+version_date: "2016-01-01"
 type: "Gesetz"
 adopted: "2000-05-07"
 in_force_since: "2005-01-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Steuergesetz
 
-Vom 07.05.2000 (Stand 01.01.2015)
+Vom 07.05.2000 (Stand 01.01.2016)
 
 (Erlassen von der Landsgemeinde am 7. Mai 2000)
 
@@ -153,20 +153,35 @@ Vom 07.05.2000 (Stand 01.01.2015)
 
 ##### Art. 13 Besteuerung nach dem Aufwand <a id="art-13"></a>
 
-<sup>1</sup> Natürliche Personen, die erstmals oder nach mindestens zehnjähriger Landesabwesenheit steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz nehmen und hier keine Erwerbstätigkeit ausüben, haben das Recht, bis zum Ende der laufenden Steuerperiode anstelle der Einkommens- und Vermögenssteuer eine Steuer nach dem Aufwand zu entrichten.
+<sup>1</sup> Natürliche Personen haben das Recht, anstelle der Einkommenssteuer eine Steuer nach dem Aufwand zu entrichten, wenn sie:
 
-<sup>2</sup> Sind diese Personen nicht Schweizer Bürger, steht ihnen das Recht auf Entrichtung der Steuer nach dem Aufwand auch weiterhin zu.
+- 1. nicht das Schweizer Bürgerrecht haben;
+- 2. erstmals oder nach mindestens zehnjähriger Unterbrechung unbeschränkt steuerpflichtig (Art. 3) sind und
+- 3. in der Schweiz keine Erwerbstätigkeit ausüben.
 
-<sup>3</sup> Die Steuer wird nach dem Aufwand des Steuerpflichtigen und seiner Familie bemessen und nach den ordentlichen Steuertarifen berechnet. Sie muss aber mindestens gleich hoch angesetzt werden wie die nach dem ordentlichen Tarif berechneten Steuern vom gesamten Bruttobetrag:
+<sup>2</sup> Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, müssen beide die Voraussetzungen nach Absatz 1 erfüllen.
+
+<sup>3</sup> Die Steuer wird nach den jährlichen, in der Bemessungsperiode im In- und Ausland entstandenen Lebenshaltungskosten der steuerpflichtigen Person und der von ihr unterhaltenen Personen, mindestens aber nach dem höchsten der folgenden Beträge bemessen:
+
+- 1. 400 000 Franken;
+- 2. für Steuerpflichtige mit eigenem Haushalt: dem Siebenfachen des jährlichen Mietzinses oder Eigenmietwerts;
+- 3. für die übrigen Steuerpflichtigen: dem Dreifachen des jährlichen Pensionspreises für Unterkunft und Verpflegung.
+- 4.–6. …
+
+<sup>4</sup> Die Steuer wird nach dem ordentlichen Steuertarif berechnet.
+
+<sup>5</sup> Die Steuer vom Vermögen wird nach einem Vermögen bemessen, das mindestens dem zwanzigfachen massgeblichen Aufwand nach Absatz 3 dieses Artikels entspricht und nach dem ordentlichen Steuersatz berechnet.
+
+<sup>6</sup> Die Steuer nach dem Aufwand wird insgesamt mindestens gleich hoch angesetzt wie die Summe der nach den ordentlichen Tarifen berechneten Einkommens- und Vermögenssteuernvom gesamten Bruttobetrag:
 
 - 1. des in der Schweiz gelegenen unbeweglichen Vermögens und von dessen Einkünften;
 - 2. der in der Schweiz gelegenen Fahrnis und von deren Einkünften;
-- 3. des in der Schweiz angelegten beweglichen Kapitalvermögens, mit Einschluss der grundpfändlich gesicherten Forderungen, und von dessen Einkünften;
+- 3. des in der Schweiz angelegten beweglichen Kapitalvermögens, einschliesslich der grundpfändlich gesicherten Forderungen, und von dessen Einkünften;
 - 4. der in der Schweiz verwerteten Urheberrechte, Patente und ähnlichen Rechte und von deren Einkünften;
 - 5. der Ruhegehälter, Renten und Pensionen, die aus schweizerischen Quellen fliessen;
-- 6. der Einkünfte, für die der Steuerpflichtige aufgrund eines Doppelbesteuerungsabkommens gänzliche oder teilweise Entlastung von ausländischen Steuern beansprucht.
+- 6. der Einkünfte, für die die steuerpflichtige Person aufgrund eines von der Schweiz abgeschlossenen Abkommens zur Vermeidung der Doppelbesteuerung gänzliche oder teilweise Entlastung von ausländischen Steuern beansprucht.
 
-<sup>4</sup> Der Regierungsrat erlässt die zur Erhebung der Steuer nach dem Aufwand erforderlichen Vorschriften. Er kann eine von Absatz 3 abweichende Steuerbemessung und Steuerberechnung vorsehen, wenn dies erforderlich ist, um den in den Absätzen 1 und 2 erwähnten Steuerpflichtigen die Entlastung von den Steuern eines ausländischen Staats zu ermöglichen, mit dem die Schweiz ein Doppelbesteuerungsabkommen abgeschlossen hat.
+<sup>7</sup> Werden Einkünfte aus einem Staat nur dann von dessen Steuern entlastet, wenn die Schweiz diese Einkünfte allein oder mit anderen Einkünften zum Satz des Gesamteinkommens besteuert, so wird die Steuer nicht nur nach den in Absatz 6 bezeichneten Einkünften, sondern auch nach allen aufgrund des betreffenden Doppelbesteuerungsabkommens der Schweiz zugewiesenen Einkommensbestandteilen aus dem Quellenstaat bemessen.
 
 ##### Art. 14 Angehörige diplomatischer und konsularischer Vertretungen <a id="art-14"></a>
 
@@ -195,6 +210,8 @@ Vom 07.05.2000 (Stand 01.01.2015)
 ###### Art. 17 Unselbstständige Erwerbstätigkeit <a id="art-17"></a>
 
 <sup>1</sup> Steuerbar sind alle Einkünfte aus privatrechtlichem oder öffentlich-rechtlichem Arbeitsverhältnis mit Einschluss der Nebeneinkünfte, wie Entschädigungen für Sonderleistungen, Provisionen, Zulagen, Dienstalters- und Jubiläumsgeschenke, Gratifikationen, Trinkgelder, Tantiemen, geldwerte Vorteile aus Mitarbeiterbeteiligungen und andere geldwerte Vorteile.
+
+<sup>1a</sup> Die vom Arbeitgeber getragenen Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, stellen unabhängig von deren Höhe keinen anderen geldwerten Vorteil im Sinne von Absatz 1 dar.
 
 <sup>2</sup> Kapitalabfindungen aus einer mit dem Arbeitsverhältnis verbundenen Vorsorgeeinrichtung oder gleichartige Kapitalabfindungen des Arbeitgebers werden nach Artikel 36 dieses Gesetzes besteuert.
 
@@ -296,13 +313,13 @@ Vom 07.05.2000 (Stand 01.01.2015)
 
 ###### Art. 23 Übrige Einkünfte <a id="art-23"></a>
 
-<sup>1</sup> Steuerbar sind auch
+<sup>1</sup> Steuerbar sind auch:
 
 - 1. alle anderen Einkünfte, die an die Stelle des Einkommens aus Erwerbstätigkeit treten;
 - 2. einmalige oder wiederkehrende Zahlungen bei Tod sowie für bleibende körperliche oder gesundheitliche Nachteile;
 - 3. Entschädigungen für die Aufgabe oder Nichtausübung einer Tätigkeit;
 - 4. Entschädigungen für die Nichtausübung eines Rechtes;
-- 5. Einkünfte aus Lotterien und lotterieähnlichen Veranstaltungen, ausgenommen die Gewinne in Spielbanken gemäss Artikel 24 Ziffer 11 dieses Gesetzes;
+- 5. die einzelnen Gewinne von über 1000 Franken aus einer Lotterie oder einer lotterieähnlichen Veranstaltung, ausgenommen die Gewinne in Spielbanken gemäss Artikel 24 Ziffer 11 dieses Gesetzes;
 - 6. Unterhaltsbeiträge, die ein Steuerpflichtiger bei Scheidung, gerichtlicher oder tatsächlicher Trennung für sich erhält, sowie Unterhaltsbeiträge, die ein Elternteil für die unter seiner elterlichen Sorge oder Obhut stehenden Kinder erhält.
 
 ##### 1.2.2.2. Steuerfreie Einkünfte
@@ -322,7 +339,8 @@ Vom 07.05.2000 (Stand 01.01.2015)
 - 9. die Zahlung von Genugtuungssummen;
 - 9a. der Sold der Milizfeuerwehrleute bis zum Betrag von 5000 Franken für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr, wie Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeine Schadenwehr, Elementarschadenbewältigung. Ausgenommen sind Pauschalzulagen für Kader sowie Funktionszulagen und Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt;
 - 10. die Einkünfte aufgrund der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung;
-- 11. die bei Glücksspielen in Spielbanken gemäss Bundesgesetz über Glücksspiele und Spielbanken erzielten Gewinne.
+- 11. die bei Glücksspielen in Spielbanken gemäss Bundesgesetz über Glücksspiele und Spielbanken erzielten Gewinne;
+- 12. die einzelnen Gewinne bis zu einem Betrag von 1000 Franken aus einer Lotterie oder einer lotterieähnlichen Veranstaltung.
 
 ##### 1.2.2.3. Ermittlung des Reineinkommens
 
@@ -338,7 +356,7 @@ Vom 07.05.2000 (Stand 01.01.2015)
 
 - 1. die notwendigen Kosten für Fahrten zwischen Wohn- und Arbeitsstätte;
 - 2. die notwendigen Mehrkosten für Verpflegung ausserhalb der Wohnstätte und bei Schichtarbeit;
-- 3. die mit dem Beruf zusammenhängenden Weiterbildungs- und Umschulungskosten.
+- 3. die übrigen für die Ausübung des Berufes erforderlichen Kosten; Artikel 31 Absatz 1 Ziffer 12 bleibt vorbehalten.
 
 <sup>2</sup> Für die Berufskosten gemäss Absatz 1 Ziffern 1-3 legt der Regierungsrat Pauschalansätze fest; im Falle von Absatz 1 Ziffern 1 und 3 steht dem Steuerpflichtigen der Nachweis höherer Kosten offen.
 
@@ -352,7 +370,8 @@ Vom 07.05.2000 (Stand 01.01.2015)
 - 2. die verbuchten Rückstellungen für Verpflichtungen, deren Höhe noch unbestimmt ist, oder für unmittelbar drohende Verlustrisiken sowie die Rücklagen für Forschungs- und Entwicklungsaufträge an Dritte bis zu 10 Prozent des steuerbaren Geschäftsertrags, insgesamt jedoch höchstens bis zu 1 Million Franken;
 - 3. die eingetretenen und verbuchten Verluste auf dem Geschäftsvermögen;
 - 4. die Zuwendungen an Vorsorgeeinrichtungen zugunsten des eigenen Personals, sofern jede zweckwidrige Verwendung ausgeschlossen ist;
-- 5. Zinsen auf Geschäftsschulden sowie Zinsen, die auf Beteiligungen nach Artikel 18 Absatz 2 dieses Gesetzes entfallen.
+- 5. Zinsen auf Geschäftsschulden sowie Zinsen, die auf Beteiligungen nach Artikel 18 Absatz 2 dieses Gesetzes entfallen;
+- 6. die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, des eigenen Personals.
 
 <sup>3</sup> Nicht abziehbar sind Zahlungen von Bestechungsgeldern im Sinne des schweizerischen Strafrechts an schweizerische oder fremde Amtsträger.
 
@@ -396,20 +415,28 @@ Vom 07.05.2000 (Stand 01.01.2015)
 - 8. die Krankheits- und Unfallkosten des Steuerpflichtigen und der von ihm unterhaltenen Personen, soweit der Steuerpflichtige die Kosten selbst trägt und diese 3 Prozent der Nettoeinkünfte übersteigen;
 - 8a. die behinderungsbedingten Kosten des Steuerpflichtigen oder der von ihm unterhaltenen Personen mit Behinderungen im Sinne des Behindertengleichstellungsgesetzes vom 13. Dezember 2002, soweit der Steuerpflichtige die Kosten selber trägt;
 - 9. die freiwilligen Leistungen von Geld und übrigen Vermögenswerten an juristische Personen mit Sitz in der Schweiz, die im Hinblick auf ihre öffentlichen oder gemeinnützigen Zwecke von der Steuerpflicht befreit sind (Art. 60 Abs. 1 Ziff. 7), wenn diese Leistungen im Steuerjahr 100 Franken erreichen und insgesamt 20 Prozent der um die Aufwendungen (Art. 26–31) verminderten Einkünfte nicht übersteigen. Im gleichen Umfang abzugsfähig sind entsprechende freiwillige Leistungen an Bund, Kantone, Gemeinden und deren Anstalten (Art. 60 Abs. 1 Ziff. 1–4).
-- 10. die nachgewiesenen Kosten, jedoch höchstens 10 000 Franken, für die Drittbetreuung jedes Kindes, das das 14. Altersjahr noch nicht vollendet hat und mit der steuerpflichtigen Person, die für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten in direktem und kausalem Zusammenhang mit der Erwerbstätigkeit, Ausbildung oder Erwerbsunfähigkeit der steuerpflichtigen Person stehen;
-- 11. die Mitgliederbeiträge und Zuwendungen bis zum Gesamtbetrag von 10 000 Franken an politische Parteien, die:
+- 10. die nachgewiesenen Kosten, jedoch höchstens 10 000 Franken[^art_31-1], für die Drittbetreuung jedes Kindes, das das 14. Altersjahr noch nicht vollendet hat und mit der steuerpflichtigen Person, die für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten in direktem und kausalem Zusammenhang mit der Erwerbstätigkeit, Ausbildung oder Erwerbsunfähigkeit der steuerpflichtigen Person stehen;
+- 11. die Mitgliederbeiträge und Zuwendungen bis zum Gesamtbetrag von 10 000 Franken[^art_31-2] an politische Parteien, die:
   - a. im Parteienregister nach Artikel 76a des Bundesgesetzes vom 17. Dezember 1976 über die politischen Rechte eingetragen sind,
   - b. in einem kantonalen Parlament vertreten sind, oder
   - c. in einem Kanton bei den letzten Wahlen des kantonalen Parlaments mindestens 3 Prozent der Stimmen erreicht haben.
+- 12. die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich der Umschulungskosten, bis zum Gesamtbetrag von 12 000 Franken, sofern:
+  - a. ein erster Abschluss auf der Sekundarstufe II vorliegt, oder
+  - b. das 20. Altersjahr vollendet ist und soweit es sich nicht um die Ausbildungskosten bis zum ersten Abschluss auf der Sekundarstufe II handelt.
 
 <sup>2</sup> Leben Ehegatten in rechtlich und tatsächlich ungetrennter Ehe und erzielen beide ein Erwerbseinkommen, so werden vom niedrigeren Erwerbseinkommen 10 Prozent, jedoch mindestens 3500 Franken und höchstens 10'000 Franken abgezogen. Als Erwerbseinkommen gelten die steuerbaren Einkünfte aus unselbständiger oder selbständiger Erwerbstätigkeit abzüglich der Aufwendungen nach den Artikeln 26–29 und der allgemeinen Abzüge nach Absatz 1 Ziffern 4–6. Bei erheblicher Mitarbeit eines Ehegatten im Beruf, Geschäft oder Gewerbe des andern Ehegatten oder bei gemeinsamer selbständiger Erwerbstätigkeit wird jedem Ehegatten die Hälfte des gemeinsamen Erwerbseinkommens zugewiesen. Eine abweichende Aufteilung ist vom Ehepaar nachzuweisen.
+
+<sup>3</sup> Von den einzelnen Gewinnen aus Lotterien oder lotterieähnlichen Veranstaltungen (Art. 23 Ziff. 5) werden 5 Prozent, jedoch höchstens 5000 Franken, als Einsatzkosten abgezogen.
+
+[^art_31-1]: SBE 2015 47; B RR 10. November 2015, angepasst: 10‘100 Franken.
+[^art_31-2]: SBE 2015 47; B RR 10. November 2015, angepasst: 10‘100 Franken.
 
 ###### Art. 32 Nicht abziehbare Kosten und Aufwendungen <a id="art-32"></a>
 
 <sup>1</sup> Nicht abziehbar sind die übrigen Kosten und Aufwendungen, insbesondere:
 
 - 1. die Aufwendungen für den Unterhalt des Steuerpflichtigen und seiner Familie sowie der durch die berufliche Stellung des Steuerpflichtigen bedingte Privataufwand;
-- 2. die Ausbildungskosten;
+- 2. die Ausbildungskosten bis zum ersten Abschluss auf der Sekundarstufe II;
 - 3. die Aufwendungen für Schuldentilgung;
 - 4. die Aufwendungen für die Anschaffung, Herstellung oder Wertvermehrung von Vermögensgegenständen (einschliesslich der Baukreditzinsen für Liegenschaften);
 - 5. Einkommens-, Vermögens-, Quellen-, Grundstückgewinn-, Erbschafts-, Schenkungs-, Handänderungs- und Vergnügungssteuern sowie gleichartige ausländische Steuern auf Einkommens- und Vermögensteilen, die ausschliesslich im Ausland besteuert werden.
@@ -534,7 +561,7 @@ Vom 07.05.2000 (Stand 01.01.2015)
 
 <sup>2</sup> Der Anspruch auf die ergänzende Vermögenssteuer entsteht mit dem die Steuer auslösenden Ereignis.
 
-###### Art. 41 Aufschub ergänzende Vermögenssteer für landwirtschaftliche Grundstücke <a id="art-41"></a>
+###### Art. 41 Aufschub ergänzende Vermögenssteuer für landwirtschaftliche Grundstücke <a id="art-41"></a>
 
 <sup>1</sup> Die ergänzende Vermögenssteuer wird bei Eigentumswechseln gemäss Artikel 107 Ziffern 1–4 dieses Gesetzes aufgeschoben.
 
@@ -767,7 +794,8 @@ Vom 07.05.2000 (Stand 01.01.2015)
 - 2. die Zuwendungen an Vorsorgeeinrichtungen zugunsten des eigenen Personals, sofern jede zweckwidrige Verwendung ausgeschlossen ist;
 - 3. die freiwilligen Leistungen von Geld und übrigen Vermögenswerten bis zu 20 Prozent des Reingewinns an juristische Personen mit Sitz in der Schweiz, die im Hinblick auf ihre öffentlichen oder gemeinnützigen Zwecke von der Steuerpflicht befreit sind (Art. 60 Abs. 1 Ziff. 7), sowie an Bund, Kantone, Gemeinden und deren Anstalten (Art. 60 Abs. 1 Ziff. 1–4);
 - 4. die Rabatte, Skonti, Umsatzbonifikationen und Rückvergütungen auf dem Entgelt für Lieferungen und Leistungen sowie zur Verteilung an die Versicherten bestimmte Überschüsse von Versicherungsgesellschaften;
-- 5. die Rücklagen für künftige Forschungs- und Entwicklungsaufträge an Dritte bis zu 10 Prozent des steuerbaren Gewinns, insgesamt jedoch höchstens bis 1 Million Franken.
+- 5. die Rücklagen für künftige Forschungs- und Entwicklungsaufträge an Dritte bis zu 10 Prozent des steuerbaren Gewinns, insgesamt jedoch höchstens bis 1 Million Franken;
+- 6. die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, des eigenen Personals.
 
 <sup>2</sup> Nicht zum geschäftsmässig begründeten Aufwand gehören Zahlungen von Bestechungsgeldern im Sinne des schweizerischen Strafrechts an schweizerische oder fremde Amtsträger.
 
@@ -1560,7 +1588,12 @@ Vom 07.05.2000 (Stand 01.01.2015)
 - 3. Verzeichnisse über sämtliche Wertschriften, Forderungen und Schulden;
 - 4. Bescheinigungen über geleistete Beiträge an Einrichtungen der beruflichen Vorsorge und an die ihr gleichgestellten andern Vorsorgeformen, sofern diese nicht mit dem Lohnausweis bescheinigt sind.
 
-<sup>2</sup> Natürliche Personen mit Einkommen aus selbstständiger Erwerbstätigkeit und juristische Personen müssen der Steuererklärung die unterzeichneten Jahresrechnungen (Erfolgsrechnungen und Bilanzen) der Steuerperiode oder, wenn sie nach dem Obligationenrecht nicht zur Führung von Geschäftsbüchern verpflichtet sind, Aufstellungen über Aktiven und Passiven, Einnahmen und Ausgaben sowie Privatentnahmen und Privateinlagen beilegen.
+<sup>2</sup> Natürliche Personen mit Einkommen aus selbstständiger Erwerbstätigkeit und juristische Personen müssen der Steuererklärung beilegen:
+
+- 1. die unterzeichneten Jahresrechnungen (Bilanzen, Erfolgsrechnungen) der Steuerperiode oder
+- 2. bei vereinfachter Buchführung nach Artikel 957 OR: Aufstellungen über Einnahmen und Ausgaben, über die Vermögenslage sowie über Privatentnahmen und -einlagen der Steuerperiode.
+
+<sup>3</sup> Die Art und Weise der Führung und der Aufbewahrung richtet sich nach den Artikeln 957–958 f. OR.
 
 ##### Art. 150 Weitere Mitwirkungspflichten <a id="art-150"></a>
 
@@ -2411,6 +2444,10 @@ wird ohne Rücksicht auf die Strafbarkeit des Steuerpflichtigen mit Busse bestra
 
 <sup>5</sup> Ergeben sich aufgrund der Rechnungsabschlüsse der Gemeinden 2011 Bedürfnisse zur Berichtigung eines Steuerfusses einer politischen Gemeinde, wird der Regierungsrat auf Antrag der Gemeinde einen Steuerfuss genehmigen, der von Absatz 1 dieses Artikels abweicht, wenn die Bedürfnisse zwingend und dringlich sind.
 
+##### Art. 260a Übergangsbestimmung zur Änderung vom 3. Mai 2015 <a id="art-260a"></a>
+
+<sup>1</sup> Für natürliche Personen, die am 1. Januar 2016 nach dem Aufwand besteuert wurden, gilt während fünf Jahren weiterhin Artikel 13 dieses Gesetzes in der bisherigen Fassung.
+
 ### 5.2. Inkrafttreten
 
 #### Art. 261 <a id="art-261"></a>
@@ -2660,10 +2697,44 @@ SBE VII/6 197
 | 04.05.2014 | 01.01.2015 | Art. 190 Abs. 3, 2. | aufgehoben | SBE 2014 37 |
 | 04.05.2014 | 01.01.2015 | Art. 199 Abs. 2 | aufgehoben | SBE 2014 37 |
 | 04.05.2014 | 01.01.2015 | Art. 238 Abs. 3 | geändert | SBE 2014 37 |
+| 03.05.2015 | 01.01.2016 | Art. 13 Abs. 1 | geändert | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 13 Abs. 1, 1. | eingefügt | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 13 Abs. 1, 2. | eingefügt | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 13 Abs. 1, 3. | eingefügt | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 13 Abs. 2 | geändert | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 13 Abs. 3 | geändert | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 13 Abs. 3, 1. | geändert | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 13 Abs. 3, 2. | geändert | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 13 Abs. 3, 3. | geändert | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 13 Abs. 3, 4. | aufgehoben | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 13 Abs. 3, 5. | aufgehoben | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 13 Abs. 3, 6. | aufgehoben | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 13 Abs. 4 | geändert | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 13 Abs. 5 | eingefügt | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 13 Abs. 6 | eingefügt | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 13 Abs. 7 | eingefügt | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 17 Abs. 1a | eingefügt | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 23 Abs. 1 | geändert | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 23 Abs. 1, 5. | geändert | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 24 Abs. 1, 11. | geändert | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 24 Abs. 1, 12. | eingefügt | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 26 Abs. 1, 3. | geändert | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 27 Abs. 2, 5. | geändert | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 27 Abs. 2, 6. | eingefügt | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 31 Abs. 1, 12. | eingefügt | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 31 Abs. 3 | eingefügt | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 32 Abs. 1, 2. | geändert | SBE 2015 16 |
 | 03.05.2015 | 01.01.2015 | Art. 47 Abs. 4 | eingefügt | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 64 Abs. 1, 5. | geändert | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 64 Abs. 1, 6. | eingefügt | SBE 2015 16 |
 | 03.05.2015 | 01.01.2015 | Art. 71 Abs. 1a | aufgehoben | SBE 2015 16 |
 | 03.05.2015 | 01.01.2015 | Art. 71 Abs. 1b | aufgehoben | SBE 2015 16 |
 | 03.05.2015 | 01.01.2015 | Art. 72 Abs. 1 | geändert | SBE 2015 16 |
 | 03.05.2015 | 01.01.2015 | Art. 72 Abs. 2, 2. | geändert | SBE 2015 16 |
 | 03.05.2015 | 01.01.2015 | Art. 72 Abs. 3 | geändert | SBE 2015 16 |
 | 03.05.2015 | 01.01.2015 | Art. 72 Abs. 4 | eingefügt | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 149 Abs. 2 | geändert | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 149 Abs. 2, 1. | eingefügt | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 149 Abs. 2, 2. | eingefügt | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 149 Abs. 3 | eingefügt | SBE 2015 16 |
+| 03.05.2015 | 01.01.2016 | Art. 260a | eingefügt | SBE 2015 16 |
