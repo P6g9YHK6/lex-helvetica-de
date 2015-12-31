@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [611.19](611.19%20Richtplan%20des%20Kantons%20Nidwalden.md) | Richtplan des Kantons Nidwalden |  | 2002-04-17 | 2009-04-01 |
 | [611.191](611.191%20Abbaukonzept.md) | Abbaukonzept |  | 1990-11-13 | 1990-11-13 |
 | [611.2](611.2%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%20%28IVHB%29.md) | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe | IVHB | 2015-01-01 | 2015-01-01 |
+| [611.4](611.4%20Einf%C3%BChrungsverordnung%20zur%20Bundesgesetzgebung%E2%80%A6%20%28Kantonale%20Zweitwohnungsverordnung%2C%20kZWV%29.md) | Einführungsverordnung zur Bundesgesetzgebung über Zweitwohnungen | Kantonale Zweitwohnungsverordnung, kZWV | 2016-01-01 | 2016-01-01 |
 | [611.11_Anhang](611.11_Anhang%20Vollzugsverordnung%20zum%20Planungs-%20und%20Baugesetz%20%28Anhang%2C%20Planungs-%20und%20Bauverordnung%2C%20PBV%29.md) | Vollzugsverordnung zum Planungs- und Baugesetz (Anhang) | Planungs- und Bauverordnung, PBV | 1996-10-01 | 2015-01-01 |
 | [611.12_Anhang](611.12_Anhang%20Verordnung%20%C3%BCber%20die%20Aussen%E2%80%A6%20%28Anhang%20-%20Geb%C3%BChrentarif%20f%C3%BCr%20Gemeinden%2C%20Reklameverordnung%2C%20ReklV%29.md) | Verordnung über die Aussen- und Strassenreklame (Anhang: Gebührentarif für Gemeinden) | Reklameverordnung, ReklV | 1989-07-27 | 1989-07-27 |
 | [611.2_Anhang_1](611.2_Anhang_1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%E2%80%A6%20%28Anhang%201%20-%20Begriffe%20und%20Messweisen%2C%20IVHB%29.md) | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe (Anhang 1: Begriffe und Messweisen) | IVHB | 2015-01-01 | 2015-01-01 |
