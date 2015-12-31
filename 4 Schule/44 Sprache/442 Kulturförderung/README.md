@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -26,6 +26,7 @@
 | [442.127](442.127%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%202016%20f%C3%BCr%20die%20Lesef%C3%B6rderung%20%282015%29.md) | Verordnung des EDI vom 25. November 2015 über das Förderungskonzept 2016 für die Leseförderung |  | 2016-01-01 | 2016-01-01 ([AS 2015 5615](https://fedlex.data.admin.ch/eli/oc/2015/877)) |
 | [442.128](442.128%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%202012%C2%962015%20f%C3%BCr%20die%20Unterst%C3%BCtzung%20kultureller%20Anl%C3%A4sse%E2%80%A6%20%282011%29.md) | Verordnung des EDI vom 29. November 2011 über das Förderungskonzept 20122015 für die Unterstützung kultureller Anlässe und Projekte für ein breites Publikum |  | 2012-01-01 | 2012-01-01 ([AS 2011 6179](https://fedlex.data.admin.ch/eli/oc/2011/863)) |
 | [442.128](442.128%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%202016%20f%C3%BCr%20die%20Unterst%C3%BCtzung%20kultureller%20Anl%C3%A4sse%E2%80%A6%20%282015%29.md) | Verordnung des EDI vom 25. November 2015 über das Förderungskonzept 2016 für die Unterstützung kultureller Anlässe und Projekte für ein breites Publikum |  | 2016-01-01 | 2016-01-01 ([AS 2015 5619](https://fedlex.data.admin.ch/eli/oc/2015/878)) |
+| [442.129](442.129%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%202016%C2%962020%20zur%20Verlagsf%C3%B6rderung%20%282015%29.md) | Verordnung des EDI vom 25. November 2015 über das Förderungskonzept 20162020 zur Verlagsförderung |  | 2016-01-01 | 2016-01-01 ([AS 2015 5623](https://fedlex.data.admin.ch/eli/oc/2015/879)) |
 | [442.132.1](442.132.1%20Gesch%C3%A4ftsordnung%20der%20Stiftung%20Pro%20Helvetia%20%282011%29.md) | Geschäftsordnung vom 23. November 2011 der Stiftung Pro Helvetia |  | 2012-01-01 | 2012-01-01 ([AS 2011 5875](https://fedlex.data.admin.ch/eli/oc/2011/814)) |
 | [442.132.2](442.132.2%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20der%20Stiftung%20Pro%20Helvetia%20%282011%29.md) | Verordnung vom 23. November 2011 über Beiträge der Stiftung Pro Helvetia |  | 2012-01-01 | 2012-01-01 ([AS 2011 5883](https://fedlex.data.admin.ch/eli/oc/2011/815)) |
 | [442.132.3](442.132.3%20Verordnung%20des%20Stiftungsrates%20der%20Stiftung%20Pro%20Helvetia%E2%80%A6%20%28Personalverordnung%20Pro%20Helvetia%29.md) | Verordnung vom 27. Oktober 2011 des Stiftungsrates der Stiftung Pro Helvetia für das Personal der Stiftung Pro Helvetia (Personalverordnung Pro Helvetia) |  | 2012-01-01 | 2012-01-01 ([AS 2011 5629](https://fedlex.data.admin.ch/eli/oc/2011/790)) |
