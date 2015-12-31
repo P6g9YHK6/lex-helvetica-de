@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,8 @@
 |---|---|---|---|---|
 | [442.1](442.1%20Bundesgesetz%20%C3%BCber%20die%20Kulturf%C3%B6rderung%20%28Kulturf%C3%B6rderungsgesetz%2C%20KFG%29.md) | Bundesgesetz vom 11. Dezember 2009 über die Kulturförderung (Kulturförderungsgesetz, KFG) | KFG | 2012-01-01 | 2016-01-01 ([AS 2015 5587](https://fedlex.data.admin.ch/eli/oc/2015/870)) |
 | [442.11](442.11%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Kultur%20%28Kulturf%C3%B6rderungsverordnung%2C%20KFV%29.md) | Verordnung vom 23. November 2011 über die Förderung der Kultur (Kulturförderungsverordnung, KFV) | KFV | 2012-01-01 | 2013-06-11 ([AS 2013 1599](https://fedlex.data.admin.ch/eli/oc/2013/373)) |
-| [442.121](442.121%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%202012%E2%80%932015%20f%C3%BCr%20die%20Unterst%C3%BCtzung%20von%20Museen%2C%20Sammlungen%E2%80%A6.md) | Verordnung des EDI vom 29. November 2011 über das Förderungskonzept 20122015 für die Unterstützung von Museen, Sammlungen und Netzwerken Dritter zur Bewahrung des kulturellen Erbes |  | 2012-01-01 | 2012-01-01 ([AS 2011 6149](https://fedlex.data.admin.ch/eli/oc/2011/856)) |
+| [442.121](442.121%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%202012%E2%80%932015%20f%C3%BCr%20die%20Unterst%C3%BCtzung%20von%20Museen%2C%20Sammlungen%E2%80%A6%20%282011%29.md) | Verordnung des EDI vom 29. November 2011 über das Förderungskonzept 20122015 für die Unterstützung von Museen, Sammlungen und Netzwerken Dritter zur Bewahrung des kulturellen Erbes |  | 2012-01-01 | - |
+| [442.121](442.121%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%202016%E2%80%932017%20f%C3%BCr%20die%20Unterst%C3%BCtzung%20von%20Museen%2C%20Sammlungen%E2%80%A6.md) | Verordnung des EDI vom 25. November 2015 über das Förderungskonzept 20162017 für die Unterstützung von Museen, Sammlungen und Netzwerken Dritter zur Bewahrung des kulturellen Erbes |  | 2016-01-01 | 2016-01-01 ([AS 2015 5591](https://fedlex.data.admin.ch/eli/oc/2015/871)) |
 | [442.122](442.122%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%202012%E2%80%932015%20f%C3%BCr%20die%20F%C3%B6rderung%20der%20musikalischen%20Bildung.md) | Verordnung des EDI vom 29. November 2011 über das Förderungskonzept 20122015 für die Förderung der musikalischen Bildung |  | 2012-01-01 | 2012-01-01 ([AS 2011 6155](https://fedlex.data.admin.ch/eli/oc/2011/857)) |
 | [442.123](442.123%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%202012%E2%80%932015%20f%C3%BCr%20Preise%2C%20Auszeichnungen%20und%20Ank%C3%A4ufe.md) | Verordnung des EDI vom 29. November 2011 über das Förderungskonzept 20122015 für Preise, Auszeichnungen und Ankäufe |  | 2012-01-01 | 2012-01-01 ([AS 2011 6159](https://fedlex.data.admin.ch/eli/oc/2011/858)) |
 | [442.124](442.124%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%202012%E2%80%932015%20f%C3%BCr%20die%20Unterst%C3%BCtzung%20von%20Organisationen%E2%80%A6.md) | Verordnung des EDI vom 29. November 2011 über das Förderungskonzept 20122015 für die Unterstützung von Organisationen professioneller Kulturschaffender |  | 2012-01-01 | 2012-01-01 ([AS 2011 6163](https://fedlex.data.admin.ch/eli/oc/2011/859)) |
