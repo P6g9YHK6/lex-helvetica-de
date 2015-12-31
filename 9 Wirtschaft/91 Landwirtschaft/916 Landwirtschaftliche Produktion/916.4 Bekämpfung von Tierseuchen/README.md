@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -24,7 +24,6 @@
 | [916.443.102.7](916.443.102.7%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Avi%C3%A4ren%20Influenza%20aus%E2%80%A6.md) | Verordnung des BLV vom 4. Dezember 2015 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus Frankreich |  | 2015-12-08 | 2015-12-08 ([AS 2015 5245](https://fedlex.data.admin.ch/eli/oc/2015/844)) |
 | [916.443.105](916.443.105%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Bek%C3%A4mpfung%20der%20infekti%C3%B6sen%20An%C3%A4mie%20der%20Einhufer%20bei%20Equiden%E2%80%A6.md) | Verordnung des BLV vom 13. September 2010 über Massnahmen zur Bekämpfung der infektiösen Anämie der Einhufer bei Equiden aus Rumänien |  | 2010-10-01 | 2013-07-01 ([AS 2013 2127](https://fedlex.data.admin.ch/eli/oc/2013/452)) |
 | [916.443.105.3](916.443.105.3%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20des%20Kleinen%20Beutenk%C3%A4fers%20aus%E2%80%A6.md) | Verordnung des BLV vom 15. Januar 2015 über Massnahmen zur Verhinderung der Einschleppung des Kleinen Beutenkäfers aus Italien |  | 2015-01-16 | 2015-01-16 ([AS 2015 329](https://fedlex.data.admin.ch/eli/oc/2015/40)) |
-| [916.443.106](916.443.106%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Kontrolle%20der%20Ein-%20und%20Durchfuhr%20von%20Tieren%E2%80%A6%20%28EDAV-Kontrollverordnung%29.md) | Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung) |  | 2007-07-01 | 2015-12-12 ([AS 2015 5935](https://fedlex.data.admin.ch/eli/oc/2015/910)) |
 | [916.443.107](916.443.107%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Afrikanischen%20Schweinepest%E2%80%A6.md) | Verordnung des BLV vom 21. Oktober 2014 über Massnahmen zur Verhinderung der Einschleppung der Afrikanischen Schweinepest aus bestimmten Mitgliedstaaten der Europäischen Union |  | 2014-10-22 | 2015-10-14 ([AS 2015 3943](https://fedlex.data.admin.ch/eli/oc/2015/662)) |
 | [916.443.108](916.443.108%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Klassischen%20Schweinepest%E2%80%A6.md) | Verordnung des BLV vom 8. Juli 2014 über Massnahmen zur Verhinderung der Einschleppung der Klassischen Schweinepest aus bestimmten Mitgliedstaaten der Europäischen Union |  | 2014-07-09 | 2014-07-09 ([AS 2014 2259](https://fedlex.data.admin.ch/eli/oc/2014/377)) |
 | [916.443.14](916.443.14%20Verordnung%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Heimtieren%20%28EDAV-Ht%29.md) | Verordnung vom 28. November 2014 über die Ein-, Durch- und Ausfuhr von Heimtieren (EDAV-Ht) | EDAV-Ht | 2014-12-29 | 2016-01-01 ([AS 2015 5201](https://fedlex.data.admin.ch/eli/oc/2015/843)) |
