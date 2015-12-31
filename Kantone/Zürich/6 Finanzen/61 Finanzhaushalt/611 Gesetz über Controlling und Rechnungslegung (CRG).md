@@ -4,7 +4,7 @@ nr: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 short: "CRG"
 link: "https://www.lexfind.ch/fe/de/tol/22892"
-version_date: "2014-11-01"
+version_date: "2016-01-01"
 type: "Gesetz"
 in_force_since: "2001-07-01"
 source_format: "pdf"
@@ -598,7 +598,9 @@ b. der Regierungsrat in den übrigen Fällen.
 
 ### f. Verwendung
 
-#### § 43.[^art_43-1] <a id="art-43"></a>
+#### Zahlungsfristen
+
+##### § 43.[^art_43-1] <a id="art-43"></a>
 
 <sup>1</sup> Der Regierungsrat beschliesst über die Verwendung des Verpflichtungskredits.
 
@@ -608,7 +610,12 @@ b. der Regierungsrat in den übrigen Fällen.
 
 <sup>4</sup> Der Kantonsrat genehmigt die Abrechnung.
 
+§ 43 a.<sup>20</sup>    [^art_43-2] Rechnungen für Leistungen werden innerhalb von 30 Tagen nach Eingang bezahlt, sofern keine kürzere Zahlungsfrist vereinbart wird. Erfordert die Rechnung für eine Bauleistung eine externe Vorprüfung, beträgt die Zahlungsfrist längstens 45 Tage.
+
+<sup>2</sup> In Bezug auf Leistungen und Verbindlichkeiten des Kantons gegenüber den Gemeinden gilt Abs. 1 sinngemäss.
+
 [^art_43-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
+[^art_43-2]: OS 62, 354.
 
 ## D. Rechnungslegung
 
@@ -868,7 +875,7 @@ d. die Erstellung der Staatsfinanzstatistik.
 
 <sup>1</sup> Der Kanton führt einen Sportfonds.
 
-<sup>2</sup> Der Fonds wird aus Gewinnanteilen der Sport-Toto-Gesellschaft sowie 21 Prozent des Ertragsanteils der Genossenschaft Interkantonale Landeslotterie gespiesen.
+<sup>2</sup> Der Fonds wird aus Gewinnanteilen der Sport-Toto-Gesellschaft sowie 30 Prozent des Ertragsanteils der Genossenschaft Interkantonale Landeslotterie gespiesen.<sup>19</sup>
 
 <sup>3</sup> Die Mittel werden vom Regierungsrat für die Förderung des Jugend-, Breiten- und Amateursports verwendet.
 
@@ -944,3 +951,7 @@ Entscheidet der Kantonsrat über ein Gesuch vor dem Inkrafttreten der Änderung 
 <sup>17</sup> Eingefügt durch G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit 1. November 2014.
 
 <sup>18</sup> Fassung gemäss G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit 1. November 2014.
+
+<sup>19</sup> Fassung gemäss G vom 9. März 2015 (OS 70, 271; ABl 2014-07-18). In Kraft seit 1. Januar 2016.
+
+<sup>20</sup> Eingefügt durch G vom 6. Juli 2015 (OS 70, 418; ABl 2014-02-07). In Kraft seit 1. Januar 2016.
