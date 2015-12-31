@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [451.1](451.1%20Gesetz%20%C3%BCber%20den%20Natur-%20und%20Heimatschutz%20%28kNHG%29.md) | Gesetz über den Natur- und Heimatschutz | kNHG | 2000-10-01 | 2014-01-01 |
+| [451.1](451.1%20Gesetz%20%C3%BCber%20den%20Natur-%20und%20Heimatschutz%20%28kNHG%29.md) | Gesetz über den Natur- und Heimatschutz | kNHG | 2000-10-01 | 2016-01-01 |
 | [451.100](451.100%20Verordnung%20%C3%BCber%20den%20Natur-%20und%20Heimatschutz%20%28kNHV%29.md) | Verordnung über den Natur- und Heimatschutz | kNHV | 2000-10-01 | 2012-01-01 ([VS 2017-033](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/314/pdf_file)) |
 | [451.102](451.102%20Verordnung%20betreffend%20Bewirtschaftungsbeitr%C3%A4ge%20an%20die%20Landwirtschaft%20f%C3%BCr%20Leistungen%20zugunsten%E2%80%A6.md) | Verordnung betreffend Bewirtschaftungsbeiträge an die Landwirtschaft für Leistungen zugunsten von Natur und Landschaft |  | 2000-10-01 | 2000-10-01 |
 | [451.111](451.111%20Entscheid%20betreffend%20den%20Schutz%20des%20Aletschwaldes%2C%20Gemeinde%20Riederalp.md) | Entscheid betreffend den Schutz des Aletschwaldes, Gemeinde Riederalp |  | 1933-05-05 | 2011-06-17 |
