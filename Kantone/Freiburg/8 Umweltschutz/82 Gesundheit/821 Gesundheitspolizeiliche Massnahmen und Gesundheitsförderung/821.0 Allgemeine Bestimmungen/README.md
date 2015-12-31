@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -23,6 +23,7 @@
 | [821.0.22](821.0.22%20Verordnung%20%C3%BCber%20das%20Register%20f%C3%BCr%20das%20kantonale%20Programm%20zur%20Fr%C3%BCherkennung%20von%20Brustkrebs%20durch%E2%80%A6.md) | Verordnung über das Register für das kantonale Programm zur Früherkennung von Brustkrebs durch Mammographie |  | 2003-11-01 | 2013-09-01 |
 | [821.0.222](821.0.222%20Verordnung%20GSD%20%C3%BCber%20die%20Verwendung%20der%20Personendaten%20von%20Frauen%2C%20die%20nicht%20am%20kantonalen%20Programm%E2%80%A6.md) | Verordnung GSD über die Verwendung der Personendaten von Frauen, die nicht am kantonalen Programm zur Früherkennung von Brustkrebs durch Mammographie teilnehmen |  | 2008-07-01 | 2008-07-01 |
 | [821.0.31](821.0.31%20Verordnung%20%C3%BCber%20das%20sanit%C3%A4tsdienstliche%20F%C3%BChrungsorgan.md) | Verordnung über das sanitätsdienstliche Führungsorgan |  | 2013-09-01 | 2013-09-01 ([FR 2013_116](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3849/pdf_file)) |
+| [821.0.41](821.0.41%20Verordnung%20%C3%BCber%20die%20Sanit%C3%A4tsnotruf-Zentrale%20144.md) | Verordnung über die Sanitätsnotruf-Zentrale 144 |  | 2016-01-01 | 2016-01-01 ([FR 2016_004](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4459/pdf_file)) |
 | [821.0.61](821.0.61%20Verordnung%20%C3%BCber%20den%20Tarif%20der%20Geb%C3%BChren%20im%20Zusammenhang%20mit%20der%20Anwendung%20des%20Gesundheitsgesetzes.md) | Verordnung über den Tarif der Gebühren im Zusammenhang mit der Anwendung des Gesundheitsgesetzes |  | 2011-07-01 | 2013-01-01 ([FR 2012_115](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3575/pdf_file)) |
 | [821.0.81](821.0.81%20Verordnung%20%C3%BCber%20die%20schul%C3%A4rztliche%20Betreuung%20im%20Kindergarten.md) | Verordnung über die schulärztliche Betreuung im Kindergarten |  | 2004-09-01 | 2008-01-01 ([FR 2007_117](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1101/pdf_file)) |
 | [821.0.82](821.0.82%20Verordnung%20%C3%BCber%20die%20schul%C3%A4rztliche%20Betreuung%20in%20der%20Primarschule.md) | Verordnung über die schulärztliche Betreuung in der Primarschule |  | 2005-02-01 | 2006-09-01 |
