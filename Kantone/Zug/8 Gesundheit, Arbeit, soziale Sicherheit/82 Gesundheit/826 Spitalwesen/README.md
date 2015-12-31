@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [826.162](826.162%20Konkordat%20der%20Kantone%20Uri%2C%20Schwyz%20und%20Zug%20betreffend%20die%20Psychiatrische%20Klinik%E2%80%A6%20%28Psychiatriekonkordat%29.md) | Konkordat der Kantone Uri, Schwyz und Zug betreffend die Psychiatrische Klinik Oberwil-Zug | Psychiatriekonkordat | 1983-01-01 | 1983-01-01 ([ZG 22/68](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2123/pdf_file)) |
 | [826.192](826.192%20Geb%C3%BChrentarif%20f%C3%BCr%20die%20Ben%C3%BCtzung%20des%20Rettungsdienstes.md) | Gebührentarif für die Benützung des Rettungsdienstes |  | 2004-09-01 | 2016-01-01 ([ZG 2015/055](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2400/pdf_file)) |
 | [826.192.2](826.192.2%20Geb%C3%BChrentarif%20des%20Rettungsdienstes%20f%C3%BCr%20Hilfeleistungseins%C3%A4tze%20ohne%20medizinische%20Versorgung%20bei%E2%80%A6.md) | Gebührentarif des Rettungsdienstes für Hilfeleistungseinsätze ohne medizinische Versorgung bei Alarmierung über das Notrufsystem des Schweizerischen Roten Kreuzes |  | 2004-01-01 | 2004-01-01 ([ZG 28/7](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/12/pdf_file)) |
+| [826.192.3](826.192.3%20Geb%C3%BChrentarif%E2%80%A6%20%28Material%2C%20Administration%2C%20Reinigung%2C%20Geb%C3%BChrentarif%20Zusatzaufwendungen%20RDZ%29.md) | Gebührentarif für Zusatzaufwendungen bei der Benützung des Rettungsdienstes (Material, Administration, Reinigung) | Gebührentarif Zusatzaufwendungen RDZ | 2016-01-01 | 2016-01-01 ([ZG 2015/075](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2421/pdf_file)) |
 | [826.25](826.25%20Gesetz%20%C3%BCber%20die%20Ausrichtung%20kantonaler%20Mutterschaftsbeitr%C3%A4ge.md) | Gesetz über die Ausrichtung kantonaler Mutterschaftsbeiträge |  | 2003-01-01 | 2013-01-01 ([ZG 2013/004](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1932/pdf_file)) |
 | [826.14-A1](826.14-A1%20Kantonsratsbeschluss%20betreffend%20%C3%9Cbernahme%20des%20B%C3%BCrgerspitals%20und%20der%20Schwesternschule%20am%20B%C3%BCrgerspital%E2%80%A6.md) | Kantonsratsbeschluss betreffend Übernahme des Bürgerspitals und der Schwesternschule am Bürgerspital Zug (Anhang: Vertrag betreffend Abtretung des Bürgerspitals und der Schwesternschule am Bürgerspital Zug) |  | 1981-01-01 | 1981-01-01 ([ZG 22/4](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2187/pdf_file)) |
 | [826.153-A1](826.153-A1%20Vereinbarung%20der%20Innerschweizer%20Kantone%20%C3%BCber%20Ausbildungen%20f%C3%BCr%20Berufe%20des%20Gesundheitswesens%20%28Anhang%29.md) | Vereinbarung der Innerschweizer Kantone über Ausbildungen für Berufe des Gesundheitswesens (Anhang) |  | 2005-04-29 | 2005-04-29 |
