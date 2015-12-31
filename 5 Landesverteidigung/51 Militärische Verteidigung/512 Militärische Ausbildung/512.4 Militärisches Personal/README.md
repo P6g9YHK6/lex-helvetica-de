@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [512.413](512.413%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Berufsunteroffiziersschule%20der%20Armee.md) | Verordnung des VBS vom 23. Juni 2005 über die Berufsunteroffiziersschule der Armee |  | 2005-07-01 | 2005-07-01 ([AS 2005 2505](https://fedlex.data.admin.ch/eli/oc/2005/427)) |
+| [512.413](512.413%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Ausbildung%20der%20Berufsunteroffiziere%20der%20Armee%20%28VABUA%29.md) | Verordnung des VBS vom 7. Dezember 2015 über die Ausbildung der Berufsunteroffiziere der Armee (VABUA) | VABUA | 2016-01-01 | 2016-01-01 ([AS 2015 5075](https://fedlex.data.admin.ch/eli/oc/2015/831)) |
