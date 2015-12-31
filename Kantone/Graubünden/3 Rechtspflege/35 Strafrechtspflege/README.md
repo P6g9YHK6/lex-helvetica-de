@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [350.100](350.100%20Einf%C3%BChrungsgesetz%20zur%20Schweizerischen%20Strafprozessordnung%20%28EGzStPO%29.md) | Einführungsgesetz zur Schweizerischen Strafprozessordnung | EGzStPO | 2008-05-01 | 2013-01-01 ([GR 2012-055](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2677/pdf_file)) |
+| [350.100](350.100%20Einf%C3%BChrungsgesetz%20zur%20Schweizerischen%20Strafprozessordnung%20%28EGzStPO%29.md) | Einführungsgesetz zur Schweizerischen Strafprozessordnung | EGzStPO | 2008-05-01 | 2016-01-01 ([GR 2015-005](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2992/pdf_file)) |
 | [350.110](350.110%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zur%20Schweizerischen%20Strafprozessordnung%20%28RVzEGzStPO%29.md) | Verordnung zum Einführungsgesetz zur Schweizerischen Strafprozessordnung | RVzEGzStPO | 2011-01-01 | 2014-01-01 ([GR 2013-034](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2815/pdf_file)) |
 | [350.140](350.140%20Verordnung%20%C3%BCber%20die%20Leumundszeugnisse.md) | Verordnung über die Leumundszeugnisse |  | 1992-09-01 | 2011-01-01 |
 | [350.150](350.150%20Verordnung%20zur%20DNA-Profil-Gesetzgebung%20des%20Bundes.md) | Verordnung zur DNA-Profil-Gesetzgebung des Bundes |  | 2008-01-01 | 2010-01-01 |
