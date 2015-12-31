@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [221.214.1](221.214.1%20Bundesgesetz%20%C3%BCber%20den%20Konsumkredit%20%28KKG%29.md) | Bundesgesetz vom 23. März 2001 über den Konsumkredit (KKG) | KKG | 2003-01-01 | 2003-01-01 ([AS 2002 3846](https://fedlex.data.admin.ch/eli/oc/2002/593)) |
+| [221.214.1](221.214.1%20Bundesgesetz%20%C3%BCber%20den%20Konsumkredit%20%28KKG%29.md) | Bundesgesetz vom 23. März 2001 über den Konsumkredit (KKG) | KKG | 2003-01-01 | 2016-01-01 ([AS 2015 4107](https://fedlex.data.admin.ch/eli/oc/2015/689)) |
 | [221.214.11](221.214.11%20Verordnung%20zum%20Konsumkreditgesetz%20%28VKKG%29.md) | Verordnung vom 6. November 2002 zum Konsumkreditgesetz (VKKG) | VKKG | 2003-01-01 | 2006-03-01 ([AS 2006 95](https://fedlex.data.admin.ch/eli/oc/2006/26)) |
