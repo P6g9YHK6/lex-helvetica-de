@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [215.341](215.341%20Gesetz%20%C3%BCber%20die%20amtliche%20Vermessung%20%28AVG%29.md) | Gesetz über die amtliche Vermessung | AVG | 1996-09-01 | 2010-01-01 ([BE 15-086](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2745/pdf_file)) |
+| [215.341](215.341%20Kantonales%20Geoinformationsgesetz%20%28KGeolG%29.md) | Kantonales Geoinformationsgesetz | KGeolG | 1996-09-01 | 2016-01-01 ([BE 15-086](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2745/pdf_file)) |
 | [215.341.1](215.341.1%20Kantonale%20Verordnung%20%C3%BCber%20die%20amtliche%20Vermessung%20%28KVAV%29.md) | Kantonale Verordnung über die amtliche Vermessung | KVAV | 2005-04-01 | 2013-01-01 |
 | [215.341.2](215.341.2%20Geodatenverordnung%20%28GeoV%29.md) | Geodatenverordnung | GeoV | 2005-07-01 | 2015-01-01 ([BE 15-095](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2763/pdf_file)) |
 | [215.341.3](215.341.3%20Verordnung%20%C3%BCber%20die%20Nomenklaturkommission%20%28NKV%29.md) | Verordnung über die Nomenklaturkommission | NKV | 2011-01-01 | 2011-01-01 |
