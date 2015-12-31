@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [134.11](134.11%20Verordnung%20%C3%BCber%20die%20Mediation%20in%20Zivil-%2C%20Straf-%20und%20Jugendstrafsachen%20%28MedV%29.md) | Verordnung über die Mediation in Zivil-, Straf- und Jugendstrafsachen | MedV | 2011-01-01 | 2011-01-01 ([FR 2010_154](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1157/pdf_file)) |
+| [134.11](134.11%20Verordnung%20%C3%BCber%20die%20Mediation%20in%20Zivil-%2C%20Straf-%20und%20Jugendstrafsachen%20%28MedV%29.md) | Verordnung über die Mediation in Zivil-, Straf- und Jugendstrafsachen | MedV | 2011-01-01 | 2016-01-01 ([FR 2015_133](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4411/pdf_file)) |
