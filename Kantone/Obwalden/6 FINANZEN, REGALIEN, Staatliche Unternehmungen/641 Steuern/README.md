@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -23,6 +23,7 @@
 | [641.418](641.418%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Errichtung%20des%20steuerlichen%20Nachlassinventars.md) | Ausführungsbestimmungen über die Errichtung des steuerlichen Nachlassinventars |  | 2001-01-01 | 2001-01-01 ([OW OGS 2001, 031 - ABl 2001, 381](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/346/pdf_file)) |
 | [641.419](641.419%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20Steuerbezug.md) | Ausführungsbestimmungen über den Steuerbezug |  | 2002-01-01 | 2014-01-01 ([OW OGS 2013, 045 - ABl 2013, 1785](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3888/pdf_file)) |
 | [641.420](641.420%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Steuerveranlagung.md) | Ausführungsbestimmungen über die Steuerveranlagung |  | 2006-01-01 | 2016-01-01 ([OW OGS 2015, 058 - ABl 2015, 1884](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4015/pdf_file)) |
+| [641.421](641.421%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Digitalisierung%20von%20Steuerakten.md) | Ausführungsbestimmungen über die Digitalisierung von Steuerakten |  | 2016-01-01 | 2016-01-01 ([OW OGS 2015, 068 - ABl 2015, 2154](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4025/pdf_file)) |
 | [641.422](641.422%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20Steuerstrategieausgleich%202012%20bis%202015.md) | Ausführungsbestimmungen über den Steuerstrategieausgleich 2012 bis 2015 |  | 2003-01-01 | 2012-01-01 ([OW OGS 2011, 069 - ABl 2011, 2023](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/108/pdf_file)) |
 | [641.423](641.423%20Ausf%C3%BChrungsbestimmungen%20zur%20%C3%BCbergangsrechtlichen%20Erg%C3%A4nzung%E2%80%A6%20%28Besteuerung%20von%20Mitarbeiterbeteiligungen%29.md) | Ausführungsbestimmungen zur übergangsrechtlichen Ergänzung des Steuergesetzes an das Steuerharmonisierungsgesetz (Besteuerung von Mitarbeiterbeteiligungen) |  | 2013-01-01 | 2013-01-01 |
 | [641.424](641.424%20Ausf%C3%BChrungsbestimmungen%20zur%20%C3%BCbergangsrechtlichen%20Erg%C3%A4nzung%20des%20Steuergesetzes%E2%80%A6.md) | Ausführungsbestimmungen zur übergangsrechtlichen Ergänzung des Steuergesetzes an das Steuerharmonisierungsgesetz (Vereinfachung bei der Besteuerung von Lotteriegewinnen) |  | 2014-01-01 | 2014-01-01 |
