@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -26,3 +26,4 @@
 | [751.14-A1](751.14-A1%20Gesetz%20%C3%BCber%20Strassen%20und%20Wege%20%28Anhang%201%20-%20Verzeichnis%20der%20Kantonsstrassen%20gem%C3%A4ss%20%C2%A7%205%20GSW%29.md) | Gesetz über Strassen und Wege (Anhang 1: Verzeichnis der Kantonsstrassen gemäss § 5 GSW) | GSW | 2010-02-20 | 2014-12-06 ([ZG 2014/064](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2332/pdf_file)) |
 | [751.14-A2](751.14-A2%20Gesetz%20%C3%BCber%20Strassen%20und%20Wege%20%28Anhang%202%20-%20Verzeichnis%20der%20Radstrecken%20gem%C3%A4ss%20%C2%A7%205%20GSW%29.md) | Gesetz über Strassen und Wege (Anhang 2: Verzeichnis der Radstrecken gemäss § 5 GSW) | GSW | 2012-01-01 | 2012-01-01 ([ZG 29/65](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/307/pdf_file)) |
 | [751.14-A3](751.14-A3%20Gesetz%20%C3%BCber%20Strassen%20und%20Wege%20%28Anhang%203%20-%20Verzeichnis%20der%20Wanderwege%20gem%C3%A4ss%20%C2%A7%205%20GSW%29.md) | Gesetz über Strassen und Wege (Anhang 3: Verzeichnis der Wanderwege gemäss § 5 GSW) | GSW | 2012-01-01 | 2012-01-01 ([ZG 29/65](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/307/pdf_file)) |
+| [751.21-A1](751.21-A1%20Verordnung%20%C3%BCber%20den%20Strassenverkehr%20und%20die%20Strassensignalisation%20%28Anhang%201%29.md) | Verordnung über den Strassenverkehr und die Strassensignalisation (Anhang 1) |  | 2016-01-01 | 2016-01-01 ([ZG 2015/073](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2419/pdf_file)) |
