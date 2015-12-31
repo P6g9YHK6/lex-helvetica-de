@@ -4,7 +4,7 @@ nr: "282"
 title: "Verordnung über das Anwaltspraktikum und die für die Ausübung des Anwaltsberufes erforderlichen Prüfungen"
 short: "APV"
 link: "https://srl.lu.ch/app/de/texts_of_law/282"
-version_date: "2013-06-01"
+version_date: "2016-01-01"
 type: "Verordnung"
 adopted: "2002-05-16"
 in_force_since: "2002-06-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (APV)
 
-vom 16.05.2002 (Stand 01.06.2013)
+vom 16.05.2002 (Stand 01.01.2016)
 
 Das Obergericht des Kantons Luzern,
 
@@ -310,7 +310,7 @@ beschliesst:
 
 ### § 36 Gebühr für die Anwaltsprüfung und die Eignungsprüfung <a id="art-36"></a>
 
-<sup>1</sup> Die Prüfungsgebühr beträgt 1500 Franken.
+<sup>1</sup> Die Prüfungsgebühr beträgt 2000 Franken.
 
 <sup>2</sup> Wird die schriftliche Prüfung trotz Zulassung nicht angetreten, geht ein Betrag von 200 Franken an die Unkosten. Wird die mündliche Prüfung nicht angetreten, verfällt die ganze Gebühr.
 
@@ -371,3 +371,4 @@ G 2002 155
 | 14.12.2012 | 01.01.2013 | § 7 | geändert | G 2012 429 |
 | 14.12.2012 | 01.01.2013 | § 29 Abs. 1 | geändert | G 2012 429 |
 | 14.12.2012 | 01.01.2013 | § 33 Abs. 1 | geändert | G 2012 429 |
+| 12.10.2015 | 01.01.2016 | § 36 Abs. 1 | geändert | G 2015 247 |
