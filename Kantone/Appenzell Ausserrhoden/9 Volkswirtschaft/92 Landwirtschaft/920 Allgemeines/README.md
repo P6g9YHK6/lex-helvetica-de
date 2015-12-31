@@ -12,7 +12,7 @@
 | [920.11](920.11%20Pflanzenschutzverordnung.md) | Pflanzenschutzverordnung |  | 1999-01-01 | 2016-01-01 |
 | [920.12](920.12%20Verordnung%20%C3%BCber%20die%20Strukturverbesserungen%20in%20der%20Landwirtschaft%20%28Strukturverbesserungsverordnung%29.md) | Verordnung über die Strukturverbesserungen in der Landwirtschaft | Strukturverbesserungsverordnung | 2000-01-01 | 2016-01-01 |
 | [920.121](920.121%20Gesch%C3%A4ftsreglement%20f%C3%BCr%20die%20Landwirtschaftliche%20Kreditkasse%20Appenzell%20Ausserrhoden.md) | Geschäftsreglement für die Landwirtschaftliche Kreditkasse Appenzell Ausserrhoden |  | 2000-09-12 | 2000-09-12 |
-| [920.13](920.13%20Verordnung%20%C3%BCber%20die%20Alpwirtschaft%20%28AWV%29.md) | Verordnung über die Alpwirtschaft | AWV | 2000-01-01 | 2000-01-01 |
+| [920.13](920.13%20Verordnung%20%C3%BCber%20die%20Alpwirtschaft%20%28AWV%29.md) | Verordnung über die Alpwirtschaft | AWV | 2000-01-01 | 2016-01-01 |
 | [920.14](920.14%20Verordnung%20%C3%BCber%20die%20Tierzucht%20%28TZV%29.md) | Verordnung über die Tierzucht | TZV | 2000-01-01 | 2000-01-01 |
 | [920.15](920.15%20Kantonale%20%C3%96ko-Qualit%C3%A4tsverordnung%20%28K%C3%96QV%29.md) | Kantonale Öko-Qualitätsverordnung | KÖQV | 2003-02-18 | 2009-04-01 |
 | [920.16](920.16%20Kantonale%20Weinverordnung%20%28kWeinV%29.md) | Kantonale Weinverordnung | kWeinV | 2013-03-01 | 2013-03-01 |
