@@ -16,4 +16,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [855.11](855.11%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%E2%80%A6%20%28Kantonale%20Risikoaktivit%C3%A4tenverordnung%2C%20kRiskV%29.md) | Einführungsverordnung zum Bundesgesetz über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten | Kantonale Risikoaktivitätenverordnung, kRiskV | 2014-01-01 | 2014-01-01 |
+| [855.11](855.11%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%E2%80%A6%20%28Kantonale%20Risikoaktivit%C3%A4tenverordnung%2C%20kRiskV%29.md) | Einführungsverordnung zum Bundesgesetz über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten | Kantonale Risikoaktivitätenverordnung, kRiskV | 2014-01-01 | 2016-01-01 |
