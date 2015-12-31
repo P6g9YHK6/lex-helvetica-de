@@ -4,7 +4,7 @@ nr: "350"
 title: "Gesetz über die Luzerner Polizei"
 short: "PolG"
 link: "https://srl.lu.ch/app/de/texts_of_law/350"
-version_date: "2013-10-01"
+version_date: "2016-01-01"
 type: "Gesetz"
 adopted: "1998-01-27"
 in_force_since: "2005-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PolG)
 
-vom 27.01.1998 (Stand 01.10.2013)
+vom 27.01.1998 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -402,18 +402,36 @@ einen Rechtsbeistand bestellen, wenn gegen sie wegen einer Handlung, die sie in 
 
 ## 7 Gebühren
 
-### § 32 <a id="art-32"></a>
+### § 32 Grundsätze <a id="art-32"></a>
 
 <sup>1</sup> Die Luzerner Polizei erhebt Gebühren gemäss den Bestimmungen des Gebührengesetzes vom 14. September 1993[^art_32-1].
 
-<sup>2</sup> Insbesondere kann sie
+<sup>2</sup> Insbesondere kann sie ausserordentliche Aufwendungen, die bei einem Polizeieinsatz entstehen, der Verursacherin oder dem Verursacher in Rechnung stellen, namentlich wenn diese Aufwendungen vorsätzlich oder grobfahrlässig verursacht werden oder wenn sie in überwiegend privatem Interesse liegen.
 
-- a. für ihre Aufwendungen bei Grossveranstaltungen, die einen aufwendigen Ordnungsdienst, Verkehrsmassnahmen oder Polizeischutz erfordern, von den Veranstalterinnen und Veranstaltern eine Gebühr erheben und
-- b. ausserordentliche Aufwendungen, die bei einem Polizeieinsatz entstehen, namentlich wenn sie vorsätzlich oder grobfahrlässig verursacht werden oder wenn sie in überwiegend privatem Interesse liegen, der Verursacherin oder dem Verursacher in Rechnung stellen.
+- a. …
+- b. …
 
 <sup>3</sup> Der Regierungsrat regelt das Nähere in einer Verordnung.
 
 [^art_32-1]: SRL Nr. [680](https://srl.lu.ch/data/680/de)
+
+### § 32a Kostenersatz bei Veranstaltungen <a id="art-32a"></a>
+
+<sup>1</sup> Bei Veranstaltungen mit kommerziellem Zweck stellt die Luzerner Polizei dem Veranstalter die Kosten des Polizeieinsatzes in Rechnung.
+
+<sup>2</sup> Bei Veranstaltungen mit ganz oder teilweise ideellem Zweck stellt die Luzerner Polizei im Einvernehmen mit dem Justiz- und Sicherheitsdepartement je nach Anteil des ideellen Zwecks reduzierte Kosten in Rechnung. Bei Kundgebungen wird unter Vorbehalt von § 32b auf die Rechnungstellung verzichtet.
+
+<sup>3</sup> Der Regierungsrat bestimmt in der Verordnung die Anzahl Einsatzstunden, die im Rahmen der polizeilichen Grundversorgung unentgeltlich erbracht werden.
+
+### § 32b Kostenersatz bei Veranstaltungen mit Gewaltausübung <a id="art-32b"></a>
+
+<sup>1</sup> Bei Veranstaltungen, bei denen Gewalt an Personen oder Sachen verübt wurde, können dem Veranstalter und den an der Gewaltausübung beteiligten Personen zusätzlich zum Kostenersatz nach § 32a die Kosten des Polizeieinsatzes ab Beginn der Gewaltausübung in Rechnung gestellt werden.
+
+<sup>2</sup> Die Kosten des Polizeieinsatzes ab Beginn der Gewaltausübung werden zu höchstens 40 Prozent auf den Veranstalter und zu 60 Prozent auf die an der Gewaltausübung beteiligten Personen aufgeteilt.
+
+<sup>3</sup> Der Veranstalter wird nur kostenpflichtig, wenn er nicht über die erforderliche Bewilligung verfügt oder Bewilligungsauflagen vorsätzlich oder grobfahrlässig nicht eingehalten hat. Je nach Einhaltung der Bewilligungsauflagen ist der vom Veranstalter zu tragende Anteil zu reduzieren. Dem Veranstalter können höchstens 30 000 Franken in Rechnung gestellt werden.
+
+<sup>4</sup> Der Anteil, der von den an der Gewaltausübung beteiligten Personen zu tragen ist, wird zu gleichen Teilen auf die einzelnen Personen aufgeteilt. Einer einzelnen Person können höchstens 30 000 Franken in Rechnung gestellt werden.
 
 ## 8 Schlussbestimmungen
 
@@ -467,3 +485,9 @@ K 1998 262 | G 1998 233
 | 13.12.2011 | 01.01.2013 | § 17 | geändert | G 2012 45 |
 | 17.06.2013 | 01.10.2013 | § 15a | eingefügt | G 2013 341 |
 | 17.06.2013 | 01.10.2013 | § 15b | eingefügt | G 2013 341 |
+| 22.06.2015 | 01.01.2016 | § 32 | Titel geändert | G 2015 229 |
+| 22.06.2015 | 01.01.2016 | § 32 Abs. 2 | geändert | G 2015 229 |
+| 22.06.2015 | 01.01.2016 | § 32 Abs. 2, a. | aufgehoben | G 2015 229 |
+| 22.06.2015 | 01.01.2016 | § 32 Abs. 2, b. | aufgehoben | G 2015 229 |
+| 22.06.2015 | 01.01.2016 | § 32a | eingefügt | G 2015 229 |
+| 22.06.2015 | 01.01.2016 | § 32b | eingefügt | G 2015 229 |
