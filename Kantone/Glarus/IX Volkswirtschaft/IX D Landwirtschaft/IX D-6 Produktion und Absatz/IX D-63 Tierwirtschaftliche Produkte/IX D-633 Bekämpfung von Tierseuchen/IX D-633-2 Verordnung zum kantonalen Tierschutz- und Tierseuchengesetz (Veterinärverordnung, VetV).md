@@ -2,9 +2,9 @@
 canton: "GL"
 nr: "IX D/633/2"
 title: "Verordnung zum kantonalen Tierschutz- und Tierseuchengesetz"
-short: "Veterinärverordnung"
+short: "Veterinärverordnung, VetV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-D.633.2"
-version_date: "2014-02-11"
+version_date: "2016-01-01"
 type: "Verordnung"
 adopted: "2013-09-17"
 in_force_since: "1997-01-01"
@@ -13,9 +13,9 @@ source_format: "lexwork"
 
 # Verordnung zum kantonalen Tierschutz- und Tierseuchengesetz
 
-(Veterinärverordnung)
+(Veterinärverordnung, VetV)
 
-Vom 17.09.2013 (Stand 11.02.2014)
+Vom 17.09.2013 (Stand 01.01.2016)
 
 Der Regierungsrat,
 
@@ -238,15 +238,15 @@ verordnet:
 
 ### Art. 26 Melde- und Registrierstelle; Vereinbarung <a id="art-26"></a>
 
-<sup>1</sup> Als Melde- und Registrierstelle für Hunde wird die Animal Identity Service AG (ANIS), Bern, bezeichnet.
+<sup>1</sup> Das Departement bezeichnet eine Melde- und Registrierstelle für Hunde.
 
-<sup>2</sup> Das Departement schliesst mit der ANIS die entsprechende Vereinbarung ab.
+<sup>2</sup> Es schliesst mit ihr eine entsprechende Vereinbarung ab.
 
 ### Art. 27 Stammdaten; Datenerfassung und Datenzugriff der Gemeinden <a id="art-27"></a>
 
-<sup>1</sup> Als Stammdaten registriert werden die in Artikel 16 Absatz 3 der eidgenössischen Tierseuchenverordnung aufgeführten Daten.
+<sup>1</sup> Als Stammdaten registriert werden die in Artikel 16 Absatz 4 der eidgenössischen Tierseuchenverordnung aufgeführten Daten.
 
-<sup>2</sup> Das Departement kann in der Vereinbarung mit ANIS vorsehen, dass zusätzlich zu den Daten gemäss Absatz 1 folgende Angaben registriert werden:
+<sup>2</sup> Das Departement kann in der Vereinbarung mit der Melde- und Registrierstelle vorsehen, dass zusätzlich zu den Daten gemäss Absatz 1 folgende Angaben registriert werden:
 
 - a. die Erlangung der bundesrechtlich vorgeschriebenen Sachkundenachweise;
 - b. die Erteilung der Bewilligung zur Haltung eines Hundes mit erhöhtem Gefährdungspotenzial oder zur Mehrhundehaltung mit dem Bewilligungsdatum;
@@ -260,13 +260,13 @@ verordnet:
 
 ### Art. 29 Zugriffsberechtigung weiterer Stellen <a id="art-29"></a>
 
-<sup>1</sup> Der Glarner Kantonale Tierschutzverein sowie alle Inhaber oder Inhaberinnen von Bewilligungen zur selbstständigen Berufsausübung als Tierärztin oder als Tierarzt im Kanton sind ermächtigt, Einzelabfragen in der ANIS vorzunehmen.
+<sup>1</sup> Der Glarner Kantonale Tierschutzverein und alle zur selbstständigen Berufsausübung im Kanton Glarus berechtigten Tierärzte und Tierärztinnen dürfen Einzelabfragen in der Datenbank vornehmen.
 
 <sup>2</sup> Umfassende Nutzungsrechte an den Dienstleistungen der Datenbank haben der kantonstierärztliche Dienst, das Departement und die Gemeinden.
 
 ### Art. 30 Meldepflichten des Kantonstierarztes oder der Kantonstierärztin <a id="art-30"></a>
 
-<sup>1</sup> Der Kantonstierarzt meldet der ANIS beziehungsweise der vom Departement bestimmten Stelle rechtskräftig verfügte Massnahmen zu verhaltensauffälligen Hunden.
+<sup>1</sup> Der Kantonstierarzt meldet der Melde- und Registrierstelle rechtskräftig verfügte Massnahmen zu verhaltensauffälligen Hunden.
 
 ### Art. 31 Hundetaxe; Zuschlag <a id="art-31"></a>
 
@@ -412,3 +412,10 @@ SBE 2013 35
 | 22.04.2014 | 01.01.2014 | Art. 13 Abs. 1, e. | geändert | SBE 2014 11 |
 | 22.04.2014 | 01.01.2014 | Art. 13 Abs. 1, f. | geändert | SBE 2014 11 |
 | 22.04.2014 | 01.01.2014 | Art. 13 Abs. 3 | geändert | SBE 2014 11 |
+| 15.12.2015 | 01.01.2016 | Erlasstitel | geändert | SBE 2015 56 |
+| 15.12.2015 | 01.01.2016 | Art. 26 Abs. 1 | geändert | SBE 2015 56 |
+| 15.12.2015 | 01.01.2016 | Art. 26 Abs. 2 | geändert | SBE 2015 56 |
+| 15.12.2015 | 01.01.2016 | Art. 27 Abs. 1 | geändert | SBE 2015 56 |
+| 15.12.2015 | 01.01.2016 | Art. 27 Abs. 2 | geändert | SBE 2015 56 |
+| 15.12.2015 | 01.01.2016 | Art. 29 Abs. 1 | geändert | SBE 2015 56 |
+| 15.12.2015 | 01.01.2016 | Art. 30 Abs. 1 | geändert | SBE 2015 56 |
