@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [291.150](291.150%20Dekret%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Anw%C3%A4lte%20%28Anwaltstarif%29.md) | Dekret über die Entschädigung der Anwälte | Anwaltstarif | 2004-01-01 | 2013-01-01 ([AG 2012/6-05](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/412/pdf_file)) |
+| [291.150](291.150%20Dekret%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Anw%C3%A4lte%20%28Anwaltstarif%29.md) | Dekret über die Entschädigung der Anwälte | Anwaltstarif | 2004-01-01 | 2016-01-01 ([AG 2020/15-10](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1478/pdf_file)) |
