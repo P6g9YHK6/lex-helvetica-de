@@ -4,7 +4,7 @@ nr: "VI E/211/1"
 title: "Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 short: "Kantonales Jagdgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.211.1"
-version_date: "2009-01-01"
+version_date: "2016-01-01"
 type: "Gesetz"
 adopted: "1979-05-06"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonales Jagdgesetz)
 
-Vom 06.05.1979 (Stand 01.01.2009)
+Vom 06.05.1979 (Stand 01.01.2016)
 
 (Erlassen von der Landsgemeinde am 6. Mai 1979)[^preamble-1]
 
@@ -66,7 +66,7 @@ Vom 06.05.1979 (Stand 01.01.2009)
 
 ## Art. 5 Zuständigkeit des Landrates <a id="art-5"></a>
 
-<sup>1</sup> Der Landrat erlässt eine Verordnung, in welcher die erforderlichen Vorschriften über die Ausübung der Jagd enthalten sind. Er legt, soweit hiefür nicht der Bund zuständig ist, die Bannbezirke fest.
+<sup>1</sup> Der Landrat erlässt eine Verordnung, in welcher die erforderlichen Vorschriften über die Ausübung der Jagd enthalten sind. Er legt, soweit hierfür nicht der Bund zuständig ist, die Bannbezirke fest.
 
 <sup>2</sup> Er erlässt insbesondere Bestimmungen über:
 
@@ -113,6 +113,18 @@ Vom 06.05.1979 (Stand 01.01.2009)
 <sup>1</sup> Für die eidgenössischen Jagdbanngebiete, die kantonalen Schongebiete und das offene Jagdgebiet werden Wildhüter bestellt. Das zuständige Departement erlässt ein Dienstreglement.
 
 <sup>2</sup> Es ernennt die Hegekommission und erlässt ein Hegereglement.
+
+## Art. 9a Entschädigung von Dienstleistungen <a id="art-9a"></a>
+
+<sup>1</sup> Für Dienstleistungen der kantonalen Jagdbehörde und der Wildhut werden Gebühren erhoben, insbesondere für:
+
+- a. Einsätze bei Schadenfällen;
+- b. von Dritten veranlasste Massnahmen;
+- c. Führungen und Öffentlichkeitsarbeit.
+
+<sup>2</sup> Die Höhe der Gebühren bemisst sich nach dem Zeit- und Sachaufwand.
+
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
 
 ## Art. 10 Interkantonale Vereinbarungen <a id="art-10"></a>
 
@@ -168,3 +180,4 @@ SBE I/8 258
 | 07.05.2006 | 07.05.2006 | Art. 9 | totalrevidiert | SBE X/1 50 |
 | 07.05.2006 | 07.05.2006 | Art. 10a | totalrevidiert | SBE X/1 50 |
 | 04.05.2008 | 01.01.2009 | Art. 10a | totalrevidiert | SBE X/7 518 |
+| 03.05.2015 | 01.01.2016 | Art. 9a | eingefügt | SBE 2015 34 |
