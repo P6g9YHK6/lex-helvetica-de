@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [217.11](217.11%20Gesetz%20%C3%BCber%20die%20Universit%C3%A4t%20St.Gallen.md) | Gesetz über die Universität St.Gallen |  | 2000-11-01 | 2016-01-01 |
+| [217.14](217.14%20Verordnung%20%C3%BCber%20Berichterstattung%2C%20Rechnung%20und%20Eigenkapital%20der%20Universit%C3%A4t%20St.Gallen.md) | Verordnung über Berichterstattung, Rechnung und Eigenkapital der Universität St.Gallen |  | 2016-01-01 | 2016-01-01 ([SG 2016-005](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1591/pdf_file)) |
 | [217.15](217.15%20Universit%C3%A4tsstatut%20%28US%29.md) | Universitätsstatut | US | 2003-10-01 | 2011-01-01 |
 | [217.17](217.17%20Habilitationsordnung%20der%20Universit%C3%A4t%20St.Gallen%20%28HO%29.md) | Habilitationsordnung der Universität St.Gallen | HO | 1999-10-01 | 2007-05-21 |
 | [217.27](217.27%20Kantonsratsbeschluss%20%C3%BCber%20Sanierung%20und%20Erweiterung%20der%20Universit%C3%A4t%20St.Gallen.md) | Kantonsratsbeschluss über Sanierung und Erweiterung der Universität St.Gallen |  | 2005-06-06 | 2005-06-06 |
