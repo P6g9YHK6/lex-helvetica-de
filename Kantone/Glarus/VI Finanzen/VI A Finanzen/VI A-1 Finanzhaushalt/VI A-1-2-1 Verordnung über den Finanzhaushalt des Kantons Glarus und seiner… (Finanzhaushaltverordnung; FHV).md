@@ -4,7 +4,7 @@ nr: "VI A/1/2/1"
 title: "Verordnung über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden"
 short: "Finanzhaushaltverordnung; FHV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-A.1.2.1"
-version_date: "2014-09-01"
+version_date: "2016-01-01"
 type: "Dekret"
 adopted: "2022-08-31"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Finanzhaushaltverordnung; FHV)
 
-Vom 21.04.2010 (Stand 01.09.2014)
+Vom 21.04.2010 (Stand 01.01.2016)
 
 Der Landrat,
 
@@ -23,7 +23,7 @@ gestützt auf das Gesetz vom 3. Mai 2009 über den Finanzhaushalt des Kantons Gl
 
 beschliesst:
 
-[^preamble-1]: GS [VI A /1/2](https://gesetze.gl.ch/data/VI-A-.1.2/de)
+[^preamble-1]: GS [VI A/1/2](https://gesetze.gl.ch/data/VI-A.1.2/de)
 
 ## 1. Aktivierungsgrenzen für Investitionen (Art. 7 Abs. 4 FHG)
 
@@ -52,7 +52,7 @@ beschliesst:
 
 <sup>1</sup> Für das Verwaltungsvermögen gelten je Anlagekategorie die folgenden angenommenen Nutzungsdauern und Abschreibungssätze (degressiv):
 
-- a. Gebäude, Hochbauten: 33 Jahre, 15%;
+- a. Gebäude, Hochbauten: 33 Jahre, 12%;
 - b. Tiefbauten (Strassen, Plätze, Friedhof usw.): 40 Jahre, 10%;
 - c. Wald, Alpen und übrige Sachanlagen: 40 Jahre, 10%;
 - d. Kanal- und Leitungsnetze, Gewässerverbauungen: 50 Jahre, 8%;
@@ -195,3 +195,5 @@ SBE XI/5 318
 | 25.06.2014 | 01.09.2014 | Art. 14 | Sachüberschrift geänd. | SBE 2014 48 |
 | 25.06.2014 | 01.09.2014 | Art. 14 Abs. 1 | geändert | SBE 2014 48 |
 | 25.06.2014 | 01.09.2014 | Art. 15 Abs. 1 | geändert | SBE 2014 48 |
+| 30.09.2015 | 01.01.2016 | Ingress | geändert | SBE 2015 43 |
+| 30.09.2015 | 01.01.2016 | Art. 4 Abs. 1, a. | geändert | SBE 2015 43 |
