@@ -17,7 +17,7 @@
 | [412.103](412.103%20Verordnung%20%C3%BCber%20die%20sonderp%C3%A4dagogischen%20Massnahmen%20%28VSM%29.md) | Verordnung über die sonderpädagogischen Massnahmen | VSM | 2008-08-18 | 2014-01-01 |
 | [412.104](412.104%20Verordnung%20%C3%BCber%20Schulversuche%20an%20der%20Volksschule.md) | Verordnung über Schulversuche an der Volksschule |  | 2007-09-01 | 2012-08-01 |
 | [412.105](412.105%20Finanzverordnung%20zum%20Volksschulgesetz.md) | Finanzverordnung zum Volksschulgesetz |  | 2008-01-01 | 2012-08-01 |
-| [412.106](412.106%20Verordnung%20%C3%BCber%20die%20Finanzierung%20der%20Sonderschulung%20%28VFiSo%29.md) | Verordnung über die Finanzierung der Sonderschulung | VFiSo | 2008-01-01 | 2014-01-01 |
+| [412.106](412.106%20Verordnung%20%C3%BCber%20die%20Finanzierung%20der%20Sonderschulung%20%28VFiSo%29.md) | Verordnung über die Finanzierung der Sonderschulung | VFiSo | 2008-01-01 | 2016-01-01 |
 | [412.106.1](412.106.1%20Reglement%20%C3%BCber%20die%20Aufsicht%20%C3%BCber%20die%20Sonderschulen.md) | Reglement über die Aufsicht über die Sonderschulen |  | 2009-08-17 | 2012-08-01 |
 | [412.107](412.107%20Spitalschulverordnung%20%28SpiV%29.md) | Spitalschulverordnung | SpiV | 2014-01-01 | 2014-01-01 |
 | [412.121.31](412.121.31%20Reglement%20%C3%BCber%20die%20Ausstellung%20der%20Schulzeugnisse%20%28Zeugnisreglement%29.md) | Reglement über die Ausstellung der Schulzeugnisse | Zeugnisreglement | 2005-08-15 | 2013-08-19 |
