@@ -4,7 +4,7 @@ nr: "800"
 title: "Gesundheitsgesetz"
 short: "GesG"
 link: "https://srl.lu.ch/app/de/texts_of_law/800"
-version_date: "2014-07-01"
+version_date: "2016-01-01"
 type: "Gesetz"
 adopted: "2005-09-13"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GesG)
 
-vom 13.09.2005 (Stand 01.07.2014)
+vom 13.09.2005 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -386,12 +386,12 @@ beschliesst:
 
 <sup>2</sup> Der Kanton kann im Rahmen der Voranschlagskredite an Institutionen, die sich auf dem Gebiet der Prävention und der Gesundheitsförderung betätigen, Beiträge ausrichten.
 
-<sup>3</sup> Die gemeinsame Förderung von Institutionen gemäss Absatz 2 durch Kanton und Gemeinden erfolgt im Rahmen des Zweckverbandes gemäss § 24a des Sozialhilfegesetzes vom 24. Oktober 1989[^art_46-2].
+<sup>3</sup> Die gemeinsame Förderung von Institutionen gemäss Absatz 2 durch Kanton und Gemeinden erfolgt im Rahmen des Zweckverbandes gemäss § 23 des Sozialhilfegesetzes vom 16. März 2015[^art_46-2].
 
 <sup>4</sup> Das Gesundheits- und Sozialdepartement kann freiwillige medizinische Vorsorgeuntersuchungen durchführen und für die Betroffenen freiwillige vorbeugende Massnahmen ergreifen.
 
 [^art_46-1]: SRL Nr. [804a](https://srl.lu.ch/data/804a/de)
-[^art_46-2]: SRL Nr. [892](https://srl.lu.ch/data/892/de)
+[^art_46-2]: G 2015 253 (SRL Nr. [892](https://srl.lu.ch/data/892/de))
 
 ### § 47 Rauchverbot <a id="art-47"></a>
 
