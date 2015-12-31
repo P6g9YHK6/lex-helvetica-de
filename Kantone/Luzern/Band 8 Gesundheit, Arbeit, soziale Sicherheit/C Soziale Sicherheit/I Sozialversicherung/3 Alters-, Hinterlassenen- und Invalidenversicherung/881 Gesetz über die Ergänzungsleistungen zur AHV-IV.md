@@ -3,7 +3,7 @@ canton: "LU"
 nr: "881"
 title: "Gesetz über die Ergänzungsleistungen zur AHV/IV"
 link: "https://srl.lu.ch/app/de/texts_of_law/881"
-version_date: "2014-01-01"
+version_date: "2016-01-01"
 type: "Gesetz"
 adopted: "2007-09-10"
 in_force_since: "2003-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Gesetz über die Ergänzungsleistungen zur AHV/IV
 
-vom 10.09.2007 (Stand 01.01.2014)
+vom 10.09.2007 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -46,7 +46,7 @@ beschliesst:
 
 ### § 5 Vermögensverzehr <a id="art-5"></a>
 
-<sup>1</sup> Bei Altersrentnerinnen und -rentnern in Heimen und Spitälern beträgt der Vermögensverzehr ein Fünftel des bundesrechtlich vorgeschriebenen Reinvermögens.
+<sup>1</sup> Bei Personen, die eine Alters- oder eine Invalidenrente beziehen und in Heimen und Spitälern leben, beträgt der Vermögensverzehr ein Fünftel des bundesrechtlich vorgeschriebenen Reinvermögens.
 
 ### § 6 Vergütung von Krankheits- und Behinderungskosten <a id="art-6"></a>
 
@@ -120,3 +120,4 @@ K 2007 2497 | G 2007 372
 | 10.09.2007 | 01.01.2008 | Erlass | Erstfassung | K 2007 2497 \| G 2007 372 |
 | 13.09.2010 | 01.01.2011 | § 3 Abs. 2 | geändert | G 2010 276 |
 | 11.03.2013 | 01.01.2014 | § 7 Abs. 1 | geändert | G 2013 231 |
+| 01.12.2014 | 01.01.2016 | § 5 Abs. 1 | geändert | G 2015 70 |
