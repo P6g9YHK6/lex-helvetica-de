@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [480](480%20Gesetz%20zur%20F%C3%B6rderung%20des%20%C3%B6ffentlichen%20Verkehrs.md) | Gesetz zur Förderung des öffentlichen Verkehrs |  | 1998-01-01 | 2010-01-01 |
 | [480.1](480.1%20Vereinbarung%20%C3%BCber%20die%20Basler%20Verkehrs-Betriebe%20und%20die%20BLT%20Baselland%20Transport%20AG.md) | Vereinbarung über die Basler Verkehrs-Betriebe und die BLT Baselland Transport AG |  | 1995-01-01 | 1995-01-01 |
-| [480.111](480.111%20Vereinbarung%20Fahrten%20von%20Behinderten%20und%20mobilit%C3%A4tseingeschr%C3%A4nkten%20Betagten.md) | Vereinbarung Fahrten von Behinderten und mobilitätseingeschränkten Betagten |  | 2001-01-01 | 2012-01-01 ([BL 2015.070](https://bl.clex.ch/api/de/change_documents/file_dictionaries/246/pdf_file)) |
+| [480.111](480.111%20Vereinbarung%20%C3%BCber%20die%20Beitragsleistung%20an%20Fahrten%20von%20mobilit%C3%A4tseingeschr%C3%A4nkten%20Personen.md) | Vereinbarung über die Beitragsleistung an Fahrten von mobilitätseingeschränkten Personen |  | 2001-01-01 | 2016-01-01 ([BL 2015.070](https://bl.clex.ch/api/de/change_documents/file_dictionaries/246/pdf_file)) |
 | [481](481%20Strassenverkehrsgesetz%20Basel-Landschaft%20%28SVG%20BL%29.md) | Strassenverkehrsgesetz Basel-Landschaft | SVG BL | 2012-09-01 | 2012-09-01 |
 | [481.11](481.11%20Verordnung%20zum%20Strassenverkehrsgesetz%20Basel-Landschaft.md) | Verordnung zum Strassenverkehrsgesetz Basel-Landschaft |  | 2012-09-01 | 2012-09-01 |
 | [481.12](481.12%20Verordnung%20%C3%BCber%20Reklamen.md) | Verordnung über Reklamen |  | 1997-01-01 | 2015-07-01 ([BL 2015.039](https://bl.clex.ch/api/de/change_documents/file_dictionaries/182/pdf_file)) |
