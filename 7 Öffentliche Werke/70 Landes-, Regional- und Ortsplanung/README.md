@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -12,7 +12,6 @@
 | [700.1](700.1%20Raumplanungsverordnung%20%28RPV%29.md) | Raumplanungsverordnung vom 28. Juni 2000 (RPV) | RPV | 2000-09-01 | 2016-01-01 ([AS 2015 5669](https://fedlex.data.admin.ch/eli/oc/2015/887)) |
 | [701](701%20Vereinbarung%20zwischen%20dem%20Bund%2C%20den%20Kantonen%20sowie%20den%20St%C3%A4dten%20und%20Gemeinden%20zur%20Fortsetzung%E2%80%A6%20%28TAK%29.md) | Vereinbarung vom 30. Dezember 2011 zwischen dem Bund, den Kantonen sowie den Städten und Gemeinden zur Fortsetzung der Tripartiten Agglomerationskonferenz (TAK) |  | 2011-12-30 | 2011-12-30 ([AS 2012 601](https://fedlex.data.admin.ch/eli/oc/2012/87)) |
 | [702](702%20Bundesgesetz%20%C3%BCber%20Zweitwohnungen%20%28Zweitwohnungsgesetz%2C%20ZWG%29.md) | Bundesgesetz vom 20. März 2015 über Zweitwohnungen (Zweitwohnungsgesetz, ZWG) | ZWG | 2016-01-01 | 2016-01-01 ([AS 2015 5657](https://fedlex.data.admin.ch/eli/oc/2015/886)) |
-| [702](702%20Verordnung%20%C3%BCber%20Zweitwohnungen%20%282012%29.md) | Verordnung vom 22. August 2012 über Zweitwohnungen |  | 2013-01-01 | - |
 | [702.1](702.1%20Zweitwohnungsverordnung%20%28ZWV%29.md) | Zweitwohnungsverordnung vom 4. Dezember 2015 (ZWV) | ZWV | 2016-01-01 | 2016-01-01 ([AS 2015 5669](https://fedlex.data.admin.ch/eli/oc/2015/887)) |
 | [704](704%20Bundesgesetz%20%C3%BCber%20Fuss-%20und%20Wanderwege%20%28FWG%29.md) | Bundesgesetz vom 4. Oktober 1985 über Fuss- und Wanderwege (FWG) | FWG | 1987-01-01 | 1996-02-01 ([AS 1996 214](https://fedlex.data.admin.ch/eli/oc/1996/214_214_214)) |
 | [704.1](704.1%20Verordnung%20%C3%BCber%20Fuss-%20und%20Wanderwege%20%28FWV%29.md) | Verordnung vom 26. November 1986 über Fuss- und Wanderwege (FWV) | FWV | 1987-01-01 | 2008-07-01 |
