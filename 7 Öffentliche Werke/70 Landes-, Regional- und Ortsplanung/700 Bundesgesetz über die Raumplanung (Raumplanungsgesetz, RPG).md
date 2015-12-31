@@ -3,8 +3,8 @@ sr: "700"
 title: "Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)"
 short: "RPG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20140501/de"
-version_date: "2014-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20160101/de"
+version_date: "2016-01-01"
 type: "Bundesgesetz"
 adopted: "1979-06-22"
 in_force_since: "1980-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Raumplanungsgesetz, RPG)[^raumplanungsgesetz_rpg_1-1]
 
-vom 22. Juni 1979 (Stand am 1. Mai 2014)
+vom 22. Juni 1979 (Stand am 1. Januar 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -40,7 +40,10 @@ beschliesst:
 
 a<sup>bis</sup>.[^art_1-2] die Siedlungsentwicklung nach innen zu lenken, unter Berücksichtigung einer angemessenen Wohnqualität;
 
-- b.[^art_1-3] kompakte Siedlungen zu schaffen; b<sup>bis</sup>.[^art_1-4] die räumlichen Voraussetzungen für die Wirtschaft zu schaffen und zu erhalten;
+- b.[^art_1-3] kompakte Siedlungen zu schaffen;
+
+b<sup>bis</sup>.[^art_1-4] die räumlichen Voraussetzungen für die Wirtschaft zu schaffen und zu erhalten;
+
 - c. das soziale, wirtschaftliche und kulturelle Leben in den einzelnen Landesteilen zu fördern und auf eine angemessene Dezentralisation der Besiedlung und der Wirtschaft hinzuwirken;
 - d. die ausreichende Versorgungsbasis des Landes zu sichern;
 - e. die Gesamtverteidigung zu gewährleisten.
@@ -72,8 +75,10 @@ a<sup>bis</sup>.[^art_1-2] die Siedlungsentwicklung nach innen zu lenken, unter 
 
 <sup>3</sup> Die Siedlungen sind nach den Bedürfnissen der Bevölkerung zu gestalten und in ihrer Ausdehnung zu begrenzen. Insbesondere sollen
 
-- a.[^art_3-2] Wohn- und Arbeitsgebiete einander zweckmässig zugeordnet sein und schwergewichtig an Orten geplant werden, die auch mit dem öffentlichen Verkehr angemessen erschlossen sind; a<sup>bis</sup>.[^art_3-3] Massnahmen getroffen werden zur besseren Nutzung der brachliegenden oder ungenügend genutzten Flächen in Bauzonen und der Möglichkeiten zur Verdichtung der Siedlungsfläche;
-- b. Wohngebiete vor schädlichen oder lästigen Einwirkungen wie Luftverschmutzung, Lärm und Erschütterungen möglichst verschont werden;
+- a.[^art_3-2] Wohn- und Arbeitsgebiete einander zweckmässig zugeordnet sein und schwergewichtig an Orten geplant werden, die auch mit dem öffentlichen Verkehr angemessen erschlossen sind;
+
+a<sup>bis</sup>.[^art_3-3] Massnahmen getroffen werden zur besseren Nutzung der brachliegenden oder ungenügend genutzten Flächen in Bauzonen und der Möglichkeiten zur Verdichtung der Siedlungsfläche; b. Wohngebiete vor schädlichen oder lästigen Einwirkungen wie Luftverschmutzung, Lärm und Erschütterungen möglichst verschont werden;
+
 - c. Rad- und Fusswege erhalten und geschaffen werden;
 - d. günstige Voraussetzungen für die Versorgung mit Gütern und Dienstleistungen sichergestellt sein;
 - e. Siedlungen viele Grünflächen und Bäume enthalten.
@@ -137,8 +142,7 @@ a<sup>bis</sup>.[^art_1-2] die Siedlungsentwicklung nach innen zu lenken, unter 
 
 <sup>3</sup> In den Grundlagen geben sie auch Aufschluss über den Stand und die bisherige Entwicklung:[^art_6-3]
 
-- a.[^art_6-4] ihres Siedlungsgebietes;
-- b. des Verkehrs, der Versorgung sowie der öffentlichen Bauten und Anlagen.
+- a.[^art_6-4] ihres Siedlungsgebietes; b. des Verkehrs, der Versorgung sowie der öffentlichen Bauten und Anlagen.
 - c.[^art_6-5] ihres Kulturlandes.
 
 <sup>4</sup> Sie berücksichtigen die Konzepte und Sachpläne des Bundes, die Richtpläne der Nachbarkantone sowie regionale Entwicklungskonzepte und Pläne.
@@ -179,17 +183,10 @@ a<sup>bis</sup>.[^art_1-2] die Siedlungsentwicklung nach innen zu lenken, unter 
 - d. wie sichergestellt wird, dass die Bauzonen den Anforderungen von Artikel 15 entsprechen; und
 - e. wie die Siedlungserneuerung gestärkt wird.
 
-<sup>2</sup> Sie bezeichnen die Gebiete, in denen besondere Massnahmen ergriffen werden müssen, um ein ausgewogenes Verhältnis zwischen Erst- und Zweitwohnungen sicherzustellen.[^art_8a-2]
-
-<sup>3</sup> Die zu ergreifenden Massnahmen bezwecken insbesondere:
-
-- a. eine Beschränkung der Zahl neuer Zweitwohnungen;
-- b. die Förderung von Hotellerie und preisgünstigen Erstwohnungen;
-- c. eine bessere Auslastung der Zweitwohnungen.[^art_8a-3]
+<sup>2</sup> und <sup>3</sup>…[^art_8a-2]
 
 [^art_8a-1]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049). 
-[^art_8a-2]: Urspünglich Art. 8 Abs. 2. Eingefügt durch Ziff. I des BG vom 17. Dez. 2010, in Kraft seit 1. Juli 2011 (AS 2011 2913; BBl 2007 5765). 
-[^art_8a-3]: Ursprünglich Art. 8 Abs. 3. Eingefügt durch Ziff. I des BG vom 17. Dez. 2010, in Kraft seit 1. Juli 2011 (AS 2011 2913; BBl 2007 5765). 
+[^art_8a-2]: Urspünglich Art. 8 Abs. 2 und 3. Eingefügt durch Ziff. I des BG vom 17. Dez. 2010 (AS 2011 2913; BBl 2007 5765). Aufgehoben durch Art. 24 Ziff. 2 des Zweitwohnungsgesetzes vom 20. März 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5657; BBl 2014 2287). 
 
 ### Art. 9 Verbindlichkeit und Anpassung <a id="art-9"></a>
 
@@ -294,7 +291,7 @@ a<sup>bis</sup>.[^art_1-2] die Siedlungsentwicklung nach innen zu lenken, unter 
 [^art_16a-2]: Eingefügt durch Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097). 
 [^art_16a-3]: Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097). 
 
-#### Art. 16a<sup>bis 35</sup> Bauten und Anlagen für die Haltung und Nutzung von Pferden <a id="art-16abis"></a>
+#### Art. 16a<sup>bis 34</sup> Bauten und Anlagen für die Haltung und Nutzung von Pferden <a id="art-16abis"></a>
 
 <sup>1</sup> Bauten und Anlagen, die zur Haltung von Pferden nötig sind, werden auf einem bestehenden landwirtschaftlichen Gewerbe im Sinne des Bundesgesetzes vom 4. Oktober 1991[^art_16a-4] über das bäuerliche Bodenrecht als zonenkonform bewilligt, wenn dieses Gewerbe über eine überwiegend betriebseigene Futtergrundlage und Weiden für die Pferdehaltung verfügt.
 
@@ -355,12 +352,11 @@ a<sup>bis</sup>.[^art_1-2] die Siedlungsentwicklung nach innen zu lenken, unter 
 
 <sup>1</sup> Land ist erschlossen, wenn die für die betreffende Nutzung hinreichende Zufahrt besteht und die erforderlichen Wasser-, Energie- sowie Abwasserleitungen so nahe heranführen, dass ein Anschluss ohne erheblichen Aufwand möglich ist.
 
-<sup>2</sup> Das Gemeinwesen hat die Bauzonen innerhalb der im Erschliessungsprogramm vorgesehenen Frist zu erschliessen; es kann die Erschliessung bei Bedarf etappieren. Das kantonale Recht regelt die Beiträge der Grundeigentümer.[^art_19-1]
+<sup>2</sup> Das Gemeinwesen hat die Bauzonen innerhalb der im Erschliessungsprogramm vorgesehenen Frist zu erschliessen; es kann die Erschliessung bei Bedarf etappieren. Das kantonale Recht regelt die Beiträge der Grundeigentümer.<sup>41</sup>
 
-<sup>3</sup> Erschliesst das Gemeinwesen Bauzonen nicht fristgerecht, so ist den Grundeigentümern zu gestatten, ihr Land nach den vom Gemeinwesen genehmigten Plänen selber zu erschliessen oder die Erschliessung durch das Gemeinwesen nach den Bestimmungen des kantonalen Rechts zu bevorschussen.[^art_19-2]
+<sup>3</sup> Erschliesst das Gemeinwesen Bauzonen nicht fristgerecht, so ist den Grundeigentümern zu gestatten, ihr Land nach den vom Gemeinwesen genehmigten Plänen selber zu erschliessen oder die Erschliessung durch das Gemeinwesen nach den Bestimmungen des kantonalen Rechts zu bevorschussen.[^art_19-1]
 
-[^art_19-1]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049). 
-[^art_19-2]: Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. April 1996 (AS 1996 965; BBl 1994 III 1075). 
+[^art_19-1]: Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. April 1996 (AS 1996 965; BBl 1994 III 1075). 
 
 #### Art. 20 Landumlegung <a id="art-20"></a>
 
@@ -471,8 +467,9 @@ Bauten und Anlagen[^art_24d-2]
 - a. diese von der zuständigen Behörde unter Schutz gestellt worden sind; und
 - b. ihre dauernde Erhaltung nicht anders sichergestellt werden kann.
 
-<sup>3</sup> Bewilligungen nach diesem Artikel dürfen nur erteilt werden, wenn:[^art_24d-6] a. die Baute oder Anlage für den bisherigen Zweck nicht mehr benötigt wird, für die vorgesehene Nutzung geeignet ist und keine Ersatzbaute zur Folge hat, die nicht notwendig ist;
+<sup>3</sup> Bewilligungen nach diesem Artikel dürfen nur erteilt werden, wenn:[^art_24d-6]
 
+- a. die Baute oder Anlage für den bisherigen Zweck nicht mehr benötigt wird, für die vorgesehene Nutzung geeignet ist und keine Ersatzbaute zur Folge hat, die nicht notwendig ist;
 - b. die äussere Erscheinung und die bauliche Grundstruktur im Wesentlichen unverändert bleiben;
 - c. höchstens eine geringfügige Erweiterung der bestehenden Erschliessung notwendig ist und sämtliche Infrastrukturkosten, die im Zusammenhang mit der vollständigen Zweckänderung der Bauten und Anlagen anfallen, auf deren Eigentümer überwälzt werden;
 - d. die landwirtschaftliche Bewirtschaftung des umliegenden Grundstücks nicht gefährdet ist;
@@ -655,7 +652,7 @@ Der Bundesrat regelt, unter welchen Voraussetzungen Zweckänderungen gewerblich 
 
 [^art_37a-1]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042; BBl 1996 III 513). 
 
-### Art. 38[^art_38-1] Übergangsberstimmung der Änderung vom 17. Dezember 2010 <a id="art-38"></a>
+### Art. 38[^art_38-1] Übergangsbestimmung der Änderung vom 17. Dezember 2010 <a id="art-38"></a>
 
 <sup>1</sup> Die betroffenen Kantone passen ihre Richtpläne innerhalb einer Frist von drei Jahren nach dem Inkrafttreten dieser Änderung an deren Anforderungen an und sorgen dafür, dass die betroffenen Gemeinden innerhalb der gleichen Frist geeignete Massnahmen treffen, insbesondere die Festlegung jährlicher Kontingente, die Festlegung von Erstwohnanteilen, die Ausscheidung spezieller Nutzungszonen oder die Erhebung von Lenkungsabgaben.
 
