@@ -3,7 +3,7 @@ canton: "BL"
 nr: "833"
 title: "Ergänzungsleistungsgesetz zur AHV und IV"
 link: "https://bl.clex.ch/app/de/texts_of_law/833"
-version_date: "2011-01-01"
+version_date: "2016-01-01"
 type: "Gesetz"
 adopted: "1973-02-15"
 in_force_since: "2003-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Ergänzungsleistungsgesetz zur AHV und IV
 
-Vom 15.02.1973 (Stand 01.01.2011)
+Vom 15.02.1973 (Stand 01.01.2016)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -20,7 +20,7 @@ gestützt auf § 63 Absatz 1 der Verfassung des Kantons Basel-Landschaft vom 17.
 
 beschliesst:[^preamble-2]
 
-[^preamble-1]: SGS [100](https://bl.clex.ch/data/100/de), GS 29.276
+[^preamble-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de)
 [^preamble-2]: In der Volksabstimmung vom 20. Mai 1973 angenommen.
 
 ## 1 Allgemeine Bestimmungen
@@ -109,10 +109,12 @@ beschliesst:[^preamble-2]
 
 ### § 13 Finanzierung <a id="art-13"></a>
 
-<sup>1</sup> Der jährlich auf den Kanton entfallende Anteil an die Aufwendungen für die Ergänzungsleistungen wird wie folgt getragen:
+<sup>1</sup> Der auf den Kanton entfallende Anteil an den Aufwendungen für die Ergänzungsleistungen wird wie folgt getragen:
 
-- a. 68% vom Kanton,
-- b. 32% von den Einwohnergemeinden anteilsmässig nach Massgabe ihrer Einwohnerzahl.
+- a. die Einwohnergemeinden tragen die jährlichen Ergänzungsleistungen für AHV-Beziehende, die in Heimen leben und die vor Erreichen des AHV-Alters keine Ergänzungsleistungen bezogen haben, im Umfang desjenigen Anteils, der die jährlichen Ergänzungsleistungen für zu Hause lebende Personen übersteigt;
+- b. der Kanton trägt die übrigen Ergänzungsleistungen.
+
+<sup>2</sup> Der einzelne Gemeindeanteil richtet sich nach der Einwohnerzahl.
 
 ## 5 Schlussbestimmungen
 
@@ -137,7 +139,7 @@ Fundstelle: GS 25.130
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/996)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/1847)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -161,3 +163,5 @@ Fundstelle: GS 25.130
 | 25.06.2009 | 01.01.2010 | § 13 | totalrevidiert | GS 36.1180 |
 | 25.06.2009 | 01.01.2010 | § 14 | aufgehoben | GS 36.1180 |
 | 09.12.2010 | 01.01.2011 | § 2a Abs. 2 | geändert | GS 37.483 |
+| 28.01.2016 | 01.01.2016 | § 13 | totalrevidiert | GS 2016.003 |
+| 28.01.2016 | 01.01.2016 | Anhang 1 | Name und Inhalt geändert | GS 2016.003 |
