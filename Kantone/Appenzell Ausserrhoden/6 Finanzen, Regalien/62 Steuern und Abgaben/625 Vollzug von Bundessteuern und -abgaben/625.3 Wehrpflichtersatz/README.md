@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [625.31](625.31%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Wehrpflichtersatzabgabe.md) | Verordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe |  | 2004-04-06 | 2014-01-01 |
+| [625.31](625.31%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Wehrpflichtersatzabgabe.md) | Verordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe |  | 2004-04-06 | 2016-01-01 |
