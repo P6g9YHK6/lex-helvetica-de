@@ -4,7 +4,7 @@ nr: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 short: "Regierungs- und Verwaltungsorganisationsverordnung; RVOV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.3.3"
-version_date: "2015-08-01"
+version_date: "2016-01-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.08.2015)
+Vom 21.03.2006 (Stand 01.01.2016)
 
 Der Regierungsrat,
 
@@ -621,7 +621,7 @@ verordnet:
   - 1.2. Erbschaftswesen
   - 2. Abteilung Soziale Dienste
   - 2.1. Sozialhilfe (bildet das Grundangebot und wird in drei Stützpunkten Nord, Mitte, Süd angeboten)
-  - 2.2. Alimenteninkassostelle
+  - 2.2. Alimentenhilfe
   - 2.3. Opferberatungsstelle
   - 2.4. strafrechtliche Mandate
   - 2.5. zivilrechtliche Mandate
