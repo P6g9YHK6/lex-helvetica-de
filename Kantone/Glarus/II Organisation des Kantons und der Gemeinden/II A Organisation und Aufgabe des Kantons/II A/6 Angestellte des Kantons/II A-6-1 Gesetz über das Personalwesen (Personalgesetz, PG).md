@@ -4,7 +4,7 @@ nr: "II A/6/1"
 title: "Gesetz über das Personalwesen"
 short: "Personalgesetz, PG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.6.1"
-version_date: "2014-09-01"
+version_date: "2016-01-01"
 type: "Gesetz"
 adopted: "2002-05-05"
 in_force_since: "2002-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalgesetz)
 
-Vom 05.05.2002 (Stand 01.09.2014)
+Vom 05.05.2002 (Stand 01.01.2016)
 
 (Erlassen von der Landsgemeinde am 5. Mai 2002)
 
@@ -312,19 +312,24 @@ Vom 05.05.2002 (Stand 01.09.2014)
 
 ### Art. 43 Altersrücktritt <a id="art-43"></a>
 
-<sup>1</sup> Angestellte können sich ab Erreichen des 60. Altersjahres vorzeitig und ab Erreichen des 63. Altersjahres ordentlich, unter Einhaltung einer sechsmonatigen Kündigungsfrist, pensionieren lassen.
+<sup>1</sup> Angestellte können sich ab Erreichen des 60. Altersjahres vorzeitig, unter Einhaltung einer sechsmonatigen Kündigungsfrist, pensionieren lassen.
 
-<sup>2</sup> Während der Zeitdauer des vorzeitigen Altersrücktritts haben sie nach Erreichen von mindestens 20 Dienstjahren beim Kanton Anspruch auf eine Rente im Umfang von 90 Prozent der maximalen einfachen AHV-Altersrente. Bei Teilzeitbeschäftigung vermindert sich die Rente anteilsmässig.
+<sup>2</sup> …
 
-<sup>3</sup> In finanziellen Härtefällen kann, zusätzlich zur Rente, wie sie gemäss Absatz 2 zur Auszahlung gelangt, die während der Zeitdauer des vorzeitigen Altersrücktritts entstehende Schmälerung der Vorsorgeleistung im Rahmen der entgangenen Prämienzahlungen durch eine Einlage des Kantons in die Pensionskasse ganz oder teilweise ausgeglichen werden.
+<sup>3</sup> Bei vorzeitiger Pensionierung kann in finanziellen Härtefällen:
 
-<sup>4</sup> Die in Absatz 2 aufgeführten Leistungen werden gekürzt, soweit das Gesamteinkommen aufgrund von Ansprüchen gegenüber Dritten oder aus einem Ersatzerwerb zusammen mit Leistungen aus Renten und Vorsorge mehr als 90 Prozent des früheren Einkommens beträgt.
+- a. die während der Zeitdauer des vorzeitigen Altersrücktritts entstehende Schmälerung der Vorsorgeleistung durch entgangene Prämienzahlungen mittels Einlage des Kantons in die Pensionskasse ganz oder teilweise ausgeglichen werden;
+- b. bis zur Erreichung des ordentlichen gesetzlichen AHV-Alters eine Übergangsrente im Umfang von 80 Prozent der maximalen einfachen AHV-Altersrente bezahlt werden. Bei Teilzeitbeschäftigung vermindert sich die Rente anteilsmässig.
+
+<sup>4</sup> Die in Absatz 3 aufgeführten Leistungen werden gekürzt, soweit das Gesamteinkommen aufgrund von Ansprüchen gegenüber Dritten oder aus einem Ersatzerwerb zusammen mit Leistungen aus Renten und Vorsorge mehr als 90 Prozent des früheren Einkommens beträgt.
 
 ### Art. 44 Versetzung in den Ruhestand <a id="art-44"></a>
 
 <sup>1</sup> Wenn sachliche Gründe es erfordern, können Angestellte ausnahmsweise ab dem 60. Altersjahr unter Einhaltung einer sechsmonatigen Kündigungsfrist in den Ruhestand versetzt werden.
 
-<sup>2</sup> Zusätzlich zur Rente, wie sie gemäss Artikel 43 Absatz 2 zur Auszahlung gelangt, wird die während der Zeitdauer des vorzeitigen Altersrücktritts entstehende Schmälerung der Vorsorgeleistung im Rahmen der entgangenen Prämienzahlungen durch eine Einlage des Kantons in die Pensionskasse ausgeglichen.
+<sup>2</sup> Die während der Zeitdauer des vorzeitigen Altersrücktritts entstehende Schmälerung der Vorsorgeleistung durch entgangene Prämienzahlungen wird mittels Einlage des Kantons in die Pensionskasse ausgeglichen.
+
+<sup>3</sup> In finanziellen Härtefällen kann eine Rente gemäss Artikel 43 Absatz 3 Buchstabe b gewährt werden.
 
 ### Art. 45 Beendigung infolge Erreichen des AHV-Alters <a id="art-45"></a>
 
