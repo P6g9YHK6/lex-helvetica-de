@@ -4,7 +4,7 @@ nr: "850"
 title: "Gesetz über die Sozial-, die Jugend- und die Behindertenhilfe"
 short: "Sozialhilfegesetz, SHG"
 link: "https://bl.clex.ch/app/de/texts_of_law/850"
-version_date: "2015-08-01"
+version_date: "2016-01-01"
 type: "Gesetz"
 adopted: "2001-06-21"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Sozialhilfegesetz, SHG)
 
-Vom 21.06.2001 (Stand 01.08.2015)
+Vom 21.06.2001 (Stand 01.01.2016)
 
 Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1, § 103, § 105 und § 107 Absatz 2 der Kantonsverfassung vom 17. Mai 1984[^preamble-1], beschliesst:
 
@@ -53,13 +53,7 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1, § 103, 
 
 [^art_3-1]: GS 24.293, SGS 180
 
-### § 3a Definitionen <a id="art-3a"></a>
-
-<sup>1</sup> Die Niederlassung richtet sich nach dem Registerharmonisierungsgesetz[^art_3a-1].
-
-<sup>2</sup> Weilen im Sinne dieses Gesetzes ist die aktuelle Anwesenheit.
-
-[^art_3a-1]: SR 431.02
+### § 3a … <a id="art-3a"></a>
 
 ## 2 Unterstützung bedürftiger Personen
 
@@ -67,11 +61,38 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1, § 103, 
 
 <sup>1</sup> Notleidende Personen haben Anspruch auf unentgeltliche Beratung und auf materielle Unterstützung.
 
-<sup>2</sup> Die Gemeinde hat alle hilfesuchenden und hilfsbedürftigen Personen, die auf ihrem Gemeindegebiet weilen, fachgerecht zu beraten und im erforderlichen Umfang zu unterstützen.
+<sup>2</sup> Die zuständige Gemeinde hat alle hilfesuchenden und hilfsbedürftigen Personen fachgerecht zu beraten und im erforderlichen Umfang zu unterstützen.
 
 <sup>3</sup> Die Festlegung der Hilfe soll zusammen mit der hilfesuchenden Person erfolgen. Die Hilfe kann mit Gegenleistungen verknüpft werden.
 
+### § 4a Zuständigkeit <a id="art-4a"></a>
+
+<sup>1</sup> Zuständig für die hilfesuchenden Personen ist die Gemeinde am Unterstützungswohnsitz der hilfesuchenden Person. Bei Personen ohne Unterstützungswohnsitz ist die Gemeinde am Aufenthaltsort der hilfesuchenden Person zuständig.
+
+<sup>2</sup> Für die Bestimmung des Unterstützungswohnsitzes, des Aufenthaltsortes und des Abschiebungsverbotes gelten die Vorschriften des Bundesgesetzes vom 24. Juni 1977[^art_4a-1] über die Zuständigkeit für die Unterstützung Bedürftiger sinngemäss.
+
+[^art_4a-1]: SR 851.1
+
 ### 2.1 Materielle Unterstützungen
+
+#### § 4b Unklare Bedürftigkeit <a id="art-4b"></a>
+
+<sup>1</sup> Bei unklarer Bedürftigkeit werden materielle Unterstützungen verweigert oder eingestellt.
+
+#### § 4c Nothilfe <a id="art-4c"></a>
+
+<sup>1</sup> Unter Vorbehalt von Absatz 2 werden keine materiellen Unterstützungen gewährt an:
+
+- a. Personen ohne Anwesenheitsbewilligung in der Schweiz oder im Kanton,
+- b. Ausländerinnen und Ausländer, die sich lediglich zum Zweck der Stellensuche in der Schweiz aufhalten sowie deren Familienangehörige,
+- c. Touristinnen und Touristen sowie
+- d. Personen mit einer rechtskräftigen ausländerrechtlichen Wegweisungsverfügung ab Ablauf der festgesetzten Ausreisefrist.
+
+<sup>2</sup> Auf Antrag wird Nothilfe im Sinne von Artikel 12 der Bundesverfassung der Schweizerischen Eidgenossenschaft[^art_4c-1] ausgerichtet.
+
+<sup>3</sup> Der Regierungsrat regelt das Mass der Nothilfe gemäss Absatz 2.
+
+[^art_4c-1]: SR 101
 
 #### § 5 Subsidiarität <a id="art-5"></a>
 
@@ -79,15 +100,29 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1, § 103, 
 
 <sup>2</sup> Die Unterstützungspflicht der Verwandten gilt nicht als gesetzliche Leistung Dritter.
 
-<sup>3</sup> Als sonstige Leistung Dritter gilt insbesondere der Beistand der anderen Person in einer gefestigten Lebensgemeinschaft. Eine Lebensgemeinschaft gilt dann als gefestigt, wenn sie seit mindestens zwei Jahren besteht oder wenn ihr eines oder mehrere Kinder entsprungen sind.
+<sup>3</sup> …
 
 #### § 6 Umfang <a id="art-6"></a>
 
 <sup>1</sup> Unterstützungen werden an die Aufwendungen für den Grundbedarf, eine angemessene Wohnung, obligatorische Versicherungen, medizinische Behandlung und Pflege, Tagesbetreuung, familienstützende Massnahmen sowie an weitere notwendige Aufwendungen gewährt.
 
-<sup>2</sup> Unterstützungen werden in der Regel nur an laufende Aufwendungen gewährt. Keine Unterstützungen werden für Schuldensanierungen gewährt sowie für den Besitz, Unterhalt und Betrieb eines Personenwagens, sofern er nicht aus medizinischen oder beruflichen Gründen benötigt wird.
+<sup>2</sup> Unterstützungen werden nur an laufende Aufwendungen gemäss Absatz 1 gewährt. Ausnahmsweise können Unterstützungen zur Schuldentilgung, insbesondere von Wohnungs- oder Gesundheitskosten, gewährt werden, wenn damit einer bestehenden oder drohenden Notlage zweckmässig begegnet werden kann.
 
-<sup>3</sup> Der Regierungsrat regelt das Mass der Unterstützungen und stuft sie nach der Grösse des Haushalts ab. Er orientiert sich dabei an den Richtlinien der Schweizerischen Konferenz für Sozialhilfe.
+<sup>2<sup>bis</sup></sup> Es können ausnahmsweise Unterstützungen gewährt werden zur Tilgung von Schulden, die während der Unterstützung aufgrund nicht bestimmungsgemässer Verwendung der Unterstützungsleistung entstehen.
+
+<sup>2<sup>ter</sup></sup> Materielle Unterstützungen gemäss den Absätzen 2 und 2<sup>bis</sup> können von der laufenden Unterstützung bis maximal 30% des Grundbedarfs abgezogen werden. Ausgenommen sind unterstützte Personen, bei denen sich der Grundbedarf nach § 10 der Sozialhilfeverordnung[^art_6-1] richtet.
+
+<sup>3</sup> Der Regierungsrat regelt das Mass der Unterstützungen und stuft sie nach der Grösse des Haushalts und Alterskategorie ab. Er kann sich dabei an den Richtlinien der Schweizerischen Konferenz für Sozialhilfe orientieren.
+
+[^art_6-1]: SGS [850.11](https://bl.clex.ch/data/850.11/de), GS 34.0292
+
+#### § 6a Besitz, Unterhalt und Betrieb eines Motorfahrzeuges <a id="art-6a"></a>
+
+<sup>1</sup> An die Aufwendungen für den Besitz, Unterhalt und Betrieb eines Motorfahrzeuges werden keine Unterstützungen gewährt, sofern es nicht aus medizinischen oder beruflichen Gründen benötigt wird.
+
+<sup>2</sup> Sofern die Benützung eines Motorfahrzeuges nicht beruflich oder gesundheitlich benötigt wird, sind die Nummernschilder zu deponieren.
+
+<sup>3</sup> Ein Motorfahrzeug, das durch Dritte dauerhaft zur Verfügung gestellt wird, gilt als sonstige Leistung Dritter. Wird es nicht aus medizinischen oder beruflichen Gründen benötigt, werden die Besitz-, Unterhalts- und Betriebskosten des Motorfahrzeuges von der materiellen Unterstützung in Abzug gebracht.
 
 #### § 7 Einkünfte und Vermögen <a id="art-7"></a>
 
@@ -97,11 +132,21 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1, § 103, 
 
 <sup>3</sup> Der Regierungsrat legt freie Einkünfte sowie freie Vermögensbeträge fest.
 
-#### § 8 Entgelte bei Gemeinschaften <a id="art-8"></a>
+#### § 7a Gefestigtes Konkubinat <a id="art-7a"></a>
 
-<sup>1</sup> Werden Personen unterstützt, die mit nicht-unterstützten Personen in nicht-gefestigter Lebensgemeinschaft oder in Wohngemeinschaft leben und für diese Haushalts- oder Betreuungsarbeit leisten, wird für diese Arbeit ein angemessenes Entgelt angerechnet.
+<sup>1</sup> Werden Personen unterstützt, die mit nicht-unterstützten Personen in einem gefestigten Konkubinat leben, ist die aus diesem eheähnlichen Umstand resultierende Beistandspflicht, insbesondere die Einkommens- und Vermögensverhältnisse der nicht-unterstützten Person, bei der Berechnung der Unterstützung zu berücksichtigen.
 
-<sup>2</sup> Bei den Lebensgemeinschaften gemäss Absatz 1 besteht die Vermutung, dass die unterstützte Person Haushalts- oder Betreuungsarbeit leistet.
+<sup>2</sup> Ein gefestigtes Konkubinat ist anzunehmen,
+
+- a. wenn seit mindestens 2 Jahren ein gemeinsamer Haushalt geführt wird,
+- b. wenn die beiden Personen mit einem oder mehreren gemeinsamen Kindern zusammenleben oder
+- c. bei in der Schweiz nicht anerkannten Eheschliessungen.
+
+#### § 8 Nicht-gefestigtes Konkubinat und Wohngemeinschaft <a id="art-8"></a>
+
+<sup>1</sup> Werden Personen unterstützt, die mit nicht-unterstützten Personen in einem nicht-gefestigten Konkubinat oder in Wohngemeinschaft leben und für diese Haushalts- oder Betreuungsarbeit leisten, wird für diese Arbeit ein angemessenes Entgelt angerechnet.
+
+<sup>2</sup> Beim nicht-gefestigten Konkubinat gemäss Absatz 1 besteht die Vermutung, dass die unterstützte Person Haushalts- oder Betreuungsarbeit leistet.
 
 #### § 9 Ausrichtung <a id="art-9"></a>
 
@@ -119,18 +164,22 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1, § 103, 
 
 <sup>1</sup> Die unterstützte Person ist verpflichtet, alle Massnahmen, die der Erreichung und Erhaltung ihrer Selbständigkeit dienen, aktiv zu nutzen und zu unterstützen.
 
-<sup>2</sup> Sie ist insbesondere verpflichtet,
+<sup>2</sup> Die unterstützte Person ist insbesondere verpflichtet, bei der Abklärung des Anspruchs auf Unterstützungsleistungen mitzuwirken, mit den Behörden und Organen zusammenzuarbeiten sowie deren Auflagen und Weisungen zu befolgen.
 
-- a. die zur Bemessung der Unterstützung benötigten Auskünfte vollständig und wahrheitsgetreu zu geben sowie Einsicht in die zweckdienlichen Unterlagen zu gewähren;
-- b. alle Ansprüche gemäss § 5, die ihr möglicherweise zustehen, geltend zu machen und sich so zu verhalten, dass diese nicht verjähren oder verwirken;
-- c. Forderungen bis zum Umfang der Unterstützung dem unterstützenden Gemeinwesen abzutreten oder im Falle unabtretbarer Forderungen die Schuldnerin oder den Schuldner zur Auszahlung an dieses zu ermächtigen;
-- d. sich um den Erhalt der Arbeitsstelle zu bemühen;
-- e. sich um eine Erwerbstätigkeit zu bemühen sowie eine angebotene Arbeitsstelle anzunehmen, sofern nicht schwerwiegende Gründe entgegenstehen;
-- e<sup>bis</sup>. an angeordneten Förderungsprogrammen teilzunehmen oder angeordnete Beschäftigungen auszuüben;
-- f. ihre Einkünfte sowie die ausgerichtete Unterstützung bestimmungsgemäss zu verwenden;
-- g. mit den Behörden und Organen zusammenzuarbeiten und deren Weisungen zu befolgen.
+- a. …
+- b. …
+- c. …
+- d. …
+- e. …
+- e<sup>bis</sup>. …
+- f. …
+- g. …
 
-<sup>3</sup> Verletzt die unterstützte Person schuldhaft ihre Pflichten, wird die Unterstützung angemessen herabgesetzt.
+<sup>3</sup> Verletzt die unterstützte Person schuldhaft ihre Pflichten, wird die Unterstützung nach Massgabe der Schuldhaftigkeit, bis maximal zur Nothilfe gemäss Artikel 12 der Bundesverfassung der Schweizerischen Eidgenossenschaft[^art_11-1], herabgesetzt.
+
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten.
+
+[^art_11-1]: SR 101
 
 ### 2.2 Rückerstattung
 
@@ -142,9 +191,19 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1, § 103, 
 
 #### § 13 Rückerstattung aufgrund wirtschaftlicher Verhältnisse <a id="art-13"></a>
 
-<sup>1</sup> Die unterstützte Person ist verpflichtet, bezogene Unterstützungen in dem Umfang zurückzuerstatten, als es ihre wirtschaftlichen Verhältnisse insbesondere aufgrund von Erbschaft, Schenkung oder erheblichen Einkünften erlauben und die Rückerstattung nicht unbillig ist.
+<sup>1</sup> Die unterstützte Person ist verpflichtet, bezogene Unterstützungen zurückzuerstatten, wenn sich ihre wirtschaftlichen Verhältnisse so weit gebessert haben, dass eine Rückerstattung ganz oder teilweise zumutbar ist.
 
-<sup>2</sup> Unterstützungen an Kinder bis zum vollendeten 20. Altersjahr, die diese aufgrund eigenen Rechts erhalten haben, unterliegen der Rückerstattungspflicht gemäss Absatz 1 nicht.
+<sup>2</sup> Die Rückerstattung erstreckt sich auf die materielle Unterstützung, welche die unterstützte Person für sich und für die mit ihr gemeinsam unterstützten Personen erhalten hat.
+
+#### § 13a Rückerstattung aufgrund unrechtmässig bezogener Leistungen <a id="art-13a"></a>
+
+<sup>1</sup> Unrechtmässig bezogene Leistungen sind samt 5% Zins zurückzuzahlen. In Fällen grosser Härte ist die Rückerstattungsforderung auf Gesuch hin ganz oder teilweise zu erlassen.
+
+<sup>2</sup> Bei einer laufenden Unterstützung kann die Sozialhilfebehörde die unrechtmässig bezogenen Leistungen bis maximal 30% des Grundbedarfs in Abzug bringen.
+
+<sup>3</sup> Die Rückerstattungsforderung verjährt innert 1 Jahr seit Bekanntwerden ihres Grundes, spätestens jedoch 10 Jahre seit Ausrichtung der Leistung.
+
+<sup>4</sup> Rückerstattungsforderungen, die aufgrund einer strafbaren Handlung bestehen, verjähren nach Massgabe des Strafrechts, sofern dieses eine längere Verjährungsfrist vorsieht.
 
 #### § 14 Rückerstattungsschuld <a id="art-14"></a>
 
@@ -152,7 +211,15 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1, § 103, 
 
 <sup>2</sup> Die Rückerstattungsschuld ist unverzinslich. Sie ist in dem Umfang vererblich, soweit sie die Erbschaft nicht überschuldet.
 
-<sup>3</sup> Die Rückerstattungsforderung gemäss § 12 verjährt nach fünf Jahren seit Ende des Unterstützungszeitraumes. Diejenige gemäss § 13 verwirkt nach zehn Jahren seit Ende des Unterstützungszeitraumes.
+<sup>3</sup> Die Rückerstattungsforderungen gemäss den §§ 12 und 13 verjähren nach 10 Jahren seit Ende des Unterstützungszeitraumes.
+
+<sup>4</sup> Die durch ein Grundpfand gesicherte Rückerstattung unterliegt keiner Verjährung.
+
+#### § 14a Befreiung von der Rückerstattungspflicht <a id="art-14a"></a>
+
+<sup>1</sup> Nicht der Rückerstattungspflicht gemäss § 13 Absatz 1 unterliegen Unterstützungen an junge Erwachsene bis zum vollendeten 25. Lebensjahr, die diese aufgrund eigenen Rechts erhalten haben.
+
+<sup>2</sup> Die Kosten für die Förderungsprogramme, für die Beschäftigungen sowie für die Anreizbeiträge unterliegen keiner Rückerstattungspflicht.
 
 ### 2.3 Überbrückungshilfen
 
@@ -331,11 +398,11 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1, § 103, 
 
 <sup>1</sup> Die Gemeinden vollziehen die Bestimmungen über die Unterstützung bedürftiger Personen. Vorbehalten bleibt § 33.
 
-<sup>2</sup> Die Gemeinde trägt die Kosten für die Unterstützung bedürftiger Personen, die in ihr Niederlassung haben und im Kanton weilen. Vorbehalten bleibt die Weiterbelastung der Kosten aufgrund des Zuständigkeitsgesetzes[^art_31-1].
+<sup>2</sup> Die Gemeinde trägt die Kosten für die Unterstützung bedürftiger Personen, die in ihr Unterstützungswohnsitz haben. Vorbehalten bleibt die Weiterbelastung der Kosten aufgrund des Zuständigkeitsgesetzes[^art_31-1].
 
 <sup>3</sup> Der Kanton trägt die Kosten für die Unterstützung bedürftiger Personen,
 
-- a. die im Kanton weilen und in keiner Gemeinde Niederlassung haben;
+- a. die keinen Unterstützungswohnsitz und keinen Aufenthaltsort haben;
 - b. für die der Kanton aufgrund des Zuständigkeitsgesetzes vergütungspflichtig ist.
 
 <sup>4</sup> …
@@ -357,19 +424,21 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1, § 103, 
 
 ### § 33 Im Bereich der Rückerstattung <a id="art-33"></a>
 
-<sup>1</sup> Die Niederlassungsgemeinde vollzieht die Bestimmungen über die Rückerstattung von Unterstützungen aufgrund Leistungen Dritter.
+<sup>1</sup> Die Gemeinde, die den Beschluss über die materielle Hilfe gefasst hat, klärt periodisch die Voraussetzungen der Rückerstattung ab und vollzieht bei Vorliegen der Voraussetzungen die Rückerstattung.
 
-<sup>2</sup> Der Kanton vollzieht die Bestimmungen über die Rückerstattung von Unterstützungen aufgrund wirtschaftlicher Verhältnisse.
+<sup>2</sup> Die Gemeinden streben die Zusammenarbeit an.
 
-<sup>3</sup> Er richtet die vereinnahmten Beträge nach Einbehalt einer Aufwandpauschale der Niederlassungsgemeinde aus. Die Aufwandpauschale für eine Rückerstattung aufgrund wirtschaftlicher Verhältnisse beträgt höchstens 5'000 Fr.
+<sup>3</sup> Der Kanton übernimmt auf Gesuch einer Gemeinde die Prüfung und Geltendmachung von Rückerstattungsforderungen gemäss § 13.
+
+<sup>4</sup> Die Gemeinde entschädigt den Kanton für den Aufwand. Der Regierungsrat legt die Ansätze fest.
 
 ### § 34 Im Bereich der Eingliederung bedürftiger Personen <a id="art-34"></a>
 
 <sup>1</sup> Die Gemeinden tragen die mit den Förderungsprogrammen und Beschäftigungen zusammenhängenden Kosten sowie die Anreizbeiträge.
 
-<sup>2</sup> Der Kanton vergütet der Niederlassungsgemeinde die Hälfte der angefallenen Kosten für die Förderungsprogramme und Beschäftigungen. Der Regierungsrat legt die Voraussetzungen sowie eine Obergrenze für die Kantonsvergütungen fest.
+<sup>2</sup> Der Kanton vergütet der Gemeinde, welche die Unterstützung ausgerichtet hat, die Hälfte der angefallenen Kosten für die Förderungsprogramme und Beschäftigungen. Der Regierungsrat legt die Voraussetzungen sowie eine Obergrenze für die Kantonsvergütungen fest.
 
-<sup>3</sup> Er vergütet der Niederlassungsgemeinde die Hälfte der ausgerichteten Anreizbeiträge.
+<sup>3</sup> Er vergütet der Gemeinde, welche die Unterstützung ausgerichtet hat, die Hälfte der ausgerichteten Anreizbeiträge.
 
 ### § 35 Im Bereich der Unterstützungen für stationäre Drogentherapien <a id="art-35"></a>
 
@@ -395,7 +464,50 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1, § 103, 
 
 ### § 38 Schweigepflicht <a id="art-38"></a>
 
-<sup>1</sup> Private, die mit dem Vollzug dieses Gesetzes und seiner Ausführungsbestimmungen betraut sind, unterstehen gegenüber Dritten derselben Schweigepflicht wie die Behördemitglieder und die Mitarbeiterinnen und Mitarbeiter von Kanton und Gemeinden.
+<sup>1</sup> Personen, die mit dem Vollzug dieses Gesetzes und seiner Ausführungsbestimmungen betraut sind, haben über Angelegenheiten, die ihnen dabei zur Kenntnis gelangen, zu schweigen.
+
+<sup>2</sup> Die Schweigepflicht entfällt insbesondere wenn,
+
+- a. die betroffene Person zur Auskunftserteilung ermächtigt hat,
+- b. eine Straftat zur Anzeige gebracht wird oder
+- c. aufgrund einer gesetzlichen Bestimmung ein Auskunftsrecht oder eine Auskunftspflicht besteht.
+
+### § 38a Informationsbeschaffung <a id="art-38a"></a>
+
+<sup>1</sup> Die für den Vollzug dieses Gesetzes benötigten Informationen sind in erster Linie im Rahmen der Mitwirkungspflicht gemäss § 11 Absatz 2 bei der Person, die Unterstützung beantragt oder beansprucht, zu beschaffen.
+
+<sup>2</sup> Ist dies nicht möglich oder sinnvoll, können die Informationen gestützt auf die nachstehenden Bestimmungen direkt bei Dritten eingeholt werden.
+
+<sup>3</sup> Können die benötigten Informationen gestützt auf Absätze 1 und 2 nicht eingeholt werden, kann sich die Sozialhilfebehörde Informationen gestützt auf eine bei der Person, die Unterstützung beantragt oder beansprucht, eingeholten Vollmacht beschaffen.
+
+### § 38b Weitergabe von Informationen unter den Sozialhilfebehörden <a id="art-38b"></a>
+
+<sup>1</sup> Die Sozialhilfebehörden können untereinander die für das Erfüllen der Sozialhilfeaufgaben zwingend erforderlichen Informationen austauschen, die für eine effiziente und sachliche Bearbeitung der Unterstützungsfälle angezeigt sind.
+
+<sup>2</sup> Auf Nachfrage erteilen die Sozialhilfebehörden einer nachfolgenden Gemeinde bei Wechsel des Unterstützungswohnsitzes einer unterstützten Person die für das Erfüllen der Sozialhilfeaufgaben zwingend erforderlichen Auskünfte.
+
+<sup>3</sup> Die Auskünfte gemäss Absätzen 1 und 2 umfassen
+
+- a. die erfolgten Abklärungen bezüglich Subsidiaritäten,
+- b. die ergangenen Verfügungen.
+
+### § 38c Auskunftspflicht und Mitteilungsrecht <a id="art-38c"></a>
+
+<sup>1</sup> Können die Informationen gemäss § 38a Absatz 1 nicht bei der Person, die Unterstützung beantragt oder beansprucht, beschafft werden, sind gegenüber den mit dem Vollzug dieses Gesetzes betrauten Stellen zur Erteilung mündlicher und schriftlicher Auskünfte, die für den Vollzug erforderlich sind, verpflichtet:
+
+- a. die Behörden und Organe des Kantons und der Gemeinden;
+- b. Personen und Organisationen des öffentlichen oder des privaten Rechts, soweit sie mit der Erfüllung öffentlicher Aufgaben betraut sind;
+- c. die Arbeitgeberinnen und Arbeitgeber von Personen, die Unterstützung beantragen oder beanspruchen;
+- d. Vermieterinnen und Vermieter von Wohnraum an Personen, die Unterstützung beantragen oder beanspruchen.
+
+<sup>2</sup> Die in Absatz 1 genannten Personen und Behörden sind namentlich verpflichtet, Auskünfte zu erteilen zur Abklärung:
+
+- a. der finanziellen und persönlichen Verhältnisse von Personen, die Unterstützung beantragen oder beanspruchen;
+- b. der Ansprüche dieser Personen gegenüber Dritten;
+- c. der Integration der unterstützten Person;
+- d. der Rückerstattungspflicht nach diesem Gesetz.
+
+<sup>3</sup> Die in Absatz 1 genannten Behörden können den für den Vollzug dieses Gesetzes zuständigen Behörden von sich aus Informationen zukommen lassen, wenn sie Kenntnis haben, dass die von der Meldung betroffenen Personen Sozialhilfe beantragen oder beanspruchen und die Informationen für die Abklärung der Ansprüche nach diesem Gesetz erforderlich erscheinen.
 
 ### § 39 Verfügungen und Einsprache <a id="art-39"></a>
 
@@ -416,25 +528,54 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1, § 103, 
 
 [^art_39a-1]: GS 29.677, SGS 175
 
-### § 40 Rückzahlung <a id="art-40"></a>
+### § 40 … <a id="art-40"></a>
 
-<sup>1</sup> Unrechtmässig bezogene Leistungen sind zurückzuzahlen. In Fällen grosser Härte ist die Rückzahlungsforderung auf Gesuch hin ganz oder teilweise zu erlassen.
+### § 40a Strafbestimmung <a id="art-40a"></a>
 
-<sup>2</sup> Die Rückzahlungsforderung verjährt innert eines Jahres seit Bekanntwerden ihres Grundes, spätestens jedoch nach fünf Jahren seit Ausrichtung der Leistung.
-
-<sup>3</sup> Rückzahlungsforderungen, die aufgrund einer strafbaren Handlung bestehen, verjähren nach Massgabe des Strafrechts, sofern dieses eine längere Verjährungsfrist vorsieht.
+<sup>1</sup> Wer für sich oder andere durch unwahre oder unvollständige Angaben, durch Verschweigen von veränderten Verhältnissen oder in anderer Weise Leistungen nach diesem Gesetz unrechtmässig erwirkt, wird mit Busse bis CHF 10‘000 bestraft. Gehilfenschaft und Versuch sind strafbar.
 
 ### § 41 Beiträge an private Sozialinstitutionen <a id="art-41"></a>
 
 <sup>1</sup> Die Gemeinden können privaten Sozialinstitutionen Beiträge ausrichten.
 
-### § 42 Aufsicht, Fortbildung und Missbrauchsbekämpfung <a id="art-42"></a>
+### § 42 Aufsicht und Fortbildung <a id="art-42"></a>
 
 <sup>1</sup> Der Kanton überprüft die Gemeinden hinsichtlich des ordnungsgemässen und angemessenen Vollzugs dieses Gesetzes und trifft gegebenenfalls die notwendigen Massnahmen.
 
 <sup>2</sup> Er sorgt für die Fortbildung der Personen, die in den Gemeinden mit dem Vollzug dieses Gesetzes betraut sind.
 
-<sup>3</sup> Kanton und Gemeinden bekämpfen den Missbrauch von Sozialhilfe.
+<sup>3</sup> …
+
+### § 42a Missbrauchsbekämpfung <a id="art-42a"></a>
+
+<sup>1</sup> Kanton und Gemeinden bekämpfen den Missbrauch von Sozialhilfe.
+
+<sup>2</sup> Zur Missbrauchsbekämpfung können die Sozialhilfebehörden, ohne Ermächtigung der unterstützten Person, externe Personen mit Leistungsabklärungen betrauen, wenn
+
+- a. der begründete Verdacht besteht, dass eine Person unrechtmässig Leistungen bezieht, bezogen hat oder zu erhalten versucht, und
+- b. die Abklärungen für die Feststellung oder Überprüfung des Anspruchs auf materielle Unterstützung notwendig sind.
+
+<sup>3</sup> Leistungsabklärungen dürfen nur von fachlich qualifizierten Personen durchgeführt werden.
+
+<sup>4</sup> Personen, die mit der Leistungsabklärung beauftragt sind, klären die Verhältnisse der betroffenen Personen ab, insbesondere hinsichtlich
+
+- a. der Erwerbstätigkeit,
+- b. der Wohnsituation,
+- c. der Arbeitsfähigkeit und
+- d. der Einkommens- und Vermögensverhältnisse.
+
+<sup>5</sup> Im Rahmen von Leistungsabklärungen werden Beweismittel gemäss § 9 Absatz 3 des Verwaltungsverfahrensgesetzes Basel-Landschaft[^art_42a-1] erhoben.
+
+<sup>6</sup> Soweit erforderlich, können insbesondere auch folgende Beweismittel herangezogen werden:
+
+- a. Überwachung der betroffenen Person ohne ihr Wissen,
+- b. unangemeldeter Besuch am Wohnort.
+
+<sup>7</sup> Personen, die mit der Leistungsabklärung beauftragt sind, dürfen die Wohnung nur betreten, wenn die unterstützte Person vor Ort zustimmt.
+
+<sup>8</sup> Der Regierungsrat regelt die Einzelheiten.
+
+[^art_42a-1]: SGS [175](https://bl.clex.ch/data/175/de), GS 29.677
 
 ### § 43 … <a id="art-43"></a>
 
@@ -520,7 +661,7 @@ Fundstelle: GS 34.0143
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/9032)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/9050)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -608,3 +749,54 @@ Fundstelle: GS 34.0143
 | 31.10.2013 | 01.08.2015 | § 28a Abs. 1<sup>ter</sup> | eingefügt | GS 2015.045 |
 | 31.10.2013 | 01.08.2015 | § 28a Abs. 1<sup>quater</sup> | eingefügt | GS 2015.045 |
 | 31.10.2013 | 01.08.2015 | Anhang 1 | Inhalt geändert | GS 2015.045 |
+| 10.09.2015 | 01.01.2016 | § 3a | aufgehoben | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 4 Abs. 2 | geändert | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 4a | eingefügt | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 4b | eingefügt | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 4c | eingefügt | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 5 Abs. 3 | aufgehoben | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 6 Abs. 2 | geändert | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 6 Abs. 2<sup>bis</sup> | eingefügt | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 6 Abs. 2<sup>ter</sup> | eingefügt | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 6 Abs. 3 | geändert | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 6a | eingefügt | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 7a | eingefügt | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 8 | Titel geändert | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 8 Abs. 1 | geändert | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 8 Abs. 2 | geändert | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 11 Abs. 2 | geändert | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 11 Abs. 2, Bst. a. | aufgehoben | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 11 Abs. 2, Bst. b. | aufgehoben | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 11 Abs. 2, Bst. c. | aufgehoben | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 11 Abs. 2, Bst. d. | aufgehoben | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 11 Abs. 2, Bst. e. | aufgehoben | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 11 Abs. 2, Bst. e<sup>bis</sup>. | aufgehoben | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 11 Abs. 2, Bst. f. | aufgehoben | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 11 Abs. 2, Bst. g. | aufgehoben | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 11 Abs. 3 | geändert | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 11 Abs. 4 | eingefügt | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 13 Abs. 1 | geändert | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 13 Abs. 2 | geändert | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 13a | eingefügt | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 14 Abs. 3 | geändert | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 14 Abs. 4 | eingefügt | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 14a | eingefügt | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 31 Abs. 2 | geändert | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 31 Abs. 3, Bst. a. | geändert | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 33 Abs. 1 | geändert | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 33 Abs. 2 | geändert | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 33 Abs. 3 | geändert | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 33 Abs. 4 | eingefügt | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 34 Abs. 2 | geändert | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 34 Abs. 3 | geändert | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 38 Abs. 1 | geändert | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 38 Abs. 2 | eingefügt | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 38a | eingefügt | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 38b | eingefügt | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 38c | eingefügt | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 40 | aufgehoben | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 40a | eingefügt | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 42 | Titel geändert | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 42 Abs. 3 | aufgehoben | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | § 42a | eingefügt | GS 2015.071 |
+| 10.09.2015 | 01.01.2016 | Anhang 1 | Inhalt geändert | GS 2015.071 |
