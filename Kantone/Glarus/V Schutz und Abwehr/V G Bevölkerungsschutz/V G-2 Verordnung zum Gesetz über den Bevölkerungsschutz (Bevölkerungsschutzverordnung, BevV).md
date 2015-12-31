@@ -4,7 +4,7 @@ nr: "V G/2"
 title: "Verordnung zum Gesetz über den Bevölkerungsschutz"
 short: "Bevölkerungsschutzverordnung, BevV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-G.2"
-version_date: "2013-09-01"
+version_date: "2016-01-01"
 type: "Verordnung"
 adopted: "2013-08-27"
 in_force_since: "2013-09-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Bevölkerungsschutzverordnung, BevV)
 
-Vom 27.08.2013 (Stand 01.09.2013)
+Vom 27.08.2013 (Stand 01.01.2016)
 
 Der Regierungsrat,
 
@@ -104,11 +104,11 @@ verordnet:
 
 <sup>4</sup> Der Regierungsrat kann ereignisbezogen und bei Bedarf der Kantonalen Führungsorganisation weitergehende Entscheidungsbefugnisse erteilen.
 
-### Art. 9 Informationsführung <a id="art-9"></a>
+### Art. 9 Informationsführung, Hotline <a id="art-9"></a>
 
-<sup>1</sup> Der Regierungsrat bestimmt die Informationsführung, insbesondere über die Einrichtung einer Hotline bei der Kantonalen Führungsorganisation.
+<sup>1</sup> Der Regierungsrat bestimmt die Informationsführung.
 
-<sup>2</sup> Er kann hierfür die Medienabteilung der Kantonspolizei einsetzen. Diese stellt die Erstinformation sicher.
+<sup>2</sup> Für Anfragen der Bevölkerung in Krisensituationen wird eine Hotline eingerichtet. Über deren Inbetriebnahme entscheidet die Kantonale Führungsorganisation.
 
 ## 4. Vorbereitung
 
@@ -197,3 +197,6 @@ SBE 2013 32
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 27.08.2013 | 01.09.2013 | Erlass | Erstfassung | SBE 2013 32 |
+| 17.03.2015 | 01.01.2016 | Art. 9 | Sachüberschrift geänd. | SBE 2015 07 |
+| 17.03.2015 | 01.01.2016 | Art. 9 Abs. 1 | geändert | SBE 2015 07 |
+| 17.03.2015 | 01.01.2016 | Art. 9 Abs. 2 | geändert | SBE 2015 07 |
