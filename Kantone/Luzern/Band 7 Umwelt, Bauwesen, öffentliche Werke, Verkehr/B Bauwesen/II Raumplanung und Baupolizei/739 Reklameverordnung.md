@@ -3,7 +3,7 @@ canton: "LU"
 nr: "739"
 title: "Reklameverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/739"
-version_date: "2014-01-01"
+version_date: "2016-01-01"
 type: "Verordnung"
 adopted: "1997-06-03"
 in_force_since: "2006-03-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Reklameverordnung
 
-vom 03.06.1997 (Stand 01.01.2014)
+vom 03.06.1997 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -72,7 +72,7 @@ beschliesst:
 
 #### § 6 Ausnahmen <a id="art-6"></a>
 
-<sup>1</sup> Keiner Bewilligung bedürfen unter dem Vorbehalt der bundesrechtlichen Regelung für Strassenreklamen
+<sup>1</sup> Keiner Bewilligung bedürfen unter dem Vorbehalt der bundesrechtlichen Regelung für Strassenreklamen, insbesondere der Vorschriften zur Verkehrssicherheit,
 
 - a. Fremdreklamen an Reklameanschlagstellen,
 - b. unbeleuchtete, flach an der Fassade angebrachte Firmenanschriften von höchstens 0,5 m²,
@@ -80,6 +80,8 @@ beschliesst:
 - d. Reklamen für örtliche Veranstaltungen wie gesellschaftliche oder sportliche Anlässe, Ausstellungen usw. von höchstens 1,2 m² während 6 Wochen vor und 5 Tagen nach der Veranstaltung,
 - e. Reklamen für Wahlen und Abstimmungen von höchstens 3,5 m² während 6 Wochen vor und 5 Tagen nach dem Wahl- oder Abstimmungstag,
 - f. Reklamen, die während der Bauzeit über den Bau, die Bauherrschaft, die am Bau beteiligten oder die vom Bau betroffenen Unternehmungen und Firmen orientieren.
+
+<sup>2</sup> Die Gemeinden können in ihren Bau- und Zonenreglementen vorsehen, dass Reklamen gemäss Absatz 1d bis höchstens 3,5 m² keiner Bewilligung bedürfen.
 
 ### 2.2 Bewilligungsverfahren
 
@@ -280,3 +282,5 @@ G 1997 149
 | 11.12.2007 | 01.01.2008 | § 8 Abs. 3 | geändert | G 2007 445 |
 | 11.12.2007 | 01.01.2008 | § 11 Abs. 3 | geändert | G 2007 445 |
 | 01.02.2011 | 15.02.2011 | § 6 | geändert | G 2011 74 |
+| 24.11.2015 | 01.01.2016 | § 6 Abs. 1 | geändert | G 2015 346 |
+| 24.11.2015 | 01.01.2016 | § 6 Abs. 2 | eingefügt | G 2015 346 |
