@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [634.1](634.1%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20die%20direkte%20Bundessteuer.md) | Verordnung über die Durchführung des Bundesgesetzes über die direkte Bundessteuer |  | 2004-07-01 | 2014-01-01 |
+| [634.1](634.1%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20die%20direkte%20Bundessteuer.md) | Verordnung über die Durchführung des Bundesgesetzes über die direkte Bundessteuer |  | 2004-07-01 | 2016-01-01 |
 | [634.2](634.2%20Verordnung%20%C3%BCber%20die%20R%C3%BCckerstattung%20der%20Verrechnungssteuer.md) | Verordnung über die Rückerstattung der Verrechnungssteuer |  | 1999-01-01 | 2014-01-01 |
 | [634.3](634.3%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20pauschalen%20Steueranrechnung.md) | Verordnung über die Durchführung der pauschalen Steueranrechnung |  | 2004-07-01 | 2014-01-01 |
 | [634.31](634.31%20Verordnung%20%C3%BCber%20kantonale%20Tarife%20zur%20Berechnung%20des%20Maximalbetrags%2C%20bis%20zu%20dem%20bei%20nat%C3%BCrlichen%E2%80%A6.md) | Verordnung über kantonale Tarife zur Berechnung des Maximalbetrags, bis zu dem bei natürlichen Personen eine pauschale Steueranrechnung erfolgen kann |  | 2001-01-01 | 2012-01-01 |
