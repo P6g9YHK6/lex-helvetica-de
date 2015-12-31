@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [742.120](742.120%20Verordnung%20%C3%BCber%20die%20Konzessionierung%20und%20Finanzierung%20der%20Eisenbahninfrastruktur%20%28KFEV%29.md) | Verordnung vom 4. November 2009 über die Konzessionierung und Finanzierung der Eisenbahninfrastruktur (KFEV) | KFEV | 2010-01-01 | 2013-07-01 ([AS 2013 1649](https://fedlex.data.admin.ch/eli/oc/2013/384)) |
+| [742.120](742.120%20Verordnung%20%C3%BCber%20die%20Konzessionierung%2C%20Planung%20und%20Finanzierung%20der%20Bahninfrastruktur%20%28KPFV%29.md) | Verordnung vom 14. Oktober 2015 über die Konzessionierung, Planung und Finanzierung der Bahninfrastruktur (KPFV) | KPFV | 2016-01-01 | 2016-01-01 ([AS 2015 4147](https://fedlex.data.admin.ch/eli/oc/2015/697)) |
 | [742.122](742.122%20Eisenbahn-Netzzugangsverordnung%20%28NZV%29.md) | Eisenbahn-Netzzugangsverordnung vom 25. November 1998 (NZV) | NZV | 1999-01-01 | 2014-09-01 ([AS 2014 2603](https://fedlex.data.admin.ch/eli/oc/2014/455)) |
 | [742.122.4](742.122.4%20Verordnung%20des%20BAV%20zur%20Eisenbahn-Netzzugangsverordnung%20%28NZV-BAV%29.md) | Verordnung des BAV zur Eisenbahn-Netzzugangsverordnung (NZV-BAV) | NZV-BAV | 2013-01-01 | 2013-01-01 ([AS 2012 3233](https://fedlex.data.admin.ch/eli/oc/2012/371)) |
