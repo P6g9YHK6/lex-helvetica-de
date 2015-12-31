@@ -3,7 +3,7 @@ canton: "LU"
 nr: "201"
 title: "Verordnung über das Zivilstandswesen"
 link: "https://srl.lu.ch/app/de/texts_of_law/201"
-version_date: "2014-01-01"
+version_date: "2016-01-01"
 type: "Verordnung"
 adopted: "2001-09-25"
 in_force_since: "2005-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über das Zivilstandswesen
 
-vom 25.09.2001 (Stand 01.01.2014)
+vom 25.09.2001 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -37,6 +37,10 @@ beschliesst:
 ### § 1b Anzeige von Todesfällen <a id="art-1b"></a>
 
 <sup>1</sup> Gemeinden, in denen kein Zivilstandsamt besteht, bezeichnen für die Entgegennahme und Weiterleitung von Todesanzeigen über die in der Wohngemeinde verstorbenen Personen eine Amtsstelle.
+
+### § 1c Einbürgerungsverfahren für ausländische Personen <a id="art-1c"></a>
+
+<sup>1</sup> Das zuständige Zivilstandsamt nimmt ausländische Personen vor dem Einbürgerungsverfahren in das Schweizerische Personenstandsregister auf.
 
 ### § 2 Finanzierung <a id="art-2"></a>
 
@@ -113,7 +117,7 @@ G 2001 437
 
 ## Anhänge
 
-- [Anhang 1: Luzerner Zivilstandskreise (§ 1a)](https://srl.lu.ch/api/annex_document_dictionaries/65)
+- [Anhang 1: Luzerner Zivilstandskreise (§ 1a)](https://srl.lu.ch/api/annex_document_dictionaries/86)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -133,3 +137,4 @@ G 2001 437
 | 10.05.2005 | 01.07.2005 | § 4 | geändert | G 2005 186 |
 | 10.05.2005 | 01.07.2005 | § 4a | eingefügt | G 2005 186 |
 | 04.12.2012 | 01.01.2013 | Anhang 1 | Inhalt geändert | G 2012 349 |
+| 22.09.2015 | 01.01.2016 | § 1c | eingefügt | G 2015 237 |
