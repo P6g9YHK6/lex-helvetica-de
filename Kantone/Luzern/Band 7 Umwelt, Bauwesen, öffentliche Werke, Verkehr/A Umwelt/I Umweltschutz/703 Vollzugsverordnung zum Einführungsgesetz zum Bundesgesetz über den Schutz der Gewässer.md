@@ -4,7 +4,7 @@ nr: "703"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 short: "Kantonale Gewässerschutzverordnung, KGSchV"
 link: "https://srl.lu.ch/app/de/texts_of_law/703"
-version_date: "2014-07-01"
+version_date: "2016-01-01"
 type: "Verordnung"
 adopted: "1997-09-23"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonale Gewässerschutzverordnung, KGSchV)
 
-vom 23.09.1997 (Stand 01.07.2014)
+vom 23.09.1997 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -387,11 +387,11 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat legt den Maximalansatz der Gebühren für die Finanzierung der Abwasserentsorgung fest.
 
-<sup>2</sup> Der Maximalansatz pro Kubikmeter Frischwasser beträgt Fr. 3.20.
+<sup>2</sup> Der Maximalansatz pro Kubikmeter Frischwasser beträgt Fr. 3.40.
 
 <sup>3</sup> …
 
-<sup>4</sup> Übersteigen die Gebühren für die Finanzierung der Abwasserentsorgung den Maximalansatz nach Absatz 2, sind die Gemeinden berechtigt, allgemeine Steuermittel für die Finanzierung beizuziehen.
+<sup>4</sup> Übersteigen die für die Finanzierung der Abwasserentsorgung erforderlichen Gebühren den Maximalansatz nach Absatz 2, sind die Gemeinden berechtigt, allgemeine Steuermittel für die Finanzierung beizuziehen.
 
 ### 10.2 Abgaben bei Überschreitung des Tierbestandes
 
@@ -489,3 +489,5 @@ G 1997 311
 | 06.09.2011 | 01.10.2011 | § 11d | eingefügt | G 2011 267 |
 | 10.02.2012 | 01.03.2012 | § 11a Abs. 2 | eingefügt | G 2012 64 |
 | 07.04.2014 | 01.07.2014 | § 39 Abs. 3 | geändert | G 2014 181 |
+| 01.09.2015 | 01.01.2016 | § 41 Abs. 2 | geändert | G 2015 226 |
+| 01.09.2015 | 01.01.2016 | § 41 Abs. 4 | geändert | G 2015 226 |
