@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [122.70.1](122.70.1%20Gesetz%20%C3%BCber%20das%20Staatspersonal%20%28StPG%29.md) | Gesetz über das Staatspersonal | StPG | 2003-01-01 | 2015-07-01 ([FR 2014_103](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4101/pdf_file)) |
-| [122.70.11](122.70.11%20Reglement%20%C3%BCber%20das%20Staatspersonal%20%28StPR%29.md) | Reglement über das Staatspersonal | StPR | 2003-01-01 | 2015-01-01 ([FR 2014_080](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4051/pdf_file)) |
+| [122.70.11](122.70.11%20Reglement%20%C3%BCber%20das%20Staatspersonal%20%28StPR%29.md) | Reglement über das Staatspersonal | StPR | 2003-01-01 | 2016-01-01 ([FR 2015_139](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4423/pdf_file)) |
 | [122.70.12](122.70.12%20Reglement%20%C3%BCber%20die%20Arbeitszeit%20des%20Staatspersonals.md) | Reglement über die Arbeitszeit des Staatspersonals |  | 2003-01-01 | 2010-01-01 ([FR 2009_069](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/425/pdf_file)) |
 | [122.70.13](122.70.13%20Verordnung%20%C3%BCber%20die%20Weiterbildung%20des%20Staatspersonals%20%28AWBV%29.md) | Verordnung über die Weiterbildung des Staatspersonals | AWBV | 2013-01-01 | 2015-06-01 ([FR 2015_076](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4285/pdf_file)) |
 | [122.70.17](122.70.17%20Verordnung%20%C3%BCber%20die%20%C3%9Cberwachung%20der%20Nutzung%20des%20Internets%20durch%20das%20Staatspersonal.md) | Verordnung über die Überwachung der Nutzung des Internets durch das Staatspersonal |  | 2002-10-01 | 2015-02-01 ([FR 2015_001](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4127/pdf_file)) |
