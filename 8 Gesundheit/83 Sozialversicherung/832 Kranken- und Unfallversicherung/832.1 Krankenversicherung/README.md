@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -22,7 +22,6 @@
 | [832.106](832.106%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Pr%C3%A4mienregionen.md) | Verordnung des EDI vom 25. November 2015 über die Prämienregionen |  | 2016-01-01 | 2016-01-01 ([AS 2015 5099](https://fedlex.data.admin.ch/eli/oc/2015/836)) |
 | [832.107.21](832.107.21%20Verordnung%20%C3%BCber%20die%20Pr%C3%A4mienkorrektur.md) | Verordnung vom 12. September 2014 über die Prämienkorrektur |  | 2015-01-01 | 2016-01-01 ([AS 2015 5165](https://fedlex.data.admin.ch/eli/oc/2015/840)) |
 | [832.107.22](832.107.22%20Verordnung%20des%20BAG%20%C3%BCber%20die%20H%C3%B6he%20des%20Pr%C3%A4mienzuschlags%20f%C3%BCr%202016.md) | Verordnung des BAG vom 25. August 2015 über die Höhe des Prämienzuschlags für 2016 |  | 2016-01-01 | 2016-01-01 ([AS 2015 2951](https://fedlex.data.admin.ch/eli/oc/2015/559)) |
-| [832.107.22](832.107.22%20Verordnung%20des%20BAG%20%C3%BCber%20die%20H%C3%B6he%20des%20j%C3%A4hrlichen%20Pr%C3%A4mienzuschlags%20f%C3%BCr%202015%20%282014%29.md) | Verordnung des BAG vom 12. September 2014 über die Höhe des jährlichen Prämienzuschlags für 2015 |  | 2015-01-01 | - |
 | [832.107.23](832.107.23%20Verordnung%20des%20BAG%20%C3%BCber%20die%20H%C3%B6he%20des%20j%C3%A4hrlichen%20Pr%C3%A4mienabschlags%20f%C3%BCr%202015.md) | Verordnung des BAG vom 26. Februar 2015 über die Höhe des jährlichen Prämienabschlags für 2015 |  | 2015-02-26 | 2015-02-26 ([AS 2015 719](https://fedlex.data.admin.ch/eli/oc/2015/121)) |
 | [832.107.24](832.107.24%20Verordnung%20des%20BAG%20%C3%BCber%20die%20H%C3%B6he%20der%20j%C3%A4hrlichen%20Pr%C3%A4mienr%C3%BCckerstattung%20f%C3%BCr%202015.md) | Verordnung des BAG vom 26. Februar 2015 über die Höhe der jährlichen Prämienrückerstattung für 2015 |  | 2015-02-26 | 2015-02-26 ([AS 2015 721](https://fedlex.data.admin.ch/eli/oc/2015/122)) |
 | [832.112.1](832.112.1%20Verordnung%20%C3%BCber%20den%20Risikoausgleich%20in%20der%20Krankenversicherung%20%28VORA%29.md) | Verordnung vom 12. April 1995 über den Risikoausgleich in der Krankenversicherung (VORA) | VORA | 1996-01-01 | 2015-01-01 ([AS 2014 3481](https://fedlex.data.admin.ch/eli/oc/2014/606)) |
