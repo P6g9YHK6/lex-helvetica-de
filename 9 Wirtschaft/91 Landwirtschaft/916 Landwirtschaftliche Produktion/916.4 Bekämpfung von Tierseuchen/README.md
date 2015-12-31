@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Erlasse
 
@@ -31,5 +31,6 @@
 | [916.443.105.3](916.443.105.3%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20des%20Kleinen%20Beutenk%C3%A4fers%20aus%E2%80%A6.md) | Verordnung des BLV vom 15. Januar 2015 über Massnahmen zur Verhinderung der Einschleppung des Kleinen Beutenkäfers aus Italien |  | 2015-01-16 | 2015-01-16 ([AS 2015 329](https://fedlex.data.admin.ch/eli/oc/2015/40)) |
 | [916.443.107](916.443.107%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Afrikanischen%20Schweinepest%E2%80%A6%20%282014-583%29.md) | Verordnung des BLV vom 21. Oktober 2014 über Massnahmen zur Verhinderung der Einschleppung der Afrikanischen Schweinepest aus bestimmten Mitgliedstaaten der Europäischen Union |  | 2014-10-22 | 2015-10-14 ([AS 2015 3943](https://fedlex.data.admin.ch/eli/oc/2015/662)) |
 | [916.443.108](916.443.108%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Klassischen%20Schweinepest%E2%80%A6.md) | Verordnung des BLV vom 8. Juli 2014 über Massnahmen zur Verhinderung der Einschleppung der Klassischen Schweinepest aus bestimmten Mitgliedstaaten der Europäischen Union |  | 2014-07-09 | 2014-07-09 ([AS 2014 2259](https://fedlex.data.admin.ch/eli/oc/2014/377)) |
+| [916.443.11](916.443.11%20Verordnung%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Tieren%20und%20Tierprodukten%20im%20Verkehr%E2%80%A6%20%28EDAV-EU%29.md) | Verordnung vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen sowie Nordirland (EDAV-EU) | EDAV-EU | 2016-01-01 | 2016-01-01 ([AS 2015 5277](https://fedlex.data.admin.ch/eli/oc/2015/846)) |
 | [916.443.14](916.443.14%20Verordnung%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Heimtieren%20%28EDAV-Ht%29.md) | Verordnung vom 28. November 2014 über die Ein-, Durch- und Ausfuhr von Heimtieren (EDAV-Ht) | EDAV-Ht | 2014-12-29 | 2016-01-01 ([AS 2015 5201](https://fedlex.data.admin.ch/eli/oc/2015/843)) |
 | [916.472](916.472%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Bundesamtes%20f%C3%BCr%20Lebensmittelsicherheit%E2%80%A6%20%28Geb%C3%BChrenverordnung%20BLV%29.md) | Verordnung vom 30. Oktober 1985 über die Gebühren des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (Gebührenverordnung BLV) |  | 1986-01-01 | 2016-01-01 ([AS 2015 5201](https://fedlex.data.admin.ch/eli/oc/2015/843)) |
