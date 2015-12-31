@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [122.12](122.12%20Verordnung%20%C3%BCber%20die%20Niederlassung%20und%20den%20Aufenthalt%20von%20Schweizern.md) | Verordnung über die Niederlassung und den Aufenthalt von Schweizern |  | 1983-01-01 | 2005-03-01 |
 | [122.121](122.121%20Vorl%C3%A4ufige%20Verordnung%20%C3%BCber%20die%20Einwohnerregister.md) | Vorläufige Verordnung über die Einwohnerregister |  | 2010-01-01 | 2011-01-01 |
-| [122.21](122.21%20Verordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Ausl%C3%A4nderinnen%20und%20Ausl%C3%A4nder.md) | Verordnung zur Bundesgesetzgebung über die Ausländerinnen und Ausländer |  | 1989-01-01 | 2011-07-01 |
+| [122.21](122.21%20Verordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Ausl%C3%A4nderinnen%20und%20Ausl%C3%A4nder.md) | Verordnung zur Bundesgesetzgebung über die Ausländerinnen und Ausländer |  | 1989-01-01 | 2016-01-01 |
 | [122.22](122.22%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Ausl%C3%A4nderrecht.md) | Verordnung über die Gebühren im Ausländerrecht |  | 1996-05-14 | 2008-01-15 |
 | [122.23](122.23%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20bei%20der%20Zuteilung%20ausl%C3%A4ndischer%20Arbeitskr%C3%A4fte.md) | Verordnung über die Gebühren bei der Zuteilung ausländischer Arbeitskräfte |  | 1995-02-01 | 1995-02-01 |
 | [122.24](122.24%20Verordnung%20des%20Kantonsrates%20zum%20Asylwesen%20%28KR%20AsylVo%29.md) | Verordnung des Kantonsrates zum Asylwesen | KR AsylVo | 1992-11-16 | 2013-01-01 |
