@@ -4,7 +4,7 @@ nr: "VIII D/13/2"
 title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 short: "Ergänzungsleistungsverordnung, ELV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.13.2"
-version_date: "2014-09-23"
+version_date: "2016-01-01"
 type: "Verordnung"
 adopted: "2007-11-27"
 in_force_since: "1990-01-01"
@@ -13,7 +13,9 @@ source_format: "lexwork"
 
 # Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
 
-Vom 27.11.2007 (Stand 23.09.2014)
+(Ergänzungsleistungsverordnung, ELV)
+
+Vom 27.11.2007 (Stand 01.01.2016)
 
 Der Regierungsrat,
 
@@ -25,15 +27,19 @@ verordnet:
 
 ## 1. Leistungen bei stationärer Betreuung
 
-### Art. 1 Begrenzung der Kosten in der stationären Altersbetreuung <a id="art-1"></a>
+### Art. 1 Begrenzung der Kosten stationärer Betreuung <a id="art-1"></a>
 
-<sup>1</sup> Bei Aufenthalt in einem Alters- oder Pflegeheim gelangen höchstens die Ansätze gemäss Anhang 1 zur Anrechnung. Über die Begründetheit allfälliger Taxerhöhungen entscheidet das Departement.
+<sup>1</sup> Bei Aufenthalt in einem Alters- oder Pflegeheim gelangen höchstens die Ansätze gemäss Anhang 1 zur Anrechnung.
+
+<sup>2</sup> Bei Aufenthalt von Kindern und Jugendlichen in Pflegefamilien oder Pflegeplätzen gelangen inner- sowie ausserkantonal höchstens die Tagestaxen gemäss Anhang 1 zur Anrechnung.
+
+<sup>3</sup> Über Taxerhöhungen entscheidet jeweils das Departement.
 
 ### Art. 2 Persönliche Auslagen für Heimbewohner <a id="art-2"></a>
 
 <sup>1</sup> Bei Aufenthalt in einem Alters-, Pflege- oder Invalidenheim werden als Beiträge pro Jahr für persönliche Auslagen 5448 Franken anerkannt.
 
-<sup>2</sup> Für Kinder und Jugendliche werden die persönlichen Auslagen bis maximal 5448 Franken pro Jahr bedarfsgerecht festgesetzt (Nebenkostenbudget).
+<sup>2</sup> Für Kinder und Jugendliche werden die persönlichen Auslagen gemäss Anhang 1 bis maximal 5448 Franken pro Jahr bedarfsgerecht festgesetzt (Nebenkostenbudget).
 
 ## 2. Krankheits- und Behinderungskosten
 
@@ -231,13 +237,13 @@ verordnet:
 
 <sup>1</sup> Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-## A1. Anhang 1: Maximal tägliche EL-Leistungen
+## A1. Anhang 1: Maximale EL-Beiträge
 
-### Art. A1-1
+### Art. A1-1 Stationäre Betreuung in Alters- und Pflegeheimen
 
 <sup>1</sup> Die maximalen täglichen EL-Beiträge sind:
 
-- a. Pension · 90.55 Franken;
+- a. Pension · 92.85 Franken;
 - b. Betreuung, nicht kassenpflichtige Leistungen (N-KLV) · 32.15 Franken;
 - c. KLV (Pflege)
   - 1. Stufe 1 · 0.00 Franken;
@@ -247,9 +253,29 @@ verordnet:
 
 <sup>2</sup> Dabei gilt:
 
-- 1. Bei der Berechnung der EL werden grundsätzlich diejenigen plausibilisierten Pensionstaxen übernommen, die im jeweiligen Heim im Jahr 2005 Gültigkeit hatten, jedoch höchstens bis zum Maximalbetrag (90.55 Fr.). Spätere Taxerhöhungen bis zum Maximalbeitrag sind nur massgebend, soweit sie vom Departement als begründet erachtet wurden.
-- 2. Die Beiträge für die Pension und die Betreuungs- und N-KLV werden anhand des Landesindexes der Konsumentenpreise indexiert (Stand 8/12 99,0 Punkte, Basis Dezember 2010). Eine Anpassung erfolgt bei einer Veränderung um mehr als 5 Punkte des Standes per Ende Oktober jeweils auf den 1. Januar des Folgejahres.
+- 1. Bei der Berechnung der EL werden grundsätzlich diejenigen plausibilisierten Pensionstaxen übernommen, die im jeweiligen Heim im Jahr 2005 Gültigkeit hatten, jedoch höchstens bis zum Maximalbetrag (92.85 Fr.). Spätere Taxerhöhungen bis zum Maximalbeitrag sind nur massgebend, soweit sie vom Departement als begründet erachtet wurden.
+- 2. Die Beiträge für die Pension und die Betreuungs- und N-KLV werden anhand des Landesindexes der Konsumentenpreise indexiert (100 Punkte, Basis Dezember 2010). Eine Anpassung erfolgt bei einer Veränderung um mehr als fünf Punkte des Standes per Ende Oktober jeweils auf den 1. Januar des Folgejahres.
 - 3. Beiträge an die berechtigten Pflegekosten werden nur ausgerichtet, soweit die Krankenversichererbeiträge diese nicht decken und höchstens bis zur Höhe der maximalen Pflegekostenbeteiligung der Versicherten (Art. 25a Abs. 5 KVG). Als berechtigt gelten die effektiven Pflegekosten bis zum Maximalwert von 0.84 Franken je Pflegeminute.
+
+### Art. A1-2 Betreuung von Kindern und Jugendlichen
+
+<sup>1</sup> Die maximalen täglichen EL-Beiträge sind:
+
+- a. bei Pflegefamilien · 60 Franken;
+- b. bei Fachpflegefamilien · 80 Franken;
+- c. bei SOS- und Kontaktpflegeplätzen · 80 Franken.
+
+<sup>2</sup> Die persönlichen Auslagen pro Monat betragen bei Aufenthalt in Pflege- und Fachpflegefamilien:
+
+- a. bis zum 12. Altersjahr · 300 Franken;
+- b. ab dem 12. Altersjahr · 454 Franken.
+
+<sup>3</sup> Bei Aufenthalt in SOS- und Kontaktpflegeplätzen betragen die persönlichen Auslagen gemäss separatem Nebenkostenbudget:
+
+- a. bis zum 12. Altersjahr · max. 300 Franken;
+- b. ab dem 12. Altersjahr · max. 454 Franken.
+
+<sup>4</sup> Die Wochenpflege wird pro Tag vergütet. Bei regelmässigem Aufenthalt an fünf Tagen pro Woche erfolgt die Vergütung für 20 Tage. Bei Dauerpflege werden pauschal 30 Tage vergütet.
 
 ## A2. Anhang 2: Liste der Hilfsmittel, Pflegehilfs- und Behandlungsgeräte (Art. 20 Abs. 1)
 
@@ -346,3 +372,15 @@ SBE X/6 414
 | 03.07.2014 | 01.01.2014 | Art. 16 Abs. 4 | geändert | SBE 2014 32 |
 | 23.09.2014 | 23.09.2014 | Erlasstitel | geändert | SBE 2014 63 |
 | 23.09.2014 | 23.09.2014 | Ingress | geändert | SBE 2014 63 |
+| 01.12.2015 | 01.01.2016 | Erlasstitel | geändert | SBE 2015 58 |
+| 01.12.2015 | 01.01.2016 | Art. 1 | Sachüberschrift geänd. | SBE 2015 58 |
+| 01.12.2015 | 01.01.2016 | Art. 1 Abs. 1 | geändert | SBE 2015 58 |
+| 01.12.2015 | 01.01.2016 | Art. 1 Abs. 2 | eingefügt | SBE 2015 58 |
+| 01.12.2015 | 01.01.2016 | Art. 1 Abs. 3 | eingefügt | SBE 2015 58 |
+| 01.12.2015 | 01.01.2016 | Art. 2 Abs. 2 | geändert | SBE 2015 58 |
+| 01.12.2015 | 01.01.2016 | Titel A1. | geändert | SBE 2015 58 |
+| 01.12.2015 | 01.01.2016 | Art. A1-1 | Sachüberschrift geänd. | SBE 2015 58 |
+| 01.12.2015 | 01.01.2016 | Art. A1-1 Abs. 1, a. | geändert | SBE 2015 58 |
+| 01.12.2015 | 01.01.2016 | Art. A1-1 Abs. 2, 1. | geändert | SBE 2015 58 |
+| 01.12.2015 | 01.01.2016 | Art. A1-1 Abs. 2, 2. | geändert | SBE 2015 58 |
+| 01.12.2015 | 01.01.2016 | Art. A1-2 | eingefügt | SBE 2015 58 |
