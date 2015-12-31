@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [549.100](549.100%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Hilfe%20an%20Opfer%20von%20Straftaten%20%28VVzOHG%29.md) | Vollziehungsverordnung zum Bundesgesetz über die Hilfe an Opfer von Straftaten | VVzOHG | 1993-01-01 | 2012-12-01 ([GR 2012-034](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2614/pdf_file)) |
+| [549.100](549.100%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Hilfe%20an%20Opfer%20von%20Straftaten%20%28VVzOHG%29.md) | Vollziehungsverordnung zum Bundesgesetz über die Hilfe an Opfer von Straftaten | VVzOHG | 1993-01-01 | 2016-01-01 ([GR 2014-029](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2932/pdf_file)) |
