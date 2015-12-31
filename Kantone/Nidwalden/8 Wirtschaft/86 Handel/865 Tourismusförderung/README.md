@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [865.1](865.1%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20des%20Fremdenverkehrs%20%28Fremdenverkehrsgesetz%29.md) | Gesetz über die Förderung des Fremdenverkehrs | Fremdenverkehrsgesetz | 1997-01-01 | 2007-01-01 |
-| [865.11](865.11%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20des%20Fremdenverkehrs%20%28Fremdenverkehrsverordnung%29.md) | Vollziehungsverordnung zum Gesetz über die Förderung des Fremdenverkehrs | Fremdenverkehrsverordnung | 1994-03-01 | 2007-01-01 |
+| [865.1](865.1%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20des%20Fremdenverkehrs%20%28Fremdenverkehrsgesetz%2C%20FVG%29.md) | Gesetz über die Förderung des Fremdenverkehrs | Fremdenverkehrsgesetz, FVG | 1997-01-01 | 2016-01-01 |
+| [865.11](865.11%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%E2%80%A6%20%28Fremdenverkehrsverordnung%2C%20FVV%29.md) | Vollziehungsverordnung zum Gesetz über die Förderung des Fremdenverkehrs | Fremdenverkehrsverordnung, FVV | 1994-03-01 | 2016-01-01 |
