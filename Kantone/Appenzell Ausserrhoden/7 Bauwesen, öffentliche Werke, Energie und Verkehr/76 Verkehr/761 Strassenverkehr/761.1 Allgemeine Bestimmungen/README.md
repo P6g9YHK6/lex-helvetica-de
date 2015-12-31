@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [761.11](761.11%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Strassenverkehr%20%28EG%20SVG%29.md) | Einführungsgesetz zum Bundesgesetz vom 19. Dezember 1958 über den Strassenverkehr | EG SVG | 1998-01-01 | 2016-01-01 |
-| [761.111](761.111%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Strassenverkehr%20%28EG%20SVG%29.md) | Verordnung zum Einführungsgesetz vom 24. April 1983 zum Bundesgesetz vom 19. Dezember 1958 über den Strassenverkehr (EG SVG) |  | 1998-01-01 | 2015-07-01 |
+| [761.111](761.111%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Strassenverkehr%20%28EG%20SVG%29.md) | Verordnung zum Einführungsgesetz vom 24. April 1983 zum Bundesgesetz vom 19. Dezember 1958 über den Strassenverkehr (EG SVG) |  | 1998-01-01 | 2016-01-01 |
