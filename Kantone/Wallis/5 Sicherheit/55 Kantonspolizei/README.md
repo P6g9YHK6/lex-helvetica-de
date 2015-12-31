@@ -15,7 +15,7 @@
 | [550.104](550.104%20Dekret%20%C3%BCber%20die%20Finanzierung%20der%20Polizeileistungen.md) | Dekret über die Finanzierung der Polizeileistungen |  | 2016-01-01 | 2016-01-01 |
 | [550.110](550.110%20Verordnung%20betreffend%20die%20Besoldung%20der%20Mitglieder%20des%20Korps%20der%20Kantonspolizei%20%28BesPolV%29.md) | Verordnung betreffend die Besoldung der Mitglieder des Korps der Kantonspolizei | BesPolV | 2005-07-01 | 2008-05-01 |
 | [550.113](550.113%20Reglement%20betreffend%20die%20Entsch%C3%A4digungen%20an%20die%20Mitglieder%20der%20Kantonspolizei%20Wallis.md) | Reglement betreffend die Entschädigungen an die Mitglieder der Kantonspolizei Wallis |  | 2005-01-01 | 2011-07-01 |
-| [550.2](550.2%20Konkordat%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20in%20der%20Westschweiz.md) | Konkordat über die polizeiliche Zusammenarbeit in der Westschweiz |  | 1990-06-20 | 1990-06-20 |
+| [550.2](550.2%20Konkordat%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20in%20der%20Westschweiz.md) | Konkordat über die polizeiliche Zusammenarbeit in der Westschweiz |  | 1990-06-20 | 2016-01-01 |
 | [550.3](550.3%20Konkordat%20%C3%BCber%20die%20Sicherheitsunternehmen.md) | Konkordat über die Sicherheitsunternehmen |  | 2004-07-01 | 2014-04-01 |
 | [550.300](550.300%20Reglement%20betreffend%20die%20Sicherheitsunternehmen.md) | Reglement betreffend die Sicherheitsunternehmen |  | 1999-10-01 | 1999-10-01 |
 | [550.4](550.4%20Interkantonale%20Vereinbarung%20%28bzw.%20Konkordat%29%20%C3%BCber%20die%20computergest%C3%BCtzte%E2%80%A6%20%28ViCLAS-Konkordat%29.md) | Interkantonale Vereinbarung (bzw. Konkordat) über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten | ViCLAS-Konkordat | 2011-05-01 | 2011-05-01 |
