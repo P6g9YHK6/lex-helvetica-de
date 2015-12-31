@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VI E/31/3"
 title: "Verordnung über den Vollzug der Fischereigesetzgebung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.31.3"
-version_date: "2015-01-28"
+version_date: "2016-01-01"
 type: "Verordnung"
 adopted: "2014-11-25"
 in_force_since: "2006-05-07"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über den Vollzug der Fischereigesetzgebung
 
-Vom 25.11.2014 (Stand 28.01.2015)
+Vom 25.11.2014 (Stand 01.01.2016)
 
 Der Regierungsrat,
 
@@ -217,7 +217,7 @@ verordnet:
 
 <sup>5</sup> Die amtliche Fischfangstatistik ist nach Ablauf der Gültigkeit des jeweiligen Fischereipatentes, spätestens jedoch bis 15. Januar des folgenden Jahres, bei der Abteilung Jagd und Fischerei oder der Patentausgabestelle einzureichen.
 
-<sup>6</sup> Bei nicht fristgerechter Rückgabe der Fischfangstatistik wird eine Bearbeitungsgebühr von 50 Franken erhoben. Die Bearbeitungsgebühr muss vor dem Lösen eines neuen Patentes einbezahlt sein.
+<sup>6</sup> Bei nicht fristgerechter Rückgabe der Fischfangstatistik wird eine Bearbeitungsgebühr erhoben. Die Bearbeitungsgebühr muss vor dem Lösen eines neuen Patents einbezahlt sein.
 
 SBE 2015 01/08
 
@@ -226,3 +226,4 @@ SBE 2015 01/08
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 25.11.2014 | 28.01.2015 | Erlass | Erstfassung | SBE 2015 01/08 |
+| 22.12.2015 | 01.01.2016 | Art. 19 Abs. 6 | geändert | SBE 2015 59 |
