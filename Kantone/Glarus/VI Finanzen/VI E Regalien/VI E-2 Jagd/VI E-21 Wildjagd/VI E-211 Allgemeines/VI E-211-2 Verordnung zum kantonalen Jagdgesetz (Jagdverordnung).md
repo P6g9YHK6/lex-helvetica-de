@@ -4,7 +4,7 @@ nr: "VI E/211/2"
 title: "Verordnung zum kantonalen Jagdgesetz"
 short: "Jagdverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.211.2"
-version_date: "2006-05-07"
+version_date: "2016-01-01"
 type: "Dekret"
 adopted: "1990-06-27"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Jagdverordnung)
 
-Vom 27.06.1990 (Stand 07.05.2006)
+Vom 27.06.1990 (Stand 01.01.2016)
 
 Der Landrat,
 
@@ -40,7 +40,8 @@ verordnet:
 - a. im Bezugsjahr mindestens das 20. Altersjahr vollenden;
 - b. die Eignungsprüfung für Jäger des Kantons Glarus, eines andern Kantons oder der Staaten Deutschland, Österreich und Liechtenstein bestanden haben und im Besitze des Fähigkeitsausweises oder eines entsprechenden Nachweises sind;
 - c. eine den Vorschriften entsprechende Haftpflichtversicherung zur Deckung von Schäden abgeschlossen haben, die Dritten durch die Ausübung der Jagd entstehen können;
-- d. den gesetzlichen Anforderungen entsprechende Jagdwaffen besitzen oder über zugelassene Jagdwaffen verfügen.
+- d. …
+- e. den Nachweis der Treffsicherheit erbringen.
 
 <sup>2</sup> Die Bewerber haben mit dem Antrag zum Patentbezug zu bescheinigen, dass sie die Voraussetzungen zum Erwerb einer Jagdberechtigung erfüllen und keine der in Artikel 3 erwähnten Verweigerungsgründe gegen sie vorliegen.
 
@@ -93,6 +94,16 @@ verordnet:
 <sup>2</sup> Die Jäger können durch Vermittlung der kantonalen Jagdbehörde kollektiv versichert werden. Sie haben die Versicherungsprämie beim Lösen des Patentes zu bezahlen.
 
 <sup>3</sup> Jäger, welche bereits genügend versichert sind, werden einer weitern Pflicht zur Versicherung enthoben. Sie haben beim Lösen des Patentes den Versicherungsnachweis zu erbringen.
+
+### Art. 5a Nachweis der Treffsicherheit <a id="art-5a"></a>
+
+<sup>1</sup> Der Nachweis der Treffsicherheit ist jährlich zu erbringen.
+
+<sup>2</sup> Der Regierungsrat legt das Schiessprogramm fest. Das Schiessprogramm kann bis zur Erfüllung wiederholt werden.
+
+<sup>3</sup> Als Nachweis der Treffsicherheit gilt auch die erfolgreich absolvierte Schiessprüfung während der Jagdausbildung.
+
+<sup>4</sup> Gleichwertige ausserkantonale und ausländische Nachweise der Treffsicherheit werden anerkannt.
 
 ### Art. 6 Patentarten <a id="art-6"></a>
 
@@ -537,3 +548,6 @@ SBE IV/4 297
 | 15.02.2006 | 07.05.2006 | Art. 43 | totalrevidiert | SBE IX/6 298 |
 | 15.02.2006 | 07.05.2006 | Art. 46 Abs. 2 | geändert | SBE IX/6 298 |
 | 15.02.2006 | 07.05.2006 | Art. 46 Abs. 3 | geändert | SBE IX/6 298 |
+| 24.06.2015 | 01.01.2016 | Art. 2 Abs. 1, d. | aufgehoben | SBE 2015 27 |
+| 24.06.2015 | 01.01.2016 | Art. 2 Abs. 1, e. | eingefügt | SBE 2015 27 |
+| 24.06.2015 | 01.01.2016 | Art. 5a | eingefügt | SBE 2015 27 |
