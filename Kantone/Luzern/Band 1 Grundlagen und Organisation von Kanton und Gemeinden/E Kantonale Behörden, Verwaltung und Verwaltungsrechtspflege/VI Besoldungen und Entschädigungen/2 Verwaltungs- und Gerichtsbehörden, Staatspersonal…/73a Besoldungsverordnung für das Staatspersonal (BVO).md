@@ -4,7 +4,7 @@ nr: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 short: "BVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/73a"
-version_date: "2015-07-01"
+version_date: "2016-01-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (BVO)
 
-vom 24.09.2002 (Stand 01.07.2015)
+vom 24.09.2002 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -384,12 +384,12 @@ G 2002 379
 
 ## Anhänge
 
-- [Anhang 1: Zuordnung der beruflichen Tätigkeiten der Funktionsgruppen II und III zu den Funktionskategorien und Lohnklassen](https://srl.lu.ch/api/annex_document_dictionaries/2)
-- [Anhang 2: Einreihung der Funktionsgruppen Ia und Ib in die Lohnklassen](https://srl.lu.ch/api/annex_document_dictionaries/3)
-- [Anhang 2a: Einreihung der obersten Führungskader von öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften des Kantons](https://srl.lu.ch/api/annex_document_dictionaries/4)
-- [Anhang 3: Entschädigungen für Kommissionsmitglieder und für Angestellte im Nebenamt gemäss § 5 der Verordnung zum Personalgesetz sowie Stundenlöhne gemäss § 3 der Besoldungsordnung](https://srl.lu.ch/api/annex_document_dictionaries/5)
+- [Anhang 1: Zuordnung der beruflichen Tätigkeiten der Funktionsgruppen II und III zu den Funktionskategorien und Lohnklassen](https://srl.lu.ch/api/annex_document_dictionaries/492)
+- [Anhang 2: Einreihung der Funktionsgruppen Ia und Ib in die Lohnklassen](https://srl.lu.ch/api/annex_document_dictionaries/493)
+- [Anhang 2a: Einreihung der obersten Führungskader von öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften des Kantons](https://srl.lu.ch/api/annex_document_dictionaries/494)
+- [Anhang 3: Entschädigungen für Kommissionsmitglieder und für Angestellte im Nebenamt gemäss § 5 der Verordnung zum Personalgesetz sowie Stundenlöhne gemäss § 3 der Besoldungsordnung](https://srl.lu.ch/api/annex_document_dictionaries/495)
 - [Anhang 4: Ausser Kraft](#)
-- [Anhang 5: Funktionszulagen gemäss § 13 Absatz 4 der Besoldungsverordnung](https://srl.lu.ch/api/annex_document_dictionaries/7)
+- [Anhang 5: Funktionszulagen gemäss § 13 Absatz 4 der Besoldungsverordnung](https://srl.lu.ch/api/annex_document_dictionaries/497)
 - [Anhang 6: Ausser Kraft](#)
 
 ## Änderungstabelle - nach Beschlussdatum
@@ -439,3 +439,5 @@ G 2002 379
 | 31.03.2015 | 01.07.2015 | § 13a | geändert | G 2015 116 |
 | 31.03.2015 | 01.07.2015 | § 14 | geändert | G 2015 116 |
 | 31.03.2015 | 01.07.2015 | § 14a | eingefügt | G 2015 116 |
+| 15.12.2015 | 01.01.2016 | Anhang 3 | Inhalt geändert | G 2015 367 |
+| 15.12.2015 | 01.01.2016 | Anhang 5 | Inhalt geändert | G 2015 367 |
