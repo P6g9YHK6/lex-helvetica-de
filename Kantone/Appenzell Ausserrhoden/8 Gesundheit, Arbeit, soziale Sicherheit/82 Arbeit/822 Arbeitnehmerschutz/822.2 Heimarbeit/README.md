@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [822.21](822.21%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Heimarbeit.md) | Einführungsverordnung zum Bundesgesetz vom 20. März 1981 über die Heimarbeit |  | 1985-03-11 | 1995-01-01 |
+| [822.21](822.21%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Heimarbeit.md) | Einführungsverordnung zum Bundesgesetz vom 20. März 1981 über die Heimarbeit |  | 1985-03-11 | 2016-01-01 |
