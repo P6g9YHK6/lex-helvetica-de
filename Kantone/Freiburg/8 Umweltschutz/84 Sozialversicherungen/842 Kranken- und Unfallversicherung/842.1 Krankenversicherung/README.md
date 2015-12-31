@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [842.1.15](842.1.15%20Verordnung%20%C3%BCber%20die%20Zulassungsbeschr%C3%A4nkung%20von%20%C3%84rztinnen%20und%20%C3%84rzten%20zur%20T%C3%A4tigkeit%20zulasten%E2%80%A6%20%28ZulaV%29.md) | Verordnung über die Zulassungsbeschränkung von Ärztinnen und Ärzten zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung | ZulaV | 2005-07-04 | 2013-07-05 ([FR 2013_050](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3717/pdf_file)) |
 | [842.1.16](842.1.16%20Verordnung%20%C3%BCber%20den%20Kantonsanteil%20an%20der%20Abgeltung%20von%20station%C3%A4ren%20Leistungen.md) | Verordnung über den Kantonsanteil an der Abgeltung von stationären Leistungen |  | 2012-01-01 | 2014-03-01 |
 | [842.1.18](842.1.18%20Beschluss%20%C3%BCber%20den%20%C3%84rzte-Rahmentarif.md) | Beschluss über den Ärzte-Rahmentarif |  | 1998-01-01 | 1998-01-01 ([FR BL/AGS 1998 f 177 / d 176](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9935/pdf_file)) |
+| [842.1.23](842.1.23%20Verordnung%20zur%20Festsetzung%20des%20Rahmentarifs%20gem%C3%A4ss%20Artikel%2048%20KVG%20f%C3%BCr%20die%20Einkaufsgemeinschaft%20HSK%E2%80%A6.md) | Verordnung zur Festsetzung des Rahmentarifs gemäss Artikel 48 KVG für die Einkaufsgemeinschaft HSK AG |  | 2016-01-01 | 2016-01-01 ([FR 2025_026](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10975/pdf_file)) |
 | [842.1.4](842.1.4%20Gesetz%20%C3%BCber%20die%20Aufl%C3%B6sung%20der%20Sch%C3%BClerkrankenkasse%20des%20Kantons%20Freiburg.md) | Gesetz über die Auflösung der Schülerkrankenkasse des Kantons Freiburg |  | 1994-01-01 | 1994-01-01 ([FR BL/AGS 1993 f 429 / d 432](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9943/pdf_file)) |
 | [842.1.611](842.1.611%20Verordnung%20GSD%20%C3%BCber%20die%20finanzielle%20Beteiligung%20des%20Staates%20an%20ausserkantonalen%20Spitalaufenthalten.md) | Verordnung GSD über die finanzielle Beteiligung des Staates an ausserkantonalen Spitalaufenthalten |  | 2005-01-01 | 2012-02-01 ([FR 2012_007](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3341/pdf_file)) |
 | [842.1.72](842.1.72%20Beschluss%20%C3%BCber%20die%20Einziehung%20der%20Beitr%C3%A4ge%20von%20Asylbewerbern%20und%20vorl%C3%A4ufig%20aufgenommenen%20Personen%E2%80%A6.md) | Beschluss über die Einziehung der Beiträge von Asylbewerbern und vorläufig aufgenommenen Personen an die Kosten für ihre Unterbringung und für ihre obligatorische Krankenversicherung |  | 1996-07-01 | 2003-01-01 ([FR 2003_054](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2791/pdf_file)) |
