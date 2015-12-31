@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IX E/2/3"
 title: "Dienstinstruktion für die Revierförster"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-E.2.3"
-version_date: "2011-01-01"
+version_date: "2016-01-01"
 type: "Anderes"
 adopted: "2010-11-30"
 in_force_since: "1997-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Dienstinstruktion für die Revierförster
 
-Vom 30.11.2010 (Stand 01.01.2011)
+Vom 30.11.2010 (Stand 01.01.2016)
 
 Der Regierungsrat,
 
@@ -26,7 +26,7 @@ beschliesst:
 
 ### Art. 1 Zweck <a id="art-1"></a>
 
-<sup>1</sup> Diese Dienstinstruktion umschreibt jene Pflichten und hoheitlichen Aufgaben der Revierförster des Kantons Glarus, die im Zusammenhang mit der Durchsetzung der Waldgesetzgebung stehen und die unter der Aufsicht der Abteilung Wald (Departement Bau und Umwelt) ausgeführt werden.
+<sup>1</sup> Diese Dienstinstruktion umschreibt jene Dienstpflichten und hoheitlichen Aufgaben der Revierförster des Kantons Glarus, die im Zusammenhang mit der Durchsetzung der Waldgesetzgebung stehen und die unter der Aufsicht der Abteilung Wald und Naturgefahren (Departement Bau und Umwelt) ausgeführt werden.
 
 ### Art. 2 Funktionsbezeichnung <a id="art-2"></a>
 
@@ -36,31 +36,27 @@ beschliesst:
 
 ### Art. 3 Stellung <a id="art-3"></a>
 
-<sup>1</sup> Gemäss Artikel 40 Absatz 4 EG WaG untersteht der Revierförster in administrativer und betrieblicher Hinsicht der Gemeindebehörde und in fachtechnischer Hinsicht dem Kreisforstingenieur bzw. der Abteilung Wald. Für die Ausübung der hoheitlichen Funktionen wird er gemäss Artikel 12 Absatz 2 des Gesetzes über das Personalwesen[^art_3-1] vereidigt.
+<sup>1</sup> Gemäss Artikel 40 Absatz 4 EG WaG untersteht der Revierförster in administrativer und betrieblicher Hinsicht der Gemeindebehörde und in fachtechnischer Hinsicht der Abteilung Wald und Naturgefahren. Für die Ausübung der hoheitlichen Funktionen wird er gemäss Artikel 12 Absatz 2 des Personalgesetzes[^art_3-1] vereidigt.
 
 [^art_3-1]: GS [II A/6/1](https://gesetze.gl.ch/data/II-A.6.1/de)
 
 ### Art. 4 Anstellungsbedingungen und Pflichtenheft <a id="art-4"></a>
 
-<sup>1</sup> Anstellungsbedingungen und Pflichtenheft des Revierförsters müssen von der Abteilung Wald genehmigt werden. Eine Verweigerung der Genehmigung ist nur dann möglich, wenn Anstellungsbedingungen und Pflichtenheft die Erfüllung der vom Kanton geforderten Pflichten und hoheitlichen Aufgaben verunmöglichen.
+<sup>1</sup> Anstellungsbedingungen und Pflichtenheft des Revierförsters müssen von der Abteilung Wald und Naturgefahren genehmigt werden. Eine Verweigerung der Genehmigung ist nur dann möglich, wenn Anstellungsbedingungen und Pflichtenheft die Erfüllung der vom Kanton geforderten Dienstpflichten und hoheitlichen Aufgaben verunmöglichen.
 
 <sup>2</sup> Die vorliegende Dienstinstruktion samt Anhang ist integrierender Bestandteil des Pflichtenhefts.
 
 ## 3. Dienstpflichten und Abgeltung
 
-### Art. 5 Liste der Pflichten und hoheitlichen Aufgaben <a id="art-5"></a>
+### Art. 5 Liste der Dienstpflichten und hoheitlichen Aufgaben <a id="art-5"></a>
 
-<sup>1</sup> Die Pflichten und die hoheitlichen Aufgaben, mit denen die Revierförster beauftragt werden können, sind im Anhang zu dieser Dienstinstruktion enthalten.
+<sup>1</sup> Die Dienstpflichten und die hoheitlichen Aufgaben, mit denen die Revierförster beauftragt werden können, sind im Anhang zu dieser Dienstinstruktion enthalten.
 
 ### Art. 6 Abgeltung <a id="art-6"></a>
 
-<sup>1</sup> Der Kanton entschädigt den Gemeinden die von den Revierförstern in seinem Auftrag geleisteten Pflichten und hoheitlichen Aufgaben nach Massgabe von Artikel 7.
+<sup>1</sup> Der Kanton entschädigt den Gemeinden die von den Revierförstern in seinem Auftrag geleisteten Dienstpflichten und hoheitlichen Aufgaben gemäss einer vom Departement Bau und Umwelt zu erlassenden Weisung zur Förderung der Waldbewirtschaftung.
 
-### Art. 7 Art und Umfang der Abgeltung <a id="art-7"></a>
-
-<sup>1</sup> Die Erfüllung hoheitlicher Aufgaben durch die Revierförster wird grundsätzlich pauschal über den neuen Finanzausgleich abgegolten.
-
-<sup>2</sup> Andere Pflichten werden nach Absprache mit der Abteilung Wald und aufgrund der Rapportführung der Revierförster nach Aufwand abgerechnet.
+### Art. 7 … <a id="art-7"></a>
 
 ## 4. Inkrafttreten
 
@@ -70,81 +66,78 @@ beschliesst:
 
 <sup>2</sup> Sie ersetzt die Dienstinstruktion für die Revierförster vom 28. April 1997.
 
-## A1. Dienstpflichten der Revierförster und deren Abgeltungsform
+## A1. Dienstpflichten der Revierförster
 
 ### Art. A1-1 Schutz des Waldes vor Eingriffen
 
 <sup>1</sup>
 
-- a. Überwachung der Einhaltung von Bedingungen im Rodungsverfahren und Meldung unbewilligter Rodungen bzw. Zweckentfremdungen im Waldareal an die Abteilung Wald: Finanzausgleich[^art_a1_1_schutz_des_waldes_vor_eingriffe-1]
-- b. Mitwirken bei Waldfeststellungen: andere Pflicht[^art_a1_1_schutz_des_waldes_vor_eingriffe-2]
-- c. Überwachung der Einhaltung der Bestimmungen über Bauten und Anlagen im oder am Wald: Finanzausgleich
-- d. Sicherstellen der Zugänglichkeit zum Wald: Finanzausgleich
-- e. Meldung bewilligungspflichtiger Veranstaltungen an Abteilung Wald und Überwachung Einhaltung der Auflagen erteilter Bewilligungen: Finanzausgleich
-- f. Kontrolle der Einhaltung des Fahrverbots auf Waldstrassen: Finanzausgleich
-- g. Überwachung der Einhaltung der Bestimmungen über nachteilige Nutzungen und umweltgefährdende Stoffe: Finanzausgleich
-
-[^art_a1_1_schutz_des_waldes_vor_eingriffe-1]: Hoheitliche Aufgabe
-[^art_a1_1_schutz_des_waldes_vor_eingriffe-2]: Aufwand
+- a. Überwachung der Einhaltung von Bedingungen im Rodungsverfahren und Meldung unbewilligter Rodungen bzw. Zweckentfremdungen im Waldareal an die Abteilung Wald und Naturgefahren
+- b. Mitwirken bei Waldfeststellungen
+- c. Überwachung der Einhaltung der Bestimmungen über Bauten und Anlagen im oder am Wald
+- d. Sicherstellen der Zugänglichkeit zum Wald
+- e. Meldung bewilligungspflichtiger Veranstaltungen an Abteilung Wald und Naturgefahren und Überwachung Einhaltung der Auflagen erteilter Bewilligungen
+- f. Kontrolle der Einhaltung des Fahrverbots auf Waldstrassen
+- g. Überwachung der Einhaltung der Bestimmungen über nachteilige Nutzungen und umweltgefährdende Stoffe
 
 ### Art. A1-2 Schutz vor Naturgefahren
 
 <sup>1</sup>
 
-- a. Mitwirken bei Gefahrenbeurteilungen (Intensitäts- und Gefahrenkarte): andere Pflicht
-- b. Meldung von Schadenereignissen verursacht durch Naturgefahren wie Lawinenniedergänge, Rutschungen, Erosionen, Steinschläge, Felsstürze, Murgänge und Überflutungen an den Waldeigentümer, die Gemeindebehörden und die Abteilung Wald: Finanzausgleich
-- c. Spurensicherung bei Schadenereignissen: andere Pflicht
-- d. Meldung von Beobachtungen, die zu Schadenereignissen durch Naturgefahren führen können (z.B. Geländeveränderungen, Risse, Spalten, Senkungen) an den Waldeigentümer, die Gemeindebehörden und die Abteilung Wald: Finanzausgleich
+- a. Mitwirken bei Gefahrenbeurteilungen (Intensitäts- und Gefahrenkarte)
+- b. Meldung von Schadenereignissen verursacht durch Naturgefahren wie Lawinenniedergänge, Rutschungen, Erosionen, Steinschläge, Felsstürze, Murgänge und Überflutungen an den Waldeigentümer, die Gemeindebehörden und die Abteilung Wald und Naturgefahren
+- c. Spurensicherung bei Schadenereignissen
+- d. Meldung von Beobachtungen, die zu Schadenereignissen durch Naturgefahren führen können (z.B. Geländeveränderungen, Risse, Spalten, Senkungen) an den Waldeigentümer, die Gemeindebehörden und die Abteilung Wald und Naturgefahren
 
-### Art. A1-3 Bewirtschaftung des Waldes unter Leitung der Abteilung Wald
+### Art. A1-3 Bewirtschaftung des Waldes unter Leitung der Abteilung Wald und Naturgefahren
 
 <sup>1</sup>
 
-- a. Mitwirken bei der überbetrieblichen forstlichen Planung (Kantonaler Waldplan, Waldinventuren): andere Pflicht
-- b. Mitwirken bzw. Erstellen von Betriebsplanungen: Finanzausgleich
-- c. Anzeichnen von waldbaulichen Massnahmen wie Holzschläge und Nutzungen: Finanzausgleich
-- d. Nachhaltigkeits- und Erfolgskontrolle: Finanzausgleich
-- e. Nachführung von Betriebs-, Pflegeplänen und Statistiken: Finanzausgleich
-- f. Gewinnung von Saatgut: andere Pflicht
-- g. Mitwirken bei der Bewirtschaftung des Staatswaldes: andere Pflicht
+- a. Mitwirken bei der überbetrieblichen forstlichen Planung (Kantonaler Waldplan, Waldinventuren)
+- b. Mitwirken bzw. Erstellen von Betriebsplanungen
+- c. Anzeichnen von waldbaulichen Massnahmen wie Holzschläge und Nutzungen
+- d. Nachhaltigkeits- und Erfolgskontrolle
+- e. Nachführung von Betriebs-, Pflegeplänen und Statistiken
+- f. Gewinnung von Saatgut
+- g. Mitwirken bei der Bewirtschaftung des Staatswaldes
 
 ### Art. A1-4 Verhütung und Behebung von Waldschäden
 
 <sup>1</sup>
 
-- a. Kontrollen, Meldungen und Erhebungen im Zusammenhang mit Waldschutz wie Schäden durch Wind, Schneedruck, Insekten (Borkenkäfer), Wild, Pilze, Immissionen gemäss Anordnung der Abteilung Wald: andere Pflicht
-- b. Durchführung von Sofortmassnahmen im Zusammenhang mit Waldschäden: andere Pflicht
-- c. Erstellen und Aktualisieren eines Waldbrandbekämpfungskonzepts: andere Pflicht
-- d. Überwachung des Feuerungsverbots im Wald: andere Pflicht
+- a. Kontrollen, Meldungen und Erhebungen im Zusammenhang mit Waldschutz wie Schäden durch Wind, Schneedruck, Insekten (Borkenkäfer), Wild, Pilze, Immissionen gemäss Anordnung der Abteilung Wald und Naturgefahren
+- b. Durchführung von Sofortmassnahmen im Zusammenhang mit Waldschäden
+- c. Erstellen und Aktualisieren eines Waldbrandbekämpfungskonzepts
+- d. Überwachung des Feuerungsverbots im Wald
 
 ### Art. A1-5 Information und Ausbildung
 
 <sup>1</sup>
 
-- a. Überwachung der Vorschriften betreffend obligatorische forstliche Grundausbildung der Waldarbeiter und Meldung von Verstössen an die Abteilung Wald: Finanzausgleich
-- b. Teilnahme an den von der Abteilung Wald angeordneten obligatorischen Rapporten und Weiterbildungsanlässen: Finanzausgleich
-- c. Unterstützung der Abteilung Wald bei der Beratung und Information der öffentlichen und privaten Waldeigentümer: Finanzausgleich
-- d. Mitwirken bei der Information der Öffentlichkeit über die Belange der Wald- und Holzwirtschaft: Finanzausgleich
-- e. Verfassen von Jahresberichten, Stellungnahmen und Umfragen: Finanzausgleich
+- a. Überwachung der Vorschriften betreffend obligatorische forstliche Grundausbildung der Waldarbeiter und Meldung von Verstössen an die Abteilung Wald und Naturgefahren
+- b. Teilnahme an den von der Abteilung Wald und Naturgefahren angeordneten obligatorischen Rapporten und Weiterbildungsanlässen
+- c. Unterstützung der Abteilung Wald und Naturgefahren bei der Beratung und Information der öffentlichen und privaten Waldeigentümer
+- d. Mitwirken bei der Information der Öffentlichkeit über die Belange der Wald- und Holzwirtschaft
+- e. Verfassen von Jahresberichten, Stellungnahmen und Umfragen
 
 ### Art. A1-6 Kontrolle und Aufsicht
 
 <sup>1</sup>
 
-- a. Beizug und Mitarbeit bei der Projektierung, Projektleitung, Ausführung und Kontrolle von Subventionsprojekten: andere Pflicht
-- b. Kontrolle des Zustands und Unterhalts von forstlichen Bauwerken und Meldung festgestellter Mängel oder Schäden an den Werkeigentümer und die Abteilung Wald: Finanzausgleich
-- c. Mitwirken bei der Erstellung und Nachführung des Schutzbautenkatasters: andere Pflicht
-- d. Meldung von Verstössen gegen die Waldgesetzgebung oder gegen einschlägige amtliche Verfügungen an die Abteilung Wald und den Waldeigentümer: Finanzausgleich
+- a. Beizug und Mitarbeit bei der Projektierung, Projektleitung, Ausführung und Kontrolle von Subventionsprojekten
+- b. Kontrolle des Zustands und Unterhalts von forstlichen Bauwerken und Meldung festgestellter Mängel oder Schäden an den Werkeigentümer und die Abteilung Wald und Naturgefahren
+- c. Mitwirken bei der Erstellung und Nachführung des Schutzbautenkatasters
+- d. Meldung von Verstössen gegen die Waldgesetzgebung oder gegen einschlägige amtliche Verfügungen an die Abteilung Wald und Naturgefahren und den Waldeigentümer
 
 ### Art. A1-7 Aufgaben gestützt auf andere Erlasse
 
 <sup>1</sup>
 
-- a. Ausübung der Jagdpolizei nach Massgabe der kantonalen Jagdgesetzgebung:[^art_a1_7_aufgaben_gestützt_auf_andere_er-1] Finanzausgleich
-- b. Melden und Anzeigen von Verstössen gegen die Bestimmungen über den Arten- und Biotopschutz:[^art_a1_7_aufgaben_gestützt_auf_andere_er-2] Finanzausgleich
-- c. Melden und Anzeigen von Verstössen gegen die Bestimmungen über den Schutz der Pilze im Kanton Glarus:[^art_a1_7_aufgaben_gestützt_auf_andere_er-3] Finanzausgleich
+- a. Ausübung der Jagdpolizei nach Massgabe der kantonalen Jagdgesetzgebung[^art_a1_7_aufgaben_gestützt_auf_andere_er-1]
+- b. Melden und Anzeigen von Verstössen gegen die Bestimmungen über den Arten- und Biotopschutz[^art_a1_7_aufgaben_gestützt_auf_andere_er-2]
+- c. Melden und Anzeigen von Verstössen gegen die Bestimmungen über den Schutz der Pilze im Kanton Glarus[^art_a1_7_aufgaben_gestützt_auf_andere_er-3]
 
-[^art_a1_7_aufgaben_gestützt_auf_andere_er-1]: GS [VI E/2](https://gesetze.gl.ch/data/VI-E.2/de)
+[^art_a1_7_aufgaben_gestützt_auf_andere_er-1]: GS [VI E/211/2](https://gesetze.gl.ch/data/VI-E.211.2/de)
 [^art_a1_7_aufgaben_gestützt_auf_andere_er-2]: GS [IV G/3/1](https://gesetze.gl.ch/data/IV-G.3.1/de)
 [^art_a1_7_aufgaben_gestützt_auf_andere_er-3]: GS [IV G/3/3](https://gesetze.gl.ch/data/IV-G.3.3/de)
 
@@ -155,3 +148,46 @@ SBE XI/8 493
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 30.11.2010 | 01.01.2011 | Erlass | Erstfassung | SBE XI/8 493 |
+| 23.06.2015 | 01.01.2016 | Art. 1 Abs. 1 | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. 3 Abs. 1 | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. 4 Abs. 1 | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. 5 | Sachüberschrift geänd. | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. 5 Abs. 1 | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. 6 Abs. 1 | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. 7 | aufgehoben | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Titel A1. | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. A1-1 Abs. 1, a. | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. A1-1 Abs. 1, b. | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. A1-1 Abs. 1, c. | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. A1-1 Abs. 1, d. | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. A1-1 Abs. 1, e. | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. A1-1 Abs. 1, f. | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. A1-1 Abs. 1, g. | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. A1-2 Abs. 1, a. | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. A1-2 Abs. 1, b. | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. A1-2 Abs. 1, c. | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. A1-2 Abs. 1, d. | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. A1-3 | Sachüberschrift geänd. | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. A1-3 Abs. 1, a. | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. A1-3 Abs. 1, b. | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. A1-3 Abs. 1, c. | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. A1-3 Abs. 1, d. | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. A1-3 Abs. 1, e. | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. A1-3 Abs. 1, f. | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. A1-3 Abs. 1, g. | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. A1-4 Abs. 1, a. | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. A1-4 Abs. 1, b. | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. A1-4 Abs. 1, c. | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. A1-4 Abs. 1, d. | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. A1-5 Abs. 1, a. | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. A1-5 Abs. 1, b. | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. A1-5 Abs. 1, c. | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. A1-5 Abs. 1, d. | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. A1-5 Abs. 1, e. | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. A1-7 Abs. 1, a. | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. A1-7 Abs. 1, b. | geändert | SBE 2015 26 |
+| 23.06.2015 | 01.01.2016 | Art. A1-7 Abs. 1, c. | geändert | SBE 2015 26 |
+| 22.09.2015 | 01.01.2016 | Art. A1-6 Abs. 1, a. | geändert | SBE 2015 41 |
+| 22.09.2015 | 01.01.2016 | Art. A1-6 Abs. 1, b. | geändert | SBE 2015 41 |
+| 22.09.2015 | 01.01.2016 | Art. A1-6 Abs. 1, c. | geändert | SBE 2015 41 |
+| 22.09.2015 | 01.01.2016 | Art. A1-6 Abs. 1, d. | geändert | SBE 2015 41 |
