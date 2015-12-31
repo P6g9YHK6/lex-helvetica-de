@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [131.5](131.5%20Verwaltung/) | Verwaltung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="131.5%20Verwaltung/131.51%20Verordnung%20%C3%BCber%20die%20Harmonisierung%20amtlicher%20Register%20%28RegV%29.md">131.51</a> Verordnung über die Harmonisierung amtlicher Register</details> |
-| [131.7](131.7%20Finanzausgleich/) | Finanzausgleich | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="131.7%20Finanzausgleich/131.71%20Gesetz%20%C3%BCber%20den%20direkten%20Finanzausgleich%20%28Finanzausgleichsgesetz%29.md">131.71</a> Gesetz über den direkten Finanzausgleich<br>📄 <a href="131.7%20Finanzausgleich/131.715%20Steuerungsgr%C3%B6ssen%20im%20direkten%20Finanzausgleich%20f%C3%BCr%20das%20Jahr%202015.md">131.715</a> Steuerungsgrössen im direkten Finanzausgleich für das Jahr 2015<br>📄 <a href="131.7%20Finanzausgleich/131.721%20Verordnung%20zum%20Gesetz%20%C3%BCber%20den%20direkten%20Finanzausgleich%20%28Finanzausgleichsverordnung%29.md">131.721</a> Verordnung zum Gesetz über den direkten Finanzausgleich<br>📄 <a href="131.7%20Finanzausgleich/131.722%20Verordnung%20%C3%BCber%20die%20Festsetzung%20von%20Kosteneinheiten%20im%20direkten%20Finanzausgleich.md">131.722</a> Verordnung über die Festsetzung von Kosteneinheiten im direkten Finanzausgleich</details> |
+| [131.7](131.7%20Finanzausgleich/) | Finanzausgleich | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📄 <a href="131.7%20Finanzausgleich/131.71%20Gesetz%20%C3%BCber%20den%20direkten%20Finanzausgleich%20%28Finanzausgleichsgesetz%29.md">131.71</a> Gesetz über den direkten Finanzausgleich<br>📄 <a href="131.7%20Finanzausgleich/131.715%20Steuerungsgr%C3%B6ssen%20im%20direkten%20Finanzausgleich%20f%C3%BCr%20das%20Jahr%202015.md">131.715</a> Steuerungsgrössen im direkten Finanzausgleich für das Jahr 2015<br>📄 <a href="131.7%20Finanzausgleich/131.721%20Verordnung%20zum%20Gesetz%20%C3%BCber%20den%20direkten%20Finanzausgleich%20%28Finanzausgleichsverordnung%29.md">131.721</a> Verordnung zum Gesetz über den direkten Finanzausgleich<br>📄 <a href="131.7%20Finanzausgleich/131.722%20Verordnung%20%C3%BCber%20die%20Festsetzung%20von%20Kosteneinheiten%20im%20direkten%20Finanzausgleich.md">131.722</a> Verordnung über die Festsetzung von Kosteneinheiten im direkten Finanzausgleich<br>📄 <a href="131.7%20Finanzausgleich/131.731%20Verordnung%20%C3%BCber%20den%20Finanz-%20und%20Lastenausgleich%20der%20Einwohnergemeinden.md">131.731</a> Verordnung über den Finanz- und Lastenausgleich der Einwohnergemeinden</details> |
 
 ## Erlasse
 
