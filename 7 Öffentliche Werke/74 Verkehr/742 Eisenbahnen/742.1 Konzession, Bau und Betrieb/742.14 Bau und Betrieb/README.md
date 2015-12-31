@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [742.140.1](742.140.1%20Bundesbeschluss%20%C3%BCber%20den%20Ausbauschritt%202025%20der%20Eisenbahninfrastruktur.md) | Bundesbeschluss vom 21. Juni 2013 über den Ausbauschritt 2025 der Eisenbahninfrastruktur |  | 2016-01-01 | 2016-01-01 ([AS 2015 665](https://fedlex.data.admin.ch/eli/oc/2015/108)) |
 | [742.140.2](742.140.2%20Bundesgesetz%20%C3%BCber%20die%20zuk%C3%BCnftige%20Entwicklung%20der%20Bahninfrastruktur%20%28ZEBG%29.md) | Bundesgesetz vom 20. März 2009 über die zukünftige Entwicklung der Bahninfrastruktur (ZEBG) | ZEBG | 2009-09-01 | 2016-01-01 ([AS 2015 651](https://fedlex.data.admin.ch/eli/oc/2015/106)) |
 | [742.140.3](742.140.3%20Bundesgesetz%20%C3%BCber%20den%20Anschluss%20der%20Ost-%20und%20der%20Westschweiz%E2%80%A6%20%28HGV-Anschluss-Gesetz%2C%20HGVAnG%29.md) | Bundesgesetz vom 18. März 2005 über den Anschluss der Ost- und der Westschweiz an das europäische Eisenbahn-Hochleistungsnetz (HGV-Anschluss-Gesetz, HGVAnG) | HGVAnG | 2005-09-01 | 2010-01-01 ([AS 2009 5597](https://fedlex.data.admin.ch/eli/oc/2009/679)) |
 | [742.140.4](742.140.4%20Bundesgesetz%20%C3%BCber%20den%20Bau%20und%20die%20Finanzierung%20eines%204-Meter-Korridors%20auf%E2%80%A6%20%284-Meter-Korridor-Gesetz%29.md) | Bundesgesetz vom 13. Dezember 2013 über den Bau und die Finanzierung eines 4-Meter-Korridors auf den Zulaufstrecken zur NEAT (4-Meter-Korridor-Gesetz) |  | 2014-06-01 | 2014-06-01 ([AS 2014 1111](https://fedlex.data.admin.ch/eli/oc/2014/242)) |
