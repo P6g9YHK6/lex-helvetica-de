@@ -4,7 +4,7 @@ nr: "262"
 title: "Verordnung zum Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 short: "Justizverordnung, JusV"
 link: "https://srl.lu.ch/app/de/texts_of_law/262"
-version_date: "2015-01-01"
+version_date: "2016-01-01"
 type: "Verordnung"
 adopted: "2013-03-26"
 in_force_since: "2004-01-01"
@@ -15,17 +15,18 @@ source_format: "lexwork"
 
 (Justizverordnung, JusV)
 
-vom 26.03.2013 (Stand 01.01.2015)
+vom 26.03.2013 (Stand 01.01.2016)
 
 Das Kantonsgericht des Kantons Luzern,
 
-gestützt auf die §§ 12 Absatz 6, 20 Absatz 2, 26 Absatz 2, 27 Absatz 1, 42 Absatz 1, 56 Absatz 2 und 78 Absatz 1 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren vom 10. Mai 2010[^preamble-1], § 20 Absatz 3 des Archivgesetzes vom 16. Juni 2003[^preamble-2] und § 23 Absatz 2 des Gesetzes über die Steuerung der Finanzen und Leistungen vom 13. September 2010[^preamble-3],
+gestützt auf die §§ 12 Absatz 6, 20 Absatz 2, 26 Absatz 2, 27 Absatz 1, 42 Absatz 1, 56 Absatz 2 und 78 Absatz 1 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren vom 10. Mai 2010[^preamble-1], § 38a Absatz 2 des Enteignungsgesetzes vom 29. Juni 1970[^preamble-2], § 20 Absatz 3 des Archivgesetzes vom 16. Juni 2003[^preamble-3] und § 23 Absatz 2 des Gesetzes über die Steuerung der Finanzen und Leistungen vom 13. September 2010[^preamble-4],
 
 beschliesst:
 
-[^preamble-1]: SRL Nr. [260](https://srl.lu.ch/data/260/de), in der Fassung vom 14. Mai 2012 (G 2012 189)
-[^preamble-2]: SRL Nr. [585](https://srl.lu.ch/data/585/de)
-[^preamble-3]: SRL Nr. [600](https://srl.lu.ch/data/600/de)
+[^preamble-1]: SRL Nr. [260](https://srl.lu.ch/data/260/de)
+[^preamble-2]: SRL Nr. [730](https://srl.lu.ch/data/730/de)
+[^preamble-3]: SRL Nr. [585](https://srl.lu.ch/data/585/de)
+[^preamble-4]: SRL Nr. [600](https://srl.lu.ch/data/600/de)
 
 ## 1 Organisation und Aufgaben der Justizbehörden
 
@@ -77,7 +78,10 @@ beschliesst:
 - d. das Jugendgericht,
 - e. das Zwangsmassnahmengericht,
 - f. die Schlichtungsbehörde Arbeit,
-- g. die Schlichtungsbehörde Gleichstellung.
+- g. die Schlichtungsbehörde Gleichstellung,
+- h. die Schätzungskommission gemäss Enteignungsgesetz[^art_3-1].
+
+[^art_3-1]: SRL Nr. [730](https://srl.lu.ch/data/730/de). Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
 
 ##### 1.1.2.2 Organe
 
@@ -600,7 +604,7 @@ beschliesst:
 
 <sup>4</sup> Es darf höchstens ein Richter oder eine Richterin gleichzeitig mehr als einer Abteilung des Gerichts fest zugewiesen werden. In begründeten Ausnahmefällen kann das Kantonsgericht eine abweichende Regelung gestatten.
 
-<sup>5</sup> Diese Regelung gilt nicht für das Arbeitsgericht und das Zwangsmassnahmengericht.
+<sup>5</sup> Diese Regelung gilt nicht für das Arbeitsgericht, das Zwangsmassnahmengericht und die Schätzungskommission gemäss Enteignungsgesetz.
 
 ###### § 61 Summe der Stellenprozente <a id="art-61"></a>
 
@@ -680,6 +684,8 @@ beschliesst:
 
 <sup>2</sup> Der Präsident oder die Präsidentin des Zwangsmassnahmengerichts und der Präsident oder die Präsidentin des Jugendgerichts haben die Funktion eines Abteilungspräsidenten oder einer Abteilungspräsidentin.
 
+<sup>2<sup>bis</sup></sup> Der Präsident oder die Präsidentin der Schätzungskommission gemäss Enteignungsgesetz hat in seinem oder ihrem Zuständigkeitsbereich die Funktion eines Abteilungspräsidenten oder einer Abteilungspräsidentin. Die Aufgaben können an den Vizepräsidenten oder die Vizepräsidentin delegiert werden. Der Präsident oder die Präsidentin und der Vizepräsident oder die Vizepräsidentin vertreten sich gegenseitig.
+
 <sup>3</sup> Der Abteilungspräsident oder die Abteilungspräsidentin führt seine oder ihre Abteilung in organisatorischer Hinsicht.
 
 <sup>4</sup> Er oder sie ist auch als Einzelrichter oder Einzelrichterin tätig.
@@ -735,7 +741,9 @@ beschliesst:
 
 <sup>2</sup> Die Summe der Stellenprozente beträgt 960.
 
-<sup>3</sup> Der für das Jugendgericht zu leistende Aufwand ist in den Absätzen 1 und 2 berücksichtigt.
+<sup>3</sup> Der für das Jugendgericht und die Schätzungskommission gemäss Enteignungsgesetz zu leistende Aufwand ist in den Absätzen 1 und 2 berücksichtigt.
+
+<sup>4</sup> Das Bezirksgericht Luzern erfüllt mit seinen Mitteln die Aufgaben der Schätzungskommission gemäss Enteignungsgesetz.
 
 ###### § 74 Bezirksgericht Kriens <a id="art-74"></a>
 
@@ -1020,7 +1028,7 @@ beschliesst:
 
 #### § 107 Geltungsbereich <a id="art-107"></a>
 
-<sup>1</sup> Die Bestimmungen über die Verwaltung und Aufbewahrung der Akten gelten für das Kantonsgericht, die erstinstanzlichen Zivil- und Strafgerichte, die Schlichtungsbehörden, die Schätzungskommission nach Enteignungsgesetz und die Wildschaden-Schätzungskommission sowie die vom Kantonsgericht eingesetzten Aufsichtsbehörden und Prüfungskommissionen.
+<sup>1</sup> Die Bestimmungen über die Verwaltung und Aufbewahrung der Akten gelten für das Kantonsgericht, die erstinstanzlichen Zivil- und Strafgerichte, die Schlichtungsbehörden, die Schätzungskommission gemäss Enteignungsgesetz und die Wildschaden-Schätzungskommission sowie die vom Kantonsgericht eingesetzten Aufsichtsbehörden und Prüfungskommissionen.
 
 <sup>2</sup> Für die Betreibungs- und Konkursämter ist die Verordnung des Bundesgerichts über die Aufbewahrung der Betreibungs- und Konkursakten vom 5. Juni 1996[^art_107-1] und für das Grundbuchwesen die eidgenössische Verordnung betreffend das Grundbuch vom 22. Februar 1910[^art_107-2] massgebend.
 
@@ -1330,3 +1338,10 @@ G 2013 65
 | 04.09.2013 | 01.01.2015 | § 76 Abs. 1, c. | geändert | G 2013 441 |
 | 04.09.2013 | 01.01.2015 | § 76 Abs. 2 | geändert | G 2013 441 |
 | 04.09.2013 | 01.01.2015 | § 81 Abs. 3 | geändert | G 2013 441 |
+| 12.10.2015 | 01.01.2016 | Ingress | geändert | G 2015 245 |
+| 12.10.2015 | 01.01.2016 | § 3 Abs. 1, g. | geändert | G 2015 245 |
+| 12.10.2015 | 01.01.2016 | § 3 Abs. 1, h. | eingefügt | G 2015 245 |
+| 12.10.2015 | 01.01.2016 | § 60 Abs. 5 | geändert | G 2015 245 |
+| 12.10.2015 | 01.01.2016 | § 69 Abs. 2<sup>bis</sup> | eingefügt | G 2015 245 |
+| 12.10.2015 | 01.01.2016 | § 73 Abs. 3 | geändert | G 2015 245 |
+| 12.10.2015 | 01.01.2016 | § 73 Abs. 4 | eingefügt | G 2015 245 |
