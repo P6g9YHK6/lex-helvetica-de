@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [862.1](862.1%20Einf%C3%BChrungsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20das%20Messwesen%20%28Kantonale%20Messwesenverordnung%2C%20kMWV%29.md) | Einführungsverordnung zur Bundesgesetzgebung über das Messwesen | Kantonale Messwesenverordnung, kMWV | 1994-04-24 | 2012-04-01 |
+| [862.1](862.1%20Einf%C3%BChrungsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20das%20Messwesen%20%28Kantonale%20Messwesenverordnung%2C%20kMWV%29.md) | Einführungsverordnung zur Bundesgesetzgebung über das Messwesen | Kantonale Messwesenverordnung, kMWV | 1994-04-24 | 2016-01-01 |
