@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [381.31](381.31%20Interkantonale%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%20IVSE.md) | Interkantonale Vereinbarung für soziale Einrichtungen IVSE |  | 2006-01-01 | 2007-09-14 |
 | [381.4](381.4%20Gesetz%20%C3%BCber%20die%20soziale%20Sicherung%20und%20Integration%20von%20Menschen%20mit%20Behinderung%20%28BehG%29.md) | Gesetz über die soziale Sicherung und Integration von Menschen mit Behinderung | BehG | 2013-01-01 | 2015-01-01 ([SG 2014-061](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1480/pdf_file)) |
 | [381.41](381.41%20Verordnung%20%C3%BCber%20die%20soziale%20Sicherung%20und%20Integration%20von%20Menschen%20mit%20Behinderung%20%28BehV%29.md) | Verordnung über die soziale Sicherung und Integration von Menschen mit Behinderung | BehV | 2013-01-01 | 2013-01-01 |
+| [381.42](381.42%20Regierungsbeschluss%20%C3%BCber%20die%20H%C3%B6chstans%C3%A4tze%20f%C3%BCr%20Leistungen%20in%20anerkannten%20Einrichtungen%E2%80%A6.md) | Regierungsbeschluss über die Höchstansätze für Leistungen in anerkannten Einrichtungen für erwachsene Menschen mit Behinderung |  | 2016-01-01 | 2016-01-01 ([SG 2015-088](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1584/pdf_file)) |
 | [381.917](381.917%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20das%20regionale%20Pflegeheim%20in%20Gossau.md) | Grossratsbeschluss über den Staatsbeitrag an das regionale Pflegeheim in Gossau |  | 1975-01-09 | 1975-01-09 |
 | [381.924](381.924%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20den%20Neubau%20des%20Betagtenheims%20Kirchberg.md) | Grossratsbeschluss über den Staatsbeitrag an den Neubau des Betagtenheims Kirchberg |  | 1988-04-07 | 1988-04-07 |
 | [381.925](381.925%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20Umbau%20und%20Erweiterung%20des%20Alters-%20und%20Pflegeheims%E2%80%A6.md) | Grossratsbeschluss über den Staatsbeitrag an Umbau und Erweiterung des Alters- und Pflegeheims Lindenhof in St.Gallen |  | 1990-11-08 | 1990-11-08 |
