@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [131.5](131.5%20Verwaltung/) | Verwaltung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="131.5%20Verwaltung/131.51%20Verordnung%20%C3%BCber%20die%20Harmonisierung%20amtlicher%20Register%20%28RegV%29.md">131.51</a> Verordnung über die Harmonisierung amtlicher Register</details> |
-| [131.7](131.7%20Finanzausgleich/) | Finanzausgleich | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📄 <a href="131.7%20Finanzausgleich/131.71%20Gesetz%20%C3%BCber%20den%20direkten%20Finanzausgleich%20%28Finanzausgleichsgesetz%29.md">131.71</a> Gesetz über den direkten Finanzausgleich<br>📄 <a href="131.7%20Finanzausgleich/131.715%20Steuerungsgr%C3%B6ssen%20im%20direkten%20Finanzausgleich.md">131.715</a> Steuerungsgrössen im direkten Finanzausgleich<br>📄 <a href="131.7%20Finanzausgleich/131.721%20Verordnung%20zum%20Gesetz%20%C3%BCber%20den%20direkten%20Finanzausgleich%20%28Finanzausgleichsverordnung%29.md">131.721</a> Verordnung zum Gesetz über den direkten Finanzausgleich<br>📄 <a href="131.7%20Finanzausgleich/131.731%20Verordnung%20%C3%BCber%20den%20Finanz-%20und%20Lastenausgleich%20der%20Einwohnergemeinden.md">131.731</a> Verordnung über den Finanz- und Lastenausgleich der Einwohnergemeinden<br>📄 <a href="131.7%20Finanzausgleich/131.732%20Steuerungsgr%C3%B6ssen%20im%20Finanz-%20und%20Lastenausgleich%20der%20Einwohnergemeinden%20f%C3%BCr%20das%20Jahr%202016.md">131.732</a> Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2016</details> |
+| [131.7](131.7%20Finanzausgleich/) | Finanzausgleich | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📄 <a href="131.7%20Finanzausgleich/131.71%20Gesetz%20%C3%BCber%20den%20direkten%20Finanzausgleich%20%28Finanzausgleichsgesetz%29.md">131.71</a> Gesetz über den direkten Finanzausgleich<br>📄 <a href="131.7%20Finanzausgleich/131.715%20Steuerungsgr%C3%B6ssen%20im%20direkten%20Finanzausgleich.md">131.715</a> Steuerungsgrössen im direkten Finanzausgleich<br>📄 <a href="131.7%20Finanzausgleich/131.721%20Verordnung%20zum%20Gesetz%20%C3%BCber%20den%20direkten%20Finanzausgleich%20%28Finanzausgleichsverordnung%29.md">131.721</a> Verordnung zum Gesetz über den direkten Finanzausgleich<br>📄 <a href="131.7%20Finanzausgleich/131.73%20Gesetz%20%C3%BCber%20den%20Finanz-%20und%20Lastenausgleich%20der%20Einwohnergemeinden.md">131.73</a> Gesetz über den Finanz- und Lastenausgleich der Einwohnergemeinden<br>📄 <a href="131.7%20Finanzausgleich/131.731%20Verordnung%20%C3%BCber%20den%20Finanz-%20und%20Lastenausgleich%20der%20Einwohnergemeinden.md">131.731</a> Verordnung über den Finanz- und Lastenausgleich der Einwohnergemeinden<br>📄 <a href="131.7%20Finanzausgleich/131.732%20Steuerungsgr%C3%B6ssen%20im%20Finanz-%20und%20Lastenausgleich%20der%20Einwohnergemeinden%20f%C3%BCr%20das%20Jahr%202016.md">131.732</a> Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2016</details> |
 
 ## Erlasse
 
