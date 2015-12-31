@@ -2,16 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [818.101](818.101%20Bundesgesetz%20%C3%BCber%20die%20Bek%C3%A4mpfung%20%C3%BCbertragbarer%20Krankheiten%20des%20Menschen%20%28Epidemiengesetz%2C%20EpG%29.md) | Bundesgesetz vom 18. Dezember 1970 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz) | EpG | 1974-07-01 | 2013-01-01 ([AS 2012 7281](https://fedlex.data.admin.ch/eli/oc/2012/890)) |
+| [818.101](818.101%20Bundesgesetz%20%C3%BCber%20die%20Bek%C3%A4mpfung%20%C3%BCbertragbarer%20Krankheiten%20des%20Menschen%20%28Epidemiengesetz%2C%20EpG%29.md) | Bundesgesetz vom 28. September 2012 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) | EpG | 2016-01-01 | 2016-01-01 ([AS 2015 1435](https://fedlex.data.admin.ch/eli/oc/2015/297)) |
 | [818.101.21](818.101.21%20Verordnung%20%C3%BCber%20die%20Pr%C3%A4vention%20der%20Creutzfeldt-Jakob-Krankheit%20bei%20chirurgischen%E2%80%A6%20%28CJKV%29.md) | Verordnung vom 20. November 2002 über die Prävention der Creutzfeldt-Jakob-Krankheit bei chirurgischen und medizinischen Eingriffen (CJKV) | CJKV | 2003-01-01 | 2007-01-01 ([AS 2006 3459](https://fedlex.data.admin.ch/eli/oc/2006/549)) |
 | [818.101.23](818.101.23%20Verordnung%20%C3%BCber%20Massnahmen%20zur%20Bek%C3%A4mpfung%20einer%20Influenza-Pandemie%20%28Influenza-Pandemieverordnung%2C%20IPV%29.md) | Verordnung vom 27. April 2005 über Massnahmen zur Bekämpfung einer Influenza-Pandemie (Influenza-Pandemieverordnung, IPV) | IPV | 2005-06-01 | 2012-01-01 ([AS 2011 5227](https://fedlex.data.admin.ch/eli/oc/2011/752)) |
-| [818.102](818.102%20Bundesgesetz%20betreffend%20Massnahmen%20gegen%20die%20Tuberkulose.md) | Bundesgesetz vom 13. Juni 1928 betreffend Massnahmen gegen die Tuberkulose |  | 1929-01-01 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [818.123.1](818.123.1%20Verordnung%20%C3%BCber%20mikrobiologische%20und%20serologische%20Laboratorien.md) | Verordnung vom 26. Juni 1996 über mikrobiologische und serologische Laboratorien |  | 1996-08-01 | 2004-09-01 ([AS 2004 4037](https://fedlex.data.admin.ch/eli/oc/2004/591)) |
 | [818.125.1](818.125.1%20Verordnung%20%C3%BCber%20den%20Grenzsanit%C3%A4tsdienst.md) | Verordnung vom 17. Juni 1974 über den Grenzsanitätsdienst |  | 1974-07-01 | 2004-01-01 ([AS 2003 4837](https://fedlex.data.admin.ch/eli/oc/2003/707)) |
 | [818.125.11](818.125.11%20Verordnung%20des%20EDI%20%C3%BCber%20grenzsanit%C3%A4tsdienstliche%20Massnahmen.md) | Verordnung des EDI vom 9. Dezember 2005 über grenzsanitätsdienstliche Massnahmen |  | 2006-01-01 | 2006-01-01 ([AS 2005 6643](https://fedlex.data.admin.ch/eli/oc/2005/818)) |
