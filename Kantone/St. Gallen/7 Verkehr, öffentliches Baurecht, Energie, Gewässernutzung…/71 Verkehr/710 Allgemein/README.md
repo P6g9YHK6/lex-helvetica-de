@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [710.5](710.5%20Gesetz%20zur%20F%C3%B6rderung%20des%20%C3%B6ffentlichen%20Verkehrs%20%28G%C3%B6V%29.md) | Gesetz zur Förderung des öffentlichen Verkehrs | GöV | 1999-01-01 | 2014-01-01 ([SG 2013-006](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1404/pdf_file)) |
+| [710.5](710.5%20Gesetz%20%C3%BCber%20den%20%C3%B6ffentlichen%20Verkehr%20%28G%C3%B6V%29.md) | Gesetz über den öffentlichen Verkehr | GöV | 1999-01-01 | 2016-01-01 ([SG 2016-015](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1601/pdf_file)) |
 | [710.71](710.71%20Grossratsbeschluss%20%C3%BCber%20Staatsbeitr%C3%A4ge%20an%20die%20Erschliessung%20der%20G%C3%BCterdienstleistungszentren%E2%80%A6.md) | Grossratsbeschluss über Staatsbeiträge an die Erschliessung der Güterdienstleistungszentren in St.Margrethen und Buchs |  | 1992-06-19 | 1992-06-19 |
