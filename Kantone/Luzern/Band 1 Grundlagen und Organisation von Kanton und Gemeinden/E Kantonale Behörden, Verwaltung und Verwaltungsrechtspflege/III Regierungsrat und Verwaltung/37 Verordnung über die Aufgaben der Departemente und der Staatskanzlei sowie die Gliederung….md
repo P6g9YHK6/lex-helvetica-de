@@ -3,7 +3,7 @@ canton: "LU"
 nr: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 link: "https://srl.lu.ch/app/de/texts_of_law/37"
-version_date: "2015-10-01"
+version_date: "2016-01-01"
 type: "Verordnung"
 adopted: "2003-05-06"
 in_force_since: "2006-04-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen
 
-vom 06.05.2003 (Stand 01.10.2015)
+vom 06.05.2003 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -80,6 +80,7 @@ beschliesst:
 - a. Führung des Finanzhaushaltes,
 - b. Finanzaufsicht über die Gemeinden,
 - c. …
+- c<sup>bis</sup>. innerkantonaler Finanzausgleich,
 - d. Erhebung von Steuern,
 - e. Durchführung von Güterschatzungen,
 - f. zentrale Bewirtschaftung der Verlustscheine,
@@ -118,7 +119,7 @@ beschliesst:
 - b. Instruktion der Rechtsmittelentscheide des Regierungsrates, welche Beschwerden oder Entscheide anderer Departemente betreffen,
 - c. …
 - d. …
-- e. innerkantonaler Finanzausgleich,
+- e. …
 - f. allgemeine Gemeindefragen sowie das Gemeindewesen, soweit nicht andere Departemente zuständig sind,
 - g. Gemeindeförderung,
 - h. Organisation und Durchführung von Wahlen und Abstimmungen,
@@ -270,3 +271,5 @@ G 2003 127
 | 01.09.2015 | 01.10.2015 | § 6 Abs. 1, c. | aufgehoben | G 2015 224 |
 | 01.09.2015 | 01.10.2015 | § 6 Abs. 1, d. | aufgehoben | G 2015 224 |
 | 01.09.2015 | 01.10.2015 | § 7 Abs. 1, b<sup>bis</sup>. | eingefügt | G 2015 224 |
+| 24.11.2015 | 01.01.2016 | § 4 Abs. 1, c<sup>bis</sup>. | eingefügt | G 2015 341 |
+| 24.11.2015 | 01.01.2016 | § 6 Abs. 1, e. | aufgehoben | G 2015 341 |
