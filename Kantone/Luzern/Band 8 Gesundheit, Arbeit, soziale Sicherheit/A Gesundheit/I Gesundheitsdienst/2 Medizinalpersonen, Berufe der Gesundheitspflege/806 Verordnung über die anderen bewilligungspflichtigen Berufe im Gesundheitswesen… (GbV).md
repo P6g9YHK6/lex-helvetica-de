@@ -4,7 +4,7 @@ nr: "806"
 title: "Verordnung über die anderen bewilligungspflichtigen Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten"
 short: "GbV"
 link: "https://srl.lu.ch/app/de/texts_of_law/806"
-version_date: "2015-01-01"
+version_date: "2016-01-01"
 type: "Verordnung"
 adopted: "2009-04-28"
 in_force_since: "2005-01-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verordnung über die anderen bewilligungspflichtigen Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten
 
-vom 28.04.2009 (Stand 01.01.2015)
+vom 28.04.2009 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -34,7 +34,7 @@ beschliesst:
 - a. bestimmt die nichtuniversitären, anderen Berufe im Gesundheitswesen gemäss § 36 des Gesundheitsgesetzes vom 13. September 2005[^art_1-1], die eine Berufsausübungsbewilligung gemäss § 16 Absatz 1 dieses Gesetzes benötigen, regelt die fachlichen Anforderungen für diese Berufsausübungsbewilligungen und legt die mit der Berufsausübung verbundenen besonderen Rechte und Pflichten fest,
 - b. regelt die Einzelheiten für die Betriebe im Gesundheitswesen gemäss § 37 Absatz 1d des Gesundheitsgesetzes.
 
-<sup>2</sup> Die fachlich selbständige und gewerbsmässige Ausübung der Akupunktur und nicht bewilligungspflichtiger Tätigkeiten durch Personen, die nicht Ärztinnen und Ärzte, Zahnärztinnen und -ärzte oder Tierärztinnen und -ärzte sind, richtet sich nach der Verordnung über die Ausübung der Akupunktur und anderer Methoden der Komplementärmedizin vom 16. Dezember 2008[^art_1-2].
+<sup>2</sup> Die fachlich selbständige und gewerbsmässige Ausübung der Akupunktur und nicht bewilligungspflichtiger Tätigkeiten durch Personen, die nicht Ärztinnen und Ärzte, Zahnärztinnen und -ärzte, Chiropraktorinnen und Chiropraktoren oder Tierärztinnen und -ärzte sind, richtet sich nach der Verordnung über die Ausübung der Akupunktur und anderer Methoden der Komplementärmedizin vom 16. Dezember 2008[^art_1-2].
 
 <sup>3</sup> Die fachlich selbständige und gewerbsmässige Ausübung der Psychotherapie durch Personen, die nicht Ärztinnen und Ärzte sind, richtet sich nach der Psychotherapeutenverordnung vom 9. Dezember 2008[^art_1-3].
 
@@ -51,13 +51,13 @@ beschliesst:
 
 ### § 3 Melde- und Hinweispflichten <a id="art-3"></a>
 
-<sup>1</sup> Eröffnung, Verlegung und Aufgabe der Praxis oder des Betriebes sind der zuständigen Behörde gemäss § 11 rechtzeitig zu melden.
+<sup>1</sup> Aufnahme, Verlegung und Einstellung der fachlich selbständigen Tätigkeit oder des Betriebes sowie Namenswechsel sind der gemäss § 11 zuständigen Dienststelle umgehend zu melden.
 
 <sup>2</sup> Berufsleute gemäss § 11 haben übertragbare Krankheiten im Sinn des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen vom 18. Dezember 1970[^art_3-1] und von Seuchen nach dem Tierseuchengesetz vom 1. Juli 1966[^art_3-2] sowie den Verdacht auf solche Krankheiten und Seuchen sofort einem Arzt oder einer Ärztin beziehungsweise einem Tierarzt oder einer Tierärztin zu melden.
 
 <sup>3</sup> Sie haben bei anderen festgestellten Krankheiten, die einer ärztlichen, zahnärztlichen oder tierärztlichen Behandlung bedürfen, die Personen, die sie aufsuchen, an einen Arzt oder eine Ärztin, an einen Zahnarzt oder eine Zahnärztin oder einen Tierarzt oder eine Tierärztin zu verweisen.
 
-<sup>4</sup> Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen während längstens 90 Tagen pro Kalenderjahr einen anderen bewilligungspflichtigen Beruf im Gesundheitswesen in der Schweiz ohne Bewilligung selbständig ausüben dürfen, müssen sich gemäss dem Verfahren melden, das im Bundesgesetz über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 14. Dezember 2012[^art_3-3] festgelegt ist. Sie dürfen ihren Beruf erst ausüben, wenn die zuständige Dienststelle nach § 11 die Erfüllung der entsprechenden Voraussetzungen bestätigt hat.
+<sup>4</sup> Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen während längstens 90 Tagen pro Kalenderjahr einen anderen bewilligungspflichtigen Beruf im Gesundheitswesen in der Schweiz ohne Bewilligung selbständig ausüben dürfen, müssen sich gemäss dem Verfahren melden, das im Bundesgesetz über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 14. Dezember 2012[^art_3-3] festgelegt ist. Sie dürfen ihren Beruf erst ausüben, wenn die nach § 11 zuständige Dienststelle die Erfüllung der entsprechenden Voraussetzungen bestätigt hat.
 
 [^art_3-1]: SR [818.101](https://db.clex.ch/link/Bund/818.101/de)
 [^art_3-2]: SR [916.40](https://db.clex.ch/link/Bund/916.40/de)
@@ -65,39 +65,49 @@ beschliesst:
 
 ### § 4 Anwesenheitspflicht <a id="art-4"></a>
 
-<sup>1</sup> Berufsleute gemäss § 11 haben in der Regel während der Öffnungszeiten der Praxis oder des Betriebs anwesend zu sein. Das Gesundheits- und Sozialdepartement kann darüber Weisungen erlassen.
+<sup>1</sup> Berufsleute gemäss § 11 haben in der Regel während der Öffnungszeiten der Praxis oder des Betriebes anwesend zu sein. Die gemäss § 11 zuständige Dienststelle kann darüber Weisungen erlassen.
 
 ### § 5 Fortbildungspflicht <a id="art-5"></a>
 
-<sup>1</sup> Berufsleute gemäss § 11 haben sich entsprechend den Anforderungen ihrer Tätigkeit fortzubilden. Soweit nötig, kann die zuständige Behörde gemäss § 11 einen entsprechenden Nachweis verlangen.
+<sup>1</sup> Berufsleute gemäss § 11 haben sich entsprechend den Anforderungen ihrer Tätigkeit fortzubilden. Soweit nötig, kann die gemäss § 11 zuständige Dienststelle einen entsprechenden Nachweis verlangen.
 
 <sup>2</sup> Vorbehalten bleiben besondere Bestimmungen über die Fortbildung.
 
 ### § 6 Betriebliche Voraussetzungen <a id="art-6"></a>
 
-<sup>1</sup> Berufsleute gemäss § 11 müssen über geeignete Einrichtungen verfügen.
+<sup>1</sup> Berufsleute gemäss § 11 müssen über die Einrichtungen verfügen, die nach den geltenden Grundsätzen ihres Berufes für die Erbringung ihrer Leistungen erforderlich sind.
 
 ### § 7 Behandlung von Kranken und Verunfallten <a id="art-7"></a>
 
-<sup>1</sup> Soweit diese Verordnung nichts anderes bestimmt, dürfen Kranke und Verunfallte nur gemäss den ärztlichen Anordnungen behandelt werden.
+<sup>1</sup> Soweit diese Verordnung nichts anderes bestimmt, dürfen kranke und verunfallte Menschen und Tiere nur gemäss den ärztlichen beziehungsweise tierärztlichen Anordnungen behandelt werden.
 
 ### § 8 Aufzeichnungspflicht <a id="art-8"></a>
 
-<sup>1</sup> Über die berufliche Tätigkeit sind Aufzeichnungen zu machen. Diese müssen Angaben zur Person oder zum Tier und die Diagnose sowie den Zeitpunkt und die Art der Behandlung enthalten.
+<sup>1</sup> Über die berufliche Tätigkeit sind Aufzeichnungen zu machen. Diese müssen Angaben zur Person oder zum Tier und die Diagnose sowie den Zeitpunkt und die Art der Behandlung enthalten. Die Aufzeichnungen sind in deutscher Sprache zu verfassen.
+
+<sup>2</sup> Die Dokumentation kann in schriftlicher oder elektronischer Form geführt werden. Die Aufzeichnungen müssen nachvollziehbar, datiert und jederzeit einsehbar sein; Änderungen müssen rückverfolgbar sein.
+
+<sup>3</sup> Inhaberinnen und Inhaber einer Bewilligung sorgen dafür, dass die Dokumentationen auch im Fall der Aufgabe der Tätigkeit oder des Betriebes für die Patientinnen und Patienten und die Tierhalterinnen und -halter zugänglich bleiben. Dies gilt sinngemäss auch für den Fall ihres Todes.
 
 ### § 9 Stellvertretung <a id="art-9"></a>
 
 <sup>1</sup> Zur Stellvertretung ist befugt, wer die Voraussetzungen zur selbständigen Berufsausübung erfüllt. Vorbehalten bleiben die Ausnahmen gemäss dieser Verordnung.
 
-<sup>2</sup> Für Entscheide im Zusammenhang mit einer Stellvertreterbewilligung sind die Behörden gemäss § 11 zuständig.
+<sup>2</sup> Für Entscheide im Zusammenhang mit einer Stellvertreterbewilligung sind die Dienststellen gemäss § 11 zuständig.
 
-### § 10 Berufsbezeichnungen <a id="art-10"></a>
+### § 10 Berufsbezeichnungen, Titel und Bekanntmachungen <a id="art-10"></a>
 
 <sup>1</sup> Zulässig sind nur die Berufsbezeichnungen, die in dieser Verordnung genannt sind.
 
 <sup>2</sup> Unzulässig sind Berufsbezeichnungen, die nur einen Teilbereich eines in dieser Verordnung genannten Berufes erfassen.
 
 <sup>3</sup> Vorbehalten bleiben Berufsbezeichnungen, die nach dem Berufsbildungsrecht des Bundes zugelassen sind.
+
+<sup>4</sup> Akademische Titel sind so zu verwenden, wie sie verliehen wurden. Titel, die über die akademische Qualifikation täuschen können, dürfen nur unter Nennung des Namens oder des Ortes der verleihenden Hochschule oder des Herkunftsstaates verwendet werden.
+
+<sup>5</sup> Bei Bekanntmachungen, insbesondere auf dem Praxisschild und im Internet, sind die Berufsleute mit Berufsausübungsbewilligung namentlich zu nennen. Bei Betrieben, die nicht den fachlich selbständigen Berufspersonen selber gehören, ist zusätzlich auch der Inhaber oder die Inhaberin des Betriebes anzuführen.
+
+<sup>6</sup> Berufsleute nach § 11 machen nur Werbung, die objektiv ist, dem öffentlichen Bedürfnis entspricht und weder irreführend noch aufdringlich ist. Insbesondere dürfen sie nicht auf die Tätigkeiten eines universitären Medizinalberufes oder eines anderen bewilligungspflichtigen Berufes im Gesundheitswesen hinweisen.
 
 ## 2 Bewilligungspflichtige Berufe und Betriebe
 
@@ -120,15 +130,20 @@ beschliesst:
 - k. Pflegefachmann oder -fachfrau,
 - l. Physiotherapeut oder -therapeutin,
 - m. Podologe oder Podologin,
-- n. Rettungssanitäter oder -sanitäterin.
+- n. Rettungssanitäter oder -sanitäterin,
+- o. Zahntechniker oder -technikerin.
 
-<sup>2</sup> Die Dienststelle Gesundheit und Sport ist zuständig für alle Entscheide im Zusammenhang mit der Berufsausübungsbewilligung und allenfalls der Betriebsbewilligung sowie für die Publikation der erteilten Bewilligungen, der Entzüge oder des anderweitigen Erlöschens von Bewilligungen gemäss § 21 des Gesundheitsgesetzes. Vorbehalten bleibt die Betriebsbewilligung für Organisationen der Krankenpflege und der Hilfe zu Hause gemäss § 36 Absatz 3.
+<sup>1<sup>bis</sup></sup> Eine Berufsausübungsbewilligung des Veterinärdienstes benötigt, wer die Tierphysiotherapie fachlich selbständig und gewerbsmässig ausübt.
+
+<sup>1<sup>ter</sup></sup> Die Beschäftigung von Berufsleuten gemäss den Absätzen 1 und 1<sup>bis</sup> unter fachlicher Kontrolle bedarf keiner Bewilligung. Der Bewilligungsinhaber oder die Bewilligungsinhaberin sorgt für eine den Fähigkeiten des Assistenten oder der Assistentin angemessene fachliche Kontrolle. Er oder sie hat in der Regel anwesend zu sein.
+
+<sup>2</sup> Die zuständige Dienststelle ist verantwortlich für alle Entscheide im Zusammenhang mit der Berufsausübungs-, der Stellvertretungs- und allenfalls der Betriebsbewilligung sowie für die Publikation der erteilten Bewilligungen, der Entzüge oder des anderweitigen Erlöschens von Bewilligungen gemäss § 21 des Gesundheitsgesetzes. Vorbehalten bleibt die Betriebsbewilligung für Organisationen der Krankenpflege und der Hilfe zu Hause gemäss § 36 Absatz 3.
 
 [^art_11-1]: Gemäss Änderung der SRL Nr. 37 vom 28. Oktober 2014, in Kraft seit dem 1. Januar 2015 (G 2014 369), wurde in den §§ 11, 12, 17, 20–24, 39 und 43 die Bezeichnung «Dienststelle Gesundheit» durch «Dienststelle Gesundheit und Sport» ersetzt.
 
 #### § 12 Bewilligungsgesuch <a id="art-12"></a>
 
-<sup>1</sup> Das Bewilligungsgesuch ist bei der Dienststelle Gesundheit und Sport einzureichen.
+<sup>1</sup> Das Bewilligungsgesuch ist der gemäss § 11 zuständigen Dienststelle einzureichen.
 
 <sup>2</sup> Dem Gesuch sind beizufügen
 
@@ -136,7 +151,9 @@ beschliesst:
 - b. ein Auszug aus dem Zentralstrafregister oder ein gleichwertiges Dokument des Herkunftsstaates,
 - c. Unterlagen über eine genügende Berufshaftpflichtversicherung oder über andere, gleichwertige Sicherheiten,
 
-<sup>3</sup> Die Dienststelle Gesundheit und Sport kann weitere Unterlagen verlangen.
+<sup>3</sup> Die zuständige Dienststelle kann weitere Unterlagen verlangen, namentlich eine beglaubigte Übersetzung von nicht in deutscher Sprache abgefassten Urkunden.
+
+<sup>3<sup>bis</sup></sup> Gesuchstellerinnen und Gesuchsteller, die nicht deutscher Muttersprache sind, haben den Nachweis über gute Kenntnisse der deutschen Sprache zu erbringen, in der Regel in Form eines offiziellen Sprachdiploms mit Sprachniveau mindestens B2 gemäss dem Gemeinsamen Europäischen Referenzrahmen für Sprachen.
 
 ### 2.2 Augenoptiker oder -optikerin
 
@@ -228,7 +245,7 @@ beschliesst:
 - b. das Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule oder ein von dieser Stelle als gleichwertig anerkanntes Diplom erworben hat und
 - c. eine zweijährige praktische Tätigkeit bei einem Entbindungshelfer oder einer Hebamme , der oder die nach der eidgenössischen Verordnung über die Krankenversicherung vom 27. Juni 1995[^art_21-1] zugelassen ist, in der geburtshilflichen Abteilung eines Spitals oder in einer fachärztlichen Praxis unter der Leitung eines Entbindungshelfers oder einer Hebamme nachweist.
 
-<sup>2</sup> Hebammen und Entbindungshelfern, die ihren Beruf während dreier Jahre nicht mehr ausgeübt haben, wird die selbständige Berufsausübung erst nach einer Fortbildung bewilligt, die von der Dienststelle Gesundheit und Sport festgelegt wird.
+<sup>2</sup> …
 
 <sup>3</sup> Die Dienststelle Gesundheit und Sport kann die Bewilligung auf die Betreuung während der Schwangerschaft und auf die Wochenbettpflege beschränken.
 
@@ -250,9 +267,7 @@ beschliesst:
 - b. Patientinnen und Patienten in Notfällen in ein Spital einzuweisen,
 - c. der Dienststelle Gesundheit und Sport jährlich die betreuten Geburten zu melden.
 
-#### § 23 Fortbildung <a id="art-23"></a>
-
-<sup>1</sup> Hebammen und Entbindungshelfer, die ihren Beruf fachlich selbständig ausüben, müssen die von der Dienststelle Gesundheit und Sport festgelegten periodischen Fortbildungskurse besuchen.
+#### § 23 … <a id="art-23"></a>
 
 #### § 24 Befreiung vom Berufsgeheimnis <a id="art-24"></a>
 
@@ -278,7 +293,9 @@ beschliesst:
 
 <sup>2</sup> Die Behandlung wird in der Regel nach ärztlicher Anordnung ausgeführt.
 
-### 2.7 Ernährungsberater oder -beraterin
+<sup>3</sup> Die Dienststelle Gesundheit und Sport kann Ergotherapeutinnen und -therapeuten mit den entsprechenden Fachkenntnissen die Anwendung der Dry-Needling-Methode bewilligen.
+
+### 2.7 Ernährungsberater oder -beraterin und Organisationen der Ernährungsberatung
 
 #### § 27 Bewilligungsvoraussetzungen <a id="art-27"></a>
 
@@ -287,6 +304,8 @@ beschliesst:
 - a. den eidgenössischen Fähigkeitsausweis als diplomierter Ernährungsberater HF oder als diplomierte Ernährungsberaterin HF oder einen vom Bundesamt für Berufsbildung und Technologie als gleichwertig anerkannten ausländischen Fähigkeitsausweis oder
 - b. das Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule oder ein von dieser Stelle als gleichwertig anerkanntes Diplom erworben hat und
 - c. eine zweijährige praktische Tätigkeit bei einem Ernährungsberater oder einer Ernährungsberaterin, der oder die nach der eidgenössischen Verordnung über die Krankenversicherung zugelassen ist, oder in einem Spital, einer Arztpraxis oder einer anderen privaten oder öffentlichen Organisation unter der Leitung eines Ernährungsberaters oder einer Ernährungsberaterin nachweist, welcher oder welche die Zulassungsvoraussetzungen der Verordnung über die Krankenversicherung erfüllt.
+
+<sup>2</sup> Organisationen der Ernährungsberatung erhalten eine Betriebsbewilligung, wenn sie durch eine Person geleitet werden, die eine Bewilligung gemäss Absatz 1 besitzt, über das Fachpersonal verfügen, das für die Erbringung der Leistungen notwendig ist, und entsprechend eingerichtet sind.
 
 #### § 28 Tätigkeitsbereich <a id="art-28"></a>
 
@@ -343,12 +362,12 @@ beschliesst:
 
 <sup>2</sup> Die Bewilligung wird entsprechend der nachgewiesenen Aus-, Fort- und Weiterbildung für einen bestimmten Tätigkeitsbereich ausgestellt.
 
-<sup>3</sup> Organisationen der Krankenpflege und der Hilfe zu Hause kann von der Gemeinde, in der sie ihren Sitz haben, eine Betriebsbewilligung erteilt werden, wenn sie
+<sup>3</sup> Organisationen der Krankenpflege und der Hilfe zu Hause kann von der Gemeinde, in der sie ihren Sitz haben, eine Betriebsbewilligung erteilt werden, wenn sie durch eine Person geleitet werden, die eine Bewilligung gemäss Absatz 1 besitzt, über das Fachpersonal verfügen, das für die Erbringung der Leistungen notwendig ist, und entsprechend eingerichtet sind.
 
-- a. ihren örtlichen, zeitlichen, sachlichen und personellen Tätigkeitsbereich festgelegt haben,
-- b. über das erforderliche Fachpersonal verfügen, das eine dem Tätigkeitsbereich entsprechende Ausbildung hat,
-- c. über Einrichtungen verfügen, die dem Tätigkeitsbereich entsprechen,
-- d. an Massnahmen zur Qualitätssicherung nach Artikel 77 der eidgenössischen Verordnung über die Krankenversicherung teilnehmen, welche gewährleisten, dass eine dem Tätigkeitsbereich entsprechende, qualitativ hochstehende und zweckmässige Krankenpflege erbracht wird.
+- a. …
+- b. …
+- c. …
+- d. …
 
 [^art_36-1]: SR [412.10](https://db.clex.ch/link/Bund/412.10/de)
 
@@ -358,7 +377,7 @@ beschliesst:
 
 <sup>2</sup> Sie dürfen diagnostische und therapeutische Verrichtungen nur nach ärztlicher Anordnung ausführen.
 
-### 2.13 Physiotherapeut oder -therapeutin
+### 2.13 Physiotherapeut oder -therapeutin und Organisationen der Physiotherapie
 
 #### § 38 Bewilligungsvoraussetzungen <a id="art-38"></a>
 
@@ -368,17 +387,32 @@ beschliesst:
 - b. das Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule oder ein von dieser Stelle als gleichwertig anerkanntes Diplom erworben hat und
 - c. eine zweijährige praktische Tätigkeit bei einem Physiotherapeuten oder einer Physiotherapeutin , der oder die nach der eidgenössischen Verordnung über die Krankenversicherung zugelassen ist, in einer physikalisch-therapeutischen Spezialabteilung eines Spitals oder in einer fachärztlichen Praxis unter der Leitung eines Physiotherapeuten oder einer Physiotherapeutin nachweist, welcher oder welche die Zulassungsvoraussetzungen der Verordnung über die Krankenversicherung erfüllt.
 
+<sup>2</sup> Organisationen der Physiotherapie erhalten eine Betriebsbewilligung, wenn sie durch eine Person geleitet werden, die eine Bewilligung gemäss Absatz 1 besitzt, über das Fachpersonal verfügen, das für die Erbringung der Leistungen notwendig ist, und entsprechend eingerichtet sind.
+
 #### § 39 Tätigkeitsbereich <a id="art-39"></a>
 
 <sup>1</sup> Die Bewilligung berechtigt dazu, Massnahmen gemäss Artikel 5 der eidgenössischen Verordnung über Leistungen in der obligatorischen Krankenpflegeversicherung durchzuführen.
 
 <sup>2</sup> Die Dienststelle Gesundheit und Sport kann Physiotherapeutinnen und ‑therapeuten mit den entsprechenden Fachkenntnissen die Anwendung der Dry-Needling-Methode bewilligen.
 
+### 2.13a Tierphysiotherapeut oder -therapeutin
+
+#### § 39a Bewilligungsvoraussetzungen <a id="art-39a"></a>
+
+<sup>1</sup> Eine Bewilligung als Tierphysiotherapeut oder -therapeutin erhält, wer das eidgenössische Diplom der Höheren Fachprüfung des Schweizerischen Verbandes für Tierphysiotherapie oder ein gleichwertiges Diplom erworben hat.
+
+#### § 39b Tätigkeitsbereich <a id="art-39b"></a>
+
+<sup>1</sup> Die Bewilligung als Tierphysiotherapeut oder -therapeutin berechtigt dazu, funktionelle Störungen im Körper von Tieren mit anerkannten physikalischen Heilmethoden zu behandeln.
+
 ### 2.14 Podologe oder Podologin
 
 #### § 40 Bewilligungsvoraussetzungen <a id="art-40"></a>
 
-<sup>1</sup> Eine Bewilligung als Podologe oder Podologin erhält, wer den eidgenössischen Fähigkeitsausweis als diplomierter Podologe HF oder als diplomierte Podologin HF oder einen vom Bundesamt für Berufsbildung und Technologie als gleichwertig anerkannten ausländischen Fähigkeitsausweis erworben hat.
+<sup>1</sup> Eine Bewilligung als Podologe oder Podologin erhält,
+
+- a. wer mindestens das eidgenössische Fähigkeitszeugnis als Podologe oder als Podologin oder einen vom Schweizerischen Roten Kreuz als gleichwertig anerkannten ausländischen Fähigkeitsausweis erworben hat und
+- b. eine zweijährige praktische Tätigkeit bei einem Podologen oder bei einer Podologin mit Berufsausübungsbewilligung nachweist.
 
 #### § 41 Tätigkeitsbereich <a id="art-41"></a>
 
@@ -392,7 +426,9 @@ beschliesst:
 
 <sup>3</sup> Chirurgische Eingriffe sind untersagt.
 
-### 2.15 Rettungssanitäter oder -sanitäterin und Rettungsorganisationen
+<sup>4</sup> Das selbständige Erbringen von Leistungen für Risikogruppen, das Erstellen von fachlich komplexen Behandlungsplänen und die Interpretation von fachlich komplexen ärztlichen Diagnosen und Verordnungen ist Bewilligungsinhaberinnen und -inhabern vorbehalten, welche über den eidgenössischen Fähigkeitsausweis als diplomierter Podologe HF oder als diplomierte Podologin HF oder einen vom Schweizerischen Roten Kreuz als gleichwertig anerkannten ausländischen Fähigkeitsausweis verfügen. Der Begriff «Risikogruppen» richtet sich nach der Definition der Risikogruppen des Schweizerischen Podologen-Verbands.
+
+### 2.15 Rettungssanitäter oder -sanitäterin und Transport- und Rettungsunternehmen
 
 #### § 42 Bewilligungsvoraussetzungen <a id="art-42"></a>
 
@@ -401,9 +437,11 @@ beschliesst:
 - a. den eidgenössischen Fähigkeitsausweis als diplomierter Rettungssanitäter HF oder als diplomierte Rettungssanitäterin HF oder einen vom Bundesamt für Berufsbildung und Technologie als gleichwertig anerkannten ausländischen Fähigkeitsausweis oder
 - b. das Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule oder ein von dieser Stelle als gleichwertig anerkanntes Diplom erworben hat.
 
-<sup>2</sup> Rettungsorganisationen erhalten eine Betriebsbewilligung, wenn sie die Minimalanforderungen der Richtlinien des Interverbandes für Rettungswesen zur Anerkennung von Rettungsdiensten[^art_42-1] erfüllen.
+<sup>2</sup> Transport- und Rettungsorganisationen erhalten eine Betriebsbewilligung, wenn sie die Minimalanforderungen der Richtlinien des Interverbandes für Rettungswesen (IVR) zur Anerkennung von Rettungsdiensten erfüllen.
 
-[^art_42-1]: vgl. [www.ivr.ch](http://www.ivr.ch)
+<sup>3</sup> Die Dienststelle Gesundheit und Sport kann Transportorganisationen von der Bewilligungspflicht befreien, wenn sie generell keine vital gefährdeten Personen und keine Personen transportieren, bei denen während des Transports eine vitale Gefährdung wahrscheinlich ist.
+
+<sup>4</sup> Keine Bewilligung benötigen First-Responder-Gruppen, deren Tätigkeit sich auf die erste Hilfe bei einem Herz-Kreislauf-Stillstand mittels Herz-Lungen-Wiederbelebung (CPR) und automatisierten externen Defibrillatoren (AED) beschränkt. Die Dienststelle Gesundheit und Sport bewilligt den Anschluss der Gruppen an die Sanitätsnotrufzentrale, wenn die Betriebskonzepte den Anforderungen des IVR entsprechen. Sie holt dazu die Empfehlung eines durch den IVR zertifizierten Rettungsdienstes ein, der über eine Bewilligung nach dieser Verordnung verfügt.
 
 #### § 43 Tätigkeitsbereich <a id="art-43"></a>
 
@@ -437,7 +475,7 @@ beschliesst:
 
 ### § 46 Strafbestimmungen <a id="art-46"></a>
 
-<sup>1</sup> Wer vorsätzlich oder fahrlässig die Bestimmungen der §§ 2–4, 6–8, 9 Absatz 1, 10 Absätze 1 und 2, 11, 14, 15, 17, 19, 20, 22, 26, 28, 29, 31, 33, 35, 37, 39, 41, 43 und 45 übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft.
+<sup>1</sup> Wer vorsätzlich oder fahrlässig die Bestimmungen der §§ 2–4, 6–8, 9 Absatz 1, 10 Absätze 1 und 2, 11, 14, 15, 17, 19, 20, 22, 26, 28, 29, 31, 33, 35, 37, 39, 39b, 41, 43 und 45 übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft.
 
 ### § 47 Übergangsbestimmungen <a id="art-47"></a>
 
@@ -477,3 +515,50 @@ G 2009 97
 | 13.03.2012 | 01.04.2012 | § 32 | geändert | G 2012 81 |
 | 16.04.2013 | 01.05.2013 | § 15 | geändert | G 2013 162 |
 | 29.10.2013 | 01.12.2013 | § 3 Abs. 4 | eingefügt | G 2013 570 |
+| 17.11.2015 | 01.01.2016 | § 1 Abs. 2 | geändert | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 3 Abs. 1 | geändert | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 3 Abs. 4 | geändert | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 4 Abs. 1 | geändert | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 5 Abs. 1 | geändert | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 6 Abs. 1 | geändert | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 7 Abs. 1 | geändert | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 8 Abs. 1 | geändert | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 8 Abs. 2 | eingefügt | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 8 Abs. 3 | eingefügt | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 9 Abs. 2 | geändert | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 10 | Titel geändert | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 10 Abs. 4 | eingefügt | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 10 Abs. 5 | eingefügt | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 10 Abs. 6 | eingefügt | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 11 Abs. 1, n. | geändert | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 11 Abs. 1, o. | eingefügt | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 11 Abs. 1<sup>bis</sup> | eingefügt | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 11 Abs. 1<sup>ter</sup> | eingefügt | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 11 Abs. 2 | geändert | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 12 Abs. 1 | geändert | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 12 Abs. 3 | geändert | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 12 Abs. 3<sup>bis</sup> | eingefügt | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 21 Abs. 2 | aufgehoben | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 23 | aufgehoben | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 26 Abs. 3 | eingefügt | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | Titel 2.7 | geändert | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 27 Abs. 2 | eingefügt | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 36 Abs. 3 | geändert | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 36 Abs. 3, a. | aufgehoben | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 36 Abs. 3, b. | aufgehoben | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 36 Abs. 3, c. | aufgehoben | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 36 Abs. 3, d. | aufgehoben | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | Titel 2.13 | geändert | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 38 Abs. 2 | eingefügt | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | Titel 2.13a | eingefügt | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 39a | eingefügt | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 39b | eingefügt | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 40 Abs. 1 | geändert | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 40 Abs. 1, a. | eingefügt | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 40 Abs. 1, b. | eingefügt | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 41 Abs. 4 | eingefügt | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | Titel 2.15 | geändert | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 42 Abs. 2 | geändert | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 42 Abs. 3 | eingefügt | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 42 Abs. 4 | eingefügt | G 2015 334 |
+| 17.11.2015 | 01.01.2016 | § 46 Abs. 1 | geändert | G 2015 334 |
