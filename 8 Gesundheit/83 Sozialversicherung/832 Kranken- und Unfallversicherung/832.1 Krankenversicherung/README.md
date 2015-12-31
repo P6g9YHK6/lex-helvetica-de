@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -31,3 +31,4 @@
 | [832.112.5](832.112.5%20Verordnung%20%C3%BCber%20die%20Pr%C3%A4mienverbilligung%20in%20der%20Krankenversicherung%20f%C3%BCr%20Rentner%E2%80%A6%20%28VPVKEG%29.md) | Verordnung über die Prämienverbilligung in der Krankenversicherung für Rentner und Rentnerinnen, die in einem Mitgliedstaat der Europäischen Gemeinschaft, in Island oder Norwegen wohnen (VPVKEG) | VPVKEG | 2002-06-01 | 2012-01-01 ([AS 2011 3527](https://fedlex.data.admin.ch/eli/oc/2011/477)) |
 | [832.112.51](832.112.51%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Preisniveauindizes%20und%20die%20Durchschnittspr%C3%A4mien%202015%20f%C3%BCr%20den%20Anspruch%E2%80%A6%20%282014%29.md) | Verordnung des EDI vom 27. November 2014 über die Preisniveauindizes und die Durchschnittsprämien 2015 für den Anspruch auf Prämienverbilligung in der Europäischen Union, in Island und in Norwegen |  | 2015-01-01 | - |
 | [832.112.51](832.112.51%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Preisniveauindizes%20und%20die%20Durchschnittspr%C3%A4mien%202016%20f%C3%BCr%20den%20Anspruch%E2%80%A6.md) | Verordnung des EDI vom 24. November 2015 über die Preisniveauindizes und die Durchschnittsprämien 2016 für den Anspruch auf Prämienverbilligung in der Europäischen Union, in Island und in Norwegen |  | 2016-01-01 | 2016-01-01 ([AS 2015 5133](https://fedlex.data.admin.ch/eli/oc/2015/838)) |
+| [832.12](832.12%20Bundesgesetz%20betreffend%20die%20Aufsicht%20%C3%BCber%20die%20soziale%20Krankenversicherung%E2%80%A6.md) | Bundesgesetz vom 26. September 2014 betreffend die Aufsicht über die soziale Krankenversicherung (Krankenversicherungsaufsichtsgesetz, KVAG) | KVAG | 2016-01-01 | 2016-01-01 ([AS 2015 5137](https://fedlex.data.admin.ch/eli/oc/2015/839)) |
