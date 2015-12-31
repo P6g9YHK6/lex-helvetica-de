@@ -2,9 +2,9 @@
 canton: "GL"
 nr: "VII D/12/4"
 title: "Verordnung über das ökologische Rabattsystem der Verkehrssteuern"
-short: "ÖRV"
+short: "Verkehrssteuernrabattverordnung, VStRV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-D.12.4"
-version_date: "2012-01-01"
+version_date: "2016-01-01"
 type: "Verordnung"
 adopted: "2011-11-08"
 in_force_since: "2012-01-01"
@@ -13,9 +13,9 @@ source_format: "lexwork"
 
 # Verordnung über das ökologische Rabattsystem der Verkehrssteuern
 
-(ÖRV)
+(Verkehrssteuernrabattverordnung, VStRV)
 
-Vom 08.11.2011 (Stand 01.01.2012)
+Vom 08.11.2011 (Stand 01.01.2016)
 
 Der Regierungsrat,
 
@@ -37,7 +37,7 @@ beschliesst:
 
 ## Art. 3 Bonus <a id="art-3"></a>
 
-<sup>1</sup> Motorfahrzeuge der Klasse M1 bis 3.5 Tonnen, die gemäss Einteilung der Energie-Verordnung (EnV; Anhang 3.6) der Energieeffizienz-Kategorie A entsprechen, werden ab der Erstimmatrikulation für das laufende und die darauf folgenden zwei Kalenderjahre zu 50 Prozent von der allgemeinen Verkehrssteuer befreit. Ein Unterbruch der Immatrikulation während der Dauer der Steuerreduktion verlängert die Dauer der Ermässigung nicht.
+<sup>1</sup> Motorfahrzeuge der Klasse M1 bis 3.5 Tonnen, die gemäss Einteilung der Energieverordnung (EnV; Anhang 3.6) der Energieeffizienz-Kategorie A entsprechen, werden ab der Erstimmatrikulation (Erstzulassung) für das laufende und die darauf folgenden zwei Kalenderjahre zu 100 Prozent von der allgemeinen Verkehrssteuer befreit. Motorfahrzeuge der Klasse M1 bis 3.5 Tonnen, die der Energieeffizienz-Kategorie B entsprechen, werden ab der Erstzulassung während der nämlichen Dauer zu 75 Prozent von der der allgemeinen Verkehrssteuer befreit. Ein Unterbruch der Immatrikulation während der Dauer der Steuerreduktion verlängert die Dauer der Ermässigung nicht.
 
 <sup>2</sup> Ausschliesslich mit Elektroenergie angetriebene Motorfahrzeuge sind von der allgemeinen Verkehrssteuer befreit.
 
@@ -47,9 +47,9 @@ beschliesst:
 
 ## Art. 4 Malus <a id="art-4"></a>
 
-<sup>1</sup> Motorfahrzeuge der Klasse M1 bis 3,5 Tonnen, die gemäss Einteilung der EnV, Anhang 3.6 den Energieeffizienz-Kategorien E, F und G entsprechen, werden während der gesamten Immatrikulationsdauer mit einem Malus belegt.
+<sup>1</sup> Motorfahrzeuge der Klasse M1 bis 3.5 Tonnen, die gemäss Einteilung der EnV, Anhang 3.6 den Energieeffizienz-Kategorien F und G entsprechen, werden während der gesamten Immatrikulationsdauer mit einem Malus belegt.
 
-<sup>2</sup> Der Malus-Zuschlag für die Energieeffizienz-Kategorie E beträgt 10, für die Energieeffizienz-Kategorie F 20 und für die Energieeffizienz-Kategorie G 30 Prozent der allgemeinen Verkehrssteuer.
+<sup>2</sup> Der Malus-Zuschlag für die Energieeffizienz-Kategorie F beträgt 20 Prozent und für die Energieeffizienz-Kategorie G 30 Prozent der allgemeinen Verkehrssteuer.
 
 <sup>3</sup> Die Halterin oder der Halter von Motorfahrzeugen ohne Zuordnung zu einer Energieeffizienz-Kategorie kann beim Strassenverkehrsamt im Einzelfall einen Antrag auf Befreiung vom Malus stellen, andernfalls sie wie Fahrzeuge der Energieeffizienz-Kategorie G besteuert werden. Sie haben die Beurteilungsgrundlagen selber beizubringen, die es dem Amt ohne zusätzlichen Mess- und erheblichen Prüfaufwand ermöglichen das Fahrzeug einer Energieeffizienz-Kategorie zuzuordnen.
 
@@ -68,3 +68,7 @@ SBE XII/3 205
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 08.11.2011 | 01.01.2012 | Erlass | Erstfassung | SBE XII/3 205 |
+| 08.12.2015 | 01.01.2016 | Erlasstitel | geändert | SBE 2015 54 |
+| 08.12.2015 | 01.01.2016 | Art. 3 Abs. 1 | geändert | SBE 2015 54 |
+| 08.12.2015 | 01.01.2016 | Art. 4 Abs. 1 | geändert | SBE 2015 54 |
+| 08.12.2015 | 01.01.2016 | Art. 4 Abs. 2 | geändert | SBE 2015 54 |
