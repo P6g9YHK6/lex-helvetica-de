@@ -14,4 +14,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [751.3](751.3%20Vorl%C3%A4ufige%20Verordnung%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20die%20Stromversorgung.md) | Vorläufige Verordnung über die Einführung des Bundesgesetzes über die Stromversorgung |  | 2009-01-01 | 2009-01-01 |
+| [751.3](751.3%20Vorl%C3%A4ufige%20Verordnung%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20die%20Stromversorgung.md) | Vorläufige Verordnung über die Einführung des Bundesgesetzes über die Stromversorgung |  | 2009-01-01 | 2016-01-01 |
