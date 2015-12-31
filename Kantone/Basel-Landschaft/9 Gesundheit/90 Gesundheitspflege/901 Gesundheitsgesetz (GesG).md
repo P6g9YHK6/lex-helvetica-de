@@ -4,7 +4,7 @@ nr: "901"
 title: "Gesundheitsgesetz"
 short: "GesG"
 link: "https://bl.clex.ch/app/de/texts_of_law/901"
-version_date: "2015-01-01"
+version_date: "2016-01-01"
 type: "Gesetz"
 adopted: "2008-02-21"
 in_force_since: "2003-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GesG)
 
-Vom 21.02.2008 (Stand 01.01.2015)
+Vom 21.02.2008 (Stand 01.01.2016)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -23,7 +23,7 @@ gestützt auf § 63 Absatz 1, § 110 und § 111 der Kantonsverfassung vom 17. Ma
 
 beschliesst:[^preamble-2]
 
-[^preamble-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de)
+[^preamble-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de/art63)
 [^preamble-2]: Vom Landrat mit 4/5-Mehr beschlossen (LRV 2007/151). Referendumsfrist unbenützt abgelaufen am 24. April 2008.
 
 ## 1 Allgemeine Bestimmungen
@@ -32,7 +32,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Dieses Gesetz bezweckt den Schutz, die Förderung und die Wiederherstellung der Gesundheit der Bevölkerung unter Wahrung der Würde, Selbstbestimmung und Integrität des Individuums.
 
-<sup>2</sup> Es zielt darauf ab, die Einwohnerinnen und Einwohner zur Erhaltung und Stärkung ihrer Gesundheit zu befähigen und für die Gesundheit günstige Lebensbedingungen zu fördern.
+<sup>2</sup> Es zielt darauf ab, die Einwohner und Einwohnerinnen zur Erhaltung und Stärkung ihrer Gesundheit zu befähigen und für die Gesundheit günstige Lebensbedingungen zu fördern.
 
 <sup>3</sup> Es fördert das Verantwortungs-, Kosten- und Qualitätsbewusstsein der im Gesundheitswesen tätigen Fachpersonen und der Bevölkerung.
 
@@ -79,12 +79,12 @@ beschliesst:[^preamble-2]
 <sup>1</sup> Ständige Kommissionen nach diesem Gesetz sind:
 
 - a. ...
-- b. die Ethikkommission,
-- c. die Kommission für Drogenfragen,
-- d. die Kommission für stationäre Drogentherapien,
+- b. die Ethikkommission;
+- c. die Kommission für Drogenfragen;
+- d. die Kommission für stationäre Drogentherapien;
 - e. ...
-- f. die Rettungskommission,
-- g. die Schulgesundheitskommission,
+- f. die Rettungskommission;
+- g. die Schulgesundheitskommission;
 - h. die Kommission für Gesundheitsförderung und Prävention.
 
 <sup>2</sup> Der Regierungsrat ordnet die Zusammensetzung und Tätigkeit der Kommissionen. Er kann ihnen in ihren Fachbereichen eigenständige Entscheidbefugnisse zuweisen.
@@ -101,7 +101,7 @@ beschliesst:[^preamble-2]
 
 ### § 8 Tätigkeit mit Mitteln der Telekommunikation <a id="art-8"></a>
 
-<sup>1</sup> Eine Bewilligung nach § 7 benötigt auch, wer
+<sup>1</sup> Eine Bewilligung nach § 7 benötigt auch, wer:
 
 - a. Leistungen mit Mitteln der Telekommunikation vom Kanton Basel-Landschaft aus anbietet, auch wenn sich die Patientinnen und Patienten nicht im Kanton aufhalten;
 - b. Dienstleistungen, welche mit Mitteln der Telekommunikation von ausserhalb des Kantons Basel-Landschaft angeboten werden, im Kanton an einer Verkaufsstelle oder einer ähnlichen Einrichtung der Öffentlichkeit zugänglich macht.
@@ -112,7 +112,7 @@ beschliesst:[^preamble-2]
 
 ### § 10 Meldepflichtige Tätigkeiten <a id="art-10"></a>
 
-<sup>1</sup> Von der Bewilligungspflicht ausgenommen, jedoch einer Meldepflicht unterstellt sind, Personen, die
+<sup>1</sup> Von der Bewilligungspflicht ausgenommen, jedoch einer Meldepflicht unterstellt sind, Personen, die:
 
 - a. über eine ausserkantonale oder ausländische Berufsausübungsbewilligung verfügen und eine bewilligungspflichtige Tätigkeit in Anwendung des bilateralen Abkommens vom 21. Juni 1999 über die Personenfreizügigkeit während höchstens 90 Arbeitstagen pro Kalenderjahr im Kanton Basel-Landschaft ausüben.
 - b. über eine ausserkantonale Berufsausübungsbewilligung verfügen und eine bewilligungspflichtige Tätigkeit im Kanton Basel-Landschaft ausüben, ohne eine Geschäftsniederlassung zu eröffnen.
@@ -127,12 +127,12 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Einer Bewilligung der Direktion bedürfen:
 
-- a. Ärztinnen und Ärzte, Chiropraktorinnen und Chiropraktoren, Zahnärztinnen und Zahnärzte sowie Tierärztinnen und Tierärzte für die Beschäftigung von Stellvertreterinnen und Stellvertretern sowie von Assistentinnen und Assistenten;
-- b. Apothekerinnen und Apotheker sowie Drogistinnen und Drogisten für die Tätigkeit als Stellvertreterin oder Stellvertreter in einer Apotheke oder Drogerie.
+- a. Ärzte und Ärztinnen, Chiropraktoren und Chiropraktorinnen, Zahnärzte und Zahnärztinnen sowie Tierärzte und Tierärztinnen für die Beschäftigung von Stellvertreterinnen und Stellvertretern sowie von Assistenten und Assistentinnen;
+- b. Apotheker und Apothekerinnen sowie Drogisten und Drogistinnen für die Tätigkeit als Stellvertreter oder Stellvertreterin in einer Apotheke oder Drogerie.
 
-<sup>2</sup> Stellvertreterinnen und Stellvertreter üben die Tätigkeit während einer zeitlich begrenzten Abwesenheit der Bewilligungsinhaberin oder des Bewilligungsinhabers aus. Im Falle des Todes der Bewilligungsinhaberin oder des Bewilligungsinhabers kann deren oder dessen Erben bewilligt werden, die Tätigkeit vorübergehend durch eine Stellvertreterin oder einen Stellvertreter ausüben zu lassen.
+<sup>2</sup> Stellvertreter und Stellvertreterinnen üben die Tätigkeit während einer zeitlich begrenzten Abwesenheit der Bewilligungsinhaberin oder des Bewilligungsinhabers aus. Im Falle des Todes der Bewilligungsinhaberin oder des Bewilligungsinhabers kann deren oder dessen Erben bewilligt werden, die Tätigkeit vorübergehend durch eine Stellvertreterin oder einen Stellvertreter ausüben zu lassen.
 
-<sup>3</sup> Assistentinnen und Assistenten üben die Tätigkeit für eine befristete Zeit zur Vervollständigung ihrer Weiterbildung oder unbefristet aus. Die Tätigkeit erfolgt unter der persönlichen Verantwortung und fachlichen Aufsicht der Bewilligungsinhaberin oder des Bewilligungsinhabers. Diese oder dieser muss von ihrer oder seiner Ausbildung her in der Lage sein, die Aufsicht auszuüben.
+<sup>3</sup> Assistenten und Assistentinnen üben die Tätigkeit für eine befristete Zeit zur Vervollständigung ihrer Weiterbildung oder unbefristet aus. Die Tätigkeit erfolgt unter der persönlichen Verantwortung und fachlichen Aufsicht der Bewilligungsinhaberin oder des Bewilligungsinhabers. Diese oder dieser muss von ihrer oder seiner Ausbildung her in der Lage sein, die Aufsicht auszuüben.
 
 <sup>4</sup> Der Regierungsrat erlässt Ausführungsbestimmungen. Er kann dabei die Zahl der unselbständig tätigen Personen, welche eine selbstständig tätige Person anstellen darf, begrenzen.
 
@@ -146,7 +146,7 @@ beschliesst:[^preamble-2]
 
 ### § 13 Allgemeine Bewilligungsvoraussetzungen <a id="art-13"></a>
 
-<sup>1</sup> Voraussetzung für die Bewilligungserteilung ist, dass die Bewerberin oder der Bewerber
+<sup>1</sup> Voraussetzung für die Bewilligungserteilung ist, dass der Bewerber oder die Bewerberin:
 
 - a. physisch und psychisch Gewähr für eine einwandfreie Berufsausübung bietet;
 - b. vertrauenswürdig ist.
@@ -159,17 +159,17 @@ beschliesst:[^preamble-2]
 
 ### § 14 Bewilligungsverfall <a id="art-14"></a>
 
-<sup>1</sup> Die Bewilligung verfällt, wenn die Bewilligungsinhaberin oder der Bewilligungsinhaber
+<sup>1</sup> Die Bewilligung verfällt, wenn der Bewilligungsinhaber oder die Bewilligungsinhaberin:
 
 - a. eine bewilligte Praxis nicht innert 6 Monaten nach Erteilung der Bewilligung eröffnet oder
 - b. den Beruf während mehr als 6 Monaten nicht oder nicht im bewilligten Umfang ausübt und sofern die Bewilligung nicht durch die Direktion auf Gesuch hin aus wichtigen Gründen sistiert wird.
 
 ### § 15 Entzug oder Einschränkung der Bewilligung <a id="art-15"></a>
 
-<sup>1</sup> Die Bewilligung kann entzogen werden, wenn die Voraussetzungen für ihre Erteilung nicht mehr gegeben sind oder wenn die Bewilligungsinhaberin oder der Bewilligungsinhaber
+<sup>1</sup> Die Bewilligung kann entzogen werden, wenn die Voraussetzungen für ihre Erteilung nicht mehr gegeben sind oder wenn der Bewilligungsinhaber oder die Bewilligungsinhaberin:
 
-- a. schwerwiegend oder wiederholt Berufspflichten verletzt hat,
-- b. die berufliche Stellung missbräuchlich ausgenützt hat,
+- a. schwerwiegend oder wiederholt Berufspflichten verletzt hat;
+- b. die berufliche Stellung missbräuchlich ausgenützt hat;
 - c. Handlungen vorgenommen hat, die mit ihrer oder seiner Vertrauensstellung nicht vereinbar sind.
 
 <sup>2</sup> In weniger schweren Fällen kann die Bewilligung eingeschränkt oder mit Auflagen versehen werden.
@@ -178,7 +178,7 @@ beschliesst:[^preamble-2]
 
 ### § 16 Disziplinarmassnahmen <a id="art-16"></a>
 
-<sup>1</sup> Gegen Inhaberinnen und Inhaber einer Bewilligung nach diesem Gesetz kann die Direktion bei Verletzung der Berufspflichten, der Vorschriften dieses Gesetzes oder von Ausführungsbestimmungen zu diesem Gesetz folgende Disziplinarmassnahmen anordnen:
+<sup>1</sup> Gegen Inhaber und Inhaberinnen einer Bewilligung nach diesem Gesetz kann die Direktion bei Verletzung der Berufspflichten, der Vorschriften dieses Gesetzes oder von Ausführungsbestimmungen zu diesem Gesetz folgende Disziplinarmassnahmen anordnen:
 
 - a. eine Verwarnung;
 - b. einen Verweis;
@@ -223,13 +223,13 @@ beschliesst:[^preamble-2]
 
 ### § 20 Zweigpraxen <a id="art-20"></a>
 
-<sup>1</sup> Die Bewilligungsinhaberin oder der Bewilligungsinhaber kann mit Bewilligung der Direktion eine Zweigpraxis führen. Sämtliche Berufspflichten, insbesondere die persönliche Berufsausübung und die Teilnahme am Notfalldienst, gelten auch für die Zweigpraxis.
+<sup>1</sup> Der Bewilligungsinhaber oder die Bewilligungsinhaberin kann mit Bewilligung der Direktion eine Zweigpraxis führen. Sämtliche Berufspflichten, insbesondere die persönliche Berufsausübung und die Teilnahme am Notfalldienst, gelten auch für die Zweigpraxis.
 
 ### § 21 Öffentlichen Apotheken und Drogerien <a id="art-21"></a>
 
-<sup>1</sup> Apothekerinnen und Apotheker sowie Drogistinnen und Drogisten haben die bewilligte Tätigkeit hauptberuflich und persönlich auszuüben.
+<sup>1</sup> Apotheker und Apothekerinnen sowie Drogisten und Drogistinnen haben die bewilligte Tätigkeit hauptberuflich und persönlich auszuüben.
 
-<sup>2</sup> Apothekerinnen und Apotheker dürfen nur eine Apotheke, Drogistinnen und Drogisten nur eine Drogerie führen. Sie sind verpflichtet, während der Öffnungszeiten und des Notfalldienstes anwesend zu sein, soweit nicht bei zeitlich begrenzter Abwesenheit eine Stellvertreterin oder ein Stellvertreter mit Bewilligung beigezogen wird.
+<sup>2</sup> Apotheker und Apothekerinnen dürfen nur eine Apotheke, Drogisten und Drogistinnen nur eine Drogerie führen. Sie sind verpflichtet, während der Öffnungszeiten und des Notfalldienstes anwesend zu sein, soweit nicht bei zeitlich begrenzter Abwesenheit ein Stellvertreter oder eine Stellvertreterin mit Bewilligung beigezogen wird.
 
 <sup>3</sup> Die Apothekerin, der Apotheker, die Drogistin oder der Drogist muss sich, wenn sie oder er nicht zugleich Eigentümerin oder Eigentümer der Apotheke oder der Drogerie ist, die zur fachgerechten und gesetzeskonformen Führung erforderliche Unabhängigkeit vertraglich zusichern lassen.
 
@@ -711,6 +711,20 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Der Kanton führt periodisch Kurse für die kommunalen Pilzkontrolleurinnen und - Pilzkontrolleure durch.
 
+### § 75a Inkonvenienzentschädigung für Hebammen[^art_75-1] <a id="art-75a"></a>
+
+<sup>1</sup> Der Kanton richtet an selbständig tätige Hebammen eine Inkonvenienzentschädigung für geleistete Bereitschaftsdienste bei Hausgeburten und ambulanten Wochenbettbetreuungen aus.
+
+<sup>2</sup> Als ambulante Wochenbettbetreuung gilt eine Betreuung von Mutter und Kind, die spätestens 96 Stunden nach der Geburt beginnt.
+
+<sup>3</sup> Die Hebammen dürfen für geleistete Bereitschaftsdienste gemäss Abs. 1 und 2 keine weitergehenden Vergütungen abrechnen.
+
+<sup>4</sup> Der Kanton ist nur leistungspflichtig, soweit die Leistung nicht durch die obligatorische Krankenversicherung abgegolten wird.
+
+<sup>5</sup> Der Regierungsrat bestimmt nach Anhörung der Hebammen die Höhe der Inkonvenienzentschädigung.
+
+[^art_75-1]: Nummerierung gemäss Beschluss Nr. 424 der Geschäftsleitung des Landrates vom 26. Januar 2017 geändert von § 79a auf § 75a, siehe S. 3 von GS 2017.015.
+
 ## 7.6 Katastrophen und Notlagen
 
 ### § 76 Planung <a id="art-76"></a>
@@ -778,11 +792,7 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Der Beschwerde gegen solche Verfügungen kommt keine aufschiebende Wirkung zu. Auf Gesuch hin kann die Beschwerdeinstanz bei Vorliegen besonderer Umstände den Vollzug der angefochtenen Verfügung aufschieben, wenn das Interesse des Gesundheitsschutzes nicht entgegensteht.
 
-### § 85 Übergangsbestimmung betreffend Finanzierung von Haus- und Heimgeburten <a id="art-85"></a>
-
-<sup>1</sup> Die Gemeinden beteiligen sich noch während 7 Jahren ab Inkrafttreten dieses Gesetzes gemäss § 42 Absatz 2 des Gesundheitsgesetzes vom 10. Dezember 1973[^art_85-1] an den durch die Krankenkassen oder andere Garanten nicht gedeckten Kosten von Haus- und Heimgeburten.
-
-[^art_85-1]: GS 25.379
+### § 85 … <a id="art-85"></a>
 
 ### § 85a Übergangsbestimmung betreffend psychologische Psychotherapie zur Änderung vom 25. April 2013 des Gesundheitsgesetzes <a id="art-85a"></a>
 
@@ -824,7 +834,7 @@ Fundstelle: GS 36.0808
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2096)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3069)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -856,3 +866,6 @@ Fundstelle: GS 36.0808
 | 16.01.2014 | 01.01.2015 | § 80 Abs. 2 | aufgehoben | GS 2014.045 |
 | 16.01.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.045 |
 | 27.03.2014 | 01.01.2014 | § 85 | totalrevidiert | GS 2014.060 |
+| 01.12.2016 | 01.01.2016 | § 75a | eingefügt | GS 2017.015 |
+| 01.12.2016 | 01.01.2016 | § 85 | aufgehoben | GS 2017.015 |
+| 01.12.2016 | 01.01.2016 | Anhang 1 | Inhalt geändert | GS 2017.015 |
