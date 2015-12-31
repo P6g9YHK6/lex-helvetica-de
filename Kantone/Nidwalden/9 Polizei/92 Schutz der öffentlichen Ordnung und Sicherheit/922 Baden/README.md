@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [922.1](922.1%20Verordnung%20%C3%BCber%20das%20Baden%20in%20%C3%B6ffentlichen%20Gew%C3%A4ssern.md) | Verordnung über das Baden in öffentlichen Gewässern |  | 1976-12-02 | 2007-01-01 |
+| [922.1](922.1%20Verordnung%20%C3%BCber%20das%20Baden%20in%20%C3%B6ffentlichen%20Gew%C3%A4ssern.md) | Verordnung über das Baden in öffentlichen Gewässern |  | 1976-12-02 | 2016-01-01 |
