@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [143.12](143.12%20Dienstordnung%20der%20Volkswirtschafts-%20und%20Gesundheitsdirektion.md) | Dienstordnung der Volkswirtschafts- und Gesundheitsdirektion |  | 2002-01-01 | 2012-01-01 |
 | [143.49](143.49%20Verordnung%20%C3%BCber%20das%20Forum%20Gesundheitsf%C3%B6rderung%20Basel-Landschaft.md) | Verordnung über das Forum Gesundheitsförderung Basel-Landschaft |  | 1990-09-01 | 1990-09-01 |
-| [143.51](143.51%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Volkswirtschafts-%20und%20Gesundheitsdirektion%20im%20Gesundheitsbereich.md) | Verordnung über die Gebühren der Volkswirtschafts- und Gesundheitsdirektion im Gesundheitsbereich |  | 1998-01-01 | 2009-04-01 |
+| [143.51](143.51%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Volkswirtschafts-%20und%20Gesundheitsdirektion%20im%20Gesundheitsbereich.md) | Verordnung über die Gebühren der Volkswirtschafts- und Gesundheitsdirektion im Gesundheitsbereich |  | 1998-01-01 | 2016-01-01 ([BL 2015.088](https://bl.clex.ch/api/de/change_documents/file_dictionaries/230/pdf_file)) |
 | [143.61](143.61%20Verordnung%20%C3%BCber%20die%20Kommission%20Naturgefahren.md) | Verordnung über die Kommission Naturgefahren |  | 2012-01-01 | 2012-01-01 |
 | [143.77](143.77%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Inanspruchnahme%20des%20Fotoatlasses.md) | Verordnung über die Gebühren für die Inanspruchnahme des Fotoatlasses |  | 1992-06-01 | 1992-06-01 |
 | [143.81](143.81%20Verordnung%20%C3%BCber%20Arbeitssicherheit%20und%20Gesundheitsschutz.md) | Verordnung über Arbeitssicherheit und Gesundheitsschutz |  | 2003-01-01 | 2003-01-01 |
