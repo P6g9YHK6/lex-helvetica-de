@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -13,7 +13,6 @@
 | [732.12](732.12%20Verordnung%20%C3%BCber%20den%20Klosterplatz%20in%20St.Gallen%20%28KPV%29.md) | Verordnung über den Klosterplatz in St.Gallen | KPV | 2013-01-01 | 2013-01-01 |
 | [732.15](732.15%20Kantonsratsbeschluss%20%C3%BCber%20den%20Kantonsstrassenplan.md) | Kantonsratsbeschluss über den Kantonsstrassenplan |  | 2002-07-01 | 2014-01-01 ([SG 2015-014](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1507/pdf_file)) |
 | [732.21](732.21%20Regierungsratsbeschluss%20%C3%BCber%20die%20Bezeichnung%20der%20Fuss-%20und%20Wanderwegnetze.md) | Regierungsratsbeschluss über die Bezeichnung der Fuss- und Wanderwegnetze |  | 1988-10-18 | 1988-10-18 |
-| [732.325](732.325%20Vereinbarung%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20St.Gallen%20%C3%BCber%20den%20betrieblichen%20Unterhalt%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Zürich und St.Gallen über den betrieblichen Unterhalt der Autostrasse Umfahrung Rapperswil/Jona und Umfahrung Wagen-Eschenbach-Schmerikon, von der Kantonsgrenze Zürich/St.Gallen bis zum Anschluss Schmerikon samt Anschluss an die Uznabergstrasse |  | 2003-10-01 | 2003-10-01 |
 | [732.326](732.326%20Vereinbarung%20zwischen%20den%20Kantonen%20St.Gallen%20und%20Glarus%20%C3%BCber%20den%20Unterhalt%20der%20Br%C3%BCcke%E2%80%A6.md) | Vereinbarung zwischen den Kantonen St.Gallen und Glarus über den Unterhalt der Brücke über den Linthkanal bei Ziegelbrücke |  | 1991-01-01 | 2012-04-24 |
 | [732.41](732.41%20Grossratsbeschluss%20%C3%BCber%20den%20Bau%20der%20Umfahrungsstrasse%20Wagen-Eschenbach-Schmerikon%20%28T%208-A%208%29.md) | Grossratsbeschluss über den Bau der Umfahrungsstrasse Wagen-Eschenbach-Schmerikon (T 8/A 8) |  | 1991-12-09 | 1991-12-09 |
 | [732.42](732.42%20Grossratsbeschluss%20%C3%BCber%20die%20Verkehrssanierung%20Rheineck%20%281.%20Etappe%29.md) | Grossratsbeschluss über die Verkehrssanierung Rheineck (1. Etappe) |  | 1992-01-09 | 1992-01-09 |
