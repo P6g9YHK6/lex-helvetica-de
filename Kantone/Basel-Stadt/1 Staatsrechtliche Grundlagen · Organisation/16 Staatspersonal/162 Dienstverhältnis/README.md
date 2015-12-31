@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -20,7 +20,6 @@
 | [162.600](162.600%20Verordnung%20betreffend%20Meldung%20von%20Missst%C3%A4nden%20%28Whistleblowing-Verordnung%29.md) | Verordnung betreffend Meldung von Missständen | Whistleblowing-Verordnung | 2013-10-01 | 2015-09-13 ([BS 2015-096](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/111/pdf_file)) |
 | [162.800](162.800%20Verordnung%20betreffend%20die%20Anstellungsbedingungen%20der%20Hilfsassistentinnen%20bzw.%20Hilfsassistenten%20sowie%E2%80%A6.md) | Verordnung betreffend die Anstellungsbedingungen der Hilfsassistentinnen bzw. Hilfsassistenten sowie der Assistentinnen und Assistenten in der Kantonalen Verwaltung Basel-Stadt |  | 2004-01-01 | 2012-01-01 |
 | [162.820](162.820%20Verordnung%20betreffend%20die%20Anstellungsbedingungen%20der%20Assistenz%C3%A4rztinnen%20und%20Assistenz%C3%A4rzte%E2%80%A6.md) | Verordnung betreffend die Anstellungsbedingungen der Assistenzärztinnen und Assistenzärzte und der Oberärztinnen und Oberärzte an staatlichen Spitälern und in Dienststellen der kantonalen Verwaltung |  | 2004-01-01 | 2011-01-01 |
-| [162.840](162.840%20Verordnung%20betreffend%20Praktikumsstellen%20f%C3%BCr%20postgraduierte%20klinische%20Psychologinnen%20und%20Psychologen%E2%80%A6.md) | Verordnung betreffend Praktikumsstellen für postgraduierte klinische Psychologinnen und Psychologen an den Spitälern des Kantons Basel-Stadt |  | 2000-07-01 | 2009-01-01 |
 | [162.880](162.880%20Verordnung%20%C3%BCber%20dienstrechtliche%20Bestimmungen%20zur%20Einf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20die%20verdeckte%E2%80%A6.md) | Verordnung über dienstrechtliche Bestimmungen zur Einführung des Bundesgesetzes über die verdeckte Ermittlung |  | 2005-01-01 | 2005-01-01 |
 | [162.890](162.890%20Personalverordnung%20f%C3%BCr%20die%20Mitarbeiterinnen%20und%20Mitarbeiter%20der%20Strafanstalt%20Bostadel.md) | Personalverordnung für die Mitarbeiterinnen und Mitarbeiter der Strafanstalt Bostadel |  | 2001-01-01 | 2015-10-01 |
-| [162.900](162.900%20Verordnung%20betreffend%20die%20Anstellung%20juristischer%20Volont%C3%A4re%20in%20der%20Verwaltung%E2%80%A6%20%28Volont%C3%A4rsverordnung%29.md) | Verordnung betreffend die Anstellung juristischer Volontäre in der Verwaltung und an den Gerichten des Kantons Basel-Stadt | Volontärsverordnung | 2003-09-21 | 2009-01-01 |
+| [162.900](162.900%20Verordnung%20betreffend%20die%20Anstellung%20juristischer%20Volont%C3%A4re%20in%20der%20Verwaltung%E2%80%A6%20%28Volont%C3%A4rsverordnung%29.md) | Verordnung betreffend die Anstellung juristischer Volontäre in der Verwaltung und an den Gerichten des Kantons Basel-Stadt | Volontärsverordnung | 2003-09-21 | 2016-01-01 |
