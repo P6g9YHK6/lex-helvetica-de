@@ -8,9 +8,9 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [761.1](761.1%20Gesetz%20%C3%BCber%20die%20Sozialhilfe%20%28Sozialhilfegesetz%2C%20SHG%29.md) | Gesetz über die Sozialhilfe | Sozialhilfegesetz, SHG | 1998-01-01 | 2015-01-01 |
-| [761.11](761.11%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Sozialhilfe%20%28Sozialhilfeverordnung%2C%20SHV%29.md) | Vollzugsverordnung zum Gesetz über die Sozialhilfe | Sozialhilfeverordnung, SHV | 1998-01-01 | 2015-01-01 |
-| [761.2](761.2%20Gesetz%20%C3%BCber%20die%20Angebote%20f%C3%BCr%20Personen%20mit%20besonderen%20Betreuungsbed%C3%BCrfnissen%20%28Betreuungsgesetz%2C%20BetrG%29.md) | Gesetz über die Angebote für Personen mit besonderen Betreuungsbedürfnissen | Betreuungsgesetz, BetrG | 2015-01-01 | 2015-01-01 |
+| [761.1](761.1%20Gesetz%20%C3%BCber%20die%20Sozialhilfe%20%28Sozialhilfegesetz%2C%20SHG%29.md) | Gesetz über die Sozialhilfe | Sozialhilfegesetz, SHG | 1998-01-01 | 2016-01-01 |
+| [761.11](761.11%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Sozialhilfe%20%28Sozialhilfeverordnung%2C%20SHV%29.md) | Vollzugsverordnung zum Gesetz über die Sozialhilfe | Sozialhilfeverordnung, SHV | 1998-01-01 | 2016-01-01 |
+| [761.2](761.2%20Gesetz%20%C3%BCber%20die%20Angebote%20f%C3%BCr%20Personen%20mit%20besonderen%20Betreuungsbed%C3%BCrfnissen%20%28Betreuungsgesetz%2C%20BetrG%29.md) | Gesetz über die Angebote für Personen mit besonderen Betreuungsbedürfnissen | Betreuungsgesetz, BetrG | 2015-01-01 | 2016-01-01 |
 | [761.21](761.21%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Angebote%20f%C3%BCr%20Personen%E2%80%A6%20%28Betreuungsverordnung%2C%20BetrV%29.md) | Vollzugsverordnung zum Gesetz über die Angebote für Personen mit besonderen Betreuungsbedürfnissen | Betreuungsverordnung, BetrV | 2015-01-01 | 2015-01-01 |
 | [761.22](761.22%20Regierungsratsbeschluss%20betreffend%20die%20Liste%20der%20anerkannten%20Betreuungsangebote%20f%C3%BCr%20vollj%C3%A4hrige%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Liste der anerkannten Betreuungsangebote für volljährige Betreuungsbedürftige | Liste der anerkannten Betreuungsangebote | 2015-01-01 | 2015-01-01 |
 | [761.3](761.3%20Interkantonale%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%20%28IVSE%29.md) | Interkantonale Vereinbarung für soziale Einrichtungen | IVSE | 2008-01-01 | 2008-01-01 |
