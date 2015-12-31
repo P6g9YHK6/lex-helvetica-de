@@ -2,14 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [943](943%20Handel/) | Handel | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="943%20Handel/943.11%20Interkantonale%20Vereinbarung%20zum%20Abbau%20technischer%20Handelshemmnisse%20%28IVTH%29.md">943.11</a> Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse</details> |
-| [944](944%20Konsumkredite/) | Konsumkredite | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="944%20Konsumkredite/944.11%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Konsumkredit%20%28EV%20KKG%29.md">944.11</a> Einführungsverordnung zum Bundesgesetz über den Konsumkredit</details> |
 
 ## Erlasse
 
