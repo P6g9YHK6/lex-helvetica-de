@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [643.1](643.1%20Veterin%C3%A4rgesetz%20%28VetG%29.md) | Veterinärgesetz | VetG | 2001-01-01 | 2009-07-28 |
+| [643.1](643.1%20Veterin%C3%A4rgesetz%20%28VetG%29.md) | Veterinärgesetz | VetG | 2001-01-01 | 2016-01-01 ([SG 2016-030](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1616/pdf_file)) |
 | [643.101](643.101%20Regierungsbeschluss%20%C3%BCber%20die%20j%C3%A4hrlichen%20Beitr%C3%A4ge%20der%20Nutztierhalter%20in%20die%20Tierseuchenkasse%20%28RRB-TSK%29.md) | Regierungsbeschluss über die jährlichen Beiträge der Nutztierhalter in die Tierseuchenkasse | RRB-TSK | 2003-01-01 | 2014-01-01 ([SG 2014-034](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1453/pdf_file)) |
 | [643.11](643.11%20Fleischhygieneverordnung.md) | Fleischhygieneverordnung |  | 1996-07-01 | 1996-07-01 |
 | [643.12](643.12%20Verordnung%20%C3%BCber%20die%20Tiergesundheit%20%28VTG%29.md) | Verordnung über die Tiergesundheit | VTG | 2001-05-01 | 2011-06-21 |
