@@ -4,7 +4,7 @@ nr: "611"
 title: "Verordnung über den Finanzausgleich"
 short: "FAV"
 link: "https://srl.lu.ch/app/de/texts_of_law/611"
-version_date: "2014-07-01"
+version_date: "2016-01-01"
 type: "Verordnung"
 adopted: "2002-12-03"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FAV)
 
-vom 03.12.2002 (Stand 01.07.2014)
+vom 03.12.2002 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -31,9 +31,9 @@ beschliesst:
 
 ### § 1 Zuständigkeit <a id="art-1"></a>
 
-<sup>1</sup> Das Justiz- und Sicherheitsdepartement ist zuständiges Departement gemäss Gesetz über den Finanzausgleich vom 5. März 2002[^art_1-1] (Gesetz).
+<sup>1</sup> Das Finanzdepartement ist zuständiges Departement gemäss Gesetz über den Finanzausgleich vom 5. März 2002[^art_1-1] (Gesetz).
 
-<sup>2</sup> Die Lustat Statistik Luzern berechnet die Finanzausgleichsleistungen, insbesondere das Ressourcenpotenzial, den Ressourcenausgleich, die Beiträge an den Disparitätenabbau, den Lastenausgleich und den Pro-Kopf-Beitrag an Gemeindefusionen zuhanden des Justiz- und Sicherheitsdepartementes. Sie wendet dabei die in den Anhängen 1 bis 5 publizierten statistischen Formeln an.
+<sup>2</sup> Die Lustat Statistik Luzern berechnet die Finanzausgleichsleistungen, insbesondere das Ressourcenpotenzial, den Ressourcenausgleich, die Beiträge an den Disparitätenabbau, den Lastenausgleich und den Pro-Kopf-Beitrag an Gemeindefusionen, zuhanden des Finanzdepartementes. Sie wendet dabei die in den Anhängen 1 bis 5 publizierten statistischen Formeln an.
 
 [^art_1-1]: SRL Nr. [610](https://srl.lu.ch/data/610/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -53,7 +53,7 @@ beschliesst:
 
 <sup>2</sup> Das Finanzdepartement überprüft die richtige Verbuchung der für die Berechnung des Ressourcenpotenzials benötigten Ertragsquellen. Sind Korrekturen nötig, werden diese nach Rücksprache mit der Gemeinde ausgeführt.
 
-<sup>3</sup> Das Justiz- und Sicherheitsdepartement erlässt die für die Berechnung des Ressourcenpotenzials notwendigen Weisungen.
+<sup>3</sup> Das Finanzdepartement erlässt die für die Berechnung des Ressourcenpotenzials notwendigen Weisungen.
 
 ### § 4 Mindestausstattung <a id="art-4"></a>
 
@@ -155,9 +155,12 @@ beschliesst:
 
 #### § 11 Zuständigkeit <a id="art-11"></a>
 
-<sup>1</sup> Gesuche um besondere Beiträge sind beim Justiz- und Sicherheitsdepartement einzureichen und haben alle notwendigen Informationen und Unterlagen zu enthalten.
+<sup>1</sup> Gesuche um besondere Beiträge haben alle notwendigen Informationen und Unterlagen zu enthalten und sind einzureichen
 
-<sup>2</sup> Das Justiz- und Sicherheitsdepartement prüft unter Mitwirkung des Finanzdepartementes die Gesuche und unterbreitet sie dem Regierungsrat zum Entscheid.
+- a. beim Finanzdepartement für Sonderbeiträge an eine einzelne Gemeinde,
+- b. beim Justiz- und Sicherheitsdepartement für Beiträge an Gemeindefusionen und für Beiträge für die Zusammenarbeit von Gemeinden.
+
+<sup>2</sup> Das zuständige Departement prüft die Gesuche unter Mitwirkung des andern Departementes gemäss Absatz 1 und unterbreitet sie dem Regierungsrat zum Entscheid.
 
 #### § 12 Sonderbeiträge an einzelne Gemeinden <a id="art-12"></a>
 
@@ -239,12 +242,12 @@ G 2002 558
 
 ## Anhänge
 
-- [Anhang 1: Mindestausstattung (§ 4 Abs. 1)](https://srl.lu.ch/api/annex_document_dictionaries/42)
-- [Anhang 2: Topografischer Lastenausgleich (§ 5)](https://srl.lu.ch/api/annex_document_dictionaries/43)
-- [Anhang 3: Bildungslastenausgleich (§ 6)](https://srl.lu.ch/api/annex_document_dictionaries/44)
-- [Anhang 4: Lasten aus der Bevölkerungszusammensetzung (§ 7)](https://srl.lu.ch/api/annex_document_dictionaries/45)
-- [Anhang 5: Infrastrukturlastenausgleich (§ 8)](https://srl.lu.ch/api/annex_document_dictionaries/46)
-- [Anhang 6: Berechnung der Nettovermögenserträge (§ 3 Abs. 1)](https://srl.lu.ch/api/annex_document_dictionaries/47)
+- [Anhang 1: Mindestausstattung (§ 4 Abs. 1)](https://srl.lu.ch/api/annex_document_dictionaries/100)
+- [Anhang 2: Topografischer Lastenausgleich (§ 5)](https://srl.lu.ch/api/annex_document_dictionaries/101)
+- [Anhang 3: Bildungslastenausgleich (§ 6)](https://srl.lu.ch/api/annex_document_dictionaries/102)
+- [Anhang 4: Lasten aus der Bevölkerungszusammensetzung (§ 7)](https://srl.lu.ch/api/annex_document_dictionaries/103)
+- [Anhang 5: Infrastrukturlastenausgleich (§ 8)](https://srl.lu.ch/api/annex_document_dictionaries/104)
+- [Anhang 6: Berechnung der Nettovermögenserträge (§ 3 Abs. 1)](https://srl.lu.ch/api/annex_document_dictionaries/105)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -290,3 +293,10 @@ G 2002 558
 | 23.05.2014 | 01.06.2014 | § 12 | geändert | G 2014 265 |
 | 23.05.2014 | 01.06.2014 | § 13 | geändert | G 2014 265 |
 | 23.05.2014 | 01.06.2014 | § 13a | eingefügt | G 2014 265 |
+| 24.11.2015 | 01.01.2016 | § 1 Abs. 1 | geändert | G 2015 341 |
+| 24.11.2015 | 01.01.2016 | § 1 Abs. 2 | geändert | G 2015 341 |
+| 24.11.2015 | 01.01.2016 | § 3 Abs. 3 | geändert | G 2015 341 |
+| 24.11.2015 | 01.01.2016 | § 11 Abs. 1 | geändert | G 2015 341 |
+| 24.11.2015 | 01.01.2016 | § 11 Abs. 1, a. | eingefügt | G 2015 341 |
+| 24.11.2015 | 01.01.2016 | § 11 Abs. 1, b. | eingefügt | G 2015 341 |
+| 24.11.2015 | 01.01.2016 | § 11 Abs. 2 | geändert | G 2015 341 |
