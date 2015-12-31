@@ -4,7 +4,7 @@ nr: "820d"
 title: "Reglement über die Tarife für die stationäre und ambulante Behandlung von Patientinnen und Patienten im Luzerner Kantonsspital"
 short: "Tarifreglement LUKS"
 link: "https://www.lexfind.ch/fe/de/tol/11679"
-version_date: "2015-01-22"
+version_date: "2016-01-01"
 type: "Reglement"
 in_force_since: "2008-01-01"
 source_format: "pdf"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 820d Reglement über die Tarife für die stationäre und ambulante Behandlung von Patientinnen und Patienten im Luzerner Kantonsspital (Tarifreglement LUKS)
 
-## vom 27. Oktober 2011 (Stand 22. Januar 2015)
+## vom 27. Oktober 2011 (Stand 1. Januar 2016)
 
 Der Spitalrat des Luzerner Kantonsspitals,
 
-gestützt auf die §§ 16 Absatz 2g und 23 Absatz 1 des Spitalgesetzes vom 11. September 2006[^vom_27_oktober_2011_stand_22_januar_2015-1],
+gestützt auf die §§ 16 Absatz 2g und 23 Absatz 1 des Spitalgesetzes vom 11. September 2006[^vom_27_oktober_2011_stand_1_januar_2016-1],
 
 beschliesst:
 
-[^vom_27_oktober_2011_stand_22_januar_2015-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen. * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 2011 303 
+[^vom_27_oktober_2011_stand_1_januar_2016-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen. * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 2011 303 
 
 ### 1 Allgemeine Bestimmungen
 
@@ -232,8 +232,6 @@ Damit sind sämtliche Leistungen abgegolten mit Ausnahme von Materialien und Med
 
 ###### § 18 <a id="art-18"></a>
 
-<sup>3</sup> Muss ein haftpflichtiger Dritter oder dessen Versicherung die Kosten ganz oder teilweise übernehmen, gelten die §§ 14–16.
-
 <sup>4</sup> Wird die grundversicherte Patientin oder der grundversicherte Patient auf der Privatabteilung behandelt, werden die Tarife und Preise für Privatpatientinnen und -patienten in Rechnung gestellt. Ein Klassenwechsel ist vor dem Spitaleintritt zu deklarieren und gilt für die gesamte Aufenthaltsdauer.
 
 #### 2.3 Für UV-, MV- und IV-Patientinnen und -Patienten
@@ -248,33 +246,37 @@ Damit sind sämtliche Leistungen abgegolten mit Ausnahme von Materialien und Med
 
 #### 2.4 Für Bezügerinnen und Bezüger wirtschaftlicher Sozialhilfe
 
-##### § 20 <a id="art-20"></a>
+##### §
 
-8
+20 Anwendbare Taxen
+
+<sup>1</sup> Bei Patientinnen und Patienten, für deren Spitalkosten die Sozialbehörde eines kantonalen Gemeinwesens aufkommt, wird nach den Bestimmungen für grundversicherte Patientinnen und Patienten abgerechnet.
 
 ### 3 Tarife und Preise der Halbprivat- und Privatabteilung
 
-#### §
+#### § 21 <a id="art-21"></a>
 
-21 Tagestaxen als Zuschlagsleistung
+8
 
-<sup>1</sup> Kommt keine Einigung mit den Sozialversicherungspartnern zustande oder tritt eine Krankenkasse dem Vertrag nicht bei oder tritt der Patient selbst als Garant für die Leistungen der Halbprivat- oder Privatabteilung ein, gelten die folgenden Tagespauschalen als Zuschlagsleistung zu den DRG nach § 15 oder zu den Tagespauschalen nach § 14. * 1. Luzern, Sursee und Wolhusen a. Wohnsitz in der Schweiz, Aufenthalt/Hotellerie: Fr. 350.– Halbprivatabteilung, Fr. 500.– Privatabteilung
+- b. * Wohnsitz im Ausland, Aufenthalt/Hotellerie: Fr. 600.– Halbprivatabteilung, Fr. 800.– Privatabteilung
 
-- b. Wohnsitz im Ausland, Aufenthalt/Hotellerie: Fr. 450.– Halbprivatabteilung, Fr. 650.– Privatabteilung
+2\. Luzerner Höhenklinik Montana a. * Wohnsitz in der Schweiz, Tagespauschale: Fr. 500.– Halbprivatabteilung, Fr. 650.– Privatabteilung
 
-2\. Luzerner Höhenklinik Montana a. Wohnsitz in der Schweiz, Tagespauschale: Fr. 350.– Halbprivatabteilung, Fr. 500.– Privatabteilung
-
-- b. Wohnsitz im Ausland, Tagespauschale: Fr. 450.– Halbprivatabteilung, Fr. 600.– Privatabteilung
+- b. * Wohnsitz im Ausland, Tagespauschale: Fr. 600.– Halbprivatabteilung, Fr. 750.– Privatabteilung
 
 <sup>2</sup> Für Begleitpersonen werden die Gebühren von der Verwaltung im Einzelfall festgesetzt.
 
-#### 9
+#### §
 
-##### § 22 <a id="art-22"></a>
+22 Zusätzliche Kosten
+
+<sup>1</sup> Zu den Tagespauschalen gemäss § 21 sind zusätzlich zu bezahlen: * a. in den Spitalbetrieben in Luzern (inklusive Akutspital-Rehabilitation), Sursee und Wolhusen die Kosten der Zusatzentgelte gemäss dem Reglement nach Swiss DRG, mitgegebene Medikamente und Materialien sowie ärztliche Leistungen gemäss § 22 Absatz 2, b. in der Luzerner Höhenklinik Montana allgemein die Kosten für extern erbrachte Leistungen wie Konsilien von klinikfremden Spezialisten, spezielle Untersuchungen, Laborarbeiten oder Behandlungen durch eine andere ärztlich geleitete Institution oder durch frei praktizierende Ärztinnen und Ärzte, sofern sie nicht in direktem Zusammenhang mit dem Einweisungsgrund stehen und nicht in der Klinik selbst durchgeführt werden können und der Behandlung von interkurrenten Krankheiten dienen, Medikamente von durchschnittlich mehr als 50 Franken pro Aufenthaltstag, Hilfsmittel und Medikamente, die bei der Entlassung mitgegeben werden, c. in der Luzerner Höhenklinik Montana im Zusammenhang mit Leistungen der Akutpneumologie und des Schlaflabors die Kosten für medizinische Nebenleistungen, Medikamente, Blut und Blutersatz, Verbandsmaterial, medizinisches Material, ärztliche Leistungen, sowie die Kosten für Patiententransporte, persönliche Bedürfnisse, Leistungen im Zusammenhang mit Sterbefällen, Gutachten, die Mahngebühren und der Verzugszins.
 
 <sup>2</sup> Die Verwaltung des Luzerner Kantonsspitals erstellt eine Honorarrichtlinie für die privatärztlichen Leistungen für halbprivat- und privatversicherte Patientinnen und Patienten (Standorte Luzern, Sursee und Wolhusen). *
 
 <sup>3</sup> Die Verwaltung kann zudem bei Wunscheingriffen für bestimmte Leistungen, die nicht Pflichtleistungen im Sinn des KVG sind, Pauschalen festlegen. Bei der Festlegung sind insbesondere die aufgewendete Zeit und der Schwierigkeitsgrad der Leistung zu berücksichtigen.
+
+#### 9
 
 ##### §
 
@@ -290,25 +292,41 @@ Damit sind sämtliche Leistungen abgegolten mit Ausnahme von Materialien und Med
 
 <sup>1</sup> Die Gebühren für die medizin-technischen Leistungen und für die ärztlichen Leistungen, die im Zusammenhang mit einer ambulanten Behandlung im Rahmen oder ausserhalb der privaten Sprechstunde erbracht wurden, sind nach dem Tarmed, der Eidgenössischen Analysenliste, dem Physiotherapietarif, dem Ergotherapietarif, dem Logopädietarif, dem Tarif der Schweizerischen Zahnärztegesellschaft (SSO), dem Ernährungsberatungstarif, dem Diabetesberatungstarif, dem Stillberatungstarif, dem Tarif für Stoma- Beratung und -Behandlung durch nichtärztliches Personal in Spitälern, dem Tarif für die Behandlung im Zusammenhang mit Geburt, Geburtsvorbereitungen und Wochenbett durch Hebammen in Spitälern ohne Beisein des Arztes oder der Ärztin und dem Tarif für Neuropsychologie zu berechnen.
 
+#### Fr. 1.20
+
+#### Fr. 1.–
+
+#### Fr. 1.10
+
+#### Fr. 1.20
+
+#### Fr. 1.20
+
+#### Fr. 3.80
+
+#### Fr. 1.10
+
+#### Fr. 1.10
+
+#### Fr. 1.10
+
 #### Fr. 1.10
 
 #### Fr.
 
 #### Fr. 1.–
 
-##### § 25 * <a id="art-25"></a>
+##### §
 
-10
+25 * Taxpunktwerte
 
-k. Tarif für nichtärztliche Stoma-Leistungen l. Tarif für Leistungen von Hebammen ohne Beisein des Arztes oder der Ärztin 1.20 m. * Tarif für die Leistungen der Neuropsychologie
+<sup>1</sup> Sind die Kosten für eine Leistung nach Taxpunkten zu berechnen, gelten folgende Taxpunktwerte: a. Tarmed b. Eidgenössische Analysenliste c. Physiotherapietarif d. Ergotherapietarif e. Logopädietarif f. SSO-Tarif g. Ernährungsberatung h. Diabetesberatungstarif i. Stillberatungstarif k. Tarif für nichtärztliche Stoma-Leistungen l. Tarif für Leistungen von Hebammen ohne Beisein des Arztes oder der Ärztin 1.20 m. * Tarif für die Leistungen der Neuropsychologie
 
 <sup>2</sup> Vorbehalten bleiben besondere Vereinbarungen mit Dritten. Der Direktor oder die Direktorin kann insbesondere für Privatpatientinnen und Privatpatienten anstelle der Einzelberechnung Fallpreispauschalen vereinbaren.
 
-##### §
+##### § 26 <a id="art-26"></a>
 
-26 Festlegung der Kosten im Einzelfall
-
-<sup>1</sup> Ist eine Leistung nicht im anwendbaren Tarif enthalten und lässt der Tarif eine Lückenfüllung zu, legt die Verwaltung die Kosten nach Rücksprache mit der behandelnden Ärztin oder dem behandelnden Arzt im Einzelfall fest. Die Verwaltung kann Pauschalen festlegen.
+10
 
 <sup>2</sup> Bei der Festlegung der Kosten sind insbesondere die aufgewendete Zeit und der Schwierigkeitsgrad der Leistung zu berücksichtigen.
 
@@ -340,6 +358,10 @@ k. Tarif für nichtärztliche Stoma-Leistungen l. Tarif für Leistungen von Heba
 | § 15 Abs. 1, f. | 19.12.2013 | 01.01.2014 | eingefügt | G 2014 12 |
 | § 15 Abs. 3 | 13.12.2012 | 01.01.2013 | aufgehoben | G 2012 395 |
 | § 21 Abs. 1 | 13.12.2012 | 01.01.2013 | geändert | G 2012 395 |
+| § 21 Abs. 1, 1., a. | 22.10.2015 | 01.01.2016 | geändert | G 2016-42 |
+| § 21 Abs. 1, 1., b. | 22.10.2015 | 01.01.2016 | geändert | G 2016-42 |
+| § 21 Abs. 1, 2., a. | 22.10.2015 | 01.01.2016 | geändert | G 2016-42 |
+| § 21 Abs. 1, 2., b. | 22.10.2015 | 01.01.2016 | geändert | G 2016-42 |
 | § 22 Abs. 1 | 13.12.2012 | 01.01.2013 | geändert | G 2012 395 |
 | § 22 Abs. 2 | 13.12.2012 | 01.01.2013 | geändert | G 2012 395 |
 
@@ -373,3 +395,7 @@ k. Tarif für nichtärztliche Stoma-Leistungen l. Tarif für Leistungen von Heba
 | 19.12.2013 | 01.01.2014 | § 25 | geändert | G 2014 12 |
 | 19.12.2013 | 01.01.2014 | § 26a | eingefügt | G 2014 12 |
 | 22.01.2015 | 22.01.2015 | § 25 Abs. 1, m. | geändert | G 2015 76 |
+| 22.10.2015 | 01.01.2016 | § 21 Abs. 1, 1., a. | geändert | G 2016-42 |
+| 22.10.2015 | 01.01.2016 | § 21 Abs. 1, 1., b. | geändert | G 2016-42 |
+| 22.10.2015 | 01.01.2016 | § 21 Abs. 1, 2., a. | geändert | G 2016-42 |
+| 22.10.2015 | 01.01.2016 | § 21 Abs. 1, 2., b. | geändert | G 2016-42 |

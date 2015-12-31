@@ -3,7 +3,7 @@ canton: "LU"
 nr: "822d"
 title: "Tarifreglement für die Luzerner Psychiatrie"
 link: "https://www.lexfind.ch/fe/de/tol/11690"
-version_date: "2014-01-01"
+version_date: "2016-01-01"
 type: "Reglement"
 in_force_since: "2008-02-01"
 source_format: "pdf"
@@ -11,15 +11,15 @@ source_format: "pdf"
 
 # Nr. 822d Tarifreglement für die Luzerner Psychiatrie
 
-## vom 18. Januar 2008 (Stand 1. Januar 2014)
+## vom 18. Januar 2008 (Stand 1. Januar 2016)
 
 Der Spitalrat der Luzerner Psychiatrie,
 
-gestützt auf die §§ 16 Absatz 2g und 23 Absatz 1 des Spitalgesetzes vom 11. September 2006[^vom_18_januar_2008_stand_1_januar_2014-1], *
+gestützt auf die §§ 16 Absatz 2g und 23 Absatz 1 des Spitalgesetzes vom 11. September 2006[^vom_18_januar_2008_stand_1_januar_2016-1], *
 
 beschliesst:
 
-[^vom_18_januar_2008_stand_1_januar_2014-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen. * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 2008 64 
+[^vom_18_januar_2008_stand_1_januar_2016-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen. * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 2008 64 
 
 ### 1 Allgemeine Bestimmungen
 
@@ -363,6 +363,9 @@ b. die Kosten für spezielle Untersuchungen, Laborarbeiten, Behandlungen durch e
 
 #### § 24 <sup>15.12.2011</sup> <sup>01.01.2012</sup> <sup>geändert</sup> <sup>G 2011 408</sup> <a id="art-24"></a>
 
+| § 24 Abs. 1, a. | 17.12.2015 | 01.01.2016 | geändert | G 2015 376 |
+|---|---|---|---|---|
+
 #### § 26 <sup>15.12.2011</sup> <sup>01.01.2012</sup> <sup>geändert</sup> <sup>G 2011 408 | G 2012 12</sup> <a id="art-26"></a>
 
 | § 26 Abs. 1 | 13.12.2012 | 01.01.2013 | geändert | G 2012 404 |
@@ -390,3 +393,4 @@ b. die Kosten für spezielle Untersuchungen, Laborarbeiten, Behandlungen durch e
 | 13.12.2012 | 01.01.2013 | § 27 | geändert | G 2012 404 |
 | 13.12.2012 | 01.01.2013 | § 27a | eingefügt | G 2012 404 |
 | 21.11.2013 | 01.01.2014 | § 14 Abs. 1, a. | geändert | G 2014 595 |
+| 17.12.2015 | 01.01.2016 | § 24 Abs. 1, a. | geändert | G 2015 376 |
