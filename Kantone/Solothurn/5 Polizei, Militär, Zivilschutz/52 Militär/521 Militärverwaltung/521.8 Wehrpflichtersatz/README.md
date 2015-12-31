@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [521.81](521.81%20Verordnung%20%C3%BCber%20die%20Wehrpflichtersatzabgabe.md) | Verordnung über die Wehrpflichtersatzabgabe |  | 2004-04-01 | 2010-01-01 |
+| [521.81](521.81%20Verordnung%20%C3%BCber%20die%20Wehrpflichtersatzabgabe.md) | Verordnung über die Wehrpflichtersatzabgabe |  | 2004-04-01 | 2016-01-01 |
