@@ -4,7 +4,7 @@ nr: "II A/6/7"
 title: "Verordnung über die Arbeitszeit der Kantonsangestellten"
 short: "Arbeitszeitverordnung, AZV"
 link: "https://www.lexfind.ch/fe/de/tol/6853"
-version_date: "2014-09-01"
+version_date: "2016-01-01"
 type: "Verordnung"
 in_force_since: "1999-01-01"
 source_format: "pdf"
@@ -14,15 +14,17 @@ source_format: "pdf"
 
 ## Verordnung über die Arbeitszeit der Kantonsangestellten *
 
-Vom 28. September 2004 (Stand 1. September 2014)
+## (Arbeitszeitverordnung, AZV)
+
+Vom 28. September 2004 (Stand 1. Januar 2016)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 29 des Gesetzes über das Personalwesen[^verordnung_über_die_arbeitszeit_der-1],
+gestützt auf Artikel 29 des Gesetzes über das Personalwesen[^arbeitszeitverordnung_azv-1],
 
 verordnet:
 
-[^verordnung_über_die_arbeitszeit_der-1]: GS II A/6/1 SBE IX/3 160
+[^arbeitszeitverordnung_azv-1]: GS II A/6/1 SBE IX/3 160
 
 ### 1. Allgemeine Bestimmungen
 
@@ -46,11 +48,17 @@ verordnet:
 
 <sup>1</sup> Die Blockzeit, während der Angestellte in der Regel an ihrem Arbeitsplatz anwesend sein müssen, ist wie folgt festgelegt: a. von 08.00 bis 11.15 Uhr; b. von 14.00 bis 16.30 Uhr.
 
-#### Art. 5 Sollzeit <a id="art-5"></a>
+#### Art. 4a * <a id="art-4a"></a>
 
-<sup>1</sup> Die Sollzeit ist die auf einen Monat bzw. ein Jahr aufgerechnete Summe der täglichen Normalarbeitszeit; sie wird jeweils im Voraus errechnet und bekanntgegeben.
+Schalteröffnungszeiten
+
+<sup>1</sup> Die Schalter sind von Montag bis Freitag zwischen 08.00 Uhr und 12.00 Uhr und zwischen 13.30 Uhr und 17.00 Uhr besetzt, am Donnerstag bis 17.30 Uhr; vor Feiertagen und öffentlichen Ruhetagen endet die Öffnungszeit um 16.30 Uhr.
 
 ## II A/6/7
+
+### Art. 5 Sollzeit <a id="art-5"></a>
+
+<sup>1</sup> Die Sollzeit ist die auf einen Monat bzw. ein Jahr aufgerechnete Summe der täglichen Normalarbeitszeit; sie wird jeweils im Voraus errechnet und bekanntgegeben.
 
 ### Art. 6 Istzeit <a id="art-6"></a>
 
@@ -66,15 +74,19 @@ verordnet:
 
 <sup>2</sup> Arbeitspausen werden als Arbeitszeit gerechnet; sie dürfen höchstens 30 Minuten pro Tag betragen.
 
+<sup>3</sup> Rauchpausen ausserhalb der Arbeitspausen gelten nicht als Arbeitszeit. *
+
 ### Art. 9 Bezahlte Abwesenheiten <a id="art-9"></a>
 
 <sup>1</sup> Bei bezahlten Abwesenheiten (Militär- und Zivilschutzdienstleistungen, Krankheit, Unfall, Aus- und Weiterbildung im Interesse des Arbeitgebers, Teilnahme an Tagungen, Ferien und Urlaube usw.) wird die tägliche Normalarbeitszeit angerechnet.
 
 <sup>2</sup> Dauert die tatsächlich geleistete Arbeitszeit länger, kann diese mit Zustimmung des Vorgesetzten angerechnet werden.
 
-### Art. 10 Unbezahlte Abwesenheiten <a id="art-10"></a>
+### Art. 9a * <a id="art-9a"></a>
 
-<sup>1</sup> Abwesenheiten für private Zwecke (gelegentlichen Arzt- und Zahnarztbesuch usw.) gelten nicht als Arbeitszeit und haben nach Möglichkeit ausserhalb der Blockzeit zu erfolgen.
+Teilnahme an Personalanlässen
+
+## II A/6/7
 
 ### 2. Gleitende Arbeitszeit
 
@@ -84,15 +96,13 @@ verordnet:
 
 <sup>2</sup> Die Gleitzeit ist wie folgt festgelegt: a. von 06.30 bis 08.00 Uhr; b. von 11.15 bis 14.00 Uhr; von 16.30 bis 18.30 Uhr. c.
 
-## II A/6/7
-
-### Art. 12 Gleitzeitsaldo <a id="art-12"></a>
+#### Art. 12 Gleitzeitsaldo <a id="art-12"></a>
 
 <sup>1</sup> Der Gleitzeitsaldo ist die positive oder negative Differenz zwischen der Sollzeit und der effektiv geleisteten Arbeitszeit (Istzeit).
 
 <sup>2</sup> Der positive Gleitzeitsaldo kann – sofern es die betriebliche Situation gestattet – im Einvernehmen mit dem Vorgesetzten bis zu dreimal pro Monat in Form eines ganzen oder sechsmal in Form eines halben Ausgleichstages abgebaut werden.
 
-### Art. 13 Saldoübertrag <a id="art-13"></a>
+#### Art. 13 Saldoübertrag <a id="art-13"></a>
 
 <sup>1</sup> Ein positiver Saldo darf höchstens im Ausmass von 40 Stunden auf die neue Abrechnungsperiode (Folgemonat) übertragen werden. Zeitguthaben, die den Saldo von 40 Arbeitsstunden übersteigen, verfallen.
 
@@ -104,19 +114,15 @@ verordnet:
 
 <sup>1</sup> Sofern es die betriebliche Situation erlaubt, können mit Zustimmung des Departements die Normalarbeitszeit, die Lohnzahlung sowie die zusätzlichen Ausgleichs- bzw. Ferientage im Rahmen dieser Verordnung gemäss den nachstehenden Varianten vereinbart werden: *
 
+## II A/6/7
+
 | Variante | Wochenstun- | Tagesstunden | Lohn in Prozent Ausgleichstage |
 |---|---|---|---|
 
 den
 
-| 1 | 42 | 8:24 | 100,0 | 0 |
-|---|---|---|---|---|
-| 2 | 42 | 8:24 | 98,0 | 5 |
-| 3 | 42 | 8:24 | 96,0 | 10 |
-| 4 | 42 | 8:24 | 94,0 | 15 |
-| 5 | 42 | 8:24 | 92,0 | 20 |
-| 6 | 40 | 8:00 | 95,2 | 0 |
 | 7 | 40 | 8:00 | 93,2 | 5 |
+|---|---|---|---|---|
 | 8 | 40 | 8:00 | 91,2 | 10 |
 
 Fünf Ausgleichstage = 2,0 Prozent Lohnreduktion; eine Wochenarbeitsstunde = 2,4 Prozent Lohnreduktion
@@ -129,13 +135,11 @@ Fünf Ausgleichstage = 2,0 Prozent Lohnreduktion; eine Wochenarbeitsstunde = 2,4
 
 <sup>1</sup> Die Jahresarbeitszeit entspricht der jährlichen Sollzeit und kann mit Zustimmung des Departements vereinbart werden.
 
-## II A/6/7
-
 <sup>2</sup> Die Verteilung der jährlichen Arbeitszeit ist im Voraus einvernehmlich festzulegen.
 
 <sup>3</sup> Die vereinbarte Jahresarbeitszeit ist während eines Kalenderjahres zu erbringen. Das Departement kann bei Bedarf ein anderes geeignetes Datum für den Saldoübertrag bestimmen.
 
-### Art. 16 Saldoübertrag <a id="art-16"></a>
+#### Art. 16 Saldoübertrag <a id="art-16"></a>
 
 <sup>1</sup> Ein positiver Saldo darf höchstens im Ausmass von 40 Stunden auf die neue Abrechnungsperiode (Folgejahr) übertragen werden. Zeitguthaben, die den Saldo von 40 Arbeitsstunden übersteigen, verfallen.
 
@@ -155,17 +159,17 @@ Fünf Ausgleichstage = 2,0 Prozent Lohnreduktion; eine Wochenarbeitsstunde = 2,4
 
 <sup>1</sup> Die monatliche Auswertung der Zeiterfassungsjournale erfolgt durch die für die Zeiterfassung zuständige Person nach Ablauf der Erfassungsperiode.
 
+## II A/6/7
+
 <sup>2</sup> Ausgewertete und durch den Angestellten unterzeichnete Zeiterfassungsjournale sind vom Vorgesetzten zu visieren.
 
 <sup>3</sup> Die Zeiterfassungsjournale werden während fünf Jahren aufbewahrt.
 
 <sup>4</sup> Der Personaldienst ist befugt, stichprobenweise Kontrollen der Zeitjournale durchzuführen; er kann zusätzliche sachdienliche Unterlagen und Informationen verlangen, soweit diese für die Kontrolle geeignet und notwendig sind.
 
-#### Art. 19 Sanktionen <a id="art-19"></a>
+### Art. 19 Sanktionen <a id="art-19"></a>
 
 <sup>1</sup> Die Nichteinhaltung der Bestimmungen dieser Verordnung kann mit dem Entzug des Rechts auf eines der flexiblen Arbeitszeitmodelle geahndet werden, wobei die Zeiterfassung in jedem Fall weiterhin gemäss Artikel 17 zu erfolgen hat. *
-
-## II A/6/7
 
 <sup>2</sup> Betrügerische Manipulation bei der Zeiterfassung oder vorsätzliche Fälschung der Zeiterfassungsjournale kann zudem zur fristlosen Entlassung führen.
 
@@ -190,6 +194,11 @@ Fünf Ausgleichstage = 2,0 Prozent Lohnreduktion; eine Wochenarbeitsstunde = 2,4
 | 22.04.2014 | 01.09.2014 | Art. 19 Abs. 1 | geändert | SBE 2014 23 |
 | 22.04.2014 | 01.09.2014 | Art. 20 Abs. 1 | geändert | SBE 2014 23 |
 | 22.04.2014 | 01.09.2014 | Art. 21 Abs. 1 | geändert | SBE 2014 23 |
+| 24.03.2015 | 01.01.2016 | Erlasstitel | geändert | SBE 2015 45 |
+| 24.03.2015 | 01.01.2016 | Art. 4a | eingefügt | SBE 2015 45 |
+| 24.03.2015 | 01.01.2016 | Art. 8 Abs. 3 | eingefügt | SBE 2015 45 |
+| 24.03.2015 | 01.01.2016 | Art. 9a | eingefügt | SBE 2015 45 |
+| 24.03.2015 | 01.01.2016 | Art. 10 Abs. 1 | geändert | SBE 2015 45 |
 
 ## II A/6/7
 
@@ -198,9 +207,24 @@ Fünf Ausgleichstage = 2,0 Prozent Lohnreduktion; eine Wochenarbeitsstunde = 2,4
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
+| Erlasstitel | 24.03.2015 | 01.01.2016 | geändert | SBE 2015 45 |
 | Art. 1 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
 | Art. 2 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
+
+### Art. 4a <sup>24.03.2015</sup> <sup>01.01.2016</sup> <sup>eingefügt</sup> <sup>SBE 2015 45</sup> <a id="art-4a-2"></a>
+
+| Art. 8 Abs. 3 | 24.03.2015 | 01.01.2016 | eingefügt | SBE 2015 45 |
+|---|---|---|---|---|
+
+### Art. 9a <sup>24.03.2015</sup> <sup>01.01.2016</sup> <sup>eingefügt</sup> <sup>SBE 2015 45</sup> <a id="art-9a-2"></a>
+
+| Art. 10 Abs. 1 | 24.03.2015 | 01.01.2016 | geändert | SBE 2015 45 |
+|---|---|---|---|---|
 | Art. 14 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
 | Art. 19 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
 | Art. 20 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
 | Art. 21 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 23 |
+
+<sup>1</sup> Abwesenheiten für private Zwecke (gelegentliche Arzt- und Zahnarztbesuche, ärztlich verordnete Therapien, Apéros usw.) gelten nicht als Arbeitszeit und haben nach Möglichkeit ausserhalb der Blockzeit zu erfolgen. *
+
+<sup>2</sup> Die Teilnahme an Personalanlässen von kürzerer Dauer gilt innerhalb der Gleitzeit als Arbeitszeit und ausserhalb der Gleitzeit als Freizeit. Art. 10 Unbezahlte Abwesenheiten

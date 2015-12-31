@@ -4,7 +4,7 @@ nr: "IX D/633/6"
 title: "Verordnung über die obligatorische Moderhinke-Sanierung (Klauenfäule) der Schafbestände im Kanton Glarus"
 short: "Moderhinkeverordnung, ModV"
 link: "https://www.lexfind.ch/fe/de/tol/7627"
-version_date: "2013-07-01"
+version_date: "2016-01-01"
 type: "Verordnung"
 in_force_since: "2013-07-01"
 source_format: "pdf"
@@ -12,17 +12,19 @@ source_format: "pdf"
 
 # IX D/633/6
 
-## Verordnung über die obligatorische Moderhinke- Sanierung (Klauenfäule) der Schafbestände im Kanton Glarus
+## Verordnung über die obligatorische Moderhinke- Sanierung (Klauenfäule) der Schafbestände im Kanton Glarus *
 
-Vom 18. Juni 2013 (Stand 1. Juli 2013)
+## (Moderhinkeverordnung, ModV)
+
+Vom 18. Juni 2013 (Stand 1. Januar 2016)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 22 Absätze 2 und 3 des Kantonalen Tierschutz- und Tierseuchengesetzes vom 6. Mai 2012,[^verordnung_über_die_obligatorische_moder-1]
+gestützt auf Artikel 22 Absätze 2 und 3 des Kantonalen Tierschutz- und Tierseuchengesetzes vom 6. Mai 2012,[^moderhinkeverordnung_modv-1]
 
 verordnet:
 
-[^verordnung_über_die_obligatorische_moder-1]: GS IV G/3/2 SBE 2013 29
+[^moderhinkeverordnung_modv-1]: GS IV G/3/2 SBE 2013 29
 
 ### Art. 1 Zweck <a id="art-1"></a>
 
@@ -38,11 +40,9 @@ verordnet:
 
 ### Art. 4 Auftrag an BGK <a id="art-4"></a>
 
-<sup>1</sup> Dem BGK wird der Auftrag erteilt, die Moderhinke-Sanierung auch in all jenen Beständen im Kanton durchzuführen, deren Halter oder Halterinnen nicht Mitglied des BGK sind.
-
 ### Art. 5 Kontrollorgane <a id="art-5"></a>
 
-<sup>1</sup> Jedem Schafhalter oder jeder Schafhalterin, dessen oder deren Bestand nicht bereits als moderhinkefrei anerkannt ist, wird ein Klauenkontrolleur oder eine Klauenkontrolleurin des BGK zugeteilt. Dieser oder diese begleitet und überwacht die Sanierung.
+<sup>1</sup> Jedem Schafhalter oder jeder Schafhalterin wird ein Kontrolltierarzt oder eine Kontrolltierärztin zugeteilt. Dieser oder diese begleitet und überwacht die Sanierung zusammen mit den Kontrolleuren des BGK. *
 
 <sup>2</sup> Die abschliessenden Klauenkontrollen im ersten und zweiten Sanierungsjahr erfolgen durch einen Tierarzt oder eine Tierärztin mit Anerkennung durch den BGK.
 
@@ -56,13 +56,19 @@ verordnet:
 
 <sup>2</sup> Die erste Sanierungsphase muss bis zum 30. April 2014 abgeschlossen sein.
 
+<sup>3</sup> Ab dem dritten Sanierungsjahr erfolgen risikobasierte Untersuchungen der Schafbestände durch die Kontrollorgane. *
+
 ### Art. 7 Finanzierung <a id="art-7"></a>
 
 <sup>1</sup> Die Kosten der Schafhalter für die Sanierung richten sich für Mitglieder des BGK nach dessen Vorschriften.
 
-<sup>2</sup> Schafhalter, die nicht Mitglied des BGK sind, entrichten dem BGK folgende Beiträge: a. Sockelbeitrag (1. Sanierungsjahr): 50.00 Franken; b. Sockelbeitrag (2. Sanierungsjahr): 40.00 Franken; c. Sockelbeitrag (ab 3. Sanierungsjahr): 10.00 Franken; d. Administrationspauschale (jährlich): 53.60 Franken; e. Besuchstaxe Klauenkontrolleur oder Klauenkontrolleurin BGK: 25.00 Franken; f. Besuchstaxe Tierarzt oder Tierärztin BGK: 33.00 Franken. g. Die Entschädigung des effektiven Aufwandes der Kontrollorgane gemäss Artikel 5 richtet sich nach den Vorschriften des BGK.
+<sup>2</sup> Schafhalter, die nicht Mitglied des BGK sind, übernehmen die Kosten des Kontrolltierarztes bzw. der Kontrolltierärztin. *
 
 <sup>3</sup> Die Materialkosten gehen in jedem Fall zulasten der Schafhalter.
+
+<sup>4</sup> Der Kanton übernimmt die Laborkosten, die im ordentlichen Sanierungsprozess anfallen. *
+
+<sup>5</sup> Bei Reinfektionen gehen alle Untersuchungs- und Behandlungskosten zulasten der Schafhalter. *
 
 ### Art. 8 Berichterstattung <a id="art-8"></a>
 
@@ -70,4 +76,46 @@ verordnet:
 
 ### Art. 9 Inkrafttreten <a id="art-9"></a>
 
-<sup>1</sup> Diese Verordnung tritt am 1. Juli 2013 in Kraft.
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 2013 in Kraft.
+
+## IX D/633/6
+
+Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 26.01.2016 | 01.01.2016 | Erlasstitel | geändert | SBE 2016 03 |
+| 26.01.2016 | 01.01.2016 | Art. 4 Abs. 1 | aufgehoben | SBE 2016 03 |
+| 26.01.2016 | 01.01.2016 | Art. 5 Abs. 1 | geändert | SBE 2016 03 |
+| 26.01.2016 | 01.01.2016 | Art. 6 Abs. 3 | eingefügt | SBE 2016 03 |
+| 26.01.2016 | 01.01.2016 | Art. 7 Abs. 2 | geändert | SBE 2016 03 |
+| 26.01.2016 | 01.01.2016 | Art. 7 Abs. 2, a. | aufgehoben | SBE 2016 03 |
+| 26.01.2016 | 01.01.2016 | Art. 7 Abs. 2, b. | aufgehoben | SBE 2016 03 |
+| 26.01.2016 | 01.01.2016 | Art. 7 Abs. 2, c. | aufgehoben | SBE 2016 03 |
+| 26.01.2016 | 01.01.2016 | Art. 7 Abs. 2, d. | aufgehoben | SBE 2016 03 |
+| 26.01.2016 | 01.01.2016 | Art. 7 Abs. 2, e. | aufgehoben | SBE 2016 03 |
+| 26.01.2016 | 01.01.2016 | Art. 7 Abs. 2, f. | aufgehoben | SBE 2016 03 |
+| 26.01.2016 | 01.01.2016 | Art. 7 Abs. 2, g. | aufgehoben | SBE 2016 03 |
+| 26.01.2016 | 01.01.2016 | Art. 7 Abs. 4 | eingefügt | SBE 2016 03 |
+| 26.01.2016 | 01.01.2016 | Art. 7 Abs. 5 | eingefügt | SBE 2016 03 |
+
+## IX D/633/6
+
+Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlasstitel | 26.01.2016 | 01.01.2016 | geändert | SBE 2016 03 |
+| Art. 4 Abs. 1 | 26.01.2016 | 01.01.2016 | aufgehoben | SBE 2016 03 |
+| Art. 5 Abs. 1 | 26.01.2016 | 01.01.2016 | geändert | SBE 2016 03 |
+| Art. 6 Abs. 3 | 26.01.2016 | 01.01.2016 | eingefügt | SBE 2016 03 |
+| Art. 7 Abs. 2 | 26.01.2016 | 01.01.2016 | geändert | SBE 2016 03 |
+| Art. 7 Abs. 2, a. | 26.01.2016 | 01.01.2016 | aufgehoben | SBE 2016 03 |
+| Art. 7 Abs. 2, b. | 26.01.2016 | 01.01.2016 | aufgehoben | SBE 2016 03 |
+| Art. 7 Abs. 2, c. | 26.01.2016 | 01.01.2016 | aufgehoben | SBE 2016 03 |
+| Art. 7 Abs. 2, d. | 26.01.2016 | 01.01.2016 | aufgehoben | SBE 2016 03 |
+| Art. 7 Abs. 2, e. | 26.01.2016 | 01.01.2016 | aufgehoben | SBE 2016 03 |
+| Art. 7 Abs. 2, f. | 26.01.2016 | 01.01.2016 | aufgehoben | SBE 2016 03 |
+| Art. 7 Abs. 2, g. | 26.01.2016 | 01.01.2016 | aufgehoben | SBE 2016 03 |
+| Art. 7 Abs. 4 | 26.01.2016 | 01.01.2016 | eingefügt | SBE 2016 03 |
+| Art. 7 Abs. 5 | 26.01.2016 | 01.01.2016 | eingefügt | SBE 2016 03 |
