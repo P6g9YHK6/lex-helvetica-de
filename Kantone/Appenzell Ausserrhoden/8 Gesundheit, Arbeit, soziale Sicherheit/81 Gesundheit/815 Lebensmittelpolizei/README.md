@@ -10,4 +10,4 @@
 |---|---|---|---|---|
 | [815.11](815.11%20Verordnung%20%C3%BCber%20die%20Lebensmittelkontrolle%20%28LKV%29.md) | Verordnung über die Lebensmittelkontrolle | LKV | 1996-09-09 | 2016-01-01 |
 | [815.111.1](815.111.1%20Geb%C3%BChrentarif%20f%C3%BCr%20die%20Lebensmittelkontrolle.md) | Gebührentarif für die Lebensmittelkontrolle |  | 1996-12-10 | 2016-01-01 |
-| [815.13](815.13%20Verordnung%20%C3%BCber%20die%20Fleischkontrolle%20%28FKV%29.md) | Verordnung über die Fleischkontrolle | FKV | 1996-11-18 | 1996-11-18 |
+| [815.13](815.13%20Verordnung%20%C3%BCber%20die%20Fleischkontrolle%20%28FKV%29.md) | Verordnung über die Fleischkontrolle | FKV | 1996-11-18 | 2016-01-01 |
