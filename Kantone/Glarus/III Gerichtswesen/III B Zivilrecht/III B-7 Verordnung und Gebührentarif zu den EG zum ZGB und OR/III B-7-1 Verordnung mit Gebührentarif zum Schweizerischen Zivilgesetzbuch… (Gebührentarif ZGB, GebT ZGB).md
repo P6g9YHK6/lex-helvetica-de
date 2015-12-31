@@ -4,7 +4,7 @@ nr: "III B/7/1"
 title: "Verordnung mit Gebührentarif zum Schweizerischen Zivilgesetzbuch und zum Schweizerischen Obligationenrecht"
 short: "Gebührentarif ZGB, GebT ZGB"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.7.1"
-version_date: "2013-03-01"
+version_date: "2016-01-01"
 type: "Dekret"
 adopted: "2022-02-09"
 in_force_since: "2006-05-07"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verordnung mit Gebührentarif zum Schweizerischen Zivilgesetzbuch und zum Schweizerischen Obligationenrecht
 
-Vom 16.02.1949 (Stand 01.03.2013)
+Vom 16.02.1949 (Stand 01.01.2016)
 
 (Erlassen vom Landrat am 16. Februar 1949)
 
@@ -267,7 +267,7 @@ Vom 16.02.1949 (Stand 01.03.2013)
 - 5 Eintragung einer Änderung im Grundeigentum, die nach ehelichem Güterrecht eintritt (Art. 665 Abs. 3 ZGB): 3 Promille des anteiligen Steuerwertes, mindestens aber 100 Franken
 - 6 Erwerb von Grundeigentum infolge Sacheinlage/Sachübernahme: 5 Promille des Buchwertes; mindestens aber 100 Franken
 - 7 Erwerb von Grundeigentum infolge Ein- und Austritt von Mitgliedern einer Gemeinschaft zur gesamten Hand: Gebühr gemäss Nr. 1 bezogen auf die anwachsende Anteilsberechtigung, mindestens aber 100 Franken
-- 8 Grenzänderungen, Teilung oder Vereinigung von Grundstücken (bei Eigentumsübertragungen gilt Nr. 1) 1000 Franken
+- 8 Grenzänderungen, Teilung oder Vereinigung von Grundstücken (bei Eigentumsübertragungen gilt Nr. 1) 100 Franken
 - 9 Begründung, Änderung oder Aufhebung von gewöhnlichem und subjektiv-dinglichem Miteigentum durch den Eigentümer je Stammgrundstück 100 Franken
 - 10 Begründung, Änderung oder Aufhebung von Stockwerkeigentum, je Gemeinschaft 100 Franken
 - 11 Aufnahme neuer Grundstücke (auch bei Teilung oder Vereinigung von Grundstücken sowie bei Stockwerkeigentum und Miteigentum), je Grundbuchblatt 50 Fanken
@@ -352,8 +352,8 @@ Vom 16.02.1949 (Stand 01.03.2013)
 <sup>1</sup> Die Staatskanzlei und andere kantonale Verwaltungsstellen erheben von Privaten, Gemeinden oder Korporationen zuhanden der Staatskasse folgende Gebühren:
 
 - 1. für die Ausstellung einer Apostille für geschäftliche Zwecke 25 Franken;
-- 2. für die Ausstellung einer Apostille für private Zwecke 15 Franken;
-- 3. für die Genehmigung von Statuten bis 100 Franken;
+- 2. für die Ausstellung einer Apostille für private Zwecke 20 Franken;
+- 3. …
 - 4. für andere Bescheinigungen, Bestätigungen und dergleichen 20-100 Franken, je nach Arbeitsaufwand.
 
 <sup>2</sup> Für Abschriften, Fotokopien, Vervielfältigungen usw. sind der Arbeitsaufwand (50 Franken pro Stunde) und die effektiven Kosten in Rechnung zu stellen.
@@ -432,3 +432,5 @@ N 13 772
 | 07.12.2011 | 01.01.2012 | Art. 41 | totalrevidiert | SBE XII/3 219 |
 | 20.02.2013 | 01.03.2013 | Art. 40 | aufgehoben | SBE 2013 08 |
 | 20.02.2013 | 01.03.2013 | Art. 40a | eingefügt | SBE 2013 08 |
+| 30.09.2015 | 01.01.2016 | Art. 45 Abs. 1, 2. | geändert | SBE 2015 42 |
+| 30.09.2015 | 01.01.2016 | Art. 45 Abs. 1, 3. | aufgehoben | SBE 2015 42 |
