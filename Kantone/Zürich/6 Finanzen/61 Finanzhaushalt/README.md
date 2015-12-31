@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [611](611%20Gesetz%20%C3%BCber%20Controlling%20und%20Rechnungslegung%20%28CRG%29.md) | Gesetz über Controlling und Rechnungslegung | CRG | 2001-07-01 | 2014-11-01 |
+| [611](611%20Gesetz%20%C3%BCber%20Controlling%20und%20Rechnungslegung%20%28CRG%29.md) | Gesetz über Controlling und Rechnungslegung | CRG | 2001-07-01 | 2016-01-01 |
 | [611.1](611.1%20Rechnungslegungsverordnung%20%28RLV%29.md) | Rechnungslegungsverordnung | RLV | 2008-04-01 | 2015-01-01 |
 | [611.2](611.2%20Finanzcontrollingverordnung%20%28FCV%29.md) | Finanzcontrollingverordnung | FCV | 2008-04-01 | 2014-01-01 |
 | [614](614%20Finanzkontrollgesetz%20%28FKG%29.md) | Finanzkontrollgesetz | FKG | 2001-07-01 | 2011-01-01 |
