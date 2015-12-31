@@ -3,7 +3,7 @@ canton: "LU"
 nr: "881b"
 title: "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 link: "https://srl.lu.ch/app/de/texts_of_law/881b"
-version_date: "2011-01-01"
+version_date: "2016-01-01"
 type: "Verordnung"
 adopted: "2010-12-03"
 in_force_since: "2011-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen
 
-vom 03.12.2010 (Stand 01.01.2011)
+vom 03.12.2010 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -102,13 +102,13 @@ beschliesst:
 
 ### § 10 Zahnbehandlungen <a id="art-10"></a>
 
-<sup>1</sup> Kosten für Zahnbehandlungen werden vergütet, soweit sie einer einfachen, wirtschaftlichen und zweckmässigen Behandlung und Ausführung im Sinn der Behandlungsempfehlungen der Vereinigung der Kantonszahnärzte und Kantonszahnärztinnen der Schweiz im Bereich Ergänzungsleistungen entsprechen und von einem Zahnarzt oder einer Zahnärztin erbracht werden, der oder die über eine kantonale Bewilligung zur selbständigen Berufsausübung verfügt. Die Absätze 3–5 bleiben vorbehalten.
+<sup>1</sup> Kosten für Zahnbehandlungen werden vergütet, soweit sie einer einfachen, wirtschaftlichen und zweckmässigen Behandlung und Ausführung im Sinn der Behandlungsempfehlungen der Vereinigung der Kantonszahnärzte und Kantonszahnärztinnen der Schweiz im Bereich Ergänzungsleistungen entsprechen und von einem Zahnarzt oder einer Zahnärztin erbracht werden, der oder die über eine kantonale Bewilligung zur selbständigen Berufsausübung verfügt und dem Tarifvertrag zwischen der Schweizerischen Zahnärzte-Gesellschaft (SSO) und der Unfall-, Militär- und Invalidenversicherung (UV/MV/IV-Tarif)[^art_10-1] beigetreten ist. Die Absätze 3–5 bleiben vorbehalten.
 
-<sup>2</sup> Für die Vergütung sind der Unfall-, Militär- und Invalidenversicherungs-Tarif (UV/MV/IV-Tarif)[^art_10-1] über die Honorierung zahnärztlicher Leistungen und der UV/MV/IV-Tarif für zahntechnische Arbeiten massgebend. Rechnungen und Voranschläge sind nach den entsprechenden Tarifpositionen zu gliedern.
+<sup>2</sup> Für die Vergütung sind der UV/MV/IV-Tarif über die Honorierung zahnärztlicher Leistungen und der UV/MV/IV-Tarif für zahntechnische Arbeiten massgebend. Rechnungen und Kostenvoranschläge sind nach den entsprechenden Tarifpositionen zu gliedern. Sie haben den Namen des behandelnden Zahnarztes oder der behandelnden Zahnärztin zu enthalten.
 
-<sup>3</sup> Liegen die Kosten einer Zahnbehandlung (inkl. Labor) voraussichtlich höher als 2000 Franken, ist der Ausgleichskasse Luzern vor der Behandlung ein detaillierter Kostenvoranschlag (inkl. Labor) einzureichen. Wurde eine Behandlung von über 2000 Franken ohne genehmigten Kostenvoranschlag durchgeführt, werden höchstens 2000 Franken vergütet. Eine höhere Vergütung ist möglich, wenn der oder die Versicherte nachweisen kann, dass eine höhere Vergütung aufgrund einer notwendigen, zweckmässigen und wirtschaftlichen Behandlung gerechtfertigt war.
+<sup>3</sup> Liegen die Kosten einer Zahnbehandlung (inkl. Labor) voraussichtlich höher als 600 Franken, ist der Ausgleichskasse Luzern vor der Behandlung ein detaillierter Kostenvoranschlag (inkl. Labor) einzureichen. Wurde eine Behandlung von über 600 Franken ohne genehmigten Kostenvoranschlag durchgeführt, werden höchstens 600 Franken vergütet. Eine höhere Vergütung ist möglich, wenn der oder die Versicherte nachweisen kann, dass eine höhere Vergütung aufgrund einer notwendigen, zweckmässigen und wirtschaftlichen Behandlung gerechtfertigt war.
 
-<sup>4</sup> Kieferorthopädische Behandlungen bei Kindern und Jugendlichen bis zu 18 Jahren können vergütet werden, wenn die Kriterien der Schwereliste des Gesundheits- und Sozialdepartementes erfüllt sind. Kieferorthopädische Behandlungen im Erwachsenenalter werden nicht vergütet.
+<sup>4</sup> Kieferorthopädische Behandlungen bei Kindern und Jugendlichen bis zu 18 Jahren können vergütet werden, wenn die Kriterien der Behandlungsempfehlungen der Vereinigung der Kantonszahnärzte und Kantonszahnärztinnen der Schweiz im Bereich Ergänzungsleistungen erfüllt sind. Kieferorthopädische Behandlungen im Erwachsenenalter werden nicht vergütet.
 
 <sup>5</sup> Die Ausgleichskasse Luzern kann die Vergütung um maximal 20 Prozent kürzen, wenn die Zahnbehandlung auf wiederholte Vernachlässigung der üblichen Prophylaxe zurückzuführen ist.
 
@@ -155,13 +155,15 @@ beschliesst:
 
 ### § 15 Hilfe, Pflege und Betreuung zu Hause <a id="art-15"></a>
 
-<sup>1</sup> Kosten für Hilfe, Pflege und Betreuung, die infolge Alter, Invalidität, Unfall oder Krankheit notwendig ist und von öffentlichen oder gemeinnützigen Trägern erbracht wird, werden vergütet. Kosten für Leistungen privater Träger werden vergütet, soweit sie den Kosten öffentlicher oder gemeinnütziger Träger entsprechen.
+<sup>1</sup> Kosten für Hilfe, Pflege und Betreuung, die infolge Alter, Invalidität, Unfall oder Krankheit notwendig sind und von öffentlichen oder gemeinnützigen Trägern erbracht werden, werden vergütet.
+
+<sup>1<sup>bis</sup></sup> Kosten für Pflege, die von privaten Trägern erbracht wird, werden vergütet, soweit sie den Kosten öffentlicher oder gemeinnütziger Träger entsprechen.
 
 <sup>2</sup> Kosten nach Artikel 25a Absatz 5 KVG sind den Pflegekosten gleichgestellt.
 
 <sup>3</sup> Bei einem nach den Einkommens- oder Vermögensverhältnissen abgestuften Tarif wird nur der tiefste Tarif angerechnet.
 
-<sup>4</sup> Die Vergütung für die notwendige hauswirtschaftliche Hilfe und Betreuung ist auf höchstens 25 Franken brutto pro Stunde und maximal 4800 Franken pro Jahr und Haushalt begrenzt, wenn die Leistungen von einer Person erbracht werden, die
+<sup>4</sup> Für die notwendige hauswirtschaftliche Hilfe und Betreuung werden höchstens 48 Franken brutto pro Stunde vergütet. Die Vergütung ist auf 25 Franken brutto pro Stunde und maximal 4800 Franken pro Jahr und Haushalt begrenzt, wenn die Leistungen von einer Person erbracht werden, die
 
 - a. nicht im gleichen Haushalt lebt oder
 - b. nicht über eine anerkannte Spitex-Organisation eingesetzt wird.
@@ -189,6 +191,8 @@ beschliesst:
 
 <sup>2</sup> Leistungen von Familienangehörigen ohne Zulassung zur Leistungserbringung zulasten der obligatorischen Krankenpflegeversicherung werden zu höchstens 30 Franken brutto pro Stunde vergütet, Leistungen von Familienangehörigen mit Zulassung zu höchstens 45 Franken brutto pro Stunde.
 
+<sup>2<sup>bis</sup></sup> Eine vom Gesundheits- und Sozialdepartement bezeichnete Fachperson legt die Pflege und Betreuung fest. Wird die Fachperson nicht beigezogen oder werden deren Vorgaben nicht eingehalten, werden keine Kosten vergütet.
+
 <sup>3</sup> Als Familienangehörige gelten die Eltern, die Kinder, die Geschwister und die Schwiegerkinder der gepflegten oder betreuten Person.
 
 <sup>4</sup> Eine Vergütung setzt voraus, dass für die pflegende oder betreuende Person Beiträge an die obligatorischen Sozialversicherungen (AHV, IV, EO, ALV, FAK, UV, BV) abgerechnet werden. Die Beiträge der gepflegten oder betreuten Person an die obligatorischen Sozialversicherungen werden im Rahmen des Höchstbetrages vergütet.
@@ -199,6 +203,8 @@ beschliesst:
 
 - a. Personen, die eine Invalidenrente beziehen und sich mindestens zwei Stunden pro Tag in der Tagesstruktur aufhalten; angerechnet werden Kosten bis höchstens 45 Franken pro Aufenthaltstag,
 - b. Personen, die eine Altersrente beziehen; angerechnet werden Kosten bis höchstens 100 Franken pro Aufenthaltstag.
+
+<sup>1<sup>bis</sup></sup> Von der Vergütung werden ein angemessener Betrag für den Lebensunterhalt in Form der Beträge für die Verpflegung nach Artikel 11 Absatz 2 AHVV sowie allfällige Leistungen Dritter abgezogen.
 
 <sup>2</sup> Keine Kosten werden vergütet bei
 
@@ -272,10 +278,19 @@ G 2010 331
 
 ## Anhänge
 
-- [Anhang 1: Liste der Hilfsmittel und Hilfsgeräte gemäss § 21](https://srl.lu.ch/api/annex_document_dictionaries/74)
+- [Anhang 1: Liste der Hilfsmittel und Hilfsgeräte gemäss § 21](https://srl.lu.ch/api/annex_document_dictionaries/142)
 
 ## Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 03.12.2010 | 01.01.2011 | Erlass | Erstfassung | G 2010 331 |
+| 10.11.2015 | 01.01.2016 | § 10 Abs. 1 | geändert | G 2015 321 |
+| 10.11.2015 | 01.01.2016 | § 10 Abs. 2 | geändert | G 2015 321 |
+| 10.11.2015 | 01.01.2016 | § 10 Abs. 3 | geändert | G 2015 321 |
+| 10.11.2015 | 01.01.2016 | § 10 Abs. 4 | geändert | G 2015 321 |
+| 10.11.2015 | 01.01.2016 | § 15 Abs. 1 | geändert | G 2015 321 |
+| 10.11.2015 | 01.01.2016 | § 15 Abs. 1<sup>bis</sup> | eingefügt | G 2015 321 |
+| 10.11.2015 | 01.01.2016 | § 15 Abs. 4 | geändert | G 2015 321 |
+| 10.11.2015 | 01.01.2016 | § 17 Abs. 2<sup>bis</sup> | eingefügt | G 2015 321 |
+| 10.11.2015 | 01.01.2016 | § 18 Abs. 1<sup>bis</sup> | eingefügt | G 2015 321 |
