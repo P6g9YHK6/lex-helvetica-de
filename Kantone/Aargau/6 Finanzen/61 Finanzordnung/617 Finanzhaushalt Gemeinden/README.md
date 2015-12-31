@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [617.113](617.113%20Verordnung%20%C3%BCber%20den%20Finanzhaushalt%20der%20Gemeinden%20und%20Gemeindeverb%C3%A4nde%20%28Finanzverordnung%2C%20FiV%29.md) | Verordnung über den Finanzhaushalt der Gemeinden und Gemeindeverbände | Finanzverordnung, FiV | 2014-01-01 | 2014-01-01 ([AG 2013/7-03](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/531/pdf_file)) |
+| [617.113](617.113%20Verordnung%20%C3%BCber%20den%20Finanzhaushalt%20der%20Gemeinden%20und%20Gemeindeverb%C3%A4nde%20%28Finanzverordnung%2C%20FiV%29.md) | Verordnung über den Finanzhaushalt der Gemeinden und Gemeindeverbände | Finanzverordnung, FiV | 2014-01-01 | 2016-01-01 ([AG 2018/6-08](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1196/pdf_file)) |
