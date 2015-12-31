@@ -4,7 +4,7 @@ nr: "VI C/1/2"
 title: "Verordnung zum Steuergesetz"
 short: "Steuerverordnung; StV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-C.1.2"
-version_date: "2015-01-01"
+version_date: "2016-01-01"
 type: "Dekret"
 adopted: "2001-02-28"
 in_force_since: "2001-01-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verordnung zum Steuergesetz
 
-Vom 28.02.2001 (Stand 01.01.2015)
+Vom 28.02.2001 (Stand 01.01.2016)
 
 Der Landrat,
 
@@ -237,15 +237,13 @@ beschliesst:
 
 #### Art. 32 Entschädigungen <a id="art-32"></a>
 
-<sup>1</sup> Die Entschädigung des Präsidiums richtet sich nach dem Beschluss über die Besoldung der Behördenmitglieder[^art_32-1] und dem Beschluss über die Taggelder und Reiseentschädigungen für Behörde- und Kommissionsmitglieder[^art_32-2].
+<sup>1</sup> Die Entschädigung des Präsidenten oder der Präsidentin und der Mitglieder richtet sich nach Artikel 16 der Lohnverordnung[^art_32-1].
 
-<sup>2</sup> Die Entschädigung der Mitglieder richtet sich nach dem Beschluss über die Taggelder und Reiseentschädigungen für Behörde- und Kommissionsmitglieder.
+<sup>2</sup> …
 
-<sup>3</sup> Die Entschädigung des Sekretärs oder der Sekretärin richtet sich nach der Verordnung über die Besoldungen der Staatsbediensteten[^art_32-3] und wird von der Steuerrekurskommission unter Beizug der für das Personalwesen zuständigen Verwaltungsbehörde festgelegt.
+<sup>3</sup> Die Entlöhnung des Sekretärs oder der Sekretärin richtet sich nach der Lohnverordnung und wird von der Steuerrekurskommission unter Beizug der für das Personalwesen zuständigen Verwaltungsbehörde festgelegt. Zusätzlich erhält er oder sie eine dem Pensum entsprechende Spesenzulage von 10 Prozent des entsprechenden Lohnbandmaximums für sämtliche mit der Funktion zusammenhängenden Auslagen.
 
-[^art_32-1]: GS [II C/1/1](https://gesetze.gl.ch/data/II-C.1.1/de); nun Lohnverordnung
-[^art_32-2]: GS [II C/1/2](https://gesetze.gl.ch/data/II-C.1.2/de); nun Lohnverordnung II C/1/1
-[^art_32-3]: GS [II C/2/1](https://gesetze.gl.ch/data/II-C.2.1/de); nun Lohnverordnung II C/1/1
+[^art_32-1]: GS [II C/1/1](https://gesetze.gl.ch/data/II-C.1.1/de)
 
 ### 1.5. Das Inventar
 
@@ -377,3 +375,6 @@ SBE VII/9 417
 | 24.11.2010 | 01.01.2011 | Titel 4. | geändert | SBE XI/7 491 |
 | 25.06.2014 | 01.01.2015 | Titel 1.1. | aufgehoben | SBE 2014 48 |
 | 25.06.2014 | 01.01.2015 | Art. 1 | aufgehoben | SBE 2014 48 |
+| 30.09.2015 | 01.01.2016 | Art. 32 Abs. 1 | geändert | SBE 2015 42 |
+| 30.09.2015 | 01.01.2016 | Art. 32 Abs. 2 | aufgehoben | SBE 2015 42 |
+| 30.09.2015 | 01.01.2016 | Art. 32 Abs. 3 | geändert | SBE 2015 42 |
