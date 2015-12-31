@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [613.31](613.31%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20direkte%20Bundessteuer.md) | Vollzugsverordnung zum Bundesgesetz über die direkte Bundessteuer |  | 1995-01-01 | 2011-02-01 ([SO GS 105, 223](https://bgs.so.ch/api/de/change_documents/file_dictionaries/748/pdf_file)) |
+| [613.31](613.31%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20direkte%20Bundessteuer.md) | Vollzugsverordnung zum Bundesgesetz über die direkte Bundessteuer |  | 1995-01-01 | 2016-01-01 ([SO GS 2015, 41](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1082/pdf_file)) |
