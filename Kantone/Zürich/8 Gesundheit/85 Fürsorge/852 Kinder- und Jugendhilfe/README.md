@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -16,4 +16,5 @@
 | [852.2](852.2%20Gesetz%20%C3%BCber%20die%20Jugendheime%20und%20die%20Pflegekinderf%C3%BCrsorge%20%28KJG%29.md) | Gesetz über die Jugendheime und die Pflegekinderfürsorge | KJG | 2005-01-01 | 2013-04-01 |
 | [852.21](852.21%20Verordnung%20%C3%BCber%20die%20Jugendheime%20%28KJV%29.md) | Verordnung über die Jugendheime | KJV | 2005-01-01 | 2013-01-01 |
 | [852.22](852.22%20Verordnung%20%C3%BCber%20die%20Pflegekinderf%C3%BCrsorge.md) | Verordnung über die Pflegekinderfürsorge |  | 1969-10-01 | 2013-01-01 |
+| [852.225](852.225%20Pflegegeld-Richtlinien%20f%C3%BCr%20Dauer-%20und%20Wochenpflegepl%C3%A4tze.md) | Pflegegeld-Richtlinien für Dauer- und Wochenpflegeplätze |  | 2016-01-01 | 2016-01-01 |
 | [852.23](852.23%20Verordnung%20%C3%BCber%20die%20Bewilligungen%20im%20Bereich%20der%20ausserfamili%C3%A4ren%20Betreuung%20%28V%20BAB%29.md) | Verordnung über die Bewilligungen im Bereich der ausserfamiliären Betreuung | V BAB | 1998-07-01 | 2014-01-01 |
