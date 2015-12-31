@@ -4,7 +4,7 @@ nr: "VII B/1/4"
 title: "Verordnung über den Vollzug der Raumentwicklungs- und Baugesetzgebung"
 short: "Raumentwicklungs- und Baugesetzgebungsvollzugsverordnung, RBGVV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-B.1.4"
-version_date: "2014-09-01"
+version_date: "2016-01-01"
 type: "Verordnung"
 adopted: "2011-06-07"
 in_force_since: "1989-10-01"
@@ -13,16 +13,19 @@ source_format: "lexwork"
 
 # Verordnung über den Vollzug der Raumentwicklungs- und Baugesetzgebung
 
-Vom 07.06.2011 (Stand 01.09.2014)
+(Raumentwicklungs- und Baugesetzgebungsvollzugsverordnung, RBGVV)
+
+Vom 07.06.2011 (Stand 01.01.2016)
 
 Der Regierungsrat,
 
-gestützt auf die Artikel 60 Absatz 3, 62 Absatz 2, 67 Absatz 2, 68 Absatz 4, 70 Absatz 3 des Raumentwicklungs- und Baugesetzes vom 2. Mai 2010 (RBG)[^preamble-1] sowie die Artikel 65 Absatz 1, 72, 81 Absatz 1, 87 und 90 der Bauverordnung vom 23. Februar 2011[^preamble-2],
+gestützt auf Artikel 60 Absatz 3, 62 Absatz 2, 67 Absatz 2, 68 Absatz 4, 70 Absatz 3 des Raumentwicklungs- und Baugesetzes vom 2. Mai 2010 (RBG)[^preamble-1], Artikel 65 Absatz 1, 72, 81 Absatz 1, 87 und 90 der Bauverordnung vom 23. Februar 2011[^preamble-2] sowie Artikel 15 und 16 Absatz 2 des Bundesgesetzes über Zweitwohnungen vom 20. März 2015[^preamble-3],
 
 verordnet:
 
 [^preamble-1]: GS [VII B/1/1](https://gesetze.gl.ch/data/VII-B.1.1/de)
 [^preamble-2]: GS [VII B/1/2](https://gesetze.gl.ch/data/VII-B.1.2/de)
+[^preamble-3]: Zweitwohnungsgesetz, SR 702.
 
 ## 1. Zuständigkeiten
 
@@ -134,6 +137,18 @@ verordnet:
 - f. fehlende oder unzulängliche Notbeleuchtung in der Kabine,
 - g. fehlende oder unzulängliche Puffer
 
+## 4a. Vollzug Zweitwohnungsgesetzgebung
+
+### Art. 14a Aufsichtsbehörde <a id="art-14a"></a>
+
+<sup>1</sup> Die Abteilung Raumentwicklung und Geoinformation ist Aufsichtsbehörde nach Artikel 15 des Zweitwohnungsgesetzes.
+
+### Art. 14b Meldungen Grundbuchamt <a id="art-14b"></a>
+
+<sup>1</sup> Das Grundbuchamt meldet der für Baubewilligungen zuständigen Behörde eine Eigentumsübertragung nach Artikel 16 Absatz 2 des Zweitwohnungsgesetzes innert 30 Tagen.
+
+<sup>2</sup> Das Grundbuchamt kann Weisungen zum Vollzug dieser Meldungen erlassen.
+
 ## 5. Schlussbestimmungen
 
 ### Art. 15 Aufhebung des bisherigen Rechts <a id="art-15"></a>
@@ -154,3 +169,8 @@ SBE XII/2 140
 | 29.04.2014 | 01.05.2014 | Art. 12 Abs. 2 | eingefügt | SBE 2014 14 |
 | 03.07.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 56 |
 | 03.07.2014 | 01.09.2014 | Art. 4 Abs. 1 | geändert | SBE 2014 56 |
+| 26.01.2016 | 01.01.2016 | Erlasstitel | geändert | SBE 2016 01 |
+| 26.01.2016 | 01.01.2016 | Ingress | geändert | SBE 2016 01 |
+| 26.01.2016 | 01.01.2016 | Titel 4a. | eingefügt | SBE 2016 01 |
+| 26.01.2016 | 01.01.2016 | Art. 14a | eingefügt | SBE 2016 01 |
+| 26.01.2016 | 01.01.2016 | Art. 14b | eingefügt | SBE 2016 01 |
