@@ -4,7 +4,7 @@ nr: "200"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 short: "EGZGB"
 link: "https://srl.lu.ch/app/de/texts_of_law/200"
-version_date: "2015-06-01"
+version_date: "2016-01-01"
 type: "Gesetz"
 adopted: "2000-11-20"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EGZGB)
 
-vom 20.11.2000 (Stand 01.06.2015)
+vom 20.11.2000 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -423,7 +423,7 @@ beschliesst:
 
 ##### § 33 Zusammensetzung und Sitz <a id="art-33"></a>
 
-<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde ist eine interdisziplinär zusammen-gesetzte Fachbehörde. Sie besteht aus mindestens drei Mitgliedern und allfälligen Ersatzmitgliedern.
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde ist eine interdisziplinär zusammengesetzte Fachbehörde. Sie besteht aus mindestens drei Mitgliedern und allfälligen Ersatzmitgliedern.
 
 <sup>2</sup> Besteht eine Kindes- und Erwachsenenschutzbehörde aus fünf oder mehr Mitgliedern, kann sie sich in Abteilungen mit Entscheidungskompetenzen gliedern.
 
@@ -668,9 +668,13 @@ beschliesst:
 
 <sup>1</sup> Das Kantonsgericht entscheidet bei Meinungsverschiedenheiten der Behörden über ihre Zuständigkeit (Art. 444 Abs. 4 ZGB).
 
-##### § 60 Zusammenarbeit in der Jugendhilfe <a id="art-60"></a>
+##### § 60 Kinder- und Jugendpolitik <a id="art-60"></a>
 
 <sup>1</sup> Der Regierungsrat bezeichnet die Stellen, welche die Anliegen der Jugend und die Sicherung einer zweckmässigen Zusammenarbeit der Behörden und Institutionen auf dem Gebiet des zivilrechtlichen Kindesschutzes, des Jugendstrafrechts und der übrigen Jugendhilfe im Sinn von Artikel 317 ZGB wahrnehmen.
+
+<sup>2</sup> Er erlässt ein Kinder- und Jugendleitbild. Dieses enthält insbesondere einen Überblick über die Kinder- und Jugendpolitik des Bundes und des Kantons und zeigt den Entwicklungs- und Handlungsbedarf sowie die Schwerpunkte der kantonalen Kinder- und Jugendpolitik auf.
+
+<sup>3</sup> Die Bereitstellung von Angeboten für Kinder und Jugendliche, wie solche der frühen Förderung und der familienergänzenden Kinderbetreuung, ist Sache der Gemeinden. Die Gemeinden erheben den Bedarf und bestimmen die Art der Angebote. Sie können mit Privaten und anderen Gemeinwesen zusammenarbeiten. Sie regeln die Kostenbeteiligung der Eltern unter Berücksichtigung sozialer Aspekte.
 
 ##### § 61 … <a id="art-61"></a>
 
@@ -1241,6 +1245,9 @@ K 2000 2916 | G 2001 1
 | 03.11.2014 | 01.06.2015 | § 93i | eingefügt | G 2015 1 |
 | 03.11.2014 | 01.06.2015 | Titel 7.5.4 | eingefügt | G 2015 1 |
 | 03.11.2014 | 01.06.2015 | § 93k | eingefügt | G 2015 1 |
+| 16.03.2015 | 01.01.2016 | § 60 | Titel geändert | G 2015 253 |
+| 16.03.2015 | 01.01.2016 | § 60 Abs. 2 | eingefügt | G 2015 253 |
+| 16.03.2015 | 01.01.2016 | § 60 Abs. 3 | eingefügt | G 2015 253 |
 | 19.05.2015 | 01.06.2015 | § 103 Abs. 2 | aufgehoben | G 2015 192 |
 | 19.05.2015 | 01.06.2015 | § 104 | aufgehoben | G 2015 192 |
 | 19.05.2015 | 01.06.2015 | § 106 Abs. 2 | aufgehoben | G 2015 192 |
