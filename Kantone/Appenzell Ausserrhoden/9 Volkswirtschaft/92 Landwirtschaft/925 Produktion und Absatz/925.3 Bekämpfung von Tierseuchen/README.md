@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [925.32](925.32%20Verordnung%20%C3%BCber%20die%20Tiergesundheit%20%28TGV%29.md) | Verordnung über die Tiergesundheit | TGV | 1999-01-01 | 1999-01-01 |
+| [925.32](925.32%20Verordnung%20%C3%BCber%20die%20Tiergesundheit%20%28TGV%29.md) | Verordnung über die Tiergesundheit | TGV | 1999-01-01 | 2016-01-01 |
 | [925.321](925.321%20Verordnung%20%C3%BCber%20Entsch%C3%A4digungen%20und%20Geb%C3%BChren%20im%20Veterin%C3%A4rwesen%20%28VEGV%29.md) | Verordnung über Entschädigungen und Gebühren im Veterinärwesen | VEGV | 1997-05-01 | 2007-05-01 |
