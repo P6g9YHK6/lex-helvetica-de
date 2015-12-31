@@ -4,7 +4,7 @@ nr: "VI E/31/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Fischerei"
 short: "Kantonales Fischereigesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.31.1"
-version_date: "2014-09-01"
+version_date: "2016-01-01"
 type: "Gesetz"
 adopted: "1997-05-04"
 in_force_since: "1998-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonales Fischereigesetz)
 
-Vom 04.05.1997 (Stand 01.09.2014)
+Vom 04.05.1997 (Stand 01.01.2016)
 
 (Erlassen von der Landsgemeinde am 4. Mai 1997)
 
@@ -151,6 +151,8 @@ Vom 04.05.1997 (Stand 01.09.2014)
 
 <sup>2</sup> Der Betrieb privater Fischbrut- und Aufzuchtanlagen an öffentlichen Gewässern kann auf Gesuch hin durch das zuständige Departement unter Berücksichtigung entsprechender Auflagen bewilligt werden.
 
+<sup>3</sup> Das zuständige Departement kann Teile der Fischbrut- und Aufzuchtanlagen verpachten, soweit die gesetzlichen Aufgaben in Absatz 1 dennoch erfüllt werden können.
+
 ### Art. 19 Besatzmassnahmen <a id="art-19"></a>
 
 <sup>1</sup> Besatzmassnahmen dürfen im Interesse der natürlichen Artenvielfalt und des Bestandes einheimischer Fische, Krebse und Fischnährtiere nur mit der Einwilligung der Fischereibehörde vorgenommen werden. Vorbehalten bleibt die Bewilligung des Bundes für das Einsetzen landes- oder standortfremder Fische und Krebse.
@@ -176,6 +178,18 @@ Vom 04.05.1997 (Stand 01.09.2014)
 <sup>1</sup> Die Verfahrenskoordination beim Erlass raumwirksamer Verfügungen richtet sich nach den entsprechenden Bestimmungen der Raumentwicklungs- und Baugesetzgebung.
 
 ## 4. Vollzug
+
+### Art. 22a Entschädigung für Dienstleistungen <a id="art-22a"></a>
+
+<sup>1</sup> Für Dienstleistungen der kantonalen Fischereibehörde werden Gebühren erhoben, insbesondere für:
+
+- a. Einsätze bei Schadenfällen;
+- b. Mithilfe zur Durchführung fischereirechtlicher Massnahmen;
+- c. Führungen und Öffentlichkeitsarbeit.
+
+<sup>2</sup> Die Höhe der Gebühren bemisst sich nach dem Zeit- und Sachaufwand.
+
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
 
 ### Art. 23 Behördliches Zutritts- und Untersuchungsrecht <a id="art-23"></a>
 
@@ -274,3 +288,5 @@ SBE VI/5 422
 | 04.05.2014 | 01.09.2014 | Art. 20 Abs. 2 | aufgehoben | SBE 2014 39 |
 | 04.05.2014 | 01.09.2014 | Art. 26 Abs. 1 | geändert | SBE 2014 39 |
 | 04.05.2014 | 01.09.2014 | Art. 26 Abs. 2 | geändert | SBE 2014 39 |
+| 03.05.2015 | 01.01.2016 | Art. 18 Abs. 3 | eingefügt | SBE 2015 34 |
+| 03.05.2015 | 01.01.2016 | Art. 22a | eingefügt | SBE 2015 34 |
