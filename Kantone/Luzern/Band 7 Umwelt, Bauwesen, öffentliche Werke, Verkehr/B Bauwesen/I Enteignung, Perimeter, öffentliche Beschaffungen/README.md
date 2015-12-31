@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [730](730%20Enteignungsgesetz%20%28EntG%29.md) | Enteignungsgesetz | EntG | 2006-01-01 | 2014-01-01 ([LU 2013-87](https://srl.lu.ch/api/de/change_documents/file_dictionaries/55/pdf_file)) |
+| [730](730%20Enteignungsgesetz%20%28EntG%29.md) | Enteignungsgesetz | EntG | 2006-01-01 | 2016-01-01 ([LU 2015-64](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1992/pdf_file)) |
 | [731](731%20Beschluss%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20f%C3%BCr%20Entsch%C3%A4digungen%20aus%20vorbereitenden%20Enteignungshandlungen.md) | Beschluss über die Zuständigkeit für Entschädigungen aus vorbereitenden Enteignungshandlungen |  | 1971-03-18 | 2015-06-01 ([LU 2015-59](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1469/pdf_file)) |
 | [732](732%20Verordnung%20%C3%BCber%20Grundeigent%C3%BCmer-Beitr%C3%A4ge%20an%20%C3%B6ffentliche%20Werke%20%28Perimeterverordnung%2C%20PV%29.md) | Verordnung über Grundeigentümer-Beiträge an öffentliche Werke | Perimeterverordnung, PV | 2005-01-01 | 2014-01-01 ([LU 2013-88](https://srl.lu.ch/api/de/change_documents/file_dictionaries/59/pdf_file)) |
 | [734](734%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Beschaffungen%20%28%C3%B6BV%29.md) | Verordnung zum Gesetz über die öffentlichen Beschaffungen | öBV | 2004-11-30 | 2011-01-01 ([LU 2010-85](https://srl.lu.ch/api/de/change_documents/file_dictionaries/476/pdf_file)) |
