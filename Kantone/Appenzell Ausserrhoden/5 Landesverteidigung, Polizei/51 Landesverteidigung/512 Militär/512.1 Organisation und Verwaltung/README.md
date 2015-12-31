@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [512.111](512.111%20Verordnung%20%C3%BCber%20die%20kantonale%20Milit%C3%A4rverwaltung.md) | Verordnung über die kantonale Militärverwaltung |  | 2009-12-02 | 2009-12-02 |
+| [512.111](512.111%20Verordnung%20%C3%BCber%20die%20kantonale%20Milit%C3%A4rverwaltung.md) | Verordnung über die kantonale Militärverwaltung |  | 2009-12-02 | 2016-01-01 |
