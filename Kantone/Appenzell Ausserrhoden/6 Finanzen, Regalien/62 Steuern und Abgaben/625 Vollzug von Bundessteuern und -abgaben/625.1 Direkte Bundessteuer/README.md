@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [625.11](625.11%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20die%20direkte%20Bundessteuer%20%28DBG%29.md) | Verordnung über die Durchführung des Bundesgesetzes über die direkte Bundessteuer (DBG) |  | 2001-01-01 | 2007-06-19 |
+| [625.11](625.11%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20die%20direkte%20Bundessteuer%20%28DBG%29.md) | Verordnung über die Durchführung des Bundesgesetzes über die direkte Bundessteuer (DBG) |  | 2001-01-01 | 2016-01-01 |
