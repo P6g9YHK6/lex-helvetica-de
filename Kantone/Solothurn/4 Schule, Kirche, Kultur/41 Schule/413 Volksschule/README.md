@@ -19,6 +19,6 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [413.111](413.111%20Volksschulgesetz%20%28VSG%29.md) | Volksschulgesetz | VSG | 1988-04-16 | 2015-03-01 ([SO GS 2014, 67](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1028/pdf_file)) |
-| [413.121.1](413.121.1%20Vollzugsverordnung%20zum%20Volksschulgesetz%20%28VSV%29.md) | Vollzugsverordnung zum Volksschulgesetz | VSV | 1998-08-01 | 2013-08-01 ([SO GS 2013, 14](https://bgs.so.ch/api/de/change_documents/file_dictionaries/930/pdf_file)) |
+| [413.121.1](413.121.1%20Vollzugsverordnung%20zum%20Volksschulgesetz%20%28VSV%29.md) | Vollzugsverordnung zum Volksschulgesetz | VSV | 1998-08-01 | 2016-01-01 ([SO GS 2014, 70](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1030/pdf_file)) |
 | [413.121.3](413.121.3%20Gesch%C3%A4ftsreglement%20der%20Konferenz%20der%20Sekundarschule%20P.md) | Geschäftsreglement der Konferenz der Sekundarschule P |  | 2010-10-01 | 2010-10-01 |
 | [413.122.3](413.122.3%20Reglement%20%C3%BCber%20den%20Einsatz%20von%20Betreuungspersonen%20f%C3%BCr%20Volksschule%20und%20Kindergarten.md) | Reglement über den Einsatz von Betreuungspersonen für Volksschule und Kindergarten |  | 2007-08-01 | 2007-08-01 |
