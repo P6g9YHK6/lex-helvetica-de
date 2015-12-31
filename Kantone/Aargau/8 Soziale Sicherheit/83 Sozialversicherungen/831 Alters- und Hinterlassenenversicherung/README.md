@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -12,4 +12,5 @@
 | [831.300](831.300%20Gesetz%20%C3%BCber%20Erg%C3%A4nzungsleistungen%20zur%20Alters%E2%80%A6%20%28Erg%C3%A4nzungsleistungsgesetz%20Aargau%2C%20ELG-AG%29.md) | Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung im Kanton Aargau | Ergänzungsleistungsgesetz Aargau, ELG-AG | 2008-01-01 | 2013-01-01 ([AG 2016/7-13](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1005/pdf_file)) |
 | [831.315](831.315%20Verordnung%20%C3%BCber%20die%20Verg%C3%BCtung%20von%20Krankheits-%20und%20Behinderungskosten%20bei%E2%80%A6%20%28ELKV-AG%29.md) | Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen | ELKV-AG | 2011-01-01 | 2012-09-01 ([AG 2012/5-12](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/406/pdf_file)) |
 | [831.917](831.917%20Organisationsreglement%20der%20SVA%20Aargau.md) | Organisationsreglement der SVA Aargau |  | 2013-06-04 | 2015-03-01 |
+| [831.919](831.919%20Verg%C3%BCtungsreglement%20der%20Verwaltungskommission%20und%20der%20Gesch%C3%A4ftsleitung%20der%20SVA%20Aargau.md) | Vergütungsreglement der Verwaltungskommission und der Geschäftsleitung der SVA Aargau |  | 2016-01-01 | 2016-01-01 ([AG 2016/1-02](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/932/pdf_file)) |
 | [831.973](831.973%20Personalreglement%20der%20SVA%20Aargau.md) | Personalreglement der SVA Aargau |  | 2015-01-01 | 2015-01-01 |
