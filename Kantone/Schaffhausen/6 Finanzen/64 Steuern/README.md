@@ -16,7 +16,7 @@
 | [641.200](641.200%20Beschluss%20%C3%BCber%20die%20Sanierung%20der%20alten%20Pflegetrakte%20des%20Kantonsspitals.md) | Beschluss über die Sanierung der alten Pflegetrakte des Kantonsspitals |  | 1999-12-06 | 1999-12-06 |
 | [641.210](641.210%20Beschluss%20%C3%BCber%20einen%20Kredit%20f%C3%BCr%20Ersatz-%20und%20Umbauten%20des%20kantonalen%20Psychiatriezentrums.md) | Beschluss über einen Kredit für Ersatz- und Umbauten des kantonalen Psychiatriezentrums |  | 1999-04-18 | 1999-04-18 |
 | [641.301](641.301%20Verordnung%20%C3%BCber%20die%20Bewertung%20der%20Grundst%C3%BCcke.md) | Verordnung über die Bewertung der Grundstücke |  | 2001-01-01 | 2014-08-01 |
-| [642.111](642.111%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20direkte%20Bundessteuer.md) | Verordnung zum Bundesgesetz über die direkte Bundessteuer |  | 1983-05-13 | 2009-01-01 |
+| [642.111](642.111%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20direkte%20Bundessteuer.md) | Verordnung zum Bundesgesetz über die direkte Bundessteuer |  | 1983-05-13 | 2016-01-01 |
 | [642.211](642.211%20Verordnung%20%C3%BCber%20den%20Vollzug%20des%20Bundesgesetzes%20%C3%BCber%20die%20Verrechnungsteuer.md) | Verordnung über den Vollzug des Bundesgesetzes über die Verrechnungsteuer |  | 2001-01-01 | 2008-01-01 |
 | [643.100](643.100%20Gesetz%20%C3%BCber%20die%20Erbschafts-%20und%20Schenkungssteuer.md) | Gesetz über die Erbschafts- und Schenkungssteuer |  | 2004-01-01 | 2008-01-01 |
 | [643.111](643.111%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Erbschafts-%20und%20Schenkungssteuer.md) | Verordnung zum Gesetz vom 13. Dezember 1976 über die Erbschafts- und Schenkungssteuer |  | 2005-05-01 | 2010-01-01 |
