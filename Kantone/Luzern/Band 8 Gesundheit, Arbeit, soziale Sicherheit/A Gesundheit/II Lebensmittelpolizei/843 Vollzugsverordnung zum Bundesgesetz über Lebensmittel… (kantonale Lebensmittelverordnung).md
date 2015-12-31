@@ -4,7 +4,7 @@ nr: "843"
 title: "Vollzugsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände"
 short: "kantonale Lebensmittelverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/843"
-version_date: "2014-01-01"
+version_date: "2016-01-01"
 type: "Verordnung"
 adopted: "1995-12-05"
 in_force_since: "2000-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (kantonale Lebensmittelverordnung)
 
-vom 05.12.1995 (Stand 01.01.2014)
+vom 05.12.1995 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -62,9 +62,9 @@ beschliesst:
 
 <sup>2</sup> Für besondere Kontrollen kann der Kantonschemiker oder die Kantonschemikerin weitere Kontrollorgane einsetzen.
 
-<sup>3</sup> Als Kontrollorgane können nur Personen eingesetzt werden, welche die Voraussetzungen gemäss der eidgenössischen Verordnung über den Vollzug der Lebensmittelgesetzgebung vom 23. November 2005[^art_4-1] erfüllen.
+<sup>3</sup> Als Kontrollorgane können nur Personen eingesetzt werden, welche die Voraussetzungen gemäss der eidgenössischen Verordnung über die Vollzugspersonen im Lebensmittelbereich vom 9. November 2011[^art_4-1] erfüllen.
 
-[^art_4-1]: SR [817.025.21](https://db.clex.ch/link/Bund/817.025.21/de). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^art_4-1]: SR [817.042](https://db.clex.ch/link/Bund/817.042/de)
 
 ### § 5 Dienststelle Lebensmittelkontrolle und Verbraucherschutz[^art_4-2] <a id="art-5"></a>
 
@@ -82,25 +82,15 @@ beschliesst:
 
 <sup>1</sup> Der Kantonschemiker oder die Kantonschemikerin leitet die Lebensmittelkontrolle in seinem oder ihrem Bereich, koordiniert die Tätigkeit der übrigen Kontrollorgane und sorgt für deren Aus- und Weiterbildung.
 
-<sup>2</sup> Er oder sie leitet die Prüfungskommission für Lebensmittelkontrolleure und ‑kontrolleurinnen gemäss Artikel 50 der Verordnung über den Vollzug der Lebensmittelgesetzgebung und bestimmt deren Mitglieder.
+<sup>2</sup> …
 
-### § 7 Lebensmittelinspektoren und -inspektorinnen <a id="art-7"></a>
+### § 7 Lebensmittelinspektoren und -inspektorinnen sowie Lebensmittel- kontrolleure und -kontrolleurinnen <a id="art-7"></a>
 
-<sup>1</sup> Die Lebensmittelinspektoren und -inspektorinnen werden vom Regierungsrat gewählt.
-
-<sup>2</sup> Neben den vom Gesetz übertragenen Aufgaben überwachen und unterstützen sie die Tätigkeit der Lebensmittelkontrolleure und -kontrolleurinnen.
-
-### § 8 Lebensmittelkontrolleure und -kontrolleurinnen <a id="art-8"></a>
-
-<sup>1</sup> Die Lebensmittelkontrolleure und -kontrolleurinnen kontrollieren in der Regel einmal pro Jahr alle gewerblichen Betriebe in ihrem Zuständigkeitsbereich gemäss den eidgenössischen Vorschriften und den Weisungen der Dienststelle Lebensmittelkontrolle und Verbraucherschutz.
+<sup>1</sup> Die Lebensmittelinspektoren und -inspektorinnen sowie die Lebensmittelkontrolleure und -kontrolleurinnen kontrollieren die Betriebe in ihrem Zuständigkeitsbereich regelmässig und risikobasiert gemäss den eidgenössischen Vorschriften und den Weisungen der Dienststelle Lebensmittelkontrolle und Verbraucherschutz.
 
 <sup>2</sup> …
 
-<sup>3</sup> …
-
-<sup>4</sup> …
-
-<sup>5</sup> …
+### § 8 … <a id="art-8"></a>
 
 ### § 9 Gemeinden <a id="art-9"></a>
 
@@ -130,7 +120,7 @@ beschliesst:
 
 <sup>3</sup> Für besondere Dienstleistungen und Kontrollen nach Absatz 1b, wie beispielsweise Etiketten- und Planbeurteilungen, und für besondere Aufwendungen bei Inspektionen, wie beispielsweise Fotografien und erweiterte Abklärungen, beträgt der Stundenansatz 80 bis 170 Franken.
 
-<sup>4</sup> Die Gebührenhöhe für Laboruntersuchungen bemisst sich nach dem vom Verband der Kantonschemiker der Schweiz erarbeiteten Gebührentarif. Danach hat ein Aufwandpunkt einen Wert von Fr. 2.10 (Stand: 1. Januar 2006). Der Wert der Aufwandpunkte wird jährlich dem Landesindex der Konsumentenpreise angepasst.
+<sup>4</sup> Die Gebührenhöhe für Laboruntersuchungen bemisst sich nach dem vom Verband der Kantonschemiker der Schweiz erarbeiteten Gebührentarif. Der Wert eines Aufwandpunktes beträgt Fr. 2.20.
 
 <sup>5</sup> Daneben können folgende Gebühren anfallen:
 
@@ -199,3 +189,10 @@ G 1995 477
 | 24.04.2007 | 01.01.2008 | § 12 | geändert | G 2007 48 |
 | 24.04.2007 | 01.01.2008 | § 13 | geändert | G 2007 48 |
 | 18.01.2011 | 01.02.2011 | § 6 Abs. 1 | geändert | G 2011 34 |
+| 10.11.2015 | 01.01.2016 | § 4 Abs. 3 | geändert | G 2015 317 |
+| 10.11.2015 | 01.01.2016 | § 6 Abs. 2 | aufgehoben | G 2015 317 |
+| 10.11.2015 | 01.01.2016 | § 7 | Titel geändert | G 2015 317 |
+| 10.11.2015 | 01.01.2016 | § 7 Abs. 1 | geändert | G 2015 317 |
+| 10.11.2015 | 01.01.2016 | § 7 Abs. 2 | aufgehoben | G 2015 317 |
+| 10.11.2015 | 01.01.2016 | § 8 | aufgehoben | G 2015 317 |
+| 10.11.2015 | 01.01.2016 | § 12 Abs. 4 | geändert | G 2015 317 |
