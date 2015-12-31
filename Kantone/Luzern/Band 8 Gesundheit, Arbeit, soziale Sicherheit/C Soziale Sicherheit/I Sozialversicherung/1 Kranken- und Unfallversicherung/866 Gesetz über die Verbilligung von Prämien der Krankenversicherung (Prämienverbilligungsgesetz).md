@@ -4,7 +4,7 @@ nr: "866"
 title: "Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 short: "Prämienverbilligungsgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/866"
-version_date: "2014-01-01"
+version_date: "2016-01-01"
 type: "Gesetz"
 adopted: "1995-01-24"
 in_force_since: "2003-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Prämienverbilligungsgesetz)
 
-vom 24.01.1995 (Stand 01.01.2014)
+vom 24.01.1995 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -122,12 +122,12 @@ beschliesst:
 
 <sup>2</sup> Personen, die Ergänzungsleistungen zur AHV/IV beziehen, haben Anspruch auf Verbilligung der vollen Durchschnittsprämie gemäss dem Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober 2006[^art_8-1], sofern die Voraussetzungen von § 5 Absätze 1 und 3 erfüllt sind. Für das Verfahren gelten sinngemäss die Bestimmungen über die Ergänzungsleistungen. Die §§ 12, 13 Absatz 1, 14, 15 und 17 Absatz 1 finden keine Anwendung.
 
-<sup>3</sup> Personen, die wirtschaftliche Sozialhilfe gemäss den §§ 28 Absatz 1 oder 61 Absatz 1 oder Mutterschaftsbeihilfe gemäss den §§ 54 ff. des Sozialhilfegesetzes vom 28. Oktober 1983[^art_8-2] beziehen, haben vorbehältlich § 7 Absatz 7 Anspruch auf Verbilligung der vollen Richtprämie. Der Anspruch besteht auch rückwirkend für die Zeit, für die die versicherte Person gestützt auf Artikel 64a Absatz 2 KVG betrieben wurde. Die §§ 12, 13 Absatz 1, 14 und 15 finden keine Anwendung. Diese Regelung gilt nicht für hilfebedürftige vorläufig aufgenommene Personen und für hilfebedürftige vorläufig aufgenommene Flüchtlinge, soweit die Kosten für die wirtschaftliche Sozialhilfe vom Bund übernommen werden.
+<sup>3</sup> Personen, die wirtschaftliche Sozialhilfe gemäss den §§ 27 Absatz 1, 53 Absatz 1 oder 54 Absatz 1 des Sozialhilfegesetzes vom 16. März 2015[^art_8-2] beziehen und deren Anspruch auf Prämienverbilligung von Bundesrechts wegen nicht sistiert ist, haben vorbehältlich § 7 Absatz 7 Anspruch auf Verbilligung der vollen Richtprämie. Der Anspruch besteht auch rückwirkend für die Zeit, für die die versicherte Person gestützt auf Artikel 64a Absatz 2 KVG betrieben wurde. Die §§ 12, 13 Absatz 1, 14 und 15 finden keine Anwendung. Diese Regelung gilt nicht für hilfebedürftige vorläufig aufgenommene Personen und für hilfebedürftige vorläufig aufgenommene Flüchtlinge, soweit die Kosten für die wirtschaftliche Sozialhilfe vom Bund übernommen werden.
 
 <sup>4</sup> In Ausbildung stehende Personen unter 25 Jahren, die bei ihren unterhaltspflichtigen Eltern wohnen, haben mit diesen zusammen einen gemeinsamen Anspruch auf Prämienverbilligung im Sinn von § 5 Absatz 2. Der Anspruch wird aufgrund der Einkommen und Vermögen sowie der Prämien der in Ausbildung stehenden Personen und ihrer Eltern berechnet.
 
 [^art_8-1]: SR [831.30](https://db.clex.ch/link/Bund/831.30/de)
-[^art_8-2]: SRL Nr. [892](https://srl.lu.ch/data/892/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_8-2]: G 2015 253 (SRL Nr. [892](https://srl.lu.ch/data/892/de)). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ### § 8a Änderung der Verhältnisse <a id="art-8a"></a>
 
@@ -209,7 +209,7 @@ beschliesst:
 
 <sup>1</sup> Die Ausgleichskasse entscheidet über den Anspruch auf Prämienverbilligung mit Verfügung. Wird ein Gesuch gutgeheissen, teilt sie den anspruchsberechtigten Personen die Höhe der Prämienverbilligung mit.
 
-<sup>2</sup> Die Ausgleichskasse meldet den zuständigen Krankenversicherern ab Januar des Jahres, für das Anspruch auf Prämienverbilligung geltend gemacht wird, periodisch die für die Direktauszahlung bundesrechtlich vorgeschriebenen Daten. Bezieht eine Person wirtschaftliche Sozialhilfe gemäss den §§ 28 Absatz 1 oder 61 Absatz 1 oder Mutterschaftsbeihilfe gemäss den §§ 54 ff. des Sozialhilfegesetzes, geht eine Kopie der Meldung an die zuständige Gemeinde.
+<sup>2</sup> Die Ausgleichskasse meldet den zuständigen Krankenversicherern ab Januar des Jahres, für das Anspruch auf Prämienverbilligung geltend gemacht wird, periodisch die für die Direktauszahlung bundesrechtlich vorgeschriebenen Daten. In den Fällen von § 8 Absatz 3 geht eine Kopie der Meldung an die zuständige Gemeinde.
 
 <sup>3</sup> Der Krankenversicherer teilt der Ausgleichskasse innert einer vom Regierungsrat festzusetzenden Frist mit, ob er die Meldung einer bei ihm versicherten Person zuordnen kann. Die Mitteilung enthält die bundesrechtlich vorgeschriebenen Daten. Innerhalb einer vom Regierungsrat festzusetzenden Frist meldet der Krankenversicherer der Ausgleichskasse zudem wesentliche Änderungen im Verhältnis zwischen ihm und der versicherten Person.
 
@@ -325,3 +325,5 @@ K 1995 217 | G 1995 72
 | 28.01.2013 | 01.07.2013 | § 22 | geändert | G 2013 149 |
 | 28.01.2013 | 01.07.2013 | § 25a | eingefügt | G 2013 149 |
 | 11.03.2013 | 01.01.2014 | § 3 Abs. 1 | geändert | G 2013 229 |
+| 16.03.2015 | 01.01.2016 | § 8 Abs. 3 | geändert | G 2015 253 |
+| 16.03.2015 | 01.01.2016 | § 17 Abs. 2 | geändert | G 2015 253 |
