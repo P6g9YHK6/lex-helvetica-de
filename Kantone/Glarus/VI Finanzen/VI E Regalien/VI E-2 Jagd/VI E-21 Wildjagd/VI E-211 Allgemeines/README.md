@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [VI E/211/3](VI%20E-211-3%20Verordnung%20%C3%BCber%20die%20Verh%C3%BCtung%20und%20Verg%C3%BCtung%20von%20Wildsch%C3%A4den%20%28Wildschadenverordnung%29.md) | Verordnung über die Verhütung und Vergütung von Wildschäden | Wildschadenverordnung | 2006-05-07 | 2011-01-01 |
 | [VI E/211/4](VI%20E-211-4%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20Jagdgesetzgebung.md) | Verordnung über den Vollzug der Jagdgesetzgebung |  | 2006-05-07 | 2014-09-01 ([GL SBE 2014 25](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/105/pdf_file)) |
 | [VI E/211/6](VI%20E-211-6%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20Gesetzgebung%20zur%20Regulierung%20von%20Steinwildbest%C3%A4nden.md) | Verordnung über den Vollzug der Gesetzgebung zur Regulierung von Steinwildbeständen |  | 2006-05-07 | 2014-09-01 ([GL SBE 2014 25](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/105/pdf_file)) |
+| [VI E/211/7](VI%20E-211-7%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20Dienstleistungen%20der%20Jagd-%20und%20Fischereibeh%C3%B6rden.md) | Verordnung über die Gebühren für Dienstleistungen der Jagd- und Fischereibehörden | Gebührenverordnung Jagd und Fischerei, GebVJF | 2016-01-01 | 2016-01-01 ([GL SBE 2015 59](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/214/pdf_file)) |
