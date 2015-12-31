@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [930.106](930.106%20Beschluss%20%C3%BCber%20die%20Ab%C3%A4nderung%20des%20Beschlusses%20betreffend%20die%20Beteiligung%20des%20Staates%E2%80%A6.md) | Beschluss über die Abänderung des Beschlusses betreffend die Beteiligung des Staates an der Gewerbehilfe durch die gewerblichen Bürgschaftsgenossenschaften |  | 1950-12-23 | 1950-12-23 |
 | [931.1](931.1%20Gesetz%20%C3%BCber%20die%20Bergwerke%20und%20Steinbr%C3%BCche.md) | Gesetz über die Bergwerke und Steinbrüche |  | 1997-01-01 | 1997-01-01 |
 | [932.1](932.1%20Gesetz%20%C3%BCber%20die%20Prostitution%20%28GPr%29.md) | Gesetz über die Prostitution | GPr | 2016-01-01 | 2016-01-01 |
+| [932.100](932.100%20Verordnung%20%C3%BCber%20die%20Prostitution%20%28VPr%29.md) | Verordnung über die Prostitution | VPr | 2016-01-01 | 2016-01-01 |
 | [935.1](935.1%20Gesetz%20%C3%BCber%20den%20Tourismus.md) | Gesetz über den Tourismus |  | 1996-11-01 | 2015-01-01 |
 | [935.100](935.100%20Verordnung%20zum%20Gesetz%20%C3%BCber%20den%20Tourismus.md) | Verordnung zum Gesetz über den Tourismus |  | 1996-11-01 | 2015-01-01 |
 | [935.101](935.101%20Verordnung%20betreffend%20eine%20Befreiung%20von%20der%20Kurtaxe.md) | Verordnung betreffend eine Befreiung von der Kurtaxe |  | 1996-11-01 | 1996-11-01 |
