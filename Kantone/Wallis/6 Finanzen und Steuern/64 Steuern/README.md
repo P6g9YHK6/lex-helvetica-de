@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -25,6 +25,7 @@
 | [642.110](642.110%20Beschluss%20%C3%BCber%20den%20Abzug%20der%20Kosten%20von%20Privatliegenschaften%20und%20energiesparenden%E2%80%A6.md) | Beschluss über den Abzug der Kosten von Privatliegenschaften und energiesparenden und dem Umweltschutz dienenden Investitionen |  | 1997-01-01 | 1997-01-01 |
 | [642.200](642.200%20Ausf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Verrechnungssteuer%20und%20der%20eidgen%C3%B6ssischen%E2%80%A6%20%28AusVVStG%29.md) | Ausführungsverordnung zum Bundesgesetz über die Verrechnungssteuer und der eidgenössischen Verordnung über die Anrechnung ausländischer Quellensteuern | AusVVStG | 2003-01-01 | 2012-07-20 |
 | [642.300](642.300%20Verordnung%20%C3%BCber%20die%20Festsetzung%20der%20konfiskatorischen%20Belastung%20durch%20die%20Verm%C3%B6genssteuer.md) | Verordnung über die Festsetzung der konfiskatorischen Belastung durch die Vermögenssteuer |  | 2016-01-01 | 2016-01-01 |
+| [642.400](642.400%20Verordnung%20%C3%BCber%20die%20Besteuerung%20nach%20dem%20Aufwand.md) | Verordnung über die Besteuerung nach dem Aufwand |  | 2016-01-01 | 2016-01-01 |
 | [643.1](643.1%20Gesetz%20%C3%BCber%20die%20Hand%C3%A4nderungssteuer%20%28HG%29.md) | Gesetz über die Handänderungssteuer | HG | 1999-01-01 | 2013-01-01 |
 | [645.100](645.100%20Reglement%20betreffend%20die%20Katastertaxen.md) | Reglement betreffend die Katastertaxen |  | 2006-01-01 | 2011-01-01 |
 | [645.102](645.102%20Reglement%20betreffend%20die%20Steuerregisterhalter%20in%20den%20Gemeinden.md) | Reglement betreffend die Steuerregisterhalter in den Gemeinden |  | 1996-05-01 | 2012-01-01 |
