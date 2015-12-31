@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [10.5101](10.5101%20Gesetz%20%C3%BCber%20den%20Natur-%20und%20Heimatschutz.md) | Gesetz über den Natur- und Heimatschutz |  | 1995-06-01 | 2008-01-01 |
 | [10.5105](10.5105%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20f%C3%BCr%20den%20landwirtschaftlichen%20Naturschutz%20%28BLNV%29.md) | Verordnung über Beiträge für den landwirtschaftlichen Naturschutz | BLNV | 2003-01-01 | 2003-01-01 |
-| [10.5106](10.5106%20Reglement%20zur%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20f%C3%BCr%20den%20landwirtschaftlichen%20Naturschutz%20%28BLNR%29.md) | Reglement zur Verordnung über Beiträge für den landwirtschaftlichen Naturschutz | BLNR | 2003-05-01 | 2008-08-01 |
+| [10.5106](10.5106%20Reglement%20zur%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20f%C3%BCr%20den%20landwirtschaftlichen%20Naturschutz%20%28BLNR%29.md) | Reglement zur Verordnung über Beiträge für den landwirtschaftlichen Naturschutz | BLNR | 2003-05-01 | 2016-01-01 |
 | [10.5110](10.5110%20Reglement%20%C3%BCber%20den%20Schutz%20des%20S%C3%BCdufers%20des%20Urnersees.md) | Reglement über den Schutz des Südufers des Urnersees |  | 2000-10-01 | 2000-10-01 |
 | [10.5111](10.5111%20Reglement%20%C3%BCber%20den%20Schutz%20der%20Region%20Maderanertal%20und%20Fellital.md) | Reglement über den Schutz der Region Maderanertal und Fellital |  | 1986-05-01 | 2014-10-01 |
 | [10.5112](10.5112%20Reglement%20%C3%BCber%20den%20Schutz%20von%20Hoch-%20und%20Flachmooren%20und%20von%20Quellen%20auf%20dem%20Urnerboden.md) | Reglement über den Schutz von Hoch- und Flachmooren und von Quellen auf dem Urnerboden |  | 1988-06-01 | 1988-06-01 |
