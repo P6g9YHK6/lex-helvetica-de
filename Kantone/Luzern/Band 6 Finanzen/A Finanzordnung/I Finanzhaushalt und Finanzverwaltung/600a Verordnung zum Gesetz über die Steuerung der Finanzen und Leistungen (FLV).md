@@ -4,7 +4,7 @@ nr: "600a"
 title: "Verordnung zum Gesetz über die Steuerung der Finanzen und Leistungen"
 short: "FLV"
 link: "https://srl.lu.ch/app/de/texts_of_law/600a"
-version_date: "2015-12-31"
+version_date: "2016-01-01"
 type: "Verordnung"
 adopted: "2010-12-17"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FLV)
 
-vom 17.12.2010 (Stand 31.12.2015)
+vom 17.12.2010 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -35,7 +35,7 @@ beschliesst:
 
 <sup>2</sup> Auf die Universität, die Pädagogische Hochschule Luzern, die Lustat Statistik Luzern und die Landwirtschaftliche Kreditkasse des Kantons Luzern kommt die Verordnung sinngemäss zur Anwendung.
 
-<sup>3</sup> Für das Luzerner Kantonsspital, die Luzerner Psychiatrie und den Verkehrsverbund Luzern gilt Teil IV der Verordnung, soweit dies für die Erstellung der konsolidierten Rechnung erforderlich ist.
+<sup>3</sup> Für das Luzerner Kantonsspital, die Luzerner Psychiatrie und den Verkehrsverbund Luzern gilt Teil 4 der Verordnung, soweit dies für die Erstellung der konsolidierten Rechnung erforderlich ist.
 
 ### § 2 Grundsätze der Haushaltführung <a id="art-2"></a>
 
@@ -673,8 +673,8 @@ G 2010 371
 
 ## Anhänge
 
-- [Anhang 1: Liste der massgeblichen Rechnungslegungsnormen und der Abweichungen davon (§ 37 Abs. 3)](https://srl.lu.ch/api/annex_document_dictionaries/126)
-- [Anhang 2: Bestimmungen gemäss § 32 Absatz 1c](https://srl.lu.ch/api/annex_document_dictionaries/127)
+- [Anhang 1: Liste der massgeblichen Rechnungslegungsnormen und der Abweichungen davon (§ 37 Abs. 3)](https://srl.lu.ch/api/annex_document_dictionaries/173)
+- [Anhang 2: Bestimmungen gemäss § 32 Absatz 1c](https://srl.lu.ch/api/annex_document_dictionaries/174)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -702,6 +702,7 @@ G 2010 371
 | 30.04.2013 | 01.06.2013 | § 53 Abs. 2 | geändert | G 2013 187 |
 | 21.05.2013 | 01.08.2013 | § 1 Abs. 2 | geändert | G 2013 266 |
 | 21.05.2013 | 01.08.2013 | Anhang 2 | Inhalt geändert | G 2013 266 |
+| 27.11.2015 | 01.01.2016 | Anhang 2 | Inhalt geändert | G 2015 348 |
 | 15.12.2015 | 31.12.2015 | § 52 Abs. 2, b. | geändert | G 2015 369 |
 | 15.12.2015 | 31.12.2015 | § 52 Abs. 2, b<sup>bis</sup>. | eingefügt | G 2015 369 |
 | 15.12.2015 | 31.12.2015 | § 52 Abs. 3 | eingefügt | G 2015 369 |
