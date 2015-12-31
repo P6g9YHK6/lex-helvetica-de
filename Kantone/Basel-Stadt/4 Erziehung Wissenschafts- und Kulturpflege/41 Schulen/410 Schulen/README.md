@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [410.100](410.100%20Schulgesetz.md) | Schulgesetz |  | 2005-08-15 | 2015-08-17 ([BS 2014-122](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/106/pdf_file)) |
+| [410.100](410.100%20Schulgesetz.md) | Schulgesetz |  | 2005-08-15 | 2016-01-01 |
 | [410.101](410.101%20Regierungsratsbeschluss%20betreffend%20Stichtag%20f%C3%BCr%20die%20Einschulung%E2%80%A6%20%28%C2%A7%2056%20Abs.%201%20Schulgesetz%29.md) | Regierungsratsbeschluss betreffend Stichtag für die Einschulung für die Schuljahre 2011/12 bis 2015/16 (§ 56 Abs. 1 Schulgesetz) |  | 2010-08-08 | 2010-08-08 |
 | [410.120](410.120%20Verordnung%20%C3%BCber%20die%20Rechte%20und%20Pflichten%20der%20Sch%C3%BClerinnen%E2%80%A6%20%28Sch%C3%BClerinnen-%20und%20Sch%C3%BClerverordnung%29.md) | Verordnung über die Rechte und Pflichten der Schülerinnen und Schüler | Schülerinnen- und Schülerverordnung | 2014-08-18 | 2014-08-18 |
 | [410.130](410.130%20Verordnung%20%C3%BCber%20den%20Schulbesuch%2C%20die%20Absenzen%2C%20Dispensationen%E2%80%A6%20%28Absenzen-%20und%20Disziplinarverordnung%29.md) | Verordnung über den Schulbesuch, die Absenzen, Dispensationen und Disziplinarmassnahmen | Absenzen- und Disziplinarverordnung | 2014-08-18 | 2014-08-18 |
