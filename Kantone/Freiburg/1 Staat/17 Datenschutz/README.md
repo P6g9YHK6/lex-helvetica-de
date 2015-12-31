@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [17.5](17.5%20Gesetz%20%C3%BCber%20die%20Information%20und%20den%20Zugang%20zu%20Dokumenten%20%28InfoG%29.md) | Gesetz über die Information und den Zugang zu Dokumenten | InfoG | 2011-01-01 | 2011-01-01 ([FR 2009_096](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/595/pdf_file)) |
 | [17.53](17.53%20Reglement%20des%20Kantonsgerichts%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%20in%20Gerichtssachen%20%28InfoRKG%29.md) | Reglement des Kantonsgerichts über die Information der Öffentlichkeit in Gerichtssachen | InfoRKG | 2001-07-01 | 2014-01-01 ([FR 2012_080](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3503/pdf_file)) |
 | [17.54](17.54%20Verordnung%20%C3%BCber%20den%20Zugang%20zu%20Dokumenten%20%28DZV%29.md) | Verordnung über den Zugang zu Dokumenten | DZV | 2011-01-01 | 2011-01-01 ([FR 2010_144](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1137/pdf_file)) |
+| [17.6](17.6%20Gesetz%20%C3%BCber%20die%20Archivierung%20und%20das%20Staatsarchiv%20%28ArchG%29.md) | Gesetz über die Archivierung und das Staatsarchiv | ArchG | 2016-01-01 | 2016-01-01 ([FR 2015_088](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4311/pdf_file)) |
