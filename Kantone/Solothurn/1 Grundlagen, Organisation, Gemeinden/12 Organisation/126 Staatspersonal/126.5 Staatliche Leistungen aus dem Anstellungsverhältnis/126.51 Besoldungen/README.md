@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [126.511.3](126.511.3%20Zulagen%20und%20andere%20Verg%C3%BCtungen/) | Zulagen und andere Vergütungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="126.511.3%20Zulagen%20und%20andere%20Verg%C3%BCtungen/126.511.31%20Verordnung%20%C3%BCber%20die%20Sitzungsgelder%20und%20die%20Sitzungspauschalen.md">126.511.31</a> Verordnung über die Sitzungsgelder und die Sitzungspauschalen<br>📄 <a href="126.511.3%20Zulagen%20und%20andere%20Verg%C3%BCtungen/126.511.329.4%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20des%20technischen%20und%20des%20administrativen%20Kurspersonals%E2%80%A6.md">126.511.329.4</a> Verordnung über die Entschädigung des technischen und des administrativen Kurspersonals von Jugend+Sport</details> |
-| [126.515](126.515%20Besoldungen%2C%20Einzelregelungen/) | Besoldungen, Einzelregelungen | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="126.515%20Besoldungen%2C%20Einzelregelungen/126.515.123.5%20Zulagen%20und%20andere%20Entsch%C3%A4digungen/">126.515.123.5</a> Zulagen und andere Entschädigungen (1)<br>📂 <a href="126.515%20Besoldungen%2C%20Einzelregelungen/126.515.85%20Volksschule/">126.515.85</a> Volksschule (7)</details> |
+| [126.515](126.515%20Besoldungen%2C%20Einzelregelungen/) | Besoldungen, Einzelregelungen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="126.515%20Besoldungen%2C%20Einzelregelungen/126.515.123.5%20Zulagen%20und%20andere%20Entsch%C3%A4digungen/">126.515.123.5</a> Zulagen und andere Entschädigungen (1)<br>📂 <a href="126.515%20Besoldungen%2C%20Einzelregelungen/126.515.85%20Volksschule/">126.515.85</a> Volksschule (3)</details> |
 
 ## Erlasse
 
