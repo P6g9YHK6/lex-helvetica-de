@@ -4,7 +4,7 @@ nr: "841"
 title: "Gesetz über die Wohnbau- und Wohneigentumsförderung"
 short: "WBFG"
 link: "https://www.lexfind.ch/fe/de/tol/22170"
-version_date: "2005-07-01"
+version_date: "2016-01-01"
 type: "Gesetz"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -12,17 +12,13 @@ source_format: "pdf"
 
 # Gesetz über die Wohnbau- und Wohneigentumsförderung
 
-(vom 7. Juni 2004)[^preamble-1][^preamble-2]
+(vom 7. Juni 2004)<sup>1</sup><sup>,</sup><sup>2</sup>
 
 Der Kantonsrat,
 
-nach Einsichtnahme in den Antrag des Regierungsrates vom 20. August 2003[^preamble-3] und in den Antrag der Kommission für Wirtschaft und Abgaben vom 6. Januar 2004,
+nach Einsichtnahme in den Antrag des Regierungsrates vom 20. August 2003<sup>3</sup> und in den Antrag der Kommission für Wirtschaft und Abgaben vom 6. Januar 2004,
 
 beschliesst:
-
-[^preamble-1]: OS 59, 306.
-[^preamble-2]: In Kraft seit 1. Juli 2005 (OS 60, 173).
-[^preamble-3]: ABl 2003, 1482.
 
 ## I. Allgemeines
 
@@ -130,7 +126,7 @@ Die staatlichen Leistungen werden mit Zins zurückgefordert, wenn sie zu Unrecht
 
 #### § 13. <a id="art-13"></a>
 
-<sup>1</sup> Der Regierungsrat legt durch Verordnung[^art_13-1] insbesondere fest: das Verfahren, die Bedingungen für die Gewährung und den Umfang der staatlichen Leistungen sowie den Inhalt der Eigentumsbeschränkungen.
+<sup>1</sup> Der Regierungsrat legt durch Verordnung<sup>4</sup> insbesondere fest: das Verfahren, die Bedingungen für die Gewährung und den Umfang der staatlichen Leistungen sowie den Inhalt der Eigentumsbeschränkungen.
 
 <sup>2</sup> Er erlässt Vorschriften über die höchstzulässigen und anrechenbaren Investitionskosten und die Anforderungen an die Wohnbauten.
 
@@ -140,9 +136,11 @@ Die staatlichen Leistungen werden mit Zins zurückgefordert, wenn sie zu Unrecht
 
 <sup>5</sup> Er bestimmt für den Fall vorübergehender Zweckentfremdungen, wie die staatlichen Leistungen zu verzinsen sind und welcher monatliche Mindestbetrag dabei zu entrichten ist.
 
-[^art_13-1]: LS 841.1.
+## V. Wohnbauförderung der Gemeinden<sup>5</sup>
 
-### Wohnbauförderung der Gemeinden
+### Verhältnis zum kommunalen Recht6
+
+### Kommunale Wohnraumfonds
 
 #### § 14. <a id="art-14"></a>
 
@@ -150,9 +148,19 @@ Die staatlichen Leistungen werden mit Zins zurückgefordert, wenn sie zu Unrecht
 
 <sup>2</sup> Bestimmungen der Gemeinden über die Ausdehnung der Eigentumsbeschränkungen bedürfen der Genehmigung des Regierungsrates.
 
-### Strafbestimmung
+§ 14 a.<sup>5</sup>    <sup>1</sup> Die Gemeinden können kommunale Fonds zur Bereitstellung von preisgünstigen Mietwohnungen schaffen. Aus den Fonds werden zu diesem Zweck Beiträge oder zinslose bzw. zinsgünstige Darlehen ausgerichtet an:
 
-#### § 15. <a id="art-15"></a>
+a. den Erwerb von Baugrundstücken,
+
+b. den Bau, den Erwerb und die Erneuerung von Mietwohnungen.
+
+<sup>2</sup> Rückzahlungen und Zinsen fliessen in die Fonds.
+
+<sup>3</sup> Die Gemeinden regeln die Voraussetzungen für die Gewährung von Beiträgen und Darlehen.
+
+## VI. Strafbestimmung<sup>5</sup>
+
+### § 15. <a id="art-15"></a>
 
 Mit Busse bis zu 50000 Franken wird bestraft, wer vorsätzlich
 
@@ -162,7 +170,7 @@ b. falsche Angaben über seine persönlichen und finanziellen Verhältnisse mach
 
 c. eine Wohnung ihrem Zweck entfremdet.
 
-## V. Schlussbestimmungen
+## VII.<sup>6</sup> Schlussbestimmungen
 
 ### Übergangsbestimmungen
 
@@ -178,8 +186,18 @@ b. zugesicherte Beiträge und übernommene Bürgschaften zur Förderung des Wohn
 
 c. bestehende öffentlichrechtliche Eigentumsbeschränkungen.
 
-### Aufhebung bisherigen Rechts
-
 #### § 17. <a id="art-17"></a>
 
-Das Gesetz über die Förderung des Wohnungsbaus und des Wohneigentums vom 24. September 1989 wird aufgehoben.
+Das Gesetz über die Förderung des Wohnungsbaus und des  <sup>Aufhebung bis­</sup> herigen Rechts Wohneigentums vom 24. September 1989 wird aufgehoben.
+
+<sup>1</sup> OS 59, 306.
+
+<sup>2</sup> In Kraft seit 1. Juli 2005 (OS 60, 173).
+
+<sup>3</sup> ABl 2003, 1482.
+
+<sup>4</sup> LS 841.1.
+
+<sup>5</sup> Eingefügt durch G vom 2. März 2015 (OS 70, 405; ABl 2014-02-07). In Kraft seit 1. Januar 2016.
+
+<sup>6</sup> Fassung gemäss G vom 2. März 2015 (OS 70, 405; ABl 2014-02-07). In Kraft seit 1. Januar 2016.

@@ -4,7 +4,7 @@ nr: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 short: "EG ZGB"
 link: "https://www.lexfind.ch/fe/de/tol/22160"
-version_date: "2013-11-01"
+version_date: "2016-01-01"
 type: "Gesetz"
 in_force_since: "2005-06-01"
 source_format: "pdf"
@@ -88,7 +88,7 @@ Der Präsident des Gemeinderates oder die durch Gemeindebeschluss bezeichnete Am
 
 3.<sup>53</sup>
 
-4.<sup>53</sup> 5. für die Anfechtung des Kindesverhältnisses (Art. 259 Abs. 2 Ziff. 3, Art. 260 a Abs. 1 und Art. 269 a Abs. 1 ZGB<sup>20</sup>),
+4.<sup>53</sup> 5. für die Anfechtung des Kindesverhältnisses (Art. 259 Abs. 2 Ziff. 3, Art. 260 a Abs. 1 und Art. 269a Abs. 1 ZGB<sup>20</sup>),
 
 6\. für Begehren von Amtes wegen um Verschollenerklärung (Art. 550 ZGB<sup>20</sup>),
 
@@ -126,7 +126,7 @@ Der Bezirksrat ist zuständig für das Begehren um Vollziehung einer vom Schenkg
 
 #### § 42.<sup>39</sup> <a id="art-42"></a>
 
-<sup>1</sup> Das Handelsregisteramt führt das Handelsregister und das Verzeichnis der Beibehaltungs- und Unterstellungserklärungen (Art. 9e und 10b Schlusstitel ZGB<sup>20</sup>).
+<sup>1</sup> Das Handelsregisteramt führt das Handelsregister und das Verzeichnis der Beibehaltungs- und Unterstellungserklärungen (Art. 9 e und 10 b Schlusstitel ZGB<sup>20</sup>).
 
 <sup>2</sup> Es verwahrt das geschlossene Güterrechtsregister.
 
@@ -134,7 +134,7 @@ Der Bezirksrat ist zuständig für das Begehren um Vollziehung einer vom Schenkg
 
 ### V. Polizei<sup>61</sup>
 
-§ 42 a.<sup>61</sup>    [^v_polizei61-1] Die Polizei ist die zuständige Stelle im Sinne von Art. 28 b Abs. 4 ZGB<sup>20</sup>.
+§ 42 a.<sup>61</sup>    [^v_polizei61-1] Die Polizei ist die zuständige Stelle im Sinne von Art. 28 b Abs. 4 ZGB<sup>20</sup>.
 
 <sup>2</sup> Liegt ein Fall häuslicher Gewalt im Sinne von § 2 des Gewaltschutzgesetzes vom 19. Juni 2006 (GSG)<sup>8</sup> vor, richtet sich das Verfahren nach diesem Gesetz.
 
@@ -184,7 +184,7 @@ Die Oberstaatsanwaltschaft ist die zuständige Behörde: 1.<sup>52</sup> für Kl
 
 Entscheide der zuständigen Direktion betreffend Namensänderung (§ 44 Ziff. 15) können beim Obergericht angefochten werden (§§ 50 und 198 GOG[^art_45-1]).
 
-§ 45 a.<sup>53</sup>
+§ 45 a.<sup>53</sup>
 
 § 46.<sup>53</sup>
 
@@ -244,7 +244,9 @@ Niemand darf bei einer Abstimmung in der Versammlung der Mitglieder mehr als ein
 
 Sofern nichts anderes bestimmt ist, richtet sich die Beitragspflicht nach Zahl und Grösse der Teilrechte, welche dem einzelnen Mitglied zustehen.
 
-#### § 56. <a id="art-56"></a>
+#### Amtliche Meldepflichten
+
+##### § 56. <a id="art-56"></a>
 
 Bei der Auflösung wird das Vermögen der Korporation an die Mitglieder verteilt nach Massgabe ihrer Teilrechte.
 
@@ -256,7 +258,7 @@ Bei der Auflösung wird das Vermögen der Korporation an die Mitglieder verteilt
 
 <sup>2</sup> Das Adoptionsgesuch ist der KESB am Wohnsitz der Adoptiveltern einzureichen. Im Übrigen richtet sich das Verfahren nach dem Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (EG KESR)[^a_allgemeine_bestimmungen51-2].
 
-§ 56 b.<sup>74</sup>
+§ 56 b.<sup>74</sup><sup>,</sup><sup>76</sup>    Die Zivilstandsämter melden die zusammen mit der Anerkennung abgegebene Erklärung über die gemeinsame elterliche Sorge unentgeltlich der Gemeinde, in der diese Personen als niedergelassen gemeldet sind. Die Meldung umfasst Namen und Adressen der sorgeberechtigten Personen.
 
 [^a_allgemeine_bestimmungen51-1]: OS 29, 145 und GS II, 214. Vom Bundesrat genehmigt am 19. Mai 1911.
 [^a_allgemeine_bestimmungen51-2]: LS 232.3.
@@ -281,11 +283,11 @@ Bei der Auflösung wird das Vermögen der Korporation an die Mitglieder verteilt
 
 § 70.<sup>74</sup>
 
-§ 71.<sup>53</sup>
+§ 71.<sup>53</sup> § 72.<sup>53</sup>
 
-§ 72.<sup>53</sup>
+§§ 73–75.<sup>74</sup>
 
-§§ 73–75.<sup>74</sup> §§ 76–81.<sup>74</sup>
+§§ 76–81.<sup>74</sup>
 
 § 82.<sup>74</sup>
 
@@ -305,7 +307,7 @@ Bei der Auflösung wird das Vermögen der Korporation an die Mitglieder verteilt
 
 § 117.<sup>74</sup>
 
-§ 117 a–117 m.<sup>74</sup>
+§§ 117 a–117 m.<sup>74</sup>
 
 #### C. Findelkinder
 
@@ -323,11 +325,9 @@ Der Staat bezahlt der Gemeinde, welche vier Jahre lang ein Findelkind versorgt h
 
 ##### § 120.<sup>39</sup> <a id="art-120"></a>
 
-Wird ein Ehegatte, der in Gütergemeinschaft lebt, für eine Eigenschuld betrieben und ist sein Anteil am Gesamtgut gepfändet worden, teilt dies der Betreibungsbeamte der unteren Aufsichtsbehörde in Betreibungssachen mit.
+Wird ein Ehegatte, der in Gütergemeinschaft lebt, für eine Eigenschuld betrieben und ist sein Anteil am Gesamtgut gepfändet worden, teilt dies der Betreibungsbeamte der unteren Aufsichtsbehörde in Betreibungssachen mit. § 121.<sup>38</sup>
 
-§ 121.<sup>38</sup>
-
-##### § 122.<sup>73</sup> <a id="art-122"></a>
+##### § 122.<sup>73</sup> <a id="art-122"></a>
 
 <sup>1</sup> Der Konkurs- oder Betreibungsbeamte befragt den Schuldner in jedem Konkurs- oder Pfändungsfall, ob gegen ihn zugunsten folgender Personen Eigentums- oder Forderungsansprüche bestehen:
 
@@ -357,7 +357,7 @@ Fällt eine Erbschaft aufgrund des Art. 466 ZGB<sup>20</sup> an den Staat, so ha
 
 A<sup>bis</sup>.<sup>38</sup>
 
-§ 124 a.<sup>38</sup>
+§ 124 a.<sup>38</sup>
 
 #### B. Sicherung des Erbganges
 
@@ -612,7 +612,7 @@ Es bleiben vorbehalten die Bestimmungen über die Flur- und Feldwege, das Planun
 
 <sup>1</sup> Der Betroffene hat seine Ansprüche innert zehn Jahren seit dem Inkrafttreten der Eigentumsbeschränkung dem Gemeinwesen schriftlich anzumelden.
 
-<sup>2</sup> Werden die Ansprüche ganz oder teilweise bestritten, so hat das Gemeinwesen das in den §§ 32 ff. des Gesetzes über die Abtretung von Privatrechten<sup>14</sup> vorgesehene Verfahren einzuleiten.
+<sup>2</sup> Werden die Ansprüche ganz oder teilweise bestritten, so hat das Gemeinwesen das in den §§ 32 ff. des Gesetzes über die Abtretung von Privatrechten<sup>14</sup> vorgesehene Verfahren einzuleiten.
 
 <sup>3</sup> Das Gemeinwesen ist jederzeit berechtigt, das Nichtbestehen einer Entschädigungspflicht oder die Höhe der Entschädigung von sich aus feststellen zu lassen.
 
@@ -624,7 +624,7 @@ Es bleiben vorbehalten die Bestimmungen über die Flur- und Feldwege, das Planun
 
 <sup>3</sup> Das Gemeinwesen hat die Pflicht zur Rückerstattung der Entschädigung im Grundbuch anmerken zu lassen.
 
-<sup>4</sup> Bei Streitigkeiten über die Rückerstattung oder die Herabsetzung finden ebenfalls die §§ 32 ff. des Gesetzes über die Abtretung von Privatrechten<sup>14</sup> Anwendung.
+<sup>4</sup> Bei Streitigkeiten über die Rückerstattung oder die Herabsetzung finden ebenfalls die §§ 32ff. des Gesetzes über die Abtretung von Privatrechten<sup>14</sup> Anwendung.
 
 #### D. Inhalt der einzelnen Dienstbarkeiten
 
@@ -690,7 +690,7 @@ f.<sup>42</sup> zugunsten des Staates, der Gemeinden und der Werkträger für Be
 
 ##### § 195.<sup>47</sup> <a id="art-195"></a>
 
-Die gesetzlichen Pfandrechte bedürfen zu ihrer Entstehung keiner Eintragung. Die in § 194 lit. c und f genannten erlöschen jedoch, wenn sie nicht innerhalb von sechs Monaten nach der Fälligkeit der Forderung eingetragen werden, diejenigen nach § 194 lit. e, wenn sie nicht eingetragen werden innerhalb von drei Jahren nach der Handänderung oder bei einer solchen, die keine Eintragung im Grundbuch voraussetzt, seit der Wahrnehmung durch die für die Einschätzung zuständige Steuerbehörde. Die Pfandrechte gemäss § 194 lit. g erlöschen, wenn sie nicht innerhalb von zwei Jahren nach der Fälligkeit des Anspruchs eingetragen werden.
+Die gesetzlichen Pfandrechte bedürfen zu ihrer Entstehung keiner Eintragung. Die in § 194 lit. c und f genannten erlöschen jedoch, wenn sie nicht innerhalb von sechs Monaten nach der Fälligkeit der Forderung eingetragen werden, diejenigen nach § 194 lit. e, wenn sie nicht eingetragen werden innerhalb von drei Jahren nach der Handänderung oder bei einer solchen, die keine Eintragung im Grundbuch voraussetzt, seit der Wahrnehmung durch die für die Einschätzung zuständige Steuerbehörde. Die Pfandrechte gemäss § 194 lit. g erlöschen, wenn sie nicht innerhalb von zwei Jahren nach der Fälligkeit des Anspruchs eingetragen werden.
 
 ##### § 196. <a id="art-196"></a>
 
@@ -853,7 +853,7 @@ Freiwillige öffentliche Versteigerungen bedürfen der Mitwirkung des Gemeindeam
 
 #### C. Ehe- und Partnerschaftsvermittlung<sup>66</sup>
 
-§ 229 c.<sup>51</sup>    Die vom Regierungsrat bezeichnete Direktion erteilt die Bewilligung zur Ehe- und Partnerschaftsvermittlung und übt die Aufsicht aus (Art. 406 c Abs. 1 OR<sup>23</sup>).
+§ 229 c.<sup>51</sup>    Die vom Regierungsrat bezeichnete Direktion erteilt die Bewilligung zur Ehe- und Partnerschaftsvermittlung und übt die Aufsicht aus (Art. 406c Abs. 1 OR<sup>23</sup>).
 
 #### D. Vorlegung von beweglichen Sachen oder Urkunden<sup>67</sup>
 
@@ -895,7 +895,7 @@ Vorbehalten bleiben die besonderen Bestimmungen über die Öffentlichkeit der im
 
 §§ 235<sup>bis</sup>–235<sup>quater</sup>.
 
-§ 235 a.<sup>46</sup>
+§ 235 a.<sup>46</sup>
 
 ### Sechster Abschnitt: Beurkundung und Beglaubigung
 
@@ -995,7 +995,7 @@ Die Sicherung des Datums einer Privaturkunde erfolgt durch eine vom Beamten auf 
 
 #### § 251.<sup>39</sup> <a id="art-251"></a>
 
-Erklärungen über die Beibehaltung des bisherigen ordentlichen Güterstandes sowie über die Unterstellung unter den neuen ordentlichen Güterstand können beim Handelsregisteramt abgegeben werden (Art. 9e und 10b Schlusstitel ZGB<sup>20</sup>).
+Erklärungen über die Beibehaltung des bisherigen ordentlichen Güterstandes sowie über die Unterstellung unter den neuen ordentlichen Güterstand können beim Handelsregisteramt abgegeben werden (Art. 9 e und 10b Schlusstitel ZGB<sup>20</sup>).
 
 ### II. Persönliches Eherecht
 
@@ -1276,3 +1276,5 @@ Sind in der Schirmlade einer Vormundschaftsbehörde Wertpapiere hinterlegt, die 
 - 2013.
 
 <sup>75</sup> Eingefügt durch G vom 25. November 2012 (OS 68, 311; ABl 2010, 2402). In Kraft seit 1. November 2013.
+
+<sup>76</sup> Eingefügt durch Gesetz über das Meldewesen und die Einwohnerregister vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016.
