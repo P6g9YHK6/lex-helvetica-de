@@ -4,7 +4,7 @@ nr: "VIII E/21/3"
 title: "Gesetz über die öffentliche Sozialhilfe"
 short: "Sozialhilfegesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.21.3"
-version_date: "2014-09-01"
+version_date: "2016-01-01"
 type: "Gesetz"
 adopted: "1995-05-07"
 in_force_since: "2004-06-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Sozialhilfegesetz)
 
-Vom 07.05.1995 (Stand 01.09.2014)
+Vom 07.05.1995 (Stand 01.01.2016)
 
 Die Landsgemeinde,
 
@@ -81,11 +81,11 @@ beschliesst:
 
 <sup>1</sup> Die öffentliche Sozialhilfe ist Aufgabe des Kantons.
 
-### Art. 6a Kostentragung bei stationärer Altersbetreuung <a id="art-6a"></a>
+### Art. 6a Kostentragung bei stationärer Betreuung in Alters- und Pflegeheimen <a id="art-6a"></a>
 
-<sup>1</sup> Die ungedeckten Kosten der stationären Altersbetreuung trägt nach Massgabe dieses Gesetzes diejenige Gemeinde, in der die unterstützte Person ihren Unterstützungswohnsitz im Sinne des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger hat.
+<sup>1</sup> Die ungedeckten Kosten der stationären Betreuung in Alters- und Pflegeheimen trägt diejenige Gemeinde, in der die unterstützte Person ihren Unterstützungswohnsitz im Sinne des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger hat, sofern eine aktuelle Ergänzungsleistungsverfügung vorliegt. Soweit der unterstützten Person dort fiktive Einnahmen angerechnet wurden, trägt die pflichtige Gemeinde diese Kosten nach Massgabe dieses Gesetzes.
 
-<sup>2</sup> Als Kosten der stationären Altersbetreuung gelten die Pensions- und Betreuungskosten unter Ausschluss der Pflegekostenbeteiligung der unterstützten Person nach Artikel 33b des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung (EG KVG)[^art_6a-1].
+<sup>2</sup> Als Kosten der stationären Betreuung in Alters- und Pflegeheimen gelten die Pensions- und Betreuungskosten unter Ausschluss der Pflegekostenbeteiligung der unterstützten Person nach Artikel 33b des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung[^art_6a-1].
 
 [^art_6a-1]: GS [VIII D/21/1](https://gesetze.gl.ch/data/VIII-D.21.1/de)
 
@@ -93,8 +93,9 @@ beschliesst:
 
 <sup>1</sup> Unterstützte Personen haben Forderungen in folgender Reihenfolge zu tilgen, für:
 
-- 1. persönliche Auslagen, bis zum Höchstbetrag nach Artikel 4 des Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^art_6b-1];
-- 2. Kosten der stationären Altersbetreuung (Art. 6a);
+- 1. persönliche Auslagen, bis zum Höchstbetrag nach Artikel 4 des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^art_6b-1];
+- 1a. die Pflegekostenbeteiligung der versicherten Person (Art. 25a Abs. 5 KVG);
+- 2. Kosten der stationären Betreuung in Alters- und Pflegeheimen (Art. 6a);
 - 3. persönliche Auslagen, soweit diese den Höchstbetrag (Ziff. 1) übersteigen und andere Ausgaben.
 
 [^art_6b-1]: GS [VIII D/13/1](https://gesetze.gl.ch/data/VIII-D.13.1/de)
@@ -305,7 +306,7 @@ beschliesst:
 
 <sup>1</sup> Die Unterstützungspflicht von Verwandten unterstützter Personen richtet sich nach den Bestimmungen des ZGB.
 
-<sup>2</sup> Der Kanton kann den Anspruch auf Unterstützung bei den Verwandten geltend machen. In Bezug auf die ungedeckten Kosten der stationären Altersbetreuung steht diese Befugnis der pflichtigen Gemeinde (Art. 6a) zu; die Gemeinden können dem Kanton entsprechende Mandate erteilen. Die Auswirkungen auf die Betroffenen sind jeweils angemessen zu berücksichtigen.
+<sup>2</sup> Der Kanton kann den Anspruch auf Unterstützung bei den Verwandten geltend machen. In Bezug auf die ungedeckten Kosten der stationären Betreuung in Alters- und Pflegeheimen steht diese Befugnis der pflichtigen Gemeinde (Art. 6a) zu; die Gemeinden können dem Kanton entsprechende Mandate erteilen. Die Auswirkungen auf die Betroffenen sind jeweils angemessen zu berücksichtigen.
 
 <sup>3</sup> In Streitfällen ist Klage beim nach Artikel 329 ZGB zuständigen Gericht einzureichen.
 
@@ -475,13 +476,11 @@ beschliesst:
 
 <sup>1</sup> Der Kanton trägt die Kosten für Unterstützungen von ausländischen Staatsangehörigen ohne Niederlassungsbewilligung. Vorbehalten bleiben die speziellen Bestimmungen des Bundes für die Unterstützung von Asylsuchenden und Flüchtlingen.
 
-### Art. 50 … <a id="art-50"></a>
+### Art. 50–51 … <a id="art-50"></a> <a id="art-51"></a>
 
-### Art. 51 Verträge mit stationären Einrichtungen <a id="art-51"></a>
+### Art. 51a Tarifgenehmigung <a id="art-51a"></a>
 
-<sup>1</sup> Der Regierungsrat kann mit stationären Einrichtungen innerhalb und ausserhalb des Kantons Verträge über die Aufnahme von Personen, die im Kanton Glarus Wohnsitz haben, abschliessen. Ausserdem kann er Vereinbarungen über Baubeiträge, Betriebsbeiträge oder Defizitbeiträge treffen.
-
-<sup>2</sup> Der Regierungsrat kann diese Beitragsgewährungen von Bedingungen und Auflagen, wie insbesondere der Einräumung eines angemessenen Mitspracherechts, abhängig machen.
+<sup>1</sup> Die Tarife innerkantonaler Alters- und Pflegeheime bedürfen der Genehmigung des zuständigen Departements.
 
 ## 8. Verfahren und Rechtsschutz
 
@@ -678,3 +677,12 @@ SBE VI/1 59
 | 04.05.2014 | 01.09.2014 | Art. 39b | Sachüberschrift geänd. | SBE 2014 40 |
 | 04.05.2014 | 01.09.2014 | Art. 39b Abs. 2 | geändert | SBE 2014 40 |
 | 04.05.2014 | 01.09.2014 | Art. 59 Abs. 4 | aufgehoben | SBE 2014 40 |
+| 03.05.2015 | 01.01.2016 | Art. 6a | Sachüberschrift geänd. | SBE 2015 21 |
+| 03.05.2015 | 01.01.2016 | Art. 6a Abs. 1 | geändert | SBE 2015 21 |
+| 03.05.2015 | 01.01.2016 | Art. 6a Abs. 2 | geändert | SBE 2015 21 |
+| 03.05.2015 | 01.01.2016 | Art. 6b Abs. 1, 1. | geändert | SBE 2015 21 |
+| 03.05.2015 | 01.01.2016 | Art. 6b Abs. 1, 1a. | eingefügt | SBE 2015 21 |
+| 03.05.2015 | 01.01.2016 | Art. 6b Abs. 1, 2. | geändert | SBE 2015 21 |
+| 03.05.2015 | 01.01.2016 | Art. 31 Abs. 2 | geändert | SBE 2015 21 |
+| 03.05.2015 | 01.01.2016 | Art. 51 | aufgehoben | SBE 2015 21 |
+| 03.05.2015 | 01.01.2016 | Art. 51a | eingefügt | SBE 2015 21 |
