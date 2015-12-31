@@ -14,11 +14,11 @@
 | [820](820%20Reglement%20%C3%BCber%20die%20Organisation%20des%20Luzerner%20Kantonsspitals%20%28Spitalverordnung%29.md) | Reglement über die Organisation des Luzerner Kantonsspitals | Spitalverordnung | 2006-04-01 | 2012-01-01 |
 | [822](822%20Reglement%20%C3%BCber%20die%20Organisation%20der%20Luzerner%20Psychiatrie.md) | Reglement über die Organisation der Luzerner Psychiatrie |  | 2008-01-01 | 2013-01-01 |
 | [882](882%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20die%20Invalidenversicherung.md) | Gesetz über die Einführung des Bundesgesetzes über die Invalidenversicherung |  | 2003-01-01 | 2013-06-01 |
-| [820a](820a%20Personalreglement%20f%C3%BCr%20das%20Luzerner%20Kantonsspital%20%28Personalreglement%20LUKS%29.md) | Personalreglement für das Luzerner Kantonsspital | Personalreglement LUKS | 2005-01-01 | 2014-01-01 |
+| [820a](820a%20Personalreglement%20f%C3%BCr%20das%20Luzerner%20Kantonsspital%20%28Personalreglement%20LUKS%29.md) | Personalreglement für das Luzerner Kantonsspital | Personalreglement LUKS | 2005-01-01 | 2016-01-01 |
 | [820b](820b%20Reglement%20%C3%BCber%20die%20Rechte%20und%20Pflichten%20der%20Patientinnen%20und%20Patienten%E2%80%A6%20%28Patientenreglement%20LUKS%29.md) | Reglement über die Rechte und Pflichten der Patientinnen und Patienten des Luzerner Kantonsspitals | Patientenreglement LUKS | 1969-01-01 | 2013-01-01 |
 | [820c](820c%20Finanzreglement%20des%20Luzerner%20Kantonsspitals.md) | Finanzreglement des Luzerner Kantonsspitals |  | 2008-01-01 | 2010-09-16 |
-| [820d](820d%20Reglement%20%C3%BCber%20die%20Tarife%20f%C3%BCr%20die%20station%C3%A4re%20und%20ambulante%20Behandlung%E2%80%A6%20%28Tarifreglement%20LUKS%29.md) | Reglement über die Tarife für die stationäre und ambulante Behandlung von Patientinnen und Patienten im Luzerner Kantonsspital | Tarifreglement LUKS | 2008-01-01 | 2015-01-22 |
-| [822a](822a%20Personalreglement%20f%C3%BCr%20die%20Luzerner%20Psychiatrie.md) | Personalreglement für die Luzerner Psychiatrie |  | 2008-01-01 | 2015-01-01 |
+| [820d](820d%20Reglement%20%C3%BCber%20die%20Tarife%20f%C3%BCr%20die%20station%C3%A4re%20und%20ambulante%20Behandlung%E2%80%A6%20%28Tarifreglement%20LUKS%29.md) | Reglement über die Tarife für die stationäre und ambulante Behandlung von Patientinnen und Patienten im Luzerner Kantonsspital | Tarifreglement LUKS | 2008-01-01 | 2016-01-01 |
+| [822a](822a%20Personalreglement%20f%C3%BCr%20die%20Luzerner%20Psychiatrie.md) | Personalreglement für die Luzerner Psychiatrie |  | 2008-01-01 | 2016-01-01 |
 | [822b](822b%20Patientenreglement%20f%C3%BCr%20die%20Luzerner%20Psychiatrie.md) | Patientenreglement für die Luzerner Psychiatrie |  | 2008-02-01 | 2014-07-01 |
 | [822c](822c%20Finanzreglement%20der%20Luzerner%20Psychiatrie.md) | Finanzreglement der Luzerner Psychiatrie |  | 2008-02-01 | 2012-01-01 |
-| [822d](822d%20Tarifreglement%20f%C3%BCr%20die%20Luzerner%20Psychiatrie.md) | Tarifreglement für die Luzerner Psychiatrie |  | 2008-02-01 | 2014-01-01 |
+| [822d](822d%20Tarifreglement%20f%C3%BCr%20die%20Luzerner%20Psychiatrie.md) | Tarifreglement für die Luzerner Psychiatrie |  | 2008-02-01 | 2016-01-01 |
