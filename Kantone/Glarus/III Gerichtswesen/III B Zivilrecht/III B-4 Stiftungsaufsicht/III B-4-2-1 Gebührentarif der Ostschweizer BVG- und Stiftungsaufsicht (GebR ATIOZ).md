@@ -4,7 +4,7 @@ nr: "III B/4/2/1"
 title: "Gebührentarif der Ostschweizer BVG- und Stiftungsaufsicht"
 short: "GebR ATIOZ"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.4.2.1"
-version_date: "2011-01-01"
+version_date: "2016-01-01"
 type: "Interkantonale Vereinbarung"
 adopted: "2025-11-07"
 in_force_since: "2008-01-01"
@@ -13,13 +13,13 @@ source_format: "lexwork"
 
 # Gebührentarif der Ostschweizer BVG- und Stiftungsaufsicht
 
-Vom 26.11.2010 (Stand 01.01.2011)
+Vom 26.11.2010 (Stand 01.01.2016)
 
 Die Verwaltungskommission der Ostschweizer BVG- und Stiftungsaufsicht,
 
-in Anwendung von Artikel 11 Buchstabe h der Interkantonalen Vereinbarung vom 26. September 2005 über die Ostschweizer BVG- und Stiftungsaufsicht[^preamble-1],
+in Anwendung von Artikel 11 Buchstabe h der Interkantonalen Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht[^preamble-1],
 
-erlässt folgenden Tarif:
+erlässt:
 
 [^preamble-1]: GS [III B/4/2](https://gesetze.gl.ch/data/III-B.4.2/de)
 
@@ -29,8 +29,8 @@ erlässt folgenden Tarif:
 
 | Nr. | Franken |
 |---|---|
-| 10 jährliche Berichterstattungen | 500 bis 5000 |
-| 11 Registrierung oder Streichung im Register für berufliche Vorsorge | 300 bis 5000 |
+| 10 jährliche Berichterstattungen | 500 bis 62'500 |
+| 11 Registrierung oder Streichung im Register für berufliche Vorsorge bzw. in der Liste der nicht registrierten Vorsorgeeinrichtungen | 300 bis 5000 |
 | 12 Unterstellung unter die gesetzliche Aufsicht | 300 bis 5000 |
 | 13 Neuschrift der Stiftungsurkunde oder der Statuten | 300 bis 5000 |
 | 14 Zusammenschluss (Fusion) oder Aufhebung | 1‰ des übertragenen Vermögens, wenigstens 300 und höchstens 5000 |
@@ -65,13 +65,13 @@ erlässt folgenden Tarif:
 
 ## Art. 5 Aufhebung bisherigen Rechts <a id="art-5"></a>
 
-<sup>1</sup> Der Gebührentarif vom 19. April 2007 der Ostschweizer BVG- und Stiftungsaufsicht wird aufgehoben.
+<sup>1</sup> Der Gebührentarif vom 26. November 2010 der Ostschweizer BVG- und Stiftungsaufsicht wird per 31. Dezember 2015 aufgehoben.
 
 ## Art. 6 Vollzugsbeginn <a id="art-6"></a>
 
-<sup>1</sup> Dieser Erlass wird ab 1. Januar 2011 angewendet.
+<sup>1</sup> Dieser Erlass wird ab 1. Januar 2016 angewendet.
 
-<sup>2</sup> Dieser Erlass wird nach Artikel 7 der Interkantonalen Vereinbarung vom 26. September 2005 über die Ostschweizer BVG- und Stiftungsaufsicht in den Vereinbarungskantonen publiziert.
+<sup>2</sup> Dieser Erlass wird nach Artikel 7 der Interkantonalen Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht in den Vereinbarungskantonen publiziert.
 
 SBE XII/1 1
 
@@ -80,3 +80,9 @@ SBE XII/1 1
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 26.11.2010 | 01.01.2011 | Erlass | Erstfassung | SBE XII/1 1 |
+| 08.07.2015 | 01.01.2016 | Ingress | geändert | SBE 2015 37 |
+| 08.07.2015 | 01.01.2016 | Art. 1 Abs. 1, Tabelle, "10 jährliche Berichterstattungen" / "Franken" | geändert | SBE 2015 37 |
+| 08.07.2015 | 01.01.2016 | Art. 5 Abs. 1 | geändert | SBE 2015 37 |
+| 08.07.2015 | 01.01.2016 | Art. 6 Abs. 1 | geändert | SBE 2015 37 |
+| 08.07.2015 | 01.01.2016 | Art. 6 Abs. 2 | geändert | SBE 2015 37 |
+| 08.07.2015 | 01.01.2016 | Art. 1 Abs. 1, Tabelle, "11 Registrierung oder Streichung im Register für berufliche Vorsorge bzw. in der Liste der nicht registrierten Vorsorgeeinrichtungen" | umbenannt | SBE 2016 18 |
