@@ -3,7 +3,7 @@ canton: "LU"
 nr: "822a"
 title: "Personalreglement für die Luzerner Psychiatrie"
 link: "https://www.lexfind.ch/fe/de/tol/11662"
-version_date: "2015-01-01"
+version_date: "2016-01-01"
 type: "Reglement"
 in_force_since: "2008-01-01"
 source_format: "pdf"
@@ -11,15 +11,15 @@ source_format: "pdf"
 
 # Nr. 822a Personalreglement für die Luzerner Psychiatrie
 
-## vom 22. November 2007 (Stand 1. Januar 2015)
+## vom 22. November 2007 (Stand 1. Januar 2016)
 
 Der Spitalrat der Luzerner Psychiatrie,
 
-gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_22_november_2007_stand_1_januar_2015-1],
+gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_22_november_2007_stand_1_januar_2016-1],
 
 beschliesst:
 
-[^vom_22_november_2007_stand_1_januar_2015-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_22_november_2007_stand_1_januar_2016-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ### 1 Allgemeine Bestimmung
 
@@ -29,7 +29,12 @@ beschliesst:
 
 <sup>2</sup> Insoweit dieses Reglement keine Bestimmungen enthält, ist das Personalrecht des Kantons Luzern anzuwenden. Ausgenommen von der Anwendung sind gemäss Spitalgesetz § 30, die §§ 3, 42, 43 und 69 des Personalgesetzes vom 26. Juni 2001[^art_1-1].
 
-[^art_1-1]: SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen. * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 2007 620 
+<sup>3</sup> Die Luzerner Psychiatrie untersteht dem Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz) vom 13. März 1964[^art_1-2]. Auf Angestellte, die eine höhere leitende Tätigkeit ausüben, ist das Arbeitsgesetz mit Ausnahme der Vorschriften über den Gesundheitsschutz nicht anwendbar. *
+
+<sup>4</sup> Das Arbeitsgesetz und die dazu gehörigen Verordnungen gelten, sofern dieses Reglement oder das Personalrecht des Kantons Luzern keine oder eine für die Angestellten ungünstigere Regelung enthalten. *
+
+[^art_1-1]: SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_1-2]: SR 822.11 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 2007 620 
 
 ### 2 Personalpolitik
 
@@ -59,19 +64,57 @@ Die Umsetzung dieser Grundsätze ist Aufgabe aller Vorgesetzten und Mitarbeitend
 
 <sup>3</sup> Bei Teilzeitbeschäftigung, Beendigung oder Nichterneuerung des Arbeitsverhältnisses wegen Arbeitsunfähigkeit und beim Altersrücktritt, besteht ein anteilsmässiger Anspruch auf das Dienstaltersgeschenk.
 
+#### § 4a * <a id="art-4a"></a>
+
+Ordentlicher Ferienanspruch und Ferienbezug
+
+<sup>1</sup> Die Angestellten haben jedes Kalenderjahr Anspruch auf folgende Ferien: Massgebendes Alter: <sup>Ferienanspruch:</sup> bis 20 30 Arbeitstage ab 21 25 Arbeitstage ab 50 30 Arbeitstage ab 60 34 Arbeitstage
+
+<sup>2</sup> Die Ferien müssen grundsätzlich im laufenden Kalenderjahr bezogen werden. Die Vorgesetzten können der oder dem Angestellten die Übertragung eines Restanspruchs bis Ende Juni des folgenden Jahres aus besonderen Gründen bewilligen.
+
+<sup>3</sup> Im Übrigen gelten die Bestimmungen des kantonalen Personalrechts zu den Ferien.
+
+#### § 4b * <a id="art-4b"></a>
+
+Arbeitsfreie Tage
+
+<sup>1</sup> Arbeitsfrei sind: a. Sonntage, b. Neujahr, Berchtoldstag, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Fronleichnam, 1. August, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis, Weihnachten, Stephanstag.
+
+#### § 4c * <a id="art-4c"></a>
+
+Arbeitszeitsaldo
+
+<sup>1</sup> Ein positiver oder negativer Arbeitszeitsaldo errechnet sich aus der Differenz zwischen der tatsächlich geleisteten und der täglichen Soll-Arbeitszeit.
+
+<sup>2</sup> Der positive Arbeitszeitsaldo darf Ende Jahr 75 Stunden nicht überschreiten. Ein höherer Saldo ist weder vom Dezember auf den Januar übertragbar noch wird er ausbezahlt. In begründeten Fällen kann die Direktion Ausnahmen bewilligen.
+
+<sup>3</sup> Der negative Arbeitszeitsaldo darf Ende Jahr 50 Stunden nicht überschreiten. In begründeten Fällen kann die Direktorin oder der Direktor Ausnahmen oder im Einvernehmen mit den Angestellten unbesoldeten Urlaub bewilligen.
+
+#### § 4d * <a id="art-4d"></a>
+
+Überstunden
+
+<sup>1</sup> Als Überstunden gilt die Arbeitszeit, die bei der Arbeit nach Dienstplan oder bei Schichtbetrieb auf Anordnung der vorgesetzten Person oder mit nachträglicher Bewilligung innert Monatsfrist, über die persönliche Arbeitsverpflichtung hinaus geleistet wird. Die oder der Angestellte ist verpflichtet, in besonderen Fällen Überstunden in zumutbarem Ausmass zu leisten.
+
+<sup>2</sup> Überstunden sind durch Freizeit im gleichen Ausmass auszugleichen, sobald das betrieblich möglich ist. In begründeten Fällen ist auch eine Vergütung der Überstunden möglich, die ohne Zuschlag geleistet wird.
+
+<sup>3</sup> Der Anspruch auf Ausgleich oder Vergütung muss spätestens ein Jahr nach der Leistung der Überstunden geltend gemacht werden.
+
 #### § 5 Personalhilfsfonds <a id="art-5"></a>
 
 <sup>1</sup> Die Luzerner Psychiatrie führt einen Personalhilfsfonds.
 
 <sup>2</sup> Aus dem Fonds können bei sozialer Not, in Härtefällen, als Prozesshilfe oder zur Deckung schwerwiegender materieller Schäden finanzielle Leistungen gewährt werden.
 
+<sup>3</sup> Die Direktorin oder der Direktor kann ausserhalb des Personalhilfsfonds finanzielle Leistungen für ausgewiesene nicht gedeckte Kosten von Polizei- und Strafverfahren gewähren, die im Zusammenhang mit ihrer Tätigkeit bei der Luzerner Psychiatrie stehen. *
+
 #### § 6 Führung des Personalhilfsfonds <a id="art-6"></a>
 
 <sup>1</sup> Die Sozialversicherungsprämien werden jeweils von der Besoldung abgezogen. Soweit sie zufolge Leistungen Dritter bei Arbeitsverhinderung den Sozialversicherungen nicht geschuldet sind, werden sie teilweise für Massnahmen zugunsten des Personals verwendet und teilweise dem Personalhilfsfonds zugewiesen. Der Spitalrat bestimmt jährlich die Anteile.
 
-<sup>2</sup> Die Direktorin oder der Direktor wählt auf Amtsdauer eine Fonds-Kommission. Diese besteht aus je einer Vertretung des Personaldienstes und der Personalkommission sowie einer Vertretung des zuständigen Bereichs.
+<sup>2</sup> Die Direktorin oder der Direktor wählt auf Amtsdauer eine Fonds-Kommission. Diese besteht aus je einer Vertretung des Personalmanagements und der Personalkommission sowie einer Vertretung des zuständigen Bereichs. *
 
-<sup>3</sup> Die Fonds-Kommission begutachtet die Hilfsgesuche und stellt Antrag. Über Gesuche um Leistungen bis 10 000 Franken entscheidet die Leitung des Personaldienstes, bis 50 000 Franken die Direktorin oder der Direktor und über höhere Leistungen der Spitalrat. Die Entscheide werden vom Personaldienst vollzogen.
+<sup>3</sup> Die Fonds-Kommission begutachtet die Hilfsgesuche und stellt Antrag. Über Gesuche um Leistungen bis 10 000 Franken entscheidet die Leitung des Personalmanagements, bis 50 000 die Direktorin oder der Direktor und über höhere Leistungen der Spitalrat. Die Entscheide werden vom Personalmanagement vollzogen. *
 
 #### § 7 Leistungen des Personalhilfsfonds <a id="art-7"></a>
 
@@ -81,33 +124,15 @@ Die Umsetzung dieser Grundsätze ist Aufgabe aller Vorgesetzten und Mitarbeitend
 
 #### § 7a * <a id="art-7a"></a>
 
-Ordentlicher Ferienanspruch und Ferienbezug
-
-<sup>1</sup> Die Angestellten haben jedes Kalenderjahr Anspruch auf folgende Ferien:
-
-Massgebendes Alter: <sup>Ferienanspruch:</sup> bis 20 30 Arbeitstage ab 21 25 Arbeitstage ab 50 30 Arbeitstage ab 60 34 Arbeitstage
-
-<sup>2</sup> Die Ferien müssen grundsätzlich im laufenden Kalenderjahr bezogen werden. Die Vorgesetzten können der oder dem Angestellten die Übertragung eines Restanspruchs bis Ende Juni des folgenden Jahres aus besonderen Gründen bewilligen.
-
-<sup>3</sup> Im Übrigen gelten die Bestimmungen des kantonalen Personalrechts zu den Ferien.
+…
 
 #### § 7b * <a id="art-7b"></a>
 
-Arbeitsfreie Tage
-
-<sup>1</sup> Arbeitsfrei sind: a. Sonntage, b. Neujahr, Berchtoldstag, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Fronleichnam, 1. August, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis, Weihnachten, Stephanstag.
+…
 
 #### § 7c * <a id="art-7c"></a>
 
-Arbeitszeitsaldo
-
-<sup>1</sup> Ein positiver oder negativer Arbeitszeitsaldo errechnet sich aus der Differenz zwischen der tatsächlich geleisteten und der täglichen Soll-Arbeitszeit.
-
-<sup>2</sup> Der positive Arbeitszeitsaldo darf Ende Jahr 75 Stunden nicht überschreiten. Ein höherer Saldo ist weder vom Dezember auf den Januar übertragbar noch wird er ausbezahlt. In begründeten Fällen kann die Direktion Ausnahmen bewilligen.
-
-<sup>3</sup> Der negative Arbeitszeitsaldo darf Ende Jahr 50 Stunden nicht überschreiten.
-
-In begründeten Fällen kann die Direktion Ausnahmen oder im Einvernehmen mit den Angestellten unbesoldeten Urlaub bewilligen.
+…
 
 ### 5 Verschiedene Bestimmungen
 
@@ -125,17 +150,31 @@ In begründeten Fällen kann die Direktion Ausnahmen oder im Einvernehmen mit de
 
 <sup>1</sup> Der Spitalrat kann eine Zusatzvorsorge für leitende Angestellte abschliessen.
 
+#### § 10a * <a id="art-10a"></a>
+
+Krankentaggeldversicherung
+
+<sup>1</sup> Die Direktorin oder der Direktor kann für die Lohnfortzahlung bei Krankheit eine Krankentaggeldversicherung abschliessen.
+
+#### § 10b * <a id="art-10b"></a>
+
+Anerkennung
+
+<sup>1</sup> Die Direktorin oder der Direktor kann den Angestellten bei ausserordentlichem Engagement oder Erfolg eine Anerkennung in Form von Naturalleistungen im Wert von maximal 500 Franken gewähren.
+
+<sup>2</sup> Die Anerkennung ist ereignisbezogen und kann zu einem beliebigen Zeitpunkt ausgerichtet werden.
+
 ### 6 Zuständigkeit
 
 #### § 11 Wahl und Entlassung <a id="art-11"></a>
 
 <sup>1</sup> Zuständig für die Anstellung und die Entlassung von Chefärztinnen und -ärzten ist der Spitalrat auf Antrag der Direktorin oder des Direktors.
 
-<sup>2</sup> Für die Anstellung und Entlassung aller übrigen Mitarbeitenden ist die Direktorin oder der Direktor zuständig. Sie oder er kann die Kompetenz mit Ausnahme der Co-Chefärztinnen und -ärzte sowie der Leitenden Ärztinnen und Ärzte dem Personaldienst delegieren.
+<sup>2</sup> Für die Anstellung und Entlassung aller übrigen Mitarbeiter ist die Direktorin oder der Direktor zuständig. Sie oder er kann die Kompetenz mit Ausnahme der Co-Chefärztinnen und -ärzte sowie der Leitenden Ärztinnen und Ärzte dem Personalmanagement delegieren. *
 
 #### § 12 Übrige Personalentscheide <a id="art-12"></a>
 
-<sup>1</sup> Zuständige Behörde für die übrigen Personalentscheide ist die Direktorin oder der Direktor. Sie oder er kann die Befugnis an den Personaldienst delegieren.
+<sup>1</sup> Zuständige Behörde für die übrigen Personalentscheide ist die Direktorin oder der Direktor. Sie oder er kann die Befugnis an das Personalmanagement delegieren. *
 
 ### 7 Sonderbestimmungen
 
@@ -152,16 +191,44 @@ In begründeten Fällen kann die Direktion Ausnahmen oder im Einvernehmen mit de
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 22.11.2007 | 01.01.2008 | Erstfassung | G 2007 620 |
+| § 1 Abs. 3 | 12.11.2015 | 01.01.2016 | eingefügt | G 2015 324 |
+| § 1 Abs. 4 | 12.11.2015 | 01.01.2016 | eingefügt | G 2015 324 |
+
+#### § 4a <sup>12.11.2015</sup> <sup>01.01.2016</sup> <sup>eingefügt</sup> <sup>G 2015 324</sup> <a id="art-4a-2"></a>
+
+#### § 4b <sup>12.11.2015</sup> <sup>01.01.2016</sup> <sup>eingefügt</sup> <sup>G 2015 324</sup> <a id="art-4b-2"></a>
+
+#### § 4c <sup>12.11.2015</sup> <sup>01.01.2016</sup> <sup>eingefügt</sup> <sup>G 2015 324</sup> <a id="art-4c-2"></a>
+
+#### § 4d <sup>12.11.2015</sup> <sup>01.01.2016</sup> <sup>eingefügt</sup> <sup>G 2015 324</sup> <a id="art-4d-2"></a>
+
+| § 5 Abs. 3 | 12.11.2015 | 01.01.2016 | eingefügt | G 2015 324 |
+|---|---|---|---|---|
+| § 6 Abs. 2 | 12.11.2015 | 01.01.2016 | geändert | G 2015 324 |
+| § 6 Abs. 3 | 12.11.2015 | 01.01.2016 | geändert | G 2015 324 |
 
 #### § 7a <sup>21.11.2013</sup> <sup>01.01.2014</sup> <sup>eingefügt</sup> <sup>G 2013 592</sup> <a id="art-7a-2"></a>
 
+#### § 7a <sup>12.11.2015</sup> <sup>01.01.2016</sup> <sup>aufgehoben</sup> <sup>G 2015 324</sup> <a id="art-7a-3"></a>
+
 #### § 7b <sup>21.11.2013</sup> <sup>01.01.2014</sup> <sup>eingefügt</sup> <sup>G 2013 592</sup> <a id="art-7b-2"></a>
+
+#### § 7b <sup>12.11.2015</sup> <sup>01.01.2016</sup> <sup>aufgehoben</sup> <sup>G 2015 324</sup> <a id="art-7b-3"></a>
 
 #### § 7c <sup>21.11.2013</sup> <sup>01.01.2014</sup> <sup>eingefügt</sup> <sup>G 2013 592</sup> <a id="art-7c-2"></a>
 
-| Anhang 1 | 13.11.2014 | 01.01.2015 | Inhalt geändert | G 2014 386 |
+#### § 7c <sup>12.11.2015</sup> <sup>01.01.2016</sup> <sup>aufgehoben</sup> <sup>G 2015 324</sup> <a id="art-7c-3"></a>
+
+#### § 10a <sup>12.11.2015</sup> <sup>01.01.2016</sup> <sup>eingefügt</sup> <sup>G 2015 324</sup> <a id="art-10a-2"></a>
+
+#### § 10b <sup>12.11.2015</sup> <sup>01.01.2016</sup> <sup>eingefügt</sup> <sup>G 2015 324</sup> <a id="art-10b-2"></a>
+
+| § 11 Abs. 2 | 12.11.2015 | 01.01.2016 | geändert | G 2015 324 |
 |---|---|---|---|---|
+| § 12 Abs. 1 | 12.11.2015 | 01.01.2016 | geändert | G 2015 324 |
+| Anhang 1 | 13.11.2014 | 01.01.2015 | Inhalt geändert | G 2014 386 |
 | Anhang 1 | 18.12.2014 | 01.01.2015 | Inhalt geändert | G 2015 14 |
+| Anhang 1 | 12.11.2015 | 01.01.2016 | Inhalt geändert | G 2015 324 |
 
 Änderungstabelle - nach Beschlussdatum
 
@@ -173,12 +240,29 @@ In begründeten Fällen kann die Direktion Ausnahmen oder im Einvernehmen mit de
 | 21.11.2013 | 01.01.2014 | § 7c | eingefügt | G 2013 592 |
 | 13.11.2014 | 01.01.2015 | Anhang 1 | Inhalt geändert | G 2014 386 |
 | 18.12.2014 | 01.01.2015 | Anhang 1 | Inhalt geändert | G 2015 14 |
+| 12.11.2015 | 01.01.2016 | § 1 Abs. 3 | eingefügt | G 2015 324 |
+| 12.11.2015 | 01.01.2016 | § 1 Abs. 4 | eingefügt | G 2015 324 |
+| 12.11.2015 | 01.01.2016 | § 4a | eingefügt | G 2015 324 |
+| 12.11.2015 | 01.01.2016 | § 4b | eingefügt | G 2015 324 |
+| 12.11.2015 | 01.01.2016 | § 4c | eingefügt | G 2015 324 |
+| 12.11.2015 | 01.01.2016 | § 4d | eingefügt | G 2015 324 |
+| 12.11.2015 | 01.01.2016 | § 5 Abs. 3 | eingefügt | G 2015 324 |
+| 12.11.2015 | 01.01.2016 | § 6 Abs. 2 | geändert | G 2015 324 |
+| 12.11.2015 | 01.01.2016 | § 6 Abs. 3 | geändert | G 2015 324 |
+| 12.11.2015 | 01.01.2016 | § 7a | aufgehoben | G 2015 324 |
+| 12.11.2015 | 01.01.2016 | § 7b | aufgehoben | G 2015 324 |
+| 12.11.2015 | 01.01.2016 | § 7c | aufgehoben | G 2015 324 |
+| 12.11.2015 | 01.01.2016 | § 10a | eingefügt | G 2015 324 |
+| 12.11.2015 | 01.01.2016 | § 10b | eingefügt | G 2015 324 |
+| 12.11.2015 | 01.01.2016 | § 11 Abs. 2 | geändert | G 2015 324 |
+| 12.11.2015 | 01.01.2016 | § 12 Abs. 1 | geändert | G 2015 324 |
+| 12.11.2015 | 01.01.2016 | Anhang 1 | Inhalt geändert | G 2015 324 |
 
 1
 
 Anhang 1
 
-(Stand 01.01.2015)
+(Stand 01.01.2016)
 
 ## Sonderbestimmungen für Ärztinnen und Ärzte
 
@@ -383,9 +467,7 @@ Im Übrigen gelten für die Co-Chefärztinnen und -ärzte und die Leitenden Ärz
 
 <sup>2</sup> Der Spitalrat erteilt die Bewilligung zur privatärztlichen Tätigkeit. Damit erhalten die Bewilligungsinhaberinnen und -inhaber die Befugnis, im Namen und auf Rechnung der Luzerner Psychiatrie privatärztliche Leistungen zu erbringen. Die Bewilligung kann sachlich und zeitlich eingeschränkt werden.
 
-<sup>3</sup> Die privatärztliche Tätigkeit erstreckt sich auf 9
-
-a. die stationäre Behandlung von Patientinnen und Patienten der I. und II. Klasse der Privatabteilung, b. die ambulante Behandlung von Patientinnen und Patienten der privaten Sprechstunde, der Konsilien und konsiliarischen Beratungen, c. die Erstattung von Gutachten. Die Arzneimittelabgabe ist keine privatärztliche Tätigkeit.
+<sup>3</sup> Die privatärztliche Tätigkeit erstreckt sich auf a. die stationäre Behandlung von Patientinnen und Patienten der I. und II. Klasse der Privatabteilung, b. die ambulante Behandlung von Patientinnen und Patienten der privaten Sprechstunde, der Konsilien und konsiliarischen Beratungen, c. die Erstattung von Gutachten. Die Arzneimittelabgabe ist keine privatärztliche Tätigkeit.
 
 <sup>4</sup> Die Bewilligungsinhaberinnen und -inhaber haben die privatärztliche Tätigkeit in den Räumen, mit den Einrichtungen und dem Personal ihres Zuständigkeitsbereiches auszuüben. Vorbehalten bleiben Konsilien und konsiliarische Beratungen.
 
@@ -401,11 +483,7 @@ a. die stationäre Behandlung von Patientinnen und Patienten der I. und II. Klas
 
 <sup>1</sup> Das Arbeitsverhältnis ist öffentlich-rechtlich im Sinn von § 5 des Personalgesetzes. Es wird in der Regel durch Wahl und deren Annahme begründet.
 
-<sup>2</sup> Das Arbeitsverhältnis ist in der Regel befristet und kann verlängert oder in ein unbefristetes Arbeitsverhältnis umgewandelt werden. Wird das Arbeitsverhältnis nach Ablauf von fünf Jahren verlängert, hat es die Wirkung eines unbefristeten Arbeitsverhältnisses.
-
-<sup>3</sup> In der Regel gelten die ersten drei Monate des befristeten und des unbefristeten Arbeitsverhältnisses als Probezeit. Die Probezeit entfällt in der Regel bei der Verlängerung oder Umgestaltung.
-
-<sup>4</sup> Das Arbeitsverhältnis kann in besonderen Fällen mit öffentlich-rechtlichem Vertrag begründet werden. Dieser kann hinsichtlich des Besoldungsanspruchs, der Vergütungen, der Arbeitszeit, der Ferien, der beruflichen Vorsorge sowie der Beendigung des Arbeitsverhältnisses vom Personalreglement und vom Personalgesetz abweichen. 10
+<sup>2</sup> Das Arbeitsverhältnis ist in der Regel unbefristet und kann in ein befristetes Arbeitsverhältnis umgewandelt werden. 10
 
 ### 2 Rechte und Pflichten
 
@@ -419,11 +497,11 @@ Die Besoldung richtet sich nach der Besoldungsordnung für das Staatspersonal vo
 
 2.3 Einreihung und Lohnfestlegung
 
-<sup>1</sup> Die Funktion Oberärztin/Oberarzt wird der Funktionskette «Leitung spezialisierter Fachbereich» zugeordnet.
+<sup>1</sup> Die Funktion Oberärztin/Oberarzt wird der Funktionskette «Führung spezialisierter Fachbereich» zugeordnet.
 
 <sup>2</sup> Der Lohn wird unter Berücksichtigung des Anforderungsprofils der Stelle, der anrechenbaren Erfahrung aus bisherigen Tätigkeiten und des internen Quervergleichs festgelegt.
 
-<sup>3</sup> Die Vergütungen für Pikettdienst gemäss § 19 Absatz 4 der Besoldungsverordnung können auch in pauschaler Form entrichtet werden.
+<sup>3</sup> Die Vergütungen für Überstunden, Nacht- und Sonntagsarbeit sowie für Pikettdienst können auch in pauschaler Form entrichtet werden.
 
 2.4 Zulage
 
@@ -435,15 +513,13 @@ Auf den gemäss 2.3 festgelegten Lohn wird aufgrund der längeren Arbeitszeit ei
 
 <sup>2</sup> Kann aufgrund der Beschäftigungsdauer keine Beurteilung vorgenommen werden, setzt die Direktorin oder der Direktor die Lohnveränderung innerhalb der Lohnklasse nach der Entwicklung der nutzbaren Erfahrung fest. 11
 
-2.6 Vergütungen
-
-Die §§ 16–19 der Besoldungsverordnung für das Staatspersonal kommen mit Ausnahme von § 16 Absätze 2 und 3 sowie § 19 Absätze 1–3 nicht zur Anwendung.
+2.6 …
 
 2.7 Arbeitszeit
 
 <sup>1</sup> Die Arbeitszeit und der Pikettdienst richten sich nach den Bestimmungen der Personalverordnung vom 24. September 2002[^2_rechte_und_pflichten-3] und der Besoldungsverordnung für das Staatspersonal, sofern nichts anderes geregelt ist.
 
-<sup>2</sup> Die allgemeine wöchentliche Arbeitszeit beträgt im Jahresdurchschnitt 50 Stunden. Ende Kalenderjahr wird ein Arbeitszeitsaldo in dem Ausmass geschuldet beziehungsweise gutgeschrieben, um das die durchschnittliche Jahresarbeitszeit von 45 Stunden pro Woche unterschritten beziehungsweise von 55 Stunden pro Woche übertroffen wird. Die Direktorin oder der Direktor kann bezüglich Arbeitszeit Sonderbestimmungen erlassen.
+<sup>2</sup> Die allgemeine wöchentliche Arbeitszeit beträgt im Jahresdurchschnitt 48 Stunden. Die Direktorin oder der Direktor kann bezüglich der Arbeitszeit Sonderbestimmungen erlassen.
 
 <sup>3</sup> Die allfällige Ausgleichung des positiven oder negativen Arbeitszeitsaldos über die Besoldung berechnet sich auf der Basis der allgemeinen wöchentlichen Arbeitszeit.
 
@@ -483,9 +559,7 @@ Das Anstellungsverhältnis zwischen der Luzerner Psychiatrie und der Spitalfach�
 
 Die Chefärztin oder der Chefarzt erstellen eine Stellenbeschreibung für ihre Spitalfachärztinnen und -ärzte. Darin werden insbesondere das Fachgebiet und die Unterstellung geregelt. Die Stellenbeschreibung ist dem Antrag auf Wahl einer Spitalfachärztin oder eines Spitalfacharztes beizulegen.
 
-2.2 Besoldung
-
-Die Besoldung der Spitalfachärztinnen und -ärzte richtet sich nach den Funktionsketten «Spezialisierte Fachbearbeitung» und «Leitung spezialisierter Fachbereich» des Anhangs 1 der Besoldungsverordnung für das Staatspersonal.
+2.2 Besoldung Die Besoldung der Spitalfachärztinnen und -ärzte richtet sich nach den Funktionsketten «Hochspezialisierte Fachberatung» des Anhangs 1 der Besoldungsverordnung für das Staatspersonal.
 
 2.3 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
@@ -523,17 +597,13 @@ Die Löhne der Assistenzärztinnen und -ärzte steigen innerhalb des Lohnbandes 
 
 <sup>2</sup> ... 14
 
-2.5 Vergütungen
-
-<sup>1</sup> Die Vergütungen richten sich nach den zwingenden Vorschriften des Arbeitsgesetzes. Die §§ 16–19 der Besoldungsverordnung für das Staatspersonal kommen mit Ausnahme von § 16 Absätze 2 und 3 sowie § 19 Absätze 1 und 2 nicht zur Anwendung.
-
-<sup>2</sup> Arbeitsbereitschaft in der Klinik gilt als Arbeitszeit. Die Wahlbehörde kann im Wahlbeschluss festlegen, dass für arbeitsfreie Zeit ab einer halben Stunde bei Arbeitsbereitschaft in der Klinik der Lohn um einen bestimmten Prozentsatz reduziert wird, höchstens aber um 30 Prozent.
+2.5 …
 
 2.6 Arbeits- und Ruhezeit
 
-<sup>1</sup> Die Arbeits- und Ruhezeiten sowie die Pikettdienstregelungen richten sich nach den Bestimmungen des Arbeitsgesetzes.
+<sup>1</sup> …
 
-<sup>2</sup> Die Direktorin / der Direktor legt die Soll-Arbeitszeit bereichsweise zwischen 42 und 50 Stunden pro Woche fest.
+<sup>2</sup> Die Direktorin oder der Direktor legt die Soll-Arbeitszeit bereichsweise zwischen 42 und 50 Stunden pro Woche fest.
 
 <sup>3</sup> Bei Beendigung des Arbeitsverhältnisses ist ein Arbeitszeitsaldo in dem Ausmass geschuldet, um den er die durchschnittliche Jahresarbeitszeit von 42 Stunden pro Woche unterschreitet beziehungsweise 50 Stunden pro Woche übertrifft.
 

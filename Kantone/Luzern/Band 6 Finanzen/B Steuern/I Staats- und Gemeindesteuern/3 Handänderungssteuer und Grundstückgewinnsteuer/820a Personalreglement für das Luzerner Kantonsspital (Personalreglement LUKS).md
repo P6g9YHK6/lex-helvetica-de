@@ -4,7 +4,7 @@ nr: "820a"
 title: "Personalreglement für das Luzerner Kantonsspital"
 short: "Personalreglement LUKS"
 link: "https://www.lexfind.ch/fe/de/tol/11145"
-version_date: "2014-01-01"
+version_date: "2016-01-01"
 type: "Reglement"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 820a Personalreglement für das Luzerner Kantonsspital
 
-## vom 20. November 2007 (Stand 1. Januar 2014)
+## vom 20. November 2007 (Stand 1. Januar 2016)
 
 Der Spitalrat des Luzerner Kantonsspitals,
 
-gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_20_november_2007_stand_1_januar_2014-1],
+gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_20_november_2007_stand_1_januar_2016-1],
 
 beschliesst:
 
-[^vom_20_november_2007_stand_1_januar_2014-1]: SRL Nr. 800a
+[^vom_20_november_2007_stand_1_januar_2016-1]: SRL Nr. 800a
 
 ### 1 Allgemeine Bestimmung
 
@@ -30,8 +30,13 @@ beschliesst:
 
 <sup>2</sup> Insoweit dieses Reglement keine Bestimmungen enthält, ist das Personalrecht des Kantons Luzern anzuwenden. Ausgenommen von der Anwendung sind die §§ 3, 42, 43 und 69 des Personalgesetzes vom 26. Juni 2001[^art_1-2].
 
+<sup>3</sup> Angestellte des Luzerner Kantonsspitals sind mit Ausnahme der Angestellten, die eine höhere leitende Tätigkeit ausüben, der eidgenössischen Arbeitsgesetzgebung unterstellt. Der Spitalrat bestimmt, welches höhere leitende Tätigkeiten sind. *
+
+<sup>4</sup> Das Arbeitsgesetz[^art_1-3] und die dazugehörigen Verordnungen gelten subsidiär, sofern dieses Reglement oder das Personalrecht des Kantons Luzern keine oder eine für die Angestellten ungünstigere Regelung enthalten. *
+
 [^art_1-1]: SRL Nr. 800a
-[^art_1-2]: SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen. * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 2007 574 
+[^art_1-2]: SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_1-3]: SR 822.11 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 2007 574 
 
 ### 2 Personalpolitik
 
@@ -63,25 +68,15 @@ Die Umsetzung dieser Grundsätze ist Aufgabe aller Vorgesetzten und Mitarbeitend
 
 #### § 4a * <a id="art-4a"></a>
 
-Ruhezeit
-
-<sup>1</sup> Den Angestellten ist eine tägliche Ruhezeit von mindestens elf aufeinanderfolgenden Stunden zu gewähren.
-
-<sup>2</sup> Die Ruhezeit kann einmal in der Woche bis auf acht Stunden herabgesetzt werden, sofern die Dauer von elf Stunden im Durchschnitt von zwei Wochen eingehalten wird.
+…
 
 #### § 4b * <a id="art-4b"></a>
 
-Nachtarbeit
-
-<sup>1</sup> Die Angestellten dürfen während maximal sieben aufeinanderfolgenden Nächten für Nachtarbeit eingesetzt werden. Ein Einsatz, der Nachtarbeit umfasst, darf mit Einschluss der Pausen den Zeitraum von 13 Stunden nicht überschreiten.
-
-<sup>2</sup> Die Ruhezeit nach geleisteter Nachtarbeit beträgt 11 Stunden. Im Anschluss an zwei bis fünf Tage Nachtarbeit ist den Angestellten eine ununterbrochene Ruhezeit von 48 Stunden und nach sechs bis sieben Tagen Nachtarbeit eine Ruhezeit von 83 Stunden zu gewähren.
+…
 
 #### § 4c * <a id="art-4c"></a>
 
-Pikettdienst am Arbeitsplatz
-
-<sup>1</sup> Pikettdienst am Arbeitsplatz, der wegen der kurzen Interventionszeit am Arbeitsplatz geleistet wird, wird pro Stunde mit 20 Franken vergütet. Dieser Piketteinsatz wird von der zuständigen vorgesetzten Stelle angeordnet. Bei Bedarf ist den Angestellten ein Zimmer zur Verfügung zu stellen. Vor und im Anschluss an diesen Pikettdienst muss den Angestellten eine Ruhezeit von mindestens elf Stunden gewährt werden.
+…
 
 #### § 4d * <a id="art-4d"></a>
 
@@ -123,7 +118,7 @@ Arbeitszeitsaldo
 
 <sup>1</sup> Als Überstunden gilt die Arbeitszeit, die bei der Arbeit nach Dienstplan oder Schichtplan auf Anordnung durch die vorgesetzte Person, oder mit nachträglicher Bewilligung innert nützlicher Frist, über die persönliche Arbeitsverpflichtung hinaus geleistet wird. Die oder der Angestellte ist verpflichtet, in besonderen Fällen Überstunden in zumutbarem Ausmass zu leisten.
 
-<sup>2</sup> Überstunden sind durch Freizeit im gleichen Ausmass auszugleichen, sobald das betrieblich möglich ist. In begründeten Fällen ist auch eine Auszahlung mit Zuschlag von 25 Prozent möglich. *
+<sup>2</sup> Überstunden sind durch Freizeit im gleichen Ausmass auszugleichen, sobald das betrieblich möglich ist. In begründeten Fällen ist auch eine Auszahlung möglich, die ohne Zuschlag geleistet wird. *
 
 <sup>3</sup> Der Anspruch auf Ausgleich oder Auszahlung muss spätestens ein Jahr nach der Leistung der Überstunden geltend gemacht werden.
 
@@ -185,6 +180,40 @@ Leistungsklasse
 
 <sup>1</sup> Auf der Basis der individuellen Leistungsbeurteilung ist die Beförderung in eine Leistungsklasse möglich, welche eine Lohnklasse höher ist als die zugeordnete Lohnklasse einer Funktion.
 
+#### § 10d * <a id="art-10d"></a>
+
+Funktionszulage
+
+<sup>1</sup> Den Angestellten kann eine Funktionszulage bis zu 25 Prozent des Lohns zugesprochen werden, wenn ihnen besonders qualifizierte Arbeiten oder eine zusätzliche Verantwortung übertragen werden, die nicht mit ihrer Stelle verbunden sind.
+
+<sup>2</sup> Die Höhe der Funktionszulage wird durch die entstehende Mehrbelastung, die zusätzliche Verantwortung sowie den Wert der zusätzlichen Arbeit bestimmt.
+
+<sup>3</sup> Die Funktionszulage wird in der Regel jeweils auf maximal zwei Jahre befristet. Sie wird erneuert, solange die damit verbundenen zusätzlichen Arbeiten oder die zusätzliche Verantwortung übertragen bleiben. Werden diese wesentlich verändert, kann die Zulage angepasst werden.
+
+#### § 10e * <a id="art-10e"></a>
+
+Arbeitsmarktzulage
+
+<sup>1</sup> Den Angestellten kann eine Arbeitsmarktzulage zur Gewinnung oder Erhaltung bis zu 25 Prozent des Lohns zugesprochen werden.
+
+<sup>2</sup> Die Zulage kann befristet oder unbefristet zugesprochen werden. Bei unbefristeten Zulagen wird regelmässig, mindestens jedoch alle zwei Jahre, geprüft, ob die Voraussetzungen noch erfüllt sind.
+
+#### § 10f * <a id="art-10f"></a>
+
+Leistungszulage
+
+<sup>1</sup> Den Angestellten kann eine Leistungszulage bis zu 25 Prozent des Lohns für ausserordentliche Leistungen, welche nicht bereits mit der individuellen Lohnanpassung abgegolten sind, ausgerichtet werden.
+
+<sup>2</sup> Die Zulage ist ereignisbezogen und kann zu einem beliebigen Zeitpunkt ausgerichtet werden.
+
+#### § 10g * <a id="art-10g"></a>
+
+Anerkennung in Form von Naturalleistungen
+
+<sup>1</sup> Den Angestellten kann bei ausserordentlichem Engagement oder Erfolg eine Anerkennung in Form von Naturalleistungen im Wert von maximal 500 Franken gewährt werden.
+
+<sup>2</sup> Die Anerkennung ist ereignisbezogen und kann zu einem beliebigen Zeitpunkt ausgerichtet werden.
+
 ### 6 Zuständigkeit
 
 #### § 11 Wahl und Entlassung <a id="art-11"></a>
@@ -212,12 +241,20 @@ Leistungsklasse
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 20.11.2007 | 01.01.2008 | Erstfassung | G 2007 574 |
+| § 1 Abs. 3 | 18.06.2015 | 01.01.2016 | eingefügt | G 2015 217 |
+| § 1 Abs. 4 | 18.06.2015 | 01.01.2016 | eingefügt | G 2015 217 |
 
 #### § 4a <sup>08.11.2012</sup> <sup>01.07.2013</sup> <sup>eingefügt</sup> <sup>G 2012 312</sup> <a id="art-4a-2"></a>
 
+#### § 4a <sup>18.06.2015</sup> <sup>01.01.2016</sup> <sup>aufgehoben</sup> <sup>G 2015 217</sup> <a id="art-4a-3"></a>
+
 #### § 4b <sup>08.11.2012</sup> <sup>01.07.2013</sup> <sup>eingefügt</sup> <sup>G 2012 312</sup> <a id="art-4b-2"></a>
 
+#### § 4b <sup>18.06.2015</sup> <sup>01.01.2016</sup> <sup>aufgehoben</sup> <sup>G 2015 217</sup> <a id="art-4b-3"></a>
+
 #### § 4c <sup>08.11.2012</sup> <sup>01.01.2013</sup> <sup>eingefügt</sup> <sup>G 2012 312</sup> <a id="art-4c-2"></a>
+
+#### § 4c <sup>18.06.2015</sup> <sup>01.01.2016</sup> <sup>aufgehoben</sup> <sup>G 2015 217</sup> <a id="art-4c-3"></a>
 
 #### § 4d <sup>08.11.2012</sup> <sup>01.01.2013</sup> <sup>eingefügt</sup> <sup>G 2012 312</sup> <a id="art-4d-2"></a>
 
@@ -234,6 +271,7 @@ Leistungsklasse
 
 | § 4h Abs. 2 | 19.12.2013 | 01.01.2014 | geändert | G 2014 10 |
 |---|---|---|---|---|
+| § 4h Abs. 2 | 18.06.2015 | 01.01.2016 | geändert | G 2015 217 |
 
 #### § 10a <sup>08.11.2012</sup> <sup>01.01.2013</sup> <sup>eingefügt</sup> <sup>G 2012 312</sup> <a id="art-10a-2"></a>
 
@@ -241,8 +279,17 @@ Leistungsklasse
 
 #### § 10c <sup>08.11.2012</sup> <sup>01.01.2013</sup> <sup>eingefügt</sup> <sup>G 2012 312</sup> <a id="art-10c-2"></a>
 
+#### § 10d <sup>18.06.2015</sup> <sup>01.01.2016</sup> <sup>eingefügt</sup> <sup>G 2015 217</sup> <a id="art-10d-2"></a>
+
+#### § 10e <sup>18.06.2015</sup> <sup>01.01.2016</sup> <sup>eingefügt</sup> <sup>G 2015 217</sup> <a id="art-10e-2"></a>
+
+#### § 10f <sup>18.06.2015</sup> <sup>01.01.2016</sup> <sup>eingefügt</sup> <sup>G 2015 217</sup> <a id="art-10f-2"></a>
+
+#### § 10g <sup>18.06.2015</sup> <sup>01.01.2016</sup> <sup>eingefügt</sup> <sup>G 2015 217</sup> <a id="art-10g-2"></a>
+
 | Anhang 1 | 19.12.2013 | 01.01.2014 | Inhalt geändert | G 2014 10 |
 |---|---|---|---|---|
+| Anhang 1 | 18.06.2015 | 01.01.2016 | Inhalt geändert | G 2015 217 |
 
 Änderungstabelle - nach Beschlussdatum
 
@@ -263,12 +310,23 @@ Leistungsklasse
 | 19.12.2013 | 01.01.2014 | § 4g Abs. 2 | geändert | G 2014 10 |
 | 19.12.2013 | 01.01.2014 | § 4h Abs. 2 | geändert | G 2014 10 |
 | 19.12.2013 | 01.01.2014 | Anhang 1 | Inhalt geändert | G 2014 10 |
+| 18.06.2015 | 01.01.2016 | § 1 Abs. 3 | eingefügt | G 2015 217 |
+| 18.06.2015 | 01.01.2016 | § 1 Abs. 4 | eingefügt | G 2015 217 |
+| 18.06.2015 | 01.01.2016 | § 4a | aufgehoben | G 2015 217 |
+| 18.06.2015 | 01.01.2016 | § 4b | aufgehoben | G 2015 217 |
+| 18.06.2015 | 01.01.2016 | § 4c | aufgehoben | G 2015 217 |
+| 18.06.2015 | 01.01.2016 | § 4h Abs. 2 | geändert | G 2015 217 |
+| 18.06.2015 | 01.01.2016 | § 10d | eingefügt | G 2015 217 |
+| 18.06.2015 | 01.01.2016 | § 10e | eingefügt | G 2015 217 |
+| 18.06.2015 | 01.01.2016 | § 10f | eingefügt | G 2015 217 |
+| 18.06.2015 | 01.01.2016 | § 10g | eingefügt | G 2015 217 |
+| 18.06.2015 | 01.01.2016 | Anhang 1 | Inhalt geändert | G 2015 217 |
 
 1
 
 Anhang 1
 
-(Stand 01.01.2014)
+(Stand 01.01.2016)
 
 ## Sonderbestimmungen für Ärztinnen und Ärzte
 
@@ -494,11 +552,11 @@ Im Übrigen gelten für die Co-Chefärztinnen und Co-Chefärzte und die Leitende
 
 <sup>1</sup> Das Arbeitsverhältnis ist öffentlich-rechtlich im Sinn von § 5 des Personalgesetzes. Es wird in der Regel durch Wahl und deren Annahme begründet.
 
-<sup>2</sup> Das Arbeitsverhältnis ist in der Regel befristet und kann verlängert oder in ein unbefristetes Arbeitsverhältnis umgewandelt werden. Wird das Arbeitsverhältnis nach Ablauf von fünf Jahren verlängert, hat es die Wirkung eines unbefristeten Arbeitsverhältnisses.
+<sup>2</sup> Das Arbeitsverhältnis ist in der Regel befristet und kann verlängert oder in ein unbefristetes Arbeitsverhältnis umgewandelt werden. Wird das Arbeitsverhältnis nach Ablauf von drei Jahren verlängert, hat es die Wirkung eines unbefristeten Arbeitsverhältnisses.
 
-<sup>3</sup> In der Regel gelten die ersten drei Monate des befristeten und des unbefristeten Arbeitsverhältnisses als Probezeit. Die Probezeit entfällt in der Regel bei der Verlängerung oder Umgestaltung.
+<sup>3</sup> …
 
-<sup>4</sup> Das Arbeitsverhältnis kann in besonderen Fällen mit öffentlich-rechtlichem Vertrag begründet werden. Dieser kann hinsichtlich des Besoldungsanspruchs, der Vergütungen, der Arbeitszeit, der Ferien, der beruflichen Vorsorge sowie der Beendigung des Arbeitsverhältnisses von diesem Personalreglement und vom Personalgesetz abweichen.
+<sup>4</sup> …
 
 ### 2 Rechte und Pflichten
 
@@ -510,41 +568,29 @@ Die Chefärztin oder der Chefarzt erstellt eine Stellenbeschreibung für ihre Ob
 
 Die Besoldung richtet sich nach der Besoldungsordnung für das Staatspersonal vom 24. Juni 2002[^2_rechte_und_pflichten-1] sowie der Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^2_rechte_und_pflichten-2], sofern in diesem Reglement nichts anderes geregelt ist.
 
-2.3 Einreihung und Lohnfestlegung
+2.3 Einreihung und Lohnband
 
-<sup>1</sup> Die Funktion Oberärztin/Oberarzt wird der Funktionskette «Leitung spezialisierter Fachbereich» zugeordnet.
+<sup>1</sup> Die Löhne der Oberärztinnen und -ärzte steigen in den ersten sechs Jahren gegenüber jenen des übrigen Staatspersonals aufgrund des beschleunigten Erfahrungszuwachses schneller an.
 
-<sup>2</sup> Der Lohn wird unter Berücksichtigung des Anforderungsprofils der Stelle, der anrechenbaren Erfahrung aus bisherigen Tätigkeiten und des internen Quervergleichs festgelegt.
+<sup>2</sup> Bei der Festlegung der Besoldung ist die höhere Soll- und Planarbeitszeit berücksichtigt.
 
-<sup>3</sup> Die Vergütungen für Pikettdienst gemäss § 19 Absatz 4 der Besoldungsverordnung können auch in pauschaler Form entrichtet werden.
+2.4 …
 
-2.4 Zulage
+2.5 …
 
-Auf den gemäss 2.2 festgelegten Lohn wird aufgrund der längeren Arbeitszeit eine Funktionszulage von in der Regel 20 Prozent gewährt.
-
-2.5 Lohnveränderung
-
-<sup>1</sup> Der Direktor oder die Direktorin legt die Lohnveränderung gemäss § 11 Absatz 1 der Besoldungsverordnung für das Staatspersonal fest.
-
-<sup>2</sup> Kann aufgrund der Beschäftigungsdauer keine Beurteilung vorgenommen werden, setzt die zuständige Behörde die Lohnveränderung innerhalb der Lohnklasse nach der Entwicklung der nutzbaren Erfahrung fest.
-
-2.6 Vergütungen
-
-Die §§ 16–19 der Besoldungsverordnung für das Staatspersonal kommen mit Ausnahme von § 16 Absätze 2 und 3 sowie § 19 Absätze 1–3 nicht zur Anwendung. 12
+2.6 …
 
 2.7 Arbeitszeit
 
-<sup>1</sup> Die Arbeitszeit und der Pikettdienst richten sich nach den Bestimmungen der Personalverordnung vom 24. September 2002[^2_rechte_und_pflichten-3] und der Besoldungsverordnung für das Staatspersonal, sofern hier nichts anderes geregelt ist.
+<sup>1</sup> Die allgemeine wöchentlich geschuldete Sollarbeitszeit beträgt im Jahresdurchschnitt 50 Stunden.
 
-<sup>2</sup> Die allgemeine wöchentliche Arbeitszeit beträgt im Jahresdurchschnitt 50 Stunden. Ende Kalenderjahr wird ein Arbeitszeitsaldo in dem Ausmass geschuldet beziehungsweise gutgeschrieben, um das die durchschnittliche Jahresarbeitszeit von 45 Stunden pro Woche unterschritten beziehungsweise von 55 Stunden pro Woche übertroffen wird.
+<sup>2</sup> Die Verantwortlichen legen die wöchentliche Planarbeitszeit bei 48 oder 50 Stunden fest. Sie sind für den optimalen Personaleinsatz verantwortlich. Arbeitsstunden, die über das Arbeitsplansoll hinaus bis zur Sollarbeitszeit von 50 Stunden geleistet werden, gelten nicht als Überstunden. Es besteht kein Anspruch auf Kompensation oder Auszahlung.
 
-<sup>3</sup> Die allfällige Ausgleichung des positiven oder negativen Arbeitszeitsaldos über die Besoldung berechnet sich auf der Basis der allgemeinen wöchentlichen Arbeitszeit.
+<sup>3</sup> Die Verantwortlichen können in begründeten Fällen in der Festlegung der wöchentlichen Planarbeitszeit von den vorgesehenen Planarbeitszeiten von 48 oder 50 Stunden abweichen. Es bedarf dafür eines schriftlichen Antrages und der Zustimmung des Direktors oder der Direktorin. 12
 
-<sup>4</sup> Die individuelle Arbeitszeit richtet sich nach den Dienstplänen.
+<sup>4</sup> Allfällige Minderstunden sind finanziell nur dann auszugleichen, wenn sie im Jahresdurchschnitt 42 Stunden unterschreiten. Minderstunden werden in der Regel einmal jährlich saldiert.
 
-<sup>5</sup> Innert vier Wochen sind höchstens zwei Pikettdienste am Arbeitsplatz zu leisten. Darüber hinaus geleistete Pikettdienste am Arbeitsplatz gelten als Arbeitszeit.
-
-<sup>6</sup> Die Zeitgutschrift für eine besoldete Abwesenheit beträgt pro Arbeitstag ein Fünftel der allgemeinen wöchentlichen Arbeitszeit.
+<sup>5</sup> Überzeiten (Überschreitung der gesetzlichen Höchstarbeitszeit von 50 Stunden) sollen laufend kompensiert werden. Nicht kompensierte Überzeiten werden in der Regel jährlich, spätestens jedoch per Ende der Anstellung, mit einem Zuschlag von 25 Prozent ausbezahlt.
 
 2.8 Weiter- und Fortbildung
 
@@ -556,7 +602,6 @@ Die Oberärztinnen und -ärzte sind bei der Vorsorgestiftung des Verbandes der s
 
 [^2_rechte_und_pflichten-1]: SRL Nr. 73. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
 [^2_rechte_und_pflichten-2]: SRL Nr. 73a. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
-[^2_rechte_und_pflichten-3]: SRL Nr. 52
 
 ## C. Spitalfachärztinnen und -ärzte
 
@@ -564,11 +609,11 @@ Die Oberärztinnen und -ärzte sind bei der Vorsorgestiftung des Verbandes der s
 
 1.1 Spitalfachärztin und Spitalfacharzt
 
-Der Spitalfacharzt oder die Spitalfachärztin wird für Dienstleistungen in einem bestimmten Fachgebiet auf unbestimmte Zeit gewählt. Die Wahl setzt in der Regel eine abgeschlossene ärztliche Fachausbildung voraus. 13
+Der Spitalfacharzt oder die Spitalfachärztin wird für Dienstleistungen in einem bestimmten Fachgebiet auf unbestimmte Zeit gewählt. Die Wahl setzt in der Regel eine abgeschlossene ärztliche Fachausbildung voraus.
 
 1.2 Art und Begründung der Anstellung
 
-Das Anstellungsverhältnis zwischen dem Luzerner Kantonsspital und dem Spitalfacharzt oder der Spitalfachärztin ist ein öffentlich-rechtliches Arbeitsverhältnis im Sinn von § 5 des Personalgesetzes. Es wird durch Wahl und deren Annahme oder durch öffentlich-rechtlichen Vertrag begründet (§ 8 Personalgesetz).
+Das Anstellungsverhältnis zwischen dem Luzerner Kantonsspital und dem Spitalfacharzt oder der Spitalfachärztin ist ein öffentlich-rechtliches Arbeitsverhältnis im Sinn von § 5 des Personalgesetzes. Es wird durch Wahl und deren Annahme oder durch öffentlich-rechtlichen Vertrag begründet (§ 8 Personalgesetz). 13
 
 ### 2 Rechte und Pflichten
 
@@ -576,9 +621,7 @@ Das Anstellungsverhältnis zwischen dem Luzerner Kantonsspital und dem Spitalfac
 
 Der Chefarzt oder die Chefärztin erstellen eine Stellenbeschreibung für ihre Spitalfachärztinnen und Spitalfachärzte. Darin werden insbesondere das Fachgebiet und die Unterstellung geregelt. Die Stellenbeschreibung ist dem Antrag auf Wahl eines Spitalfacharztes oder einer Spitalfachärztin beizulegen.
 
-2.2 Besoldung
-
-Die Besoldung der Spitalfachärztinnen und Spitalfachärzte richtet sich nach den Funktionsketten «Spezialisierte Fachbearbeitung» und «Leitung spezialisierter Fachbereich» des Anhangs 1 der Besoldungsverordnung für das Staatspersonal.
+2.2 …
 
 2.3 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
@@ -592,57 +635,41 @@ Die Spitalärztinnen und -ärzte sind bei der Vorsorgestiftung des Verbandes der
 
 <sup>1</sup> Das Arbeitsverhältnis ist öffentlich-rechtlich im Sinn von § 5 des Personalgesetzes. Es wird in der Regel durch Wahl und dessen Annahme begründet.
 
-<sup>2</sup> Es ist in der Regel auf ein Jahr befristet und kann verlängert oder in ein unbefristetes Arbeitsverhältnis umgewandelt werden. 14
+<sup>2</sup> Es ist in der Regel befristet und kann verlängert oder in ein unbefristetes Arbeitsverhältnis umgewandelt werden.
 
 ### 2 Rechte und Pflichten
 
 2.1 Besoldung
 
-Die Besoldung richtet sich nach der Besoldungsordnung für das Staatspersonal vom 24. Juni 2002 sowie der Besoldungsverordnung für das Staatspersonal vom 24. September 2002.
+Die Besoldung richtet sich nach der Besoldungsordnung für das Staatspersonal vom 24. Juni 2002 sowie der Besoldungsverordnung für das Staatspersonal vom 24. September 2002. 14
 
-2.2 Einreihung und Lohnfestlegung
+2.2 …
 
-<sup>1</sup> Die Tätigkeit der Assistenzärztinnen und -ärzte wird der Funktionskette «Spezialisierte Fachbearbeitung» zugeordnet.
+2.3 Einreihung und Lohnband
 
-<sup>2</sup> Wird nutzbare Erfahrung ausgewiesen, wird der Lohn unter Berücksichtigung der Erfahrung aus der bisherigen Tätigkeit und des internen Quervergleichs festgelegt.
+Die Löhne der Assistenzärztinnen und Assistenzärzte steigen gegenüber jenen des übrigen Staatspersonals aufgrund des beschleunigten Erfahrungszuwachses schneller an.
 
-2.3 Lohnband
+2.4 …
 
-Die Löhne der Assistenzärztinnen und Assistenzärzte steigen innerhalb des Lohnbandes gegenüber jenen des übrigen Staatspersonals aufgrund des beschleunigten Erfahrungszuwachses schneller an.
-
-2.4 Lohnveränderung
-
-<sup>1</sup> Die Lohnveränderung richtet sich nach den Vorgaben des Spitalrates.
-
-<sup>2</sup> …
-
-2.5 Vergütungen
-
-<sup>1</sup> Die Vergütungen richten sich nach den zwingenden Vorschriften des Arbeitsgesetzes. Von den §§ 16–19 der Besoldungsverordnung für das Staatspersonal kommen nur § 16 Absätze 2 und 3, § 18 Absatz 2 bezüglich Zeitgutschrift sowie § 19 Absätze 1 und 2 zur Anwendung.
-
-<sup>2</sup> Arbeitsbereitschaft im Spital gilt als Arbeitszeit. Die Wahlbehörde kann im Wahlbeschluss festlegen, dass für arbeitsfreie Zeit ab einer halben Stunde bei Arbeitsbereitschaft im Spital der Lohn um einen bestimmten Prozentsatz reduziert wird, höchstens aber um 30 Prozent. 15
+2.5 …
 
 2.6 Arbeits- und Ruhezeit
 
-<sup>1</sup> Die Arbeits- und Ruhezeiten sowie die Pikettdienstregelungen richten sich nach den Bestimmungen des Arbeitsgesetzes.
+<sup>1</sup> Die allgemeine wöchentlich geschuldete Sollarbeitszeit beträgt im Jahresdurchschnitt 50 Stunden.
 
-<sup>2</sup> Die wöchentliche Soll-Arbeitszeit ist die von der Assistenzärztin oder dem Assistenzarzt im Wochendurchschnitt geschuldete Arbeitszeit. Im Regelfall beträgt sie 48 Stunden pro Woche. Die Dienstplanung und Zeitkompensation basiert auf dieser wöchentlichen Soll-Arbeitszeit. Die wöchentliche Soll-Arbeitszeit bestimmt zudem die durchschnittliche Jahresarbeitszeit.
+<sup>2</sup> Die Verantwortlichen legen die wöchentliche Planarbeitszeit bei 48 oder 50 Stunden fest. Sie sind für den optimalen Personaleinsatz verantwortlich. Arbeitsstunden, die über das Arbeitsplansoll hinaus bis zur Sollarbeitszeit von 50 Stunden geleistet werden, gelten nicht als Überstunden. Es besteht kein Anspruch auf Kompensation oder Auszahlung.
 
-<sup>3</sup> Im Dienstplan wird die individuelle Soll-Arbeitszeit festgelegt. Die Berechnung der Zeitgutschriften für besoldete Abwesenheiten richtet sich nach der individuellen Soll- Arbeitszeit.
+<sup>3</sup> Die Verantwortlichen können in begründeten Fällen in der Festlegung der wöchentlichen Planarbeitszeit von den vorgesehenen Planarbeitszeiten von 48 oder 50 Stunden abweichen. Es bedarf dafür eines schriftlichen Antrages und der Zustimmung des Direktors oder der Direktorin.
 
-<sup>4</sup> Als Überstunde gilt die Arbeitszeit, die bei der Arbeit nach Dienstplan auf Anordnung oder mit nachträglicher Genehmigung der vorgesetzten Person über die festgelegte individuelle Soll-Arbeitszeit hinaus geleistet wird.
+<sup>4</sup> Allfällige Minderstunden sind finanziell nur dann auszugleichen, wenn sie im Jahresdurchschnitt 42 Stunden unterschreiten. Minderstunden werden in der Regel einmal jährlich saldiert.
 
-<sup>5</sup> Am Ende des Arbeitsverhältnisses ist ein Arbeitszeitsaldo in dem Ausmass geschuldet, um den er die durchschnittliche Jahresarbeitszeit von 42 Stunden pro Woche unterschreitet beziehungsweise von 50 Stunden inklusive Einsätze im Pikettdienst und Zeitzuschläge für Nachtarbeit überschreitet. Allfällige Minderstunden und Überzeit, die sich aus dem geschuldeten Arbeitszeitsaldo ergeben, werden finanziell ausgeglichen. Ausnahmsweise kann in begründeten Einzelfällen ein solcher finanzieller Ausgleich auch in einem laufenden Anstellungsverhältnis stattfinden, sofern aus dienstlichen Gründen keine Kompensationsmöglichkeiten bestehen. Er wird normalerweise jeweils am 30. November eines Kalenderjahres durchgeführt.
-
-<sup>6</sup> Die geleistete Arbeitszeit muss von der Assistenzärztin oder dem Assistenzarzt durch das bereitgestellte System erfasst werden. Die vorgesetzte Person kontrolliert wöchentlich die täglich erfassten Arbeitszeiten. Sie kann eine Begründung für die erfasste Überstundenarbeit verlangen. Die Überstundenarbeit muss entsprechend von ihr angeordnet oder nachträglich genehmigt werden. Ohne ausdrücklichen Widerspruch der vorgesetzten Person bis zum 15. des Folgemonats gelten die erfassten Arbeitszeiten als genehmigt.
-
-<sup>7</sup> Der Wert einer Über- beziehungsweise Minderstunde berechnet sich auf der Basis einer 46-Stunden-Woche.
+<sup>5</sup> Überzeiten (Überschreitung der gesetzlichen Höchstarbeitszeit von 50 Stunden) sollen laufend kompensiert werden. Nicht kompensierte Überzeiten werden in der Regel jährlich, spätestens jedoch per Ende der Anstellung, mit einem Zuschlag von 25 Prozent ausbezahlt.
 
 2.7 Weiter- und Fortbildung
 
-<sup>1</sup> Externe Weiter- und Fortbildung zur Erlangung oder Erhaltung eines Facharzttitels von in der Regel fünf Arbeitstagen pro Jahr gelten als Arbeitszeit.
+<sup>1</sup> Externe Weiter- und Fortbildung zur Erlangung oder Erhaltung eines Facharzttitels von in der Regel fünf Arbeitstagen pro Jahr gelten als Arbeitszeit. 15
 
-<sup>2</sup> Interne Weiter- und Fortbildungen, die zur Erlangung oder Erhaltung eines Facharzttitels notwendig sind, gelten als Arbeitszeit. 16
+<sup>2</sup> Interne Weiter- und Fortbildungen, die zur Erlangung oder Erhaltung eines Facharzttitels notwendig sind, gelten als Arbeitszeit.
 
 2.8 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
