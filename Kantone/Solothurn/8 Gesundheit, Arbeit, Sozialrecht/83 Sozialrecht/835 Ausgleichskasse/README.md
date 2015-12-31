@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [835.1](835.1%20Verwaltungskostenbeitr%C3%A4ge%20der%20Ausgleichskasse%20des%20Kantons%20Solothurn%20%28AKSO%29.md) | Verwaltungskostenbeiträge der Ausgleichskasse des Kantons Solothurn (AKSO) |  | 2001-01-01 | 2013-01-01 ([SO GS 2012, 79](https://bgs.so.ch/api/de/change_documents/file_dictionaries/877/pdf_file)) |
+| [835.1](835.1%20Verwaltungskostenbeitr%C3%A4ge%20der%20Ausgleichskasse%20des%20Kantons%20Solothurn%20%28AKSO%29.md) | Verwaltungskostenbeiträge der Ausgleichskasse des Kantons Solothurn (AKSO) |  | 2001-01-01 | 2016-01-01 ([SO GS 2015, 43](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1085/pdf_file)) |
