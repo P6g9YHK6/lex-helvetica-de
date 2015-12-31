@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [508.100](508.100%20Verordnung%20%C3%BCber%20das%20Bestattungswesen.md) | Verordnung über das Bestattungswesen |  | 1998-12-01 | 2007-01-01 |
+| [508.100](508.100%20Verordnung%20%C3%BCber%20das%20Bestattungswesen.md) | Verordnung über das Bestattungswesen |  | 1998-12-01 | 2016-01-01 |
