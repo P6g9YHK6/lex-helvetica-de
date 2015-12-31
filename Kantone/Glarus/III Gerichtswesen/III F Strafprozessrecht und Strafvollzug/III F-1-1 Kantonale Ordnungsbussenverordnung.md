@@ -3,7 +3,7 @@ canton: "GL"
 nr: "III F/1/1"
 title: "Kantonale Ordnungsbussenverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-F.1.1"
-version_date: "2015-01-28"
+version_date: "2016-01-01"
 type: "Verordnung"
 adopted: "2013-09-17"
 in_force_since: "2014-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Kantonale Ordnungsbussenverordnung
 
-Vom 17.09.2013 (Stand 28.01.2015)
+Vom 17.09.2013 (Stand 01.01.2016)
 
 Der Regierungsrat,
 
@@ -222,7 +222,7 @@ verordnet:
 - 8. Verstoss gegen das Wat- und Betretungsverbot (Art. 14 Abs. 2 Verordnung über den Vollzug zur Fischereigesetzgebung) · 200.–
 - 9. Verstoss gegen das Nachtfangverbot (Art. 14 Abs. 1 Verordnung über den Vollzug zur Fischereigesetzgebung) · 100.–
 - 10. Unterschreitung des festgelegten Schonmasses bis 2 cm (Art. 17 Abs. 1 Verordnung über den Vollzug zur Fischereigesetzgebung) · 100.–
-- 11. Nichtmitführen, unkorrektes oder verspätetes Ausfüllen bzw. Rückgabe der Fischfangstatistik (Art. 19 Abs. 1, 4, 5 und 6 Verordnung über den Vollzug zur Fischereigesetzgebung) · 50.–
+- 11. Nichtmitführen, unkorrektes oder verspätetes Ausfüllen der Fischfangstatistik (Art. 19 Abs. 1, 4 und 5 Verordnung über den Vollzug zur Fischereigesetzgebung) · 50.–
 - 12. Verwendung unerlaubter Köder, Verwendung lebender Köderfische und Anfütterung der Fische (Art. 10 Abs. 1 bis 3 Verordnung über den Vollzug zur Fischereigesetzgebung) · 100.-
 
 [^art_16-1]: GS [VI E/31/2](https://gesetze.gl.ch/data/VI-E.31.2/de)
@@ -248,3 +248,4 @@ SBE 2013 36
 | 25.11.2014 | 28.01.2015 | Art. 16 Abs. 1, 10. | geändert | SBE 2015 01 |
 | 25.11.2014 | 28.01.2015 | Art. 16 Abs. 1, 11. | geändert | SBE 2015 01 |
 | 25.11.2014 | 28.01.2015 | Art. 16 Abs. 1, 12. | eingefügt | SBE 2015 01 |
+| 22.12.2015 | 01.01.2016 | Art. 16 Abs. 1, 11. | geändert | SBE 2015 59 |
