@@ -4,7 +4,7 @@ nr: "3"
 title: "Verordnung zum Bürgerrechtsgesetz"
 short: "kBüV"
 link: "https://srl.lu.ch/app/de/texts_of_law/3"
-version_date: "2008-08-01"
+version_date: "2016-01-01"
 type: "Verordnung"
 adopted: "1995-05-09"
 in_force_since: "2003-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (kBüV)
 
-vom 09.05.1995 (Stand 01.08.2008)
+vom 09.05.1995 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -38,11 +38,11 @@ beschliesst:
 
 #### § 2 Gesuchsunterlagen <a id="art-2"></a>
 
-<sup>1</sup> Dem Gesuch um Einbürgerung nach § 11 des Bürgerrechtsgesetzes sind der Familienausweis oder der Personenstandsausweis, ein Auszug aus dem eidgenössischen Strafregister, ein Auszug aus dem Betreibungsregister der Wohnsitzgemeinde sowie der Ausweis über den Wohnsitz oder den Aufenthalt beizulegen.
+<sup>1</sup> Dem Gesuch um Einbürgerung nach § 11 des Bürgerrechtsgesetzes sind die erforderlichen Auszüge aus dem Schweizerischen Personenstandsregister, ein Auszug aus dem eidgenössischen Strafregister, ein Auszug aus dem Betreibungsregister der Wohnsitzgemeinde sowie der Ausweis über den Wohnsitz oder den Aufenthalt beizulegen. Ausländische Personen haben sich zu diesem Zweck vor der Gesuchseinreichung beim zuständigen Zivilstandsamt in das Schweizerische Personenstandsregister aufnehmen zu lassen.
 
 <sup>2</sup> Für Gesuchsteller und Gesuchstellerinnen der gleichen Familie genügt ein einziger Familienausweis.
 
-<sup>3</sup> Die Gemeinde kann die Unterlagen auch selber einfordern. Sie verrechnet den Gesuchstellenden die dadurch entstehenden Kosten.
+<sup>3</sup> Die Gemeinde kann die Gesuchsunterlagen, mit Ausnahme der Auszüge aus dem Schweizerischen Personenstandsregister, auch selber einfordern. Sie stellt den Gesuchstellenden die dadurch entstehenden Kosten in Rechnung.
 
 #### § 3 Abklärungen <a id="art-3"></a>
 
@@ -198,3 +198,5 @@ G 1995 147
 | 19.08.2008 | 01.08.2008 | § 9 Abs. 4 | geändert | G 2008 356 |
 | 19.08.2008 | 01.08.2008 | § 11 Abs. 1 | geändert | G 2008 356 |
 | 19.08.2008 | 01.08.2008 | § 11 Abs. 3 | geändert | G 2008 356 |
+| 22.09.2015 | 01.01.2016 | § 2 Abs. 1 | geändert | G 2015 233 |
+| 22.09.2015 | 01.01.2016 | § 2 Abs. 3 | geändert | G 2015 233 |
