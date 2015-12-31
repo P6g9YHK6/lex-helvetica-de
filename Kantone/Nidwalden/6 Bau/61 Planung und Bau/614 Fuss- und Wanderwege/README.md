@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [614.1](614.1%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20Fuss-%20und%20Wanderwege.md) | Einführungsgesetz zur Bundesgesetzgebung über Fuss- und Wanderwege | Kantonales Fuss- und Wanderweggesetz, kFWG | 1999-01-01 | 2015-01-01 |
+| [614.1](614.1%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20Fuss-%20und%20Wanderwege.md) | Einführungsgesetz zur Bundesgesetzgebung über Fuss- und Wanderwege | Kantonales Fuss- und Wanderweggesetz, kFWG | 1999-01-01 | 2016-01-01 |
