@@ -3,7 +3,7 @@ canton: "LU"
 nr: "682"
 title: "Verordnung über den Gebührenbezug der Luzerner Polizei"
 link: "https://srl.lu.ch/app/de/texts_of_law/682"
-version_date: "2015-01-01"
+version_date: "2016-01-01"
 type: "Verordnung"
 adopted: "2003-06-10"
 in_force_since: "2005-01-01"
@@ -12,26 +12,27 @@ source_format: "lexwork"
 
 # Verordnung über den Gebührenbezug der Luzerner Polizei
 
-vom 10.06.2003 (Stand 01.01.2015)
+vom 10.06.2003 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 32 des Gesetzes über die Luzerner Polizei[^preamble-1] vom 27. Januar 1998[^preamble-2],
+gestützt auf die §§ 32 Absatz 3 und 32a Absatz 3 des Gesetzes über die Luzerner Polizei vom 27. Januar 1998[^preamble-1],
 
 auf Antrag des Sicherheitsdepartementes,
 
 beschliesst:
 
-[^preamble-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde im Titel, im Ingress sowie in den §§ 1, 3, 4, 4a, und 6 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^preamble-2]: SRL Nr. [350](https://srl.lu.ch/data/350/de)
+[^preamble-1]: SRL Nr. [350](https://srl.lu.ch/data/350/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## § 1 Geltungsbereich <a id="art-1"></a>
 
-<sup>1</sup> Diese Verordnung regelt die Erhebung der Gebühren und Auslagen für die Tätigkeiten der Luzerner Polizei.
+<sup>1</sup> Diese Verordnung regelt die Erhebung der Gebühren und Auslagen für die Tätigkeiten der Luzerner Polizei[^art_1-1].
 
 <sup>2</sup> Die Gebühren fallen unabhängig vom Ausgang des Geschäfts an.
 
 <sup>3</sup> Auf allen Gebührenrechnungen für Leistungen mit nicht hoheitlichem Charakter wird die Mehrwertsteuer gemäss Bundesrecht erhoben.
+
+[^art_1-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde im Titel und in den §§ 1, 3, 4, 4a, und 6 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 
 ## § 2 Umfang der Gebühren <a id="art-2"></a>
 
@@ -54,15 +55,29 @@ beschliesst:
 
 [^art_3-1]: SRL Nr. [680](https://srl.lu.ch/data/680/de)
 
-## § 4 Kostenersatz für Polizeieinsätze bei Veranstaltungen <a id="art-4"></a>
+## § 4 Kostenersatz bei Veranstaltungen <a id="art-4"></a>
 
-<sup>1</sup> Bei Veranstaltungen mit kommerziellem Zweck stellt die Luzerner Polizei dem Veranstalter 100 Prozent der Kosten des Polizeieinsatzes gemäss § 5 in Rechnung. Der kommerzielle Zweck einer Veranstaltung zeigt sich insbesondere in der Rechtspersönlichkeit des Veranstalters, der Gewinnorientierung der Veranstaltung, der Professionalisierung der Akteurinnen und Akteure, der Erhebung eines Eintrittsgeldes sowie in den Zahlungen an die Funktionärinnen und Funktionäre, welche deren Auslagenersatz übersteigen.
+<sup>1</sup> Der kommerzielle Zweck einer Veranstaltung zeigt sich insbesondere in
 
-<sup>2</sup> Bei Veranstaltungen mit ganz oder teilweise ideellem Zweck stellt die Luzerner Polizei im Einvernehmen mit dem Justiz- und Sicherheitsdepartement je nach Anteil des ideellen Zwecks reduzierte Kosten in Rechnung. Bei Kundgebungen wird auf die Rechnungsstellung verzichtet. Der ideelle Zweck einer Veranstaltung zeigt sich insbesondere in den darin verkörperten Elementen Brauchtum, Tradition, Kultur, Politik oder Breiten- und Behindertensport.
+- a. der Rechtspersönlichkeit des Veranstalters,
+- b. der Gewinnorientierung der Veranstaltung,
+- c. der Professionalisierung der Akteurinnen und Akteure,
+- d. der Erhebung eines Eintrittsgeldes oder
+- e. den Zahlungen an die Funktionärinnen und Funktionäre, welche deren Auslagenersatz übersteigen.
+
+<sup>2</sup> Der ideelle Zweck einer Veranstaltung zeigt sich insbesondere in den darin verkörperten Elementen
+
+- a. Brauchtum,
+- b. Tradition,
+- c. Kultur,
+- d. Politik oder
+- e. Breiten- und Behindertensport.
 
 <sup>3</sup> Spezielle Vereinbarungen mit privaten Veranstaltern sind mit Genehmigung des Justiz- und Sicherheitsdepartementes möglich.
 
 <sup>4</sup> …
+
+<sup>5</sup> Pro Veranstaltung sind 200 Einsatzstunden im Rahmen der polizeilichen Grundversorgung unentgeltlich.
 
 ## § 4a Gebühren für die Gesuchsbehandlung betreffend gesteigerten Gemeingebrauch <a id="art-4a"></a>
 
@@ -261,3 +276,19 @@ G 2003 218
 | 28.11.2014 | 01.01.2015 | § 6 Abs. 1, f<sup>bis</sup>. | eingefügt | G 2014 406 |
 | 28.11.2014 | 01.01.2015 | § 6 Abs. 1, h., 6. | geändert | G 2014 406 |
 | 28.11.2014 | 01.01.2015 | § 6 Abs. 1, h., 7. | geändert | G 2014 406 |
+| 13.10.2015 | 01.01.2016 | Ingress | geändert | G 2015 250 |
+| 13.10.2015 | 01.01.2016 | § 1 Abs. 1 | geändert | G 2015 250 |
+| 13.10.2015 | 01.01.2016 | § 4 | Titel geändert | G 2015 250 |
+| 13.10.2015 | 01.01.2016 | § 4 Abs. 1 | geändert | G 2015 250 |
+| 13.10.2015 | 01.01.2016 | § 4 Abs. 1, a. | eingefügt | G 2015 250 |
+| 13.10.2015 | 01.01.2016 | § 4 Abs. 1, b. | eingefügt | G 2015 250 |
+| 13.10.2015 | 01.01.2016 | § 4 Abs. 1, c. | eingefügt | G 2015 250 |
+| 13.10.2015 | 01.01.2016 | § 4 Abs. 1, d. | eingefügt | G 2015 250 |
+| 13.10.2015 | 01.01.2016 | § 4 Abs. 1, e. | eingefügt | G 2015 250 |
+| 13.10.2015 | 01.01.2016 | § 4 Abs. 2 | geändert | G 2015 250 |
+| 13.10.2015 | 01.01.2016 | § 4 Abs. 2, a. | eingefügt | G 2015 250 |
+| 13.10.2015 | 01.01.2016 | § 4 Abs. 2, b. | eingefügt | G 2015 250 |
+| 13.10.2015 | 01.01.2016 | § 4 Abs. 2, c. | eingefügt | G 2015 250 |
+| 13.10.2015 | 01.01.2016 | § 4 Abs. 2, d. | eingefügt | G 2015 250 |
+| 13.10.2015 | 01.01.2016 | § 4 Abs. 2, e. | eingefügt | G 2015 250 |
+| 13.10.2015 | 01.01.2016 | § 4 Abs. 5 | eingefügt | G 2015 250 |
