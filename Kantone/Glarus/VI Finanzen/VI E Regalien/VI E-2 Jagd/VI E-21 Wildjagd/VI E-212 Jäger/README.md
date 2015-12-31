@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [VI E/212/2](VI%20E-212-2%20Verordnung%20%C3%BCber%20die%20Jagdausbildung%20%28Jagdausbildungsverordnung%29.md) | Verordnung über die Jagdausbildung | Jagdausbildungsverordnung | 2006-05-07 | 2013-05-01 ([GL 2013 12](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/39/pdf_file)) |
 | [VI E/212/3](VI%20E-212-3%20Verordnung%20%C3%BCber%20die%20Jagdhunde%20%28Jagdhundeverordnung%29.md) | Verordnung über die Jagdhunde | Jagdhundeverordnung | 2006-05-07 | 2013-05-01 ([GL 2013 13](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/45/pdf_file)) |
+| [VI E/212/4](VI%20E-212-4%20Verordnung%20%C3%BCber%20den%20Nachweis%20der%20Treffsicherheit.md) | Verordnung über den Nachweis der Treffsicherheit | Treffsicherheitsnachweisverordnung, TsNwV | 2016-01-01 | 2016-01-01 ([GL SBE 2015 44](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/197/pdf_file)) |
