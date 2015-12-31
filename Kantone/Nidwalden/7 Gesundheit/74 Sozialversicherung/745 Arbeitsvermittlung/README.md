@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [745.1](745.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%E2%80%A6%20%28Kantonales%20Arbeitsvermittlungsgesetz%2C%20kAVG%29.md) | Einführungsgesetz zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih | Kantonales Arbeitsvermittlungsgesetz, kAVG | 2001-06-01 | 2001-06-01 |
+| [745.1](745.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%E2%80%A6%20%28Kantonales%20Arbeitsvermittlungsgesetz%2C%20kAVG%29.md) | Einführungsgesetz zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih | Kantonales Arbeitsvermittlungsgesetz, kAVG | 2001-06-01 | 2016-01-01 |
