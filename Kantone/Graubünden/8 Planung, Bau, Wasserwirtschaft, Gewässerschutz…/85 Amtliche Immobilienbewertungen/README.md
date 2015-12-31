@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [850.100](850.100%20Gesetz%20%C3%BCber%20die%20amtlichen%20Sch%C3%A4tzungen%20%28SchG%29.md) | Gesetz über die amtlichen Schätzungen | SchG | 2004-01-01 | 2011-01-01 ([GR 2010-023](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2227/pdf_file)) |
-| [850.110](850.110%20Verordnung%20%C3%BCber%20die%20amtlichen%20Sch%C3%A4tzungen%20%28SchV%29.md) | Verordnung über die amtlichen Schätzungen | SchV | 2004-07-01 | 2015-01-01 ([GR 2014-034](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2947/pdf_file)) |
+| [850.110](850.110%20Verordnung%20%C3%BCber%20die%20amtlichen%20Sch%C3%A4tzungen%20%28SchV%29.md) | Verordnung über die amtlichen Schätzungen | SchV | 2004-07-01 | 2016-01-01 ([GR 2015-019](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3034/pdf_file)) |
