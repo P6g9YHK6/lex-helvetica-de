@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [764.1](764.1%20Gesetz%20%C3%BCber%20die%20familienerg%C3%A4nzende%20Kinderbetreuung%20%28Kinderbetreuungsgesetz%2C%20KiBG%29.md) | Gesetz über die familienergänzende Kinderbetreuung | Kinderbetreuungsgesetz, KiBG | 2013-01-01 | 2013-01-01 |
+| [764.1](764.1%20Gesetz%20%C3%BCber%20die%20familienerg%C3%A4nzende%20Kinderbetreuung%20%28Kinderbetreuungsgesetz%2C%20KiBG%29.md) | Gesetz über die familienergänzende Kinderbetreuung | Kinderbetreuungsgesetz, KiBG | 2013-01-01 | 2016-01-01 |
 | [764.11](764.11%20Vollzugsverordnung%20zum%20Kinderbetreuungsgesetz.md) | Vollzugsverordnung zum Kinderbetreuungsgesetz | Kantonale Kinderbetreuungsverordnung, kKiBV | 2013-01-01 | 2013-01-01 |
