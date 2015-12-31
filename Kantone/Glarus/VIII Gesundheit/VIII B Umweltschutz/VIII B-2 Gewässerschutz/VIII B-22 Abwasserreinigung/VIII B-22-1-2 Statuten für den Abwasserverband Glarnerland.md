@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII B/22/1/2"
 title: "Statuten für den Abwasserverband Glarnerland"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-B.22.1.2"
-version_date: "2013-01-01"
+version_date: "2016-01-01"
 type: "Interkantonale Vereinbarung"
 adopted: "2021-06-22"
 in_force_since: "2004-01-01"
@@ -12,9 +12,16 @@ source_format: "lexwork"
 
 # Statuten für den Abwasserverband Glarnerland
 
-Vom 12.06.2012 (Stand 01.01.2013)
+Vom 12.06.2012 (Stand 01.01.2016)
 
-(Genehmigt vom Regierungsrat des Kantons Glarus am 22. Januar 2013, und vom Amt für Umwelt und Energie des Kantons St. Gallen am 8. Januar 2013)
+Der Abwasserverband Glarnerland,
+
+gestützt auf Artikel 3 Absatz 2 des Einführungsgesetzes zum Bundesgesetz über den Gewässerschutz[^preamble-1] sowie der Vereinbarung über Bau und Betrieb der gemeinsamen zentralen Abwasserreinigungsanlage in Bilten vom 19. Juli 1977 zwischen den Kantonen St. Gallen und Glarus[^preamble-2],
+
+erlässt:
+
+[^preamble-1]: GS [VIII B/21/1](https://gesetze.gl.ch/data/VIII-B.21.1/de)
+[^preamble-2]: GS [VIII B/22/1/1](https://gesetze.gl.ch/data/VIII-B.22.1.1/de)
 
 ## 1. Zusammenschluss und Aufgabe
 
@@ -28,9 +35,9 @@ Vom 12.06.2012 (Stand 01.01.2013)
 
 ### Art. 3 Zweck des Verbandes <a id="art-3"></a>
 
-<sup>1</sup> Der Verband bezweckt die Sammlung und Reinigung des im Einzugsgebiet des Verbandes anfallenden Abwassers. Dies wird durch den Bau, Betrieb, Unterhalt und Erneuerung der Verbandsanlagen, namentlich der Kläranlage in Bilten, der Sammelkanäle, welche für den Anschluss der Mitgliedgemeinden und wichtigen Ortsteile an die Kläranlage erforderlich sind, und der Sonderbauwerke erreicht.
+<sup>1</sup> Der Verband bezweckt die Sammlung und Reinigung des im Einzugsgebiet des Verbandes anfallenden Abwassers sowie die Verarbeitung und Entsorgung der dabei entstehenden Abfälle. Dies wird durch den Bau, Betrieb, Unterhalt und Erneuerung der Verbandsanlagen, namentlich der Kläranlage in Bilten, der Sammelkanäle, welche für den Anschluss der Mitgliedgemeinden und wichtigen Ortsteile an die Kläranlage erforderlich sind, der Sonderbauwerke und der Verarbeitungsanlagen für Klärschlamm erreicht.
 
-<sup>2</sup> Der Verband kann weitere organisatorische und technische Massnahmen treffen oder unterstützen, die geeignet sind, die Abwasserbehandlung in den Verbandsanlagen zu fördern, zu verbessern oder zu ergänzen. Dies schliesst alle erforderlichen Massnahmen, namentlich auch Beteiligungen an öffentlich-rechtlichen Körperschaften oder privatrechtlichen Gesellschaften, mit ein, die einem wirtschaftlicheren Betrieb der Verbandsanlagen dienen.
+<sup>2</sup> Der Verband kann weitere organisatorische und technische Massnahmen treffen oder unterstützen, welche geeignet sind, die Auslastung der Verbandsanlagen und die Wirtschaftlichkeit des Betriebs derselben zu fördern, zu verbessern oder zu ergänzen. Dies umfasst insbesondere die Behandlung und Verarbeitung weiterer Stoffe und Materialien in den eigenen Anlagen und die Produktion von Energie aus erneuerbaren Quellen, die Energierückgewinnung oder die Beteiligungen an öffentlich-rechtlichen Körperschaften oder privatrechtlichen Gesellschaften.
 
 <sup>3</sup> Nicht unter den Verbandszweck fallen Vorbehandlungsanlagen für Industrieabwasser.
 
@@ -341,3 +348,6 @@ SBE 2013 02
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 12.06.2012 | 01.01.2013 | Erlass | Erstfassung | SBE 2013 02 |
+| 13.07.2016 | 01.01.2016 | Ingress | geändert | SBE 2018 01 |
+| 13.07.2016 | 01.01.2016 | Art. 3 Abs. 1 | geändert | SBE 2018 01 |
+| 13.07.2016 | 01.01.2016 | Art. 3 Abs. 2 | geändert | SBE 2018 01 |
