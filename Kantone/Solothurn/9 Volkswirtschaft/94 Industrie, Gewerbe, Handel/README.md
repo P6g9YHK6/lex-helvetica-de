@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
@@ -15,6 +15,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [940.11](940.11%20Wirtschafts-%20und%20Arbeitsgesetz%20%28WAG%29.md) | Wirtschafts- und Arbeitsgesetz | WAG | 2016-01-01 | 2016-01-01 ([SO GS 2015, 57](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1089/pdf_file)) |
 | [941.21](941.21%20Energiegesetz.md) | Energiegesetz |  | 1992-07-01 | 2015-01-01 ([SO GS 2014, 69](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1005/pdf_file)) |
 | [941.22](941.22%20Verordnung%20zum%20Energiegesetz%20%28EnVSO%29.md) | Verordnung zum Energiegesetz | EnVSO | 1994-08-01 | 2011-01-01 |
 | [941.24](941.24%20Verordnung%20zum%20Energiegesetz%20%C3%BCber%20Staatsbeitr%C3%A4ge%20%28EnGVB%29.md) | Verordnung zum Energiegesetz über Staatsbeiträge | EnGVB | 1993-07-01 | 2013-01-01 ([SO GS 2012, 68](https://bgs.so.ch/api/de/change_documents/file_dictionaries/879/pdf_file)) |
