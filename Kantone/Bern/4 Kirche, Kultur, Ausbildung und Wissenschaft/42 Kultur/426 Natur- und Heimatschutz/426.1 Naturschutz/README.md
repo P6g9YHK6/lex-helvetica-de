@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [426.11](426.11%20Naturschutzgesetz%20%28NSchG%29.md) | Naturschutzgesetz | NSchG | 2003-05-01 | 2013-01-01 |
-| [426.111](426.111%20Naturschutzverordnung%20%28NSchV%29.md) | Naturschutzverordnung | NSchV | 2004-01-01 | 2012-07-01 |
+| [426.111](426.111%20Naturschutzverordnung%20%28NSchV%29.md) | Naturschutzverordnung | NSchV | 2004-01-01 | 2016-01-01 ([BE 15-097](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2767/pdf_file)) |
 | [426.112](426.112%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20Trockenstandorte%20und%20Feuchtgebiete%20%28FTV%29.md) | Verordnung über Beiträge an Trockenstandorte und Feuchtgebiete | FTV | 2003-10-01 | 2014-01-01 |
