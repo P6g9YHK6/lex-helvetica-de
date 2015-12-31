@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [331.11](331.11%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20das%20Strafregister.md) | Verordnung des Regierungsrates über das Strafregister |  | 2000-10-10 | 2011-01-01 |
+| [331.11](331.11%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20das%20Strafregister.md) | Verordnung des Regierungsrates über das Strafregister |  | 2000-10-10 | 2016-01-01 |
