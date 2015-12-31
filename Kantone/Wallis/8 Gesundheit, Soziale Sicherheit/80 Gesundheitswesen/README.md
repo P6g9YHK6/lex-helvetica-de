@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -21,6 +21,7 @@
 | [800.9](800.9%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20hochspezialisierte%20Medizin%20%28IVHSM%29.md) | Interkantonale Vereinbarung über die hochspezialisierte Medizin | IVHSM | 2009-01-01 | 2009-01-01 |
 | [801.100](801.100%20Verordnung%20%C3%BCber%20die%20Gesundheitsf%C3%B6rderung%20und%20die%20Verh%C3%BCtung%20von%20Krankheiten%20und%20Unf%C3%A4llen%20%28VVGF%29.md) | Verordnung über die Gesundheitsförderung und die Verhütung von Krankheiten und Unfällen | VVGF | 2009-07-01 | 2012-01-01 |
 | [801.110](801.110%20Beschluss%20zur%20Festlegung%20des%20Spezialgeb%C3%BChrentarifs%20f%C3%BCr%20die%20Gesundheitsf%C3%B6rderung%20und%20die%20Verh%C3%BCtung%E2%80%A6.md) | Beschluss zur Festlegung des Spezialgebührentarifs für die Gesundheitsförderung und die Verhütung von Krankheiten |  | 2010-01-01 | 2010-01-01 |
+| [801.120](801.120%20Verordnung%20%C3%BCber%20den%20schul%C3%A4rztlichen%20Dienst.md) | Verordnung über den schulärztlichen Dienst |  | 2016-01-01 | 2016-01-01 |
 | [801.20](801.20%20Verordnung%20%C3%BCber%20die%20Strukturen%20der%20psychischen%20Gesundheit%20im%20Kanton%20Wallis.md) | Verordnung über die Strukturen der psychischen Gesundheit im Kanton Wallis |  | 1996-12-01 | 1996-12-01 |
 | [805.1](805.1%20Gesetz%20%C3%BCber%20die%20Langzeitpflege%20%28GLP%29.md) | Gesetz über die Langzeitpflege | GLP | 2010-09-01 | 2015-01-01 |
 | [805.10](805.10%20Verordnung%20%C3%BCber%20die%20Planung%20und%20die%20Finanzierung%20der%20Langzeitpflege%20%28VPFL%29.md) | Verordnung über die Planung und die Finanzierung der Langzeitpflege | VPFL | 2011-01-01 | 2015-01-01 |
