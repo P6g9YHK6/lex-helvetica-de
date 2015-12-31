@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 70](https://img.shields.io/badge/Erlasse-70-A3261F)
+![Erlasse: 71](https://img.shields.io/badge/Erlasse-71-A3261F)
 
 ## Bereiche
 
@@ -12,4 +12,4 @@
 | [72](72%20Bauwesen/) | Bauwesen | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20Bauwesen/721%20Baurecht/">721</a> Baurecht (10)<br>📂 <a href="72%20Bauwesen/722%20Geb%C3%A4udeversicherung%2C%20Feuerschutz/">722</a> Gebäudeversicherung, Feuerschutz (7)</details> |
 | [73](73%20Wasserrecht%2C%20Gew%C3%A4sserschutz%2C%20Kehrichtbeseitigung/) | Wasserrecht, Gewässerschutz, Kehrichtbeseitigung | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="73%20Wasserrecht%2C%20Gew%C3%A4sserschutz%2C%20Kehrichtbeseitigung/731%20Wasserrecht%2C%20Gew%C3%A4sserschutz%2C%20Gew%C3%A4sserkorrektion/">731</a> Wasserrecht, Gewässerschutz, Gewässerkorrektion (4)<br>📂 <a href="73%20Wasserrecht%2C%20Gew%C3%A4sserschutz%2C%20Kehrichtbeseitigung/732%20Kehrichtbeseitigung/">732</a> Kehrichtbeseitigung (6)</details> |
 | [74](74%20Energie/) | Energie | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20Energie/740%20Allgemeines/">740</a> Allgemeines (5)<br>📂 <a href="74%20Energie/741%20Elektrische%20Energie/">741</a> Elektrische Energie (2)<br>📂 <a href="74%20Energie/742%20Erd%C3%B6l/">742</a> Erdöl (1)</details> |
-| [75](75%20Verkehr/) | Verkehr | <details><summary>30 Erlasse, Inhalt anzeigen</summary>📂 <a href="75%20Verkehr/751%20Strassen/">751</a> Strassen (18)<br>📂 <a href="75%20Verkehr/752%20Bahnen%2C%20Skilifte/">752</a> Bahnen, Skilifte (2)<br>📂 <a href="75%20Verkehr/753%20Schifffahrt/">753</a> Schifffahrt (9)<br>📂 <a href="75%20Verkehr/754%20Luftfahrt/">754</a> Luftfahrt (1)</details> |
+| [75](75%20Verkehr/) | Verkehr | <details><summary>31 Erlasse, Inhalt anzeigen</summary>📂 <a href="75%20Verkehr/751%20Strassen/">751</a> Strassen (19)<br>📂 <a href="75%20Verkehr/752%20Bahnen%2C%20Skilifte/">752</a> Bahnen, Skilifte (2)<br>📂 <a href="75%20Verkehr/753%20Schifffahrt/">753</a> Schifffahrt (9)<br>📂 <a href="75%20Verkehr/754%20Luftfahrt/">754</a> Luftfahrt (1)</details> |
