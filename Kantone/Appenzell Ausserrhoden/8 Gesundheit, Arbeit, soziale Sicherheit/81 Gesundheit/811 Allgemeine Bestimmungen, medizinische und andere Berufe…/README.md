@@ -14,5 +14,5 @@
 | [811.112](811.112%20Verordnung%20%C3%BCber%20die%20Gesundheitsvorsorge%20in%20Schulen%20und%20Heimen%20f%C3%BCr%20Kinder%20und%20Jugendliche.md) | Verordnung über die Gesundheitsvorsorge in Schulen und Heimen für Kinder und Jugendliche |  | 1994-03-08 | 2016-01-01 |
 | [811.116](811.116%20Verordnung%20%C3%BCber%20den%20Beruf%20der%20Hebamme%20%28Hebammen-Verordnung%29.md) | Verordnung über den Beruf der Hebamme | Hebammen-Verordnung | 1994-03-08 | 1994-03-08 |
 | [811.12](811.12%20Verordnung%20%C3%BCber%20die%20%C3%B6ffentlichen%20B%C3%A4der%20%28B%C3%A4derverordnung%29.md) | Verordnung über die öffentlichen Bäder | Bäderverordnung | 2003-03-01 | 2016-01-01 |
-| [811.13](811.13%20Verordnung%20%C3%BCber%20die%20Gesundheitsfachpersonen.md) | Verordnung über die Gesundheitsfachpersonen |  | 2008-01-01 | 2008-01-01 |
+| [811.13](811.13%20Verordnung%20%C3%BCber%20die%20Gesundheitsfachpersonen.md) | Verordnung über die Gesundheitsfachpersonen |  | 2008-01-01 | 2016-01-01 |
 | [811.14](811.14%20Verordnung%20%C3%BCber%20die%20Heimaufsicht%20%28Heimverordnung%29.md) | Verordnung über die Heimaufsicht | Heimverordnung | 2008-01-01 | 2012-01-01 |
