@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -12,10 +12,11 @@
 | [173.3](173.3%20Grossratsbeschluss%20%C3%BCber%20den%20Staatseid%20des%20Bischofs%20von%20St.Gallen.md) | Grossratsbeschluss über den Staatseid des Bischofs von St.Gallen |  | 1959-11-13 | 1959-11-13 |
 | [173.5](173.5%20Verfassung%20des%20Katholischen%20Konfessionsteils%20des%20Kantons%20St.Gallen%20%28VKK%29.md) | Verfassung des Katholischen Konfessionsteils des Kantons St.Gallen | VKK | 1981-07-01 | 2006-09-24 |
 | [173.50](173.50%20Dekret%20%C3%BCber%20zustimmungsbed%C3%BCrftige%20Beschl%C3%BCsse%20konfessioneller%20und%20kirchlicher%20Organe.md) | Dekret über zustimmungsbedürftige Beschlüsse konfessioneller und kirchlicher Organe |  | 1980-07-01 | 1980-07-01 |
-| [173.51](173.51%20Dekret%20%C3%BCber%20den%20Finanzhaushalt%20des%20Katholischen%20Konfessionsteils%20%28Finanzdekret%29.md) | Dekret über den Finanzhaushalt des Katholischen Konfessionsteils | Finanzdekret | 1983-01-25 | 1983-01-25 |
+| [173.51](173.51%20Dekret%20%C3%BCber%20den%20Finanzhaushalt%20des%20Katholischen%20Konfessionsteils%20%28Finanzdekret%29.md) | Dekret über den Finanzhaushalt des Katholischen Konfessionsteils | Finanzdekret | 1983-01-25 | 2016-01-01 |
 | [173.52](173.52%20Dekret%20%C3%BCber%20die%20Verwaltung%20und%20die%20Revision%20der%20katholischen%20Kirchgemeinden%20%28Verwaltungsdekret%29.md) | Dekret über die Verwaltung und die Revision der katholischen Kirchgemeinden | Verwaltungsdekret | 1982-01-01 | 1982-01-01 |
 | [173.53](173.53%20Dekret%20%C3%BCber%20Stipendien%20und%20Studiendarlehen%20%28Stipendiendekret%29.md) | Dekret über Stipendien und Studiendarlehen | Stipendiendekret | 2004-10-01 | 2004-10-01 |
 | [173.54](173.54%20Dekret%20%C3%BCber%20die%20F%C3%B6rderung%20und%20Finanzierung%20der%20Fremdsprachigenseelsorge%20%28Fremdsprachigendekret%29.md) | Dekret über die Förderung und Finanzierung der Fremdsprachigenseelsorge | Fremdsprachigendekret | 2006-01-01 | 2006-01-01 |
+| [173.56](173.56%20Dekret%20%C3%BCber%20Zweck-%20und%20Gemeindeverb%C3%A4nde%20im%20Katholischen%20Konfessionsteil%20%28Verbandsdekret%29.md) | Dekret über Zweck- und Gemeindeverbände im Katholischen Konfessionsteil | Verbandsdekret | 2016-01-01 | 2016-01-01 |
 | [173.58](173.58%20Dekret%20%C3%BCber%20die%20Pensionskasse%20der%20Di%C3%B6zese%20St.Gallen%20%28Pensionskassenstatut%29.md) | Dekret über die Pensionskasse der Diözese St.Gallen | Pensionskassenstatut | 2004-01-01 | 2014-01-01 |
 | [173.60](173.60%20Dekret%20%C3%BCber%20das%20Schweizerische%20Pastoralsoziologische%20Institut%20%28SPI-Statut%29.md) | Dekret über das Schweizerische Pastoralsoziologische Institut | SPI-Statut | 1988-10-01 | 1988-10-01 |
 | [173.71](173.71%20Vertrag%20zwischen%20dem%20Verband%20r%C3%B6misch-katholischer%20Kirchgemeinden%20des%20Kantons%20Appenzell%E2%80%A6.md) | Vertrag zwischen dem Verband römisch-katholischer Kirchgemeinden des Kantons Appenzell Ausser-Rhoden, Herisau, und der Katholischen Kirchgemeinde Thal SG über die Pastoration und die Steuerpflicht eines Teiles der Katholiken der ausserrhodischen Gemeinden Wolfhalden und Lutzenberg |  | 1966-01-01 | 1966-01-01 |
