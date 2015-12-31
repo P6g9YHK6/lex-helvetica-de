@@ -4,7 +4,7 @@ nr: "880"
 title: "Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung"
 short: "Gesetz über das Sozialversicherungszentrum; SoVZG"
 link: "https://srl.lu.ch/app/de/texts_of_law/880"
-version_date: "2013-06-01"
+version_date: "2016-01-01"
 type: "Gesetz"
 adopted: "2018-09-10"
 in_force_since: "2003-01-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung
 
-vom 07.09.1992 (Stand 01.06.2013)
+vom 07.09.1992 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -222,6 +222,8 @@ beschliesst:
 
 <sup>1</sup> Vor Erlass der Mindestbeiträge ist gemäss Artikel 11 Absatz 2 AHVG der Gemeinderat am Wohnsitz der Versicherten anzuhören.
 
+<sup>2</sup> Die Gemeinde am Wohnsitz der Versicherten trägt die Hälfte der erlassenen Mindestbeiträge.
+
 ## 3
 
 ### § 23 … <a id="art-23"></a>
@@ -261,3 +263,4 @@ K 1992 2005 | G 1992 309
 | 10.09.2007 | 01.01.2008 | Titel 3 | aufgehoben | G 2007 342 |
 | 10.09.2007 | 01.01.2008 | § 23 | aufgehoben | G 2007 342 |
 | 10.09.2012 | 01.01.2013 | § 12 Abs. 1 | geändert | G 2012 247 |
+| 01.12.2014 | 01.01.2016 | § 22 Abs. 2 | eingefügt | G 2015 68 |
