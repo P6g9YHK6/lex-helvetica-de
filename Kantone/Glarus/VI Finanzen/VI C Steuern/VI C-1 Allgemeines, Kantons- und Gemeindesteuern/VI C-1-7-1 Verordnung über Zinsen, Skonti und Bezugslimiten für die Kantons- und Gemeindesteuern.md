@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VI C/1/7/1"
 title: "Verordnung über Zinsen, Skonti und Bezugslimiten für die Kantons- und Gemeindesteuern"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-C.1.7.1"
-version_date: "2015-01-01"
+version_date: "2016-01-01"
 type: "Verordnung"
 adopted: "2014-11-25"
 in_force_since: "2015-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über Zinsen, Skonti und Bezugslimiten für die Kantons- und Gemeindesteuern
 
-Vom 25.11.2014 (Stand 01.01.2015)
+Vom 25.11.2014 (Stand 01.01.2016)
 
 Der Regierungsrat,
 
@@ -25,9 +25,9 @@ verordnet:
 
 ## Art. 1 Zinsen, Skonti und Bezugslimiten <a id="art-1"></a>
 
-<sup>1</sup> Soweit die Bezahlung des gesamten, in der provisorischen Rechnung ausgewiesenen Betrags bis zum 30. Juni der Steuerperiode erfolgt, wird auf diesem Betrag ein Skonto von 0,5 Prozent gewährt (unter Berücksichtigung der Fälligkeit und des Verfalltages entspricht dies einem Jahreszins von 2 %). Für juristische Personen, deren Steuerperiode vom Kalenderjahr abweicht, gilt die gleiche Regelung.
+<sup>1</sup> Soweit die Bezahlung des gesamten, in der provisorischen Rechnung ausgewiesenen Betrags bis zum 30. Juni der Steuerperiode erfolgt, wird auf diesem Betrag ein Skonto von 0,25 Prozent gewährt (unter Berücksichtigung der Fälligkeit und des Verfalltags entspricht dies einem Jahreszins von 1 %). Für juristische Personen, deren Steuerperiode vom Kalenderjahr abweicht, gilt die gleiche Regelung.
 
-<sup>2</sup> Der Ausgleichszins (Art. 190 Abs. 3 StG) zu Gunsten und zu Lasten der Steuerpflichtigen beträgt analog dem Skonto auf Jahresbasis 2 Prozent.
+<sup>2</sup> Der Ausgleichszins (Art. 190 Abs. 3 StG) zu Gunsten und zu Lasten der Steuerpflichtigen beträgt analog dem Skonto auf Jahresbasis 1 Prozent.
 
 <sup>3</sup> Der Verzugszins im Sinne von Artikel 187 Absatz 2 StG beträgt 4,5 Prozent.
 
@@ -41,7 +41,7 @@ verordnet:
 
 ## Art. 3 Mahngebühren <a id="art-3"></a>
 
-<sup>1</sup> Für die zweite Mahnung von definitiv geschuldeten Steuerbeträgen aufgrund der Schlussabrechnung im Sinne von Artikel 190 StG, von nicht periodisch geschuldeten Steuern sowie von Bussen, beträgt die Gebühr 50 Franken.
+<sup>1</sup> Für die zweite Mahnung von definitiv geschuldeten Steuerbeträgen aufgrund der Schlussabrechnung im Sinne von Artikel 190 StG, von nicht periodisch geschuldeten Steuern, von Bussen sowie von Verzugszinsen, beträgt die Gebühr 50 Franken.
 
 ## Art. 4 Zinssatz bei Betreibungsverfahren <a id="art-4"></a>
 
@@ -54,3 +54,6 @@ SBE 2014 67
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 25.11.2014 | 01.01.2015 | Erlass | Erstfassung | SBE 2014 67 |
+| 10.11.2015 | 01.01.2016 | Art. 1 Abs. 1 | geändert | SBE 2015 48 |
+| 10.11.2015 | 01.01.2016 | Art. 1 Abs. 2 | geändert | SBE 2015 48 |
+| 10.11.2015 | 01.01.2016 | Art. 3 Abs. 1 | geändert | SBE 2015 48 |
