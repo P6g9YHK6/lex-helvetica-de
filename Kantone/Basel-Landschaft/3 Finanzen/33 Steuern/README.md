@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [331](331%20Gesetz%20%C3%BCber%20die%20Staats-%20und%20Gemeindesteuern%20%28Steuergesetz%29.md) | Gesetz über die Staats- und Gemeindesteuern | Steuergesetz | 2006-01-01 | 2015-01-01 ([BL 2014.045](https://bl.clex.ch/api/de/change_documents/file_dictionaries/49/pdf_file)) |
+| [331](331%20Gesetz%20%C3%BCber%20die%20Staats-%20und%20Gemeindesteuern%20%28Steuergesetz%29.md) | Gesetz über die Staats- und Gemeindesteuern | Steuergesetz | 2006-01-01 | 2016-01-01 ([BL 2015.036](https://bl.clex.ch/api/de/change_documents/file_dictionaries/179/pdf_file)) |
 | [331.1](331.1%20Dekret%20zum%20Steuergesetz.md) | Dekret zum Steuergesetz |  | 2002-04-01 | 2011-04-01 |
 | [331.11](331.11%20Verordnung%20zum%20Steuergesetz.md) | Verordnung zum Steuergesetz |  | 2006-01-01 | 2016-01-01 ([BL 2015.069](https://bl.clex.ch/api/de/change_documents/file_dictionaries/214/pdf_file)) |
 | [331.12](331.12%20Regierungsratsbeschluss%20%C3%BCber%20die%20Bewertung%20der%20Aktien%20f%C3%BCr%20die%20Verm%C3%B6gensbesteuerung.md) | Regierungsratsbeschluss über die Bewertung der Aktien für die Vermögensbesteuerung |  | 1975-01-01 | 2015-01-01 |
