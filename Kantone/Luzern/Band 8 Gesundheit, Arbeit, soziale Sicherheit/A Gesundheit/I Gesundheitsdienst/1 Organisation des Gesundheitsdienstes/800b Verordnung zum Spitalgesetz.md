@@ -3,7 +3,7 @@ canton: "LU"
 nr: "800b"
 title: "Verordnung zum Spitalgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/800b"
-version_date: "2015-01-01"
+version_date: "2016-01-01"
 type: "Verordnung"
 adopted: "2011-11-22"
 in_force_since: "2007-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum Spitalgesetz
 
-vom 22.11.2011 (Stand 01.01.2015)
+vom 22.11.2011 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -130,9 +130,17 @@ beschliesst:
 
 #### § 15 Entschädigung <a id="art-15"></a>
 
-<sup>1</sup> Die Mitglieder der Spitalräte erhalten eine jährliche Grundentschädigung von 5000 bis 15 000 Franken, der Präsident oder die Präsidentin erhält eine solche von 20 000 bis 35 000 Franken sowie eine pauschale Entschädigung für Reisespesen bis maximal 3000 Franken. Zudem werden ein Sitzungsgeld von 500 Franken für Spitalratssitzungen und Sitzungen der Ausschüsse sowie eine pauschale Spesenentschädigung von maximal 150 Franken pro Sitzung ausgerichtet.
+<sup>1</sup> Die jährliche Grundentschädigung beträgt:
 
-<sup>2</sup> Die Höhe der Grundentschädigung wird im Wahlakt festgelegt.
+- a. für Mitglieder 8500 bis 20 000 Franken;
+- b. für den Präsidenten oder die Präsidentin 20 000 bis 50 000 Franken zuzüglich einer pauschalen Entschädigung für Reisespesen bis maximal 3000 Franken;
+- c. für den Vizepräsidenten oder die Vizepräsidentin des Spitalrates des Luzerner Kantonsspitals 22 000 Franken.
+
+<sup>2</sup> Den Mitgliedern des Spitalrates werden zusätzlich ausgerichtet:
+
+- a. ein Sitzungsgeld von 600 Franken für Sitzungen des Spitalrates;
+- b. eine Entschädigung von 100 bis 200 Franken pro Stunde für Sitzungen der Ausschüsse oder für Zusatzleistungen;
+- c. eine Entschädigung der Spesen nach Aufwand oder maximal 150 Franken als Pauschale pro Tag.
 
 ### 3.2 Investitionsplanung
 
@@ -172,3 +180,11 @@ G 2011 340
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 22.11.2011 | 01.01.2012 | Erlass | Erstfassung | G 2011 340 |
+| 15.12.2015 | 01.01.2016 | § 15 Abs. 1 | geändert | G 2015 371 |
+| 15.12.2015 | 01.01.2016 | § 15 Abs. 1, a. | eingefügt | G 2015 371 |
+| 15.12.2015 | 01.01.2016 | § 15 Abs. 1, b. | eingefügt | G 2015 371 |
+| 15.12.2015 | 01.01.2016 | § 15 Abs. 1, c. | eingefügt | G 2015 371 |
+| 15.12.2015 | 01.01.2016 | § 15 Abs. 2 | geändert | G 2015 371 |
+| 15.12.2015 | 01.01.2016 | § 15 Abs. 2, a. | eingefügt | G 2015 371 |
+| 15.12.2015 | 01.01.2016 | § 15 Abs. 2, b. | eingefügt | G 2015 371 |
+| 15.12.2015 | 01.01.2016 | § 15 Abs. 2, c. | eingefügt | G 2015 371 |
