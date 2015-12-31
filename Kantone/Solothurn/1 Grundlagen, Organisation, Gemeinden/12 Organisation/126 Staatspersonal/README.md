@@ -2,19 +2,19 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [126.5](126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/) | Staatliche Leistungen aus dem Anstellungsverhältnis | <details><summary>18 Erlasse, Inhalt anzeigen</summary>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.51%20Besoldungen/">126.51</a> Besoldungen (11)<br>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.54%20Unfallf%C3%BCrsorge/">126.54</a> Unfallfürsorge (1)<br>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.58%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenvorsorge/">126.58</a> Alters-, Hinterlassenen- und Invalidenvorsorge (6)</details> |
+| [126.5](126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/) | Staatliche Leistungen aus dem Anstellungsverhältnis | <details><summary>19 Erlasse, Inhalt anzeigen</summary>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.51%20Besoldungen/">126.51</a> Besoldungen (11)<br>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.54%20Unfallf%C3%BCrsorge/">126.54</a> Unfallfürsorge (1)<br>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.58%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenvorsorge/">126.58</a> Alters-, Hinterlassenen- und Invalidenvorsorge (7)</details> |
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [126.1](126.1%20Gesetz%20%C3%BCber%20das%20Staatspersonal%20%28StPG%29.md) | Gesetz über das Staatspersonal | StPG | 1996-01-01 | 2014-07-01 ([SO GS 2014, 12](https://bgs.so.ch/api/de/change_documents/file_dictionaries/984/pdf_file)) |
+| [126.1](126.1%20Gesetz%20%C3%BCber%20das%20Staatspersonal%20%28StPG%29.md) | Gesetz über das Staatspersonal | StPG | 1996-01-01 | 2016-01-01 ([SO GS 2015, 58](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1104/pdf_file)) |
 | [126.161](126.161%20Verordnung%20%C3%BCber%20die%20Bearbeitung%20von%20Personendaten%20des%20Staatspersonals.md) | Verordnung über die Bearbeitung von Personendaten des Staatspersonals |  | 1995-01-01 | 2014-06-01 ([SO GS 2014, 5](https://bgs.so.ch/api/de/change_documents/file_dictionaries/975/pdf_file)) |
 | [126.3](126.3%20Gesamtarbeitsvertrag%20%28GAV%29.md) | Gesamtarbeitsvertrag | GAV | 2005-07-01 | 2015-11-01 ([SO GS 2016, 2](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1096/pdf_file)) |
 | [126.31](126.31%20Verordnung%20%C3%BCber%20das%20Personalrecht%20%28Personalrechtsverordnung%3B%20PRV%29.md) | Verordnung über das Personalrecht | Personalrechtsverordnung; PRV | 2007-09-01 | 2013-06-01 ([SO GS 2013, 18](https://bgs.so.ch/api/de/change_documents/file_dictionaries/933/pdf_file)) |
