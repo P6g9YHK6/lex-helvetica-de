@@ -4,7 +4,7 @@ nr: "II C/1/1"
 title: "Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals"
 short: "Lohnverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-C.1.1"
-version_date: "2013-01-01"
+version_date: "2016-01-01"
 type: "Dekret"
 adopted: "2017-06-28"
 in_force_since: "2001-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Lohnverordnung)
 
-Vom 21.11.2007 (Stand 01.01.2013)
+Vom 21.11.2007 (Stand 01.01.2016)
 
 Der Landrat des Kantons Glarus,
 
@@ -136,11 +136,7 @@ beschliesst:
 
 <sup>2</sup> Das Pensum des Obergerichtspräsidiums beträgt 50 Prozent. Es wird mit der Hälfte des Jahresgehalts der vollamtlichen Gerichtspräsidien entschädigt.
 
-### Art. 14 Jahrespauschale <a id="art-14"></a>
-
-<sup>1</sup> Die Jahrespauschale für das Präsidium der Steuerrekurskommission beträgt 15,5 Prozent des Lohnbandmaximums in Lohnband 16.
-
-<sup>2</sup> …
+### Art. 14 … <a id="art-14"></a>
 
 ### Art. 15 Besoldungsnachgenuss <a id="art-15"></a>
 
@@ -208,11 +204,15 @@ beschliesst:
 
 ### Art. 22 Treueprämien <a id="art-22"></a>
 
-<sup>1</sup> Bei pflichtgetreuer Erfüllung des 10. und danach aller weiteren fünf Dienstjahre erhalten die Mitarbeiterinnen und Mitarbeiter eine Treueprämie. Diese beträgt für das 10. und 15. Dienstjahr ein Vierundzwanzigstel, ab dem 20. Dienstjahr ein Zwölftel der Jahresbesoldung. Als Bemessungsgrundlage gilt der Durchschnitt des Beschäftigungsumfanges der letzten fünf Jahre. Anstelle des Barbetrages kann den Mitarbeiterinnen und Mitarbeitern, sofern es die dienstlichen Verhältnisse zulassen, bezahlter Urlaub gewährt werden.
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter erhalten ab dem 10. Dienstjahr alle fünf Jahre eine Treueprämie. Diese beträgt 1,5 Prozent des Lohnmaximums in Lohnband 16.
 
-<sup>2</sup> Bei Teilzeitbeschäftigung im Stundenlohn ist für die Berechnung der Treueprämie der in den letzten sechs Monaten bezogene Lohn massgebend.
+<sup>2</sup> Anstelle des Barbetrags kann den Mitarbeiterinnen und Mitarbeitern, sofern es die dienstlichen Verhältnisse zulassen und für den Arbeitgeber keine weiteren Kostenfolgen entstehen, ein bezahlter Urlaub von fünf Tagen gewährt werden.
 
-<sup>3</sup> Bei Wiedereintritt werden frühere Dienstjahre angerechnet; Lehrjahre werden nicht angerechnet.
+<sup>3</sup> Als Bemessungsgrundlage gilt der durchschnittliche Beschäftigungsumfang der letzten fünf Jahre.
+
+<sup>4</sup> Die Treueprämie wird anteilsmässig ausgerichtet, wenn die Mitarbeiterin oder der Mitarbeiter nach mehr als zehn Dienstjahren aus dem Arbeitsverhältnis wegen Altersrücktritt, Versetzung in den Ruhestand, Beendigung infolge krankheitsbedingter Pensionierung oder infolge Erreichen des AHV-Alters ausscheidet.
+
+<sup>5</sup> Bei Wiedereintritt werden frühere Dienstjahre angerechnet; Lehrjahre werden nicht angerechnet.
 
 ### Art. 23 Lohnfortzahlung bei Todesfall <a id="art-23"></a>
 
@@ -330,3 +330,9 @@ SBE X/6 388
 | 20.02.2013 | 01.01.2013 | Art. 14 | Sachüberschrift geänd. | SBE 2013 07 |
 | 20.02.2013 | 01.01.2013 | Art. 14 Abs. 2 | aufgehoben | SBE 2013 07 |
 | 20.02.2013 | 01.01.2013 | Art. 16 Abs. 1 | geändert | SBE 2013 07 |
+| 30.09.2015 | 01.01.2016 | Art. 14 | aufgehoben | SBE 2015 42 |
+| 30.09.2015 | 01.01.2016 | Art. 22 Abs. 1 | geändert | SBE 2015 42 |
+| 30.09.2015 | 01.01.2016 | Art. 22 Abs. 2 | geändert | SBE 2015 42 |
+| 30.09.2015 | 01.01.2016 | Art. 22 Abs. 3 | geändert | SBE 2015 42 |
+| 30.09.2015 | 01.01.2016 | Art. 22 Abs. 4 | eingefügt | SBE 2015 42 |
+| 30.09.2015 | 01.01.2016 | Art. 22 Abs. 5 | eingefügt | SBE 2015 42 |

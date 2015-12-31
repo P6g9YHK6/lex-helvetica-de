@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [II C/1/1](II%20C-1-1%20Verordnung%20%C3%BCber%20die%20Entl%C3%B6hnung%20der%20Beh%C3%B6rdenmitglieder%20sowie%20des%20Staats%E2%80%A6%20%28Lohnverordnung%29.md) | Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals | Lohnverordnung | 2001-01-01 | 2013-01-01 ([GL 2013 07](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/36/pdf_file)) |
+| [II C/1/1](II%20C-1-1%20Verordnung%20%C3%BCber%20die%20Entl%C3%B6hnung%20der%20Beh%C3%B6rdenmitglieder%20sowie%20des%20Staats%E2%80%A6%20%28Lohnverordnung%29.md) | Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals | Lohnverordnung | 2001-01-01 | 2016-01-01 ([GL SBE 2015 42](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/195/pdf_file)) |
 | [II C/1/2](II%20C-1-2%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20Lohnverordnung.md) | Verordnung über den Vollzug der Lohnverordnung |  | 2010-01-01 | 2014-09-01 |
 | [II C/1/3](II%20C-1-3%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20von%20Spesen%20und%20Inkonvenienzen.md) | Verordnung über die Entschädigung von Spesen und Inkonvenienzen | Spesen- und Inkonvenienzenverordnung, SpesenV | 2013-04-01 | 2013-12-01 |
