@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
+![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
 
 ## Erlasse
 
@@ -42,3 +42,4 @@
 | [153.755](153.755%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidungsbefugnissen%20der%20Sicherheitsdirektion%20im%20Bereich%E2%80%A6.md) | Verfügung über die Delegation von Entscheidungsbefugnissen der Sicherheitsdirektion im Bereich der polizeilichen Unterstützungseinsätze an die Zuger Polizei |  | 2014-01-01 | 2014-01-01 ([ZG 2013/073](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2257/pdf_file)) |
 | [153.766](153.766%20Delegationsverordnung%20der%20Gesundheitsdirektion%20%28DelV%20GD%29.md) | Delegationsverordnung der Gesundheitsdirektion | DelV GD | 2015-01-01 | 2015-01-01 ([ZG 2014/075](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2342/pdf_file)) |
 | [153.771](153.771%20Verf%C3%BCgung%20%C3%BCber%20die%20Zeichnungsberechtigung%20und%20die%20Delegation%20von%20Zust%C3%A4ndigkeiten%E2%80%A6.md) | Verfügung über die Zeichnungsberechtigung und die Delegation von Zuständigkeiten in der Finanzdirektion |  | 2012-03-01 | 2012-03-01 ([ZG 31/111](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/810/pdf_file)) |
+| [153.772](153.772%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Zust%C3%A4ndigkeiten%20der%20Finanzdirektion%20bei%20der%20F%C3%BChrung%E2%80%A6.md) | Verfügung über die Delegation von Zuständigkeiten der Finanzdirektion bei der Führung von erstinstanzlichen Verwaltungsverfahren, Verwaltungsbeschwerde- sowie Verwaltungsgerichtsbeschwerdeverfahren |  | 2016-01-18 | 2016-01-18 ([ZG 2016/003](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2425/pdf_file)) |
