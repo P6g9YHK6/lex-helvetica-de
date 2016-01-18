@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Bereiche
 
@@ -17,7 +17,6 @@
 |---|---|---|---|---|
 | [614.11](614.11%20Gesetz%20%C3%BCber%20die%20Staats-%20und%20Gemeindesteuern%20%28Steuergesetz%29.md) | Gesetz über die Staats- und Gemeindesteuern | Steuergesetz | 2004-01-01 | 2016-01-01 ([SO GS 2015, 27](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1086/pdf_file)) |
 | [614.12](614.12%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Staats-%20und%20Gemeindesteuern.md) | Vollzugsverordnung zum Gesetz über die Staats- und Gemeindesteuern |  | 2004-01-01 | 2016-01-01 ([SO GS 2015, 42](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1083/pdf_file)) |
-| [614.131](614.131%20Wegleitung%20zur%20Bewertung%20von%20Wertpapieren%20ohne%20Kurswert%20f%C3%BCr%20die%20Verm%C3%B6genssteuer.md) | Wegleitung zur Bewertung von Wertpapieren ohne Kurswert für die Vermögenssteuer |  | 1995-01-01 | 1995-01-01 |
 | [614.132](614.132%20Verordnung%20%C3%BCber%20den%20Wechsel%20der%20zeitlichen%20Bemessung.md) | Verordnung über den Wechsel der zeitlichen Bemessung |  | 2001-01-01 | 2001-01-01 |
 | [614.136](614.136%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Staatssteuerregisterf%C3%BChrer%20und%20Staatssteuerregisterf%C3%BChrerinnen.md) | Verordnung über die Entschädigung der Staatssteuerregisterführer und Staatssteuerregisterführerinnen |  | 1996-01-01 | 2008-01-01 ([SO GS 102, 233](https://bgs.so.ch/api/de/change_documents/file_dictionaries/526/pdf_file)) |
 | [614.14](614.14%20Verordnung%20%C3%BCber%20das%20Abrechnungsverfahren%20beim%20Einheitsbezug%20von%20Staats-%20und%20Gemeindesteuern.md) | Verordnung über das Abrechnungsverfahren beim Einheitsbezug von Staats- und Gemeindesteuern |  | 1996-10-01 | 2001-01-01 |
