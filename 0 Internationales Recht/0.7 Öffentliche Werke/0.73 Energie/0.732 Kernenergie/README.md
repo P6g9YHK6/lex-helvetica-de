@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [0.732.011](0.732.011%20Statut%20der%20Internationalen%20Atomenergie-Agentur%20%281956%29.md) | Statut der Internationalen Atomenergie-Agentur vom 26. Oktober 1956 (mit Anhang) |  | 1957-07-29 | 2014-06-12 ([AS 2014 2005](https://fedlex.data.admin.ch/eli/oc/2014/346)) |
+| [0.732.011](0.732.011%20Statut%20der%20Internationalen%20Atomenergie-Agentur%20%281956%29.md) | Statut der Internationalen Atomenergie-Agentur vom 26. Oktober 1956 (mit Anhang) |  | 1957-07-29 | 2016-01-21 ([AS 2016 501](https://fedlex.data.admin.ch/eli/oc/2016/87)) |
 | [0.732.011.933.6](0.732.011.933.6%20Abkommen%20zwischen%20der%20Internationalen%20Atomenergie-Organisation%2C%20der%20Regierung%E2%80%A6%20%281972%29.md) | Abkommen vom 28. Februar 1972 zwischen der Internationalen Atomenergie-Organisation, der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Vereinigten Staaten von Amerika über die Anwendung von Kontrollmassnahmen |  | 1972-02-28 | 1972-02-28 ([AS 1973 306](https://fedlex.data.admin.ch/eli/oc/1973/306_303_307)) |
 | [0.732.012](0.732.012%20Satzung%20der%20Agentur%20der%20Organisation%20f%C3%BCr%20wirtschaftliche%20Zusammenarbeit%20und%20Entwicklung%E2%80%A6%20%28Beschluss%29.md) | Satzung vom 20. Dezember 1957 der Agentur der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung für Nuklearenergie (Beschluss) |  | 1958-02-01 | 2014-05-13 ([AS 2014 1223](https://fedlex.data.admin.ch/eli/oc/2014/264)) |
 | [0.732.020](0.732.020%20%C3%9Cbereinkommen%20%C3%BCber%20nukleare%20Sicherheit%20%281994%29.md) | Übereinkommen vom 17. Juni 1994 über nukleare Sicherheit |  | 1996-12-11 | 2015-04-16 ([AS 2015 1229](https://fedlex.data.admin.ch/eli/oc/2015/249)) |
