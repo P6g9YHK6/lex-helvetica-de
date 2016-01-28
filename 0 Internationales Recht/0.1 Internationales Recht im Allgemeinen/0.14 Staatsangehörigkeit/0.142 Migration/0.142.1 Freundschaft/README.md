@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 216](https://img.shields.io/badge/Erlasse-216-A3261F)
+![Erlasse: 217](https://img.shields.io/badge/Erlasse-217-A3261F)
 
 ## Bereiche
 
@@ -74,6 +74,7 @@
 | [0.142.112.457](0.142.112.457%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Chile%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%282008%29.md) | Abkommen vom 22. Dezember 2008 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Chile über den Austausch von Stagiaires |  | 2010-12-18 | 2010-12-18 ([AS 2010 5907](https://fedlex.data.admin.ch/eli/oc/2010/844)) |
 | [0.142.112.491](0.142.112.491%20Freundschaftsvertrag%20mit%20der%20Republik%20China%20%281918%29.md) | Freundschaftsvertrag vom 13. Juni 1918 zwischen der Schweiz und der Republik China |  | 1919-10-08 | 1919-10-08 ([AS 37 66](https://fedlex.data.admin.ch/eli/oc/37/66_66_73)) |
 | [0.142.112.491.1](0.142.112.491.1%20Notenaustausch%20%C3%BCber%20den%20Verzicht%20auf%20die%20Exterritorialit%C3%A4t%20in%20China%20%281946%29.md) | Notenaustausch vom 13. März 1946 über den Verzicht auf die Exterritorialität in China |  | 1946-03-13 | 1946-03-13 ([AS 62 423](https://fedlex.data.admin.ch/eli/oc/62/423_423_445)) |
+| [0.142.112.492](0.142.112.492%20Abkommen%20mit%20der%20Regierung%20der%20Volksrepublik%20China%20%C3%BCber%20die%20Aufhebung%20der%20Visumpflicht%E2%80%A6%20%282015%29.md) | Abkommen vom 11. Dezember 2015 zwischen dem Schweizerischen Bundesrat und der Regierung der Volksrepublik China über die Aufhebung der Visumpflicht für Inhaberinnen und Inhaber eines Diplomatenpasses |  | 2016-01-29 | 2016-01-29 ([AS 2016 359](https://fedlex.data.admin.ch/eli/oc/2016/50)) |
 | [0.142.112.631](0.142.112.631%20Freundschafts-%2C%20Niederlassungs-%20und%20Handelsvertrag%20mit%20der%20Republik%20Kolumbien%20%281908%29.md) | Freundschafts-, Niederlassungs- und Handelsvertrag vom 14. März 1908 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kolumbien |  | 1909-10-02 | 1909-10-02 ([AS 25 565](https://fedlex.data.admin.ch/eli/oc/25/565_617_563)) |
 | [0.142.112.681](0.142.112.681%20Abkommen%20zwischen%20der%20Schweizerischen%20Eidgenossenschaft%20einerseits%20und%20der%20Europ%C3%A4ischen%E2%80%A6%20%28FZA%29.md) | Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (mit Anhängen, Prot. und Schlussakte) | FZA | 2002-06-01 | 2015-06-08 ([AS 2015 2497](https://fedlex.data.admin.ch/eli/oc/2015/469)) |
 | [0.142.112.681.1](0.142.112.681.1%20Protokoll%20zum%20Abkommen%20zwischen%20der%20Schweizerischen%20Eidgenossenschaft%20einerseits%E2%80%A6%20%282008%29.md) | Protokoll vom 27. Mai 2008 zum Abkommen zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit im Hinblick auf die Aufnahme der Republik Bulgarien und Rumäniens als Vertragsparteien infolge ihres Beitritts zur Europäischen Union (mit Anhängen und Erkl.) |  | 2009-06-01 | 2012-08-21 ([AS 2012 4479](https://fedlex.data.admin.ch/eli/oc/2012/523)) |
