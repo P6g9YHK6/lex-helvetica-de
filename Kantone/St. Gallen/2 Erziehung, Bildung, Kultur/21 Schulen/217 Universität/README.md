@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -19,7 +19,6 @@
 | [217.311](217.311%20Regierungsratsbeschluss%20%C3%BCber%20die%20Erh%C3%B6hung%20der%20Geh%C3%A4lter%20des%20Lehrk%C3%B6rpers%20der%20Hochschule%20St.Gallen%E2%80%A6.md) | Regierungsratsbeschluss über die Erhöhung der Gehälter des Lehrkörpers der Hochschule St.Gallen für Wirtschafts- und Sozialwissenschaften |  | 1984-01-01 | 1984-01-01 |
 | [217.312](217.312%20Regierungsratsbeschluss%20%C3%BCber%20die%20Erh%C3%B6hung%20der%20Geh%C3%A4lter%20des%20Lehrk%C3%B6rpers%20der%20Hochschule%20St.Gallen.md) | Regierungsratsbeschluss über die Erhöhung der Gehälter des Lehrkörpers der Hochschule St.Gallen |  | 1989-01-01 | 1989-01-01 |
 | [217.43](217.43%20Geb%C3%BChrenordnung%20der%20Universit%C3%A4t%20St.Gallen%20%28GebR%29.md) | Gebührenordnung der Universität St.Gallen | GebR | 2003-07-01 | 2014-08-01 ([SG 2014-050](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1469/pdf_file)) |
-| [217.51](217.51%20Reglement%20f%C3%BCr%20die%20Forschungskommission%20an%20der%20Hochschule%20St.Gallen.md) | Reglement für die Forschungskommission an der Hochschule St.Gallen |  | 1977-03-01 | 1977-03-01 |
 | [217.54](217.54%20Satzung%20f%C3%BCr%20die%20Nachdiplomstudieng%C3%A4nge%20Executive%20MBA%20HSG.md) | Satzung für die Nachdiplomstudiengänge Executive MBA HSG |  | 2003-07-05 | 2013-01-01 |
 | [217.637](217.637%20Satzung%20f%C3%BCr%20ein%20Aufbaustudium%20in%20Finanzmarkttheorie.md) | Satzung für ein Aufbaustudium in Finanzmarkttheorie |  | 1996-01-01 | 1996-01-01 |
 | [217.638](217.638%20Satzung%20f%C3%BCr%20das%20Nachdiplomstudium%20im%20Europ%C3%A4ischen%20und%20Internationalen%20Wirtschaftsrecht.md) | Satzung für das Nachdiplomstudium im Europäischen und Internationalen Wirtschaftsrecht |  | 2001-01-01 | 2001-01-01 |
