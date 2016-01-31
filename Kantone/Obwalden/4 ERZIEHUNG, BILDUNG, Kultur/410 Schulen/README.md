@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -25,6 +25,7 @@
 | [410.413](410.413%20Geb%C3%BChrenreglement%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Erziehungsdirektoren.md) | Gebührenreglement der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren |  | 2008-01-01 | 2010-09-30 ([OW OGS 2010, 061 - ABl 2010, 2002](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/555/pdf_file)) |
 | [410.51](410.51%20Schulgesundheitsverordnung.md) | Schulgesundheitsverordnung |  | 2002-09-01 | 2002-09-01 |
 | [410.511](410.511%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Tarife%20und%20Taxen%20gem%C3%A4ss%20Schulgesundheitsverordnung.md) | Ausführungsbestimmungen über die Tarife und Taxen gemäss Schulgesundheitsverordnung |  | 2004-09-01 | 2012-09-01 |
+| [410.512](410.512%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Schulgesundheit.md) | Ausführungsbestimmungen über die Schulgesundheit |  | 2016-02-01 | 2016-02-01 ([OW OGS 2016, 004 - ABl 2016, 155](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4030/pdf_file)) |
 | [410.7](410.7%20Statut%20der%20Bildungsdirektoren-Konferenz%20Zentralschweiz%20%28BKZ-Statut%29.md) | Statut der Bildungsdirektoren-Konferenz Zentralschweiz | BKZ-Statut | 2000-07-01 | 2011-01-01 |
 | [410.8](410.8%20Interkantonale%20Vereinbarung%20f%C3%BCr%20Schulen%20mit%20spezifisch-strukturierten%20Angeboten%20f%C3%BCr%20Hochbegabte.md) | Interkantonale Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte |  | 2004-08-01 | 2004-08-01 ([OW OGS 2003, 039 - ABl 2003, 1237](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/623/pdf_file)) |
 | [410.811](410.811%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20f%C3%BCr%20Hochbegabte%20anerkannten%20Vertragsschulen.md) | Ausführungsbestimmungen über die für Hochbegabte anerkannten Vertragsschulen |  | 2005-08-01 | 2015-08-01 ([OW OGS 2015, 008 - ABl 2015, 364](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3965/pdf_file)) |
