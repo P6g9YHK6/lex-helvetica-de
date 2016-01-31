@@ -4,7 +4,7 @@ nr: "516a"
 title: "Studienreglement über die Ausbildung der Pädagogischen Hochschule Luzern"
 short: "PH-Ausbildungsreglement"
 link: "https://srl.lu.ch/app/de/texts_of_law/516a"
-version_date: "2015-02-01"
+version_date: "2016-02-01"
 type: "Reglement"
 adopted: "2013-09-20"
 in_force_since: "2013-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PH-Ausbildungsreglement)
 
-vom 20.09.2013 (Stand 01.02.2015)
+vom 20.09.2013 (Stand 01.02.2016)
 
 Der Rektor der Pädagogischen Hochschule Luzern,
 
@@ -77,13 +77,13 @@ beschliesst:
 
 - a. einen universitären Master- oder Lizenziatsabschluss in der entsprechenden Studienrichtung oder
 - b. für an einer Universität immatrikulierte Studierende, die ein Studium in der entsprechenden Studienrichtung absolvieren, einen erfolgreichen Abschluss des Grundstudiums oder einen Bachelorabschluss im Hauptfach der entsprechenden Studienrichtung oder
-- c. für Bewerberinnen und Bewerber, welche ein Lehrdiplom in einem Zusatzfach erlangen wollen, ein EDK-anerkanntes Lehrdiplom für Maturitätsschulen und fachwissenschaftliche Studienleistungen im Umfang von mindestens 30 ECTS-Punkten im Fach der entsprechenden Studienrichtung.
+- c. für Bewerberinnen und Bewerber, welche ein Lehrdiplom in einem Zusatzfach erlangen wollen, ein EDK-anerkanntes Lehrdiplom für Maturitätsschulen und fachwissenschaftliche Studienleistungen im Umfang von mindestens 60 ECTS-Punkten im Fach der entsprechenden Studienrichtung.
 
 #### Art. 7 Aufnahmevoraussetzung Studiengang Schulische Heilpädagogik <a id="art-7"></a>
 
 <sup>1</sup> Bewerberinnen und Bewerber mit EDK-anerkanntem Lehrdiplom haben mindestens zwei Jahre unterrichtspraktische Erfahrung an Regelklassen der Vorschul-, Primar- oder Sekundarstufe I im Umfang von jährlich mindestens 50 Prozent Beschäftigungsgrad nachzuweisen.
 
-<sup>2</sup> Bewerberinnen und Bewerber ohne EDK-anerkanntes Lehrdiplom haben insgesamt mindestens zwei Jahre unterrichtspraktische Erfahrung an Regelklassen der Vorschul-, Primar- oder Sekundarstufe I oder praktische Erfahrung in einem verwandten Studienbereich im Umfang von jährlich mindestens 50 Prozent Beschäftigungsgrad nachzuweisen. Die PH Luzern kann für das Studium Auflagen erteilen.
+<sup>2</sup> Bewerberinnen und Bewerber ohne EDK-anerkanntes Lehrdiplom haben insgesamt mindestens zwei Jahre unterrichtspraktische Erfahrung an Regelklassen der Vorschul-, Primar- oder Sekundarstufe I oder praktische Erfahrung in einem verwandten Studienbereich im Umfang von jährlich mindestens 50 Prozent Beschäftigungsgrad nachzuweisen.
 
 <sup>3</sup> Die Zulassung zum Teilzeitstudium im Studiengang Schulische Heilpädagogik setzt eine Bestätigung über ein bestehendes Anstellungsverhältnis oder eine Absichtserklärung über ein ab Studienbeginn geplantes Anstellungsverhältnis im heilpädagogischen Bereich voraus.
 
@@ -120,6 +120,8 @@ beschliesst:
 - d. EDK-anerkanntes Lehrdiplom für den Kindergarten oder EDK-anerkanntes Fachlehrdiplom für die Primarstufe,
 - e. Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit mindestens zweijähriger Arbeits- und Berufserfahrung.
 
+<sup>3</sup> Die Bestimmung über den Sprachennachweis gilt sinngemäss für die Zulassung zum erweiterten Aufnahmeverfahren.
+
 #### Art. 12 Beratungs- und Zuweisungsgespräch <a id="art-12"></a>
 
 <sup>1</sup> Im Beratungs- und Zuweisungsgespräch werden die individuellen Voraussetzungen der Bewerberin oder des Bewerbers abgeklärt und die zu prüfenden Fächer festgelegt. Der Bewerberin oder dem Bewerber werden die Möglichkeiten zur Vorbereitung auf die Aufnahmeprüfung aufgezeigt. Diese Bestimmung gilt nicht für Bewerberinnen und Bewerber ohne formalen Zulassungsausweis (Aufnahme «sur dossier»).
@@ -138,7 +140,7 @@ beschliesst:
 
 - a. Prüfungen in den Fachbereichen Deutsch und Mathematik,
 - b. eine Prüfung in einer Fremdsprache: Französisch oder Englisch,
-- c. Prüfungen in zwei Fächern aus dem Fachbereich Naturwissenschaften,
+- c. Prüfungen in drei Fächern aus dem Fachbereich Naturwissenschaften,
 - d. Prüfungen in zwei Fächern aus dem Fachbereich Geistes- und Sozialwissenschaften,
 - e. Prüfungen in zwei Fächern aus dem Fachbereich Gestaltung, Musik, Bewegung und Sport sowie
 - f. im erweiterten Aufnahmeverfahren für die Sekundarstufe I das Verfassen von zwei Vertiefungsarbeiten.
@@ -155,18 +157,19 @@ beschliesst:
 
 #### Art. 15 Bestehen der Aufnahmeprüfung <a id="art-15"></a>
 
-<sup>1</sup> Die Aufnahmeprüfung ist bestanden, wenn
+<sup>1</sup> Für jeden Fachbereich wird je eine Note erteilt. Die Aufnahmeprüfung ist bestanden, wenn
 
-- a. der ungerundete Durchschnitt der Noten aller absolvierten Prüfungen mindestens 4,0 beträgt,
-- b. höchstens zwei Noten ungenügend sind,
-- c. die Summe der Notenabweichungen der Prüfungsfächer von 4,0 nach unten nicht mehr als 1 Punkt beträgt und
-- d. die Vertiefungsarbeiten im erweiterten Aufnahmeverfahren für die Sekundarstufe I je mit mindestens der Note 4,0 bewertet wurden.
+- a. der ungerundete Durchschnitt der Noten aller Fachbereiche mindestens 4,0 beträgt,
+- b. höchstens zwei Noten der Fachbereiche unter 4,0 liegen,
+- c. die Summe der Notenabweichungen aller Fachbereiche von 4,0 nach unten nicht mehr als 1 Punkt beträgt,
+- d. die Fachbereiche Deutsch und Französisch oder Englisch je mit mindestens der Note 4,0 bewertet wurden und
+- e. die Vertiefungsarbeiten im erweiterten Aufnahmeverfahren für die Sekundarstufe I je mit mindestens der Note 4,0 bewertet wurden.
 
 <sup>1<sup>bis</sup></sup> Die Aufnahmeprüfung «sur dossier» ist bestanden, wenn das Bewerbungsdossier, die Einzelarbeit und die Prüfungsgespräche mit «erfüllt» bewertet wurden.
 
-<sup>2</sup> Die Aufnahmeprüfung kann einmal wiederholt werden. Die Wiederholung muss spätestens im darauf folgenden Jahr absolviert werden. Bewerberinnen und Bewerber mit formalem Zulassungsausweis, die maximal drei Fächer nicht bestanden haben, können diese Prüfungen im selben Jahr vor Studienbeginn wiederholen.
+<sup>2</sup> Die Aufnahmeprüfung kann einmal wiederholt werden. Die Wiederholung muss spätestens im darauf folgenden Jahr absolviert werden. Bewerberinnen und Bewerber mit formalem Zulassungsausweis, die maximal drei Fachbereiche nicht bestanden haben, können diese Prüfungen im selben Jahr vor Studienbeginn wiederholen.
 
-<sup>3</sup> Die Wiederholung der Aufnahmeprüfung für Bewerberinnen und Bewerber mit formalem Zulassungsausweis umfasst diejenigen Fächer oder Vertiefungsarbeiten, welche mit einer Note unter 4,0 bewertet wurden. Im Aufnahmeverfahren «sur dossier» ist die ganze Aufnahmeprüfung zu wiederholen.
+<sup>3</sup> Die Wiederholung der Aufnahmeprüfung für Bewerberinnen und Bewerber mit formalem Zulassungsausweis umfasst diejenigen Fachbereiche, Teilprüfungen oder Vertiefungsarbeiten, welche mit einer Note unter 4,0 bewertet wurden. Im Aufnahmeverfahren «sur dossier» ist die ganze Aufnahmeprüfung zu wiederholen.
 
 <sup>4</sup> Die Bestimmung über die Aufnahme mit Karenzfrist gilt für Bewerberinnen und Bewerber mit formalem Zulassungsausweis sinngemäss. Bewerberinnen und Bewerber ohne formalen Zulassungsausweis, welche die Wiederholungsprüfung nicht bestanden haben, können nicht mehr «sur dossier» aufgenommen werden.
 
@@ -333,7 +336,7 @@ beschliesst:
 
 <sup>1</sup> Das Diplom bestätigt das Bestehen des Studiums in einem Studiengang der PH Luzern und die damit verbundene Lehrbefähigung für Kindergarten und Unterstufe der Primarschule, für die Primarstufe, für die Sekundarstufe I, für die Sekundarstufe II oder in Schulischer Heilpädagogik. Die Diplomurkunde wird von der Präsidentin oder vom Präsidenten des Rates der PH Luzern (PH-Rat) und von der Rektorin oder vom Rektor der PH Luzern unterzeichnet.
 
-<sup>1<sup>bis</sup></sup> Die Erteilung des Diploms im Studiengang Lehrdiplom Sekundarstufe II für Maturitätsschulen setzt einen Masterabschluss oder einen äquivalenten Abschluss einer Hochschule im zu unterrichtenden Fach sowie einen Umfang des absolvierten fachwissenschaftlichen Studiums von mindestens 120 ECTS-Punkten für das Erstfach und von mindestens 90 ECTS-Punkten für das Zweitfach voraus.
+<sup>1<sup>bis</sup></sup> Die Erteilung des Diploms im Studiengang Lehrdiplom Sekundarstufe II für Maturitätsschulen setzt einen Masterabschluss oder einen äquivalenten Abschluss einer Hochschule im zu unterrichtenden Fach sowie einen Umfang des absolvierten fachwissenschaftlichen Studiums von mindestens 120 ECTS-Punkten für das Mono- oder Erstfach und von mindestens 90 ECTS-Punkten für das Zweit- oder Zusatzfach voraus.
 
 <sup>1<sup>ter</sup></sup> Die Erteilung des Diploms im Studiengang Schulische Heilpädagogik setzt eine nachgewiesene studienbegleitende Berufstätigkeit in einem heilpädagogischen Tätigkeitsfeld im Umfang von mindestens 600 Stunden voraus.
 
@@ -510,3 +513,16 @@ G 2013 452
 | 07.01.2015 | 01.02.2015 | Art. 30 Abs. 1<sup>bis</sup> | eingefügt | G 2015 40 |
 | 07.01.2015 | 01.02.2015 | Art. 30 Abs. 1<sup>ter</sup> | eingefügt | G 2015 40 |
 | 07.01.2015 | 01.02.2015 | Art. 36 Abs. 1 | geändert | G 2015 40 |
+| 20.11.2015 | 01.02.2016 | Art. 6 Abs. 1, c. | geändert | G 2015 353 |
+| 20.11.2015 | 01.02.2016 | Art. 7 Abs. 2 | geändert | G 2015 353 |
+| 20.11.2015 | 01.02.2016 | Art. 11 Abs. 3 | eingefügt | G 2015 353 |
+| 20.11.2015 | 01.02.2016 | Art. 14 Abs. 2, c. | geändert | G 2015 353 |
+| 20.11.2015 | 01.02.2016 | Art. 15 Abs. 1 | geändert | G 2015 353 |
+| 20.11.2015 | 01.02.2016 | Art. 15 Abs. 1, a. | geändert | G 2015 353 |
+| 20.11.2015 | 01.02.2016 | Art. 15 Abs. 1, b. | geändert | G 2015 353 |
+| 20.11.2015 | 01.02.2016 | Art. 15 Abs. 1, c. | geändert | G 2015 353 |
+| 20.11.2015 | 01.02.2016 | Art. 15 Abs. 1, d. | geändert | G 2015 353 |
+| 20.11.2015 | 01.02.2016 | Art. 15 Abs. 1, e. | eingefügt | G 2015 353 |
+| 20.11.2015 | 01.02.2016 | Art. 15 Abs. 2 | geändert | G 2015 353 |
+| 20.11.2015 | 01.02.2016 | Art. 15 Abs. 3 | geändert | G 2015 353 |
+| 20.11.2015 | 01.02.2016 | Art. 30 Abs. 1<sup>bis</sup> | geändert | G 2015 353 |
