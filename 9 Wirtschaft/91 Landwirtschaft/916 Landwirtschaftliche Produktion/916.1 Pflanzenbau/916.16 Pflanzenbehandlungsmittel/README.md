@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [916.161](916.161%20Verordnung%20%C3%BCber%20das%20Inverkehrbringen%20von%20Pflanzenschutzmitteln%20%28Pflanzenschutzmittelverordnung%2C%20PSMV%29%20%282010%29.md) | Verordnung vom 12. Mai 2010 über das Inverkehrbringen von Pflanzenschutzmitteln (Pflanzenschutzmittelverordnung, PSMV) | PSMV | 2011-07-01 | 2016-01-01 ([AS 2015 4551](https://fedlex.data.admin.ch/eli/oc/2015/764)) |
+| [916.161](916.161%20Verordnung%20%C3%BCber%20das%20Inverkehrbringen%20von%20Pflanzenschutzmitteln%20%28Pflanzenschutzmittelverordnung%2C%20PSMV%29%20%282010%29.md) | Verordnung vom 12. Mai 2010 über das Inverkehrbringen von Pflanzenschutzmitteln (Pflanzenschutzmittelverordnung, PSMV) | PSMV | 2011-07-01 | 2016-02-01 ([AS 2016 277](https://fedlex.data.admin.ch/eli/oc/2016/39)) |
