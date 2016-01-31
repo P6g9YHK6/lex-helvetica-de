@@ -4,7 +4,7 @@ nr: "75"
 title: "Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 short: "BVOL"
 link: "https://srl.lu.ch/app/de/texts_of_law/75"
-version_date: "2015-08-01"
+version_date: "2016-02-01"
 type: "Verordnung"
 adopted: "2005-06-17"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (BVOL)
 
-vom 17.06.2005 (Stand 01.08.2015)
+vom 17.06.2005 (Stand 01.02.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -78,11 +78,22 @@ beschliesst:
 
 <sup>3</sup> Die Besoldungen für berufliche Tätigkeiten, die weder einer Lohnklasse zugeordnet noch in Anhang 1 zu dieser Verordnung geregelt sind, werden in sinngemässer Anwendung von § 6 festgelegt.
 
+### § 5a Lohnband <a id="art-5a"></a>
+
+<sup>1</sup> Für jede Lohnklasse besteht ein Lohnband, dessen obere Grenze sich aus folgenden zwei Lohnanteilen ergibt:
+
+- a. Der Funktionsanteil berücksichtigt die Grundanforderungen der Funktion. Er entspricht dem Minimalwert der Lohnklasse.
+- b. Der Erfahrungsanteil berücksichtigt die Erfahrung. Er besteht aus 27 degressiv zunehmenden Lohnstufen. Der Wert der Lohnstufe 27 entspricht dem Maximalwert der Lohnklasse.
+
+<sup>2</sup> Die untere Grenze des Lohnbandes verläuft 10 Prozent unterhalb der oberen Grenze.
+
 ### § 6 Einreihung und Einstufung der Lehrpersonen <a id="art-6"></a>
 
 <sup>1</sup> Die Lehrperson wird bei der erstmaligen Einreihung in die Lohnklasse gemäss Funktionsumschreibung eingereiht. Lehrpersonen, die bezüglich der Anforderungen an die Fachkompetenz nicht über das entsprechende Lehrdiplom oder die entsprechende Fachausbildung verfügen, werden im Ausmass der Abweichung eine bis drei Lohnklassen unterhalb der Lohnklasse gemäss Funktionsumschreibung eingereiht.
 
 <sup>2</sup> Innerhalb der Lohnklasse wird die Lehrperson in eine Lohnstufe eingestuft. Dabei werden die berufliche Qualifikation und die Erfahrung der Lehrperson berücksichtigt. Der interne Quervergleich sowie die Lage auf dem Arbeitsmarkt können ergänzend berücksichtigt werden.
+
+<sup>2<sup>bis</sup></sup> Innerhalb der Lohnstufe wird der Lohn aufgrund des internen Quervergleichs festgelegt.
 
 <sup>3</sup> Dozierende der Fachhochschulen, die bezüglich der Fachkompetenz gemäss Funktionsumschreibung nur zwei von drei Kriterien erfüllen, werden eine Lohnklasse unterhalb der Lohnklasse der entsprechenden Funktion eingereiht. Dozierende, die nur ein oder kein Kriterium erfüllen, werden drei Lohnklassen unterhalb der Lohnklasse der entsprechenden Funktion eingereiht.
 
@@ -101,25 +112,25 @@ beschliesst:
 - b. Auszeichnung durch Lehrerfolg und Engagement und
 - c. mindestens fünf Jahre einschlägige Erfahrung auf der betreffenden Schulstufe.
 
-<sup>8</sup> Entscheide nach den Absätzen 1 und 2 sowie 4–7 sind von der zuständigen Behörde zur Gewährleistung einer einheitlichen Einreihungs- und Einstufungspraxis in Zusammenarbeit mit der Dienststelle Personal zu treffen.
+<sup>8</sup> Entscheide nach den Absätzen 1–2<sup>bis</sup> sowie 4–7 sind von der zuständigen Behörde zur Gewährleistung einer einheitlichen Einreihungs- und Einstufungspraxis in Zusammenarbeit mit der Dienststelle Personal zu treffen.
 
-<sup>9</sup> Die Dienststelle Volksschulbildung erlässt für die Volksschule in Zusammenarbeit mit der Dienststelle Personal Richtlinien über die Handhabung der Regelungen in den Absätzen 1 und 2 sowie 4–7. Für die kantonalen Schulen erlässt die Dienststelle Personal diese Richtlinien in Zusammenarbeit mit den zuständigen Dienststellen des Bildungs- und Kulturdepartementes. In den Richtlinien kann namentlich bei Vorhandensein eines altrechtlichen Abschlussdiploms die Voraussetzung gemäss Absatz 7a ausser Acht gelassen werden.
+<sup>9</sup> Die Dienststelle Volksschulbildung erlässt für die Volksschule in Zusammenarbeit mit der Dienststelle Personal Richtlinien über die Handhabung der Regelungen in den Absätzen 1–2<sup>bis</sup> sowie 4–7. Für die kantonalen Schulen erlässt die Dienststelle Personal diese Richtlinien in Zusammenarbeit mit den zuständigen Dienststellen des Bildungs- und Kulturdepartementes. In den Richtlinien kann namentlich bei Vorhandensein eines altrechtlichen Abschlussdiploms die Voraussetzung gemäss Absatz 7a ausser Acht gelassen werden.
 
-### § 7 Lohnstufen und Lohnstufenänderungen <a id="art-7"></a>
+### § 7 Lohnanpassungen <a id="art-7"></a>
 
-<sup>1</sup> Jede Lohnklasse wird in 27 Lohnstufen eingeteilt. Der Lohnanstieg verläuft degressiv.
+<sup>1</sup> Lohnstufenänderungen innerhalb der Lohnklasse erfolgen nach jährlichen Vorgaben des Regierungsrates. Jedes Jahr erfolgt in der Regel ein Anstieg um eine Lohnstufe. Vorbehalten bleibt § 8.
 
-<sup>2</sup> Lohnstufenänderungen innerhalb der Lohnklasse erfolgen nach jährlichen Vorgaben des Regierungsrates. Jedes Jahr erfolgt in der Regel ein Anstieg um eine Lohnstufe. Vorbehalten bleibt § 8.
+<sup>2</sup> Lohnanpassungen innerhalb der Lohnstufe erfolgen jährlich. Vorbehalten bleibt § 8. Dabei sind die obere und die untere Grenze des Lohnbandes einzuhalten. Der Regierungsrat legt die verfügbaren Mittel und die Berechnungsregeln fest.
 
-<sup>3</sup> Erfüllt die Lehrperson die in der Funktionsumschreibung umschriebenen Anforderungen nicht, verfügt die zuständige Behörde den Lohnstufenstillstand.
+<sup>3</sup> Erfüllt die Lehrperson die in der Funktionsumschreibung aufgeführten Aufgaben nicht oder fehlt infolge Absenzen ein Erfahrungszuwachs oder ist dieser deshalb gering, kann die zuständige Behörde den Lohnstufenanstieg und die Lohnanpassung innerhalb der Lohnstufe aussetzen.
 
-<sup>4</sup> Der Lohnstufenanstieg erfolgt auf Beginn des Schul- beziehungsweise Studienjahres.
+<sup>4</sup> Der Lohnstufenanstieg und die Lohnanpassung innerhalb der Lohnstufe erfolgen auf Beginn des Schul- oder Studienjahres.
 
 ### § 8 Aussetzung des Besoldungsanstiegs <a id="art-8"></a>
 
 <sup>1</sup> …
 
-<sup>2</sup> Erfordert es die Finanzlage des Kantons, kann der Regierungsrat den Besoldungsanstieg durch Beschluss jeweils für ein Schuljahr aussetzen.
+<sup>2</sup> Erfordert es die Finanzlage des Kantons oder die Bewirtschaftung der Lohnbänder, kann der Regierungsrat den Lohnstufenanstieg und die Lohnanpassung innerhalb der Lohnstufe jeweils für ein Schul- oder Studienjahr aussetzen.
 
 ### § 9 Funktionszulage <a id="art-9"></a>
 
@@ -191,8 +202,8 @@ G 2005 153
 
 ## Anhänge
 
-- [Anhang 1: Umschreibung der Funktionen](https://srl.lu.ch/api/annex_document_dictionaries/63)
-- [Anhang 2: Funktionszulagen und besondere Entschädigungen](https://srl.lu.ch/api/annex_document_dictionaries/64)
+- [Anhang 1: Umschreibung der Funktionen](https://srl.lu.ch/api/annex_document_dictionaries/144)
+- [Anhang 2: Funktionszulagen und besondere Entschädigungen](https://srl.lu.ch/api/annex_document_dictionaries/145)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -217,3 +228,13 @@ G 2005 153
 | 06.01.2015 | 01.08.2015 | Anhang 1 | Inhalt geändert | G 2015 18 |
 | 31.03.2015 | 01.07.2015 | § 2 | geändert | G 2015 118 |
 | 31.03.2015 | 01.07.2015 | § 9 | geändert | G 2015 118 |
+| 22.09.2015 | 01.02.2016 | § 5a | eingefügt | G 2015 235 |
+| 22.09.2015 | 01.02.2016 | § 6 Abs. 2<sup>bis</sup> | eingefügt | G 2015 235 |
+| 22.09.2015 | 01.02.2016 | § 6 Abs. 8 | geändert | G 2015 235 |
+| 22.09.2015 | 01.02.2016 | § 6 Abs. 9 | geändert | G 2015 235 |
+| 22.09.2015 | 01.02.2016 | § 7 | Titel geändert | G 2015 235 |
+| 22.09.2015 | 01.02.2016 | § 7 Abs. 1 | geändert | G 2015 235 |
+| 22.09.2015 | 01.02.2016 | § 7 Abs. 2 | geändert | G 2015 235 |
+| 22.09.2015 | 01.02.2016 | § 7 Abs. 3 | geändert | G 2015 235 |
+| 22.09.2015 | 01.02.2016 | § 7 Abs. 4 | geändert | G 2015 235 |
+| 22.09.2015 | 01.02.2016 | § 8 Abs. 2 | geändert | G 2015 235 |
