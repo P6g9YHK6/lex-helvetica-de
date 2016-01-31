@@ -2,19 +2,16 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [830.11](830.11%20Spitalverordnung.md) | Spitalverordnung |  | 2005-01-01 | 2013-01-01 |
 | [830.111](830.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20F%C3%BChrung%20des%20Kantonsspitals%20als%20Regiebetrieb%20nach%20den%20Grunds%C3%A4tzen%E2%80%A6.md) | Ausführungsbestimmungen über die Führung des Kantonsspitals als Regiebetrieb nach den Grundsätzen der neuen Verwaltungsführung |  | 2004-01-01 | 2016-01-01 |
 | [830.113](830.113%20Taxordnung%20des%20Kantonsspitals.md) | Taxordnung des Kantonsspitals |  | 2013-01-01 | 2015-01-01 |
 | [830.114](830.114%20Tarif%20des%20Kantonsspitals%20f%C3%BCr%20den%20Rettungsdienst.md) | Tarif des Kantonsspitals für den Rettungsdienst |  | 2005-09-01 | 2015-01-01 ([OW OGS 2014, 058 - ABl 2014, 2209](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3952/pdf_file)) |
 | [830.115](830.115%20Reglement%20%C3%BCber%20den%20Fonds%20f%C3%BCr%20Personen%20in%20wirtschaftlicher%20Notlage.md) | Reglement über den Fonds für Personen in wirtschaftlicher Notlage |  | 2007-06-01 | 2007-06-01 ([OW OGS 2008, 010 - ABl 2008, 60](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1038/pdf_file)) |
-| [830.31](830.31%20Verordnung%20%C3%BCber%20Patientenrechte.md) | Verordnung über Patientenrechte |  | 1992-01-01 | 2013-01-01 |
-| [830.42](830.42%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Betagtenbetreuung.md) | Verordnung über die Förderung der Betagtenbetreuung |  | 2008-07-01 | 2008-07-01 |
 | [830.511](830.511%20Regierungsratsbeschluss%20%C3%BCber%20den%20Erlass%20der%20Spitalliste.md) | Regierungsratsbeschluss über den Erlass der Spitalliste |  | 2005-01-01 | 2014-09-01 ([OW OGS 2014, 032 - ABl 2014, 1446](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3927/pdf_file)) |
 | [830.52](830.52%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20hochspezialisierte%20Medizin.md) | Interkantonale Vereinbarung über die hochspezialisierte Medizin |  | 2009-01-01 | 2009-01-01 ([OW OGS 2008, 054 - ABl 2008, 1145](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1082/pdf_file)) |
 | [830.711](830.711%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Beitr%C3%A4ge%20des%20Kantons%20an%20die%20Organisationen%20der%20Hilfe%20und%20Pflege%E2%80%A6.md) | Ausführungsbestimmungen über die Beiträge des Kantons an die Organisationen der Hilfe und Pflege zu Hause |  | 2013-01-01 | 2016-02-01 ([OW OGS 2015, 064 - ABl 2015, 2064](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4021/pdf_file)) |

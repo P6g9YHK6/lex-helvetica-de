@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -23,8 +23,6 @@
 | [410.411](410.411%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Reglement über die Anerkennung von Ausbildungsabschlüssen |  | 2003-08-26 | 2014-04-11 ([OW OGS 2014, 015 - ABl 2014, 687](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3910/pdf_file)) |
 | [410.412](410.412%20Geb%C3%BChrenverordnung%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Gesundheitsdirektorinnen%E2%80%A6%20%28GDK%29.md) | Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und Gesundheitsdirektoren (GDK) |  | 2008-01-01 | 2010-07-01 ([OW OGS 2010, 048 - ABl 2010, 1594](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/542/pdf_file)) |
 | [410.413](410.413%20Geb%C3%BChrenreglement%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Erziehungsdirektoren.md) | Gebührenreglement der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren |  | 2008-01-01 | 2010-09-30 ([OW OGS 2010, 061 - ABl 2010, 2002](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/555/pdf_file)) |
-| [410.51](410.51%20Schulgesundheitsverordnung.md) | Schulgesundheitsverordnung |  | 2002-09-01 | 2002-09-01 |
-| [410.511](410.511%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Tarife%20und%20Taxen%20gem%C3%A4ss%20Schulgesundheitsverordnung.md) | Ausführungsbestimmungen über die Tarife und Taxen gemäss Schulgesundheitsverordnung |  | 2004-09-01 | 2012-09-01 |
 | [410.512](410.512%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Schulgesundheit.md) | Ausführungsbestimmungen über die Schulgesundheit |  | 2016-02-01 | 2016-02-01 ([OW OGS 2016, 004 - ABl 2016, 155](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4030/pdf_file)) |
 | [410.7](410.7%20Statut%20der%20Bildungsdirektoren-Konferenz%20Zentralschweiz%20%28BKZ-Statut%29.md) | Statut der Bildungsdirektoren-Konferenz Zentralschweiz | BKZ-Statut | 2000-07-01 | 2011-01-01 |
 | [410.8](410.8%20Interkantonale%20Vereinbarung%20f%C3%BCr%20Schulen%20mit%20spezifisch-strukturierten%20Angeboten%20f%C3%BCr%20Hochbegabte.md) | Interkantonale Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte |  | 2004-08-01 | 2004-08-01 ([OW OGS 2003, 039 - ABl 2003, 1237](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/623/pdf_file)) |
