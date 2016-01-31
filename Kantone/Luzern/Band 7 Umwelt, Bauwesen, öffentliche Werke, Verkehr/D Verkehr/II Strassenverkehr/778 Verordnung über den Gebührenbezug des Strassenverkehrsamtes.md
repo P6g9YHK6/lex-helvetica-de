@@ -3,7 +3,7 @@ canton: "LU"
 nr: "778"
 title: "Verordnung über den Gebührenbezug des Strassenverkehrsamtes"
 link: "https://srl.lu.ch/app/de/texts_of_law/778"
-version_date: "2015-01-01"
+version_date: "2016-02-01"
 type: "Verordnung"
 adopted: "2001-10-30"
 in_force_since: "2006-05-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über den Gebührenbezug des Strassenverkehrsamtes
 
-vom 30.10.2001 (Stand 01.01.2015)
+vom 30.10.2001 (Stand 01.02.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -80,12 +80,12 @@ beschliesst:
 
 ### § 8 Grundsatz <a id="art-8"></a>
 
-<sup>1</sup> Die Gebühren für die Prüfung von Personen sowie von Fahrzeugen und Schiffen werden nach dem zeitlichen Aufwand festgesetzt. Der Stundenansatz beträgt pro Experte oder Expertin für
+<sup>1</sup> Die Gebühren für die Prüfung von Personen sowie von Fahrzeugen und Schiffen werden nach zeitlichem Aufwand festgesetzt. Der Stundenansatz beträgt pro Experte oder Expertin für
 
-- a. Fahrzeugprüfungen · Fr. 160.–
-- b. Schiffsprüfungen · Fr. 140.–
-- c. technische Expertisen · Fr. 160.–
-- d. praktische Führerprüfungen, Kontrollfahrten · Fr. 120.–
+- a. Fahrzeugprüfungen · Fr. 170.–
+- b. Schiffsprüfungen · Fr. 150.–
+- c. technische Expertisen · Fr. 170.–
+- d. praktische Führerprüfungen, Kontrollfahrten · Fr. 130.–
 
 <sup>2</sup> Im Minimum wird eine Viertelstunde in Rechnung gestellt.
 
@@ -183,8 +183,8 @@ beschliesst:
 
 <sup>1</sup> Die Gebühren für die leihweise Abgabe der Kontrollschilder sowie für Kontrollmarken betragen:
 
-- a. Kontrollschilderpaar Motorfahrzeuge · Fr. 20.–
-- b. Einzelkontrollschild, vorderes oder hinteres Schild, Schiffskontrollschild · Fr. 10.–
+- a. Kontrollschilderpaar Motorfahrzeuge · Fr. 40.–
+- b. Einzelkontrollschild, vorderes oder hinteres Schild, Schiffskontrollschild · Fr. 20.–
 - c. Kontrollschild, Kontrollmarke für Motorfahrrad · Fr. 5.–
 - d. …
 
@@ -309,6 +309,10 @@ beschliesst:
 
 <sup>5</sup> Die Gebühr für die Gewährung von Zahlungsaufschüben und Ratenzahlungen beträgt 10 bis 50 Franken.
 
+<sup>6</sup> Die Gebühr für den Rückzug eines Betreibungsbegehrens beträgt 30 Franken.
+
+<sup>7</sup> Für weitere Massnahmen und Dienstleistungen kann je nach Aufwand eine Gebühr von 20 bis 300 Franken erhoben werden.
+
 ## 6 Schlussbestimmungen
 
 ### § 28 Übergangsbestimmung <a id="art-28"></a>
@@ -391,3 +395,12 @@ G 2001 369
 | 18.11.2014 | 01.01.2015 | § 19 Abs. 2, e. | geändert | G 2014 389 |
 | 18.11.2014 | 01.01.2015 | § 19 Abs. 2, f. | geändert | G 2014 389 |
 | 18.11.2014 | 01.01.2015 | § 19 Abs. 3 | geändert | G 2014 389 |
+| 09.12.2015 | 01.02.2016 | § 8 Abs. 1 | geändert | G 2015 365 |
+| 09.12.2015 | 01.02.2016 | § 8 Abs. 1, a. | geändert | G 2015 365 |
+| 09.12.2015 | 01.02.2016 | § 8 Abs. 1, b. | geändert | G 2015 365 |
+| 09.12.2015 | 01.02.2016 | § 8 Abs. 1, c. | geändert | G 2015 365 |
+| 09.12.2015 | 01.02.2016 | § 8 Abs. 1, d. | geändert | G 2015 365 |
+| 09.12.2015 | 01.02.2016 | § 19 Abs. 1, a. | geändert | G 2015 365 |
+| 09.12.2015 | 01.02.2016 | § 19 Abs. 1, b. | geändert | G 2015 365 |
+| 09.12.2015 | 01.02.2016 | § 27 Abs. 6 | eingefügt | G 2015 365 |
+| 09.12.2015 | 01.02.2016 | § 27 Abs. 7 | eingefügt | G 2015 365 |
