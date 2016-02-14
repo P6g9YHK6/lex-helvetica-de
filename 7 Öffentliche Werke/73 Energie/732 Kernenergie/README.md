@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -20,6 +20,7 @@
 | [732.143.3](732.143.3%20Verordnung%20%C3%BCber%20die%20Personensicherheitspr%C3%BCfungen%20im%20Bereich%20Kernanlagen%20%28PSPVK%29.md) | Verordnung vom 9. Juni 2006 über die Personensicherheitsprüfungen im Bereich Kernanlagen (PSPVK) | PSPVK | 2006-07-01 | 2011-04-01 ([AS 2011 1031](https://fedlex.data.admin.ch/eli/oc/2011/155)) |
 | [732.16](732.16%20Verordnung%20%C3%BCber%20die%20Eidgen%C3%B6ssische%20Kommission%20f%C3%BCr%20nukleare%20Sicherheit%20%28VKNS%29.md) | Verordnung vom 12. November 2008 über die Eidgenössische Kommission für nukleare Sicherheit (VKNS) | VKNS | 2009-01-01 | 2014-01-01 ([AS 2013 4511](https://fedlex.data.admin.ch/eli/oc/2013/795)) |
 | [732.17](732.17%20Verordnung%20%C3%BCber%20den%20Stilllegungsfonds%20und%20den%20Entsorgungsfonds%20f%C3%BCr%20Kernanlagen%20%28Stilllegungs%E2%80%A6.md) | Verordnung vom 7. Dezember 2007 über den Stilllegungsfonds und den Entsorgungsfonds für Kernanlagen (Stilllegungs- und Entsorgungsfondsverordnung, SEFV) | SEFV | 2008-02-01 | 2016-01-01 ([AS 2015 4043](https://fedlex.data.admin.ch/eli/oc/2015/675)) |
+| [732.179](732.179%20Reglement%20des%20UVEK%20%C3%BCber%20die%20Organisation%2C%20die%20Grunds%C3%A4tze%20und%20Ziele%20der%20Verm%C3%B6gensanlage%20sowie%E2%80%A6.md) | Reglement des UVEK vom 27. Januar 2016 über die Organisation, die Grundsätze und Ziele der Vermögensanlage sowie über den Anlagerahmen des Stilllegungsfonds und des Entsorgungsfonds für Kernanlagen |  | 2016-02-15 | 2016-02-15 ([AS 2016 479](https://fedlex.data.admin.ch/eli/oc/2016/81)) |
 | [732.2](732.2%20Bundesgesetz%20%C3%BCber%20das%20Eidgen%C3%B6ssische%20Nuklearsicherheitsinspektorat%20%28ENSIG%29.md) | Bundesgesetz vom 22. Juni 2007 über das Eidgenössische Nuklearsicherheitsinspektorat (ENSIG) | ENSIG | 2008-01-01 | 2012-01-01 ([AS 2011 5859](https://fedlex.data.admin.ch/eli/oc/2011/807)) |
 | [732.21](732.21%20Verordnung%20%C3%BCber%20das%20Eidgen%C3%B6ssische%20Nuklearsicherheitsinspektorat%20%28ENSIV%29.md) | Verordnung vom 12. November 2008 über das Eidgenössische Nuklearsicherheitsinspektorat (ENSIV) | ENSIV | 2009-01-01 | 2011-11-01 ([AS 2011 4571](https://fedlex.data.admin.ch/eli/oc/2011/647)) |
 | [732.221](732.221%20Personalreglement%20des%20Eidgen%C3%B6ssischen%20Nuklearsicherheitsinspektorats%20%28ENSI-Personalreglement%29.md) | Personalreglement vom 17. Oktober 2008 des Eidgenössischen Nuklearsicherheitsinspektorats (ENSI-Personalreglement) |  | 2009-01-01 | 2016-01-01 ([AS 2015 5079](https://fedlex.data.admin.ch/eli/oc/2015/832)) |
