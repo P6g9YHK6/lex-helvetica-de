@@ -3,7 +3,7 @@ canton: "LU"
 nr: "787"
 title: "Verordnung über die Schifffahrt"
 link: "https://srl.lu.ch/app/de/texts_of_law/787"
-version_date: "2014-01-01"
+version_date: "2016-02-15"
 type: "Verordnung"
 adopted: "2011-02-18"
 in_force_since: "2004-04-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Schifffahrt
 
-vom 18.02.2011 (Stand 01.01.2014)
+vom 18.02.2011 (Stand 15.02.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -234,6 +234,8 @@ beschliesst:
 
 <sup>2</sup> In der erweiterten Uferzone gelten die bundesrechtlichen Vorschriften über die äussere Uferzone.
 
+<sup>3</sup> Das Strassenverkehrsamt kann in der erweiterten Uferzone des Luzerner Seebeckens, nicht aber in der inneren und der äusseren Uferzone, im Rahmen von Schiffsprüfungen Probefahrten und Geräuschmessungen auch mit erhöhter Geschwindigkeit durchführen.
+
 #### § 24 Längsfahrten <a id="art-24"></a>
 
 <sup>1</sup> In der inneren Uferzone sind Längsfahrten mit Motorschiffen nur in der erweiterten Uferzone der Luzerner Seebucht gestattet.
@@ -242,7 +244,7 @@ beschliesst:
 
 <sup>1</sup> Die Verwendung von Segelbrettern ist in der erweiterten Uferzone der Luzerner Seebucht untersagt.
 
-<sup>2</sup> Die Verwendung von Drachensegelbrettern ist auf dem luzernischen Gebiet mit Ausnahme der erweiterten Uferzonen der Luzerner Seebucht und der Horwer Seebucht freigegeben.
+<sup>2</sup> Die Verwendung von Drachensegelbrettern ist auf luzernischem Gebiet in der erweiterten Uferzone der Luzerner Seebucht und der Horwer Seebucht untersagt.
 
 #### § 26 Interkantonale Vereinbarung <a id="art-26"></a>
 
@@ -307,6 +309,14 @@ beschliesst:
 <sup>2</sup> Personen, die bereits im vorangegangenen Kalenderjahr über eine solche Bewilligung verfügten und bis zum 31. März eine neue Bewilligung beantragen, haben bei der Erteilung der Bewilligungen Vorrang.
 
 <sup>3</sup> Die Bewilligung verfällt mit der Ausserverkehrsetzung des Schiffes. Sie kann entzogen werden bei Fahrten ausserhalb der erlaubten Zone oder bei Verletzung von Verkehrsregeln mit Gefährdung des Schiffsverkehrs.
+
+#### § 32a Drachensegelbretter <a id="art-32a"></a>
+
+<sup>1</sup> Die Verwendung von Drachensegelbrettern ist nordwestlich der Begrenzungslinie zwischen den Fixpunkten Kirche Nottwil (Koordinaten 653 100/220 400) und Steganlage beim nördlichen Ortseingang Eich (Koordinaten 654 780/222 700) untersagt.
+
+<sup>2</sup> Auf dem übrigen Seegebiet ist ein Abstand von mindestens 300 m zum Ufer einzuhalten. Diese Uferzone darf nur auf dem kürzesten Weg zum Starten und Landen an geeigneten Orten befahren werden. Vorbehalten bleiben die Einschränkungen gemäss der Verordnung zum Schutz des Sempachersees und seiner Ufer vom 14. Februar 2003[^art_32a-1].
+
+[^art_32a-1]: SRL Nr. [711c](https://srl.lu.ch/data/711c/de)
 
 #### § 33 Warteliste <a id="art-33"></a>
 
@@ -376,7 +386,13 @@ beschliesst:
 
 <sup>2</sup> Ausserhalb der Uferzone beträgt die zulässige Höchstgeschwindigkeit 20 km/h.
 
-<sup>3</sup> Das Fahren mit Wasserski und ähnlichen Geräten ist untersagt.
+<sup>3</sup> Das Fahren mit Wasserski und ähnlichen Geräten sowie mit Drachensegelbrettern ist untersagt.
+
+### 2.4 Zugersee
+
+#### § 40a <a id="art-40a"></a>
+
+<sup>1</sup> Bei der Verwendung von Drachensegelbrettern auf luzernischem Gebiet ist zum Seeufer ein Abstand von mindestens 150 m einzuhalten. Diese Uferzone darf nur zum Starten und Landen befahren werden.
 
 ## 3 Schlussbestimmungen
 
@@ -418,3 +434,9 @@ G 2011 87
 |---|---|---|---|---|
 | 18.02.2011 | 01.03.2011 | Erlass | Erstfassung | G 2011 87 |
 | 25.11.2011 | 12.02.2012 | § 43 Abs. 2 | geändert | G 2012 66 |
+| 19.01.2016 | 15.02.2016 | § 23 Abs. 3 | eingefügt | G 2016 1 |
+| 19.01.2016 | 15.02.2016 | § 25 Abs. 2 | geändert | G 2016 1 |
+| 19.01.2016 | 15.02.2016 | § 32a | eingefügt | G 2016 1 |
+| 19.01.2016 | 15.02.2016 | § 40 Abs. 3 | geändert | G 2016 1 |
+| 19.01.2016 | 15.02.2016 | Titel 2.4 | eingefügt | G 2016 1 |
+| 19.01.2016 | 15.02.2016 | § 40a | eingefügt | G 2016 1 |
