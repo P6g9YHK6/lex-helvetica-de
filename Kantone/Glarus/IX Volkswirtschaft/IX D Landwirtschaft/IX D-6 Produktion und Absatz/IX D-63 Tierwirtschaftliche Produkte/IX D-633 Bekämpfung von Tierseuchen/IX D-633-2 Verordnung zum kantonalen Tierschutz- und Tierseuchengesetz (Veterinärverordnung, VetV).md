@@ -4,7 +4,7 @@ nr: "IX D/633/2"
 title: "Verordnung zum kantonalen Tierschutz- und Tierseuchengesetz"
 short: "Veterinärverordnung, VetV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-D.633.2"
-version_date: "2016-01-01"
+version_date: "2016-03-01"
 type: "Verordnung"
 adopted: "2013-09-17"
 in_force_since: "1997-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Veterinärverordnung, VetV)
 
-Vom 17.09.2013 (Stand 01.01.2016)
+Vom 17.09.2013 (Stand 01.03.2016)
 
 Der Regierungsrat,
 
@@ -52,13 +52,17 @@ verordnet:
 
 <sup>3</sup> Der kantonstierärztliche Dienst erfüllt die Funktionen der Fachstelle für Tierschutz und des Veterinärdienstes. Er wird vom Kantonstierarzt oder der Kantonstierärztin geführt.
 
-<sup>4</sup> Der Regierungsrat bezeichnet die Stellvertretung des Kantonstierarztes oder der Kantonstierärztin.
+<sup>4</sup> …
 
 ### Art. 5 Zuständigkeitsordnung <a id="art-5"></a>
 
 <sup>1</sup> Soweit eine Zuständigkeit nicht im Gesetz oder in dieser Verordnung einem andern Vollzugsorgan zugewiesen ist, obliegt der Vollzug dem Kantonstierarzt oder der Kantonstierärztin. Er oder sie überwacht die Einhaltung der eidgenössischen und kantonalen Vorschriften und führt die hierzu erforderlichen Kontrollen durch.
 
 <sup>2</sup> Er oder sie kann Tierärztinnen oder Tierärzte respektive Hilfspersonal mit Leistungen beauftragen.
+
+### Art. 5a Kantonstierarzt oder Kantonstierärztin <a id="art-5a"></a>
+
+<sup>1</sup> Der Kantonstierarzt oder die Kantonstierärztin des Kantons Graubünden amtet als Kantonstierarzt oder Kantonstierärztin des Kantons Glarus. Anwendbares Recht ist das Glarner Recht.
 
 ## 2. Tierschutz
 
@@ -80,9 +84,9 @@ verordnet:
 
 ### Art. 9 Bieneninspektoren und Desinfektoren; Wasenmeister <a id="art-9"></a>
 
-<sup>1</sup> Das Departement ernennt die erforderlichen Bieneninspektoren und Desinfektoren.
+<sup>1</sup> Der Kantonstierarzt oder die Kantonstierärztin ernennt die erforderlichen Bieneninspektoren und Desinfektoren.
 
-<sup>2</sup> Die Gemeinden melden dem Departement die von ihnen bezeichneten Wasenmeister und deren Stellvertretungen.
+<sup>2</sup> Die Gemeinden melden dem Kantonstierarzt oder der Kantonstierärztin die von ihnen bezeichneten Wasenmeister und deren Stellvertretungen.
 
 ### Art. 10 Hausierhandel <a id="art-10"></a>
 
@@ -96,7 +100,9 @@ verordnet:
 
 <sup>3</sup> Wer Tiere schlachtet oder Fleisch verarbeitet und die anfallenden tierischen Nebenprodukte durch Dritte entsorgen lässt, muss dem kantonstierärztlichen Dienst durch Vorlegen schriftlicher Vereinbarungen nachweisen, dass die vorschriftsgemässe Entsorgung für mindestens zwei Jahre gesichert ist.
 
-<sup>4</sup> Die Gemeinden melden dem Departement die Standorte der von ihnen ausgeschiedenen Wasenplätze. Diese müssen die Anforderungen von Anhang 7 der Verordnung über die Entsorgung von tierischen Nebenprodukten erfüllen.
+<sup>4</sup> Die Gemeinden melden dem Kantonstierarzt oder der Kantonstierärztin die Standorte der von ihnen ausgeschiedenen Wasenplätze. Diese müssen die Anforderungen von Anhang 7 der Verordnung über die Entsorgung von tierischen Nebenprodukten erfüllen[^art_11-1].
+
+[^art_11-1]: Verordnung über die Entsorgung von tierischen Nebenprodukten, SR 916.441.22.
 
 ### Art. 12 Aufteilung der Entsorgungskosten <a id="art-12"></a>
 
@@ -136,7 +142,7 @@ verordnet:
 
 <sup>1</sup> Die Abgabe von Tierkörpern, die Lagerung von tierischen Abfällen sowie die Herstellung von Tierfutter richten sich nach der Verordnung über die Entsorgung von tierischen Nebenprodukten.
 
-<sup>2</sup> Das Departement erlässt Weisungen über die Voraussetzungen für die Abgabe, Verarbeitung und Lagerung von Tierkörpern sowie tierischen Abfällen.
+<sup>2</sup> Der Kantonstierarzt oder die Kantonstierärztin erlässt Weisungen über die Voraussetzungen für die Abgabe, Verarbeitung und Lagerung von Tierkörpern sowie tierischen Abfällen.
 
 ### Art. 16 Verhaltenspflichten <a id="art-16"></a>
 
@@ -180,7 +186,9 @@ verordnet:
 
 ### Art. 20 Mehrhundehaltung <a id="art-20"></a>
 
-<sup>1</sup> Mehrhundehaltung im Sinne von Artikel 27 Absatz 1 des Gesetzes liegt vor, wenn mehr als ein Hund in derselben Wohneinheit länger als zwei Monate gehalten wird. Das gilt auch für Hunde, die auf verschiedene Personen registriert sind.
+<sup>1</sup> Mehrhundehaltung im Sinne von Artikel 27 Absatz 1 des Gesetzes liegt vor, wenn mehr als ein Hund in derselben Wohneinheit länger als drei Monate gehalten wird. Das gilt auch für Hunde, die auf verschiedene Personen registriert sind.
+
+<sup>2</sup> Für Arbeitshunde auf Alpen wird die Meldepflicht in den Sömmerungsvorschriften geregelt.
 
 ### Art. 21 Bewilligungsvoraussetzungen <a id="art-21"></a>
 
@@ -318,24 +326,11 @@ verordnet:
 
 ### Art. 35 Entschädigung Dritter für Leistungen im Auftrag des Kantons <a id="art-35"></a>
 
-<sup>1</sup> Für tierärztliche Leistungen im Auftrag des Kantonstierarztes oder der Kantonstierärztin, die nicht mit einer Pauschale gemäss den Absätzen 2 und 3 entschädigt werden, gilt ein Stundenansatz von 95 Franken.
+<sup>1</sup> Leistungen von beauftragten Tierärzten oder Tierärztinnen respektive deren Hilfspersonal werden gemäss dem Gebührentarif für Aufgaben im Bereich der Tiergesundheit des Kantons Graubünden[^art_35-1] entschädigt.
 
-<sup>2</sup> Für die nachfolgenden tierärztlichen Auftragsleistungen werden Pauschalen entrichtet:
+<sup>2–5</sup> …
 
-- a. Sektion eines Grosstieres · 81 Franken;
-- b. Sektion eines Kleintieres · 53 Franken;
-- c. Grundtaxe Bestandesbesuch / -kontrolle · 33 Franken;
-- d. Abortuntersuch gemäss eidgenössischer TSV · 78 Franken;
-- e. Abortmeldung an kantonstierärztlichen Dienst · 17 Franken;
-- f. Blut- / Milchprobenerhebung Rindvieh und Pferde / Probe · 9 Franken;
-- g. Tuberkulinisierung / Stück (inkl. Tuberkulin / exkl. Grundtaxe / inkl. Kontrolle) · 8 Franken;
-- h. Blutprobenerhebung bei Ziege und Schaf / Probe · 8 Franken.
-
-<sup>3</sup> Impfstoffe sowie Medikamente, die dem beauftragten Tierarzt oder der beauftragten Tierärztin nicht vom Kanton zur Verfügung gestellt werden, werden zum Selbstkostenpreis zuzüglich 10 Prozent entschädigt.
-
-<sup>4</sup> Für nichttierärztliche Leistungen im Auftrag des kantonstierärztlichen Dienstes gilt ein Stundenansatz von 50 Franken.
-
-<sup>5</sup> Für Leistungen gemäss den Absätzen 1 und 4 können zusätzlich Spesen von 80 Rappen pro gefahrenen Kilometer in Rechnung gestellt werden.
+[^art_35-1]: Gebührentarif, BR 914.350.
 
 ## 6. Rechtsschutz
 
@@ -419,3 +414,16 @@ SBE 2013 35
 | 15.12.2015 | 01.01.2016 | Art. 27 Abs. 2 | geändert | SBE 2015 56 |
 | 15.12.2015 | 01.01.2016 | Art. 29 Abs. 1 | geändert | SBE 2015 56 |
 | 15.12.2015 | 01.01.2016 | Art. 30 Abs. 1 | geändert | SBE 2015 56 |
+| 26.01.2016 | 01.03.2016 | Art. 4 Abs. 4 | aufgehoben | SBE 2016 04 |
+| 26.01.2016 | 01.03.2016 | Art. 5a | eingefügt | SBE 2016 04 |
+| 26.01.2016 | 01.03.2016 | Art. 9 Abs. 1 | geändert | SBE 2016 04 |
+| 26.01.2016 | 01.03.2016 | Art. 9 Abs. 2 | geändert | SBE 2016 04 |
+| 26.01.2016 | 01.03.2016 | Art. 11 Abs. 4 | geändert | SBE 2016 04 |
+| 26.01.2016 | 01.03.2016 | Art. 15 Abs. 2 | geändert | SBE 2016 04 |
+| 26.01.2016 | 01.03.2016 | Art. 20 Abs. 1 | geändert | SBE 2016 04 |
+| 26.01.2016 | 01.03.2016 | Art. 20 Abs. 2 | eingefügt | SBE 2016 04 |
+| 26.01.2016 | 01.03.2016 | Art. 35 Abs. 1 | geändert | SBE 2016 04 |
+| 26.01.2016 | 01.03.2016 | Art. 35 Abs. 2 | aufgehoben | SBE 2016 04 |
+| 26.01.2016 | 01.03.2016 | Art. 35 Abs. 3 | aufgehoben | SBE 2016 04 |
+| 26.01.2016 | 01.03.2016 | Art. 35 Abs. 4 | aufgehoben | SBE 2016 04 |
+| 26.01.2016 | 01.03.2016 | Art. 35 Abs. 5 | aufgehoben | SBE 2016 04 |
