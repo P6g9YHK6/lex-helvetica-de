@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -21,3 +21,4 @@
 | [721.3.22](721.3.22%20Verordnung%20%C3%BCber%20das%20Waldreservat%20Les%20Preises%E2%80%93Le%20Barlattey%E2%80%93%20Goille-au-Cerf%2C%20Gemeinde%E2%80%A6.md) | Verordnung über das Waldreservat Les Preises–Le Barlattey– Goille-au-Cerf, Gemeinde Châtel-Saint-Denis |  | 2010-12-21 | 2010-12-21 ([FR 2010_157](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1163/pdf_file)) |
 | [721.3.23](721.3.23%20Verordnung%20%C3%BCber%20das%20Waldreservat%20Les%20Marais-de-Courtes-Poses%2C%20Gemeinde%20Vuissens.md) | Verordnung über das Waldreservat Les Marais-de-Courtes-Poses, Gemeinde Vuissens |  | 2013-02-19 | 2013-02-19 ([FR 2013_009](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3633/pdf_file)) |
 | [721.3.24](721.3.24%20Verordnung%20%C3%BCber%20das%20Waldreservat%20%C2%ABPetite-Sarine%C2%BB%20in%20den%20Gemeinden%20Arconciel%2C%20Rossens%20und%20Treyvaux.md) | Verordnung über das Waldreservat «Petite-Sarine» in den Gemeinden Arconciel, Rossens und Treyvaux |  | 2015-09-01 | 2015-09-01 ([FR 2015_079](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4291/pdf_file)) |
+| [721.3.25](721.3.25%20Verordnung%20%C3%BCber%20das%20Waldreservat%20%C2%ABHongrin%C2%BB%20in%20der%20Gemeinde%20Haut-Intyamon.md) | Verordnung über das Waldreservat «Hongrin» in der Gemeinde Haut-Intyamon |  | 2016-03-01 | 2016-03-01 ([FR 2016_030](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4513/pdf_file)) |
