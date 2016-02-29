@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [761.32](761.32%20Geb%C3%BChrentarif%20zum%20EG%20SVG.md) | Gebührentarif zum EG SVG |  | 1996-01-01 | 2003-04-01 |
+| [761.32](761.32%20Geb%C3%BChrentarif%20zum%20EG%20SVG.md) | Gebührentarif zum EG SVG |  | 1996-01-01 | 2016-03-01 |
