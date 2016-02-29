@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [761.11](761.11%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Strassenverkehr%20%28EG%20SVG%29.md) | Einführungsgesetz zum Bundesgesetz vom 19. Dezember 1958 über den Strassenverkehr | EG SVG | 1998-01-01 | 2016-01-01 |
 | [761.111](761.111%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Strassenverkehr%20%28EG%20SVG%29.md) | Verordnung zum Einführungsgesetz vom 24. April 1983 zum Bundesgesetz vom 19. Dezember 1958 über den Strassenverkehr (EG SVG) |  | 1998-01-01 | 2016-01-01 |
+| [761.113](761.113%20Verordnung%20%C3%BCber%20die%20Versteigerung%20von%20Kontrollschildern.md) | Verordnung über die Versteigerung von Kontrollschildern |  | 2016-03-01 | 2016-03-01 |
