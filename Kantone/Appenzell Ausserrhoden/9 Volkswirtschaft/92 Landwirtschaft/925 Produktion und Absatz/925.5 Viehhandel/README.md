@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [925.51](925.51%20Interkantonale%20%C3%9Cbereinkunft%20%C3%BCber%20den%20Viehhandel%20%28Viehhandelskonkordat%29.md) | Interkantonale Übereinkunft über den Viehhandel | Viehhandelskonkordat | 1967-05-29 | 1967-05-29 |
+| [925.51](925.51%20Interkantonale%20Vereinbarung%20zur%20Aufhebung%E2%80%A6%20%28Vielhandelskonkordat%2C%20Viehhandelskonkordat%29.md) | Interkantonale Vereinbarung zur Aufhebung der Interkantonalen Übereinkunft über den Viehhandel (Vielhandelskonkordat) vom 13. September 1943 | Viehhandelskonkordat | 1967-05-29 | 2016-03-01 |
