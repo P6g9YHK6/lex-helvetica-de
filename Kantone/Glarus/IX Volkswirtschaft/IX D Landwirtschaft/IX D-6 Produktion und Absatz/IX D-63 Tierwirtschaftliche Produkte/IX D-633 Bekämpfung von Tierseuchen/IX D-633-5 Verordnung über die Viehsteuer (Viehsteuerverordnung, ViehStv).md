@@ -2,9 +2,9 @@
 canton: "GL"
 nr: "IX D/633/5"
 title: "Verordnung über die Viehsteuer"
-short: "Viehsteuerverordnung"
+short: "Viehsteuerverordnung, ViehStv"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-D.633.5"
-version_date: "2014-05-01"
+version_date: "2016-03-01"
 type: "Verordnung"
 adopted: "2014-04-22"
 in_force_since: "2010-04-01"
@@ -13,9 +13,9 @@ source_format: "lexwork"
 
 # Verordnung über die Viehsteuer
 
-(Viehsteuerverordnung)
+(Viehsteuerverordnung, ViehStv)
 
-Vom 22.04.2014 (Stand 01.05.2014)
+Vom 22.04.2014 (Stand 01.03.2016)
 
 Der Regierungsrat,
 
@@ -42,7 +42,7 @@ verordnet:
 
 ## Art. 2 Einzug <a id="art-2"></a>
 
-<sup>1</sup> Die Viehsteuern werden gleichzeitig mit den Entsorgungsbeiträgen (Art. 13 Abs. 3 Veterinärverordnung[^art_2-1]) vom kantonstierärztlichen Dienst in Rechnung gestellt. Für die Berechnung gelten als Stichtage die Viehzählung im Mai und für ausserkantonale Alptiere der Tag der Alpfahrt.
+<sup>1</sup> Die Viehsteuern werden dem Tierhalter oder der Tierhalterin gleichzeitig mit den Entsorgungsbeiträgen gemäss Artikel 13 Absatz 3 der Veterinärverordnung[^art_2-1] vom kantonstierärztlichen Dienst in Rechnung gestellt. Für die Berechnung gelten als Stichtage die Viehzählung gemäss landwirtschaftlicher Betriebsdatenerhebung und für ausserkantonale Alptiere der Tag der Alpfahrt.
 
 [^art_2-1]: GS [IX D/633/2](https://gesetze.gl.ch/data/IX-D.633.2/de)
 
@@ -63,3 +63,5 @@ SBE 2014 10
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 22.04.2014 | 01.05.2014 | Erlass | Erstfassung | SBE 2014 10 |
+| 26.01.2016 | 01.03.2016 | Erlasstitel | geändert | SBE 2016 04 |
+| 26.01.2016 | 01.03.2016 | Art. 2 Abs. 1 | geändert | SBE 2016 04 |
