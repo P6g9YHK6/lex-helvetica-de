@@ -2,9 +2,9 @@
 canton: "LU"
 nr: "701"
 title: "Umweltschutzverordnung"
-short: "USV, USGVV"
+short: "USV"
 link: "https://srl.lu.ch/app/de/texts_of_law/701"
-version_date: "2014-10-01"
+version_date: "2016-03-01"
 type: "Verordnung"
 adopted: "1998-12-15"
 in_force_since: "2006-01-01"
@@ -13,9 +13,9 @@ source_format: "lexwork"
 
 # Umweltschutzverordnung
 
-(USV, USGVV)
+(USV)
 
-vom 15.12.1998 (Stand 01.10.2014)
+vom 15.12.1998 (Stand 01.03.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -238,7 +238,7 @@ beschliesst:
 - a. die Sonderabfälle, bei denen weder der Abgeber noch der Empfänger ermittelt werden kann,
 - b. die Sonderabfälle, deren Abgeber oder Empfänger seine Entsorgungspflicht wegen Zahlungsunfähigkeit nicht erfüllen kann und seinen Wohn- oder Geschäftssitz im Kanton hat.
 
-<sup>3</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz bezeichnet Annahmestellen für Kleinmengen von Haushaltchemikalien und sammelt und entsorgt die übergebenen Abfälle.
+<sup>3</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz bezeichnet Annahmestellen für Kleinmengen von Haushaltchemikalien und sammelt und entsorgt die übergebenen Abfälle für die Gemeinden. Diese tragen die Kosten der Entsorgung anteilmässig nach Massgabe ihrer Einwohnerzahl. Die Finanzierung erfolgt über die Gebühren gemäss § 30 EGUSG.
 
 ### 5.3 Spezielle Abfallanlagen
 
@@ -328,13 +328,13 @@ Sanierungskosten.
 
 ### § 35 Zuständigkeit der Dienststelle Lebensmittelkontrolle und Verbraucherschutz <a id="art-35"></a>
 
-<sup>1</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz vollzieht die Bestimmungen nach der eidgenössischen Verordnung über umweltgefährdende Stoffe (Stoffverordnung) vom 9. Juni 1986[^art_35-1]. Sie führt den Kataster der in Betrieb stehenden schadstoffhaltigen Kondensatoren und Transformatoren (PCB-Kataster).
+<sup>1</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz vollzieht die Bestimmungen nach der Verordnung zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung) vom 18. Mai 2005[^art_35-1].
 
-<sup>2</sup> Sie erteilt die Fachbewilligung Landwirtschaft für das Verwenden von Pflanzenbehandlungsmitteln.
+<sup>2</sup> …
 
 <sup>3</sup> Sie erteilt die Bewilligung zur Anwendung von Mitteln zum Schutz von Pflanzen vor Nagetieren (Rodentizide).
 
-[^art_35-1]: SR 814.013. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^art_35-1]: SR [814.81](https://db.clex.ch/link/Bund/814.81/de). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
 ### § 36 Besondere Zuständigkeiten <a id="art-36"></a>
 
@@ -342,7 +342,7 @@ Sanierungskosten.
 
 <sup>2</sup> Die Strassenverwaltungsbehörde nimmt die Aufgaben im Zusammenhang mit der Verwendung von Auftaumitteln im öffentlichen Winterdienst wahr und erstellt für öffentliche Strassen, Wege und Plätze Routenverzeichnisse, in denen festgehalten wird, wo Auftaumittel verwendet werden dürfen und wie sie auszubringen sind.
 
-<sup>3</sup> Die Dienststelle Umwelt und Energie überwacht und vollzieht die Bestimmungen betreffend Lagerung und Verwendung von Dünger und gleichgestellten Erzeugnissen gemäss Anhang 4.5 der Stoffverordnung, soweit keine anderen Zuständigkeiten festgelegt sind.
+<sup>3</sup> Die Dienststelle Umwelt und Energie überwacht und vollzieht die Bestimmungen betreffend Lagerung und Verwendung von Dünger und gleichgestellten Erzeugnissen gemäss Anhang 2.6 der Chemikalien-Risikoreduktions-Verordnung, soweit keine anderen Zuständigkeiten festgelegt sind.
 
 ## 8 Schutz vor Schädigungen durch ausserordentliche Ereignisse
 
@@ -478,7 +478,7 @@ G 1998 553
 
 ## Anhänge
 
-- [Anhang 1: Zur Prüfung der Umweltverträglichkeit (UVP) massgebliche Verfahren](https://srl.lu.ch/api/annex_document_dictionaries/18)
+- [Anhang 1: Zur Prüfung der Umweltverträglichkeit (UVP) massgebliche Verfahren](https://srl.lu.ch/api/annex_document_dictionaries/460)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -509,3 +509,7 @@ G 1998 553
 | 29.10.2013 | 01.01.2014 | Anhang 1 | Inhalt geändert | G 2013 523 |
 | 16.09.2014 | 01.10.2014 | § 29 Abs. 2 | eingefügt | G 2014 352 |
 | 16.09.2014 | 01.10.2014 | § 31a | eingefügt | G 2014 352 |
+| 29.01.2016 | 01.03.2016 | § 25 Abs. 3 | geändert | G 2016 3 |
+| 29.01.2016 | 01.03.2016 | § 35 Abs. 1 | geändert | G 2016 3 |
+| 29.01.2016 | 01.03.2016 | § 35 Abs. 2 | aufgehoben | G 2016 3 |
+| 29.01.2016 | 01.03.2016 | § 36 Abs. 3 | geändert | G 2016 3 |
