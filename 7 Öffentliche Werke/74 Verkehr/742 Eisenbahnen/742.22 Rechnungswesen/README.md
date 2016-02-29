@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [742.221](742.221%20Verordnung%20des%20UVEK%20%C3%BCber%20das%20Rechnungswesen%20der%20konzessionierten%20Unternehmen%20%28RKV%29.md) | Verordnung des UVEK vom 18. Januar 2011 über das Rechnungswesen der konzessionierten Unternehmen (RKV) | RKV | 2011-01-01 | 2011-01-01 ([AS 2011 351](https://fedlex.data.admin.ch/eli/oc/2011/58)) |
+| [742.221](742.221%20Verordnung%20des%20UVEK%20%C3%BCber%20das%20Rechnungswesen%20der%20konzessionierten%20Unternehmen%20%28RKV%29.md) | Verordnung des UVEK vom 18. Januar 2011 über das Rechnungswesen der konzessionierten Unternehmen (RKV) | RKV | 2011-01-01 | 2016-03-01 ([AS 2016 597](https://fedlex.data.admin.ch/eli/oc/2016/111)) |
