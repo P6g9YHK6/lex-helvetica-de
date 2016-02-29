@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -24,3 +24,4 @@
 | [211.612](211.612%20Verordnung%20%C3%BCber%20die%20F%C3%BChrung%20des%20informatisierten%20Grundbuchs.md) | Verordnung über die Führung des informatisierten Grundbuchs |  | 2013-02-01 | 2014-06-27 |
 | [211.613](211.613%20Beschluss%20betreffend%20das%20Stockwerkeigentum.md) | Beschluss betreffend das Stockwerkeigentum |  | 1966-11-01 | 1966-11-01 |
 | [211.620](211.620%20Beschluss%20betreffend%20die%20Inkraftsetzung%20des%20Grundbuches%20in%20der%20Gemeinde%20Bister%2C%20Los%201%20%283R%29%20und%20Los%202%E2%80%A6.md) | Beschluss betreffend die Inkraftsetzung des Grundbuches in der Gemeinde Bister, Los 1 (3R) und Los 2 (LWN), Pläne 1-9 der amtlichen Vermessung |  | 2014-06-01 | 2014-06-01 |
+| [211.621](211.621%20Beschluss%20betreffend%20die%20Inkraftsetzung%20des%20Grundbuches%20in%20der%20Gemeinde%20Eggerberg%2C%20Lose%201%20%285R%29%20-%202%20%E2%80%A6.md) | Beschluss betreffend die Inkraftsetzung des Grundbuches in der Gemeinde Eggerberg, Lose 1 (5R) - 2 - 3 - 4, Pläne 1-21 der amtlichen Vermessung, ausser Grundstück AV Nr. 309 Fol. 3 |  | 2016-03-01 | 2016-03-01 |
