@@ -15,7 +15,7 @@
 | [131.215](131.215%20Verfassung%20des%20Kantons%20Schwyz.md) | Verfassung des Kantons Schwyz, vom 24. November 2010 |  | 2013-01-01 | 2013-01-01 ([fga/2012/1262](https://fedlex.data.admin.ch/eli/fga/2012/1262)) |
 | [131.216.1](131.216.1%20Verfassung%20des%20Kantons%20Obwalden.md) | Verfassung des Kantons Obwalden, vom 19. Mai 1968 |  | 1969-04-27 | 2011-09-29 |
 | [131.216.2](131.216.2%20Verfassung%20des%20Kantons%20Nidwalden.md) | Verfassung des Kantons Nidwalden, vom 10. Oktober 1965 |  | 1965-10-10 | 2011-03-02 |
-| [131.217](131.217%20Verfassung%20des%20Kantons%20Glarus.md) | Verfassung des Kantons Glarus, vom 1. Mai 1988 |  | 1988-05-01 | 2013-03-11 |
+| [131.217](131.217%20Verfassung%20des%20Kantons%20Glarus.md) | Verfassung des Kantons Glarus, vom 1. Mai 1988 |  | 1988-05-01 | 2016-03-03 |
 | [131.218](131.218%20Verfassung%20des%20Kantons%20Zug.md) | Verfassung des Kantons Zug, vom 31. Januar 1894 |  | 1894-07-28 | 2014-09-24 |
 | [131.219](131.219%20Verfassung%20des%20Kantons%20Freiburg.md) | Verfassung des Kantons Freiburg, vom 16. Mai 2004 |  | 2005-01-01 | 2010-06-08 ([fga/2005/51](https://fedlex.data.admin.ch/eli/fga/2005/51)) |
 | [131.221](131.221%20Verfassung%20des%20Kantons%20Solothurn.md) | Verfassung des Kantons Solothurn, vom 8. Juni 1986 |  | 1988-01-01 | 2016-03-03 |
