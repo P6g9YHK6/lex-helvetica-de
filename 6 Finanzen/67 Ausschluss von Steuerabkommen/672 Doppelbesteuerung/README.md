@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 53](https://img.shields.io/badge/Erlasse-53-A3261F)
+![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
 
 ## Erlasse
 
@@ -38,6 +38,7 @@
 | [672.934.50](672.934.50%20Bundesbeschluss%20%C3%BCber%20eine%20Erg%C3%A4nzung%20des%20Doppelbesteuerungsabkommens%20mit%20Finnland.md) | Bundesbeschluss vom 23. Dezember 2011 über eine Ergänzung des Doppelbesteuerungsabkommens zwischen der Schweiz und Finnland |  | 2013-02-03 | 2013-02-03 ([AS 2013 341](https://fedlex.data.admin.ch/eli/oc/2013/59)) |
 | [672.934.51](672.934.51%20Verordnung%20zum%20schweizerisch-finnischen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 23. August 2006 zum schweizerisch-finnischen Doppelbesteuerungsabkommen |  | 2007-01-01 | 2007-01-01 ([AS 2006 3931](https://fedlex.data.admin.ch/eli/oc/2006/590)) |
 | [672.934.9](672.934.9%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Zusatzabkommens%20zum%20Doppelbesteuerungsabkommen%E2%80%A6.md) | Bundesbeschluss vom 18. Juni 2010 über die Genehmigung eines Zusatzabkommens zum Doppelbesteuerungsabkommen zwischen der Schweiz und Frankreich |  | 2010-11-04 | 2010-11-04 ([AS 2010 5681](https://fedlex.data.admin.ch/eli/oc/2010/804)) |
+| [672.934.90](672.934.90%20Bundesbeschluss%20%C3%BCber%20eine%20Erg%C3%A4nzung%20des%20Doppelbesteuerungsabkommens%20mit%20Frankreich.md) | Bundesbeschluss vom 23. Dezember 2011 über eine Ergänzung des Doppelbesteuerungsabkommens zwischen der Schweiz und Frankreich |  | 2016-03-30 | 2016-03-30 ([AS 2016 1193](https://fedlex.data.admin.ch/eli/oc/2016/227)) |
 | [672.936.7](672.936.7%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 18. Juni 2010 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und dem Vereinigten Königreich von Grossbritannien und Nordirland |  | 2010-12-15 | 2010-12-15 ([AS 2011 51](https://fedlex.data.admin.ch/eli/oc/2011/11)) |
 | [672.936.71](672.936.71%20Verordnung%20zum%20schweizerisch-britischen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 15. Oktober 2008 zum schweizerisch-britischen Doppelbesteuerungsabkommen |  | 2008-12-22 | 2008-12-22 ([AS 2009 831](https://fedlex.data.admin.ch/eli/oc/2009/137)) |
 | [672.937.2](672.937.2%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20eines%20Protokolls%20zur%20%C3%84nderung%20des%20Doppelbesteuerungsabkommens%E2%80%A6.md) | Bundesbeschluss vom 17. Juni 2011 über die Genehmigung eines Protokolls zur Änderung des Doppelbesteuerungsabkommens zwischen der Schweiz und Griechenland |  | 2011-12-27 | 2011-12-27 ([AS 2012 635](https://fedlex.data.admin.ch/eli/oc/2012/97)) |
