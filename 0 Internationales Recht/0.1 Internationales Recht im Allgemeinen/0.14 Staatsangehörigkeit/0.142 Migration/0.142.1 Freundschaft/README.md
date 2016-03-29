@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 217](https://img.shields.io/badge/Erlasse-217-A3261F)
+![Erlasse: 218](https://img.shields.io/badge/Erlasse-218-A3261F)
 
 ## Bereiche
 
@@ -180,6 +180,7 @@
 | [0.142.116.364](0.142.116.364%20Notenwechsel%20mit%20den%20Niederlanden%20%C3%BCber%20die%20Niederlassungsbewilligung%20f%C3%BCr%20Angeh%C3%B6rige%20der%20beiden%E2%80%A6%20%281935%29.md) | Notenwechsel vom 16. Februar 1935 zwischen der Schweiz und den Niederlanden über die Niederlassungsbewilligung für Angehörige der beiden Staaten, die seit fünf Jahren ununterbrochen im andern Staat wohnen |  | 1935-02-16 | 1935-02-16 ([AS 1983 1086](https://fedlex.data.admin.ch/eli/oc/1983/1086_1086_1086)) |
 | [0.142.116.367](0.142.116.367%20Vereinbarung%20mit%20den%20Niederlanden%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281952%29.md) | Vereinbarung vom 20. November 1952 zwischen der Schweiz und den Niederlanden über den Austausch von Stagiaires |  | 1952-11-20 | 1952-11-20 ([AS 1985 1248](https://fedlex.data.admin.ch/eli/oc/1985/1248_1248_1248)) |
 | [0.142.116.369](0.142.116.369%20%C3%9Cbereinkunft%20mit%20den%20Niederlanden%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20der%20beidseitigen%20Staatsangeh%C3%B6rigen%20%281910%29.md) | Übereinkunft vom 7. Mai 1910 zwischen der Schweiz und den Niederlanden über die Rückübernahme der beidseitigen Staatsangehörigen |  | 1912-01-03 | 1912-01-03 ([AS 28 35](https://fedlex.data.admin.ch/eli/oc/28/35_38_35)) |
+| [0.142.116.412](0.142.116.412%20Abkommen%20mit%20der%20Republik%20Peru%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumplicht%20f%C3%BCr%20Inhaberinnen%E2%80%A6%20%282015%29.md) | Abkommen vom 14. Dezember 2015 zwischen der Schweizerischen Eidgenossenschaft und der Republik Peru über die gegenseitige Aufhebung der Visumplicht für Inhaberinnen und Inhaber eines gültigen Diplomaten-, Sonder- oder Dienstpasses |  | 2016-03-30 | 2016-03-30 ([AS 2016 983](https://fedlex.data.admin.ch/eli/oc/2016/174)) |
 | [0.142.116.451](0.142.116.451%20Freundschaftsvertrag%20mit%20der%20Republik%20der%20Philippinen%20%28mit%20Schlussprotokoll%29.md) | Freundschaftsvertrag vom 30. August 1956 zwischen der Schweizerischen Eidgenossenschaft und der Republik der Philippinen (mit Schlussprotokoll) |  | 1957-12-09 | 1957-12-09 ([AS 1958 33](https://fedlex.data.admin.ch/eli/oc/1958/33_33_37)) |
 | [0.142.116.457](0.142.116.457%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20der%20Philippinen%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%282002%29.md) | Abkommen vom 9. Juli 2002 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik der Philippinen über den Austausch von Stagiaires |  | 2003-06-10 | 2003-06-10 ([AS 2003 3775](https://fedlex.data.admin.ch/eli/oc/2003/541)) |
 | [0.142.116.459](0.142.116.459%20Abkommen%20mit%20der%20Republik%20der%20Philippinen%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20von%20Personen%20mit%20unbefugtem%E2%80%A6%20%282002%29.md) | Abkommen vom 9. Juli 2002 zwischen der Schweizerischen Eidgenossenschaft und der Republik der Philippinen über die Rückübernahme von Personen mit unbefugtem Aufenthalt |  | 2003-02-25 | 2003-02-25 ([AS 2003 1172](https://fedlex.data.admin.ch/eli/oc/2003/200)) |
