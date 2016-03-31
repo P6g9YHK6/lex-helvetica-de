@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [830](830%20Heilmittelverordnung.md) | Heilmittelverordnung |  | 1986-01-01 | 2015-01-01 ([LU 2014-67](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1369/pdf_file)) |
+| [830](830%20Heilmittelverordnung.md) | Heilmittelverordnung |  | 1986-01-01 | 2016-04-01 ([LU 2016-6](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2044/pdf_file)) |
 | [832](832%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Kontrolle%20der%20Heilmittel.md) | Interkantonale Vereinbarung über die Kontrolle der Heilmittel |  | 1972-07-13 | 1972-07-13 |
 | [833](833%20Kantonale%20Bet%C3%A4ubungsmittelverordnung.md) | Kantonale Betäubungsmittelverordnung |  | 2003-04-30 | 2015-01-01 ([LU 2014-67](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1369/pdf_file)) |
 | [834](834%20Vollzugsverordnung%20zur%20eidgen%C3%B6ssischen%20Chemikaliengesetzgebung.md) | Vollzugsverordnung zur eidgenössischen Chemikaliengesetzgebung |  | 2005-01-01 | 2014-01-01 |
