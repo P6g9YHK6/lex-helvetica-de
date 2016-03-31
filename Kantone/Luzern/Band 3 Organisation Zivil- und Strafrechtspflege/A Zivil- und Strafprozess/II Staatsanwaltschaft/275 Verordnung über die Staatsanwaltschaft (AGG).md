@@ -4,7 +4,7 @@ nr: "275"
 title: "Verordnung über die Staatsanwaltschaft"
 short: "AGG"
 link: "https://srl.lu.ch/app/de/texts_of_law/275"
-version_date: "2015-11-01"
+version_date: "2016-04-01"
 type: "Verordnung"
 adopted: "2010-12-14"
 in_force_since: "2008-08-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verordnung über die Staatsanwaltschaft
 
-vom 14.12.2010 (Stand 01.11.2015)
+vom 14.12.2010 (Stand 01.04.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -33,11 +33,11 @@ beschliesst:
 
 ### § 1 Gliederung <a id="art-1"></a>
 
-<sup>1</sup> Die Staatsanwaltschaft gliedert sich in die Oberstaatsanwaltschaft, die Abteilung Zentrale Dienste und fünf untersuchungsführende Abteilungen.
+<sup>1</sup> Die Staatsanwaltschaft gliedert sich in die Oberstaatsanwaltschaft, die Abteilung Zentrale Dienste und sechs untersuchungsführende Abteilungen.
 
 <sup>2</sup> Die untersuchungsführenden Abteilungen 1, 2 und 3 mit Sitz in Kriens, Emmen und Sursee führen in den drei Gebieten des Kantons gemäss Anhang Strafverfahren durch.
 
-<sup>3</sup> Die Abteilung Spezialdelikte und die Jugendanwaltschaft führen im ganzen Kantonsgebiet Strafverfahren durch.
+<sup>3</sup> Die Abteilung Spezialdelikte, die Abteilung Wirtschaftsdelikte und die Jugendanwaltschaft führen im ganzen Kantonsgebiet Strafverfahren durch.
 
 ### § 2 Leitung der Staatsanwaltschaft <a id="art-2"></a>
 
@@ -69,15 +69,17 @@ beschliesst:
 
 ### § 5 Aufgaben der untersuchungsführenden Abteilungen <a id="art-5"></a>
 
-<sup>1</sup> Die Abteilung Spezialdelikte bearbeitet insbesondere Fälle aus dem Gebiet des kaufmännischen und wirtschaftlichen Verkehrs sowie der schweren Betäubungsmittel- und Vermögenskriminalität, die umfangreiche Untersuchungen erfordern oder in rechtlicher oder tatsächlicher Hinsicht komplex sind.
+<sup>1</sup> Die Abteilung Spezialdelikte bearbeitet insbesondere Fälle aus dem Gebiet der schweren Betäubungsmittel-, der schweren Vermögens- und der Internetkriminalität sowie Strafverfahren zu Bestechung und Menschenhandel und gegen Intensivtäterinnen und -täter.
 
-<sup>2</sup> Die Jugendanwaltschaft bearbeitet die Fälle, die nach der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009[^art_5-1] zu erledigen sind (§ 71 JusG).
+<sup>2</sup> Die Abteilung Wirtschaftsdelikte bearbeitet insbesondere Fälle aus dem Gebiet des kaufmännischen und wirtschaftlichen Verkehrs, die umfangreich sowie rechtlich und sachverhaltsmässig komplex sind oder deren Untersuchung umfassende Kenntnisse im Finanz- und Rechnungswesen erfordert.
 
-<sup>3</sup> Die übrigen Abteilungen bearbeiten die Fälle ihres Gebietes, soweit sie nicht von der Abteilung Spezialdelikte und der Jugendanwaltschaft erledigt werden, und weitere von der Oberstaatsanwaltschaft zugewiesene Geschäfte.
+<sup>3</sup> Die Jugendanwaltschaft bearbeitet die Fälle, die nach der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009[^art_5-1] zu erledigen sind (§ 71 JusG).
 
-<sup>4</sup> In dringlichen Angelegenheiten können strafprozessuale Massnahmen vor der Zuteilung getroffen werden.
+<sup>4</sup> Die übrigen Abteilungen bearbeiten die Fälle ihres Gebietes, soweit sie nicht von der Abteilung Spezialdelikte, der Abteilung Wirtschaftsdelikte und der Jugendanwaltschaft erledigt werden, und weitere von der Oberstaatsanwaltschaft zugewiesene Geschäfte.
 
-[^art_5-1]: SR [312.1](https://db.clex.ch/link/Bund/312.1/de) (AS 2010 1573)
+<sup>5</sup> In dringlichen Angelegenheiten können strafprozessuale Massnahmen vor der Zuteilung getroffen werden.
+
+[^art_5-1]: SR [312.1](https://db.clex.ch/link/Bund/312.1/de)
 
 ### § 6 Geschäftserfassung und -zuteilung <a id="art-6"></a>
 
@@ -260,3 +262,10 @@ G 2010 350
 | 03.02.2015 | 01.03.2015 | § 11 Abs. 4 | eingefügt | G 2015 82 |
 | 22.09.2015 | 01.11.2015 | Ingress | geändert | G 2015 238 |
 | 22.09.2015 | 01.11.2015 | § 12a | eingefügt | G 2015 238 |
+| 13.10.2015 | 01.04.2016 | § 1 Abs. 1 | geändert | G 2015 248 |
+| 13.10.2015 | 01.04.2016 | § 1 Abs. 3 | geändert | G 2015 248 |
+| 13.10.2015 | 01.04.2016 | § 5 Abs. 1 | geändert | G 2015 248 |
+| 13.10.2015 | 01.04.2016 | § 5 Abs. 2 | geändert | G 2015 248 |
+| 13.10.2015 | 01.04.2016 | § 5 Abs. 3 | geändert | G 2015 248 |
+| 13.10.2015 | 01.04.2016 | § 5 Abs. 4 | geändert | G 2015 248 |
+| 13.10.2015 | 01.04.2016 | § 5 Abs. 5 | eingefügt | G 2015 248 |
