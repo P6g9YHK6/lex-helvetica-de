@@ -3,7 +3,7 @@ canton: "LU"
 nr: "352a"
 title: "Interkantonale Vereinbarung über die Zusammenarbeit im Bereiche der polizeilichen Begleitung von Ausnahmetransporten"
 link: "https://www.lexfind.ch/fe/de/tol/11864"
-version_date: "2014-04-01"
+version_date: "2016-04-01"
 type: "Interkantonale Vereinbarung"
 in_force_since: "2014-04-01"
 source_format: "pdf"
@@ -29,13 +29,13 @@ vereinbaren, was folgt:
 
 <sup>2</sup> Sie regelt die polizeiliche Begleitung von Ausnahmetransporten und die Grundlagen für die Berechnung und Rechnungsstellung der Gebühren.
 
-<sup>3</sup> Nicht Gegenstand dieser Vereinbarung sind alle kantonsinternen Ausnahmetransporte.
+<sup>3</sup> Nicht Gegenstand dieser Vereinbarung sind alle kantonsinternen Ausnahmetransporte. 2
 
 ### Art. 2 Vereinbarungspartner <a id="art-2"></a>
 
 <sup>1</sup> Vereinbarungspartner sind die Kantone Luzern, Uri, Schwyz, Obwalden, Nidwalden und Zug.
 
-<sup>2</sup> Weitere Kantone können gemäss Artikel 33 des Polizeikonkordates Zentralschweiz der Vereinbarung beitreten. 2
+<sup>2</sup> Weitere Kantone können gemäss Artikel 33 des Polizeikonkordates Zentralschweiz der Vereinbarung beitreten.
 
 ### Art. 3 Grundsätze <a id="art-3"></a>
 
@@ -57,9 +57,9 @@ vereinbaren, was folgt:
 
 ### Art. 5 Durchführung <a id="art-5"></a>
 
-<sup>1</sup> Die Vereinbarungspartner, die nach Absprache mit dem Kanton Uri die Transportbegleitung zugewiesen erhalten, führen die polizeiliche Begleitung von Ausnahmetransporten mit ihren Polizeiorganen oder dafür ausgebildeten Sicherheitsassistenten durch.
+<sup>1</sup> Die Vereinbarungspartner, die nach Absprache mit dem Kanton Uri die Transportbegleitung zugewiesen erhalten, führen die polizeiliche Begleitung von Ausnahmetransporten mit ihren Polizeiorganen oder dafür ausgebildeten Sicherheitsassistenten durch. 3
 
-<sup>2</sup> Gestützt auf Artikel 16 Absatz 3 des Polizeikonkordats Zentralschweiz können Aufgaben im Zusammenhang mit der polizeilichen Begleitung von Ausnahmetransporten unter polizeilicher Führung an private oder öffentlich-rechtliche Dritte übertragen werden. 3
+<sup>2</sup> Gestützt auf Artikel 16 Absatz 3 des Polizeikonkordats Zentralschweiz können Aufgaben im Zusammenhang mit der polizeilichen Begleitung von Ausnahmetransporten unter polizeilicher Führung an private oder öffentlich-rechtliche Dritte übertragen werden.
 
 ## III. Finanzielles
 
@@ -89,13 +89,13 @@ Festsetzung der Gebühren und Rechnungsstellung an Transportunternehmungen
 
 ### Art. 10 <a id="art-10"></a>
 
-Weitere gegenseitige Entschädigungen Die Vereinbarungspartner verzichten gegenseitig auf eine Rechnungsstellung für weitere Aufwendungen im Rahmen der Umsetzung dieser Vereinbarung.
+Weitere gegenseitige Entschädigungen Die Vereinbarungspartner verzichten gegenseitig auf eine Rechnungsstellung für weitere Aufwendungen im Rahmen der Umsetzung dieser Vereinbarung. 4
 
 ## IV. Vollzugs- und Schlussbestimmungen
 
 ### Art. 11 Jährliche Berichterstattung <a id="art-11"></a>
 
-<sup>1</sup> Der Kanton Uri erstattet den Vereinbarungspartnern im Sinne von Artikel 21 des Polizeikonkordats Zentralschweiz jährlich Bericht. 4
+<sup>1</sup> Der Kanton Uri erstattet den Vereinbarungspartnern im Sinne von Artikel 21 des Polizeikonkordats Zentralschweiz jährlich Bericht.
 
 <sup>2</sup> Die Berichterstattung hat sich insbesondere zu befassen mit: a. der Anzahl der begleiteten Ausnahmetransporte; b. der Bewertung der begleiteten Ausnahmetransporte nach Aufwand und Nutzen für die Vereinbarungspartner sowie für die Transportunternehmen; c. besonderen Vorkommnissen; d. den Schlussfolgerungen.
 
@@ -132,3 +132,13 @@ Anhang
 ## Tarifordnung über die Gebühren zur Interkantonalen Vereinbarung über die Zusammenarbeit im Bereiche der polizeilichen Begleitung von Ausnahmetransporten 
 
 1\. Pauschale Koordinations- und Administrationsgebühr Fr. 160.– 2. Pauschale Begleitgebühr für die erste Stunde (betrifft nur Begleitkilometer) Fr. 160.– Begleitgebühr für weitere, angebrochene Stunden bis 30 Minuten die Hälfte; darüber hinaus die volle Gebühr 3. Pauschale Gebühr für Zusatzpatrouille (inkl. Fahrzeugeinsatz) Fr. 100.– 4. Fahrzeugeinsatz pro Personenwagen und Begleitkilometer Fr.     7.–
+
+\* G 2014 161. Die Zentralschweizer Polizeidirektorinnen- und -direktorenkonferenz (ZPDK) verabschie-
+
+dete die Vereinbarung am 31. Oktober 2013 zuhanden der Regierungen. Der Regierungsrat des Kan-
+
+tons Luzern unterzeichnete die Vereinbarung am 18. März 2014. Mit dem Kanton Schwyz unterzeichnete
+
+am 24. März 2014 der letzte der sechs Zentralschweizer Kantone die Vereinbarung, sodass diese nach
+
+Artikel 16 am 1. April 2014 in Kraft treten konnte.
