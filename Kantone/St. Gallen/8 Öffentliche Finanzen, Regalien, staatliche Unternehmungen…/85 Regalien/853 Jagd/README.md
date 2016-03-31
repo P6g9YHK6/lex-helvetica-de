@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [853.1](853.1%20Gesetz%20%C3%BCber%20die%20Jagd%2C%20den%20Schutz%20der%20wildlebenden%20S%C3%A4ugetiere%20und%20V%C3%B6gel%20sowie%20deren%E2%80%A6%20%28Jagdgesetz%2C%20JG%29.md) | Gesetz über die Jagd, den Schutz der wildlebenden Säugetiere und Vögel sowie deren Lebensräume (Jagdgesetz) | JG | 2005-01-01 | 2015-07-01 ([SG 2015-063](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1559/pdf_file)) |
+| [853.1](853.1%20Gesetz%20%C3%BCber%20die%20Jagd%2C%20den%20Schutz%20der%20wildlebenden%20S%C3%A4ugetiere%20und%20V%C3%B6gel%20sowie%20deren%E2%80%A6%20%28Jagdgesetz%2C%20JG%29.md) | Gesetz über die Jagd, den Schutz der wildlebenden Säugetiere und Vögel sowie deren Lebensräume (Jagdgesetz) | JG | 2005-01-01 | 2016-04-01 |
 | [853.11](853.11%20Jagdverordnung%20%28JV%29.md) | Jagdverordnung | JV | 2005-01-01 | 2016-04-01 ([SG 2015-064](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1560/pdf_file)) |
 | [853.115](853.115%20Vereinbarung%20zwischen%20den%20Kantonen%20St.Gallen%20und%20Thurgau%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Jagd%20im%20Grenzbereich.md) | Vereinbarung zwischen den Kantonen St.Gallen und Thurgau über die Ausübung der Jagd im Grenzbereich |  | 1978-04-08 | 1978-04-08 |
 | [853.15](853.15%20Verordnung%20%C3%BCber%20die%20J%C3%A4gerpr%C3%BCfung%20%28VJP%29.md) | Verordnung über die Jägerprüfung | VJP | 2000-01-01 | 2007-10-30 |
