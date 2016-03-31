@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [850.1](850.1%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentliche%20Sozialhilfe%20%28Sozialhilfegesetz%29.md) | Gesetz über die öffentliche Sozialhilfe | Sozialhilfegesetz | 2003-10-01 | 2015-06-01 |
-| [850.11](850.11%20Verordnung%20des%20Regierungsrates%20zum%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentliche%20Sozialhilfe%20%28Sozialhilfeverordnung%29.md) | Verordnung des Regierungsrates zum Gesetz über die öffentliche Sozialhilfe | Sozialhilfeverordnung | 2006-01-01 | 2014-01-01 |
+| [850.11](850.11%20Verordnung%20des%20Regierungsrates%20zum%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentliche%20Sozialhilfe%20%28Sozialhilfeverordnung%29.md) | Verordnung des Regierungsrates zum Gesetz über die öffentliche Sozialhilfe | Sozialhilfeverordnung | 2006-01-01 | 2016-04-01 |
 | [850.6](850.6%20Interkantonale%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%20IVSE%20%28Heimvereinbarung%29.md) | Interkantonale Vereinbarung für soziale Einrichtungen IVSE | Heimvereinbarung | 1987-01-01 | 2008-01-01 |
 | [850.61](850.61%20Verordnung%20des%20Regierungsrates%20zur%20Interkantonalen%20Vereinbarung%20f%C3%BCr%20soziale%E2%80%A6%20%28IVSE-Verordnung%29.md) | Verordnung des Regierungsrates zur Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE-Verordnung) | IVSE-Verordnung | 2008-01-01 | 2013-01-01 |
 | [850.71](850.71%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20Heimaufsicht%20%28HAV%29.md) | Verordnung des Regierungsrates über die Heimaufsicht | HAV | 2006-01-01 | 2013-01-01 |
