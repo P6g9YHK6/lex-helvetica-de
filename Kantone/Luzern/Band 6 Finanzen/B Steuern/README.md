@@ -16,4 +16,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [352a](352a%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20im%20Bereiche%20der%20polizeilichen%20Begleitung%E2%80%A6.md) | Interkantonale Vereinbarung über die Zusammenarbeit im Bereiche der polizeilichen Begleitung von Ausnahmetransporten |  | 2014-04-01 | 2014-04-01 |
+| [352a](352a%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20im%20Bereiche%20der%20polizeilichen%20Begleitung%E2%80%A6.md) | Interkantonale Vereinbarung über die Zusammenarbeit im Bereiche der polizeilichen Begleitung von Ausnahmetransporten |  | 2014-04-01 | 2016-04-01 |
