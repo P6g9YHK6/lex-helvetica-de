@@ -4,7 +4,7 @@ nr: "981"
 title: "Verordnung zum Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht"
 short: "Gastgewerbeverordnung, GaV"
 link: "https://srl.lu.ch/app/de/texts_of_law/981"
-version_date: "2014-01-01"
+version_date: "2016-04-01"
 type: "Verordnung"
 adopted: "1998-01-30"
 in_force_since: "2004-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gastgewerbeverordnung, GaV)
 
-vom 30.01.1998 (Stand 01.01.2014)
+vom 30.01.1998 (Stand 01.04.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -27,13 +27,17 @@ beschliesst:
 
 [^preamble-1]: SRL Nr. [980](https://srl.lu.ch/data/980/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-## 1 Zuständigkeit
+## 1 Allgemeine Bestimmungen
 
-### § 1 Luzerner Polizei[^1_zuständigkeit-1] <a id="art-1"></a>
+### § 1 Zuständigkeit der Luzerner Polizei[^1_allgemeine_bestimmungen-1] <a id="art-1"></a>
 
 <sup>1</sup> Die Luzerner Polizei ist Bewilligungsinstanz im Sinn des Gesetzes und vollzieht das Gesetz, soweit nicht Aufgaben einer andern Instanz zugewiesen sind.
 
-[^1_zuständigkeit-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde in den §§ 1, 3, 19, 25 und 27a die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^1_allgemeine_bestimmungen-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde in den §§ 1, 3, 19, 25 und 27a die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+
+### § 1a Ausnahmen für Kleinstanlässe <a id="art-1a"></a>
+
+<sup>1</sup> Das Gesetz findet keine Anwendung auf den Verkauf von kalten Speisen und alkoholfreien Getränken durch Vereine und andere gemeinnützige Organisationen, wenn keine Konsumationsplätze angeboten werden und der Anlass nicht länger als vier Stunden dauert.
 
 ## 2 Nachweis gastgewerblicher Kenntnisse und staatliche Prüfung
 
