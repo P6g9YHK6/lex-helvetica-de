@@ -35,5 +35,5 @@
 | [172.5](172.5%20Gesetz%20%C3%BCber%20die%20staatlichen%20Vorsorgeeinrichtungen.md) | Gesetz über die staatlichen Vorsorgeeinrichtungen |  | 2007-01-01 | 2014-01-01 |
 | [172.510](172.510%20Reglement%20%C3%BCber%20die%20Delegiertenversammlung%20der%20PKWAL.md) | Reglement über die Delegiertenversammlung der PKWAL |  | 2010-01-01 | 2010-01-01 |
 | [172.520](172.520%20Beschluss%20%C3%BCber%20die%20Bestimmung%20der%20Ausgangsdeckungsgrade%20der%20PKWAL%20und%20der%20Bildung%20einer%E2%80%A6.md) | Beschluss über die Bestimmung der Ausgangsdeckungsgrade der PKWAL und der Bildung einer Wertschwankungsreserve |  | 2013-12-31 | 2013-12-31 |
-| [172.6](172.6%20Gesetz%20%C3%BCber%20das%20Verwaltungsverfahren%20und%20die%20Verwaltungsrechtspflege%20%28VVRG%29.md) | Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege | VVRG | 2001-01-01 | 2011-01-01 |
+| [172.6](172.6%20Gesetz%20%C3%BCber%20das%20Verwaltungsverfahren%20und%20die%20Verwaltungsrechtspflege%20%28VVRG%29.md) | Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege | VVRG | 2001-01-01 | 2016-04-01 |
 | [172.61](172.61%20Gesetz%20zur%20Aufhebung%20einer%20verwaltungsinternen%20Beschwerdeinstanz.md) | Gesetz zur Aufhebung einer verwaltungsinternen Beschwerdeinstanz |  | 1996-03-15 | 1996-03-15 |
