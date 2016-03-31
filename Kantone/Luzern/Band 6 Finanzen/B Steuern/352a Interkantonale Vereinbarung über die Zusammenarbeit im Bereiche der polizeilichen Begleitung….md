@@ -3,7 +3,7 @@ canton: "LU"
 nr: "352a"
 title: "Interkantonale Vereinbarung über die Zusammenarbeit im Bereiche der polizeilichen Begleitung von Ausnahmetransporten"
 link: "https://www.lexfind.ch/fe/de/tol/11864"
-version_date: "2014-04-01"
+version_date: "2016-04-01"
 type: "Interkantonale Vereinbarung"
 in_force_since: "2014-04-01"
 source_format: "pdf"
@@ -25,17 +25,15 @@ vereinbaren, was folgt:
 
 ### Art. 1 <a id="art-1"></a>
 
-Gegenstand der Vereinbarung
-
-<sup>1</sup> Diese Vereinbarung bezweckt die Zusammenarbeit im Bereiche der kantonsüberschreitenden polizeilichen Begleitung von Ausnahmetransporten auf Autobahnen und Autostrassen und den bezeichneten Zusatzstrecken in der Zentralschweiz.
-
-<sup>2</sup> Sie regelt die polizeiliche Begleitung von Ausnahmetransporten und die Grundlagen für die Berechnung und Rechnungsstellung der Gebühren.
-
-<sup>3</sup> Nicht Gegenstand dieser Vereinbarung sind alle kantonsinternen Ausnahmetransporte.
+2
 
 ### Art. 2 <a id="art-2"></a>
 
-2
+Vereinbarungspartner
+
+<sup>1</sup> Vereinbarungspartner sind die Kantone Luzern, Uri, Schwyz, Obwalden, Nidwalden und Zug.
+
+<sup>2</sup> Weitere Kantone können gemäss Artikel 33 des Polizeikonkordates Zentralschweiz der Vereinbarung beitreten.
 
 ### Art. 3 <a id="art-3"></a>
 
@@ -62,6 +60,8 @@ Anmeldung und Organisation
 ### 3
 
 #### Art. 5 <a id="art-5"></a>
+
+<sup>2</sup> Gestützt auf Artikel 16 Absatz 3 des Polizeikonkordats Zentralschweiz können Aufgaben im Zusammenhang mit der polizeilichen Begleitung von Ausnahmetransporten unter polizeilicher Führung an private oder öffentlich-rechtliche Dritte übertragen werden.
 
 ## III. Finanzielles
 
@@ -93,41 +93,41 @@ Abrechnungswesen
 
 ### Art. 10 <a id="art-10"></a>
 
-Weitere gegenseitige Entschädigungen Die Vereinbarungspartner verzichten gegenseitig auf eine Rechnungsstellung für weitere Aufwendungen im Rahmen der Umsetzung dieser Vereinbarung.
+4
 
 ## IV. Vollzugs- und Schlussbestimmungen
 
 ### Art. 11 <a id="art-11"></a>
 
-4
+Jährliche Berichterstattung
+
+<sup>1</sup> Der Kanton Uri erstattet den Vereinbarungspartnern im Sinne von Artikel 21 des Polizeikonkordats Zentralschweiz jährlich Bericht.
 
 <sup>2</sup> Die Berichterstattung hat sich insbesondere zu befassen mit: a. der Anzahl der begleiteten Ausnahmetransporte; b. der Bewertung der begleiteten Ausnahmetransporte nach Aufwand und Nutzen für die Vereinbarungspartner sowie für die Transportunternehmen; c. besonderen Vorkommnissen; d. den Schlussfolgerungen.
 
-### Streitbeilegung
+### Art. 12 <a id="art-12"></a>
 
-#### Art. 12 <a id="art-12"></a>
+Streitbeilegung
 
 <sup>1</sup> Streitigkeiten zwischen den Vereinbarungspartnern sind einvernehmlich zu regeln.
 
 <sup>2</sup> Kommt keine Einigung zustande, steht den Beteiligten das Streitbeilegungsverfahren nach Artikel 45 des Polizeikonkordats Zentralschweiz zur Verfügung.
 
-### Dauer
+### Art. 13 <a id="art-13"></a>
 
-#### Art. 13 <a id="art-13"></a>
+Dauer
 
 <sup>1</sup> Diese Vereinbarung wird auf unbestimmte Dauer abgeschlossen.
 
 <sup>2</sup> Scheidet ein Partner aus der Vereinbarung aus, entscheiden die übrigen Partner einvernehmlich über die Weiterführung der Vereinbarung auf der neuen Ausgangslage.
 
-### Kündigung
+### Art. 14 <a id="art-14"></a>
 
-#### Art. 14 <a id="art-14"></a>
+Kündigung Die Vereinbarung kann von jedem Vereinbarungspartner unter Einhaltung einer zwölfmonatigen Kündigungsfrist auf Ende des Kalenderjahres gekündigt werden.
 
-Die Vereinbarung kann von jedem Vereinbarungspartner unter Einhaltung einer zwölfmonatigen Kündigungsfrist auf Ende des Kalenderjahres gekündigt werden.
+### Art. 15 <a id="art-15"></a>
 
-### Änderung der Vereinbarung
-
-#### Art. 15 <a id="art-15"></a>
+Änderung der Vereinbarung
 
 <sup>1</sup> Jeder Vereinbarungspartner kann Verhandlungen über die Änderung der Vereinbarung beantragen.
 
