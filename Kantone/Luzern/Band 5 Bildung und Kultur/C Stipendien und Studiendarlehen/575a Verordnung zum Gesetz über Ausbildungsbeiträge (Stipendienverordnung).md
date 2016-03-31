@@ -4,7 +4,7 @@ nr: "575a"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 short: "Stipendienverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/575a"
-version_date: "2014-05-19"
+version_date: "2016-04-01"
 type: "Verordnung"
 adopted: "2014-05-20"
 in_force_since: "2003-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Stipendienverordnung)
 
-vom 20.05.2014 (Stand 19.05.2014)
+vom 20.05.2014 (Stand 01.04.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -234,6 +234,8 @@ beschliesst:
 
 <sup>2</sup> Zusätzlich werden Mehrkosten für auswärtige Verpflegung gemäss Anhang angerechnet.
 
+<sup>3</sup> Ist die Person in Ausbildung alleinerziehend, können die Kosten für die Betreuung ihrer Kinder gemäss Anhang angerechnet werden.
+
 ##### § 25 Lebenshaltungskosten bei eigenem Haushalt <a id="art-25"></a>
 
 <sup>1</sup> Lebenshaltungskosten für einen eigenen Haushalt werden nur berücksichtigt, wenn
@@ -250,11 +252,11 @@ beschliesst:
 
 ##### § 26 Einnahmenüberschuss <a id="art-26"></a>
 
-<sup>1</sup> Ergibt sich im Budget der Person in Ausbildung aus der Gegenüberstellung der vorhandenen finanziellen Mittel und der anrechenbaren Ausgaben ein Einnahmenüberschuss, so besteht kein Anspruch auf Ausbildungsbeiträge.
+<sup>1</sup> Ergibt sich im Budget der Person in Ausbildung aus der Gegenüberstellung der vorhandenen finanziellen Mittel und der anerkannten Ausgaben ein Einnahmenüberschuss, so besteht kein Anspruch auf Ausbildungsbeiträge.
 
 ##### § 27 Fehlbetrag <a id="art-27"></a>
 
-<sup>1</sup> Ergibt sich im Budget der Person in Ausbildung aus der Gegenüberstellung der vorhandenen finanziellen Mittel und der anerkannten Ausgaben ein Fehlbetrag, wird in dieser Höhe ein Ausbildungsbeitrag gewährt. § 28 bleibt vorbehalten.
+<sup>1</sup> Ergibt sich im Budget der Person in Ausbildung aus der Gegenüberstellung der vorhandenen finanziellen Mittel und der anerkannten Ausgaben ein Fehlbetrag, wird in dieser Höhe, auf- oder abgerundet auf die nächsten 100 Franken, ein Ausbildungsbeitrag gewährt. § 28 bleibt vorbehalten.
 
 ##### § 28 Höchst- und Mindestansätze für Ausbildungsbeiträge <a id="art-28"></a>
 
@@ -276,7 +278,7 @@ beschliesst:
 
 <sup>1</sup> Das Gesuch um Ausbildungsbeiträge ist der Dienststelle Berufs und Weiterbildung zusammen mit den verlangten Unterlagen auf einem amtlichen Formular einzureichen. Für Ausbildungen auf der Tertiärstufe und Weiterbildungen hat das Gesuch zusätzlich einen Laufbahnentwurf zu enthalten.
 
-<sup>2</sup> Das Gesuch ist spätestens einen Monat nach Beginn des Ausbildungsjahres einzureichen. Bei mehrjährigen Erstausbildungen ist das Gesuch für jedes Ausbildungsjahr zu erneuern. Für alle übrigen Ausbildungen und für Weiterbildungen ist keine Erneuerung notwendig.
+<sup>2</sup> Das Gesuch ist spätestens drei Monate nach Beginn des Ausbildungsjahres einzureichen. Bei mehrjährigen Erstausbildungen ist das Gesuch für jedes Ausbildungsjahr zu erneuern. Für alle übrigen Ausbildungen und für Weiterbildungen ist keine Erneuerung notwendig.
 
 ### § 30 Persönliches Gespräch <a id="art-30"></a>
 
@@ -374,19 +376,23 @@ beschliesst:
 
 <sup>1</sup>
 
-- a. Grundbedarf · Fr. 9054.– pro Jahr
+- a. Grundbedarf · Fr. 9060.– pro Jahr
 - b. Wohnkosten · Fr. 7800.– pro Jahr
 
 <sup>2</sup> Gesundheitskosten: Aktuelle Richtprämie des Kantons Luzern nach Altersgruppe und Prämienregion. Bei ausserkantonalem Wohnsitz gelten die Richtprämien der Prämienregion 2 des Kantons Luzern.
 
 #### § A1-7 Lebenshaltungskosten bei eigenem Haushalt mit eigener Familie (§§ 20 Abs. 2 und 25 Abs. 3 und 4)
 
-<sup>1</sup> Alleinerziehende, Betreuung der Kinder bis zum Erreichen des 15. Altersjahres (§ 25 Abs. 4):
+<sup>1</sup> …
+
+<sup>2</sup> Für Grundbedarf, Wohnkosten und Gesundheitskosten gelten die Pauschalen im Familien-/Elternbudget gemäss Abschnitt A1.1.
+
+#### § A1-8 Alleinerziehende, Betreuung der Kinder bis zum Erreichen des 15. Altersjahres (§§ 24 Abs. 3 und 25 Abs. 4)
+
+<sup>1</sup>
 
 - a. 1 Kind · Fr. 6700.– pro Jahr
 - b. jedes weitere Kind · Fr. 2000.– pro Jahr
-
-<sup>2</sup> Für Grundbedarf, Wohnkosten und Gesundheitskosten gelten die Pauschalen im Familien-/Elternbudget gemäss Abschnitt A1.1.
 
 G 2014 227
 
@@ -395,3 +401,10 @@ G 2014 227
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 20.05.2014 | 19.05.2014 | Erlass | Erstfassung | G 2014 227 |
+| 08.03.2016 | 01.04.2016 | § 24 Abs. 3 | eingefügt | G 2016 18 |
+| 08.03.2016 | 01.04.2016 | § 26 Abs. 1 | geändert | G 2016 18 |
+| 08.03.2016 | 01.04.2016 | § 27 Abs. 1 | geändert | G 2016 18 |
+| 08.03.2016 | 01.04.2016 | § 29 Abs. 2 | geändert | G 2016 18 |
+| 08.03.2016 | 01.04.2016 | § A1-6 Abs. 1, a. | geändert | G 2016 18 |
+| 08.03.2016 | 01.04.2016 | § A1-7 Abs. 1 | aufgehoben | G 2016 18 |
+| 08.03.2016 | 01.04.2016 | § A1-8 | eingefügt | G 2016 18 |
