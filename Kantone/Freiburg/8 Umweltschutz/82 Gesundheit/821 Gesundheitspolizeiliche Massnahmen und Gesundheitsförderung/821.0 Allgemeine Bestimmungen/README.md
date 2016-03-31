@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [821.0.16](821.0.16%20Verordnung%20%C3%BCber%20die%20Kommission%20f%C3%BCr%20die%20Aufsicht%20%C3%BCber%20die%20Berufe%20des%20Gesundheitswesens%E2%80%A6.md) | Verordnung über die Kommission für die Aufsicht über die Berufe des Gesundheitswesens und die Wahrung der Patientenrechte |  | 2011-01-01 | 2011-01-01 ([FR 2011_003](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5/pdf_file)) |
 | [821.0.17](821.0.17%20Reglement%20%C3%BCber%20die%20Ambulanzdienste%20und%20Patiententransporte.md) | Reglement über die Ambulanzdienste und Patiententransporte |  | 2001-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [821.0.18](821.0.18%20Verordnung%20%C3%BCber%20die%20in%20den%20Spit%C3%A4lern%20des%20Kantons%20Freiburg%20anzuwendenden%20sanit%C3%A4tsdienstlichen%E2%80%A6%20%28ORKAF%20B%29.md) | Verordnung über die in den Spitälern des Kantons Freiburg anzuwendenden sanitätsdienstlichen Notmassnahmen im begrenzten Katastrophenfall (ORKAF B) |  | 2002-06-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [821.0.19](821.0.19%20Verordnung%20%C3%BCber%20die%20Meldepflicht%20f%C3%BCr%20automatische%20externe%20Defibrillatoren.md) | Verordnung über die Meldepflicht für automatische externe Defibrillatoren |  | 2016-04-01 | 2016-04-01 ([FR 2016_022](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4495/pdf_file)) |
 | [821.0.21](821.0.21%20Verordnung%20%C3%BCber%20die%20Bekanntgabe%20von%20Personendaten%20an%20das%20Freiburger%20Krebsregister.md) | Verordnung über die Bekanntgabe von Personendaten an das Freiburger Krebsregister |  | 2007-11-01 | 2007-11-01 |
 | [821.0.22](821.0.22%20Verordnung%20%C3%BCber%20das%20Register%20f%C3%BCr%20das%20kantonale%20Programm%20zur%20Fr%C3%BCherkennung%20von%20Brustkrebs%20durch%E2%80%A6.md) | Verordnung über das Register für das kantonale Programm zur Früherkennung von Brustkrebs durch Mammographie |  | 2003-11-01 | 2013-09-01 |
 | [821.0.222](821.0.222%20Verordnung%20GSD%20%C3%BCber%20die%20Verwendung%20der%20Personendaten%20von%20Frauen%2C%20die%20nicht%20am%20kantonalen%20Programm%E2%80%A6.md) | Verordnung GSD über die Verwendung der Personendaten von Frauen, die nicht am kantonalen Programm zur Früherkennung von Brustkrebs durch Mammographie teilnehmen |  | 2008-07-01 | 2008-07-01 |
