@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 217](https://img.shields.io/badge/Erlasse-217-A3261F)
+![Erlasse: 218](https://img.shields.io/badge/Erlasse-218-A3261F)
 
 ## Bereiche
 
@@ -91,6 +91,7 @@
 | [0.142.113.211](0.142.113.211%20Freundschaftsvertrag%20mit%20%C3%84gypten%20%281934%29.md) | Freundschaftsvertrag vom 7. Juni 1934 zwischen der Schweiz und Ägypten |  | 1935-03-10 | 1935-03-10 ([AS 51 243](https://fedlex.data.admin.ch/eli/oc/51/243_250_281)) |
 | [0.142.113.252](0.142.113.252%20Memorandum%20of%20Understanding%20mit%20der%20Regierung%20der%20Vereinigten%20Arabischen%20Emirate%E2%80%A6%20%282010%29.md) | Memorandum of Understanding vom 6. Juni 2010 zwischen dem Schweizerischen Bundesrat und der Regierung der Vereinigten Arabischen Emirate über die gegenseitige Aufhebung der Visumpflicht für Inhaberinnen und Inhaber eines Diplomaten- oder Sonder-/Dienstpasses |  | 2010-07-15 | 2010-07-15 ([AS 2010 3115](https://fedlex.data.admin.ch/eli/oc/2010/416)) |
 | [0.142.113.271](0.142.113.271%20Freundschafts-%2C%20Niederlassungs-%20und%20Handelsvertrag%20mit%20der%20Republik%20Ecuador%20%281888%29.md) | Freundschafts-, Niederlassungs- und Handelsvertrag vom 22. Juni 1888 zwischen der Schweiz und der Republik Ecuador |  | 1889-10-21 | 1889-10-21 ([AS 11 210](https://fedlex.data.admin.ch/eli/oc/11/210_195_210)) |
+| [0.142.113.272](0.142.113.272%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Ecuador%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%E2%80%A6%20%282016%29.md) | Abkommen vom 1. April 2016 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Ecuador über die gegenseitige Aufhebung der Visumpflicht für Inhaberinnen und Inhaber eines Diplomaten-, Sonder-, Dienst- oder offiziellen Passes |  | 2016-04-01 | 2016-04-01 ([AS 2016 1227](https://fedlex.data.admin.ch/eli/oc/2016/239)) |
 | [0.142.113.321](0.142.113.321%20Niederlassungsvertrag%20mit%20Spanien%20%281879%29.md) | Niederlassungsvertrag vom 14. November 1879 zwischen der Schweiz und Spanien |  | 1880-05-25 | 1880-05-25 ([AS 5 97](https://fedlex.data.admin.ch/eli/oc/5/97_86_97)) |
 | [0.142.113.327](0.142.113.327%20Vereinbarung%20mit%20Spanien%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281948%29.md) | Vereinbarung vom 17. Juni 1948 zwischen der Schweiz und Spanien über den Austausch von Stagiaires |  | 1948-06-17 | 1948-06-17 ([AS 1985 1236](https://fedlex.data.admin.ch/eli/oc/1985/1236_1236_1236)) |
 | [0.142.113.328](0.142.113.328%20Abkommen%20mit%20Spanien%20%C3%BCber%20die%20Anwerbung%20spanischer%20Arbeitskr%C3%A4fte%20und%20deren%20Besch%C3%A4ftigung%E2%80%A6%20%281961%29.md) | Abkommen vom 2. März 1961 zwischen der Schweiz und Spanien über die Anwerbung spanischer Arbeitskräfte und deren Beschäftigung in der Schweiz |  | 1961-11-10 | 1961-11-10 ([AS 1961 981](https://fedlex.data.admin.ch/eli/oc/1961/981_1003_1023)) |
