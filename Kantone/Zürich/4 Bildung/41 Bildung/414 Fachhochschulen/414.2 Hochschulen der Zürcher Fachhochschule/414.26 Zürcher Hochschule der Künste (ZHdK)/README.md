@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [414.263.115](414.263.115%20Besondere%20Studienordnung%20f%C3%BCr%20den%20Master%20of%20Arts%20in%20Film%20der%20Z%C3%BCrcher%20Hochschule%20der%20K%C3%BCnste.md) | Besondere Studienordnung für den Master of Arts in Film der Zürcher Hochschule der Künste |  | 2009-02-01 | 2015-09-01 |
 | [414.263.121](414.263.121%20Besondere%20Studienordnung%20f%C3%BCr%20den%20Bachelor%20of%20Arts%20in%20Theater%20der%20Z%C3%BCrcher%20Hochschule%20der%20K%C3%BCnste.md) | Besondere Studienordnung für den Bachelor of Arts in Theater der Zürcher Hochschule der Künste |  | 2009-08-01 | 2009-08-01 |
 | [414.263.125](414.263.125%20Besondere%20Studienordnung%20f%C3%BCr%20den%20Master%20of%20Arts%20in%20Theater%20der%20Z%C3%BCrcher%20Hochschule%20der%20K%C3%BCnste.md) | Besondere Studienordnung für den Master of Arts in Theater der Zürcher Hochschule der Künste |  | 2009-08-01 | 2012-09-01 |
+| [414.263.131](414.263.131%20Besondere%20Studienordnung%20f%C3%BCr%20den%20Bachelor%20of%20Arts%20in%20Contemporary%20Dance%20der%20Z%C3%BCrcher%20Hochschule%E2%80%A6.md) | Besondere Studienordnung für den Bachelor of Arts in Contemporary Dance der Zürcher Hochschule der Künste |  | 2016-04-01 | 2016-04-01 |
 | [414.263.211](414.263.211%20Besondere%20Studienordnung%20f%C3%BCr%20den%20Studiengang%20Bachelor%20of%20Arts%20in%20Design%20der%20Z%C3%BCrcher%20Hochschule%E2%80%A6.md) | Besondere Studienordnung für den Studiengang Bachelor of Arts in Design der Zürcher Hochschule der Künste |  | 2009-08-01 | 2009-08-01 |
 | [414.263.215](414.263.215%20Besondere%20Studienordnung%20f%C3%BCr%20den%20Master%20of%20Arts%20in%20Design%20der%20Z%C3%BCrcher%20Hochschule%20der%20K%C3%BCnste.md) | Besondere Studienordnung für den Master of Arts in Design der Zürcher Hochschule der Künste |  | 2010-05-01 | 2012-09-01 |
 | [414.263.311](414.263.311%20Besondere%20Studienordnung%20f%C3%BCr%20den%20Bachelor%20of%20Arts%20in%20Vermittlung%20von%20Kunst%20und%20Design%20der%20Z%C3%BCrcher%E2%80%A6.md) | Besondere Studienordnung für den Bachelor of Arts in Vermittlung von Kunst und Design der Zürcher Hochschule der Künste |  | 2009-11-01 | 2014-09-15 |
