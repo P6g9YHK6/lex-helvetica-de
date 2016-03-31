@@ -4,7 +4,7 @@ nr: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 short: "EG ZGB"
 link: "https://www.lexfind.ch/fe/de/tol/22160"
-version_date: "2016-01-01"
+version_date: "2016-04-01"
 type: "Gesetz"
 in_force_since: "2005-06-01"
 source_format: "pdf"
@@ -182,9 +182,7 @@ Die Oberstaatsanwaltschaft ist die zuständige Behörde: 1.[^n52] für Klagen au
 
 Entscheide der zuständigen Direktion betreffend Namensänderung (§ 44 Ziff. 15) können beim Obergericht angefochten werden (§§ 50 und 198 GOG[^n2].
 
-#### § 45 a.[^n53] <a id="art-45a"></a>
-
-#### § 46.[^n53] <a id="art-46"></a>
+§§ 45 a und 46.[^n53]
 
 ### F. Öffentliche Bekanntmachungen[^n52]
 
@@ -897,6 +895,10 @@ Vorbehalten bleiben die besonderen Bestimmungen über die Öffentlichkeit der im
 
 Die öffentliche Beurkundung von Willenserklärungen und die Errichtung öffentlicher Urkunden über Tatbestände und Vorgänge sowie über rechtliche Verhältnisse erfolgen durch den Notar.
 
+##### § 236 a.[^n77] <a id="art-236a"></a>
+
+Wer eine öffentliche Urkunde errichtet, darf davon elektronische Ausfertigungen erstellen.
+
 ##### § 237. <a id="art-237"></a>
 
 <sup>1</sup> Für die öffentliche Beurkundung ist jeder Notar des Kantons zuständig.
@@ -980,6 +982,10 @@ Das Obergericht erlässt durch Verordnung[^n5] nähere Bestimmungen über das Be
 ##### § 250. <a id="art-250"></a>
 
 Die Sicherung des Datums einer Privaturkunde erfolgt durch eine vom Beamten auf die Urkunde zu setzende Bescheinigung, wann und durch wen die Urkunde vorgelegt wurde.
+
+##### § 250 a.[^n77] <a id="art-250a"></a>
+
+Wer zur Vornahme von Beglaubigungen ermächtigt ist, darf die Übereinstimmung einer von ihm erstellten elektronischen Abschrift mit dem Originaldokument auf Papier sowie die Echtheit von Unterschriften elektronisch beglaubigen.
 
 ## Dritter Titel: Übergangs- und Schlussbestimmungen
 
@@ -1264,8 +1270,10 @@ Sind in der Schirmlade einer Vormundschaftsbehörde Wertpapiere hinterlegt, die 
 
 [^n73]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
 
-[^n74]: Aufgehoben durch Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
+[^n74]: Aufgehoben durch Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
 
 [^n75]: Eingefügt durch G vom 25. November 2012 (OS 68, 311; ABl 2010, 2402). In Kraft seit 1. November 2013.
 
-[^n76]: Eingefügt durch Gesetz über das Meldewesen und die Einwohnerregister vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016.
+[^n76]: Eingefügt durch G über das Meldewesen und die Einwohnerregister vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016.
+
+[^n77]: Eingefügt durch G vom 17. August 2015 (OS 71, 88; ABl 2014-10-31). In Kraft seit 1. April 2016.
