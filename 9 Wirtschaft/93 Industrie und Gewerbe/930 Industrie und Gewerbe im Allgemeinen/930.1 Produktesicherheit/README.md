@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [930.111.4](930.111.4%20Verordnung%20%C3%BCber%20das%20Inverkehrbringen%20und%20die%20Markt%C3%BCberwachung%E2%80%A6%20%28Gefahrgutumschliessungsverordnung%2C%20GGUV%29.md) | Verordnung vom 31. Oktober 2012 über das Inverkehrbringen und die Marktüberwachung von Gefahrgutumschliessungen (Gefahrgutumschliessungsverordnung, GGUV) | GGUV | 2013-01-01 | 2013-01-01 ([AS 2012 6607](https://fedlex.data.admin.ch/eli/oc/2012/797)) |
 | [930.111.5](930.111.5%20Verordnung%20des%20WBF%20%C3%BCber%20den%20Vollzug%20der%20Markt%C3%BCberwachung%20nach%20dem%205.%20Abschnitt%E2%80%A6%20%28ZustV-PrSV%29.md) | Verordnung des WBF vom 18. Juni 2010 über den Vollzug der Marktüberwachung nach dem 5. Abschnitt der Verordnung über die Produktesicherheit (ZustV-PrSV) | ZustV-PrSV | 2010-07-01 | 2016-04-20 ([AS 2016 215](https://fedlex.data.admin.ch/eli/oc/2016/25)) |
 | [930.112](930.112%20Verordnung%20%C3%BCber%20die%20Sicherheit%20von%20Aufz%C3%BCgen%20%28Aufzugsverordnung%2C%20AufzV%29.md) | Verordnung vom 25. November 2015 über die Sicherheit von Aufzügen (Aufzugsverordnung, AufzV) | AufzV | 2016-04-20 | 2016-04-20 ([AS 2016 219](https://fedlex.data.admin.ch/eli/oc/2016/26)) |
+| [930.113](930.113%20Verordnung%20%C3%BCber%20die%20Sicherheit%20von%20einfachen%20Druckbeh%C3%A4ltern%20%28Druckbeh%C3%A4lterverordnung%2C%20DBV%29.md) | Verordnung vom 25. November 2015 über die Sicherheit von einfachen Druckbehältern (Druckbehälterverordnung, DBV) | DBV | 2016-04-20 | 2016-04-20 ([AS 2016 227](https://fedlex.data.admin.ch/eli/oc/2016/27)) |
