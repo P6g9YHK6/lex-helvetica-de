@@ -2,12 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [819.121](819.121%20Verordnung%20%C3%BCber%20die%20Sicherheit%20von%20Druckger%C3%A4ten%20%28Druckger%C3%A4teverordnung%29.md) | Verordnung vom 20. November 2002 über die Sicherheit von Druckgeräten (Druckgeräteverordnung) |  | 2003-01-01 | 2015-07-01 ([AS 2015 1903](https://fedlex.data.admin.ch/eli/oc/2015/366)) |
-| [819.13](819.13%20Verordnung%20%C3%BCber%20die%20Sicherheit%20von%20Aufz%C3%BCgen%20%28Aufzugsverordnung%29.md) | Verordnung vom 23. Juni 1999 über die Sicherheit von Aufzügen (Aufzugsverordnung) |  | 1999-08-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [819.14](819.14%20Verordnung%20%C3%BCber%20die%20Sicherheit%20von%20Maschinen%20%28Maschinenverordnung%2C%20MaschV%29.md) | Verordnung vom 2. April 2008 über die Sicherheit von Maschinen (Maschinenverordnung, MaschV) | MaschV | 2009-12-29 | 2011-12-15 ([AS 2011 1755](https://fedlex.data.admin.ch/eli/oc/2011/268)) |
