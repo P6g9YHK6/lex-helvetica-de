@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 218](https://img.shields.io/badge/Erlasse-218-A3261F)
+![Erlasse: 219](https://img.shields.io/badge/Erlasse-219-A3261F)
 
 ## Bereiche
 
@@ -217,6 +217,7 @@
 | [0.142.117.439](0.142.117.439%20Abkommen%20mit%20der%20Tschechischen%20Republik%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20von%20Personen%20mit%20unbefugtem%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 17. September 2009 zwischen der Schweizerischen Eidgenossenschaft und der Tschechischen Republik über die Rückübernahme von Personen mit unbefugtem Aufenthalt in ihrem Hoheitsgebiet (mit Prot.) |  | 2011-06-01 | 2011-06-01 ([AS 2011 2203](https://fedlex.data.admin.ch/eli/oc/2011/299)) |
 | [0.142.117.452](0.142.117.452%20Briefwechsel%20mit%20Thailand%20%C3%BCber%20die%20Aufhebung%20der%20Visumpflicht%20f%C3%BCr%20Inhaber%20von%20Diplomaten%E2%80%A6%20%281990%29.md) | Briefwechsel vom 30. Juli 1990 zwischen der Schweiz und Thailand über die Aufhebung der Visumpflicht für Inhaber von Diplomaten-, Dienst- oder Sonderpässen |  | 1990-08-29 | 1990-08-29 ([AS 1991 1892](https://fedlex.data.admin.ch/eli/oc/1991/1892_1892_1892)) |
 | [0.142.117.542](0.142.117.542%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Trinidad%20und%20Tobago%20%C3%BCber%20die%20gegenseitige%20Aufhebung%E2%80%A6%20%282011%29.md) | Abkommen vom 4. November 2011 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Trinidad und Tobago über die gegenseitige Aufhebung der Visumpflicht für Inhaberinnen und Inhaber eines Diplomatenpasses, offiziellen Passes oder Dienstpasses |  | 2011-12-04 | 2011-12-04 ([AS 2011 6289](https://fedlex.data.admin.ch/eli/oc/2011/886)) |
+| [0.142.117.582](0.142.117.582%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Tunesien%20%C3%BCber%20die%20gegenseitige%20Aufhebung%E2%80%A6%20%282016%29.md) | Abkommen vom 18. Februar 2016 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Tunesien über die gegenseitige Aufhebung der Visumpflicht für Inhaberinnen und Inhaber eines Diplomaten- oder Sonderpasses |  | 2016-04-28 | 2016-04-28 ([AS 2016 1185](https://fedlex.data.admin.ch/eli/oc/2016/224)) |
 | [0.142.117.587](0.142.117.587%20Abkommen%20mit%20der%20Tunesischen%20Republik%20%C3%BCber%20den%20Austausch%20von%20jungen%20Berufsleuten%20%282012%29.md) | Abkommen vom 11. Juni 2012 zwischen der Schweizerischen Eidgenossenschaft und der Tunesischen Republik über den Austausch von jungen Berufsleuten |  | 2014-08-17 | 2014-08-17 ([AS 2014 3367](https://fedlex.data.admin.ch/eli/oc/2014/585)) |
 | [0.142.117.589](0.142.117.589%20Abkommen%20%C3%BCber%20die%20Zusammenarbeit%20im%20Migrationsbereich%20mit%20der%20Tunesischen%20Republik%20%282012%29.md) | Abkommen vom 11. Juni 2012 über die Zusammenarbeit im Migrationsbereich zwischen der Schweizerischen Eidgenossenschaft und der Tunesischen Republik (mit Anhängen) |  | 2014-08-16 | 2014-08-16 ([AS 2014 3371](https://fedlex.data.admin.ch/eli/oc/2014/586)) |
 | [0.142.117.631](0.142.117.631%20Freundschaftsvertrag%20mit%20der%20T%C3%BCrkei%20%281925%29.md) | Freundschaftsvertrag vom 19. September 1925 zwischen der Schweiz und der Türkei |  | 1927-04-23 | 1927-04-23 ([AS 43 98](https://fedlex.data.admin.ch/eli/oc/43/98_106_102)) |
