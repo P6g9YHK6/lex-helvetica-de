@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Erlasse
 
@@ -32,3 +32,5 @@
 | [414.253.825](414.253.825%20Studienordnung%20f%C3%BCr%20den%20Masterstudiengang%20Banking%20and%20Finance%20an%20der%20Z%C3%BCrcher%20Hochschule%E2%80%A6.md) | Studienordnung für den Masterstudiengang Banking and Finance an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2008-11-01 | 2012-02-01 |
 | [414.253.835](414.253.835%20Studienordnung%20f%C3%BCr%20den%20Masterstudiengang%20Wirtschaftsinformatik%20an%20der%20Z%C3%BCrcher%20Hochschule%E2%80%A6.md) | Studienordnung für den Masterstudiengang Wirtschaftsinformatik an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2012-09-01 | 2014-08-01 |
 | [414.253.845](414.253.845%20Studienordnung%20f%C3%BCr%20den%20Masterstudiengang%20Management%20and%20Law%20an%20der%20Z%C3%BCrcher%20Hochschule%20f%C3%BCr%20Angewandte%E2%80%A6.md) | Studienordnung für den Masterstudiengang Management and Law an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2014-03-01 | 2014-03-01 |
+| [414.253.855](414.253.855%20Studienordnung%20f%C3%BCr%20den%20Masterstudiengang%20International%20Business%20an%20der%20Z%C3%BCrcher%20Hochschule%E2%80%A6.md) | Studienordnung für den Masterstudiengang International Business an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2016-05-01 | 2016-05-01 |
+| [414.253.865](414.253.865%20Studienordnung%20f%C3%BCr%20den%20Masterstudiengang%20Accounting%20and%20Controlling%20an%20der%20Z%C3%BCrcher%20Hochschule%E2%80%A6.md) | Studienordnung für den Masterstudiengang Accounting and Controlling an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2016-05-01 | 2016-05-01 |
