@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [854](854%20Verbesserung%20des%20Wohnungsangebotes/) | Verbesserung des Wohnungsangebotes | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📄 <a href="854%20Verbesserung%20des%20Wohnungsangebotes/854.1%20Gesetz%20%C3%BCber%20die%20Verbesserung%20des%20Wohnungsangebotes.md">854.1</a> Gesetz über die Verbesserung des Wohnungsangebotes<br>📄 <a href="854%20Verbesserung%20des%20Wohnungsangebotes/854.13%20Dekret%20%C3%BCber%20die%20Verbesserung%20der%20Wohnverh%C3%A4ltnisse%20in%20Berggebieten.md">854.13</a> Dekret über die Verbesserung der Wohnverhältnisse in Berggebieten<br>📄 <a href="854%20Verbesserung%20des%20Wohnungsangebotes/854.151%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20des%20preisg%C3%BCnstigen%20Mietwohnungsangebots%20%28PMV%29.md">854.151</a> Verordnung über die Förderung des preisgünstigen Mietwohnungsangebots<br>📄 <a href="854%20Verbesserung%20des%20Wohnungsangebotes/854.17%20Dekret%20%C3%BCber%20die%20Wohnbau-%20und%20Eigentumsf%C3%B6rderung.md">854.17</a> Dekret über die Wohnbau- und Eigentumsförderung<br>📄 <a href="854%20Verbesserung%20des%20Wohnungsangebotes/854.171%20Verordnung%20%C3%BCber%20die%20Wohnbau-%20und%20Eigentumsf%C3%B6rderung.md">854.171</a> Verordnung über die Wohnbau- und Eigentumsförderung</details> |
+| [854](854%20Verbesserung%20des%20Wohnungsangebotes/) | Verbesserung des Wohnungsangebotes | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="854%20Verbesserung%20des%20Wohnungsangebotes/854.1%20Gesetz%20%C3%BCber%20die%20Verbesserung%20des%20Wohnungsangebotes.md">854.1</a> Gesetz über die Verbesserung des Wohnungsangebotes<br>📄 <a href="854%20Verbesserung%20des%20Wohnungsangebotes/854.13%20Dekret%20%C3%BCber%20die%20Verbesserung%20der%20Wohnverh%C3%A4ltnisse%20in%20Berggebieten.md">854.13</a> Dekret über die Verbesserung der Wohnverhältnisse in Berggebieten<br>📄 <a href="854%20Verbesserung%20des%20Wohnungsangebotes/854.17%20Dekret%20%C3%BCber%20die%20Wohnbau-%20und%20Eigentumsf%C3%B6rderung.md">854.17</a> Dekret über die Wohnbau- und Eigentumsförderung<br>📄 <a href="854%20Verbesserung%20des%20Wohnungsangebotes/854.171%20Verordnung%20%C3%BCber%20die%20Wohnbau-%20und%20Eigentumsf%C3%B6rderung.md">854.171</a> Verordnung über die Wohnbau- und Eigentumsförderung</details> |
