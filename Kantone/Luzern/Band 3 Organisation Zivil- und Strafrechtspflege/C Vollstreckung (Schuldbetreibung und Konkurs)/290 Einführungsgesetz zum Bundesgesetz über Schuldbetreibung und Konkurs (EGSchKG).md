@@ -4,7 +4,7 @@ nr: "290"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 short: "EGSchKG"
 link: "https://srl.lu.ch/app/de/texts_of_law/290"
-version_date: "2013-06-01"
+version_date: "2016-05-01"
 type: "Gesetz"
 adopted: "1996-10-22"
 in_force_since: "2002-06-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EGSchKG)
 
-vom 22.10.1996 (Stand 01.06.2013)
+vom 22.10.1996 (Stand 01.05.2016)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -80,9 +80,13 @@ beschliesst:
 
 #### § 8 <a id="art-8"></a>
 
-<sup>1</sup> Zur Übernahme und Ausführung von Sachwaltermandaten gemäss SchKG, insbesondere bei der Durchführung gerichtlicher Nachlassverträge und bei Notstundungen, sowie zur Übernahme und Ausführung von Mandaten bei gerichtlich verfügtem Konkursaufschub ist nur zugelassen, wer das luzernische Sachwalterpatent oder ein gleichwertiges Fähigkeitszeugnis eines andern Kantons besitzt.
+<sup>1</sup> Zur Übernahme und Ausführung von Sachwaltermandaten gemäss SchKG[^art_8-1], insbesondere bei der Durchführung gerichtlicher Nachlassverträge und bei Notstundungen, sowie zur Übernahme und Ausführung von Mandaten bei gerichtlich verfügtem Konkursaufschub ist nur zugelassen, wer das luzernische Sachwalterpatent oder einen gleichwertigen Prüfungsausweis besitzt.
 
-<sup>2</sup> Personengesellschaften oder juristische Personen können Sachwaltermandate übernehmen, sofern mindestens ein Patentinhaber das Mandat mitbetreut.
+<sup>2</sup> Zur Übernahme und Ausführung von Sachwaltermandaten bei der Durchführung gerichtlicher Nachlassverträge für Schuldner, die gemäss Artikel 39 Absatz 1 SchKG nicht der Konkursbetreibung unterliegen, und bei einvernehmlichen privaten Schuldenbereinigungen kann auch zugelassen werden, wer sich in anderer Weise über die fachliche Qualifikation für die Aufgabe ausweist.
+
+<sup>3</sup> Personengesellschaften oder juristische Personen können Sachwaltermandate, für die das Sachwalterpatent erforderlich ist, übernehmen, sofern mindestens ein Patentinhaber das Mandat mitbetreut.
+
+[^art_8-1]: SR [281.1](https://db.clex.ch/link/Bund/281.1/de)
 
 ### 1.4
 
@@ -210,7 +214,7 @@ beschliesst:
 
 <sup>1</sup> Die Gebühren und Entschädigungen, welche die Sachwalter für ihre Verrichtungen beziehen können, richten sich nach der Gebührenverordnung zum SchKG.
 
-<sup>2</sup> Soweit die Sachwalter als Parteivertreter tätig sind, gelten die Bestimmungen der Verordnung über die Kosten in den Zivil- und Strafverfahren (Kostenverordnung) vom 10. Juni 1991[^art_23-1] sinngemäss.
+<sup>2</sup> Soweit die Sachwalter als Parteivertreter tätig sind, gelten die Bestimmungen der Kostenverordnung des Kantonsgerichtes[^art_23-1] sinngemäss.
 
 [^art_23-1]: SRL Nr. [265](https://srl.lu.ch/data/265/de)
 
@@ -297,3 +301,7 @@ K 1996 2897 | G 1997 12
 | 10.05.2010 | 01.01.2011 | § 26 | aufgehoben | G 2010 129 |
 | 10.05.2010 | 01.01.2011 | § 27 Abs. 3 | geändert | G 2010 129 |
 | 10.05.2010 | 01.01.2011 | § 28 | aufgehoben | G 2010 129 |
+| 25.01.2016 | 01.05.2016 | § 8 Abs. 1 | geändert | G 2016 67 |
+| 25.01.2016 | 01.05.2016 | § 8 Abs. 2 | geändert | G 2016 67 |
+| 25.01.2016 | 01.05.2016 | § 8 Abs. 3 | eingefügt | G 2016 67 |
+| 25.01.2016 | 01.05.2016 | § 23 Abs. 2 | geändert | G 2016 67 |
