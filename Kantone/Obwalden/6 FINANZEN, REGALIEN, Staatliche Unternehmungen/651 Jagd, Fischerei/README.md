@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [651.113](651.113%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Hegegemeinschaft.md) | Ausführungsbestimmungen über die Hegegemeinschaft |  | 1994-02-01 | 2007-08-01 ([OW OGS 2007, 026 - ABl 2007, 810](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/959/pdf_file)) |
 | [651.114](651.114%20Weisungen%20%C3%BCber%20den%20Treffsicherheitsnachweis.md) | Weisungen über den Treffsicherheitsnachweis |  | 2005-04-01 | 2016-01-01 ([OW OGS 2016, 014 - ABl 2016, 434](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4040/pdf_file)) |
 | [651.115](651.115%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Hegejagd%20auf%20Steinwild.md) | Ausführungsbestimmungen über die Gebühren der Hegejagd auf Steinwild |  | 1991-05-21 | 2016-05-01 ([OW OGS 2016, 028 - ABl 2016, 773](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4054/pdf_file)) |
+| [651.116](651.116%20Weisungen%20%C3%BCber%20die%20Hegejagd%20auf%20Steinwild.md) | Weisungen über die Hegejagd auf Steinwild |  | 2016-05-01 | 2016-05-01 ([OW OGS 2016, 029 - ABl 2016, 775](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4055/pdf_file)) |
 | [651.150](651.150%20Regierungsratsbeschluss%20%C3%BCber%20die%20kantonalen%20Wildruhezonen.md) | Regierungsratsbeschluss über die kantonalen Wildruhezonen |  | 2014-03-20 | 2014-03-20 ([OW OGS 2014, 010 - ABl 2014, 571](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3905/pdf_file)) |
 | [651.2](651.2%20Fischereigesetz%20%28FiG%29.md) | Fischereigesetz | FiG | 1998-01-01 | 2011-01-01 ([OW OGS 2010, 002 - ABl 2010, 178](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/496/pdf_file)) |
 | [651.21](651.21%20Fischereiverordnung%20%28FiV%29.md) | Fischereiverordnung | FiV | 2005-07-01 | 2015-01-01 ([OW OGS 2014, 036 - ABl 2014, 1625](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3931/pdf_file)) |
