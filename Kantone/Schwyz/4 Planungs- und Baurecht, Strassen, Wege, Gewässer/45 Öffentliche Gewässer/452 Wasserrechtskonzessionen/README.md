@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
+![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [452.210](452.210%20Kantonsratsbeschluss%20%C3%BCber%20die%20Erteilung%20einer%20Konzession%20zur%20Ausn%C3%BCtzung%20von%20Z%C3%BCrichseewasser%E2%80%A6.md) | Kantonsratsbeschluss über die Erteilung einer Konzession zur Ausnützung von Zürichseewasser im Etzelwerk |  | 1969-10-28 | 1969-10-28 |
 | [452.220](452.220%20Kantonsratsbeschluss%20%C3%BCber%20eine%20Erg%C3%A4nzung%20der%20Konzession%20zur%20Ausn%C3%BCtzung%20von%20Z%C3%BCrichseewasser%E2%80%A6.md) | Kantonsratsbeschluss über eine Ergänzung der Konzession vom 14. Oktober 1954 zur Ausnützung von Zürichseewasser im Etzelwerk |  | 1969-10-28 | 1969-10-28 |
 | [452.230](452.230%20Kantonsratsbeschluss%20%C3%BCber%20die%20Erneuerung%20der%20Konzession%20zur%20Ausn%C3%BCtzung%20von%20Z%C3%BCrichseewasser%E2%80%A6.md) | Kantonsratsbeschluss über die Erneuerung der Konzession zur Ausnützung von Zürichseewasser im Etzelwerk vom 14. Oktober 1954, ergänzt am 28. Oktober 1969 |  | 1987-05-13 | 1987-05-13 |
+| [452.240](452.240%20Verordnung%20betreffend%20Schutz%20und%20Nutzung%20der%20Hopfr%C3%A4ben.md) | Verordnung betreffend Schutz und Nutzung der Hopfräben |  | 2016-05-01 | 2016-05-01 |
 | [452.310](452.310%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Wasserrechtskonzession%20der%20Spinnerei%20Ibach-Schwyz%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Wasserrechtskonzession der Spinnerei Ibach-Schwyz zur Ausnützung der Wasserkräfte der Muota in Hinteribach |  | 1950-01-19 | 1950-01-19 |
 | [452.310.1](452.310.1%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkr%C3%A4fte%20der%20Muota%20bei%20Hinteribach.md) | Konzession zur Ausnützung der Wasserkräfte der Muota bei Hinteribach |  | 1946-04-23 | 1946-04-23 |
 | [452.320](452.320%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Konzessions%C3%BCbertragung%20f%C3%BCr%20die%20Nutzung%20der%20Wasserkraft%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Konzessionsübertragung für die Nutzung der Wasserkraft an der Muota in Hinteribach von der Spinnerei Ibach an das Elektrizitätswerk des Bezirks Schwyz |  | 2005-05-29 | 2005-05-29 |
