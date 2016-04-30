@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
+![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
 
 ## Erlasse
 
@@ -19,7 +19,7 @@
 | [415.618](415.618%20Verordnung%20%C3%BCber%20den%20Weiterbildungsstudiengang%20DAS%20in%20Psychotraumatologie%20an%20der%20Medizinischen%E2%80%A6.md) | Verordnung über den Weiterbildungsstudiengang DAS in Psychotraumatologie an der Medizinischen Fakultät der Universität Zürich |  | 2007-09-15 | 2014-06-01 |
 | [415.619](415.619%20Verordnung%20%C3%BCber%20den%20Studiengang%20und%20die%20Organisation%20des%20Programms%20%C2%ABDiploma%20of%20Advanced%20Studies%E2%80%A6.md) | Verordnung über den Studiengang und die Organisation des Programms «Diploma of Advanced Studies in Neuropsychology» (DASNP) und «Master of Advanced Studies in Neuropsychology» (MASNP) an der Philosophischen Fakultät der Universität Zürich |  | 2007-11-01 | 2007-11-01 |
 | [415.621](415.621%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20Diploma%20of%20Advanced%20Studies%20in%20Arts%20Administration%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge Diploma of Advanced Studies in Arts Administration und Executive Master in Arts Administration an der Philosophischen und der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich |  | 2010-02-01 | 2010-02-01 |
-| [415.622](415.622%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Applied%20History%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Applied History an der Philosophischen Fakultät der Universität Zürich |  | 2010-02-01 | 2015-07-01 |
+| [415.622](415.622%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Applied%20History%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Applied History an der Philosophischen Fakultät der Universität Zürich |  | 2010-02-01 | 2016-05-01 |
 | [415.623](415.623%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Bibliotheks%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Bibliotheks- und Informationswissenschaft an der Philosophischen Fakultät der Universität Zürich |  | 2010-02-01 | 2015-07-01 |
 | [415.624](415.624%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Spiritualit%C3%A4t%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Spiritualität an der Theologischen Fakultät der Universität Zürich |  | 2010-04-01 | 2010-04-01 |
 | [415.625](415.625%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Bibelwissenschaften%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Bibelwissenschaften an der Theologischen Fakultät der Universität Zürich |  | 2010-04-01 | 2010-04-01 |
@@ -40,3 +40,4 @@
 | [415.643](415.643%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%20und%20DAS%20in%20Entwicklungsp%C3%A4diatrie%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS und DAS in Entwicklungspädiatrie an der Medizinischen Fakultät der Universität Zürich |  | 2012-12-01 | 2012-12-01 |
 | [415.644](415.644%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%20in%20Organizational%20Health%20Development%20sowie%20CAS%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS in Organizational Health Development sowie CAS, DAS und MAS in Work + Health an der Medizinischen Fakultä t der Universität Zürich und der Faculté de biologie et de médecine der Universität Lausanne |  | 2015-04-01 | 2015-04-01 |
 | [415.645](415.645%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%20in%20Client%20Advisory%20sowie%20CAS%2C%20DAS%20und%20MAS%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS in Client Advisory sowie CAS, DAS und MAS in Wealth Management an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich |  | 2015-07-01 | 2015-07-01 |
+| [415.646](415.646%20Verordnung%20%C3%BCber%20den%20Weiterbildungsstudiengang%20MAS%20in%20European%20and%20Chinese%20Business%20Management%E2%80%A6.md) | Verordnung über den Weiterbildungsstudiengang MAS in European and Chinese Business Management an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich |  | 2016-05-01 | 2016-05-01 |
