@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [722.311](722.311%20Verordnung%20betreffend%20die%20Moorlandschaft%20Rothenthurm.md) | Verordnung betreffend die Moorlandschaft Rothenthurm |  | 1988-04-01 | 2014-01-01 |
 | [722.313](722.313%20Verordnung%20zum%20Schutze%20der%20Gebiete%20Schwantenau%2C%20Roblosen%2C%20Breitried%2C%20Sch%C3%BCtzenried%2C%20Oberer%20Sihlsee%E2%80%A6.md) | Verordnung zum Schutze der Gebiete Schwantenau, Roblosen, Breitried, Schützenried, Oberer Sihlsee und Allmig |  | 1994-08-29 | 2014-01-01 |
 | [722.314](722.314%20Verordnung%20betreffend%20Nutzung%20und%20Schutz%20der%20Ibergeregg.md) | Verordnung betreffend Nutzung und Schutz der Ibergeregg |  | 2009-01-01 | 2014-01-01 |
+| [722.315](722.315%20Verordnung%20betreffend%20Schutz%20und%20Nutzung%20der%20Hopfr%C3%A4ben.md) | Verordnung betreffend Schutz und Nutzung der Hopfräben |  | 2016-05-01 | 2016-05-01 |
