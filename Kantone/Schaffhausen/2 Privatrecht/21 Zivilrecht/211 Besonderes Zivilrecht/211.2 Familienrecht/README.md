@@ -13,5 +13,5 @@
 | [211.223](211.223%20Verordnung%20%C3%BCber%20die%20Zusammenarbeit%20in%20der%20Jugendpolitik%20und%20Jugendhilfe.md) | Verordnung über die Zusammenarbeit in der Jugendpolitik und Jugendhilfe |  | 2003-08-01 | 2013-01-01 |
 | [211.224](211.224%20Kantonale%20Pflegekinderverordnung.md) | Kantonale Pflegekinderverordnung | Kantonale Pflegekinderverordnung | 2003-01-01 | 2013-01-01 |
 | [211.231](211.231%20Erbschaftsverordnung%20%28Vormundschafts-%20und%20Erbschaftsverordnung%29.md) | Erbschaftsverordnung | Vormundschafts- und Erbschaftsverordnung | 2001-01-01 | 2016-05-01 |
-| [211.232](211.232%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Erbschaftswesen.md) | Verordnung über die Gebühren im Erbschaftswesen |  | 2004-06-01 | 2013-01-01 |
+| [211.232](211.232%20Erbschaftsgeb%C3%BChrenverordnung.md) | Erbschaftsgebührenverordnung |  | 2004-06-01 | 2016-05-01 |
 | [211.233](211.233%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20und%20den%20Spesenersatz%E2%80%A6%20%28Beistandsentsch%C3%A4digungsverordnung%29.md) | Verordnung über die Entschädigung und den Spesenersatz der Beistände | Beistandsentschädigungsverordnung | 2013-01-01 | 2013-01-01 |
