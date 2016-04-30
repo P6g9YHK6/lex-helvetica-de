@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [713.010](713.010%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%20%28IVHB%29.md) | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe (IVHB) | IVHB | 2010-11-26 | 2010-11-26 ([AG 2011/1-01](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/264/pdf_file)) |
-| [713.100](713.100%20Gesetz%20%C3%BCber%20Raumentwicklung%20und%20Bauwesen%20%28Baugesetz%2C%20BauG%29.md) | Gesetz über Raumentwicklung und Bauwesen | Baugesetz, BauG | 2002-12-01 | 2013-08-01 ([AG 2009 Seiten 237-260](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/812/pdf_file)) |
+| [713.100](713.100%20Gesetz%20%C3%BCber%20Raumentwicklung%20und%20Bauwesen%20%28Baugesetz%2C%20BauG%29.md) | Gesetz über Raumentwicklung und Bauwesen | Baugesetz, BauG | 2002-12-01 | 2016-05-01 ([AG 2016/7-11](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1003/pdf_file)) |
 | [713.112](713.112%20Verordnung%20%C3%BCber%20Landumlegung%2C%20Grenzbereinigung%20und%20Enteignung%20%28LEV%29.md) | Verordnung über Landumlegung, Grenzbereinigung und Enteignung | LEV | 2005-09-01 | 2013-01-01 |
 | [713.115](713.115%20Kantonales%20Reglement%20%C3%BCber%20Ersatzabgaben%20f%C3%BCr%20die%20Befreiung%20von%20der%20Parkplatzerstellungspflicht%20%28EPR%29.md) | Kantonales Reglement über Ersatzabgaben für die Befreiung von der Parkplatzerstellungspflicht | EPR | 1994-04-01 | 2011-09-01 |
 | [713.121](713.121%20Bauverordnung.md) | Bauverordnung | BauV | 2011-09-01 | 2015-01-01 ([AG 2017/9-24](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1136/pdf_file)) |
