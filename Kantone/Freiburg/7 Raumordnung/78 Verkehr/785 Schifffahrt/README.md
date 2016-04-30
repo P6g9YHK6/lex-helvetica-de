@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [785.1](785.1%20Ausf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Binnenschifffahrt%20%28AGBSG%29.md) | Ausführungsgesetz zur Bundesgesetzgebung über die Binnenschifffahrt | AGBSG | 1992-01-01 | 2011-01-01 ([FR 2010_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/323/pdf_file)) |
+| [785.1](785.1%20Ausf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Binnenschifffahrt%20%28AGBSG%29.md) | Ausführungsgesetz zur Bundesgesetzgebung über die Binnenschifffahrt | AGBSG | 1992-01-01 | 2016-05-01 ([FR 2016_111](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4683/pdf_file)) |
 | [785.13](785.13%20Beschluss%20%C3%BCber%20die%20Schifffahrt%20auf%20den%20Fl%C3%BCssen%20und%20Kan%C3%A4len.md) | Beschluss über die Schifffahrt auf den Flüssen und Kanälen |  | 1992-01-01 | 1992-01-01 ([FR BL/AGS 1991 f 898 / d 913](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9947/pdf_file)) |
 | [785.16](785.16%20Beschluss%20%C3%BCber%20die%20Schifffahrtsgeb%C3%BChren.md) | Beschluss über die Schifffahrtsgebühren |  | 1991-10-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [785.21](785.21%20Beschluss%20betreffend%20Beschr%C3%A4nkung%20bzw.%20Verbot%20der%20Schifffahrt%20auf%20gewissen%20Seen.md) | Beschluss betreffend Beschränkung bzw. Verbot der Schifffahrt auf gewissen Seen |  | 1981-04-01 | 2016-02-15 ([FR 2015_135](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4415/pdf_file)) |
