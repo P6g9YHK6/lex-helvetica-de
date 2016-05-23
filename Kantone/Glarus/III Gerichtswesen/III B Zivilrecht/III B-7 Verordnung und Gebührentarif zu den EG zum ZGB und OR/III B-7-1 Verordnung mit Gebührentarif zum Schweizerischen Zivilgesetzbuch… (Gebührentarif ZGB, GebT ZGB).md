@@ -4,7 +4,7 @@ nr: "III B/7/1"
 title: "Verordnung mit Gebührentarif zum Schweizerischen Zivilgesetzbuch und zum Schweizerischen Obligationenrecht"
 short: "Gebührentarif ZGB, GebT ZGB"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.7.1"
-version_date: "2016-01-01"
+version_date: "2016-05-24"
 type: "Dekret"
 adopted: "2022-02-09"
 in_force_since: "2006-05-07"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verordnung mit Gebührentarif zum Schweizerischen Zivilgesetzbuch und zum Schweizerischen Obligationenrecht
 
-Vom 16.02.1949 (Stand 01.01.2016)
+Vom 16.02.1949 (Stand 24.05.2016)
 
 (Erlassen vom Landrat am 16. Februar 1949)
 
@@ -23,80 +23,15 @@ Vom 16.02.1949 (Stand 01.01.2016)
 
 ## 1.1. Allgemeine Bestimmungen
 
-### Art. 1 Zuständigkeit <a id="art-1"></a>
-
-<sup>1</sup> Die sachliche Zuständigkeit der mit der öffentlichen Beurkundung und der Beglaubigung betrauten Personen richtet sich nach den Artikeln 19 und 25 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB).
-
-### Art. 2 Aufsicht <a id="art-2"></a>
-
-<sup>1</sup> Die Geschäftsführung der mit der öffentlichen Beurkundung und der Beglaubigung betrauten Personen steht unter der Aufsicht des Regierungsrates. Er kann persönliche Prüfungen vor nehmen.
-
-### Art. 3 Ausstand <a id="art-3"></a>
-
-<sup>1</sup> Die Urkundspersonen sowie die mit der Beglaubigung beauftragten Personen befinden sich im Ausstand, wenn sie selbst oder ihr Ehegatte am Rechtsgeschäft beteiligt sind, oder wenn ihre Blutsverwandten in gerader Linie, ihre Geschwister oder deren Ehegatten beteiligt sind, oder wenn sie in Vertretung einer Partei die betreffende Urkunde unterzeichnet haben.
-
-### Art. 4 Haftbarkeit <a id="art-4"></a>
-
-<sup>1</sup> Die Urkundspersonen sind für die Richtigkeit der von ihnen beurkundeten Tatsachen und für die Beobachtung der gesetzlichen Formen verantwortlich.
-
-<sup>2</sup> Die Haftbarkeit der mit der Beglaubigung betrauten Personen erstreckt sich lediglich auf die Richtigkeit der Abschrift oder des Auszuges und die Echtheit der Unterschriften.
-
-### Art. 5 Verhinderung am persönlichen Erscheinen <a id="art-5"></a>
-
-<sup>1</sup> Im Falle der Verhinderung am persönlichen Erscheinen hat sich die Urkundsperson oder die mit der Beglaubigung betraute Person auf Verlangen in die Wohnung derjenigen Person zu begeben, deren Willensäusserung zu beurkunden oder deren Unterschrift zu beglaubigen ist und hat hier die Beurkundung bzw. die Beglaubigung vorzunehmen.
+### Art. 1–5 … <a id="art-1"></a> <a id="art-2"></a> <a id="art-3"></a> <a id="art-4"></a> <a id="art-5"></a>
 
 ## 1.2. Öffentliche Beurkundung
 
-### Art. 6 Protokoll <a id="art-6"></a>
-
-<sup>1</sup> Die allgemeine Form für das Protokoll, das über die nach dem Schweizerischen Zivilgesetzbuch (ZGB) und Obligationenrecht (OR) erforderlichen Beurkundungen gemäss Artikel 23 EG ZGB zu führen ist, bestimmt der Regierungsrat. Er lässt das Protokoll den nach Artikel 19 EG ZGB zuständigen Urkundspersonen zum Selbstkostenpreis abgeben.
-
-### Art. 7 Erfordernis der öffentlichen Urkunde <a id="art-7"></a>
-
-<sup>1</sup> Die öffentliche Urkunde muss auf ganzen Bogen deutlich ausgefertigt sein, Ort und Tag der Verhandlung, die genaue und ausreichende Bezeichnung der Parteien, der für sie handelnden Vertreter und der bei der Verhandlung mitwirkenden Personen sowie Erklärungen der Parteien oder ihrer Vertreter enthalten.
-
-<sup>2</sup> Wird in der Erklärung auf ein Schriftstück Bezug genommen und dieses der Urkunde beigeheftet, so bildet es einen Teil der Urkunde.
-
-### Art. 8 Form der Schrift <a id="art-8"></a>
-
-<sup>1</sup> Die Schrift kann in Handschrift, Maschinenschrift oder Druckschrift bestehen; nur die Unterschriften müssen in jedem Falle eigenhändig in Handschrift beigesetzt werden.
-
-<sup>2</sup> Von den mit Schreibmaschine hergestellten Urkunden dürfen ausser dem Original nur ganz deutliche und haltbare Durchschläge öffentlich beurkundet und in amtliche Verwahrung genommen werden.
-
-### Art. 9 Formmängel <a id="art-9"></a>
-
-<sup>1</sup> Die Urkundsperson hat nach bestem Wissen die Parteien über den rechtlichen Inhalt und die Bedeutung der Urkunde zu belehren und sie auf Mängel in der Fassung, tatsächliche Unrichtigkeiten und Widersprüche mit gesetzlichen Bestimmungen aufmerksam zu machen (vgl. Art. 520 ZGB und Art. 21 Schlusssatz EG ZGB).
-
-### Art. 10 Voraussetzungen der öffentlichen Beurkundung <a id="art-10"></a>
-
-<sup>1</sup> Die öffentliche Beurkundung darf erst erfolgen, wenn die Urkundsperson sich davon überzeugt hat und alle rechtlichen Ausweise dafür erbracht sind, dass alle Berechtigten mitgewirkt, dass sie vom Inhalt der Urkunde Kenntnis genommen und darin eigenhändig unterschrieben haben.
-
-<sup>2</sup> Kann eine Person nicht schreiben, so ist es gestattet, die Unterschrift durch ein beglaubigtes Handzeichen zu ersetzen (vgl. Art. 15 OR). Die Urkundsperson hat, vorbehältlich des eidgenössischen Rechts, die Urkunde zuletzt zu unterzeichnen unter Angabe von Ort, Jahr, Monat und Tag sowie mit der Bescheinigung, dass die Urkunde den ihr mitgeteilten Parteiwillen enthalte, den Parteien zur Kenntnis gebracht und von ihnen eigenhändig unterzeichnet worden sei.
-
-### Art. 11 Geschäftsführung <a id="art-11"></a>
-
-<sup>1</sup> Die Beurkundungsprotokolle sind von den Urkundspersonen an sicherem Orte aufzubewahren.
-
-<sup>2</sup> Beim Aufhören des Beurkundungsrechtes, z. B. Amtswechsel, Entzug, Verzicht oder Todesfall sind die Protokolle der Urkundspersonen ihren Amts- oder Geschäftsnachfolgern abzugeben und im Übrigen nach den Weisungen des Regierungsrates in das Landesarchiv abzuliefern.
+### Art. 6–11 … <a id="art-6"></a> <a id="art-7"></a> <a id="art-8"></a> <a id="art-9"></a> <a id="art-10"></a> <a id="art-11"></a>
 
 ## 1.3. Beglaubigung
 
-### Art. 12 Voraussetzungen der Beglaubigung <a id="art-12"></a>
-
-<sup>1</sup> Wer eine Beglaubigung nachsucht, hat sein Begehren bei einer der nach Artikel 25 EG ZGB zuständigen Beamtung persönlich zu stellen und auf deren Verlangen die Identität seiner Person nachzuweisen.
-
-<sup>2</sup> Für die Beglaubigung von Abschriften und Buchauszügen sind die Original-Urkunden und -Bücher zur Vergleichung vorzulegen. Ohne persönliches Erscheinen dürfen von der Staatskanzlei beglaubigt werden:
-
-- a. Firma-Unterschriften, die beim kantonalen Handelsregisteramt niedergelegt sind;
-- b. Unterschriften von Gemeindebeamten, die in amtlicher Stellung bestimmte Tatsachen bezeugen.
-
-### Art. 13 Form der Beglaubigung <a id="art-13"></a>
-
-<sup>1</sup> Wenn die Zweckbestimmung eines Aktenstückes nicht etwas anderes erfordert, soll die Beglaubigung lauten:
-
-- a. in Fällen, in denen die Unterschrift in Gegenwart des Beamten angebracht wird: «Dass N. N. seine Unterschrift in meiner Gegenwart hier beigesetzt hat, bescheinigt: Datum, Amtssiegel oder Stempel, Unterschrift des Beamten.»
-- b. in Fällen, in denen die Unterschrift auf dem Aktenstück schon angebracht ist: «Dass N. N. dem Unterzeichneten erklärt hat, seine Unterschrift sei von ihm eigenhändig angebracht worden, bescheinigt: Datum, Amtssiegel oder Stempel, Unterschrift des Beamten.»
-- c. in Fällen von Artikel 12 Absatz 2 Buchstaben a und b wird bescheinigt: «Gesehen zur Beglaubigung der Unterschrift von N. N. Datum, Amtssiegel oder Stempel, Unterschrift des Beamten.»
+### Art. 12–13 … <a id="art-12"></a> <a id="art-13"></a>
 
 ## 2. Einführung des Grundbuches
 
@@ -434,3 +369,16 @@ N 13 772
 | 20.02.2013 | 01.03.2013 | Art. 40a | eingefügt | SBE 2013 08 |
 | 30.09.2015 | 01.01.2016 | Art. 45 Abs. 1, 2. | geändert | SBE 2015 42 |
 | 30.09.2015 | 01.01.2016 | Art. 45 Abs. 1, 3. | aufgehoben | SBE 2015 42 |
+| 24.05.2016 | 24.05.2016 | Art. 1 | aufgehoben | SBE 2016 11 |
+| 24.05.2016 | 24.05.2016 | Art. 2 | aufgehoben | SBE 2016 11 |
+| 24.05.2016 | 24.05.2016 | Art. 3 | aufgehoben | SBE 2016 11 |
+| 24.05.2016 | 24.05.2016 | Art. 4 | aufgehoben | SBE 2016 11 |
+| 24.05.2016 | 24.05.2016 | Art. 5 | aufgehoben | SBE 2016 11 |
+| 24.05.2016 | 24.05.2016 | Art. 6 | aufgehoben | SBE 2016 11 |
+| 24.05.2016 | 24.05.2016 | Art. 7 | aufgehoben | SBE 2016 11 |
+| 24.05.2016 | 24.05.2016 | Art. 8 | aufgehoben | SBE 2016 11 |
+| 24.05.2016 | 24.05.2016 | Art. 9 | aufgehoben | SBE 2016 11 |
+| 24.05.2016 | 24.05.2016 | Art. 10 | aufgehoben | SBE 2016 11 |
+| 24.05.2016 | 24.05.2016 | Art. 11 | aufgehoben | SBE 2016 11 |
+| 24.05.2016 | 24.05.2016 | Art. 12 | aufgehoben | SBE 2016 11 |
+| 24.05.2016 | 24.05.2016 | Art. 13 | aufgehoben | SBE 2016 11 |
