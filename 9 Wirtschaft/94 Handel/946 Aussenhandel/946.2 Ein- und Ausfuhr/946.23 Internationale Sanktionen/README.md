@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Erlasse
 
@@ -17,7 +17,6 @@
 | [946.231.123.6](946.231.123.6%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20Zentralafrikanischen%20Republik.md) | Verordnung vom 14. März 2014 über Massnahmen gegenüber der Zentralafrikanischen Republik |  | 2014-03-15 | 2016-03-04 ([AS 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
 | [946.231.127.6](946.231.127.6%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20Demokratischen%20Volksrepublik%20Korea.md) | Verordnung vom 18. Mai 2016 über Massnahmen gegenüber der Demokratischen Volksrepublik Korea |  | 2016-05-18 | 2016-05-18 ([AS 2016 1459](https://fedlex.data.admin.ch/eli/oc/2016/280)) |
 | [946.231.128.9](946.231.128.9%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%20gewisse%20Personen%20aus%20C%C3%B4te%20d%27Ivoire.md) | Verordnung vom 19. Januar 2011 über Massnahmen gegen gewisse Personen aus Côte d'Ivoire |  | 2011-01-19 | 2013-01-22 ([AS 2013 331](https://fedlex.data.admin.ch/eli/oc/2013/56)) |
-| [946.231.13](946.231.13%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20C%C3%B4te%20d%27Ivoire.md) | Verordnung vom 19. Januar 2005 über Massnahmen gegenüber Côte d'Ivoire |  | 2005-01-20 | 2016-03-04 ([AS 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
 | [946.231.132.1](946.231.132.1%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%20gewisse%20Personen%20aus%20der%20Arabischen%20Republik%20%C3%84gypten.md) | Verordnung vom 2. Februar 2011 über Massnahmen gegen gewisse Personen aus der Arabischen Republik Ägypten |  | 2011-02-11 | 2014-02-11 ([AS 2013 5497](https://fedlex.data.admin.ch/eli/oc/2013/878)) |
 | [946.231.132.9](946.231.132.9%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Eritrea.md) | Verordnung vom 3. Februar 2010 über Massnahmen gegenüber Eritrea |  | 2010-02-04 | 2016-03-04 ([AS 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
 | [946.231.138.1](946.231.138.1%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Guinea.md) | Verordnung vom 24. Februar 2010 über Massnahmen gegenüber Guinea |  | 2010-02-25 | 2014-12-01 ([AS 2014 3709](https://fedlex.data.admin.ch/eli/oc/2014/644)) |
