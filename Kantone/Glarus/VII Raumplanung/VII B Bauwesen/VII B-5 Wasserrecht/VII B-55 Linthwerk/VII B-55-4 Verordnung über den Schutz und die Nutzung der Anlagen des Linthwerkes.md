@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII B/55/4"
 title: "Verordnung über den Schutz und die Nutzung der Anlagen des Linthwerkes"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-B.55.4"
-version_date: "2004-01-01"
+version_date: "2016-05-27"
 type: "Interkantonale Vereinbarung"
 adopted: "2003-11-20"
 in_force_since: "2004-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über den Schutz und die Nutzung der Anlagen des Linthwerkes
 
-Vom 20.11.2003 (Stand 01.01.2004)
+Vom 20.11.2003 (Stand 27.05.2016)
 
 Die Linthkommission,
 
@@ -69,7 +69,9 @@ verordnet:
 
 <sup>1</sup> Das Betreten der Anlagen des Linthwerkes und das Baden ist ohne Bewilligung gestattet.
 
-<sup>2</sup> Zum Schutz der Anlagen des Linthwerkes oder von Personen sowie aus Gründen des Naturschutzes usw. kann der Linthingenieur für bestimmte Bereiche ein Betretungs- und Badeverbot erlassen.
+<sup>2</sup> Vorbehalten bleiben rechtsgültig ausgeschiedene Naturschutzgebiete, die ein Betretungs- oder Badeverbot beinhalten.
+
+<sup>3</sup> Zum Schutz der Anlagen des Linthwerkes oder von Personen sowie aus Gründen des Naturschutzes usw. kann der Linthingenieur für bestimmte Bereiche ein Betretungs- und Badeverbot erlassen.
 
 ### Art. 7 Landwirtschaftliche Nutzung <a id="art-7"></a>
 
@@ -77,11 +79,15 @@ verordnet:
 
 <sup>2</sup> Im Rahmen der landwirtschaftlichen Pachtverträge können Auflagen über Nutzungseinschränkungen vereinbart werden.
 
+<sup>3</sup> Auflagen und Nutzungsbeschränkungen gemäss den landwirtschaftlichen Pachtverträgen gehen weiteren Abmachungen vor. Zusätzliche Abmachungen erfordern die Zustimmung des Linthingenieurs.
+
 ## 3. Konzessionen
 
 ### Art. 8 Voraussetzungen <a id="art-8"></a>
 
 <sup>1</sup> Die Konzession kann erteilt werden, wenn die geplante Nutzung die Anlagen des Linthwerkes nicht beeinträchtigt, einwandfrei und umweltverträglich erfolgt und ihr keine anderen überwiegenden öffentlichen Interessen entgegenstehen.
+
+<sup>2</sup> Für geringfügige und vorübergehende Nutzungen kann anstelle der Konzession auf Zusehen hin eine Bewilligung durch die Linthverwaltung erteilt werden, sofern die Gesetzgebung des Standortkantons dies zulässt.
 
 ### Art. 9 Wirkungen <a id="art-9"></a>
 
@@ -159,9 +165,9 @@ verordnet:
 
 <sup>1</sup> Verfahren nach anderen eidgenössischen oder kantonalen Erlassen bleiben vorbehalten.
 
-<sup>2</sup> Der Gesuchsteller muss dafür besorgt sein, dass die weiteren für die konzessions- oder bewilligungspflichtige Tätigkeit erforderlichen Verfahren durchgeführt werden.
+<sup>2</sup> Die verschiedenen Verfahren sind zu koordinieren.
 
-<sup>3</sup> Die verschiedenen Verfahren sind zu koordinieren.
+<sup>3</sup> Für die Koordination der Verfahren ist der jeweilige Standortkanton zuständig.
 
 ### Art. 20 Koordinationsverfahren <a id="art-20"></a>
 
@@ -171,9 +177,9 @@ verordnet:
 
 ### Art. 21 Auflage und Publikation <a id="art-21"></a>
 
-<sup>1</sup> Das Konzessions- oder Bewilligungsgesuch wird zusammen mit dem Gesuch für das baurechtliche Bewilligungsverfahren in den betroffenen Gemeinden während der im Standortkanton für das baurechtliche Bewilligungsverfahren verlangten Dauer öffentlich aufgelegt. Die Linthverwaltung veranlasst die Publikation des Konzessions- oder Bewilligungsgesuches im Amtsblatt der betroffenen Kantone.
+<sup>1</sup> Das Konzessions- oder Bewilligungsgesuch wird zusammen mit dem Gesuch für das baurechtliche Bewilligungsverfahren in den betroffenen Gemeinden während der im Standortkanton für das baurechtliche Bewilligungsverfahren verlangten Dauer öffentlich aufgelegt. Die Gemeinde oder die zuständige kantonale Amtsstelle veranlasst die Publikation des Konzessions- oder Bewilligungsgesuches im Amtsblatt der betroffenen Kantone.
 
-<sup>2</sup> Ist für die konzessionspflichtige Nutzung kein baurechtliches Bewilligungsverfahren erforderlich, so legt die Linthverwaltung das Konzessionsgesuch in den beteiligten Gemeinden während 30 Tagen öffentlich auf. Sie veranlasst die Publikation des Konzessionsgesuches im Amtsblatt der betroffenen Kantone.
+<sup>2</sup> Ist für die konzessionspflichtige Nutzung kein baurechtliches Bewilligungsverfahren erforderlich, so legt die zuständige kantonale Amtsstelle das Konzessionsgesuch in den beteiligten Gemeinden während 30 Tagen öffentlich auf. Sie veranlasst die Publikation des Konzessionsgesuches im Amtsblatt der betroffenen Kantone, soweit dies erforderlich ist.
 
 ### Art. 22 Einsprache <a id="art-22"></a>
 
@@ -272,3 +278,11 @@ SBE IX/2 48
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 20.11.2003 | 01.01.2004 | Erlass | Erstfassung | SBE IX/2 48 |
+| 17.03.2016 | 27.05.2016 | Art. 6 Abs. 2 | geändert | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 6 Abs. 3 | eingefügt | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 7 Abs. 3 | eingefügt | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 8 Abs. 2 | eingefügt | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 19 Abs. 2 | geändert | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 19 Abs. 3 | geändert | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 21 Abs. 1 | geändert | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 21 Abs. 2 | geändert | SBE 2016 10 |
