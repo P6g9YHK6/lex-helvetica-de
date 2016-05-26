@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [653](653%20Automatischer%20Informationsaustausch%20in%20Steuersachen/) | Automatischer Informationsaustausch in Steuersachen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="653%20Automatischer%20Informationsaustausch%20in%20Steuersachen/653.1%20Bundesgesetz%20%C3%BCber%20den%20internationalen%20automatischen%20Informationsaustausch%20in%20Steuersachen%20%28AIAG%29.md">653.1</a> Bundesgesetz vom 18. Dezember 2015 über den internationalen automatischen Informationsaustausch in Steuersachen (AIAG)</details> |
 
 ## Erlasse
 
