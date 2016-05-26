@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII B/55/5"
 title: "Verordnung über die Benutzung der Strassen des Linthwerkes"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-B.55.5"
-version_date: "2004-01-01"
+version_date: "2016-05-27"
 type: "Interkantonale Vereinbarung"
 adopted: "2003-11-20"
 in_force_since: "2004-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Benutzung der Strassen des Linthwerkes
 
-Vom 20.11.2003 (Stand 01.01.2004)
+Vom 20.11.2003 (Stand 27.05.2016)
 
 Die Linthkommission,
 
@@ -24,7 +24,7 @@ verordnet:
 
 ## Art. 1 Fahrverbote <a id="art-1"></a>
 
-<sup>1</sup> Auf den Damm- und Flurstrassen des Linthwerks besteht ein generelles Fahrverbot für Motorfahrzeuge. Ausgenommen davon ist die Gäsistrasse, von Flechsen bis Parkplatz Gäsi (Gemeinde Filzbach).
+<sup>1</sup> Auf den Damm- und Flurstrassen des Linthwerks besteht ein generelles Fahrverbot für Motorfahrzeuge. Ausgenommen davon ist die Gäsistrasse, von Flechsen bis Parkplatz Gäsi (Gemeinde Glarus Nord).
 
 <sup>2</sup> Diese Fahrverbote sind entsprechend signalisiert.
 
@@ -36,7 +36,8 @@ verordnet:
 - b. Dienstfahrten von Polizei, Sanität und Schadendiensten;
 - c. Fahrten im Rahmen von Notstandshandlungen;
 - d. Fahrten von Ärzten und Tierärzten in Erfüllung ihrer beruflichen Tätigkeit;
-- e. Dienstfahrten der Pächter und deren Hilfspersonen als Zufahrt zu den land- und forstwirtschaftlichen Grundstücken.
+- e. Dienstfahrten der Pächter und deren Hilfspersonen als Zufahrt zu den land- und forstwirtschaftlichen Grundstücken;
+- f. Dienstfahrten der Wildhüter, Jagdaufseher, Fischereiaufseher und Förster.
 
 ## Art. 3 Ausnahmen für bewilligungspflichtige Benützung <a id="art-3"></a>
 
@@ -68,6 +69,8 @@ verordnet:
 
 <sup>2</sup> Diese Reitverbote sind entsprechend signalisiert.
 
+<sup>3</sup> Der Linthingenieur kann bei ungünstigen Strassenverhältnissen das Reiten für bestimmte Zeiten verbieten oder einschränken.
+
 ## Art. 7 Haftung <a id="art-7"></a>
 
 <sup>1</sup> Das Linthwerk haftet nicht für Schäden, die bei der Benutzung der Strassen entstanden sind.
@@ -78,9 +81,9 @@ verordnet:
 
 <sup>2</sup> Der Linthingenieur veranlasst die notwendigen Verkehrsbeschränkungen. Die Signalisation erfolgt in Zusammenarbeit mit den Polizeiorganen.
 
-## Art. 9 Übergangsbestimmung <a id="art-9"></a>
+<sup>3</sup> Wer den Vorschriften dieser Verordnung zuwiderhandelt, wird verzeigt.
 
-<sup>1</sup> Bestehende Fahrbewilligungen behalten ihre Gültigkeit bis 31. Dezember 2004.
+## Art. 9 … <a id="art-9"></a>
 
 ## Art. 10 Inkrafttreten <a id="art-10"></a>
 
@@ -93,3 +96,9 @@ SBE IX/2 59
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 20.11.2003 | 01.01.2004 | Erlass | Erstfassung | SBE IX/2 59 |
+| 17.03.2016 | 27.05.2016 | Art. 1 Abs. 1 | geändert | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 2 Abs. 1, e. | geändert | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 2 Abs. 1, f. | eingefügt | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 6 Abs. 3 | eingefügt | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 8 Abs. 3 | eingefügt | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 9 | aufgehoben | SBE 2016 10 |
