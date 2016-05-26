@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII D/41/4"
 title: "Verordnung über die Schifffahrt auf dem Linthkanal"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-D.41.4"
-version_date: "2004-01-01"
+version_date: "2016-05-27"
 type: "Interkantonale Vereinbarung"
 adopted: "2003-11-20"
 in_force_since: "2004-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Schifffahrt auf dem Linthkanal
 
-Vom 20.11.2003 (Stand 01.01.2004)
+Vom 20.11.2003 (Stand 27.05.2016)
 
 Die Linthkommission,
 
@@ -60,7 +60,7 @@ verordnet:
 
 <sup>1</sup> Die Bewilligungsgebühr beträgt 100 Franken.
 
-## 3. Besondere Verkehrsregeln
+## 3. Besondere Verkehrsregeln für Motorschiffe
 
 ### Art. 6 Höchstgeschwindigkeit <a id="art-6"></a>
 
@@ -105,7 +105,9 @@ verordnet:
 
 <sup>1</sup> Die zuständigen Polizeiorgane und der Linthingenieur vollziehen diese Verordnung und kontrollieren die Schifffahrt auf dem Linthkanal.
 
-<sup>2</sup> Der Linthingenieur sowie die Schifffahrtskontrolle des zuständigen Uferkantons sind über die Erledigung von Strafverfahren gegen Schiffsführerinnen und Schiffsführer zu orientieren.
+<sup>2</sup> Der Linthingenieur sowie die Schifffahrtskontrolle des zuständigen Uferkantons sind über die Erledigung von Strafverfahren gegen Schiffsführer zu orientieren.
+
+<sup>3</sup> Wer den Vorschriften dieser Verordnung zuwiderhandelt, wird verzeigt.
 
 ### Art. 13 Inkrafttreten <a id="art-13"></a>
 
@@ -120,3 +122,6 @@ SBE IX/2 56
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 20.11.2003 | 01.01.2004 | Erlass | Erstfassung | SBE IX/2 56 |
+| 17.03.2016 | 27.05.2016 | Titel 3. | geändert | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 12 Abs. 2 | geändert | SBE 2016 10 |
+| 17.03.2016 | 27.05.2016 | Art. 12 Abs. 3 | eingefügt | SBE 2016 10 |
