@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -22,9 +22,8 @@
 | [234.17](234.17%20Anstellungsordnung%20f%C3%BCr%20Dozenten%2C%20Assistenten%2C%20Verwaltungs-%20und%20Betriebspersonal%20des%20Neu-Technikums%E2%80%A6.md) | Anstellungsordnung für Dozenten, Assistenten, Verwaltungs- und Betriebspersonal des Neu-Technikums Buchs |  | 2005-01-01 | 2005-01-01 |
 | [234.21](234.21%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Regierungsbeschlusses%20%C3%BCber%20den%20Beitritt%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zur Vereinbarung über die Hochschule Rapperswil |  | 2001-11-01 | 2016-05-03 |
 | [234.210](234.210%20Regierungsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20Rapperswil.md) | Regierungsbeschluss über den Beitritt zur Vereinbarung über die Hochschule Rapperswil |  | 2016-05-03 | 2016-05-03 |
-| [234.211](234.211%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20Rapperswil.md) | Vereinbarung über die Hochschule Rapperswil |  | 2001-10-01 | 2001-10-01 |
+| [234.211](234.211%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20Rapperswil.md) | Vereinbarung über die Hochschule Rapperswil |  | 2001-10-01 | 2016-06-01 |
 | [234.22](234.22%20Reglement%20%C3%BCber%20Organisation%20und%20Betrieb%20des%20Interkantonalen%20Technikums%20Rapperswil%20%28Ingenieurschule%29.md) | Reglement über Organisation und Betrieb des Interkantonalen Technikums Rapperswil (Ingenieurschule) |  | 1977-01-01 | 1977-07-01 |
-| [234.221](234.221%20Verordnung%20%C3%BCber%20Organisation%20und%20Verfahren%20der%20Rekurskommission%20des%20Interkantonalen%E2%80%A6%20%28Ingenieurschule%29.md) | Verordnung über Organisation und Verfahren der Rekurskommission des Interkantonalen Technikums Rapperswil (Ingenieurschule) |  | 1980-06-11 | 1980-06-11 |
 | [234.23](234.23%20Interkantonale%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digungen%20an%20die%20Mitglieder%E2%80%A6%20%28Ingenieurschule%29.md) | Interkantonale Verordnung über die Entschädigungen an die Mitglieder des Technikumsrates und der Rekurskommission des Interkantonalen Technikums Rapperswil (Ingenieurschule) |  | 1974-07-01 | 1974-08-19 |
 | [234.25](234.25%20Reglement%20%C3%BCber%20die%20Finanzkontrolle%20des%20Interkantonalen%20Technikums%20Rapperswil%20%28Ingenieurschule%29.md) | Reglement über die Finanzkontrolle des Interkantonalen Technikums Rapperswil (Ingenieurschule) |  | 1973-07-01 | 1973-07-01 |
 | [234.291](234.291%20Kantonsratsbeschluss%20%C3%BCber%20den%20Neubau%20des%20Forschungszentrums%20der%20Hochschule%20f%C3%BCr%20Technik%20Rapperswil.md) | Kantonsratsbeschluss über den Neubau des Forschungszentrums der Hochschule für Technik Rapperswil |  | 2012-09-24 | 2012-09-24 |
