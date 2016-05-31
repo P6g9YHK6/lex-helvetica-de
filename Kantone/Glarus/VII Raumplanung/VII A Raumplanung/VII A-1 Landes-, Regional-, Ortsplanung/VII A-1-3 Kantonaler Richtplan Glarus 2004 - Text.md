@@ -3,110 +3,66 @@ canton: "GL"
 nr: "VII A/1/3"
 title: "Kantonaler Richtplan Glarus 2004 - Text"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-A.1.3"
-version_date: "2012-10-24"
+version_date: "2016-06-01"
 type: "Anderes"
 adopted: "2018-10-30"
 in_force_since: "2007-12-18"
 source_format: "pdf"
 ---
 
-#    
+Regierungsrat
 
-##      
+# Kantonaler Richtplan Glarus 2004
 
-  
+## Stand der Richtplanung
 
-  
+## Erlass durch den Genehmigung durch Genehmigung durch Bemerkungen: Regierungsrat: den Landrat: den Bundesrat: 
 
-  
+## 17.8.2004, 26.4.2005, 27.4.2005, 26.4.2006
 
-  !" #  $%&
-' 
+## Sachbereich Verkehr
 
-()  *+
-+,&%,# 
+## 16.11.2010, 24.8.2011, Kapitel E2
 
-## 
-    *
-  *
-  *
-  !" #   
-'
--" %
+## Kapitel L1-3, L5-1, E4-1 
 
-( *+
-  +,&%,#   
-    *
-  ./,
-.  !" #  -" %
-( *+
-+,&%)  ,#
+## Führungsgremium Richtplan Glarus 2004
 
-##    
+## (tätig vom März 1998 bis Dezember 2000)
 
-### 0 &%0..
-#
+## Pankraz Freitag, Regierungsrat, Vorsitz des Führungsgremiums
 
-## 1,"2 
-3, !% 425 ,
+## Kurt Gilgen, Professor für Raumplanung, HSR Rapperswil, Beratung
 
-## ( 6*,
-1%7%753*,,
-8339*
-: ,
+## Fritz Marti, Präsident der Gemeindepräsidentenkonferenz
 
-## 2  
-4*104, 46,404, ,"%,7,
+## Dr. Peter Bachmann, Leiter Amt für Landwirtschaft
 
-## 1 : ,,
-;  75;,49  7 
+## Peter Bossi, Leiter Hochbauamt
 
-## 1 :%
-; 8%  
+## Adolf Hauser, Vorsteher Fachstelle Raumplanung
 
-## 4%*78
-!%  2  **3*,,
+## Lilly Jenny, Sekretariat Baudirektion, Protokoll
 
-## ;**</,,<
-"  :4" %,
-1% %"%**
+## Heinz Martinelli, Leiter kant. Wirtschaftsförderung
 
-## 8, ,**
-; ", =  7 7>4, 
+## Inhaltsverzeichnis
 
-## 
-
-## :  
-3*,2?':1
-
-##  48
-3 ,90* , $%*=
-4*  " ,+@8'A'2?   %,3, 9"*,6 @. 1% 7 
- 2.   *,
- ,7%B %,  C8
-: 999 %, 
-
-## 
- !
-
-
-## " # $  % &
+## 0) Allgemeine Erläuterungen 0 - 1
 
 ### 01 Verfahren der Richtplanüberarbeitung 0 - 1
 
 ### 02 Aufbau des Richtplans 0 - 3
 
-## #" !
- !   # % &
+## A) Kennzahlen zum Kanton Glarus A - 1
 
 ## A1 Geographie A - 1 A2 Wohnbevölkerung A - 2 A3 Beschäftigung und Wirtschaftsentwicklung A - 3 A4 Struktur der Bodennutzung A - 5 
 
-## " !  $
- '(  % &
+## G) Grundzüge der räumlichen Entwicklung G - 1
 
 ## G1 Räumliche Gliederung G - 1 G2 Übergeordnete Hauptziele G - 1 G3 Wirtschaftspolitische räumliche Schwerpunktstrategie G - 5 
 
-## )" ) ) % &
+## S) Siedlung S - 1
 
 ## S1 Siedlungsentwicklung S - 1
 
@@ -138,10 +94,7 @@ S3-5 Denkmalpflege S - 18
 
 S3-6 Archäologie S - 19
 
-##     
-
-## *" *(
- * % &
+## V) Verkehr V - 1
 
 ## V0 Vorbemerkungen V - 1
 
@@ -149,9 +102,7 @@ S3-6 Archäologie S - 19
 
 V1-1  Das öffentliche Verkehrsangebot V - 3
 
-V1-2  Die Bahnlinie von Ziegelbrücke bis Linthal bleibt das Rückgrat des
-
-öffentlichen Verkehrs V - 4
+V1-2  Die Bahnlinie von Ziegelbrücke bis Linthal bleibt das Rückgrat des öffentlichen Verkehrs V - 4
 
 V1-3  Kontinuierliche Optimierung des Bus-Systems V - 7
 
@@ -193,8 +144,7 @@ V5-1  Flugplatz und Gebirgslandeplätze V - 25
 
 V6-1  Schifffahrt, Bootsliegeplätze V - 27
 
-## " +  
-,  % &
+## L) Natur und Landschaft L - 1
 
 ## L1 Landwirtschaftsgebiet L - 1
 
@@ -204,53 +154,51 @@ L1-2  Landwirtschaftliche Vorranggebiete L - 3
 
 L1-3 Fruchtfolgeflächen L - 5
 
-L1-4 Gebiete für Bauten und Anlagen, die über eine innere L - 6
+L1-4 Gebiete für Bauten und Anlagen, die über eine innere L - 8
 
 Aufstockung hinausgehen (Speziallandwirtschaftszonen)
 
-## L2 Tourismus und Erholung L - 8
+## L2 Tourismus und Erholung L - 10
 
-L2-1  Touristische Intensiv-, Extensiv- und Ausschlussgebiete L - 9
+L2-1  Touristische Intensiv-, Extensiv- und Ausschlussgebiete L - 11
 
-## L3 Sport L - 13
+## L3 Sport L - 15
 
-L3-1  Sportanlagen von regionaler und nationaler Bedeutung L - 13
+L3-1  Sportanlagen von regionaler und nationaler Bedeutung L - 15
 
-L3-2 Besondere Freizeitanlagen L - 14
+L3-2 Besondere Freizeitanlagen L - 16
 
-## L4 Natur- und Landschaftsschutz L - 16
+## L4 Natur- und Landschaftsschutz L – 18
 
-L4-1  Naturschutzgebiete L - 16
+L4-1  Naturschutzgebiete L - 18
 
-L4-2  Landschaften von regionaler und nationaler Bedeutung L - 19
+L4-2  Landschaften von regionaler und nationaler Bedeutung L - 21
 
-L4-3 Natur- und Landschaftsschutz L - 20
+L4-3 Natur- und Landschaftsschutz L - 22
 
-L4-4  Ruhegebiete für Wildtiere L - 21
+L4-4  Ruhegebiete für Wildtiere L - 23 L4-5  Wildtierkorridore und Wildwechselgebiete L - 25
 
-L4-5  Wildtierkorridore und Wildwechselgebiete L - 23
+L4-6  Jagdbanngebiete L - 27
 
-L4-6  Jagdbanngebiete L - 25
-
-L4-7  Besonders wertvolle Gebiete des Hochgebirges L - 26
+L4-7  Besonders wertvolle Gebiete des Hochgebirges L - 28
 
 Weltnaturerbe „Glarner Hauptüberschiebung“
 
-## L5 Gewässer L - 27
+## L5 Gewässer L - 29
 
-L5-1  Schutz der Gewässer L - 27
+L5-1  Schutz der Gewässer L - 29
 
-## L6 Wald L - 29
+## L6 Wald L - 31
 
-L6-1  Erhaltung der Schutz-, Wohlfahrts- und Nutzfunktion L - 29
+L6-1  Erhaltung der Schutz-, Wohlfahrts- und Nutzfunktion L - 31
 
-## L7 Naturgefahren L - 31
+## L7 Naturgefahren L - 33
 
-L7-1 Gefahrengebiete L - 31
+L7-1 Gefahrengebiete L - 33
 
-L7-2 Hochwasserschutz L - 34
+L7-2 Hochwasserschutz L - 36
 
-## " *  - ' !  % &
+## E) Versorgung und Entsorgung, weitere Raumnutzungen E - 1
 
 ## E1 Siedlungswasserwirtschaft E - 1
 
@@ -286,184 +234,71 @@ E4-1  Versorgung mit Steinen und Erden E - 23
 
 E5-1  Militärische Bauten und Anlagen E - 25
 
-E5-2  300-Meter-Schiessanlagen von regionaler Bedeutung E - 27
+E5-2  300-Meter-Schiessanlagen von regionaler Bedeutung E - 26
 
-E5-3  Mobilfunk-Basisstationen E - 29
+E5-3  Mobilfunk-Basisstationen E - 28
 
-## E6 Störfallvorsorge E - 30
+## E6 Störfallvorsorge E - 29
 
-## #
-  !
+## Anhang: Grundlagenverzeichnis
 
+## Richtplankarte
 
-## (
+## 0) Allgemeine Erläuterungen
 
-##  .   &/0 # &
+### 01 Verfahren der Richtplanüberarbeitung
 
-##   
+Der Regierungsrat des Kantons Glarus hat 1996 beschlossen, den rechtsgültigen Richtplan von 1988 einer Gesamtrevision zu unterziehen und auf die aktuellen Grundlagen, Bedürfnisse und Zielrichtungen des Kantons, der Regionen und Gemeinden auszurichten. Die Überarbeitung des Richtplans des Kantons Glarus richtet sich nach Art. 6 Raumplanungs- und Baugesetz.
 
+## Vorgabe Raumplanungs- Verfahren Richtplanüberarbeitung und Baugesetz 
 
-   
- 
- 
-
-
-Der Regierungsrat des Kantons Glarus hat 1996 beschlossen, den rechtsgültigen Richtplan von 1988
-
-einer Gesamtrevision zu unterziehen und auf die aktuellen Grundlagen, Bedürfnisse und Zielrichtun-
-
-gen des Kantons, der Regionen und Gemeinden auszurichten. Die Überarbeitung des Richtplans des
-
-Kantons Glarus richtet sich nach Art. 6 Raumplanungs- und Baugesetz.
-
-##  
-
-
-  
-
- 
-
-
-## #'('  
-
-
+## Art. 6.1 Entwurf der Baudirektion <a id="art-6"></a>
 
 Das Departement Bau und
 
-## 
+## Erster Schritt: Juli 1998 bis August 2000
 
- !!"#
+Umwelt erarbeitet die Entwürfe Unter Leitung des Baudirektors hat ein Führungsgremium, unterstützt für den Richtplan sowie für durch das beauftragte Planungsbüro, den ersten RP-Entwurf erarbeiallfällige Anpassungen und tet. Überarbeitungen in Zusammenarbeit mit den Regional-
 
-$%%%
+## Zweiter Schritt: September 2000 bis August 2001
 
-Umwelt erarbeitet die Entwürfe
+planungsgruppen und den Gemeinden. Interne Vernehmlassung bei den Direktionen und Fachstellen der kantonalen Verwaltung und bei den beiden Regionalplanungsgruppen. Der Richtplan wurde anschliessend überarbeitet.
 
-Unter Leitung des Baudirektors hat ein Führungsgremium, unterstützt für den Richtplan sowie für
+## Dritter Schritt: September 2001 bis Dezember 2001
 
-durch das beauftragte Planungsbüro, den ersten RP-Entwurf erarbeiallfällige Anpassungen und
+Die Baudirektion legte im Rahmen einer Vernehmlassung den Entwurf den Gemeinden, Regionalplanungsgruppen, den Nachbarkantonen und dem Bundesamt für Raumentwicklung vor.
 
-tet. Überarbeitungen in Zusam-
+## Vierter Schritt: Überarbeitung Januar 2002 bis Juli 2003
 
-menarbeit mit den Regional-
-
-## &$%%%#
-
-$%% 
-
-planungsgruppen und den
-
-Gemeinden. Interne Vernehmlassung bei den Direktionen und Fachstellen der
-
-kantonalen Verwaltung und bei den beiden Regionalplanungsgrup-
-
-pen. Der Richtplan wurde anschliessend überarbeitet.
-
-## )$%% )$%% 
-
-Die Baudirektion legte im Rahmen einer Vernehmlassung den Ent-
-
-wurf den Gemeinden, Regionalplanungsgruppen, den Nachbarkan-
-
-tonen und dem Bundesamt für Raumentwicklung vor.
-
-## *
-
-$%%$
-
-$%%+
-
-Die Vernehmlassung wurde umfassend ausgewertet und der Richt-
-
-plan entsprechend angepasst. Zum Themenbereich Tourismusent-
-
-wicklung wurde eine Arbeitsgruppe einberufen und mit den betroffe-
-
-nen Gemeinden wurden Gespräche geführt.
+Die Vernehmlassung wurde umfassend ausgewertet und der Richtplan entsprechend angepasst. Zum Themenbereich Tourismusentwicklung wurde eine Arbeitsgruppe einberufen und mit den betroffenen Gemeinden wurden Gespräche geführt.
 
 0 - 1
 
-## #'('$ ,
--
+## Art. 6.2 Öffentliche Mitwirkung <a id="art-6-2"></a>
 
+Der Regierungsrat genehmigt Der Regierungsrat hat an seiner Sitzung vom 10. Juli 2003 den Richtdiese Entwürfe und eröffnet planentwurf als Grundlage für die öffentliche Mitwirkung genehmigt. das Mitwirkungsverfahren, in Die Mitwirkungsfrist wurde bis Ende November 2003 festgelegt. das die Öffentlichkeit und weitere Träger raumwirksamer Aufgaben einbezogen sind.
 
-Der Regierungsrat genehmigt Der Regierungsrat hat an seiner Sitzung vom 10. Juli 2003 den Richt-
+## Art. 6.3 Überarbeitung, Erlass und Genehmigung <a id="art-6-3"></a>
 
-diese Entwürfe und eröffnet planentwurf als Grundlage für die öffentliche Mitwirkung genehmigt.
+Nach Abschluss des Mitwir- Der Richtplan wurde vom Regierungsrat am 17. August 2004 kungsverfahrens überarbeitet (Richtplantext) bzw. am 21. September 2004 (Richtplankarte) das Departement Bau und erlassen. Die Genehmigung durch den Landrat erfolgte am 27. April Umwelt den Entwurf zuhanden 2005 und 26. April 2006. des Regierungsrates. Der Regierungsrat erlässt den Richtplan, welcher dem Landrat und anschliessend dem Bundesrat zur Genehmigung vorzulegen ist.
 
-das Mitwirkungsverfahren, in Die Mitwirkungsfrist wurde bis Ende November 2003 festgelegt.
+## Art. 6.4 <a id="art-6-4"></a>
 
-das die Öffentlichkeit und
-
-weitere Träger raumwirksamer
-
-Aufgaben einbezogen sind.
-
-## #'('+ *
-/
-
-0
-
-
-Nach Abschluss des Mitwir- Der Richtplan wurde vom Regierungsrat am 17. August 2004
-
-kungsverfahrens überarbeitet (Richtplantext) bzw. am 21. September 2004 (Richtplankarte)
-
-das Departement Bau und erlassen. Die Genehmigung durch den Landrat erfolgte am 27. April
-
-Umwelt den Entwurf zuhanden 2005 und 26. April 2006.
-
-des Regierungsrates. Der
-
-Regierungsrat erlässt den
-
-Richtplan, welcher dem Land-
-
-rat und anschliessend dem
-
-Bundesrat zur Genehmigung
-
-vorzulegen ist.
-
-## #'('.
-
-Der Landrat kann den Entwurf
-
-des Regierungsrates ganz
-
-oder teilweise annehmen,
-
-ablehnen oder an den Regie-
-
-rungsrat zurückweisen.
+Der Landrat kann den Entwurf des Regierungsrates ganz oder teilweise annehmen, ablehnen oder an den Regierungsrat zurückweisen.
 
 0 - 2
 
-##   
+### 02 Aufbau des Richtplans
 
+## Gesetzliche Anforderungen
 
-## 0
-#
+Der Richtplanaufbau richtet sich einerseits nach den aktuellen Richtlinien des Bundes und anderseits nach den Vorgaben des Raumplanungs- und Baugesetzes des Kantons Glarus. Die gesetzlich vorgeschriebene Form des kantonalen Richtplanes, Art. 3.2 Raumplanungs- und Baugesetz, verlangt einen Grundlagenbericht, den Richtplanbericht, Objektblätter sowie kartenmässige Darstellungen.
 
-
-Der Richtplanaufbau richtet sich einerseits nach den aktuellen Richtlinien des Bundes und anderseits
-
-nach den Vorgaben des Raumplanungs- und Baugesetzes des Kantons Glarus. Die gesetzlich vorge-
-
-schriebene Form des kantonalen Richtplanes, Art. 3.2 Raumplanungs- und Baugesetz, verlangt einen
-
-Grundlagenbericht, den Richtplanbericht, Objektblätter sowie kartenmässige Darstellungen.
-
-In der Umsetzung wurde darauf Wert gelegt, dass der Richtplan kurz gefasst, einfach gegliedert und
-
-übersichtlich ist. Die gesetzlich geforderten Elemente wurden daher wie folgt zugeordnet:
+In der Umsetzung wurde darauf Wert gelegt, dass der Richtplan kurz gefasst, einfach gegliedert und übersichtlich ist. Die gesetzlich geforderten Elemente wurden daher wie folgt zugeordnet:
 
 Zum gesetzlich geforderten Grundlagenbericht zählen die folgenden Kapitel im Richtplanbericht:
 
-Kapitel "Allgemeine Erläuterungen"
-
-Inhaltskapitel "Richtplanaufgabe / Problemstellung / Ausgangslage"
-
-Kapitel "Grundlagenverzeichnis“
+Kapitel "Allgemeine Erläuterungen" Inhaltskapitel "Richtplanaufgabe / Problemstellung / Ausgangslage" Kapitel "Grundlagenverzeichnis“
 
 Als Richtplanbericht wird der ganze vorliegende Richtplantext bezeichnet.
 
@@ -473,30 +308,13 @@ Die kartenmässige Darstellung erfolgt in einem Plan, der Richtplankarte.
 
 Richtplanbericht und die Richtplankarte bilden zusammen den "Kantonalen Richtplan Glarus 2004".
 
-Die Grundzüge der räumlichen Entwicklung sind in den richtungsweisenden Festlegungen (Richtplan-
+Die Grundzüge der räumlichen Entwicklung sind in den richtungsweisenden Festlegungen (Richtplaninhalt) und im entwicklungspolitischen Leitbild des Kantons Glarus, 1999 (Richtplangrundlage) umschrieben.
 
-inhalt) und im entwicklungspolitischen Leitbild des Kantons Glarus, 1999 (Richtplangrundlage) um-
+## Richtplanaufbau
 
-schrieben.
+Der vorliegende Richtplan besteht aus der Richtplankarte und dem Richtplantext. Die Richtplankarte ist auf einer Plangrundlage 1:25'000 im Massstab 1:50'000 dargestellt. Sie ist nicht parzellenscharf. In der Legende finden sich die Verweise zu den Kapiteln im Richtplantext.
 
-## 
-
-
-
-
-Der vorliegende Richtplan besteht aus der Richtplankarte und dem Richtplantext. Die Richtplankarte
-
-ist auf einer Plangrundlage 1:25'000 im Massstab 1:50'000 dargestellt. Sie ist nicht parzellenscharf. In
-
-der Legende finden sich die Verweise zu den Kapiteln im Richtplantext.
-
-Der Richtplantext gliedert sich in zwei Einleitungskapitel und vier Kapitel zu Sachbereichen, die ihrer-
-
-seits in einzelne Themenkreise unterteilt sind. In den Einleitungskapiteln werden Kennzahlen zum
-
-Kanton Glarus und die Grundzüge der räumlichen Entwicklung dargestellt. Die Kapitel zu den Sach-
-
-bereichen behandeln folgende Themen:
+Der Richtplantext gliedert sich in zwei Einleitungskapitel und vier Kapitel zu Sachbereichen, die ihrerseits in einzelne Themenkreise unterteilt sind. In den Einleitungskapiteln werden Kennzahlen zum Kanton Glarus und die Grundzüge der räumlichen Entwicklung dargestellt. Die Kapitel zu den Sachbereichen behandeln folgende Themen:
 
 - Siedlung
 - Verkehr
@@ -505,210 +323,88 @@ bereichen behandeln folgende Themen:
 
 Mit diesem Aufbau ist keine Wertung der einzelnen Sachbereiche verbunden.
 
-Die Inhalte basieren auf diversen Grundlagen, wie Inventaren, Verzeichnissen, Szenarien, Daten und
+Die Inhalte basieren auf diversen Grundlagen, wie Inventaren, Verzeichnissen, Szenarien, Daten und Berichten zu verschiedenen Sachbereichen (siehe Grundlagenverzeichnis). Die Grundlagen berück-
 
-Berichten zu verschiedenen Sachbereichen (siehe Grundlagenverzeichnis). Die Grundlagen berück-
-
-0 - 3 sichtigen den (Genehmigungs-)Stand bis 2003, sofern nichts anderes vermerkt ist. Die einzelnen
-
-Kapitel sind aufgeteilt in:
+0 - 3 sichtigen den (Genehmigungs-)Stand bis 2003, sofern nichts anderes vermerkt ist. Die einzelnen Kapitel sind aufgeteilt in:
 
 - Richtplanaufgabe
 - Problemstellung / Ausgangslage
 - Richtungsweisende Festlegungen
 - Abstimmungsanweisungen.
 
-Die Richtplanaufgabe umschreibt die politische und gesetzliche Aufgabenstellung, welche der Kan-
+Die Richtplanaufgabe umschreibt die politische und gesetzliche Aufgabenstellung, welche der Kanton mit dem Richtplan in dem betreffenden Sachbereich verfolgt.
 
-ton mit dem Richtplan in dem betreffenden Sachbereich verfolgt.
+Das Kapitel Problemstellung / Ausgangslage umschreibt die heutige Situation und erläutert die richtplanrelevanten Probleme.
 
-Das Kapitel Problemstellung / Ausgangslage umschreibt die heutige Situation und erläutert die
+Richtungsweisende Festlegungen sind Zielsetzungen des Kantons. In der Regel sind damit keine weiteren Abstimmungshinweise erforderlich. Sie gelten als Festsetzung (Ziel). Mit der Genehmigung durch den Landrat werden die richtungsweisenden Festlegungen zur behördenverbindlichen Aufgabe.
 
-richtplanrelevanten Probleme.
+## Drei Stufen der Richtplaneintragung
 
-Richtungsweisende Festlegungen sind Zielsetzungen des Kantons. In der Regel sind damit keine
+Abstimmungsanweisungen umschreiben den Gegenstand der Planung bzw. die Abstimmungsaufgaben sowie den Abstimmungsstand. Sie legen das weitere Vorgehen unter Berücksichtigung der Verfahrenskoordination fest, bezeichnen die am Verfahren beteiligten Behörden und Gemeinden und weisen die Termine aus. Bezüglich Abstimmungsstand können drei Stufen unterschieden werden:
 
-weiteren Abstimmungshinweise erforderlich. Sie gelten als Festsetzung (Ziel). Mit der Genehmigung
+### 1. Stufe: Vororientierung
 
-durch den Landrat werden die richtungsweisenden Festlegungen zur behördenverbindlichen Aufgabe.
+Der Planungsgegenstand ist bekannt, Art und Umfang der Abstimmungsanweisung kann noch nicht bestimmt werden; Optionen welche nicht abschliessend beurteilt werden können und im Sinne des Vorsorgeprinzips dargestellt werden; Planungsgegenstände welche im Konflikt mit weiteren Richtplaninhalten stehen und die Aufnahme oder Ablehnung im weiteren Vorgehen geklärt werden muss.
 
-## )
- 
+Vororientierung: Noch nicht abstimmungsreife oder generelle Vorstellungen zu Vorhaben, die erhebliche Auswirkungen auf die räumliche Entwicklung haben könnten.
 
+### 2. Stufe: Zwischenergebnis
 
+Die räumliche Abstimmung ist teilweise erfolgt, wesentliche Lösungselemente sind jedoch nicht abschliessend festgelegt; das Vorgehen ist mit dem Richtplan festgelegt (evtl. Standardvorgaben gemäss gesetzlichen Grundlagen); die zuständigen Stellen sind bezeichnet.
 
-Abstimmungsanweisungen umschreiben den Gegenstand der Planung bzw. die Abstimmungsauf-
+Zwischenergebnis: Vorhaben, die noch nicht abgestimmt sind, bezüglich derer aber klare Aussagen zu den weiteren Arbeitsschritten gemacht werden können.
 
-gaben sowie den Abstimmungsstand. Sie legen das weitere Vorgehen unter Berücksichtigung der
+### 3. Stufe: Festsetzung
 
-Verfahrenskoordination fest, bezeichnen die am Verfahren beteiligten Behörden und Gemeinden und
+Der Planungsgegenstand ist auf der Stufe Richtplan räumlich abgestimmt, die richtplanerische Aufgabe ist somit erledigt; laufende Planungen, Projekte und Umsetzungen; geklärte Zuständigkeiten; politische Entscheide dem Vorgehensstand entsprechend vorliegend. Zudem werden Richtplaninhalte,
 
-weisen die Termine aus. Bezüglich Abstimmungsstand können drei Stufen unterschieden werden:
+0 - 4 welche aus dem Richtplan 88 übernommen wurden und den vorgängigen Kriterien entsprechen, als Festsetzung eingestuft.
 
-## '
+Festsetzung: Vorhaben, die mit Blick auf die wesentlichen räumlichen Auswirkungen bereits abgestimmt sind.
 
+Die grau unterlegten Texte (richtungsweisende Festlegungen und Abstimmungsanweisungen) bezeichnen die behördenverbindlichen Beschlüsse.
 
+## Änderung des Richtplans: Überarbeitung, Anpassung und Fortschreibung
 
-Der Planungsgegenstand ist bekannt, Art und Umfang der Abstimmungsanweisung kann noch nicht
+Der Richtplan muss über eine gewisse Beständigkeit verfügen und gleichzeitig flexibel auf die Bedürfnisse der Gesellschaft und deren räumliche Konsequenzen reagieren können. Er muss daher in regelmässigen Abständen und nach Bedarf überprüft und fortgeschrieben werden. Für die Änderung des Richtplans sind drei Formen der Richtplanbearbeitung möglich, nämlich die Überarbeitung, die Anpassung und die Fortschreibung des Richtplans.
 
-bestimmt werden; Optionen welche nicht abschliessend beurteilt werden können und im Sinne des
+## Richtplan-Überarbeitung
 
-Vorsorgeprinzips dargestellt werden; Planungsgegenstände welche im Konflikt mit weiteren Richtplan-
+Bei der Überarbeitung handelt es sich um eine Totalrevision des Richtplans. Sie wird höchstens alle 10 Jahre nach einer gesamten Überprüfung durchgeführt.
 
-inhalten stehen und die Aufnahme oder Ablehnung im weiteren Vorgehen geklärt werden muss.
+Bei der Richtplan-Überarbeitung wird das vollständige gesetzlich vorgeschriebene Verfahren durchgeführt.
 
-Vororientierung: Noch nicht abstimmungsreife oder generelle Vorstellungen zu Vorhaben, die
+## Richtplan-Anpassungen
 
-erhebliche Auswirkungen auf die räumliche Entwicklung haben könnten.
+Anpassungen betreffen nur Teile des Richtplans. Der Richtplan muss angepasst werden, wenn richtungsweisende Festlegungen zu ändern sind, sich neue Abstimmungsaufgaben stellen oder bessere Lösungen möglich sind. Zudem kann von den Nachbarkantonen und von den Bundesstellen eine Anpassung des kantonalen Richtplans verlangt werden.
 
-## $'
-&
+Bei der Richtplan-Anpassung wird das vollständige gesetzlich vorgeschriebene Verfahren durchgeführt. Sowohl die Richtplan-Überarbeitung als auch die Richtplan-Anpassungen sind einem Mitwirkungs-, Beschluss- und Genehmigungsverfahren unterworfen.
 
-Die räumliche Abstimmung ist teilweise erfolgt, wesentliche Lösungselemente sind jedoch nicht ab-
+## Richtplan-Fortschreibung
 
-schliessend festgelegt; das Vorgehen ist mit dem Richtplan festgelegt (evtl. Standardvorgaben ge-
-
-mäss gesetzlichen Grundlagen); die zuständigen Stellen sind bezeichnet.
-
-Zwischenergebnis: Vorhaben, die noch nicht abgestimmt sind, bezüglich derer aber klare Aussagen
-
-zu den weiteren Arbeitsschritten gemacht werden können.
-
-## +'
-1
-
-
-Der Planungsgegenstand ist auf der Stufe Richtplan räumlich abgestimmt, die richtplanerische Auf-
-
-gabe ist somit erledigt; laufende Planungen, Projekte und Umsetzungen; geklärte Zuständigkeiten;
-
-politische Entscheide dem Vorgehensstand entsprechend vorliegend. Zudem werden Richtplaninhalte,
-
-0 - 4 welche aus dem Richtplan 88 übernommen wurden und den vorgängigen Kriterien entsprechen, als
-
-Festsetzung eingestuft.
-
-Festsetzung: Vorhaben, die mit Blick auf die wesentlichen räumlichen Auswirkungen bereits abge-
-
-stimmt sind.
-
-Die grau unterlegten Texte (richtungsweisende Festlegungen und Abstimmungsanweisungen) be-
-
-zeichnen die behördenverbindlichen Beschlüsse.
-
-## 2
- 
-*
-/#
-
-1
-
-
-Der Richtplan muss über eine gewisse Beständigkeit verfügen und gleichzeitig flexibel auf die Bedürf-
-
-nisse der Gesellschaft und deren räumliche Konsequenzen reagieren können. Er muss daher in regel-
-
-mässigen Abständen und nach Bedarf überprüft und fortgeschrieben werden. Für die Änderung des
-
-Richtplans sind drei Formen der Richtplanbearbeitung möglich, nämlich die Überarbeitung, die Anpas-
-
-sung und die Fortschreibung des Richtplans.
-
-## 
-*
-
-
-Bei der Überarbeitung handelt es sich um eine Totalrevision des Richtplans. Sie wird höchstens alle
-
-10 Jahre nach einer gesamten Überprüfung durchgeführt.
-
-Bei der Richtplan-Überarbeitung wird das vollständige gesetzlich vorgeschriebene Verfahren durchge-
-
-führt.
-
-## 
-#
-
-
-Anpassungen betreffen nur Teile des Richtplans. Der Richtplan muss angepasst werden, wenn
-
-richtungsweisende Festlegungen zu ändern sind, sich neue Abstimmungsaufgaben stellen oder
-
-bessere Lösungen möglich sind. Zudem kann von den Nachbarkantonen und von den Bundesstellen
-
-eine Anpassung des kantonalen Richtplans verlangt werden.
-
-Bei der Richtplan-Anpassung wird das vollständige gesetzlich vorgeschriebene Verfahren durchge-
-
-führt. Sowohl die Richtplan-Überarbeitung als auch die Richtplan-Anpassungen sind einem Mitwir-
-
-kungs-, Beschluss- und Genehmigungsverfahren unterworfen.
-
-## 
-1
-
-
-Um eine Fortschreibung des Richtplans handelt es sich, wenn der Vollzug der Richtplananweisun-
-
-gen festgehalten und mitgeteilt resp. zur Kenntnis genommen wird. Darunter fällt insbesondere die
-
-Aktualisierung des Abstimmungsstandes zwischen den Stufen Vororientierung, Zwischenergebnis
-
-und Festsetzung. Fortschreibungen liegen – sofern dies in den Abstimmungsanweisungen nicht
-
-ausdrücklich anders geregelt ist – in der Kompetenz des Regierungsrates und erfordern kein Mitwir-
-
-kungs-, Beschluss- und Genehmigungsverfahren.
+Um eine Fortschreibung des Richtplans handelt es sich, wenn der Vollzug der Richtplananweisungen festgehalten und mitgeteilt resp. zur Kenntnis genommen wird. Darunter fällt insbesondere die Aktualisierung des Abstimmungsstandes zwischen den Stufen Vororientierung, Zwischenergebnis und Festsetzung. Fortschreibungen liegen – sofern dies in den Abstimmungsanweisungen nicht ausdrücklich anders geregelt ist – in der Kompetenz des Regierungsrates und erfordern kein Mitwirkungs-, Beschluss- und Genehmigungsverfahren.
 
 0 - 5
 
-## 3 
+## Inkrafttreten des Richtplans
 
+Der vorliegende Richtplan tritt in Kraft mit der Genehmigung des Landrates. Für den Bund und die Nachbarkantone wird der Richtplan gemäss Art. 11 des Bundesgesetzes über die Raumplanung (RPG) erst mit der Genehmigung des Bundesrates verbindlich.
 
-Der vorliegende Richtplan tritt in Kraft mit der Genehmigung des Landrates. Für den Bund und die
+## Abstimmung mit den Nachbarkantonen
 
-Nachbarkantone wird der Richtplan gemäss Art. 11 des Bundesgesetzes über die Raumplanung
+Die Abstimmung mit den Nachbarkantonen erfolgt im Rahmen der Mitwirkung und durch ein Vernehmlassungsverfahren zum Entwurf des Richtplans.
 
-(RPG) erst mit der Genehmigung des Bundesrates verbindlich.
+## Finanzielle Auswirkungen des vorliegenden Richtplans
 
-## #
-4
-
-Die Abstimmung mit den Nachbarkantonen erfolgt im Rahmen der Mitwirkung und durch ein Vernehm-
-
-lassungsverfahren zum Entwurf des Richtplans.
-
-## 1
-
-#
-
-5
- 
-
-
-Der vorliegende Richtplanentwurf ist grundsätzlich budgetneutral und verursacht keine ausserge-
-
-wöhnlichen Folgekosten, welche über den Rahmen der jährlichen Budgets und des Finanzplanes
-
-hinausgehen. Die Verkehrsplanung - das ‚Mobilitätskonzept Glarnerland’,  welches erhebliche finan-
-
-zielle Folgen mit sich bringen könnte, ist nicht Bestandteil des Richtplans.
+Der vorliegende Richtplanentwurf ist grundsätzlich budgetneutral und verursacht keine aussergewöhnlichen Folgekosten, welche über den Rahmen der jährlichen Budgets und des Finanzplanes hinausgehen. Die Verkehrsplanung - das ‚Mobilitätskonzept Glarnerland’,  welches erhebliche finanzielle Folgen mit sich bringen könnte, ist nicht Bestandteil des Richtplans.
 
 0 - 6
 
-##   
+## A) Kennzahlen zum Kanton Glarus
 
+## A1 Geographie
 
-
-##    
-
-Der Kanton besteht aus 29 Ortschaften und 27 Gemeinden<sup>∗</sup>. Kantonshauptort ist Glarus. Die gesamte
-
-Ausdehnung des Kantons Glarus beträgt 68’070 ha ohne die Fläche Walensee. Der Kanton umfasst
-
-im Wesentlichen das Einzugsgebiet der Linth mit Grosstal und Kleintal, bzw. Sernftal und dem Haupt-
-
-tal von Schwanden bis zur Mündung im Walensee.
+Der Kanton besteht aus 29 Ortschaften und 27 Gemeinden<sup>∗</sup>. Kantonshauptort ist Glarus. Die gesamte Ausdehnung des Kantons Glarus beträgt 68’070 ha ohne die Fläche Walensee. Der Kanton umfasst im Wesentlichen das Einzugsgebiet der Linth mit Grosstal und Kleintal, bzw. Sernftal und dem Haupttal von Schwanden bis zur Mündung im Walensee.
 
 | Kanton / Region / Ort | Höhe | m.ü.M. | Fläche ha |
 |---|---|---|---|
@@ -750,184 +446,100 @@ tal von Schwanden bis zur Mündung im Walensee.
 | Matt | 853 | m.ü.M. | 4097 |
 | Elm | 982 | m.ü.M. | 9081 |
 
-∗<sup>Die Gemeinden Hätzingen, Diesbach und Luchsingen haben sich im Lauf der Richtplanerarbeitung im Jahr 2003 zur</sup>
+∗<sup>Die Gemeinden Hätzingen, Diesbach und Luchsingen haben sich im Lauf der Richtplanerarbeitung im Jahr 2003 zur</sup> politischen Gemeinde Luchsingen zusammengeschlossen.
 
-politischen Gemeinde Luchsingen zusammengeschlossen.
+A - 1 Die Siedlungsentwicklung ist historisch durch die landwirtschaftliche und industrielle Nutzung geprägt, welche beide die spezielle Topgraphie des Gebirgstals als Ausgangspunkt haben. Der geographische Raum des Kantons wird in drei Teilräume gegliedert: Unterland (Bilten bis Mollis und Kerenzerberggemeinden), Mittelland (Netstal bis Glarus, Ennenda) und Hinterland (Grosstal von Mitlödi bis Linthal, Kleintal / Sernftal mit Engi, Matt und Elm). Der Kanton Glarus von heute steht in verstärkter Beziehung zum Wirtschaftsraum Zürich und die Mobilität hat auch hier stark an Stellenwert gewonnen.
 
-A - 1 Die Siedlungsentwicklung ist historisch durch die landwirtschaftliche und industrielle Nutzung geprägt,
+## A2 Wohnbevölkerung und Bevölkerungsentwicklung
 
-welche beide die spezielle Topgraphie des Gebirgstals als Ausgangspunkt haben. Der geographische
-
-Raum des Kantons wird in drei Teilräume gegliedert: Unterland (Bilten bis Mollis und Kerenzerberg-
-
-gemeinden), Mittelland (Netstal bis Glarus, Ennenda) und Hinterland (Grosstal von Mitlödi bis Linthal,
-
-Kleintal / Sernftal mit Engi, Matt und Elm). Der Kanton Glarus von heute steht in verstärkter Beziehung
-
-zum Wirtschaftsraum Zürich und die Mobilität hat auch hier stark an Stellenwert gewonnen.
-
-##   
-
-
-
- 
-
-Der Kanton Glarus hat 38’183 Einwohner (VZ 2000). 40 Prozent der Bevölkerung sind im Unterland
-
-angesiedelt. Im Mittelland sind es 31 Prozent der Bevölkerung und im Hinterland 29 Prozent. Die Be-
-
-völkerung ist im Jahr 2000 unter das Total der Volkszählung 1990 (-0,8 Prozent, 38'508 Einwohner)
-
-gesunken. Der Bevölkerungsrückgang zwischen 1990 und 2000 ist hauptsächlich auf die Wegzüge
-
-zurückzuführen und nicht auf demographische Entwicklungen.
+Der Kanton Glarus hat 38’183 Einwohner (VZ 2000). 40 Prozent der Bevölkerung sind im Unterland angesiedelt. Im Mittelland sind es 31 Prozent der Bevölkerung und im Hinterland 29 Prozent. Die Bevölkerung ist im Jahr 2000 unter das Total der Volkszählung 1990 (-0,8 Prozent, 38'508 Einwohner) gesunken. Der Bevölkerungsrückgang zwischen 1990 und 2000 ist hauptsächlich auf die Wegzüge zurückzuführen und nicht auf demographische Entwicklungen.
 
 | Kanton/ Region/ Ort | Wohnbev. | Wohnbev. | Bev.-entw. |
 |---|---|---|---|
 | VZ 1990 | VZ 2000 | 1990 - 2000 |
-| KANTON GLARUS | 38508 | 38183 | -0.8 |
+| KANTON GLARUS | -0.8 |
+| 38508 | 38183 |
 | TOTAL Unterland | 15311 | 15772 | +3.0 |
-| Glarner Unterland | 13977 | 14355 | +2.7 |
-| Bilten | 1916 | 1882 | -1.8 |
+| Glarner Unterland | +2.7 |
+| 13977 | 14355 |
+| Bilten | -1.8 |
+| 1916 | 1882 |
 | Niederurnen | +9.7 |
 | 3411 | 3741 |
-| Oberurnen | +1.2 |
-| 1790 | 1811 |
-| Näfels | +1.7 |
-| 3882 | 3947 |
-| Mollis | -0.1 |
-| 2978 | 2974 |
+| Oberurnen | 1790 | 1811 | +1.2 |
+| Näfels | 3882 | 3947 | +1.7 |
+| Mollis | 2978 | 2974 | -0.1 |
 | Kerenzerberg | +6.2 |
 | 1334 | 1417 |
 | Filzbach | 471 | 542 | +15.1 |
-| Obstalden | 388 | 434 | +11.9 |
-| Mühlehorn | 475 | 441 | -7.2 |
+| Obstalden | +11.9 |
+| 388 | 434 |
+| Mühlehorn | -7.2 |
+| 475 | 441 |
 | TOTAL Mittelland | 12139 | 11799 | -2.8 |
-| Netstal | 2898 | 2813 | -2.9 |
-| Riedern | 644 | 622 | -3.4 |
+| Netstal | -2.9 |
+| 2898 | 2813 |
+| Riedern | -3.4 |
+| 644 | 622 |
 | Glarus | 5728 | 5556 | -3.0 |
-| Ennenda | -2.1 |
-| 2869 | 2808 |
+| Ennenda | 2869 | 2808 | -2.1 |
 | TOTAL Hinterland | 11058 | 10612 | -4.0 |
 | Grosstal | -3.8 |
 | 9166 | 8814 |
-| Mitlödi | +1.1 |
-| 1019 | 1030 |
-| Sool | +17.4 |
-| 258 | 303 |
+| Mitlödi | 1019 | 1030 | +1.1 |
+| Sool | 258 | 303 | +17.4 |
 | Schwändi | 369 | 395 | +7.0 |
 | Schwanden | 2645 | 2601 | -1.7 |
-| Nidfurn | 279 | 258 | -7.5 |
-| Haslen | 597 | 649 | +8.7 |
-| Leuggelbach | 171 | 184 | +7.6 |
-| Luchsingen | 647 | 592 | -8.5 |
-| Hätzingen | 393 | 341 | -13.2 |
+| Nidfurn | -7.5 |
+| 279 | 258 |
+| Haslen | +8.7 |
+| 597 | 649 |
+| Leuggelbach | +7.6 |
+| 171 | 184 |
+| Luchsingen | -8.5 |
+| 647 | 592 |
+| Hätzingen | -13.2 |
+| 393 | 341 |
 | Diesbach | -16.5 |
 | 284 | 237 |
-| Betschwanden | 149 | 172 | +15.4 |
+| 149 | 172 |
+| Betschwanden | +15.4 |
 | Rüti | 507 | 444 | -12.4 |
-| Braunwald | 478 | 408 | -14.6 |
-| Linthal | 1370 | 1200 | -12.4 |
+| Braunwald | -14.6 |
+| 478 | 408 |
+| Linthal | -12.4 |
+| 1370 | 1200 |
 | 1892 | 1798 |
 | Kleintal / Sernftal | -5.0 |
-| Engi | 695 | 656 | -5.6 |
-| Matt | 406 | 381 | -6.2 |
-| Elm | 791 | 761 | -3.8 |
+| Engi | -5.6 |
+| 695 | 656 |
+| Matt | -6.2 |
+| 406 | 381 |
+| Elm | -3.8 |
+| 791 | 761 |
 
-A - 2 Der Bevölkerungsrückgang entfällt im Vergleich zur Volkszählung 1990 zu einem grossen Teil auf das
+A - 2 Der Bevölkerungsrückgang entfällt im Vergleich zur Volkszählung 1990 zu einem grossen Teil auf das Mittelland (- 2,8 Prozent) und das Hinterland (- 4,0 Prozent). Vom Bevölkerungsrückgang am stärksten betroffen ist das Kleintal (-5,0 Prozent). Einen Bevölkerungszuwachs verzeichnen konnten das Unterland (+3,0 Prozent) und am stärksten der Kerenzerberg (+ 6,2 Prozent). Eine Abschätzung der künftigen Bevölkerungsentwicklung ist schwierig, da das Wanderungsverhalten (Zu- und Wegzüge) starken Schwankungen ausgesetzt ist. Das im Richtplan 1988 formulierte Bevölkerungsziel von 39'000 Personen für das Jahr 2000 wurde bis anhin nicht erreicht.
 
-Mittelland (- 2,8 Prozent) und das Hinterland (- 4,0 Prozent). Vom Bevölkerungsrückgang am stärk-
+## A3 Beschäftigung und Wirtschaftsentwicklung
 
-sten betroffen ist das Kleintal (-5,0 Prozent). Einen Bevölkerungszuwachs verzeichnen konnten das
+Der Kanton Glarus ist gemäss der eidgenössischen Betriebszählung von 2001 nach wie vor der am stärksten industrialisierte Raum der Schweiz. Von 19’038 Voll- und Teilzeit-Beschäftigten umfasst der zweite Sektor (Industrie und Gewerbe) immer noch deren 7’956 oder 42 Prozent (CH: 27 Prozent); der erste Sektor (Land- und Forstwirtschaft) deren 1’555 oder 8 Prozent (CH: 5 Prozent) und der dritte Sektor (Dienstleistungen) deren 9’527 oder 50 Prozent (CH: 68 Prozent).
 
-Unterland (+3,0 Prozent) und am stärksten der Kerenzerberg (+ 6,2 Prozent). Eine Abschätzung der
+Zwischen der Betriebszählung von 1990 und 2001 ist eine Abnahme der Beschäftigtenzahlen von 11 Prozent im Kanton Glarus ablesbar. Gleichzeitig hat der wirtschaftliche Strukturwandel vom Industriesektor zum Dienstleistungssektor im letzten Jahrzehnt analog den gesamtschweizerischen Entwicklungen in verstärktem Mass zugenommen. Auf gesamtkantonaler Ebene ist im Industrie- und Gewerbesektor eine sehr starke Beschäftigungsabnahme zu verzeichnen (- 6,5 Prozent). Während der Dienstleistungssektor fast in gleichem Mass wächst (+ 5,8 Prozent). Die Hälfte der Beschäftigten im Kanton Glarus ist zurzeit im Dienstleistungssektor tätig. Die Anzahl der Beschäftigten in der Land- und Forstwirtschaft ist leicht rückläufig und liegt im Jahr 2001 bei 8,2 Prozent.
 
-künftigen Bevölkerungsentwicklung ist schwierig, da das Wanderungsverhalten (Zu- und Wegzüge)
+Entwicklung der Beschäftigtenzahlen (1990 – 2001) im Kanton Glarus:
 
-starken Schwankungen ausgesetzt ist. Das im Richtplan 1988 formulierte Bevölkerungsziel von
-
-39'000 Personen für das Jahr 2000 wurde bis anhin nicht erreicht.
-
-##    !"
-
- "
-
-
-
-
-Der Kanton Glarus ist gemäss der eidgenössischen Betriebszählung von 2001 nach wie vor der am
-
-stärksten industrialisierte Raum der Schweiz. Von 19’038 Voll- und Teilzeit-Beschäftigten umfasst der
-
-zweite Sektor (Industrie und Gewerbe) immer noch deren 7’956 oder 42 Prozent (CH: 27 Prozent); der
-
-erste Sektor (Land- und Forstwirtschaft) deren 1’555 oder 8 Prozent (CH: 5 Prozent) und der dritte
-
-Sektor (Dienstleistungen) deren 9’527 oder 50 Prozent (CH: 68 Prozent).
-
-Zwischen der Betriebszählung von 1990 und 2001 ist eine Abnahme der Beschäftigtenzahlen von 11
-
-Prozent im Kanton Glarus ablesbar. Gleichzeitig hat der wirtschaftliche Strukturwandel vom Industrie-
-
-sektor zum Dienstleistungssektor im letzten Jahrzehnt analog den gesamtschweizerischen Entwick-
-
-lungen in verstärktem Mass zugenommen. Auf gesamtkantonaler Ebene ist im Industrie- und Gewer-
-
-besektor eine sehr starke Beschäftigungsabnahme zu verzeichnen (- 6,5 Prozent). Während der
-
-Dienstleistungssektor fast in gleichem Mass wächst (+ 5,8 Prozent). Die Hälfte der Beschäftigten im
-
-Kanton Glarus ist zurzeit im Dienstleistungssektor tätig. Die Anzahl der Beschäftigten in der Land- und
-
-Forstwirtschaft ist leicht rückläufig und liegt im Jahr 2001 bei 8,2 Prozent.
-
- 
-
-
-
-
-
-  !
-
-| Betriebs- | Anteil | Betriebs- | Anteil | Zu-/ Abnahme | |
-|---|---|---|---|---|---|
-| Wirtschaftssektor | zählung 1991 | in % | zählung 2001 | in % | 1990-2001 |
+| Betriebs- | Anteil | Betriebs- | Anteil | Zu-/ Abnahme |
+|---|---|---|---|---|
+| zählung 1991 | in % | zählung 2001 | in % |
+| Wirtschaftssektor | 1990-2001 |
 | 1. Sektor Land- und Forstwirtschaft | 1'604 | 7.5% | 1'555 | 8.2% |
 | 2. Sektor Industrie und Gewerbe | 10'340 | 48.3% | 7'956 | 41.8% |
 | 3. Sektor Dienstleistung | 9'461 | 44.2% | 9'527 | 50.0% |
 | TOTAL Beschäftigte 1. bis 3. Sektor | 21'405 | 100% | 19'038 | 100% |
 
-Die Verteilung der Beschäftigtenzahlen über die einzelnen Wirtschaftssektoren ist in den drei Regio-
+Die Verteilung der Beschäftigtenzahlen über die einzelnen Wirtschaftssektoren ist in den drei Regionen sehr unterschiedlich. Der höchste Beschäftigungsgrad im Industrie- und Gewerbesektor ist im Glarner Unterland zu verzeichnen mit 49 Prozent. Der Kerenzerberg hat vergleichsweise einen sehr viel geringeren Anteil an Beschäftigten im zweiten (32 Prozent), jedoch einen relativ hohen Anteil an Beschäftigten im ersten Sektor, also in der Land- und Forstwirtschaft (20 Prozent). Im Mittelland liegt der grösste Beschäftigungsanteil im Dienstleistungssektor mit 65 Prozent. Industrie und Gewerbe machen einen Beschäftigungsanteil von 32 Prozent und die Land- und Forstwirtschaft nur 3 Prozent aus. Im Hinterland ist der Beschäftigungsgrad in der Land- und Forstwirtschaft mit 15 Prozent hoch. 45 Prozent der Beschäftigten sind im zweiten Sektor tätig und 40 Prozent im dritten Sektor. Im Kleintal ist der Beschäftigungsanteil im ersten Sektor am höchsten. Ein Drittel der Beschäftigten sind dort in der Land- und Forstwirtschaft tätig (33 Prozent).
 
-nen sehr unterschiedlich. Der höchste Beschäftigungsgrad im Industrie- und Gewerbesektor ist im
-
-Glarner Unterland zu verzeichnen mit 49 Prozent. Der Kerenzerberg hat vergleichsweise einen sehr
-
-viel geringeren Anteil an Beschäftigten im zweiten (32 Prozent), jedoch einen relativ hohen Anteil an
-
-Beschäftigten im ersten Sektor, also in der Land- und Forstwirtschaft (20 Prozent). Im Mittelland liegt
-
-der grösste Beschäftigungsanteil im Dienstleistungssektor mit 65 Prozent. Industrie und Gewerbe
-
-machen einen Beschäftigungsanteil von 32 Prozent und die Land- und Forstwirtschaft nur 3 Prozent
-
-aus. Im Hinterland ist der Beschäftigungsgrad in der Land- und Forstwirtschaft mit 15 Prozent hoch.
-
-45 Prozent der Beschäftigten sind im zweiten Sektor tätig und 40 Prozent im dritten Sektor. Im Kleintal
-
-ist der Beschäftigungsanteil im ersten Sektor am höchsten. Ein Drittel der Beschäftigten sind dort in
-
-der Land- und Forstwirtschaft tätig (33 Prozent).
-
-A - 3 
-
-
-
-"
- 
-
- #
-$!
+A - 3 Beschäftigtenzahlen je Gemeinde und Sektor (2000, 2001):
 
 | Kanton / Region / | Beschäftigte | Anteil | Beschäftigte | Anteil | Beschäftigte |
 |---|---|---|---|---|---|
@@ -972,77 +584,30 @@ $!
 
 Sektor 1 Erhebung VZ 2000, Sektoren 2 und 3, Betriebszählung 2001. Quellen: Bundesamt für Statistik, Eidg. Betriebszählung
 
- 
+Entwicklung der Beschäftigtenzahlen in der Landwirtschaft
 
+Die neben- und hauptberuflich geführten Landwirtschaftsbetriebe sind im Zeitraum zwischen der Erhebung von 1996 und 2001 um 12 Prozent zurückgegangen und haben somit in den letzten Jahren stark abgenommen. Dramatisch ist vor allem der Rückgang der hauptberuflich geführten Betriebe um 19 Prozent! Ein Teil dieser Betriebe findet sich wieder in der Zunahme der nebenberuflich geführten Landwirtschaftsbetriebe mit 9 Prozent.
 
-
-
-
-
-%
-
-Die neben- und hauptberuflich geführten Landwirtschaftsbetriebe sind im Zeitraum zwischen der Erhe-
-
-bung von 1996 und 2001 um 12 Prozent zurückgegangen und haben somit in den letzten Jahren stark
-
-abgenommen. Dramatisch ist vor allem der Rückgang der hauptberuflich geführten Betriebe um 19
-
-Prozent! Ein Teil dieser Betriebe findet sich wieder in der Zunahme der nebenberuflich geführten
-
-Landwirtschaftsbetriebe mit 9 Prozent.
-
-%
-
-
-& 
-'()
-
-
-!
+Landwirtschaftliche Betriebszählung 1996 / 2001 im Vergleich:
 
 | Landwirtschaftsbetriebe | Betriebszählung 1996 | Betriebszählung 2001 | Zunahme / Abnahme |
 |---|---|---|---|
 | Anzahl Betriebe | Anzahl Betriebe | Betriebe 1996 - 2001 |
 | Hauptberuflich geführt | 419 | 341 | - 18.6 % |
 | Nebenberuflich geführt | 137 | 149 | + 8.7 % |
-| TOTAL LW-Betriebe | - 11.9 % |
+| TOTAL LW-Betriebe | 556 | 490 | - 11.9 % |
 
-A - 4 Die durchschnittliche Nutzfläche der Landwirtschaftsbetriebe ist gewachsen. Und zwar von 14,1 ha
+A - 4 Die durchschnittliche Nutzfläche der Landwirtschaftsbetriebe ist gewachsen. Und zwar von 14,1 ha (1996) auf 15,1 ha (2001). Über den Durchschnitt gerechnet ergibt dies eine Vergrösserung der Nutzfläche von 7,1 % (2001).
 
-(1996) auf 15,1 ha (2001). Über den Durchschnitt gerechnet ergibt dies eine Vergrösserung der Nutz-
+## A4 Struktur der Bodennutzung
 
-fläche von 7,1 % (2001).
+Durch die Gebirgslandschaft bedingt ist mit 37 Prozent ein hoher Anteil der Gesamtfläche des Kantons Glarus unproduktive Fläche. Für die Landwirtschaft und bestockte Flächen mit Wald und Gebüschwald werden je 30 Prozent der Fläche des Kantons genutzt. Das heisst, dass für Siedlungs- und Verkehrsflächen über den gesamten Kanton nur 3 Prozent Fläche beansprucht werden.
 
-## # $
+Die theoretisch berechnete Siedlungsdichte über die Gesamtfläche des Kantons (68’070 ha ohne Walensee) ist mit 56 Einwohnern je Quadratkilometer (Jahr 2000) im Vergleich zum schweizerischen Mittel (173 Einwohner je Quadratkilometer, Jahr 2000) sehr gering.
 
+Die berechnete Siedlungsdichte bezogen nur auf den Talboden, d.h. Siedlungsfläche und landwirtschaftliche Nutzfläche, ist mit 208 Einwohner je Quadratkilometer (Jahr 2000) etwas höher als das schweizerische Mittel (173 Einwohner je Quadratkilometer, Jahr 2000).
 
-
-
-Durch die Gebirgslandschaft bedingt ist mit 37 Prozent ein hoher Anteil der Gesamtfläche des Kan-
-
-tons Glarus unproduktive Fläche. Für die Landwirtschaft und bestockte Flächen mit Wald und Ge-
-
-büschwald werden je 30 Prozent der Fläche des Kantons genutzt. Das heisst, dass für Siedlungs- und
-
-Verkehrsflächen über den gesamten Kanton nur 3 Prozent Fläche beansprucht werden.
-
-Die theoretisch berechnete Siedlungsdichte über die Gesamtfläche des Kantons (68’070 ha ohne
-
-Walensee) ist mit 56 Einwohnern je Quadratkilometer (Jahr 2000) im Vergleich zum schweizerischen
-
-Mittel (173 Einwohner je Quadratkilometer, Jahr 2000) sehr gering.
-
-Die berechnete Siedlungsdichte bezogen nur auf den Talboden, d.h. Siedlungsfläche und landwirt-
-
-schaftliche Nutzfläche, ist mit 208 Einwohner je Quadratkilometer (Jahr 2000) etwas höher als das
-
-schweizerische Mittel (173 Einwohner je Quadratkilometer, Jahr 2000).
-
- 
-
-
-  
-!
+Entwicklung der Bodennutzung:
 
 | Bodennutzung | Arealstatistik | Arealstatistik | Zunahme/ | Zunahme/ |
 |---|---|---|---|---|
@@ -1063,44 +628,13 @@ Dauersiedlungsgebiet)
 | Unkultivierte Flächen | 25'259 | 25'154 | -105 | -0.4% |
 | Gesamtfläche | 68'515 | 68'515 | - | - |
 
-Markant ist die prozentuale Zunahme der Siedlungsflächen im Zeitraum zwischen der Erhebung der
+Markant ist die prozentuale Zunahme der Siedlungsflächen im Zeitraum zwischen der Erhebung der ersten und zweiten Arealstatistik in der Schweiz (Erhebungsjahre 1979 und 1992). Und zwar hat die flächenmässige Ausdehnung der Siedlungsflächen um 12,4 Prozent zugenommen. Dies macht eine Zunahme von 200 ha aus. Über den gesamten Kanton Glarus betrachtet gibt es 8 mal mehr Alpwirtschaftsfläche respektive 3,5 mal mehr landwirtschaftliche Nutzflächen als Siedlungsfläche. Die Siedlungsflächen betragen 1’810 ha, die landwirtschaftlichen Nutzflächen 6’162 ha und die Alpwirtschaftsflächen 14’717 ha. Die Verteilung der Siedlungs- und Landwirtschaftsflächen ist in den drei Regionen jedoch sehr unterschiedlich. Im Glarner Unterland wird anteilmässig (5,4 Prozent) und flächenmässig am meisten Siedlungsflächen belegt (795 ha). Der grösste Anteil der Siedlungsflächen entfällt auf die Unterlandgemeinden Bilten, Niederurnen, Oberurnen, Näfels und Mollis mit gesamthaft 673 ha (6,6 Prozent). Im Grosstal und im Kleintal wird im Vergleich zu den anderen Regionen am wenigsten Siedlungsfläche ausgewiesen (1,4 Prozent) oder 620 ha.
 
-ersten und zweiten Arealstatistik in der Schweiz (Erhebungsjahre 1979 und 1992). Und zwar hat die
+In Bezug auf die prozentuale Verteilung der Landwirtschaftsflächen sind die Flächenverhältnisse vertauscht. Das Glarner Hinterland mit dem regional kleinsten Anteil Siedlungsfläche weist am meisten
 
-flächenmässige Ausdehnung der Siedlungsflächen um 12,4 Prozent zugenommen. Dies macht eine
+A - 5 Landwirtschaftsfläche aus. Doch auch im stärker besiedelten Unterland bestehen grosse Anteile an Landwirtschaftsflächen. Hier liegen auch die Böden, welche sich für Fruchtfolgeflächen gut eignen.
 
-Zunahme von 200 ha aus. Über den gesamten Kanton Glarus betrachtet gibt es 8 mal mehr Alpwirt-
-
-schaftsfläche respektive 3,5 mal mehr landwirtschaftliche Nutzflächen als Siedlungsfläche. Die Sied-
-
-lungsflächen betragen 1’810 ha, die landwirtschaftlichen Nutzflächen 6’162 ha und die Alpwirtschafts-
-
-flächen 14’717 ha. Die Verteilung der Siedlungs- und Landwirtschaftsflächen ist in den drei Regionen
-
-jedoch sehr unterschiedlich. Im Glarner Unterland wird anteilmässig (5,4 Prozent) und flächenmässig
-
-am meisten Siedlungsflächen belegt (795 ha). Der grösste Anteil der Siedlungsflächen entfällt auf die
-
-Unterlandgemeinden Bilten, Niederurnen, Oberurnen, Näfels und Mollis mit gesamthaft 673 ha (6,6
-
-Prozent). Im Grosstal und im Kleintal wird im Vergleich zu den anderen Regionen am wenigsten Sied-
-
-lungsfläche ausgewiesen (1,4 Prozent) oder 620 ha.
-
-In Bezug auf die prozentuale Verteilung der Landwirtschaftsflächen sind die Flächenverhältnisse ver-
-
-tauscht. Das Glarner Hinterland mit dem regional kleinsten Anteil Siedlungsfläche weist am meisten
-
-A - 5 Landwirtschaftsfläche aus. Doch auch im stärker besiedelten Unterland bestehen grosse Anteile an
-
-Landwirtschaftsflächen. Hier liegen auch die Böden, welche sich für Fruchtfolgeflächen gut eignen.
-
-\*
-
-#  
-
-  
-!
+Regionale Struktur der Bodennutzung:
 
 | Kanton / Region / | Fläche | Siedlungs- | Anteil | Landwirt. | Anteil | Bestockte | Anteil |
 |---|---|---|---|---|---|---|---|
@@ -1119,20 +653,16 @@ inkl. Sömmerungsfl.
 | Mollis | 2188 | 180 | 8.2% | 894 | 40.9% | 980 | 44.8% |
 | Kerenzerberg | 4535 | 122 | 2.7% | 1648 | 36.3% | 1591 | 35.1% |
 | Filzbach | 1389 | 63 | 4.5% | 493 | 35.5% | 569 | 41.0% |
-| Obstalden | 2379 | 29 | 1.2% | 893 | 37.5% | 617 | 25.9% |
+
+<sup>2379</sup>
+
+| Obstalden | 29 | 1.2% | 893 | 37.5% | 617 | 25.9% | |
+|---|---|---|---|---|---|---|---|
 | Mühlehorn | 767 | 30 | 3.9% | 262 | 34.2% | 405 | 52.8% |
 | TOTAL Mittelland | 10370 | 394 | 3.8% | 2745 | 26.5% | 3439 | 33.2% |
-
-<sup>1070</sup>
-
-| Netstal | 101 | 9.4% | 327 | 30.6% | 349 | 32.6% | |
-|---|---|---|---|---|---|---|---|
+| Netstal | 1070 | 101 | 9.4% | 327 | 30.6% | 349 | 32.6% |
 | Riedern | 155 | 20 | 12.9% | 36 | 23.2% | 81 | 52.3% |
-
-<sup>6921</sup>
-
-| Glarus | 188 | 2.7% | 1592 | 23.0% | 2171 | 31.4% | |
-|---|---|---|---|---|---|---|---|
+| Glarus | 6921 | 188 | 2.7% | 1592 | 23.0% | 2171 | 31.4% |
 | Ennenda | 2224 | 85 | 3.8% | 790 | 35.5% | 838 | 37.7% |
 | TOTAL Hinterland | 43004 | 620 | 1.4% | 12560 | 29.2% | 11311 | 26.3% |
 | Grosstal | 25736 | 471 | 1.8% | 6278 | 24.4% | 6836 | 26.6% |
@@ -1155,153 +685,62 @@ inkl. Sömmerungsfl.
 | Matt | 4097 | 32 | 0.8% | 1634 | 39.9% | 1337 | 32.6% |
 | Elm | 9081 | 69 | 0.8% | 3096 | 34.1% | 1669 | 18.4% |
 
-\* ohne Walensee
-
-Quelle: Bundesamt für Statistik, Arealstatistik <sup>92/97</sup>
+\* ohne Walensee Quelle: Bundesamt für Statistik, Arealstatistik <sup>92/97</sup>
 
 A - 6
 
-##   
+## G) Grundzüge der räumlichen Entwicklung
 
-
-
-##  
-
-
+## G1 Räumliche Gliederung
 
 Geografisch und raumplanerisch lässt sich der Kanton Glarus in 5 Raumtypen beschreiben:
 
-- Tor zum Glarnerland: die Talsohle öffnet sich zum Linthgebiet und Walensee und bietet den Ort-
+- Tor zum Glarnerland: die Talsohle öffnet sich zum Linthgebiet und Walensee und bietet den Ortschaften mit höherem Anteil an Arbeitsplätzen und stärkeren Pendlerströmen ausreichende Entwicklungsmöglichkeiten und optimale Verkehrsanbindungen.
+- Zentrales Haupttal: In der Talsohle des Glarner Mittellandes um den Hauptort Glarus sind die Dienstleistungen stark vertreten. Die Stadt Glarus bildet zusammen mit seinen Nachbarorten das geografische, gesellschaftliche und politische Zentrum des Kantons.
+- Grosstal, Kleintal, Kerenzerberg und Seitentäler: Im Glarnerland reihen sich die Ortschaften entlang von Linth und Sernf perlkettenartig auf. Die Siedlungen sind mit Wohn- und Arbeitsbauten durchmischt. Fabrikareale, Landwirtschaftsgüter, traditionelle und neue Wohnbauten sowie vielfältig genutzte Grünflächen bilden zusammen eine attraktive Kulturlandschaft.
+- Steile Bergflanken: Auf der gesamten Länge des Bergtals umrahmen steile Bergflanken die Talsohlen und erreichen rasch das Niveau der höher gelegenen Alpen und Berge. Ausgedehnte Wälder nehmen hier die Schutzfunktion wahr.
+- Berg- und Gebirgslandschaften: Über die gesamte Fläche des Kantons erstrecken sich Berg- und Hochgebirgslandschaften mit Sömmerungsweiden, extensiven Erholungsgebieten und unberührten Ruhe- und Schongebieten.
 
-schaften mit höherem Anteil an Arbeitsplätzen und stärkeren Pendlerströmen ausreichende Ent-
+Charakteristisch für Glarus ist zudem die spezielle Lage und Erschliessung. Mit Bahnlinie und Nationalstrasse ist Glarus in der Linthebene grossräumig an das übergeordnete Verkehrsnetz angeschlossen. Über diesen Anschluss ergeben sich auch die zwei wichtigen Orientierungen des Kantons in den Wirtschaftsraum Zürich einerseits und den Raum Walensee/Sarganserland andererseits. Eine gute Talerschliessung mit Bahn, Bus, Individualverkehr und Langsamverkehr schafft ideale Voraussetzungen für den lokalen und regionalen Verkehr.
 
-wicklungsmöglichkeiten und optimale Verkehrsanbindungen.
+## G2 Übergeordnete Hauptziele
 
-- Zentrales Haupttal: In der Talsohle des Glarner Mittellandes um den Hauptort Glarus sind die
+- Der Kanton Glarus will die Attraktivität als offener Wirtschafts-, Wohn- und Erholungsraum erhalten und sich qualitativ weiterentwickeln.
+- Zentrale Grundlage für eine ökonomisch, ökologisch und gesellschaftlich nachhaltige Entwicklung bildet eine ausreichende Wirtschaftskraft.
+- Die kulturellen Werte, die landschaftlichen und ökologischen Ressourcen des Kantons bilden für die Entwicklung einen zentralen Erfolgsfaktor und werden im Gesamtinteresse sorgfältig mit anderen Nutzungsansprüchen abgestimmt.
 
-Dienstleistungen stark vertreten. Die Stadt Glarus bildet zusammen mit seinen Nachbarorten das
+G - 1 – Die gute Verkehrsanbindung und Erschliessung soll erhalten werden und Erweiterungen sollen auf die Bedürfnisse der Siedlungs- und Landschaftsqualität optimal abgestimmt werden.
 
-geografische, gesellschaftliche und politische Zentrum des Kantons.
+## Wirtschafts- und Standortqualitäten
 
-- Grosstal, Kleintal, Kerenzerberg und Seitentäler: Im Glarnerland reihen sich die Ortschaften ent-
-
-lang von Linth und Sernf perlkettenartig auf. Die Siedlungen sind mit Wohn- und Arbeitsbauten
-
-durchmischt. Fabrikareale, Landwirtschaftsgüter, traditionelle und neue Wohnbauten sowie viel-
-
-fältig genutzte Grünflächen bilden zusammen eine attraktive Kulturlandschaft.
-
-- Steile Bergflanken: Auf der gesamten Länge des Bergtals umrahmen steile Bergflanken die Tal-
-
-sohlen und erreichen rasch das Niveau der höher gelegenen Alpen und Berge. Ausgedehnte Wäl-
-
-der nehmen hier die Schutzfunktion wahr.
-
-- Berg- und Gebirgslandschaften: Über die gesamte Fläche des Kantons erstrecken sich Berg- und
-
-Hochgebirgslandschaften mit Sömmerungsweiden, extensiven Erholungsgebieten und unberühr-
-
-ten Ruhe- und Schongebieten.
-
-Charakteristisch für Glarus ist zudem die spezielle Lage und Erschliessung. Mit Bahnlinie und Natio-
-
-nalstrasse ist Glarus in der Linthebene grossräumig an das übergeordnete Verkehrsnetz angeschlos-
-
-sen. Über diesen Anschluss ergeben sich auch die zwei wichtigen Orientierungen des Kantons in den
-
-Wirtschaftsraum Zürich einerseits und den Raum Walensee/Sarganserland andererseits. Eine gute
-
-Talerschliessung mit Bahn, Bus, Individualverkehr und Langsamverkehr schafft ideale Voraussetzun-
-
-gen für den lokalen und regionalen Verkehr.
-
-##  
-
-
-- Der Kanton Glarus will die Attraktivität als offener Wirtschafts-, Wohn- und Erholungsraum erhal-
-
-ten und sich qualitativ weiterentwickeln.
-
-- Zentrale Grundlage für eine ökonomisch, ökologisch und gesellschaftlich nachhaltige Entwicklung
-
-bildet eine ausreichende Wirtschaftskraft.
-
-- Die kulturellen Werte, die landschaftlichen und ökologischen Ressourcen des Kantons bilden für
-
-die Entwicklung einen zentralen Erfolgsfaktor und werden im Gesamtinteresse sorgfältig mit ande-
-
-ren Nutzungsansprüchen abgestimmt.
-
-G - 1 – Die gute Verkehrsanbindung und Erschliessung soll erhalten werden und Erweiterungen sollen
-
-auf die Bedürfnisse der Siedlungs- und Landschaftsqualität optimal abgestimmt werden.
-
-##  
-
-
-
-
-Der Wirtschaftraum Glarus ist traditionell auf qualifizierte industrielle und gewerbliche Produktion aus-
-
-gerichtet. Mit dem Strukturwandel gewinnt die Dienstleistungsbranche an Terrain.
+Der Wirtschaftraum Glarus ist traditionell auf qualifizierte industrielle und gewerbliche Produktion ausgerichtet. Mit dem Strukturwandel gewinnt die Dienstleistungsbranche an Terrain.
 
 Chancen / Stärken Gefahren / Schwächen
 
-- „Werkplatz“ und „Freizeitplatz“ – Politik und Verwaltung: Kleinteilige
-
-Verwaltungsstrukturen und belastetes
-
-- Energie / Wasserkraft
-
-Milizsystem
-
+- „Werkplatz“ und „Freizeitplatz“ – Politik und Verwaltung: Kleinteilige Verwaltungsstrukturen und belastetes
+- Energie / Wasserkraft Milizsystem
 - Arbeitsmarkt
 - Kleinteilige Entwicklungen und
-- Verfügbarkeit von Immobilien
-
-kontraproduktive Zersiedelung
-
+- Verfügbarkeit von Immobilien kontraproduktive Zersiedelung
 - Steuerumfeld
 - industrielle, gewerbliche Tradition
-- Ausbau von wirtschaftsräumlichen
-
-Allianzen
+- Ausbau von wirtschaftsräumlichen Allianzen
 
 Ziele / Strategie:
 
 - Wettbewerbsfähigkeit von Industrie, Gewerbe und Dienstleistungen stärken
-- Überdurchschnittliche Bedeutung des Tourismus erhalten und Chancen für Angebotsentwick-
+- Überdurchschnittliche Bedeutung des Tourismus erhalten und Chancen für Angebotsentwicklungen, welche aus dem Gesamtinteresse positiv beurteilt werden, unterstützen
 
-lungen, welche aus dem Gesamtinteresse positiv beurteilt werden, unterstützen
+## Siedlungsentwicklung
 
-## 
-
-
-
-
-Der Gesamtsiedlungsraum zeichnet sich durch die historische landwirtschaftliche und industrielle
-
-Prägung des Kantons aus.
+Der Gesamtsiedlungsraum zeichnet sich durch die historische landwirtschaftliche und industrielle Prägung des Kantons aus.
 
 Chancen / Stärken Gefahren / Schwächen
 
-- Hauptstadt und Ortschaften als – Schleichende Zersiedlung
-
-kleinräumiges attraktives – Unkoordinierte Baulandreserven
-
-Siedlungsgefüge
-
-- Zusammenspiel von Siedlung und
-
-Landschaft
-
-- Wertvolle Ortsbild- und
-
-Denkmalschutzobjekte
-
-- Breites Bauland- und Liegenschaften-
-
-angebot
+- Hauptstadt und Ortschaften als – Schleichende Zersiedlung kleinräumiges attraktives – Unkoordinierte Baulandreserven Siedlungsgefüge
+- Zusammenspiel von Siedlung und Landschaft
+- Wertvolle Ortsbild- und Denkmalschutzobjekte
+- Breites Bauland- und Liegenschaftenangebot
 
 Ziele / Strategie:
 
@@ -1311,52 +750,27 @@ Ziele / Strategie:
 
 G - 2
 
-## 
- 
- 
+## Landwirtschaft, Wald und Naturgefahren
 
-Die Landwirtschaft befindet sich in einem starken Strukturwandel. Sie erfüllt primär drei Funktionen:
+Die Landwirtschaft befindet sich in einem starken Strukturwandel. Sie erfüllt primär drei Funktionen: Unterhalt und Bewirtschaftung von Erholungs- und Tourismusräumen, Produktion von landwirtschaftlichen Gütern und ökologische Ausgleichsmassnahmen.
 
-Unterhalt und Bewirtschaftung von Erholungs- und Tourismusräumen, Produktion von landwirtschaftli-
-
-chen Gütern und ökologische Ausgleichsmassnahmen.
-
-Der Wald erfüllt neben der nachhaltigen Rohstoff- und Energieproduktion eine wichtige Schutzfunk-
-
-tion.
+Der Wald erfüllt neben der nachhaltigen Rohstoff- und Energieproduktion eine wichtige Schutzfunktion.
 
 Chancen / Stärken Gefahren / Schwächen
 
-- Heute noch markante Prägung des – Weiterhin starker Strukturwandel
-
-Kantons durch die Landwirtschaft – Siedlungsausdehnung und
-
-- Überlagernde Interessen von Naherholungsfunktionen in Konflikt mit
-
-Tourismus, Landschaftsschutz und Landwirtschaft
-
-Landwirtschaft – Abstimmungsbedarf zwischen
-
-- Nähe von Alpflächen und Talböden Siedlungsentwicklung und
-- Ausgedehnte Waldgebiete Naturgefahren
+- Heute noch markante Prägung des – Weiterhin starker Strukturwandel Kantons durch die Landwirtschaft – Siedlungsausdehnung und
+- Überlagernde Interessen von Naherholungsfunktionen in Konflikt mit Tourismus, Landschaftsschutz und Landwirtschaft Landwirtschaft – Abstimmungsbedarf zwischen
+- Nähe von Alpflächen und Talböden Siedlungsentwicklung und Naturgefahren
+- Ausgedehnte Waldgebiete
 
 Ziele / Strategie:
 
-- Die Landwirtschaft in ihren drei Funktionen (Produktion, Landschaftspflege, Ökologie) unter-
+- Die Landwirtschaft in ihren drei Funktionen (Produktion, Landschaftspflege, Ökologie) unterstützen und fördern.
+- Der Wald wird in seiner Ausdehnung und Qualität erhalten und nach aktuellen Kriterien bewirtschaftet.
 
-stützen und fördern.
+## Tourismus
 
-- Der Wald wird in seiner Ausdehnung und Qualität erhalten und nach aktuellen Kriterien bewirt-
-
-schaftet.
-
-## 
-
-Das heutige Tourismusangebot zeichnet sich durch verschiedene lokale Schwerpunkte und Teil-
-
-angebote aus. Wichtigste Ressourcen des Glarner Tourismus bilden die Kultur- und Gebirgsland-
-
-schaft und die einzigartige Nähe zum Wirtschaftsraum Zürich.
+Das heutige Tourismusangebot zeichnet sich durch verschiedene lokale Schwerpunkte und Teilangebote aus. Wichtigste Ressourcen des Glarner Tourismus bilden die Kultur- und Gebirgslandschaft und die einzigartige Nähe zum Wirtschaftsraum Zürich.
 
 Chancen / Stärken Gefahren / Schwächen
 
@@ -1369,175 +783,86 @@ Chancen / Stärken Gefahren / Schwächen
 
 Ziele / Strategie:
 
-- Das Tourismusangebot soll stärker als Gesamtangebot des Glarnerlandes funktionieren.
-
-Entsprechend wird die Vernetzung und Koordination der Angebote gefördert.
-
+- Das Tourismusangebot soll stärker als Gesamtangebot des Glarnerlandes funktionieren. Entsprechend wird die Vernetzung und Koordination der Angebote gefördert.
 - Die Tourismusangebote werden auf die Bedürfnisse der Landschaft und Ökologie abgestimmt.
 
 G - 3
 
-## 
+## Mobilitätsentwicklung
 
-
-
-Die Mobilitätsentwicklung gliedert sich in die beiden Hauptaufgaben Anschlussqualität Linthebene und
-
-Regionalverkehr Glarnerland.
+Die Mobilitätsentwicklung gliedert sich in die beiden Hauptaufgaben Anschlussqualität Linthebene und Regionalverkehr Glarnerland.
 
 Chancen / Stärken Gefahren / Schwächen
 
-- Gute Anschlusssituation Bahn im – Problematik der stark belasteten
-
-Unterland Ortsdurchfahrten
-
-- Parallele regionale Erschliessung mit – Teilweise mangelnde Abstimmung der
-
-Strasse und öffentlichem Verkehr Siedlungsentwicklung auf den
-
-öffentlichen Verkehr
-
+- Gute Anschlusssituation Bahn im – Problematik der stark belasteten Unterland Ortsdurchfahrten
+- Parallele regionale Erschliessung mit – Teilweise mangelnde Abstimmung der Strasse und öffentlichem Verkehr Siedlungsentwicklung auf den öffentlichen Verkehr
 - Gutes Busnetz
 - Kanton liegt peripher zu
-- Gute Voraussetzungen für den
+- Gute Voraussetzungen für den Hauptverkehrsachsen
 
-Hauptverkehrsachsen Langsamverkehr im Talboden
+Langsamverkehr im Talboden
 
-- Anschlüsse an das
-
-Nationalstrassennetz nicht befriedigend
+- Anschlüsse an das Nationalstrassennetz nicht befriedigend
 
 Ziele / Strategie:
 
-- Anschlussqualität in der Linthebene erhalten und nach Möglichkeit verbessern, insbesondere
-
-Verbindungen nach Zürich
-
-- Verbesserung der Verkehrssituation in den belasteten Ortskernen durch betriebliche und
-
-gestalterische Massnahmen sowie Entlastungsprojekte
-
+- Anschlussqualität in der Linthebene erhalten und nach Möglichkeit verbessern, insbesondere Verbindungen nach Zürich
+- Verbesserung der Verkehrssituation in den belasteten Ortskernen durch betriebliche und gestalterische Massnahmen sowie Entlastungsprojekte
 - Konsequente Förderung des öffentlichen Verkehrs und Langsamverkehrs
 
 Quellen:
 
-- Entwicklungspolitisches Leitbild des Kantons Glarus, Oktober 1999
-- Arbeitspapier zu Grundzüge der räumlichen Entwicklung, Hauser und Spörri, August 1999
+- Entwicklungspolitisches Leitbild des Kantons Glarus, Oktober 1999 - Arbeitspapier zu Grundzüge der räumlichen Entwicklung, Hauser und Spörri, August 1999
 
 G - 4
 
-##  !"!!
-#!
-
+## G3 Wirtschaftspolitische räumliche Schwerpunktstrategie
 
 G - 5
 
-##         
+## S) Siedlung
 
-##   
+## S1 Siedlungsentwicklung 
 
+## S1-1 Siedlungsstruktur
 
-## 
- 
+## Richtplanaufgabe
 
+Alle Gemeinden sollen entsprechend ihren Standortvorteilen und ihrem wirtschaftlichen Potenzial in ihrer optimalen Entwicklung unterstützt werden. Es wird generell eine gute Durchmischung von Wohnen, Arbeiten und Erholung angestrebt.
 
-Alle Gemeinden sollen entsprechend ihren Standortvorteilen und ihrem wirtschaftlichen Potenzial in
+## Problemstellung / Ausgangslage
 
-ihrer optimalen Entwicklung unterstützt werden. Es wird generell eine gute Durchmischung von Woh-
+Während die Gemeinden im Grosstal und im Mittelland in den letzten Jahren einen stetigen Bevölkerungsrückgang zu verzeichnen hatten, konnten sich die Unterlandgemeinden in Bezug auf die Bevölkerungszahlen und die Siedlungsflächen positiv entwickeln. In den Unterlandgemeinden stellt sich daher vor allem die Aufgabe der Erhaltung der Siedlungsqualität sowie der zweckmässigen Siedlungsgliederung und Siedlungsbegrenzung. In den strukturschwachen Mittel- und Hinterlandgemeinden zeigen sich Probleme in wirtschaftlicher Hinsicht. Es fehlt gesamthaft an attraktiven Erwerbs- und Versorgungsmöglichkeiten. Da im Grosstal der Talboden relativ eng ist, zeigt sich aber auch hier die Gefahr der unkoordinierten Ausdehnung des Siedlungsgebietes.
 
-nen, Arbeiten und Erholung angestrebt.
-
-## 
- 
- 
-
-
-Während die Gemeinden im Grosstal und im Mittelland in den letzten Jahren einen stetigen Bevölke-
-
-rungsrückgang zu verzeichnen hatten, konnten sich die Unterlandgemeinden in Bezug auf die Bevöl-
-
-kerungszahlen und die Siedlungsflächen positiv entwickeln. In den Unterlandgemeinden stellt sich
-
-daher vor allem die Aufgabe der Erhaltung der Siedlungsqualität sowie der zweckmässigen Sied-
-
-lungsgliederung und Siedlungsbegrenzung. In den strukturschwachen Mittel- und Hinterlandgemein-
-
-den zeigen sich Probleme in wirtschaftlicher Hinsicht. Es fehlt gesamthaft an attraktiven Erwerbs- und
-
-Versorgungsmöglichkeiten. Da im Grosstal der Talboden relativ eng ist, zeigt sich aber auch hier die
-
-Gefahr der unkoordinierten Ausdehnung des Siedlungsgebietes.
-
-Zur Reduktion der Finanzbelastung der Gemeinden stellt sich zudem vermehrt das Thema der Ge-
-
-meindefusionierung, insbesondere bei den kleineren Gemeinden. Eine Zusammenlegung der Gemein-
-
-den hat bei Luchsingen, Hätzingen und Diesbach während der Richtplanerarbeitung im Jahr 2003
-
-stattgefunden. Sie wurden zur politischen Körperschaft Luchsingen mit den Ortsteilen Luchsingen,
+Zur Reduktion der Finanzbelastung der Gemeinden stellt sich zudem vermehrt das Thema der Gemeindefusionierung, insbesondere bei den kleineren Gemeinden. Eine Zusammenlegung der Gemeinden hat bei Luchsingen, Hätzingen und Diesbach während der Richtplanerarbeitung im Jahr 2003 stattgefunden. Sie wurden zur politischen Körperschaft Luchsingen mit den Ortsteilen Luchsingen,
 
 Luchsingen/ Hätzingen und Luchsingen/ Diesbach.<sup>∗</sup>
 
-Der Kanton Glarus hat aufgrund seiner speziellen historischen Entwicklung und geografischen Rah-
-
-menbedingungen eine starke Identität und Eigenständigkeit. Innerhalb des Kantons hat sich eine
-
-funktionierende Zentrenstruktur entwickelt und bis heute gehalten. Die wachsende Mobilität hat die
-
-Beziehungen in den Wirtschaftsraum Zürich und den Raum Sarganserland-Walensee intensiviert.
-
-Wohnen und Arbeiten sind räumlich zunehmend getrennt. Es stellt sich die Aufgabe sowohl als Wohn-
-
-ort als auch als Wirtschaftsstandort eine hohe Attraktivität zu erhalten und weiter zu entwickeln.
+Der Kanton Glarus hat aufgrund seiner speziellen historischen Entwicklung und geografischen Rahmenbedingungen eine starke Identität und Eigenständigkeit. Innerhalb des Kantons hat sich eine funktionierende Zentrenstruktur entwickelt und bis heute gehalten. Die wachsende Mobilität hat die Beziehungen in den Wirtschaftsraum Zürich und den Raum Sarganserland-Walensee intensiviert. Wohnen und Arbeiten sind räumlich zunehmend getrennt. Es stellt sich die Aufgabe sowohl als Wohnort als auch als Wirtschaftsstandort eine hohe Attraktivität zu erhalten und weiter zu entwickeln.
 
 Richtungsweisende Festlegungen
 
-1\. Der Hauptort Glarus stellt mit seinen zentralen Einrichtungen wie den zahlreichen Einkaufsmöglichkeiten, dem
+1\. Der Hauptort Glarus stellt mit seinen zentralen Einrichtungen wie den zahlreichen Einkaufsmöglichkeiten, dem übergeordneten Dienstleistungsangebot, den kulturellen und gesellschaftlichen Aktivitäten sowie der kantonalen Verwaltung das traditionelle Zentrum des Kantons dar.
 
-übergeordneten Dienstleistungsangebot, den kulturellen und gesellschaftlichen Aktivitäten sowie der kantona-
+∗<sup>Mit der Gemeindefusion von Hätzingen, Diesbach und Luchsingen zur Gemeinde Luchsingen gilt bei deren Aufzählungen die</sup> Abstimmungsanweisung immer für die politische Gemeinde Luchsingen.
 
-len Verwaltung das traditionelle Zentrum des Kantons dar.
+S - 1 2. Als Zentren mit regionaler Ausstrahlung gelten, insbesondere auf Grund ihrer Versorgungseinrichtungen, die Orte Niederurnen, Näfels, Netstal und Schwanden.
 
-∗<sup>Mit der Gemeindefusion von Hätzingen, Diesbach und Luchsingen zur Gemeinde Luchsingen gilt bei deren Aufzählungen die</sup>
+3\. Linthal / Braunwald und Elm bilden im Hinterland und Sernftal gestützt auf ihre touristische Bedeutung wichtige Talversorgungs-Zentren.
 
-Abstimmungsanweisung immer für die politische Gemeinde Luchsingen.
-
-S - 1 2. Als Zentren mit regionaler Ausstrahlung gelten, insbesondere auf Grund ihrer Versorgungseinrichtungen, die
-
-Orte Niederurnen, Näfels, Netstal und Schwanden.
-
-3\. Linthal / Braunwald und Elm bilden im Hinterland und Sernftal gestützt auf ihre touristische Bedeutung
-
-wichtige Talversorgungs-Zentren.
-
-4\. Um kommunale Stärken und Schwächen in der Siedlungs- und Infrastrukturentwicklung auszugleichen und in
-
-der Lösung der vielfältigen kommunalen Aufgaben ein wirksames Potenzial zu erreichen, fördert der Kanton
-
-vermehrt die Zusammenarbeit zwischen den Gemeinden.
+4\. Um kommunale Stärken und Schwächen in der Siedlungs- und Infrastrukturentwicklung auszugleichen und in der Lösung der vielfältigen kommunalen Aufgaben ein wirksames Potenzial zu erreichen, fördert der Kanton vermehrt die Zusammenarbeit zwischen den Gemeinden.
 
 S - 2
 
-##     
+## S1-2 Siedlungsgebiet / Bauzonen
 
-## 
- 
+## Richtplanaufgabe
 
+Der Boden ist haushälterisch zu nutzen. Die Siedlungen sind nach den Bedürfnissen der Bevölkerung zu gestalten und in ihrer Ausdehnung zu begrenzen. Der Richtplan bezeichnet aufgrund der Ausgangslage Siedlungsgebiete für die mittelfristige bauliche Entwicklung.
 
-Der Boden ist haushälterisch zu nutzen. Die Siedlungen sind nach den Bedürfnissen der Bevölkerung
+## Problemstellung / Ausgangslage
 
-zu gestalten und in ihrer Ausdehnung zu begrenzen. Der Richtplan bezeichnet aufgrund der Aus-
-
-gangslage Siedlungsgebiete für die mittelfristige bauliche Entwicklung.
-
-## 
- 
- 
-
-
-
-
-  
+Grösse der Bauzonen:
 
 Wohn- und Bauzonen <sup>Arbeitsplatzzonen</sup> Mischzonen
 
@@ -1578,74 +903,29 @@ Wohn- und Bauzonen <sup>Arbeitsplatzzonen</sup> Mischzonen
 | Matt | 29.4 | 13.0 | 44% | 23.1 | 11.0 | 48% | 2.7 | 1.1 | 41% | 3.7 |
 | Elm | 35.5 | 8.1 | 23% | 19.5 | 5.5 | 28% | 3.0 | 0.5 | 17% | 13.1 |
 
-   
-  
- 
-        !!"
+Bauzonen: inkl. Zonen mit noch nicht bestimmten Nutzungen. Quelle: Kantonales Hochbauamt, Fachstelle Raumplanung, Stand 2003
 
-S - 3 Die Baulandreserven betragen gesamthaft über den Kanton 28 Prozent. In den Wohn- und Misch-
+S - 3 Die Baulandreserven betragen gesamthaft über den Kanton 28 Prozent. In den Wohn- und Mischzonen sind 28 Prozent unbebaute Reserven vorhanden, in den Arbeitsplatzzonen (Industriezonen) 36 Prozent. Die Gemeinden haben im Rahmen ihrer Nutzungsplanungen ihren Bedarf an Bauzonen für die nächsten 15 Jahre weitgehend ausgeschieden. Aus gesamtkantonaler Sicht, gestützt auf eine Erhebung des Kantons (Stand 2003), sind genügend Baulandreserven vorhanden.
 
-zonen sind 28 Prozent unbebaute Reserven vorhanden, in den Arbeitsplatzzonen (Industriezonen) 36
+Erschliessungsprogramm
 
-Prozent. Die Gemeinden haben im Rahmen ihrer Nutzungsplanungen ihren Bedarf an Bauzonen für
+Die Eidgenössische Verordnung über die Raumplanung verlangt seit dem 1. April 1996 für die Bauzonen ein Erschliessungsprogramm (Art. 31 RPV vom 28. Juni 2000). Dieses soll aufzeigen, zu welchem Zeitpunkt und mit welchen Mitteln das Gemeinwesen seine Bauzonen innerhalb von 15 Jahren zu erschliessen beabsichtigt. Im Kanton Glarus sind diesbezüglich noch keine Anstrengungen unternommen worden. Mit dem kantonalen Richtplan soll nun ein entsprechender Auftrag formuliert werden.
 
-die nächsten 15 Jahre weitgehend ausgeschieden. Aus gesamtkantonaler Sicht, gestützt auf eine
+Stand der Nutzungsplanung
 
-Erhebung des Kantons (Stand 2003), sind genügend Baulandreserven vorhanden.
+Alle Gemeinden haben einen rechtsgültigen Nutzungsplan. Zahlreiche Gemeinden haben in den letzten Jahren ihre Nutzungsplanungen revidiert.
 
+Siedlungsgebiet im Richtplan
 
- 
-
-
-
-Die Eidgenössische Verordnung über die Raumplanung verlangt seit dem 1. April 1996 für die Bauzo-
-
-nen ein Erschliessungsprogramm (Art. 31 RPV vom 28. Juni 2000). Dieses soll aufzeigen, zu wel-
-
-chem Zeitpunkt und mit welchen Mitteln das Gemeinwesen seine Bauzonen innerhalb von 15 Jahren
-
-zu erschliessen beabsichtigt. Im Kanton Glarus sind diesbezüglich noch keine Anstrengungen unter-
-
-nommen worden. Mit dem kantonalen Richtplan soll nun ein entsprechender Auftrag formuliert wer-
-
-den.
-
- 
-   
-
-Alle Gemeinden haben einen rechtsgültigen Nutzungsplan. Zahlreiche Gemeinden haben in den letz-
-
-ten Jahren ihre Nutzungsplanungen revidiert.
-
-   
-
-Der Richtplan bezeichnet das Siedlungsgebiet. Der im Plan bezeichnete Umfang des Siedlungsge-
-
-bietes setzt sich grundsätzlich aus den rechtskräftigen Bauzonen der Gemeinden zusammen.
+Der Richtplan bezeichnet das Siedlungsgebiet. Der im Plan bezeichnete Umfang des Siedlungsgebietes setzt sich grundsätzlich aus den rechtskräftigen Bauzonen der Gemeinden zusammen.
 
 Richtungsweisende Festlegungen
 
-1\. Die bauliche Entwicklung soll gesamthaft im Rahmen der heute ausgeschiedenen Baugebiete stattfinden.
-
-Verlagerungen und Ergänzungen von Baugebieten aus Gründen der Nachfrage und Siedlungsqualität sind
-
-möglich.
+1\. Die bauliche Entwicklung soll gesamthaft im Rahmen der heute ausgeschiedenen Baugebiete stattfinden. Verlagerungen und Ergänzungen von Baugebieten aus Gründen der Nachfrage und Siedlungsqualität sind möglich.
 
 2\. Die Gemeinden koordinieren ihre langfristige Entwicklung in Zusammenarbeit mit den Nachbargemeinden.
 
-Das Raumplanungsgesetz des Bundes, die kantonale Gesetzgebung und der kantonale Richtplan
-
-legen die Kriterien fest für die Entwicklung des Siedlungsgebietes. Für die Anpassung der Bauzonen
-
-im Rahmen der Nutzungsplanrevision beschreibt der Richtplan Kriterien und Spielräume, welche mit
-
-und ohne Richtplananpassung bestehen. So sind in den Gemeinden bei entsprechendem Bedarfs-
-
-nachweis Neueinzonungen in einem beschränkten Umfang auch ohne Anpassung des Richtplans zu-
-
-lässig. Im Rahmen einer periodischen Fortschreibung des Richtplans sind diese Änderungen nach-
-
-zuführen.
+Das Raumplanungsgesetz des Bundes, die kantonale Gesetzgebung und der kantonale Richtplan legen die Kriterien fest für die Entwicklung des Siedlungsgebietes. Für die Anpassung der Bauzonen im Rahmen der Nutzungsplanrevision beschreibt der Richtplan Kriterien und Spielräume, welche mit und ohne Richtplananpassung bestehen. So sind in den Gemeinden bei entsprechendem Bedarfsnachweis Neueinzonungen in einem beschränkten Umfang auch ohne Anpassung des Richtplans zulässig. Im Rahmen einer periodischen Fortschreibung des Richtplans sind diese Änderungen nachzuführen.
 
 S - 4 Abstimmungsanweisung  (vom Bundesrat am 16.4.2008 zur Überarbeitung zurückgewiesen) Nr. S1-2/1
 
@@ -1653,11 +933,7 @@ Vom Landrat am 27.04.2005 zur Überarbeitung zurückgewiesen
 
 Abstimmungsanweisung Nr. S1-2/2
 
-Der Kanton beauftragt die Gemeinden zur Erstellung eines Erschliessungsprogrammes. Er erstellt dafür eine
-
-Arbeitshilfe. Das Erschliessungsprogramm legt fest, welche Gebiete zu welchem Zeitpunkt erschlossen und
-
-welche bestehenden Erschliessungsanlagen geändert oder erneuert werden sollen.
+Der Kanton beauftragt die Gemeinden zur Erstellung eines Erschliessungsprogrammes. Er erstellt dafür eine Arbeitshilfe. Das Erschliessungsprogramm legt fest, welche Gebiete zu welchem Zeitpunkt erschlossen und welche bestehenden Erschliessungsanlagen geändert oder erneuert werden sollen.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
@@ -1669,91 +945,45 @@ nach Inkrafttreten des Richtplans
 
 Verweis auf massgebliche Grundlagen
 
-Bundesgesetz über die Raumplanung (RPG) vom 22. Juni 1979, SR 700 (Art. 19) (inkl. Änderung vom 20. März
-
-1998\)
+Bundesgesetz über die Raumplanung (RPG) vom 22. Juni 1979, SR 700 (Art. 19) (inkl. Änderung vom 20. März 1998)
 
 Abstimmungsanweisung Nr. S1-2/3
 
 Als spezielle Voraussetzungen für Ergänzungen des Baugebietes gelten:
 
- Nachweis, dass die entsprechenden Nutzungsreserven in den bestehenden Bauzonen erschöpft oder
-
-ungeeignet sind.
+ Nachweis, dass die entsprechenden Nutzungsreserven in den bestehenden Bauzonen erschöpft oder ungeeignet sind.
 
  Nachweis der Nachfrage, der qualitativen Eignung und der Aufnahme in das Erschliessungsprogramm.
 
  Prüfung von möglichen Baugebietsverlagerungen.
 
-Der Kanton prüft im Rahmen des Genehmigungsverfahrens, ob die Voraussetzungen für Baugebietserweite-
-
-rungen gegeben sind. Baugebietsverlagerungen können als Bedingung für die Baugebietserweiterung verlangt
-
-werden.
+Der Kanton prüft im Rahmen des Genehmigungsverfahrens, ob die Voraussetzungen für Baugebietserweiterungen gegeben sind. Baugebietsverlagerungen können als Bedingung für die Baugebietserweiterung verlangt werden.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
 | Festsetzung | Alle Gemeinden | Nutzungsplanverfahren |
 
-Departement Bau und Umwelt, Fachstelle
-
-Raumentwicklung
+Departement Bau und Umwelt, Fachstelle Raumentwicklung
 
 S - 5
 
-## !   "
+## S1-3 Siedlungstrenngürtel
 
+## Richtplanaufgabe
 
-## 
- 
+Siedlungen und die sie umgebenden Landschaften sind so aufeinander abzustimmen, dass die für den Kanton Glarus charakteristische Siedlungsstruktur erhalten bleibt.
 
+## Problemstellung / Ausgangslage
 
-Siedlungen und die sie umgebenden Landschaften sind so aufeinander abzustimmen, dass die für
+In den letzten Jahrzehnten hat die überbaute Fläche im Talboden und an Hanglagen stark zugenommen. Mit der Ausdehnung gehen charakteristische Strukturen und typische Siedlungsbilder von Dörfern verloren. Die Bildung von agglomerationsartigen Siedlungsbändern soll mit Hilfe von Siedlungstrenngürteln vermieden werden. Die Siedlungstrenngürtel sind ausserdem ein hilfreiches Mittel zur Erhaltung von Freiräumen und der Umweltqualität in Siedlungsnähe sowie von Vernetzungskorridoren für Tiere und Pflanzen. Handlungsbedarf besteht insbesondere im Unterland, im Raum Glarus und im Raum Schwanden. Die im Plan dargestellten Siedlungstrenngürtel sind nur schematisch; sie können daher auf dem Plan das Siedlungsgebiet tangieren.
 
-den Kanton Glarus charakteristische Siedlungsstruktur erhalten bleibt.
-
-## 
- 
- 
-
-
-In den letzten Jahrzehnten hat die überbaute Fläche im Talboden und an Hanglagen stark zugenom-
-
-men. Mit der Ausdehnung gehen charakteristische Strukturen und typische Siedlungsbilder von Dör-
-
-fern verloren. Die Bildung von agglomerationsartigen Siedlungsbändern soll mit Hilfe von Siedlungs-
-
-trenngürteln vermieden werden. Die Siedlungstrenngürtel sind ausserdem ein hilfreiches Mittel zur
-
-Erhaltung von Freiräumen und der Umweltqualität in Siedlungsnähe sowie von Vernetzungskorridoren
-
-für Tiere und Pflanzen. Handlungsbedarf besteht insbesondere im Unterland, im Raum Glarus und im
-
-Raum Schwanden. Die im Plan dargestellten Siedlungstrenngürtel sind nur schematisch; sie können
-
-daher auf dem Plan das Siedlungsgebiet tangieren.
-
-Im Hinterland besteht ein geringer Siedlungsdruck. Die Gemeinden haben ausreichende Bauzonen
-
-ausgeschieden. Im Vordergrund steht hier die Zusammenarbeit unter den Gemeinden in der Infra-
-
-strukturplanung, den öffentlichen Bauten und Anlagen und bei der Abstimmung der Siedlungsent-
-
-wicklung und den Erschliessungen. Hier ist daher vor allem die Zusammenarbeit der Gemeinden bei
-
-der Erarbeitung von gemeindeübergreifenden Entwicklungsperspektiven gefragt.
+Im Hinterland besteht ein geringer Siedlungsdruck. Die Gemeinden haben ausreichende Bauzonen ausgeschieden. Im Vordergrund steht hier die Zusammenarbeit unter den Gemeinden in der Infrastrukturplanung, den öffentlichen Bauten und Anlagen und bei der Abstimmung der Siedlungsentwicklung und den Erschliessungen. Hier ist daher vor allem die Zusammenarbeit der Gemeinden bei der Erarbeitung von gemeindeübergreifenden Entwicklungsperspektiven gefragt.
 
 Richtungsweisende Festlegungen
 
-1\. Der Richtplan bezeichnet zur grossräumigen Gliederung der Siedlungsgebiete und zur dauernden Abgren-
+1\. Der Richtplan bezeichnet zur grossräumigen Gliederung der Siedlungsgebiete und zur dauernden Abgrenzung von Siedlung und Landschaft die Siedlungstrenngürtel von kantonaler Bedeutung.
 
-zung von Siedlung und Landschaft die Siedlungstrenngürtel von kantonaler Bedeutung.
-
-2\. Die Gemeinden legen im Nutzungsplan zur grossräumigen Gliederung der Siedlungsgebiete und zur
-
-dauernden Abgrenzung von Siedlung und Landschaft die Siedlungstrenngürtel von kommunaler Bedeutung
-
-fest.
+2\. Die Gemeinden legen im Nutzungsplan zur grossräumigen Gliederung der Siedlungsgebiete und zur dauernden Abgrenzung von Siedlung und Landschaft die Siedlungstrenngürtel von kommunaler Bedeutung fest.
 
 Abstimmungsanweisung  (vom Bundesrat am 16.4.08 zur Überarbeitung zurückgewiesen)
 
@@ -1765,80 +995,25 @@ Vom Landrat am 27.04.2005 abgelehnt
 
 S - 6
 
-## # $ %
-&
-   ' 
- 
-  
+## S1-4 Landschaftsprägende Bauten und Anlagen ausserhalb Bauzonen
 
 (vom Bundesrat am 16.4.2008 nicht genehmigt)
 
-## 
- 
+## Richtplanaufgabe
 
+Gemäss Bundesrecht können die Kantone die Änderung der Nutzung (und die damit verbundenen baulichen Massnahmen) bestehender Bauten als landschaftsprägende geschützte Bauten nur dann als standortgebunden bewilligen, wenn der kantonale Richtplan die Kriterien enthält, nach denen die Schutzwürdigkeit der Landschaften und Bauten zu beurteilen sind. Zudem müssen die Arten der Kulturlandschaften bezeichnet sein, die grundsätzlich als Einheit der Baute mit der Landschaft schützenswert sind.
 
-Gemäss Bundesrecht können die Kantone die Änderung der Nutzung (und die damit verbundenen
+## Problemstellung / Ausgangslage
 
-baulichen Massnahmen) bestehender Bauten als landschaftsprägende geschützte Bauten nur dann
+Kulturlandschaften haben sich aufgrund natürlicher Voraussetzungen und spezifischer Bewirtschaftungsformen entwickelt. Für diese Bewirtschaftungsformen wurden Bauten erstellt, die als prägende Elemente dieser Kulturlandschaft wirken können. Mit dem Strukturwandel in der Landwirtschaft sind diese traditionellen Bauten nicht mehr funktionstüchtig und gefährdet. Um die Bauten erhalten zu können, sind unter bestimmten Voraussetzungen bauliche Veränderungen und vollständige Zweckänderungen möglich (z.B. Umnutzung bei funktionslos gewordenen leer stehenden Bauten).
 
-als standortgebunden bewilligen, wenn der kantonale Richtplan die Kriterien enthält, nach denen die
+Es besteht das Bestreben, solche Kulturlandschaften samt den Bauten zu erhalten, welche den besonderen Wert der Landschaft ausmachen. Der Kanton Glarus verfügt zur Zeit noch über kein Verzeichnis der landschaftsprägenden, geschützten Bauten. Hingegen besteht ein Verzeichnis der Landschaften von regionaler Bedeutung (Direktion für Landwirtschaft, Wald und Umwelt, 1996). Die Schutzziele für die Landschaften müssen durch die Behörden von Kanton und Gemeinden bei Entscheiden mit landschaftlichen Auswirkungen angemessen berücksichtigt werden. In der Regel geht es beim Verzeichnis der Landschaften von regionaler Bedeutung einerseits um die Erhaltung von landschaftsprägenden Elementen der Kulturlandschaft (Hecken, Trockenmauern, traditionelle Bauten der Kulturlandschaften) und andererseits um die Verhinderung von unangepassten Bauten und zusätzlichen Erschliessungen.
 
-Schutzwürdigkeit der Landschaften und Bauten zu beurteilen sind. Zudem müssen die Arten der Kul-
-
-turlandschaften bezeichnet sein, die grundsätzlich als Einheit der Baute mit der Landschaft schützens-
-
-wert sind.
-
-## 
- 
- 
-
-
-Kulturlandschaften haben sich aufgrund natürlicher Voraussetzungen und spezifischer Bewirtschaf-
-
-tungsformen entwickelt. Für diese Bewirtschaftungsformen wurden Bauten erstellt, die als prägende
-
-Elemente dieser Kulturlandschaft wirken können. Mit dem Strukturwandel in der Landwirtschaft sind
-
-diese traditionellen Bauten nicht mehr funktionstüchtig und gefährdet. Um die Bauten erhalten zu
-
-können, sind unter bestimmten Voraussetzungen bauliche Veränderungen und vollständige Zweck-
-
-änderungen möglich (z.B. Umnutzung bei funktionslos gewordenen leer stehenden Bauten).
-
-Es besteht das Bestreben, solche Kulturlandschaften samt den Bauten zu erhalten, welche den
-
-besonderen Wert der Landschaft ausmachen. Der Kanton Glarus verfügt zur Zeit noch über kein
-
-Verzeichnis der landschaftsprägenden, geschützten Bauten. Hingegen besteht ein Verzeichnis der
-
-Landschaften von regionaler Bedeutung (Direktion für Landwirtschaft, Wald und Umwelt, 1996). Die
-
-Schutzziele für die Landschaften müssen durch die Behörden von Kanton und Gemeinden bei Ent-
-
-scheiden mit landschaftlichen Auswirkungen angemessen berücksichtigt werden. In der Regel geht es
-
-beim Verzeichnis der Landschaften von regionaler Bedeutung einerseits um die Erhaltung von land-
-
-schaftsprägenden Elementen der Kulturlandschaft (Hecken, Trockenmauern, traditionelle Bauten der
-
-Kulturlandschaften) und andererseits um die Verhinderung von unangepassten Bauten und zusätz-
-
-lichen Erschliessungen.
-
-Traditionellerweise hat die Alpwirtschaft eine hohe Bedeutung. Die Arten der Kulturlandschaften
-
-umfassen deshalb Landschaft und Siedlung vorab in diesem Raum. Die Kulturlandschaften werden
-
-aufgrund der Siedlungsformen definiert ohne eine regionale Unterscheidung. Sie beziehen sich damit
-
-also auf die Bewirtschaftungsform und die daraus entstandene Siedlungsform.
+Traditionellerweise hat die Alpwirtschaft eine hohe Bedeutung. Die Arten der Kulturlandschaften umfassen deshalb Landschaft und Siedlung vorab in diesem Raum. Die Kulturlandschaften werden aufgrund der Siedlungsformen definiert ohne eine regionale Unterscheidung. Sie beziehen sich damit also auf die Bewirtschaftungsform und die daraus entstandene Siedlungsform.
 
 Folgende Arten von Kulturlandschaften werden definiert:
 
-• Alpsiedlungen (Streusiedlungen und vormals je nach Jahreszeit genutzte oder bewohnte Sied-
-
-lungen)
+• Alpsiedlungen (Streusiedlungen und vormals je nach Jahreszeit genutzte oder bewohnte Siedlungen)
 
 • temporär genutzte Bauten in der Alpwirtschaft (z.B. für die Wildheuet)
 
@@ -1853,9 +1028,7 @@ S - 7 – Alpsiedlungen (Streusiedlungen und vormals je nach Jahreszeit genutzte
 
  Die Bauten entsprechen dem gebiets- und nutzungsspezifischen Bautyp.
 
- Die erhaltenen Bausubstanzen sowie die Umgebung lassen eine Umnutzung zu, ohne dass die
-
-bautypischen Merkmale, die den Wert der Gebäude bestimmen, beeinträchtigt werden.
+ Die erhaltenen Bausubstanzen sowie die Umgebung lassen eine Umnutzung zu, ohne dass die bautypischen Merkmale, die den Wert der Gebäude bestimmen, beeinträchtigt werden.
 
 Zuständigkeit Termine / Verfahren
 
@@ -1865,99 +1038,40 @@ laufend
 
 Zuständigkeit Termine / Verfahren
 
-Departement Bildung und Kultur, Fachstelle Genehmigungsverfahren
-
-Denkmalpflege, laufend Departement Bau und Umwelt, Fachstelle
-
-Raumentwicklung
+Departement Bildung und Kultur, Fachstelle Genehmigungsverfahren Denkmalpflege, laufend Departement Bau und Umwelt, Fachstelle Raumentwicklung
 
 S - 8
 
-##  
+## S2 Wirtschaftsentwicklung 
 
-  
+## S2-1 Industrie, Gewerbe und Dienstleistungen
 
-##  ( 
-)*
- +   
+## Richtplanaufgabe
 
-## 
- 
+Es sind geeignete räumliche Voraussetzungen für die Wirtschaft zu schaffen und zu erhalten. Wohn- und Arbeitsgebiete sind einander zweckmässig zuzuordnen und durch das öffentliche Verkehrsnetz hinreichend zu erschliessen.
 
-
-Es sind geeignete räumliche Voraussetzungen für die Wirtschaft zu schaffen und zu erhalten. Wohn-
-
-und Arbeitsgebiete sind einander zweckmässig zuzuordnen und durch das öffentliche Verkehrsnetz
-
-hinreichend zu erschliessen.
-
-Die Anforderungen an die Wirtschaftsentwicklungsgebiete von kantonaler Bedeutung werden aus dem
-
-aktuellen entwicklungspolitischen Leitbild des Kantons abgeleitet:
+Die Anforderungen an die Wirtschaftsentwicklungsgebiete von kantonaler Bedeutung werden aus dem aktuellen entwicklungspolitischen Leitbild des Kantons abgeleitet:
 
 - Erschlossenes Land an geeigneten Standorten
 - Vermittlung von rasch überbaubaren Flächen
 - Vermittlung von Gebäuden für Industrie, Gewerbe und Dienstleistungen
 - Information und Marketing
 
-Für bestehende, brachliegende oder nur marginal genutzte Industrieareale sind sinnvolle Umnutzun-
+Für bestehende, brachliegende oder nur marginal genutzte Industrieareale sind sinnvolle Umnutzungen zu überprüfen.
 
-gen zu überprüfen.
+## Problemstellung / Ausgangslage
 
-## 
- 
- 
+Die aktuelle Produktionsstruktur im Kanton Glarus ist geprägt durch eine relativ überdurchschnittliche Vertretung wertschöpfungsschwacher Branchen. Es handelt sich dabei um Betriebe aus den Bereichen Baugewerbe und baunahe Branchen oder Textilindustrie. Wertschöpfungsintensive Wirtschaftszweige wie z.B. finanzplatzorientierte Unternehmen oder die chemische Industrie sind trotz positiver Ansätze relativ schwach vertreten. Dennoch verfügt der Kanton Glarus über einige sehr dynamische und wertschöpfungsstarke Betriebe (v.a. in der Maschinen- und Kunststoffindustrie).
 
+Zwischen 1991 und 1998 hat die Zahl der Voll- und Teilzeitbeschäftigten im Kanton Glarus um 14% abgenommen. Vom Strukturwandel in Richtung wertschöpfungsintensiver, hochwertiger und dienstleistungsintensiver Arbeitsplätze mit hoher Produktivität ist der Kanton Glarus mit einem überdurchschnittlichen Anteil an wertschöpfungsschwachen Branchen besonders betroffen. Zwischen 1985 und 1995 hat der Anteil der Voll- und Teilzeitbeschäftigten im 1. Sektor um 20%, im 2. Sektor um 10% abgenommen, der Anteil der Beschäftigten im 3. Sektor hat hingegen um 17% zugenommen.
 
-Die aktuelle Produktionsstruktur im Kanton Glarus ist geprägt durch eine relativ überdurchschnittliche
+Aufgrund eines unterdurchschnittlich entwickelten wertschöpfungsstarken Dienstleistungssektors und der starken Präsenz „traditioneller Industrien“ ist auch in Zukunft mit einer vergleichsweise schwachen Arbeitsplatz-Dynamik zu rechnen. Mittelfristig ist kein Dienstleistungsbereich erkennbar, welcher im grösseren Stil neue Arbeitsplätze schaffen könnte. Zusätzliche innovative Betriebe, die qualifizierte Arbeitsplätze bieten, sind gefragt.
 
-Vertretung wertschöpfungsschwacher Branchen. Es handelt sich dabei um Betriebe aus den Berei-
-
-chen Baugewerbe und baunahe Branchen oder Textilindustrie. Wertschöpfungsintensive Wirtschafts-
-
-zweige wie z.B. finanzplatzorientierte Unternehmen oder die chemische Industrie sind trotz positiver
-
-Ansätze relativ schwach vertreten. Dennoch verfügt der Kanton Glarus über einige sehr dynamische
-
-und wertschöpfungsstarke Betriebe (v.a. in der Maschinen- und Kunststoffindustrie).
-
-Zwischen 1991 und 1998 hat die Zahl der Voll- und Teilzeitbeschäftigten im Kanton Glarus um 14%
-
-abgenommen. Vom Strukturwandel in Richtung wertschöpfungsintensiver, hochwertiger und dienst-
-
-leistungsintensiver Arbeitsplätze mit hoher Produktivität ist der Kanton Glarus mit einem überdurch-
-
-schnittlichen Anteil an wertschöpfungsschwachen Branchen besonders betroffen. Zwischen 1985 und
-
-1995 hat der Anteil der Voll- und Teilzeitbeschäftigten im 1. Sektor um 20%, im 2. Sektor um 10%
-
-abgenommen, der Anteil der Beschäftigten im 3. Sektor hat hingegen um 17% zugenommen.
-
-Aufgrund eines unterdurchschnittlich entwickelten wertschöpfungsstarken Dienstleistungssektors und
-
-der starken Präsenz „traditioneller Industrien“ ist auch in Zukunft mit einer vergleichsweise schwachen
-
-Arbeitsplatz-Dynamik zu rechnen. Mittelfristig ist kein Dienstleistungsbereich erkennbar, welcher im
-
-grösseren Stil neue Arbeitsplätze schaffen könnte. Zusätzliche innovative Betriebe, die qualifizierte
-
-Arbeitsplätze bieten, sind gefragt.
-
-Das entwicklungspolitische Leitbild sieht eine Verbesserung der Rahmenbedingungen für unterneh-
-
-merische Aktivitäten vor, wobei die ausreichende Verfügbarkeit von geeigneten Wirtschaftsflächen
-
-und Immobilien einen besonderen Platz einnimmt.
+Das entwicklungspolitische Leitbild sieht eine Verbesserung der Rahmenbedingungen für unternehmerische Aktivitäten vor, wobei die ausreichende Verfügbarkeit von geeigneten Wirtschaftsflächen und Immobilien einen besonderen Platz einnimmt.
 
 S - 9 Abstimmungsanweisung Nr. S2-1/1
 
-Der Kanton erarbeitet eine Übersicht über die Wirtschaftsentwicklungsgebiete im ganzen Kanton (umfassend
-
-Neubaugebiete, Umstrukturierungsareale, Bahnhofsgebiete). Diese Übersicht gibt Auskunft über Verfügbarkeit,
-
-Baureife und Nutzungsprioritäten.
-
-Diese Übersicht dient dem Kanton und den Gemeinden zur Standort- und Angebotskoordination.
+Der Kanton erarbeitet eine Übersicht über die Wirtschaftsentwicklungsgebiete im ganzen Kanton (umfassend Neubaugebiete, Umstrukturierungsareale, Bahnhofsgebiete). Diese Übersicht gibt Auskunft über Verfügbarkeit, Baureife und Nutzungsprioritäten. Diese Übersicht dient dem Kanton und den Gemeinden zur Standort- und Angebotskoordination.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
@@ -1970,80 +1084,35 @@ Entwicklungspolitisches Leitbild Kanton Glarus (2000)
 
 S - 10
 
-##  ,  -   ).
+## S2-2 Publikumsintensive Einrichtungen, Versorgungseinrichtungen
 
-    
+## Richtplanaufgabe
 
-## 
- 
+Standorte für publikumsintensive Einrichtungen für Einkauf, Sport, Freizeit und Tourismus sind mit der Siedlungsentwicklung und der Verkehrserschliessung zu koordinieren.
 
+Für die Versorgung der Bevölkerung mit Gütern und Dienstleistungen sind günstige Voraussetzungen zu schaffen.
 
-Standorte für publikumsintensive Einrichtungen für Einkauf, Sport, Freizeit und Tourismus sind mit der
+## Problemstellung / Ausgangslage
 
-Siedlungsentwicklung und der Verkehrserschliessung zu koordinieren.
-
-Für die Versorgung der Bevölkerung mit Gütern und Dienstleistungen sind günstige Voraussetzungen
-
-zu schaffen.
-
-## 
- 
- 
-
-
-Die Grundversorgung mit Gütern und Dienstleistungen ist zufrieden stellend. Praktisch alle Gemein-
-
-den sind mit Läden für den täglichen Bedarf ausgestattet, teilweise werden auch mobile Versorgungs-
-
-einrichtungen eingesetzt. Für den übergeordneten Bedarf gibt es das Einkaufszentrum Wiggispark in
-
-Netstal mit heute ca 10'000 m2 Nutzungsfläche (dieses wird u.a. konkurrenziert durch das Seedamm-
-
-center in Pfäffikon (SZ), den Pizol Park (SG) und die Einkaufszentren in der Stadt Glarus). Ausser für
-
-den übergeordneten Bedarf an Gütern bestehen zur Zeit keine publikumsintensiven Einrichtungen im
-
-Kanton Glarus.
+Die Grundversorgung mit Gütern und Dienstleistungen ist zufrieden stellend. Praktisch alle Gemeinden sind mit Läden für den täglichen Bedarf ausgestattet, teilweise werden auch mobile Versorgungseinrichtungen eingesetzt. Für den übergeordneten Bedarf gibt es das Einkaufszentrum Wiggispark in Netstal mit heute ca 10'000 m2 Nutzungsfläche (dieses wird u.a. konkurrenziert durch das Seedammcenter in Pfäffikon (SZ), den Pizol Park (SG) und die Einkaufszentren in der Stadt Glarus). Ausser für den übergeordneten Bedarf an Gütern bestehen zur Zeit keine publikumsintensiven Einrichtungen im Kanton Glarus.
 
 Richtungsweisende Festlegungen
 
-1\. Die Grundversorgung mit Gütern für den täglichen und Wochenbedarf soll innerhalb des Siedlungsgebiets
+1\. Die Grundversorgung mit Gütern für den täglichen und Wochenbedarf soll innerhalb des Siedlungsgebiets gewährleistet sein.
 
-gewährleistet sein.
-
-2\. In den Ortszentren und Nahbereichen der Bahnhöfe in den regionalen Entwicklungszentren und
-
-Umsteigeknoten soll ein breites Güter- und Dienstleistungsangebot erhalten und gefördert werden. Es wird
-
-eine gute Durchmischung angestrebt.
+2\. In den Ortszentren und Nahbereichen der Bahnhöfe in den regionalen Entwicklungszentren und Umsteigeknoten soll ein breites Güter- und Dienstleistungsangebot erhalten und gefördert werden. Es wird eine gute Durchmischung angestrebt.
 
 Abstimmungsanweisung  (vom Bundesrat am 16.4.08 mit Ergänzung genehmigt)
 
-Neue publikumsintensive Einrichtungen für Einkauf, Sport, Freizeit und Tourismus ausserhalb der Ortszentren
+Neue publikumsintensive Einrichtungen für Einkauf, Sport, Freizeit und Tourismus ausserhalb der Ortszentren und abseits der Einzugsbereiche der Bahnhöfe sind nur gestützt auf einen Richtplaneintrag (Bergbahnen, Regionale Sportanlagen, Einkaufszentren, spezielle Tourismusanlagen) zulässig. Dazu ist der Nachweis erforderlich, dass:
 
-und abseits der Einzugsbereiche der Bahnhöfe sind nur gestützt auf einen Richtplaneintrag (Bergbahnen,
+ durch geeignete Massnahmen eine ausreichende Erschliessung für den öffentlichen Verkehr sowie für den Velo- und Fussgängerverkehr geschaffen wird,
 
-Regionale Sportanlagen, Einkaufszentren, spezielle Tourismusanlagen) zulässig. Dazu ist der Nachweis
+ die Einrichtung befriedigend mit der Siedlungsstruktur, der Verkehrsinfrastruktur und dem Landschaftsbild abgestimmt ist.
 
-erforderlich, dass:
+ Bauten mit intensivem Publikums- und Güterverkehr müssen mit den öffentlichen Verkehrsmitteln ausreichend erschlossen werden. (Ergänzung Bundesrat: „Die Erschliessung mit dem öffentlichen Verkehr ist ausreichend, wenn diese mindestens der Güteklasse C gemäss VSS-Norm SN 640 290 entspricht.“)
 
- durch geeignete Massnahmen eine ausreichende Erschliessung für den öffentlichen Verkehr sowie für den
-
-Velo- und Fussgängerverkehr geschaffen wird,
-
- die Einrichtung befriedigend mit der Siedlungsstruktur, der Verkehrsinfrastruktur und dem Landschaftsbild
-
-abgestimmt ist.
-
- Bauten mit intensivem Publikums- und Güterverkehr müssen mit den öffentlichen Verkehrsmitteln
-
-ausreichend erschlossen werden. (Ergänzung Bundesrat: „Die Erschliessung mit dem öffentlichen Verkehr
-
-ist ausreichend, wenn diese mindestens der Güteklasse C gemäss VSS-Norm SN 640 290 entspricht.“)
-
-Dieselben Erfordernisse gelten für die Erweiterungen bestehender publikumsintensiver Einrichtungen für
-
-Einkauf, Sport, Freizeit und Tourismus.
+Dieselben Erfordernisse gelten für die Erweiterungen bestehender publikumsintensiver Einrichtungen für Einkauf, Sport, Freizeit und Tourismus.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
@@ -2053,130 +1122,55 @@ Raumentwicklung Baubewilligungsverfahren
 
 S - 11 Verweis auf massgebliche Grundlagen
 
-Bauverordnung Kanton Glarus vom 6. Juni 1989/1994/2000, VII B/1/2 (Art. 2, Art. 12 – 15)
-
-USG, Art. 9 Pflicht zur Umweltverträglichkeitsprüfung (UVP) (1983); Verordnung über die
-
-Umweltverträglichkeitsprüfung (UVPV) (2000)
-
-Luftreinhalte-Verordnung (LRV) vom 16. Dezember 1985 (Stand am 3. Juni 2003)
+Bauverordnung Kanton Glarus vom 6. Juni 1989/1994/2000, VII B/1/2 (Art. 2, Art. 12 – 15) USG, Art. 9 Pflicht zur Umweltverträglichkeitsprüfung (UVP) (1983); Verordnung über die Umweltverträglichkeitsprüfung (UVPV) (2000) Luftreinhalte-Verordnung (LRV) vom 16. Dezember 1985 (Stand am 3. Juni 2003)
 
 S - 12
 
-##   
-!
+## S3 Siedlungsqualität 
 
+## S3-1 Lärmschutz
 
-## ! $&
+## Richtplanaufgabe
 
+Mensch und Umwelt sollen vor schädlichen oder lästigen Lärmeinwirkungen geschützt werden. Das Vorsorge- und Verursacherprinzip sind wichtige Pfeiler des Vollzuges.
 
-## 
- 
+Für die Umsetzung der Lärmschutzverordnung des Bundes sind gemäss Verordnung zum kantonalen Umweltschutzgesetz, Art. 7 in erster Linie die Gemeinden zuständig. Der Kanton ist zuständig für die Lärmsanierung an National- und Kantonsstrassen. Der Bund ist zuständig für den Vollzug der Lärmschutzverordnung an Eisenbahnanlagen, zivilen Flugplätzen und Anlagen zur Landesverteidigung.
 
+Alle Gemeinden haben im Laufe der letzten Jahre den einzelnen Nutzungszonen Empfindlichkeitsstufen gemäss Lärmschutzverordnung (LSV) zugeordnet.
 
-Mensch und Umwelt sollen vor schädlichen oder lästigen Lärmeinwirkungen geschützt werden. Das
+## Problemstellung / Ausgangslage
 
-Vorsorge- und Verursacherprinzip sind wichtige Pfeiler des Vollzuges.
-
-Für die Umsetzung der Lärmschutzverordnung des Bundes sind gemäss Verordnung zum kantonalen
-
-Umweltschutzgesetz, Art. 7 in erster Linie die Gemeinden zuständig. Der Kanton ist zuständig für die
-
-Lärmsanierung an National- und Kantonsstrassen. Der Bund ist zuständig für den Vollzug der Lärm-
-
-schutzverordnung an Eisenbahnanlagen, zivilen Flugplätzen und Anlagen zur Landesverteidigung.
-
-Alle Gemeinden haben im Laufe der letzten Jahre den einzelnen Nutzungszonen Empfindlichkeits-
-
-stufen gemäss Lärmschutzverordnung (LSV) zugeordnet.
-
-## 
- 
- 
-
-
-Der Kanton hat in den letzten Jahren einen Kataster über die Lärmbelastungen an National- und
-
-Kantonsstrassen erarbeitet. Daraus können die tatsächlichen, örtlich festgestellten Lärmbelastungen
-
-abgelesen werden und entsprechend die Prioritäten für die Umsetzung der Sanierungsmassnahmen
-
-gesetzt werden. Die Massnahmen der ersten Lärmschutzetappe erfolgen in der Gemeinde Netstal (mit
-
-einem Budget von 2.8 Millionen Franken Bruttokosten).
+Der Kanton hat in den letzten Jahren einen Kataster über die Lärmbelastungen an National- und Kantonsstrassen erarbeitet. Daraus können die tatsächlichen, örtlich festgestellten Lärmbelastungen abgelesen werden und entsprechend die Prioritäten für die Umsetzung der Sanierungsmassnahmen gesetzt werden. Die Massnahmen der ersten Lärmschutzetappe erfolgen in der Gemeinde Netstal (mit einem Budget von 2.8 Millionen Franken Bruttokosten).
 
 Richtungsweisende Festlegungen
 
-1\. Der Regierungsrat legt die Prioritäten für die Lärmsanierungen an den National- und Kantonsstrassen fest.
+1\. Der Regierungsrat legt die Prioritäten für die Lärmsanierungen an den National- und Kantonsstrassen fest. Es sind jährlich Mittel zur Verfügung zu stellen, welche eine möglichst kontinuierliche, rasche und effiziente Lärmsanierung erlauben.
 
-Es sind jährlich Mittel zur Verfügung zu stellen, welche eine möglichst kontinuierliche, rasche und effiziente
-
-Lärmsanierung erlauben.
-
-2\. Der Regierungsrat setzt sich beim Bund für eine rasche und effiziente Lärmsanierung von Anlagen ein, für
-
-welche der Vollzug bei Bundesbehörden liegt.
+2\. Der Regierungsrat setzt sich beim Bund für eine rasche und effiziente Lärmsanierung von Anlagen ein, für welche der Vollzug bei Bundesbehörden liegt.
 
 3\. Lärmschutzanlagen sind möglichst ortsbildgerecht und landschaftsgerecht vorzusehen.
 
 Verweis auf massgebliche Grundlagen
 
-Lärmschutzverordnung (LSV) vom 15. Dezember 1986, Änderungen vom 12. April 2000
-
-Bundesgesetz vom 24. März 2000 über die Lärmsanierung der Eisenbahnen (24. März 2000)
+Lärmschutzverordnung (LSV) vom 15. Dezember 1986, Änderungen vom 12. April 2000 Bundesgesetz vom 24. März 2000 über die Lärmsanierung der Eisenbahnen (24. März 2000)
 
 S - 13
 
-## ! $&
--  
- 
+## S3-2 Lärm von Schiessanlagen
 
-## 
- 
+## Richtplanaufgabe
 
+Schiessanlagen haben Auswirkungen auf die Umwelt (Bodenqualität und Lärm). Für den Erhalt der Siedlungsqualität sind diese - insbesondere der Lärm - auf ein erträgliches Mass zu beschränken. Der Bund fordert deshalb die Umsetzung der Lärmschutzverordnung (LSV) und die Sanierung aller Schiessanlagen bis 1. April 2002.
 
-Schiessanlagen haben Auswirkungen auf die Umwelt (Bodenqualität und Lärm). Für den Erhalt der
+## Problemstellung / Ausgangslage
 
-Siedlungsqualität sind diese - insbesondere der Lärm - auf ein erträgliches Mass zu beschränken. Der
+Um die Umsetzung der LSV zu ermöglichen, hat der Regierungsrat das „Konzept Schiessanlagen 2002“ verabschiedet. Darin wurden die bestehenden Schiessanlagen auf Auswirkungen und Auslastung untersucht und die für die Zukunft vorgesehenen Anlagen bezeichnet. Anlagen, welche nicht den Erfordernissen der LSV genügten, mussten mit entsprechenden baulichen und betrieblichen Massnahmen saniert werden. Soweit eine Sanierung nicht möglich war, mussten sich die betroffenen Gemeinden mit anderen Gemeinden zusammenschliessen. Die Sanierungen und Zusammenschlüsse sind heute weitgehend erfolgt oder zumindest in die Wege geleitet. Das Konzept hält zudem die Anlagen von regionaler Bedeutung fest. Diese Festlegungen werden im Kap. E5-2 des vorliegenden Richtplans dargelegt.
 
-Bund fordert deshalb die Umsetzung der Lärmschutzverordnung (LSV) und die Sanierung aller
-
-Schiessanlagen bis 1. April 2002.
-
-## 
- 
- 
-
-
-Um die Umsetzung der LSV zu ermöglichen, hat der Regierungsrat das „Konzept Schiessanlagen
-
-2002“ verabschiedet. Darin wurden die bestehenden Schiessanlagen auf Auswirkungen und Aus-
-
-lastung untersucht und die für die Zukunft vorgesehenen Anlagen bezeichnet. Anlagen, welche nicht
-
-den Erfordernissen der LSV genügten, mussten mit entsprechenden baulichen und betrieblichen
-
-Massnahmen saniert werden. Soweit eine Sanierung nicht möglich war, mussten sich die betroffenen
-
-Gemeinden mit anderen Gemeinden zusammenschliessen. Die Sanierungen und Zusammenschlüsse
-
-sind heute weitgehend erfolgt oder zumindest in die Wege geleitet. Das Konzept hält zudem die
-
-Anlagen von regionaler Bedeutung fest. Diese Festlegungen werden im Kap. E5-2 des vorliegenden
-
-Richtplans dargelegt.
-
-Eine Gesamtbeurteilung der Situation hat ergeben, dass die 25-Meter- und 50-Meter-Schiessanlagen
-
-kaum Lärmprobleme verursachen, jedoch die 300-Meter-Schiessanlagen aufgrund ihrer Auswirkun-
-
-gen einer Koordination bedürfen.
+Eine Gesamtbeurteilung der Situation hat ergeben, dass die 25-Meter- und 50-Meter-Schiessanlagen kaum Lärmprobleme verursachen, jedoch die 300-Meter-Schiessanlagen aufgrund ihrer Auswirkungen einer Koordination bedürfen.
 
 Richtungsweisende Festlegungen
 
-Für die Planung von Schiessanlagen sind die Ergebnisse des „Konzept Schiessanlagen 2002“ zu
-
-berücksichtigen.
+Für die Planung von Schiessanlagen sind die Ergebnisse des „Konzept Schiessanlagen 2002“ zu berücksichtigen.
 
 Verweis auf massgebliche Grundlagen
 
@@ -2184,71 +1178,33 @@ Lärmschutzverordnung (LSV) vom 15. Dezember 1986, SR 814.41
 
 Direktion für Landwirtschaft, Wald und Umwelt (1999): Konzept 300-Meter-Schiessanlagen 2002
 
-Schiesswesen. Konzept und Sachplan 300 m Schiessanlagen 2002, Vorgehen bei der Lärmsanierung,
-
-Regierungsratsbeschluss § 608, 31. August 1999
+Schiesswesen. Konzept und Sachplan 300 m Schiessanlagen 2002, Vorgehen bei der Lärmsanierung, Regierungsratsbeschluss § 608, 31. August 1999
 
 S - 14
 
-## !! $%
-  
+## S3-3 Luftreinhaltung
 
-## 
- 
+## Richtplanaufgabe
 
+Ziel der kantonalen Luftreinhaltepolitik ist eine nachhaltige Verbesserung der Luftqualität, um Menschen, Tiere und Pflanzen vor schädlichen Einwirkungen zu bewahren.
 
-Ziel der kantonalen Luftreinhaltepolitik ist eine nachhaltige Verbesserung der Luftqualität, um Men-
+Der Vollzug von Luftreinhaltebestimmungen ist, von Ausnahmen abgesehen, Aufgabe der Gemeinden.
 
-schen, Tiere und Pflanzen vor schädlichen Einwirkungen zu bewahren.
+## Problemstellung / Ausgangslage
 
-Der Vollzug von Luftreinhaltebestimmungen ist, von Ausnahmen abgesehen, Aufgabe der Gemein-
+Im November 1990 hat der Landrat einen Massnahmenplan zur Verbesserung der Luftqualität verabschiedet. Nach Erfolgskontrollen 1994/ 2001 wurde festgestellt, dass die Qualitätsziele der Luftreinhalteverordnung (LRV) – trotz Emissionsverminderungen in verschiedenen Teilbereichen – noch nicht erreicht wurden. Insbesondere die Grenzwerte für Stickstoffdioxid (NO2), Feinstaub (PM10) und Ozon wurden noch stark überschritten. Zum Teil, vor allem in Bezug auf die Stickoxide, konnte dies mit der noch mangelnden Realisierung der geplanten Massnahmen begründet werden. Bezüglich Ozon wurde aber festgestellt, dass es sich hierbei nicht um ein lokales Problem handelt, das mit lokalen Massnahmen in den Griff zu bekommen wäre, sondern um ein kantonsübergreifendes, das zusätzlich mit gesamtschweizerischen Massnahmen zu bekämpfen ist.
 
-den.
+Die im Massnahmenplan Luftreinhaltung 2001 formulierten Massnahmen zielen in erster Linie auf eine Reduktion der Vorläufersubstanzen des Ozons (NOx und VOC). Die beschlossenen Massnahmen sollen mit Nachdruck durchgesetzt und der Handlungsspielraum der LRV ausgenutzt werden.
 
-## 
- 
- 
-
-
-Im November 1990 hat der Landrat einen Massnahmenplan zur Verbesserung der Luftqualität verab-
-
-schiedet. Nach Erfolgskontrollen 1994/ 2001 wurde festgestellt, dass die Qualitätsziele der Luftrein-
-
-halteverordnung (LRV) – trotz Emissionsverminderungen in verschiedenen Teilbereichen – noch nicht
-
-erreicht wurden. Insbesondere die Grenzwerte für Stickstoffdioxid (NO2), Feinstaub (PM10) und Ozon
-
-wurden noch stark überschritten. Zum Teil, vor allem in Bezug auf die Stickoxide, konnte dies mit der
-
-noch mangelnden Realisierung der geplanten Massnahmen begründet werden. Bezüglich Ozon wur-
-
-de aber festgestellt, dass es sich hierbei nicht um ein lokales Problem handelt, das mit lokalen Mass-
-
-nahmen in den Griff zu bekommen wäre, sondern um ein kantonsübergreifendes, das zusätzlich mit
-
-gesamtschweizerischen Massnahmen zu bekämpfen ist.
-
-Die im Massnahmenplan Luftreinhaltung 2001 formulierten Massnahmen zielen in erster Linie auf eine
-
-Reduktion der Vorläufersubstanzen des Ozons (NOx und VOC). Die beschlossenen Massnahmen
-
-sollen mit Nachdruck durchgesetzt und der Handlungsspielraum der LRV ausgenutzt werden.
-
-Eine Verbesserung der Luftqualität wurde durch die neue Rauchgasreinigung der KVA Niederurnen
-
-erzielt. Mit der neuen Technik sind die Luftemissionen deutlich reduziert worden.
+Eine Verbesserung der Luftqualität wurde durch die neue Rauchgasreinigung der KVA Niederurnen erzielt. Mit der neuen Technik sind die Luftemissionen deutlich reduziert worden.
 
 Richtungsweisende Festlegungen
 
-Kanton und Gemeinden setzen weiterhin die im Massnahmenplan Luftreinhaltung formulierten Massnahmen um,
-
-die wie folgt aufgeteilt werden können:
+Kanton und Gemeinden setzen weiterhin die im Massnahmenplan Luftreinhaltung formulierten Massnahmen um, die wie folgt aufgeteilt werden können:
 
  Vollzug der vorsorglichen Emissionsvorschriften der Luftreinhalteverordnung
 
- Weiterführung bzw. Abschluss der 2001 vom Landrat beschlossenen Massnahmen, insbesondere bei den
-
-Anträgen an den Bund
+ Weiterführung bzw. Abschluss der 2001 vom Landrat beschlossenen Massnahmen, insbesondere bei den Anträgen an den Bund
 
  Weiterführung der Informationsanstrengungen gestützt auf Art. 6 USG
 
@@ -2256,41 +1212,19 @@ Anträgen an den Bund
 
 Verweis auf massgebliche Grundlagen
 
-Massnahmenplan Luftreinhaltung 2001, Amt für Umweltschutz Glarus, verabschiedet vom Landrat am 26.
-
-September 2001.
+Massnahmenplan Luftreinhaltung 2001, Amt für Umweltschutz Glarus, verabschiedet vom Landrat am 26. September 2001.
 
 S - 15
 
-## !# /
+## S3-4 Ortsbildschutz
 
+## Richtplanaufgabe
 
-## 
- 
+Bedeutende Ortsbilder werden unter Berücksichtigung zonenkonformer Nutzungsinteressen mit geeigneten organisatorischen und raumplanerischen Massnahmen geschützt.
 
+## Problemstellung / Ausgangslage
 
-Bedeutende Ortsbilder werden unter Berücksichtigung zonenkonformer Nutzungsinteressen mit geeig-
-
-neten organisatorischen und raumplanerischen Massnahmen geschützt.
-
-## 
- 
- 
-
-
-Im ISOS (Inventar der schützenswerten Ortsbilder der Schweiz) sind die Ortsbilder gesamtheitlich
-
-inventarisiert, umschrieben und es sind die Schutzziele festgelegt. Die Ortsbilder von nationaler
-
-Bedeutung sind in der Verordnung vom 9. September 1981 über das Bundesinventar der schützens-
-
-werten Ortsbilder der Schweiz (VISOS) festgehalten. Die nachfolgend aufgeführten Ortsbilder von
-
-regionaler und lokaler Bedeutung stammen aus einer Liste aller ISOS-Objekte des Büros für das
-
-ISOS, Zürich (Stand November 1999).
-
-Die Berücksichtigung der Ortsbilder von kommunaler Bedeutung liegt im Ermessen der Gemeinden.
+Im ISOS (Inventar der schützenswerten Ortsbilder der Schweiz) sind die Ortsbilder gesamtheitlich inventarisiert, umschrieben und es sind die Schutzziele festgelegt. Die Ortsbilder von nationaler Bedeutung sind in der Verordnung vom 9. September 1981 über das Bundesinventar der schützenswerten Ortsbilder der Schweiz (VISOS) festgehalten. Die nachfolgend aufgeführten Ortsbilder von regionaler und lokaler Bedeutung stammen aus einer Liste aller ISOS-Objekte des Büros für das ISOS, Zürich (Stand November 1999). Die Berücksichtigung der Ortsbilder von kommunaler Bedeutung liegt im Ermessen der Gemeinden.
 
 Gemäss ISOS sind folgende Ortsbilder von nationaler Bedeutung:
 
@@ -2316,107 +1250,65 @@ Gemäss ISOS sind folgende Ortsbilder von nationaler Bedeutung:
 - Engi als Dorf – Niederurnen als verstädtertes Dorf
 - Luchsingen als Dorf – Oberurnen als Dorf
 
-Im Schweizerischen Inventar der Kulturgüter von nationaler und regionaler Bedeutung sind in folgen-
-
-den Gemeinden Kulturgüter von nationaler Bedeutung inventarisiert:
+Im Schweizerischen Inventar der Kulturgüter von nationaler und regionaler Bedeutung sind in folgenden Gemeinden Kulturgüter von nationaler Bedeutung inventarisiert:
 
 Diesbach, Elm, Ennenda, Filzbach, Glarus, Linthal, Luchsingen, Mitlödi, Mollis, Näfels, Rüti.
 
-In allen Gemeinden, mit Ausnahme von Filzbach, sind Kulturgüter von regionaler Bedeutung
-
-inventarisiert.
+In allen Gemeinden, mit Ausnahme von Filzbach, sind Kulturgüter von regionaler Bedeutung inventarisiert.
 
 S - 16 Richtungsweisende Festlegungen
 
-1\. Die erhaltenswerten Ortsbilder von nationaler und regionaler Bedeutung sind in Erscheinung, Substanz und
+1\. Die erhaltenswerten Ortsbilder von nationaler und regionaler Bedeutung sind in Erscheinung, Substanz und Struktur zu erhalten, zu pflegen und zu gestalten.
 
-Struktur zu erhalten, zu pflegen und zu gestalten.
-
-2\. In den genannten und geschützten Siedlungsteilen ist bei Eingriffen und Veränderungen eine strenge
-
-ortsgestalterische Beurteilung anzuwenden. Ergänzende Neubauten haben sich in die bestehende Struktur
-
-einzufügen.
+2\. In den genannten und geschützten Siedlungsteilen ist bei Eingriffen und Veränderungen eine strenge ortsgestalterische Beurteilung anzuwenden. Ergänzende Neubauten haben sich in die bestehende Struktur einzufügen.
 
 Abstimmungsanweisung Nr. S3-4/1
 
-Die Gemeinden mit einem Ortsbild von nationaler Bedeutung sorgen – soweit dies noch nicht erfolgt ist – mit
-
-planerischen Instrumenten für die Umsetzung der Ziele des ISOS.
+Die Gemeinden mit einem Ortsbild von nationaler Bedeutung sorgen – soweit dies noch nicht erfolgt ist – mit planerischen Instrumenten für die Umsetzung der Ziele des ISOS.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
 | Festsetzung | Departement Bildung und Kultur, Fachstelle | Im Rahmen der nächsten |
 | Denkmalpflege | Nutzungsplanrevision |
 
-Gemeinden Elm, Ennenda, Diesbach<sup>∗</sup>, Glarus,
-
-Luchsingen, Mollis, Näfels, Niederurnen
-
-(Ziegelbrücke), Rüti
+Gemeinden Elm, Ennenda, Diesbach<sup>∗</sup>, Glarus, Luchsingen, Mollis, Näfels, Niederurnen (Ziegelbrücke), Rüti
 
 Verweis auf massgebliche Grundlagen
 
-Inventar der schützenswerten Ortsbilder der Schweiz (ISOS), Liste aller ISOS-Objekte für den Kanton Glarus,
-
-Büro für das ISOS, Zürich
+Inventar der schützenswerten Ortsbilder der Schweiz (ISOS), Liste aller ISOS-Objekte für den Kanton Glarus, Büro für das ISOS, Zürich
 
 Natur- und Heimatschutzgesetz, 1992 (IV G/1) (Art. 5)
 
 Abstimmungsanweisung Nr. S3-4/2
 
-Die Gemeinden sorgen für den angemessenen Schutz der im ISOS als von regionaler Bedeutung eingestuften
-
-Ortsbilder.
+Die Gemeinden sorgen für den angemessenen Schutz der im ISOS als von regionaler Bedeutung eingestuften Ortsbilder.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
 | Festsetzung | Departement Bildung und Kultur, Fachstelle | Im Rahmen der nächsten |
 | Denkmalpflege | Nutzungsplanrevision |
 
-Gemeinden Bilten, Ennenda, Filzbach, Hätzingen<sup>∗</sup>, Haslen, Linthal, Matt, Mitlödi,
-
-Netstal, Nidfurn, Obstalden, Schwanden,
-
-Schwändi, Sool
+Gemeinden Bilten, Ennenda, Filzbach, Hätzingen<sup>∗</sup>, Haslen, Linthal, Matt, Mitlödi, Netstal, Nidfurn, Obstalden, Schwanden, Schwändi, Sool
 
 Verweis auf massgebliche Grundlagen
 
-Inventar der schützenswerten Ortsbilder der Schweiz (ISOS), Liste aller ISOS-Objekte für den Kanton Glarus,
-
-Büro für das ISOS, Zürich
+Inventar der schützenswerten Ortsbilder der Schweiz (ISOS), Liste aller ISOS-Objekte für den Kanton Glarus, Büro für das ISOS, Zürich
 
 Natur- und Heimatschutzgesetz, 1992 (IV G/1)
 
-∗<sup>Mit der Gemeindefusion von Hätzingen, Diesbach und Luchsingen zur Gemeinde Luchsingen gilt bei deren Aufzählungen die</sup>
-
-Abstimmungsanweisung immer für die politische Gemeinde Luchsingen.
+∗<sup>Mit der Gemeindefusion von Hätzingen, Diesbach und Luchsingen zur Gemeinde Luchsingen gilt bei deren Aufzählungen die</sup> Abstimmungsanweisung immer für die politische Gemeinde Luchsingen.
 
 S - 17
 
-## !0 + %
+## S3-5 Denkmalpflege
 
+## Richtplanaufgabe
 
-## 
- 
+Objekte, an deren Erhalt ein erhebliches öffentliches Interesse besteht, sind zu erhalten und schützen. Dafür erstellt der Kanton gemäss kantonalem Natur- und Heimatschutzgesetz Inventare.
 
+## Problemstellung / Ausgangslage
 
-Objekte, an deren Erhalt ein erhebliches öffentliches Interesse besteht, sind zu erhalten und schützen.
-
-Dafür erstellt der Kanton gemäss kantonalem Natur- und Heimatschutzgesetz Inventare.
-
-## 
- 
- 
-
-
-Denkmäler sind Siedlungsteile, Gebäudegruppen, Einzelbauten, archäologische Stätten und Funde,
-
-welche einen besonderen kulturellen oder heimatkundlichen Wert besitzen. Objekte, an deren Erhalt
-
-ein erhebliches öffentliches Interesse besteht, sollen unter kantonalen Schutz gestellt werden und in
-
-das vom Kanton zu erstellende Inventar eingetragen werden.
+Denkmäler sind Siedlungsteile, Gebäudegruppen, Einzelbauten, archäologische Stätten und Funde, welche einen besonderen kulturellen oder heimatkundlichen Wert besitzen. Objekte, an deren Erhalt ein erhebliches öffentliches Interesse besteht, sollen unter kantonalen Schutz gestellt werden und in das vom Kanton zu erstellende Inventar eingetragen werden.
 
 Aus dem Bereich der Industriearchäologie bestehen folgende Inventare:
 
@@ -2433,17 +1325,13 @@ Der Kanton erstellt gemäss Gesetz über den Natur- und Heimatschutz Inventare z
 
  Ortsbilder
 
-Bei Vorliegen der vollständigen Inventare beschliesst der Regierungsrat, ob eine Richtplan-Fortschreibung oder
-
-Richtplan-Anpassung durchgeführt werden soll.
+Bei Vorliegen der vollständigen Inventare beschliesst der Regierungsrat, ob eine Richtplan-Fortschreibung oder Richtplan-Anpassung durchgeführt werden soll.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
 | Festsetzung | Departement Bildung und Kultur, Fachstelle | laufend |
 
-Denkmalpflege
-
-Diverse Fachstellen
+Denkmalpflege Diverse Fachstellen
 
 Verweis auf massgebliche Grundlagen
 
@@ -2455,38 +1343,17 @@ Natur- und Heimatschutzverordnung, 2. Oktober 1991 (IV G/2)
 
 S - 18
 
-## !1 '
-&
+## S3-6 Archäologie
 
+## Richtplanaufgabe
 
-## 
- 
+Archäologische Fundstellen, an deren Erhalt ein erhebliches öffentliches Interesse besteht, sind zu erhalten und schützen. Dafür erstellt der Kanton gemäss kantonalem Natur- und Heimatschutzgesetz ein Inventar.
 
+## Problemstellung / Ausgangslage
 
-Archäologische Fundstellen, an deren Erhalt ein erhebliches öffentliches Interesse besteht, sind zu
+Eine archäologische Fundstelle ist ein Ort, an dem Überreste menschlicher Siedlungstätigkeit durch Bautätigkeit oder natürliche Erosion zu Tage treten. Grundsätzlich gehören auch an Baudenkmälern in Erscheinung tretende Spuren anderer Zeitepochen zur Archäologie. Archäologische Fundstätten sind meist unter Boden resp. nicht an der Oberfläche zutage tretende Stätten kultureller Zeugnisse. Gemäss kantonalem Natur- und Heimatschutzgesetz sind die historischen Stätten zu inventarisieren.
 
-erhalten und schützen. Dafür erstellt der Kanton gemäss kantonalem Natur- und Heimatschutzgesetz
-
-ein Inventar.
-
-## 
- 
- 
-
-
-Eine archäologische Fundstelle ist ein Ort, an dem Überreste menschlicher Siedlungstätigkeit durch
-
-Bautätigkeit oder natürliche Erosion zu Tage treten. Grundsätzlich gehören auch an Baudenkmälern in
-
-Erscheinung tretende Spuren anderer Zeitepochen zur Archäologie. Archäologische Fundstätten sind
-
-meist unter Boden resp. nicht an der Oberfläche zutage tretende Stätten kultureller Zeugnisse.
-
-Gemäss kantonalem Natur- und Heimatschutzgesetz sind die historischen Stätten zu inventarisieren.
-
-Als Grundlage für das kantonale Inventar wurden ein Verzeichnis für archäologische Fundstätten
-
-erstellt.
+Als Grundlage für das kantonale Inventar wurden ein Verzeichnis für archäologische Fundstätten erstellt.
 
 Abstimmungsanweisung
 
@@ -2494,9 +1361,7 @@ Der Kanton erstellt gemäss kantonalem Gesetz über den Natur- und Heimatschutz 
 
  Geschichtlichen Stätten
 
-Er arbeitet dabei eng mit den Gemeinden zusammen und hört die Eigentümer der erhaltenswerten Objekte, die
-
-kant. Natur- und Heimatschutzkommission sowie die Vereinigung zum Schutz von Natur und Heimat an.
+Er arbeitet dabei eng mit den Gemeinden zusammen und hört die Eigentümer der erhaltenswerten Objekte, die kant. Natur- und Heimatschutzkommission sowie die Vereinigung zum Schutz von Natur und Heimat an.
 
 Der Kanton überwacht den Schutz, die Erhaltung und Nutzung der geschichtlichen Stätten.
 
@@ -2516,278 +1381,94 @@ Natur- und Heimatschutzverordnung, 2. Oktober 1991 (IV G/2)
 
 S - 19
 
-##  
+## V) Verkehr
 
-##   
+## V0 Vorbemerkungen 
 
+Der Richtplanentwurf „Sachbereich Verkehr“ richtet sich einerseits nach den aktuellen Richtlinien des Bundes und andrerseits nach den Vorgaben des Raumplanungs- und Baugesetzes des Kantons Glarus. Die gesetzlich vorgeschriebene Form des kantonalen Richtplanes, Art. 3.2 Raumplanungs- und Baugesetz, verlangt einen Grundlagenbericht, den Richtplanbericht, Objektblätter sowie kartenmässige Darstellungen.
 
+Der kantonale Richtplan ist in den Jahren 2003 bis 2005 überarbeitet worden. Er wurde am 27. April 2005 und am 26. April 2006 unter Ausklammerung des Sachbereiches Verkehr vom Landrat verabschiedet.
 
+## Vorgehen
 
-Der Richtplanentwurf „Sachbereich Verkehr“ richtet sich einerseits nach den aktuellen Richtlinien des
+Mit Beschluss vom 25. September 2002 hat der Landrat den Regierungsrat beauftragt, ein Mobilitätskonzept auszuarbeiten um damit Wege aufzuzeigen, wie sich das Verkehrssystem auf dem Kantonsgebiet als Ganzes weiterentwickeln soll. Die Gesamtentwicklung soll nachhaltig sein und somit folgenden Kriterien genügen: - Die Massnahmen müssen finanzierbar und wirtschaftlich tragbar sein (wirtschaftliche Effizienz) - Die Massnahmen müssen mehrheitsfähig sein (gesellschaftliche Akzeptanz). - Die Massnahmen müssen Rücksicht nehmen auf die natürlichen Ressourcen und auf die Umwelt (Umweltverträglichkeit).
 
-Bundes und andrerseits nach den Vorgaben des Raumplanungs- und Baugesetzes des Kantons
+Das „Mobilitätskonzept Glarnerland“ wurde am 11. April 2006 vom Regierungsrat genehmigt. Es ist entstanden in einer breit abgestützten Zusammenarbeit zwischen Vertretern von Behörden, Regionen, Verbänden und interessierten Bürgerinnen und Bürgern. Die von den Infrastrukturprojekten am stärksten betroffenen Gemeinden wurden in den Prozess direkt miteinbezogen.
 
-Glarus. Die gesetzlich vorgeschriebene Form des kantonalen Richtplanes, Art. 3.2 Raumplanungs-
+Das „Mobilitätskonzept Glarnerland“ ist die Grundlage für den Richtplan „Sachbereich Verkehr“. Die einzelnen Kapitel und Objektblätter übernehmen die im Mobilitätskonzept umschriebenen Massnahmen. Die Darstellungsform ist den Erfordernissen des bereits bestehenden Richtplans „Siedlung, Natur und Landschaft, Versorgung und Entsorgung“ angepasst worden.
 
-und Baugesetz, verlangt einen Grundlagenbericht, den Richtplanbericht, Objektblätter sowie karten-
+Der Richtplanentwurf „Sachbereich Verkehr“ ist am 20. Juni 2006 vom Regierungsrat genehmigt worden. In der Zeit vom 24.08.06 bis zum 25.09.06 wurde das öffentliche Mitwirkungsverfahren durchgeführt. Den Gemeinden und Regionalplanungsgruppen wurde die Möglichkeit gegeben, sich innert einer 2 1/2 monatigen Frist vernehmen zu lassen. Den Nachbarkantonen stand eine Frist von 1 1/2 Monaten zur Verfügung. Gleichzeitig führte der Bund eine interne Vorprüfung durch. Insgesamt sind neben dem Vorprüfungsbericht des Bundesamtes für Raumentwicklung 77 Stellungnahmen eingegangen. Die Resultate wurden im vorliegenden Dokument eingearbeitet. Der Regierungsrat hat den Richtplan „Sachbereich Verkehr“ am 18. Dezember 2007 erlassen; der Landrat genehmigte diesen an seiner Sitzung vom 23. April 2008.
 
-mässige Darstellungen.
+## Rahmenbedingungen
 
-Der kantonale Richtplan ist in den Jahren 2003 bis 2005 überarbeitet worden. Er wurde am 27. April
+Die Gesamtmobilität ist in den vergangen Jahren trotz wirtschaftlicher und bevölkerungsmässiger Stagnation weiter angestiegen. Negative Folgen sind wachsende Verkehrsimmissionen in den Ge-
 
-2005 und am 26. April 2006 unter Ausklammerung des Sachbereiches Verkehr vom Landrat verab-
+V - 1 meinden des Mittellandes und teilweise des Unterlandes. Besonders prekär sind die Verhältnisse in den Gemeinden Glarus, Netstal und Näfels.
 
-schiedet.
+Die Engpässe im Strassenverkehr wirken sich besonders negativ auf die wirtschaftliche Entwicklung des Mittel- und insbesondere des Hinterlandes aus, eine Region, die sich in einem tiefgreifenden Strukturwandlungsprozess befindet. Die kantonale Raumentwicklungspolitik hat unter anderem zum Ziel, die Attraktivität des Hinterlandes als Wohn- und Tourismusgebiet, sowie als Industriestandort zu stärken. Insbesondere das Zentrum Schwanden mit seinem bedeutenden Angebot an Arbeitsplätzen soll sich im Wettbewerb der Standorte behaupten können. Von der Verbesserung der Erreichbarkeit wird erwartet, dass sie einen Beitrag zur Umkehr der gesamtwirtschaftlich negativen Entwicklung leisten wird.
 
-##  
+Die mittelfristigen Verkehrsprognosen rechnen mit einem weiteren Anstieg der Mobilität im Gleichschritt mit dem gesamtschweizerischen Durchschnitt. Der Kanton Glarus hat in den letzten 5 Jahren versucht, der Mobilitätszunahme mit dem Ausbau des öffentlichen Verkehrs zu begegnen. Diesem Unterfangen sind allerdings durch die schwierigen Verhältnisse im Strassenverkehr Grenzen gesetzt. Während im Verkehr mit der Agglomeration Zürich neue direkte Bahnverbindungen angeboten werden konnten, leidet der Busverkehr unter den Engpässen im Strassenverkehr.
 
+## Zuständigkeiten
 
-Mit Beschluss vom 25. September 2002 hat der Landrat den Regierungsrat beauftragt, ein Mobilitäts-
-
-konzept auszuarbeiten um damit Wege aufzuzeigen, wie sich das Verkehrssystem auf dem Kantons-
-
-gebiet als Ganzes weiterentwickeln soll. Die Gesamtentwicklung soll nachhaltig sein und somit folgen-
-
-den Kriterien genügen:
-
-- Die Massnahmen müssen finanzierbar und wirtschaftlich tragbar sein (wirtschaftliche Effizienz)
-- Die Massnahmen müssen mehrheitsfähig sein (gesellschaftliche Akzeptanz).
-- Die Massnahmen müssen Rücksicht nehmen auf die natürlichen Ressourcen und auf die
-
-Umwelt (Umweltverträglichkeit).
-
-Das „Mobilitätskonzept Glarnerland“ wurde am 11. April 2006 vom Regierungsrat genehmigt. Es ist
-
-entstanden in einer breit abgestützten Zusammenarbeit zwischen Vertretern von Behörden, Regionen,
-
-Verbänden und interessierten Bürgerinnen und Bürgern. Die von den Infrastrukturprojekten am stärk-
-
-sten betroffenen Gemeinden wurden in den Prozess direkt miteinbezogen.
-
-Das „Mobilitätskonzept Glarnerland“ ist die Grundlage für den Richtplan „Sachbereich Verkehr“. Die
-
-einzelnen Kapitel und Objektblätter übernehmen die im Mobilitätskonzept umschriebenen Massnah-
-
-men. Die Darstellungsform ist den Erfordernissen des bereits bestehenden Richtplans „Siedlung, Na-
-
-tur und Landschaft, Versorgung und Entsorgung“ angepasst worden.
-
-Der Richtplanentwurf „Sachbereich Verkehr“ ist am 20. Juni 2006 vom Regierungsrat genehmigt wor-
-
-den. In der Zeit vom 24.08.06 bis zum 25.09.06 wurde das öffentliche Mitwirkungsverfahren durchge-
-
-führt. Den Gemeinden und Regionalplanungsgruppen wurde die Möglichkeit gegeben, sich innert
-
-einer 2 1/2 monatigen Frist vernehmen zu lassen. Den Nachbarkantonen stand eine Frist von 1 1/2
-
-Monaten zur Verfügung. Gleichzeitig führte der Bund eine interne Vorprüfung durch. Insgesamt sind
-
-neben dem Vorprüfungsbericht des Bundesamtes für Raumentwicklung 77 Stellungnahmen einge-
-
-gangen. Die Resultate wurden im vorliegenden Dokument eingearbeitet. Der Regierungsrat hat den
-
-Richtplan „Sachbereich Verkehr“ am 18. Dezember 2007 erlassen; der Landrat genehmigte diesen an
-
-seiner Sitzung vom 23. April 2008.
-
-## 
-
-
-
-
-
-Die Gesamtmobilität ist in den vergangen Jahren trotz wirtschaftlicher und bevölkerungsmässiger
-
-Stagnation weiter angestiegen. Negative Folgen sind wachsende Verkehrsimmissionen in den Ge-
-
-V - 1 meinden des Mittellandes und teilweise des Unterlandes. Besonders prekär sind die Verhältnisse in
-
-den Gemeinden Glarus, Netstal und Näfels.
-
-Die Engpässe im Strassenverkehr wirken sich besonders negativ auf die wirtschaftliche Entwicklung
-
-des Mittel- und insbesondere des Hinterlandes aus, eine Region, die sich in einem tiefgreifenden
-
-Strukturwandlungsprozess befindet. Die kantonale Raumentwicklungspolitik hat unter anderem zum
-
-Ziel, die Attraktivität des Hinterlandes als Wohn- und Tourismusgebiet, sowie als Industriestandort zu
-
-stärken. Insbesondere das Zentrum Schwanden mit seinem bedeutenden Angebot an Arbeitsplätzen
-
-soll sich im Wettbewerb der Standorte behaupten können. Von der Verbesserung der Erreichbarkeit
-
-wird erwartet, dass sie einen Beitrag zur Umkehr der gesamtwirtschaftlich negativen Entwicklung
-
-leisten wird.
-
-Die mittelfristigen Verkehrsprognosen rechnen mit einem weiteren Anstieg der Mobilität im Gleich-
-
-schritt mit dem gesamtschweizerischen Durchschnitt. Der Kanton Glarus hat in den letzten 5 Jahren
-
-versucht, der Mobilitätszunahme mit dem Ausbau des öffentlichen Verkehrs zu begegnen. Diesem
-
-Unterfangen sind allerdings durch die schwierigen Verhältnisse im Strassenverkehr Grenzen gesetzt.
-
-Während im Verkehr mit der Agglomeration Zürich neue direkte Bahnverbindungen angeboten werden
-
-konnten, leidet der Busverkehr unter den Engpässen im Strassenverkehr.
-
-## 
-
-
-
-Aus der Sicht der heutigen Aufgabenverteilung sind grundsätzlich 2 Gruppen von Massnahmen zu
-
-unterscheiden:
+Aus der Sicht der heutigen Aufgabenverteilung sind grundsätzlich 2 Gruppen von Massnahmen zu unterscheiden:
 
 - a) Massnahmen, die durch den Kanton Glarus und durch die Gemeinden selbständig realisiert und finanziert werden können.
 - b) Massnahmen, die im Wesentlichen in den Kompetenzbereich des Bundes fallen. Dazu gehören insbesondere die Umfahrungsstrassen der Gemeinden des Mittellandes und ein Teil der Ausbauten der Bahninfrastruktur.
 
-## 
+## Inhalt
 
-
-Der Richtplan „Sachbereich Verkehr“ behandelt das Verkehrssystem als Ganzes. So geht es nicht nur
-
-um Infrastrukturprojekte und deren Auswirkungen, sondern ebenso um den Betrieb und um den Erhalt
-
-der Funktionstüchtigkeit bestehender Anlagen und Systeme. Öffentlicher Verkehr, motorisierter Indivi-
-
-dualverkehr und Langsamverkehr werden als gleichwertige Glieder der Mobilitätsvorsorge berücksich-
-
-tigt. Sie können auch sachlich nicht auseinander dividiert werden, da insbesondere der öffentliche
-
-Strassenraum von allen Verkehrsträgern genutzt wird.
+Der Richtplan „Sachbereich Verkehr“ behandelt das Verkehrssystem als Ganzes. So geht es nicht nur um Infrastrukturprojekte und deren Auswirkungen, sondern ebenso um den Betrieb und um den Erhalt der Funktionstüchtigkeit bestehender Anlagen und Systeme. Öffentlicher Verkehr, motorisierter Individualverkehr und Langsamverkehr werden als gleichwertige Glieder der Mobilitätsvorsorge berücksichtigt. Sie können auch sachlich nicht auseinander dividiert werden, da insbesondere der öffentliche Strassenraum von allen Verkehrsträgern genutzt wird.
 
 Richtungsweisende Festlegungen
 
 Grundzüge der Verkehrsordnung
 
-1\. Die Massnahmen der Mobilitätsvorsorge haben sowohl als Gesamtpaket als auch als Einzelprojekte den
+1\. Die Massnahmen der Mobilitätsvorsorge haben sowohl als Gesamtpaket als auch als Einzelprojekte den Kriterien der Nachhaltigkeit zu entsprechen. Sie sollen die Ziele der kantonalen Siedlungs- und Raumentwicklungspolitik unterstützen, die Umweltbelastung senken und die Mobilitätsbedürfnisse aller Bevölkerungskreise effizient und mit finanziell tragbarem Aufwand befriedigen.
 
-Kriterien der Nachhaltigkeit zu entsprechen. Sie sollen die Ziele der kantonalen Siedlungs- und Raument-
-
-wicklungspolitik unterstützen, die Umweltbelastung senken und die Mobilitätsbedürfnisse aller Bevölke-
-
-rungskreise effizient und mit finanziell tragbarem Aufwand befriedigen.
-
-2\. Siedlungsentwicklung und Verkehrsinfrastruktur sind aufeinander abzustimmen. Dies gilt insbesondere auch
-
-für den öffentlichen Verkehr.
+2\. Siedlungsentwicklung und Verkehrsinfrastruktur sind aufeinander abzustimmen. Dies gilt insbesondere auch für den öffentlichen Verkehr.
 
 V - 2
 
-##  
+## V1 Massnahmen im öffentlichen Verkehr 
 
+## V1-1 Das öffentliche Verkehrsangebot
 
+## Richtplanaufgabe
 
+Die Bahnlinie von Ziegelbrücke bis Linthal ist heute das Rückrat des öffentlichen Verkehrs im Glarnerland. Dieses effiziente, attraktive System mit Eigentrasse soll auch in Zukunft erhalten bleiben und ausgebaut werden. Es funktioniert auch während den Spitzenverkehrszeiten, da es von Stausituationen im Strassenverkehr unabhängig ist. Es hat Potential für Modernisierung und Effizienzsteigerung.
 
+An den wichtigen Bahnhöfen Ziegelbrücke, Näfels/Mollis, Glarus und Schwanden wird die Verknüpfung mit dem Busnetz sichergestellt. Das Busnetz ergänzt das Bahnangebot und stellt die Feinverteilung sicher.
 
-##   
-
-
-
-
-
-## 
-
-
-
-Die Bahnlinie von Ziegelbrücke bis Linthal ist heute das Rückrat des öffentlichen Verkehrs im Glarner-
-
-land. Dieses effiziente, attraktive System mit Eigentrasse soll auch in Zukunft erhalten bleiben und
-
-ausgebaut werden. Es funktioniert auch während den Spitzenverkehrszeiten, da es von Stausituatio-
-
-nen im Strassenverkehr unabhängig ist. Es hat Potential für Modernisierung und Effizienzsteigerung.
-
-An den wichtigen Bahnhöfen Ziegelbrücke, Näfels/Mollis, Glarus und Schwanden wird die Verknüpf-
-
-ung mit dem Busnetz sichergestellt. Das Busnetz ergänzt das Bahnangebot und stellt die Feinver-
-
-teilung sicher.
-
-Der öffentliche Verkehr ist wie an andern Orten nicht kostendeckend. Er ist auf Finanzierungsbeiträge
-
-der öffentliche Hand angewiesen.
+Der öffentliche Verkehr ist wie an andern Orten nicht kostendeckend. Er ist auf Finanzierungsbeiträge der öffentliche Hand angewiesen.
 
 Richtungsweisende Festlegungen
 
-1\. Der öffentliche Verkehr wird weiterhin gefördert. Ziel ist es, längerfristig einen grösseren Anteil am Gesamt-
+1\. Der öffentliche Verkehr wird weiterhin gefördert. Ziel ist es, längerfristig einen grösseren Anteil am Gesamtverkehr mit den Mitteln des öffentlichen Verkehrs abzuwickeln. Im Rahmen der vorgesehen Richtplanmassnahmen wird mit einer Verdoppelung der Fahrgastzahlen im Zeitraum von 10 Jahren gerechnet.
 
-verkehr mit den Mitteln des öffentlichen Verkehrs abzuwickeln. Im Rahmen der vorgesehen Richtplanmass-
-
-nahmen wird mit einer Verdoppelung der Fahrgastzahlen im Zeitraum von 10 Jahren gerechnet.
-
-2\. Kanton und Gemeinden achten bei der Planung und Realisierung von neuen öffentlichen Bauten und
-
-Anlagen auf eine gute Erschliessung mit dem öffentlichen Verkehr.
-
-##  
+2\. Kanton und Gemeinden achten bei der Planung und Realisierung von neuen öffentlichen Bauten und Anlagen auf eine gute Erschliessung mit dem öffentlichen Verkehr.
 
 V - 3
 
-##  
+## V1-2 Die Bahnlinie von Ziegelbrücke bis Linthal bleibt das Rückgrat des öffentlichen Verkehrs 
 
+## Richtplanaufgabe
 
+Die Verbindung nach Zürich als wichtiger Arbeitsort und als Wirtschaftszentrum soll weiter verbessert werden. Dadurch steigt die Attraktivität des Kantonsgebietes als Wohnort und nahes Erholungsgebiet der städtischen Agglomeration Zürich. Der Kanton Glarus braucht eine möglichst schnelle und umsteigefreie Zugverbindung nach Zürich Hauptbahnhof.
 
+## Problemstellung / Ausgangslage
 
+Der neue „GlarnerSprinter“ mit einem 2-Stundentakt ist ein erster Schritt zu einer zukunftsgerichteten Bahn. Die Züge verkehren ab Zürich Hauptbahnhof bis nach Schwanden; am Wochenende je 2 Mal am Morgen und am Abend bis Linthal. Die Reisezeit beträgt im Moment 68 Minuten für Schwanden – Zürich und 57 Minuten für Glarus – Zürich.
 
+In den Zwischenzeiten stellt ein Regionalzug die Verbindung zum Knoten Ziegelbrücke her. Dadurch entsteht ein unvollständiger (hinkender) Halbstundentakt.
 
-
-
-
-  
-
-
-
-
-## 
-
-
-
-Die Verbindung nach Zürich als wichtiger Arbeitsort und als Wirtschaftszentrum soll weiter verbessert
-
-werden. Dadurch steigt die Attraktivität des Kantonsgebietes als Wohnort und nahes Erholungsgebiet
-
-der städtischen Agglomeration Zürich. Der Kanton Glarus braucht eine möglichst schnelle und umstei-
-
-gefreie Zugverbindung nach Zürich Hauptbahnhof.
-
-##  
- !
-
-
-Der neue „GlarnerSprinter“ mit einem 2-Stundentakt ist ein erster Schritt zu einer zukunftsgerichteten
-
-Bahn. Die Züge verkehren ab Zürich Hauptbahnhof bis nach Schwanden; am Wochenende je 2 Mal
-
-am Morgen und am Abend bis Linthal. Die Reisezeit beträgt im Moment 68 Minuten für Schwanden –
-
-Zürich und 57 Minuten für Glarus – Zürich.
-
-In den Zwischenzeiten stellt ein Regionalzug die Verbindung zum Knoten Ziegelbrücke her. Dadurch
-
-entsteht ein unvollständiger (hinkender) Halbstundentakt.
-
-V - 4 V - 5 Die Option für eine stündliche Führung des „GlarnerSprinter“ wird weiter verfolgt, hängt aber in erster
-
-Linie von der Verfügbarkeit der entsprechenden Kapazität im Bahnhof Zürich und auf der linksufrigen
-
-Zürichseelinie ab.
+V - 4 V - 5 Die Option für eine stündliche Führung des „GlarnerSprinter“ wird weiter verfolgt, hängt aber in erster Linie von der Verfügbarkeit der entsprechenden Kapazität im Bahnhof Zürich und auf der linksufrigen Zürichseelinie ab.
 
 Die heutigen Zugskompositionen werden durch neues modernes Rollmaterial ersetzt.
 
-Die Verbesserung der Verbindungen in die umliegenden Wirtschaftszentren wie Lachen, Rapperswil-
+Die Verbesserung der Verbindungen in die umliegenden Wirtschaftszentren wie Lachen, Rapperswil- Jona, St. Gallen und Chur wird mit der Optimierung der Fahrplankoordination in Ziegelbrücke weiter verfolgt.
 
-Jona, St. Gallen und Chur wird mit der Optimierung der Fahrplankoordination in Ziegelbrücke weiter
-
-verfolgt.
-
-Die Bahnanlagen werden im Rahmen des laufenden Unterhaltes durch die Eigentümerin der Anlagen
-
-erneuert. Für die geplante Angebotsverdichtung sind möglicherweise Ausbauten der Bahninfrastruktur
-
-notwendig.
+Die Bahnanlagen werden im Rahmen des laufenden Unterhaltes durch die Eigentümerin der Anlagen erneuert. Für die geplante Angebotsverdichtung sind möglicherweise Ausbauten der Bahninfrastruktur notwendig.
 
 Richtungsweisende Festlegungen
 
@@ -2795,35 +1476,11 @@ Richtungsweisende Festlegungen
 
 2\. Das Konzept „GlarnerSprinter“ wird erweitert und sobald wie möglich auf einen Stundentakt ausgebaut.
 
-3\. Das Zugsangebot des „GlarnerSprinter“ wird ergänzt durch Regionalzüge. Ziel ist ein integraler Halbstun-
-
-dentakt (incl. „GlarnerSprinter“) mit schlanken Anschlüssen in Ziegelbrücke.
-
-##  
+3\. Das Zugsangebot des „GlarnerSprinter“ wird ergänzt durch Regionalzüge. Ziel ist ein integraler Halbstundentakt (incl. „GlarnerSprinter“) mit schlanken Anschlüssen in Ziegelbrücke.
 
 Abstimmungsanweisung
 
-Im Sinne einer direkten Verbindung zum Wirtschaftsraum Zürich wird die umsteigefreie Bahnverbindung nach
-
-Zürich Hauptbahnhof gefördert. In Ziegelbrücke, Näfels/Mollis, Glarus und Schwanden wird der Busfahrplan mit
-
-demjenigen der Bahn koordiniert.
-
-| Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
-|---|---|---|
-| Zwischenergebnis | Departement Bau und Umwelt, Fachstelle | Kontinuierliche Aufgabe |
-
-öffentlicher Verkehr
-
-
-
-Abstimmungsanweisung
-
-Das Angebot auf der Schiene wird durch Regionalzüge ergänzt. Ziel ist ein integraler Halbstundentakt auf der
-
-Linie Ziegelbrücke – Schwanden mit „schlanken“ Anschlüssen an den Regional- und Fernverkehr in Ziegel-
-
-brücke.
+Im Sinne einer direkten Verbindung zum Wirtschaftsraum Zürich wird die umsteigefreie Bahnverbindung nach Zürich Hauptbahnhof gefördert. In Ziegelbrücke, Näfels/Mollis, Glarus und Schwanden wird der Busfahrplan mit demjenigen der Bahn koordiniert.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
@@ -2833,11 +1490,17 @@ brücke.
 
 Abstimmungsanweisung
 
-Der Kanton Graubünden und insbesondere die Region Zürichsee-Linth bemühen sich um eine Verbesserung der
+Das Angebot auf der Schiene wird durch Regionalzüge ergänzt. Ziel ist ein integraler Halbstundentakt auf der Linie Ziegelbrücke – Schwanden mit „schlanken“ Anschlüssen an den Regional- und Fernverkehr in Ziegelbrücke.
 
-direkten Bahnverbindung von Ziegelbrücke nach Kloten-Flughafen. Der Kanton Glarus unterstützt die entspre-
+| Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
+|---|---|---|
+| Zwischenergebnis | Departement Bau und Umwelt, Fachstelle | Kontinuierliche Aufgabe |
 
-chenden Bestrebungen.
+öffentlicher Verkehr
+
+Abstimmungsanweisung
+
+Der Kanton Graubünden und insbesondere die Region Zürichsee-Linth bemühen sich um eine Verbesserung der direkten Bahnverbindung von Ziegelbrücke nach Kloten-Flughafen. Der Kanton Glarus unterstützt die entsprechenden Bestrebungen.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
@@ -2847,41 +1510,17 @@ chenden Bestrebungen.
 
 V - 6
 
-##   
+## V1-3 Kontinuierliche Optimierung des Bus-Systems
 
+## Richtplanaufgabe
 
-!"#
- 
- $%
-#
+Die Optimierung des Bussystems, d.h. die Anpassung von Angebot und Nachfrage ist eine Daueraufgabe. Im Vordergrund steht die Anbindung der Bussysteme an möglichst alle Züge. Die Verknüpfungen von Bahn und Bus an den Umsteigeknoten Ziegelbrücke, Näfels/Mollis, Glarus und Schwanden haben Priorität.
 
-## 
+## Problemstellung / Ausgangslage
 
+Der Ausbau des Busangebotes der letzen Jahre hat in der Bevölkerung eine positive Aufnahme gefunden. So haben z.B. die Fahrgastzahlen auf den Unterland Buslinien in den vergangen 3 Jahren um mehr als 30% zugenommen.
 
-
-Die Optimierung des Bussystems, d.h. die Anpassung von Angebot und Nachfrage ist eine Dauerauf-
-
-gabe. Im Vordergrund steht die Anbindung der Bussysteme an möglichst alle Züge. Die Verknüpfun-
-
-gen von Bahn und Bus an den Umsteigeknoten Ziegelbrücke, Näfels/Mollis, Glarus und Schwanden
-
-haben Priorität.
-
-##  
- !
-
-
-Der Ausbau des Busangebotes der letzen Jahre hat in der Bevölkerung eine positive Aufnahme ge-
-
-funden. So haben z.B. die Fahrgastzahlen auf den Unterland Buslinien in den vergangen 3 Jahren um
-
-mehr als 30% zugenommen.
-
-Die Optimierung der Transportkette führt zu kürzeren Reisezeiten und damit zur Erhöhung der Attrak-
-
-tivität des öffentlichen Verkehrs im Vergleich zum motorisierten Individualverkehr. Der Anteil des öf-
-
-fentlichen Verkehrs am Gesamtverkehr nimmt zu.
+Die Optimierung der Transportkette führt zu kürzeren Reisezeiten und damit zur Erhöhung der Attraktivität des öffentlichen Verkehrs im Vergleich zum motorisierten Individualverkehr. Der Anteil des öffentlichen Verkehrs am Gesamtverkehr nimmt zu.
 
 Richtungsweisende Festlegungen
 
@@ -2891,9 +1530,7 @@ Richtungsweisende Festlegungen
 
 Abstimmungsanweisung
 
-Der Kanton und die Gemeinden verfolgen die Optimierung der Erschliessung des Siedlungsraumes mit dem
-
-Busverkehr.
+Der Kanton und die Gemeinden verfolgen die Optimierung der Erschliessung des Siedlungsraumes mit dem Busverkehr.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
@@ -2903,63 +1540,25 @@ Busverkehr.
 
 V - 7
 
-## & '
+## V1-4 Massvoller Ausbau des öffentlichen Verkehrs in den Randstunden und an den Wochenenden 
 
-(  
- 
+## Richtplanaufgabe
 
+Auch während den Zeiten mit kleiner Verkehrsnachfrage soll ein Fahren ohne eigenes Auto möglich sein. Damit wird erreicht, dass alle Bevölkerungsteile Zugang zu einer besseren Mobilität erhalten und der Zwang zum Betrieb eines privaten Autos entfällt.
 
+Das ÖV-Angebot an Wochenenden und in den Randstunden wird entsprechend den punktuellen Bedürfnissen ausgebaut (z.B. Nachtbus an Wochenenden). Für Rand- und Nachtstunden stehen grundsätzlich auch private Angebote zur Verfügung.
 
- 
- 
- )
+Für weitere Angebote wie Sammeltaxi oder alternative Konzepte werden die gesetzlichen Rahmenbedingungen geschaffen, soweit dies notwendig ist. Die Zusammenarbeit mit privaten Anbietern wird in einem Konzept umschrieben. Darin ist die Koordination der Angebote und allenfalls eine finanzielle Abgeltung durch die öffentliche Hand zu regeln.
 
+## Problemstellung / Ausgangslage
 
+Der Erschliessung des ländlichen Siedlungsraumes durch den öffentlichen Verkehr sind wegen der beschränkten Nachfrage an Wochenenden und in den Abendstunden Grenzen gesetzt. Aus Kosten- und Effizienzgründen kann kein dichtes Fahrplanangebot geschaffen werden.
 
-
-## 
-
-
-
-Auch während den Zeiten mit kleiner Verkehrsnachfrage soll ein Fahren ohne eigenes Auto möglich
-
-sein. Damit wird erreicht, dass alle Bevölkerungsteile Zugang zu einer besseren Mobilität erhalten und
-
-der Zwang zum Betrieb eines privaten Autos entfällt.
-
-Das ÖV-Angebot an Wochenenden und in den Randstunden wird entsprechend den punktuellen
-
-Bedürfnissen ausgebaut (z.B. Nachtbus an Wochenenden). Für Rand- und Nachtstunden stehen
-
-grundsätzlich auch private Angebote zur Verfügung.
-
-Für weitere Angebote wie Sammeltaxi oder alternative Konzepte werden die gesetzlichen Rahmen-
-
-bedingungen geschaffen, soweit dies notwendig ist. Die Zusammenarbeit mit privaten Anbietern wird
-
-in einem Konzept umschrieben. Darin ist die Koordination der Angebote und allenfalls eine finanzielle
-
-Abgeltung durch die öffentliche Hand zu regeln.
-
-##  
- !
-
-
-Der Erschliessung des ländlichen Siedlungsraumes durch den öffentlichen Verkehr sind wegen der
-
-beschränkten Nachfrage an Wochenenden und in den Abendstunden Grenzen gesetzt. Aus Kosten-
-
-und Effizienzgründen kann kein dichtes Fahrplanangebot geschaffen werden.
-
-An sich besteht schon heute eine Möglichkeit, die durch die privaten Taxihalter angeboten wird. Auf
-
-dieser privaten Dienstleistung kann aufgebaut werden.
+An sich besteht schon heute eine Möglichkeit, die durch die privaten Taxihalter angeboten wird. Auf dieser privaten Dienstleistung kann aufgebaut werden.
 
 Richtungsweisende Festlegungen
 
-1\. Das ÖV-Angebot an Wochenenden und in den Randstunden wird entsprechend den Bedürfnissen punktuell
-
-ausgebaut.
+1\. Das ÖV-Angebot an Wochenenden und in den Randstunden wird entsprechend den Bedürfnissen punktuell ausgebaut.
 
 2\. Für Rand- und Nachtstunden stehen auch private Taxi - Anbieter zur Verfügung.
 
@@ -2975,79 +1574,29 @@ Für die Randstunden und den Wochenendverkehr werden angepasste Lösungen gesuch
 
 V - 8
 
-## " #
+## V2 Strasseninfrastruktur 
 
+## V2-1 Umfahrungsstrassen von Näfels, Netstal und Glarus
 
+## Richtplanaufgabe
 
-##  *#  
-+, -+
+Die Umfahrungsstrassen von Näfels, Netstal und Glarus entlasten die Siedlungsgebiete der drei Gemeinden vom Durchgangsverkehr und verbinden das Hinterland mit der Nationalstrasse A3.
 
- .
- 
+Der Entscheid der Landsgemeinde vom 7. Mai 2007 resp. vom 25. November 2007, dem Kanton mit der Schaffung von 3 Einheitsgemeinden eine neue Struktur zu geben, ist ein Ausdruck des Willens, die schwierigen demografischen und wirtschaftlichen Gegebenheiten zu durchbrechen. Die kantonale Raumentwicklungspolitik hat unter anderem zum Ziel, die Attraktivität des Hinterlandes als Wohn- und Tourismusgebiet sowie als Industriestandort zu stärken. Insbesondere das Zentrum Schwanden mit seinem bedeutenden Angebot an Arbeitsplätzen soll sich im Wettbewerb der Standorte behaupten können. Neben dem aus Sicht der Erreichbarkeit bevorzugten Unterland sollen mit dem Hinter- und Mittelland auch inskünftig zwei weitere gleichwertige Einheiten bestehen bleiben.
 
-## 
+## Problemstellung / Ausgangslage
 
+Die Verkehrsbelastungen in den Siedlungsgebieten von Näfels, Netstal und Glarus haben Werte erreicht, die zu grossen Immissionen in den Ortszentren und zu Behinderungen des Verkehrsablaufes führen. Die Planung von Umfahrungsstrassen hat eine lange Geschichte. Die nun vorgeschlagene Linienführung versucht ein Optimum zwischen Entlastung, direkten Verbindungen und minimalen Eingriffen in die Siedlung und Umwelt herzustellen.
 
+Gemäss Entwurf des Sachplanes Verkehr des Bundes wird die Verbindung von der A3 bis zum Kantonshauptort Glarus zur Nationalstrasse. Der entsprechende Netzbeschluss des eidgenössischen Parlamentes wird im Jahre 2009 erwartet.
 
-Die Umfahrungsstrassen von Näfels, Netstal und Glarus entlasten die Siedlungsgebiete der drei
-
-Gemeinden vom Durchgangsverkehr und verbinden das Hinterland mit der Nationalstrasse A3.
-
-Der Entscheid der Landsgemeinde vom 7. Mai 2007 resp. vom 25. November 2007, dem Kanton mit
-
-der Schaffung von 3 Einheitsgemeinden eine neue Struktur zu geben, ist ein Ausdruck des Willens,
-
-die schwierigen demografischen und wirtschaftlichen Gegebenheiten zu durchbrechen. Die kantonale
-
-Raumentwicklungspolitik hat unter anderem zum Ziel, die Attraktivität des Hinterlandes als Wohn- und
-
-Tourismusgebiet sowie als Industriestandort zu stärken. Insbesondere das Zentrum Schwanden mit
-
-seinem bedeutenden Angebot an Arbeitsplätzen soll sich im Wettbewerb der Standorte behaupten
-
-können. Neben dem aus Sicht der Erreichbarkeit bevorzugten Unterland sollen mit dem Hinter- und
-
-Mittelland auch inskünftig zwei weitere gleichwertige Einheiten bestehen bleiben.
-
-##  
- !
-
-
-Die Verkehrsbelastungen in den Siedlungsgebieten von Näfels, Netstal und Glarus haben Werte er-
-
-reicht, die zu grossen Immissionen in den Ortszentren und zu Behinderungen des Verkehrsablaufes
-
-führen. Die Planung von Umfahrungsstrassen hat eine lange Geschichte. Die nun vorgeschlagene
-
-Linienführung versucht ein Optimum zwischen Entlastung, direkten Verbindungen und minimalen
-
-Eingriffen in die Siedlung und Umwelt herzustellen.
-
-Gemäss Entwurf des Sachplanes Verkehr des Bundes wird die Verbindung von der A3 bis zum Kan-
-
-tonshauptort Glarus zur Nationalstrasse. Der entsprechende Netzbeschluss des eidgenössischen
-
-Parlamentes wird im Jahre 2009 erwartet.
-
-Im Laufe der Voruntersuchungen zum Richtplan sind eine Reihe von möglichen Trassierungsvarianten
-
-untersucht worden. Auf die Einzelheiten dazu wird in den folgenden Kapiteln eingegangen. Die Vorun-
-
-tersuchungen in Zusammenarbeit mit den betroffenen Gemeinden führen zu einer Lösung mittels
-
-einer Linienführung im Westen der Siedlungsgebiete.
+Im Laufe der Voruntersuchungen zum Richtplan sind eine Reihe von möglichen Trassierungsvarianten untersucht worden. Auf die Einzelheiten dazu wird in den folgenden Kapiteln eingegangen. Die Voruntersuchungen in Zusammenarbeit mit den betroffenen Gemeinden führen zu einer Lösung mittels einer Linienführung im Westen der Siedlungsgebiete.
 
 Richtungsweisende Festlegungen
 
 1\. Die Siedlungsgebiete von Näfels, Netstal und Glarus werden neu im Westen umfahren.
 
-2\. Planung, Bau und Unterhalt der Ortsumfahrungen ist gemäss neuer Aufgabenverteilung zwischen Bund und
-
-Kantonen Bundessache, sofern sie ins Nationalstrassennetz aufgenommen werden. Die Abgrenzung der
-
-zukünftigen Nationalstrasse gegenüber der Kantonsstrasse wird im Rahmen des noch ausstehenden
-
-Netzbeschlusses des eidgenössischen Parlamentes festgelegt.
+2\. Planung, Bau und Unterhalt der Ortsumfahrungen ist gemäss neuer Aufgabenverteilung zwischen Bund und Kantonen Bundessache, sofern sie ins Nationalstrassennetz aufgenommen werden. Die Abgrenzung der zukünftigen Nationalstrasse gegenüber der Kantonsstrasse wird im Rahmen des noch ausstehenden Netzbeschlusses des eidgenössischen Parlamentes festgelegt.
 
 V - 9
 
@@ -3057,52 +1606,25 @@ V - 9
 
 ## Glarus
 
-Beilage 2:
-
-Umfahrungsstrassen
-
-Näfels, Netstal, Glarus
+Beilage 2: Umfahrungsstrassen Näfels, Netstal, Glarus
 
 V - 10
 
-##  /
- 
- 0
- #+, 
+## V2-2 Entlastung des Dorfzentrums Näfels
 
-## 
-
-
+## Richtplanaufgabe
 
 Das Siedlungsgebiet von Näfels wird in einem 2-spurigen Tunnel umfahren.
 
-Das Umfahrungsstrassen-Projekt wird begleitet von der Umgestaltung, resp. vom Rückbau der Kan-
+Das Umfahrungsstrassen-Projekt wird begleitet von der Umgestaltung, resp. vom Rückbau der Kantonsstrasse in Näfels. Besondere Chancen ergeben sich durch eine neue Platzgestaltung im historisch wertvollen Ortszentrum beim Freulerpalast.
 
-tonsstrasse in Näfels. Besondere Chancen ergeben sich durch eine neue Platzgestaltung im histo-
+Integrierender Bestandteil des Projektes „Umfahrung“ ist die Verbindungsstrasse zwischen A3-Zubringer und Kerenzerbergstrasse. Die Strasse kann oberirdisch erstellt werden und ersetzt zum Teil bestehende untergeordnete Erschliessungsstrassen.
 
-risch wertvollen Ortszentrum beim Freulerpalast.
+## Problemstellung / Ausgangslage
 
-Integrierender Bestandteil des Projektes „Umfahrung“ ist die Verbindungsstrasse zwischen A3-Zu-
+Das Dorfzentrum von Näfels zählt zu den am stärksten von Verkehrsimmissionen belasteten Siedlungsgebieten des Kantons. Der historisch wertvolle Kern (Ortsbild von nationaler Bedeutung) ist heute stark beeinträchtigt.
 
-bringer und Kerenzerbergstrasse. Die Strasse kann oberirdisch erstellt werden und ersetzt zum Teil
-
-bestehende untergeordnete Erschliessungsstrassen.
-
-##  
- !
-
-
-Das Dorfzentrum von Näfels zählt zu den am stärksten von Verkehrsimmissionen belasteten Sied-
-
-lungsgebieten des Kantons. Der historisch wertvolle Kern (Ortsbild von nationaler Bedeutung) ist
-
-heute stark beeinträchtigt.
-
-Die angestrebte Entlastung des Dorfzentrums und des Bahnhofgebietes erfordert 2 Massnahmen: Die
-
-Anbindung der Kerenzerbergstrasse direkt an den A3-Zubringer und die Umfahrung des Siedlungs-
-
-gebietes in Nord-Südrichtung.
+Die angestrebte Entlastung des Dorfzentrums und des Bahnhofgebietes erfordert 2 Massnahmen: Die Anbindung der Kerenzerbergstrasse direkt an den A3-Zubringer und die Umfahrung des Siedlungsgebietes in Nord-Südrichtung.
 
 Im Rahmen der Vorabklärungen wurden 3 Linienführungsvarianten im Detail untersucht:
 
@@ -3110,37 +1632,11 @@ Im Rahmen der Vorabklärungen wurden 3 Linienführungsvarianten im Detail unters
 - Variante Ost, im Tunnel östlich von Mollis
 - Variante West mit Niederbergtunnel
 
-Gegen die Variante Ost entlang der Linth sprechen vor allem bautechnische, hydrogeologische und
+Gegen die Variante Ost entlang der Linth sprechen vor allem bautechnische, hydrogeologische und Gewässerschutzgründe. Das Bauwerk liegt zum grössten Teil im Grundwasser führenden Lockergestein. Der Bau eines Tunnels im Linthdamm erfordert umfangreiche Hochwasserschutzmassnahmen und entsprechende bauliche Eingriffe in das Linthufer. Ein Projekt entlang der Linth ist aus heutiger Sicht nicht bewilligungsfähig.
 
-Gewässerschutzgründe. Das Bauwerk liegt zum grössten Teil im Grundwasser führenden Locker-
+Die Linienführung im Tunnel östlich von Mollis bedingt lange Tunnelbauten und verlängerte Verkehrswege. Die Lage der Anschlusspunkte auf dem Gebiete der Gemeinde Mollis ist sowohl aus raumplanerischer als auch aus verkehrstechnischer Sicht ungünstig. Ein Anschlussbauwerk im Siedlungsgebiet von Mollis steht nicht zur Diskussion. Ein Anschlussbauwerk am Ende der Pistenanlagen führt zu Konflikten mit den Nutzungsplänen für den Flugplatz.
 
-gestein. Der Bau eines Tunnels im Linthdamm erfordert umfangreiche Hochwasserschutzmassnah-
-
-men und entsprechende bauliche Eingriffe in das Linthufer. Ein Projekt entlang der Linth ist aus heu-
-
-tiger Sicht nicht bewilligungsfähig.
-
-Die Linienführung im Tunnel östlich von Mollis bedingt lange Tunnelbauten und verlängerte Verkehrs-
-
-wege. Die Lage der Anschlusspunkte auf dem Gebiete der Gemeinde Mollis ist sowohl aus raumpla-
-
-nerischer als auch aus verkehrstechnischer Sicht ungünstig. Ein Anschlussbauwerk im Siedlungsge-
-
-biet von Mollis steht nicht zur Diskussion. Ein Anschlussbauwerk am Ende der Pistenanlagen führt zu
-
-Konflikten mit den Nutzungsplänen für den Flugplatz.
-
-Die Variante „West“ wird beim Knoten Lintharena/SGU an den bestehenden A3-Zubringer ange-
-
-schlossen. Von hier wird auf kürzestem Wege der Niederberg erreicht. Das Trasse sinkt aus Lärm-
-
-schutzgründen ab, ohne aber den Grundwasserstrom abzuschneiden. Der grösste Teil des Tunnel-
-
-bauwerkes liegt im karstigen Kalkgestein des Niederberges. Obwohl der Tankgraben schon heute
-
-eine Zäsur im Talboden darstellt und durch die Strasse keine neuen Siedlungsräume durchschnitten
-
-werden, stellt die gestalterische Eingliederung ins Landschaftsbild hohe Anforderungen.
+Die Variante „West“ wird beim Knoten Lintharena/SGU an den bestehenden A3-Zubringer angeschlossen. Von hier wird auf kürzestem Wege der Niederberg erreicht. Das Trasse sinkt aus Lärmschutzgründen ab, ohne aber den Grundwasserstrom abzuschneiden. Der grösste Teil des Tunnelbauwerkes liegt im karstigen Kalkgestein des Niederberges. Obwohl der Tankgraben schon heute eine Zäsur im Talboden darstellt und durch die Strasse keine neuen Siedlungsräume durchschnitten werden, stellt die gestalterische Eingliederung ins Landschaftsbild hohe Anforderungen.
 
 V - 11 Richtungsweisende Festlegungen
 
@@ -3148,42 +1644,28 @@ V - 11 Richtungsweisende Festlegungen
 
 2\. Die heutige Kantonsstrasse wird umgebaut und für den Langsamverkehr attraktiv gestaltet.
 
-3\. Die Verbindung nach Mollis und zum Industriegebiet von Näfels wird über eine oberirdische Strasse
-
-zwischen A3-Zubringer und Kerenzerbergstrasse hergestellt.
+3\. Die Verbindung nach Mollis und zum Industriegebiet von Näfels wird über eine oberirdische Strasse zwischen A3-Zubringer und Kerenzerbergstrasse hergestellt.
 
 Abstimmungsanweisung Nr. V2-2/1
 
-Der Kanton initiiert die Zweckmässigkeitsprüfung der Umfahrungsstrasse in Zusammenarbeit mit den zuständi-
-
-gen Organen des Bundes. Gestützt auf die Ergebnisse beantragt der Kanton die Bearbeitung des Generellen
-
-Strassenprojektes.
+Der Kanton initiiert die Zweckmässigkeitsprüfung der Umfahrungsstrasse in Zusammenarbeit mit den zuständigen Organen des Bundes. Gestützt auf die Ergebnisse beantragt der Kanton die Bearbeitung des Generellen Strassenprojektes.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
 | Zwischenergebnis | Departement Bau und Umwelt, Hauptabteilung | 2007/08 Zweckmässigkeitsprüfung |
 
-Tiefbau;
-
-Bundesamt für Strassen
+Tiefbau; Bundesamt für Strassen
 
 | Vororientierung | Eidgenössisches Parlament | 2009 Netzbeschluss |
 |---|---|---|
 | Vororientierung | Gemeinde Näfels | 2010/11 Nutzungsplanrevision |
 | Vororientierung | Departement Bau und Umwelt, Hauptabteilung | 2010/11 Generelles Projekt |
 
-Tiefbau;
-
-Bundesamt für Strassen;
-
-Bundesrat
+Tiefbau; Bundesamt für Strassen; Bundesrat
 
 Abstimmungsanweisung Nr. V2-2/2
 
-Der Kanton erarbeitet zusammen mit der Gemeinde ein Projekt zur Verkehrsberuhigung der Kantonsstrasse in
-
-Näfels.
+Der Kanton erarbeitet zusammen mit der Gemeinde ein Projekt zur Verkehrsberuhigung der Kantonsstrasse in Näfels.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
@@ -3194,79 +1676,32 @@ Gemeinde Näfels
 
 Abstimmungsanweisung Nr. V2-2/3
 
-Der Kanton erarbeitet ein Projekt zur Verbindungsstrasse A3-Kerenzerbergstrasse zu Handen der Landsge-
-
-meinde. Die Gemeinde legt den Planungsperimeter im Nutzungsplan fest.
+Der Kanton erarbeitet ein Projekt zur Verbindungsstrasse A3-Kerenzerbergstrasse zu Handen der Landsgemeinde. Die Gemeinde legt den Planungsperimeter im Nutzungsplan fest.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
 | Vororientierung | Departement Bau und Umwelt, Hauptabteilung | 2008/09 Nutzungsplanrevision, |
 | Tiefbau; | Vorprojekt Strasse |
 
-Regierungsrat;
-
-Gemeinden Näfels und Mollis;
-
-Landrat; Landsgemeinde
+Regierungsrat; Gemeinden Näfels und Mollis; Landrat; Landsgemeinde
 
 V - 12
 
-##  /
- 
- 0
- #+
+## V2-3 Entlastung des Dorfzentrums Netstal
 
+## Richtplanaufgabe
 
+Das Siedlungsgebiet von Netstal wird in einem 2-spurigen Tunnel umfahren. Die Linienführung ist so gewählt, dass eine möglichst direkte Weiterführung nach Süden möglich ist (siehe Kap. V2-4: Umfahrung Glarus).
 
-## 
+Integrierender Bestandteil der Massnahme „Entlastung des Dorfzentrums Netstal“ ist die Umgestaltung, resp. der Rückbau der Kantonsstrasse in Netstal. In den Jahren 2000 und 2001 sind Ideenskizzen über eine mögliche Neugestaltung des Strassenraumes erstellt worden. Sie haben ihre Gültigkeit nicht verloren. Wichtig ist, dass die Ortsdurchfahrt in beiden Richtungen für den Busverkehr offen gehalten wird.
 
+Der Massnahmenplan für Netstal schliesst als weiteren Projektteil die neue Querverbindungsstrasse nach Mollis mit ein.
 
+Durch eine Umfahrungsstrasse wird die heutige Ortsdurchfahrt um mehr als 60% entlastet. Lärm- und Abgasemissionen nehmen auf ein tragbares Mass ab. Die Zerschneidungswirkung der Landstrasse im Siedlungsgebiet wird reduziert. Der Ortskern rund um die beiden Kirchen, das alte Schulhaus, die Gemeindeverwaltung wird wieder als Ortszentrum wahrgenommen. Der Verkehr wird flüssiger abgewickelt. Die öffentlichen Busse verkehren hindernisfrei. Der Fahrplan wird stabilisiert und zuverlässig. Fussgänger und Velofahrer erhalten neue Freiräume; der Strassenraum für den motorisierten Individualverkehr wird eingeschränkt, die Fahrgeschwindigkeiten werden reduziert.
 
-Das Siedlungsgebiet von Netstal wird in einem 2-spurigen Tunnel umfahren. Die Linienführung ist so
+## Problemstellung / Ausgangslage
 
-gewählt, dass eine möglichst direkte Weiterführung nach Süden möglich ist (siehe Kap. V2-4: Um-
-
-fahrung Glarus).
-
-Integrierender Bestandteil der Massnahme „Entlastung des Dorfzentrums Netstal“ ist die Umgestal-
-
-tung, resp. der Rückbau der Kantonsstrasse in Netstal. In den Jahren 2000 und 2001 sind Ideen-
-
-skizzen über eine mögliche Neugestaltung des Strassenraumes erstellt worden. Sie haben ihre Gül-
-
-tigkeit nicht verloren. Wichtig ist, dass die Ortsdurchfahrt in beiden Richtungen für den Busverkehr
-
-offen gehalten wird.
-
-Der Massnahmenplan für Netstal schliesst als weiteren Projektteil die neue Querverbindungsstrasse
-
-nach Mollis mit ein.
-
-Durch eine Umfahrungsstrasse wird die heutige Ortsdurchfahrt um mehr als 60% entlastet. Lärm- und
-
-Abgasemissionen nehmen auf ein tragbares Mass ab. Die Zerschneidungswirkung der Landstrasse im
-
-Siedlungsgebiet wird reduziert. Der Ortskern rund um die beiden Kirchen, das alte Schulhaus, die Ge-
-
-meindeverwaltung wird wieder als Ortszentrum wahrgenommen. Der Verkehr wird flüssiger abgewi-
-
-ckelt. Die öffentlichen Busse verkehren hindernisfrei. Der Fahrplan wird stabilisiert und zuverlässig.
-
-Fussgänger und Velofahrer erhalten neue Freiräume; der Strassenraum für den motorisierten Indivi-
-
-dualverkehr wird eingeschränkt, die Fahrgeschwindigkeiten werden reduziert.
-
-##  
- !
-
-
-Die Ortsdurchfahrt von Netstal ist einer der am stärksten befahrenen Strassenabschnitte des Kantons.
-
-Die Verkehrsimmissionen belasten das Dorf und verhindern eine harmonische Siedlungsentwicklung.
-
-Die Verkehrsmengen haben eine Grössenordung erreicht, die zu Behinderungen des Verkehrsflusses
-
-führen.
+Die Ortsdurchfahrt von Netstal ist einer der am stärksten befahrenen Strassenabschnitte des Kantons. Die Verkehrsimmissionen belasten das Dorf und verhindern eine harmonische Siedlungsentwicklung. Die Verkehrsmengen haben eine Grössenordung erreicht, die zu Behinderungen des Verkehrsflusses führen.
 
 Im Rahmen der bisherigen Vorabklärungen wurden 5 Linienführungsvarianten untersucht, nämlich:
 
@@ -3276,13 +1711,7 @@ Im Rahmen der bisherigen Vorabklärungen wurden 5 Linienführungsvarianten unter
 - Kurzuntertunnelung Zentrum
 - Einbahnstrassenlösung
 
-Die favorisierte Linienführung West verläuft in einem Tunnelbauwerk, das teilweise im Tagbau erstellt
-
-werden kann. Die definitive Linienführung der Westumfahrung kann beim heutigen Planungsstand
-
-noch nicht bis ins Detail festgelegt werden. Dies wird erst im Rahmen der weiteren Projektierungsar-
-
-beiten möglich sein. Die grösste bautechnische Herausforderung ist die Unterquerung des Löntsch.
+Die favorisierte Linienführung West verläuft in einem Tunnelbauwerk, das teilweise im Tagbau erstellt werden kann. Die definitive Linienführung der Westumfahrung kann beim heutigen Planungsstand noch nicht bis ins Detail festgelegt werden. Dies wird erst im Rahmen der weiteren Projektierungsarbeiten möglich sein. Die grösste bautechnische Herausforderung ist die Unterquerung des Löntsch.
 
 Richtungsweisende Festlegungen
 
@@ -3294,36 +1723,24 @@ Richtungsweisende Festlegungen
 
 V - 13 Abstimmungsanweisung Nr. V2-3/1
 
-Der Kanton initiiert die Zweckmässigkeitsprüfung der Umfahrungsstrasse in Zusammenarbeit mit den zuständi-
-
-gen Organen des Bundes. Gestützt auf die Ergebnisse beantragt der Kanton die Bearbeitung des Generellen
-
-Strassenprojektes.
+Der Kanton initiiert die Zweckmässigkeitsprüfung der Umfahrungsstrasse in Zusammenarbeit mit den zuständigen Organen des Bundes. Gestützt auf die Ergebnisse beantragt der Kanton die Bearbeitung des Generellen Strassenprojektes.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
 | Zwischenergebnis | Departement Bau und Umwelt, Hauptabteilung | 2007/08 Zweckmässigkeitsprüfung |
 
-Tiefbau;
-
-Bundesamt für Strassen
+Tiefbau; Bundesamt für Strassen
 
 | Vororientierung | Eidgenössisches Parlament | 2009 Netzbeschluss |
 |---|---|---|
 | Vororientierung | Gemeinde Netstal | 2010/11 Nutzungsplanrevision |
 | Vororientierung | Departement Bau und Umwelt, Hauptabteilung | 2010/11 Generelles Projekt |
 
-Tiefbau;
-
-Bundesamt für Strassen;
-
-Bundesrat
+Tiefbau; Bundesamt für Strassen; Bundesrat
 
 Abstimmungsanweisung Nr. V2-3/2
 
-Der Kanton erarbeitet zusammen mit der Gemeinde ein Projekt zur Verkehrsberuhigung der Kantonsstrasse in
-
-Netstal.
+Der Kanton erarbeitet zusammen mit der Gemeinde ein Projekt zur Verkehrsberuhigung der Kantonsstrasse in Netstal.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
@@ -3334,85 +1751,38 @@ Gemeinde Netstal
 
 Abstimmungsanweisung Nr. V2-3/3
 
-Der Kanton erarbeitet ein Projekt zur Verbindungsstrasse Nord nach Mollis zu Handen der Landsgemeinde. Die
-
-Gemeinde legt den Planungsperimeter im Nutzungsplan fest.
+Der Kanton erarbeitet ein Projekt zur Verbindungsstrasse Nord nach Mollis zu Handen der Landsgemeinde. Die Gemeinde legt den Planungsperimeter im Nutzungsplan fest.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
 | Vororientierung | Departement Bau und Umwelt, Hauptabteilung | 2009-2010 Nutzungsplanrevision, |
 | Tiefbau; | Vorprojekt Strasse |
 
-Regierungsrat;
-
-Gemeinde Netstal;
-
-Landrat; Landsgemeinde
+Regierungsrat; Gemeinde Netstal; Landrat; Landsgemeinde
 
 V - 14
 
-## & /
- 
- #.
- 
+## V2-4 Entlastung Zentrum Glarus
 
-## 
+## Richtplanaufgabe
 
+Das Siedlungszentrum von Glarus wird im Westen durch einen 2-spurigen Tunnel umfahren. Der Umfahrungsstrassenabschnitt zweigt von der Umfahrung Netstal im Gebiete westlich des Löntschwerkes ab. Im Vordergrund steht dabei die Anbindung mittels eines Halbanschlusses.
 
+Mit dem Ziel der Verbesserung der Verkehrsabläufe und der Umwelt-, resp. der Siedlungsqualität sind im Ortszentrum von Glarus Sofortmassnahmen vorgesehen. Als kurzfristige Verbesserung der Verkehrsverhältnisse wird die Umgestaltung der Bahnhofstrasse und der Hauptstrasse auf dem Abschnitt Gemeindehaus – Spielhof vorgeschlagen.
 
-Das Siedlungszentrum von Glarus wird im Westen durch einen 2-spurigen Tunnel umfahren. Der
+Integrierender Bestandteil des Projektes „Umfahrungsstrasse“ ist die Querverbindung Leimen - Ennenda.
 
-Umfahrungsstrassenabschnitt zweigt von der Umfahrung Netstal im Gebiete westlich des Löntsch-
+## Problemstellung / Ausgangslage
 
-werkes ab. Im Vordergrund steht dabei die Anbindung mittels eines Halbanschlusses.
+Wie die Gemeinden Näfels und Netstal leidet das Zentrum Glarus unter den Verkehrsimmissionen. Für die Region Hinterland ist die Verkehrssituation in Glarus ein Hindernis. Im Einklang mit den Zielen der Raumentwicklung des Kantons Glarus kommt der Verbesserung der Erreichbarkeit des Hinterlandes grosse Bedeutung zu.
 
-Mit dem Ziel der Verbesserung der Verkehrsabläufe und der Umwelt-, resp. der Siedlungsqualität sind
+Die Linienführung der Umfahrungsstrasse ist noch nicht definitiv. Sie wird von der zukünftigen Verkehrsorganisation (Lage der Anschlussknoten) und den geologischen und topographischen Verhältnissen wesentlich mitbestimmt. Diese offenen Punkte werden im Rahmen der Zweckmässigkeitsbeurteilung respektive im generellen Projekt vertieft studiert. Der Richtplan sieht vor, die Umfahrung Glarus im Gebiet westlich des Löntschwerkes an die Umfahrung Netstal anzuschliessen.
 
-im Ortszentrum von Glarus Sofortmassnahmen vorgesehen. Als kurzfristige Verbesserung der Ver-
-
-kehrsverhältnisse wird die Umgestaltung der Bahnhofstrasse und der Hauptstrasse auf dem Abschnitt
-
-Gemeindehaus – Spielhof vorgeschlagen.
-
-Integrierender Bestandteil des Projektes „Umfahrungsstrasse“ ist die Querverbindung Leimen - En-
-
-nenda.
-
-##  
- !
-
-
-Wie die Gemeinden Näfels und Netstal leidet das Zentrum Glarus unter den Verkehrsimmissionen.
-
-Für die Region Hinterland ist die Verkehrssituation in Glarus ein Hindernis. Im Einklang mit den Zielen
-
-der Raumentwicklung des Kantons Glarus kommt der Verbesserung der Erreichbarkeit des Hinterlan-
-
-des grosse Bedeutung zu.
-
-Die Linienführung der Umfahrungsstrasse ist noch nicht definitiv. Sie wird von der zukünftigen Ver-
-
-kehrsorganisation (Lage der Anschlussknoten) und den geologischen und topographischen Verhält-
-
-nissen wesentlich mitbestimmt. Diese offenen Punkte werden im Rahmen der Zweckmässigkeitsbe-
-
-urteilung respektive im generellen Projekt vertieft studiert. Der Richtplan sieht vor, die Umfahrung
-
-Glarus im Gebiet westlich des Löntschwerkes an die Umfahrung Netstal anzuschliessen.
-
-Die Umgestaltung der Hauptstrasse in einen multifunktionalen Raum kann unabhängig von der Inbe-
-
-triebnahme der Umfahrungsstrasse realisiert werden. Ziel ist die Verflüssigung des Verkehrs und
-
-gleichzeitig die Aufwertung des Strassenraumes für den Langsamverkehr (Fussgänger und Velofah-
-
-rer), resp. die Verbesserung der gesamten Gestaltung des öffentlichen Raumes.
+Die Umgestaltung der Hauptstrasse in einen multifunktionalen Raum kann unabhängig von der Inbetriebnahme der Umfahrungsstrasse realisiert werden. Ziel ist die Verflüssigung des Verkehrs und gleichzeitig die Aufwertung des Strassenraumes für den Langsamverkehr (Fussgänger und Velofahrer), resp. die Verbesserung der gesamten Gestaltung des öffentlichen Raumes.
 
 Richtungsweisende Festlegungen
 
-1\. Die Verkehrsorganisation im Ortszentrum wird angepasst. Der Strassenraum wird neu gestaltet (multifunk-
-
-tionaler Raum).
+1\. Die Verkehrsorganisation im Ortszentrum wird angepasst. Der Strassenraum wird neu gestaltet (multifunktionaler Raum).
 
 2\. Glarus wird mit einem 2-spurigen Strassentunnel umfahren.
 
@@ -3420,50 +1790,34 @@ tionaler Raum).
 
 Abstimmungsanweisung
 
-Der Kanton projektiert zusammen mit der Gemeinde Glarus die Umgestaltung der Bahnhof- und der Haupt-
-
-strasse.
+Der Kanton projektiert zusammen mit der Gemeinde Glarus die Umgestaltung der Bahnhof- und der Hauptstrasse.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
 | Festsetzung | Departement Bau und Umwelt, Hauptabteilung | 2008/09 Projekt |
 
-Tiefbau;
-
-Regierungsrat; Gemeinde Glarus
+Tiefbau; Regierungsrat; Gemeinde Glarus
 
 V - 15 Abstimmungsanweisung Nr. V2-4/2
 
-Der Kanton erstellt die Zweckmässigkeitsprüfung der Umfahrungsstrasse in Zusammenarbeit mit den zuständi-
-
-gen Organen des Bundes. Gestützt auf die Ergebnisse beantragt der Kanton die Bearbeitung des Generellen
-
-Strassenprojektes.
+Der Kanton erstellt die Zweckmässigkeitsprüfung der Umfahrungsstrasse in Zusammenarbeit mit den zuständigen Organen des Bundes. Gestützt auf die Ergebnisse beantragt der Kanton die Bearbeitung des Generellen Strassenprojektes.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
 | Zwischenergebnis | Departement Bau und Umwelt, Hauptabteilung | 2007/08 Zweckmässigkeitsprüfung |
 
-Tiefbau;
-
-Bundesamt für Strassen
+Tiefbau; Bundesamt für Strassen
 
 | Vororientierung | Eidgenössisches Parlament | 2009 Netzbeschluss |
 |---|---|---|
 | Vororientierung | Gemeinde Glarus | 2012/13 Nutzungsplanrevision |
 | Vororientierung | Departement Bau und Umwelt, Hauptabteilung | 2012/13 Generelles Projekt |
 
-Tiefbau;
-
-Bundesamt für Strassen;
-
-Bundesrat
+Tiefbau; Bundesamt für Strassen; Bundesrat
 
 Abstimmungsanweisung Nr. V2-4/3
 
-Der Kanton erarbeitet ein Projekt für eine Verbindungsstrasse Leimen - Ennenda. Die Gemeinde legt den Pla-
-
-nungsperimeter im Nutzungsplan fest.
+Der Kanton erarbeitet ein Projekt für eine Verbindungsstrasse Leimen - Ennenda. Die Gemeinde legt den Planungsperimeter im Nutzungsplan fest.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
@@ -3471,34 +1825,19 @@ nungsperimeter im Nutzungsplan fest.
 | Tiefbau; | Nutzungsplanrevision, Vorprojekt |
 | Regierungsrat; | Strasse |
 
-Gemeinden Glarus und Ennenda;
-
-Landrat; Landsgemeinde
+Gemeinden Glarus und Ennenda; Landrat; Landsgemeinde
 
 V - 16
 
-## 1 '
-2
-"##
+## V2-5 Mehrjahresprogramm Kantonsstrassen
 
+## Richtplanaufgabe
 
-## 
+Das Netz der Kantonsstrassen mit seiner Länge von ca. 130 km muss in seiner Substanz erhalten werden. Eine Vielzahl von punktuellen Ergänzungen, Sanierungen und Umbauten sind notwendig, um die Funktionstüchtigkeit und die Sicherheit des Strassenverkehrsystems zu gewährleisten.
 
+## Problemstellung / Ausgangslage
 
-
-Das Netz der Kantonsstrassen mit seiner Länge von ca. 130 km muss in seiner Substanz erhalten
-
-werden. Eine Vielzahl von punktuellen Ergänzungen, Sanierungen und Umbauten sind notwendig, um
-
-die Funktionstüchtigkeit und die Sicherheit des Strassenverkehrsystems zu gewährleisten.
-
-##  
- !
-
-
-Der Kanton erstellt wie bisher ein Mehrjahresprogramm, in welchem die Unterhalts-, Sanierungs- und
-
-Ausbauprojekte festgehalten werden.
+Der Kanton erstellt wie bisher ein Mehrjahresprogramm, in welchem die Unterhalts-, Sanierungs- und Ausbauprojekte festgehalten werden.
 
 Richtungsweisende Festlegungen
 
@@ -3508,9 +1847,7 @@ Richtungsweisende Festlegungen
 
 Abstimmungsanweisung
 
-Der Kanton erstellt ein Mehrjahresprogramm, in welchem die Unterhalts-, Sanierungs- und Ausbauprojekte
-
-festgehalten werden.
+Der Kanton erstellt ein Mehrjahresprogramm, in welchem die Unterhalts-, Sanierungs- und Ausbauprojekte festgehalten werden.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
@@ -3520,74 +1857,27 @@ Tiefbau;
 
 Regierungsrat; Landrat
 
-V - 17
+V - 17 V - 18
 
-## 
+## V3 Langsamverkehr 
 
-## 
+## V3-1 Erhalt und Ausbau des kantonalen Radwegnetzes
 
-## 
+## Richtplanaufgabe
 
-V - 18
+Für den Fahrradverkehr wird ein sicheres und attraktives Wegnetz bereitgestellt. Anzustreben ist ein zusammenhängendes, auf die täglichen Bedürfnisse der Einwohner, der Erholung und des Tourismus abgestimmtes Gesamtnetz.
 
-## $ %
-&
+Das Umsteigen vom motorisierten Individualverkehr wird gefördert. Gleichzeitig wird die Sicherheit, insbesondere für den Schülerverkehr, erhöht. Die Attraktivität für den sog. „sanften Tourismus“ wird gesteigert.
 
-##  /
- (  
+## Problemstellung / Ausgangslage
 
-3
+Das Velofahren hat für Tourismus und Freizeitaktivitäten an Attraktivität gewonnen. Die Radroute Linthal-Ziegelbrücke ist Bestandteil der Alpen-Panoramaroute Nr. 4 von „SwissMobil“, die von Aigle über Fribourg, Thun, Sarnen, Vitznau, Brunnen, Flüelen, Glarus, Appenzell bis nach St. Margrethen führt. Am Walensee vorbei führt die Seen-Route Nr. 9, die in Rorschach beginnt und über Zug, Luzern, Sarnen, Gstaad bis nach Montreux verläuft. An der Landsgemeinde vom 3. Mai 1999 wurde die Route „Rollengut“ als Alternative zu der Route zwischen Glarus (Alpenbrückli) und Netstal (Linthbrücke) gutgeheissen. Für das „Erholungsgebiet Walensee“ ist das „Walenseenetz“ von Bedeutung.
 
-0
+Das Radroutennetz wird entsprechend dem Radroutengesetz schrittweise zu einem sicheren und attraktiven Gesamtnetz ausgebaut. Die Bedürfnisse des täglichen Verkehrs (Beruf, Schule, etc.) werden gleichermassen berücksichtigt wie diejenigen des Tourismus und des Freizeitverkehrs.
 
+Wichtig ist die optimale Verknüpfung des Fahrradnetzes mit dem öffentlichen Verkehr. An den Umsteigeknoten sollen zentrale und gesicherte Veloparkplätze vorgesehen werden.
 
-## 
-
-
-
-Für den Fahrradverkehr wird ein sicheres und attraktives Wegnetz bereitgestellt. Anzustreben ist ein
-
-zusammenhängendes, auf die täglichen Bedürfnisse der Einwohner, der Erholung und des Tourismus
-
-abgestimmtes Gesamtnetz.
-
-Das Umsteigen vom motorisierten Individualverkehr wird gefördert. Gleichzeitig wird die Sicherheit,
-
-insbesondere für den Schülerverkehr, erhöht. Die Attraktivität für den sog. „sanften Tourismus“ wird
-
-gesteigert.
-
-##  
- !
-
-
-Das Velofahren hat für Tourismus und Freizeitaktivitäten an Attraktivität gewonnen. Die Radroute
-
-Linthal-Ziegelbrücke ist Bestandteil der Alpen-Panoramaroute Nr. 4 von „SwissMobil“, die von Aigle
-
-über Fribourg, Thun, Sarnen, Vitznau, Brunnen, Flüelen, Glarus, Appenzell bis nach St. Margrethen
-
-führt. Am Walensee vorbei führt die Seen-Route Nr. 9, die in Rorschach beginnt und über Zug, Lu-
-
-zern, Sarnen, Gstaad bis nach Montreux verläuft. An der Landsgemeinde vom 3. Mai 1999 wurde die
-
-Route „Rollengut“ als Alternative zu der Route zwischen Glarus (Alpenbrückli) und Netstal (Linthbrü-
-
-cke) gutgeheissen. Für das „Erholungsgebiet Walensee“ ist das „Walenseenetz“ von Bedeutung.
-
-Das Radroutennetz wird entsprechend dem Radroutengesetz schrittweise zu einem sicheren und
-
-attraktiven Gesamtnetz ausgebaut. Die Bedürfnisse des täglichen Verkehrs (Beruf, Schule, etc.)
-
-werden gleichermassen berücksichtigt wie diejenigen des Tourismus und des Freizeitverkehrs.
-
-Wichtig ist die optimale Verknüpfung des Fahrradnetzes mit dem öffentlichen Verkehr. An den Umstei-
-
-geknoten sollen zentrale und gesicherte Veloparkplätze vorgesehen werden.
-
-Die wünschbare Verbesserung der Feinerschliessung ist in erster Linie Aufgabe der Gemeinden. Der
-
-Kanton kann aber entsprechende Initiativen unterstützen.
+Die wünschbare Verbesserung der Feinerschliessung ist in erster Linie Aufgabe der Gemeinden. Der Kanton kann aber entsprechende Initiativen unterstützen.
 
 Richtungsweisende Festlegungen
 
@@ -3595,21 +1885,13 @@ Richtungsweisende Festlegungen
 
 2\. Die Radwege sind an den öffentlichen Verkehr, insbesondere an die Bahnumsteigepunkte anzuschliessen.
 
-3\. An Bahnhöfen und publikumsintensiven Einrichtungen sind genügend diebstahlsichere Abstellplätze zur
+3\. An Bahnhöfen und publikumsintensiven Einrichtungen sind genügend diebstahlsichere Abstellplätze zur Verfügung zu stellen.
 
-Verfügung zu stellen.
-
-4\. Der Kanton berücksichtigt bei eigenen Planungs- und Bauvorhaben sowie im Rahmen seiner Genehmi-
-
-gungstätigkeit bei Nutzungsplanungen die Anliegen für ein attraktives und sicheres Radwegenetz im Sied-
-
-lungsraum.
+4\. Der Kanton berücksichtigt bei eigenen Planungs- und Bauvorhaben sowie im Rahmen seiner Genehmigungstätigkeit bei Nutzungsplanungen die Anliegen für ein attraktives und sicheres Radwegenetz im Siedlungsraum.
 
 V - 19 Abstimmungsanweisung Nr. V3-1/1
 
-Der Kanton erstellt für das Radwegnetz ein Mehrjahresprogramm, in welchem die Unterhalts-, Sanierungs- und
-
-Ausbauprojekte festgehalten werden.
+Der Kanton erstellt für das Radwegnetz ein Mehrjahresprogramm, in welchem die Unterhalts-, Sanierungs- und Ausbauprojekte festgehalten werden.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
@@ -3623,81 +1905,33 @@ Landrat; Gemeinden
 
 V - 20
 
-##  4  )
-3
+## V3-2 Fuss- und Wanderwege unterhalten
 
- 
+## Richtplanaufgabe
 
+Der Kanton fördert ein attraktives und sicheres Fuss- und Wanderwegnetz. Er setzt sich für die Anliegen des Langsamverkehrs ein.
 
+## Problemstellung / Ausgangslage
 
+Das Fusswegnetz innerhalb der Siedlungsgebiete ist im Allgemeinen gut ausgebaut. Konfliktstellen bestehen heute vor allem bei Strassenüberquerungen und Bahnübergängen. Wichtig sind die Verknüpfungen der Fusswege mit dem öffentlichen Verkehr. Die Fusswege sind ein Glied in der Transportkette. Die Verbesserung der Wege und des Wetterschutzes an Haltestellen sind Teil der Attraktivitätssteigerung des öffentlichen Verkehrs.
 
-## 
+Der Ausbau und der Unterhalt des Fusswegnetzes im Siedlungsgebiet sind im Wesentlichen Aufgaben der Gemeinden. Der Kanton setzt sich im Rahmen des Unterhalts und des Ausbaus der Kantonsstrassen sowie im Rahmen seiner Oberaufsicht und Bewilligungspraxis für die Attraktivierung der Fusswege ein.
 
-
-
-Der Kanton fördert ein attraktives und sicheres Fuss- und Wanderwegnetz. Er setzt sich für die Anlie-
-
-gen des Langsamverkehrs ein.
-
-##  
- !
-
-
-Das Fusswegnetz innerhalb der Siedlungsgebiete ist im Allgemeinen gut ausgebaut. Konfliktstellen
-
-bestehen heute vor allem bei Strassenüberquerungen und Bahnübergängen. Wichtig sind die Ver-
-
-knüpfungen der Fusswege mit dem öffentlichen Verkehr. Die Fusswege sind ein Glied in der Trans-
-
-portkette. Die Verbesserung der Wege und des Wetterschutzes an Haltestellen sind Teil der Attrak-
-
-tivitätssteigerung des öffentlichen Verkehrs.
-
-Der Ausbau und der Unterhalt des Fusswegnetzes im Siedlungsgebiet sind im Wesentlichen Auf-
-
-gaben der Gemeinden. Der Kanton setzt sich im Rahmen des Unterhalts und des Ausbaus der Kan-
-
-tonsstrassen sowie im Rahmen seiner Oberaufsicht und Bewilligungspraxis für die Attraktivierung der
-
-Fusswege ein.
-
-Wanderwege (markierte Fusswege ausserhalb des Siedlungsgebietes) sind wichtige Voraussetzun-
-
-gen für die Naherholung und den Sommertourismus im Glarnerland. Die Grundsätze für die Koor-
-
-dination sind durch das Bundesgesetz über Fuss- und Wanderwege aus dem Jahr 1985 vorgegeben.
-
-Zugunsten der Landesfusswege bestehen im Grundbuch als Anmerkung eingetragene öffentliche
-
-Fusswegrechte. Passwege und alte Landstrassen resp. historische Verkehrswege sind rechtlich den
-
-Landesfusswegen gleichgestellt.
+Wanderwege (markierte Fusswege ausserhalb des Siedlungsgebietes) sind wichtige Voraussetzungen für die Naherholung und den Sommertourismus im Glarnerland. Die Grundsätze für die Koordination sind durch das Bundesgesetz über Fuss- und Wanderwege aus dem Jahr 1985 vorgegeben. Zugunsten der Landesfusswege bestehen im Grundbuch als Anmerkung eingetragene öffentliche Fusswegrechte. Passwege und alte Landstrassen resp. historische Verkehrswege sind rechtlich den Landesfusswegen gleichgestellt.
 
 Richtungsweisende Festlegungen
 
-1\. Der Kanton berücksichtigt bei eigenen Planungs- und Bauvorhaben sowie im Rahmen seiner Genehmi-
+1\. Der Kanton berücksichtigt bei eigenen Planungs- und Bauvorhaben sowie im Rahmen seiner Genehmigungstätigkeit bei Nutzungsplanungen die Anliegen für ein attraktives und sicheres Fusswegnetz im Siedlungsraum.
 
-gungstätigkeit bei Nutzungsplanungen die Anliegen für ein attraktives und sicheres Fusswegnetz im Sied-
-
-lungsraum.
-
-2\. Das Departement Bau und Umwelt hat die Oberaufsicht über das Wanderwegnetz, bzw. über die
-
-Landesfusswege. Es stellt sicher, dass das Wegnetz den Bedürfnissen der Naherholung und des
-
-Sommertourismus angepasst wird.
+2\. Das Departement Bau und Umwelt hat die Oberaufsicht über das Wanderwegnetz, bzw. über die Landesfusswege. Es stellt sicher, dass das Wegnetz den Bedürfnissen der Naherholung und des Sommertourismus angepasst wird.
 
 3\. Die Verknüpfung der Fusswege mit dem öffentlichen Verkehr ist zu verbessern.
 
-4\. Die historischen Verkehrswege sind rechtlich den Landesfusswegen gleichgesetzt. Das Departement Bau
-
-und Umwelt stellt deren Erhalt und Pflege sicher.
+4\. Die historischen Verkehrswege sind rechtlich den Landesfusswegen gleichgesetzt. Das Departement Bau und Umwelt stellt deren Erhalt und Pflege sicher.
 
 Abstimmungsanweisung
 
-Die Gemeinden überprüfen die Qualität ihres Fusswegnetzes im Siedlungsraum resp. des Wanderwegnetzes
-
-und ergreifen die notwendigen Massnahmen zur Förderung von Attraktivität und Sicherheit.
+Die Gemeinden überprüfen die Qualität ihres Fusswegnetzes im Siedlungsraum resp. des Wanderwegnetzes und ergreifen die notwendigen Massnahmen zur Förderung von Attraktivität und Sicherheit.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
@@ -3707,70 +1941,29 @@ Departement Bau und Umwelt
 
 V - 21
 
-##  +
+## V3-3 Nahtstellen zwischen den Verkehrsträgern verbessern
 
+## Richtplanaufgabe
 
-03
+Mit der Aufwertung der Umsteigepunkte wird die Effizienz des ganzen Verkehrssystems gesteigert. Die Verbesserung der Umsteigeverhältnisse fördert die Benützung des öffentlichen Verkehrs. Mit relativ bescheidenen Mitteln wird eine grosse Komfortsteigerung erreicht.
 
+## Problemstellung / Ausgangslage
 
+Die Nahtstellen zwischen den Verkehrsträgern sind Umsteigeknoten, Haltestellen von Bus und Bahn, Parkierungsanlagen für Autos, Abstellplätze und Garagen für Velos etc. An den Nahtstellen zwischen den Verkehrsträgern werden fast alle Verkehrsteilnehmer zu Fussgängern. Hier stellen sich auch die grössten Probleme für Invalide und Gebrechliche, für Mütter mit Kleinkindern, etc.
 
-,
+Verbesserung der Nahtstellen bedeutet nicht unbedingt eine Vergrösserung der Verkehrsflächen. Es geht in erster Linie um die Beseitigung von Hindernissen, um Gestaltung, um Beleuchtung.
 
+Ein wichtiger Punkt ist die Anordnung und Lage von Autoabstellplätzen und Parkgaragen. Ein funktionierendes System für Park and Ride erfordert im ländlichen Gebiet zentrale Parkierungsanlagen möglichst in unmittelbarer Bahnhofsnähe. Das Gleiche gilt für Veloabstellplätze. Sie werden nur benützt, wenn ihre Lage zentral und sicher ist.
 
-
-
-
-## 
-
-
-
-Mit der Aufwertung der Umsteigepunkte wird die Effizienz des ganzen Verkehrssystems gesteigert.
-
-Die Verbesserung der Umsteigeverhältnisse fördert die Benützung des öffentlichen Verkehrs. Mit
-
-relativ bescheidenen Mitteln wird eine grosse Komfortsteigerung erreicht.
-
-##  
- !
-
-
-Die Nahtstellen zwischen den Verkehrsträgern sind Umsteigeknoten, Haltestellen von Bus und Bahn,
-
-Parkierungsanlagen für Autos, Abstellplätze und Garagen für Velos etc. An den Nahtstellen zwischen
-
-den Verkehrsträgern werden fast alle Verkehrsteilnehmer zu Fussgängern. Hier stellen sich auch die
-
-grössten Probleme für Invalide und Gebrechliche, für Mütter mit Kleinkindern, etc.
-
-Verbesserung der Nahtstellen bedeutet nicht unbedingt eine Vergrösserung der Verkehrsflächen. Es
-
-geht in erster Linie um die Beseitigung von Hindernissen, um Gestaltung, um Beleuchtung.
-
-Ein wichtiger Punkt ist die Anordnung und Lage von Autoabstellplätzen und Parkgaragen. Ein funktio-
-
-nierendes System für Park and Ride erfordert im ländlichen Gebiet zentrale Parkierungsanlagen mög-
-
-lichst in unmittelbarer Bahnhofsnähe. Das Gleiche gilt für Veloabstellplätze. Sie werden nur benützt,
-
-wenn ihre Lage zentral und sicher ist.
-
-Zur Attraktivitätssteigerung und zur Förderung des öffentlichen Verkehrs ist ein ansprechendes
-
-Dienstleistungsangebot an den Verkehrsknotenpunkten wünschenswert (z.B. Tourismus-Information,
-
-Reisezentrum, Ladengeschäfte, Restaurants).
+Zur Attraktivitätssteigerung und zur Förderung des öffentlichen Verkehrs ist ein ansprechendes Dienstleistungsangebot an den Verkehrsknotenpunkten wünschenswert (z.B. Tourismus-Information, Reisezentrum, Ladengeschäfte, Restaurants).
 
 Richtungsweisende Festlegung
 
-1\. Der Kanton unterstützt die Anstrengungen der Gemeinden zur Verbesserung der Umsteigeverhältnisse an
-
-den Knotenpunkten des öffentlichen Verkehrs.
+1\. Der Kanton unterstützt die Anstrengungen der Gemeinden zur Verbesserung der Umsteigeverhältnisse an den Knotenpunkten des öffentlichen Verkehrs.
 
 Abstimmungsanweisung
 
-Die Gemeinden überprüfen die Qualität der Umsteigeknoten und Haltestellen des öffentlichen Verkehrs. Sie
-
-fördern die Verbesserung der Transportkette.
+Die Gemeinden überprüfen die Qualität der Umsteigeknoten und Haltestellen des öffentlichen Verkehrs. Sie fördern die Verbesserung der Transportkette.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
@@ -3780,40 +1973,19 @@ lichen Vorschriften, Budgetplanung Departement Bau und Umwelt
 
 V - 22
 
-## ' (
- 
+## V4 Organisatorische Massnahmen 
 
+## V4-1 Mobilitätsmarketing
 
+## Richtplanaufgabe
 
-## & '
-,#
+Gezielte Informationen führen zu einer effizienten Nutzung des Verkehrsangebotes. Pilotversuche werden in kurzer Zeit umgesetzt. Ein nachhaltiges Mobilitätsverhalten soll gefördert werden.
 
+## Problemstellung / Ausgangslage
 
-## 
+Ziel ist es, die Bevölkerung für Mobilitätsfragen zu sensibilisieren. Insbesondere soll über neue Angebote im öffentlichen Verkehr, über Optimierungen im Individualverkehr, über Mobility-Angebote etc. aktiv informiert werden. Als Beispiel kann die erfolgreiche Kampagne zur Einführung des „Glarner- Sprinter“ gelten.
 
-
-
-Gezielte Informationen führen zu einer effizienten Nutzung des Verkehrsangebotes. Pilotversuche
-
-werden in kurzer Zeit umgesetzt. Ein nachhaltiges Mobilitätsverhalten soll gefördert werden.
-
-##  
- !
-
-
-Ziel ist es, die Bevölkerung für Mobilitätsfragen zu sensibilisieren. Insbesondere soll über neue Ange-
-
-bote im öffentlichen Verkehr, über Optimierungen im Individualverkehr, über Mobility-Angebote etc.
-
-aktiv informiert werden. Als Beispiel kann die erfolgreiche Kampagne zur Einführung des „Glarner-
-
-Sprinter“ gelten.
-
-Es zeigt sich, dass ein grosser Bedarf an Information zum Verkehrsgeschehen besteht. Neue Angebo-
-
-te müssen, wenn sie Erfolg haben sollen, wirkungsvoll in der Öffentlichkeit bekannt gemacht werden.
-
-Die Information hat kontinuierlich und nachhaltig zu erfolgen.
+Es zeigt sich, dass ein grosser Bedarf an Information zum Verkehrsgeschehen besteht. Neue Angebote müssen, wenn sie Erfolg haben sollen, wirkungsvoll in der Öffentlichkeit bekannt gemacht werden. Die Information hat kontinuierlich und nachhaltig zu erfolgen.
 
 Richtungsweisende Festlegung
 
@@ -3833,41 +2005,19 @@ Gemeinden
 
 V - 23
 
-## & (
-0
- 
- ##
+## V4-2 Anreize und Lenkungsmassnahmen
 
+## Richtplanaufgabe
 
-## 
+Im Sinne einer zukunftsgerichteten Mobilitätspolitik sollen innovative und erfolgversprechende Ideen gefördert werden können. Neben dem Imageeffekt, der sich vor allem aus wirtschaftlicher und touristischer Sicht positiv auswirkt, wird damit ein nachhaltiges Mobilitätsverhalten gefördert.
 
+Ein wesentliches Element für die Attraktivitätssteigerung des öffentlichen Verkehrs ist die Tarifpolitik. Das Tarifsystem soll weiter optimiert werden.
 
+## Problemstellung / Ausgangslage
 
-Im Sinne einer zukunftsgerichteten Mobilitätspolitik sollen innovative und erfolgversprechende Ideen
+Ein Beispiel für Anreize, resp. Förderungsmassnahmen ist die Beschaffung von erdgasbetriebenen Bussen im Mittelland.
 
-gefördert werden können. Neben dem Imageeffekt, der sich vor allem aus wirtschaftlicher und touristi-
-
-scher Sicht positiv auswirkt, wird damit ein nachhaltiges Mobilitätsverhalten gefördert.
-
-Ein wesentliches Element für die Attraktivitätssteigerung des öffentlichen Verkehrs ist die Tarifpolitik.
-
-Das Tarifsystem soll weiter optimiert werden.
-
-##  
- !
-
-
-Ein Beispiel für Anreize, resp. Förderungsmassnahmen ist die Beschaffung von erdgasbetriebenen
-
-Bussen im Mittelland.
-
-Im Sinne von ersten Ideen sind hier einige weitere mögliche Projekte aufgeführt:
-
-- Fiskalische Anreize für emissionsarme Fahrzeuge
-- Vergünstigungen für Park and Ride - Benutzer an den Bahnhöfen
-- Aktionstage für Schüler und Lehrlinge
-- Verbilligung von Mehrfachbilleten
-- Förderung von Biogasantrieben
+Im Sinne von ersten Ideen sind hier einige weitere mögliche Projekte aufgeführt: - Fiskalische Anreize für emissionsarme Fahrzeuge - Vergünstigungen für Park and Ride - Benutzer an den Bahnhöfen - Aktionstage für Schüler und Lehrlinge - Verbilligung von Mehrfachbilleten - Förderung von Biogasantrieben
 
 Richtungsweisende Festlegung
 
@@ -3885,9 +2035,7 @@ Der Kanton schafft die notwendigen Voraussetzungen für die Förderung von innov
 
 Abstimmungsanweisung
 
-Der Kanton schafft die notwendigen Voraussetzungen für die Einführung eines übersichtlichen und kunden-
-
-freundlichen Tarifsystems.
+Der Kanton schafft die notwendigen Voraussetzungen für die Einführung eines übersichtlichen und kundenfreundlichen Tarifsystems.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
@@ -3897,48 +2045,19 @@ freundlichen Tarifsystems.
 
 V - 24
 
-## ) %&
+## V5 Luftverkehr 
 
-## 1 4
- "
-0 .
+## V5-1 Flugplatz und Gebirgslandeplätze
 
+## Richtplanaufgabe
 
-"
-,0
+Der Kanton unterstützt im Rahmen seiner Möglichkeiten einen sicheren und umweltfreundlichen Betrieb der Zivilluftfahrt im Bereich seines Hoheitsgebietes.
 
+## Problemstellung / Ausgangslage
 
-## 
+Der Bund regelt den Bau und den Betrieb von zivilen Luftverkehrsanlagen im Rahmen seines Sachplans Infrastruktur der Luftfahrt (SIL) und mittels Konzessionen und Bewilligungen. Die Kantone wirken bei der Erarbeitung des Sachplans mit. Der Kanton und die Bevölkerung können zu den Konzessionen und Bewilligungen Stellung nehmen. Kantonale Bewilligungen sind hingegen nicht erforderlich.
 
-
-
-Der Kanton unterstützt im Rahmen seiner Möglichkeiten einen sicheren und umweltfreundlichen
-
-Betrieb der Zivilluftfahrt im Bereich seines Hoheitsgebietes.
-
-##  
- !
-
-
-Der Bund regelt den Bau und den Betrieb von zivilen Luftverkehrsanlagen im Rahmen seines Sach-
-
-plans Infrastruktur der Luftfahrt (SIL) und mittels Konzessionen und Bewilligungen. Die Kantone
-
-wirken bei der Erarbeitung des Sachplans mit. Der Kanton und die Bevölkerung können zu den
-
-Konzessionen und Bewilligungen Stellung nehmen. Kantonale Bewilligungen sind hingegen nicht
-
-erforderlich.
-
-Mit Beschluss vom 18. Oktober 2000 hat der Bundesrat den SIL, konzeptionelle Ziele und Vorgaben,
-
-Grundlagen und Teilnetz beschlossen. Die Koordinationsblätter zu den einzelnen Anlagen und die
-
-Gebirgslandeplätze wurden hingegen mit einem generellen Überprüfungsauftrag zurückgestellt. Im
-
-Rahmen einer Arbeitsgruppe des Bundes, der Kantone und der interessierten Organisationen wird der
-
-Bereich Gebirgslandeplätze bereinigt. Im SIL sind folgende Flug- und Gebirgslandeplätze behandelt:
+Mit Beschluss vom 18. Oktober 2000 hat der Bundesrat den SIL, konzeptionelle Ziele und Vorgaben, Grundlagen und Teilnetz beschlossen. Die Koordinationsblätter zu den einzelnen Anlagen und die Gebirgslandeplätze wurden hingegen mit einem generellen Überprüfungsauftrag zurückgestellt. Im Rahmen einer Arbeitsgruppe des Bundes, der Kantone und der interessierten Organisationen wird der Bereich Gebirgslandeplätze bereinigt. Im SIL sind folgende Flug- und Gebirgslandeplätze behandelt:
 
  Flugplatz Mollis als zivil mitbenützter Militärflugplatz
 
@@ -3950,33 +2069,19 @@ Bereich Gebirgslandeplätze bereinigt. Im SIL sind folgende Flug- und Gebirgslan
 
  Gebirgslandeplatz ‚Clariden-Hüfifirn‘
 
-Der Lärmbelastungskataster für den Flugplatz Mollis wurde erstellt. Dieser legt die Lärmbelastung und
+Der Lärmbelastungskataster für den Flugplatz Mollis wurde erstellt. Dieser legt die Lärmbelastung und damit auch den möglichen Betrieb auf dem Flugplatz fest.
 
-damit auch den möglichen Betrieb auf dem Flugplatz fest.
-
-Der Flugverkehr steht teilweise im Widerspruch zu den Bedürfnissen der Siedlungsqualität, des Land-
-
-schaftsschutzes, der Tourismusausschlussgebiete, der Wildschongebiete und verursacht generell
-
-Umweltbelastungen im Bereich Lärm und Luft.
+Der Flugverkehr steht teilweise im Widerspruch zu den Bedürfnissen der Siedlungsqualität, des Landschaftsschutzes, der Tourismusausschlussgebiete, der Wildschongebiete und verursacht generell Umweltbelastungen im Bereich Lärm und Luft.
 
 Richtungsweisende Festlegungen
 
-3\. Der Flugplatz Mollis ist für den Kanton von grosser wirtschaftlicher Bedeutung und stellt einen wichtigen
+3\. Der Flugplatz Mollis ist für den Kanton von grosser wirtschaftlicher Bedeutung und stellt einen wichtigen Standortfaktor dar.
 
-Standortfaktor dar.
-
-4\. Die negativen Auswirkungen der Gebirgslandeplätze sind im Hinblick auf die Interessen des Natur- und
-
-Landschaftsschutzes zu minimieren.
+4\. Die negativen Auswirkungen der Gebirgslandeplätze sind im Hinblick auf die Interessen des Natur- und Landschaftsschutzes zu minimieren.
 
 V - 25 Abstimmungsanweisung Nr. V5-1/1
 
-Die Gemeinde Mollis schafft die planungsrechtlichen Voraussetzungen für die nichtmilitärische Nutzung des
-
-Flugplatzes Mollis, indem der Flugplatz in den Nutzungsplan aufgenommen und als „Flugplatzzone“ deklariert
-
-wird.
+Die Gemeinde Mollis schafft die planungsrechtlichen Voraussetzungen für die nichtmilitärische Nutzung des Flugplatzes Mollis, indem der Flugplatz in den Nutzungsplan aufgenommen und als „Flugplatzzone“ deklariert wird.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
@@ -3995,34 +2100,17 @@ Vom Landrat am 27.04.2005 zur Überarbeitung zurückgewiesen
 
 V - 26
 
-## * #
+## V6 Schifffahrt 
 
-## 5 $ -
+## V6-1 Schifffahrt, Bootsliegeplätze
 
+## Richtplanaufgabe
 
-"
-,0
+Der Kanton koordiniert die Belange Schifffahrt auf dem Walensee in Zusammenarbeit mit den Kantonen Schwyz, Zürich und St. Gallen (Interkantonale Vereinbarung über die Schifffahrt auf dem Zürichsee und dem Walensee, 1979).
 
+## Problemstellung / Ausgangslage
 
-## 
-
-
-
-Der Kanton koordiniert die Belange Schifffahrt auf dem Walensee in Zusammenarbeit mit den Kanto-
-
-nen Schwyz, Zürich und St. Gallen (Interkantonale Vereinbarung über die Schifffahrt auf dem Zürich-
-
-see und dem Walensee, 1979).
-
-##  
- !
-
-
-Die Linienschifffahrt auf dem Walensee, betrieben vom Schiffsbetrieb Walensee AG in Murg SG,
-
-bedient auf Glarner Gebiet nur die Haltestelle Mühlehorn. Im Bereich der Linienschifffahrt besteht kein
-
-Koordinationsbedarf.
+Die Linienschifffahrt auf dem Walensee, betrieben vom Schiffsbetrieb Walensee AG in Murg SG, bedient auf Glarner Gebiet nur die Haltestelle Mühlehorn. Im Bereich der Linienschifffahrt besteht kein Koordinationsbedarf.
 
 Bootshäfen für Segelyachten und Motorboote gibt es am Walensee sowie am Klöntalersee:
 
@@ -4034,25 +2122,17 @@ Bootshäfen für Segelyachten und Motorboote gibt es am Walensee sowie am Klönt
 
  Kanal Vorauen (Glarus): 40 Anlegeplätze
 
-Total sind im Kanton Glarus 585 Schiffe registriert (Klöntaler- und Walensee). Diese verteilen sich auf
-
-Trockenplätze, Liegeplätze, Bojen, Domizilboote.
+Total sind im Kanton Glarus 585 Schiffe registriert (Klöntaler- und Walensee). Diese verteilen sich auf Trockenplätze, Liegeplätze, Bojen, Domizilboote.
 
 Richtungsweisende Festlegungen
 
-1\. Eine Erhöhung der heute bestehenden Bootsliegeplätze ist im Rahmen einer massvollen Erweiterung der
+1\. Eine Erhöhung der heute bestehenden Bootsliegeplätze ist im Rahmen einer massvollen Erweiterung der bestehenden Anlagen möglich.
 
-bestehenden Anlagen möglich.
-
-2\. Wasserplätze für Boote sind möglichst in zentrale Anlagen, welche mit entsprechender Infrastruktur
-
-ausgerüstet sind, zu integrieren.
+2\. Wasserplätze für Boote sind möglichst in zentrale Anlagen, welche mit entsprechender Infrastruktur ausgerüstet sind, zu integrieren.
 
 Abstimmungsanweisung
 
-Allfällige Veränderungen bezüglich Bootsliegeplätze sind mit der Seeuferplanung Walensee des Kantons
-
-St. Gallen abzustimmen.
+Allfällige Veränderungen bezüglich Bootsliegeplätze sind mit der Seeuferplanung Walensee des Kantons St. Gallen abzustimmen.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
@@ -4062,14 +2142,13 @@ Raumentwicklung Baubewilligungsverfahren
 
 Verweis auf massgebliche Grundlagen
 
-Gesetz über die öffentlich-rechtlichen Verhältnisse am Walensee (Stand vom 5. Mai 1985) (Walenseegesetz)
-
-Abstimmung mit Seeuferplanung Walensee (1999) des Kt. St.Gallen
+Gesetz über die öffentlich-rechtlichen Verhältnisse am Walensee (Stand vom 5. Mai 1985) (Walenseegesetz) Abstimmung mit Seeuferplanung Walensee (1999) des Kt. St.Gallen
 
 V - 27
 
-##        
+## L) Natur und Landschaft
 
+## L1 Landwirtschaftsgebiet 
 
 Im ersten Kapitel des Landwirtschaftsteils werden die übergeordneten Ziele der Glarner Landwirt-
 
@@ -4077,11 +2156,9 @@ schaftspolitik formuliert. Das zweite bis vierte Kapitel behandeln die für die 
 
 Flächen.
 
-##   
+## L1-1 Landwirtschaft
 
-
-## 
- 
+## Richtplanaufgabe
 
 Der Land- und Alpwirtschaft sollen genügend Flächen an geeignetem Kulturland erhalten bleiben. Die
 
@@ -4093,7 +2170,7 @@ tion hat somit nach wie vor eine hohe Bedeutung. Für eine nachhaltige Entwicklu
 
 ven Bodenschutz genügend Beachtung zu schenken.
 
-##   
+## Problemstellung / Ausgangslage
 
 Die Bedeutung der Landwirtschaft hat sich seit dem letzten kantonalen Richtplan für den Kanton Gla-
 
@@ -4198,33 +2275,27 @@ Bestimmungen und Möglichkeiten durch finanzielle Beiträge.
 | Zwischenergebnis | Departement Volkswirtschaft und Inneres, | Im Rahmen der nächsten |
 | Abteilung Landwirtschaft | Nutzungsplanrevision |
 
-Departement Bau und Umwelt,
-
-Abteilung Umweltschutz und Energie
+Departement Bau und Umwelt, Abteilung Umweltschutz und Energie
 
 Alle Gemeinden
 
 Verweis auf massgebliche Grundlagen
 
-Verordnung vom 7. Dezember 1998 über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung,
+- Verordnung vom 7. Dezember 1998 über die Direktzahlungen an die Landwirtschaft
 
-DZV)
+(Direktzahlungsverordnung, DZV)
 
-Verordnung vom 4. April 2001 über die regionale Förderung der Qualität und der Vernetzung von ökologischen
+- Verordnung vom 4. April 2001 über die regionale Förderung der Qualität und der Vernetzung von
 
-Ausgleichsflächen in der Landwirtschaft (Öko-Qualitätsverordnung, ÖQV)
+ökologischen Ausgleichsflächen in der Landwirtschaft (Öko-Qualitätsverordnung, ÖQV)
 
-Einführungsgesetz zum Umweltschutzgesetz, Art. 25
+- Einführungsgesetz zum Umweltschutzgesetz, Art. 25
 
 L - 2
 
-##   
+## L1-2 Landwirtschaftliche Vorranggebiete
 
- 
-
-
-## 
- 
+## Richtplanaufgabe
 
 Die Bezeichnung von vorrangigen Landwirtschaftsflächen ist nicht nur für die Existenzsicherung der
 
@@ -4236,7 +2307,7 @@ Bedeutung. Trotz den Strukturanpassungen in der Landwirtschaft sind die Grenzert
 
 weit wie möglich zu erhalten.
 
-##   
+## Problemstellung / Ausgangslage
 
 Lediglich mit einem grossen Anteil rationell bewirtschaftbarer Nutzflächen wird es der Glarner Land-
 
@@ -4284,9 +2355,9 @@ L - 3 Abstimmungsanweisung Nr. L1-2/1
 
 Die Landwirtschaftlichen Vorranggebiete sind langfristig zu erhalten. Im Falle von Baugebietserweiterungen,
 
-Strassenprojekten und Einzonungen und Umzonungen von "Zonen mit noch nicht bestimmter Nutzung" haben
+Strassenprojekten und Einzonungen und Umzonungen von "Zonen mit noch nicht bestimmter Nutzung"
 
-der Kanton und die Gemeinden die durch die Direktion für Landwirtschaft, Wald und Umwelt, Amt für
+haben der Kanton und die Gemeinden die durch die Direktion für Landwirtschaft, Wald und Umwelt, Amt für
 
 Landwirtschaft kartierten Vorranggebiete in die Interessenabwägung einzubeziehen.
 
@@ -4303,101 +2374,202 @@ Fachstelle Raumentwicklung
 
 Verweis auf massgebliche Grundlagen
 
-Arbeitsgemeinschaft Beratender Agronomen AGBA AG (1998): Überprüfung der Landwirtschaftlichen
+- Arbeitsgemeinschaft Beratender Agronomen AGBA AG (1998): Überprüfung der Landwirtschaftlichen
 
 Prioritätsgebiete im Kanton Glarus
 
-## 
-
 L - 4
 
-##   
+## L1-3 Fruchtfolgeflächen
 
+## Richtplanaufgabe
 
+Der Kanton sichert den Mindestumfang an bestgeeignetem ackerfähigem Kulturland als Fruchtfolge-
 
-## 
- 
+flächen (FFF) gemäss den verbindlichen Vorgaben des Sachplans Fruchtfolgeflächen des Bundes.
 
-Der Kanton sichert einen Mindestumfang an bestgeeignetem, ackerfähigem Kulturland als Frucht-
+## Ausgangslage
 
-folgeflächen (FFF).
+Fruchtfolgeflächen (FFF) umfassen das qualitativ bestgeeignete ackerfähige Kulturland. Ein Mindest-
 
-##   
+umfang an FFF wird benötigt, damit einerseits in Zeiten gestörter Zufuhr die ausreichende Versor-
 
-Fruchtfolgeflächen umfassen das qualitativ bestgeeignete, ackerfähige Kulturland. Ein Mindestumfang
+gungsbasis des Landes gewährleistet werden kann und andererseits indirekt weitere Ziele wie z.B. die
 
-an Fruchtfolgeflächen wird benötigt, damit in Zeiten gestörter Zufuhr die ausreichende Versorgungs-
+Erhaltung von ertragsreichen Futterbauflächen oder von Grün- und Erholungsflächen erreicht werden.
 
-basis des Landes gewährleistet werden kann. Gemäss dem Sachplan Fruchtfolgeflächen des Bundes
+Gemäss dem Sachplan Fruchtfolgeflächen des Bundes beträgt der Mindestumfang an FFF für den
 
-beträgt der Mindestumfang an FFF für den Kanton Glarus 200 ha.
+Kanton Glarus 200 ha.
 
-In die FFF-Erhebung 1988 wurden zwei Gebiete einbezogen: das Gebiet Bilten und das Gebiet Riet.
+Im Rahmen der im Jahr 2010 abgeschlossenen Bodenkartierung wurden insgesamt 308 Hektaren
 
-Es wurden sämtliche unüberbauten Flächen, welche bei einer Grobbeurteilung als ackerfähig oder
+fruchtfolgeflächenfähige Böden evaluiert, die den Bundeskriterien für Fruchtfolgeflächen entsprechen.
 
-bedingt ackerfähig bezeichnet werden konnten, ausgeschieden und planimetriert. Aufgrund der räum-
+Ein Blick auf die kartierten Böden zeigt, dass sich die geeigneten Gebiete an keine äusseren Struktu-
 
-lich stark unterschiedlichen Bodenverhältnisse hätte eine detaillierte Kartierung zu einem unangemes-
+ren halten, sondern irgendwelche Formen der Natur respektive alte Linthläufe abbilden. Für eine sinn-
 
-senen Aufwand und einer mosaikartigen Gebietsausscheidung mit bescheidenem praktischen Nutzen
+volle Zuteilung von Böden in FFF ist aber auch die Parzellenstruktur und -form zu berücksichtigen, da
 
-geführt. Deshalb wurden die Gebiete bezeichnet, in denen die FFF ausgeschieden werden könnten
+sich eine mögliche ackerbauliche Nutzung ebenfalls daran orientieren wird. Aus agronomischen und
 
-(rund 700 ha).  Die Abstimmungsanweisung im Richtplan basiert auf Grundlage dieser Erhebung und
+strukturellen Gründen wurden deshalb Flächen zu sogenannten FFF-Clustern zusammengefasst.
 
-Erkenntnis.
+Jedes dieser Cluster besteht aus Flächen, welche die FFF-Kriterien erfüllen, mit Rekultivierungsauf-
 
-Abstimmungsanweisung  (vom Bundesrat am 16.4.2008 mit Vorbehalt genehmigt)
+wand zu FFF gemacht werden können, nicht ackerfähig oder unproduktiv (Verkehrs-, Wasserflächen,
 
-In den Gebieten, in denen Fruchtfolgeflächen ausgeschieden werden können, können andere Nutzungen nur
+Hofumschwung) sind.
 
-bei Vorliegen eines übergeordneten Interessens und wenn keine anderen geeigneten Flächen zur Verfügung
+Im Verlauf der Kartierungsarbeiten wurde festgestellt, dass im Kanton Glarus neben den bodenkundli-
 
-stehen, zugeordnet werden. Der Mindestumfang der Fruchtfolgeflächen von 200 ha gemäss Sachplan
+chen Kriterien die besonderen lokalklimatischen Verhältnisse für die Bodeneignung von Bedeutung
 
-Fruchtfolgeflächen muss gewährleistet bleiben.
+sind. Agronomisch betrachtet ist der Abendschatten für die Ausreifung der Ackerfrucht von Wichtig-
 
-Vorbehalt des Bundesrates vom 16.4.2008: Der Kanton Glarus bezeichnet innert einer Frist von zwei Jahren die
+keit.  Diejenigen Flächen, die Mitte September nach 16.30 Uhr nicht mehr besonnt werden als „FFF
 
-Fruchtfolgeflächen für jede Gemeinde kartografisch und in Zahlen, Lage, Umfang und Qualität im kantonalen
+mit Einschränkung Schattenwurf“ dargestellt.
 
-Richtplan. Dabei hat er aufzuzeigen, welche Fruchtfolgeflächen in unerschlossenen Bauzonen oder in anderen
+Der Kanton Glarus verfügt über ein Verwertungskonzept, welches zur Bereitstellung von weiteren
 
-nicht für die landwirtschaftliche Nutzung bestimmten Zonen liegen.
+Fruchtfolgeflächen beitragen kann. Wo möglich, prüft der Kanton die Aufwertung der Böden zu
 
-| Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
-|---|---|---|
-| Festsetzung | Departement Volkswirtschaft und Inneres, | Bei Nutzungsplanänderungen im |
-| Abteilung Landwirtschaft | bezeichneten Perimeter |
-
-Departement Bau und Umwelt, Fachstelle
-
-Raumentwicklung
-
-Die Gemeinden Bilten, Niederurnen,
-
-Oberurnen, Näfels und Mollis
-
-Verweis auf massgebliche Grundlagen
-
-Sachplan Fruchtfolgeflächen (FFF) – Festsetzung des Mindestumfanges der FFF und deren Aufteilung auf die
-
-Kantone; EJPD (BRP), EVD (BLW), Februar 1992
-
-Merkblatt zum Vollzug des Sachplanes Fruchtfolgeflächen (Ausgabe 1995)
+zusätzlichen Fruchtfolgeflächen (Verlagerung von Oberböden).
 
 L - 5
 
-##  
- 
-   
-! 
-"#$% 
-%&
+## Richtplananweisung
 
-## 
- 
+Richtungsweisende Festlegung
+
+Der Richtplan bezeichnet zu erhaltende Fruchtfolgeflächen und legt diese räumlich in der Richtplankarte und
+
+quantitativ fest:
+
+## Fruchtfolgeflächen ohne Schattenwurf
+
+FFF-fähig (ohne Total Fläche FFF-
+
+| Paket Nr. | Flurname | Aufwertung, ha) | Cluster (ha) |
+|---|---|---|---|
+
+Glarus Nord
+
+| 1 | Hänggelgiessen | 19.3 |
+|---|---|---|
+| 2 | Tschachen | 8.3 |
+| 3 | Blumengut | 2.1 |
+| 4 | Anstaltwies | 8.5 |
+| 5 | Au (Südwest) | 4.7 |
+| 7 | Wisenstrasse | 39.5 |
+| 8 | Langwies | 2.5 |
+| 9 | Linthkolonie | 2.7 |
+| 14 | Bluemenriet | 4.7 |
+| 15 | Innerflechsen | 4.2 |
+| 16 | Schwerzriet | 6.5 |
+| 17 | Grossguet | 3.9 |
+| 18 | Rietbuckwies | 6.8 |
+| 19 | Schärhufen | 29.0 |
+| 20 | Oberer Tschachen | 5.0 |
+| 21 | Im Sand | 2.6 |
+| 22 | Riet / Tankgraben | 0.6 |
+| 23 | Büelen | 2.2 |
+| 24 | Tschachenstrasse | 1.7 |
+| 25 | Erlen | 1.0 |
+| 27 | Allmeind Inseli | 11.8 |
+| 32 | Mullerholz | 3.5 |
+| Total Glarus Nord | 171.0 |
+
+Glarus Süd
+
+| 33 | Hof | 3.7 |
+|---|---|---|
+| 34 | Matt | 8.1 |
+| Total Glarus Süd | 11.9 |
+
+## Total Fruchtfolgeflächen ohne Einschränkungen 182.8 272.2
+
+## Fruchtfolgeflächen mit Schattenwurf
+
+FFF-fähig (ohne Total Fläche FFF-
+
+| Paket Nr. | Flurname | Aufwertung, ha) | Cluster (ha) |
+|---|---|---|---|
+
+Glarus Nord
+
+| 10 | Unter Fennen | 2.2 |
+|---|---|---|
+| 11 | Ober Fennen | 3.4 |
+| 26 | Grüt / Kleiner Tschachen | 24.5 |
+| 29 | Allmeind Erlen | 8.8 |
+| Total Glarus Nord | 38.9 |
+
+Glarus
+
+| 26 | Grüt / Kleiner Tschachen | 5.1 |
+|---|---|---|
+| Total Glarus | 5.1 |
+
+## Total Fruchtfolgeflächen mit Einschränkungen 44.0 74.6
+
+## Fruchtfolgeflächen total
+
+FFF-fähig (ohne Total Fläche FFF- Aufwertung, ha) Cluster (ha) FFF ohne Einschränkung durch Schattenwurf 182.8 FFF mit Einschränkung durch Schattenwurf 44.0
+
+## Total Kanton Glarus 226.8 346.8
+
+L - 6 Abstimmungsanweisung Nr. L1-3
+
+a) Die im Richtplan bezeichneten Fruchtfolgeflächen sind in ihrer quantitativen und qualitativen Dimension zu
+
+erhalten.
+
+b) Die Gemeinden weisen die im Richtplan ausgeschiedenen Fruchtfolgeflächencluster im Rahmen der
+
+Nutzungsplanung der Landwirtschaftszone zu. Die Abgrenzung zum Siedlungsgebiet ist langfristig zu
+
+gewährleisten (z.B. durch die Festsetzung von Siedlungsgrenzen).
+
+c) Bei Änderungen der Bauzonenabgrenzung sind die Fruchtfolgeflächen zwingend an anderer Stelle zu
+
+kompensieren. Die Kompensation kann durch Bodenaufwertungen an anderer Stelle oder Auszonung von
+
+Bauzonen an fruchtfolgeflächenfähigen Standorten erfolgen.
+
+d) Bei einer Beanspruchung von FFF muss eine nachvollziehbare Interessenabwägung vorgenommen
+
+werden. Dabei sind folgende Kriterien anzuwenden:
+
+- Nutzungseignungsklasse und Lage der betroffenen Böden
+- Arrondierung und Zusammenhänge der landwirtschaftlichen Bewirtschaftung
+- Grösse und Qualität von Ersatzflächen und Aufwertungsmassnahmen
+
+| Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
+|---|---|---|
+| Festsetzung | Departement Bau und Umwelt, | 2015 |
+
+Fachstelle Raumentwicklung
+
+Gemeinden 2016 / Ortsplanungen
+
+Verweis auf massgebliche Grundlagen
+
+- Sachplan Fruchtfolgeflächen - Festsetzung des Mindestumfangs der FFF und deren Aufteilung auf die
+
+Kantone, EJBD (BRP), EVD (BLW), Februar 1992
+
+- Sachplan Fruchtfolgeflächen FFF, Vollzugshilfe (Ausgabe 2006)
+- Bodenkartierung Kanton Glarus 2006-2010, Schlussbericht ARCOPLAN Dezember 2010
+- Konzept zur Verwertung von Bodenaushub, Kanton Glarus, creato April 2011
+
+L - 7
+
+## L1-4 Gebiete für Bauten und Anlagen, die über eine innere Aufstockung hinausgehen (Speziallandwirtschaftszonen) 
+
+## Richtplanaufgabe
 
 Das revidierte Raumplanungsgesetz des Bundes erlaubt in bestimmten Gebieten der Landwirtschafts-
 
@@ -4411,7 +2583,7 @@ Anforderungen betreffend Schutz von Siedlungsgebiet und Landschaft, Erschliessun
 
 ung der Umweltauswirkungen.
 
-##   
+## Problemstellung / Ausgangslage
 
 Aufgrund der neuen gesetzlichen Ausgangslage stellen sich zwei Aufgaben: Seitens Kanton gilt es die
 
@@ -4443,7 +2615,7 @@ regionaler Bedeutung, See- und Flussuferbereiche, Waldrandlagen)
 
 - Schutz von Kulturgütern und Denkmälern
 
-L - 6 Abstimmungsanweisung Nr. L1-4/1
+L - 8 Abstimmungsanweisung Nr. L1-4/1
 
 Für Bauten, die über eine innere Aufstockung hinausgehen, können die Gemeinden Spezialzonen
 
@@ -4482,9 +2654,7 @@ geeigneten Flächen zur Verfügung stehen
 |---|---|---|
 | Festsetzung | Alle Gemeinden | Nutzungsplanverfahren |
 
-Departement Bau und Umwelt, Fachstelle
-
-Raumentwicklung
+Departement Bau und Umwelt, Fachstelle Raumentwicklung
 
 Departement Volkswirtschaft und Inneres,
 
@@ -4492,25 +2662,20 @@ Abteilung Landwirtschaft
 
 Verweis auf massgebliche Grundlagen
 
-RPG Art. 1 und 3; 16a Abs. 3; RPV Art. 38
+- RPG Art. 1 und 3; 16a Abs. 3; RPV Art. 38
+- Neues Raumplanungsrecht, Erläuterungen zur Raumplanungsverordnung und Empfehlung für den Vollzug, Bundesamt für Raumentwicklung (ARE), September 2000
 
-Neues Raumplanungsrecht, Erläuterungen zur Raumplanungsverordnung und Empfehlung für den Vollzug,
+L - 9
 
-Bundesamt für Raumentwicklung (ARE), September 2000
+## L2 Tourismus und Erholung 
 
-L - 7
-
-##   
- 
-
-## 
- 
+## Richtplanaufgabe
 
 Im Richtplan werden die raumwirksamen Aspekte des Tourismus auf die übrigen Interessen abge-
 
 stimmt.
 
-##   
+## Problemstellung / Ausgangslage
 
 1992 verabschiedete der Landrat das Tourismuskonzept für den Kanton Glarus. Damit sollten gross-
 
@@ -4550,18 +2715,11 @@ levanten Aspekte des Tourismus werden im Richtplan auf die übrigen Interessen a
 
 3\. Wichtige Tourismus- und Erholungsgebiete sind an den öffentlichen Verkehr anzubinden.
 
-L - 8
+L - 10
 
-##  ' 
+## L2-1 Touristische Intensiv-, Extensiv- und Ausschlussgebiete
 
-(
-) *+
-)
-
-
-
-## 
- 
+## Richtplanaufgabe
 
 Der Richtplan bezeichnet die für den intensiven und extensiven Tourismus vorgesehenen Land-
 
@@ -4569,7 +2727,7 @@ schaftsräume sowie die touristischen Ausschlussgebiete, welche aus Gründen des
 
 Naturschutzes für den Tourismus nur beschränkt zur Verfügung stehen.
 
-##   
+## Problemstellung / Ausgangslage
 
 Die Gliederung der Tourismusgebiete basiert grundsätzlich auf dem Kantonalen Richtplan 1988. Als
 
@@ -4629,7 +2787,7 @@ naler und nationaler Bedeutung die folgenden wertvollen Landschaften inventarisi
 - Schon- und Ruhegebiete gemäss Richtplan von 1988 mit überarbeiteten Perimetern
 - Moorlandschaften und BLN-Gebiete von nationaler Bedeutung.
 
-L - 9 Abstimmungsanweisung L2-1/1
+L - 11 Abstimmungsanweisung L2-1/1
 
 Der Richtplan bezeichnet die touristischen Intensiv-, Extensiv- und Ausschlussgebiete. Die entsprechenden
 
@@ -4697,7 +2855,7 @@ Zusätzlich für Wintertourismus
 
 Betriebsgebäude
 
-L - 10
+L - 12
 
 | Schneeschuhtouren auf bezeichneten | Erwünscht | Erwünscht | Unerwünscht |
 |---|---|---|---|
@@ -4729,11 +2887,10 @@ Raumentwicklung
 
 Verweis auf massgebliche Grundlagen
 
-Kantonale Natur- und Heimatschutzverordnung (2.Okt. 1991)
+- Kantonale Natur- und Heimatschutzverordnung (2.Okt. 1991)
+- Kantonales Verzeichnis der Landschaften von regionaler und nationaler Bedeutung (1996).
 
-Kantonales Verzeichnis der Landschaften von regionaler und nationaler Bedeutung (1996).
-
-L - 11 Abstimmungsanweisung L2-1/2
+L - 13 Abstimmungsanweisung L2-1/2
 
 Der Richtplan bezeichnet touristische Intensiv- und Extensivgebiete auf der Stufe Vororientierung und
 
@@ -4765,9 +2922,9 @@ Intensivgebiete folgender Gemeinden:
 
 • Braunwald (Chnügrat/ Oreplatte)
 
-Bei Änderung des Abstimmungsstandes und /oder Anpassung der Tourismusperimeter ist eine
+Bei Änderung des Abstimmungsstandes und /oder Anpassung der Tourismusperimeter ist eine Richtplan-
 
-Richtplananpassung erforderlich.
+anpassung erforderlich.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
@@ -4775,15 +2932,9 @@ Richtplananpassung erforderlich.
 
 Abteilung Landwirtschaft Baubewilligungsverfahren
 
-Departement Bau und Umwelt, Fachstelle
+Departement Bau und Umwelt, Fachstelle Raumentwicklung
 
-Raumentwicklung
-
-Die Gemeinden Oberurnen, Näfels, Mollis,
-
-Filzbach, Netstal, Glarus, Mitlödi, Schwanden -
-
-Linthal (linke Talseite), Braunwald, Matt, Elm
+Die Gemeinden Oberurnen, Näfels, Mollis, Filzbach, Netstal, Glarus, Mitlödi, Schwanden - Linthal (linke Talseite), Braunwald, Matt, Elm
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
@@ -4791,30 +2942,23 @@ Linthal (linke Talseite), Braunwald, Matt, Elm
 
 Voraussetzung für Bau- und Departement Bau und Umwelt, Fachstelle Nutzungsbewilligungen Raumentwicklung
 
-Departement Volkswirtschaft und Inneres,
+Departement Volkswirtschaft und Inneres, Abteilung Landwirtschaft
 
-Abteilung Landwirtschaft
+Die Gemeinden Schwanden, Elm und Braunwald
 
-Die Gemeinden Schwanden, Elm und
+L - 14
 
-Braunwald
+## L3 Sport
 
-L - 12
+## L3-1 Sportanlagen von regionaler und nationaler Bedeutung
 
-##   !
-
-##  #$ )  
- 
-
-
-## 
- 
+## Richtplanaufgabe
 
 Der Kanton unterstützt in Zusammenarbeit mit dem Bund die Sportanlagen von regionaler und
 
 nationaler Bedeutung.
 
-##   
+## Problemstellung / Ausgangslage
 
 Als Sportanlagen von nationaler Bedeutung gelten (gemäss Nationalem Sportanlagenkonzept
 
@@ -4834,13 +2978,11 @@ dem Schulareal, Schwimmbad
 
 Zurzeit sind keine Anlagen von nationaler und regionaler Bedeutung geplant.
 
-L - 13
+L - 15
 
-##    %
+## L3-2 Besondere Freizeitanlagen
 
-
-## 
- 
+## Richtplanaufgabe
 
 Grosse Anlagen für Erholung, Freizeit, Sport und Tourismus mit intensivem Publikumsverkehr oder
 
@@ -4848,7 +2990,7 @@ grossen Flächenansprüchen wie z.B. Golfplätze bedürfen einer räumlichen Abs
 
 daher im Richtplan einzutragen.
 
-##   
+## Problemstellung / Ausgangslage
 
 Freizeitanlagen und künstliche Themenparks erfreuen sich allgemein immer grösser Beliebtheit.
 
@@ -4868,11 +3010,7 @@ Davon betroffen sind die Ortschaften Nidfurn, Haslen, Leuggelbach, Schwanden und
 
 Abstimmungsanweisung
 
-Grosse Anlagen für Erholung, Freizeit, Sport und Tourismus mit intensivem Publikumsverkehr oder grossen
-
-Flächenansprüchen wie z.B. Golfplätze bedürfen einer räumlichen Abstimmung und sind daher vor dem
-
-Nutzungsplanverfahren im Richtplan einzutragen.
+Grosse Anlagen für Erholung, Freizeit, Sport und Tourismus mit intensivem Publikumsverkehr oder grossen Flächenansprüchen wie z.B. Golfplätze bedürfen einer räumlichen Abstimmung und sind daher vor dem Nutzungsplanverfahren im Richtplan einzutragen.
 
 Geeignet sind Standorte für solche Anlagen, wenn sie folgende Anforderungen erfüllen:
 
@@ -4897,7 +3035,7 @@ Raumentwicklung
 
 Die betroffenen Gemeinden
 
-L - 14 Abstimmungsanweisung Nr. L3-2/2
+L - 16 Abstimmungsanweisung Nr. L3-2/2
 
 Die betroffenen Gemeinden haben besondere Freizeitanlagen mit der entsprechenden Zone in den
 
@@ -4910,18 +3048,13 @@ Nutzungsplänen resp. Kulturlandplänen auszuweisen.
 
 Betroffene Gemeinden
 
-L - 15
+L - 17
 
-## " #  
-$
+## L4 Natur- und Landschaftsschutz
 
-##  ,
- 
-%
+## L4-1 Naturschutzgebiete
 
-
-## 
- 
+## Richtplanaufgabe
 
 Die Lebensräume der einheimischen Tiere und Pflanzen sind langfristig zu sichern. Um dies zu errei-
 
@@ -4933,7 +3066,7 @@ Speziellen Schutz verdienen seltene und bedrohte Arten und Lebensgemeinschaften 
 
 Lebensräume.
 
-##   
+## Problemstellung / Ausgangslage
 
 Gemäss Art. 11 der kantonalen Natur- und Heimatschutzverordnung erarbeiten die zuständigen Direk-
 
@@ -4979,7 +3112,7 @@ bekannten kantonalen Biotope zum grössten Teil in ihre Zonenpläne aufgenommen.
 
 Nutzungsplanrevision sind noch die Biotope und Geotope von kommunaler Bedeutung zu ergänzen.
 
-L - 16 Naturschutzgebiete von nationaler Bedeutung sind:
+L - 18 Naturschutzgebiete von nationaler Bedeutung sind:
 
 ## Auengebiete von nationaler Bedeutung:
 
@@ -5019,7 +3152,7 @@ L - 16 Naturschutzgebiete von nationaler Bedeutung sind:
 - Klöntalersee Nordostufer, Klöntalersee Vorauen (Glarus)
 - Oberblegisee (Luchsingen)
 
-L - 17 Richtungsweisende Festlegungen
+L - 19 Richtungsweisende Festlegungen
 
 1\. Zusammenhängende, naturnahe Räume sind zu schonen und zu erhalten. Wo möglich, sind naturnahe
 
@@ -5072,16 +3205,11 @@ spätestens im Rahmen der
 
 nächsten Nutzungsplanrevision
 
-L - 18
+L - 20
 
-##  
+## L4-2 Landschaften von regionaler und nationaler Bedeutung
 
-)  
- 
-
-
-## 
- 
+## Richtplanaufgabe
 
 Intakte und abwechslungsreiche Landschaften sowie der Charakter der verschiedenen Landschafts-
 
@@ -5089,7 +3217,7 @@ räume sollen erhalten bleiben. Bauten und Anlagen haben sich in die landschaftl
 
 zugliedern.
 
-##   
+## Problemstellung / Ausgangslage
 
 Der Nutzungsdruck auf die Landschaft hat zu einer Veränderung des Landschaftsbildes geführt, dies
 
@@ -5142,17 +3270,11 @@ Kanton und Gemeinden berücksichtigen die im kantonalen Landschaftsverzeichnis f
 
 ihrer raumwirksamen Tätigkeiten und Beurteilung von Nutzungs- und Bauvorhaben.
 
-L - 19
+L - 21
 
-##  ,
- 
+## L4-3 Natur- und Landschaftsschutz
 
-
-
-%
-
-## 
- 
+## Richtplanaufgabe
 
 Der Kanton ist dafür besorgt, dass erhaltenswerte Landschaften, Naturdenkmäler, naturnahe Lebens-
 
@@ -5160,7 +3282,7 @@ räume und Erholungsgebiete gesichert und erhalten bleiben. Er ergreift dazu die
 
 planerischen Massnahmen und stellt die Gebiete in Inventaren fest.
 
-##   
+## Problemstellung / Ausgangslage
 
 Der Kanton Glarus besitzt eine Vielzahl von erhaltenswerten Natur- und Landschaftsräumen. Zur
 
@@ -5176,13 +3298,10 @@ Abstimmungsanweisung
 
 Der Kanton erstellt gemäss Gesetz über den Natur- und Heimatschutz Inventare zu:
 
- Erhaltenswerten Landschaften
-
- Naturdenkmälern
-
- Naturnahen Lebensräumen
-
- Erholungsgebieten.
+- Erhaltenswerten Landschaften
+- Naturdenkmälern
+- Naturnahen Lebensräumen
+- Erholungsgebieten.
 
 Bei Vorliegen der vollständigen Inventare beschliesst der Regierungsrat, ob eine Richtplan-Fortschreibung oder
 
@@ -5198,27 +3317,21 @@ kantonalen Richtplans vorliegen.
 
 Verweis auf massgebliche Grundlagen
 
-Regierungsrat des Kantons Glarus (1999): Entwicklungspolitisches Leitbild (Massnahme 6.4.4.5)
+- Regierungsrat des Kantons Glarus (1999): Entwicklungspolitisches Leitbild (Massnahme 6.4.4.5)
+- Gesetz über den Natur- und Heimatschutz, 2. Mai 1971 (IV G/1)
+- Natur- und Heimatschutzverordnung, 2. Oktober 1991 (IV G/2)
 
-Gesetz über den Natur- und Heimatschutz, 2. Mai 1971 (IV G/1)
+L - 22
 
-Natur- und Heimatschutzverordnung, 2. Oktober 1991 (IV G/2)
+## L4-4 Ruhegebiete für Wildtiere
 
-L - 20
-
-##  -
-
- .
- 
-
-## 
- 
+## Richtplanaufgabe
 
 Der Kanton scheidet im Zusammenhang mit der Wildschadenverhütung Schutzgebiete aus, in denen
 
 wildlebende Tierarten vor menschlichen Störungen weitgehend geschützt werden sollen.
 
-##   
+## Problemstellung / Ausgangslage
 
 Die Arbeitsgruppe Wildschadenverhütungskonzept hat auf der Basis einer 1997 kantonal durchge-
 
@@ -5280,7 +3393,7 @@ Kleinvieh)
 
 genannten Nutzungen speziell eingeschränkt werden
 
-L - 21 Nicht erwünschte Nutzungen: – Grundsätzlich alle übrigen Nutzungen, insbesondere:
+L - 23 Nicht erwünschte Nutzungen: – Grundsätzlich alle übrigen Nutzungen, insbesondere:
 
 - Nicht ständig behirtete Kleinviehbeweidung
 - Sportanlässe
@@ -5295,19 +3408,15 @@ einen Standort in diesem Gebiet angewiesen sind
 |---|---|---|
 | Festsetzung | Departement Bau und Umwelt, Jagdverwaltung | Nutzungsplanverfahren |
 
-Baubewilligungsverfahren Departement Bau und Umwelt, Fachstelle
+Baubewilligungsverfahren Departement Bau und Umwelt, Fachstelle Raumentwicklung
 
-Raumentwicklung
-
-Gemeinden Bilten, Diesbach<sup>∗</sup>, Ennenda, Filzbach, Hätzingen<sup>∗</sup>, Haslen, Mitlödi, Mollis,
-
-Mühlehorn, Näfels, Niederurnen, Oberurnen,
-
-Obstalden, Schwanden, Sool
+Gemeinden Bilten, Diesbach<sup>∗</sup>, Ennenda, Filzbach, Hätzingen<sup>∗</sup>, Haslen, Mitlödi, Mollis, Mühlehorn, Näfels, Niederurnen, Oberurnen, Obstalden, Schwanden, Sool
 
 Verweis auf massgebliche Grundlagen
 
-Arbeitsgruppe Wildschadenverhütungskonzept: Antrag Ruhegebiete für die Richtplanrevision vom 7. April 1999
+- Arbeitsgruppe Wildschadenverhütungskonzept: Antrag Ruhegebiete für die Richtplanrevision vom 7.
+
+April 1999
 
 Abstimmungsanweisung Nr. L4-4/2
 
@@ -5330,29 +3439,23 @@ Gemeinden Engi, Schwanden, Matt und Elm
 
 Verweis auf massgebliche Grundlagen
 
-Arbeitsgruppe Wildschadenverhütungskonzept: Antrag Ruhegebiete für die Richtplanrevision vom 7. April 1999
-
-## 
+- Arbeitsgruppe Wildschadenverhütungskonzept: Antrag Ruhegebiete für die Richtplanrevision vom 7. April 1999
 
 ∗<sup>Mit der Gemeindefusion von Hätzingen, Diesbach und Luchsingen zur Gemeinde Luchsingen gilt bei deren Aufzählungen die</sup>
 
 Abstimmungsanweisung immer für die politische Gemeinde Luchsingen.
 
-L - 22
+L - 24
 
-## / .
- !  .
- 
+## L4-5 Wildtierkorridore und Wildwechselbereiche
 
-
-## 
- 
+## Richtplanaufgabe
 
 Die bedeutendsten Verbindungen zwischen Populationsräumen von wildlebenden Tieren sowie die
 
 hochwertigen Wildeinstandsgebiete sind zweckmässig zu erhalten oder wiederherzustellen.
 
-##   
+## Problemstellung / Ausgangslage
 
 In einem Projekt des Bundesamtes für Umwelt, Wald und Landschaft erarbeitete die Schweizerische
 
@@ -5394,7 +3497,7 @@ Hecken und Feldgehölze zu schaffen.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
-| Zwischenergebnis | Departement Bau und Umwelt, Jagdverwaltung 2 Jahre nach Inkrafttreten des |
+| Zwischenergebnis | Departement Bau und Umwelt, Jagdverwaltung | 2 Jahre nach Inkrafttreten des |
 
 kantonalen Richtplans
 
@@ -5412,7 +3515,7 @@ tionsbedarf in Bezug auf Lage und Bedeutung des Korridors.
 
 kantonalen Richtplans Gemeinde Schänis, Kanton St. Gallen
 
-L - 23 Abstimmungsanweisung Nr. L4-5/3
+L - 25 Abstimmungsanweisung Nr. L4-5/3
 
 Der Kanton prüft gemäss dem Bericht der Schweizerischen Vogelwarte Sempach die Massnahmen zur Aufwer-
 
@@ -5422,25 +3525,20 @@ und Bahnlinie betroffen sind.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
-| Zwischenergebnis | Departement Bau und Umwelt, Jagdverwaltung Prüfung innert 2 Jahren nach |
+| Zwischenergebnis | Departement Bau und Umwelt, Jagdverwaltung | Prüfung innert 2 Jahren nach |
 
-Inkrafttreten des kantonalen
-
-Richtplans
+Inkrafttreten des kantonalen Richtplans
 
 Verweis auf massgebliche Grundlagen
 
-Schweizerische Vogelwarte Sempach, Januar 2000: Wildtierkorridore im Kanton Glarus
+- Schweizerische Vogelwarte Sempach, Januar 2000: Wildtierkorridore im Kanton Glarus
+- Regierungsratsbericht §502 vom 8. Juli 2004
 
-Regierungsratsbericht §502 vom 8. Juli 2004
+L - 26
 
-L - 24
+## L4-6 Jagdbanngebiete
 
-## 0 1
-
-
-## 
- 
+## Richtplanaufgabe
 
 Jagdbanngebiete dienen dem Schutz und der Erhaltung von seltenen und bedrohten wildlebenden
 
@@ -5448,7 +3546,7 @@ Säugetieren und Vögeln und ihrer Lebensräume sowie der Erhaltung von gesunden
 
 Verhältnissen angepassten Beständen jagdbarer Arten.
 
-##   
+## Problemstellung / Ausgangslage
 
 Es gibt im Kanton Glarus vier grosse Jagdbanngebiete:
 
@@ -5505,23 +3603,17 @@ Vom Achseli bis zum Weinberg sind die Grenzen mit den eingetragenen identisch. D
 
 Jagdbanngebietes „Bergli-Bitziberg“ sind im Landratsbeschluss (VI E/22/6) vom 25.06.1980 geregelt.
 
-L - 25
+L - 27
 
-## 2   )
-3
- .
+## L4-7 Besonders wertvolle Gebiete des Hochgebirges-Weltnaturerbe „Glarner Hauptüberschiebung“ 
 
-  4   3$
- 5
-
-## 
- 
+## Richtplanaufgabe
 
 Der Kanton sorgt für die Erhaltung und Entwicklung des Gebietes des (nominierten) UNESCO-Welt-
 
 naturerbes „Glarner Hauptüberschiebung“.
 
-##   
+## Problemstellung / Ausgangslage
 
 Der Schutz und die Nutzung innerhalb des Perimeters des (nominierten) UNESCO- Weltnaturerbes
 
@@ -5570,28 +3662,25 @@ Ausschlussgebiet liegen und ins kantonale Landschaftsverzeichnis aufgenommen wer
 
 Weltnaturerbe
 
-L - 26
+L - 28
 
-## % &'
+## L5 Gewässer
 
-## / #
+## L5-1 Schutz der Gewässer
 
-%  
-
-## 
- 
+## Richtplanaufgabe
 
 Die Gewässer bilden wichtige Erholungsräume für den Menschen und vielfältige Lebensräume für
 
 Pflanzen und Tiere. Der Kanton unterstützt Massnahmen, die der Wiederherstellung der natürlichen
 
-Gewässerdynamik dienen und die Vernetzung der Lebensräume ermöglichen. Dies betrifft insbeson-
+Gewässerdynamik dienen und die Vernetzung der Lebensräume ermöglichen. Der für die Gewährleis-
 
-dere Ausdolungen sowie die Schaffung ausreichender Pufferzonen und Übergangsbereiche zwischen
+tung der natürlichen Funktionen des Gewässers, des Hochwasserschutzes und der Gewässernutzung
 
-Land und Wasser.
+notwendige Raumbedarf ist festzulegen.
 
-##   
+## Problemstellung / Ausgangslage
 
 Die grundlegenden Funktionen der Gewässer, wie die Selbstreinigung, der Wasserrückhalt und die
 
@@ -5599,41 +3688,41 @@ Vernetzung von naturnahen Flächen, sollen gewährleistet bleiben und bei einged
 
 wiederhergestellt werden.
 
-Der Vollzug des Bundesgesetzes über den Schutz der Gewässer (Bundesgesetz, GSchG) und seiner
+Der Vollzug des Bundesgesetzes über den Schutz der Gewässer (GSchG) und seiner Ausführungs-
 
-Ausführungserlasse, insbesondere die Aufgabenverteilung zwischen dem Kanton und den Gemeinden
+erlasse, insbesondere die Aufgabenverteilung zwischen dem Kanton und den Gemeinden ist im
 
-ist im Einführungsgesetz zum Gewässerschutzgesetz geregelt. Die Wasserqualität in den Oberflä-
+Einführungsgesetz zum Gewässerschutzgesetz geregelt. Die Wasserqualität in den Oberflächen-
 
-chengewässern des Kantons kann generell als gut bezeichnet werden, mit Ausnahme von einigen
+gewässern des Kantons kann generell als gut bezeichnet werden, mit Ausnahme von wenigen Fliess-
 
-Fliessgewässern im Glarner Unterland mit Regenwasserentlastungen. Ein grosses Defizit bezüglich
+gewässern im Glarner Unterland mit Regenwasserentlastungen. Ein grosses Defizit bezüglich der
 
-der Renaturierung besteht in verschiedenen Fliessgewässern im Unterland. Die meisten Gerinne sind
+Renaturierung besteht in verschiedenen Fliessgewässern im Talgrund des Haupttals. Die meisten
 
-naturfern angelegt und haben deshalb besonderen Renaturierungsbedarf.
+Gerinne sind naturfern angelegt und haben deshalb besonderen Renaturierungsbedarf.
 
 Die Forderungen nach genügend Raum für die Fliessgewässer, nach effizientem Schutz vor Wasser-
 
-gefahren und nach der Erhaltung der Gewässerqualität sollen heute optimal kombiniert werden kön-
+gefahren und nach der Erhaltung der Gewässerqualität verlangen ein koordiniertes Vorgehen. Es
 
-nen. Das “Leitbild Fliessgewässer Schweiz” der vier Bundesämter für Umwelt, Wald und Landschaft
+liegen umfangreiche Grundlagen wie Gefahrenkarten, Hochwasserschutzprojekte, Ökomorphologie-
 
-(BUWAL), für Wasser und Geologie (BWG), für Landwirtschaft (BLW) und für Raumentwicklung (ARE)
+kartierung sowie Revitalisierungsplanungen vor. In den Nutzungsplanungen der alten Gemeinden sind
 
-zeigt Entwicklungsziele und Massnahmen für einen nachhaltigen Umgang mit den Gewässern auf und
-
-skizziert Massnahmen, wie die Kantone, Regionen und Gemeinden vorgehen können.
+die Gewässerräume grösstenteils noch nicht ausgeschieden worden.
 
 Richtungsweisende Festlegungen
 
-1\. Die grundlegenden Funktionen von Gewässern sollen bei Uferverbauungen im Rahmen der finanziellen
+1\. Der Kanton sorgt für die Revitalisierung von Gewässern. Er plant die Revitalisierungen gestützt auf die Vorgaben der Bundesgesetzgebung und legt den Zeitplan für die Umsetzung der Planung fest.
 
-Möglichkeiten durch Renaturierungen wiederhergestellt werden.
+2\. Die grundlegenden Funktionen von Gewässern sollen bei Uferverbauungen im Rahmen der finanziellen Möglichkeiten durch Renaturierungen wiederhergestellt werden.
 
-2\. Erweiterungen von Bootsplätzen sind auf ihre Auswirkungen auf die Umwelt zu prüfen.
+3\. Die Gemeinden sind für die Ausscheidung des Gewässerraumes zuständig. Die Genehmigung der Gewässerräume erfolgt durch den Kanton im Rahmen der Zonenplangenehmigung.
 
-L - 27 Abstimmungsanweisung Nr. L5-1/1
+4\. Erweiterungen von Bootsplätzen sind auf ihre Auswirkungen auf die Umwelt zu prüfen.
+
+L - 29 Abstimmungsanweisung Nr. L5-1/1
 
 Der Kanton ermittelt bei Hochwasserschutzmassnahmen die Möglichkeit zur Renaturierung der Gewässer und
 
@@ -5646,29 +3735,61 @@ formuliert die entsprechenden Massnahmen.
 
 Verweis auf massgebliche Grundlagen
 
-Bundesgesetz über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG) vom 24. Januar 1991 (Stand
+- Bundesgesetz über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG) vom 24. Januar 1991
 
-am 22. Dezember 2003)
+(Stand am 22. Dezember 2003)
 
-Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer, erlassen von der Landsgemeinde am 7.
+- Gewässerschutzverordnung vom 28. Oktober 1998 (GSchV)
+- Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer, erlassen von der Landsgemeinde am 7. Mai 1995
 
-Mai 1995
+Abstimmungsanweisung Nr. L5-1/2
 
-L - 28
+Der Kanton erarbeitet ein Konzept zur Gewässerrevitalisierung.
 
-## ( )
+| Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
+|---|---|---|
+| Festsetzung | Departement Bau und Umwelt, Abt. Umwelt- | 2015 |
 
+schutz und Energie
 
-## 0 * 
- #
+Verweis auf massgebliche Grundlagen
 
-% .
- ,
-%!
+- Bundesgesetz über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG) vom 24. Januar 1991
+- Gewässerschutzverordnung vom 28. Oktober 1998 (GSchV)
+- Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer, erlassen von der
 
+Landsgemeinde am 7. Mai 1995
 
-## 
- 
+• Leitbild Fliessgewässer Schweiz, Bundesamt für Umwelt BAFU, 2003
+
+Abstimmungsanweisung Nr. L5-1/3
+
+1\. Die Gemeinden überprüfen im Rahmen der nächsten Zonenplanrevision die Lage und Ausmasse der
+
+Gewässerräume und legen diese fest.
+
+2\. Der Kanton erarbeitet eine Richtlinie zur Ausscheidung des Gewässerraums.
+
+| Abstimmungsstand | Zuständigkeit | Termine / Verfahren | |
+|---|---|---|---|
+| 1. | Festsetzung | Gemeinden | 2018 / Nutzungsplanung |
+| 2. | Festsetzung | Regierungsrat | 2014 |
+
+Verweis auf massgebliche Grundlagen
+
+- Bundesgesetz über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG) vom 24. Januar 1991
+- Gewässerschutzverordnung vom 28. Oktober 1998
+- Leitbild Fliessgewässer Schweiz, Bundesamt für Umwelt BAFU, 2003
+
+• Merkblätter „Gewässerraum im Siedlungsgebiet“ (ARE, BAFU, 2013) und „Gewässerraum und Landwirtschaft“ (BAFU, BLW, ARE 2014)
+
+L - 30
+
+## L6 Wald
+
+## L6-1 Erhaltung der Schutz-, Wohlfahrts- und Nutzfunktion
+
+## Richtplanaufgabe
 
 Der Kanton fördert die Waldwirtschaft mit dem Ziel, dass der Wald als naturnahe Lebensgemeinschaft
 
@@ -5676,7 +3797,7 @@ erhalten wird und dass er seine Funktionen, namentlich die Schutz-, Wohlfahrts- 
 
 nachhaltig erfüllen kann. Daneben soll er in seiner Fläche und räumlichen Verteilung erhalten werden.
 
-##   
+## Problemstellung / Ausgangslage
 
 Der Wald bildet einen wichtigen Bestandteil der Landschaft. Er ist der Lebensraum für Pflanzen und
 
@@ -5738,7 +3859,7 @@ chen Massnahmen kaum aufgehalten werden kann. Auf der anderen Seite darf dies au
 
 verleiten, dass im Talbereich mit Rodungsbewilligungen grosszügiger umgegangen wird.
 
-L - 29 Richtungsweisende Festlegungen
+L - 31 Richtungsweisende Festlegungen
 
 1\. Der Wald ist im Bereich der Talsohle flächenmässig derart zu erhalten, dass seine bisher ausgeübten
 
@@ -5756,30 +3877,26 @@ Die forstlichen Betriebsplanungen orientieren sich künftig nach den Vorgaben de
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
-| Festsetzung | Departement Bau und Umwelt, Abteilung Wald  Laufend |
+| Festsetzung | Departement Bau und Umwelt, Abteilung Wald | Laufend |
 
 Verweis auf massgebliche Grundlagen
 
-Vorschriften für die forstliche Planung, Vom 18. Mai 1999, Art. 4 und Art. 5
+- Vorschriften für die forstliche Planung, Vom 18. Mai 1999, Art. 4 und Art. 5
+- Kantonaler Waldplan des Kanton Glarus (Genehmigung im Jahr 2004)
 
-Kantonaler Waldplan des Kanton Glarus (Genehmigung im Jahr 2004)
+L - 32
 
-L - 30
+## L7 Naturgefahren
 
-## * 
- 
-
-## 
- 
+## Richtplanaufgabe
 
 Wo es der Schutz von Menschen und erheblichen Sachwerten erfordert, unterstützt der Kanton Mass-
 
 nahmen zur Sicherung jener Gebiete, die durch Naturgefahren bedroht sind.
 
-## 2  
+## L7-1 Gefahrengebiete
 
-
-##   
+## Problemstellung / Ausgangslage
 
 Im Gebirgskanton Glarus besteht seit jeher eine Bedrohung durch Gefahren, die sich vor allem aus
 
@@ -5813,7 +3930,7 @@ Richtungsweisende Festlegungen
 
 Der Kanton überwacht das Erstellen der Gefahrenkarte der Gemeinden sowie die Umsetzung der Massnahmen.
 
-L - 31 Abstimmungsanweisung Nr. L7-1/1
+L - 33 Abstimmungsanweisung Nr. L7-1/1
 
 Verfahren / Zuständigkeit:
 
@@ -5893,7 +4010,7 @@ fahrens und des Baubewilligungs-
 
 verfahrens
 
-L - 32 Abstimmungsanweisung Nr. L7-1/2
+L - 34 Abstimmungsanweisung Nr. L7-1/2
 
 Umsetzung in die Raumplanung:
 
@@ -5903,13 +4020,12 @@ umgesetzt werden. Dabei werden je nach Gefahrenart Auflagen sowohl für Verbotsz
 
 Gebotszonen formuliert. Als mögliche Hilfsmittel sind zu verwenden:
 
- Darstellung ausgewiesener Gefährdungen durch eine Überlagerung im Nutzungsplan.
-
- Definition von Gefahrenzonen, die gestützt auf die Gefahrenbeurteilung von den generellen Baulinien
+- Darstellung ausgewiesener Gefährdungen durch eine Überlagerung im Nutzungsplan.
+- Definition von Gefahrenzonen, die gestützt auf die Gefahrenbeurteilung von den generellen Baulinien
 
 gemäss bestehendem Gesetz abweichen können.
 
- Allgemeine Bestimmungen im Baureglement, die insbesondere den Umgang mit Auflagen regeln.
+- Allgemeine Bestimmungen im Baureglement, die insbesondere den Umgang mit Auflagen regeln.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
@@ -5924,14 +4040,11 @@ Departement Bau und Umwelt, Fachstelle
 
 Raumentwicklung (planerische Massnahmen)
 
-L - 33
+L - 35
 
-## 2 3
- 
-%
+## L7-2 Hochwasserschutz
 
-## 
- 
+## Richtplanaufgabe
 
 Siedlung und Landschaft müssen vor Hochwassergefahr geschützt sein. Dem Raumbedarf der Fliess-
 
@@ -5941,7 +4054,7 @@ Raumbedarf der Gewässer erfasst ist und sorgt für eine periodische Überprüfu
 
 tion.
 
-##   
+## Problemstellung / Ausgangslage
 
 Eine der grössten Schadensgefahren im Kanton Glarus betrifft die Linth. Der Flusslauf der Linth be-
 
@@ -5993,17 +4106,13 @@ nachfolgenden Escherkanal besorgt.
 
 2\. Der Kanton regelt in der Massnahmenkarte Linth den Hochwasserschutz.
 
-L - 34 Abstimmungsanweisung Nr. L7-2/1
+L - 36 Abstimmungsanweisung Nr. L7-2/1
 
 Der Kanton ist besorgt für den Hochwasserschutz im Abschnitt der Linth. Er kontrolliert und überwacht die Um-
 
-setzung der Massnahmen für den Hochwasserschutz. Die Massnahmenkarte Linth ist massgebliche Grundlage
+setzung der Massnahmen für den Hochwasserschutz. Die Massnahmenkarte Linth ist massgebliche Grundlage für die Umsetzung der Massnahmen.
 
-für die Umsetzung der Massnahmen.
-
-Zum Schutz des Siedlungsgebietes ist das Massnahmenkonzept der Gefahrenbeurteilung Linth in den
-
-Nutzungsplanungen der Gemeinden umzusetzen.
+Zum Schutz des Siedlungsgebietes ist das Massnahmenkonzept der Gefahrenbeurteilung Linth in den Nutzungsplanungen der Gemeinden umzusetzen.
 
 - im Falle von Umzonungen sind die im RP gekennzeichneten Gebiete auszuzonen.
 - Im Falle von Zonenplanrevisionen sind Freihaltegebiete auszuscheiden und Auszonungen vorzunehmen.
@@ -6026,32 +4135,19 @@ Raumentwicklung
 
 Verweis auf massgebliche Grundlagen
 
-Art. 21 Verordnung über den Wasserbau (WBV), Stand 8. Februar 2000
+- Art. 21 Verordnung über den Wasserbau (WBV), Stand 8. Februar 2000
+- Gefahrenbeurteilung Linth, Massnahmenkonzept mit Freihaltegebieten, März 2001
+- Gefahrenbeurteilung Linth, Gefahrenkarte Übersicht, Jan. 2001
 
-Gefahrenbeurteilung Linth, Massnahmenkonzept mit Freihaltegebieten, März 2001
+L - 37
 
-Gefahrenbeurteilung Linth, Gefahrenkarte Übersicht, Jan. 2001
+## E) Versorgung und Entsorgung, weitere Raumnutzungen
 
-L - 35
+## E1 Siedlungswasserwirtschaft
 
-##   
+## E1-1 Wasserversorgung / Grundwasserschutz
 
- 
-
-
-
-     
-
-
-
-##   
-
-
-
-
-## 
-
- 
+## Richtplanaufgabe
 
 Die Wohnbevölkerung, Dienstleistungsbetriebe sowie Industrie und Gewerbe müssen langfristig aus-
 
@@ -6071,21 +4167,15 @@ tet. Der Nitratgehalt ist generell sehr tief. Teilweise besteht eine Belastung d
 
 Altlasten.
 
-##  
+## Wasserversorgung
 
-
-## 
- 
-   
+## Problemstellung / Ausgangslage
 
 Gemäss Verordnung von 1991 über die Sicherstellung der Wasserversorgung in Notzeiten haben die
 
 Kantone
 
-- ein vertrauliches Inventar der Wasserversorgungsanlagen, genannt Wasserversorgungsatlas zu
-
-erstellen.
-
+- ein vertrauliches Inventar der Wasserversorgungsanlagen, genannt Wasserversorgungsatlas zu erstellen.
 - die Gemeinden zu bezeichnen, welche in Notlagen zusammenarbeiten müssen.
 
 Der Wasserversorgungsatlas, in dem unter anderem die Trinkwasserversorgung in Notlagen für den
@@ -6094,12 +4184,9 @@ Kanton Glarus geregelt ist, wurde vom Amt für Umweltschutz erstellt und vom Reg
 
 2002 genehmigt.
 
-## 
+## Grundwasserschutz
 
-
-## 
- 
-   
+## Problemstellung / Ausgangslage
 
 Da zu erwarten ist, dass der Trinkwasserverbrauch in nächster Zukunft nicht mehr weiter ansteigen
 
@@ -6163,9 +4250,9 @@ ben. Zu diesem Zweck sollen regionale generelle Wasserversorgungsplanungen erarb
 
 Abstimmungsanweisung
 
-- Die Gemeinden haben die GW Fassungen und Quellfassungen festzuhalten und in regionalen Wasserver-
+Die Gemeinden haben die GW Fassungen und Quellfassungen festzuhalten und in regionalen Wasserversor-
 
-sorgungsplänen zu koordinieren.
+gungsplänen zu koordinieren.
 
 - Die im Richtplan erfassten und fortgeschriebenen Grundwasserschutzareale sind in den Nutzungsplanrevi-
 
@@ -6175,7 +4262,7 @@ sionen der Gemeinden zu erfassen und als Schutzzonen auszuweisen.
 
 revisionen und in den regionalen Wasserversorgungsplänen auszuweisen.
 
-- die Gemeinden müssen die Objekte der regionalen Wasserversorgungspläne in den Nutzungsplänen fest-
+- Die Gemeinden müssen die Objekte der regionalen Wasserversorgungspläne in den Nutzungsplänen fest-
 
 setzen.
 
@@ -6183,29 +4270,20 @@ setzen.
 |---|---|---|
 | Zwischenergebnis | Departement Bau und Umwelt, Abteilung Um- | Raumwirksame Tätigkeiten |
 
-weltschutz und Energie Nutzungsplanungen, regionaler
-
-Alle Gemeinden Wasserversorgungsplan
+weltschutz und Energie Nutzungsplanungen, regionaler Alle Gemeinden Wasserversorgungsplan
 
 Verweis auf massgebliche Grundlagen
 
-Gewässerschutzgesetz, GSchG vom 24. Januar 1991 (Stand am 22. Dezember 2003)
-
-Gewässerschutzverordnung (GSchV), vom 28. Oktober 1998 (Stand am 18. November 2003)
-
-Gewässerschutzkarte des Kanton Glarus, Amt für Umweltschutz, 2003
-
-Wasserversorgungsatlas des Kanton Glarus, Amt für Umweltschutz, 2002
+- Gewässerschutzgesetz (GSchG) vom 24. Januar 1991
+- Gewässerschutzverordnung (GSchV), vom 28. Oktober 1998
+- Gewässerschutzkarte des Kanton Glarus, Amt für Umweltschutz, 2003
+- Wasserversorgungsatlas des Kanton Glarus, Amt für Umweltschutz, 2002
 
 E - 2
 
-##  
+## E1-2 Abwasserreinigung
 
-
-
-## 
- 
-   
+## Problemstellung / Ausgangslage
 
 Das Siedlungsgebiet des Kantons ist weitgehend an eine Abwasserreinigungsanlage angeschlossen.
 
@@ -6233,11 +4311,9 @@ halten und rechtzeitig erneuern, so dass langfristig eine kostengünstige Abwass
 
 E - 3
 
-##   ! 
+## E2 Energieversorgung
 
-## 
-
- 
+## Richtplanaufgabe
 
 Der Kanton gewährleistet die wirtschaftliche und umweltverträgliche Versorgung mit Energie und för-
 
@@ -6247,14 +4323,9 @@ heimischen Energien. Für Information und Beratung in Energiefragen ist die Ener
 
 Kantons zuständig.
 
-##  
+## E2-1 Energieplanung
 
-
-
-
-## 
- 
-   
+## Problemstellung / Ausgangslage
 
 Die heutige Wärmeversorgung erfolgt im Kanton Glarus zu einem grossen Teil mit fossilen Energie-
 
@@ -6312,9 +4383,7 @@ und Einwohnern und unterstützt sie bei der Umsetzung energiepolitischer Ziele.
 
 E - 4 Abstimmungsanweisung Nr. E2-1/1
 
-Der Kanton überprüft seine Energieplanung regelmässig auf ihre Zielsetzung und Wirksamkeit und passt sie bei
-
-Bedarf vorausschauend (Vorsorgeprinzip) an. Die Anpassungen erfolgen in Zusammenarbeit mit den Gemein-
+Der Kanton überprüft seine Energieplanung regelmässig auf ihre Zielsetzung und Wirksamkeit und passt sie bei Bedarf vorausschauend (Vorsorgeprinzip) an. Die Anpassungen erfolgen in Zusammenarbeit mit den Gemein-
 
 den zur räumlichen Koordination der Energieversorgung.
 
@@ -6326,25 +4395,18 @@ eine zielorientierte und termingerechte Umsetzung des energiepolitischen Massnah
 |---|---|---|
 | Festsetzung | Departement Bau und Umwelt, Energiefach- | Laufende Aufgabe; |
 
-stelle Berichterstattung über Stand alle
-
-Alle Gemeinden vier Jahre
+stelle Berichterstattung über Stand alle Alle Gemeinden vier Jahre
 
 Verweis auf massgebliche Grundlagen
 
-Bundesamt für Energiewirtschaft (1996): Energieplan Leitfaden (im Rahmen von Energie 2000)
-
-Kantonsplanerkonferenz (1994): Energie und Ortsplanung, Arbeitshilfe
-
-Energiegesetz des Kantons Glarus, Mai 2009
-
-Grundlagenbericht zur Energierichtplanung des Kantons Glarus, August 2009
+- Bundesamt für Energiewirtschaft (1996): Energieplan Leitfaden (im Rahmen von Energie 2000)
+- Kantonsplanerkonferenz (1994): Energie und Ortsplanung, Arbeitshilfe
+- Energiegesetz des Kantons Glarus, Mai 2009
+- Grundlagenbericht zur Energierichtplanung des Kantons Glarus, August 2009
 
 Abstimmungsanweisung Nr. E2-1/2
 
-Die Gemeinden erarbeiten eigene Energieplanungen, welche den Inhalt der kantonalen Energieplanung berück-
-
-sichtigen und vom Regierungsrat genehmigt werden müssen. Darin sind insbesondere auch folgende Punkte zu
+Die Gemeinden erarbeiten eigene Energieplanungen, welche den Inhalt der kantonalen Energieplanung berücksichtigen und vom Regierungsrat genehmigt werden müssen. Darin sind insbesondere auch folgende Punkte zu
 
 berücksichtigen:
 
@@ -6358,79 +4420,66 @@ wärmequellen und der Gasversorgung durch Vornehmen von Gebietsausscheidungen.
 |---|---|---|
 | Festsetzung | Alle Gemeinden | 10 Jahre nach Inkrafttreten des |
 
-kantonalen Energiegesetzes Departement Bau und Umwelt, Energiefachstel-
-
-le Erarbeitung durch  Gemeinden,
+kantonalen Energiegesetzes Departement Bau und Umwelt, Energiefachstelle Erarbeitung durch  Gemeinden,
 
 Genehmigung durch Regierungsrat
 
 Verweis auf massgebliche Grundlagen
 
-Energiegesetz des Bundes (EnG, SR 730.0) vom 26. Juni 1998
-
-Energiegesetz des Kantons Glarus, Mai 2009
+- Energiegesetz des Bundes (EnG, SR 730.0) vom 26. Juni 1998
+- Energiegesetz des Kantons Glarus, Mai 2009
 
 Abstimmungsanweisung Nr. E2-1/3
 
-Der Kanton Glarus nimmt für öffentlichen Bauten und Anlagen und für seine Liegenschaften eine Vorbildfunktion
+Der Kanton Glarus nimmt für die öffentlichen Bauten und Anlagen und für seine Liegenschaften eine Vorbildfunk-
 
-wahr. Neue kantonale  Bauten sind nach dem Minergie-Standard auszuführen.  Bei Umbauten ist der Minergie-
+tion wahr. Neue kantonale Bauten sind nach dem Minergie-Standard auszuführen. Bei Umbauten ist der Miner-
 
-Standard anzustreben, sofern dies technisch und betrieblich möglich und der Aufwand verhältnismässig ist.
+gie-Standard anzustreben, sofern dies technisch und betrieblich möglich und der Aufwand verhältnismässig ist.
 
 Gemeindebauten sind möglichst nach denselben Kriterien auszuführen.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
+
+E - 5
+
 | Zwischenergebnis | Departement Bau und Umwelt, Energiefach- | Berichterstattung über Stand alle |
+|---|---|---|
 | stelle | vier Jahre |
 
 Bauvorhaben der öffentlichen Hand
 
-E - 5 Abstimmungsanweisung Nr. E2-1/4
+Abstimmungsanweisung Nr. E2-1/4
 
-Die Möglichkeiten vorhandener Instrumente zur Förderung einer effizienten Energienutzung und der Nutzung
-
-erneuerbarer Energien sind auszuschöpfen. Dazu koordiniert der Kanton Glarus die verfügbaren Fördermittel so,
+Die Möglichkeiten vorhandener Instrumente zur Förderung einer effizienten Energienutzung und der Nutzung erneuerbarer Energien sind auszuschöpfen. Dazu koordiniert der Kanton Glarus die verfügbaren Fördermittel so,
 
 dass eine optimale Wirkung erreicht wird.
 
-Insbesondere sind Massnahmen zur Steigerung der Energieeffizienz durch umfassende Gebäudesanierung und
+Insbesondere sind Massnahmen zur Steigerung der Energieeffizienz durch umfassende Gebäudesanierungen
 
-den effizienten Elektrizitätseinsatz zu fördern.
+und den effizienten Elektrizitätseinsatz zu fördern.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
-| Zwischenergebnis | Departement Bau und Umwelt, Energiefach- | Laufende Aufgabe; |
-
-stelle Kantonale Förderprogramme
-
-Abstimmungsanweisung Nr. E2-1/5
+| Zwischenergebnis | Departement Bau und Umwelt, Energiefach- | Laufende Aufgabe; Kantonale |
+| stelle | Förderprogramme |
+| Abstimmungsanweisung | Nr. E2-1/5 |
 
 Der Kanton Glarus nutzt vorhandene Energiepotentiale. Zu diesem Zweck:
 
-- unterstützt er die Nutzung von Holzenergie und bestimmt das im Kanton noch verfügbare Potential für
-
-eine nachhaltige Nutzung
-
+- unterstützt er die Nutzung von Holzenergie und bestimmt das im Kanton noch verfügbare Potential für eine nachhaltige Nutzung
 - fördert er die Nutzung von Solarenergie und von Energie aus Biomasse,
-- fördert er die Abwärmenutzung aus Industriebetrieben und insbesondere aus der Kehrichtverbrennungs-
-
-anlage
-
-- erstellt er eine Potentialstudie mit dem Ziel den Wärmenutzungsgrad der Kehrichtverbrennungsanlage
-
-schrittweise zu erhöhen
-
+- fördert er die Abwärmenutzung aus Industriebetrieben und insbesondere aus der Kehrichtverbrennungsanlage
+- erstellt er eine Potentialstudie mit dem Ziel den Wärmenutzungsgrad der Kehrichtverbrennungsanlage schrittweise zu erhöhen
 - prüft er grundeigentümerverbindliche Vorschriften zur Umsetzung der energieplanerischen Ziele.
 
 Der Kanton koordiniert die Massnahmen mit den betroffenen Gemeinden.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
-| Zwischenergebnis | Departement Bau und Umwelt, Energiefach- | Sofort nach Inkrafttreten des |
-
-stelle kantonalen Richtplans
+| Zwischenergebnis | Departement Bau und Umwelt, Energiefach- | Sofort nach Inkrafttreten des kan- |
+| stelle | tonalen Richtplans |
 
 Auflagen im Baubewilligungs-
 
@@ -6438,18 +4487,11 @@ verfahren
 
 Kantonale Förderprogramme
 
-## 
-
 E - 6
 
-##  
+## E2-2 Versorgung mit elektrischem Strom
 
- 
-
-
-## 
- 
-   
+## Problemstellung / Ausgangslage
 
 Die Elektrizitätsversorgung im Kanton Glarus ist gut ausgebaut. Mit den drei grossen Wasserkraft-
 
@@ -6457,7 +4499,7 @@ werkanlagen in Linthal, Schwanden und Netstal sowie mit mehreren mittleren und k
 
 an der Linth und an Fassungen von Zuflüssen zur Linth verfügt er nicht nur über sichere Produktions-
 
-anlagen sondern auch über ein stabiles Verteilnetz innerhalb der Betreibergesellschaften. Zudem
+anlagen, sondern auch über ein stabiles Verteilnetz innerhalb der Betreibergesellschaften. Zudem
 
 produziert die Kehrichtverbrennungsanlage Niederurnen als viertgrösste Produktionsanlage im Kanton
 
@@ -6493,13 +4535,9 @@ Richtungsweisende Festlegungen
 
 1\. Eine sichere Versorgung mit Elektrizität ist zu gewährleisten.
 
-2\. Beim Bau oder Ausbau von entsprechenden Anlagen sind die verschiedenen Nutz- und Schutzinteressen
+2\. Beim Bau oder Ausbau von entsprechenden Anlagen sind die verschiedenen Nutz- und Schutzinteressen aufeinander abzustimmen.
 
-aufeinander abzustimmen.
-
-3\. Die Auswirkungen von Übertragungsleitungen und Verteilleitungen auf Bevölkerung, Siedlung und Land-
-
-schaft sind möglichst gering zu halten.
+3\. Die Auswirkungen von Übertragungsleitungen und Verteilleitungen auf Bevölkerung, Siedlung und Landschaft sind möglichst gering zu halten.
 
 Abstimmungsanweisung
 
@@ -6507,9 +4545,9 @@ Neubau 380 kV-Netzanschluss zwischen dem Kraftwerk Linth-Limmern (Kraftwerksproj
 
 380 kV Vorab-Leitung im Raum Sool.
 
-- Für diesen Netzanschluss wurde der Korridor Ost (Tierfehd-Sool) festgesetzt und zu treffende Aus-
+- Für diesen Netzanschluss wurde der Korridor Ost (Tierfehd-Sool) festgesetzt und zu treffende Ausgleichs-
 
-gleichsmassnahmen wurden festgelegt.
+massnahmen wurden festgelegt.
 
 - Das SÜL-Verfahren für dieses Leitungsbauvorhaben ist abgeschlossen.
 
@@ -6521,19 +4559,15 @@ weltschutz und Energie
 
 Verweis auf massgebliche Grundlagen
 
-Bundesamt für Energie (BFE) und Bundesamt für Raumentwicklung (ARE), Sachplan Übertragungsleitungen
+- Bundesamt für Energie (BFE) und Bundesamt für Raumentwicklung (ARE), Sachplan Übertragungslei-
 
-(SÜL), 2001, Anpassung  2008
+tungen (SÜL), 2001, Anpassung  2008
 
 E - 7
 
-## !  
+## E2-3 Ausbau der Erdgasversorgung
 
-
-
-## 
- 
-   
+## Problemstellung / Ausgangslage
 
 Die Erdgasversorgung ist im Glarner Mittel- und Unterland recht gut ausgebaut. In den angeschlosse-
 
@@ -6547,9 +4581,7 @@ der Richtplankarte werden die wichtigen Erdgastransportleitungen bezeichnet.
 
 Richtungsweisende Festlegungen
 
-1\. Der Kanton Glarus legt die Grundsätze fest nach denen die gasversorgten Gebiete verdichtet oder die
-
-Erdgasversorgung weiter ausgebaut werden soll.
+1\. Der Kanton Glarus legt die Grundsätze fest nach denen die gasversorgten Gebiete verdichtet oder die Erdgasversorgung weiter ausgebaut werden soll.
 
 2\. Der Anteil von Erdgas an der Wärmeversorgung soll in erster Linie in bereits gasversorgten Gebieten durch
 
@@ -6561,45 +4593,29 @@ und erneuerbaren Energien koordiniert werden.
 
 Abstimmungsanweisung
 
-Die Verdichtung in bereits gasversorgten Gebieten und die Erweiterung bzw. der Ausbau der Erdgasversorgung
+Die Verdichtung in bereits gasversorgten Gebieten und die Erweiterung bzw. der Ausbau der Erdgasversorgung soll nach den folgenden Grundsätzen geschehen:
 
-soll nach den folgenden Grundsätzen geschehen:
+- In den bereits mit Erdgas versorgten Orten Bilten, Niederurnen, Oberurnen, Näfels, Mollis, Netstal, Glarus, Riedern, Ennenda, Mitlödi kann in der kommunalen Energieplanung eine Verdichtung der Gasversorgung
 
-- In den bereits mit Erdgas versorgten Orten Bilten, Niederurnen, Oberurnen, Näfels, Mollis, Netstal, Gla-
+durch den Anschluss von Siedlungsgebieten mit hoher baulicher Dichte oder industriellen Nutzungen angestrebt werden. Als potentielle Einsatzgebiete für Erdgas sind insbesondere Feuerungen für Prozesswärme
 
-rus, Riedern, Ennenda, Mitlödi kann in der kommunalen Energieplanung eine Verdichtung der Gasver-
+in der Industrie einzubeziehen.
 
-sorgung durch den Anschluss von Siedlungsgebieten mit hoher baulicher Dichte oder industriellen Nut-
+- In der kommunalen Energieplanung sind durch die Gemeinden die nötigen planerischen Festlegungen für
 
-zungen angestrebt werden. Als potentielle Einsatzgebiete für Erdgas sind insbesondere Feuerungen für
+die Gebiete zu treffen, in denen die Versorgung mit Gas die zukünftige Nutzung des Abwärmepotentials der im Energierichtplan bezeichneten Abwärmequellen (Kehrichtverbrennungsanlage Niederurnen, Abwasser-
 
-Prozesswärme in der Industrie einzubeziehen.
+reinigungsanlage Bilten sowie anderer wichtige Abwärmequellen) konkurrenziert. Dabei sind die Prioritäten der Energieversorgung in gasversorgten Gebieten (vgl. E2-4/2) zu berücksichtigen. Bei den Gebietsaus-
 
-- In der kommunalen Energieplanung sind durch die Gemeinden die nötigen planerischen Festlegungen
+scheidungen ist die bestehende Infrastruktur der Gasversorgung angemessen zu berücksichtigen. Diese Festlegung betrifft insbesondere die Orte Bilten, Niederurnen, Oberurnen, Näfels, Mollis, Netstal und Mit-
 
-für die Gebiete zu treffen, in denen die Versorgung mit Gas die zukünftige Nutzung des Abwärmepoten-
+lödi.
 
-tials der im Energierichtplan bezeichneten Abwärmequellen (Kehrichtverbrennungsanlage Niederurnen,
+- Vor dem Anschluss weiterer Gebiete an die Erdgasversorgung sind durch die betroffenen Gemeinden zeit-
 
-Abwasserreinigungsanlage Bilten sowie anderer wichtige Abwärmequellen) konkurrenziert. Dabei sind
+gerecht Gebietsausscheidungen vorzunehmen, welche die Prioritäten der Energieversorgung für nicht gasversorgte Gebiete angemessen berücksichtigen (vgl. E2-4/2).
 
-die Prioritäten der Energieversorgung in gasversorgten Gebieten (vgl. E2-4/2) zu berücksichtigen. Bei
-
-den Gebietsausscheidungen ist die bestehende Infrastruktur der Gasversorgung angemessen zu be-
-
-rücksichtigen. Diese Festlegung betrifft insbesondere die Orte Bilten, Niederurnen, Oberurnen, Näfels,
-
-Mollis, Netstal und Mitlödi.
-
-- Vor dem Anschluss weiterer Gebiete an die Erdgasversorgung sind durch die betroffenen Gemeinden
-
-zeitgerecht Gebietsausscheidungen vorzunehmen, welche die Prioritäten der Energieversorgung für
-
-nicht gasversorgte Gebiete angemessen berücksichtigen (vgl. E2-4/2).
-
-- Bei den planerischen Festlegungen für eine Erweiterung der Erdgasversorgung sind die Ergebnisse des
-
-Risikokatasters für die Störfallvorsorge zu berücksichtigen.
+- Bei den planerischen Festlegungen für eine Erweiterung der Erdgasversorgung sind die Ergebnisse des Risikokatasters für die Störfallvorsorge zu berücksichtigen.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
@@ -6610,30 +4626,16 @@ le
 
 E - 8 Verweis auf massgebliche Grundlagen
 
-Bundesgesetz über Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe
-
-(Rohrleitungsgesetz, RLG1, SR 746.1) vom 4. Oktober 1963
-
-Eidgenössische Rohrleitungsverordnung (RLV, SR 746.11) vom 2. Februar 2000
-
-Verordnung über Rohrleitungsanlagen vom 11. August 1998
-
-Kantonales Amt für Umweltschutz, Risikokataster Kanton Glarus, 2001
+- Bundesgesetz über Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe (Rohrleitungsgesetz, RLG1, SR 746.1) vom 4. Oktober 1963
+- Eidgenössische Rohrleitungsverordnung (RLV, SR 746.11) vom 2. Februar 2000
+- Verordnung über Rohrleitungsanlagen vom 11. August 1998
+- Kantonales Amt für Umweltschutz, Risikokataster Kanton Glarus, 2001
 
 E - 9
 
-## " 
+## E2-4 Erneuerbare und standortgebundene Energie
 
-
-
-
-
-
-
-
-## 
- 
-   
+## Problemstellung / Ausgangslage
 
 Der Energiebedarf für Wärmezwecke und Verkehr wird im Kanton Glarus vorwiegend mit fossilen
 
@@ -6779,25 +4781,17 @@ Richtungsweisende Festlegungen
 
 1\. In seiner Energiepolitik setzt sich der Kanton Glarus zum Ziel, die Kriterien der Nachhaltigkeit, insbesonde-
 
-re die vermehrte Nutzung erneuerbarer Energieträger und der sparsame Einsatz nicht erneuerbarer Res-
+re die vermehrte Nutzung erneuerbarer Energieträger und der sparsame Einsatz nicht erneuerbarer Ressourcen, umzusetzen. Dabei setzt sich der Kanton Glarus das Ziel, bis zum Jahr 2020 durch Ausbau und
 
-sourcen, umzusetzen. Dabei setzt sich der Kanton Glarus das Ziel, bis zum Jahr 2020 durch Ausbau und
-
-Effizienzsteigerung  den Anteil erneuerbarer Energie ohne Wasserkraft  am Endenergieverbrauch
-
-2006/2007 von 8% deutlich zu erhöhen.
+Effizienzsteigerung  den Anteil erneuerbarer Energie ohne Wasserkraft  am Endenergieverbrauch von 8% (2006/2007) deutlich zu erhöhen.
 
 2\. Der Kanton Glarus setzt sich das Ziel, bis zum Jahr 2020 durch Ausbau und Effizienzsteigerung die auf ein
 
 Normaljahr bereinigte Energieproduktion aus Kleinwasserkraftwerken auf 240 GWh/a zu erhöhen.
 
-E - 11 3. Der Energieplan zeigt, an welchen Standorten Abwärmequellen mit wesentlichem Potential vorhanden sind
+E - 11 3. Der Energieplan zeigt, an welchen Standorten Abwärmequellen mit wesentlichem Potential vorhanden sind und in welchen Gebieten standortgebundene Umweltwärme genutzt werden kann. Vorhandene Abwärme
 
-und in welchen Gebieten standortgebundene Umweltwärme genutzt werden kann. Vorhandene Abwärme
-
-sowie örtlich gebundene und ungebundene Umweltwärme sollen zweckmässig genutzt werden und damit
-
-der Anteil an Abwärme und erneuerbarer Energie an der Wärmeversorgung erhöht werden.
+sowie örtlich gebundene und ungebundene Umweltwärme sollen zweckmässig genutzt werden und damit der Anteil an Abwärme und erneuerbarer Energie an der Wärmeversorgung erhöht werden.
 
 4\. Der Einsatz von Energieholz soll sich in erster Linie auf nicht mit Gas erschlossene Siedlungsgebiete mit
 
@@ -6813,7 +4807,7 @@ Gemeinden bei der Planung und Bewilligung von neuen Bauten und Anlagen Möglichk
 
 Energieverwendung und zum Einsatz von erneuerbaren Energien. Dabei wird für Neubauten und Erweiterungen
 
-von bestehenden Bauten geprüft ob höchstens 80% des zulässigen Wärmebedarfs für Heizung und Warmwas-
+von bestehenden Bauten geprüft, ob höchstens 80% des zulässigen Wärmebedarfs für Heizung und Warmwas-
 
 ser mit nichterneuerbaren Energien gedeckt wird.
 
@@ -6827,9 +4821,8 @@ verfahren
 
 Verweis auf massgebliche Grundlagen
 
-Bundesamt für Energiewirtschaft (1996): Energieplan Leitfaden (im Rahmen von Energie 2000)
-
-Energiegesetz des Kt. Glarus, Mai 2009
+- Bundesamt für Energiewirtschaft (1996): Energieplan Leitfaden (im Rahmen von Energie 2000)
+- Energiegesetz des Kt. Glarus, Mai 2009
 
 Abstimmungsanweisung Nr. E2-4/2
 
@@ -6841,29 +4834,19 @@ reits gasversorgten Gebieten gelten die folgenden Prioritäten:
 
 1\. Ortsgebundene hochwertige Abwärme
 
-Abwärme aus Kehrichtverbrennungsanlagen und langfristig zur Verfügung stehende Industrieabwärme, die
+Abwärme aus Kehrichtverbrennungsanlagen und langfristig zur Verfügung stehende Industrieabwärme, die ohne Hilfsenergie direkt verteilt und genutzt werden kann.
 
-ohne Hilfsenergie direkt verteilt und genutzt werden kann.
-
-2\. Ortsgebundene niederwertige Abwärme und Umweltwärme
-
-Abwärme aus Abwasserreinigungsanlagen und Industrie sowie Umweltwärme aus Flüssen, Seen und Grund-
+2\. Ortsgebundene niederwertige Abwärme und Umweltwärme Abwärme aus Abwasserreinigungsanlagen und Industrie sowie Umweltwärme aus Flüssen, Seen und Grund-
 
 wasser, die vor der Nutzung mittels Wärmepumpen auf ein höheres Temperaturniveau gebracht werden.
 
 3\. Regional gebundene erneuerbare Energieträger
 
-Einsatz von einheimischem Energieholz, Biogas oder Biomasse in Einzelanlagen, Anlagen für Grossverbrau-
+Einsatz von einheimischem Energieholz, Biogas oder Biomasse in Einzelanlagen, Anlagen für Grossverbraucher oder Quartierheizzentralen.
 
-cher oder Quartierheizzentralen.
+4\. Leitungsgebundene fossile Energieträger Gasversorgung für Siedlungsgebiete mit hoher baulicher Dichte oder industrieller Nutzung; welche auch in Zu-
 
-4\. Leitungsgebundene fossile Energieträger
-
-Gasversorgung für Siedlungsgebiete mit hoher baulicher Dichte oder industrieller Nutzung; welche auch in Zu-
-
-kunft eine hohe Energiedichte aufweisen; für grössere Bezüger ist der Einsatz von gasbetriebenen Wärme-
-
-Kraft-Kopplungsanlagen (WKK) anzustreben. Falls Auswahl besteht, ist den Energienetzen, die mit Fernwärme
+kunft eine hohe Energiedichte aufweisen; für grössere Bezüger ist der Einsatz von gasbetriebenen Wärme- Kraft-Kopplungsanlagen (WKK) anzustreben. Falls Auswahl besteht, ist den Energienetzen, die mit Fernwärme
 
 aus erneuerbaren Quellen arbeiten, der Vorzug zu geben vor dem mit Erdgas versorgten Netz.
 
@@ -6900,33 +4883,23 @@ an, insbesondere bei:
 
 nungen Alle Gemeinden
 
-##  
-
-Abstimmungsanweisung
+Abstimmungsanweisung Nr. E2-4/3
 
 Nutzung von Windenergie:
 
 Der Kanton Glarus erstellt eine Positivplanung und prüft Gebiete in denen eine Nutzung von Windkraft ermög-
 
-licht und erwünscht wird. Diese werden im Richtplan eingetragen und als Interessengebiet Windenergienutzung
-
-bezeichnet. Als geeignet sind Gebiete bezeichnet worden, welche folgende Anforderungen erfüllen:
+licht und erwünscht wird. Diese werden im Richtplan eingetragen und als Interessengebiet Windenergienutzung bezeichnet. Als geeignet sind Gebiete bezeichnet worden, welche folgende Anforderungen erfüllen:
 
 - über ein ausreichendes Windaufkommen verfügen,
 - nicht in Siedlungsgebieten liegen,
-- einen ausreichenden Abstand, im Minimum 300m, zu Wohn- und Mischzonen sowie Zonen der Emp-
-
-findlichkeitsstufe I und II gemäss LSV aufweisen,
-
-- nicht in nationalen oder regionalen Natur- und Landschaftsschutzgebieten liegen und einen ausreichen-
-
-den Abstand dazu aufweisen, im Minimum 200m,
-
+- einen ausreichenden Abstand, im Minimum 300m, zu Wohn- und Mischzonen sowie Zonen der Empfindlichkeitsstufe I und II gemäss LSV aufweisen,
+- nicht in nationalen oder regionalen Natur- und Landschaftsschutzgebieten liegen und einen ausreichenden Abstand dazu aufweisen, im Minimum 200m,
 - nicht in Waldgebieten liegen und einen ausreichenden Abstand dazu aufweisen, im Minimum 50m,
 - nicht in touristischen Intensiv-, Extensiv- und Ausschlussgebieten liegen,
-- nicht in Ausschlussgebieten gemäss der Empfehlung zur Planung von Windenergieanlagen (BFE,
+- nicht in Ausschlussgebieten gemäss der Empfehlung zur Planung von Windenergieanlagen (BFE, BAFU,
 
-BAFU, ARE) liegen
+ARE) liegen
 
 Die beiden in der Richtplankarte bezeichneten Gebiete nordwestlich und südöstlich von Bilten werden bis zur
 
@@ -6938,16 +4911,16 @@ mung und Bereinigung der Nutzungskonflikte erfolgt unter Beizug der betroffenen 
 
 St. Gallen (Amt für Natur, Jagd und Fischerei). Nach dem Abstimmungsverfahren wird der Richtplan durch den
 
-Regierungsrat fortgeschrieben und die Richtplananpassung mit Genehmigung durch den Bund festgesetzt.
+Regierungsrat fortgeschrieben.
 
 E - 13
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
 | Zwischenergebnis | Departement Bau und Umwelt, Energiefachstel- | Abstimmungsverfahren bis Ab- |
-| le | schluss Raumplanungskonzept |
+| le; alle Gemeinden | schluss Raumplanungskonzept |
 
-Glarus Nord Alle Gemeinden
+Glarus Nord
 
 Sondernutzungsplan, Bau- und
 
@@ -6955,21 +4928,13 @@ Nutzungsbewilligungen
 
 Verweis auf massgebliche Grundlagen
 
-Empfehlung zur Planung von Windenergieanlagen; Bundesamt für Energie BFE, Bundesamt für Umwelt BAFU,
+- Empfehlung zur Planung von Windenergieanlagen; Bundesamt für Energie BFE, Bundesamt für Umwelt BAFU, Bundesamt für Raumentwicklung ARE vom 1. März 2010
+- Konzept Windenergie Schweiz, Grundlagen für die Standortwahl von Windenergieanlagen; Bundesamt für Energie, Bundesamt für Umwelt und Bundesamt für Raumentwicklung (2004)
+- Windmessung in der Linthebene, Schlussbericht Windgutachten, Interwind AG, im Auftrag der Baudi-
 
-Bundesamt für Raumentwicklung ARE vom 1. März 2010
+rektion des Kantons Glarus (2003)
 
-Konzept Windenergie Schweiz, Grundlagen für die Standortwahl von Windenergieanlagen; Bundesamt für
-
-Energie, Bundesamt für Umwelt und Bundesamt für Raumentwicklung (2004)
-
-Windmessung in der Linthebene, Schlussbericht Windgutachten, Interwind AG, im Auftrag der Baudirektion des
-
-Kantons Glarus (2003)
-
-##  
-
-Abstimmungsanweisung
+Abstimmungsanweisung Nr. E2-4/4
 
 Nutzung von Grundwasser und Geothermie:
 
@@ -6979,9 +4944,7 @@ sonden ermöglicht wird. Diese Gebiete werden als Positivgebiete bezeichnet.
 
 Der Kanton legt Grundsätze für das Bewilligungsverfahren zur Nutzung von Grundwasser oder Erdwärme als
 
-Energiequelle fest und koordiniert deren Nutzung. Dazu führt er ein Register der bewilligten Bohrungen und in
-
-Betrieb stehenden Anlagen.
+Energiequelle fest und koordiniert deren Nutzung. Dazu führt er ein Register der bewilligten Bohrungen und in Betrieb stehenden Anlagen.
 
 Positivgebiet Wärmenutzung aus Grundwasser
 
@@ -6991,13 +4954,9 @@ kommen, welche sich nicht innerhalb von Grundwasserschutzzonen befinden.
 
 Positivgebiet Wärmenutzung mit Erdsonde
 
-Das Gebiet beinhaltet alle durch die Gemeinden oder den Kanton festgelegen Bauzonen (Wohn- und Mischzo-
+Das Gebiet beinhaltet alle durch die Gemeinden oder den Kanton festgelegen Bauzonen (Wohn- und Mischzonen sowie Gewerbe- und Industriezonen), welche sich nicht innerhalb der Ausschlussgebiete gemäss Erdson-
 
-nen sowie Gewerbe- und Industriezonen), welche sich nicht innerhalb der Ausschlussgebiete gemäss Erdson-
-
-denausschlusskarte, der Grundwasserschutzzonen oder in rutschgefährdeten Gebieten gemäss den Gefahren-
-
-karten befinden.
+denausschlusskarte, der Grundwasserschutzzonen oder in rutschgefährdeten Gebieten gemäss den Gefahrenkarten befinden.
 
 Ausschlussgebiete
 
@@ -7009,33 +4968,24 @@ rische und geplante Grund- und Quellwasserschutzzonen in der Richtplankarte beze
 |---|---|---|
 | Festsetzung | Departement Bau und Umwelt, Energiefachstel- | Kommunale Energieplanungen |
 
-le Auflagen im Baubewilligungs-
+le; alle Gemeinden Auflagen im Baubewilligungs-
 
-Alle Gemeinden bzw. Konzessionsverfahren
+bzw. Konzessionsverfahren
 
 Verweis auf massgebliche Grundlagen
 
-Gewässerschutzgesetz, GSchG vom 24. Januar 1991 (Stand am 22. Dezember 2003)
-
-Gewässerschutzverordnung (GSchV), vom 28. Oktober 1998 (Stand am 18. November 2003)
-
-Gewässerschutzkarte des Kanton Glarus, Amt für Umweltschutz, 2003
-
-Merkblatt Bewilligungsverfahren für die Wärmenutzung von Grundwasser oder Erdwärme (Juni 2006)
-
-## 
+- Gewässerschutzgesetz (GSchG) vom 24. Januar 1991
+- Gewässerschutzverordnung (GSchV), vom 28. Oktober 1998
+- Gewässerschutzkarte des Kanton Glarus, Amt für Umweltschutz, 2003
+- Merkblatt Bewilligungsverfahren für die Wärmenutzung von Grundwasser oder Erdwärme (Juni 2006)
 
 E - 14 Abstimmungsanweisung Nr. E2-4/5
 
 Nutzung von Solarenergie:
 
-Der Kanton Glarus erstellt einen Solarkataster, der diejenigen Gebiete aufzeigt, welche für die Nutzung von
+Der Kanton Glarus erstellt einen Solarkataster, der diejenigen Gebiete aufzeigt, welche für die Nutzung von Solarenergie  (Solarwärme und Solarstrom) geeignet sind.
 
-Solarenergie  (Solarwärme und Solarstrom) geeignet sind.
-
-Für die Nutzung von Solarenergie sind in erster Priorität Dach- und Fassadenflächen von Gebäuden in  Bau-
-
-und Landwirtschaftszonen zu nutzen.
+Für die Nutzung von Solarenergie sind in erster Priorität Dach- und Fassadenflächen von Gebäuden in Bau- und Landwirtschaftszonen zu nutzen.
 
 Freiflächenanlagen sind erst in zweiter Priorität und unter folgenden Voraussetzungen zu realisieren:
 
@@ -7045,19 +4995,13 @@ tential Vorrang. Dies beinhaltet folgende Flächen:
 
 - Lärmschutzwände, Lawinenverbauungen und andere Infrastrukturanlagen,
 - Parkplätze und andere versiegelte Flächen,
-- Konversionsflächen bzw. Brachflächen, die nicht genutzt werden (Siedlungen, Gewerbe, Industrie, De-
+- Konversionsflächen bzw. Brachflächen, die nicht genutzt werden (Siedlungen, Gewerbe, Industrie, Depo-
 
-ponie, Militär, Infrastruktur), mit hohem Versiegelungsgrad ohne besondere ökologische oder ästheti-
+nie, Militär, Infrastruktur), mit hohem Versiegelungsgrad ohne besondere ökologische oder ästhetische Funktionen
 
-sche Funktionen
+b) Freiflächenanlagen auf natürlichen Böden sind nur zulässig, wenn eine gute Bewertung in einer Nachhaltigkeitsbeurteilung vorliegt, diese als Lebensräume für gefährdete Tier- und Pflanzenarten gestaltet werden, der
 
-b) Freiflächenanlagen auf natürlichen Böden sind nur zulässig, wenn eine gute Bewertung in einer Nachhaltig-
-
-keitsbeurteilung vorliegt, diese als Lebensräume für gefährdete Tier- und Pflanzenarten gestaltet werden, der
-
-Eingriff als klein bezeichnet werden kann und das Schutzziel der entsprechenden Zone nicht wesentlich beein-
-
-trächtigt wird. Insbesondere gilt dies für folgende Teilgebiete:
+Eingriff als klein bezeichnet werden kann und das Schutzziel der entsprechenden Zone nicht wesentlich beeinträchtigt wird. Insbesondere gilt dies für folgende Teilgebiete:
 
 - Landschaftsschutzgebiete von regionaler Bedeutung
 - Landwirtschaftliche Vorranggebiete
@@ -7071,19 +5015,17 @@ trächtigt wird. Insbesondere gilt dies für folgende Teilgebiete:
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
-| Festsetzung | Departement Bau und Umwelt, Energiefachstel- | Kommunale Energieplanungen |
+| Festsetzung | Departement Bau und Umwelt, Energiefachstel- | Erstellen Solarkataster: 2012 |
 
-le Auflagen im Baubewilligungs-,
+le; alle Gemeinden Kommunale Energieplanungen
 
-Alle Gemeinden bzw. Konzessionsverfahren
-
-## 
+Auflagen im Baubewilligungs-, bzw. Konzessionsverfahren
 
 E - 15
 
-## # $
+## E2-5 Wasserkraft
 
-##    
+## Ausgangslage
 
 Die Nutzung der Wasserkraft hat im Kanton Glarus eine grosse Bedeutung. Sie ist seit dem Beginn
 
@@ -7171,16 +5113,9 @@ ren, besteht eine gute Anbindung an das schweizerische Verteilnetz. Für den Net
 
 Kraftwerksprojektes "Linthal 2015" der KLL soll eine neue 380 kV Leitung zwischen dem Unterwerk
 
-Tierfehd und Schwanden/Sool erstellt werden (vgl. Abschnitt E2-2). Ab 2011 gelten neue Bestimmun-
+Tierfehd und Schwanden/Sool erstellt werden (vgl. Abschnitt E2-2).
 
-gen zur Bekämpfung von Schwall/Sunk-Verhältnissen in Gewässern. Die schwallverursachenden
-
-Kraftwerke müssen darum Massnahmen zu deren Beseitigung/Verminderung prüfen und allenfalls
-
-realisieren.
-
-## 
- 
+## Problemstellung
 
 Im Kanton Glarus werden die Wasserkräfte heute schon intensiv genutzt. Das führt in Einzelfällen zu
 
@@ -7220,13 +5155,10 @@ Landschafts- und Ortsbildschutzes sowie weiterer Schutz- und Nutzungsinteressen 
 
 Verweis auf massgebliche Grundlagen
 
-Bundesgesetz über den Schutz der Gewässer (GSchG) vom 24. Januar 1991, SR 814.20
-
-Bundesgesetz über die Fischerei (BGF) vom 21. Juni 1991, SR 923.0
-
-Bundesgesetz über die Nutzbarmachung der Wasserkräfte (WRG) vom 22. Dezember 1916
-
-Kantonales Amt für Umweltschutz Kt. Glarus (1996): Verzeichnis der Wasserentnahmen im Kanton
+- Bundesgesetz über den Schutz der Gewässer (GSchG) vom 24. Januar 1991, SR 814.20
+- Bundesgesetz über die Fischerei (BGF) vom 21. Juni 1991, SR 923.0
+- Bundesgesetz über die Nutzbarmachung der Wasserkräfte (WRG) vom 22. Dezember 1916
+- Kantonales Amt für Umweltschutz Kt. Glarus (1996): Verzeichnis der Wasserentnahmen im Kanton
 
 E - 17 Abstimmungsanweisung Nr. E2-5/1
 
@@ -7234,13 +5166,9 @@ Der Kanton Glarus bezeichnet Gebiete, in denen aus Gründen des Landschafts- und
 
 a) keine neuen Wasserkraftwerke möglich sind (Ausschlussgebiete) und
 
-b) nur dann neue Wasserfassungen für Wasserkraftwerke erstellt werden können, wenn eine gute Bewertung in
+b) nur dann neue Wasserfassungen für Wasserkraftwerke erstellt werden können, wenn eine gute Bewertung in einer Nachhaltigkeitsbeurteilung vorliegt, der Eingriff als klein bezeichnet werden kann und das Schutzziel
 
-einer Nachhaltigkeitsbeurteilung vorliegt, der Eingriff als klein bezeichnet werden kann und das Schutzziel der
-
-entsprechenden Zone nicht wesentlich beeinträchtigt wird. Diese Gebiete werden im Richtplan eingetragen und
-
-als Vorranggebiete Natur- und Landschaftsschutz bezeichnet.
+der entsprechenden Zone nicht wesentlich beeinträchtigt wird. Diese Gebiete werden im Richtplan eingetragen und als Vorranggebiete Natur- und Landschaftsschutz bezeichnet.
 
 Das Ausschlussgebiet beinhaltet grundsätzlich folgende Teilgebiete:
 
@@ -7249,7 +5177,7 @@ Das Ausschlussgebiet beinhaltet grundsätzlich folgende Teilgebiete:
 - Auengebiete von nationaler Bedeutung
 - Amphibienlaichgebiete von nationaler Bedeutung.
 
-Im Weiteren gilt dies auch für Gewässerstrecken die durch eine rechtskräftige Schutz- und Nutzungsplanung
+Im Weiteren gilt dies auch für Gewässerstrecken, die durch eine rechtskräftige Schutz- und Nutzungsplanung
 
 (SNP) mit einem Nutzungsverzicht belegt sind.
 
@@ -7261,25 +5189,17 @@ Das Vorranggebiet Natur- und Landschaftsschutz beinhaltet grundsätzlich folgend
 
 Im Ausschlussgebiet für neue Wasserkraftanlagen gilt zusätzlich die folgende Festlegung:
 
-- Bei Wasserfassungen für Wasserkraftanlagen mit bestehenden Konzessionen darf bei Umbauten oder
+- Bei Wasserfassungen für Wasserkraftanlagen mit bestehenden Konzessionen darf bei Umbauten oder bei Konzessionserneuerungen die Ausbauwassermenge nicht erhöht und die Restwassermenge nicht redu-
 
-bei Konzessionserneuerungen die Ausbauwassermenge nicht erhöht und die Restwassermenge nicht
-
-reduziert werden.
+ziert werden.
 
 Im Vorranggebiet Natur- und Landschaftsschutz gilt zusätzlich die folgende Festlegung:
 
-- Bei Wasserfassungen für Wasserkraftanlagen mit bestehenden Konzessionen darf bei Umbauten oder
+- Bei Wasserfassungen für Wasserkraftanlagen mit bestehenden Konzessionen darf bei Umbauten oder bei Konzessionserneuerungen die Ausbauwassermenge nicht erhöht und die Restwassermenge nicht redu-
 
-bei Konzessionserneuerungen die Ausbauwassermenge nicht erhöht und die Restwassermenge nicht
+ziert werden, falls nicht eine gute Bewertung in einer Nachhaltigkeitsbeurteilung vorliegt, der Eingriff als klein bezeichnet werden kann und das Schutzziel der entsprechenden Zone nicht wesentlich beeinträchtigt
 
-reduziert werden, falls nicht eine gute Bewertung in einer Nachhaltigkeitsbeurteilung vorliegt, der Ein-
-
-griff als klein bezeichnet werden kann und das Schutzziel der entsprechenden Zone nicht wesentlich
-
-beeinträchtigt wird. Der Kanton Glarus legt die Anforderungen und das einzuhaltende Verfahren für die
-
-Bewertung fest.
+wird. Der Kanton Glarus legt die Anforderungen und das einzuhaltende Verfahren für die Bewertung fest.
 
 Anlagen zur Selbstversorgung von Hütten (Alphütten, Skihütten, etc.) ohne Netzanschluss von maximal 10 kW
 
@@ -7293,15 +5213,13 @@ weltschutz und Energie Konzessionsverfahren
 
 Verweis auf massgebliche Grundlagen
 
-BAFU, BFE, ARE: Empfehlung zur Erarbeitung kantonaler Schutz- und Nutzungsstrategien im Bereich Klein-
+- BAFU, BFE, ARE: Empfehlung zur Erarbeitung kantonaler Schutz- und Nutzungsstrategien im Bereich
 
-wasserkraftwerke; Bern, 2011
+Kleinwasserkraftwerke; Bern, 2011
 
 E - 18 Abstimmungsanweisung Nr. E2-5/2
 
-Der Kanton Glarus bestimmt die einzuhaltenden Anforderungen an Wasserfassungen an der Linth und am
-
-Sernf, um die Schutzziele bezüglich Landschaft, Lebensraum und Biodiversität, speziell der Fischfauna, sicher-
+Der Kanton Glarus bestimmt die einzuhaltenden Anforderungen an Wasserfassungen an der Linth und am Sernf, um die Schutzziele bezüglich Landschaft, Lebensraum und Biodiversität, speziell der Fischfauna, sicher-
 
 zustellen.
 
@@ -7309,31 +5227,22 @@ Folgende Festlegungen sind für die Erteilung von Konzessionen für Wasserkrafta
 
 die Nutzung neuer Wasserstrecken an der Linth und am Sernf anzuwenden:
 
-- Bei neuen Kraftwerken und Ausbauten bestehender Kraftwerke an der Linth und am Sernf werden er-
+- Bei neuen Kraftwerken und Ausbauten bestehender Kraftwerke an der Linth und am Sernf werden erheb-
 
-heblich höhere Restwassermengen verlangt als die Mindestrestwassermenge nach dem Gewässer-
-
-schutzgesetz
+lich höhere Restwassermengen verlangt als die Mindestrestwassermenge nach dem Gewässerschutzgesetz
 
 - Der Kanton Glarus legt die Anforderungen und das einzuhaltende Verfahren fest.
 
 Der Kanton Glarus erstellt für die anstehenden Projekte im Rahmen des Bewilligungsverfahrens und für die
 
-übrigen Wasserstrecken innert 3 Jahren nach Inkrafttreten des Richtplans eine Übersicht über die Anforderun-
+übrigen Wasserstrecken innert 3 Jahren nach Inkrafttreten des Richtplans eine Übersicht über die Anforderungen an die Wasserkraftnutzung an Linth und Sernf. Diese Übersicht gibt Auskunft über die Anforderungen an
 
-gen an die Wasserkraftnutzung an Linth und Sernf. Diese Übersicht gibt Auskunft über die Anforderungen an
-
-die Restwassermengen bei Neukonzessionen oder Konzessionserneuerungen. Für die Festlegung der einzu-
-
-haltenden Restwassermengen erfolgt die Beurteilung und Bewertung des Zustandes des Fliessgewässers an-
+die Restwassermengen bei Neukonzessionen oder Konzessionserneuerungen. Für die Festlegung der einzuhaltenden Restwassermengen erfolgt die Beurteilung und Bewertung des Zustandes des Fliessgewässers an-
 
 hand des Modul-Stufenkonzeptes des BAFU. Dabei kann unterschieden werden zwischen:
 
 - Ohne weitere Auflagen zulässige Restwassermengen
-- Zulässige Restwassermenge für den Fall dass die umweltrechtlichen Auflagen mittels geeigneter Mass-
-
-nahmen ausgeglichen werden
-
+- Zulässige Restwassermenge für den Fall dass die umweltrechtlichen Auflagen mittels geeigneter Massnahmen ausgeglichen werden
 - Zwingende Minimalanforderung an die Restwassermenge.
 
 Diese Übersicht dient dem Kanton als Richtlinie für die Festlegung der Anforderungen im Konzessionsverfah-
@@ -7343,7 +5252,7 @@ ren.
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
 | Festsetzung | Departement Bau und Umwelt, Abteilung Um- | Erstellen der Übersicht der Anfor- |
-| weltschutz und Energie | derungen 3 Jahre nach Inkrafttre- |
+| weltschutz und Energie | derungen: 3 Jahre nach Inkrafttre- |
 
 ten des Richtplans
 
@@ -7353,16 +5262,11 @@ Konzessionsverfahren
 
 E - 19
 
-## " 
- 
+## E3 Abfallbewirtschaftung
 
-## ! $
+## E3-1 Abfallplanung
 
-
-
-## 
-
- 
+## Richtplanaufgabe
 
 Der Kanton ist verpflichtet, die vorgesehenen Standorte der wichtigsten Abfallanlagen insbesondere
 
@@ -7370,9 +5274,7 @@ der Deponien in der Richtplanung auszuweisen und die erforderlichen Nutzungszone
 
 Zudem ist die Abfallwirtschaft des Kantons weiter zu optimieren.
 
-## 
- 
-   
+## Problemstellung / Ausgangslage
 
 Der Kanton ist gemäss Art. 31 USG verpflichtet, eine Abfallplanung zur erstellen und damit den künfti-
 
@@ -7412,28 +5314,20 @@ bewirtschaftung des Kantons ist darin weiter zu optimieren.
 
 Verweis auf massgebliche Grundlagen
 
-Bundesgesetz über den Umweltschutz (USG) vom 7. Oktober 1983 (Stand am 30. Dezember 2003), Art. 31
-
-Technische Verordnung über Abfälle (TVA) vom 10. Dezember 1990 (Stand am 28. März 2000)
+- Bundesgesetz über den Umweltschutz (USG) vom 7. Oktober 1983, Art. 31
+- Technische Verordnung über Abfälle (TVA) vom 10. Dezember 1990
 
 E - 20
 
-## ! %
+## E3-2 Deponien
 
-
-
-
-## 
-
- 
+## Richtplanaufgabe
 
 Der Kanton ist für die Deponieplanung zuständig. Die Standorte der Deponien sind im Richtplan aus-
 
 zuweisen.
 
-## 
- 
-   
+## Problemstellung / Ausgangslage
 
 Gemäss Art. 53a der Technischen Verordnung über Abfälle (TVA) darf die Ablagerung von brennba-
 
@@ -7483,20 +5377,15 @@ nie.
 
 E - 21
 
-## !! 
+## E3-3 Altlasten
 
-
-## 
-
- 
+## Richtplanaufgabe
 
 Altlasten sind mit Schadstoffen belastete Standorte, welche zu Schädigungen der Umwelt führen kön-
 
 nen. Altlasten sind sanierungspflichtig.
 
-## 
- 
-   
+## Problemstellung / Ausgangslage
 
 Der Kanton (Abteilung Umweltschutz und Energie) erfasst sämtliche Altlasten systematisch im Katas-
 
@@ -7530,36 +5419,22 @@ alle Gemeinden
 
 Verweis auf massgebliche Grundlagen
 
-Altlasten-Verordnung (AltlV) Art. 2 und Art. 3 vom 26. August 1998 (Stand am 28. März 2000)
-
-Umweltschutzgesetz (USG) Art. 32 c Abs. 2 vom 7. Oktober 1983 (Stand am 30. Dezember 2003)
+- Altlasten-Verordnung (AltlV) Art. 2 und Art. 3 vom 26. August 1998
+- Umweltschutzgesetz (USG) Art. 32 c Abs. 2 vom 7. Oktober 1983
 
 E - 22
 
-## # 
-!
+## E4 Abbau von Steinen und Erden
 
+## E4-1 Versorgung mit Steinen und Erden
 
-
-## " 
-
- 
-
-
-
-
-
-## 
-
- 
+## Richtplanaufgabe
 
 Die Selbstversorgung mit Rohstoffen ist so weit wie möglich und unter Berücksichtigung von Nutz-
 
 und Schutzinteressen für die nächsten 40-50 Jahre sicherzustellen.
 
-## 
- 
-   
+## Problemstellung / Ausgangslage
 
 Der Kanton Glarus ist reich an Gesteinsvorkommen. Diese kommen vorwiegend in Form von Fels,
 
@@ -7571,15 +5446,17 @@ entnahme Linth.
 
 Die Bedarfsdeckung bei den Baustoffen im Kanton Glarus geschieht heute zu etwa 85% aus einheimi-
 
-schen und zu 15% aus zugeführten Rohstoffen. Für die Bereitstellung aller notwendigen Produkte in
+schen und zu 15% aus zugeführten Rohstoffen. Gleichzeitig werden Baustoffe exportiert. Für die Be-
 
-der erforderlichen Menge ist ein überkantonaler Austausch notwendig. So sind etwa Vorkommen an
+reitstellung aller notwendigen Produkte in der erforderlichen Menge ist ein überkantonaler Austausch
 
-hochwertigem Kies für die Betonherstellung nur spärlich vorhanden. Die Kapazitäten der verschiede-
+notwendig. So sind etwa Vorkommen an hochwertigem Kies für die Betonherstellung nur spärlich vor-
 
-nen Veredelungsbetriebe decken den Eigenbedarf mühelos. Dabei hat die Wiederverwertung von
+handen. Die Kapazitäten der verschiedenen Veredelungsbetriebe decken den Eigenbedarf mühelos.
 
-Sekundärrohstoffen mittels Recycling eine beachtliche Bedeutung erlangt.
+Dabei hat die Wiederverwertung von Sekundärrohstoffen mittels Recycling eine beachtliche Bedeu-
+
+tung erlangt.
 
 Der zukünftige Bedarf wird wie bis anhin durch den Abbau in den grösseren und kleineren Steinbrü-
 
@@ -7595,16 +5472,30 @@ weiter erhöht werden. Die Zufuhr gewisser Baustoffqualitäten, wie hochwertigen
 
 notwendig sein.
 
-Im Kanton Glarus bestehen folgende Abbaugebiete:
+Im Kanton Glarus bestehen folgende grösseren Abbaugebiete:
 
-- Haldengut Mollis
+- Haltengut Mollis
 - Kalkfabrik Netstal
 - Kiesentnahme Linth
 - Bitzi, Matt.
 
-Es sind keine weiteren Standorte geplant.
+Es sind keine weiteren grösseren Standorte geplant.
 
-Richtungsweisende Festlegungen
+Die Kalkfabrik Netstal AG beabsichtigt zur langfristigen Sicherung der Rohstoffreserven eine Erweite-
+
+rung des bestehenden Abbaugebiets Elggis und eine Neuerschliessung des Gebiets Gründen. Die
+
+Dimensionierung und räumliche Ausdehnung wird im Rahmen der weiteren Planungsschritte be-
+
+stimmt.
+
+Die heutige Kiesentnahme im Linthdelta soll aus dem unmittelbaren Deltabereich flussaufwärts ver-
+
+schoben werden. Der neue Standort wird im Rahmen der Nutzungsplanung der Gemeinde Glarus
+
+Nord festgelegt.
+
+E - 23 Richtungsweisende Festlegungen
 
 1\. Die Materialressourcen sind unter den verschiedenen Aspekten von Raumplanung, Umweltschutz, Regio-
 
@@ -7624,7 +5515,7 @@ nungsphase zu formulieren.
 
 ausgewiesen werden.
 
-E - 23 Abstimmungsanweisung Nr. E4-1/1
+Abstimmungsanweisung Nr. E4-1/1
 
 Die Gemeinden bezeichnen, wo dies noch nicht der Fall ist, in ihren Zonenplänen die bewilligten Abbaustand-
 
@@ -7632,34 +5523,42 @@ orte als Abbauzonen.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
-| Festsetzung | Departement Bau und Umwelt, Abteilung Um- | Im Rahmen der nächsten Nut- |
-| weltschutz und Energie, Fachstelle Raument- | zungsplanrevision |
+| Festsetzung | Alle Gemeinden | Im Rahmen der nächsten Nut- |
 
-wicklung
+zungsplanrevision Departement Bau und Umwelt, Abteilung Um-
 
-Alle Gemeinden
+weltschutz und Energie, Fachstelle Raumentwicklung
 
 Verweis auf massgebliche Grundlagen
 
-Kant. Hoch- und Tiefbauamt / Amt für Umweltschutz Kt. Glarus (1992): Abbaukonzept für den Kanton Glarus
+- Kant. Hoch- und Tiefbauamt / Amt für Umweltschutz Kt. Glarus (1992): Abbaukonzept für den Kanton
+
+Glarus
+
+Abstimmungsanweisung Nr. E4-1/2
+
+Erweiterungen bzw. Änderungen bestehender Abbaugebiete sind planungspflichtig. Die weitergehende Interes-
+
+senabwägung und räumliche Abstimmung erfolgt im Rahmen der kommunalen Nutzungsplanungen.
+
+| Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
+|---|---|---|
+| Zwischenergebnis | Gemeinden | Kommunale Nutzungsplanung |
+| Departement Bau und Umwelt, Abteilung | Genehmigung Nutzungsplanung / Fort- |
+| Raumentwicklung und Geoinformation | schreibung Richtplan |
+| Departement Bau und Umwelt, Abteilung | Abbauplanung |
+
+Umweltschutz und Energie
+
+Verweis auf massgebliche Grundlagen
 
 E - 24
 
-## $ %
+## E5 Weitere Raumnutzungen
 
+## E5-1 Militärische Bauten und Anlagen
 
-
- 
-
-## # &'(
-
-
-
-
-
-## 
-
- 
+## Richtplanaufgabe
 
 Der Kanton stimmt seine Planungsinstrumente mit denjenigen des Bundes, namentlich mit dem Sach-
 
@@ -7669,9 +5568,7 @@ Grundlagen für die Beurteilung von Umnutzungsgesuchen für ehemalige militäris
 
 lagen.
 
-## 
- 
-   
+## Problemstellung / Ausgangslage
 
 Im Sachplan Waffen- und Schiessplätze vom 19.8.1998 bestätigt der Bund die Nutzung von drei
 
@@ -7728,32 +5625,20 @@ treten des kantonalen Richtplans
 
 ## Verweis auf massgebliche Grundlagen
 
-E - 25 Sachplan Waffen- und Schiessplätze (SWS) vom 19. August 1998 mit Anpassungen (1999, 2000)
+- Sachplan Waffen- und Schiessplätze (SWS) vom 19. August 1998 mit Anpassungen (1999, 2000)
+- Sachplan Militär (SPM) - Grundsätze, Militärflugplätze, Übersetzstellen, Anpassung 2001 des Sachplans Waffen- und Schiessplätze, 28.2.2001
 
-Sachplan Militär (SPM) - Grundsätze, Militärflugplätze, Übersetzstellen, Anpassung 2001 des Sachplans Waf-
+E - 25
 
-fen- und Schiessplätze, 28.2.2001
+## E5-2 300-Meter-Schiessanlagen von regionaler Bedeutung
 
-E - 26
-
-## # !))& 
-
- 
-
-(
-
-
-## 
-
- 
+## Richtplanaufgabe
 
 Der Bedarf und die Kapazitäten im Bereich des ausserdienstlichen Schiesswesens auf 300-Meter-
 
 Schiessanlagen sollen aufeinander abgestimmt werden.
 
-## 
- 
-   
+## Problemstellung / Ausgangslage
 
 Im Rahmen der LSV (Lärmschutzverordnung) müssen viele Anlagen, die übermässige Lärmbelastun-
 
@@ -7771,13 +5656,10 @@ Folgende 300-Meter-Schiessanlagen werden als Anlagen von regionaler Bedeutung in
 
 nommen:
 
- Gemeinde Mollis: 300-Meter-Anlage Feldbach
-
- Gemeinde Glarus: 300-Meter-Anlage Allmeind
-
- Gemeinde Schwanden: 300-Meter-Anlage Matt
-
- Gemeinde Linthal: 300-Meter-Anlage Rubschen
+- Gemeinde Mollis: 300-Meter-Anlage Feldbach
+- Gemeinde Glarus: 300-Meter-Anlage Allmeind
+- Gemeinde Schwanden: 300-Meter-Anlage Matt
+- Gemeinde Linthal: 300-Meter-Anlage Rubschen
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
@@ -7787,21 +5669,20 @@ Raumentwicklung
 
 Verweis auf massgebliche Grundlagen
 
-Direktion für Landwirtschaft, Wald und Umwelt (1999): Konzept 300-Meter-Schiessanlagen 2002
+- Direktion für Landwirtschaft, Wald und Umwelt (1999): Konzept 300-Meter-Schiessanlagen 2002
+- Regierungsratsbeschluss vom 31. August 1999 (§608) betreffend Sachplan und Konzept 300-Meter-
 
-Regierungsratsbeschluss vom 31. August 1999 (§608) betreffend Sachplan und Konzept 300-Meter-Schiess-
+Schiessanlagen 2002
 
-anlagen 2002
-
-Regierungsratsbeschluss vom 23. März 1999 (§214) betreffend Richtlinie über Beiträge an 300-Meter-
+- Regierungsratsbeschluss vom 23. März 1999 (§214) betreffend Richtlinie über Beiträge an 300-Meter-
 
 Schiessanlagen
 
-Rechtskräftige Entscheide der Direktion Landwirtschaft, Wald und Umwelt betreffend die Lärmsanierung der
+- Rechtskräftige Entscheide der Direktion Landwirtschaft, Wald und Umwelt betreffend die Lärmsanie-
 
-300-Meter-Anlagen in Elm, Matt, Engi, Rüti, Diesbach, Hätzingen, Luchsingen, Haslen, Schwanden, Mollis,
+rung der 300-Meter-Anlagen in Elm, Matt, Engi, Rüti, Diesbach, Hätzingen, Luchsingen, Haslen,
 
-Näfels, Niederurnen, Bilten
+Schwanden, Mollis, Näfels, Niederurnen, Bilten
 
 Abstimmungsanweisung
 
@@ -7816,7 +5697,7 @@ nation und Umsetzung ist Sache der Gemeinden.
 | Vororientierung | Gemeinden Betschwanden, Rüti, Haslen, | Sofort nach Inkrafttreten des kan- |
 | Leuggelbach, Luchsingen | tonalen Richtplans |
 
-E - 27 Abstimmungsanweisung Nr. E5-2/3
+E - 26 Abstimmungsanweisung Nr. E5-2/3
 
 Die Gemeinden im Sernftal (Engi, Matt und Elm) suchen eine gemeinsame Lösung für eine regionale 300-
 
@@ -7828,26 +5709,17 @@ Meter-Schiessanlage.
 
 tonalen Richtplans
 
-E - 28
+E - 27
 
-## #! &
-$
-(
+## E5-3 Mobilfunk-Basisstationen
 
-
-
-
-## 
-
- 
+## Richtplanaufgabe
 
 Der Kanton koordiniert die räumliche Verteilung von Sende-, Empfangs- und Übertragungsanlagen
 
 und stimmt sie auf die Bedürfnisse des Natur-, Landschafts- und Ortsbildschutzes ab.
 
-## 
- 
-   
+## Problemstellung / Ausgangslage
 
 Mit der Liberalisierung der Telekommunikation stellt sich das Problem, dass mehrere Konzessionäre
 
@@ -7865,13 +5737,11 @@ Abstimmungsanweisung
 
 Der Kanton koordiniert die Standorte der Mobilfunk-Basisstationen. Zu diesem Zweck:
 
- erstellt er einen Leitfaden zur Errichtung von Mobilfunk-Basisstationen
+- erstellt er einen Leitfaden zur Errichtung von Mobilfunk-Basisstationen
+- erstellt er eine Liste mit den bereits erstellten sowie den geplanten Mobilfunk-Basisstationen
+- ersucht er die gesuchstellenden Konzessionäre um eine Koordination untereinander zwecks Ausschöp-
 
- erstellt er eine Liste mit den bereits erstellten sowie den geplanten Mobilfunk-Basisstationen
-
- ersucht er die gesuchstellenden Konzessionäre um eine Koordination untereinander zwecks Ausschöpfung
-
-der Mitbenutzung von bereits bestehenden Mobilfunk-Basisstationen.
+fung der Mitbenutzung von bereits bestehenden Mobilfunk-Basisstationen.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
@@ -7886,13 +5756,12 @@ Bis der Leitfaden zur Errichtung von Mobilfunk-Basisstationen erstellt ist, beac
 
 lung von Baubewilligungen folgende Punkte:
 
- Verpflichtung der Betreiber von Mobilfunk-Basisstationen zum allfälligen Antennenrückbau im Falle einer
+- Verpflichtung der Betreiber von Mobilfunk-Basisstationen zum allfälligen Antennenrückbau im Falle einer
 
 Nichtmehrbenutzung.
 
- Vermeidung von freistehenden Antennen im Sinne des Natur- und Landschaftsschutzes.
-
- Im Siedlungsgebiet ist mehreren kleinen Antennen der Vorzug gegenüber wenigen grossen Antennen zu
+- Vermeidung von freistehenden Antennen im Sinne des Natur- und Landschaftsschutzes.
+- Im Siedlungsgebiet ist mehreren kleinen Antennen der Vorzug gegenüber wenigen grossen Antennen zu
 
 geben.
 
@@ -7900,30 +5769,23 @@ geben.
 |---|---|---|
 | Zwischenergebnis | Alle Gemeinden | Baubewilligungsverfahren |
 
-Departement Bau und Umwelt, Fachstelle
-
-Raumentwicklung
+Departement Bau und Umwelt, Fachstelle Raumentwicklung
 
 Verweis auf massgebliche Grundlagen
 
-Verordnung über den Schutz vor nichtionisierender Strahlung (NISV) vom 23. Dezember 1999, SR 814.710
+- Verordnung über den Schutz vor nichtionisierender Strahlung (NISV) vom 23. Dezember 1999, SR 814.710
 
-E - 29
+E - 28
 
-## & 
-'! 
+## E6 Störfallvorsorge
 
-## 
-
- 
+## Richtplanaufgabe
 
 Der Kanton erfasst die Störfallrisiken und schlägt Massnahmen zur Eindämmung übermässiger Risi-
 
 ken vor.
 
-## 
- 
-   
+## Problemstellung / Ausgangslage
 
 Der Katastrophenschutz ist in der Schweiz im Umweltschutzgesetz und in der Störfallverordnung ver-
 
@@ -7945,41 +5807,30 @@ prüft wird, ob raumwirksame oder anderweitige Massnahmen ergriffen werden müss
 
 Die Aufgaben des Kantons bestehen im folgenden aus:
 
- Periodische Überarbeitung des Risikokatasters
-
- Überprüfung des Gefahrenpotentials durch Verkehrswege und Betriebe
-
- Überprüfung raumwirksamer oder anderweitiger Massnahmen zur Eindämmung übermässiger Risiken.
+- Periodische Überarbeitung des Risikokatasters
+- Überprüfung des Gefahrenpotentials durch Verkehrswege und Betriebe
+- Überprüfung raumwirksamer oder anderweitiger Massnahmen zur Eindämmung übermässiger Risiken.
 
 | Abstimmungsstand | Zuständigkeit | Termine / Verfahren |
 |---|---|---|
 | Zwischenergebnis | Kanton | Baubewilligungsverfahren |
 
-Departement Bau und Umwelt, Abteilung Um-
-
-weltschutz und Energie (Liste)
+Departement Bau und Umwelt, Abteilung Umweltschutz und Energie (Liste)
 
 Verweis auf massgebliche Grundlagen:
 
-USG Art. 10 und Störfallverordnung (StFV)
+- USG Art. 10 und Störfallverordnung (StFV)
+- Kantonales Amt für Umweltschutz, Risikokataster Kanton Glarus, 2001
 
-Kantonales Amt für Umweltschutz, Risikokataster Kanton Glarus, 2001
+E - 29
 
-E - 30
+## Anhang: Grundlagenverzeichnis
 
-##  
- 
-
-
-##   
- 
-
+## a) Diverse Grundlagen
 
 Alpenkonvention, Protokoll Verkehr, Version vom 22.10.1999, Art. 11 (Strassenverkehr)
 
-Amt für Landwirtschaft des Kantons Glarus (1998): Überarbeitung des Entwicklungspolitischen
-
-Leitbildes für den Kanton Glarus; Ziele für die Glarner Land- und Alpwirtschaft
+Amt für Landwirtschaft des Kantons Glarus (1998): Überarbeitung des Entwicklungspolitischen Leitbildes für den Kanton Glarus; Ziele für die Glarner Land- und Alpwirtschaft
 
 Amt für Umweltschutz des Kantons Glarus (1996): Abfallplanung Kanton Glarus
 
@@ -7987,33 +5838,23 @@ Amt für Umweltschutz des Kantons Glarus (2001): Massnahmenplan Luftreinhaltung
 
 Amt für Umweltschutz des Kantons Glarus (1992): Gewässerschutzkarten 1:25'000
 
-Antrag betreffend neue Linienführung für die durchgehende Radroute Linthal – Bilten zwischen Glarus
+Antrag betreffend neue Linienführung für die durchgehende Radroute Linthal – Bilten zwischen Glarus (Alpenbrückli) und Netstal (Linthbrücke), 1999
 
-(Alpenbrückli) und Netstal (Linthbrücke), 1999
-
-Arbeitsgemeinschaft Beratender Agronomen AGBA AG (1998): Überprüfung der Landwirtschaftlichen
-
-Prioritätsgebiete im Kanton Glarus
+Arbeitsgemeinschaft Beratender Agronomen AGBA AG (1998): Überprüfung der Landwirtschaftlichen Prioritätsgebiete im Kanton Glarus
 
 Arbeitsgruppe Wildschadenverhütungskonzept (1999): Antrag Ruhegebiete
 
-Baudirektion Kt. Glarus, Fachstelle Raumplanung (1999): Stellungnahme zum Sachplan Infrastruktur
-
-der Luftfahrt SIL (Anhörung der Behörden und der Bevölkerung)
+Baudirektion Kt. Glarus, Fachstelle Raumplanung (1999): Stellungnahme zum Sachplan Infrastruktur der Luftfahrt SIL (Anhörung der Behörden und der Bevölkerung)
 
 Bieger T., Schäfli M. (1999): Business Plan für die Tourismusdestination Glarnerland
 
 Blumer, Ernst (1991): Landesfusswege; Historische Verkehrswege im Glarnerland. 2. Auflage
 
-Bundesamt für Energiewirtschaft (1999): Planung von Windenergieanlagen. Leitfaden für die Schweiz
-
-– Bausteine einer Windenergie-Strategie
+Bundesamt für Energiewirtschaft (1999): Planung von Windenergieanlagen. Leitfaden für die Schweiz – Bausteine einer Windenergie-Strategie
 
 Bundesamt für Energiewirtschaft (1996): Energieplan Leitfaden (im Rahmen von Energie 2000)
 
-Bundesamt für Energiewirtschaft (1996): Windkraft und Landschaftsschutz. Programm „Wind“,
-
-Schlussbericht
+Bundesamt für Energiewirtschaft (1996): Windkraft und Landschaftsschutz. Programm „Wind“, Schlussbericht
 
 Bundesamt für Raumplanung (1989): Bauzonenerhebung
 
@@ -8025,9 +5866,7 @@ Bundesamt für Raumplanung / Eidg. Justiz- und Polizeidepartement (1998): Vademe
 
 Bundesamt für Statistik (1980): Eidgenössische Volkszählung
 
-Bundesamt für Umwelt, Wald und Landschaft / Bundesamt für Raumplanung (1999):
-
-Landschaftskonzept Schweiz
+Bundesamt für Umwelt, Wald und Landschaft / Bundesamt für Raumplanung (1999): Landschaftskonzept Schweiz
 
 Bundesamt für Umwelt, Wald und Landschaft (2001): Korridore für Wildtiere in der Schweiz (S
 
@@ -8035,23 +5874,15 @@ Direktion für Landwirtschaft, Wald und Umwelt (1999): Konzept 300 m-Schiessanla
 
 ECF, Energie-Consult-Fischli (1996): Energie – 2000: Holzfeuerungsanlagen Kanton Glarus
 
-Forschungsgesellschaft für Strassen- und Verkehrswesen (1991): Empfehlungen für Anlagen des
-
-ruhenden Verkehrs (EAR 91), Köln
+Forschungsgesellschaft für Strassen- und Verkehrswesen (1991): Empfehlungen für Anlagen des ruhenden Verkehrs (EAR 91), Köln
 
 Anhang - 1 Hochbauamt Kanton Glarus, Fachstelle Raumplanung (2000): Bauzonenerhebung
 
-Hochschule Rapperswil HSR (1999): Abschätzung der künftigen Bevölkerungsentwicklung der
+Hochschule Rapperswil HSR (1999): Abschätzung der künftigen Bevölkerungsentwicklung der Gemeinden, Grundlage für die Richtplanung Glarus
 
-Gemeinden, Grundlage für die Richtplanung Glarus
+Institut für Verkehrsplanung, Transporttechnik, Strassen- und Eisenbahnbau IVT (1989): ÖV-Konzept Glarnerland.
 
-Institut für Verkehrsplanung, Transporttechnik, Strassen- und Eisenbahnbau IVT (1989): ÖV-Konzept
-
-Glarnerland.
-
-Kant. Hoch- und Tiefbauamt / Amt für Umweltschutz Kt. Glarus (1992): Abbaukonzept für den Kanton
-
-Glarus
+Kant. Hoch- und Tiefbauamt / Amt für Umweltschutz Kt. Glarus (1992): Abbaukonzept für den Kanton Glarus
 
 Kanton Glarus (1988): Richtplanung
 
@@ -8059,17 +5890,11 @@ Kantonale Verkehrskommission (1991): Schlussbericht zum ÖV-Konzept Glarnerland
 
 Kantonale Verkehrskommission (1992): Buskonzept Glarner Unterland
 
-Kantonsforstamt Glarus (1998): Mitbericht zum Antrag der Baudirektion: Überarbeitung des
-
-kantonalen Richtplanes vom 29. März 1988, Zwischenbericht und Bestimmung des
-
-Planungsbüros
+Kantonsforstamt Glarus (1998): Mitbericht zum Antrag der Baudirektion: Überarbeitung des kantonalen Richtplanes vom 29. März 1988, Zwischenbericht und Bestimmung des Planungsbüros
 
 Kantonsforstamt Glarus (1998): Sachplan Naturgefahren – Vorgehenskonzept
 
-Direktion des Innern (1998): Überarbeitung des Entwicklungspolitischen Leitbildes für den Kanton
-
-Glarus
+Direktion des Innern (1998): Überarbeitung des Entwicklungspolitischen Leitbildes für den Kanton Glarus
 
 Kantonsforstamt Glarus (1995): Wildschadenverhütungskonzept
 
@@ -8079,119 +5904,63 @@ Kantonsforstamt Glarus (1996): Ausscheidung Waldfunktionen
 
 Kantonsplanerkonferenz (1994): Energie und Ortsplanung, Arbeitshilfe
 
-Kienast, Felix (1999): Raum für Gewächshäuser und Masthallen: Landschaftsszenarien zum
-
-revidierten Raumplanungsgesetz. In: Neue Zürcher Zeitung vom 4. November 1999.
+Kienast, Felix (1999): Raum für Gewächshäuser und Masthallen: Landschaftsszenarien zum revidierten Raumplanungsgesetz. In: Neue Zürcher Zeitung vom 4. November 1999.
 
 Kümmerly & Frey: Glarnerland Walensee
 
 Kümmerly & Frey: Glarnerland Walensee (Churfirsten – St. Galler Oberland)
 
-Landesfusswege, Gebirgspässe und Landstrassen gemäss Regierungsratsbeschluss vom 16. März
-
-1999
+Landesfusswege, Gebirgspässe und Landstrassen gemäss Regierungsratsbeschluss vom 16. März 1999
 
 Linthebene-Melioration (1994): Landschaftsentwicklungskonzept Linthebene (LEK)
 
-Lüscher, Claude (1999): Belastete Standorte und belastete Böden in der Raumplanung. EJPD/BRP
+Lüscher, Claude (1999): Belastete Standorte und belastete Böden in der Raumplanung. EJPD/BRP (Hrsg.).
 
-(Hrsg.).
+ÖV-Kommission Kt. Glarus (1999): Öffentlicher Verkehr im Glarnerland: Konzepte und Massnahmen für die Fahrplanperiode 2001/2003
 
-ÖV-Kommission Kt. Glarus (1999): Öffentlicher Verkehr im Glarnerland: Konzepte und Massnahmen
-
-für die Fahrplanperiode 2001/2003
-
-Regierungskanzlei des Kt. Glarus (1999): Kanton Glarus, Entwicklung der mittleren Wohnbevölkerung
-
-seit 1990
+Regierungskanzlei des Kt. Glarus (1999): Kanton Glarus, Entwicklung der mittleren Wohnbevölkerung seit 1990
 
 Regierungsrat des Kt. Glarus (1999): Entwicklungspolitisches Leitbild Kanton Glarus
 
 Regierungsrat des Kt. Glarus (1999): Bericht an den Landrat zum Kantonalen Landwirtschafsgesetz
 
-Schweiz. Konferenz der Velobeauftragten SVK (Hrsg.)(1993): Wie Wo Velo – Wegleitung für die
-
-Planung von Veloabstellplätzen
+Schweiz. Konferenz der Velobeauftragten SVK (Hrsg.)(1993): Wie Wo Velo – Wegleitung für die Planung von Veloabstellplätzen
 
 Anhang - 2 Schweizerische Bundesbahnen: Angebotskonzept Bahn 2000 für die Strecke Zürich – Chur
 
 Schweizerische Vogelwarte Sempach (Januar 2000): Wildtierkorridore im Kanton Glarus
 
-Schiesswesen. Konzept und Sachplan 300 m Schiessanlagen 2002, Vorgehen bei der
+Schiesswesen. Konzept und Sachplan 300 m Schiessanlagen 2002, Vorgehen bei der Lärmsanierung, Regierungsrats Beschluss § 608, 31. August 1999
 
-Lärmsanierung, Regierungsrats Beschluss § 608, 31. August 1999
+Vereinigung zur Förderung der Windenergie, suisse éole (2000): 15 gute Gründe für die Windenergie- Nutzung in der Schweiz
 
-Vereinigung zur Förderung der Windenergie, suisse éole (2000): 15 gute Gründe für die Windenergie-
+## b) Gesetzliche Grundlagen, Inventare, Verzeichnisse
 
-Nutzung in der Schweiz
+## Bund
 
-## 
-
-##  
-
-
- 
-
-  
-
-
-
-## 
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
+Bundesgesetze (geordnet nach den Nummern der Systematischen Sammlung des Bundesrechts)
 
 Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966, SR 451
 
 Verordnung über den Natur- und Heimatschutz vom 16. Januar 1991, SR 451.1
 
-Verordnung über das Bundesinventar der Landschaften und Naturdenkmäler (VBLN) vom 10.8.1977,
+Verordnung über das Bundesinventar der Landschaften und Naturdenkmäler (VBLN) vom 10.8.1977, SR 451.11
 
-SR 451.11
+Verordnung vom 28. Oktober 1992 über den Schutz der Auengebiete von nationaler Bedeutung (Auenverordnung), SR 451.31
 
-Verordnung vom 28. Oktober 1992 über den Schutz der Auengebiete von nationaler Bedeutung
+Verordnung über den Schutz der Hoch- und Übergangsmoore von nationaler Bedeutung (Hochmoorverordnung) vom 21.1.1991, SR 451.32
 
-(Auenverordnung), SR 451.31
+Verordnung über den Schutz der Flachmoore von nationaler Bedeutung (Flachmoorverordnung) vom 7.9.1994, SR 451.33
 
-Verordnung über den Schutz der Hoch- und Übergangsmoore von nationaler Bedeutung
+Verordnung über den Schutz der Amphibienlaichgebiete von nationaler Bedeutung vom 15. Juni 2001, SR 451.34
 
-(Hochmoorverordnung) vom 21.1.1991, SR 451.32
+Verordnung über den Schutz der Moorlandschaften von besonderer Schönheit und von nationaler Bedeutung (Moorlandschaftsverordnung) vom 1.5.1996, SR 451.35
 
-Verordnung über den Schutz der Flachmoore von nationaler Bedeutung (Flachmoorverordnung) vom
+Bundesgesetz über den Schutz der Kulturgüter bei bewaffneten Konflikten vom 6. Oktober 1966, SR 520.3
 
-7.9.1994, SR 451.33
+Verordnung über den Schutz der Kulturgüter bei bewaffneten Konflikten vom 17. Oktober 1984, SR 520.31
 
-Verordnung über den Schutz der Amphibienlaichgebiete von nationaler Bedeutung vom 15. Juni 2001,
-
-SR 451.34
-
-Verordnung über den Schutz der Moorlandschaften von besonderer Schönheit und von nationaler
-
-Bedeutung (Moorlandschaftsverordnung) vom 1.5.1996, SR 451.35
-
-Bundesgesetz über den Schutz der Kulturgüter bei bewaffneten Konflikten vom 6. Oktober 1966, SR
-
-520.3
-
-Verordnung über den Schutz der Kulturgüter bei bewaffneten Konflikten vom 17. Oktober 1984, SR
-
-520.31
-
-Bundesgesetz über die Raumplanung (RPG) vom 22. Juni 1979, SR 700 (inkl. Änderung vom 20.
-
-März 1998)
+Bundesgesetz über die Raumplanung (RPG) vom 22. Juni 1979, SR 700 (inkl. Änderung vom 20. März 1998)
 
 Bundesgesetz über die Landwirtschaft (LwG) vom 29. April 1998
 
@@ -8219,58 +5988,35 @@ Technische Verordnung über Abfälle (TVA) vom 10. Dezember 1990, SR 814.600
 
 Verordnung über die Sanierung von belasteten Standorten (AltlV) vom 26. August 1998, SR 814.680
 
-Verordnung über den Schutz vor nichtionisierender Strahlung (NISV) vom 23. Dezember 1999, SR
+Verordnung über den Schutz vor nichtionisierender Strahlung (NISV) vom 23. Dezember 1999, SR 814.710
 
-814.710
+Bundesgesetz über den Wald (Waldgesetz, WaG) vom 4. Oktober 1991, SR 921.0 Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (JSG) vom 20. Juni 1986, SR 922
 
-Bundesgesetz über den Wald (Waldgesetz, WaG) vom 4. Oktober 1991, SR 921.0
+Verordnung über die eidgenössischen Jagdbanngebiete (VEJ) vom 30. September 1991, SR 922.31 Bundesgesetz über die Fischerei (BGF) vom 21. Juni 1991, SR 923
 
-Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (JSG) vom 20. Juni
+Bundesinventare
 
-1986, SR 922
-
-Verordnung über die eidgenössischen Jagdbanngebiete (VEJ) vom 30. September 1991, SR 922.31
-
-Bundesgesetz über die Fischerei (BGF) vom 21. Juni 1991, SR 923
-
-
-
-
-vgl. Verordnungen zu den Bundesinventaren der Landschaften und Naturdenkmäler, der
-
-Moorlandschaften, der Amphibienlaichgebiete, der Flachmoore, der Hoch- und
-
-Übergangsmoore und der Auengebiete von nationaler Bedeutung
+vgl. Verordnungen zu den Bundesinventaren der Landschaften und Naturdenkmäler, der Moorlandschaften, der Amphibienlaichgebiete, der Flachmoore, der Hoch- und Übergangsmoore und der Auengebiete von nationaler Bedeutung
 
 Inventar der schützenswerten Ortsbilder der Schweiz (ISOS)
 
-Schweizerisches Inventar der Kulturgüter von nationaler und regionaler Bedeutung vom 23. März
+Schweizerisches Inventar der Kulturgüter von nationaler und regionaler Bedeutung vom 23. März 1988 (vom Bundesrat genehmigt am 15. Februar 1995)
 
-1988 (vom Bundesrat genehmigt am 15. Februar 1995)
-
-
-
+Sachpläne Bund
 
 Bundesamt für Sport: Nationales Sportanlagenkonzept NASAK, 23. Oktober 1996
 
-Bundesamt für Zivilluftfahrt / Bundesamt für Raumplanung: Sachplan Infrastruktur der Luftfahrt SIL,
+Bundesamt für Zivilluftfahrt / Bundesamt für Raumplanung: Sachplan Infrastruktur der Luftfahrt SIL, Teilbeschluss vom 18. Oktober 2000
 
-Teilbeschluss vom 18. Oktober 2000
-
-Eidg. Departement für Verteidigung, Bevölkerungsschutz und Sport: Sachplan Waffen- und
-
-Schiessplätze, 19.8.1998
+Eidg. Departement für Verteidigung, Bevölkerungsschutz und Sport: Sachplan Waffen- und Schiessplätze, 19.8.1998
 
 Bundesamt für Landwirtschaft: Sachplan Fruchtfolgeflächen vom 8. April 1992
 
 Bundesamt für Verkehr: Sachplan Alptransit, 30. April 1996
 
+Kanton
 
-
-
-
-
- 
+Kantonale Gesetze
 
 Gesetz über den Natur- und Heimatschutz 1971 (IV G/1)
 
@@ -8294,36 +6040,21 @@ Gesetz über den öffentlichen Verkehr (öV-Gesetz), 1996 (VII D/6/1)
 
 Neues Eisenbahngesetz, 1996
 
-Einführungsgesetz zum Bundesgesetz über den Wald (Kantonales Waldgesetz, WaG), 1995 (IX
+Einführungsgesetz zum Bundesgesetz über den Wald (Kantonales Waldgesetz, WaG), 1995 (IX E/1/1)
 
-E/1/1)
+Einführungsgesetz zum Bundesgesetz über die Landwirtschaft (Kantonales Landwirtschaftsgesetz) vom 7. Mai 2000
 
-Einführungsgesetz zum Bundesgesetz über die Landwirtschaft (Kantonales Landwirtschaftsgesetz)
-
-vom 7. Mai 2000
-
-Verordnung über die Produktion und den Absatz landwirtschaftlicher Erzeugnisse, die
-
-Viehversicherung sowie die Bewirtschaftung der Alpen und von Brachland (Land- und
-
-Alpwirtschaftsverordnung) vom 12. September 2000
+Verordnung über die Produktion und den Absatz landwirtschaftlicher Erzeugnisse, die Viehversicherung sowie die Bewirtschaftung der Alpen und von Brachland (Land- und Alpwirtschaftsverordnung) vom 12. September 2000
 
 Kantonales Jagdgesetz vom 6. Mai 1979
 
 Energiegesetz, 2000
 
+Kantonale Verzeichnisse
 
- 
+Direktion für Landwirtschaft, Wald und Umwelt des Kanton Glarus (Stand 1. Juni 1999): Verzeichnis der Landschaften von regionaler Bedeutung im Kanton Glarus (Kantonales Landschaftsverzeichnis)
 
-Direktion für Landwirtschaft, Wald und Umwelt des Kanton Glarus (Stand 1. Juni 1999): Verzeichnis
-
-der Landschaften von regionaler Bedeutung im Kanton Glarus (Kantonales
-
-Landschaftsverzeichnis)
-
-Kantonales Amt für Umweltschutz Kt. Glarus (1996): Verzeichnis der Wasserentnahmen im Kanton
-
-Glarus
+Kantonales Amt für Umweltschutz Kt. Glarus (1996): Verzeichnis der Wasserentnahmen im Kanton Glarus
 
 Kantonales Amt für Umweltschutz Kt. Glarus (2003): Kantonales Biotopverzeichnis
 
@@ -8343,73 +6074,69 @@ Anhang - 5
 
 ### Res.
 
-### Res. (ha) %
+### Res. (ha) % 34.8 19% 21.8 31% 0.0 0% 0.1 14% 0.0 0% 7.8 59% 2.4 14% 1.7 35% 7.1 29% 2.7 29% 6.0 9% 1.1 9% 0.2 22% 2.8 7% 1.9 21% 7.0 14% 0.0 0% 0.2 67% 0.2 20% 0.3 3% 0.1 50% 0.2 13% 0.0 0% 0.2 14% 0.5 24% 0.0 0% 0.9 45% 0.0 0% 0.4 18% 1.0 33% 0.0 0% 0.9 24% 2.1 16%
 
-### 34.8 19%
+### Nr. S1-3/1
 
-### 21.8 31% 0.0 0% 0.1 14% 0.0 0% 7.8 59% 2.4 14% 1.7 35% 7.1 29% 2.7 29%
+### Nr. S1-3/2
 
-### 6.0 9% 1.1 9% 0.2 22% 2.8 7% 1.9 21%
+### Abstimmungsanweisung (vom Bundesrat am 16.4.2008 nicht genehmigt)
 
-### 7.0 14% 0.0 0% 0.2 67% 0.2 20% 0.3 3% 0.1 50% 0.2 13% 0.0 0% 0.2 14% 0.5 24% 0.0 0% 0.9 45% 0.0 0% 0.4 18% 1.0 33% 0.0 0% 0.9 24% 2.1 16%
+### Nr. S1-4/1
 
-#### Nr. S1-3/1
+### Die Gemeinden stellen im Rahmen der Nutzungsplanung Landschaften und Bauten als Einheit unter Schutz sofern die Bauten in folgenden Landschaften stehen und für deren Ausstattung typisch und wichtig sind:
 
-#### Nr. S1-3/2
+### Der besondere Charakter der Landschaft ist vom Bestand der Bauten abhängig. Somit sind Landschaft und Bauten aufgrund ihres funktionalen Zusammenhangs schützenswert. Die Bauten müssen zudem folgende Kriterien erfüllen:
 
-#### Abstimmungsanweisung (vom Bundesrat am 16.4.2008 nicht genehmigt)
+### Mit Abschluss des Nutzungsplanverfahrens sollen die unter Schutz gestellten Bauten und Landschaften in einem Verzeichnis erfasst werden. Abstimmungsstand Festsetzung
 
-#### Nr. S1-4/1
+### Verweis auf massgebliche Grundlagen RPG Art. 24d; RPV Art. 39 Abs. 2
 
-#### Die Gemeinden stellen im Rahmen der Nutzungsplanung Landschaften und Bauten als Einheit unter Schutz sofern die Bauten in folgenden Landschaften stehen und für deren Ausstattung typisch und wichtig sind:
+### Abstimmungsanweisung (vom Bundesrat am 16.4.2008 nicht genehmigt)
 
-#### Der besondere Charakter der Landschaft ist vom Bestand der Bauten abhängig. Somit sind Landschaft und Bauten aufgrund ihres funktionalen Zusammenhangs schützenswert. Die Bauten müssen zudem folgende Kriterien erfüllen:
+### Nr. S1-4/2 Bis zum Vorliegen der Verzeichnisse prüft der Kanton im Rahmen des Baubewilligungsverfahrens die Erfüllung der Grundsätze zur Unterschutzstellung der Bauten. Abstimmungsstand Festsetzung
 
-#### Mit Abschluss des Nutzungsplanverfahrens sollen die unter Schutz gestellten Bauten und Landschaften in einem Verzeichnis erfasst werden. Abstimmungsstand Festsetzung
+### Verweis auf massgebliche Grundlagen RPG Art. 24d; RPV Art. 39 Abs. 2 und 3
 
-#### Verweis auf massgebliche Grundlagen RPG Art. 24d; RPV Art. 39 Abs. 2
+### Nr. S2-2/1
 
-#### Abstimmungsanweisung (vom Bundesrat am 16.4.2008 nicht genehmigt)
+### Nr. S3-5/1
 
-#### Nr. S1-4/2 Bis zum Vorliegen der Verzeichnisse prüft der Kanton im Rahmen des Baubewilligungsverfahrens die Erfüllung der Grundsätze zur Unterschutzstellung der Bauten. Abstimmungsstand Festsetzung
+### Nr. S3-6/1
 
-#### Verweis auf massgebliche Grundlagen RPG Art. 24d; RPV Art. 39 Abs. 2 und 3
+### Nr. V1-2/1
 
-#### Nr. S2-2/1
+### Nr. V1-2/2
 
-#### Nr. S3-5/1
+### Nr. V1-2/3
 
-#### Nr. S3-6/1
+### Nr. V1-3/1
 
-#### Nr. V1-2/1
+### Nr. V1-4/1
 
-#### Nr. V1-2/2
+### Nr. V2-4/1
 
-#### Nr. V1-2/3
+### Nr. V2-5/1
 
-#### Nr. V1-3/1
+### Nr. V3-2/1
 
-#### Nr. V1-4/1
+### Nr. V3-3/1
 
-#### Nr. V2-4/1
+### Nr. V4-1/1
 
-#### Nr. V2-5/1
+### Nr. V4-2/1
 
-#### Nr. V3-2/1
+### Nr. V4-2/2
 
-#### Nr. V3-3/1
+### Nr. V6-1/1
 
-#### Nr. V4-1/1
+### Nr. L1-1/1
 
-#### Nr. V4-2/1
+### 26.6 11.0 2.7 12.5 7.0 53.8 3.7 4.2 7.1 9.7 10.8 9.1 17.0 39.7 7.8 4.3 0.9 3.5 1.7 1.6 17.0 3.8 255.5 6.2 10.5 16.7
 
-#### Nr. V4-2/2
+### 4.0 5.7 36.5 20.0 66.1 8.5 8.5
 
-#### Nr. V6-1/1
-
-#### Nr. L1-1/1
-
-#### Nr. L1-3/1
+### 272.2 74.6
 
 #### Nr. L3-2/1
 
@@ -8428,10 +6155,6 @@ Anhang - 5
 #### Nr. E2-2/1
 
 #### Nr. E2-3/1
-
-#### Nr. E2-4/3
-
-#### Nr. E2-4/4
 
 #### Nr. E3-3/1
 
