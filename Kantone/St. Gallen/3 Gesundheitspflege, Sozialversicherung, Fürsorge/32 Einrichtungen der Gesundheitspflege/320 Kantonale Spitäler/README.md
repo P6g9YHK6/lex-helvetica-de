@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [320.41](320.41%20Verordnung%20%C3%BCber%20die%20Besoldung%20der%20Kader%C3%A4rztinnen%20und%20Kader%C3%A4rzte%20%28VBK%29.md) | Verordnung über die Besoldung der Kaderärztinnen und Kaderärzte | VBK | 2007-01-01 | 2012-01-01 |
 | [320.5](320.5%20Gesetz%20%C3%BCber%20die%20Psychiatrieverbunde%20%28GPV%29.md) | Gesetz über die Psychiatrieverbunde | GPV | 2012-01-01 | 2016-06-01 ([SG 2016-049](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1635/pdf_file)) |
 | [320.50](320.50%20Statut%20der%20Psychiatrieverbunde%20%28SPV%29.md) | Statut der Psychiatrieverbunde | SPV | 2012-01-01 | 2012-01-01 |
+| [320.51](320.51%20Taxordnung%20der%20Psychiatrieverbunde%20des%20Kantons%20St.Gallen.md) | Taxordnung der Psychiatrieverbunde des Kantons St.Gallen |  | 2016-06-01 | 2016-06-01 ([SG 2016-061](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1647/pdf_file)) |
