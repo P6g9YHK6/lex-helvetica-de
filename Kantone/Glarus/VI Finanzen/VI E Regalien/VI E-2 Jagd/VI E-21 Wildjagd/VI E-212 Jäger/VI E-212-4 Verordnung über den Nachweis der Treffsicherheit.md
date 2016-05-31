@@ -4,7 +4,7 @@ nr: "VI E/212/4"
 title: "Verordnung über den Nachweis der Treffsicherheit"
 short: "Treffsicherheitsnachweisverordnung, TsNwV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.212.4"
-version_date: "2016-01-01"
+version_date: "2016-06-01"
 type: "Verordnung"
 adopted: "2015-10-20"
 in_force_since: "2016-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Treffsicherheitsnachweisverordnung, TsNwV)
 
-Vom 20.10.2015 (Stand 01.01.2016)
+Vom 20.10.2015 (Stand 01.06.2016)
 
 Der Regierungsrat,
 
@@ -63,9 +63,9 @@ verordnet:
 
 <sup>1</sup> Nachweise können nur auf Schiessanlagen erfüllt werden, die auf der Liste der «Jagd- und Fischereiverwalterkonferenz» (JFK-CSF-CCP) aufgeführt sind.
 
-<sup>2</sup> Im Kanton Glarus können Nachweise nur auf den Schiessanlagen «Klöntal» und «Äschen Oberseetal» erfüllt werden.
+<sup>2</sup> Die Abteilung Jagd und Fischerei bestimmt die Schiessanlagen im Kanton Glarus, welche auf der Liste der «Jagd- und Fischereiverwalterkonferenz» (JFK-CSF-CCP) aufgeführt werden. Sie berücksichtigt hierbei die Eignung der Anlagen.
 
-<sup>3</sup> Die Abteilung Jagd und Fischerei kann in besonderen Fällen weitere Schiessanlagen anerkennen. Die Anerkennung ist zu befristen, gilt längstens jedoch für das laufende Kalenderjahr.
+<sup>3</sup> …
 
 ## Art. 6 Ausweispflicht <a id="art-6"></a>
 
@@ -84,3 +84,5 @@ SBE 2015 44
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 20.10.2015 | 01.01.2016 | Erlass | Erstfassung | SBE 2015 44 |
+| 10.05.2016 | 01.06.2016 | Art. 5 Abs. 2 | geändert | SBE 2016 08 |
+| 10.05.2016 | 01.06.2016 | Art. 5 Abs. 3 | aufgehoben | SBE 2016 08 |
