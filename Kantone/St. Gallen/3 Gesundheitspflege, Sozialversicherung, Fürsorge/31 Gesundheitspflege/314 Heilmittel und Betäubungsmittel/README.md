@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [314.3](314.3%20Heilmittelverordnung.md) | Heilmittelverordnung |  | 1996-07-01 | 2014-01-01 ([SG 2014-013](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1432/pdf_file)) |
+| [314.3](314.3%20Heilmittelverordnung.md) | Heilmittelverordnung |  | 1996-07-01 | 2016-06-01 ([SG 2016-046](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1632/pdf_file)) |
 | [314.5](314.5%20Vollzugsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Bet%C3%A4ubungsmittel%20%28VBetmG%29.md) | Vollzugsverordnung zur Bundesgesetzgebung über die Betäubungsmittel | VBetmG | 1996-01-15 | 1996-01-15 |
 | [314.52](314.52%20Verordnung%20%C3%BCber%20die%20Meldepflicht%20bei%20Anbau%20von%20Hanf.md) | Verordnung über die Meldepflicht bei Anbau von Hanf |  | 2010-01-01 | 2011-06-21 |
