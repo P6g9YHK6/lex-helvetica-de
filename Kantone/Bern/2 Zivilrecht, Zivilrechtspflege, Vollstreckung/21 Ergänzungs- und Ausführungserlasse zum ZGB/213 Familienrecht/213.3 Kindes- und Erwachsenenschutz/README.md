@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [213.316](213.316%20Gesetz%20%C3%BCber%20den%20Kindes-%20und%20Erwachsenenschutz%20%28KESG%29.md) | Gesetz über den Kindes- und Erwachsenenschutz | KESG | 2004-03-01 | 2014-01-01 |
+| [213.316](213.316%20Gesetz%20%C3%BCber%20den%20Kindes-%20und%20Erwachsenenschutz%20%28KESG%29.md) | Gesetz über den Kindes- und Erwachsenenschutz | KESG | 2004-03-01 | 2016-06-01 ([BE 16-035](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2851/pdf_file)) |
 | [213.316.1](213.316.1%20Verordnung%20%C3%BCber%20den%20Kindes-%20und%20Erwachsenenschutz%20%28KESV%29.md) | Verordnung über den Kindes- und Erwachsenenschutz | KESV | 2013-01-01 | 2014-03-01 |
 | [213.318](213.318%20Verordnung%20%C3%BCber%20die%20Zusammenarbeit%20der%20kommunalen%20Dienste%20mit%20den%20Kindes%E2%80%A6%20%28ZAV%29.md) | Verordnung über die Zusammenarbeit der kommunalen Dienste mit den Kindes- und Erwachsenenschutzbehörden und die Abgeltung der den Gemeinden anfallenden Aufwendungen | ZAV | 2013-01-01 | 2013-01-01 |
 | [213.321](213.321%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20Oberwaisenkammer%20%28OWKV%29.md) | Verordnung über die Organisation der Oberwaisenkammer | OWKV | 2005-06-01 | 2013-01-01 |
