@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -13,7 +13,6 @@
 | [531.14](531.14%20Verordnung%20%C3%BCber%20die%20Alarmorganisation%20in%20Friedenszeiten.md) | Verordnung über die Alarmorganisation in Friedenszeiten |  | 2003-10-01 | 2011-08-01 |
 | [531.16](531.16%20Vereinbarung%20zwischen%20den%20Kantonen%20%C3%BCber%20die%20interkantonale%20Hilfeleistung%20durch%20den%20Zivilschutz%20bei%E2%80%A6.md) | Vereinbarung zwischen den Kantonen über die interkantonale Hilfeleistung durch den Zivilschutz bei Katastrophen und in Notlagen |  | 2005-06-16 | 2005-06-16 ([ZG 28/137](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/142/pdf_file)) |
 | [531.17](531.17%20Verwaltungsvereinbarung%20betreffend%20gemeinsamer%20Durchf%C3%BChrung%E2%80%A6%20%28Ausbildungsvereinbarung%20Zivilschutz%29.md) | Verwaltungsvereinbarung betreffend gemeinsamer Durchführung der Grund-, Kader- und Spezialistenausbildung im Zivilschutz | Ausbildungsvereinbarung Zivilschutz | 2005-01-01 | 2005-01-01 ([ZG 28/59](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/64/pdf_file)) |
-| [531.912](531.912%20Vollziehungsverordnung%20zum%20Kantonsratsbeschluss%20betreffend%20Versorgung%20der%20Zivilbev%C3%B6lkerung%E2%80%A6.md) | Vollziehungsverordnung zum Kantonsratsbeschluss betreffend Versorgung der Zivilbevölkerung mit Verbandmaterial für den Kriegsfall |  | 1999-01-01 | 1999-01-01 |
 | [531.14-A1](531.14-A1%20Verordnung%20%C3%BCber%20die%20Alarmorganisation%20in%20Friedenszeiten%20%28Anhang%201%20-%20Radioaktivit%C3%A4t%29.md) | Verordnung über die Alarmorganisation in Friedenszeiten (Anhang 1: Radioaktivität) |  | 2003-10-01 | 2003-10-01 ([ZG 27/204](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/864/pdf_file)) |
 | [531.14-A2](531.14-A2%20Verordnung%20%C3%BCber%20die%20Alarmorganisation%20in%20Friedenszeiten%20%28Anhang%202%20-%20Chemie-Alarm%29.md) | Verordnung über die Alarmorganisation in Friedenszeiten (Anhang 2: Chemie-Alarm) |  | 2003-10-01 | 2003-10-01 ([ZG 27/204](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/864/pdf_file)) |
 | [531.14-A3](531.14-A3%20Verordnung%20%C3%BCber%20die%20Alarmorganisation%20in%20Friedenszeiten%20%28Anhang%203%20-%20Ablaufschema%20Unbekannter%E2%80%A6.md) | Verordnung über die Alarmorganisation in Friedenszeiten (Anhang 3: Ablaufschema Unbekannter Sirenen-Alarm / Fehlalarm) |  | 2003-10-01 | 2003-10-01 ([ZG 27/204](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/864/pdf_file)) |
