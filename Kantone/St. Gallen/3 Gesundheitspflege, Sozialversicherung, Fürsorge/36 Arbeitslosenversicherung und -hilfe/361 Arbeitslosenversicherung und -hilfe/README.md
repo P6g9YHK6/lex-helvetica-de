@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [361.0](361.0%20Gesetz%20%C3%BCber%20Arbeitslosenversicherung%20und%20Arbeitsvermittlung%20%28ALVG%29.md) | Gesetz über Arbeitslosenversicherung und Arbeitsvermittlung | ALVG | 1994-04-01 | 2008-01-22 |
-| [361.11](361.11%20Verordnung%20%C3%BCber%20Arbeitslosenversicherung%20und%20Arbeitsvermittlung.md) | Verordnung über Arbeitslosenversicherung und Arbeitsvermittlung |  | 1999-07-01 | 2013-01-01 |
+| [361.11](361.11%20Verordnung%20%C3%BCber%20Arbeitslosenversicherung%20und%20Arbeitsvermittlung.md) | Verordnung über Arbeitslosenversicherung und Arbeitsvermittlung |  | 1999-07-01 | 2016-06-01 ([SG 2016-067](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1653/pdf_file)) |
 | [361.12](361.12%20Grossratsbeschluss%20%C3%BCber%20Staatsbeitr%C3%A4ge%20an%20arbeitsmarktliche%20Projekte%20der%20Sozialhilfe.md) | Grossratsbeschluss über Staatsbeiträge an arbeitsmarktliche Projekte der Sozialhilfe |  | 2001-04-05 | 2001-04-05 |
