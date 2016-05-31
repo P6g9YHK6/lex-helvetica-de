@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [811.12](811.12%20Verordnung%20%C3%BCber%20die%20%C3%B6ffentlichen%20B%C3%A4der%20%28B%C3%A4derverordnung%29.md) | Verordnung über die öffentlichen Bäder | Bäderverordnung | 2003-03-01 | 2016-01-01 |
 | [811.13](811.13%20Verordnung%20%C3%BCber%20die%20Gesundheitsfachpersonen.md) | Verordnung über die Gesundheitsfachpersonen |  | 2008-01-01 | 2016-01-01 |
 | [811.14](811.14%20Verordnung%20%C3%BCber%20die%20Heimaufsicht%20%28Heimverordnung%29.md) | Verordnung über die Heimaufsicht | Heimverordnung | 2008-01-01 | 2016-01-01 |
+| [811.15](811.15%20Vereinbarung%20%C3%BCber%20die%20Einsetzung%20der%20Ethikkommission%20Ostschweiz%20%28EKOS%29.md) | Vereinbarung über die Einsetzung der Ethikkommission Ostschweiz | EKOS | 2016-06-01 | 2016-06-01 |
