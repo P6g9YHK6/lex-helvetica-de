@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII A/1/2"
 title: "Richtplan des Kantons Glarus 2004"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-A.1.2"
-version_date: "2012-10-24"
+version_date: "2016-06-01"
 type: "Anderes"
 adopted: "2018-10-30"
 in_force_since: "1988-12-14"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Richtplan des Kantons Glarus 2004
 
-Vom 18.12.2007 (Stand 24.10.2012)
+Vom 18.12.2007 (Stand 01.06.2016)
 
 Der Regierungsrat,
 
@@ -62,6 +62,23 @@ erlässt:
 - b. Im Rahmen der nächsten Richtplananpassung sind die Trockenwiesen und -weiden von nationaler Bedeutung (TWW) in der Abstimmungsanweisung Nr. E2-4/5 unter Buchstabe c) «Grundsätzlich nicht zulässig sind Freiflächenanlagen in folgenden Teilgebieten» aufzunehmen. Des Weiteren sind die für die räumliche Abstimmung wichtigen Inhalte aus der thematischen Karte «Energie» in die Richtplankarte aufzunehmen.
 - c. Im Rahmen der weiteren Planung hat der Kanton dafür zu sorgen, dass die Interessen der Nachbarkantone Schwyz und St. Gallen bzw. der Region Zürich-Linth bei der Planung von Windenergiestandorten berücksichtigt werden. In Bezug auf die zukünftige Nutzung von Grundwasser im Positivgebiet Wärmenutzung, welches an die Gemeinde Reichenburg angrenzt, fordert der Bund den Kanton Glarus auf, sich mit dem Kanton Schwyz abzusprechen.
 
+## Ziff. 7
+
+<sup>1</sup> Der Regierungsrat hat die Anpassung der Kapitel L1-3, L5-1 und E4-1 des kantonalen Richtplans Glarus 2004 am 3. März 2015 erlassen.
+
+## Ziff. 8
+
+<sup>1</sup> Der Landrat hat die Richtplananpassung am 26. August 2015 genehmigt.
+
+## Ziff. 9
+
+<sup>1</sup> Die Anpassung der Kapitel L1-3, L5-1 und E4-1 des kantonalen Richtplans Glarus 2004 wurde vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) am 26. Mai 2016 unter Vorbehalten genehmigt (siehe auch Hinweise im Richtplan):
+
+- a. Gestützt auf den Prüfungsbericht des Bundesamtes für Raumentwicklung (ARE) vom 17. Mai 2016 wird die Richtplananpassung 2015 mit den Vorbehalten in den Buchstaben b–d genehmigt.
+- b. Kapitel L1-3 Fruchtfolgeflächen: Die FFF im Gebiet Nr. 30 «Bodenwald» verbleiben im FFF-Inventar. Der Kanton sorgt dafür, dass das FFF-Inventar unter dieser Bezeichnung öffentlich einsehbar und die Bewirtschaftung sichergestellt ist. Die Abstimmungsanweisung Nr. L1-3 ist im Rahmen der nächsten Richtplananpassung zu präzisieren: Bei der Beanspruchung von Fruchtfolgeflächen ist eine umfassende Interessenabwägung vorzunehmen und im Falle von Einzonungen Artikel 30 Absatz 1bis RPV anzuwenden.
+- c. Kapitel E4-1 Versorgung mit Steinen und Erden. Abstimmungsanweisung Nr. E4-1/2: Der Kanton trägt die Verantwortung dafür, dass Erweiterungen von Abbaustellen mit gewichtigen Auswirkungen auf Raum und Umwelt im Sinne von Artikel 8 Absatz 2 RPG dem Bund im Rahmen einer Richtplananpassung rechtzeitig zur Prüfung und Genehmigung eingereicht werden.
+- d. Im Zusammenhang mit der Erarbeitung des SIL-Objektblatts für den Flugplatz Mollis nimmt der Kanton eine Richtplananpassung vor, die insbesondere die Rahmenbedingungen für die vorgesehenen Arbeitsplatzgebiete schafft.
+
 SBE III/6 465
 
 ## Änderungstabelle - Nach Beschluss
@@ -80,3 +97,6 @@ SBE III/6 465
 | 04.09.2012 | 24.10.2012 | Ziff. 4 | eingefügt | SBE 2016 20 |
 | 04.09.2012 | 24.10.2012 | Ziff. 5 | eingefügt | SBE 2016 20 |
 | 04.09.2012 | 24.10.2012 | Ziff. 6 | eingefügt | SBE 2016 20 |
+| 03.03.2015 | 01.06.2016 | Ziff. 7 | eingefügt | SBE 2016 21 |
+| 03.03.2015 | 01.06.2016 | Ziff. 8 | eingefügt | SBE 2016 21 |
+| 03.03.2015 | 01.06.2016 | Ziff. 9 | eingefügt | SBE 2016 21 |
