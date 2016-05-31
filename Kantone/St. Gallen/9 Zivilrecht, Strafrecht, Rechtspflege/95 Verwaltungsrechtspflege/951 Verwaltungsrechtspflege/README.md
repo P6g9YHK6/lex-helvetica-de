@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [951.1](951.1%20Gesetz%20%C3%BCber%20die%20Verwaltungsrechtspflege%20%28VRP%29.md) | Gesetz über die Verwaltungsrechtspflege | VRP | 2005-01-01 | 2016-04-01 ([SG 2015-063](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1559/pdf_file)) |
+| [951.1](951.1%20Gesetz%20%C3%BCber%20die%20Verwaltungsrechtspflege%20%28VRP%29.md) | Gesetz über die Verwaltungsrechtspflege | VRP | 2005-01-01 | 2016-06-01 ([SG 2016-053](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1639/pdf_file)) |
