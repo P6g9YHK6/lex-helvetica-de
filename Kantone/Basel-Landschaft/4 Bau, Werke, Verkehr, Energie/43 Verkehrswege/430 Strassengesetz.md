@@ -3,7 +3,7 @@ canton: "BL"
 nr: "430"
 title: "Strassengesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/430"
-version_date: "2015-01-01"
+version_date: "2016-06-01"
 type: "Gesetz"
 adopted: "1986-03-24"
 in_force_since: "2003-05-19"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Strassengesetz
 
-Vom 24.03.1986 (Stand 01.01.2015)
+Vom 24.03.1986 (Stand 01.06.2016)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -70,9 +70,9 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>3</sup> Für die Gemeindestrassen erlassen die Gemeinden Vorschriften im Rahmen des vorliegenden Strassengesetzes sowie des Raumplanungs- und Baugesetzes vom 8. Januar 1998[^art_7-3].
 
-[^art_7-1]: SR 725.11
-[^art_7-2]: GS 20.169, SGS [410](https://bl.clex.ch/data/410/de)
-[^art_7-3]: GS 20.169, SGS [410](https://bl.clex.ch/data/410/de)
+[^art_7-1]: SR [725.11](https://db.clex.ch/link/Bund/725.11/de)
+[^art_7-2]: GS 33.0289, SGS [400](https://bl.clex.ch/data/400/de)
+[^art_7-3]: GS 33.0289, SGS [400](https://bl.clex.ch/data/400/de)
 
 ### § 8 Hoheit und Eigentum <a id="art-8"></a>
 
@@ -110,7 +110,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>3</sup> Diese ist mit den Nachbarkantonen zu koordinieren und auf die überregionalen Verkehrsträger abzustimmen.
 
-[^art_13-1]: GS 20.169, SGS [410](https://bl.clex.ch/data/410/de)
+[^art_13-1]: GS 33.0289, SGS [400](https://bl.clex.ch/data/400/de)
 
 ### § 14 Generelle Projekte <a id="art-14"></a>
 
@@ -134,11 +134,12 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>3</sup> Das Auflage- und Einspracheverfahren richtet sich nach den Bestimmungen des Raumplanungs- und Baugesetzes vom 8. Januar 1998[^art_15-1].
 
-<sup>4</sup> Zur vorsorglichen Freihaltung des Strassenraumes oder in anderen speziellen Fällen können auch lediglich Bau- und Strassenlinienpläne erlassen werden. Das Verfahren richtet sich nach den Bestimmungen des Raumplanungs- und Baugesetzes vom 8. Januar 1998 über die kantonale Nutzungsplanung.
+<sup>4</sup> Zur vorsorglichen Freihaltung des Strassenraumes oder in anderen speziellen Fällen können auch lediglich Bau- und Strassenlinienpläne erlassen werden. Das Verfahren richtet sich nach den Bestimmungen des Raumplanungs- und Baugesetzes vom 8. Januar 1998[^art_15-2] über die kantonale Nutzungsplanung.
 
 <sup>5</sup> Der Landrat erteilt die notwendigen Baukredite und das Enteignungsrecht, soweit es nicht schon gemäss § 14 Absatz 5 dieses Gesetzes erteilt worden ist.
 
-[^art_15-1]: GS 20.169, SGS [410](https://bl.clex.ch/data/410/de)
+[^art_15-1]: GS 33.0289, SGS [400](https://bl.clex.ch/data/400/de)
+[^art_15-2]: GS 33.0289, SGS [400](https://bl.clex.ch/data/400/de)
 
 ### § 16 Ausbaunormen <a id="art-16"></a>
 
@@ -247,7 +248,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 ### § 30 Winterdienst <a id="art-30"></a>
 
-<sup>1</sup> Bei Schneefall und Glatteis werden die öffentlichen Strassen nach Massgabe der vorhandenen technischen und Personellen Möglichkeiten und soweit es wirtschaftlich und ökologisch zu verantworten ist, von Schnee geräumt, gegen Schneeverwehungen geschützt und durch Glatteisbekämpfung benutzbar erhalten.
+<sup>1</sup> Bei Schneefall und Glatteis werden die öffentlichen Strassen nach Massgabe der vorhandenen technischen und Personellen Möglichkeiten, und soweit es wirtschaftlich und ökologisch zu verantworten ist, von Schnee geräumt, gegen Schneeverwehungen geschützt und durch Glatteisbekämpfung benutzbar erhalten.
 
 <sup>2</sup> Der Winterdienst obliegt:
 
@@ -352,18 +353,18 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>4</sup> Die Gewerbeparkkarte ist von aussen gut sichtbar hinter der Frontscheibe anzubringen.
 
-[^art_37e-1]: Artikel 48 Absatz 2 Buchstabe a Strassensignalisationsverordnung (SR 741.21)
-[^art_37e-2]: Verkehrsregelnverordnung vom 13. November 1962 (VRV; SR 741.11)
+[^art_37e-1]: Artikel 48 Absatz 2 Buchstabe a Signalisationsverordnung (SR [741.21](https://db.clex.ch/link/Bund/741.21/de))
+[^art_37e-2]: Verkehrsregelnverordnung vom 13. November 1962 (VRV; SR [741.11](https://db.clex.ch/link/Bund/741.11/de))
 
 ### § 37f Gebühren <a id="art-37f"></a>
 
-<sup>1</sup> Die Gebühr für die Gewerbeparkkarte beträgt 100 Franken pro Jahr.
+<sup>1</sup> Die Gebühr für die Gewerbeparkkarte beträgt CHF 100 pro Jahr.
 
 ### § 37g Einnahmenverteilung <a id="art-37g"></a>
 
-<sup>1</sup> Der Kanton erhält 30 Franken für jede ausgestellte Gewerbeparkkarte.
+<sup>1</sup> Der Kanton erhält CHF 30 für jede ausgestellte Gewerbeparkkarte.
 
-<sup>2</sup> 70 Franken werden im Verhältnis der Anzahl Einwohnerinnen und Einwohner unter den Gemeinden aufgeteilt.
+<sup>2</sup> CHF 70 werden im Verhältnis der Anzahl Einwohnerinnen und Einwohner unter den Gemeinden aufgeteilt.
 
 ### § 37h Gewerbeparkkarten der Gemeinden <a id="art-37h"></a>
 
@@ -381,13 +382,13 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>3</sup> Ein Staatsvertrag darf abgeschlossen werden, sofern folgende Voraussetzungen erfüllt sind:
 
-- a. Der Fahrzeugeinsatz und die Parkierberechtigung sind im Vertragsgebiet mindestens im Umfang gemäss § 37c und § 37e auf allen Parkfeldern gewährleistet; es gibt keine weitergehenden Ausnahmen.
-- b. Die Gebühr für das Paket der Gewerbeparkkarten muss tiefer sein als die Summe der einzelnen Gewerbeparkkarten.
-- c. Der Gebührenanteil der Gemeinden von mindestens 70 Franken muss gewahrt bleiben.
-- d. Einnahmenverteilung: Nach Abzug von 30 Franken zugunsten der ausstellenden Behörde werden die Einnahmen im Verhältnis der Gebühren der Einzel-Gewerbeparkkarten der Vereinbarungspartner geteilt; die innerkantonale Verteilung richtet sich nach § 37g Absatz 2.
-- e. Der Bezug steht basellandschaftlichen, ausserkantonalen und ausländischen Gewerbebetrieben offen.
+- a. Der Fahrzeugeinsatz und die Parkierberechtigung sind im Vertragsgebiet mindestens im Umfang gemäss § 37c und § 37e auf allen Parkfeldern gewährleistet; es gibt keine weitergehenden Ausnahmen;
+- b. die Gebühr für das Paket der Gewerbeparkkarten muss tiefer sein als die Summe der einzelnen Gewerbeparkkarten;
+- c. der Gebührenanteil der Gemeinden von mindestens CHF 70 muss gewahrt bleiben;
+- d. Einnahmenverteilung: Nach Abzug von CHF 30 zugunsten der ausstellenden Behörde werden die Einnahmen im Verhältnis der Gebühren der Einzel-Gewerbeparkkarten der Vereinbarungspartner geteilt; die innerkantonale Verteilung richtet sich nach § 37g Absatz 2;
+- e. der Bezug steht basellandschaftlichen, ausserkantonalen und ausländischen Gewerbebetrieben offen.
 
-[^art_37i-1]: SGS [100](https://bl.clex.ch/data/100/de), GS 29.276
+[^art_37i-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de)
 
 ### § 37j Strafbestimmungen <a id="art-37j"></a>
 
@@ -397,8 +398,8 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>3</sup> Vorbehalten bleiben die eidgenössischen Strafbestimmungen.
 
-[^art_37j-1]: SR 741.031
-[^art_37j-2]: SR 741.03
+[^art_37j-1]: SR [741.031](https://db.clex.ch/link/Bund/741.031/de)
+[^art_37j-2]: SR [741.03](https://db.clex.ch/link/Bund/741.03/de)
 
 ## 7 Verwaltung und Benutzung der Strassen
 
@@ -488,6 +489,20 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 [^8_schlussbestimmungen-1]: Im Initiativtext § 43a; aus gesetzestechnischen Gründen in § 43b umbenannt (Belchentunnel-Initiative).
 
+### § 43c Umfahrungsstrasse Allschwil <a id="art-43c"></a>
+
+<sup>1</sup> Zur Entlastung von übergrossem Strassenverkehr plant, projektiert und baut der Kanton die Umfahrung der Gemeinde Allschwil mit besonderer Dringlichkeit.
+
+<sup>2</sup> Planung und Projektierung sind unter Berücksichtigung der raumplanerischen Anforderungen der Agglomeration Basel so zu treffen, dass die errichtete Strasse als Teil des kantonalen oder nationalen Strassennetzes (Hochleistungsstrasse, Hauptverkehrsstrasse) betrieben werden kann. Der Anschluss an die Nationalstrasse A3 (Nordtangente Basel) ist sicherzustellen.
+
+<sup>3</sup> Bei der Anwendung von Gesetzen, die zusätzlich zum Strassengesetz zu beachten sind, ist die Vorgabe der Realisierung der Umfahrungsstrasse Allschwil zu beachten.
+
+<sup>4</sup> Der Kanton stellt die Finanzierung der Gesamtkosten durch Investitionskredite sicher. Er kann sich um Bundesbeiträge oder die Kostenübernahme durch den Bund bemühen.
+
+<sup>5</sup> Planung, Projektierung, Landerwerb und Bauarbeiten sind unverzüglich an die Hand zu nehmen. Sie sind beförderlich voranzutreiben.
+
+<sup>6</sup> Der Regierungsrat erstattet dem Landrat über die eingeleiteten Schritte und über den Sachstand mindestens halbjährlich Bericht.
+
 ### § 44 Aufhebung bisherigen Rechts <a id="art-44"></a>
 
 <sup>1</sup> Das Gesetz vom 30. November 1916[^art_44-1] über das Strassenwesen wird aufgehoben.
@@ -504,7 +519,7 @@ Fundstelle: GS 29.252
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/780)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2086)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -550,3 +565,5 @@ Fundstelle: GS 29.252
 | 13.02.2014 | 01.01.2015 | § 37j | eingefügt | GS 2014.067 |
 | 13.02.2014 | 01.01.2015 | § 40 Abs. 3 | geändert | GS 2014.067 |
 | 13.02.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.067 |
+| 02.10.2014 | 01.06.2016 | § 43c | eingefügt | GS 2016.014 |
+| 02.10.2014 | 01.06.2016 | Anhang 1 | Inhalt geändert | GS 2016.014 |
