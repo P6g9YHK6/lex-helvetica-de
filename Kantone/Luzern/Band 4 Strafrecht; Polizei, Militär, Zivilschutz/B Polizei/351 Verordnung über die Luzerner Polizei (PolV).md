@@ -4,7 +4,7 @@ nr: "351"
 title: "Verordnung über die Luzerner Polizei"
 short: "PolV"
 link: "https://srl.lu.ch/app/de/texts_of_law/351"
-version_date: "2014-09-01"
+version_date: "2016-06-01"
 type: "Verordnung"
 adopted: "2004-04-06"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PolV)
 
-vom 06.04.2004 (Stand 01.09.2014)
+vom 06.04.2004 (Stand 01.06.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -53,7 +53,7 @@ beschliesst:
 
 <sup>4</sup> Die Luzerner Polizei nimmt die Aufgaben gemäss der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 2009[^art_2-4] wahr, soweit diese Aufgaben nicht anderen Behörden zugewiesen sind. Sie führt insbesondere die ViCLAS-Aussenstelle Zentralschweiz.
 
-<sup>5</sup> Die Luzerner Polizei führt in der Stadt Luzern gegen entsprechende Entschädigung die Aufgabe des Polizei-Löschpiketts aus.
+<sup>5</sup> …
 
 [^art_2-1]: SR [120](https://db.clex.ch/link/Bund/120/de)
 [^art_2-2]: SRL Nr. [353](https://srl.lu.ch/data/353/de)
@@ -101,13 +101,13 @@ beschliesst:
 
 <sup>1</sup> Die Luzerner Polizei besteht aus den Abteilungen
 
-- a. Kommando-Dienste,
+- a. Operationen,
 - b. Kriminalpolizei,
-- c. Sicherheitspolizei Land,
-- d. Sicherheitspolizei Stadt,
-- e. Verkehrspolizei.
+- c. Sicherheits- und Verkehrspolizei,
+- d. Technik und Logistik,
+- e. Stab.
 
-<sup>2</sup> Jede Abteilung wird von einem Leiter oder einer Leiterin geführt. Der Leiter oder die Leiterin der Kommando-Dienste ist gleichzeitig stellvertretender Kommandant oder stellvertretende Kommandantin.
+<sup>2</sup> Jede Abteilung wird von einem Leiter oder einer Leiterin geführt. Der Leiter oder die Leiterin der Abteilung Operationen ist gleichzeitig stellvertretender Kommandant oder stellvertretende Kommandantin.
 
 ### § 8a Wahl der Abteilungsleiterinnen und -leiter <a id="art-8a"></a>
 
@@ -118,23 +118,23 @@ beschliesst:
 <sup>1</sup> Das Kantonsgebiet wird in Bezug auf die Sicherheitspolizei in folgende Polizeiregionen und Postenkreise aufgeteilt:
 
 - a. Polizeiregion Stadt Luzern
-- b. Polizeiregion Luzern Ost mit folgenden Postenkreisen und zugeteilten Gemeinden:
+- b. Polizeiregion Ebikon mit folgenden Postenkreisen und zugeteilten Gemeinden:
   - 1. Adligenswil: Adligenswil, Meierskappel, Udligenswil
   - 2. Ebikon: Ebikon, Buchrain, Dierikon
   - 3. Meggen: Meggen
   - 4. Root: Root, Gisikon, Honau
   - 5. Weggis: Weggis, Greppen, Vitznau
-- c. Polizeiregion Luzern Nord mit folgenden Postenkreisen und zugeteilten Gemeinden und Gemeindeteilen:
+- c. Polizeiregion Emmen mit folgenden Postenkreisen und zugeteilten Gemeinden und Gemeindeteilen:
   - 1. Reussbühl: Ortsteil Littau von Luzern
   - 2. Emmenbrücke: Emmen
-  - 3. Rothenburg: Rothenburg, Rain
-- d. Polizeiregion Luzern West mit folgenden Postenkreisen und zugeteilten Gemeinden:
+  - 3. Rothenburg: Rothenburg
+- d. Polizeiregion Kriens-Horw mit folgenden Postenkreisen und zugeteilten Gemeinden:
   - 1. Horw: Horw
   - 2. Kriens: Kriens
   - 3. Malters: Malters, Schwarzenberg
 - e. Polizeiregion Hochdorf mit folgenden Postenkreisen und zugeteilten Gemeinden:
-  - 1. Hochdorf: Hochdorf, Hohenrain, Römerswil
-  - 2. Eschenbach: Eschenbach, Ballwil, Inwil
+  - 1. Hochdorf: Hochdorf, Ballwil, Hohenrain, Römerswil
+  - 2. Eschenbach: Eschenbach, Inwil, Rain
   - 3. Hitzkirch: Hitzkirch, Aesch, Altwis, Ermensee, Schongau
 - f. Polizeiregion Sursee mit folgenden Postenkreisen und zugeteilten Gemeinden:
   - 1. Sursee: Sursee, Geuensee, Knutwil, Mauensee, Nottwil, Oberkirch, Schenkon
@@ -271,3 +271,15 @@ G 2004 293
 | 22.01.2013 | 10.01.2013 | § 2 Abs. 3 | eingefügt | G 2013 34 |
 | 07.04.2014 | 01.09.2014 | § 8 | geändert | G 2014 194 |
 | 07.04.2014 | 01.09.2014 | § 8a | eingefügt | G 2014 194 |
+| 22.03.2016 | 01.06.2016 | § 2 Abs. 5 | aufgehoben | G 2016 69 |
+| 22.03.2016 | 01.06.2016 | § 8 Abs. 1, a. | geändert | G 2016 69 |
+| 22.03.2016 | 01.06.2016 | § 8 Abs. 1, c. | geändert | G 2016 69 |
+| 22.03.2016 | 01.06.2016 | § 8 Abs. 1, d. | geändert | G 2016 69 |
+| 22.03.2016 | 01.06.2016 | § 8 Abs. 1, e. | geändert | G 2016 69 |
+| 22.03.2016 | 01.06.2016 | § 8 Abs. 2 | geändert | G 2016 69 |
+| 22.03.2016 | 01.06.2016 | § 9 Abs. 1, b. | geändert | G 2016 69 |
+| 22.03.2016 | 01.06.2016 | § 9 Abs. 1, c. | geändert | G 2016 69 |
+| 22.03.2016 | 01.06.2016 | § 9 Abs. 1, c., 3. | geändert | G 2016 69 |
+| 22.03.2016 | 01.06.2016 | § 9 Abs. 1, d. | geändert | G 2016 69 |
+| 22.03.2016 | 01.06.2016 | § 9 Abs. 1, e., 1. | geändert | G 2016 69 |
+| 22.03.2016 | 01.06.2016 | § 9 Abs. 1, e., 2. | geändert | G 2016 69 |
