@@ -4,6 +4,8 @@ nr: "VII A/1/4"
 title: "Kantonaler Richtplan Glarus 2004 - Plan"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-A.1.4"
 version_date: "2012-10-24"
+stale: true
+current_version_date: "2016-06-01"
 type: "Anderes"
 adopted: "2018-10-30"
 in_force_since: "2007-12-18"
