@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [871.1](871.1%20Gesetz%20%C3%BCber%20den%20Feuerschutz%20%28FSG%29.md) | Gesetz über den Feuerschutz | FSG | 2005-01-01 | 2007-01-23 |
-| [871.11](871.11%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20den%20Feuerschutz%20%28FSV%29.md) | Vollzugsverordnung zum Gesetz über den Feuerschutz | FSV | 2003-01-01 | 2015-12-01 ([SG 2015-090](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1586/pdf_file)) |
+| [871.11](871.11%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20den%20Feuerschutz%20%28FSV%29.md) | Vollzugsverordnung zum Gesetz über den Feuerschutz | FSV | 2003-01-01 | 2016-06-01 |
 | [871.12](871.12%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digungen%20der%20Kaminfeger.md) | Verordnung über die Entschädigungen der Kaminfeger |  | 2002-05-01 | 2013-01-01 |
 | [871.13](871.13%20Verordnung%20%C3%BCber%20die%20Blitzschutzkontrolle.md) | Verordnung über die Blitzschutzkontrolle |  | 2002-01-01 | 2016-06-01 |
 | [871.14](871.14%20Beschluss%20des%20Interkantonalen%20Organs%20betreffend%20Brandschutzvorschriften.md) | Beschluss des Interkantonalen Organs betreffend Brandschutzvorschriften |  | 2005-01-01 | 2015-01-01 ([SG 2015-045](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1541/pdf_file)) |
