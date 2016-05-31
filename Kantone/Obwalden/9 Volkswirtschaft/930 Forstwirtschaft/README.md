@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [930.1](930.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Wald%20%28kantonales%20Waldgesetz%2C%20kWaG%29.md) | Einführungsgesetz zum Bundesgesetz über den Wald | kantonales Waldgesetz, kWaG | 2016-06-01 | 2016-06-01 ([OW OGS 2016, 016 - ABl 2016, 473](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4042/pdf_file)) |
 | [930.11](930.11%20Forstverordnung.md) | Forstverordnung |  | 2002-01-01 | 2011-01-01 |
 | [930.111](930.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20Forstdienst.md) | Ausführungsbestimmungen über den Forstdienst |  | 1976-01-01 | 1976-01-01 |
 | [930.112](930.112%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20das%20Waldfeststellungsverfahren.md) | Ausführungsbestimmungen über das Waldfeststellungsverfahren |  | 1996-09-01 | 1996-09-01 |
