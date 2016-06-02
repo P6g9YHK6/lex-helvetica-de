@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [400.220](400.220%20Gesetz%20%C3%BCber%20die%20Grundeigent%C3%BCmerbeitr%C3%A4ge%20an%20Verkehrsanlagen.md) | Gesetz über die Grundeigentümerbeiträge an Verkehrsanlagen |  | 1990-06-01 | 2014-01-01 |
 | [400.311](400.311%20Regierungsratsbeschluss%20betreffend%20vorl%C3%A4ufige%20Baugebietsabgrenzung%20f%C3%BCr%20Gemeinden%20ohne%20Zonenplan.md) | Regierungsratsbeschluss betreffend vorläufige Baugebietsabgrenzung für Gemeinden ohne Zonenplan |  | 1998-04-07 | 2008-07-01 |
 | [400.312](400.312%20Verordnung%20zur%20Kantonalen%20Erschliessungszone%20L%C3%A4ntigen.md) | Verordnung zur Kantonalen Erschliessungszone Läntigen |  | 2003-08-15 | 2003-08-15 |
+| [400.313](400.313%20Verordnung%20zur%20kantonalen%20Nutzungsplanung%20Entwicklungsachse%20Urmiberg-Teil%20Brunnen%20Nord.md) | Verordnung zur kantonalen Nutzungsplanung Entwicklungsachse Urmiberg / Teil Brunnen Nord |  | 2016-06-03 | 2016-06-03 |
