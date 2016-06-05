@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [2.2221](2.2221%20Gesetz%20%C3%BCber%20den%20Amtszwang%20%28GBB%29.md) | Gesetz über den Amtszwang | GBB | 1995-06-01 | 1995-06-01 |
+| [2.2221](2.2221%20Gesetz%20zur%20Besetzung%20von%20Beh%C3%B6rden%20%28GBB%29.md) | Gesetz zur Besetzung von Behörden | GBB | 1995-06-01 | 2016-06-06 |
 | [2.2235](2.2235%20Leistung%20der%20Amtseide.md) | Leistung der Amtseide |  | 1869-05-02 | 1869-05-02 |
 | [2.2251](2.2251%20Nebenamtsverordnung.md) | Nebenamtsverordnung |  | 2004-06-01 | 2011-01-01 |
 | [2.2321](2.2321%20Gesetz%20%C3%BCber%20den%20Ausstand%20%28Ausstandsgesetz%2C%20AuG%29.md) | Gesetz über den Ausstand | Ausstandsgesetz, AuG | 1995-06-01 | 2013-01-01 |
