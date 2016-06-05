@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [915.200](915.200%20Gesetz%20%C3%BCber%20die%20Basler%20Kantonalbank.md) | Gesetz über die Basler Kantonalbank |  | 1995-01-01 | 1995-01-01 |
+| [915.200](915.200%20Gesetz%20%C3%BCber%20die%20Basler%20Kantonalbank.md) | Gesetz über die Basler Kantonalbank |  | 1995-01-01 | 2016-06-06 ([BS 2015-103](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/197/pdf_file)) |
