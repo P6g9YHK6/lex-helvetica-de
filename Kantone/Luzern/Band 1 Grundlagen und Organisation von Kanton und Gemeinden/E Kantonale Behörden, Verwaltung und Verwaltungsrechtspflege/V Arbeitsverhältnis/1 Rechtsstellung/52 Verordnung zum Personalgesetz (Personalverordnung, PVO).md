@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2015-08-01"
+version_date: "2016-06-12"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalverordnung, PVO)
 
-vom 24.09.2002 (Stand 01.08.2015)
+vom 24.09.2002 (Stand 12.06.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -909,8 +909,8 @@ G 2002 342
 
 ## Anhänge
 
-- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 3)](https://srl.lu.ch/api/annex_document_dictionaries/28)
-- [Anhang 2: Entlastungen an kantonalen Schulen (§ 80)](https://srl.lu.ch/api/annex_document_dictionaries/29)
+- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 3)](https://srl.lu.ch/api/annex_document_dictionaries/261)
+- [Anhang 2: Entlastungen an kantonalen Schulen (§ 80)](https://srl.lu.ch/api/annex_document_dictionaries/262)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -960,3 +960,4 @@ G 2002 342
 | 18.02.2014 | 01.07.2014 | § 15 Abs. 3 | geändert | G 2014 80 |
 | 24.03.2015 | 01.08.2015 | Anhang 1 | Inhalt geändert | G 2015 109 |
 | 31.03.2015 | 01.07.2015 | § 63 Abs. 2 | geändert | G 2015 115 |
+| 14.04.2016 | 12.06.2016 | Anhang 1 | Inhalt geändert | G 2016 113 |
