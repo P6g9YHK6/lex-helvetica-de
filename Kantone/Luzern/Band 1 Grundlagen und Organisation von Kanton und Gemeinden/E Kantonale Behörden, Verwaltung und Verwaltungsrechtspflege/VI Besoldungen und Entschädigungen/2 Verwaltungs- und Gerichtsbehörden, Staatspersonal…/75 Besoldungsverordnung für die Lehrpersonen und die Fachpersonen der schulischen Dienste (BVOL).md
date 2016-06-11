@@ -4,7 +4,7 @@ nr: "75"
 title: "Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 short: "BVOL"
 link: "https://srl.lu.ch/app/de/texts_of_law/75"
-version_date: "2016-02-01"
+version_date: "2016-06-12"
 type: "Verordnung"
 adopted: "2005-06-17"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (BVOL)
 
-vom 17.06.2005 (Stand 01.02.2016)
+vom 17.06.2005 (Stand 12.06.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -172,9 +172,7 @@ beschliesst:
 
 <sup>1</sup> Für diejenigen Lehrpersonen in einem unbefristeten Arbeitsverhältnis, die aufgrund der Rechtsänderung per 1. August 2012 in eine neue Lohnklasse eingereiht werden, wird die Lohnstufe neu festgelegt. Diese Lehrpersonen erhalten per 1. August 2012 bei gleichem Beschäftigungsgrad mindestens den Lohn, der ihrer Besoldungseinreihung des Monats Juli 2012 entspricht.
 
-### § 12b Festsetzung der Besoldung per 1. August 2015 <a id="art-12b"></a>
-
-<sup>1</sup> Diejenigen Lehrpersonen in einem unbefristeten Arbeitsverhältnis, die aufgrund der Rechtsänderung per 1. August 2015 in eine tiefere Lohnklasse eingereiht werden, erhalten bei gleichem Beschäftigungsgrad mindestens den Lohn, der ihrer Besoldungseinreihung des Monats Juli 2015 entspricht. Eine Änderung der individuellen Unterrichtsverpflichtung bleibt vorbehalten.
+### § 12b … <a id="art-12b"></a>
 
 ### § 13 Abweichung von den Lohnminima <a id="art-13"></a>
 
@@ -202,8 +200,8 @@ G 2005 153
 
 ## Anhänge
 
-- [Anhang 1: Umschreibung der Funktionen](https://srl.lu.ch/api/annex_document_dictionaries/144)
-- [Anhang 2: Funktionszulagen und besondere Entschädigungen](https://srl.lu.ch/api/annex_document_dictionaries/145)
+- [Anhang 1: Umschreibung der Funktionen](https://srl.lu.ch/api/annex_document_dictionaries/265)
+- [Anhang 2: Funktionszulagen und besondere Entschädigungen](https://srl.lu.ch/api/annex_document_dictionaries/266)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -238,3 +236,5 @@ G 2005 153
 | 22.09.2015 | 01.02.2016 | § 7 Abs. 3 | geändert | G 2015 235 |
 | 22.09.2015 | 01.02.2016 | § 7 Abs. 4 | geändert | G 2015 235 |
 | 22.09.2015 | 01.02.2016 | § 8 Abs. 2 | geändert | G 2015 235 |
+| 14.04.2016 | 12.06.2016 | § 12b | aufgehoben | G 2016 113 |
+| 14.04.2016 | 12.06.2016 | Anhang 1 | Inhalt geändert | G 2016 113 |
