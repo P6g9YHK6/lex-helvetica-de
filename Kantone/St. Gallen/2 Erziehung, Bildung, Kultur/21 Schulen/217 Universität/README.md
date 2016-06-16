@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -21,7 +21,6 @@
 | [217.43](217.43%20Geb%C3%BChrenordnung%20der%20Universit%C3%A4t%20St.Gallen%20%28GebR%29.md) | Gebührenordnung der Universität St.Gallen | GebR | 2003-07-01 | 2014-08-01 ([SG 2014-050](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1469/pdf_file)) |
 | [217.54](217.54%20Satzung%20f%C3%BCr%20die%20Nachdiplomstudieng%C3%A4nge%20Executive%20MBA%20HSG.md) | Satzung für die Nachdiplomstudiengänge Executive MBA HSG |  | 2003-07-05 | 2013-01-01 |
 | [217.638](217.638%20Satzung%20f%C3%BCr%20das%20Nachdiplomstudium%20im%20Europ%C3%A4ischen%20und%20Internationalen%20Wirtschaftsrecht.md) | Satzung für das Nachdiplomstudium im Europäischen und Internationalen Wirtschaftsrecht |  | 2001-01-01 | 2001-01-01 |
-| [217.643](217.643%20Satzung%20f%C3%BCr%20das%20Nachdiplomstudium%20Master%20of%20Business%20Administration%20der%20Universit%C3%A4t%20St.Gallen%20%28MBA%20HSG%29.md) | Satzung für das Nachdiplomstudium Master of Business Administration der Universität St.Gallen (MBA HSG) |  | 2003-10-22 | 2014-08-01 |
 | [217.8](217.8%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Universit%C3%A4tsvereinbarung.md) | Grossratsbeschluss über den Beitritt zur Interkantonalen Universitätsvereinbarung |  | 1998-11-30 | 1998-11-30 |
 | [217.81](217.81%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung |  | 1998-12-23 | 1998-12-23 |
 | [217.92](217.92%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Regierungsbeschlusses%E2%80%A6%20%28Hochschulkonkordat%29.md) | Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zur Interkantonalen Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat) |  | 2014-11-18 | 2014-11-18 ([SG 2015-007](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1500/pdf_file)) |
