@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
+![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [702](702%20Zweitwohnungen/) | Zweitwohnungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="702%20Zweitwohnungen/702.010%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Zweitwohnungen%20%28EV%20ZWG%29.md">702.010</a> Einführungsverordnung zum Bundesgesetz über Zweitwohnungen</details> |
 | [710](710%20Enteignung/) | Enteignung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="710%20Enteignung/710.000%20Enteignungsgesetz%20%28EntG%29.md">710.000</a> Enteignungsgesetz</details> |
 | [721](721%20Wasserbau%20und%20Wasserwirtschaft/) | Wasserbau und Wasserwirtschaft | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="721%20Wasserbau%20und%20Wasserwirtschaft/721.000%20Wasserbaugesetz%20%28WBauG%29.md">721.000</a> Wasserbaugesetz<br>📄 <a href="721%20Wasserbau%20und%20Wasserwirtschaft/721.010%20Wasserbauverordnung%20%28WBauV%29.md">721.010</a> Wasserbauverordnung<br>📄 <a href="721%20Wasserbau%20und%20Wasserwirtschaft/721.301%20Standeskommissionsbeschluss%20%C3%BCber%20den%20Fonds%20f%C3%BCr%20die%20Unterst%C3%BCtzung%20der%20Wasserversorgungen.md">721.301</a> Standeskommissionsbeschluss über den Fonds für die Unterstützung der Wasserversorgungen</details> |
 | [725](725%20Strassen%20und%20Wege/) | Strassen und Wege | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📄 <a href="725%20Strassen%20und%20Wege/725.000%20Strassengesetz%20%28StrG%29.md">725.000</a> Strassengesetz<br>📄 <a href="725%20Strassen%20und%20Wege/725.010%20Strassenverordnung%20%28StrV%29.md">725.010</a> Strassenverordnung<br>📄 <a href="725%20Strassen%20und%20Wege/725.020%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Sanierung%20bestehender%20Bahn%C3%BCberg%C3%A4nge.md">725.020</a> Verordnung über Beiträge an die Sanierung bestehender Bahnübergänge<br>📄 <a href="725%20Strassen%20und%20Wege/725.300%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Fuss-%20und%20Wanderwege%20%28EG%20FWG%29.md">725.300</a> Einführungsgesetz zum Bundesgesetz über Fuss- und Wanderwege<br>📄 <a href="725%20Strassen%20und%20Wege/725.310%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Fuss-%20und%20Wanderwege%20%28VEG%20FWG%29.md">725.310</a> Verordnung zum Einführungsgesetz zum Bundesgesetz über Fuss- und Wanderwege</details> |
