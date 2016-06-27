@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -20,6 +20,7 @@
 | [451.22](451.22%20Vollzugsverordnung%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit.md) | Vollzugsverordnung zur interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit |  | 1996-03-01 | 2007-10-30 |
 | [451.3](451.3%20Grossratsbeschluss%20%C3%BCber%20die%20kantonale%20Notrufzentrale.md) | Grossratsbeschluss über die kantonale Notrufzentrale |  | 1994-04-07 | 1994-04-07 |
 | [451.4](451.4%20Grossratsbeschluss%20%C3%BCber%20die%20kantonale%20Melde-%20und%20Alarmstelle.md) | Grossratsbeschluss über die kantonale Melde- und Alarmstelle |  | 1996-04-11 | 1996-04-11 |
+| [451.41](451.41%20Kantonsratsbeschluss%20%C3%BCber%20Umbau%20und%20Erweiterung%20der%20Liegenschaft%20Bronschhoferstrasse%2069%20in%20Wil%E2%80%A6.md) | Kantonsratsbeschluss über Umbau und Erweiterung der Liegenschaft Bronschhoferstrasse 69 in Wil für die Polizeistation Wil |  | 2016-06-28 | 2016-06-28 ([SG 2016-081](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1667/pdf_file)) |
 | [451.5](451.5%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Regierungsbeschlusses%20%C3%BCber%20den%20Beitritt%20des%20Kantons%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt des Kantons St.Gallen zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2012-08-07 |
 | [451.50](451.50%20Regierungsbeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20St.Gallen%20zum%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%E2%80%A6.md) | Regierungsbeschluss über den Beitritt des Kantons St.Gallen zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2008-01-08 | 2012-03-13 |
 | [451.51](451.51%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2012-02-02 |
