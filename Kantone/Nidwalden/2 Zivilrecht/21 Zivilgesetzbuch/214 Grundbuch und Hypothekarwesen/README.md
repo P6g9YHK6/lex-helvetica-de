@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [214.1](214.1%20Gesetz%20%C3%BCber%20das%20Grundbuch%20%28Grundbuchgesetz%2C%20GBG%29.md) | Gesetz über das Grundbuch | Grundbuchgesetz, GBG | 2002-01-01 | 2016-01-01 |
+| [214.1](214.1%20Gesetz%20%C3%BCber%20das%20Grundbuch%20%28Grundbuchgesetz%2C%20GBG%29.md) | Gesetz über das Grundbuch | Grundbuchgesetz, GBG | 2002-01-01 | 2016-07-01 |
 | [214.11](214.11%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20das%20Grundbuch%20%28Kantonale%20Grundbuchverordnung%2C%20kGBV%29.md) | Vollziehungsverordnung zum Gesetz über das Grundbuch | Kantonale Grundbuchverordnung, kGBV | 1998-02-13 | 2016-01-01 |
 | [214.12](214.12%20Vollzugsverordnung%20%C3%BCber%20die%20Grundbuchgeb%C3%BChren%20%28Grundbuchgeb%C3%BChrenverordnung%2C%20GBGebV%29.md) | Vollzugsverordnung über die Grundbuchgebühren | Grundbuchgebührenverordnung, GBGebV | 2002-01-01 | 2010-03-15 |
 | [214.2](214.2%20Gesetz%20%C3%BCber%20Geoinformation%20%28Kantonales%20Geoinformationsgesetz%2C%20kGeoIG%29.md) | Gesetz über Geoinformation | Kantonales Geoinformationsgesetz, kGeoIG | 1999-01-01 | 2016-01-01 |
