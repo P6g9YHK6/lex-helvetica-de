@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [155.200](155.200%20Gerichtsorganisationsgesetz%20%28GOG%29.md) | Gerichtsorganisationsgesetz | GOG | 2013-01-01 | 2013-01-01 ([AG 2012/5-02](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/396/pdf_file)) |
+| [155.200](155.200%20Gerichtsorganisationsgesetz%20%28GOG%29.md) | Gerichtsorganisationsgesetz | GOG | 2013-01-01 | 2016-07-01 ([AG 2020/1-06](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1415/pdf_file)) |
 | [155.520](155.520%20Dekret%20%C3%BCber%20die%20Besoldung%20der%20Mitglieder%20des%20Obergerichts.md) | Dekret über die Besoldung der Mitglieder des Obergerichts |  | 2008-04-01 | 2013-01-01 |
 | [155.560](155.560%20Dekret%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20nebenamtlichen%20Richterinnen%20und%20Richter.md) | Dekret über die Entschädigung der nebenamtlichen Richterinnen und Richter |  | 2011-01-01 | 2013-04-01 |
 | [155.611](155.611%20Reglement%20der%20Justizleitung%20%C3%BCber%20die%20Aufgaben%20und%20Ziele.md) | Reglement der Justizleitung über die Aufgaben und Ziele |  | 2013-01-01 | 2013-01-01 |
