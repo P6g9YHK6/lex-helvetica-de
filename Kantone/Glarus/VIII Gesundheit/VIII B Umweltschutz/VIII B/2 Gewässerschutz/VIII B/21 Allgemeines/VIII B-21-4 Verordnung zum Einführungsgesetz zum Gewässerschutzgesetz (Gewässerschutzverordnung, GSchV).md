@@ -4,7 +4,7 @@ nr: "VIII B/21/4"
 title: "Verordnung zum Einführungsgesetz zum Gewässerschutzgesetz"
 short: "Gewässerschutzverordnung, GSchV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-B.21.4"
-version_date: "2006-06-28"
+version_date: "2016-07-01"
 type: "Verordnung"
 adopted: "1995-12-20"
 in_force_since: "2003-07-01"
@@ -13,9 +13,9 @@ source_format: "lexwork"
 
 # Verordnung zum Einführungsgesetz zum Gewässerschutzgesetz
 
-(Gewässerschutzverordnung)
+(Gewässerschutzverordnung, GSchV)
 
-Vom 20.12.1995 (Stand 28.06.2006)
+Vom 20.12.1995 (Stand 01.07.2016)
 
 Der Landrat,
 
@@ -131,9 +131,9 @@ verordnet:
 
 <sup>1</sup> Für Wasserentnahmen gemäss Artikel 13 Absatz 1 des Gesetzes zur Gewinnung von elektrischer Energie aus Oberflächengewässern ist dem Kanton eine einmalige Gebühr von 20 Franken pro Brutto-kW zu entrichten.
 
-<sup>2</sup> Für die Bewilligung von Erdsonden gemäss Artikel 14 Absatz 1 des Gesetzes ist dem Kanton eine einmalige Gebühr von 25 Franken pro kW-Leistung am Verdampfer zu entrichten.
+<sup>2</sup> Für die Bewilligung von Erdsonden gemäss Artikel 14 Absatz 1 des Gesetzes ist dem Kanton eine einmalige Gebühr von 50 Franken pro kW-Leistung am Verdampfer zu entrichten.
 
-<sup>3</sup> Für andere Wasserentnahmen gemäss Artikel 13 Absatz 1 des Gesetzes ist dem Kanton eine einmalige Gebühr von 6 Franken pro Minutenliter zu entrichten.
+<sup>3</sup> Für andere Wasserentnahmen gemäss Artikel 13 Absatz 1 des Gesetzes ist dem Kanton eine einmalige Gebühr von 15 Franken pro Minutenliter zu entrichten.
 
 <sup>4</sup> Für Anlagen zur Gewinnung von Energie mit einer elektrischen Leistung von mehr als 200 kW oder einer thermischen Leistung von mehr als 1000 kW richten sich die Gebühren nach der Energiegesetzgebung.
 
