@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -21,7 +21,6 @@
 | [213.611](213.611%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Rechnungsf%C3%BChrung%20und%20Rechnungsstellung%20bez%C3%BCglich%20der%20Beurkundungs%E2%80%A6.md) | Ausführungsbestimmungen über die Rechnungsführung und Rechnungsstellung bezüglich der Beurkundungs-, Grundbuch- und Schatzungsgebühren |  | 1981-05-26 | 1981-05-26 ([OW OGS 1983, 013 - LB XVIII, 038](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/2116/pdf_file)) |
 | [213.7](213.7%20Gesetz%20%C3%BCber%20die%20amtliche%20Sch%C3%A4tzung%20der%20Grundst%C3%BCcke%E2%80%A6%20%28Sch%C3%A4tzungs-%20und%20Grundpfandgesetz%29.md) | Gesetz über die amtliche Schätzung der Grundstücke und das Grundpfandrecht | Schätzungs- und Grundpfandgesetz | 2002-01-01 | 2007-01-01 ([OW OGS 2006, 069 - ABl 2006, 1567](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/907/pdf_file)) |
 | [213.71](213.71%20Verordnung%20%C3%BCber%20die%20amtliche%20Sch%C3%A4tzung%20der%20Grundst%C3%BCcke%E2%80%A6%20%28Sch%C3%A4tzungs-%20und%20Grundpfandverordnung%29.md) | Verordnung über die amtliche Schätzung der Grundstücke und das Grundpfandrecht | Schätzungs- und Grundpfandverordnung | 1989-01-01 | 2011-01-01 ([OW OGS 2010, 033 - ABl 2010, 1030](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/527/pdf_file)) |
-| [213.711](213.711%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20das%20Sch%C3%A4tzungsreglement.md) | Ausführungsbestimmungen über das Schätzungsreglement |  | 1989-01-01 | 1989-01-01 |
 | [213.712](213.712%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20amtliche%20Steuersch%C3%A4tzung%20der%20nichtlandwirtschaftlichen%20Grundst%C3%BCcke.md) | Ausführungsbestimmungen über die amtliche Steuerschätzung der nichtlandwirtschaftlichen Grundstücke |  | 2016-07-01 | 2016-07-01 ([OW OGS 2016, 042 - ABl 2016, 1169](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4068/pdf_file)) |
 | [213.72](213.72%20Verordnung%20%C3%BCber%20die%20Sch%C3%A4tzungsgeb%C3%BChren.md) | Verordnung über die Schätzungsgebühren |  | 2012-04-01 | 2012-04-01 ([OW OGS 2012, 020 - ABl 2012, 503](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1241/pdf_file)) |
 | [213.81](213.81%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%20im%20Ausland.md) | Vollziehungsverordnung zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland |  | 1998-07-01 | 1998-07-01 ([OW OGS 1997, 113 - LB XXIV, 443](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1387/pdf_file)) |
