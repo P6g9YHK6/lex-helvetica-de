@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [724.100](724.100%20Gesetz%20%C3%BCber%20die%20Nutzung%20des%20%C3%B6ffentlichen%20Raumes%20%28N%C3%B6RG%29.md) | Gesetz über die Nutzung des öffentlichen Raumes | NöRG | 2001-01-01 | 2014-01-01 |
-| [724.140](724.140%20Verordnung%20%C3%BCber%20die%20Inanspruchnahme%20der%20Allmend%20%28Allmendverordnung%29.md) | Verordnung über die Inanspruchnahme der Allmend | Allmendverordnung | 2005-01-01 | 2014-01-01 |
+| [724.140](724.140%20Verordnung%20%C3%BCber%20die%20Inanspruchnahme%20der%20Allmend%20%28Allmendverordnung%29.md) | Verordnung über die Inanspruchnahme der Allmend | Allmendverordnung | 2005-01-01 | 2016-07-01 ([BS 2016-062](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/212/pdf_file)) |
 | [724.300](724.300%20Vorschriften%20des%20Baudepartementes%20f%C3%BCr%20die%20Ausf%C3%BChrung%20von%20Grabarbeiten%20in%20der%20Allmend.md) | Vorschriften des Baudepartementes für die Ausführung von Grabarbeiten in der Allmend |  | 1974-11-25 | 1974-11-25 |
 | [724.500](724.500%20Verordnung%20%C3%BCber%20die%20Strassenprostitution.md) | Verordnung über die Strassenprostitution |  | 2005-08-25 | 2008-05-25 |
-| [724.910](724.910%20Verordnung%20zum%20Allmendgeb%C3%BChrengesetz%20%28GebV%20N%C3%B6RG%29.md) | Verordnung zum Allmendgebührengesetz | GebV NöRG | 2005-08-28 | 2014-01-01 |
+| [724.910](724.910%20Verordnung%20zum%20Allmendgeb%C3%BChrengesetz%20%28GebV%20N%C3%B6RG%29.md) | Verordnung zum Allmendgebührengesetz | GebV NöRG | 2005-08-28 | 2016-07-01 ([BS 2016-062](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/212/pdf_file)) |
