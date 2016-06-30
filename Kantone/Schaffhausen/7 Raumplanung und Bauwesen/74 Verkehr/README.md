@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [740.100](740.100%20Gesetz%20%C3%BCber%20die%20Verbesserung%20der%20Verkehrsinfrastruktur.md) | Gesetz über die Verbesserung der Verkehrsinfrastruktur |  | 2011-11-01 | 2011-11-01 |
 | [740.110](740.110%20Beschluss%20%C3%BCber%20die%20Bewilligung%20eines%20Rahmenkredites%20f%C3%BCr%20den%20Bau%20der%20S-Bahn%20Schaffhausen.md) | Beschluss über die Bewilligung eines Rahmenkredites für den Bau der S-Bahn Schaffhausen |  | 2011-11-01 | 2011-11-01 |
-| [741.011](741.011%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Strassenverkehr%20%28Kantonale%20Strassenverkehrsverordnung%29.md) | Verordnung zum Bundesgesetz über den Strassenverkehr | Kantonale Strassenverkehrsverordnung | 2001-01-01 | 2012-11-01 |
+| [741.011](741.011%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Strassenverkehr%20%28Kantonale%20Strassenverkehrsverordnung%29.md) | Verordnung zum Bundesgesetz über den Strassenverkehr | Kantonale Strassenverkehrsverordnung | 2001-01-01 | 2016-07-01 |
 | [741.012](741.012%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Strassenverkehr.md) | Verordnung über die Gebühren im Strassenverkehr |  | 2006-01-01 | 2015-07-01 |
 | [741.013](741.013%20Vereinbarung%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20Schaffhausen%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Polizeidienste%20auf%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Zürich und Schaffhausen über die Ausübung der Polizeidienste auf der Nationalstrasse 4 (N4), Schaffhausen-Winterthur, Abschnitt Flurlingen |  | 1996-08-15 | 2001-01-01 |
 | [741.031](741.031%20Verordnung%20%C3%BCber%20Ordnungsbussen%20im%20Strassenverkehr.md) | Verordnung über Ordnungsbussen im Strassenverkehr |  | 2001-01-01 | 2001-01-01 |
