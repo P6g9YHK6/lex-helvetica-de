@@ -2,14 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [451.1](451.1%20Kulturgesetz%20%28KuG%29.md) | Kulturgesetz | KuG | 2016-07-01 | 2016-07-01 ([OW OGS 2016, 017 - ABl 2016, 492](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4043/pdf_file)) |
 | [451.11](451.11%20Verordnung%20%C3%BCber%20die%20Kulturf%C3%B6rderung%20und%20Kulturpflege%20%28Kulturverordnung%29.md) | Verordnung über die Kulturförderung und Kulturpflege | Kulturverordnung | 1999-01-01 | 2007-08-01 |
-| [451.21](451.21%20Verordnung%20%C3%BCber%20den%20Schutz%20von%20Bau-%20und%20Kulturdenkm%C3%A4lern%20%28Denkmalschutzverordnung%29.md) | Verordnung über den Schutz von Bau- und Kulturdenkmälern | Denkmalschutzverordnung | 2002-01-01 | 2008-07-01 ([OW OGS 2008, 037 - ABl 2008, 704](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1065/pdf_file)) |
+| [451.21](451.21%20Verordnung%20%C3%BCber%20den%20Schutz%20von%20Bau-%20und%20Kulturdenkm%C3%A4lern%20%28Denkmalschutzverordnung%2C%20DSV%29.md) | Verordnung über den Schutz von Bau- und Kulturdenkmälern (Denkmalschutzverordnung, DSV) | Denkmalschutzverordnung | 2002-01-01 | 2016-07-01 ([OW OGS 2016, 017 - ABl 2016, 492](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4043/pdf_file)) |
 | [451.311](451.311%20Regierungsratsbeschluss%20%C3%BCber%20den%20kantonalen%20Schutzplan%20der%20Kulturobjekte%E2%80%A6%20%28Ortsgebiet%20Ramersberg%29.md) | Regierungsratsbeschluss über den kantonalen Schutzplan der Kulturobjekte von regionaler Bedeutung der Einwohnergemeinde Sarnen (Ortsgebiet Ramersberg) |  | 1992-03-17 | 1992-03-17 |
 | [451.312](451.312%20Regierungsratsbeschluss%20%C3%BCber%20den%20kantonalen%20Schutzplan%20%C3%BCber%20die%20Kulturobjekte%20von%20regionaler%E2%80%A6.md) | Regierungsratsbeschluss über den kantonalen Schutzplan über die Kulturobjekte von regionaler und nationaler Bedeutung der Einwohnergemeinde Sachseln |  | 1993-06-07 | 2001-04-03 ([OW OGS 2001, 040a - ABl 2001, 693](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4184/pdf_file)) |
 | [451.313](451.313%20Regierungsratsbeschluss%20%C3%BCber%20den%20kantonalen%20Schutzplan%20der%20Kulturobjekte%20von%20regionaler%E2%80%A6.md) | Regierungsratsbeschluss über den kantonalen Schutzplan der Kulturobjekte von regionaler und nationaler Bedeutung der Einwohnergemeinde Giswil |  | 1994-11-18 | 1994-11-18 ([OW OGS 1995, 036 - LB XXIII, 138](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1433/pdf_file)) |
