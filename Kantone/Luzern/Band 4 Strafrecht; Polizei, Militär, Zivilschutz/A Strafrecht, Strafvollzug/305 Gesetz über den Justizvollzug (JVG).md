@@ -4,470 +4,598 @@ nr: "305"
 title: "Gesetz über den Justizvollzug"
 short: "JVG"
 link: "https://srl.lu.ch/app/de/texts_of_law/305"
-version_date: "2013-06-01"
+version_date: "2016-07-01"
 type: "Gesetz"
 adopted: "2015-09-14"
 in_force_since: "2006-09-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 305 Gesetz über den Straf- und Massnahmenvollzug 
+# Gesetz über den Justizvollzug
 
-## vom 3. Juni 1957* (Stand 1. Juni 2013)
+(JVG)
 
-Der Grosse Rat des Kantons Luzern,
+vom 14.09.2015 (Stand 01.07.2016)
 
-auf den Vorschlag des Regierungsrates[^vom_3_juni_1957_stand_1_juni_2013-1] und den Bericht einer Kommission,
+Der Kantonsrat des Kantons Luzern,
+
+nach Einsicht in die Botschaft des Regierungsrates vom 6. Januar 2015[^preamble-1],
 
 beschliesst:
 
-[^vom_3_juni_1957_stand_1_juni_2013-1]: GR 1954 19
+[^preamble-1]: KR 2015 891
 
-## ...[^2-1]
+## 1 Geltungsbereich
 
-[^2-1]: Die Zwischentitel «Erster Abschnitt: Allgemeiner Teil» bis und mit «Vierter Abschnitt: Das Verfahren gegen Jugendliche; IV. Titel: Rechtsmittel» wurden aufgehoben durch das Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
+### § 1 <a id="art-1"></a>
 
-## §§ 1–228<sup>bis</sup>[^1_228bis3-1]
+<sup>1</sup> Das Gesetz regelt den Sanktionenvollzug im Kanton Luzern, insbesondere den Vollzug
 
-[^1_228bis3-1]: Aufgehoben durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
+- a. der Freiheitsstrafen und der freiheitsentziehenden oder ambulanten Massnahmen,
+- b. der gemeinnützigen Arbeit,
+- c. der Bewährungshilfe,
+- d. der Freiheitsstrafen und Schutzmassnahmen gegenüber Jugendlichen.
 
-## V. Titel: Der Vollzug von Schutzmassnahmen und Strafen[^v_titel_der_vollzug_von_schutzmassnahmen-1] 
+<sup>2</sup> Sofern keine besonderen Bestimmungen bestehen, ist das Gesetz ferner auf die Formen des Freiheitsentzuges gemäss § 5 Unterabsätze d–i sinngemäss anwendbar.
 
-[^v_titel_der_vollzug_von_schutzmassnahmen-1]: Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+## 2 Zuständigkeiten
 
-### § 229[^art_229-1] <a id="art-229"></a>
+### 2.1 Behörden
 
-2
+#### § 2 Aufgaben der Vollzugsbehörden <a id="art-2"></a>
 
-Art. 12-15 JStG[^art_229-2] und die Strafen nach den Art. 22–25 JStG.
+<sup>1</sup> Die zuständige Behörde
 
-<sup>2</sup> Sie bestimmt gemäss Art. 27 Abs. 5 JStG die Begleitperson des Jugendlichen.
+- a. vollzieht die Strafbefehle und -urteile der Strafbehörden, soweit Freiheitsstrafen, freiheitsentziehende oder ambulante Massnahmen und gemeinnützige Arbeit zu vollziehen sind,
+- b. vollzieht die Strafbefehle und -urteile der Strafbehörden des Jugendstrafrechts,
+- c. vollzieht auf dem Rechtshilfeweg
+  - 1. Strafbefehle und -urteile von Strafbehörden anderer Kantone,
+  - 2. Urteile und Entscheide der Strafbehörden des Bundes,
+  - 3. Strafverfügungen des Auditors und Urteile der Militärgerichte,
+- d. vollzieht das Inkasso von Bussen, Geldstrafen und Ersatzforderungen, soweit diese nicht nach § 96 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren (Justizgesetz) vom 10. Mai 2010[^art_2-1] einzuziehen sind,
+- e. übt im Rahmen der Bewährungshilfe die im Schweizerischen Strafgesetzbuch vom 21. Dezember 1937[^art_2-2] (StGB) vorgesehenen Aufgaben aus,
+- f. nimmt alle Aufgaben als Einweisungs- und Vollzugsbehörde wahr, soweit die Rechtsordnung nicht ausdrücklich eine andere Zuständigkeit vorsieht,
+- g. kann von den Strafbehörden mit weiteren Aufgaben im Vollzug beauftragt werden.
 
-[^art_229-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
-[^art_229-2]: SR 311.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+<sup>2</sup> Sie prüft die gesetzlichen Voraussetzungen zum Vollzug von Amtes wegen.
 
-### ...[^8-1]
+[^art_2-1]: SRL Nr. [260](https://srl.lu.ch/data/260/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_2-2]: SR [311.0](https://db.clex.ch/link/Bund/311.0/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-[^8-1]: Aufgehoben durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
+#### § 3 Besondere Zuständigkeiten <a id="art-3"></a>
 
-## VI. Titel: Kosten[^vi_titel_kosten9-1]
+<sup>1</sup> Das Gericht, welches eine Massnahme im Sinn von Artikel 68–73 StGB verhängt, ist für deren Vollzug zuständig. Vorbehalten bleibt § 96 Absatz 1e des Justizgesetzes.
 
-[^vi_titel_kosten9-1]: Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+#### § 4 Antragstellung bei nachträglichen Entscheiden <a id="art-4"></a>
 
-### § 230[^art_230-1] <a id="art-230"></a>
+<sup>1</sup> Die zuständige Behörde stellt dem zuständigen Gericht Antrag, wenn in einem Vollzugsverfahren ein Entscheid einer richterlichen Behörde vorbehalten ist.
 
-Verfahrenskosten
+<sup>2</sup> Das zuständige Gericht lädt die Staatsanwaltschaft bei Verfahren gemäss Absatz 1 zur Stellungnahme und Antragstellung ein.
 
-<sup>1</sup> Der Jugendliche, welcher zu einer Strafe oder einer Schutzmassnahme verurteilt oder von einer gerichtlichen Verfügung betroffen wird, hat die Kosten des Verfahrens zu tragen. Wenn die Umstände es rechtfertigen, können die Kosten den Eltern ganz oder teilweise überbunden oder diese für die Kosten solidarisch haftbar erklärt werden.
+#### § 5 Vollzugseinrichtungen <a id="art-5"></a>
 
-<sup>2</sup> Wenn besondere Umstände es rechtfertigen, kann ganz oder teilweise auf die Erhebung amtlicher Kosten verzichtet werden.
+<sup>1</sup> Justizvollzugsanstalten und andere Vollzugseinrichtungen dienen dem Vollzug
 
-[^art_230-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
+- a. von Freiheitsstrafen und freiheitsentziehenden Massnahmen,
+- b. von Freiheitsstrafen in der Form der Halbgefangenschaft, des tageweisen Vollzugs, des Arbeitsexternats sowie des Wohn- und Arbeitsexternats,
+- c. von Freiheitsstrafen und Schutzmassnahmen gegenüber Jugendlichen,
+- d. der Untersuchungs-, der Sicherheits- und der Auslieferungshaft,
+- e. von Zwangsmassnahmen im Ausländerrecht,
+- f. von Strafen und Massnahmen, die aus Sicherheits-, Disziplinar- oder Platzgründen vorübergehend nicht anderswo vollzogen werden können,
+- g. der Haft von Personen auf Transport,
+- h. einer vorläufigen Festnahme,
+- i. einer fürsorgerischen Unterbringung.
 
-### 3
+### 2.2 Beizug von Privaten
 
-#### § 230<sup>bis</sup>[^art_230-2] <a id="art-230bis"></a>
+#### § 6 Übertragung von Vollzugsaufgaben an private Anstalten und Einrichtungen <a id="art-6"></a>
 
-<sup>4</sup> Ausserordentliche Kosten, die mit dem eigentlichen Strafvollzug in keinem unmittelbaren Zusammenhang stehen und die der Staat nicht aufgrund besonderer Gesetzesvorschriften zu tragen hat, wie Kosten für Pflege und Aufenthalt in Spitälern oder psychiatrischen Kliniken oder für zahnärztliche Behandlung, sind gemäss Abs. 2 zu verlegen.
+<sup>1</sup> Das Justiz- und Sicherheitsdepartement kann privat geführten Anstalten und Einrichtungen die Bewilligung zum Vollzug von Strafen und Massnahmen erteilen, soweit das Bundesrecht dies vorsieht. Es kann ihnen mit der Bewilligung das Disziplinarrecht übertragen.
 
-<sup>5</sup> und <sup>6</sup>...[^art_230-3]
+<sup>2</sup> Die privaten Anstalten und Einrichtungen haben sich an den Vollzugsgrundsätzen des Bundesrechts zu orientieren und müssen über das erforderliche Fachpersonal verfügen.
 
-[^art_230-2]: Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
-[^art_230-3]: Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde Absatz 2 neu gefasst und die Absätze 5 und 6 wurden aufgehoben. 
+<sup>3</sup> Die zuständige Behörde kann privaten Anstalten und Einrichtungen im Rahmen der Bewilligung gemäss Absatz 1 Vollzugsaufgaben übertragen.
 
-### ...[^15-1]
+#### § 7 Beizug von privaten Fachpersonen in Vollzugseinrichtungen <a id="art-7"></a>
 
-[^15-1]: Die Zwischentitel «Sechster Abschnitt: Die Rechtsmittel» bis und mit «Neunter Abschnitt: Die Verfahrenskosten und Entschädigungen» wurden aufgehoben durch das Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
+<sup>1</sup> Vollzugseinrichtungen können für die Erfüllung einzelner Aufgaben private Fachpersonen beiziehen.
 
-### §§ 231–285k[^231_285k16-1]
+<sup>2</sup> Hoheitliche Kompetenzen dürfen nicht an private Fachpersonen übertragen werden.
 
-[^231_285k16-1]: Aufgehoben durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
+#### § 8 Beizug von privaten Personen <a id="art-8"></a>
 
-### Zehnter Abschnitt: Die Vollstreckung des Urteils[^zehnter_abschnitt_die_vollstreckung_des_-1]
+<sup>1</sup> Die zuständige Behörde kann für den Vollzug ambulanter Behandlungen und für die Kontrolle von Weisungen gegenüber Erwachsenen sowie für den Vollzug von Schutzmassnahmen gegenüber Jugendlichen private Fachpersonen beiziehen.
 
-[^zehnter_abschnitt_die_vollstreckung_des_-1]: Der frühere neunte Abschnitt wurde zum zehnten Abschnitt, gemäss G vom 14. Mai 1974, in Kraft seit dem 1. September 1974 (G XVIII 406). 
+<sup>2</sup> Die privaten Fachpersonen müssen über die erforderlichen fachlichen Kompetenzen verfügen.
 
-## I. Titel: Die Meldung an die Vollzugsbehörde
+### 2.3 Aufsicht
 
-### § 286 <a id="art-286"></a>
+#### § 9 <a id="art-9"></a>
 
-4
+<sup>1</sup> Das Justiz- und Sicherheitsdepartement übt die Aufsicht über den Justizvollzug aus, soweit das Bundesrecht oder das kantonale Recht diese nicht einer richterlichen Behörde überträgt.
 
-## II. Titel: Allgemeines[^ii_titel_allgemeines22-1]
+## 3 Rechte und Pflichten der eingewiesenen Personen
 
-[^ii_titel_allgemeines22-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
+### § 10 Rechte der eingewiesenen Personen <a id="art-10"></a>
 
-### § 287[^art_287-1] <a id="art-287"></a>
+<sup>1</sup> Eingewiesene Personen haben Anspruch auf Achtung ihrer Menschenwürde und Schutz ihrer Persönlichkeit.
 
-Behörden Die zuständige kantonale Behörde nimmt alle Aufgaben wahr, für welche nach Bundesrecht der Kanton zuständig ist.
+<sup>2</sup> Ihre Rechte dürfen nur so weit beschränkt werden, als der Freiheitsentzug und das Zusammenleben in der Vollzugseinrichtung sowie die Aufrechterhaltung eines geordneten Betriebes es erfordern. Die Beschränkungen müssen verhältnismässig sein.
 
-[^art_287-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
+### § 11 Pflichten der eingewiesenen Personen <a id="art-11"></a>
 
-### § 287<sup>bis</sup>[^art_287-2] <a id="art-287bis"></a>
+<sup>1</sup> Die eingewiesenen Personen haben an der Erreichung der Vollzugsziele aktiv mitzuwirken und alles zu unterlassen, was deren Verwirklichung, die geordnete Durchführung des Vollzugs und die Aufrechterhaltung von Sicherheit und Ordnung in der Vollzugseinrichtung gefährdet.
 
-Gericht
+<sup>2</sup> Damit die für die Gesundheit der eingewiesenen Personen und des Personals der Vollzugseinrichtung erforderlichen Präventionsmassnahmen sichergestellt werden können, ist bei eingewiesenen Personen die Abklärung des körperlichen Gesundheitszustandes durch medizinisches Fachpersonal gestattet.
 
-<sup>1</sup> Soweit das Bundesrecht in Vollzugsangelegenheiten eine Beurteilung durch ein Gericht vorsieht, ist die richterliche Behörde zuständig, welche kantonal letztinstanzlich entschieden hat. Vorbehalten bleiben anders lautende besondere Bestimmungen des Bundesrechts oder des kantonalen Rechts.
+<sup>3</sup> Ist es für die Vollzugsplanung notwendig, kann die Vollzugsbehörde eingewiesene Personen verpflichten, sich einer Begutachtung durch einen Psychiater oder eine Psychiaterin zu unterziehen.
 
-<sup>2</sup> Für den Vollzug von Entscheiden des Bundesstrafgerichtes ist das Kriminalgericht zuständig.
+## 4 Vollzugsverfahren
 
-<sup>3</sup> Ist gemäss den Absätzen 1 und 2 ein Gericht für den Vollzug zuständig, entscheidet der Einzelrichter, ausser in Fällen von stationären Massnahmen sowie bei Verwahrungen.
+### 4.1 Verfahren
 
-[^art_287-2]: Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+#### § 12 Zustellung der Strafurteile und Akten <a id="art-12"></a>
 
-### 5
+<sup>1</sup> Die Strafbehörden stellen der zuständigen Behörde ihre rechtskräftigen Strafbefehle, Urteile oder Vollzugsentscheide sowie sämtliche für den Vollzug erforderlichen Akten zu.
 
-#### § 287<sup>ter</sup>[^art_287-3] <a id="art-287ter"></a>
+#### § 13 Antritt von Freiheitsstrafen und freiheitsentziehenden Massnahmen <a id="art-13"></a>
 
-[^art_287-3]: Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+<sup>1</sup> Freiheitsstrafen sind in der Regel sofort zu vollziehen. Freiheitsentziehende Massnahmen sind sofort anzutreten.
 
-#### § 287<sup>quinquies</sup>[^art_287-4] <a id="art-287quinquies"></a>
+#### § 14 Aufschub und Unterbrechung <a id="art-14"></a>
 
-Disziplinarwesen
+<sup>1</sup> Der Sanktionenvollzug kann auf Ersuchen der verurteilten Person aus wichtigen Gründen um höchstens ein Jahr aufgeschoben oder für höchstens ein Jahr unterbrochen werden. Bei ihrem Entscheid hat die zuständige Behörde die voraussichtliche Vollzugsdauer sowie eine allfällige Flucht- oder Wiederholungsgefahr zu berücksichtigen.
 
-<sup>1</sup> Der Regierungsrat erlässt für den Straf- und Massnahmenvollzug ein Disziplinarrecht.
+<sup>2</sup> Als wichtige Gründe nach Absatz 1 gelten
 
-<sup>2</sup> Er umschreibt die Disziplinartatbestände, bestimmt die Sanktionen und deren Zumessung und regelt das Verfahren.
+- a. vollständige Hafterstehungsunfähigkeit,
+- b. ausserordentliche und unaufschiebbare persönliche, familiäre oder berufliche Vorkommnisse und Pflichten.
 
-[^art_287-4]: Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+<sup>3</sup> Beruft sich die betroffene Person auf mangelnde Hafterstehungsfähigkeit, muss sie unaufgefordert ein aktuelles und begründetes Arztzeugnis einreichen. Über die Hafterstehungsfähigkeit entscheidet die zuständige Behörde.
 
-#### § 287<sup>sexies</sup>[^art_287-5] <a id="art-287sexies"></a>
+<sup>4</sup> Die zuständige Behörde kann zu Aufschubs- und Unterbrechungsgesuchen besondere Untersuchungen anordnen.
 
-Kostenbeteiligung gemäss Art. 380 StGB
+<sup>5</sup> Sie kann vorsorgliche Massnahmen anordnen, wenn die öffentliche Sicherheit dies erfordert.
 
-<sup>1</sup> Die verurteilte Person hat sich an den Kosten des Straf- und Massnahmenvollzuges im Rahmen des Art. 380 StGB in angemessener Weise zu beteiligen.
+#### § 15 Vorzeitiger Massnahmenvollzug <a id="art-15"></a>
 
-<sup>2</sup> Erzielt die verurteilte Person durch ihre Tätigkeit im Rahmen der Halbgefangenschaft, des Arbeitsexternats, des Wohn- und Arbeitsexternats oder einer anderen Vollzugsform ein Einkommen, kann sie verhalten werden, sich bis zu einem Höchstbetrag von Fr. 100.– pro Tag angemessen an den Vollzugskosten zu beteiligen.
+<sup>1</sup> Der vorzeitige Massnahmenvollzug nach den Bestimmungen der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^art_15-1] (StPO) erfolgt in Absprache mit der zuständigen Behörde. Die Verfahrensleitung übermittelt dieser Behörde bei Bedarf die erforderlichen Akten.
 
-<sup>3</sup> Verweigert die verurteilte Person in einer Vollzugsinstitution die ihr zugewiesene und zumutbare Arbeit, kann sie verhalten werden, sich nach Massgabe ihrer finanziellen Verhältnisse in angemessener Weise an den persönlichen Ausgaben zu beteiligen.
+<sup>2</sup> Ergibt eine ärztliche Untersuchung, dass die beschuldigte Person psychisch schwer gestört oder von Suchtstoffen oder in anderer Weise abhängig ist und dringend einer besonderen Behandlung bedarf, kann die Verfahrensleitung dem zuständigen Gericht eine vorsorgliche Massnahme (Art. 59, 60 und 63 StGB) beantragen, wenn die beschuldigte Person eines damit zusammenhängenden Verbrechens oder Vergehens beschuldigt wird.
 
-[^art_287-5]: Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+[^art_15-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-## III. Titel: Der Vollzug von Bussen, Geldstrafen, gemeinnütziger Arbeit und Freiheitsstrafen[^iii_titel_der_vollzug_von_bussen_geldstr-1] 
+#### § 16 Besondere Vollzugsformen <a id="art-16"></a>
 
-[^iii_titel_der_vollzug_von_bussen_geldstr-1]: Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+<sup>1</sup> Ist für den Vollzug einer Freiheitsstrafe oder Ersatzfreiheitsstrafe eine besondere Vollzugsform zulässig, klärt die zuständige Behörde die Voraussetzungen ab und erlässt einen Vollzugsbefehl.
 
-### § 288[^art_288-1] <a id="art-288"></a>
+#### § 17 Vollzugseinrichtung und -ort <a id="art-17"></a>
 
-Behörde Die zuständige kantonale Behörde vollzieht a. Bussen; b. Geldstrafen im Sinn von Art. 35 StGB; c. gemeinnützige Arbeit; d. Freiheitsstrafen.
+<sup>1</sup> Die Vollzugsbehörde bestimmt die Vollzugseinrichtung für den Vollzug von Freiheitsstrafen und freiheitsentziehenden Massnahmen.
 
-[^art_288-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
+<sup>2</sup> Sie kann die eingewiesene Person zur Fortsetzung des Vollzugs in eine andere Vollzugseinrichtung oder in eine andere Abteilung mit erhöhter Sicherheit versetzen, wenn
 
-### § 288<sup>bis</sup>[^art_288-2] <a id="art-288bis"></a>
+- a. ihr Zustand oder ihr Verhalten dies notwendig macht,
+- b. ihre Behandlung dies erfordert,
+- c. ihre Eingliederung in die Vollzugseinrichtung dadurch eher erreicht wird,
+- d. ihre Sicherheit, die Sicherheit der anderen eingewiesenen Personen oder des Personals der Vollzugseinrichtung dies erfordert oder
+- e. Belegungsprobleme bestehen.
 
-6
+<sup>3</sup> Die Vollzugsbehörde kann die Versetzung in eine psychiatrische Klinik oder in ein Spital auf ärztlichen Bericht hin anordnen. In dringenden Fällen ist die Leitung der Vollzugseinrichtung dazu ermächtigt. Sie setzt die Vollzugsbehörde von der Versetzung unverzüglich in Kenntnis.
 
-[^art_288-2]: Eingefügt durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+#### § 18 Vollzugsplan <a id="art-18"></a>
 
-### Antritt und Aufschub von Freiheitsstrafen
+<sup>1</sup> Ist eine Person zu mindestens sechs Monaten Freiheitsstrafe verurteilt, erstellt die Leitung der Vollzugseinrichtung zu Beginn des Vollzugs im Hinblick auf die Gestaltung des Vollzugs, die Erreichung der Vollzugsziele und die Wiedereingliederung in die Gesellschaft nach der Entlassung einen Vollzugsplan.
 
-#### § 289[^art_289-1] <a id="art-289"></a>
+<sup>2</sup> Der Vollzugsplan ist während der Dauer des Vollzugs in regelmässigen Abständen zu überprüfen und allenfalls anzupassen und der Vollzugsbehörde unaufgefordert zuzustellen.
 
-<sup>1</sup> Freiheitsstrafen sind in der Regel sofort zu vollziehen.
+#### § 19 Durchgehende Betreuung und Zusammenarbeit <a id="art-19"></a>
 
-<sup>2</sup> Die zuständige kantonale Behörde kann auf Ersuchen des Verurteilten den Vollzug aus wichtigen Gründen um höchstens ein Jahr aufschieben.
+<sup>1</sup> Die zuständige Behörde stellt die durchgehende Betreuung der eingewiesenen Personen sicher.
 
-<sup>3</sup> Der Vollzug muss aufgeschoben werden: a. wenn der Verurteilte psychisch schwer gestört ist; b. wenn die Strafverbüssung seine Gesundheit ernstlich gefährden würde.
+<sup>2</sup> Sie arbeitet mit den Straf- und Vollzugsbehörden, den Betreuungs- und Sozialdiensten der Vollzugseinrichtungen sowie mit privaten und staatlichen Sozial- und Fachdiensten zusammen.
 
-<sup>4</sup> Bei Fluchtgefahr werden die nötigen Massnahmen getroffen.
+<sup>3</sup> Verurteilte Personen werden unter Einbezug von ihnen nahestehenden Personen sowie ihrer Arbeitgeber betreut und unterstützt, namentlich zur Vermittlung sozialer Sicherheit, zur Verminderung des Rückfallrisikos sowie durch Begleitung von angeordneten Therapien und Weisungen.
 
-[^art_289-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
+### 4.2 Umgang mit Personendaten
 
-### Kosten
+#### § 20 Datenbearbeitung <a id="art-20"></a>
 
-#### § 290[^art_290-1] <a id="art-290"></a>
+<sup>1</sup> Im Sanktionenvollzug tätige Mitarbeiterinnen und Mitarbeiter sind berechtigt, die über eine eingewiesene Person angelegten Vollzugsakten einzusehen und an berechtigte Fachpersonen weiterzugeben, soweit dies für deren Aufgabenerfüllung erforderlich ist.
 
-<sup>1</sup> Die Kosten des Strafvollzuges trägt der Staat.
+#### § 21 Datenaustausch unter Behörden <a id="art-21"></a>
 
-<sup>2</sup> An die Kosten des Vollzuges hat der Verurteilte nach den Bestimmungen von Art. 380 Abs. 2 StGB in angemessener Weise beizutragen.
+<sup>1</sup> Zur Erfüllung ihrer Aufgaben darf die zuständige Behörde Personendaten von verurteilten oder eingewiesenen Personen von anderen Behörden einfordern.
 
-<sup>3</sup> Ausserordentliche Kosten, die mit dem eigentlichen Strafvollzug in keinem unmittelbaren Zusammenhang stehen und die der Staat nicht aufgrund anderer Gesetzesvorschriften zu tragen hat, wie Kosten für Spitalpflege, Aufenthalt in Heil- oder Pflegeinstitutionen oder für zahnärztliche Behandlung, sind gemäss § 301 Absatz 1 zu verlegen.[^art_290-2]
+<sup>2</sup> Weist eine andere Behörde nach, dass sie die Information zur Erfüllung einer gesetzlich vorgesehenen Aufgabe benötigt, darf die zuständige Behörde ihr Auskünfte über verurteilte oder eingewiesene Personen erteilen.
 
-[^art_290-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
-[^art_290-2]: Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342). 
+<sup>3</sup> Andere Behörden nach den Absätzen 1 und 2 sind namentlich
 
-### 7
+- a. die Strafbehörden,
+- b. die Behörden des Justizvollzugs sowie Vollzugseinrichtungen,
+- c. die Ausländerbehörden,
+- d. die Strassenverkehrsämter,
+- e. die Kindes- und Erwachsenenschutzbehörden,
+- f. die IV-Stellen,
+- g. die regionalen Arbeitsvermittlungszentren,
+- h. die Ausgleichskassen,
+- i. die Sozialämter der Gemeinden,
+- j. die Betreibungsämter.
 
-#### § 291 <a id="art-291"></a>
+<sup>4</sup> Zur Erfüllung ihrer Aufgaben kann die zuständige Behörde Einsicht in die Daten der kantonalen Einwohnerplattform nehmen.
 
-### b) Vernehmlassung; Entscheid
+#### § 22 Dateneinsicht für Fachpersonen <a id="art-22"></a>
 
-#### § 292[^art_292-1] <a id="art-292"></a>
+<sup>1</sup> Psychiaterinnen und Psychiater, Ärztinnen und Ärzte, Psychologinnen und Psychologen und andere Fachpersonen, die mit einer Begutachtung oder Behandlung betraut sind, dürfen in die Vollzugsakten, einschliesslich besonders schützenswerter Personendaten und Persönlichkeitsprofile, Einsicht nehmen, soweit die Aktenkenntnis für ihre Aufgabenerfüllung erforderlich ist.
 
-<sup>1</sup> Über die bedingte Entlassung entscheidet die zuständige kantonale Behörde.
+#### § 23 Datenbekanntgabe an Dritte und Anzeigepflicht <a id="art-23"></a>
 
-<sup>2</sup> Die zuständige kantonale Behörde kann die Vernehmlassung des Staatsanwaltes und der richterlichen Behörde einholen, welche in letzter kantonaler Instanz geurteilt hat.
+<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter der Vollzugsbehörden und der Vollzugseinrichtungen sorgen dafür, dass die betreute Person sie für einen Informationsaustausch gegenüber Dritten von der Schweigepflicht entbindet.
 
-[^art_292-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
+<sup>2</sup> Entbindet die betreute Person den Mitarbeiter oder die Mitarbeiterin dieser Behörden nicht von der Schweigepflicht, darf die Mitarbeiterin oder der Mitarbeiter ausnahmsweise mit Dritten, namentlich mit Schuldenberatungsstellen, Arbeitsvermittlungsstellen, Krankenversicherungen, Arbeitgebern, Wohnungsvermietern, Opfern oder Familienangehörigen, Kontakt aufnehmen, sofern dies zur Resozialisierung oder Rückfallverhinderung der betreuten Person wesentlich beiträgt.
 
-### Probezeit und Erteilung von Weisungen
+<sup>3</sup> Die Mitarbeiterinnen und Mitarbeiter der Vollzugsbehörden und der Vollzugseinrichtungen sind zur Anzeige an die Staatsanwaltschaft verpflichtet, wenn sie in ihrer Tätigkeit konkrete Anhaltspunkte für ein von Amtes wegen zu verfolgendes Vergehen oder Verbrechen feststellen.
 
-#### § 293[^art_293-1] <a id="art-293"></a>
+## 5 Zwangsmassnahmen
 
-Die zuständige kantonale Behörde a. legt die Probezeit im Sinn von Art. 87 StGB fest; b. ordnet in der Regel für die Dauer der Probezeit Bewährungshilfe an; c. kann dem bedingt Entlassenen Weisungen erteilen (Art. 87 Abs. 2 StGB).
+### 5.1 Allgemeines
 
-[^art_293-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
+#### § 24 Vorbehalt <a id="art-24"></a>
 
-### Rückversetzung
+<sup>1</sup> Die Rechte und Pflichten eingewiesener Personen gemäss den §§ 10 und 11 gelten auch bei der Anordnung von Zwangsmassnahmen, soweit nachfolgend nichts Abweichendes bestimmt ist.
 
-#### § 294[^art_294-1] <a id="art-294"></a>
+#### § 25 Vollzugsrechtliche Sicherheitshaft <a id="art-25"></a>
 
-<sup>1</sup> Die für die Beurteilung der neuen Tat zuständige richterliche Behörde ordnet die Rückversetzung an.
+<sup>1</sup> Die zuständige Behörde kann eine Person vor oder gleichzeitig mit der Einleitung eines Verfahrens auf Erlass eines nachträglichen richterlichen Entscheides gemäss den Artikeln 363 ff. StPO in Sicherheitshaft setzen, wenn eine hinreichende Wahrscheinlichkeit besteht, dass es zur Rückversetzung in den Straf- und Massnahmenvollzug oder zur Anordnung einer Freiheitsstrafe oder einer freiheitsentziehenden Massnahme kommt und zudem mindestens eine der folgenden Voraussetzungen erfüllt ist:
 
-<sup>2</sup> Sie kann im Sinn von Art. 89 Abs. 2 StGB auf die Rückversetzung verzichten und den Verurteilten verwarnen.
+- a. die Öffentlichkeit ist erheblich gefährdet,
+- b. die Erfüllung des Massnahmenzweckes kann nicht anders gewährleistet werden,
+- c. Fluchtgefahr.
 
-<sup>3</sup> In dringenden Fällen kann die Polizei den bedingt Entlassenen vorläufig festnehmen. Sie erstattet der zuständigen richterlichen Behörde unverzüglich Bericht.
+<sup>2</sup> Sie beantragt dem Zwangsmassnahmengericht innert 48 Stunden seit der Festnahme die Verlängerung der Sicherheitshaft.
 
-[^art_294-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
+<sup>3</sup> Erfährt sie nach der Einleitung eines Verfahrens auf Erlass eines nachträglichen richterlichen Entscheides die Haftgründe nach Absatz 1, beantragt sie bei der Verfahrensleitung die Anordnung der Sicherheitshaft.
 
-#### § 295[^art_295-1] <a id="art-295"></a>
+<sup>4</sup> Die Sicherheitshaft wird nach den Regeln des Vollzugs von Freiheitsstrafen durchgeführt.
 
-8
+#### § 26 Vorübergehende Versetzung <a id="art-26"></a>
 
-[^art_295-1]: Eingefügt durch Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
+<sup>1</sup> Die zuständige Behörde kann eine Person in eine andere Vollzugseinrichtung versetzen, wenn die freiheitsentziehende Massnahme vorübergehend undurchführbar ist und dies zu einer erheblichen Gefährdung der Öffentlichkeit oder des Massnahmenzweckes führt.
 
-## IV. Titel: Der Vollzug von therapeutischen, sichernden und anderen Massnahmen sowie der Verwahrung[^iv_titel_der_vollzug_von_therapeutischen-1] 
+#### § 27 Erkennungsdienstliche Massnahmen <a id="art-27"></a>
 
-[^iv_titel_der_vollzug_von_therapeutischen-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
+<sup>1</sup> Zur Sicherung des Vollzugs darf die Leitung der Vollzugseinrichtung insbesondere folgende erkennungsdienstliche Massnahmen anordnen:
 
-### § 296[^art_296-1] <a id="art-296"></a>
+- a. die Abnahme von Fingerabdrücken,
+- b. die Anfertigung von Fotografien,
+- c. die Durchführung von Messungen,
+- d. die Feststellung körperlicher Merkmale.
 
-Behörde Die zuständige kantonale Behörde a. vollzieht die therapeutischen Massnahmen nach Art. 59 ff. StGB und die Verwahrung nach Art. 64 ff. StGB, soweit nicht Vollzugsaufgaben von Bundesrechts wegen der zuständigen richterlichen Behörde obliegen; b. entscheidet über die bedingte Entlassung aus dem Massnahmenvollzug und setzt die Dauer der Probezeit fest; c. stellt dem Gericht gegebenenfalls gemäss Art. 62c Abs. 4 StGB Antrag auf Verwahrung; d. informiert die Vormundschaftsbehörde, falls sie bei Aufhebung der Massnahme eine vormundschaftliche Massnahme für angezeigt hält.
+<sup>2</sup> Die Resultate aus erkennungsdienstlichen Massnahmen dürfen der Polizei zur Erfüllung polizeilicher Aufgaben, insbesondere zu Fahndungszwecken, zugestellt werden.
 
-[^art_296-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
+<sup>3</sup> Die erkennungsdienstlichen Unterlagen sind spätestens zehn Jahre nach dem definitiven Entlassungszeitpunkt zu vernichten.
 
-### § 297[^art_297-1] <a id="art-297"></a>
+#### § 28 Kontrollen und Durchsuchungen <a id="art-28"></a>
 
-Besonderheiten bei ambulanten Massnahmen Die zuständige kantonale Behörde a. verfügt im Sinn von Art. 63 Abs. 3 StGB die vorübergehende stationäre Behandlung eines Täters, wenn dies zur Einleitung der ambulanten Behandlung geboten ist; b. stellt dem Gericht Antrag auf Verlängerung der ambulanten Behandlung im Sinn von Art. 63 Abs. 4 StGB; c. stellt im Sinn von Art. 63b Abs. 3 StGB fest, ob die in Freiheit durchgeführte ambulante Behandlung für Dritte als gefährlich erscheint, sodass die aufgeschobene Freiheitsstrafe vollzogen und die ambulante Behandlung während des Vollzuges der Freiheitsstrafe weiterzuführen ist.
+<sup>1</sup> Zum Schutz der Ordnung und Sicherheit der Vollzugseinrichtung können die persönlichen Effekten und die Unterkunft der eingewiesenen Person jederzeit durchsucht werden.
 
-[^art_297-1]: Der am 14. Mai 1974 aufgehobene § 297 (G XVIII 406), wurde durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wieder eingefügt. 
+<sup>2</sup> Bei eingewiesenen Personen, die verdächtigt werden, unerlaubte Gegenstände auf sich zu tragen oder in Körperöffnungen zu verbergen, kann nach Artikel 85 Absatz 2 StGB eine Leibesvisitation angeordnet werden.
 
-### 9
+<sup>3</sup> In sinngemässer Anwendung von Artikel 85 Absatz 2 StGB können Atemluft-, Urin-, Blut- und Haarkontrollen durchgeführt werden.
 
-#### § 298[^art_298-1] <a id="art-298"></a>
+#### § 29 Abhören von Telefongesprächen <a id="art-29"></a>
 
-<sup>2</sup> Die zuständige kantonale Behörde hat die periodischen Prüfungen im Sinn von Art. 64b Abs. 1 StGB vorzunehmen. Sie geht dabei nach Art. 64b Abs. 2 StGB vor.
+<sup>1</sup> Telefongespräche von inhaftierten Personen dürfen zum Schutz der Ordnung und Sicherheit der Vollzugseinrichtung aufgezeichnet werden.
 
-[^art_298-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
+<sup>2</sup> Die Aufzeichnungen sind spätestens nach 100 Tagen, soweit sie nicht für ein Straf-, Zivil- oder Verwaltungsverfahren beigezogen wurden, zu löschen.
 
-### Vollzug von Berufsverboten
+<sup>3</sup> Aufgezeichnete Telefongespräche dürfen durch die Leitung der Vollzugseinrichtung abgehört werden, sofern der Verdacht besteht, dass Disziplinarvergehen gemäss § 40 Absatz 2a, c, g, h, i oder j begangen werden.
 
-#### § 299[^art_299-1] <a id="art-299"></a>
+<sup>4</sup> Telefongespräche von inhaftierten Personen mit ihrem Rechtsbeistand dürfen weder aufgenommen noch abgehört werden.
 
-Über die inhaltliche oder zeitliche Einschränkung oder über die Aufhebung von Berufsverboten nach Art. 67a StGB entscheidet die zuständige kantonale Behörde.
+#### § 30 Visuelle Überwachung <a id="art-30"></a>
 
-[^art_299-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
+<sup>1</sup> Die Vollzugseinrichtungen können mit Anlagen zur visuellen Überwachung ausgerüstet werden. Die Anlagen dienen
 
-### Anstalten und Institutionen
+- a. der Gewährleistung der Ordnung und Sicherheit der Vollzugseinrichtung, der Sicherheit des Personals, der eingewiesenen Personen sowie Dritter,
+- b. der Überwachung des Gesundheitszustandes von eingewiesenen Personen.
 
-#### § 300[^art_300-1] <a id="art-300"></a>
+<sup>2</sup> Die Leitung der Vollzugseinrichtung legt fest, welche Räume und Flächen innerhalb der Vollzugseinrichtung im Einzelnen visuell überwacht werden. Es können visuell überwacht werden
 
-Die zuständige kantonale Behörde bestimmt die Anstalten und Institutionen, in denen die therapeutischen Massnahmen zu vollziehen sind.
+- a. alle Räume und Flächen mit Ausnahme der ordentlichen Unterkünfte der eingewiesenen Personen,
+- b. spezielle Unterkünfte von eingewiesenen Personen, namentlich die Disziplinar- und Sicherheitszellen, sofern besondere Umstände oder der Gesundheitszustand der eingewiesenen Person eine visuelle Überwachung erfordern.
 
-[^art_300-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
+<sup>3</sup> Aufgezeichnete Daten dürfen durch die Leitung der Vollzugseinrichtung erst dann ausgewertet werden, wenn Verdachtsgründe für ein Disziplinarvergehen oder eine Straftat vorliegen.
 
-### Kosten
+<sup>4</sup> Neben der Leitung der Vollzugseinrichtung erhalten weitere Behörden nur in einem allfälligen Straf-, Zivil- oder Verwaltungsverfahren Einsicht in die Aufzeichnungen
 
-#### § 301[^art_301-1] <a id="art-301"></a>
+<sup>5</sup> Aufgezeichnete Personendaten müssen unmittelbar nach der Auswertung durch die Leitung der Vollzugseinrichtung, spätestens aber 100 Tage nach der Aufzeichnung vernichtet oder überschrieben werden, soweit sie nicht für ein Straf-, Zivil- oder Verwaltungsverfahren beigezogen wurden.
 
-<sup>1</sup> Die Kosten der Massnahmen tragen in nachstehender Reihenfolge:
+#### § 31 Besondere Sicherheitsmassnahmen <a id="art-31"></a>
 
-<sup>1.</sup> der Verurteilte;
+<sup>1</sup> Die Leitung der Vollzugseinrichtung kann gegenüber eingewiesenen Personen besondere Sicherheitsmassnahmen anordnen, wenn deren Verhalten oder psychischer Zustand in erhöhtem Masse das Risiko der Flucht, der Eigen- oder Fremdgefährdung oder der Gefährdung einer Sache birgt.
 
-<sup>2.</sup> der Staat.[^art_301-2]
+<sup>2</sup> Als besondere Sicherheitsmassnahmen sind namentlich zulässig
 
-<sup>2</sup> Wird während des Strafverfahrens eine vorsorgliche Einweisung verfügt, so gelten deren Kosten als Vollzugskosten, sofern das Endurteil eine Massnahme anordnet.
+- a. Entziehung oder Vorenthaltung von Gegenständen,
+- b. Beobachtung bei Tag und Nacht,
+- c. Absonderung von den anderen eingewiesenen Personen,
+- d. vorübergehende Beschränkung des Kontakts zur Aussenwelt,
+- e. Entziehung oder Beschränkung des Aufenthaltes im Freien,
+- f. Unterbringung in einem besonders gesicherten Raum ohne gefährdende Gegenstände,
+- g. Fesselung.
 
-<sup>3</sup> und <sup>4</sup>...[^art_301-3]
+<sup>3</sup> Die Versetzung in eine andere Vollzugseinrichtung gemäss § 17 Absatz 2 bleibt vorbehalten.
 
-[^art_301-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
-[^art_301-2]: Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde Absatz 1 neu gefasst und die Absätze 3 und 4 wurden aufgehoben. 
-[^art_301-3]: Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde Absatz 1 neu gefasst und die Absätze 3 und 4 wurden aufgehoben. 
+<sup>4</sup> Wird die Versetzung in eine andere Vollzugseinrichtung an einem Samstag, einem Sonntag oder einem kantonalen Feiertag gemäss § 76 des Justizgesetzes durchgeführt, hat die Vollzugseinrichtung die Einweisungsbehörde am nächsten Arbeitstag darüber zu informieren.
 
-### ...[^49-1]
+<sup>5</sup> Die Massnahmen nach Absatz 2 dürfen nur so lange beibehalten werden, als ein zwingender Grund dafür besteht. Gegenüber Jugendlichen sind die Sicherheitsmassnahmen nach Absatz 2f und g nicht gestattet.
 
-[^49-1]: Aufgehoben durch G vom 14. Mai 1974, in Kraft seit dem 1. September 1974 (G XVIII 406).
+#### § 32 Festnahmen <a id="art-32"></a>
 
-#### § 302[^art_302-1] <a id="art-302"></a>
+<sup>1</sup> Ist eine eingewiesene Person entwichen oder hält sie sich sonst ohne Erlaubnis ausserhalb der Vollzugseinrichtung auf, wird ihre Festnahme und Zuführung unverzüglich angeordnet. Die Einweisungsbehörde ist darüber zu informieren.
 
-10
+<sup>2</sup> Die Mitarbeiterinnen und Mitarbeiter der Vollzugseinrichtung können die betreffende Person selbst festnehmen und zurückbringen.
 
-<sup>2</sup> Gegen Entscheide der zuständigen kantonalen Behörde, welche in Anwendung von Bundesrecht ergehen, kann innert 20 Tagen Verwaltungsgerichtsbeschwerde beim Kantonsgericht geführt werden.
+### 5.2 Unmittelbarer Zwang
 
-[^art_302-1]: Eingefügt durch Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
+#### 5.2.1 Voraussetzung der Anordnung
 
-### ...[^51-1]
+##### § 33 <a id="art-33"></a>
 
-[^51-1]: Aufgehoben durch G vom 14. Mai 1974, in Kraft seit dem 1. September 1974 (G XVIII 406).
+<sup>1</sup> Physischer oder anderer unmittelbar wirksamer Zwang darf gegenüber Jugendlichen und Erwachsenen im Sanktionenvollzug angewendet werden:
 
-### §§ 303–309[^303_30952-1]
+- a. um Personen vor einer erheblichen Gefahr zu schützen,
+- b. um die Flucht von eingewiesenen Personen zu verhindern oder um flüchtige Personen zu ergreifen,
+- c. um die betriebliche Sicherheit und Ordnung aufrechtzuerhalten oder wieder herzustellen.
 
-[^303_30952-1]: Aufgehoben durch G vom 14. Mai 1974, in Kraft seit dem 1. September 1974 (G XVIII 406).
+<sup>2</sup> Unmittelbar wirksamer Zwang darf nur angewendet werden, wenn andere Massnahmen versagt haben oder nicht zur Verfügung stehen.
 
-## VI. Titel: Der Vollzug von Entscheidungen über Zivilansprüche, Kosten und Ersatzforderungen[^vi_titel_der_vollzug_von_entscheidungen_-1] 
+<sup>3</sup> Es ist die jeweils mildeste Zwangsmassnahme zu wählen. Sie darf nur so lange andauern, als die sie rechtfertigenden Voraussetzungen gegeben sind. Den betroffenen Personen ist so weit Entscheidungsfreiheit zu belassen, als es mit ihrer eigenen und der öffentlichen Sicherheit vereinbar ist.
 
-[^vi_titel_der_vollzug_von_entscheidungen_-1]: Fassung des Titels gemäss Änderung vom 26. Juni 1989, in Kraft seit dem 1. Januar 1990 (G 1989 285). 
+<sup>4</sup> Ist unmittelbar wirksamer Zwang angewendet worden, ist dies zu protokollieren.
 
-### § 310 <a id="art-310"></a>
+#### 5.2.2 Zwangsmedikation
 
-Zivilansprüche, Kosten und Ersatzforderungen[^art_310-1]
+##### § 34 Allgemeines <a id="art-34"></a>
 
-<sup>1</sup> Entscheidungen über Zivilansprüche, Kosten und Ersatzforderungen nach Art. 71 Abs. 1 StGB werden nach den Bestimmungen der Zivilprozessordnung und des Bundesgesetzes über Schuldbetreibung und Konkurs[^art_310-2] vollstreckt. Vorbehalten bleibt Art. 73 StGB.[^art_310-3]
+<sup>1</sup> Eine Zwangsmedikation im Sinn dieses Gesetzes ist eine medikamentöse Massnahme, die ohne Einwilligung der betroffenen Person durchgeführt wird mit dem Ziel, deren Gesundheitszustand zu erhalten, zu verbessern oder Dritte zu schützen.
 
-<sup>2</sup> Die zuständige kantonale Behörde besorgt den Einzug der dem Staat zugesprochenen Zivilansprüche und Ersatzforderungen und ist auch für allfällige Reduktionen und Erlasse zuständig.[^art_310-4]
+##### § 35 Voraussetzungen <a id="art-35"></a>
 
-<sup>3</sup> Beschlagnahmtes entfremdetes Gut wird dem Berechtigten nach Massgabe des Urteils ausgehändigt.
+<sup>1</sup> Es sind alle Vorkehrungen zu treffen, um Zwangsmedikationen vermeiden zu können.
 
-[^art_310-1]: Fassung gemäss Änderung vom 26. Juni 1989, in Kraft seit dem 1. Januar 1990 (G 1989 285).
-[^art_310-2]: SR 281.1
-[^art_310-3]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
-[^art_310-4]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
+<sup>2</sup> Zwangsmedikationen sind nur zulässig, wenn freiwillige Massnahmen versagt haben oder nicht zur Verfügung stehen und wenn
 
-### 11
+- a. das Verhalten der betroffenen Person ihre eigene Sicherheit oder Gesundheit schwerwiegend gefährdet,
+- b. eine unmittelbare Gefahr für Leib und Leben Dritter abgewendet werden soll oder
+- c. eine schwerwiegende Störung des Zusammenlebens im Fall massiver sozialer Auffälligkeit oder bei erheblichem destruktivem Potenzial der betroffenen Person zu beseitigen ist.
 
-#### § 311 <a id="art-311"></a>
+##### § 36 Anordnung <a id="art-36"></a>
 
-## VII. Titel: Die Vollstreckungsverjährung
+<sup>1</sup> Über die Anordnung einer Zwangsmedikation entscheidet auf Bericht und Antrag des zuständigen Arztes oder der zuständigen Ärztin die zuständige Behörde.
 
-### § 312 <a id="art-312"></a>
+<sup>2</sup> Bei zeitlicher Dringlichkeit entscheidet der zuständige Arzt oder die zuständige Ärztin nach ethischen Grundsätzen.
 
-Verfahren
+##### § 37 Aufklärung <a id="art-37"></a>
 
-<sup>1</sup> Die zuständige kantonale Behörde prüft, ob die gesetzlichen Voraussetzungen des Vollzuges gegeben sind.[^art_312-1]
+<sup>1</sup> Vor der Anordnung einer Zwangsmedikation ist die betroffene Person über die vorgesehene Massnahme und das Beschwerderecht aufzuklären, soweit keine Gefahr im Verzug ist. Auf Wunsch der betroffenen Person sind die Angehörigen oder eine von ihr bezeichnete nahestehende Person unverzüglich in geeigneter Form zu informieren.
 
-<sup>2</sup> Die Einrede, dass das Urteil wegen Verjährung oder aus andern Gründen nicht vollstreckbar sei, kann vom Verurteilten oder von seinem gesetzlichen Vertreter durch schriftliche oder mündliche Erklärung bei der zuständigen kantonalen Behörde erhoben werden.[^art_312-2]
+<sup>2</sup> Die Anordnung ist der betroffenen Person auch bei vorgängig erfolgter mündlicher Eröffnung umgehend schriftlich mit Begründung und Rechtsmittelbelehrung zu eröffnen.
 
-<sup>3</sup> Die zuständige kantonale Behörde kann ein Gutachten des Staatsanwaltes einholen.[^art_312-3]
+<sup>3</sup> Die Leitung der Vollzugseinrichtung hat die Einweisungsbehörde umgehend über die Anordnung der Zwangsmedikation zu informieren.
 
-<sup>4</sup> Wer mit der Einsprache abgewiesen wird, trägt die Kosten und kann bei Trölerei in eine Ordnungsbusse im Sinn von § 51 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_312-4] verfällt werden.[^art_312-5]
+##### § 38 Massnahmenindizierte Zwangsmedikation <a id="art-38"></a>
 
-[^art_312-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
-[^art_312-2]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
-[^art_312-3]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
-[^art_312-4]: SRL Nr. 40
-[^art_312-5]: Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
+<sup>1</sup> Die zuständige Behörde kann für Personen, gegenüber denen eine richterlich angeordnete stationäre therapeutische Massnahme gemäss Artikel 59 StGB oder eine richterlich angeordnete ambulante Massnahme gemäss Artikel 63 StGB zu vollziehen ist, schriftlich eine dem Zweck der Massnahme entsprechende Zwangsmedikation anordnen, soweit dies zur erfolgreichen Durchführung dieser Massnahme unter forensisch-psychiatrischen Gesichtspunkten unumgänglich erscheint.
 
-## VIII. Titel: Bewährungshilfe, Strafregister[^viii_titel_bewährungshilfe_strafregister-1]
+<sup>2</sup> Die massnahmenindizierte Zwangsmedikation ist nur zulässig, wenn sie durch einen forensisch-psychiatrischen Arzt oder eine forensisch-psychiatrische Ärztin empfohlen wird.
 
-[^viii_titel_bewährungshilfe_strafregister-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
+<sup>3</sup> Die massnahmenindizierte Zwangsmedikation ist unter fachärztlicher Leitung durchzuführen.
 
-### § 313[^art_313-1] <a id="art-313"></a>
+<sup>4</sup> Wird die massnahmenindizierte Zwangsmedikation für längere Zeit angeordnet, muss sie regelmässig überprüft und neu angeordnet werden.
 
-12
+#### 5.2.3 Zwangsernährung
 
-[^art_313-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
+##### § 39 <a id="art-39"></a>
 
-### § 314[^art_314-1] <a id="art-314"></a>
+<sup>1</sup> Im Fall eines Hungerstreiks ist die inhaftierte Person durch einen Arzt oder eine Ärztin mehrmals über die möglichen Risiken einer längeren Nahrungsverweigerung aufzuklären.
 
-Strafregister Der Regierungsrat regelt den Vollzug der Art. 365–371 StGB über das automatisierte Strafregister.
+<sup>2</sup> Hat die inhaftierte Person in einer Patientenverfügung die Zwangsernährung ausdrücklich abgelehnt, ist dieser Wille zu respektieren.
 
-[^art_314-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
+<sup>3</sup> Hat die inhaftierte Person keine ausdrücklichen Anordnungen für den Fall eines Bewusstseinsverlustes hinterlegt oder ist sie urteilsunfähig, ordnet die zuständige Behörde die Zwangsernährung an.
 
-### Elfter Abschnitt: Die Aufhebung der Strafen und der Straffolgen[^elfter_abschnitt_die_aufhebung_der_straf-1] 
+## 6 Disziplinarrecht und Rechtsschutz
 
-[^elfter_abschnitt_die_aufhebung_der_straf-1]: Der frühere zehnte Abschnitt wurde zum elften Abschnitt, gemäss G vom 14. Mai 1974, in Kraft seit dem 1. September 1974 (G XVIII 406). 
+### 6.1 Disziplinarrecht
 
-## I. Titel: Die Begnadigung
+#### § 40 Disziplinarvergehen <a id="art-40"></a>
 
-### § 315[^art_315-1] <a id="art-315"></a>
+<sup>1</sup> Wer als eingewiesene Person schuldhaft gegen dieses Gesetz, dessen Ausführungsbestimmungen, die Hausordnung der Vollzugseinrichtung, zusätzliche Weisungen oder Anordnungen der Leitung oder des Personals der Vollzugseinrichtung verstösst oder den Betrieb der Vollzugseinrichtung in anderer Weise beeinträchtigt, wird disziplinarisch bestraft.
 
-Zuständigkeit, Verfahren
+<sup>2</sup> Als Disziplinarvergehen gelten insbesondere
 
-<sup>1</sup> Der Kantonsrat ist kantonale Begnadigungsbehörde. Er entscheidet über Begnadigungsgesuche endgültig.[^art_315-2]
+- a. Ausbruch, Flucht sowie entsprechende Versuche und Vorbereitungshandlungen,
+- b. unerlaubte Abwesenheiten wie Nichtrückkehr von einer externen Beschäftigung, vom Ausgang oder Urlaub,
+- c. Drohungen und Angriffe auf die körperliche, psychische oder sexuelle Integrität des Personals, mitinhaftierter Personen oder von Besucherinnen und Besuchern,
+- d. rechtswidrige Eingriffe in fremde Vermögenswerte,
+- e. Widersetzlichkeit oder Vereitelung, Umgehung oder Verfälschung von Kontrollen,
+- f. Sachbeschädigung an Mobiliar und Immobilien,
+- g. Ein- und Ausführen, Vermitteln und Besitz von verbotenen Gegenständen wie Waffen und Ähnlichem,
+- h. Ein- und Ausführen, Handel, Besitz und Konsum von Alkohol, Drogen oder ähnlich wirkenden Stoffen sowie Missbrauch von Arzneimitteln,
+- i. unerlaubte Kontakte mit eingewiesenen Personen und Personen ausserhalb der Vollzugseinrichtung,
+- j. missbräuchliche Verwendung von Geräten zur elektronischen Kommunikation, von Geräten der Unterhaltungselektronik, von Hard- und Software und von Speichermedien,
+- k. schwere Störung von Ruhe und Ordnung der Vollzugseinrichtung oder des Arbeitsbetriebes sowie Arbeitsverweigerung,
+- l. mehrfache Wiederholung von einfachen Disziplinarvergehen.
 
-<sup>2</sup> Er ordnet das Begnadigungsverfahren in seiner Geschäftsordnung.
+<sup>3</sup> Versuch und Anstiftung zur Begehung von Disziplinarvergehen sowie Gehilfenschaft sind ebenfalls strafbar.
 
-[^art_315-1]: Fassung gemäss Grossratsgesetz vom 28. Juni 1976, in Kraft seit dem 1. Januar 1977 (SRL Nr. 30).
-[^art_315-2]: Fassung gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333).
+<sup>4</sup> Die Strafverfolgung bleibt in allen Fällen vorbehalten.
 
-### § 316[^art_316-1] <a id="art-316"></a>
+#### § 41 Disziplinarsanktionen <a id="art-41"></a>
 
-Strafsachen des kantonalen Rechts Die Art. 381–383 StGB gelten sinngemäss auch für die Strafsachen des kantonalen Rechts.
+<sup>1</sup> Die Leitungen der kantonalen Vollzugseinrichtungen sind befugt, folgende Disziplinarsanktionen auszufällen:
 
-[^art_316-1]: Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
+- a. Verweis,
+- b. Entzug von Erleichterungen oder Entzug einer anstaltsinternen Bewilligung,
+- c. Rückversetzung in eine tiefere Stufe gemäss Vollzugsplan,
+- d. Busse,
+- e. Zellen- oder Zimmereinschluss bis zu 15 Tagen,
+- f. Arrest bis zu 10 Tagen.
 
-## II. Titel: Der Kostennachlass
+<sup>2</sup> Privaten Anstalten und Einrichtungen kann mit der Bewilligung, Strafen und Mass- nahmen zu vollziehen, die Kompetenz übertragen werden, Disziplinarsanktionen nach Absatz 1a bis e auszufällen, wobei ein Zellen- oder Zimmereinschluss 7 Tage nicht übersteigen darf.
 
-### 13
+<sup>3</sup> Sanktionen können einzeln oder in Verbindung miteinander ausgesprochen werden.
 
-#### § 317[^art_317-1] <a id="art-317"></a>
+<sup>4</sup> Bei der Zumessung der Disziplinarsanktion werden insbesondere die Schwere des Verschuldens, die Schwere der Verletzung oder Gefährdung von Sicherheit, Ordnung und geordnetem Zusammenleben in der Vollzugseinrichtung sowie die persönlichen Umstände der eingewiesenen Person und die Wirkung der Sanktion auf die Resozialisierung berücksichtigt. Im Wiederholungsfall kann die Disziplinarsanktion erhöht werden.
 
-<sup>2</sup> Ist das Verfahren vor Inkrafttreten der StPO von einem Amtsstatthalter oder einem Untersuchungsrichter abgeschlossen worden, ist das Gesuch bei der Oberstaatsanwaltschaft einzureichen.
+<sup>5</sup> Die disziplinarische Verfolgung verjährt sechs Monate nach der Begehung des Disziplinarvergehens. Der Vollzug einer Disziplinarsanktion verjährt sechs Monate nach der rechtskräftigen Verfügung.
 
-<sup>3</sup> Hat die Kriminal- und Anklagekommission die Verfahrenskosten festgelegt, ist das Gesuch beim Kantonsgericht (Beschwerdeinstanz nach Art. 20 StPO) einzureichen.
+### 6.2 Rechtsschutz
 
-[^art_317-1]: Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
+#### § 42 Rechtsschutz gegen Disziplinarverfügungen <a id="art-42"></a>
 
-#### § 318[^art_318-1] <a id="art-318"></a>
+<sup>1</sup> Die bestrafte Person kann gegen Disziplinarverfügungen von staatlichen und privaten Vollzugseinrichtungen innert fünf Tagen beim Justiz- und Sicherheitsdepartement Beschwerde erheben.
 
-[^art_318-1]: Aufgehoben durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
+#### § 43 Rechtsschutz gegen andere Verfügungen und Anordnungen <a id="art-43"></a>
 
-#### § 319[^art_319-1] <a id="art-319"></a>
+<sup>1</sup> Soweit in diesem Gesetz nicht anders geregelt, kann innert 20 Tagen beim zuständigen Departement Verwaltungsbeschwerde geführt werden
 
-[^art_319-1]: Aufgehoben durch Änderung vom 11. März 1997, in Kraft seit dem 1. Juli 1997 (G 1997 111).
+- a. gegen die Anordnung einer besonderen Sicherheitsmassnahme im Sinn von § 31,
+- b. gegen die Anordnung der Zwangsmedikation im Sinn von § 36,
+- c. gegen die Anordnung der Zwangsernährung im Sinn von § 39,
+- d. gegen Entscheide der zuständigen Behörde, welche in Anwendung von kantonalem Recht ergehen.
 
-### ...[^76-1]
+<sup>2</sup> Innert 20 Tagen kann beim Kantonsgericht Verwaltungsgerichtsbeschwerde geführt werden
 
-[^76-1]: Aufgehoben durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
+- a. gegen Entscheide der zuständigen Behörde, welche in Anwendung von Bundesrecht ergehen,
+- b. gegen Beschwerdeentscheide des zuständigen Departementes gemäss Absatz 1,
+- c. gegen Beschwerdeentscheide des Justiz- und Sicherheitsdepartementes im Bereich des Disziplinarrechts.
 
-### §§ 320 und 321[^320_und_32177-1]
+<sup>3</sup> Werden bei stationären Massnahmen nach Artikel 59 StGB, bei Verwahrungen nach Artikel 64 StGB oder bei lebenslänglichen Freiheitsentzügen Entscheide der zuständigen Behörde betreffend Vollzugsöffnungen gerichtlich angefochten, gibt das Kantonsgericht der Staatsanwaltschaft Gelegenheit, sich zu der Beschwerde zu äussern und Anträge zu stellen.
 
-[^320_und_32177-1]: Aufgehoben durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
+#### § 44 Aufschiebende Wirkung <a id="art-44"></a>
 
-### ...[^78-1]
+<sup>1</sup> Beschwerden und Verwaltungsgerichtsbeschwerden haben in folgenden Bereichen keine aufschiebende Wirkung, es sei denn, diese werde von der Beschwerdeinstanz ausdrücklich erteilt:
 
-[^78-1]: Der Zwischentitel «Zwölfter Abschnitt: Die Aufsicht des Obergerichtes und der Kriminal- und Anklagekommission» wurde aufgehoben durch das Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
+- a. Beschwerden gegen die Anordnung von besonderen Sicherheitsmassnahmen im Sinn von § 31,
+- b. Beschwerden gegen Disziplinarverfügungen,
+- c. Beschwerden gegen die Anordnung der Zwangsmedikation im Sinn von § 36,
+- d. Beschwerden gegen die Anordnung der Zwangsernährung im Sinn von § 39.
 
-#### § 322[^art_322-1] <a id="art-322"></a>
+#### § 45 Kostenfreiheit bei Disziplinarbeschwerdeverfahren <a id="art-45"></a>
 
-[^art_322-1]: Aufgehoben durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
+<sup>1</sup> Das Beschwerdeverfahren gegen Disziplinarverfügungen ist in der Regel kostenlos.
 
-### ...[^80-1]
+<sup>2</sup> Wird mutwillig eine offensichtlich unbegründete Beschwerde erhoben, können der beschwerdeführenden Person angemessene Verfahrenskosten auferlegt werden.
 
-[^80-1]: Der Zwischentitel «Dreizehnter Abschnitt: Verwaltungsrechtliche Bestimmungen» wurde aufgehoben durch das Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
+## 7 Kosten
 
-#### § 323[^art_323-1] <a id="art-323"></a>
+### § 46 Vollzugskosten <a id="art-46"></a>
 
-14
+<sup>1</sup> Die Kosten der Untersuchungs- und Sicherheitshaft sowie des Sanktionenvollzugs trägt der Kanton, soweit nicht Dritte für die Bezahlung aufzukommen haben.
 
-[^art_323-1]: Aufgehoben durch Gesundheitsgesetz vom 13. September 2005, in Kraft seit dem 1. Januar 2006 (G 2005 445). 
+<sup>2</sup> Diese Kosten umfassen insbesondere
 
-#### § 324[^art_324-1] <a id="art-324"></a>
+- a. die Aufwendungen für Unterkunft, Verpflegung, Betreuung, Sicherheit, Arbeit, interne Aus- und Weiterbildung sowie die ambulante medizinische Grundversorgung in einer Vollzugseinrichtung,
+- b. die Transportaufwendungen für die Zuführung in eine Vollzugseinrichtung und die Überstellung in eine andere Vollzugseinrichtung,
+- c. die Sicherheitsaufwendungen im Spital bei einer Spitaleinlieferung,
+- d. die Kosten für Fahrten zu Einvernahmen oder Gerichtsterminen und zum Besuch von Ärztinnen und Ärzten sowie von Therapeutinnen und Therapeuten, sofern der Transport nicht von der Polizei und auf deren Kosten durchgeführt wird.
 
-[^art_324-1]: Aufgehoben durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
+### § 47 Persönliche Auslagen <a id="art-47"></a>
 
-### Vierzehnter Abschnitt: Schlussbestimmungen[^vierzehnter_abschnitt_schlussbestimmunge-1]
+<sup>1</sup> Persönliche Auslagen, die mit der eigentlichen Untersuchungs- und Sicherheitshaft und dem Sanktionenvollzug in keinem unmittelbaren Zusammenhang stehen, trägt die eingewiesene Person.
 
-[^vierzehnter_abschnitt_schlussbestimmunge-1]: Der frühere dreizehnte Abschnitt wurde zum vierzehnten Abschnitt, gemäss G vom 14. Mai 1974, in Kraft seit dem 1. September 1974 (G XVIII 406). 
+<sup>2</sup> Soweit persönliche Auslagen von der wirtschaftlichen Sozialhilfe subsidiär mitzutragen sind, entscheidet
 
-#### §§ 325–327[^325_32784-1]
+- a. bei Personen mit Unterstützungswohnsitz im Kanton Luzern das zuständige Organ der wirtschaftlichen Sozialhilfe gemäss Sozialhilfegesetz[^art_47-1],
+- b. in den übrigen Fällen der Kanton unter Übernahme uneinbringbarer Kosten.
 
-[^325_32784-1]: Aufgehoben durch Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129). 
+<sup>3</sup> Persönliche Auslagen sind insbesondere
 
-##### § 327<sup>bis</sup>[^art_327-1] <a id="art-327bis"></a>
+- a. die medizinische Behandlung in einem Spital, einschliesslich dessen Bewachungsstation,
+- b. Medikamente,
+- c. medizinische Hilfsmittel aller Art (Brillen, Hörgeräte usw.),
+- d. ambulante Therapien ausserhalb einer Vollzugseinrichtung,
+- e. zahnärztliche Behandlungen,
+- f. persönliche Effekten (Kleider, Toilettenartikel usw.),
+- g. Auslagen für die externe Ausbildung,
+- h. anfallende Auslagen im Urlaub oder für die Freizeitgestaltung,
+- i. AHV-/IV-Beiträge,
+- j. Krankenkassenprämien, Franchisen und Selbstbehalte,
+- k. Mietzahlungen und Lagerungskosten für Möbel,
+- l. Alimente, Genugtuungs- und Gerichtskosten.
 
-[^art_327-1]: Aufgehoben durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
+[^art_47-1]: SRL Nr. [892](https://srl.lu.ch/data/892/de)
 
-##### § 327<sup>ter</sup>[^art_327-2] Übergangsrecht zur Finanzreform 08 <a id="art-327ter"></a>
+### § 48 Kostenbeteiligung <a id="art-48"></a>
 
-Die unterstützungspflichtigen Gemeinden haben die von den Institutionen des Straf- und Massnahmenvollzuges erbrachten Leistungen nach den §§ 230<sup>bis</sup>, 290 und 301 subsidiär zu tragen, soweit die Leistungen vor dem 1. Januar 2008 erbracht worden sind.
+<sup>1</sup> Verurteilte Personen haben sich im Sinn von Artikel 380 Absatz 2 StGB in angemessener Weise an den Kosten des Vollzugs zu beteiligen.
 
-[^art_327-2]: Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+<sup>2</sup> Die Kostenbeteiligung von Jugendlichen und ihren Eltern richtet sich nach Artikel 45 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009[^art_48-1].
 
-##### § 328 <a id="art-328"></a>
+[^art_48-1]: SR [312.1](https://db.clex.ch/link/Bund/312.1/de)
 
-15
+### § 49 Kosten der fürsorgerischen Unterbringung <a id="art-49"></a>
 
-##### § 329 <a id="art-329"></a>
+<sup>1</sup> Erfolgt eine fürsorgerische Unterbringung in einer Anstalt oder Einrichtung des Straf- und Massnahmenvollzugs, richtet sich die Kostentragung nach § 57 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^art_49-1].
 
-Inkrafttreten
+[^art_49-1]: SRL Nr. [200](https://srl.lu.ch/data/200/de)
 
-<sup>1</sup> Dieses Gesetz tritt am 1. September 1957 in Kraft und ist zu veröffentlichen.<sup>91</sup>
+### § 50 Kosten der ausländerrechtlichen Haft <a id="art-50"></a>
 
-<sup>2</sup> Strafverfahren, die in diesem Zeitpunkt bei einem Gericht hängig sind, werden nach dem alten Recht erledigt.
+<sup>1</sup> Die Kosten der ausländerrechtlichen Haft trägt der Kanton, soweit er diese nicht den Betroffenen, dem Bund oder Dritten weiterverrechnen kann.
 
-Luzern, 3. Juni 1957
+## 8 Begnadigung
 
-Im Namen des Grossen Rates Der Präsident: Heinrich Tröndle Die Sekretäre: Anton M. Bucher, P. Brünisholz
+### § 51 Zuständigkeit und Verfahren <a id="art-51"></a>
 
-<sup>91</sup> <sup>Dieses Gesetz wurde am 8. Juni 1957 im Kantonsblatt publiziert (K 1957 625). Die Referendumsfrist</sup> lief am 18. Juli 1957 unbenützt ab (K 1957 907).
+<sup>1</sup> Der Kantonsrat ist kantonale Begnadigungsbehörde im Sinn von Artikel 381 Unterabsatz b StGB.
+
+<sup>2</sup> Er entscheidet über Begnadigungsgesuche endgültig.
+
+### § 52 Strafsachen des kantonalen Rechts <a id="art-52"></a>
+
+<sup>1</sup> Die Artikel 381–383 StGB gelten sinngemäss auch für die Strafsachen des kantonalen Rechts.
+
+## 9 Verordnungsrecht
+
+### § 53 <a id="art-53"></a>
+
+<sup>1</sup> Der Regierungsrat regelt durch Verordnung insbesondere
+
+- a. die Organisation des Justizvollzugs,
+- b. das Verfahren zur Durchführung der Freiheitsstrafen und der freiheitsentziehenden und ambulanten Massnahmen, das Verfahren des vorzeitigen Straf- und Massnahmenantritts, das Verfahren für besondere Formen des Freiheitsentzugs sowie die gemeinnützige Arbeit,
+- c. die Durchführung der Bewährungshilfe, der Weisungskontrolle und der freiwilligen sozialen Betreuung,
+- d. das Disziplinarrechtsverfahren sowie dessen Übertragung an private Anstalten und Einrichtungen,
+- e. die Beteiligung der verurteilten Person an den Vollzugskosten.
+
+## 10 Schlussbestimmungen
+
+### § 54 Aufhebung eines Erlasses <a id="art-54"></a>
+
+<sup>1</sup> Das Gesetz über den Straf- und Massnahmenvollzug vom 3. Juni 1957[^art_54-1] wird aufgehoben.
+
+[^art_54-1]: G XV 224 (SRL Nr. 305)
+
+### § 55 Änderung von Erlassen <a id="art-55"></a>
+
+<sup>1</sup> Folgende Gesetze werden gemäss Anhang[^art_55-1] geändert:
+
+- a. Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer vom 14. September 2009[^art_55-2],
+- b. Gesetz betreffend die Einführung des eidgenössischen Fabrikgesetzes vom 18. Juni 1914 (Verfahren für Zivilstreitigkeiten aus dem Dienstverhältnis und kantonales Einigungsamt) vom 29. November 1926[^art_55-3].
+
+[^art_55-1]: Die Erlassänderungen, die der Kantonsrat am 14. September 2015 zusammen mit dem Gesetz über den Justizvollzug beschlossen hat, bilden gemäss § 55 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 9. April 2016 in der Gesetzessammlung veröffentlicht wurde (G 2016 41). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+[^art_55-2]: SRL Nr. [7](https://srl.lu.ch/data/7/de)
+[^art_55-3]: SRL Nr. [851](https://srl.lu.ch/data/851/de)
+
+### § 56 Inkrafttreten <a id="art-56"></a>
+
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^art_56-1]
+
+<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum.[^art_56-2]
+
+[^art_56-1]: Der Regierungsrat setzte das Gesetz über den Justizvollzug am 24. März 2016 auf den 1. Juli 2016 in Kraft (K 2016 971).
+[^art_56-2]: Die Referendumsfrist lief am 18. November 2015 unbenützt ab (K 2015 3511).
+
+K 2015 2840 | G 2016 21
