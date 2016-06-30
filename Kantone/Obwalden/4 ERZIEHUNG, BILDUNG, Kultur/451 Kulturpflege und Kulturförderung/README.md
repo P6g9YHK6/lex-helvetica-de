@@ -2,14 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [451.1](451.1%20Kulturgesetz%20%28KuG%29.md) | Kulturgesetz | KuG | 2016-07-01 | 2016-07-01 ([OW OGS 2016, 017 - ABl 2016, 492](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4043/pdf_file)) |
-| [451.11](451.11%20Verordnung%20%C3%BCber%20die%20Kulturf%C3%B6rderung%20und%20Kulturpflege%20%28Kulturverordnung%29.md) | Verordnung über die Kulturförderung und Kulturpflege | Kulturverordnung | 1999-01-01 | 2007-08-01 |
 | [451.111](451.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Kulturf%C3%B6rderung.md) | Ausführungsbestimmungen über die Kulturförderung |  | 2016-07-01 | 2016-07-01 ([OW OGS 2016, 043 - ABl 2016, 1178](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4069/pdf_file)) |
 | [451.21](451.21%20Verordnung%20%C3%BCber%20den%20Schutz%20von%20Bau-%20und%20Kulturdenkm%C3%A4lern%20%28Denkmalschutzverordnung%2C%20DSV%29.md) | Verordnung über den Schutz von Bau- und Kulturdenkmälern (Denkmalschutzverordnung, DSV) | Denkmalschutzverordnung | 2002-01-01 | 2016-07-01 ([OW OGS 2016, 017 - ABl 2016, 492](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4043/pdf_file)) |
 | [451.311](451.311%20Regierungsratsbeschluss%20%C3%BCber%20den%20kantonalen%20Schutzplan%20der%20Kulturobjekte%E2%80%A6%20%28Ortsgebiet%20Ramersberg%29.md) | Regierungsratsbeschluss über den kantonalen Schutzplan der Kulturobjekte von regionaler Bedeutung der Einwohnergemeinde Sarnen (Ortsgebiet Ramersberg) |  | 1992-03-17 | 1992-03-17 |
