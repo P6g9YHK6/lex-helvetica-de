@@ -4,7 +4,7 @@ nr: "805"
 title: "Verordnung über die universitären Medizinalberufe"
 short: "MbV"
 link: "https://srl.lu.ch/app/de/texts_of_law/805"
-version_date: "2016-04-01"
+version_date: "2016-07-01"
 type: "Verordnung"
 adopted: "2009-04-28"
 in_force_since: "1995-07-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verordnung über die universitären Medizinalberufe
 
-vom 28.04.2009 (Stand 01.04.2016)
+vom 28.04.2009 (Stand 01.07.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -252,7 +252,7 @@ beschliesst:
 
 <sup>1</sup> Die Entnahme von Organen, Geweben oder Zellen menschlichen oder tierischen Ursprungs sowie der Umgang mit daraus hergestellten Produkten (Transplantationsprodukte), die zur Transplantation auf den Menschen bestimmt sind, richten sich nach den Bestimmungen des Bundesgesetzes über die Transplantation von Organen, Geweben oder Zellen (Transplantationsgesetz) vom 8. Oktober 2004[^art_19-1].
 
-<sup>2</sup> Unabhängige Instanz im Sinn von Artikel 13 Absatz 2i des Transplantationsgesetzes für die Zustimmung zur Entnahme von Organen, Geweben oder Zellen ist die kantonale Ethikkommission.
+<sup>2</sup> Unabhängige Instanz im Sinn von Artikel 13 Absatz 2i des Transplantationsgesetzes für die Zustimmung zur Entnahme von Gewebe oder Zellen bei urteilsunfähigen oder minderjährigen Personen ist die zuständige Kindes- und Erwachsenenschutzbehörde.
 
 [^art_19-1]: SR [810.21](https://db.clex.ch/link/Bund/810.21/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -325,3 +325,4 @@ G 2009 89
 | 23.02.2016 | 01.04.2016 | § 18 Abs. 1, f. | geändert | G 2016 12 |
 | 23.02.2016 | 01.04.2016 | § 18 Abs. 1, g. | eingefügt | G 2016 12 |
 | 23.02.2016 | 01.04.2016 | § 20 Abs. 1 | geändert | G 2016 12 |
+| 17.06.2016 | 01.07.2016 | § 19 Abs. 2 | geändert | G 2016 112 |
