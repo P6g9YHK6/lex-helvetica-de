@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -20,4 +20,5 @@
 | [495.239](495.239%20Museum%20Aargau%20Benutzungs-%20und%20Geb%C3%BChrenreglement%20Schloss%20Hallwyl.md) | Museum Aargau Benutzungs- und Gebührenreglement Schloss Hallwyl |  | 2013-07-01 | 2015-01-01 ([AG 2014/6-05](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/770/pdf_file)) |
 | [495.241](495.241%20Museum%20Aargau%20Benutzungs-%20und%20Geb%C3%BChrenreglement%20Legion%C3%A4rspfad.md) | Museum Aargau Benutzungs- und Gebührenreglement Legionärspfad |  | 2013-07-01 | 2015-01-01 ([AG 2014/6-06](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/771/pdf_file)) |
 | [495.243](495.243%20Museum%20Aargau%20Benutzungs-%20und%20Geb%C3%BChrenreglement%20Klosterkirche%20K%C3%B6nigsfelden.md) | Museum Aargau Benutzungs- und Gebührenreglement Klosterkirche Königsfelden |  | 2013-07-01 | 2015-01-01 ([AG 2014/6-07](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/772/pdf_file)) |
+| [495.245](495.245%20Benutzungsordnung%20Staatsarchiv%20Aargau.md) | Benutzungsordnung Staatsarchiv Aargau |  | 2016-07-01 | 2016-07-01 ([AG 2016/3-22](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/978/pdf_file)) |
 | [495.351](495.351%20Verordnung%20%C3%BCber%20die%20Verwaltung%20und%20Benutzung%20der%20Klosterkirche%20Wettingen.md) | Verordnung über die Verwaltung und Benutzung der Klosterkirche Wettingen | V Klosterkirche und Klosterhalbinsel Wettingen | 2005-09-01 | 2005-09-01 ([AG 2022/05-05](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1612/pdf_file)) |
