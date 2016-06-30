@@ -4,7 +4,7 @@ nr: "II C/1/3"
 title: "Verordnung über die Entschädigung von Spesen und Inkonvenienzen"
 short: "Spesen- und Inkonvenienzenverordnung, SpesenV"
 link: "https://www.lexfind.ch/fe/de/tol/7245"
-version_date: "2013-12-01"
+version_date: "2016-07-01"
 type: "Verordnung"
 in_force_since: "2013-04-01"
 source_format: "pdf"
@@ -12,9 +12,11 @@ source_format: "pdf"
 
 # II C/1/3
 
-## Verordnung über die Entschädigung von Spesen und Inkonvenienzen
+## Verordnung über die Entschädigung von Spesen und Inkonvenienzen *
 
-Vom 19. März 2013 (Stand 1. Dezember 2013)
+## (Spesen- und Inkonvenienzenverordnung, SpesenV)
+
+Vom 19. März 2013 (Stand 1. Juli 2016)
 
 (Vom Regierungsrat erlassen am 19. März 2013)
 
@@ -118,7 +120,7 @@ Vom 19. März 2013 (Stand 1. Dezember 2013)
 
 <sup>1</sup> Über die Anschaffung von betrieblich notwendigen Mobiltelefonen entscheidet die Departementsvorsteherin oder der Departementsvorsteher auf Gesuch der Mitarbeitenden hin. Anspruch hat, wer häufig ausserhalb seines Arbeitsplatzes tätig ist und für dienstliche Belange auf ein Mobiltelefon angewiesen ist. Diese Mobiltelefone sind Eigentum des Kantons. Der Regierungsrat kann Spezialvorschriften erlassen.
 
-<sup>2</sup> Für dienstliche Belange übernimmt der Kanton die monatlichen Abonnements- und Gesprächsgebühren der bewilligten Mobiltelefone bis zu einem Betrag von 75 Franken. Der Rest wird als Privatanteil den betroffenen Mitarbeitenden halbjährlich in Rechnung gestellt.
+<sup>2</sup> Für dienstliche Belange übernimmt der Kanton die monatlichen Abonnements- und Gesprächsgebühren der bewilligten Mobiltelefone bis zu einem Betrag von 75 Franken. Der Rest wird als Privatanteil den betroffenen Mitarbeitenden monatlich in Rechnung gestellt. *
 
 <sup>3</sup> Werden dienstliche Gespräche mit dem privaten Telefon geführt, besteht Anspruch auf die Taxentschädigung. Die belegten Telefongebühren sind mittels Spesenabrechnung geltend zu machen.
 
@@ -202,6 +204,8 @@ Inkrafttreten: 1. April 2013
 |---|---|---|---|---|
 | 03.12.2013 | 01.12.2013 | Art. A1-2 Abs. 1 | geändert | SBE 2013 46 |
 | 03.12.2013 | 01.12.2013 | Art. A1-2 Abs. 1, g. | eingefügt | SBE 2013 46 |
+| 22.03.2016 | 01.07.2016 | Erlasstitel | geändert | SBE 2016 07 |
+| 22.03.2016 | 01.07.2016 | Art. 11 Abs. 2 | geändert | SBE 2016 07 |
 
 ## II C/1/3
 
@@ -209,5 +213,7 @@ Inkrafttreten: 1. April 2013
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
+| Erlasstitel | 22.03.2016 | 01.07.2016 | geändert | SBE 2016 07 |
+| Art. 11 Abs. 2 | 22.03.2016 | 01.07.2016 | geändert | SBE 2016 07 |
 | Art. A1-2 Abs. 1 | 03.12.2013 | 01.12.2013 | geändert | SBE 2013 46 |
 | Art. A1-2 Abs. 1, g. | 03.12.2013 | 01.12.2013 | eingefügt | SBE 2013 46 |
