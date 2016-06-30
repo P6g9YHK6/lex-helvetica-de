@@ -15,7 +15,7 @@
 | [175](175%20Verwaltungsverfahrensgesetz%20Basel-Landschaft%20%28VwVG%20BL%29.md) | Verwaltungsverfahrensgesetz Basel-Landschaft | VwVG BL | 2005-01-01 | 2012-01-01 |
 | [175.11](175.11%20Verordnung%20zum%20Verwaltungsverfahrensgesetz%20Basel-Landschaft%20%28Vo%20VwVG%20BL%29.md) | Verordnung zum Verwaltungsverfahrensgesetz Basel-Landschaft | Vo VwVG BL | 2005-01-01 | 2013-03-01 |
 | [175.12](175.12%20Verordnung%20%C3%BCber%20die%20Ver%C3%B6ffentlichung%20von%20Verwaltungsentscheiden.md) | Verordnung über die Veröffentlichung von Verwaltungsentscheiden |  | 2008-01-01 | 2008-01-01 |
-| [175.13](175.13%20Verordnung%20%C3%BCber%20Abschluss%20und%20Vollzug%20privatrechtlicher%20Vertr%C3%A4ge.md) | Verordnung über Abschluss und Vollzug privatrechtlicher Verträge |  | 2008-07-01 | 2012-01-01 |
+| [175.13](175.13%20Verordnung%20%C3%BCber%20Abschluss%20und%20Vollzug%20privatrechtlicher%20Vertr%C3%A4ge.md) | Verordnung über Abschluss und Vollzug privatrechtlicher Verträge |  | 2008-07-01 | 2016-07-01 ([BL 2016.027](https://bl.clex.ch/api/de/change_documents/file_dictionaries/266/pdf_file)) |
 | [178](178%20Anwaltsgesetz%20Basel-Landschaft.md) | Anwaltsgesetz Basel-Landschaft |  | 2003-01-01 | 2013-01-01 |
 | [178.11](178.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20zum%20Anwaltsgesetz.md) | Verordnung über die Gebühren zum Anwaltsgesetz |  | 2002-11-07 | 2009-08-01 |
 | [178.111](178.111%20Reglement%20%C3%BCber%20die%20Anwaltspr%C3%BCfung%20und%20die%20Erteilung%20des%20Anwaltspatentes%20%28Anwaltspr%C3%BCfungsreglement%29.md) | Reglement über die Anwaltsprüfung und die Erteilung des Anwaltspatentes | Anwaltsprüfungsreglement | 2003-01-01 | 2009-01-01 |
