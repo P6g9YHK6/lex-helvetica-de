@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [814.710](814.710%20Verordnung%20%C3%BCber%20den%20Schutz%20vor%20nichtionisierender%20Strahlung%20%28NISV%29.md) | Verordnung vom 23. Dezember 1999 über den Schutz vor nichtionisierender Strahlung (NISV) | NISV | 2000-02-01 | 2012-07-01 ([AS 2011 6233](https://fedlex.data.admin.ch/eli/oc/2011/874)) |
+| [814.710](814.710%20Verordnung%20%C3%BCber%20den%20Schutz%20vor%20nichtionisierender%20Strahlung%20%28NISV%29.md) | Verordnung vom 23. Dezember 1999 über den Schutz vor nichtionisierender Strahlung (NISV) | NISV | 2000-02-01 | 2016-07-01 ([AS 2016 1135](https://fedlex.data.admin.ch/eli/oc/2016/209)) |
