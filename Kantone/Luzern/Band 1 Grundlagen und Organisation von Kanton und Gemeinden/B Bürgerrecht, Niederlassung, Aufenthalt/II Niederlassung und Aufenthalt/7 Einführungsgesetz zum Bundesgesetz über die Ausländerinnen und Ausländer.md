@@ -3,7 +3,7 @@ canton: "LU"
 nr: "7"
 title: "Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer"
 link: "https://srl.lu.ch/app/de/texts_of_law/7"
-version_date: "2013-06-01"
+version_date: "2016-07-01"
 type: "Gesetz"
 adopted: "2009-09-14"
 in_force_since: "2005-05-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer
 
-vom 14.09.2009 (Stand 01.06.2013)
+vom 14.09.2009 (Stand 01.07.2016)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -30,7 +30,7 @@ beschliesst:
 
 <sup>2</sup> Es bezeichnet die zuständigen Behörden und regelt die Verfahren.
 
-[^art_1-1]: SR [142.20](https://db.clex.ch/link/Bund/142.20/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_1-1]: SR [142.20](https://db.clex.ch/link/Bund/142.20/de). Der Titel des Gesetzes lautet seit dem 1. Januar 2019 «Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration (AIG)». Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## 2 Zuständigkeiten
 
@@ -150,11 +150,14 @@ beschliesst:
 
 <sup>3</sup> Die inhaftierte Person kann mit ihrem Rechtsbeistand unbeschränkt mündlich und schriftlich verkehren, im Rahmen der Hausordnung Besuche empfangen und mit Angehörigen und Bezugspersonen korrespondieren. Sie kann sich täglich eine Stunde im Freien aufhalten und ist nicht zur Arbeit verpflichtet. Den Bedürfnissen von Eltern mit Kindern ist besonders Rechnung zu tragen.
 
+<sup>3<sup>bis</sup></sup> Das Disziplinarrecht richtet sich nach den Bestimmungen der §§ 40 und 41 des Gesetzes über den Justizvollzug vom 14. September 2015[^art_16-1], soweit diese mit dem Haftzweck vereinbar sind.
+
 <sup>4</sup> Der Regierungsrat kann den Haftvollzug durch Verordnung näher regeln. Das Justiz- und Sicherheitsdepartement erlässt eine Hausordnung.
 
-<sup>5</sup> Anordnungen, Handlungen und Unterlassungen im Rahmen des Haftvollzugs können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_16-1] beim Justiz- und Sicherheitsdepartement angefochten werden.
+<sup>5</sup> Anordnungen, Handlungen und Unterlassungen im Rahmen des Haftvollzugs können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_16-2] beim Justiz- und Sicherheitsdepartement angefochten werden. Der Rechtsschutz gegen Disziplinarverfügungen richtet sich nach den Bestimmungen der §§ 42, 44 und 45 des Gesetzes über den Justizvollzug.
 
-[^art_16-1]: SRL Nr. [40](https://srl.lu.ch/data/40/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_16-1]: SRL Nr. [305](https://srl.lu.ch/data/305/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_16-2]: SRL Nr. [40](https://srl.lu.ch/data/40/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 #### § 17 Haftentlassungsgesuch <a id="art-17"></a>
 
@@ -256,3 +259,5 @@ K 2009 2545 | G 2009 349
 | 10.05.2010 | 01.01.2011 | § 4 | geändert | G 2010 129 |
 | 10.05.2010 | 01.01.2011 | § 21 Abs. 3 | geändert | G 2010 129 |
 | 10.05.2010 | 01.01.2011 | § 25 | geändert | G 2010 129 |
+| 14.09.2015 | 01.07.2016 | § 16 Abs. 3<sup>bis</sup> | eingefügt | G 2016 21 |
+| 14.09.2015 | 01.07.2016 | § 16 Abs. 5 | geändert | G 2016 21 |
