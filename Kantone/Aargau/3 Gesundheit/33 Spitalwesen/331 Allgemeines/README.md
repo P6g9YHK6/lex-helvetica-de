@@ -10,5 +10,5 @@
 |---|---|---|---|---|
 | [331.010](331.010%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20hochspezialisierte%20Medizin%20%28IVHSM%29.md) | Interkantonale Vereinbarung über die hochspezialisierte Medizin | IVHSM | 2009-01-01 | 2009-01-01 ([AG 2009 Seiten 265-271](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/815/pdf_file)) |
 | [331.200](331.200%20Spitalgesetz%20%28SpiG%29.md) | Spitalgesetz | SpiG | 2005-08-01 | 2015-01-01 ([AG 2020/15-05](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1474/pdf_file)) |
-| [331.212](331.212%20Spitalverordnung%20%28SpiV%29.md) | Spitalverordnung | SpiV | 2012-01-01 | 2016-01-01 ([AG 2016/3-21](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/977/pdf_file)) |
+| [331.212](331.212%20Spitalverordnung%20%28SpiV%29.md) | Spitalverordnung | SpiV | 2012-01-01 | 2016-07-01 ([AG 2017/9-28](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1140/pdf_file)) |
 | [331.215](331.215%20Verordnung%20%C3%BCber%20die%20Spitalliste%20%28SpiliV%29.md) | Verordnung über die Spitalliste | SpiliV | 2013-05-01 | 2013-05-01 ([AG 2013/2-04](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/485/pdf_file)) |
