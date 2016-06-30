@@ -3,7 +3,7 @@ canton: "LU"
 nr: "851"
 title: "Gesetz betreffend die Einführung des eidgenössischen Fabrikgesetzes vom 18. Juni 1914 (Verfahren für Zivilstreitigkeiten aus dem Dienstverhältnis und kantonales Einigungsamt)"
 link: "https://srl.lu.ch/app/de/texts_of_law/851"
-version_date: "2011-01-01"
+version_date: "2016-07-01"
 type: "Gesetz"
 adopted: "1926-11-29"
 in_force_since: "1977-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Gesetz betreffend die Einführung des eidgenössischen Fabrikgesetzes vom 18. Juni 1914 (Verfahren für Zivilstreitigkeiten aus dem Dienstverhältnis und kantonales Einigungsamt)
 
-vom 29.11.1926 (Stand 01.01.2011)
+vom 29.11.1926 (Stand 01.07.2016)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -245,7 +245,7 @@ beschliesst:
 
 <sup>1</sup> Unerhältliche Geldbussen werden nach Massgabe der Vorschriften von Art. 106 f. StGB in Freiheitsstrafe oder gemeinnützige Arbeit umgewandelt.
 
-<sup>2</sup> Die Strafumwandlung erfolgt durch die zuständige richterliche Behörde, der Vollzug der Bussen, der gemeinnützigen Arbeit oder von Freiheitsstrafen durch die zuständigen Behörden nach § 288 des Gesetzes über den Straf- und Massnahmenvollzug vom 3. Juni 1957[^art_38-1].
+<sup>2</sup> Die Strafumwandlung erfolgt durch die zuständige richterliche Behörde. Der Vollzug der Bussen, der gemeinnützigen Arbeit und von Freiheitsstrafen richtet sich nach der Gesetzgebung über den Justizvollzug vom 14. September 2015[^art_38-1].
 
 [^art_38-1]: SRL Nr. [305](https://srl.lu.ch/data/305/de)
 
@@ -287,3 +287,4 @@ G XI 26
 | 11.09.2006 | 01.01.2007 | § 38 | geändert | G 2006 277 |
 | 19.03.2007 | 01.01.2008 | § 20 Abs. 2 | geändert | G 2007 108 |
 | 10.05.2010 | 01.01.2011 | § 38 Abs. 2 | geändert | G 2010 129 |
+| 14.09.2015 | 01.07.2016 | § 38 Abs. 2 | geändert | G 2016 21 |
