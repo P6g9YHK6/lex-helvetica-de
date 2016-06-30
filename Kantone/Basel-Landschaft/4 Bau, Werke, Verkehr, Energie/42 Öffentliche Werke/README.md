@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [420](420%20Gesetz%20%C3%BCber%20%C3%B6ffentliche%20Beschaffungen%20%28EG%20IV%C3%B6B%29.md) | Gesetz über öffentliche Beschaffungen | EG IVöB | 2000-02-01 | 2015-12-01 ([BL 2015.079](https://bl.clex.ch/api/de/change_documents/file_dictionaries/211/pdf_file)) |
+| [420.001](420.001%20Pflichtenheft%20des%20Beirats%20f%C3%BCr%20das%20%C3%B6ffentliche%20Beschaffungswesen.md) | Pflichtenheft des Beirats für das öffentliche Beschaffungswesen |  | 2016-07-01 | 2016-07-01 ([BL 2017.021](https://bl.clex.ch/api/de/change_documents/file_dictionaries/354/pdf_file)) |
 | [420.11](420.11%20Verordnung%20zum%20Beschaffungsgesetz%20%28Beschaffungsverordnung%29.md) | Verordnung zum Beschaffungsgesetz | Beschaffungsverordnung | 2005-01-01 | 2015-12-01 ([BL 2015.076](https://bl.clex.ch/api/de/change_documents/file_dictionaries/219/pdf_file)) |
 | [420.12](420.12%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28IV%C3%B6B%29.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen | IVöB | 2003-01-01 | 2003-01-01 |
 | [420.21](420.21%20Verordnung%20%C3%BCber%20die%20Beschaffungsorganisation%20in%20der%20Verwaltung%20des%20Kantons%20Basel-Landschaft.md) | Verordnung über die Beschaffungsorganisation in der Verwaltung des Kantons Basel-Landschaft |  | 2016-07-01 | 2016-07-01 |
