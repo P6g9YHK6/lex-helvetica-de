@@ -3,8 +3,8 @@ sr: "241"
 title: "Bundesgesetz vom 19. Dezember 1986 gegen den unlauteren Wettbewerb (UWG)"
 short: "UWG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20151231/de"
-version_date: "2015-12-31"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20160701/de"
+version_date: "2016-07-01"
 type: "Bundesgesetz"
 adopted: "1986-12-19"
 in_force_since: "1988-03-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (UWG)
 
-vom 19. Dezember 1986 (Stand am 31. Dezember 2015)
+vom 19. Dezember 1986 (Stand am 1. Juli 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -324,14 +324,14 @@ Es ist unzulässig, in irreführender Weise:
 
 Unlauterer Wettbewerb
 
-<sup>1</sup> Wer vorsätzlich unlauteren Wettbewerb nach Artikel 3, 4, 4a, 5 oder 6 begeht, wird auf Antrag mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^art_23-2]
+<sup>1</sup> Wer vorsätzlich unlauteren Wettbewerb nach Artikel 3, 4, 5 oder 6 begeht, wird auf Antrag mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^art_23-2]
 
 <sup>2</sup> Strafantrag stellen kann, wer nach den Artikeln 9 und 10 zur Zivilklage berechtigt ist.
 
 <sup>3</sup> Der Bund hat im Verfahren die Rechte eines Privatklägers.[^art_23-3]
 
 [^art_23-1]: Fassung gemäss Art. 2 Ziff. 1 des BB vom 7. Okt. 2005 über die Genehmigung und die Umsetzung des Strafrechtsübereink. und des Zusatzprot. des Europarates über Korruption, in Kraft seit 1. Juli 2006 (AS 2006 2371; BBl 2004 6983). 
-[^art_23-2]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979). 
+[^art_23-2]: Fassung gemäss Ziff. II 1 des BG vom 25. Sept. 2015 (Korruptionsstrafrecht), in Kraft seit 1. Juli 2016 (AS 2016 1287; BBl 2014 3591). 
 [^art_23-3]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151). 
 
 ### Art. 24 Verletzung der Pflicht zur Preisbekanntgabe an Konsumenten <a id="art-24"></a>
