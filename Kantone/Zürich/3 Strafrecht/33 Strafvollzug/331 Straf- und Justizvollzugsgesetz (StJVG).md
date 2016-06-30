@@ -4,7 +4,7 @@ nr: "331"
 title: "Straf- und Justizvollzugsgesetz"
 short: "StJVG"
 link: "https://www.lexfind.ch/fe/de/tol/22445"
-version_date: "2011-01-01"
+version_date: "2016-07-01"
 type: "Gesetz"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -12,20 +12,15 @@ source_format: "pdf"
 
 # Straf- und Justizvollzugsgesetz (StJVG)
 
-(vom 19. Juni 2006)[^preamble-1]
+(vom 19. Juni 2006)[^n1]
 
 Der Kantonsrat,
 
-nach Einsichtnahme in die Anträge des Regierungsrates vom 6. Dezember 2005[^preamble-2] und der Kommission für Justiz und öffentliche Sicherheit vom 9. Mai 2006,
+nach Einsichtnahme in die Anträge des Regierungsrates vom 6. Dezember 2005[^n2] und der Kommission für Justiz und öffentliche Sicherheit vom 9. Mai 2006,
 
-auf der Grundlage der Revision des Schweizerischen Strafgesetzbuches[^preamble-3] vom 13. Dezember 2002 und des Jugendstrafgesetzes vom 20. Juni 2003[^preamble-4],
+auf der Grundlage der Revision des Schweizerischen Strafgesetzbuches[^n6] vom 13. Dezember 2002 und des Jugendstrafgesetzes vom 20. Juni 2003[^n7],
 
 beschliesst:
-
-[^preamble-1]: OS 61, 391. Inkrafttreten: 1. Januar 2007 (OS 61, 420).
-[^preamble-2]: ABl 2005, 1483.
-[^preamble-3]: SR 311.0.
-[^preamble-4]: SR 311.1.
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
@@ -33,25 +28,17 @@ beschliesst:
 
 #### § 1. <a id="art-1"></a>
 
-Dieses Gesetz ergänzt den Deliktskatalog des Schweizerischen Strafgesetzbuches[^art_1-1] im Bereich der Übertretungen und regelt den Vollzug der strafrechtlichen Sanktionen (Justizvollzug).
-
-[^art_1-1]: SR 311.0.
+Dieses Gesetz ergänzt den Deliktskatalog des Schweizerischen Strafgesetzbuches[^n6] im Bereich der Übertretungen und regelt den Vollzug der strafrechtlichen Sanktionen (Justizvollzug).
 
 ### Verhältnis zum StGB und JStG
 
 #### § 2. <a id="art-2"></a>
 
-<sup>1</sup> Die allgemeinen Bestimmungen des Strafgesetzbuches[^art_2-1] sowie das Jugendstrafgesetz[^art_2-2] gelten auch für alle nach kantonalem Recht strafbaren Handlungen. Ausdrücklich abweichende Bestimmungen bleiben vorbehalten.
+<sup>1</sup> Die allgemeinen Bestimmungen des Strafgesetzbuches[^n6] sowie das Jugendstrafgesetz[^n7] gelten auch für alle nach kantonalem Recht strafbaren Handlungen. Ausdrücklich abweichende Bestimmungen bleiben vorbehalten.
 
-<sup>2</sup> Die Bestimmungen des Strafgesetzbuches[^art_2-3] (Art. 333 und 334) und des Jugendstrafgesetzes[^art_2-4] über dessen Verhältnis zu den Vorschriften anderer Bundesgesetze gelten sinngemäss für das kantonale Strafrecht.
+<sup>2</sup> Die Bestimmungen des Strafgesetzbuches[^n6] (Art. 333 und 334) und des Jugendstrafgesetzes[^n7] über dessen Verhältnis zu den Vorschriften anderer Bundesgesetze gelten sinngemäss für das kantonale Strafrecht.
 
-<sup>3</sup> Der Regierungsrat kann durch Verordnung Bestimmungen über die Gegenstände erlassen, für die das Strafgesetzbuch[^art_2-5] eine Verordnungskompetenz des Bundesrates begründet, soweit dieser keine Vorschriften erlässt.
-
-[^art_2-1]: SR 311.0.
-[^art_2-2]: SR 311.1.
-[^art_2-3]: SR 311.0.
-[^art_2-4]: SR 311.1.
-[^art_2-5]: SR 311.0.
+<sup>3</sup> Der Regierungsrat kann durch Verordnung Bestimmungen über die Gegenstände erlassen, für die das Strafgesetzbuch[^n6] eine Verordnungskompetenz des Bundesrates begründet, soweit dieser keine Vorschriften erlässt.
 
 ### Zuständige Direktion
 
@@ -151,62 +138,43 @@ Wer Diebes- oder Mordwerkzeug in Gewahrsam hat oder von einer anderen Person ver
 
 <sup>2</sup> Der Regierungsrat bezeichnet die Angelegenheiten, deren Erledigung er einer Amtsstelle überträgt.
 
-<sup>3</sup> Im Verfahren bei selbstständigen nachträglichen Entscheiden des Gerichts nach Art. 363–365 StPO[^art_14-1] kommt Parteistellung zu:[^art_14-2]
+<sup>3</sup> Im Verfahren bei selbstständigen nachträglichen Entscheiden des Gerichts nach Art. 363–365 StPO[^n8] kommt Parteistellung zu:[^n11]
 
 a. der Staatsanwaltschaft,
 
-b. der Jugendanwaltschaft, wenn sie ein Verfahren gemäss Art. 3 Abs. 2 JStG[^art_14-3] geführt hat.
-
-[^art_14-1]: SR 312.0.
-[^art_14-2]: Eingefügt durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-[^art_14-3]: SR 311.1.
+b. der Jugendanwaltschaft, wenn sie ein Verfahren gemäss Art. 3 Abs. 2 JStG[^n7] geführt hat.
 
 #### Besondere Zuständigkeiten
 
 #### a. Geldstrafen und Bussen
 
-##### § 15.[^art_15-1] <a id="art-15"></a>
+##### § 15.[^n12] <a id="art-15"></a>
 
-Der Regierungsrat regelt unter Vorbehalt von §§ 92 und 170 Abs. 4 GOG[^art_15-2] die Zuständigkeit für den Bezug von Bussen und Geldstrafen in einer Verordnung. Er kann eine einzige Stelle mit dem Bezug betrauen.
-
-[^art_15-1]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-[^art_15-2]: LS 211.1.
+Der Regierungsrat regelt unter Vorbehalt von §§ 92 und 170 Abs. 4 GOG[^n5] die Zuständigkeit für den Bezug von Bussen und Geldstrafen in einer Verordnung. Er kann eine einzige Stelle mit dem Bezug betrauen.
 
 #### b. Massnahmen im Sinne von
 
 ##### § 16. <a id="art-16"></a>
 
-Das Gericht, das eine Massnahme im Sinne von Art. 68–73 StGB[^art_16-1] verhängt, ist für deren Vollzug zuständig.
-
-[^art_16-1]: SR 311.0.
+Das Gericht, das eine Massnahme im Sinne von Art. 68–73 StGB[^n6] verhängt, ist für deren Vollzug zuständig.
 
 ##### Übertragung von Vollzugsaufgaben an Private
 
-###### § 17.[^art_17-1] <a id="art-17"></a>
+###### § 17.[^n12] <a id="art-17"></a>
 
-<sup>1</sup> Die Direktion kann nach Massgabe von Art. 379 StGB[^art_17-2], Art. 16 Abs. 4 und Art. 27 Abs. 6 JStG[^art_17-3] sowie Art. 42 Abs. 2 JStPO[^art_17-4] den Vollzug von Strafen und Massnahmen für Erwachsene und Jugendliche ganz oder teilweise Einrichtungen mit privater Trägerschaft übertragen. Für den Vollzug ambulanter Massnahmen für Erwachsene oder jugendstrafrechtlicher Schutzmassnahmen kann sie selbstständige Therapeutinnen und Therapeuten oder andere geeignete Privatpersonen beiziehen.
+<sup>1</sup> Die Direktion kann nach Massgabe von Art. 379 StGB[^n6], Art. 16 Abs. 4 und Art. 27 Abs. 6 JStG[^n7] sowie Art. 42 Abs. 2 JStPO[^n9] den Vollzug von Strafen und Massnahmen für Erwachsene und Jugendliche ganz oder teilweise Einrichtungen mit privater Trägerschaft übertragen. Für den Vollzug ambulanter Massnahmen für Erwachsene oder jugendstrafrechtlicher Schutzmassnahmen kann sie selbstständige Therapeutinnen und Therapeuten oder andere geeignete Privatpersonen beiziehen.
 
-<sup>2</sup> Die beauftragten Einrichtungen und Personen verfügen über die erforderliche fachliche Kompetenz und orientieren sich bei Erwachsenen an den Vollzugsgrundsätzen von Art. 74, 75 und 90 StGB[^art_17-5], bei Jugendlichen an den Vollzugsgrundsätzen gemäss Art. 2 JStG[^art_17-6] und Art. 74 StGB[^art_17-7]. Die Direktion legt die für die Aufgabenübertragung nötigen Anforderungen fest. Sie kann Leistungsvereinbarungen abschliessen.
+<sup>2</sup> Die beauftragten Einrichtungen und Personen verfügen über die erforderliche fachliche Kompetenz und orientieren sich bei Erwachsenen an den Vollzugsgrundsätzen von Art. 74, 75 und 90 StGB[^n6], bei Jugendlichen an den Vollzugsgrundsätzen gemäss Art. 2 JStG[^n7] und Art. 74 StGB[^n6]. Die Direktion legt die für die Aufgabenübertragung nötigen Anforderungen fest. Sie kann Leistungsvereinbarungen abschliessen.
 
 <sup>3</sup> Öffentliche Vollzugseinrichtungen können unter Beachtung von Abs. 2 für die Erfüllung einzelner Aufgaben Private beiziehen.
 
 <sup>4</sup> Werden Aufgaben an Private übertragen, bleibt die Direktion für die Anordnung hoheitlicher Entscheide zuständig. Vorbehalten bleiben §§ 23–23 b und 35 b.
 
-[^art_17-1]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-[^art_17-2]: SR 311.0.
-[^art_17-3]: SR 311.1.
-[^art_17-4]: SR 312.1.
-[^art_17-5]: SR 311.0.
-[^art_17-6]: SR 311.1.
-[^art_17-7]: SR 311.0.
-
 ##### Fachkommission
 
 ###### § 18. <a id="art-18"></a>
 
-Der Regierungsrat ist für die Wahl der Kommission im Sinne von Art. 62 d und 64 b StGB[^art_18-1] zuständig. Er regelt die Einzelheiten in einer Verordnung.
-
-[^art_18-1]: SR 311.0.
+Der Regierungsrat ist für die Wahl der Kommission im Sinne von Art. 62 d und 64 b StGB[^n6] zuständig. Er regelt die Einzelheiten in einer Verordnung.
 
 ##### Justizvollzugskommission
 
@@ -226,17 +194,15 @@ Der Regierungsrat kann zur Beratung in grundsätzlichen Fragen eine Justizvollzu
 
 <sup>3</sup> Die verurteilte Person hat daran mitzuwirken, das Vollzugsziel zu erreichen.
 
-##### § 21.[^art_21-1] <a id="art-21"></a>
-
-[^art_21-1]: Aufgehoben durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+##### § 21.[^n13] <a id="art-21"></a>
 
 #### Sicherheitshaft
 
 #### a. Vor nachträglichen Entscheiden des Gerichts
 
-##### § 22.[^art_22-1] <a id="art-22"></a>
+##### § 22.[^n12] <a id="art-22"></a>
 
-<sup>1</sup> Die für den Vollzug zuständige Amtsstelle kann eine Person vor oder mit der Einleitung eines Verfahrens auf Erlass eines nachträglichen richterlichen Entscheides gemäss Art. 363 ff. StPO[^art_22-2] in Sicherheitshaft setzen, wenn eine hinreichende Wahrscheinlichkeit besteht, dass es zur Rückversetzung in den Straf- oder Massnahmenvollzug oder zur Anordnung des Vollzugs einer freiheitsentziehenden Massnahme oder der Freiheitsstrafe kommt und
+<sup>1</sup> Die für den Vollzug zuständige Amtsstelle kann eine Person vor oder mit der Einleitung eines Verfahrens auf Erlass eines nachträglichen richterlichen Entscheides gemäss Art. 363ff. StPO[^n8] in Sicherheitshaft setzen, wenn eine hinreichende Wahrscheinlichkeit besteht, dass es zur Rückversetzung in den Straf- oder Massnahmenvollzug oder zur Anordnung des Vollzugs einer freiheitsentziehenden Massnahme oder der Freiheitsstrafe kommt und
 
 a. die Öffentlichkeit erheblich gefährdet ist,
 
@@ -244,30 +210,23 @@ b. die Erfüllung des Massnahmenzwecks nicht anders gewährleistet werden kann o
 
 c. Fluchtgefahr vorliegt.
 
-<sup>2</sup> Soll eine Person in Haft bleiben, beantragt die für den Vollzug zuständige Amtsstelle spätestens innert 48 Stunden nach der Festnahme beim Einzelgericht gemäss § 29 GOG[^art_22-3] am Ort des für den Erlass des nachträglichen richterlichen Entscheides zuständigen Gerichts die Anordnung von Sicherheitshaft. Für das Verfahren sind Art. 222 und 229 ff. StPO[^art_22-4] sinngemäss anwendbar.
+<sup>2</sup> Soll eine Person in Haft bleiben, beantragt die für den Vollzug zuständige Amtsstelle spätestens innert 48 Stunden nach der Festnahme beim Einzelgericht gemäss § 29 GOG[^n5] am Ort des für den Erlass des nachträglichen richterlichen Entscheides zuständigen Gerichts die Anordnung von Sicherheitshaft. Für das Verfahren sind Art. 222 und 229ff. StPO[^n8] sinngemäss anwendbar.
 
 <sup>3</sup> Erfährt die für den Vollzug zuständige Amtsstelle nach der Einleitung eines Verfahrens auf Erlass eines nachträglichen richterlichen Entscheides von Haftgründen gemäss Abs. 1, beantragt sie der Verfahrensleitung die Anordnung von Sicherheitshaft.
 
 <sup>4</sup> Die Sicherheitshaft wird nach den Regeln des Vollzugs von Freiheitsstrafen durchgeführt.
 
-[^art_22-1]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-[^art_22-2]: SR 312.0.
-[^art_22-3]: LS 211.1.
-[^art_22-4]: SR 312.0.
-
 #### b. Nach Antritt einer Massnahme
 
-##### § 22 a.[^art_22a-1] <a id="art-22a"></a>
+##### § 22 a.[^n11] <a id="art-22a"></a>
 
 <sup>1</sup> Die für den Vollzug zuständige Amtsstelle kann eine Person in Sicherheitshaft setzen, wenn die freiheitsentziehende Massnahme vorübergehend undurchführbar ist und dies zu einer erheblichen Gefährdung der Öffentlichkeit oder des Massnahmenzwecks führt.
 
 <sup>2</sup> Die Sicherheitshaft wird nach den Regeln des Vollzugs von Freiheitsstrafen durchgeführt.
 
-[^art_22a-1]: Eingefügt durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-
 ##### Anwendung unmittelbaren Zwangs als Sicherheits- und Schutzmassnahme
 
-###### § 23.[^art_23-1] <a id="art-23"></a>
+###### § 23.[^n12] <a id="art-23"></a>
 
 <sup>1</sup> Physischer oder anderer unmittelbar wirksamer Zwang darf gegenüber Jugendlichen und Erwachsenen im Straf- und Massnahmenvollzug angewendet werden,
 
@@ -277,11 +236,9 @@ b. um die Flucht von im Straf- und Massnahmenvollzug befindlichen Personen zu ve
 
 <sup>2</sup> Unmittelbar wirksamer Zwang darf in einer Vollzugseinrichtung oder in deren Umfeld ferner angewendet werden, um die betriebliche Sicherheit oder Ordnung aufrecht zu erhalten oder wieder herzustellen.
 
-[^art_23-1]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-
 ##### Andere Sicherheits- und Schutzmassnahmen
 
-###### § 23 a.[^art_23a-1] <a id="art-23a"></a>
+###### § 23 a.[^n11] <a id="art-23a"></a>
 
 Zur Aufrechterhaltung oder Wiederherstellung der betrieblichen Sicherheit oder Ordnung können anstelle oder neben unmittelbarem Zwang andere Massnahmen angeordnet werden wie
 
@@ -293,13 +250,11 @@ c. die vorübergehende Beschränkung des Kontakts zur Aussenwelt,
 
 d. die Versetzung Einzelner in eine andere Vollzugseinrichtung, in eine andere Abteilung der gleichen Vollzugseinrichtung oder die Versetzung in Einzelhaft, vorbehältlich der Zuständigkeit der einweisenden Behörde.
 
-[^art_23a-1]: Eingefügt durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-
 ##### Disziplinarrecht
 
 #### a. Disziplinartatbestände
 
-##### § 23 b.[^art_23b-1] <a id="art-23b"></a>
+##### § 23 b.[^n11] <a id="art-23b"></a>
 
 <sup>1</sup> Personen, die in Vollzugseinrichtungen eingewiesen sind, werden von deren Leitung mit Disziplinarmassnahmen belegt, wenn sie verstossen gegen
 
@@ -333,11 +288,9 @@ k. Weisungen und Ermahnungen des Personals zuwiderhandelt.
 
 <sup>4</sup> In leichten Fällen kann von Disziplinarmassnahmen abgesehen und das Verfahren auf andere Weise erledigt werden.
 
-[^art_23b-1]: Eingefügt durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-
 #### b. Disziplinarmassnahmen
 
-##### § 23 c.[^art_23c-1] <a id="art-23c"></a>
+##### § 23 c.[^n11] <a id="art-23c"></a>
 
 <sup>1</sup> Disziplinarsanktionen sind:
 
@@ -365,11 +318,9 @@ i. Arrest bis zu 20 Tagen.
 
 <sup>4</sup> Begeht die eingewiesene Person während der Probezeit ein neues Disziplinarvergehen oder hält sie die mit der Probezeit verbundenen Weisungen oder Vereinbarungen nicht ein, wird die Disziplinarmassnahme vollzogen. In leichten Fällen kann eine Verwarnung ausgesprochen werden und die Probezeit höchstens um die Hälfte der ursprünglichen Dauer verlängert werden.
 
-[^art_23c-1]: Eingefügt durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-
 #### c. Rechtsschutz
 
-##### § 23 d.[^art_23d-1] <a id="art-23d"></a>
+##### § 23 d.[^n11] <a id="art-23d"></a>
 
 <sup>1</sup> Die bestrafte Person kann innert zehn Tagen Rekurs erheben:
 
@@ -379,16 +330,13 @@ b. gegen Disziplinarentscheide privater Vollzugseinrichtungen bei der staatliche
 
 <sup>2</sup> Der Rekurs hat keine aufschiebende Wirkung, es sei denn, diese werde ausdrücklich erteilt.
 
-<sup>3</sup> Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz[^art_23d-2].
-
-[^art_23d-1]: Eingefügt durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-[^art_23d-2]: LS 175.2.
+<sup>3</sup> Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz[^n4].
 
 ##### Dienstleistungen
 
 ###### § 24. <a id="art-24"></a>
 
-<sup>1</sup> Die Direktion erbringt Dienstleistungen mit direktem Kontakt zu verurteilten oder vor der Verurteilung inhaftierten Personen mit eigenem Personal. Dazu gehören insbesondere[^art_24-1]
+<sup>1</sup> Die Direktion erbringt Dienstleistungen mit direktem Kontakt zu verurteilten oder vor der Verurteilung inhaftierten Personen mit eigenem Personal. Dazu gehören insbesondere[^n12]
 
 a. die medizinische Versorgung,
 
@@ -401,8 +349,6 @@ d. die Ausbildung eingewiesener Verurteilter.
 <sup>2</sup> Kann die Leistung nicht mit eigenem Personal erbracht werden, beauftragt die Direktion Sachverständige.
 
 <sup>3</sup> Personen, die sich im Straf- oder Massnahmevollzug befinden, haben keinen Anspruch auf freie Wahl der Leistungserbringenden oder der Behandlungsmethode.
-
-[^art_24-1]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 
 ##### Zustellung von Entscheiden
 
@@ -422,17 +368,17 @@ b. rechtskräftig oder vor Eintritt der Rechtskraft vollziehbar sind.
 
 #### a. An Amtsstellen und Betroffene
 
-##### § 26. <a id="art-26"></a>
+##### § 26.[^n15] <a id="art-26"></a>
 
-<sup>1</sup> Nach rechtskräftiger Verurteilung einer Person stellen Strafverfolgungsbehörden und Gerichte der für den Strafvollzug zuständigen Verwaltungseinheit auf deren Verlangen sämtliche für den Vollzug erforderlichen Akten zu.
+<sup>1</sup> Nach rechtskräftiger Verurteilung einer Person und bei Vollzugsanordnungen in hängigen Verfahren stellen Strafverfolgungsbehörden und Gerichte der für den Vollzug zuständigen Amtsstelle auf deren Verlangen sämtliche für den Vollzug erforderlichen Akten zu.
 
-<sup>2</sup> Mitarbeitende der Direktion sind im Rahmen ihrer dienstlichen Tätigkeit berechtigt, alle über eine Person angelegten Untersuchungs-, Gerichts- und Vollzugsakten einzusehen, sofern dies für ihre konkrete Aufgabenerfüllung geeignet und erforderlich ist.
+<sup>2</sup> Mit dem Vollzug Beauftragte sind im Rahmen ihrer Tätigkeit berechtigt, alle über eine Person angelegten Untersuchungs-, Gerichts- und Vollzugsakten einzusehen, sofern dies für ihre konkrete Aufgabenerfüllung geeignet und erforderlich ist.
 
-<sup>3</sup> Jede Person hat Anspruch auf Zugang zu den über sie geführten Vollzugsakten. Nimmt sie ärztliche Hilfe in Anspruch, hat sie das Recht auf Zugang zu ihrer Krankengeschichte. § 18 des Datenschutzgesetzes[^art_26-1] bleibt vorbehalten.
+<sup>3</sup> Ärztliche Mitarbeitende der für den Vollzug zuständigen Amtsstelle und in ihrem Auftrag tätige Ärztinnen und Ärzte sind zur Einsichtnahme in die Patientendokumentation und ärztlichen Berichte über Personen, die sich im Straf- oder Massnahmenvollzug befinden, berechtigt, wenn dies für ihre Aufgabenerfüllung notwendig ist.
 
-<sup>4</sup> Die Vollzugsakten umfassen nebst den grundlegenden Akten des Untersuchungs- und Gerichtsverfahrens die für das Vollzugsverfahren wesentlichen Gutachten, Berichte, Protokolle und Verfügungen.
+<sup>4</sup> Jede Person hat Anspruch auf Zugang zu den über sie geführten Vollzugsakten. Nimmt sie ärztliche Hilfe in Anspruch, hat sie das Recht auf Zugang zu ihrer Patientendokumentation.
 
-[^art_26-1]: Heute § 23 des Gesetzes über die Information und den Datenschutz (IDG) vom 12. Februar 2007 (LS 170.4).
+<sup>5</sup> Die Vollzugsakten umfassen nebst den grundlegenden Akten des Untersuchungs- und Gerichtsverfahrens die für das Vollzugsverfahren wesentlichen Gutachten, Berichte, Protokolle und Verfügungen.
 
 #### b. An Dritte
 
@@ -446,6 +392,36 @@ b. andere Personen, die gegenüber der verurteilten Person ein höheres schutzw�
 
 <sup>2</sup> Die Verurteilten werden über die Mitteilung nicht informiert.
 
+##### Aktenaufbewahrung
+
+###### § 27 a.[^n14] <a id="art-27a"></a>
+
+<sup>1</sup> Die für den Vollzug zuständige Amtsstelle bewahrt ihre Akten nach Abschluss des Vollzugsverfahrens während 15 Jahren auf.
+
+<sup>2</sup> Der Regierungsrat beschränkt durch Verordnung die Zugriffsrechte für die Zeit nach Ablauf von zehn Jahren.
+
+##### Zugriff auf Vollzugsdaten
+
+#### a. Zugriffsberechtigte
+
+##### § 27 b.[^n14] <a id="art-27b"></a>
+
+Die für den Vollzug zuständige Amtsstelle gewährt folgenden Stellen direkten elektronischen Zugriff auf die Vollzugsdaten, einschliesslich Personendaten und besonderer Personendaten, von hängigen und abgeschlossenen Verfahren:
+
+a. den Strafverfolgungsbehörden gemäss § 86 Abs. 1 lit. b und c GOG[^n5],
+
+b. der Kantonspolizei und den kommunalen Polizeien.
+
+#### b. Voraussetzungen und Umfang des Zugriffs
+
+##### § 27 c.[^n14] <a id="art-27c"></a>
+
+<sup>1</sup> Der Zugriff ist zulässig, wenn die Daten der berechtigten Amtsstelle wesentliche Aufschlüsse geben können, insbesondere zur Erforschung des Aufenthaltsortes von Personen.
+
+<sup>2</sup> Der Regierungsrat stellt sicher, dass der Zugriff der berechtigten Amtsstelle auf die für ihre Aufgabenerfüllung notwendigen Daten beschränkt ist.
+
+<sup>3</sup> Er regelt die Einzelheiten des Zugriffs auf die Vollzugsdaten, erlässt Datensicherheitsvorschriften und regelt die Zugriffsrechte.
+
 ##### Kostenbeteiligung
 
 ###### § 28. <a id="art-28"></a>
@@ -454,16 +430,11 @@ Der verurteilten Person zustehende Versicherungsleistungen für Behandlungen wer
 
 ##### Rechtsmittel
 
-###### § 29.[^art_29-1] <a id="art-29"></a>
+###### § 29.[^n12] <a id="art-29"></a>
 
-<sup>1</sup> Anordnungen der Verwaltungsbehörden können gemäss dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^art_29-2] angefochten werden.[^art_29-3]
+<sup>1</sup> Anordnungen der Verwaltungsbehörden können gemäss dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^n4] angefochten werden.[^n10]
 
-<sup>2</sup> Betrifft eine Anordnung Vollzugsöffnungen gemäss Art. 75a Abs. 2 StGB[^art_29-4] gegenüber einer verwahrten oder zu lebenslänglicher Freiheitsstrafe verurteilten Person, ist die Oberstaatsanwaltschaft zur Erhebung von Rechtsmitteln legitimiert.
-
-[^art_29-1]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-[^art_29-2]: LS 175.2.
-[^art_29-3]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^art_29-4]: SR 311.0.
+<sup>2</sup> Betrifft eine Anordnung Vollzugsöffnungen gemäss Art. 75 a Abs. 2 StGB[^n6] gegenüber einer verwahrten oder zu lebenslänglicher Freiheitsstrafe verurteilten Person, ist die Oberstaatsanwaltschaft zur Erhebung von Rechtsmitteln legitimiert.
 
 ##### Aufsichtsbeschwerde
 
@@ -481,19 +452,11 @@ a. die Verfahren zur Vorbereitung, Durchführung und Beendigung der gemeinnützi
 
 b. den Vollzug freiheitsentziehender Sanktionen in staatlichen Einrichtungen, insbesondere die Rechte und Pflichten der Verurteilten im Anstaltsalltag,
 
-c. die Durchführung der Bewährungshilfe und der Weisungskontrolle, d.[^art_31-1] die Einzelheiten bei Übertragung von Vollzugsaufgaben an Private gemäss § 17,
+c. die Durchführung der Bewährungshilfe und der Weisungskontrolle, d.[^n12] die Einzelheiten bei Übertragung von Vollzugsaufgaben an Private gemäss § 17, e. die Einzelheiten der Verpflichtung der verurteilten Person zur teilweisen Kostenübernahme gemäss Art. 380 StGB[^n6],
 
-e. die Einzelheiten der Verpflichtung der verurteilten Person zur teilweisen Kostenübernahme gemäss Art. 380 StGB[^art_31-2],
+f.[^n12] Einzelheiten zum Disziplinarrecht.
 
-f.[^art_31-3] Einzelheiten zum Disziplinarrecht.
-
-<sup>2</sup> Der Regierungsrat kann durch Verordnung in sinngemässer Anwendung von § 123 GOG[^art_31-4] Regelungen über die Bestellung von Sachverständigen erlassen.[^art_31-5]
-
-[^art_31-1]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-[^art_31-2]: SR 311.0.
-[^art_31-3]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-[^art_31-4]: LS 211.1.
-[^art_31-5]: Eingefügt durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+<sup>2</sup> Der Regierungsrat kann durch Verordnung in sinngemässer Anwendung von § 123 GOG[^n5] Regelungen über die Bestellung von Sachverständigen erlassen.[^n11]
 
 ##### Interkantonale Vereinbarungen
 
@@ -513,45 +476,33 @@ f. über die Fachkommission gemäss § 18.
 
 ### C. Besondere Vorschriften über den Vollzug jugendstrafrechtlicher Sanktionen
 
-#### Zuständigkeit[^zuständigkeit-1]
-
-[^zuständigkeit-1]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+#### Zuständigkeit12
 
 ##### § 33. <a id="art-33"></a>
 
-<sup>1</sup> Die Jugendanwältin oder der Jugendanwalt vollzieht Entscheide, mit denen Schutzmassnahmen oder Strafen des JStG[^art_33-1] angeordnet werden. Besondere Vorschriften bleiben vorbehalten.
+<sup>1</sup> Die Jugendanwältin oder der Jugendanwalt vollzieht Entscheide, mit denen Schutzmassnahmen oder Strafen des JStG[^n7] angeordnet werden. Besondere Vorschriften bleiben vorbehalten.
 
 <sup>2</sup> Die Jugendanwältin oder der Jugendanwalt zieht die Organe der Jugendhilfe bei, namentlich wenn diese sich mit dem Fall schon befasst haben.
 
-[^art_33-1]: SR 311.1.
-
-##### § 34.[^art_34-1] <a id="art-34"></a>
-
-[^art_34-1]: Aufgehoben durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+##### § 34.[^n13] <a id="art-34"></a>
 
 #### Rechtsmittel
 
-##### § 35.[^art_35-1] <a id="art-35"></a>
+##### § 35.[^n12] <a id="art-35"></a>
 
-Entscheide, die nicht gemäss Art. 43 JStPO[^art_35-2] anfechtbar sind, können gemäss dem Verwaltungsrechtspflegegesetz[^art_35-3] angefochten werden.
-
-[^art_35-1]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-[^art_35-2]: SR 312.1.
-[^art_35-3]: LS 175.2.
+Entscheide, die nicht gemäss Art. 43 JStPO[^n9] anfechtbar sind, können gemäss dem Verwaltungsrechtspflegegesetz[^n4] angefochten werden.
 
 #### Sicherung des Sanktionenvollzugs
 
-##### § 35 a.[^art_35a-1] <a id="art-35a"></a>
+##### § 35 a.[^n11] <a id="art-35a"></a>
 
 Entziehen sich Jugendliche dem Vollzug der Schutzmassnahme oder Strafe durch Flucht oder widersetzen sie sich ihm beharrlich, kann die Jugendanwältin oder der Jugendanwalt sie vorübergehend in Haft setzen.
-
-[^art_35a-1]: Eingefügt durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 
 #### Disziplinarrecht
 
 #### a. Grundsatz
 
-##### § 35 b.[^art_35b-1] <a id="art-35b"></a>
+##### § 35 b.[^n11] <a id="art-35b"></a>
 
 <sup>1</sup> Jugendliche, die nach Jugendstrafrecht in Vollzugseinrichtungen oder in öffentliche oder private Jugendheime eingewiesen sind, werden von der Leitung der Vollzugseinrichtung bzw. des Jugendheims mit Disziplinarmassnahmen belegt, wenn sie verstossen gegen
 
@@ -559,17 +510,15 @@ a. Hausordnungen, Reglemente oder andere Vollzugsvorschriften,
 
 b. im Rahmen der Vollzugsplanung auferlegte Verpflichtungen.
 
-<sup>2</sup> Unter Vorbehalt der nachfolgenden Bestimmungen gilt das Disziplinarrecht für Erwachsene sinngemäss (§§ 23 b ff.).
+<sup>2</sup> Unter Vorbehalt der nachfolgenden Bestimmungen gilt das Disziplinarrecht für Erwachsene sinngemäss (§§ 23 b ff.).
 
 <sup>3</sup> Vorwiegend pädagogische Massnahmen von geringer Schwere oder Bedeutung können nicht mit Rechtsmitteln angefochten werden.
 
 <sup>4</sup> Für Personen, die nach dem vollendeten 18. Altersjahr ein Disziplinarvergehen begehen, gilt das Disziplinarrecht für Erwachsene.
 
-[^art_35b-1]: Eingefügt durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-
 #### b. Disziplinarmassnahmen
 
-##### § 35 c.[^art_35c-1] <a id="art-35c"></a>
+##### § 35 c.[^n11] <a id="art-35c"></a>
 
 <sup>1</sup> Disziplinarmassnahmen für Jugendliche sind:
 
@@ -581,7 +530,9 @@ c. die Einschränkung oder der Entzug der Verfügung über Geldmittel bis zu ein
 
 d. die Einschränkung des Besuchs- und Korrespondenzrechts bis zu einem Monat,
 
-e. die Einschränkung oder der Ausschluss von Freizeitaktivitäten und vom Gemeinschaftsbetrieb bis zu zwei Monaten, f. die Einschränkung oder das Verbot des Gebrauchs von Print- oder elektronischen Medien, Mobiltelefonen und Ton- oder Bildwiedergabegeräten bis zu zwei Monaten,
+e. die Einschränkung oder der Ausschluss von Freizeitaktivitäten und vom Gemeinschaftsbetrieb bis zu zwei Monaten,
+
+f. die Einschränkung oder das Verbot des Gebrauchs von Print- oder elektronischen Medien, Mobiltelefonen und Ton- oder Bildwiedergabegeräten bis zu zwei Monaten,
 
 g. die Einschränkung oder Sperre des Ausgangs und Urlaubs bis zu zwei Monaten,
 
@@ -593,15 +544,11 @@ i. Zellen- oder Zimmereinschluss sowie Arrest bis zu sieben Tagen.
 
 <sup>3</sup> Der Vollzug der Disziplinarmassnahme kann unter Ansetzung einer Probezeit bis zu drei Monaten aufgeschoben werden.
 
-[^art_35c-1]: Eingefügt durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-
 #### c. Offene Institutionen
 
-##### § 35 d.[^art_35d-1] <a id="art-35d"></a>
+##### § 35 d.[^n11] <a id="art-35d"></a>
 
 In offenen Institutionen sind die Disziplinarmassnahmen des Zellen- oder Zimmereinschlusses sowie des Arrestes gemäss § 35 c Abs. 1 lit. i nicht zulässig.
-
-[^art_35d-1]: Eingefügt durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 
 ##### Strafvollzugskosten
 
@@ -625,9 +572,7 @@ a. den Vollzug von Schutzmassnahmen und Strafen,
 
 b. die Begleitung nach bedingter Entlassung,
 
-c. den Kostenbezug, d.[^art_38-1] Einzelheiten zum Disziplinarrecht.
-
-[^art_38-1]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+c. den Kostenbezug, d.[^n12] Einzelheiten zum Disziplinarrecht.
 
 ## 4. Abschnitt: Schlussbestimmungen
 
@@ -635,13 +580,11 @@ c. den Kostenbezug, d.[^art_38-1] Einzelheiten zum Disziplinarrecht.
 
 #### § 39. <a id="art-39"></a>
 
-Wo das kantonale Recht eine Bestrafung mit Haft vorsieht, kann nur Busse gemäss Art. 106 StGB[^art_39-1] ausgesprochen werden.
-
-[^art_39-1]: SR 311.0.
+Wo das kantonale Recht eine Bestrafung mit Haft vorsieht, kann nur Busse gemäss Art. 106 StGB[^n6] ausgesprochen werden.
 
 ### Übergangsbestimmungen
 
-### a. Geltendes
+### a. Geltendes Recht
 
 #### § 40. <a id="art-40"></a>
 
@@ -662,3 +605,30 @@ Wo das kantonale Recht eine Bestrafung mit Haft vorsieht, kann nur Busse gemäss
 ##### § 42. <a id="art-42"></a>
 
 Mit Inkrafttreten dieses Gesetzes wird das Gesetz über das kantonale Strafrecht und den Vollzug von Strafen und Massnahmen vom 30. Juni 1974 aufgehoben.
+
+[^n1]: OS 61, 391. Inkrafttreten: 1. Januar 2007 (OS 61, 420).
+[^n2]: ABl 2005, 1483.
+[^n3]: Obsolet.
+[^n4]: LS 175.2.
+
+[^n5]: LS 211.1.
+
+[^n6]: SR 311.0.
+
+[^n7]: SR 311.1.
+
+[^n8]: SR 312.0.
+
+[^n9]: SR 312.1.
+
+[^n10]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+
+[^n11]: Eingefügt durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+
+[^n12]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+
+[^n13]: Aufgehoben durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 577; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+
+[^n14]: Eingefügt durch G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-11- 15). In Kraft seit 1. Juli 2016.
+
+[^n15]: Fassung gemäss G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-11- 15). In Kraft seit 1. Juli 2016.
