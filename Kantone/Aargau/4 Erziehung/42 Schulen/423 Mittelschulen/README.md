@@ -2,14 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [423.120](423.120%20Dekret%20%C3%BCber%20die%20Mittelschulen%20%28Mittelschuldekret%29.md) | Dekret über die Mittelschulen | Mittelschuldekret | 2010-08-01 | 2011-08-01 |
-| [423.121](423.121%20Verordnung%20%C3%BCber%20die%20Mittelschulen%20%28Mittelschulverordnung%29.md) | Verordnung über die Mittelschulen | Mittelschulverordnung | 2010-08-01 | 2015-08-01 |
 | [423.152](423.152%20Verordnung%20%C3%BCber%20die%20Promotion%20und%20die%20Maturit%C3%A4t%20an%20den%20Mittelschulen%20%28Maturit%C3%A4tsverordnung%29.md) | Verordnung über die Promotion und die Maturität an den Mittelschulen | Maturitätsverordnung | 2003-07-01 | 2014-01-01 ([AG 2016/3-03](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/959/pdf_file)) |
 | [423.155](423.155%20Verordnung%20%C3%BCber%20die%20Handelsmittelschule%20%28V%20HMS%29.md) | Verordnung über die Handelsmittelschule | V HMS | 2010-08-01 | 2015-08-01 ([AG 2017/5-20](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1090/pdf_file)) |
 | [423.191](423.191%20Verordnung%20%C3%BCber%20die%20Schulgelder%20f%C3%BCr%20ausserkantonale%20Sch%C3%BClerinnen%20und%20Sch%C3%BCler%20an%20den%20kantonalen%E2%80%A6.md) | Verordnung über die Schulgelder für ausserkantonale Schülerinnen und Schüler an den kantonalen Mittelschulen und Studierende an der Aargauischen Maturitätsschule für Erwachsene |  | 2005-09-01 | 2015-08-01 |
