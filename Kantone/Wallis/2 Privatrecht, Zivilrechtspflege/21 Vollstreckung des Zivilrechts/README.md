@@ -16,7 +16,7 @@
 | [211.41](211.41%20Gesetz%20betreffend%20die%20Anwendung%20des%20Bundesgesetzes%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%E2%80%A6%20%28GABewG%29.md) | Gesetz betreffend die Anwendung des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland | GABewG | 1991-08-01 | 2011-01-01 |
 | [211.410](211.410%20Reglement%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%20im%20Ausland%20%28REwG%29.md) | Reglement über den Erwerb von Grundstücken durch Personen im Ausland | REwG | 1991-08-01 | 2016-01-01 |
 | [211.412](211.412%20Gesetz%20betreffend%20die%20Anwendung%20des%20b%C3%A4uerlichen%20Bodenrechts%20%28GABGBB%29.md) | Gesetz betreffend die Anwendung des bäuerlichen Bodenrechts | GABGBB | 1996-01-01 | 1996-01-01 |
-| [211.6](211.6%20Gesetz%20%C3%BCber%20die%20amtliche%20Vermessung.md) | Gesetz über die amtliche Vermessung |  | 1996-05-01 | 2012-01-01 |
+| [211.6](211.6%20Gesetz%20%C3%BCber%20die%20amtliche%20Vermessung.md) | Gesetz über die amtliche Vermessung |  | 1996-05-01 | 2016-07-01 |
 | [211.600](211.600%20Verordnung%20%C3%BCber%20die%20amtliche%20Vermessung%20%28kVaV%29.md) | Verordnung über die amtliche Vermessung | kVaV | 2006-07-01 | 2006-07-01 |
 | [211.605](211.605%20Verordnung%20%C3%BCber%20Geoinformation.md) | Verordnung über Geoinformation |  | 2006-07-01 | 2006-07-01 |
 | [211.610](211.610%20Verordnung%20betreffend%20die%20Grundbucheinf%C3%BChrung%20im%20Kanton%20Wallis.md) | Verordnung betreffend die Grundbucheinführung im Kanton Wallis |  | 1966-11-01 | 2012-02-03 |
