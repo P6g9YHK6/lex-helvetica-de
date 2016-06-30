@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [253.100](253.100%20%C3%9Cbertretungsstrafgesetz%20%28%C3%9CStG%29.md) | Übertretungsstrafgesetz | ÜStG | 2005-07-01 | 2014-12-28 |
+| [253.100](253.100%20%C3%9Cbertretungsstrafgesetz%20%28%C3%9CStG%29.md) | Übertretungsstrafgesetz | ÜStG | 2005-07-01 | 2016-07-01 ([BS 2015-054](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/138/pdf_file)) |
