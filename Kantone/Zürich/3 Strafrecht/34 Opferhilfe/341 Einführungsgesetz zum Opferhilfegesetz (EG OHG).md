@@ -4,18 +4,17 @@ nr: "341"
 title: "Einführungsgesetz zum Opferhilfegesetz"
 short: "EG OHG"
 link: "https://www.lexfind.ch/fe/de/tol/22570"
-version_date: "2011-01-01"
+version_date: "2016-07-01"
 type: "Gesetz"
 in_force_since: "1996-01-01"
 source_format: "pdf"
 ---
 
-# Einführungsgesetz zum Opferhilfegesetz (EG OHG)[^preamble-1]
+# Einführungsgesetz zum Opferhilfegesetz (EG OHG)<sup>6</sup>
 
-(vom 25. Juni 1995)[^preamble-2]
+(vom 25. Juni 1995)[^preamble-1]
 
-[^preamble-1]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
-[^preamble-2]: OS 53, 225.
+[^preamble-1]: OS 53, 225.
 
 ## A. Beratung der Opfer von Straftaten
 
@@ -83,12 +82,11 @@ Der Regierungsrat kann die Anforderungen an die Ausbildung des Personals, welche
 
 <sup>2</sup> Die Opferhilfestelle setzt auf Gesuch des Opfers einer Straftat die Höhe von Entschädigung und Genugtuung im Sinne des Opferhilfegesetzes fest und richtet diese aus. Sie richtet sich dabei nach der Gerichtspraxis.
 
-<sup>3</sup> Das Personal der kantonalen Opferhilfestelle unterliegt nicht der Anzeigepflicht gemäss § 167 GOG[^art_8-1].[^art_8-2]
+<sup>3</sup> Das Personal der kantonalen Opferhilfestelle unterliegt nicht der Anzeigepflicht gemäss § 167 GOG[^art_8-1].<sup>7</sup>
 
 <sup>4</sup> Der Regierungsrat erlässt eine Verordnung über Unterstellung und Verfahren der Opferhilfestelle.
 
 [^art_8-1]: LS 211.1.
-[^art_8-2]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 583; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 
 ### Verfahren
 
@@ -96,49 +94,69 @@ Der Regierungsrat kann die Anforderungen an die Ausbildung des Personals, welche
 
 Die Opferhilfestelle entscheidet aufgrund des Gesuchs des Opfers, der Akten des Strafverfahrens und ihrer eigenen Abklärungen sowie der Berichte von Experten. Das Opfer ist verpflichtet, alle zur Beurteilung seines Gesuchs erforderlichen Informationen und Unterlagen zur Verfügung zu stellen.
 
-### Vorschuss und Rückzahlung
+### Zugriff auf Daten der Staatsanwaltschaften und Jugendanwaltschaften
 
-#### § 10. <a id="art-10"></a>
+### a. Grundsatz
+
+#### § 9 a.<sup>8</sup> <a id="art-9a"></a>
+
+Staatsanwaltschaften und Jugendanwaltschaften gewähren der Opferhilfestelle direkten elektronischen Zugriff auf Daten, einschliesslich Personendaten und besonderer Personendaten, von hängigen und abgeschlossenen Verfahren.
+
+### b. Voraussetzungen und Umfang des Zugriffs
+
+#### § 9 b.<sup>8</sup> <a id="art-9b"></a>
+
+<sup>1</sup> Der Zugriff ist zulässig, wenn die Daten wesentliche Aufschlüsse für ein hängiges Opferhilfeverfahren geben können.
+
+<sup>2</sup> Der Regierungsrat stellt sicher, dass
+
+a. der Zugriff der Opferhilfestelle auf die für ihre Aufgabenerfüllung notwendigen Daten beschränkt ist und
+
+b. der Untersuchungszweck durch den Zugriff nicht gefährdet wird.
+
+<sup>3</sup> Er regelt die Einzelheiten des Zugriffs auf die Daten, erlässt Datensicherheitsvorschriften und regelt die Zugriffsrechte.
+
+#### Vorschuss und Rückzahlung
+
+##### § 10. <a id="art-10"></a>
 
 Benötigt das Opfer sofortige finanzielle Hilfe oder können die Folgen der Straftat nicht kurzfristig mit hinreichender Sicherheit festgestellt werden, entscheidet die Opferhilfestelle innert vier Wochen über die Ausrichtung eines Vorschusses. Übersteigt der Vorschuss die Entschädigung, ist der Mehrbetrag zurückzuerstatten. Auf die Rückforderung wird verzichtet, wenn diese das Opfer in eine schwierige wirtschaftliche Lage bringen würde.
 
-### Berechnung der Entschädigung
+#### Berechnung der Entschädigung
 
-#### § 11.[^art_11-1] <a id="art-11"></a>
+##### § 11.<sup>6</sup> <a id="art-11"></a>
 
 <sup>1</sup> Die Entschädigung richtet sich nach dem Schaden und den wirtschaftlichen Verhältnissen des Opfers.
 
 <sup>2</sup> Bei der Bestimmung der anrechenbaren Einnahmen des Opfers werden Einkommen und Vermögen der Person, welche die Straftat begangen hat, nicht berücksichtigt, wenn diese und das Opfer verheiratet oder verwandt sind, eine eingetragene Partnerschaft bilden oder in Hausgemeinschaft leben.
 
-[^art_11-1]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
+#### Verzicht auf Begründung
 
-### Verzicht auf Begründung
-
-#### § 12. <a id="art-12"></a>
+##### § 12. <a id="art-12"></a>
 
 <sup>1</sup> Die Opferhilfestelle kann auf die Begründung verzichten und den Entscheid nur im Dispositiv mitteilen. Statt einer Rechtsmittelbelehrung wird der gesuchstellenden Person angezeigt, dass sie innert zehn Tagen seit dieser Mitteilung schriftlich eine Begründung verlangen kann, ansonst der Entscheid in Rechtskraft erwachse.
 
 <sup>2</sup> Die Rechtsmittelfrist beginnt mit der Zustellung des begründeten Entscheids zu laufen.
 
-### Frist
+#### Frist
 
-#### § 13. <a id="art-13"></a>
+##### § 13. <a id="art-13"></a>
 
-Wurde die Straftat im Kanton begangen und hatte das Opfer sowohl im Zeitpunkt der Straftat als auch im Zeitpunkt der Einreichung des Gesuchs um Entschädigung oder Genugtuung seinen Wohnsitz im Kanton, beginnt die Frist gemäss Art. 16 Abs. 3 Opferhilfegesetz
+Wurde die Straftat im Kanton begangen und hatte das Opfer sowohl im Zeitpunkt der Straftat als auch im Zeitpunkt der Einreichung des Gesuchs um Entschädigung oder Genugtuung seinen Wohnsitz im Kanton, beginnt die Frist gemäss Art. 16 Abs. 3 Opferhilfegesetz
 
 a. für Opfer, die zur Zeit der Straftat minderjährig waren, mit dem Eintritt der Volljährigkeit;
 
 b. für Opfer, die zur Zeit der Straftat mit der Täterin oder dem Täter in Hausgemeinschaft lebten, mit dem Verlassen dieser Hausgemeinschaft.
 
-### Zustelladresse
+#### Zustelladresse
 
-#### § 14. <a id="art-14"></a>
+##### § 14. <a id="art-14"></a>
 
 Hat die gesuchstellende Person weder Wohnsitz noch eine Vertretung in der Schweiz, hat sie eine Zustelladresse im Kanton zu bezeichnen. Kommt sie dieser Aufforderung nicht nach, kann die Zustellung durch Veröffentlichung erfolgen oder mit der gleichen Wirkung unterbleiben.
 
-### Ansprüche gegenüber der Täterin oder dem Täter
+#### Ansprüche gegenüber der Täterin oder
 
-#### § 15. <a id="art-15"></a>
+##### § 15. <a id="art-15"></a>
 
 <sup>1</sup> Wird eine Entschädigung oder Genugtuung geleistet, macht die kantonale Opferhilfestelle die Ansprüche des Kantons gegenüber der Täterin oder dem Täter geltend.
 
@@ -177,5 +195,11 @@ Die Bestimmungen über die Beschwerde an das Sozialversicherungsgericht (§ 16)
 #### § 20. <a id="art-20"></a>
 
 Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^art_20-1]
+
+<sup>6</sup> Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
+
+<sup>7</sup> Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 583; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+
+<sup>8</sup> Eingefügt durch G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-11- 15). In Kraft seit 1. Juli 2016.
 
 [^art_20-1]: In Kraft seit 1. Januar 1996 (OS 53, 251).
