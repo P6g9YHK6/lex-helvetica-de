@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [814.801](814.801%20Kantonale%20Chemikalienverordnung.md) | Kantonale Chemikalienverordnung | Chemikalienverordnung | 2006-02-01 | 2010-07-01 |
+| [814.801](814.801%20Kantonale%20Chemikalienverordnung.md) | Kantonale Chemikalienverordnung | Chemikalienverordnung | 2006-02-01 | 2016-07-01 ([SH 2026-37](https://rechtsbuch.sh.ch/api/de/change_documents/file_dictionaries/121/pdf_file)) |
