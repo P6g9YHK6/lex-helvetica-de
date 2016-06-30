@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,5 +14,4 @@
 | [154.300](154.300%20Verordnung%20betreffend%20die%20Entsch%C3%A4digung%20f%C3%BCr%20Richterinnen%20und%20Richter.md) | Verordnung betreffend die Entschädigung für Richterinnen und Richter |  | 2003-07-01 | 2013-07-01 |
 | [154.800](154.800%20Gesetz%20%C3%BCber%20die%20Gerichtsgeb%C3%BChren.md) | Gesetz über die Gerichtsgebühren |  | 1975-01-16 | 2016-07-01 ([BS 2015-054](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/138/pdf_file)) |
 | [154.810](154.810%20Verordnung%20%C3%BCber%20die%20Gerichtsgeb%C3%BChren%20%28Gerichtsgeb%C3%BChrenreglement%2C%20GGR%29.md) | Verordnung über die Gerichtsgebühren | Gerichtsgebührenreglement, GGR | 2005-03-10 | 2011-01-01 |
-| [154.940](154.940%20Reglement%20betreffend%20Beaufsichtigung%20der%20Staatsanwaltschaft%20durch%20den%20Regierungsrat%20unter%20Mitwirkung%E2%80%A6.md) | Reglement betreffend Beaufsichtigung der Staatsanwaltschaft durch den Regierungsrat unter Mitwirkung der Justizkommission |  | 1969-09-22 | 2009-01-01 |
 | [154.980](154.980%20Verordnung%20betreffend%20die%20Verfahrenskosten%20f%C3%BCr%20die%20Strafverfolgungsbeh%C3%B6rden.md) | Verordnung betreffend die Verfahrenskosten für die Strafverfolgungsbehörden | Gebührenverordnung für die Strafverfolgungsbehörden | 2004-05-01 | 2011-01-01 |
