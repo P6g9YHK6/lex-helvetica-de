@@ -12,4 +12,4 @@
 | [160.101](160.101%20Dekret%20%C3%BCber%20den%20Wahlmodus%20des%20Grossen%20Rates.md) | Dekret über den Wahlmodus des Grossen Rates |  | 2016-04-08 | 2016-04-08 |
 | [160.102](160.102%20Verordnung%20%C3%BCber%20die%20briefliche%20Stimmabgabe.md) | Verordnung über die briefliche Stimmabgabe |  | 2005-01-01 | 2012-01-01 |
 | [160.3](160.3%20Ausf%C3%BChrungsgesetz%20betreffend%20das%20Bundesgesetz%20%C3%BCber%20die%20politischen%20Rechte%20%28AGBPR%29.md) | Ausführungsgesetz betreffend das Bundesgesetz über die politischen Rechte | AGBPR | 2005-01-01 | 2011-03-01 |
-| [160.5](160.5%20Gesetz%20%C3%BCber%20die%20Unvereinbarkeiten%20%28GU%29.md) | Gesetz über die Unvereinbarkeiten | GU | 1998-07-01 | 1998-07-01 |
+| [160.5](160.5%20Gesetz%20%C3%BCber%20die%20Unvereinbarkeiten%20%28GU%29.md) | Gesetz über die Unvereinbarkeiten | GU | 1998-07-01 | 2016-07-01 |
