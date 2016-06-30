@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [786.100](786.100%20Abfallverordnung.md) | Abfallverordnung |  | 2000-12-05 | 2009-01-01 |
-| [786.150](786.150%20Verordnung%20%C3%BCber%20Abfallsammlungen%20in%20der%20Stadt%20Basel%20%28ASV%29.md) | Verordnung über Abfallsammlungen in der Stadt Basel | ASV | 2002-08-15 | 2009-01-01 |
+| [786.150](786.150%20Verordnung%20%C3%BCber%20Abfallsammlungen%20in%20der%20Stadt%20Basel%20%28ASV%29.md) | Verordnung über Abfallsammlungen in der Stadt Basel | ASV | 2002-08-15 | 2016-07-01 ([BS 2016-062](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/212/pdf_file)) |
 | [786.160](786.160%20Verordnung%20%C3%BCber%20Abfallgeb%C3%BChren.md) | Verordnung über Abfallgebühren |  | 2004-08-22 | 2013-01-01 |
 | [786.170](786.170%20Geb%C3%BChrentarif%20der%20IWB%20Industrielle%20Werke%20Basel%20betreffend%20die%20Entgegennahme%20von%20Abf%C3%A4llen%E2%80%A6%20%28KVA%29.md) | Gebührentarif der IWB Industrielle Werke Basel betreffend die Entgegennahme von Abfällen zur Verbrennung in der Kehrichtverwertungsanlage (KVA) |  | 2013-01-01 | 2015-07-01 ([BS 2015-073](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/87/pdf_file)) |
 | [786.300](786.300%20Vereinbarung%20zwischen%20dem%20Kanton%20Basel-Stadt%20und%20dem%20Kanton%E2%80%A6%20%28Abfallvereinbarung%20BS%20-%20BL%29.md) | Vereinbarung zwischen dem Kanton Basel-Stadt und dem Kanton Basel-Landschaft über die Abfallbewirtschaftung | Abfallvereinbarung BS - BL | 1998-04-26 | 1998-05-19 |
