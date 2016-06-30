@@ -17,6 +17,6 @@
 | [700.3](700.3%20Sondergebrauchsverordnung.md) | Sondergebrauchsverordnung | Sondergebrauchsverordnung | 1996-06-01 | 2013-06-01 |
 | [700.4](700.4%20Strassenabstandsverordnung%20%28StrAV%29.md) | Strassenabstandsverordnung | StrAV | 1987-01-01 | 2010-07-01 |
 | [700.5](700.5%20Normalien%20%C3%BCber%20die%20Anforderungen%20an%20Zug%C3%A4nge%20%28Zugangsnormalien%29.md) | Normalien über die Anforderungen an Zugänge | Zugangsnormalien | 1988-01-01 | 2015-08-01 |
-| [700.6](700.6%20Bauverfahrensverordnung%20%28BVV%29.md) | Bauverfahrensverordnung | BVV | 2006-05-01 | 2015-11-01 |
+| [700.6](700.6%20Bauverfahrensverordnung%20%28BVV%29.md) | Bauverfahrensverordnung | BVV | 2006-05-01 | 2016-07-01 |
 | [700.7](700.7%20Organisationsverordnung%20des%20Baurekursgerichts%20%28OV%20BRG%29.md) | Organisationsverordnung des Baurekursgerichts | OV BRG | 1998-01-01 | 2011-01-01 |
 | [700.71](700.71%20Beschluss%20des%20Kantonsrates%20%C3%BCber%20den%20Sitz%20des%20Baurekursgerichts%20sowie%20die%20Zahl%E2%80%A6.md) | Beschluss des Kantonsrates über den Sitz des Baurekursgerichts sowie die Zahl und den Beschäftigungsgrad seiner Mitglieder und Ersatzmitglieder |  | 2011-01-01 | 2011-01-01 |
