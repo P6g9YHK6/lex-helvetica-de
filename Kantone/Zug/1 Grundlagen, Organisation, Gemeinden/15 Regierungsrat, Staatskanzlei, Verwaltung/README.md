@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 70](https://img.shields.io/badge/Erlasse-70-A3261F)
+![Erlasse: 71](https://img.shields.io/badge/Erlasse-71-A3261F)
 
 ## Bereiche
 
@@ -15,4 +15,4 @@
 | [156](156%20Ombudsstelle/) | Ombudsstelle | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="156%20Ombudsstelle/156.1%20Gesetz%20%C3%BCber%20die%20Ombudsstelle%20%28Ombudsgesetz%29.md">156.1</a> Gesetz über die Ombudsstelle</details> |
 | [157](157%20Datenschutz/) | Datenschutz | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="157%20Datenschutz/157.1%20Datenschutzgesetz%20%28DSG%29.md">157.1</a> Datenschutzgesetz<br>📄 <a href="157%20Datenschutz/157.12%20Datensicherheitsverordnung%20%28DSV%29.md">157.12</a> Datensicherheitsverordnung<br>📄 <a href="157%20Datenschutz/157.22%20Verordnung%20%C3%BCber%20das%20Bewilligungsverfahren%20f%C3%BCr%20den%20elektronischen%20Datenaustausch%20%28Online-Verordnung%29.md">157.22</a> Verordnung über das Bewilligungsverfahren für den elektronischen Datenaustausch</details> |
 | [158](158%20%C3%96ffentlichkeitsprinzip/) | Öffentlichkeitsprinzip | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="158%20%C3%96ffentlichkeitsprinzip/158.1%20Gesetz%20%C3%BCber%20das%20%C3%96ffentlichkeitsprinzip%20der%20Verwaltung%20%28%C3%96ffentlichkeitsgesetz%29.md">158.1</a> Gesetz über das Öffentlichkeitsprinzip der Verwaltung</details> |
-| [159](159%20Video%C3%BCberwachung/) | Videoüberwachung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="159%20Video%C3%BCberwachung/159.1%20Gesetz%20%C3%BCber%20die%20Video%C3%BCberwachung%20im%20%C3%B6ffentlichen%20und%20im%20%C3%B6ffentlich%E2%80%A6%20%28Video%C3%BCberwachungsgesetz%3B%20VideoG%29.md">159.1</a> Gesetz über die Videoüberwachung im öffentlichen und im öffentlich zugänglichen Raum</details> |
+| [159](159%20Video%C3%BCberwachung/) | Videoüberwachung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="159%20Video%C3%BCberwachung/159.1%20Gesetz%20%C3%BCber%20die%20Video%C3%BCberwachung%20im%20%C3%B6ffentlichen%20und%20im%20%C3%B6ffentlich%E2%80%A6%20%28Video%C3%BCberwachungsgesetz%3B%20VideoG%29.md">159.1</a> Gesetz über die Videoüberwachung im öffentlichen und im öffentlich zugänglichen Raum<br>📄 <a href="159%20Video%C3%BCberwachung/159.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Video%C3%BCberwachung%20im%20%C3%B6ffentlichen%E2%80%A6%20%28Video%C3%BCberwachungsverordnung%3B%20VideoV%29.md">159.11</a> Verordnung zum Gesetz über die Videoüberwachung im öffentlichen und im öffentlich zugänglichen Raum</details> |
