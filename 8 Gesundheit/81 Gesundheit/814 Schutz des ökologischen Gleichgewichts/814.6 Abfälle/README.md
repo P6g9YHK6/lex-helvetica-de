@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [814.600](814.600%20Verordnung%20%C3%BCber%20die%20Vermeidung%20und%20die%20Entsorgung%20von%20Abf%C3%A4llen%20%28Abfallverordnung%2C%20VVEA%29.md) | Verordnung vom 4. Dezember 2015 über die Vermeidung und die Entsorgung von Abfällen (Abfallverordnung, VVEA) | VVEA | 2016-01-01 | 2016-01-01 ([AS 2015 5699](https://fedlex.data.admin.ch/eli/oc/2015/891)) |
+| [814.600](814.600%20Verordnung%20%C3%BCber%20die%20Vermeidung%20und%20die%20Entsorgung%20von%20Abf%C3%A4llen%20%28Abfallverordnung%2C%20VVEA%29.md) | Verordnung vom 4. Dezember 2015 über die Vermeidung und die Entsorgung von Abfällen (Abfallverordnung, VVEA) | VVEA | 2016-01-01 | 2016-07-19 ([AS 2016 2629](https://fedlex.data.admin.ch/eli/oc/2016/417)) |
 | [814.610](814.610%20Verordnung%20%C3%BCber%20den%20Verkehr%20mit%20Abf%C3%A4llen%20%28VeVA%29.md) | Verordnung vom 22. Juni 2005 über den Verkehr mit Abfällen (VeVA) | VeVA | 2006-01-01 | 2016-07-01 ([AS 2016 1117](https://fedlex.data.admin.ch/eli/oc/2016/207)) |
 | [814.610.1](814.610.1%20Verordnung%20des%20UVEK%20%C3%BCber%20Listen%20zum%20Verkehr%20mit%20Abf%C3%A4llen.md) | Verordnung des UVEK vom 18. Oktober 2005 über Listen zum Verkehr mit Abfällen |  | 2006-01-01 | 2016-07-01 ([AS 2016 1125](https://fedlex.data.admin.ch/eli/oc/2016/208)) |
 | [814.620](814.620%20Verordnung%20%C3%BCber%20die%20R%C3%BCckgabe%2C%20die%20R%C3%BCcknahme%20und%20die%20Entsorgung%20elektrischer%20und%20elektronischer%E2%80%A6%20%28VREG%29.md) | Verordnung vom 14. Januar 1998 über die Rückgabe, die Rücknahme und die Entsorgung elektrischer und elektronischer Geräte (VREG) | VREG | 1998-07-01 | 2006-01-01 ([AS 1999 1408](https://fedlex.data.admin.ch/eli/oc/1999/207)) |
