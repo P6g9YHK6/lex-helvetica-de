@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 56](https://img.shields.io/badge/Erlasse-56-A3261F)
+![Erlasse: 57](https://img.shields.io/badge/Erlasse-57-A3261F)
 
 ## Bereiche
 
@@ -39,6 +39,7 @@
 | [0.974.232.1](0.974.232.1%20Rahmenabkommen%20mit%20der%20Regierung%20der%20Arabischen%20Republik%20%C3%84gypten%20%C3%BCber%20technische%20und%20finanzielle%E2%80%A6%20%282013%29.md) | Rahmenabkommen vom 20. Januar 2013 zwischen dem Schweizerischen Bundesrat und der Regierung der Arabischen Republik Ägypten über technische und finanzielle Zusammenarbeit sowie humanitäre Hilfe |  | 2013-11-26 | 2013-11-26 ([AS 2014 147](https://fedlex.data.admin.ch/eli/oc/2014/18)) |
 | [0.974.232.3](0.974.232.3%20Rahmenabkommen%20mit%20der%20Regierung%20der%20Republik%20El%20Salvador%20%281999%29.md) | Rahmenabkommen vom 23. Juli 1999 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik El Salvador |  | 1999-10-14 | 1999-10-14 ([AS 2001 60](https://fedlex.data.admin.ch/eli/oc/2001/12)) |
 | [0.974.232.7](0.974.232.7%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Republik%20Ekuador%20%281969%29.md) | Abkommen vom 4. Juli 1969 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Ekuador |  | 1970-01-02 | 1977-11-25 ([AS 1978 497](https://fedlex.data.admin.ch/eli/oc/1978/497_497_497)) |
+| [0.974.234.1](0.974.234.1%20Rahmenabkommen%20mit%20der%20Regierung%20der%20Demokratischen%20Bundesrepublik%20%C3%84thiopien%20%C3%BCber%20die%20humanit%C3%A4re%E2%80%A6%20%282015%29.md) | Rahmenabkommen zwischen dem Schweizerischen Bundesrat und der Regierung der Demokratischen Bundesrepublik Äthiopien über die humanitäre Hilfe sowie technische und finanzielle Zusammenarbeit |  | 2016-07-28 | 2016-07-28 ([AS 2021 786](https://fedlex.data.admin.ch/eli/oc/2021/786)) |
 | [0.974.236.0](0.974.236.0%20Abkommen%20mit%20der%20Regierung%20Georgiens%20%C3%BCber%20die%20technische%2C%20finanzielle%20und%20humanit%C3%A4re%E2%80%A6%20%282005%29.md) | Abkommen vom 17. Januar 2005 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung Georgiens über die technische, finanzielle und humanitäre Zusammenarbeit |  | 2006-05-10 | 2006-05-10 ([AS 2006 3907](https://fedlex.data.admin.ch/eli/oc/2006/584)) |
 | [0.974.241.4](0.974.241.4%20Abkommen%20%C3%BCber%20die%20technische%20Zusammenarbeit%20mit%20der%20Republik%20Honduras%20%281978%29.md) | Abkommen vom 7. Dezember 1978 über die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Honduras |  | 1978-12-07 | 1978-12-07 ([AS 1979 1312](https://fedlex.data.admin.ch/eli/oc/1979/1312_1312_1312)) |
 | [0.974.242.3](0.974.242.3%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Regierung%20Indiens%20%281966%29.md) | Abkommen vom 27. September 1966 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Regierung Indiens |  | 1966-09-27 | 1966-09-27 ([AS 1966 1517](https://fedlex.data.admin.ch/eli/oc/1966/1517_1567_1555)) |
