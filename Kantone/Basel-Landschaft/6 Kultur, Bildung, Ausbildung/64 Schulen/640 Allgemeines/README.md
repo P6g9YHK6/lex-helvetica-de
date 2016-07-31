@@ -18,7 +18,7 @@
 | [640.221](640.221%20Reglement%20%C3%BCber%20Aufnahmen%20und%20%C3%9Cbertritte.md) | Reglement über Aufnahmen und Übertritte |  | 2014-08-01 | 2014-08-01 |
 | [640.31](640.31%20Verordnung%20%C3%BCber%20den%20Erwerb%20und%20die%20Entflechtung%20der%20Eigentumsverh%C3%A4ltnisse%20von%20Schulbauten.md) | Verordnung über den Erwerb und die Entflechtung der Eigentumsverhältnisse von Schulbauten |  | 2011-08-01 | 2011-08-01 |
 | [640.32](640.32%20Verordnung%20%C3%BCber%20die%20Miete%20von%20Schulanlagen.md) | Verordnung über die Miete von Schulanlagen |  | 2011-08-01 | 2011-08-01 |
-| [640.41](640.41%20Verordnung%20f%C3%BCr%20die%20Musikschule.md) | Verordnung für die Musikschule |  | 2006-08-01 | 2014-08-01 |
+| [640.41](640.41%20Verordnung%20f%C3%BCr%20die%20Musikschule.md) | Verordnung für die Musikschule |  | 2006-08-01 | 2016-08-01 ([BL 2016.036](https://bl.clex.ch/api/de/change_documents/file_dictionaries/279/pdf_file)) |
 | [640.44](640.44%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20von%20Staatsbeitr%C3%A4gen%20an%20die%20Kosten%20des%20Privatschulbesuchs.md) | Verordnung über die Ausrichtung von Staatsbeiträgen an die Kosten des Privatschulbesuchs |  | 2003-08-01 | 2012-08-01 |
 | [640.51](640.51%20Verordnung%20%C3%BCber%20die%20spezielle%20F%C3%B6rderung%20von%20sportbegabten%20Jugendlichen.md) | Verordnung über die spezielle Förderung von sportbegabten Jugendlichen |  | 2004-08-01 | 2015-05-01 ([BL 2015.028](https://bl.clex.ch/api/de/change_documents/file_dictionaries/170/pdf_file)) |
 | [640.61](640.61%20Verordnung%20%C3%BCber%20die%20Aufnahme%20in%20die%20Br%C3%BCckenangebote.md) | Verordnung über die Aufnahme in die Brückenangebote |  | 2006-02-25 | 2006-02-25 |
