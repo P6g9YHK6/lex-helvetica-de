@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 53](https://img.shields.io/badge/Erlasse-53-A3261F)
+![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
 
 ## Erlasse
 
@@ -35,6 +35,7 @@
 | [540l](540l%20Reglement%20%C3%BCber%20den%20Zertifikatslehrgang%20%C2%ABWirtschaftsstrafrecht%C2%BB%20an%20der%20Rechtswissenschaftlichen%E2%80%A6.md) | Reglement über den Zertifikatslehrgang «Wirtschaftsstrafrecht» an der Rechtswissenschaftlichen Fakultät der Universität Luzern (Certificate of Advanced Studies [CAS] in Wirtschaftsstrafrecht der Universität Luzern); CAS WISTRA |  | 2014-01-01 | 2014-01-01 ([LU 2013-71](https://srl.lu.ch/api/de/change_documents/file_dictionaries/78/pdf_file)) |
 | [540m](540m%20Reglement%20%C3%BCber%20den%20Zertifikatslehrgang%20%C2%ABCAS%20Forensics%20II%C2%BB%20an%20der%20Rechtswissenschaftlichen%20Fakult%C3%A4t%E2%80%A6.md) | Reglement über den Zertifikatslehrgang «CAS Forensics II» an der Rechtswissenschaftlichen Fakultät der Universität Luzern (Certificate of Advanced Studies [CAS] in Forensics II der Universität Luzern); CAS Forensics II |  | 2014-01-01 | 2014-01-01 ([LU 2013-72](https://srl.lu.ch/api/de/change_documents/file_dictionaries/79/pdf_file)) |
 | [540n](540n%20Reglement%20%C3%BCber%20den%20CAS-Zertifikatslehrgang%20%C2%ABRecht%2C%20Unternehmensf%C3%BChrung%20und%20Leadership%E2%80%A6.md) | Reglement über den CAS-Zertifikatslehrgang «Recht, Unternehmensführung und Leadership im Gesundheitswesen» |  | 2014-08-01 | 2014-08-01 |
+| [540o](540o%20Reglement%20%C3%BCber%20den%20Zertifikatslehrgang%20%C2%ABForensische%20Psychiatrie%20und%20Psychologie%C2%BB%E2%80%A6.md) | Reglement über den Zertifikatslehrgang «Forensische Psychiatrie und Psychologie» an der Rechtswissenschaftlichen Fakultät der Universität Luzern (Certificate of Advanced Studies [CAS] in Forensischer Psychiatrie und Psychologie der Universität Luzern); CAS Forensische Psychiatrie und Psychologie |  | 2016-08-01 | 2016-08-01 ([LU 2016-32](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2070/pdf_file)) |
 | [541a](541a%20Studien-%20und%20Pr%C3%BCfungsordnung%20f%C3%BCr%20die%20Diplom-%2C%20Bachelor-%20und%20Masterstudieng%C3%A4nge%20der%20Theologischen%E2%80%A6.md) | Studien- und Prüfungsordnung für die Diplom-, Bachelor- und Masterstudiengänge der Theologischen Fakultät der Universität Luzern |  | 2004-10-01 | 2013-08-01 ([LU 2013-43](https://srl.lu.ch/api/de/change_documents/file_dictionaries/94/pdf_file)) |
 | [541b](541b%20Reglement%20%C3%BCber%20das%20Nachdiplomstudium%20Berufseinf%C3%BChrung%20an%20der%20Fakult%C3%A4t%20I%20f%C3%BCr%20R%C3%B6misch-katholische%E2%80%A6.md) | Reglement über das Nachdiplomstudium Berufseinführung an der Fakultät I für Römisch-katholische Theologie an der Hochschule Luzern |  | 1999-03-01 | 2009-01-01 ([LU 2009-36](https://srl.lu.ch/api/de/change_documents/file_dictionaries/523/pdf_file)) |
 | [541c](541c%20Reglement%20f%C3%BCr%20das%20Institut%20f%C3%BCr%20Liturgiewissenschaft.md) | Reglement für das Institut für Liturgiewissenschaft |  | 2000-09-30 | 2000-09-30 ([LU 2000-60](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1711/pdf_file)) |
