@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -25,3 +25,4 @@
 | [640.65](640.65%20Verordnung%20%C3%BCber%20die%20BerufsWegBereitung%20%28BWB%29.md) | Verordnung über die BerufsWegBereitung | BWB | 2011-05-01 | 2014-01-01 |
 | [640.71](640.71%20Verordnung%20%C3%BCber%20die%20Spezielle%20F%C3%B6rderung%2C%20die%20Sonderschulung%E2%80%A6%20%28Verordnung%20Sonderp%C3%A4dagogik%2C%20Vo%20SoP%C3%A4%29.md) | Verordnung über die Spezielle Förderung, die Sonderschulung und die heilpädagogische Früherziehung | Verordnung Sonderpädagogik, Vo SoPä | 2005-01-01 | 2016-08-01 ([BL 2016.018](https://bl.clex.ch/api/de/change_documents/file_dictionaries/256/pdf_file)) |
 | [640.81](640.81%20Verordnung%20%C3%BCber%20den%20F%C3%B6rderunterricht%20in%20Sprachentwicklung%20und%20Kommunikation.md) | Verordnung über den Förderunterricht in Sprachentwicklung und Kommunikation |  | 2004-08-01 | 2012-01-01 |
+| [640.211a](640.211a%20Reglement%20betreffend%20Durchf%C3%BChrung%20der%20Leistungstests%20%28Check%20P3%2C%20P5%2C%20S2%20und%20S3%29%20f%C3%BCr%20die%20Volksschule%E2%80%A6.md) | Reglement betreffend Durchführung der Leistungstests (Check P3, P5, S2 und S3) für die Volksschule Basel-Landschaft |  | 2016-08-01 | 2016-08-01 ([BL 2025.045](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1222/pdf_file)) |
