@@ -4,7 +4,7 @@ nr: "275"
 title: "Verordnung über die Staatsanwaltschaft"
 short: "AGG"
 link: "https://srl.lu.ch/app/de/texts_of_law/275"
-version_date: "2016-04-01"
+version_date: "2016-08-01"
 type: "Verordnung"
 adopted: "2010-12-14"
 in_force_since: "2008-08-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verordnung über die Staatsanwaltschaft
 
-vom 14.12.2010 (Stand 01.04.2016)
+vom 14.12.2010 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -167,7 +167,7 @@ beschliesst:
 
 <sup>1</sup> Die Staatsanwaltschaft informiert über die Eröffnung und die Erledigung von Strafverfahren bei Verbrechen und Vergehen gemäss § 87 Absatz 2 JusG insbesondere
 
-- a. das Bildungs- und Kulturdepartement, wenn eine Lehrperson eines strafbaren Verhaltens beschuldigt wird, welche ihre Lehrtätigkeit beeinträchtigen könnte,
+- a. das Bildungs- und Kulturdepartement, wenn eine Lehrperson, eine Fachperson der schulischen Dienste oder eine Lehrperson an einer Musikschule eines strafbaren Verhaltens beschuldigt wird, welches ihre Tätigkeit im Rahmen des beruflichen Auftrages beeinträchtigen könnte,
 - b. die zuständigen Aufsichtsbehörden im Gesundheits- und Sozialdepartement bei Widerhandlungen gegen Bestimmungen über Arzneimittel und Medizinprodukte und wenn Angehörige universitärer Medizinalberufe und anderer Berufe im Gesundheitswesen oder weitere Personen in bewilligungspflichtigen Betrieben gemäss dem Gesundheitsgesetz vom 13. September 2005[^art_14-1] gegen die Betäubungsmittelgesetzgebung verstossen oder eines anderen strafbaren Verhaltens beschuldigt werden, durch welches sie Berufspflichten verletzen könnten,
 - c. die Schulleitung, wenn ein Schüler oder eine Schülerin die physische, psychische oder sexuelle Integrität von Dritten beeinträchtigt oder gefährdet,
 - d. das Gesundheits- und Sozialdepartement, wenn eine Person, die gestützt auf die §§ 60 und 61 des Sozialhilfegesetzes vom 24. Oktober 1989[^art_14-2] betreut wird, eines strafbaren Verhaltens beschuldigt wird, welches den Betreuungsauftrag beeinträchtigen könnte.
