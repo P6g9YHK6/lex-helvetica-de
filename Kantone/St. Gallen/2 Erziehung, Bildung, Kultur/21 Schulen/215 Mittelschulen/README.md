@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [215.1](215.1%20Mittelschulgesetz%20%28MSG%29.md) | Mittelschulgesetz | MSG | 2004-08-01 | 2012-08-07 |
+| [215.1](215.1%20Mittelschulgesetz%20%28MSG%29.md) | Mittelschulgesetz | MSG | 2004-08-01 | 2016-08-01 ([SG 2016-069](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1655/pdf_file)) |
 | [215.10](215.10%20Regierungsratsbeschluss%20%C3%BCber%20den%20Vollzug%20des%20Mittelschulgesetzes.md) | Regierungsratsbeschluss über den Vollzug des Mittelschulgesetzes |  | 1984-08-01 | 1994-08-01 |
 | [215.11](215.11%20Mittelschulverordnung%20%28MSV%29.md) | Mittelschulverordnung | MSV | 2000-08-01 | 2015-08-01 ([SG 2015-046](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1542/pdf_file)) |
 | [215.110](215.110%20Aufnahmereglement%20der%20Mittelschule.md) | Aufnahmereglement der Mittelschule |  | 2011-08-01 | 2014-04-01 ([SG 2014-048](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1467/pdf_file)) |
