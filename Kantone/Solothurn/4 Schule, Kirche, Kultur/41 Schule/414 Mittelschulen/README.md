@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Bereiche
 
@@ -24,7 +24,6 @@
 | [414.116.21](414.116.21%20Vertrag%20%C3%BCber%20das%20Regionale%20Gymnasium%20Laufental-Thierstein.md) | Vertrag über das Regionale Gymnasium Laufental-Thierstein |  | 2002-01-01 | 2014-08-01 ([SO GS 2014, 4](https://bgs.so.ch/api/de/change_documents/file_dictionaries/972/pdf_file)) |
 | [414.116.22](414.116.22%20Verordnung%20%C3%BCber%20die%20Aufnahme%20ins%20Regionale%20Gymnasium%20Laufental-Thierstein.md) | Verordnung über die Aufnahme ins Regionale Gymnasium Laufental-Thierstein |  | 1994-10-01 | 2015-08-01 ([SO GS 2015, 17](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1055/pdf_file)) |
 | [414.116.221](414.116.221%20Reglement%20zur%20Aufnahme%20ins%20Regionale%20Gymnasium%20Laufental-Thierstein.md) | Reglement zur Aufnahme ins Regionale Gymnasium Laufental-Thierstein |  | 2002-06-05 | 2015-08-01 ([SO GS 2015, 25](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1053/pdf_file)) |
-| [414.116.223](414.116.223%20Reglement%20zum%20%C3%9Cbertritt%20von%20Sch%C3%BClerinnen%20und%20Sch%C3%BClern%20aus%20Dornach%20in%20die%20Sekundarschule%20Niveau%20P%E2%80%A6.md) | Reglement zum Übertritt von Schülerinnen und Schülern aus Dornach in die Sekundarschule Niveau P im Kanton Basel-Landschaft |  | 2012-02-01 | 2012-08-01 |
 | [414.118](414.118%20Verordnung%20%C3%BCber%20die%20Passerelle%20Berufsmaturit%C3%A4t%20oder%20Fachmaturit%C3%A4t%20-%20universit%C3%A4re%E2%80%A6%20%28Passerelleverordnung%29.md) | Verordnung über die Passerelle Berufsmaturität oder Fachmaturität - universitäre Hochschulen | Passerelleverordnung | 2015-01-01 | 2016-07-01 ([SO GS 2016, 22](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1117/pdf_file)) |
 | [414.131](414.131%20Gesetz%20%C3%BCber%20die%20Fachmittelschule.md) | Gesetz über die Fachmittelschule |  | 1990-11-01 | 2004-08-01 |
 | [414.132](414.132%20Verordnung%20%C3%BCber%20die%20Fachmittelschule%20des%20Kantons%20Solothurn%20%28Fachmittelschulverordnung%29.md) | Verordnung über die Fachmittelschule des Kantons Solothurn | Fachmittelschulverordnung | 1998-08-01 | 2009-08-01 ([SO GS 104, 93](https://bgs.so.ch/api/de/change_documents/file_dictionaries/634/pdf_file)) |
