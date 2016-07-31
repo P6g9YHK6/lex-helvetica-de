@@ -4,7 +4,7 @@ nr: "51"
 title: "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis"
 short: "Personalgesetz, PG"
 link: "https://srl.lu.ch/app/de/texts_of_law/51"
-version_date: "2015-07-01"
+version_date: "2016-08-01"
 type: "Gesetz"
 adopted: "2001-06-26"
 in_force_since: "2003-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalgesetz, PG)
 
-vom 26.06.2001 (Stand 01.07.2015)
+vom 26.06.2001 (Stand 01.08.2016)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -248,7 +248,7 @@ beschliesst:
 
 <sup>2</sup> Die zuständige Behörde kann das Arbeitsverhältnis aus Altersgründen vorzeitig beenden, frühestens jedoch auf den Zeitpunkt, in welchem der oder die Angestellte das Rentenalter der Vorsorgeeinrichtung gemäss § 63 erreicht hat. Es ist eine Frist von sechs Monaten einzuhalten. Sie berücksichtigt beim Entscheid wichtige betriebliche Gründe, die Situation des Arbeitsmarktes und berechtigte Interessen der oder des Angestellten.
 
-<sup>3</sup> Die zuständige Behörde kann im Einzelfall Angestellte bis zur Erfüllung des 68. Altersjahres beschäftigen.
+<sup>3</sup> Die zuständige Behörde kann Angestellte beschäftigen, die das 65. Altersjahr bereits erfüllt haben. Der Regierungsrat regelt das Nähere.
 
 <sup>4</sup> Der Regierungsrat kann unter besonderen Umständen für bestimmte Gruppen von Angestellten die Beendigung des Arbeitsverhältnisses aus Altersgründen vor der Erfüllung des 65. Altersjahres regeln.
 
@@ -647,7 +647,7 @@ Es gelten folgende Abweichungen:
 - a. der Regierungsrat für die durch Verordnung bezeichneten Angestellten, die Vorsteherin oder der Vorsteher der Dienststellen für die übrigen Angestellten,
 - b. das Kantonsgericht für seine Angestellten und für die Angestellten der dem Kantonsgericht unterstellten Gerichte und Organisationseinheiten; das Kantonsgericht legt durch Verordnung fest, welche personalrechtlichen Entscheide die ihm unterstellten Gerichte und Organisationseinheiten selber vornehmen,
 - c. die oberste Verwaltungsbehörde eines Gemeinwesens für ihre Angestellten und für die Angestellten ihrer öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften,
-- d. die Schulpflege oder ein anderes von der Gemeinde bestimmtes Organ für die Lehrpersonen und die Fachpersonen der schulischen Dienste an den öffentlichen Schulen der Gemeinden, die Schulkommissionen beziehungsweise andere vom Regierungsrat bezeichnete Organe für die Lehrpersonen der öffentlichen Schulen des Kantons.
+- d. die Schulleitung für die Lehrpersonen, die Fachpersonen der schulischen Dienste und der Tagesstrukturen an den öffentlichen Schulen der Gemeinden; die Bildungskommission oder der Gemeinderat für die Schulleitung der öffentlichen Schulen der Gemeinden; die Schulkommissionen beziehungsweise andere vom Regierungsrat bezeichnete Organe für die Lehrpersonen der öffentlichen Schulen des Kantons.
 
 #### § 67 Zuständige Behörde für die übrigen personalrechtlichen Entscheide <a id="art-67"></a>
 
@@ -830,3 +830,5 @@ K 2001 1707 | G 2002 305
 | 01.12.2014 | 01.07.2015 | § 35 | geändert | G 2015 52 |
 | 01.12.2014 | 01.07.2015 | § 81b | eingefügt | G 2015 52 |
 | 16.03.2015 | 01.06.2015 | § 23 Abs. 2 | geändert | G 2015 161 |
+| 14.03.2016 | 01.08.2016 | § 66 Abs. 1, d. | geändert | G 2016 73 |
+| 02.05.2016 | 01.08.2016 | § 22 Abs. 3 | geändert | G 2016 117 |
