@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV B/4/11"
 title: "Reglement für die Abschlussprüfung an der Fachmittelschule Glarus"
 link: "https://www.lexfind.ch/fe/de/tol/7332"
-version_date: "2014-08-01"
+version_date: "2016-08-01"
 type: "Reglement"
 in_force_since: "2004-08-01"
 source_format: "pdf"
@@ -13,7 +13,7 @@ source_format: "pdf"
 
 ## Reglement für die Abschlussprüfung an der Fachmittelschule Glarus *
 
-## Vom 29. April 2003 (Stand 1. August 2014)
+## Vom 29. April 2003 (Stand 1. August 2016)
 
 ## Der Kantonsschulrat, gestützt auf Artikel 10 Absatz 4 der Schulordnung der Kantonsschule1), * erlässt folgendes Reglement:
 
@@ -39,9 +39,9 @@ source_format: "pdf"
 
 #### Art. 5 Prüfungsfächer; Prüfungsarten <a id="art-5"></a>
 
-### 1 In jedem der folgenden Grundlagenfächer findet eine Prüfung statt: * a. Deutsch: schriftlich und mündlich; b. Italienisch oder Englisch oder Französisch: schriftlich und mündlich; c. Mathematik: schriftlich; d. Naturwissenschaften: schriftlich oder mündlich; e. Gesellschaftswissenschaften: schriftlich oder mündlich; f. * Berufsfeld Pädagogik: Musik praktisch/mündlich;
+### 1 In jedem der folgenden Grundlagenfächer findet eine Prüfung statt: * a. Deutsch: schriftlich und mündlich; b. Italienisch oder Englisch oder Französisch: schriftlich und mündlich; c. Mathematik: schriftlich; d. * Biologie: schriftlich oder mündlich; e. * Geografie oder Geschichte: schriftlich oder mündlich; f. * Berufsfeld Pädagogik: Musik praktisch/mündlich;
 
-1\) GS IV B/4/2
+1\) GS IV B/4/2
 
 ## SBE VIII/7 403
 
@@ -131,7 +131,7 @@ source_format: "pdf"
 
 #### Art. 17 * Entscheid <a id="art-17"></a>
 
-### 1 Der Entscheid über die Erteilung des Fachmittelschul- oder des Fachmaturitätsausweises wird durch die Konferenz der Expertinnen und Experten so- wie der Examinatorinnen und Examinatoren gefällt. Die Leitung der Konferenz übernimmt der Präsident oder die Präsidentin der Maturitätsprüfungskommission. *
+### 1 Der Entscheid über die Erteilung des Fachmittelschul- oder des Fachmaturitätsausweises wird durch die Konferenz der Expertinnen und Experten sowie der Examinatorinnen und Examinatoren gefällt. Die Leitung der Konferenz übernimmt der Präsident oder die Präsidentin der Maturitätsprüfungskommission. *
 
 #### Art. 18 Wiederholung der Prüfung <a id="art-18"></a>
 
@@ -188,6 +188,8 @@ source_format: "pdf"
 | 08.06.2004 | 01.08.2004 | Art. 20 | totalrevidiert | SBE IX/2 130 |
 | 14.08.2014 | 01.08.2014 | Ingress | geändert | SBE 2014 61 |
 | 14.08.2014 | 01.08.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 61 |
+| 14.08.2014 | 01.08.2016 | Art. 5 Abs. 1, d. | geändert | SBE 2014 61 |
+| 14.08.2014 | 01.08.2016 | Art. 5 Abs. 1, e. | geändert | SBE 2014 61 |
 | 14.08.2014 | 01.08.2014 | Art. 5 Abs. 1, f. | geändert | SBE 2014 61 |
 | 14.08.2014 | 01.08.2014 | Art. 5 Abs. 1, g. | eingefügt | SBE 2014 61 |
 | 14.08.2014 | 01.08.2014 | Art. 5 Abs. 2, a. | geändert | SBE 2014 61 |
@@ -205,15 +207,15 @@ source_format: "pdf"
 | 14.08.2014 | 01.08.2014 | Art. 11 | aufgehoben | SBE 2014 61 |
 | 14.08.2014 | 01.08.2014 | Art. 15 Abs. 1, a. | geändert | SBE 2014 61 |
 | 14.08.2014 | 01.08.2014 | Art. 15 Abs. 1, b. | geändert | SBE 2014 61 |
-| 14.08.2014 | 01.08.2014 | Art. 15 Abs. 1, c., 1. | geändert | SBE 2014 61 |
-| 14.08.2014 | 01.08.2014 | Art. 16 Abs. 1 | geändert | SBE 2014 61 |
 
 ## IV B/4/11
 
 ## Beschluss Inkrafttreten Element Änderung SBE Fundstelle
 
-| 14.08.2014 | 01.08.2014 | Art. 16a | eingefügt | SBE 2014 61 |
+| 14.08.2014 | 01.08.2014 | Art. 15 Abs. 1, c., 1. | geändert | SBE 2014 61 |
 |---|---|---|---|---|
+| 14.08.2014 | 01.08.2014 | Art. 16 Abs. 1 | geändert | SBE 2014 61 |
+| 14.08.2014 | 01.08.2014 | Art. 16a | eingefügt | SBE 2014 61 |
 | 14.08.2014 | 01.08.2014 | Art. 17 Abs. 1 | geändert | SBE 2014 61 |
 | 14.08.2014 | 01.08.2014 | Art. 20 Abs. 1, c. | geändert | SBE 2014 61 |
 | 14.08.2014 | 01.08.2014 | Art. 20 Abs. 1, e. | geändert | SBE 2014 61 |
@@ -241,6 +243,8 @@ source_format: "pdf"
 | Art. 3 Abs. 2 | 08.06.2004 | 01.08.2004 | geändert | SBE IX/2 130 |
 | Art. 4 Abs. 1 | 08.06.2004 | 01.08.2004 | geändert | SBE IX/2 130 |
 | Art. 5 Abs. 1 | 14.08.2014 | 01.08.2014 | geändert | SBE 2014 61 |
+| Art. 5 Abs. 1, d. | 14.08.2014 | 01.08.2016 | geändert | SBE 2014 61 |
+| Art. 5 Abs. 1, e. | 14.08.2014 | 01.08.2016 | geändert | SBE 2014 61 |
 | Art. 5 Abs. 1, f. | 14.08.2014 | 01.08.2014 | geändert | SBE 2014 61 |
 | Art. 5 Abs. 1, g. | 14.08.2014 | 01.08.2014 | eingefügt | SBE 2014 61 |
 | Art. 5 Abs. 2, a. | 14.08.2014 | 01.08.2014 | geändert | SBE 2014 61 |
@@ -302,18 +306,16 @@ source_format: "pdf"
 | 14.08.2014 | 01.08.2014 | eingefügt | SBE 2014 61 |
 |---|---|---|---|
 
+## IV B/4/11
+
+## Element Beschluss Inkrafttreten Änderung SBE Fundstelle
+
 ### Art. 17 <a id="art-17-2"></a>
 
 | 08.06.2004 | 01.08.2004 | totalrevidiert | SBE IX/2 130 | |
 |---|---|---|---|---|
 | Art. 17 Abs. 1 | 14.08.2014 | 01.08.2014 | geändert | SBE 2014 61 |
-
-## IV B/4/11
-
-## Element Beschluss Inkrafttreten Änderung SBE Fundstelle
-
 | Art. 19 Abs. 1 | 08.06.2004 | 01.08.2004 | geändert | SBE IX/2 130 |
-|---|---|---|---|---|
 
 ### Art. 20 <a id="art-20-2"></a>
 
