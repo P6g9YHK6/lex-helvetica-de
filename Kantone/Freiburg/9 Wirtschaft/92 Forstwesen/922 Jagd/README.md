@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -12,12 +12,10 @@
 | [922.11](922.11%20Jagdverordnung%20%28JaV%29.md) | Jagdverordnung | JaV | 2000-08-01 | 2016-07-01 ([FR 2016_085](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4629/pdf_file)) |
 | [922.111](922.111%20Verordnung%20ILFD%20%C3%BCber%20die%20Planung%20der%20Jagd%20f%C3%BCr%20die%20Saison%202026%20%28PlanV%202026%29.md) | Verordnung ILFD über die Planung der Jagd für die Saison 2026 | PlanV 2026 | 2016-07-01 | 2016-07-01 ([FR 2016_097](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4643/pdf_file)) |
 | [922.112](922.112%20Verordnung%20ILFD%20%C3%BCber%20die%20Grenzen%20der%20Wildsektoren.md) | Verordnung ILFD über die Grenzen der Wildsektoren |  | 2004-01-01 | 2004-01-01 ([FR 2004_034](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2389/pdf_file)) |
-| [922.113](922.113%20Verordnung%20%C3%BCber%20die%20Vorbeugung%20und%20die%20Entsch%C3%A4digung%20von%20Wildschweinsch%C3%A4den.md) | Verordnung über die Vorbeugung und die Entschädigung von Wildschweinschäden |  | 2007-04-01 | 2007-04-01 |
 | [922.12](922.12%20Reglement%20%C3%BCber%20die%20F%C3%A4higkeitspr%C3%BCfung%20f%C3%BCr%20die%20Jagd.md) | Reglement über die Fähigkeitsprüfung für die Jagd |  | 1999-05-10 | 2015-02-01 ([FR 2015_008](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4141/pdf_file)) |
 | [922.121](922.121%20Verordnung%20ILFD%20%C3%BCber%20die%20Teilpr%C3%BCfungen%20der%20F%C3%A4higkeitspr%C3%BCfung%20f%C3%BCr%20die%20Jagd%20und%20die%20Bedingungen%E2%80%A6.md) | Verordnung ILFD über die Teilprüfungen der Fähigkeitsprüfung für die Jagd und die Bedingungen für den Prüfungserfolg |  | 1999-06-01 | 2015-02-01 ([FR 2015_009](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4143/pdf_file)) |
 | [922.13](922.13%20Verordnung%20%C3%BCber%20den%20Schutz%20wildlebender%20S%C3%A4ugetiere%20und%20V%C3%B6gel%20und%20ihrer%20Lebensr%C3%A4ume%20%28SchutzV%29.md) | Verordnung über den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume | SchutzV | 2008-07-01 | 2016-07-01 ([FR 2016_088](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4635/pdf_file)) |
 | [922.14](922.14%20Verordnung%20%C3%BCber%20die%20Jagd%20auf%20das%20Wildschwein.md) | Verordnung über die Jagd auf das Wildschwein |  | 2000-08-01 | 2015-07-01 ([FR 2015_068](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4267/pdf_file)) |
-| [922.142](922.142%20Verordnung%20%C3%BCber%20die%20besonderen%20Rechte%20der%20Schweisshundef%C3%BChrer.md) | Verordnung über die besonderen Rechte der Schweisshundeführer |  | 2004-07-01 | 2004-07-01 |
 | [922.15](922.15%20Verordnung%20%C3%BCber%20Regulierungsabsch%C3%BCsse%20in%20den%20Schutzgebieten%20%28RegAbschV%29.md) | Verordnung über Regulierungsabschüsse in den Schutzgebieten | RegAbschV | 2009-07-01 | 2016-01-01 ([FR 2015_143](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4431/pdf_file)) |
 | [922.21](922.21%20Verordnung%20%C3%BCber%20die%20Aufsicht%20%C3%BCber%20die%20Tier-%20und%20Pflanzenwelt%20und%20%C3%BCber%20die%20Jagd%E2%80%A6%20%28AufsV%29.md) | Verordnung über die Aufsicht über die Tier- und Pflanzenwelt und über die Jagd und die Fischerei | AufsV | 2004-01-01 | 2016-07-01 ([FR 2016_085](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4629/pdf_file)) |
 | [922.212](922.212%20Verordnung%20ILFD%20%C3%BCber%20die%20Aufsichtsregionen%20f%C3%BCr%20die%20Tier-%20und%20Pflanzenwelt%2C%20die%20Jagd%E2%80%A6.md) | Verordnung ILFD über die Aufsichtsregionen für die Tier- und Pflanzenwelt, die Jagd und die Fischerei |  | 2005-01-01 | 2009-07-01 ([FR 2009_033](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/215/pdf_file)) |
