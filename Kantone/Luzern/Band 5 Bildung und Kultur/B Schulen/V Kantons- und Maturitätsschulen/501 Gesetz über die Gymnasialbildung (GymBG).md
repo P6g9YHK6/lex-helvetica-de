@@ -4,7 +4,7 @@ nr: "501"
 title: "Gesetz über die Gymnasialbildung"
 short: "GymBG"
 link: "https://srl.lu.ch/app/de/texts_of_law/501"
-version_date: "2013-08-01"
+version_date: "2016-08-01"
 type: "Gesetz"
 adopted: "2001-02-12"
 in_force_since: "2001-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GymBG)
 
-vom 12.02.2001 (Stand 01.08.2013)
+vom 12.02.2001 (Stand 01.08.2016)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -209,6 +209,12 @@ Grafik gemäss Anhang 2
 <sup>1</sup> Die Lehrpersonen arbeiten mit den Lernenden, den Erziehungsberechtigten, den andern Lehrpersonen, der Schulleitung, den schulischen Diensten sowie den Behörden und Amtsstellen zusammen.
 
 <sup>2</sup> Die Fachpersonen der schulischen Dienste haben sinngemäss dieselben Rechte und Pflichten der Zusammenarbeit wie die Lehrpersonen.
+
+### § 20a Verbot der Unterrichtstätigkeit <a id="art-20a"></a>
+
+<sup>1</sup> Lehrpersonen und Fachpersonen der schulischen Dienste, denen die persönlichen Eigenschaften zur Erfüllung des Bildungs- und Erziehungsauftrags des Gymnasiums fehlen, wird die Tätigkeit an Schulen im Kanton Luzern verboten.
+
+<sup>2</sup> Das Bildungs- und Kulturdepartement entscheidet auf Antrag der Schulbehörden oder von Amtes wegen.
 
 ## 7 Organisation
 
@@ -433,5 +439,5 @@ K 2001 367 | G 2001 153
 
 ## Anhänge
 
-- [Anhang 1: Grafik § 2](https://srl.lu.ch/api/annex_document_dictionaries/243)
-- [Anhang 2: Grafik § 5](https://srl.lu.ch/api/annex_document_dictionaries/244)
+- [Anhang 1: Grafik § 2](https://srl.lu.ch/api/annex_document_dictionaries/314)
+- [Anhang 2: Grafik § 5](https://srl.lu.ch/api/annex_document_dictionaries/315)
