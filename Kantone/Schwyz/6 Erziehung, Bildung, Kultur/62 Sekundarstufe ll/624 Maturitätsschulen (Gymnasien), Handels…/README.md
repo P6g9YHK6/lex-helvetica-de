@@ -15,5 +15,5 @@
 | [624.312](624.312%20Weisungen%20%C3%BCber%20die%20Unterrichtsf%C3%A4cher%20und%20den%20Lehrplan%20an%20der%201.%20und%202.%20Klasse%20des%20Untergymnasiums.md) | Weisungen über die Unterrichtsfächer und den Lehrplan an der 1. und 2. Klasse des Untergymnasiums |  | 1991-03-13 | 1991-03-13 |
 | [624.411](624.411%20Reglement%20%C3%BCber%20die%20Aufnahme%20in%20die%20Fachmittelschulen.md) | Reglement über die Aufnahme in die Fachmittelschulen |  | 2003-08-01 | 2014-01-01 |
 | [624.412](624.412%20Reglement%20%C3%BCber%20die%20Notengebung%20und%20die%20Promotion%20an%20den%20Fachmittelschulen.md) | Reglement über die Notengebung und die Promotion an den Fachmittelschulen |  | 2005-08-01 | 2013-08-01 |
-| [624.413](624.413%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20den%20Fachmittelschulen.md) | Reglement über die Abschlussprüfungen an den Fachmittelschulen |  | 2004-11-01 | 2013-08-01 |
+| [624.413](624.413%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20den%20Fachmittelschulen.md) | Reglement über die Abschlussprüfungen an den Fachmittelschulen |  | 2004-11-01 | 2016-08-01 |
 | [624.510](624.510%20Gesetz%20%C3%BCber%20den%20Erwerb%20der%20Maturit%C3%A4t%20auf%20dem%20zweiten%20Bildungsweg.md) | Gesetz über den Erwerb der Maturität auf dem zweiten Bildungsweg |  | 1992-09-01 | 2014-01-01 |
