@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [412.113](412.113%20Reglement%20%C3%BCber%20die%20Promotion%20an%20den%20%C3%B6ffentlichen%20Schulen%20%28Promotionsreglement%2C%20PromR%29.md) | Reglement über die Promotion an den öffentlichen Schulen | Promotionsreglement, PromR | 2005-08-01 | 2016-08-01 ([ZG 2016/021](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2443/pdf_file)) |
 | [412.114](412.114%20Reglement%20betreffend%20das%20%C3%9Cbertrittsverfahren.md) | Reglement betreffend das Übertrittsverfahren |  | 2003-03-01 | 2016-01-01 ([ZG 2015/049](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2393/pdf_file)) |
 | [412.116](412.116%20Reglement%20%C3%BCber%20die%20Handelsdiplompr%C3%BCfungen%20an%20den%20privaten%20Wirtschaftsmittelschulen%20im%20Kanton%20Zug.md) | Reglement über die Handelsdiplomprüfungen an den privaten Wirtschaftsmittelschulen im Kanton Zug |  | 1999-01-01 | 2009-01-01 ([ZG 29/224](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/466/pdf_file)) |
+| [412.118](412.118%20Kantonsratsbeschluss%20betreffend%20Integrationsklassen%20auf%20der%20Primarstufe%20und%20Sekundarstufe%E2%80%A6.md) | Kantonsratsbeschluss betreffend Integrationsklassen auf der Primarstufe und Sekundarstufe I für Kinder und Jugendliche aus dem Asyl- und Flüchtlingsbereich |  | 2016-08-01 | 2016-08-01 |
 | [412.12](412.12%20Regionales%20Schulabkommen%20Zentralschweiz%20%28RSZ%29.md) | Regionales Schulabkommen Zentralschweiz | RSZ | 2012-08-01 | 2012-08-01 ([ZG 31/122](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/679/pdf_file)) |
 | [412.31](412.31%20Gesetz%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20und%20die%20Besoldung%20der%20Lehrpersonen%E2%80%A6%20%28Lehrpersonalgesetz%29.md) | Gesetz über das Dienstverhältnis und die Besoldung der Lehrpersonen an den gemeindlichen Schulen | Lehrpersonalgesetz | 2003-08-01 | 2016-08-01 ([ZG 2015/043](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2388/pdf_file)) |
 | [412.312](412.312%20Verordnung%20betreffend%20Pauschalbeitr%C3%A4ge%20an%20die%20Besoldungen%E2%80%A6%20%28Schulsubventions-Verordnung%29.md) | Verordnung betreffend Pauschalbeiträge an die Besoldungen des gemeindlichen Lehrpersonals | Schulsubventions-Verordnung | 2008-01-01 | 2016-08-01 ([ZG 2016/028](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2450/pdf_file)) |
