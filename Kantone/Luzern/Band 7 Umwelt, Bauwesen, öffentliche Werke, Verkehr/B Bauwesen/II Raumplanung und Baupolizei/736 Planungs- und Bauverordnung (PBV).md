@@ -4,7 +4,7 @@ nr: "736"
 title: "Planungs- und Bauverordnung"
 short: "PBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/736"
-version_date: "2016-01-01"
+version_date: "2016-08-01"
 type: "Verordnung"
 adopted: "2013-10-29"
 in_force_since: "2004-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PBV)
 
-vom 29.10.2013 (Stand 01.01.2016)
+vom 29.10.2013 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -114,6 +114,7 @@ beschliesst:
 - d. Nutzungsziffern,
 - e. Grenz- und Gebäudeabstände, Gesamthöhe, Gebäudelänge und -breite,
 - f. Bauweise, Firstrichtung, Dach- und Fassadengestaltung,
+- f<sup>bis</sup>. dem Aufenthalt dienende Aussengeschoss- und Umgebungsflächen gemäss der Schweizer Norm SN 504 416 (Ausgabe 2003),
 - g. das für öffentliche Bauten und Anlagen, Grünflächen, Spielplätze und Sport- und Freizeitanlagen erforderliche Gebiet,
 - h. Nebenräume, Kindergärten und weitere Gemeinschaftsanlagen wie Energie-, Entsorgungs-, Kompostier- und Hundeversäuberungsanlagen,
 - i. behindertengerechtes Bauen,
@@ -121,7 +122,7 @@ beschliesst:
 - k. Massnahmen zum sparsamen Umgang mit Energie und zur Verwendung von erneuerbaren Energieträgern,
 - l. Massnahmen zum Schutz vor Lärm, Naturgefahren und Störfallrisiken,
 
-<sup>2</sup> Die Gemeinde kann verlangen, dass mehrere Entwürfe vorgelegt werden.
+<sup>2</sup> Die Gemeinde kann verlangen, dass mehrere Entwürfe vorgelegt werden und insbesondere die zweckmässige Dimensionierung und Anordnung der Aussengeschoss- und Umgebungsflächen nachgewiesen wird.
 
 #### § 8 Modell und Profile <a id="art-8"></a>
 
@@ -169,13 +170,25 @@ beschliesst:
 
 [^1_4_2_überbauungsziffer-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. 736a).
 
-##### § 13 Besondere Bauten[^art_12-1] <a id="art-13"></a>
+##### § 13 Zusätzliche Überbauungsziffern[^art_12-1] <a id="art-13"></a>
 
-<sup>1</sup> Die Gemeinde kann im Bau- und Zonenreglement oder im Bebauungsplan für Bauten mit einer Gesamthöhe bis 4,5 m sowie für Unterniveaubauten eine zusätzliche, nur für diese Bauten verwendbare Überbauungsziffer festlegen.
+<sup>1</sup> Die Gemeinde kann im Bau- und Zonenreglement oder im Bebauungsplan für folgende Bauten eine zusätzliche, nur für diese Bauten verwendbare Überbauungsziffer festlegen:
+
+- a. Bauten mit einer geringeren als der zulässigen Gesamthöhe,
+- b. Kleinbauten und Anbauten,
+- c. Unterniveaubauten.
 
 [^art_12-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. 736a).
 
-##### § 14 Energiebonus[^art_13-1] <a id="art-14"></a>
+##### § 13a Einstellhallen[^art_13-1] <a id="art-13a"></a>
+
+<sup>1</sup> Die anrechenbare Gebäudefläche für Einstellhallen bis 3,5 m Gesamthöhe, deren Mantelflächen (gemessen ab Oberkante Boden fertig bis Oberkante Dachfläche) höchstens zur Hälfte über das massgebende respektive über das tiefer gelegte Terrain hinausragen, wird durch eine entsprechende Erhöhung der Überbauungsziffer ausgeglichen.
+
+<sup>2</sup> Auf der Einstellhalle darf eine sichtdurchlässige Absturzsicherung angebracht werden.
+
+[^art_13-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. 736a).
+
+##### § 14 Energiebonus[^art_13a-1] <a id="art-14"></a>
 
 <sup>1</sup> Für Gebäude erhöht sich die zonengemässe Überbauungsziffer um 5 Prozent, wenn
 
@@ -188,13 +201,19 @@ beschliesst:
 
 <sup>2</sup> Die höhere maximal mögliche Überbauungsziffer gemäss § 75 Absätze 1 und 2 PBG darf dabei nicht überschritten werden.
 
-[^art_13-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. 736a).
+[^art_13a-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. 736a).
 
-##### § 15 Wasserbau- und Strassenprojekte[^art_14-1] <a id="art-15"></a>
+##### § 14a Liftanlagen und Wärmedämmung[^art_14-1] <a id="art-14a"></a>
+
+<sup>1</sup> Bei bestehenden Bauten wird die anrechenbare Gebäudefläche für neue Liftanlagen, die sich nicht im Gebäudeinnern realisieren lassen, und für die nachträgliche Wärmedämmung durch eine entsprechende Erhöhung der Überbauungsziffer ausgeglichen.
+
+[^art_14-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. 736a).
+
+##### § 15 Wasserbau- und Strassenprojekte[^art_14a-1] <a id="art-15"></a>
 
 <sup>1</sup> Wird ein Grundstück für Wasserbau- und Strassenprojekte im öffentlichen Interesse beansprucht, wird der Flächenverlust durch eine entsprechende Erhöhung der Überbauungsziffer ausgeglichen.
 
-[^art_14-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. 736a).
+[^art_14a-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. 736a).
 
 ##### § 16 Übertragung nicht beanspruchter Gebäudeflächen[^art_15-1] <a id="art-16"></a>
 
@@ -704,6 +723,8 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
 
 <sup>1</sup> Die §§ 8–19, 23–26 und 42 der Planungs- und Bauverordnung vom 27. November 2001, Stand 1. Oktober 2011, haben in den einzelnen Gemeinden bis zum Inkrafttreten der Bestimmungen gemäss § 69 Absatz 2 weiterhin Geltung. Sie sind im Anhang zu dieser Verordnung aufgeführt.
 
+<sup>2</sup> Das Recht auf Realisierung übertragener Ausnützung im Sinn von § 14 der aufgehobenen Planungs- und Bauverordnung verwirkt mit der gemeindeweisen Einführung der Überbauungsziffer.
+
 ### § 69 Inkrafttreten <a id="art-69"></a>
 
 <sup>1</sup> Die Verordnung tritt mit Ausnahme der in Absatz 2 angeführten Paragrafen am 1. Januar 2014 in Kraft. Sie ist zu veröffentlichen.
@@ -863,3 +884,13 @@ G 2013 523
 | 29.10.2013 | 01.01.2014 | Erlass | Erstfassung | G 2013 523 |
 | 24.11.2015 | 01.01.2016 | § 54 Abs. 2, l. | geändert | G 2015 346 |
 | 24.11.2015 | 01.01.2016 | § 54 Abs. 2, m. | geändert | G 2015 346 |
+| 28.06.2016 | 01.08.2016 | § 7 Abs. 1, f<sup>bis</sup>. | eingefügt | G 2016 120 |
+| 28.06.2016 | 01.08.2016 | § 7 Abs. 2 | geändert | G 2016 120 |
+| 28.06.2016 | 01.08.2016 | § 13 | Titel geändert | G 2016 120 |
+| 28.06.2016 | 01.08.2016 | § 13 Abs. 1 | geändert | G 2016 120 |
+| 28.06.2016 | 01.08.2016 | § 13 Abs. 1, a. | eingefügt | G 2016 120 |
+| 28.06.2016 | 01.08.2016 | § 13 Abs. 1, b. | eingefügt | G 2016 120 |
+| 28.06.2016 | 01.08.2016 | § 13 Abs. 1, c. | eingefügt | G 2016 120 |
+| 28.06.2016 | 01.08.2016 | § 13a | eingefügt | G 2016 120 |
+| 28.06.2016 | 01.08.2016 | § 14a | eingefügt | G 2016 120 |
+| 28.06.2016 | 01.08.2016 | § 68 Abs. 2 | eingefügt | G 2016 120 |
