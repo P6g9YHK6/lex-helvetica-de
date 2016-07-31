@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV B/11/6"
 title: "Weisung zur Schulzahnpflege"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.11.6"
-version_date: "2015-08-01"
+version_date: "2016-08-01"
 type: "Anderes"
 adopted: "2012-06-26"
 in_force_since: "2012-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Weisung zur Schulzahnpflege
 
-Vom 26.06.2012 (Stand 01.08.2015)
+Vom 26.06.2012 (Stand 01.08.2016)
 
 (Erlassen vom Departement Finanzen und Gesundheit am 26. Juni 2012)
 
@@ -42,7 +42,7 @@ Vom 26.06.2012 (Stand 01.08.2015)
 
 <sup>1</sup> Die Ergebnisse der zahnärztlichen Untersuchung sind von der Schulzahnärztin oder vom Schulzahnarzt zu dokumentieren und den Erziehungsberechtigten mitzuteilen.
 
-<sup>2</sup> Eine elektronische Dokumentationsvorlage steht auf der Internetseite der Hauptabteilung Gesundheit zur Verfügung.
+<sup>2</sup> Zahnhefte können von Schulzahnärztinnen oder Schulzahnärzten bei der Genossenschaft Schulzahnklinik kostenlos bezogen werden. Eine elektronische Dokumentationsvorlage steht auf der Internetseite der Hauptabteilung Gesundheit zur Verfügung.
 
 <sup>3</sup> Die Erziehungsberechtigten haben die Dokumentation aufzubewahren und für die Folgeuntersuchungen den Lernenden mitzugeben.
 
@@ -52,13 +52,9 @@ Vom 26.06.2012 (Stand 01.08.2015)
 
 ## Art. 4 Tarifliste <a id="art-4"></a>
 
-<sup>1</sup> Zur Berechnung der Vergütung werden pro Lernende oder Lernenden 9.5 Taxpunkte mit einem Taxpunktwert von 3.20 Franken multipliziert. Der Taxpunktwert für die Schlussuntersuchung mit allfälliger Bissflügelaufnahme beträgt 3.30 Franken.
+<sup>1</sup> Zur Berechnung der Vergütung werden pro Lernende oder Lernenden 9,5 Taxpunkte mit einem Taxpunktwert von 3,20 Franken multipliziert.
 
-<sup>2</sup> Die Vergütung der Prophylaxeleistungen beträgt pro Lernende und Lernenden und Schuljahr:
-
-- a. im Kindergarten 7 Franken;
-- b. in der Unter- und Mittelstufe 4.60 Franken;
-- c. in der Oberstufe 2.30 Franken.
+<sup>2</sup> Die Prophylaxeleistungen sowie die Herstellung und Verteilung der Zahnhefte durch die Genossenschaft Schulzahnklinik werden pauschal mit 25 000 Franken pro Schuljahr vergütet.
 
 <sup>3–4</sup> …
 
