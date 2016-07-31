@@ -3,7 +3,7 @@ canton: "LU"
 nr: "405b"
 title: "Verordnung über die Übertrittsverfahren in der Volksschule"
 link: "https://srl.lu.ch/app/de/texts_of_law/405b"
-version_date: "2012-08-01"
+version_date: "2016-08-01"
 type: "Verordnung"
 adopted: "2007-05-15"
 in_force_since: "2007-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Übertrittsverfahren in der Volksschule
 
-vom 15.05.2007 (Stand 01.08.2012)
+vom 15.05.2007 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -143,7 +143,7 @@ beschliesst:
 - b. Niveau A: 5
 - c. Niveau B: 4,5
 - d. Niveau C: weniger als 4,5
-- e. Niveau D: individuelle Lernziele in mindestens zwei der drei Fächer
+- e. …
 
 <sup>2</sup> Für die Niveauzuteilung in den Niveaufächern sind im kooperativen und im integrierten Modell die Zeugnisnoten in den entsprechenden Fächern im 1. Semester der 6. Klasse massgebend:
 
@@ -353,3 +353,4 @@ G 2007 69
 | 07.06.2011 | 01.08.2012 | § 33 | geändert | G 2011 174 |
 | 06.03.2012 | 01.08.2012 | § 23 Abs. 2, a. | geändert | G 2012 78 |
 | 06.03.2012 | 01.08.2012 | § 23a | geändert | G 2012 78 |
+| 24.05.2016 | 01.08.2016 | § 15a Abs. 1, e. | aufgehoben | G 2016 83 |
