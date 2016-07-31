@@ -3,7 +3,7 @@ canton: "BL"
 nr: "640"
 title: "Bildungsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/640"
-version_date: "2015-08-01"
+version_date: "2016-08-01"
 type: "Gesetz"
 adopted: "2002-06-06"
 in_force_since: "2005-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Bildungsgesetz
 
-Vom 06.06.2002 (Stand 01.08.2015)
+Vom 06.06.2002 (Stand 01.08.2016)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -55,10 +55,12 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>3</sup> Im interkantonalen Vergleich werden für die Schulstufen folgende Begriffe verwendet:
 
-- a. der Kindergarten und die Primarschule werden als Primarstufe bezeichnet;
-- b. die Angebote, die im Anschluss an die Sekundarschule I den Übertritt in die berufliche Grundbildung erleichtern (Brückenangebote), die berufliche Grundbildung, die Fachmittelschule und das Gymnasium bilden die Sekundarstufe II;
-- c. die Universität, die Fachhochschule, die Höhere Fachschule und die anderen Angebote der höheren Berufsbildung bilden zusammen die Tertiärstufe;
-- d. die Erwachsenenbildung wird als Quartärstufe bezeichnet.
+- a. Der Kindergarten und die Primarschule werden als Primarstufe bezeichnet.
+- b. Die Angebote, die im Anschluss an die Sekundarschule I den Übertritt in die berufliche Grundbildung erleichtern (Brückenangebote), die berufliche Grundbildung, die Fachmittelschule und das Gymnasium bilden die Sekundarstufe II.
+- c. Die Universität, die Fachhochschule, die Höhere Fachschule und die anderen Angebote der höheren Berufsbildung bilden zusammen die Tertiärstufe.
+- d. Die Erwachsenenbildung wird als Quartärstufe bezeichnet.
+
+<sup>3<sup>bis</sup></sup> Brückenangebote sind schulische und duale Angebote, die im Anschluss an die Sekundarstufe I den Übertritt in die berufliche Grundbildung erleichtern, namentlich für den Dienstleistungssektor, den kaufmännischen Bereich, das Gewerbe, die Industrie und die Hauswirtschaft.
 
 <sup>4</sup> Lehrbetriebe sind Betriebe, in denen Berufslernende parallel zur Ausbildung an der Berufsfachschule und in den Überbetrieblichen Kursen eine berufliche Grundbildung absolvieren.
 
@@ -71,6 +73,34 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 <sup>3</sup> Schülerinnen und Schüler mit einer Behinderung haben Anspruch auf eine ihnen gemässe Sonderschulung oder Ausbildung.
 
 <sup>4</sup> Die Schülerinnen und Schüler der öffentlichen Schulen haben Anspruch auf Gesundheitsförderung und Suchtprävention.
+
+#### § 4a Datenbearbeitung und Datenweitergabe <a id="art-4a"></a>
+
+<sup>1</sup> Über Schülerinnen und Schüler sowie deren Erziehungsberechtigte werden personenbezogene Daten erhoben, die:
+
+- a. im Rahmen des Bildungsauftrags zur Organisation und Administration erforderlich sind;
+- b. für die Promotion der Schülerinnen und Schüler erforderlich sind;
+- c. zur Abklärung des Förderbedarfs und zur Unterstützung des Lernerfolgs erforderlich sind.
+
+<sup>2</sup> Die Daten werden von unterrichtenden Personen, Personen mit einem pädagogisch-therapeutischen Auftrag, Personen mit einem administrativ-organisatorischen Auftrag, den Schuldiensten sowie von Personen mit einem Auftrag im Bereich der Berufsintegration erhoben und bearbeitet.
+
+<sup>3</sup> Die Erziehungsberechtigten oder die volljährigen Schülerinnen und Schüler sind zur Mitwirkung bei der Datenerhebung verpflichtet. Sie haben ein Dateneinsichtsrecht.
+
+<sup>4</sup> Die Erziehungsberechtigten oder die volljährigen Schülerinnen und Schüler sind über die Datenweitergabe durch die Stelle, welche die Daten zur Erfüllung des gesetzlichen Auftrages der empfangenden Stelle weitergibt, zu informieren.
+
+<sup>5</sup> Das Nähere regelt die Verordnung.
+
+#### § 4b Spezielle Bestimmungen zur Datenweitergabe <a id="art-4b"></a>
+
+<sup>1</sup> Bei einem Wechsel der Klasse oder einem Schulstufenwechsel in der Volksschule haben die Mitglieder des Klassenkonvents der übernehmenden Klasse Zugang zu den für die Leistungsentwicklung und die Erreichung der Bildungsziele erforderlichen Daten.
+
+<sup>2</sup> Die beteiligten Fachpersonen der Schulorganisation haben Zugang zu den für die Förderplanung erforderlichen Daten und sind berechtigt, ihre Datenerhebungen in die Förderplanung einfliessen zu lassen.
+
+<sup>3</sup> Für die Planung von Massnahmen zur Unterstützung des Zugangs und des Durchlaufens der Sekundarstufe II ist die Weitergabe der notwendigen Daten von Schülerinnen und Schülern an die beteiligten Fachpersonen nur im Einverständnis mit den Erziehungsberechtigten oder den volljährigen Schülerinnen und Schülern möglich.
+
+#### § 4c Datenarchivierung und -löschung <a id="art-4c"></a>
+
+<sup>1</sup> Die Datenarchivierung und Datenlöschung richtet sich grundsätzlich nach den Bestimmungen zur Archivierung und zum Datenschutz. Vorbehalten bleiben abweichende Bestimmungen in anderen Erlassen.
 
 #### § 5 Massnahmen zur Integration <a id="art-5"></a>
 
@@ -93,7 +123,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 - a. der Kindergarten;
 - b. die Primarschule;
 - c. die Sekundarschule;
-- c.<sup>bis</sup> die Angebote, die im Anschluss an die Sekundarschule I den Übertritt in die berufliche Grundbildung erleichtern (Brückenangebote);
+- c.<sup>bis</sup> die Brückenangebote;
 - d. die berufliche Grundbildung in Berufsfachschulen, Lehrbetrieben und Überbetrieblichen Kursen;
 - e. die Berufsvorbereitende Schule BVS 2 und die Fachmittelschule;
 - f. das Gymnasium;
@@ -107,7 +137,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 #### § 7 Schulpflicht <a id="art-7"></a>
 
-<sup>1</sup> Die Schulpflicht beginnt mit dem 1. Schuljahr der Primarstufe, d.h. mit dem 1. Kindergartenjahr.
+<sup>1</sup> Die Schulpflicht beginnt mit dem 1. Schuljahr der Primarstufe, d. h. mit dem 1. Kindergartenjahr.
 
 <sup>2</sup> Sie dauert in der Regel 11 Jahre und endet mit dem Volksschulabschluss. Sie kann sich durch das individuelle Durchlaufen der Volksschule entsprechend verkürzen oder verlängern.
 
@@ -127,7 +157,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>1</sup> Der Besuch ausserkantonaler staatlicher oder staatlich anerkannter Schulen steht grundsätzlich frei.
 
-<sup>2</sup> Ist eine finanzielle Leistung der Trägerschaft, ausgenommen Leistungen gemäss § 100 Absatz 2, damit verbunden, muss der ausserkantonale Schulbesuch durch die Bildungs-, Kultur- und Sportdirektion bewilligt werden.
+<sup>2</sup> Ist eine finanzielle Leistung der Trägerschaft, ausgenommen Leistungen gemäss § 100 Abs. 2, damit verbunden, muss der ausserkantonale Schulbesuch durch die Bildungs-, Kultur- und Sportdirektion bewilligt werden.
 
 #### § 9 Unentgeltlichkeit <a id="art-9"></a>
 
@@ -162,14 +192,14 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>1</sup> Die öffentlichen Schulen des Kantons und der Einwohnergemeinden haben bei der Klassenbildung folgende Richt- und Höchstzahlen pro Klasse einzuhalten:
 
-- a. Kindergarten: Richtzahl 21, Höchstzahl 24
-- b. Primarschule: Richtzahl 22, Höchstzahl 24
-- c. Sekundarschule
-  - 1. Anforderungsniveau A: Höchstzahl 20
-  - 2. Anforderungsniveau E und P: Richtzahl 22, Höchstzahl 24
-- d. Kleinklassen / Einführungsklassen: Richtzahl 10, Höchstzahl 13
-- e. Berufsfachschule: Richtzahl 22
-- f. Gymnasium, Berufsvorbereitende Schule BVS 2 und Fachmittelschule: Richtzahl 24
+- a. Kindergarten: Richtzahl 21, Höchstzahl 24;
+- b. Primarschule: Richtzahl 22, Höchstzahl 24;
+- c. Sekundarschule:
+  - 1. Anforderungsniveau A: Höchstzahl 20;
+  - 2. Anforderungsniveau E und P: Richtzahl 22, Höchstzahl 24;
+- d. Kleinklassen / Einführungsklassen: Richtzahl 10, Höchstzahl 13;
+- e. Berufsfachschule: Richtzahl 22;
+- f. Gymnasium, Berufsvorbereitende Schule BVS 2 und Fachmittelschule: Richtzahl 24.
 
 <sup>2</sup> Im Kindergarten sowie in der Primar- und Sekundarschule wird ab dem 6. fremdsprachigen Kind in einer Klasse dieses und jedes weitere fremdsprachige Kind doppelt gezählt.
 
@@ -217,14 +247,14 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>1</sup> Die Einwohnergemeinden und der Kanton haben als Schulträgerinnen bzw. als Schulträger folgende Aufgaben:
 
-- a. sie legen das Einzugsgebiet ihrer Schulen und Schulhäuser fest;
-- b. sie regeln die Wahl der Schulräte;
-- c. sie errichten, unterhalten und finanzieren die Schulbauten und Schuleinrichtungen;
-- d. sie kommen für das Schulmaterial auf;
-- e. sie tragen die Lohnkosten aller Mitarbeiterinnen und Mitarbeiter der Schulen;
-- f. sie regeln die Anstellungsbedingungen der nicht unterrichtenden Mitarbeiterinnen und Mitarbeiter der Schulen;
-- g. sie bieten bei Bedarf eine Verpflegungsmöglichkeit über die Mittagszeit an. Sie haben diesbezüglich alle 3 Jahre eine Bedarfsabklärung durchzuführen. Das Nähere regelt die Verordnung;
-- h. sie stellen ihren Schülerinnen und Schülern Bibliotheken oder Mediotheken zur Verfügung.
+- a. Sie legen das Einzugsgebiet ihrer Schulen und Schulhäuser fest.
+- b. Sie regeln die Wahl der Schulräte.
+- c. Sie errichten, unterhalten und finanzieren die Schulbauten und Schuleinrichtungen.
+- d. Sie kommen für das Schulmaterial auf.
+- e. Sie tragen die Lohnkosten aller Mitarbeiterinnen und Mitarbeiter der Schulen.
+- f. Sie regeln die Anstellungsbedingungen der nicht unterrichtenden Mitarbeiterinnen und Mitarbeiter der Schulen.
+- g. Sie bieten bei Bedarf eine Verpflegungsmöglichkeit über die Mittagszeit an. Sie haben diesbezüglich alle 3 Jahre eine Bedarfsabklärung durchzuführen. Das Nähere regelt die Verordnung.
+- h. Sie stellen ihren Schülerinnen und Schülern Bibliotheken oder Mediotheken zur Verfügung.
 
 #### § 16 Zusammenlegung und Übertragung von Aufgaben <a id="art-16"></a>
 
@@ -258,7 +288,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>1</sup> Personen, die in einem Anstellungs- oder Auftragsverhältnis an Privatschulen tätig sind, sind zur Meldung an die Kindesschutzbehörde verpflichtet, wenn sie in ihrer beruflichen Tätigkeit Kenntnis erhalten von Schülerinnen und Schülern, die in ihrem Wohl gefährdet sind und für deren Schutz ein behördliches Einschreiten erforderlich erscheint.
 
-<sup>2</sup> Verstösse gegen die Meldepflicht gemäss [Absatz 1 werden mit Busse bestraft.
+<sup>2</sup> Verstösse gegen die Meldepflicht gemäss Abs. 1 werden mit Busse bestraft.
 
 #### § 20 Christlicher Religionsunterricht <a id="art-20"></a>
 
@@ -340,11 +370,13 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>3</sup> Die Sekundarschule umfasst 3 Jahresstufen.
 
+<sup>4</sup> An den Sekundarschulen werden die Fächer Geschichte, Geographie, Physik, Biologie, Chemie, Hauswirtschaft und Wirtschaft als Einzelfächer unterrichtet und benotet.
+
 #### § 29 Schulkreise <a id="art-29"></a>
 
 <sup>1</sup> Der Landrat legt die Schulkreise und innerhalb dieser die Schulstandorte der Sekundarschule fest[^art_29-1].
 
-[^art_29-1]: SGS [642.1](https://bl.clex.ch/data/642.1/de), GS 37.174
+[^art_29-1]: GS 37.174, [SGS 642.1](https://bl.clex.ch/data/642.1/de)
 
 #### § 30 Schulort <a id="art-30"></a>
 
@@ -442,7 +474,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>1</sup> Der Landrat legt die Schulorte fest. Die Berufsvorbereitende Schule BVS 2 und die Fachmittelschule können zusammen mit einer anderen Schule der Sekundarstufe II geführt werden.
 
-<sup>2</sup> Der Regierungsrat legt auf Antrag des Bildungsrates fest, welche Ausbildungsprofile an den einzelnen Fachmittelschulen geführt werden.
+<sup>2</sup> Der Regierungsrat legt auf Antrag des Bildungsrats fest, welche Ausbildungsprofile an den einzelnen Fachmittelschulen geführt werden.
 
 <sup>3</sup> Wird ein Lehrgang innerhalb des Kantons an verschiedenen Schulorten angeboten, so werden die Schülerinnen und Schüler in der Regel derjenigen Fachmittelschule zugeteilt, die ihrem Wohnort am nächsten liegt.
 
@@ -456,7 +488,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>1</sup> Die Lehrpläne und Stundentafeln der Gymnasien richten sich nach den Bestimmungen des Bundes über die Maturitäts-Anerkennung und nach den entsprechenden interkantonalen Vereinbarungen.
 
-<sup>2</sup> Der Regierungsrat legt auf Antrag des Bildungsrates fest, welche Maturitätsprofile an den einzelnen Gymnasien geführt werden.
+<sup>2</sup> Der Regierungsrat legt auf Antrag des Bildungsrats fest, welche Maturitätsprofile an den einzelnen Gymnasien geführt werden.
 
 <sup>3</sup> Die Ausbildung am Gymnasium umfasst 4 Jahresstufen.
 
@@ -483,7 +515,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 <sup>1</sup> Die Spezielle Förderung umfasst an der Volksschule:
 
 - a. die Einführungsklasse, in welcher Schülerinnen und Schüler die 1. Jahresstufe der Primarschule in 2 Jahren absolvieren;
-- b. die Kleinklasse für Schülerinnen und Schüler mit speziellen schulischen und sozialen Lernbedürfnissen im Kindergarten, an der Primarschule und den Anforderungsniveaus A und E der Sekundarschule oder an ihrer Stelle die integrative Schulungsform. Die Kleinklasse im 11. Schuljahr des Anforderungsniveaus A wird als Werkklasse geführt .
+- b. die Kleinklasse für Schülerinnen und Schüler mit speziellen schulischen und sozialen Lernbedürfnissen im Kindergarten, an der Primarschule und den Anforderungsniveaus A und E der Sekundarschule oder an ihrer Stelle die integrative Schulungsform; die Kleinklasse im 11. Schuljahr des Anforderungsniveaus A wird als Werkklasse geführt;
 - c. den Förderunterricht für Schülerinnen und Schüler mit besonderen Bedürfnissen im schriftsprachlichen und mathematischen Bereich sowie in der Sprachentwicklung und Kommunikation;
 - d. die Förderung von Schülerinnen und Schülern mit einer besonderen kognitiven, musischen oder sportlichen Leistungsfähigkeit;
 - e. den Unterricht in Deutsch als Zweitsprache;
@@ -495,13 +527,13 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 #### § 45 Inanspruchnahme <a id="art-45"></a>
 
-<sup>1</sup> Die Aufnahme einer Speziellen Förderung gemäss § 44 Absatz 1 Buchstabe a bis d sowie für die Angebote gemäss § 45 Absatz 3 setzt eine vorherige Abklärung durch eine vom Kanton bestimmte Fachstelle voraus.
+<sup>1</sup> Die Aufnahme einer Speziellen Förderung gemäss § 44 Abs. 1 Bst. a–d sowie für die Angebote gemäss § 45 Abs. 3 setzt eine vorherige Abklärung durch eine vom Kanton bestimmte Fachstelle voraus.
 
 <sup>2</sup> Die Abklärung hat im Einverständnis mit den Erziehungsberechtigten bzw. den volljährigen Schülerinnen und Schüler zu erfolgen.
 
-<sup>3</sup> Über die Aufnahme einer Speziellen Förderung entscheidet die Schulleitung im Einverständnis mit den Erziehungsberechtigten. In die Einführungsklasse ist eine Aufnahme gemäss § 25 Absatz 3 auch ohne Einverständnis der Erziehungsberechtigten möglich.
+<sup>3</sup> Über die Aufnahme einer Speziellen Förderung entscheidet die Schulleitung im Einverständnis mit den Erziehungsberechtigten. In die Einführungsklasse ist eine Aufnahme gemäss § 25 Abs. 3 auch ohne Einverständnis der Erziehungsberechtigten möglich.
 
-<sup>4</sup> Für die Kursbildung und die Einzelmassnahmen der Speziellen Förderung gemäss § 44 Absatz 1 Buchstaben a bis e können Lektionenpauschalen vorgesehen werden.
+<sup>4</sup> Für die Kursbildung und die Einzelmassnahmen der Speziellen Förderung gemäss § 44 Abs. 1 Bst. a–e können Lektionenpauschalen vorgesehen werden.
 
 <sup>5</sup> Das Nähere regelt die Verordnung.
 
@@ -572,12 +604,12 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>1</sup> Der Kanton hat auf der Tertiärstufe folgende Aufgaben:
 
-- a. er sichert den Studierenden den Zugang zur tertiären Ausbildung;
-- a.<sup>bis</sup> er kann Höhere Fachschulen und andere Angebote der höheren Berufsbildung führen oder Dritte mit deren Führung beauftragen;
-- a.<sup>ter</sup> er kann Kostenbeiträge an Ausbildungsgänge leisten, die zu anerkannten Abschlüssen führen;
-- b. er führt auf der Grundlage eines Vertrages mit den Kantonen Aargau, Basel-Stadt und Solothurn die Fachhochschule Nordwestschweiz;
-- c. er führt auf der Grundlage eines Vertrages mit dem Kanton Basel-Stadt die Universität Basel in gemeinsamer Trägerschaft;
-- d. er bildet auf der Grundlage eines Vertrages mit den Kantonen Aargau, Basel-Stadt und Solothurn Lehrerinnen und Lehrer aus.
+- a. Er sichert den Studierenden den Zugang zur tertiären Ausbildung.
+- a.<sup>bis</sup> Er kann Höhere Fachschulen und andere Angebote der höheren Berufsbildung führen oder Dritte mit deren Führung beauftragen.
+- a.<sup>ter</sup> Er kann Kostenbeiträge an Ausbildungsgänge leisten, die zu anerkannten Abschlüssen führen.
+- b. Er führt auf der Grundlage eines Vertrages mit den Kantonen Aargau, Basel-Stadt und Solothurn die Fachhochschule Nordwestschweiz.
+- c. Er führt auf der Grundlage eines Vertrages mit dem Kanton Basel-Stadt die Universität Basel in gemeinsamer Trägerschaft.
+- d. Er bildet auf der Grundlage eines Vertrages mit den Kantonen Aargau, Basel-Stadt und Solothurn Lehrerinnen und Lehrer aus.
 
 <sup>2</sup> Der Kanton kann weitere Hochschul- und Fachhochschulverträge abschliessen und selber zusätzliche Fachhochschulen führen.
 
@@ -646,6 +678,60 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>4</sup> Das Nähere regelt die Verordnung.
 
+### 3.1<sup>bis</sup> Schuladministrationslösung
+
+#### § 59a Umfang und Ziel <a id="art-59a"></a>
+
+<sup>1</sup> Die Bildungs-, Kultur- und Sportdirektion betreibt zur Planung und Verwaltung der unterrichtsbezogenen Organisation der einzelnen Schulen im Rahmen der kantonalen Vorgaben für die öffentlichen Schulen des Kantons Basel-Landschaft die auf Informationstechnologie gestützte Schuladministrationslösung (SAL).
+
+<sup>2</sup> Die SAL bezieht Stammdaten aus dem kantonalen Personenregister sowie aus dem Personalinformationssystem gemäss § 10b des Personalgesetzes vom 25. September 1997[^art_59a-1], die der eindeutigen Identifikation einer Person dienen.
+
+<sup>3</sup> Der Anschluss der Schulen in kantonaler Trägerschaft an die SAL erfolgt auf der Grundlage von Weisungen der Bildungs-, Kultur- und Sportdirektion gegenüber den Schulen.
+
+[^art_59a-1]: GS 32.1008, [SGS 150](https://bl.clex.ch/data/150/de/art10b)
+
+#### § 59b Aufgabe <a id="art-59b"></a>
+
+<sup>1</sup> Aufgaben der SAL sind:
+
+- a. die zentrale Verwaltung der Personendaten von Schülerinnen und Schülern, von Erziehungsberechtigten, von unterrichtenden Personen, von Personen mit einem pädagogisch-therapeutischen Auftrag und von weiteren Personen mit einem schulbezogenen Auftrag;
+- b. die terminliche, räumliche, personelle Schulorganisation und die Unterstützung bei finanziellen Planungsvorgängen;
+- c. die Administration von Leistungserhebungen und Leistungsbeurteilungen von Schülerinnen und Schülern;
+- d. die gruppenspezifische Kommunikation;
+- e. die Ablage von für die Administration von Einzelpersonen notwendigen Dokumenten;
+- f. die Aufbereitung von Daten für die finanzielle und organisatorische Bildungssteuerung und für statistische Zwecke.
+
+<sup>2</sup> Das Nähere regelt die Verordnung.
+
+#### § 59c Grundsätze der Datenbearbeitung <a id="art-59c"></a>
+
+<sup>1</sup> Für die eindeutige Identifikation von in der SAL registrierten Personen wird die Versichertennummer gemäss Art. 50c des Bundesgesetzes vom 20. Dezember 1946[^art_59c-1] über die Alters- und Hinterlassenenversicherung verwendet.
+
+<sup>2</sup> Unter Einhaltung der Vorgaben des Informations- und Datenschutzgesetzes[^art_59c-2] sowie der Fachweisungen und der jeweiligen Zugriffsberechtigungen können von der bearbeitenden Stelle abrufbare Daten zur Erfüllung des Berufsauftrags auch ausserhalb der SAL auf Medien abgespeichert werden, die durch entsprechende kantonale Benutzungsreglemente freigegeben sind.
+
+[^art_59c-1]: [SR 831.10](https://db.clex.ch/link/Bund/831.10/de)
+[^art_59c-2]: GS 37.1165, [SGS 162](https://bl.clex.ch/data/162/de)
+
+#### § 59d Bearbeitung <a id="art-59d"></a>
+
+<sup>1</sup> Die berechtigten Stellen dürfen diejenigen Daten in der SAL abfragen oder sich systematisch melden lassen bzw. selber bearbeiten, für deren Bearbeitung die Voraussetzungen von § 9 des Informations- und Datenschutzgesetzes[^art_59d-1] erfüllt sind.
+
+<sup>2</sup> Als berechtigte Stellen gelten:
+
+- a. Schulleitungen, Schulsekretariate, Lehrpersonen sowie Personen mit einem pädagogisch-therapeutischen Auftrag der Volksschulen, der Gymnasien und der Berufsfachschulen;
+- b. Schulräte;
+- c. das Generalsekretariat der Bildungs-, Kultur- und Sportdirektion;
+- d. das Amt für Volksschulen;
+- e. die Dienststelle Gymnasien;
+- f. das Amt für Berufsbildung und Berufsberatung;
+- g. das Statistische Amt.
+
+<sup>3</sup> Schülerinnen und Schüler haben Zugriff auf die in der SAL vorhandenen eigenen Daten. Erziehungsberechtigten steht der Zugang zur SAL nur über den Account ihrer Kinder zur Verfügung.
+
+<sup>4</sup> Der Regierungsrat legt in der Verordnung die Abfrageberechtigung im Einzelnen fest.
+
+[^art_59d-1]: GS 37.1165, [SGS 162](https://bl.clex.ch/data/162/de/art9)
+
 ### 3.2 Qualitätssicherung
 
 #### § 60 Durchführung und Zuständigkeiten <a id="art-60"></a>
@@ -670,7 +756,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>1</sup> Die Schulen sind frei in der Wahl der Evaluationsmethode. Sie legen im Schulprogramm die Kriterien fest, nach denen sie ihre Arbeit selber evaluieren.
 
-<sup>2</sup> Die Schulleitung wertet die Resultate der internen Evaluation zuhanden des Schulrates aus und setzt vom Schulrat beschlossene Massnahmen um.
+<sup>2</sup> Die Schulleitung wertet die Resultate der internen Evaluation zuhanden des Schulrats aus und setzt vom Schulrat beschlossene Massnahmen um.
 
 <sup>3</sup> Das Nähere regelt die Verordnung.
 
@@ -708,7 +794,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 ##### § 63 Rechte, Mitsprache <a id="art-63"></a>
 
-<sup>1</sup> Die Schülerinnen und Schüler
+<sup>1</sup> Die Schülerinnen und Schüler:
 
 - a. erhalten einen alters-, stufen- und geschlechtergerechten Unterricht, der in zeitgemässen Lehr- und Lernformen vermittelt wird;
 - b. haben Anspruch auf Achtung ihrer Persönlichkeit, ihrer Fähigkeiten und ihrer geschlechtlichen Identität;
@@ -717,11 +803,13 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>2</sup> In der Volksschule kann den Schülerinnen und Schülern in Sach- und Organisationsfragen ein Mitspracherecht eingeräumt werden. Ab der Sekundarstufe II besitzen sie in diesen Fragen ein Mitspracherecht.
 
+<sup>2<sup>bis</sup></sup> Die Schülerinnen und Schüler auf der Sekundarstufe II haben über ihre Vertretung im Schulrat ein Mitwirkungsrecht bei der Anstellung von Mitgliedern der Schulleitung.
+
 <sup>3</sup> Das Nähere regelt die Verordnung.
 
 ##### § 64 Pflichten <a id="art-64"></a>
 
-<sup>1</sup> Die Schülerinnen und Schüler
+<sup>1</sup> Die Schülerinnen und Schüler:
 
 - a. sind ihrem Alter und ihrer Schulstufe entsprechend für ihren Bildungsprozess mitverantwortlich;
 - b. tragen mit ihrem Verhalten zum Erfolg des Unterrichts sowie der Klassen- und Schulgemeinschaft bei;
@@ -761,20 +849,20 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>2</sup> Sie haben das Recht, von der Schulleitung und vom Schulrat ihrer Kinder angehört zu werden und an diese Gremien Anträge zu stellen.
 
-<sup>3</sup> Organisationen der Erziehungsberechtigten können zu wichtigen Fragen und Erlassen im Bildungswesen zu Handen der zuständigen Behörde Stellung nehmen.
+<sup>3</sup> Organisationen der Erziehungsberechtigten können zu wichtigen Fragen und Erlassen im Bildungswesen zuhanden der zuständigen Behörde Stellung nehmen.
 
 <sup>4</sup> Das Nähere regelt die Verordnung.
 
 ##### § 69 Pflichten <a id="art-69"></a>
 
-<sup>1</sup> Die Erziehungsberechtigten
+<sup>1</sup> Die Erziehungsberechtigten:
 
 - a. sind für die Erziehung ihrer Kinder verantwortlich;
 - b. unterstützen und fördern den Bildungsprozess ihrer Kinder;
 - c. arbeiten mit den Lehrerinnen und Lehrern sowie der Schule ihrer Kinder zusammen und suchen bei hängigen Fragen den direkten Kontakt mit ihnen;
 - d. halten ihre Kinder an, die Regeln und Weisungen der Schule einzuhalten und den Unterricht lückenlos zu besuchen.
 
-<sup>2</sup> Erziehungsberechtigte, die ihren Pflichten der Schule gegenüber nicht nachkommen, können vom Schulrat ermahnt oder mit Busse bis zu 5'000 Fr. bestraft werden.
+<sup>2</sup> Erziehungsberechtigte, die ihren Pflichten der Schule gegenüber nicht nachkommen, können vom Schulrat ermahnt oder mit Busse bis zu CHF 5'000.– bestraft werden.
 
 <sup>3</sup> Das Nähere regelt die Verordnung.
 
@@ -782,7 +870,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 ##### § 70 Rechte <a id="art-70"></a>
 
-<sup>1</sup> Die Lehrerinnen und Lehrer
+<sup>1</sup> Die Lehrerinnen und Lehrer:
 
 - a. sind bei der Gestaltung des Unterrichts innerhalb der Lehrpläne und des Schulprogramms frei;
 - b. haben Anspruch auf Achtung ihrer Persönlichkeit, ihrer Privatsphäre und ihrer beruflichen Fähigkeiten;
@@ -793,7 +881,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 ##### § 71 Pflichten <a id="art-71"></a>
 
-<sup>1</sup> Die Lehrerinnen und Lehrer
+<sup>1</sup> Die Lehrerinnen und Lehrer:
 
 - a. unterrichten ihre Schülerinnen und Schüler im Rahmen der Lehrpläne und des Schulprogramms;
 - b. beraten die Schülerinnen und Schüler und beurteilen deren Leistungen;
@@ -826,11 +914,11 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>2</sup> Der Lehrerinnen- und Lehrerkonvent hat folgende Aufgaben und Rechte:
 
-- a. er berät und unterstützt die Schulleitung in pädagogischen und organisatorischen Fragen;
-- b. er beteiligt sich an der Ausarbeitung des Schulprogramms;
-- c. er nimmt zu wichtigen Fragen der Schule und des Bildungswesens Stellung;
-- d. er kann der Schulleitung Anträge stellen;
-- e. er hat bei der Anstellung von Mitgliedern der Schulleitung gegenüber dem Schulrat ein Vorschlagsrecht.
+- a. Er berät und unterstützt die Schulleitung in pädagogischen und organisatorischen Fragen.
+- b. Er beteiligt sich an der Ausarbeitung des Schulprogramms.
+- c. Er nimmt zu wichtigen Fragen der Schule und des Bildungswesens Stellung.
+- d. Er kann der Schulleitung Anträge stellen.
+- e. Er hat über seine Vertretung im Schulrat ein Mitwirkungsrecht bei der Anstellung von Mitgliedern der Schulleitung.
 
 <sup>3</sup> Die Lehrerinnen und Lehrer einer Klasse bilden einen Klassenkonvent, in welchem über die Noten und Beförderungen sowie über Fragen der Klassengemeinschaft beraten und entschieden wird.
 
@@ -860,15 +948,16 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>1</sup> Die Schulleitung nimmt insbesondere folgende Aufgaben wahr:
 
-- a. sie führt die Schule in pädagogischer, personeller, organisatorischer und administrativer Hinsicht;
-- b. sie sorgt für die Verbindung von Schule und Öffentlichkeit;
-- c. sie berät und beaufsichtigt die Lehrerinnen und Lehrer und beurteilt ihre Leistungen;
-- d. sie nimmt die befristete Anstellung von Lehrerinnen und Lehrern vor und beantragt dem Schulrat die unbefristete Anstellung von Lehrerinnen und Lehrern;
-- e. sie gewährleistet die schulinterne Fortbildung der Lehrerinnen und Lehrer;
-- f. sie ist Beschwerdeinstanz bei Entscheiden der Lehrerinnen und Lehrer sowie von Klassenkonventen;
-- g. sie erarbeitet das Schulprogramm;
-- h. sie sorgt für die Umsetzung der Ergebnisse der internen und externen Evaluation sowie - im Falle der Berufsfachschulen - der Massnahmen im Zusammenhang mit der lernortübergreifenden Qualitätssicherung und -entwicklung;
-- i. sie trifft Entscheide innerhalb der Budgetvorgaben.
+- a. Sie führt die Schule in pädagogischer, personeller, organisatorischer und administrativer Hinsicht.
+- b. Sie sorgt für die Verbindung von Schule und Öffentlichkeit.
+- c. Sie berät und beaufsichtigt die Lehrerinnen und Lehrer und beurteilt ihre Leistungen.
+- d. Sie nimmt die befristete Anstellung von Lehrerinnen und Lehrern vor und beantragt dem Schulrat die unbefristete Anstellung von Lehrerinnen und Lehrern.
+- e. Sie gewährleistet die schulinterne Fortbildung der Lehrerinnen und Lehrer.
+- f. Sie ist Beschwerdeinstanz bei Entscheiden der Lehrerinnen und Lehrer sowie von Klassenkonventen.
+- g. Sie erarbeitet das Schulprogramm.
+- h. Sie sorgt für die Umsetzung der Ergebnisse der internen und externen Evaluation sowie – im Falle der Berufsfachschulen – der Massnahmen im Zusammenhang mit der lernortübergreifenden Qualitätssicherung und -entwicklung.
+- i. Sie trifft Entscheide innerhalb der Budgetvorgaben.
+- j. Sie wirkt bei der Anstellung neuer Schulleitungsmitglieder mit.
 
 <sup>2</sup> Das Nähere regelt die Verordnung.
 
@@ -918,13 +1007,13 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>1</sup> Der Schulrat hat folgende Aufgaben:
 
-- a. er bringt die Anliegen der Erziehungsberechtigten und der Trägerschaft in die Schule ein und vermittelt die Anliegen der Schule gegenüber der Trägerschaft und der Öffentlichkeit;
-- b. er ist Anstellungsbehörde der Schulleitung;
-- c. er nimmt auf Antrag der Schulleitung die unbefristete Anstellung von Lehrerinnen und Lehrern vor;
-- d. er genehmigt das Schulprogramm;
-- e. er gewährleistet die Umsetzung der Evaluationsergebnisse;
-- f. er kann eine Anzahl von Tagen festlegen, an denen Schülerinnen und Schüler ohne Angabe von Gründen dem Unterricht fernbleiben können;
-- g. er ist Beschwerdeinstanz bei Entscheiden der Schulleitung.
+- a. Er bringt die Anliegen der Erziehungsberechtigten und der Trägerschaft in die Schule ein und vermittelt die Anliegen der Schule gegenüber der Trägerschaft und der Öffentlichkeit.
+- b. Er ist Anstellungsbehörde der Schulleitung.
+- c. Er nimmt auf Antrag der Schulleitung die unbefristete Anstellung von Lehrerinnen und Lehrern vor.
+- d. Er genehmigt das Schulprogramm.
+- e. Er gewährleistet die Umsetzung der Evaluationsergebnisse.
+- f. Er kann eine Anzahl von Tagen festlegen, an denen Schülerinnen und Schüler ohne Angabe von Gründen dem Unterricht fernbleiben können.
+- g. Er ist Beschwerdeinstanz bei Entscheiden der Schulleitung.
 
 ##### § 83 Präsidentinnen- und Präsidentenkonferenz <a id="art-83"></a>
 
@@ -936,37 +1025,37 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 ## 4 Kantonale Behörden
 
-### § 84 Wahl und Zusammensetzung des Bildungsrates <a id="art-84"></a>
+### § 84 Wahl und Zusammensetzung des Bildungsrats <a id="art-84"></a>
 
-<sup>1</sup> Der Bildungsrat setzt sich aus 12 Mitgliedern, die vom Landrat auf Vorschlag des Regierungsrates gewählt werden, sowie aus der Vorsteherin oder dem Vorsteher der Bildungs-, Kultur- und Sportdirektion zusammen.
+<sup>1</sup> Der Bildungsrat setzt sich aus 12 Mitgliedern, die vom Landrat auf Vorschlag des Regierungsrats gewählt werden, sowie aus der Vorsteherin oder dem Vorsteher der Bildungs-, Kultur- und Sportdirektion zusammen.
 
 <sup>2</sup> 3 Mitglieder gehören dem Bildungsrat als Vertreterinnen und Vertreter der Amtlichen Kantonalkonferenz der Lehrerinnen und Lehrer und je 2 Mitglieder als Vertreterinnen und Vertreter der Arbeitgeber- und Arbeitnehmerorganisationen des Kantons an.
 
-<sup>3</sup> Die in Absatz 2 genannten Organisationen haben das Recht, dem Regierungsrat zu Handen des Landrates für ihre Vertreterinnen und Vertreter Wahlvorschläge zu unterbreiten.
+<sup>3</sup> Die in Abs. 2 genannten Organisationen haben das Recht, dem Regierungsrat zuhanden des Landrats für ihre Vertreterinnen und Vertreter Wahlvorschläge zu unterbreiten.
 
 <sup>4</sup> Der Bildungsrat konstituiert sich selbst.
 
-### § 85 Aufgaben des Bildungsrates <a id="art-85"></a>
+### § 85 Aufgaben des Bildungsrats <a id="art-85"></a>
 
 <sup>1</sup> Der Bildungsrat hat im Bereich der Volksschule und der Sekundarstufe II folgende Aufgaben:
 
-- a. er nimmt zuhanden des Regierungsrates oder der Bildungs-, Kultur- und Sportdirektion zu allen wichtigen Fragen im Bildungswesen Stellung;
-- b. er beschliesst die Stufenlehrpläne und die Stundentafeln der einzelnen Schularten und kann Ausnahmen hiervon bewilligen;
-- c. er beschliesst die obligatorischen Lehrmittel der Volksschule;
-- d. er beantragt dem Regierungsrat die Durchführung von Schulversuchen;
-- e. er beantragt dem Regierungsrat die Durchführung von externen Evaluationen im Bildungswesen;
-- f. er fördert und koordiniert das Berufsbildungswesen;
-- g. er beantragt dem Regierungsrat die Einrichtung von beruflichen Grundschulen und Lehrwerkstätten;
-- h. er wählt 9 bis 11 Mitglieder in die Kommission für Qualifikationsverfahren der beruflichen Grundbildung.
-- j. er ist für die kantonalen Aufgaben im Rahmen der Festlegung der Bildungsstandards und der Lehrpläne, Lehrmittel und Evaluationsinstrumente zuständig.
+- a. Er nimmt zuhanden des Regierungsrats oder der Bildungs-, Kultur- und Sportdirektion zu allen wichtigen Fragen im Bildungswesen Stellung.
+- b. Er beschliesst die Stufenlehrpläne und die Stundentafeln der einzelnen Schularten und kann Ausnahmen hiervon bewilligen.
+- c. Er beschliesst die obligatorischen Lehrmittel der Volksschule.
+- d. Er beantragt dem Regierungsrat die Durchführung von Schulversuchen.
+- e. Er beantragt dem Regierungsrat die Durchführung von externen Evaluationen im Bildungswesen.
+- f. Er fördert und koordiniert das Berufsbildungswesen.
+- g. Er beantragt dem Regierungsrat die Einrichtung von beruflichen Grundschulen und Lehrwerkstätten.
+- h. Er wählt 9–11 Mitglieder in die Kommission für Qualifikationsverfahren der beruflichen Grundbildung.
+- j. Er ist für die kantonalen Aufgaben im Rahmen der Festlegung der Bildungsstandards und der Lehrpläne, Lehrmittel und Evaluationsinstrumente zuständig.
 
 ### § 86 Kommission für Qualifikationsverfahren der beruflichen Grundbildung <a id="art-86"></a>
 
 <sup>1</sup> Die Kommission für Qualifikationsverfahren der beruflichen Grundbildung hat folgende Aufgaben:
 
-- a. sie beaufsichtigt die Lehrabschlussprüfungen und andere durch Verordnung vorgesehene Qualifikationsverfahren;
-- b. sie wählt Prüfungsexpertinnen und Prüfungsexperten;
-- c. sie behandelt Beschwerden gegen Ergebnisse von Lehrabschlussprüfungen und anderen durch Verordnung vorgesehene Qualifikationsverfahren.
+- a. Sie beaufsichtigt die Lehrabschlussprüfungen und andere durch Verordnung vorgesehene Qualifikationsverfahren.
+- b. Sie wählt Prüfungsexpertinnen und Prüfungsexperten.
+- c. Sie behandelt Beschwerden gegen Ergebnisse von Lehrabschlussprüfungen und anderen durch Verordnung vorgesehene Qualifikationsverfahren.
 
 <sup>2</sup> Das Nähere regelt die Verordnung.
 
@@ -974,35 +1063,35 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>1</sup> Die Bildungs-, Kultur- und Sportdirektion hat folgende Aufgaben:
 
-- a. sie leitet, koordiniert und beaufsichtigt das Bildungswesen des Kantons;
-- b. sie sichert die Ausbildungsqualität der vom Kanton und von den Einwohnergemeinden getragenen und von ihm bewilligten nicht-staatlichen Schulen;
-- c. sie stimmt das Bildungswesen des Kantons mit anderen Kantonen, dem Bund und dem benachbarten Ausland ab;
-- d. sie legt Anfang und Ende des Schuljahres sowie die Schulferien und die schulfreien Tage fest;
-- e. sie kann Fortbildungsprogramme für Lehrerinnen und Lehrer aller Schularten obligatorisch erklären;
-- f. sie ist zuständig für alle gesetzlich nicht zugeordneten Aufgaben im kantonalen Bildungswesen.
+- a. Sie leitet, koordiniert und beaufsichtigt das Bildungswesen des Kantons.
+- b. Sie sichert die Ausbildungsqualität der vom Kanton und von den Einwohnergemeinden getragenen und von ihm bewilligten nichtstaatlichen Schulen.
+- c. Sie stimmt das Bildungswesen des Kantons mit anderen Kantonen, dem Bund und dem benachbarten Ausland ab.
+- d. Sie legt Anfang und Ende des Schuljahres sowie die Schulferien und die schulfreien Tage fest.
+- e. Sie kann Fortbildungsprogramme für Lehrerinnen und Lehrer aller Schularten obligatorisch erklären.
+- f. Sie ist zuständig für alle gesetzlich nicht zugeordneten Aufgaben im kantonalen Bildungswesen.
 
 ### § 88 Regierungsrat <a id="art-88"></a>
 
 <sup>1</sup> Der Regierungsrat hat folgende Aufgaben:
 
-- a. er beschliesst Schulversuche;
-- b. er regelt die wöchentliche Unterrichtszeit der Schülerinnen und Schüler an den Schulen des Kantons und der Einwohnergemeinden;
-- c. er ist im Bildungswesen zum endgültigen Abschluss von Staatsverträgen ohne verfassungsändernden oder gesetzeswesentlichen Inhalt ermächtigt;
-- d. er schliesst Verwaltungsvereinbarungen ab;
-- e. er kann Ausbildungsverhältnisse, die nicht dem Bundesgesetz über die Berufsbildung unterstellt sind, ganz oder teilweise den Bestimmungen dieses Gesetzes unterstellen;
-- f. er erlässt die Verordnungen über die einzelnen Schularten und über die Beurteilung, die Beförderung und die Übertritte der Schülerinnen und Schüler.
+- a. Er beschliesst Schulversuche.
+- b. Er regelt die wöchentliche Unterrichtszeit der Schülerinnen und Schüler an den Schulen des Kantons und der Einwohnergemeinden.
+- c. Er ist im Bildungswesen zum endgültigen Abschluss von Staatsverträgen ohne verfassungsändernden oder gesetzeswesentlichen Inhalt ermächtigt.
+- d. Er schliesst Verwaltungsvereinbarungen ab.
+- e. Er kann Ausbildungsverhältnisse, die nicht dem Bundesgesetz über die Berufsbildung unterstellt sind, ganz oder teilweise den Bestimmungen dieses Gesetzes unterstellen.
+- f. Er erlässt die Verordnungen über die einzelnen Schularten und über die Beurteilung, die Beförderung und die Übertritte der Schülerinnen und Schüler.
 
 ### § 89 Landrat <a id="art-89"></a>
 
 <sup>1</sup> Der Landrat hat insbesondere folgende Aufgaben:
 
-- a. Er genehmigt die Zielsetzungen von Bildungskonzepten, welche Inhalt und Gliederung des kantonalen Bildungssystems oder den bisherigen Bildungsauftrag einzelner Schularten grundlegend verändern;
-- b. er beschliesst, ob vom Regierungsrat veranlasste Schulversuche in eine definitive Regelung überführt werden;
-- c. er nimmt aufgrund eines diesbezüglichen Berichtes des Regierungsrates alle 4 Jahre zur Qualität der öffentlichen Schulen im Kanton Stellung;
-- d. er legt die Schulkreise und die Schulstandorte der Sekundarschule fest[^art_89-1];
-- e. er legt die Schulorte der vom Kanton geführten Schulen der Sekundarstufe II fest und beschliesst über deren Angebote der Speziellen Förderung.
+- a. Er genehmigt die Zielsetzungen von Bildungskonzepten, welche Inhalt und Gliederung des kantonalen Bildungssystems oder den bisherigen Bildungsauftrag einzelner Schularten grundlegend verändern.
+- b. Er beschliesst, ob vom Regierungsrat veranlasste Schulversuche in eine definitive Regelung überführt werden.
+- c. Er nimmt aufgrund eines diesbezüglichen Berichts des Regierungsrats alle 4 Jahre zur Qualität der öffentlichen Schulen im Kanton Stellung.
+- d. Er legt die Schulkreise und die Schulstandorte der Sekundarschule fest.[^art_89-1]
+- e. Er legt die Schulorte der vom Kanton geführten Schulen der Sekundarstufe II fest und beschliesst über deren Angebote der Speziellen Förderung.
 
-[^art_89-1]: SGS [642.1](https://bl.clex.ch/data/642.1/de), GS 37.174
+[^art_89-1]: GS 37.0174, [SGS 642.1](https://bl.clex.ch/data/642.1/de)
 
 ## 5 Disziplinar- und Beschwerdewesen
 
@@ -1022,7 +1111,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>2</sup> Gegen Verfügungen der Schulleitung kann innert 10 Tagen seit ihrer Eröffnung beim Schulrat Beschwerde erhoben werden.
 
-<sup>3</sup> Gegen Verfügungen und Entscheide der Bildungs-, Kultur- und Sportdirektion und des Schulrates kann innert 10 Tagen seit ihrer Eröffnung beim Regierungsrat Beschwerde erhoben werden.
+<sup>3</sup> Gegen Verfügungen und Entscheide der Bildungs-, Kultur- und Sportdirektion und des Schulrats kann innert 10 Tagen seit ihrer Eröffnung beim Regierungsrat Beschwerde erhoben werden.
 
 <sup>4</sup> Wird eine Disziplinarmassnahme gegen eine Schülerin oder einen Schüler verfügt, so haben weder der Lauf der Beschwerdefrist noch die Einreichung einer Beschwerde aufschiebende Wirkung, es sei denn, die Beschwerdeinstanz ordne diese Wirkung aus wichtigen Gründen ausdrücklich an.
 
@@ -1072,9 +1161,9 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>1</sup> Der Kanton leistet Beiträge:
 
-- a. an die Einrichtungen und Veranstaltungen der Berufsbildung, welche sich nach der Beitragsgewährung des Bundes richten. Vorbehalten bleiben Vereinbarungen mit Firmen und privatrechtlichen Organisationen;
+- a. an die Einrichtungen und Veranstaltungen der Berufsbildung, welche sich nach der Beitragsgewährung des Bundes richten; vorbehalten bleiben Vereinbarungen mit Firmen und privatrechtlichen Organisationen;
 - b. an die Prüfungskosten bei Zwischen- und Lehrabschlussprüfungen;
-- c. an die Kosten von Überbetrieblichen Kursen durch um 100% erhöhte Pro-Kopf- und Kurstag-Beiträge gemäss den im Anhang der interkantonalen Berufsfachschulvereinbarung vom 22. Juni 2006[^art_98-1] definierten Ansätzen.
+- c. an die Kosten von Überbetrieblichen Kursen durch um 100 % erhöhte Pro-Kopf- und Kurstag-Beiträge gemäss den im Anhang der interkantonalen Berufsfachschulvereinbarung vom 22. Juni 2006[^art_98-1] definierten Ansätzen.
 - d. …
 
 <sup>2</sup> Der Kanton kann zudem Beiträge leisten:
@@ -1087,7 +1176,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>4</sup> Das Nähere regelt die Verordnung.
 
-[^art_98-1]: SGS [681.22](https://bl.clex.ch/data/681.22/de), GS 36.0854
+[^art_98-1]: GS 36.0854, [SGS 681.22](https://bl.clex.ch/data/681.22/de)
 
 #### § 99 Beiträge an Sonderschulbauten <a id="art-99"></a>
 
@@ -1095,12 +1184,12 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 #### § 100 Beiträge zum Besuch von Privatschulen <a id="art-100"></a>
 
-<sup>1</sup> Der Kanton kann beim Besuch von Privatschulen Beiträge an das Schulgeld zugunsten der Erziehungsberechtigten ausrichten, sofern
+<sup>1</sup> Der Kanton kann beim Besuch von Privatschulen Beiträge an das Schulgeld zugunsten der Erziehungsberechtigten ausrichten, sofern:
 
 - a. zwischen Kanton und Schule ein entsprechender Vertrag mit Leistungsauftrag besteht;
 - b. die von Erziehungsberechtigten als Alternative zu den öffentlichen Volksschulen gewählte Schule über eine Betriebsbewilligung des Standortkantons verfügt.
 
-<sup>2</sup> Auf Gesuch der Privatschulen gemäss Absatz 1 Buchstabe b gewährt der Kanton für Schülerinnen und Schüler mit Wohnsitz im Kanton Basel-Landschaft einen jährlichen Beitrag an die Kosten zum Besuch einer Privatschule in der Höhe von 2'500 Franken. Der Regierungsrat kann die Beiträge bis höchstens zum Ausgleich der aufgelaufenen Teuerung anpassen.
+<sup>2</sup> Auf Gesuch der Privatschulen gemäss Abs. 1 Bst. b gewährt der Kanton für Schülerinnen und Schüler mit Wohnsitz im Kanton Basel-Landschaft einen jährlichen Beitrag an die Kosten zum Besuch einer Privatschule in der Höhe von CHF 2'500.–. Der Regierungsrat kann die Beiträge bis höchstens zum Ausgleich der aufgelaufenen Teuerung anpassen.
 
 <sup>3</sup> Der Landrat kann zum Erhalt einer für den gesamten Bildungssektor wichtigen Privatschule zeitlich begrenzte Beiträge in Form von zinslosen Darlehen gewähren.
 
@@ -1131,7 +1220,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 - a. bei vollzeitlicher Nutzung: Mietwert, Belegungsquotient und Zustandsquotient;
 - b. bei teilzeitlicher Nutzung: Mietwert, Mietflächenquotient, Belegungsquotient, Raumqualitätsfaktor sowie Zustandsquotient.
 
-<sup>2</sup> Bei Vertragsverlängerung, spätestens jedoch nach 5 Jahren, erfolgt eine Anpassung an die Teuerung im Umfang von 80% des veränderten Landesindexes für Konsumentenpreise.
+<sup>2</sup> Bei Vertragsverlängerung, spätestens jedoch nach 5 Jahren, erfolgt eine Anpassung an die Teuerung im Umfang von 80 % des veränderten Landesindexes für Konsumentenpreise.
 
 <sup>3</sup> Die Korrektur des Zustandsquotienten erfolgt bei Vertragsverlängerung, spätestens jedoch alle 5 Jahre.
 
@@ -1161,11 +1250,11 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>1</sup> Zur Wertermittlung der Sachwertkategorien gelangen folgende Grundsätze zur Anwendung:
 
-- a. der Wert des Landes ergibt sich aus den Erstehungskosten bestehend aus dem ursprünglichen Kaufpreis zuzüglich allfälliger Erschliessungskosten und dem Zinseszins über die Nutzungsdauer;
-- b. der Wert eines Gebäudes ergibt sich aus dem Neuwert und den Anschlussgebühren abzüglich allfälliger Subventionen und der ordentlichen Altersentwertung;
-- c. der Wert der Umgebung ergibt sich aus den ursprünglichen Erstellungskosten, allfälligen Anschlussgebühren und dem Zinseszins abzüglich allfälliger Subventionen und der ordentlichen Altersentwertung;
-- d. der Wert von Betriebseinrichtungen ergibt sich aus den Anschaffungskosten für lose Ausstattung und Ausbauten abzüglich der ordentlichen Altersentwertung;
-- e. der Wert des Betriebsinventars ergibt sich aus den Anschaffungskosten der dazugehörigen Gegenstände in gebrauchstauglichem Zustand abzüglich der ordentlichen Altersentwertung.
+- a. Der Wert des Landes ergibt sich aus den Erstehungskosten bestehend aus dem ursprünglichen Kaufpreis zuzüglich allfälliger Erschliessungskosten und dem Zinseszins über die Nutzungsdauer.
+- b. Der Wert eines Gebäudes ergibt sich aus dem Neuwert und den Anschlussgebühren abzüglich allfälliger Subventionen und der ordentlichen Altersentwertung.
+- c. Der Wert der Umgebung ergibt sich aus den ursprünglichen Erstellungskosten, allfälligen Anschlussgebühren und dem Zinseszins abzüglich allfälliger Subventionen und der ordentlichen Altersentwertung.
+- d. Der Wert von Betriebseinrichtungen ergibt sich aus den Anschaffungskosten für lose Ausstattung und Ausbauten abzüglich der ordentlichen Altersentwertung.
+- e. Der Wert des Betriebsinventars ergibt sich aus den Anschaffungskosten der dazugehörigen Gegenstände in gebrauchstauglichem Zustand abzüglich der ordentlichen Altersentwertung.
 
 ## 7 Schlussbestimmungen
 
@@ -1175,21 +1264,21 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>1</sup> Das Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) vom 25. September 1997[^art_103-1] wird wie folgt geändert: ...[^art_103-2]
 
-[^art_103-1]: SGS [150](https://bl.clex.ch/data/150/de), GS 32.1008
+[^art_103-1]: GS 32.1008, [SGS 150](https://bl.clex.ch/data/150/de)
 [^art_103-2]: GS 34.666
 
 #### § 104 Änderung des Verwaltungsverfahrensgesetzes <a id="art-104"></a>
 
 <sup>1</sup> Das Verwaltungsverfahrensgesetz vom 13. Juni 1988[^art_104-1] wird wie folgt geändert: ...[^art_104-2]
 
-[^art_104-1]: SGS [175](https://bl.clex.ch/data/175/de), GS 29.677
+[^art_104-1]: GS 29.677, [SGS 175](https://bl.clex.ch/data/175/de)
 [^art_104-2]: GS 34.666
 
 #### § 105 Änderung des Gemeindegesetzes <a id="art-105"></a>
 
 <sup>1</sup> Das Gesetz über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) vom 28. Mai 1970[^art_105-1] wird wie folgt geändert: ...[^art_105-2]
 
-[^art_105-1]: SGS [180](https://bl.clex.ch/data/180/de), GS 24.293
+[^art_105-1]: GS 24.293, [SGS 180](https://bl.clex.ch/data/180/de)
 [^art_105-2]: GS 34.666
 
 ### 7.2 Aufhebung bisherigen Rechts
@@ -1216,37 +1305,37 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>1</sup> Für Schülerinnen und Schüler, welche vor der Einführung der neuen 6. Primarschulklasse bereits den Kindergarten, die Primarschule oder die Sekundarschule besuchen, dauert die Schulpflicht 10 Jahre und endet in der Regel mit dem Abschluss der Sekundarstufe I.
 
-##### § 107a Verschiebung des Eintrittsalters Primarschule Kindergarten gemäss § 22 Absatz 1 Bildungsgesetz <a id="art-107a"></a>
+##### § 107a Verschiebung des Eintrittsalters Primarschule Kindergarten gemäss § 22 Abs. 1 Bildungsgesetz <a id="art-107a"></a>
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten von § 22 Absatz 1 und erlässt Vorschriften über die gestaffelte Verschiebung des Stichtages für die Einschulung.
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten von § 22 Abs. 1 und erlässt Vorschriften über die gestaffelte Verschiebung des Stichtages für die Einschulung.
 
 ##### § 107b Einführung des 6. Primarschuljahres <a id="art-107b"></a>
 
 <sup>1</sup> Die Einführung des 6. Primarschuljahres setzt mit dem Schuljahr 2015/16 ein.
 
-##### § 107c Einführung der dreijährigen Sekundarschule <a id="art-107c"></a>
+##### § 107c Einführung der 3-jährigen Sekundarschule <a id="art-107c"></a>
 
-<sup>1</sup> Die Einführung der dreijährigen Sekundarschule setzt mit dem Schuljahr 2016/17 ein.
+<sup>1</sup> Die Einführung der 3-jährigen Sekundarschule setzt mit dem Schuljahr 2016/17 ein.
 
 ##### § 108 Klassengrössen <a id="art-108"></a>
 
 <sup>1</sup> Klassen, welche schon in den Schuljahren vor Inkrafttreten des Bildungsgesetzes bestanden haben, können bis zu ihrer ordentlichen Auflösung gemäss den Richt- und Höchstzahlen von § 22 des Schulgesetzes vom 26. April 1979[^art_108-1] weitergeführt werden.
 
-[^art_108-1]: GS 27.169, SGS 640
+[^art_108-1]: GS 27.169
 
 ##### § 109 Unterrichtszeiten <a id="art-109"></a>
 
 <sup>1</sup> Die Einführung umfassender Blockzeiten im Kindergarten und in der Primarschule hat innert 3 Jahren nach Inkrafttreten des Gesetzes zu erfolgen.
 
-<sup>2</sup> Einwohnergemeinden, welche für ihren Kindergarten oder ihre Primarschule von § 12 Absatz 1 abweichende Unterrichtszeiten festlegen wollen, haben innert der gleichen Frist das dafür gemäss § 12 Absatz 3 erforderliche Gemeindereglement zu erlassen.
+<sup>2</sup> Einwohnergemeinden, welche für ihren Kindergarten oder ihre Primarschule von § 12 Abs. 1 abweichende Unterrichtszeiten festlegen wollen, haben innert der gleichen Frist das dafür gemäss § 12 Abs. 3 erforderliche Gemeindereglement zu erlassen.
 
 <sup>3</sup> Das Nähere regelt die Verordnung.
 
 ##### § 110 … <a id="art-110"></a>
 
-##### § 110a Einführung der vierjährigen Gymnasialausbildung <a id="art-110a"></a>
+##### § 110a Einführung der 4-jährigen Gymnasialausbildung <a id="art-110a"></a>
 
-<sup>1</sup> Die Einführung der vierjährigen Gymnasialausbildung setzt mit dem Schuljahr 2014/15 ein.
+<sup>1</sup> Die Einführung der 4-jährigen Gymnasialausbildung setzt mit dem Schuljahr 2014/15 ein.
 
 ##### § 111 Schulräte <a id="art-111"></a>
 
@@ -1258,13 +1347,13 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>4</sup> Die gemäss Schulgesetz vom 26. April 1979[^art_111-1] ausschliesslich für Realschulen zuständigen Schulpflegen werden mit Inkrafttreten des Bildungsgesetzes aufgelöst.
 
-[^art_111-1]: GS 27.169, SGS 640
+[^art_111-1]: GS 27.169
 
 ##### § 112 Bildungsrat <a id="art-112"></a>
 
-<sup>1</sup> Die Amtszeit des Erziehungsrates und des Berufsbildungsrates läuft am 31. Juli 2003 aus.
+<sup>1</sup> Die Amtszeit des Erziehungsrats und des Berufsbildungsrats läuft am 31. Juli 2003 aus.
 
-<sup>2</sup> Die 1. Amtsperiode des Bildungsrates beginnt am 1. August 2003.
+<sup>2</sup> Die 1. Amtsperiode des Bildungsrats beginnt am 1. August 2003.
 
 #### 7.3.2 Schulbauten
 
@@ -1360,10 +1449,10 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>1</sup> Das Gesetz tritt mit Beginn des Schuljahres 2003/04[^art_113-1] in Kraft.
 
-[^art_113-1]: 1. August 2003
+[^art_113-1]: 1. August 2003.
 
 GS 34.0637
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/1096)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6441)
