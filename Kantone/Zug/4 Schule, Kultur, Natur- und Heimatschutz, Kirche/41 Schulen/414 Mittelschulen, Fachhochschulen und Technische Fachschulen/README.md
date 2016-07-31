@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 48](https://img.shields.io/badge/Erlasse-48-A3261F)
+![Erlasse: 49](https://img.shields.io/badge/Erlasse-49-A3261F)
 
 ## Erlasse
 
@@ -49,6 +49,7 @@
 | [414.412](414.412%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Zug%20%28PHGeb%29.md) | Verordnung über die Gebühren an der Pädagogischen Hochschule Zug | PHGeb | 2013-08-01 | 2015-08-01 ([ZG 2015/008](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2351/pdf_file)) |
 | [414.413](414.413%20Reglement%20%C3%BCber%20die%20Studieng%C3%A4nge%20der%20P%C3%A4dagogischen%20Hochschule%20Zug%20%28Studienreglement%2C%20StuR%29.md) | Reglement über die Studiengänge der Pädagogischen Hochschule Zug | Studienreglement, StuR | 2013-08-01 | 2015-10-17 ([ZG 2015/053](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2398/pdf_file)) |
 | [414.50](414.50%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20schweizerischen%20Hochschulbereich%20%28Hochschulkonkordat%29.md) | Interkantonale Vereinbarung über den schweizerischen Hochschulbereich | Hochschulkonkordat | 2015-01-01 | 2015-01-01 ([ZG 2015/052](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2397/pdf_file)) |
+| [414.51](414.51%20Verordnung%20%C3%BCber%20die%20Unterrichtsverpflichtung%20der%20Lehrpersonen%20der%20Mittel-%20und%20Berufsfachschulen%E2%80%A6.md) | Verordnung über die Unterrichtsverpflichtung der Lehrpersonen der Mittel- und Berufsfachschulen sowie der Brückenangebote |  | 2016-08-01 | 2016-08-01 ([ZG 2015/056](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2401/pdf_file)) |
 | [414.31-A1](414.31-A1%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zur%20Zentralschweizer%E2%80%A6%20%28FHZ-Konkordat%29.md) | Kantonsratsbeschluss betreffend Beitritt zur Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 2011 | FHZ-Konkordat | 2000-02-05 | 2013-01-01 ([ZG 31/171](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/840/pdf_file)) |
 | [414.361.1-A1](414.361.1-A1%20Kantonsratsbeschluss%20%C3%BCber%20die%20Aufhebung%20des%20PHZ-Konkordats%20per%2031.%20Juli%202013%20%28Anhang%201%20%E2%80%A6.md) | Kantonsratsbeschluss über die Aufhebung des PHZ-Konkordats per 31. Juli 2013 (Anhang 1: Vereinbarung der Kantone Uri, Schwyz, Obwalden, Nidwalden und Zug über die Aufhebung des Konkordats über die Pädagogische Hochschule Zentralschweiz) |  | 2013-08-01 | 2013-08-01 ([ZG 31/66](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/766/pdf_file)) |
 | [414.361.1-A2](414.361.1-A2%20Kantonsratsbeschluss%20%C3%BCber%20die%20Aufhebung%20des%20PHZ-Konkordats%20per%2031.%20Juli%202013%20%28Anhang%202%20%E2%80%A6.md) | Kantonsratsbeschluss über die Aufhebung des PHZ-Konkordats per 31. Juli 2013 (Anhang 2: Vereinbarung über den Vollzug der Aufhebung des Konkordats über die Pädagogische Hochschule Zentralschweiz |  | 2013-08-01 | 2013-08-01 ([ZG 31/66](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/766/pdf_file)) |
