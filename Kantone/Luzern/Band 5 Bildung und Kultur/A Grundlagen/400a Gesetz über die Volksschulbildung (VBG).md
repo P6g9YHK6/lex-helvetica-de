@@ -4,7 +4,7 @@ nr: "400a"
 title: "Gesetz über die Volksschulbildung"
 short: "VBG"
 link: "https://srl.lu.ch/app/de/texts_of_law/400a"
-version_date: "2015-08-01"
+version_date: "2016-08-01"
 type: "Gesetz"
 adopted: "1999-03-22"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (VBG)
 
-vom 22.03.1999 (Stand 01.08.2015)
+vom 22.03.1999 (Stand 01.08.2016)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -116,6 +116,8 @@ Grafik gemäss Anhang 2
 - c. pädagogisch-therapeutische Dienste,
 - d. Berufsberatung.
 
+<sup>1<sup>bis</sup></sup> Den Lernenden kann bei Bedarf Schulsozialarbeit zur Verfügung gestellt werden.
+
 <sup>2</sup> Für die schulärztlichen und die schulzahnärztlichen Dienste gelten die Bestimmungen des Gesundheitsgesetzes vom 13. September 2005[^art_9-1]. Der Regierungsrat regelt die anderen schulischen Dienste in einer Verordnung, insbesondere die Möglichkeit ihrer Inanspruchnahme durch Kinder im Vorschulalter und die Möglichkeit der Durchführung von Untersuchungen, Behandlungen und vorbeugenden Massnahmen.
 
 [^art_9-1]: SRL Nr. [800](https://srl.lu.ch/data/800/de)
@@ -144,7 +146,7 @@ Grafik gemäss Anhang 2
 
 ### § 12 Schuleintritt <a id="art-12"></a>
 
-<sup>1</sup> Kinder, die vor dem 1. November das 5. Altersjahr vollenden, haben im Schuljahr, welches am 1. August des gleichen Jahres beginnt, den Kindergarten zu besuchen.
+<sup>1</sup> Kinder, die bis zum 31. Juli das 5. Altersjahr vollenden, haben im Schuljahr, welches am 1. August des gleichen Jahres beginnt, den Kindergarten zu besuchen.
 
 <sup>2</sup> Die Erziehungsberechtigten können jüngere Kinder in den Kindergarten schicken, sofern diese die Anforderungen erfüllen.
 
@@ -219,7 +221,7 @@ Grafik gemäss Anhang 2
 
 <sup>3</sup> Sie haben im Rahmen der Rechtsordnung das Recht, den Unterricht und die Schulveranstaltungen ihrer Kinder zu besuchen.
 
-<sup>4</sup> Der Regierungsrat regelt die allgemeinen, die Schulpflege die örtlichen Mitwirkungsrechte in Reglementen.
+<sup>4</sup> Der Regierungsrat regelt die allgemeinen, die Bildungskommission die örtlichen Mitwirkungsrechte in Reglementen.
 
 ### § 20 Information und Beratung <a id="art-20"></a>
 
@@ -237,7 +239,7 @@ Grafik gemäss Anhang 2
 
 <sup>2</sup> Sie sind berechtigt, für ihre Kinder Urlaub vom Unterricht und von Schulveranstaltungen zu beantragen.
 
-<sup>3</sup> Der Regierungsrat regelt die Einzelheiten über den Besuch des Unterrichts und der Schulveranstaltungen sowie die Folgen von Widerhandlungen gegen diese Verpflichtung in Reglementen, wobei die Schulpflege ergänzende Bestimmungen erlassen kann.
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten über den Besuch des Unterrichts und der Schulveranstaltungen sowie die Folgen von Widerhandlungen gegen diese Verpflichtung in Reglementen.
 
 ### § 22 Zusammenarbeit <a id="art-22"></a>
 
@@ -247,7 +249,7 @@ Grafik gemäss Anhang 2
 
 <sup>3</sup> Sie nehmen an Gesprächen teil, die ihr Kind betreffen und von einer Lehrperson oder der Schulleitung angeordnet werden.
 
-<sup>4</sup> Erziehungsberechtigte, die ihren Pflichten im Sinn dieses Gesetzes nicht oder ungenügend nachkommen, können von der Schulpflege zum Besuch eines Elternbildungskurses, einer Erziehungs- oder einer Familienberatung verpflichtet werden. Vorbehalten bleiben Bussen nach § 63.
+<sup>4</sup> Erziehungsberechtigte, die ihren Pflichten im Sinn dieses Gesetzes nicht oder ungenügend nachkommen, können von der Schulleitung zum Besuch eines Elternbildungskurses, einer Erziehungs- oder einer Familienberatung verpflichtet werden. Vorbehalten bleiben Bussen nach § 63.
 
 ## 6 Lehrpersonen und Fachpersonen der schulischen Dienste
 
@@ -257,7 +259,7 @@ Grafik gemäss Anhang 2
 
 <sup>2</sup> Fachpersonen der schulischen Dienste sind alle, die im Rahmen der schulischen Dienste am beruflichen Auftrag mit sinngemäss den gleichen Aufgabenbereichen wie die Lehrpersonen mitwirken.
 
-<sup>3</sup> Die Lehrpersonen und die Fachpersonen der schulischen Dienste verfügen über die menschlichen Eigenschaften und eine abgeschlossene Ausbildung, welche sie zur Erfüllung des Bildungs- und Erziehungsauftrags der Volksschule befähigen.
+<sup>3</sup> Die Lehrpersonen und die Fachpersonen der schulischen Dienste verfügen über die persönlichen Eigenschaften und eine abgeschlossene Ausbildung, welche sie zur Erfüllung des Bildungs- und Erziehungsauftrags der Volksschule befähigen.
 
 ### § 24 Unterricht und Erziehung <a id="art-24"></a>
 
@@ -305,6 +307,12 @@ Grafik gemäss Anhang 2
 
 <sup>2</sup> Die Fachpersonen der schulischen Dienste haben sinngemäss dieselben Rechte und Pflichten der Zusammenarbeit wie die Lehrpersonen.
 
+### § 28a Verbot der Unterrichtstätigkeit <a id="art-28a"></a>
+
+<sup>1</sup> Lehrpersonen und Fachpersonen der schulischen Dienste, denen die persönlichen Eigenschaften zur Erfüllung des Bildungs- und Erziehungsauftrags der Volksschule fehlen, wird die Tätigkeit an Schulen im Kanton Luzern verboten.
+
+<sup>2</sup> Das Bildungs- und Kulturdepartement entscheidet auf Antrag der zuständigen Organe der Gemeinden oder von Amtes wegen.
+
 ## 7 Organisation
 
 ### § 29 Aufgaben <a id="art-29"></a>
@@ -337,7 +345,7 @@ Grafik gemäss Anhang 2
 
 <sup>1</sup> Die Leistungsaufträge umschreiben für alle kantonalen und kommunalen Volksschulangebote die zu erbringenden Leistungen und die damit verbundenen finanziellen Mittel sowie die Verantwortlichkeiten, die Mitwirkungs- und die Kontrollrechte der Trägerschaft.
 
-<sup>2</sup> Die Schulpflegen legen die Leistungsaufträge für das kommunale Volksschulangebot fest, welche vom Gemeinderat zu genehmigen sind.
+<sup>2</sup> Der Gemeinderat legt den Leistungsauftrag für das kommunale Volksschulangebot fest.
 
 <sup>3</sup> Das zuständige Departement legt die Leistungsaufträge für das kantonale Volksschulangebot fest, welche vom Regierungsrat zu genehmigen sind.
 
@@ -371,11 +379,11 @@ Grafik gemäss Anhang 2
 
 <sup>4</sup> Die Lernenden besuchen den öffentlichen Kindergarten und die öffentliche Primarschule in der Regel an ihrem Wohnort.
 
-<sup>5</sup> Der Regierungsrat legt die Schulkreise für die Sonderschulen fest und bestimmt nach Anhörung des Gemeinderates und der Schulpflege die Schulkreise für die Sekundarschulen, die Förderangebote und die schulischen Dienste.
+<sup>5</sup> Der Regierungsrat legt die Schulkreise für die Sonderschulen fest und bestimmt nach Anhörung des Gemeinderates die Schulkreise für die Sekundarschulen, die Förderangebote und die schulischen Dienste.
 
-<sup>6</sup> Wird der Besuch des Unterrichts ausserhalb des ordentlichen Schulkreises beabsichtigt, kann die Schulpflege des Wohnortes beim Vorliegen spezieller Gründe mit Zustimmung der Schulpflege des gewünschten Schulortes sowie auf der Sekundarstufe I nach Anhören der Schulpflege des bisherigen Schulortes den auswärtigen Unterrichtsbesuch bewilligen.
+<sup>6</sup> Wird der Besuch des Unterrichts ausserhalb des ordentlichen Schulkreises beabsichtigt, kann die Bildungskommission des Wohnortes beim Vorliegen spezieller Gründe den auswärtigen Unterrichtsbesuch bewilligen. Sie holt vorher die Zustimmung der Bildungskommission des gewünschten Schulortes ein und auf der Sekundarstufe I hört sie zudem die Bildungskommission des bisherigen Schulortes an.
 
-<sup>7</sup> Die Schulpflege teilt die Lernenden innerhalb eines Primarschulkreises abschliessend einem Schulhaus oder Kindergarten zu.
+<sup>7</sup> Die Schulleitung teilt die Lernenden innerhalb eines Primarschul- oder eines Sekundarschulkreises abschliessend einem Schulhaus zu.
 
 ### § 36 Schul- und familienergänzende Tagesstrukturen <a id="art-36"></a>
 
@@ -405,6 +413,7 @@ Grafik gemäss Anhang 2
 - f. legt für die Klassenorganisation Mindest- und Höchstzahlen fest,
 - g. legt Grundsätze für den Schulbetrieb fest,
 - h. bewilligt zeitlich und örtlich beschränkte Schulversuche und legt allenfalls notwendige Abweichungen von diesem Gesetz und seinen Folgeerlassen in Versuchsanordnungen fest,
+- h<sup>bis</sup>. bezeichnet die Spezialangebote und die ausserkantonalen Angebote im Volksschulbereich,
 - i. arbeitet mit anderen Kantonen im Rahmen von regionalen und schweizerischen Konferenzen zusammen,
 - k. kann eine Gemeinde unter Wahrung ihrer Mitwirkungsrechte dazu verpflichten, das kommunale Volksschulangebot für eine oder mehrere andere Gemeinden gegen Entschädigung der vollen Kosten zu erbringen,
 - l. bezeichnet die für die Volksschulbildung zuständigen Dienststellen.
@@ -418,7 +427,7 @@ Grafik gemäss Anhang 2
 - a. das Erreichen der Ziele der Volksschule und der Ziele der einzelnen Stufen durch eine hohe Qualität des Volksschulangebots im ganzen Kanton,
 - b. die Weiterentwicklung des Volksschulsystems und dessen Anpassung an die aktuellen Erfordernisse.
 
-<sup>2</sup> Es ist den Schulpflegen fachlich vorgesetzt, verkehrt mit ihnen direkt und ist ihnen gegenüber verfügungsberechtigt.
+<sup>2</sup> Es ist den zuständigen Organen der Gemeinden in seinem Verantwortungsbereich fachlich vorgesetzt, verkehrt mit ihnen direkt und ist ihnen gegenüber verfügungsberechtigt.
 
 <sup>3</sup> Es regelt durch Weisungen oder Empfehlungen
 
@@ -436,9 +445,10 @@ Grafik gemäss Anhang 2
 - b. Schulaufsicht: Überwachung der Einhaltung der kantonalen Vorgaben,
 - c. Schulevaluation: Durchführung der externen Evaluation der einzelnen Schulen und der Evaluation des gesamten Volksschulsystems,
 - d. Schulberatung: Beratung der Lehrpersonen und Schulleitungen,
-- e. Sonderschulung: Erbringung des kantonalen Sonderschulangebots.
+- e. Sonderschulung: Erbringung des kantonalen Sonderschulangebots,
+- f. Spezialangebote: Abschluss von Leistungsvereinbarungen.
 
-<sup>3</sup> Sie arbeitet eng mit den Schulleitungen und den Schulpflegen zusammen.
+<sup>3</sup> Sie arbeitet eng mit den Schulleitungen und den Bildungskommissionen zusammen.
 
 <sup>4</sup> Sie sorgt für die Erbringung des kantonalen Weiterbildungsangebots für die Lehrpersonen.
 
@@ -458,53 +468,55 @@ Grafik gemäss Anhang 2
 
 <sup>1</sup> Die Einwohnergemeinden regeln die Organisation des kommunalen Volksschulangebots.
 
-<sup>2</sup> Das Gemeinderecht sieht mindestens folgende Organe vor:
+<sup>2</sup> Das Gemeinderecht sieht folgende Organe vor:
 
-- a. eine Schulpflege, die mit dem Gemeinderat nicht identisch ist,
-- b. eine Schulleitung, die mit der Schulpflege nicht identisch ist.
+- a. eine Bildungskommission mit Entscheidungskompetenz im Sinn von § 47,
+- b. eine Schulleitung.
 
 <sup>3</sup> …
 
 <sup>4</sup> …
 
-<sup>5</sup> Die Stimmberechtigten der Einwohnergemeinden können in der Gemeindeordnung oder in Reglementen von den nachfolgenden Grundsätzen über die Organe der Gemeinden abweichen.
+<sup>5</sup> Die Stimmberechtigten der Einwohnergemeinden können in ihrer Gemeindeordnung anstelle einer Bildungskommission mit Entscheidungskompetenz eine Bildungskommission mit beratender Funktion vorsehen. In Gemeinden mit einem Parlament kann auch eine parlamentarische Bildungskommission mit beratender Funktion vorgesehen werden.
+
+<sup>6</sup> Wird eine beratende Bildungskommission eingesetzt, fallen die Aufgaben und Kompetenzen der Bildungskommission mit Entscheidungskompetenz gemäss § 47 dem Gemeinderat zu.
 
 ### § 45 Zusammenarbeit <a id="art-45"></a>
 
-<sup>1</sup> Der Gemeinderat und die Schulpflege arbeiten eng zusammen.
+<sup>1</sup> Der Gemeinderat, die Bildungskommission und die Schulleitung arbeiten eng zusammen.
 
 ### § 46 Gemeinderat <a id="art-46"></a>
 
-<sup>1</sup> Der Gemeinderat gewichtet die Bedürfnisse der Volksschule innerhalb der Gesamtpolitik der Gemeinde.
+<sup>1</sup> Der Gemeinderat sorgt für ein ausreichendes Volksschulangebot und gewichtet die Bedürfnisse der Volksschule innerhalb der Gesamtpolitik der Gemeinde.
 
 <sup>2</sup> Der Gemeinderat
 
-- a. legt das kommunale Volksschulangebot der Gemeinde auf Antrag der Schulpflege und unter Berücksichtigung der kantonalen Vorgaben fest,
-- b. genehmigt den von der Schulpflege erstellten Leistungsauftrag,
-- c. erstellt seine mehrjährige Sach- und Finanzplanung, seine Kreditanträge sowie den Voranschlag und die Rechenschaftsberichte im Bereich des kommunalen Volksschulangebots gestützt auf die Anträge der Schulpflege,
+- a. legt das kommunale Volksschulangebot der Gemeinde unter Berücksichtigung der kantonalen Vorgaben fest,
+- b. legt den Leistungsauftrag der Volksschule mit den zu erreichenden Zielen fest,
+- c. erstellt die mehrjährige Sach- und Finanzplanung, die Kreditanträge sowie den Voranschlag und die Rechenschaftsberichte im Bereich des kommunalen Volksschulangebots,
 - d. sorgt für Erstellung, Betrieb, Ausrüstung und Unterhalt der Anlagen für das kommunale Volksschulangebot,
-- e. prüft die Einhaltung des Voranschlags für die Volksschule im Sinne der Rechtskontrolle,
-- f. genehmigt die von der Schulpflege mit weiteren Anbietern abgeschlossenen Verträge.
+- e. prüft die Einhaltung des Voranschlags für die Volksschule im Sinn der Rechtskontrolle.
+- f. …
 
-### § 47 Schulpflege <a id="art-47"></a>
+### § 47 Bildungskommission <a id="art-47"></a>
 
-<sup>1</sup> Die Schulpflege ist unter Vorbehalt der Zuständigkeit des Gemeinderates die oberste kommunale Führungs- und Aufsichtsbehörde für die Volksschule.
+<sup>1</sup> Die Bildungskommission ist unter Vorbehalt der Zuständigkeit des Gemeinderates für die Ausgestaltung des kommunalen Volksschulangebots zuständig.
 
-<sup>2</sup> Die Schulpflege
+<sup>2</sup> Die Bildungskommission
 
-- a. legt die Ausgestaltung und die Organisation des vom Gemeinderat festgelegten kommunalen Volksschulangebots der Gemeinde im Rahmen der kantonalen Vorgaben und des Voranschlags auf Antrag der Schulleitung fest,
-- b. legt die Leistungsaufträge mit den zu erreichenden Zielen fest,
-- c. genehmigt das Leitbild und das Jahresprogramm der Schule,
-- d. wählt die Schulleitung,
-- e. wählt die Lehrpersonen und die Fachpersonen der schulischen Dienste unter Mitwirkung der Schulleitung,
-- f. trifft auf Antrag der Schulleitung die übrigen personalrechtlichen Entscheide,
-- g. überprüft die Tätigkeit der Schulleitung, die Qualität der Aufgabenerfüllung und die Zusammenarbeit an der Schule,
-- h. verfügt über die von den Stimmberechtigten bewilligten Betriebsmittel der laufenden Rechnung und teilt diese auf Antrag der Schulleitung auf die Schulen auf,
-- i. sorgt dafür, dass alle schulpflichtigen Kinder, die sich in der Gemeinde aufhalten, die Schule besuchen,
-- k. nimmt weitere von der Gemeinde übertragene Aufgaben wahr,
-- l. sorgt für ihre Aus- und Weiterbildung.
+- a. legt die Organisation des vom Gemeinderat festgelegten kommunalen Volksschulangebots auf Antrag der Schulleitung fest,
+- b. bereitet den Leistungsauftrag zuhanden des Gemeinderates vor,
+- c. genehmigt von der Schulleitung erstellte Grundlagenkonzepte,
+- d. genehmigt das Leitbild und das Jahresprogramm der Schule,
+- e. wählt die Schulleitung,
+- f. überprüft die Tätigkeit der Schulleitung und die Qualität der Aufgabenerfüllung,
+- g. nimmt weitere von der Gemeinde übertragene Aufgaben wahr,
+- h. sorgt für die eigene Aus- und Weiterbildung.
+- i. …
+- k. …
+- l. …
 
-<sup>3</sup> Die einzelnen Aufgaben und Zuständigkeiten der Schulpflege und des Schulpflegepräsidiums werden in Reglementen oder Verordnungen geregelt.
+<sup>3</sup> …
 
 ### § 48 Schulleitung <a id="art-48"></a>
 
@@ -513,12 +525,15 @@ Grafik gemäss Anhang 2
 <sup>2</sup> Die Schulleitung
 
 - a. plant und gestaltet die Angebote der Schule und fördert deren Entwicklung,
-- b. informiert innerhalb der Schule und betreibt Öffentlichkeitsarbeit,
-- c. sorgt für die Durchführung der internen Evaluation sowohl der Unterrichtstätigkeit als auch der übrigen Schulveranstaltungen,
-- d. ist verantwortlich für die Beurteilung der Lehrpersonen,
-- e. vertritt die Schule gegen aussen und sucht die Zusammenarbeit mit Institutionen ausserhalb der Schule und mit den Erziehungsberechtigten,
-- f. nimmt weitere von der Schulpflege übertragene Aufgaben wahr,
-- g. bildet sich aus und weiter.
+- b. wirkt bei der Erstellung des Leistungsauftrags mit,
+- c. wählt die Lehrpersonen, die Fachpersonen der schulischen Dienste und der Tagesstrukturen und trifft die übrigen personalrechtlichen Entscheide,
+- d. ist verantwortlich für die Beurteilung der Lehrpersonen und der Fachpersonen der schulischen Dienste und der Tagesstrukturen,
+- e. verfügt über die zugeteilten Betriebsmittel,
+- f. sorgt für die Sicherung und Weiterentwicklung der Schul- und Unterrichtsqualität,
+- g. informiert innerhalb der Schule und betreibt Öffentlichkeitsarbeit,
+- h. vertritt die Schule gegen aussen und sucht die Zusammenarbeit mit Institutionen ausserhalb der Schule und mit den Erziehungsberechtigten,
+- i. bildet sich aus und weiter,
+- j. nimmt weitere vom Gemeinderat oder von der Bildungskommission übertragene Aufgaben wahr.
 
 <sup>3</sup> Die einzelnen Aufgaben und Zuständigkeiten der Schulleitung werden in Reglementen oder Verordnungen geregelt.
 
@@ -582,6 +597,20 @@ Grafik gemäss Anhang 2
 
 <sup>1</sup> Der Kanton kann Zusatzangebote zur Volksschule, die dem Erreichen der Bildungsziele dienen, fördern.
 
+### § 55a Frühe Sprachförderung <a id="art-55a"></a>
+
+<sup>1</sup> Die Gemeinden können Kinder mit unzureichenden Deutschkenntnissen verpflichten, im Jahr vor dem obligatorischen Schuleintrittsalter ein Angebot der frühen Sprachförderung regelmässig zu besuchen.
+
+<sup>2</sup> Soweit angezeigt, klären die Gemeinden im Jahr vor dem freiwilligen Kindergartenjahr den Stand der Deutschkenntnisse der Kinder ab.
+
+<sup>3</sup> Die frühe Sprachförderung kann von den Gemeinden im Rahmen des ersten freiwilligen Kindergartenjahres, der bestehenden Strukturen der vorschulischen Angebote (z.B. Spielgruppe) oder in separat dafür errichteten Formen angeboten werden.
+
+<sup>4</sup> Die Gemeinden können von den Erziehungsberechtigten angemessene finanzielle Beiträge verlangen.
+
+<sup>5</sup> Der Kanton unterstützt die Gemeinden durch die Aus- und Weiterbildung von Fachpersonen sowie mit einem Beitrag an die Kosten der frühen Sprachförderung.
+
+<sup>6</sup> Der Regierungsrat regelt das Nähere durch Verordnung.
+
 ### § 56 Musikschulen <a id="art-56"></a>
 
 <sup>1</sup> Die Gemeinden bieten den Lernenden während der obligatorischen Schulzeit Zugang zu einer Musikschule.
@@ -590,7 +619,7 @@ Grafik gemäss Anhang 2
 
 <sup>3</sup> Der Kanton leistet jenen Musikschulen, welche seine Qualitätsvorgaben einhalten, einen durchschnittlichen Pro-Kopf-Beitrag von 350 Franken. Der Regierungsrat passt den Beitrag nach Bedarf im Rahmen der verfügbaren Mittel an die Kostenentwicklung an.
 
-<sup>4</sup> Die Lehrpersonen an den Musikschulen verfügen in der Regel über eine fachgemässe Ausbildung.
+<sup>4</sup> Die Lehrpersonen an den Musikschulen verfügen über die persönlichen Eigenschaften und in der Regel über eine fachgemässe Ausbildung, welche sie zur Erfüllung ihres Bildungsauftrags befähigen. § 28a über das Verbot der Unterrichtstätigkeit ist auf Lehrpersonen an den Musikschulen anwendbar.
 
 <sup>5</sup> Der Regierungsrat regelt das Nähere durch Verordnung.
 
@@ -615,6 +644,8 @@ Grafik gemäss Anhang 2
 <sup>1</sup> Die Betriebskosten der Volksschulen, der Sonderschulen, der Förderangebote, der schulischen Dienste und der Beratungsdienste werden von der jeweiligen Trägerschaft getragen, soweit nicht andere Kostenträger Beiträge entrichten.
 
 <sup>2</sup> Die Betriebskosten der Volksschule werden unter Einbezug der Investitionen nach einer vom Regierungsrat festgelegten, einheitlichen Betriebsrechnung ermittelt.
+
+<sup>3</sup> Die Kosten für den Besuch von Spezialangeboten und ausserkantonalen Angeboten im Volksschulbereich richten sich nach den massgebenden Schulabkommen oder Leistungsvereinbarungen. Für den Besuch solcher Angebote entrichtet der Kanton Beiträge analog § 62. Die Wohnortsgemeinden übernehmen für ihre Lernenden die Schulgeldkosten, die nach Abzug des Kantonsbeitrags verbleiben.
 
 ### § 60 Kostenbeteiligung <a id="art-60"></a>
 
@@ -642,7 +673,9 @@ Grafik gemäss Anhang 2
 
 <sup>2</sup> Der Kanton entrichtet den Gemeinden seinen Anteil in Form von pauschalen Pro-Kopf-Beiträgen für Lernende des Kindergartens oder der Basisstufe, der Primarschule und der Sekundarschule sowie für Lernende fremder Sprache und Lernende in schul- und familienergänzenden Tagesstrukturen.
 
-<sup>3</sup> An die Kosten der Sonderschulung gemäss § 7 entrichtet der Kanton Staatsbeiträge im Umfang von 50 Prozent der Betriebskosten. Den Trägerinnen von privaten Sonderschulen richtet er seinen Anteil in Form von Beiträgen pro Lernende oder Lernenden und pro Schultag aus.
+<sup>2<sup>bis</sup></sup> Für die Abgeltung der Kosten von Schulen mit einem hohen Anteil fremdsprachiger Lernender entrichtet der Kanton den Gemeinden einen zusätzlichen Beitrag. Dieser wird nach Schulgrösse abgestuft.
+
+<sup>3</sup> An die Kosten der Sonderschulung gemäss § 7 entrichtet der Kanton Staatsbeiträge im Umfang von 50 Prozent der Betriebskosten. Den Trägerinnen von privaten Sonderschulen richtet er seinen Anteil in Form von Beiträgen pro Lernende oder Lernenden und pro Kalendertag aus.
 
 <sup>4</sup> Der Kanton leistet Beiträge an Trägerschaften, die im Auftrag des Kantons ein Bildungsangebot erbringen.
 
@@ -660,7 +693,7 @@ Grafik gemäss Anhang 2
 
 ### § 64 Rechtsmittel <a id="art-64"></a>
 
-<sup>1</sup> Gegen Entscheide der Lehrpersonen und der Fachpersonen der schulischen Dienste, der Schulleitung, der Leitung von Förderangeboten, der Leitung schulischer Dienste, der Schulpflege und der zuständigen Dienststelle kann innert 20 Tagen Verwaltungsbeschwerde beim zuständigen Departement geführt werden.
+<sup>1</sup> Gegen Entscheide der Lehrpersonen und der Fachpersonen der schulischen Dienste, der Schulleitung, der Leitung von Förderangeboten, der Leitung schulischer Dienste, der Bildungskommission und der zuständigen Dienststelle kann innert 20 Tagen Verwaltungsbeschwerde beim zuständigen Departement geführt werden.
 
 <sup>2</sup> Gegen Entscheide des zuständigen Departements ist die Verwaltungsgerichtsbeschwerde zulässig, soweit sie das Gesetz über die Verwaltungsrechtspflege[^art_64-1] nicht ausschliesst.
 
@@ -693,11 +726,17 @@ Grafik gemäss Anhang 2
 
 <sup>3</sup> …
 
-<sup>4</sup> Die Gemeinden haben die schul- und familienergänzenden Tagesstrukturen gemäss § 36 dieses Gesetzes innert vier Jahren seit Inkrafttreten dieser Bestimmung zu realisieren.
+<sup>4</sup> …
 
 <sup>5</sup> Die Gemeinden haben das zweijährige Kindergartenangebot innert fünf Jahren seit Inkrafttreten der Änderung dieses Gesetzes vom 24. Januar 2011 zu realisieren.
 
 ### § 67a … <a id="art-67a"></a>
+
+### § 67b Übergangsbestimmungen der Änderung vom 14. März 2016 <a id="art-67b"></a>
+
+<sup>1</sup> Die Gemeinden haben die Organe der Gemeinden gemäss § 44 bis zum 1. August 2020 einzusetzen.
+
+<sup>2</sup> Die Gemeinden haben die Sprachstandserhebung gemäss § 55a Absatz 2 spätestens ab 1. August 2018 durchzuführen.
 
 ### § 68 Inkrafttreten <a id="art-68"></a>
 
@@ -712,8 +751,8 @@ K 1999 745 | G 1999 429
 
 ## Anhänge
 
-- [Anhang 1: Grafik § 2](https://srl.lu.ch/api/annex_document_dictionaries/227)
-- [Anhang 2: Grafik § 6](https://srl.lu.ch/api/annex_document_dictionaries/228)
+- [Anhang 1: Grafik § 2](https://srl.lu.ch/api/annex_document_dictionaries/440)
+- [Anhang 2: Grafik § 6](https://srl.lu.ch/api/annex_document_dictionaries/441)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -777,3 +816,64 @@ K 1999 745 | G 1999 429
 | 11.03.2013 | 01.08.2014 | § 34 Abs. 4 | eingefügt | G 2013 641 |
 | 09.12.2013 | 01.07.2014 | § 57 | geändert | G 2014 25 |
 | 01.12.2014 | 01.08.2015 | § 35 Abs. 5 | geändert | G 2015 58 |
+| 14.03.2016 | 01.08.2016 | § 9 Abs. 1<sup>bis</sup> | eingefügt | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 12 Abs. 1 | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 21 Abs. 3 | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 22 Abs. 4 | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 23 Abs. 3 | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 28a | eingefügt | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 32 Abs. 2 | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 35 Abs. 5 | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 35 Abs. 6 | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 35 Abs. 7 | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 37 Abs. 1, h<sup>bis</sup>. | eingefügt | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 38 Abs. 2 | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 39 Abs. 2, e. | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 39 Abs. 2, f. | eingefügt | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 39 Abs. 3 | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 44 Abs. 2 | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 44 Abs. 2, a. | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 44 Abs. 2, b. | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 44 Abs. 5 | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 44 Abs. 6 | eingefügt | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 45 Abs. 1 | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 46 Abs. 1 | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 46 Abs. 2, a. | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 46 Abs. 2, b. | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 46 Abs. 2, c. | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 46 Abs. 2, e. | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 46 Abs. 2, f. | aufgehoben | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 47 | Titel geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 47 Abs. 1 | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 47 Abs. 2 | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 47 Abs. 2, a. | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 47 Abs. 2, b. | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 47 Abs. 2, c. | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 47 Abs. 2, d. | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 47 Abs. 2, e. | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 47 Abs. 2, f. | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 47 Abs. 2, g. | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 47 Abs. 2, h. | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 47 Abs. 2, i. | aufgehoben | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 47 Abs. 2, k. | aufgehoben | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 47 Abs. 2, l. | aufgehoben | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 47 Abs. 3 | aufgehoben | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 48 Abs. 2, b. | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 48 Abs. 2, c. | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 48 Abs. 2, d. | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 48 Abs. 2, e. | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 48 Abs. 2, f. | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 48 Abs. 2, g. | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 48 Abs. 2, h. | eingefügt | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 48 Abs. 2, i. | eingefügt | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 48 Abs. 2, j. | eingefügt | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 55a | eingefügt | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 56 Abs. 4 | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 59 Abs. 3 | eingefügt | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 62 Abs. 2<sup>bis</sup> | eingefügt | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 62 Abs. 3 | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 64 Abs. 1 | geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 67 Abs. 4 | aufgehoben | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | § 67b | eingefügt | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | Anhang 1 | Inhalt geändert | G 2016 73 |
+| 14.03.2016 | 01.08.2016 | Anhang 2 | Inhalt geändert | G 2016 73 |
