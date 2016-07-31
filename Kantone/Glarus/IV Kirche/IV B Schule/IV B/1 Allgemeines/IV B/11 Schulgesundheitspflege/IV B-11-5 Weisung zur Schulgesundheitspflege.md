@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV B/11/5"
 title: "Weisung zur Schulgesundheitspflege"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.11.5"
-version_date: "2015-08-01"
+version_date: "2016-08-01"
 type: "Anderes"
 adopted: "2012-06-26"
 in_force_since: "2012-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Weisung zur Schulgesundheitspflege
 
-Vom 26.06.2012 (Stand 01.08.2015)
+Vom 26.06.2012 (Stand 01.08.2016)
 
 (Erlassen vom Departement Finanzen und Gesundheit am 26. Juni 2012)
 
@@ -20,9 +20,10 @@ Vom 26.06.2012 (Stand 01.08.2015)
 
 <sup>1</sup> Bei allen Lernenden erfolgt:
 
-- a. die Untersuchung mit Schwergewicht auf Prüfung von Augen und Sehfähigkeit bei Eintritt des Kindes in die obligatorische Schulzeit (Kindergarten);
-- b. die Sechsjahres-Untersuchung sowie die Kontrolle des Impfstatus in der Unterstufe der Primarschule.
-- c. die Kontrolle des Impfstatus vor Austritt aus der obligatorischen Schulzeit.
+- a. die Untersuchung schwergewichtig auf der Prüfung von Augen und Gehör bei Eintritt des Kinds in die obligatorische Schulzeit (Kindergarten);
+- b. die Sechsjahres-Untersuchung sowie die Kontrolle des Impfstatus in der ersten Klasse der Primarschule;
+- c. die Kontrolle des Impfstatus insbesondere betreffend Humane Pappillomavirus und Hepatitis B in der sechsten Klasse der Primarschule;
+- d. die Kontrolle des Impfstatus und ein Beratungsgespräch vor Austritt aus der obligatorischen Schulzeit.
 
 ## Art. 2 Impfungen <a id="art-2"></a>
 
@@ -48,7 +49,13 @@ Vom 26.06.2012 (Stand 01.08.2015)
 
 ## Art. 4 Tarifliste <a id="art-4"></a>
 
-<sup>1</sup> Die schulärztliche Untersuchung wird mit 45 Franken, die Kontrolle des Impfstatus mit 10 Franken pro Lernende oder Lernenden entschädigt.
+<sup>1</sup> Die Vergütung der schulärztlichen Untersuchung gemäss Artikel 1 beträgt pro Lernende oder Lernenden:
+
+- a.–e. …
+- f. für die Untersuchung gemäss Buchstabe a: · 20 Fr.;
+- g. für die Untersuchung gemäss Buchstabe b: · 35 Fr.;
+- h. für die Untersuchung gemäss Buchstabe c: · 10 Fr.;
+- i. für die Untersuchung gemäss Buchstabe d: · 35 Fr.
 
 <sup>2</sup> …
 
