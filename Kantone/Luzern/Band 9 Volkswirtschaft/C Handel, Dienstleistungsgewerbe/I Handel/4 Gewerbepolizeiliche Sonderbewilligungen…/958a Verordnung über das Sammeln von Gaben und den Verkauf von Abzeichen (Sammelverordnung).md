@@ -4,7 +4,7 @@ nr: "958a"
 title: "Verordnung über das Sammeln von Gaben und den Verkauf von Abzeichen"
 short: "Sammelverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/958a"
-version_date: "2010-01-01"
+version_date: "2016-08-01"
 type: "Verordnung"
 adopted: "1981-03-23"
 in_force_since: "2004-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Sammelverordnung)
 
-vom 23.03.1981 (Stand 01.01.2010)
+vom 23.03.1981 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -88,7 +88,7 @@ beschliesst:
 
 <sup>1</sup> Die Bewilligungsinstanz legt den Beginn und die Dauer der Sammlung fest. Sie kann die Bewilligung für eine Sammlung verweigern, wenn sich diese mit andern Sammlungen oder andern Veranstaltungen überschneidet.
 
-<sup>2</sup> Öffentliche Sammlungen dürfen in der Regel nur von Personen über 16 Jahren durchgeführt werden. Sofern Personen unter 16 Jahren zur Sammlung eingesetzt werden sollen, ist vorher die Zustimmung der Schulpflege einzuholen.
+<sup>2</sup> Öffentliche Sammlungen dürfen in der Regel nur von Personen über 16 Jahren durchgeführt werden. Sofern Personen unter 16 Jahren zur Sammlung eingesetzt werden sollen, ist vorher die Zustimmung der Bildungskommission einzuholen.
 
 ## § 8 Bewilligungsentzug <a id="art-8"></a>
 
