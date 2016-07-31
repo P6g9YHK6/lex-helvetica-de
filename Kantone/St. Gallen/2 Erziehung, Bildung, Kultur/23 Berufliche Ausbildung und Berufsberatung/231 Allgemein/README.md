@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [231.1](231.1%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Berufsbildung%20%28EG-BB%29.md) | Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung | EG-BB | 2004-08-01 | 2015-01-01 ([SG 2014-066](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1485/pdf_file)) |
+| [231.1](231.1%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Berufsbildung%20%28EG-BB%29.md) | Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung | EG-BB | 2004-08-01 | 2016-08-01 ([SG 2016-071](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1657/pdf_file)) |
 | [231.11](231.11%20Berufsbildungsverordnung%20%28BBV%29.md) | Berufsbildungsverordnung | BBV | 2002-01-01 | 2012-12-01 |
 | [231.111.5](231.111.5%20Beschluss%20des%20Erziehungsdepartementes%20%C3%BCber%20die%20Mindestbeitr%C3%A4ge%20f%C3%BCr%20die%20Unfallversicherung%E2%80%A6.md) | Beschluss des Erziehungsdepartementes über die Mindestbeiträge für die Unfallversicherung der Lehrlinge |  | 1977-05-01 | 1977-05-01 |
 | [231.12](231.12%20Geb%C3%BChrentarif%20f%C3%BCr%20die%20Berufsbildung.md) | Gebührentarif für die Berufsbildung |  | 2008-01-01 | 2015-08-01 ([SG 2015-010](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1503/pdf_file)) |
