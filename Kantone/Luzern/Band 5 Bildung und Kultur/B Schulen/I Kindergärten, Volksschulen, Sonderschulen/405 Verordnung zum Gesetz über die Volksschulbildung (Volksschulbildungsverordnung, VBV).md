@@ -4,7 +4,7 @@ nr: "405"
 title: "Verordnung zum Gesetz über die Volksschulbildung"
 short: "Volksschulbildungsverordnung, VBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/405"
-version_date: "2015-01-01"
+version_date: "2016-08-01"
 type: "Verordnung"
 adopted: "2008-12-16"
 in_force_since: "2005-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Volksschulbildungsverordnung, VBV)
 
-vom 16.12.2008 (Stand 01.01.2015)
+vom 16.12.2008 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -33,7 +33,7 @@ beschliesst:
 
 <sup>1</sup> Das Schuljahr beginnt am 1. August eines Kalenderjahres und endet am 31. Juli des folgenden Kalenderjahres.
 
-<sup>2</sup> Die Schulpflege entscheidet über den Zeitpunkt des Unterrichtsbeginns im Rahmen der kantonalen Vorgaben.
+<sup>2</sup> Die Bildungskommission entscheidet über den Zeitpunkt des Unterrichtsbeginns im Rahmen der kantonalen Vorgaben.
 
 ### § 2 Ferien und schulfreie Tage <a id="art-2"></a>
 
@@ -41,15 +41,15 @@ beschliesst:
 
 <sup>2</sup> Die Ferien dauern im Herbst zwei oder drei Wochen, an Weihnachten zwei Wochen, in der Fasnachtszeit zwei Wochen nacheinander oder aufgeteilt in eine Woche Fasnachtsferien und eine Woche Sportferien, im Frühjahr zwei Wochen und im Sommer fünf oder sechs Wochen.
 
-<sup>3</sup> Das Bildungs- und Kulturdepartement legt den Ferienplan mit den für alle Gemeinden verbindlichen Weihnachts- und Frühjahrsferien fest und bestimmt für die variablen Ferien im Herbst, in der Fasnachtszeit und im Sommer die Eckdaten. Die Schulpflege legt auf Antrag der Schulleitung die variablen Ferien fest.
+<sup>3</sup> Das Bildungs- und Kulturdepartement legt den Ferienplan mit den für alle Gemeinden verbindlichen Weihnachts- und Frühjahrsferien fest und bestimmt für die variablen Ferien im Herbst, in der Fasnachtszeit und im Sommer die Eckdaten. Die Bildungskommission legt auf Antrag der Schulleitung die variablen Ferien fest.
 
 <sup>4</sup> Die Tage nach Auffahrt und Fronleichnam sind unterrichtsfrei.
 
-<sup>5</sup> Die Schulpflege kann Lernenden erlauben, dem Unterricht während höchstens vier Halbtagen pro Schuljahr ohne Vorliegen von Dispensationsgründen fernzubleiben (Jokertage).
+<sup>5</sup> Die Bildungskommission kann Lernenden erlauben, dem Unterricht während höchstens vier Halbtagen pro Schuljahr ohne Vorliegen von Dispensationsgründen fernzubleiben (Jokertage).
 
 ### § 3 Unterrichtszeiten <a id="art-3"></a>
 
-<sup>1</sup> Die Schulpflege legt im Rahmen der kantonalen Vorgaben die wöchentlichen Schulhalbtage, die schulfreien Halbtage und allfällige Blockzeiten fest.
+<sup>1</sup> Die Bildungskommission legt im Rahmen der kantonalen Vorgaben die wöchentlichen Schulhalbtage, die schulfreien Halbtage und allfällige Blockzeiten fest.
 
 <sup>2</sup> Sie legt die täglichen Schulanfangs- und -schlusszeiten, die Pausen sowie die maximalen und die minimalen Unterrichtszeiten pro Halbtag für die verschiedenen Schulstufen und Klassen fest.
 
@@ -77,7 +77,7 @@ beschliesst:
 
 ### § 3c Gliederung und Modelle der Sekundarschule <a id="art-3c"></a>
 
-<sup>1</sup> Die Sekundarschule gliedert sich in die Niveaus A (höhere Anforderungen), B (erweiterte Anforderungen), C (grundlegende Anforderungen) und D (grundlegende Anforderungen mit individuellen Lernzielen).
+<sup>1</sup> Die Sekundarschule gliedert sich in die Niveaus A (höhere Anforderungen), B (erweiterte Anforderungen) und C (grundlegende Anforderungen).
 
 <sup>2</sup> Die Sekundarschule wird im getrennten, im kooperativen oder im integrierten Modell geführt.
 
@@ -87,9 +87,7 @@ beschliesst:
 
 <sup>5</sup> Beim integrierten Modell werden die Stammklassen niveauübergreifend geführt.
 
-<sup>6</sup> Die Lernenden des Niveaus D werden gemäss den Bestimmungen der Verordnung über die Förderangebote vom 12. April 2011[^art_3c-1] integrativ im Niveau C unterrichtet.
-
-[^art_3c-1]: SRL Nr. [406](https://srl.lu.ch/data/406/de) (G 2011 135)
+<sup>6</sup> …
 
 ### § 3d Organisation der Niveaufächer in der Sekundarschule <a id="art-3d"></a>
 
@@ -109,7 +107,7 @@ beschliesst:
 
 ### § 4 Schulkreise <a id="art-4"></a>
 
-<sup>1</sup> Der Gemeinderat legt auf Antrag der Schulpflege die Schulkreise für die Kindergartenstufe und die Primarstufe fest.
+<sup>1</sup> Der Gemeinderat legt auf Antrag der Bildungskommission die Schulkreise für die Kindergartenstufe und die Primarstufe fest.
 
 ### § 5 Wohnort <a id="art-5"></a>
 
@@ -119,7 +117,7 @@ beschliesst:
 
 ### § 6 Eröffnung und Schliessung von Klassen und Zuteilung der Lernenden <a id="art-6"></a>
 
-<sup>1</sup> Die Schulpflege eröffnet und schliesst Klassen im Rahmen der kantonalen Vorgaben und des vom Gemeinderat genehmigten Leistungsauftrages.
+<sup>1</sup> Die Bildungskommission eröffnet und schliesst Klassen im Rahmen der kantonalen Vorgaben und des vom Gemeinderat genehmigten Leistungsauftrages.
 
 <sup>2</sup> Die Schulleitung teilt die Lernenden den Klassen und den Klassen die Klassen- und Fachlehrpersonen zu.
 
@@ -137,9 +135,9 @@ beschliesst:
 
 <sup>1</sup> Die Klassengrössen betragen
 
-- a. für Kindergartenklassen mindestens 12 und höchstens 22 Lernende,
+- a. für Kindergartenklassen mindestens 16 und höchstens 22 Lernende,
 - b. für Basisstufenklassen mindestens 16 und höchstens 24 Lernende,
-- c. für Klassen der Primarschule mindestens 15 und höchstens 22 Lernende,
+- c. für Klassen der Primarschule mindestens 16 und höchstens 22 Lernende,
 - d. für Klassen der Niveaus A und B der Sekundarschule mindestens 15 und höchstens 24 Lernende,
 - e. für Klassen des Niveaus C der Sekundarschule mindestens 12 und höchstens 20 Lernende,
 - f. für Stammklassen im integrierten Modell mindestens 15 und höchstens 22 Lernende,
@@ -188,7 +186,7 @@ beschliesst:
 
 <sup>1</sup> Lernende können auf begründetes Gesuch der Erziehungsberechtigten hin vom Unterricht ganz oder teilweise dispensiert werden.
 
-<sup>2</sup> Für Dispensationen vom Unterricht ist bis zu drei Tagen die Klassenlehrperson, für längere Dispensationen sowie für generelle Dispensationen von einzelnen Fächern die Schulleitung zuständig. Die Schulpflege erlässt Richtlinien.
+<sup>2</sup> Für Dispensationen vom Unterricht ist bis zu drei Tagen die Klassenlehrperson, für längere Dispensationen sowie für generelle Dispensationen von einzelnen Fächern die Schulleitung zuständig. Die Bildungskommission erlässt Richtlinien.
 
 ### § 11 Abwesenheiten vom Unterricht <a id="art-11"></a>
 
@@ -204,7 +202,7 @@ beschliesst:
 
 <sup>2</sup> Schwimmen und Baden im schulischen Rahmen, insbesondere während des Schwimmunterrichts, auf Schulreisen, Ausflügen und Anlässen jeder Art, müssen von mindestens einer erwachsenen Person überwacht werden, die über ein Brevet im Rettungsschwimmen der Schweizerischen Lebensrettungs-Gesellschaft (SLRG) verfügt, dessen letzte Erneuerung im Rahmen eines Weiterbildungskurses nicht mehr als vier Jahre zurückliegt.
 
-<sup>3</sup> Die Schulpflege ordnet auf Antrag der Schulleitung ausserordentliche organisatorische Sicherheitsmassnahmen an.
+<sup>3</sup> Die Bildungskommission ordnet auf Antrag der Schulleitung ausserordentliche organisatorische Sicherheitsmassnahmen an.
 
 ### § 13 Schulweg und Schultransporte <a id="art-13"></a>
 
@@ -228,6 +226,14 @@ beschliesst:
 <sup>3</sup> Die Gemeinden erheben den Bedarf an schul- und familienergänzenden Tagesstrukturen einmal pro Jahr und stellen gestützt auf die Bedarfserhebung entsprechende Angebote zur Verfügung.
 
 <sup>4</sup> Die Gemeinden können die Angebote selbst oder mit anderen Gemeinden erbringen oder durch Private erbringen lassen.
+
+### § 14a Frühe Sprachförderung <a id="art-14a"></a>
+
+<sup>1</sup> In Gemeinden mit Angeboten der frühen Sprachförderung kann die Schulleitung für Kinder mit unzureichenden Deutschkenntnissen im Hinblick auf den obligatorischen Kindergarteneintritt den Besuch eines Angebots der frühen Sprachförderung verfügen.
+
+<sup>2</sup> Die Dienststelle Volksschulbildung stellt ein Instrument zur Sprachstandserhebung zur Verfügung.
+
+<sup>3</sup> Die Gemeinden können von den Erziehungsberechtigten einen einkommensabhängigen Beitrag verlangen, der höchstens die Hälfte der Kosten deckt.
 
 ## 3 Private Anbieterinnen
 
@@ -290,7 +296,7 @@ beschliesst:
 
 ### § 21 Straftatbestände <a id="art-21"></a>
 
-<sup>1</sup> Erziehungsberechtigte, die für unentschuldigte Schulversäumnisse von Lernenden verantwortlich sind oder die nicht an angeordneten Gesprächen teilnehmen, können von der Schulleitung mit einer Ordnungsbusse bis zu 1500 Franken gebüsst werden. Im Wiederholungsfall können die verantwortlichen Erziehungsberechtigten, sofern sie von der Schulleitung bereits mit einer Ordnungsbusse bestraft worden sind, von der Schulpflege mit einer Busse bis zu 3000 Franken bestraft werden.
+<sup>1</sup> Erziehungsberechtigte, die für unentschuldigte Schulversäumnisse von Lernenden verantwortlich sind oder die nicht an angeordneten Gesprächen teilnehmen, können von der Schulleitung mit einer Ordnungsbusse bis zu 1500 Franken gebüsst werden. Im Wiederholungsfall können die verantwortlichen Erziehungsberechtigten, sofern sie von der Schulleitung bereits mit einer Ordnungsbusse bestraft worden sind, von der Bildungskommission mit einer Busse bis zu 3000 Franken bestraft werden.
 
 <sup>2</sup> Die Trägerschaft oder die Leitung von Privatschulen sowie Privatunterricht erteilende Personen, die gegen die in der Betriebsbewilligung enthaltenen Bedingungen verstossen oder Anordnungen der zuständigen Behörden nicht befolgen, können vom Bildungs- und Kulturdepartement mit einer Busse bis zu 3000 Franken bestraft werden.
 
@@ -304,11 +310,7 @@ beschliesst:
 
 <sup>3</sup> Die Dienststelle Volksschulbildung kann die Unterrichtstätigkeit von Lehrpersonen ohne stufen- oder fachgemässe Ausbildung im Einzelfall befristen oder verbieten.
 
-### § 23 Verbot der Unterrichtstätigkeit <a id="art-23"></a>
-
-<sup>1</sup> Lehrpersonen, welchen die menschlichen Eigenschaften zur Erfüllung des Bildungs- und Erziehungsauftrags der Volksschule fehlen, wird die Unterrichtstätigkeit an Schulen im Kanton Luzern verboten.
-
-<sup>2</sup> Das Bildungs- und Kulturdepartement entscheidet auf Antrag der Schulpflege oder von Amtes wegen.
+### § 23 … <a id="art-23"></a>
 
 ## 6 Qualitätsmanagement
 
@@ -320,11 +322,11 @@ beschliesst:
 
 ### § 24 Interne Evaluation <a id="art-24"></a>
 
-<sup>1</sup> Die zuständige Schulleitung führt die interne Evaluation im Rahmen der von der Schulpflege genehmigten mehrjährigen Planung durch.
+<sup>1</sup> Die zuständige Schulleitung führt die interne Evaluation im Rahmen der von der Bildungskommission genehmigten mehrjährigen Planung durch.
 
 <sup>2</sup> Sie berücksichtigt dabei die verschiedenen Bereiche der Schule und bezieht sowohl die an der Schule beteiligten als auch aussenstehende Personen mit ein.
 
-<sup>3</sup> Die Ergebnisse der internen Evaluation werden zusammen mit einem daraus abgeleiteten Massnahmenplan in einem Bericht an die Schulpflege festgehalten.
+<sup>3</sup> Die Ergebnisse der internen Evaluation werden zusammen mit einem daraus abgeleiteten Massnahmenplan in einem Bericht an die Bildungskommission festgehalten.
 
 ### § 25 Externe Evaluation <a id="art-25"></a>
 
@@ -332,9 +334,9 @@ beschliesst:
 
 <sup>2</sup> Die Schulleitung stellt der Dienststelle Volksschulbildung die erforderlichen Unterlagen zur Verfügung und trifft schulintern die nötigen Vorbereitungen für die Durchführung der externen Evaluation.
 
-<sup>3</sup> Die Dienststelle Volksschulbildung erstellt zuhanden der Schulleitung und der Schulpflege einen Bericht über die Evaluationsergebnisse. Der Bericht ist zu veröffentlichen. Die Dienststelle entscheidet über den Inhalt und die Form der Veröffentlichung.
+<sup>3</sup> Die Dienststelle Volksschulbildung erstellt zuhanden der Schulleitung und der Bildungskommission einen Bericht über die Evaluationsergebnisse. Der Bericht ist zu veröffentlichen. Die Dienststelle entscheidet über den Inhalt und die Form der Veröffentlichung.
 
-<sup>4</sup> Gestützt auf die Evaluationsergebnisse erstellt die Schulleitung in Absprache mit der Schulpflege einen Massnahmenplan, der von der Dienststelle Volksschulbildung zu genehmigen ist.
+<sup>4</sup> Gestützt auf die Evaluationsergebnisse erstellt die Schulleitung in Absprache mit der Bildungskommission einen Massnahmenplan, der von der Dienststelle Volksschulbildung zu genehmigen ist.
 
 ## 7 Finanzielles
 
@@ -365,13 +367,15 @@ beschliesst:
 
 <sup>3</sup> Sofern Gemeinden schul- und familienergänzende Tagesstrukturen zusammen mit anderen Gemeinden anbieten, haben die Wohnortsgemeinden die Schulgeldkosten zu übernehmen.
 
-### § 29 Regionale Angebote <a id="art-29"></a>
+### § 28a Beiträge an die frühe Sprachförderung <a id="art-28a"></a>
 
-<sup>1</sup> Die Dienststelle Volksschulbildung kann für die Führung von regionalen Angeboten Leistungsvereinbarungen abschliessen.
+<sup>1</sup> Der Kanton leistet den Gemeinden Beiträge an die frühe Sprachförderung von Kindern, die gemäss Sprachstandserhebung im Hinblick auf den Kindergarten über unzureichende Deutschkenntnisse verfügen und im Jahr vor dem obligatorischen Kindergarteneintritt ein Angebot der frühen Sprachförderung besuchen.
 
-<sup>2</sup> Die Höhe der Kantonsbeiträge richtet sich nach § 62 des Gesetzes über die Volksschulbildung.
+<sup>2</sup> Die Beiträge werden in Form von Pauschalen pro Halbtag geleistet, an welchem ein Kind ein Angebot der frühen Sprachförderung gemäss Absatz 1 besucht.
 
-<sup>3</sup> Die Wohnortsgemeinden übernehmen für ihre Lernenden die Schulgeldkosten, die nach Abzug des Kantonsbeitrags verbleiben.
+<sup>3</sup> Die Pauschalen orientieren sich an den Durchschnittskosten entsprechender Angebote und sollen durchschnittlich einen Viertel der Kosten decken.
+
+### § 29 … <a id="art-29"></a>
 
 ### § 30 Beiträge an private Anbieterinnen <a id="art-30"></a>
 
@@ -453,4 +457,25 @@ G 2008 478
 | 05.03.2013 | 01.04.2013 | § 25 Abs. 3 | geändert | G 2013 59 |
 | 05.03.2013 | 01.04.2013 | § 26 | geändert | G 2013 59 |
 | 05.03.2013 | 01.04.2013 | § 30 Abs. 2 | geändert | G 2013 59 |
+| 06.01.2015 | 01.08.2016 | § 7 Abs. 1, a. | geändert | G 2015 20 |
+| 06.01.2015 | 01.08.2016 | § 7 Abs. 1, c. | geändert | G 2015 20 |
 | 06.01.2015 | 01.01.2015 | § 31 | geändert | G 2015 20 |
+| 24.05.2016 | 01.08.2016 | § 1 Abs. 2 | geändert | G 2016 83 |
+| 24.05.2016 | 01.08.2016 | § 2 Abs. 3 | geändert | G 2016 83 |
+| 24.05.2016 | 01.08.2016 | § 2 Abs. 5 | geändert | G 2016 83 |
+| 24.05.2016 | 01.08.2016 | § 3 Abs. 1 | geändert | G 2016 83 |
+| 24.05.2016 | 01.08.2016 | § 3c Abs. 1 | geändert | G 2016 83 |
+| 24.05.2016 | 01.08.2016 | § 3c Abs. 6 | aufgehoben | G 2016 83 |
+| 24.05.2016 | 01.08.2016 | § 4 Abs. 1 | geändert | G 2016 83 |
+| 24.05.2016 | 01.08.2016 | § 6 Abs. 1 | geändert | G 2016 83 |
+| 24.05.2016 | 01.08.2016 | § 10 Abs. 2 | geändert | G 2016 83 |
+| 24.05.2016 | 01.08.2016 | § 12 Abs. 3 | geändert | G 2016 83 |
+| 24.05.2016 | 01.08.2016 | § 14a | eingefügt | G 2016 83 |
+| 24.05.2016 | 01.08.2016 | § 21 Abs. 1 | geändert | G 2016 83 |
+| 24.05.2016 | 01.08.2016 | § 23 | aufgehoben | G 2016 83 |
+| 24.05.2016 | 01.08.2016 | § 24 Abs. 1 | geändert | G 2016 83 |
+| 24.05.2016 | 01.08.2016 | § 24 Abs. 3 | geändert | G 2016 83 |
+| 24.05.2016 | 01.08.2016 | § 25 Abs. 3 | geändert | G 2016 83 |
+| 24.05.2016 | 01.08.2016 | § 25 Abs. 4 | geändert | G 2016 83 |
+| 24.05.2016 | 01.08.2016 | § 28a | eingefügt | G 2016 83 |
+| 24.05.2016 | 01.08.2016 | § 29 | aufgehoben | G 2016 83 |
