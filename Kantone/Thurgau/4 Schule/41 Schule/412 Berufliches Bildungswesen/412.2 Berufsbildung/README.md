@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [412.211](412.211%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20Organisation%20des%20Berufsbildungswesens%20%28BbO%29.md) | Verordnung des Regierungsrates über die Organisation des Berufsbildungswesens | BbO | 2006-04-01 | 2015-01-01 |
+| [412.211](412.211%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20Organisation%20des%20Berufsbildungswesens%20%28BbO%29.md) | Verordnung des Regierungsrates über die Organisation des Berufsbildungswesens | BbO | 2006-04-01 | 2016-08-01 |
 | [412.212](412.212%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20berufliche%20Grundbildung%20%28BbG%29.md) | Verordnung des Regierungsrates über die berufliche Grundbildung | BbG | 2015-01-01 | 2015-01-01 |
 | [412.213](412.213%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20h%C3%B6here%20Berufsbildung%20und%20die%20berufsorientierte%E2%80%A6%20%28BbW%29.md) | Verordnung des Regierungsrates über die höhere Berufsbildung und die berufsorientierte Weiterbildung (BbW) | BbW | 2015-01-01 | 2015-01-01 |
 | [412.214](412.214%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20Br%C3%BCckenangebote%20%28BbB%29.md) | Verordnung des Regierungsrates über die Brückenangebote (BbB) | BbB | 2015-01-01 | 2015-01-01 |
