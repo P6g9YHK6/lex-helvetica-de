@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [412.0.1](412.0.1%20Gesetz%20%C3%BCber%20den%20Mittelschulunterricht%20%28MSG%29.md) | Gesetz über den Mittelschulunterricht | MSG | 1992-09-01 | 2009-01-01 ([FR 2008_118](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1265/pdf_file)) |
+| [412.0.1](412.0.1%20Gesetz%20%C3%BCber%20den%20Mittelschulunterricht%20%28MSG%29.md) | Gesetz über den Mittelschulunterricht | MSG | 1992-09-01 | 2016-08-01 ([FR 2016_016](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4483/pdf_file)) |
 | [412.0.11](412.0.11%20Reglement%20%C3%BCber%20den%20Mittelschulunterricht%20%28MSR%29.md) | Reglement über den Mittelschulunterricht | MSR | 1996-07-01 | 2014-01-01 ([FR 2013_067](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3751/pdf_file)) |
 | [412.0.14](412.0.14%20Reglement%20%C3%BCber%20die%20Passerelle%20Berufsmaturit%C3%A4t-Fachmaturit%C3%A4t%20%E2%80%93%20universit%C3%A4re%20Hochschulen.md) | Reglement über die Passerelle Berufsmaturität / Fachmaturität – universitäre Hochschulen |  | 2012-04-01 | 2012-04-01 ([FR 2011_141](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3293/pdf_file)) |
 | [412.0.16](412.0.16%20Verordnung%20%C3%BCber%20das%20Schulgeld%20und%20die%20Einschreibegeb%C3%BChr%20an%20den%20Schulen%20der%20Sekundarstufe%202.md) | Verordnung über das Schulgeld und die Einschreibegebühr an den Schulen der Sekundarstufe 2 |  | 1996-07-01 | 2014-01-01 ([FR 2013_067](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3751/pdf_file)) |
