@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [414.11](414.11%20Gesetz%20%C3%BCber%20die%20kantonalen%20Schulen.md) | Gesetz über die kantonalen Schulen |  | 2005-02-26 | 2013-10-01 ([ZG 2013/052](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2240/pdf_file)) |
+| [414.11](414.11%20Gesetz%20%C3%BCber%20die%20kantonalen%20Schulen.md) | Gesetz über die kantonalen Schulen |  | 2005-02-26 | 2016-08-01 ([ZG 2015/065](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2410/pdf_file)) |
 | [414.111](414.111%20Verordnung%20%C3%BCber%20die%20Kantonsschule.md) | Verordnung über die Kantonsschule |  | 2005-05-28 | 2015-10-24 |
 | [414.112](414.112%20Verordnung%20%C3%BCber%20die%20Kantonsschule%20Menzingen.md) | Verordnung über die Kantonsschule Menzingen |  | 2005-05-28 | 2015-10-24 |
 | [414.13](414.13%20Promotionsordnung%20f%C3%BCr%20das%20Gymnasium%20der%20Kantonsschule%20Zug.md) | Promotionsordnung für das Gymnasium der Kantonsschule Zug |  | 2005-01-21 | 2011-08-01 |
