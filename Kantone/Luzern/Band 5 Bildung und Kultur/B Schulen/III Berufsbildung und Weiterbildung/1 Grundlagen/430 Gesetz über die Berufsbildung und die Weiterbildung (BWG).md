@@ -4,7 +4,7 @@ nr: "430"
 title: "Gesetz über die Berufsbildung und die Weiterbildung"
 short: "BWG"
 link: "https://srl.lu.ch/app/de/texts_of_law/430"
-version_date: "2013-08-01"
+version_date: "2016-08-01"
 type: "Gesetz"
 adopted: "2005-09-12"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (BWG)
 
-vom 12.09.2005 (Stand 01.08.2013)
+vom 12.09.2005 (Stand 01.08.2016)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -238,6 +238,12 @@ Grafik gemäss Anhang 2
 <sup>2</sup> Die Fachpersonen der schulischen Dienste haben sinngemäss dieselben Rechte und Pflichten der Zusammenarbeit wie die Lehrpersonen.
 
 [^art_24-1]: Gemäss Änderung vom 27. November 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen und gestützt auf § 19 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde in den §§ 24, 28, 33 und 34 die Bezeichnung «Amt für Berufsbildung» durch «zuständige Dienststelle» ersetzt. Die Änderung trat am 20. Januar 2008 in Kraft (G 2007 383).
+
+### § 24a Verbot der Unterrichtstätigkeit <a id="art-24a"></a>
+
+<sup>1</sup> Lehrpersonen und Fachpersonen der schulischen Dienste, denen die persönlichen Eigenschaften zur Erfüllung des Bildungs- und Erziehungsauftrags der Berufs- und der Weiterbildung fehlen, wird die Tätigkeit an Schulen im Kanton Luzern verboten.
+
+<sup>2</sup> Das Bildungs- und Kulturdepartement entscheidet auf Antrag der Schulbehörden oder von Amtes wegen.
 
 ## 6 Berufsbildnerinnen und Berufsbildner
 
@@ -531,5 +537,5 @@ K 2005 2243 | G 2006 97
 
 ## Anhänge
 
-- [Anhang 1: Grafik § 2](https://srl.lu.ch/api/annex_document_dictionaries/169)
-- [Anhang 2: Grafik § 7](https://srl.lu.ch/api/annex_document_dictionaries/170)
+- [Anhang 1: Grafik § 2](https://srl.lu.ch/api/annex_document_dictionaries/310)
+- [Anhang 2: Grafik § 7](https://srl.lu.ch/api/annex_document_dictionaries/311)
