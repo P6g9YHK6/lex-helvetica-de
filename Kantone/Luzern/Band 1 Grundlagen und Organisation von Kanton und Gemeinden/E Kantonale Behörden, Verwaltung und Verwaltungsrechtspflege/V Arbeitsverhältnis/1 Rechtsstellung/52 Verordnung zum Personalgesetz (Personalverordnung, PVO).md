@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2016-06-12"
+version_date: "2016-08-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalverordnung, PVO)
 
-vom 24.09.2002 (Stand 12.06.2016)
+vom 24.09.2002 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -70,8 +70,9 @@ beschliesst:
 - b. der Arbeitsplatz wiederholt zu wechseln sein wird,
 - c. der Arbeitsraum durch die Angestellte oder den Angestellten zur Verfügung gestellt werden muss,
 - d. ein besonderer Arbeitsplatz gemäss § 62 des Personalgesetzes besetzt wird,
-- e. die Besoldung ganz oder teilweise aus Drittmitteln finanziert wird oder
-- f. das Arbeitsverhältnis vom Gemeinwesen und von dritter Seite gemeinsam getragen wird.
+- e. die Besoldung ganz oder teilweise aus Drittmitteln finanziert wird,
+- f. das Arbeitsverhältnis vom Gemeinwesen und von dritter Seite gemeinsam getragen wird oder
+- g. Angestellte das 65. Altersjahr erfüllt haben.
 
 <sup>2</sup> Wird im Vertrag vom Personalgesetz im Rahmen von § 8 Absatz 2 des Personalgesetzes abgewichen, sind die zwingenden Vorschriften des Obligationenrechts einzuhalten.
 
@@ -108,6 +109,12 @@ beschliesst:
 #### § 8a Angestellte an einem besonderen Arbeitsplatz <a id="art-8a"></a>
 
 <sup>1</sup> Für Angestellte an einem besonderen Arbeitsplatz gemäss § 62 des Personalgesetzes ist § 9 Absatz 2 des Personalgesetzes nicht anwendbar. Sie können befristet in einem beiderseits auflösbaren Arbeitsverhältnis von bis zu fünf Jahren angestellt werden. Die Befristung kann um maximal drei Jahre verlängert werden. Das Arbeitsverhältnis endet spätestens am Monatsende nach der Erfüllung des 63. Altersjahres. Die zuständige Behörde kann im Einzelfall Angestellte bis zur Erfüllung des 65. Altersjahres beschäftigen.
+
+#### § 8b Angestellte nach Erfüllung des 65. Altersjahres <a id="art-8b"></a>
+
+<sup>1</sup> Angestellte nach Erfüllung des 65. Altersjahres werden befristet in einem beiderseits auflösbaren Arbeitsverhältnis von bis zu fünf Jahren angestellt. Für die Beendigungsfristen und -termine ist § 16 des Personalgesetzes anwendbar. Die Fortzahlung der Besoldung bei Krankheit und Unfall dauert während einer allfälligen Probezeit einen Monat und danach maximal 180 Kalendertage.
+
+<sup>2</sup> Das Arbeitsverhältnis endet spätestens am Monatsende nach der Erfüllung des 70. Altersjahres der oder des Angestellten. Für Lehrpersonen und Fachpersonen der schulischen Dienste endet es spätestens im Jahr, in dem sie das 70. Altersjahr erfüllen, auf das Ende des Schuljahres. In Ausnahmefällen können Angestellte auch nach der Erfüllung des 70. Altersjahres beschäftigt werden. In diesem Fall ist eine erneute befristete Anstellung möglich.
 
 #### § 9 Assistentinnen und Assistenten an den Hochschulen <a id="art-9"></a>
 
@@ -820,7 +827,7 @@ beschliesst:
 
 <sup>1</sup> Als Mehrlektionen gelten jene Lektionen, die auf Anordnung der Schulleitung während eines ganzen Schuljahrs über die persönliche Unterrichtsverpflichtung hinaus geleistet werden. Lektionen, die bei Einsätzen an verschiedenen Schulen insgesamt über die ordentliche Unterrichtsverpflichtung gemäss Anhang 1 hinaus geleistet werden, gelten ebenfalls als Mehrlektionen.
 
-<sup>2</sup> Mehrlektionen sind durch Minderlektionen auszugleichen.
+<sup>2</sup> Mehrlektionen sind durch Minderlektionen auszugleichen. § 36 Absatz 3 findet sinngemäss Anwendung.
 
 <sup>3</sup> Sie werden nur bei einem Austritt der Lehrperson aus dem Schuldienst des bisherigen Gemeinwesens vergütet.
 
@@ -909,5 +916,5 @@ G 2002 342
 
 ## Anhänge
 
-- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 3)](https://srl.lu.ch/api/annex_document_dictionaries/261)
-- [Anhang 2: Entlastungen an kantonalen Schulen (§ 80)](https://srl.lu.ch/api/annex_document_dictionaries/262)
+- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 3)](https://srl.lu.ch/api/annex_document_dictionaries/334)
+- [Anhang 2: Entlastungen an kantonalen Schulen (§ 80)](https://srl.lu.ch/api/annex_document_dictionaries/335)
