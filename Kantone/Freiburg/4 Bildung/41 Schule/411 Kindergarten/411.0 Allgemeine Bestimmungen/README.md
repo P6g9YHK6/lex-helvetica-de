@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [411.0.1](411.0.1%20Gesetz%20%C3%BCber%20die%20obligatorische%20Schule%20%28Schulgesetz%2C%20SchG%29.md) | Gesetz über die obligatorische Schule | Schulgesetz, SchG | 1986-08-01 | 2015-08-01 ([FR 2014_068](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4027/pdf_file)) |
+| [411.0.1](411.0.1%20Gesetz%20%C3%BCber%20die%20obligatorische%20Schule%20%28Schulgesetz%2C%20SchG%29.md) | Gesetz über die obligatorische Schule | Schulgesetz, SchG | 1986-08-01 | 2016-08-01 ([FR 2014_068](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4027/pdf_file)) |
 | [411.0.11](411.0.11%20Reglement%20zum%20Gesetz%20%C3%BCber%20die%20obligatorische%20Schule%20%28SchR%29.md) | Reglement zum Gesetz über die obligatorische Schule | SchR | 1987-08-01 | 2011-01-01 ([FR 2010_101](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/457/pdf_file)) |
 | [411.0.17](411.0.17%20Verordnung%20%C3%BCber%20die%20Festlegung%20der%20Inspektoratskreise%20f%C3%BCr%20die%20Inspektion%20der%20Primarschulen%E2%80%A6.md) | Verordnung über die Festlegung der Inspektoratskreise für die Inspektion der Primarschulen und Orientierungsschulen |  | 2015-08-01 | 2015-08-01 ([FR 2015_036](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4199/pdf_file)) |
 | [411.0.24](411.0.24%20Vereinbarung%20%C3%BCber%20die%20Erteilung%20des%20r%C3%B6misch-katholischen%20Religionsunterrichts%20in%20der%20obligatorischen%E2%80%A6.md) | Vereinbarung über die Erteilung des römisch-katholischen Religionsunterrichts in der obligatorischen Schule |  | 2009-09-01 | 2009-09-01 ([FR 2009_085](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/573/pdf_file)) |
