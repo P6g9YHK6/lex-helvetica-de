@@ -3,7 +3,7 @@ canton: "LU"
 nr: "408"
 title: "Verordnung über die Schuldienste"
 link: "https://srl.lu.ch/app/de/texts_of_law/408"
-version_date: "2011-08-01"
+version_date: "2016-08-01"
 type: "Verordnung"
 adopted: "1999-12-21"
 in_force_since: "2003-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Schuldienste
 
-vom 21.12.1999 (Stand 01.08.2011)
+vom 21.12.1999 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -28,26 +28,26 @@ beschliesst:
 
 ### § 1 Gegenstand <a id="art-1"></a>
 
-<sup>1</sup> Schuldienste im Sinn dieser Verordnung sind die schul- und kinderpsychologischen (im Folgenden: schulpsychologischen Dienste) und die pädagogisch-therapeutischen Dienste.
+<sup>1</sup> Schuldienste im Sinn dieser Verordnung sind die schul- und kinderpsychologischen Dienste (im Folgenden: schulpsychologischen Dienste), die pädagogisch-therapeutischen Dienste und die Schulsozialarbeit.
 
-<sup>2</sup> Die pädagogisch-therapeutischen Dienste umfassen die logopädischen Dienste, die Therapiestellen für psychomotorische Störungen und die Schulsozialarbeit.
+<sup>2</sup> Die pädagogisch-therapeutischen Dienste umfassen die logopädischen Dienste und die Therapiestellen für psychomotorische Störungen.
 
 <sup>3</sup> …
 
 ### § 2 Schuldienstkreise und Schuldienststandorte <a id="art-2"></a>
 
-<sup>1</sup> Der Regierungsrat legt für die einzelnen schulpsychologischen und logopädischen Dienste sowie für die Therapiestellen für psychomotorische Störungen die Schuldienstkreise und die Schuldienststandorte fest.
+<sup>1</sup> Der Regierungsrat legt für die schulpsychologischen Dienste und die pädagogisch-therapeutischen Dienste die Schuldienstkreise und die Schuldienststandorte fest.
 
-<sup>2</sup> Die Standortgemeinden der Schulen der Sekundarstufe I bilden die Schuldienstkreise für die Schulsozialarbeit.
+<sup>2</sup> …
 
 ### § 3 Richtwerte für Stellenerrichtung <a id="art-3"></a>
 
 <sup>1</sup> Für die Errichtung einer vollamtlichen Schuldienststelle gelten folgende Richtzahlen:
 
-- a. Schulpsychologischer Dienst: 1500 Lernende des Kindergartens und der Primarstufe,
+- a. Schulpsychologischer Dienst: 1600 Lernende des Kindergartens, der Primarstufe und der Sekundarschule,
 - b. Logopädischer Dienst: 750 Lernende des Kindergartens und der Primarstufe,
 - c. Psychomotorische Therapiestelle: 1500 Lernende des Kindergartens und der Primarstufe,
-- d. Schulsozialarbeit: 750 Lernende der Primarstufe und der Sekundarstufe I.
+- d. Schulsozialarbeit: 750 Lernende des Kindergartens, der Primarstufe und der Sekundarschule.
 
 ### § 4 Massnahmen <a id="art-4"></a>
 
@@ -81,7 +81,7 @@ beschliesst:
 
 ### § 8 Aufsicht <a id="art-8"></a>
 
-<sup>1</sup> Die fachliche und administrative Aufsicht über die Schuldienste der Gemeinden ist Sache der zuständigen Schulpflegen. Die Dienststelle Volksschulbildung kann zur Klärung von Fachfragen beigezogen werden.
+<sup>1</sup> Die fachliche und administrative Aufsicht über die Schuldienste der Gemeinden ist Sache der zuständigen Bildungskommissionen. Die Dienststelle Volksschulbildung kann zur Klärung von Fachfragen beigezogen werden.
 
 ## 2 Schuldienste
 
@@ -168,7 +168,7 @@ beschliesst:
 
 #### § 16a Organisation <a id="art-16a"></a>
 
-<sup>1</sup> Die Standortgemeinden der Schulen der Sekundarstufe I gewähren den Lernenden den Zugang zur Schulsozialarbeit oder zu einem gleichwertigen Angebot. Die Gemeinden können bei dem Schulkreis der Sekundarstufe I, dem sie angeschlossen sind, bei Bedarf gegen entsprechende Entschädigung Leistungen für ihre Lernenden der Primarstufe beziehen.
+<sup>1</sup> Die Gemeinden sind für die Organisation der Schulsozialarbeit zuständig.
 
 <sup>2</sup> Zuständig für die mit der Schulsozialarbeit zusammenhängenden kantonalen Aufgaben ist die Dienststelle Volksschulbildung.
 
@@ -183,7 +183,7 @@ beschliesst:
 - c. arbeitet mit und in schwierigen Klassen,
 - d. berät bei Konflikten in der Schule.
 
-<sup>2</sup> Sie arbeitet mit den übrigen Schuldiensten der Gemeinden, den Schulleitungen und weiteren Fachpersonen zusammen.
+<sup>2</sup> Sie arbeitet mit den übrigen Schuldiensten der Gemeinden, den Schulleitungen und weiteren Fachpersonen zusammen. Die Schulleitungen sind in schulischen Belangen weisungsberechtigt.
 
 #### § 16c Aufgaben der Dienststelle Volksschulbildung <a id="art-16c"></a>
 
@@ -206,7 +206,7 @@ beschliesst:
 
 ### § 18 Kantonsbeiträge <a id="art-18"></a>
 
-<sup>1</sup> In den vom Kanton gestützt auf § 62 des Gesetzes über die Volksschulbildung[^art_18-1] gewährten Staatsbeiträgen an die Volksschulen sind die Beiträge an die Schuldienste mit Ausnahme der Schulsozialarbeit enthalten.
+<sup>1</sup> In den vom Kanton gestützt auf § 62 des Gesetzes über die Volksschulbildung[^art_18-1] gewährten Staatsbeiträgen an die Volksschulen sind die Beiträge an die Schuldienste enthalten.
 
 <sup>2</sup> Für die Schulsozialarbeit werden den Standortgemeinden so lange separate Betriebsbeiträge im Rahmen der vom Kantonsrat bewilligten Mittel ausgerichtet, bis diese Kosten in die Normkosten eingerechnet werden können.
 
@@ -236,6 +236,10 @@ beschliesst:
 [^art_21-1]: G 1993 71 (SRL Nr. 549)
 [^art_21-2]: G 1993 71 (SRL Nr. 549)
 [^art_21-3]: G 1993 71 (SRL Nr. 549)
+
+### § 21a Übergangsbestimmung der Änderung vom 24. Mai 2016 <a id="art-21a"></a>
+
+<sup>1</sup> Die Bestimmung gemäss § 18 Absatz 2 über die Entrichtung von Betriebsbeiträgen für die Schulsozialarbeit gilt für die Sekundarschule bis Ende 2017 und für den Kindergarten und die Primarschule bis Ende 2022.
 
 ### § 22 Inkrafttreten <a id="art-22"></a>
 
