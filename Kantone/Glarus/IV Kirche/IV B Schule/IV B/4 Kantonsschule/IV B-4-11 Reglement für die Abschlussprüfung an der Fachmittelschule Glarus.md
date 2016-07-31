@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV B/4/11"
 title: "Reglement für die Abschlussprüfung an der Fachmittelschule Glarus"
 link: "https://www.lexfind.ch/fe/de/tol/7332"
-version_date: "2014-08-01"
+version_date: "2016-08-01"
 type: "Reglement"
 in_force_since: "2004-08-01"
 source_format: "pdf"
@@ -11,27 +11,27 @@ source_format: "pdf"
 
 # IV B/4/11
 
-## Reglement für die Abschlussprüfung an der Fachmittelschule Glarus *
+## Reglement für die Abschlussprüfung an der Fachmittelschule Glarus *
 
-Vom 29. April 2003 (Stand 1. August 2014)
+Vom 29. April 2003 (Stand 1. August 2016)
 
 Der Kantonsschulrat,
 
-gestützt auf Artikel 10 Absatz 4 der Schulordnung der Kantonsschule[^reglement_für_die_abschlussprüfung_an_de-1], *
+gestützt auf Artikel 10 Absatz 4 der Schulordnung der Kantonsschule[^reglement_für_die_abschlussprüfung_an_de-1], *
 
 erlässt folgendes Reglement:
 
-[^reglement_für_die_abschlussprüfung_an_de-1]: GS IV B/4/2 SBE VIII/7 403
+[^reglement_für_die_abschlussprüfung_an_de-1]: GS IV B/4/2 SBE VIII/7 403
 
 ### Art.
 
-1 * Grundsatz
+1 * Grundsatz
 
 <sup>1</sup> Am Ende der Fachmittelschule (FMS) wird eine Abschlussprüfung durchgeführt.
 
 ### Art.
 
-2 * Zulassung zur Prüfung
+2 * Zulassung zur Prüfung
 
 <sup>1</sup> Zur Abschlussprüfung werden Lernende der Fachmittelschule zugelassen, die den Unterricht mindestens seit Beginn des letzten Jahres besucht haben.
 
@@ -41,13 +41,13 @@ erlässt folgendes Reglement:
 
 <sup>1</sup> Die Prüfungen stehen unter Aufsicht der kantonalen Maturitätsprüfungskommission.
 
-<sup>2</sup> Der Leiter oder die Leiterin der Fachmittelschule nimmt an den Sitzungen, welche die Abschlussprüfungen betreffen, mit beratender Stimme teil. *
+<sup>2</sup> Der Leiter oder die Leiterin der Fachmittelschule nimmt an den Sitzungen, welche die Abschlussprüfungen betreffen, mit beratender Stimme teil. *
 
 ### Art.
 
 4 Zeitpunkt der Prüfungen
 
-<sup>1</sup> Die Abschlussprüfungen finden am Ende des letzten Semesters statt; die schriftlichen Prüfungen in den Sprachfächern können vorgezogen werden. *
+<sup>1</sup> Die Abschlussprüfungen finden am Ende des letzten Semesters statt; die schriftlichen Prüfungen in den Sprachfächern können vorgezogen werden. *
 
 <sup>2</sup> Die Prüfungen sind nicht öffentlich.
 
@@ -55,15 +55,15 @@ erlässt folgendes Reglement:
 
 5 Prüfungsfächer; Prüfungsarten
 
-<sup>1</sup> In jedem der folgenden Grundlagenfächer findet eine Prüfung statt: * a. Deutsch: schriftlich und mündlich; b. Italienisch oder Englisch oder Französisch: schriftlich und mündlich; c. Mathematik: schriftlich; d. Naturwissenschaften: schriftlich oder mündlich; e. Gesellschaftswissenschaften: schriftlich oder mündlich; f. * Berufsfeld Pädagogik: Musik praktisch/mündlich;
+<sup>1</sup> In jedem der folgenden Grundlagenfächer findet eine Prüfung statt: * a. Deutsch: schriftlich und mündlich; b. Italienisch oder Englisch oder Französisch: schriftlich und mündlich; c. Mathematik: schriftlich; d. * Biologie: schriftlich oder mündlich; e. * Geografie oder Geschichte: schriftlich oder mündlich; f. * Berufsfeld Pädagogik: Musik praktisch/mündlich;
 
 ## IV B/4/11
 
-g. * Berufsfeld Gesundheit und Berufsfeld Kommunikation und Information: Musik oder Sport praktisch/mündlich bzw. praktisch. Die Schulleitung legt fest, ob Geografie oder Geschichte geprüft wird, und entscheidet nach Rücksprache mit der Fachlehrperson über die Durchführung der Prüfung gemäss Buchstaben d und e.
+g. * Berufsfeld Gesundheit und Berufsfeld Kommunikation und Information: Musik oder Sport praktisch/mündlich bzw. praktisch. Die Schulleitung legt fest, ob Geografie oder Geschichte geprüft wird, und entscheidet nach Rücksprache mit der Fachlehrperson über die Durchführung der Prüfung gemäss Buchstaben d und e.
 
-<sup>2</sup> Im gewählten berufsfeldbezogenen Bereich wird geprüft: a. * Berufsfeld Gesundheit: Humanbiologie schriftlich; b. * Berufsfeld Pädagogik: Gestalten praktisch; c. * Berufsfeld Kommunikation: Medienkunde schriftlich.
+<sup>2</sup> Im gewählten berufsfeldbezogenen Bereich wird geprüft: a. * Berufsfeld Gesundheit: Humanbiologie schriftlich; b. * Berufsfeld Pädagogik: Gestalten praktisch; c. * Berufsfeld Kommunikation: Medienkunde schriftlich.
 
-<sup>3</sup> …… *
+<sup>3</sup> …… *
 
 ### Art.
 
@@ -71,37 +71,37 @@ g. * Berufsfeld Gesundheit und Berufsfeld Kommunikation und Information: Musik o
 
 <sup>1</sup> Die Prüfungen umfassen im Allgemeinen den Stoff der ganzen Unterrichtszeit. Es soll mehr Gewicht auf das Verständnis der Zusammenhänge als auf den Umfang der erworbenen Kenntnisse gelegt werden.
 
-<sup>2</sup> Die Prüfungen werden durch die Fachlehrpersonen der betreffenden Klassen ausgearbeitet und unter Beizug von Experten und Expertinnen abgenommen. Als Experten und Expertinnen wirken in erster Linie Maturitätsprüfungsexpertinnen und -experten. *
+<sup>2</sup> Die Prüfungen werden durch die Fachlehrpersonen der betreffenden Klassen ausgearbeitet und unter Beizug von Experten und Expertinnen abgenommen. Als Experten und Expertinnen wirken in erster Linie Maturitätsprüfungsexpertinnen und -experten. *
 
 ### Art.
 
-7 Rahmenbedingungen der Prüfungen *
+7 Rahmenbedingungen der Prüfungen *
 
 <sup>1</sup> Eine schriftliche Prüfung dauert höchstens vier Stunden. Am gleichen Tag darf nur eine schriftliche Prüfung durchgeführt werden.
 
 <sup>2</sup> Die erlaubten Hilfsmittel werden von den prüfenden Lehrpersonen rechtzeitig bekanntgegeben.
 
-<sup>3</sup> Eine mündliche Prüfung dauert pro Kandidatin bzw. Kandidat eine Viertelstunde. *
+<sup>3</sup> Eine mündliche Prüfung dauert pro Kandidatin bzw. Kandidat eine Viertelstunde. *
 
-<sup>4</sup> Im Sport und der Musik dauert die praktische bzw. praktisch/mündliche Prüfung pro Kandidatin bzw. Kandidat 15–20 Minuten. *
+<sup>4</sup> Im Sport und der Musik dauert die praktische bzw. praktisch/mündliche Prüfung pro Kandidatin bzw. Kandidat 15–20 Minuten. *
 
-<sup>5</sup> In den berufsfeldbezogenen Fächern dauern die Prüfungen je 3–4 Stunden. *
-
-### Art.
-
-8 * ……
+<sup>5</sup> In den berufsfeldbezogenen Fächern dauern die Prüfungen je 3–4 Stunden. *
 
 ### Art.
 
-9 * ……
+8 * ……
 
 ### Art.
 
-### 10 * ……
+9 * ……
+
+### Art.
+
+### 10 * ……
 
 #### Art.
 
-### 11 * ……
+### 11 * ……
 
 ## IV B/4/11
 
@@ -109,19 +109,19 @@ g. * Berufsfeld Gesundheit und Berufsfeld Kommunikation und Information: Musik o
 
 12 Selbstständige Arbeit
 
-<sup>1</sup> Das Thema der selbstständigen Arbeit wird zusammen mit einer Fachlehrperson der FMS vor den Frühlingsferien des zweiten Jahres festgelegt. *
+<sup>1</sup> Das Thema der selbstständigen Arbeit wird zusammen mit einer Fachlehrperson der FMS vor den Frühlingsferien des zweiten Jahres festgelegt. *
 
-<sup>2</sup> Die selbstständige Arbeit kann einzeln oder im Team erarbeitet werden; sie ist mündlich zu präsentieren. *
+<sup>2</sup> Die selbstständige Arbeit kann einzeln oder im Team erarbeitet werden; sie ist mündlich zu präsentieren. *
 
 <sup>3</sup> Die Arbeit ist der betreuenden Lehrperson vor den Herbstferien des dritten Jahres abzugeben. Die mündliche Präsentation sowie die Bewertung müssen vor den Weihnachtsferien abgeschlossen sein.
 
 <sup>4</sup> Die schriftliche Arbeit und die Präsentation werden von der Fachlehrperson und einem Referenten oder einer Referentin gemeinsam beurteilt und bewertet.
 
-<sup>5</sup> Wird die selbstständige Arbeit durch ein Team ausgeführt, kann sie für die Lernenden einzeln oder für das Team als Ganzes bewertet werden. *
+<sup>5</sup> Wird die selbstständige Arbeit durch ein Team ausgeführt, kann sie für die Lernenden einzeln oder für das Team als Ganzes bewertet werden. *
 
 ### Art.
 
-13 * Fächer des Fachmittelschulausweises
+13 * Fächer des Fachmittelschulausweises
 
 <sup>1</sup> Als Fächer des Fachmittelschulausweises gelten die Grundlagenfächer des dritten Jahres, die Fächer des gewählten berufsfeldbezogenen Bereichs und die selbstständige Arbeit.
 
@@ -129,7 +129,7 @@ g. * Berufsfeld Gesundheit und Berufsfeld Kommunikation und Information: Musik o
 
 14 Noten
 
-<sup>1</sup> Die Noten des Fachmittelschulausweises werden in ganzen oder halben Noten ausgedrückt. *
+<sup>1</sup> Die Noten des Fachmittelschulausweises werden in ganzen oder halben Noten ausgedrückt. *
 
 <sup>2</sup> 6 ist die beste, 1 die geringste Note. 6, 5–6, 5, 4–5 und 4 sind die Noten für genügende Leistungen; 3–4, 3, 2–3, 2, 1–2 und 1 sind die Noten für ungenügende Leistungen.
 
@@ -137,7 +137,7 @@ g. * Berufsfeld Gesundheit und Berufsfeld Kommunikation und Information: Musik o
 
 15 Ermittlung der Noten
 
-<sup>1</sup> a. * Erfahrungsnote: in allen Fächern gemäss Artikel 5 ist die Zeugnisnote des letzten Schuljahres die Erfahrungsnote. b. * Prüfungsnote: in jedem geprüften Fach gilt die erteilte Note als Prüfungsnote. In den Sprachfächern ist die Prüfungsnote das Mittel aus den Noten der schriftlichen und der mündlichen Prüfung. c. * Noten des Fachmittelschulausweises: 1. * In den geprüften Fächern wird das Mittel aus Erfahrungs- und Prüfungsnote nach der nächsten halben Note gerundet. Liegt es genau in der Mitte zwischen einer ganzen und einer halben Note, so wird aufgerundet. Die so ermittelte Note ist die Note des Fachmittelschulausweises im entsprechenden Fach.
+<sup>1</sup> a. * Erfahrungsnote: in allen Fächern gemäss Artikel 5 ist die Zeugnisnote des letzten Schuljahres die Erfahrungsnote. b. * Prüfungsnote: in jedem geprüften Fach gilt die erteilte Note als Prüfungsnote. In den Sprachfächern ist die Prüfungsnote das Mittel aus den Noten der schriftlichen und der mündlichen Prüfung. c. * Noten des Fachmittelschulausweises: 1. * In den geprüften Fächern wird das Mittel aus Erfahrungs- und Prüfungsnote nach der nächsten halben Note gerundet. Liegt es genau in der Mitte zwischen einer ganzen und einer halben Note, so wird aufgerundet. Die so ermittelte Note ist die Note des Fachmittelschulausweises im entsprechenden Fach.
 
 - 2. In Fächern, die nicht geprüft werden, ist die Erfahrungsnote die Note des Fachmittelschulausweises.
 - 3. Die Note der selbstständigen Arbeit gilt als Note des Fachmittelschulausweises.
@@ -146,13 +146,13 @@ g. * Berufsfeld Gesundheit und Berufsfeld Kommunikation und Information: Musik o
 
 ### Art.
 
-16 * Erteilung des Fachmittelschulausweises
+16 * Erteilung des Fachmittelschulausweises
 
-<sup>1</sup> Der Fachmittelschulausweis wird erteilt, wenn gleichzeitig: * a. der Durchschnitt aus allen Noten des Fachmittelschulausweises mindestens 4,0 beträgt, b. höchstens drei Noten des Fachmittelschulausweises ungenügend sind und c. die Summe der Notenabweichungen von 4,0 nach unten nicht mehr als 2,0 Punkte beträgt.
+<sup>1</sup> Der Fachmittelschulausweis wird erteilt, wenn gleichzeitig: * a. der Durchschnitt aus allen Noten des Fachmittelschulausweises mindestens 4,0 beträgt, b. höchstens drei Noten des Fachmittelschulausweises ungenügend sind und c. die Summe der Notenabweichungen von 4,0 nach unten nicht mehr als 2,0 Punkte beträgt.
 
 ### Art.
 
-16a * Fachmaturität
+16a * Fachmaturität
 
 <sup>1</sup> In den Berufsfeldern Gesundheit sowie Kommunikation und Information kann nach bestandenem Abschluss der FMS die Fachmaturität erlangt werden.
 
@@ -162,9 +162,9 @@ g. * Berufsfeld Gesundheit und Berufsfeld Kommunikation und Information: Musik o
 
 ### Art.
 
-17 * Entscheid
+17 * Entscheid
 
-<sup>1</sup> Der Entscheid über die Erteilung des Fachmittelschul- oder des Fachmaturitätsausweises wird durch die Konferenz der Expertinnen und Experten so- wie der Examinatorinnen und Examinatoren gefällt. Die Leitung der Konferenz übernimmt der Präsident oder die Präsidentin der Maturitätsprüfungskommission. *
+<sup>1</sup> Der Entscheid über die Erteilung des Fachmittelschul- oder des Fachmaturitätsausweises wird durch die Konferenz der Expertinnen und Experten sowie der Examinatorinnen und Examinatoren gefällt. Die Leitung der Konferenz übernimmt der Präsident oder die Präsidentin der Maturitätsprüfungskommission. *
 
 ### Art.
 
@@ -178,7 +178,7 @@ g. * Berufsfeld Gesundheit und Berufsfeld Kommunikation und Information: Musik o
 
 19 Unregelmässigkeiten
 
-<sup>1</sup> Die Benützung unerlaubter Hilfsmittel und jede andere Unredlichkeit haben die Verweigerung des Fachmittelschulausweises zur Folge. Eine entsprechende Verfügung erfolgt auf Antrag des Leiters oder der Leiterin der FMS durch die Maturitätsprüfungskommission. *
+<sup>1</sup> Die Benützung unerlaubter Hilfsmittel und jede andere Unredlichkeit haben die Verweigerung des Fachmittelschulausweises zur Folge. Eine entsprechende Verfügung erfolgt auf Antrag des Leiters oder der Leiterin der FMS durch die Maturitätsprüfungskommission. *
 
 <sup>2</sup> In schweren Fällen kann der Kantonsschulrat der Kandidatin bzw. dem Kandidaten auf Antrag der Maturitätsprüfungskommission eine Wiederholung der Prüfung verweigern.
 
@@ -186,13 +186,13 @@ g. * Berufsfeld Gesundheit und Berufsfeld Kommunikation und Information: Musik o
 
 ### Art.
 
-20 * Fachmittelschulausweis
+20 * Fachmittelschulausweis
 
-<sup>1</sup> Der Fachmittelschulausweis enthält: a. die Aufschrift «Kanton Glarus» und «Fachmittelschule Glarus»; b. die Bezeichnung «Fachmittelschulausweis»; c. * den Vermerk «gesamtschweizerisch anerkannter Fachmittelschulausweis»; d. Name, Vorname, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum; e. * die Noten der Fächer gemäss Artikel 13; f. das Thema und die Note der selbstständigen Arbeit; g. den Ort und das Datum; h. die Unterschrift des Bildungsdirektors oder der Bildungsdirektorin und des Leiters oder der Leiterin der FMS.
+<sup>1</sup> Der Fachmittelschulausweis enthält: a. die Aufschrift «Kanton Glarus» und «Fachmittelschule Glarus»; b. die Bezeichnung «Fachmittelschulausweis»; c. * den Vermerk «gesamtschweizerisch anerkannter Fachmittelschulausweis»; d. Name, Vorname, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum; e. * die Noten der Fächer gemäss Artikel 13; f. das Thema und die Note der selbstständigen Arbeit; g. den Ort und das Datum; h. die Unterschrift des Bildungsdirektors oder der Bildungsdirektorin und des Leiters oder der Leiterin der FMS.
 
 ### Art.
 
-20a * Fachmaturitätsausweis
+20a * Fachmaturitätsausweis
 
 <sup>1</sup> Der Fachmaturitätsausweis enthält: a. die Aufschrift «Kanton Glarus» und «Fachmittelschule Glarus»; b. die Bezeichnung «Fachmaturitätsausweis»; c. den Vermerk «gesamtschweizerisch anerkannter Fachmaturitätsausweis»; d. Name, Vorname, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum; e. die Noten der Fächer des Fachmittelschulausweises; f. das Thema und die Note der Fachmaturaarbeit; g. den Ort und das Datum; h. die Unterschrift des Bildungsdirektors oder der Bildungsdirektorin und des Leiters oder der Leiterin der FMS.
 
@@ -206,7 +206,7 @@ g. * Berufsfeld Gesundheit und Berufsfeld Kommunikation und Information: Musik o
 
 22 Inkrafttreten
 
-<sup>1</sup> Dieses Reglement tritt am 1. August 2003 in Kraft und ersetzt das Reglement vom 30. April 1991 über die Diplomprüfung an der Diplommittelschule der Kantonsschule.
+<sup>1</sup> Dieses Reglement tritt am 1. August 2003 in Kraft und ersetzt das Reglement vom 30. April 1991 über die Diplomprüfung an der Diplommittelschule der Kantonsschule.
 
 ## IV B/4/11
 
@@ -232,6 +232,8 @@ g. * Berufsfeld Gesundheit und Berufsfeld Kommunikation und Information: Musik o
 | 08.06.2004 | 01.08.2004 | Art. 20 | totalrevidiert | SBE IX/2 130 |
 | 14.08.2014 | 01.08.2014 | Ingress | geändert | SBE 2014 61 |
 | 14.08.2014 | 01.08.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 61 |
+| 14.08.2014 | 01.08.2016 | Art. 5 Abs. 1, d. | geändert | SBE 2014 61 |
+| 14.08.2014 | 01.08.2016 | Art. 5 Abs. 1, e. | geändert | SBE 2014 61 |
 | 14.08.2014 | 01.08.2014 | Art. 5 Abs. 1, f. | geändert | SBE 2014 61 |
 | 14.08.2014 | 01.08.2014 | Art. 5 Abs. 1, g. | eingefügt | SBE 2014 61 |
 | 14.08.2014 | 01.08.2014 | Art. 5 Abs. 2, a. | geändert | SBE 2014 61 |
@@ -249,13 +251,13 @@ g. * Berufsfeld Gesundheit und Berufsfeld Kommunikation und Information: Musik o
 | 14.08.2014 | 01.08.2014 | Art. 11 | aufgehoben | SBE 2014 61 |
 | 14.08.2014 | 01.08.2014 | Art. 15 Abs. 1, a. | geändert | SBE 2014 61 |
 | 14.08.2014 | 01.08.2014 | Art. 15 Abs. 1, b. | geändert | SBE 2014 61 |
-| 14.08.2014 | 01.08.2014 | Art. 15 Abs. 1, c., 1. | geändert | SBE 2014 61 |
-| 14.08.2014 | 01.08.2014 | Art. 16 Abs. 1 | geändert | SBE 2014 61 |
 
 ## IV B/4/11
 
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
+| 14.08.2014 | 01.08.2014 | Art. 15 Abs. 1, c., 1. | geändert | SBE 2014 61 |
+| 14.08.2014 | 01.08.2014 | Art. 16 Abs. 1 | geändert | SBE 2014 61 |
 | 14.08.2014 | 01.08.2014 | Art. 16a | eingefügt | SBE 2014 61 |
 | 14.08.2014 | 01.08.2014 | Art. 17 Abs. 1 | geändert | SBE 2014 61 |
 | 14.08.2014 | 01.08.2014 | Art. 20 Abs. 1, c. | geändert | SBE 2014 61 |
@@ -279,6 +281,8 @@ g. * Berufsfeld Gesundheit und Berufsfeld Kommunikation und Information: Musik o
 |---|---|---|---|---|
 | Art. 4 Abs. 1 | 08.06.2004 | 01.08.2004 | geändert | SBE IX/2 130 |
 | Art. 5 Abs. 1 | 14.08.2014 | 01.08.2014 | geändert | SBE 2014 61 |
+| Art. 5 Abs. 1, d. | 14.08.2014 | 01.08.2016 | geändert | SBE 2014 61 |
+| Art. 5 Abs. 1, e. | 14.08.2014 | 01.08.2016 | geändert | SBE 2014 61 |
 | Art. 5 Abs. 1, f. | 14.08.2014 | 01.08.2014 | geändert | SBE 2014 61 |
 | Art. 5 Abs. 1, g. | 14.08.2014 | 01.08.2014 | eingefügt | SBE 2014 61 |
 | Art. 5 Abs. 2, a. | 14.08.2014 | 01.08.2014 | geändert | SBE 2014 61 |
@@ -324,14 +328,14 @@ g. * Berufsfeld Gesundheit und Berufsfeld Kommunikation und Information: Musik o
 
 ### Art. 16a <sup>14.08.2014</sup> <sup>01.08.2014</sup> <sup>eingefügt</sup> <sup>SBE 2014 61</sup> <a id="art-16a"></a>
 
-### Art. 17 <sup>08.06.2004</sup> <sup>01.08.2004</sup> <sup>totalrevidiert</sup> <sup>SBE IX/2 130</sup> <a id="art-17"></a>
-
-| Art. 17 Abs. 1 | 14.08.2014 | 01.08.2014 | geändert | SBE 2014 61 |
-|---|---|---|---|---|
-
 ## IV B/4/11
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+
+### Art. 17 <sup>08.06.2004</sup> <sup>01.08.2004</sup> <sup>totalrevidiert</sup> <sup>SBE IX/2 130</sup> <a id="art-17"></a>
+
+| Art. 17 Abs. 1 | 14.08.2014 | 01.08.2014 | geändert | SBE 2014 61 |
 |---|---|---|---|---|
 | Art. 19 Abs. 1 | 08.06.2004 | 01.08.2004 | geändert | SBE IX/2 130 |
 
