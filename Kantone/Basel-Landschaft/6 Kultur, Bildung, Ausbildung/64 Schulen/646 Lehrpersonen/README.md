@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [646.40](646.40%20Verordnung%20%C3%BCber%20den%20Berufsauftrag%20und%20die%20Arbeitszeit%20von%20Lehrpersonen%20%28Vo%20AZ%20LP%29.md) | Verordnung über den Berufsauftrag und die Arbeitszeit von Lehrpersonen | Vo AZ LP | 2005-08-01 | 2013-08-01 |
+| [646.40](646.40%20Verordnung%20%C3%BCber%20den%20Berufsauftrag%20und%20die%20Arbeitszeit%20von%20Lehrpersonen%20%28Vo%20AZ%20LP%29.md) | Verordnung über den Berufsauftrag und die Arbeitszeit von Lehrpersonen | Vo AZ LP | 2005-08-01 | 2016-08-01 ([BL 2016.033](https://bl.clex.ch/api/de/change_documents/file_dictionaries/274/pdf_file)) |
 | [646.401](646.401%20Reglement%20zur%20Verordnung%20%C3%BCber%20den%20Berufsauftrag%20und%20die%20Arbeitszeit%20von%20Lehrpersonen.md) | Reglement zur Verordnung über den Berufsauftrag und die Arbeitszeit von Lehrpersonen |  | 2010-08-01 | 2010-08-01 |
 | [646.41](646.41%20Verordnung%20f%C3%BCr%20die%20Konferenzen%20der%20Lehrerinnen%20und%20Lehrer%20%28Vo%20AKK%29.md) | Verordnung für die Konferenzen der Lehrerinnen und Lehrer | Vo AKK | 2005-08-01 | 2005-08-01 |
