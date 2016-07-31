@@ -4,7 +4,7 @@ nr: "150"
 title: "Gemeindegesetz"
 short: "GG"
 link: "https://srl.lu.ch/app/de/texts_of_law/150"
-version_date: "2014-07-01"
+version_date: "2016-08-01"
 type: "Gesetz"
 adopted: "2004-05-04"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GG)
 
-vom 04.05.2004 (Stand 01.07.2014)
+vom 04.05.2004 (Stand 01.08.2016)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -119,7 +119,7 @@ beschliesst:
 
 - a. Wahl
   - 1. des Gemeinderates,
-  - 2. der Schulpflege, soweit die Wahl nicht gemäss § 22 Absatz 3 dem Gemeinderat übertragen ist,
+  - 2. der Bildungskommission, soweit die Wahl nicht gemäss § 21 dem Gemeinderat übertragen ist,
   - 3. des Rechnungsprüfungsorgans und der allfälligen Controlling-Kommission,
   - 4. des Urnenbüros.
 - b. Rechtsetzung:
@@ -227,23 +227,20 @@ beschliesst:
 
 <sup>3</sup> Der Jahresbericht gibt Auskunft über die Geschäftstätigkeit des Gemeinderates in der Berichtsperiode. Der Gemeinderat informiert, ob und wie weit die gesetzten Ziele erreicht wurden. Er begründet Abweichungen gegenüber der Planung, weist auf veränderte Verhältnisse hin und schlägt die erforderlichen Massnahmen vor.
 
-### 2.4 Schulpflege
+### 2.4 Bildungskommission
 
-#### § 21 Aufgaben, Mitgliederzahl <a id="art-21"></a>
+#### § 21 Wahl, Aufgaben, Mitgliederzahl <a id="art-21"></a>
 
-<sup>1</sup> Die Schulpflege ist Verwaltungs- und Aufsichtsbehörde für die Volksschule nach den Bestimmungen des Gesetzes über die Volksschulbildung vom 22. März 1999[^art_21-1].
+<sup>1</sup> Die Gemeinde bestimmt in einem rechtsetzenden Erlass die Wahl, die Mitgliederzahl und die Befugnisse der Bildungskommission gemäss den Bestimmungen des Gesetzes über die Volksschulbildung vom 22. März 1999[^art_21-1].
 
-<sup>2</sup> Die Gemeinde bestimmt in einem rechtsetzenden Erlass die Mitgliederzahl der Schulpflege.
+<sup>2</sup> Wählen die Stimmberechtigten die Bildungskommission, erfolgt diese Wahl nach den Bestimmungen des Stimmrechtsgesetzes[^art_21-2] alle vier Jahre im gleichen Jahr wie die Wahl des Gemeinderates. Die neu gewählte Bildungskommission tritt ihr Amt am 1. August nach der Wahl an.
+
+<sup>3</sup> Das für die Schule verantwortliche Mitglied des Gemeinderates gehört der Bildungskommission von Amtes wegen an.
 
 [^art_21-1]: SRL Nr. [400a](https://srl.lu.ch/data/400a/de)
+[^art_21-2]: SRL Nr. [10](https://srl.lu.ch/data/10/de)
 
-#### § 22 Wahl <a id="art-22"></a>
-
-<sup>1</sup> Die Stimmberechtigten wählen die Schulpflege nach den Bestimmungen des Stimmrechtsgesetzes alle vier Jahre und im gleichen Jahr wie den Gemeinderat. Die neu gewählte Schulpflege tritt ihr Amt am 1. August nach der Wahl an.
-
-<sup>2</sup> Das für die Schule verantwortliche Mitglied des Gemeinderates gehört der Schulpflege von Amtes wegen an.
-
-<sup>3</sup> Die Stimmberechtigten können die Wahl der Schulpflege in der Gemeindeordnung dem Gemeinderat übertragen.
+#### § 22 … <a id="art-22"></a>
 
 ### 2.5 Kontroll- und Steuerungsinstanzen
 
@@ -344,7 +341,7 @@ beschliesst:
 
 #### § 33a Wählbarkeit <a id="art-33a"></a>
 
-<sup>1</sup> In das Gemeindeparlament, den Gemeinderat, die Schulpflege, die Rechnungskommission und die Controlling-Kommission ist wählbar, wer in kommunalen Angelegenheiten stimmberechtigt ist.
+<sup>1</sup> In das Gemeindeparlament, den Gemeinderat, die Bildungskommission, die Rechnungskommission und die Controlling-Kommission ist wählbar, wer in kommunalen Angelegenheiten stimmberechtigt ist.
 
 #### § 34 Unvereinbarkeiten <a id="art-34"></a>
 
@@ -352,7 +349,7 @@ beschliesst:
 
 - a. im Rechnungsprüfungsorgan oder in der Controlling-Kommission mit einem Amt im Gemeinderat oder einer Anstellung bei der Gemeinde,
 - b. als Gemeindeschreiber oder -schreiberin mit einem Amt im Gemeinderat,
-- c. in der Schulpflege mit einem Amt im Gemeinderat unter Vorbehalt von § 22 Absatz 2,
+- c. in der Bildungskommission mit einem Amt im Gemeinderat unter Vorbehalt von § 21 Absatz 3,
 - d. im Gemeindeparlament mit einem Amt im Gemeinderat.
 
 <sup>2</sup> Die Unvereinbarkeiten gemäss Staatsverfassung[^art_34-1] wegen Verwandtschaft und Schwägerschaft gelten auch im Verhältnis des Rechnungsprüfungsorgans und der Controlling-Kommission gegenüber dem Gemeinderat.
@@ -367,7 +364,7 @@ beschliesst:
 
 <sup>2</sup> Die Mitglieder des Gemeinderates leisten den Eid oder das Gelübde vor einem Vertreter oder einer Vertreterin der kantonalen Aufsichtsbehörde. Bei Gemeinden mit Gemeindeparlament leisten sie den Eid oder das Gelübde vor dem Gemeindeparlament.
 
-<sup>3</sup> Die Gemeinden können das Nähere zur Vereidigung ihrer Behörden- und Kommissionsmitglieder regeln. Sie können insbesondere die Vereidigung der Mitglieder der Controlling-Kommission und der Schulpflege vorsehen.
+<sup>3</sup> Die Gemeinden können das Nähere zur Vereidigung ihrer Behörden- und Kommissionsmitglieder regeln. Sie können insbesondere die Vereidigung der Mitglieder der Controlling-Kommission und der Bildungskommission vorsehen.
 
 <sup>4</sup> Wer den Eid oder das Gelübde nicht leistet, verzichtet auf das Amt. Im Übrigen gelten die Bestimmungen von § 11 Absätze 1, 2 und 4 des Kantonsratsgesetzes vom 28. Juni 1976[^art_35-1] sinngemäss.
 
