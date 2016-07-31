@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [649.2](649.2%20Regionales%20Schulabkommen%20%C3%BCber%20die%20gegenseitige%20Aufnahme%20von%20Auszubildenden%20und%20Ausrichtung%E2%80%A6%20%28RSA%202009%29.md) | Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen | RSA 2009 | 2006-08-01 | 2011-08-01 |
 | [649.211](649.211%20Vertrag%20zwischen%20dem%20Kanton%20Basel-Stadt%20und%20dem%20Kanton%20Basel-Landschaft%20%C3%BCber%20die%20Neukonzeption%E2%80%A6.md) | Vertrag zwischen dem Kanton Basel-Stadt und dem Kanton Basel-Landschaft über die Neukonzeption von Brückenangeboten |  | 2000-08-14 | 2000-08-14 |
 | [649.212](649.212%20Vertrag%20%C3%BCber%20die%20Aufnahme%20von%20Sch%C3%BClerinnen%20und%20Sch%C3%BClern%20des%20Kantons%20Aargau%20an%20basellandschaftlichen%E2%80%A6.md) | Vertrag über die Aufnahme von Schülerinnen und Schülern des Kantons Aargau an basellandschaftlichen Gymnasien |  | 1997-08-01 | 1997-08-01 |
+| [649.213](649.213%20Vertrag%20zwischen%20den%20Kantonen%20Basel-Landschaft%20und%20Solothurn%20%C3%BCber%20die%20Abgeltung%20von%20Schulbesuchen%E2%80%A6.md) | Vertrag zwischen den Kantonen Basel-Landschaft und Solothurn über die Abgeltung von Schulbesuchen von Schülerinnen und Schülern aus Dornach an der Sekundarschule, Anforderungsniveau P, im Sekundarschulkreis Birseck des Kantons Basel-Landschaft |  | 2016-08-01 | 2016-08-01 ([BL 2016.011](https://bl.clex.ch/api/de/change_documents/file_dictionaries/257/pdf_file)) |
 | [649.22](649.22%20Vertrag%20zwischen%20den%20Kantonen%20Aargau%2C%20Basel-Landschaft%2C%20Basel-Stadt%20und%20Solothurn%E2%80%A6%20%28FHNW%29.md) | Vertrag zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt und Solothurn über die Fachhochschule Nordwestschweiz (FHNW) |  | 2006-01-01 | 2012-01-01 |
 | [649.222](649.222%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Landschaft%20und%20Basel-Stadt%20%C3%BCber%20die%20Trennung%E2%80%A6%20%28PKBS%29.md) | Vereinbarung zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die Trennung der bikantonalen Verantwortung für die Rentnerinnen und Rentner der ehemaligen Fachhochschule beider Basel (FHBB) und der ehemaligen Hochschule für Pädagogik und Soziale Arbeit beider Basel (HPSA-BB) im Rahmen der Anschlussverhältnisse zur Basellandschaftlichen Pensionskasse (BLPK) und der Anschlussverträge zur Pensionskasse Basel-Stadt (PKBS) |  | 2006-01-01 | 2011-01-01 |
 | [649.6](649.6%20Interregionale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20ausseruniversit%C3%A4re%E2%80%A6%20%28Fachschulvereinbarung%29.md) | Interregionale Vereinbarung über Beiträge an ausseruniversitäre Bildungsanstalten im tertiären Bereich | Fachschulvereinbarung | 1994-08-01 | 1994-08-01 |
