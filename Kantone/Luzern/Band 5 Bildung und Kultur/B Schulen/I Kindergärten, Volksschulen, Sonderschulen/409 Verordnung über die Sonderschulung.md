@@ -3,7 +3,7 @@ canton: "LU"
 nr: "409"
 title: "Verordnung über die Sonderschulung"
 link: "https://srl.lu.ch/app/de/texts_of_law/409"
-version_date: "2015-08-01"
+version_date: "2016-08-01"
 type: "Verordnung"
 adopted: "2007-12-11"
 in_force_since: "2005-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Sonderschulung
 
-vom 11.12.2007 (Stand 01.08.2015)
+vom 11.12.2007 (Stand 01.08.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -129,7 +129,7 @@ beschliesst:
 
 ### § 16 Sonderschulen für Lernende mit geistiger Behinderung <a id="art-16"></a>
 
-<sup>1</sup> Zur Schulung von Lernenden mit einer geistigen Behinderung bestehen die heilpädagogischen Tagesschulen Luzern-Emmen, Sursee und Willisau sowie die heilpädagogischen Zentren Hohenrain und Schüpfheim.
+<sup>1</sup> Zur Schulung von Lernenden mit einer geistigen Behinderung bestehen die heilpädagogischen Tagesschulen Luzern, Sursee und Willisau sowie die heilpädagogischen Zentren Hohenrain und Schüpfheim.
 
 <sup>2</sup> Die Lernenden werden den Sonderschulen gemäss den vom Regierungsrat festgelegten Schulkreisen zugeteilt.
 
@@ -270,9 +270,9 @@ beschliesst:
 
 <sup>1</sup> Die Kosten der Sonderschulung und der präventiven Massnahmen werden je zur Hälfte vom Kanton und von der Gesamtheit der Gemeinden gemäss ihren Einwohnerzahlen getragen. Berechnungsgrundlage ist die mittlere Wohnbevölkerung nach der kantonalen Bevölkerungsstatistik.
 
-### § 30 Pauschale pro Schultag bei separativer Sonderschulung <a id="art-30"></a>
+### § 30 Pauschale pro Kalendertag bei separativer Sonderschulung <a id="art-30"></a>
 
-<sup>1</sup> Kanton und Gemeinden entrichten bei separativer Sonderschulung je Schultag eine Pauschale, welche vom Regierungsrat in den jeweiligen Leistungsaufträgen in der Regel für vier Jahre für jede Behinderung separat festgelegt wird. Absatz 2 bleibt vorbehalten.
+<sup>1</sup> Kanton und Gemeinden entrichten bei separativer Sonderschulung je Kalendertag eine Pauschale, welche vom Regierungsrat in den jeweiligen Leistungsaufträgen in der Regel für vier Jahre für jede Behinderung separat festgelegt wird. Absatz 2 bleibt vorbehalten.
 
 <sup>2</sup> Die Dienststelle Volksschulbildung passt diese Pauschale in den Leistungsvereinbarungen mit den Sonderschulinstitutionen im Rahmen der Vorgaben des Leistungsauftrags und unter Berücksichtigung der Betriebskostenrechnung jährlich an.
 
@@ -357,6 +357,7 @@ G 2007 506
 | 07.09.2012 | 01.11.2012 | § 30a | geändert | G 2012 231 |
 | 07.09.2012 | 01.08.2013 | § 30a Abs. 3 | geändert | G 2012 231 |
 | 07.09.2012 | 01.11.2012 | § 32 | geändert | G 2012 231 |
+| 04.12.2012 | 01.08.2016 | § 16 Abs. 1 | geändert | G 2012 384 |
 | 02.09.2014 | 01.08.2015 | § 6 | aufgehoben | G 2014 345 |
 | 02.09.2014 | 01.08.2015 | § 14 Abs. 2 | aufgehoben | G 2014 345 |
 | 02.09.2014 | 01.08.2015 | § 18 Abs. 2 | geändert | G 2014 345 |
@@ -364,3 +365,5 @@ G 2007 506
 | 02.09.2014 | 01.08.2015 | § 22 Abs. 1, e. | aufgehoben | G 2014 345 |
 | 02.09.2014 | 01.08.2015 | § 23 Abs. 1 | geändert | G 2014 345 |
 | 20.01.2015 | 01.08.2015 | § 25 Abs. 1 | geändert | G 2015 46 |
+| 24.05.2016 | 01.08.2016 | § 30 | Titel geändert | G 2016 83 |
+| 24.05.2016 | 01.08.2016 | § 30 Abs. 1 | geändert | G 2016 83 |
