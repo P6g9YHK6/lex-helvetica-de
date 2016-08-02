@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [961.1](961.1%20Gesetz%20%C3%BCber%20die%20Freiburger%20Kantonalbank%20%28FKBG%29.md) | Gesetz über die Freiburger Kantonalbank | FKBG | 1989-07-01 | 2011-01-01 ([FR 2009_096](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/595/pdf_file)) |
+| [961.1](961.1%20Gesetz%20%C3%BCber%20die%20Freiburger%20Kantonalbank%20%28FKBG%29.md) | Gesetz über die Freiburger Kantonalbank | FKBG | 1989-07-01 | 2016-08-03 ([FR 2016_084](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4627/pdf_file)) |
