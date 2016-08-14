@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [419.100](419.100%20Schulgeldverordnung.md) | Schulgeldverordnung |  | 2000-07-01 | 2010-01-01 |
-| [419.300](419.300%20Kursgeldverordnung%20f%C3%BCr%20kantonale%20Berufsfachschulen%20%28Geb%C3%BChrenverordnung%20Berufsbildung%29.md) | Kursgeldverordnung für kantonale Berufsfachschulen | Gebührenverordnung Berufsbildung | 2001-08-13 | 2013-01-01 |
+| [419.300](419.300%20Kursgeldverordnung%20f%C3%BCr%20kantonale%20Berufsfachschulen%20%28Geb%C3%BChrenverordnung%20Berufsbildung%29.md) | Kursgeldverordnung für kantonale Berufsfachschulen | Gebührenverordnung Berufsbildung | 2001-08-13 | 2016-08-15 ([BS 2016-076](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/232/pdf_file)) |
 | [419.500](419.500%20Interkantonale%20Vereinbarung%20zur%20Harmonisierung%20von%20Ausbildungsbeitr%C3%A4gen.md) | Interkantonale Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen |  | 2010-05-02 | 2013-03-01 |
 | [419.600](419.600%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20obligatorischen%20Schule%20%28HarmoS%29.md) | Interkantonale Vereinbarung über die Harmonisierung der obligatorischen Schule | HarmoS | 2009-08-01 | 2009-08-01 |
 | [419.630](419.630%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20im%20Bereich%20der%20Sonderp%C3%A4dagogik.md) | Interkantonale Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik |  | 2010-06-24 | 2011-01-01 |
