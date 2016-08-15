@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
+![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
 
 ## Erlasse
 
@@ -42,4 +42,5 @@
 | [0.747.363.33](0.747.363.33%20Internationales%20%C3%9Cbereinkommen%20zum%20Schutz%20des%20menschlichen%20Lebens%20auf%20See%20%281974%29.md) | Internationales Übereinkommen vom 1. November 1974 zum Schutz des menschlichen Lebens auf See |  | 1982-01-01 | 2012-09-27 ([AS 2012 5791](https://fedlex.data.admin.ch/eli/oc/2012/671)) |
 | [0.747.363.331](0.747.363.331%20Protokoll%20von%201978%20zu%20dem%20Internationalen%20%C3%9Cbereinkommen%20vom%201974%20zum%20Schutz%20des%20menschlichen%E2%80%A6%20%281978%29.md) | Protokoll von 1978 vom 17. Februar 1978 zu dem Internationalen Übereinkommen vom 1974 zum Schutz des menschlichen Lebens auf See |  | 1982-07-01 | 2016-08-11 ([AS 2016 2957](https://fedlex.data.admin.ch/eli/oc/2016/493)) |
 | [0.747.363.4](0.747.363.4%20Internationales%20%C3%9Cbereinkommen%20von%201989%20%C3%BCber%20Bergung%20%281989%29.md) | Internationales Übereinkommen von 1989 über Bergung vom 28. April 1989 |  | 1996-07-14 | 2012-09-27 ([AS 2012 5793](https://fedlex.data.admin.ch/eli/oc/2012/672)) |
+| [0.747.363.5](0.747.363.5%20Internationales%20%C3%9Cbereinkommen%20von%20Nairobi%20von%202007%20%C3%BCber%20die%20Beseitigung%20von%20Wracks%20%282007%29.md) | Internationales Übereinkommen vom 18. Mai 2007 von Nairobi von 2007 über die Beseitigung von Wracks (mit Anhang) |  | 2016-08-16 | 2016-08-16 ([AS 2016 2777](https://fedlex.data.admin.ch/eli/oc/2016/454)) |
 | [0.747.396.54](0.747.396.54%20Abkommen%20mit%20Portugal%20%C3%BCber%20die%20Behandlung%20der%20Schifffahrtsunternehmungen%20%281958%29.md) | Abkommen vom 10. Mai 1958 zwischen der Schweiz und Portugal über die Behandlung der Schifffahrtsunternehmungen |  | 1958-07-30 | 1958-07-30 ([AS 1958 751](https://fedlex.data.admin.ch/eli/oc/1958/751_781_785)) |
