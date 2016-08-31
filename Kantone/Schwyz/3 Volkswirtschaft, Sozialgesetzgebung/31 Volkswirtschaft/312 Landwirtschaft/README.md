@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,5 +15,4 @@
 | [312.320.1](312.320.1%20Interkantonale%20Vereinbarung%20betreffend%20die%20Melioration%20der%20Linthebene%20in%20den%20Kantonen%20Schwyz%20und%20St.%E2%80%A6.md) | Interkantonale Vereinbarung betreffend die Melioration der Linthebene in den Kantonen Schwyz und St. Gallen |  | 1997-01-01 | 2011-01-01 |
 | [312.420](312.420%20Veterin%C3%A4rgesetz%20%28VetG%29.md) | Veterinärgesetz | VetG | 2003-01-01 | 2014-01-01 |
 | [312.421](312.421%20Veterin%C3%A4rverordnung%20%28VetV%29.md) | Veterinärverordnung | VetV | 1992-01-01 | 2016-01-01 |
-| [312.611](312.611%20Vollziehungsverordnung%20zum%20Konkordat%20%C3%BCber%20die%20Aus%C3%BCbung%20des%20Viehhandels.md) | Vollziehungsverordnung zum Konkordat über die Ausübung des Viehhandels |  | 1989-02-01 | 2014-01-01 |
 | [312.711](312.711%20Verordnung%20%C3%BCber%20den%20Weinbau%20%28WBV%29.md) | Verordnung über den Weinbau | WBV | 2002-01-01 | 2016-06-03 |
