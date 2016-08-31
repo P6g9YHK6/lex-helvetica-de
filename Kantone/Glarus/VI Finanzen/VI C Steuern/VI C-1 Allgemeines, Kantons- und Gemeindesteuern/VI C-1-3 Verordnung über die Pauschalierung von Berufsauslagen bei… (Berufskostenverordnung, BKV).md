@@ -4,7 +4,7 @@ nr: "VI C/1/3"
 title: "Verordnung über die Pauschalierung von Berufsauslagen bei unselbstständiger Erwerbstätigkeit und Gewinnungskosten bei Nebenerwerbstätigkeit"
 short: "Berufskostenverordnung, BKV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-C.1.3"
-version_date: "2015-01-01"
+version_date: "2016-09-01"
 type: "Verordnung"
 adopted: "2000-11-21"
 in_force_since: "2001-01-01"
@@ -13,7 +13,9 @@ source_format: "lexwork"
 
 # Verordnung über die Pauschalierung von Berufsauslagen bei unselbstständiger Erwerbstätigkeit und Gewinnungskosten bei Nebenerwerbstätigkeit
 
-Vom 21.11.2000 (Stand 01.01.2015)
+(Berufskostenverordnung, BKV)
+
+Vom 21.11.2000 (Stand 01.09.2016)
 
 Der Regierungsrat,
 
@@ -72,9 +74,7 @@ verordnet:
 
 <sup>2</sup> Der Pauschalabzug ist angemessen zu kürzen, wenn die unselbstständige Erwerbstätigkeit bloss während eines Teils des Jahres oder als Teilzeitarbeit ausgeübt wird.
 
-## Art. 7 Weiterbildungs- und Umschulungskosten <a id="art-7"></a>
-
-<sup>1</sup> Abziehbar sind die mit der gegenwärtigen Berufsausübung unmittelbar zusammenhängenden Weiterbildungs- und Umschulungskosten. Nicht abzugsfähig sind eigentliche Ausbildungskosten (Art. 32 Ziff. 2 StG).
+## Art. 7 … <a id="art-7"></a>
 
 ## Art. 8 Auswärtiger Wochenaufenthalt <a id="art-8"></a>
 
