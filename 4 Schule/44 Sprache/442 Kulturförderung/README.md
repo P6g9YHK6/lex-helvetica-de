@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
@@ -26,6 +26,7 @@
 | [442.126](442.126%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%202016%20zur%20Bek%C3%A4mpfung%20des%20Illettrismus.md) | Verordnung des EDI vom 25. November 2015 über das Förderungskonzept 2016 zur Bekämpfung des Illettrismus |  | 2016-01-01 | 2016-01-01 ([AS 2015 5613](https://fedlex.data.admin.ch/eli/oc/2015/876)) |
 | [442.127](442.127%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%202012%C2%962015%20f%C3%BCr%20die%20Lesef%C3%B6rderung%20%282011%29.md) | Verordnung des EDI vom 29. November 2011 über das Förderungskonzept 20122015 für die Leseförderung |  | 2012-01-01 | 2012-01-01 ([AS 2011 6175](https://fedlex.data.admin.ch/eli/oc/2011/862)) |
 | [442.127](442.127%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%202016%20f%C3%BCr%20die%20Lesef%C3%B6rderung%20%282015%29.md) | Verordnung des EDI vom 25. November 2015 über das Förderungskonzept 2016 für die Leseförderung |  | 2016-01-01 | 2016-01-01 ([AS 2015 5615](https://fedlex.data.admin.ch/eli/oc/2015/877)) |
+| [442.127](442.127%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%20f%C3%BCr%20die%20Lesef%C3%B6rderung.md) | Verordnung des EDI vom 5. Juli 2016 über das Förderungskonzept für die Leseförderung |  | 2016-09-01 | 2016-09-01 ([AS 2016 2823](https://fedlex.data.admin.ch/eli/oc/2016/459)) |
 | [442.128](442.128%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%202012%C2%962015%20f%C3%BCr%20die%20Unterst%C3%BCtzung%20kultureller%20Anl%C3%A4sse%E2%80%A6%20%282011%29.md) | Verordnung des EDI vom 29. November 2011 über das Förderungskonzept 20122015 für die Unterstützung kultureller Anlässe und Projekte für ein breites Publikum |  | 2012-01-01 | 2012-01-01 ([AS 2011 6179](https://fedlex.data.admin.ch/eli/oc/2011/863)) |
 | [442.128](442.128%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%202016%20f%C3%BCr%20die%20Unterst%C3%BCtzung%20kultureller%20Anl%C3%A4sse%E2%80%A6%20%282015%29.md) | Verordnung des EDI vom 25. November 2015 über das Förderungskonzept 2016 für die Unterstützung kultureller Anlässe und Projekte für ein breites Publikum |  | 2016-01-01 | 2016-01-01 ([AS 2015 5619](https://fedlex.data.admin.ch/eli/oc/2015/878)) |
 | [442.129](442.129%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%202016%C2%962020%20zur%20Verlagsf%C3%B6rderung%20%282015%29.md) | Verordnung des EDI vom 25. November 2015 über das Förderungskonzept 20162020 zur Verlagsförderung |  | 2016-01-01 | 2016-01-01 ([AS 2015 5623](https://fedlex.data.admin.ch/eli/oc/2015/879)) |
