@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -20,6 +20,7 @@
 | [414.702](414.702%20Verordnung%20betreffend%20die%20Besoldung%20des%20Personals%20der%20Fachhochschule%20Westschweiz%E2%80%A6%20%28VBP-HES-SO%20Ws%29.md) | Verordnung betreffend die Besoldung des Personals der Fachhochschule Westschweiz Valais/Wallis | VBP-HES-SO Ws | 2015-01-01 | 2016-09-01 |
 | [414.703](414.703%20Verordnung%20%C3%BCber%20die%20Gesch%C3%A4ftsf%C3%BChrung%20und%20die%20Finanzkontrolle%20sowie%20die%20Leistungen%20der%20HES-SO%E2%80%A6.md) | Verordnung über die Geschäftsführung und die Finanzkontrolle sowie die Leistungen der HES-SO Valais/Wallis |  | 2015-01-01 | 2015-01-01 |
 | [414.71](414.71%20Interkantonale%20Fachhochschulvereinbarung%20ab%202005%20%28FHV%29.md) | Interkantonale Fachhochschulvereinbarung ab 2005 | FHV | 2005-01-01 | 2005-01-01 |
+| [414.720](414.720%20Reglement%20%C3%BCber%20die%20Zusatzmodule%20im%20Berufsfeld%20Gesundheit.md) | Reglement über die Zusatzmodule im Berufsfeld Gesundheit |  | 2016-09-01 | 2016-09-01 |
 | [414.73](414.73%20Ausf%C3%BChrungsgesetz%20%C3%BCber%20die%20Fachhochschule%20Wallis%20%28FH-Wallis%29.md) | Ausführungsgesetz über die Fachhochschule Wallis (FH-Wallis) |  | 2000-02-01 | 2015-01-01 |
 | [414.733](414.733%20Reglement%20%C3%BCber%20die%20Verwertung%20und%20Nutzung%20der%20Forschungsergebnisse%20der%20FH-Wallis%E2%80%A6%20%28RGEVHES%29.md) | Reglement über die Verwertung und Nutzung der Forschungsergebnisse der FH-Wallis und der FHW-GS | RGEVHES | 2007-01-01 | 2010-01-01 |
 | [414.75](414.75%20Interkantonales%20Abkommen%20betreffend%20die%20parlamentarische%20Kontrolle%20%C3%BCber%20die%20Fachhochschule%E2%80%A6%20%28HES-SO%29.md) | Interkantonales Abkommen betreffend die parlamentarische Kontrolle über die Fachhochschule der Westschweiz (HES-SO) |  | 2003-10-01 | 2003-10-01 |
