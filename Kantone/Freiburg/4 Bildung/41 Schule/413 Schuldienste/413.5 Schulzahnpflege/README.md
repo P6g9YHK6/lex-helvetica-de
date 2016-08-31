@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [413.5.1](413.5.1%20Gesetz%20%C3%BCber%20die%20Schulzahnmedizin%20%28SZMG%29.md) | Gesetz über die Schulzahnmedizin | SZMG | 1992-01-01 | 2016-08-01 ([FR 2014_104](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4103/pdf_file)) |
 | [413.5.11](413.5.11%20Reglement%20%C3%BCber%20die%20Schulzahnmedizin%20%28SZMR%29.md) | Reglement über die Schulzahnmedizin | SZMR | 1996-07-01 | 2016-08-01 ([FR 2016_089](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4637/pdf_file)) |
+| [413.5.112](413.5.112%20Verordnung%20GSD%20%C3%BCber%20die%20Schulzahnmedizin%20%28Abrechnung%20der%20mobilit%C3%A4tsbedingten%20Kosten%E2%80%A6.md) | Verordnung GSD über die Schulzahnmedizin (Abrechnung der mobilitätsbedingten Kosten der Zahnkontrollen mit den Gemeinden) |  | 2016-09-01 | 2016-09-01 ([FR 2016_100](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4659/pdf_file)) |
 | [413.5.17](413.5.17%20Verordnung%20%C3%BCber%20den%20Taxpunktwert%20des%20Tarifs%20der%20Leistungen%20des%20Schulzahnpflegedienstes%20%28TPV%29.md) | Verordnung über den Taxpunktwert des Tarifs der Leistungen des Schulzahnpflegedienstes | TPV | 2004-01-01 | 2016-01-01 ([FR 2015_073](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4277/pdf_file)) |
