@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -31,4 +31,5 @@
 | [0.311.551](0.311.551%20Zusatzprotokoll%20zu%20dem%20Strafrechts%C3%BCbereinkommen%20%C3%BCber%20Korruption%20%282003%29.md) | Zusatzprotokoll vom 15. Mai 2003 zu dem Strafrechtsübereinkommen über Korruption |  | 2006-07-01 | 2015-11-12 ([AS 2015 5949](https://fedlex.data.admin.ch/eli/oc/2015/915)) |
 | [0.311.56](0.311.56%20%C3%9Cbereinkommen%20der%20Vereinten%20Nationen%20gegen%20Korruption%20%282003%29.md) | Übereinkommen vom 31. Oktober 2003 der Vereinten Nationen gegen Korruption |  | 2009-10-24 | 2014-05-08 ([AS 2014 1193](https://fedlex.data.admin.ch/eli/oc/2014/250)) |
 | [0.312.1](0.312.1%20R%C3%B6mer%20Statut%20des%20Internationalen%20Strafgerichtshofs%20%281998%29.md) | Römer Statut des Internationalen Strafgerichtshofs vom 17. Juli 1998 |  | 2002-07-01 | 2016-09-10 ([AS 2015 3825](https://fedlex.data.admin.ch/eli/oc/2015/644)) |
+| [0.312.12](0.312.12%20%C3%84nderungen%20des%20R%C3%B6mer%20Statuts%20des%20Internationalen%20Strafgerichtshofs%20betreffend%E2%80%A6%20%282010%29.md) | Änderungen des Römer Statuts vom 10. Juni 2010 des Internationalen Strafgerichtshofs betreffend die Kriegsverbrechen |  | 2016-09-10 | 2016-09-10 ([AS 2015 3833](https://fedlex.data.admin.ch/eli/oc/2015/645)) |
 | [0.312.5](0.312.5%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Entsch%C3%A4digung%20f%C3%BCr%20Opfer%20von%20Gewalttaten%20%281983%29.md) | Europäisches Übereinkommen vom 24. November 1983 über die Entschädigung für Opfer von Gewalttaten |  | 1993-01-01 | 2014-02-27 ([AS 2014 637](https://fedlex.data.admin.ch/eli/oc/2014/139)) |
