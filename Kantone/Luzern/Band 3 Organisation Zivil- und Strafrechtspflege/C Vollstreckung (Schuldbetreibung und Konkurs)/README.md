@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [293a](293a%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Geuensee%2C%20Oberkirch%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Geuensee, Oberkirch und Schenkon zu einem Betreibungskreis |  | 2016-07-03 | 2016-07-03 ([LU 2016-19](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2057/pdf_file)) |
 | [296a](296a%20Beschluss%20%C3%BCber%20die%20Vereinigung%20der%20Betreibungskreise%20Pfaffnau%20und%20Roggliswil%20zu%20einem%E2%80%A6.md) | Beschluss über die Vereinigung der Betreibungskreise Pfaffnau und Roggliswil zu einem Betreibungskreis |  | 1997-01-26 | 1997-01-26 |
 | [297a](297a%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Bildung%20der%20Betreibungskreise%20Hitzkirch%E2%80%A6%20%281998%29.md) | Beschluss über die Genehmigung der Bildung der Betreibungskreise Hitzkirch, Hochdorf-Hohenrain-Römerswil und Aesch-Altwis-Ermensee-Schongau |  | 1998-11-27 | 2008-06-22 ([LU 2008-41](https://srl.lu.ch/api/de/change_documents/file_dictionaries/727/pdf_file)) |
+| [298e](298e%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Alberswil-Ettiswil%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Alberswil-Ettiswil, Altbüron-Fischbach-Grossdietwil, Gettnau-Hergiswil-Luthern-Willisau, Ufhusen und Zell zu einem Betreibungskreis |  | 2016-09-11 | 2016-09-11 ([LU 2016-33](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2071/pdf_file)) |
