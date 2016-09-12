@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [510.10](510.10%20Bundesgesetz%20%C3%BCber%20die%20Armee%20und%20die%20Milit%C3%A4rverwaltung%20%28Milit%C3%A4rgesetz%2C%20MG%29.md) | Bundesgesetz vom 3. Februar 1995 über die Armee und die Militärverwaltung (Militärgesetz, MG) | MG | 1996-01-01 | 2016-07-01 ([AS 2016 1831](https://fedlex.data.admin.ch/eli/oc/2016/326)) |
+| [510.10](510.10%20Bundesgesetz%20%C3%BCber%20die%20Armee%20und%20die%20Milit%C3%A4rverwaltung%20%28Milit%C3%A4rgesetz%2C%20MG%29.md) | Bundesgesetz vom 3. Februar 1995 über die Armee und die Militärverwaltung (Militärgesetz, MG) | MG | 1996-01-01 | 2016-09-13 ([AS 2016 3167](https://fedlex.data.admin.ch/eli/oc/2016/530)) |
 | [510.107.0](510.107.0%20Dienstreglement%20der%20Armee%20%28DRA%29.md) | Dienstreglement der Armee vom 22. Juni 1994 (DRA) | DRA | 1995-01-01 | 2015-01-01 ([AS 2014 4341](https://fedlex.data.admin.ch/eli/oc/2014/714)) |
