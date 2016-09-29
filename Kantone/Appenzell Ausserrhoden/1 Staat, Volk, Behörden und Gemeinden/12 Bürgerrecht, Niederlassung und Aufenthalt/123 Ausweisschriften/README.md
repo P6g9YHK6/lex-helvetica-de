@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [123.1](123.1%20Verordnung%20%C3%BCber%20die%20Ausstellung%20von%20Ausweisen%20f%C3%BCr%20Schweizer%20Staatsangeh%C3%B6rige%E2%80%A6%20%28Ausweisverordnung%29.md) | Verordnung über die Ausstellung von Ausweisen für Schweizer Staatsangehörige und von Reisedokumenten für Ausländer | Ausweisverordnung | 2003-01-01 | 2012-03-01 |
+| [123.1](123.1%20Verordnung%20%C3%BCber%20die%20Ausstellung%20von%20Ausweisen%20f%C3%BCr%20Schweizer%20Staatsangeh%C3%B6rige%E2%80%A6%20%28Ausweisverordnung%29.md) | Verordnung über die Ausstellung von Ausweisen für Schweizer Staatsangehörige und von Reisedokumenten für Ausländer | Ausweisverordnung | 2003-01-01 | 2016-09-30 |
