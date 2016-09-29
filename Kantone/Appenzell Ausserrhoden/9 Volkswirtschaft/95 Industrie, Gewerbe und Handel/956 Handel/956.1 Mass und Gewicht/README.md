@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [956.11](956.11%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20das%20Messwesen.md) | Verordnung zum Bundesgesetz über das Messwesen |  | 1913-12-23 | 2008-12-01 |
+| [956.11](956.11%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20das%20Messwesen.md) | Verordnung zum Bundesgesetz über das Messwesen |  | 1913-12-23 | 2016-09-30 |
 | [956.111](956.111%20Auslagentarif%20f%C3%BCr%20Eicharbeiten.md) | Auslagentarif für Eicharbeiten |  | 2008-12-02 | 2008-12-02 |
