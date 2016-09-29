@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [824.11](824.11%20Verordnung%20%C3%BCber%20die%20Arbeitsvermittlung%20und%20die%20Arbeitslosenversicherung.md) | Verordnung über die Arbeitsvermittlung und die Arbeitslosenversicherung |  | 1999-01-01 | 2016-01-01 |
+| [824.11](824.11%20Verordnung%20%C3%BCber%20die%20Arbeitsvermittlung%20und%20die%20Arbeitslosenversicherung.md) | Verordnung über die Arbeitsvermittlung und die Arbeitslosenversicherung |  | 1999-01-01 | 2016-09-30 |
