@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [340.12](340.12%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20strafrechtlichen%20Sanktionen.md) | Verordnung über den Vollzug der strafrechtlichen Sanktionen |  | 2005-07-01 | 2016-01-01 |
+| [340.12](340.12%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20strafrechtlichen%20Sanktionen.md) | Verordnung über den Vollzug der strafrechtlichen Sanktionen |  | 2005-07-01 | 2016-10-01 |
 | [340.21](340.21%20Verordnung%20%C3%BCber%20den%20tageweisen%20Strafvollzug.md) | Verordnung über den tageweisen Strafvollzug |  | 2003-01-01 | 2007-01-01 |
 | [340.23](340.23%20Verordnung%20%C3%BCber%20die%20Vollstreckung%20der%20gemeinn%C3%BCtzigen%20Arbeit%20%28GAV%29.md) | Verordnung über die Vollstreckung der gemeinnützigen Arbeit | GAV | 2005-07-01 | 2007-07-01 |
 | [340.32](340.32%20Verordnung%20%C3%BCber%20die%20beratende%20Kommission%20f%C3%BCr%20die%20bedingte%20Strafentlassung%20und%20die%20Abkl%C3%A4rung%E2%80%A6.md) | Verordnung über die beratende Kommission für die bedingte Strafentlassung und die Abklärung der Gemeingefährlichkeit |  | 2005-07-01 | 2016-01-01 |
