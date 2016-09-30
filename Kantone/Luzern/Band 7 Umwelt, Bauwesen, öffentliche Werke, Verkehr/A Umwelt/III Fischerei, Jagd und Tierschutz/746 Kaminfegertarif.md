@@ -3,7 +3,7 @@ canton: "LU"
 nr: "746"
 title: "Kaminfegertarif"
 link: "https://www.lexfind.ch/fe/de/tol/11331"
-version_date: "2013-01-01"
+version_date: "2016-10-01"
 type: "Anderes"
 in_force_since: "1996-03-01"
 source_format: "pdf"
@@ -11,15 +11,15 @@ source_format: "pdf"
 
 # Nr. 746 Kaminfegertarif
 
-## vom 6. Februar 1996 (Stand 1. Januar 2013)
+## vom 6. Februar 1996 (Stand 1. Oktober 2016)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 75 des Gesetzes über den Feuerschutz vom 5. November 1957[^vom_6_februar_1996_stand_1_januar_2013-1], auf Antrag des Finanzdepartementes,
+gestützt auf § 75 des Gesetzes über den Feuerschutz vom 5. November 1957[^vom_6_februar_1996_stand_1_oktober_2016-1], auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_6_februar_1996_stand_1_januar_2013-1]: SRL Nr. 740 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 1996 36 
+[^vom_6_februar_1996_stand_1_oktober_2016-1]: SRL Nr. 740 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 1996 36 
 
 ### 1 Allgemeine Bestimmungen
 
@@ -133,6 +133,7 @@ Rechtsmittel
 
 | Anhang 1 | 14.11.2006 | 01.01.2007 | Inhalt geändert | G 2006 331 |
 |---|---|---|---|---|
+| Anhang 1 | 28.06.2016 | 01.10.2016 | Inhalt geändert | G 2016 124 |
 | Anhang 2 | 29.11.2011 | 01.01.2012 | Inhalt geändert | G 2011 371 |
 
 6
@@ -145,16 +146,17 @@ Rechtsmittel
 | 14.11.2006 | 01.01.2007 | Anhang 1 | Inhalt geändert | G 2006 331 |
 | 13.02.2009 | 01.03.2009 | § 13 | geändert | G 2009 55 |
 | 29.11.2011 | 01.01.2012 | Anhang 2 | Inhalt geändert | G 2011 371 |
+| 28.06.2016 | 01.10.2016 | Anhang 1 | Inhalt geändert | G 2016 124 |
 
 Anhang 1
 
-(Stand 01.01.2007)
+(Stand 01.10.2016)
 
 ## Stundenansatz und Umrechnungstabelle
 
 Der Stundenansatz exkl. MWSt. beträgt
 
-| für Meister und Gesellen für Lehrlinge | Fr. 72.– Fr. 27.– |
+| für Meister und Gesellen für Lehrlinge | Fr. 79.80 Fr. 30.00 |
 |---|---|
 
 ## Umrechnungstabelle
@@ -168,18 +170,25 @@ Lehrlinge
 
 | in Min. | in Fr. | in Min. | in Fr. | |
 |---|---|---|---|---|
-| 1 2 3 4 5 6 7 8 9 10 15 20 30 40 50 60 70 80 90 | 1.20 2.40 3.60 4.80 6.00 7.20 8.40 9.60 10.80 12.00 18.00 24.00 36.00 48.00 60.00 72.00 84.00 96.00 108.00 | 1 2 3 4 5 6 7 8 9 10 15 20 30 40 50 60 70 80 90 | 1.20 2.40 3.60 4.80 6.00 7.20 8.40 9.60 10.80 12.00 18.00 24.00 36.00 48.00 60.00 72.00 84.00 96.00 108.00 | 0.45 0.90 1.35 1.80 2.25 2.70 3.15 3.60 4.05 4.50 6.75 9.00 13.50 18.00 22.50 27.00 31.50 36.00 40.50 |
-| 100 | 120.00 | 100 | 120.00 | 45.00 |
-| 110 | 132.00 | 110 | 132.00 | 49.50 |
-| 120 | 144.00 | 120 | 144.00 | 54.00 |
-| 130 | 156.00 | 130 | 156.00 | 58.50 |
-| 140 | 168.00 | 140 | 168.00 | 63.00 |
-| 150 | 180.00 | 150 | 180.00 | 67.50 |
-| 160 | 192.00 | 160 | 192.00 | 72.00 |
-| 170 | 204.00 | 170 | 204.00 | 76.50 |
-| Arbeiten nach Vorgabezeit |  | Arbeiten nach | Aufwand |  |
-| Grundtaxe |  |  |  |  |
-| Vorgabezeit in Min. 180 190 200 210 220 230 240 | Meister, Gesellen Lehrlinge in Fr. 216.00 228.00 240.00 252.00 264.00 276.00 288.00 | Zeitaufwand in Min. 180 190 200 210 220 230 240 | Meister, Gesellen in Fr. 216.00 228.00 240.00 252.00 264.00 276.00 288.00 | 81.00 85.50 90.00 94.50 99.00 103.50 108.00 |
+| 1 2 3 4 5 6 7 8 9 10 15 | 1.33 2.66 3.99 5.32 6.65 7.98 9.31 10.64 11.97 13.30 19.95 | 1 2 3 4 5 6 7 8 9 10 15 | 1.33 2.66 3.99 5.32 6.65 7.98 9.31 10.64 11.97 13.30 19.95 | 0.50 1.00 1.50 2.00 2.50 3.00 3.50 4.00 4.50 5.00 7.50 |
+| 20 | 26.60 | 20 | 26.60 | 10.00 |
+| 30 | 39.90 | 30 | 39.90 | 15.00 |
+| 40 | 53.20 | 40 | 53.20 | 20.00 |
+| 50 | 66.50 | 50 | 66.50 | 25.00 |
+| 60 | 79.80 | 60 | 79.80 | 30.00 |
+| 70 80 90 100 110 120 130 140 150 160 170 | 93.10 106.40 119.70 133.00 146.30 159.60 172.90 186.20 199.50 212.80 226.10 | 70 80 90 100 110 120 130 140 150 160 170 | 93.10 106.40 119.70 133.00 146.30 159.60 172.90 186.20 199.50 212.80 226.10 | 35.00 40.00 45.00 50.00 55.00 60.00 65.00 70.00 75.00 80.00 85.00 |
+| Arbeiten nach Vorgabezeit | Arbeiten nach Aufwand |
+
+Grundtaxe
+
+| Vorgabezeit | Meister, Gesellen | Zeitaufwand | Meister, Gesellen |
+|---|---|---|---|
+
+Lehrlinge
+
+| in Min. | in Fr. | in Min. | in Fr. | |
+|---|---|---|---|---|
+| 180 190 200 210 220 230 240 | 239.40 252.70 266.00 279.30 292.60 305.90 319.20 | 180 190 200 210 220 230 240 | 239.40 252.70 266.00 279.30 292.60 305.90 319.20 | 90.00 95.00 100.00 105.00 110.00 115.00 120.00 |
 
 Anhang 2
 
