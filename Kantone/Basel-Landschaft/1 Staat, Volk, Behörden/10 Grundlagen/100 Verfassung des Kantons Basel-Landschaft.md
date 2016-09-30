@@ -3,7 +3,7 @@ canton: "BL"
 nr: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 link: "https://bl.clex.ch/app/de/texts_of_law/100"
-version_date: "2015-07-01"
+version_date: "2016-10-01"
 type: "Verfassung"
 adopted: "1984-05-17"
 in_force_since: "2005-06-06"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verfassung des Kantons Basel-Landschaft
 
-Vom 17.05.1984 (Stand 01.07.2015)
+Vom 17.05.1984 (Stand 01.10.2016)
 
 Das Baselbieter Volk,
 
@@ -40,11 +40,15 @@ gibt sich folgende Verfassung:[^preamble-1]
 
 ### § 3 Interkantonale und regionale Zusammenarbeit <a id="art-3"></a>
 
-<sup>1</sup> Die Behörden arbeiten zur Erfüllung von Aufgaben, die im gemeinsamen Interesse liegen, mit anderen Kantonen und mit dem benachbarten Ausland zusammen.
+<sup>1</sup> Die Behörden des Kantons Basel-Landschaft streben in der Region und der Nordwestschweiz eine Verstärkung der Zusammenarbeit an. Sie arbeiten zur Erfüllung gemeinsamer oder regionaler Aufgaben mit den Behörden anderer Kantone, – insbesondere der Kantone Basel-Stadt, Aargau, Solothurn und Jura –, der Gemeinden in der Region und des benachbarten Auslands zusammen.
 
-<sup>2</sup> Sie sind insbesondere bestrebt, mit den Behörden des Kantons Basel-Stadt Vereinbarungen abzuschliessen, gemeinsam Institutionen zu schaffen, den gegenseitigen Lastenausgleich zu ordnen und die Gesetzgebung anzugleichen.
+<sup>2</sup> Die Behörden des Kantons Basel-Landschaft sind bestrebt, mit Behörden des In- und Auslandes, der Region und insbesondere der Nordwestschweiz Vereinbarungen abzuschliessen, gemeinsam Institutionen zu schaffen, den gegenseitigen Lastenausgleich zu ordnen und die Gesetzgebung anzugleichen.
 
-<sup>3</sup> Es sind Regeln für die wirksame Zusammenarbeit der Behörden aufzustellen.
+<sup>3</sup> Die Behörden des Kantons Basel-Landschaft wirken darauf hin, für Vorhaben von regionalem, kantons- und länderübergreifendem Interesse die Unterstützung des Bundes zu erreichen.
+
+<sup>4</sup> Es sind Regeln für die wirksame Zusammenarbeit der Behörden aufzustellen. Dazu kann der Regierungsrat – gegebenenfalls auch gemeinsam mit Behörden betroffener Kantone und Gebietskörperschaften – geeignete Massnahmen ergreifen und insbesondere auch Studien in Auftrag geben, die dazu dienen, den Zusammenarbeitsauftrag gemäss den Absätzen 1 bis 3 zu simulieren.
+
+<sup>5</sup> Die demokratischen Mitwirkungsrechte sind zu gewährleisten.
 
 ### § 4 Bindung an Recht und Gesetz <a id="art-4"></a>
 
@@ -151,7 +155,7 @@ gibt sich folgende Verfassung:[^preamble-1]
 
 <sup>2</sup> Einschränkungen der Grundrechte bedürfen einer gesetzlichen Grundlage; schwerwiegende Einschränkungen müssen im Gesetz ausdrücklich vorgesehen sein. Vorbehalten bleiben Fälle ernster, unmittelbarer und offensichtlicher Gefahr.
 
-<sup>3</sup> Grundrechte von Personen, die in einem besonderen Abhängigkeitsverhältnis zum Staat stehen, dürfen zusätzlich nur soweit eingeschränkt werden, als es das besondere öffentliche Interesse erfordert, das diesem Verhältnis zugrunde liegt.
+<sup>3</sup> Grundrechte von Personen, die in einem besonderen Abhängigkeitsverhältnis zum Staat stehen, dürfen zusätzlich nur so weit eingeschränkt werden, als es das besondere öffentliche Interesse erfordert, das diesem Verhältnis zugrunde liegt.
 
 <sup>4</sup> Verhaftungen, Durchsuchungen und Beschlagnahmungen dürfen nur in den vom Gesetz vorgesehenen Fällen und Formen vorgenommen werden. Folterungen und andere menschenunwürdige Behandlungen sind in keinem Fall zulässig.
 
@@ -302,7 +306,7 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 <sup>1</sup> Auf Begehren von 1500 Stimmberechtigten werden der Volksabstimmung unterbreitet:
 
 - a. durch Verfassung oder Gesetz der fakultativen Volksabstimmung unterstellte verbindliche Planungsbeschlüsse des Landrates von grundsätzlicher Bedeutung,
-- b. Beschlüsse des Landrates über neue einmalige Ausgaben von mehr als 500'000 Franken oder über neue jährlich wiederkehrende Ausgaben von mehr als 50'000 Franken.
+- b. Beschlüsse des Landrates über neue einmalige Ausgaben von mehr als 500'000 Franken oder über neue jährlich wiederkehrende Ausgaben von mehr als 50'000 Franken,
 - c. Gesetze sowie Staatsverträge mit gesetzeswesentlichem Inhalt, die nicht der obligatorischen Volksabstimmung unterliegen.
 
 <sup>2</sup> Das Begehren ist innert acht Wochen nach der Veröffentlichung zu stellen.
@@ -602,7 +606,7 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 #### § 66 Finanzbeschlüsse <a id="art-66"></a>
 
-<sup>1</sup> Der Landrat
+<sup>1</sup> Der Landrat:
 
 - a. beschliesst unter Vorbehalt der Zuständigkeit des Volkes über neue Ausgaben,
 - b. setzt im Rahmen des Finanzplanes den jährlichen Voranschlag fest,
@@ -610,7 +614,7 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 #### § 67 Weitere Zuständigkeiten <a id="art-67"></a>
 
-<sup>1</sup> Der Landrat
+<sup>1</sup> Der Landrat:
 
 - a. genehmigt die jährlichen Amtsberichte des Regierungsrates, der kantonalen Gerichte und der selbständigen Verwaltungsbetriebe,
 - b. übt die Mitwirkungsrechte aus, die den Kantonen in der Bundesverfassung eingeräumt werden,
@@ -1394,7 +1398,7 @@ Fundstelle: GS 29.276
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2184)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3222)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1466,3 +1470,9 @@ Fundstelle: GS 29.276
 | 13.02.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.059 |
 | 10.04.2014 | 01.07.2015 | § 68 Abs. 1 | geändert | GS 2014.098 |
 | 10.04.2014 | 01.07.2015 | Anhang 1 | Inhalt geändert | GS 2014.098 |
+| 15.01.2015 | 01.10.2016 | § 3 Abs. 1 | geändert | GS 2016.053 |
+| 15.01.2015 | 01.10.2016 | § 3 Abs. 2 | geändert | GS 2016.053 |
+| 15.01.2015 | 01.10.2016 | § 3 Abs. 3 | geändert | GS 2016.053 |
+| 15.01.2015 | 01.10.2016 | § 3 Abs. 4 | eingefügt | GS 2016.053 |
+| 15.01.2015 | 01.10.2016 | § 3 Abs. 5 | eingefügt | GS 2016.053 |
+| 15.01.2015 | 01.10.2016 | Anhang 1 | Inhalt geändert | GS 2016.053 |
