@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [VIII E](VIII%20E/) | Erlasse ohne SR-Nummer | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20E/21%20Allgemeines%20und%20Organisatorisches/">VIII E/21</a> Allgemeines und Organisatorisches (4)<br>📂 <a href="VIII%20E/23%20Alterswohn-%20und%20Pflegeheime/">VIII E/23</a> Alterswohn- und Pflegeheime (1)<br>📂 <a href="VIII%20E/25%20Fonds/">VIII E/25</a> Fonds (6)</details> |
+| [VIII E](VIII%20E/) | Erlasse ohne SR-Nummer | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20E/21%20Allgemeines%20und%20Organisatorisches/">VIII E/21</a> Allgemeines und Organisatorisches (5)<br>📂 <a href="VIII%20E/23%20Alterswohn-%20und%20Pflegeheime/">VIII E/23</a> Alterswohn- und Pflegeheime (1)<br>📂 <a href="VIII%20E/25%20Fonds/">VIII E/25</a> Fonds (6)</details> |
