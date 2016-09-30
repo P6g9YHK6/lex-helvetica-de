@@ -4,7 +4,7 @@ nr: "226a"
 title: "Verordnung über die Führung des Grundbuchs mittels Informatik"
 short: "IT-Grundbuch-Verordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/226a"
-version_date: "2015-06-01"
+version_date: "2016-10-01"
 type: "Verordnung"
 adopted: "1996-12-13"
 in_force_since: "2005-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (IT-Grundbuch-Verordnung)
 
-vom 13.12.1996 (Stand 01.06.2015)
+vom 13.12.1996 (Stand 01.10.2016)
 
 Das Obergericht des Kantons Luzern,
 
@@ -42,9 +42,11 @@ beschliesst:
 
 <sup>1</sup> In einem Hilfsregister dürfen auch dinglich oder real obligatorisch berechtigte oder am Eintragungsverfahren beteiligte Personen geführt werden.
 
-## § 4 Aufnahme von Grundstücken <a id="art-4"></a>
+## § 4 Aufnahme von Grundstücken und kantonalen Rechten <a id="art-4"></a>
 
 <sup>1</sup> Das Kantonsgericht[^art_4-1] erlässt eine Weisung darüber, ob Miteigentumsanteile an Grundstücken von Ehegatten oder eingetragenen Partnern sowie an Autoabstellplätzen und dergleichen als Grundstücke im informatisierten Grundbuch aufzunehmen sind.
+
+<sup>2</sup> Das Kantonsgericht erlässt eine Weisung über die Darstellung von kantonalen Rechten im informatisierten Grundbuch.
 
 [^art_4-1]: Gemäss Änderung vom 26. März 2013, in Kraft seit dem 1. Juni 2013 (G 2013 127), wurde in den §§ 4, 6, 6a, 7 und 8 die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
 

@@ -4,7 +4,7 @@ nr: "228"
 title: "Verordnung über die Grundbuchgebühren"
 short: "Grundbuchgebührentarif, GBGT"
 link: "https://srl.lu.ch/app/de/texts_of_law/228"
-version_date: "2015-06-01"
+version_date: "2016-10-01"
 type: "Verordnung"
 adopted: "2015-05-18"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Grundbuchgebührentarif, GBGT)
 
-vom 18.05.2015 (Stand 01.06.2015)
+vom 18.05.2015 (Stand 01.10.2016)
 
 Das Kantonsgericht des Kantons Luzern,
 
@@ -172,9 +172,9 @@ beschliesst:
 
 <sup>3</sup> Ab der zweiten Mahnung wird eine Gebühr von Fr. 40.– erhoben.
 
-## § 17 Anteilmässiger Bezug <a id="art-17"></a>
+## § 17 Grundstücke in mehreren Grundbuchkreisen <a id="art-17"></a>
 
-<sup>1</sup> Befinden sich die Grundstücke in mehreren Grundbuchkreisen, sind die Gebühren anteilmässig zu beziehen.
+<sup>1</sup> Befinden sich Grundstücke in mehreren Grundbuchkreisen, werden alle Gebühren durch jenes Grundbuchamt bezogen, bei dem die Anmeldung vollzogen wird.
 
 ## § 18 Beschwerde <a id="art-18"></a>
 
