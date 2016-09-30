@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [416.1](416.1%20Stipendienverordnung.md) | Stipendienverordnung | Stipendienverordnung | 2005-01-01 | 2013-01-01 |
+| [416.1](416.1%20Stipendienverordnung.md) | Stipendienverordnung | Stipendienverordnung | 2005-01-01 | 2016-10-01 |
 | [416.3](416.3%20Gesetz%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20zur%20Harmonisierung%E2%80%A6%20%28Stipendienkonkordat%29.md) | Gesetz über den Beitritt zur Interkantonalen Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen (Stipendienkonkordat) |  | 2016-01-01 | 2016-01-01 |
