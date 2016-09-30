@@ -18,7 +18,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [850](850%20Gesetz%20%C3%BCber%20die%20Sozial-%2C%20die%20Jugend-%20und%20die%20Behindertenhilfe%20%28Sozialhilfegesetz%2C%20SHG%29.md) | Gesetz über die Sozial-, die Jugend- und die Behindertenhilfe | Sozialhilfegesetz, SHG | 2006-01-01 | 2016-01-01 ([BL 2015.071](https://bl.clex.ch/api/de/change_documents/file_dictionaries/206/pdf_file)) |
-| [850.11](850.11%20Sozialhilfeverordnung%20%28SHV%29.md) | Sozialhilfeverordnung | SHV | 2002-01-01 | 2016-01-01 ([BL 2015.072](https://bl.clex.ch/api/de/change_documents/file_dictionaries/207/pdf_file)) |
+| [850.11](850.11%20Sozialhilfeverordnung%20%28SHV%29.md) | Sozialhilfeverordnung | SHV | 2002-01-01 | 2016-10-01 ([BL 2016.038](https://bl.clex.ch/api/de/change_documents/file_dictionaries/281/pdf_file)) |
 | [850.12](850.12%20Verordnung%20%C3%BCber%20die%20Bevorschussung%20und%20die%20Vollstreckungshilfe%20f%C3%BCr%20Unterhaltsbeitr%C3%A4ge%20%28BVV%29.md) | Verordnung über die Bevorschussung und die Vollstreckungshilfe für Unterhaltsbeiträge | BVV | 2006-01-01 | 2013-01-01 |
 | [850.14](850.14%20Verordnung%20%C3%BCber%20die%20Bewilligung%20und%20Beaufsichtigung%20von%20Heimen%20%28Heimverordnung%29.md) | Verordnung über die Bewilligung und Beaufsichtigung von Heimen | Heimverordnung | 2003-07-01 | 2013-01-01 |
 | [850.15](850.15%20Verordnung%20%C3%BCber%20die%20Kinder-%20und%20Jugendhilfe.md) | Verordnung über die Kinder- und Jugendhilfe |  | 2006-01-01 | 2015-08-01 ([BL 2015.043](https://bl.clex.ch/api/de/change_documents/file_dictionaries/186/pdf_file)) |
