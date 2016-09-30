@@ -12,4 +12,4 @@
 | [142.20](142.20%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeiten%20im%20Ausl%C3%A4nderrecht%20%28VZA%29.md) | Verordnung über die Zuständigkeiten im Ausländerrecht | VZA | 2011-12-01 | 2011-12-01 |
 | [142.21](142.21%20Ausl%C3%A4nderrechtliche%20Geb%C3%BChrenordnung.md) | Ausländerrechtliche Gebührenordnung |  | 2011-01-24 | 2011-03-01 |
 | [142.31](142.31%20Verordnung%20%C3%BCber%20die%20H%C3%A4rtefallkommission.md) | Verordnung über die Härtefallkommission |  | 2009-09-01 | 2009-09-01 |
-| [142.51](142.51%20Verordnung%20%C3%BCber%20das%20elektronische%20Archiv%20des%20Migrationsamtes%20%28ELARV%29.md) | Verordnung über das elektronische Archiv des Migrationsamtes | ELARV | 2004-10-01 | 2008-10-01 |
+| [142.51](142.51%20Verordnung%20%C3%BCber%20das%20elektronische%20Archiv%20des%20Migrationsamtes%20%28ELARV%29.md) | Verordnung über das elektronische Archiv des Migrationsamtes | ELARV | 2004-10-01 | 2016-10-01 |
