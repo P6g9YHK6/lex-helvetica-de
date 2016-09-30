@@ -3,7 +3,7 @@ canton: "LU"
 nr: "682"
 title: "Verordnung über den Gebührenbezug der Luzerner Polizei"
 link: "https://srl.lu.ch/app/de/texts_of_law/682"
-version_date: "2016-01-01"
+version_date: "2016-10-01"
 type: "Verordnung"
 adopted: "2003-06-10"
 in_force_since: "2005-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über den Gebührenbezug der Luzerner Polizei
 
-vom 10.06.2003 (Stand 01.01.2016)
+vom 10.06.2003 (Stand 01.10.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -130,7 +130,8 @@ beschliesst:
   - 4. …
   - 5. …
 - e. Technische Geräte
-  - 1. Alkoholtest mit Alkoholgerät: Fr. 50.–
+  - 1. Alkoholtest mit Atemalkoholtestgerät: Fr. 50.–
+  - 1<sup>bis</sup>. Alkoholtest mit Atemalkoholmessgerät: Fr. 100.–
   - 2. …
   - 3. …
   - 4. Installation von Alarmanlagen: Fr. 70.– bis Fr. 500.–
@@ -200,6 +201,12 @@ beschliesst:
 ## § 8a Gebühr für polizeilichen Gewahrsam wegen Trunkenheit <a id="art-8a"></a>
 
 <sup>1</sup> Personen, die zu ihrer Ausnüchterung in polizeilichen Gewahrsam genommen werden, haben eine Gebühr von 300 Franken zu bezahlen.
+
+## § 8b Gebühr für Ausweisverlustmeldungen <a id="art-8b"></a>
+
+<sup>1</sup> Die Gebühr für die Entgegennahme und die Bearbeitung von Meldungen über den Verlust von Pässen und anderen Ausweisen gemäss Bundesgesetz über die Ausweise für Schweizer Staatsangehörige vom 22. Juni 2001[^art_8b-1] beträgt 20 Franken. Die Gebühr wird bei der Ausstellung des neuen Ausweises erhoben.
+
+[^art_8b-1]: SR [143.1](https://db.clex.ch/link/Bund/143.1/de)
 
 ## § 9 Auslagen <a id="art-9"></a>
 
