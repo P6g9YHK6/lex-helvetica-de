@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 130](https://img.shields.io/badge/Erlasse-130-A3261F)
+![Erlasse: 131](https://img.shields.io/badge/Erlasse-131-A3261F)
 
 ## Erlasse
 
@@ -137,4 +137,5 @@
 | [790.524](790.524%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABAmerika%C2%BB%2C%20H%C3%B6lstein.md) | Verordnung über das Naturschutzgebiet «Amerika», Hölstein |  | 2014-05-01 | 2014-05-01 |
 | [790.525](790.525%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABEggwald-Looch%C2%BB%2C%20Ramlinsburg.md) | Verordnung über das Naturschutzgebiet «Eggwald-Looch», Ramlinsburg |  | 2014-05-01 | 2014-05-01 |
 | [790.526](790.526%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABHomberg%C2%BB%2C%20L%C3%A4ufelfingen%20und%20Buckten.md) | Verordnung über das Naturschutzgebiet «Homberg», Läufelfingen und Buckten |  | 2015-03-01 | 2015-03-01 ([BL 2015.008](https://bl.clex.ch/api/de/change_documents/file_dictionaries/149/pdf_file)) |
+| [790.527](790.527%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABHelfenbergr%C3%BCttenen%C2%BB%2C%20Langenbruck.md) | Verordnung über das Naturschutzgebiet «Helfenbergrüttenen», Langenbruck |  | 2016-10-01 | 2016-10-01 ([BL 2016.039](https://bl.clex.ch/api/de/change_documents/file_dictionaries/282/pdf_file)) |
 | [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 1995-11-01 ([BL 2025.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1221/pdf_file)) |
