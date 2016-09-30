@@ -4,7 +4,7 @@ nr: "265"
 title: "Verordnung über die Kosten in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 short: "Justiz-Kostenverordnung, JusKV"
 link: "https://srl.lu.ch/app/de/texts_of_law/265"
-version_date: "2013-06-01"
+version_date: "2016-10-01"
 type: "Verordnung"
 adopted: "2013-03-26"
 in_force_since: "2004-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Justiz-Kostenverordnung, JusKV)
 
-vom 26.03.2013 (Stand 01.06.2013)
+vom 26.03.2013 (Stand 01.10.2016)
 
 Das Kantonsgericht des Kantons Luzern,
 
@@ -151,6 +151,8 @@ beschliesst:
 ###### § 13 Erstinstanzliche Verfahren <a id="art-13"></a>
 
 <sup>1</sup> In erstinstanzlichen Verfahren beträgt die Gebühr 300 bis 4000 Franken.
+
+<sup>2</sup> In Verfahren vor der Schätzungskommission gemäss Enteignungsgesetz beträgt die Gebühr 300 bis 20 000 Franken.
 
 ###### § 14 Rechtsmittelverfahren <a id="art-14"></a>
 
@@ -369,7 +371,9 @@ beschliesst:
 
 ### § 40 Inkrafttreten <a id="art-40"></a>
 
-<sup>1</sup> Die Verordnung tritt am 1. Juni 2013 in Kraft. Sie ist zu veröffentlichen.
+<sup>1</sup> Die Verordnung tritt am 1. Juni 2013 in Kraft.[^art_40-1] Sie ist zu veröffentlichen.
+
+[^art_40-1]: Nach Inkrafttreten des Gesetzes über die Schaffung des Kantonsgerichtes vom 14. Mai 2012 durch das Kantonsgericht bestätigt am 10. Juni 2013.
 
 G 2013 116
 
@@ -378,3 +382,4 @@ G 2013 116
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 26.03.2013 | 01.06.2013 | Erlass | Erstfassung | G 2013 116 |
+| 19.09.2016 | 01.10.2016 | § 13 Abs. 2 | eingefügt | G 2016-43 |
