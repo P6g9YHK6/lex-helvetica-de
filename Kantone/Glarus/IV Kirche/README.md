@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 88](https://img.shields.io/badge/Erlasse-88-A3261F)
+![Erlasse: 85](https://img.shields.io/badge/Erlasse-85-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [IV A](IV%20A%20Kirche/) | Kirche | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20A%20Kirche/IV%20A/">IV A</a>  (6)</details> |
-| [IV B](IV%20B%20Schule/) | Schule | <details><summary>47 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20B%20Schule/IV%20B/">IV B</a>  (47)</details> |
+| [IV B](IV%20B%20Schule/) | Schule | <details><summary>44 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20B%20Schule/IV%20B/">IV B</a>  (44)</details> |
 | [IV C](IV%20C%20Lehrpersonen/) | Lehrpersonen | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20C%20Lehrpersonen/IV%20C/">IV C</a>  (5)</details> |
 | [IV D](IV%20D%20Turnen%20und%20Sport/) | Turnen und Sport | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20D%20Turnen%20und%20Sport/IV%20D/">IV D</a>  (3)</details> |
 | [IV E](IV%20E%20Stipendien/) | Stipendien | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📄 <a href="IV%20E%20Stipendien/IV%20E-1-1%20Gesetz%20%C3%BCber%20die%20Ausbildungs-%20und%20Schulgeldbeitr%C3%A4ge%20%28Stipendiengesetz%29.md">IV E/1/1</a> Gesetz über die Ausbildungs- und Schulgeldbeiträge<br>📄 <a href="IV%20E%20Stipendien/IV%20E-1-3%20Verordnung%20%C3%BCber%20die%20Ausbildungs-%20und%20Schulgeldbeitr%C3%A4ge%20%28Stipendienverordnung%29.md">IV E/1/3</a> Verordnung über die Ausbildungs- und Schulgeldbeiträge<br>📄 <a href="IV%20E%20Stipendien/IV%20E-10%20Interkantonale%20Vereinbarung%20zur%20Harmonisierung%20von%20Ausbildungsbeitr%C3%A4gen.md">IV E/10</a> Interkantonale Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen<br>📄 <a href="IV%20E%20Stipendien/IV%20E-3%20Joh.%20Rudolf%20Marty-Stiftung.md">IV E/3</a> Joh. Rudolf Marty-Stiftung<br>📄 <a href="IV%20E%20Stipendien/IV%20E-5%20Verordnung%20%C3%BCber%20den%20Marty%E2%80%99schen%20Stipendienfonds.md">IV E/5</a> Verordnung über den Marty’schen Stipendienfonds<br>📄 <a href="IV%20E%20Stipendien/IV%20E-6%20Verordnung%20%C3%BCber%20den%20Stipendienfonds%20Friedrich%20Streiff-Thiriet.md">IV E/6</a> Verordnung über den Stipendienfonds Friedrich Streiff-Thiriet</details> |
