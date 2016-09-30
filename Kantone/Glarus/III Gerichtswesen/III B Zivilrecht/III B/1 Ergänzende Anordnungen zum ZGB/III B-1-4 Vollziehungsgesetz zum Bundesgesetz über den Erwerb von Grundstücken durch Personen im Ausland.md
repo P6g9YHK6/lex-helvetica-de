@@ -3,7 +3,7 @@ canton: "GL"
 nr: "III B/1/4"
 title: "Vollziehungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.1.4"
-version_date: "2009-12-01"
+version_date: "2016-10-01"
 type: "Gesetz"
 adopted: "1986-05-04"
 in_force_since: "1987-10-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Vollziehungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland
 
-Vom 04.05.1986 (Stand 01.12.2009)
+Vom 04.05.1986 (Stand 01.10.2016)
 
 (Erlassen von der Landsgemeinde am 4. Mai 1986)
 
@@ -58,7 +58,7 @@ Vom 04.05.1986 (Stand 01.12.2009)
 
 <sup>1</sup> Bewilligungsgesuche für den Erwerb von Grundstücken durch Personen im Ausland sind schriftlich und begründet bei der Bewilligungsbehörde einzureichen.
 
-<sup>2</sup> Diese ist berechtigt, die zur Beurteilung der Gesuche nötigen Aufschlüsse zu verlangen und die gemäss Artikel 24 des Bundesgesetzes festgelegte Rechts- und Amtshilfe in Anspruch zu nehmen. Ferner hat die Bewilligungsbehörde die Stellungnahme der Ortsgemeinde, in der das Grundstück liegt, einzuholen.
+<sup>2</sup> Diese ist berechtigt, die zur Beurteilung der Gesuche nötigen Aufschlüsse zu verlangen und die gemäss Artikel 24 des Bundesgesetzes festgelegte Rechts- und Amtshilfe in Anspruch zu nehmen. Ferner hat die Bewilligungsbehörde die Stellungnahme der Gemeinde, in der das Grundstück liegt, einzuholen.
 
 ### Art. 7 Grundbuch und Handelsregister <a id="art-7"></a>
 
@@ -94,7 +94,7 @@ Vom 04.05.1986 (Stand 01.12.2009)
 
 ### Art. 12 <a id="art-12"></a>
 
-<sup>1</sup> Dieses Vollziehungsgesetz tritt nach Genehmigung durch den Bundesrat in Kraft.
+<sup>1</sup> Dieses Vollziehungsgesetz ist der zuständigen Bundesbehörde zur Kenntnis zu bringen.
 
 <sup>2</sup> Auf diesen Zeitpunkt hin wird das Vollziehungsgesetz vom 6. Mai 1962 zum Bundesbeschluss vom 23. März 1961 über den Erwerb von Grundstücken durch Personen im Ausland aufgehoben.
 
@@ -102,19 +102,9 @@ Vom 04.05.1986 (Stand 01.12.2009)
 
 ### Art. A1-1
 
-<sup>1</sup> Orte, die nach Artikel 9 Absatz 3 des Bundesgesetzes zur Förderung des Fremdenverkehrs des Erwerbs von Ferienwohnungen oder von Wohneinheiten in Apparthotels durch Personen im Ausland bedürfen:
+<sup>1</sup> …
 
-- a. Elm
-- b. Matt
-- c. Engi
-- d. Linthal
-- e. Braunwald
-- f. Rüti
-- g. Luchsingen
-- h. Schwanden
-- i. Schwändi
-- k. Filzbach
-- l. Mühlehorn
+<sup>2</sup> Sämtliche Orte im Kanton Glarus bedürfen im Sinne von Artikel 1 Absatz 2 zur Förderung des Fremdenverkehrs, des Erwerbs von Ferienwohnungen oder von Wohneinheiten in Apparthotels durch Personen im Ausland.
 
 Änderungen (Anhang):
 
