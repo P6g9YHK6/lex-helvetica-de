@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -14,4 +14,5 @@
 | [851.211](851.211%20Regierungsratsbeschluss%20%C3%BCber%20die%20nach%20Krankenversicherungsgesetz%20zugelassenen%20Pflegeheime.md) | Regierungsratsbeschluss über die nach Krankenversicherungsgesetz zugelassenen Pflegeheime |  | 2006-03-21 | 2006-03-21 ([OW OGS 2006, 025 - ABl 2006, 451](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/863/pdf_file)) |
 | [851.311](851.311%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Kosten%C3%BCbernahme%20bei%20ausserkantonaler%20station%C3%A4rer%20Spitalbehandlung.md) | Ausführungsbestimmungen über die Kostenübernahme bei ausserkantonaler stationärer Spitalbehandlung |  | 1998-10-20 | 2012-01-01 ([OW OGS 2011, 022 - ABl 2011, 640](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/61/pdf_file)) |
 | [851.312](851.312%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20Kostenteiler%20zwischen%20Kanton%20und%20Krankenversicherer.md) | Ausführungsbestimmungen über den Kostenteiler zwischen Kanton und Krankenversicherer |  | 2012-01-01 | 2013-01-01 |
+| [851.352](851.352%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Zulassung%20zur%20T%C3%A4tigkeit%20zulasten%20der%20obligatorischen%E2%80%A6.md) | Ausführungsbestimmungen über die Zulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung und die Festlegung der Höchstzahlen für Ärztinnen und Ärzte im ambulanten Bereich |  | 2016-10-01 | 2016-10-01 ([OW OGS 2016, 051 - ABl 2016, 1560](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4077/pdf_file)) |
 | [851.411](851.411%20Ausf%C3%BChrungsbestimmungen%20zum%20Bundesgesetz%20%C3%BCber%20die%20Unfallversicherung.md) | Ausführungsbestimmungen zum Bundesgesetz über die Unfallversicherung |  | 1984-01-01 | 2007-08-01 ([OW OGS 2007, 026 - ABl 2007, 810](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/959/pdf_file)) |
