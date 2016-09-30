@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [312.0](312.0%20Schweizerische%20Strafprozessordnung%20%28Strafprozessordnung%2C%20StPO%29.md) | Schweizerische Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO) | StPO | 2011-01-01 | 2016-07-01 ([AS 2016 1249](https://fedlex.data.admin.ch/eli/oc/2016/249)) |
+| [312.0](312.0%20Schweizerische%20Strafprozessordnung%20%28Strafprozessordnung%2C%20StPO%29.md) | Schweizerische Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO) | StPO | 2011-01-01 | 2016-10-01 ([AS 2016 2329](https://fedlex.data.admin.ch/eli/oc/2016/380)) |
 | [312.057](312.057%20Verordnung%20%C3%BCber%20die%20Anlage%20beschlagnahmter%20Verm%C3%B6genswerte.md) | Verordnung vom 3. Dezember 2010 über die Anlage beschlagnahmter Vermögenswerte |  | 2011-01-01 | 2013-02-01 ([AS 2012 7269](https://fedlex.data.admin.ch/eli/oc/2012/887)) |
 | [312.1](312.1%20Schweizerische%20Jugendstrafprozessordnung%20%28Jugendstrafprozessordnung%2C%20JStPO%29.md) | Schweizerische Jugendstrafprozessordnung vom 20. März 2009 (Jugendstrafprozessordnung, JStPO) | JStPO | 2011-01-01 | 2015-01-01 ([AS 2014 2055](https://fedlex.data.admin.ch/eli/oc/2014/355)) |
 | [312.2](312.2%20Bundesgesetz%20%C3%BCber%20den%20ausserprozessualen%20Zeugenschutz%20%28ZeugSG%29.md) | Bundesgesetz vom 23. Dezember 2011 über den ausserprozessualen Zeugenschutz (ZeugSG) | ZeugSG | 2013-01-01 | 2013-01-01 ([AS 2012 6715](https://fedlex.data.admin.ch/eli/oc/2012/814)) |
