@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -17,7 +17,6 @@
 | [416.76](416.76%20Vereinbarung%20mit%20dem%20Schweizerischen%20Roten%20Kreuz%2C%20Sektion%20Unterwalden%2C%20%C3%BCber%20Defizitbeitr%C3%A4ge%20an%20Kurse%E2%80%A6.md) | Vereinbarung mit dem Schweizerischen Roten Kreuz, Sektion Unterwalden, über Defizitbeiträge an Kurse für die Grundpflege |  | 1994-04-21 | 1994-04-21 ([OW OGS 1995, 015 - LB XXIII, 047](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1412/pdf_file)) |
 | [416.77](416.77%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20von%20Sch%C3%BClerinnen%20und%20Sch%C3%BClern%20aus%20dem%20Kanton%20Obwalden%20in%20die%20Schule%E2%80%A6.md) | Vereinbarung über die Aufnahme von Schülerinnen und Schülern aus dem Kanton Obwalden in die Schule für Ergotherapie, Zürich |  | 2004-03-01 | 2004-03-01 ([OW OGS 2004, 028 - ABl 2004, 339](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/678/pdf_file)) |
 | [416.78](416.78%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20von%20Sch%C3%BClerinnen%20und%20Sch%C3%BClern%20aus%20dem%20Kanton%20Obwalden%20in%20die%20Schule%E2%80%A6.md) | Vereinbarung über die Aufnahme von Schülerinnen und Schülern aus dem Kanton Obwalden in die Schule für Ergotherapie, Biel |  | 2004-08-01 | 2004-08-01 ([OW OGS 2003, 042 - ABl 2003, 1240](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/626/pdf_file)) |
-| [416.79](416.79%20Kantonsratsbeschluss%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20und%20Finanzierung%E2%80%A6.md) | Kantonsratsbeschlussüber den Beitritt zur Vereinbarung über die Zusammenarbeit und Finanzierung der Hebammen-Grundausbildungen |  | 1998-11-03 | 1998-11-03 |
 | [416.88](416.88%20Vereinbarung%20%C3%BCber%20den%20Ausbau%20und%20Betrieb%20der%20Interkantonalen%20F%C3%B6rsterschule%20Maienfeld.md) | Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld |  | 1993-01-01 | 1993-01-01 ([OW OGS 1991, 071 - LB XXI, 231](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1721/pdf_file)) |
 | [416.89](416.89%20Vereinbarung%20der%20Kantone%20Obwalden%20und%20Nidwalden%20%C3%BCber%20die%20Zusammenarbeit%20im%20Bereich%20Studienberatung.md) | Vereinbarung der Kantone Obwalden und Nidwalden über die Zusammenarbeit im Bereich Studienberatung |  | 2006-01-01 | 2012-01-01 |
 | [416.90](416.90%20Verwaltungsvereinbarung%20%C3%BCber%20die%20Lehraufsicht%20f%C3%BCr%20Forstwarte.md) | Verwaltungsvereinbarung über die Lehraufsicht für Forstwarte |  | 2008-01-01 | 2008-01-01 |
