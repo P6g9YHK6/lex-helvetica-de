@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,8 @@
 | [714.125](714.125%20Spitalratsbeschluss%20%C3%BCber%20die%20Tarife%20des%20Kantonsspitals%20f%C3%BCr%20Ambulanzfahrten.md) | Spitalratsbeschluss über die Tarife des Kantonsspitals für Ambulanzfahrten |  | 2005-07-01 | 2014-08-01 |
 | [714.13](714.13%20Verordnung%20%C3%BCber%20den%20Patientenfonds%20des%20Kantonsspitals.md) | Verordnung über den Patientenfonds des Kantonsspitals |  | 1983-10-10 | 2010-04-01 |
 | [714.153](714.153%20Spitalabkommen%20%C3%BCber%20die%20Behandlung%20von%20Engelberger%20Patientinnen%E2%80%A6%20%28Spitalabkommen%20Engelberg%29.md) | Spitalabkommen über die Behandlung von Engelberger Patientinnen und Patienten im Kantonsspital Nidwalden | Spitalabkommen Engelberg | 2004-02-03 | 2004-02-03 |
+| [714.32](714.32%20Vertr%C3%A4ge%20mit%20ausserkantonalen%20Heimen%20und%20Anstalten.md) | Verträge mit ausserkantonalen Heimen und Anstalten |  | 2016-10-21 | 2016-10-21 |
 | [714.327](714.327%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20und%20Behandlung%20von%20Patienten%20aus%20dem%20Kanton%20Nidwalden%20im%20Kinder%E2%80%A6.md) | Vereinbarung über die Aufnahme und Behandlung von Patienten aus dem Kanton Nidwalden im Kinder- und Jugendpsychiatrischen Dienst des Kantons Luzern |  | 1993-01-01 | 1993-01-01 |
+| [714.34](714.34%20Vertr%C3%A4ge%20mit%20kantonalen%20Heimen%20und%20Anstalten.md) | Verträge mit kantonalen Heimen und Anstalten |  | 2016-10-21 | 2016-10-21 |
 | [714.341](714.341%20Landratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Leistungsvereinbarung%20betreffend%20F%C3%BChrung%20einer%E2%80%A6.md) | Landratsbeschluss über die Genehmigung der Leistungsvereinbarung betreffend Führung einer Spezialabteilung für Menschen mit einer Demenzerkrankung zwischen dem Kanton Nidwalden und dem Alters- und Pflegeheim Nidwalden |  | 2013-05-29 | 2013-05-29 |
 | [714.349](714.349%20Vertrag%20zwischen%20dem%20Kanton%20Nidwalden%20und%20der%20Stiftung%20Behinderten-Wohnheim%20Nidwalden%20betreffend%E2%80%A6.md) | Vertrag zwischen dem Kanton Nidwalden und der Stiftung Behinderten-Wohnheim Nidwalden betreffend die Leistung von Betriebskostenbeiträgen für die Betreuung von Hilfebedürftigen aus Nidwalden |  | 1989-08-01 | 1989-08-01 |
