@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -30,6 +30,5 @@
 | [916.443.111](916.443.111%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Tieren%20und%20Tierprodukten%E2%80%A6%20%28EDAV-EU-EDI%29.md) | Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen sowie Nordirland (EDAV-EU-EDI) | EDAV-EU-EDI | 2016-01-01 | 2016-08-27 ([AS 2016 2987](https://fedlex.data.admin.ch/eli/oc/2016/501)) |
 | [916.443.112](916.443.112%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Dermatitis%20nodularis%E2%80%A6.md) | Verordnung des BLV vom 20. Juli 2016 über Massnahmen zur Verhinderung der Einschleppung der Dermatitis nodularis (<i>Lumpy skin disease</i>) aus Bulgarien und Griechenland |  | 2016-07-22 | 2016-08-09 ([AS 2016 2811](https://fedlex.data.admin.ch/eli/oc/2016/456)) |
 | [916.443.112.349](916.443.112.349%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Avi%C3%A4ren%20Influenza%20aus%E2%80%A6.md) | Verordnung des BLV vom 5. Januar 2016 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus Frankreich |  | 2016-01-07 | 2016-02-27 ([AS 2016 629](https://fedlex.data.admin.ch/eli/oc/2016/120)) |
-| [916.443.114.54](916.443.114.54%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Avi%C3%A4ren%20Influenza%20aus%E2%80%A6.md) | Verordnung des BLV vom 12. Mai 2016 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus Italien |  | 2016-05-14 | 2016-05-14 ([AS 2016 1361](https://fedlex.data.admin.ch/eli/oc/2016/268)) |
 | [916.443.14](916.443.14%20Verordnung%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Heimtieren%20%28EDAV-Ht%29.md) | Verordnung vom 28. November 2014 über die Ein-, Durch- und Ausfuhr von Heimtieren (EDAV-Ht) | EDAV-Ht | 2014-12-29 | 2016-09-01 ([AS 2016 2273](https://fedlex.data.admin.ch/eli/oc/2016/364)) |
 | [916.472](916.472%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Bundesamtes%20f%C3%BCr%20Lebensmittelsicherheit%E2%80%A6%20%28Geb%C3%BChrenverordnung%20BLV%29.md) | Verordnung vom 30. Oktober 1985 über die Gebühren des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (Gebührenverordnung BLV) |  | 1986-01-01 | 2016-01-01 ([AS 2015 5201](https://fedlex.data.admin.ch/eli/oc/2015/843)) |
