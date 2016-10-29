@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [214.200](214.200%20Verordnung%20%C3%BCber%20die%20Behandlung%20von%20Fundsachen%20%28Fundsachenverordnung%29.md) | Verordnung über die Behandlung von Fundsachen | Fundsachenverordnung | 1985-04-25 | 2015-12-20 ([BS 2015-122](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/145/pdf_file)) |
+| [214.200](214.200%20Verordnung%20%C3%BCber%20die%20Behandlung%20von%20Fundsachen%20%28Fundsachenverordnung%29.md) | Verordnung über die Behandlung von Fundsachen | Fundsachenverordnung | 1985-04-25 | 2016-10-30 ([BS 2016-099](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/252/pdf_file)) |
 | [214.300](214.300%20Geoinformationsgesetz%20%28KGeoIG%29.md) | Geoinformationsgesetz | KGeoIG | 2001-07-15 | 2012-09-01 |
 | [214.305](214.305%20Geoinformationsverordnung%20%28KGeoIV%29.md) | Geoinformationsverordnung | KGeoIV | 2012-09-01 | 2016-10-01 ([BS 2016-088](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/243/pdf_file)) |
 | [214.310](214.310%20Verordnung%20%C3%BCber%20das%20Grundbuch%20%28VOGB%29.md) | Verordnung über das Grundbuch | VOGB | 2004-04-15 | 2013-12-08 |
