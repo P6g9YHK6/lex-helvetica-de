@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 49](https://img.shields.io/badge/Erlasse-49-A3261F)
+![Erlasse: 50](https://img.shields.io/badge/Erlasse-50-A3261F)
 
 ## Bereiche
 
@@ -17,6 +17,7 @@
 | [0.353.1](0.353.1%20Europ%C3%A4isches%20Auslieferungs%C3%BCbereinkommen%20%281957%29.md) | Europäisches Auslieferungsübereinkommen vom 13. Dezember 1957 |  | 1967-03-20 | 2016-11-01 ([AS 1967 805](https://fedlex.data.admin.ch/eli/oc/1967/805_845_839)) |
 | [0.353.11](0.353.11%20Zusatzprotokoll%20zum%20Europ%C3%A4ischen%20Auslieferungs%C3%BCbereinkommen%20%281975%29.md) | Zusatzprotokoll vom 15. Oktober 1975 zum Europäischen Auslieferungsübereinkommen |  | 1985-06-09 | 2013-05-13 ([AS 2013 1551](https://fedlex.data.admin.ch/eli/oc/2013/360)) |
 | [0.353.12](0.353.12%20Zweites%20Zusatzprotokoll%20zum%20Europ%C3%A4ischen%20Auslieferungs%C3%BCbereinkommen%20%281978%29.md) | Zweites Zusatzprotokoll vom 17. März 1978 zum Europäischen Auslieferungsübereinkommen |  | 1985-06-09 | 2012-08-08 ([AS 2012 4499](https://fedlex.data.admin.ch/eli/oc/2012/531)) |
+| [0.353.13](0.353.13%20Drittes%20Zusatzprotokoll%20zum%20Europ%C3%A4ischen%20Auslieferungs%C3%BCbereinkommen%20%282010%29.md) | Drittes Zusatzprotokoll vom 10. November 2010 zum Europäischen Auslieferungsübereinkommen |  | 2016-11-01 | 2016-11-01 ([AS 2016 3583](https://fedlex.data.admin.ch/eli/oc/2016/606)) |
 | [0.353.21](0.353.21%20Internationales%20%C3%9Cbereinkommen%20zur%20Bek%C3%A4mpfung%20terroristischer%20Bombenanschl%C3%A4ge%20%281997%29.md) | Internationales Übereinkommen vom 15. Dezember 1997 zur Bekämpfung terroristischer Bombenanschläge |  | 2003-10-23 | 2016-07-01 ([AS 2016 2551](https://fedlex.data.admin.ch/eli/oc/2016/400)) |
 | [0.353.22](0.353.22%20Internationales%20%C3%9Cbereinkommen%20zur%20Bek%C3%A4mpfung%20der%20Finanzierung%20des%20Terrorismus%20%281999%29.md) | Internationales Übereinkommen vom 9. Dezember 1999 zur Bekämpfung der Finanzierung des Terrorismus (mit Anlage) |  | 2003-10-23 | 2016-08-17 ([AS 2016 3093](https://fedlex.data.admin.ch/eli/oc/2016/517)) |
 | [0.353.23](0.353.23%20Internationales%20%C3%9Cbereinkommen%20zur%20Bek%C3%A4mpfung%20nuklearterroristischer%20Handlungen%20%282005%29.md) | Internationales Übereinkommen vom 13. April 2005 zur Bekämpfung nuklearterroristischer Handlungen |  | 2008-11-14 | 2016-08-25 ([AS 2016 3095](https://fedlex.data.admin.ch/eli/oc/2016/518)) |
