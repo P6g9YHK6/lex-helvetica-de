@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [131.11](131.11%20Reglement%20des%20Kantonsgerichts%20betreffend%20seine%20Organisation%20und%20seine%20Arbeitsweise%20%28RKG%29.md) | Reglement des Kantonsgerichts betreffend seine Organisation und seine Arbeitsweise | RKG | 1992-01-01 | 2016-01-01 ([FR 2016_008](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4467/pdf_file)) |
+| [131.11](131.11%20Reglement%20des%20Kantonsgerichts%20betreffend%20seine%20Organisation%20und%20seine%20Arbeitsweise%20%28RKG%29.md) | Reglement des Kantonsgerichts betreffend seine Organisation und seine Arbeitsweise | RKG | 1992-01-01 | 2016-11-01 ([FR 2017_039](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4899/pdf_file)) |
