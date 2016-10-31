@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [10.1412](10.1412%20Reglement%20%C3%BCber%20die%20Inspektorate%20der%20Volksschulen.md) | Reglement über die Inspektorate der Volksschulen |  | 1986-01-01 | 1986-01-01 |
 | [10.1421](10.1421%20Reglement%20%C3%BCber%20den%20Schulmedizinischen%20Dienst.md) | Reglement über den Schulmedizinischen Dienst |  | 1999-08-01 | 2015-08-01 |
 | [10.1447](10.1447%20Reglement%20%C3%BCber%20die%20Schulleitung.md) | Reglement über die Schulleitung |  | 2001-01-01 | 2008-01-01 |
 | [10.1451](10.1451%20Vorschriften%20%C3%BCber%20die%20Erziehung%20und%20F%C3%B6rderung%20der%20Volkssch%C3%BCler.md) | Vorschriften über die Erziehung und Förderung der Volksschüler |  | 2004-08-01 | 2004-08-01 |
