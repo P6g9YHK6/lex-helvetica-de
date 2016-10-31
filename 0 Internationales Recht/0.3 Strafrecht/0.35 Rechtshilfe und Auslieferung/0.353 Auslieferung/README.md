@@ -14,7 +14,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [0.353.1](0.353.1%20Europ%C3%A4isches%20Auslieferungs%C3%BCbereinkommen%20%281957%29.md) | Europäisches Auslieferungsübereinkommen vom 13. Dezember 1957 |  | 1967-03-20 | 2013-05-13 ([AS 2013 1481](https://fedlex.data.admin.ch/eli/oc/2013/346)) |
+| [0.353.1](0.353.1%20Europ%C3%A4isches%20Auslieferungs%C3%BCbereinkommen%20%281957%29.md) | Europäisches Auslieferungsübereinkommen vom 13. Dezember 1957 |  | 1967-03-20 | 2016-11-01 ([AS 1967 805](https://fedlex.data.admin.ch/eli/oc/1967/805_845_839)) |
 | [0.353.11](0.353.11%20Zusatzprotokoll%20zum%20Europ%C3%A4ischen%20Auslieferungs%C3%BCbereinkommen%20%281975%29.md) | Zusatzprotokoll vom 15. Oktober 1975 zum Europäischen Auslieferungsübereinkommen |  | 1985-06-09 | 2013-05-13 ([AS 2013 1551](https://fedlex.data.admin.ch/eli/oc/2013/360)) |
 | [0.353.12](0.353.12%20Zweites%20Zusatzprotokoll%20zum%20Europ%C3%A4ischen%20Auslieferungs%C3%BCbereinkommen%20%281978%29.md) | Zweites Zusatzprotokoll vom 17. März 1978 zum Europäischen Auslieferungsübereinkommen |  | 1985-06-09 | 2012-08-08 ([AS 2012 4499](https://fedlex.data.admin.ch/eli/oc/2012/531)) |
 | [0.353.21](0.353.21%20Internationales%20%C3%9Cbereinkommen%20zur%20Bek%C3%A4mpfung%20terroristischer%20Bombenanschl%C3%A4ge%20%281997%29.md) | Internationales Übereinkommen vom 15. Dezember 1997 zur Bekämpfung terroristischer Bombenanschläge |  | 2003-10-23 | 2016-07-01 ([AS 2016 2551](https://fedlex.data.admin.ch/eli/oc/2016/400)) |
