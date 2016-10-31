@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -17,7 +17,6 @@
 | [0.360.349.1](0.360.349.1%20Abkommen%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20die%20grenz%C3%BCberschreitende%E2%80%A6%20%282007%29.md) | Abkommen vom 9. Oktober 2007 zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die grenzüberschreitende Zusammenarbeit in Justiz-, Polizei- und Zollsachen (mit Anhängen) |  | 2009-07-01 | 2009-07-01 ([AS 2009 3661](https://fedlex.data.admin.ch/eli/oc/2009/459)) |
 | [0.360.349.11](0.360.349.11%20Zusatzprotokoll%20zum%20Abkommen%20mit%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20die%20grenz%C3%BCberschreitende%E2%80%A6%20%282002%29.md) | Zusatzprotokoll vom 28. Januar 2002 zum Abkommen vom 11. Mai 1998 zwischen dem Schweizerischen Bundesrat und der Französischen Republik über die grenzüberschreitende Zusammenarbeit in Justiz-, Polizei und Zollsachen |  | 2002-01-28 | 2002-01-28 ([AS 2003 1202](https://fedlex.data.admin.ch/eli/oc/2003/210)) |
 | [0.360.418.1](0.360.418.1%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Ungarn%20%C3%BCber%20die%20Zusammenarbeit%20bei%20der%20Bek%C3%A4mpfung%E2%80%A6%20%281999%29.md) | Abkommen vom 5. Februar 1999 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Ungarn über die Zusammenarbeit bei der Bekämpfung der Kriminalität |  | 2001-10-14 | 2001-10-14 ([AS 2003 1900](https://fedlex.data.admin.ch/eli/oc/2003/286)) |
-| [0.360.454.1](0.360.454.1%20Abkommen%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20die%20Zusammenarbeit%20der%20Polizei-%20und%20Zollbeh%C3%B6rden%20%281998%29.md) | Abkommen vom 10. September 1998 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Zusammenarbeit der Polizei- und Zollbehörden |  | 2000-05-01 | 2000-05-01 ([AS 2001 1524](https://fedlex.data.admin.ch/eli/oc/2001/224)) |
 | [0.360.454.1](0.360.454.1%20Abkommen%20mit%20der%20Regierung%20der%20Italienischen%20Republik%20%C3%BCber%20die%20Zusammenarbeit%20der%20Polizei%E2%80%A6%20%282013%29.md) | Abkommen vom 14. Oktober 2013 zwischen dem Schweizerischen Bundesrat und der Regierung der Italienischen Republik über die Zusammenarbeit der Polizei- und Zollbehörden |  | 2016-11-01 | 2016-11-01 ([AS 2016 3601](https://fedlex.data.admin.ch/eli/oc/2016/608)) |
 | [0.360.454.11](0.360.454.11%20Protokoll%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20die%20Errichtung%20gemeinsamer%20Zentren%20f%C3%BCr%20Polizei%E2%80%A6%20%282002%29.md) | Protokoll vom 17. September 2002 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Errichtung gemeinsamer Zentren für Polizei- und Zollzusammenarbeit |  | 2004-02-01 | 2004-02-01 ([AS 2004 1133](https://fedlex.data.admin.ch/eli/oc/2004/132)) |
 | [0.360.454.12](0.360.454.12%20Durchf%C3%BChrungsabkommen%20mit%20Italien%20%C3%BCber%20kontrollierte%20grenz%C3%BCberschreitende%20Lieferungen%20%282009%29.md) | Durchführungsabkommen vom 17. November 2009 zwischen der Schweiz und Italien über kontrollierte grenzüberschreitende Lieferungen |  | 2009-11-17 | 2009-11-17 ([AS 2010 473](https://fedlex.data.admin.ch/eli/oc/2010/64)) |
