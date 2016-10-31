@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [122.70.18](122.70.18%20Verordnung%20%C3%BCber%20den%20Unterst%C3%BCtzungsbeitrag%20an%20die%20Personalverb%C3%A4nde.md) | Verordnung über den Unterstützungsbeitrag an die Personalverbände |  | 2007-01-01 | 2007-01-01 ([FR 2006_168](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2135/pdf_file)) |
 | [122.70.22](122.70.22%20Reglement%20%C3%BCber%20die%20Rechtsmittel%20im%20Bereiche%20der%20periodischen%20Qualifikation%20des%20Staatspersonals.md) | Reglement über die Rechtsmittel im Bereiche der periodischen Qualifikation des Staatspersonals |  | 2003-01-01 | 2003-01-01 |
 | [122.70.43](122.70.43%20Beschluss%20%C3%BCber%20die%20Anstellung%20invalider%20Personen%20%28WEV%29.md) | Beschluss über die Anstellung invalider Personen | WEV | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [122.70.51](122.70.51%20Richtlinie%20zum%20Telefonverzeichnis%20der%20Mitarbeiterinnen%20und%20Mitarbeiter%20des%20Staates.md) | Richtlinie zum Telefonverzeichnis der Mitarbeiterinnen und Mitarbeiter des Staates |  | 2016-11-01 | 2016-11-01 ([FR 2016_130](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4723/pdf_file)) |
 | [122.70.72](122.70.72%20Verordnung%20%C3%BCber%20Massnahmen%20f%C3%BCr%20mehr%20Praktikumspl%C3%A4tze%20in%20der%20Kantonsverwaltung%E2%80%A6.md) | Verordnung über Massnahmen für mehr Praktikumsplätze in der Kantonsverwaltung und für die Integration von jungen Stellensuchenden in die Arbeitswelt |  | 2005-02-01 | 2009-09-01 ([FR 2009_094](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/591/pdf_file)) |
 | [122.70.83](122.70.83%20Verordnung%20%C3%BCber%20die%20Pensionierung%20der%20Beamtinnen%20und%20Beamten%20mit%20Polizeibefugnissen.md) | Verordnung über die Pensionierung der Beamtinnen und Beamten mit Polizeibefugnissen |  | 2012-01-01 | 2012-01-01 ([FR 2011_134](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3279/pdf_file)) |
 | [122.70.9](122.70.9%20Besondere%20Bestimmungen%20f%C3%BCr%20das%20Personal%20gewisser%20Dienstzweige%20und%20Anstalten%2C%20siehe%E2%80%A6.md) | Besondere Bestimmungen für das Personal gewisser Dienstzweige und Anstalten, siehe die entsprechenden Teile |  | 2006-05-12 | 2006-05-12 |
