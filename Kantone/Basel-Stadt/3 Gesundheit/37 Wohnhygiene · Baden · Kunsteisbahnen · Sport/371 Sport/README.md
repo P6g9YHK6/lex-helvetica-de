@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [371.100](371.100%20Sportgesetz.md) | Sportgesetz |  | 2011-07-03 | 2011-07-03 |
+| [371.100](371.100%20Sportgesetz.md) | Sportgesetz |  | 2011-07-03 | 2016-11-06 ([BS 2016-081](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/258/pdf_file)) |
