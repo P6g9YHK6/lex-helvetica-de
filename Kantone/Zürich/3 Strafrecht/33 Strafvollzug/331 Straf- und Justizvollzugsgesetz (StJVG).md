@@ -4,7 +4,7 @@ nr: "331"
 title: "Straf- und Justizvollzugsgesetz"
 short: "StJVG"
 link: "https://www.lexfind.ch/fe/de/tol/22445"
-version_date: "2016-07-01"
+version_date: "2016-11-07"
 type: "Gesetz"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -167,9 +167,15 @@ Der Regierungsrat regelt unter Vorbehalt von §§ 92 und 170 Abs. 4 GOG<sup>5<
 
 #### b. Massnahmen im Sinne von
 
+##### Art. 68 ff. StGB <a id="art-68"></a>
+
+#### c. Landesverweisungen
+
 ##### § 16. <a id="art-16"></a>
 
 Das Gericht, das eine Massnahme im Sinne von Art. 68–73 StGB<sup>6</sup> verhängt, ist für deren Vollzug zuständig.
+
+§ 16 a.<sup>16</sup>    Die für das Ausländerrecht zuständige Direktion des Regierungsrates vollzieht die Landesverweisungen. Ihr obliegen die in diesem Zusammenhang anfallenden Aufgaben und Entscheide.
 
 ##### Übertragung von Vollzugsaufgaben an Private
 
@@ -632,3 +638,5 @@ Mit Inkrafttreten dieses Gesetzes wird das Gesetz über das kantonale Strafrecht
 <sup>14</sup> Eingefügt durch G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-11- 15). In Kraft seit 1. Juli 2016.
 
 <sup>15</sup> Fassung gemäss G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-11- 15). In Kraft seit 1. Juli 2016.
+
+<sup>16</sup> Eingefügt durch G vom 7. November 2016 (OS 71, 459; ABl 2016-06-24). In Kraft seit 7. November 2016 (ABl 2016-11-18).
