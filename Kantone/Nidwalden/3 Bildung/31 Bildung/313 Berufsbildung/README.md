@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Bereiche
 
@@ -28,4 +28,3 @@
 | [313.24_Anhang](313.24_Anhang%20Interkantonale%20Vereinbarung%E2%80%A6%20%28Anhang%20-%20Schuljahr%202018-2019%2C%20Berufsfachschulvereinbarung%2C%20BFSV%29.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Anhang: Schuljahr 2018/2019) | Berufsfachschulvereinbarung, BFSV | 2007-08-01 | 2016-08-01 |
 | [313.52_Anhang](313.52_Anhang%20Interkantonale%20Fachschulvereinbarung%20%28Anhang%20-%20Liste%20der%20Vereinbarungskantone%2C%20FSV%29.md) | Interkantonale Fachschulvereinbarung (Anhang: Liste der Vereinbarungskantone) | FSV | 2001-06-06 | 2001-06-06 |
 | [313.71_Anhang](313.71_Anhang%20Vereinbarung%20der%20Innerschweizer%20Kantone%20%C3%BCber%20Ausbildungen%20f%C3%BCr%20Berufe%20des%20Gesundheitswesens%20%28Anhang%29.md) | Vereinbarung der Innerschweizer Kantone über Ausbildungen für Berufe des Gesundheitswesens (Anhang) |  | 2005-06-28 | 2011-01-01 |
-| [313.72_Anhang](313.72_Anhang%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20und%20Finanzierung%20der%20Hebammen-Grundausbildungen%20%28Anhang%29.md) | Vereinbarung über die Zusammenarbeit und Finanzierung der Hebammen-Grundausbildungen (Anhang) |  | 1999-02-03 | 1999-02-03 |
