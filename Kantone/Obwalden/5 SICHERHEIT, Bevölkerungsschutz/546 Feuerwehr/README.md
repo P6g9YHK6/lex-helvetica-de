@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,5 +12,4 @@
 | [546.111](546.111%20Ausf%C3%BChrungsbestimmungen%20zum%20Feuerwehrgesetz%20%28AB%20FeWG%29.md) | Ausführungsbestimmungen zum Feuerwehrgesetz | AB FeWG | 2005-01-01 | 2013-01-01 ([OW OGS 2012, 059 - ABl 2012, 1994](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3816/pdf_file)) |
 | [546.112](546.112%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20St%C3%BCtzpunktaufgaben%20der%20Feuerwehr%20der%20Gemeinde%20Sarnen.md) | Ausführungsbestimmungen über die Stützpunktaufgaben der Feuerwehr der Gemeinde Sarnen |  | 2004-01-01 | 2009-01-01 ([OW OGS 2008, 103 - ABl 2008, 2004](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1131/pdf_file)) |
 | [546.113](546.113%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20St%C3%BCtzpunktaufgaben%20der%20Feuerwehr%20der%20Gemeinde%20Engelberg.md) | Ausführungsbestimmungen über die Stützpunktaufgaben der Feuerwehr der Gemeinde Engelberg |  | 2004-01-01 | 2009-01-01 |
-| [546.114](546.114%20Kaminfegertarif.md) | Kaminfegertarif |  | 2009-01-01 | 2009-01-01 |
 | [546.211](546.211%20Kaminfegertarif.md) | Kaminfegertarif |  | 2009-01-01 | 2009-01-01 ([OW OGS 2008, 103 - ABl 2008, 2004](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1131/pdf_file)) |
