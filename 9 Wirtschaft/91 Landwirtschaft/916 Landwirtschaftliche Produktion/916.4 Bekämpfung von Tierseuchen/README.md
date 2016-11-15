@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Erlasse
 
@@ -21,6 +21,7 @@
 | [916.408](916.408%20Verordnung%20%C3%BCber%20die%20Informationssysteme%20f%C3%BCr%20den%20%C3%B6ffentlichen%20Veterin%C3%A4rdienst%20%28ISVet-V%29.md) | Verordnung vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst (ISVet-V) | ISVet-V | 2014-07-01 | 2015-12-01 ([AS 2015 4269](https://fedlex.data.admin.ch/eli/oc/2015/717)) |
 | [916.441.22](916.441.22%20Verordnung%20%C3%BCber%20die%20Entsorgung%20von%20tierischen%20Nebenprodukten%20%28VTNP%29.md) | Verordnung über die Entsorgung von tierischen Nebenprodukten (VTNP) | VTNP | 2011-07-01 | 2016-01-01 ([AS 2015 4791](https://fedlex.data.admin.ch/eli/oc/2015/786)) |
 | [916.443.10](916.443.10%20Verordnung%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Tieren%20und%20Tierprodukten%20im%20Verkehr%E2%80%A6%20%28EDAV-DS%29.md) | Verordnung vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS) | EDAV-DS | 2016-01-01 | 2016-07-01 ([AS 2015 5201](https://fedlex.data.admin.ch/eli/oc/2015/843)) |
+| [916.443.102.6](916.443.102.6%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Gefl%C3%BCgelpest%20aus%20Ungarn.md) | Verordnung des BLV vom 14. November 2016 über Massnahmen zur Verhinderung der Einschleppung der Geflügelpest aus Ungarn |  | 2016-11-16 | 2016-11-16 ([AS 2016 3877](https://fedlex.data.admin.ch/eli/oc/2016/658)) |
 | [916.443.105](916.443.105%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Bek%C3%A4mpfung%20der%20infekti%C3%B6sen%20An%C3%A4mie%20der%20Einhufer%20bei%20Equiden%E2%80%A6.md) | Verordnung des BLV vom 13. September 2010 über Massnahmen zur Bekämpfung der infektiösen Anämie der Einhufer bei Equiden aus Rumänien |  | 2010-10-01 | 2013-07-01 ([AS 2013 2127](https://fedlex.data.admin.ch/eli/oc/2013/452)) |
 | [916.443.105.3](916.443.105.3%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20des%20Kleinen%20Beutenk%C3%A4fers%20aus%E2%80%A6.md) | Verordnung des BLV vom 15. Januar 2015 über Massnahmen zur Verhinderung der Einschleppung des Kleinen Beutenkäfers aus Italien |  | 2015-01-16 | 2015-01-16 ([AS 2015 329](https://fedlex.data.admin.ch/eli/oc/2015/40)) |
 | [916.443.106](916.443.106%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Tieren%20und%20Tierprodukten%E2%80%A6%20%28EDAV-DS-EDI%29.md) | Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI) | EDAV-DS-EDI | 2016-01-01 | 2016-11-06 ([AS 2016 3697](https://fedlex.data.admin.ch/eli/oc/2016/622)) |
