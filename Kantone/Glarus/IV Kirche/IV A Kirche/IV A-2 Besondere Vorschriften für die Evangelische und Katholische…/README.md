@@ -8,4 +8,4 @@
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [IV A/21](IV%20A-21%20Evangelische%20Kirche/) | Evangelische Kirche | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="IV%20A-21%20Evangelische%20Kirche/IV%20A-21-1%20Kirchenordnung%20f%C3%BCr%20die%20Evangelisch%20Reformierte%20Landeskirche%20des%20Kantons%20Glarus.md">IV A/21/1</a> Kirchenordnung für die Evangelisch Reformierte Landeskirche des Kantons Glarus<br>📄 <a href="IV%20A-21%20Evangelische%20Kirche/IV%20A-21-2%20Gesch%C3%A4ftsreglement%20der%20Synode.md">IV A/21/2</a> Geschäftsreglement der Synode</details> |
+| [IV A/21](IV%20A-21%20Evangelische%20Kirche/) | Evangelische Kirche | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="IV%20A-21%20Evangelische%20Kirche/IV%20A-21-1%20Kirchenordnung%20f%C3%BCr%20die%20Evangelisch-Reformierte%20Landeskirche%20des%20Kantons%20Glarus.md">IV A/21/1</a> Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus<br>📄 <a href="IV%20A-21%20Evangelische%20Kirche/IV%20A-21-2%20Gesch%C3%A4ftsreglement%20der%20Synode.md">IV A/21/2</a> Geschäftsreglement der Synode</details> |
