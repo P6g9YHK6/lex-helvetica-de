@@ -4,7 +4,7 @@ nr: "520b"
 title: "Statut der Hochschule Luzern, FH Zentralschweiz"
 short: "FHZ-Statut"
 link: "https://srl.lu.ch/app/de/texts_of_law/520b"
-version_date: "2014-09-01"
+version_date: "2016-11-24"
 type: "Anderes"
 adopted: "2021-08-26"
 in_force_since: "2001-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 520b Statut der Hochschule Luzern, FH Zentralschweiz (FHZ-Statut) 
 
-## vom 7. Juni 2013* (Stand 1. September 2014)
+## vom 7. Juni 2013* (Stand 24. November 2016)
 
 Der Fachhochschulrat,
 
-gestützt auf die Artikel 11 Absatz 3, 14 Absatz 1, 22 Unterabsätze c und k und 23 Absatz 2 der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 2011[^vom_7_juni_2013_stand_1_september_2014-1],
+gestützt auf die Artikel 11 Absatz 3, 14 Absatz 1, 22 Unterabsätze c und k und 23 Absatz 2 der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 2011[^vom_7_juni_2013_stand_24_november_2016-1],
 
 beschliesst:
 
-[^vom_7_juni_2013_stand_1_september_2014-1]: SRL Nr. 520
+[^vom_7_juni_2013_stand_24_november_2016-1]: SRL Nr. 520
 
 ## I. Allgemeines
 
@@ -135,9 +135,11 @@ Leitung Marketing und Kommunikation Die Leiterin oder der Leiter Marketing und K
 
 ### Art. 17 <a id="art-17"></a>
 
-Departemente der Hochschule Luzern Im Zentrum der Leistungserbringung der Hochschule Luzern stehen ihre fachorientierten Departemente, nämlich a. Hochschule Luzern - Technik und Architektur, b. Hochschule Luzern - Wirtschaft, c. Hochschule Luzern - Soziale Arbeit, 6
+Departemente der Hochschule Luzern Im Zentrum der Leistungserbringung der Hochschule Luzern stehen ihre fachorientierten Departemente, nämlich a. Hochschule Luzern - Technik und Architektur, b. Hochschule Luzern - Wirtschaft, 6
 
-d. Hochschule Luzern - Design und Kunst, e. Hochschule Luzern - Musik.
+b<sup>bis</sup>. Hochschule Luzern - Informatik,[^art_17-1] c. Hochschule Luzern - Soziale Arbeit, d. Hochschule Luzern - Design und Kunst, e. Hochschule Luzern - Musik.
+
+[^art_17-1]: Eingefügt durch Änderung vom 24. November 2016, in Kraft seit dem 24. November 2016 (G 2016 329). 
 
 ### Art. 18 Organisation <a id="art-18"></a>
 
@@ -287,15 +289,18 @@ Rechte und Pflichten Der Fachhochschulrat regelt im Statut die Information und d
 
 <sup>1</sup> Der Studierendenrat vertritt die Anliegen und Interessen aller Studierenden der Hochschule Luzern im Rahmen der Gesamthochschule.
 
-<sup>2</sup> Der Studierendenrat setzt sich aus fünf Mitgliedern zusammen, nämlich den Delegierten der Studierendenvertretungen der Departemente. Der Studierendenrat organisiert sich unter Berücksichtigung der Mitwirkungsstandards der Hochschule Luzern sowie des Diversity-Grundsatzes selber.
+<sup>2</sup> Der Studierendenrat setzt sich aus sechs Mitgliedern zusammen, nämlich den Delegierten der Studierendenvertretungen der Departemente. Der Studierendenrat organisiert sich unter Berücksichtigung der Mitwirkungsstandards der Hochschule Luzern sowie des Diversity-Grundsatzes selber.[^art_39-1]
+
+[^art_39-1]: Fassung gemäss Änderung vom 24. November 2016, in Kraft seit dem 24. November 2016 (G 2016 329). 
 
 ### Art. 40 Studierendenvertretungen <a id="art-40"></a>
 
-<sup>1</sup> Die Studierendenvertretungen setzen sich für die Anliegen und Interessen der Studierenden in den jeweiligen Departementen Wirtschaft, Technik und Architektur, Design und Kunst, Soziale Arbeit und Musik ein.
+<sup>1</sup> Die Studierendenvertretungen setzen sich für die Anliegen und Interessen der Studierenden in den jeweiligen Departementen Technik und Architektur, Wirtschaft, Informatik, Soziale Arbeit, Design und Kunst und Musik ein.[^art_40-1] 13
 
-<sup>2</sup> Pro Departement wird je eine Studierendenvertretung gewählt, die sich aus mindestens drei Vertreterinnen und Vertretern aller Studierenden zusammensetzt. Im Übrigen organisieren sich die Studierendenvertretungen unter Berücksichtigung der Mitwirkungsstandards der Hochschule Luzern selber.[^art_40-1] 13
+<sup>2</sup> Pro Departement wird je eine Studierendenvertretung gewählt, die sich aus mindestens drei Vertreterinnen und Vertretern aller Studierenden zusammensetzt. Im Übrigen organisieren sich die Studierendenvertretungen unter Berücksichtigung der Mitwirkungsstandards der Hochschule Luzern selber.[^art_40-2]
 
-[^art_40-1]: Fassung gemäss Änderung vom 13. Juni 2014, in Kraft seit dem 1. September 2014 (G 2014 287).
+[^art_40-1]: Fassung gemäss Änderung vom 24. November 2016, in Kraft seit dem 24. November 2016 (G 2016 329). 
+[^art_40-2]: Fassung gemäss Änderung vom 13. Juni 2014, in Kraft seit dem 1. September 2014 (G 2014 287).
 
 ### Art. 41 <a id="art-41"></a>
 
@@ -633,14 +638,18 @@ Durch die Hochschulleitung werden die strukturellen Rahmenbedingungen festgelegt
 
 | Information | I | Pflicht zur rechtzeitigen Information eines Gremiums oder Personenkreises |
 |---|---|---|
-| A | Recht eines Gremiums auf Stellung eines Antrags zuhanden des jeweils übergeordneten Entschei- |
+| Antrag | A | Recht eines Gremiums auf Stellung eines Antrags zuhanden des jeweils übergeordneten Entschei- |
 
-Antrag dungsgremiums
+dungsgremiums
 
 | Konsultation | K | Pflicht zur mündlichen oder schriftlichen Konsultation eines Gremiums oder Personenkreises |
 |---|---|---|
-| Mitarbeit | M | Pflicht zur Beteiligung eines Gremiums oder Personenkreises an der Bearbeitung eines Sachgeschäfts |
+| M | Pflicht zur Beteiligung eines Gremiums oder Personenkreises an der Bearbeitung eines Sachgeschäfts |
+
+Mitarbeit
+
 | Entscheid | E | Entscheidungsrecht bei Sachgeschäften gemäss den Entscheidungsregeln im jeweiligen Entschei- |
+|---|---|---|
 
 dungsgremium
 
