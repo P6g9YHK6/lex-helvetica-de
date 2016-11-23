@@ -4,7 +4,7 @@ nr: "520b"
 title: "Statut der Hochschule Luzern, FH Zentralschweiz"
 short: "FHZ-Statut"
 link: "https://srl.lu.ch/app/de/texts_of_law/520b"
-version_date: "2014-09-01"
+version_date: "2016-11-24"
 type: "Anderes"
 adopted: "2021-08-26"
 in_force_since: "2001-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 520b Statut der Hochschule Luzern, FH Zentralschweiz (FHZ-Statut) 
 
-## vom 7. Juni 2013* (Stand 1. September 2014)
+## vom 7. Juni 2013* (Stand 24. November 2016)
 
 Der Fachhochschulrat,
 
-gestützt auf die Artikel 11 Absatz 3, 14 Absatz 1, 22 Unterabsätze c und k und 23 Absatz 2 der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 2011[^vom_7_juni_2013_stand_1_september_2014-1],
+gestützt auf die Artikel 11 Absatz 3, 14 Absatz 1, 22 Unterabsätze c und k und 23 Absatz 2 der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 2011[^vom_7_juni_2013_stand_24_november_2016-1],
 
 beschliesst:
 
-[^vom_7_juni_2013_stand_1_september_2014-1]: SRL Nr. 520
+[^vom_7_juni_2013_stand_24_november_2016-1]: SRL Nr. 520
 
 ## I. Allgemeines
 
@@ -153,7 +153,7 @@ Die Leiterin oder der Leiter Marketing und Kommunikation trägt die Verantwortun
 
 6
 
-d. Hochschule Luzern - Design und Kunst, e. Hochschule Luzern - Musik.
+b<sup>bis</sup>. Hochschule Luzern - Informatik,<sup>4</sup> c. Hochschule Luzern - Soziale Arbeit, d. Hochschule Luzern - Design und Kunst, e. Hochschule Luzern - Musik.
 
 #### Art. 18 <a id="art-18"></a>
 
@@ -174,6 +174,8 @@ Direktorinnen und Direktoren
 <sup>2</sup> Die Direktorinnen und Direktoren erstatten der Rektorin oder dem Rektor regelmässig Bericht.
 
 <sup>3</sup> Die Beschlüsse der Direktorinnen und Direktoren sind genehmigungspflichtig, soweit die Bestimmungen dieses Statuts eine Genehmigung vorsehen.
+
+<sup>4</sup> <sup>Eingefügt durch Änderung vom 24. November 2016, in Kraft seit dem 24. November 2016</sup> (G 2016 329).
 
 <sup>5.</sup> Finanzen und Services
 
@@ -335,11 +337,17 @@ Der Fachhochschulrat regelt im Statut die Information und die Mitwirkung der Stu
 
 <sup>1</sup> Der Studierendenrat vertritt die Anliegen und Interessen aller Studierenden der Hochschule Luzern im Rahmen der Gesamthochschule.
 
-<sup>2</sup> Der Studierendenrat setzt sich aus fünf Mitgliedern zusammen, nämlich den Delegierten der Studierendenvertretungen der Departemente. Der Studierendenrat organisiert sich unter Berücksichtigung der Mitwirkungsstandards der Hochschule Luzern sowie des Diversity-Grundsatzes selber.
+<sup>2</sup> Der Studierendenrat setzt sich aus sechs Mitgliedern zusammen, nämlich den Delegierten der Studierendenvertretungen der Departemente. Der Studierendenrat organisiert sich unter Berücksichtigung der Mitwirkungsstandards der Hochschule Luzern sowie des Diversity-Grundsatzes selber.[^art_39-1]
+
+[^art_39-1]: Fassung gemäss Änderung vom 24. November 2016, in Kraft seit dem 24. November 2016 (G 2016 329). 
 
 ### 13
 
 #### Art. 40 <a id="art-40"></a>
+
+<sup>2</sup> Pro Departement wird je eine Studierendenvertretung gewählt, die sich aus mindestens drei Vertreterinnen und Vertretern aller Studierenden zusammensetzt. Im Übrigen organisieren sich die Studierendenvertretungen unter Berücksichtigung der Mitwirkungsstandards der Hochschule Luzern selber.[^art_40-1]
+
+[^art_40-1]: Fassung gemäss Änderung vom 13. Juni 2014, in Kraft seit dem 1. September 2014 (G 2014 287).
 
 #### Art. 41 <a id="art-41"></a>
 
@@ -675,14 +683,18 @@ Durch die Hochschulleitung werden die strukturellen Rahmenbedingungen festgelegt
 
 | Information | I | Pflicht zur rechtzeitigen Information eines Gremiums oder Personenkreises |
 |---|---|---|
-| A | Recht eines Gremiums auf Stellung eines Antrags zuhanden des jeweils übergeordneten Entschei- |
+| Antrag | A | Recht eines Gremiums auf Stellung eines Antrags zuhanden des jeweils übergeordneten Entschei- |
 
-Antrag dungsgremiums
+dungsgremiums
 
 | Konsultation | K | Pflicht zur mündlichen oder schriftlichen Konsultation eines Gremiums oder Personenkreises |
 |---|---|---|
-| Mitarbeit | M | Pflicht zur Beteiligung eines Gremiums oder Personenkreises an der Bearbeitung eines Sachgeschäfts |
+| M | Pflicht zur Beteiligung eines Gremiums oder Personenkreises an der Bearbeitung eines Sachgeschäfts |
+
+Mitarbeit
+
 | Entscheid | E | Entscheidungsrecht bei Sachgeschäften gemäss den Entscheidungsregeln im jeweiligen Entschei- |
+|---|---|---|
 
 dungsgremium
 
