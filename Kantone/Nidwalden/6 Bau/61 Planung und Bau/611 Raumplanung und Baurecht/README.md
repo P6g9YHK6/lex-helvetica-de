@@ -15,9 +15,9 @@
 | [611.111](611.111%20Regierungsratsbeschluss%20%C3%BCber%20das%20Inkrafttreten%20der%20Planungs-%20und%20Baugesetzgebung.md) | Regierungsratsbeschluss über das Inkrafttreten der Planungs- und Baugesetzgebung |  | 2015-01-01 | 2015-01-01 |
 | [611.12](611.12%20Verordnung%20%C3%BCber%20Aussen-%20und%20Strassenreklamen%20%28Reklamenverordnung%2C%20ReklV%29.md) | Verordnung über Aussen- und Strassenreklamen | Reklamenverordnung, ReklV | 2006-01-01 | 2016-01-01 |
 | [611.19](611.19%20Richtplan%20des%20Kantons%20Nidwalden.md) | Richtplan des Kantons Nidwalden |  | 2002-04-17 | 2009-04-01 |
-| [611.191](611.191%20Abbaukonzept.md) | Abbaukonzept |  | 1990-11-13 | 1990-11-13 |
-| [611.192](611.192%20Seeuferkonzept.md) | Seeuferkonzept |  | 1991-10-30 | 1991-10-30 |
+| [611.190.1](611.190.1%20Entwicklungskonzept%20Nidwalden%20siehe%20811.11.md) | Entwicklungskonzept Nidwalden siehe 811.11 |  | 2016-11-25 | 2016-11-25 |
 | [611.2](611.2%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%20%28IVHB%29.md) | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe | IVHB | 2015-01-01 | 2015-01-01 |
+| [611.301](611.301%20F%C3%B6rderung%20des%20Wohnungsbaus%20siehe%20751.1.md) | Förderung des Wohnungsbaus siehe 751.1 |  | 2016-11-25 | 2016-11-25 |
 | [611.4](611.4%20Einf%C3%BChrungsverordnung%20zur%20Bundesgesetzgebung%E2%80%A6%20%28Kantonale%20Zweitwohnungsverordnung%2C%20kZWV%29.md) | Einführungsverordnung zur Bundesgesetzgebung über Zweitwohnungen | Kantonale Zweitwohnungsverordnung, kZWV | 2016-01-01 | 2016-01-01 |
 | [611.011_Anhang](611.011_Anhang%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Raumplanung%20und%20das%20%C3%B6ffentliche%E2%80%A6%20%28Anhang%2C%20Bauverordnung%29.md) | Vollziehungsverordnung zum Gesetz über die Raumplanung und das öffentliche Baurecht (Anhang) | Bauverordnung | 2015-01-01 | 2015-01-01 |
 | [611.11_Anhang](611.11_Anhang%20Vollzugsverordnung%20zum%20Planungs-%20und%20Baugesetz%20%28Anhang%2C%20Planungs-%20und%20Bauverordnung%2C%20PBV%29.md) | Vollzugsverordnung zum Planungs- und Baugesetz (Anhang) | Planungs- und Bauverordnung, PBV | 1996-10-01 | 2015-01-01 |
