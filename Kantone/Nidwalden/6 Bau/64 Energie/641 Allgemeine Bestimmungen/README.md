@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [641.01](641.01%20Verleihung%20von%20Wassernutzungsrechten%20siehe%20631.1.md) | Verleihung von Wassernutzungsrechten siehe 631.1 |  | 2016-11-25 | 2016-11-25 |
 | [641.1](641.1%20Gesetz%20%C3%BCber%20die%20sparsame%20Energienutzung%20und%20die%20F%C3%B6rderung%20erneuerbarer%E2%80%A6%20%28Kantonales%20Energiegesetz%2C%20kEnG%29.md) | Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien | Kantonales Energiegesetz, kEnG | 1997-01-01 | 2016-01-01 |
 | [641.11](641.11%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20sparsame%20Energienutzung%E2%80%A6%20%28Kantonale%20Energieverordnung%2C%20kEnV%29.md) | Vollzugsverordnung zum Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien | Kantonale Energieverordnung, kEnV | 2005-01-01 | 2015-01-01 |
 | [641.2](641.2%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Stromversorgung.md) | Einführungsgesetz zum Bundesgesetz über die Stromversorgung | Kantonales Stromversorgungsgesetz, kStromVG | 2014-01-01 | 2014-01-01 |
