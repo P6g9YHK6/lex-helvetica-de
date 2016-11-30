@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [411.0](411.0%20Gesetz%20%C3%BCber%20die%20Primarschule%20%28GPS%29.md) | Gesetz über die Primarschule | GPS | 2015-08-01 | 2015-08-01 |
+| [411.0](411.0%20Gesetz%20%C3%BCber%20die%20Primarschule%20%28GPS%29.md) | Gesetz über die Primarschule | GPS | 2015-08-01 | 2016-12-01 |
 | [411.001](411.001%20Verordnung%20betreffend%20das%20Gesetz%20%C3%BCber%20die%20Primarschule%20%28VGPS%29.md) | Verordnung betreffend das Gesetz über die Primarschule | VGPS | 2015-08-01 | 2015-08-01 |
 | [411.100](411.100%20Verordnung%20betreffend%20das%20Statut%20der%20Schulkommission.md) | Verordnung betreffend das Statut der Schulkommission |  | 2013-01-01 | 2013-01-01 |
 | [411.101](411.101%20Reglement%20betreffend%20Urlaube%20und%20die%20im%20Rahmen%20der%20obligatorischen%20Schulpflicht%20anwendbaren%E2%80%A6.md) | Reglement betreffend Urlaube und die im Rahmen der obligatorischen Schulpflicht anwendbaren Disziplinarmassnahmen |  | 2004-08-01 | 2015-08-01 |
