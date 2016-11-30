@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -20,6 +20,7 @@
 | [733](733%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Beschaffungen%20%28%C3%B6BG%29.md) | Gesetz über die öffentlichen Beschaffungen | öBG | 2005-08-01 | 2013-06-01 |
 | [767](767%20Geb%C3%BChrentarif%20f%C3%BCr%20die%20Sondernutzung%20der%20%C3%B6ffentlichen%20Gew%C3%A4sser.md) | Gebührentarif für die Sondernutzung der öffentlichen Gewässer |  | 2003-07-01 | 2003-07-01 |
 | [26c](26c%20Verordnung%20%C3%BCber%20die%20Benutzung%20von%20Informatikmitteln%20am%20Arbeitsplatz.md) | Verordnung über die Benutzung von Informatikmitteln am Arbeitsplatz |  | 2010-03-01 | 2015-08-01 |
+| [600b](600b%20Gesetz%20%C3%BCber%20die%20Anpassung%20der%20j%C3%A4hrlichen%20Vorgaben%20gem%C3%A4ss%20FLG%20f%C3%BCr%20den%20Voranschlag%202017.md) | Gesetz über die Anpassung der jährlichen Vorgaben gemäss FLG für den Voranschlag 2017 |  | 2016-12-01 | 2016-12-01 |
 | [700a](700a%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Gr%C3%BCndung%20einer%20interkantonalen%20Umweltagentur.md) | Interkantonale Vereinbarung über die Gründung einer interkantonalen Umweltagentur |  | 2003-11-27 | 2003-11-27 ([LU 2004-49](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1151/pdf_file)) |
 | [701a](701a%20Smog-Verordnung.md) | Smog-Verordnung |  | 2007-01-01 | 2010-01-01 |
 | [703a](703a%20Verordnung%20%C3%BCber%20die%20Verminderung%20der%20Phosphorbelastung%20der%20Mittellandseen%20durch%20die%20Landwirtschaft.md) | Verordnung über die Verminderung der Phosphorbelastung der Mittellandseen durch die Landwirtschaft |  | 2004-04-01 | 2016-01-01 ([LU 2015-98](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2035/pdf_file)) |
