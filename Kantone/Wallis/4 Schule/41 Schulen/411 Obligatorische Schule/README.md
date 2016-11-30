@@ -15,7 +15,7 @@
 | [411.102](411.102%20Reglement%20%C3%BCber%20die%20Organisation%20und%20den%20Aufgabenbereich%20der%20kantonalen%20Mittelschulkommission.md) | Reglement über die Organisation und den Aufgabenbereich der kantonalen Mittelschulkommission |  | 1989-10-11 | 1989-10-11 |
 | [411.106](411.106%20Verordnung%20%C3%BCber%20die%20Beurteilung%20der%20Leistungen%20der%20Sch%C3%BClerinnen%20und%20Sch%C3%BCler%E2%80%A6%20%28VBeurt%29.md) | Verordnung über die Beurteilung der Leistungen der Schülerinnen und Schüler der obligatorischen Schulzeit | VBeurt | 1976-09-01 | 2015-08-01 |
 | [411.108](411.108%20Beschluss%20%C3%BCber%20die%20Pensenteilung%20in%20den%20Primarschulen%20des%20Kantons%20Wallis.md) | Beschluss über die Pensenteilung in den Primarschulen des Kantons Wallis |  | 1985-02-08 | 1985-02-08 |
-| [411.2](411.2%20Gesetz%20%C3%BCber%20die%20Orientierungsschule%20%28GOS%29.md) | Gesetz über die Orientierungsschule | GOS | 1987-07-24 | 2015-08-01 |
+| [411.2](411.2%20Gesetz%20%C3%BCber%20die%20Orientierungsschule%20%28GOS%29.md) | Gesetz über die Orientierungsschule | GOS | 1987-07-24 | 2016-12-01 |
 | [411.200](411.200%20Verordnung%20%C3%BCber%20die%20%C3%BCberregionalen%20Strukturen%20der%20Orientierungsschule.md) | Verordnung über die überregionalen Strukturen der Orientierungsschule |  | 2004-09-03 | 2012-09-01 |
 | [411.3](411.3%20Gesetz%20%C3%BCber%20die%20Sonderschulung%20%28GSS%29.md) | Gesetz über die Sonderschulung | GSS | 2001-06-01 | 2011-01-01 |
 | [411.300](411.300%20Ausf%C3%BChrungsreglement%20zum%20Gesetz%20%C3%BCber%20die%20Hilfs-%20und%20Sonderschulen%20%28VGSS%29.md) | Ausführungsreglement zum Gesetz über die Hilfs- und Sonderschulen | VGSS | 2001-06-01 | 2008-11-07 |
