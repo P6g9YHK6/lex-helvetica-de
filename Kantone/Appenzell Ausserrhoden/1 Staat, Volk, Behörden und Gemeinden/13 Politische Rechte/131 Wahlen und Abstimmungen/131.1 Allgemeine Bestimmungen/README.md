@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [131.12](131.12%20Gesetz%20%C3%BCber%20die%20politischen%20Rechte.md) | Gesetz über die politischen Rechte |  | 2004-01-01 | 2014-12-12 |
-| [131.15](131.15%20Vorl%C3%A4ufige%20Verordnung%20%C3%BCber%20das%20Stimmregister%20f%C3%BCr%20Auslandschweizerinnen%20und%20-schweizer.md) | Vorläufige Verordnung über das Stimmregister für Auslandschweizerinnen und -schweizer |  | 2009-07-01 | 2009-07-01 |
+| [131.15](131.15%20Vorl%C3%A4ufige%20Verordnung%20%C3%BCber%20das%20Stimmregister%20f%C3%BCr%20Auslandschweizerinnen%20und%20-schweizer.md) | Vorläufige Verordnung über das Stimmregister für Auslandschweizerinnen und -schweizer |  | 2009-07-01 | 2016-12-01 |
