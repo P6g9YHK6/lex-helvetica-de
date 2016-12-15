@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [0.420.513.11](0.420.513.11%20Abkommen%20zwischen%20dem%20Bundesamt%20f%C3%BCr%20Berufsbildung%20und%20Technologie%20BBT%20im%20Namen%E2%80%A6%20%282010%29.md) | Abkommen vom 14. September 2010 zwischen dem Bundesamt für Berufsbildung und Technologie BBT im Namen des Schweizerischen Bundesrats und dem EUREKA-Sekretariat |  | 2010-09-14 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [0.420.513.111](0.420.513.111%20Partnerschaftsabkommen%20mit%20dem%20Eureka-Sekretariat%20%282016%29.md) | Partnerschaftsabkommen vom 16. Dezember 2016 zwischen dem Schweizerischen Bundesrat und dem Eureka-Sekretariat |  | 2016-12-16 | 2016-12-16 ([AS 2017 443](https://fedlex.data.admin.ch/eli/oc/2017/68)) |
 | [0.420.513.12](0.420.513.12%20Abkommen%20zwischen%20dem%20Bundesamt%20f%C3%BCr%20Berufsbildung%20und%20Technologie%20BBT%2C%20im%20Namen%E2%80%A6%20%282010%29.md) | Abkommen vom 24. November 2010 zwischen dem Bundesamt für Berufsbildung und Technologie BBT, im Namen des Schweizerischen Bundesrats und der AAL International Association (Teilnahme der Schweiz am Programm für Forschung und Entwicklung AAL) (mit Anhängen) |  | 2010-11-24 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
+| [0.420.513.121](0.420.513.121%20Partnerschaftsabkommen%20mit%20der%20AAL-Vereinigung%20%28AALA%29.md) | Partnerschaftsabkommen vom 16. Dezember 2016 zwischen dem Schweizerischen Bundesrat und der AAL-Vereinigung (AALA) | AALA | 2016-12-16 | 2016-12-16 ([AS 2017 447](https://fedlex.data.admin.ch/eli/oc/2017/69)) |
 | [0.420.514.26](0.420.514.26%20Abkommen%20%C3%BCber%20die%20terminologische%20Zusammenarbeit%2C%20in%20Form%20eines%20Briefwechsels%E2%80%A6%20%281987%29.md) | Abkommen vom 13. November 1987 über die terminologische Zusammenarbeit, in Form eines Briefwechsels zwischen der Schweizerischen Eidgenossenschaft  und der Europäischen Wirtschaftsgemeinschaft, der Europäischen Gemeinschaft für Kohle und Stahl und der Europäischen Atomgemeinschaft (mit Anhängen) |  | 1987-12-23 | 1987-12-23 ([AS 1988 914](https://fedlex.data.admin.ch/eli/oc/1988/914_914_914)) |
 | [0.420.518](0.420.518%20Rahmenabkommen%20%C3%BCber%20wissenschaftlich-technische%20Zusammenarbeit%20mit%20den%20Europ%C3%A4ischen%E2%80%A6%20%281986%29.md) | Rahmenabkommen vom 8. Januar 1986 über wissenschaftlich-technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und den Europäischen Gemeinschaften |  | 1987-07-17 | 1987-07-17 ([AS 1986 183](https://fedlex.data.admin.ch/eli/oc/1986/183_183_183)) |
 | [0.420.518.03](0.420.518.03%20Abkommen%20mit%20der%20Europ%C3%A4ischen%20Wirtschaftsgemeinschaft%20%C3%BCber%20die%20Zusammenarbeit%20im%20Bereich%E2%80%A6%20%281990-1994%29.md) | Abkommen vom 19. Dezember 1989 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft über die Zusammenarbeit im Bereich der Aus- und Weiterbildung im Rahmen von COMETT II (1990-1994)  (mit Anhängen) |  | 1990-04-01 | 1990-04-01 ([AS 1990 730](https://fedlex.data.admin.ch/eli/oc/1990/730_730_730)) |
