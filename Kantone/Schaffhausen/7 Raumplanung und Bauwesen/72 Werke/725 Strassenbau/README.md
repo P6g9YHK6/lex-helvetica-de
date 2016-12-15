@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [725.101](725.101%20Verordnung%20betreffend%20den%20Vollzug%20des%20Strassengesetzes%20%28Strassenverordnung%29.md) | Verordnung betreffend den Vollzug des Strassengesetzes | Strassenverordnung | 2003-01-01 | 2013-10-01 |
 | [725.110](725.110%20Beschluss%20%C3%BCber%20die%20Genehmigung%20des%20kantonalen%20Strassenrichtplanes.md) | Beschluss über die Genehmigung des kantonalen Strassenrichtplanes |  | 1996-06-17 | 2013-06-01 |
 | [725.120](725.120%20Beschluss%20des%20Kantonsrates%20%C3%BCber%20die%20Genehmigung%20einer%20Teilanpassung%E2%80%A6%20%28Neunkirch%E2%80%93Wilchingen%29.md) | Beschluss des Kantonsrates über die Genehmigung einer Teilanpassung des kantonalen Strassenrichtplanes (Neunkirch–Wilchingen) |  | 2010-02-26 | 2010-02-26 |
+| [725.130](725.130%20Beschluss%20%C3%BCber%20die%20Genehmigung%20des%20kantonalen%20Strassenrichtplanes%2C%20Teilrichtplan%20%C2%ABWanderwege%C2%BB.md) | Beschluss über die Genehmigung des kantonalen Strassenrichtplanes, Teilrichtplan «Wanderwege» |  | 2016-12-16 | 2016-12-16 |
