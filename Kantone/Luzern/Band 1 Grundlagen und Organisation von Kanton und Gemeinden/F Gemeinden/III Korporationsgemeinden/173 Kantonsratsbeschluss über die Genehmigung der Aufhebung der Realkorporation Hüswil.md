@@ -1,0 +1,32 @@
+---
+canton: "LU"
+nr: "173"
+title: "Kantonsratsbeschluss über die Genehmigung der Aufhebung der Realkorporation Hüswil"
+link: "https://srl.lu.ch/app/de/texts_of_law/173"
+version_date: "2016-12-18"
+type: "Anderes"
+adopted: "2016-12-13"
+in_force_since: "2016-12-18"
+source_format: "lexwork"
+---
+
+# Kantonsratsbeschluss über die Genehmigung der Aufhebung der Realkorporation Hüswil
+
+vom 13.12.2016 (Stand 18.12.2016)
+
+Der Kantonsrat des Kantons Luzern,
+
+gestützt auf § 40 Absatz 3 des Gesetzes über die Korporationen vom 9. Dezember 2013[^preamble-1],
+
+nach Einsicht in die Botschaft des Regierungsrates vom 20. September 2016[^preamble-2],
+
+beschliesst:
+
+[^preamble-1]: SRL Nr. [170](https://srl.lu.ch/data/170/de)
+[^preamble-2]: B 56-2016
+
+## Ziff. 1
+
+<sup>1</sup> Die Aufhebung der Realkorporation Hüswil wird genehmigt.
+
+G 2016-68
