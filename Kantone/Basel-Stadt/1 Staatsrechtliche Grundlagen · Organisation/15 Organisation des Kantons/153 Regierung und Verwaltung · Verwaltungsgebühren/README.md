@@ -24,7 +24,7 @@
 | [153.500](153.500%20Verordnung%20%C3%BCber%20die%20Mitwirkung%20der%20Quartierbev%C3%B6lkerung.md) | Verordnung über die Mitwirkung der Quartierbevölkerung |  | 2007-06-01 | 2012-01-01 |
 | [153.600](153.600%20Gesetz%20%C3%BCber%20das%20Archivwesen%20%28Archivgesetz%29.md) | Gesetz über das Archivwesen | Archivgesetz | 2005-02-27 | 2012-01-01 |
 | [153.610](153.610%20Verordnung%20%C3%BCber%20die%20Registraturen%20und%20das%20Archivieren%20%28Registratur-%20und%20Archivierungsverordnung%29.md) | Verordnung über die Registraturen und das Archivieren | Registratur- und Archivierungsverordnung | 1998-11-01 | 2012-01-01 |
-| [153.700](153.700%20Verordnung%20betreffend%20die%20zentrale%20elektronische%20Bewilligungsplattform%20%28BWPV%29.md) | Verordnung betreffend die zentrale elektronische Bewilligungsplattform | BWPV | 2011-04-21 | 2011-04-21 |
+| [153.700](153.700%20Verordnung%20betreffend%20die%20zentrale%20elektronische%20Bewilligungsplattform%20%28BWPV%29.md) | Verordnung betreffend die zentrale elektronische Bewilligungsplattform | BWPV | 2011-04-21 | 2016-12-18 ([BS 2016-123](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/270/pdf_file)) |
 | [153.800](153.800%20Gesetz%20%C3%BCber%20die%20Verwaltungsgeb%C3%BChren.md) | Gesetz über die Verwaltungsgebühren |  | 1993-06-27 | 1993-06-27 |
 | [153.810](153.810%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Verwaltungsgeb%C3%BChren.md) | Verordnung zum Gesetz über die Verwaltungsgebühren |  | 1993-06-27 | 2006-04-30 |
 | [153.900](153.900%20Vereinbarung%20%C3%BCber%20die%20Konferenz%20der%20Kantonsregierungen.md) | Vereinbarung über die Konferenz der Kantonsregierungen |  | 1993-10-08 | 2006-03-24 |
