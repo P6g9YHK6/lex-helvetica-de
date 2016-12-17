@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [170](170%20Gesetz%20%C3%BCber%20die%20Korporationen.md) | Gesetz über die Korporationen |  | 2014-07-01 | 2014-07-01 |
+| [172](172%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Umwandlung%20der%20Realkorporation%20Baldegg%20in%20eine%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Umwandlung der Realkorporation Baldegg in eine öffentlich-rechtliche Genossenschaft |  | 2016-12-18 | 2016-12-18 ([LU 2016-63](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2101/pdf_file)) |
 | [178](178%20Gesetz%20%C3%BCber%20die%20Aufhebung%20der%20Realkorporationsgemeinde%20Mauensee.md) | Gesetz über die Aufhebung der Realkorporationsgemeinde Mauensee |  | 1977-02-01 | 2008-08-01 |
 | [179](179%20Gesetz%20%C3%BCber%20die%20Aufhebung%20der%20Personalkorporationsgemeinde%20Honau.md) | Gesetz über die Aufhebung der Personalkorporationsgemeinde Honau |  | 1977-02-01 | 2008-08-01 |
 | [180](180%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Reinen%20Korporationsgemeinde%20Ermensee%20und%20der%20Gemischten%E2%80%A6.md) | Gesetz über die Vereinigung der Reinen Korporationsgemeinde Ermensee und der Gemischten Korporationsgemeinde Ermensee |  | 1994-01-01 | 2008-08-01 |
