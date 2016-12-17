@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [180](180%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Reinen%20Korporationsgemeinde%20Ermensee%20und%20der%20Gemischten%E2%80%A6.md) | Gesetz über die Vereinigung der Reinen Korporationsgemeinde Ermensee und der Gemischten Korporationsgemeinde Ermensee |  | 1994-01-01 | 2008-08-01 |
 | [181](181%20Gesetz%20%C3%BCber%20die%20Aufhebung%20der%20Personalkorporationsgemeinde%20Adligenswil.md) | Gesetz über die Aufhebung der Personalkorporationsgemeinde Adligenswil |  | 2001-09-01 | 2008-08-01 |
 | [182](182%20Gesetz%20%C3%BCber%20die%20Aufhebung%20der%20Personalkorporationsgemeinde%20Meggen.md) | Gesetz über die Aufhebung der Personalkorporationsgemeinde Meggen |  | 2006-01-01 | 2008-08-01 |
+| [172a](172a%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Umwandlung%20der%20Realkorporation%20Dagmersellen%20in%20eine%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Umwandlung der Realkorporation Dagmersellen in eine öffentlich-rechtliche Genossenschaft |  | 2016-12-18 | 2016-12-18 ([LU 2016-64](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2102/pdf_file)) |
 | [177a](177a%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Korporationsgemeinden%20Wetzwil-Schlierbach.md) | Gesetz über die Vereinigung der Korporationsgemeinden Wetzwil/Schlierbach |  | 1971-02-10 | 2008-08-01 |
 | [178a](178a%20Gesetz%20%C3%BCber%20die%20Aufhebung%20der%20Realkorporationsgemeinde%20Langnau.md) | Gesetz über die Aufhebung der Realkorporationsgemeinde Langnau |  | 2005-04-01 | 2008-08-01 |
 | [178b](178b%20Gesetz%20%C3%BCber%20die%20Aufhebung%20der%20Realkorporationsgemeinde%20Ottenhusen.md) | Gesetz über die Aufhebung der Realkorporationsgemeinde Ottenhusen |  | 2005-04-01 | 2008-08-01 |
