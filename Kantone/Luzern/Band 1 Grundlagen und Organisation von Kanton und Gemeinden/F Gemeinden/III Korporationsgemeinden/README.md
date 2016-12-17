@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [172a](172a%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Umwandlung%20der%20Realkorporation%20Dagmersellen%20in%20eine%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Umwandlung der Realkorporation Dagmersellen in eine öffentlich-rechtliche Genossenschaft |  | 2016-12-18 | 2016-12-18 ([LU 2016-64](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2102/pdf_file)) |
 | [172b](172b%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Umwandlung%20der%20Realkorporation%20Dorf%20Zell%20in%20eine%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Umwandlung der Realkorporation Dorf Zell in eine öffentlich-rechtliche Genossenschaft |  | 2016-12-18 | 2016-12-18 ([LU 2016-65](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2103/pdf_file)) |
 | [172c](172c%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Umwandlung%20der%20Realkorporation%20G%C3%BCnikon%20in%20eine%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Umwandlung der Realkorporation Günikon in eine öffentlich-rechtliche Genossenschaft |  | 2016-12-18 | 2016-12-18 ([LU 2016-66](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2104/pdf_file)) |
+| [172d](172d%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Umwandlung%20der%20Realkorporation%20Sigigen%20in%20eine%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Umwandlung der Realkorporation Sigigen in eine öffentlich-rechtliche Genossenschaft |  | 2016-12-18 | 2016-12-18 ([LU 2016-67](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2105/pdf_file)) |
 | [177a](177a%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Korporationsgemeinden%20Wetzwil-Schlierbach.md) | Gesetz über die Vereinigung der Korporationsgemeinden Wetzwil/Schlierbach |  | 1971-02-10 | 2008-08-01 |
 | [178a](178a%20Gesetz%20%C3%BCber%20die%20Aufhebung%20der%20Realkorporationsgemeinde%20Langnau.md) | Gesetz über die Aufhebung der Realkorporationsgemeinde Langnau |  | 2005-04-01 | 2008-08-01 |
 | [178b](178b%20Gesetz%20%C3%BCber%20die%20Aufhebung%20der%20Realkorporationsgemeinde%20Ottenhusen.md) | Gesetz über die Aufhebung der Realkorporationsgemeinde Ottenhusen |  | 2005-04-01 | 2008-08-01 |
