@@ -4,7 +4,7 @@ nr: "750a"
 title: "Gebäudeversicherungsverordnung"
 short: "GVV"
 link: "https://srl.lu.ch/app/de/texts_of_law/750a"
-version_date: "2015-06-01"
+version_date: "2017-01-01"
 type: "Verordnung"
 adopted: "1976-09-10"
 in_force_since: "1998-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GVV)
 
-vom 10.09.1976 (Stand 01.06.2015)
+vom 10.09.1976 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -147,7 +147,7 @@ beschliesst:
 
 <sup>2</sup> Als massiv gelten Gebäude, deren Umfassungswände, Bedachung und Decken als Ganzes zu 80 % aus nichtbrennbaren Bauelementen bestehen. Alle andern Gebäude gelten als nichtmassiv.
 
-<sup>3</sup> Die Prämie beträgt für massive Gebäude 0,59 ‰ des Versicherungswertes, für nicht-massive 0,72 ‰.
+<sup>3</sup> Die Prämie beträgt für massive Gebäude 0,55 ‰ des Versicherungswertes, für nicht-massive 0,68 ‰.
 
 <sup>4</sup> Wenn die finanzielle Lage der Gebäudeversicherung und das Jahresergebnis es erlauben, kann die Verwaltungskommission Prämienrückerstattungen anordnen.
 
