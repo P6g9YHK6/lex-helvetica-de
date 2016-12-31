@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [BeE 890.500](BeE%20890.500%20Vertrag%20betreffend%20die%20Zusammenarbeit%20der%20Einwohnergemeinden%20Riehen%20und%20Bettingen%20im%20Bereich%E2%80%A6.md) | Vertrag betreffend die Zusammenarbeit der Einwohnergemeinden Riehen und Bettingen im Bereich der Sozialhilfe |  | 2007-05-01 | 2007-05-01 |
 | [BeE 890.510](BeE%20890.510%20Sozialhilfeordnung.md) | Sozialhilfeordnung |  | 2007-05-01 | 2007-05-01 |
+| [BeE 890.800](BeE%20890.800%20Vertrag%20zwischen%20dem%20Kanton%20Basel-Stadt%20und%20den%20Gemeinden%20Bettingen%20und%20Riehen%20betreffend%E2%80%A6%20%28Asylvertrag%29.md) | Vertrag zwischen dem Kanton Basel-Stadt und den Gemeinden Bettingen und Riehen betreffend die Aufgabenteilung im Bereich Asyl | Asylvertrag | 2017-01-01 | 2017-01-01 ([BS 2016-067](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/223/pdf_file)) |
