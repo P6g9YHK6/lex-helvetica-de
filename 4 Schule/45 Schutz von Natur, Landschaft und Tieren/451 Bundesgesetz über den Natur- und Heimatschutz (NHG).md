@@ -3,8 +3,8 @@ sr: "451"
 title: "Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz (NHG)"
 short: "NHG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20141012/de"
-version_date: "2014-10-12"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20170101/de"
+version_date: "2017-01-01"
 type: "Bundesgesetz"
 adopted: "1966-07-01"
 in_force_since: "1967-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (NHG)[^nhg_1-1]
 
-vom 1. Juli 1966 (Stand am 12. Oktober 2014)
+vom 1. Juli 1966 (Stand am 1. Januar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 [^nhg_1-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214; BBl 1991 III 1121). 
 [^nhg_1-2]: SR 101 
-[^nhg_1-3]: SR 0.451.432; BBl 2013 3063 
+[^nhg_1-3]: SR 0.451.432 
 [^nhg_1-4]: BBl 1965 III 89 
 [^nhg_1-5]: Fassung gemäss Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit 12. Okt. 2014 (AS 2014 2629; BBl 2013 3009). 
 
@@ -36,13 +36,17 @@ Zweck Dieses Gesetz hat zum Zweck, im Rahmen der Zuständigkeit des Bundes nach 
 - a. das heimatliche Landschafts- und Ortsbild, die geschichtlichen Stätten sowie die Natur- und Kulturdenkmäler des Landes zu schonen, zu schützen sowie ihre Erhaltung und Pflege zu fördern;
 - b. die Kantone in der Erfüllung ihrer Aufgaben im Bereich des Naturschutzes, des Heimatschutzes sowie der Denkmalpflege zu unterstützen und die Zusammenarbeit mit ihnen sicherzustellen;
 - c. die Bestrebungen von Organisationen, die im Bereich des Naturschutzes, des Heimatschutzes oder der Denkmalpflege tätig sind, zu unterstützen;
-- d.[^art_1-3] die einheimische Tier- und Pflanzenwelt sowie ihre biologische Vielfalt und ihren natürlichen Lebensraum zu schützen; d<sup>bis</sup>.[^art_1-4] die Erhaltung der biologischen Vielfalt und die nachhaltige Nutzung ihrer Bestandteile durch die ausgewogene und gerechte Aufteilung der sich aus der Nutzung der genetischen Ressourcen ergebenden Vorteile zu fördern;
-- e. die Lehre und Forschung sowie die Aus- und Weiterbildung von Fachleuten im Bereich des Naturschutzes, des Heimatschutzes und der Denkmalpflege zu fördern.
+- d.[^art_1-3] die einheimische Tier- und Pflanzenwelt sowie ihre biologische Vielfalt und ihren natürlichen Lebensraum zu schützen;
+
+d<sup>bis</sup>.[^art_1-4] die Erhaltung der biologischen Vielfalt und die nachhaltige Nutzung ihrer Bestandteile durch die ausgewogene und gerechte Aufteilung der sich aus der Nutzung der genetischen Ressourcen ergebenden Vorteile zu fördern;
+
+- e.[^art_1-5] die Lehre und Forschung sowie die Aus- und Weiterbildung von Fachleuten im Bereich des Naturschutzes, des Heimatschutzes und der Denkmalpflege zu fördern.
 
 [^art_1-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214; BBl 1991 III 1121). 
 [^art_1-2]: Fassung gemäss Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit 12. Okt. 2014 (AS 2014 2629; BBl 2013 3009). 
 [^art_1-3]: Fassung gemäss Anhang Ziff. 2 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391). 
 [^art_1-4]: Eingefügt durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit 12. Okt. 2014 (AS 2014 2629; BBl 2013 3009). 
+[^art_1-5]: Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017, betrifft nur den französischen und den italienischen Text (AS 2016 689; BBl 2013 3729). 
 
 ## 1. Abschnitt: Naturschutz, Heimatschutz und Denkmalpflege bei Erfüllung von Bundesaufgaben[^1_abschnitt-1] 
 
@@ -73,7 +77,7 @@ Zweck Dieses Gesetz hat zum Zweck, im Rahmen der Zuständigkeit des Bundes nach 
 
 <sup>1</sup> Der Bund, seine Anstalten und Betriebe sowie die Kantone sorgen bei der Erfüllung der Bundesaufgaben dafür, dass das heimatliche Landschafts- und Ortsbild, geschichtliche Stätten sowie Natur- und Kulturdenkmäler geschont werden und, wo das allgemeine Interesse an ihnen überwiegt, ungeschmälert erhalten bleiben.[^art_3-1]
 
-<sup>2</sup> Sie erfüllen diese Pflicht, indem sie
+<sup>2</sup> Sie erfüllen diese Pflicht, indem sie:
 
 - a. eigene Bauten und Anlagen entsprechend gestalten und unterhalten oder gänzlich auf ihre Errichtung verzichten (Art. 2 Bst. a);
 - b. Konzessionen und Bewilligungen nur unter Bedingungen oder Auflagen erteilen oder aber verweigern (Art. 2 Bst. b);
@@ -191,7 +195,7 @@ Bei militärischen Bauten und Anlagen, die nach Artikel 126 Absatz 4 des Militä
 
 [^art_12-1]: Fassung gemäss Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2701; BBl 2005 5351 5391). Die Bestimmung über die wirtschaftliche Tätigkeit in Abs. 1 Bst.  b Ziff. 2 tritt am 1. Juli 2010 in Kraft. 
 
-### 2. Unzulässige Beschwerden gegen den Entscheid über die Gewährung eines Bundesbeitrages
+### 2. Unzulässige Beschwerden gegen den Entscheid über die Gewährung eines
 
 #### Art. 12a[^art_12a-1] <a id="art-12a"></a>
 
@@ -213,7 +217,7 @@ Die Beschwerde gegen den Entscheid über die Gewährung eines Bundesbeitrages is
 
 #### Art. 12c[^art_12c-1] <a id="art-12c"></a>
 
-<sup>1</sup> Gemeinden und Organisationen, die kein Rechtsmittel ergriffen haben, können sich am weiteren Verfahren nur noch als Partei beteiligen, wenn sie durch eine Änderung der Verfügung beschwert sind. Für Enteignungen gilt das Bundesgesetz vom 20. Juni 1930[^art_12c-2] über die Enteignung.
+<sup>1</sup> Gemeinden und Organisationen, die kein Rechtsmittel ergriffen haben, können sich am weiteren Verfahren nur noch als Partei beteiligen, wenn sie durch eine Änderung der Verfügung beschwert sind. Für Enteignungen gilt das Bundesgesetz vom 20. Juni 1930[^art_12c-2] über die Enteignung (EntG).
 
 <sup>2</sup> Hat sich eine Gemeinde oder eine Organisation an einem Einspracheverfahren nach Bundesrecht oder kantonalem Recht nicht beteiligt, so kann sie keine Beschwerde mehr erheben.
 
@@ -283,7 +287,7 @@ Unterliegt die Organisation im Verfahren, so werden ihr für die Beschwerdeführ
 
 <sup>4</sup> Finanzhilfen werden nur gewährt, wenn die Massnahmen wirtschaftlich sind und fachkundig durchgeführt werden.
 
-<sup>5</sup> Die angeordneten Schutz- und Unterhaltsmassnahmen bilden öffentlich-rechtliche Eigentumsbeschränkungen (Art. 702 ZGB[^art_13-2]. Sie verpflichten den jeweiligen Grundeigentümer und sind auf Anmeldung des Kantons im Grundbuch anzumerken. Der Bundesrat regelt die Ausnahmen von der Anmerkungspflicht.
+<sup>5</sup> Die angeordneten Schutz- und Unterhaltsmassnahmen bilden öffentlich-rechtliche Eigentumsbeschränkungen (Art. 702 des Zivilgesetzbuches; ZGB[^art_13-2]. Sie verpflichten den jeweiligen Grundeigentümer und sind auf Anmeldung des Kantons im Grundbuch anzumerken. Der Bundesrat regelt die Ausnahmen von der Anmerkungspflicht.
 
 [^art_13-1]: Fassung gemäss Ziff. II 7 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029). 
 [^art_13-2]: SR 210 
@@ -327,8 +331,8 @@ Der Bund kann Organisationen des Naturschutzes, des Heimatschutzes und der Denkm
 
 Droht einer Naturlandschaft im Sinne von Artikel 15, einer geschichtlichen Stätte oder einem Kulturdenkmal von nationaler Bedeutung unmittelbare Gefahr, kann das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation oder das Eidgenössische Departement des Innern[^art_16-1] ein solches Objekt durch befristete Massnahmen unter den Schutz des Bundes stellen und die nötigen Sicherungen zu seiner Erhaltung anordnen.[^art_16-2]
 
-[^art_16-1]: Fassung gemäss Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254, BBl 1985 II 1445). 
-[^art_16-2]: Der Kreis der betroffenen Verwaltungseinheiten wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. November 2004 (SR 170.512.1) angepasst. 
+[^art_16-1]: Fassung gemäss Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254; BBl 1985 II 1445). 
+[^art_16-2]: Der Kreis der betroffenen Verwaltungseinheiten wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. November 2004 (AS 2004 4937) angepasst. 
 
 ### Bereitstellung der Beiträge
 
@@ -376,7 +380,7 @@ Der Bundesrat umschreibt die Fälle, in denen eine Kommission mit Zustimmung des
 
 <sup>4</sup> Die Bundesgesetzgebung über Jagd und Vogelschutz sowie über die Fischerei bleibt vorbehalten.
 
-[^art_18-1]: Eingefügt durch Art. 66 Ziff. 1 des BG vom 7. Okt. 1983 über den Umweltschutz (Umweltschutzgesetz), in Kraft seit 1. Jan. 1985 (AS 1984 1122; BBl 1979 III 749). 
+[^art_18-1]: Eingefügt durch Art. 66 Ziff. 1 des BG vom 7. Okt. 1983 über den Umweltschutz, in Kraft seit 1. Jan. 1985 (AS 1984 1122; BBl 1979 III 749). 
 [^art_18-2]: Eingefügt durch Art. 66 Ziff. 1 des Umweltschutzgesetzes vom 7. Okt. 1983, in Kraft seit 1. Jan. 1985 (AS 1984 1122; BBl 1979 III 749). 
 
 ### Biotope von nationaler Bedeutung
@@ -390,7 +394,7 @@ Der Bundesrat umschreibt die Fälle, in denen eine Kommission mit Zustimmung des
 <sup>3</sup> Der Bundesrat kann nach Anhören der Kantone Fristen für die Anordnung der Schutzmassnahmen bestimmen. Ordnet ein Kanton die Schutzmassnahmen trotz Mahnung nicht rechtzeitig an, so kann das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation[^art_18a-2] die nötigen Massnahmen treffen und dem Kanton einen angemessenen Teil der Kosten auferlegen.
 
 [^art_18a-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254; BBl 1985 II 1445). 
-[^art_18a-2]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. November 2004 (SR 170.512.1) angepasst. 
+[^art_18a-2]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. November 2004 (AS 2004 4937) angepasst. 
 
 ### Biotope von regionaler und lokaler Bedeutung und ökologischer Ausgleich
 
@@ -402,7 +406,7 @@ Der Bundesrat umschreibt die Fälle, in denen eine Kommission mit Zustimmung des
 
 [^art_18b-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254; BBl 1985 II 1445). 
 
-### Stellung der Grundeigentümer und Bewirtschafter
+### Stellung der Grundeigen-
 
 #### Art. 18c[^art_18c-1] <a id="art-18c"></a>
 
@@ -485,9 +489,9 @@ Das Ansiedeln von Tieren und Pflanzen landes- oder standortfremder Arten, Untera
 
 [^art_23-1]: Fassung gemäss Art. 27 Ziff. 2 des Jagdgesetzes vom 20. Juni 1986, in Kraft seit 1. April 1988 (AS 1988 506; BBl 1983 II 1197). 
 
-### Abschnitt 3a:[^abschnitt_3a_68-1]
+### Abschnitt 3a:[^abschnitt_3a_69-1]
 
-[^abschnitt_3a_68-1]: Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214; BBl 1991 III 1121). 
+[^abschnitt_3a_69-1]: Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214; BBl 1991 III 1121). 
 
 ### Moore und Moorlandschaften von besonderer Schönheit und von nationaler Bedeutung 
 
@@ -546,9 +550,9 @@ Für den Schutz der Moore von besonderer Schönheit und von nationaler Bedeutung
 - c. Massnahmen zum Schutz von Menschen vor Naturereignissen;
 - d. die für die Anwendung der Buchstaben a–c notwendigen Infrastrukturanlagen.
 
-### Abschnitt 3b:[^abschnitt_3b_73_pärke_von_nationaler_bed-1] Pärke von nationaler Bedeutung
+### Abschnitt 3b:[^abschnitt_3b_74_pärke_von_nationaler_bed-1] Pärke von nationaler Bedeutung
 
-[^abschnitt_3b_73_pärke_von_nationaler_bed-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2006, in Kraft seit 1. Dez. 2007 (AS 2007 5237; BBl 2005 2151). 
+[^abschnitt_3b_74_pärke_von_nationaler_bed-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2006, in Kraft seit 1. Dez. 2007 (AS 2007 5237; BBl 2005 2151). 
 
 #### Begriff und Kategorien
 
@@ -659,9 +663,9 @@ Der Bundesrat erlässt Vorschriften über:
 
 [^art_23m-1]: SR 454 
 
-### Abschnitt 3c:[^abschnitt_3c_75_genetische_ressourcen-1] Genetische Ressourcen
+### Abschnitt 3c:[^abschnitt_3c_76_genetische_ressourcen-1] Genetische Ressourcen
 
-[^abschnitt_3c_75_genetische_ressourcen-1]: Eingefügt durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit 12. Okt. 2014 (AS 2014 2629; BBl 2013 3009). 
+[^abschnitt_3c_76_genetische_ressourcen-1]: Eingefügt durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit 12. Okt. 2014 (AS 2014 2629; BBl 2013 3009). 
 
 #### Sorgfaltspflicht
 
@@ -747,8 +751,7 @@ Die Artikel 23n und 23o gelten auch für traditionelles Wissen indigener und ort
 
 <sup>1</sup> Mit Busse bis zu 20 000 Franken wird bestraft, wer:
 
-- a. eine Bedingung oder eine Auflage nicht erfüllt, die unter Hinweis auf diese Strafbestimmung an die Gewährung eines Bundesbeitrages geknüpft wurde;
-- b.[^art_24a-2] gegen eine Ausführungsvorschrift verstösst, die aufgrund der Artikel 16, 18, 18a, 18b, 18c, 19, 20, 23c, 23d und 25a erlassen und deren Übertretung als strafbar erklärt worden ist.
+- a. eine Bedingung oder eine Auflage nicht erfüllt, die unter Hinweis auf diese Strafbestimmung an die Gewährung eines Bundesbeitrages geknüpft wurde; b.[^art_24a-2] gegen eine Ausführungsvorschrift verstösst, die aufgrund der Artikel 16, 18, 18a, 18b, 18c, 19, 20, 23c, 23d und 25a erlassen und deren Übertretung als strafbar erklärt worden ist.
 - c. unbefugt eine Handlung vornimmt, für die nach den Artikeln 19, 22 Absatz 1 oder 23 eine Bewilligung erforderlich ist.
 
 <sup>2</sup> Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich keine oder falsche Angaben nach Artikel 23o macht; handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 40 000 Franken. Der Richter kann die Veröffentlichung des Urteils anordnen.[^art_24a-3]
@@ -757,7 +760,7 @@ Die Artikel 23n und 23o gelten auch für traditionelles Wissen indigener und ort
 [^art_24a-2]: Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. Juli 1997 (AS 1997 1152; BBl 1995 IV 629). 
 [^art_24a-3]: Eingefügt durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit 12. Okt. 2014 (AS 2014 2629; BBl 2013 3009). 
 
-### Anwendung auf juristische
+### Anwendung auf juristische Personen und Handelsgesellschaften
 
 #### Art. 24b[^art_24b-1] <a id="art-24b"></a>
 
@@ -775,16 +778,11 @@ Artikel 69 des Strafgesetzbuches[^art_24c-2] über die Einziehung unrechtmässig
 [^art_24c-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 1987 (AS 1988 254; BBl 1985 II 1445). Fassung gemäss Art. 334 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979). 
 [^art_24c-2]: SR 311.0 
 
-### Strafverfolgung
-
 #### Art. 24d[^art_24d-1] <a id="art-24d"></a>
 
 <sup>1</sup> Die Strafverfolgung ist Sache der Kantone.
 
-<sup>2</sup> …[^art_24d-2]
-
 [^art_24d-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254; BBl 1985 II 1445). 
-[^art_24d-2]: Eingefügt durch Ziff. I des BG vom 21. Juni 1996 (AS 1997 1152; BBl 1995 IV 629). Aufgehoben durch Anhang 1 Ziff. 1 des BG vom 16. März 2012 über den Verkehr mit Tieren und Pflanzen geschützter Arten, mit Wirkung seit 1. Okt. 2013 (AS 2013 3095; BBl 2011 6985). 
 
 ### Wiederherstellung des rechtmässigen Zustandes
 
@@ -802,7 +800,7 @@ Wer ein aufgrund dieses Gesetzes geschütztes Natur- oder Kulturdenkmal, eine ge
 
 [^5_abschnitt_vollzug_organisation_und_inf-1]: Fassung gemäss Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit 1. Sept. 2014 (AS 2014 2629; BBl 2013 3009). 
 
-### Vollzugskompetenzen
+### Vollzugskompetenzen der Kantone
 
 #### Art. 24f[^art_24f-1] <a id="art-24f"></a>
 
@@ -818,7 +816,7 @@ Die Kantone vollziehen dieses Gesetz, soweit es den Vollzug nicht dem Bund über
 
 <sup>2</sup> Er koordiniert die Vollzugsmassnahmen der Kantone und der betroffenen Bundesstellen.
 
-[^art_24g-1]: Eingefügt durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit 1. Sept. 2014, Abs. 3 in Kraft seit 12. Okt. 2014 (AS 2014 2629; BBl 2013 3009). 
+[^art_24g-1]: Eingefügt durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit 1. Sept. 2014 (AS 2014 2629; BBl 2013 3009). 
 
 ### Vollzugskompetenzen des Bundes
 
@@ -832,7 +830,7 @@ Die Kantone vollziehen dieses Gesetz, soweit es den Vollzug nicht dem Bund über
 
 <sup>4</sup> Die Vollzugsbehörden des Bundes berücksichtigen die Natur- und Heimatschutzmassnahmen der Kantone.
 
-[^art_24h-1]: Eingefügt durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit 1. Sept. 2014 (AS 2014 2629; BBl 2013 3009). 
+[^art_24h-1]: Eingefügt durch Anhang des BB vom 21. März 2014 (Nagoya-Protokoll), in Kraft seit 1. Sept. 2014, Abs. 3 in Kraft seit 12. Okt. 2014 (AS 2014 2629; BBl 2013 3009). 
 [^art_24h-2]: SR 172.010
 
 ### Organisation[^organisation-1]
@@ -857,15 +855,15 @@ Die Kantone vollziehen dieses Gesetz, soweit es den Vollzug nicht dem Bund über
 
 [^art_25a-1]: Eingefügt durch Anhang Ziff. 1 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445). 
 
-## 6. Abschnitt: Schlussbestimmungen[^6_abschnitt_schlussbestimmungen104-1]
+## 6. Abschnitt: Schlussbestimmungen[^6_abschnitt_schlussbestimmungen105-1]
 
-[^6_abschnitt_schlussbestimmungen104-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214; BBl 1991 III 1121). 
+[^6_abschnitt_schlussbestimmungen105-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214; BBl 1991 III 1121). 
 
 ### Wiederherstellung von Mooren und Moorlandschaften
 
 #### Art. 25b[^art_25b-1] <a id="art-25b"></a>
 
-<sup>1</sup> Die Kantone bezeichnen die Anlagen, Bauten und Bodenveränderungen, die nach dem 1. Juni 1983 innerhalb von Mooren und Moorlandschaften von besonderer Schönheit und von nationaler Bedeutung erstellt wurden, den Schutzzielen widersprechen und nicht gestützt auf Nutzungszonen, welche dem Raumplanungsgesetz[^art_25b-2] entsprechen, rechtskräftig bewilligt worden sind.
+<sup>1</sup> Die Kantone bezeichnen die Anlagen, Bauten und Bodenveränderungen, die nach dem 1. Juni 1983 innerhalb von Mooren und Moorlandschaften von besonderer Schönheit und von nationaler Bedeutung erstellt wurden, den Schutzzielen widersprechen und nicht gestützt auf Nutzungszonen, welche dem Raumplanungsgesetz vom 22. Juni 1979[^art_25b-2] entsprechen, rechtskräftig bewilligt worden sind.
 
 <sup>2</sup> In der Moorlandschaft von Rothenthurm bezeichnen die Kantone Schwyz und Zug die Anlagen, Bauten und Bodenveränderungen, welche nach dem 1. Juni 1983 erstellt wurden und unter die Übergangsbestimmung von Artikel 24<sup>sexies</sup> Absatz 5 der Bundesverfassung[^art_25b-3] fallen.
 
@@ -895,6 +893,6 @@ Die Artikel 23n und 23o sind auf Tatbestände anwendbar, die sich auf einen Zuga
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes. Er erlässt die erforderlichen Ausführungsvorschriften.
 
-Datum des Inkrafttretens: 1. Januar 1967111
+Datum des Inkrafttretens: 1. Januar 1967112
 
-<sup>111</sup> BRB vom 27. Dez. 1966 
+<sup>112</sup> BRB vom 27. Dez. 1966 
