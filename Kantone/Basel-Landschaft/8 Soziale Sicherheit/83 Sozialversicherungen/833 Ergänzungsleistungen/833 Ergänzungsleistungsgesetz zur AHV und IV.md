@@ -3,7 +3,7 @@ canton: "BL"
 nr: "833"
 title: "Ergänzungsleistungsgesetz zur AHV und IV"
 link: "https://bl.clex.ch/app/de/texts_of_law/833"
-version_date: "2016-01-01"
+version_date: "2017-01-01"
 type: "Gesetz"
 adopted: "1973-02-15"
 in_force_since: "2003-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Ergänzungsleistungsgesetz zur AHV und IV
 
-Vom 15.02.1973 (Stand 01.01.2016)
+Vom 15.02.1973 (Stand 01.01.2017)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -20,7 +20,7 @@ gestützt auf § 63 Absatz 1 der Verfassung des Kantons Basel-Landschaft vom 17.
 
 beschliesst:[^preamble-2]
 
-[^preamble-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de)
+[^preamble-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de/art63)
 [^preamble-2]: In der Volksabstimmung vom 20. Mai 1973 angenommen.
 
 ## 1 Allgemeine Bestimmungen
@@ -29,14 +29,17 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Dieses Gesetz regelt die Ausrichtung von Leistungen nach der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung.
 
-### § 1a Heime <a id="art-1a"></a>
+### § 1a Heime (Art 25a Absatz 1 ELV[^art_1-1]) <a id="art-1a"></a>
 
-<sup>1</sup> Als im bundesrechtlichen Sinne kantonal anerkannte Heime gelten:
+<sup>1</sup> Als im bundesrechtlichen Sinne kantonal bewilligte und anerkannte Heime gelten:
 
-- a. die gemäss der kantonalen Sozialhilfegesetzgebung generell anerkannten sowie für die Aufenthaltsdauer einer bestimmten Person anerkannten Heime;
-- b. die übrigen Heime gemäss der kantonalen Sozialhilfegesetzgebung bis zum 31. Dezember 2010, sofern eine Tarifvereinbarung mit dem Kanton besteht;
+- a. die gemäss der kantonalen Sozialhilfegesetzgebung bewilligten bzw. generell anerkannten sowie für die Aufenthaltsdauer einer bestimmten Person anerkannten Heime;
+- b. die gemäss dem Gesetz vom 29. September 2016[^art_1a-1] über die Behindertenhilfe (BHG) anerkannten Heime;
 - c. die auf den kantonalen Pflegeheimlisten aufgeführten Heime;
 - d. die aufgrund interkantonaler Vereinbarungen anerkannten Heime.
+
+[^art_1-1]: SR [831.301](https://db.clex.ch/link/Bund/831.301/de)
+[^art_1a-1]: GS 2016.071, SGS [853](https://bl.clex.ch/data/853/de)
 
 ### § 2 Persönliche Auslagen <a id="art-2"></a>
 
@@ -50,13 +53,17 @@ beschliesst:[^preamble-2]
 
 ### § 2b Anrechenbare Kosten in Heimen für Kinder, Jugendliche und Erwachsene <a id="art-2b"></a>
 
-<sup>1</sup> Bei Personen, die in einem Heim leben, gelten die Taxen als anrechenbare Heimkosten.
+<sup>1</sup> Bei Personen, die in einem Heim leben, gelten grundsätzlich die Taxen als anrechenbare Heimkosten.
+
+<sup>2</sup> In der Behindertenhilfe entsprechen die Taxen den Kosten für die nicht personalen Leistungen gemäss § 19 des Gesetzes vom 29. September 2016[^art_2b-1] über die Behindertenhilfe (BHG).
+
+[^art_2b-1]: GS 2016.071, SGS [853](https://bl.clex.ch/data/853/de/art19)
 
 ### § 2c Krankheits- und Behinderungskosten <a id="art-2c"></a>
 
 <sup>1</sup> Der Regierungsrat legt fest:
 
-- a. die Vergütungen für die einzelnen Krankheits- und Behinderungskosten,
+- a. die Vergütungen für die einzelnen Krankheits- und Behinderungskosten;
 - b. die Höchstbeträge für die zusätzlich zur jährlichen Ergänzungsleistung vergüteten Krankheits- und Behinderungskosten.
 
 <sup>2</sup> Er orientiert sich bei der Festlegung der Vergütungen gemäss Absatz 1 Buchstabe a an einer wirtschaftlichen und zweckmässigen Leistungserbringung.
@@ -127,9 +134,9 @@ beschliesst:[^preamble-2]
 [^art_15-1]: GS 23.286
 [^art_15-2]: GS 24.835
 
-### § 16 Inkrafttreten, Verordnung <a id="art-16"></a>
+### § 16 In-Kraft-Treten, Verordnung <a id="art-16"></a>
 
-<sup>1</sup> Der Landrat bestimmt das Inkrafttreten dieses Gesetzes.[^art_16-1]
+<sup>1</sup> Der Landrat bestimmt das In-Kraft-Treten dieses Gesetzes.[^art_16-1]
 
 <sup>2</sup> Der Regierungsrat erlässt die Verordnung zu diesem Gesetz.
 
@@ -139,4 +146,4 @@ GS 25.130
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/1847)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3350)
