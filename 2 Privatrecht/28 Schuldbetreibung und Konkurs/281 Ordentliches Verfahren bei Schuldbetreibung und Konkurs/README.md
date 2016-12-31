@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [281.1](281.1%20Bundesgesetz%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs%20%28SchKG%29.md) | Bundesgesetz vom 11. April 1889 über Schuldbetreibung und Konkurs (SchKG) | SchKG | 1892-01-01 | 2016-07-01 ([AS 2016 1803](https://fedlex.data.admin.ch/eli/oc/2016/322)) |
+| [281.1](281.1%20Bundesgesetz%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs%20%28SchKG%29.md) | Bundesgesetz vom 11. April 1889 über Schuldbetreibung und Konkurs (SchKG) | SchKG | 1892-01-01 | 2017-01-01 ([AS 2016 4651](https://fedlex.data.admin.ch/eli/oc/2016/752)) |
 | [281.11](281.11%20Verordnung%20betreffend%20die%20Oberaufsicht%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs%20%28OAV-SchKG%29.md) | Verordnung vom 22. November 2006 betreffend die Oberaufsicht über Schuldbetreibung und Konkurs (OAV-SchKG) | OAV-SchKG | 2007-01-01 | 2012-01-01 ([AS 2011 5227](https://fedlex.data.admin.ch/eli/oc/2011/752)) |
 | [281.112.1](281.112.1%20Verordnung%20des%20EJPD%20%C3%BCber%20die%20elektronische%20%C3%9Cbermittlung%20im%20Bereich%20Schuldbetreibung%20und%20Konkurs.md) | Verordnung des EJPD über die elektronische Übermittlung im Bereich Schuldbetreibung und Konkurs |  | 2011-03-01 | 2015-12-01 ([AS 2015 4489](https://fedlex.data.admin.ch/eli/oc/2015/749)) |
 | [281.31](281.31%20Verordnung%20%C3%BCber%20die%20im%20Betreibungs-%20und%20Konkursverfahren%20zu%20verwendenden%20Formulare%20und%20Register%E2%80%A6%20%28VFRR%29.md) | Verordnung vom 5. Juni 1996 über die im Betreibungs- und Konkursverfahren zu verwendenden Formulare und Register sowie die Rechnungsführung (VFRR) | VFRR | 1997-01-01 | 2016-01-01 ([AS 2015 4007](https://fedlex.data.admin.ch/eli/oc/2015/671)) |
