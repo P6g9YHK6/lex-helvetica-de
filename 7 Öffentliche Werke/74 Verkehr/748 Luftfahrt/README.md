@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 41](https://img.shields.io/badge/Erlasse-41-A3261F)
+![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
 
 ## Erlasse
 
@@ -12,7 +12,6 @@
 | [748.01](748.01%20Verordnung%20%C3%BCber%20die%20Luftfahrt%20%28Luftfahrtverordnung%2C%20LFV%29.md) | Verordnung vom 14. November 1973 über die Luftfahrt (Luftfahrtverordnung, LFV) | LFV | 1974-01-01 | 2017-01-01 ([AS 2016 739](https://fedlex.data.admin.ch/eli/oc/2016/142)) |
 | [748.03](748.03%20Verordnung%20%C3%BCber%20die%20Finanzhilfen%20f%C3%BCr%20Ausbildungen%20im%20Bereich%20der%20Luftfahrt%20%28VFAL%29.md) | Verordnung vom 1. Juli 2015 über die Finanzhilfen für Ausbildungen im Bereich der Luftfahrt (VFAL) | VFAL | 2016-01-01 | 2016-01-01 ([AS 2015 2479](https://fedlex.data.admin.ch/eli/oc/2015/464)) |
 | [748.111.1](748.111.1%20Verordnung%20%C3%BCber%20die%20Wahrung%20der%20Lufthoheit%20%28VWL%29.md) | Verordnung vom 23. März 2005 über die Wahrung der Lufthoheit (VWL) | VWL | 2005-05-01 | 2014-04-01 ([AS 2014 701](https://fedlex.data.admin.ch/eli/oc/2014/148)) |
-| [748.111.2](748.111.2%20Verordnung%20%C3%BCber%20Testfl%C3%BCge%20im%20Rahmen%20des%20Projekts%20%C2%ABSolar%20Impulse%C2%BB.md) | Verordnung vom 17. Februar 2010 über Testflüge im Rahmen des Projekts «Solar Impulse» |  | 2010-04-01 | 2014-01-01 ([AS 2013 4513](https://fedlex.data.admin.ch/eli/oc/2013/796)) |
 | [748.112.11](748.112.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Bundesamtes%20f%C3%BCr%20Zivilluftfahrt%20%28GebV-BAZL%29.md) | Verordnung vom 28. September 2007 über die Gebühren des Bundesamtes für Zivilluftfahrt (GebV-BAZL) | GebV-BAZL | 2008-01-01 | 2016-01-01 ([AS 2015 4411](https://fedlex.data.admin.ch/eli/oc/2015/732)) |
 | [748.121.11](748.121.11%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Verkehrsregeln%20f%C3%BCr%20Luftfahrzeuge%20%28VRV-L%29.md) | Verordnung des UVEK vom 20. Mai 2015 über die Verkehrsregeln für Luftfahrzeuge (VRV-L) | VRV-L | 2015-06-15 | 2015-07-15 ([AS 2015 2177](https://fedlex.data.admin.ch/eli/oc/2015/400)) |
 | [748.122](748.122%20Verordnung%20des%20UVEK%20%C3%BCber%20Sicherheitsmassnahmen%20im%20Luftverkehr%20%28VSL%29.md) | Verordnung des UVEK vom 20. Juli 2009 über Sicherheitsmassnahmen im Luftverkehr (VSL) | VSL | 2009-08-01 | 2016-05-15 ([AS 2016 1269](https://fedlex.data.admin.ch/eli/oc/2016/250)) |
