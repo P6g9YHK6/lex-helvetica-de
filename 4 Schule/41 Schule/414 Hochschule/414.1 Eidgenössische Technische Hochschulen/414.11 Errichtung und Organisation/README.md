@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,5 @@
 | [414.110.21](414.110.21%20Gesch%C3%A4ftsordnung%20der%20ETH-Beschwerdekommission%20%282003%29.md) | Geschäftsordnung vom 18. September 2003 der ETH-Beschwerdekommission |  | 2004-01-01 | 2011-08-15 ([AS 2011 3563](https://fedlex.data.admin.ch/eli/oc/2011/490)) |
 | [414.110.3](414.110.3%20Verordnung%20%C3%BCber%20den%20Bereich%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschulen%20%28Verordnung%20ETH-Bereich%29.md) | Verordnung vom 19. November 2003 über den Bereich der Eidgenössischen Technischen Hochschulen (Verordnung ETH-Bereich) |  | 2004-01-01 | 2015-01-01 ([AS 2014 4579](https://fedlex.data.admin.ch/eli/oc/2014/770)) |
 | [414.110.37](414.110.37%20Verordnung%20des%20ETH-Rates%20%C3%BCber%20die%20Eidgen%C3%B6ssischen%20Technischen%20Hochschulen%20Z%C3%BCrich%E2%80%A6%20%28ETHZ-ETHL-Verordnung%29.md) | Verordnung des ETH-Rates vom 13. November 2003 über die Eidgenössischen Technischen Hochschulen Zürich und Lausanne (ETHZ-ETHL-Verordnung) |  | 2004-01-01 | 2009-05-01 ([AS 2009 1145](https://fedlex.data.admin.ch/eli/oc/2009/186)) |
-| [414.110.372.1](414.110.372.1%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20Eidgen%C3%B6ssischen%20Technischen%E2%80%A6%20%28Organisationsverordnung%20ETHL%29.md) | Verordnung vom 1. März 2004 über die Organisation der Eidgenössischen Technischen Hochschule Lausanne (Organisationsverordnung ETHL) |  | 2004-10-01 | 2004-10-01 ([AS 2005 4723](https://fedlex.data.admin.ch/eli/oc/2005/624)) |
 | [414.110.373.1](414.110.373.1%20Verordnung%20%C3%BCber%20die%20Habilitation%20an%20der%20Eidgen%C3%B6ssischen%E2%80%A6%20%28Habilitationsverordnung%20ETH%20Z%C3%BCrich%29.md) | Verordnung vom 2. Juni 2004 über die Habilitation an der Eidgenössischen Technischen Hochschule Zürich (Habilitationsverordnung ETH Zürich) |  | 2004-07-01 | 2008-08-01 ([AS 2008 4503](https://fedlex.data.admin.ch/eli/oc/2008/632)) |
 | [414.110.422.3](414.110.422.3%20Verordnung%20%C3%BCber%20die%20Zulassung%20zur%20Eidgen%C3%B6ssischen%20Technischen%20Hochschule%20Lausanne.md) | Verordnung vom 8. Mai 1995 über die Zulassung zur Eidgenössischen Technischen Hochschule Lausanne |  | 1995-10-01 | 2015-12-01 ([AS 2015 4115](https://fedlex.data.admin.ch/eli/oc/2015/691)) |
