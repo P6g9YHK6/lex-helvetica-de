@@ -4,7 +4,7 @@ nr: "331"
 title: "Gesetz über die Staats- und Gemeindesteuern"
 short: "Steuergesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/331"
-version_date: "2016-01-01"
+version_date: "2017-01-01"
 type: "Gesetz"
 adopted: "1974-02-07"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Steuergesetz)
 
-Vom 07.02.1974 (Stand 01.01.2016)
+Vom 07.02.1974 (Stand 01.01.2017)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:[^preamble-1]
 
@@ -466,7 +466,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:[^preamble-1]
 
 <sup>1</sup> Von den steuerbaren Einkünften werden abgezogen:
 
-- a. bei unselbständiger Erwerbstätigkeit die Erwerbsunkosten, wie Kosten für Fahrten zwischen Wohn- und Arbeitsstätte, Mehrkosten der Verpflegung und für Schichtarbeit, die Kosten für Berufskleider, Schwerarbeit, besonderen Kleiderverschleiss, Berufswerkzeuge, Fachliteratur, die statutarischen Mitgliederbeiträge des Berufsverbandes und übrige Berufsauslagen (vorbehältlich § 29 Absatz 1 Buchstabe k<sup>ter</sup>) sowie eine zusätzliche Pauschale von CHF 500. Der Umfang dieser Erwerbsunkosten wird durch den Regierungsrat näher geregelt;
+- a. bei unselbständiger Erwerbstätigkeit die Erwerbsunkosten wie Kosten für Fahrten zwischen Wohn- und Arbeitsstätte bis zu einem jährlichen Maximalbetrag von CHF 6'000, Mehrkosten der Verpflegung und für Schichtarbeit, die Kosten für Berufskleider, Schwerarbeit, besonderen Kleiderverschleiss, Berufswerkzeuge, Fachliteratur, die statutarischen Mitgliederbeiträge des Berufsverbandes und übrige Berufsauslagen (vorbehältlich § 29 Absatz 1 Buchstabe k<sup>ter</sup>) sowie eine zusätzliche Pauschale von CHF 500; der Umfang dieser Erwerbsunkosten wird durch den Regierungsrat näher geregelt;
 - b. bei selbständiger Erwerbstätigkeit die für die Erzielung des Erwerbseinkommens geschäfts- oder berufsmässig begründeten Aufwendungen unter Ausschluss der Zahlungen von Bestechungsgeldern im Sinne des schweizerischen Strafrechts an schweizerische oder fremde Amtsträger, die Prämien des Unternehmers für Betriebsunfallversicherung, die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, des eigenen Personals, die geschäftsmässig begründeten Abschreibungen und Rückstellungen sowie die eingetretenen und verbuchten Verluste auf Geschäftsvermögen, Zinsen auf Geschäftsschulden sowie Zinsen, die auf Beteiligungen nach § 24 Buchstabe b entfallen;
 - c. die nachgewiesenen und selbst getragenen Kosten, jedoch höchstens CHF 5'500 pro Jahr, für die Drittbetreuung jedes Kindes, welches das 14. Altersjahr noch nicht vollendet hat und mit der steuerpflichtigen Person, die für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten in direktem kausalem Zusammenhang mit der Erwerbstätigkeit, Ausbildung oder Erwerbsunfähigkeit der steuerpflichtigen Person stehen;
 - d. die Beiträge des Arbeitgebers an Einrichtungen der beruflichen Vorsorge zugunsten des eigenen Personals, sofern jede zweckwidrige Verwendung ausgeschlossen ist;
@@ -1058,9 +1058,9 @@ Je nach Höhe des satzbestimmenden Einkommens wird der Steuerbetrag für das Ste
 - a. Rechtsgeschäfte, die hinsichtlich der Verfügungsgewalt wirtschaftlich wie eine Veräusserung wirken;
 - b. Belastungen von Grundstücken mit privatrechtlichen Dienstbarkeiten oder öffentlich-rechtlichen Eigentumsbeschränkungen, wenn diese die unbeschränkte Bewirtschaftung oder den Veräusserungswert der Grundstücke dauernd und wesentlich beeinträchtigen und die Belastung gegen Entgelt erfolgt; die Besteuerung als Grundstückgewinn unterbleibt, soweit das Entgelt gemäss den §§ 24 Buchstabe d und 53 Absatz 1 steuerbar ist.
 
-##### § 73 2. Steuerfreie Veräusserungen <a id="art-73"></a>
+##### § 73 2. Steuerfreie Veräusserungen und Steueraufschub <a id="art-73"></a>
 
-<sup>1</sup> Die Grundstückgewinnsteuer wird nicht erhoben:
+<sup>1</sup> Die Grundstückgewinnsteuer wird nicht erhoben (Buchstaben b, e und f) bzw. aufgeschoben (Buchstaben a, c, d, g, g<sup>bis</sup>, h, i und k):
 
 - a. bei Erbvorbezug, Erbgang (Erbfolge, Erbteilung, Vermächtnis) oder Schenkung, bei Eigentumswechsel unter Ehegatten im Zusammenhang mit dem Güterrecht sowie zur Abgeltung ausserordentlicher Beiträge eines Ehegatten an den Unterhalt der Familie (Art. 165 ZGB) und scheidungsrechtlicher Ansprüche, sofern beide Ehegatten einverstanden sind;
 - b. bei periodisch wiederkehrenden Leistungen aus Baurechts- und Nutzungsverträgen;
@@ -1071,7 +1071,7 @@ Je nach Höhe des satzbestimmenden Einkommens wird der Steuerbetrag für das Ste
 - g. ohne wertmässige Änderung der Beteiligungsverhältnisse bei Umwandlung von gemeinschaftlichem Eigentum;
 - g<sup>bis</sup>. bei Umstrukturierungen gemäss § 26 und § 56 sowie bei Ersatzbeschaffungen gemäss § 55 Absatz 2;
 - h. bei vollständiger oder teilweiser Veräusserung von Liegenschaften des betriebsnotwendigen Anlagevermögens im Sinne von § 32 Absatz 3 (ohne Landwirtschaftsbetriebe), soweit der Erlös in der Regel innert 2 Jahre zum Erwerb von Liegenschaften des betriebsnotwendigen Anlagevermögens in der Schweiz verwendet wird;
-- i. bei vollständiger oder teilweiser Veräusserung von land- oder forstwirtschaftlichen Liegenschaften, soweit der Erlös in der Regel innert 2 Jahre zum Erwerb einer selbstbewirtschafteten Ersatzliegenschaft in der Schweiz oder zur Verbesserung der eigenen, selbstbewirtschafteten land- oder forstwirtschaftlichen Liegenschaften verwendet wird;
+- i. bei vollständiger oder teilweiser Veräusserung von land- oder forstwirtschaftlichen Grundstücken, soweit der Erlös in der Regel innert 2 Jahre zum Erwerb eines selbstbewirtschafteten Grundstückes in der Schweiz oder zur Verbesserung der eigenen, selbstbewirtschafteten land- oder forstwirtschaftlichen Grundstücke verwendet wird;
 - k. bei Veräusserung einer dauernd und ausschliesslich selbstbewohnten Liegenschaft, sofern der Erlös in der Regel innert 2 Jahre zum Erwerb einer gleichgenutzten Ersatzliegenschaft in der Schweiz verwendet wird.
 
 ##### § 74 III. Steuersubjekt <a id="art-74"></a>
@@ -1086,7 +1086,7 @@ Je nach Höhe des satzbestimmenden Einkommens wird der Steuerbetrag für das Ste
 
 <sup>1</sup> Grundstückgewinn ist der Betrag, um den der Veräusserungserlös die Gestehungskosten (Erwerbspreis und wertvermehrende Aufwendungen) übersteigt.
 
-<sup>2</sup> Soweit das Grundstück durch steuerfreie Handänderung im Sinne von § 73 Buchstaben a, c, d oder g erworben worden ist, wird zur Berechnung des Gewinnes auf die letzte steuerbegründende Veräusserung abgestellt. Bei Veräusserung des im Kanton Basel-Landschaft gelegenen Ersatzobjektes im Sinne von § 73 Buchstaben h, i oder k wird der steuerfrei übertragene Grundstückgewinn von den Gestehungskosten des Ersatzobjektes abgezogen.
+<sup>2</sup> Soweit das Grundstück durch steuerfreie Handänderung im Sinne von § 73 Buchstaben a, c, d, g oder g<sup>bis</sup> erworben worden ist, wird zur Berechnung des Gewinnes auf die letzte steuerbegründende Veräusserung abgestellt. Bei Veräusserung des im Kanton Basel-Landschaft gelegenen Ersatzobjektes im Sinne von § 73 Buchstaben h, i oder k wird der steuerfrei übertragene Grundstückgewinn von den Gestehungskosten des Ersatzobjektes abgezogen.
 
 <sup>3</sup> Vorbehalten bleibt § 77 Absatz 3.
 
@@ -1334,7 +1334,7 @@ Je nach Höhe des satzbestimmenden Einkommens wird der Steuerbetrag für das Ste
 - a. Ausweise, die den gesamten Lohn und ähnliche Bezüge des Steuerpflichtigen aus unselbständigem Erwerb in dem für die Bemessung massgebenden Zeitraum belegen;
 - a<sup>bis</sup>. Bescheinigungen über die Beiträge aus Einrichtungen der beruflichen Vorsorge und für anerkannte Vorsorgeformen, sofern diese nicht im Lohnausweis aufgeführt werden;
 - b. ein vom Steuerpflichtigen oder von dessen gesetzlichem Vertreter unterschriebenes Verzeichnis der Wertschriften und der sonstigen Kapitalanlagen;
-- c. von buchführenden Steuerpflichtigen ausserdem die Bilanzen sowie Gewinn- und Verlustrechnungen der für die Bemessung massgebenden Geschäftsjahre;
+- c. von buchführenden Steuerpflichtigen ausserdem die Bilanz und die Erfolgsrechnung sowie der dazugehörende Anhang des für die Bemessung massgebenden Geschäftsjahres;
 - d. von nicht buchführenden selbständig erwerbenden Steuerpflichtigen eine Aufstellung über die Berechnung des Einkommens aus selbständigem Erwerb.
 
 <sup>2</sup> Der Regierungsrat kann vorschreiben, dass weitere Aufstellungen beigelegt werden.
@@ -1442,11 +1442,11 @@ Je nach Höhe des satzbestimmenden Einkommens wird der Steuerbetrag für das Ste
 
 ##### § 115 3. Des Arbeitgebenden <a id="art-115"></a>
 
-<sup>1</sup> Arbeitgebende sind verpflichtet, für jede arbeitnehmende Person einen Ausweis über Lohn, Gehalt und sonstige Bezüge auszustellen und diesen für jede Steuerperiode direkt der kantonalen Steuerverwaltung einzureichen. Dieselbe Bescheinigungspflicht gilt für geldwerte Vorteile aus echten Mitarbeiterbeteiligungen sowie über die Zuteilung und die Ausübung von Mitarbeiteroptionen.
+<sup>1</sup> Arbeitgebende sind verpflichtet, für jede arbeitnehmende Person einen Ausweis über Lohn, Gehalt und sonstige Bezüge auszustellen. Dieselbe Bescheinigungspflicht gilt für geldwerte Vorteile aus echten Mitarbeiterbeteiligungen sowie über die Zuteilung und die Ausübung von Mitarbeiteroptionen.
 
 <sup>2</sup> Die Leistungen des Arbeitgebenden sind auf einem amtlichen Formular oder in einer anderen, von der kantonalen Steuerverwaltung genehmigten Form zu bescheinigen.
 
-<sup>3</sup> Der steuerpflichtigen Person ist ebenfalls ein Exemplar des Lohnausweises zuzustellen.
+<sup>3</sup> Der steuerpflichtigen Person ist für jede Steuerperiode ein Exemplar des Lohnausweises zuzustellen.
 
 <sup>4</sup> Die gleichen Pflichten hat, wer einer steuerpflichtigen Person Renten, Ruhegehälter und ähnliche Vergütungen ausrichtet.
 
@@ -1839,7 +1839,7 @@ Je nach Höhe des satzbestimmenden Einkommens wird der Steuerbetrag für das Ste
 
 #### § 148 I. Steuerbetrug <a id="art-148"></a>
 
-<sup>1</sup> Wer zum Zwecke der Steuerhinterziehung gefälschte, verfälschte oder inhaltlich unwahre Urkunden wie Geschäftsbücher, Bilanzen, Erfolgsrechnungen oder Lohnausweise und andere Bescheinigungen Dritter zur Täuschung gebraucht, wer als zum Steuerabzug an der Quelle Verpflichteter abgezogene Steuern zu seinem oder eines andern Nutzen verwendet, wird mit Gefängnis oder mit Busse bis zu CHF 30'000 bestraft.
+<sup>1</sup> Wer zum Zwecke der Steuerhinterziehung gefälschte, verfälschte oder inhaltlich unwahre Urkunden wie Geschäftsbücher, Bilanzen, Erfolgsrechnungen oder Lohnausweise und andere Bescheinigungen Dritter zur Täuschung gebraucht oder als zum Steuerabzug an der Quelle Verpflichteter abgezogene Steuern zu seinem oder eines andern Nutzen verwendet, wird mit Freiheitsstrafe bis zu 3 Jahren oder Geldstrafe bestraft. Eine bedingte Strafe kann mit Busse bis zu CHF 10'000 verbunden werden.
 
 <sup>2</sup> Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
 
@@ -1857,7 +1857,9 @@ Je nach Höhe des satzbestimmenden Einkommens wird der Steuerbetrag für das Ste
 
 <sup>4</sup> Wie ein Gehilfe wird bestraft, wer jemanden, der sich eines Steuervergehens im vorstehenden Sinne schuldig gemacht hat, der Strafverfolgung oder dem Strafvollzug entzieht.
 
-<sup>5</sup> Die Strafverfolgung der Steuervergehen verjährt nach Ablauf von 10 Jahren, seitdem der Täter die letzte strafbare Tätigkeit ausgeführt hat. Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber dem Täter, dem Anstifter oder dem Gehilfen unterbrochen. Die Unterbrechung wirkt dabei gegenüber jeder der 3 genannten Personen. Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen; sie kann aber insgesamt nicht um mehr als 5 Jahre hinausgeschoben werden.
+<sup>5</sup> Die Strafverfolgung der Steuervergehen verjährt nach Ablauf von 15 Jahren seit der letzten strafbaren Handlung.
+
+<sup>6</sup> Die Verjährung tritt nicht ein, wenn vor Ablauf der Verjährungsfrist ein erstinstanzliches Urteil ergangen ist.
 
 [^art_149-1]: SR [311.0](https://db.clex.ch/link/Bund/311.0/de)
 
@@ -1964,6 +1966,8 @@ Je nach Höhe des satzbestimmenden Einkommens wird der Steuerbetrag für das Ste
 
 <sup>3</sup> Beweismittel aus einem Nachsteuerverfahren dürfen in einem Strafverfahren wegen Steuerhinterziehung nur dann verwendet werden, wenn sie weder unter Androhung einer Veranlagung nach pflichtgemässem Ermessen mit Umkehr der Beweislast noch unter Androhung einer Busse wegen Verletzung von Verfahrenspflichten beschafft wurden.
 
+<sup>4</sup> Nach Abschluss der Untersuchung erlässt die kantonale Steuerverwaltung eine Verfügung, die sie der betroffenen Person schriftlich eröffnet.
+
 ##### § 162 III. Meldepflicht <a id="art-162"></a>
 
 <sup>1</sup> Die Beamten des Staates und der Gemeinden sowie die Gemeinderäte haben die Pflicht, die Widerhandlungen und Nachsteuerfälle, die ihnen gemeldet oder auf andere Weise bei ihrer amtlichen Tätigkeit zur Kenntnis gelangt sind, bei der Steuerverwaltung anzuzeigen.
@@ -1990,11 +1994,11 @@ Je nach Höhe des satzbestimmenden Einkommens wird der Steuerbetrag für das Ste
 
 ##### § 166 VII. Verfolgungsverjährung <a id="art-166"></a>
 
-<sup>1</sup> Die Strafverfolgung wegen Verletzung von Verfahrenspflichten verjährt 2 Jahre und diejenige wegen versuchter Steuerhinterziehung 4 Jahre nach dem rechtskräftigen Abschluss des Verfahrens, in dem die Verfahrenspflichten verletzt oder die versuchte Steuerhinterziehung begangen wurde.
+<sup>1</sup> Die Strafverfolgung wegen Verletzung von Verfahrenspflichten verjährt 3 Jahre und diejenige wegen versuchter Steuerhinterziehung 6 Jahre nach dem rechtskräftigen Abschluss des Verfahrens, in dem die Verfahrenspflichten verletzt oder die versuchte Steuerhinterziehung begangen wurde.
 
 <sup>2</sup> Die Strafverfolgung wegen vollendeter Steuerhinterziehung verjährt 10 Jahre nach dem Ablauf der Steuerperiode, für die der Steuerpflichtige nicht oder unvollständig veranlagt wurde oder der Steuerabzug an der Quelle nicht gesetzmässig erfolgte, oder 10 Jahre nach Ablauf des Kalenderjahres, in dem eine unrechtmässige Rückerstattung oder ein ungerechtfertigter Erlass erwirkt wurde oder Nachlasswerte im Inventarverfahren verheimlicht oder beiseite geschafft wurden.
 
-<sup>3</sup> Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber dem Steuerpflichtigen oder gegenüber den in § 153 genannten Personen unterbrochen. Die Unterbrechung wirkt sowohl gegenüber dem Steuerpflichtigen wie auch gegenüber diesen anderen Personen. Mit jeder Unterbrechung beginnt die Verjährungsfrist von neuem zu laufen; sie kann aber insgesamt nicht um mehr als die Hälfte ihrer ursprünglichen Dauer verlängert werden.
+<sup>3</sup> Die Verjährung tritt nicht mehr ein, wenn die kantonale Steuerverwaltung vor Ablauf der Verjährungsfrist eine Verfügung erlassen hat.
 
 ## 4 Finanzausgleich
 
@@ -2240,11 +2244,15 @@ Je nach Höhe des satzbestimmenden Einkommens wird der Steuerbetrag für das Ste
 
 <sup>1</sup> Die Zuteilung von Gratisaktien und Gratisnennwerterhöhungen werden bei der Kapitalrückzahlung als Einkommen besteuert, sofern die Ausgabe resp. Erhöhung vor dem Jahr 2016 stattgefunden hat und die Vermögensrechte zum Privatvermögen gehören. Gleiches gilt, wenn die Vermögensrechte zum Geschäftsvermögen gehören und die Ausgabe von Gratisaktien oder die Gratisnennwerterhöhung nicht verbucht wurde.
 
+### § 205 XVI. Vorbehalt des milderen Rechts <a id="art-205"></a>
+
+<sup>1</sup> Für die Beurteilung von Straftaten, die in den Steuerperioden vor 2017 begangen wurden, ist das neue Recht anwendbar, sofern dieses milder ist als das in jenen Steuerperioden geltende Recht.
+
 Fundstelle: GS 25.427
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3288)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3290)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -2687,6 +2695,22 @@ Fundstelle: GS 25.427
 | 26.03.2015 | 01.01.2016 | § 183 Abs. 2 | geändert | GS 2015.036 |
 | 26.03.2015 | 01.01.2016 | § 204 | eingefügt | GS 2015.036 |
 | 26.03.2015 | 01.01.2016 | Anhang 1 | Inhalt geändert | GS 2015.036 |
+| 29.09.2016 | 01.01.2017 | § 29 Abs. 1, Bst. a. | geändert | GS 2016.066 |
+| 29.09.2016 | 01.01.2017 | § 73 | Titel geändert | GS 2016.066 |
+| 29.09.2016 | 01.01.2017 | § 73 Abs. 1 | geändert | GS 2016.066 |
+| 29.09.2016 | 01.01.2017 | § 73 Abs. 1, Bst. i. | geändert | GS 2016.066 |
+| 29.09.2016 | 01.01.2017 | § 75 Abs. 2 | geändert | GS 2016.066 |
+| 29.09.2016 | 01.01.2017 | § 103 Abs. 1, Bst. c. | geändert | GS 2016.066 |
+| 29.09.2016 | 01.01.2017 | § 115 Abs. 1 | geändert | GS 2016.066 |
+| 29.09.2016 | 01.01.2017 | § 115 Abs. 3 | geändert | GS 2016.066 |
+| 29.09.2016 | 01.01.2017 | § 148 Abs. 1 | geändert | GS 2016.066 |
+| 29.09.2016 | 01.01.2017 | § 149 Abs. 5 | geändert | GS 2016.066 |
+| 29.09.2016 | 01.01.2017 | § 149 Abs. 6 | eingefügt | GS 2016.066 |
+| 29.09.2016 | 01.01.2017 | § 161 Abs. 4 | eingefügt | GS 2016.066 |
+| 29.09.2016 | 01.01.2017 | § 166 Abs. 1 | geändert | GS 2016.066 |
+| 29.09.2016 | 01.01.2017 | § 166 Abs. 3 | geändert | GS 2016.066 |
+| 29.09.2016 | 01.01.2017 | § 205 | eingefügt | GS 2016.066 |
+| 29.09.2016 | 01.01.2017 | Anhang 1 | Inhalt geändert | GS 2016.066 |
 | 12.01.2017 | 01.01.2016 | § 27<sup>ter</sup> Abs. 5 | geändert | GS 2017.022 |
 | 12.01.2017 | 01.01.2016 | § 27<sup>ter</sup> Abs. 5, Tabelle, "bis CHF" | umbenannt | GS 2017.022 |
 | 12.01.2017 | 01.01.2016 | § 27<sup>ter</sup> Abs. 5, Tabelle, "bis CHF" | umbenannt | GS 2017.022 |
