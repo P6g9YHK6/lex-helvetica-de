@@ -10,5 +10,5 @@
 |---|---|---|---|---|
 | [741.000](741.000%20Einf%C3%BChrungsgesetz%20zum%20Strassenverkehrsgesetz%20%28EG%20SVG%29.md) | Einführungsgesetz zum Strassenverkehrsgesetz | EG SVG | 2004-04-25 | 2011-01-01 |
 | [741.010](741.010%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Strassenverkehrsgesetz%20%28VEG%20SVG%29.md) | Verordnung zum Einführungsgesetz zum Strassenverkehrsgesetz | VEG SVG | 2004-10-25 | 2014-12-01 |
-| [741.011](741.011%20Standeskommissionsbeschluss%20%C3%BCber%20die%20H%C3%B6he%20der%20Strassenverkehrsabgaben.md) | Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben |  | 2006-01-01 | 2016-01-01 |
+| [741.011](741.011%20Standeskommissionsbeschluss%20%C3%BCber%20die%20H%C3%B6he%20der%20Strassenverkehrsabgaben.md) | Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben |  | 2006-01-01 | 2017-01-01 |
 | [741.012](741.012%20Standeskommissionsbeschluss%20%C3%BCber%20das%20geb%C3%BChrenpflichtige%20Parkieren%20%28StKB%20Parkgeb%C3%BChren%29.md) | Standeskommissionsbeschluss über das gebührenpflichtige Parkieren | StKB Parkgebühren | 2016-10-01 | 2016-10-01 |
