@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [354.100](354.100%20Polizeigesetz%20%28Polizeiorganisationsgesetz%29.md) | Polizeigesetz | Polizeiorganisationsgesetz | 2006-01-01 | 2016-01-01 |
+| [354.100](354.100%20Polizeigesetz%20%28Polizeiorganisationsgesetz%29.md) | Polizeigesetz | Polizeiorganisationsgesetz | 2006-01-01 | 2017-01-01 |
 | [354.110](354.110%20Beschluss%20%C3%BCber%20den%20Personalbestand%20der%20Schaffhauser%20Polizei.md) | Beschluss über den Personalbestand der Schaffhauser Polizei |  | 2004-12-13 | 2004-12-13 |
 | [354.111](354.111%20Polizeiverordnung%20%28PolV%29.md) | Polizeiverordnung | PolV | 2004-10-01 | 2015-06-01 |
 | [354.112](354.112%20Verordnung%20%C3%BCber%20Registraturen%20und%20elektronische%20Datenverarbeitung%20bei%20der%20Schaffhauser%20Polizei%20%28RegVO%29.md) | Verordnung über Registraturen und elektronische Datenverarbeitung bei der Schaffhauser Polizei | RegVO | 2004-04-01 | 2011-01-01 |

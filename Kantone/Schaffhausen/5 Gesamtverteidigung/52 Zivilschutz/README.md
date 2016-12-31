@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [520.101](520.101%20Verordnung%20%C3%BCber%20den%20Zivilschutz%20%28Kantonale%20Zivilschutzverordnung%2C%20KZSV%29.md) | Verordnung über den Zivilschutz | Kantonale Zivilschutzverordnung, KZSV | 2004-01-01 | 2004-01-01 |
+| [520.101](520.101%20Kantonale%20Zivilschutzverordnung%20%28KZSV%29.md) | Kantonale Zivilschutzverordnung | KZSV | 2004-01-01 | 2017-01-01 |
