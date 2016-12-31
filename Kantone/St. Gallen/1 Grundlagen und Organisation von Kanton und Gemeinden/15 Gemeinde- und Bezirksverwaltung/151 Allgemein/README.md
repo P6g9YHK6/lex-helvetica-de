@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [151.15](151.15%20Regierungsratsbeschluss%20%C3%BCber%20die%20%C3%84nderung%20des%20Gemeindenamens%20Henau%20in%20Uzwil.md) | Regierungsratsbeschluss über die Änderung des Gemeindenamens Henau in Uzwil |  | 1964-03-01 | 1964-03-01 |
 | [151.16](151.16%20Regierungsbeschluss%20%C3%BCber%20die%20%C3%84nderung%20des%20Gemeindenamens%20Vilters%20in%20%C2%ABVilters-Wangs%C2%BB.md) | Regierungsbeschluss über die Änderung des Gemeindenamens Vilters in «Vilters-Wangs» |  | 1996-06-01 | 1996-06-01 |
-| [151.2](151.2%20Gemeindegesetz%20%28GG%29.md) | Gemeindegesetz | GG | 2006-01-24 | 2014-11-18 ([SG 2015-003](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1496/pdf_file)) |
+| [151.2](151.2%20Gemeindegesetz%20%28GG%29.md) | Gemeindegesetz | GG | 2006-01-24 | 2017-01-01 ([SG 2018-099](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1835/pdf_file)) |
 | [151.3](151.3%20Gemeindevereinigungsgesetz%20%28GvG%29.md) | Gemeindevereinigungsgesetz | GvG | 2007-07-01 | 2013-01-01 |
 | [151.301](151.301%20Kantonsratsbeschluss%20%C3%BCber%20die%20F%C3%B6rderbeitr%C3%A4ge%20an%20die%20Vereinigung%20der%20Gemeinden%20Brunnadern%E2%80%A6.md) | Kantonsratsbeschluss über die Förderbeiträge an die Vereinigung der Gemeinden Brunnadern, St.Peterzell und Mogelsberg zur Gemeinde Neckertal |  | 2009-01-01 | 2009-01-01 |
 | [151.302](151.302%20Kantonsratsbeschluss%20%C3%BCber%20die%20F%C3%B6rderbeitr%C3%A4ge%20an%20die%20Vereinigung%20der%20Gemeinden%20Wildhaus%20und%20Alt%E2%80%A6.md) | Kantonsratsbeschluss über die Förderbeiträge an die Vereinigung der Gemeinden Wildhaus und Alt St.Johann |  | 2009-02-11 | 2009-02-11 |
