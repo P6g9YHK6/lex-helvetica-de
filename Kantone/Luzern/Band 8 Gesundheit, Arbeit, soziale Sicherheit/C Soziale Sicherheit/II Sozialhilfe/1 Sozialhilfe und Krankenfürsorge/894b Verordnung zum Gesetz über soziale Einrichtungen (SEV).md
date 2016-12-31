@@ -4,7 +4,7 @@ nr: "894b"
 title: "Verordnung zum Gesetz über soziale Einrichtungen"
 short: "SEV"
 link: "https://srl.lu.ch/app/de/texts_of_law/894b"
-version_date: "2015-01-01"
+version_date: "2017-01-01"
 type: "Verordnung"
 adopted: "2020-01-07"
 in_force_since: "1995-07-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verordnung zum Gesetz über soziale Einrichtungen
 
-vom 11.12.2007 (Stand 01.01.2015)
+vom 11.12.2007 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -189,8 +189,8 @@ beschliesst:
 <sup>1</sup> Abschreibungen auf Immobilien, Mobilien, Fahrzeugen, Maschinen, EDV und anderem (Konten 4470–4490) sind nach betriebswirtschaftlichen Grundsätzen vorzunehmen. Sie werden linear vom Anschaffungswert berechnet. Es gelten folgende jährliche Maximalsätze:
 
 - a. Immobilien
-  - 1. Hochbauten · 3 Prozent
-  - 2. Umbauten, Installationen · 3 Prozent
+  - 1. Hochbauten · 2,5 Prozent
+  - 2. Umbauten, Installationen · 2,5 Prozent
 - b. Mobilien
   - 1. Mobiliar, Ausstattungen, Maschinen · 20 Prozent
   - 2. Fahrzeuge · 20 Prozent
@@ -428,3 +428,5 @@ G 2007 544
 | 15.12.2009 | 01.01.2010 | § 33a | eingefügt | G 2009 468 |
 | 14.12.2010 | 01.01.2011 | § 40 Abs. 4 | geändert | G 2010 358 |
 | 09.12.2014 | 01.01.2015 | § 19 Abs. 1, a. | geändert | G 2014 421 |
+| 20.12.2016 | 01.01.2017 | § 19 Abs. 1, a., 1. | geändert | G 2016-73 |
+| 20.12.2016 | 01.01.2017 | § 19 Abs. 1, a., 2. | geändert | G 2016-73 |
