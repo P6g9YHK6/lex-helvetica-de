@@ -4,7 +4,7 @@ nr: "VIII A/1/1"
 title: "Gesetz über das Gesundheitswesen"
 short: "Gesundheitsgesetz, GesG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-A.1.1"
-version_date: "2014-07-01"
+version_date: "2017-01-01"
 type: "Gesetz"
 adopted: "2007-05-06"
 in_force_since: "1997-01-01"
@@ -13,9 +13,9 @@ source_format: "lexwork"
 
 # Gesetz über das Gesundheitswesen
 
-(Gesundheitsgesetz)
+(Gesundheitsgesetz, GesG)
 
-Vom 06.05.2007 (Stand 01.07.2014)
+Vom 06.05.2007 (Stand 01.01.2017)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -403,7 +403,7 @@ Vom 06.05.2007 (Stand 01.07.2014)
 
 <sup>2</sup> Sie sind verpflichtet, die KESB zu benachrichtigen, wenn ihnen Missstände zur Kenntnis gelangen, die ein Einschreiten zum Zwecke des Kindesschutzes erfordern.
 
-<sup>3</sup> Sie sind im Weiteren befugt, ohne Rücksicht auf das Berufsgeheimnis, der Polizei Wahrnehmungen zu melden, die auf einen Gesetzesverstoss zum Nachteil von Menschen und Tieren schliessen lassen. Namentlich betrifft dies Verbrechen oder Vergehen gegen Leib und Leben, gegen die öffentliche Gesundheit oder gegen die Sittlichkeit.
+<sup>3</sup> Sie sind im Weiteren befugt, ohne Rücksicht auf das Berufsgeheimnis, der Polizei Wahrnehmungen zu melden, die auf Gewaltbereitschaft gegen Dritte oder auf einen Gesetzesverstoss zum Nachteil von Menschen und Tieren schliessen lassen. Namentlich betrifft dies Verbrechen oder Vergehen gegen Leib und Leben, gegen die öffentliche Gesundheit oder gegen die Sittlichkeit.
 
 <sup>3<sup>bis</sup></sup> Sie sind ferner vom Berufsgeheimnis befreit, soweit es um die Durchsetzung von Forderungen aus dem Behandlungsverhältnis geht.
 
