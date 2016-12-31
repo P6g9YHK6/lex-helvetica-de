@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -20,5 +20,6 @@
 | [411.1-A1](411.1-A1%20Kantonsratsbeschluss%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Kantonsratsbeschlussüber den Beitritt zum Konkordat über die Schulkoordination |  | 1971-04-29 | 1971-07-09 |
 | [411.2-A1](411.2-A1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen%20%28Anhang%29.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen (Anhang) |  | 1995-01-01 | 2015-11-01 ([ZG 2016/033](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2455/pdf_file)) |
 | [411.2-A2](411.2-A2%20Kantonsratsbeschlussbetreffend%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Kantonsratsbeschlussbetreffend Beitritt zur Interkantonalen Vereinbarungüber die Anerkennung von Ausbildungsabschlüssen |  | 1995-01-01 | 1995-01-01 ([ZG 29/15](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/257/pdf_file)) |
+| [411.2-A3](411.2-A3%20Kantonsratsbeschluss%20betreffend%20Anpassung%20der%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Kantonsratsbeschluss betreffend Anpassung der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 2017-01-01 | 2017-01-01 ([ZG 2017/025](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2504/pdf_file)) |
 | [411.216-A1](411.216-A1%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Hochschuldiplomen%20f%C3%BCr%20Lehrkr%C3%A4fte%20der%20Sekundarstufe%20I%20%28Anhang%29.md) | Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I (Anhang) |  | 2000-01-01 | 2000-01-01 |
 | [411.5-A1](411.5-A1%20Kantonsratsbeschlussbetreffend%20Beitritt%20zur%20Interkantonalen%20Universit%C3%A4tsvereinbarung.md) | Kantonsratsbeschlussbetreffend Beitritt zur Interkantonalen Universitätsvereinbarung |  | 1999-01-01 | 1999-01-01 ([ZG 26/22](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1253/pdf_file)) |
