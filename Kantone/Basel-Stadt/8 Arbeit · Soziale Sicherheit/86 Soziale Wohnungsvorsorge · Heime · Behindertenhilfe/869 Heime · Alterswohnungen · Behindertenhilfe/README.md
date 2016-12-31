@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [869.501](869.501%20Grossratsbeschluss%20betreffend%20Gew%C3%A4hrung%20eines%20Staatsbeitrages%20an%20die%20Genossenschaft%E2%80%A6.md) | Grossratsbeschluss betreffend Gewährung eines Staatsbeitrages an die Genossenschaft für die Sozialwerke der Heilsarmee für den Umbau des Männerheimes «Hospiz Rheinblick» am Oberen Rheinweg 75 in Basel |  | 1968-01-11 | 1968-01-11 |
 | [869.560](869.560%20Grossratsbeschluss%20betreffend%20Gew%C3%A4hrung%20eines%20Staatsbeitrages%20und%20einer%20I.%20Hypothek%E2%80%A6.md) | Grossratsbeschluss betreffend Gewährung eines Staatsbeitrages und einer I. Hypothek an die Erstellungskosten eines Lehrlingsheimes der Stiftung zugunsten eines Lehrlingsheimes und CVJM-Hauses an der Gempenstrasse 64 in Basel |  | 1965-01-29 | 1965-01-29 |
 | [869.700](869.700%20Gesetz%20%C3%BCber%20die%20Behindertenhilfe%20%28BHG%29.md) | Gesetz über die Behindertenhilfe | BHG | 2017-01-01 | 2017-01-01 ([BS 2016-083](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/287/pdf_file)) |
+| [869.710](869.710%20Verordnung%20%C3%BCber%20die%20Behindertenhilfe%20%28BHV%29.md) | Verordnung über die Behindertenhilfe | BHV | 2017-01-01 | 2017-01-01 |
