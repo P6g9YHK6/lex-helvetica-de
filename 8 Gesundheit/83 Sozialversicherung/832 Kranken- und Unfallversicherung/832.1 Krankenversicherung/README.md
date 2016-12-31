@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -21,7 +21,6 @@
 | [832.105.1](832.105.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20technischen%20und%20grafischen%20Anforderungen%20an%20die%20Versichertenkarte%E2%80%A6%20%28VVK-EDI%29.md) | Verordnung des EDI vom 20. März 2008 über die technischen und grafischen Anforderungen an die Versichertenkarte für die obligatorische Krankenpflegeversicherung (VVK-EDI) | VVK-EDI | 2008-04-01 | 2008-04-01 ([AS 2008 1555](https://fedlex.data.admin.ch/eli/oc/2008/228)) |
 | [832.106](832.106%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Pr%C3%A4mienregionen.md) | Verordnung des EDI vom 25. November 2015 über die Prämienregionen |  | 2016-01-01 | 2017-01-01 ([AS 2016 4349](https://fedlex.data.admin.ch/eli/oc/2016/722)) |
 | [832.107.21](832.107.21%20Verordnung%20%C3%BCber%20die%20Pr%C3%A4mienkorrektur.md) | Verordnung vom 12. September 2014 über die Prämienkorrektur |  | 2015-01-01 | 2016-01-01 ([AS 2015 5165](https://fedlex.data.admin.ch/eli/oc/2015/840)) |
-| [832.107.22](832.107.22%20Verordnung%20des%20BAG%20%C3%BCber%20die%20H%C3%B6he%20des%20Pr%C3%A4mienzuschlags%20f%C3%BCr%202016.md) | Verordnung des BAG vom 25. August 2015 über die Höhe des Prämienzuschlags für 2016 |  | 2016-01-01 | 2016-01-01 ([AS 2015 2951](https://fedlex.data.admin.ch/eli/oc/2015/559)) |
 | [832.107.23](832.107.23%20Verordnung%20des%20BAG%20%C3%BCber%20die%20H%C3%B6he%20des%20Pr%C3%A4mienabschlags%20f%C3%BCr%202016.md) | Verordnung des BAG vom 18. Februar 2016 über die Höhe des Prämienabschlags für 2016 |  | 2016-02-29 | 2016-02-29 ([AS 2016 607](https://fedlex.data.admin.ch/eli/oc/2016/113)) |
 | [832.107.24](832.107.24%20Verordnung%20des%20BAG%20%C3%BCber%20die%20H%C3%B6he%20der%20Pr%C3%A4mienr%C3%BCckerstattung%20f%C3%BCr%202016.md) | Verordnung des BAG vom 18. Februar 2016 über die Höhe der Prämienrückerstattung für 2016 |  | 2016-02-29 | 2016-02-29 ([AS 2016 609](https://fedlex.data.admin.ch/eli/oc/2016/114)) |
 | [832.108](832.108%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Festsetzung%20des%20Beitrags%20f%C3%BCr%20die%20allgemeine%20Krankheitsverh%C3%BCtung%E2%80%A6.md) | Verordnung des EDI vom 1. Juli 2016 über die Festsetzung des Beitrags für die allgemeine Krankheitsverhütung für das Jahr 2017 |  | 2017-01-01 | 2017-01-01 ([AS 2016 2695](https://fedlex.data.admin.ch/eli/oc/2016/430)) |
