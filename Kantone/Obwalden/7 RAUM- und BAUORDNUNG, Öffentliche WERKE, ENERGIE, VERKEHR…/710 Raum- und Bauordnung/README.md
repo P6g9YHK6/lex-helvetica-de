@@ -2,19 +2,18 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [710.1](710.1%20Baugesetz%20%28PBG%29.md) | Baugesetz | PBG | 2004-01-01 | 2017-01-01 ([OW OGS 2016, 035 - ABl 2016, 954](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4061/pdf_file)) |
-| [710.11](710.11%20Verordnung%20zum%20Baugesetz%20%28BauV%29.md) | Verordnung zum Baugesetz | BauV | 1994-09-01 | 2016-01-01 |
+| [710.11](710.11%20Verordnung%20zum%20Baugesetz%20%28BauV%29.md) | Verordnung zum Baugesetz | BauV | 1994-09-01 | 2017-01-01 |
 | [710.111](710.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Verfahrenskoordination%20im%20Baurecht%20%28AB%20VK%29.md) | Ausführungsbestimmungen über die Verfahrenskoordination im Baurecht | AB VK | 1995-01-01 | 2016-02-01 ([OW OGS 2015, 064 - ABl 2015, 2064](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4021/pdf_file)) |
 | [710.112](710.112%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Energieverwendung%20im%20Geb%C3%A4udebereich.md) | Ausführungsbestimmungen über die Energieverwendung im Gebäudebereich |  | 2011-06-01 | 2011-06-01 ([OW OGS 2011, 030 - ABl 2011, 893](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/69/pdf_file)) |
 | [710.113](710.113%20Ausf%C3%BChrungsbestimmungen%20zum%20Bundesgesetz%20%C3%BCber%20die%20Raumplanung.md) | Ausführungsbestimmungen zum Bundesgesetz über die Raumplanung | Zuständigkeiten, Verfahren und Gestaltungsvorschriften für Solaranlagen | 2016-04-01 | 2016-04-01 ([OW OGS 2016, 013 - ABl 2016, 425](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4039/pdf_file)) |
 | [710.211](710.211%20Ausf%C3%BChrungsbestimmungen%20zum%20Bundesgesetz%20%C3%BCber%20die%20Raumplanung%20%28%C3%9Cbergangsrechtliche%20Schutzmassnahmen%29.md) | Ausführungsbestimmungen zum Bundesgesetz über die Raumplanung (Übergangsrechtliche Schutzmassnahmen) |  | 1994-09-01 | 2007-01-01 |
-| [710.212](710.212%20Richtlinien%20%C3%BCber%20das%20Bauen%20ausserhalb%20der%20Bauzonen.md) | Richtlinien über das Bauen ausserhalb der Bauzonen |  | 2007-09-01 | 2013-04-01 |
 | [710.221](710.221%20Regierungsratsbeschluss%20%C3%BCber%20eine%20Planungszone%20zur%20Sicherung%20der%20Gew%C3%A4sserr%C3%A4ume.md) | Regierungsratsbeschluss über eine Planungszone zur Sicherung der Gewässerräume |  | 2005-09-20 | 2015-09-02 ([OW OGS 2015, 043 - ABl 2015, 1429](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4000/pdf_file)) |
 | [710.3](710.3%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%20%28IVHB%29.md) | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe | IVHB | 2012-06-29 | 2012-06-29 ([OW OGS 2012, 046 - ABl 2012, 1181](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1267/pdf_file)) |
 | [710.41](710.41%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20kantonalen%20Richtplanung.md) | Kantonsratsbeschluss über die Genehmigung der kantonalen Richtplanung |  | 2001-01-16 | 2007-03-15 ([OW OGS 2008, 021 - ABl 2008, 362](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1049/pdf_file)) |
