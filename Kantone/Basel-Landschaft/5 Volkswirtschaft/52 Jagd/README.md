@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [520](520%20Gesetz%20%C3%BCber%20die%20Jagd%20und%20den%20Schutz%20wildlebender%20S%C3%A4ugetiere%20und%20V%C3%B6gel%20%28Jagdgesetz%29.md) | Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel | Jagdgesetz | 2005-01-31 | 2013-04-01 |
-| [520.11](520.11%20Verordnung%20%C3%BCber%20die%20Jagd%20und%20den%20Schutz%20wildlebender%20S%C3%A4ugetiere%20und%20V%C3%B6gel%20%28Jagdverordnung%29.md) | Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel | Jagdverordnung | 2002-09-01 | 2014-05-01 |
+| [520.11](520.11%20Verordnung%20%C3%BCber%20die%20Jagd%20und%20den%20Schutz%20wildlebender%20S%C3%A4ugetiere%20und%20V%C3%B6gel%20%28Jagdverordnung%29.md) | Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel | Jagdverordnung | 2002-09-01 | 2017-01-01 ([BL 2016.069](https://bl.clex.ch/api/de/change_documents/file_dictionaries/315/pdf_file)) |
 | [521.11](521.11%20Verordnung%20%C3%BCber%20die%20Jagdpr%C3%BCfung.md) | Verordnung über die Jagdprüfung |  | 2005-07-01 | 2014-01-01 |
 | [523.11](523.11%20Regierungsratsbeschluss%20betreffend%20Schaffung%20eines%20Wildschongebietes%20in%20der%20Gemeinde%20Bottmingen.md) | Regierungsratsbeschluss betreffend Schaffung eines Wildschongebietes in der Gemeinde Bottmingen |  | 1960-01-01 | 1960-01-01 |
 | [523.12](523.12%20Regierungsratsbeschluss%20betreffend%20die%20Reservationsgebiete%20in%20der%20Gemeinde%20Augst%2C%20Zone%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Reservationsgebiete in der Gemeinde Augst, Zone Kraftwerk-Stausee und Ergolz |  | 1960-01-12 | 1960-01-12 |
