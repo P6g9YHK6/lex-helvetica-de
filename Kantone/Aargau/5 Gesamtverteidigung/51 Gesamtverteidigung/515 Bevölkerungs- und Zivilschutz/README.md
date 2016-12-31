@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [515.115](515.115%20Staatsvertrag%20zwischen%20den%20Regierungen%20der%20Kantone%20Aargau%20und%20Z%C3%BCrich%20%C3%BCber%20die%20Bildung%20einer%E2%80%A6.md) | Staatsvertrag zwischen den Regierungen der Kantone Aargau und Zürich über die Bildung einer Zivilschutzorganisation Region Dietikon |  | 2005-07-01 | 2011-10-31 |
 | [515.200](515.200%20Gesetz%20%C3%BCber%20den%20Bev%C3%B6lkerungsschutz%E2%80%A6%20%28Bev%C3%B6lkerungsschutz-%20und%20Zivilschutzgesetz%20Aargau%2C%20BZG-AG%29.md) | Gesetz über den Bevölkerungsschutz und den Zivilschutz im Kanton Aargau | Bevölkerungsschutz- und Zivilschutzgesetz Aargau, BZG-AG | 2007-01-01 | 2013-08-01 ([AG 2016/7-01](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/993/pdf_file)) |
 | [515.211](515.211%20Verordnung%20%C3%BCber%20den%20Bev%C3%B6lkerungsschutz%20und%20den%20Zivilschutz%20im%20Kanton%20Aargau%20%28BZV-AG%29.md) | Verordnung über den Bevölkerungsschutz und den Zivilschutz im Kanton Aargau | BZV-AG | 2007-01-01 | 2015-07-01 ([AG 2016/7-20](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1012/pdf_file)) |
 | [515.213](515.213%20Verordnung%20%C3%BCber%20die%20Schutzdienstleistung%20und%20Kontrollf%C3%BChrung%20des%20Zivilschutzes%20im%20Kanton%E2%80%A6%20%28KV-ZS%20AG%29.md) | Verordnung über die Schutzdienstleistung und Kontrollführung des Zivilschutzes im Kanton Aargau | KV-ZS AG | 2007-01-01 | 2007-01-01 ([AG 2016/7-21](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1013/pdf_file)) |
