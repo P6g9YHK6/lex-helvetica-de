@@ -3,8 +3,8 @@ sr: "291"
 title: "Bundesgesetz vom 18. Dezember 1987 über das Internationale Privatrecht (IPRG)"
 short: "IPRG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20140701/de"
-version_date: "2014-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20170101/de"
+version_date: "2017-01-01"
 type: "Bundesgesetz"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (IPRG)
 
-vom 18. Dezember 1987 (Stand am 1. Juli 2014)
+vom 18. Dezember 1987 (Stand am 1. Januar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -661,15 +661,11 @@ Haben die Ehegatten keinen Wohnsitz in der Schweiz und ist einer von ihnen Schwe
 
 #### II. Anwendbares Recht
 
-##### Art. 61 <a id="art-61"></a>
+##### Art. 61[^art_61-1] <a id="art-61"></a>
 
-<sup>1</sup> Scheidung und Trennung unterstehen schweizerischem Recht.
+Scheidung und Trennung unterstehen schweizerischem Recht.
 
-<sup>2</sup> Haben die Ehegatten eine gemeinsame ausländische Staatsangehörigkeit und hat nur einer von ihnen Wohnsitz in der Schweiz, so ist ihr gemeinsames Heimatrecht anzuwenden.
-
-<sup>3</sup> Ist die Scheidung nach dem gemeinsamen ausländischen Heimatrecht nicht oder nur unter ausserordentlich strengen Bedingungen zulässig, so ist schweizerisches Recht anzuwenden, wenn einer der Ehegatten auch Schweizer Bürger ist oder sich seit zwei Jahren in der Schweiz aufhält.
-
-<sup>4</sup> Sind nach Artikel 60 die schweizerischen Gerichte am Heimatort zuständig, so wenden sie schweizerisches Recht an.
+[^art_61-1]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
 
 #### III. Vorsorgliche Massnahmen
 
@@ -687,17 +683,26 @@ Haben die Ehegatten keinen Wohnsitz in der Schweiz und ist einer von ihnen Schwe
 
 <sup>1</sup> Die für Klagen auf Scheidung oder Trennung zuständigen schweizerischen Gerichte sind auch für die Regelung der Nebenfolgen zuständig. Die Bestimmungen dieses Gesetzes über den Minderjährigenschutz (Art. 85) bleiben vorbehalten.[^art_63-1]
 
-<sup>2</sup> Die Nebenfolgen der Scheidung oder Trennung unterstehen dem auf die Scheidung anzuwendenden Recht. Die Bestimmungen dieses Gesetzes über den Namen (Art. 37–40), die Unterhaltspflicht der Ehegatten (Art. 49), das eheliche Güterrecht (Art. 52–57), die Wirkungen des Kindesverhältnisses (Art. 82 und 83) und den Minderjährigenschutz (Art. 85) sind vorbehalten.
+<sup>1bis</sup> Für den Ausgleich von Vorsorgeansprüchen gegenüber einer schweizerischen Einrichtung der beruflichen Vorsorge sind sie ausschliesslich zuständig.[^art_63-2]
+
+<sup>2</sup> Die Nebenfolgen der Scheidung oder Trennung unterstehen schweizerischem Recht.[^art_63-3] Die Bestimmungen dieses Gesetzes über den Namen (Art. 37–40), die Unterhaltspflicht der Ehegatten (Art. 49), das eheliche Güterrecht (Art. 52–57), die Wirkungen des Kindesverhältnisses (Art. 82 und 83) und den Minderjährigenschutz (Art. 85) sind vorbehalten.
 
 [^art_63-1]: Fassung gemäss Anhang Ziff. 3 des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077). 
+[^art_63-2]: Eingefügt durch Anhang Ziff. 3 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
+[^art_63-3]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
 
-#### V. Ergänzung oder Abänderung
+#### V. Ergänzung oder Abänderung einer Entscheidung
 
 ##### Art. 64 <a id="art-64"></a>
 
 <sup>1</sup> Die schweizerischen Gerichte sind für Klagen auf Ergänzung oder Abänderung von Entscheidungen über die Scheidung oder die Trennung zuständig, wenn sie diese selbst ausgesprochen haben oder wenn sie nach Artikel 59 oder 60 zuständig sind. Die Bestimmungen dieses Gesetzes über den Minderjährigenschutz (Art. 85) sind vorbehalten.
 
-<sup>2</sup> Die Ergänzung oder Abänderung eines Trennungs- oder Scheidungsurteils untersteht dem auf die Scheidung anwendbaren Recht. Die Bestimmungen dieses Gesetzes über den Namen (Art. 37–40), die Unterhaltspflicht der Ehegatten (Art. 49), das eheliche Güterrecht (Art. 52–57), die Wirkungen des Kindesverhältnisses (Art. 82 und 83) und den Minderjährigenschutz (Art. 85) sind vorbehalten.
+<sup>1bis</sup> Für den Ausgleich von Vorsorgeansprüchen gegenüber einer schweizerischen Einrichtung der beruflichen Vorsorge sind die schweizerischen Gerichte ausschliesslich zuständig. Fehlt eine Zuständigkeit nach Absatz 1, so sind die schweizerischen Gerichte am Sitz der Vorsorgeeinrichtung zuständig.[^art_64-1]
+
+<sup>2</sup> Die Ergänzung oder Abänderung eines Trennungs- oder Scheidungsurteils untersteht schweizerischem Recht.[^art_64-2] Die Bestimmungen dieses Gesetzes über den Namen (Art. 37–40), die Unterhaltspflicht der Ehegatten (Art. 49), das eheliche Güterrecht (Art. 52–57), die Wirkungen des Kindesverhältnisses (Art. 82 und 83) und den Minderjährigenschutz (Art. 85) sind vorbehalten.
+
+[^art_64-1]: Eingefügt durch Anhang Ziff. 3 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
+[^art_64-2]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
 
 #### VI. Ausländische Entscheidungen
 
@@ -711,12 +716,12 @@ Haben die Ehegatten keinen Wohnsitz in der Schweiz und ist einer von ihnen Schwe
 - b. wenn der beklagte Ehegatte sich der Zuständigkeit des ausländischen Gerichts vorbehaltlos unterworfen hat, oder
 - c. wenn der beklagte Ehegatte mit der Anerkennung der Entscheidung in der Schweiz einverstanden ist.
 
-## 3a. Kapitel:[^3a_kapitel_29_eingetragene_partnerschaft-1] Eingetragene Partnerschaft[^3a_kapitel_29_eingetragene_partnerschaft-2]
+## 3a. Kapitel:[^3a_kapitel_34_eingetragene_partnerschaft-1] Eingetragene Partnerschaft[^3a_kapitel_34_eingetragene_partnerschaft-2]
 
-[^3a_kapitel_29_eingetragene_partnerschaft-1]: Eingefügt durch Anhang Ziff. 17 des Partnerschaftsgesetzes vom 18. Juni 2004 (AS 
-[^3a_kapitel_29_eingetragene_partnerschaft-2]: Fassung gemäss Ziff. I 5 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangsheiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185). 
+[^3a_kapitel_34_eingetragene_partnerschaft-1]: Eingefügt durch Anhang Ziff. 17 des Partnerschaftsgesetzes vom 18. Juni 2004 (AS 
+[^3a_kapitel_34_eingetragene_partnerschaft-2]: Fassung gemäss Ziff. I 5 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangsheiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185). 
 
-### I. Anwendung des dritten
+### I. Anwendung des dritten Kapitels
 
 #### Art. 65a[^art_65a-1] <a id="art-65a"></a>
 
@@ -1100,7 +1105,7 @@ Rechtsgeschäftlicher Erwerb und Verlust dinglicher Rechte an Sachen im Transit 
 
 <sup>3</sup> Dem gutgläubigen Dritten kann der Bestand eines solchen Eigentumsvorbehalts nicht entgegengehalten werden.
 
-##### d. Eigentumsvorbehalt an
+##### d. Eigentumsvorbehalt an Sachen, die ausgeführt werden
 
 ###### Art. 103 <a id="art-103"></a>
 
@@ -1148,16 +1153,17 @@ Die Bestimmungen anderer Gesetze über dingliche Rechte an Schiffen, Luftfahrzeu
 
 <sup>1</sup> Ausländische Entscheidungen über dingliche Rechte an Grundstücken werden in der Schweiz anerkannt, wenn sie im Staat, in dem sie liegen, ergangen sind oder wenn sie dort anerkannt werden.
 
-<sup>2</sup> Ausländische Entscheidungen über dingliche Rechte an beweglichen Sachen werden in der Schweiz anerkannt: a. wenn sie im Staat ergangen sind, in dem der Beklagte seinen Wohnsitz hat; oder
+<sup>2</sup> Ausländische Entscheidungen über dingliche Rechte an beweglichen Sachen werden in der Schweiz anerkannt:
 
+- a. wenn sie im Staat ergangen sind, in dem der Beklagte seinen Wohnsitz hat; oder
 - b. wenn sie im Staat, in dem die Sache liegt, ergangen sind, sofern der Beklagte dort seinen gewöhnlichen Aufenthalt hatte.
 - c. …[^art_108-1]
 
 [^art_108-1]: Aufgehoben durch Art. 2 des BB vom 3. Okt. 2008 über die Genehmigung und die Umsetzung des Übereinkommens über die auf bestimmte Rechte an intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung, mit Wirkung seit 1. Jan. 2010 (AS 2009 6579; BBl 2006 9315). 
 
-## 7a. Kapitel:[^7a_kapitel_42_intermediärverwahrte_wertp-1] Intermediärverwahrte Wertpapiere
+## 7a. Kapitel:[^7a_kapitel_47_intermediärverwahrte_wertp-1] Intermediärverwahrte Wertpapiere
 
-[^7a_kapitel_42_intermediärverwahrte_wertp-1]: Eingefügt durch Art. 2 des BB vom 3. Okt. 2008 über die Genehmigung und die Umsetzung des Übereinkommens über die auf bestimmte Rechte an intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung, in Kraft seit 1. Jan. 2010 (AS 2009 6579; BBl 2006 9315). Seit Inkrafttreten der 108a‒108d gilt das «Haager Übereinkommen vom 5. Juli 2006 über die auf bestimmte Rechte an intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung» bis zum völkerrechtlichen Inkrafttreten als autonomes schweizerisches Recht (AS 2011 1771). Siehe den Text des Übereink. in Anhang 2 hiernach. 
+[^7a_kapitel_47_intermediärverwahrte_wertp-1]: Eingefügt durch Art. 2 des BB vom 3. Okt. 2008 über die Genehmigung und die Umsetzung des Übereinkommens über die auf bestimmte Rechte an intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung, in Kraft seit 1. Jan. 2010 (AS 2009 6579; BBl 2006 9315). Seit Inkrafttreten der 108a‒108d gilt das «Haager Übereinkommen vom 5. Juli 2006 über die auf bestimmte Rechte an intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung» bis zum völkerrechtlichen Inkrafttreten als autonomes schweizerisches Recht (AS 2011 1771). Siehe den Text des Übereink. in Anhang 2 hiernach. 
 
 ### I. Begriff
 
@@ -1451,15 +1457,11 @@ Für Klagen aufgrund eines unmittelbaren Forderungsrechts gegen den Haftpflichtv
 
 #### II. Anwendbares Recht
 
-##### 1. Im Allgemeinen
-
-###### a. Rechtswahl
-
-###### Art. 132 <a id="art-132"></a>
+##### Art. 132 <a id="art-132"></a>
 
 Die Parteien können nach Eintritt des schädigenden Ereignisses stets vereinbaren, dass das Recht am Gerichtsort anzuwenden ist.
 
-###### b. Fehlen einer Rechtswahl
+##### b. Fehlen einer Rechtswahl
 
 ###### Art. 133 <a id="art-133"></a>
 
@@ -1520,7 +1522,8 @@ Ansprüche aus schädigenden Einwirkungen, die von einem Grundstück ausgehen, u
 
 <sup>1</sup> Ansprüche aus Verletzung der Persönlichkeit durch Medien, insbesondere durch Presse, Radio, Fernsehen oder durch andere Informationsmittel in der Öffentlichkeit unterstehen nach Wahl des Geschädigten:
 
-- a. dem Recht des Staates, in dem der Geschädigte seinen gewöhnlichen Aufenthalt hat, sofern der Schädiger mit dem Eintritt des Erfolges in diesem Staat rechnen musste; b. dem Recht des Staates, in dem der Urheber der Verletzung seine Niederlassung oder seinen gewöhnlichen Aufenthalt hat, oder
+- a. dem Recht des Staates, in dem der Geschädigte seinen gewöhnlichen Aufenthalt hat, sofern der Schädiger mit dem Eintritt des Erfolges in diesem Staat rechnen musste;
+- b. dem Recht des Staates, in dem der Urheber der Verletzung seine Niederlassung oder seinen gewöhnlichen Aufenthalt hat, oder
 - c. dem Recht des Staates, in dem der Erfolg der verletzenden Handlung eintritt, sofern der Schädiger mit dem Eintritt des Erfolges in diesem Staat rechnen musste.
 
 <sup>2</sup> Das Gegendarstellungsrecht gegenüber periodisch erscheinenden Medien richtet sich ausschliesslich nach dem Recht des Staates, in dem das Druckerzeugnis erschienen ist oder von dem aus die Radio- oder Fernsehsendung verbreitet wurde
@@ -1603,7 +1606,7 @@ Hat der Gläubiger Ansprüche gegen mehrere Schuldner, so unterstehen die Rechts
 
 <sup>3</sup> In welcher Währung zu zahlen ist, richtet sich nach dem Recht des Staates, in dem die Zahlung zu erfolgen hat.
 
-#### IV. Verjährung und Erlöschen einer Forderung
+#### IV. Verjährung und Erlöschen
 
 ##### Art. 148 <a id="art-148"></a>
 
@@ -1633,9 +1636,9 @@ Hat der Gläubiger Ansprüche gegen mehrere Schuldner, so unterstehen die Rechts
 
 [^art_149-1]: Fassung gemäss Art. 3 Ziff. 3 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777). 
 
-## 9a. Kapitel:[^9a_kapitel_59_trusts-1] Trusts
+## 9a. Kapitel:[^9a_kapitel_64_trusts-1] Trusts
 
-[^9a_kapitel_59_trusts-1]: Eingefügt durch Art. 2 des BB vom 20. Dez. 2006 über die Genehmigung und Umsetzung des Haager Übereink. über das auf Trusts anzuwendende Recht und über ihre Anerkennung, in Kraft seit 1. Juli 2007 (AS 2007 2849; BBl 2006 551). 
+[^9a_kapitel_64_trusts-1]: Eingefügt durch Art. 2 des BB vom 20. Dez. 2006 über die Genehmigung und Umsetzung des Haager Übereink. über das auf Trusts anzuwendende Recht und über ihre Anerkennung, in Kraft seit 1. Juli 2007 (AS 2007 2849; BBl 2006 551). 
 
 ### I. Begriff
 
@@ -1656,8 +1659,9 @@ Als Trusts gelten rechtsgeschäftlich errichtete Trusts im Sinne des Haager Übe
 - a. eine Partei, der Trust oder ein Trustee Wohnsitz, gewöhnlichen Aufenthalt oder eine Niederlassung im Kanton dieses Gerichts hat, oder
 - b. ein Grossteil des Trustvermögens sich in der Schweiz befindet.
 
-<sup>3</sup> Fehlt eine gültige Gerichtsstandswahl oder ist nach ihr das bezeichnete Gericht nicht ausschliesslich zuständig, so sind die schweizerischen Gerichte zuständig: a. am Wohnsitz oder, wenn ein solcher fehlt, am gewöhnlichen Aufenthalt der beklagten Partei;
+<sup>3</sup> Fehlt eine gültige Gerichtsstandswahl oder ist nach ihr das bezeichnete Gericht nicht ausschliesslich zuständig, so sind die schweizerischen Gerichte zuständig:
 
+- a. am Wohnsitz oder, wenn ein solcher fehlt, am gewöhnlichen Aufenthalt der beklagten Partei;
 - b. am Sitz des Trusts; oder
 - c. für Klagen aufgrund der Tätigkeit einer Niederlassung in der Schweiz, am Ort dieser Niederlassung.
 
@@ -1718,6 +1722,10 @@ Als Trusts gelten rechtsgeschäftlich errichtete Trusts im Sinne des Haager Übe
 <sup>2</sup> Für Klagen gegen einen Gesellschafter oder gegen eine aus gesellschaftsrechtlicher Verantwortlichkeit haftende Person sind auch die schweizerischen Gerichte am Wohnsitz oder, wenn ein solcher fehlt, diejenigen am gewöhnlichen Aufenthalt des Beklagten zuständig.
 
 <sup>3</sup> Für Klagen aus Verantwortlichkeit infolge öffentlicher Ausgabe von Beteiligungspapieren und Anleihen sind ausserdem die schweizerischen Gerichte am Ausgabeort zuständig. Diese Zuständigkeit kann durch eine Gerichtsstandsvereinbarung nicht ausgeschlossen werden.
+
+<sup>4</sup> …[^art_151-1]
+
+[^art_151-1]: Eingefügt durch Anhang 1 Ziff. II 18 der Zivilprozessordnung vom 19. Dez. 2008 (AS 2010 1739; BBl 2006 7221). Aufgehoben durch Ziff. II 2 des BG vom 28. Sept. 2012, mit Wirkung seit 1. Mai 2013 (AS 2013 1103; BBl 2011 6873). 
 
 #### 2. Haftung für ausländische Gesellschaften
 
@@ -2223,7 +2231,7 @@ Haben die Parteien nichts anderes vereinbart, so kann das Schiedsgericht Teilent
 Einzige Beschwerdeinstanz ist das schweizerische Bundesgericht. Das Verfahren richtet sich nach Artikel 77 des Bundesgerichtsgesetzes vom 17. Juni 2005[^art_191-2].
 
 [^art_191-1]: Fassung gemäss Anhang Ziff. 8 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 1205; BBl 2001 4202). 
-[^art_191-2]: SR 173.110 
+[^art_191-2]: SR 173.110
 
 ### X. Verzicht auf Rechtsmittel
 
@@ -2233,7 +2241,7 @@ Einzige Beschwerdeinstanz ist das schweizerische Bundesgericht. Das Verfahren ri
 
 <sup>2</sup> Haben die Parteien eine Anfechtung der Entscheide vollständig ausgeschlossen und sollen die Entscheide in der Schweiz vollstreckt werden, so gilt das New Yorker Übereinkommen vom 10. Juni 1958[^art_192-1] über die Anerkennung und Vollstreckung ausländischer Schiedssprüche sinngemäss.
 
-[^art_192-1]: SR 0.277.12 
+[^art_192-1]: SR 0.277.12
 
 ### XI. Vollstreckbarkeitsbescheinigung
 
@@ -2251,7 +2259,7 @@ Einzige Beschwerdeinstanz ist das schweizerische Bundesgericht. Das Verfahren ri
 
 Für die Anerkennung und Vollstreckung ausländischer Schiedssprüche gilt das New Yorker Übereinkommen vom 10. Juni 1958[^art_194-1] über die Anerkennung und Vollstreckung ausländischer Schiedssprüche.
 
-[^art_194-1]: SR 0.277.12 
+[^art_194-1]: SR 0.277.12
 
 ## 13. Kapitel: Schlussbestimmungen 1. Abschnitt: Aufhebung und Änderung des geltenden Bundesrechts 
 
@@ -2285,7 +2293,7 @@ Die Aufhebung und Änderung des geltenden Bundesrechts stehen im Anhang; dieser 
 
 Für Klagen oder Begehren, die beim Inkrafttreten dieses Gesetzes in erster Instanz hängig sind, bestimmt sich das anwendbare Recht nach diesem Gesetz.
 
-##### 3. Anerkennung und Vollstreckung ausländischer Entscheidungen
+##### 3. Anerkennung und Voll-
 
 ###### Art. 199 <a id="art-199"></a>
 
@@ -2325,7 +2333,7 @@ Es werden aufgehoben:
 Anhang 2[^ii_änderung_des_geltenden_bundesrechts-1] (Art. 108a–108d) Übersetzung[^ii_änderung_des_geltenden_bundesrechts-2]
 
 [^ii_änderung_des_geltenden_bundesrechts-1]: AS 2011 1771; BBl 2006 9315
-[^ii_änderung_des_geltenden_bundesrechts-2]: Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung. 
+[^ii_änderung_des_geltenden_bundesrechts-2]: Übersetzung des französischen Originaltexts.
 
 #### Übereinkommen über die auf bestimmte Rechte an intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung 
 
@@ -2351,22 +2359,31 @@ haben beschlossen, zu diesem Zweck ein Übereinkommen zu schliessen, und die fol
 
 Begriffsbestimmungen und Auslegung
 
-<sup>1</sup> In diesem Übereinkommen gelten folgende Begriffsbestimmungen:
+<sup>1</sup> In diesem Übereinkommen gelten folgende Begriffsbestimmungen: a) «Wertpapiere» bezeichnet Aktien, Schuldverschreibungen, andere Finanzinstrumente, Finanzanlagen (ausgenommen Barguthaben) oder Rechte daran;
 
-- a) «Wertpapiere» bezeichnet Aktien, Schuldverschreibungen, andere Finanzinstrumente, Finanzanlagen (ausgenommen Barguthaben) oder Rechte daran;
-- b) «Depotkonto» bezeichnet ein Konto, das von einem Intermediär geführt wird und dem Wertpapiere gutgeschrieben oder von dem Wertpapiere abgebucht werden können;
-- c) «Intermediär» bezeichnet eine Person, die im Rahmen einer geschäftlichen oder anderen regelmässigen Tätigkeit für fremde oder sowohl für eigene als auch für fremde Rechnung Depotkonten führt und in dieser Eigenschaft tätig ist;
-- d) «Depotinhaber» bezeichnet eine Person, auf deren Namen ein Intermediär ein Depotkonto führt;
-- e) «Kontovereinbarung» bezeichnet im Zusammenhang mit einem Depotkonto die Vereinbarung mit dem massgeblichen Intermediär über dieses Depotkonto;
-- f) «intermediärverwahrte Wertpapiere» bezeichnet die Rechte eines Depotinhabers, die sich aus einer Gutschrift von Wertpapieren auf einem Depotkonto ergeben;
-- g) «massgeblicher Intermediär» bezeichnet den Intermediär, der das Depotkonto für den Depotinhaber führt;
-- h) «Verfügung» bezeichnet jede Vollrechtsübertragung, gleichviel, ob uneingeschränkt oder zu Sicherungszwecken, und jede Einräumung eines Sicherungsrechts, gleichviel, ob mit oder ohne Besitzübertragung;
-- i) «Herbeiführung der Drittwirkung» bezeichnet die Vollendung der notwendigen Schritte, um eine Verfügung gegenüber Personen, die nicht Parteien dieser Verfügung sind, wirksam werden zu lassen;
-- j) «Geschäftsstelle» bezeichnet in Bezug auf einen Intermediär einen Geschäftssitz, an dem Tätigkeiten des Intermediärs ausgeübt werden, unter Ausschluss jedes Geschäftssitzes, der lediglich vorübergehend als solcher vorgesehen ist, und jedes Geschäftssitzes einer Person, die nicht der Intermediär ist;
-- k) «Insolvenzverfahren» bezeichnet kollektive Gerichts- oder Verwaltungsverfahren einschliesslich vorläufiger Verfahren, in denen das Vermögen und die Geschäfte des Schuldners zur Sanierung oder Liquidation der Kontrolle oder Aufsicht eines Gerichts oder einer anderen zuständigen Behörde unterstellt werden;
-- l) «Insolvenzverwalter» bezeichnet eine Person, welche die Befugnis hat, sei es auch nur vorläufig, eine Sanierung oder Liquidation durchzuführen, und schliesst einen Schuldner in Eigenverwaltung ein, sofern das anzuwendende Insolvenzrecht dies zulässt;
-- m) «Mehrrechtsstaat» bezeichnet einen Staat, in dem zwei oder mehr Gebietseinheiten dieses Staates oder sowohl der Staat als auch eine oder mehrere seiner Gebietseinheiten für Fragen, die in Artikel 2 Absatz 1 genannt sind, ihre eigenen Rechtsnormen haben;
-- n) «schriftlich» bedeutet durch Aufzeichnung von Angaben (einschliesslich der Übermittlung durch Fernübertragung) in verkörperter Form oder in anderer Form, die später in verkörperter Form wiedergegeben werden kann.
+b) «Depotkonto» bezeichnet ein Konto, das von einem Intermediär geführt wird und dem Wertpapiere gutgeschrieben oder von dem Wertpapiere abgebucht werden können;
+
+c) «Intermediär» bezeichnet eine Person, die im Rahmen einer geschäftlichen oder anderen regelmässigen Tätigkeit für fremde oder sowohl für eigene als auch für fremde Rechnung Depotkonten führt und in dieser Eigenschaft tätig ist;
+
+d) «Depotinhaber» bezeichnet eine Person, auf deren Namen ein Intermediär ein Depotkonto führt;
+
+e) «Kontovereinbarung» bezeichnet im Zusammenhang mit einem Depotkonto die Vereinbarung mit dem massgeblichen Intermediär über dieses Depotkonto;
+
+f) «intermediärverwahrte Wertpapiere» bezeichnet die Rechte eines Depotinhabers, die sich aus einer Gutschrift von Wertpapieren auf einem Depotkonto ergeben;
+
+g) «massgeblicher Intermediär» bezeichnet den Intermediär, der das Depotkonto für den Depotinhaber führt;
+
+h) «Verfügung» bezeichnet jede Vollrechtsübertragung, gleichviel, ob uneingeschränkt oder zu Sicherungszwecken, und jede Einräumung eines Sicherungsrechts, gleichviel, ob mit oder ohne Besitzübertragung;
+
+i) «Herbeiführung der Drittwirkung» bezeichnet die Vollendung der notwendigen Schritte, um eine Verfügung gegenüber Personen, die nicht Parteien dieser Verfügung sind, wirksam werden zu lassen;
+
+j) «Geschäftsstelle» bezeichnet in Bezug auf einen Intermediär einen Geschäftssitz, an dem Tätigkeiten des Intermediärs ausgeübt werden, unter Ausschluss jedes Geschäftssitzes, der lediglich vorübergehend als solcher vorgesehen ist, und jedes Geschäftssitzes einer Person, die nicht der Intermediär ist;
+
+k) «Insolvenzverfahren» bezeichnet kollektive Gerichts- oder Verwaltungsverfahren einschliesslich vorläufiger Verfahren, in denen das Vermögen und die Geschäfte des Schuldners zur Sanierung oder Liquidation der Kontrolle oder Aufsicht eines Gerichts oder einer anderen zuständigen Behörde unterstellt werden;
+
+l) «Insolvenzverwalter» bezeichnet eine Person, welche die Befugnis hat, sei es auch nur vorläufig, eine Sanierung oder Liquidation durchzuführen, und schliesst einen Schuldner in Eigenverwaltung ein, sofern das anzuwendende Insolvenzrecht dies zulässt;
+
+m) «Mehrrechtsstaat» bezeichnet einen Staat, in dem zwei oder mehr Gebietseinheiten dieses Staates oder sowohl der Staat als auch eine oder mehrere seiner Gebietseinheiten für Fragen, die in Artikel 2 Absatz 1 genannt sind, ihre eigenen Rechtsnormen haben; n) «schriftlich» bedeutet durch Aufzeichnung von Angaben (einschliesslich der Übermittlung durch Fernübertragung) in verkörperter Form oder in anderer Form, die später in verkörperter Form wiedergegeben werden kann.
 
 <sup>2</sup> Bezugnahmen in diesem Übereinkommen auf eine Verfügung über intermediärverwahrte Wertpapiere schliessen Folgendes ein:
 
@@ -2417,9 +2434,8 @@ Dieses Übereinkommen ist auf alle Sachverhalte anzuwenden, die eine Verbindung 
 
 Hauptanknüpfung
 
-<sup>1</sup> Auf alle in Artikel 2 Absatz 1 genannten Fragen ist die geltende Rechtsordnung des Staates anzuwenden, dessen Rechtsordnung in der Kontovereinbarung ausdrücklich als für diese massgebend vereinbart wurde, oder, wenn in der Kontovereinbarung ausdrücklich vorgesehen ist, dass auf alle diese Fragen eine andere Rechtsordnung anzuwenden ist, diese andere Rechtsordnung. Die so bestimmte Rechtsordnung ist nur anzuwenden, wenn der massgebliche Intermediär im Zeitpunkt der Vereinbarung eine Geschäftsstelle in diesem Staat hat, die:
+<sup>1</sup> Auf alle in Artikel 2 Absatz 1 genannten Fragen ist die geltende Rechtsordnung des Staates anzuwenden, dessen Rechtsordnung in der Kontovereinbarung ausdrücklich als für diese massgebend vereinbart wurde, oder, wenn in der Kontovereinbarung ausdrücklich vorgesehen ist, dass auf alle diese Fragen eine andere Rechtsordnung anzuwenden ist, diese andere Rechtsordnung. Die so bestimmte Rechtsordnung ist nur anzuwenden, wenn der massgebliche Intermediär im Zeitpunkt der Vereinbarung eine Geschäftsstelle in diesem Staat hat, die: a) allein oder zusammen mit anderen Geschäftsstellen des massgeblichen Intermediärs oder mit anderen Personen, die für den massgeblichen Intermediär in diesem oder einem anderen Staat tätig sind,
 
-- a) allein oder zusammen mit anderen Geschäftsstellen des massgeblichen Intermediärs oder mit anderen Personen, die für den massgeblichen Intermediär in diesem oder einem anderen Staat tätig sind,
 - i) Buchungen auf Depotkonten vornimmt oder überwacht,
 - ii) Zahlungen oder gesellschaftsbezogene Massnahmen hinsichtlich beim Intermediär verwahrter Wertpapiere abwickelt, oder iii) sonst im Rahmen einer geschäftlichen oder anderen regelmässigen Tätigkeit Depotkonten führt; oder
 - b) durch eine Kontonummer, Bankleitzahl oder sonstige spezielle Kennung als eine Geschäftsstelle identifiziert ist, die Depotkonten in diesem Staat führt.
@@ -2460,8 +2476,7 @@ Nicht zu berücksichtigende Kriterien
 Der Bei der Bestimmung der anzuwendenden Rechtsordnung nach diesem Übereinkommen bleibt Folgendes unberücksichtigt:
 
 - a) der Ort, an dem der Emittent als juristische Person gegründet oder in anderer Weise organisiert ist oder seinen satzungsmässigen oder eingetragenen Sitz, seine Hauptverwaltung, seinen Geschäftssitz oder Hauptgeschäftssitz hat;
-- b) die Orte, an denen sich Urkunden befinden, die Wertpapiere darstellen oder der Nachweis dafür sind;
-- c) der Ort, an dem sich ein Register über Wertpapierinhaber befindet, das von dem oder für den Emittenten geführt wird;
+- b) die Orte, an denen sich Urkunden befinden, die Wertpapiere darstellen oder der Nachweis dafür sind; c) der Ort, an dem sich ein Register über Wertpapierinhaber befindet, das von dem oder für den Emittenten geführt wird;
 - d) der Ort, an dem sich ein Intermediär befindet, der nicht der massgebliche Intermediär ist.
 
 ##### Art. 7 <a id="art-7"></a>
@@ -2482,7 +2497,8 @@ Bestandsschutz bei Wechsel der anzuwendenden Rechtsordnung
 - a) für das Bestehen eines Rechts an intermediärverwahrten Wertpapieren, das vor dem Wechsel der anzuwendenden Rechtsordnung entstanden ist, und eine Verfügung über diese Wertpapiere, deren Drittwirkung vor dem Wechsel der Rechtsordnung herbeigeführt worden ist;
 - b) in Bezug auf ein Recht an intermediärverwahrten Wertpapieren, das vor dem Wechsel der anzuwendenden Rechtsordnung entstanden ist,
 - i) für die Rechtsnatur eines solchen Rechts und seine Wirkung gegenüber dem massgeblichen Intermediär und gegenüber Parteien einer vor dem Wechsel der Rechtsordnung getroffenen Verfügung über diese Wertpapiere,
-- ii) für die Rechtsnatur eines solchen Rechts und seine Wirkung gegenüber einer Person, welche die Wertpapiere nach dem Wechsel der Rechtsordnung pfänden oder arrestieren lässt, iii) für die Entscheidung über alle in Artikel 2 Absatz 1 genannten Fragen in Bezug auf einen Insolvenzverwalter in einem Insolvenzverfahren, das nach dem Wechsel der Rechtsordnung eröffnet wird; c) für das Rangverhältnis zwischen Parteien, deren Rechte vor dem Wechsel der Rechtsordnung entstanden sind.
+- ii) für die Rechtsnatur eines solchen Rechts und seine Wirkung gegenüber einer Person, welche die Wertpapiere nach dem Wechsel der Rechtsordnung pfänden oder arrestieren lässt, iii) für die Entscheidung über alle in Artikel 2 Absatz 1 genannten Fragen in Bezug auf einen Insolvenzverwalter in einem Insolvenzverfahren, das nach dem Wechsel der Rechtsordnung eröffnet wird;
+- c) für das Rangverhältnis zwischen Parteien, deren Rechte vor dem Wechsel der Rechtsordnung entstanden sind.
 
 <sup>5</sup> Absatz 4 Buchstabe c schliesst die Anwendung der neuen Rechtsordnung in Bezug auf den Rang eines Rechts nicht aus, das zwar nach der alten Rechtsordnung entstanden, dessen Drittwirkung aber nach der neuen Rechtsordnung herbeigeführt worden ist.
 
@@ -2652,6 +2668,8 @@ Der Depositar notifiziert den Mitgliedern der Haager Konferenz für Internationa
 - b) den Tag, an dem dieses Übereinkommen nach Artikel 19 in Kraft tritt;
 - c) jede Erklärung und jede Rücknahme einer Erklärung nach Artikel 22;
 - d) jede Notifikation nach Artikel 18 Absatz 2;
-- e) jede Kündigung nach Artikel 23. Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
+- e) jede Kündigung nach Artikel 23.
+
+Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
 
 Geschehen in Den Haag am 5. Juli 2006 in englischer und französischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im Archiv der Regierung des Königreichs der Niederlande hinterlegt wird und von der jedem Staat, der zur Zeit der Neunzehnten Tagung der Haager Konferenz für Internationales Privatrecht Mitglied der Konferenz war, sowie jedem Staat, der an dieser Tagung teilgenommen hat, auf diplomatischem Weg eine beglaubigte Abschrift übermittelt wird.
