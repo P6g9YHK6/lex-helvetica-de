@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [550.1](550.1%20Gesetz%20%C3%BCber%20die%20Kantonspolizei%20%28PolG%29.md) | Gesetz über die Kantonspolizei | PolG | 2005-01-01 | 2016-07-01 |
+| [550.1](550.1%20Gesetz%20%C3%BCber%20die%20Kantonspolizei%20%28PolG%29.md) | Gesetz über die Kantonspolizei | PolG | 2005-01-01 | 2017-01-01 |
 | [550.100](550.100%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Kantonspolizei%20%28PolV%29.md) | Verordnung zum Gesetz über die Kantonspolizei | PolV | 2006-01-01 | 2014-01-01 |
 | [550.102](550.102%20Reglement%20%C3%BCber%20die%20Schaffung%20eines%20Fonds%20f%C3%BCr%20die%20Finanzierung%20vertraulicher%20Ermittlungsaufgaben%E2%80%A6%20%281998%29.md) | Reglement über die Schaffung eines Fonds für die Finanzierung vertraulicher Ermittlungsaufgaben der Polizei --> 550.103 |  | 1998-09-18 | 1998-09-18 |
 | [550.103](550.103%20Reglement%20%C3%BCber%20die%20Schaffung%20eines%20Fonds%20f%C3%BCr%20die%20Finanzierung%20vertraulicher%20Ermittlungsaufgaben%E2%80%A6.md) | Reglement über die Schaffung eines Fonds für die Finanzierung vertraulicher Ermittlungsaufgaben der Polizei |  | 1998-09-18 | 1998-09-18 |
