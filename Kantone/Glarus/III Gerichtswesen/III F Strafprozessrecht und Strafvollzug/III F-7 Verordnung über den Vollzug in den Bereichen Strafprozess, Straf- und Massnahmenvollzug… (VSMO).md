@@ -4,7 +4,7 @@ nr: "III F/7"
 title: "Verordnung über den Vollzug in den Bereichen Strafprozess, Straf- und Massnahmenvollzug und Opferhilfe"
 short: "VSMO"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-F.7"
-version_date: "2014-09-01"
+version_date: "2017-01-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verordnung über den Vollzug in den Bereichen Strafprozess, Straf- und Massnahmenvollzug und Opferhilfe
 
-Vom 21.03.2006 (Stand 01.09.2014)
+Vom 21.03.2006 (Stand 01.01.2017)
 
 Der Regierungsrat,
 
@@ -73,6 +73,10 @@ verordnet:
 ### Art. 4b Staats- und Jugendanwaltschaft <a id="art-4b"></a>
 
 <sup>1</sup> Die Staats- und Jugendanwaltschaft vollzieht die rechtskräftigen Urteile von strafrechtlichen Fahrverboten und trägt diese im Fahrberechtigungsregister ein (Art. 67b StGB).
+
+### Art. 4c Abteilung Migration <a id="art-4c"></a>
+
+<sup>1</sup> Die Abteilung Migration vollzieht die rechtskräftigen Urteile von Landesverweisungen (Art. 66c StGB) und entscheidet über einen Aufschub des Vollzugs von Landesverweisungen (Art. 66d StGB).
 
 ### Art. 5 Departement Volkswirtschaft und Inneres <a id="art-5"></a>
 
