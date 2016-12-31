@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -13,7 +13,6 @@
 | [412.102](412.102%20Verordnung%20%C3%BCber%20die%20Schul-%20bzw.%20Studiengelder%20und%20die%20Geb%C3%BChren%20im%20Berufsbildungswesen.md) | Verordnung über die Schul- bzw. Studiengelder und die Gebühren im Berufsbildungswesen |  | 2002-01-01 | 2015-08-01 |
 | [412.103](412.103%20Verordnung%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20das%20Schul-%20bzw.%20Studiengeld%E2%80%A6%20%28Schulgeldbeitragsverordnung%29.md) | Verordnung über die Beiträge an das Schul- bzw. Studiengeld für den Besuch ausserkantonaler Schulen und Kurse im Bereich der Berufsbildung | Schulgeldbeitragsverordnung | 1995-08-01 | 2015-01-01 |
 | [412.104](412.104%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6%20%28Berufsfachschulvereinbarung%2C%20BFSV%29.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung | Berufsfachschulvereinbarung, BFSV | 2002-08-01 | 2007-08-28 |
-| [412.105](412.105%20Interkantonale%20Fachschulvereinbarung%20%28FSV%29%20%282000%29.md) | Interkantonale Fachschulvereinbarung | FSV | 2000-08-01 | 2000-08-01 |
 | [412.106](412.106%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20der%20Kantone%E2%80%A6%20%28Landwirtschaftliche%20Schulgeldvereinbarung%29.md) | Interkantonale Vereinbarung über Beiträge der Kantone an die Kosten des Unterrichtes in der landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Berufsbildung | Landwirtschaftliche Schulgeldvereinbarung | 1998-09-01 | 1998-09-01 |
 | [412.107](412.107%20Beschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28Berufsfachschulvereinbarung%2C%20BFSV%29.md) | Beschluss über den Beitritt zur Interkantonalen Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV) |  | 2002-08-01 | 2007-08-28 |
 | [412.108](412.108%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Bildungsg%C3%A4nge%20der%20h%C3%B6heren%20Fachschulen%20%28HFSV%29.md) | Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen | HFSV | 2014-01-01 | 2014-01-01 |
