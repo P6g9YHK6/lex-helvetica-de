@@ -4,7 +4,7 @@ nr: "331"
 title: "Straf- und Justizvollzugsgesetz"
 short: "StJVG"
 link: "https://www.lexfind.ch/fe/de/tol/22445"
-version_date: "2016-11-07"
+version_date: "2017-01-01"
 type: "Gesetz"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -372,11 +372,9 @@ b. rechtskräftig oder vor Eintritt der Rechtskraft vollziehbar sind.
 
 <sup>3</sup> Lautet das Urteil oder der Vollzugsentscheid auf eine ambulante oder stationäre Massnahme und ist die verurteilte Person mit dem sofortigen Vollzugsantritt einverstanden, teilt das Gericht dem Amt diesen Entscheid unter Beilage der Akten unverzüglich mit.
 
-##### Bekanntgabe von Personendaten
+##### Bekanntgabe von Personendaten an Amtsstellen und Betroffene18
 
-#### a. An Amtsstellen und Betroffene
-
-##### § 26.[^n15] <a id="art-26"></a>
+###### § 26.[^n15] <a id="art-26"></a>
 
 <sup>1</sup> Nach rechtskräftiger Verurteilung einer Person und bei Vollzugsanordnungen in hängigen Verfahren stellen Strafverfolgungsbehörden und Gerichte der für den Vollzug zuständigen Amtsstelle auf deren Verlangen sämtliche für den Vollzug erforderlichen Akten zu.
 
@@ -388,17 +386,7 @@ b. rechtskräftig oder vor Eintritt der Rechtskraft vollziehbar sind.
 
 <sup>5</sup> Die Vollzugsakten umfassen nebst den grundlegenden Akten des Untersuchungs- und Gerichtsverfahrens die für das Vollzugsverfahren wesentlichen Gutachten, Berichte, Protokolle und Verfügungen.
 
-#### b. An Dritte
-
-##### § 27. <a id="art-27"></a>
-
-<sup>1</sup> Folgende Personen werden auf schriftliches Gesuch hin über den Straf- und Massnahmenantritt einer verurteilten Person, ihre Beurlaubung, Versetzung und Entlassung orientiert:
-
-a. Opfer von Straftaten des Verurteilten, wenn diese Taten sie in ihrer körperlichen, sexuellen oder psychischen Integrität beeinträchtigten,
-
-b. andere Personen, die gegenüber der verurteilten Person ein höheres schutzwürdiges Interesse an der Information nachweisen können.
-
-<sup>2</sup> Die Verurteilten werden über die Mitteilung nicht informiert.
+###### § 27.[^n19] <a id="art-27"></a>
 
 ##### Aktenaufbewahrung
 
@@ -420,7 +408,7 @@ a. den Strafverfolgungsbehörden gemäss § 86 Abs. 1 lit. b und c GOG[^n5],
 
 b. der Kantonspolizei und den kommunalen Polizeien.
 
-#### b. Voraussetzungen und Umfang des Zugriffs
+#### b. Voraussetzungen und Umfang
 
 ##### § 27 c.[^n14] <a id="art-27c"></a>
 
@@ -444,6 +432,8 @@ Der verurteilten Person zustehende Versicherungsleistungen für Behandlungen wer
 
 <sup>2</sup> Betrifft eine Anordnung Vollzugsöffnungen gemäss Art. 75 a Abs. 2 StGB[^n6] gegenüber einer verwahrten oder zu lebenslänglicher Freiheitsstrafe verurteilten Person, ist die Oberstaatsanwaltschaft zur Erhebung von Rechtsmitteln legitimiert.
 
+<sup>3</sup> Betrifft die Anordnung der Vollzugsöffnung eine Person, die eine Tat gemäss Art. 64 Abs. 1 StGB[^n6] begangen hat, hat die Oberstaatsanwaltschaft im Beschwerdeverfahren vor Verwaltungsgericht Parteistellung.[^n17]
+
 ##### Aufsichtsbeschwerde
 
 ###### § 30. <a id="art-30"></a>
@@ -460,7 +450,9 @@ a. die Verfahren zur Vorbereitung, Durchführung und Beendigung der gemeinnützi
 
 b. den Vollzug freiheitsentziehender Sanktionen in staatlichen Einrichtungen, insbesondere die Rechte und Pflichten der Verurteilten im Anstaltsalltag,
 
-c. die Durchführung der Bewährungshilfe und der Weisungskontrolle, d.[^n12] die Einzelheiten bei Übertragung von Vollzugsaufgaben an Private gemäss § 17, e. die Einzelheiten der Verpflichtung der verurteilten Person zur teilweisen Kostenübernahme gemäss Art. 380 StGB[^n6],
+c. die Durchführung der Bewährungshilfe und der Weisungskontrolle, d.[^n12] die Einzelheiten bei Übertragung von Vollzugsaufgaben an Private gemäss § 17,
+
+e. die Einzelheiten der Verpflichtung der verurteilten Person zur teilweisen Kostenübernahme gemäss Art. 380 StGB[^n6],
 
 f.[^n12] Einzelheiten zum Disziplinarrecht.
 
@@ -618,7 +610,6 @@ Mit Inkrafttreten dieses Gesetzes wird das Gesetz über das kantonale Strafrecht
 [^n2]: ABl 2005, 1483.
 [^n3]: Obsolet.
 [^n4]: LS 175.2.
-
 [^n5]: LS 211.1.
 
 [^n6]: SR 311.0.
@@ -642,3 +633,9 @@ Mit Inkrafttreten dieses Gesetzes wird das Gesetz über das kantonale Strafrecht
 [^n15]: Fassung gemäss G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-11- 15). In Kraft seit 1. Juli 2016.
 
 [^n16]: Eingefügt durch G vom 7. November 2016 (OS 71, 459; ABl 2016-06-24). In Kraft seit 7. November 2016 (ABl 2016-11-18).
+
+[^n17]: Eingefügt durch G vom 6. Juni 2016 (OS 71, 461; ABl 2015-11-20). In Kraft seit 1. Januar 2017.
+
+[^n18]: Fassung gemäss G vom 6. Juni 2016 (OS 71, 461; ABl 2015-11-20). In Kraft seit 1. Januar 2017.
+
+[^n19]: Aufgehoben durch G vom 6. Juni 2016 (OS 71, 461; ABl 2015-11-20). In Kraft seit 1. Januar 2017.

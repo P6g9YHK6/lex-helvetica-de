@@ -4,7 +4,7 @@ nr: "243"
 title: "Notariatsgebührenverordnung"
 short: "NotGebV"
 link: "https://www.lexfind.ch/fe/de/tol/23069"
-version_date: "2015-01-01"
+version_date: "2017-01-01"
 type: "Verordnung"
 in_force_since: "2003-07-01"
 source_format: "pdf"
@@ -178,7 +178,7 @@ Rechtskräftige Rechnungen über die Notariats- und Grundbuchgebühren sowie den
 
 ## Inkrafttreten
 
-## Grundbuchgebühren siehe Ziff.:
+## gebühren siehe Ziff.:
 
 ## Grundbuchgebühren siehe Ziff.:
 
@@ -224,7 +224,7 @@ Rechtskräftige Rechnungen über die Notariats- und Grundbuchgebühren sowie den
 
 (§ 1)
 
-Ansatz/Fr.
+Ansatz/Fr. Grundbuch-
 
 ## A. Grundstückswesen
 
@@ -305,7 +305,9 @@ Ansatz/Fr.
 
 #### 2.2 Eigentum
 
-| 2.2.1 | Eigentumsänderung im Allgemeinen vom Verkehrswert mindestens | 1,5‰ 100 | 1.1.1, 4.1, 4.4.2 |
+2.2.1<sup>13</sup> Eigentumsänderung im Allgemeinen
+
+|  | vom Verkehrswert mindestens | 1‰ 100 | 1.1.1, 4.1, 4.4.2 |
 |---|---|---|---|
 | 2.2.2 | Eigentumsänderung im Quartierplanverfahren oder in einem nicht grundsteuerpflichtigen quartierplanähnlichen Verfahren pro altes und neues Grundstück unter Berücksichtigung der zu bereinigenden Anmerkungen, Vormerkungen, Dienstbarkeiten, Grundlasten und Pfandrechte | 100–200 | 1.1.1 |
 | 2.2.3 | Eigentumsänderung an Strassen |  |  |
@@ -315,48 +317,37 @@ und Privatstrassen pro Grundstück 100
 
 2.2.3.2 Abtretung an öffentliches Strassengebiet 1.1.2.2 pro Abtretungsobjekt 50
 
-| 2.2.4 | Eigentumsänderung an Bauten als Folge | 1.1.1 |
-|---|---|---|
+2.2.4<sup>13</sup> Eigentumsänderung an Bauten als Folge 1.1.1 der Aufnahme eines Baurechts oder der Löschung
 
-der Aufnahme eines Baurechts oder der Löschung
-
-|  | eines aufgenommenen Baurechts vom Verkehrswert mindestens | 1,5‰ 100 |
+|  | eines aufgenommenen Baurechts vom Verkehrswert mindestens | 1‰ 100 |
 |---|---|---|
 | 2.2.5 | Erbfolge pro Grundstück im Rahmen von | 50 100–300 |
-|  |  | Ansatz/Fr. |
-| 2.2.6 | Eigentumsänderung infolge Begründung oder Aufhebung der Gütergemeinschaft unter Zuweisung an einen Ehegatten pro Grundstück im Rahmen von | 50 100–300 |
-| 2.2.7 | Eigentumsänderung infolge Einbringen eines Grundstücks in ein Gesamthandverhältnis, Übernahme eines Grundstücks durch einen Beteiligten einer Gesamthandschaft, Ein- oder Austritt eines Gesamthänders vom Verkehrswert berechnet von dem von der Eigentumsänderung betroffenen Wertanteil mindestens | 1,5‰ 100 |
-| 2.2.8 | Umwandlung eines Gesamthandverhältnisses in ein anderes ohne Veränderung im Personenbestand (Erbengemeinschaft, einfache Gesellschaft, Kollektivgesellschaft, Kommanditgesellschaft, Gütergemeinschaft) pro Grundstück im Rahmen von | 50 100–300 |
-
-2.2.9<sup>12</sup> Steuerbefreite Eigentumsänderung durch Fusion,
-
-| Spaltung, Vermögensübertragung oder Sacheinlage oder infolge entsprechender Tatbestände nach öffentlichem Recht pro Grundstück –  bis fünf Grundstücke –  jedes weitere Grundstück mindestens | 1.1.3, 4.4.3.2 250 100 500 |
-|---|---|
-
-2.2.10 Eigentumsänderung durch Zusammenschluss
-
-| oder Bildung von Gemeinden pro Grundstück höchstens | 50 1000 |
-|---|---|
-
-Ansatz/Fr.
-
-2.2.11 Namensänderung einer Eigentümerin oder eines
-
-| Eigentümers (Firmaänderung, Umwandlung von Gesellschaften, Verheiratung, Adoption usw.) pro Grundstück –  bei natürlichen Personen höchstens –  bei den übrigen Eigentümerinnen oder Eigentümern im Rahmen von | 50 200 100–300 |
-|---|---|
+|  | Ansatz/Fr. |
+| 2.2.6 Eigentumsänderung infolge Begründung oder Aufhebung der Gütergemeinschaft unter Zuweisung an einen Ehegatten pro Grundstück im Rahmen von | 50 100–300 |
+| 2.2.713 Eigentumsänderung infolge Einbringen eines |  |
+| Grundstücks in ein Gesamthandverhältnis, |  |
+| Übernahme eines Grundstücks durch einen |  |
+| Beteiligten einer Gesamthandschaft, Ein- oder |  |
+| Austritt eines Gesamthänders vom Verkehrswert berechnet von dem von der Eigentumsänderung betroffenen Wertanteil mindestens | 1‰ 100 |
+| 2.2.8 Umwandlung eines Gesamthandverhältnisses in ein anderes ohne Veränderung im Personenbestand (Erbengemeinschaft, einfache Gesellschaft, Kollektivgesellschaft, Kommanditgesellschaft, Gütergemeinschaft) pro Grundstück im Rahmen von | 50 100–300 |
+| 2.2.912 Steuerbefreite Eigentumsänderung durch Fusion, Spaltung, Vermögensübertragung oder Sacheinlage oder infolge entsprechender Tatbestände nach öffentlichem Recht pro Grundstück –  bis fünf Grundstücke –  jedes weitere Grundstück mindestens | 1.1.3, 4.4.3.2 250 100 500 |
+| 2.2.10 Eigentumsänderung durch Zusammenschluss oder Bildung von Gemeinden pro Grundstück höchstens | 50 1000 |
+|  | Ansatz/Fr. |
+| 2.2.11 Namensänderung einer Eigentümerin oder eines Eigentümers (Firmaänderung, Umwandlung von Gesellschaften, Verheiratung, Adoption usw.) pro Grundstück –  bei natürlichen Personen höchstens –  bei den übrigen Eigentümerinnen oder Eigentümern im Rahmen von | 50 200 100–300 |
 
 #### 2.3 Grundpfandrechte
 
-| 2.3.1 | Eintragung und Erhöhung eines Grundpfandrechtes | 1.2.1 | |
-|---|---|---|---|
-|  | jeder Art von der Pfandsumme mindestens | 1,5‰ 100 |  |
-| 2.3.2 | Errichtung und Erhöhung von Pfandrechten bei gleichzeitiger Löschung oder Teillöschung solcher Rechte zulasten des gleichen Pfandes –  vom Betrag, um den der neue Gesamtbetrag der Pfandsumme den bisherigen übersteigt pro neues Pfandrecht mindestens –  wenn die neue Pfandsumme die bisherige nicht übersteigt pro neues Pfandrecht | 1,5‰ 100 100 | 1.2.2 |
-| 2.3.3 | Pfandeinsetzung, pro Pfandrecht vom Verkehrswert des einzusetzenden Pfandes mindestens höchstens 1,5‰ der Pfandsumme | 0,75‰ 50 | 1.2.4 |
-| 2.3.4 | Pfandänderung bei Pfandentlassung, Teilung des Pfandobjektes oder Verlegung auf Mit- oder Stockwerkeigentumseinheiten oder Baurechte pro Pfandrecht und Grundstück | 20 |  |
-| 2.3.5 | Pfandrechtsänderungen |  |  |
-| 2.3.5.1 Änderung der Zins- und Zahlungsbestimmungen, | 1.2.5 |
+2.3.1<sup>13</sup> Eintragung und Erhöhung eines Grundpfandrechts
 
-sofern nicht gleichzeitig Gebühren nach den Ziff. 2.3.1 oder 2.3.2 geschuldet werden 50 Ansatz/Fr.
+| jeder Art von der Pfandsumme mindestens | 1.2.1 1‰ 100 |
+|---|---|
+| 2.3.213 Errichtung und Erhöhung von Pfandrechten bei gleichzeitiger Löschung oder Teillöschung solcher Rechte zulasten des gleichen Pfandes –  vom Betrag, um den der neue Gesamtbetrag der Pfandsumme den bisherigen übersteigt pro neues Pfandrecht mindestens –  wenn die neue Pfandsumme die bisherige nicht übersteigt pro neues Pfandrecht | 1.2.2 1‰ 100 100 |
+| 2.3.313 Pfandeinsetzung, pro Pfandrecht vom Verkehrswert des einzusetzenden Pfandes mindestens höchstens 1‰ der Pfandsumme | 1.2.4 0,75‰ 50 |
+| 2.3.4 Pfandänderung bei Pfandentlassung, Teilung des Pfandobjektes oder Verlegung auf Mit- oder Stockwerkeigentumseinheiten oder Baurechte pro Pfandrecht und Grundstück | 20 |
+| 2.3.5 Pfandrechtsänderungen |  |
+| 2.3.5.1 Änderung der Zins- und Zahlungsbestimmungen, sofern nicht gleichzeitig Gebühren nach den Ziff. 2.3.1 oder 2.3.2 geschuldet werden | 1.2.5 50 |
+
+Ansatz/Fr.
 
 2.3.5.2 Änderung der Pfandstelle, sofern nicht gleichzeitig ein Pfandrecht errichtet oder gelöscht wird pro Pfandrecht 50
 
@@ -480,9 +471,9 @@ vom Inventarwert aller Aktiven, pro angefangenen oder ganzen Monat
 
 #### 3.3 Verwaltung eines Grundstücks
 
-| 3.3.1 durch das Amt allein –  vom erzielten oder erzielbaren Miet- oder Pachtzins –  bei Beträgen über Fr. 200000 pro Jahr und Gebäude auf das Jahr gerechnet mindestens –  bei nicht vermietbaren Objekten pro Stunde | 5% 3–5% 10 000 180 |
+| 3.3.1 durch das Amt allein –  vom erzielten oder erzielbaren Miet- oder Pachtzins –  bei Beträgen über Fr. 200 000 pro Jahr und Gebäude auf das Jahr gerechnet mindestens –  bei nicht vermietbaren Objekten pro Stunde | 5% 3–5% 10 000 180 |
 |---|---|
-| 3.3.2 unter Mitwirkung von Dritten –  vom erzielten oder erzielbaren Miet- oder Pachtzins –  bei Beträgen über Fr. 200000 pro Jahr und Gebäude auf das Jahr gerechnet mindestens | 1% 0,5–1% 2000 |
+| 3.3.2 unter Mitwirkung von Dritten –  vom erzielten oder erzielbaren Miet- oder Pachtzins –  bei Beträgen über Fr. 200 000 pro Jahr und Gebäude auf das Jahr gerechnet mindestens | 1% 0,5–1% 2000 |
 
 #### 3.4<sup>12</sup> Verwertungen
 
@@ -644,3 +635,5 @@ Werden im Zusammenhang mit Verrichtungen auf Verlangen einer Kundin oder eines K
 <sup>11</sup> Eingefügt durch B vom 20. Oktober 2014 (OS 69, 507; ABl 2013-12-06). In Kraft seit 1. Januar 2015.
 
 <sup>12</sup> Fassung gemäss B vom 20. Oktober 2014 (OS 69, 507; ABl 2013-12-06). In Kraft seit 1. Januar 2015.
+
+<sup>13</sup> Fassung gemäss B vom 6. Juli 2015 (OS 71, 399; ABl 2015-03-06). In Kraft seit 1. Januar 2017 (ABl 2016-07-01).
