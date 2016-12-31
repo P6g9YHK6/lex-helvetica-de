@@ -12,7 +12,7 @@
 | [810.12](810.12%20Verordnung%20%C3%BCber%20die%20Betriebsbewilligungen%20f%C3%BCr%20Gesundheitsinstitutionen.md) | Verordnung über die Betriebsbewilligungen für Gesundheitsinstitutionen |  | 1996-12-01 | 1996-12-01 |
 | [810.13](810.13%20Verordnung%20%C3%BCber%20die%20ausserkantonalen%20Hospitalisierungen.md) | Verordnung über die ausserkantonalen Hospitalisierungen |  | 1998-01-01 | 2013-05-01 |
 | [810.20](810.20%20Verordnung%20%C3%BCber%20die%20Spitalplanung%20und%20Spitalfinanzierung.md) | Verordnung über die Spitalplanung und Spitalfinanzierung |  | 2012-01-01 | 2015-01-01 |
-| [810.40](810.40%20Verordnung%20%C3%BCber%20das%20Walliser%20Gesundheitsobservatorium.md) | Verordnung über das Walliser Gesundheitsobservatorium |  | 2015-01-01 | 2015-01-01 |
+| [810.40](810.40%20Verordnung%20%C3%BCber%20das%20Walliser%20Gesundheitsobservatorium.md) | Verordnung über das Walliser Gesundheitsobservatorium |  | 2015-01-01 | 2017-01-01 |
 | [810.41](810.41%20Verordnung%20%C3%BCber%20die%20kantonale%20Gesundheitsstatistik.md) | Verordnung über die kantonale Gesundheitsstatistik |  | 2015-01-01 | 2015-01-01 |
 | [810.8](810.8%20Gesetz%20%C3%BCber%20die%20Organisation%20des%20sanit%C3%A4tsdienstlichen%20Rettungswesens%20%28GOSR%29.md) | Gesetz über die Organisation des sanitätsdienstlichen Rettungswesens | GOSR | 1996-12-01 | 2015-01-01 |
 | [810.800](810.800%20Verordnung%20%C3%BCber%20die%20Organisation%20des%20sanit%C3%A4tsdienstlichen%20Rettungswesens.md) | Verordnung über die Organisation des sanitätsdienstlichen Rettungswesens |  | 1996-12-01 | 1996-12-01 |
