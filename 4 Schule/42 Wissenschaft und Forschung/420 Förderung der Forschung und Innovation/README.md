@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [420.142](420.142%20Reglement%20des%20Schweizerischen%20Nationalfonds%20%C3%BCber%20die%20Gew%C3%A4hrung%20von%20Beitr%C3%A4gen.md) | Reglement des Schweizerischen Nationalfonds vom 27. März 2015 über die Gewährung von Beiträgen |  | 2016-01-01 | 2016-01-01 ([AS 2023 535](https://fedlex.data.admin.ch/eli/oc/2023/535)) |
 | [420.171](420.171%20Verordnung%20%C3%BCber%20das%20Informationssystem%20ARAMIS%20%C3%BCber%20Forschungs%E2%80%A6%20%28ARAMIS-Verordnung%29.md) | Verordnung vom 29. November 2013 über das Informationssystem ARAMIS über Forschungs- und Innovationsprojekte des Bundes (ARAMIS-Verordnung) |  | 2014-01-01 | 2014-01-01 ([AS 2013 4645](https://fedlex.data.admin.ch/eli/oc/2013/818)) |
 | [420.2](420.2%20Bundesgesetz%20%C3%BCber%20die%20Schweizerische%20Agentur%20f%C3%BCr%20Innovationsf%C3%B6rderung%20%28Innosuisse-Gesetz%2C%20SAFIG%29.md) | Bundesgesetz vom 17. Juni 2016 über die Schweizerische Agentur für Innovationsförderung (Innosuisse-Gesetz, SAFIG) | SAFIG | 2017-01-01 | 2017-01-01 ([AS 2016 4259](https://fedlex.data.admin.ch/eli/oc/2016/712)) |
+| [420.21](420.21%20Verordnung%20%C3%BCber%20die%20Vorbereitung%20der%20Betriebsaufnahme%20der%20Innosuisse.md) | Verordnung vom 16. November 2016 über die Vorbereitung der Betriebsaufnahme der Innosuisse |  | 2017-01-01 | 2017-01-01 ([AS 2016 4275](https://fedlex.data.admin.ch/eli/oc/2016/713)) |
