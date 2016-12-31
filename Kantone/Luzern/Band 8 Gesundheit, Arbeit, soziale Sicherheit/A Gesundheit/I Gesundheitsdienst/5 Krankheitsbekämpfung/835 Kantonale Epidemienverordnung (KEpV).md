@@ -4,108 +4,113 @@ nr: "835"
 title: "Kantonale Epidemienverordnung"
 short: "KEpV"
 link: "https://srl.lu.ch/app/de/texts_of_law/835"
-version_date: "1995-07-01"
+version_date: "2017-01-01"
 type: "Verordnung"
 adopted: "2016-11-22"
 in_force_since: "1993-07-01"
 source_format: "lexwork"
 ---
 
-# Vollziehungsverordnung zum Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz) und zum Bundesgesetz betreffend Massnahmen gegen die Tuberkulose (Tuberkulosegesetz)
+# Kantonale Epidemienverordnung
 
-vom 25.06.1993 (Stand 01.07.1995)
+(KEpV)
+
+vom 22.11.2016 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 11 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz) vom 18. Dezember 1970[^preamble-1], Artikel 1 des Bundesgesetzes betreffend Massnahmen gegen die Tuberkulose (Tuberkulosegesetz) vom 13. Juni 1928[^preamble-2] und § 59 des Gesetzes über das Gesundheitswesen vom 29. Juni 1981[^preamble-3],
+gestützt auf Artikel 75 des Epidemiengesetzes vom 28. September 2012[^preamble-1], Artikel 102 Absätze 1 und 3 der Epidemienverordnung vom 29. April 2015[^preamble-2] und § 1 Absatz 2 des Organisationsgesetzes vom 13. März 1995[^preamble-3],
 
-auf Antrag des Gesundheitsdepartementes,
+auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^preamble-1]: SR [818.101](https://db.clex.ch/link/Bund/818.101/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^preamble-2]: SR [818.102](https://db.clex.ch/link/Bund/818.102/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^preamble-3]: SRL Nr. [800](https://srl.lu.ch/data/800/de)
+[^preamble-1]: SR [818.101](https://db.clex.ch/link/Bund/818.101/de)
+[^preamble-2]: SR [818.101.1](https://db.clex.ch/link/Bund/818.101.1/de)
+[^preamble-3]: SRL Nr. [20](https://srl.lu.ch/data/20/de)
 
-## 1 Organisation und Zuständigkeit
+## 1 Zweck
 
-### § 1 Organe <a id="art-1"></a>
+### § 1 <a id="art-1"></a>
 
-<sup>1</sup> Das Recht über die Bekämpfung übertragbarer Krankheiten vollziehen
+<sup>1</sup> Diese Verordnung regelt den Vollzug des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) vom 28. September 2012[^art_1-1].
 
-- a. der Regierungsrat,
-- b. das Gesundheits- und Sozialdepartement[^art_1-1],
-- c. der Kantonsarzt oder die Kantonsärztin,
-- d. die Amtsärzte und Amtsärztinnen,
-- e. die Gesundheitsbehörden der Gemeinden.
+[^art_1-1]: SR [818.101](https://db.clex.ch/link/Bund/818.101/de)
 
-[^art_1-1]: Departementsbezeichnung in den §§ 1 und 3 gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G1995 263).
+## 2 Organisation
 
 ### § 2 Regierungsrat <a id="art-2"></a>
 
-<sup>1</sup> Der Regierungsrat übt die Oberaufsicht über die Bekämpfung von übertragbaren Krankheiten aus.
+<sup>1</sup> Der Regierungsrat übt die Oberaufsicht über die Bekämpfung von übertragbaren Krankheiten des Menschen im Kanton aus.
 
-<sup>2</sup> Er kann einzelne Aufgaben aus dem Gebiet der Bekämpfung übertragbarer Krankheiten an private Organisationen übertragen und Fachkommissionen einsetzen (Art. 1 Epidemiengesetz und Art. 7 Vollzugsverordnung zum Tuberkulosegesetz).
+<sup>2</sup> Er
+
+- a. genehmigt den Notfallplan zum Schutz vor besonderen Gefährdungen der öffentlichen Gesundheit (Art. 2 Abs. 1 Verordnung über die Bekämpfung übertragbarer Krankheiten des Menschen [Epidemienverordnung, EpV] vom 29. April 2015[^art_2-1]),
+- b. kann Impfungen von gefährdeten Bevölkerungsgruppen, von besonders exponierten Personen und von Personen, die bestimmte Tätigkeiten ausüben, für obligatorisch erklären, sofern eine erhebliche Gefahr besteht (Art. 22 EpG, § 54 Abs. 2 Gesundheitsgesetz vom 13. September 2005[^art_2-2]).
+
+[^art_2-1]: SR [818.101.1](https://db.clex.ch/link/Bund/818.101.1/de)
+[^art_2-2]: SRL Nr. [800](https://srl.lu.ch/data/800/de)
 
 ### § 3 Gesundheits- und Sozialdepartement <a id="art-3"></a>
 
-<sup>1</sup> Dem Gesundheits- und Sozialdepartement stehen alle Befugnisse zu, die nicht andern Organen übertragen sind. Insbesondere
+<sup>1</sup> Das Gesundheits- und Sozialdepartement
 
-- a. beaufsichtigt es den Kantonsarzt oder die Kantonsärztin sowie die Amtsärzte und Amtsärztinnen,
-- b. sorgt es dafür, dass die Ärzte und Ärztinnen mikrobiologische und serologische Untersuchungen von anerkannten Laboratorien durchführen lassen können; es kann zu diesem Zweck mit den Laboratorien Verträge abschliessen und bestimmte Institute als Untersuchungsstellen bezeichnen (Art. 5 und 13 Epidemiengesetz),
-- c. sorgt es für geeignete Absonderungs- und Pflegeeinrichtungen; es kann im Bedarfsfall die kantonalen Kliniken anweisen, geeignete Absonderungsräumlichkeiten bereitzustellen, oder auf Antrag des Kantonsarztes oder der Kantonsärztin andere geeignete Räumlichkeiten hiefür bezeichnen (Art. 14 Epidemiengesetz, Art. 10 Tuberkulosegesetz),
-- d. kann es von Personen, die bestimmte Tätigkeiten oder Berufe ausüben, in regelmässigen Abständen den Nachweis verlangen, dass sie keine Krankheitserreger ausscheiden (Art. 19 Abs. 1 Satz 1 Epidemiengesetz),
-- e. sorgt es für die Koordination der Tätigkeit aller an der Bekämpfung übertragbarer Krankheiten beteiligten Stellen der Human- und Veterinärmedizin sowie der Lebensmittelkontrolle (Art. 25 Epidemiengesetz),
-- f. begutachtet es zuhanden des Bundesamtes für Gesundheitswesen Bewilligungsgesuche gemäss Artikel 30 Epidemiengesetz,
-- g. informiert es den Bundesrat alljährlich über den Vollzug des Epidemiengesetzes und die dabei gemachten Beobachtungen (Art. 26 Epidemiengesetz).
+- a. sorgt für die Umsetzung der nationalen Programme zur Erkennung, Überwachung, Verhütung und Bekämpfung von übertragbaren Krankheiten, insbesondere in den Bereichen Impfungen, therapieassoziierte Infektionen und Resistenzen bei Krankheitserregern sowie bei HIV und anderen sexuell übertragbaren Krankheitserregern (Art. 5 Abs. 2 EpG),
+- b. trifft Vorbereitungsmassnahmen, um Gefährdungen und Beeinträchtigungen der öffentlichen Gesundheit zu verhüten und frühzeitig zu begrenzen (Art. 8 Abs. 1 EpG); namentlich erarbeitet es einen Notfallplan zum Schutz vor besonderen Gefährdungen der öffentlichen Gesundheit und veröffentlicht diesen nach der Genehmigung durch den Regierungsrat in geeigneter Form (Art. 2 EpV).
 
-### § 4 Kantonsarzt oder -ärztin <a id="art-4"></a>
+### § 4 Dienststelle Gesundheit und Sport <a id="art-4"></a>
 
-<sup>1</sup> Der Kantonsarzt oder die Kantonsärztin bzw. deren Stellvertreter
+<sup>1</sup> Die Dienststelle Gesundheit und Sport vollzieht die Epidemiengesetzgebung des Bundes, soweit diese Verordnung nicht eine andere Stelle als zuständig erklärt.
 
-- a. leitet die Massnahmen zur Bekämpfung übertragbarer Krankheiten,
-- b. ordnet die ärztliche Überwachung an (Art. 15 Epidemiengesetz, Art. 6 Tuberkulosegesetz),
-- c. ordnet die Absonderung an (Art. 16 Epidemiengesetz, Art. 6 Tuberkulosegesetz),
-- d. kann Personen, welche eine übertragbare Krankheit weiterverbreiten können, verpflichten, Untersuchungen und Entnahme von Untersuchungsmaterial an sich vornehmen zu lassen (Art. 17 und 19 Abs. 1 Satz 2 Epidemiengesetz),
-- e. kann Personen, welche eine übertragbare Krankheit weiterverbreiten können, die Ausübung bestimmter Tätigkeiten oder Berufe verbieten (Art. 19 Abs. 2 Epidemiengesetz),
-- f. kann Massnahmen gegenüber der Allgemeinheit anordnen (z. B. Verbot oder Einschränkung von Veranstaltungen, Schliessung von Schulen, öffentlichen Anstalten und privaten Unternehmen, Verbot des Betretens oder Verlassens bestimmter Gebäude, Verbot des Badens an bestimmten Orten; Art. 21 Epidemiengesetz),
-- g. sorgt für die notwendigen epidemiologischen Abklärungen (Art. 22 Epidemiengesetz),
-- h. sorgt zusammen mit dem Kantonschemiker oder der Kantonschemikerin und dem Kantonsapotheker oder der Kantonsapothekerin für die nötigen Desinfektionen und Entwesungen (Art. 24 Epidemiengesetz),
-- i. kann in Schulen und ähnlichen Einrichtungen Sondermassnahmen anordnen, welche zum Vollzug der Epidemiengesetzgebung notwendig sind,
-- k. nimmt die Meldungen der Ärzte und Ärztinnen sowie der Spitäler und Laboratorien über Erkrankungen, Verdachtsfälle und ausscheidende Personen entgegen und leitet diese an das Bundesamt für Gesundheitswesen weiter (Art. 27 Abs. 1 und 2 Epidemiengesetz),
-- l. steht dem Bundesamt für Gesundheitswesen für Kontrollen über den Verkehr mit immunbiologischen Erzeugnissen zur Verfügung (Art. 30 Abs. 3 Epidemiengesetz),
-- m. ist in allen Fällen zuständig, wo die bundesrätliche Verordnung über Transport und Beisetzung ansteckungsgefährlicher Leichen sowie Transport von Leichen vom und ins Ausland vom 17. Juni 1974[^art_4-1] dem Kantons- oder Amtsarzt bzw. der Kantonsärztin oder Amtsärztin eine Aufgabe zuweist.
+<sup>2</sup> Nebst den in der Epidemiengesetzgebung direkt dem Kantonsarzt oder der Kantonsärztin übertragenen Pflichten hat die Dienststelle Gesundheit und Sport insbesondere folgende Aufgaben: Sie
 
-<sup>2</sup> Der Kantonsarzt oder die Kantonsärztin kann einzelne Aufgaben den Amtsärzten und Amtsärztinnen oder den stellvertretenden Personen delegieren.
+- a. nimmt die Meldungen von Ärztinnen und Ärzten, Spitälern und anderen öffentlichen oder privaten Institutionen des Gesundheitswesens über Beobachtungen und die Meldungen der Laboratorien über laboranalytische Befunde zu übertragbaren Krankheiten entgegen (Art. 12 Abs. 1 und 2 EpG) und leitet diese an das Bundesamt für Gesundheit (BAG) weiter (Art. 11 Abs. 1 EpV),
+- b. meldet dem BAG Beobachtungen, die auf eine Gefahr für die öffentliche Gesundheit hinweisen (Art. 12 Abs. 4 EpG),
+- c. sorgt für die notwendigen epidemiologischen Abklärungen (Art. 15 Abs. 1 EpG),
+- d. informiert die von den Impfempfehlungen des Bundes betroffenen Personen über den nationalen Impfplan (Art. 21 Abs. 1a EpG ),
+- e. erhebt den Anteil der geimpften Personen und informiert das BAG regelmässig über die Impfungsrate und die Massnahmen, die zu deren Erhöhung getroffen wurden (Art. 24 Abs. 2 EpG),
+- f. ordnet die erforderlichen Massnahmen gegenüber Einzelpersonen (Art. 33-38 EpG) sowie gegenüber der Bevölkerung und bestimmten Personengruppen (Art. 40 EpG) an,
+- g. sorgt für die Desinfektion und Entwesung (Art. 48 Abs. 1 EpG),
+- h. bezeichnet die kantonalen Anlieferstellen für die Verteilung von Heilmitteln des Bundes und meldet diese dem Bund (Art. 63 Abs. 2 EpV),
+- i. trifft Anordnungen für den Umgang mit Leichen bei einer besonderen Gefährdung der öffentlichen Gesundheit (Art. 69 Abs. 1 EpV),
+- j. überwacht die Einhaltung des Sterilisationsverfahrens nach Artikel 25 Absatz 1 EpV, der Präventionsmassnahmen nach den Artikeln 27-30 EpV sowie der Massnahmen nach Artikel 31 EpV in den kantonalen Kollektivunterkünften für Asylsuchende, der Prioritätenliste nach Artikel 61 EpV bei der Zuteilung von Heilmitteln sowie der Hygienemassnahmen nach Artikel 66 EpV (Art. 102 Abs. 1 EpV).
 
-[^art_4-1]: SR [818.61](https://db.clex.ch/link/Bund/818.61/de)
+<sup>3</sup> Die Dienststelle Gesundheit und Sport koordiniert ihre Tätigkeiten mit anderen an der Bekämpfung übertragbarer Krankheiten beteiligten Behörden und Institutionen, namentlich mit der Dienststelle Lebensmittelkontrolle und Verbraucherschutz, dem Veterinärdienst und der Dienststelle Landwirtschaft und Wald.
 
-### § 5 Amtsärzte und -ärztinnen <a id="art-5"></a>
+### § 5 Amtsärztinnen und -ärzte <a id="art-5"></a>
 
-<sup>1</sup> Die Amtsärzte und -ärztinnen unterstützen den Kantonsarzt oder die Kantonsärztin bei der Aufgabenerfüllung. Sie verfügen nach Absprache mit dem Kantonsarzt oder der Kantonsärztin die erforderlichen Massnahmen gegen die Weiterverbreitung einer Krankheit.
+<sup>1</sup> Die Amtsärztinnen und -ärzte unterstützen die Dienststelle Gesundheit und Sport bei der Aufgabenerfüllung. Sie verfügen nach Absprache mit dem Kantonsarzt oder der Kantonsärztin die erforderlichen Massnahmen gegen die Weiterverbreitung von Krankheiten.
 
 ### § 6 Gesundheitsbehörden der Gemeinden <a id="art-6"></a>
 
-<sup>1</sup> Die Gesundheitsbehörden der Gemeinden treffen auf besondere Anordnung der übrigen Vollzugsorgane gemäss § 1 die nichtärztlichen Vollzugsmassnahmen. Sie führen insbesondere unter der Aufsicht der Amtsärzte und Amtsärztinnen die notwendigen Desinfektionen und Entwesungen durch.
+<sup>1</sup> Die Gesundheitsbehörden der Gemeinden übernehmen auf besondere Anordnung der Dienststelle Gesundheit und Sport die nichtärztlichen Vollzugsaufgaben. Sie führen insbesondere unter der Aufsicht der Amtsärztinnen und Amtsärzte die notwendigen Desinfektionen und Entwesungen durch.
 
-### § 7 Meldewesen <a id="art-7"></a>
+### § 7 Staatsanwaltschaft <a id="art-7"></a>
 
-<sup>1</sup> Die Ärzte, Ärztinnen und Spitäler melden dem Kantonsarzt oder der Kantonsärztin Erkrankungen, Verdachtsfälle und ausscheidende Personen gemäss der eidgenössischen Meldeverordnung[^art_7-1].
+<sup>1</sup> Die Staatsanwaltschaft ist gemäss § 1 Absatz 3 der Verordnung über das Bestattungswesen vom 9. Dezember 2008[^art_7-1] die zuständige Behörde für die Ausstellung des Leichenpasses für den Transport von Leichen ins Ausland.
 
-<sup>2</sup> Die Leiter und Leiterinnen der anerkannten Laboratorien für mikrobiologische und serologische Untersuchungen melden die Untersuchungsergebnisse gemäss der eidgenössischen Meldeverordnung dem Kantonsarzt oder der Kantonsärztin sowie dem Bundesamt für Gesundheitswesen. Zudem reichen sie dem Kantonsarzt oder der Kantonsärztin die jährlichen Aufstellungen über die Untersuchungen ein.
+[^art_7-1]: SRL Nr. [840](https://srl.lu.ch/data/840/de)
 
-[^art_7-1]: SR [818.141.1](https://db.clex.ch/link/Bund/818.141.1/de)
+## 3 Impfungen
 
-## 2 Schlussbestimmungen
+### § 8 Überprüfung des Impfstatus <a id="art-8"></a>
 
-### § 8 Aufhebung eines Erlasses <a id="art-8"></a>
+<sup>1</sup> Die Überprüfung des Impfstatus von Kindern und Jugendlichen im Sinn von Artikel 36 EpV erfolgt im Rahmen des schulärztlichen Dienstes nach § 51 des Gesundheitsgesetzes[^art_8-1].
 
-<sup>1</sup> Die Verordnung über Massnahmen gegen übertragbare Krankheiten vom 11. Juni 1957[^art_8-1] wird aufgehoben.
+[^art_8-1]: SRL Nr. [800](https://srl.lu.ch/data/800/de)
 
-[^art_8-1]: V XV 526 (SRL Nr. 835)
+## 4 Datenbearbeitung
 
-### § 9 Inkrafttreten <a id="art-9"></a>
+### § 9 Datenschutz <a id="art-9"></a>
 
-<sup>1</sup> Die Verordnung tritt am 1. Juli 1993 in Kraft. Sie ist zu veröffentlichen.
+<sup>1</sup> Die Dienststelle Gesundheit und Sport ist dafür verantwortlich, dass die Massnahmen, die das BAG im Zusammenhang mit dem Betrieb des Informationssystems festlegt, vollzogen werden. Sie trifft die angemessenen organisatorischen und technischen Massnahmen zur Sicherung der Personendaten, namentlich gegen das unbefugte Bearbeiten und das Entwenden der Daten.
 
-G 1993 269
+<sup>2</sup> Sie anonymisiert oder vernichtet die zur Identifizierung von Personen notwendigen Dokumente und Daten, sobald sie nicht mehr für Massnahmen gegenüber einzelnen Personen im Sinn des Epidemiengesetzes benötigt werden, spätestens jedoch nach zehn Jahren. Vorbehalten bleiben Dokumente und Daten, bei denen die Besonderheiten der Krankheit eine längere Aufbewahrung erfordern.
+
+## 5 Schlussbestimmungen
+
+### § 10 Strafbarkeit <a id="art-10"></a>
+
+<sup>1</sup> Die Strafbarkeit richtet sich nach den Artikeln 82-84 des Epidemiengesetzes.
+
+G 2016-55
