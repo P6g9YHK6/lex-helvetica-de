@@ -3,7 +3,7 @@ canton: "BL"
 nr: "640"
 title: "Bildungsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/640"
-version_date: "2016-08-01"
+version_date: "2017-01-01"
 type: "Gesetz"
 adopted: "2002-06-06"
 in_force_since: "2005-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Bildungsgesetz
 
-Vom 06.06.2002 (Stand 01.08.2016)
+Vom 06.06.2002 (Stand 01.01.2017)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -322,9 +322,13 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>1</sup> Der Kindergarten wird in der Regel in der Wohngemeinde besucht.
 
-<sup>2</sup> Wird ein Kind tagsüber regelmässig in einer anderen Gemeinde des Kantons betreut, hat es Anspruch auf den Kindergartenbesuch in dieser Gemeinde, sofern seine Aufnahme nicht die Bildung einer zusätzlichen Klasse bedingt.
+<sup>2</sup> Wird ein Kind tagsüber regelmässig in einer anderen Gemeinde des Kantons betreut, hat es Anspruch auf den Kindergartenbesuch in dieser Gemeinde, sofern in der Wohngemeinde oder am Schulort kein Angebot gemäss § 2 des Gesetzes vom 21. Mai 2015[^art_23-1] über die familienergänzende Kinderbetreuung zur Verfügung steht, seine Aufnahme nicht die Bildung einer zusätzlichen Klasse bedingt und die externe Tagesbetreuung der Vereinbarkeit von Familie und Beruf dient.
+
+<sup>2<sup>bis</sup></sup> Vorbehalten bleiben Vereinbarungen zwischen den Gemeinden zu einem Kindergartenbesuch in einer andern als der Wohngemeinde.
 
 <sup>3</sup> Die Verordnung legt den Beitrag fest, den die Wohngemeinde an die Gemeinde, in der das Kind tagsüber regelmässig betreut wird, zu bezahlen hat.
+
+[^art_23-1]: GS 2016.076, [SGS 852](https://bl.clex.ch/data/852/de/art2)
 
 ### 2.2 Primarschule
 
@@ -346,9 +350,13 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>1</sup> Die Primarschule wird in der Regel in der Wohngemeinde besucht.
 
-<sup>2</sup> Wird ein Kind tagsüber regelmässig in einer anderen Gemeinde des Kantons betreut, hat es Anspruch auf den Primarschulbesuch in dieser Gemeinde, sofern seine Aufnahme nicht die Bildung einer zusätzlichen Klasse bedingt.
+<sup>2</sup> Wird ein Kind tagsüber regelmässig in einer anderen Gemeinde des Kantons betreut, hat es Anspruch auf den Besuch der Primarschule in dieser Gemeinde, sofern in der Wohngemeinde oder am Schulort kein Angebot gemäss § 2 des Gesetzes vom 21. Mai 2015[^art_26-1] über die familienergänzende Kinderbetreuung zur Verfügung steht, seine Aufnahme nicht die Bildung einer zusätzlichen Klasse bedingt und die externe Tagesbetreuung der Vereinbarkeit von Familie und Beruf dient.
+
+<sup>2<sup>bis</sup></sup> Vorbehalten bleiben Vereinbarungen zwischen den Gemeinden zu einem Schulbesuch in einer andern als der Wohngemeinde.
 
 <sup>3</sup> Die Verordnung legt den Beitrag fest, den die Wohngemeinde an die Gemeinde, in der das Kind tagsüber regelmässig betreut wird, zu bezahlen hat.
+
+[^art_26-1]: GS 2016.076, [SGS 852](https://bl.clex.ch/data/852/de/art2)
 
 ### 2.3 Sekundarschule
 
@@ -959,6 +967,8 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 - i. Sie trifft Entscheide innerhalb der Budgetvorgaben.
 - j. Sie wirkt bei der Anstellung neuer Schulleitungsmitglieder mit.
 
+<sup>1<sup>bis</sup></sup> Die Schulleitung übernimmt Aufgaben im Bereich der familienergänzenden Kinderbetreuung, sofern die Gemeinde diese Aufgaben ganz oder teilweise an die Schule delegiert. Die Gemeinde muss dabei die zusätzlichen Aufgaben der Schulleitung, die Ressourcierung sowie die Unterstellung derselben regeln.
+
 <sup>2</sup> Das Nähere regelt die Verordnung.
 
 ##### § 78 Beratung und Beurteilung <a id="art-78"></a>
@@ -1455,4 +1465,4 @@ GS 34.0637
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6441)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6443)
