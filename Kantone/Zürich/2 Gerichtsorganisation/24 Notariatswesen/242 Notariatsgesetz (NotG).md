@@ -4,7 +4,7 @@ nr: "242"
 title: "Notariatsgesetz"
 short: "NotG"
 link: "https://www.lexfind.ch/fe/de/tol/22438"
-version_date: "2015-09-01"
+version_date: "2017-01-01"
 type: "Gesetz"
 in_force_since: "1999-07-01"
 source_format: "pdf"
@@ -278,11 +278,11 @@ a. bei Eigentumsänderungen 1‰ des Verkehrswertes,
 
 b. bei der Errichtung oder Erhöhung von Grundpfandrechten 1‰ der Pfandsumme.
 
-<sup>2</sup> Die Gebühr für den Grundbucheintrag beträgt
+<sup>2</sup> Die Gebühr für den Grundbucheintrag beträgt[^art_25-2]
 
-a. bei Eigentumsänderungen 1½‰ des Verkehrswertes,
+a. bei Eigentumsänderungen 1‰ des Verkehrswertes,
 
-b. bei der Errichtung oder Erhöhung von Grundpfandrechten 1½‰ der Pfandsumme.
+b. bei der Errichtung oder Erhöhung von Grundpfandrechten 1‰ der Pfandsumme.
 
 <sup>3</sup> Der Kantonsrat setzt Mindestansätze fest.
 
@@ -291,6 +291,7 @@ b. bei der Errichtung oder Erhöhung von Grundpfandrechten 1½‰ der Pfandsumme
 <sup>5</sup> Für die Eintragung der Erbfolge wird eine Kanzleigebühr erhoben.
 
 [^art_25-1]: Fassung gemäss G vom 9. März 2009 (OS 64, 278; ABl 2008, 1188). In Kraft seit 1. Juli 2009.
+[^art_25-2]: Fassung gemäss G vom 6. Juli 2015 (OS 71, 397; ABl 2015-03-06). In Kraft seit 1. Januar 2017.
 
 ### Gründung und Kapitalerhöhung im Gesellschaftsrecht
 
