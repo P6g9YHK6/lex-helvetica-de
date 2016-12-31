@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [631.0](631.0%20Zollgesetz%20%28ZG%29.md) | Zollgesetz vom 18. März 2005 (ZG) | ZG | 2007-05-01 | 2016-08-01 ([AS 2016 2429](https://fedlex.data.admin.ch/eli/oc/2016/391)) |
 | [631.01](631.01%20Zollverordnung%20%28ZV%29.md) | Zollverordnung vom 1. November 2006 (ZV) | ZV | 2007-05-01 | 2016-08-01 ([AS 2016 2443](https://fedlex.data.admin.ch/eli/oc/2016/392)) |
-| [631.011](631.011%20Zollverordnung%20des%20EFD%20%28ZV-EFD%29.md) | Zollverordnung des EFD vom 4. April 2007 (ZV-EFD) | ZV-EFD | 2007-05-01 | 2016-01-01 ([AS 2015 4039](https://fedlex.data.admin.ch/eli/oc/2015/674)) |
+| [631.011](631.011%20Zollverordnung%20des%20EFD%20%28ZV-EFD%29.md) | Zollverordnung des EFD vom 4. April 2007 (ZV-EFD) | ZV-EFD | 2007-05-01 | 2017-01-01 ([AS 2016 3681](https://fedlex.data.admin.ch/eli/oc/2016/616)) |
 | [631.012](631.012%20Verordnung%20des%20EFD%20%C3%BCber%20Zollerleichterungen%20f%C3%BCr%20Waren%20je%20nach%E2%80%A6%20%28Zollerleichterungsverordnung%2C%20ZEV%29.md) | Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV) | ZEV | 2007-05-01 | 2016-12-01 ([AS 2016 4155](https://fedlex.data.admin.ch/eli/oc/2016/690)) |
 | [631.013](631.013%20Zollverordnung%20der%20EZV%20%28ZV-EZV%29.md) | Zollverordnung der EZV (ZV-EZV) | ZV-EZV | 2007-05-01 | 2016-01-01 ([AS 2015 4933](https://fedlex.data.admin.ch/eli/oc/2015/806)) |
 | [631.016](631.016%20Verordnung%20des%20EFD%20%C3%BCber%20den%20Veredelungsverkehr.md) | Verordnung des EFD vom 4. April 2007 über den Veredelungsverkehr |  | 2007-05-01 | 2012-03-01 ([AS 2012 787](https://fedlex.data.admin.ch/eli/oc/2012/117)) |
