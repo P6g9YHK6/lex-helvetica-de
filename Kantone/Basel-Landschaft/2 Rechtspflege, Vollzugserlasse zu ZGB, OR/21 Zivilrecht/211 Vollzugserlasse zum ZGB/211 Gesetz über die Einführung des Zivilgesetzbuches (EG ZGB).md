@@ -4,7 +4,7 @@ nr: "211"
 title: "Gesetz über die Einführung des Zivilgesetzbuches"
 short: "EG ZGB"
 link: "https://bl.clex.ch/app/de/texts_of_law/211"
-version_date: "2015-01-01"
+version_date: "2017-01-01"
 type: "Gesetz"
 adopted: "2006-11-16"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EG ZGB)
 
-Vom 16.11.2006 (Stand 01.01.2015)
+Vom 16.11.2006 (Stand 01.01.2017)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -283,7 +283,11 @@ beschliesst:[^preamble-4]
 - b. ist zwingend mit einem oder einer Sachverständigen aus dem Bereich der Rechtswissenschaft besetzt; überdies ist er mit Sachverständigen namentlich aus den Bereichen Sozialarbeit, Psychologie, Pädagogik, Medizin, Finanzwesen oder Kindes- und Erwachsenenschutzwesen besetzt;
 - c. umfasst ein Präsidium.
 
-<sup>3</sup> Die Einwohnergemeinden können vorsehen, dass eine Mitgliedschaft im Spruchkörper aus einer bzw. einem delegierten Sachverständigen (Absatz 2 Buchstabe b) besteht. Diese bzw. dieser stammt aus derjenigen Gemeinde, in welcher die betroffene Person, in deren Angelegenheit zu entscheiden ist, ihren Wohnsitz oder ihren Aufenthalt hat, oder bei deren Abwesenheit, aus derjenigen Gemeinde, wo das Vermögen derselben in seinem Hauptbestandteil verwaltet worden oder ihr zugefallen ist.
+<sup>3</sup> Die Einwohnergemeinden können vorsehen, dass eine Mitgliedschaft im Spruchkörper aus einer bzw. einem delegierten Sachverständigen (Absatz 2 Buchstabe b) besteht, die bzw. der einen engen Bezug zu ihrer Gemeinde hat. Das delegierte Mitglied nimmt in denjenigen Fällen Einsitz im Spruchkörper, in denen die betroffene Person, in deren Angelegenheit zu entscheiden ist, ihren Wohnsitz oder ihren Aufenthalt in der delegierenden Gemeinde hat, oder bei Abwesenheit der betroffenen Person, wenn deren Vermögen in seinem Hauptbestandteil in der delegierenden Gemeinde verwaltet worden oder ihr zugefallen ist.
+
+<sup>3<sup>bis</sup></sup> Sachverständige im Sinne von Absatz 2 Buchstabe b und Absatz 3 dürfen gleichzeitig einem Gemeinderat sowie einer Versammlung der Gemeindedelegierten gemäss den Verträgen zur Bestellung der Kindes- und Erwachsenenschutzbehörde angehören.
+
+<sup>3<sup>ter</sup></sup> Soll ein Mitglied des Gemeinderats oder ein Mitglied der Versammlung der Gemeindedelegierten gleichzeitig dem Spruchkörper angehören, hat es bei seiner Delegation gemäss Absatz 3 bzw. bei seiner Anstellung durch die Versammlung der Gemeindedelegierten in den Ausstand zu treten.
 
 <sup>4</sup> Jedes Mitglied eines Spruchkörpers, ausgenommen die von den Einwohnergemeinden delegierten Mitglieder (Absatz 3), kann die Stellvertretung und den Pikettdienst von Mitgliedern der eigenen Kindes- und Erwachsenenschutzbehörde oder von Mitgliedern anderer Kindes- und Erwachsenenschutzbehörden wahrnehmen.
 
@@ -579,6 +583,14 @@ beschliesst:[^preamble-4]
 - b. auf die Einwohnergemeinden des Kindes- und Erwachsenenschutzkreises, deren Organe des Kindes- und Erwachsenenschutzes die Verletzung verursacht haben.
 
 <sup>3</sup> Die Rückgriffsforderung verjährt 1 Jahr nach dem Tag, an dem die Anerkennung oder die rechtskräftige Feststellung der Schadenersatzpflicht des Kantons erfolgt ist.
+
+## 4.2.9 Vorsorgeauftrag
+
+### § 93a Hinterlegung von Vorsorgeaufträgen <a id="art-93a"></a>
+
+<sup>1</sup> Vorsorgeaufträge von im Kanton wohnhaften Personen können bei der vom Kanton im Sinne der Artikel 504 und 505 Absatz 2 ZGB bezeichneten Amtsstelle zur Aufbewahrung hinterlegt werden.
+
+<sup>2</sup> Die im Sinne von Absatz 1 zuständige Amtsstelle führt über hinterlegte Vorsorgeaufträge ein Verzeichnis und bewahrt sie an einem sicheren Ort auf.
 
 ### § § 94 - 103 …
 
@@ -1353,4 +1365,4 @@ GS 36.0153
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2035)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2094)
