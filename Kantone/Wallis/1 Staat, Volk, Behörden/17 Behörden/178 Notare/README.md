@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [178.1](178.1%20Notariatsgesetz%20%28NG%29.md) | Notariatsgesetz | NG | 2006-01-01 | 2014-03-01 |
-| [178.101](178.101%20Reglement%20betreffend%20das%20Notariatsgesetz%20%28RNG%29.md) | Reglement betreffend das Notariatsgesetz | RNG | 2006-01-01 | 2015-01-01 |
+| [178.101](178.101%20Reglement%20betreffend%20das%20Notariatsgesetz%20%28RNG%29.md) | Reglement betreffend das Notariatsgesetz | RNG | 2006-01-01 | 2017-01-01 |
 | [178.104](178.104%20Reglement%20%C3%BCber%20den%20Tarif%20der%20Geb%C3%BChren%20und%20der%20Auslagen%20der%20Notare.md) | Reglement über den Tarif der Gebühren und der Auslagen der Notare |  | 2002-12-01 | 2011-01-01 |
