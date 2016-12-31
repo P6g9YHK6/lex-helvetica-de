@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Bereiche
 
@@ -10,7 +10,7 @@
 |---|---|---|
 | [V A](V%20A%20Polizei/) | Polizei | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="V%20A%20Polizei/V%20A/">V A</a>  (9)</details> |
 | [V C](V%20C%20Feuerpolizei/) | Feuerpolizei | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="V%20C%20Feuerpolizei/V%20C/">V C</a>  (5)</details> |
-| [V D](V%20D%20Sachversicherungen/) | Sachversicherungen | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="V%20D%20Sachversicherungen/V%20D/">V D</a>  (6)</details> |
+| [V D](V%20D%20Sachversicherungen/) | Sachversicherungen | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="V%20D%20Sachversicherungen/V%20D/">V D</a>  (7)</details> |
 | [V E](V%20E%20Milit%C3%A4rwesen/) | Militärwesen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="V%20E%20Milit%C3%A4rwesen/V%20E-2%20Verordnung%20%C3%BCber%20das%20Milit%C3%A4rwesen%20%28Milit%C3%A4rverordnung%2C%20MV%29.md">V E/2</a> Verordnung über das Militärwesen<br>📄 <a href="V%20E%20Milit%C3%A4rwesen/V%20E-3%20Verordnung%20%C3%BCber%20den%20Milit%C3%A4runterst%C3%BCtzungsfonds.md">V E/3</a> Verordnung über den Militärunterstützungsfonds</details> |
 | [V F](V%20F%20Zivilschutz/) | Zivilschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="V%20F%20Zivilschutz/V%20F-1%20Gesetz%20%C3%BCber%20den%20Zivilschutz%20%28Kantonales%20Zivilschutzgesetz%29.md">V F/1</a> Gesetz über den Zivilschutz<br>📄 <a href="V%20F%20Zivilschutz/V%20F-2%20Verordnung%20zum%20Gesetz%20%C3%BCber%20den%20Zivilschutz%20%28Zivilschutzverordnung%2C%20ZSVO%29.md">V F/2</a> Verordnung zum Gesetz über den Zivilschutz</details> |
 | [V G](V%20G%20Bev%C3%B6lkerungsschutz/) | Bevölkerungsschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="V%20G%20Bev%C3%B6lkerungsschutz/V%20G-1%20Gesetz%20%C3%BCber%20den%20Bev%C3%B6lkerungsschutz%20%28Bev%C3%B6lkerungsschutzgesetz%2C%20BevG%20GL%29.md">V G/1</a> Gesetz über den Bevölkerungsschutz<br>📄 <a href="V%20G%20Bev%C3%B6lkerungsschutz/V%20G-2%20Verordnung%20zum%20Gesetz%20%C3%BCber%20den%20Bev%C3%B6lkerungsschutz%20%28Bev%C3%B6lkerungsschutzverordnung%2C%20BevV%29.md">V G/2</a> Verordnung zum Gesetz über den Bevölkerungsschutz</details> |
