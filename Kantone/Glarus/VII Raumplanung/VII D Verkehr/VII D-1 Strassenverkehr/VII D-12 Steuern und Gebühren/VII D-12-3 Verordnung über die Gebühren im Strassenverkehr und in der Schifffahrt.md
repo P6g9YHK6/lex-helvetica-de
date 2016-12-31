@@ -4,7 +4,7 @@ nr: "VII D/12/3"
 title: "Verordnung über die Gebühren im Strassenverkehr und in der Schifffahrt"
 short: "Strassen- und Schifffahrtsgebührenverordnung, StrGebV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-D.12.3"
-version_date: "2016-01-01"
+version_date: "2017-01-01"
 type: "Verordnung"
 adopted: "2015-11-17"
 in_force_since: "2004-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Strassen- und Schifffahrtsgebührenverordnung, StrGebV)
 
-Vom 17.11.2015 (Stand 01.01.2016)
+Vom 17.11.2015 (Stand 01.01.2017)
 
 Der Regierungsrat,
 
@@ -261,7 +261,7 @@ verordnet:
 - f. Segelschiffe mit einer Segelfläche über 50 Quadratmeter:
   - 1. ohne Motor: · 102 Fr.
   - 2. mit Aussenbordmotor: · 120 Fr.
-  - 3. mit Innenbordmotor: · 18 Fr.
+  - 3. mit Innenbordmotor: · 132 Fr.
 - g. Ruderschiffe: · 18 Fr.
 
 <sup>2</sup> Für das Prüfen von Schiffen in der Werft oder an Land wird ein Zuschlag von 120 Franken pro Stunde berechnet.
@@ -312,3 +312,4 @@ SBE 2015 52
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 17.11.2015 | 01.01.2016 | Erlass | Erstfassung | SBE 2015 52 |
+| 07.02.2017 | 01.01.2017 | Art. 19 Abs. 1, f., 3. | geändert | SBE 2017 03 |
