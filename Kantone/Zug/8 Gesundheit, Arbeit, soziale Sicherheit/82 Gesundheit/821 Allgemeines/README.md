@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [821.15](821.15%20Reglement%20%C3%BCber%20die%20Ambulanten%20Psychiatrischen%20Dienste.md) | Reglement über die Ambulanten Psychiatrischen Dienste |  | 2006-04-01 | 2006-04-01 |
 | [821.16](821.16%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20im%20Bereich%20des%20Koordinierten%20Sanit%C3%A4tsdienstes%E2%80%A6.md) | Vereinbarung über die Zusammenarbeit im Bereich des Koordinierten Sanitätsdienstes zwischen den Kantonen Luzern, Uri, Schwyz, Nidwalden, Obwalden, Zug und Tessin |  | 2013-07-02 | 2013-07-02 ([ZG 2015/050](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2395/pdf_file)) |
 | [821.17](821.17%20Meldestelle%20gem%C3%A4ss%20Art.%2010%20Abs.%202%20des%20Sterilisationsgesetzes%20Verf%C3%BCgung%20der%20Gesundheitsdirektion.md) | Meldestelle gemäss Art. 10 Abs. 2 des Sterilisationsgesetzes Verfügung der Gesundheitsdirektion |  | 2005-04-27 | 2005-04-27 ([ZG 28/98](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/103/pdf_file)) |
+| [821.18](821.18%20Verordnung%20zum%20Register%20%C3%BCber%20die%20Gesundheitsfachpersonen%20NAREG%20%28NAREG-VO%29.md) | Verordnung zum Register über die Gesundheitsfachpersonen NAREG | NAREG-VO | 2017-01-01 | 2017-01-01 ([ZG 2017/027](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2505/pdf_file)) |
