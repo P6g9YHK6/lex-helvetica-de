@@ -4,7 +4,7 @@ nr: "331"
 title: "Straf- und Justizvollzugsgesetz"
 short: "StJVG"
 link: "https://www.lexfind.ch/fe/de/tol/22445"
-version_date: "2016-11-07"
+version_date: "2017-01-01"
 type: "Gesetz"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -163,7 +163,9 @@ b. der Jugendanwaltschaft, wenn sie ein Verfahren gemäss Art. 3 Abs. 2 JStG<s
 
 ##### § 15.<sup>12</sup> <a id="art-15"></a>
 
-Der Regierungsrat regelt unter Vorbehalt von §§ 92 und 170 Abs. 4 GOG<sup>5</sup> die Zuständigkeit für den Bezug von Bussen und Geldstrafen in einer Verordnung. Er kann eine einzige Stelle mit dem Bezug betrauen.
+Der Regierungsrat regelt unter Vorbehalt von §§ 92 und 170 Abs. 4 GOG[^art_15-1] die Zuständigkeit für den Bezug von Bussen und Geldstrafen in einer Verordnung. Er kann eine einzige Stelle mit dem Bezug betrauen.
+
+[^art_15-1]: LS 211.1.
 
 #### b. Massnahmen im Sinne von
 
@@ -231,17 +233,18 @@ b. die Erfüllung des Massnahmenzwecks nicht anders gewährleistet werden kann o
 
 c. Fluchtgefahr vorliegt.
 
-<sup>2</sup> Soll eine Person in Haft bleiben, beantragt die für den Vollzug zuständige Amtsstelle spätestens innert 48 Stunden nach der Festnahme beim Einzelgericht gemäss § 29 GOG<sup>5</sup> am Ort des für den Erlass des nachträglichen richterlichen Entscheides zuständigen Gerichts die Anordnung von Sicherheitshaft. Für das Verfahren sind Art. 222 und 229ff. StPO<sup>8</sup> sinngemäss anwendbar.
+<sup>2</sup> Soll eine Person in Haft bleiben, beantragt die für den Vollzug zuständige Amtsstelle spätestens innert 48 Stunden nach der Festnahme beim Einzelgericht gemäss § 29 GOG[^art_22-1] am Ort des für den Erlass des nachträglichen richterlichen Entscheides zuständigen Gerichts die Anordnung von Sicherheitshaft. Für das Verfahren sind Art. 222 und 229ff. StPO<sup>8</sup> sinngemäss anwendbar.
 
 <sup>3</sup> Erfährt die für den Vollzug zuständige Amtsstelle nach der Einleitung eines Verfahrens auf Erlass eines nachträglichen richterlichen Entscheides von Haftgründen gemäss Abs. 1, beantragt sie der Verfahrensleitung die Anordnung von Sicherheitshaft.
 
 <sup>4</sup> Die Sicherheitshaft wird nach den Regeln des Vollzugs von Freiheitsstrafen durchgeführt.
 
-§ 22 a.<sup>11</sup>    [^art_22-1] Die für den Vollzug zuständige Amtsstelle kann eine Person in Sicherheitshaft setzen, wenn die freiheitsentziehende Massnahme vorübergehend undurchführbar ist und dies zu einer erheblichen Gefährdung der Öffentlichkeit oder des Massnahmenzwecks führt.
+§ 22 a.<sup>11</sup>    [^art_22-2] Die für den Vollzug zuständige Amtsstelle kann eine Person in Sicherheitshaft setzen, wenn die freiheitsentziehende Massnahme vorübergehend undurchführbar ist und dies zu einer erheblichen Gefährdung der Öffentlichkeit oder des Massnahmenzwecks führt.
 
 <sup>2</sup> Die Sicherheitshaft wird nach den Regeln des Vollzugs von Freiheitsstrafen durchgeführt.
 
-[^art_22-1]: OS 61, 391. Inkrafttreten: 1. Januar 2007 (OS 61, 420).
+[^art_22-1]: LS 211.1.
+[^art_22-2]: OS 61, 391. Inkrafttreten: 1. Januar 2007 (OS 61, 420).
 
 ##### Anwendung unmittelbaren Zwangs als Sicherheits- und Schutzmassnahme
 
@@ -380,9 +383,15 @@ b. rechtskräftig oder vor Eintritt der Rechtskraft vollziehbar sind.
 
 <sup>3</sup> Lautet das Urteil oder der Vollzugsentscheid auf eine ambulante oder stationäre Massnahme und ist die verurteilte Person mit dem sofortigen Vollzugsantritt einverstanden, teilt das Gericht dem Amt diesen Entscheid unter Beilage der Akten unverzüglich mit.
 
-##### Bekanntgabe von Personendaten
+##### Bekanntgabe von Personendaten an Amtsstellen und Betroffene18
 
-#### a. An Amtsstellen und Betroffene
+##### Aktenaufbewahrung
+
+##### Zugriff auf Vollzugsdaten
+
+#### a. Zugriffsberechtigte
+
+#### b. Voraussetzungen und Umfang
 
 ##### § 26.<sup>15</sup> <a id="art-26"></a>
 
@@ -396,42 +405,27 @@ b. rechtskräftig oder vor Eintritt der Rechtskraft vollziehbar sind.
 
 <sup>5</sup> Die Vollzugsakten umfassen nebst den grundlegenden Akten des Untersuchungs- und Gerichtsverfahrens die für das Vollzugsverfahren wesentlichen Gutachten, Berichte, Protokolle und Verfügungen.
 
-#### b. An Dritte
+§ 27.<sup>19</sup>
 
-##### Aktenaufbewahrung
+§ 27 a.<sup>14</sup>    [^art_26-1] Die für den Vollzug zuständige Amtsstelle bewahrt ihre Akten nach Abschluss des Vollzugsverfahrens während 15 Jahren auf.
 
-##### Zugriff auf Vollzugsdaten
+<sup>2</sup> Der Regierungsrat beschränkt durch Verordnung die Zugriffsrechte für die Zeit nach Ablauf von zehn Jahren.
 
-#### a. Zugriffsberechtigte
+§ 27 b.<sup>14</sup>    Die für den Vollzug zuständige Amtsstelle gewährt folgenden Stellen direkten elektronischen Zugriff auf die Vollzugsdaten, einschliesslich Personendaten und besonderer Personendaten, von hängigen und abgeschlossenen Verfahren:
 
-#### b. Voraussetzungen und Umfang des Zugriffs
-
-##### § 27. <a id="art-27"></a>
-
-<sup>1</sup> Folgende Personen werden auf schriftliches Gesuch hin über den Straf- und Massnahmenantritt einer verurteilten Person, ihre Beurlaubung, Versetzung und Entlassung orientiert:
-
-a. Opfer von Straftaten des Verurteilten, wenn diese Taten sie in ihrer körperlichen, sexuellen oder psychischen Integrität beeinträchtigten,
-
-b. andere Personen, die gegenüber der verurteilten Person ein höheres schutzwürdiges Interesse an der Information nachweisen können.
-
-<sup>2</sup> Die Verurteilten werden über die Mitteilung nicht informiert.
-
-§ 27 a.<sup>14</sup>    [^art_27-1] Die für den Vollzug zuständige Amtsstelle bewahrt ihre Akten nach Abschluss des Vollzugsverfahrens während 15 Jahren auf.
-
-<sup>2</sup> Der Regierungsrat beschränkt durch Verordnung die Zugriffsrechte für die Zeit nach Ablauf von zehn Jahren. § 27 b.<sup>14</sup>    Die für den Vollzug zuständige Amtsstelle gewährt folgenden Stellen direkten elektronischen Zugriff auf die Vollzugsdaten, einschliesslich Personendaten und besonderer Personendaten, von hängigen und abgeschlossenen Verfahren:
-
-a. den Strafverfolgungsbehörden gemäss § 86 Abs. 1 lit. b und c GOG<sup>5</sup>,
+a. den Strafverfolgungsbehörden gemäss § 86 Abs. 1 lit. b und c GOG[^art_26-2],
 
 b. der Kantonspolizei und den kommunalen Polizeien.
 
-§ 27 c.<sup>14</sup>    [^art_27-2] Der Zugriff ist zulässig, wenn die Daten der berechtigten Amtsstelle wesentliche Aufschlüsse geben können, insbesondere zur Erforschung des Aufenthaltsortes von Personen.
+§ 27 c.<sup>14</sup>    [^art_26-3] Der Zugriff ist zulässig, wenn die Daten der berechtigten Amtsstelle wesentliche Aufschlüsse geben können, insbesondere zur Erforschung des Aufenthaltsortes von Personen.
 
 <sup>2</sup> Der Regierungsrat stellt sicher, dass der Zugriff der berechtigten Amtsstelle auf die für ihre Aufgabenerfüllung notwendigen Daten beschränkt ist.
 
 <sup>3</sup> Er regelt die Einzelheiten des Zugriffs auf die Vollzugsdaten, erlässt Datensicherheitsvorschriften und regelt die Zugriffsrechte.
 
-[^art_27-1]: OS 61, 391. Inkrafttreten: 1. Januar 2007 (OS 61, 420).
-[^art_27-2]: OS 61, 391. Inkrafttreten: 1. Januar 2007 (OS 61, 420).
+[^art_26-1]: OS 61, 391. Inkrafttreten: 1. Januar 2007 (OS 61, 420).
+[^art_26-2]: LS 211.1.
+[^art_26-3]: OS 61, 391. Inkrafttreten: 1. Januar 2007 (OS 61, 420).
 
 ##### Kostenbeteiligung
 
@@ -446,6 +440,8 @@ Der verurteilten Person zustehende Versicherungsleistungen für Behandlungen wer
 <sup>1</sup> Anordnungen der Verwaltungsbehörden können gemäss dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^art_29-1] angefochten werden.<sup>10</sup>
 
 <sup>2</sup> Betrifft eine Anordnung Vollzugsöffnungen gemäss Art. 75 a Abs. 2 StGB<sup>6</sup> gegenüber einer verwahrten oder zu lebenslänglicher Freiheitsstrafe verurteilten Person, ist die Oberstaatsanwaltschaft zur Erhebung von Rechtsmitteln legitimiert.
+
+<sup>3</sup> Betrifft die Anordnung der Vollzugsöffnung eine Person, die eine Tat gemäss Art. 64 Abs. 1 StGB<sup>6</sup> begangen hat, hat die Oberstaatsanwaltschaft im Beschwerdeverfahren vor Verwaltungsgericht Parteistellung.<sup>17</sup>
 
 [^art_29-1]: LS 175.2.
 
@@ -465,11 +461,15 @@ a. die Verfahren zur Vorbereitung, Durchführung und Beendigung der gemeinnützi
 
 b. den Vollzug freiheitsentziehender Sanktionen in staatlichen Einrichtungen, insbesondere die Rechte und Pflichten der Verurteilten im Anstaltsalltag,
 
-c. die Durchführung der Bewährungshilfe und der Weisungskontrolle, d.<sup>12</sup> die Einzelheiten bei Übertragung von Vollzugsaufgaben an Private gemäss § 17, e. die Einzelheiten der Verpflichtung der verurteilten Person zur teilweisen Kostenübernahme gemäss Art. 380 StGB<sup>6</sup>,
+c. die Durchführung der Bewährungshilfe und der Weisungskontrolle, d.<sup>12</sup> die Einzelheiten bei Übertragung von Vollzugsaufgaben an Private gemäss § 17,
+
+e. die Einzelheiten der Verpflichtung der verurteilten Person zur teilweisen Kostenübernahme gemäss Art. 380 StGB<sup>6</sup>,
 
 f.<sup>12</sup> Einzelheiten zum Disziplinarrecht.
 
-<sup>2</sup> Der Regierungsrat kann durch Verordnung in sinngemässer Anwendung von § 123 GOG<sup>5</sup> Regelungen über die Bestellung von Sachverständigen erlassen.<sup>11</sup>
+<sup>2</sup> Der Regierungsrat kann durch Verordnung in sinngemässer Anwendung von § 123 GOG[^art_31-1] Regelungen über die Bestellung von Sachverständigen erlassen.<sup>11</sup>
+
+[^art_31-1]: LS 211.1.
 
 ##### Interkantonale Vereinbarungen
 
@@ -515,9 +515,9 @@ f. über die Fachkommission gemäss § 18.
 
 ##### § 35.<sup>12</sup> <a id="art-35"></a>
 
-Entscheide, die nicht gemäss Art. 43 JStPO<sup>9</sup> anfechtbar sind, können gemäss dem Verwaltungsrechtspflegegesetz[^art_35-1] angefochten werden. § 35 a.<sup>11</sup>    Entziehen sich Jugendliche dem Vollzug der Schutzmassnahme oder Strafe durch Flucht oder widersetzen sie sich ihm beharrlich, kann die Jugendanwältin oder der Jugendanwalt sie vorübergehend in Haft setzen.
+Entscheide, die nicht gemäss Art. 43 JStPO<sup>9</sup> anfechtbar sind, können gemäss dem Verwaltungsrechtspflegegesetz[^art_35-1] angefochten werden.
 
-§ 35 b.<sup>11</sup>    [^art_35-2] Jugendliche, die nach Jugendstrafrecht in Vollzugseinrichtungen oder in öffentliche oder private Jugendheime eingewiesen sind, werden von der Leitung der Vollzugseinrichtung bzw. des Jugendheims mit Disziplinarmassnahmen belegt, wenn sie verstossen gegen
+§ 35 a.<sup>11</sup>    Entziehen sich Jugendliche dem Vollzug der Schutzmassnahme oder Strafe durch Flucht oder widersetzen sie sich ihm beharrlich, kann die Jugendanwältin oder der Jugendanwalt sie vorübergehend in Haft setzen. § 35 b.<sup>11</sup>    [^art_35-2] Jugendliche, die nach Jugendstrafrecht in Vollzugseinrichtungen oder in öffentliche oder private Jugendheime eingewiesen sind, werden von der Leitung der Vollzugseinrichtung bzw. des Jugendheims mit Disziplinarmassnahmen belegt, wenn sie verstossen gegen
 
 a. Hausordnungen, Reglemente oder andere Vollzugsvorschriften,
 
@@ -615,8 +615,6 @@ Wo das kantonale Recht eine Bestrafung mit Haft vorsieht, kann nur Busse gemäss
 
 Mit Inkrafttreten dieses Gesetzes wird das Gesetz über das kantonale Strafrecht und den Vollzug von Strafen und Massnahmen vom 30. Juni 1974 aufgehoben.
 
-<sup>5</sup> LS 211.1.
-
 <sup>6</sup> SR 311.0.
 
 <sup>7</sup> SR 311.1.
@@ -640,3 +638,9 @@ Mit Inkrafttreten dieses Gesetzes wird das Gesetz über das kantonale Strafrecht
 <sup>15</sup> Fassung gemäss G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-11- 15). In Kraft seit 1. Juli 2016.
 
 <sup>16</sup> Eingefügt durch G vom 7. November 2016 (OS 71, 459; ABl 2016-06-24). In Kraft seit 7. November 2016 (ABl 2016-11-18).
+
+<sup>17</sup> Eingefügt durch G vom 6. Juni 2016 (OS 71, 461; ABl 2015-11-20). In Kraft seit 1. Januar 2017.
+
+<sup>18</sup> Fassung gemäss G vom 6. Juni 2016 (OS 71, 461; ABl 2015-11-20). In Kraft seit 1. Januar 2017.
+
+<sup>19</sup> Aufgehoben durch G vom 6. Juni 2016 (OS 71, 461; ABl 2015-11-20). In Kraft seit 1. Januar 2017.

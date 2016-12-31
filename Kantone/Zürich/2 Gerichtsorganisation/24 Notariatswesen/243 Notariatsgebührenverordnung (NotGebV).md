@@ -4,7 +4,7 @@ nr: "243"
 title: "Notariatsgebührenverordnung"
 short: "NotGebV"
 link: "https://www.lexfind.ch/fe/de/tol/23069"
-version_date: "2015-01-01"
+version_date: "2017-01-01"
 type: "Verordnung"
 in_force_since: "2003-07-01"
 source_format: "pdf"
@@ -180,7 +180,7 @@ Rechtskräftige Rechnungen über die Notariats- und Grundbuchgebühren sowie den
 
 ## Inkrafttreten
 
-## Grundbuchgebühren siehe Ziff.:
+## gebühren siehe Ziff.:
 
 ## Grundbuchgebühren siehe Ziff.:
 
@@ -226,7 +226,7 @@ Rechtskräftige Rechnungen über die Notariats- und Grundbuchgebühren sowie den
 
 (§ 1)
 
-Ansatz/Fr.
+Ansatz/Fr. Grundbuch-
 
 ## A. Grundstückswesen
 
@@ -320,9 +320,10 @@ zusätzlich zur Gebühr nach den Ziff. 1.1 bis 1.5 vom Wert der zusätzlichen Ve
 
 #### 2.2 Eigentum
 
-| 2.2.1 | Eigentumsänderung im Allgemeinen | 1.1.1, |
+2.2.1<sup>13</sup> Eigentumsänderung im Allgemeinen 1.1.1,
+
+| vom Verkehrswert | 1‰ | 4.1, 4.4.2 |
 |---|---|---|
-| vom Verkehrswert | 1,5‰ | 4.1, 4.4.2 |
 | mindestens | 100 |
 | 2.2.2 | Eigentumsänderung im Quartierplanverfahren | 1.1.1 |
 
@@ -334,16 +335,13 @@ oder in einem nicht grundsteuerpflichtigen quartierplanähnlichen Verfahren pro 
 
 2.2.3.2 Abtretung an öffentliches Strassengebiet 1.1.2.2 pro Abtretungsobjekt 50
 
-| 2.2.4 | Eigentumsänderung an Bauten als Folge | 1.1.1 |
-|---|---|---|
-
-der Aufnahme eines Baurechts oder der Löschung eines aufgenommenen Baurechts vom Verkehrswert 1,5‰ mindestens 100
+2.2.4<sup>13</sup> Eigentumsänderung an Bauten als Folge 1.1.1 der Aufnahme eines Baurechts oder der Löschung eines aufgenommenen Baurechts vom Verkehrswert 1‰ mindestens 100
 
 2.2.5 Erbfolge pro Grundstück 50 im Rahmen von 100–300 Ansatz/Fr.
 
 2.2.6 Eigentumsänderung infolge Begründung oder Aufhebung der Gütergemeinschaft unter Zuweisung an einen Ehegatten pro Grundstück 50 im Rahmen von 100–300
 
-2.2.7 Eigentumsänderung infolge Einbringen eines Grundstücks in ein Gesamthandverhältnis, Übernahme eines Grundstücks durch einen Beteiligten einer Gesamthandschaft, Ein- oder Austritt eines Gesamthänders vom Verkehrswert 1,5‰ berechnet von dem von der Eigentumsänderung betroffenen Wertanteil mindestens 100
+2.2.7<sup>13</sup> Eigentumsänderung infolge Einbringen eines Grundstücks in ein Gesamthandverhältnis, Übernahme eines Grundstücks durch einen Beteiligten einer Gesamthandschaft, Ein- oder Austritt eines Gesamthänders vom Verkehrswert 1‰ berechnet von dem von der Eigentumsänderung betroffenen Wertanteil mindestens 100
 
 2.2.8 Umwandlung eines Gesamthandverhältnisses in ein anderes ohne Veränderung im Personenbestand (Erbengemeinschaft, einfache Gesellschaft, Kollektivgesellschaft, Kommanditgesellschaft, Gütergemeinschaft) pro Grundstück 50 im Rahmen von 100–300
 
@@ -355,22 +353,11 @@ der Aufnahme eines Baurechts oder der Löschung eines aufgenommenen Baurechts vo
 
 #### 2.3 Grundpfandrechte
 
-| 2.3.1 | Eintragung und Erhöhung eines Grundpfandrechtes | 1.2.1 |
-|---|---|---|
+2.3.1<sup>13</sup> Eintragung und Erhöhung eines Grundpfandrechts 1.2.1 jeder Art von der Pfandsumme 1‰ mindestens 100
 
-jeder Art von der Pfandsumme 1,5‰ mindestens 100
+2.3.2<sup>13</sup> Errichtung und Erhöhung von Pfandrechten bei 1.2.2 gleichzeitiger Löschung oder Teillöschung solcher Rechte zulasten des gleichen Pfandes –  vom Betrag, um den der neue Gesamtbetrag der Pfandsumme den bisherigen übersteigt 1‰ pro neues Pfandrecht mindestens 100 –  wenn die neue Pfandsumme die bisherige nicht übersteigt pro neues Pfandrecht 100
 
-| 2.3.2 | Errichtung und Erhöhung von Pfandrechten bei | 1.2.2 |
-|---|---|---|
-
-gleichzeitiger Löschung oder Teillöschung solcher Rechte zulasten des gleichen Pfandes –  vom Betrag, um den der neue Gesamtbetrag der Pfandsumme den bisherigen übersteigt 1,5‰ pro neues Pfandrecht mindestens 100 –  wenn die neue Pfandsumme die bisherige nicht übersteigt pro neues Pfandrecht 100
-
-| 2.3.3 | Pfandeinsetzung, pro Pfandrecht | 1.2.4 |
-|---|---|---|
-| vom Verkehrswert des einzusetzenden Pfandes | 0,75‰ |
-| mindestens | 50 |
-
-höchstens 1,5‰ der Pfandsumme
+2.3.3<sup>13</sup> Pfandeinsetzung, pro Pfandrecht 1.2.4 vom Verkehrswert des einzusetzenden Pfandes 0,75‰ mindestens 50 höchstens 1‰ der Pfandsumme
 
 2.3.4 Pfandänderung bei Pfandentlassung, Teilung des Pfandobjektes oder Verlegung auf Mit- oder Stockwerkeigentumseinheiten oder Baurechte pro Pfandrecht und Grundstück 20
 
@@ -484,9 +471,9 @@ vom Inventarwert aller Aktiven, pro angefangenen oder ganzen Monat –  durch 
 
 #### 3.3 Verwaltung eines Grundstücks
 
-3.3.1 durch das Amt allein –  vom erzielten oder erzielbaren Miet- oder Pachtzins 5% –  bei Beträgen über Fr. 200000 pro Jahr und Gebäude 3–5% auf das Jahr gerechnet mindestens 10 000 –  bei nicht vermietbaren Objekten pro Stunde 180
+3.3.1 durch das Amt allein –  vom erzielten oder erzielbaren Miet- oder Pachtzins 5% –  bei Beträgen über Fr. 200 000 pro Jahr und Gebäude 3–5% auf das Jahr gerechnet mindestens 10 000 –  bei nicht vermietbaren Objekten pro Stunde 180
 
-3.3.2 unter Mitwirkung von Dritten –  vom erzielten oder erzielbaren Miet- oder Pachtzins 1% –  bei Beträgen über Fr. 200000 pro Jahr und Gebäude 0,5–1% auf das Jahr gerechnet mindestens 2000
+3.3.2 unter Mitwirkung von Dritten –  vom erzielten oder erzielbaren Miet- oder Pachtzins 1% –  bei Beträgen über Fr. 200 000 pro Jahr und Gebäude 0,5–1% auf das Jahr gerechnet mindestens 2000
 
 #### 3.4<sup>12</sup> Verwertungen
 
