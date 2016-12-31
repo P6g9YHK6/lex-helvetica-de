@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [371.112](371.112%20Verordnung%20%C3%BCber%20das%20Bestattungswesen%20%28Bestattungsverordnung%29.md) | Verordnung über das Bestattungswesen | Bestattungsverordnung | 2010-01-01 | 2016-01-01 ([AG 2016/7-37](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1029/pdf_file)) |
+| [371.112](371.112%20Verordnung%20%C3%BCber%20das%20Bestattungswesen%20%28Bestattungsverordnung%29.md) | Verordnung über das Bestattungswesen | Bestattungsverordnung | 2010-01-01 | 2017-01-01 |
 | [371.312](371.312%20Verordnung%20%C3%BCber%20die%20Legalinspektion.md) | Verordnung über die Legalinspektion |  | 2017-01-01 | 2017-01-01 ([AG 2016/7-38](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1030/pdf_file)) |
