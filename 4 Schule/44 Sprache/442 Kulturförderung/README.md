@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [442.121.1](442.121.1%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%20f%C3%BCr%20die%20Unterst%C3%BCtzung%20von%20Museen%2C%20Sammlungen%E2%80%A6.md) | Verordnung des EDI vom 29. November 2016 über das Förderungskonzept für die Unterstützung von Museen, Sammlungen und Netzwerken Dritter zur Bewahrung des kulturellen Erbes |  | 2017-01-01 | 2017-01-01 ([AS 2016 4859](https://fedlex.data.admin.ch/eli/oc/2016/780)) |
 | [442.122](442.122%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%202012%C2%962015%20f%C3%BCr%20die%20F%C3%B6rderung%20der%20musikalischen%20Bildung%20%282011%29.md) | Verordnung des EDI vom 29. November 2011 über das Förderungskonzept 20122015 für die Förderung der musikalischen Bildung |  | 2012-01-01 | 2012-01-01 ([AS 2011 6155](https://fedlex.data.admin.ch/eli/oc/2011/857)) |
 | [442.122](442.122%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%202016%20f%C3%BCr%20die%20F%C3%B6rderung%20der%20musikalischen%20Bildung%20%282015%29.md) | Verordnung des EDI vom 25. November 2015 über das Förderungskonzept 2016 für die Förderung der musikalischen Bildung |  | 2016-01-01 | 2016-01-01 ([AS 2015 5597](https://fedlex.data.admin.ch/eli/oc/2015/872)) |
+| [442.122](442.122%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%20f%C3%BCr%20die%20F%C3%B6rderung%20der%20musikalischen%20Bildung.md) | Verordnung des EDI vom 29. November 2016 über das Förderungskonzept für die Förderung der musikalischen Bildung |  | 2017-01-01 | 2017-01-01 ([AS 2016 4867](https://fedlex.data.admin.ch/eli/oc/2016/781)) |
 | [442.123](442.123%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%202012%C2%962015%20f%C3%BCr%20Preise%2C%20Auszeichnungen%20und%20Ank%C3%A4ufe%20%282011%29.md) | Verordnung des EDI vom 29. November 2011 über das Förderungskonzept 20122015 für Preise, Auszeichnungen und Ankäufe |  | 2012-01-01 | 2012-01-01 ([AS 2011 6159](https://fedlex.data.admin.ch/eli/oc/2011/858)) |
 | [442.123](442.123%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%20f%C3%BCr%20Schweizer%20Preise%2C%20Schweizer%20Grand%20Prix%20und%20Ank%C3%A4ufe.md) | Verordnung des EDI vom 6. Mai 2016 über das Förderungskonzept für Schweizer Preise, Schweizer Grand Prix und Ankäufe |  | 2016-06-01 | 2016-06-01 ([AS 2016 1511](https://fedlex.data.admin.ch/eli/oc/2016/290)) |
 | [442.124](442.124%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%202012%C2%962015%20f%C3%BCr%20die%20Unterst%C3%BCtzung%20von%20Organisationen%E2%80%A6%20%282011%29.md) | Verordnung des EDI vom 29. November 2011 über das Förderungskonzept 20122015 für die Unterstützung von Organisationen professioneller Kulturschaffender |  | 2012-01-01 | 2012-01-01 ([AS 2011 6163](https://fedlex.data.admin.ch/eli/oc/2011/859)) |
