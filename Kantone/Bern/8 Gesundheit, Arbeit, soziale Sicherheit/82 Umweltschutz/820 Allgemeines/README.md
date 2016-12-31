@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [820.111](820.111%20Verordnung%20%C3%BCber%20die%20Umweltvertr%C3%A4glichkeitspr%C3%BCfung%20%28KUVPV%29.md) | Verordnung über die Umweltverträglichkeitsprüfung | KUVPV | 2006-01-01 | 2010-11-01 |
+| [820.111](820.111%20Verordnung%20%C3%BCber%20die%20Umweltvertr%C3%A4glichkeitspr%C3%BCfung%20%28KUVPV%29.md) | Verordnung über die Umweltverträglichkeitsprüfung | KUVPV | 2006-01-01 | 2017-01-01 ([BE 16-086](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2965/pdf_file)) |
 | [820.131](820.131%20Einf%C3%BChrungsverordnung%20zur%20eidgen%C3%B6ssischen%20St%C3%B6rfallverordnung%20%28EV%20StFV%29.md) | Einführungsverordnung zur eidgenössischen Störfallverordnung | EV StFV | 2006-01-01 | 2016-11-01 ([BE 16-057](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2897/pdf_file)) |
