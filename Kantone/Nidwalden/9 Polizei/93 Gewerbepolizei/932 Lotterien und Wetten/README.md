@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [932.1](932.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Geldspiele%20%28Kantonales%20Geldspielgesetz%2C%20kGSpG%29.md) | Einführungsgesetz zum Bundesgesetz über Geldspiele | Kantonales Geldspielgesetz, kGSpG | 2006-09-01 | 2016-01-01 |
+| [932.1](932.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Geldspiele%20%28Kantonales%20Geldspielgesetz%2C%20kGSpG%29.md) | Einführungsgesetz zum Bundesgesetz über Geldspiele | Kantonales Geldspielgesetz, kGSpG | 2006-09-01 | 2017-01-01 |
 | [932.2](932.2%20Gesamtschweizerisches%20Geldspielkonkordat%20%28GSK%29.md) | Gesamtschweizerisches Geldspielkonkordat | GSK | 1984-01-01 | 1984-01-01 |
 | [932.3](932.3%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Geldspielen%20%28IKV%202020%29.md) | Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen | IKV 2020 | 2006-07-01 | 2006-07-01 |
