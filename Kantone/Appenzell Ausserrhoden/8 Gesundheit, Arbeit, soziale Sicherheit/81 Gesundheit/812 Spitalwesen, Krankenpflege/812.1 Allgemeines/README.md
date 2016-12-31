@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -11,7 +11,5 @@
 | [812.11](812.11%20Gesetz%20%C3%BCber%20den%20Spitalverbund%20Appenzell%20Ausserrhoden%20%28Spitalverbundgesetz%3B%20SVARG%29.md) | Gesetz über den Spitalverbund Appenzell Ausserrhoden | Spitalverbundgesetz; SVARG | 2012-01-01 | 2017-01-01 |
 | [812.111.3](812.111.3%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Mitglieder%20des%20Verwaltungsrates%20des%20Spitalverbundes%20Appenzell%E2%80%A6.md) | Verordnung über die Entschädigung der Mitglieder des Verwaltungsrates des Spitalverbundes Appenzell Ausserrhoden |  | 2014-01-01 | 2014-01-01 |
 | [812.112](812.112%20Rahmenvertrag%20zwischen%20dem%20Kanton%20Appenzell%20Ausserrhoden%20und%20dem%20Spitalverbund%20Appenzell%E2%80%A6%20%28SVAR%29.md) | Rahmenvertrag zwischen dem Kanton Appenzell Ausserrhoden und dem Spitalverbund Appenzell Ausserrhoden (SVAR) |  | 2012-01-01 | 2016-03-01 |
-| [812.113](812.113%20Verordnung%20%C3%BCber%20die%20spitalexterne%20Kranken-%20und%20Gesundheitspflege%20%28Spitex-Verordnung%29.md) | Verordnung über die spitalexterne Kranken- und Gesundheitspflege | Spitex-Verordnung | 1994-01-01 | 2016-09-30 |
-| [812.115](812.115%20Vorl%C3%A4ufige%20Verordnung%20%C3%BCber%20die%20Pflegefinanzierung.md) | Vorläufige Verordnung über die Pflegefinanzierung |  | 2011-01-01 | 2016-09-30 |
 | [812.12](812.12%20Gesetz%20%C3%BCber%20die%20Beteiligung%20des%20Kantons%20Appenzell%20A.Rh.%20am%20Ostschweizerischen%20S%C3%A4uglings%E2%80%A6.md) | Gesetz über die Beteiligung des Kantons Appenzell A.Rh. am Ostschweizerischen Säuglings- und Kinderspital in St. Gallen |  | 1962-04-29 | 1962-04-29 |
 | [812.13](812.13%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20hochspezialisierte%20Medizin%20%28IVHSM%29.md) | Interkantonale Vereinbarung über die hochspezialisierte Medizin | IVHSM | 2009-01-01 | 2009-02-20 |
