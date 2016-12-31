@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [321.1](321.1%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20des%20kulturellen%20Lebens%20%28Kulturf%C3%B6rderungsgesetz%2C%20KFG%29.md) | Gesetz über die Förderung des kulturellen Lebens | Kulturförderungsgesetz, KFG | 2004-07-01 | 2016-01-01 |
+| [321.1](321.1%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20des%20kulturellen%20Lebens%20%28Kulturf%C3%B6rderungsgesetz%2C%20KFG%29.md) | Gesetz über die Förderung des kulturellen Lebens | Kulturförderungsgesetz, KFG | 2004-07-01 | 2017-01-01 |
 | [321.11](321.11%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20des%20kulturellen%20Lebens%20%28Kulturf%C3%B6rderungsverordnung%29.md) | Vollzugsverordnung zum Gesetz über die Förderung des kulturellen Lebens | Kulturförderungsverordnung | 2004-07-01 | 2004-07-01 |
 | [321.111](321.111%20Reglement%20%C3%BCber%20die%20Benutzung%20der%20Kantonsbibliothek%20%28Bibliotheksreglement%29.md) | Reglement über die Benutzung der Kantonsbibliothek | Bibliotheksreglement | 1996-08-01 | 1996-08-01 |
 | [321.2](321.2%20Statut%20der%20Innerschweizerischen%20Kulturstiftung.md) | Statut der Innerschweizerischen Kulturstiftung |  | 1970-07-22 | 1970-07-22 |
