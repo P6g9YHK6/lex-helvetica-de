@@ -4,7 +4,7 @@ nr: "710"
 title: "Natur- und Landschaftsschutzverordnung"
 short: "NLV"
 link: "https://srl.lu.ch/app/de/texts_of_law/710"
-version_date: "2014-01-01"
+version_date: "2017-01-01"
 type: "Verordnung"
 adopted: "1991-06-04"
 in_force_since: "2004-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (NLV)
 
-vom 04.06.1991 (Stand 01.01.2014)
+vom 04.06.1991 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -136,8 +136,8 @@ beschliesst:
 <sup>1</sup> Ertragsausfälle als Folge der extensiven oder wenig intensiven Nutzung von Wiesen, der Nutzung von Streuflächen und der extensiven Nutzung von Weiden innerhalb der landwirtschaftlichen Nutzfläche, welche die Qualitätsstufe II gemäss Anhang 4 der Direktzahlungsverordnung nicht erreichen, werden abgegolten. Für die Höhe der Abgeltung gelten folgende Ansätze pro Jahr und Are:
 
 - a. extensiv genutzte Wiesen
-  - 1. Talzone, Hügelzone, Bergzone I und II · Fr. 7.–
-  - 2. Bergzone III und IV · Fr. 5.–
+  - 1. Talzone, Hügelzone, Bergzone I und II · Fr. 5.–
+  - 2. Bergzone III und IV · Fr. 4.–
 - b. wenig intensiv genutzte Wiesen
   - 1. Talzone, Hügelzone, Bergzone I und II · Fr. 3.–
   - 2. Bergzone III und IV · Fr. 2.–
