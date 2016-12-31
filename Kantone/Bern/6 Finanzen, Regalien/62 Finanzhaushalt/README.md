@@ -14,7 +14,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [620.0](620.0%20Finanzhaushaltsgesetz%20%28FHG%29.md) | Finanzhaushaltsgesetz | FHG | 2005-01-01 | 2016-01-01 ([BE 14-088](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/1567/pdf_file)) |
+| [620.0](620.0%20Finanzhaushaltsgesetz%20%28FHG%29.md) | Finanzhaushaltsgesetz | FHG | 2005-01-01 | 2017-01-01 |
 | [620.03](620.03%20Dekret%20%C3%BCber%20die%20Besondere%20Rechnung%20der%20kantonalen%20Aufsichtsstelle%20f%C3%BCr%20Datenschutz%20%28BRDD%29.md) | Dekret über die Besondere Rechnung der kantonalen Aufsichtsstelle für Datenschutz | BRDD | 2011-04-01 | 2014-06-01 |
 | [621.1](621.1%20Finanzhaushaltsverordnung%20%28FHaV%29.md) | Finanzhaushaltsverordnung | FHaV | 2006-01-01 | 2017-01-01 ([BE 16-076](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2945/pdf_file)) |
 | [621.11](621.11%20Verordnung%20%C3%BCber%20die%20Besondere%20Rechnung%20des%20Regierungsrates.md) | Verordnung über die Besondere Rechnung des Regierungsrates |  | 2005-01-01 | 2005-01-01 |
