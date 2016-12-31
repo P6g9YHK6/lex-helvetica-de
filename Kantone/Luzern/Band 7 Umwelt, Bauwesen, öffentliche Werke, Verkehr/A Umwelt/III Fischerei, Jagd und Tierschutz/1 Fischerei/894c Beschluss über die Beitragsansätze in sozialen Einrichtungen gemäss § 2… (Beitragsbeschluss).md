@@ -4,7 +4,7 @@ nr: "894c"
 title: "Beschluss über die Beitragsansätze in sozialen Einrichtungen gemäss § 2 des Gesetzes über soziale Einrichtungen"
 short: "Beitragsbeschluss"
 link: "https://www.lexfind.ch/fe/de/tol/32112"
-version_date: "2013-01-01"
+version_date: "2017-01-01"
 type: "Anderes"
 in_force_since: "1996-11-01"
 source_format: "pdf"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 894c Beschluss über die Beitragsansätze in sozialen Einrichtungen gemäss § 2 des Gesetzes über soziale Einrichtungen (Beitragsbeschluss)
 
-## vom 11. Dezember 2007 (Stand 1. Januar 2013)
+## vom 11. Dezember 2007 (Stand 1. Januar 2017)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 5 Absatz 2b des Gesetzes über soziale Einrichtungen vom 19. März 2007[^vom_11_dezember_2007_stand_1_januar_2013-1], auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf § 5 Absatz 2b des Gesetzes über soziale Einrichtungen vom 19. März 2007[^vom_11_dezember_2007_stand_1_januar_2017-1], auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_11_dezember_2007_stand_1_januar_2013-1]: SRL Nr. 894. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen. * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 2007 558 
+[^vom_11_dezember_2007_stand_1_januar_2017-1]: SRL Nr. 894. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen. * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 2007 558 
 
 ### 1 Allgemeines
 
@@ -60,11 +60,11 @@ Sonderschulinternate
 
 <sup>1</sup> Das Kostgeld in anerkannten Sonderschulinternaten beträgt pro Person und Monat.
 
-| a. | bei 4 oder 5 Übernachtungen in der Woche | Fr. 120.– |
+| a. * | bei 4 oder 5 Übernachtungen in der Woche | Fr. 300.– |
 |---|---|---|
-| b. | bei 3 Übernachtungen in der Woche | Fr. 90.– |
-| c. | bei 2 Übernachtungen in der Woche | Fr. 60.– |
-| d. | bei 1 Übernachtung in der Woche | Fr. 30.– |
+| b. * | bei 3 Übernachtungen in der Woche | Fr. 225.– |
+| c. * | bei 2 Übernachtungen in der Woche | Fr. 150.– |
+| d. * | bei 1 Übernachtung in der Woche | Fr. 75.– |
 
 <sup>2</sup> Treten Kinder und Jugendliche während des Schuljahres in ein anerkanntes Sonderschulinternat ein oder aus einem solchen aus, wird der Ein- oder Austrittsmonat anteilsmässig in Rechnung gestellt.
 
@@ -90,13 +90,13 @@ Stationäre Therapie- und Rehabilitationsangebote im Suchtbereich
 
 Kostenbeteiligung
 
-<sup>1</sup> Die Höhe der Kostenbeteiligung von erwachsenen Personen mit Behinderungen in anerkannten stationären Einrichtungen sowie in Werk-, Beschäftigungs- und Tagesstätten, die keinen Lohn ausrichten, beträgt pro Person und Tag
+<sup>1</sup> Die Höhe der Kostenbeteiligung von erwachsenen Personen mit Behinderungen in anerkannten stationären Einrichtungen sowie in Werk-, Beschäftigungs- und Tagesstätten, die keinen Lohn ausrichten, beträgt pro Person und Tag bei einer *
 
-| a. | ohne besonderen Pflegebedarf (keine Hilflosenentschädigung) | Fr. 113.– |
+| a. * | Person ohne Hilflosenentschädigung | Fr. 145.– |
 |---|---|---|
-| b. | mit geringem Pflegebedarf (Entschädigung für Hilflosigkeit leichten Grades) |
-
-Fr. 125.– c. mit mittlerem Pflegebedarf (Entschädigung für Hilflosigkeit mittleren Grades) Fr. 142.– d. mit hohem Pflegebedarf (Entschädigung für Hilflosigkeit schweren Grades) Fr. 160.–
+| b. * | Person mit einer Entschädigung für Hilflosigkeit leichten Grades | Fr. 150.– |
+| c. * | Person mit einer Entschädigung für Hilflosigkeit mittleren Grades | Fr. 155.– |
+| d. * | Person mit einer Entschädigung für Hilflosigkeit schweren Grades | Fr. 160.– |
 
 #### § 6 Ermässigung <a id="art-6"></a>
 
@@ -134,12 +134,23 @@ Fr. 125.– c. mit mittlerem Pflegebedarf (Entschädigung für Hilflosigkeit mit
 
 #### § 3b <sup>02.03.2010</sup> <sup>01.01.2010</sup> <sup>eingefügt</sup> <sup>G 2010 41</sup> <a id="art-3b-2"></a>
 
+| § 3b Abs. 1, a. | 20.12.2016 | 01.01.2017 | geändert | G 2016-74 |
+|---|---|---|---|---|
+| § 3b Abs. 1, b. | 20.12.2016 | 01.01.2017 | geändert | G 2016-74 |
+| § 3b Abs. 1, c. | 20.12.2016 | 01.01.2017 | geändert | G 2016-74 |
+| § 3b Abs. 1, d. | 20.12.2016 | 01.01.2017 | geändert | G 2016-74 |
+
 #### § 3c <sup>02.03.2010</sup> <sup>01.01.2010</sup> <sup>eingefügt</sup> <sup>G 2010 41</sup> <a id="art-3c-2"></a>
 
 #### § 5 <sup>27.11.2012</sup> <sup>01.01.2013</sup> <sup>geändert</sup> <sup>G 2012 326</sup> <a id="art-5-2"></a>
 
-| § 6 Abs. 1 | 25.11.2008 | 01.01.2009 | geändert | G 2008 423 |
+| § 5 Abs. 1 | 20.12.2016 | 01.01.2017 | geändert | G 2016-74 |
 |---|---|---|---|---|
+| § 5 Abs. 1, a. | 20.12.2016 | 01.01.2017 | geändert | G 2016-74 |
+| § 5 Abs. 1, b. | 20.12.2016 | 01.01.2017 | geändert | G 2016-74 |
+| § 5 Abs. 1, c. | 20.12.2016 | 01.01.2017 | geändert | G 2016-74 |
+| § 5 Abs. 1, d. | 20.12.2016 | 01.01.2017 | geändert | G 2016-74 |
+| § 6 Abs. 1 | 25.11.2008 | 01.01.2009 | geändert | G 2008 423 |
 
 6
 
@@ -154,3 +165,12 @@ Fr. 125.– c. mit mittlerem Pflegebedarf (Entschädigung für Hilflosigkeit mit
 | 02.03.2010 | 01.01.2010 | § 3b | eingefügt | G 2010 41 |
 | 02.03.2010 | 01.01.2010 | § 3c | eingefügt | G 2010 41 |
 | 27.11.2012 | 01.01.2013 | § 5 | geändert | G 2012 326 |
+| 20.12.2016 | 01.01.2017 | § 3b Abs. 1, a. | geändert | G 2016-74 |
+| 20.12.2016 | 01.01.2017 | § 3b Abs. 1, b. | geändert | G 2016-74 |
+| 20.12.2016 | 01.01.2017 | § 3b Abs. 1, c. | geändert | G 2016-74 |
+| 20.12.2016 | 01.01.2017 | § 3b Abs. 1, d. | geändert | G 2016-74 |
+| 20.12.2016 | 01.01.2017 | § 5 Abs. 1 | geändert | G 2016-74 |
+| 20.12.2016 | 01.01.2017 | § 5 Abs. 1, a. | geändert | G 2016-74 |
+| 20.12.2016 | 01.01.2017 | § 5 Abs. 1, b. | geändert | G 2016-74 |
+| 20.12.2016 | 01.01.2017 | § 5 Abs. 1, c. | geändert | G 2016-74 |
+| 20.12.2016 | 01.01.2017 | § 5 Abs. 1, d. | geändert | G 2016-74 |
