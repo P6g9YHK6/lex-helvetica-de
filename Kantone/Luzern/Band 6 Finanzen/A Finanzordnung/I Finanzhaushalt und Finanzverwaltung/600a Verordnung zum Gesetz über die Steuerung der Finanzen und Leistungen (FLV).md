@@ -4,7 +4,7 @@ nr: "600a"
 title: "Verordnung zum Gesetz über die Steuerung der Finanzen und Leistungen"
 short: "FLV"
 link: "https://srl.lu.ch/app/de/texts_of_law/600a"
-version_date: "2016-01-01"
+version_date: "2017-01-01"
 type: "Verordnung"
 adopted: "2010-12-17"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FLV)
 
-vom 17.12.2010 (Stand 01.01.2016)
+vom 17.12.2010 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -422,7 +422,7 @@ beschliesst:
 
 <sup>2</sup> Die Dienststellen beschliessen über
 
-- a. freibestimmbare Ausgaben bis 100 000 Franken,
+- a. freibestimmbare Ausgaben bis 150 000 Franken,
 - b. gebundene Ausgaben bis 1 000 000 Franken.
 
 <sup>3</sup> Die Dienststelle Immobilien und die Dienststelle Verkehr und Infrastruktur können zusätzlich über freibestimmbare Ausgaben bis 500 000 Franken beschliessen.
@@ -673,5 +673,5 @@ G 2010 371
 
 ## Anhänge
 
-- [Anhang 1: Liste der massgeblichen Rechnungslegungsnormen und der Abweichungen davon (§ 37 Abs. 3)](https://srl.lu.ch/api/annex_document_dictionaries/173)
-- [Anhang 2: Bestimmungen gemäss § 32 Absatz 1c](https://srl.lu.ch/api/annex_document_dictionaries/174)
+- [Anhang 1: Liste der massgeblichen Rechnungslegungsnormen und der Abweichungen davon (§ 37 Abs. 3)](https://srl.lu.ch/api/annex_document_dictionaries/490)
+- [Anhang 2: Bestimmungen gemäss § 32 Absatz 1c](https://srl.lu.ch/api/annex_document_dictionaries/491)
