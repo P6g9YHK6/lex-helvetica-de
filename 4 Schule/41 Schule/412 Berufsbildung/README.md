@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 235](https://img.shields.io/badge/Erlasse-235-A3261F)
+![Erlasse: 236](https://img.shields.io/badge/Erlasse-236-A3261F)
 
 ## Erlasse
 
@@ -231,6 +231,7 @@
 | [412.101.222.20](412.101.222.20%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Bootbauerin-Bootbauer%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 6. August 2015 über die berufliche Grundbildung Bootbauerin/Bootbauer mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2016-01-01 | 2016-01-01 ([AS 2015 3161](https://fedlex.data.admin.ch/eli/oc/2015/592)) |
 | [412.101.222.21](412.101.222.21%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Bootfachwartin-Bootfachwart%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 6. August 2015 über die berufliche Grundbildung Bootfachwartin/Bootfachwart mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2016-01-01 | 2016-01-01 ([AS 2015 3163](https://fedlex.data.admin.ch/eli/oc/2015/593)) |
 | [412.101.222.22](412.101.222.22%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20H%C3%B6rsystemakustikerin-H%C3%B6rsystemakustiker%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 7. September 2015 über die berufliche Grundbildung Hörsystemakustikerin/Hörsystemakustiker mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2016-01-01 | 2016-01-01 ([AS 2015 3921](https://fedlex.data.admin.ch/eli/oc/2015/658)) |
+| [412.101.222.23](412.101.222.23%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 11. Oktober 2016 über die berufliche Grundbildung Hotel-Kommunikationsfachfrau/Hotel-Kommunikationsfachmann mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2017-01-01 | 2017-01-01 ([AS 2016 3667](https://fedlex.data.admin.ch/eli/oc/2016/615)) |
 | [412.101.241](412.101.241%20Verordnung%20des%20SBFI%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Allgemeinbildung%20in%20der%20beruflichen%E2%80%A6%20%282006%29.md) | Verordnung des SBFI vom 27. April 2006 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung |  | 2006-05-01 | 2014-03-04 ([AS 2014 557](https://fedlex.data.admin.ch/eli/oc/2014/115)) |
 | [412.101.61](412.101.61%20Verordnung%20des%20WBF%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Anerkennung%20von%20Bildungsg%C3%A4ngen%E2%80%A6%20%28MiVo-HF%29%20%282005%29.md) | Verordnung des WBF vom 11. März 2005 über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen (MiVo-HF) | MiVo-HF | 2005-04-01 | 2015-01-01 ([AS 2014 4575](https://fedlex.data.admin.ch/eli/oc/2014/769)) |
 | [412.103.1](412.103.1%20Verordnung%20%C3%BCber%20die%20eidgen%C3%B6ssische%20Berufsmaturit%C3%A4t%20%28Berufsmaturit%C3%A4tsverordnung%2C%20BMV%29%20%282009%29.md) | Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) | BMV | 2009-08-01 | 2016-08-23 ([AS 2016 2965](https://fedlex.data.admin.ch/eli/oc/2016/497)) |
