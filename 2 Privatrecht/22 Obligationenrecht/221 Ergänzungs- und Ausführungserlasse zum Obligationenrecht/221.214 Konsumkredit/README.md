@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
@@ -10,4 +10,3 @@
 |---|---|---|---|---|
 | [221.214.1](221.214.1%20Bundesgesetz%20%C3%BCber%20den%20Konsumkredit%20%28KKG%29.md) | Bundesgesetz vom 23. März 2001 über den Konsumkredit (KKG) | KKG | 2003-01-01 | 2016-01-01 ([AS 2015 4107](https://fedlex.data.admin.ch/eli/oc/2015/689)) |
 | [221.214.11](221.214.11%20Verordnung%20zum%20Konsumkreditgesetz%20%28VKKG%29.md) | Verordnung vom 6. November 2002 zum Konsumkreditgesetz (VKKG) | VKKG | 2003-01-01 | 2016-07-01 ([AS 2016 273](https://fedlex.data.admin.ch/eli/oc/2016/37)) |
-| [221.214.111](221.214.111%20Verordnung%20des%20EJPD%20%C3%BCber%20den%20H%C3%B6chstzinssatz%20f%C3%BCr%20Konsumkredite.md) | Verordnung des EJPD vom 17. Juni 2016 über den Höchstzinssatz für Konsumkredite |  | 2016-07-01 | 2016-07-01 ([AS 2016 2083](https://fedlex.data.admin.ch/eli/oc/2016/340)) |
