@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [173.52](173.52%20Dekret%20%C3%BCber%20die%20Verwaltung%20und%20die%20Revision%20der%20katholischen%20Kirchgemeinden%20%28Verwaltungsdekret%29.md) | Dekret über die Verwaltung und die Revision der katholischen Kirchgemeinden | Verwaltungsdekret | 1982-01-01 | 1982-01-01 |
 | [173.53](173.53%20Dekret%20%C3%BCber%20Stipendien%20und%20Studiendarlehen%20%28Stipendiendekret%29.md) | Dekret über Stipendien und Studiendarlehen | Stipendiendekret | 2004-10-01 | 2004-10-01 |
 | [173.54](173.54%20Dekret%20%C3%BCber%20die%20F%C3%B6rderung%20und%20Finanzierung%20der%20Fremdsprachigenseelsorge%20%28Fremdsprachigendekret%29.md) | Dekret über die Förderung und Finanzierung der Fremdsprachigenseelsorge | Fremdsprachigendekret | 2006-01-01 | 2006-01-01 |
+| [173.55](173.55%20Dekret%20%C3%BCber%20das%20Personalwesen%20%28Personaldekret%29.md) | Dekret über das Personalwesen (Personaldekret) |  | 2017-01-01 | 2017-01-01 |
 | [173.56](173.56%20Dekret%20%C3%BCber%20Zweck-%20und%20Gemeindeverb%C3%A4nde%20im%20Katholischen%20Konfessionsteil%20%28Verbandsdekret%29.md) | Dekret über Zweck- und Gemeindeverbände im Katholischen Konfessionsteil | Verbandsdekret | 2016-01-01 | 2016-01-01 |
 | [173.58](173.58%20Dekret%20%C3%BCber%20die%20Pensionskasse%20der%20Di%C3%B6zese%20St.Gallen%20%28Pensionskassenstatut%29.md) | Dekret über die Pensionskasse der Diözese St.Gallen | Pensionskassenstatut | 2004-01-01 | 2014-01-01 |
 | [173.60](173.60%20Dekret%20%C3%BCber%20das%20Schweizerische%20Pastoralsoziologische%20Institut%20%28SPI-Statut%29.md) | Dekret über das Schweizerische Pastoralsoziologische Institut | SPI-Statut | 1988-10-01 | 1988-10-01 |
