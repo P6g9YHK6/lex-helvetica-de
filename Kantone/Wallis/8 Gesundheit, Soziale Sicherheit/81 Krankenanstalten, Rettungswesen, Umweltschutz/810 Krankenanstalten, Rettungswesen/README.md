@@ -15,4 +15,4 @@
 | [810.40](810.40%20Verordnung%20%C3%BCber%20das%20Walliser%20Gesundheitsobservatorium.md) | Verordnung über das Walliser Gesundheitsobservatorium |  | 2015-01-01 | 2017-01-01 |
 | [810.41](810.41%20Verordnung%20%C3%BCber%20die%20kantonale%20Gesundheitsstatistik.md) | Verordnung über die kantonale Gesundheitsstatistik |  | 2015-01-01 | 2015-01-01 |
 | [810.8](810.8%20Gesetz%20%C3%BCber%20die%20Organisation%20des%20sanit%C3%A4tsdienstlichen%20Rettungswesens%20%28GOSR%29.md) | Gesetz über die Organisation des sanitätsdienstlichen Rettungswesens | GOSR | 1996-12-01 | 2017-01-01 |
-| [810.800](810.800%20Verordnung%20%C3%BCber%20die%20Organisation%20des%20Rettungswesens.md) | Verordnung über die Organisation des Rettungswesens |  | 1996-12-01 | 1996-12-01 |
+| [810.800](810.800%20Verordnung%20%C3%BCber%20die%20Organisation%20des%20sanit%C3%A4tsdienstlichen%20Rettungswesens.md) | Verordnung über die Organisation des sanitätsdienstlichen Rettungswesens |  | 1996-12-01 | 2017-01-01 |
