@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,5 +15,4 @@
 | [180.112](180.112%20Verordnung%20%C3%BCber%20die%20Spesenverg%C3%BCtungen%20beim%20Kanton%20Schaffhausen%20%28Spesenverordnung%29.md) | Verordnung über die Spesenvergütungen beim Kanton Schaffhausen | Spesenverordnung | 2005-11-01 | 2007-01-01 |
 | [180.113](180.113%20Verordnung%20%C3%BCber%20die%20Arbeitszeit%20des%20Staatspersonals%20%28Arbeitszeitverordnung%29.md) | Verordnung über die Arbeitszeit des Staatspersonals | Arbeitszeitverordnung | 2011-01-01 | 2016-01-01 |
 | [180.115](180.115%20Verordnung%20%C3%BCber%20die%20Zuteilung%20von%20Parkpl%C3%A4tzen%20in%20der%20kantonalen%20Verwaltung.md) | Verordnung über die Zuteilung von Parkplätzen in der kantonalen Verwaltung |  | 2004-09-01 | 2015-12-01 |
-| [180.120](180.120%20Dekret%20%C3%BCber%20den%20Beitrag%20des%20Kantons%20an%20die%20Besoldung%20des%20Gemeindepr%C3%A4sidiums.md) | Dekret über den Beitrag des Kantons an die Besoldung des Gemeindepräsidiums |  | 2006-01-01 | 2009-01-01 |
 | [180.131](180.131%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20einer%20%C3%9Cbergangsrente%20bei%20vorzeitigem%E2%80%A6%20%28%C3%9Cbergangsrentenverordnung%2C%20%C3%9CRV%29.md) | Verordnung über die Ausrichtung einer Übergangsrente bei vorzeitigem Rücktritt aus dem Staatsdienst | Übergangsrentenverordnung, ÜRV | 2015-04-01 | 2015-04-01 |
