@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [837.0](837.0%20Bundesgesetz%20%C3%BCber%20die%20obligatorische%20Arbeitslosenversicherung%E2%80%A6%20%28Arbeitslosenversicherungsgesetz%2C%20AVIG%29.md) | Bundesgesetz vom 25. Juni 1982 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsgesetz, AVIG) | AVIG | 1983-01-01 | 2014-01-01 ([AS 2013 3519](https://fedlex.data.admin.ch/eli/oc/2013/654)) |
-| [837.02](837.02%20Verordnung%20%C3%BCber%20die%20obligatorische%20Arbeitslosenversicherung%20und%20die%20Insolvenzentsch%C3%A4digung%E2%80%A6.md) | Verordnung vom 31. August 1983 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsverordnung, AVIV) | AVIV | 1984-01-01 | 2016-02-01 ([AS 2016 351](https://fedlex.data.admin.ch/eli/oc/2016/47)) |
+| [837.02](837.02%20Verordnung%20%C3%BCber%20die%20obligatorische%20Arbeitslosenversicherung%20und%20die%20Insolvenzentsch%C3%A4digung%E2%80%A6.md) | Verordnung vom 31. August 1983 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsverordnung, AVIV) | AVIV | 1984-01-01 | 2017-01-01 ([AS 2016 4393](https://fedlex.data.admin.ch/eli/oc/2016/724)) |
 | [837.022](837.022%20Verordnung%20%C3%BCber%20die%20Senkung%20der%20Beitragss%C3%A4tze%20f%C3%BCr%20die%20Arbeitslosenversicherung%20im%20Jahr%202003.md) | Verordnung vom 29. November 2002 über die Senkung der Beitragssätze für die Arbeitslosenversicherung im Jahr 2003 |  | 2003-01-01 | 2003-01-01 ([AS 2002 4289](https://fedlex.data.admin.ch/eli/oc/2002/694)) |
 | [837.022.531](837.022.531%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Verg%C3%BCtung%20von%20arbeitsmarktlichen%20Massnahmen%20%282008%29.md) | Verordnung des WBF vom 26. August 2008 über die Vergütung von arbeitsmarktlichen Massnahmen |  | 2009-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [837.023.211](837.023.211%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Haftungsrisikoverg%C3%BCtung%20an%20die%20Tr%C3%A4ger%20der%20Arbeitslosenkassen.md) | Verordnung des WBF vom 26. November 2010 über die Haftungsrisikovergütung an die Träger der Arbeitslosenkassen |  | 2011-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
@@ -21,5 +21,4 @@
 | [837.063.2](837.063.2%20Verordnung%20%C3%BCber%20das%20Informationssystem%20des%20SECO%20f%C3%BCr%20die%20Analyse%E2%80%A6%20%28LAMDA-Verordnung%29%20%282004%29.md) | Verordnung vom 7. Juni 2004 über das Informationssystem des SECO für die Analyse von Arbeitsmarktdaten (LAMDA-Verordnung) |  | 2004-07-01 | 2004-07-01 ([AS 2004 3051](https://fedlex.data.admin.ch/eli/oc/2004/394)) |
 | [837.12](837.12%20Verordnung%20%C3%BCber%20die%20Verwaltungskostenentsch%C3%A4digung%20der%20Arbeitslosenkassen.md) | Verordnung vom 12. Februar 1986 über die Verwaltungskostenentschädigung der Arbeitslosenkassen |  | 1986-04-01 | 2008-01-01 ([AS 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [837.141](837.141%20Verordnung%20%C3%BCber%20die%20Finanzierung%20der%20Arbeitslosenversicherung%20%28AVFV%29.md) | Verordnung vom 19. November 2003 über die Finanzierung der Arbeitslosenversicherung (AVFV) | AVFV | 2003-07-01 | 2008-01-01 ([AS 2007 5823](https://fedlex.data.admin.ch/eli/oc/2007/789)) |
-| [837.171](837.171%20Verordnung%20%C3%BCber%20die%20Unfallversicherung%20von%20arbeitslosen%20Personen.md) | Verordnung vom 24. Januar 1996 über die Unfallversicherung von arbeitslosen Personen |  | 1996-01-01 | 2003-01-01 ([AS 1998 151](https://fedlex.data.admin.ch/eli/oc/1998/151_151_151)) |
 | [837.174](837.174%20Verordnung%20%C3%BCber%20die%20obligatorische%20berufliche%20Vorsorge%20von%20arbeitslosen%20Personen.md) | Verordnung vom 3. März 1997 über die obligatorische berufliche Vorsorge von arbeitslosen Personen |  | 1997-07-01 | 2015-07-01 ([AS 2015 1663](https://fedlex.data.admin.ch/eli/oc/2015/328)) |
