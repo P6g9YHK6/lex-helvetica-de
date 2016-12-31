@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [442.1](442.1%20Bundesgesetz%20%C3%BCber%20die%20Kulturf%C3%B6rderung%20%28Kulturf%C3%B6rderungsgesetz%2C%20KFG%29.md) | Bundesgesetz vom 11. Dezember 2009 über die Kulturförderung (Kulturförderungsgesetz, KFG) | KFG | 2012-01-01 | 2017-01-01 ([AS 2016 689](https://fedlex.data.admin.ch/eli/oc/2016/132)) |
 | [442.11](442.11%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Kultur%20%28Kulturf%C3%B6rderungsverordnung%2C%20KFV%29.md) | Verordnung vom 23. November 2011 über die Förderung der Kultur (Kulturförderungsverordnung, KFV) | KFV | 2012-01-01 | 2013-06-11 ([AS 2013 1599](https://fedlex.data.admin.ch/eli/oc/2013/373)) |
 | [442.121](442.121%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%202016%E2%80%932017%20f%C3%BCr%20die%20Unterst%C3%BCtzung%20von%20Museen%2C%20Sammlungen%E2%80%A6.md) | Verordnung des EDI vom 25. November 2015 über das Förderungskonzept 20162017 für die Unterstützung von Museen, Sammlungen und Netzwerken Dritter zur Bewahrung des kulturellen Erbes |  | 2016-01-01 | 2016-01-01 ([AS 2015 5591](https://fedlex.data.admin.ch/eli/oc/2015/871)) |
+| [442.121.1](442.121.1%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%20f%C3%BCr%20die%20Unterst%C3%BCtzung%20von%20Museen%2C%20Sammlungen%E2%80%A6.md) | Verordnung des EDI vom 29. November 2016 über das Förderungskonzept für die Unterstützung von Museen, Sammlungen und Netzwerken Dritter zur Bewahrung des kulturellen Erbes |  | 2017-01-01 | 2017-01-01 ([AS 2016 4859](https://fedlex.data.admin.ch/eli/oc/2016/780)) |
 | [442.122](442.122%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%202016%20f%C3%BCr%20die%20F%C3%B6rderung%20der%20musikalischen%20Bildung.md) | Verordnung des EDI vom 25. November 2015 über das Förderungskonzept 2016 für die Förderung der musikalischen Bildung |  | 2016-01-01 | 2016-01-01 ([AS 2015 5597](https://fedlex.data.admin.ch/eli/oc/2015/872)) |
 | [442.123](442.123%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%202017%E2%80%932020%20f%C3%BCr%20Schweizer%20Preise%2C%20Schweizer%20Grand%20Prix%E2%80%A6.md) | Verordnung des EDI über das Förderungskonzept 2017–2020 für Schweizer Preise, Schweizer Grand Prix und Ankäufe |  | 2016-06-01 | 2016-06-01 ([AS 2016 1511](https://fedlex.data.admin.ch/eli/oc/2016/290)) |
 | [442.124](442.124%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%20f%C3%BCr%20die%20Unterst%C3%BCtzung%20von%20Organisationen%E2%80%A6.md) | Verordnung des EDI vom 5. Juli 2016 über das Förderungskonzept für die Unterstützung von Organisationen professioneller Kulturschaffender |  | 2016-09-01 | 2016-09-01 ([AS 2016 2815](https://fedlex.data.admin.ch/eli/oc/2016/457)) |
