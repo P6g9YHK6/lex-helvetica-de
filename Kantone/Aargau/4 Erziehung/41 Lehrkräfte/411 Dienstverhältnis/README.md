@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [411.200](411.200%20Gesetz%20%C3%BCber%20die%20Anstellung%20von%20Lehrpersonen%20%28GAL%29.md) | Gesetz über die Anstellung von Lehrpersonen | GAL | 2005-01-01 | 2016-08-01 ([AG 2016/7-08](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1000/pdf_file)) |
+| [411.200](411.200%20Gesetz%20%C3%BCber%20die%20Anstellung%20von%20Lehrpersonen%20%28GAL%29.md) | Gesetz über die Anstellung von Lehrpersonen | GAL | 2005-01-01 | 2017-01-01 ([AG 2021/12-03](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1543/pdf_file)) |
 | [411.210](411.210%20Dekret%20%C3%BCber%20die%20L%C3%B6hne%20der%20Lehrpersonen%20%28Lohndekret%20Lehrpersonen%2C%20LDLP%29.md) | Dekret über die Löhne der Lehrpersonen | Lohndekret Lehrpersonen, LDLP | 2007-01-01 | 2016-07-01 ([AG 2017/5-07](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1077/pdf_file)) |
 | [411.211](411.211%20Verordnung%20%C3%BCber%20die%20Anstellung%20und%20L%C3%B6hne%20der%20Lehrpersonen%20%28VALL%29.md) | Verordnung über die Anstellung und Löhne der Lehrpersonen | VALL | 2007-08-01 | 2017-01-01 ([AG 2017/5-04](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1074/pdf_file)) |
 | [411.215](411.215%20Verordnung%20%C3%BCber%20die%20Weiterbildung%20der%20Lehrpersonen%20%28Weiterbildungsverordnung%20Lehrpersonen%29.md) | Verordnung über die Weiterbildung der Lehrpersonen | Weiterbildungsverordnung Lehrpersonen | 2007-01-01 | 2016-08-01 ([AG 2017/5-09](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1079/pdf_file)) |
