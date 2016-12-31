@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [851.1](851.1%20Bundesgesetz%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20f%C3%BCr%20die%20Unterst%C3%BCtzung%20Bed%C3%BCrftiger%20%28Zust%C3%A4ndigkeitsgesetz%2C%20ZUG%29.md) | Bundesgesetz vom 24. Juni 1977 über die Zuständigkeit für die Unterstützung Bedürftiger (Zuständigkeitsgesetz, ZUG) | ZUG | 1979-01-01 | 2016-09-13 ([AS 2016 3171](https://fedlex.data.admin.ch/eli/oc/2016/532)) |
+| [851.1](851.1%20Bundesgesetz%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20f%C3%BCr%20die%20Unterst%C3%BCtzung%20Bed%C3%BCrftiger%20%28Zust%C3%A4ndigkeitsgesetz%2C%20ZUG%29.md) | Bundesgesetz vom 24. Juni 1977 über die Zuständigkeit für die Unterstützung Bedürftiger (Zuständigkeitsgesetz, ZUG) | ZUG | 1979-01-01 | 2017-01-01 ([AS 2015 4299](https://fedlex.data.admin.ch/eli/oc/2015/728)) |
