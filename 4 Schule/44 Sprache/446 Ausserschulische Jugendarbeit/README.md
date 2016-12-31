@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [446.1](446.1%20Bundesgesetz%20%C3%BCber%20die%20F%C3%B6rderung%20der%20ausserschulischen%20Arbeit%E2%80%A6%20%28Kinder-%20und%20Jugendf%C3%B6rderungsgesetz%2C%20KJFG%29.md) | Bundesgesetz vom 30. September 2011 über die Förderung der ausserschulischen Arbeit mit Kindern und Jugendlichen (Kinder- und Jugendförderungsgesetz, KJFG) | KJFG | 2013-01-01 | 2013-01-01 ([AS 2012 5959](https://fedlex.data.admin.ch/eli/oc/2012/698)) |
+| [446.1](446.1%20Bundesgesetz%20%C3%BCber%20die%20F%C3%B6rderung%20der%20ausserschulischen%20Arbeit%E2%80%A6%20%28Kinder-%20und%20Jugendf%C3%B6rderungsgesetz%2C%20KJFG%29.md) | Bundesgesetz vom 30. September 2011 über die Förderung der ausserschulischen Arbeit mit Kindern und Jugendlichen (Kinder- und Jugendförderungsgesetz, KJFG) | KJFG | 2013-01-01 | 2017-01-01 ([AS 2016 689](https://fedlex.data.admin.ch/eli/oc/2016/132)) |
 | [446.11](446.11%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20der%20ausserschulischen%20Arbeit%20mit%20Kindern%20und%20Jugendlichen%20%28Kinder%E2%80%A6.md) | Verordnung vom 17. Oktober 2012 über die Förderung der ausserschulischen Arbeit mit Kindern und Jugendlichen (Kinder- und Jugendförderungsverordnung, KJFV) | KJFV | 2013-01-01 | 2013-01-01 ([AS 2012 5967](https://fedlex.data.admin.ch/eli/oc/2012/699)) |
