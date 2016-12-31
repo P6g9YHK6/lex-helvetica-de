@@ -4,33 +4,59 @@ nr: "VIII D/21/3"
 title: "Verordnung über die Prämienverbilligung"
 short: "Prämienverbilligungsverordnung; PVV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.21.3"
-version_date: "2005-01-01"
+version_date: "2017-01-01"
 type: "Verordnung"
 adopted: "2016-12-21"
 in_force_since: "2005-01-01"
 source_format: "lexwork"
 ---
 
-# Beschluss über die Selbstbehalte bei der Prämienverbilligung
+# Verordnung über die Prämienverbilligung
 
-Vom 08.12.2004 (Stand 01.01.2005)
+(Prämienverbilligungsverordnung; PVV)
 
-(Erlassen vom Landrat am 8. Dezember 2004)
+Vom 21.12.2016 (Stand 01.01.2017)
 
-## Ziff. 1
+Der Landrat,
 
-<sup>1</sup> Es gelten bei der Prämienverbilligung ab dem Jahr 2005 folgende Selbstbehalte:
+gestützt auf Artikel 14 Absatz 3, Artikel 15 Absatz 1 und Artikel 16 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung (EG KVG)[^preamble-1],
 
-- a. Sozialhilfe- und EL-Beziehende · 0%
-- b. bis 40 000 Franken anrechenbares Einkommen · 9%
-- c. bis 50 000 Franken anrechenbares Einkommen · 10%
-- d. bis 60 000 Franken anrechenbares Einkommen · 11%
-- e. bis 70 000 Franken anrechenbares Einkommen · 12%
-- f. bis 80 000 Franken anrechenbares Einkommen · 13%
-- g. über 80 000 Franken anrechenbares Einkommen · 14%
+erlässt:
 
-## Ziff. 2
+[^preamble-1]: [VIII D/21/1](https://gesetze.gl.ch/data/VIII-D.21.1/de)
 
-<sup>1</sup> Der Beschluss vom 24. September 2003 über die Selbstbehalte bei der Prämienverbilligung ist damit aufgehoben.
+## Art. 1 Selbstbehalte <a id="art-1"></a>
 
-SBE IX/3 180
+<sup>1</sup> Bei der Prämienverbilligung gelten folgende Selbstbehalte:
+
+- a. bis 40 000 Franken anrechenbares Einkommen: · 9 %;
+- b. bis 50 000 Franken anrechenbares Einkommen: · 10 %;
+- c. bis 60 000 Franken anrechenbares Einkommen: · 11 %;
+- d. bis 70 000 Franken anrechenbares Einkommen: · 12 %;
+- e. bis 80 000 Franken anrechenbares Einkommen: · 13 %;
+- f. über 80 000 Franken anrechenbares Einkommen: · 14 %.
+
+## Art. 2 Zuschläge <a id="art-2"></a>
+
+<sup>1</sup> Zur Berechnung des anrechenbaren Einkommens sind zum Total der Einkünfte folgende Zuschläge vorzunehmen:
+
+- a. zehn Prozent des steuerbaren Vermögens;
+- b. Unterhaltskosten für Liegenschaften;
+- c. mit der AHV direkt abgerechnete Nebenerwerbe.
+
+## Art. 3 Abzüge <a id="art-3"></a>
+
+<sup>1</sup> Vom Total der Einkünfte sind folgende Abzüge vorzunehmen:
+
+- a. der Eigenmietwert des selbstbewohnten Wohneigentums;
+- b. 5000 Franken für jedes minderjährige Kind und jeden jungen Erwachsenen in Ausbildung;
+- c. Alimente für die geschiedenen oder getrennt lebenden Ehepartner und für minderjährige Kinder.
+
+## Art. 4 Grenzbeträge <a id="art-4"></a>
+
+<sup>1</sup> Die Grenzbeträge im Sinne von Artikel 16 Absatz 3 EG KVG betragen:
+
+- a. für Alleinstehende: · 50 000 Fr.;
+- b. für Ehepaare und Personen in eheähnlicher Gemeinschaft: · 60 000 Fr.
+
+SBE 2017 01
