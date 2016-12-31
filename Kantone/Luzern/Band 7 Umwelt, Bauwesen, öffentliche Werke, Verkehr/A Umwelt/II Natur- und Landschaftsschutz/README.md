@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [192](192%20Dekret%20%C3%BCber%20die%20Genehmigung%20der%20Verfassung%20der%20evangelisch-reformierten%20Kirche%20des%20Kantons%20Luzern.md) | Dekret über die Genehmigung der Verfassung der evangelisch-reformierten Kirche des Kantons Luzern |  | 1969-09-16 | 1969-09-16 |
-| [710](710%20Natur-%20und%20Landschaftsschutzverordnung%20%28NLV%29.md) | Natur- und Landschaftsschutzverordnung | NLV | 2004-04-01 | 2014-01-01 ([LU 2013-114](https://srl.lu.ch/api/de/change_documents/file_dictionaries/30/pdf_file)) |
+| [710](710%20Natur-%20und%20Landschaftsschutzverordnung%20%28NLV%29.md) | Natur- und Landschaftsschutzverordnung | NLV | 2004-04-01 | 2017-01-01 ([LU 2016-61](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2099/pdf_file)) |
 | [711](711%20Verordnung%20zum%20Schutz%20des%20Baldegger-%20und%20des%20Hallwilersees%20und%20ihrer%20Ufer.md) | Verordnung zum Schutz des Baldegger- und des Hallwilersees und ihrer Ufer |  | 2005-05-23 | 2014-01-01 |
 | [712](712%20Verordnung%20zum%20Schutz%20des%20Steinibachriedes%20in%20der%20Gemeinde%20Horw.md) | Verordnung zum Schutz des Steinibachriedes in der Gemeinde Horw |  | 2002-01-01 | 2014-01-01 |
 | [713](713%20Verordnung%20zum%20Schutz%20der%20Weiherlandschaft%20Ostergau.md) | Verordnung zum Schutz der Weiherlandschaft Ostergau |  | 2004-04-01 | 2014-01-01 |
