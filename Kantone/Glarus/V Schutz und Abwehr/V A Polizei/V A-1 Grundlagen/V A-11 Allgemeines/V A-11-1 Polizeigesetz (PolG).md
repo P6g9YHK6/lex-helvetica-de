@@ -1,19 +1,21 @@
 ---
 canton: "GL"
 nr: "V A/11/1"
-title: "Polizeigesetz des Kantons Glarus"
+title: "Polizeigesetz"
 short: "PolG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-A.11.1"
-version_date: "2014-09-01"
+version_date: "2017-01-01"
 type: "Gesetz"
 adopted: "2007-05-06"
 in_force_since: "1988-01-01"
 source_format: "lexwork"
 ---
 
-# Polizeigesetz des Kantons Glarus
+# Polizeigesetz
 
-Vom 06.05.2007 (Stand 01.09.2014)
+(PolG)
+
+Vom 06.05.2007 (Stand 01.01.2017)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -81,6 +83,10 @@ Vom 06.05.2007 (Stand 01.09.2014)
 
 <sup>4</sup> Eine Massnahme ist aufzuheben oder der polizeiliche Zwang ist zu beenden, wenn der Zweck erreicht ist oder sich zeigt, dass dieser nicht mehr erreicht werden kann.
 
+### Art. 7a Minderjährige <a id="art-7a"></a>
+
+<sup>1</sup> Die Kantonspolizei beachtet die besonderen Schutzbedürfnisse von Minderjährigen. Sie berücksichtigt beim Ergreifen von Massnahmen deren Alter und Entwicklungsstand sowie das Bedürfnis der gesetzlichen Vertreter nach Information.
+
 ### Art. 8 Polizeiliche Generalklausel <a id="art-8"></a>
 
 <sup>1</sup> Die Kantonspolizei trifft im Einzelfall auch ohne besondere gesetzliche Grundlage unaufschiebbare Massnahmen, um unmittelbar drohende erhebliche Gefahren oder eingetretene erhebliche Störungen für die öffentliche Sicherheit und Ordnung sowie für Mensch, Tier, Gegenstände und Umwelt abzuwehren oder zu beseitigen.
@@ -128,6 +134,8 @@ Vom 06.05.2007 (Stand 01.09.2014)
 
 <sup>2</sup> Erkennungsdienstliche Massnahmen umfassen insbesondere die Abnahme von Finger- und Handflächenabdrücken, die Feststellung äusserer körperlicher Merkmale, Messungen, fotografische Aufnahmen, Handschriften- und Stimmproben sowie DNA-Proben nach den Vorschriften des Bundes.
 
+<sup>3</sup> Die Kantonspolizei ist die zentrale Stelle für die Erstattung der Meldung über die zu löschenden Daten gemäss der Verordnung des Bundesrates über die Bearbeitung biometrischer und erkennungsdienstlicher Daten.
+
 ### Art. 14 Befragung, Vorladung, Vorführung <a id="art-14"></a>
 
 <sup>1</sup> Die Kantonspolizei darf Personen im Rahmen der polizeilichen Aufgabenerfüllung befragen. Sie hat die Personen über den Grund dieser Massnahme in Kenntnis zu setzen und sie über ihre Rechte zu belehren.
@@ -135,6 +143,10 @@ Vom 06.05.2007 (Stand 01.09.2014)
 <sup>2</sup> Sie darf eine Person unter Hinweis auf den Gegenstand für Identitätsfeststellungen, erkennungsdienstliche Massnahmen und Befragungen schriftlich oder mündlich vorladen.
 
 <sup>3</sup> Leistet eine Person einer polizeilichen Vorladung ohne hinreichenden Grund nicht Folge oder ist ernsthaft zu befürchten, sie werde nicht er scheinen, darf die Kantonspolizei sie vorführen. Auf die Möglichkeit der Vorführung ist, sofern keine besonderen Umstände vorliegen, vorgängig hinzuweisen.
+
+### Art. 14a Gefährderansprache <a id="art-14a"></a>
+
+<sup>1</sup> Die Kantonspolizei darf Personen, bei denen hinreichende Anzeichen für eine erhöhte Gewaltbereitschaft gegen Dritte vorliegen, auf ihr Verhalten aufmerksam machen, sie über die Rechtslage sowie die Folgen von deren Missachtung informieren und entsprechend ermahnen.
 
 ### Art. 15 Wegweisung, Fernhaltung <a id="art-15"></a>
 
@@ -186,6 +198,8 @@ Vom 06.05.2007 (Stand 01.09.2014)
 
 <sup>2</sup> Die in Gewahrsam genommene Person ist von der Kantonspolizei über den Grund dieser Massnahme in Kenntnis zu setzen und über ihre Rechte zu belehren.
 
+<sup>2a</sup> Ist die Person minderjährig oder steht sie unter umfassender Beistand- oder Vormundschaft, ist, sofern die polizeilichen Ermittlungen dadurch nicht behindert werden, ohne Verzug ein Elternteil bzw. die verantwortliche Person oder Stelle zu benachrichtigen.
+
 <sup>3</sup> Die Person darf nicht länger als unbedingt notwendig in polizeilichem Gewahrsam gehalten werden, höchstens jedoch 24 Stunden.
 
 ### Art. 18 Ausschreibung <a id="art-18"></a>
@@ -198,7 +212,11 @@ Vom 06.05.2007 (Stand 01.09.2014)
 - d. begründeter Verdacht besteht, sie werde ein schweres Verbrechen begehen oder bereite ein solches vor;
 - e. ihr amtliche Dokumente polizeilich zugestellt werden müssen.
 
-<sup>2</sup> Die Art der Ausschreibung richtet sich nach den konkreten Bedürfnissen.
+<sup>2</sup> Die Art der Ausschreibung richtet sich nach den konkreten Bedürfnissen. Sie kann, sofern notwendig, mit Bild erfolgen.
+
+<sup>3</sup> Die Ausschreibung von Personen und Sachen zwecks verdeckter Registrierung im Sinne von Artikel 33 und 34 der Verordnung über den nationalen Teil des Schengener Informationssystems (N-SIS) und das SIRENE-Büro[^art_18-1] ist zulässig.
+
+[^art_18-1]: N-SIS-Verordnung, SR 362.0
 
 ### Art. 19 Zuführung minderjähriger, unter umfassender Beistandschaft Stehende, eingewiesener Personen <a id="art-19"></a>
 
@@ -279,6 +297,12 @@ Vom 06.05.2007 (Stand 01.09.2014)
 - b. keine weniger eingreifenden Mittel zur Verfügung stehen.
 
 <sup>3</sup> Die Öffentlichkeit ist durch Hinweistafeln, Anzeigen auf Bildschirmen oder in anderer geeigneter Weise auf den Einsatz der Audio- und Videogeräte aufmerksam zu machen.
+
+### Art. 25b Massnahmen zur Vermisstensuche <a id="art-25b"></a>
+
+<sup>1</sup> Der Polizeikommandant ist gemäss Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs zuständig für die Anordnung der Überwachung des Fernmeldeverkehrs, um eine vermisste Person zu finden. Die Anordnung ist durch das Zwangsmassnahmengericht zu genehmigen.
+
+<sup>2</sup> Zur Feststellung der Örtlichkeit einer vermissten Person kann bei der Bank die Herausgabe von Unterlagen über die letzten Geldbezüge verlangt werden. Die Zuständigkeit für die Anordnung liegt beim Polizeikommandanten.
 
 ### Art. 26 Polizeiliche Berichte <a id="art-26"></a>
 
@@ -370,32 +394,33 @@ Vom 06.05.2007 (Stand 01.09.2014)
 
 ### Art. 30 Grundsatz <a id="art-30"></a>
 
-<sup>1</sup> Soweit dieses Gesetz und seine Ausführungsbestimmungen nichts anderes regeln, gelten die Bestimmungen des Datenschutzgesetzes[^art_30-1].
+<sup>1</sup> Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Datenschutzgesetzes[^art_30-1].
 
-<sup>2</sup> Die Kantonspolizei darf zur Erfüllung ihrer Aufgaben und zur Führung ihrer Geschäftskontrolle Daten bearbeiten und dazu geeignete Datenbearbeitungssysteme betreiben.
-
-<sup>3</sup> Vorbehältlich besonderer Bestimmungen dürfen Personendaten nur solange aufbewahrt werden, als dies erforderlich ist.
+<sup>2–3</sup> …
 
 [^art_30-1]: GS [I F/1](https://gesetze.gl.ch/data/I-F.1/de)
 
+### Art. 30a Datenbearbeitung <a id="art-30a"></a>
+
+<sup>1</sup> Die Kantonspolizei darf zur Erfüllung ihrer Aufgaben und zur Führung ihrer Geschäftskontrolle Personendaten bearbeiten und dazu geeignete Datenbearbeitungssysteme betreiben.
+
+<sup>2</sup> Die Bearbeitung von besonders schützenswerten Personendaten und Persönlichkeitsprofilen ist erlaubt, soweit es für die Aufgabenerfüllung geeignet und notwendig ist.
+
 ### Art. 31 Datenweitergabe <a id="art-31"></a>
 
-<sup>1</sup> Die Kantonspolizei darf Personendaten an Dritte weiterleiten, wenn dies gesetzlich vorgesehen oder erforderlich ist für
+<sup>1</sup> Die Kantonspolizei darf im Einzelfall Personendaten, einschliesslich besonders schützenswerter Personendaten, weitergeben:
 
-- a. die Erfüllung der jeweiligen öffentlichen Aufgabe;
-- b. den Schutz der Empfängerinnen oder Empfänger.
+- a. wenn dies zur Abwehr einer unmittelbar drohenden Gefahr für Leib und Leben oder anderer höher zu gewichtenden Rechtsgüter geeignet und notwendig ist;
+- b. wenn das anfragende öffentliche Organ glaubhaft macht, diese zur Erfüllung einer ihr obliegenden gesetzlichen Aufgabe zu benötigen.
 
-<sup>2</sup> Der Zugriff auf polizeiliche Daten im Abrufverfahren (Online-Verbindung) ist den Polizeien der Kantone und des Bundes vorbehalten, soweit dies zur Erfüllung der polizeilichen Aufgaben erforderlich ist.
+<sup>2</sup> Öffentliche Organe gemäss Artikel 2 Absatz 1 des Datenschutzgesetzes dürfen im Einzelfall Personendaten, einschliesslich besonders schützenswerter Personendaten, an die Kantonspolizei weitergeben:
 
-<sup>3</sup> Behörden und Verwaltungsstellen geben der Kantonspolizei die für die Erfüllung ihrer Aufgaben erforderlichen Personendaten bekannt.
+- a. wenn dies zur Abwehr einer unmittelbar drohenden Gefahr für Leib und Leben oder anderer höher zu gewichtenden Rechtsgüter geeignet und notwendig ist;
+- b. wenn die Kantonspolizei glaubhaft macht, diese zur Erfüllung einer ihr obliegenden gesetzlichen Aufgabe zu benötigen.
 
-### Art. 32 Auskunft, Berichtigung <a id="art-32"></a>
+<sup>3</sup> Im Weiteren darf die Bekanntgabe von Personendaten, einschliesslich besonders schützenwerter Personendaten, unter den Voraussetzungen von Artikel 10 des Datenschutzgesetzes erfolgen.
 
-<sup>1</sup> Die betroffene Person hat das Recht auf Auskunft über die Bearbeitung ihrer persönlichen Daten.
-
-<sup>2</sup> Die Auskunft darf nur verweigert werden, wenn dies aufgrund eines überwiegenden öffentlichen oder privaten Interesses erforderlich ist und eine eingeschränkte Bekanntgabe nicht möglich oder nicht zumutbar ist.
-
-<sup>3</sup> Die betroffene Person hat das Recht zu verlangen, dass unrichtige Daten über die eigene Person berichtigt oder ergänzt werden.
+### Art. 32 … <a id="art-32"></a>
 
 ### Art. 32a ViCLAS-Konkordat <a id="art-32a"></a>
 
@@ -403,19 +428,31 @@ Vom 06.05.2007 (Stand 01.09.2014)
 
 <sup>2</sup> Über die Löschungsfristen in Fällen erheblicher Wiederholungsgefahr im Sinne von Artikel 13 Absatz 1 Buchstabe b ViCLAS-Konkordat entscheidet das Zwangsmassnahmengericht.
 
-### Art. 33 Einzelheiten <a id="art-33"></a>
+### Art. 32b Datenbearbeitung von gewaltbereiten Personen <a id="art-32b"></a>
 
-<sup>1</sup> Der Regierungsrat regelt in der Verordnung[^art_33-1] die Einzelheiten der polizeilichen Datenbearbeitung, insbesondere bezüglich Art, Umfang, Zugriffsberechtigung, Aufbewahrungsdauer und Weitergabe der registrierten Daten sowie deren Löschung.
+<sup>1</sup> Öffentliche Organe gemäss Artikel 2 Absatz 1 des Datenschutzgesetzes dürfen der Kantonspolizei Personen melden, bei denen Anzeichen für eine Gewaltbereitschaft gegen Dritte vorliegen. Dieses Melderecht gilt auch für Inhaber einer Berufsausübungsbewilligung gemäss Gesundheitsgesetz.
 
-<sup>2</sup> Er bestimmt die Behörden, die gemäss Artikel 13 Absatz 3 ViCLAS-Konkordat für die Meldung der löschungspflichtigen Daten bzw. des Fristenstillstands während des Vollzugs einer Freiheitsstrafe oder einer Massnahme zuständig sind.
+<sup>2</sup> Die Kantonspolizei prüft die bei ihr eingehenden Meldungen. Hierzu dürfen, soweit notwendig, Personendaten, einschliesslich besonders schützenswerter Personendaten, bearbeitet und mit weiteren Stellen zur fachübergreifenden Konsultation ausgetauscht werden.
 
-[^art_33-1]: GS [V A/11/2](https://gesetze.gl.ch/data/V-A.11.2/de)
+<sup>3</sup> Liegen hinreichende Anzeichen für eine erhöhte Gewaltbereitschaft gegen Dritte vor, ergreift die Kantonspolizei die erforderlichen Massnahmen. Sie kann insbesondere potenzielle Opfer informieren. Die Rechte des Gefährders sind soweit als möglich zu wahren.
+
+<sup>4</sup> Ergibt die Prüfung, dass es bei der gemeldeten Person an hinreichenden Anzeichen für eine erhöhte Gewaltbereitschaft gegen Dritte fehlt, werden die über sie erhobenen Personendaten gelöscht.
+
+### Art. 33 Weitere Bestimmungen <a id="art-33"></a>
+
+<sup>1</sup> Der Regierungsrat erlässt nähere ausführende Bestimmungen, insbesondere zum Zweck und Inhalt der Datenbearbeitung, zur Zugriffsberechtigung, zum Datenaustausch mit anderen Behörden und zur Aufbewahrungsdauer und Löschung von Daten und Aufzeichnungen.
+
+<sup>2</sup> …
 
 ## 6. Organisation
 
 ### Art. 34 Grundsatz <a id="art-34"></a>
 
 <sup>1</sup> Der Regierungsrat legt die Organisation der Kantonspolizei in der Verordnung fest.
+
+### Art. 34a Arbeitsgruppe Erkennung <a id="art-34a"></a>
+
+<sup>1</sup> Der Regierungsrat setzt eine fachübergreifende Arbeitsgruppe ein, welche die Kantonspolizei bei der frühzeitigen Erkennung von Gewalttaten unterstützt und begleitet.
 
 ### Art. 35 Personalrecht <a id="art-35"></a>
 
@@ -587,3 +624,28 @@ SBE X/5 279
 | 04.05.2014 | 01.09.2014 | Art. 43 Abs. 2 | aufgehoben | SBE 2014 41 |
 | 04.05.2014 | 01.09.2014 | Art. 43a | eingefügt | SBE 2014 41 |
 | 04.05.2014 | 01.09.2014 | Art. 45 | aufgehoben | SBE 2014 41 |
+| 01.05.2016 | 01.01.2017 | Erlasstitel | geändert | SBE 2016 14 |
+| 01.05.2016 | 01.01.2017 | Art. 7a | eingefügt | SBE 2016 14 |
+| 01.05.2016 | 01.01.2017 | Art. 13 Abs. 3 | eingefügt | SBE 2016 14 |
+| 01.05.2016 | 01.01.2017 | Art. 14a | eingefügt | SBE 2016 14 |
+| 01.05.2016 | 01.01.2017 | Art. 17 Abs. 2a | eingefügt | SBE 2016 14 |
+| 01.05.2016 | 01.01.2017 | Art. 18 Abs. 2 | geändert | SBE 2016 14 |
+| 01.05.2016 | 01.01.2017 | Art. 18 Abs. 3 | eingefügt | SBE 2016 14 |
+| 01.05.2016 | 01.01.2017 | Art. 25b | eingefügt | SBE 2016 14 |
+| 01.05.2016 | 01.01.2017 | Art. 30 Abs. 1 | geändert | SBE 2016 14 |
+| 01.05.2016 | 01.01.2017 | Art. 30 Abs. 2 | aufgehoben | SBE 2016 14 |
+| 01.05.2016 | 01.01.2017 | Art. 30 Abs. 3 | aufgehoben | SBE 2016 14 |
+| 01.05.2016 | 01.01.2017 | Art. 30a | eingefügt | SBE 2016 14 |
+| 01.05.2016 | 01.01.2017 | Art. 31 Abs. 1 | geändert | SBE 2016 14 |
+| 01.05.2016 | 01.01.2017 | Art. 31 Abs. 1, a. | geändert | SBE 2016 14 |
+| 01.05.2016 | 01.01.2017 | Art. 31 Abs. 1, b. | geändert | SBE 2016 14 |
+| 01.05.2016 | 01.01.2017 | Art. 31 Abs. 2 | geändert | SBE 2016 14 |
+| 01.05.2016 | 01.01.2017 | Art. 31 Abs. 2, a. | eingefügt | SBE 2016 14 |
+| 01.05.2016 | 01.01.2017 | Art. 31 Abs. 2, b. | eingefügt | SBE 2016 14 |
+| 01.05.2016 | 01.01.2017 | Art. 31 Abs. 3 | geändert | SBE 2016 14 |
+| 01.05.2016 | 01.01.2017 | Art. 32 | aufgehoben | SBE 2016 14 |
+| 01.05.2016 | 01.01.2017 | Art. 32b | eingefügt | SBE 2016 14 |
+| 01.05.2016 | 01.01.2017 | Art. 33 | Sachüberschrift geänd. | SBE 2016 14 |
+| 01.05.2016 | 01.01.2017 | Art. 33 Abs. 1 | geändert | SBE 2016 14 |
+| 01.05.2016 | 01.01.2017 | Art. 33 Abs. 2 | aufgehoben | SBE 2016 14 |
+| 01.05.2016 | 01.01.2017 | Art. 34a | eingefügt | SBE 2016 14 |
