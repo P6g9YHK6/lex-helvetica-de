@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -21,6 +21,7 @@
 | [331.19](331.19%20Vereinbarung%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20die%20Besteuerung%20der%20Erwerbseink%C3%BCnfte%E2%80%A6.md) | Vereinbarung zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die Besteuerung der Erwerbseinkünfte von Grenzgängern |  | 1986-12-18 | 1986-12-18 |
 | [331.2](331.2%20Dekret%20%C3%BCber%20den%20Steuerfuss%202015%20%28Steuerfussdekret%20BL%29.md) | Dekret über den Steuerfuss 2015 | Steuerfussdekret BL | 2015-01-01 | 2015-01-01 ([BL 2014.115](https://bl.clex.ch/api/de/change_documents/file_dictionaries/125/pdf_file)) |
 | [331.3](331.3%20Dekret%20%C3%BCber%20den%20Steuerfuss%202016.md) | Dekret über den Steuerfuss 2016 |  | 2016-01-01 | 2016-01-01 |
+| [331.4](331.4%20Dekret%20%C3%BCber%20den%20Steuerfuss%202017.md) | Dekret über den Steuerfuss 2017 |  | 2017-01-01 | 2017-01-01 |
 | [332](332%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20eines%20zweistufigen%20Instanzenzugs%E2%80%A6%20%28Staats-%20und%20direkte%20Bundessteuer%29.md) | Gesetz über die Einführung eines zweistufigen Instanzenzugs in Steuersachen (Staats- und direkte Bundessteuer) |  | 2006-03-01 | 2006-03-01 |
 | [334](334%20Gesetz%20%C3%BCber%20die%20Erbschafts-%20und%20die%20Schenkungssteuer.md) | Gesetz über die Erbschafts- und die Schenkungssteuer |  | 2003-08-01 | 2013-01-01 |
 | [334.11](334.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Erbschafts-%20und%20die%20Schenkungssteuer.md) | Verordnung zum Gesetz über die Erbschafts- und die Schenkungssteuer |  | 1994-04-12 | 2014-05-01 |
