@@ -16,7 +16,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [413.21](413.21%20Mittelschulgesetz%20%28MSG%29.md) | Mittelschulgesetz | MSG | 2004-01-01 | 2016-08-01 |
+| [413.21](413.21%20Mittelschulgesetz%20%28MSG%29.md) | Mittelschulgesetz | MSG | 2004-01-01 | 2017-01-01 |
 | [413.211](413.211%20Mittelschulverordnung%20%28MSV%29.md) | Mittelschulverordnung | MSV | 2005-05-01 | 2013-08-19 |
 | [413.211.1](413.211.1%20Disziplinarreglement%20der%20Mittelschulen.md) | Disziplinarreglement der Mittelschulen |  | 2015-08-01 | 2015-08-01 |
 | [413.211.5](413.211.5%20Verordnung%20zur%20Umsetzung%20von%20%C2%A7%2027%20Abs.%202%20Mittelschulgesetz.md) | Verordnung zur Umsetzung von § 27 Abs. 2 Mittelschulgesetz |  | 2016-08-01 | 2016-08-01 |
