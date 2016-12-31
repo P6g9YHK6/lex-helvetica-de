@@ -4,7 +4,7 @@ nr: "135"
 title: "Reglement der Luzerner Pensionskasse"
 short: "LUPK-Reglement"
 link: "https://srl.lu.ch/app/de/texts_of_law/135"
-version_date: "2014-01-01"
+version_date: "2017-01-01"
 type: "Reglement"
 adopted: "2013-12-12"
 in_force_since: "2014-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (LUPK-Reglement)
 
-vom 12.12.2013 (Stand 01.01.2014)
+vom 12.12.2013 (Stand 01.01.2017)
 
 ## 1 Allgemeine Bestimmungen
 
@@ -49,7 +49,7 @@ vom 12.12.2013 (Stand 01.01.2014)
 
 <sup>2</sup> Personen, die in einer eingetragenen Partnerschaft gemäss Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni 2004[^art_1-5] leben, haben die gleichen Rechte und Pflichten wie Ehegatten. Begriffe wie Ehe, Ehegatten, Witwe und Witwer oder verheiratet gelten für die eingetragene Partnerschaft sinngemäss.
 
-[^art_1-1]: SR [SR|831.40]]. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_1-1]: SR [831.40](https://db.clex.ch/link/Bund/831.40/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_1-2]: SR [831.42](https://db.clex.ch/link/Bund/831.42/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_1-3]: SR [831.10](https://db.clex.ch/link/Bund/831.10/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_1-4]: SR [831.20](https://db.clex.ch/link/Bund/831.20/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -505,19 +505,21 @@ vom 12.12.2013 (Stand 01.01.2014)
 - b. die Freizügigkeitsleistung weniger als ihr Jahresbeitrag beträgt oder
 - c. sie die Schweiz endgültig verlassen; Art. 25f FZG bleibt vorbehalten.
 
-#### 2.3.2 Freizügigkeitsähnliche Leistungen
+#### 2.3.2 Freizügigkeitsähnliche Leistungen und Vorsorgeausgleich bei Scheidung
 
-##### Art. 45 Freizügigkeitsähnliche Leistungen <a id="art-45"></a>
+##### Art. 45 Freizügigkeitsähnliche Leistungen und Vorsorgeausgleich bei Scheidung <a id="art-45"></a>
 
 <sup>1</sup> Freizügigkeitsähnliche Leistungen der LUPK sind:
 
 - a. Vorbezug gemäss Art. 46,
 - b. Verpfändung gemäss Art. 46 und
-- c. Zahlung zur Deckung scheidungsrechtlicher Ansprüche.
+- c. Zahlung zur Deckung des Vorsorgeausgleichs, wenn im Zeitpunkt der Scheidung der Vorsorgefall noch nicht eingetreten ist.
 
 <sup>2</sup> Die freizügigkeitsähnlichen Leistungen richten sich nach dem Bundesrecht, insbesondere die Sicherstellung des Vorsorgezwecks, die Rückzahlung und die Besteuerung.
 
 <sup>3</sup> Bei einem Vorbezug im Rahmen der Wohneigentumsförderung oder bei der Übertragung von Mitteln infolge Ehescheidung wird das Altersguthaben (und anteilmässig das Altersguthaben gemäss BVG) um den überwiesenen Betrag herabgesetzt. Bei der Berechnung des Mindestbetrages gemäss Art. 17 FZG (Art. 43.3a) wird der ausbezahlte Betrag wie eine negative Eintrittsleistung behandelt.
+
+<sup>4</sup> Der Vorstand erlässt in einem speziellen Reglement die Bestimmungen zum Vorsorgeausgleich, wenn der Vorsorgefall im Zeitpunkt der Scheidung schon eingetreten ist.
 
 ##### Art. 46 Vorbezug und Verpfändung für selbstgenutztes Wohneigentum <a id="art-46"></a>
 
@@ -785,7 +787,7 @@ G 2013 648
 
 ## Anhänge
 
-- [Anhang 1: Versicherungsplan Plus (Art. 9)](https://srl.lu.ch/api/annex_document_dictionaries/154)
-- [Anhang 2: Tabelle für freiwillige Eintrittsleistungen (Art. 51.2a)](https://srl.lu.ch/api/annex_document_dictionaries/155)
-- [Anhang 3: Weiter geltende Bestimmungen der Verordnung über die Luzerner Pensionskasse (Art. 70)](https://srl.lu.ch/api/annex_document_dictionaries/156)
-- [Anhang 4: Umwandlungssätze für die Altersrente gemäss Übergangsbestimmung in § 72c Absätze 1 und 2](https://srl.lu.ch/api/annex_document_dictionaries/157)
+- [Anhang 1: Versicherungsplan Plus (Art. 9)](https://srl.lu.ch/api/annex_document_dictionaries/637)
+- [Anhang 2: Tabelle für freiwillige Eintrittsleistungen (Art. 51.2a)](https://srl.lu.ch/api/annex_document_dictionaries/638)
+- [Anhang 3: Weiter geltende Bestimmungen der Verordnung über die Luzerner Pensionskasse (Art. 70)](https://srl.lu.ch/api/annex_document_dictionaries/639)
+- [Anhang 4: Umwandlungssätze für die Altersrente gemäss Übergangsbestimmung in § 72c Absätze 1 und 2](https://srl.lu.ch/api/annex_document_dictionaries/640)
