@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -18,3 +18,4 @@
 | [869.560](869.560%20Grossratsbeschluss%20betreffend%20Gew%C3%A4hrung%20eines%20Staatsbeitrages%20und%20einer%20I.%20Hypothek%E2%80%A6.md) | Grossratsbeschluss betreffend Gewährung eines Staatsbeitrages und einer I. Hypothek an die Erstellungskosten eines Lehrlingsheimes der Stiftung zugunsten eines Lehrlingsheimes und CVJM-Hauses an der Gempenstrasse 64 in Basel |  | 1965-01-29 | 1965-01-29 |
 | [869.700](869.700%20Gesetz%20%C3%BCber%20die%20Behindertenhilfe%20%28BHG%29.md) | Gesetz über die Behindertenhilfe | BHG | 2017-01-01 | 2017-01-01 ([BS 2016-083](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/287/pdf_file)) |
 | [869.710](869.710%20Verordnung%20%C3%BCber%20die%20Behindertenhilfe%20%28BHV%29.md) | Verordnung über die Behindertenhilfe | BHV | 2017-01-01 | 2017-01-01 |
+| [869.750](869.750%20Vertrag%20zwischen%20den%20Kantonen%20Basel-Landschaft%20und%20Basel-Stadt%20%C3%BCber%20die%20Nutzung%20und%20Abgeltung%E2%80%A6.md) | Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die Nutzung und Abgeltung ambulanter Angebote der Behindertenhilfe und allfälliger Folgekosten |  | 2017-01-01 | 2017-01-01 ([BS 2018-102](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/581/pdf_file)) |
