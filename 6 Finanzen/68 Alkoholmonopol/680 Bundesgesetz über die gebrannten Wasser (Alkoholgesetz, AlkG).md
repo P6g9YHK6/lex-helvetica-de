@@ -3,8 +3,8 @@ sr: "680"
 title: "Bundesgesetz vom 21. Juni 1932 über die gebrannten Wasser (Alkoholgesetz, AlkG)"
 short: "AlkG"
 eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20110601/de"
-version_date: "2011-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20170101/de"
+version_date: "2017-01-01"
 type: "Bundesgesetz"
 adopted: "1932-06-21"
 in_force_since: "1933-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Alkoholgesetz)
 
-vom 21. Juni 1932 (Stand am 1. Juni 2011)
+vom 21. Juni 1932 (Stand am 1. Januar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -1084,6 +1084,64 @@ Die Beamten und Angestellten des Bundes sowie alle andern mit der Durchführung 
 
 [^art_76a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 379; BBl 1996 I 369). 
 
+##### Ib. Übergangsbestimmungen zur Änderung vom 30. September 2016
+
+#### 1. …
+
+##### Art. 76b[^art_76b-1] <a id="art-76b"></a>
+
+[^art_76b-1]: Noch nicht in Kraft.
+
+#### 2. Privatisierung des Profitcenters Alcosuisse der EAV
+
+##### Art. 76c[^art_76c-1] <a id="art-76c"></a>
+
+<sup>1</sup> Der Bundesrat überführt die dem Profitcenter zugeordneten Teile der EAV in die «alcosuisse ag» und veräussert die Beteiligungen der EAV an der «alcosuisse ag» spätestens 18 Monate nach der Überführung.
+
+<sup>2</sup> Der Bundesrat regelt die Einzelheiten und fasst die für die Überführung und die Veräusserung notwendigen Beschlüsse, namentlich:
+
+- a. bestimmt er den Zeitpunkt der Überführung;
+- b. bezeichnet er die Grundstücke und benennt die beschränkten dinglichen Rechte sowie die obligatorischen Vereinbarungen, weitere Rechte, Pflichten und Werte, die im Rahmen einer Überführung nach Absatz 1, unter Beachtung anerkannter Bewertungsgrundsätze, in die «alcosuisse ag» eingebracht werden;
+- c. beschliesst er die Überführungsbilanz der «alcosuisse ag»;
+- d. genehmigt er mit der Inkraftsetzung von Artikel 76b die letzte Rechnung und den letzten Geschäftsbericht der EAV, regelt die Übertragung der verbleibenden Rechte und Pflichten sowie der damit verbundenen Verträge auf den Bund und passt die Staatsrechnung des Bundes an;
+- e. kann er Vermögenswerte, die nicht in die «alcosuisse ag» überführt werden, direkt auf Dritte übertragen.
+
+<sup>3</sup> Auf die Überführung nach Absatz 1 sind die Bestimmungen des Fusionsgesetzes vom 3. Oktober 2003[^art_76c-2] nicht anwendbar. Von der Überführung betroffene privatrechtliche Rechtsverhältnisse werden dadurch nicht verändert.
+
+<sup>4</sup> Die Rechtsgeschäfte nach den Absätzen 1 und 2 Buchstabe e sowie nach Artikel 76b Absatz 2 sind von jeglichen direkten und indirekten Steuern des Bundes, der Kantone und der Gemeinden befreit.
+
+<sup>5</sup> Eintragungen in das Grundbuch, in das Handelsregister und in andere öffentliche Register im Zusammenhang mit der Umsetzung des Vorhabens nach den Absätzen  1 und 2 sind steuer- und gebührenfrei.
+
+<sup>6</sup> Im Hinblick auf zukünftige Ausgaben für die Stilllegung und den Rückbau von nicht veräusserten Aktiven kann die EAV entsprechende Rückstellungen bilden.
+
+[^art_76c-1]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2017 777; BBl 2016 3649). 
+[^art_76c-2]: SR 221.301
+
+#### 3. Überführung öffentlichrechtlicher in privatrechtliche Arbeitsverhältnisse
+
+##### Art. 76d[^art_76d-1] <a id="art-76d"></a>
+
+<sup>1</sup> Die öffentlich-rechtlichen Arbeitsverhältnisse des Personals des Profitcenters gehen mit dem Tag der Betriebsübernahme auf die «alcosuisse ag» über, sofern sie im Zeitpunkt der Übernahme nicht gekündigt sind. Sie werden mit der Übernahme zu privatrechtlichen Arbeitsverhältnissen und unterstehen den personalrechtlichen Bestimmungen, die auf die neue Arbeitgeberin anwendbar sind.
+
+<sup>2</sup> Während eines Jahres nach der Übernahme besteht Anspruch auf den bisherigen Lohn. Die neuen Arbeitsverträge können durch die neue Arbeitgeberin frühestens nach Ablauf eines Jahres aufgelöst werden.
+
+<sup>3</sup> Die vor der Übernahme des Arbeitsverhältnisses bei der EAV und bei Verwaltungseinheiten nach Artikel 2 Absatz 1 Buchstabe a Bundespersonalgesetz vom 24. März 2000[^art_76d-2] ununterbrochen geleisteten Dienstjahre werden angerechnet.
+
+<sup>4</sup> Die übrigen im Zeitpunkt der Aufhebung der Rechtspersönlichkeit der EAV nicht gekündigten öffentlich-rechtlichen Arbeitsverhältnisse gehen auf die übernehmende Verwaltungseinheit des Bundes über.
+
+<sup>5</sup> Angestellte, deren Arbeitsverhältnisse nach den Absätzen 1 und 4 übergehen, haben keinen Anspruch auf Weiterführung der bisherigen Funktion und der organisatorischen Einordnung. Ihnen darf im neuen Arbeitsvertrag keine Probezeit angesetzt werden.
+
+[^art_76d-1]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2017 777; BBl 2016 3649). 
+[^art_76d-2]: SR 172.220.1
+
+#### 4. Rentenbeziehende des Profitcenters Alcosuisse der EAV
+
+##### Art. 76e[^art_76e-1] <a id="art-76e"></a>
+
+Der Bundesrat wird ermächtigt, aus dem Vermögen der EAV die Finanzierung der Arbeitgeberpflichten für die Rentenbeziehenden des Profitcenter zu übernehmen, die Anspruch auf Leistungen aus dem Vorsorgewerk Bund haben, wenn die Vorsorgeeinrichtung der «alcosuisse ag» die Rentenbeziehenden nicht übernimmt oder deren Verbleib im Vorsorgewerk Bund im finanziellen Interesse des Bundes liegt.
+
+[^art_76e-1]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2017 777; BBl 2016 3649). 
+
 ### II. Aufhebung bestehender Erlasse
 
 #### Art. 77 <a id="art-77"></a>
@@ -1112,6 +1170,6 @@ Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes. Er erl�
 
 <sup>2002</sup> 248 Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang Ziff. 50. AS 2007 1411 Art. 131 Abs. 1]. Siehe heute: das Zollgesetz vom 18. März 2005 (SR 631.0). 
 
-Datum des Inkrafttretens: 1. Januar 1933143
+Datum des Inkrafttretens: 1. Januar 1933149
 
-<sup>143</sup> Art. 160 der VV vom 19. Dez. 1932 [BS 6 887]. 
+<sup>149</sup> Art. 160 der VV vom 19. Dez. 1932 [BS 6 887]. 
