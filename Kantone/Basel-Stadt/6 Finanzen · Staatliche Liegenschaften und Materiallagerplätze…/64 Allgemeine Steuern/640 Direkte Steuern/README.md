@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [640.100](640.100%20Gesetz%20%C3%BCber%20die%20direkten%20Steuern%20%28Steuergesetz%2C%20StG%29.md) | Gesetz über die direkten Steuern | Steuergesetz, StG | 2005-01-01 | 2017-01-01 ([BS 2016-082](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/260/pdf_file)) |
-| [640.110](640.110%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20direkten%20Steuern%20%28Steuerverordnung%2C%20StV%29.md) | Verordnung zum Gesetz über die direkten Steuern | Steuerverordnung, StV | 2005-01-01 | 2016-01-01 ([BS 2015-098](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/141/pdf_file)) |
+| [640.110](640.110%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20direkten%20Steuern%20%28Steuerverordnung%2C%20StV%29.md) | Verordnung zum Gesetz über die direkten Steuern | Steuerverordnung, StV | 2005-01-01 | 2017-01-01 ([BS 2016-087](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/241/pdf_file)) |
