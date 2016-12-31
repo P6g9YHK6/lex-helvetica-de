@@ -4,7 +4,7 @@ nr: "VIII D/5/2"
 title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Familienzulagen"
 short: "VVO EG FamZG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.5.2"
-version_date: "2014-09-01"
+version_date: "2017-01-01"
 type: "Verordnung"
 adopted: "2008-11-11"
 in_force_since: "2004-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (VVO EG FamZG)
 
-Vom 11.11.2008 (Stand 01.09.2014)
+Vom 11.11.2008 (Stand 01.01.2017)
 
 Der Regierungsrat,
 
@@ -85,6 +85,10 @@ verordnet:
 <sup>1</sup> Die Familienausgleichskassen haben im Falle ihrer Auflösung der Familienausgleichskasse Glarus eine Liste ihrer Mitglieder zuzustellen und zuhanden des Departements binnen sechs Monaten nach Rechnungsabschluss eine Schlussabrechnung mit Revisions- und Kassenbericht einzureichen.
 
 ## Art. 11 … <a id="art-11"></a>
+
+## Art. 11a Bekanntgabe von Daten <a id="art-11a"></a>
+
+<sup>1</sup> Die Einwohnerkontrollen der Gemeinden des Kantons Glarus teilen der Familienausgleichskasse Glarus zur Erfüllung ihrer Aufgaben die notwendigen Mutationen von Personendaten mit. Die Mitteilungen erfolgen kostenlos, wöchentlich und in Listenform.
 
 ## Art. 12 Verwaltungskosten <a id="art-12"></a>
 
