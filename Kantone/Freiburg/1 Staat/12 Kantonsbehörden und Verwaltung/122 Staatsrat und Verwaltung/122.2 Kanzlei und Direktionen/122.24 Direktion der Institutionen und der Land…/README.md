@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [122.24.411](122.24.411%20Verordnung%20ILFD%20%C3%BCber%20die%20Organisation%20und%20die%20Arbeitsweise%20des%20Jugendrates.md) | Verordnung ILFD über die Organisation und die Arbeitsweise des Jugendrates |  | 2009-05-01 | 2011-09-01 ([FR 2011_069](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3139/pdf_file)) |
+| [122.24.411](122.24.411%20Verordnung%20ILFD%20%C3%BCber%20die%20Organisation%20und%20die%20Arbeitsweise%20des%20Jugendrates.md) | Verordnung ILFD über die Organisation und die Arbeitsweise des Jugendrates |  | 2009-05-01 | 2017-01-01 ([FR 2016_167](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4799/pdf_file)) |
