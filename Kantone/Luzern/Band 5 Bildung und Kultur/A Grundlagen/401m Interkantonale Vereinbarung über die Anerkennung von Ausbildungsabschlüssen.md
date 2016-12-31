@@ -3,7 +3,7 @@ canton: "LU"
 nr: "401m"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 link: "https://srl.lu.ch/app/de/texts_of_law/401m"
-version_date: "2008-01-01"
+version_date: "2017-01-01"
 type: "Interkantonale Vereinbarung"
 adopted: "1993-02-18"
 in_force_since: "2008-01-01"
@@ -12,20 +12,20 @@ source_format: "pdf"
 
 # Nr. 401m Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen 
 
-## vom 18. Februar 1993/16. Juni 2005* (Stand 1. Januar 2008) 
+## vom 18. Februar 1993* (Stand 1. Januar 2017)
 
 ### Artikel 1 Zweck <a id="art-1"></a>
 
 <sup>1</sup> Die Vereinbarung regelt die Anerkennung kantonaler Ausbildungsabschlüsse, die Führung einer Liste über Lehrpersonen ohne Unterrichtsberechtigung sowie eines Registers über Gesundheitsfachpersonen.[^art_1-1]
 
-<sup>2</sup> Sie regelt in Anwendung nationalen und internationalen Rechts die Anerkennung ausländischer Ausbildungsabschlüsse.[^art_1-2]
+<sup>2</sup> Sie regelt in Anwendung nationalen und internationalen Rechts die Anerkennung ausländischer Ausbildungsabschlüsse sowie die Umsetzung der Meldepflicht von Dienstleistungserbringerinnen und -erbringern.[^art_1-2]
 
 <sup>3</sup> Sie fördert den freien Zugang zu weiterführenden Schulen und zur Berufsausübung. Sie hilft mit, die Qualität der Ausbildungen für die gesamte Schweiz sicherzustellen.
 
 <sup>4</sup> Sie bildet die Grundlage für Vereinbarungen zwischen Bund und Kantonen gemäss Artikel 16 Absatz 2 des Fachhochschulgesetzes des Bundes[^art_1-3].[^art_1-4] 2
 
 [^art_1-1]: Gemäss Beschluss der EDK vom 16. Juni 2005, in Kraft seit dem 1. Januar 2008, wurden die Absätze 1 und 2 neu gefasst und der Absatz 4 eingefügt. 
-[^art_1-2]: Gemäss Beschluss der EDK vom 16. Juni 2005, in Kraft seit dem 1. Januar 2008, wurden die Absätze 1 und 2 neu gefasst und der Absatz 4 eingefügt. 
+[^art_1-2]: Fassung gemäss Beschluss der EDK vom 24. Oktober 2013 und der GDK vom 21. November 2013, in Kraft seit dem 1. Januar 2017. 
 [^art_1-3]: SR 414.71
 [^art_1-4]: Gemäss Beschluss der EDK vom 16. Juni 2005, in Kraft seit dem 1. Januar 2008, wurden die Absätze 1 und 2 neu gefasst und der Absatz 4 eingefügt. 
 
@@ -53,7 +53,7 @@ Zusammenarbeit mit dem Bund
 
 <sup>1</sup> Anerkennungsbehörde ist die EDK. Die GDK anerkennt Ausbildungsabschlüsse in ihrem Zuständigkeitsbereich, sofern nicht der Bund zuständig ist.[^art_4-1]
 
-<sup>2</sup> … [^art_4-2]
+<sup>2</sup> …[^art_4-2]
 
 <sup>3</sup> Jeder Kanton, der der Vereinbarung beitritt, hat eine Stimme. Die übrigen Kantone haben beratende Stimmen.
 
@@ -62,9 +62,9 @@ Zusammenarbeit mit dem Bund
 
 ### Artikel 5 Vollzug der Vereinbarung <a id="art-5"></a>
 
-<sup>1</sup> Die Erziehungsdirektorenkonferenz vollzieht die Vereinbarung.
+<sup>1</sup> Die Erziehungsdirektorenkonferenz vollzieht die Vereinbarung. 3
 
-<sup>2</sup> Sie arbeitet dabei zusammen mit dem Bund und mit der Schweizerischen Universitätskonferenz in allen Fragen der universitären Ausbildungsabschlüsse.[^art_5-1] 3
+<sup>2</sup> Sie arbeitet dabei zusammen mit dem Bund und mit der Schweizerischen Universitätskonferenz in allen Fragen der universitären Ausbildungsabschlüsse.[^art_5-1]
 
 <sup>3</sup> Die Gesundheitsdirektorenkonferenz vollzieht die Vereinbarung in ihrem Zuständigkeitsbereich. Sie kann den Vollzug an Dritte übertragen; in jedem Fall obliegt ihr die Oberaufsicht.[^art_5-2]
 
@@ -73,11 +73,13 @@ Zusammenarbeit mit dem Bund
 
 ### Artikel 6 Anerkennungsreglemente <a id="art-6"></a>
 
-<sup>1</sup> Anerkennungsreglemente legen für einzelne Ausbildungsabschlüsse oder für Gruppen verwandter Ausbildungsabschlüsse insbesondere fest: a. die Voraussetzungen der Anerkennung (Art. 7), b. das Anerkennungsverfahren, c. die Voraussetzungen für die Anerkennung ausländischer Ausbildungsabschlüsse.
+<sup>1</sup> Anerkennungsreglemente legen für einzelne Ausbildungsabschlüsse oder für Gruppen verwandter Ausbildungsabschlüsse insbesondere fest: a. die Voraussetzungen der Anerkennung (Art. 7), b. das Anerkennungsverfahren, c. die Voraussetzungen für die Anerkennung ausländischer Ausbildungsabschlüsse und d. das Verfahren betreffend die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern.[^art_6-1]
 
 <sup>2</sup> Die Anerkennungsbehörde erlässt nach Anhören der unmittelbar beteiligten Berufsorganisationen und Berufsverbände das Anerkennungsreglement. Im Fall einer Delegation des Vollzugs gemäss Artikel 5 Absatz 3 obliegt ihr die Genehmigung des Anerkennungsreglements.
 
 <sup>3</sup> Das Anerkennungsreglement, bzw. dessen Genehmigung, bedarf der Zustimmung von zwei Dritteln der stimmberechtigten Mitglieder der zuständigen Anerkennungsbehörde.
+
+[^art_6-1]: Fassung gemäss Beschluss der EDK vom 24. Oktober 2013 und der GDK vom 21. November 2013, in Kraft seit dem 1. Januar 2017. 
 
 ### Artikel 7 Anerkennungsvoraussetzungen <a id="art-7"></a>
 
@@ -85,11 +87,11 @@ Zusammenarbeit mit dem Bund
 
 <sup>2</sup> Die folgenden Anforderungen sind zwingend festzuhalten: a. die mit dem Abschluss ausgewiesene Qualifikation und b. das Prüfungsverfahren für diese Qualifikation.
 
-<sup>3</sup> Weitere Anforderungen können festgehalten werden, wie: a. die Dauer der Ausbildung, b. die Zulassungsvoraussetzungen zur Ausbildung, c. die Lehrgegenstände und d. die Qualifikation des Lehrpersonals.
+<sup>3</sup> Weitere Anforderungen können festgehalten werden, wie: a. die Dauer der Ausbildung, b. die Zulassungsvoraussetzungen zur Ausbildung, c. die Lehrgegenstände und d. die Qualifikation des Lehrpersonals. 4
 
 ### Artikel 8 Wirkungen der Anerkennung <a id="art-8"></a>
 
-<sup>1</sup> Die Anerkennung weist aus, dass der Ausbildungsabschluss den in dieser Vereinbarung und im betreffenden Anerkennungsreglement festgelegten Voraussetzungen entspricht. 4
+<sup>1</sup> Die Anerkennung weist aus, dass der Ausbildungsabschluss den in dieser Vereinbarung und im betreffenden Anerkennungsreglement festgelegten Voraussetzungen entspricht.
 
 <sup>2</sup> Die Vereinbarungskantone gewähren den Inhabern und Inhaberinnen eines anerkannten Ausbildungsabschlusses den gleichen Zugang zu kantonal reglementierten Berufen wie den entsprechend diplomierten Angehörigen des eigenen Kantons.
 
@@ -109,31 +111,34 @@ Zusammenarbeit mit dem Bund
 
 Rechtsschutz
 
-<sup>1</sup> Über die Anfechtung von Reglementen und Entscheiden der Anerkennungsbehörden durch einen Kanton und über andere Streitigkeiten zwischen den Kantonen entscheidet auf staatsrechtliche Klagen hin das Bundesgericht gemäss Artikel 83 litera b des Bundesgesetzes über die Organisation der Bundesrechtspflege vom 16. Dezember 1943[^art_10-2] .
+<sup>1</sup> Über die Anfechtung von Reglementen und Entscheiden der Anerkennungsbehörden durch einen Kanton und über andere Streitigkeiten zwischen den Kantonen entscheidet auf staatsrechtliche Klagen hin das Bundesgericht gemäss Artikel 83 litera b des Bundesgesetzes über die Organisation der Bundesrechtspflege vom 16. Dezember 1943[^art_10-2].
 
-<sup>2</sup> Gegen Entscheide der Anerkennungsbehörden kann von betroffenen Privaten binnen 30 Tagen seit Eröffnung bei einer vom Vorstand der jeweiligen Konferenz eingesetzten Rekurskommission schriftlich und begründet Beschwerde erhoben werden. Die allgemeinen Verfahrensgrundsätze des Bundesgesetzes über das Verwaltungsverfahren vom 20. Dezember 1968 finden sinngemäss Anwendung. Entscheide der Rekurskommissionen können gemäss Artikel 84 Absatz 1 literae a und b des Bundesgesetzes über die Organisation der Bundesrechtspflege vom 16. Dezember 1943[^art_10-3]  beim Bundesgericht mit staatsrechtlicher Beschwerde angefochten werden.
+<sup>2</sup> Gegen Entscheide der Anerkennungsbehörden sowie gegen Entscheide betreffend die Gebühren gemäss Artikel 12<sup>ter</sup> Absatz 8 kann von betroffenen Privaten binnen 30 Tagen seit Eröffnung bei einer vom Vorstand der jeweiligen Konferenz eingesetzten Rekurskommission schriftlich und begründet Beschwerde erhoben werden. Die Vorschriften des Verwaltungsgerichtsgesetzes finden sinngemäss Anwendung. Entscheide der Rekurskommissionen können von den Anerkennungsbehörden wie auch von den betroffenen Privaten gestützt auf die Artikel 82 ff. des Bundesgerichtsgesetzes[^art_10-3] beim Bundesgericht mit Beschwerde angefochten werden.[^art_10-4] 5
 
-<sup>3</sup> Der Vorstand der jeweiligen Konferenz regelt die Zusammensetzung und die Organisation der Rekurskommission in einem Reglement. 5
+<sup>3</sup> Der Vorstand der jeweiligen Konferenz regelt die Zusammensetzung und die Organisation der Rekurskommission in einem Reglement.
 
 [^art_10-1]: Fassung gemäss Beschluss der EDK vom 16. Juni 2005, in Kraft seit dem 1. Januar 2008.
 [^art_10-2]: SR 173.110
 [^art_10-3]: SR 173.110
+[^art_10-4]: Fassung gemäss Beschluss der EDK vom 24. Oktober 2013 und der GDK vom 21. November 2013, in Kraft seit dem 1. Januar 2017. 
 
 ### Artikel 11 <a id="art-11"></a>
 
 Strafbestimmung Wer einen im Sinn von Artikel 8 Absatz 4 geschützten Titel führt, ohne über einen anerkannten Ausbildungsabschluss zu verfügen, oder wer einen Titel verwendet, der den Eindruck erweckt, er habe einen anerkannten Ausbildungsabschluss erworben, wird mit Haft oder Busse bestraft. Fahrlässigkeit ist strafbar. Die Strafverfolgung obliegt den Kantonen.
 
-### Artikel 12[^art_12-1] <a id="art-12"></a>
+### Art. 12[^art_12-1] <a id="art-12"></a>
 
-Kosten
+Kosten und Gebühren
 
-<sup>1</sup> Die Kosten, die sich aus dieser Vereinbarung ergeben, werden unter Vorbehalt von Absatz 2 und 3 von den Vereinbarungskantonen nach Massgabe der Einwohnerzahl getragen.
+<sup>1</sup> Die Kosten, die sich aus dieser Vereinbarung ergeben, werden unter Vorbehalt von Absätzen 2, 3 und 4 von den Vereinbarungskantonen nach Massgabe der Einwohnerzahl getragen.
 
-<sup>2</sup> Für Entscheide und Beschwerdeentscheide betreffend die nachträgliche gesamtschweizerische Anerkennung eines kantonalen Diploms oder die Anerkennung ausländischer Berufsdiplome können Entscheidgebühren in der Höhe von mindestens Fr. 100.– bis höchstens Fr. 2000.– erhoben werden. Die Entscheidgebühr bemisst sich nach dem Zeit- und Arbeitsaufwand für die Bearbeitung des Anerkennungsgesuchs.
+<sup>2</sup> Für das Ausstellen von Bescheinigungen über die nachträgliche gesamtschweizerische Anerkennung eines kantonalen Diploms und von Bescheinigungen im Zusammenhang mit der Meldepflicht der Dienstleistungserbringerinnen und -erbringer sowie für die Erfassung der gemäss Artikel 12<sup>ter</sup> Absatz 5 notwendigen Daten und für die Erteilung von Auskünften aus dem Register der Gesundheitsfachpersonen gemäss Artikel 12<sup>ter</sup> Absatz 8 können Gebühren in der Höhe von mindestens CHF 100.– bis höchstens CHF 1000.– erhoben werden.
 
-<sup>3</sup> Der Vorstand der jeweiligen Konferenz legt die einzelnen Entscheidgebühren in einem Gebührenreglement fest.
+<sup>3</sup> Für Entscheide und Beschwerdeentscheide betreffend a. die nachträgliche gesamtschweizerische Anerkennung eines kantonalen Diploms, b. die Anerkennung ausländischer Ausbildungsabschlüsse, c. die Meldepflicht für Dienstleistungserbringerinnen und -erbringer und d. die Nachprüfung der beruflichen Qualifikationen der Dienstleistungserbringerinnen und -erbringer können Gebühren in der Höhe von mindestens CHF 100.– bis höchstens CHF 3000.– erhoben werden.
 
-[^art_12-1]: Fassung gemäss Beschluss der EDK vom 16. Juni 2005, in Kraft seit dem 1. Januar 2008.
+<sup>4</sup> Der Vorstand der jeweiligen Konferenz legt die einzelnen Entscheidgebühren in einem Gebührenreglement fest. Sie bemisst sich nach dem jeweiligen Zeit- und Arbeitsaufwand sowie nach dem öffentlichen Interesse an der jeweiligen Tätigkeit. 6
+
+[^art_12-1]: Fassung gemäss Beschluss der EDK vom 24. Oktober 2013 und der GDK vom 21. November 2013, in Kraft seit dem 1. Januar 2017. 
 
 ### Artikel 12<sup>bis</sup>[^art_12-2] <a id="art-12bis"></a>
 
@@ -145,7 +150,7 @@ Liste über Lehrpersonen ohne Unterrichtsberechtigung
 
 <sup>3</sup> Den betroffenen Lehrpersonen wird vom Eintrag und von der Löschung des Eintrags Kenntnis gegeben. Das Einsichtsrecht der betroffenen Lehrperson ist jederzeit gewährleistet.
 
-<sup>4</sup> Nach Ablauf der Entzugsdauer, bei Wiedererteilung der Unterrichtsberechtigung oder nach Vollendung des 70. Altersjahrs wird der Eintrag gelöscht. 6
+<sup>4</sup> Nach Ablauf der Entzugsdauer, bei Wiedererteilung der Unterrichtsberechtigung oder nach Vollendung des 70. Altersjahrs wird der Eintrag gelöscht.
 
 <sup>5</sup> Betroffene Lehrpersonen können sich gegen den Listeneintrag innert 30 Tagen seit Zustellung des Eintragungsbescheids bei der Rekurskommission gemäss Artikel 10 Absatz 2 schriftlich und begründet beschweren.
 
@@ -153,31 +158,35 @@ Liste über Lehrpersonen ohne Unterrichtsberechtigung
 
 [^art_12-2]: Eingefügt durch Beschluss der EDK vom 16. Juni 2005, in Kraft seit dem 1. Januar 2008.
 
-### Artikel 12<sup>ter</sup>[^art_12-3] <a id="art-12ter"></a>
+### Art. 12<sup>ter</sup>[^art_12-3] <a id="art-12ter"></a>
 
 Register über Gesundheitsfachpersonen
 
-<sup>1</sup> Die GDK führt ein Register über die Inhaberinnen und Inhaber von in- und ausländischen Ausbildungsabschlüssen in den im Anhang zu dieser Vereinbarung aufgeführten Gesundheitsberufen. Sie kann diese Aufgabe an Dritte delegieren.
+<sup>1</sup> Die GDK führt ein Register über die Inhaberinnen und Inhaber von inländischen, im Anhang zu dieser Vereinbarung aufgeführten nichtuniversitären Ausbildungsabschlüssen in Gesundheitsberufen sowie die Inhaberinnen und Inhaber entsprechender als gleichwertig anerkannter ausländischer Ausbildungsabschlüsse. Das Register erfasst ausserdem Personen, die sich nach dem BGMD[^art_12-4] gemeldet haben und über den Abschluss in einem Beruf gemäss Anhang verfügen.
 
-<sup>2</sup> Das Zentralsekretariat der GDK passt den Anhang jeweils dem neuesten Stand an.
+<sup>2</sup> Die GDK kann die Führung des Registers an Dritte delegieren.
 
-<sup>3</sup> Das Register dient dem Schutz und der Information von Patientinnen und Patienten, der Information von in- und ausländischen Stellen, der Qualitätssicherung sowie zu statistischen Zwecken.
+<sup>3</sup> Der Vorstand der GDK passt den Anhang jeweils dem neuesten Stand an.
 
-<sup>4</sup> Das Register enthält die Personendaten (Name, Mädchenname, Geburtsdatum und Geburtsort, Nationalität) der Diplominhaberinnen und -inhaber. Es enthält ausserdem die Diplomart, das Datum und den Ort der Diplomausstellung sowie Angaben zu allfälligen von den zuständigen Behörden erteilten Berufsausübungsbewilligungen einschliesslich deren Erlöschen. Entzug, Verweigerung und Änderungen der Bewilligungen sowie andere rechtskräftige aufsichtsrechtliche Massnahmen werden unter Nennung der verfügenden Behörde und Angabe des Verfügungsdatums im Register eingetragen.
+<sup>4</sup> Das Register dient dem Schutz und der Information von Patientinnen und Patienten, der Information von in- und ausländischen Stellen, der Qualitätssicherung sowie zu statistischen Zwecken. Es dient ausserdem der Vereinfachung der für die Erteilung der Berufsausübungsbewilligungen notwendigen Abläufe. 7
 
-<sup>5</sup> Die für die Diplomerteilung zuständigen und die in den Kantonen mit der Aufsicht über die Berufe des Gesundheitswesens betrauten Stellen sorgen für die unverzügliche Übermittlung der Daten.
+<sup>5</sup> Das Register enthält die Daten, die zur Erreichung des Zwecks nach Absatz 4 benötigt werden. Dazu gehören auch die in Absatz 7 Satz 2 genannten besonders schützenswerten Personendaten. Im Register wird ebenfalls die Versichertennummer gemäss Artikel 50e Absatz 3 des Bundesgesetzes vom 20. Dezember 1946[^art_12-5] über die Alters- und Hinterlassenenversicherung zur eindeutigen Identifizierung der im Register aufgeführten Personen sowie der Aktualisierung der Personendaten systematisch verwendet. Der Vorstand der GDK erlässt nähere Bestimmungen.
 
-<sup>6</sup> Bei Nachweis eines berechtigten Interesses werden auf schriftliche Anfrage Auskünfte über konkrete Einträge gemäss Absatz 4 Satz 1 und 2, insbesondere an kantonale und ausländische Behörden, Krankenversicherer und Arbeitgeber erteilt. Auskünfte über Einträge betreffend aufsichtsrechtliche Massnahmen werden nur den für die Erteilung von Berufsausübungsbewilligungen zuständigen Behörden erteilt.
+<sup>6</sup> Die für die Erteilung von inländischen und die für die Anerkennung von ausländischen Ausbildungsabschlüssen zuständigen Stellen teilen der registerführenden Stelle unverzüglich jeden erteilten beziehungsweise anerkannten Ausbildungsabschluss mit. Die zuständigen kantonalen Behörden teilen der registerführenden Stelle unverzüglich die Erteilung, die Verweigerung, den Entzug und jede Änderung der Bewilligung zur Berufsausübung, namentlich jede Einschränkung der Berufsausübung, jede andere aufsichtsrechtliche Massnahme sowie die Personen mit, die sich nach dem BGMD gemeldet haben und ihre Tätigkeit ausüben dürfen. Die in Absatz 1 genannten Personen liefern der registerführenden Stelle alle im Sinn des Absatzes 5 erforderlichen Daten, soweit sie über diese verfügen und nicht andere Stellen zur Datenlieferung verpflichtet sind.
 
-<sup>7</sup> Für die Erteilung von Auskünften an Private und ausserkantonale Stellen wird eine Kanzleigebühr erhoben.
+<sup>7</sup> Die im Register enthaltenen Daten werden durch ein Abrufverfahren bekannt gegeben. Gründe für den Entzug beziehungsweise die Verweigerung der Berufsausübungsbewilligungen sowie Daten zu aufgehobenen Einschränkungen und zu anderen aufsichtsrechtlichen Massnahmen stehen nur den für die Erteilung von Berufsausübungsbewilligungen sowie den für die Aufsicht zuständigen Behörden zur Verfügung. Die Versichertennummer steht nur der registerführenden Stelle sowie den für die Erteilung von Berufsausübungsbewilligungen zuständigen Behörden zur Verfügung. Alle anderen Daten sind öffentlich zugänglich.
 
-<sup>8</sup> Alle Eintragungen zu einer Person werden mit Vollendung des 70. Lebensjahres oder wenn eine Behörde deren Ableben meldet aus dem Register entfernt. Verwarnungen, Verweise und Bussen werden fünf Jahre nach deren Anordnung, der Eintrag von Einschränkungen der Berufsausübung fünf Jahre nach deren Aufhebung im Register mit dem Vermerk «gelöscht» versehen. Beim Eintrag eines befristeten Berufsausübungsverbots wird zehn Jahre nach dessen Aufhebung der Vermerk «gelöscht» angebracht. 7
+<sup>8</sup> Für die Erfassung der nach Absatz 5 notwendigen Daten werden bei den in Absatz 1 genannten Personen, für die Erteilung von Auskünften an Private und ausserkantonale Stellen von den Auskunftsersuchenden Gebühren gemäss Artikel 12 erhoben.
 
-<sup>9</sup> Das Einsichtsrecht der betroffenen Gesundheitsfachpersonen ist jederzeit gewährleistet.
+<sup>9</sup> Alle Einträge zu einer Person werden aus dem Register entfernt, sobald eine Behörde deren Ableben meldet. Die Daten können danach in anonymisierter Form für statistische Zwecke verwendet werden. Der Eintrag von Verwarnungen, Verweisen und Bussen wird fünf Jahre nach ihrer Anordnung, der Eintrag von Einschränkungen der Bewilligung fünf Jahre nach deren Aufhebung entfernt. Beim Eintrag eines befristeten Berufsausübungsverbotes wird zehn Jahre nach seiner Aufhebung im Register der Vermerk «gelöscht» angebracht.
 
-<sup>10</sup> Im Übrigen finden die Grundsätze des Datenschutzrechts des Kantons Bern sinngemäss Anwendung.
+<sup>10</sup> Das Einsichtsrecht der betroffenen Gesundheitsfachpersonen ist jederzeit gewährleistet. 8
 
-[^art_12-3]: Eingefügt durch Beschluss der EDK vom 16. Juni 2005, in Kraft seit dem 1. Januar 2008.
+<sup>11</sup> Im Übrigen finden die Grundsätze des Datenschutzrechtes des Kantons Bern sinngemäss Anwendung.
+
+[^art_12-3]: Fassung gemäss Beschluss der EDK vom 24. Oktober 2013 und der GDK vom 21. November 2013, in Kraft seit dem 1. Januar 2017. 
+[^art_12-4]: SR 935.01. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_12-5]: SR 831.10
 
 ### Artikel 13 Beitritt/Kündigung <a id="art-13"></a>
 
@@ -187,41 +196,19 @@ Register über Gesundheitsfachpersonen
 
 ### Artikel 14 <a id="art-14"></a>
 
-Inkrafttreten Der Vorstand der Erziehungsdirektorenkonferenz setzt die Vereinbarung in Kraft, wenn ihr mindestens 17 Kantone beigetreten sind und wenn sie vom Bund genehmigt worden ist.[^art_14-1] 8
+Inkrafttreten Der Vorstand der Erziehungsdirektorenkonferenz setzt die Vereinbarung in Kraft, wenn ihr mindestens 17 Kantone beigetreten sind und wenn sie vom Bund genehmigt worden ist.[^art_14-1] 9
 
-Anhang
+Anhang[^art_14-2]
 
-[^art_14-1]: Der Vorstand der Erziehungsdirektorenkonferenz setzte die Vereinbarung auf den 1. Januar 1995 (K 1994 3513), die Änderung vom 16. Juni 2005 auf den 1. Januar 2008 in Kraft. 
+[^art_14-1]: Der Vorstand der Erziehungsdirektorenkonferenz setzte die Vereinbarung auf den 1. Januar 1995 (K 1994 3513), die Änderung vom 16. Juni 2005 auf den 1. Januar 2008 und die Änderung vom 24. Oktober und 21. November 2013 auf den 1. Januar 2017 in Kraft. 
+[^art_14-2]: Fassung gemäss Beschluss der GDK vom 22. Oktober 2015, in Kraft seit dem 1. November 2015.
 
-## Gesundheitsberufe gemäss Artikel 12<sup>ter</sup> Absatz 1
+## Anhang gemäss Artikel 12<sup>ter</sup> Absatz 1
 
-Chiropraktorinnen und Chiropraktoren Osteopathinnen und Osteopathen Pflegefachfrauen und -fachmänner Krankenschwestern und -pfleger in allgemeiner Krankenpflege Krankenschwestern und -pfleger in psychiatrischer Krankenpflege Krankenschwestern und -pfleger in Kinderkrankenpflege, Wochen- und Säuglingspflege Krankenschwestern und -pfleger in integrierter Krankenpflege Pflegefachfrauen und -fachmänner DNI Krankenpflegerinnen und -pfleger FA SRK Gesundheitsschwestern und -pfleger Technische Operationsfachfrauen und -fachmänner Rettungssanitäterinnen und Rettungssanitäter Hebammen Medizinische Laborantinnen und Laboranten Podologinnen und Podologen Medizinische Masseurinnen und Masseure Fachleute in medizinisch-technischer Radiologie Orthoptistinnen und Orthoptisten Ernährungsberaterinnen und -berater Ergotherapeutinnen und Ergotherapeuten Physiotherapeutinnen und Physiotherapeuten Dentalhygienikerinnen und Dentalhygieniker Fachangestellte Gesundheit 9
+Osteopathin und Osteopath mit interkantonalem Diplom GDK Diplomierte Logopädin und diplomierter Logopäde (EDK) Bachelor of Science FH in Ernährung und Diätetik Bachelor/Master of Science FH in Ergotherapie Bachelor of Science FH in Hebamme Bachelor/Master of Science FH in Physiotherapie Bachelor/Master of Science FH in Pflege/Master of Science in Nursing[^anhang_gemäss_artikel_12ter_absatz_1-1] Bachelor of Science FH in Optometrie Augenoptikerin und Augenoptiker HFP Naturheilpraktikerin und Naturheilpraktiker mit eidgenössischem Diplom Aktivierungsfachfrau und Aktivierungsfachmann HF Biomedizinische Analytikerin und biomedizinischer Analytiker HF Dentalhygienikerin und Dentalhygieniker HF Drogistin und Drogist HF Fachfrau und Fachmann für medizinisch-technische Radiologie HF/Bachelor of Science HES-SO en technique en radiologie médicale[^anhang_gemäss_artikel_12ter_absatz_1-2] Fachfrau und Fachmann Operationstechnik HF Orthoptistin und Orthoptist HF Pflegefachfrau und Pflegefachmann HF Podologin und Podologe HF Rettungssanitäterin und Rettungssanitäter HF Augenoptikerin und Augenoptiker EFZ mit kantonaler Berufsausübungsbewilligung Podologin und Podologe EFZ mit kantonaler Berufsausübungsbewilligung Medizinische Masseurin und medizinischer Masseur mit eidg. Fachausweis
 
-Beitritt
-
-## Dekret über den Beitritt zur geänderten Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993 
-
-## vom 5. Dezember 2005<sup>*</sup>
-
-Der Grosse Rat des Kantons Luzern,
-
-nach Einsicht in die Botschaft des Regierungsrates vom 27. September 2005[^vom_5_dezember_2005-1] ,
-
-beschliesst:
-
-1\. Der Kanton Luzern tritt der geänderten Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993, in der Fassung vom
-
-- 16. Juni 2005[^vom_5_dezember_2005-2] , bei.
-
-2\. Der Regierungsrat wird ermächtigt, einer Anpassung von Artikel 10 der Vereinbarung an die Bundesgesetzgebung zuzustimmen. 3. Das Dekret ist zusammen mit der Änderung der Vereinbarung zu veröffentlichen. Es unterliegt dem fakultativen Referendum[^vom_5_dezember_2005-3] .
-
-Luzern, 5. Dezember 2005
-
-Im Namen des Grossen Rates Die Präsidentin: Bernadette Schaller-Kurmann Der Staatsschreiber: Viktor Baumeler
-
-[^vom_5_dezember_2005-1]: GR 2005 1779
-[^vom_5_dezember_2005-2]: K 2005 3021 und G 2008 112 (SRL Nr. 401a)
-[^vom_5_dezember_2005-3]: Die Referendumsfrist lief am 8. Februar 2006 unbenützt ab (K 2006 295).
+[^anhang_gemäss_artikel_12ter_absatz_1-1]: Institut für Pflegewissenschaft, Medizinische Fakultät der Universität Basel
+[^anhang_gemäss_artikel_12ter_absatz_1-2]: Bis zum Beginn des Wintersemesters 2014/15 befristet bewilligter, z.Zt. ausschliesslich an der Fachhochschule Westschweiz (HES-SO) angebotener Studiengang. 
 
 \* K 1994 1721, 3513 und G 1994 505. Die Vereinbarung wurde von der Konferenz der kantonalen Er-
 
@@ -231,20 +218,24 @@ ren am 18. Februar 1993 beschlossen und vom Bund am 24. November 1994 genehmigt,
 
 Vorstand der Erziehungsdirektorenkonferenz sie auf den 1. Januar 1995 in Kraft setzte. Der Grosse Rat
 
-des Kantons Luzern beschloss den Beitritt zur Vereinbarung am 21. Juni 1994 (K 1994 1720 und G
+des Kantons Luzern beschloss den Beitritt zur Vereinbarung am 21. Juni 1994 (K 1994 1720 und
 
-1994 509) und den Beitritt zu der am 16. Juni 2005 geänderten Vereinbarung am 5. Dezember 2005 (K
+G 1994 509) und den Beitritt zu der am 16. Juni 2005 geänderten Vereinbarung am 5. Dezember 2005
 
-2005 3020 und G 2008 111). Die Referendumsfrist lief am 8. Februar 2006 unbenützt ab (K 2006
+(K 2005 3020 und G 2008 111). Die Referendumsfrist lief am 8. Februar 2006 unbenützt ab (K 2006
 
-295). Der Vorstand der Erziehungsdirektorenkonferenz setzte die Änderung der Vereinbarung am 6. De-
+295). Der Vorstand der Erziehungsdirektorenkonferenz setzte die Änderung der Vereinbarung am
 
-zember 2007 auf den 1. Januar 2008 in Kraft, nachdem ihr sämtliche Vereinbarungskantone beigetre-
+6\. Dezember 2007 auf den 1. Januar 2008 in Kraft, nachdem ihr sämtliche Vereinbarungskantone bei-
 
-Der Vereinbarung, die seit 1995 in der SRL unter der Nummer 401a geführt worden war, wurde mit In-
+getreten waren. Der Vereinbarung, die seit 1995 in der SRL unter der Nummer 401a geführt worden
 
-krafttreten der Änderung vom 16. Juni 2005 die Nummer 401m zugeordnet.
+war, wurde mit Inkrafttreten der Änderung vom 16. Juni 2005 die Nummer 401m zugeordnet.
 
-\* K 2005 3020 und G 2008 111. Der Vereinbarung, die seit 1995 in der SRL unter der Nummer 401a
+Am 24. Oktober 2013 beschloss die EDK, am 21. November 2013 die GDK eine Änderung der Verein-
 
-geführt worden war, wurde mit Inkrafttreten der Änderung vom 16. Juni 2005 die Nummer 401m zuge-
+barung. Der Kantonsrat des Kantons Luzern beschloss am 5. November 2014 den Beitritt zur geänderten
+
+Vereinbarung (K 2014 3225). Die Referendumsfrist lief am 14. Januar 2015 unbenützt ab (K 2015 100).
+
+Der Vorstand der EDK setzte die Änderung vom 24. Oktober bzw. 21. November 2013 auf den 1. Janu-
