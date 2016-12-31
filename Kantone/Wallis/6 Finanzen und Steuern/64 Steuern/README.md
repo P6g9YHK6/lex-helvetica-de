@@ -28,6 +28,6 @@
 | [642.400](642.400%20Verordnung%20%C3%BCber%20die%20Besteuerung%20nach%20dem%20Aufwand.md) | Verordnung über die Besteuerung nach dem Aufwand |  | 2016-01-01 | 2016-01-01 |
 | [642.500](642.500%20Verordnung%20%C3%BCber%20die%20Hingabe%20an%20Erf%C3%BCllungs%20statt.md) | Verordnung über die Hingabe an Erfüllungs statt |  | 2016-01-01 | 2016-01-01 |
 | [643.1](643.1%20Gesetz%20%C3%BCber%20die%20Hand%C3%A4nderungssteuer%20%28HG%29.md) | Gesetz über die Handänderungssteuer | HG | 1999-01-01 | 2013-01-01 |
-| [645.100](645.100%20Reglement%20betreffend%20die%20Katastertaxen.md) | Reglement betreffend die Katastertaxen |  | 2006-01-01 | 2011-01-01 |
+| [645.100](645.100%20Reglement%20betreffend%20die%20Katastertaxen.md) | Reglement betreffend die Katastertaxen |  | 2006-01-01 | 2017-01-01 |
 | [645.102](645.102%20Reglement%20betreffend%20die%20Steuerregisterhalter%20in%20den%20Gemeinden.md) | Reglement betreffend die Steuerregisterhalter in den Gemeinden |  | 1996-05-01 | 2012-01-01 |
 | [645.104](645.104%20Beschluss%20%C3%BCber%20die%20Festsetzung%20der%20Tarife%20betreffend%20die%20Geb%C3%BChren%20der%20Steuerregisterhalter.md) | Beschluss über die Festsetzung der Tarife betreffend die Gebühren der Steuerregisterhalter |  | 2002-01-01 | 2009-01-01 |
