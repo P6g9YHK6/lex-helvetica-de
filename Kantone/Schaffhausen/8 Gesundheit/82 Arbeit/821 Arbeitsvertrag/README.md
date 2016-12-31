@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [821.401](821.401%20Verordnung%20betreffend%20das%20kantonale%20Einigungsamt.md) | Verordnung betreffend das kantonale Einigungsamt |  | 1987-01-01 | 2010-03-01 |
+| [821.401](821.401%20Verordnung%20betreffend%20das%20kantonale%20Einigungsamt.md) | Verordnung betreffend das kantonale Einigungsamt |  | 1987-01-01 | 2017-01-01 |
