@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [941.11](941.11%20Verordnung%20%C3%BCber%20das%20Mass-%20und%20Gewichtswesen%20%28MGV%29.md) | Verordnung über das Mass- und Gewichtswesen | MGV | 2003-05-01 | 2016-01-01 ([BE 15-084](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2739/pdf_file)) |
+| [941.11](941.11%20Verordnung%20%C3%BCber%20das%20Mass-%20und%20Gewichtswesen%20%28MGV%29.md) | Verordnung über das Mass- und Gewichtswesen | MGV | 2003-05-01 | 2017-01-01 ([BE 16-082](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2957/pdf_file)) |
