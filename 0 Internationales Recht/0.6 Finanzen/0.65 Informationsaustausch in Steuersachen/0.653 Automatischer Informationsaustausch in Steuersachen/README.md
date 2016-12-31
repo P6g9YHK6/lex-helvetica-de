@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [0.653.1](0.653.1%20Multilaterale%20Vereinbarung%20der%20zust%C3%A4ndigen%20Beh%C3%B6rden%20%C3%BCber%20den%20automatischen%E2%80%A6%20%28mit%20Beilage%29.md) | Multilaterale Vereinbarung vom 29. Oktober 2014 der zuständigen Behörden über den automatischen Informationsaustausch über Finanzkonten (mit Beilage) |  | 2017-01-01 | 2017-01-01 ([AS 2016 4721](https://fedlex.data.admin.ch/eli/oc/2016/759)) |
 | [0.653.236.731](0.653.236.731%20Briefwechsel%20mit%20Guernsey%20%C3%BCber%20die%20vorzeitige%20Anwendung%20des%20Amtshilfe%C3%BCbereinkommens%20%282016%29.md) | Briefwechsel vom 26. Oktober/10. November 2016 zwischen der Schweiz und Guernsey über die vorzeitige Anwendung des Amtshilfeübereinkommens |  | 2017-01-01 | 2017-01-01 ([AS 2016 4759](https://fedlex.data.admin.ch/eli/oc/2016/760)) |
 | [0.653.236.752](0.653.236.752%20Briefwechsel%20mit%20Jersey%20%C3%BCber%20die%20vorzeitige%20Anwendung%20des%20Amtshilfe%C3%BCbereinkommens%20%282016%29.md) | Briefwechsel vom 26. Oktober/10. November 2016 zwischen der Schweiz und Jersey über die vorzeitige Anwendung des Amtshilfeübereinkommens |  | 2017-01-01 | 2017-01-01 ([AS 2016 4761](https://fedlex.data.admin.ch/eli/oc/2016/761)) |
+| [0.653.244.5](0.653.244.5%20Briefwechsel%20mit%20Island%20%C3%BCber%20die%20vorzeitige%20Anwendung%20des%20Amtshilfe%C3%BCbereinkommens%20%282016%29.md) | Briefwechsel vom 26./28. Oktober 2016 zwischen der Schweiz und Island über die vorzeitige Anwendung des Amtshilfeübereinkommens |  | 2017-01-01 | 2017-01-01 ([AS 2016 5093](https://fedlex.data.admin.ch/eli/oc/2016/807)) |
