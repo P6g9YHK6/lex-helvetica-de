@@ -3,7 +3,7 @@ canton: "LU"
 nr: "91"
 title: "Verordnung über Vergütungen im Bildungswesen"
 link: "https://srl.lu.ch/app/de/texts_of_law/91"
-version_date: "2013-08-01"
+version_date: "2017-01-01"
 type: "Verordnung"
 adopted: "2001-12-04"
 in_force_since: "2004-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über Vergütungen im Bildungswesen
 
-vom 04.12.2001 (Stand 01.08.2013)
+vom 04.12.2001 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -47,7 +47,7 @@ beschliesst:
 - a. Expertinnen und Experten: pro Stunde Fr. 50.–
 - b. Examinatorinnen und Examinatoren, Korrektorinnen und Korrektoren: pro Stunde Fr. 40.–
 
-<sup>2</sup> In der beruflichen Grundbildung beträgt der Stundenansatz für Expertentätigkeiten im Zusammenhang mit dem betrieblichen Qualifikationsverfahren sowie für Betriebsexpertinnen und -experten 50 Franken.
+<sup>2</sup> In der beruflichen Grundbildung beträgt der Stundenansatz für Expertentätigkeiten im Zusammenhang mit dem betrieblichen Qualifikationsverfahren sowie für Betriebsexpertinnen und -experten 45 Franken.
 
 <sup>3</sup> …
 
