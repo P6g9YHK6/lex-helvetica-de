@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [411.61](411.61%20Gesetz%20%C3%BCber%20Beitragsleistungen%20an%20die%20Schulgemeinden%20%28Beitragsgesetz%29.md) | Gesetz über Beitragsleistungen an die Schulgemeinden | Beitragsgesetz | 2006-01-01 | 2015-01-01 |
-| [411.611](411.611%20Verordnung%20des%20Regierungsrates%20zum%20Gesetz%20%C3%BCber%20Beitragsleistungen%E2%80%A6%20%28Beitragsverordnung%29.md) | Verordnung des Regierungsrates zum Gesetz über Beitragsleistungen an die Schulgemeinden | Beitragsverordnung | 2006-01-01 | 2015-01-01 |
+| [411.611](411.611%20Verordnung%20des%20Regierungsrates%20zum%20Gesetz%20%C3%BCber%20Beitragsleistungen%E2%80%A6%20%28Beitragsverordnung%29.md) | Verordnung des Regierungsrates zum Gesetz über Beitragsleistungen an die Schulgemeinden | Beitragsverordnung | 2006-01-01 | 2017-01-01 |
 | [411.661](411.661%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20Beitr%C3%A4ge%20an%20Musikschulen%20%28Musikschulverordnung%29.md) | Verordnung des Regierungsrates über Beiträge an Musikschulen | Musikschulverordnung | 2004-01-01 | 2015-01-01 |
