@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [251.1](251.1%20Gesetz%20%C3%BCber%20das%20kantonale%20Strafrecht%20%28Kantonales%20Strafgesetz%2C%20kStG%29.md) | Gesetz über das kantonale Strafrecht | Kantonales Strafgesetz, kStG | 1986-04-27 | 2013-01-01 |
+| [251.1](251.1%20Gesetz%20%C3%BCber%20das%20kantonale%20Strafrecht%20%28Kantonales%20Strafgesetz%2C%20kStG%29.md) | Gesetz über das kantonale Strafrecht | Kantonales Strafgesetz, kStG | 1986-04-27 | 2017-01-01 |
