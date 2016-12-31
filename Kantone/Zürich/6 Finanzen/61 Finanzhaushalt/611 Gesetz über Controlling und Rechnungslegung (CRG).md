@@ -4,7 +4,7 @@ nr: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 short: "CRG"
 link: "https://www.lexfind.ch/fe/de/tol/22892"
-version_date: "2016-01-01"
+version_date: "2017-01-01"
 type: "Gesetz"
 in_force_since: "2001-07-01"
 source_format: "pdf"
@@ -272,9 +272,7 @@ a. bei dringlichen Vorhaben, wenn der Aufschub für den Kanton nachteilige Folge
 
 b. wenn das Bundesrecht eine Ausgabe zwingend vorschreibt,
 
-c. gestützt auf einen rechtskräftigen Entscheid eines Gerichts, d. für durchlaufende Beiträge,
-
-e. für Abschreibungen sowie Wertberichtigungen.
+c. gestützt auf einen rechtskräftigen Entscheid eines Gerichts, d. für durchlaufende Beiträge, e.[^n22] für Abschreibungen, Wertberichtigungen und Rückstellungen.
 
 <sup>2</sup> Kreditüberschreitungen sind nur zulässig, falls die Kompensation innerhalb des bewilligten Budgetkredits unverhältnismässige Folgen hätte.
 
@@ -472,15 +470,15 @@ d. sie die Planungs- und Projektierungskosten zur Vorbereitung eines Vorhabens b
 
 ### b. Formen
 
-#### § 39.[^n12] <a id="art-39"></a>
+#### § 39.[^n22] <a id="art-39"></a>
 
 <sup>1</sup> Der Verpflichtungskredit wird beschlossen:
 
 a. bei einem Einzelvorhaben als Objektkredit,
 
-b. bei einem Programm als Rahmenkredit für die gesamten Ausgaben und als Objektkredite für die Ausgaben der einzelnen Teile des Programms.
+b. bei einem Programm als Rahmenkredit für die gesamten Ausgaben.
 
-<sup>2</sup> Der Regierungsrat entscheidet über die Aufteilung eines Rahmenkredits in einzelne Objektkredite. Der Kantonsrat kann sich bei der Bewilligung eines Rahmenkredits die Aufteilung in einzelne Objektkredite vorbehalten.
+<sup>2</sup> Der Regierungsrat entscheidet über die Aufteilung eines Rahmenkredits. Der Kantonsrat kann sich bei der Bewilligung eines Rahmenkredits diese Kompetenz vorbehalten.
 
 ### c. Grundsatz der Einheit
 
@@ -506,17 +504,15 @@ a. der Kantonsrat auf Antrag des Regierungsrates, sofern die Herabsetzung die Gr
 
 b. der Regierungsrat in den übrigen Fällen.
 
-### f. Verwendung
+### f. Kontrolle und Abrechnung22
 
-#### § 43.[^n12] <a id="art-43"></a>
+#### § 43.[^n22] <a id="art-43"></a>
 
-<sup>1</sup> Der Regierungsrat beschliesst über die Verwendung des Verpflichtungskredits.
+<sup>1</sup> Die zuständige Verwaltungseinheit führt eine Kreditkontrolle.
 
-<sup>2</sup> Die zuständige Verwaltungseinheit führt eine Kreditkontrolle.
+<sup>2</sup> Verpflichtungskredite werden durch die zuständigen Verwaltungseinheiten abgerechnet, sobald das Vorhaben abgeschlossen ist und die Beiträge Dritter im Wesentlichen eingegangen sind.
 
-<sup>3</sup> Verpflichtungskredite werden durch die zuständigen Verwaltungseinheiten abgerechnet, sobald das Vorhaben abgeschlossen ist und die Beiträge Dritter im Wesentlichen eingegangen sind.
-
-<sup>4</sup> Der Kantonsrat genehmigt die Abrechnung.
+<sup>3</sup> Der Kantonsrat genehmigt die Abrechnung.
 
 #### Zahlungsfristen
 
@@ -620,7 +616,9 @@ Der Eigenkapitalnachweis zeigt die Ursachen der Veränderung des Eigenkapitals a
 
 ### Anhang
 
-#### § 53.[^n12] Der Anhang der Jahresrechnung <a id="art-53"></a>
+#### § 53.[^n12] <a id="art-53"></a>
+
+<sup>1</sup> Der Anhang der Jahresrechnung
 
 a. nennt das für die Rechnungslegung angewandte Regelwerk und begründet Abweichungen,
 
@@ -630,9 +628,11 @@ c. bezeichnet die von der Jahresrechnung erfassten Organisationseinheiten,
 
 d. enthält zusätzliche Angaben, die für die Beurteilung der Vermögens-, Finanz- und Ertragslage von Bedeutung sind.
 
+<sup>2</sup> Auf einen Anhang kann verzichtet werden, soweit die Angaben im Anhang zur konsolidierten Rechnung enthalten sind.[^n21]
+
 ## III. Konsolidierte Rechnung
 
-### § 54.[^n12] <a id="art-54"></a>
+### § 54.[^n22] <a id="art-54"></a>
 
 <sup>1</sup> Die konsolidierte Rechnung umfasst:
 
@@ -644,9 +644,7 @@ c. Anstalten und weitere Organisationen, denen der Kanton wesentliche Betriebsbe
 
 <sup>2</sup> Der Regierungsrat bezeichnet die von der konsolidierten Rechnung erfassten Behörden und Organisationen.
 
-<sup>3</sup> Die wesentlichen Beteiligungen und Tatbestände, aus denen sich Verpflichtungen ergeben können (Gewährleistungen), werden gesondert ausgewiesen.
-
-<sup>4</sup> Der Regierungsrat kann Vorschriften über die Rechnungslegung erlassen, soweit das für die konsolidierte Rechnung erforderlich ist.
+<sup>3</sup> Der Regierungsrat kann Vorschriften über die Rechnungslegung erlassen, soweit das für die konsolidierte Rechnung erforderlich ist.
 
 ## IV. Bilanzierung und Bewertung
 
@@ -772,9 +770,7 @@ Das bisherige Recht wird gemäss Anhang geändert.
 
 Die nachstehenden Gesetze werden wie folgt geändert: a.[^n12] Das Gemeindegesetz von 6. Juni 1926[^n4]: . . .[^n11] b.[^n12] Das Staatsbeitragsgesetz vom 1. April 1990[^n5]: . . .[^n11]
 
-c.[^n10] Das Kantonsratsgesetz vom 5. April 1981[^n6]: . . .[^n11] d.[^n12] Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^n7]: . . .[^n11]
-
-e.[^n12] Das Gerichtsverfassungsgesetz vom 13. Juni 1976[^n8]: . . .[^n11]
+c.[^n10] Das Kantonsratsgesetz vom 5. April 1981[^n6]: . . .[^n11] d.[^n12] Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^n7]: . . .[^n11] e.[^n12] Das Gerichtsverfassungsgesetz vom 13. Juni 1976[^n8]: . . .[^n11]
 
 f.[^n12] Das Finanzkontrollgesetz vom 30. Oktober 2000[^n9]: . . .[^n11]
 
@@ -822,3 +818,7 @@ Entscheidet der Kantonsrat über ein Gesuch vor dem Inkrafttreten der Änderung 
 [^n19]: Fassung gemäss G vom 9. März 2015 (OS 70, 271; ABl 2014-07-18). In Kraft seit 1. Januar 2016.
 
 [^n20]: Eingefügt durch G vom 6. Juli 2015 (OS 70, 418; ABl 2014-02-07). In Kraft seit 1. Januar 2016.
+
+[^n21]: Eingefügt durch G vom 6. Juli 2015 (OS 71, 406; ABl 2014-06-20). In Kraft seit 1. Januar 2017.
+
+[^n22]: Fassung gemäss G vom 6. Juli 2015 (OS 71, 406; ABl 2014-06-20). In Kraft seit 1. Januar 2017.
