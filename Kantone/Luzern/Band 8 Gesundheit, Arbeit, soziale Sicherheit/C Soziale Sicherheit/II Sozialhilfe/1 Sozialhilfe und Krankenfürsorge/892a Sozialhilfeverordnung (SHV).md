@@ -4,7 +4,7 @@ nr: "892a"
 title: "Sozialhilfeverordnung"
 short: "SHV"
 link: "https://srl.lu.ch/app/de/texts_of_law/892a"
-version_date: "2016-01-01"
+version_date: "2017-01-01"
 type: "Verordnung"
 adopted: "2015-11-24"
 in_force_since: "2005-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (SHV)
 
-vom 24.11.2015 (Stand 01.01.2016)
+vom 24.11.2015 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -48,7 +48,7 @@ beschliesst:
 
 ### § 3 Zuständige Dienststelle <a id="art-3"></a>
 
-<sup>1</sup> Die für die Sozialhilfe des Kantons zuständige Dienststelle ist die Dienststelle Soziales und Gesellschaft.
+<sup>1</sup> Die Dienststelle Soziales und Gesellschaft ist die für die Sozialhilfe des Kantons zuständige Dienststelle, soweit der Regierungsrat keine andere Dienststelle bezeichnet.
 
 ### § 4 Gesuche <a id="art-4"></a>
 

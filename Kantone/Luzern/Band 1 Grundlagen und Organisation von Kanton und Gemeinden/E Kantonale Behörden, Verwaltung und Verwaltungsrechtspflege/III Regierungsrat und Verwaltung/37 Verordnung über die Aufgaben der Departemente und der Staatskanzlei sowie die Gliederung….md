@@ -3,7 +3,7 @@ canton: "LU"
 nr: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 link: "https://srl.lu.ch/app/de/texts_of_law/37"
-version_date: "2016-01-01"
+version_date: "2017-01-01"
 type: "Verordnung"
 adopted: "2003-05-06"
 in_force_since: "2006-04-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen
 
-vom 06.05.2003 (Stand 01.01.2016)
+vom 06.05.2003 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -190,6 +190,7 @@ beschliesst:
   - 3. Dienststelle Lebensmittelkontrolle und Verbraucherschutz
   - 3<sup>bis</sup>. Veterinärdienst
   - 4. Dienststelle Soziales und Gesellschaft
+  - 4<sup>bis</sup>. Dienststelle Asyl- und Flüchtlingswesen
   - 5. Dienststelle Wirtschaft und Arbeit
 - e. Justiz- und Sicherheitsdepartement
   - 1. Departementssekretariat
