@@ -2,9 +2,9 @@
 canton: "GL"
 nr: "I F/1"
 title: "Gesetz über den Schutz von Personendaten"
-short: "Datenschutzgesetz"
+short: "Datenschutzgesetz, DSG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/I-F.1"
-version_date: "2014-09-01"
+version_date: "2017-01-01"
 type: "Gesetz"
 adopted: "2021-09-05"
 in_force_since: "2003-01-01"
@@ -13,9 +13,9 @@ source_format: "lexwork"
 
 # Gesetz über den Schutz von Personendaten
 
-(Datenschutzgesetz)
+(Datenschutzgesetz, DSG)
 
-Vom 05.05.2002 (Stand 01.09.2014)
+Vom 05.05.2002 (Stand 01.01.2017)
 
 (Erlassen von der Landsgemeinde am 5. Mai 2002)
 
@@ -98,6 +98,16 @@ Vom 05.05.2002 (Stand 01.09.2014)
 <sup>2</sup> Bei systematischen Erhebungen, namentlich mit Fragebogen, gibt das öffentliche Organ den Zweck, die Rechtsgrundlage der Datenbeschaffung und allfällige weitere Empfänger der Daten an. Es weist darauf hin, ob eine Auskunftspflicht besteht und welche Folgen eine Verweigerung der Auskunft haben kann.
 
 <sup>3</sup> Im Übrigen können Personendaten bei Dritten beschafft werden, wenn eine direkte Erhebung bei der betroffenen Person unverhältnismässig oder nicht möglich ist und die Grundsätze der Bearbeitung von Personendaten gemäss Artikel 4 beachtet werden.
+
+### Art. 7a Videoüberwachung <a id="art-7a"></a>
+
+<sup>1</sup> Zur Wahrung des Hausrechts, insbesondere zum Schutz von Personen und Sachen vor Übergriffen sowie zur Verfolgung und Ahndung von solchen, dürfen öffentliche, allgemein zugängliche Orte mit Bildaufzeichnungs- und Bildübermittlungsgeräten überwacht werden.
+
+<sup>2</sup> Die Überwachung ist von jenem öffentlichen Organ anzuordnen, welchem das Benützungsrecht oder die Hoheit über den zu überwachenden Ort zusteht.
+
+<sup>3</sup> Es hat die Aufsichtsstelle (Art. 20) über die Überwachung vorgängig zu informieren und stellt sicher, dass am überwachten Ort in geeigneter Weise auf die Überwachung und das verantwortliche öffentliche Organ hingewiesen wird.
+
+<sup>4</sup> Aufnahmen sind umgehend nach deren Auswertung, spätestens jedoch nach Ablauf einer Woche seit der Aufzeichnung zu vernichten, sofern sie nicht zu Beweiszwecken in einem straf-, zivil- oder verwaltungsrechtlichen Verfahren benötigt werden.
 
 ### Art. 8 Datensicherheit <a id="art-8"></a>
 
@@ -332,3 +342,5 @@ SBE VIII/4 203
 | 04.05.2014 | 01.09.2014 | Art. 13 Abs. 1 | geändert | SBE 2014 36 |
 | 04.05.2014 | 01.09.2014 | Art. 20 Abs. 1b | geändert | SBE 2014 36 |
 | 04.05.2014 | 01.09.2014 | Art. 21 Abs. 1, c. | geändert | SBE 2014 36 |
+| 01.05.2016 | 01.01.2017 | Erlasstitel | geändert | SBE 2016 15 |
+| 01.05.2016 | 01.01.2017 | Art. 7a | eingefügt | SBE 2016 15 |
