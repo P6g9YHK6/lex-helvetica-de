@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [232.112.1](232.112.1%20Verordnung%20%C3%BCber%20die%20Verwendung%20von%20schweizerischen%20Herkunftsangaben%20f%C3%BCr%20Lebensmittel%20%28HasLV%29.md) | Verordnung vom 2. September 2015 über die Verwendung von schweizerischen Herkunftsangaben für Lebensmittel (HasLV) | HasLV | 2017-01-01 | 2017-01-01 ([AS 2015 3659](https://fedlex.data.admin.ch/eli/oc/2015/611)) |
 | [232.112.11](232.112.11%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Verwendung%20von%20schweizerischen%20Herkunftsangaben%E2%80%A6%20%28HasLV-WBF%29.md) | Verordnung des WBF vom 15. November 2016 über die Verwendung von schweizerischen Herkunftsangaben für Lebensmittel (HasLV-WBF) | HasLV-WBF | 2017-01-01 | 2017-01-01 ([AS 2016 4231](https://fedlex.data.admin.ch/eli/oc/2016/709)) |
 | [232.112.2](232.112.2%20Verordnung%20%C3%BCber%20das%20Register%20f%C3%BCr%20Ursprungsbezeichnungen%20und%20geografische%20Angaben%20nicht%E2%80%A6.md) | Verordnung vom 2. September 2015 über das Register für Ursprungsbezeichnungen und geografische Angaben nicht landwirtschaftlicher Erzeugnisse (GUB/GGA-Verordnung für nicht landwirtschaftliche Erzeugnisse) |  | 2017-01-01 | 2017-01-01 ([AS 2015 3669](https://fedlex.data.admin.ch/eli/oc/2015/612)) |
+| [232.112.3](232.112.3%20Verordnung%20%C3%BCber%20die%20Verwendung%20von%20schweizerischen%20Herkunftsangaben%20f%C3%BCr%20kosmetische%20Mittel.md) | Verordnung vom 23. November 2016 über die Verwendung von schweizerischen Herkunftsangaben für kosmetische Mittel |  | 2017-01-01 | 2017-01-01 ([AS 2016 4521](https://fedlex.data.admin.ch/eli/oc/2016/737)) |
 | [232.119](232.119%20Verordnung%20%C3%BCber%20die%20Ben%C3%BCtzung%20des%20Schweizer%20Namens%20f%C3%BCr%20Uhren.md) | Verordnung vom 23. Dezember 1971 über die Benützung des Schweizer Namens für Uhren |  | 1972-01-01 | 2017-01-01 ([AS 2016 2593](https://fedlex.data.admin.ch/eli/oc/2016/406)) |
 | [232.12](232.12%20Bundesgesetz%20%C3%BCber%20den%20Schutz%20von%20Design%20%28Designgesetz%2C%20DesG%29.md) | Bundesgesetz vom 5. Oktober 2001 über den Schutz von Design (Designgesetz, DesG) | DesG | 2002-07-01 | 2017-01-01 ([AS 2015 3631](https://fedlex.data.admin.ch/eli/oc/2015/609)) |
 | [232.121](232.121%20Verordnung%20%C3%BCber%20den%20Schutz%20von%20Design%20%28Designverordnung%2C%20DesV%29.md) | Verordnung vom 8. März 2002 über den Schutz von Design (Designverordnung, DesV) | DesV | 2002-07-01 | 2014-09-01 ([AS 2014 2051](https://fedlex.data.admin.ch/eli/oc/2014/354)) |
