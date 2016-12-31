@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Bereiche
 
@@ -18,7 +18,6 @@
 | [620.03](620.03%20Dekret%20%C3%BCber%20die%20Besondere%20Rechnung%20der%20kantonalen%20Aufsichtsstelle%20f%C3%BCr%20Datenschutz%20%28BRDD%29.md) | Dekret über die Besondere Rechnung der kantonalen Aufsichtsstelle für Datenschutz | BRDD | 2011-04-01 | 2014-06-01 |
 | [621.1](621.1%20Verordnung%20%C3%BCber%20die%20Steuerung%20von%20Finanzen%20und%20Leistungen%20%28FLV%29.md) | Verordnung über die Steuerung von Finanzen und Leistungen | FLV | 2006-01-01 | 2017-01-01 ([BE 16-076](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2945/pdf_file)) |
 | [621.11](621.11%20Verordnung%20%C3%BCber%20die%20Besondere%20Rechnung%20des%20Regierungsrates.md) | Verordnung über die Besondere Rechnung des Regierungsrates |  | 2005-01-01 | 2005-01-01 |
-| [621.15](621.15%20Verordnung%20%C3%BCber%20die%20Besondere%20Rechnung%20Psychiatrie%20%28BR%20PsyV%29.md) | Verordnung über die Besondere Rechnung Psychiatrie | BR PsyV | 2005-01-01 | 2005-01-01 |
 | [621.2](621.2%20Gesetz%20%C3%BCber%20den%20Fonds%20zur%20Deckung%20von%20Investitionsspitzen%20%28Investitionsfondsgesetz%2C%20InvFG%29.md) | Gesetz über den Fonds zur Deckung von Investitionsspitzen | Investitionsfondsgesetz, InvFG | 2010-04-01 | 2010-04-01 |
 | [621.3](621.3%20Gesetz%20%C3%BCber%20den%20SNB-Gewinnaussch%C3%BCttungsfonds%20%28SNBFG%29.md) | Gesetz über den SNB-Gewinnausschüttungsfonds | SNBFG | 2015-12-31 | 2015-12-31 |
 | [621.4](621.4%20Dekret%20%C3%BCber%20die%20Verwaltung%20von%20Geldhinterlagen%20und%20Wertsachen%20durch%20die%20Gerichte%2C%20Grundbuch%E2%80%A6.md) | Dekret über die Verwaltung von Geldhinterlagen und Wertsachen durch die Gerichte, Grundbuch-, Betreibungs- und Konkursämter |  | 2001-01-01 | 2010-01-01 |
