@@ -4,7 +4,7 @@ nr: "VIII D/13/2"
 title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 short: "Kantonale Ergänzungsleistungsverordnung, KELV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.13.2"
-version_date: "2016-01-01"
+version_date: "2017-01-01"
 type: "Verordnung"
 adopted: "2007-11-27"
 in_force_since: "1990-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Ergänzungsleistungsverordnung, ELV)
 
-Vom 27.11.2007 (Stand 01.01.2016)
+Vom 27.11.2007 (Stand 01.01.2017)
 
 Der Regierungsrat,
 
@@ -29,7 +29,7 @@ verordnet:
 
 ### Art. 1 Begrenzung der Kosten stationärer Betreuung <a id="art-1"></a>
 
-<sup>1</sup> Bei Aufenthalt in einem Alters- oder Pflegeheim gelangen höchstens die Ansätze gemäss Anhang 1 zur Anrechnung.
+<sup>1</sup> Bei Aufenthalt in einem Alters- und Pflegeheim gelangen höchstens die Ansätze gemäss Anhang 1 zur Anrechnung.
 
 <sup>2</sup> Bei Aufenthalt von Kindern und Jugendlichen in Pflegefamilien oder Pflegeplätzen gelangen inner- sowie ausserkantonal höchstens die Tagestaxen gemäss Anhang 1 zur Anrechnung.
 
@@ -226,6 +226,12 @@ verordnet:
 ### Art. 21 <a id="art-21"></a>
 
 <sup>1</sup> Die Ausgleichskasse Glarus erlässt die erforderlichen administrativen Weisungen.
+
+### Art. 21a Bekanntgabe von Daten und Amtshilfe <a id="art-21a"></a>
+
+<sup>1</sup> Die Einwohnerkontrollen der Gemeinden des Kantons Glarus teilen der Ausgleichskasse Glarus zur Erfüllung ihrer Aufgaben die notwendigen Mutationen von Personendaten mit. Die Mitteilungen erfolgen kostenlos, wöchentlich und in Listenform.
+
+<sup>2</sup> Die Ausgleichskasse Glarus übermittelt den Gemeinden des Kantons Glarus auf schriftliche Anfrage jeweils kostenlos eine Abschrift der EL-Verfügungen von Personen mit ungedeckten Heimkosten.
 
 ## 4. Schlussbestimmungen
 
