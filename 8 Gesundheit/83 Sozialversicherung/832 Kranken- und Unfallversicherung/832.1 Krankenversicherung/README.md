@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -28,7 +28,6 @@
 | [832.112.31](832.112.31%20Verordnung%20des%20EDI%20%C3%BCber%20Leistungen%20in%20der%20obligatorischen%E2%80%A6%20%28Krankenpflege-Leistungsverordnung%2C%20KLV%29.md) | Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) | KLV | 1996-01-01 | 2017-01-01 ([AS 2015 2197](https://fedlex.data.admin.ch/eli/oc/2015/406)) |
 | [832.112.4](832.112.4%20Verordnung%20%C3%BCber%20den%20Bundesbeitrag%20zur%20Pr%C3%A4mienverbilligung%20in%20der%20Krankenversicherung%20%28VPVK%29.md) | Verordnung vom 7. November 2007 über den Bundesbeitrag zur Prämienverbilligung in der Krankenversicherung (VPVK) | VPVK | 2008-01-01 | 2016-01-01 ([AS 2015 5165](https://fedlex.data.admin.ch/eli/oc/2015/840)) |
 | [832.112.5](832.112.5%20Verordnung%20%C3%BCber%20die%20Pr%C3%A4mienverbilligung%20in%20der%20Krankenversicherung%20f%C3%BCr%20Rentner%E2%80%A6%20%28VPVKEG%29.md) | Verordnung über die Prämienverbilligung in der Krankenversicherung für Rentner und Rentnerinnen, die in einem Mitgliedstaat der Europäischen Gemeinschaft, in Island oder Norwegen wohnen (VPVKEG) | VPVKEG | 2002-06-01 | 2012-01-01 ([AS 2011 3527](https://fedlex.data.admin.ch/eli/oc/2011/477)) |
-| [832.112.51](832.112.51%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Preisniveauindizes%20und%20die%20Durchschnittspr%C3%A4mien%202016%20f%C3%BCr%20den%20Anspruch%E2%80%A6%20%282015%29.md) | Verordnung des EDI vom 24. November 2015 über die Preisniveauindizes und die Durchschnittsprämien 2016 für den Anspruch auf Prämienverbilligung in der Europäischen Union, in Island und in Norwegen |  | 2016-01-01 | - |
 | [832.112.51](832.112.51%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Preisniveauindizes%20und%20die%20Durchschnittspr%C3%A4mien%202017%20f%C3%BCr%20den%20Anspruch%E2%80%A6.md) | Verordnung des EDI vom 30. November 2016 über die Preisniveauindizes und die Durchschnittsprämien 2017 für den Anspruch auf Prämienverbilligung in der Europäischen Union, in Island und in Norwegen |  | 2017-01-01 | 2017-01-01 ([AS 2016 4937](https://fedlex.data.admin.ch/eli/oc/2016/794)) |
 | [832.12](832.12%20Bundesgesetz%20betreffend%20die%20Aufsicht%20%C3%BCber%20die%20soziale%20Krankenversicherung%E2%80%A6.md) | Bundesgesetz vom 26. September 2014 betreffend die Aufsicht über die soziale Krankenversicherung (Krankenversicherungsaufsichtsgesetz, KVAG) | KVAG | 2016-01-01 | 2017-01-01 ([AS 2015 5137](https://fedlex.data.admin.ch/eli/oc/2015/839)) |
 | [832.121](832.121%20Verordnung%20betreffend%20die%20Aufsicht%20%C3%BCber%20die%20soziale%20Krankenversicherung%E2%80%A6.md) | Verordnung vom 18. November 2015 betreffend die Aufsicht über die soziale Krankenversicherung (Krankenversicherungsaufsichtsverordnung, KVAV) | KVAV | 2016-01-01 | 2016-01-01 ([AS 2015 5165](https://fedlex.data.admin.ch/eli/oc/2015/840)) |
