@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [115.1](115.1%20Gesetz%20%C3%BCber%20die%20wirkungsorientierte%20Verwaltungsf%C3%BChrung%20%28WoV-G%29.md) | Gesetz über die wirkungsorientierte Verwaltungsführung | WoV-G | 2004-07-01 | 2015-01-01 |
+| [115.1](115.1%20Gesetz%20%C3%BCber%20die%20wirkungsorientierte%20Verwaltungsf%C3%BChrung%20%28WoV-G%29.md) | Gesetz über die wirkungsorientierte Verwaltungsführung | WoV-G | 2004-07-01 | 2017-01-01 ([SO GS 2016, 17](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1127/pdf_file)) |
 | [115.11](115.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20wirkungsorientierte%20Verwaltungsf%C3%BChrung%20%28WoV-VO%29.md) | Verordnung zum Gesetz über die wirkungsorientierte Verwaltungsführung | WoV-VO | 2004-07-01 | 2015-07-01 ([SO GS 2015, 12](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1054/pdf_file)) |
