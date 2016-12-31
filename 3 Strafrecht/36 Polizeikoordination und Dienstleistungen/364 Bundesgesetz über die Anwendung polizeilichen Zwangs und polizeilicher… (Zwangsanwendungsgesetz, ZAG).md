@@ -3,8 +3,8 @@ sr: "364"
 title: "Bundesgesetz vom 20. März 2008 über die Anwendung polizeilichen Zwangs und polizeilicher Massnahmen im Zuständigkeitsbereich des Bundes (Zwangsanwendungsgesetz, ZAG)"
 short: "ZAG"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/759"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/759/20110101/de"
-version_date: "2011-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/759/20170101/de"
+version_date: "2017-01-01"
 type: "Bundesgesetz"
 adopted: "2008-03-20"
 in_force_since: "2009-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Zwangsanwendungsgesetz, ZAG)
 
-vom 20. März 2008 (Stand am 1. Januar 2011)
+vom 20. März 2008 (Stand am 1. Januar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -101,9 +101,8 @@ Personen, die zur Anwendung polizeilichen Zwangs und polizeilicher Massnahmen ei
 
 Grundsätze
 
-<sup>1</sup> Polizeilicher Zwang und polizeiliche Massnahmen dürfen nur zur Aufrechterhaltung oder Herstellung eines rechtmässigen Zustandes  angewendet werden, insbesondere:
+<sup>1</sup> Polizeilicher Zwang und polizeiliche Massnahmen dürfen nur zur Aufrechterhaltung oder Herstellung eines rechtmässigen Zustandes  angewendet werden, insbesondere: a. zur Abwehr einer Gefahr;
 
-- a. zur Abwehr einer Gefahr;
 - b. zum Schutz von Behörden, Gebäuden und Einrichtungen des Bundes;
 - c. zur Durchführung des Transportes von Personen, die Freiheitsbeschränkungen unterstehen;
 - d. zur Verhinderung der Flucht von Personen, die Freiheitsbeschränkungen unterstehen;
@@ -300,7 +299,9 @@ Begleitpersonen
 
 <sup>2</sup> Während des Fluges unterstehen die rückzuführenden Personen und die Begleitpersonen der Bordgewalt des Kommandanten oder der Kommandantin des Luftfahrzeugs.
 
-## 7. Abschnitt: Aus- und Weiterbildung
+## 7. Abschnitt: Aus- und Weiterbildung[^7_abschnitt_aus_und_weiterbildung5-1]
+
+[^7_abschnitt_aus_und_weiterbildung5-1]: Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017, betrifft nur den italienischen Text (AS 2016 689; BBl 2013 3729). 
 
 ### Art. 29 <a id="art-29"></a>
 
