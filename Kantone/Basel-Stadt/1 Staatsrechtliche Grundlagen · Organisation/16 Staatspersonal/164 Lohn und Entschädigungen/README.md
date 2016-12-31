@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [164.170](164.170%20Verordnung%20betreffend%20ad%20personam-Einreihung%20und%20ad%20personam-Einstufung%20%28ad%20personam-Verordnung%29.md) | Verordnung betreffend ad personam-Einreihung und ad personam-Einstufung | ad personam-Verordnung | 2001-12-23 | 2009-09-20 |
 | [164.180](164.180%20Verordnung%20betreffend%20Wahl%20und%20Organisation%20der%20Begutachtungskommission%20%28BKV%29.md) | Verordnung betreffend Wahl und Organisation der Begutachtungskommission | BKV | 2001-12-23 | 2009-07-01 |
 | [164.200](164.200%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20von%20Anerkennungspr%C3%A4mien%E2%80%A6%20%28Anerkennungspr%C3%A4mien-Verordnung%29.md) | Verordnung über die Ausrichtung von Anerkennungsprämien an die Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt | Anerkennungsprämien-Verordnung | 1999-12-09 | 2017-01-01 ([BS 2016-073](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/229/pdf_file)) |
+| [164.250](164.250%20Verordnung%20%C3%BCber%20das%20Dienstaltersgeschenk%20gem%C3%A4ss%20%C2%A7%2023%20Lohngesetz%20%28Dienstaltersgeschenkverordnung%2C%20DAGV%29.md) | Verordnung über das Dienstaltersgeschenk gemäss § 23 Lohngesetz | Dienstaltersgeschenkverordnung, DAGV | 2017-01-01 | 2017-01-01 ([BS 2016-120](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/271/pdf_file)) |
 | [164.340](164.340%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20von%20Unterhaltszulagen%20an%20die%20Mitarbeiterinnen%20und%20Mitarbeiter%E2%80%A6.md) | Verordnung über die Ausrichtung von Unterhaltszulagen an die Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt |  | 2005-01-01 | 2011-01-01 |
 | [164.360](164.360%20Verordnung%20betreffend%20Anwendbarkeit%20des%20Lohngesetzes%20auf%20nicht%20definitiv%20Besch%C3%A4ftigte%20oder%20nur%E2%80%A6.md) | Verordnung betreffend Anwendbarkeit des Lohngesetzes auf nicht definitiv Beschäftigte oder nur nebenamtlich im Staatsdienst tätige Mitarbeiterinnen und Mitarbeiter |  | 1995-07-23 | 1995-07-23 |
 | [164.410](164.410%20Verordnung%20betreffend%20Zulagen%20gem%C3%A4ss%20%C2%A7%2015a%20Lohngesetz%20%28Zulagenverordnung%29.md) | Verordnung betreffend Zulagen gemäss § 15a Lohngesetz | Zulagenverordnung | 2014-01-01 | 2014-01-01 |
