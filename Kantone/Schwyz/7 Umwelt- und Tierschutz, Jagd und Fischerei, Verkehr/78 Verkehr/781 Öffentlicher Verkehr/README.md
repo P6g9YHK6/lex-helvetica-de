@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [781.100](781.100%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20des%20%C3%B6ffentlichen%20Verkehrs%20%28G%C3%B6V%29.md) | Gesetz über die Förderung des öffentlichen Verkehrs | GöV | 1988-09-01 | 2014-01-01 |
+| [781.100](781.100%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20des%20%C3%B6ffentlichen%20Verkehrs%20%28G%C3%B6V%29.md) | Gesetz über die Förderung des öffentlichen Verkehrs | GöV | 1988-09-01 | 2017-01-01 |
 | [781.211](781.211%20Vollzugsverordnung%20zur%20Verordnung%20%C3%BCber%20die%20Personenbef%C3%B6rderung.md) | Vollzugsverordnung zur Verordnung über die Personenbeförderung |  | 2000-01-01 | 2014-01-01 |
 | [781.310](781.310%20Kantonsratsbeschluss%20betreffend%20die%20Beteiligung%20des%20Kantons%20Schwyz%20am%20Darlehen%E2%80%A6.md) | Kantonsratsbeschluss betreffend die Beteiligung des Kantons Schwyz am Darlehen für die Elektrifikation der Schweizerischen Südostbahn |  | 1937-11-28 | 1937-11-28 |
 | [781.310.1](781.310.1%20Vereinbarung%20betreffend%20Gew%C3%A4hrung%20eines%20Elektrifikationsdarlehens%20an%20die%20Schweizerische%20S%C3%BCdostbahn.md) | Vereinbarung betreffend Gewährung eines Elektrifikationsdarlehens an die Schweizerische Südostbahn |  | 1938-07-05 | 1938-07-05 |
