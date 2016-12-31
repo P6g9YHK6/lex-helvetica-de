@@ -12,7 +12,7 @@
 | [910.100](910.100%20Verordnung%20%C3%BCber%20die%20Landwirtschaft%20und%20die%20Entwicklung%20des%20l%C3%A4ndlichen%20Raumes%20%28kVLw%29.md) | Verordnung über die Landwirtschaft und die Entwicklung des ländlichen Raumes | kVLw | 1999-01-01 | 2017-01-01 |
 | [910.105](910.105%20Beschluss%20betreffend%20die%20Entsch%C3%A4digungen%20an%20die%20Mitglieder%20der%20kantonalen%20Rekurskommission%E2%80%A6.md) | Beschluss betreffend die Entschädigungen an die Mitglieder der kantonalen Rekurskommission für den Bereich Landwirtschaft und Landumlegung |  | 2008-01-01 | 2013-06-01 |
 | [916.120](916.120%20Dekret%20%C3%BCber%20die%20Blockierung-Finanzierung%20im%20Walliser%20Weinbau.md) | Dekret über die Blockierung-Finanzierung im Walliser Weinbau |  | 2013-10-11 | 2013-10-11 |
-| [916.142](916.142%20Verordnung%20%C3%BCber%20den%20Rebbau%20und%20den%20Wein%20%28VRW%29.md) | Verordnung über den Rebbau und den Wein | VRW | 2004-05-01 | 2014-07-01 |
+| [916.142](916.142%20Verordnung%20%C3%BCber%20den%20Rebbau%20und%20den%20Wein%20%28VRW%29.md) | Verordnung über den Rebbau und den Wein | VRW | 2004-05-01 | 2017-01-01 |
 | [916.148](916.148%20Verordnung%20%C3%BCber%20die%20Echtheit%20der%20Walliser%20Rebpflanzen.md) | Verordnung über die Echtheit der Walliser Rebpflanzen |  | 1999-09-01 | 1999-09-01 |
 | [916.340](916.340%20Verordnung%20%C3%BCber%20die%20Haltung%20und%20die%20Schlachtung%20von%20Tieren.md) | Verordnung über die Haltung und die Schlachtung von Tieren |  | 2005-06-01 | 2005-06-01 |
 | [916.4](916.4%20Ausf%C3%BChrungsgesetz%20zum%20eidgen%C3%B6ssischen%20Tierseuchengesetz.md) | Ausführungsgesetz zum eidgenössischen Tierseuchengesetz |  | 2009-01-01 | 2009-01-01 |
