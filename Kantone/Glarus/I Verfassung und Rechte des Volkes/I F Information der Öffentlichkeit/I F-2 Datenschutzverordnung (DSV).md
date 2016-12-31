@@ -2,9 +2,9 @@
 canton: "GL"
 nr: "I F/2"
 title: "Datenschutzverordnung"
-short: "VIDAG"
+short: "DSV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/I-F.2"
-version_date: "2014-09-01"
+version_date: "2017-01-01"
 type: "Verordnung"
 adopted: "2022-11-08"
 in_force_since: "2003-07-01"
@@ -13,7 +13,9 @@ source_format: "lexwork"
 
 # Datenschutzverordnung
 
-Vom 20.05.2003 (Stand 01.09.2014)
+(DSV)
+
+Vom 20.05.2003 (Stand 01.01.2017)
 
 Der Regierungsrat,
 
@@ -114,15 +116,22 @@ beschliesst:
 
 ### Art. 12a Register <a id="art-12a"></a>
 
-<sup>1</sup>
+<sup>1</sup> Die Aufsichtsstelle holt mindestens ein Mal pro Jahr Angaben über wesentliche Änderungen bei den von den öffentlichen Organen geführten Registern ein und führt das zentrale öffentliche Register nach.
 
 ### Art. 13 Videoüberwachung <a id="art-13"></a>
 
-<sup>1</sup> Die durch öffentliche Organe veranlasste präventiv-beobachtende Videoüberwachung ist zulässig zur Erreichung eines in einem erheblichen öffentlichen Interesse begründeten Zweckes, namentlich zum Schutz von Polizeigütern, sowie unter Beachtung der allgemein für die Bearbeitung von Personendaten geltenden Grundsätze.
+<sup>1</sup> Die Videoüberwachung ist sachlich, räumlich und zeitlich auf das zum Erreichen des konkreten Zwecks Erforderliche zu beschränken.
 
-<sup>2</sup> Die aufgenommenen Bilder sind innert Wochenfrist zu vernichten, soweit sie nicht für den Überwachungszweck ausgewertet und aufbewahrt werden müssen.
+<sup>2</sup> Die Aufsichtsstelle führt ein öffentlich zugängliches Verzeichnis von Videoüberwachungen.
 
-<sup>3</sup> Die polizeiliche Videoüberwachung zur Beschattung einer tatverdächtigen Person richtet sich nach den strafprozessualen Vorschriften.
+<sup>3</sup> Das Verzeichnis gibt insbesondere Auskunft über:
+
+- a. den überwachten Ort;
+- b. den Überwachungszweck;
+- c. die Art der Überwachung;
+- d. den Überwachungsperimeter;
+- e. die Anzahl eingesetzter Kameras;
+- f. das für die Überwachung verantwortliche Organ.
 
 ### Art. 14 Aufbewahrungsfristen <a id="art-14"></a>
 
@@ -163,3 +172,13 @@ SBE VIII/8 467
 | 03.07.2014 | 01.09.2014 | Art. 11 Abs. 3 | geändert | SBE 2014 54 |
 | 03.07.2014 | 01.09.2014 | Art. 12a | eingefügt | SBE 2014 54 |
 | 03.07.2014 | 01.09.2014 | Art. 15 Abs. 2 | geändert | SBE 2014 54 |
+| 30.08.2016 | 01.01.2017 | Erlasstitel | geändert | SBE 2016 23 |
+| 30.08.2016 | 01.01.2017 | Art. 13 Abs. 1 | geändert | SBE 2016 23 |
+| 30.08.2016 | 01.01.2017 | Art. 13 Abs. 2 | geändert | SBE 2016 23 |
+| 30.08.2016 | 01.01.2017 | Art. 13 Abs. 3 | geändert | SBE 2016 23 |
+| 30.08.2016 | 01.01.2017 | Art. 13 Abs. 3, a. | eingefügt | SBE 2016 23 |
+| 30.08.2016 | 01.01.2017 | Art. 13 Abs. 3, b. | eingefügt | SBE 2016 23 |
+| 30.08.2016 | 01.01.2017 | Art. 13 Abs. 3, c. | eingefügt | SBE 2016 23 |
+| 30.08.2016 | 01.01.2017 | Art. 13 Abs. 3, d. | eingefügt | SBE 2016 23 |
+| 30.08.2016 | 01.01.2017 | Art. 13 Abs. 3, e. | eingefügt | SBE 2016 23 |
+| 30.08.2016 | 01.01.2017 | Art. 13 Abs. 3, f. | eingefügt | SBE 2016 23 |
