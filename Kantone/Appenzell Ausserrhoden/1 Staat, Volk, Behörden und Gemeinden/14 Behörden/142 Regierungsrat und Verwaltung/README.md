@@ -15,4 +15,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [142.3](142.3%20Gesetz%20%C3%BCber%20eGovernment%20und%20Informatik%20%28eGovG%29.md) | Gesetz über eGovernment und Informatik | eGovG | 2013-01-01 | 2013-01-01 |
+| [142.3](142.3%20Gesetz%20%C3%BCber%20eGovernment%20und%20Informatik%20%28eGovG%29.md) | Gesetz über eGovernment und Informatik | eGovG | 2013-01-01 | 2017-01-01 |
