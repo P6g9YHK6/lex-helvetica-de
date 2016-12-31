@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [320.1](320.1%20Gesetz%20%C3%BCber%20die%20Spitalplanung%20und%20-finanzierung%20%28SPFG%29.md) | Gesetz über die Spitalplanung und -finanzierung | SPFG | 2012-01-01 | 2017-01-01 ([SG 2016-091](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1677/pdf_file)) |
 | [320.2](320.2%20Gesetz%20%C3%BCber%20den%20Spitalverbund%20%28GSV%29.md) | Gesetz über den Spitalverbund | GSV | 2006-01-01 | 2017-01-01 ([SG 2016-077](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1663/pdf_file)) |
 | [320.20](320.20%20Grossratsbeschluss%20%C3%BCber%20die%20Schaffung%20von%20Spitalverbunden.md) | Grossratsbeschluss über die Schaffung von Spitalverbunden |  | 2003-01-01 | 2004-01-08 |
+| [320.201](320.201%20Kantonsratsbeschluss%20%C3%BCber%20die%20%C3%9Cbertragung%20der%20Spitalimmobilien.md) | Kantonsratsbeschluss über die Übertragung der Spitalimmobilien |  | 2017-01-01 | 2017-01-01 ([SG 2017-005](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1691/pdf_file)) |
 | [320.21](320.21%20Kantonsratsbeschluss%20%C3%BCber%20die%20%C3%9Cberf%C3%BChrung%20des%20Spitals%20Flawil%20in%20die%20Spitalregion%20St.Gallen%20Rorschach.md) | Kantonsratsbeschluss über die Überführung des Spitals Flawil in die Spitalregion St.Gallen Rorschach |  | 2006-01-01 | 2006-01-01 |
 | [320.22](320.22%20Gesetz%20%C3%BCber%20das%20Zentrum%20f%C3%BCr%20Labormedizin%20%28GZL%29.md) | Gesetz über das Zentrum für Labormedizin | GZL | 2011-01-01 | 2016-06-01 ([SG 2016-048](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1634/pdf_file)) |
 | [320.220](320.220%20Statut%20des%20Zentrums%20f%C3%BCr%20Labormedizin%20%28SZL%29.md) | Statut des Zentrums für Labormedizin | SZL | 2011-01-01 | 2011-01-01 |
