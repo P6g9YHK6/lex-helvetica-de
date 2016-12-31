@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [231.110](231.110%20Justizgesetz%20%28JG%29.md) | Justizgesetz | JG | 2006-01-01 | 2016-01-01 |
+| [231.110](231.110%20Justizgesetz%20%28JG%29.md) | Justizgesetz | JG | 2006-01-01 | 2017-01-01 |
