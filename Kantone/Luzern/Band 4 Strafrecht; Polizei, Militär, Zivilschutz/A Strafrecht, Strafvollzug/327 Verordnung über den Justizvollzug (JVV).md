@@ -4,7 +4,7 @@ nr: "327"
 title: "Verordnung über den Justizvollzug"
 short: "JVV"
 link: "https://srl.lu.ch/app/de/texts_of_law/327"
-version_date: "2016-07-01"
+version_date: "2017-01-01"
 type: "Verordnung"
 adopted: "2016-03-24"
 in_force_since: "1975-05-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (JVV)
 
-vom 24.03.2016 (Stand 01.07.2016)
+vom 24.03.2016 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -57,10 +57,13 @@ beschliesst:
 
 <sup>4</sup> Sie entscheidet auf Antrag des Arztes oder der Ärztin über die Anordnung der Zwangsmedikation nach § 36 JVG oder der Zwangsernährung nach § 39 JVG.
 
-<sup>5</sup> 5 Sie schliesst mit privaten Vollzugseinrichtungen, denen die Bewilligung zum Vollzug von Strafen und Massnahmen erteilt worden ist, Leistungsvereinbarungen im Sinn von § 20i des Gesetzes über die Steuerung der Finanzen und Leistungen vom 13. September 2010 (FLG)[^art_3-2] ab.
+<sup>5</sup> Sie schliesst mit privaten Vollzugseinrichtungen, denen die Bewilligung zum Vollzug von Strafen und Massnahmen erteilt worden ist, Leistungsvereinbarungen im Sinn von § 20i des Gesetzes über die Steuerung der Finanzen und Leistungen vom 13. September 2010 (FLG)[^art_3-2] ab.
+
+<sup>6</sup> Sie ist die kantonale Koordinationsstelle nach dem Bundesgesetz zum Internationalen Übereinkommen zum Schutz aller Personen vor dem Verschwindenlassen vom 18. Dezember 2015[^art_3-3].
 
 [^art_3-1]: SR [311.0](https://db.clex.ch/link/Bund/311.0/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_3-2]: SRL Nr. [600](https://srl.lu.ch/data/600/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_3-3]: SR [150.2](https://db.clex.ch/link/Bund/150.2/de)
 
 ### § 4 Aufgabenbereich des Vollzugs- und Bewährungsdienstes <a id="art-4"></a>
 
