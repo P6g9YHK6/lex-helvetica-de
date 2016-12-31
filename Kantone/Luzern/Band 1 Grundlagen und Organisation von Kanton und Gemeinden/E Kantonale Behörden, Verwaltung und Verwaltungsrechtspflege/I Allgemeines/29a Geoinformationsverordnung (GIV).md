@@ -4,7 +4,7 @@ nr: "29a"
 title: "Geoinformationsverordnung"
 short: "GIV"
 link: "https://srl.lu.ch/app/de/texts_of_law/29a"
-version_date: "2014-01-01"
+version_date: "2017-01-01"
 type: "Verordnung"
 adopted: "2004-02-13"
 in_force_since: "2004-04-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Geoinformationsverordnung
 
-vom 13.02.2004 (Stand 01.01.2014)
+vom 13.02.2004 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -415,7 +415,7 @@ beschliesst:
 
 #### § 43 Zuschläge für die Vermessungsaufwendungen <a id="art-43"></a>
 
-<sup>1</sup> Der Zuschlag für die Aufwendungen der amtlichen Vermessung gemäss § 35 Absatz 4 beträgt pauschal 15 Prozent der Kosten für die laufende Nachführung.
+<sup>1</sup> Der Zuschlag für die Aufwendungen der amtlichen Vermessung gemäss § 35 Absatz 4 beträgt pauschal 20 Prozent der Kosten für die laufende Nachführung.
 
 <sup>2</sup> Er wird durch die Nachführungsgeometerinnen und -geometer zusammen mit den Entschädigungen für die Kosten der laufenden Nachführung erhoben.
 
@@ -565,4 +565,4 @@ G 2004 54
 
 ## Anhänge
 
-- [Anhang 1: Nachführungskreise / Bearbeitungsgebühren](https://srl.lu.ch/api/annex_document_dictionaries/30)
+- [Anhang 1: Nachführungskreise / Bearbeitungsgebühren](https://srl.lu.ch/api/annex_document_dictionaries/655)
