@@ -17,4 +17,4 @@
 |---|---|---|---|---|
 | [712.14](712.14%20Verordnung%20%C3%BCber%20den%20Abwasser-%20und%20Altlastenfonds.md) | Verordnung über den Abwasser- und Altlastenfonds |  | 2001-01-01 | 2010-09-01 |
 | [712.15](712.15%20Gesetz%20%C3%BCber%20Wasser%2C%20Boden%20und%20Abfall%20%28GWBA%29.md) | Gesetz über Wasser, Boden und Abfall | GWBA | 2010-01-01 | 2010-01-01 ([SO GS 104, 177](https://bgs.so.ch/api/de/change_documents/file_dictionaries/677/pdf_file)) |
-| [712.16](712.16%20Verordnung%20%C3%BCber%20Wasser%2C%20Boden%20und%20Abfall%20%28VWBA%29.md) | Verordnung über Wasser, Boden und Abfall | VWBA | 2010-01-01 | 2010-10-01 |
+| [712.16](712.16%20Verordnung%20%C3%BCber%20Wasser%2C%20Boden%20und%20Abfall%20%28VWBA%29.md) | Verordnung über Wasser, Boden und Abfall | VWBA | 2010-01-01 | 2017-01-01 ([SO GS 2016, 33](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1138/pdf_file)) |
