@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
 
 ## Erlasse
 
@@ -27,6 +27,7 @@
 | [321.916.1](321.916.1%20Grossratsbeschluss%20%C3%BCber%20den%20Erwerb%20der%20Liegenschaft%20B%C3%B6schenm%C3%BChle%20und%20die%20Aufstockung%E2%80%A6.md) | Grossratsbeschluss über den Erwerb der Liegenschaft Böschenmühle und die Aufstockung der Parkierungsanlage für das Kantonsspital St.Gallen |  | 2002-06-21 | 2002-06-21 |
 | [321.916.2](321.916.2%20Kantonsratsbeschluss%20%C3%BCber%20die%20Erweiterung%20und%20Anpassung%20der%20Zentralen%20Notfallaufnahme%E2%80%A6.md) | Kantonsratsbeschluss über die Erweiterung und Anpassung der Zentralen Notfallaufnahme des Kantonsspitals St.Gallen |  | 2011-06-28 | 2011-06-28 |
 | [321.916.3](321.916.3%20Kantonsratsbeschluss%20%C3%BCber%20den%20Neubau%20der%20H%C3%A4user%2007A-07B%20des%20Kantonsspitals%20St.Gallen.md) | Kantonsratsbeschluss über den Neubau der Häuser 07A/07B des Kantonsspitals St.Gallen |  | 2014-12-01 | 2014-12-01 ([SG 2015-027](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1523/pdf_file)) |
+| [321.916.41](321.916.41%20Kantonsratsbeschluss%20%C3%BCber%20die%20Umsetzung%20der%20Erweiterung%20und%20Erneuerung%20des%20Hauses%2002%20am%E2%80%A6.md) | Kantonsratsbeschluss über die Umsetzung der Erweiterung und Erneuerung des Hauses 02 am Kantonsspital St.Gallen nach Übertragung der Spitalimmobilien |  | 2017-01-01 | 2017-01-01 |
 | [321.921.4](321.921.4%20Grossratsbeschluss%20%C3%BCber%20die%20bauliche%20Erneuerung%20des%20kantonalen%20Spitals%20Walenstadt.md) | Grossratsbeschluss über die bauliche Erneuerung des kantonalen Spitals Walenstadt |  | 1983-06-20 | 1983-06-20 |
 | [321.921.5](321.921.5%20Kantonsratsbeschluss%20%C3%BCber%20die%20Erweiterung%20der%20Notfallstation%20am%20Spital%20Walenstadt.md) | Kantonsratsbeschluss über die Erweiterung der Notfallstation am Spital Walenstadt |  | 2008-06-10 | 2008-06-10 |
 | [321.931.1](321.931.1%20Grossratsbeschluss%20%C3%BCber%20Ausbau%20und%20Erneuerung%20des%20kantonalen%20Spitals%20Flawil.md) | Grossratsbeschluss über Ausbau und Erneuerung des kantonalen Spitals Flawil |  | 1990-09-23 | 1990-09-23 |
