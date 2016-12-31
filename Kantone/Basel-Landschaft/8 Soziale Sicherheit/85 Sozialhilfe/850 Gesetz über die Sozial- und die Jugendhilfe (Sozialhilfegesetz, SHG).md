@@ -1,21 +1,21 @@
 ---
 canton: "BL"
 nr: "850"
-title: "Gesetz über die Sozial-, die Jugend- und die Behindertenhilfe"
+title: "Gesetz über die Sozial- und die Jugendhilfe"
 short: "Sozialhilfegesetz, SHG"
 link: "https://bl.clex.ch/app/de/texts_of_law/850"
-version_date: "2016-01-01"
+version_date: "2017-01-01"
 type: "Gesetz"
 adopted: "2001-06-21"
 in_force_since: "2006-01-01"
 source_format: "lexwork"
 ---
 
-# Gesetz über die Sozial-, die Jugend- und die Behindertenhilfe
+# Gesetz über die Sozial- und die Jugendhilfe
 
 (Sozialhilfegesetz, SHG)
 
-Vom 21.06.2001 (Stand 01.01.2016)
+Vom 21.06.2001 (Stand 01.01.2017)
 
 Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1, § 103, § 105 und § 107 Absatz 2 der Kantonsverfassung vom 17. Mai 1984[^preamble-1], beschliesst:
 
@@ -25,7 +25,7 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1, § 103, 
 
 ### § 1 Gegenstand <a id="art-1"></a>
 
-<sup>1</sup> Dieses Gesetz regelt die Sozialhilfe, die Jugendhilfe und die Behindertenhilfe von Kanton und Gemeinden.
+<sup>1</sup> Dieses Gesetz regelt die Sozialhilfe und die Jugendhilfe von Kanton und Gemeinden.
 
 <sup>2</sup> Es regelt insbesondere:
 
@@ -33,7 +33,7 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1, § 103, 
 - b. die Unterstützung von alkohol- oder drogenkranken Personen bei Therapien;
 - c. die Bevorschussung und die Vollstreckungshilfe für Unterhaltsbeiträge;
 - d. die Aufsicht über Heime;
-- e. die Hilfe an Kinder und Jugendliche sowie an behinderte Erwachsene.
+- e. die Hilfe an Kinder und Jugendliche.
 
 ### § 2 Aufgaben <a id="art-2"></a>
 
@@ -41,13 +41,13 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1, § 103, 
 
 <sup>2</sup> Die Jugendhilfe hat zur Aufgabe, die Unterbringung von Kindern und Jugendlichen, die nicht in ihren Familien leben können, zu gewährleisten.
 
-<sup>3</sup> Die Behindertenhilfe hat zur Aufgabe, die berufliche und soziale Eingliederung der Behinderten zu fördern.
+<sup>3</sup> …
 
 <sup>4</sup> Alle Massnahmen dieser Hilfen haben die Würde der Betroffenen zu respektieren.
 
 ### § 3 Zusammenarbeit <a id="art-3"></a>
 
-<sup>1</sup> Die Organe der Sozial-, der Jugend- und der Behindertenhilfe arbeiten mit den öffentlichen und privaten Sozialinstitutionen sowie mit den Institutionen der Sozialversicherungen zusammen.
+<sup>1</sup> Die Organe der Sozial- und der Jugendhilfe arbeiten mit den öffentlichen und privaten Sozialinstitutionen sowie mit den Institutionen der Sozialversicherungen zusammen.
 
 <sup>2</sup> Die Gemeinden können ihre Sozialhilfeaufgaben nach Massgabe des Gemeindegesetzes[^art_3-1] gemeinsam wahrnehmen.
 
@@ -331,21 +331,21 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1, § 103, 
 
 <sup>4</sup> Als bewilligungspflichtiges Heim für Erwachsene gilt jede privatrechtliche Institution oder Abteilung davon, die regelmässig Erwachsenen Pflege oder Betreuung tags- oder nachtsüber gewährt.
 
-<sup>5</sup> Für die Alters- und Pflegeheime gelten die speziellen Regelungen.
+<sup>5</sup> Für die Alters- und Pflegeheime sowie für die Heime für Personen mit Behinderung gelten die speziellen Regelungen.
 
-## 7 Jugend- und Behindertenhilfe
+## 7 Jugendhilfe
 
 ### 7.1 Heime, Pflegefamilien und Einrichtungen
 
-#### § 27 Kinder und Jugendliche, behinderte Erwachsene <a id="art-27"></a>
+#### § 27 Kinder und Jugendliche <a id="art-27"></a>
 
 <sup>1</sup> Der Kanton sorgt dafür, dass die nötigen Wohnheime für Kinder und Jugendliche zur Verfügung stehen.
 
 <sup>1<sup>bis</sup></sup> Er bietet bei der Aufnahme von Kindern und Jugendlichen in Pflegefamilien Beratung sowie Aus- und Weiterbildung an. Er kann diese Aufgabe Privaten übertragen sowie Beiträge an Einrichtungen für Pflegefamilien ausrichten.
 
-<sup>2</sup> Er sorgt dafür, dass die nötigen Heime und Einrichtungen für behinderte Erwachsene zur Verfügung stehen.
+<sup>2</sup> …
 
-<sup>3</sup> Der Regierungsrat ist zum endgültigen Abschluss von Staatsverträgen über Wohnheime für Kinder- und Jugendliche, über das Pflegekinderwesen sowie über Behinderteneinrichtungen ermächtigt.
+<sup>3</sup> Der Regierungsrat ist zum endgültigen Abschluss von Staatsverträgen über Wohnheime für Kinder und Jugendliche sowie über das Pflegekinderwesen ermächtigt.
 
 ### 7.2 Beiträge
 
@@ -372,13 +372,7 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1, § 103, 
 
 <sup>2</sup> Der Regierungsrat legt eine obere Beteiligungsgrenze fest.
 
-#### § 29 Behindertenhilfe <a id="art-29"></a>
-
-<sup>1</sup> Der Kanton gewährt behinderten Erwachsenen Beiträge an die Aufenthalts- und Betreuungskosten in anerkannten Heimen, sofern sie keine oder reduzierte Ergänzungsleistungen erhalten und ihre finanzielle Leistungskraft nicht ausreicht.
-
-<sup>1<sup>bis</sup></sup> Er kann die Beiträge, die er wegen eines Einkünfte- oder Vermögenswerteverzichts auszurichten hat, bei den Begünstigten zurückfordern. Der zulässige Umfang der Rückforderung nimmt in demjenigen Mass ab, wie die Bundesgesetzgebung über die Ergänzungsleistungen die Abnahme der Anrechnung von verzichteten Einkünften und Vermögenswerten regelt.
-
-<sup>2</sup> Er kann an anerkannte Werkstätten, Wohnheime und Tagesstätten gemäss der Bundesgesetzgebung über die Institutionen zur Förderung der Eingliederung von invaliden Personen sowie an andere, anerkannte Behinderteneinrichtungen Planungs-, Bau- und Betriebsbeiträge ausrichten.
+#### § 29 … <a id="art-29"></a>
 
 #### § 30 Anerkennung im Bereich der Jugendhilfe <a id="art-30"></a>
 
@@ -386,11 +380,7 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1, § 103, 
 
 <sup>2</sup> Die Anerkennung einer Pflegefamilie richtet sich nach einer abgestuften Fachlichkeit. Die Abstufungen sind massgebend für die Beitragshöhe.
 
-#### § 30a Anerkennung im Bereich der Behindertenhilfe <a id="art-30a"></a>
-
-<sup>1</sup> Die Anerkennung von Werkstätten, Wohnheimen und Tagesstätten für behinderte Erwachsene richtet sich nach der Bundesgesetzgebung über die Institutionen zur Förderung der Eingliederung von invaliden Personen.
-
-<sup>2</sup> Die Anerkennung anderer Einrichtungen für behinderte Erwachsene richtet sich nach dem Bedarf gemäss kantonaler und interkantonaler Bedarfsplanungen sowie nach der Fachlichkeit, dem Betrieb, dem Bau und der Wirtschaftlichkeit.
+#### § 30a … <a id="art-30a"></a>
 
 ## 8 Besondere Vollzugsbestimmungen
 
@@ -661,7 +651,7 @@ Fundstelle: GS 34.0143
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/9050)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/9052)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -800,3 +790,16 @@ Fundstelle: GS 34.0143
 | 10.09.2015 | 01.01.2016 | § 42 Abs. 3 | aufgehoben | GS 2015.071 |
 | 10.09.2015 | 01.01.2016 | § 42a | eingefügt | GS 2015.071 |
 | 10.09.2015 | 01.01.2016 | Anhang 1 | Inhalt geändert | GS 2015.071 |
+| 29.09.2016 | 01.01.2017 | Erlasstitel | geändert | GS 2016.071 |
+| 29.09.2016 | 01.01.2017 | § 1 Abs. 1 | geändert | GS 2016.071 |
+| 29.09.2016 | 01.01.2017 | § 1 Abs. 2, Bst. e. | geändert | GS 2016.071 |
+| 29.09.2016 | 01.01.2017 | § 2 Abs. 3 | aufgehoben | GS 2016.071 |
+| 29.09.2016 | 01.01.2017 | § 3 Abs. 1 | geändert | GS 2016.071 |
+| 29.09.2016 | 01.01.2017 | § 26 Abs. 5 | geändert | GS 2016.071 |
+| 29.09.2016 | 01.01.2017 | Titel 7 | geändert | GS 2016.071 |
+| 29.09.2016 | 01.01.2017 | § 27 | Titel geändert | GS 2016.071 |
+| 29.09.2016 | 01.01.2017 | § 27 Abs. 2 | aufgehoben | GS 2016.071 |
+| 29.09.2016 | 01.01.2017 | § 27 Abs. 3 | geändert | GS 2016.071 |
+| 29.09.2016 | 01.01.2017 | § 29 | aufgehoben | GS 2016.071 |
+| 29.09.2016 | 01.01.2017 | § 30a | aufgehoben | GS 2016.071 |
+| 29.09.2016 | 01.01.2017 | Anhang 1 | Inhalt geändert | GS 2016.071 |
