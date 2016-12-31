@@ -15,4 +15,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [RiE 730.150](RiE%20730.150%20Verzeichnis%20der%20Bebauungspl%C3%A4ne%20der%20Gemeinde%20Riehen.md) | Verzeichnis der Bebauungspläne der Gemeinde Riehen |  | 2007-09-24 | 2014-04-15 |
+| [RiE 730.150](RiE%20730.150%20Verzeichnis%20der%20Bebauungspl%C3%A4ne%20der%20Gemeinde%20Riehen.md) | Verzeichnis der Bebauungspläne der Gemeinde Riehen |  | 2007-09-24 | 2017-01-01 |
