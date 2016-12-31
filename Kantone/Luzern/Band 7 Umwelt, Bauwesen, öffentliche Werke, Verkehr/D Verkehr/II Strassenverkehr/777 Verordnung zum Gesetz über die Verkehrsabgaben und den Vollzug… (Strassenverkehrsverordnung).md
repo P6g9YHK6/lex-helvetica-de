@@ -4,7 +4,7 @@ nr: "777"
 title: "Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes"
 short: "Strassenverkehrsverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/777"
-version_date: "2014-01-01"
+version_date: "2017-01-01"
 type: "Verordnung"
 adopted: "1986-12-09"
 in_force_since: "2006-05-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Strassenverkehrsverordnung)
 
-vom 09.12.1986 (Stand 01.01.2014)
+vom 09.12.1986 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -65,11 +65,11 @@ beschliesst:
 
 <sup>2</sup> Für dreirädrige Motorfahrzeuge und Kleinmotorfahrzeuge bis 1 PS beträgt die Steuer Fr. 120.–; jede weitere PS beträgt Fr. 24.–.
 
-<sup>3</sup> Für Fahrräder und Motorfahrräder mit elektrischem Antrieb wird keine Steuer erhoben.
+<sup>3</sup> Für Fahrräder wird keine Steuer erhoben.
 
 ### § 4a Reduzierte Steuer <a id="art-4a"></a>
 
-<sup>1</sup> Die Verkehrssteuer nach § 13 des Gesetzes beträgt für Fahrzeuge mit Elektro-, Gas-, Wasserstoff-, Brennstoffzellen- oder Hybridantrieb 20 Prozent des tiefsten Steueransatzes der entsprechenden Fahrzeugart.
+<sup>1</sup> Die Verkehrssteuer für Fahrzeuge mit Elektro-, Gas-, Wasserstoff-, Brennstoffzellen- oder Hybridantrieb der Fahrzeugarten gemäss § 13 Absatz 1d und 1h des Gesetzes beträgt 80 Prozent des entsprechenden Steueransatzes.
 
 <sup>2</sup> Fahrzeughalter, welche die Steuervergünstigung beanspruchen, haben nachzuweisen, dass die Voraussetzungen erfüllt sind.
 
@@ -137,7 +137,13 @@ beschliesst:
 
 <sup>1</sup> Die Steuer wird nach den im nationalen Fahrzeugausweis eingetragenen Angaben berechnet.
 
-<sup>2</sup> 1000 cm³ Hubraum entsprechen 5,093 Steuer-PS. Bei Fahrzeugen mit Elektro- oder Solarantrieb entspricht die angegebene Dauerleistung des Motors in Kilowatt der Anzahl Steuer-PS.
+<sup>2</sup> 1000 cm³ Hubraum entsprechen 5,093 Steuer-PS.
+
+<sup>3</sup> Bei Personenwagen, Motorrädern, Kleinmotorfahrzeugen und dreirädrigen Motorfahrzeugen mit Elektro-, Gas-, Wasserstoff-, Brennstoffzellen- oder Hybridantrieb entspricht die Motorleistung in Kilowatt multipliziert mit einem Faktor der Anzahl Steuer-PS. Der Faktor beträgt:
+
+- a. für die ersten 75 kW · 0,075
+- b. für die nächsten 75 kW · 0,065
+- c. für die weiteren kW · 0,055
 
 ### § 8 Bezug <a id="art-8"></a>
 
@@ -177,35 +183,19 @@ beschliesst:
 
 <sup>2</sup> Irrtümlich bezahlte Verkehrssteuern, Abgaben und Gebühren kann der Pflichtige innert fünf Jahren zurückfordern.
 
-## 4 Medizinische und psychologische Untersuchungen
+## 4 Verkehrsmedizinische und verkehrspsychologische Untersuchungen
 
-### § 13 Zuständige Personen und Stellen <a id="art-13"></a>
+### § 13 <a id="art-13"></a>
 
-<sup>1</sup> Das Strassenverkehrsamt ernennt die Ärztinnen und Ärzte, die vertrauensärztliche Untersuchungen von Fahrzeugführerinnen und -führern vornehmen dürfen.
+<sup>1</sup> Die Liste der vom Strassenverkehrsamt anerkannten Stufenärztinnen und -ärzte sowie Verkehrspsychologinnen und -psychologen wird im Internet veröffentlicht.
 
-<sup>2</sup> Es bezeichnet die Stellen, die verkehrsmedizinische und verkehrspsychologische Eignungsuntersuchungen vornehmen dürfen.
+<sup>2</sup> Das Strassenverkehrsamt kann die anerkannten Stufenärztinnen und -ärzte sowie die anerkannten Verkehrspsychologinnen und -psychologen verpflichten, alle Informationen im Zusammenhang mit verkehrsmedizinischen Untersuchungsergebnissen und Abklärungen auf einer elektronischen Plattform mit dem Amt auszutauschen. Das Strassenverkehrsamt kann dafür eine angemessene Übergangsfrist festlegen.
 
-### § 14 Voraussetzungen <a id="art-14"></a>
+### § 14 … <a id="art-14"></a>
 
-<sup>1</sup> Zu Vertrauensärztinnen oder -ärzten können Personen ernannt werden, die mindestens folgende Voraussetzungen erfüllen:
+### § 14a … <a id="art-14a"></a>
 
-- a. Facharzttitel für Allgemeinmedizin oder Innere Medizin,
-- b. mehrjährige Berufserfahrung als Facharzt oder Fachärztin in der Allgemeinmedizin oder der Inneren Medizin,
-- c. Berufsausübungsbewilligung für den Kanton Luzern als Arzt oder Ärztin.
-
-### § 14a Bewerbungsverfahren <a id="art-14a"></a>
-
-<sup>1</sup> Wer sich als Vertrauensarzt oder -ärztin bewirbt, hat dem Strassenverkehrsamt ein schriftliches Gesuch mit Nachweisen über die Ausbildung, die bisherigen medizinischen Tätigkeiten und die Berufsausübungsbewilligung einzureichen.
-
-### § 14b Ernennung <a id="art-14b"></a>
-
-<sup>1</sup> Die Ernennung zum Vertrauensarzt oder zur Vertrauensärztin erfolgt durch Verfügung.
-
-<sup>2</sup> Das Amt ist auf fünf Jahre befristet. Es erneuert sich automatisch um jeweils fünf Jahre, sofern das Strassenverkehrsamt die Ernennung nicht widerruft.
-
-<sup>3</sup> Fällt eine Voraussetzung für die Ernennung nachträglich dahin, ist das Strassenverkehrsamt umgehend zu benachrichtigen.
-
-<sup>4</sup> Die Liste der Vertrauensärztinnen und -ärzte wird im Internet veröffentlicht.
+### § 14b … <a id="art-14b"></a>
 
 ## 5 Verkehrsunterricht
 
