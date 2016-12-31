@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2016-08-01"
+version_date: "2017-01-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalverordnung, PVO)
 
-vom 24.09.2002 (Stand 01.08.2016)
+vom 24.09.2002 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -916,8 +916,8 @@ G 2002 342
 
 ## Anhänge
 
-- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 3)](https://srl.lu.ch/api/annex_document_dictionaries/334)
-- [Anhang 2: Entlastungen an kantonalen Schulen (§ 80)](https://srl.lu.ch/api/annex_document_dictionaries/335)
+- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 3)](https://srl.lu.ch/api/annex_document_dictionaries/483)
+- [Anhang 2: Entlastungen an kantonalen Schulen (§ 80)](https://srl.lu.ch/api/annex_document_dictionaries/484)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -970,6 +970,7 @@ G 2002 342
 | 12.04.2016 | 01.08.2016 | § 78 Abs. 2 | geändert | G 2016 89 |
 | 14.04.2016 | 12.06.2016 | Anhang 1 | Inhalt geändert | G 2016 113 |
 | 24.05.2016 | 01.08.2016 | Anhang 2 | Inhalt geändert | G 2016 83 |
+| 24.05.2016 | 01.01.2017 | Anhang 2 | Inhalt geändert | G 2016 83 |
 | 05.07.2016 | 01.08.2016 | § 4 Abs. 1, e. | geändert | G 2016 118 |
 | 05.07.2016 | 01.08.2016 | § 4 Abs. 1, f. | geändert | G 2016 118 |
 | 05.07.2016 | 01.08.2016 | § 4 Abs. 1, g. | eingefügt | G 2016 118 |
