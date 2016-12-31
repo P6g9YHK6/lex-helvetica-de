@@ -3,8 +3,8 @@ sr: "455"
 title: "Tierschutzgesetz vom 16. Dezember 2005 (TSchG)"
 short: "TSchG"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20140501/de"
-version_date: "2014-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20170101/de"
+version_date: "2017-01-01"
 type: "Bundesgesetz"
 adopted: "2005-12-16"
 in_force_since: "2008-09-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (TSchG)
 
-vom 16. Dezember 2005 (Stand am 1. Mai 2014)
+vom 16. Dezember 2005 (Stand am 1. Januar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -260,7 +260,7 @@ die für einen Tierversuch verantwortlichen Personen liefern müssen. Er beachte
 dabei die überwiegenden schutzwürdigen privaten oder öffentlichen Interessen.
 
 [^art_20a-1]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2012 6279, 2013 3707; BBl 2011 7055). 
-[^art_20a-2]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen. 
+[^art_20a-2]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen. 
 
 ### 6a. Abschnitt:[^6a_abschnitt_26-1]
 
@@ -277,9 +277,11 @@ dabei die überwiegenden schutzwürdigen privaten oder öffentlichen Interessen.
 - a. Daten zu administrativen und strafrechtlichen Verfolgungen und Sanktionen; b. Daten zu Bewilligungen und zur Überwachung von Tierversuchen;
 - c. Daten zu Bewilligungen und zur Überwachung von Versuchstierhaltungen, -zuchten und -handlungen;
 - d. Daten zu Meldungen von belasteten Tierlinien oder -stämmen;
-- e. Daten zur Aus-, Weiter- und Fortbildung;
+- e.[^art_20b-1] Daten zur Aus- und Weiterbildung;
 - f. Daten, die zur Publikation der Tierversuchsstatistik erforderlich sind;
 - g. Daten, die zur Anwender- und Systemverwaltung erforderlich sind.
+
+[^art_20b-1]: Fassung gemäss Anhang Ziff. 20 des BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729). 
 
 ##### Art. 20c Zugriffsrechte <a id="art-20c"></a>
 
@@ -334,8 +336,7 @@ Der Bundesrat regelt:
 
 <sup>1</sup> Die zuständige Behörde kann das Halten oder die Zucht von Tieren, den Handel oder die berufsmässige Beschäftigung mit Tieren auf bestimmte oder unbestimmte Zeit den Personen verbieten:
 
-- a. die wegen wiederholter oder schwerer Zuwiderhandlung gegen Vorschriften dieses Gesetzes und seiner Ausführungserlasse oder gegen Verfügungen bestraft worden sind;
-- b. die aus anderen Gründen unfähig sind, Tiere zu halten oder zu züchten.
+- a. die wegen wiederholter oder schwerer Zuwiderhandlung gegen Vorschriften dieses Gesetzes und seiner Ausführungserlasse oder gegen Verfügungen bestraft worden sind; b. die aus anderen Gründen unfähig sind, Tiere zu halten oder zu züchten.
 
 <sup>2</sup> Ein solches von einem Kanton ausgesprochenes Verbot ist in der ganzen Schweiz gültig.
 
@@ -403,11 +404,11 @@ Widerhandlungen im Verkehr mit Tieren und Tierprodukten
 
 - a. die Vorschriften über die Tierhaltung missachtet;
 - b. Tiere vorschriftswidrig züchtet oder erzeugt;
-- c. vorschriftswidrig gentechnisch veränderte Tiere erzeugt, züchtet, hält, mit ihnen handelt oder sie verwendet;
-- d. Tiere vorschriftswidrig befördert;
+- c. vorschriftswidrig gentechnisch veränderte Tiere erzeugt, züchtet, hält, mit ihnen handelt oder sie verwendet; d. Tiere vorschriftswidrig befördert;
 - e. vorschriftswidrig Eingriffe am Tier oder Tierversuche vornimmt;
 - f. Tiere vorschriftswidrig schlachtet;
-- g. andere durch das Gesetz oder die Verordnung verbotene Handlungen an Tieren vornimmt; h.[^art_28-2] vorschriftswidrig gewerbsmässig mit Tieren handelt;
+- g. andere durch das Gesetz oder die Verordnung verbotene Handlungen an Tieren vornimmt;
+- h.[^art_28-2] vorschriftswidrig gewerbsmässig mit Tieren handelt;
 - i.[^art_28-3] vorschriftswidrig lebende Tiere zur Werbung verwendet.
 
 <sup>2</sup> Versuch, Gehilfenschaft und Anstiftung sind strafbar. Handelt die Täterin oder der Täter fahrlässig, so ist die Strafe Busse.[^art_28-4]
@@ -556,8 +557,9 @@ Die Oberaufsicht des Bundes über den Vollzug dieses Gesetzes durch die Kantone 
 
 <sup>1</sup> Sofern das Gesetz nichts anderes bestimmt, ist sein Vollzug gebührenfrei.
 
-<sup>2</sup> Die Kantone sind ermächtigt, Gebühren zu erheben für: a. Bewilligungen und Verfügungen;
+<sup>2</sup> Die Kantone sind ermächtigt, Gebühren zu erheben für:
 
+- a. Bewilligungen und Verfügungen;
 - b. Kontrollen, die zu Beanstandungen geführt haben;
 - c. besondere Dienstleistungen, die einen Aufwand verursacht haben, der über die übliche Amtstätigkeit hinausgeht.
 
@@ -611,6 +613,6 @@ Unabhängig davon, ob das Bundesgesetz vom 16. März 2012[^art_45a-2] über den 
 
 [^art_46-1]: Die Volksinitiative wurde zurückgezogen (siehe BBl 2006 355). 
 
-Datum des Inkrafttretens: 1. September 200866
+Datum des Inkrafttretens: 1. September 200867
 
-<sup>66</sup> BRB vom 23. April 2008 
+<sup>67</sup> BRB vom 23. April 2008 
