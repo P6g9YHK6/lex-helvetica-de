@@ -4,7 +4,7 @@ nr: "575a"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 short: "Stipendienverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/575a"
-version_date: "2016-04-01"
+version_date: "2017-01-01"
 type: "Verordnung"
 adopted: "2014-05-20"
 in_force_since: "2003-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Stipendienverordnung)
 
-vom 20.05.2014 (Stand 01.04.2016)
+vom 20.05.2014 (Stand 01.01.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -163,7 +163,7 @@ beschliesst:
 
 <sup>1</sup> Vom Differenzbetrag zwischen den finanziellen Mitteln und den anerkannten Ausgaben werden zur Berechnung der zumutbaren Elternleistung ein pauschaler und ein prozentualer Freibetrag abgezogen.
 
-<sup>2</sup> Der pauschale Freibetrag besteht aus einem Grundbetrag von 12500 Franken und einem Zuschlag von 2000 Franken für jedes unterhaltsberechtigte Kind. Werden für die Eltern zwei Familienbudgets erstellt, wird der pauschale Freibetrag je hälftig angerechnet.
+<sup>2</sup> Der pauschale Freibetrag besteht aus einem Grundbetrag von 10 400 Franken und einem Zuschlag von 2000 Franken für jedes unterhaltsberechtigte Kind. Werden für die Eltern zwei Familienbudgets erstellt, wird der pauschale Freibetrag je hälftig angerechnet.
 
 <sup>3</sup> Nach Abzug des pauschalen Freibetrags wird der absolute Betrag des Restbetrags um 25 Prozent reduziert.
 
@@ -301,6 +301,12 @@ beschliesst:
 <sup>1</sup> Die Verordnung zum Stipendiengesetz vom 25. März 2003[^art_32-1] wird aufgehoben.
 
 [^art_32-1]: G 2003 46 (SRL Nr. 575a)
+
+### § 32a Übergangsbestimmung der Änderung vom 20. Dezember 2016 <a id="art-32a"></a>
+
+<sup>1</sup> Für am 1. Januar 2017 hängige Gesuche gelten die Bestimmungen dieser Verordnung in der Fassung vom 1. April 2016[^art_32a-1].
+
+[^art_32a-1]: SRL Nr. [575a](https://srl.lu.ch/data/575a/de), Fassung in Kraft seit dem 1. April 2016 (G 2016 18)
 
 ### § 33 Inkrafttreten <a id="art-33"></a>
 
