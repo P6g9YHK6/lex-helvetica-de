@@ -4,7 +4,7 @@ nr: "I F/2"
 title: "Verordnung zum Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen"
 short: "VIDAG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/I-F.2"
-version_date: "2014-09-01"
+version_date: "2017-01-01"
 type: "Verordnung"
 adopted: "2022-11-08"
 in_force_since: "2003-07-01"
@@ -13,7 +13,9 @@ source_format: "lexwork"
 
 # Datenschutzverordnung
 
-Vom 20.05.2003 (Stand 01.09.2014)
+(DSV)
+
+Vom 20.05.2003 (Stand 01.01.2017)
 
 Der Regierungsrat,
 
@@ -114,15 +116,22 @@ beschliesst:
 
 ### Art. 12a Register <a id="art-12a"></a>
 
-<sup>1</sup>
+<sup>1</sup> Die Aufsichtsstelle holt mindestens ein Mal pro Jahr Angaben über wesentliche Änderungen bei den von den öffentlichen Organen geführten Registern ein und führt das zentrale öffentliche Register nach.
 
 ### Art. 13 Videoüberwachung <a id="art-13"></a>
 
-<sup>1</sup> Die durch öffentliche Organe veranlasste präventiv-beobachtende Videoüberwachung ist zulässig zur Erreichung eines in einem erheblichen öffentlichen Interesse begründeten Zweckes, namentlich zum Schutz von Polizeigütern, sowie unter Beachtung der allgemein für die Bearbeitung von Personendaten geltenden Grundsätze.
+<sup>1</sup> Die Videoüberwachung ist sachlich, räumlich und zeitlich auf das zum Erreichen des konkreten Zwecks Erforderliche zu beschränken.
 
-<sup>2</sup> Die aufgenommenen Bilder sind innert Wochenfrist zu vernichten, soweit sie nicht für den Überwachungszweck ausgewertet und aufbewahrt werden müssen.
+<sup>2</sup> Die Aufsichtsstelle führt ein öffentlich zugängliches Verzeichnis von Videoüberwachungen.
 
-<sup>3</sup> Die polizeiliche Videoüberwachung zur Beschattung einer tatverdächtigen Person richtet sich nach den strafprozessualen Vorschriften.
+<sup>3</sup> Das Verzeichnis gibt insbesondere Auskunft über:
+
+- a. den überwachten Ort;
+- b. den Überwachungszweck;
+- c. die Art der Überwachung;
+- d. den Überwachungsperimeter;
+- e. die Anzahl eingesetzter Kameras;
+- f. das für die Überwachung verantwortliche Organ.
 
 ### Art. 14 Aufbewahrungsfristen <a id="art-14"></a>
 
