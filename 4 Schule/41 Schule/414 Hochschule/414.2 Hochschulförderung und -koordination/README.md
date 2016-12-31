@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [414.205.1](414.205.1%20Richtlinien%20des%20Hochschulrates%20f%C3%BCr%20die%20koordinierte%20Erneuerung%20der%20Lehre%E2%80%A6%20%28Bologna-Richtlinien%20UH%29%20%282015%29.md) | Richtlinien des Hochschulrates vom 28. Mai 2015 für die koordinierte Erneuerung der Lehre an den universitären Hochschulen der Schweiz im Rahmen des Bologna-Prozesses (Bologna-Richtlinien UH) |  | 2015-01-01 | 2015-01-01 ([AS 2015 1627](https://fedlex.data.admin.ch/eli/oc/2015/322)) |
 | [414.205.3](414.205.3%20Verordnung%20des%20Hochschulrates%20f%C3%BCr%20die%20Akkreditierung%E2%80%A6%20%28Akkreditierungsverordnung%20HFKG%29.md) | Verordnung des Hochschulrates vom 28. Mai 2015 für die Akkreditierung im Hochschulbereich (Akkreditierungsverordnung HFKG) |  | 2015-07-01 | 2015-07-01 ([AS 2015 1877](https://fedlex.data.admin.ch/eli/oc/2015/362)) |
 | [414.205.4](414.205.4%20Richtlinien%20des%20Hochschulrates%20f%C3%BCr%20die%20Umsetzung%20der%20Erkl%C3%A4rung%E2%80%A6%20%28Bologna-Richtlinien%20FH%20und%20PH%29.md) | Richtlinien des Hochschulrates vom 28. Mai 2015 für die Umsetzung der Erklärung von Bologna an den Fachhochschulen und den pädagogischen Hochschulen (Bologna-Richtlinien FH und PH) |  | 2015-01-01 | 2015-01-01 ([AS 2015 1631](https://fedlex.data.admin.ch/eli/oc/2015/323)) |
+| [414.205.5](414.205.5%20Verordnung%20des%20Hochschulrates%20%C3%BCber%20die%20Gew%C3%A4hrung%20von%20festen%20Beitr%C3%A4gen%20an%20Hochschulinstitutionen.md) | Verordnung des Hochschulrates vom 25. Februar 2016 über die Gewährung von festen Beiträgen an Hochschulinstitutionen |  | 2017-01-01 | 2017-01-01 ([AS 2016 4857](https://fedlex.data.admin.ch/eli/oc/2016/779)) |
