@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Bereiche
 
@@ -24,5 +24,4 @@
 | [850.12](850.12%20Verordnung%20%C3%BCber%20die%20Bevorschussung%20und%20die%20Vollstreckungshilfe%20f%C3%BCr%20Unterhaltsbeitr%C3%A4ge%20%28BVV%29.md) | Verordnung über die Bevorschussung und die Vollstreckungshilfe für Unterhaltsbeiträge | BVV | 2006-01-01 | 2013-01-01 |
 | [850.14](850.14%20Verordnung%20%C3%BCber%20die%20Bewilligung%20und%20Beaufsichtigung%20von%20Heimen%20%28Heimverordnung%29.md) | Verordnung über die Bewilligung und Beaufsichtigung von Heimen | Heimverordnung | 2003-07-01 | 2017-01-01 ([BL 2016.072](https://bl.clex.ch/api/de/change_documents/file_dictionaries/313/pdf_file)) |
 | [850.15](850.15%20Verordnung%20%C3%BCber%20die%20Kinder-%20und%20Jugendhilfe.md) | Verordnung über die Kinder- und Jugendhilfe |  | 2006-01-01 | 2017-01-01 ([BL 2016.084](https://bl.clex.ch/api/de/change_documents/file_dictionaries/328/pdf_file)) |
-| [850.16](850.16%20Verordnung%20%C3%BCber%20die%20Behindertenhilfe.md) | Verordnung über die Behindertenhilfe |  | 2006-05-01 | 2013-01-01 |
 | [850.19](850.19%20Kantonale%20Asylverordnung%20%28kAV%29.md) | Kantonale Asylverordnung | kAV | 2006-04-01 | 2016-01-01 ([BL 2015.072](https://bl.clex.ch/api/de/change_documents/file_dictionaries/207/pdf_file)) |
