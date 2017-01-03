@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 76](https://img.shields.io/badge/Erlasse-76-A3261F)
+![Erlasse: 75](https://img.shields.io/badge/Erlasse-75-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [31](31%20Bildung/) | Bildung | <details><summary>55 Erlasse, Inhalt anzeigen</summary>📂 <a href="31%20Bildung/311%20Allgemeine%20Vorschriften/">311</a> Allgemeine Vorschriften (21)<br>📂 <a href="31%20Bildung/312%20Volksschule/">312</a> Volksschule (5)<br>📂 <a href="31%20Bildung/313%20Berufsbildung/">313</a> Berufsbildung (15)<br>📂 <a href="31%20Bildung/314%20Mittelschule/">314</a> Mittelschule (4)<br>📂 <a href="31%20Bildung/315%20Hochschule/">315</a> Hochschule (3)<br>📂 <a href="31%20Bildung/317%20Fachhochschule/">317</a> Fachhochschule (5)<br>📂 <a href="31%20Bildung/319%20Sport/">319</a> Sport (2)</details> |
+| [31](31%20Bildung/) | Bildung | <details><summary>54 Erlasse, Inhalt anzeigen</summary>📂 <a href="31%20Bildung/311%20Allgemeine%20Vorschriften/">311</a> Allgemeine Vorschriften (21)<br>📂 <a href="31%20Bildung/312%20Volksschule/">312</a> Volksschule (5)<br>📂 <a href="31%20Bildung/313%20Berufsbildung/">313</a> Berufsbildung (14)<br>📂 <a href="31%20Bildung/314%20Mittelschule/">314</a> Mittelschule (4)<br>📂 <a href="31%20Bildung/315%20Hochschule/">315</a> Hochschule (3)<br>📂 <a href="31%20Bildung/317%20Fachhochschule/">317</a> Fachhochschule (5)<br>📂 <a href="31%20Bildung/319%20Sport/">319</a> Sport (2)</details> |
 | [32](32%20Kultur/) | Kultur | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="32%20Kultur/321%20Kulturf%C3%B6rderung/">321</a> Kulturförderung (6)<br>📂 <a href="32%20Kultur/322%20Kulturg%C3%BCterschutz%2C%20Denkmalpflege/">322</a> Kulturgüterschutz, Denkmalpflege (3)<br>📂 <a href="32%20Kultur/323%20Archivierung/">323</a> Archivierung (4)</details> |
 | [33](33%20Natur-%20und%20Landschaftsschutz/) | Natur- und Landschaftsschutz | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="33%20Natur-%20und%20Landschaftsschutz/331%20Allgemeine%20Bestimmungen/">331</a> Allgemeine Bestimmungen (4)<br>📂 <a href="33%20Natur-%20und%20Landschaftsschutz/332%20Unterschutzstellungen/">332</a> Unterschutzstellungen (4)</details> |
