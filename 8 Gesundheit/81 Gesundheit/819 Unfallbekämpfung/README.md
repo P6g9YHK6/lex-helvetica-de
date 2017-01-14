@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [819.14](819.14%20Verordnung%20%C3%BCber%20die%20Sicherheit%20von%20Maschinen%20%28Maschinenverordnung%2C%20MaschV%29.md) | Verordnung vom 2. April 2008 über die Sicherheit von Maschinen (Maschinenverordnung, MaschV) | MaschV | 2009-12-29 | 2011-12-15 ([AS 2011 1755](https://fedlex.data.admin.ch/eli/oc/2011/268)) |
+| [819.14](819.14%20Verordnung%20%C3%BCber%20die%20Sicherheit%20von%20Maschinen%20%28Maschinenverordnung%2C%20MaschV%29.md) | Verordnung vom 2. April 2008 über die Sicherheit von Maschinen (Maschinenverordnung, MaschV) | MaschV | 2009-12-29 | 2017-01-15 ([AS 2016 5197](https://fedlex.data.admin.ch/eli/oc/2016/821)) |
