@@ -4,7 +4,7 @@ nr: "350"
 title: "Gesetz über die Luzerner Polizei"
 short: "PolG"
 link: "https://srl.lu.ch/app/de/texts_of_law/350"
-version_date: "2016-01-01"
+version_date: "2017-01-18"
 type: "Gesetz"
 adopted: "1998-01-27"
 in_force_since: "2005-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PolG)
 
-vom 27.01.1998 (Stand 01.01.2016)
+vom 27.01.1998 (Stand 18.01.2017)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -431,7 +431,7 @@ einen Rechtsbeistand bestellen, wenn gegen sie wegen einer Handlung, die sie in 
 
 <sup>3</sup> Der Veranstalter wird nur kostenpflichtig, wenn er nicht über die erforderliche Bewilligung verfügt oder Bewilligungsauflagen vorsätzlich oder grobfahrlässig nicht eingehalten hat. Je nach Einhaltung der Bewilligungsauflagen ist der vom Veranstalter zu tragende Anteil zu reduzieren. Dem Veranstalter können höchstens 30 000 Franken in Rechnung gestellt werden.
 
-<sup>4</sup> Der Anteil, der von den an der Gewaltausübung beteiligten Personen zu tragen ist, wird zu gleichen Teilen auf die einzelnen Personen aufgeteilt. Einer einzelnen Person können höchstens 30 000 Franken in Rechnung gestellt werden.
+<sup>4</sup> …
 
 ## 8 Schlussbestimmungen
 
