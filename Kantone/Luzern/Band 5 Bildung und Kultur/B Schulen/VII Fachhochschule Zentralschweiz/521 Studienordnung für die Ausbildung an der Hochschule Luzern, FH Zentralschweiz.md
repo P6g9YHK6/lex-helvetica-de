@@ -3,7 +3,7 @@ canton: "LU"
 nr: "521"
 title: "Studienordnung für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz"
 link: "https://srl.lu.ch/app/de/texts_of_law/521"
-version_date: "2016-09-01"
+version_date: "2017-01-25"
 type: "Anderes"
 adopted: "2014-06-13"
 in_force_since: "2005-10-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 521 Studienordnung für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz 
 
-## vom 13. Juni 2014* (Stand 1. September 2016)
+## vom 13. Juni 2014* (Stand 25. Januar 2017)
 
 Der Fachhochschulrat der Hochschule Luzern,
 
-gestützt auf die Artikel 14 Absatz 1 und 22 Unterabsatz k der Zentralschweizer Fachhochschul-Vereinbarung (FHZ-Vereinbarung) vom 15. September 2011[^vom_13_juni_2014_stand_1_september_2016-1],
+gestützt auf die Artikel 14 Absatz 1 und 22 Unterabsatz k der Zentralschweizer Fachhochschul-Vereinbarung (FHZ-Vereinbarung) vom 15. September 2011[^vom_13_juni_2014_stand_25_januar_2017-1],
 
 beschliesst:
 
-[^vom_13_juni_2014_stand_1_september_2016-1]: SRL Nr. 520
+[^vom_13_juni_2014_stand_25_januar_2017-1]: SRL Nr. 520
 
 ## I. Allgemeines
 
@@ -421,25 +421,23 @@ Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung
 
 Dem Zulassungsstudium ist eine bestandene Aufnahmeprüfung für eine andere Schweizer Fachhochschule technischer Ausrichtung gleichgestellt, sofern diese das Niveau einer Berufsmaturitätsprüfung erreicht. 19
 
-Anhang 2
+Anhang 2[^voraussetzungen_für_die_zulassung_zur-1]
+
+[^voraussetzungen_für_die_zulassung_zur-1]: Fassung gemäss Änderung vom 25. Januar 2017, in Kraft seit dem 25. Januar 2017 (G 2017 80).
 
 ## Voraussetzungen für die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Wirtschaft 
 
-I. …[^voraussetzungen_für_die_zulassung_zur-1]
+Als Zulassungsvoraussetzungen zum Studiengang Bachelor of Science in Business Administration gelten: a. eine eidgenössisch anerkannte Berufsmaturität in Verbindung mit einer abgeschlossenen kaufmännischen Grundausbildung, b. eine eidgenössisch anerkannte Berufsmaturität ohne abgeschlossene kaufmännische Grundausbildung und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf, c. eine anerkannte gymnasiale Maturität und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf, d. eine anerkannte Fachmaturität und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf, e. ein bereichsspezifisches Diplom einer anerkannten höheren Fachschule und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf, f. eine andere gleichwertige Ausbildung auf Sekundarstufe II und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf, g. ein ausländisches Reifezeugnis, dessen Gleichwertigkeit mit einem der unter a–e erwähnten Abschlüsse gegeben ist, und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf, h. ein eidgenössisches Diplom oder ein eidgenössischer Fachausweis und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf sowie eine bestandene Aufnahmeprüfung der Hochschule Luzern – Wirtschaft oder i. ein ausländisches Reifezeugnis, dessen Gleichwertigkeit mit einem der unter a–e erwähnten Abschlüsse nicht zweifelsfrei feststeht, und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf sowie eine bestandene Aufnahmeprüfung der Hochschule Luzern – Wirtschaft
 
-Als Zulassungsvoraussetzungen zum Studiengang Bachelor of Science in Business Administration gelten: a. eine eidgenössisch anerkannte Berufsmaturität in Verbindung mit einer abgeschlossenen kaufmännischen Grundausbildung, b. eine eidgenössisch anerkannte Berufsmaturität ohne abgeschlossene kaufmännische Grundausbildung und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf, c. eine anerkannte gymnasiale Maturität und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf, d. eine eidgenössisch anerkannte Fachmaturität und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf, e. ein bereichsspezifisches Diplom einer anerkannten höheren Fachschule oder einer anerkannten höheren Fachprüfung und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf oder f. eine andere gleichwertige Ausbildung auf Sekundarstufe II und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf
+sowie in jedem Fall
 
-sowie
+j. dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache.
 
-g. dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache.
+Das Departement regelt das Nähere zu den Aufnahmeprüfungen. 20
 
-II. …[^voraussetzungen_für_die_zulassung_zur-2] 20
+Anhang 2a[^voraussetzungen_für_die_zulassung_zur-2]
 
-Anhang 2a[^voraussetzungen_für_die_zulassung_zur-3]
-
-[^voraussetzungen_für_die_zulassung_zur-1]: Der Titel «I. Bachelor of Science in Business Administration» wurde durch Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016 (G 2016 239), aufgehoben. 
-[^voraussetzungen_für_die_zulassung_zur-2]: Der Abschnitt «II. Bachelor of Science in Wirtschaftsinformatik / Business Information Technology» wurde durch Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016 (G 2016 239), aufgehoben. 
-[^voraussetzungen_für_die_zulassung_zur-3]: Eingefügt durch Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016 (G 2016 239). 
+[^voraussetzungen_für_die_zulassung_zur-2]: Eingefügt durch Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016 (G 2016 239). 
 
 ## Voraussetzungen für die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Informatik 
 
@@ -497,15 +495,15 @@ Anhang 4
 
 ## Voraussetzungen für die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Design und Kunst 
 
-I. Bachelor Bildende Kunst, Bachelor Film[^voraussetzungen_für_die_zulassung_zur-4]
+I. Bachelor Bildende Kunst, Bachelor Film[^voraussetzungen_für_die_zulassung_zur-3]
 
-Als Zulassungsvoraussetzungen zur Bachelor-Ausbildung für den Studiengang Bildende Kunst sowie den Studiengang Film gelten:[^voraussetzungen_für_die_zulassung_zur-5] a. eine eidgenössisch anerkannte oder gleichwertige gymnasiale Maturität, b. eine eidgenössisch anerkannte oder gleichwertige berufliche Grundausbildung mit Berufsmaturität, c. ein Abschluss einer Fachmittelschule mit Fachmaturität für das Berufsfeld Gestaltung und Kunst oder d. der Nachweis einer anderen anerkannten gleichwertigen allgemeinbildenden Ausbildung auf Sekundarstufe II
+Als Zulassungsvoraussetzungen zur Bachelor-Ausbildung für den Studiengang Bildende Kunst sowie den Studiengang Film gelten:[^voraussetzungen_für_die_zulassung_zur-4] a. eine eidgenössisch anerkannte oder gleichwertige gymnasiale Maturität, b. eine eidgenössisch anerkannte oder gleichwertige berufliche Grundausbildung mit Berufsmaturität, c. ein Abschluss einer Fachmittelschule mit Fachmaturität für das Berufsfeld Gestaltung und Kunst oder d. der Nachweis einer anderen anerkannten gleichwertigen allgemeinbildenden Ausbildung auf Sekundarstufe II
 
 sowie in jedem Fall
 
 e. dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache.
 
-Ia. Bachelor Vermittlung von Kunst und Design[^voraussetzungen_für_die_zulassung_zur-6]
+Ia. Bachelor Vermittlung von Kunst und Design[^voraussetzungen_für_die_zulassung_zur-5]
 
 Als Zulassungsvoraussetzungen zur Bachelor-Ausbildung für den Studiengang Vermittlung von Kunst und Design gelten: a. eine eidgenössisch anerkannte oder gleichwertige gymnasiale Maturität, b. ein Primarlehrdiplom oder c. ein gleichwertiger Abschluss (Berufsmaturität und bestandene Passerelle)
 
@@ -539,14 +537,14 @@ IV. Eignungsabklärung Bachelor
 
 V. Bachelor «sur dossier»
 
-Insbesondere in den Studiengängen Bildende Kunst sowie Film kann in Ausnahmefällen von der Erfüllung einer Zulassungsvoraussetzung abgesehen werden, wenn eine ausserordentliche künstlerische Begabung nachgewiesen werden kann, der Bewerber oder die Bewerberin über ein geeignetes Bildungsniveau verfügt und das 18. Lebensjahr erreicht hat.[^voraussetzungen_für_die_zulassung_zur-7] 26
+Insbesondere in den Studiengängen Bildende Kunst sowie Film kann in Ausnahmefällen von der Erfüllung einer Zulassungsvoraussetzung abgesehen werden, wenn eine ausserordentliche künstlerische Begabung nachgewiesen werden kann, der Bewerber oder die Bewerberin über ein geeignetes Bildungsniveau verfügt und das 18. Lebensjahr erreicht hat.[^voraussetzungen_für_die_zulassung_zur-6] 26
 
 Anhang 5
 
+[^voraussetzungen_für_die_zulassung_zur-3]: Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016 (G 2016 239). 
 [^voraussetzungen_für_die_zulassung_zur-4]: Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016 (G 2016 239). 
-[^voraussetzungen_für_die_zulassung_zur-5]: Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016 (G 2016 239). 
-[^voraussetzungen_für_die_zulassung_zur-6]: Eingefügt durch Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016 (G 2016 239). 
-[^voraussetzungen_für_die_zulassung_zur-7]: Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016 (G 2016 239). 
+[^voraussetzungen_für_die_zulassung_zur-5]: Eingefügt durch Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016 (G 2016 239). 
+[^voraussetzungen_für_die_zulassung_zur-6]: Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016 (G 2016 239). 
 
 ## Voraussetzungen für die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Musik 
 
