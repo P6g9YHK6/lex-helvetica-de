@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [172.110.3](172.110.3%20Organisationsverordnung%20der%20Finanzdirektion%20%28OV%20FD%29.md) | Organisationsverordnung der Finanzdirektion | OV FD | 2015-01-01 | 2017-01-01 |
 | [172.110.4](172.110.4%20Organisationsverordnung%20der%20Volkswirtschaftsdirektion%20%28OV%20VD%29.md) | Organisationsverordnung der Volkswirtschaftsdirektion | OV VD | 2010-05-01 | 2013-07-01 |
 | [172.110.5](172.110.5%20Organisationsverordnung%20der%20Gesundheitsdirektion%20%28OV%20GD%29.md) | Organisationsverordnung der Gesundheitsdirektion | OV GD | 2011-11-01 | 2016-01-01 |
+| [172.110.6](172.110.6%20Organisationsverordnung%20der%20Bildungsdirektion%20%28OV%20BI%29.md) | Organisationsverordnung der Bildungsdirektion | OV BI | 2017-01-25 | 2017-01-25 |
 | [172.110.7](172.110.7%20Organisationsverordnung%20der%20Baudirektion%20%28BDOV%29.md) | Organisationsverordnung der Baudirektion | BDOV | 2012-10-01 | 2016-03-01 |
 | [172.15](172.15%20Verordnung%20%C3%BCber%20das%20Rekursverfahren%20vor%20dem%20Regierungsrat.md) | Verordnung über das Rekursverfahren vor dem Regierungsrat |  | 1999-10-01 | 2007-09-01 |
 | [172.16](172.16%20Verordnung%20%C3%BCber%20das%20Rechtsetzungsverfahren%20in%20der%20kantonalen%20Verwaltung%20%28Rechtsetzungsverordnung%29.md) | Verordnung über das Rechtsetzungsverfahren in der kantonalen Verwaltung | Rechtsetzungsverordnung | 2001-01-01 | 2001-01-01 |
