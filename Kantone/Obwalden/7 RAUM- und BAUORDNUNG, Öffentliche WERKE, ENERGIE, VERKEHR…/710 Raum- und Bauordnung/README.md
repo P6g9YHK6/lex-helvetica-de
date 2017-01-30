@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [710.41](710.41%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20kantonalen%20Richtplanung.md) | Kantonsratsbeschluss über die Genehmigung der kantonalen Richtplanung |  | 2001-01-16 | 2007-03-15 ([OW OGS 2008, 021 - ABl 2008, 362](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1049/pdf_file)) |
 | [710.52](710.52%20Regierungsratsbeschluss%20%C3%BCber%20den%20kantonalen%20Nutzungsplan%20Deponie%20Stuechferich%2C%20Gemeinde%20Sarnen.md) | Regierungsratsbeschluss über den kantonalen Nutzungsplan Deponie Stuechferich, Gemeinde Sarnen |  | 2010-12-23 | 2010-12-23 ([OW OGS 2010, 093 - ABl 2010, 2449](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/488/pdf_file)) |
 | [710.53](710.53%20Regierungsratsbeschluss%20%C3%BCber%20den%20kantonalen%20Nutzungsplan%20Deponie%20Hinterflue%2C%20Gemeinde%20Kerns.md) | Regierungsratsbeschluss über den kantonalen Nutzungsplan Deponie Hinterflue, Gemeinde Kerns |  | 2015-10-01 | 2015-10-01 ([OW OGS 2015, 028 - ABl 2015, 934](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3985/pdf_file)) |
+| [710.54](710.54%20Regierungsratsbeschluss%20%C3%BCber%20den%20kantonalen%20Nutzungsplan%20Deponie%20Mutzenloch%20Nord%2C%20Gemeinde%20Lungern.md) | Regierungsratsbeschluss über den kantonalen Nutzungsplan Deponie Mutzenloch Nord, Gemeinde Lungern |  | 2017-01-31 | 2017-01-31 ([OW OGS 2017, 005 - ABl 2017, 100](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4118/pdf_file)) |
