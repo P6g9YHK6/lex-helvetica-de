@@ -4,7 +4,7 @@ nr: "400a"
 title: "Gesetz über die Volksschulbildung"
 short: "VBG"
 link: "https://srl.lu.ch/app/de/texts_of_law/400a"
-version_date: "2016-08-01"
+version_date: "2017-02-01"
 type: "Gesetz"
 adopted: "1999-03-22"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (VBG)
 
-vom 22.03.1999 (Stand 01.08.2016)
+vom 22.03.1999 (Stand 01.02.2017)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -554,6 +554,14 @@ Grafik gemäss Anhang 2
 
 <sup>3</sup> Er wird ermächtigt, die für die Verselbständigung des Lehrmittelverlages, für den Zusammenschluss mit anderen Lehrmittelverlagen, für die Beteiligung an einem neuen Lehrmittel-Unternehmen oder für andere Verträge erforderlichen Mittel in eigener Kompetenz zu sprechen.
 
+### § 49b Schuladministration <a id="art-49b"></a>
+
+<sup>1</sup> Der Kanton und die Gemeinden sorgen gemeinsam für die einheitliche elektronische Erfassung und Bearbeitung der schuladministrativen Daten.
+
+<sup>2</sup> Der Kanton stellt den Gemeinden dafür unentgeltlich die Software zur Verfügung und wartet diese. Die übrigen Kosten tragen die Gemeinden.
+
+<sup>3</sup> Die zuständige Dienststelle erlässt für die einheitliche Anwendung Weisungen.
+
 ### § 50 Interessenvertretung <a id="art-50"></a>
 
 <sup>1</sup> Der Verband Luzerner Gemeinden wählt eine Volksschuldelegation.
@@ -751,8 +759,8 @@ K 1999 745 | G 1999 429
 
 ## Anhänge
 
-- [Anhang 1: Grafik § 2](https://srl.lu.ch/api/annex_document_dictionaries/440)
-- [Anhang 2: Grafik § 6](https://srl.lu.ch/api/annex_document_dictionaries/441)
+- [Anhang 1: Grafik § 2](https://srl.lu.ch/api/annex_document_dictionaries/710)
+- [Anhang 2: Grafik § 6](https://srl.lu.ch/api/annex_document_dictionaries/711)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -877,3 +885,4 @@ K 1999 745 | G 1999 429
 | 14.03.2016 | 01.08.2016 | § 67b | eingefügt | G 2016 73 |
 | 14.03.2016 | 01.08.2016 | Anhang 1 | Inhalt geändert | G 2016 73 |
 | 14.03.2016 | 01.08.2016 | Anhang 2 | Inhalt geändert | G 2016 73 |
+| 07.11.2016 | 01.02.2017 | § 49b | eingefügt | G 2017-002 |
