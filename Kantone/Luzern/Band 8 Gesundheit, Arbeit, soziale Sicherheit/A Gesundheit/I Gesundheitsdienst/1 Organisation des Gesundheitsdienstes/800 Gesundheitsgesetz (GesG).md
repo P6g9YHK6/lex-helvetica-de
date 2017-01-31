@@ -4,7 +4,7 @@ nr: "800"
 title: "Gesundheitsgesetz"
 short: "GesG"
 link: "https://srl.lu.ch/app/de/texts_of_law/800"
-version_date: "2016-01-01"
+version_date: "2017-02-01"
 type: "Gesetz"
 adopted: "2005-09-13"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GesG)
 
-vom 13.09.2005 (Stand 01.01.2016)
+vom 13.09.2005 (Stand 01.02.2017)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -360,17 +360,9 @@ beschliesst:
 
 <sup>3</sup> Der Regierungsrat regelt das Nähere durch Verordnung.
 
-### 4.3 Organisationen der Krankenpflege und der Hilfe zu Hause
+### 4.3
 
-#### § 44 <a id="art-44"></a>
-
-<sup>1</sup> Die Gemeinden sorgen für eine angemessene Krankenpflege und Hilfe zu Hause (Spitex) sowie für einen angemessenen Mahlzeitendienst.
-
-<sup>2</sup> Sie können diese Aufgaben privaten oder öffentlich-rechtlichen Institutionen übertragen.
-
-<sup>3</sup> Die Gemeinden regeln die Finanzierung und tragen die Kosten, soweit sie insbesondere nicht durch Vergütungen der betreuten Personen und der Versicherer gedeckt sind. Für die Finanzierung der Pflegeleistungen im Sinn von Artikel 25a des Bundesgesetzes über die Krankenversicherung gilt das Pflegefinanzierungsgesetz vom 13. September 2010[^art_44-1].
-
-[^art_44-1]: SRL Nr. [867](https://srl.lu.ch/data/867/de) (G 2010 276)
+#### § 44 … <a id="art-44"></a>
 
 ## 5 Prävention und Gesundheitsförderung
 
@@ -673,3 +665,5 @@ K 2005 2263 | G 2005 445
 | 12.09.2011 | 01.01.2012 | § 3 Abs. 3 | eingefügt | G 2011 290 |
 | 09.12.2013 | 01.07.2014 | § 46 Abs. 1 | geändert | G 2014 25 |
 | 16.03.2015 | 01.01.2016 | § 46 Abs. 3 | geändert | G 2015 253 |
+| 07.11.2016 | 01.02.2017 | Titel 4.3 | aufgehoben | G 2017-008 |
+| 07.11.2016 | 01.02.2017 | § 44 | aufgehoben | G 2017-008 |
