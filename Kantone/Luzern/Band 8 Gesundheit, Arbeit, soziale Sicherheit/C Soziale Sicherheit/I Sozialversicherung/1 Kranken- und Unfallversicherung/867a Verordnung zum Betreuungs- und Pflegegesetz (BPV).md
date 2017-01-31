@@ -4,22 +4,22 @@ nr: "867a"
 title: "Verordnung zum Betreuungs- und Pflegegesetz"
 short: "BPV"
 link: "https://srl.lu.ch/app/de/texts_of_law/867a"
-version_date: "2014-06-01"
+version_date: "2017-02-01"
 type: "Verordnung"
 adopted: "2010-11-30"
 in_force_since: "2011-01-01"
 source_format: "lexwork"
 ---
 
-# Verordnung zum Pflegefinanzierungsgesetz
+# Verordnung zum Betreuungs- und Pflegegesetz
 
-(Pflegefinanzierungsverordnung, PFV)
+(BPV)
 
-vom 30.11.2010 (Stand 01.06.2014)
+vom 30.11.2010 (Stand 01.02.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 4, 7 Absatz 2, 11 und 13 Absatz 5 des Pflegefinanzierungsgesetzes vom 13. September 2010[^preamble-1],
+gestützt auf die §§ 1b Absatz 3, 1c Absatz 2, 1d Absatz 1, 2b Absatz 4, 3a Absatz 2, 4, 7 Absatz 2, 11 und 13 Absatz 5 des Betreuungs- und Pflegegesetzes (BPG) vom 13. September 2010[^preamble-1],
 
 auf Antrag des Gesundheits- und Sozialdepartementes,
 
@@ -27,15 +27,63 @@ beschliesst:
 
 [^preamble-1]: SRL Nr. [867](https://srl.lu.ch/data/867/de) (G 2010 276)
 
-## 1 Rechnungstellung
+## 1 Zuständigkeiten
 
-### § 1 Grundsätze <a id="art-1"></a>
+### § 1 Zuständige kantonale Behörde <a id="art-1"></a>
 
-<sup>1</sup> Die Leistungserbringer stellen der anspruchsberechtigten Person eine detaillierte und verständliche Rechnung zu. Diese hat alle Angaben zu enthalten, die benötigt werden, um die Berechnung der Vergütung der Leistung überprüfen zu können.
+<sup>1</sup> Soweit Gesetz und Verordnung keine anderen Zuständigkeiten vorsehen, ist die Dienststelle Soziales und Gesellschaft zuständige kantonale Behörde.
+
+<sup>2</sup> …
+
+## 1a Bewilligungen und Aufsicht
+
+### § 1a Bewilligungsvoraussetzungen <a id="art-1a"></a>
+
+<sup>1</sup> Die Dienststelle Soziales und Gesellschaft erteilt die Bewilligung zur Aufnahme von Betagten, von Personen mit Behinderungen oder von Betreuungsbedürftigen, wenn
+
+- a. der Betrieb über ein Konzept verfügt, das namentlich über die Trägerschaft, die Organisation, die angebotene Betreuung und Pflege, die Finanzierung und die Qualitätssicherung Auskunft gibt,
+- b. der Nachweis einer ausreichenden wirtschaftlichen Grundlage für die Erbringung des Angebots erbracht wird,
+- c der Betrieb über eine Haftpflichtversicherung nach Massgabe der Art und des Umfangs der Risiken, die mit seinem Angebot verbunden sind, verfügt,
+- d. die Leitung des Betriebs über die nötigen fachlichen Kompetenzen verfügt und vertrauenswürdig ist,
+- e. der Betrieb über das für die Erbringung der Leistungen erforderliche Fachpersonal und über zweckmässige, den gesetzlichen Vorschriften entsprechende Einrichtungen und Gebäulichkeiten verfügt,
+- f. für eine den Bedürfnissen der beherbergten, betreuten und gepflegten Personen angemessene Betreuung, Pflege und Ernährung gesorgt und die ärztliche Versorgung gewährleistet ist,
+- g. das Betreuungsverhältnis in schriftlichen Verträgen geregelt ist, woraus ersichtlich ist, welche Leistungen die Einrichtung erbringt und welches Entgelt dafür geschuldet ist.
+
+<sup>2</sup> Einrichtungen, die mehr als drei Personen aufnehmen, haben eine prozessorientierte Qualitätssicherung einzurichten, die Aussagen über die Qualität der Betriebsstruktur, der Arbeitsabläufe und der Dienstleistungen ermöglicht.
+
+### § 1b Meldepflicht <a id="art-1b"></a>
+
+<sup>1</sup> Der Bewilligungsinhaber oder die Bewilligungsinhaberin hat der Dienststelle Soziales und Gesellschaft bevorstehende wesentliche Änderungen in der Organisation oder an den Gebäulichkeiten und Einrichtungen rechtzeitig zu melden. Dies gilt insbesondere für eine allfällige Erweiterung, Verlegung oder Einstellung des Betriebs sowie für den Wechsel der für die Leitung verantwortlichen Person.
+
+### § 1c Aufsicht <a id="art-1c"></a>
+
+<sup>1</sup> Die Dienststelle Soziales und Gesellschaft besucht mindestens alle vier Jahre diejenigen Privathaushalte, Heime und sonstigen Einrichtungen, die Betagte, Menschen mit Behinderungen oder Betreuungsbedürftige aufnehmen. Sie prüft, ob deren Wohlergehen gewährleistet ist.
+
+<sup>2</sup> Ihr ist jederzeit Einsicht zu geben namentlich in
+
+- a. die Personalliste mit Personalien, Funktion und Arbeitspensum sowie Ausbildung,
+- b. die Einsatzpläne,
+- c. die Liste der vorhandenen und der belegten Plätze,
+- d. die Liste der beherbergten, betreuten und gepflegten Personen; daraus müssen Name, Wohnort vor Eintritt, Eintrittsdatum, Art und Umfang der Pflege oder Betreuung und gegebenenfalls der gesetzliche Vertreter oder die gesetzliche Vertreterin und der Versorger oder die Versorgerin ersichtlich sein,
+- e. die Protokolle über jede angeordnete Massnahme zur Einschränkung der Bewegungsfreiheit; diese enthalten insbesondere den Namen der anordnenden Person, den Zweck, die Art und die Dauer der Massnahme,
+- f. das Konzept betreffend die Anwendung von bewegungseinschränkenden Massnahmen und den Umgang mit urteilsunfähigen Menschen,
+- g. die Betreuungsverträge und die Taxordnung,
+- h. die Hausordnung,
+- i. die Jahresrechnung.
+
+<sup>3</sup> Heime und sonstige Einrichtungen stellen der Dienststelle Soziales und Gesellschaft die von dieser verlangten Qualitätskennzahlen jährlich zu. Die Dienststelle erlässt dazu Weisungen.
+
+## 1b Pflegefinanzierung
+
+### 1b.1 Rechnungsstellung
+
+#### § 1d Grundsätze <a id="art-1d"></a>
+
+<sup>1</sup> Die Leistungserbringer stellen der anspruchsberechtigten Person eine detaillierte und verständliche Rechnung zu. Diese hat alle Angaben zu enthalten, die benötigt werden, um die Berechnung der Vergütung der Leistung überprüfen zu können
 
 <sup>2</sup> Bei Vorliegen einer Vollmacht der anspruchsberechtigten Person können die Leistungserbringer der Wohnsitzgemeinde für den Beitrag an die Pflegekosten direkt Rechnung stellen. Der anspruchsberechtigten Person ist auf Verlangen eine Kopie der Rechnung zuzustellen. Die Leistungserbringer können der Wohnsitzgemeinde für mehrere anspruchsberechtigte Personen mit Sammelrechnung Rechnung stellen.
 
-### § 2 Rechnungen <a id="art-2"></a>
+#### § 2 Rechnungen <a id="art-2"></a>
 
 <sup>1</sup> Die Leistungserbringer weisen auf ihren Rechnungen die Kosten der Pflegeleistungen und jene der übrigen Leistungen getrennt aus.
 
@@ -49,44 +97,67 @@ beschliesst:
 
 <sup>4</sup> Die Wohnsitzgemeinden können mit den Leistungserbringern, insbesondere für Sammelrechnungen, eine abweichende Gliederung und Aufschlüsselung der Rechnung vereinbaren. Die Leistungserbringer haben der Wohnsitzgemeinde auf deren Verlangen jederzeit eine Rechnung gemäss den Absätzen 1 bis 3 zuzustellen.
 
-<sup>5</sup> Kosten für medizinische, therapeutische oder psychosoziale Betreuung oder Behandlung und für Pension, die zusätzlich zu den Pflegeleistungen anfallen, sind der anspruchsberechtigten Person oder dem Versicherer separat in Rechnung zu stellen.
+<sup>5</sup> …
 
 [^art_2-1]: SR [832.112.31](https://db.clex.ch/link/Bund/832.112.31/de). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
-### § 3 Auszahlungen <a id="art-3"></a>
+#### § 3 Auszahlungen <a id="art-3"></a>
 
-<sup>1</sup> Die Wohnsitzgemeinde entrichtet den Restfinanzierungsbeitrag für die ambulante Krankenpflege oder für die Krankenpflege im Pflegeheim der anspruchsberechtigten Person. Sofern die Leistungserbringer der Wohnsitzgemeinde für den Restfinanzierungsbeitrag gemäss § 1 Absatz 2 direkt Rechnung stellen, erfolgt die Auszahlung direkt an die Leistungserbringer.
+<sup>1</sup> Die Wohnsitzgemeinde entrichtet den Restfinanzierungsbeitrag für die ambulante Krankenpflege oder für die Krankenpflege im Pflegeheim der anspruchsberechtigten Person. Sofern die Leistungserbringer der Wohnsitzgemeinde für den Restfinanzierungsbeitrag gemäss § 1d Absatz 2 direkt Rechnung stellen, erfolgt die Auszahlung direkt an die Leistungserbringer.
 
 <sup>2</sup> Die Wohnsitzgemeinde entrichtet ihren Beitrag an die Kosten der Akut- und Übergangspflege in jedem Fall den Leistungserbringern.
 
 <sup>3</sup> Die Auszahlung der Beiträge durch die Gemeinden erfolgt monatlich und in der Regel innert 30 Tagen seit Rechnungstellung.
 
-## 2 Kostenübernahme
+### 1b.2 Kostenrechnung und Leistungsstatistik
 
-### 2.1 Krankenpflege ambulant oder im Pflegeheim
+#### § 3a Anforderungen <a id="art-3a"></a>
+
+<sup>1</sup> Die Leistungserbringer der ambulanten Krankenpflege führen eine Leistungsstatistik sowie eine Kostenrechnung, welche die Kostenarten, die Kostenstellen und die Kostenträger umfasst. Für die Kostenrechnung ist das Finanzmanual 2011 des "Spitex Verbandes Schweiz" massgebend.
+
+<sup>2</sup> Die Leistungserbringer der Krankenpflege im Pflegeheim sowie die Tages- und Nachtstrukturen führen eine Leistungsstatistik sowie eine Kostenrechnung, welche die Kostenarten, die Kostenstellen und die Kostenträger umfasst. Für die Kostenrechnung sind die Handbücher «Kostenrechnung und Leistungsstatistik für Alters- und Pflegeheime 2011» sowie «Anlagebuchhaltung für Alters- und Pflegeheime» von Curaviva, H+ die Spitäler der Schweiz und SenéSuisse massgebend. Bei mehreren Betriebsstandorten sind die Kostenrechnung und die Leistungsstatistik pro Zahlstellenregister-Nummer (ZSR-Nummer) zu führen.
+
+<sup>3</sup> Die Dienststelle Soziales und Gesellschaft erlässt nach Rücksprache mit dem Finanzdepartement Weisungen zur Gewährleistung einer einheitlichen Kostenrechnung.
+
+#### § 3b Revisionsstelle <a id="art-3b"></a>
+
+<sup>1</sup> Die Leistungserbringer haben sich von einer anerkannten Revisionsstelle bestätigen zu lassen, dass ihre Kostenrechnung den Anforderungen gemäss § 3a entspricht.
+
+## 2
+
+### 2.1
+
+### 1b.3 Restfinanzierung der ambulanten Krankenpflege und der Krankenpflege im Pflegeheim
 
 #### § 4 Bestimmung des Restfinanzierungsbeitrages <a id="art-4"></a>
 
-<sup>1</sup> Grundlage für die Bestimmung des Restfinanzierungsbeitrages ist der Ausweis der Kosten der Leistungserbringer mittels Kostenrechnung. Die Anforderungen an die Kostenrechnung richten sich
+<sup>1</sup> Die Grundlage für die Bestimmung des Restfinanzierungsbeitrages ist der Ausweis der Pflegekosten der Leistungserbringer mittels Kostenrechnung. Die Gemeinden berücksichtigen die notwendigen Leistungen der Leistungserbringer und deren Kosten, insbesondere die Kosten der Ausbildung des Pflegepersonals. Besoldungen und Entschädigungen sind höchstens im branchenüblichen Umfang anrechenbar.
 
-- a. bei der ambulanten Krankenpflege nach dem Finanzmanual des Spitex-Verbandes Schweiz,
-- b. bei der Krankenpflege im Pflegeheim nach der Verordnung über die Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung vom 3. Juli 2002[^art_4-1].
+- a. …
+- b. …
 
-<sup>2</sup> Die Gemeinden berücksichtigen die notwendigen Leistungen der Leistungserbringer und deren Kosten, insbesondere die Kosten der Ausbildung des Pflegepersonals.
+<sup>2</sup> Der Restfinanzierungsbeitrag darf höchstens decken:
 
-<sup>3</sup> Der Restfinanzierungsbeitrag, den die Gemeinden mit den Leistungserbringern vereinbaren, ist in der Vereinbarung bei der ambulanten Krankenpflege nach der Art der Leistung gemäss Artikel 7 Absatz 2 KLV und bei der Krankenpflege im Pflegeheim nach den Pflegebedarfsstufen gemäss Artikel 7a Absatz 3 KLV abzustufen.
+- a. die transparent ausgewiesenen Kosten der Leistung, abzüglich der Beiträge der obligatorischen Krankenversicherung und der anspruchsberechtigten Person,
+- b. die für eine effiziente Leistungserbringung erforderlichen Kosten.
 
-<sup>4</sup> Die Gemeinden können in begründeten Fällen, insbesondere wenn die Führung einer Kostenrechnung gemäss Absatz 1 für den Leistungserbringer mit einem unverhältnismässigen Aufwand verbunden ist, geringere Anforderungen an den Ausweis der Kosten stellen.
+<sup>3</sup> Der Restfinanzierungsbeitrag ist bei der ambulanten Krankenpflege nach der Art der Leistung gemäss Artikel 7 Absatz 2 KLV und bei der Krankenpflege im Pflegeheim nach den Pflegebedarfsstufen gemäss Artikel 7a Absatz 3 KLV linear abzustufen.
 
-<sup>5</sup> Für die Erfassung des Pflegebedarfs bei der Krankenpflege im Pflegeheim können die Leistungserbringer unter folgenden Systemen wählen:
+<sup>4</sup> …
+
+<sup>5</sup> …
+
+#### § 4a Erfassung des Pflegebedarfs <a id="art-4a"></a>
+
+<sup>1</sup> Für die Erfassung des Pflegebedarfs bei der Krankenpflege im Pflegeheim und in Tages- und Nachtstrukturen können die Leistungserbringer unter folgenden Systemen wählen:
 
 - a. BESA 99 mit Leistungskatalog 2005: Die Umrechnung erfolgt mit 3,06 Minuten pro BESA-Punkt,
 - b. BESA Version 4.0 mit Leistungskatalog 2010,
 - c. RAI/RUG in der Version CH-Index 2011 (gemäss Anhang 1).
 
-[^art_4-1]: SR [832.104](https://db.clex.ch/link/Bund/832.104/de)
+### 2.2
 
-### 2.2 Akut- und Übergangspflege
+### 1b.4 Mitfinanzierung der Akut- und Übergangspflege
 
 #### § 5 Kriterien für die Bedarfsabklärung <a id="art-5"></a>
 
@@ -108,17 +179,17 @@ beschliesst:
 
 ### § 5a Grundsätze <a id="art-5a"></a>
 
-<sup>1</sup> Die Gemeinden sorgen dafür, dass in der ambulanten Krankenpflege und in der Krankenpflege im Pflegeheim genügend Pflegepersonal ausgebildet wird.
+<sup>1</sup> Die Gemeinden sorgen dafür, dass in der ambulanten Krankenpflege und in der Krankenpflege im Pflegeheim genügend Betreuungs- und Pflegepersonal ausgebildet wird.
 
-<sup>2</sup> Die Leistungserbringer beteiligen sich an der Ausbildung von Pflegepersonal.
+<sup>2</sup> Die Leistungserbringer beteiligen sich an der Ausbildung von Betreuungs- und Pflegepersonal.
 
 ### § 5b Verbände <a id="art-5b"></a>
 
-<sup>1</sup> Der Spitex Kantonalverband Luzern (SKL) und die Luzerner Altersheimleiterinnen und -leiter Konferenz (LAK Curaviva) werden ermächtigt, zur Förderung der Ausbildung von Pflegepersonal bei den Leistungserbringern der ambulanten Krankenpflege und jenen der Krankenpflege im Pflegeheim einen Ausbildungsbeitrag zu erheben und an diejenigen Leistungserbringer zu verteilen, die Pflegepersonal ausbilden.
+<sup>1</sup> Der Spitex Kantonalverband Luzern (SKL) und Curaviva Luzern werden ermächtigt, zur Förderung der Ausbildung von Betreuungs- und Pflegepersonal bei Spitex-Organisationen, Tages- und Nachtstrukturen und Pflegeheimen einen Ausbildungsbeitrag zu erheben und an diejenigen Leistungserbringer zu verteilen, die solches Personal ausbilden.
 
 ### § 5c Aufsicht <a id="art-5c"></a>
 
-<sup>1</sup> Der Regierungsrat ernennt für die Aufsicht und die Kontrolle über die Beitragserhebung und -verteilung der Verbände sowie für die Evaluation der Förderung der Ausbildung eine Kommission. Dieser gehören je eine Vertretung des SKL, der Association Spitex privée Suisse, der LAK Curaviva, des Verbandes Luzerner Gemeinden und des Gesundheits- und Sozialdepartementes an. Die Gemeindevertretung führt den Vorsitz. Im Übrigen konstituiert sich die Kommission selbst.
+<sup>1</sup> Der Regierungsrat ernennt für die Aufsicht und die Kontrolle über die Beitragserhebung und -verteilung der Verbände sowie für die Evaluation der Förderung der Ausbildung eine Kommission. Dieser gehören je eine Vertretung des SKL, der Association Spitex privée Suisse, von Curaviva Luzern, des Verbandes Luzerner Gemeinden und des Gesundheits- und Sozialdepartementes an. Die Gemeindevertretung führt den Vorsitz. Im Übrigen konstituiert sich die Kommission selbst.
 
 <sup>2</sup> Die Verbände erstellen jährlich einen Bericht zuhanden der Kommission. Dieser gibt insbesondere Aufschluss über die eingezogenen und die ausbezahlten Ausbildungsbeiträge.
 
@@ -126,28 +197,30 @@ beschliesst:
 
 ### § 5d Geltungsbereich <a id="art-5d"></a>
 
-<sup>1</sup> Zur Leistung eines Ausbildungsbeitrages an den sachlich zuständigen Verband verpflichtet sind Spitex-Organisationen und Pflegeheime,
+<sup>1</sup> Zur Leistung eines Ausbildungsbeitrages an den sachlich zuständigen Verband verpflichtet sind Spitex-Organisationen, Tages- und Nachtstrukturen und Pflegeheime,
 
 - a. welche für im Kanton Luzern erbrachte Pflegeleistungen Beiträge nach dem Pflegefinanzierungsgesetz[^art_5d-1] erhalten und
-- b. nicht bereits Beiträge entweder an einen Verband leisten, welche unmittelbar der finanziellen Unterstützung der Ausbildung von Pflegepersonal in den Betrieben dienen, oder Beiträge in einen die Pflege betreffenden Berufsbildungsfonds nach Artikel 60 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002[^art_5d-2] einzahlen.
+- b. welche sich nicht bereits mittels Verbandsbeitrag, welcher unmittelbar der finanziellen Unterstützung der Ausbildung von Betreuungs- und Pflegepersonal in den Betrieben dient, an der Ausbildung beteiligen, Zahlungen in einen Berufsbildungsfonds nach Artikel 60 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002[^art_5d-2] leisten oder einer Ausbildungsverpflichtung nach den Bestimmungen des Spitalgesetzes vom 11. September 2006[^art_5d-3] unterstehen.
 
-<sup>2</sup> Als Pflegepersonal gelten die Angehörigen folgender Pflegeberufe:
+<sup>2</sup> Als Betreuungs- und Pflegepersonal gelten die Angehörigen folgender Berufe:
 
 - a. Ausbildungsniveau Assistenzstufe
   - 1. Assistent oder Assistentin Gesundheit und Soziales EBA
 - b. Ausbildungsniveau Sekundarstufe II
   - 1. Fachmann oder Fachfrau Gesundheit (FaGe) EFZ
-  - 2. Fachmann oder Fachfrau Langzeitpflege und -betreuung EFZ
+  - 2. Fachmann oder Fachfrau Langzeitpflege und -betreuung FA
+  - 3. Fachmann oder Fachfrau Betreuung (FaBe) EFZ
 - c. Ausbildungsniveau Tertiärstufe
   - 1. dipl. Pflegefachmann oder dipl. Pflegefachfrau HF
   - 2. dipl. Pflegefachmann oder dipl. Pflegefachfrau FH
 
 [^art_5d-1]: SRL Nr. [867](https://srl.lu.ch/data/867/de)
 [^art_5d-2]: SR [412.10](https://db.clex.ch/link/Bund/412.10/de)
+[^art_5d-3]: SRL Nr. [800a](https://srl.lu.ch/data/800a/de)
 
 ### § 5e Bemessung der zu erbringenden Ausbildungsleistung <a id="art-5e"></a>
 
-<sup>1</sup> Der sachlich zuständige Verband bestimmt für jeden Leistungserbringer jährlich die zu erbringende Ausbildungsleistung für das laufende Jahr. Diese entspricht dem Total der Soll-Werte für die Pflegeberufe der drei Ausbildungsniveaus.
+<sup>1</sup> Der sachlich zuständige Verband bestimmt für jeden Leistungserbringer jährlich die zu erbringende Ausbildungsleistung für das laufende Jahr. Diese entspricht dem Total der Soll-Werte für die Betreuungs- und Pflegeberufe der drei Ausbildungsniveaus.
 
 <sup>2</sup> Der Soll-Wert eines Ausbildungsniveaus ist das Produkt der vom Leistungserbringer im vergangenen Jahr im Kanton Luzern erbrachten Pflegestunden im Sinn der KLV, des Bedarfsfaktors dieses Ausbildungsniveaus für die ambulante Krankenpflege oder die Krankenpflege im Pflegeheim sowie der für dieses Ausbildungsniveau anrechenbaren Kosten gemäss Anhang 2.
 
@@ -157,7 +230,7 @@ beschliesst:
 
 ### § 5f Erbringung der Ausbildungsleistung <a id="art-5f"></a>
 
-<sup>1</sup> Die Leistungserbringer bestimmen selbst, in welchen Pflegeberufen sie Personal ausbilden, um die Ausbildungsleistung zu erbringen.
+<sup>1</sup> Die Leistungserbringer bestimmen selbst, in welchen Berufen gemäss § 5d Absatz 2 sie Personal ausbilden, um die Ausbildungsleistung zu erbringen.
 
 <sup>2</sup> Sie können die Ausbildungsleistung im eigenen Betrieb erbringen oder Ausbildungsverbünde mit Leistungserbringern im Sinn von § 5d Absatz 1 bilden. Mit Bewilligung des zuständigen Verbandes nach § 5b kann die Ausbildungsleistung auch in einem Ausbildungsverbund mit einem Spital mit Standort im Kanton Luzern erbracht werden.
 
@@ -167,9 +240,9 @@ beschliesst:
 
 <sup>2</sup> Der Ist-Wert eines Ausbildungsniveaus ist das Produkt der Zahl der in einem Ausbildungsniveau Auszubildenden, des Bedarfsfaktors dieses Ausbildungsniveaus für die ambulante Krankenpflege oder die Krankenpflege im Pflegeheim im Sinn von § 5e Absatz 3 sowie der für dieses Ausbildungsniveau anrechenbaren Kosten gemäss Anhang 2.
 
-<sup>3</sup> Für die Ermittlung der Zahl der Auszubildenden anrechenbar sind grundsätzlich alle Personen, welche einen Ausbildungsgang besuchen, der zu einem Abschluss in einem Pflegeberuf nach § 5d Absatz 2 führt. Massgebend ist die Zahl der Auszubildenden per 31. Dezember des Vorjahres. Ebenfalls angerechnet werden können:
+<sup>3</sup> Für die Ermittlung der Zahl der Auszubildenden anrechenbar sind grundsätzlich alle Personen, welche einen Ausbildungsgang besuchen, der zu einem Abschluss in einem Beruf nach § 5d Absatz 2 führt. Massgebend ist die Zahl der Auszubildenden per 31. Dezember des Vorjahres. Ebenfalls angerechnet werden können:
 
-- a. Auszubildende Fachmann oder Fachfrau Betreuung EFZ und Personen, die sich auf die Berufsprüfung Fachmann oder Fachfrau Langzeitpflege und -betreuung EFZ vorbereiten, für das Ausbildungsniveau Sekundarstufe II, Letztere für maximal ein Jahr,
+- a. Personen, die sich auf die Berufsprüfung Fachmann oder Fachfrau Langzeitpflege und -betreuung FA vorbereiten, für das Ausbildungsniveau Sekundarstufe II für maximal ein Jahr,
 - b. Personen in der ergänzenden Bildung zum Fachmann oder zur Fachfrau Pflege beziehungsweise Betreuung EFZ (Validationsverfahren) mit maximal zwei Jahren. Bei Ausbildungsverbünden können die Leistungserbringer den Auszubildenden oder die Auszubildende anteilmässig im Umfang der im jeweiligen Betrieb absolvierten Ausbildungsdauer anrechnen. Praktikantinnen und Praktikanten, die sich in Ausbildung zum dipl. Pflegefachmann HF oder zur dipl. Pflegefachfrau HF befinden, sind nur für den Hauptausbildungsbetrieb anrechenbar. Solche, die sich in Ausbildung zum Fachmann oder zur Fachfrau Gesundheit EFZ oder Betreuung EFZ befinden und deren Praktikum sechs Monate oder weniger dauert, dürfen von dem Leistungserbringer angerechnet werden, mit welchem der Lehrvertrag besteht.
 
 ### § 5h Ausbildungsbeitrag <a id="art-5h"></a>
@@ -196,7 +269,7 @@ beschliesst:
 
 <sup>1</sup> Die Verordnung tritt am 1. Januar 2011 in Kraft. Sie ist zu veröffentlichen.
 
-## A1 Anhang 1: CH-Index 2011 (§ 4 Abs. 5c)
+## A1 Anhang 1: CH-Index 2011 (§ 4a Abs. 1c)
 
 ### § A1-1
 
@@ -234,8 +307,8 @@ beschliesst:
   - 2. dipl. Pflegefachmann / dipl. Pflegefachfrau FH: ambulante Krankenpflege Fr. 12 000 / Krankenpflege im Pflegeheim Fr. 8000
 - b. Ausbildungsniveau Sekundarstufe II
   - 1. Fachmann/Fachfrau Gesundheit (FaGe) EFZ: ambulante Krankenpflege Fr. 8000 / Krankenpflege im Pflegeheim Fr. 6000
-  - 2. Fachmann/Fachfrau Langzeitpflege und -betreuung EFZ: Krankenpflege im Pflegeheim Fr. 6000
-  - 3. Fachmann/Fachfrau Betreuung EFZ: Krankenpflege im Pflegeheim Fr. 5000
+  - 2. Fachmann/Fachfrau Langzeitpflege und -betreuung FA: Krankenpflege im Pflegeheim Fr. 6000
+  - 3. Fachmann/Fachfrau Betreuung EFZ: Krankenpflege im Pflegeheim Fr. 6000
 - c. Ausbildungsniveau Assistenzstufe: Assistent/Assistentin Gesundheit und Soziales EBA: Krankenpflege im Pflegeheim Fr. 4000
 
 ## A3 Anhang 3: Kantonaler Bedarf an Abschlüssen (§ 5e Abs. 3)
