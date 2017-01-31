@@ -3,7 +3,7 @@ canton: "BL"
 nr: "430"
 title: "Strassengesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/430"
-version_date: "2016-06-01"
+version_date: "2017-02-01"
 type: "Gesetz"
 adopted: "1986-03-24"
 in_force_since: "2003-05-19"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Strassengesetz
 
-Vom 24.03.1986 (Stand 01.06.2016)
+Vom 24.03.1986 (Stand 01.02.2017)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -503,6 +503,20 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>6</sup> Der Regierungsrat erstattet dem Landrat über die eingeleiteten Schritte und über den Sachstand mindestens halbjährlich Bericht.
 
+### § 43d Bauprojekt Rückbau der Rheinstrasse zwischen Pratteln und Liestal <a id="art-43d"></a>
+
+<sup>1</sup> Das umweltverträglich auszuführende Bauprojekt «Rückbau der Rheinstrasse zwischen Pratteln und Liestal» ist vorsorglich so auszugestalten, dass für länger dauernde Sperrungen der A22, insbesondere der Tunnelröhren, die Rheinstrasse mit 3 Fahrstreifen betrieben werden kann.
+
+<sup>2</sup> Ab dem Knoten Rheinstrasse/Wölferstrasse südwärts bis zum Kreisel Schauenburgstrasse hat die Fahrbahn eine Gesamtbreite von mindestens 9 Metern einzuhalten. Die 2-spurige Fahrbahn mit einem Mehrzweckstreifen in der Mitte und die Knoten sind so auszugestalten, dass bei voraussichtlich länger dauernden Sperrungen der A22, insbesondere der Sperrung einer oder beider Tunnelröhren wegen Schadenereignissen, eine temporäre 3-spurige Verkehrsführung innert weniger Tage eingerichtet werden kann.
+
+<sup>3</sup> Die Haltestellen für den öffentlichen Verkehr sind so zu realisieren, dass sie mit dem 3-spurigen Verkehrsfluss verträglich sind.
+
+<sup>4</sup> Ab dem Knoten Rheinstrasse/Wölferstrasse ist vorsorglich eine temporäre Einfahrt in die A22 in Richtung Basel zu realisieren (als Ergänzung des Halbanschlusses Frenkendorf/Füllinsdorf Nord).
+
+<sup>5</sup> Den Bedürfnissen des Langsamverkehrs ist Rechnung zu tragen.
+
+<sup>6</sup> Mit Inkrafttreten dieser Bestimmungen werden sämtliche damit in Widerspruch stehenden kantonalen Nutzungsplanungen und damit zusammenhängende Beschlüsse, insbesondere das am 12. August 2002 rechtskräftig erklärte Teilprojekt Rheinstrasse, aufgehoben.
+
 ### § 44 Aufhebung bisherigen Rechts <a id="art-44"></a>
 
 <sup>1</sup> Das Gesetz vom 30. November 1916[^art_44-1] über das Strassenwesen wird aufgehoben.
@@ -519,7 +533,7 @@ Fundstelle: GS 29.252
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2086)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2401)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -567,3 +581,5 @@ Fundstelle: GS 29.252
 | 13.02.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.067 |
 | 02.10.2014 | 01.06.2016 | § 43c | eingefügt | GS 2016.014 |
 | 02.10.2014 | 01.06.2016 | Anhang 1 | Inhalt geändert | GS 2016.014 |
+| 16.06.2016 | 01.02.2017 | § 43d | eingefügt | GS 2017.001 |
+| 16.06.2016 | 01.02.2017 | Anhang 1 | Inhalt geändert | GS 2017.001 |
