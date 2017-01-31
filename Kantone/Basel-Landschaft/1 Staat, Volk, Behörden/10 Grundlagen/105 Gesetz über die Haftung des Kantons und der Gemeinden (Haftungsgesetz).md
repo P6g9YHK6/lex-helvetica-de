@@ -4,7 +4,7 @@ nr: "105"
 title: "Gesetz über die Haftung des Kantons und der Gemeinden"
 short: "Haftungsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/105"
-version_date: "2014-01-01"
+version_date: "2017-02-01"
 type: "Gesetz"
 adopted: "2008-04-24"
 in_force_since: "1995-01-01"
@@ -15,15 +15,15 @@ source_format: "lexwork"
 
 (Haftungsgesetz)
 
-Vom 24.04.2008 (Stand 01.01.2014)
+Vom 24.04.2008 (Stand 01.02.2017)
 
 Der Landrat des Kantons Basel-Landschaft,
 
-gestützt auf § 13, § 60 und § 63 Absatz 1 der Kantonsverfassung[^preamble-1],
+gestützt auf § 13, § 60 und § 63 Abs. 1 der Kantonsverfassung[^preamble-1],
 
 beschliesst:[^preamble-2]
 
-[^preamble-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de)
+[^preamble-1]: [SGS 100](https://bl.clex.ch/data/100/de/art13)
 [^preamble-2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 26. Juni 2008.
 
 ## 1 Allgemeines
@@ -32,7 +32,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Als Staat im Sinne dieses Gesetzes gelten der Kanton, die Gemeinden und die weiteren Körperschaften und Organe gemäss dem Gemeindegesetz sowie die juristischen Personen des kantonalen öffentlichen Rechts mit Ausnahme der Basellandschaftlichen Kantonalbank, der Basellandschaftlichen Pensionskasse und der Landeskirchen.
 
-<sup>2</sup> Als Mitarbeitende im Sinne dieses Gesetzes gelten, wer
+<sup>2</sup> Als Mitarbeitende im Sinne dieses Gesetzes gelten, wer:
 
 - a. in einem Arbeitsverhältnis zum Staat steht;
 - b. nebenamtliche Richterin oder nebenamtlicher Richter ist;
@@ -49,7 +49,7 @@ beschliesst:[^preamble-2]
 
 <sup>3</sup> Soweit der Staat als Subjekt des Zivilrechts auftritt, ist dieses anzuwenden.
 
-[^art_2-1]: SR 220
+[^art_2-1]: [SR 220](https://db.clex.ch/link/Bund/220/de)
 
 ## 2 Haftung des Staates
 
@@ -69,7 +69,7 @@ beschliesst:[^preamble-2]
 
 ### § 5 Herabsetzungsgründe und Haftungsausschluss <a id="art-5"></a>
 
-<sup>1</sup> Die Haftung des Staates entfällt insbesondere, wenn
+<sup>1</sup> Die Haftung des Staates entfällt insbesondere, wenn:
 
 - a. der Schaden aufgrund höherer Gewalt, durch das Verhalten einer dritten oder der geschädigten Person eingetreten ist;
 - b. die geschädigte Person es unterlässt, Rechtsmittel zu ergreifen, die ihr zur Verfügung standen, um sich dem schädigenden Verhalten zu widersetzen.
@@ -80,7 +80,7 @@ beschliesst:[^preamble-2]
 
 ### § 6 Haftung für rechtmässiges Verhalten des Staates <a id="art-6"></a>
 
-<sup>1</sup> Der Staat haftet auch für den Schaden, den seine Mitarbeitenden rechtmässig verursacht haben, wenn einzelne unverhältnismässig schwer betroffen sind und ihnen daher nicht zugemutet werden kann, den Schaden selbst zu tragen (§ 13 Absatz 2 [KV](https://bl.clex.ch/data/100/de)).
+<sup>1</sup> Der Staat haftet auch für den Schaden, den seine Mitarbeitenden rechtmässig verursacht haben, wenn einzelne unverhältnismässig schwer betroffen sind und ihnen daher nicht zugemutet werden kann, den Schaden selbst zu tragen (§ 13 Abs. 2 KV[^art_6-1]).
 
 <sup>2</sup> Die Haftung des Staates für rechtmässiges Verhalten entfällt insbesondere, wenn:
 
@@ -89,22 +89,27 @@ beschliesst:[^preamble-2]
 
 <sup>3</sup> Im Übrigen sind die Herabsetzungs- und Ausschliessungsgründe gemäss § 5 dieses Gesetzes und den Bestimmungen des Schweizerischen Obligationenrechts sinngemäss anwendbar.
 
+[^art_6-1]: [SGS 100](https://bl.clex.ch/data/100/de/art13)
+
 ### § 7 Verfahren <a id="art-7"></a>
 
 <sup>1</sup> Forderungen geschädigter Personen werden aufgrund verwaltungsgerichtlicher Klage vom Kantonsgericht, Abteilung Verfassungs- und Verwaltungsrecht, beurteilt.
 
-<sup>2</sup> Für Forderungen von Mitarbeitenden gegen den Staat aus dem Arbeitsverhältnis ist das Verfahren gemäss Personalgesetz[^art_7-1] anwendbar.
+<sup>1<sup>bis</sup></sup> Forderungen geschädigter Personen, die zu einer Beschwerde in Zivilsachen an das Bundesgericht gemäss Art. 72 Abs. 2 des Bundesgesetzes über das Bundesgericht vom 17. Juni 2005[^art_7-1] führen könnten, werden durch die zuständige Stelle gemäss Abs. 3 mittels Verfügung entschieden. Die Verfügung ist mit Verwaltungsgerichtsbeschwerde an das Kantonsgericht anfechtbar.
+
+<sup>2</sup> Für Forderungen von Mitarbeitenden gegen den Staat aus dem Arbeitsverhältnis ist das Verfahren gemäss Personalgesetz[^art_7-2] anwendbar.
 
 <sup>3</sup> Forderungen gegen den Staat können für Einigungsverhandlungen bei der zuständigen Instanz angemeldet werden. Zuständig ist:
 
 - a. die sachlich zuständige Direktion für die Kantonsverwaltung;
-- b. die jeweilige Spitaldirektion für die Belange ihres Spitalbetriebs;
+- b. …
 - c. die Geschäftsleitung des Kantonsgerichts für die Gerichte;
 - d. der Ombudsman für die Ombudsstelle;
 - e. die jeweilige Gemeindeverwaltung für kommunale Angelegenheiten;
 - f. die jeweilige juristische Person des öffentlichen Rechts für ihre Angelegenheiten.
 
-[^art_7-1]: SGS [150](https://bl.clex.ch/data/150/de)
+[^art_7-1]: [SR 173.110](https://db.clex.ch/link/Bund/173.110/de)
+[^art_7-2]: [SGS 150](https://bl.clex.ch/data/150/de)
 
 ### § 8 Mehrere Gemeinwesen <a id="art-8"></a>
 
@@ -168,14 +173,14 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Zum Entscheid über Eigenschaden- und Rückgriffsforderungen sowie Schadloshaltung ist die Anstellungs- oder Wahlbehörde oder aber die juristische Person des öffentlichen Rechts, die die oder den Mitarbeitenden angestellt hat, zuständig.
 
-<sup>2</sup> Abweichend von Absatz 1 ist zuständig:
+<sup>2</sup> Abweichend von Abs. 1 ist zuständig:
 
-- a. der Landrat bei Forderungen gegen Mitglieder des Regierungsrates oder gegen den Ombudsman;
+- a. der Landrat bei Forderungen gegen Mitglieder des Regierungsrats oder gegen den Ombudsman;
 - b. die Geschäftsleitung des Kantonsgerichts bei Forderungen gegen Mitglieder der Gerichte der unteren Instanzen
 - c. der Gemeinderat bei Forderungen gegen Mitarbeitende der Gemeinden und Mitglieder von Behörden der Gemeinden;
-- d. der Regierungsrat bei Forderungen gegen Mitglieder des Gemeinderates.
+- d. der Regierungsrat bei Forderungen gegen Mitglieder des Gemeinderats.
 
-<sup>3</sup> Entscheide des Landrates und des Regierungsrates können mit Beschwerde an das Kantonsgericht, Abteilung Verfassungs- und Verwaltungsrecht, weitergezogen werden.
+<sup>3</sup> Entscheide des Landrats und des Regierungsrats können mit Beschwerde an das Kantonsgericht, Abteilung Verfassungs- und Verwaltungsrecht, weitergezogen werden.
 
 ### § 20 Prüfungsbefugnis bei Rückgriffsforderungen <a id="art-20"></a>
 
@@ -230,7 +235,7 @@ beschliesst:[^preamble-2]
 
 ### § 28 Inkrafttreten <a id="art-28"></a>
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes[^art_28-1].
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes.[^art_28-1]
 
 [^art_28-1]: Vom Regierungsrat am 19. August 2008 auf den 1. September 2008 in Kraft gesetzt.
 
@@ -238,4 +243,4 @@ GS 36.0732
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/2118)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/9911)
