@@ -11,6 +11,6 @@
 | [441.100](441.100%20Personalordnung%20der%20Universit%C3%A4t%20Basel.md) | Personalordnung der Universität Basel |  | 1998-10-22 | 2015-12-06 |
 | [441.150](441.150%20Gehaltsordnung%20der%20Universit%C3%A4t%20Basel.md) | Gehaltsordnung der Universität Basel |  | 2003-06-15 | 2009-04-26 |
 | [441.200](441.200%20Ordnung%20%C3%BCber%20Nebent%C3%A4tigkeiten%2C%20Vereinbarungen%20mit%20Dritten%20und%20die%20Verwertung%20von%20geistigem%20Eigentum%E2%80%A6.md) | Ordnung über Nebentätigkeiten, Vereinbarungen mit Dritten und die Verwertung von geistigem Eigentum im Rahmen der universitären Tätigkeit |  | 2004-09-23 | 2007-08-09 |
-| [441.310](441.310%20Ordnung%20f%C3%BCr%20das%20Wissenschaftliche%20Personal%20an%20der%20Universit%C3%A4t%20Basel.md) | Ordnung für das Wissenschaftliche Personal an der Universität Basel |  | 1990-01-01 | 2013-05-19 |
+| [441.310](441.310%20Ordnung%20f%C3%BCr%20das%20Wissenschaftliche%20Personal%20an%20der%20Universit%C3%A4t%20Basel.md) | Ordnung für das Wissenschaftliche Personal an der Universität Basel |  | 1990-01-01 | 2017-02-01 |
 | [441.400](441.400%20Habilitationsordnung%20der%20Universit%C3%A4t%20Basel.md) | Habilitationsordnung der Universität Basel |  | 2003-06-26 | 2014-02-20 |
 | [441.800](441.800%20Studierenden-Ordnung%20der%20Universit%C3%A4t%20Basel.md) | Studierenden-Ordnung der Universität Basel |  | 2005-10-01 | 2014-06-05 |
