@@ -4,7 +4,7 @@ nr: "865"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 short: "EGKVG"
 link: "https://srl.lu.ch/app/de/texts_of_law/865"
-version_date: "2013-06-01"
+version_date: "2017-02-01"
 type: "Gesetz"
 adopted: "1998-03-23"
 in_force_since: "1998-08-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Einführungsgesetz zum Bundesgesetz über die Krankenversicherung
 
-vom 23.03.1998 (Stand 01.06.2013)
+vom 23.03.1998 (Stand 01.02.2017)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -33,15 +33,16 @@ beschliesst:
 
 <sup>3</sup> Für die Finanzierung der stationären Leistungen der Spitäler und Geburtshäuser gilt das Spitalgesetz vom 11. September 2006[^art_1-3].
 
-<sup>4</sup> Für die Finanzierung der Pflegeleistungen im Sinn von Artikel 25a KVG gilt das Pflegefinanzierungsgesetz vom 13. September 2010[^art_1-4].
+<sup>4</sup> Für die Finanzierung der Pflegeleistungen im Sinn von Artikel 25a KVG[^art_1-4] gilt das Betreuungs- und Pflegegesetz vom 13. September 2010[^art_1-5].
 
-<sup>5</sup> Die Voraussetzungen für die Gleichstellung der Ärzte und Ärztinnen mit einer kantonalen Bewilligung zur Führung einer Apotheke mit den zugelassenen Apothekern und Apothekerinnen (Art. 37 Abs. 3 KVG) sind im Gesetz über das Gesundheitswesen (Gesundheitsgesetz) vom 29. Juni 1981[^art_1-5] geregelt.
+<sup>5</sup> Die Voraussetzungen für die Gleichstellung der Ärzte und Ärztinnen mit einer kantonalen Bewilligung zur Führung einer Apotheke mit den zugelassenen Apothekern und Apothekerinnen (Art. 37 Abs. 3 KVG) sind im Gesundheitsgesetz vom 13. September 2005[^art_1-6] geregelt.
 
 [^art_1-1]: SR [832.10](https://db.clex.ch/link/Bund/832.10/de), Bundesgesetz über die Krankenversicherung vom 18. März 1994. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_1-2]: SRL Nr. [866](https://srl.lu.ch/data/866/de)
 [^art_1-3]: SRL Nr. [800a](https://srl.lu.ch/data/800a/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^art_1-4]: SRL Nr. [867](https://srl.lu.ch/data/867/de) (G 2010 276)
-[^art_1-5]: SRL Nr. [800](https://srl.lu.ch/data/800/de)
+[^art_1-4]: SR [832.10](https://db.clex.ch/link/Bund/832.10/de)
+[^art_1-5]: SRL Nr. [867](https://srl.lu.ch/data/867/de)
+[^art_1-6]: SRL Nr. [800](https://srl.lu.ch/data/800/de)
 
 ## 2 Vollzug der obligatorischen Krankenpflegeversicherung
 
@@ -146,7 +147,9 @@ beschliesst:
 
 ### § 8 Zivilgerichte <a id="art-8"></a>
 
-<sup>1</sup> Die Bezirksgerichte beurteilen Streitigkeiten zwischen Versicherern und Versicherten aus Zusatzversicherungen zur sozialen Krankenversicherung im Sinn von Artikel 12 Absatz 2 KVG.
+<sup>1</sup> Die Bezirksgerichte beurteilen Streitigkeiten zwischen Versicherern und Versicherten aus Zusatzversicherungen zur sozialen Krankenversicherung im Sinn von Artikel 2 Absatz 2 des Bundesgesetzes betreffend die Aufsicht über die soziale Krankenversicherung vom 26. September 2014[^art_8-1].
+
+[^art_8-1]: SR [832.12](https://db.clex.ch/link/Bund/832.12/de)
 
 ## 4 Schlussbestimmungen
 
@@ -196,3 +199,6 @@ K 1998 799 | G 1998 125
 | 07.11.2011 | 01.10.2012 | § 5 | geändert | G 2012 85 |
 | 07.11.2011 | 01.10.2012 | § 5a | eingefügt | G 2012 85 |
 | 07.11.2011 | 01.10.2012 | § 9a | eingefügt | G 2012 85 |
+| 07.11.2016 | 01.02.2017 | § 1 Abs. 4 | geändert | G 2017-008 |
+| 07.11.2016 | 01.02.2017 | § 1 Abs. 5 | geändert | G 2017-008 |
+| 07.11.2016 | 01.02.2017 | § 8 Abs. 1 | geändert | G 2017-008 |
