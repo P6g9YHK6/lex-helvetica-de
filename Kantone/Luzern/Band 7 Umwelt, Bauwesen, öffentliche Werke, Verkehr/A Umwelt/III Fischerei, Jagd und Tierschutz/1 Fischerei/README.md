@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -24,6 +24,4 @@
 | [724b](724b%20Ausf%C3%BChrungsbestimmungen%20zur%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md) | Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee |  | 2009-01-01 | 2009-01-01 |
 | [800e](800e%20Beschluss%20%C3%BCber%20den%20kantonalen%20Anteil%20an%20der%20Abgeltung%20der%20station%C3%A4ren%20Leistungen%20von%20Spit%C3%A4lern%E2%80%A6.md) | Beschluss über den kantonalen Anteil an der Abgeltung der stationären Leistungen von Spitälern und Geburtshäusern in den Jahren 2015 bis 2017 |  | 2015-01-01 | 2015-01-01 |
 | [867e](867e%20Beschluss%20%C3%BCber%20den%20kantonalen%20Anteil%20an%20der%20Verg%C3%BCtung%20der%20Kosten%20der%20Akut-%20und%20%C3%9Cbergangspflege%E2%80%A6.md) | Beschluss über den kantonalen Anteil an der Vergütung der Kosten der Akut- und Übergangspflege im Jahr 2017 |  | 2017-01-01 | 2017-01-01 |
-| [892c](892c%20Gesetz%20%C3%BCber%20Angebote%20f%C3%BCr%20Betagte%20und%20Pflegebed%C3%BCrftige%20sowie%20%C3%BCber%20die%20Aufnahme%20von%20Personen%E2%80%A6.md) | Gesetz über Angebote für Betagte und Pflegebedürftige sowie über die Aufnahme von Personen in Privathaushalte, Heime und sonstige Einrichtungen |  | 2016-01-01 | 2016-01-01 |
-| [892d](892d%20Verordnung%20zum%20Gesetz%20%C3%BCber%20Angebote%20f%C3%BCr%20Betagte%20und%20Pflegebed%C3%BCrftige%20sowie%20%C3%BCber%20die%20Aufnahme%E2%80%A6.md) | Verordnung zum Gesetz über Angebote für Betagte und Pflegebedürftige sowie über die Aufnahme von Personen in Privathaushalte, Heime und sonstige Einrichtungen |  | 2016-01-01 | 2016-01-01 |
 | [894c](894c%20Beschluss%20%C3%BCber%20die%20Beitragsans%C3%A4tze%20in%20sozialen%20Einrichtungen%20gem%C3%A4ss%20%C2%A7%202%E2%80%A6%20%28Beitragsbeschluss%29.md) | Beschluss über die Beitragsansätze in sozialen Einrichtungen gemäss § 2 des Gesetzes über soziale Einrichtungen | Beitragsbeschluss | 1996-11-01 | 2017-01-01 |
