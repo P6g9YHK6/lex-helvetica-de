@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 58](https://img.shields.io/badge/Erlasse-58-A3261F)
+![Erlasse: 59](https://img.shields.io/badge/Erlasse-59-A3261F)
 
 ## Bereiche
 
@@ -71,3 +71,4 @@
 | [0.974.279.8](0.974.279.8%20Rahmenabkommen%20mit%20der%20Regierung%20der%20Republik%20Jemen%20%C3%BCber%20technische%20und%20finanzielle%E2%80%A6%20%282012%29.md) | Rahmenabkommen vom 28. April 2012 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Jemen über technische und finanzielle Zusammenarbeit |  | 2012-04-28 | 2012-04-28 ([AS 2012 3929](https://fedlex.data.admin.ch/eli/oc/2012/455)) |
 | [0.974.281.81](0.974.281.81%20Abkommen%20%C3%BCber%20die%20technische%20Zusammenarbeit%20mit%20der%20Sozialistischen%20F%C3%B6derativen%20Republik%E2%80%A6%20%281966%29.md) | Abkommen vom 1. Dezember 1966 über die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Sozialistischen Föderativen Republik Jugoslawien |  | 1966-12-01 | 2003-08-15 ([AS 2004 2599](https://fedlex.data.admin.ch/eli/oc/2004/315)) |
 | [0.974.281.82](0.974.281.82%20Abkommen%20mit%20der%20F%C3%B6derativen%20Republik%20Jugoslawien%20%C3%BCber%20technische%20und%20finanzielle%20Zusammenarbeit%20%282003%29.md) | Abkommen vom 21. Februar 2003 zwischen der Schweizerischen Eidgenossenschaft und der Föderativen Republik Jugoslawien über technische und finanzielle Zusammenarbeit |  | 2003-08-15 | 2003-08-15 ([AS 2004 2599](https://fedlex.data.admin.ch/eli/oc/2004/315)) |
+| [0.974.282.71](0.974.282.71%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Simbabwe%20%C3%BCber%20die%20internationale%20Zusammenarbeit%20%282017%29.md) | Abkommen vom 9. Februar 2017 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Simbabwe über die internationale Zusammenarbeit |  | 2017-02-09 | 2017-02-09 ([AS 2017 2157](https://fedlex.data.admin.ch/eli/oc/2017/194)) |
