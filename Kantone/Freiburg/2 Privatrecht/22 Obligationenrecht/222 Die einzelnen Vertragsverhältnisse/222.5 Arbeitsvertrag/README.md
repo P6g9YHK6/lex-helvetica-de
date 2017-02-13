@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [222.5.91](222.5.91%20Verordnung%20%C3%BCber%20die%20Festsetzung%20eines%20Normalarbeitsvertrages%20f%C3%BCr%20die%20Mitarbeiterinnen%E2%80%A6.md) | Verordnung über die Festsetzung eines Normalarbeitsvertrages für die Mitarbeiterinnen und Mitarbeiter im Hausdienst |  | 1989-07-01 | 2014-05-20 ([FR 2014_045](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3979/pdf_file)) |
+| [222.5.91](222.5.91%20Beschluss%20%C3%BCber%20die%20Festsetzung%20eines%20Normalarbeitsvertrages%20f%C3%BCr%20die%20Mitarbeiter%20im%20Hausdienst.md) | Beschluss über die Festsetzung eines Normalarbeitsvertrages für die Mitarbeiter im Hausdienst |  | 1989-07-01 | 2017-02-14 ([FR 2017_014](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4831/pdf_file)) |
 | [222.5.92](222.5.92%20Beschluss%20%C3%BCber%20den%20Normalarbeitsvertrag%20f%C3%BCr%20die%20Landwirtschaft.md) | Beschluss über den Normalarbeitsvertrag für die Landwirtschaft |  | 1996-07-01 | 2011-01-01 ([FR 2010_153](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1155/pdf_file)) |
