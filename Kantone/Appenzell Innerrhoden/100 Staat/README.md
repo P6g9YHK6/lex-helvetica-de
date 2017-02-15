@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 66](https://img.shields.io/badge/Erlasse-66-A3261F)
+![Erlasse: 65](https://img.shields.io/badge/Erlasse-65-A3261F)
 
 ## Bereiche
 
@@ -27,6 +27,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [000.000](000.000%20Systematisches%20Inhaltsverzeichnis.md) | Systematisches Inhaltsverzeichnis |  | 2007-03-01 | 2011-01-01 |
 | [000.001](000.001%20Alphabetisches%20Register.md) | Alphabetisches Register |  | 2011-01-01 | 2017-01-01 |
 | [000.002](000.002%20Systematisches%20Inhaltsverzeichnis.md) | Systematisches Inhaltsverzeichnis |  | 2017-01-01 | 2017-01-01 |
