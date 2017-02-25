@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [153.260](153.260%20Gesetz%20%C3%BCber%20die%20Information%20und%20den%20Datenschutz%20%28Informations-%20und%20Datenschutzgesetz%2C%20IDG%29.md) | Gesetz über die Information und den Datenschutz | Informations- und Datenschutzgesetz, IDG | 2005-08-14 | 2016-07-01 ([BS 2015-054](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/138/pdf_file)) |
 | [153.270](153.270%20Verordnung%20%C3%BCber%20die%20Information%20und%20den%20Datenschutz%20%28Informations-%20und%20Datenschutzverordnung%2C%20IDV%29.md) | Verordnung über die Information und den Datenschutz | Informations- und Datenschutzverordnung, IDV | 2012-01-01 | 2014-02-16 |
 | [153.280](153.280%20Gesch%C3%A4ftsordnung%20des%20Regierungsrates%20zum%20Gesetz%E2%80%A6%20%28Gesch%C3%A4ftsordnung%20Information%20und%20Datenschutz%29.md) | Geschäftsordnung des Regierungsrates zum Gesetz über die Information und den Datenschutz | Geschäftsordnung Information und Datenschutz | 2012-01-01 | 2012-01-01 |
+| [153.300](153.300%20Gesetz%20%C3%BCber%20ein%20zentrales%20elektronisches%20Beh%C3%B6rdenportal%20%28Beh%C3%B6rdenportalgesetz%29.md) | Gesetz über ein zentrales elektronisches Behördenportal | Behördenportalgesetz | 2017-02-26 | 2017-02-26 ([BS 2017-011](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/327/pdf_file)) |
 | [153.310](153.310%20Verordnung%20%C3%BCber%20den%20Datenmarkt%20%28Datenmarktverordnung%2C%20DMV%29.md) | Verordnung über den Datenmarkt | Datenmarktverordnung, DMV | 2005-08-28 | 2012-01-01 |
 | [153.320](153.320%20Verordnung%20%C3%BCber%20die%20Informationssicherheit%20%28ISV%29.md) | Verordnung über die Informationssicherheit | ISV | 2002-04-28 | 2016-12-18 |
 | [153.330](153.330%20Weisung%20des%20Regierungsrates%20betreffend%20die%20Aufnahme%20von%20Telephongespr%C3%A4chen%20in%20der%20Verwaltung.md) | Weisung des Regierungsrates betreffend die Aufnahme von Telephongesprächen in der Verwaltung |  | 1991-10-03 | 1991-10-03 |
