@@ -4,7 +4,7 @@ nr: "894b"
 title: "Verordnung zum Gesetz über soziale Einrichtungen"
 short: "SEV"
 link: "https://srl.lu.ch/app/de/texts_of_law/894b"
-version_date: "2017-01-01"
+version_date: "2017-03-01"
 type: "Verordnung"
 adopted: "2020-01-07"
 in_force_since: "1995-07-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verordnung zum Gesetz über soziale Einrichtungen
 
-vom 11.12.2007 (Stand 01.01.2017)
+vom 11.12.2007 (Stand 01.03.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -102,7 +102,7 @@ beschliesst:
 
 ### § 7 Leistungsvereinbarungen <a id="art-7"></a>
 
-<sup>1</sup> Die Dienststelle Soziales und Gesellschaft handelt auf der Grundlage der Anerkennung und des Leistungsauftrages mit den anerkannten sozialen Einrichtungen jährlich eine Leistungsvereinbarung aus und stellt dem Gesundheits- und Sozialdepartement Antrag.
+<sup>1</sup> Die Dienststelle Soziales und Gesellschaft handelt auf der Grundlage der Anerkennung und des Leistungsauftrages mit den anerkannten sozialen Einrichtungen eine Leistungsvereinbarung aus und stellt dem Gesundheits- und Sozialdepartement Antrag.
 
 ## 3 Anerkennung
 
@@ -272,7 +272,7 @@ beschliesst:
 
 ### § 26 Grundsätze <a id="art-26"></a>
 
-<sup>1</sup> Die Leistungspauschale wird jährlich in der Leistungsvereinbarung festgelegt.
+<sup>1</sup> Die Leistungspauschale wird in der Leistungsvereinbarung festgelegt.
 
 <sup>2</sup> Die Grundlage für die Festlegung der Leistungspauschale bilden der Nettoaufwand sowie die Auslastung der beiden letzten abgeschlossenen Betriebsjahre und des laufenden Budgetjahres, sofern sich die Struktur und das Angebot der anerkannten sozialen Einrichtung nicht wesentlich verändert haben. Quersubventionierungen anderer Angebote oder durch andere Angebote sind untersagt.
 
@@ -430,3 +430,5 @@ G 2007 544
 | 09.12.2014 | 01.01.2015 | § 19 Abs. 1, a. | geändert | G 2014 421 |
 | 20.12.2016 | 01.01.2017 | § 19 Abs. 1, a., 1. | geändert | G 2016-73 |
 | 20.12.2016 | 01.01.2017 | § 19 Abs. 1, a., 2. | geändert | G 2016-73 |
+| 17.02.2017 | 01.03.2017 | § 7 Abs. 1 | geändert | G 2017-046 |
+| 17.02.2017 | 01.03.2017 | § 26 Abs. 1 | geändert | G 2017-046 |
