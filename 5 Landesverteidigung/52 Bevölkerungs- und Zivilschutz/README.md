@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [520.11](520.11%20Verordnung%20%C3%BCber%20den%20Zivilschutz%20%28Zivilschutzverordnung%2C%20ZSV%29%20%282003%29.md) | Verordnung vom 5. Dezember 2003 über den Zivilschutz (Zivilschutzverordnung, ZSV) | ZSV | 2004-01-01 | 2015-02-01 ([AS 2015 195](https://fedlex.data.admin.ch/eli/oc/2015/25)) |
 | [520.112](520.112%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Funktionen%2C%20die%20Grade%20und%20den%20Sold%20im%20Zivilschutz%20%28FGSV%29.md) | Verordnung des VBS vom 9. Dezember 2003 über die Funktionen, die Grade und den Sold im Zivilschutz (FGSV) | FGSV | 2004-01-01 | 2015-11-01 ([AS 2015 3933](https://fedlex.data.admin.ch/eli/oc/2015/660)) |
 | [520.12](520.12%20Verordnung%20%C3%BCber%20die%20Warnung%2C%20Alarmierung%20und%20das%20Sicherheitsfunknetz%20der%20Schweiz%20%28Alarmierungs%E2%80%A6%20%282010%29.md) | Verordnung vom 18. August 2010 über die Warnung, Alarmierung und das Sicherheitsfunknetz der Schweiz (Alarmierungs- und Sicherheitsfunkverordnung, VWAS) | VWAS | 2011-01-01 | 2017-03-01 ([AS 2017 605](https://fedlex.data.admin.ch/eli/oc/2017/103)) |
+| [520.126](520.126%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Durchf%C3%BChrung%20von%20Tests%20der%20Systeme%20zur%20Alarmierung%20der%20Bev%C3%B6lkerung%20%28VTSA%29.md) | Verordnung des VBS vom 27. Januar 2017 über die Durchführung von Tests der Systeme zur Alarmierung der Bevölkerung (VTSA) | VTSA | 2017-03-01 | 2017-03-01 ([AS 2017 609](https://fedlex.data.admin.ch/eli/oc/2017/104)) |
 | [520.13](520.13%20Verordnung%20%C3%BCber%20die%20Koordination%20des%20Wetterdienstes.md) | Verordnung vom 21. August 2013 über die Koordination des Wetterdienstes |  | 2013-10-01 | 2013-10-01 ([AS 2013 3167](https://fedlex.data.admin.ch/eli/oc/2013/603)) |
 | [520.14](520.14%20Verordnung%20%C3%BCber%20Eins%C3%A4tze%20des%20Zivilschutzes%20zugunsten%20der%20Gemeinschaft%20%28VEZG%29.md) | Verordnung vom 6. Juni 2008 über Einsätze des Zivilschutzes zugunsten der Gemeinschaft (VEZG) | VEZG | 2008-07-01 | 2015-02-01 ([AS 2015 195](https://fedlex.data.admin.ch/eli/oc/2015/25)) |
 | [520.15](520.15%20Verordnung%20%C3%BCber%20die%20medizinische%20Beurteilung%20der%20Schutzdiensttauglichkeit%E2%80%A6%20%28VMBS%29.md) | Verordnung vom 5. Dezember 2003 über die medizinische Beurteilung der Schutzdiensttauglichkeit und der Schutzdienstfähigkeit (VMBS) | VMBS | 2004-01-01 | 2013-01-01 ([AS 2012 6493](https://fedlex.data.admin.ch/eli/oc/2012/777)) |
