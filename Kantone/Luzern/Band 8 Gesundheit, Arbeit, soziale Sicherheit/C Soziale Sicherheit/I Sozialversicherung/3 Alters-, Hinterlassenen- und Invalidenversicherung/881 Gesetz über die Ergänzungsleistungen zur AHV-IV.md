@@ -3,7 +3,7 @@ canton: "LU"
 nr: "881"
 title: "Gesetz über die Ergänzungsleistungen zur AHV/IV"
 link: "https://srl.lu.ch/app/de/texts_of_law/881"
-version_date: "2016-01-01"
+version_date: "2017-03-01"
 type: "Gesetz"
 adopted: "2007-09-10"
 in_force_since: "2003-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Gesetz über die Ergänzungsleistungen zur AHV/IV
 
-vom 10.09.2007 (Stand 01.01.2016)
+vom 10.09.2007 (Stand 01.03.2017)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -86,7 +86,7 @@ beschliesst:
 
 <sup>1</sup> Bund, Kanton und Gemeinden finanzieren die Ergänzungsleistungen.
 
-<sup>2</sup> Vom Aufwand, der nach Abzug des Bundesbeitrags verbleibt, tragen der Kanton 30 Prozent und die Gesamtheit der Gemeinden 70 Prozent.
+<sup>2</sup> Vom Aufwand, der nach Abzug des Bundesbeitrags verbleibt, tragen der Kanton 30 Prozent und die Gesamtheit der Gemeinden 70 Prozent. Vom 1. Januar 2018 bis zum 31. Dezember 2019 trägt die Gesamtheit der Gemeinden 100 Prozent des verbleibenden Aufwands für Ergänzungsleistungen zu einer AHV-Rente.
 
 <sup>3</sup> Der Anteil der einzelnen Gemeinden am Aufwand berechnet sich nach Massgabe der ständigen Wohnbevölkerung.
 
@@ -121,3 +121,4 @@ K 2007 2497 | G 2007 372
 | 13.09.2010 | 01.01.2011 | § 3 Abs. 2 | geändert | G 2010 276 |
 | 11.03.2013 | 01.01.2014 | § 7 Abs. 1 | geändert | G 2013 231 |
 | 01.12.2014 | 01.01.2016 | § 5 Abs. 1 | geändert | G 2015 70 |
+| 12.12.2016 | 01.03.2017 | § 12 Abs. 2 | geändert | G 2017-034 |
