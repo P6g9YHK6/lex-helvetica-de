@@ -15,7 +15,7 @@
 | [916.120](916.120%20Dekret%20%C3%BCber%20die%20Blockierung-Finanzierung%20im%20Walliser%20Weinbau.md) | Dekret über die Blockierung-Finanzierung im Walliser Weinbau |  | 2013-10-11 | 2013-10-11 |
 | [916.142](916.142%20Verordnung%20%C3%BCber%20den%20Rebbau%20und%20den%20Wein%20%28VRW%29.md) | Verordnung über den Rebbau und den Wein | VRW | 2004-05-01 | 2017-01-01 |
 | [916.148](916.148%20Verordnung%20%C3%BCber%20die%20Echtheit%20der%20Walliser%20Rebpflanzen.md) | Verordnung über die Echtheit der Walliser Rebpflanzen |  | 1999-09-01 | 1999-09-01 |
-| [916.340](916.340%20Verordnung%20%C3%BCber%20die%20Haltung%20und%20die%20Schlachtung%20von%20Tieren.md) | Verordnung über die Haltung und die Schlachtung von Tieren |  | 2005-06-01 | 2005-06-01 |
+| [916.340](916.340%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20Bundesgesetzgebung%20%C3%BCber%20das%20Schlachten%20und%20die%20Fleischkontrolle.md) | Verordnung über den Vollzug der Bundesgesetzgebung über das Schlachten und die Fleischkontrolle |  | 2005-06-01 | 2017-03-01 |
 | [916.4](916.4%20Ausf%C3%BChrungsgesetz%20zum%20eidgen%C3%B6ssischen%20Tierseuchengesetz.md) | Ausführungsgesetz zum eidgenössischen Tierseuchengesetz |  | 2009-01-01 | 2009-01-01 |
 | [916.400](916.400%20Verordnung%20%C3%BCber%20die%20Entsorgung%20tierischer%20Nebenprodukte.md) | Verordnung über die Entsorgung tierischer Nebenprodukte |  | 2017-01-01 | 2017-01-01 |
 | [916.403](916.403%20Beschluss%20betreffend%20der%20Interventionsmannschaften%20in%20F%C3%A4llen%20hochansteckender%20Seuchen.md) | Beschluss betreffend der Interventionsmannschaften in Fällen hochansteckender Seuchen |  | 2001-05-18 | 2016-01-01 |
