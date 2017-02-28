@@ -11,5 +11,5 @@
 | [740](740%20Gesetz%20%C3%BCber%20den%20Feuerschutz%20%28FSG%29.md) | Gesetz über den Feuerschutz | FSG | 2006-07-01 | 2013-06-01 |
 | [750](750%20Geb%C3%A4udeversicherungsgesetz%20%28GVG%29.md) | Gebäudeversicherungsgesetz | GVG | 2002-01-01 | 2017-03-01 ([LU 2017-020](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2132/pdf_file)) |
 | [740a](740a%20Verordnung%20zum%20Gesetz%20%C3%BCber%20den%20Feuerschutz.md) | Verordnung zum Gesetz über den Feuerschutz |  | 2006-07-01 | 2015-01-01 ([LU 2014-70](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1372/pdf_file)) |
-| [750a](750a%20Geb%C3%A4udeversicherungsverordnung%20%28GVV%29.md) | Gebäudeversicherungsverordnung | GVV | 1998-01-01 | 2017-01-01 ([LU 2016-41](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2079/pdf_file)) |
+| [750a](750a%20Geb%C3%A4udeversicherungsverordnung%20%28GVV%29.md) | Gebäudeversicherungsverordnung | GVV | 1998-01-01 | 2017-03-01 ([LU 2017-042](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2154/pdf_file)) |
 | [750b](750b%20Verordnung%20%C3%BCber%20die%20Versicherung%20von%20Erdbebensch%C3%A4den.md) | Verordnung über die Versicherung von Erdbebenschäden |  | 1979-01-01 | 1979-01-01 |
