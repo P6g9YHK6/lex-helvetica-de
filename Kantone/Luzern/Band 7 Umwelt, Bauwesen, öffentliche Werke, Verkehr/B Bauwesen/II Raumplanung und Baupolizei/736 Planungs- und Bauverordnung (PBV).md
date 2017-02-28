@@ -4,7 +4,7 @@ nr: "736"
 title: "Planungs- und Bauverordnung"
 short: "PBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/736"
-version_date: "2016-08-01"
+version_date: "2017-03-01"
 type: "Verordnung"
 adopted: "2013-10-29"
 in_force_since: "2004-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PBV)
 
-vom 29.10.2013 (Stand 01.08.2016)
+vom 29.10.2013 (Stand 01.03.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -73,7 +73,7 @@ beschliesst:
 
 #### § 5 Landwirtschaftszone <a id="art-5"></a>
 
-<sup>1</sup> Die Gemeinden haben bei der Festlegung der speziellen Landwirtschaftszonen nach § 4 Absatz 3 des Planungs- und Baugesetzes vom 7. März 1989[^art_5-1] (PBG) auf die in den Artikeln 1 und 3 des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^art_5-2] genannten Planungsziele und -grundsätze zu achten und den verschiedenen, in Artikel 16 dieses Gesetzes umschriebenen Funktionen der Landwirtschaftszone Rechnung zu tragen.
+<sup>1</sup> Die Gemeinden haben bei der Festlegung der speziellen Landwirtschaftszonen nach § 54 Absatz 3 des Planungs- und Baugesetzes vom 7. März 1989[^art_5-1] (PBG) auf die in den Artikeln 1 und 3 des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^art_5-2] genannten Planungsziele und -grundsätze zu achten und den verschiedenen, in Artikel 16 dieses Gesetzes umschriebenen Funktionen der Landwirtschaftszone Rechnung zu tragen.
 
 <sup>2</sup> Speziallandwirtschaftszonen sind ausgeschlossen
 
@@ -156,7 +156,7 @@ beschliesst:
 
 <sup>3</sup> Nicht angerechnet werden die Flächen der Grund-, Grob- und Feinerschliessung.
 
-[^1_4_1_anrechenbare_grundstücksfläche-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. 736a).
+[^1_4_1_anrechenbare_grundstücksfläche-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. [736a](https://srl.lu.ch/data/736a/de)).
 
 #### 1.4.2 Überbauungsziffer
 
@@ -168,7 +168,7 @@ beschliesst:
 
 <sup>2</sup> Als anrechenbare Gebäudefläche gilt die Fläche innerhalb der projizierten Fassadenlinie.
 
-[^1_4_2_überbauungsziffer-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. 736a).
+[^1_4_2_überbauungsziffer-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. [736a](https://srl.lu.ch/data/736a/de)).
 
 ##### § 13 Zusätzliche Überbauungsziffern[^art_12-1] <a id="art-13"></a>
 
@@ -178,7 +178,7 @@ beschliesst:
 - b. Kleinbauten und Anbauten,
 - c. Unterniveaubauten.
 
-[^art_12-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. 736a).
+[^art_12-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. [736a](https://srl.lu.ch/data/736a/de)).
 
 ##### § 13a Einstellhallen[^art_13-1] <a id="art-13a"></a>
 
@@ -186,7 +186,7 @@ beschliesst:
 
 <sup>2</sup> Auf der Einstellhalle darf eine sichtdurchlässige Absturzsicherung angebracht werden.
 
-[^art_13-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. 736a).
+[^art_13-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. [736a](https://srl.lu.ch/data/736a/de)).
 
 ##### § 14 Energiebonus[^art_13a-1] <a id="art-14"></a>
 
@@ -201,19 +201,19 @@ beschliesst:
 
 <sup>2</sup> Die höhere maximal mögliche Überbauungsziffer gemäss § 75 Absätze 1 und 2 PBG darf dabei nicht überschritten werden.
 
-[^art_13a-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. 736a).
+[^art_13a-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. [736a](https://srl.lu.ch/data/736a/de)).
 
 ##### § 14a Liftanlagen und Wärmedämmung[^art_14-1] <a id="art-14a"></a>
 
 <sup>1</sup> Bei bestehenden Bauten wird die anrechenbare Gebäudefläche für neue Liftanlagen, die sich nicht im Gebäudeinnern realisieren lassen, und für die nachträgliche Wärmedämmung durch eine entsprechende Erhöhung der Überbauungsziffer ausgeglichen.
 
-[^art_14-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. 736a).
+[^art_14-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. [736a](https://srl.lu.ch/data/736a/de)).
 
 ##### § 15 Wasserbau- und Strassenprojekte[^art_14a-1] <a id="art-15"></a>
 
 <sup>1</sup> Wird ein Grundstück für Wasserbau- und Strassenprojekte im öffentlichen Interesse beansprucht, wird der Flächenverlust durch eine entsprechende Erhöhung der Überbauungsziffer ausgeglichen.
 
-[^art_14a-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. 736a).
+[^art_14a-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. [736a](https://srl.lu.ch/data/736a/de)).
 
 ##### § 16 Übertragung nicht beanspruchter Gebäudeflächen[^art_15-1] <a id="art-16"></a>
 
@@ -221,7 +221,7 @@ beschliesst:
 
 <sup>2</sup> Die Übertragung des Rechts auf die Gebäudefläche, die nicht beansprucht wird, ist im Grundbuch auf Kosten der berechtigten Grundeigentümerin oder des berechtigten Grundeigentümers beim belasteten Grundstück als öffentlich-rechtliche Eigentumsbeschränkung und beim begünstigten Grundstück anzumerken. Die Gemeinde hat den Antrag auf Anmerkung zu stellen.
 
-[^art_15-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. 736a).
+[^art_15-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. [736a](https://srl.lu.ch/data/736a/de)).
 
 ##### § 17 Verbot mehrfacher Berücksichtigung der gleichen Grundstücksfläche[^art_16-1] <a id="art-17"></a>
 
@@ -229,7 +229,7 @@ beschliesst:
 
 <sup>2</sup> Ganz oder teilweise überbaute Grundstücke dürfen nur so geteilt werden, dass die Überbauungsziffer sowohl im Einzelnen wie auch im Gesamten eingehalten ist; vorbehalten wird die Regelung bei Gesamt- und Reihenhausüberbauungen.
 
-[^art_16-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. 736a).
+[^art_16-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. [736a](https://srl.lu.ch/data/736a/de)).
 
 #### 1.4.3 Grünflächenziffer
 
@@ -245,7 +245,7 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
 
 <sup>4</sup> Wenn Gewässer offengelegt werden, reduziert sich die Grünflächenziffer im entsprechenden Ausmass.
 
-[^1_4_3_grünflächenziffer-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. 736a).
+[^1_4_3_grünflächenziffer-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. [736a](https://srl.lu.ch/data/736a/de)).
 
 ## 2 Erschliessung
 
@@ -364,13 +364,13 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
 
 <sup>1</sup> Die Oberkante der Dachfläche darf höchstens 50 cm über den für die Gesamthöhe massgebenden höchsten Punkten der Dachkonstruktion liegen.
 
-[^4_2_höhenmasse-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. 736a).
+[^4_2_höhenmasse-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. [736a](https://srl.lu.ch/data/736a/de)).
 
 #### § 35 Dachnorm[^art_34-1] <a id="art-35"></a>
 
 <sup>1</sup> Die Dachkonstruktion oder ein zurückversetzter Gebäudeteil darf eine Ebene nicht überschreiten, die von der zulässigen Fassadenhöhe aus mit einem Winkel von 45° ansteigt. Ausgenommen sind Dachaufbauten, welche die Oberkante der Dachfläche und die Hälfte der Dachlänge nicht überschreiten. Die Gemeinde kann im Bau- und Zonenreglement die Länge von Dachaufbauten weiter beschränken oder diese untersagen.
 
-[^art_34-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. 736a).
+[^art_34-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. [736a](https://srl.lu.ch/data/736a/de)).
 
 #### § 36 Zurückversetzung[^art_35-1] <a id="art-36"></a>
 
@@ -382,7 +382,7 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
 
 <sup>2</sup> Die Gemeinde kann die Regelung zur Zurückversetzung ausschliessen, wenn die zulässige Gesamthöhe um mindestens 3 m unterschritten wird.
 
-[^art_35-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. 736a).
+[^art_35-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. [736a](https://srl.lu.ch/data/736a/de)).
 
 ### 4.3 Sicherheit
 
@@ -686,7 +686,9 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
 
 <sup>1</sup> Die kantonalen Behörden erheben für Vorabklärungen, Stellungnahmen und Auskünfte in Bau- und Planungssachen Gebühren gemäss § 2 des Gebührentarifs und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^art_65-1].
 
-<sup>2</sup> Für die weiteren, nicht durch Entscheid abzuschliessenden Aufgaben im Bereich der Verfahrenskoordination und des Projektmanagements erheben die kantonalen Behörden Gebühren nach Zeitaufwand. Diese betragen pro Stunde 50 bis 250 Franken.
+<sup>1<sup>bis</sup></sup> Für Vorprüfungen von Richtplänen, Bau- und Zonenordnungen sowie Bebauungsplänen wird eine Gebühr von 1000 bis 5000 Franken erhoben. Innerhalb des Gebührenrahmens bemessen sich die Gebühren nach dem Zeitaufwand. Bei besonders aufwendigen Vorprüfungen kann die Gebühr bis zum Anderthalbfachen des Maximalansatzes erhöht werden. Bei besonders geringem Zeitaufwand wird die Gebühr reduziert.
+
+<sup>2</sup> Für Vorprüfungen von Änderungen der Bau- und Zonenordnungen sowie von Bebauungsplänen, die der Realisierung bestimmter, vorwiegend im privaten Interesse liegender Vorhaben dienen, und für weitere, nicht durch Entscheid abzuschliessende Aufgaben im Bereich der Verfahrenskoordination und des Projektmanagements erheben die kantonalen Behörden Gebühren nach Zeitaufwand. Diese betragen pro Stunde 55 bis 275 Franken.
 
 [^art_65-1]: SRL Nr. [681](https://srl.lu.ch/data/681/de)
 
@@ -731,11 +733,11 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
 
 <sup>2</sup> Die §§ 11–18 sowie 34–36 werden mit separatem Beschluss gemeindeweise in Kraft gesetzt.[^art_69-1]
 
-[^art_69-1]: Die Gemeinden, in denen diese Bestimmungen in Kraft sind, sind mit dem Zeitpunkt des jeweiligen Inkrafttretens im Beschluss SRL Nr. 736a aufgeführt. Der Regierungsrat erlässt den Beschluss mit der Bezeichnung der ersten Gemeinde, in der die neuen Bestimmungen gelten.
+[^art_69-1]: Die Gemeinden, in denen diese Bestimmungen in Kraft sind, sind mit dem Zeitpunkt des jeweiligen Inkrafttretens im Beschluss SRL Nr. [736a](https://srl.lu.ch/data/736a/de) aufgeführt. Der Regierungsrat erlässt den Beschluss mit der Bezeichnung der ersten Gemeinde, in der die neuen Bestimmungen gelten.
 
 ## Anhang 1: Weiter geltende Bestimmungen der aufgehobenen Planungs- und Bauverordnung gemäss § 68[^art_69-2]
 
-[^art_69-2]: Der Kanton Luzern trat auf den 1. Januar 2014 der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB) vom 22. September 2005 [SRL Nr. [737](https://srl.lu.ch/data/737/de) (G 2013 481)] bei und passte auf dieses Datum hin das Planungs- und Baugesetz (PBG) (K 2013 1885 und G 2013 490) und mittels Neuerlass die Planungs- und Bauverordnung (PBV) (G 2013 523) an diese Vereinbarung an. Gemäss § 68 PBV vom 29. Oktober 2013 gelten für die Gemeinden die folgenden älteren Bestimmungen der PBV, Stand 1. Oktober 2011, bis zu ihrer gemeindeweisen Aufhebung beziehungsweise der gemeindeweisen Inkraftsetzung von neuen Bestimmungen durch den Regierungsrat (vgl. SRL Nr. 736a) weiter.
+[^art_69-2]: Der Kanton Luzern trat auf den 1. Januar 2014 der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB) vom 22. September 2005 [SRL Nr. [737](https://srl.lu.ch/data/737/de) (G 2013 481)] bei und passte auf dieses Datum hin das Planungs- und Baugesetz (PBG) (K 2013 1885 und G 2013 490) und mittels Neuerlass die Planungs- und Bauverordnung (PBV) (G 2013 523) an diese Vereinbarung an. Gemäss § 68 PBV vom 29. Oktober 2013 gelten für die Gemeinden die folgenden älteren Bestimmungen der PBV, Stand 1. Oktober 2011, bis zu ihrer gemeindeweisen Aufhebung beziehungsweise der gemeindeweisen Inkraftsetzung von neuen Bestimmungen durch den Regierungsrat (vgl. SRL Nr. [736a](https://srl.lu.ch/data/736a/de)) weiter.
 
 ### § A1-8 Berechnung
 
