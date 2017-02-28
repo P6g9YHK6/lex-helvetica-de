@@ -3,7 +3,7 @@ canton: "LU"
 nr: "705"
 title: "Verordnung über die Gebühren im Bereich des Umweltschutzes und des Gewässerschutzes"
 link: "https://srl.lu.ch/app/de/texts_of_law/705"
-version_date: "2013-01-01"
+version_date: "2017-03-01"
 type: "Verordnung"
 adopted: "1999-07-06"
 in_force_since: "2004-01-01"
@@ -12,13 +12,13 @@ source_format: "lexwork"
 
 # Verordnung über die Gebühren im Bereich des Umweltschutzes und des Gewässerschutzes
 
-vom 06.07.1999 (Stand 01.01.2013)
+vom 06.07.1999 (Stand 01.03.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 48 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983[^preamble-1], Artikel 45 des Bundesgesetzes über den Schutz der Gewässer vom 24. Januar 1991[^preamble-2], § 44 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998 (EGUSG)[^preamble-3], § 2 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997 (EGGSchG)[^preamble-4], § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^preamble-5], § 194 Absatz 1 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^preamble-6],
+gestützt auf Artikel 48 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983[^preamble-1], Artikel 45 des Bundesgesetzes über den Schutz der Gewässer vom 24. Januar 1991[^preamble-2], die §§ 44 und 44a des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998 (EGUSG)[^preamble-3], § 2 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997 (EGGSchG)[^preamble-4], § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^preamble-5], § 194 Absatz 1 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^preamble-6],
 
-auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,
+auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
 
 beschliesst:
 
@@ -267,6 +267,16 @@ beschliesst:
 ### § 24 Deponien, Auffüllungen <a id="art-24"></a>
 
 <sup>1</sup> Die Gebühr für die Erteilung einer Bewilligung zum Betreiben einer Deponie oder zum Auffüllen einer Materialentnahmestelle sowie die entsprechenden Kontrollen wird nach Aufwand erhoben.
+
+### § 24a Abgabe für Ablagerungen <a id="art-24a"></a>
+
+<sup>1</sup> Die Abgabe für die Ablagerung von Abfällen sowie unverschmutztem Aushub- und Ausbruchmaterial gemäss der Verordnung über die Vermeidung und die Entsorgung von Abfällen (VVEA) vom 4. Dezember 2015[^art_24a-1] beträgt pro Tonne:
+
+- a. 70 Rappen für Abfälle gemäss Anhang 5.2 der VVEA auf Deponien und Kompartimenten des Typs B; der Umrechnungsfaktor von Kubikmeter lose zu Tonne beträgt 1,5,
+- b. 35 Rappen für Abfälle gemäss Anhang 5.1 der VVEA auf Deponien und Kompartimenten des Typs A; der Umrechnungsfaktor beträgt 1,6,
+- c. 35 Rappen für unverschmutztes Aushub- und Ausbruchmaterial gemäss Anhang 3.1 der VVEA in Materialentnahmestellen; der Umrechnungsfaktor beträgt 1,6.
+
+[^art_24a-1]: SR [814.600](https://db.clex.ch/link/Bund/814.600/de)
 
 ## 10 Gebühren im Zusammenhang mit dem Katastrophenschutz
 
