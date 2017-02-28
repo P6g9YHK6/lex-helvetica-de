@@ -4,7 +4,7 @@ nr: "700"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 short: "EGUSG"
 link: "https://srl.lu.ch/app/de/texts_of_law/700"
-version_date: "2015-06-01"
+version_date: "2017-03-01"
 type: "Gesetz"
 adopted: "1998-03-30"
 in_force_since: "2002-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EGUSG)
 
-vom 30.03.1998 (Stand 01.06.2015)
+vom 30.03.1998 (Stand 01.03.2017)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -297,10 +297,18 @@ beschliesst:
 <sup>1</sup> Der Kanton leistet im Rahmen der verfügbaren Mittel Beiträge an die anrechenbaren Sanierungskosten, wenn die Sanierung umweltverträglich und wirtschaftlich ist, dem Stand der Technik entspricht und wenn
 
 - a. die Verursacherinnen oder die Verursacher nach Bundesrecht keine Kosten der Untersuchung und Sanierung übernehmen müssen oder
-- b. die Verursacherinnen oder die Verursacher nicht ermittelt werden können oder zahlungsunfähig sind oder
+- b. …
 - c. eine Deponie oder ein Standort zu sanieren ist, wo zu einem wesentlichen Teil Siedlungsabfälle abgelagert worden sind.
 
 <sup>2</sup> Der Regierungsrat regelt das Verfahren und die Höhe der Beiträge sowie die anrechenbaren Sanierungskosten.
+
+#### § 32a Ausfallkosten <a id="art-32a"></a>
+
+<sup>1</sup> Können die Verursacherinnen und Verursacher nicht ermittelt werden oder sind sie zahlungsunfähig, tragen die Gemeinden deren Anteil an den anrechenbaren Sanierungskosten (Ausfallkosten).
+
+<sup>2</sup> Für die Finanzierung der Ausfallkosten sowie der Kosten, welche die Gemeinden als Verursacherinnen zu tragen haben, erheben die Gemeinden eine Sonderabgabe pro steuerpflichtige Person (natürliche und juristische Personen). Die Höhe der Sonderabgabe richtet sich nach den Ausfallkosten im ganzen Kanton. Die Erhebung der Sonderabgabe wird auf fünf Jahre befristet.
+
+<sup>3</sup> Der Regierungsrat regelt das Nähere in der Verordnung.
 
 ## 6 Bodenschutz
 
@@ -398,6 +406,12 @@ beschliesst:
 
 <sup>1</sup> Der Kanton und die Gemeinden beziehen Gebühren für Bewilligungen, Kontrollen und besondere Dienstleistungen nach dem Umweltrecht. Die Ansätze sind in einer Gebührenordnung festzulegen.
 
+### § 44a Abgabe für Deponien und Materialentnahmestellen <a id="art-44a"></a>
+
+<sup>1</sup> Für die Ablagerung von Abfällen auf Deponien entrichten die Inhaberinnen und Inhaber einer Deponie dem Kanton eine Abgabe von maximal 1 Franken pro Tonne Material. Für die Ablagerung von unverschmutztem Aushub- und Ausbruchmaterial entrichten die Inhaberinnen und Inhaber einer Deponie oder einer Materialentnahmestelle dem Kanton eine Abgabe von maximal 50 Rappen pro Tonne Material.
+
+<sup>2</sup> Der Regierungsrat regelt das Nähere, insbesondere die Höhe der Abgaben, in der Verordnung und berücksichtigt dabei die Marktgegebenheiten für das Ablagern von Abfällen sowie von unverschmutztem Aushub- und Ausbruchmaterial.
+
 ### § 45 Öffentlich-rechtliche Eigentumsbeschränkungen <a id="art-45"></a>
 
 <sup>1</sup> Verfügen die zuständigen kantonalen Behörden öffentlich-rechtliche Eigentumsbeschränkungen gemäss Artikel 962 Absatz 1 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^art_45-1], so sind diese im Grundbuch anzumerken.
@@ -470,3 +484,6 @@ K 1998 894 | G 1998 521
 | 10.09.2007 | 01.01.2008 | § 20 Abs. 1 | geändert | G 2007 342 |
 | 10.09.2007 | 01.01.2008 | § 20 Abs. 3 | eingefügt | G 2007 342 |
 | 03.11.2014 | 01.06.2015 | § 45 | geändert | G 2015 1 |
+| 12.12.2016 | 01.03.2017 | § 32 Abs. 1, b. | aufgehoben | G 2017-018 |
+| 12.12.2016 | 01.03.2017 | § 32a | eingefügt | G 2017-018 |
+| 12.12.2016 | 01.03.2017 | § 44a | eingefügt | G 2017-033 |
