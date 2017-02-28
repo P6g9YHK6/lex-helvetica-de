@@ -4,7 +4,7 @@ nr: "777"
 title: "Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes"
 short: "Strassenverkehrsverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/777"
-version_date: "2017-01-01"
+version_date: "2017-03-01"
 type: "Verordnung"
 adopted: "1986-12-09"
 in_force_since: "2006-05-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Strassenverkehrsverordnung)
 
-vom 09.12.1986 (Stand 01.01.2017)
+vom 09.12.1986 (Stand 01.03.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -56,14 +56,14 @@ beschliesst:
 
 ### § 4 Steueransätze für besondere Fahrzeugarten <a id="art-4"></a>
 
-<sup>1</sup> Die jährlichen Verkehrssteuern betragen für:
+<sup>1</sup> Die jährlichen Verkehrssteuern betragen für
 
-- a. Leichtmotorfahrzeuge, Kleinmotorräder, landw. Motorfahrzeuge · Fr. 50.–
-- b. Loipenfahrzeuge, sofern sie ausschliesslich zur Herstellung von Langlaufspuren verwendet werden · Fr. 50.–
-- c. Arbeitsanhänger, landwirtschaftliche Anhänger sowie Anhänger an Motorrädern, Kleinmotorrädern, Leicht-, Klein- und dreirädrigen Motorfahrzeugen · Fr. 30.–
-- d. Motorfahrräder · Fr. 30.–
+- a. Leichtmotorfahrzeuge, Kleinmotorräder, landw. Motorfahrzeuge · Fr. 51.–
+- b. Loipenfahrzeuge, sofern sie ausschliesslich zur Herstellung von Langlaufspuren verwendet werden · Fr. 51.–
+- c. Arbeitsanhänger, landwirtschaftliche Anhänger sowie Anhänger an Motorrädern, Kleinmotorrädern, Leicht-, Klein- und dreirädrigen Motorfahrzeugen · Fr. 31.–
+- d. Motorfahrräder · Fr. 31.–
 
-<sup>2</sup> Für dreirädrige Motorfahrzeuge und Kleinmotorfahrzeuge bis 1 PS beträgt die Steuer Fr. 120.–; jede weitere PS beträgt Fr. 24.–.
+<sup>2</sup> Für dreirädrige Motorfahrzeuge und Kleinmotorfahrzeuge bis 1 PS beträgt die Steuer Fr. 122.–; jede weitere PS beträgt Fr. 24.–.
 
 <sup>3</sup> Für Fahrräder wird keine Steuer erhoben.
 
@@ -77,10 +77,10 @@ beschliesst:
 
 <sup>1</sup> Die jährliche Verkehrssteuer für Wechselschilder beträgt für
 
-- a. schwere Motorwagen · Fr. 240.–
-- b. leichte Motorwagen · Fr. 80.–
-- c. Transportanhänger über 2500 kg Gesamtgewicht · Fr. 60.–
-- d. Transportanhänger bis 2500 kg Gesamtgewicht, Motorräder, gewerblich verwendete Traktoren, Arbeitsmotorwagen, Motorkarren, Motoreinachser · Fr. 30.–
+- a. schwere Motorwagen · Fr. 245.–
+- b. leichte Motorwagen · Fr. 82.–
+- c. Transportanhänger über 2500 kg Gesamtgewicht · Fr. 61.–
+- d. Transportanhänger bis 2500 kg Gesamtgewicht, Motorräder, gewerblich verwendete Traktoren, Arbeitsmotorwagen, Motorkarren, Motoreinachser · Fr. 31.–
 
 <sup>2</sup> Für die in § 15 des Gesetzes erwähnten Fahrzeugarten ist keine Verkehrssteuer für Wechselschilder zu entrichten.
 
@@ -100,12 +100,12 @@ beschliesst:
 <sup>1</sup> Die jährliche Abgabe für Dauerbewilligungen beträgt für
 
 - a. Ausnahmefahrzeuge und Ausnahmetransporte mit Gewichtsüberschreitung
-  - 1. bis 40 t Gesamtgewicht · Fr. 120.–
-  - 2. bis 50 t Gesamtgewicht · Fr. 240.–
-  - 3. bis 60 t Gesamtgewicht · Fr. 360.–
-  - 4. über 60 t Gesamtgewicht · Fr. 480.–
-- b. Ausnahmefahrzeuge und Ausnahmetransporte mit Massüberschreitung (Breite, Länge, Höhe) · Fr. 120.–
-- c. Ausnahmen vom Sonntags- und Nachtfahrverbot · Fr. 120.–
+  - 1. bis 40 t Gesamtgewicht · Fr. 122.–
+  - 2. bis 50 t Gesamtgewicht · Fr. 245.–
+  - 3. bis 60 t Gesamtgewicht · Fr. 367.–
+  - 4. über 60 t Gesamtgewicht · Fr. 490.–
+- b. Ausnahmefahrzeuge und Ausnahmetransporte mit Massüberschreitung (Breite, Länge, Höhe) · Fr. 122.–
+- c. Ausnahmen vom Sonntags- und Nachtfahrverbot · Fr. 122.–
 
 <sup>2</sup> Keine Abgabe wird erhoben für landwirtschaftliche Fahrzeuge, Fahrzeuge im werkinternen Verkehr und Raupenfahrzeuge.
 
