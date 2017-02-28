@@ -4,7 +4,7 @@ nr: "701"
 title: "Umweltschutzverordnung"
 short: "USV"
 link: "https://srl.lu.ch/app/de/texts_of_law/701"
-version_date: "2016-03-01"
+version_date: "2017-03-01"
 type: "Verordnung"
 adopted: "1998-12-15"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (USV)
 
-vom 15.12.1998 (Stand 01.03.2016)
+vom 15.12.1998 (Stand 01.03.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -302,9 +302,22 @@ beschliesst:
 
 <sup>4</sup> Die anrechenbaren Sanierungskosten werden nach Bundesrecht bestimmt.
 
-<sup>5</sup> Deponien und Standorte müssen zur Ablagerung von Siedlungsabfällen geschaffen und betrieben worden sein, damit Kantonsbeiträge gemäss § 32 Absatz 1c EGUSG geleistet werden können. Diese betragen maximal 20 Prozent der anrechenbaren
+<sup>5</sup> Deponien und Standorte müssen zur Ablagerung von Siedlungsabfällen geschaffen und betrieben worden sein, damit Kantonsbeiträge gemäss § 32 Absatz 1c EGUSG geleistet werden können. Diese betragen maximal 20 Prozent der anrechenbaren Sanierungskosten.
 
-Sanierungskosten.
+#### § 32a Ausfallkosten <a id="art-32a"></a>
+
+<sup>1</sup> Die Sonderabgabe zur Finanzierung der Ausfallkosten sowie der Kosten, welche die Gemeinden als Verursacherinnen zu tragen haben, beträgt pro abgabepflichtige Person 12 Franken. Sie wird von den Gemeinden jährlich mit der Steuerrechnung (Schlussrechnung) erhoben. Die in Rechnung gestellten Sonderabgaben werden den Gemeinden in den Steuerabrechnungen gutgeschrieben.
+
+<sup>2</sup> Abgabepflichtig sind die unbeschränkt steuerpflichtigen natürlichen und juristischen Personen. Als abgabepflichtige natürliche Personen gelten Personen, die eine Personalsteuer nach § 230 des Steuergesetzes (StG) vom 22. November 1999[^art_32a-1] zu entrichten haben. Bei Ehegatten und eingetragenen Partnern ist die Sonderabgabe von beiden Partnern zu entrichten. Von der Abgabepflicht ausgenommen sind:
+
+- a. quellensteuerpflichtige Personen nach den §§ 101 ff. StG,
+- b. Vereine, Stiftungen und die übrigen juristischen Personen nach § 63 Absatz 1b StG.
+
+<sup>3</sup> Die Dienststelle Finanzen stellt den Gemeinden jeweils zu Beginn eines Jahres 11 Franken pro abgabepflichtige Person in ihrer Gemeinde gemäss dem von der Dienststelle Steuern gemeldeten Registerbestand per Ende des Vorjahres in Rechnung und leitet die Einnahmen auf ein dafür eingerichtetes Konto weiter, das vom Kanton treuhänderisch verwaltet wird. 1 Franken der Sonderabgabe gemäss Absatz 1 verbleibt den Gemeinden zur Deckung ihres Aufwandes für die Erhebung der Sonderabgabe und zur Deckung der Abschreibungen.
+
+<sup>4</sup> Die Auszahlung an die Gemeinde zur Finanzierung der Ausfallkosten sowie der Kosten, welche sie als Verursacherin zu tragen hat, erfolgt im Rahmen der vorhandenen dafür reservierten Mittel gestützt auf einen Kostentragungsentscheid der zuständigen Stelle des Kantons. Sofern nicht genügend reservierte Mittel für die Rückerstattung an die Gemeinde vorhanden sind, erfolgt später eine Nachzahlung des noch offenen Betrags.
+
+[^art_32a-1]: SRL Nr. [620](https://srl.lu.ch/data/620/de)
 
 ## 6 Bodenschutz
 
@@ -478,4 +491,4 @@ G 1998 553
 
 ## Anhänge
 
-- [Anhang 1: Zur Prüfung der Umweltverträglichkeit (UVP) massgebliche Verfahren](https://srl.lu.ch/api/annex_document_dictionaries/460)
+- [Anhang 1: Zur Prüfung der Umweltverträglichkeit (UVP) massgebliche Verfahren](https://srl.lu.ch/api/annex_document_dictionaries/1062)
