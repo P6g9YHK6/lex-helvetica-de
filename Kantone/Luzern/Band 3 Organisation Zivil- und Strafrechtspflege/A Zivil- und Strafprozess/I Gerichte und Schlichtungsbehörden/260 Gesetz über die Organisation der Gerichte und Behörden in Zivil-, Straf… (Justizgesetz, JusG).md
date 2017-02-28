@@ -4,7 +4,7 @@ nr: "260"
 title: "Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 short: "Justizgesetz, JusG"
 link: "https://srl.lu.ch/app/de/texts_of_law/260"
-version_date: "2015-07-01"
+version_date: "2017-03-01"
 type: "Gesetz"
 adopted: "2010-05-10"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Justizgesetz, JusG)
 
-vom 10.05.2010 (Stand 01.07.2015)
+vom 10.05.2010 (Stand 01.03.2017)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -233,13 +233,13 @@ beschliesst:
 
 <sup>1</sup> Der Einzelrichter oder die Einzelrichterin entscheidet in Zivil- und in Vollstreckungssachen über
 
-- a. Rechtsmittel und Klagen, wenn der Streitwert weniger als 10 000 Franken beträgt,
+- a. Rechtsmittel und Klagen, wenn der Streitwert weniger als 20 000 Franken beträgt,
 - b. Berufungen gegen Scheidungsurteile, vorsorgliche Massnahmen im Scheidungsverfahren und Eheschutzentscheide mit umfassender Einigung der Parteien über die Nebenfolgen vor zweiter Instanz,
 - c. Angelegenheiten des summarischen Verfahrens, soweit sie nicht Gegenstand eines Rechtsmittels bilden oder sie nicht in Zusammenhang mit internationalen Kindesentführungen stehen.
 
 <sup>2</sup> Der Einzelrichter oder die Einzelrichterin entscheidet in Verwaltungssachen über
 
-- a. Rechtsmittel und Klagen, wenn der Streitwert weniger als 10 000 Franken beträgt; die Berechnung des Streitwertes richtet sich sinngemäss nach den Bestimmungen des Bundesgesetzes vom 17. Juni 2005 über das Bundesgericht (Bundesgerichtsgesetz)[^art_18a-1],
+- a. Rechtsmittel und Klagen, wenn der Streitwert weniger als 20 000 Franken beträgt; die Berechnung des Streitwertes richtet sich sinngemäss nach den Bestimmungen des Bundesgesetzes vom 17. Juni 2005 über das Bundesgericht (Bundesgerichtsgesetz)[^art_18a-1],
 - b. Rechtsmittel betreffend administrative Massnahmen nach Strassenverkehrsrecht,
 - c. Rechtsmittel betreffend den Erlass von Steuern und anderen öffentlich-rechtlichen Abgaben,
 - d. Beschwerden, wenn die Sache wegen Verletzung von Verfahrensrechten oder wegen unvollständiger Feststellung des Sachverhalts ohne Entscheidung hinsichtlich der materiell strittigen Rechte und Pflichten an die verfügende Behörde zurückzuweisen ist,
