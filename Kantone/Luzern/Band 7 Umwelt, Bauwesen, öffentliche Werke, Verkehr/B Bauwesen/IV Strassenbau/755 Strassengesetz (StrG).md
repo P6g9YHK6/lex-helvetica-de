@@ -4,7 +4,7 @@ nr: "755"
 title: "Strassengesetz"
 short: "StrG"
 link: "https://srl.lu.ch/app/de/texts_of_law/755"
-version_date: "2015-06-01"
+version_date: "2017-03-01"
 type: "Gesetz"
 adopted: "1995-03-21"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (StrG)
 
-vom 21.03.1995 (Stand 01.06.2015)
+vom 21.03.1995 (Stand 01.03.2017)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -817,9 +817,9 @@ beschliesst:
 <sup>1</sup> Der Staat verwendet für den Bau der Kantonsstrassen und Wege, einschliesslich der strassenbedingten Schutzmassnahmen, folgende Mittel:
 
 - a. die Beiträge des Bundes an die Kosten der Hauptstrassen, seine weiteren werkgebundenen Beiträge sowie die dem Kanton zufallenden, nicht werkgebundenen Beiträge nach dem Bundesgesetz über die Verwendung der zweckgebundenen Mineralölsteuer,
-- b. 70 Prozent des dem Kanton zufallenden Anteils aus der leistungsabhängigen Schwerverkehrsabgabe nach dem Bundesgesetz über eine leistungsabhängige Schwerverkehrsabgabe,
+- b. 65 Prozent des dem Kanton zufallenden Anteils aus der leistungsabhängigen Schwerverkehrsabgabe nach dem Bundesgesetz über eine leistungsabhängige Schwerverkehrsabgabe[^art_83-1],
 - c. die Programmbeiträge des Bundes aus dem Infrastrukturfonds an die Kosten für Massnahmen zur Verbesserung der Verkehrsinfrastruktur in Städten und Agglomerationen nach dem Bundesgesetz über den Infrastrukturfonds für den Agglomerationsverkehr, das Nationalstrassennetz sowie Hauptstrassen in Berggebieten und Randregionen,
-- d. 70 Prozent der aus den Verkehrssteuern resultierenden Einnahmen nach dem Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes[^art_83-1],
+- d. 65 Prozent der aus den Verkehrssteuern resultierenden Einnahmen nach dem Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes[^art_83-2],
 - e. die Leistungen von Gemeinden und Privaten gemäss diesem Gesetz,
 - f. weitere dafür bereitgestellte Beträge.
 
@@ -829,7 +829,8 @@ beschliesst:
 
 <sup>4</sup> 6 Prozent der dem Kanton zufallenden, nicht werkgebundenen Beiträge des Bundes gemäss Absatz 1a und der Mittel gemäss Absatz 1d sind für den Bau und den Unterhalt der Güterstrassen zu verwenden.
 
-[^art_83-1]: SRL Nr. [776](https://srl.lu.ch/data/776/de)
+[^art_83-1]: SR [641.81](https://db.clex.ch/link/Bund/641.81/de)
+[^art_83-2]: SRL Nr. [776](https://srl.lu.ch/data/776/de)
 
 ### § 83a Gemeinden <a id="art-83a"></a>
 
