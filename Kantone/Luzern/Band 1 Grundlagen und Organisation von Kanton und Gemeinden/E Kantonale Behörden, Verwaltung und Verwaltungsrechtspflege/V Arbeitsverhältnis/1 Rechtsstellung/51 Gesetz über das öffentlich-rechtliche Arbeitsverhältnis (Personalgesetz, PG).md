@@ -4,7 +4,7 @@ nr: "51"
 title: "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis"
 short: "Personalgesetz, PG"
 link: "https://srl.lu.ch/app/de/texts_of_law/51"
-version_date: "2016-08-01"
+version_date: "2017-03-01"
 type: "Gesetz"
 adopted: "2001-06-26"
 in_force_since: "2003-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalgesetz, PG)
 
-vom 26.06.2001 (Stand 01.08.2016)
+vom 26.06.2001 (Stand 01.03.2017)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -433,6 +433,16 @@ beschliesst:
 
 <sup>1</sup> Die oberste Verwaltungsbehörde des Gemeinwesens kann das Streikrecht für bestimmte Gruppen von Angestellten beschränken oder aufheben, soweit höherrangige öffentliche Interessen das Interesse der Angestellten an der Durchsetzung von kollektiven Ansprüchen mit den Mitteln des Streiks überwiegen. Als höherrangige öffentliche Interessen gelten insbesondere die Aufrechterhaltung der öffentlichen Ruhe und Sicherheit und der Schutz der Gesundheit und des Eigentums der Bevölkerung.
 
+#### § 46a Meldungen und Anzeigen <a id="art-46a"></a>
+
+<sup>1</sup> Bezeichnet das Gemeinwesen eine besondere Stelle, haben die Angestellten das Recht, dieser bei hinreichendem Verdacht Missstände, wie Verstösse gegen Gesetze oder Verordnungen, oder andere Unregelmässigkeiten sowie Mängel und Risiken zu melden, die sie in Ausübung ihrer Tätigkeit festgestellt haben.
+
+<sup>2</sup> Die Angestellten haben das Recht zur Strafanzeige bei den Strafverfolgungsbehörden, wenn sie bei ihrer Tätigkeit von einem Vergehen oder Verbrechen Kenntnis erhalten haben, das sie aufgrund hinreichender Verdachtsgründe einem oder einer anderen Angestellten zuschreiben und das nach den Bestimmungen des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^art_46a-1] von Amtes wegen zu verfolgen ist.
+
+<sup>3</sup> Angestellte, die Meldung oder Anzeige gemäss den Absätzen 1 und 2 erstatten, dürfen im Arbeitsverhältnis weder direkt noch indirekt benachteiligt werden.
+
+[^art_46a-1]: SR [311.0](https://db.clex.ch/link/Bund/311.0/de)
+
 #### § 47 Ferien, Urlaub, Mutterschaft, öffentliche Dienstleistungen, Krankheit und Unfall <a id="art-47"></a>
 
 <sup>1</sup> Der Regierungsrat regelt
@@ -484,6 +494,8 @@ beschliesst:
 <sup>2</sup> Diese Verpflichtung bleibt nach Beendigung des Arbeitsverhältnisses bestehen.
 
 <sup>3</sup> Die Entbindung von der Geheimhaltungspflicht durch die zuständige Behörde bleibt vorbehalten.
+
+<sup>4</sup> Für Meldungen und Anzeigen gemäss § 46a bedarf es keiner Entbindung von der Geheimhaltungspflicht.
 
 ### § 53 Nebenbeschäftigung <a id="art-53"></a>
 
@@ -832,3 +844,5 @@ K 2001 1707 | G 2002 305
 | 16.03.2015 | 01.06.2015 | § 23 Abs. 2 | geändert | G 2015 161 |
 | 14.03.2016 | 01.08.2016 | § 66 Abs. 1, d. | geändert | G 2016 73 |
 | 02.05.2016 | 01.08.2016 | § 22 Abs. 3 | geändert | G 2016 117 |
+| 07.11.2016 | 01.03.2017 | § 46a | eingefügt | G 2017-001 |
+| 07.11.2016 | 01.03.2017 | § 52 Abs. 4 | eingefügt | G 2017-001 |
