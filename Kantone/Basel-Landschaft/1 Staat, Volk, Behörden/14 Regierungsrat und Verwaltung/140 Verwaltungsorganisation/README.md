@@ -15,7 +15,7 @@
 | [140.12](140.12%20Verordnung%20%C3%BCber%20die%20Generalsekret%C3%A4ren-Konferenz.md) | Verordnung über die Generalsekretären-Konferenz |  | 2002-01-01 | 2002-01-01 |
 | [140.13](140.13%20Verordnung%20%C3%BCber%20die%20Aktenf%C3%BChrung%20%28GEVER-Verordnung%29.md) | Verordnung über die Aktenführung | GEVER-Verordnung | 2003-01-01 | 2003-01-01 |
 | [140.14](140.14%20Verordnung%20betreffend%20Pflichtenheft%20des%20Planungs-%20und%20Strategieausschusses.md) | Verordnung betreffend Pflichtenheft des Planungs- und Strategieausschusses |  | 2011-01-01 | 2016-06-01 ([BL 2016.013](https://bl.clex.ch/api/de/change_documents/file_dictionaries/250/pdf_file)) |
-| [140.15](140.15%20Verordnung%20zum%20Projektmanagement%20%28VPPM%29.md) | Verordnung zum Projektmanagement | VPPM | 2012-11-01 | 2012-11-01 |
+| [140.15](140.15%20Verordnung%20zum%20Projekt-%20und%20Projektportfolio-Management%20%28VPPM%29.md) | Verordnung zum Projekt- und Projektportfolio-Management | VPPM | 2012-11-01 | 2017-03-01 ([BL 2017.010](https://bl.clex.ch/api/de/change_documents/file_dictionaries/341/pdf_file)) |
 | [140.16](140.16%20Verordnung%20%C3%BCber%20das%20Risikomanagement.md) | Verordnung über das Risikomanagement |  | 2014-02-01 | 2014-02-01 |
 | [140.17](140.17%20Verordnung%20betreffend%20Pflichtenheft%20des%20Controller%20Forums.md) | Verordnung betreffend Pflichtenheft des Controller Forums |  | 2016-12-01 | 2016-12-01 |
 | [140.21](140.21%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeitsordnung%20f%C3%BCr%20die%20Unterzeichnung%20von%20Anweisungen.md) | Verordnung über die Zuständigkeitsordnung für die Unterzeichnung von Anweisungen |  | 1997-01-01 | 2013-03-01 |
