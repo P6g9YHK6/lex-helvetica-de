@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
+![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
 
 ## Erlasse
 
@@ -23,7 +23,7 @@
 | [415.623](415.623%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Bibliotheks%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Bibliotheks- und Informationswissenschaft an der Philosophischen Fakultät der Universität Zürich |  | 2010-02-01 | 2015-07-01 |
 | [415.624](415.624%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Spiritualit%C3%A4t%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Spiritualität an der Theologischen Fakultät der Universität Zürich |  | 2010-04-01 | 2010-04-01 |
 | [415.625](415.625%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Bibelwissenschaften%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Bibelwissenschaften an der Theologischen Fakultät der Universität Zürich |  | 2010-04-01 | 2010-04-01 |
-| [415.626](415.626%20Verordnung%20%C3%BCber%20den%20Weiterbildungsstudiengang%20%C2%ABMaster%20of%20Advanced%20Studies%20in%20Real%20Estate%C2%BB%E2%80%A6.md) | Verordnung über den Weiterbildungsstudiengang «Master of Advanced Studies in Real Estate» an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich |  | 2010-04-01 | 2015-07-01 |
+| [415.626](415.626%20Verordnung%20%C3%BCber%20den%20Weiterbildungsstudiengang%20MAS%20in%20Real%20Estate%E2%80%A6.md) | Verordnung über den Weiterbildungsstudiengang MAS in Real Estate an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich |  | 2010-04-01 | 2017-03-01 |
 | [415.627](415.627%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Angewandter%20Liturgik%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Angewandter Liturgik an der Theologischen Fakultät der Universität Zürich |  | 2010-06-01 | 2010-06-01 |
 | [415.628](415.628%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Informatik%20an%20Gymnasien%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Informatik an Gymnasien an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich |  | 2010-06-01 | 2010-06-01 |
 | [415.629](415.629%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Parodontologie%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Parodontologie an der Medizinischen Fakultät der Universität Zürich |  | 2010-06-01 | 2015-07-01 |
@@ -41,3 +41,4 @@
 | [415.644](415.644%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%20in%20Organizational%20Health%20Development%20sowie%20CAS%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS in Organizational Health Development sowie CAS, DAS und MAS in Work + Health an der Medizinischen Fakultä t der Universität Zürich und der Faculté de biologie et de médecine der Universität Lausanne |  | 2015-04-01 | 2015-04-01 |
 | [415.645](415.645%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%20in%20Client%20Advisory%20sowie%20CAS%2C%20DAS%20und%20MAS%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS in Client Advisory sowie CAS, DAS und MAS in Wealth Management an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich |  | 2015-07-01 | 2015-07-01 |
 | [415.646](415.646%20Verordnung%20%C3%BCber%20den%20Weiterbildungsstudiengang%20MAS%20in%20European%20and%20Chinese%20Business%20Management%E2%80%A6.md) | Verordnung über den Weiterbildungsstudiengang MAS in European and Chinese Business Management an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich |  | 2016-05-01 | 2016-05-01 |
+| [415.647](415.647%20Verordnung%20%C3%BCber%20den%20Weiterbildungsstudiengang%20CAS%20in%20Applied%20Economic%20History%20an%20der%20Philosophischen%E2%80%A6.md) | Verordnung über den Weiterbildungsstudiengang CAS in Applied Economic History an der Philosophischen Fakultät der Universität Zürich |  | 2017-03-01 | 2017-03-01 |
