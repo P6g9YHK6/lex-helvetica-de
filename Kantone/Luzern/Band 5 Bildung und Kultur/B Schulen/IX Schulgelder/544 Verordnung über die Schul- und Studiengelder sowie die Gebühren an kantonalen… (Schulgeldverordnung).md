@@ -4,7 +4,7 @@ nr: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 short: "Schulgeldverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/544"
-version_date: "2016-08-01"
+version_date: "2017-03-01"
 type: "Verordnung"
 adopted: "2015-03-03"
 in_force_since: "2006-10-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Schulgeldverordnung)
 
-vom 03.03.2015 (Stand 01.08.2016)
+vom 03.03.2015 (Stand 01.03.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -126,7 +126,7 @@ beschliesst:
   - 1. Studierende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton (im Wiederholungsfall: Fr. 1000.–) · Fr. 630.–
   - 2. Den übrigen Studierenden wird nebst dem allgemeinen Schulgeld eine Gebühr auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
 
-### § 4 Fachmittelschulen, Wirtschaftsmittelschulen, Gesundheitsmittelschule, Fachklasse Grafik <a id="art-4"></a>
+### § 4 Fachmittelschulen, Wirtschaftsmittelschulen, Gesundheitsmittelschule, Fachklasse Grafik, Informatikmittelschule <a id="art-4"></a>
 
 <sup>1</sup> Es werden folgende Aufnahmegebühren erhoben:
 
@@ -361,3 +361,4 @@ G 2015 94
 | 31.05.2016 | 01.08.2016 | § 6 Abs. 5 | aufgehoben | G 2016 90 |
 | 31.05.2016 | 01.08.2016 | § 6 Abs. 6 | aufgehoben | G 2016 90 |
 | 31.05.2016 | 01.08.2016 | § 16 Abs. 1 | geändert | G 2016 90 |
+| 14.02.2017 | 01.03.2017 | § 4 | Titel geändert | G 2017-041 |

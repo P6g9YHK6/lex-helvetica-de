@@ -3,7 +3,7 @@ canton: "LU"
 nr: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 link: "https://srl.lu.ch/app/de/texts_of_law/432"
-version_date: "2014-09-01"
+version_date: "2017-03-01"
 type: "Verordnung"
 adopted: "2006-06-06"
 in_force_since: "2006-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung
 
-vom 06.06.2006 (Stand 01.09.2014)
+vom 06.06.2006 (Stand 01.03.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -284,9 +284,15 @@ beschliesst:
 
 <sup>2</sup> Die Ausbildung an der Fachklasse Grafik dauert vier Jahre. Die praktische Ausbildung wird in einer Lehrwerkstätte absolviert.
 
+##### § 26c<sup>bis</sup> Informatikmittelschule <a id="art-26cbis"></a>
+
+<sup>1</sup> Die Ausbildung an der Informatikmittelschule führt zum eidgenössischen Fähigkeitszeugnis Informatikerin / Informatiker, Fachrichtung Applikationsentwicklung, mit integrierter Berufsmaturität. Die Dienststelle Berufs- und Weiterbildung kann in Ausnahmefällen den Abschluss ohne Berufsmaturität bewilligen.
+
+<sup>2</sup> Die Ausbildung an der Informatikmittelschule dauert vier Jahre. Während des vierten Ausbildungsjahres wird als Voraussetzung für die Zulassung zum Qualifikationsverfahren ein zwölfmonatiges Praktikum absolviert.
+
 ##### § 26d Lehrpläne und Wochenstundentafeln <a id="art-26d"></a>
 
-<sup>1</sup> An Wirtschaftsmittelschulen, an der Gesundheitsmittelschule sowie in der Fachklasse Grafik richten sich die Lehrpläne und Wochenstundentafeln nach den Vorgaben des Bundes. Über zusätzliche Fächerangebote entscheidet auf Antrag der Schule die Dienststelle Berufs- und Weiterbildung.
+<sup>1</sup> An Wirtschaftsmittelschulen, an der Gesundheitsmittelschule, an der Informatikmittelschule sowie in der Fachklasse Grafik richten sich die Lehrpläne und Wochenstundentafeln nach den Vorgaben des Bundes. Über zusätzliche Fächerangebote entscheidet auf Antrag der Schule die Dienststelle Berufs- und Weiterbildung.
 
 ##### § 27 Fachmittelschulen <a id="art-27"></a>
 
@@ -888,3 +894,5 @@ G 2006 116
 | 05.07.2013 | 01.08.2013 | § 38 Abs. 1 | geändert | G 2013 305 |
 | 05.07.2013 | 01.01.2014 | § 71 | geändert | G 2013 305 |
 | 02.09.2014 | 01.09.2014 | § 52 Abs. 2 | aufgehoben | G 2014 347 |
+| 14.02.2017 | 01.03.2017 | § 26c<sup>bis</sup> | eingefügt | G 2017-041 |
+| 14.02.2017 | 01.03.2017 | § 26d Abs. 1 | geändert | G 2017-041 |
