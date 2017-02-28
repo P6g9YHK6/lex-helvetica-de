@@ -3,7 +3,7 @@ canton: "LU"
 nr: "897d"
 title: "Vollziehungsverordnung zum Dekret über Massnahmen zur Förderung des sozialen Wohnungsbaues"
 link: "https://srl.lu.ch/app/de/texts_of_law/897d"
-version_date: "2008-01-01"
+version_date: "2017-03-01"
 type: "Verordnung"
 adopted: "1958-10-03"
 in_force_since: "2003-10-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Vollziehungsverordnung zum Dekret über Massnahmen zur Förderung des sozialen Wohnungsbaues
 
-vom 03.10.1958 (Stand 01.01.2008)
+vom 03.10.1958 (Stand 01.03.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -317,11 +317,11 @@ beschliesst:
 
 ## 5 Schlussbestimmungen
 
-### § 36 Vollzug, Wohnbaukommission <a id="art-36"></a>
+### § 36 Vollzug <a id="art-36"></a>
 
 <sup>1</sup> Mit dem Vollzug des Dekretes[^art_36-1] und dieser Verordnung werden das kantonale Finanzdepartement und die ihm unterstellte kantonale Dienststelle Immobilien beauftragt.
 
-<sup>2</sup> Zur Behandlung allgemeiner mit dem sozialen Wohnungsbau zusammenhängender Fragen bestellt der Regierungsrat auf Antrag des Finanzdepartementes eine beratende Kommission von 7 bis 9 Mitgliedern.
+<sup>2</sup> …
 
 [^art_36-1]: G XV 427. Aufgehoben durch G über Wohnbau- und Eigentumsförderung vom 28. Juni 1983 (SRL Nr. 897).
 
@@ -346,3 +346,5 @@ V XV 736
 | 11.12.2007 | 01.01.2008 | § 20 Abs. 1 | geändert | G 2007 445 |
 | 11.12.2007 | 01.01.2008 | § 27 Abs. 1 | geändert | G 2007 445 |
 | 11.12.2007 | 01.01.2008 | § 28 | geändert | G 2007 445 |
+| 14.02.2017 | 01.03.2017 | § 36 | Titel geändert | G 2017-040 |
+| 14.02.2017 | 01.03.2017 | § 36 Abs. 2 | aufgehoben | G 2017-040 |
