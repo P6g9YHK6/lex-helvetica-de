@@ -4,7 +4,7 @@ nr: "735"
 title: "Planungs- und Baugesetz"
 short: "PBG"
 link: "https://srl.lu.ch/app/de/texts_of_law/735"
-version_date: "2015-06-01"
+version_date: "2017-03-01"
 type: "Gesetz"
 adopted: "1989-03-07"
 in_force_since: "2004-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PBG)
 
-vom 07.03.1989 (Stand 01.06.2015)
+vom 07.03.1989 (Stand 01.03.2017)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -1880,9 +1880,9 @@ beschliesst:
 
 <sup>2</sup> Wer als Einsprecher im Baubewilligungs- oder Gestaltungsplanverfahren unterliegt oder auf wessen Einsprache nicht eingetreten wird, trägt die dadurch verursachten amtlichen Kosten. Bei leichtfertigen oder trölerischen Einsprachen gilt dies auch für die weiteren Verfahrenskosten. Die Behörde kann vom Einsprecher einen angemessenen Vorschuss zur Sicherstellung der amtlichen Kosten verlangen.
 
-<sup>3</sup> Der Regierungsrat regelt nach den Grundsätzen der Gebührenbemessung in den §§ 7‑11 des Gebührengesetzes[^art_212-1] mit Verordnung unter anderem
+<sup>3</sup> Der Regierungsrat regelt nach den Grundsätzen der Gebührenbemessung in den §§ 7–11 des Gebührengesetzes[^art_212-1] mit Verordnung unter anderem
 
-- a. die Gebühren für Vorabklärungen, Stellungnahmen und Auskünfte in Bau- und Planungssachen,
+- a. die Gebühren für Vorprüfungen, Vorabklärungen, Stellungnahmen und Auskünfte in Bau- und Planungssachen,
 - b. die Gebühren für weitere, nicht durch Entscheid abzuschliessende Aufgaben im Bereich der Verfahrenskoordination und des Projektmanagements,
 - c. die Begrenzung der Kosten gemäss Absatz 2 und weitere Fälle der Kostenfreiheit oder -reduktion.
 
@@ -1964,7 +1964,7 @@ beschliesst:
 
 ## Anhang 1: Weiter geltende ältere Bestimmungen des PBG[^art_227-2]
 
-[^art_227-2]: Der Kanton Luzern trat auf den 1. Januar 2014 der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB) [SRL Nr. [737](https://srl.lu.ch/data/737/de)] bei und passte auf dieses Datum hin das Planungs- und Baugesetze (PBG) an diese Vereinbarung an. Gemäss Teil III der Änderung des PBG vom 17. Juni 2013 (G 2013 490) gelten für die Gemeinden die im Folgenden aufgeführten älteren Bestimmungen des PBG, Stand 1. Juni 2013, bis zur gemeindeweisen Inkraftsetzung der neuen Bestimmungen durch den Regierungsrat weiter. Der Regierungsrat bezeichnet die Gemeinden, in denen die neuen Bestimmungen gelten, in einem separaten Beschluss (vgl. SRL Nr. 736a). Der Regierungsrat erlässt den Beschluss mit der Bezeichnung der ersten Gemeinde, in der die neuen Bestimmungen gelten.
+[^art_227-2]: Der Kanton Luzern trat auf den 1. Januar 2014 der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB) [SRL Nr. [737](https://srl.lu.ch/data/737/de)] bei und passte auf dieses Datum hin das Planungs- und Baugesetze (PBG) an diese Vereinbarung an. Gemäss Teil III der Änderung des PBG vom 17. Juni 2013 (G 2013 490) gelten für die Gemeinden die im Folgenden aufgeführten älteren Bestimmungen des PBG, Stand 1. Juni 2013, bis zur gemeindeweisen Inkraftsetzung der neuen Bestimmungen durch den Regierungsrat weiter. Der Regierungsrat bezeichnet die Gemeinden, in denen die neuen Bestimmungen gelten, in einem separaten Beschluss (vgl. SRL Nr. [736a](https://srl.lu.ch/data/736a/de)). Der Regierungsrat erlässt den Beschluss mit der Bezeichnung der ersten Gemeinde, in der die neuen Bestimmungen gelten.
 
 ### § A1-23 Zweck und Andwendungsbereich der Bauziffern
 
