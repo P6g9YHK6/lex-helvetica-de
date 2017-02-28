@@ -4,7 +4,7 @@ nr: "892b"
 title: "Kantonale Asylverordnung"
 short: "KAsylV"
 link: "https://srl.lu.ch/app/de/texts_of_law/892b"
-version_date: "2017-01-01"
+version_date: "2017-03-01"
 type: "Verordnung"
 adopted: "2015-11-24"
 in_force_since: "2001-01-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Kantonale Asylverordnung
 
-vom 24.11.2015 (Stand 01.01.2017)
+vom 24.11.2015 (Stand 01.03.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -52,7 +52,7 @@ beschliesst:
 <sup>5</sup> Vorläufig aufgenommene Flüchtlinge sind Personen, welche die Flüchtlingseigenschaft nach Artikel 3 AsylG besitzen, bei denen aber ein Asylausschlussgrund nach den Artikeln 53–55 AsylG vorliegt und die vom Staatssekretariat für Migration gemäss Artikel 83 Absatz 8 AuG vorläufig aufgenommen worden sind.
 
 [^art_3-1]: SR [142.31](https://db.clex.ch/link/Bund/142.31/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^art_3-2]: SR [142.20](https://db.clex.ch/link/Bund/142.20/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_3-2]: SR [142.20](https://db.clex.ch/link/Bund/142.20/de). Der Titel des Gesetzes lautet seit dem 1. Januar 2019 «Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration (AIG)». Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ### § 4 Unterkünfte <a id="art-4"></a>
 
@@ -92,31 +92,31 @@ beschliesst:
 
 | Haushaltgrösse | Betrag pro Person und tatsächlichen Anwesenheitstag |
 |---|---|
-| 1 Person | Fr. 11.50 |
-| 2 Personen | Fr. 11.– |
-| 3 Personen | Fr. 9.65 |
-| 4 Personen | Fr. 8.50 |
-| 5 Personen | Fr. 7.80 |
-| 6 Personen | Fr. 7.35 |
-| 7 Personen | Fr. 7.– |
-| 8 Personen | Fr. 6.75 |
-| 9 Personen | Fr. 6.55 |
-| für jede weitere Person | Fr. 5.– |
+| 1 Person | Fr. 11.-- |
+| 2 Personen | Fr. 10.50 |
+| 3 Personen | Fr. 9.25 |
+| 4 Personen | Fr. 8.15 |
+| 5 Personen | Fr. 7.45 |
+| 6 Personen | Fr. 7.05 |
+| 7 Personen | Fr. 6.70 |
+| 8 Personen | Fr. 6.45 |
+| 9 Personen | Fr. 6.25 |
+| für jede weitere Person | Fr. 4.80 |
 
 <sup>3</sup> Ansätze bei Unterbringung in individuellen Unterkünften:
 
 | Haushaltgrösse | Betrag pro Person und Tag |
 |---|---|
-| 1 Person | Fr. 14.– |
-| 2 Personen | Fr. 13.– |
-| 3 Personen | Fr. 11.90 |
-| 4 Personen | Fr. 10.60 |
-| 5 Personen | Fr. 9.80 |
-| 6 Personen | Fr. 9.30 |
-| 7 Personen | Fr. 9.– |
-| 8 Personen | Fr. 8.70 |
-| 9 Personen | Fr. 8.50 |
-| für jede weitere Person | Fr. 6.80 |
+| 1 Person | Fr. 13.50 |
+| 2 Personen | Fr. 12.55 |
+| 3 Personen | Fr. 11.45 |
+| 4 Personen | Fr. 10.20 |
+| 5 Personen | Fr. 9.45 |
+| 6 Personen | Fr. 8.95 |
+| 7 Personen | Fr. 8.70 |
+| 8 Personen | Fr. 8.40 |
+| 9 Personen | Fr. 8.20 |
+| für jede weitere Person | Fr. 6.55 |
 
 ##### § 8 Wohnkosten <a id="art-8"></a>
 
