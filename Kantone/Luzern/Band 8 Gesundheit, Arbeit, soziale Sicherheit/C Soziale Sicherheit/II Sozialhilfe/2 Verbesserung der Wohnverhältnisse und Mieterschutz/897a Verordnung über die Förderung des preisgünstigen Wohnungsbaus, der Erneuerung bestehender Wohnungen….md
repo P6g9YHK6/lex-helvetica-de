@@ -4,7 +4,7 @@ nr: "897a"
 title: "Verordnung über die Förderung des preisgünstigen Wohnungsbaus, der Erneuerung bestehender Wohnungen und des Erwerbs von Wohnungs- und Hauseigentum"
 short: "Verordnung I zum Gesetz über Wohnbau- und Eigentumsförderung"
 link: "https://srl.lu.ch/app/de/texts_of_law/897a"
-version_date: "2015-01-01"
+version_date: "2017-03-01"
 type: "Verordnung"
 adopted: "1993-06-15"
 in_force_since: "2003-10-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Verordnung I zum Gesetz über Wohnbau- und Eigentumsförderung)
 
-vom 15.06.1993 (Stand 01.01.2015)
+vom 15.06.1993 (Stand 01.03.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -517,13 +517,7 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden sind zur Mitwirkung beim Vollzug verpflichtet.
 
-### § 56 Wohnbaukommission <a id="art-56"></a>
-
-<sup>1</sup> Der Wohnbaukommission gehören 5 bis 9 vom Regierungsrat gewählte Mitglieder aus Kreisen der Organisationen der Mieterschaft und der Vermieterschaft an.
-
-<sup>2</sup> Die Kommission überwacht die Auswirkungen der Wohnbauförderung, beobachtet die Entwicklung des Wohnungsmarktes und unterbreitet dem Regierungsrat und dem Finanzdepartement Vorschläge für rechtliche Änderungen.
-
-<sup>3</sup> Das Sekretariat der Kommission wird durch die Dienststelle Immobilien geführt.
+### § 56 … <a id="art-56"></a>
 
 ## 6 Schlussbestimmungen
 
