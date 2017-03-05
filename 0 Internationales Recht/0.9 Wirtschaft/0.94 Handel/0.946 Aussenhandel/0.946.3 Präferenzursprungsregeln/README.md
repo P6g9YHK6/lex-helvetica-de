@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [0.946.31](0.946.31%20Regionales%20%C3%9Cbereinkommen%20%C3%BCber%20Pan-Europa-Mittelmeer-Pr%C3%A4ferenzursprungsregeln%20%282011%29.md) | Regionales Übereinkommen vom 15. Juni 2011 über Pan-Europa-Mittelmeer-Präferenzursprungsregeln (mit Anlagen) |  | 2012-01-01 | 2014-06-10 ([AS 2014 2165](https://fedlex.data.admin.ch/eli/oc/2014/364)) |
+| [0.946.31](0.946.31%20Regionales%20%C3%9Cbereinkommen%20%C3%BCber%20Pan-Europa-Mittelmeer-Pr%C3%A4ferenzursprungsregeln%20%282011%29.md) | Regionales Übereinkommen vom 15. Juni 2011 über Pan-Europa-Mittelmeer-Präferenzursprungsregeln (mit Anlagen) |  | 2012-01-01 | 2017-03-06 ([AS 2017 741](https://fedlex.data.admin.ch/eli/oc/2017/140)) |
