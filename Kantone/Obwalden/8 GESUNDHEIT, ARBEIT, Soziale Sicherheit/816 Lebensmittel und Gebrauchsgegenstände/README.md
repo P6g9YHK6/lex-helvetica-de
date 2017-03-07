@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -10,9 +10,7 @@
 |---|---|---|---|---|
 | [816.11](816.11%20Vollziehungsverordnung%20zum%20Lebensmittelgesetz.md) | Vollziehungsverordnung zum Lebensmittelgesetz |  | 2004-01-01 | 2011-01-01 ([OW OGS 2010, 076 - ABl 2010, 2319](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/570/pdf_file)) |
 | [816.2](816.2%20Konkordat%20betreffend%20das%20Laboratorium%20der%20Urkantone.md) | Konkordat betreffend das Laboratorium der Urkantone |  | 2004-01-01 | 2009-01-01 ([OW OGS 2008, 083 - ABl 2008, 1790](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1111/pdf_file)) |
-| [816.261](816.261%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20D%C3%BCnger-Verordnung.md) | Vereinbarung über den Vollzug der Dünger-Verordnung |  | 2002-06-25 | 2002-06-25 |
 | [816.262](816.262%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Gefahrengutbeauftragtenverordnung.md) | Vereinbarung über den Vollzug der Gefahrengutbeauftragtenverordnung |  | 2003-01-01 | 2003-01-01 |
-| [816.263](816.263%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Bewilligung%20von%20K%C3%A4lteanlagen%20gem%C3%A4ss%20Stoffverordnung.md) | Vereinbarung über den Vollzug der Bewilligung von Kälteanlagen gemäss Stoffverordnung |  | 2004-07-01 | 2004-07-01 |
 | [816.264](816.264%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Inspektion%20bei%20der%20Milchproduktion%20und%20der%20Milchverarbeitung.md) | Vereinbarung über den Vollzug der Inspektion bei der Milchproduktion und der Milchverarbeitung |  | 2007-01-01 | 2007-01-01 |
 | [816.27](816.27%20Ausf%C3%BChrungsbestimmungen%20zum%20Konkordat%20betreffend%20das%20Laboratorium%20der%20Urkantone.md) | Ausführungsbestimmungen zum Konkordat betreffend das Laboratorium der Urkantone |  | 2010-01-01 | 2010-01-01 ([OW OGS 2010, 023 - ABl 2010, 845](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/517/pdf_file)) |
 | [816.271](816.271%20Geb%C3%BChren%20f%C3%BCr%20hoheitliche%20T%C3%A4tigkeiten%20des%20Kantonschemikers%20der%20Urkantone.md) | Gebühren für hoheitliche Tätigkeiten des Kantonschemikers der Urkantone |  | 2005-01-01 | 2011-01-01 ([OW OGS 2010, 067 - ABl 2010, 2163](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/561/pdf_file)) |
