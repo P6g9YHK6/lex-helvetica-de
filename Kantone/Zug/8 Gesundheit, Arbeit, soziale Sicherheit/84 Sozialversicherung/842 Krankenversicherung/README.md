@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [842.1](842.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung%20%28EG%20KVG%29.md) | Einführungsgesetz zum Bundesgesetz über die Krankenversicherung | EG KVG | 1999-01-01 | 2012-01-01 ([ZG 31/101](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/800/pdf_file)) |
 | [842.11](842.11%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung%20%28V%20EG%20KVG%29.md) | Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung | V EG KVG | 2013-07-06 | 2015-01-01 ([ZG 2014/009](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2276/pdf_file)) |
+| [842.13](842.13%20Verordnung%20%C3%BCber%20die%20Zulassung%20von%20%C3%84rztinnen%20und%20%C3%84rzten%20zur%20T%C3%A4tigkeit%20zulasten%E2%80%A6%20%28Zulassungsverordnung%29.md) | Verordnung über die Zulassung von Ärztinnen und Ärzten zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung | Zulassungsverordnung | 2017-03-11 | 2017-03-11 ([ZG 2017/014](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2491/pdf_file)) |
 | [842.5](842.5%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Unfallversicherung.md) | Vollziehungsverordnung zum Bundesgesetz über die Unfallversicherung |  | 2001-01-01 | 2009-01-01 ([ZG 29/202](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/444/pdf_file)) |
 | [842.6](842.6%20Gesetz%20betreffend%20individuelle%20Pr%C3%A4mienverbilligung%E2%80%A6%20%28Pr%C3%A4mienverbilligungsgesetz%3B%20IPVG%29.md) | Gesetz betreffend individuelle Prämienverbilligung in der Krankenpflegeversicherung | Prämienverbilligungsgesetz; IPVG | 2005-01-01 | 2013-10-01 ([ZG 2013/052](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2240/pdf_file)) |
