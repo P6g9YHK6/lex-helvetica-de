@@ -12,5 +12,5 @@
 | [730.100](730.100%20Verordnung%20betreffend%20die%20rationelle%20Energienutzung%20in%20Bauten%20und%20Anlagen%20%28VREN%29.md) | Verordnung betreffend die rationelle Energienutzung in Bauten und Anlagen | VREN | 2004-07-01 | 2011-06-01 |
 | [730.101](730.101%20Verordnung%20betreffend%20die%20F%C3%B6rdermassnahmen%20im%20Energiebereich%20%28VF%C3%B6En%29.md) | Verordnung betreffend die Fördermassnahmen im Energiebereich | VFöEn | 2004-11-05 | 2010-01-01 |
 | [730.102](730.102%20Beschluss%20betreffend%20die%20Nutzung%20des%20Grundwassers%2C%20der%20Seen%20oder%20Wasserl%C3%A4ufe%20zur%20Gewinnung%E2%80%A6.md) | Beschluss betreffend die Nutzung des Grundwassers, der Seen oder Wasserläufe zur Gewinnung thermischer Energie |  | 1982-08-01 | 1982-08-01 |
-| [731.1](731.1%20Gesetz%20%C3%BCber%20die%20Walliser%20Elektrizit%C3%A4tsgesellschaft%20%28GWEG%29.md) | Gesetz über die Walliser Elektrizitätsgesellschaft | GWEG | 2005-06-01 | 2005-06-01 |
+| [731.1](731.1%20Gesetz%20%C3%BCber%20die%20Walliser%20Elektrizit%C3%A4tsgesellschaft%20%28GWEG%29.md) | Gesetz über die Walliser Elektrizitätsgesellschaft | GWEG | 2005-06-01 | 2017-03-15 |
 | [734.1](734.1%20Kantonales%20Gesetz%20%C3%BCber%20die%20Stromversorgung%20%28kStromVG%29.md) | Kantonales Gesetz über die Stromversorgung | kStromVG | 2009-01-16 | 2015-06-01 |
