@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 65](https://img.shields.io/badge/Erlasse-65-A3261F)
+![Erlasse: 63](https://img.shields.io/badge/Erlasse-63-A3261F)
 
 ## Bereiche
 
@@ -22,10 +22,3 @@
 | [177](177%20Anwaltsrecht/) | Anwaltsrecht | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📄 <a href="177%20Anwaltsrecht/177.000%20Anwaltsgesetz%20%28AnwG%29.md">177.000</a> Anwaltsgesetz<br>📄 <a href="177%20Anwaltsrecht/177.101%20Gesch%C3%A4ftsordnung%20der%20Anwaltskammer.md">177.101</a> Geschäftsordnung der Anwaltskammer<br>📄 <a href="177%20Anwaltsrecht/177.301%20Reglement%20%C3%BCber%20die%20Pr%C3%BCfungen%20f%C3%BCr%20die%20Zulassung%20zum%20Anwaltsberuf.md">177.301</a> Reglement über die Prüfungen für die Zulassung zum Anwaltsberuf<br>📄 <a href="177%20Anwaltsrecht/177.310%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Anwaltskammer.md">177.310</a> Verordnung über die Gebühren der Anwaltskammer<br>📄 <a href="177%20Anwaltsrecht/177.410%20Verordnung%20%C3%BCber%20die%20Honorare%20der%20Anw%C3%A4lte%20%28AnwHV%29.md">177.410</a> Verordnung über die Honorare der Anwälte</details> |
 | [178](178%20Beurkundungsrecht/) | Beurkundungsrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="178%20Beurkundungsrecht/178.710%20Verordnung%20%C3%BCber%20die%20%C3%B6ffentliche%20Beurkundung.md">178.710</a> Verordnung über die öffentliche Beurkundung</details> |
 | [180](180%20Kirche%20und%20Staat/) | Kirche und Staat | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="180%20Kirche%20und%20Staat/180.101%20Konkordat%20%C3%BCber%20die%20Pastoration%20und%20Besteuerung%20von%20in%20Appenzell%20A.Rh.%20wohnhaften%20Katholiken.md">180.101</a> Konkordat über die Pastoration und Besteuerung von in Appenzell A.Rh. wohnhaften Katholiken<br>📄 <a href="180%20Kirche%20und%20Staat/180.201%20Konkordat%20zwischen%20dem%20Kanton%20Appenzell%20I.Rh.%20und%20dem%20Katholischen%20Konfessionsteil%20des%20Kantons%E2%80%A6.md">180.201</a> Konkordat zwischen dem Kanton Appenzell I.Rh. und dem Katholischen Konfessionsteil des Kantons St.Gallen über die staatskirchenrechtliche Stellung von in Oberegg wohnhaften Angehörigen katholischer Pfarreien im Kanton St.Gallen<br>📄 <a href="180%20Kirche%20und%20Staat/180.301%20Vertrag%20%C3%BCber%20das%20Verh%C3%A4ltnis%20von%20Innerrhoder%20Evangelisch-Reformierten%20zur%20Evangelisch-reformierten%E2%80%A6.md">180.301</a> Vertrag über das Verhältnis von Innerrhoder Evangelisch-Reformierten zur Evangelisch-reformierten Landeskirche beider Appenzell und zu Ausserrhoder Kirchgemeinden<br>📄 <a href="180%20Kirche%20und%20Staat/180.302%20Vertrag%20%C3%BCber%20die%20staatskirchenrechtliche%20Stellung%20von%20in%20Oberegg%20wohnhaften%20Angeh%C3%B6rigen%E2%80%A6.md">180.302</a> Vertrag über die staatskirchenrechtliche Stellung von in Oberegg wohnhaften Angehörigen der Evangelischen Kirchgemeinde Altstätten</details> |
-
-## Erlasse
-
-| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
-|---|---|---|---|---|
-| [000.001](000.001%20Alphabetisches%20Register.md) | Alphabetisches Register |  | 2011-01-01 | 2017-01-01 |
-| [000.002](000.002%20Systematisches%20Inhaltsverzeichnis.md) | Systematisches Inhaltsverzeichnis |  | 2017-01-01 | 2017-01-01 |
