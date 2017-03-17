@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Erlasse
 
@@ -14,7 +14,6 @@
 | [916.401.348.2](916.401.348.2%20Verordnung%20des%20BVET%20%C3%BCber%20Impfungen%20gegen%20die%20Blauzungenkrankheit%20im%20Jahr%202010.md) | Verordnung des BVET vom 13. Januar 2010 über Impfungen gegen die Blauzungenkrankheit im Jahr 2010 |  | 2010-02-01 | 2010-02-01 ([AS 2010 397](https://fedlex.data.admin.ch/eli/oc/2010/46)) |
 | [916.401.348.2](916.401.348.2%20Verordnung%20des%20BVET%20%C3%BCber%20Impfungen%20gegen%20die%20Blauzungenkrankheit%20im%20Jahre%202008.md) | Verordnung des BVET vom 23. Mai 2008 über Impfungen gegen die Blauzungenkrankheit im Jahre 2008 |  | 2008-06-01 | 2008-06-01 ([AS 2008 2303](https://fedlex.data.admin.ch/eli/oc/2008/335)) |
 | [916.402](916.402%20Verordnung%20%C3%BCber%20die%20Aus-%2C%20Weiter-%20und%20Fortbildung%20der%20Personen%20im%20%C3%B6ffentlichen%20Veterin%C3%A4rwesen.md) | Verordnung vom 16. November 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen |  | 2012-01-01 | 2012-06-01 ([AS 2012 2853](https://fedlex.data.admin.ch/eli/oc/2012/333)) |
-| [916.403.1](916.403.1%20Verordnung%20des%20BLV%20%C3%BCber%20vorsorgliche%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Gefl%C3%BCgelpest.md) | Verordnung des BLV vom 15. November 2016 über vorsorgliche Massnahmen zur Verhinderung der Einschleppung der Geflügelpest |  | 2016-11-16 | 2017-01-27 ([AS 2017 239](https://fedlex.data.admin.ch/eli/oc/2017/57)) |
 | [916.403.1](916.403.1%20Verordnung%20%C3%BCber%20vorsorgliche%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Gefl%C3%BCgelpest%20%282007%29.md) | Verordnung vom 28. September 2007 über vorsorgliche Massnahmen zur Verhinderung der Einschleppung der Geflügelpest |  | 2007-10-15 | 2007-10-15 ([AS 2007 4547](https://fedlex.data.admin.ch/eli/oc/2007/642)) |
 | [916.403.1](916.403.1%20Verordnung%20%C3%BCber%20vorsorgliche%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Klassischen%E2%80%A6%20%282006-601%29.md) | Verordnung vom 29. September 2006 über vorsorgliche Massnahmen zur Verhinderung der Einschleppung der Klassischen Geflügelpest |  | 2006-10-15 | 2006-10-15 ([AS 2006 4101](https://fedlex.data.admin.ch/eli/oc/2006/601)) |
 | [916.403.1](916.403.1%20Verordnung%20%C3%BCber%20vorsorgliche%20Sofortmassnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Klassischen%E2%80%A6%20%282005%29.md) | Verordnung vom 21. Oktober 2005 über vorsorgliche Sofortmassnahmen zur Verhinderung der Einschleppung der Klassischen Geflügelpest |  | 2005-10-25 | 2005-10-25 ([AS 2005 4845](https://fedlex.data.admin.ch/eli/oc/2005/655)) |
