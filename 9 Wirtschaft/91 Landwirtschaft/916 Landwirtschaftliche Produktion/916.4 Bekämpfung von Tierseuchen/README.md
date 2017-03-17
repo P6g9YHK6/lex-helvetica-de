@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -12,7 +12,6 @@
 | [916.401](916.401%20Tierseuchenverordnung%20%28TSV%29.md) | Tierseuchenverordnung vom 27. Juni 1995 (TSV) | TSV | 1995-09-01 | 2016-06-13 ([AS 2016 179](https://fedlex.data.admin.ch/eli/oc/2016/24)) |
 | [916.401.348.2](916.401.348.2%20Verordnung%20des%20BVET%20%C3%BCber%20Impfungen%20gegen%20die%20Blauzungenkrankheit%20im%20Jahr%202010.md) | Verordnung des BVET vom 13. Januar 2010 über Impfungen gegen die Blauzungenkrankheit im Jahr 2010 |  | 2010-02-01 | 2010-02-01 ([AS 2010 397](https://fedlex.data.admin.ch/eli/oc/2010/46)) |
 | [916.402](916.402%20Verordnung%20%C3%BCber%20die%20Aus-%2C%20Weiter-%20und%20Fortbildung%20der%20Personen%20im%20%C3%B6ffentlichen%20Veterin%C3%A4rwesen.md) | Verordnung vom 16. November 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen |  | 2012-01-01 | 2012-06-01 ([AS 2012 2853](https://fedlex.data.admin.ch/eli/oc/2012/333)) |
-| [916.403.1](916.403.1%20Verordnung%20des%20BLV%20%C3%BCber%20vorsorgliche%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Gefl%C3%BCgelpest.md) | Verordnung des BLV vom 15. November 2016 über vorsorgliche Massnahmen zur Verhinderung der Einschleppung der Geflügelpest |  | 2016-11-16 | 2017-01-27 ([AS 2017 239](https://fedlex.data.admin.ch/eli/oc/2017/57)) |
 | [916.403.2](916.403.2%20Verordnung%20%C3%BCber%20die%20Unterst%C3%BCtzung%20des%20Bienengesundheitsdienstes%20%28BGDV%29.md) | Verordnung vom 23. Mai 2012 über die Unterstützung des Bienengesundheitsdienstes (BGDV) | BGDV | 2013-01-01 | 2013-01-01 ([AS 2012 3143](https://fedlex.data.admin.ch/eli/oc/2012/363)) |
 | [916.404.1](916.404.1%20Verordnung%20%C3%BCber%20die%20Tierverkehrsdatenbank%20%28TVD-Verordnung%29.md) | Verordnung vom 26. Oktober 2011 über die Tierverkehrsdatenbank (TVD-Verordnung) |  | 2012-01-01 | 2016-11-01 ([AS 2016 3401](https://fedlex.data.admin.ch/eli/oc/2016/570)) |
 | [916.404.2](916.404.2%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20den%20Tierverkehr%20%28GebV-TVD%29.md) | Verordnung vom 28. Oktober 2015 über die Gebühren für den Tierverkehr (GebV-TVD) | GebV-TVD | 2016-01-01 | 2016-01-01 ([AS 2015 4577](https://fedlex.data.admin.ch/eli/oc/2015/771)) |
