@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [154.100](154.100%20Gesetz%20betreffend%20die%20Organisation%20der%20Gerichte%E2%80%A6%20%28Gerichtsorganisationsgesetz%2C%20GOG%29.md) | Gesetz betreffend die Organisation der Gerichte und der Staatsanwaltschaft | Gerichtsorganisationsgesetz, GOG | 2004-01-04 | 2016-07-01 ([BS 2015-053a](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/200/pdf_file)) |
+| [154.110](154.110%20Organisations-%20und%20Verfahrensreglement%20des%20Gerichtsrats.md) | Organisations- und Verfahrensreglement des Gerichtsrats |  | 2017-03-19 | 2017-03-19 ([BS 2017-042](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/333/pdf_file)) |
 | [154.115](154.115%20Medien-%20und%20Informationsreglement%20der%20Gerichte.md) | Medien- und Informationsreglement der Gerichte |  | 2016-07-06 | 2016-07-06 ([BS 2016-092](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/246/pdf_file)) |
 | [154.120](154.120%20Reglement%20%C3%BCber%20das%20Dolmetscherwesen%20an%20den%20Gerichten.md) | Reglement über das Dolmetscherwesen an den Gerichten |  | 2017-01-12 | 2017-01-12 ([BS 2017-014](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/288/pdf_file)) |
 | [154.123](154.123%20Reglement%20%C3%BCber%20das%20von%20den%20Pr%C3%A4sidentinnen%20und%20Pr%C3%A4sidenten%2C%20nebenamtlichen%20Richterinnen%20und%20Richtern%E2%80%A6.md) | Reglement über das von den Präsidentinnen und Präsidenten, nebenamtlichen Richterinnen und Richtern, Gerichtsschreiberinnen und Gerichtsschreibern sowie den Mitarbeitenden der Gerichte abzulegende Handgelübde |  | 2016-07-01 | 2016-07-01 ([BS 2016-093](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/247/pdf_file)) |
