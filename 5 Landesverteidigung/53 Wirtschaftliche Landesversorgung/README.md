@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [531.1](531.1%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="531.1%20Allgemeine%20Bestimmungen/531.11%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20wirtschaftlichen%E2%80%A6%20%28Organisationsverordnung%20Landesversorgung%29%20%281983%29.md">531.11</a> Verordnung vom 6. Juli 1983 über die Organisation der wirtschaftlichen Landesversorgung (Organisationsverordnung Landesversorgung)<br>📄 <a href="531.1%20Allgemeine%20Bestimmungen/531.12%20Verordnung%20%C3%BCber%20die%20Vorbereitungsmassnahmen%20der%20wirtschaftlichen%20Landesversorgung.md">531.12</a> Verordnung vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung</details> |
-| [531.2](531.2%20Vorratshaltung/) | Vorratshaltung | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="531.2%20Vorratshaltung/531.21%20Pflichtlagerhaltung/">531.21</a> Pflichtlagerhaltung (10)</details> |
+| [531.2](531.2%20Vorratshaltung/) | Vorratshaltung | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="531.2%20Vorratshaltung/531.21%20Pflichtlagerhaltung/">531.21</a> Pflichtlagerhaltung (11)</details> |
 | [531.3](531.3%20Nutzung%20einheimischer%20Ressourcen/) | Nutzung einheimischer Ressourcen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="531.3%20Nutzung%20einheimischer%20Ressourcen/531.35%20Verordnung%20%C3%BCber%20die%20Vollzugsorganisation%20der%20wirtschaftlichen%20Landesversorgung%20im%20Bereiche%E2%80%A6%20%28VOEW%29%20%282010%29.md">531.35</a> Verordnung vom 10. Dezember 2010 über die Vollzugsorganisation der wirtschaftlichen Landesversorgung im Bereiche der Elektrizitätswirtschaft (VOEW)</details> |
 | [531.4](531.4%20Transporte/) | Transporte | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="531.4%20Transporte/531.40%20Verordnung%20%C3%BCber%20den%20Einsatz%20und%20die%20Aufgaben%20konzessionierter%20Transportunternehmen%20in%20besonderen%E2%80%A6%20%282009%29.md">531.40</a> Verordnung vom 4. November 2009 über den Einsatz und die Aufgaben konzessionierter Transportunternehmen in besonderen und ausserordentlichen Lagen<br>📄 <a href="531.4%20Transporte/531.44%20Verordnung%20%C3%BCber%20die%20Verb%C3%BCrgung%20von%20Darlehen%20zur%20Finanzierung%20schweizerischer%20Hochseeschiffe.md">531.44</a> Verordnung vom 14. Juni 2002 über die Verbürgung von Darlehen zur Finanzierung schweizerischer Hochseeschiffe</details> |
 | [531.8](531.8%20Vorbereitungsmassnahmen/) | Vorbereitungsmassnahmen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="531.8%20Vorbereitungsmassnahmen/531.215.32%20Verordnung%20%C3%BCber%20die%20Meldestelle%20f%C3%BCr%20lebenswichtige%20Humanarzneimittel.md">531.215.32</a> Verordnung vom 12. August 2015 über die Meldestelle für lebenswichtige Humanarzneimittel</details> |
