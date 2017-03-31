@@ -3,7 +3,7 @@ canton: "LU"
 nr: "202"
 title: "Verordnung über die Stiftungsaufsicht"
 link: "https://srl.lu.ch/app/de/texts_of_law/202"
-version_date: "2014-01-01"
+version_date: "2017-04-01"
 type: "Verordnung"
 adopted: "2001-09-25"
 in_force_since: "2006-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Stiftungsaufsicht
 
-vom 25.09.2001 (Stand 01.01.2014)
+vom 25.09.2001 (Stand 01.04.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -38,14 +38,13 @@ beschliesst:
 
 ### § 2 Aufsichtsübernahme <a id="art-2"></a>
 
-<sup>1</sup> Der Stiftungsrat meldet die Stiftung bei der Dienststelle Gemeinden, Handelsregister und Staatsarchiv[^art_2-1] zur Eintragung an. Er legt die Stiftungsurkunde sowie Statuten und Reglemente in doppelter Ausführung bei.
+<sup>1</sup> Der Stiftungsrat meldet die Stiftung bei der Dienststelle Handelsregister und Staatsarchiv zur Eintragung an. Er legt die Stiftungsurkunde sowie Statuten und Reglemente in doppelter Ausführung bei.
 
-<sup>2</sup> Die Dienststelle Gemeinden, Handelsregister und Staatsarchiv leitet einen Satz der Stiftungsunterlagen an die von ihr als zuständig erachtete Aufsichtsbehörde weiter. Die Behörde bestätigt die Aufsichtsübernahme schriftlich.
+<sup>2</sup> Die Dienststelle Handelsregister und Staatsarchiv leitet einen Satz der Stiftungsunterlagen an die von ihr als zuständig erachtete Aufsichtsbehörde weiter. Die Behörde bestätigt die Aufsichtsübernahme schriftlich.
 
-<sup>3</sup> Bestehen Zweifel über die zuständige Aufsichtsbehörde, nimmt die Dienststelle Gemeinden, Handelsregister und Staatsarchiv Rücksprache mit der ZBSA. Können die Zweifel nicht ausgeräumt werden oder lehnt die als zuständig erachtete Aufsichtsbehörde die Aufsichtsübernahme ab, unterbreitet die Dienststelle Gemeinden, Handelsregister und Staatsarchiv die Angelegenheit dem Kantonsgericht[^art_2-2] zum Entscheid.
+<sup>3</sup> Bestehen Zweifel über die zuständige Aufsichtsbehörde, nimmt die Dienststelle Rücksprache mit der ZBSA. Können die Zweifel nicht ausgeräumt werden oder lehnt die als zuständig erachtete Aufsichtsbehörde die Aufsichtsübernahme ab, unterbreitet die Dienststelle die Angelegenheit dem Kantonsgericht[^art_2-1] zum Entscheid.
 
-[^art_2-1]: Gemäss Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286), wurde in den §§ 2 und 10 die Bezeichnung «Handelsregisteramt» durch «Dienststelle Gemeinden, Handelsregister und Staatsarchiv» ersetzt.
-[^art_2-2]: Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
+[^art_2-1]: Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
 
 ### § 3 Aufgaben der Aufsichtsbehörde <a id="art-3"></a>
 
@@ -122,7 +121,7 @@ beschliesst:
 
 <sup>2</sup> Der Gemeinderat nimmt als Aufsichtsbehörde das Gesuch entgegen und unterbreitet es der ZBSA mit einem Antrag zum Entscheid.
 
-<sup>3</sup> Der Entscheid wird dem Stiftungsrat, der Dienststelle Gemeinden, Handelsregister und Staatsarchiv und dem Gemeinderat zugestellt.
+<sup>3</sup> Der Entscheid wird dem Stiftungsrat, der Dienststelle Handelsregister und Staatsarchiv und dem Gemeinderat zugestellt.
 
 ## 5 Gebühren
 
@@ -170,3 +169,7 @@ G 2001 441
 | 29.11.2005 | 01.01.2006 | § 6 Abs. 2 | geändert | G 2005 404 |
 | 29.11.2005 | 01.01.2006 | § 9 | geändert | G 2005 404 |
 | 29.11.2005 | 01.01.2006 | § 10 | geändert | G 2005 404 |
+| 14.03.2017 | 01.04.2017 | § 2 Abs. 1 | geändert | G 2017-049 |
+| 14.03.2017 | 01.04.2017 | § 2 Abs. 2 | geändert | G 2017-049 |
+| 14.03.2017 | 01.04.2017 | § 2 Abs. 3 | geändert | G 2017-049 |
+| 14.03.2017 | 01.04.2017 | § 10 Abs. 3 | geändert | G 2017-049 |
