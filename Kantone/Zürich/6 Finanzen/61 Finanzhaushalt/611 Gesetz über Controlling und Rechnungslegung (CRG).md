@@ -4,7 +4,7 @@ nr: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 short: "CRG"
 link: "https://www.lexfind.ch/fe/de/tol/22892"
-version_date: "2017-01-01"
+version_date: "2017-04-01"
 type: "Gesetz"
 in_force_since: "2001-07-01"
 source_format: "pdf"
@@ -178,7 +178,7 @@ e. die benötigten finanziellen Mittel.
 
 <sup>1</sup> Der Regierungsrat beschliesst den KEF und leitet ihn dem Kantonsrat zur Kenntnisnahme zu.[^n12]
 
-<sup>2</sup> Der Kantonsrat kann zum KEF Erklärungen beschliessen. Der Regierungsrat setzt sie im nächsten KEF um. Kann oder will er eine Erklärung nicht umsetzen, so begründet er dies schriftlich zuhanden des Kantonsrates innert dreier Monate nach dessen Beschluss.[^n3]
+<sup>2</sup> . . .[^n24]
 
 ## III. Budget
 
@@ -216,9 +216,9 @@ e. die benötigten finanziellen Mittel.
 
 #### Budgetentwurf
 
-##### § 17.[^n12] <a id="art-17"></a>
+##### § 17.[^n23] <a id="art-17"></a>
 
-Der Regierungsrat erstellt den Budgetentwurf und legt ihn dem Kantonsrat vor.
+Der Regierungsrat erstellt den Budgetentwurf und stellt ihn dem Kantonsrat spätestens am ersten Mittwoch des Monats September zu.
 
 #### Nachträge zum Budgetentwurf
 
@@ -822,3 +822,7 @@ Entscheidet der Kantonsrat über ein Gesuch vor dem Inkrafttreten der Änderung 
 [^n21]: Eingefügt durch G vom 6. Juli 2015 (OS 71, 406; ABl 2014-06-20). In Kraft seit 1. Januar 2017.
 
 [^n22]: Fassung gemäss G vom 6. Juli 2015 (OS 71, 406; ABl 2014-06-20). In Kraft seit 1. Januar 2017.
+
+[^n23]: Fassung gemäss Kantonsratsgesetz vom 12. September 2016 (OS 72, 95; ABl 2016-01-22). In Kraft seit 1. April 2017.
+
+[^n24]: Aufgehoben durch Kantonsratsgesetz vom 12. September 2016 (OS 72, 95; ABl 2016-01-22). In Kraft seit 1. April 2017.
