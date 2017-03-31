@@ -4,7 +4,7 @@ nr: "586"
 title: "Verordnung zum Archivgesetz"
 short: "Archivverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/586"
-version_date: "2014-01-01"
+version_date: "2017-04-01"
 type: "Verordnung"
 adopted: "2003-12-09"
 in_force_since: "2004-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Archivverordnung)
 
-vom 09.12.2003 (Stand 01.01.2014)
+vom 09.12.2003 (Stand 01.04.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -42,12 +42,12 @@ beschliesst:
 
 ### § 1a Zuständigkeiten <a id="art-1a"></a>
 
-<sup>1</sup> Das Staatsarchiv nimmt die ihm durch das Archivgesetz vom 16. Juni 2003[^art_1a-1] und durch die vorliegende Archivverordnung übertragenen Aufgaben als Abteilung der Dienststelle Gemeinden, Handelsregister und Staatsarchiv wahr.
+<sup>1</sup> Das Staatsarchiv nimmt die ihm durch das Archivgesetz vom 16. Juni 2003[^art_1a-1] und durch die vorliegende Archivverordnung übertragenen Aufgaben als Abteilung der Dienststelle Handelsregister und Staatsarchiv wahr.
 
 <sup>2</sup> Es erhebt die im Gebührentarif und in der Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^art_1a-2] festgelegten Gebühren.
 
-[^art_1a-1]: SRL Nr. 585
-[^art_1a-2]: SRL Nr. 681
+[^art_1a-1]: SRL Nr. [585](https://srl.lu.ch/data/585/de)
+[^art_1a-2]: SRL Nr. [681](https://srl.lu.ch/data/681/de)
 
 ## 2 Sicherung der Unterlagen
 
@@ -161,3 +161,4 @@ G 2003 393
 | 25.06.2013 | 01.01.2014 | Titel 1 | geändert | G 2013 286 |
 | 25.06.2013 | 01.01.2014 | § 1 | Titel geändert | G 2013 286 |
 | 25.06.2013 | 01.01.2014 | § 1a | eingefügt | G 2013 286 |
+| 14.03.2017 | 01.04.2017 | § 1a Abs. 1 | geändert | G 2017-049 |
