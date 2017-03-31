@@ -4,7 +4,7 @@ nr: "200"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 short: "EGZGB"
 link: "https://srl.lu.ch/app/de/texts_of_law/200"
-version_date: "2016-01-01"
+version_date: "2017-04-01"
 type: "Gesetz"
 adopted: "2000-11-20"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EGZGB)
 
-vom 20.11.2000 (Stand 01.01.2016)
+vom 20.11.2000 (Stand 01.04.2017)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -391,9 +391,9 @@ beschliesst:
 
 #### § 29 Güterrechtsregister <a id="art-29"></a>
 
-<sup>1</sup> Die Dienststelle Gemeinden, Handelsregister und Staatsarchiv[^art_29-1] ist zuständig für die Aufbewahrung des Güterrechtsregisters und für die Gewährung der Registereinsicht gemäss Artikel 10e Absatz 2 des Schlusstitels zum ZGB.
+<sup>1</sup> Die Dienststelle Handelsregister und Staatsarchiv[^art_29-1] ist zuständig für die Aufbewahrung des Güterrechtsregisters und für die Gewährung der Registereinsicht gemäss Artikel 10e Absatz 2 des Schlusstitels zum ZGB.
 
-[^art_29-1]: Gemäss Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286), wurde in den §§ 29, 96 und 97 die Bezeichnung «Handelsregisteramt» durch «Dienststelle Gemeinden, Handelsregister und Staatsarchiv» ersetzt.
+[^art_29-1]: Gestützt auf § 23 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde die Bezeichnung «Dienststelle Gemeinden, Handelsregister und Staatsarchiv» durch «Dienststelle Handelsregister und Staatsarchiv» ersetzt. Die Änderung trat am 1. April 2017 in Kraft.
 
 ### 5.2 Kindes- und Erwachsenenschutz
 
@@ -982,11 +982,15 @@ beschliesst:
 
 #### § 96 Rechtsschutz <a id="art-96"></a>
 
-<sup>1</sup> Entscheide der Dienststelle Gemeinden, Handelsregister und Staatsarchiv und der Aufsichtsbehörde können innert 30 Tagen mit Verwaltungsgerichtsbeschwerde (§ 156 ff. VRG) beim Kantonsgericht angefochten werden. Dem Kantonsgericht steht auch die Ermessenskontrolle zu.
+<sup>1</sup> Entscheide der Dienststelle Handelsregister und Staatsarchiv[^art_96-1] und der Aufsichtsbehörde können innert 30 Tagen mit Verwaltungsgerichtsbeschwerde (§ 156 ff. VRG) beim Kantonsgericht angefochten werden. Dem Kantonsgericht steht auch die Ermessenskontrolle zu.
+
+[^art_96-1]: Gestützt auf § 23 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde die Bezeichnung «Dienststelle Gemeinden, Handelsregister und Staatsarchiv» durch «Dienststelle Handelsregister und Staatsarchiv» ersetzt. Die Änderung trat am 1. April 2017 in Kraft.
 
 #### § 97 Ordnungsbussen <a id="art-97"></a>
 
-<sup>1</sup> Die Dienststelle Gemeinden, Handelsregister und Staatsarchiv ist befugt, Ordnungsbussen gemäss Artikel 943 OR zu verfügen.
+<sup>1</sup> Die Dienststelle Handelsregister und Staatsarchiv[^art_97-1] ist befugt, Ordnungsbussen gemäss Artikel 943 OR zu verfügen.
+
+[^art_97-1]: Gestützt auf § 23 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde die Bezeichnung «Dienststelle Gemeinden, Handelsregister und Staatsarchiv» durch «Dienststelle Handelsregister und Staatsarchiv» ersetzt. Die Änderung trat am 1. April 2017 in Kraft.
 
 ## 9 Verordnungen des Regierungsrates
 
@@ -1252,3 +1256,6 @@ K 2000 2916 | G 2001 1
 | 19.05.2015 | 01.06.2015 | § 104 | aufgehoben | G 2015 192 |
 | 19.05.2015 | 01.06.2015 | § 106 Abs. 2 | aufgehoben | G 2015 192 |
 | 19.05.2015 | 01.06.2015 | § 107 | aufgehoben | G 2015 192 |
+| 14.03.2017 | 01.04.2017 | § 29 Abs. 1 | geändert | G 2017-049 |
+| 14.03.2017 | 01.04.2017 | § 96 Abs. 1 | geändert | G 2017-049 |
+| 14.03.2017 | 01.04.2017 | § 97 Abs. 1 | geändert | G 2017-049 |
