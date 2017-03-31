@@ -4,7 +4,7 @@ nr: "101"
 title: "Verfassung des Kantons Thurgau"
 short: "KV"
 link: "https://www.rechtsbuch.tg.ch/app/de/texts_of_law/101"
-version_date: "2012-01-01"
+version_date: "2017-04-01"
 type: "Verfassung"
 adopted: "1987-03-16"
 in_force_since: "2004-06-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 Kantonsverfassung (KV)
 
-vom 16.03.1987 (Stand 01.01.2012)
+vom 16.03.1987 (Stand 01.04.2017)
 
 ## 1. Stellung des Kantons
 
@@ -590,9 +590,13 @@ vom 16.03.1987 (Stand 01.01.2012)
 
 ##### § 77 Raumplanung, Bauwesen <a id="art-77"></a>
 
-<sup>1</sup> Kanton und Gemeinden ordnen Nutzung und Überbauung des Bodens.
+<sup>1</sup> Kanton und Gemeinden ordnen die zweckmässige und haushälterische Nutzung und Überbauung des Bodens.
 
-<sup>2</sup> Sie können Massnahmen zur Förderung des Wohnungsbaus treffen.
+<sup>2</sup> Sie sorgen für die Erhaltung des Nichtsiedlungsgebietes.
+
+<sup>3</sup> Sie treffen Massnahmen für eine qualitativ hochwertige Siedlungsentwicklung nach innen und zur Stärkung der Siedlungserneuerung.
+
+<sup>4</sup> Sie können Massnahmen zur Förderung des Wohnungsbaus treffen.
 
 ##### § 78 Öffentliche Sachen, Wasserbau, Strassen <a id="art-78"></a>
 
