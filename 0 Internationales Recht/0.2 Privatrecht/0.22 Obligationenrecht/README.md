@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -22,3 +22,4 @@
 | [0.221.555.2](0.221.555.2%20Abkommen%20%C3%BCber%20Bestimmungen%20auf%20dem%20Gebiete%20des%20internationalen%20Checkprivatrechts%20%28mit%20Prot.%29.md) | Abkommen vom 19. März 1931 über Bestimmungen auf dem Gebiete des internationalen Checkprivatrechts (mit Prot.) |  | 1937-07-01 | 2005-12-12 ([AS 2006 755](https://fedlex.data.admin.ch/eli/oc/2006/105)) |
 | [0.221.555.3](0.221.555.3%20Abkommen%20%C3%BCber%20das%20Verh%C3%A4ltnis%20der%20Stempelgesetze%20zum%20Checkrecht%20%28mit%20Prot.%29.md) | Abkommen vom 19. März 1931 über das Verhältnis der Stempelgesetze zum Checkrecht (mit Prot.) |  | 1937-07-01 | 2006-02-17 ([AS 2006 2023](https://fedlex.data.admin.ch/eli/oc/2006/318)) |
 | [0.221.555.4](0.221.555.4%20Schlussakte%20der%20Genfer%20Konferenz%20zur%20Vereinheitlichung%20des%20Checkrechts%20%281931%29.md) | Schlussakte der Genfer Konferenz zur Vereinheitlichung des Checkrechts vom 19. März 1931 |  | 1931-03-19 | 1931-03-19 ([AS 53 428](https://fedlex.data.admin.ch/eli/oc/53/428_432_443)) |
+| [0.221.556.1](0.221.556.1%20%C3%9Cbereinkommen%20%C3%BCber%20die%20auf%20bestimmte%20Rechte%20an%20intermedi%C3%A4rverwahrten%20Wertpapieren%20anzuwendende%E2%80%A6%20%282006%29.md) | Übereinkommen vom 5. Juli 2006 über die auf bestimmte Rechte an intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung |  | 2017-04-01 | 2017-04-01 ([AS 2017 2081](https://fedlex.data.admin.ch/eli/oc/2017/185)) |
