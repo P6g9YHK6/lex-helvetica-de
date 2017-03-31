@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 227](https://img.shields.io/badge/Erlasse-227-A3261F)
+![Erlasse: 228](https://img.shields.io/badge/Erlasse-228-A3261F)
 
 ## Bereiche
 
@@ -52,6 +52,7 @@
 | [0.142.111.638.31](0.142.111.638.31%20Briefwechsel%20zur%20Erg%C3%A4nzung%20des%20Abkommens%20mit%20%C3%96sterreich%20betreffend%20die%20gegenseitige%20Aufhebung%E2%80%A6%20%281959%29.md) | Briefwechsel vom 2./10. Januar 1959 zur Ergänzung des Abkommens vom 1. Juni 1957 zwischen der Schweiz und Österreich betreffend die gegenseitige Aufhebung des Passzwanges beim Personenverkehr an der Grenze |  | 1959-06-01 | 1959-06-01 ([AS 1995 5033](https://fedlex.data.admin.ch/eli/oc/1995/5033_5033_5033)) |
 | [0.142.111.639](0.142.111.639%20Abkommen%20zwischen%20dem%20Schweizerischen%20Bundesrat%2C%20der%20%C3%96sterreichischen%20Bundesregierung%E2%80%A6%20%28mit%20Protokoll%29.md) | Abkommen vom 3. Juli 2000 zwischen dem Schweizerischen Bundesrat, der Österreichischen Bundesregierung und dem Fürstentum Liechtenstein über die Übernahme von Personen (Rückübernahmeabkommen) (mit Protokoll) |  | 2001-01-01 | 2001-01-01 ([AS 2003 2587](https://fedlex.data.admin.ch/eli/oc/2003/399)) |
 | [0.142.111.642](0.142.111.642%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Aserbaidschan%20%C3%BCber%20die%20Erleichterung%20der%20Visaerteilung%20%282016%29.md) | Abkommen vom 10. Oktober 2016 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Aserbaidschan über die Erleichterung der Visaerteilung |  | 2017-04-01 | 2017-04-01 ([AS 2017 2249](https://fedlex.data.admin.ch/eli/oc/2017/209)) |
+| [0.142.111.649](0.142.111.649%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Aserbaidschan%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20von%20Personen%E2%80%A6%20%282016%29.md) | Abkommen vom 10. Oktober 2016 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Aserbaidschan über die Rückübernahme von Personen mit unbefugtem Aufenthalt (mit Anhängen) |  | 2017-04-01 | 2017-04-01 ([AS 2017 2261](https://fedlex.data.admin.ch/eli/oc/2017/210)) |
 | [0.142.111.692](0.142.111.692%20Notenaustausch%20mit%20der%20Republik%20Belarus%20betreffend%20die%20Bedingungen%20von%20Erholungsaufenthalten%E2%80%A6%20%282010%29.md) | Notenaustausch vom 18. März 2010 zwischen der Schweiz und der Republik Belarus betreffend die Bedingungen von Erholungsaufenthalten für minderjährige Bürgerinnen und Bürger der Republik Belarus in der Schweizerischen Eidgenossenschaft |  | 2010-03-18 | 2010-03-18 ([AS 2010 1513](https://fedlex.data.admin.ch/eli/oc/2010/214)) |
 | [0.142.111.721](0.142.111.721%20Niederlassungsvertrag%20mit%20Belgien%20%281887%29.md) | Niederlassungsvertrag vom 4. Juni 1887 zwischen der Schweiz und Belgien |  | 1888-06-07 | 1888-06-07 ([AS 10 594](https://fedlex.data.admin.ch/eli/oc/10/594_540_594)) |
 | [0.142.111.722](0.142.111.722%20Abkommen%20mit%20Belgien%20zur%20Regelung%20der%20Stellung%20der%20Schweizer%20im%20Belgischen%20Kongo%20%281923%29.md) | Abkommen vom 16. Februar 1923 zwischen der Schweiz und Belgien zur Regelung der Stellung der Schweizer im Belgischen Kongo |  | 1923-09-20 | 1923-09-20 ([AS 39 308](https://fedlex.data.admin.ch/eli/oc/39/308_316_318)) |
