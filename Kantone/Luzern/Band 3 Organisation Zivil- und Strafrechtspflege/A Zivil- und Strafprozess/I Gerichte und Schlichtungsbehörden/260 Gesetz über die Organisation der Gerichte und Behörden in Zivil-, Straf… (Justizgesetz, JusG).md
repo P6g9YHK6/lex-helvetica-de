@@ -4,7 +4,7 @@ nr: "260"
 title: "Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 short: "Justizgesetz, JusG"
 link: "https://srl.lu.ch/app/de/texts_of_law/260"
-version_date: "2017-03-01"
+version_date: "2017-04-01"
 type: "Gesetz"
 adopted: "2010-05-10"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Justizgesetz, JusG)
 
-vom 10.05.2010 (Stand 01.03.2017)
+vom 10.05.2010 (Stand 01.04.2017)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -457,11 +457,13 @@ Veruntreuung (Art. 138 StGB), Diebstahl (Art. 139 StGB), unrechtmässige Entzieh
 <sup>2</sup> Der Einzelrichter oder die Einzelrichterin ist in Strafverfahren gegen Erwachsene zuständig
 
 - a. für das Gerichtsverfahren bei Übertretungen (Art. 19 Abs. 2a StPO),
-- b. für das an ein Strafbefehlsverfahren anschliessende Gerichtsverfahren, soweit die Kosten und Entschädigungen oder weitere Nebenfolgen strittig sind (Art. 356 Abs. 6 StPO),
+- b. für das Gerichtsverfahren bei Verbrechen und Vergehen, mit Ausnahme derer, für welche die Staatsanwaltschaft eine Freiheitsstrafe von mehr als einem Jahr, eine Verwahrung nach Artikel 64 StGB, eine stationäre Behandlung gemäss Artikel 59 und 60 StGB, eine stationäre Massnahme für junge Erwachsene nach Artikel 61 StGB oder, bei gleichzeitig zu widerrufenden bedingten Sanktionen, einen Freiheitsentzug von mehr als einem Jahr beantragt,
 - c. für das Gerichtsverfahren bei den abgekürzten Verfahren (Art. 358 ff. StPO), soweit Artikel 19 Absatz 2b StPO dies zulässt,
 - d. für die selbständigen nachträglichen Entscheide (Art. 363 ff. StPO), ausser bei der Verwahrung und der stationären Behandlung,
 - e. in den selbständigen Einziehungsverfahren (Art. 377 Abs. 4 und 378 StPO),
 - f. in den vom Gesetz erwähnten Fällen.
+
+<sup>2<sup>bis</sup></sup> In besonderen Fällen kann der Einzelrichter oder die Einzelrichterin die Streitsache gemäss Absatz 2b der Abteilung zur Beurteilung unterbreiten. Eine Rücküberweisung ist ausgeschlossen.
 
 <sup>3</sup> Der Präsident oder die Präsidentin des Jugendgerichtes beurteilt in Strafverfahren gegen Jugendliche als Einzelrichter oder Einzelrichterin Einsprachen gegen Strafbefehle, die Übertretungen betreffen (Art. 34 Abs. 3 JStPO).
 
@@ -994,6 +996,10 @@ Gerichtskasse der Staatsanwaltschaft sämtliche Verfahrenskosten des Vorverfahre
 <sup>2</sup> Für Mandatsträgerinnen und -träger nach bisheriger Ordnung gelten die Wählbarkeitsvoraussetzungen nach den §§ 9 und 58 nicht. Dies gilt auch für die Wiederwahlen.
 
 <sup>3</sup> Für gewählte Richterinnen und Richter gelten die Unvereinbarkeiten gemäss § 10 ab Beginn der Amtsdauer 2011–2015 des Kantonsrates.
+
+### § 100<sup>bis</sup> Verfahren vor dem Einzelrichter oder der Einzelrichterin in Strafsachen gemäss Änderung vom 12. Dezember 2016 <a id="art-100bis"></a>
+
+<sup>1</sup> Für Verfahren, die bei Inkrafttreten der geänderten Bestimmung von § 35 Absatz 2b beim Gericht hängig sind, gilt das bisherige Recht. Für alle anderen Verfahren gilt ab Inkrafttreten der neuen Bestimmung die neue Kompetenzordnung.
 
 ### § 101 Verfahren vor der Kriminal- und Anklagekommission <a id="art-101"></a>
 
