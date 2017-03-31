@@ -3,7 +3,7 @@ canton: "LU"
 nr: "218a"
 title: "Vollzugsverordnung zum Gesetz zur Einführung des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland"
 link: "https://srl.lu.ch/app/de/texts_of_law/218a"
-version_date: "2014-07-01"
+version_date: "2017-04-01"
 type: "Verordnung"
 adopted: "2014-03-18"
 in_force_since: "2014-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Vollzugsverordnung zum Gesetz zur Einführung des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland
 
-vom 18.03.2014 (Stand 01.07.2014)
+vom 18.03.2014 (Stand 01.04.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -26,7 +26,7 @@ beschliesst:
 
 ## § 1 Zuständigkeit <a id="art-1"></a>
 
-<sup>1</sup> Die Dienststelle Gemeinden, Handelsregister und Staatsarchiv ist Bewilligungsbehörde und vollzieht die Gesetzgebung über den Erwerb von Grundstücken durch Personen im Ausland, soweit nicht eine andere Behörde zuständig ist.
+<sup>1</sup> Das Departementssekretariat des Justiz- und Sicherheitsdepartementes ist Bewilligungsbehörde und vollzieht die Gesetzgebung über den Erwerb von Grundstücken durch Personen im Ausland, soweit nicht eine andere Behörde zuständig ist.
 
 ## § 2 Inkrafttreten <a id="art-2"></a>
 
