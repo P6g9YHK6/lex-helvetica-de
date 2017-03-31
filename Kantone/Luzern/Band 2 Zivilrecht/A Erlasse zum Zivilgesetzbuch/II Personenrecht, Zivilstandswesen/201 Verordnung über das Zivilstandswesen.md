@@ -3,7 +3,7 @@ canton: "LU"
 nr: "201"
 title: "Verordnung über das Zivilstandswesen"
 link: "https://srl.lu.ch/app/de/texts_of_law/201"
-version_date: "2016-01-01"
+version_date: "2017-04-01"
 type: "Verordnung"
 adopted: "2001-09-25"
 in_force_since: "2005-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über das Zivilstandswesen
 
-vom 25.09.2001 (Stand 01.01.2016)
+vom 25.09.2001 (Stand 01.04.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -64,12 +64,11 @@ beschliesst:
 
 ### § 4 Weitere Zuständigkeiten und Behörden <a id="art-4"></a>
 
-<sup>1</sup> Die Dienststelle Gemeinden, Handelsregister und Staatsarchiv[^art_4-1] ist zuständig für das Erfassen ausländischer Entscheidungen und Urkunden über den Zivilstand auf Grund von Verfügungen der Aufsichtsbehörde (Art. 2 Abs. 2a ZStV[^art_4-2]).
+<sup>1</sup> Der kantonale Zivilstandsbeamte oder die kantonale Zivilstandsbeamtin ist zuständig für das Erfassen ausländischer Entscheidungen und Urkunden über den Zivilstand auf Grund von Verfügungen der Aufsichtsbehörde (Art. 2 Abs. 2a ZStV[^art_4-1]).
 
 <sup>2</sup> Der Gemeinderat am Auffindungsort ist über das Auffinden eines Findelkindes zu benachrichtigen (Art. 38 Abs. 1 ZStV).
 
-[^art_4-1]: Gemäss Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286), wurde die Bezeichnung «Amt für Gemeinden» durch «Dienststelle Gemeinden, Handelsregister und Staatsarchiv» ersetzt.
-[^art_4-2]: SR [211.112.2](https://db.clex.ch/link/Bund/211.112.2/de) (Zivilstandsverordnung vom 28. April 2004)
+[^art_4-1]: SR [211.112.2](https://db.clex.ch/link/Bund/211.112.2/de)
 
 ### § 4a Gerichtsurteile und Verwaltungsverfügungen <a id="art-4a"></a>
 
@@ -117,4 +116,4 @@ G 2001 437
 
 ## Anhänge
 
-- [Anhang 1: Luzerner Zivilstandskreise (§ 1a)](https://srl.lu.ch/api/annex_document_dictionaries/86)
+- [Anhang 1: Luzerner Zivilstandskreise (§ 1a)](https://srl.lu.ch/api/annex_document_dictionaries/830)
