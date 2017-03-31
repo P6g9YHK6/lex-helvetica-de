@@ -4,7 +4,7 @@ nr: "700"
 title: "Planungs- und Baugesetz"
 short: "PBG"
 link: "https://www.rechtsbuch.tg.ch/app/de/texts_of_law/700"
-version_date: "2015-01-01"
+version_date: "2017-04-01"
 type: "Gesetz"
 adopted: "2011-12-21"
 in_force_since: "2002-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 Planungs- und Baugesetz (PBG)
 
-vom 21.12.2011 (Stand 01.01.2015)
+vom 21.12.2011 (Stand 01.04.2017)
 
 ## 1. Teil: Allgemeine Bestimmungen
 
@@ -156,6 +156,7 @@ vom 21.12.2011 (Stand 01.01.2015)
 <sup>1</sup> Das Baureglement ordnet das Bauwesen in der Gemeinde. Nebst dem Zonenzweck sind, abgestimmt auf die einzelnen Nutzungszonen und soweit erforderlich, insbesondere zu regeln:
 
 - 1. Nutzungsziffern;
+- 1a. Bestimmungen über eine Mindestausnützung;
 - 2. minimale Bebauungsvorschriften;
 - 3. Nutzungsanteile;
 - 4. Lärmempfindlichkeitsstufen;
@@ -1025,6 +1026,12 @@ vom 21.12.2011 (Stand 01.01.2015)
 <sup>4</sup> Soweit die Gemeinden zu den Bestimmungen der IVHB innert der Frist gemäss den Absätzen 1 und 2 keine Regelungen erlassen, gelten unter Berücksichtigung der Messweisen gemäss IVHB die vom Regierungsrat für die Nutzungsziffern und die Höhenmasse festgelegten Umrechnungswerte.
 
 [^art_122-1]: [700.2](https://www.rechtsbuch.tg.ch/data/700.2/de)
+
+#### § 122a Gesamtfläche des Siedlungsgebietes <a id="art-122a"></a>
+
+<sup>1</sup> Nach der Anpassung des kantonalen Richtplans an Artikel 38a Absatz 1 und Artikel 8a Absatz 1 des Bundesgesetzes über die Raumplanung[^art_122a-1] darf die im Richtplan festgesetzte Gesamtfläche des Siedlungsgebietes bis zum 31. Dezember 2040 nicht vergrössert werden.
+
+[^art_122a-1]: SR [700](https://db.clex.ch/link/Bund/700/de)
 
 #### § 123 Aufhebung kommunaler Regelungen <a id="art-123"></a>
 
