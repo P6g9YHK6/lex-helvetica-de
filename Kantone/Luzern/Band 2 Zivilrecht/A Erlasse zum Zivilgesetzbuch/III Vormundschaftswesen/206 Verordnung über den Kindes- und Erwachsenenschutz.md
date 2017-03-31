@@ -3,7 +3,7 @@ canton: "LU"
 nr: "206"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 link: "https://srl.lu.ch/app/de/texts_of_law/206"
-version_date: "2014-07-01"
+version_date: "2017-04-01"
 type: "Verordnung"
 adopted: "2012-12-04"
 in_force_since: "2004-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über den Kindes- und Erwachsenenschutz
 
-vom 04.12.2012 (Stand 01.07.2014)
+vom 04.12.2012 (Stand 01.04.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -36,7 +36,7 @@ beschliesst:
 
 ### § 2 Aufsichtsbehörde <a id="art-2"></a>
 
-<sup>1</sup> Aufsichtsbehörde im Kindes- und Erwachsenenschutz ist die Dienststelle Gemeinden, Handelsregister und Staatsarchiv.
+<sup>1</sup> Aufsichtsbehörde im Kindes- und Erwachsenenschutz ist das Departementssekretariat des Justiz- und Sicherheitsdepartementes.
 
 ### § 3 Aufgaben und Massnahmen <a id="art-3"></a>
 
@@ -249,3 +249,4 @@ G 2012 353
 |---|---|---|---|---|
 | 04.12.2012 | 01.01.2013 | Erlass | Erstfassung | G 2012 353 |
 | 07.04.2014 | 01.07.2014 | § 2 | geändert | G 2014 181 |
+| 14.03.2017 | 01.04.2017 | § 2 Abs. 1 | geändert | G 2017-049 |

@@ -3,7 +3,7 @@ canton: "LU"
 nr: "152"
 title: "Verordnung über die Gemeindeaufsicht"
 link: "https://srl.lu.ch/app/de/texts_of_law/152"
-version_date: "2014-07-01"
+version_date: "2017-04-01"
 type: "Verordnung"
 adopted: "2014-04-07"
 in_force_since: "2014-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Gemeindeaufsicht
 
-vom 07.04.2014 (Stand 01.07.2014)
+vom 07.04.2014 (Stand 01.04.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -29,9 +29,9 @@ beschliesst:
 
 ### § 1 Allgemeine Aufsicht <a id="art-1"></a>
 
-<sup>1</sup> Die Dienststelle Gemeinden, Handelsregister und Staatsarchiv übt die allgemeine Aufsicht gemäss § 102 Absatz 1 des Gemeindegesetzes vom 4. Mai 2004[^art_1-1] aus.
+<sup>1</sup> Das Departementssekretariat des Justiz- und Sicherheitsdepartementes übt als Dienststelle die allgemeine Aufsicht gemäss § 102 Absatz 1 des Gemeindegesetzes vom 4. Mai 2004[^art_1-1] aus.
 
-[^art_1-1]: SRL Nr. [150](https://srl.lu.ch/data/150/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_1-1]: SRL Nr. [150](https://srl.lu.ch/data/150/de)
 
 ### § 2 Finanzaufsicht <a id="art-2"></a>
 
@@ -39,19 +39,23 @@ beschliesst:
 
 ### § 3 Vereidigungen <a id="art-3"></a>
 
-<sup>1</sup> Die Dienststelle Gemeinden, Handelsregister und Staatsarchiv nimmt die Vereidigungen der neugewählten Mitglieder des Gemeinderates gemäss § 35 Absatz 2 des Gemeindegesetzes vor.
+<sup>1</sup> Die vom Departementssekretariat des Justiz- und Sicherheitsdepartementes bezeichnete Person nimmt die Vereidigungen der neugewählten Mitglieder des Gemeinderates gemäss § 35 Absatz 2 des Gemeindegesetzes vor.
 
 <sup>2</sup> Die Behördenmitglieder können zu gemeinsamen Vereidigungen aufgeboten werden.
 
 ### § 4 Beschlussunfähigkeit von Gemeindeorganen <a id="art-4"></a>
 
-<sup>1</sup> Die Dienststelle Gemeinden, Handelsregister und Staatsarchiv legt das weitere Vorgehen fest, wenn ein Gemeindeorgan wegen Ausstands oder aus anderen Gründen beschlussunfähig ist.
+<sup>1</sup> Das Departementssekretariat des Justiz- und Sicherheitsdepartementes legt das weitere Vorgehen fest, wenn ein Gemeindeorgan wegen Ausstands oder aus anderen Gründen beschlussunfähig ist.
 
-<sup>2</sup> Ist der Gemeinderat beschlussunfähig, kann diese Dienststelle den Gemeinderat einer anderen Gemeinde, sofern dieser zustimmt, einsetzen, namentlich bei der Erteilung von Bewilligungen.
+<sup>2</sup> Ist der Gemeinderat beschlussunfähig, kann das Departementssekretariat des Justiz- und Sicherheitsdepartementes den Gemeinderat einer anderen Gemeinde, sofern dieser zustimmt, einsetzen, namentlich bei der Erteilung von Bewilligungen.
 
 <sup>3</sup> In Fällen, in denen der Ausstand streitig ist, gilt § 16 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_4-1].
 
 [^art_4-1]: SRL Nr. [40](https://srl.lu.ch/data/40/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+### § 4a Erstreckung von Fristen bei Gemeindeinitiativen <a id="art-4a"></a>
+
+<sup>1</sup> Das Departementssekretariat des Justiz- und Sicherheitsdepartementes erstreckt auf Gesuch des Gemeinderates die Fristen zur Behandlung von Gemeindeinitiativen.
 
 ## 2 Umfang der Aufsicht
 
@@ -125,3 +129,8 @@ G 2014 181
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 07.04.2014 | 01.07.2014 | Erlass | Erstfassung | G 2014 181 |
+| 14.03.2017 | 01.04.2017 | § 1 Abs. 1 | geändert | G 2017-049 |
+| 14.03.2017 | 01.04.2017 | § 3 Abs. 1 | geändert | G 2017-049 |
+| 14.03.2017 | 01.04.2017 | § 4 Abs. 1 | geändert | G 2017-049 |
+| 14.03.2017 | 01.04.2017 | § 4 Abs. 2 | geändert | G 2017-049 |
+| 14.03.2017 | 01.04.2017 | § 4a | eingefügt | G 2017-049 |
