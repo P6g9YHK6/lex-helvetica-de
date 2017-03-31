@@ -3,7 +3,7 @@ canton: "LU"
 nr: "205"
 title: "Verordnung über die Zuständigkeiten gemäss dem Bundesgesetz über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen"
 link: "https://srl.lu.ch/app/de/texts_of_law/205"
-version_date: "2014-07-01"
+version_date: "2017-04-01"
 type: "Verordnung"
 adopted: "2009-06-16"
 in_force_since: "2009-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Zuständigkeiten gemäss dem Bundesgesetz über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen
 
-vom 16.06.2009 (Stand 01.07.2014)
+vom 16.06.2009 (Stand 01.04.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -33,7 +33,7 @@ beschliesst:
 
 ## § 2 Zuständigkeiten <a id="art-2"></a>
 
-<sup>1</sup> Zentrale Behörde des Kantons Luzern gemäss BG-KKE ist die Dienststelle Gemeinden, Handelsregister und Staatsarchiv.
+<sup>1</sup> Zentrale Behörde des Kantons Luzern gemäss BG-KKE ist das Departementssekretariat des Justiz- und Sicherheitsdepartementes.
 
 <sup>2</sup> Zuständiges Gericht und Vollstreckungsbehörde gemäss BG-KKE ist das Kantonsgericht[^art_2-1].
 

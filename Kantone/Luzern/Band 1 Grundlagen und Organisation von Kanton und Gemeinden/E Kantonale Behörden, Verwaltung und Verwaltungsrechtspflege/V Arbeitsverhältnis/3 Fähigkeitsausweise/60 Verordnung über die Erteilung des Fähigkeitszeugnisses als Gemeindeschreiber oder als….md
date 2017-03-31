@@ -3,7 +3,7 @@ canton: "LU"
 nr: "60"
 title: "Verordnung über die Erteilung des Fähigkeitszeugnisses als Gemeindeschreiber oder als Gemeindeschreiberin"
 link: "https://srl.lu.ch/app/de/texts_of_law/60"
-version_date: "2014-01-01"
+version_date: "2017-04-01"
 type: "Verordnung"
 adopted: "2007-06-05"
 in_force_since: "2005-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Erteilung des Fähigkeitszeugnisses als Gemeindeschreiber oder als Gemeindeschreiberin
 
-vom 05.06.2007 (Stand 01.01.2014)
+vom 05.06.2007 (Stand 01.04.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -68,7 +68,7 @@ beschliesst:
 
 <sup>2</sup> Die Kommission konstituiert sich mit Ausnahme des Präsidenten oder der Präsidentin selbst.
 
-<sup>3</sup> Das Sekretariat besorgt die Dienststelle Gemeinden, Handelsregister und Staatsarchiv des Kantons Luzern.
+<sup>3</sup> Das Sekretariat besorgt das Departementssekretariat des Justiz- und Sicherheitsdepartementes.
 
 ## § 5 Aufgaben der Prüfungskommission <a id="art-5"></a>
 
