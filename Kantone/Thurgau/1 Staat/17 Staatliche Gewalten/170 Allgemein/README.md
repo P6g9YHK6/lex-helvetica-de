@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [170.1](170.1%20Gesetz%20%C3%BCber%20die%20Verwaltungsrechtspflege%20%28VRG%29.md) | Gesetz über die Verwaltungsrechtspflege | VRG | 2005-01-01 | 2014-10-01 |
 | [170.15](170.15%20Verordnung%20des%20Regierungsrates%20betreffend%20die%20elektronische%20%C3%9Cbermittlung%E2%80%A6%20%28%C3%9Cbermittlungsverordnung%2C%20Ve%C3%9C%29.md) | Verordnung des Regierungsrates betreffend die elektronische Übermittlung im Rahmen von Verwaltungs-, Zivil-, Straf- sowie Schuldbetreibungs- und Konkursverfahren | Übermittlungsverordnung, VeÜ | 2015-07-01 | 2015-07-01 |
+| [170.21](170.21%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20das%20Vernehmlassungsverfahren%20%28TG%20VlV%29.md) | Verordnung des Regierungsrates über das Vernehmlassungsverfahren | TG VlV | 2017-04-01 | 2017-04-01 |
 | [170.3](170.3%20Gesetz%20%C3%BCber%20die%20Verantwortlichkeit%20%28Verantwortlichkeitsgesetz%29.md) | Gesetz über die Verantwortlichkeit | Verantwortlichkeitsgesetz | 2004-06-01 | 2004-06-01 |
 | [170.5](170.5%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Bekanntmachungen.md) | Gesetz über die öffentlichen Bekanntmachungen |  | 1991-01-01 | 1991-01-01 |
 | [170.51](170.51%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20Abgabe%20und%20Bezug%20des%20Thurgauer%20Rechtsbuches%20und%20des%20Amtsblattes%E2%80%A6.md) | Verordnung des Regierungsrates über Abgabe und Bezug des Thurgauer Rechtsbuches und des Amtsblattes des Kantons Thurgau |  | 1992-01-01 | 1992-01-01 |
