@@ -4,7 +4,7 @@ nr: "620"
 title: "Steuergesetz"
 short: "StG"
 link: "https://srl.lu.ch/app/de/texts_of_law/620"
-version_date: "2016-01-01"
+version_date: "2017-04-01"
 type: "Gesetz"
 adopted: "1999-11-22"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (StG)
 
-vom 22.11.1999 (Stand 01.01.2016)
+vom 22.11.1999 (Stand 01.04.2017)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -2052,9 +2052,9 @@ beschliesst:
 
 ##### § 205 Löschung im Handelsregister <a id="art-205"></a>
 
-<sup>1</sup> Eine juristische Person darf im Handelsregister erst dann gelöscht werden, wenn die Dienststelle Steuern des Kantons der Dienststelle Gemeinden, Handelsregister und Staatsarchiv[^art_205-1] angezeigt hat, dass die geschuldeten Steuern bezahlt oder sichergestellt sind.
+<sup>1</sup> Eine juristische Person darf im Handelsregister erst dann gelöscht werden, wenn die Dienststelle Steuern des Kantons der Dienststelle Handelsregister und Staatsarchiv[^art_205-1] angezeigt hat, dass die geschuldeten Steuern bezahlt oder sichergestellt sind.
 
-[^art_205-1]: Gemäss Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286), wurde die Bezeichnung «Handelsregisteramt» durch «Dienststelle Gemeinden, Handelsregister und Staatsarchiv» ersetzt.
+[^art_205-1]: Gestützt auf § 23 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde die Bezeichnung «Dienststelle Gemeinden, Handelsregister und Staatsarchiv» durch «Dienststelle Handelsregister und Staatsarchiv» ersetzt. Die Änderung trat am 1. April 2017 in Kraft.
 
 ##### § 206 Gesetzliches Grundpfandrecht <a id="art-206"></a>
 
@@ -2717,3 +2717,4 @@ K 1999 3078 | G 2000 1
 | 01.12.2014 | 01.01.2016 | § 60 Abs. 3 | aufgehoben | G 2015 60 |
 | 01.12.2014 | 01.01.2016 | § 61 | geändert | G 2015 61 |
 | 01.12.2014 | 01.01.2016 | § 150 Abs. 5 | geändert | G 2015 63 |
+| 14.03.2017 | 01.04.2017 | § 205 Abs. 1 | geändert | G 2017-049 |

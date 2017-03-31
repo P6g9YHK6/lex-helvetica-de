@@ -3,7 +3,7 @@ canton: "LU"
 nr: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 link: "https://srl.lu.ch/app/de/texts_of_law/37"
-version_date: "2017-01-01"
+version_date: "2017-04-01"
 type: "Verordnung"
 adopted: "2003-05-06"
 in_force_since: "2006-04-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen
 
-vom 06.05.2003 (Stand 01.01.2017)
+vom 06.05.2003 (Stand 01.04.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -194,7 +194,7 @@ beschliesst:
   - 5. Dienststelle Wirtschaft und Arbeit
 - e. Justiz- und Sicherheitsdepartement
   - 1. Departementssekretariat
-  - 2. Dienststelle Gemeinden, Handelsregister und Staatsarchiv
+  - 2. Dienststelle Handelsregister und Staatsarchiv
   - 3. …
   - 4. …
   - 5. Luzerner Polizei; Leitung: Polizeikommandant oder -kommandantin
@@ -275,3 +275,4 @@ G 2003 127
 | 24.11.2015 | 01.01.2016 | § 4 Abs. 1, c<sup>bis</sup>. | eingefügt | G 2015 341 |
 | 24.11.2015 | 01.01.2016 | § 6 Abs. 1, e. | aufgehoben | G 2015 341 |
 | 30.08.2016 | 01.01.2017 | § 8 Abs. 1, d., 4<sup>bis</sup>. | eingefügt | G 2016-38 |
+| 14.03.2017 | 01.04.2017 | § 8 Abs. 1, e., 2. | geändert | G 2017-049 |
