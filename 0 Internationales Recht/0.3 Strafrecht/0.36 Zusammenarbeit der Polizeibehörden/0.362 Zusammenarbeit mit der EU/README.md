@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 72](https://img.shields.io/badge/Erlasse-72-A3261F)
+![Erlasse: 73](https://img.shields.io/badge/Erlasse-73-A3261F)
 
 ## Erlasse
 
@@ -80,3 +80,4 @@
 | [0.362.380.067](0.362.380.067%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%202016-399%E2%80%A6%20%282016%29.md) | Notenaustausch vom 4. Mai 2016 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) 2016/399 über einen Gemeinschaftskodex für das Überschreiten der Grenzen durch Personen (Schengener Grenzkodex) (Kodifizierter Text) (Weiterentwicklung des Schengen-Besitzstands) |  | 2016-05-04 | 2016-05-04 ([AS 2016 1947](https://fedlex.data.admin.ch/eli/oc/2016/336)) |
 | [0.362.380.068](0.362.380.068%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%202017-372%E2%80%A6%20%282017%29.md) | Notenaustausch vom 28. März 2017 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) 2017/372 zur Änderung der Verordnung (EG) Nr. 539/2001 zur Aufstellung der Liste der Drittländer, deren Staatsangehörige beim Überschreiten der Aussengrenzen im Besitz eines Visums sein müssen (Weiterentwicklung des Schengen-Besitzstands) |  | 2017-03-28 | 2017-03-28 ([AS 2017 2425](https://fedlex.data.admin.ch/eli/oc/2017/223)) |
 | [0.362.380.069](0.362.380.069%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%202017-371%E2%80%A6%20%282017%29.md) | Notenaustausch vom 28. März 2017 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) 2017/371 zur Änderung der Verordnung (EG) Nr. 539/2001 zur Aufstellung der Liste der Drittländer, deren Staatsangehörige beim Überschreiten der Aussengrenzen im Besitz eines Visums sein müssen (Weiterentwicklung des Schengen-Besitzstands) |  | 2017-03-28 | 2017-03-28 ([AS 2017 2427](https://fedlex.data.admin.ch/eli/oc/2017/224)) |
+| [0.362.380.070](0.362.380.070%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%202017-458%E2%80%A6%20%282017%29.md) | Notenaustausch vom 6. April 2017 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) 2017/458 zur Änderung der Verordnung (EU) 2016/399 hinsichtlich eines verstärkten Abgleichs mit einschlägigen Datenbanken an den Aussengrenzen (Weiterentwicklung des Schengen-Besitzstands) |  | 2017-04-06 | 2017-04-06 ([AS 2017 2483](https://fedlex.data.admin.ch/eli/oc/2017/233)) |
