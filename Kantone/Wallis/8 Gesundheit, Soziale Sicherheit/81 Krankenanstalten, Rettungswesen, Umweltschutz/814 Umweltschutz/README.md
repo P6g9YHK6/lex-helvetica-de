@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,5 @@
 | [814.107](814.107%20Reglement%20%C3%BCber%20die%20Verwaltung%20des%20kantonalen%20Fonds%20f%C3%BCr%20Ersatzvornahmen%20im%20Umweltschutzbereich.md) | Reglement über die Verwaltung des kantonalen Fonds für Ersatzvornahmen im Umweltschutzbereich |  | 2012-06-15 | 2012-06-15 |
 | [814.200](814.200%20Reglement%20betreffend%20das%20Verfahren%20%C3%BCber%20die%20Ausscheidung%20von%20Grundwasserschutzzonen%20und%20-arealen%E2%80%A6.md) | Reglement betreffend das Verfahren über die Ausscheidung von Grundwasserschutzzonen und -arealen sowie von oberirdischen Gewässerschutzbereichen |  | 1996-01-31 | 2015-09-11 |
 | [814.201](814.201%20Beschluss%20betreffend%20die%20Grundwasserschutzareale.md) | Beschluss betreffend die Grundwasserschutzareale |  | 1981-01-30 | 1981-01-30 |
-| [814.204](814.204%20Beschluss%20betreffend%20die%20Beseitigung%20von%20ausgedienten%20Motorfahrzeugen%20und%20die%20Errichtung%20ihrer%E2%80%A6.md) | Beschluss betreffend die Beseitigung von ausgedienten Motorfahrzeugen und die Errichtung ihrer Abstellplätze |  | 1976-09-15 | 1976-09-15 |
 | [814.206](814.206%20Beschluss%20betreffend%20die%20Kies-%20und%20Sandausbeutung.md) | Beschluss betreffend die Kies- und Sandausbeutung |  | 1964-05-08 | 1964-05-08 |
 | [814.3](814.3%20Kantonales%20Gew%C3%A4sserschutzgesetz%20%28kGSchG%29.md) | Kantonales Gewässerschutzgesetz | kGSchG | 2014-01-01 | 2014-01-01 |
