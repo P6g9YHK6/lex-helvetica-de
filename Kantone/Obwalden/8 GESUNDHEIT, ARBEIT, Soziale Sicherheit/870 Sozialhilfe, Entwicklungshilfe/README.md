@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [870.1](870.1%20Sozialhilfegesetz%20%28SHG%29.md) | Sozialhilfegesetz | SHG | 2002-01-01 | 2013-01-01 ([OW OGS 2012, 029 - ABl 2012, 798](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1250/pdf_file)) |
+| [870.1](870.1%20Sozialhilfegesetz%20%28SHG%29.md) | Sozialhilfegesetz | SHG | 2002-01-01 | 2017-04-08 ([OW OGS 2016, 035 - ABl 2016, 954](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4061/pdf_file)) |
 | [870.11](870.11%20Sozialhilfeverordnung%20%28SHV%29.md) | Sozialhilfeverordnung | SHV | 1985-01-01 | 2013-01-01 ([OW OGS 2012, 029 - ABl 2012, 798](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1250/pdf_file)) |
 | [870.111](870.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Ehe-%20und%20Familienberatungsstelle.md) | Ausführungsbestimmungen über die Ehe- und Familienberatungsstelle |  | 1988-01-01 | 2008-01-01 ([OW OGS 2008, 002 - ABl 2008, 4](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1030/pdf_file)) |
 | [870.12](870.12%20Verordnung%20%C3%BCber%20das%20Inkasso%20und%20die%20Bevorschussung%20von%20Unterhaltsbeitr%C3%A4gen.md) | Verordnung über das Inkasso und die Bevorschussung von Unterhaltsbeiträgen |  | 2000-01-01 | 2013-01-01 ([OW OGS 2012, 029 - ABl 2012, 798](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1250/pdf_file)) |
