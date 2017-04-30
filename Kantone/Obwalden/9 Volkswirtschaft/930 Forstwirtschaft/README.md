@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [930.312](930.312%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20Fonds%20f%C3%BCr%20Walderhaltung%20und%20%C3%B6kologische%20Ersatzleistungen.md) | Ausführungsbestimmungen über den Fonds für Walderhaltung und ökologische Ersatzleistungen |  | 2005-01-01 | 2017-05-01 ([OW OGS 2017, 015 - ABl 2017, 593](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4128/pdf_file)) |
 | [930.315](930.315%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Rodung.md) | Ausführungsbestimmungen über die Rodung |  | 2017-05-01 | 2017-05-01 ([OW OGS 2017, 016 - ABl 2017, 595](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4129/pdf_file)) |
 | [930.318](930.318%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20das%20Waldfeststellungsverfahren.md) | Ausführungsbestimmungen über das Waldfeststellungsverfahren |  | 2017-05-01 | 2017-05-01 ([OW OGS 2017, 017 - ABl 2017, 598](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4130/pdf_file)) |
+| [930.321](930.321%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20das%20Befahren%20von%20Waldstrassen%20und%20-wegen.md) | Ausführungsbestimmungen über das Befahren von Waldstrassen und -wegen |  | 2017-05-01 | 2017-05-01 ([OW OGS 2017, 018 - ABl 2017, 601](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4131/pdf_file)) |
