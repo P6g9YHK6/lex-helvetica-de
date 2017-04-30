@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [428.500](428.500%20Gesetz%20%C3%BCber%20die%20Einrichtungen%20f%C3%BCr%20Menschen%20mit%20besonderen%E2%80%A6%20%28Betreuungsgesetz%2C%20BeG%29.md) | Gesetz über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen | Betreuungsgesetz, BeG | 2007-01-01 | 2011-01-01 ([AG 2017/9-02](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1114/pdf_file)) |
 | [428.511](428.511%20Verordnung%20%C3%BCber%20die%20Einrichtungen%20f%C3%BCr%20Menschen%20mit%20besonderen%E2%80%A6%20%28Betreuungsverordnung%2C%20BeV%29.md) | Verordnung über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen | Betreuungsverordnung, BeV | 2007-01-01 | 2015-01-01 ([AG 2017/5-10](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1080/pdf_file)) |
 | [428.513](428.513%20Verordnung%20%C3%BCber%20die%20Schulung%20von%20Kindern%20und%20Jugendlichen%20mit%20Behinderungen%20sowie%20die%20besonderen%E2%80%A6%20%28VSBF%29.md) | Verordnung über die Schulung von Kindern und Jugendlichen mit Behinderungen sowie die besonderen Förder- und Stützmassnahmen | VSBF | 2007-01-01 | 2017-01-01 |
+| [428.523](428.523%20Verordnung%20%C3%BCber%20die%20Datenbearbeitung%E2%80%A6%20%28V%20Datenbearbeitung%20Bedarfsgerechte%20Leistungsabgeltung%29.md) | Verordnung über die Datenbearbeitung in der Testphase des Projekts Bedarfsgerechte Leistungsabgeltung | V Datenbearbeitung Bedarfsgerechte Leistungsabgeltung | 2017-05-01 | 2017-05-01 |
