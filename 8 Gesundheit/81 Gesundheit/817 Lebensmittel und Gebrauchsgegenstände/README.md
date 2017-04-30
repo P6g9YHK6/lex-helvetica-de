@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
+![Erlasse: 41](https://img.shields.io/badge/Erlasse-41-A3261F)
 
 ## Erlasse
 
@@ -24,6 +24,7 @@
 | [817.022.110](817.022.110%20Verordnung%20des%20EDI%20%C3%BCber%20alkoholische%20Getr%C3%A4nke.md) | Verordnung des EDI vom 29. November 2013 über alkoholische Getränke |  | 2014-01-01 | 2014-01-01 ([AS 2013 4977](https://fedlex.data.admin.ch/eli/oc/2013/839)) |
 | [817.022.111](817.022.111%20Verordnung%20des%20EDI%20%C3%BCber%20alkoholfreie%20Getr%C3%A4nke%20%28insbesondere%20Tee%2C%20Kr%C3%A4utertee%2C%20Kaffee%2C%20S%C3%A4fte%2C%20Sirupe%E2%80%A6.md) | Verordnung des EDI vom 23. November 2005 über alkoholfreie Getränke (insbesondere Tee, Kräutertee, Kaffee, Säfte, Sirupe, Limonaden) |  | 2006-01-01 | 2014-01-01 ([AS 2013 5017](https://fedlex.data.admin.ch/eli/oc/2013/840)) |
 | [817.022.13](817.022.13%20Verordnung%20des%20EDI%20%C3%BCber%20die%20H%C3%B6chstgehalte%20f%C3%BCr%20R%C3%BCckst%C3%A4nde%20von%20pharmakologisch%20wirksamen%20Stoffen%E2%80%A6%20%28VRLtH%29.md) | Verordnung des EDI vom 16. Dezember 2016 über die Höchstgehalte für Rückstände von pharmakologisch wirksamen Stoffen und von Futtermittelzusatzstoffen in Lebensmitteln tierischer Herkunft (VRLtH) | VRLtH | 2017-05-01 | 2017-05-01 ([AS 2017 1049](https://fedlex.data.admin.ch/eli/oc/2017/154)) |
+| [817.022.14](817.022.14%20Verordnung%20des%20EDI%20%C3%BCber%20Nahrungserg%C3%A4nzungsmittel%20%28VNem%29.md) | Verordnung des EDI vom 16. Dezember 2016 über Nahrungsergänzungsmittel (VNem) | VNem | 2017-05-01 | 2017-05-01 ([AS 2017 1285](https://fedlex.data.admin.ch/eli/oc/2017/155)) |
 | [817.022.21](817.022.21%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Kennzeichnung%20und%20Anpreisung%20von%20Lebensmitteln%20%28LKV%29.md) | Verordnung des EDI vom 23. November 2005 über die Kennzeichnung und Anpreisung von Lebensmitteln (LKV) | LKV | 2006-01-01 | 2014-03-25 ([AS 2014 719](https://fedlex.data.admin.ch/eli/oc/2014/154)) |
 | [817.022.31](817.022.31%20Verordnung%20des%20EDI%20%C3%BCber%20die%20zul%C3%A4ssigen%20Zusatzstoffe%20in%20Lebensmitteln%20%28Zusatzstoffverordnung%2C%20ZuV%29.md) | Verordnung des EDI vom 25. November 2013 über die zulässigen Zusatzstoffe in Lebensmitteln (Zusatzstoffverordnung, ZuV) | ZuV | 2014-01-01 | 2015-10-01 ([AS 2015 3409](https://fedlex.data.admin.ch/eli/oc/2015/602)) |
 | [817.022.32](817.022.32%20Verordnung%20des%20EDI%20%C3%BCber%20den%20Zusatz%20essenzieller%20oder%20physiologisch%20n%C3%BCtzlicher%20Stoffe%E2%80%A6%20%282005%29.md) | Verordnung des EDI vom 23. November 2005 über den Zusatz essenzieller oder physiologisch nützlicher Stoffe zu Lebensmitteln |  | 2006-01-01 | 2014-01-01 ([AS 2013 5285](https://fedlex.data.admin.ch/eli/oc/2013/843)) |
