@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Bereiche
 
@@ -12,4 +12,4 @@
 | [812](812%20Spitalwesen/) | Spitalwesen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="812%20Spitalwesen/812.1%20Allgemeines/">812.1</a> Allgemeines (2)</details> |
 | [813](813%20Heilmittel%2C%20Bet%C3%A4ubungsmittel%2C%20Chemikalien/) | Heilmittel, Betäubungsmittel, Chemikalien | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="813%20Heilmittel%2C%20Bet%C3%A4ubungsmittel%2C%20Chemikalien/813.1%20Allgemeines/">813.1</a> Allgemeines (5)</details> |
 | [815](815%20Krankheitsbek%C3%A4mpfung/) | Krankheitsbekämpfung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="815%20Krankheitsbek%C3%A4mpfung/815.1%20%C3%9Cbertragbare%20Krankheiten/">815.1</a> Übertragbare Krankheiten (2)</details> |
-| [817](817%20Lebensmittel/) | Lebensmittel | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="817%20Lebensmittel/817.0%20Einf%C3%BChrungsverordnung%20zum%20eidgen%C3%B6ssischen%20Lebensmittelgesetz%20%28EV%20LMG%29.md">817.0</a> Einführungsverordnung zum eidgenössischen Lebensmittelgesetz<br>📄 <a href="817%20Lebensmittel/817.191%20Fleischkontrollverordnung%20%28FlKV%29.md">817.191</a> Fleischkontrollverordnung</details> |
+| [817](817%20Lebensmittel/) | Lebensmittel | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="817%20Lebensmittel/817.191%20Fleischkontrollverordnung%20%28FlKV%29.md">817.191</a> Fleischkontrollverordnung</details> |
