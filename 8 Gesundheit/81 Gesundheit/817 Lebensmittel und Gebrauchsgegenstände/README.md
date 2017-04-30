@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
+![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
 
 ## Erlasse
 
@@ -20,6 +20,7 @@
 | [817.022.107](817.022.107%20Verordnung%20des%20EDI%20%C3%BCber%20Obst%2C%20Gem%C3%BCse%2C%20Konfit%C3%BCre%20und%20konfit%C3%BCre%C3%A4hnliche%20Produkte.md) | Verordnung des EDI vom 23. November 2005 über Obst, Gemüse, Konfitüre und konfitüreähnliche Produkte |  | 2006-01-01 | 2012-11-01 ([AS 2012 5427](https://fedlex.data.admin.ch/eli/oc/2012/625)) |
 | [817.022.108](817.022.108%20Verordnung%20des%20EDI%20%C3%BCber%20Lebensmittel%20tierischer%20Herkunft.md) | Verordnung des EDI vom 23. November 2005 über Lebensmittel tierischer Herkunft |  | 2006-01-01 | 2014-01-01 ([AS 2013 4969](https://fedlex.data.admin.ch/eli/oc/2013/837)) |
 | [817.022.109](817.022.109%20Verordnung%20des%20EDI%20%C3%BCber%20Getreide%2C%20H%C3%BClsenfr%C3%BCchte%2C%20Pflanzenproteine%20und%20deren%20Erzeugnisse.md) | Verordnung des EDI vom 23. November 2005 über Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse |  | 2006-01-01 | 2014-01-01 ([AS 2013 4975](https://fedlex.data.admin.ch/eli/oc/2013/838)) |
+| [817.022.11](817.022.11%20Verordnung%20des%20EDI%20%C3%BCber%20Trinkwasser%20sowie%20Wasser%20in%20%C3%B6ffentlich%20zug%C3%A4nglichen%20B%C3%A4dern%E2%80%A6%20%28TBDV%29.md) | Verordnung des EDI vom 16. Dezember 2016 über Trinkwasser sowie Wasser in öffentlich zugänglichen Bädern und Duschanlagen (TBDV) | TBDV | 2017-05-01 | 2017-05-01 ([AS 2017 1023](https://fedlex.data.admin.ch/eli/oc/2017/153)) |
 | [817.022.110](817.022.110%20Verordnung%20des%20EDI%20%C3%BCber%20alkoholische%20Getr%C3%A4nke.md) | Verordnung des EDI vom 29. November 2013 über alkoholische Getränke |  | 2014-01-01 | 2014-01-01 ([AS 2013 4977](https://fedlex.data.admin.ch/eli/oc/2013/839)) |
 | [817.022.111](817.022.111%20Verordnung%20des%20EDI%20%C3%BCber%20alkoholfreie%20Getr%C3%A4nke%20%28insbesondere%20Tee%2C%20Kr%C3%A4utertee%2C%20Kaffee%2C%20S%C3%A4fte%2C%20Sirupe%E2%80%A6.md) | Verordnung des EDI vom 23. November 2005 über alkoholfreie Getränke (insbesondere Tee, Kräutertee, Kaffee, Säfte, Sirupe, Limonaden) |  | 2006-01-01 | 2014-01-01 ([AS 2013 5017](https://fedlex.data.admin.ch/eli/oc/2013/840)) |
 | [817.022.21](817.022.21%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Kennzeichnung%20und%20Anpreisung%20von%20Lebensmitteln%20%28LKV%29.md) | Verordnung des EDI vom 23. November 2005 über die Kennzeichnung und Anpreisung von Lebensmitteln (LKV) | LKV | 2006-01-01 | 2014-03-25 ([AS 2014 719](https://fedlex.data.admin.ch/eli/oc/2014/154)) |
