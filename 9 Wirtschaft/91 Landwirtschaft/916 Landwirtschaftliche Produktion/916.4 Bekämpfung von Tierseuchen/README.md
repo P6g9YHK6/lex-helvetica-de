@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [916.40](916.40%20Tierseuchengesetz%20%28TSG%29.md) | Tierseuchengesetz vom 1. Juli 1966 (TSG) | TSG | 1967-01-01 | 2017-05-01 ([AS 2017 249](https://fedlex.data.admin.ch/eli/oc/2017/62)) |
-| [916.401](916.401%20Tierseuchenverordnung%20%28TSV%29.md) | Tierseuchenverordnung vom 27. Juni 1995 (TSV) | TSV | 1995-09-01 | 2016-06-13 ([AS 2016 179](https://fedlex.data.admin.ch/eli/oc/2016/24)) |
+| [916.401](916.401%20Tierseuchenverordnung%20%28TSV%29.md) | Tierseuchenverordnung vom 27. Juni 1995 (TSV) | TSV | 1995-09-01 | 2017-05-01 ([AS 2017 339](https://fedlex.data.admin.ch/eli/oc/2017/64)) |
 | [916.401.348.2](916.401.348.2%20Verordnung%20des%20BVET%20%C3%BCber%20Impfungen%20gegen%20die%20Blauzungenkrankheit%20im%20Jahr%202009.md) | Verordnung des BVET vom 14. Januar 2009 über Impfungen gegen die Blauzungenkrankheit im Jahr 2009 |  | 2009-02-01 | 2009-02-01 ([AS 2009 3543](https://fedlex.data.admin.ch/eli/oc/2009/440)) |
 | [916.401.348.2](916.401.348.2%20Verordnung%20des%20BVET%20%C3%BCber%20Impfungen%20gegen%20die%20Blauzungenkrankheit%20im%20Jahr%202010.md) | Verordnung des BVET vom 13. Januar 2010 über Impfungen gegen die Blauzungenkrankheit im Jahr 2010 |  | 2010-02-01 | 2010-02-01 ([AS 2010 397](https://fedlex.data.admin.ch/eli/oc/2010/46)) |
 | [916.401.348.2](916.401.348.2%20Verordnung%20des%20BVET%20%C3%BCber%20Impfungen%20gegen%20die%20Blauzungenkrankheit%20im%20Jahre%202008.md) | Verordnung des BVET vom 23. Mai 2008 über Impfungen gegen die Blauzungenkrankheit im Jahre 2008 |  | 2008-06-01 | 2008-06-01 ([AS 2008 2303](https://fedlex.data.admin.ch/eli/oc/2008/335)) |
