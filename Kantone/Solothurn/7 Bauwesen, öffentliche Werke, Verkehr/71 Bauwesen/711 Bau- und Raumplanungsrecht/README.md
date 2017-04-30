@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [711.2](711.2%20Raumplanung/) | Raumplanung | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📄 <a href="711.2%20Raumplanung/711.24%20Verordnung%20%C3%BCber%20den%20Erlass%20des%20kantonalen%20Richtplans.md">711.24</a> Verordnung über den Erlass des kantonalen Richtplans<br>📄 <a href="711.2%20Raumplanung/711.25%20Verordnung%20%C3%BCber%20Staatsbeitr%C3%A4ge%20an%20die%20Kosten%20der%20Orts-%20und%20Regionalplanung.md">711.25</a> Verordnung über Staatsbeiträge an die Kosten der Orts- und Regionalplanung<br>📄 <a href="711.2%20Raumplanung/711.26%20Verordnung%20%C3%BCber%20den%20elektronischen%20Austausch%20von%20Zonendaten%20zwischen%20Gemeinden%20und%20Kanton.md">711.26</a> Verordnung über den elektronischen Austausch von Zonendaten zwischen Gemeinden und Kanton<br>📄 <a href="711.2%20Raumplanung/711.27%20Geoinformationsgesetz%20%28GeoIG%29.md">711.27</a> Geoinformationsgesetz<br>📄 <a href="711.2%20Raumplanung/711.271%20Geoinformationsverordnung%20%28GeoIV%29.md">711.271</a> Geoinformationsverordnung</details> |
+| [711.2](711.2%20Raumplanung/) | Raumplanung | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="711.2%20Raumplanung/711.24%20Verordnung%20%C3%BCber%20den%20Erlass%20des%20kantonalen%20Richtplans.md">711.24</a> Verordnung über den Erlass des kantonalen Richtplans<br>📄 <a href="711.2%20Raumplanung/711.25%20Verordnung%20%C3%BCber%20Staatsbeitr%C3%A4ge%20an%20die%20Kosten%20der%20Orts-%20und%20Regionalplanung.md">711.25</a> Verordnung über Staatsbeiträge an die Kosten der Orts- und Regionalplanung<br>📄 <a href="711.2%20Raumplanung/711.27%20Geoinformationsgesetz%20%28GeoIG%29.md">711.27</a> Geoinformationsgesetz<br>📄 <a href="711.2%20Raumplanung/711.271%20Geoinformationsverordnung%20%28GeoIV%29.md">711.271</a> Geoinformationsverordnung</details> |
 | [711.3](711.3%20Landumlegung/) | Landumlegung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="711.3%20Landumlegung/711.31%20Verordnung%20%C3%BCber%20Baulandumlegung%20und%20Grenzbereinigung.md">711.31</a> Verordnung über Baulandumlegung und Grenzbereinigung</details> |
 | [711.4](711.4%20Erschliessung/) | Erschliessung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="711.4%20Erschliessung/711.41%20Kantonale%20Verordnung%20%C3%BCber%20Grundeigent%C3%BCmerbeitr%C3%A4ge%20und%20-geb%C3%BChren%20%28GBV%29.md">711.41</a> Kantonale Verordnung über Grundeigentümerbeiträge und -gebühren</details> |
 | [711.5](711.5%20Natur-%20und%20Heimatschutz/) | Natur- und Heimatschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="711.5%20Natur-%20und%20Heimatschutz/711.515%20Verordnung%20%C3%BCber%20den%20Schutz%20von%20Fossilien%20und%20Mineralien.md">711.515</a> Verordnung über den Schutz von Fossilien und Mineralien</details> |
