@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
+![Erlasse: 39](https://img.shields.io/badge/Erlasse-39-A3261F)
 
 ## Erlasse
 
@@ -34,8 +34,7 @@
 | [817.023.31](817.023.31%20Verordnung%20des%20EDI%20%C3%BCber%20kosmetische%20Mittel%20%28VKos%29.md) | Verordnung des EDI vom 16. Dezember 2016 über kosmetische Mittel (VKos) | VKos | 2017-05-01 | 2017-05-01 ([AS 2017 1597](https://fedlex.data.admin.ch/eli/oc/2017/165)) |
 | [817.023.41](817.023.41%20Verordnung%20des%20EDI%20%C3%BCber%20Gegenst%C3%A4nde%20f%C3%BCr%20den%20Schleimhaut-%2C%20Haut-%20und%20Haarkontakt%20sowie%20%C3%BCber%20Kerzen%E2%80%A6.md) | Verordnung des EDI vom 23. November 2005 über Gegenstände für den Schleimhaut-, Haut- und Haarkontakt sowie über Kerzen, Streichhölzer, Feuerzeuge und Scherzartikel (Verordnung über Gegenstände für den Humankontakt, HKV) |  | 2006-01-01 | 2017-05-01 ([AS 2017 1619](https://fedlex.data.admin.ch/eli/oc/2017/166)) |
 | [817.023.61](817.023.61%20Verordnung%20des%20EDI%20%C3%BCber%20Aerosolpackungen.md) | Verordnung des EDI vom 23. November 2005 über Aerosolpackungen |  | 2006-01-01 | 2010-12-01 ([AS 2010 5079](https://fedlex.data.admin.ch/eli/oc/2010/733)) |
-| [817.024.1](817.024.1%20Hygieneverordnung%20des%20EDI%20%28HyV%29%20%282005%29.md) | Hygieneverordnung des EDI vom 23. November 2005 (HyV) | HyV | 2006-01-01 | 2014-01-01 ([AS 2013 5307](https://fedlex.data.admin.ch/eli/oc/2013/846)) |
-| [817.024.2](817.024.2%20Verordnung%20des%20EDI%20%C3%BCber%20die%20hygienische%20Milchverarbeitung%20in%20S%C3%B6mmerungsbetrieben.md) | Verordnung des EDI vom 11. Mai 2009 über die hygienische Milchverarbeitung in Sömmerungsbetrieben |  | 2009-05-25 | 2009-05-25 ([AS 2009 2395](https://fedlex.data.admin.ch/eli/oc/2009/291)) |
+| [817.024.1](817.024.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Hygiene%20beim%20Umgang%20mit%20Lebensmitteln%20%28Hygieneverordnung%20EDI%2C%20HyV%29.md) | Verordnung des EDI vom 16. Dezember 2016 über die Hygiene beim Umgang mit Lebensmitteln (Hygieneverordnung EDI, HyV) | HyV | 2017-05-01 | 2017-05-01 ([AS 2017 2009](https://fedlex.data.admin.ch/eli/oc/2017/183)) |
 | [817.026.1](817.026.1%20Verordnung%20des%20BAG%20%C3%BCber%20die%20Einfuhr%20von%20Guarkernmehl%20mit%20Ursprung%20oder%20Herkunft%20Indien%20%282010%29.md) | Verordnung des BAG vom 12. Mai 2010 über die Einfuhr von Guarkernmehl mit Ursprung oder Herkunft Indien |  | 2010-05-15 | 2012-05-15 ([AS 2012 2819](https://fedlex.data.admin.ch/eli/oc/2012/330)) |
 | [817.026.1](817.026.1%20Verordnung%20des%20BLV%20%C3%BCber%20die%20Einfuhr%20von%20Guarkernmehl%20mit%20Ursprung%20oder%20Herkunft%20Indien.md) | Verordnung des BLV vom 14. September 2015 über die Einfuhr von Guarkernmehl mit Ursprung oder Herkunft Indien |  | 2015-10-01 | 2015-10-01 ([AS 2015 3621](https://fedlex.data.admin.ch/eli/oc/2015/605)) |
 | [817.026.2](817.026.2%20Verordnung%20des%20BLV%20%C3%BCber%20die%20Einfuhr%20von%20Lebensmitteln%20mit%20Ursprung%20oder%20Herkunft%20Japan.md) | Verordnung des BLV vom 28. Januar 2016 über die Einfuhr von Lebensmitteln mit Ursprung oder Herkunft Japan |  | 2016-01-30 | 2016-01-30 ([AS 2016 385](https://fedlex.data.admin.ch/eli/oc/2016/58)) |
