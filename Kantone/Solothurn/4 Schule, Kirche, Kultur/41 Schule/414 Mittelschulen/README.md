@@ -17,7 +17,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [414.11](414.11%20Mittelschulgesetz.md) | Mittelschulgesetz |  | 2007-01-01 | 2015-01-01 ([SO GS 2014, 71](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1032/pdf_file)) |
-| [414.113](414.113%20Mittelschulverordnung.md) | Mittelschulverordnung |  | 2002-08-01 | 2013-08-01 ([SO GS 2013, 5](https://bgs.so.ch/api/de/change_documents/file_dictionaries/918/pdf_file)) |
+| [414.113](414.113%20Mittelschulverordnung.md) | Mittelschulverordnung |  | 2002-08-01 | 2017-05-01 ([SO GS 2017, 4](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1150/pdf_file)) |
 | [414.114](414.114%20Verordnung%20%C3%BCber%20die%20gymnasialen%20Maturit%C3%A4tsschulen%20%28Gymnasiumsverordnung%3B%20GymV%29.md) | Verordnung über die gymnasialen Maturitätsschulen | Gymnasiumsverordnung; GymV | 1998-08-01 | 2015-08-01 ([SO GS 2014, 25](https://bgs.so.ch/api/de/change_documents/file_dictionaries/986/pdf_file)) |
 | [414.114.1](414.114.1%20Verk%C3%BCrzung%20der%20Schuldauer%20an%20den%20Maturit%C3%A4tsschulen%20durch%20Streichung%20des%20Maturahalbjahres.md) | Verkürzung der Schuldauer an den Maturitätsschulen durch Streichung des Maturahalbjahres |  | 1997-07-02 | 1998-08-01 |
 | [414.116.2](414.116.2%20Errichtung%20und%20Betrieb%20des%20Regionalen%20Gymnasiums%20Laufental-Thierstein%20in%20Laufen.md) | Errichtung und Betrieb des Regionalen Gymnasiums Laufental-Thierstein in Laufen |  | 1975-10-02 | 1975-10-02 |
