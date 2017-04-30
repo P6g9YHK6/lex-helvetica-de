@@ -4,7 +4,7 @@ nr: "351"
 title: "Verordnung über die Luzerner Polizei"
 short: "PolV"
 link: "https://srl.lu.ch/app/de/texts_of_law/351"
-version_date: "2016-06-01"
+version_date: "2017-05-01"
 type: "Verordnung"
 adopted: "2004-04-06"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PolV)
 
-vom 06.04.2004 (Stand 01.06.2016)
+vom 06.04.2004 (Stand 01.05.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -105,7 +105,8 @@ beschliesst:
 - b. Kriminalpolizei,
 - c. Sicherheits- und Verkehrspolizei,
 - d. Technik und Logistik,
-- e. Stab.
+- e. Stab,
+- f. Human Resources Management.
 
 <sup>2</sup> Jede Abteilung wird von einem Leiter oder einer Leiterin geführt. Der Leiter oder die Leiterin der Abteilung Operationen ist gleichzeitig stellvertretender Kommandant oder stellvertretende Kommandantin.
 
