@@ -3,30 +3,30 @@ sr: "453"
 title: "Bundesgesetz vom 16. März 2012 über den Verkehr mit Tieren und Pflanzen geschützter Arten (BGCITES)"
 short: "BGCITES"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/600"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2013/600/20131001/de"
-version_date: "2013-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2013/600/20170501/de"
+version_date: "2017-05-01"
 type: "Bundesgesetz"
 adopted: "2012-03-16"
 in_force_since: "2013-10-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Bundesgesetz über den Verkehr mit Tieren und Pflanzen geschützter Arten 
+# Bundesgesetz über den Verkehr mit Tieren und Pflanzen geschützter Arten
 
-## (BGCITES)
+(BGCITES)
 
-vom 16. März 2012 (Stand am 1. Oktober 2013)
+vom 16. März 2012 (Stand am 1. Mai 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Artikel 78 Absatz 4 und 80 Absatz 2 Buchstaben d und e der Bundesverfassung[^bgcites-1], in Ausführung des Übereinkommens vom 3. März 1973[^bgcites-2] über den internationalen Handel mit gefährdeten Arten frei lebender Tiere und Pflanzen (CITES) und des Internationalen Übereinkommens vom 2. Dezember 1946[^bgcites-3] zur Regelung des Walfangs, nach Einsicht in die Botschaft des Bundesrates vom 7. September 2011[^bgcites-4],
+gestützt auf die Artikel 78 Absatz 4 und 80 Absatz 2 Buchstaben d und e der Bundesverfassung[^preamble-1], in Ausführung des Übereinkommens vom 3. März 1973[^preamble-2] über den internationalen Handel mit gefährdeten Arten frei lebender Tiere und Pflanzen (CITES) und des Internationalen Übereinkommens vom 2. Dezember 1946[^preamble-3] zur Regelung des Walfangs, nach Einsicht in die Botschaft des Bundesrates vom 7. September 2011[^preamble-4],
 
 beschliesst:
 
-[^bgcites-1]: SR 101 
-[^bgcites-2]: SR 0.453 
-[^bgcites-3]: SR 0.922.74 
-[^bgcites-4]: BBl 2011 6985 
+[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: [SR **0.453**](https://fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136)
+[^preamble-3]: [SR **0.922.74**](https://fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072)
+[^preamble-4]: [BBl **2011** 6985](https://fedlex.data.admin.ch/eli/fga/2011/1119)
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
@@ -48,13 +48,15 @@ Das Eidgenössische Departement des Innern (EDI) bestimmt in einer Verordnung, w
 
 In diesem Gesetz bedeuten:
 
-- a. Exemplare geschützter Arten: lebende und tote Tiere und Pflanzen geschützter Arten, ohne Weiteres erkennbare Teile von solchen Tieren und Pflanzen und daraus hergestellte Erzeugnisse sowie Teile oder Erzeugnisse, bei denen aus einem Beleg, der Verpackung, einem Warenzeichen oder einer Aufschrift hervorgeht, dass es sich um Teile oder Erzeugnisse von Tieren oder Pflanzen geschützter Arten handelt;
-- b. Verkehr: das entgeltliche und unentgeltliche Veräussern und Annehmen, das Ein-, Durch- und Ausführen, das Anbieten, das Ausstellen und der Besitz von Exemplaren;
-- c. verantwortliche Personen: 1. die Personen, die bei der Ein-, Durch- und Ausfuhr von Exemplaren geschützter Arten der Anmelde- oder der Bewilligungspflicht unterstehen, und
-- 2. die Halterinnen und Halter beziehungsweise Besitzerinnen und Besitzer sowie die Eigentümerinnen und Eigentümer von Exemplaren geschützter Arten;
-- d. Einfuhr: das Verbringen von Exemplaren in das Zollgebiet und die Zollausschlussgebiete der Schweiz;
-- e. Durchfuhr: das Befördern von Exemplaren durch das Zollgebiet und die Zollausschlussgebiete der Schweiz;
-- f. Ausfuhr: das Verbringen von Exemplaren aus dem Zollgebiet und den Zollausschlussgebieten der Schweiz.
+- a. *Exemplare geschützter Arten:* lebende und tote Tiere und Pflanzen geschützter Arten, ohne Weiteres erkennbare Teile von solchen Tieren und Pflanzen und daraus hergestellte Erzeugnisse sowie Teile oder Erzeugnisse, bei denen aus einem Beleg, der Verpackung, einem Warenzeichen oder einer Aufschrift hervorgeht, dass es sich um Teile oder Erzeugnisse von Tieren oder Pflanzen geschützter Arten handelt;
+- b. *Verkehr:* das entgeltliche und unentgeltliche Veräussern und Annehmen, das Ein-, Durch- und Ausführen, das Anbieten, das Ausstellen und der Besitz von Exemplaren;
+  *verantwortliche Personen:*
+  - 1. die Personen, die bei der Ein-, Durch- und Ausfuhr von Exemplaren geschützter Arten der Anmelde- oder der Bewilligungspflicht unterstehen, und
+  - 2. die Halterinnen und Halter beziehungsweise Besitzerinnen und Besitzer sowie die Eigentümerinnen und Eigentümer von Exemplaren geschützter Arten;
+- c.
+- d. *Einfuhr:* das Verbringen von Exemplaren in das Zollgebiet und die Zollausschlussgebiete der Schweiz;
+- e. *Durchfuhr:* das Befördern von Exemplaren durch das Zollgebiet und die Zollausschlussgebiete der Schweiz;
+- f. *Ausfuhr:* das Verbringen von Exemplaren aus dem Zollgebiet und den Zollausschlussgebieten der Schweiz.
 
 ### Art. 4 Völkerrechtliche Verträge <a id="art-4"></a>
 
@@ -64,7 +66,7 @@ In diesem Gesetz bedeuten:
 
 <sup>3</sup> Es kann über Änderungen des Anhangs des Internationalen Übereinkommens vom 2. Dezember 1946 zur Regelung des Walfangs sowie über die Einreichung und den Rückzug von Einsprüchen zu den Änderungen entscheiden.
 
-[^art_4-1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen. 
+[^art_4-1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 ([AS **2004** 4937](https://fedlex.data.admin.ch/eli/oc/2004/746)) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
 ### Art. 5 Information <a id="art-5"></a>
 
@@ -199,8 +201,9 @@ Bei Beanstandungen verfügen die Kontrollorgane eine der folgenden Massnahmen:
 
 ### Art. 18 Amtshilfe <a id="art-18"></a>
 
-Die für den Vollzug und die Strafverfolgung zuständigen Behörden des Bundes können mit den zuständigen ausländischen Behörden sowie mit internationalen Organisationen und Gremien zusammenarbeiten und die Untersuchungen koordinieren, soweit: a. dies zum Vollzug dieses Gesetzes und des entsprechenden internationalen Rechts erforderlich ist; und
+Die für den Vollzug und die Strafverfolgung zuständigen Behörden des Bundes können mit den zuständigen ausländischen Behörden sowie mit internationalen Organisationen und Gremien zusammenarbeiten und die Untersuchungen koordinieren, soweit:
 
+- a. dies zum Vollzug dieses Gesetzes und des entsprechenden internationalen Rechts erforderlich ist; und
 - b. die ausländischen Behörden oder internationalen Organisationen und Gremien an ein Amtsgeheimnis gebunden sind, das dem schweizerischen Recht entspricht.
 
 ### Art. 19 Fachgremium <a id="art-19"></a>
@@ -282,19 +285,20 @@ Das BLV und die weiteren Kontrollorgane geben einander die Daten weiter, die fü
 
 <sup>1</sup> Das BLV verfolgt und beurteilt Widerhandlungen nach Artikel 26. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005[^art_27-1] oder das Mehrwertsteuergesetz vom 12. Juni 2009[^art_27-2] vor, so verfolgt und beurteilt die Eidgenössische Zollverwaltung die Widerhandlungen. Das Verfahren richtet sich nach dem Bundesgesetz vom 22. März 1974[^art_27-3] über das Verwaltungsstrafrecht.
 
-<sup>2</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 1 sowie eine durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Tierschutzgesetz vom 16. Dezember 2005[^art_27-4], das Zollgesetz vom 18. März 2005, das Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom 9. Oktober 1992[^art_27-5], das Landwirtschaftsgesetz vom 29. April 1998[^art_27-6], das Tierseuchengesetz vom 1. Juli 1966[^art_27-7], das Jagdgesetz vom 20. Juni 1986[^art_27-8] oder das Bundesgesetz vom 21. Juni 1991[^art_27-9] über die Fischerei dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet; diese kann angemessen erhöht werden.
+<sup>2</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 1 sowie eine durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Tierschutzgesetz vom 16. Dezember 2005[^art_27-4], das Zollgesetz vom 18. März 2005, das Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom 20. Juni 2014[^art_27-5], das Landwirtschaftsgesetz vom 29. April 1998[^art_27-6], das Tierseuchengesetz vom 1. Juli 1966[^art_27-7], das Jagdgesetz vom 20. Juni 1986[^art_27-8] oder das Bundesgesetz vom 21. Juni 1991[^art_27-9] über die Fischerei dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet; diese kann angemessen erhöht werden.[^art_27-10]
 
 <sup>3</sup> Die Strafverfolgung von Übertretungen verjährt in fünf Jahren, die Strafe für eine Übertretung in vier Jahren.
 
-[^art_27-1]: SR 631.0 
-[^art_27-2]: SR 641.20 
-[^art_27-3]: SR 313.0 
-[^art_27-4]: SR 455 
-[^art_27-5]: SR 817.0 
-[^art_27-6]: SR 910.1 
-[^art_27-7]: SR 916.40 
-[^art_27-8]: SR 922.0 
-[^art_27-9]: SR 923.0 
+[^art_27-1]: [SR **631.0**](https://fedlex.data.admin.ch/eli/cc/2007/249)
+[^art_27-2]: [SR **641.20**](https://fedlex.data.admin.ch/eli/cc/2009/615)
+[^art_27-3]: [SR **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
+[^art_27-4]: [SR **455**](https://fedlex.data.admin.ch/eli/cc/2008/414)
+[^art_27-5]: [SR **817.0**](https://fedlex.data.admin.ch/eli/cc/2017/62)
+[^art_27-6]: [SR **910.1**](https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033)
+[^art_27-7]: [SR **916.40**](https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604)
+[^art_27-8]: [SR **922.0**](https://fedlex.data.admin.ch/eli/cc/1988/506_506_506)
+[^art_27-9]: [SR **923.0**](https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259)
+[^art_27-10]: Fassung gemäss Anhang Ziff. II 1 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft seit 1. Mai 2017 ([AS **2017** 249](https://fedlex.data.admin.ch/eli/oc/2017/62); [BBl **2011** 5571](https://fedlex.data.admin.ch/eli/fga/2011/853)).
 
 ## 8. Abschnitt: Schlussbestimmungen
 
@@ -310,22 +314,32 @@ Die Koordination von Bestimmungen anderer Erlasse mit diesem Gesetz ist in Anhan
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten. Anhang 1 (Art. 28)
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
+
+Datum des Inkrafttretens: 1. Oktober 2013[^art_30-1]
+
+[^art_30-1]: BRB vom 4. Sept. 2013
+
+## Anhang 1
+
+(Art. 28)
 
 ### Änderung bisherigen Rechts
 
-Die nachstehenden Bundesgesetze werden wie folgt geändert: Anhang 2 (Art. 29)
+Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-### Koordination mit dem Tierseuchengesetz vom 1. Juli 1966[^koordination_mit_dem_tierseuchengesetz_v-1]
+…[^änderung_bisherigen_rechts-1]
 
-[^koordination_mit_dem_tierseuchengesetz_v-1]: SR 916.40 
+[^änderung_bisherigen_rechts-1]: Die Änd. können unter [AS **2013** 3095](https://fedlex.data.admin.ch/eli/oc/2013/600)konsultiert werden.
 
-### (TSG)
+## Anhang 2
 
-Datum des Inkrafttretens: 1. Oktober 201315
+(Art. 29)
 
-<sup>15</sup> BRB vom 4. Sept. 2013 
+### Koordination mit dem Tierseuchengesetz vom 1. Juli 1966**[^koordination_mit_dem_tierseuchengesetz_v-1]** (TSG)
 
-<sup>16</sup> Die Änd. können unter AS 2013 3095 konsultiert werden. 
+[^koordination_mit_dem_tierseuchengesetz_v-1]: [SR **916.40**](https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604)
 
-<sup>18</sup> Die Änd. kann unter AS 2013 3095 konsultiert werden. 
+…[^koordination_mit_dem_tierseuchengesetz_v-2]
+
+[^koordination_mit_dem_tierseuchengesetz_v-2]: Die Änd. kann unter [AS **2013** 3095](https://fedlex.data.admin.ch/eli/oc/2013/600)konsultiert werden.
