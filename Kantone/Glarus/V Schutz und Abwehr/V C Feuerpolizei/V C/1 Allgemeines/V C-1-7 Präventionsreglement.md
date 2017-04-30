@@ -3,7 +3,7 @@ canton: "GL"
 nr: "V C/1/7"
 title: "Präventionsreglement"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-C.1.7"
-version_date: "2014-01-01"
+version_date: "2017-05-01"
 type: "Reglement"
 adopted: "2013-11-05"
 in_force_since: "2014-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Präventionsreglement
 
-Vom 05.11.2013 (Stand 01.01.2014)
+Vom 05.11.2013 (Stand 01.05.2017)
 
 Der Verwaltungsrat der Glarnersach,
 
@@ -44,11 +44,24 @@ erlässt:
 
 <sup>2</sup> Die von der Technischen Kommission Brandschutz (TKB) der VKF unter «Weitere Bestimmungen» aufgeführten Regelwerke des Bundes, Erlasse und Publikationen (Stand der Technik) von Fachverbänden und Normenorganisationen, welche die grundlegenden Anforderungen der Brandschutzvorschriften konkretisieren, sind verbindlich. Allfällige Ausnahmen sind durch den Verwaltungsrat zu genehmigen.
 
-<sup>3</sup> Die entsprechenden Erlasse können bei der Glarnersach bezogen werden.
+<sup>3</sup> …
 
 ### Art. 4 Fachbegriffe <a id="art-4"></a>
 
-<sup>1</sup> Die für den vorbeugenden Brandschutz verwendeten Fachbegriffe sind im von der TKB geführten Verzeichnis «Begriffe» definiert.
+<sup>1</sup> Die für den vorbeugenden Brandschutz verwendeten Fachbegriffe sind in der Brandschutzrichtlinie 10–15 «Begriffe und Definitionen» definiert.
+
+### Art. 4a Brandschutzpläne, Flucht- und Rettungswegpläne, Feuerwehrpläne <a id="art-4a"></a>
+
+<sup>1</sup> Im Brandschutzmerkblatt 2003-15 «Brandschutzpläne Flucht- und Rettungswegpläne Feuerwehrpläne» sind die Anforderungen an Brandschutz-, Flucht- und Rettungswegpläne sowie Feuerwehrpläne verbindlich festgelegt.
+
+<sup>2</sup> Diese Pläne und Konzepte zählen gemäss Artikel 18 der Brandschutznorm zu den erforderlichen Dokumenten. Sie sind durch die Bauherrschaft erstellen zu lassen.
+
+<sup>3</sup> Sind gemäss dem Merkblatt solche Pläne notwendig, müssen:
+
+- a. Brandschutzpläne und –konzepte spätestens mit den übrigen Baugesuchsunterlagen via Baubewilligungsbehörde der Glarnersach zur Beurteilung eingereicht werden;
+- b. Flucht- und Rettungswegpläne sowie Feuerwehrpläne beim Bezug der Baute in, durch die Glarnersach genehmigter Version, vorhanden sein.
+
+<sup>4</sup> Das Feuerwehrinspektorat ist bei Fragen zu Feuerwehrplänen für die Koordination zwischen dem Planersteller und der Ortsfeuerwehr zuständig.
 
 ### Art. 5 Brandschutztechnische Auflagen <a id="art-5"></a>
 
@@ -92,7 +105,7 @@ erlässt:
 
 <sup>1</sup> Die Bauherrschaft hat der Glarnersach die Fertigstellung des Bauvorhabens unverzüglich anzuzeigen.
 
-<sup>2</sup> Nach der Bauvollendung wird die Einhaltung der brandschutztechnischen Auflagen kontrolliert. Bauten mit Brandmelde-, Wasserlösch- oder Rauchverdrängungsanlagen dürfen erst nach erfolgreicher Abnahmekontrolle dieser Anlagen bezogen werden.
+<sup>2</sup> Nach der Bauvollendung wird die Einhaltung der brandschutztechnischen Auflagen kontrolliert. Bauten mit Brandmelde-, Wasserlösch- oder Rauchschutzdruckanlagen dürfen erst nach erfolgreicher Abnahmekontrolle dieser Anlagen bezogen werden.
 
 <sup>3</sup> Abnahmekontrollen erfolgen nach vorheriger schriftlicher Ankündigung.
 
@@ -104,37 +117,35 @@ erlässt:
 
 <sup>3</sup> Der Kontrollturnus beträgt für:
 
-- a. Beherbergungsbetriebe (Spitäler, Heime) · alle 4 Jahre
-- b. Beherbergungsbetriebe (Hotels, Pensionen, Ferienheime)
-  - 1. mehr als 50 Gästebetten (exkl. SAC-Hütten) · alle 4 Jahre
-  - 2. bis 50 Gästebetten (exkl. SAC-Hütten) · alle 6 Jahre
+- a. Beherbergungsbetriebe [a] (Spitäler, Heime) · alle 4 Jahre
+- b. Beherbergungsbetriebe [b] (Hotels, Pensionen, Ferienheime)
+  - 1. mehr als 50 Gästebetten · alle 4 Jahre
+  - 2. bis 50 Gästebetten · alle 6 Jahre
   - 3. zivil genutzte Truppenlager und Zivilschutzanlagen · alle 6 Jahre
-  - 4. abgelegene Betriebe (SAC-Hütten, Skihäuser) · alle 8 Jahre
-- c. Verkaufsgeschäfte
+  - 4. Beherbergungsbetriebe [c] (SAC-Hütten, Skihäuser) · alle 10 Jahre
+- c. Verkaufsgeschäfte und Verkaufsräume
   - 1. über 1200 m² · alle 4 Jahre
-  - 2. über 200 m² bis 1200 m² · alle 8 Jahre
-  - 3. bis 200 m² · alle 15 Jahre
+  - 2. über 600 m² bis 1200 m² · alle 8 Jahre
+  - 3. bis 600 m² (inkl. Lebensmittelgeschäfte) · alle 10 Jahre
 - d. Gebäude mit Räumen mit grosser Personenbelegung
   - 1. über 300 Personen · alle 4 Jahre
-  - 2. bis 300 Personen · alle 8 Jahre
-- e. Parkhäuser und Einstellräume für Motorfahrzeuge
-  - 1. über 600 m² · alle 8 Jahre
-  - 2. über 150 bis 600 m² · alle 15 Jahre
-- f. Wohn-, Büro- und Schulbauten
-  - 1. Schulhäuser · alle 8 Jahre
-  - 2. Hochhäuser · alle 8 Jahre
-  - 3. Büro- und Verwaltungsbauten · alle 15 Jahre
-  - 4. MFH mit vier und mehr Geschossen · alle 15 Jahre
-- g. Gewerbebetriebe mit kleiner Brandgefahr oder -belastung
+  - 2. über 100 bis 300 Personen · alle 8 Jahre
+- e. Parking über 600 m² · alle 8 Jahre
+- f. Mehrfamilien-, Büro- und Schulhäuser
+  - 1. MFH über 30 m Gesamthöhe · alle 8 Jahre
+  - 2. MFH über 11 m bis 30 m Gesamthöhe · alle 10 Jahre
+  - 3. Büro- und Verwaltungsbauten · alle 10 Jahre
+  - 4. Schulhäuser, Kindergärten, Tagesstätten · alle 8 Jahre
+- g. Gewerbebetriebe mit kleinem Brandrisiko
   - 1. Baugewerbe/Elektro/Metallverarbeitung · alle 10 Jahre
   - 2. Restaurants, Spielsalons · alle 10 Jahre
-  - 3. Kraftwerke · alle 15 Jahre
-- h. Gewerbebetriebe mit mittlerer Brandgefahr oder -belastung
+  - 3. Kraftwerke · alle 10 Jahre
+- h. Gewerbebetriebe mit mittlerem Brandrisiko
   - 1. Autoreparaturwerkstätten, Tankstellen · alle 6 Jahre
   - 2. Malerei, Beizerei, Druckerei · alle 6 Jahre
   - 3. Lebensmittel, Holz, Textil und Kunststoff verarbeitende Betriebe · alle 6 Jahre
   - 4. Landwirtschaft · alle 10 Jahre
-- i. Gewerbebetriebe mit hoher Brandgefahr oder -belastung
+- i. Gewerbebetriebe mit grossem Brandrisiko
   - 1. Chemiebetriebe · alle 2 Jahre
   - 2. Flüssiggasdepots · alle 4 Jahre
   - 3. Gewerbezentren mit diverser Nutzung · alle 4 Jahre
@@ -142,13 +153,10 @@ erlässt:
   - 1. Museum · alle 8 Jahre
   - 2. Kirchen mit weniger als 100 Personen · alle 10 Jahre
   - 3. Schiessanlagen mit Gaststube · alle 10 Jahre
-- k. Bauten und Anlagen mit Blitzschutzanlagen
-  - 1. Industriebauten mit explosionsgefährdeten Bereichen unter dem Dach · alle 3 Jahre
-  - 2. Behälter für feuer- und explosionsgefährdete Stoffe · alle 3 Jahre
-  - 3. alle übrigen · alle 10 Jahre
+- k. Bauten und Anlagen mit Blitzschutzsystemen: gemäss technischen Vorschriften (s. Art. 3 Abs. 2)
 - l. Bauten und Anlagen mit Brandmeldeanlagen · alle 5 Jahre
 - m. Bauten und Anlagen mit Wasserlöschanlagen: gemäss technischen Vorschriften (s. Art. 3 Abs. 2)
-- n. Bauten mit Rauchverdrängungsanlagen: gemäss technischen Vorschriften (s. Art. 3 Abs. 2)
+- n. Bauten mit Rauchschutzdruckanlagen: gemäss technischen Vorschriften (s. Art. 3 Abs. 2)
 
 <sup>4</sup> Können Bauten oder Anlagen mehreren Kategorien zugeteilt werden, gilt der kürzeste Kontrollturnus.
 
