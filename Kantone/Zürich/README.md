@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 954](https://img.shields.io/badge/Erlasse-954-A3261F)
+![Erlasse: 955](https://img.shields.io/badge/Erlasse-955-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [1](1%20Staat/) | Staat – Volk – Behörden | <details><summary>125 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/10%20Verfassung/">10</a> Verfassung (1)<br>📂 <a href="1%20Staat/11%20Kantonsgebiet/">11</a> Kantonsgebiet (6)<br>📂 <a href="1%20Staat/13%20Gemeinden/">13</a> Gemeinden (11)<br>📂 <a href="1%20Staat/14%20B%C3%BCrgerrecht/">14</a> Bürgerrecht. Meldewesen. Niederlassung. Aufenthalt (7)<br>📂 <a href="1%20Staat/16%20Politische%20Rechte/">16</a> Politische Rechte (2)<br>📂 <a href="1%20Staat/17%20Beh%C3%B6rden%20und%20Verwaltung/">17</a> Behörden und Verwaltung (55)<br>📂 <a href="1%20Staat/18%20Kirche%20und%20Staat/">18</a> Kirche und Staat. Religionsgemeinschaften (43)</details> |
+| [1](1%20Staat/) | Staat – Volk – Behörden | <details><summary>126 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/10%20Verfassung/">10</a> Verfassung (1)<br>📂 <a href="1%20Staat/11%20Kantonsgebiet/">11</a> Kantonsgebiet (6)<br>📂 <a href="1%20Staat/13%20Gemeinden/">13</a> Gemeinden (11)<br>📂 <a href="1%20Staat/14%20B%C3%BCrgerrecht/">14</a> Bürgerrecht. Meldewesen. Niederlassung. Aufenthalt (7)<br>📂 <a href="1%20Staat/16%20Politische%20Rechte/">16</a> Politische Rechte (2)<br>📂 <a href="1%20Staat/17%20Beh%C3%B6rden%20und%20Verwaltung/">17</a> Behörden und Verwaltung (56)<br>📂 <a href="1%20Staat/18%20Kirche%20und%20Staat/">18</a> Kirche und Staat. Religionsgemeinschaften (43)</details> |
 | [2](2%20Gerichtsorganisation/) | Gerichtsorganisation – Zivilrecht – Notariat – Grundbuch | <details><summary>83 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Gerichtsorganisation/21%20Gerichtsorganisation/">21</a> Gerichtsorganisation (47)<br>📂 <a href="2%20Gerichtsorganisation/23%20Zivilrecht/">23</a> Zivilrecht (15)<br>📂 <a href="2%20Gerichtsorganisation/24%20Notariatswesen/">24</a> Notariatswesen (10)<br>📂 <a href="2%20Gerichtsorganisation/25%20Grundbuch/">25</a> Grundbuch (4)<br>📂 <a href="2%20Gerichtsorganisation/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (7)</details> |
 | [3](3%20Strafrecht/) | Strafrecht – Strafvollzug – Opferhilfe | <details><summary>18 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Strafrecht/31%20Strafrecht/">31</a> Strafrecht (1)<br>📂 <a href="3%20Strafrecht/32%20Strafverfahren/">32</a> Strafverfahren (10)<br>📂 <a href="3%20Strafrecht/33%20Strafvollzug/">33</a> Strafvollzug (4)<br>📂 <a href="3%20Strafrecht/34%20Opferhilfe/">34</a> Opferhilfe (2)<br>📂 <a href="3%20Strafrecht/35%20Gewaltschutz/">35</a> Gewaltschutz (1)</details> |
 | [4](4%20Bildung/) | Bildung – Dokumentation – Kultur | <details><summary>334 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Bildung/41%20Bildung/">41</a> Bildung (324)<br>📂 <a href="4%20Bildung/43%20Dokumentation/">43</a> Dokumentation (6)<br>📂 <a href="4%20Bildung/44%20Kultur/">44</a> Kultur (4)</details> |
