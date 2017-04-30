@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
+![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
 
 ## Erlasse
 
@@ -33,11 +33,10 @@
 | [817.023.61](817.023.61%20Verordnung%20des%20EDI%20%C3%BCber%20Aerosolpackungen.md) | Verordnung des EDI vom 23. November 2005 über Aerosolpackungen |  | 2006-01-01 | 2010-12-01 ([AS 2010 5079](https://fedlex.data.admin.ch/eli/oc/2010/733)) |
 | [817.024.1](817.024.1%20Hygieneverordnung%20des%20EDI%20%28HyV%29.md) | Hygieneverordnung des EDI vom 23. November 2005 (HyV) | HyV | 2006-01-01 | 2014-01-01 ([AS 2013 5307](https://fedlex.data.admin.ch/eli/oc/2013/846)) |
 | [817.024.2](817.024.2%20Verordnung%20des%20EDI%20%C3%BCber%20die%20hygienische%20Milchverarbeitung%20in%20S%C3%B6mmerungsbetrieben.md) | Verordnung des EDI vom 11. Mai 2009 über die hygienische Milchverarbeitung in Sömmerungsbetrieben |  | 2009-05-25 | 2009-05-25 ([AS 2009 2395](https://fedlex.data.admin.ch/eli/oc/2009/291)) |
-| [817.025.21](817.025.21%20Verordnung%20des%20EDI%20%C3%BCber%20den%20Vollzug%20der%20Lebensmittelgesetzgebung.md) | Verordnung des EDI vom 23. November 2005 über den Vollzug der Lebensmittelgesetzgebung |  | 2006-01-01 | 2014-07-01 ([AS 2014 1691](https://fedlex.data.admin.ch/eli/oc/2014/325)) |
 | [817.026.1](817.026.1%20Verordnung%20des%20BLV%20%C3%BCber%20die%20Einfuhr%20von%20Guarkernmehl%20mit%20Ursprung%20oder%20Herkunft%20Indien.md) | Verordnung des BLV vom 14. September 2015 über die Einfuhr von Guarkernmehl mit Ursprung oder Herkunft Indien |  | 2015-10-01 | 2015-10-01 ([AS 2015 3621](https://fedlex.data.admin.ch/eli/oc/2015/605)) |
 | [817.026.2](817.026.2%20Verordnung%20des%20BLV%20%C3%BCber%20die%20Einfuhr%20von%20Lebensmitteln%20mit%20Ursprung%20oder%20Herkunft%20Japan.md) | Verordnung des BLV vom 28. Januar 2016 über die Einfuhr von Lebensmitteln mit Ursprung oder Herkunft Japan |  | 2016-01-30 | 2016-01-30 ([AS 2016 385](https://fedlex.data.admin.ch/eli/oc/2016/58)) |
 | [817.032](817.032%20Verordnung%20%C3%BCber%20den%20nationalen%20Kontrollplan%20f%C3%BCr%20die%20Lebensmittelkette%E2%80%A6%20%28NKPV%29.md) | Verordnung vom 16. Dezember 2016 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände (NKPV) | NKPV | 2017-05-01 | 2017-05-01 ([AS 2017 339](https://fedlex.data.admin.ch/eli/oc/2017/64)) |
-| [817.042](817.042%20Verordnung%20%C3%BCber%20die%20Ausbildung%20und%20die%20Pr%C3%BCfung%20der%20mit%20dem%20Vollzug%20der%20Lebensmittelgesetzgebung%E2%80%A6.md) | Verordnung vom 9. November 2011 über die Ausbildung und die Prüfung der mit dem Vollzug der Lebensmittelgesetzgebung betrauten Personen (Verordnung über die Vollzugspersonen im Lebensmittelbereich, VVPLM) | VVPLM | 2012-01-01 | 2015-12-01 ([AS 2015 4249](https://fedlex.data.admin.ch/eli/oc/2015/713)) |
+| [817.042](817.042%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20Lebensmittelgesetzgebung%20%28LMVV%29.md) | Verordnung vom 16. Dezember 2016 über den Vollzug der Lebensmittelgesetzgebung (LMVV) | LMVV | 2017-05-01 | 2017-05-01 ([AS 2017 359](https://fedlex.data.admin.ch/eli/oc/2017/65)) |
 | [817.06](817.06%20Verordnung%20%C3%BCber%20Tabakerzeugnisse%20und%20Raucherwaren%20mit%20Tabakersatzstoffen%20%28Tabakverordnung%2C%20TabV%29.md) | Verordnung vom 27. Oktober 2004 über Tabakerzeugnisse und Raucherwaren mit Tabakersatzstoffen (Tabakverordnung, TabV) | TabV | 2004-11-01 | 2012-10-01 ([AS 2012 4857](https://fedlex.data.admin.ch/eli/oc/2012/576)) |
 | [817.064](817.064%20Verordnung%20des%20EDI%20%C3%BCber%20kombinierte%20Warnhinweise%20auf%20Tabakprodukten.md) | Verordnung des EDI vom 10. Dezember 2007 über kombinierte Warnhinweise auf Tabakprodukten |  | 2008-01-01 | 2008-01-01 ([AS 2007 7111](https://fedlex.data.admin.ch/eli/oc/2007/930)) |
 | [817.190](817.190%20Verordnung%20%C3%BCber%20das%20Schlachten%20und%20die%20Fleischkontrolle%20%28VSFK%29.md) | Verordnung vom 23. November 2005 über das Schlachten und die Fleischkontrolle (VSFK) | VSFK | 2006-01-01 | 2016-01-01 ([AS 2015 5201](https://fedlex.data.admin.ch/eli/oc/2015/843)) |
