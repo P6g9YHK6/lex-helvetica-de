@@ -4,7 +4,7 @@ nr: "805"
 title: "Medizinalberufeverordnung"
 short: "MbV"
 link: "https://srl.lu.ch/app/de/texts_of_law/805"
-version_date: "2016-07-01"
+version_date: "2017-05-01"
 type: "Verordnung"
 adopted: "2009-04-28"
 in_force_since: "1995-07-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verordnung über die universitären Medizinalberufe
 
-vom 28.04.2009 (Stand 01.07.2016)
+vom 28.04.2009 (Stand 01.05.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -112,7 +112,7 @@ beschliesst:
 
 ### § 7a Betriebliche Voraussetzungen <a id="art-7a"></a>
 
-<sup>1</sup> Die Bewilligungsinhaberinnen und -inhaber müssen über die Einrichtungen verfügen, die nach den geltenden Grundsätzen ihres Berufs für die Erbringung ihrer Leistungen erforderlich sind. Vorbehalten bleiben die Bestimmungen der Heilmittelverordnung vom 28. April 2009 über die Einrichtung von Apotheken.
+<sup>1</sup> Die Bewilligungsinhaberinnen und -inhaber müssen über das Personal und die Einrichtungen verfügen, die nach den geltenden Grundsätzen ihres Berufs für die Erbringung ihrer Leistungen erforderlich sind. Vorbehalten bleiben die Bestimmungen der Heilmittelverordnung vom 28. April 2009 über die Einrichtung von Apotheken.
 
 ### § 8 Aufzeichnungspflicht <a id="art-8"></a>
 
@@ -147,6 +147,8 @@ beschliesst:
 
 <sup>1</sup> Ärztinnen und Ärzte diagnostizieren und behandeln Krankheiten, Verletzungen und sonstige Störungen der psychischen und physischen Gesundheit von Menschen und beugen ihnen vor.
 
+<sup>2</sup> Sie dürfen Tätigkeiten an unter ihrer fachlichen Aufsicht tätige medizinische Praxisassistentinnen und -assistenten delegieren, soweit diese durch die abgeschlossene Berufsausbildung mit eidgenössischem Fähigkeitsausweis und allfällige ergänzende Sachkundenachweise dazu befähigt sind. Die Delegation hat patientenspezifisch mündlich oder schriftlich zu erfolgen, soweit die delegierte Tätigkeit nicht aus der Patientendokumentation ersichtlich ist. Die Erhebung von Befunden nach strukturierten und standardisierten Praxisvorgehensweisen ist delegierbar. Die Diagnose- und die Indikationsstellung sind in keinem Fall delegierbar.
+
 ### § 12 Zahnärztinnen und -ärzte <a id="art-12"></a>
 
 <sup>1</sup> Zahnärztinnen und -ärzte diagnostizieren und behandeln Krankheiten und Anomalien der Zähne, des Kiefers sowie der Mundhöhle und beugen ihnen vor.
@@ -175,6 +177,8 @@ beschliesst:
 - c. Arzneimittel für den eigenen Bedarf nach Formula magistralis und Formula officinalis sowie nach eigener Formel herzustellen; vorbehalten bleiben die Bewilligungen für die Herstellung und den Grosshandel gemäss der Heilmittelgesetzgebung des Bundes,
 - d. unter Einhaltung der Vorschriften der Chemikaliengesetzgebung mit Chemikalien umzugehen,
 - e. Blutentnahmen kapillar sowie klinisch-chemische und mikroskopische Untersuchungen durchzuführen, sofern ihre Fachkenntnisse sie dazu befähigen.
+
+<sup>1<sup>bis</sup></sup> Apothekerinnen und Apotheker, die über den Fähigkeitsausweis FPH «Impfen und Blutentnahme» verfügen und die damit verbundene Fortbildung nachweisen können, dürfen ohne ärztliche Verschreibung Personen über 16 Jahre, die kein besonderes Impfrisiko aufweisen, gemäss dem aktuellen schweizerischen Impfplan impfen. Folgeimpfungen dürfen mit Ausnahme der Impfungen gegen Grippe und gegen Frühsommer-Meningoenzephalitis (FSME) nur vorgenommen werden, wenn die erste Impfung durch einen Arzt oder eine Ärztin erfolgt ist. Die Impfungen sind in einer dafür geeigneten Räumlichkeit einer Apotheke durchzuführen, welche über eine Notfallausrüstung verfügt.
 
 <sup>2</sup> Apothekerinnen oder Apothekern, die eine Spitalapotheke leiten, ist der freie Publikumsverkauf untersagt. Im Übrigen haben sie die Befugnisse gemäss Absatz 1.
 

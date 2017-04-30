@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [805](805%20Medizinalberufeverordnung%20%28MbV%29.md) | Medizinalberufeverordnung | MbV | 1995-07-01 | 2016-07-01 ([LU 2016-20](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2058/pdf_file)) |
+| [805](805%20Medizinalberufeverordnung%20%28MbV%29.md) | Medizinalberufeverordnung | MbV | 1995-07-01 | 2017-05-01 ([LU 2017-054](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2166/pdf_file)) |
 | [806](806%20Gesundheitsberufeverordnung%20%28GbV%29.md) | Gesundheitsberufeverordnung | GbV | 2005-01-01 | 2016-01-01 ([LU 2015-96](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2033/pdf_file)) |
 | [806a](806a%20Psychotherapeutenverordnung.md) | Psychotherapeutenverordnung |  | 2009-01-01 | 2015-01-01 ([LU 2014-67](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1369/pdf_file)) |
 | [806b](806b%20Verordnung%20%C3%BCber%20nicht%20bewilligungspflichtige%20T%C3%A4tigkeiten%20im%20Gesundheitswesen%20%28NBTV%29.md) | Verordnung über nicht bewilligungspflichtige Tätigkeiten im Gesundheitswesen | NBTV | 2009-01-01 | 2015-01-01 ([LU 2014-67](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1369/pdf_file)) |
