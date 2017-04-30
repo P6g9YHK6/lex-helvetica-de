@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [651.100](651.100%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2005-08-01 | 2017-01-01 ([AG 2017/4-04](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1061/pdf_file)) |
+| [651.100](651.100%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2005-08-01 | 2017-05-01 ([AG 2017/9-02](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1114/pdf_file)) |
 | [651.110](651.110%20Dekret%20%C3%BCber%20die%20M%C3%B6glichkeit%20von%20Steuererleichterungen.md) | Dekret über die Möglichkeit von Steuererleichterungen |  | 2001-01-01 | 2009-01-01 |
 | [651.111](651.111%20Verordnung%20zum%20Steuergesetz%20%28StGV%29.md) | Verordnung zum Steuergesetz | StGV | 2005-09-01 | 2016-01-01 ([AG 2018/7-10](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1208/pdf_file)) |
 | [651.140](651.140%20Dekret%20%C3%BCber%20die%20Anpassung%20der%20Eigenmietwerte%20per%201.%20Januar%202016.md) | Dekret über die Anpassung der Eigenmietwerte per 1. Januar 2016 |  | 2016-01-01 | 2016-01-01 |
