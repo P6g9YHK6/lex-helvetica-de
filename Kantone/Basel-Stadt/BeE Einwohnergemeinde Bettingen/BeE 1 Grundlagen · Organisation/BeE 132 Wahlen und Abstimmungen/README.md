@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [BeE 132.100](BeE%20132.100%20Ordnung%20%C3%BCber%20Wahlen%20und%20Abstimmungen%20der%20Einwohnergemeinde%20Bettingen.md) | Ordnung über Wahlen und Abstimmungen der Einwohnergemeinde Bettingen |  | 1997-01-01 | 1997-01-01 |
+| [BeE 132.100](BeE%20132.100%20Ordnung%20%C3%BCber%20Wahlen%20und%20Abstimmungen%20der%20Einwohnergemeinde%20Bettingen.md) | Ordnung über Wahlen und Abstimmungen der Einwohnergemeinde Bettingen |  | 1997-01-01 | 2017-05-01 ([BS 2017-003](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/291/pdf_file)) |
 | [BeE 132.110](BeE%20132.110%20Reglement%20%C3%BCber%20die%20%C3%96ffnungszeiten%20der%20Wahllokale.md) | Reglement über die Öffnungszeiten der Wahllokale |  | 2008-01-01 | 2008-01-01 |
