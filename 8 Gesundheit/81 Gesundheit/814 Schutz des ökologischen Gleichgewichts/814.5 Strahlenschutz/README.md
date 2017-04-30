@@ -14,7 +14,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [814.50](814.50%20Strahlenschutzgesetz%20%28StSG%29.md) | Strahlenschutzgesetz vom 22. März 1991 (StSG) | StSG | 1994-10-01 | 2007-01-01 ([AS 2006 3459](https://fedlex.data.admin.ch/eli/oc/2006/549)) |
+| [814.50](814.50%20Strahlenschutzgesetz%20%28StSG%29.md) | Strahlenschutzgesetz vom 22. März 1991 (StSG) | StSG | 1994-10-01 | 2017-05-01 ([AS 2004 4719](https://fedlex.data.admin.ch/eli/oc/2004/723)) |
 | [814.501](814.501%20Strahlenschutzverordnung%20%28StSV%29%20%281994%29.md) | Strahlenschutzverordnung vom 22. Juni 1994 (StSV) | StSV | 1994-10-01 | 2014-01-01 ([AS 2000 2894](https://fedlex.data.admin.ch/eli/oc/2000/504)) |
 | [814.501.261](814.501.261%20Verordnung%20%C3%BCber%20die%20Ausbildungen%20und%20die%20erlaubten%20T%C3%A4tigkeiten%E2%80%A6%20%28Strahlenschutz-Ausbildungsverordnung%29%20%281998%29.md) | Verordnung vom 15. September 1998 über die Ausbildungen und die erlaubten Tätigkeiten im Strahlenschutz (Strahlenschutz-Ausbildungsverordnung) |  | 1999-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [814.501.43](814.501.43%20Verordnung%20%C3%BCber%20die%20Personendosimetrie%20%28Dosimetrieverordnung%29%20%281999%29.md) | Verordnung vom 7. Oktober 1999 über die Personendosimetrie (Dosimetrieverordnung) |  | 2000-01-01 | 2008-01-01 ([AS 2007 5699](https://fedlex.data.admin.ch/eli/oc/2007/780)) |
