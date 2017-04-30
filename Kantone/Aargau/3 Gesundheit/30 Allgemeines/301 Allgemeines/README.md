@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [301.100](301.100%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 2006-01-01 | 2016-01-01 ([AG 2017/9-09](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1121/pdf_file)) |
-| [301.111](301.111%20Verordnung%20zum%20Gesundheitsgesetz%20%28GesV%29.md) | Verordnung zum Gesundheitsgesetz | GesV | 2010-01-01 | 2017-01-01 ([AG 2017/4-06](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1063/pdf_file)) |
+| [301.111](301.111%20Verordnung%20zum%20Gesundheitsgesetz%20%28GesV%29.md) | Verordnung zum Gesundheitsgesetz | GesV | 2010-01-01 | 2017-05-01 ([AG 2017/8-03](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1109/pdf_file)) |
 | [301.151](301.151%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20in%20den%20Bereichen%20Gesundheit%2C%20Soziales%20und%20Zivilschutz%20%28GebV%20GSZ%29.md) | Verordnung über die Gebühren in den Bereichen Gesundheit, Soziales und Zivilschutz | GebV GSZ | 2006-01-01 | 2017-01-01 |
 | [301.170](301.170%20Vereinbarung%20%C3%BCber%20die%20Einsetzung%20einer%20gemeinsamen%20Ethikkommission%20Nordwest-%20und%20Zentralschweiz.md) | Vereinbarung über die Einsetzung einer gemeinsamen Ethikkommission Nordwest- und Zentralschweiz | Vereinbarung Ethikkommission Nordwest- und Zentralschweiz - EKNZ | 2014-01-01 | 2014-01-01 ([AG 2013/7-12](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/540/pdf_file)) |
 | [301.200](301.200%20Pflegegesetz%20%28PflG%29.md) | Pflegegesetz | PflG | 2008-01-01 | 2016-01-01 ([AG 2018/7-04](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1202/pdf_file)) |
