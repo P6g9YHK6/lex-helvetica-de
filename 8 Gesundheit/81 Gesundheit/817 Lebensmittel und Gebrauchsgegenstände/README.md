@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
+![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
 
 ## Erlasse
 
@@ -31,6 +31,7 @@
 | [817.022.2](817.022.2%20Verordnung%20des%20EDI%20%C3%BCber%20neuartige%20Lebensmittel.md) | Verordnung des EDI vom 16. Dezember 2016 über neuartige Lebensmittel |  | 2017-05-01 | 2017-05-01 ([AS 2017 1457](https://fedlex.data.admin.ch/eli/oc/2017/159)) |
 | [817.022.31](817.022.31%20Verordnung%20des%20EDI%20%C3%BCber%20die%20zul%C3%A4ssigen%20Zusatzstoffe%20in%20Lebensmitteln%20%28Zusatzstoffverordnung%2C%20ZuV%29.md) | Verordnung des EDI vom 25. November 2013 über die zulässigen Zusatzstoffe in Lebensmitteln (Zusatzstoffverordnung, ZuV) | ZuV | 2014-01-01 | 2017-05-01 ([AS 2017 1465](https://fedlex.data.admin.ch/eli/oc/2017/160)) |
 | [817.022.32](817.022.32%20Verordnung%20des%20EDI%20%C3%BCber%20den%20Zusatz%20von%20Vitaminen%2C%20Mineralstoffen%20und%20sonstigen%20Stoffen%E2%80%A6%20%28VZVM%29.md) | Verordnung des EDI vom 16. Dezember 2016 über den Zusatz von Vitaminen, Mineralstoffen und sonstigen Stoffen in Lebensmitteln (VZVM) | VZVM | 2017-05-01 | 2017-05-01 ([AS 2017 1495](https://fedlex.data.admin.ch/eli/oc/2017/161)) |
+| [817.022.42](817.022.42%20Verordnung%20des%20EDI%20%C3%BCber%20technologische%20Verfahren%20sowie%20technische%20Hilfsstoffe%20zur%20Behandlung%E2%80%A6%20%28VtVtH%29.md) | Verordnung des EDI vom 16. Dezember 2016 über technologische Verfahren sowie technische Hilfsstoffe zur Behandlung von Lebensmitteln (VtVtH) | VtVtH | 2017-05-01 | 2017-05-01 ([AS 2017 1511](https://fedlex.data.admin.ch/eli/oc/2017/162)) |
 | [817.022.51](817.022.51%20Verordnung%20des%20EDI%20%C3%BCber%20gentechnisch%20ver%C3%A4nderte%20Lebensmittel%20%28VGVL%29%20%282005%29.md) | Verordnung des EDI vom 23. November 2005 über gentechnisch veränderte Lebensmittel (VGVL) | VGVL | 2006-01-01 | 2016-11-15 ([AS 2016 3685](https://fedlex.data.admin.ch/eli/oc/2016/618)) |
 | [817.023.11](817.023.11%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Sicherheit%20von%20Spielzeug%20%28Spielzeugverordnung%2C%20VSS%29.md) | Verordnung des EDI vom 15. August 2012 über die Sicherheit von Spielzeug (Spielzeugverordnung, VSS) | VSS | 2012-10-01 | 2015-12-22 ([AS 2015 5923](https://fedlex.data.admin.ch/eli/oc/2015/905)) |
 | [817.023.21](817.023.21%20Verordnung%20des%20EDI%20%C3%BCber%20Bedarfsgegenst%C3%A4nde%20%282005%29.md) | Verordnung des EDI vom 23. November 2005 über Bedarfsgegenstände |  | 2006-01-01 | 2013-04-01 ([AS 2013 899](https://fedlex.data.admin.ch/eli/oc/2013/181)) |
