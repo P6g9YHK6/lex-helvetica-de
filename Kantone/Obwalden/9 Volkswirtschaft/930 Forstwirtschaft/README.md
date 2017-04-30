@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [930.318](930.318%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20das%20Waldfeststellungsverfahren.md) | Ausführungsbestimmungen über das Waldfeststellungsverfahren |  | 2017-05-01 | 2017-05-01 ([OW OGS 2017, 017 - ABl 2017, 598](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4130/pdf_file)) |
 | [930.321](930.321%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20das%20Befahren%20von%20Waldstrassen%20und%20-wegen.md) | Ausführungsbestimmungen über das Befahren von Waldstrassen und -wegen |  | 2017-05-01 | 2017-05-01 ([OW OGS 2017, 018 - ABl 2017, 601](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4131/pdf_file)) |
 | [930.324](930.324%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20forstliche%20Planung%20und%20Bewirtschaftung.md) | Ausführungsbestimmungen über die forstliche Planung und Bewirtschaftung |  | 2017-05-01 | 2017-05-01 ([OW OGS 2017, 019 - ABl 2017, 606](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4132/pdf_file)) |
+| [930.327](930.327%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Finanzierung%20im%20Forstbereich.md) | Ausführungsbestimmungen über die Finanzierung im Forstbereich |  | 2017-05-01 | 2017-05-01 ([OW OGS 2017, 020 - ABl 2017, 608](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4133/pdf_file)) |
