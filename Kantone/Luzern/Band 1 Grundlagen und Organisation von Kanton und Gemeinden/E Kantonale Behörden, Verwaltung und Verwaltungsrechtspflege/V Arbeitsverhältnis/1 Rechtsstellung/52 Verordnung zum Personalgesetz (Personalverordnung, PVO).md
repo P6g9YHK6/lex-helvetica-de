@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2017-01-01"
+version_date: "2017-05-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalverordnung, PVO)
 
-vom 24.09.2002 (Stand 01.01.2017)
+vom 24.09.2002 (Stand 01.05.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -451,7 +451,7 @@ beschliesst:
 
 <sup>5</sup> Der Bezug des Mutterschaftsurlaubs kürzt den Ferienanspruch nicht.
 
-<sup>6</sup> Schiebt die Angestellte den Anspruch auf die Mutterschaftsentschädigung gemäss Erwerbsersatzgesetz vom 25. September 1952[^art_44-1] zufolge längeren Spitalaufenthalts des Neugeborenen auf, wird der besoldete Urlaub unterbrochen, und es wird für die betreffende Zeit unbesoldeter Urlaub gewährt.
+<sup>6</sup> Schiebt die Angestellte den Anspruch auf die Mutterschaftsentschädigung gemäss Erwerbsersatzgesetz vom 25. September 1952[^art_44-1] zufolge längeren Spitalaufenthalts des Neugeborenen auf, wird der besoldete Urlaub unterbrochen.
 
 <sup>7</sup> Soweit nichts Abweichendes geregelt ist, gilt für die Anrechnung und Abtretung der Mutterschaftsentschädigung gemäss Erwerbsersatzgesetz § 33 dieser Verordnung.
 
@@ -916,8 +916,8 @@ G 2002 342
 
 ## Anhänge
 
-- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 3)](https://srl.lu.ch/api/annex_document_dictionaries/483)
-- [Anhang 2: Entlastungen an kantonalen Schulen (§ 80)](https://srl.lu.ch/api/annex_document_dictionaries/484)
+- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 3)](https://srl.lu.ch/api/annex_document_dictionaries/856)
+- [Anhang 2: Entlastungen an kantonalen Schulen (§ 80)](https://srl.lu.ch/api/annex_document_dictionaries/857)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -975,3 +975,4 @@ G 2002 342
 | 05.07.2016 | 01.08.2016 | § 4 Abs. 1, f. | geändert | G 2016 118 |
 | 05.07.2016 | 01.08.2016 | § 4 Abs. 1, g. | eingefügt | G 2016 118 |
 | 05.07.2016 | 01.08.2016 | § 8b | eingefügt | G 2016 118 |
+| 04.04.2017 | 01.05.2017 | § 44 Abs. 6 | geändert | G 2017-053 |
