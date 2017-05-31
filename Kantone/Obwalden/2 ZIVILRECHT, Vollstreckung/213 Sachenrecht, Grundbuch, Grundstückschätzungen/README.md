@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -12,10 +12,7 @@
 | [213.111](213.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Festlegung%20von%20Gebieten%20mit%20dauernden%20Bodenverschiebungen.md) | Ausführungsbestimmungen über die Festlegung von Gebieten mit dauernden Bodenverschiebungen |  | 2015-01-01 | 2015-01-01 ([OW OGS 2014, 059 - ABl 2014, 2213](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3953/pdf_file)) |
 | [213.31](213.31%20Verordnung%20betreffend%20die%20Viehverpf%C3%A4ndung.md) | Verordnung betreffend die Viehverpfändung |  | 1986-01-01 | 2011-01-01 ([OW OGS 2010, 033 - ABl 2010, 1030](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/527/pdf_file)) |
 | [213.410](213.410%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20das%20Grundbuch%20%28AB%20GB%29.md) | Ausführungsbestimmungen über das Grundbuch | AB GB | 2005-03-01 | 2017-06-01 ([OW OGS 2017, 028 - ABl 2017, 848](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4141/pdf_file)) |
-| [213.411](213.411%20Stichwortverzeichnis%20der%20Dienstbarkeiten%2C%20Grundlasten%2C%20Vormerkungen%20und%20Anmerkungen%E2%80%A6.md) | Stichwortverzeichnis der Dienstbarkeiten, Grundlasten, Vormerkungen und Anmerkungen mit Erläuterungen |  | 1986-12-09 | 2011-01-01 |
 | [213.412](213.412%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20Zugriff%20auf%20Daten%20des%20EDV-Grundbuchs.md) | Ausführungsbestimmungen über den Zugriff auf Daten des EDV-Grundbuchs |  | 2003-06-01 | 2017-06-01 ([OW OGS 2017, 028 - ABl 2017, 848](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4141/pdf_file)) |
-| [213.413](213.413%20Weisungen%20%C3%BCber%20die%20Errichtung%20und%20die%20Anmeldung%20von%20Schuldbriefen.md) | Weisungen über die Errichtung und die Anmeldung von Schuldbriefen |  | 2007-01-01 | 2007-01-01 |
-| [213.414](213.414%20Ausf%C3%BChrungsbestimmungen%20zur%20Einf%C3%BChrung%20des%20neuen%20Immobiliarsachen-%20und%20Grundbuchrechts%E2%80%A6.md) | Ausführungsbestimmungen zur Einführung des neuen Immobiliarsachen- und Grundbuchrechts des Schweizerischen Zivilgesetzbuches |  | 2013-04-01 | 2013-04-01 |
 | [213.51](213.51%20Verordnung%20%C3%BCber%20die%20Bereinigung%20der%20dinglichen%20Rechte%20und%20die%20Einf%C3%BChrung%E2%80%A6%20%28Bereinigungsverordnung%29.md) | Verordnung über die Bereinigung der dinglichen Rechte und die Einführung des eidgenössischen Grundbuches | Bereinigungsverordnung | 1998-01-01 | 2017-06-01 ([OW OGS 2016, 080 - ABl 2016, 2084](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4106/pdf_file)) |
 | [213.61](213.61%20Verordnung%20%C3%BCber%20die%20Grundbuchgeb%C3%BChren%20%28Grundbuchgeb%C3%BChrentarif%29.md) | Verordnung über die Grundbuchgebühren | Grundbuchgebührentarif | 2005-03-01 | 2017-06-01 ([OW OGS 2016, 079 - ABl 2016, 2071](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4105/pdf_file)) |
 | [213.611](213.611%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Rechnungsf%C3%BChrung%20und%20Rechnungsstellung%20bez%C3%BCglich%20der%20Beurkundungs%E2%80%A6.md) | Ausführungsbestimmungen über die Rechnungsführung und Rechnungsstellung bezüglich der Beurkundungs-, Grundbuch- und Schatzungsgebühren |  | 1981-05-26 | 1981-05-26 ([OW OGS 1983, 013 - LB XVIII, 038](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/2116/pdf_file)) |
