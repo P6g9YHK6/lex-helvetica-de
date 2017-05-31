@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [331.11](331.11%20Gesetz%20%C3%BCber%20den%20Justizvollzug%20%28JUVG%29.md) | Gesetz über den Justizvollzug | JUVG | 1992-03-01 | 2014-07-01 |
-| [331.12](331.12%20Verordnung%20%C3%BCber%20den%20Justizvollzug%20%28JUVV%29.md) | Verordnung über den Justizvollzug | JUVV | 1996-01-01 | 2014-07-01 |
+| [331.12](331.12%20Verordnung%20%C3%BCber%20den%20Justizvollzug%20%28JUVV%29.md) | Verordnung über den Justizvollzug | JUVV | 1996-01-01 | 2017-06-01 ([SO GS 2017, 11](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1156/pdf_file)) |
 | [331.155](331.155%20K%C3%BCndigung%20des%20Konkordates%20%C3%BCber%20die%20Kosten%20des%20Strafvollzuges%20%28Vollzugskostenkonkordat%29.md) | Kündigung des Konkordates über die Kosten des Strafvollzuges vom 23. Juni 1944 | Vollzugskostenkonkordat | 1993-01-01 | 1993-01-01 |
 | [331.16](331.16%20Hausordnung%20f%C3%BCr%20die%20Justizvollzugsanstalt%20des%20Kantons%20Solothurn%20%28HO%20JVA%29.md) | Hausordnung für die Justizvollzugsanstalt des Kantons Solothurn | HO JVA | 1992-03-01 | 2014-07-01 ([SO GS 2014, 9](https://bgs.so.ch/api/de/change_documents/file_dictionaries/979/pdf_file)) |
 | [331.17](331.17%20Hausordnung%20f%C3%BCr%20die%20Gef%C3%A4ngnisse%20des%20Kantons%20Solothurn%20%28HO%20G%29.md) | Hausordnung für die Gefängnisse des Kantons Solothurn | HO G | 1992-03-01 | 2014-07-01 ([SO GS 2014, 10](https://bgs.so.ch/api/de/change_documents/file_dictionaries/980/pdf_file)) |
