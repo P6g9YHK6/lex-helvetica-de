@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [951](951%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="951%20Allgemeine%20Bestimmungen/951.3%20Interkantonale%20Vereinbarung%20zum%20Abbau%20technischer%20Handelshemmnisse%20%28IVTH%29.md">951.3</a> Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse</details> |
-| [955](955%20Dienstleistungsgewerbe/) | Dienstleistungsgewerbe | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="955%20Dienstleistungsgewerbe/955.1%20Gastgewerbe%20und%20Handel%20mit%20geistigen%20Getr%C3%A4nken/">955.1</a> Gastgewerbe und Handel mit geistigen Getränken (3)<br>📂 <a href="955%20Dienstleistungsgewerbe/955.2%20Fremdenverkehr%2C%20Tourismus/">955.2</a> Fremdenverkehr, Tourismus (1)<br>📂 <a href="955%20Dienstleistungsgewerbe/955.3%20Lotterien%2C%20Spiele%2C%20Wetten/">955.3</a> Lotterien, Spiele, Wetten (11)<br>📂 <a href="955%20Dienstleistungsgewerbe/955.5%20Konsumkredit/">955.5</a> Konsumkredit (1)</details> |
+| [955](955%20Dienstleistungsgewerbe/) | Dienstleistungsgewerbe | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="955%20Dienstleistungsgewerbe/955.1%20Gastgewerbe%20und%20Handel%20mit%20geistigen%20Getr%C3%A4nken/">955.1</a> Gastgewerbe und Handel mit geistigen Getränken (3)<br>📂 <a href="955%20Dienstleistungsgewerbe/955.2%20Fremdenverkehr%2C%20Tourismus/">955.2</a> Fremdenverkehr, Tourismus (2)<br>📂 <a href="955%20Dienstleistungsgewerbe/955.3%20Lotterien%2C%20Spiele%2C%20Wetten/">955.3</a> Lotterien, Spiele, Wetten (11)<br>📂 <a href="955%20Dienstleistungsgewerbe/955.5%20Konsumkredit/">955.5</a> Konsumkredit (1)</details> |
 | [956](956%20Handel/) | Handel | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="956%20Handel/956.1%20Mass%20und%20Gewicht/">956.1</a> Mass und Gewicht (2)<br>📂 <a href="956%20Handel/956.3%20Aus%C3%BCbung%20des%20Handels/">956.3</a> Ausübung des Handels (2)</details> |
