@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [531.215](531.215%20Obligatorische%20Pflichtlagerhaltung/) | Obligatorische Pflichtlagerhaltung | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="531.215%20Obligatorische%20Pflichtlagerhaltung/531.215.1%20Lebens-%20und%20Futtermittel/">531.215.1</a> Lebens- und Futtermittel (5)<br>📂 <a href="531.215%20Obligatorische%20Pflichtlagerhaltung/531.215.2%20D%C3%BCngemittel/">531.215.2</a> Düngemittel (1)<br>📂 <a href="531.215%20Obligatorische%20Pflichtlagerhaltung/531.215.3%20Arzneimittel/">531.215.3</a> Arzneimittel (1)<br>📂 <a href="531.215%20Obligatorische%20Pflichtlagerhaltung/531.215.4%20Treib-%20und%20Brennstoffe/">531.215.4</a> Treib- und Brennstoffe (2)</details> |
+| [531.215](531.215%20Obligatorische%20Pflichtlagerhaltung/) | Obligatorische Pflichtlagerhaltung | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="531.215%20Obligatorische%20Pflichtlagerhaltung/531.215.1%20Lebens-%20und%20Futtermittel/">531.215.1</a> Lebens- und Futtermittel (1)<br>📂 <a href="531.215%20Obligatorische%20Pflichtlagerhaltung/531.215.2%20D%C3%BCngemittel/">531.215.2</a> Düngemittel (1)<br>📂 <a href="531.215%20Obligatorische%20Pflichtlagerhaltung/531.215.3%20Arzneimittel/">531.215.3</a> Arzneimittel (1)<br>📂 <a href="531.215%20Obligatorische%20Pflichtlagerhaltung/531.215.4%20Treib-%20und%20Brennstoffe/">531.215.4</a> Treib- und Brennstoffe (2)</details> |
 
 ## Erlasse
 
