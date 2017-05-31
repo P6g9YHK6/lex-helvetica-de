@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [122.218](122.218%20Verordnung%20%C3%BCber%20die%20Delegation%20der%20Unterschriftsberechtigung%20in%20den%20Departementen.md) | Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen |  | 1998-03-01 | 2017-01-01 ([SO GS 2016, 30](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1134/pdf_file)) |
+| [122.218](122.218%20Verordnung%20%C3%BCber%20die%20Delegation%20der%20Unterschriftsberechtigung%20in%20den%20Departementen.md) | Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen |  | 1998-03-01 | 2017-06-01 ([SO GS 2017, 11](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1156/pdf_file)) |
