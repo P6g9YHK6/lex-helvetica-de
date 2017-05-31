@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
+![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [321.11](321.11%20Verordnung%20%C3%BCber%20die%20medizinische%20und%20betriebliche%20Organisation%E2%80%A6%20%28Spitalorganisationsverordnung%29.md) | Verordnung über die medizinische und betriebliche Organisation der kantonalen Spitäler, psychiatrischen Kliniken und des Zentrums für Labormedizin | Spitalorganisationsverordnung | 2003-01-01 | 2013-01-01 |
 | [321.21](321.21%20Grossratsbeschluss%20%C3%BCber%20die%20%C3%9Cbernahme%20des%20Gemeindespitals%20Rorschach%20durch%20den%20Staat.md) | Grossratsbeschluss über die Übernahme des Gemeindespitals Rorschach durch den Staat |  | 1989-01-01 | 1989-01-01 |
 | [321.22](321.22%20Grossratsbeschluss%20%C3%BCber%20die%20%C3%9Cbernahme%20des%20Gemeindespitals%20Altst%C3%A4tten%20durch%20den%20Staat.md) | Grossratsbeschluss über die Übernahme des Gemeindespitals Altstätten durch den Staat |  | 1991-01-01 | 1991-01-01 |
 | [321.24](321.24%20Grossratsbeschluss%20%C3%BCber%20die%20%C3%9Cbernahme%20des%20Gemeindespitals%20Flawil%20durch%20den%20Staat.md) | Grossratsbeschluss über die Übernahme des Gemeindespitals Flawil durch den Staat |  | 1987-01-01 | 1987-01-01 |
