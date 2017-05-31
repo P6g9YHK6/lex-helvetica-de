@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [822.11](822.11%20Bundesgesetz%20%C3%BCber%20die%20Arbeit%20in%20Industrie%2C%20Gewerbe%20und%20Handel%20%28Arbeitsgesetz%2C%20ArG%29.md) | Bundesgesetz vom 13. März 1964 über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG) | ArG | 1966-02-01 | 2013-12-01 ([AS 2013 4081](https://fedlex.data.admin.ch/eli/oc/2013/746)) |
 | [822.111](822.111%20Verordnung%201%20zum%20Arbeitsgesetz%20%28ArGV%201%29.md) | Verordnung 1 vom 10. Mai 2000 zum Arbeitsgesetz (ArGV 1) | ArGV 1 | 2000-08-01 | 2016-01-01 ([AS 2015 4809](https://fedlex.data.admin.ch/eli/oc/2015/787)) |
-| [822.111.1](822.111.1%20Verf%C3%BCgung%20Nr.%201%20des%20WBF%20zum%20Arbeitsgesetz%20%28Internationale%20Organisationen%29.md) | Verfügung Nr. 1 des WBF vom 3. März 1967 zum Arbeitsgesetz (Internationale Organisationen) |  | 1967-03-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [822.111.52](822.111.52%20Verordnung%20des%20WBF%20%C3%BCber%20gef%C3%A4hrliche%20und%20beschwerliche%20Arbeiten%20bei%E2%80%A6%20%28Mutterschutzverordnung%29.md) | Verordnung des WBF vom 20. März 2001 über gefährliche und beschwerliche Arbeiten bei Schwangerschaft und Mutterschaft (Mutterschutzverordnung) |  | 2001-04-01 | 2015-07-01 ([AS 2015 2299](https://fedlex.data.admin.ch/eli/oc/2015/427)) |
 | [822.112](822.112%20Verordnung%202%20zum%20Arbeitsgesetz%20%28ArGV%202%29%20%28Sonderbestimmungen%20f%C3%BCr%20bestimmte%20Gruppen%20von%20Betrieben%E2%80%A6.md) | Verordnung 2 vom 10. Mai 2000 zum Arbeitsgesetz (ArGV 2) (Sonderbestimmungen für bestimmte Gruppen von Betrieben oder Arbeitnehmern und Arbeitnehmerinnen) | ArGV 2 | 2000-08-01 | 2016-09-01 ([AS 2016 2949](https://fedlex.data.admin.ch/eli/oc/2016/490)) |
 | [822.112.1](822.112.1%20Verordnung%20des%20WBF%20zur%20Bezeichnung%20der%20Bahnh%C3%B6fe%20und%20Flugh%C3%A4fen%20gem%C3%A4ss%20Artikel%2026a%20Absatz%202%E2%80%A6.md) | Verordnung des WBF vom 16. Juni 2006 zur Bezeichnung der Bahnhöfe und Flughäfen gemäss Artikel 26<i>a</i> Absatz 2 der Verordnung 2 zum Arbeitsgesetz |  | 2006-07-01 | 2013-05-01 ([AS 2013 817](https://fedlex.data.admin.ch/eli/oc/2013/168)) |
