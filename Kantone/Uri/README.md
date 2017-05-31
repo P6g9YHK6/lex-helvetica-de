@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 335](https://img.shields.io/badge/Erlasse-335-A3261F)
+![Erlasse: 336](https://img.shields.io/badge/Erlasse-336-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [1](1%20Staat/) | Staat - Volk | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/1.1%20Verfassung/">1.1</a> Verfassung (2)<br>📂 <a href="1%20Staat/1.4%20Volk/">1.4</a> Volk (8)</details> |
+| [1](1%20Staat/) | Staat - Volk | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/1.1%20Verfassung/">1.1</a> Verfassung (3)<br>📂 <a href="1%20Staat/1.4%20Volk/">1.4</a> Volk (8)</details> |
 | [2](2%20Politische%20Rechte/) | Politische Rechte - Behörden | <details><summary>27 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Politische%20Rechte/2.1%20Politische%20Rechte/">2.1</a> Politische Rechte (3)<br>📂 <a href="2%20Politische%20Rechte/2.2%20Beh%C3%B6rden%20-%20allgemeine%20Bestimmungen/">2.2</a> Behörden: allgemeine Bestimmungen (8)<br>📂 <a href="2%20Politische%20Rechte/2.3%20Beh%C3%B6rden%20-%20im%20Einzelnen/">2.3</a> Behörden: im Einzelnen (12)<br>📂 <a href="2%20Politische%20Rechte/2.4%20Angestellte/">2.4</a> Angestellte (4)</details> |
 | [3](3%20Allgemeine%20Funktionen%20im%20Gemeinwesen/) | Allgemeine Funktionen im Gemeinwesen | <details><summary>46 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Allgemeine%20Funktionen%20im%20Gemeinwesen/3.1%20Amtliche%20Ver%C3%B6ffentlichungen/">3.1</a> Amtliche Veröffentlichungen (1)<br>📂 <a href="3%20Allgemeine%20Funktionen%20im%20Gemeinwesen/3.2%20Finanzen/">3.2</a> Finanzen (17)<br>📂 <a href="3%20Allgemeine%20Funktionen%20im%20Gemeinwesen/3.3%20%C3%96ffentliche%20Unternehmung/">3.3</a> Öffentliche Unternehmung (5)<br>📂 <a href="3%20Allgemeine%20Funktionen%20im%20Gemeinwesen/3.6%20Landesverteidigung/">3.6</a> Landesverteidigung (6)<br>📂 <a href="3%20Allgemeine%20Funktionen%20im%20Gemeinwesen/3.8%20Polizei%2C%20polizeiliche%20Zusammenarbeit/">3.8</a> Polizei, polizeiliche Zusammenarbeit (9)<br>📂 <a href="3%20Allgemeine%20Funktionen%20im%20Gemeinwesen/3.9%20Strafrecht%2C%20Strafprozess%2C%20Strafvollzug/">3.9</a> Strafrecht, Strafprozess, Strafvollzug (8)</details> |
 | [9](9%20Privatrecht/) | Privatrecht - Zivilprozess - Vollstreckung | <details><summary>27 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Privatrecht/9.2%20Grundlagen%20der%20Zivilrechtspflege/">9.2</a> Grundlagen der Zivilrechtspflege (12)<br>📂 <a href="9%20Privatrecht/9.3%20Zivilrecht/">9.3</a> Zivilrecht (11)<br>📂 <a href="9%20Privatrecht/9.4%20Obligationenrecht/">9.4</a> Obligationenrecht (2)<br>📂 <a href="9%20Privatrecht/9.5%20Spezialprivatrecht/">9.5</a> Spezialprivatrecht (2)</details> |
