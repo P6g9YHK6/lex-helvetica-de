@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV A/21/1"
 title: "Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-A.21.1"
-version_date: "2016-11-17"
+version_date: "2017-06-01"
 type: "Anderes"
 adopted: "1991-01-24"
 in_force_since: "2002-05-30"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus
 
-Vom 24.01.1991 (Stand 17.11.2016)
+Vom 24.01.1991 (Stand 01.06.2017)
 
 (Beschlossen an der ausserordentlichen Synode vom 24. Januar 1991)
 
@@ -1006,7 +1006,7 @@ Vom 24.01.1991 (Stand 17.11.2016)
 - c. Sozialdiakon und -diakonin;
 - d. Fachlehrpersonen für den kirchlichen Religionsunterricht;
 - e. Sozialarbeiter und Sozialarbeiterin;
-- f. Organist und Organistin;
+- f. Kirchenmusiker und Kirchenmusikerinnen;
 - g. Sigrist und Sigristin;
 - h. andere, z. B. Jugendarbeiter und Jugendarbeiterin.
 
@@ -1264,21 +1264,25 @@ Vom 24.01.1991 (Stand 17.11.2016)
 
 #### 1.7.5. Organistendienst
 
-##### Art. 187 Orgeldienst <a id="art-187"></a>
+##### Art. 187 Kirchenmusik <a id="art-187"></a>
 
-<sup>1</sup> Für den Orgeldienst wählt jede Kirchgemeinde einen Organisten oder eine Organistin. Der Orgeldienst kann auch aufgeteilt werden.
+<sup>1</sup> Für die Kirchenmusik stellt jede Kirchgemeinde eine qualifizierte Person an. Die Anstellung kann auch aufgeteilt werden.
 
 ##### Art. 188 Auftrag <a id="art-188"></a>
 
-<sup>1</sup> Der Organist oder die Organistin ist für die Pflege des Gemeindegesangs und die liturgische Gestaltung des Gottesdienstes mitverantwortlich. In Zusammenarbeit mit Pfarramt und Kirchenrat fördern sie musikalische Veranstaltungen in der Kirchgemeinde.
+<sup>1</sup> Der Kirchenmusiker oder die Kirchenmusikerin ist für die Musik, den Gemeindegesang und die liturgische Gestaltung des Gottesdienstes mitverantwortlich. In Zusammenarbeit mit Pfarramt und Kirchenrat werden die musikalischen Veranstaltungen in der Kirchgemeinde gefördert.
 
-##### Art. 189 Chor- und Kantoreileitung <a id="art-189"></a>
+##### Art. 189 Pflichtenheft, Besoldung und Pensionskasse <a id="art-189"></a>
 
-<sup>1</sup> Die Kirchgemeinden können zur Betreuung kirchenmusikalischer Aufgaben ein Amt für die Chorleitung oder die Kantorei schaffen und es allenfalls mit dem Amt des Organisten oder der Organistin verbinden.
+<sup>1</sup> Die Kirchgemeinde erstellt für die vom Kirchenmusiker gewünschten Dienste ein detailliertes Pflichtenheft. Daraus leiten sich die Stellenprozente und die Besoldung ab.
+
+<sup>2</sup> Die Synode ordnet die Besoldungsfragen in einer besonderen Verordnung.
+
+<sup>3</sup> Wenn möglich sollen diese Angestellten der Pensionskasse PERKOS angeschlossen werden.
 
 ##### Art. 189a Weiterbildung <a id="art-189a"></a>
 
-<sup>1</sup> Organistinnen und Organisten wird empfohlen, sich regelmässig weiterzubilden. Sie haben Anrecht auf sogenannte kurze Weiterbildung. Bei einem 100-Prozent-Pensum beträgt diese eine Woche bzw. fünf ganze oder zehn halbe Tage pro Jahr. Vor oder Nachmittagskurse gelten als halbe Tage.
+<sup>1</sup> Kirchenmusikern wird empfohlen, sich regelmässig weiterzubilden. Sie haben Anrecht auf sogenannte kurze Weiterbildung. Bei einem 100-Prozent-Pensum beträgt diese eine Woche, bzw. fünf ganze oder zehn halbe Tage pro Jahr. Vor- oder Nachmittagskurse gelten als halbe Tage.
 
 <sup>2</sup> Einzelheiten regelt der Kirchenrat im Arbeitsvertrag.
 
