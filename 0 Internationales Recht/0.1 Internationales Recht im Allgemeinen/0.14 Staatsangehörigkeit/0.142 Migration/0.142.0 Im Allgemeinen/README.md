@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [0.142.01](0.142.01%20Satzung%20der%20Internationalen%20Organisation%20f%C3%BCr%20Migrationen%20%281953%29.md) | Satzung vom 19. Oktober 1953 der Internationalen Organisation für Migrationen |  | 1954-11-30 | 2014-05-09 ([AS 2014 1155](https://fedlex.data.admin.ch/eli/oc/2014/246)) |
+| [0.142.01](0.142.01%20Satzung%20der%20Internationalen%20Organisation%20f%C3%BCr%20Migrationen%20%281953%29.md) | Satzung vom 19. Oktober 1953 der Internationalen Organisation für Migrationen |  | 1954-11-30 | 2017-06-14 ([AS 2017 3607](https://fedlex.data.admin.ch/eli/oc/2017/399)) |
