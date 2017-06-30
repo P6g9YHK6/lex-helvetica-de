@@ -3,7 +3,7 @@ canton: "LU"
 nr: "822b"
 title: "Patientenreglement für die Luzerner Psychiatrie"
 link: "https://www.lexfind.ch/fe/de/tol/11683"
-version_date: "2014-07-01"
+version_date: "2017-07-01"
 type: "Reglement"
 in_force_since: "2008-02-01"
 source_format: "pdf"
@@ -11,15 +11,15 @@ source_format: "pdf"
 
 # Nr. 822b Patientenreglement für die Luzerner Psychiatrie
 
-## vom 18. Januar 2008 (Stand 1. Juli 2014)
+## vom 18. Januar 2008 (Stand 1. Juli 2017)
 
 Der Spitalrat der Luzerner Psychiatrie,
 
-gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_18_januar_2008_stand_1_juli_2014-1],
+gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_18_januar_2008_stand_1_juli_2017-1],
 
 beschliesst:
 
-[^vom_18_januar_2008_stand_1_juli_2014-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_18_januar_2008_stand_1_juli_2017-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ### 1 Allgemeines
 
@@ -69,7 +69,7 @@ b. die mit dem Patienten oder der Patientin in fester Partnerschaft lebende Pers
 
 #### § 6 Aufnahmeberechtigung <a id="art-6"></a>
 
-<sup>1</sup> Aufnahmeberechtigt sind in der Reihenfolge der Nennung: a. Bewohnerinnen und Bewohner des Kantons Luzern, b. Bewohnerinnen und Bewohner eines Kantons mit dem ein entsprechender Vertrag besteht, c. andere Personen, die einen entsprechenden Vertrag (Zusatzversicherung) abgeschlossen haben, d. andere Personen im Rahmen der betrieblichen Möglichkeiten.
+<sup>1</sup> Aufnahmeberechtigt sind in der Reihenfolge der Nennung: a. * Bewohnerinnen und Bewohner der Kantone Luzern, Obwalden und Nidwalden, b. Bewohnerinnen und Bewohner eines Kantons mit dem ein entsprechender Vertrag besteht, c. andere Personen, die einen entsprechenden Vertrag (Zusatzversicherung) abgeschlossen haben, d. andere Personen im Rahmen der betrieblichen Möglichkeiten.
 
 <sup>2</sup> Notfallpatientinnen und -patienten werden ungeachtet des Wohnsitzes in der Luzerner Psychiatrie aufgenommen. Ob ein Notfall vorliegt, entscheidet der zuständige Arzt oder die zuständige Ärztin aufgrund einer ersten Beurteilung.
 
@@ -117,7 +117,7 @@ Schriftliche Einwilligung
 
 <sup>1</sup> Der zuständige Arzt oder die zuständige Ärztin entscheidet nach pflichtgemässem Ermessen über die Aufnahme. Er oder sie berücksichtigt dabei a. die medizinische Dringlichkeit, b. die betrieblichen Möglichkeiten, c. die Wünsche des Patienten oder der Patientin, des einweisenden Arztes oder der einweisenden Ärztin beziehungsweise der einweisenden Behörde.
 
-<sup>2</sup> Die Patientinnen und Patienten haben bei entsprechender Versicherung im Rahmen der betrieblichen Möglichkeiten Anspruch auf Unterbringung in der Privatabteilung.
+<sup>2</sup> Die Patientinnen und Patienten haben bei entsprechender Versicherung im Rahmen der betrieblichen Möglichkeiten Anspruch auf entsprechende Zusatzleistungen. *
 
 <sup>3</sup> Patientinnen und Patienten, die einen Klassenwechsel wünschen, haben dies schriftlich zu bestätigen. 5
 
@@ -471,6 +471,7 @@ Benachrichtigung der Kindes- und Erwachsenenschutzbehörde
 
 | § 5 Abs. 3 | 15.12.2011 | 01.01.2012 | geändert | G 2011 405 |
 |---|---|---|---|---|
+| § 6 Abs. 1, a. | 18.05.2017 | 01.07.2017 | geändert | G 2017-064 |
 | § 8 Abs. 2 | 13.12.2012 | 01.01.2013 | geändert | G 2012 400 |
 
 #### § 9 <sup>13.12.2012</sup> <sup>01.01.2013</sup> <sup>geändert</sup> <sup>G 2012 400</sup> <a id="art-9-2"></a>
@@ -479,6 +480,7 @@ Benachrichtigung der Kindes- und Erwachsenenschutzbehörde
 
 | § 11 Abs. 1, b. | 13.12.2012 | 01.01.2013 | geändert | G 2012 400 |
 |---|---|---|---|---|
+| § 12 Abs. 2 | 18.05.2017 | 01.07.2017 | geändert | G 2017-064 |
 | § 13 Abs. 2 | 13.12.2012 | 01.01.2013 | geändert | G 2012 400 |
 | § 13 Abs. 3 | 13.12.2012 | 01.01.2013 | geändert | G 2012 400 |
 | § 14 Abs. 4 | 13.12.2012 | 01.01.2013 | geändert | G 2012 400 |
@@ -551,3 +553,5 @@ Benachrichtigung der Kindes- und Erwachsenenschutzbehörde
 | 10.04.2014 | 01.07.2014 | § 53 | aufgehoben | G 2014 198 |
 | 10.04.2014 | 01.07.2014 | § 54 | aufgehoben | G 2014 198 |
 | 10.04.2014 | 01.07.2014 | § 55 | aufgehoben | G 2014 198 |
+| 18.05.2017 | 01.07.2017 | § 6 Abs. 1, a. | geändert | G 2017-064 |
+| 18.05.2017 | 01.07.2017 | § 12 Abs. 2 | geändert | G 2017-064 |
