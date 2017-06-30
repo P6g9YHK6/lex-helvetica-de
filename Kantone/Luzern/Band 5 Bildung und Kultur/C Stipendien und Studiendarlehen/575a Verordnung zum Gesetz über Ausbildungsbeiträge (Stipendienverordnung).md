@@ -4,7 +4,7 @@ nr: "575a"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 short: "Stipendienverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/575a"
-version_date: "2017-01-01"
+version_date: "2017-07-01"
 type: "Verordnung"
 adopted: "2014-05-20"
 in_force_since: "2003-08-01"
@@ -15,13 +15,13 @@ source_format: "lexwork"
 
 (Stipendienverordnung)
 
-vom 20.05.2014 (Stand 01.01.2017)
+vom 20.05.2014 (Stand 01.07.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
 gestützt auf die §§ 4 Absatz 1, 9 Absatz 1, 10 Absatz 4, 13 Absatz 2, 14 Absatz 5, 17 Absatz 4, 19 Absatz 2, 20 Absatz 5, 21 und 22 Absatz 2 des Gesetzes über Ausbildungsbeiträge vom 4. November 2013[^preamble-1],
 
-auf Antrag des Bildungs-und Kulturdepartementes,
+auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
@@ -163,9 +163,9 @@ beschliesst:
 
 <sup>1</sup> Vom Differenzbetrag zwischen den finanziellen Mitteln und den anerkannten Ausgaben werden zur Berechnung der zumutbaren Elternleistung ein pauschaler und ein prozentualer Freibetrag abgezogen.
 
-<sup>2</sup> Der pauschale Freibetrag besteht aus einem Grundbetrag von 10 400 Franken und einem Zuschlag von 2000 Franken für jedes unterhaltsberechtigte Kind. Werden für die Eltern zwei Familienbudgets erstellt, wird der pauschale Freibetrag je hälftig angerechnet.
+<sup>2</sup> Der pauschale Freibetrag besteht aus einem Grundbetrag von 4200 Franken und einem Zuschlag von 800 Franken für jedes unterhaltsberechtigte Kind. Werden für die Eltern zwei Familienbudgets erstellt, wird der pauschale Freibetrag je hälftig angerechnet.
 
-<sup>3</sup> Nach Abzug des pauschalen Freibetrags wird der absolute Betrag des Restbetrags um 25 Prozent reduziert.
+<sup>3</sup> Nach Abzug des pauschalen Freibetrags wird der absolute Betrag des Restbetrags um 20 Prozent reduziert.
 
 ##### § 18 Zumutbare Elternleistung <a id="art-18"></a>
 
@@ -201,8 +201,8 @@ beschliesst:
 
 <sup>3</sup> Der Person in Ausbildung wird in jedem Fall ein jährlicher Mindesterwerb angerechnet:
 
-- a. für die Erstausbildung auf Sekundarstufe II · Fr. 650.–
-- b. für alle übrigen Ausbildungen · Fr. 4000.–
+- a. für die Erstausbildung auf Sekundarstufe II · Fr. 800.–
+- b. für alle übrigen Ausbildungen · Fr. 5000.–
 
 <sup>4</sup> Für die Einkommensanrechnung einer Ehegattin oder eines Ehegatten, einer eingetragenen Partnerin oder eines eingetragenen Partners sowie einer Konkubinatspartnerin oder eines Konkubinatspartners bei gemeinsamem Haushalt und gemeinsamen Kindern gelten die Absätze 1 und 2 sinngemäss.
 
@@ -307,6 +307,12 @@ beschliesst:
 <sup>1</sup> Für am 1. Januar 2017 hängige Gesuche gelten die Bestimmungen dieser Verordnung in der Fassung vom 1. April 2016[^art_32a-1].
 
 [^art_32a-1]: SRL Nr. [575a](https://srl.lu.ch/data/575a/de), Fassung in Kraft seit dem 1. April 2016 (G 2016 18)
+
+### § 32b Übergangsbestimmung der Änderung vom 27. Juni 2017 <a id="art-32b"></a>
+
+<sup>1</sup> Für am 1. Juli 2017 hängige Gesuche gelten die Bestimmungen dieser Verordnung in der Fassung vom 1. Januar 2017[^art_32b-1].
+
+[^art_32b-1]: SRL Nr. [575a](https://srl.lu.ch/data/575a/de), Fassung in Kraft seit dem 1. Januar 2017 (G 2016-71)
 
 ### § 33 Inkrafttreten <a id="art-33"></a>
 
@@ -416,3 +422,8 @@ G 2014 227
 | 08.03.2016 | 01.04.2016 | § A1-8 | eingefügt | G 2016 18 |
 | 20.12.2016 | 01.01.2017 | § 17 Abs. 2 | geändert | G 2016-71 |
 | 20.12.2016 | 01.01.2017 | § 32a | eingefügt | G 2016-71 |
+| 27.06.2017 | 01.07.2017 | § 17 Abs. 2 | geändert | K 2017 1877 \| G 2017-078 |
+| 27.06.2017 | 01.07.2017 | § 17 Abs. 3 | geändert | K 2017 1877 \| G 2017-078 |
+| 27.06.2017 | 01.07.2017 | § 21 Abs. 3, a. | geändert | K 2017 1877 \| G 2017-078 |
+| 27.06.2017 | 01.07.2017 | § 21 Abs. 3, b. | geändert | K 2017 1877 \| G 2017-078 |
+| 27.06.2017 | 01.07.2017 | § 32b | eingefügt | K 2017 1877 \| G 2017-078 |
