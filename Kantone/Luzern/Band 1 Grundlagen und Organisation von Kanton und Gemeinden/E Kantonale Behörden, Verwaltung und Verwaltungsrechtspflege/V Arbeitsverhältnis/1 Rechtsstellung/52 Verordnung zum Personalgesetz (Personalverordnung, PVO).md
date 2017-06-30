@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2017-05-01"
+version_date: "2017-07-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalverordnung, PVO)
 
-vom 24.09.2002 (Stand 01.05.2017)
+vom 24.09.2002 (Stand 01.07.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -100,11 +100,11 @@ beschliesst:
 
 #### § 7 Praktikantinnen und Praktikanten <a id="art-7"></a>
 
-<sup>1</sup> Praktikantinnen und Praktikanten werden befristet in einem beiderseits auflösbaren Arbeitsverhältnis mit einer Probezeit von drei Monaten angestellt. Der Ferienanspruch beträgt fünf Wochen pro Kalenderjahr. Die Fortzahlung der Besoldung bei Krankheit und Unfall dauert im ersten Ausbildungsjahr einen Monat, ab dem zweiten Ausbildungsjahr drei Monate. Die Beendigungsfristen des Arbeitsverhältnisses richten sich nach den Bestimmungen des Einzelarbeitsvertrages des Obligationenrechts. Es besteht kein Anspruch auf Dienstaltersgeschenke.
+<sup>1</sup> Praktikantinnen und Praktikanten werden befristet in einem beiderseits auflösbaren Arbeitsverhältnis mit einer Probezeit von drei Monaten angestellt. Der Ferienanspruch beträgt sechs Wochen pro Kalenderjahr. Die Fortzahlung der Besoldung bei Krankheit und Unfall dauert im ersten Ausbildungsjahr einen Monat, ab dem zweiten Ausbildungsjahr drei Monate. Die Beendigungsfristen des Arbeitsverhältnisses richten sich nach den Bestimmungen des Einzelarbeitsvertrages des Obligationenrechts. Es besteht kein Anspruch auf Dienstaltersgeschenke.
 
 #### § 8 Auszubildende in einem Lehrverhältnis <a id="art-8"></a>
 
-<sup>1</sup> Das Arbeitsverhältnis von Auszubildenden in einem Lehrverhältnis wird durch Vertrag mit einer Probezeit von drei Monaten begründet. Die zwingenden Bestimmungen des Obligationenrechts zum Lehrvertrag sind einzuhalten. Der Ferienanspruch beträgt fünf Wochen pro Kalenderjahr. Die Fortzahlung der Besoldung bei Krankheit und Unfall dauert im ersten Ausbildungsjahr einen Monat, ab dem zweiten Ausbildungsjahr drei Monate. Es besteht kein Anspruch auf Dienstaltersgeschenke.
+<sup>1</sup> Das Arbeitsverhältnis von Auszubildenden in einem Lehrverhältnis wird durch Vertrag mit einer Probezeit von drei Monaten begründet. Die zwingenden Bestimmungen des Obligationenrechts zum Lehrvertrag sind einzuhalten. Der Ferienanspruch beträgt sechs Wochen pro Kalenderjahr. Die Fortzahlung der Besoldung bei Krankheit und Unfall dauert im ersten Ausbildungsjahr einen Monat, ab dem zweiten Ausbildungsjahr drei Monate. Es besteht kein Anspruch auf Dienstaltersgeschenke.
 
 #### § 8a Angestellte an einem besonderen Arbeitsplatz <a id="art-8a"></a>
 
@@ -132,7 +132,7 @@ beschliesst:
 
 ### § 11 Grundsatz <a id="art-11"></a>
 
-<sup>1</sup> Die allgemeine wöchentliche Arbeitszeit der Angestellten im Vollamt beträgt im Jahresdurchschnitt 42 Stunden, die allgemeine tägliche Arbeitszeit 8,4 Stunden. Die Dienststelle Personal errechnet unter Berücksichtigung der allgemeinen wöchentlichen Arbeitszeit und der arbeitsfreien Tage die jährliche Soll-Arbeitszeit.
+<sup>1</sup> Die allgemeine wöchentliche Arbeitszeit der Angestellten im Vollamt beträgt im Jahresdurchschnitt 43,25 Stunden, die allgemeine tägliche Arbeitszeit 8,65 Stunden. Die Dienststelle Personal errechnet unter Berücksichtigung der allgemeinen wöchentlichen Arbeitszeit und der arbeitsfreien Tage die jährliche Soll-Arbeitszeit.
 
 <sup>2</sup> Die Angestellten können im Rahmen der Bestimmungen dieser Verordnung ihre Arbeitszeit flexibel gestalten. Sie haben dabei die Erfüllung des Leistungsauftrags und die Kundenbedürfnisse zu berücksichtigen. Vorbehalten bleiben die Bestimmungen gemäss § 12 sowie Weisungen der vorgesetzten Person zur Gewährleistung des Dienstbetriebs.
 
@@ -189,7 +189,7 @@ beschliesst:
 
 <sup>1</sup> Private Abwesenheiten sind nicht an die Arbeitszeit anzurechnen. Vorbehalten bleiben unaufschiebbare private Verpflichtungen nach § 42 Absatz 1.
 
-<sup>2</sup> Bei besoldeten Abwesenheiten, insbesondere bei Arbeitsverhinderung infolge Krankheit oder Unfall bei Schichtarbeit und bei Arbeit nach Dienstplan (inklusive Kompensationstagen), werden pro Tag maximal 8,4 Stunden und pro Halbtag 4,2 Stunden angerechnet.
+<sup>2</sup> Bei besoldeten Abwesenheiten, insbesondere bei Arbeitsverhinderung infolge Krankheit oder Unfall bei Schichtarbeit und bei Arbeit nach Dienstplan (inklusive Kompensationstagen), werden pro Tag maximal 8,65 Stunden und pro Halbtag 4,33 Stunden angerechnet.
 
 ### § 17 Überstunden <a id="art-17"></a>
 
@@ -208,8 +208,10 @@ beschliesst:
 <sup>1</sup> Arbeitsfrei sind
 
 - a. Sonntage,
-- b. Neujahr, Berchtoldstag, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Fronleichnam, 1. August, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis, 24. Dezember, Weihnachten, Stephanstag, 31. Dezember, Patroziniumsfest der Kirchgemeinde des Arbeitsortes,
-- c. Nachmittag des Schmutzigen Donnerstags, Nachmittag des Güdismontags.
+- b. Neujahr, Berchtoldstag, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Fronleichnam, 1. August, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis, Weihnachten, Stephanstag,
+- c. Nachmittage 24. und 31. Dezember.
+
+<sup>1<sup>bis</sup></sup> Für andere öffentliche Ruhetage am Arbeitsort, die auf einen Arbeitstag fallen und an denen die Angestellten nicht arbeiten, muss die Soll-Arbeitszeit im Verlauf des Jahres vor- oder nachgeholt oder durch Ferientage kompensiert werden.
 
 <sup>2</sup> Vorbehalten bleibt die besondere Regelung der Arbeitszeit gemäss § 12 Absatz 1.
 
@@ -345,10 +347,10 @@ beschliesst:
 
 | Massgebendes Alter: | Ferienanspruch: |
 |---|---|
-| bis 20 | 25 Arbeitstage |
-| ab 21 | 20 Arbeitstage |
-| ab 50 | 25 Arbeitstage |
-| ab 60 | 30 Arbeitstage |
+| bis 20 | 30 Arbeitstage |
+| ab 21 | 25 Arbeitstage |
+| ab 50 | 30 Arbeitstage |
+| ab 60 | 33 Arbeitstage |
 
 <sup>2</sup> Das massgebende Alter entspricht der Differenz zwischen dem laufenden Kalenderjahr und dem Geburtsjahr.
 
@@ -916,8 +918,8 @@ G 2002 342
 
 ## Anhänge
 
-- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 3)](https://srl.lu.ch/api/annex_document_dictionaries/856)
-- [Anhang 2: Entlastungen an kantonalen Schulen (§ 80)](https://srl.lu.ch/api/annex_document_dictionaries/857)
+- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 3)](https://srl.lu.ch/api/annex_document_dictionaries/990)
+- [Anhang 2: Entlastungen an kantonalen Schulen (§ 80)](https://srl.lu.ch/api/annex_document_dictionaries/991)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -975,4 +977,15 @@ G 2002 342
 | 05.07.2016 | 01.08.2016 | § 4 Abs. 1, f. | geändert | G 2016 118 |
 | 05.07.2016 | 01.08.2016 | § 4 Abs. 1, g. | eingefügt | G 2016 118 |
 | 05.07.2016 | 01.08.2016 | § 8b | eingefügt | G 2016 118 |
+| 17.01.2017 | 01.07.2017 | § 7 Abs. 1 | geändert | G 2017-010 |
+| 17.01.2017 | 01.07.2017 | § 8 Abs. 1 | geändert | G 2017-010 |
+| 17.01.2017 | 01.07.2017 | § 11 Abs. 1 | geändert | G 2017-010 |
+| 17.01.2017 | 01.07.2017 | § 16 Abs. 2 | geändert | G 2017-010 |
+| 17.01.2017 | 01.07.2017 | § 18 Abs. 1, b. | geändert | G 2017-010 |
+| 17.01.2017 | 01.07.2017 | § 18 Abs. 1, c. | geändert | G 2017-010 |
+| 17.01.2017 | 01.07.2017 | § 18 Abs. 1<sup>bis</sup> | eingefügt | G 2017-010 |
+| 17.01.2017 | 01.07.2017 | § 34 Abs. 1, Tabelle, "bis 20" / "Ferienanspruch:" | geändert | G 2017-010 |
+| 17.01.2017 | 01.07.2017 | § 34 Abs. 1, Tabelle, "ab 21" / "Ferienanspruch:" | geändert | G 2017-010 |
+| 17.01.2017 | 01.07.2017 | § 34 Abs. 1, Tabelle, "ab 50" / "Ferienanspruch:" | geändert | G 2017-010 |
+| 17.01.2017 | 01.07.2017 | § 34 Abs. 1, Tabelle, "ab 60" / "Ferienanspruch:" | geändert | G 2017-010 |
 | 04.04.2017 | 01.05.2017 | § 44 Abs. 6 | geändert | G 2017-053 |
