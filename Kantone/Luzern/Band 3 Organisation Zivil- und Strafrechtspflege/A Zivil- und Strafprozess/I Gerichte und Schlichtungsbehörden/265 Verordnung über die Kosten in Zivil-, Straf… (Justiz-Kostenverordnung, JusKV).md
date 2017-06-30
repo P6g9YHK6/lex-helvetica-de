@@ -4,7 +4,7 @@ nr: "265"
 title: "Verordnung über die Kosten in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 short: "Justiz-Kostenverordnung, JusKV"
 link: "https://srl.lu.ch/app/de/texts_of_law/265"
-version_date: "2016-10-01"
+version_date: "2017-07-01"
 type: "Verordnung"
 adopted: "2013-03-26"
 in_force_since: "2004-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Justiz-Kostenverordnung, JusKV)
 
-vom 26.03.2013 (Stand 01.10.2016)
+vom 26.03.2013 (Stand 01.07.2017)
 
 Das Kantonsgericht des Kantons Luzern,
 
@@ -186,14 +186,14 @@ beschliesst:
 
 <sup>1</sup> Im Verfahren vor Bezirksgericht beträgt die Gerichtsgebühr
 
-- a. vor dem Einzelrichter · Fr. 500.– bis Fr. 2000.–
+- a. vor dem Einzelrichter · Fr. 500.– bis Fr. 3000.–
 - b. in den übrigen Verfahren · Fr. 500.– bis Fr. 4000.–
 
 ###### § 19 Kriminalgericht <a id="art-19"></a>
 
 <sup>1</sup> Im Verfahren vor Kriminalgericht beträgt die Gerichtsgebühr
 
-- a. vor dem Einzelrichter · Fr. 500.– bis Fr. 4000.–
+- a. vor dem Einzelrichter · Fr. 500.– bis Fr. 6000.–
 - b. in den übrigen Verfahren · Fr. 1000.– bis Fr. 20 000.–
 
 ###### § 20 Zwangsmassnahmengericht <a id="art-20"></a>
@@ -201,7 +201,7 @@ beschliesst:
 <sup>1</sup> Im Verfahren vor dem Zwangsmassnahmengericht beträgt die Gerichtsgebühr
 
 - a. in Jugendstrafsachen · Fr. 300.– bis Fr. 1000.–
-- b. in den übrigen Verfahren · Fr. 300.– bis Fr. 2000.–
+- b. in den übrigen Verfahren · Fr. 300.– bis Fr. 4000.–
 
 ###### § 21 Kantonsgericht <a id="art-21"></a>
 
@@ -225,7 +225,7 @@ beschliesst:
 
 ##### 1.2.2.1 Beweiskosten
 
-###### § 23 Zeuginnen und Zeugen <a id="art-23"></a>
+###### § 23 Zeuginnen, Zeugen und Auskunftspersonen <a id="art-23"></a>
 
 <sup>1</sup> Zeuginnen und Zeugen haben für jedes Erscheinen Anspruch auf ein Zeugengeld und auf Ersatz der belegten notwendigen Auslagen.
 
@@ -234,6 +234,8 @@ beschliesst:
 <sup>3</sup> Zeuginnen und Zeugen erhalten zusätzlich für den Erwerbsausfall eine Stundenentschädigung von 25 bis 150 Franken. Wenn besondere Verhältnisse es rechtfertigen, kann der tatsächliche Erwerbsausfall entschädigt werden. Ausserordentlich hoher Erwerbsausfall wird nicht berücksichtigt.
 
 <sup>4</sup> Zeuginnen und Zeugen werden für Reisen die Fahrtkosten öffentlicher Verkehrsmittel ersetzt. Wenn kein öffentliches Verkehrsmittel zur Verfügung steht oder dessen Verwendung nicht zumutbar oder nicht zweckmässig ist, werden bei Verwendung eines eigenen Motorfahrzeugs eine Kilometerentschädigung nach dem Ansatz für die Mitglieder staatlicher Kommissionen, in den übrigen Fällen die tatsächlichen Transportkosten ersetzt.
+
+<sup>5</sup> Für Auskunftspersonen gelten diese Bestimmungen sinngemäss.
 
 ###### § 24 Drittpersonen <a id="art-24"></a>
 
@@ -302,6 +304,8 @@ beschliesst:
 <sup>2</sup> Im Verfahren vor der Staatsanwaltschaft und im erstinstanzlichen Gerichtsverfahren beträgt die ordentliche Gebühr 75 bis 150 Prozent der Gebühr nach den §§ 15–20.
 
 <sup>3</sup> Im Rechtsmittelverfahren beträgt die ordentliche Gebühr 50 bis 120 Prozent der Gebühr nach § 21.
+
+<sup>4</sup> Im Jugendstrafverfahren beträgt die ordentliche Gebühr 200 bis 4000 Franken.
 
 #### 1.3.2 Auslagen
 
@@ -383,3 +387,9 @@ G 2013 116
 |---|---|---|---|---|
 | 26.03.2013 | 01.06.2013 | Erlass | Erstfassung | G 2013 116 |
 | 19.09.2016 | 01.10.2016 | § 13 Abs. 2 | eingefügt | G 2016-43 |
+| 12.06.2017 | 01.07.2017 | § 18 Abs. 1, a. | geändert | G 2017-069 |
+| 12.06.2017 | 01.07.2017 | § 19 Abs. 1, a. | geändert | G 2017-069 |
+| 12.06.2017 | 01.07.2017 | § 20 Abs. 1, b. | geändert | G 2017-069 |
+| 12.06.2017 | 01.07.2017 | § 23 | Titel geändert | G 2017-069 |
+| 12.06.2017 | 01.07.2017 | § 23 Abs. 5 | eingefügt | G 2017-069 |
+| 12.06.2017 | 01.07.2017 | § 32 Abs. 4 | eingefügt | G 2017-069 |
