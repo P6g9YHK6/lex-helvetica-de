@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [512.21](512.21%20Verordnung%20%C3%BCber%20die%20Milit%C3%A4rdienstpflicht%20%28MDV%29%20%282003%29.md) | Verordnung vom 19. November 2003 über die Militärdienstpflicht (MDV) | MDV | 2004-01-01 | 2014-10-01 ([AS 2014 2849](https://fedlex.data.admin.ch/eli/oc/2014/492)) |
+| [512.21](512.21%20Verordnung%20%C3%BCber%20die%20Milit%C3%A4rdienstpflicht%20%28MDV%29%20%282003%29.md) | Verordnung vom 19. November 2003 über die Militärdienstpflicht (MDV) | MDV | 2004-01-01 | 2017-07-01 ([AS 2017 487](https://fedlex.data.admin.ch/eli/oc/2017/82)) |
 | [512.218.1](512.218.1%20Verordnung%20des%20VBS%20%C3%BCber%20die%20freiwilligen%20Dienstleistungen.md) | Verordnung des VBS vom 5. September 2013 über die freiwilligen Dienstleistungen |  | 2013-10-01 | 2013-10-01 ([AS 2013 3023](https://fedlex.data.admin.ch/eli/oc/2013/588)) |
 | [512.22](512.22%20Verordnung%20%C3%BCber%20die%20Milit%C3%A4rdienstpflicht%20beim%20%C3%9Cbergang%20von%20der%20Armee%2095%20zur%20Armee%20XXI%20%28VM%C3%9CA%29.md) | Verordnung vom 26. Februar 2003 über die Militärdienstpflicht beim Übergang von der Armee 95 zur Armee XXI (VMÜA) | VMÜA | 2003-03-15 | 2003-03-15 ([AS 2003 387](https://fedlex.data.admin.ch/eli/oc/2003/90)) |
 | [512.26](512.26%20Verordnung%20%C3%BCber%20die%20Ausbildung%20der%20Truppe%20bei%20polizeilichen%20Eins%C3%A4tzen%20%28VATPE%29.md) | Verordnung vom 14. April 1999 über die Ausbildung der Truppe bei polizeilichen Einsätzen (VATPE) | VATPE | 1999-05-01 | 1999-05-01 ([AS 1999 1511](https://fedlex.data.admin.ch/eli/oc/1999/225)) |
