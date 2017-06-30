@@ -11,5 +11,5 @@
 | [370](370%20Gesetz%20%C3%BCber%20den%20Bev%C3%B6lkerungsschutz%20%28BSG%29.md) | Gesetz über den Bevölkerungsschutz | BSG | 2004-07-01 | 2008-01-01 ([LU 2007-44](https://srl.lu.ch/api/de/change_documents/file_dictionaries/819/pdf_file)) |
 | [371](371%20Verordnung%20%C3%BCber%20den%20Bev%C3%B6lkerungsschutz.md) | Verordnung über den Bevölkerungsschutz |  | 2008-05-01 | 2013-01-01 |
 | [372](372%20Gesetz%20%C3%BCber%20den%20Zivilschutz%20%28ZSG%29.md) | Gesetz über den Zivilschutz | ZSG | 2008-01-01 | 2015-03-01 ([LU 2015-18](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1403/pdf_file)) |
-| [373](373%20Verordnung%20%C3%BCber%20den%20Geb%C3%BChrenbezug%20im%20Zivilschutz.md) | Verordnung über den Gebührenbezug im Zivilschutz |  | 2004-01-01 | 2004-01-01 ([LU 2003-106](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1352/pdf_file)) |
+| [373](373%20Verordnung%20%C3%BCber%20den%20Geb%C3%BChrenbezug%20im%20Zivilschutz.md) | Verordnung über den Gebührenbezug im Zivilschutz |  | 2004-01-01 | 2017-07-01 ([LU 2017-060](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2172/pdf_file)) |
 | [372a](372a%20Verordnung%20%C3%BCber%20den%20Zivilschutz.md) | Verordnung über den Zivilschutz |  | 2007-07-01 | 2015-03-01 ([LU 2015-33](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1418/pdf_file)) |
