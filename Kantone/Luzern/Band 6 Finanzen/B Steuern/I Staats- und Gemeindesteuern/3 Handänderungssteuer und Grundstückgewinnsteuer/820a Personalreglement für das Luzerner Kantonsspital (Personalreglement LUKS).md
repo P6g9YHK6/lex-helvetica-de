@@ -4,23 +4,23 @@ nr: "820a"
 title: "Personalreglement für das Luzerner Kantonsspital"
 short: "Personalreglement LUKS"
 link: "https://www.lexfind.ch/fe/de/tol/11145"
-version_date: "2016-01-01"
+version_date: "2017-07-01"
 type: "Reglement"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Nr. 820a Personalreglement für das Luzerner Kantonsspital
+# Nr. 820a Personalreglement für das Luzerner Kantonsspital * (Personalreglement LUKS)
 
-## vom 20. November 2007 (Stand 1. Januar 2016)
+## vom 20. November 2007 (Stand 1. Juli 2017)
 
 Der Spitalrat des Luzerner Kantonsspitals,
 
-gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_20_november_2007_stand_1_januar_2016-1],
+gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_20_november_2007_stand_1_juli_2017-1],
 
 beschliesst:
 
-[^vom_20_november_2007_stand_1_januar_2016-1]: SRL Nr. 800a
+[^vom_20_november_2007_stand_1_juli_2017-1]: SRL Nr. 800a
 
 ### 1 Allgemeine Bestimmung
 
@@ -44,7 +44,7 @@ beschliesst:
 
 <sup>1</sup> Die Personalpolitik orientiert sich am Leistungsauftrag des Luzerner Kantonsspitals, an den hohen Anforderungen an Qualität und Wirtschaftlichkeit sowie an den Bedürfnissen der Mitarbeitenden und am Arbeitsmarkt.
 
-<sup>2</sup> Die folgenden Grundsätze der Personalpolitik sind massgebend für die Gestaltung der Führung und der Zusammenarbeit im Luzerner Kantonsspital (LUKS): a. Die Überzeugung des LUKS ist: Es sind die Menschen, die mit ihren Leistungen das Luzerner Kantonsspital und seinen Erfolg ausmachen. b. Die Mitarbeitenden des LUKS sind eigenverantwortliche Persönlichkeiten, die selbständig mitdenken, im Sinne des Luzerner Kantonsspitals handeln und eine hohe Leistungsbereitschaft zeigen. Sie sind gesprächsbereit, konfliktfähig und offen für Neues. Sie nutzen den ihnen zur Verfügung gestellten Freiraum und nehmen ihre Verantwortung wahr. c. Das LUK ist ein fairer und verlässlicher Arbeitgeber, der den Mitarbeitenden herausfordernde Arbeit zu attraktiven Anstellungsbedingungen bietet. So können kompetente Mitarbeitende gewonnen und erhalten werden. d. Das LUKS pflegt einen kooperativen Führungsstil. Die Zusammenarbeit basiert auf Vertrauen, Respekt, Wertschätzung und Loyalität. e. Die offene, konstruktive Dialog- und Feedbackkultur trägt zum guten Arbeitsklima bei. Es wird direkt und stufengerecht informiert. f. Damit das Potenzial der Mitarbeitenden genutzt und entwickelt werden kann, werden diese entsprechend ihren Fähigkeiten und Eignungen eingesetzt und gefördert. Bei Vorgesetzten legt das LUKS besonderen Wert auf die kontinuierliche Entwicklung der Management- und Führungskompetenzen. g. Bei den Mitarbeitenden wird Veränderungs- und Entwicklungsbereitschaft vorausgesetzt, und sie werden darin unterstützt. h. Das LUKS investiert in die Berufsbildung und die Ausbildung von Fachpersonal im Sinne eines Beitrags zur Sicherung des Berufsnachwuchses. i. Erfahrenen älteren Mitarbeitenden in der letzten Berufsphase werden ihren Fähigkeiten und Erfahrungen entsprechende Arbeitsbedingungen geboten. Dabei sind die Interessen der Mitarbeitenden und die Bedürfnisse des LUKS zu berücksichtigen. j. Die persönliche Integrität der Mitarbeitenden wird gewahrt und ihre Gesundheit geschützt . Gemeinsam mit den Mitarbeitenden trägt das LUKS Verantwortung für ein Gleichgewicht zwischen Beruf und Freizeit. k. Das LUKS unterstützt die Eingliederung von Mitarbeitenden mit reduzierter Leistungsfähigkeit. l. Das LUKS sorgt dafür, dass Frauen und Männer die gleichen Chancen für die berufliche Entwicklung haben. Auf Mitarbeitende, die Familienpflichten wahrnehmen, wird im Rahmen der betrieblichen Möglichkeiten Rücksicht genommen. m. Mitarbeitenden, die das LUKS verlassen, wird dieselbe Wertschätzung entgegengebracht, die sie bis dahin erfahren haben. n. Das LUKS pflegt mit dem Personal ein sozialpartnerschaftliches Verhältnis.
+<sup>2</sup> Die folgenden Grundsätze der Personalpolitik sind massgebend für die Gestaltung der Führung und der Zusammenarbeit im Luzerner Kantonsspital (LUKS): a. Die Überzeugung des LUKS ist: Es sind die Menschen, die mit ihren Leistungen das Luzerner Kantonsspital und seinen Erfolg ausmachen. b. Die Mitarbeitenden des LUKS sind eigenverantwortliche Persönlichkeiten, die selbständig mitdenken, im Sinne des Luzerner Kantonsspitals handeln und eine hohe Leistungsbereitschaft zeigen. Sie sind gesprächsbereit, konfliktfähig und offen für Neues. Sie nutzen den ihnen zur Verfügung gestellten Freiraum und nehmen ihre Verantwortung wahr. c. Das LUKS ist ein fairer und verlässlicher Arbeitgeber, der den Mitarbeitenden herausfordernde Arbeit zu attraktiven Anstellungsbedingungen bietet. So können kompetente Mitarbeitende gewonnen und erhalten werden. d. Das LUKS pflegt einen kooperativen Führungsstil. Die Zusammenarbeit basiert auf Vertrauen, Respekt, Wertschätzung und Loyalität. e. Die offene, konstruktive Dialog- und Feedbackkultur trägt zum guten Arbeitsklima bei. Es wird direkt und stufengerecht informiert. f. Damit das Potenzial der Mitarbeitenden genutzt und entwickelt werden kann, werden diese entsprechend ihren Fähigkeiten und Eignungen eingesetzt und gefördert. Bei Vorgesetzten legt das LUKS besonderen Wert auf die kontinuierliche Entwicklung der Management- und Führungskompetenzen. g. Bei den Mitarbeitenden wird Veränderungs- und Entwicklungsbereitschaft vorausgesetzt, und sie werden darin unterstützt. h. Das LUKS investiert in die Berufsbildung und die Ausbildung von Fachpersonal im Sinne eines Beitrags zur Sicherung des Berufsnachwuchses. i. Erfahrenen älteren Mitarbeitenden in der letzten Berufsphase werden ihren Fähigkeiten und Erfahrungen entsprechende Arbeitsbedingungen geboten. Dabei sind die Interessen der Mitarbeitenden und die Bedürfnisse des LUKS zu berücksichtigen. j. Die persönliche Integrität der Mitarbeitenden wird gewahrt und ihre Gesundheit geschützt . Gemeinsam mit den Mitarbeitenden trägt das LUKS Verantwortung für ein Gleichgewicht zwischen Beruf und Freizeit. k. Das LUKS unterstützt die Eingliederung von Mitarbeitenden mit reduzierter Leistungsfähigkeit. l. Das LUKS sorgt dafür, dass Frauen und Männer die gleichen Chancen für die berufliche Entwicklung haben. Auf Mitarbeitende, die Familienpflichten wahrnehmen, wird im Rahmen der betrieblichen Möglichkeiten Rücksicht genommen. m. Mitarbeitenden, die das LUKS verlassen, wird dieselbe Wertschätzung entgegengebracht, die sie bis dahin erfahren haben. n. Das LUKS pflegt mit dem Personal ein sozialpartnerschaftliches Verhältnis.
 
 Die Umsetzung dieser Grundsätze ist Aufgabe aller Vorgesetzten und Mitarbeitenden. Der Spitalrat, der Direktor oder die Direktorin und die Geschäftsleitung überwachen die Einhaltung mit geeigneten Instrumenten.
 
@@ -55,6 +55,16 @@ Die Umsetzung dieser Grundsätze ist Aufgabe aller Vorgesetzten und Mitarbeitend
 <sup>1</sup> Die Anstellungen können durch Wahl oder, wenn betriebliche Gründe individuelle Abmachungen nahelegen, durch öffentlich-rechtlichen Vertrag erfolgen.
 
 <sup>2</sup> In besonderen Fällen kann das Luzerner Kantonsspital anstelle des öffentlich-rechtlichen Arbeitsverhältnisses zivilrechtliche Arbeitsverträge abschliessen für: a. Zusatzanstellungen sowie fremdfinanzierte Stellen, b. Aushilfen, c. befristete Anstellungen, d. Praktika mit Ausbildungsvereinbarungen, e. Belegärztinnen und -ärzte sowie Médecins adjoints.
+
+#### § 3a * <a id="art-3a"></a>
+
+Arbeitszeit
+
+<sup>1</sup> Die allgemeine wöchentliche Arbeitszeit der Angestellten im Vollamt beträgt im Jahresdurchschnitt 42 Stunden, die allgemeine tägliche Arbeitszeit 8,4 Stunden.
+
+<sup>2</sup> Bei besoldeten Abwesenheiten, insbesondere bei Arbeitsverhinderung infolge Krankheit oder Unfall bei Schichtarbeit und bei Arbeit nach Dienstplan (inklusive Kompensationstagen), werden pro Tag maximal 8,4 Stunden und pro Halbtag 4,2 Stunden angerechnet.
+
+<sup>3</sup> Vorbehalten bleiben die Sonderbestimmungen für Ärztinnen und Ärzte in Anhang 1.
 
 ### 4 Rechte
 
@@ -85,6 +95,8 @@ Ferienanspruch und Ferienbezug
 <sup>1</sup> Die Angestellten haben jedes Kalenderjahr Anspruch auf folgende Ferien:
 
 Massgebendes Alter: <sup>Ferienanspruch:</sup> bis 20 29 Arbeitstage ab 21 24 Arbeitstage ab 50 29 Arbeitstage ab 60 34 Arbeitstage
+
+<sup>1bis</sup> Auszubildende in einem Lehrverhältnis oder in einem Praktikumsverhältnis haben unabhängig vom Alter einen Ferienanspruch von 29 Arbeitstagen. *
 
 <sup>2</sup> Die Ferien müssen grundsätzlich im laufenden Kalenderjahr bezogen werden. Die Vorgesetzten können der oder dem Angestellten die Übertragung eines Restanspruchs bis Ende Juni des folgenden Jahres aus besonderen Gründen bewilligen.
 
@@ -241,8 +253,11 @@ Anerkennung in Form von Naturalleistungen
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 20.11.2007 | 01.01.2008 | Erstfassung | G 2007 574 |
+| Erlasstitel | 27.04.2017 | 01.07.2017 | geändert | G 2017-056 |
 | § 1 Abs. 3 | 18.06.2015 | 01.01.2016 | eingefügt | G 2015 217 |
 | § 1 Abs. 4 | 18.06.2015 | 01.01.2016 | eingefügt | G 2015 217 |
+
+#### § 3a <sup>27.04.2017</sup> <sup>01.07.2017</sup> <sup>eingefügt</sup> <sup>G 2017-056</sup> <a id="art-3a-2"></a>
 
 #### § 4a <sup>08.11.2012</sup> <sup>01.07.2013</sup> <sup>eingefügt</sup> <sup>G 2012 312</sup> <a id="art-4a-2"></a>
 
@@ -257,6 +272,9 @@ Anerkennung in Form von Naturalleistungen
 #### § 4c <sup>18.06.2015</sup> <sup>01.01.2016</sup> <sup>aufgehoben</sup> <sup>G 2015 217</sup> <a id="art-4c-3"></a>
 
 #### § 4d <sup>08.11.2012</sup> <sup>01.01.2013</sup> <sup>eingefügt</sup> <sup>G 2012 312</sup> <a id="art-4d-2"></a>
+
+| § 4d Abs. 1bis | 27.04.2017 | 01.07.2017 | eingefügt | G 2017-056 |
+|---|---|---|---|---|
 
 #### § 4e <sup>08.11.2012</sup> <sup>01.01.2013</sup> <sup>eingefügt</sup> <sup>G 2012 312</sup> <a id="art-4e-2"></a>
 
@@ -321,6 +339,9 @@ Anerkennung in Form von Naturalleistungen
 | 18.06.2015 | 01.01.2016 | § 10f | eingefügt | G 2015 217 |
 | 18.06.2015 | 01.01.2016 | § 10g | eingefügt | G 2015 217 |
 | 18.06.2015 | 01.01.2016 | Anhang 1 | Inhalt geändert | G 2015 217 |
+| 27.04.2017 | 01.07.2017 | Erlasstitel | geändert | G 2017-056 |
+| 27.04.2017 | 01.07.2017 | § 3a | eingefügt | G 2017-056 |
+| 27.04.2017 | 01.07.2017 | § 4d Abs. 1bis | eingefügt | G 2017-056 |
 
 1
 

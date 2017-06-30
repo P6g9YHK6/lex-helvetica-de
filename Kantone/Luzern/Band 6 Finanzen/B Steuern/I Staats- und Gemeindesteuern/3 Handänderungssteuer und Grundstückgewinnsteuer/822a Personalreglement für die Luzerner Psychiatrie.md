@@ -3,7 +3,7 @@ canton: "LU"
 nr: "822a"
 title: "Personalreglement für die Luzerner Psychiatrie"
 link: "https://www.lexfind.ch/fe/de/tol/11662"
-version_date: "2016-01-01"
+version_date: "2017-07-01"
 type: "Reglement"
 in_force_since: "2008-01-01"
 source_format: "pdf"
@@ -11,15 +11,15 @@ source_format: "pdf"
 
 # Nr. 822a Personalreglement für die Luzerner Psychiatrie
 
-## vom 22. November 2007 (Stand 1. Januar 2016)
+## vom 22. November 2007 (Stand 1. Juli 2017)
 
 Der Spitalrat der Luzerner Psychiatrie,
 
-gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_22_november_2007_stand_1_januar_2016-1],
+gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_22_november_2007_stand_1_juli_2017-1],
 
 beschliesst:
 
-[^vom_22_november_2007_stand_1_januar_2016-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_22_november_2007_stand_1_juli_2017-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ### 1 Allgemeine Bestimmung
 
@@ -54,6 +54,12 @@ Die Umsetzung dieser Grundsätze ist Aufgabe aller Vorgesetzten und Mitarbeitend
 
 <sup>2</sup> In besonderen Fällen kann die Luzerner Psychiatrie anstelle des öffentlich-rechtlichen Arbeitsverhältnisses zivilrechtliche Arbeitsverträge abschliessen für: a. Zusatzanstellungen sowie fremdfinanzierte Stellen, b. Aushilfen, c. befristete Anstellungen, d. Praktika mit Ausbildungsvereinbarungen, e. Belegärztinnen und -ärzte sowie Médecins adjoints.
 
+## 3a Arbeitszeit *
+
+### § 3a * <a id="art-3a"></a>
+
+<sup>1</sup> Die allgemeine wöchentlich Arbeitszeit der Angestellten im Vollamt beträgt im Jahresdurchschnitt 42 Stunden, die allgemeine tägliche Arbeitszeit 8,4 Stunden. Vorbehalten bleiben die Sonderbestimmungen für Ärztinnen und Ärzte gemäss Anhang 1 des Reglements.
+
 ### 4 Rechte
 
 #### § 4 Dienstaltersgeschenk <a id="art-4"></a>
@@ -68,7 +74,9 @@ Die Umsetzung dieser Grundsätze ist Aufgabe aller Vorgesetzten und Mitarbeitend
 
 Ordentlicher Ferienanspruch und Ferienbezug
 
-<sup>1</sup> Die Angestellten haben jedes Kalenderjahr Anspruch auf folgende Ferien: Massgebendes Alter: <sup>Ferienanspruch:</sup> bis 20 30 Arbeitstage ab 21 25 Arbeitstage ab 50 30 Arbeitstage ab 60 34 Arbeitstage
+<sup>1</sup> Die Angestellten haben jedes Kalenderjahr Anspruch auf folgende Ferien:
+
+Massgebendes Alter: <sup>Ferienanspruch:</sup> bis 20 30 Arbeitstage ab 21 25 Arbeitstage ab 50 30 Arbeitstage ab 60 34 Arbeitstage
 
 <sup>2</sup> Die Ferien müssen grundsätzlich im laufenden Kalenderjahr bezogen werden. Die Vorgesetzten können der oder dem Angestellten die Übertragung eines Restanspruchs bis Ende Juni des folgenden Jahres aus besonderen Gründen bewilligen.
 
@@ -112,9 +120,9 @@ Arbeitszeitsaldo
 
 <sup>1</sup> Die Sozialversicherungsprämien werden jeweils von der Besoldung abgezogen. Soweit sie zufolge Leistungen Dritter bei Arbeitsverhinderung den Sozialversicherungen nicht geschuldet sind, werden sie teilweise für Massnahmen zugunsten des Personals verwendet und teilweise dem Personalhilfsfonds zugewiesen. Der Spitalrat bestimmt jährlich die Anteile.
 
-<sup>2</sup> Die Direktorin oder der Direktor wählt auf Amtsdauer eine Fonds-Kommission. Diese besteht aus je einer Vertretung des Personalmanagements und der Personalkommission sowie einer Vertretung des zuständigen Bereichs. *
+<sup>2</sup> Die Direktorin oder der Direktor wählt auf Amtsdauer eine Fonds-Kommission. Diese besteht aus je einer Vertretung des Geschäftsbereichs Human Resources (Geschäftsbereich HR)  und der Personalkommission sowie einer Vertretung des zuständigen Bereichs. *
 
-<sup>3</sup> Die Fonds-Kommission begutachtet die Hilfsgesuche und stellt Antrag. Über Gesuche um Leistungen bis 10 000 Franken entscheidet die Leitung des Personalmanagements, bis 50 000 die Direktorin oder der Direktor und über höhere Leistungen der Spitalrat. Die Entscheide werden vom Personalmanagement vollzogen. *
+<sup>3</sup> Die Fonds-Kommission begutachtet die Hilfsgesuche und stellt Antrag. Über Gesuche um Leistungen bis 10 000 Franken entscheidet die Leitung des Geschäftsbereichs HR, bis 50 000 die Direktorin oder der Direktor und über höhere Leistungen der Spitalrat. Die Entscheide werden vom Geschäftsbereich HR vollzogen. *
 
 #### § 7 Leistungen des Personalhilfsfonds <a id="art-7"></a>
 
@@ -164,17 +172,43 @@ Anerkennung
 
 <sup>2</sup> Die Anerkennung ist ereignisbezogen und kann zu einem beliebigen Zeitpunkt ausgerichtet werden.
 
+#### § 10c * <a id="art-10c"></a>
+
+Funktionszulage
+
+<sup>1</sup> Den Angestellten kann eine Funktionszulage bis zu 25 Prozent des Lohns zugesprochen werden, wenn ihnen besonders qualifizierte Arbeiten oder eine zusätzliche Verantwortung übertragen werden, die nicht mit ihrer Stelle verbunden sind.
+
+<sup>2</sup> Die Höhe der Funktionszulage wird durch die entstehende Mehrbelastung, die zusätzliche Verantwortung sowie den Wert der zusätzlichen Arbeit bestimmt.
+
+<sup>3</sup> Die Funktionszulage wird in der Regel jeweils auf maximal zwei Jahre befristet. Sie wird erneuert, solange die damit verbundenen zusätzlichen Arbeiten oder die zusätzliche Verantwortung übertragen bleiben. Werden diese wesentlich verändert, kann die Zulage angepasst werden.
+
+#### § 10d * <a id="art-10d"></a>
+
+Arbeitsmarktzulage
+
+<sup>1</sup> Den Angestellten kann eine Arbeitsmarktzulage zur Gewinnung oder Erhaltung bis zu 25 Prozent des Lohns zugesprochen werden.
+
+<sup>2</sup> Die Zulage kann befristet oder unbefristet zugesprochen werden. Bei unbefristeten Zulagen wird regelmässig, mindestens jedoch alle zwei Jahre, geprüft, ob die Voraussetzungen noch erfüllt sind.
+
+#### § 10e * <a id="art-10e"></a>
+
+Leistungszulage
+
+<sup>1</sup> Den Angestellten kann eine Leistungszulage bis zu 25 Prozent des Lohns für ausserordentliche Leistungen, welche nicht bereits mit der individuellen Lohnanpassung abgegolten sind, ausgerichtet werden.
+
+<sup>2</sup> Die Leistungszulage ist ereignisbezogen und kann zu einem beliebigen Zeitpunkt ausgerichtet werden.
+
 ### 6 Zuständigkeit
 
 #### § 11 Wahl und Entlassung <a id="art-11"></a>
 
 <sup>1</sup> Zuständig für die Anstellung und die Entlassung von Chefärztinnen und -ärzten ist der Spitalrat auf Antrag der Direktorin oder des Direktors.
 
-<sup>2</sup> Für die Anstellung und Entlassung aller übrigen Mitarbeiter ist die Direktorin oder der Direktor zuständig. Sie oder er kann die Kompetenz mit Ausnahme der Co-Chefärztinnen und -ärzte sowie der Leitenden Ärztinnen und Ärzte dem Personalmanagement delegieren. *
+<sup>2</sup> Für die Anstellung und Entlassung aller übrigen Mitarbeiter ist die Direktorin oder der Direktor zuständig. Sie oder er kann die Kompetenz mit Ausnahme der Co-Chefärztinnen und -ärzte sowie der Leitenden Ärztinnen und Ärzte dem Geschäftsbereich HR delegieren. *
 
 #### § 12 Übrige Personalentscheide <a id="art-12"></a>
 
-<sup>1</sup> Zuständige Behörde für die übrigen Personalentscheide ist die Direktorin oder der Direktor. Sie oder er kann die Befugnis an das Personalmanagement delegieren. *
+<sup>1</sup> Zuständige Behörde für die übrigen Personalentscheide ist die Direktorin oder der Direktor. Sie oder er kann die Befugnis an den Geschäftsbereich HR delegieren. *
 
 ### 7 Sonderbestimmungen
 
@@ -193,6 +227,9 @@ Anerkennung
 | Erlass | 22.11.2007 | 01.01.2008 | Erstfassung | G 2007 620 |
 | § 1 Abs. 3 | 12.11.2015 | 01.01.2016 | eingefügt | G 2015 324 |
 | § 1 Abs. 4 | 12.11.2015 | 01.01.2016 | eingefügt | G 2015 324 |
+| Titel 3a | 18.05.2017 | 01.07.2017 | eingefügt | G 2017-063 |
+
+#### § 3a <sup>18.05.2017</sup> <sup>01.07.2017</sup> <sup>eingefügt</sup> <sup>G 2017-063</sup> <a id="art-3a-2"></a>
 
 #### § 4a <sup>12.11.2015</sup> <sup>01.01.2016</sup> <sup>eingefügt</sup> <sup>G 2015 324</sup> <a id="art-4a-2"></a>
 
@@ -205,7 +242,9 @@ Anerkennung
 | § 5 Abs. 3 | 12.11.2015 | 01.01.2016 | eingefügt | G 2015 324 |
 |---|---|---|---|---|
 | § 6 Abs. 2 | 12.11.2015 | 01.01.2016 | geändert | G 2015 324 |
+| § 6 Abs. 2 | 18.05.2017 | 01.07.2017 | geändert | G 2017-063 |
 | § 6 Abs. 3 | 12.11.2015 | 01.01.2016 | geändert | G 2015 324 |
+| § 6 Abs. 3 | 18.05.2017 | 01.07.2017 | geändert | G 2017-063 |
 
 #### § 7a <sup>21.11.2013</sup> <sup>01.01.2014</sup> <sup>eingefügt</sup> <sup>G 2013 592</sup> <a id="art-7a-2"></a>
 
@@ -223,9 +262,17 @@ Anerkennung
 
 #### § 10b <sup>12.11.2015</sup> <sup>01.01.2016</sup> <sup>eingefügt</sup> <sup>G 2015 324</sup> <a id="art-10b-2"></a>
 
+#### § 10c <sup>18.05.2017</sup> <sup>01.07.2017</sup> <sup>eingefügt</sup> <sup>G 2017-063</sup> <a id="art-10c-2"></a>
+
+#### § 10d <sup>18.05.2017</sup> <sup>01.07.2017</sup> <sup>eingefügt</sup> <sup>G 2017-063</sup> <a id="art-10d-2"></a>
+
+#### § 10e <sup>18.05.2017</sup> <sup>01.07.2017</sup> <sup>eingefügt</sup> <sup>G 2017-063</sup> <a id="art-10e-2"></a>
+
 | § 11 Abs. 2 | 12.11.2015 | 01.01.2016 | geändert | G 2015 324 |
 |---|---|---|---|---|
+| § 11 Abs. 2 | 18.05.2017 | 01.07.2017 | geändert | G 2017-063 |
 | § 12 Abs. 1 | 12.11.2015 | 01.01.2016 | geändert | G 2015 324 |
+| § 12 Abs. 1 | 18.05.2017 | 01.07.2017 | geändert | G 2017-063 |
 | Anhang 1 | 13.11.2014 | 01.01.2015 | Inhalt geändert | G 2014 386 |
 | Anhang 1 | 18.12.2014 | 01.01.2015 | Inhalt geändert | G 2015 14 |
 | Anhang 1 | 12.11.2015 | 01.01.2016 | Inhalt geändert | G 2015 324 |
@@ -257,6 +304,15 @@ Anerkennung
 | 12.11.2015 | 01.01.2016 | § 11 Abs. 2 | geändert | G 2015 324 |
 | 12.11.2015 | 01.01.2016 | § 12 Abs. 1 | geändert | G 2015 324 |
 | 12.11.2015 | 01.01.2016 | Anhang 1 | Inhalt geändert | G 2015 324 |
+| 18.05.2017 | 01.07.2017 | Titel 3a | eingefügt | G 2017-063 |
+| 18.05.2017 | 01.07.2017 | § 3a | eingefügt | G 2017-063 |
+| 18.05.2017 | 01.07.2017 | § 6 Abs. 2 | geändert | G 2017-063 |
+| 18.05.2017 | 01.07.2017 | § 6 Abs. 3 | geändert | G 2017-063 |
+| 18.05.2017 | 01.07.2017 | § 10c | eingefügt | G 2017-063 |
+| 18.05.2017 | 01.07.2017 | § 10d | eingefügt | G 2017-063 |
+| 18.05.2017 | 01.07.2017 | § 10e | eingefügt | G 2017-063 |
+| 18.05.2017 | 01.07.2017 | § 11 Abs. 2 | geändert | G 2017-063 |
+| 18.05.2017 | 01.07.2017 | § 12 Abs. 1 | geändert | G 2017-063 |
 
 1
 
@@ -483,7 +539,7 @@ Im Übrigen gelten für die Co-Chefärztinnen und -ärzte und die Leitenden Ärz
 
 <sup>1</sup> Das Arbeitsverhältnis ist öffentlich-rechtlich im Sinn von § 5 des Personalgesetzes. Es wird in der Regel durch Wahl und deren Annahme begründet.
 
-<sup>2</sup> Das Arbeitsverhältnis ist in der Regel unbefristet und kann in ein befristetes Arbeitsverhältnis umgewandelt werden. 10
+<sup>2</sup> Das Arbeitsverhältnis ist in der Regel unbefristet und kann in ein befristetes Arbeitsverhältnis umgewandelt werden.
 
 ### 2 Rechte und Pflichten
 
