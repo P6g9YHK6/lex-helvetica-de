@@ -3,7 +3,7 @@ canton: "LU"
 nr: "822d"
 title: "Tarifreglement für die Luzerner Psychiatrie"
 link: "https://www.lexfind.ch/fe/de/tol/11690"
-version_date: "2016-01-01"
+version_date: "2017-07-01"
 type: "Reglement"
 in_force_since: "2008-02-01"
 source_format: "pdf"
@@ -11,15 +11,15 @@ source_format: "pdf"
 
 # Nr. 822d Tarifreglement für die Luzerner Psychiatrie
 
-## vom 18. Januar 2008 (Stand 1. Januar 2016)
+## vom 18. Januar 2008 (Stand 1. Juli 2017)
 
 Der Spitalrat der Luzerner Psychiatrie,
 
-gestützt auf die §§ 16 Absatz 2g und 23 Absatz 1 des Spitalgesetzes vom 11. September 2006[^vom_18_januar_2008_stand_1_januar_2016-1], *
+gestützt auf die §§ 16 Absatz 2g und 23 Absatz 1 des Spitalgesetzes vom 11. September 2006[^vom_18_januar_2008_stand_1_juli_2017-1], *
 
 beschliesst:
 
-[^vom_18_januar_2008_stand_1_januar_2016-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen. * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 2008 64 
+[^vom_18_januar_2008_stand_1_juli_2017-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen. * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 2008 64 
 
 ### 1 Allgemeine Bestimmungen
 
@@ -185,7 +185,7 @@ d. Schulkosten.
 
 <sup>1</sup> Für grundversicherte Patientinnen und Patienten gelten die Tarife, die in den Tarifverträgen zwischen der Luzerner Psychiatrie und den Versicherern vereinbart wurden, sofern diese die Kosten übernehmen müssen. *
 
-<sup>2</sup> Kommt kein Tarifvertrag zustande, setzt der Regierungsrat die Tarife fest.
+<sup>2</sup> Kommt kein Tarifvertrag zustande, setzt der zuständige Regierungsrat die Tarife fest. *
 
 <sup>3</sup> Muss ein haftpflichtiger Dritter oder dessen Versicherung die Kosten ganz oder teilweise übernehmen, gelten die §§ 14 und 15.
 
@@ -272,15 +272,15 @@ Taxpunktwerte
 
 Leistungen des Drop-in
 
-<sup>1</sup> Für die heroingestützte Behandlung im Drop-in gilt eine Tagespauschale von Fr. 88.–. Darin eingeschlossen sind die Medikamente. *
+<sup>1</sup> Für die heroingestützte Behandlung im Drop-in gilt eine Tagespauschale von Fr. 80.–. Zusätzlich werden die verwendeten Substitutionsmedikamente verrechnet. *
 
-<sup>2</sup> Für die methadongestützte Behandlung im Drop-in gilt eine Tagespauschale von Fr. 26.–. Darin eingeschlossen sind die Medikamente.
+<sup>2</sup> Für die methadongestützte Behandlung im Drop-in gilt eine Tagespauschale von Fr. 28.–. Zusätzlich werden die verwendeten Substitutionsmedikamente verrechnet. *
 
 ##### § 27 * <a id="art-27"></a>
 
 Leistungen der Tageskliniken
 
-<sup>1</sup> Für Leistungen der Tageskliniken gilt eine Tagespauschale von Fr. 385.–.
+<sup>1</sup> Für Leistungen der Tageskliniken im Kanton Luzern gilt eine Tagespauschale von Fr. 385.–. *
 
 ##### § 27a * <a id="art-27a"></a>
 
@@ -304,6 +304,7 @@ Leistungen der gemeindeintegrierten Akutpsychiatrie
 | § 14 Abs. 1, a. | 21.11.2013 | 01.01.2014 | geändert | G 2014 595 |
 | § 14 Abs. 3 | 13.12.2012 | 01.01.2013 | eingefügt | G 2012 404 |
 | § 17 Abs. 1 | 15.12.2011 | 01.01.2012 | geändert | G 2011 408 |
+| § 17 Abs. 2 | 18.05.2017 | 01.07.2017 | geändert | G 2017-066 |
 | § 20 Abs. 1 | 13.12.2012 | 01.01.2013 | geändert | G 2012 404 |
 
 #### § 24 <sup>15.12.2011</sup> <sup>01.01.2012</sup> <sup>geändert</sup> <sup>G 2011 408</sup> <a id="art-24-2"></a>
@@ -315,8 +316,13 @@ Leistungen der gemeindeintegrierten Akutpsychiatrie
 
 | § 26 Abs. 1 | 13.12.2012 | 01.01.2013 | geändert | G 2012 404 |
 |---|---|---|---|---|
+| § 26 Abs. 1 | 18.05.2017 | 01.07.2017 | geändert | G 2017-066 |
+| § 26 Abs. 2 | 18.05.2017 | 01.07.2017 | geändert | G 2017-066 |
 
 #### § 27 <sup>13.12.2012</sup> <sup>01.01.2013</sup> <sup>geändert</sup> <sup>G 2012 404</sup> <a id="art-27-2"></a>
+
+| § 27 Abs. 1 | 18.05.2017 | 01.07.2017 | geändert | G 2017-066 |
+|---|---|---|---|---|
 
 #### § 27a <sup>13.12.2012</sup> <sup>01.01.2013</sup> <sup>eingefügt</sup> <sup>G 2012 404</sup> <a id="art-27a-2"></a>
 
@@ -339,3 +345,7 @@ Leistungen der gemeindeintegrierten Akutpsychiatrie
 | 13.12.2012 | 01.01.2013 | § 27a | eingefügt | G 2012 404 |
 | 21.11.2013 | 01.01.2014 | § 14 Abs. 1, a. | geändert | G 2014 595 |
 | 17.12.2015 | 01.01.2016 | § 24 Abs. 1, a. | geändert | G 2015 376 |
+| 18.05.2017 | 01.07.2017 | § 17 Abs. 2 | geändert | G 2017-066 |
+| 18.05.2017 | 01.07.2017 | § 26 Abs. 1 | geändert | G 2017-066 |
+| 18.05.2017 | 01.07.2017 | § 26 Abs. 2 | geändert | G 2017-066 |
+| 18.05.2017 | 01.07.2017 | § 27 Abs. 1 | geändert | G 2017-066 |

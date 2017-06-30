@@ -3,7 +3,7 @@ canton: "LU"
 nr: "822c"
 title: "Finanzreglement der Luzerner Psychiatrie"
 link: "https://www.lexfind.ch/fe/de/tol/11686"
-version_date: "2012-01-01"
+version_date: "2017-07-01"
 type: "Reglement"
 in_force_since: "2008-02-01"
 source_format: "pdf"
@@ -11,15 +11,15 @@ source_format: "pdf"
 
 # Nr. 822c Finanzreglement der Luzerner Psychiatrie
 
-## vom 18. Januar 2008 (Stand 1. Januar 2012)
+## vom 18. Januar 2008 (Stand 1. Juli 2017)
 
 Der Spitalrat der Luzerner Psychiatrie,
 
-gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_18_januar_2008_stand_1_januar_2012-1],
+gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_18_januar_2008_stand_1_juli_2017-1],
 
 beschliesst:
 
-[^vom_18_januar_2008_stand_1_januar_2012-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen. * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 2008 58 
+[^vom_18_januar_2008_stand_1_juli_2017-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen. * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 2008 58 
 
 ### 1 Allgemeine Bestimmungen
 
@@ -35,7 +35,7 @@ beschliesst:
 
 <sup>2</sup> Das Rechnungswesen der Luzerner Psychiatrie orientiert sich an den gesetzlichen Vorschriften, an anerkannten Grundsätzen der Branche und an den reglementarischen Vorschriften der Luzerner Psychiatrie. 2
 
-<sup>3</sup> Der Spitalrat legt die Standards für das finanzielle und das betriebliche Rechnungswesen fest, soweit diese nicht durch den Kanton Luzern im Leistungsauftrag und in der Leistungsvereinbarung vorgegeben sind. *
+<sup>3</sup> Der Spitalrat legt die Standards für das finanzielle und das betriebliche Rechnungswesen fest, soweit diese nicht durch den Kanton Luzern in der Eignerstrategie, im Leistungsauftrag und in der Leistungsvereinbarung vorgegeben sind. *
 
 <sup>4</sup> Der Direktor oder die Direktorin organisiert das Rechnungswesen.
 
@@ -45,19 +45,19 @@ beschliesst:
 
 <sup>2</sup> Der Finanz- und Entwicklungsplan umfasst einen Planungshorizont von fünf Jahren und ist jährlich zu aktualisieren.
 
-<sup>3</sup> Für die Erarbeitung des Finanz- und Entwicklungsplans ist der Direktor oder die Direktorin zuständig. Der Spitalrat verabschiedet den Finanz- und Entwicklungsplan und unterbreitet diesen dem Gesundheits- und Sozialdepartement.
+<sup>3</sup> Für die Erarbeitung des Finanz- und Entwicklungsplans ist der Direktor oder die Direktorin zuständig. Der Spitalrat verabschiedet den Finanz- und Entwicklungsplan und unterbreitet diesen dem Gesundheits- und Sozialdepartement des Kantons Luzern. *
 
 #### § 4 Leistungsauftrag, Leistungsvereinbarung und Budget <a id="art-4"></a>
 
 <sup>1</sup> ... *
 
-<sup>2</sup> Der Direktor oder die Direktorin erstellt auf der Basis des Leistungsauftrags beziehungsweise der Leistungsvereinbarung mit dem Kanton Luzern, der unternehmerischen Zielsetzung sowie der finanziellen Planungsvorgaben das Budget.
+<sup>2</sup> Der Direktor oder die Direktorin erstellt auf der Basis der Eignerstrategie des Kantons Luzern, des Leistungsauftrags beziehungsweise der Leistungsvereinbarung mit dem Kanton Luzern, der unternehmerischen Zielsetzung sowie der finanziellen Planungsvorgaben das Budget. *
 
-<sup>3</sup> Der Spitalrat beschliesst das Jahresbudget und gibt es dem Gesundheits- und Sozialdepartement zur Kenntnis. *
+<sup>3</sup> Der Spitalrat beschliesst das Jahresbudget und gibt es dem Gesundheits- und Sozialdepartement des Kantons Luzern zur Kenntnis. *
 
 #### § 5 Berichterstattung und interne Kontrolle <a id="art-5"></a>
 
-<sup>1</sup> Die Berichterstattung zuhanden des Gesundheits- und Sozialdepartementes erfolgt nach den Vorgaben aus dem Spitalgesetz, dem Leistungsauftrag und der Leistungsvereinbarung. *
+<sup>1</sup> Die Berichterstattung zuhanden des Gesundheits- und Sozialdepartementes des Kantons Luzern erfolgt nach den Vorgaben des Spitalgesetzes und der Eignerstrategie des Kantons Luzern sowie des  Leistungsauftrags und der Leistungsvereinbarung mit dem Kanton Luzern. *
 
 <sup>2</sup> Der Spitalrat regelt das betriebsinterne Kontrollsystem und das Risikomanagement.
 
@@ -71,15 +71,15 @@ beschliesst:
 
 Liegenschaften
 
-<sup>1</sup> Die Rechte und Pflichten im Zusammenhang mit der Nutzung der Liegenschaften sind in den entsprechenden Vereinbarungen mit dem Kanton geregelt.
+<sup>1</sup> Die Rechte und Pflichten im Zusammenhang mit der Nutzung der Liegenschaften sind in den entsprechenden Vereinbarungen mit dem Kanton Luzern geregelt. *
 
 ### 3 Mittelherkunft, Mittelverwendung, finanzielle Kompetenzen
 
 #### § 7 Mittelherkunft und Mittelverwendung <a id="art-7"></a>
 
-<sup>1</sup> Die Luzerner Psychiatrie finanziert ihre Leistungen namentlich mit a. Vergütungen der Patienten und Patientinnen, b. Vergütungen der Versicherer, c. Vergütungen anderer Kantone, d. Einnahmen aus Dienstleistungen für Dritte, e. Fremdmitteln, f. Dotationskapital, g. * ihrem Staatsbeitrag des Kantons, h. Fonds, Drittmitteln und weiteren finanziellen Zuwendungen.
+<sup>1</sup> Die Luzerner Psychiatrie finanziert ihre Leistungen namentlich mit a. Vergütungen der Patienten und Patientinnen, b. Vergütungen der Versicherer, c. * Vergütungen der Kantone, d. Einnahmen aus Dienstleistungen für Dritte, e. Fremdmitteln, f. Dotationskapital, g. * ihrem Staatsbeitrag des Kantons, h. Fonds, Drittmitteln und weiteren finanziellen Zuwendungen.
 
-<sup>2</sup> Für die Verwendung des Staatsbeitrages und der Eigenmittel gelten die Bestimmungen des Spitalgesetzes. *
+<sup>2</sup> Für die Verwendung des Staatsbeitrages und der Eigenmittel gelten die Bestimmungen des Spitalgesetzes des Kantons Luzern. *
 
 <sup>3</sup> Der Direktor oder die Direktorin regelt die finanziellen Vorgaben für die einzelnen Organisationseinheiten der Luzerner Psychiatrie, soweit sie nicht durch den Spitalrat vorgegeben sind.
 
@@ -89,7 +89,7 @@ Liegenschaften
 
 <sup>2</sup> Es setzt sich zusammen aus Sach- und Bareinlagen.
 
-<sup>3</sup> Der Spitalrat beantragt bei ausgewiesenem Bedarf die Erhöhung des Dotationskapitals beim Regierungsrat. Die Eingabe umfasst einen Antrag zur Höhe und zum Bezug des Dotationskapitals sowie eine Begründung.
+<sup>3</sup> Der Spitalrat beantragt bei ausgewiesenem Bedarf die Erhöhung des Dotationskapitals beim Regierungsrat des Kantons Luzern. Die Eingabe umfasst einen Antrag zur Höhe und zum Bezug des Dotationskapitals sowie eine Begründung. *
 
 #### § 9 Fonds, Drittmittel und übrige finanzielle Zuwendungen <a id="art-9"></a>
 
@@ -141,7 +141,7 @@ Liegenschaften
 
 #### § 15 Revisionsstelle <a id="art-15"></a>
 
-<sup>1</sup> Die Revisionsstelle wird durch den Regierungsrat gewählt.
+<sup>1</sup> Die Revisionsstelle wird durch den Regierungsrat des Kantons Luzern gewählt. *
 
 <sup>2</sup> Der Spitalrat und der Direktor oder die Direktorin stellen der Revisionsstelle alle erforderlichen Unterlagen zur Verfügung und erteilen die benötigten Auskünfte.
 
@@ -157,15 +157,25 @@ Liegenschaften
 |---|---|---|---|---|
 | Erlass | 18.01.2008 | 01.02.2008 | Erstfassung | G 2008 58 |
 | § 2 Abs. 3 | 15.12.2011 | 01.01.2012 | geändert | G 2011 406 |
+| § 2 Abs. 3 | 18.05.2017 | 01.07.2017 | geändert | G 2017-065 |
+| § 3 Abs. 3 | 18.05.2017 | 01.07.2017 | geändert | G 2017-065 |
 | § 4 Abs. 1 | 15.12.2011 | 01.01.2012 | aufgehoben | G 2011 406 |
+| § 4 Abs. 2 | 18.05.2017 | 01.07.2017 | geändert | G 2017-065 |
 | § 4 Abs. 3 | 15.12.2011 | 01.01.2012 | geändert | G 2011 406 |
+| § 4 Abs. 3 | 18.05.2017 | 01.07.2017 | geändert | G 2017-065 |
 | § 5 Abs. 1 | 15.12.2011 | 01.01.2012 | geändert | G 2011 406 |
+| § 5 Abs. 1 | 18.05.2017 | 01.07.2017 | geändert | G 2017-065 |
 
 #### § 6 <sup>15.12.2011</sup> <sup>01.01.2012</sup> <sup>geändert</sup> <sup>G 2011 406</sup> <a id="art-6-2"></a>
 
-| § 7 Abs. 1, g. | 15.12.2011 | 01.01.2012 | geändert | G 2011 406 |
+| § 6 Abs. 1 | 18.05.2017 | 01.07.2017 | geändert | G 2017-065 |
 |---|---|---|---|---|
+| § 7 Abs. 1, c. | 18.05.2017 | 01.07.2017 | geändert | G 2017-065 |
+| § 7 Abs. 1, g. | 15.12.2011 | 01.01.2012 | geändert | G 2011 406 |
 | § 7 Abs. 2 | 15.12.2011 | 01.01.2012 | geändert | G 2011 406 |
+| § 7 Abs. 2 | 18.05.2017 | 01.07.2017 | geändert | G 2017-065 |
+| § 8 Abs. 3 | 18.05.2017 | 01.07.2017 | geändert | G 2017-065 |
+| § 15 Abs. 1 | 18.05.2017 | 01.07.2017 | geändert | G 2017-065 |
 
 7
 
@@ -181,3 +191,13 @@ Liegenschaften
 | 15.12.2011 | 01.01.2012 | § 6 | geändert | G 2011 406 |
 | 15.12.2011 | 01.01.2012 | § 7 Abs. 1, g. | geändert | G 2011 406 |
 | 15.12.2011 | 01.01.2012 | § 7 Abs. 2 | geändert | G 2011 406 |
+| 18.05.2017 | 01.07.2017 | § 2 Abs. 3 | geändert | G 2017-065 |
+| 18.05.2017 | 01.07.2017 | § 3 Abs. 3 | geändert | G 2017-065 |
+| 18.05.2017 | 01.07.2017 | § 4 Abs. 2 | geändert | G 2017-065 |
+| 18.05.2017 | 01.07.2017 | § 4 Abs. 3 | geändert | G 2017-065 |
+| 18.05.2017 | 01.07.2017 | § 5 Abs. 1 | geändert | G 2017-065 |
+| 18.05.2017 | 01.07.2017 | § 6 Abs. 1 | geändert | G 2017-065 |
+| 18.05.2017 | 01.07.2017 | § 7 Abs. 1, c. | geändert | G 2017-065 |
+| 18.05.2017 | 01.07.2017 | § 7 Abs. 2 | geändert | G 2017-065 |
+| 18.05.2017 | 01.07.2017 | § 8 Abs. 3 | geändert | G 2017-065 |
+| 18.05.2017 | 01.07.2017 | § 15 Abs. 1 | geändert | G 2017-065 |

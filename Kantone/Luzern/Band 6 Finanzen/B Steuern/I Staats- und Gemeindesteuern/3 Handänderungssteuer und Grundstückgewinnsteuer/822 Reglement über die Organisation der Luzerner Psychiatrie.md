@@ -3,7 +3,7 @@ canton: "LU"
 nr: "822"
 title: "Reglement über die Organisation der Luzerner Psychiatrie"
 link: "https://www.lexfind.ch/fe/de/tol/11659"
-version_date: "2013-01-01"
+version_date: "2017-07-01"
 type: "Reglement"
 in_force_since: "2008-01-01"
 source_format: "pdf"
@@ -11,15 +11,15 @@ source_format: "pdf"
 
 # Nr. 822 Reglement über die Organisation der Luzerner Psychiatrie
 
-## vom 23. Oktober 2007 (Stand 1. Januar 2013)
+## vom 23. Oktober 2007 (Stand 1. Juli 2017)
 
 Der Spitalrat der Luzerner Psychiatrie,
 
-gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_23_oktober_2007_stand_1_januar_2013-1],
+gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_23_oktober_2007_stand_1_juli_2017-1],
 
 beschliesst:
 
-[^vom_23_oktober_2007_stand_1_januar_2013-1]: SRL Nr. 800a * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 2007 612 
+[^vom_23_oktober_2007_stand_1_juli_2017-1]: SRL Nr. 800a * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 2007 612 
 
 ### 1 Allgemeine Bestimmungen
 
@@ -51,17 +51,17 @@ beschliesst:
 
 Aufgaben und Befugnisse
 
-<sup>1</sup> Der Spitalrat a. legt die normativen und strategischen Vorgaben für die Luzerner Psychiatrie fest, b. wirkt zusammen mit dem Gesundheits- und Sozialdepartement bei der Erarbeitung des Leistungsauftrages zuhanden des Regierungsrates mit, c. schliesst mit dem Kanton beziehungsweise dem Gesundheits- und Sozialdepartement die Leistungsvereinbarungen ab, d. beschliesst die Programme mit den entsprechenden Ressourcen (Budget, Stellen, Investitionen), e. bringt dem Gesundheits- und Sozialdepartement das Jahresbudget zur Kenntnis, f. unterbreitet dem Gesundheits- und Sozialdepartement den Finanz- und Entwicklungsplan zur Abstimmung mit dem Aufgaben- und Finanzplan des Kantons sowie mit der rollenden Investitionsplanung, g. stellt dem Regierungsrat Antrag zur Höhe und zum Bezug des Dotationskapitals sowie des Staatsbeitrages, h. entscheidet über die Höhe des Anteils am Betriebsgewinn, der der Pflichtreserve zuzuweisen ist, i. stellt dem Regierungsrat Antrag zur Verteilung der Gewinne und zur Tragung der Verluste, j. nimmt die durch den Direktor oder die Direktorin abzuschliessenden Tarifverträge mit den Leistungsfinanzierern zur Kenntnis, k. legt die Rechnungsgrundsätze nach anerkannten Richtlinien fest und berücksichtigt dabei die Vorgaben aus dem Leistungsauftrag, l. sorgt für ein dem Unternehmen angepasstes internes Kontrollsystem und Risikomanagement, m. erstellt den Geschäftsbericht (inkl. Jahresrechnung), n. erlässt die notwendigen Reglemente, namentlich das Reglement über die Organisation der Luzerner Psychiatrie, das Patientenreglement, das Personalreglement, das Finanzreglement und das Tarifreglement, o. wählt den Direktor oder die Direktorin und übt die Aufsicht über die Direktion aus, 3
+<sup>1</sup> Der Spitalrat a. legt die normativen und strategischen Vorgaben für die Luzerner Psychiatrie fest, b. * wirkt zusammen mit dem Gesundheits- und Sozialdepartement des Kantons Luzern, dem Finanzdepartement des Kantons Obwalden sowie der Gesundheits- und Sozialdirektion des Kantons Nidwalden bei der Erarbeitung des jeweiligen Leistungsauftrages zuhanden des Regierungsrates mit, c. * schliesst mit dem jeweiligen Kanton beziehungsweise dem Gesundheits- und Sozialdepartement des Kantons Luzern, dem Finanzdepartement des Kantons Obwalden sowie der Gesundheits- und Sozialdirektion des Kantons Nidwalden die Leistungsvereinbarungen ab, d. beschliesst die Programme mit den entsprechenden Ressourcen (Budget, Stellen, Investitionen), e. * bringt dem Gesundheits- und Sozialdepartement des Kantons Luzern das Jahresbudget zur Kenntnis, f. * unterbreitet dem Gesundheits- und Sozialdepartement des Kantons Luzern den Finanz- und Entwicklungsplan zur Abstimmung mit dem Aufgaben- und Finanzplan des Kantons Luzern sowie mit der rollenden Investitionsplanung, g. * stellt dem Regierungsrat des Kantons Luzern Antrag zur Höhe und zum Bezug des Dotationskapitals sowie des Staatsbeitrages, h. entscheidet über die Höhe des Anteils am Betriebsgewinn, der der Pflichtreserve zuzuweisen ist, i. * stellt dem Regierungsrat des Kantons Luzern Antrag zur Verteilung der Gewinne und zur Tragung der Verluste, j. nimmt die durch den Direktor oder die Direktorin abzuschliessenden Tarifverträge mit den Leistungsfinanzierern zur Kenntnis, k. * legt die Rechnungsgrundsätze nach anerkannten Richtlinien fest und berücksichtigt dabei die Vorgaben aus den Leistungsaufträgen mit den Kantonen Luzern, Obwalden und Nidwalden, l. sorgt für ein dem Unternehmen angepasstes internes Kontrollsystem und Risikomanagement, 3
 
-p. wählt die Chefärztinnen und -ärzte auf Antrag des Direktors oder der Direktorin, q. entscheidet über Beschwerden gegen Entscheide des Direktors oder der Direktorin, r. regelt die erstinstanzlichen Entscheidungsbefugnisse der Organe und Organisationseinheiten des Unternehmens, s. erstattet dem Gesundheits- und Sozialdepartement im Rahmen des Beteiligungscontrollings Bericht, t. ordnet auf Antrag des Direktors oder der Direktorin Betriebseinschränkungen mit besonderem Ausmass an und hebt diese wieder auf, u. stellt der Revisionsstelle alle erforderlichen Unterlagen zur Verfügung und erteilt die notwendigen Auskünfte.
+m. * erstellt den Geschäftsbericht der Luzerner Psychiatrie (inkl. Jahresrechnung), n. erlässt die notwendigen Reglemente, namentlich das Reglement über die Organisation der Luzerner Psychiatrie, das Patientenreglement, das Personalreglement, das Finanzreglement und das Tarifreglement, o. wählt den Direktor oder die Direktorin und übt die Aufsicht über die Direktion aus, p. wählt die Chefärztinnen und -ärzte auf Antrag des Direktors oder der Direktorin, q. entscheidet über Beschwerden gegen Entscheide des Direktors oder der Direktorin, r. regelt die erstinstanzlichen Entscheidungsbefugnisse der Organe und Organisationseinheiten des Unternehmens, s. * erstattet dem Gesundheits- und Sozialdepartement des Kantons Luzern im Rahmen des Beteiligungscontrollings Bericht, t. ordnet auf Antrag des Direktors oder der Direktorin Betriebseinschränkungen mit besonderem Ausmass an und hebt diese wieder auf, u. stellt der Revisionsstelle alle erforderlichen Unterlagen zur Verfügung und erteilt die notwendigen Auskünfte.
 
 #### § 6 Sitzungen, Einberufung und Traktandierung <a id="art-6"></a>
 
 <sup>1</sup> Der Spitalrat tagt, sooft es die Geschäfte erfordern, mindestens aber viermal jährlich.
 
-<sup>2</sup> Die Einberufung erfolgt durch den Präsidenten oder die Präsidentin. Jedes Mitglied des Spitalrates sowie der Direktor oder die Direktorin und die Vertretung des Gesundheits- und Sozialdepartementes sind berechtigt, die Einberufung unter Angabe der Gründe zu verlangen.
+<sup>2</sup> Die Einberufung erfolgt durch den Präsidenten oder die Präsidentin. Jedes Mitglied des Spitalrates sowie der Direktor oder die Direktorin und die Vertretung des Gesundheits- und Sozialdepartementes des Kantons Luzern sind berechtigt, die Einberufung unter Angabe der Gründe zu verlangen. *
 
-<sup>3</sup> Die Einberufung erfolgt mindestens 14 Tage im Voraus schriftlich und unter Angabe der Traktanden. Vorbehalten bleibt eine dringende Einberufung in ausserordentlichen Situationen.
+<sup>3</sup> Die Einberufung erfolgt mindestens 10 Tage im Voraus schriftlich und unter Angabe der Traktanden. Vorbehalten bleibt eine dringende Einberufung in ausserordentlichen Situationen. *
 
 <sup>4</sup> Der Präsident oder die Präsidentin führt den Vorsitz.
 
@@ -75,13 +75,13 @@ p. wählt die Chefärztinnen und -ärzte auf Antrag des Direktors oder der Direk
 
 <sup>2</sup> Für Änderungen dieses Reglements muss eine Mehrheit von zwei Dritteln der stimmberechtigten Mitglieder anwesend sein.
 
-<sup>3</sup> Der Spitalrat fasst seine Beschlüsse mit der Mehrheit der abgegebenen Stimmen. Bei Stimmengleichheit hat der Präsident oder die Präsidentin den Stichentscheid.
+<sup>3</sup> Der Spitalrat fasst seine Beschlüsse mit der Mehrheit der abgegebenen Stimmen. Bei Stimmengleichheit hat der Präsident oder die Präsidentin den Stichentscheid. 4
 
-<sup>4</sup> Auf Anordnung des Präsidenten oder der Präsidentin können Beschlüsse des Spitalrates auf dem Zirkularweg per Briefpost, Telefax oder E-Mail gefasst werden, ausgenommen ein stimmberechtigtes Mitglied verlangt die mündliche Beratung. 4
+<sup>4</sup> Auf Anordnung des Präsidenten oder der Präsidentin können Beschlüsse des Spitalrates auf dem Zirkularweg per Briefpost, Telefax oder E-Mail gefasst werden, ausgenommen ein stimmberechtigtes Mitglied verlangt die mündliche Beratung.
 
 <sup>5</sup> Der Spitalrat kann die Vorbereitung und Ausführung seiner Beschlüsse und die Überwachung von Geschäften Ausschüssen oder einzelnen Mitgliedern zuweisen. Der Präsident oder die Präsidentin des Spitalrates ist verantwortlich für eine angemessene Berichterstattung.
 
-<sup>6</sup> Die Beschlüsse sind mit einer in der Regel kurzen, zusammenfassenden Wiedergabe der Erwägungen zu protokollieren. Das Protokoll ist vom Präsidenten oder der Präsidentin und dem Sekretär oder der Sekretärin zu unterzeichnen. Es ist zu genehmigen und allen Mitgliedern des Spitalrates, dem Direktor oder der Direktorin sowie der Vertretung des Gesundheits- und Sozialdepartementes zuzustellen. Dies gilt auch für Zirkularbeschlüsse.
+<sup>6</sup> Die Beschlüsse sind mit einer in der Regel kurzen, zusammenfassenden Wiedergabe der Erwägungen zu protokollieren. Das Protokoll ist vom Präsidenten oder der Präsidentin und dem Sekretär oder der Sekretärin zu unterzeichnen. Es ist zu genehmigen und allen Mitgliedern des Spitalrates, dem Direktor oder der Direktorin sowie der Vertretung des Gesundheits- und Sozialdepartementes des Kantons Luzern zuzustellen. Dies gilt auch für Zirkularbeschlüsse. *
 
 <sup>7</sup> Die Mitglieder des Spitalrates sind verpflichtet, in den Ausstand zu treten, wenn Geschäfte behandelt werden, die ihre eigenen Interessen oder die Interessen von ihnen nahestehenden natürlichen oder juristischen Personen berühren.
 
@@ -93,11 +93,11 @@ p. wählt die Chefärztinnen und -ärzte auf Antrag des Direktors oder der Direk
 
 #### § 9 Präsident oder Präsidentin des Spitalrates <a id="art-9"></a>
 
-<sup>1</sup> Der Präsident oder die Präsidentin hat im Wesentlichen folgende Aufgaben: a. Festsetzung, Einberufung, Vorbereitung und Traktandierung der Sitzungen des Spitalrates, b. Leitung von Sitzungen des Spitalrates, c. Überwachung der Einhaltung und Durchsetzung der Beschlüsse des Spitalrates sowie der vom Spitalrat genehmigten Reglemente, Richtlinien und Weisungen, d. Informationsaustausch innerhalb des Spitalrates, mit dem Gesundheits- und Sozialdepartement sowie mit dem Direktor oder der Direktorin, e. Information gegen aussen über die Angelegenheiten des Spitalrates, f. jährliche Durchführung des Mitarbeitergesprächs mit dem Direktor oder der Direktorin.
+<sup>1</sup> Der Präsident oder die Präsidentin hat im Wesentlichen folgende Aufgaben: a. Festsetzung, Einberufung, Vorbereitung und Traktandierung der Sitzungen des Spitalrates, b. Leitung von Sitzungen des Spitalrates, c. Überwachung der Einhaltung und Durchsetzung der Beschlüsse des Spitalrates sowie der vom Spitalrat genehmigten Reglemente, Richtlinien und Weisungen, d. * Informationsaustausch innerhalb des Spitalrates, mit dem Gesundheits- und Sozialdepartement des Kantons Luzern, dem Finanzdepartement des Kantons Obwalden, der Gesundheits- und Sozialdirektion des Kantons Nidwalden sowie mit dem Direktor oder der Direktorin, e. Information gegen aussen über die Angelegenheiten des Spitalrates, f. jährliche Durchführung des Mitarbeitergesprächs mit dem Direktor oder der Direktorin. 5
 
 #### § 10 Zeichnungsberechtigung <a id="art-10"></a>
 
-<sup>1</sup> Für den Spitalrat zeichnet der Präsident oder die Präsidentin mit einem vom Spitalrat bezeichneten weiteren Mitglied. Ist der Präsident oder die Präsidentin verhindert, zeichnet der Vizepräsident oder die Vizepräsidentin. Vorbehalten bleiben die Absätze 2 und 3. 5
+<sup>1</sup> Für den Spitalrat zeichnet der Präsident oder die Präsidentin mit einem vom Spitalrat bezeichneten weiteren Mitglied. Ist der Präsident oder die Präsidentin verhindert, zeichnet der Vizepräsident oder die Vizepräsidentin. Vorbehalten bleiben die Absätze 2 und 3.
 
 <sup>2</sup> Bei protokollierten Beschlüssen, Entscheiden über Verwaltungsbeschwerden und Rechtskraftbescheinigungen betreffend Verfügungen des Direktors oder der Direktorin zeichnet der Präsident oder die Präsidentin einzeln. Im Verhinderungsfall zeichnet der Vizepräsident oder die Vizepräsidentin einzeln.
 
@@ -117,9 +117,9 @@ p. wählt die Chefärztinnen und -ärzte auf Antrag des Direktors oder der Direk
 
 #### § 13 Aufgaben und Befugnisse <a id="art-13"></a>
 
-<sup>1</sup> Der Direktor oder die Direktorin a. stellt die Betriebsführung nach anerkannten betriebswirtschaftlichen Grundsätzen sicher, b. erarbeitet die normative und strategische Ausrichtung zuhanden des Spitalrates, c. erarbeitet die Grundlagen für den Leistungsauftrag und die Leistungsvereinbarungen mit den Behörden zuhanden des Spitalrates, d. setzt den behördlichen Leistungsauftrag beziehungsweise die Leistungsvereinbarungen um, e. setzt die normativen und strategischen Ziele und Programme gemäss Beschluss des Spitalrates mit den entsprechenden Ressourcen (Budget, Stellen, Investitionen) um, f. unterstützt den Spitalrat in der Erstellung des Finanz- und Entwicklungsplans zur Abstimmung mit der mittelfristigen Planung des Kantons, g. unterbreitet dem Spitalrat Grundlagen für das Jahresbudget, h. bereitet den Geschäftsbericht (inkl. Jahresrechnung) zuhanden des Spitalrates vor, i. schliesst Tarifverträge nach Rücksprache mit dem Gesundheits- und Sozialdepartement ab, j. führt die Evaluation von Chefärztinnen und -ärzten und die Antragsstellung zuhanden des Spitalrates aus, k. wählt den Stellvertreter oder die Stellvertreterin des Direktors oder der Direktorin, 6
+<sup>1</sup> Der Direktor oder die Direktorin a. stellt die Betriebsführung nach anerkannten betriebswirtschaftlichen Grundsätzen sicher, b. erarbeitet die normative und strategische Ausrichtung zuhanden des Spitalrates, c. * erarbeitet die Grundlagen für die Leistungsaufträge und die Leistungsvereinbarungen mit den Behörden zuhanden des Spitalrates, d. * setzt die behördlichen Leistungsaufträge beziehungsweise die Leistungsvereinbarungen um, e. setzt die normativen und strategischen Ziele und Programme gemäss Beschluss des Spitalrates mit den entsprechenden Ressourcen (Budget, Stellen, Investitionen) um, f. * unterstützt den Spitalrat in der Erstellung des Finanz- und Entwicklungsplans zur Abstimmung mit der mittelfristigen Planung des Kantons Luzern, g. unterbreitet dem Spitalrat Grundlagen für das Jahresbudget, h. bereitet den Geschäftsbericht (inkl. Jahresrechnung) zuhanden des Spitalrates vor, 6
 
-l. wählt die Co-Chefärztinnen und -ärzte, die Leitenden Ärztinnen und Ärzte sowie die Oberärztinnen und -ärzte, m. wählt das übrige Personal, soweit er oder sie die Kompetenz nicht an andere Stellen oder Personen delegiert hat, n. stellt ein umfassendes Qualitätsmanagement sicher, o. stellt das Unternehmens- und Leistungscontrolling sicher, p. setzt ein dem Unternehmen angepasstes internes Kontrollsystem und Risikomanagement um, q. betreibt Öffentlichkeitsarbeit und entwickelt und pflegt Netzwerke, r. definiert Informationsgrundsätze und stellt die Koordination des Informationsflusses und der Zusammenarbeit zwischen den Bereichen sicher, s. erlässt Weisungen und Richtlinien im eigenen Kompetenzbereich, t. ordnet Betriebseinschränkungen an oder hebt diese auf, u. nimmt zu Fragen des Spitalrates Stellung, v. stellt der Revisionsstelle im Auftrag des Spitalrates alle erforderlichen Unterlagen zur Verfügung und erteilt die notwendigen Auskünfte, w. führt alle weiteren Geschäfte, die keinem anderen Organ übertragen sind.
+i. * schliesst Tarifverträge nach Rücksprache mit dem Gesundheits- und Sozialdepartement des Kantons Luzern ab, j. führt die Evaluation von Chefärztinnen und -ärzten und die Antragsstellung zuhanden des Spitalrates aus, k. wählt den Stellvertreter oder die Stellvertreterin des Direktors oder der Direktorin, l. wählt die Co-Chefärztinnen und -ärzte, die Leitenden Ärztinnen und Ärzte sowie die Oberärztinnen und -ärzte, m. wählt das übrige Personal, soweit er oder sie die Kompetenz nicht an andere Stellen oder Personen delegiert hat, n. stellt ein umfassendes Qualitätsmanagement sicher, o. stellt das Unternehmens- und Leistungscontrolling sicher, p. setzt ein dem Unternehmen angepasstes internes Kontrollsystem und Risikomanagement um, q. betreibt Öffentlichkeitsarbeit und entwickelt und pflegt Netzwerke, r. definiert Informationsgrundsätze und stellt die Koordination des Informationsflusses und der Zusammenarbeit zwischen den Bereichen sicher, s. erlässt Weisungen und Richtlinien im eigenen Kompetenzbereich, t. ordnet Betriebseinschränkungen an oder hebt diese auf, u. nimmt zu Fragen des Spitalrates Stellung, v. stellt der Revisionsstelle im Auftrag des Spitalrates alle erforderlichen Unterlagen zur Verfügung und erteilt die notwendigen Auskünfte, w. führt alle weiteren Geschäfte, die keinem anderen Organ übertragen sind.
 
 #### § 14 Zeichnungsbefugnisse <a id="art-14"></a>
 
@@ -135,11 +135,11 @@ l. wählt die Co-Chefärztinnen und -ärzte, die Leitenden Ärztinnen und Ärzte
 
 <sup>1</sup> Die Geschäftsleitung ist das beratende Gremium des Direktors oder der Direktorin.
 
-<sup>2</sup> Die Mitglieder der Geschäftsleitung wahren bei ihrer Tätigkeit die Gesamtinteressen des Betriebs.
+<sup>2</sup> Die Mitglieder der Geschäftsleitung wahren bei ihrer Tätigkeit die Gesamtinteressen des Betriebs. 7
 
 #### § 16 Zusammensetzung, Wahl und Stellvertretung <a id="art-16"></a>
 
-<sup>1</sup> Die Geschäftsleitung besteht aus dem Direktor oder der Direktorin, den Chefärzten und Chefärztinnen, der Leitung Pflegedienst, der Leitung Personalmanagement und Kommunikation sowie aus der Leitung Betriebswirtschaft und Infrastruktur. Diese sind von Amtes wegen Mitglied der Geschäftsleitung. * 7
+<sup>1</sup> Die Geschäftsleitung besteht aus dem Direktor oder der Direktorin, den Chefärzten und Chefärztinnen, der Leitung Pflegedienst, der Leitung Human Resources sowie aus der Leitung Betriebswirtschaft und Infrastruktur. Diese sind von Amtes wegen Mitglied der Geschäftsleitung. *
 
 <sup>2</sup> Der Direktor oder die Direktorin präsidiert die Geschäftsleitung. Die Stellvertretung wird vom stellvertretenden Direktor oder der stellvertretenden Direktorin wahrgenommen.
 
@@ -161,7 +161,7 @@ l. wählt die Co-Chefärztinnen und -ärzte, die Leitenden Ärztinnen und Ärzte
 
 #### § 18a * <a id="art-18a"></a>
 
-<sup>1</sup> Der Stab Direktion ist eine Organisationseinheit, die den Direktor oder die Direktorin bei der Erfüllung seiner oder ihrer Aufgaben unterstützt.
+<sup>1</sup> Der Stab Direktion ist eine Organisationseinheit, die den Direktor oder die Direktorin bei der Erfüllung seiner oder ihrer Aufgaben unterstützt. 8
 
 ### 6 Schlussbestimmungen
 
@@ -169,7 +169,7 @@ l. wählt die Co-Chefärztinnen und -ärzte, die Leitenden Ärztinnen und Ärzte
 
 <sup>1</sup> Der Spitalrat regelt das Nähere in Reglementen, insbesondere im Finanzreglement, im Personalreglement, im Patientenreglement sowie im Tarifreglement.
 
-<sup>2</sup> Der Direktor oder die Direktorin legt die weitere Organisation fest. 8
+<sup>2</sup> Der Direktor oder die Direktorin legt die weitere Organisation fest.
 
 #### § 20 Geheimhaltung <a id="art-20"></a>
 
@@ -188,8 +188,26 @@ l. wählt die Co-Chefärztinnen und -ärzte, die Leitenden Ärztinnen und Ärzte
 
 #### § 5 <sup>15.12.2011</sup> <sup>01.01.2012</sup> <sup>geändert</sup> <sup>G 2011 401</sup> <a id="art-5-2"></a>
 
-| § 16 Abs. 1 | 13.12.2012 | 01.01.2013 | geändert | G 2012 398 |
+| § 5 Abs. 1, b. | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
 |---|---|---|---|---|
+| § 5 Abs. 1, c. | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
+| § 5 Abs. 1, e. | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
+| § 5 Abs. 1, f. | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
+| § 5 Abs. 1, g. | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
+| § 5 Abs. 1, i. | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
+| § 5 Abs. 1, k. | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
+| § 5 Abs. 1, m. | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
+| § 5 Abs. 1, s. | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
+| § 6 Abs. 2 | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
+| § 6 Abs. 3 | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
+| § 7 Abs. 6 | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
+| § 9 Abs. 1, d. | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
+| § 13 Abs. 1, c. | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
+| § 13 Abs. 1, d. | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
+| § 13 Abs. 1, f. | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
+| § 13 Abs. 1, i. | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
+| § 16 Abs. 1 | 13.12.2012 | 01.01.2013 | geändert | G 2012 398 |
+| § 16 Abs. 1 | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
 | Titel 5 | 13.12.2012 | 01.01.2013 | eingefügt | G 2012 398 |
 
 #### § 18a <sup>13.12.2012</sup> <sup>01.01.2013</sup> <sup>eingefügt</sup> <sup>G 2012 398</sup> <a id="art-18a-2"></a>
@@ -206,3 +224,21 @@ l. wählt die Co-Chefärztinnen und -ärzte, die Leitenden Ärztinnen und Ärzte
 | 13.12.2012 | 01.01.2013 | § 16 Abs. 1 | geändert | G 2012 398 |
 | 13.12.2012 | 01.01.2013 | Titel 5 | eingefügt | G 2012 398 |
 | 13.12.2012 | 01.01.2013 | § 18a | eingefügt | G 2012 398 |
+| 18.05.2017 | 01.07.2017 | § 5 Abs. 1, b. | geändert | G 2017-062 |
+| 18.05.2017 | 01.07.2017 | § 5 Abs. 1, c. | geändert | G 2017-062 |
+| 18.05.2017 | 01.07.2017 | § 5 Abs. 1, e. | geändert | G 2017-062 |
+| 18.05.2017 | 01.07.2017 | § 5 Abs. 1, f. | geändert | G 2017-062 |
+| 18.05.2017 | 01.07.2017 | § 5 Abs. 1, g. | geändert | G 2017-062 |
+| 18.05.2017 | 01.07.2017 | § 5 Abs. 1, i. | geändert | G 2017-062 |
+| 18.05.2017 | 01.07.2017 | § 5 Abs. 1, k. | geändert | G 2017-062 |
+| 18.05.2017 | 01.07.2017 | § 5 Abs. 1, m. | geändert | G 2017-062 |
+| 18.05.2017 | 01.07.2017 | § 5 Abs. 1, s. | geändert | G 2017-062 |
+| 18.05.2017 | 01.07.2017 | § 6 Abs. 2 | geändert | G 2017-062 |
+| 18.05.2017 | 01.07.2017 | § 6 Abs. 3 | geändert | G 2017-062 |
+| 18.05.2017 | 01.07.2017 | § 7 Abs. 6 | geändert | G 2017-062 |
+| 18.05.2017 | 01.07.2017 | § 9 Abs. 1, d. | geändert | G 2017-062 |
+| 18.05.2017 | 01.07.2017 | § 13 Abs. 1, c. | geändert | G 2017-062 |
+| 18.05.2017 | 01.07.2017 | § 13 Abs. 1, d. | geändert | G 2017-062 |
+| 18.05.2017 | 01.07.2017 | § 13 Abs. 1, f. | geändert | G 2017-062 |
+| 18.05.2017 | 01.07.2017 | § 13 Abs. 1, i. | geändert | G 2017-062 |
+| 18.05.2017 | 01.07.2017 | § 16 Abs. 1 | geändert | G 2017-062 |
