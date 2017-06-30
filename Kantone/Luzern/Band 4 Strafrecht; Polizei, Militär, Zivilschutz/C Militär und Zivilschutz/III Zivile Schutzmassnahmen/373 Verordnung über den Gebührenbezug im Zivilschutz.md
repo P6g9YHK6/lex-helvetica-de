@@ -3,7 +3,7 @@ canton: "LU"
 nr: "373"
 title: "Verordnung über den Gebührenbezug im Zivilschutz"
 link: "https://srl.lu.ch/app/de/texts_of_law/373"
-version_date: "2004-01-01"
+version_date: "2017-07-01"
 type: "Verordnung"
 adopted: "1988-06-24"
 in_force_since: "2004-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über den Gebührenbezug im Zivilschutz
 
-vom 24.06.1988 (Stand 01.01.2004)
+vom 24.06.1988 (Stand 01.07.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -39,7 +39,7 @@ beschliesst:
 
 <sup>1</sup> Die Bemessung der Gebühr erfolgt nach festen Ansätzen oder nach Zeitaufwand.
 
-<sup>2</sup> Wird die Gebühr nach Zeitaufwand berechnet, ist von einem Stundenansatz von 100 Franken pro Person auszugehen.
+<sup>2</sup> Wird die Gebühr nach Zeitaufwand berechnet, ist von einem Stundenansatz von 120 Franken pro Person auszugehen.
 
 ### § 4 Übrige Kosten <a id="art-4"></a>
 
@@ -55,18 +55,18 @@ beschliesst:
 
 <sup>1</sup> Für die Abnahme der Schutzräume beträgt die Gebühr je nach Anzahl der Schutzplätze:
 
-- a. bis 25: · Fr. 100.–
-- b. bei 26–50: · Fr. 120.–
-- c. bei 51–75: · Fr. 140.–
-- d. bei 76–100: · Fr. 150.–
-- e. bei 101–150: · Fr. 175.–
-- f. bei 151–200: · Fr. 200.–
+- a. bis 50: · Fr. 250.–
+- b. bei 51–100: · Fr. 280.–
+- c. bei 101–150: · Fr. 350.–
+- d. bei 151–200: · Fr. 380.–
+- e. …
+- f. …
 
-<sup>2</sup> Für jede Nachkontrolle wird eine Gebühr von 100 Franken erhoben.
+<sup>2</sup> Für jede Nachkontrolle wird eine Gebühr von mindestens 200 Franken erhoben.
 
 ### § 7 Nachkontrolle bei periodischer Schutzraumkontrolle <a id="art-7"></a>
 
-<sup>1</sup> Für jede Nachkontrolle der kantonalen Behörde, die nach der periodischen Schutzraumkontrolle durch die Organe des Zivilschutzes der Gemeinden nötig wird, beträgt die Gebühr 100 Franken.
+<sup>1</sup> Für jede Nachkontrolle der kantonalen Behörde, die nach der periodischen Schutzraumkontrolle durch die Organe des Zivilschutzes der Gemeinden nötig wird, beträgt die Gebühr mindestens 200 Franken.
 
 ## 3
 
@@ -101,3 +101,12 @@ G 1988 113
 | 16.12.2003 | 01.01.2004 | § 5 | geändert | G 2003 411 |
 | 16.12.2003 | 01.01.2004 | § 6 | geändert | G 2003 411 |
 | 16.12.2003 | 01.01.2004 | § 7 | geändert | G 2003 411 |
+| 30.05.2017 | 01.07.2017 | § 3 Abs. 2 | geändert | G 2017-060 |
+| 30.05.2017 | 01.07.2017 | § 6 Abs. 1, a. | geändert | G 2017-060 |
+| 30.05.2017 | 01.07.2017 | § 6 Abs. 1, b. | geändert | G 2017-060 |
+| 30.05.2017 | 01.07.2017 | § 6 Abs. 1, c. | geändert | G 2017-060 |
+| 30.05.2017 | 01.07.2017 | § 6 Abs. 1, d. | geändert | G 2017-060 |
+| 30.05.2017 | 01.07.2017 | § 6 Abs. 1, e. | aufgehoben | G 2017-060 |
+| 30.05.2017 | 01.07.2017 | § 6 Abs. 1, f. | aufgehoben | G 2017-060 |
+| 30.05.2017 | 01.07.2017 | § 6 Abs. 2 | geändert | G 2017-060 |
+| 30.05.2017 | 01.07.2017 | § 7 Abs. 1 | geändert | G 2017-060 |
