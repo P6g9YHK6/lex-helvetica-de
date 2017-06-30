@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [752.11](752.11%20Vollzugsverordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20eidgen%C3%B6ssischen%20Gew%C3%A4sserschutzgesetz.md) | Vollzugsverordnung zum Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz |  | 2004-10-01 | 2012-01-01 |
 | [752.2](752.2%20Vollzugsgesetz%20zur%20eidgen%C3%B6ssischen%20Gew%C3%A4sserschutzgesetzgebung%20%28GSchVG%29.md) | Vollzugsgesetz zur eidgenössischen Gewässerschutzgesetzgebung | GSchVG | 2003-01-01 | 2011-04-19 |
 | [752.21](752.21%20Verordnung%20zum%20Vollzugsgesetz%20zur%20eidgen%C3%B6ssischen%20Gew%C3%A4sserschutzgesetzgebung%20%28GSchVV%29.md) | Verordnung zum Vollzugsgesetz zur eidgenössischen Gewässerschutzgesetzgebung | GSchVV | 2003-01-01 | 2011-06-21 |
 | [752.511](752.511%20Vereinbarung%20zwischen%20den%20Kantonen%20Thurgau%20und%20St.Gallen%20%C3%BCber%20den%20Bau%20und%20Betrieb%20einer%20gemeinsamen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Thurgau und St.Gallen über den Bau und Betrieb einer gemeinsamen zentralen Abwasserreinigungsanlage durch die thurgauischen Ortsgemeinden Arbon und Frasnacht, die thurgauischen Munizipalgemeinden Horn, Roggwil und Egnach sowie die st.gallischen politischen Gemeinden Berg, Mörschwil, Steinach und Tübach |  | 1967-02-07 | 1967-02-07 |
