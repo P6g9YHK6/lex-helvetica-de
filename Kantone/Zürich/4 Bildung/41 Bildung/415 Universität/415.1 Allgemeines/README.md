@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -26,4 +26,3 @@
 | [415.165](415.165%20Reglement%20%C3%BCber%20die%20Verwendung%20des%20Forschungskredits%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Reglement über die Verwendung des Forschungskredits der Universität Zürich |  | 2001-06-11 | 2012-02-01 |
 | [415.17](415.17%20Interkantonale%20Universit%C3%A4tsvereinbarung%20%28Beitritt%29.md) | Interkantonale Universitätsvereinbarung (Beitritt) | Interkantonale Universitätsvereinbarung, IUV | 1998-04-01 | 1998-04-01 |
 | [415.171](415.171%20Gesetz%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20den%20schweizerischen%E2%80%A6%20%28Hochschulkonkordat%29.md) | Gesetz über den Beitritt zur Interkantonalen Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat) |  | 2000-07-26 | 2015-01-01 |
-| [415.19](415.19%20Gesetz%20%C3%BCber%20die%20Teilverlegung%20der%20Universit%C3%A4t.md) | Gesetz über die Teilverlegung der Universität |  | 1971-03-14 | 1971-03-14 |
