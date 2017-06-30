@@ -3,7 +3,7 @@ canton: "LU"
 nr: "778"
 title: "Verordnung über den Gebührenbezug des Strassenverkehrsamtes"
 link: "https://srl.lu.ch/app/de/texts_of_law/778"
-version_date: "2016-02-01"
+version_date: "2017-07-01"
 type: "Verordnung"
 adopted: "2001-10-30"
 in_force_since: "2006-05-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über den Gebührenbezug des Strassenverkehrsamtes
 
-vom 30.10.2001 (Stand 01.02.2016)
+vom 30.10.2001 (Stand 01.07.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -125,6 +125,8 @@ beschliesst:
 
 <sup>2</sup> Plombierungen und die Kontrolle von Farbänderungen sind gebührenfrei.
 
+<sup>3</sup> Die Gebühr für technische Auskünfte im Zusammenhang mit Fahrzeugprüfungen wird nach Zeitaufwand gemäss dem Stundenansatz für Fahrzeugprüfungen gemäss § 8 Absatz 1a festgesetzt.
+
 ### § 13 Waaggebühr <a id="art-13"></a>
 
 <sup>1</sup> Die Waaggebühr beträgt je nach Gewicht 5 bis 35 Franken.
@@ -141,7 +143,9 @@ beschliesst:
 
 ### § 15 Terminverschiebung <a id="art-15"></a>
 
-<sup>1</sup> Die Gebühr für die Verschiebung des Termins für die Theorieprüfung beträgt 10 Franken, für die praktische Prüfung 20 Franken.
+<sup>1</sup> Die Gebühr für die Verschiebung des Termins für die Theorieprüfung beträgt 10 Franken, für die praktische Prüfung 20 Franken. Die Verschiebung des Termins für die Fahrzeugprüfung ist unter Vorbehalt der Regelung in Absatz 2 gebührenfrei.
+
+<sup>2</sup> Nimmt das Strassenverkehrsamt die Terminverschiebung auf Ersuchen hin vor, beträgt die Gebühr für die Verschiebung der Theorieprüfung oder der Fahrzeugprüfung 20 Franken, für die praktische Prüfung 30 Franken.
 
 ### § 16 Ausfall einer Prüfung <a id="art-16"></a>
 
@@ -161,21 +165,21 @@ beschliesst:
 - d. den Ersatz eines Lernfahr- oder Schiffsführerausweises infolge Verlusts (Duplikat) oder Änderungen irgendwelcher Art · Fr. 30.–
 - e. das erstmalige Ausstellen eines Führerausweises im Kreditkartenformat (FAK) · Fr. 45.–
 - f. den Ersatz eines Führerausweises im Kreditkartenformat (FAK) infolge Verlusts oder Änderungen irgendwelcher Art · Fr. 25.–
-- g. die Umschreibung eines ausländischen Führerausweises · Fr. 90.–
+- g. die Umschreibung eines ausländischen Führerausweises · Fr. 95.–
 
-<sup>2</sup> Gebührenfrei sind Adressänderungen innerhalb des Kantonsgebietes, das Eintragen der Änderung der Staatsangehörigkeit, das Eintragen oder die Löschung von Auflagen sowie die freiwillige Löschung von Kategorien, ausgenommen bei gleichzeitigem Umtausch in einen FAK.
+<sup>2</sup> …
 
 ### § 18 Ausweise für Fahrzeuge und Schiffe <a id="art-18"></a>
 
 <sup>1</sup> Die Gebühren betragen für
 
 - a. das Ausstellen eines Fahrzeug- oder Schiffsausweises · Fr. 30.–
-- b. das Ausstellen eines Anhangs zum Fahrzeugausweis oder eines Duplikats, den Ersatz unleserlicher Ausweise sowie Änderungen in Ausweisen auf Veranlassung des Halters oder der Halterin · Fr. 25.–
+- b. das Ausstellen eines Anhangs zum Fahrzeugausweis oder eines Duplikats, den Ersatz unleserlicher Ausweise sowie Änderungen in Ausweisen · Fr. 25.–
 - c. das Eintragen des Codes 178 «Halterwechsel verboten» zusätzlich zur Ausweisgebühr · Fr. 30.–
 - d. das Ausstellen eines Fahrzeugausweises oder Duplikats für Motorfahrräder und Motorfahrräder mit elektrischer Tretunterstützung (E-Bikes) · Fr. 25.–
 - e. das Ausstellen eines internationalen Zulassungsscheins · Fr. 20.–
 
-<sup>2</sup> Gebührenfrei sind Adressänderungen innerhalb des Kantonsgebietes, das Eintragen der Änderung der Staatsangehörigkeit, das Eintragen (ausgenommen Code 178) oder die Löschung von Auflagen sowie die Verlängerung von befristeten Ausweisen.
+<sup>2</sup> …
 
 <sup>3</sup> Vor Bezug des Tagesausweises kann zur Sicherstellung der Unkosten bei verspäteter Rückgabe der Kontrollschilder ein Depot bis 500 Franken verlangt werden.
 
@@ -232,7 +236,7 @@ beschliesst:
 - k. das Ausstellen der CE-Schiffsprüfungsprotokolle · Fr. 40.–
 - l. das Ausstellen von ADR/SDR-Zulassungsbescheinigungen · Fr. 40.–
 - m. die Verlängerung von ADR/SDR-Zulassungsbescheinigungen · Fr. 20.–
-- n. das Aufgebot zur periodischen Kontrolluntersuchung für Personen über 70 Jahre und Inhaberinnen und Inhaber von Ausweisen berufsmässiger Kategorien (medizinische Gruppen 1 und 2) · Fr. 20.–
+- n. das Aufgebot zur periodischen Kontrolluntersuchung für Personen über 70 Jahre und Inhaberinnen und Inhaber von Ausweisen berufsmässiger Kategorien (medizinische Gruppen 1 und 2) · Fr. 25.–
 - o. das Ausstellen oder die Verlängerung einer Ärzteparkkarte · Fr. 50.–
 
 <sup>2</sup> …
@@ -302,6 +306,8 @@ beschliesst:
 <sup>1</sup> Die Gebühren für die Anordnung oder Aufhebung von Administrativmassnahmen (namentlich Verweigerung, Verwarnung, Entzug oder Aberkennung des Lernfahr-, Führer- oder Schiffsführerausweises und Wiedererteilung von Ausweisen) sowie für die Anordnung des Besuchs von Verkehrsunterricht betragen 50 bis 800 Franken.
 
 <sup>2</sup> Die Gebühr für den Besuch des Verkehrsunterrichts wird nach Aufwand festgesetzt.
+
+<sup>2<sup>bis</sup></sup> Die Gebühr für den Eintrag über den Abschluss der obligatorischen Fahrausbildung (Absolvierung des Verkehrskundeunterrichts oder praktische Motorradgrundschulung) beträgt 20 Franken. Einträge, welche elektronisch durch Fahrlehrerinnen oder Fahrlehrer vorgenommen werden, sind gebührenfrei.
 
 <sup>3</sup> Die Gebühr für die Anordnung eines Entzugs oder einer Verweigerung des Fahrzeug- oder Schiffsausweises oder der Kontrollschilder beträgt pro Fahrzeug oder Schiff 150 Franken.
 
@@ -404,3 +410,12 @@ G 2001 369
 | 09.12.2015 | 01.02.2016 | § 19 Abs. 1, b. | geändert | G 2015 365 |
 | 09.12.2015 | 01.02.2016 | § 27 Abs. 6 | eingefügt | G 2015 365 |
 | 09.12.2015 | 01.02.2016 | § 27 Abs. 7 | eingefügt | G 2015 365 |
+| 30.05.2017 | 01.07.2017 | § 12 Abs. 3 | eingefügt | G 2017-061 |
+| 30.05.2017 | 01.07.2017 | § 15 Abs. 1 | geändert | G 2017-061 |
+| 30.05.2017 | 01.07.2017 | § 15 Abs. 2 | eingefügt | G 2017-061 |
+| 30.05.2017 | 01.07.2017 | § 17 Abs. 1, g. | geändert | G 2017-061 |
+| 30.05.2017 | 01.07.2017 | § 17 Abs. 2 | aufgehoben | G 2017-061 |
+| 30.05.2017 | 01.07.2017 | § 18 Abs. 1, b. | geändert | G 2017-061 |
+| 30.05.2017 | 01.07.2017 | § 18 Abs. 2 | aufgehoben | G 2017-061 |
+| 30.05.2017 | 01.07.2017 | § 21 Abs. 1, n. | geändert | G 2017-061 |
+| 30.05.2017 | 01.07.2017 | § 27 Abs. 2<sup>bis</sup> | eingefügt | G 2017-061 |
