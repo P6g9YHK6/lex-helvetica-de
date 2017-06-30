@@ -3,7 +3,7 @@ canton: "LU"
 nr: "822a"
 title: "Personalreglement für die Luzerner Psychiatrie"
 link: "https://www.lexfind.ch/fe/de/tol/11662"
-version_date: "2016-01-01"
+version_date: "2017-07-01"
 type: "Reglement"
 in_force_since: "2008-01-01"
 source_format: "pdf"
@@ -11,15 +11,15 @@ source_format: "pdf"
 
 # Nr. 822a Personalreglement für die Luzerner Psychiatrie
 
-## vom 22. November 2007 (Stand 1. Januar 2016)
+## vom 22. November 2007 (Stand 1. Juli 2017)
 
 Der Spitalrat der Luzerner Psychiatrie,
 
-gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_22_november_2007_stand_1_januar_2016-1],
+gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_22_november_2007_stand_1_juli_2017-1],
 
 beschliesst:
 
-[^vom_22_november_2007_stand_1_januar_2016-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_22_november_2007_stand_1_juli_2017-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## 1 Allgemeine Bestimmung
 
@@ -47,21 +47,27 @@ Die Umsetzung dieser Grundsätze ist Aufgabe aller Vorgesetzten und Mitarbeitend
 
 <sup>2</sup> In besonderen Fällen kann die Luzerner Psychiatrie anstelle des öffentlich-rechtlichen Arbeitsverhältnisses zivilrechtliche Arbeitsverträge abschliessen für: a. Zusatzanstellungen sowie fremdfinanzierte Stellen, b. Aushilfen, c. befristete Anstellungen, d. Praktika mit Ausbildungsvereinbarungen, e. Belegärztinnen und -ärzte sowie Médecins adjoints.
 
+## 3a Arbeitszeit *
+
+### § 3a * <a id="art-3a"></a>
+
+<sup>1</sup> Die allgemeine wöchentlich Arbeitszeit der Angestellten im Vollamt beträgt im Jahresdurchschnitt 42 Stunden, die allgemeine tägliche Arbeitszeit 8,4 Stunden. Vorbehalten bleiben die Sonderbestimmungen für Ärztinnen und Ärzte gemäss Anhang 1 des Reglements.
+
 ## 4 Rechte
 
-### §
-
-4 Dienstaltersgeschenk
-
-<sup>1</sup> Die Angestellten erhalten nach 10 und 15 Dienstjahren 5 Arbeitstage, nach 20, 25 und 35 Dienstjahren 10 Arbeitstage sowie nach 30 und 40 Dienstjahren 20 Arbeitstage besoldeten Urlaub. In Ausnahmefällen kann das Dienstaltersgeschenk im gegenseitigen Einvernehmen in Form von Geld ausgerichtet werden.
+### § 4 <a id="art-4"></a>
 
 <sup>2</sup> Die Dienstjahre werden längstens bis zum 65. Altersjahr berücksichtigt. Wurde das Arbeitsverhältnis unterbrochen, werden die Dienstjahre vor dem Unterbruch mitgezählt.
 
 <sup>3</sup> Bei Teilzeitbeschäftigung, Beendigung oder Nichterneuerung des Arbeitsverhältnisses wegen Arbeitsunfähigkeit und beim Altersrücktritt, besteht ein anteilsmässiger Anspruch auf das Dienstaltersgeschenk.
 
+### Ordentlicher Ferienanspruch und Ferienbezug
+
 ### Ferienanspruch: 30 Arbeitstage 25 Arbeitstage 30 Arbeitstage 34 Arbeitstage
 
 #### § 4a * <a id="art-4a"></a>
+
+<sup>1</sup> Die Angestellten haben jedes Kalenderjahr Anspruch auf folgende Ferien:
 
 Massgebendes Alter: bis 20 ab 21 ab 50 ab 60
 
@@ -69,25 +75,23 @@ Massgebendes Alter: bis 20 ab 21 ab 50 ab 60
 
 <sup>3</sup> Im Übrigen gelten die Bestimmungen des kantonalen Personalrechts zu den Ferien.
 
-### Arbeitsfreie Tage
-
-### Sonntage, Neujahr, Berchtoldstag, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Fronleichnam, 1. August, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis, Weihnachten, Stephanstag.
+### Arbeitsfreie Tage Sonntage, Neujahr, Berchtoldstag, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Fronleichnam, 1. August, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis, Weihnachten, Stephanstag.
 
 #### § 4b * <a id="art-4b"></a>
 
 <sup>1</sup> Arbeitsfrei sind: a. b.
 
-### Arbeitszeitsaldo
-
 #### § 4c * <a id="art-4c"></a>
 
-<sup>1</sup> Ein positiver oder negativer Arbeitszeitsaldo errechnet sich aus der Differenz zwischen der tatsächlich geleisteten und der täglichen Soll-Arbeitszeit.
-
-<sup>2</sup> Der positive Arbeitszeitsaldo darf Ende Jahr 75 Stunden nicht überschreiten. Ein höherer Saldo ist weder vom Dezember auf den Januar übertragbar noch wird er ausbezahlt. In begründeten Fällen kann die Direktion Ausnahmen bewilligen.
-
-<sup>3</sup> Der negative Arbeitszeitsaldo darf Ende Jahr 50 Stunden nicht überschreiten. In begründeten Fällen kann die Direktorin oder der Direktor Ausnahmen oder im Einvernehmen mit den Angestellten unbesoldeten Urlaub bewilligen.
+### Überstunden
 
 #### § 4d * <a id="art-4d"></a>
+
+<sup>1</sup> Als Überstunden gilt die Arbeitszeit, die bei der Arbeit nach Dienstplan oder bei Schichtbetrieb auf Anordnung der vorgesetzten Person oder mit nachträglicher Bewilligung innert Monatsfrist, über die persönliche Arbeitsverpflichtung hinaus geleistet wird. Die oder der Angestellte ist verpflichtet, in besonderen Fällen Überstunden in zumutbarem Ausmass zu leisten.
+
+<sup>2</sup> Überstunden sind durch Freizeit im gleichen Ausmass auszugleichen, sobald das betrieblich möglich ist. In begründeten Fällen ist auch eine Vergütung der Überstunden möglich, die ohne Zuschlag geleistet wird.
+
+<sup>3</sup> Der Anspruch auf Ausgleich oder Vergütung muss spätestens ein Jahr nach der Leistung der Überstunden geltend gemacht werden.
 
 ### Personalhilfsfonds
 
@@ -99,33 +103,21 @@ Massgebendes Alter: bis 20 ab 21 ab 50 ab 60
 
 <sup>3</sup> Die Direktorin oder der Direktor kann ausserhalb des Personalhilfsfonds finanzielle Leistungen für ausgewiesene nicht gedeckte Kosten von Polizei- und Strafverfahren gewähren, die im Zusammenhang mit ihrer Tätigkeit bei der Luzerner Psychiatrie stehen. *
 
-### Führung des Personalhilfsfonds
-
 #### § 6 <a id="art-6"></a>
 
-<sup>1</sup> Die Sozialversicherungsprämien werden jeweils von der Besoldung abgezogen. Soweit sie zufolge Leistungen Dritter bei Arbeitsverhinderung den Sozialversicherungen nicht geschuldet sind, werden sie teilweise für Massnahmen zugunsten des Personals verwendet und teilweise dem Personalhilfsfonds zugewiesen. Der Spitalrat bestimmt jährlich die Anteile.
+#### §
 
-<sup>2</sup> Die Direktorin oder der Direktor wählt auf Amtsdauer eine Fonds-Kommission. Diese besteht aus je einer Vertretung des Personalmanagements und der Personalkommission sowie einer Vertretung des zuständigen Bereichs. *
-
-<sup>3</sup> Die Fonds-Kommission begutachtet die Hilfsgesuche und stellt Antrag. Über Gesuche um Leistungen bis 10 000 Franken entscheidet die Leitung des Personalmanagements, bis 50 000 die Direktorin oder der Direktor und über höhere Leistungen der Spitalrat. Die Entscheide werden vom Personalmanagement vollzogen. *
-
-### Leistungen des Personalhilfsfonds
-
-#### § 7 <a id="art-7"></a>
+7 Leistungen des Personalhilfsfonds
 
 <sup>1</sup> Unter den Voraussetzungen des § 5 dieses Reglements, können den Angestellten oder den Bezügerinnen und Bezügern einer Alters- oder Invalidenrente der zuständigen Vorsorgeeinrichtung zinslose Darlehen gewährt oder Geldleistungen ausgerichtet werden. Die Kombination beider Leistungsarten ist möglich.
 
 <sup>2</sup> Art und Höhe der Leistungen richten sich insbesondere nach dem Grund des Gesuchs, nach der wirtschaftlichen Lage der Gesuchstellerin oder des Gesuchstellers, nach den persönlichen Umständen, nach der bisherigen Dauer des Arbeitsverhältnisses und nach den zukünftigen Erwerbsmöglichkeiten.
 
-### …
+#### § 7a * … <a id="art-7a"></a>
 
-#### § 7a * <a id="art-7a"></a>
+#### § 7b * … <a id="art-7b"></a>
 
-### …
-
-#### § 7b * <a id="art-7b"></a>
-
-#### § 7c * <a id="art-7c"></a>
+#### § 7c * … <a id="art-7c"></a>
 
 ## 5 Verschiedene Bestimmungen
 
@@ -149,11 +141,7 @@ Massgebendes Alter: bis 20 ab 21 ab 50 ab 60
 
 <sup>1</sup> Der Spitalrat kann eine Zusatzvorsorge für leitende Angestellte abschliessen.
 
-### §
-
-10a * Krankentaggeldversicherung
-
-<sup>1</sup> Die Direktorin oder der Direktor kann für die Lohnfortzahlung bei Krankheit eine Krankentaggeldversicherung abschliessen.
+### § 10a * <a id="art-10a"></a>
 
 ### §
 
@@ -163,15 +151,43 @@ Massgebendes Alter: bis 20 ab 21 ab 50 ab 60
 
 <sup>2</sup> Die Anerkennung ist ereignisbezogen und kann zu einem beliebigen Zeitpunkt ausgerichtet werden.
 
+### §
+
+10c * Funktionszulage
+
+<sup>1</sup> Den Angestellten kann eine Funktionszulage bis zu 25 Prozent des Lohns zugesprochen werden, wenn ihnen besonders qualifizierte Arbeiten oder eine zusätzliche Verantwortung übertragen werden, die nicht mit ihrer Stelle verbunden sind.
+
+<sup>2</sup> Die Höhe der Funktionszulage wird durch die entstehende Mehrbelastung, die zusätzliche Verantwortung sowie den Wert der zusätzlichen Arbeit bestimmt.
+
+<sup>3</sup> Die Funktionszulage wird in der Regel jeweils auf maximal zwei Jahre befristet. Sie wird erneuert, solange die damit verbundenen zusätzlichen Arbeiten oder die zusätzliche Verantwortung übertragen bleiben. Werden diese wesentlich verändert, kann die Zulage angepasst werden.
+
+### §
+
+10d * Arbeitsmarktzulage
+
+<sup>1</sup> Den Angestellten kann eine Arbeitsmarktzulage zur Gewinnung oder Erhaltung bis zu 25 Prozent des Lohns zugesprochen werden.
+
+<sup>2</sup> Die Zulage kann befristet oder unbefristet zugesprochen werden. Bei unbefristeten Zulagen wird regelmässig, mindestens jedoch alle zwei Jahre, geprüft, ob die Voraussetzungen noch erfüllt sind.
+
+### §
+
+10e * Leistungszulage
+
+<sup>1</sup> Den Angestellten kann eine Leistungszulage bis zu 25 Prozent des Lohns für ausserordentliche Leistungen, welche nicht bereits mit der individuellen Lohnanpassung abgegolten sind, ausgerichtet werden.
+
+<sup>2</sup> Die Leistungszulage ist ereignisbezogen und kann zu einem beliebigen Zeitpunkt ausgerichtet werden.
+
 ## 6 Zuständigkeit
 
 ### § 11 <a id="art-11"></a>
+
+<sup>2</sup> Für die Anstellung und Entlassung aller übrigen Mitarbeiter ist die Direktorin oder der Direktor zuständig. Sie oder er kann die Kompetenz mit Ausnahme der Co-Chefärztinnen und -ärzte sowie der Leitenden Ärztinnen und Ärzte dem Geschäftsbereich HR delegieren. *
 
 ### §
 
 12 Übrige Personalentscheide
 
-<sup>1</sup> Zuständige Behörde für die übrigen Personalentscheide ist die Direktorin oder der Direktor. Sie oder er kann die Befugnis an das Personalmanagement delegieren. *
+<sup>1</sup> Zuständige Behörde für die übrigen Personalentscheide ist die Direktorin oder der Direktor. Sie oder er kann die Befugnis an den Geschäftsbereich HR delegieren. *
 
 ## 7 Sonderbestimmungen
 
@@ -192,6 +208,9 @@ Massgebendes Alter: bis 20 ab 21 ab 50 ab 60
 | Erlass | 22.11.2007 | 01.01.2008 | Erstfassung | G 2007 620 |
 | § 1 Abs. 3 | 12.11.2015 | 01.01.2016 | eingefügt | G 2015 324 |
 | § 1 Abs. 4 | 12.11.2015 | 01.01.2016 | eingefügt | G 2015 324 |
+| Titel 3a | 18.05.2017 | 01.07.2017 | eingefügt | G 2017-063 |
+
+### § 3a <sup>18.05.2017</sup> <sup>01.07.2017</sup> <sup>eingefügt</sup> <sup>G 2017-063</sup> <a id="art-3a"></a>
 
 ### § 4a <sup>12.11.2015</sup> <sup>01.01.2016</sup> <sup>eingefügt</sup> <sup>G 2015 324</sup> <a id="art-4a"></a>
 
@@ -204,7 +223,9 @@ Massgebendes Alter: bis 20 ab 21 ab 50 ab 60
 | § 5 Abs. 3 | 12.11.2015 | 01.01.2016 | eingefügt | G 2015 324 |
 |---|---|---|---|---|
 | § 6 Abs. 2 | 12.11.2015 | 01.01.2016 | geändert | G 2015 324 |
+| § 6 Abs. 2 | 18.05.2017 | 01.07.2017 | geändert | G 2017-063 |
 | § 6 Abs. 3 | 12.11.2015 | 01.01.2016 | geändert | G 2015 324 |
+| § 6 Abs. 3 | 18.05.2017 | 01.07.2017 | geändert | G 2017-063 |
 
 ### § 7a <sup>21.11.2013</sup> <sup>01.01.2014</sup> <sup>eingefügt</sup> <sup>G 2013 592</sup> <a id="art-7a"></a>
 
@@ -220,15 +241,23 @@ Massgebendes Alter: bis 20 ab 21 ab 50 ab 60
 
 ### § 10a <sup>12.11.2015</sup> <sup>01.01.2016</sup> <sup>eingefügt</sup> <sup>G 2015 324</sup> <a id="art-10a"></a>
 
+### § 10b <sup>12.11.2015</sup> <sup>01.01.2016</sup> <sup>eingefügt</sup> <sup>G 2015 324</sup> <a id="art-10b"></a>
+
+### § 10c <sup>18.05.2017</sup> <sup>01.07.2017</sup> <sup>eingefügt</sup> <sup>G 2017-063</sup> <a id="art-10c"></a>
+
+### § 10d <sup>18.05.2017</sup> <sup>01.07.2017</sup> <sup>eingefügt</sup> <sup>G 2017-063</sup> <a id="art-10d"></a>
+
 ### 1 Anhang 1
 
 ### 13
 
-#### § 10b <sup>12.11.2015</sup> <sup>01.01.2016</sup> <sup>eingefügt</sup> <sup>G 2015 324</sup> <a id="art-10b"></a>
+#### § 10e <sup>18.05.2017</sup> <sup>01.07.2017</sup> <sup>eingefügt</sup> <sup>G 2017-063</sup> <a id="art-10e"></a>
 
 | § 11 Abs. 2 | 12.11.2015 | 01.01.2016 | geändert | G 2015 324 |
 |---|---|---|---|---|
+| § 11 Abs. 2 | 18.05.2017 | 01.07.2017 | geändert | G 2017-063 |
 | § 12 Abs. 1 | 12.11.2015 | 01.01.2016 | geändert | G 2015 324 |
+| § 12 Abs. 1 | 18.05.2017 | 01.07.2017 | geändert | G 2017-063 |
 | Anhang 1 | 13.11.2014 | 01.01.2015 | Inhalt geändert | G 2014 386 |
 | Anhang 1 | 18.12.2014 | 01.01.2015 | Inhalt geändert | G 2015 14 |
 | Anhang 1 | 12.11.2015 | 01.01.2016 | Inhalt geändert | G 2015 324 |
@@ -260,6 +289,15 @@ Massgebendes Alter: bis 20 ab 21 ab 50 ab 60
 | 12.11.2015 | 01.01.2016 | § 11 Abs. 2 | geändert | G 2015 324 |
 | 12.11.2015 | 01.01.2016 | § 12 Abs. 1 | geändert | G 2015 324 |
 | 12.11.2015 | 01.01.2016 | Anhang 1 | Inhalt geändert | G 2015 324 |
+| 18.05.2017 | 01.07.2017 | Titel 3a | eingefügt | G 2017-063 |
+| 18.05.2017 | 01.07.2017 | § 3a | eingefügt | G 2017-063 |
+| 18.05.2017 | 01.07.2017 | § 6 Abs. 2 | geändert | G 2017-063 |
+| 18.05.2017 | 01.07.2017 | § 6 Abs. 3 | geändert | G 2017-063 |
+| 18.05.2017 | 01.07.2017 | § 10c | eingefügt | G 2017-063 |
+| 18.05.2017 | 01.07.2017 | § 10d | eingefügt | G 2017-063 |
+| 18.05.2017 | 01.07.2017 | § 10e | eingefügt | G 2017-063 |
+| 18.05.2017 | 01.07.2017 | § 11 Abs. 2 | geändert | G 2017-063 |
+| 18.05.2017 | 01.07.2017 | § 12 Abs. 1 | geändert | G 2017-063 |
 
 (Stand 01.01.2016)
 
@@ -482,7 +520,7 @@ Im Übrigen gelten für die Co-Chefärztinnen und -ärzte und die Leitenden Ärz
 
 <sup>3</sup> …
 
-<sup>4</sup> … 10
+<sup>4</sup> …
 
 ## 2 Rechte und Pflichten
 

@@ -4,23 +4,23 @@ nr: "820a"
 title: "Personalreglement für das Luzerner Kantonsspital"
 short: "Personalreglement LUKS"
 link: "https://www.lexfind.ch/fe/de/tol/11145"
-version_date: "2016-01-01"
+version_date: "2017-07-01"
 type: "Reglement"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Nr. 820a Personalreglement für das Luzerner Kantonsspital
+# Nr. 820a Personalreglement für das Luzerner Kantonsspital * (Personalreglement LUKS)
 
-## vom 20. November 2007 (Stand 1. Januar 2016)
+## vom 20. November 2007 (Stand 1. Juli 2017)
 
 Der Spitalrat des Luzerner Kantonsspitals,
 
-gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_20_november_2007_stand_1_januar_2016-1],
+gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_20_november_2007_stand_1_juli_2017-1],
 
 beschliesst:
 
-[^vom_20_november_2007_stand_1_januar_2016-1]: SRL Nr. 800a
+[^vom_20_november_2007_stand_1_juli_2017-1]: SRL Nr. 800a
 
 ## 1 Allgemeine Bestimmung
 
@@ -34,7 +34,7 @@ beschliesst:
 
 <sup>1</sup> Die Personalpolitik orientiert sich am Leistungsauftrag des Luzerner Kantonsspitals, an den hohen Anforderungen an Qualität und Wirtschaftlichkeit sowie an den Bedürfnissen der Mitarbeitenden und am Arbeitsmarkt.
 
-<sup>2</sup> Die folgenden Grundsätze der Personalpolitik sind massgebend für die Gestaltung der Führung und der Zusammenarbeit im Luzerner Kantonsspital (LUKS): a. Die Überzeugung des LUKS ist: Es sind die Menschen, die mit ihren Leistungen das Luzerner Kantonsspital und seinen Erfolg ausmachen. b. Die Mitarbeitenden des LUKS sind eigenverantwortliche Persönlichkeiten, die selbständig mitdenken, im Sinne des Luzerner Kantonsspitals handeln und eine hohe Leistungsbereitschaft zeigen. Sie sind gesprächsbereit, konfliktfähig und offen für Neues. Sie nutzen den ihnen zur Verfügung gestellten Freiraum und nehmen ihre Verantwortung wahr. c. Das LUK ist ein fairer und verlässlicher Arbeitgeber, der den Mitarbeitenden herausfordernde Arbeit zu attraktiven Anstellungsbedingungen bietet. So können kompetente Mitarbeitende gewonnen und erhalten werden. d. Das LUKS pflegt einen kooperativen Führungsstil. Die Zusammenarbeit basiert auf Vertrauen, Respekt, Wertschätzung und Loyalität. e. Die offene, konstruktive Dialog- und Feedbackkultur trägt zum guten Arbeitsklima bei. Es wird direkt und stufengerecht informiert. f. Damit das Potenzial der Mitarbeitenden genutzt und entwickelt werden kann, werden diese entsprechend ihren Fähigkeiten und Eignungen eingesetzt und gefördert. Bei Vorgesetzten legt das LUKS besonderen Wert auf die kontinuierliche Entwicklung der Management- und Führungskompetenzen. g. Bei den Mitarbeitenden wird Veränderungs- und Entwicklungsbereitschaft vorausgesetzt, und sie werden darin unterstützt. h. Das LUKS investiert in die Berufsbildung und die Ausbildung von Fachpersonal im Sinne eines Beitrags zur Sicherung des Berufsnachwuchses. i. Erfahrenen älteren Mitarbeitenden in der letzten Berufsphase werden ihren Fähigkeiten und Erfahrungen entsprechende Arbeitsbedingungen geboten. Dabei sind die Interessen der Mitarbeitenden und die Bedürfnisse des LUKS zu berücksichtigen. j. Die persönliche Integrität der Mitarbeitenden wird gewahrt und ihre Gesundheit geschützt . Gemeinsam mit den Mitarbeitenden trägt das LUKS Verantwortung für ein Gleichgewicht zwischen Beruf und Freizeit. k. Das LUKS unterstützt die Eingliederung von Mitarbeitenden mit reduzierter Leistungsfähigkeit. l. Das LUKS sorgt dafür, dass Frauen und Männer die gleichen Chancen für die berufliche Entwicklung haben. Auf Mitarbeitende, die Familienpflichten wahrnehmen, wird im Rahmen der betrieblichen Möglichkeiten Rücksicht genommen. m. Mitarbeitenden, die das LUKS verlassen, wird dieselbe Wertschätzung entgegengebracht, die sie bis dahin erfahren haben. n. Das LUKS pflegt mit dem Personal ein sozialpartnerschaftliches Verhältnis.
+<sup>2</sup> Die folgenden Grundsätze der Personalpolitik sind massgebend für die Gestaltung der Führung und der Zusammenarbeit im Luzerner Kantonsspital (LUKS): a. Die Überzeugung des LUKS ist: Es sind die Menschen, die mit ihren Leistungen das Luzerner Kantonsspital und seinen Erfolg ausmachen. b. Die Mitarbeitenden des LUKS sind eigenverantwortliche Persönlichkeiten, die selbständig mitdenken, im Sinne des Luzerner Kantonsspitals handeln und eine hohe Leistungsbereitschaft zeigen. Sie sind gesprächsbereit, konfliktfähig und offen für Neues. Sie nutzen den ihnen zur Verfügung gestellten Freiraum und nehmen ihre Verantwortung wahr. c. Das LUKS ist ein fairer und verlässlicher Arbeitgeber, der den Mitarbeitenden herausfordernde Arbeit zu attraktiven Anstellungsbedingungen bietet. So können kompetente Mitarbeitende gewonnen und erhalten werden. d. Das LUKS pflegt einen kooperativen Führungsstil. Die Zusammenarbeit basiert auf Vertrauen, Respekt, Wertschätzung und Loyalität. e. Die offene, konstruktive Dialog- und Feedbackkultur trägt zum guten Arbeitsklima bei. Es wird direkt und stufengerecht informiert. f. Damit das Potenzial der Mitarbeitenden genutzt und entwickelt werden kann, werden diese entsprechend ihren Fähigkeiten und Eignungen eingesetzt und gefördert. Bei Vorgesetzten legt das LUKS besonderen Wert auf die kontinuierliche Entwicklung der Management- und Führungskompetenzen. g. Bei den Mitarbeitenden wird Veränderungs- und Entwicklungsbereitschaft vorausgesetzt, und sie werden darin unterstützt. h. Das LUKS investiert in die Berufsbildung und die Ausbildung von Fachpersonal im Sinne eines Beitrags zur Sicherung des Berufsnachwuchses. i. Erfahrenen älteren Mitarbeitenden in der letzten Berufsphase werden ihren Fähigkeiten und Erfahrungen entsprechende Arbeitsbedingungen geboten. Dabei sind die Interessen der Mitarbeitenden und die Bedürfnisse des LUKS zu berücksichtigen. j. Die persönliche Integrität der Mitarbeitenden wird gewahrt und ihre Gesundheit geschützt . Gemeinsam mit den Mitarbeitenden trägt das LUKS Verantwortung für ein Gleichgewicht zwischen Beruf und Freizeit. k. Das LUKS unterstützt die Eingliederung von Mitarbeitenden mit reduzierter Leistungsfähigkeit. l. Das LUKS sorgt dafür, dass Frauen und Männer die gleichen Chancen für die berufliche Entwicklung haben. Auf Mitarbeitende, die Familienpflichten wahrnehmen, wird im Rahmen der betrieblichen Möglichkeiten Rücksicht genommen. m. Mitarbeitenden, die das LUKS verlassen, wird dieselbe Wertschätzung entgegengebracht, die sie bis dahin erfahren haben. n. Das LUKS pflegt mit dem Personal ein sozialpartnerschaftliches Verhältnis.
 
 Die Umsetzung dieser Grundsätze ist Aufgabe aller Vorgesetzten und Mitarbeitenden. Der Spitalrat, der Direktor oder die Direktorin und die Geschäftsleitung überwachen die Einhaltung mit geeigneten Instrumenten.
 
@@ -48,21 +48,31 @@ Die Umsetzung dieser Grundsätze ist Aufgabe aller Vorgesetzten und Mitarbeitend
 
 <sup>2</sup> In besonderen Fällen kann das Luzerner Kantonsspital anstelle des öffentlich-rechtlichen Arbeitsverhältnisses zivilrechtliche Arbeitsverträge abschliessen für: a. Zusatzanstellungen sowie fremdfinanzierte Stellen, b. Aushilfen, c. befristete Anstellungen, d. Praktika mit Ausbildungsvereinbarungen, e. Belegärztinnen und -ärzte sowie Médecins adjoints.
 
-## 4 Rechte
-
 ### §
 
-4 Dienstaltersgeschenk
+3a * Arbeitszeit
 
-<sup>1</sup> Die Angestellten erhalten nach 10 und 15 Dienstjahren 5 Arbeitstage, nach 20, 25 und 35 Dienstjahren 10 Arbeitstage sowie nach 30 und 40 Dienstjahren 20 Arbeitstage besoldeten Urlaub. In Ausnahmefällen kann das Dienstaltersgeschenk im gegenseitigen Einvernehmen in Form von Geld ausgerichtet werden.
+<sup>1</sup> Die allgemeine wöchentliche Arbeitszeit der Angestellten im Vollamt beträgt im Jahresdurchschnitt 42 Stunden, die allgemeine tägliche Arbeitszeit 8,4 Stunden.
+
+<sup>2</sup> Bei besoldeten Abwesenheiten, insbesondere bei Arbeitsverhinderung infolge Krankheit oder Unfall bei Schichtarbeit und bei Arbeit nach Dienstplan (inklusive Kompensationstagen), werden pro Tag maximal 8,4 Stunden und pro Halbtag 4,2 Stunden angerechnet.
+
+<sup>3</sup> Vorbehalten bleiben die Sonderbestimmungen für Ärztinnen und Ärzte in Anhang 1.
+
+## 4 Rechte
+
+### § 4 <a id="art-4"></a>
 
 <sup>2</sup> Die Dienstjahre werden längstens bis zum 65. Altersjahr berücksichtigt. Wurde das Arbeitsverhältnis unterbrochen, werden die Dienstjahre vor dem Unterbruch mitgezählt.
 
 <sup>3</sup> Bei Teilzeitbeschäftigung, Beendigung oder Nichterneuerung des Arbeitsverhältnisses wegen Arbeitsunfähigkeit und beim Altersrücktritt besteht ein anteilsmässiger Anspruch auf das Dienstaltersgeschenk.
 
-### § 4a * … <a id="art-4a"></a>
+### …
 
-### § 4b * <a id="art-4b"></a>
+#### § 4a * <a id="art-4a"></a>
+
+### …
+
+#### § 4b * <a id="art-4b"></a>
 
 ### …
 
@@ -78,6 +88,8 @@ Die Umsetzung dieser Grundsätze ist Aufgabe aller Vorgesetzten und Mitarbeitend
 
 Massgebendes Alter: bis 20 ab 21 ab 50 ab 60
 
+<sup>1bis</sup> Auszubildende in einem Lehrverhältnis oder in einem Praktikumsverhältnis haben unabhängig vom Alter einen Ferienanspruch von 29 Arbeitstagen. *
+
 <sup>2</sup> Die Ferien müssen grundsätzlich im laufenden Kalenderjahr bezogen werden. Die Vorgesetzten können der oder dem Angestellten die Übertragung eines Restanspruchs bis Ende Juni des folgenden Jahres aus besonderen Gründen bewilligen.
 
 <sup>3</sup> Im Weiteren gelten die Bestimmungen des kantonalen Personalrechts zu den Ferien.
@@ -88,13 +100,17 @@ Massgebendes Alter: bis 20 ab 21 ab 50 ab 60
 
 <sup>1</sup> Arbeitsfrei sind a. b.
 
-### Bezug eines unbesoldeten Urlaubs
-
 #### § 4f * <a id="art-4f"></a>
 
-<sup>1</sup> Ein unbesoldeter Urlaub ist grundsätzlich nur für die (Mindest-)Dauer einer Wochenfrist von sieben Kalendertagen zu beziehen. Liegt der tageweise Bezug im beidseitigen Interesse und stehen keine betrieblichen Gründe dagegen, kann ausnahmsweise unbesoldeter Urlaub von einzelnen Tagen von der vorgesetzten Stelle beantragt werden.
+### Arbeitszeitsaldo
 
 #### § 4g * <a id="art-4g"></a>
+
+<sup>1</sup> Ein positiver oder negativer Arbeitszeitsaldo errechnet sich aus der Differenz zwischen der tatsächlich geleisteten und der täglichen Soll-Arbeitszeit.
+
+<sup>2</sup> Der positive Arbeitszeitsaldo darf Ende Jahr 100 Stunden bei einem Vollzeitpensum nicht überschreiten. Ein höherer Saldo ist weder vom Dezember auf den Januar übertragbar noch wird er ausbezahlt. In begründeten Fällen kann die Direktion Ausnahmen bewilligen. *
+
+<sup>3</sup> Der negative Arbeitszeitsaldo darf Ende Jahr 50 Stunden nicht überschreiten. In begründeten Fällen kann die Direktion Ausnahmen oder im Einvernehmen mit den Angestellten unbesoldeten Urlaub bewilligen.
 
 ### Überstunden
 
@@ -117,6 +133,12 @@ Massgebendes Alter: bis 20 ab 21 ab 50 ab 60
 <sup>3</sup> Der Direktor oder die Direktorin kann finanzielle Leistungen für nicht gedeckte Kosten aus Polizei- und Strafverfahren, die Mitarbeitenden aus beruflicher Tätigkeit erwachsen, ausserhalb des Personalhilfsfonds gewähren.
 
 #### § 6 <a id="art-6"></a>
+
+<sup>2</sup> Der Direktor oder die Direktorin wählt auf Amtsdauer eine Fonds-Kommission. Diese besteht aus je einer Vertretung der HR-Abteilung[^art_6-1] und der Personalkommission sowie einer Vertretung des zuständigen Bereiches.
+
+<sup>3</sup> Die Fonds-Kommission begutachtet die Hilfsgesuche und stellt Antrag. Über Gesuche um Leistungen bis 10 000 Franken entscheidet die HR-Abteilung, bis 50 000 Franken der Direktor oder die Direktorin und über höhere Leistungen der Spitalrat. Die Entscheide werden von der HR-Abteilung vollzogen.
+
+[^art_6-1]: Gemäss Änderung vom 19. Dezember 2013, in Kraft seit dem 1. Januar 2014 (G 2014 10), wurde in den §§ 6, 11 und 12 die Bezeichnung «Personaldienst» durch «HR-Abteilung» ersetzt.
 
 #### §
 
@@ -142,19 +164,19 @@ Massgebendes Alter: bis 20 ab 21 ab 50 ab 60
 
 <sup>1</sup> Die Bestimmungen des Personalgesetzes über die Schlichtungsstelle sind für die Angestellten des Luzerner Kantonsspitals sinngemäss anwendbar.
 
-### §
+### § 10 <a id="art-10"></a>
 
-10 Besondere Versicherung für leitende Angestellte
+### Lohnfortzahlung bei Krankheit
 
-<sup>1</sup> Der Spitalrat kann eine Zusatzvorsorge für leitende Angestellte abschliessen.
-
-### §
-
-10a * Lohnfortzahlung bei Krankheit
+#### § 10a * <a id="art-10a"></a>
 
 <sup>1</sup> Die Direktorin oder der Direktor des Luzerner Kantonsspitals kann für die Lohnfortzahlung bei Krankheit eine Krankentaggeldversicherung abschliessen.
 
-### § 10b * <a id="art-10b"></a>
+### Besondere Bestimmungen zum Besoldungssystem
+
+#### § 10b * <a id="art-10b"></a>
+
+<sup>1</sup> Die Löhne innerhalb einer Lohnklasse werden im Rahmen der verfügbaren Mittel in einem Lohnband leistungs- und erfahrungsabhängig gestreut. Der Spitalrat kann die Steigerung des Lohnbandes bis maximal 28,75 Prozent festlegen. Diese ist abhängig von der Zunahme der nutzbaren Erfahrung. Es bestehen 25 degressiv zunehmende Erfahrungsstufen.
 
 ### Leistungsklasse
 
@@ -180,15 +202,17 @@ Massgebendes Alter: bis 20 ab 21 ab 50 ab 60
 
 <sup>2</sup> Die Zulage kann befristet oder unbefristet zugesprochen werden. Bei unbefristeten Zulagen wird regelmässig, mindestens jedoch alle zwei Jahre, geprüft, ob die Voraussetzungen noch erfüllt sind.
 
-### Leistungszulage
-
 #### § 10f * <a id="art-10f"></a>
-
-<sup>1</sup> Den Angestellten kann eine Leistungszulage bis zu 25 Prozent des Lohns für ausserordentliche Leistungen, welche nicht bereits mit der individuellen Lohnanpassung abgegolten sind, ausgerichtet werden.
 
 <sup>2</sup> Die Zulage ist ereignisbezogen und kann zu einem beliebigen Zeitpunkt ausgerichtet werden.
 
-#### § 10g * <a id="art-10g"></a>
+#### §
+
+10g * Anerkennung in Form von Naturalleistungen
+
+<sup>1</sup> Den Angestellten kann bei ausserordentlichem Engagement oder Erfolg eine Anerkennung in Form von Naturalleistungen im Wert von maximal 500 Franken gewährt werden.
+
+<sup>2</sup> Die Anerkennung ist ereignisbezogen und kann zu einem beliebigen Zeitpunkt ausgerichtet werden.
 
 ## 6 Zuständigkeit
 
@@ -223,8 +247,11 @@ Massgebendes Alter: bis 20 ab 21 ab 50 ab 60
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 20.11.2007 | 01.01.2008 | Erstfassung | G 2007 574 |
+| Erlasstitel | 27.04.2017 | 01.07.2017 | geändert | G 2017-056 |
 | § 1 Abs. 3 | 18.06.2015 | 01.01.2016 | eingefügt | G 2015 217 |
 | § 1 Abs. 4 | 18.06.2015 | 01.01.2016 | eingefügt | G 2015 217 |
+
+### § 3a <sup>27.04.2017</sup> <sup>01.07.2017</sup> <sup>eingefügt</sup> <sup>G 2017-056</sup> <a id="art-3a"></a>
 
 ### § 4a <sup>08.11.2012</sup> <sup>01.07.2013</sup> <sup>eingefügt</sup> <sup>G 2012 312</sup> <a id="art-4a"></a>
 
@@ -239,6 +266,9 @@ Massgebendes Alter: bis 20 ab 21 ab 50 ab 60
 ### § 4c <sup>18.06.2015</sup> <sup>01.01.2016</sup> <sup>aufgehoben</sup> <sup>G 2015 217</sup> <a id="art-4c"></a>
 
 ### § 4d <sup>08.11.2012</sup> <sup>01.01.2013</sup> <sup>eingefügt</sup> <sup>G 2012 312</sup> <a id="art-4d"></a>
+
+| § 4d Abs. 1bis | 27.04.2017 | 01.07.2017 | eingefügt | G 2017-056 |
+|---|---|---|---|---|
 
 ### § 4e <sup>08.11.2012</sup> <sup>01.01.2013</sup> <sup>eingefügt</sup> <sup>G 2012 312</sup> <a id="art-4e"></a>
 
@@ -307,6 +337,9 @@ Massgebendes Alter: bis 20 ab 21 ab 50 ab 60
 | 18.06.2015 | 01.01.2016 | § 10f | eingefügt | G 2015 217 |
 | 18.06.2015 | 01.01.2016 | § 10g | eingefügt | G 2015 217 |
 | 18.06.2015 | 01.01.2016 | Anhang 1 | Inhalt geändert | G 2015 217 |
+| 27.04.2017 | 01.07.2017 | Erlasstitel | geändert | G 2017-056 |
+| 27.04.2017 | 01.07.2017 | § 3a | eingefügt | G 2017-056 |
+| 27.04.2017 | 01.07.2017 | § 4d Abs. 1bis | eingefügt | G 2017-056 |
 
 (Stand 01.01.2016)
 
