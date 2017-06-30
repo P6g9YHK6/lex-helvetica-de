@@ -4,7 +4,7 @@ nr: "10"
 title: "Stimmrechtsgesetz"
 short: "StRG"
 link: "https://srl.lu.ch/app/de/texts_of_law/10"
-version_date: "2015-09-01"
+version_date: "2017-07-01"
 type: "Gesetz"
 adopted: "1988-10-25"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (StRG)
 
-vom 25.10.1988 (Stand 01.09.2015)
+vom 25.10.1988 (Stand 01.07.2017)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -181,7 +181,7 @@ beschliesst:
 
 - a. Streichungen, sofern der Stimmberechtigte das Stimmrecht noch nicht ausgeübt hat und im Stimmregister zu streichen ist wegen
   - 1. Tod,
-  - 2. rechtskräftiger Entmündigung nach Artikel 369 des Zivilgesetzbuches[^art_16-1] oder
+  - 2. rechtskräftiger Errichtung einer umfassenden Beistandschaft wegen dauernder Urteilsunfähigkeit (Art. 398 ZGB[^art_16-1]) oder
   - 3. nachgewiesener Aufgabe des politischen Wohnsitzes; vorbehalten bleibt § 6.
 - b. Eintragungen und Streichungen, die durch einen Stimmrechtsentscheid der Gemeindebehörde oder durch einen Beschwerdeentscheid oder eine Verfügung des Regierungsrates angeordnet werden.
 
@@ -1758,7 +1758,7 @@ K 1988 1430 | 1765 | G 1988 251
 
 ## Anhänge
 
-- [Anhang 1: Zuteilung der Gemeinden zu den Wahlkreisen (§ 95)](https://srl.lu.ch/api/annex_document_dictionaries/848)
+- [Anhang 1: Zuteilung der Gemeinden zu den Wahlkreisen (§ 95)](https://srl.lu.ch/api/annex_document_dictionaries/968)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -2015,3 +2015,4 @@ K 1988 1430 | 1765 | G 1988 251
 | 17.06.2013 | 01.07.2014 | § 149 Abs. 3 | geändert | G 2014 41 |
 | 16.03.2015 | 01.09.2015 | § 152 Abs. 1 | geändert | G 2015 197 |
 | 16.03.2015 | 01.06.2015 | § 157 Abs. 3 | geändert | G 2015 161 |
+| 12.12.2016 | 01.07.2017 | § 16 Abs. 1, a., 2. | geändert | G 2017-017 |
