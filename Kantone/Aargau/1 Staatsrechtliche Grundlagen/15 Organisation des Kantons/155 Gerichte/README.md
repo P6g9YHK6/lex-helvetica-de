@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -17,4 +17,5 @@
 | [155.614](155.614%20Reglement%20f%C3%BCr%20die%20Schlichtungsbeh%C3%B6rden%20f%C3%BCr%20Miete%20und%20Pacht.md) | Reglement für die Schlichtungsbehörden für Miete und Pacht |  | 2013-01-01 | 2013-01-01 |
 | [155.615](155.615%20Reglement%20der%20Justizleitung%20%C3%BCber%20das%20Zentrale%20Rechnungswesen%20und%20Controlling.md) | Reglement der Justizleitung über das Zentrale Rechnungswesen und Controlling |  | 2014-05-01 | 2014-05-01 ([AG 2020/5-08](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1433/pdf_file)) |
 | [155.616](155.616%20Reglement%20der%20Justizleitung%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%E2%80%A6%20%28Informationsreglement%29.md) | Reglement der Justizleitung über die Information der Öffentlichkeit und die Publikation von Entscheiden | Informationsreglement | 2016-07-01 | 2016-07-01 ([AG 2016/3-18](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/974/pdf_file)) |
+| [155.617](155.617%20Reglement%20der%20Justizleitung%20%C3%BCber%20Akteneinsicht%20und%20Archivierung.md) | Reglement der Justizleitung über Akteneinsicht und Archivierung |  | 2017-07-01 | 2017-07-01 ([AG 2017/5-19](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1089/pdf_file)) |
 | [155.900](155.900%20Gesch%C3%A4ftsordnung%20des%20Justizgerichts%20des%20Kantons%20Aargau.md) | Geschäftsordnung des Justizgerichts des Kantons Aargau |  | 2013-11-01 | 2013-11-01 ([AG 2013/7-18](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/546/pdf_file)) |
