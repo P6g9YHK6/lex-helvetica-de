@@ -3,7 +3,7 @@ canton: "GL"
 nr: "III F/1/1"
 title: "Kantonale Ordnungsbussenverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-F.1.1"
-version_date: "2016-01-01"
+version_date: "2017-07-01"
 type: "Verordnung"
 adopted: "2013-09-17"
 in_force_since: "2014-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Kantonale Ordnungsbussenverordnung
 
-Vom 17.09.2013 (Stand 01.01.2016)
+Vom 17.09.2013 (Stand 01.07.2017)
 
 Der Regierungsrat,
 
@@ -194,8 +194,8 @@ verordnet:
 
 - 1. Nichtmitführen des Jagdpatents (Art. 21 Jagdverordnung) · 40.–
 - 2. Leisten von Jagdbeihilfe ohne Jagdberechtigung (Art. 24 Jagdverordnung) · 150.–
-- 3. Unnötige Beunruhigung oder Störung des Wildes (Art. 33 Abs. 1 Jagdverordnung) · 150.–
-- 4. Verstoss gegen die Leinenpflicht (Art. 30 Abs. 1 Jagdverordnung) · 100.–
+- 3. Unnötige Beunruhigung oder Störung des Wildes (Art. 33 Abs. 1 Jagdverordnung, Art. 5 Wildruhezonenverordnung) · 150.–
+- 4. Verstoss gegen die Leinenpflicht (Art. 30 Abs. 1 Jagdverordnung, Art. 6 Abs. 1 Bst. a Wildruhezonenverordnung) · 100.–
 - 5. Verstoss gegen den Einsatz von Jagdhunden (Art. 4 Jagdhundeverordnung)[^art_15-1] · 100.–
 - 6. Verstoss gegen das Führen von Hunden auf der Jagd (Art. 8 Jagdhundeverordnung) · 100.–
 - 7. Verstoss gegen die Vorweisungspflicht bei markierten Tieren (Art. 7 Abs. 3 Jagdgesetz,[^art_15-2] Jagdvorschriften) · 100.–
@@ -204,6 +204,8 @@ verordnet:
 - 10. Verstoss gegen die Bestimmungen über die Benützung von Motorfahrzeugen (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften) · 100.–
 - 11. Verstoss gegen die Deklarationspflicht von Fahrzeugen inklusive unerlaubtes Parkieren auf Waldstrassen während der Jagd (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften) · 40.–
 - 12. Verstoss gegen die Kennzeichnungspflicht von Katasterfallen (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften) · 50.–
+- 13. Betreten der Wildruhezonen mit Hängegleitern, Fallschirmen und ähnlichen Fluggeräten (Art. 6 Abs. 1 Bst. c Wildruhezonenverordnung) · 150.–
+- 14. Starten, Landen und Überfliegen mit unbemannten Fluggeräten bis 30 Kilogramm (Art. 6 Abs. 1 Bst. d Wildruhezonenverordnung) · 200.–
 
 [^art_15-1]: GS [VI E/212/3](https://gesetze.gl.ch/data/VI-E.212.3/de)
 [^art_15-2]: GS [VI E/211/1](https://gesetze.gl.ch/data/VI-E.211.1/de)
@@ -249,3 +251,7 @@ SBE 2013 36
 | 25.11.2014 | 28.01.2015 | Art. 16 Abs. 1, 11. | geändert | SBE 2015 01 |
 | 25.11.2014 | 28.01.2015 | Art. 16 Abs. 1, 12. | eingefügt | SBE 2015 01 |
 | 22.12.2015 | 01.01.2016 | Art. 16 Abs. 1, 11. | geändert | SBE 2015 59 |
+| 25.10.2016 | 01.07.2017 | Art. 15 Abs. 1, 3. | geändert | SBE 2016 31 |
+| 25.10.2016 | 01.07.2017 | Art. 15 Abs. 1, 4. | geändert | SBE 2016 31 |
+| 25.10.2016 | 01.07.2017 | Art. 15 Abs. 1, 13. | eingefügt | SBE 2016 31 |
+| 25.10.2016 | 01.07.2017 | Art. 15 Abs. 1, 14. | eingefügt | SBE 2016 31 |
