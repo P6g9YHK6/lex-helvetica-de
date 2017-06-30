@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [VI E/22/4](VI%20E-22-4%20Beschluss%20%C3%BCber%20die%20Schaffung%20von%20Schongebieten%20f%C3%BCr%20Feldhasen.md) | Beschluss über die Schaffung von Schongebieten für Feldhasen |  | 1998-03-31 | 2014-09-01 ([GL SBE 2014 25](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/105/pdf_file)) |
 | [VI E/22/5](VI%20E-22-5%20Beschluss%20%C3%BCber%20Schongebiete%20f%C3%BCr%20Murmeltiere.md) | Beschluss über Schongebiete für Murmeltiere |  | 1980-07-01 | 1980-07-01 |
 | [VI E/22/6](VI%20E-22-6%20Beschluss%20%C3%BCber%20die%20Bannung%20des%20Gebietes%20Bergli%E2%80%93Bitziberg%20in%20der%20Gemeinde%20Glarus%20gegen%20jegliche%20Jagd.md) | Beschluss über die Bannung des Gebietes Bergli–Bitziberg in der Gemeinde Glarus gegen jegliche Jagd |  | 1980-07-01 | 1980-07-01 |
+| [VI E/22/7](VI%20E-22-7%20Verordnung%20%C3%BCber%20die%20Wildruhezonen%20%28Wildruhezonenverordnung%2C%20WrZV%29.md) | Verordnung über die Wildruhezonen | Wildruhezonenverordnung, WrZV | 2017-07-01 | 2017-07-01 ([GL SBE 2017 09](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/258/pdf_file)) |
