@@ -14,4 +14,4 @@
 | [731.12](731.12%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20Zweitwohnungen.md) | Verordnung zum Bundesgesetz über Zweitwohnungen |  | 2016-01-01 | 2016-01-01 ([SG 2016-032](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1618/pdf_file)) |
 | [731.15](731.15%20Verordnung%20%C3%BCber%20die%20Beseitigung%20ausgedienter%20Motorfahrzeuge%20%28Altautoverordnung%29.md) | Verordnung über die Beseitigung ausgedienter Motorfahrzeuge | Altautoverordnung | 2002-01-01 | 2002-01-01 |
 | [731.2](731.2%20Gesetz%20%C3%BCber%20die%20Verfahrenskoordination%20in%20Bausachen%20%28VKoG%29.md) | Gesetz über die Verfahrenskoordination in Bausachen | VKoG | 1999-04-01 | 2007-03-01 |
-| [731.21](731.21%20Verordnung%20%C3%BCber%20Verfahrenskoordination%20und%20Fristen%20in%20Bausachen%20%28VKoV%29.md) | Verordnung über Verfahrenskoordination und Fristen in Bausachen | VKoV | 2005-01-01 | 2013-01-01 |
+| [731.21](731.21%20Verordnung%20%C3%BCber%20Verfahrenskoordination%20und%20Fristen%20in%20Bausachen%20%28VKoV%29.md) | Verordnung über Verfahrenskoordination und Fristen in Bausachen | VKoV | 2005-01-01 | 2017-07-01 |
