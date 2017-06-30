@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [922.1](922.1%20Gesetz%20%C3%BCber%20die%20Jagd%20sowie%20den%20Schutz%20wildlebender%20S%C3%A4ugetiere%20und%20V%C3%B6gel%20und%20ihrer%20Lebensr%C3%A4ume.md) | Gesetz über die Jagd sowie den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume | JaG | 1997-07-01 | 2015-07-01 ([FR 2014_103](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4101/pdf_file)) |
-| [922.11](922.11%20Jagdverordnung%20%28JaV%29.md) | Jagdverordnung | JaV | 2000-08-01 | 2016-07-01 ([FR 2016_085](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4629/pdf_file)) |
+| [922.11](922.11%20Jagdverordnung%20%28JaV%29.md) | Jagdverordnung | JaV | 2000-08-01 | 2017-07-01 ([FR 2017_051](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4923/pdf_file)) |
 | [922.111](922.111%20Verordnung%20ILFD%20%C3%BCber%20die%20Planung%20der%20Jagd%20f%C3%BCr%20die%20Saison%202026%20%28PlanV%202026%29.md) | Verordnung ILFD über die Planung der Jagd für die Saison 2026 | PlanV 2026 | 2016-07-01 | 2016-07-01 ([FR 2016_097](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4643/pdf_file)) |
 | [922.112](922.112%20Verordnung%20ILFD%20%C3%BCber%20die%20Grenzen%20der%20Wildsektoren.md) | Verordnung ILFD über die Grenzen der Wildsektoren |  | 2004-01-01 | 2004-01-01 ([FR 2004_034](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2389/pdf_file)) |
 | [922.12](922.12%20Reglement%20%C3%BCber%20die%20F%C3%A4higkeitspr%C3%BCfung%20f%C3%BCr%20die%20Jagd.md) | Reglement über die Fähigkeitsprüfung für die Jagd |  | 1999-05-10 | 2015-02-01 ([FR 2015_008](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4141/pdf_file)) |
