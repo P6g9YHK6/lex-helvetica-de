@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 55](https://img.shields.io/badge/Erlasse-55-A3261F)
+![Erlasse: 56](https://img.shields.io/badge/Erlasse-56-A3261F)
 
 ## Erlasse
 
@@ -49,6 +49,7 @@
 | [0.632.315.731](0.632.315.731%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20Montenegro%20%282011%29.md) | Freihandelsabkommen vom 14. November 2011 zwischen den EFTA-Staaten und Montenegro (mit Anhängen) |  | 2012-09-01 | 2012-09-25 ([AS 2012 4389](https://fedlex.data.admin.ch/eli/oc/2012/518)) |
 | [0.632.315.731.1](0.632.315.731.1%20Landwirtschaftsabkommen%20mit%20Montenegro%20%282011%29.md) | Landwirtschaftsabkommen vom 14. November 2011 zwischen der Schweizerischen Eidgenossenschaft und Montenegro (mit Anhängen) |  | 2012-09-01 | 2012-09-01 ([AS 2012 4389](https://fedlex.data.admin.ch/eli/oc/2012/518)) |
 | [0.632.315.981](0.632.315.981%20Abkommen%20in%20Form%20eines%20Briefwechsels%20mit%20Norwegen%20im%20Rahmen%20des%20Allgemeinen%20Pr%C3%A4ferenzsystems%20%282001%29.md) | Abkommen vom 19./23. Januar 2001 in Form eines Briefwechsels zwischen der Schweiz und Norwegen im Rahmen des Allgemeinen Präferenzsystems |  | 2002-07-12 | 2002-07-12 ([AS 2004 2553](https://fedlex.data.admin.ch/eli/oc/2004/304)) |
+| [0.632.315.982](0.632.315.982%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20Norwegen%20%C3%BCber%20zollrechtliche%20Sicherheitsmassnahmen%20%282015%29.md) | Abkommen vom 12. November 2015 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Norwegen über zollrechtliche Sicherheitsmassnahmen |  | 2017-07-01 | 2017-07-01 ([AS 2017 3383](https://fedlex.data.admin.ch/eli/oc/2017/367)) |
 | [0.632.316.251](0.632.316.251%20Interimsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20der%20PLO%20handelnd%20zu%20Gunsten%20der%20Pal%C3%A4stinensischen%E2%80%A6%20%281998%29.md) | Interimsabkommen vom 30. November 1998 zwischen den EFTA-Staaten und der PLO handelnd zu Gunsten der Palästinensischen Behörde (mit Prot., Verständigungsprotokoll und Anhängen) |  | 1999-07-01 | 2016-05-01 ([AS 2004 3729](https://fedlex.data.admin.ch/eli/oc/2004/524)) |
 | [0.632.316.251.1](0.632.316.251.1%20Vereinbarung%20in%20Form%20eines%20Briefwechsels%20mit%20der%20Pal%C3%A4stinensischen%20Beh%C3%B6rde%20%C3%BCber%20Abmachungen%E2%80%A6%20%281998%29.md) | Vereinbarung in Form eines Briefwechsels vom 30. November 1998 zwischen der Schweizerischen Eidgenossenschaft und der Palästinensischen Behörde über Abmachungen im Agrarbereich (mit Anhängen) |  | 1999-07-01 | 1999-07-01 ([AS 2004 3729](https://fedlex.data.admin.ch/eli/oc/2004/524)) |
 | [0.632.316.411](0.632.316.411%20Freihandelsabkommen%20zwischen%20der%20Republik%20Peru%20und%20den%20EFTA-Staaten%20%282010%29.md) | Freihandelsabkommen vom 14. Juli 2010 zwischen der Republik Peru und den EFTA-Staaten (mit Anhängen) |  | 2011-07-01 | 2014-11-01 ([AS 2020 829](https://fedlex.data.admin.ch/eli/oc/2020/153)) |
