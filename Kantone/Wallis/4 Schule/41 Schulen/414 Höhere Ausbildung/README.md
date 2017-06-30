@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [414.30](414.30%20Interkantonale%20Fachschulvereinbarung%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung | FSV | 2002-10-21 | 2002-10-21 |
 | [414.300](414.300%20Studienreglement%20f%C3%BCr%20die%20HF-Studieng%C3%A4nge%20%28H%C3%B6here%20Fachschule%29%20f%C3%BCr%20Soziales%E2%80%A6%20%28Reglement%20HF%20Soziales%29.md) | Studienreglement für die HF-Studiengänge (Höhere Fachschule) für Soziales Wallis | Reglement HF Soziales | 2013-09-01 | 2013-09-01 |
 | [414.310](414.310%20Beschluss%20betreffend%20die%20Studiengeb%C3%BChren%2C%20die%20von%20den%20Studierenden%20der%20HF-Studieng%C3%A4nge%20%28H%C3%B6here%E2%80%A6.md) | Beschluss betreffend die Studiengebühren, die von den Studierenden der HF-Studiengänge (Höhere Fachschule) für Soziales im Wallis erhoben werden |  | 2013-09-01 | 2013-09-01 |
+| [414.320](414.320%20Beschluss%20betreffend%20die%20Studiengeb%C3%BChren%2C%20die%20von%20den%20Studierenden%20des%20deutschsprachigen%20HF%E2%80%A6.md) | Beschluss betreffend die Studiengebühren, die von den Studierenden des deutschsprachigen HF- Studienganges (Höhere Fachschule) für Pflege am Standort Visp erhoben werden |  | 2017-07-01 | 2017-07-01 |
 | [414.7](414.7%20Interkantonale%20Vereinbarung%20der%20Fachhochschule%20der%20Westschweiz%20%28HES-SO%29.md) | Interkantonale Vereinbarung der Fachhochschule der Westschweiz | HES-SO | 2013-01-01 | 2013-01-01 |
 | [414.70](414.70%20Gesetz%20%C3%BCber%20die%20Fachhochschule%20Westschweiz%20Valais-Wallis.md) | Gesetz über die Fachhochschule Westschweiz Valais/Wallis |  | 2015-01-01 | 2015-01-01 |
 | [414.701](414.701%20Verordnung%20betreffend%20das%20Statut%20des%20Personals%20der%20Fachhochschule%20Westschweiz%E2%80%A6%20%28VSP-HES-SO%20Ws%29.md) | Verordnung betreffend das Statut des Personals der Fachhochschule Westschweiz Valais/Wallis | VSP-HES-SO Ws | 2015-01-01 | 2016-09-01 |
