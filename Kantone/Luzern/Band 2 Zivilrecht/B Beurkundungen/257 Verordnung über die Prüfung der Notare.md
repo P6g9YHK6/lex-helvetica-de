@@ -3,7 +3,7 @@ canton: "LU"
 nr: "257"
 title: "Verordnung über die Prüfung der Notare"
 link: "https://srl.lu.ch/app/de/texts_of_law/257"
-version_date: "2013-06-01"
+version_date: "2017-07-01"
 type: "Verordnung"
 adopted: "1973-11-24"
 in_force_since: "2005-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Prüfung der Notare
 
-vom 24.11.1973 (Stand 01.06.2013)
+vom 24.11.1973 (Stand 01.07.2017)
 
 Das Obergericht des Kantons Luzern,
 
@@ -40,9 +40,9 @@ beschliesst:
 <sup>3</sup> Dem Gesuch sind beizulegen:
 
 - a. der Ausweis, dass der Bewerber ein kantonales Anwaltspatent oder das luzernische Fähigkeitszeugnis als Gemeindeschreiber besitzt,
-- b. der Ausweis der kantonalen Gerichtskasse über die Bezahlung der Prüfungsgebühr.
+- b. der Nachweis über die Bezahlung der Prüfungsgebühr.
 
-<sup>4</sup> Das Kantonsgericht entscheidet über das Gesuch und überweist bei Zulassung die Akten dem Präsidenten der Prüfungskommission.
+<sup>4</sup> Der Präsident der Prüfungskommission entscheidet über das Gesuch.
 
 ## § 3 Prüfungsfächer <a id="art-3"></a>
 
@@ -136,3 +136,5 @@ V XVIII 778
 | 03.11.1997 | 01.01.1998 | § 4a | eingefügt | G 1997 376 |
 | 18.05.2005 | 01.07.2005 | § 6 Abs. 2 | geändert | G 2005 120 |
 | 31.03.2008 | 01.01.2009 | § 7 | geändert | G 2008 141 |
+| 12.06.2017 | 01.07.2017 | § 2 Abs. 3, b. | geändert | G 2017-068 |
+| 12.06.2017 | 01.07.2017 | § 2 Abs. 4 | geändert | G 2017-068 |
