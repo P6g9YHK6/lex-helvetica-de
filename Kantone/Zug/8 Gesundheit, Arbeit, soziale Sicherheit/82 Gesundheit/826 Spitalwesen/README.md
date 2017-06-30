@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -20,3 +20,4 @@
 | [826.25](826.25%20Gesetz%20%C3%BCber%20die%20Ausrichtung%20kantonaler%20Mutterschaftsbeitr%C3%A4ge.md) | Gesetz über die Ausrichtung kantonaler Mutterschaftsbeiträge |  | 2003-01-01 | 2013-01-01 ([ZG 2013/004](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1932/pdf_file)) |
 | [826.14-A1](826.14-A1%20Kantonsratsbeschluss%20betreffend%20%C3%9Cbernahme%20des%20B%C3%BCrgerspitals%20und%20der%20Schwesternschule%20am%20B%C3%BCrgerspital%E2%80%A6.md) | Kantonsratsbeschluss betreffend Übernahme des Bürgerspitals und der Schwesternschule am Bürgerspital Zug (Anhang: Vertrag betreffend Abtretung des Bürgerspitals und der Schwesternschule am Bürgerspital Zug) |  | 1981-01-01 | 1981-01-01 ([ZG 22/4](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2187/pdf_file)) |
 | [826.153-A1](826.153-A1%20Vereinbarung%20der%20Innerschweizer%20Kantone%20%C3%BCber%20Ausbildungen%20f%C3%BCr%20Berufe%20des%20Gesundheitswesens%20%28Anhang%29.md) | Vereinbarung der Innerschweizer Kantone über Ausbildungen für Berufe des Gesundheitswesens (Anhang) |  | 2005-04-29 | 2005-04-29 |
+| [826.162-A2](826.162-A2%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zum%20totalrevidierten%20Psychiatriekonkordat.md) | Kantonsratsbeschluss betreffend Beitritt zum totalrevidierten Psychiatriekonkordat |  | 2017-07-01 | 2017-07-01 |
