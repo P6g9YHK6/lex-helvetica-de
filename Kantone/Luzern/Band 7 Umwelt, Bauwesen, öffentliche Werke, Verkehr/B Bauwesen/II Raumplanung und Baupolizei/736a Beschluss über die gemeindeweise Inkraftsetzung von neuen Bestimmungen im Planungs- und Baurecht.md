@@ -1,0 +1,45 @@
+---
+canton: "LU"
+nr: "736a"
+title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
+link: "https://srl.lu.ch/app/de/texts_of_law/736a"
+version_date: "2017-07-04"
+type: "Anderes"
+adopted: "2017-07-04"
+in_force_since: "2017-07-04"
+source_format: "lexwork"
+---
+
+# Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht
+
+vom 04.07.2017 (Stand 04.07.2017)
+
+Der Regierungsrat des Kantons Luzern,
+
+gestützt auf Teil III der Änderung des Planungs- und Baugesetzes vom 17. Juni 2013[^preamble-1] und auf § 69 Absatz 2 der Planungs- und Bauverordnung vom 29. Oktober 2013[^preamble-2],
+
+beschliesst:
+
+[^preamble-1]: G 2013 490. Der Kanton Luzern trat auf den 1. Januar 2014 der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB; SRL Nr. [737](https://srl.lu.ch/data/737/de)) bei und passte auf dieses Datum hin das Planungs- und Baurecht an diese Vereinbarung an. Gemäss Teil III der Änderung des Planungs- und Baugesetzes (PBG; SRL Nr. [735](https://srl.lu.ch/data/735/de)) vom 17. Juni 2013 gelten für die Gemeinden die im Anhang 1 des PBG aufgeführten älteren Bestimmungen des PBG, Stand 1. Juni 2013, bis zur gemeindeweisen Inkraftsetzung der neuen Bestimmungen durch den Regierungsrat weiter. Dasselbe gilt für die im Anhang 1 der Planungs- und Bauverordnung (PBV; SRL Nr. [736](https://srl.lu.ch/data/736/de)) aufgeführten älteren Bestimmungen der PBV, Stand 1. Oktober 2011.
+[^preamble-2]: SRL Nr. [736](https://srl.lu.ch/data/736/de)
+
+## Ziff. 1
+
+<sup>1</sup> In den folgenden Gemeinden gelten die §§ 23–25, 27, 28, 75 Absätze 1 und 2, 112a Absatz 1, 120–126, 130, 132, 138 und 139 des Planungs- und Baugesetzes[^ziff_1-1] gemäss Änderung vom 17. Juni 2013 sowie die §§ 11–18 und 34–36 der Planungs- und Bauverordnung[^ziff_1-2] vom 29. Oktober 2013, während die älteren Bestimmungen gemäss den Anhängen 1 der beiden Erlasse nicht mehr gelten:
+
+| Gemeinde | Beschlussfassung Gemeinde[^ziff_1-3] | Inkrafttreten[^ziff_1-4] |
+|---|---|---|
+| Eich | 18. Januar 2017 | 4. Juli 2017 |
+
+[^ziff_1-1]: SRL Nr. [735](https://srl.lu.ch/data/735/de)
+[^ziff_1-2]: SRL Nr. [736](https://srl.lu.ch/data/736/de)
+[^ziff_1-3]: gemäss § 63 PBG
+[^ziff_1-4]: gemäss § 64 Abs. 4 PBG
+
+K 2017 1947 | G 2017-084
+
+## Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 04.07.2017 | 04.07.2017 | Erlass | Erstfassung | K 2017 1947 \| G 2017-084 |
