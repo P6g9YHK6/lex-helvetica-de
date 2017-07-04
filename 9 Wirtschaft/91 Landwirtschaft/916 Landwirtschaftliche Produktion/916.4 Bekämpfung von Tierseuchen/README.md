@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -26,6 +26,7 @@
 | [916.443.106](916.443.106%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Tieren%20und%20Tierprodukten%E2%80%A6%20%28EDAV-DS-EDI%29.md) | Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI) | EDAV-DS-EDI | 2016-01-01 | 2017-07-01 ([AS 2017 3635](https://fedlex.data.admin.ch/eli/oc/2017/408)) |
 | [916.443.107](916.443.107%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Afrikanischen%20Schweinepest%E2%80%A6.md) | Verordnung des BLV vom 21. Oktober 2014 über Massnahmen zur Verhinderung der Einschleppung der Afrikanischen Schweinepest aus bestimmten Mitgliedstaaten der Europäischen Union |  | 2014-10-22 | 2017-05-06 ([AS 2017 2699](https://fedlex.data.admin.ch/eli/oc/2017/274)) |
 | [916.443.108](916.443.108%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Klassischen%20Schweinepest%E2%80%A6.md) | Verordnung des BLV vom 8. Juli 2014 über Massnahmen zur Verhinderung der Einschleppung der Klassischen Schweinepest aus bestimmten Mitgliedstaaten der Europäischen Union |  | 2014-07-09 | 2014-07-09 ([AS 2014 2259](https://fedlex.data.admin.ch/eli/oc/2014/377)) |
+| [916.443.109](916.443.109%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Afrikanischen%20Schweinepest%E2%80%A6.md) | Verordnung des BLV vom 3. Juli 2017 über Massnahmen zur Verhinderung der Einschleppung der Afrikanischen Schweinepest aus der Tschechischen Republik |  | 2017-07-05 | 2017-07-05 ([AS 2017 3673](https://fedlex.data.admin.ch/eli/oc/2017/416)) |
 | [916.443.11](916.443.11%20Verordnung%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Tieren%20und%20Tierprodukten%20im%20Verkehr%E2%80%A6%20%28EDAV-EU%29.md) | Verordnung vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen sowie Nordirland (EDAV-EU) | EDAV-EU | 2016-01-01 | 2017-04-01 ([AS 2017 1671](https://fedlex.data.admin.ch/eli/oc/2017/173)) |
 | [916.443.111](916.443.111%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Tieren%20und%20Tierprodukten%E2%80%A6%20%28EDAV-EU-EDI%29.md) | Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen sowie Nordirland (EDAV-EU-EDI) | EDAV-EU-EDI | 2016-01-01 | 2016-08-27 ([AS 2016 2987](https://fedlex.data.admin.ch/eli/oc/2016/501)) |
 | [916.443.112](916.443.112%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Dermatitis%20nodularis%E2%80%A6.md) | Verordnung des BLV vom 10. April 2017 über Massnahmen zur Verhinderung der Einschleppung der Dermatitis nodularis (Lumpy skin disease) aus bestimmten Mitgliedstaaten der Europäischen Union |  | 2017-04-12 | 2017-04-12 ([AS 2017 2429](https://fedlex.data.admin.ch/eli/oc/2017/225)) |
