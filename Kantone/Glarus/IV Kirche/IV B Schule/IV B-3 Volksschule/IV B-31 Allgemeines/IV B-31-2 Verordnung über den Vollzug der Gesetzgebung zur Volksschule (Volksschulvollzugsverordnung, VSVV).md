@@ -2,9 +2,9 @@
 canton: "GL"
 nr: "IV B/31/2"
 title: "Verordnung über den Vollzug der Gesetzgebung zur Volksschule"
-short: "Volksschulvollzugsverordnung"
+short: "Volksschulvollzugsverordnung, VSVV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.31.2"
-version_date: "2015-08-01"
+version_date: "2017-08-01"
 type: "Verordnung"
 adopted: "2010-02-09"
 in_force_since: "2011-08-01"
@@ -13,9 +13,9 @@ source_format: "lexwork"
 
 # Verordnung über den Vollzug der Gesetzgebung zur Volksschule
 
-(Volksschulvollzugsverordnung)
+(Volksschulvollzugsverordnung, VSVV)
 
-Vom 09.02.2010 (Stand 01.08.2015)
+Vom 09.02.2010 (Stand 01.08.2017)
 
 Der Regierungsrat,
 
@@ -32,27 +32,27 @@ verordnet:
 
 <sup>1</sup> Diese Verordnung beinhaltet Vollzugsvorschriften zum Bildungsgesetz im Volksschulbereich sowie zur Volksschulverordnung.
 
-### Art. 2 Lektionentafel <a id="art-2"></a>
+### Art. 2 Lektionstafel <a id="art-2"></a>
 
-<sup>1</sup> Das wöchentliche Pensum der Lernenden beträgt im Kindergarten im Minimum
+<sup>1</sup> Das wöchentliche Pensum der Lernenden beträgt im Kindergarten im Minimum:
 
-- a. 1. Jahr: 14 Lektionen
-- b. 2. Jahr: 20 Lektionen
+- a. 1. Jahr: 18 Lektionen;
+- b. 2. Jahr: 22 Lektionen.
 
-<sup>2</sup> Die wöchentliche Zahl der Lektionen beträgt in der Primarschule in der
+<sup>2</sup> Die wöchentliche Zahl der Lektionen beträgt in der Primarschule:
 
-- a. 1. Klasse: 23 Lektionen mindestens 11 in der Halbklasse
-- b. 2. Klasse: 25 Lektionen mindestens 9 in der Halbklasse
-- c. 3. Klasse: 26 Lektionen mindestens 6 in der Halbklasse
-- d. 4. Klasse: 28 Lektionen mindestens 4 in der Halbklasse
-- e. 5. Klasse: 30 Lektionen mindestens 4 in der Halbklasse
-- f. 6. Klasse: 30 Lektionen mindestens 4 in der Halbklasse
+- a. 1. Klasse: 24 Lektionen, davon mindestens 10 in der Halbklasse;
+- b. 2. Klasse: 24 Lektionen, davon mindestens 10 in der Halbklasse;
+- c. 3. Klasse: 26 Lektionen, davon mindestens 6 in der Halbklasse;
+- d. 4. Klasse: 28 Lektionen, davon mindestens 4 in der Halbklasse;
+- e. 5. Klasse: 30 Lektionen, davon mindestens 4 in der Halbklasse;
+- f. 6. Klasse: 30 Lektionen, davon mindestens 4 in der Halbklasse.
 
-<sup>3</sup> Die wöchentliche Zahl der Lektionen beträgt auf der Sekundarstufe I in der
+<sup>3</sup> Die wöchentliche Zahl der Lektionen beträgt auf der Sekundarstufe I:
 
-- a. 1. Klasse: Ober- und Realschule 32, Sekundarschule 33 Lektionen
-- b. 2. Klasse: 34 Lektionen
-- c. 3. Klasse: 34 Lektionen
+- a. 1. Klasse: 34 Lektionen;
+- b. 2. Klasse: 34 Lektionen;
+- c. 3. Klasse: 35 Lektionen.
 
 ### Art. 3 Altersentlastung der Lehrpersonen bei Teilpensen <a id="art-3"></a>
 
@@ -92,7 +92,7 @@ verordnet:
 
 ### Art. 9 Kurse in heimatlicher Sprache und Kultur (HSK-Kurse) <a id="art-9"></a>
 
-<sup>1</sup> In Zusammenarbeit mit der kantonalen Beratungsstelle für Fremdsprachige vermitteln die Schulleitungen den Zugang zu Kursen in heimatlicher Sprache und Kultur für fremdsprachige Lernende.
+<sup>1</sup> In Zusammenarbeit mit der kantonalen Fachstelle Integration vermitteln die Schulleitungen den Zugang zu Kursen in heimatlicher Sprache und Kultur für fremdsprachige Lernende.
 
 ### Art. 10 Bemessung der Angebote <a id="art-10"></a>
 
@@ -238,17 +238,17 @@ verordnet:
 
 <sup>1</sup>
 
-| Klasse | Lektionen gesamt | ganze Klasse | Halbklasse total | TG[^art_a1_1_aufteilung_des_halbklassenunter-1] | MGS[^art_a1_1_aufteilung_des_halbklassenunter-2] | weitere |
+| Klasse | Lektionen gesamt | ganze Klasse | Halbklasse total | TTG[^art_a1_1_aufteilung_des_halbklassenunter-1] | MGS[^art_a1_1_aufteilung_des_halbklassenunter-2] | weitere |
 |---|---|---|---|---|---|---|
-| 1. Klasse | 23 | 12 | 11 | 2 | 1 | 8 |
-| 2. Klasse | 25 | 16 | 9 | 2 | 1 | 6 |
-| 3. Klasse | 26 | 20 | 6 | 2 | - | 4 |
-| 4. Klasse | 28 | 24 | 4 | 2 | - | 2 |
-| 5. Klasse | 30 | 26 | 4 | 2 | - | 2 |
+| 1. Klasse | 24 | 14 | 10 | 2 | 1 | 7 |
+| 2. Klasse | 24 | 14 | 10 | 2 | 1 | 7 |
+| 3. Klasse | 26 | 20 | 6 | 2 |  | 4 |
+| 4. Klasse | 28 | 24 | 4 | 2 |  | 2 |
+| 5. Klasse | 30 | 26 | 4 | 2 |  | 2 |
 | 6. Klasse | 30 | 26 | 4 | 2 |  | 2 |
 
-[^art_a1_1_aufteilung_des_halbklassenunter-1]: Textiles Gestalten
-[^art_a1_1_aufteilung_des_halbklassenunter-2]: musikalische Grundschulung
+[^art_a1_1_aufteilung_des_halbklassenunter-1]: Textiles und Technisches Gestalten.
+[^art_a1_1_aufteilung_des_halbklassenunter-2]: Musikalische Grundschulung.
 
 SBE XI/5 305
 
@@ -268,3 +268,40 @@ SBE XI/5 305
 | 02.07.2015 | 01.08.2015 | Art. 14d | eingefügt | SBE 2015 25 |
 | 02.07.2015 | 01.08.2015 | Art. 15 Abs. 1 | geändert | SBE 2015 25 |
 | 02.07.2015 | 01.08.2015 | Art. 15 Abs. 2 | eingefügt | SBE 2015 25 |
+| 10.11.2015 | 01.08.2017 | Erlasstitel | geändert | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. 2 | Sachüberschrift geänd. | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. 2 Abs. 1 | geändert | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. 2 Abs. 1, a. | geändert | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. 2 Abs. 1, b. | geändert | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. 2 Abs. 2 | geändert | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. 2 Abs. 2, a. | geändert | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. 2 Abs. 2, b. | geändert | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. 2 Abs. 2, c. | geändert | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. 2 Abs. 2, d. | geändert | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. 2 Abs. 2, e. | geändert | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. 2 Abs. 2, f. | geändert | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. 2 Abs. 3 | geändert | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. 2 Abs. 3, a. | geändert | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. 2 Abs. 3, b. | geändert | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. 2 Abs. 3, c. | geändert | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. 9 Abs. 1 | geändert | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. A1-1 Abs. 1, Tabelle, "1. Klasse" / "Lektionen gesamt" | geändert | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. A1-1 Abs. 1, Tabelle, "1. Klasse" / "ganze Klasse" | geändert | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. A1-1 Abs. 1, Tabelle, "1. Klasse" / "Halbklasse total" | geändert | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. A1-1 Abs. 1, Tabelle, "TTG" | umbenannt | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. A1-1 Abs. 1, Tabelle, "MGS" | umbenannt | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. A1-1 Abs. 1, Tabelle, "1. Klasse" / "weitere" | geändert | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. A1-1 Abs. 1, Tabelle, "2. Klasse" / "Lektionen gesamt" | geändert | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. A1-1 Abs. 1, Tabelle, "2. Klasse" / "ganze Klasse" | geändert | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. A1-1 Abs. 1, Tabelle, "2. Klasse" / "Halbklasse total" | geändert | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. A1-1 Abs. 1, Tabelle, "TTG" | umbenannt | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. A1-1 Abs. 1, Tabelle, "MGS" | umbenannt | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. A1-1 Abs. 1, Tabelle, "2. Klasse" / "weitere" | geändert | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. A1-1 Abs. 1, Tabelle, "TTG" | umbenannt | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. A1-1 Abs. 1, Tabelle, "MGS" | umbenannt | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. A1-1 Abs. 1, Tabelle, "TTG" | umbenannt | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. A1-1 Abs. 1, Tabelle, "MGS" | umbenannt | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. A1-1 Abs. 1, Tabelle, "TTG" | umbenannt | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. A1-1 Abs. 1, Tabelle, "MGS" | umbenannt | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. A1-1 Abs. 1, Tabelle, "TTG" | umbenannt | SBE 2015 50 |
+| 10.11.2015 | 01.08.2017 | Art. A1-1 Abs. 1, Tabelle, "MGS" | umbenannt | SBE 2015 50 |
