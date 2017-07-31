@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [423.191](423.191%20Verordnung%20%C3%BCber%20die%20Schulgelder%20f%C3%BCr%20ausserkantonale%20Sch%C3%BClerinnen%20und%20Sch%C3%BCler%20an%20den%20kantonalen%E2%80%A6.md) | Verordnung über die Schulgelder für ausserkantonale Schülerinnen und Schüler an den kantonalen Mittelschulen und Studierende an der Aargauischen Maturitätsschule für Erwachsene |  | 2005-09-01 | 2017-08-01 |
 | [423.332](423.332%20Verordnung%20%C3%BCber%20die%20Fachmittelschule%20%28V%20FMS%29.md) | Verordnung über die Fachmittelschule | V FMS | 2010-08-01 | 2017-08-01 |
 | [423.342](423.342%20Verordnung%20%C3%BCber%20die%20Informatikmittelschule%20%28V%20IMS%29.md) | Verordnung über die Informatikmittelschule | V IMS | 2010-08-01 | 2017-08-01 |
+| [423.922](423.922%20Verordnung%20%C3%BCber%20den%20Instrumentalunterricht%20an%20den%20Mittelschulen.md) | Verordnung über den Instrumentalunterricht an den Mittelschulen |  | 2017-08-01 | 2017-08-01 ([AG 2017/5-21](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1091/pdf_file)) |
