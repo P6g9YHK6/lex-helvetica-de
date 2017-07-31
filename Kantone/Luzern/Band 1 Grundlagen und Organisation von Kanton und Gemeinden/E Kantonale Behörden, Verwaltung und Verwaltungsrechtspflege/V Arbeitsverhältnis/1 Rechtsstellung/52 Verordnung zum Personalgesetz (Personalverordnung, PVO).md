@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2017-07-01"
+version_date: "2017-08-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalverordnung, PVO)
 
-vom 24.09.2002 (Stand 01.07.2017)
+vom 24.09.2002 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -861,19 +861,17 @@ beschliesst:
 
 #### § 82 Ferien <a id="art-82"></a>
 
-<sup>1</sup> Lehrpersonen haben Anspruch auf 20 Arbeitstage Ferien pro Schuljahr.
+<sup>1</sup> Lehrpersonen haben Anspruch auf 25 Arbeitstage Ferien pro Schuljahr.
 
 <sup>2</sup> Wenn das Arbeitsverhältnis nicht vollamtlich ist oder nicht das ganze Schuljahr dauert, besteht der Ferienanspruch nur im Verhältnis zur tatsächlichen Beschäftigungsdauer.
 
 <sup>3</sup> Die Ferien müssen nach Vorgabe der Schulleitung während der ordentlichen Schulferien bezogen werden.
 
-#### § 83 Berufliche Weiterbildung und Berufseinführung der Lehrpersonen <a id="art-83"></a>
+#### § 83 Berufliche Weiterbildung <a id="art-83"></a>
 
-<sup>1</sup> Für die Lehrpersonen der Volksschulen sowie der Berufs- und der Mittelschulen findet die Verordnung über die berufliche Weiterbildung und die Berufseinführung der Lehrpersonen vom 22. Juni 2001[^art_83-1] Anwendung.
+<sup>1</sup> Die berufliche Weiterbildung gehört zu den Rechten und Pflichten jeder Lehrperson.
 
-<sup>2</sup> Absatz 1 findet für die Lehrpersonen der übrigen Schulen sinngemäss Anwendung.
-
-[^art_83-1]: SRL Nr. [497](https://srl.lu.ch/data/497/de)
+<sup>2</sup> Sie soll im mehrjährigen Mittel fünf Prozent der Arbeitszeit einer Lehrperson an den Volksschulen sowie an den Berufs- und Mittelschulen umfassen und in der Regel während der unterrichtsfreien Zeit stattfinden. Die schulinterne Weiterbildung findet ausserhalb der Unterrichtszeit statt.
 
 ### 16.2 Sonderbestimmungen für die Angestellten in landwirtschaftlichen Betrieben und Haushalten
 
@@ -918,8 +916,8 @@ G 2002 342
 
 ## Anhänge
 
-- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 3)](https://srl.lu.ch/api/annex_document_dictionaries/990)
-- [Anhang 2: Entlastungen an kantonalen Schulen (§ 80)](https://srl.lu.ch/api/annex_document_dictionaries/991)
+- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 3)](https://srl.lu.ch/api/annex_document_dictionaries/1058)
+- [Anhang 2: Entlastungen an kantonalen Schulen (§ 80)](https://srl.lu.ch/api/annex_document_dictionaries/1059)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -977,6 +975,7 @@ G 2002 342
 | 05.07.2016 | 01.08.2016 | § 4 Abs. 1, f. | geändert | G 2016 118 |
 | 05.07.2016 | 01.08.2016 | § 4 Abs. 1, g. | eingefügt | G 2016 118 |
 | 05.07.2016 | 01.08.2016 | § 8b | eingefügt | G 2016 118 |
+| 10.01.2017 | 01.08.2017 | Anhang 1 | Inhalt geändert | G 2017-007 |
 | 17.01.2017 | 01.07.2017 | § 7 Abs. 1 | geändert | G 2017-010 |
 | 17.01.2017 | 01.07.2017 | § 8 Abs. 1 | geändert | G 2017-010 |
 | 17.01.2017 | 01.07.2017 | § 11 Abs. 1 | geändert | G 2017-010 |
@@ -988,4 +987,8 @@ G 2002 342
 | 17.01.2017 | 01.07.2017 | § 34 Abs. 1, Tabelle, "ab 21" / "Ferienanspruch:" | geändert | G 2017-010 |
 | 17.01.2017 | 01.07.2017 | § 34 Abs. 1, Tabelle, "ab 50" / "Ferienanspruch:" | geändert | G 2017-010 |
 | 17.01.2017 | 01.07.2017 | § 34 Abs. 1, Tabelle, "ab 60" / "Ferienanspruch:" | geändert | G 2017-010 |
+| 17.01.2017 | 01.08.2017 | § 82 Abs. 1 | geändert | G 2017-010 |
+| 14.02.2017 | 01.08.2017 | § 83 | Titel geändert | G 2017-037 |
+| 14.02.2017 | 01.08.2017 | § 83 Abs. 1 | geändert | G 2017-037 |
+| 14.02.2017 | 01.08.2017 | § 83 Abs. 2 | geändert | G 2017-037 |
 | 04.04.2017 | 01.05.2017 | § 44 Abs. 6 | geändert | G 2017-053 |
