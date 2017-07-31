@@ -2,9 +2,9 @@
 canton: "GL"
 nr: "IV B/31/1"
 title: "Verordnung über die Volksschule"
-short: "Schulverordnung"
+short: "Volksschulverordnung, VSV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.31.1"
-version_date: "2015-08-01"
+version_date: "2017-08-01"
 type: "Dekret"
 adopted: "2009-12-23"
 in_force_since: "2004-08-01"
@@ -13,7 +13,9 @@ source_format: "lexwork"
 
 # Verordnung über die Volksschule
 
-Vom 23.12.2009 (Stand 01.08.2015)
+(Volksschulverordnung, VSV)
+
+Vom 23.12.2009 (Stand 01.08.2017)
 
 Der Landrat,
 
@@ -31,9 +33,9 @@ verordnet:
 
 ### Art. 2 Lektionsdauer <a id="art-2"></a>
 
-<sup>1</sup> Im Kindergarten und auf der Primarstufe dauert eine Lektion 50 Minuten.
+<sup>1</sup> Im Kindergarten, auf der Primarstufe und auf der Sekundarstufe I dauert eine Lektion 45 Minuten.
 
-<sup>2</sup> Auf der Sekundarstufe I dauert eine Lektion 45 Minuten.
+<sup>2</sup> …
 
 ### Art. 3 Wöchentliche Unterrichtszeit der Lernenden <a id="art-3"></a>
 
@@ -119,7 +121,7 @@ verordnet:
 
 #### Art. 10 Abklärungsstelle <a id="art-10"></a>
 
-<sup>1</sup> Die kantonale Abklärungsstelle besteht aus dem schulpsychologischen und logopädischen Dienst.
+<sup>1</sup> Die kantonale Abklärungsstelle besteht aus dem schulpsychologischen Dienst.
 
 <sup>2</sup> Sie erfüllt zusätzliche Beratungsaufgaben und unterstützt die Regelschulen bei der Prävention.
 
@@ -263,3 +265,7 @@ SBE XI/4 290
 | 24.06.2015 | 01.08.2015 | Art. 22 Abs. 3 | geändert | SBE 2015 24 |
 | 24.06.2015 | 01.08.2015 | Art. 22 Abs. 4 | geändert | SBE 2015 24 |
 | 24.06.2015 | 01.08.2015 | Art. 22 Abs. 5 | geändert | SBE 2015 24 |
+| 24.02.2016 | 01.08.2017 | Erlasstitel | geändert | SBE 2016 06 |
+| 24.02.2016 | 01.08.2017 | Art. 2 Abs. 1 | geändert | SBE 2016 06 |
+| 24.02.2016 | 01.08.2017 | Art. 2 Abs. 2 | aufgehoben | SBE 2016 06 |
+| 24.02.2016 | 01.08.2017 | Art. 10 Abs. 1 | geändert | SBE 2016 06 |
