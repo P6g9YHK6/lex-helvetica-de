@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [611.19](611.19%20Richtplan%20des%20Kantons%20Nidwalden.md) | Richtplan des Kantons Nidwalden |  | 2002-04-17 | 2009-04-01 |
 | [611.190.1](611.190.1%20Entwicklungskonzept%20Nidwalden%20siehe%20811.11.md) | Entwicklungskonzept Nidwalden siehe 811.11 |  | 2016-11-25 | 2016-11-25 |
 | [611.2](611.2%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%20%28IVHB%29.md) | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe | IVHB | 2015-01-01 | 2015-01-01 |
+| [611.3](611.3%20Einf%C3%BChrungsgesetz%20zum%20Raumplanungsgesetz%20betreffend%20Mehrwertabgabe%20%28Mehrwertabgabegesetz%2C%20MWAG%29.md) | Einführungsgesetz zum Raumplanungsgesetz betreffend Mehrwertabgabe | Mehrwertabgabegesetz, MWAG | 2017-08-01 | 2017-08-01 |
 | [611.4](611.4%20Einf%C3%BChrungsverordnung%20zur%20Bundesgesetzgebung%E2%80%A6%20%28Kantonale%20Zweitwohnungsverordnung%2C%20kZWV%29.md) | Einführungsverordnung zur Bundesgesetzgebung über Zweitwohnungen | Kantonale Zweitwohnungsverordnung, kZWV | 2016-01-01 | 2016-01-01 |
 | [611.11_Anhang](611.11_Anhang%20Vollzugsverordnung%20zum%20Planungs-%20und%20Baugesetz%20%28Anhang%2C%20Planungs-%20und%20Bauverordnung%2C%20PBV%29.md) | Vollzugsverordnung zum Planungs- und Baugesetz (Anhang) | Planungs- und Bauverordnung, PBV | 1996-10-01 | 2015-01-01 |
 | [611.12_Anhang](611.12_Anhang%20Verordnung%20%C3%BCber%20die%20Aussen%E2%80%A6%20%28Anhang%20-%20Geb%C3%BChrentarif%20f%C3%BCr%20Gemeinden%2C%20Reklameverordnung%2C%20ReklV%29.md) | Verordnung über die Aussen- und Strassenreklame (Anhang: Gebührentarif für Gemeinden) | Reklameverordnung, ReklV | 1989-07-27 | 1989-07-27 |
