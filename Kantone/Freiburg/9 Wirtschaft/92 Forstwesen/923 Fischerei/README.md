@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [923.1](923.1%20Gesetz%20%C3%BCber%20die%20Fischerei%20%28FischG%29.md) | Gesetz über die Fischerei | FischG | 1979-11-01 | 2015-07-01 ([FR 2014_103](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4101/pdf_file)) |
+| [923.1](923.1%20Gesetz%20%C3%BCber%20die%20Fischerei%20%28FischG%29.md) | Gesetz über die Fischerei | FischG | 1979-11-01 | 2017-08-01 ([FR 2017_043](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4907/pdf_file)) |
 | [923.12](923.12%20Verordnung%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Patentfischerei%20in%20den%20Jahren%202025%2C%202026%20und%202027%20%28FischV%29.md) | Verordnung über die Ausübung der Patentfischerei in den Jahren 2025, 2026 und 2027 | FischV | 2004-01-01 | 2017-03-01 ([FR 2015_101a](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4365/pdf_file)) |
 | [923.15](923.15%20Verordnung%20%C3%BCber%20die%20Versteigerung%20und%20die%20Verpachtung%20der%20Fischereilose%20f%C3%BCr%20die%20Jahre%E2%80%A6%20%28PachtV%29.md) | Verordnung über die Versteigerung und die Verpachtung der Fischereilose für die Jahre 2022–2027 | PachtV | 2004-01-01 | 2016-01-01 ([FR 2015_102](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4339/pdf_file)) |
 | [923.17](923.17%20Verordnung%20%C3%BCber%20die%20Wasserl%C3%A4ufe%20f%C3%BCr%20die%20Aufzucht%20von%20Fischen%20in%20den%20Jahren%202016%E2%80%932021%20%28AufzuchtV%29.md) | Verordnung über die Wasserläufe für die Aufzucht von Fischen in den Jahren 2016–2021 | AufzuchtV | 2004-01-01 | 2016-01-01 ([FR 2015_103](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4341/pdf_file)) |
