@@ -4,7 +4,7 @@ nr: "II E/2"
 title: "Gemeindegesetz"
 short: "GG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-E.2"
-version_date: "2014-09-01"
+version_date: "2017-08-01"
 type: "Gesetz"
 adopted: "2025-05-04"
 in_force_since: "2002-08-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Gemeindegesetz
 
-Vom 03.05.1992 (Stand 01.09.2014)
+Vom 03.05.1992 (Stand 01.08.2017)
 
 Die Landsgemeinde,
 
@@ -995,9 +995,9 @@ beschliesst:
 
 #### Art. 114 Publikation der Stellen <a id="art-114"></a>
 
-<sup>1</sup> Die neu zu besetzenden Stellen müssen öffentlich ausgeschrieben werden. Vorbehalten bleibt Artikel 65 des Bildungsgesetzes[^art_114-1].
+<sup>1</sup> Die Gemeinden und ihre Anstalten sowie die Zweckverbände schreiben zu besetzende Stellen öffentlich aus.
 
-[^art_114-1]: GS [IV B/1/3](https://gesetze.gl.ch/data/IV-B.1.3/de)
+<sup>2</sup> Sie können Ausnahmen von der Ausschreibungspflicht vorsehen.
 
 #### Art. 114a Massnahmen bei Verletzung von Dienstpflichten <a id="art-114a"></a>
 
