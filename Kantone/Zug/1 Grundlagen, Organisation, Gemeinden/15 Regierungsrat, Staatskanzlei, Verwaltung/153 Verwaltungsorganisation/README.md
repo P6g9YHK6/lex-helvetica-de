@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
+![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [153.62](153.62%20Verordnung%20betreffend%20Steuerung%20der%20Verwaltungst%C3%A4tigkeit%20%28Steuerungs-Verordnung%29.md) | Verordnung betreffend Steuerung der Verwaltungstätigkeit | Steuerungs-Verordnung | 2011-09-01 | 2012-03-01 ([ZG 31/112](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/811/pdf_file)) |
 | [153.7](153.7%20Verordnung%20%C3%BCber%20die%20Zeichnungs-%20und%20Anweisungsberechtigung.md) | Verordnung über die Zeichnungs- und Anweisungsberechtigung |  | 2008-01-01 | 2012-03-01 |
 | [153.711](153.711%20Verf%C3%BCgung%20%C3%BCber%20die%20Unterzeichnungsbefugnisse%20in%20der%20Direktion%20des%20Innern%20und%20die%20Delegation%E2%80%A6.md) | Verfügung über die Unterzeichnungsbefugnisse in der Direktion des Innern und die Delegation von Zuständigkeiten der Direktion des Innern an die Ämter, besonders im Personalbereich |  | 2001-04-01 | 2015-09-26 ([ZG 2015/051](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2396/pdf_file)) |
+| [153.711.1](153.711.1%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidungsbefugnissen%20der%20Direktion%20des%20Innern%20im%20Bereich%E2%80%A6.md) | Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern im Bereich der Zeichnungsberechtigung an die Ämter der Direktion des Innern |  | 2017-08-01 | 2017-08-01 |
 | [153.712](153.712%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20der%20Aufsichts-%20und%20Entscheidbefugnisse%20der%20Direktion%E2%80%A6%20%28DelV%20ZiB%C3%BC%29.md) | Verfügung über die Delegation der Aufsichts- und Entscheidbefugnisse der Direktion des Innern an das Direktionssekretariat und an den Zivilstands- und Bürgerrechtsdienst in den Bereichen Zivilstandsrecht, Bürgerrecht sowie Namensänderungen | DelV ZiBü | 2000-03-20 | 2016-05-01 |
 | [153.714](153.714%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidungsbefugnissen%20der%20Direktion%20des%20Innern%20an%20das%20Amt%E2%80%A6.md) | Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Wald und Wild |  | 2003-04-30 | 2016-01-01 ([ZG 2016/001](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2423/pdf_file)) |
 | [153.715](153.715%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidungsbefugnissen%20der%20Direktion%20des%20Innern%E2%80%A6.md) | Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Direktionssekretariat |  | 2004-02-13 | 2013-09-01 ([ZG 2013/050](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2234/pdf_file)) |
