@@ -4,7 +4,7 @@ nr: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 short: "Schulgeldverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/544"
-version_date: "2017-03-01"
+version_date: "2017-08-01"
 type: "Verordnung"
 adopted: "2015-03-03"
 in_force_since: "2006-10-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Schulgeldverordnung)
 
-vom 03.03.2015 (Stand 01.03.2017)
+vom 03.03.2015 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -63,7 +63,7 @@ beschliesst:
 
 <sup>1</sup> Es werden folgende Gebühren für Anmeldung und Aufnahme erhoben:
 
-- a. für den Vorbereitungskurs, für die Studiengänge der Grundausbildung und für Diplomerweiterungsstudien · Fr. 200.–
+- a. für den Vorbereitungskurs, für die Studiengänge der Ausbildung und für Diplomerweiterungsstudien · Fr. 200.–
 - b. Gebühr für das Aufnahmeverfahren «sur dossier» · Fr. 515.–
 
 <sup>2</sup> Es wird folgendes Schulgeld für den Vorbereitungskurs erhoben:
@@ -75,7 +75,7 @@ beschliesst:
 
 <sup>3</sup> Es werden pro Semester folgende Studiengebühren erhoben:
 
-- a. Studierende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton (Studierende, welche nur noch eine Bachelor- oder Masterarbeit abgeben müssen, ohne Module zu besuchen: Fr. 340.–). · Fr. 695.–
+- a. Studierende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton (Studierende, welche nur noch eine Bachelor- oder Masterarbeit abgeben oder Abschlussprüfungen wiederholen müssen, ohne Module zu besuchen: Fr. 340.–). · Fr. 695.–
 - a.<sup>bis</sup> Gaststudierenden, die den Unterricht ausserhalb eines Austauschprogramms besuchen, wird nebst der allgemeinen Anmeldegebühr eine Gebühr von 150 Franken pro ECTS-Punkt auferlegt.
 - b. Den übrigen Studierenden oder solchen, welche ein Drittstudium absolvieren, wird nebst der allgemeinen Studiengebühr eine Gebühr auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
 - c. Instrumental- oder Gesangsunterricht pro Lektion von 45 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete):
@@ -102,12 +102,12 @@ beschliesst:
   - 1. Lernende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton, nach erfülltem 9. Schuljahr · Fr. 465.–
   - 2. Den übrigen Lernenden wird nebst dem allgemeinen Schulgeld eine Gebühr auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
   - 3. Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete):
-  - 3.1. obligatorisches Instrument oder Gesang (nach Erfüllen der obligatorischen Schulzeit) · Fr. 890.–
-  - 3.2. erstes freiwilliges Instrument oder Gesang · Fr. 890.–
+  - 3.1. obligatorisches Instrument oder Gesang (nach Erfüllen der obligatorischen Schulzeit) · Fr. 1030.–
+  - 3.2. erstes freiwilliges Instrument oder Gesang · Fr. 1030.–
   - 3.3. zweites freiwilliges Instrument oder Gesang · Fr. 2100.–
   - 4. Instrumental- oder Gesangsunterricht für Lernende mit Schwerpunktfach Musik, Lernende von Musikklassen (exkl. allfällige Instrumentenmiete):
-  - 4.1. obligatorisches Instrument oder Gesang pro Lektion von 60 Minuten (nach Erfüllen der obligatorischen Schulzeit) · Fr. 890.–
-  - 4.2. freiwilliger Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete) für erstes freiwilliges Instrument oder Gesang · Fr. 890.–
+  - 4.1. obligatorisches Instrument oder Gesang pro Lektion von 60 Minuten (nach Erfüllen der obligatorischen Schulzeit) · Fr. 1030.–
+  - 4.2. freiwilliger Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete) für erstes freiwilliges Instrument oder Gesang · Fr. 1030.–
   - 4.3. freiwilliger Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete) für zweites freiwilliges Instrument oder Gesang · Fr. 2100.–
   - 5. Für Lernende von Musikklassen bleiben für den Besuch von weiteren Musikfächern an der Musikhochschule Luzern besondere Anordnungen vorbehalten.
   - 6. Mahlzeitenbeiträge (hauswirtschaftlicher Unterricht), pro Jahreskurs · Fr. 140.–
@@ -119,7 +119,7 @@ beschliesst:
   - 1. Studierende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton · Fr. 630.–
   - 2. Den übrigen Studierenden wird nebst dem allgemeinen Schulgeld eine Gebühr auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
 
-<sup>3</sup> Es werden am Passerellen-Lehrgang für Inhaberinnen und Inhaber einer Berufsmaturität folgende Gebühren und Schulgelder erhoben:
+<sup>3</sup> Es werden am Passerellen-Lehrgang für Inhaberinnen und Inhaber einer Berufsmaturität oder einer gesamtschweizerisch anerkannten Fachmaturität folgende Gebühren und Schulgelder erhoben:
 
 - a. Gebühr für das Aufnahmeverfahren · Fr. 130.–
 - b. Schulgelder pro Semester:
@@ -138,12 +138,12 @@ beschliesst:
 - a. Lernende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton · Fr. 465.–
 - b. Den übrigen Lernenden wird nebst dem allgemeinen Schulgeld eine Gebühr auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
 - c. Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete):
-  - 1. obligatorisches Instrument oder Gesang · Fr. 890.–
-  - 2. erstes freiwilliges Instrument oder Gesang · Fr. 890.–
+  - 1. obligatorisches Instrument oder Gesang · Fr. 1030.–
+  - 2. erstes freiwilliges Instrument oder Gesang · Fr. 1030.–
   - 3. zweites freiwilliges Instrument oder Gesang · Fr. 2100.–
 - d. Instrumental- oder Gesangsunterricht für Lernende von Fachmittelschulen mit Profil Musik (exkl. allfällige Instrumentenmiete):
-  - 1. obligatorisches Instrument oder Gesang, pro Lektion von 60 Minuten · Fr. 890.–
-  - 2. freiwilliger Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete) beim ersten freiwilligen Instrument oder Gesang · Fr. 890.–
+  - 1. obligatorisches Instrument oder Gesang, pro Lektion von 60 Minuten · Fr. 1030.–
+  - 2. freiwilliger Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete) beim ersten freiwilligen Instrument oder Gesang · Fr. 1030.–
   - 3. freiwilliger Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete) beim zweiten freiwilligen Instrument oder Gesang · Fr. 2100.–
 - e. Vorbereitungskurs auf die Aufnahmeprüfung Berufsmaturität Fachklasse Grafik · Fr. 150.–
 - f. Grundlagenkurs Grafik · Fr. 550.–
@@ -159,9 +159,9 @@ beschliesst:
 
 <sup>2</sup> Es werden pro Woche folgende Gebühren für Unterkunft und Verpflegung erhoben:
 
-- a. intern · Fr. 165.–
-- b. extern für Lernende (Mittagessen) · Fr. 50.–
-- c. extern für Berufsleute (Mittagessen) · Fr. 75.–
+- a. intern · Fr. 185.–
+- b. extern für Lernende (Mittagessen) · Fr. 55.–
+- c. extern für Berufsleute (Mittagessen) · Fr. 80.–
 
 ### § 6 Berufsfachschulen <a id="art-6"></a>
 
@@ -281,7 +281,11 @@ beschliesst:
 
 ### § 14 Spezialangebote <a id="art-14"></a>
 
-<sup>1</sup> Für Spezialangebote (Freikurse, Freifächer, Stützkurse, Förderkurse) können die Schulleitungen ein Kursgeld oder eine Einschreibegebühr von höchstens 270 Franken erheben.
+<sup>1</sup> Für Spezialangebote (Freikurse, Freifächer, Stützkurse, Förderkurse, Deutsch als Zweitsprache) können die Schulleitungen ein Kursgeld oder eine Einschreibegebühr von höchstens 270 Franken erheben.
+
+### § 14a Geschwisterrabatt Instrumental- oder Gesangsunterricht <a id="art-14a"></a>
+
+<sup>1</sup> Die Gymnasien, Fachmittelschulen, Wirtschaftsmittelschulen, die Gesundheitsmittelschule, die Informatikmittelschule und die Fachklasse Grafik gewähren einen Geschwisterrabatt für den obligatorischen oder den ersten freiwilligen Instrumental- oder Gesangsunterricht von je Fr. 100.– pro Lernenden oder Lernende.
 
 ### § 15 Benützungsgebühren und Beiträge zur Schadendeckung <a id="art-15"></a>
 
