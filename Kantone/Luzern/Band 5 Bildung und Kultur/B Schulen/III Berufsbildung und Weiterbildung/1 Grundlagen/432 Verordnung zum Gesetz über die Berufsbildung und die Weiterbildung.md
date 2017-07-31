@@ -3,7 +3,7 @@ canton: "LU"
 nr: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 link: "https://srl.lu.ch/app/de/texts_of_law/432"
-version_date: "2017-03-01"
+version_date: "2017-08-01"
 type: "Verordnung"
 adopted: "2006-06-06"
 in_force_since: "2006-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung
 
-vom 06.06.2006 (Stand 01.03.2017)
+vom 06.06.2006 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -324,6 +324,8 @@ beschliesst:
 
 <sup>2</sup> Lernende mit Lehrvertrag haben den Unterricht an jener Berufsfachschule zu besuchen, welcher der Beruf zugewiesen ist. Über Ausnahmen entscheidet im Einzelfall die Dienststelle Berufs- und Weiterbildung nach Rücksprache mit den betroffenen Schulleitungen und den Anbietern der Bildung in beruflicher Praxis.
 
+<sup>3</sup> Lernende der Wirtschaftsmittelschulen und der Fachmittelschulen können von der zuständigen Dienststelle einem Schulstandort mit einem entsprechenden Schulangebot zugeteilt werden.
+
 ##### § 31 Ausserkantonale Lernende <a id="art-31"></a>
 
 <sup>1</sup> Die Aufnahme von Lernenden mit ausserkantonalem Lehrbetriebsort an Berufsfachschulen des Kantons Luzern richtet sich nach den interkantonalen Abkommen.
@@ -547,19 +549,21 @@ beschliesst:
 - a. Durchführung der Qualifikationsverfahren in der beruflichen Grundbildung,
 - b. Durchführung von Zwischenqualifizierungen in der beruflichen Grundbildung,
 - c. Durchführung von besonderen Qualifikationsverfahren nach Anordnung der Dienststelle Berufs- und Weiterbildung,
-- d. Antragstellung für die Ernennung von Chefexpertinnen und -experten sowie Expertinnen und Experten zuhanden der kantonalen Kommission für Qualifikationsverfahren,
+- d. Antragstellung für die Ernennung von Chefexpertinnen und -experten sowie Expertinnen und Experten zuhanden der kantonalen Prüfungskommission,
 - e. Sicherstellung der Qualifikation der Expertinnen und Experten,
-- f. Vorbereitung der Geschäfte der kantonalen Kommission für Qualifikationsverfahren.
+- f. Vorbereitung der Geschäfte der kantonalen Prüfungskommission.
 
 <sup>2</sup> Der Regierungsrat kann die Führung des Kompetenzzentrums privaten Organisationen übertragen.
 
-<sup>3</sup> Das Kompetenzzentrum wird durch die Prüfungsleitung geführt. Diese ist zusammen mit dem Prüfungssekretariat für alle operativen Fragen der Qualifikationsverfahren zuständig.
+<sup>3</sup> Das Kompetenzzentrum wird von der Prüfungsleitung geführt. Diese ist zusammen mit dem Prüfungssekretariat für alle operativen Fragen der Qualifikationsverfahren zuständig. Sie arbeitet mit der Dienststelle Berufs- und Weiterbildung zusammen.
 
-#### § 58 Kantonale Kommission für Qualifikationsverfahren <a id="art-58"></a>
+<sup>4</sup> Die Prüfungsleitung nimmt an den Sitzungen der kantonalen Prüfungskommission und des Ausschusses mit beratender Stimme teil.
 
-<sup>1</sup> Für die Aufsicht über die Qualifikationsverfahren wählt der Regierungsrat eine kantonale Kommission für Qualifikationsverfahren mit maximal 17 Mitgliedern. In der Kommission sind die Organisationen der Arbeitswelt, das Kompetenzzentrum, die Berufsfachschulen und die Dienststelle Berufs- und Weiterbildung vertreten. Der Regierungsrat bestimmt den Präsidenten oder die Präsidentin.
+#### § 58 Kantonale Prüfungskommission <a id="art-58"></a>
 
-<sup>2</sup> Die kantonale Kommission für Qualifikationsverfahren
+<sup>1</sup> Für die Überwachung der Qualifikationsverfahren wählt der Regierungsrat eine kantonale Prüfungskommission mit maximal neun Mitgliedern. In der Kommission nehmen die Organisationen der Arbeitswelt sowie die Dienststelle Berufs- und Weiterbildung Einsitz, Letztere mit je einem Vertreter oder einer Vertreterin der für die Qualifikationsverfahren zuständigen Abteilung und der Berufsfachschulen. Der Vertreter oder die Vertreterin der für die Qualifikationsverfahren zuständigen Abteilung der Dienststelle Berufs- und Weiterbildung präsidiert die Kommission.
+
+<sup>2</sup> Die kantonale Prüfungskommission
 
 - a. ernennt die Chefexpertinnen und -experten sowie die Expertinnen und Experten,
 - b. überwacht den ordnungsgemässen Prüfungsablauf,
@@ -567,11 +571,11 @@ beschliesst:
 - d. erstattet dem Bildungs- und Kulturdepartement jährlich Bericht über Ablauf und Ergebnis der Qualifikationsverfahren,
 - e. genehmigt jährlich das Prüfungsprogramm.
 
-<sup>3</sup> Die Kommission für Qualifikationsverfahren wählt aus ihrer Mitte einen Vizepräsidenten oder eine Vizepräsidentin. Sie gibt sich eine Geschäftsordnung, die der Genehmigung der Dienststelle Berufs- und Weiterbildung bedarf.
+<sup>3</sup> Die kantonale Prüfungskommission wählt aus ihrer Mitte einen Vizepräsidenten oder eine Vizepräsidentin. Sie gibt sich eine Geschäftsordnung, die der Genehmigung des Bildungs- und Kulturdepartementes bedarf.
 
 #### § 59 Ausschuss <a id="art-59"></a>
 
-<sup>1</sup> Die Kommission für Qualifikationsverfahren bildet aus ihrer Mitte einen Ausschuss mit fünf Mitgliedern. Den Vorsitz des Ausschusses hat der Kommissionspräsident oder die Kommissionspräsidentin. Die Dienststelle Berufs- und Weiterbildung und das Kompetenzzentrum sind im Ausschuss vertreten.
+<sup>1</sup> Die kantonale Prüfungskommission bildet aus ihrer Mitte einen Ausschuss mit vier Mitgliedern. Den Vorsitz des Ausschusses hat der Kommissionspräsident oder die Kommissionspräsidentin.
 
 <sup>2</sup> Der Ausschuss
 
@@ -581,9 +585,14 @@ beschliesst:
 
 #### § 60 Dienststelle Berufs- und Weiterbildung <a id="art-60"></a>
 
-<sup>1</sup> Die Dienststelle Berufs- und Weiterbildung überwacht den Vollzug der gesetzlichen Bestimmungen sowie die Einhaltung der Anordnungen und Weisungen der Kommission für Qualifikationsverfahren. Selber erlässt sie Anordnungen und Weisungen für das Qualifikationsverfahren in Allgemeinbildung in der beruflichen Grundbildung. Sie vertritt den Kanton im Zusammenhang mit Qualifikationsverfahren gegenüber dem Bund und den anderen Kantonen.
+<sup>1</sup> Die Dienststelle Berufs- und Weiterbildung
 
-<sup>2</sup> Der Leiter oder die Leiterin der Dienststelle Berufs- und Weiterbildung unterzeichnet mit dem Präsidenten oder der Präsidentin der Kommission für Qualifikationsverfahren die Fähigkeitszeugnisse und Berufsatteste.
+- a. erlässt Anordnungen und Weisungen für das Qualifikationsverfahren in Allgemeinbildung in der beruflichen Grundbildung,
+- b. entscheidet über die Zulassung zum Qualifikationsverfahren,
+- c. vertritt den Kanton im Zusammenhang mit Qualifikationsverfahren unter Einbezug der Prüfungsleitung gegenüber dem Bund und den anderen Kantonen,
+- d. ist zuständig für weitere Entscheide im Zusammenhang mit Qualifikationsverfahren, soweit sie nicht anderen Organen übertragen sind.
+
+<sup>2</sup> Der Leiter oder die Leiterin der Dienststelle Berufs- und Weiterbildung unterzeichnet mit dem Präsidenten oder der Präsidentin der kantonalen Prüfungskommission die Fähigkeitszeugnisse und Berufsatteste.
 
 #### § 61 Benutzung der Infrastruktur <a id="art-61"></a>
 
@@ -607,7 +616,7 @@ beschliesst:
 
 #### § 65 Verwendung der Prüfungsstücke <a id="art-65"></a>
 
-<sup>1</sup> Über die Verwendung der Prüfungsstücke bei Qualifikationsverfahren in der beruflichen Grundbildung entscheidet die Kommission für Qualifikationsverfahren. Der oder die Kandidatin kann die Prüfungsstücke in der Regel gegen Vergütung des Materialwertes beanspruchen.
+<sup>1</sup> Über die Verwendung der Prüfungsstücke bei Qualifikationsverfahren in der beruflichen Grundbildung entscheidet die kantonale Prüfungskommission. Der Kandidat oder die Kandidatin kann die Prüfungsstücke in der Regel gegen Vergütung des Materialwertes beanspruchen.
 
 ### 6.3 Zusammenarbeit
 
@@ -617,7 +626,7 @@ beschliesst:
 
 #### § 67 Übertragung der Qualifikationsverfahren <a id="art-67"></a>
 
-<sup>1</sup> Der Regierungsrat kann auf Antrag hin und nach Anhören der kantonalen Kommission für Qualifikationsverfahren Organisationen der Arbeitswelt mittels Leistungsauftrag die Durchführung der Qualifikationsverfahren in einem oder mehreren Berufen übertragen.
+<sup>1</sup> Der Regierungsrat kann auf Antrag hin und nach Anhören der kantonalen Prüfungskommission Organisationen der Arbeitswelt mittels Leistungsauftrag die Durchführung der Qualifikationsverfahren in einem oder mehreren Berufen übertragen.
 
 <sup>2</sup> Die Dienststelle Berufs- und Weiterbildung nimmt in dem für die Qualifikationsverfahren zuständigen Organ der beauftragten Organisationen Einsitz.
 
@@ -633,6 +642,8 @@ beschliesst:
 
 - a. die Kompetenzen, die ausserhalb üblicher Bildungsgänge durch berufliche oder ausserberufliche Praxiserfahrung erworben worden sind, zusammengestellt und dokumentiert sind (Selbstevaluation) und
 - b. diese Kompetenzen durch die zuständige Validierungsbehörde institutionell überprüft und anerkannt worden sind (Fremdevaluation).
+
+<sup>3</sup> Die Gesuchstellerinnen und Gesuchsteller haben sich an den Kosten des Validierungsverfahrens mit 750 Franken zu beteiligen.
 
 #### § 69 Nachholbildung <a id="art-69"></a>
 
@@ -777,7 +788,7 @@ beschliesst:
 
 <sup>2</sup> Die Anbieter der Bildung in beruflicher Praxis übernehmen die Kosten für die Infrastrukturbenützung, das Werkzeug und das Material für die Qualifikationsverfahren. In begründeten Einzelfällen kann die Dienststelle Berufs- und Weiterbildung ihnen diese Kosten ganz oder teilweise erlassen.
 
-<sup>3</sup> Die Entschädigung der Kommission für Qualifikationsverfahren und der Prüfungsexpertinnen und -experten wird vom Regierungsrat festgelegt.
+<sup>3</sup> Die Entschädigung der kantonalen Prüfungskommission und der Prüfungsexpertinnen und -experten wird vom Regierungsrat festgelegt.
 
 <sup>4</sup> Kandidatinnen und Kandidaten ohne Lehrvertrag werden das erforderliche Material sowie allfällige zusätzliche Kosten ganz oder teilweise in Rechnung gestellt. Die Bezahlung der Kosten ist Voraussetzung für die Zulassung zum Qualifikationsverfahren.
 
@@ -894,5 +905,25 @@ G 2006 116
 | 05.07.2013 | 01.08.2013 | § 38 Abs. 1 | geändert | G 2013 305 |
 | 05.07.2013 | 01.01.2014 | § 71 | geändert | G 2013 305 |
 | 02.09.2014 | 01.09.2014 | § 52 Abs. 2 | aufgehoben | G 2014 347 |
+| 20.12.2016 | 01.08.2017 | § 68 Abs. 3 | eingefügt | G 2016-70 |
 | 14.02.2017 | 01.03.2017 | § 26c<sup>bis</sup> | eingefügt | G 2017-041 |
 | 14.02.2017 | 01.03.2017 | § 26d Abs. 1 | geändert | G 2017-041 |
+| 23.05.2017 | 01.08.2017 | § 57 Abs. 1, d. | geändert | G 2017-058 |
+| 23.05.2017 | 01.08.2017 | § 57 Abs. 1, f. | geändert | G 2017-058 |
+| 23.05.2017 | 01.08.2017 | § 57 Abs. 3 | geändert | G 2017-058 |
+| 23.05.2017 | 01.08.2017 | § 57 Abs. 4 | eingefügt | G 2017-058 |
+| 23.05.2017 | 01.08.2017 | § 58 | Titel geändert | G 2017-058 |
+| 23.05.2017 | 01.08.2017 | § 58 Abs. 1 | geändert | G 2017-058 |
+| 23.05.2017 | 01.08.2017 | § 58 Abs. 2 | geändert | G 2017-058 |
+| 23.05.2017 | 01.08.2017 | § 58 Abs. 3 | geändert | G 2017-058 |
+| 23.05.2017 | 01.08.2017 | § 59 Abs. 1 | geändert | G 2017-058 |
+| 23.05.2017 | 01.08.2017 | § 60 Abs. 1 | geändert | G 2017-058 |
+| 23.05.2017 | 01.08.2017 | § 60 Abs. 1, a. | eingefügt | G 2017-058 |
+| 23.05.2017 | 01.08.2017 | § 60 Abs. 1, b. | eingefügt | G 2017-058 |
+| 23.05.2017 | 01.08.2017 | § 60 Abs. 1, c. | eingefügt | G 2017-058 |
+| 23.05.2017 | 01.08.2017 | § 60 Abs. 1, d. | eingefügt | G 2017-058 |
+| 23.05.2017 | 01.08.2017 | § 60 Abs. 2 | geändert | G 2017-058 |
+| 23.05.2017 | 01.08.2017 | § 65 Abs. 1 | geändert | G 2017-058 |
+| 23.05.2017 | 01.08.2017 | § 67 Abs. 1 | geändert | G 2017-058 |
+| 23.05.2017 | 01.08.2017 | § 84 Abs. 3 | geändert | G 2017-058 |
+| 27.06.2017 | 01.08.2017 | § 30 Abs. 3 | eingefügt | G 2017-072 |
