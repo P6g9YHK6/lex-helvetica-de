@@ -4,7 +4,7 @@ nr: "516a"
 title: "Studienreglement über die Ausbildung der Pädagogischen Hochschule Luzern"
 short: "PH-Ausbildungsreglement"
 link: "https://srl.lu.ch/app/de/texts_of_law/516a"
-version_date: "2016-02-01"
+version_date: "2017-08-01"
 type: "Reglement"
 adopted: "2013-09-20"
 in_force_since: "2013-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PH-Ausbildungsreglement)
 
-vom 20.09.2013 (Stand 01.02.2016)
+vom 20.09.2013 (Stand 01.08.2017)
 
 Der Rektor der Pädagogischen Hochschule Luzern,
 
@@ -45,6 +45,8 @@ beschliesst:
 - d. Ausbildung zur Lehrperson mit Lehrdiplom der Sekundarstufe II für Maturitätsschulen,
 - e. Ausbildung zur Lehrperson mit Diplom im Bereich Sonderpädagogik, Vertiefungsrichtung Schulische Heilpädagogik.
 
+<sup>3</sup> Es gilt für Studiengänge zur Ausbildung von Bildungsfachleuten.
+
 ### Art. 2 Studierende <a id="art-2"></a>
 
 <sup>1</sup> Wer von der PH Luzern in ein Angebot dieses Reglements aufgenommen wird, gilt als Studierende oder als Studierender nach diesem Reglement. Gleiches gilt für Mobilitätsstudierende.
@@ -61,13 +63,15 @@ beschliesst:
 
 #### Art. 4 Grundsatz <a id="art-4"></a>
 
-<sup>1</sup> Die Aufnahme in einen Studiengang an der PH Luzern richtet sich nach den massgebenden Anerkennungsreglementen sowie nach den massgebenden Richtlinien der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK)[^art_4-1], sofern diese im Folgenden nicht ergänzt werden.
+<sup>1</sup> Die Aufnahme in einen Studiengang der PH Luzern, der von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkannt ist (Grundausbildungen), richtet sich nach den massgebenden Anerkennungsreglementen sowie nach den massgebenden Richtlinien der EDK[^art_4-1], sofern diese im Folgenden nicht ergänzt werden.
+
+<sup>2</sup> Für die Aufnahme in die weiteren Studiengänge der PH Luzern sind die Bestimmungen dieses Reglements anwendbar.
 
 [^art_4-1]: Reglement über die Anerkennung der Lehrdiplome für Maturitätsschulen vom 4. Juni 1998 (Ziff. 4.2.2.1. [Erlasssammlung der EDK](http://www.edk.ch)); Reglement über die Anerkennung der Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik) vom 12. Juni 2008 (Ziff. 4.2.2.2. Erlasssammlung der EDK); Richtlinien für den Vollzug des Reglements über die Anerkennung der Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik) vom 11. September 2008 (Ziff. 4.2.2.2.1. Erlasssammlung der EDK); Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe vom 10. Juni 1999 (Ziff. 4.2.2.3. Erlasssammlung der EDK); Richtlinien für die Anerkennung von Lehrbefähigungen für zusätzliche Fächer und zusätzliche Klassenstufen der Vorschul- und Primarstufe sowie für zusätzliche Fächer der Sekundarstufe I vom 28. Oktober 2010 (Ziff. 4.2.2.3.1. Erlasssammlung der EDK); Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I vom 26. August 1999 (Ziff. 4.2.2.4. Erlasssammlung der EDK); Richtlinien für die Anerkennung einer Ausbildung zur Lehrperson der Sekundarstufe I auf Masterstufe für Lehrpersonen der Vorschul- und Primarstufe sowie der Primarstufe vom 28. Oktober 2010 (Ziff. 4.2.2.4.1. Erlasssammlung der EDK). Auf diese Erlasse wird im Folgenden nicht mehr hingewiesen.
 
 #### Art. 5 Ausländische Vorbildung <a id="art-5"></a>
 
-<sup>1</sup> Die Anerkennung von ausländischen Vorbildungen für die Aufnahme in einen Studiengang der PH Luzern richtet sich nach den Empfehlungen der Rektorenkonferenz der Schweizer Universitäten.
+<sup>1</sup> Die Anerkennung von ausländischen Vorbildungen für die Aufnahme in einen Studiengang der PH Luzern richtet sich nach den Empfehlungen der Rektorenkonferenz der schweizerischen Hochschulen.
 
 ### 2.2 Voraussetzungen der prüfungsfreien Aufnahme
 
@@ -87,9 +91,20 @@ beschliesst:
 
 <sup>3</sup> Die Zulassung zum Teilzeitstudium im Studiengang Schulische Heilpädagogik setzt eine Bestätigung über ein bestehendes Anstellungsverhältnis oder eine Absichtserklärung über ein ab Studienbeginn geplantes Anstellungsverhältnis im heilpädagogischen Bereich voraus.
 
+#### Art. 7a Aufnahmevoraussetzung Studiengang Fachdidaktik <a id="art-7a"></a>
+
+<sup>1</sup> Die Zulassung zum Studium im Studiengang Fachdidaktik setzt voraus:
+
+- a. einen universitären Lizentiats-, Master-, oder Bachelorabschluss in der entsprechenden Studienrichtung sowie fachwissenschaftliche und fachdidaktische Studienleistungen im Umfang von mindestens 60 ECTS-Punkten im Fach der entsprechenden Studienrichtung oder
+- b. bei Bewerberinnen und Bewerbern, welche ein EDK-anerkanntes Lehrdiplom, einen Bachelorabschluss Sekundarstufe I einer pädagogischen Hochschule oder einen universitären Bachelorabschluss in Erziehungswissenschaften vorweisen:
+  - 1. für die Studienrichtung Geschichtsdidaktik und öffentliche Geschichtsvermittlung fachwissenschaftliche und fachdidaktische Studienleistungen im Umfang von mindestens 36 ECTS-Punkten im Fach der entsprechenden Studienrichtung oder
+  - 2. für die Studienrichtung Natur, Mensch, Gesellschaft und Nachhaltige Entwicklung fachwissenschaftliche und fachdidaktische Studienleistungen im Umfang von mindestens 30 ECTS-Punkten im Fach der entsprechenden Studienrichtung.
+
+<sup>2</sup> Bewerberinnen und Bewerber ohne Abschluss gemäss Absatz 1 können aufgenommen werden, wenn sie einen gleichwertigen und anerkannten Abschluss vorweisen.
+
 #### Art. 8 Sprachennachweis <a id="art-8"></a>
 
-<sup>1</sup> Von Bewerberinnen und Bewerbern, deren Muttersprache nicht Deutsch ist und welche die für die Aufnahme anerkannten Vorbildungsausweise nicht an einer Schule mit der Unterrichtssprache Deutsch erworben haben, wird ein Nachweis der Sprachkompetenz in Deutsch mündlich und schriftlich, in der Regel auf dem Niveau C2 des gemeinsamen Europäischen Referenzrahmens für Sprachen, verlangt.
+<sup>1</sup> Von Bewerberinnen und Bewerbern, deren Erstsprache nicht Deutsch ist und welche die für die Aufnahme anerkannten Vorbildungsausweise nicht an einer Schule mit der Unterrichtssprache Deutsch erworben haben, wird ein Nachweis der Sprachkompetenz in Deutsch mündlich und schriftlich, in der Regel auf dem Niveau C2 des gemeinsamen Europäischen Referenzrahmens für Sprachen, verlangt.
 
 #### Art. 9 Aufnahme mit Karenzfrist <a id="art-9"></a>
 
@@ -134,7 +149,7 @@ beschliesst:
 
 #### Art. 14 Aufnahmeprüfung <a id="art-14"></a>
 
-<sup>1</sup> Die Aufnahmeprüfung in die Studiengänge Kindergarten und Unterstufe der Primarschule, Primarstufe sowie Sekundarstufe I orientiert sich an den massgebenden Richtlinien und am massgebenden Reglement der EKD[^art_14-1], sofern diese im Folgenden nicht ergänzt werden.
+<sup>1</sup> Die Aufnahmeprüfung in die Studiengänge Kindergarten und Unterstufe der Primarschule, Primarstufe sowie Sekundarstufe I orientiert sich an den massgebenden Richtlinien und am massgebenden Reglement der EDK[^art_14-1], sofern diese im Folgenden nicht ergänzt werden.
 
 <sup>2</sup> Die Aufnahmeprüfung für Bewerberinnen und Bewerber mit formalem Zulassungsausweis umfasst
 
@@ -185,7 +200,8 @@ beschliesst:
 - b. Bachelorstudium Primarstufe,
 - c. Bachelor- und Masterstudium Sekundarstufe I,
 - d. Studium für Lehrdiplome der Sekundarstufe II für Maturitätsschulen,
-- e. Masterstudium Schulische Heilpädagogik.
+- e. Masterstudium Schulische Heilpädagogik,
+- f. Masterstudium Fachdidaktik.
 
 <sup>2</sup> Die Regelstudiendauer beträgt für die Studiengänge Kindergarten und Unterstufe der Primarschule, Primarstufe sowie für das berufsbegleitende Studium im Studiengang Schulische Heilpädagogik je sechs Semester, für das Vollzeitstudium im Studiengang Schulische Heilpädagogik vier Semester, für den Studiengang Sekundarstufe I neun Semester sowie für den Studiengang Lehrdiplom Sekundarstufe II für Maturitätsschulen zwei Semester. Das Studium muss spätestens ein Jahr nach Ablauf der doppelten Regelstudiendauer beendet sein. Studierende, welche das Studium bis dahin nicht beendet haben, werden von der PH Luzern ausgeschlossen. Aus wichtigen Gründen kann eine Verlängerung des Studiums bewilligt werden.
 
@@ -195,7 +211,7 @@ beschliesst:
 
 <sup>2</sup> Jedem Studiengang liegt ein Studienplan zugrunde. Dieser ist in Haupt- und Teilmodule gegliedert.
 
-<sup>3</sup> In jedem Studiengang wird während des ersten Studienjahres eine Eignungsabklärung vorgenommen. Das Nähere wird in den Ausführungsbestimmungen geregelt.
+<sup>3</sup> Während des ersten Studienjahres wird in den Studiengängen Kindergarten und Unterstufe der Primarschule, Primarstufe, Sekundarstufe I sowie bei Studierenden ohne EDK-anerkanntes Lehrdiplom im Studiengang Schulische Heilpädagogik eine Eignungsabklärung vorgenommen. Das Nähere wird in den Ausführungsbestimmungen geregelt.
 
 #### Art. 18 Studienpläne <a id="art-18"></a>
 
@@ -220,7 +236,7 @@ beschliesst:
 
 <sup>1</sup> Vorleistungen können anerkannt werden, wenn sie gleichwertig zu erforderlichen Studienleistungen an der PH Luzern sind. Die Anerkennung richtet sich nach den massgebenden Richtlinien der EDK[^art_20-1].
 
-<sup>2</sup> Im Studiengang Lehrdiplom Sekundarstufe II für Maturitätsschulen müssen mindestens 30 ECTS-Punkte und in den übrigen Studiengängen mindestens 60 ECTS-Punkte an der PH Luzern erbracht werden.
+<sup>2</sup> Im Studiengang Lehrdiplom Sekundarstufe II für Maturitätsschulen müssen mindestens 30 ECTS-Punkte und in den übrigen Studiengängen in der Regel mindestens 60 ECTS-Punkte an der PH Luzern erbracht werden.
 
 [^art_20-1]: Richtlinien für die Anrechnung bereits erbrachter formaler Bildungsleistungen im Rahmen der Anerkennung von Hochschuldiplomen für die Vorschul- und Primarstufe, für die Sekundarstufe I sowie für Logopädie und Psychomotoriktherapie vom 18. März 2014; Richtlinien für die Anrechnung bereits erbrachter Studienleistungen im Rahmen der Anerkennung von Lehrdiplomen für Maturitätsschulen sowie von Hochschuldiplomen im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik) vom 18. März 2014.
 
@@ -251,7 +267,7 @@ beschliesst:
 
 <sup>1</sup> Jedes Teilmodul innerhalb eines Hauptmoduls muss bestanden werden. Ein Teilmodul ist bestanden, wenn die festgelegten Anforderungen erfüllt sind.
 
-<sup>2</sup> Die Kompensation einer ungenügenden Leistung in einem Teilmodul ist möglich, wenn die Bewertung der Teilmodule mittels Punkte vorgenommen wird. In diesem Fall muss eine festgelegte Mindestpunktzahl für das Hauptmodul erreicht werden.
+<sup>2</sup> Die Kompensation einer ungenügenden Leistung in einem Teilmodul ist möglich, wenn die Bewertung der Teilmodule mittels Punkten vorgenommen wird. In diesem Fall muss eine festgelegte Mindestpunktzahl für das Hauptmodul erreicht werden.
 
 #### Art. 24 Präsenzpflicht und Absenzen <a id="art-24"></a>
 
@@ -316,6 +332,11 @@ beschliesst:
 - c. einer praktischen Prüfung im Studienbereich «Berufsstudien» und
 - d. der Masterarbeit.
 
+<sup>9</sup> Die Masterprüfung im Studiengang Fachdidaktik besteht aus:
+
+- a. Prüfungen in jedem Studienbereich und
+- b. der Masterarbeit.
+
 #### Art. 27 Bachelor- oder Masterarbeit <a id="art-27"></a>
 
 <sup>1</sup> Mit der Bachelor- oder Masterarbeit zeigen Studierende, dass sie eine berufsspezifische Fragestellung eigenständig und nach wissenschaftlichen Regeln bearbeiten sowie die Ergebnisse präsentieren und im kritischen Diskurs begründen können.
@@ -330,17 +351,19 @@ beschliesst:
 
 #### Art. 29 Bestehen der Abschlussprüfung <a id="art-29"></a>
 
-<sup>1</sup> Die Abschlussprüfung ist bestanden, wenn sämtliche Prüfungen und die Bachelor- oder Masterarbeit mindestens mit dem Leistungswert E gemäss der Bewertungsskala bewertet werden.
+<sup>1</sup> Die Abschlussprüfung ist bestanden, wenn sämtliche Prüfungen und die Bachelor- oder Masterarbeit mindestens mit der Bewertung E gemäss der Bewertungsskala bewertet werden.
 
 #### Art. 30 Diplom <a id="art-30"></a>
 
-<sup>1</sup> Das Diplom bestätigt das Bestehen des Studiums in einem Studiengang der PH Luzern und die damit verbundene Lehrbefähigung für Kindergarten und Unterstufe der Primarschule, für die Primarstufe, für die Sekundarstufe I, für die Sekundarstufe II oder in Schulischer Heilpädagogik. Die Diplomurkunde wird von der Präsidentin oder vom Präsidenten des Rates der PH Luzern (PH-Rat) und von der Rektorin oder vom Rektor der PH Luzern unterzeichnet.
+<sup>1</sup> Das Diplom für EDK-anerkannte Studiengänge bestätigt das Bestehen des Studiums in einem Studiengang der PH Luzern und die damit verbundene Lehrbefähigung für Kindergarten und Unterstufe der Primarschule, für die Primarstufe, für die Sekundarstufe I, für die Sekundarstufe II für Maturitätsschulen oder in Schulischer Heilpädagogik. Für die übrigen Studiengänge bestätigt das Diplom das Bestehen des Studiums in einem Studiengang der PH Luzern. Das Nähere wird in den Ausführungsbestimmungen festgelegt.
 
 <sup>1<sup>bis</sup></sup> Die Erteilung des Diploms im Studiengang Lehrdiplom Sekundarstufe II für Maturitätsschulen setzt einen Masterabschluss oder einen äquivalenten Abschluss einer Hochschule im zu unterrichtenden Fach sowie einen Umfang des absolvierten fachwissenschaftlichen Studiums von mindestens 120 ECTS-Punkten für das Mono- oder Erstfach und von mindestens 90 ECTS-Punkten für das Zweit- oder Zusatzfach voraus.
 
 <sup>1<sup>ter</sup></sup> Die Erteilung des Diploms im Studiengang Schulische Heilpädagogik setzt eine nachgewiesene studienbegleitende Berufstätigkeit in einem heilpädagogischen Tätigkeitsfeld im Umfang von mindestens 600 Stunden voraus.
 
-<sup>2</sup> Der mit dem Diplom verliehene Titel richtet sich nach den massgebenden Anerkennungsreglementen und nach den massgebenden Richtlinien sowie nach dem Titelreglement[^art_30-1] der EDK.
+<sup>1<sup>quater</sup></sup> Die Erteilung des Diploms im Studiengang Fachdidaktik setzt bei Studierenden, die gemäss Artikel 7a Absatz 1b zum Studium zugelassen wurden, nachgewiesene fachwissenschaftliche und fachdidaktische Studienleistungen im Fach der entsprechenden Studienrichtung im Umfang von mindestens 60 ECTS-Punkten voraus.
+
+<sup>2</sup> Der Titel, der mit dem Diplom für EDK-anerkannte Studiengänge verliehen wird, richtet sich nach den massgebenden Anerkennungsreglementen und nach den massgebenden Richtlinien sowie nach dem Titelreglement[^art_30-1] der EDK. Der Titel, der mit dem Diplom für die übrigen Studiengänge verliehen wird, wird in den Ausführungsbestimmungen festgelegt.
 
 <sup>3</sup> Zusätzlich zum Diplom werden folgende Dokumente ausgestellt:
 
@@ -358,7 +381,7 @@ beschliesst:
 
 <sup>2</sup> Die Rektorin oder der Rektor hat insbesondere folgende Aufgaben. Sie oder er
 
-- a. erlässt für jeden Studiengang einen Studienplan nach den Vorgaben der EDK und legt diesen dem Bildungs- und Kulturdepartement des Kantons Luzern zur Genehmigung vor,
+- a. erlässt für jeden Studiengang einen Studienplan. Sie oder er legt den Studienplan dem Bildungs- und Kulturdepartement des Kantons Luzern zur Genehmigung vor, wenn dieser nach den Vorgaben der EDK zu erstellen ist.
 - b. entscheidet über die Aufnahme in die Ausbildung an der PH Luzern.
 
 ### Art. 32 Prorektorin oder Prorektor Ausbildung <a id="art-32"></a>
@@ -383,13 +406,17 @@ beschliesst:
 
 ### Art. 36 Prüfungskommission <a id="art-36"></a>
 
-<sup>1</sup> Die Prüfungskommission setzt sich aus der Rektorin oder dem Rektor, der Prorektorin oder dem Prorektor Ausbildung, den Studiengangsleiterinnen und Studiengangsleitern, der Leiterin oder dem Leiter Grundjahr und einer Vertreterin oder einem Vertreter einer anderen Hochschule zusammen.
+<sup>1</sup> Die Prüfungskommission setzt sich aus der Rektorin oder dem Rektor, der Prorektorin oder dem Prorektor Ausbildung, den Studiengangsleiterinnen und Studiengangsleitern, der Leiterin oder dem Leiter Grundjahr und einer Vertreterin oder einem Vertreter einer anderen Hochschule zusammen. Die Mitglieder der Prüfungskommission können sich vertreten lassen.
 
-<sup>2</sup> Sie entscheidet
+<sup>1<sup>bis</sup></sup> Für Entscheide in Studiengängen, an denen andere Hochschulen als Trägerinnen beteiligt sind, kann die Rektorin oder der Rektor je eine Vertreterin oder einen Vertreter dieser Hochschulen als stimmberechtigtes Mitglied einladen.
+
+<sup>2</sup> Die Prüfungskommission entscheidet
 
 - a. über das Bestehen der Eignungsabklärung,
 - b. über den Ausschluss aus dem Studium, wenn ein Hauptmodul definitiv nicht bestanden ist und kein Fachwechsel mehr möglich ist,
 - c. am Ende des Studiums über das Bestehen der Abschlussprüfung sowie über die Erteilung des entsprechenden Lehrdiploms.
+
+<sup>2<sup>bis</sup></sup> In Ausnahmefällen kann die Rektorin oder der Rektor eine Entscheidfassung auf dem Zirkularweg anordnen.
 
 <sup>3</sup> Die Prüfungskommission eröffnet den Entscheid über das Nichtbestehen eines Teilmoduls, wenn nur noch eine Möglichkeit zum Bestehen des Teilmoduls gegeben ist.
 
@@ -526,3 +553,24 @@ G 2013 452
 | 20.11.2015 | 01.02.2016 | Art. 15 Abs. 2 | geändert | G 2015 353 |
 | 20.11.2015 | 01.02.2016 | Art. 15 Abs. 3 | geändert | G 2015 353 |
 | 20.11.2015 | 01.02.2016 | Art. 30 Abs. 1<sup>bis</sup> | geändert | G 2015 353 |
+| 29.05.2017 | 01.08.2017 | Art. 1 Abs. 3 | eingefügt | G 2017-074 |
+| 29.05.2017 | 01.08.2017 | Art. 4 Abs. 1 | geändert | G 2017-074 |
+| 29.05.2017 | 01.08.2017 | Art. 4 Abs. 2 | eingefügt | G 2017-074 |
+| 29.05.2017 | 01.08.2017 | Art. 5 Abs. 1 | geändert | G 2017-074 |
+| 29.05.2017 | 01.08.2017 | Art. 7a | eingefügt | G 2017-074 |
+| 29.05.2017 | 01.08.2017 | Art. 8 Abs. 1 | geändert | G 2017-074 |
+| 29.05.2017 | 01.08.2017 | Art. 16 Abs. 1, e. | geändert | G 2017-074 |
+| 29.05.2017 | 01.08.2017 | Art. 16 Abs. 1, f. | eingefügt | G 2017-074 |
+| 29.05.2017 | 01.08.2017 | Art. 17 Abs. 3 | geändert | G 2017-074 |
+| 29.05.2017 | 01.08.2017 | Art. 20 Abs. 2 | geändert | G 2017-074 |
+| 29.05.2017 | 01.08.2017 | Art. 23 Abs. 2 | geändert | G 2017-074 |
+| 29.05.2017 | 01.08.2017 | Art. 26 Abs. 9 | eingefügt | G 2017-074 |
+| 29.05.2017 | 01.08.2017 | Art. 29 Abs. 1 | geändert | G 2017-074 |
+| 29.05.2017 | 01.08.2017 | Art. 30 Abs. 1 | geändert | G 2017-074 |
+| 29.05.2017 | 01.08.2017 | Art. 30 Abs. 1<sup>quater</sup> | eingefügt | G 2017-074 |
+| 29.05.2017 | 01.08.2017 | Art. 30 Abs. 2 | geändert | G 2017-074 |
+| 29.05.2017 | 01.08.2017 | Art. 31 Abs. 2, a. | geändert | G 2017-074 |
+| 29.05.2017 | 01.08.2017 | Art. 36 Abs. 1 | geändert | G 2017-074 |
+| 29.05.2017 | 01.08.2017 | Art. 36 Abs. 1<sup>bis</sup> | eingefügt | G 2017-074 |
+| 29.05.2017 | 01.08.2017 | Art. 36 Abs. 2 | geändert | G 2017-074 |
+| 29.05.2017 | 01.08.2017 | Art. 36 Abs. 2<sup>bis</sup> | eingefügt | G 2017-074 |
