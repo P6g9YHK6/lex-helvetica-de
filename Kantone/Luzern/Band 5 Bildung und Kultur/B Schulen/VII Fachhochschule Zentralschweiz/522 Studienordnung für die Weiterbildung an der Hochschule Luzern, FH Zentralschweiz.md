@@ -3,7 +3,7 @@ canton: "LU"
 nr: "522"
 title: "Studienordnung für die Weiterbildung an der Hochschule Luzern, FH Zentralschweiz"
 link: "https://srl.lu.ch/app/de/texts_of_law/522"
-version_date: "2015-04-01"
+version_date: "2017-08-01"
 type: "Interkantonale Vereinbarung"
 adopted: "2013-09-04"
 in_force_since: "2001-10-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 522 Studienordnung für die Weiterbildung an der Hochschule Luzern, FH Zentralschweiz 
 
-## vom 4. September 2013* (Stand 1. April 2015)
+## vom 4. September 2013* (Stand 1. August 2017)
 
 Der Fachhochschulrat der Hochschule Luzern,
 
-gestützt auf die Artikel 14 Absatz 1 und 22 Unterabsatz k der Zentralschweizer Fachhochschul-Vereinbarung (FHZ-Vereinbarung) vom 15. September 2011[^vom_4_september_2013_stand_1_april_2015-1],
+gestützt auf die Artikel 14 Absatz 1 und 22 Unterabsatz k der Zentralschweizer Fachhochschul-Vereinbarung (FHZ-Vereinbarung) vom 15. September 2011[^vom_4_september_2013_stand_1_august_2017-1],
 
 beschliesst:
 
-[^vom_4_september_2013_stand_1_april_2015-1]: SRL Nr. 520
+[^vom_4_september_2013_stand_1_august_2017-1]: SRL Nr. 520
 
 ## I. Allgemeines
 
@@ -36,13 +36,13 @@ beschliesst:
 
 <sup>2</sup> Die Weiterbildungsangebote sind in der Regel berufsbegleitende Bildungsangebote.
 
-### Anerkennung von Leistungen und ausländischen Abschlüssen
+### Anerkennung von Studien- und Prüfungsleistungen und ausländischen Abschlüssen
 
 #### Art. 3[^art_3-1] <a id="art-3"></a>
 
-Die Departemente regeln in den Studienreglementen die Anerkennung und die Anrechnung bereits erbrachter Leistungen an in- und ausländischen Hochschulen und ausländischer Abschlüsse unter Berücksichtigung nationalen und internationalen Rechts sowie die Anerkennung und die Anrechnung von Modulen, die in anderen Departementen der Hochschule Luzern besucht wurden.
+Die Departemente regeln in den Studienreglementen die Anrechnung bereits erbrachter Studien- und Prüfungsleistungen und die Anerkennung ausländischer Abschlüsse unter Berücksichtigung nationalen und internationalen Rechts sowie insbesondere auch die Anrechnung von Modulen, die in anderen Departementen der Hochschule Luzern besucht wurden.
 
-[^art_3-1]: Fassung gemäss Änderung vom 4. April 2014, in Kraft seit dem 1. September 2014 (G 2014 285).
+[^art_3-1]: Fassung gemäss Änderung vom 12. Juni 2017, in Kraft seit dem 1. August 2017 (G 2017 237).
 
 ### ECTS
 
@@ -56,23 +56,41 @@ Die Departemente regeln in den Studienreglementen die Anerkennung und die Anrech
 
 #### Art. 5 <a id="art-5"></a>
 
+d. mit der Qualifikation «bestanden» oder «nicht bestanden».
+
 #### Art. 6 <a id="art-6"></a>
 
-Studienaufwand Der Studienaufwand gemäss ECTS wird wie folgt ausgewiesen: a. jedem Modul wird eine Anzahl ECTS-Credits zugeordnet, b. ein ECTS-Credit entspricht einem Studienaufwand von 30 Stunden, c. jede und jeder Studierende erhält pro bestandenes Modul eine im Voraus festgelegte Anzahl ECTS-Credits gemäss den departementsspezifischen Bestimmungen, wobei ECTS-Credits entweder vollständig oder gar nicht vergeben werden.
+Studienaufwand Der Studienaufwand gemäss ECTS wird wie folgt ausgewiesen: a. jedem Modul wird eine Anzahl ECTS-Credits zugeordnet, b. ein ECTS-Credit entspricht einem Studienaufwand von 25–30 Stunden,[^art_6-1] c. jede und jeder Studierende erhält pro bestandenes Modul eine im Voraus festgelegte Anzahl ECTS-Credits gemäss den departementsspezifischen Bestimmungen, wobei ECTS-Credits entweder vollständig oder gar nicht vergeben werden.
+
+[^art_6-1]: Fassung gemäss Änderung vom 12. Juni 2017, in Kraft seit dem 1. August 2017 (G 2017 237).
 
 ## II. Zuständigkeiten
 
-### Art. 7 <a id="art-7"></a>
+### Art. 7[^art_7-1] <a id="art-7"></a>
 
-Fachhochschulrat Der Fachhochschulrat genehmigt die Konzepte neuer MAS-Programme sowie EMBA- Programme.
+Fachhochschulrat Studienreglemente der Departemente gemäss Artikel 1 Absatz 2 sind vom Fachhochschulrat zu genehmigen.
+
+[^art_7-1]: Fassung gemäss Änderung vom 12. Juni 2017, in Kraft seit dem 1. August 2017 (G 2017 237).
+
+### Art. 7a[^art_7a-1] Hochschulleitung <a id="art-7a"></a>
+
+Die Hochschulleitung genehmigt die Konzepte neuer MAS-Programme.
+
+[^art_7a-1]: Eingefügt durch Änderung vom 12. Juni 2017, in Kraft seit dem 1. August 2017 (G 2017 237).
 
 ### Art. 8 <a id="art-8"></a>
 
-Ressortkonferenz Weiterbildung Die Ressortkonferenz Weiterbildung setzt sich aus den Weiterbildungsverantwortlichen der Departemente der Hochschule Luzern zusammen. Sie wird geleitet von einem Mitglied der Hochschulleitung, welches für das Ressort Weiterbildung zuständig ist. Die Ressortkonferenz a. beurteilt die Konzepte für neue MAS-Programme zuhanden des Fachhochschulrates, b. kann departementsübergreifende Weiterbildungsangebote initiieren, c. setzt Qualitätsstandards fest und unterstützt deren Umsetzung.
-
-### Art. 9 <a id="art-9"></a>
-
 4
+
+### Art. 9[^art_9-1] <a id="art-9"></a>
+
+Direktorin oder Direktor
+
+<sup>1</sup> Die Direktorin oder der Direktor eines Departementes trägt unter Vorbehalt anderer im Fachhochschulrecht geregelter Zuständigkeiten die abschliessende Verantwortung für die an ihrem oder seinem Departement angebotenen Weiterbildungen. Insbesondere hat sie oder er folgende Aufgaben: a. Verabschiedung der Studienreglemente für die Weiterbildung, b. Entscheid CAS- und DAS-Programme sowie Abschluss von Kooperationsvereinbarungen, c. Entscheid über die Erteilung der Diplome, d. Sicherstellung einer hochstehenden Qualität der Weiterbildung.
+
+<sup>2</sup> Sie oder er legt im Studienreglement die operativen Zuständigkeiten innerhalb ihres oder seines Departmentes fest.
+
+[^art_9-1]: Fassung gemäss Änderung vom 12. Juni 2017, in Kraft seit dem 1. August 2017 (G 2017 237).
 
 ### Art. 10 <a id="art-10"></a>
 
@@ -84,35 +102,41 @@ Beurteilungsorgane Die Departemente können für die Beurteilung der Leistungsna
 
 #### Art. 11 <a id="art-11"></a>
 
-Module
-
-<sup>1</sup> Ein Modul ist eine zeitlich abgeschlossene Lern- und Bewertungseinheit, die sich einem bestimmten thematischen Schwerpunkt widmet und konkret umschriebene Kompetenzen vermittelt und überprüft. Jedem Modul wird eine bestimmte Anzahl ECTS- Credits zugeordnet, die dem für das Bestehen des Moduls erforderlichen mittleren Aufwand entspricht.
-
-<sup>2</sup> Für das Bestehen eines Moduls muss mindestens ein expliziter Leistungsnachweis erbracht werden. Die Vergabe von ECTS-Credits auf der Basis blosser Unterrichtspräsenz ist ausgeschlossen.
-
-<sup>3</sup> Die Departemente können die Module in Kurse unterteilen sowie nach Typen gliedern. Insbesondere wird unterschieden zwischen a. Pflichtmodulen, die für den Abschluss einer Weiterbildung obligatorisch sind, und b. Wahlmodulen, die frei wählbar sind.
+5
 
 <sup>4</sup> Die Departemente verfassen für jedes Modul eine Beschreibung, die mindestens Auskunft über die Eintrittsvoraussetzungen, die zu erreichenden Kompetenzen, den fachlichen Inhalt, die Lehr- und Lernformen, die Modalitäten der Leistungsnachweise (Inhalt und Form ) sowie die zugeordneten ECTS-Credits gibt.
 
-#### Art. 12 <a id="art-12"></a>
+#### Art. 12<sup>10</sup> Studienleistungen <a id="art-1210"></a>
 
-Studienleistungen Studienleistungen sind die während der Weiterbildung in verschiedenen Bereichen zu erbringenden Leistungen wie Präsenz im Kontaktunterricht, Arbeiten, Praxisübungen, Publikationen, Projekte und Prüfungen. Die Departemente können solche Leistungen als Voraussetzung für das Erbringen eines Leistungsnachweises oder zum Nachweis einer Leistung bezeichnen.
+Studienleistungen sind die während der Weiterbildung in verschiedenen Bereichen zu erbringenden Leistungen wie zum Beispiel Präsenz im Kontaktunterricht, Arbeiten, Praxisübungen, Publikationen, Projekte und Prüfungen. Die Departemente können solche Leistungen als Voraussetzung für das Erbringen eines Leistungsnachweises oder zum Nachweis einer Leistung bezeichnen.
 
-#### 5
+#### Art. 13 <a id="art-13"></a>
 
-##### Art. 13 <a id="art-13"></a>
+Leistungsnachweise
 
-<sup>2</sup> Die Departemente können insbesondere folgende Leistungsnachweise verlangen: a. schriftliche oder mündliche Prüfungen, b. schriftliche (wissenschaftliche) Arbeiten, Projektarbeiten, Übungen, Publikationen und Berichte, c. Vorträge, Präsentationen, künstlerische Performances oder Konzerte, gestalterischkünstlerische Arbeiten, Ausstellungen.
+<sup>1</sup> Die Leistungsnachweise bescheinigen den Kompetenzerwerb.
+
+<sup>2</sup> Die Departemente können insbesondere folgende Leistungsnachweise verlangen: a. schriftliche oder mündliche Prüfungen, b. schriftliche (wissenschaftliche) Arbeiten, Projektarbeiten, Übungen, Publikationen und Berichte, c. Vorträge, Präsentationen, Videodokumentationen, künstlerische Performances oder Konzerte, gestalterisch-künstlerische Arbeiten, Ausstellungen<sup>11</sup>.
 
 <sup>3</sup> Bei ausserhalb des Weiterbildungsangebotes erworbenen Kompetenzen und Berufserfahrungen, welche ECTS-Credits erhalten sollen, muss der Kompetenzerwerb überprüft werden.
 
-#### Unterrichtssprachen
+#### Art. 14 <a id="art-14"></a>
 
-##### Art. 14 <a id="art-14"></a>
+Unterrichtssprachen
 
 <sup>1</sup> Unterrichtssprachen an der Hochschule Luzern sind Deutsch und teilweise Englisch.
 
-<sup>2</sup> Leistungsnachweise sind von allen Studierenden in derjenigen Sprache zu erbringen, in der das betreffende Modul gelehrt wird. Die Verwendung abweichender Sprachen im Einzelfall ist ausnahmsweise und mit Zustimmung der für das Modul zuständigen Studienleitung unter Wahrung des Gleichbehandlungsgrundsatzes unter den Studierenden zulässig.
+<sup>2</sup> Leistungsnachweise sind von allen Studierenden in derjenigen Sprache zu erbringen, in der das betreffende Modul gelehrt wird.<sup>12</sup>
+
+<sup>3</sup> Die Verwendung abweichender Sprachen in Lehrveranstaltungen und Leistungsnachweisen ist ausnahmsweise und mit Zustimmung der für das Modul zuständigen Studienleitung unter Wahrung des Gleichbehandlungsgrundsatzes unter den Studierenden zulässig.<sup>13</sup>
+
+<sup>10</sup> <sup>Fassung gemäss Änderung vom 12. Juni 2017, in Kraft seit dem 1. August 2017 (G 2017 237).</sup>
+
+<sup>11</sup> <sup>Fassung gemäss Änderung vom 12. Juni 2017, in Kraft seit dem 1. August 2017 (G 2017 237).</sup>
+
+<sup>12</sup> <sup>Fassung gemäss Änderung vom 12. Juni 2017, in Kraft seit dem 1. August 2017 (G 2017 237).</sup>
+
+<sup>13</sup> <sup>Eingefügt durch Änderung vom 12. Juni 2017, in Kraft seit dem 1. August 2017 (G 2017 237).</sup> 6
 
 #### Bewertung der Module
 
@@ -126,17 +150,25 @@ Studienleistungen Studienleistungen sind die während der Weiterbildung in versc
 
 <sup>4</sup> Studierende, deren Leistungsnachweise als ungenügend beurteilt werden, können bei der Leitung des jeweiligen Weiterbildungsprogrammes Einsicht in die Bewertungsunterlagen verlangen.
 
+#### Wiederholung von Modulen
+
 ##### Art. 16 <a id="art-16"></a>
 
-6
+<sup>1</sup> Nicht bestandene Module können einmal wiederholt werden, sofern sie weiterhin im Lernangebot sind. Es besteht kein Anspruch auf die unmittelbare Wiederholung eines Moduls.
 
 <sup>2</sup> Studierende, die ein Pflichtmodul auch im Rahmen der Wiederholung nicht bestehen, können das Studium nicht weiterführen und sind vom Besuch aller weiteren Module und von Modulwiederholungen per sofort ausgeschlossen.
 
 <sup>3</sup> Ist ein Modul bestanden, können für das gleiche oder ein inhaltlich ähnliches Modul keine weiteren ECTS-Credits erworben werden. Zudem ist es nicht möglich, durch erneutes Absolvieren eines Moduls eine bessere Bewertung zu erreichen.
 
-##### Art. 17 <a id="art-17"></a>
+##### Art. 16a[^art_16a-1] Gebühren bei Wiederholung <a id="art-16a"></a>
 
-Verhinderung und Abmeldung Wer zu einem Leistungsnachweis aus wichtigen Gründen nicht antreten oder ihn nicht vollenden kann, hat die für den Leistungsnachweis verantwortliche Person umgehend zu informieren und gegebenenfalls ein Arztzeugnis beizubringen. Das Nähere regeln die Studienreglemente der Departemente.
+Für Wiederholungen von Leistungsnachweisen und Modulen können den Teilnehmenden zusätzliche Gebühren in Rechnung gestellt werden.
+
+[^art_16a-1]: Eingefügt durch Änderung vom 12. Juni 2017, in Kraft seit dem 1. August 2017 (G 2017 237).
+
+#### 7
+
+##### Art. 17 <a id="art-17"></a>
 
 ### 2. Programme und Weiterbildungskurse
 
@@ -158,21 +190,21 @@ Zulassungsvoraussetzungen
 
 <sup>3</sup> Die Studienreglemente regeln das Nähere.
 
-#### 7
+#### Art. 20 <a id="art-20"></a>
 
-##### Art. 20 <a id="art-20"></a>
+MAS-Programm
 
-#### DAS-Programm
+<sup>1</sup> Während eines MAS-Programms sind mindestens 60 ECTS-Credits zu erwerben. Berufstätigkeit und/oder informell erworbene Kompetenzen können bis zu maximal einem Sechstel der gesamten ECTS-Creditzahl angerechnet werden, sofern diese mit einem Leistungsnachweis belegt sind.
 
-##### Art. 21 <a id="art-21"></a>
+<sup>2</sup> Das MAS-Programm wird mit einer schriftlichen Masterarbeit abgeschlossen, wobei bei künstlerischen MAS-Programmen in den Studienreglementen andere adäquate Abschlussarbeiten definiert werden.
 
-Während eines DAS-Programms sind mindestens 30 ECTS-Credits zu erwerben. Berufstätigkeit und/oder informell erworbene Kompetenzen können bis zu maximal einem Sechstel der gesamten ECTS-Creditzahl angerechnet werden, sofern diese mit einem Leistungsnachweis belegt sind.
+#### Art. 21 <a id="art-21"></a>
 
-#### CAS-Programm
+DAS-Programm Während eines DAS-Programms sind mindestens 30 ECTS-Credits zu erwerben. Berufstätigkeit und/oder informell erworbene Kompetenzen können bis zu maximal einem Sechstel der gesamten ECTS-Creditzahl angerechnet werden, sofern diese mit einem Leistungsnachweis belegt sind.
 
-##### Art. 22 <a id="art-22"></a>
+#### Art. 22 <a id="art-22"></a>
 
-Während eines CAS-Programms sind mindestens 10 ECTS-Credits zu erwerben. Berufstätigkeit und/oder informell erworbene Kompetenzen können bis zu maximal einem Sechstel der gesamten ECTS-Creditzahl angerechnet werden, sofern diese mit einem Leistungsnachweis belegt sind.
+8
 
 #### Abschluss
 
@@ -182,20 +214,35 @@ Während eines CAS-Programms sind mindestens 10 ECTS-Credits zu erwerben. Berufs
 
 <sup>2</sup> Beim MAS-Programm muss zusätzlich die Masterarbeit mit mindestens «genügend» bewertet worden sein.
 
+#### Urkunde und Urkundenzusatz
+
 ##### Art. 24 <a id="art-24"></a>
 
-8
+<sup>1</sup> Die Absolventinnen und Absolventen eines MAS-, DAS- oder CAS-Programms erhalten: a. eine Urkunde sowie b. einen Urkundenzusatz.
+
+<sup>2</sup> Die Absolventinnen und Absolventen der übrigen Weiterbildungsangebote erhalten eine Kursbestätigung mit oder ohne Auflistung von Leistungsnachweisen.
+
+<sup>3</sup> Die Urkunde gilt als Ausweis über den bestandenen Studienabschluss.
+
+<sup>4</sup> Der Urkundenzusatz ist eine standardisierte Erläuterung des Studienabschlusses und enthält die für das Weiterbildungsprogramm anrechenbaren Module.
+
+<sup>5</sup> Die MAS-Urkunden werden von der Rektorin oder dem Rektor der Hochschule Luzern ausgestellt und von der Direktorin oder dem Direktor des zuständigen Departementes der Hochschule Luzern und gegebenenfalls von weiteren in den Studienreglementen bezeichneten Personen mitunterzeichnet.
+
+<sup>6</sup> Die DAS- und CAS-Urkunden werden von der Direktorin oder dem Direktor des zuständigen Departementes der Hochschule Luzern ausgestellt und gegebenenfalls von weiteren in den Studienreglementen bezeichneten Personen mitunterzeichnet.
+
+<sup>7</sup> Bei MAS-, DAS- und CAS-Kooperationsprogrammen unterschreiben zudem innerhalb der Hochschule Luzern die Direktorinnen und Direktoren der an der Kooperation beteiligten Departemente die MAS-Urkunden.[^art_24-1]
+
+[^art_24-1]: Eingefügt durch Änderung vom 12. Juni 2017, in Kraft seit dem 1. August 2017 (G 2017 237).
+
+#### 9
 
 ##### Art. 25 <a id="art-25"></a>
 
-Titel Die verliehenen Titel lauten: a. für ein MAS-Programm
-
-- «Master of Advanced Studies Hochschule Luzern/FHZ in [Bezeichnung der Richtung]» (Abkürzung: MAS Hochschule Luzern/FHZ) oder
-- «Executive Master of Business Administration Hochschule Luzern/FHZ» (Abkürzung: EMBA Hochschule Luzern/FHZ),[^art_25-1]
-
 b. für ein DAS-Programm «Diploma of Advanced Studies Hochschule Luzern/FHZ in [Bezeichnung der Richtung]» (Abkürzung: DAS Hochschule Luzern/FHZ), c. für ein CAS-Programm «Certificate of Advanced Studies Hochschule Luzern/FHZ in [Bezeichnung der Richtung]» (Abkürzung: CAS Hochschule Luzern/FHZ).
 
-[^art_25-1]: Fassung gemäss Änderung vom 1. April 2015, in Kraft seit dem 1. April 2015 (G 2015 165).
+<sup>2</sup> Wer einen dieser geschützten Titel führt, ohne dazu berechtigt zu sein, oder wer einen Titel verwendet, der den Eindruck erweckt, er habe eine entsprechende Weiterbildung abgeschlossen, wird mit Haft oder Busse bestraft. Fahrlässigkeit ist strafbar. Die Strafverfolgung obliegt den Kantonen.[^art_25-1]
+
+[^art_25-1]: Eingefügt durch Änderung vom 12. Juni 2017, in Kraft seit dem 1. August 2017 (G 2017 237).
 
 ## IV. Rechte und Pflichten der Studierenden
 
@@ -211,9 +258,9 @@ Unredlichkeiten
 
 <sup>4</sup> Die Einleitung eines Disziplinarverfahrens bleibt vorbehalten.
 
-### 9
+### Art. 27 <a id="art-27"></a>
 
-#### Art. 27 <a id="art-27"></a>
+10
 
 ## V. Einspracheverfahren
 
@@ -257,15 +304,15 @@ Wirkung der Einsprache
 
 <sup>2</sup> Die Einspracheinstanz entscheidet über die Fortsetzung der Weiterbildung nach freiem Ermessen und kann vorsorgliche Massnahmen anordnen.
 
-### Art. 33 <a id="art-33"></a>
+### 11
 
-10
+#### Art. 33 <a id="art-33"></a>
 
-### Art. 34 <a id="art-34"></a>
+#### Art. 34 <a id="art-34"></a>
 
 Instruktion Die Einspracheinstanz kann den Rechtsdienst der Hochschule Luzern oder andere juristisch befähigte Personen mit der Instruktion beauftragen.
 
-### Art. 35 <a id="art-35"></a>
+#### Art. 35 <a id="art-35"></a>
 
 Einspracheentscheid
 
@@ -275,11 +322,11 @@ Einspracheentscheid
 
 <sup>3</sup> Der Einspracheentscheid tritt an die Stelle des angefochtenen Entscheids.
 
-### Art. 36 <a id="art-36"></a>
+#### Art. 36 <a id="art-36"></a>
 
 Rückzug der Einsprache und Wiedererwägung Bis zum Einspracheentscheid kann die Einsprache zurückgezogen oder der angefochtene Entscheid in Wiedererwägung gezogen werden. In diesen Fällen wird das Einspracheverfahren als gegenstandslos oder infolge Rückzugs abgeschrieben.
 
-### Art. 37 <a id="art-37"></a>
+#### Art. 37 <a id="art-37"></a>
 
 Verfahrenskosten und Parteientschädigung
 
@@ -293,7 +340,7 @@ Verfahrenskosten und Parteientschädigung
 
 ### Art. 38 <a id="art-38"></a>
 
-11
+12
 
 ### Art. 39 <a id="art-39"></a>
 
