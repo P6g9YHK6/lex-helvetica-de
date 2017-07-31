@@ -3,7 +3,7 @@ canton: "BL"
 nr: "640"
 title: "Bildungsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/640"
-version_date: "2017-01-01"
+version_date: "2017-08-01"
 type: "Gesetz"
 adopted: "2002-06-06"
 in_force_since: "2005-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Bildungsgesetz
 
-Vom 06.06.2002 (Stand 01.01.2017)
+Vom 06.06.2002 (Stand 01.08.2017)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -1199,7 +1199,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 - a. zwischen Kanton und Schule ein entsprechender Vertrag mit Leistungsauftrag besteht;
 - b. die von Erziehungsberechtigten als Alternative zu den öffentlichen Volksschulen gewählte Schule über eine Betriebsbewilligung des Standortkantons verfügt.
 
-<sup>2</sup> Auf Gesuch der Privatschulen gemäss Abs. 1 Bst. b gewährt der Kanton für Schülerinnen und Schüler mit Wohnsitz im Kanton Basel-Landschaft einen jährlichen Beitrag an die Kosten zum Besuch einer Privatschule in der Höhe von CHF 2'500.–. Der Regierungsrat kann die Beiträge bis höchstens zum Ausgleich der aufgelaufenen Teuerung anpassen.
+<sup>2</sup> Auf Gesuch der Erziehungsberechtigten gemäss Abs. 1 Bst. b gewährt der Kanton für Schüler und Schülerinnen mit Wohnsitz im Kanton Basel-Landschaft einen jährlichen Beitrag an die Kosten zum Besuch einer Privatschule in der Höhe von maximal CHF 2'500.–. Die Gewährung erfolgt stufenweise und ist an Einkommen und Vermögen geknüpft. Der Regierungsrat kann die Beiträge bis höchstens zum Ausgleich der aufgelaufenen Teuerung anpassen.
 
 <sup>3</sup> Der Landrat kann zum Erhalt einer für den gesamten Bildungssektor wichtigen Privatschule zeitlich begrenzte Beiträge in Form von zinslosen Darlehen gewähren.
 
@@ -1453,6 +1453,14 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 ##### § 112q … <a id="art-112q"></a>
 
+#### 7.3.7 Beiträge des Kantons
+
+##### § 112r Beiträge zum Besuch von Privatschulen <a id="art-112r"></a>
+
+<sup>1</sup> Für Schüler und Schülerinnen mit Wohnsitz im Kanton, die bereits vor dem Schuljahr 2017/18 durch die Erziehungsberechtigten als Alternative zu den öffentlichen Volksschulen gewählte Privatschulen besuchen, gewährt der Kanton längstens für die Schuljahre 2017/18 und 2018/19 Beiträge an den Besuch der Privatschule.
+
+<sup>2</sup> Der Beitrag in der Höhe von CHF 2‘500.– wird auf Gesuch gewährt, sofern die Privatschule über eine Betriebsbewilligung verfügt.
+
 ### 7.4 Inkrafttreten
 
 #### § 113 Inkrafttreten <a id="art-113"></a>
@@ -1465,4 +1473,4 @@ GS 34.0637
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6443)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6445)
