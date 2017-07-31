@@ -4,7 +4,7 @@ nr: "IV B/1/3"
 title: "Gesetz über Schule und Bildung"
 short: "Bildungsgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.1.3"
-version_date: "2015-08-01"
+version_date: "2017-08-01"
 type: "Gesetz"
 adopted: "2001-05-06"
 in_force_since: "2004-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Bildungsgesetz)
 
-Vom 06.05.2001 (Stand 01.08.2015)
+Vom 06.05.2001 (Stand 01.08.2017)
 
 Erlassen von der Landsgemeinde am 6. Mai 2001
 
@@ -432,7 +432,9 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 
 ### Art. 65 Ausschreibung <a id="art-65"></a>
 
-<sup>1</sup> Eine Lehrstelle, die neu zu besetzen ist, muss ab einem Pensum von 30 Prozent ausgeschrieben werden.
+<sup>1</sup> Zu besetzende Stellen sind öffentlich auszuschreiben.
+
+<sup>2</sup> Die Schulträgerschaften regeln die Ausnahmen von der Ausschreibungspflicht.
 
 ### Art. 66 Kündigung <a id="art-66"></a>
 
@@ -446,7 +448,7 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 
 ### Art. 71 Mutterschaftsurlaub <a id="art-71"></a>
 
-<sup>1</sup> Bei Mutterschaft erhält die Lehrerin grundsätzlich während der Dauer der Mutterschaftsentschädigung gemäss dem eidgenössischen Erwerbsersatzgesetz vom Arbeitgeber das volle Gehalt. Das Departement regelt die Abstufung der vollen Gehaltszahlung nach Massgabe der Anstellungsdauer. Die Mutterschaftsentschädigung geht an den Arbeitgeber, soweit dieser die volle Gehaltszahlung erbringt.
+<sup>1</sup> Fallen bei einer Lehrerin die ganzen Sommerferien in die Zeit des Mutterschaftsurlaubs, sind damit nicht sechs, sondern vier Wochen des Urlaubs abgegolten.
 
 ### Art. 72 Weiterbildung <a id="art-72"></a>
 
@@ -474,11 +476,7 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 
 ### Art. 75 Lohnfortzahlung <a id="art-75"></a>
 
-<sup>1</sup> Können Lehrpersonen, die auf unbestimmte Zeit angestellt sind, infolge Krankheit oder Unfalls ihren Beruf nicht ausüben, so darf für die Dauer eines Jahres kein Gehaltsabzug gemacht werden, sofern nicht grobes Selbstverschulden vorliegt. Bei fortdauernder Dienstunfähigkeit nach Ablauf eines Jahres kann die Anstellungsinstanz die krankheitsbedingte Pensionierung anordnen.
-
-<sup>2</sup> Bei den befristeten Anstellungsverhältnissen erfolgt die Lohnfortzahlung für einen Viertel der Anstellungsdauer, jedoch längstens bis zum Ablauf der Anstellung.
-
-<sup>3</sup> Während der Rekrutenschule sowie für obligatorische Dienste bis zu vier Wochen im Jahr erhalten Lehrpersonen das volle Gehalt. Die Lohnausfallentschädigung fällt an den Arbeitgeber.
+<sup>1–3</sup> …
 
 <sup>4</sup> Die Gemeinden können bezüglich der Lohnfortzahlung für ihre Lehrpersonen abweichende Bestimmungen erlassen.
 
@@ -854,3 +852,9 @@ SBE VII/9 448
 | 03.05.2015 | 01.08.2015 | Art. 54 Abs. 4 | geändert | SBE 2015 23 |
 | 03.05.2015 | 01.08.2015 | Art. 105 Abs. 3 | geändert | SBE 2015 23 |
 | 03.05.2015 | 01.08.2015 | Art. 105a | eingefügt | SBE 2015 23 |
+| 01.05.2016 | 01.08.2017 | Art. 65 Abs. 1 | geändert | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 65 Abs. 2 | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 71 Abs. 1 | geändert | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 75 Abs. 1 | aufgehoben | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 75 Abs. 2 | aufgehoben | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 75 Abs. 3 | aufgehoben | SBE 2017 11 |
