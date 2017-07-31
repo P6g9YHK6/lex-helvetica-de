@@ -3,7 +3,7 @@ canton: "LU"
 nr: "444"
 title: "Reglement über die Berufsmaturität"
 link: "https://srl.lu.ch/app/de/texts_of_law/444"
-version_date: "2017-03-01"
+version_date: "2017-08-01"
 type: "Reglement"
 adopted: "2013-07-02"
 in_force_since: "2006-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Reglement über die Berufsmaturität
 
-vom 02.07.2013 (Stand 01.03.2017)
+vom 02.07.2013 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -48,7 +48,7 @@ beschliesst:
 
 <sup>2</sup> Schulisch organisierte Berufsmaturitätsangebote vermitteln die erweiterte Allgemeinbildung und die berufliche Grundbildung.
 
-<sup>3</sup> Lehrbegleitende Berufsmaturitätsangebote vermitteln die erweiterte Allgemeinbildung zeitlich parallel, aber organisatorisch getrennt von der beruflichen Grundbildung.
+<sup>3</sup> Lehrbegleitende Berufsmaturitätsangebote vermitteln die erweiterte Allgemeinbildung in der Regel zeitlich parallel, aber organisatorisch getrennt von der beruflichen Grundbildung.
 
 <sup>4</sup> Berufsmaturitätsangebote nach Abschluss der beruflichen Grundbildung vermitteln Inhaberinnen und Inhabern eines eidgenössischen Fähigkeitszeugnisses die erweiterte Allgemeinbildung. Sie sind als Voll- oder Teilzeitangebote ausgestaltet.
 
@@ -60,11 +60,7 @@ beschliesst:
 
 ### § 4 … <a id="art-4"></a>
 
-### § 5 Berufsmaturitätskonferenz <a id="art-5"></a>
-
-<sup>1</sup> Die Berufsmaturitätskonferenz setzt sich aus der Schulleitung und den examinierenden Fachlehrpersonen einer Klasse eines Berufsmaturitätsangebotes zusammen. Die Schulleitung leitet die Konferenz.
-
-<sup>2</sup> Die Berufsmaturitätskonferenz legt die Fachnoten der Maturitätsfächer fest und entscheidet über das Bestehen der Berufsmaturitätsprüfung. Die Fachlehrpersonen sind dort stimmberechtigt, wo sie an der Leistungsbewertung beteiligt waren. Die Schulleitung hat den Stichentscheid.
+### § 5 … <a id="art-5"></a>
 
 ### § 6 Notenkonferenz <a id="art-6"></a>
 
@@ -74,9 +70,9 @@ beschliesst:
 
 ### § 7 Schulleitung <a id="art-7"></a>
 
-<sup>1</sup> Jedes Berufsmaturitätsangebot wird nach den Vorgaben der Dienststelle Berufs- und Weiterbildung durch eine Schulleitung geführt. Die Schulleitung ist für sämtliche Entscheide über ihr Angebot zuständig, soweit diese nicht einer anderen Behörde oder Stelle zugeordnet sind. Sie kann ihre Befugnisse delegieren.
+<sup>1</sup> Jedes Berufsmaturitätsangebot wird nach den Vorgaben der Dienststelle Berufs- und Weiterbildung durch eine Schulleitung geführt. Die Schulleitung ist für sämtliche Entscheide über ihr Angebot zuständig, soweit diese nicht einer anderen Behörde oder Stelle zugeordnet sind.
 
-<sup>2</sup> Die Schulleitung entscheidet insbesondere über die Aufnahme in ihr Angebot. Die Kriterien für die Aufnahme und die Dispensation von der Aufnahmeprüfung richten sich nach den Vorgaben der Dienststelle Berufs- und Weiterbildung.
+<sup>2</sup> Die Schulleitung entscheidet insbesondere über die Aufnahme in ihr Angebot und über dessen Abschluss. Die Voraussetzungen für die Aufnahme und die Dispensation von der Aufnahmeprüfung sowie für die Durchführung der Abschlussprüfungen richten sich nach den Vorgaben der Dienststelle Berufs- und Weiterbildung.
 
 ### § 8 Examinierende <a id="art-8"></a>
 
@@ -115,6 +111,8 @@ beschliesst:
 | II | mangelhaft |
 | III | ungenügend |
 
+<sup>2</sup> Nicht beurteilt werden das Arbeitsverhalten und das Verhalten in der Gemeinschaft bei Lernenden in Berufsmaturitätsangeboten, welche nach Abschluss der beruflichen Grundbildung absolviert werden.
+
 ## 2 Aufnahmevoraussetzungen und -verfahren
 
 ### § 12 Aufnahme in schulisch organisierte und in lehrbegleitende Angebote <a id="art-12"></a>
@@ -123,9 +121,9 @@ beschliesst:
 
 <sup>2</sup> Der Prüfungsstoff der Aufnahmeprüfung richtet sich nach dem Lehrplan der Sekundarschule (5. Semester).
 
-<sup>3</sup> Berufsmaturitätsangebote mit der Ausrichtung Gestaltung und Kunst setzen zudem eine bestandene gestalterische Eignungsprüfung voraus. Das erste Semester nach Aufnahme in ein schulisch organisiertes Angebot gilt als Probezeit.
+<sup>3</sup> Berufsmaturitätsangebote mit der Ausrichtung Gestaltung und Kunst setzen zudem eine bestandene gestalterische Eignungsprüfung voraus. Die ersten zwei Semester nach Aufnahme in ein schulisch organisiertes Angebot gelten als Probezeit. Lernende werden definitiv aufgenommen, wenn am Ende des zweiten Semesters die Voraussetzungen von § 17 erfüllt sind.
 
-<sup>4</sup> Für die Aufnahme in die Gesundheitsmittelschule ist ein Orientierungsjahr an einer Fachmittelschule oder eine gleichwertige Vorbildung zu absolvieren. Lernende von Fachmittelschulen müssen am Ende des Orientierungsjahres in der Regel promoviert sein. Über Ausnahmen entscheidet die Schulleitung. Sie kann die probeweise Aufnahme verfügen. Zusätzlich ist der Nachweis über einen Praktikumsplatz für das dritte Ausbildungsjahr erforderlich.
+<sup>4</sup> Für die Aufnahme in die Gesundheitsmittelschule ist ein Orientierungsjahr an einer Fachmittelschule oder eine gleichwertige Vorbildung zu absolvieren. Lernende von Fachmittelschulen müssen am Ende des Orientierungsjahres in der Regel definitiv promoviert sein. Über Ausnahmen entscheidet die Schulleitung. Sie kann die probeweise Aufnahme verfügen. Zusätzlich ist der Nachweis über einen Praktikumsplatz für das dritte Ausbildungsjahr erforderlich.
 
 <sup>4<sup>bis</sup></sup> Die Aufnahme in die Informatikmittelschule setzt ein bestandenes Aufnahmeverfahren sowie den Nachweis über praktische Erfahrung in einem Informatikbetrieb oder über eine gleichwertige Vorbildung voraus. Die ersten zwei Semester nach der Aufnahme gelten als Probezeit. Lernende werden definitiv aufgenommen, wenn am Ende des zweiten Semesters die Voraussetzungen von § 17a erfüllt sind.
 
@@ -135,7 +133,7 @@ beschliesst:
 
 <sup>1</sup> Die Aufnahme in ein Angebot nach Abschluss der beruflichen Grundbildung setzt das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik voraus.
 
-<sup>2</sup> Die Aufnahme in ein Angebot mit der Ausrichtung Wirtschaft und Dienstleistungen setzt das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch, Mathematik sowie Wirtschaft und Recht voraus.
+<sup>2</sup> Die Aufnahme in ein Angebot mit der Ausrichtung Wirtschaft und Dienstleistungen setzt ein bestandenes Aufnahmeverfahren voraus. Ist eine Aufnahmeprüfung zu absolvieren, setzt sich diese aus den Fächern Deutsch, Französisch, Englisch, Mathematik, Finanz- und Rechnungswesen sowie Wirtschaft und Recht zusammen.
 
 <sup>3</sup> Die Aufnahme in ein Angebot mit der Ausrichtung Gestaltung und Kunst setzt das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik sowie einer gestalterischen Eignungsprüfung voraus.
 
@@ -148,7 +146,7 @@ beschliesst:
 - a. Wohnort im Kanton Luzern oder in einem Vereinbarungskanton,
 - b. Rangierung in der Aufnahmeprüfung.
 
-<sup>2</sup> Bei beschränkter Platzzahl an einer Schule kann die Dienststelle Berufs- und Weiterbildung Lernende einer anderen Schule im Kanton Luzern mit entsprechendem Berufsmaturitätsangebot zuteilen.
+<sup>2</sup> …
 
 ## 3 Zeugnis und Promotion
 
@@ -168,27 +166,39 @@ beschliesst:
 - b. die Differenz der ungenügenden Noten in den Promotionsfächern zur Note 4 gesamthaft den Wert 2 nicht übersteigt und
 - c. nicht mehr als zwei Noten in den Promotionsfächern ungenügend sind.
 
+<sup>1<sup>bis</sup></sup> Die Promotionsfächer richten sich nach Artikel 17 Absatz 3 der Verordnung über die eidgenössische Berufsmaturität (BMV) vom 24. Juni 2009[^art_15-1]. In schulisch organisierten Angeboten kann die Dienststelle Berufs- und Weiterbildung auf Antrag der Schulleitung weitere Fächer als Promotionsfächer bestimmen.
+
 <sup>2</sup> …
 
-<sup>3</sup> Wer ein schulisch organisiertes Angebot besucht und die Voraussetzungen für die definitive Promotion nicht erfüllt, kann einmal provisorisch promoviert werden. Wer danach die Voraussetzungen für die definitive Promotion nicht erfüllt, kann einmal das Schuljahr wiederholen oder wird vom Berufsmaturitätsangebot ausgeschlossen. Über den Umfang der Wiederholung entscheidet die Schulleitung.
+<sup>3</sup> Wer ein schulisch organisiertes Angebot besucht und die Voraussetzungen für die definitive Promotion nicht erfüllt, kann einmal provisorisch promoviert werden. Wer danach die Voraussetzungen für die definitive Promotion nicht erfüllt, kann einmal ein Unterrichtsjahr wiederholen oder wird vom Berufsmaturitätsangebot ausgeschlossen. Über den Umfang der Wiederholung entscheidet die Schulleitung.
 
 <sup>3<sup>bis</sup></sup> Wer ein lehrbegleitendes Angebot besucht und die Voraussetzungen für die definitive Promotion nicht erfüllt, kann einmal provisorisch promoviert werden. Wer danach die Voraussetzungen für die definitive Promotion nicht erfüllt, wird vom Berufsmaturitätsangebot ausgeschlossen.
 
 <sup>4</sup> Wer in allen übrigen Fällen die definitive Promotion nicht erfüllt, wird vom Berufsmaturitätsangebot ausgeschlossen.
 
+[^art_15-1]: SR [412.103.1](https://db.clex.ch/link/Bund/412.103.1/de)
+
 ### § 16 Promotion an Wirtschaftsmittelschulen <a id="art-16"></a>
 
-<sup>1</sup> Die Promotion in das nächste Semester erfolgt definitiv, wenn im Semesterzeugnis
+<sup>1</sup> Die Promotion in das nächste Semester erfolgt definitiv, wenn im Semesterzeugnis die Promotionsbedingungen gemäss Artikel 17 Absätze 3 und 4 BMV[^art_16-1] erfüllt sind und bezüglich aller Promotionsfächer gemäss § 15 Absatz 1<sup>bis</sup>
 
-- a. der Durchschnitt der Noten in den Promotionsfächern mindestens 4 beträgt,
-- b. die Differenz der ungenügenden Noten in den Promotionsfächern zur Note 4 gesamthaft den Wert 2,5 nicht übersteigt und
-- c. nicht mehr als drei Noten in den Promotionsfächern ungenügend sind.
+- a. der Durchschnitt der Noten mindestens 4 beträgt,
+- b. die Differenz der ungenügenden Noten zur Note 4 gesamthaft den Wert 2,5 nicht übersteigt und
+- c. nicht mehr als drei Noten ungenügend sind.
 
 <sup>2</sup> Die Wiederholung des ersten Schuljahres ist nur in begründeten Ausnahmefällen möglich. Die Schulleitung entscheidet über die Ausnahmen. Im Übrigen gilt § 15.
 
+[^art_16-1]: SR [412.103.1](https://db.clex.ch/link/Bund/412.103.1/de)
+
 ### § 17 Promotion in der Fachklasse Grafik <a id="art-17"></a>
 
-<sup>1</sup> Lernende der Fachklasse Grafik werden nach der Probezeit definitiv aufgenommen und am Ende des jeweiligen Semesters definitiv promoviert, wenn die Voraussetzungen von § 15 Absatz 1 erfüllt sind und der Durchschnitt der Fachnoten im Fachbereich Gestaltung mindestens 4 beträgt.
+<sup>1</sup> Lernende der Fachklasse Grafik werden am Ende des Semesters definitiv promoviert, wenn die Voraussetzungen von § 15 Absatz 1 erfüllt sind und der Durchschnitt der Fachnoten im Fachbereich Gestaltung mindestens 4 beträgt.
+
+<sup>2</sup> Im Übrigen gilt § 15.
+
+### § 17a Promotion an der Informatikmittelschule <a id="art-17a"></a>
+
+<sup>1</sup> Lernende der Informatikmittelschule werden am Ende des Semesters definitiv promoviert, wenn die Voraussetzungen von § 15 Absatz 1 erfüllt sind und der Durchschnitt der Fachnoten in den Fächern des Qualifikationsbereiches Informatikkompetenzen mindestens 4 beträgt.
 
 <sup>2</sup> Im Übrigen gilt § 15.
 
@@ -198,31 +208,35 @@ beschliesst:
 
 <sup>1</sup> Zur Berufsmaturitätsprüfung wird zugelassen, wer ein Berufsmaturitätsangebot im Kanton Luzern besucht.
 
-<sup>2</sup> Im Weiteren muss die Kandidatin oder der Kandidat über einen anerkannten Berufsabschluss verfügen oder spätestens im Jahr der Berufsmaturitätsabschlussprüfung zur Lehrabschlussprüfung zugelassen sein.
+<sup>2</sup> Im Weiteren muss die Kandidatin oder der Kandidat über einen anerkannten Berufsabschluss verfügen oder spätestens im Jahr der Berufsmaturitätsabschlussprüfung zum Qualifikationsverfahren zugelassen sein.
 
 <sup>3</sup> Die Prüfung wird am Ort jenes Berufsmaturitätsangebotes abgelegt, an dem der Unterricht zuletzt besucht wurde.
+
+### § 18a Verhinderung <a id="art-18a"></a>
+
+<sup>1</sup> Wer eine Abschlussprüfung aus wichtigen Gründen nicht antreten oder zu Ende führen kann, hat die Schulleitung umgehend zu informieren und gegebenenfalls ein Arztzeugnis beizubringen. Die Schulleitung kann bei begründeter Absenz besondere Nachprüfungen anordnen.
+
+<sup>2</sup> Bleibt jemand unentschuldigt einer Prüfung fern, gilt diese als abgelegt und wird mit der Note 1 bewertet.
 
 ### § 19 Wiederholung <a id="art-19"></a>
 
 <sup>1</sup> Wer nicht bestanden hat, kann den Berufsmaturitätsabschluss einmal wiederholen. Dabei werden nur jene Fächer geprüft, in denen beim ersten Versuch eine ungenügende Fachnote erreicht wurde. Die Wiederholung findet in der Regel frühestens nach einem Jahr statt.
 
+<sup>2</sup> In schulisch organisierten Angeboten entscheidet die Schulleitung nach den Vorgaben der Dienststelle Berufs- und Weiterbildung über den Zeitpunkt der Wiederholung. Diese Vorgaben können vorsehen, dass das Praktikum nicht vor der Wiederholung der schulischen Abschlussprüfungen absolviert werden kann und dass in bestimmten Fällen sämtliche Fächer beziehungsweise Module wiederholt werden müssen.
+
 ### § 20 Unredlichkeiten <a id="art-20"></a>
 
 <sup>1</sup> Bei Unredlichkeiten im Zusammenhang mit der Berufsmaturitätsprüfung, insbesondere durch Mitbringen und Gebrauch unerlaubter Hilfsmittel, kann die Prüfung von der Schulleitung als nicht bestanden erklärt werden.
 
-<sup>2</sup> Die Schulleitung entscheidet, ob die Prüfung im betreffenden Fach wiederholt werden kann.
+<sup>2</sup> …
 
 <sup>3</sup> In besonders schweren Fällen kann die Schulleitung den Ausschluss für die gesamte Prüfung verfügen.
 
-<sup>4</sup> Bleibt jemand unentschuldigt einer Prüfung fern, gilt diese als abgelegt und wird mit der Note 1 bewertet.
+<sup>4</sup> …
 
 <sup>5</sup> Liegt der begründete Verdacht eines Prüfungsbetruges vor, stellt die Schulleitung dem Kandidaten oder der Kandidatin im betreffenden Fach neue Prüfungsaufgaben.
 
-### § 21 Ausserordentliche Berufsmaturitätsprüfung <a id="art-21"></a>
-
-<sup>1</sup> Die Schulleitung entscheidet auf Gesuch hin, ob eine ausserordentliche Berufsmaturitätsprüfung durchgeführt werden kann. Die Kandidatinnen und Kandidaten tragen die Kosten der ausserordentlichen Prüfung. Die Dienststelle Berufs- und Weiterbildung kann Ausnahmen vorsehen.
-
-<sup>2</sup> Wer aus Gründen, die in seiner Person liegen, nicht am ordentlichen Prüfungstermin teilnehmen kann, hat keinen Anspruch darauf, dass eine ausserordentliche Prüfung durchgeführt wird.
+### § 21 … <a id="art-21"></a>
 
 ## 5 Schlussbestimmungen
 
