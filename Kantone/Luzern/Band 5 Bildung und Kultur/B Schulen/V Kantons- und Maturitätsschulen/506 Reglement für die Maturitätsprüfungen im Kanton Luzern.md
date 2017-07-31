@@ -3,7 +3,7 @@ canton: "LU"
 nr: "506"
 title: "Reglement für die Maturitätsprüfungen im Kanton Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/506"
-version_date: "2008-08-01"
+version_date: "2017-08-01"
 type: "Reglement"
 adopted: "2008-04-15"
 in_force_since: "2006-10-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Reglement für die Maturitätsprüfungen im Kanton Luzern
 
-vom 15.04.2008 (Stand 01.08.2008)
+vom 15.04.2008 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -50,6 +50,8 @@ beschliesst:
 <sup>2</sup> Die Maturitätskommission koordiniert und beaufsichtigt die Maturitätsprüfung, setzt sich mit Fragen im Zusammenhang mit den Maturitätsschulen auseinander und übt gegenüber dem Bildungs- und Kulturdepartement eine Beratungsfunktion aus. Sie kann bei Bedarf Arbeitsgruppen und Expertengruppen einsetzen.
 
 <sup>3</sup> Sie erlässt Weisungen über die Organisation der Prüfungen, die Prüfungstermine, die Dauer der Prüfungen, die Prüfungsaufgaben, die Maturaarbeit, die Abschlussprüfung im Freifach und die Tätigkeit der Expertinnen und Experten sowie der Examinatorinnen und Examinatoren.
+
+<sup>4</sup> Sie trifft alle Entscheide im Bereich der Maturitätsprüfung, für welche nicht eine andere Behörde zuständig ist.
 
 ### § 4 Maturitätskonferenz <a id="art-4"></a>
 
@@ -232,13 +234,19 @@ beschliesst:
 
 ### § 25 Unredlichkeiten <a id="art-25"></a>
 
-<sup>1</sup> Bei Unredlichkeiten im Zusammenhang mit der Maturaarbeit, den Maturitätsprüfungen oder dem Maturitätszeugnis, insbesondere bei Mitbringen oder Gebrauch unerlaubter Hilfsmittel, wird die Prüfung von der Dienststelle Gymnasialbildung als nicht bestanden oder das Maturitätszeugnis als ungültig erklärt. Wenn noch nicht alle Prüfungen absolviert worden sind, wird die Maturandin oder der Maturand von der Dienststelle Gymnasialbildung von den weiteren Prüfungen ausgeschlossen.
+<sup>1</sup> Bei Unredlichkeiten im Zusammenhang mit der Maturaarbeit, den Maturitätsprüfungen oder dem Maturitätszeugnis, insbesondere bei Mitbringen oder Gebrauch unerlaubter Hilfsmittel, wird die Prüfung von der Maturitätskommission als nicht bestanden oder das Maturitätszeugnis als ungültig erklärt. Wenn noch nicht alle Prüfungen absolviert worden sind, wird die Maturandin oder der Maturand von der Maturitätskommission von den weiteren Prüfungen ausgeschlossen.
 
-<sup>2</sup> Die Dienststelle Gymnasialbildung entscheidet auf Antrag der Schulleitung, ob die Maturitätsprüfung gemäss § 24 wiederholt werden kann.
+<sup>1<sup>bis</sup></sup> Bei Unredlichkeiten im Zusammenhang mit den Erfahrungsnoten können an den kantonalen Schulen nach § 48 der Verordnung zum Gesetz über die Gymnasialbildung vom 19. Juni 2001[^art_25-1] und an den privaten Gymnasien nach deren Disziplinarordnung Disziplinarmassnahmen angeordnet werden. Wenn es die Schwere der Unredlichkeit rechtfertigt, kann die Maturitätskommission die Maturandin oder den Maturanden von der Maturitätsprüfung ausschliessen. In diesem Fall gilt die Prüfung als nicht bestanden.
+
+<sup>2</sup> Die Maturitätskommission entscheidet auf Antrag der Schulleitung, ob die Maturitätsprüfung gemäss § 24 wiederholt werden kann.
 
 <sup>3</sup> Liegt der begründete Verdacht einer Unredlichkeit vor, kann die Maturitätskommission der Maturandin oder dem Maturanden im betreffenden Fach neue Aufgaben stellen.
 
 <sup>4</sup> Über jeden Vorfall ist ein Protokoll aufzunehmen.
+
+<sup>5</sup> Die Maturandinnen und Maturanden sind rechtzeitig auf diese Bestimmungen aufmerksam zu machen.
+
+[^art_25-1]: SRL Nr. [502](https://srl.lu.ch/data/502/de)
 
 ### § 26 Rechtsmittel <a id="art-26"></a>
 
@@ -272,3 +280,8 @@ G 2008 164
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 15.04.2008 | 01.08.2008 | Erlass | Erstfassung | G 2008 164 |
+| 21.03.2017 | 01.08.2017 | § 3 Abs. 4 | eingefügt | G 2017-052 |
+| 21.03.2017 | 01.08.2017 | § 25 Abs. 1 | geändert | G 2017-052 |
+| 21.03.2017 | 01.08.2017 | § 25 Abs. 1<sup>bis</sup> | eingefügt | G 2017-052 |
+| 21.03.2017 | 01.08.2017 | § 25 Abs. 2 | geändert | G 2017-052 |
+| 21.03.2017 | 01.08.2017 | § 25 Abs. 5 | eingefügt | G 2017-052 |
