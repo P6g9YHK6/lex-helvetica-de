@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 57](https://img.shields.io/badge/Erlasse-57-A3261F)
+![Erlasse: 58](https://img.shields.io/badge/Erlasse-58-A3261F)
 
 ## Erlasse
 
@@ -48,6 +48,7 @@
 | [541k](541k%20Studien-%20und%20Pr%C3%BCfungsordnung%20Bachelor-%20und%20Masterstudiengang%20Theologie%20als%E2%80%A6.md) | Studien- und Prüfungsordnung Bachelor- und Masterstudiengang Theologie als Hauptfach-Nebenfach-Studium der Fakultät I für Römisch-katholische Theologie der Universität Luzern |  | 2013-08-01 | 2013-08-01 |
 | [541l](541l%20Reglement%20%C3%BCber%20den%20Zertifikatslehrgang%20%28Certificate%20of%20Advanced%20Studies%29%20%C2%ABReligionsp%C3%A4dagogische%E2%80%A6.md) | Reglement über den Zertifikatslehrgang (Certificate of Advanced Studies) «Religionspädagogische Leitungsfunktionen» an der Theologischen Fakultät der Universität Luzern |  | 2017-08-01 | 2017-08-01 ([LU 2017-003](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2115/pdf_file)) |
 | [541m](541m%20Reglement%20%C3%BCber%20den%20Zertifikatslehrgang%20%28Certificate%20of%20Advanced%20Studies%29%20%C2%ABGemeindekatechese%C2%BB%E2%80%A6.md) | Reglement über den Zertifikatslehrgang (Certificate of Advanced Studies) «Gemeindekatechese» an der Theologischen Fakultät der Universität Luzern |  | 2017-08-01 | 2017-08-01 ([LU 2017-004](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2116/pdf_file)) |
+| [541n](541n%20Reglement%20%C3%BCber%20den%20Zertifikatslehrgang%20%28Certificate%20of%20Advanced%20Studies%29%20%C2%ABReligionsunterricht%C2%BB%E2%80%A6.md) | Reglement über den Zertifikatslehrgang (Certificate of Advanced Studies) «Religionsunterricht» an der Theologischen Fakultät der Universität Luzern |  | 2017-08-01 | 2017-08-01 ([LU 2017-005](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2117/pdf_file)) |
 | [542a](542a%20Studien-%20und%20Pr%C3%BCfungsordnung%20f%C3%BCr%20die%20Bachelor-%20und%20Masterstufe%20der%20Kultur%E2%80%A6.md) | Studien- und Prüfungsordnung für die Bachelor- und Masterstufe der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern |  | 2006-10-01 | 2016-08-01 ([LU 2016-27](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2065/pdf_file)) |
 | [542b](542b%20Studien-%20und%20Pr%C3%BCfungsordnung%20des%20Religionsp%C3%A4dagogischen%20Instituts%20Luzern%20der%20Fakult%C3%A4t%E2%80%A6.md) | Studien- und Prüfungsordnung des Religionspädagogischen Instituts Luzern der Fakultät I für Römisch-katholische Theologie der Universität Luzern |  | 2003-10-01 | 2013-08-01 |
 | [542c](542c%20Promotionsordnung%20der%20Fakult%C3%A4t%20II%20f%C3%BCr%20Kultur-%20und%20Sozialwissenschaften%20der%20Universit%C3%A4t%20Luzern%E2%80%A6.md) | Promotionsordnung der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern und Prüfungsordnung der Graduate School of Humanities and Social Sciences at the University of Lucerne |  | 2005-04-01 | 2012-08-01 ([LU 2012-47](https://srl.lu.ch/api/de/change_documents/file_dictionaries/219/pdf_file)) |
