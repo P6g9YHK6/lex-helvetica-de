@@ -3,7 +3,7 @@ canton: "LU"
 nr: "438"
 title: "Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/438"
-version_date: "2013-08-01"
+version_date: "2017-08-01"
 type: "Reglement"
 adopted: "2004-12-14"
 in_force_since: "2006-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern
 
-vom 14.12.2004 (Stand 01.08.2013)
+vom 14.12.2004 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -186,7 +186,7 @@ beschliesst:
 - a. Wohnort im Kanton Luzern oder in einem Vereinbarungskanton,
 - b. Rangierung in der Aufnahmeprüfung.
 
-<sup>2</sup> Bei beschränkter Platzzahl an einer Schule kann die Dienststelle Berufs- und Weiterbildung Lernende einer anderen Schule im Kanton Luzern mit entsprechendem Fachmittelschulangebot zuteilen.
+<sup>2</sup> …
 
 ### § 16b Ausserordentliche Aufnahme <a id="art-16b"></a>
 
@@ -414,3 +414,4 @@ G 2004 612
 | 02.07.2013 | 01.08.2013 | § 16 Abs. 1, b. | geändert | G 2013 296 |
 | 02.07.2013 | 01.08.2013 | § 22 Abs. 2 | geändert | G 2013 296 |
 | 02.07.2013 | 01.08.2013 | § 25 | geändert | G 2013 296 |
+| 27.06.2017 | 01.08.2017 | § 16a Abs. 2 | aufgehoben | G 2017-072 |

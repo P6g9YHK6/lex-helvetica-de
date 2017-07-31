@@ -4,7 +4,7 @@ nr: "502"
 title: "Verordnung zum Gesetz über die Gymnasialbildung"
 short: "GymBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/502"
-version_date: "2013-08-01"
+version_date: "2017-08-01"
 type: "Verordnung"
 adopted: "2001-06-19"
 in_force_since: "2005-10-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GymBV)
 
-vom 19.06.2001 (Stand 01.08.2013)
+vom 19.06.2001 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -42,9 +42,9 @@ beschliesst:
 - g. Kantonsschule Sursee: Langzeitgymnasium / Kurzzeitgymnasium
 - h. Kantonsschule Willisau: Langzeitgymnasium / Kurzzeitgymnasium
 
-<sup>2</sup> Die Lernenden haben beim Übertritt aus der Volksschule ins Gymnasium die Möglichkeit zur freien Wahl des Schulstandortes. Ein Schulwechsel ist möglich im Zusammenhang mit der Wahl des Schwerpunktfachs, wenn das gewünschte Schwerpunktfach an der besuchten Schule nicht angeboten wird.
+<sup>2</sup> Die Dienststelle Gymnasialbildung nimmt die Zuweisung des Schulstandortes vor. Die Lernenden können beim Übertritt aus der Volksschule ins Gymnasium den gewünschten Schulstandort angeben. Ein Schulwechsel ist möglich im Zusammenhang mit der Wahl des Schwerpunktfachs, wenn das gewünschte Schwerpunktfach an der besuchten Schule nicht angeboten wird.
 
-<sup>3</sup> Vorbehalten bleiben in begründeten Fällen Schulortszuweisungen durch die Dienststelle Gymnasialbildung.
+<sup>3</sup> …
 
 <sup>4</sup> Die einzelnen Kantonsschulen sind Abteilungen der Dienststelle Gymnasialbildung.
 
@@ -658,3 +658,5 @@ G 2001 170
 | 03.07.2012 | 01.08.2012 | § 8 Abs. 3 | geändert | G 2012 180 |
 | 03.07.2012 | 01.08.2012 | § 45a | geändert | G 2012 180 |
 | 18.12.2012 | 01.08.2013 | § 39 Abs. 2 | eingefügt | G 2012 419 |
+| 27.06.2017 | 01.08.2017 | § 1 Abs. 2 | geändert | G 2017-072 |
+| 27.06.2017 | 01.08.2017 | § 1 Abs. 3 | aufgehoben | G 2017-072 |
