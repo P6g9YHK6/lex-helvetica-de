@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -18,3 +18,4 @@
 | [643.23](643.23%20Verordnung%20%C3%BCber%20die%20Berufsmaturit%C3%A4t%20des%20Kantons%20Basel-Landschaft%20%28Vo%20BM%29.md) | Verordnung über die Berufsmaturität des Kantons Basel-Landschaft | Vo BM | 2015-01-01 | 2015-01-01 ([BL 2015.015](https://bl.clex.ch/api/de/change_documents/file_dictionaries/157/pdf_file)) |
 | [643.31](643.31%20Verordnung%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20der%20Fachmittelschule%20an%20den%20Gymnasien.md) | Verordnung über die Abschlussprüfungen der Fachmittelschule an den Gymnasien |  | 2004-08-01 | 2017-08-01 ([BL 2017.018](https://bl.clex.ch/api/de/change_documents/file_dictionaries/349/pdf_file)) |
 | [643.49](643.49%20Verordnung%20%C3%BCber%20das%20Nachdiplomstudium%20zur%20Sekundarlehrerin%20oder%20zum%20Sekundarlehrer%20Kanton%E2%80%A6.md) | Verordnung über das Nachdiplomstudium zur Sekundarlehrerin oder zum Sekundarlehrer Kanton Basel-Landschaft, Niveau A |  | 2003-08-01 | 2003-08-01 |
+| [643.51](643.51%20Verordnung%20%C3%BCber%20die%20Organisation%20des%20interkantonalen%20bilingualen%20gymnasialen%20Bildungsgangs%E2%80%A6.md) | Verordnung über die Organisation des interkantonalen bilingualen gymnasialen Bildungsgangs der Kantone Basel-Landschaft und Jura |  | 2017-08-01 | 2017-08-01 ([BL 2018.001](https://bl.clex.ch/api/de/change_documents/file_dictionaries/426/pdf_file)) |
