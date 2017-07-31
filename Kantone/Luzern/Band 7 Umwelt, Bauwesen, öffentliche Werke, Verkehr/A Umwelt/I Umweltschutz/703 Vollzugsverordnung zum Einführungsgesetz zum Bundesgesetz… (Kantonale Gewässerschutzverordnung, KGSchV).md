@@ -4,7 +4,7 @@ nr: "703"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 short: "Kantonale Gewässerschutzverordnung, KGSchV"
 link: "https://srl.lu.ch/app/de/texts_of_law/703"
-version_date: "2016-01-01"
+version_date: "2017-08-01"
 type: "Verordnung"
 adopted: "1997-09-23"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonale Gewässerschutzverordnung, KGSchV)
 
-vom 23.09.1997 (Stand 01.01.2016)
+vom 23.09.1997 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -141,10 +141,12 @@ beschliesst:
 
 <sup>1</sup> Auf die Festlegung des Gewässerraums wird, soweit keine überwiegenden Interessen entgegenstehen, verzichtet
 
-- a. bei eingedolten Fliessgewässern,
+- a. bei eingedolten und bei sehr kleinen Fliessgewässern,
 - b. bei stehenden Gewässern mit einer Wasserfläche von weniger als 0,5 ha,
 - c. bei künstlich angelegten Gewässern,
 - d. bei Gewässern, die sich im Wald oder in Gebieten befinden, die im landwirtschaftlichen Produktionskataster gemäss der Landwirtschaftsgesetzgebung nicht dem Berg- oder Talgebiet zugeordnet sind.
+
+<sup>1<sup>bis</sup></sup> Als sehr kleine Fliessgewässer gelten Rinnsale im Sinn der amtlichen Vermessung.
 
 <sup>2</sup> Vorbehalten bleiben die Vorschriften des Wasserbaugesetzes über die Gewässerabstände.
 
