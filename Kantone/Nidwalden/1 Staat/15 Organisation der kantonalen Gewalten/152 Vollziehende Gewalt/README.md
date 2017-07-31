@@ -2,15 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [152.1](152.1%20Gesetz%20%C3%BCber%20die%20Organisation%20des%20Regierungsrates%20und%20der%20Verwaltung%20%28Regierungsratsgesetz%29.md) | Gesetz über die Organisation des Regierungsrates und der Verwaltung | Regierungsratsgesetz | 1998-07-01 | 1998-07-01 |
-| [152.101](152.101%20Wahlvoraussetzungen%2C%20Pflichten%20und%20Rechte%20siehe%20161.md) | Wahlvoraussetzungen, Pflichten und Rechte siehe 161 |  | 2016-11-25 | 2016-11-25 |
-| [152.102](152.102%20Verfahren%20siehe%20265.1.md) | Verfahren siehe 265.1 |  | 2016-11-25 | 2016-11-25 |
 | [152.11](152.11%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Organisation%20des%20Regierungsrates%E2%80%A6%20%28Regierungsratsverordnung%2C%20RRV%29.md) | Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung | Regierungsratsverordnung, RRV | 2004-06-01 | 2016-10-01 |
 | [152.12](152.12%20Reglement%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%20durch%E2%80%A6%20%28Informationsreglement%2C%20InfoR%29.md) | Reglement über die Information der Öffentlichkeit durch den Regierungsrat und die Verwaltung | Informationsreglement, InfoR | 1980-05-01 | 2016-01-01 |
 | [152.2](152.2%20Vereinbarung%20%C3%BCber%20das%20Informatikleistungszentrum%20der%20Kantone%20Obwalden%20und%20Nidwalden.md) | Vereinbarung über das Informatikleistungszentrum der Kantone Obwalden und Nidwalden |  | 2006-07-01 | 2006-07-01 |
