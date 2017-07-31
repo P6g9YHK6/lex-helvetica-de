@@ -15,5 +15,5 @@
 | [817.100](817.100%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Bundesgesetzes%E2%80%A6%20%28Einf%C3%BChrungsgesetz%20zum%20Lebensmittelgesetz%2C%20EG%20LMG%29.md) | Gesetz über die Einführung des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände | Einführungsgesetz zum Lebensmittelgesetz, EG LMG | 2008-05-01 | 2010-07-01 |
 | [817.102](817.102%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Fleischkontrolle%20und%20%C3%BCber%20die%20Entsch%C3%A4digung%E2%80%A6.md) | Verordnung über die Gebühren für die Fleischkontrolle und über die Entschädigung der Fleischkontrollorgane |  | 1996-04-01 | 2010-04-01 |
 | [817.103](817.103%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Fleischkontrollorgane.md) | Verordnung über die Entschädigung der Fleischkontrollorgane |  | 2004-01-01 | 2009-01-01 |
-| [817.402](817.402%20Kantonale%20Weinverordnung.md) | Kantonale Weinverordnung |  | 2005-01-01 | 2014-09-01 |
+| [817.402](817.402%20Kantonale%20Weinverordnung.md) | Kantonale Weinverordnung |  | 2005-01-01 | 2017-08-01 |
 | [817.403](817.403%20Reblagenverzeichnis.md) | Reblagenverzeichnis |  | 2005-01-01 | 2005-01-01 |
