@@ -4,7 +4,7 @@ nr: "405"
 title: "Verordnung zum Gesetz über die Volksschulbildung"
 short: "Volksschulbildungsverordnung, VBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/405"
-version_date: "2016-08-01"
+version_date: "2017-08-01"
 type: "Verordnung"
 adopted: "2008-12-16"
 in_force_since: "2005-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Volksschulbildungsverordnung, VBV)
 
-vom 16.12.2008 (Stand 01.08.2016)
+vom 16.12.2008 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -310,6 +310,30 @@ beschliesst:
 
 <sup>3</sup> Die Dienststelle Volksschulbildung kann die Unterrichtstätigkeit von Lehrpersonen ohne stufen- oder fachgemässe Ausbildung im Einzelfall befristen oder verbieten.
 
+### § 22a Berufliche Weiterbildung <a id="art-22a"></a>
+
+<sup>1</sup> Der Kanton sorgt für ein ausreichendes und geeignetes Weiterbildungsangebot. Die Dienststelle Volksschulbildung kann bestimmte Angebote für obligatorisch erklären.
+
+<sup>2</sup> Die Schulleitung legt nach Absprache mit der Lehrperson Art und Umfang ihrer Weiterbildung fest.
+
+### § 22b Finanzierung <a id="art-22b"></a>
+
+<sup>1</sup> Die Gemeinden finanzieren die schulinterne Weiterbildung ihrer Schulen.
+
+<sup>2</sup> Der Kanton beteiligt sich an den Kosten der schulinternen Weiterbildung. Für die Berechnung und die Auszahlung der Kantonsbeiträge ist die Dienststelle Volksschulbildung zuständig.
+
+<sup>3</sup> Der Kanton übernimmt vorbehältlich von Absatz 4 die Kosten von Weiterbildungsangeboten an der Pädagogischen Hochschule Luzern.
+
+<sup>4</sup> Die Pädagogische Hochschule Luzern erhebt bei den Kursteilnehmerinnen und Kursteilnehmern einen Kursgeldbeitrag. Sie legt dessen Höhe je nach Art, Dauer und Umfang des Kurses im Rahmen von 7 bis 20 Franken pro Kursstunde und Teilnehmer oder Teilnehmerin fest.
+
+### § 22c Stellvertretungskosten, Besoldung und Rückerstattung <a id="art-22c"></a>
+
+<sup>1</sup> Die Dienststelle Volksschulbildung bezeichnet die Weiterbildungsangebote, bei deren Besuch die Stellvertretungskosten durch den Kanton übernommen werden.
+
+<sup>2</sup> Lehrpersonen, die während ihrer Unterrichtszeit an einer Weiterbildung gemäss Absatz 1 teilnehmen, sind im Umfang ihres Unterrichtspensums besoldet.
+
+<sup>3</sup> Lehrpersonen, die drei und mehr Unterrichtswochen für ihre Weiterbildung beanspruchen, können vom Kanton verpflichtet werden, die Kurs- und die Stellvertretungskosten anteilsmässig zurückzuzahlen, wenn sie innerhalb von drei Jahren nach Kursbesuch aus dem luzernischen Schuldienst ausscheiden.
+
 ### § 23 … <a id="art-23"></a>
 
 ## 6 Qualitätsmanagement
@@ -479,3 +503,6 @@ G 2008 478
 | 24.05.2016 | 01.08.2016 | § 25 Abs. 4 | geändert | G 2016 83 |
 | 24.05.2016 | 01.08.2016 | § 28a | eingefügt | G 2016 83 |
 | 24.05.2016 | 01.08.2016 | § 29 | aufgehoben | G 2016 83 |
+| 14.02.2017 | 01.08.2017 | § 22a | eingefügt | G 2017-037 |
+| 14.02.2017 | 01.08.2017 | § 22b | eingefügt | G 2017-037 |
+| 14.02.2017 | 01.08.2017 | § 22c | eingefügt | G 2017-037 |
