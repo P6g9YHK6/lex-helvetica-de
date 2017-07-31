@@ -3,16 +3,16 @@ canton: "LU"
 nr: "540k"
 title: "Reglement über den Zertifikatslehrgang «Forensics I» an der Rechtswissenschaftlichen Fakultät der Universität Luzern (Certificate of Advanced Studies [CAS] in Forensics I der Universität Luzern); CAS Forensics I"
 link: "https://srl.lu.ch/app/de/texts_of_law/540k"
-version_date: "2014-01-01"
+version_date: "2017-08-01"
 type: "Reglement"
 adopted: "2013-06-26"
 in_force_since: "2014-01-01"
 source_format: "lexwork"
 ---
 
-# Reglement über den Zertifikatslehrgang «Forensics» an der Rechtswissenschaftlichen Fakultät der Universität Luzern (Certificate of Advanced Studies [CAS] in Forensics der Universität Luzern); CAS Forensics
+# Reglement über den Zertifikatslehrgang «Forensics I» an der Rechtswissenschaftlichen Fakultät der Universität Luzern (Certificate of Advanced Studies [CAS] in Forensics I der Universität Luzern); CAS Forensics I
 
-vom 26.06.2013 (Stand 01.01.2014)
+vom 26.06.2013 (Stand 01.08.2017)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -26,13 +26,13 @@ beschliesst:
 
 ### § 1 Zweck <a id="art-1"></a>
 
-<sup>1</sup> Der Zertifikatslehrgang «Certificate of Advanced Studies (CAS) in Forensics der Universität Luzern» (im Folgenden: Lehrgang) ist ein universitäres Weiterbildungsangebot der Rechtswissenschaft.
+<sup>1</sup> Der Zertifikatslehrgang «Certificate of Advanced Studies (CAS) in Forensics I der Universität Luzern» (im Folgenden: Lehrgang) ist ein universitäres Weiterbildungsangebot der Rechtswissenschaft.
 
 <sup>2</sup> Der Lehrgang vermittelt Kenntnisse und Fähigkeiten im Bereich der Strafverfolgung und der Strafuntersuchung.
 
 ### § 2 Gegenstand <a id="art-2"></a>
 
-<sup>1</sup> Das Reglement regelt die Zulassung zum Lehrgang, dessen Durchführung und die Voraussetzungen für die Verleihung des Zertifikats «Certificate of Advanced Studies (CAS) in Forensics der Universität Luzern».
+<sup>1</sup> Das Reglement regelt die Zulassung zum Lehrgang, dessen Durchführung und die Voraussetzungen für die Verleihung des Zertifikats «Certificate of Advanced Studies (CAS) in Forensics I der Universität Luzern».
 
 <sup>2</sup> Einzelheiten werden in einer Wegleitung geregelt. Sie ist von der Geschäftsleitung der Staatsanwaltsakademie zu erlassen.
 
@@ -157,7 +157,7 @@ beschliesst:
 
 ### § 16 Ausstellung und Verleihung der Abschlussausweise <a id="art-16"></a>
 
-<sup>1</sup> Für das Bestehen des Lehrgangs erhalten die Teilnehmenden das mit 10 ECTS-Kreditpunkten bewertete Zertifikat «Certificate of Advanced Studies (CAS) in Forensics der Universität Luzern». Das Zertifikat wird im Namen der Rechtswissenschaftlichen Fakultät der Universität Luzern und des Vereins Competence Center Forensik und Wirtschaftskriminalistik (CCFW) ausgestellt.
+<sup>1</sup> Für das Bestehen des Lehrgangs erhalten die Teilnehmenden das mit 10 ECTS-Kreditpunkten bewertete Zertifikat «Certificate of Advanced Studies (CAS) in Forensics I der Universität Luzern». Das Zertifikat wird im Namen der Rechtswissenschaftlichen Fakultät der Universität Luzern und des Vereins Competence Center Forensik und Wirtschaftskriminalistik (CCFW) ausgestellt.
 
 <sup>2</sup> Der Abschlussausweis enthält die Unterschriften des Dekans oder der Dekanin und des Rektors oder der Rektorin.
 
