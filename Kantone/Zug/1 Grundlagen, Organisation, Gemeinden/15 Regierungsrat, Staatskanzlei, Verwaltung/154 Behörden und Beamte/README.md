@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -19,7 +19,6 @@
 | [154.219](154.219%20Reglement%20%C3%BCber%20die%20Bewirtschaftung%20und%20Zuteilung%20von%20Parkpl%C3%A4tzen%E2%80%A6%20%28Parkplatzverordnung%2C%20PPV%29.md) | Reglement über die Bewirtschaftung und Zuteilung von Parkplätzen in der kantonalen Verwaltung | Parkplatzverordnung, PPV | 2005-01-01 | 2016-01-01 ([ZG 2015/055](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2400/pdf_file)) |
 | [154.221](154.221%20Verordnung%20%C3%BCber%20besondere%20Entsch%C3%A4digungen%20%28Entsch%C3%A4digungsverordnung%29.md) | Verordnung über besondere Entschädigungen | Entschädigungsverordnung | 2011-01-01 | 2012-01-01 ([ZG 31/20](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/722/pdf_file)) |
 | [154.223](154.223%20Reglement%20%C3%BCber%20die%20Abgabe%20und%20Entsch%C3%A4digung%20von%20Arbeitskleidern%20und%20Sicherheitsausr%C3%BCstung%E2%80%A6.md) | Reglement über die Abgabe und Entschädigung von Arbeitskleidern und Sicherheitsausrüstung in der Direktion des Innern |  | 2011-01-01 | 2011-01-01 ([ZG 30/201](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/670/pdf_file)) |
-| [154.224](154.224%20Reglement%20%C3%BCber%20die%20Entsch%C3%A4digung%20f%C3%BCr%20besondere%20Aufgaben%20von%20Lehrerinnen%20und%20Lehrern%20sowie%E2%80%A6%20%28KBZ%29.md) | Reglement über die Entschädigung für besondere Aufgaben von Lehrerinnen und Lehrern sowie von externen Beauftragten des Gewerblich-industriellen Bildungszentrums Zug (GIBZ) und des Kaufmännischen Bildungszentrums Zug (KBZ) |  | 2003-08-01 | 2011-03-01 |
 | [154.231](154.231%20Reglement%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20nebenamtlich%20Beauftragten%20im%20Veterin%C3%A4rdienst.md) | Reglement über die Entschädigung der nebenamtlich Beauftragten im Veterinärdienst |  | 2005-01-01 | 2011-01-01 ([ZG 30/196](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/665/pdf_file)) |
 | [154.236](154.236%20Verordnung%20%C3%BCber%20die%20Lohneinreihung%20der%20Lehrpersonen%20der%20Mittel-%20und%20Berufsfachschulen%20sowie%E2%80%A6.md) | Verordnung über die Lohneinreihung der Lehrpersonen der Mittel- und Berufsfachschulen sowie der Brückenangebote |  | 2016-08-01 | 2016-08-01 ([ZG 2015/062](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2407/pdf_file)) |
 | [154.25](154.25%20Gesetz%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20nebenamtlichen%20Beh%C3%B6rdenmitglieder%20%28Nebenamtsgesetz%29.md) | Gesetz über die Entschädigung der nebenamtlichen Behördenmitglieder | Nebenamtsgesetz | 1995-01-01 | 2009-07-11 ([ZG 30/46](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/516/pdf_file)) |
