@@ -1,23 +1,23 @@
 ---
 canton: "LU"
 nr: "541"
-title: "Reglement der Fakultät I für Römisch-katholische Theologie der Universität Luzern"
+title: "Reglement der Theologischen Fakultät der Universität Luzern"
 short: "Fakultätsreglement"
 link: "https://srl.lu.ch/app/de/texts_of_law/541"
-version_date: "2013-10-01"
+version_date: "2017-08-01"
 type: "Reglement"
 adopted: "2024-10-18"
 in_force_since: "2003-01-01"
 source_format: "lexwork"
 ---
 
-# Reglement der Fakultät I für Römisch-katholische Theologie der Universität Luzern
+# Reglement der Theologischen Fakultät der Universität Luzern
 
 (Fakultätsreglement)
 
-vom 25.06.2013 (Stand 01.10.2013)
+vom 25.04.2017 (Stand 01.08.2017)
 
-Die Fakultät I für Römisch-katholische Theologie der Universität Luzern,
+Die Theologische Fakultät der Universität Luzern,
 
 gestützt auf § 18 Absatz 2a des Statuts der Universität Luzern vom 12. Dezember 2001[^preamble-1],
 
@@ -29,7 +29,7 @@ beschliesst:
 
 ### § 1 Zweck und Gegenstand <a id="art-1"></a>
 
-<sup>1</sup> Dieses Reglement ordnet Aufgaben und Organisation der Fakultät I für Römisch-katholische Theologie der Universität Luzern (nachfolgend Fakultät).
+<sup>1</sup> Dieses Reglement ordnet Aufgaben und Organisation der Theologischen Fakultät der Universität Luzern (nachfolgend Fakultät).
 
 ### § 2 Tätigkeit der Fakultät <a id="art-2"></a>
 
@@ -45,7 +45,7 @@ beschliesst:
 
 <sup>1</sup> Der Fakultät gehören an:
 
-- a. Das Professorenkollegium, das sich aus ordentlichen, ausserordentlichen und emeritierten Professorinnen und Professoren sowie aus Gast- und Assistenzprofessorinnen und -professoren zusammensetzt,
+- a. das Professorenkollegium, das sich aus ordentlichen, ausserordentlichen und emeritierten Professorinnen und Professoren sowie aus Titular-, Honorar-, Gast-, Assistenz-, SNF-Förderprofessorinnen und -professoren zusammensetzt,
 - b. administrative Mitarbeitende,
 - c. Privatdozentinnen und Privatdozenten,
 - d. Oberassistierende und Assistierende,
@@ -66,9 +66,7 @@ beschliesst:
 - b. das Institut für Sozialethik,
 - c. das Ökumenische Institut,
 - d. das Religionspädagogische Institut,
-- e. das Theologische Seminar Dritter Bildungsweg,
-- f. das Institut für kirchliche Weiterbildung,
-- g. weitere fakultäre, interfakultäre, disziplinäre und interdisziplinäre Organisationseinheiten.
+- e. weitere fakultäre, interfakultäre, disziplinäre und interdisziplinäre Organisationseinheiten.
 
 <sup>3</sup> Die Fakultät kann zur Wahrnehmung ihrer Aufgaben Kommissionen bilden.
 
@@ -97,8 +95,7 @@ beschliesst:
 - d. sie oder er betraut Angehörige der Fakultät mit der Wahrnehmung von Teilaufgaben,
 - e. sie oder er beaufsichtigt die Verantwortlichen der Studiengänge (Lehre) und der Institute (Forschung),
 - f. sie oder er ist die oder der Vorsitzende der Fakultätsversammlung,
-- g. sie oder er ist die oder der Vorsitzende des Fakultätsausschusses,
-- h. sie oder er erlässt Sanktionen gegenüber Angehörigen der Fakultät, welche ihre Pflichten verletzen oder den Interessen der Fakultät zuwiderhandeln.
+- g. sie oder er erlässt Sanktionen gegenüber Angehörigen der Fakultät, welche ihre Pflichten verletzen oder den Interessen der Fakultät zuwiderhandeln.
 
 <sup>2</sup> Die Dekanin oder der Dekan ist von der Hälfte der Lehrverpflichtung entlastet.
 
@@ -145,22 +142,23 @@ beschliesst:
 <sup>1</sup> Der Fakultätsversammlung gehören als Mitglieder an:
 
 - a. alle ordentlichen und ausserordentlichen Professorinnen und Professoren,
-- b. SNF-Förderprofessorinnen und -professoren,
-- c. eine Vertreterin oder ein Vertreter der Assistenzprofessorinnen und -professoren, der Privatdozentinnen und -dozenten sowie der anderen Lehr- und Forschungsbeauftragten,
+- b. Assistenzprofessorinnen und -professoren sowie SNF-Förderprofessorinnen und professoren,
+- c. eine Vertreterin oder ein Vertreter der Titularprofessorinnen und -professoren, der Privatdozentinnen und -dozenten, der Lehr- und Forschungsbeauftragten sowie der fest angestellten RPI-Dozierenden,
 - d. zwei Vertreterinnen oder Vertreter der Oberassistentinnen und -assistenten sowie der Assistentinnen und Assistenten,
 - e. zwei Vertreterinnen oder Vertreter der Studierenden,
-- f. eine Vertreterin oder ein Vertreter des administrativen und technischen Personals,
-- g. die Leiterin oder der Leiter des Theologischen Seminars Dritter Bildungsweg und des Instituts für kirchliche Weiterbildung.
+- f. eine Vertreterin oder ein Vertreter des administrativen und technischen Personals.
 
-<sup>2</sup> Die Fakultätsmanagerin oder der Fakultätsmanager nimmt mit beratender Stimme an den Sitzungen teil.
+<sup>2</sup> Das Stimmrecht kann nur durch persönliche Teilnahme an der Abstimmung ausgeübt werden und ist nicht delegierbar. Für Verhinderungsfälle können die Gruppierungen für die Amtsdauer Stellvertretungen wählen.
 
-<sup>3</sup> Die Gruppierungen organisieren sich selbst und führen die Wahlen in die Fakultätsversammlung durch.
+<sup>3</sup> Die Fakultätsmanagerin oder der Fakultätsmanager nimmt mit beratender Stimme an den Sitzungen teil.
 
-<sup>4</sup> Soweit nicht anders geregelt, sind alle Mitglieder der Fakultätsversammlung in den behandelten Geschäften stimmberechtigt.
+<sup>4</sup> Die Gruppierungen organisieren sich selbst und führen die Wahlen in die Fakultätsversammlung durch.
 
-<sup>5</sup> Professurvertreterinnen und Professurvertreter nehmen mit beratender Stimme an den Sitzungen teil.
+<sup>5</sup> Soweit nicht anders geregelt, sind alle Mitglieder der Fakultätsversammlung in den behandelten Geschäften stimmberechtigt.
 
-<sup>6</sup> Die Fakultätsversammlung kann weitere Vertreterinnen oder Vertreter der Studierenden mit beratender Stimme zur Fakultätsversammlung zulassen.
+<sup>6</sup> Professurvertreterinnen und Professurvertreter nehmen mit beratender Stimme an den Sitzungen teil.
+
+<sup>7</sup> Die Fakultätsversammlung kann weitere Vertreterinnen oder Vertreter der Studierenden mit beratender Stimme zur Fakultätsversammlung zulassen.
 
 #### § 12 Aufgaben und Zuständigkeiten <a id="art-12"></a>
 
@@ -172,15 +170,17 @@ beschliesst:
 - d. verleiht Doktorate und Ehrendoktorate,
 - e. nimmt das Recht der akademischen Selbstergänzung wahr,
 - f. führt Berufungsverfahren durch und stellt Anträge an den Senat,
-- g. wählt Mitglieder von Berufungskommissionen und, unter Vorbehalt von § 16 Absatz 2l des Universitätsstatuts, deren Vorsitzende,
-- h. wählt die Mitglieder der Kommission Lehre und Prüfung, Forschung sowie Weiterbildung,
+- g. wählt Mitglieder von Berufungskommissionen und, unter Vorbehalt von § 16 Absatz 2l des Universitätsstatuts[^art_12-1], deren Vorsitzende,
+- h. wählt die Mitglieder der Kommission Lehre und Prüfung, Forschung, Weiterbildung sowie Fernstudium,
 - i. befindet über Anträge zur Schaffung, Veränderung und Aufhebung von Studiengängen und Instituten,
 - j. verabschiedet Studien- und Prüfungsordnungen und stellt entsprechende Anträge an den Senat,
 - k. befindet über die Erteilung oder den Entzug von veniae legendi und stellt Anträge an den Senat,
-- l. befindet über die Ernennung von Titularprofessuren und Honorarprofessuren und stellt entsprechende Anträge an den Senat,
+- l. befindet über die Ernennung von Titular-, Honorar- und nichtständigen Gastprofessuren und und stellt entsprechende Anträge an den Senat,
 - m. beschliesst über Kooperationen,
 - n. genehmigt Lehraufträge,
 - o. beschliesst über den Budgetentwurf zuhanden von Rektorin oder Rektor.
+
+[^art_12-1]: SRL Nr. [539c](https://srl.lu.ch/data/539c/de)
 
 #### § 13 Sitzungen <a id="art-13"></a>
 
@@ -215,19 +215,27 @@ beschliesst:
 - a. Verleihung von Ehrendoktoraten,
 - b. Aufhebung von Richtlinien und Weisungen der Dekanin oder des Dekans.
 
-### 2.4 Fakultätsausschuss
+### 2.4 Promotionsausschuss
 
-#### § 15 <a id="art-15"></a>
+#### § 15 Promotionsausschuss <a id="art-15"></a>
 
-<sup>1</sup> Dem Fakultätsausschuss gehören an:
+<sup>1</sup> Dem Promotionsausschuss gehören die promovierten stimmberechtigten Mitglieder der Fakultätsversammlung an.
 
-- a. die Dekanin oder der Dekan,
-- b. die Prodekanin oder der Prodekan,
-- c. die Fakultätsmanagerin oder der Fakultätsmanager.
+<sup>2</sup> Den Vorsitz führt die Dekanin oder der Dekan.
 
-<sup>2</sup> Der Fakultätsausschuss unterstützt und berät die Dekanin oder den Dekan in der Leitung der Fakultät.
+<sup>3</sup> Der Promotionsausschuss trifft sich in der Regel und bei Bedarf im Anschluss an die ordentlichen Fakultätsversammlungen.
 
-### 2.5 Ständige Kommissionen «Lehre und Prüfung», «Forschung» sowie «Weiterbildung»
+<sup>4</sup> Das Gremium ist beschlussfähig, wenn mehr als die Hälfte der Mitglieder anwesend ist.
+
+<sup>5</sup> Der Promotionsausschuss nimmt folgende Aufgaben wahr. Er
+
+- a. beschliesst auf Antrag der Dekanin bzw. des Dekans die Zulassungsbedingungen zum Promotionsstudium und -verfahren,
+- b. entscheidet auf Antrag der Dekanin bzw. des Dekans über die Zulassung einzelner Kandidatinnen und Kandidaten zum Promotionsstudium und -verfahren,
+- c. bestellt auf Antrag der Dekanin bzw. des Dekans zwei Gutachterinnen bzw. Gutachter für die zu bewertende Dissertation,
+- d. entscheidet über den Vorschlag der zwei Gutachterinnen bzw. Gutachter über die Bewertung der Doktordissertation,
+- e. legt auf Vorschlag der Dekanin oder des Dekans die Prüferinnen und Prüfer sowie den Termin für das Doktorexamen fest.
+
+### 2.5 Ständige Kommissionen «Lehre und Prüfung», «Forschung», «Weiterbildung» sowie «Fernstudium»
 
 #### § 16 Grundsatz <a id="art-16"></a>
 
@@ -236,28 +244,31 @@ beschliesst:
 - a. Kommission «Lehre und Prüfung»,
 - b. Kommission «Forschung»,
 - c. Kommission «Weiterbildung».
+- d. Kommission «Fernstudium».
 
 #### § 17 Kommission «Lehre und Prüfung» <a id="art-17"></a>
 
-<sup>1</sup> Die Kommission setzt sich aus drei bis fünf Mitgliedern zusammen. Es sind alle Gruppierungen vertreten (Professorinnen und Professoren, Mittelbau, Studierende).
+<sup>1</sup> Die Kommission setzt sich aus drei bis fünf Mitgliedern zusammen. Es sind alle Gruppierungen vertreten (Professorinnen und Professoren, Assistierende, Studierende). Beratendes Mitglied der Kommission ist die Studienleiterin oder der Studienleiter des Studiengangs Theologie als Vollstudium.
 
 <sup>2</sup> Die Mehrheit der Kommissionsmitglieder gehört der Fakultätsversammlung an.
 
-<sup>3</sup> Die Kommission ernennt die Vorsitzende oder den Vorsitzenden.
+<sup>3</sup> Die Mitglieder der Kommission werden von der Fakultätsversammlung für eine Amtsdauer von zwei Jahren gewählt. Wiederwahl ist möglich.
 
-<sup>4</sup> Für die Behandlung von Wiedererwägungsgesuchen gegen Prüfungen wird eine Unterkommission ohne Beteiligung der Studierenden gebildet.
+<sup>4</sup> Die Kommission ernennt die Vorsitzende oder den Vorsitzenden.
 
-<sup>5</sup> Die Kommission nimmt folgende Aufgaben wahr: Sie
+<sup>5</sup> Für die Behandlung von Wiedererwägungsgesuchen gegen Prüfungen wird eine Unterkommission ohne Beteiligung der Studierenden gebildet.
 
-- a. ist zuständig für die Qualitätssicherung in der Lehre, inklusive der Weiterentwicklung der Evaluationsinstrumente für die Lehre.
+<sup>6</sup> Die Kommission nimmt folgende Aufgaben wahr: Sie
+
+- a. ist zuständig für die Qualitätssicherung in der Lehre, inklusive der Weiterentwicklung der Evaluationsinstrumente für die Lehre,
 - b. wahrt die Gesamtübersicht über die Studiengänge, namentlich die Überprüfung der Studien- und Prüfungsordnungen der Fakultät sowie die Erarbeitung von Vorschlägen zu Neuregelungen der Studien- und Prüfungsordnungen, der Rahmenstudienordnungen oder der Wegleitungen zuhanden der Fakultätsversammlung,
 - c. koordiniert das Studienangebot,
 - d. evaluiert neue Studienangebote,
 - e. erarbeitet und überprüft die Prüfungsstandards und passt diese gegebenenfalls an,
-- f. beurteilt Wiedererwägungsgesuche gegen Prüfungen,
-- g. ist zuständig bei Verdacht auf Plagiate im Bereich der Lehre, leitet die notwendigen Überprüfungen ein und verfügt über allfällige Sanktionen.
+- f. beurteilt Einwände gegen Prüfungen, die ihr vorgebracht werden,
+- g. ist zuständig bei Verdacht auf Plagiate oder Ghostwriting, im Bereich der Lehre und Forschung, leitet die notwendigen Überprüfungen ein und verfügt über allfällige Sanktionen.
 
-<sup>6</sup> Der oder die Vorsitzende informiert die Mitglieder der Fakultätsversammlung periodisch über die Tätigkeit der Kommission.
+<sup>7</sup> Der oder die Vorsitzende informiert die Mitglieder der Fakultätsversammlung periodisch über die Tätigkeit der Kommission.
 
 #### § 18 Kommission «Forschung» <a id="art-18"></a>
 
@@ -276,26 +287,45 @@ beschliesst:
 
 <sup>1</sup> Die Kommission setzt sich aus 3 bis 5 Mitgliedern zusammen.
 
-<sup>2</sup> Sie ernennt die Vorsitzende oder den Vorsitzenden.
+<sup>2</sup> Die Mitglieder der Kommission werden von der Fakultätsversammlung für eine Amtsdauer von zwei Jahren gewählt. Wiederwahl ist möglich.
 
-<sup>3</sup> Die Kommission nimmt folgende Aufgaben wahr: Sie
+<sup>3</sup> Die Kommission ernennt die Vorsitzende oder den Vorsitzenden.
+
+<sup>4</sup> Die Kommission nimmt folgende Aufgaben wahr: Sie
 
 - a. überprüft die Weiterbildungs- und Dienstleistungsangebote der Theologischen Fakultät und entwickelt diese weiter,
 - b. erarbeitet entsprechende Vorschläge und Konzepte zuhanden der Fakultätsversammlung,
 - c. koordiniert die Weiterbildungsangebote,
 - d. sorgt für eine adäquate Qualitätssicherung.
 
-<sup>4</sup> Der oder die Vorsitzende informiert die Mitglieder der Fakultätsversammlung periodisch über die Tätigkeit der Kommission.
+<sup>5</sup> Der oder die Vorsitzende informiert die Mitglieder der Fakultätsversammlung periodisch über die Tätigkeit der Kommission.
+
+#### § 20 Kommission «Fernstudium» <a id="art-20"></a>
+
+<sup>1</sup> Die Kommission setzt sich aus drei bis fünf Mitgliedern zusammen. Es sind alle Gruppierungen vertreten (Professorinnen und Professoren, Assistierende, Studierende). Beratendes Mitglied der Kommission ist die Studienleiterin oder der Studienleiter des Fernstudiums.
+
+<sup>2</sup> Die Mitglieder der Kommission werden von der Fakultätsversammlung für eine Amtsdauer von zwei Jahren gewählt. Wiederwahl ist möglich.
+
+<sup>3</sup> Die Kommission ernennt die Vorsitzende oder den Vorsitzenden.
+
+<sup>4</sup> Die Kommission nimmt folgende Aufgaben wahr: Sie
+
+- a. beaufsichtigt die Online-Lehrveranstaltungen,
+- b. schlägt Lehraufträge zuhanden der Fakultätsversammlung vor,
+- c. erarbeitet Regelungen zum Studium in Absprache mit der Kommission «Lehre und Prüfung» zuhanden der Fakultätsversammlung,
+- d. überprüft regelmässig die Studierfähigkeit im Modus Fernstudium und stellt sicher, dass das erforderliche Lehrangebot zur Verfügung gestellt wird.
+
+<sup>5</sup> Der oder die Vorsitzende informiert die Mitglieder der Fakultätsversammlung periodisch über die Tätigkeit der Kommission.
 
 ### 2.6 Weitere Arbeitsgruppen und Delegationen
 
-#### § 20 Arbeitsgruppen <a id="art-20"></a>
+#### § 21 Arbeitsgruppen <a id="art-21"></a>
 
-<sup>1</sup> Der Fakultätsausschuss kann zur Wahrnehmung besonderer Aufgaben nichtständige Arbeitsgruppen einsetzen.
+<sup>1</sup> Die Dekanin oder der Dekan kann zur Wahrnehmung besonderer Aufgaben nichtständige Arbeitsgruppen einsetzen.
 
-<sup>2</sup> Der Fakultätsausschuss weist den Arbeitsgruppen Aufgaben zu und nimmt von ihnen Anträge und Tätigkeitsberichte entgegen.
+<sup>2</sup> Die Dekanin oder der Dekan weist den Arbeitsgruppen Aufgaben zu und nimmt von ihnen Anträge und Tätigkeitsberichte entgegen.
 
-#### § 21 Delegationen <a id="art-21"></a>
+#### § 22 Delegationen <a id="art-22"></a>
 
 <sup>1</sup> Die Dekanin oder der Dekan kann einzelne Aufgaben zur Wahrnehmung der Interessen der Fakultät in ausserfakultären Gremien oder Institutionen an Angehörige der Fakultät delegieren.
 
@@ -305,7 +335,7 @@ beschliesst:
 
 ## 3 Information und Vertraulichkeit
 
-### § 22 <a id="art-22"></a>
+### § 23 <a id="art-23"></a>
 
 <sup>1</sup> Die Sitzungen der Organisationseinheiten der Fakultät sind nicht öffentlich.
 
@@ -322,28 +352,14 @@ beschliesst:
 
 <sup>6</sup> Akten der Fakultätsversammlung, die schützenswerte Angaben enthalten, dürfen nicht an Dritte weitergegeben werden. Das Gleiche gilt für Akten zu Geschäften, über die noch kein Beschluss gefasst ist.
 
-<sup>7</sup> Nichterfüllen der Informationspflicht oder Missachtung der Vertraulichkeit gilt für Mitarbeitende der Universität als Verletzung einer Dienstpflicht im Sinne von § 13 des Personalgesetzes[^art_22-1] und kann entsprechende Sanktionen nach sich ziehen. Stehen Urhebende von Indiskretionen nicht in einem Arbeitsverhältnis mit der Universität, so kann die Dekanin oder der Dekan sie befristet oder unbefristet aus der Fakultätsversammlung ausschliessen.
+<sup>7</sup> Nichterfüllen der Informationspflicht oder Missachtung der Vertraulichkeit gilt für Mitarbeitende der Universität als Verletzung einer Dienstpflicht im Sinne von § 13 des Personalgesetzes[^art_23-1] und kann entsprechende Sanktionen nach sich ziehen. Stehen Urhebende von Indiskretionen nicht in einem Arbeitsverhältnis mit der Universität, so kann die Dekanin oder der Dekan sie befristet oder unbefristet aus der Fakultätsversammlung ausschliessen.
 
-[^art_22-1]: SRL Nr. [51](https://srl.lu.ch/data/51/de)
+[^art_23-1]: SRL Nr. [51](https://srl.lu.ch/data/51/de)
 
-## 4 Schlussbestimmungen
-
-### § 23 Aufhebung bisherigen Rechts <a id="art-23"></a>
-
-<sup>1</sup> Das Reglement der Fakultät I für Römisch-katholische Theologie der Universität Luzern (Fakultätsreglement) vom 12. Dezember 2011[^art_23-1] wird aufgehoben.
-
-[^art_23-1]: G 2012 37 (SRL Nr. [541](https://srl.lu.ch/data/541/de))
-
-### § 24 Inkrafttreten <a id="art-24"></a>
-
-<sup>1</sup> Das Reglement tritt am 1. Oktober 2013 in Kraft.[^art_24-1] Es ist zu veröffentlichen.
-
-[^art_24-1]: Vom Senat genehmigt am 2. September 2013.
-
-G 2013 427
+G 2017-075
 
 ## Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
-| 25.06.2013 | 01.10.2013 | Erlass | Erstfassung | G 2013 427 |
+| 25.04.2017 | 01.08.2017 | Erlass | Erstfassung | G 2017-075 |
