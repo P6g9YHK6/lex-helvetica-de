@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [640.31](640.31%20Verordnung%20%C3%BCber%20den%20Erwerb%20und%20die%20Entflechtung%20der%20Eigentumsverh%C3%A4ltnisse%20von%20Schulbauten.md) | Verordnung über den Erwerb und die Entflechtung der Eigentumsverhältnisse von Schulbauten |  | 2011-08-01 | 2011-08-01 |
 | [640.32](640.32%20Verordnung%20%C3%BCber%20die%20Miete%20von%20Schulanlagen.md) | Verordnung über die Miete von Schulanlagen |  | 2011-08-01 | 2011-08-01 |
 | [640.41](640.41%20Verordnung%20f%C3%BCr%20die%20Musikschule.md) | Verordnung für die Musikschule |  | 2006-08-01 | 2016-08-01 ([BL 2016.036](https://bl.clex.ch/api/de/change_documents/file_dictionaries/279/pdf_file)) |
+| [640.45](640.45%20Verordnung%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20die%20Kosten%20des%20Privatschulbesuchs.md) | Verordnung über die Beiträge an die Kosten des Privatschulbesuchs |  | 2017-08-01 | 2017-08-01 ([BL 2017.056](https://bl.clex.ch/api/de/change_documents/file_dictionaries/398/pdf_file)) |
 | [640.51](640.51%20Verordnung%20%C3%BCber%20die%20spezielle%20F%C3%B6rderung%20von%20sportbegabten%20Jugendlichen.md) | Verordnung über die spezielle Förderung von sportbegabten Jugendlichen |  | 2004-08-01 | 2017-03-01 ([BL 2017.020](https://bl.clex.ch/api/de/change_documents/file_dictionaries/351/pdf_file)) |
 | [640.61](640.61%20Verordnung%20%C3%BCber%20die%20Aufnahme%20in%20die%20Br%C3%BCckenangebote.md) | Verordnung über die Aufnahme in die Brückenangebote |  | 2006-02-25 | 2006-02-25 |
 | [640.65](640.65%20Verordnung%20%C3%BCber%20die%20BerufsWegBereitung%20%28BWB%29.md) | Verordnung über die BerufsWegBereitung | BWB | 2011-05-01 | 2014-01-01 |
