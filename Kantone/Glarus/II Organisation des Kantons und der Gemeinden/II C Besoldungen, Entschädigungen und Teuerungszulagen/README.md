@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [II C/1](II%20C-1%20Allgemein/) | Allgemein | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="II%20C-1%20Allgemein/II%20C-1-1%20Verordnung%20%C3%BCber%20die%20Entl%C3%B6hnung%20der%20Beh%C3%B6rdenmitglieder%20sowie%20des%20Staats%E2%80%A6%20%28Lohnverordnung%29.md">II C/1/1</a> Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals<br>📄 <a href="II%20C-1%20Allgemein/II%20C-1-2%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20Lohnverordnung.md">II C/1/2</a> Verordnung über den Vollzug der Lohnverordnung<br>📄 <a href="II%20C-1%20Allgemein/II%20C-1-3%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20von%20Spesen%20und%20Inkonvenienzen.md">II C/1/3</a> Verordnung über die Entschädigung von Spesen und Inkonvenienzen</details> |
+| [II C/1](II%20C-1%20Allgemein/) | Allgemein | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="II%20C-1%20Allgemein/II%20C-1-1%20Verordnung%20%C3%BCber%20die%20Entl%C3%B6hnung%20der%20Beh%C3%B6rdenmitglieder%20sowie%20des%20Staats%E2%80%A6%20%28Lohnverordnung%29.md">II C/1/1</a> Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals</details> |
 | [II C/4](II%20C-4%20Lehrpersonen/) | Lehrpersonen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="II%20C-4%20Lehrpersonen/II%20C-4-3%20Verordnung%20%C3%BCber%20die%20Einreihung%20der%20Lehrpersonen%E2%80%A6%20%28Lehrpersoneneinreihungsverordnung%2C%20LPEV%29.md">II C/4/3</a> Verordnung über die Einreihung der Lehrpersonen in die Lohnverordnung und über die Entlöhnung von Unterrichtstätigkeit ohne ausreichende Ausbildung an kantonal finanzierten Schulen</details> |
 | [II C/5](II%20C-5%20%C3%84rzte%2C%20Tier%C3%A4rzte%2C%20Apotheker/) | Ärzte, Tierärzte, Apotheker | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="II%20C-5%20%C3%84rzte%2C%20Tier%C3%A4rzte%2C%20Apotheker/II%20C-5-3%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20des%20Kantonsarztes%2C%20des%20Kantonsapothekers%2C%20des%20Dienstchefs%E2%80%A6.md">II C/5/3</a> Verordnung über die Entschädigung des Kantonsarztes, des Kantonsapothekers, des Dienstchefs des Koordinierten Sanitätsdienstes und der Bezirksärzte</details> |
