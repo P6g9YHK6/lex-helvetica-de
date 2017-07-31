@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [415.21](415.21%20Personalverordnung%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28PVO-UZH%29.md) | Personalverordnung der Universität Zürich | PVO-UZH | 2003-09-01 | 2015-04-01 |
+| [415.21](415.21%20Personalverordnung%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28PVO-UZH%29.md) | Personalverordnung der Universität Zürich | PVO-UZH | 2003-09-01 | 2017-08-01 |
+| [415.211](415.211%20Reglement%20%C3%BCber%20die%20Lehranstellungen%20von%20externen%20Lehrpersonen%20an%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28LPR-UZH%29.md) | Reglement über die Lehranstellungen von externen Lehrpersonen an der Universität Zürich | LPR-UZH | 2017-08-01 | 2017-08-01 |
 | [415.212](415.212%20Reglement%20%C3%BCber%20die%20Arbeitszeit%20und%20die%20Lohnzuschl%C3%A4ge%20der%20klinisch%20t%C3%A4tigen%20Ober%C3%A4rztinnen%E2%80%A6.md) | Reglement über die Arbeitszeit und die Lohnzuschläge der klinisch tätigen Oberärztinnen und Oberärzte und Assistenzärztinnen und Assistenzärzte der Vetsuisse-Fakultät der Universität Zürich |  | 2017-01-01 | 2017-01-01 |
 | [415.215](415.215%20Reglement%20%C3%BCber%20die%20Funktionszulagen%20f%C3%BCr%20Professorinnen%20und%20Professoren%20der%20Universit%C3%A4t.md) | Reglement über die Funktionszulagen für Professorinnen und Professoren der Universität |  | 2004-03-01 | 2014-10-01 |
 | [415.215.3](415.215.3%20Reglement%20%C3%BCber%20die%20leistungsabh%C3%A4ngige%20Entsch%C3%A4digung%20f%C3%BCr%20die%20F%C3%BChrung%20von%20vorwiegend%E2%80%A6.md) | Reglement über die leistungsabhängige Entschädigung für die Führung von vorwiegend dienstleistungserbringenden Organisationseinheiten an der Medizinischen Fakultät der Universität Zürich |  | 2003-01-01 | 2003-01-01 |
