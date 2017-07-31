@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -13,16 +13,14 @@
 | [414.410.1](414.410.1%20Weisung%20zu%20den%20Professuren%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Weisung zu den Professuren an der Pädagogischen Hochschule Zürich |  | 2011-12-01 | 2015-04-01 |
 | [414.410.2](414.410.2%20Weisung%20zum%20Umgang%20mit%20geistigem%20Eigentum%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Weisung zum Umgang mit geistigem Eigentum an der Pädagogischen Hochschule Zürich |  | 2008-06-01 | 2008-09-01 |
 | [414.410.3](414.410.3%20Weisung%20zur%20Benutzung%20der%20Bibliothek%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Weisung zur Benutzung der Bibliothek der Pädagogischen Hochschule Zürich |  | 2013-01-01 | 2013-01-01 |
-| [414.410.5](414.410.5%20Weisung%20zu%20den%20Geb%C3%BChren%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Weisung zu den Gebühren der Pädagogischen Hochschule Zürich |  | 2015-10-01 | 2016-09-15 |
+| [414.410.5](414.410.5%20Weisung%20zu%20den%20Geb%C3%BChren%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Weisung zu den Gebühren der Pädagogischen Hochschule Zürich |  | 2015-10-01 | 2017-08-01 |
 | [414.411.9](414.411.9%20Weisung%20zur%20externen%20Nutzung%20von%20R%C3%A4umen%20und%20Anlagen%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Weisung zur externen Nutzung von Räumen und Anlagen der Pädagogischen Hochschule Zürich |  | 2003-01-01 | 2012-12-01 |
 | [414.412](414.412%20Reglement%20%C3%BCber%20die%20Zulassung%20zum%20Studium%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement über die Zulassung zum Studium an der Pädagogischen Hochschule Zürich |  | 2005-01-01 | 2015-01-01 |
 | [414.412.1](414.412.1%20Weisung%20zum%20Aufnahme-%20und%20Immatrikulationsverfahren%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Weisung zum Aufnahme- und Immatrikulationsverfahren an der Pädagogischen Hochschule Zürich |  | 2005-06-01 | 2017-05-01 |
 | [414.412.2](414.412.2%20Reglement%20zum%20ausserschulischen%20Praktikum.md) | Reglement zum ausserschulischen Praktikum |  | 2007-01-01 | 2007-01-01 |
 | [414.414](414.414%20Reglement%20%C3%BCber%20die%20Pr%C3%BCfungen%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement über die Prüfungen an der Pädagogischen Hochschule Zürich |  | 2005-06-01 | 2014-07-01 |
-| [414.414.2](414.414.2%20Reglement%20betreffend%20Erg%C3%A4nzungsstudien%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement betreffend Ergänzungsstudien an der Pädagogischen Hochschule Zürich |  | 2007-08-01 | 2016-01-01 |
 | [414.416.3](414.416.3%20Verordnung%20%C3%BCber%20die%20Berufseinf%C3%BChrung%20der%20Lehrpersonen%20der%20Volksschule%20%28BLVV%29.md) | Verordnung über die Berufseinführung der Lehrpersonen der Volksschule | BLVV | 2002-10-01 | 2012-08-01 |
-| [414.417](414.417%20Reglement%20Erwerb%20eines%20zus%C3%A4tzlichen%20Stufendiploms%20%28gem%C3%A4ss%20den%20Richtlinien%20der%20EDK%20f%C3%BCr%20die%20Anrechnung%E2%80%A6.md) | Reglement Erwerb eines zusätzlichen Stufendiploms (gemäss den Richtlinien der EDK für die Anrechnung bereits erbrachter Studienleistungen vom 31. März und 25. August 2004) |  | 2006-10-23 | 2006-10-23 |
-| [414.417.1](414.417.1%20Reglement%20zum%20Zusatzdiplom%20Grundstufe%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement zum Zusatzdiplom Grundstufe an der Pädagogischen Hochschule Zürich |  | 2007-09-01 | 2007-09-01 |
+| [414.417](414.417%20Reglement%20betreffend%20Erweiterungsstudien%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement betreffend Erweiterungsstudien an der Pädagogischen Hochschule Zürich |  | 2006-10-23 | 2017-08-01 |
 | [414.417.2](414.417.2%20Reglement%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich%20zum%20kantonalen%20Stufenumstieg%20Sekundarstufe%20I.md) | Reglement der Pädagogischen Hochschule Zürich zum kantonalen Stufenumstieg Sekundarstufe I |  | 2012-09-01 | 2012-09-01 |
 | [414.418](414.418%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Hochschule%E2%80%A6.md) | Beschluss des Regierungsrates über den Beitritt zur Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-02-07 | 2001-02-07 |
 | [414.419](414.419%20Weisung%20zu%20Weiterbildungsveranstaltungen%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Weisung zu Weiterbildungsveranstaltungen der Pädagogischen Hochschule Zürich |  | 2009-04-01 | 2015-10-01 |
