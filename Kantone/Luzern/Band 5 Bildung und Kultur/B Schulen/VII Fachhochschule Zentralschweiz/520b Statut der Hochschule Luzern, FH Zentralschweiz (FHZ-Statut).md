@@ -4,7 +4,7 @@ nr: "520b"
 title: "Statut der Hochschule Luzern, FH Zentralschweiz"
 short: "FHZ-Statut"
 link: "https://srl.lu.ch/app/de/texts_of_law/520b"
-version_date: "2016-11-24"
+version_date: "2017-08-01"
 type: "Anderes"
 adopted: "2021-08-26"
 in_force_since: "2001-01-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 520b Statut der Hochschule Luzern, FH Zentralschweiz (FHZ-Statut) 
 
-## vom 7. Juni 2013* (Stand 24. November 2016)
+## vom 7. Juni 2013* (Stand 1. August 2017)
 
 Der Fachhochschulrat,
 
-gestützt auf die Artikel 11 Absatz 3, 14 Absatz 1, 22 Unterabsätze c und k und 23 Absatz 2 der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 2011[^vom_7_juni_2013_stand_24_november_2016-1],
+gestützt auf die Artikel 11 Absatz 3, 14 Absatz 1, 22 Unterabsätze c und k und 23 Absatz 2 der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 2011[^vom_7_juni_2013_stand_1_august_2017-1],
 
 beschliesst:
 
-[^vom_7_juni_2013_stand_24_november_2016-1]: SRL Nr. 520
+[^vom_7_juni_2013_stand_1_august_2017-1]: SRL Nr. 520
 
 ## I. Allgemeines
 
@@ -165,7 +165,7 @@ Aufgaben Finanzen und Services erbringt Dienstleistungen für die gesamte Hochsc
 
 <sup>1</sup> Die Verwaltungsdirektorin oder der Verwaltungsdirektor ist für die operative Leitung von Finanzen und Services im Rahmen der Kompetenzenregelung der Führungsorgane und -personen der Hochschule Luzern gemäss Anhang 1 zuständig. Insbesondere hat sie oder er a. Finanzen und Services im Rahmen des Rechts, der Mission und Vision, der Hochschulstrategie sowie des Werterahmens und der verfügbaren finanziellen Mittel zu organisieren und zu leiten, b. die Entwicklung von Finanzen und Services zu planen und zu fördern, c. Finanzen und Services nach innen und aussen zu vertreten, namentlich die Zusammenarbeit mit den Departementen sowie mit Dritten zu pflegen und zu fördern, d. die Anstellungsverfahren für Mitarbeitende mit Leitungsfunktionen zu führen, e. die Weiterbildung Mitarbeitender sicherzustellen, f. das Qualitätsmanagement zu überwachen, g. alle Aufgaben für Finanzen und Services wahrzunehmen, die keinem anderen Organ und keiner anderen Führungsperson übertragen sind.
 
-<sup>2</sup> Die Veraltungsdirektorin oder der Verwaltungsdirektor erstattet der Rektorin oder dem Rektor regelmässig Bericht. Die Beschlüsse der Verwaltungsdirektorin oder des Verwaltungsdirektors sind genehmigungspflichtig, soweit die Bestimmungen dieses Statuts eine Genehmigung vorsehen.
+<sup>2</sup> Die Verwaltungsdirektorin oder der Verwaltungsdirektor erstattet der Rektorin oder dem Rektor regelmässig Bericht. Die Beschlüsse der Verwaltungsdirektorin oder des Verwaltungsdirektors sind genehmigungspflichtig, soweit die Bestimmungen dieses Statuts eine Genehmigung vorsehen.
 
 <sup>3</sup> Die Organisation von Finanzen und Services ist von der Rektorin oder vom Rektor zu genehmigen.
 
@@ -322,19 +322,11 @@ Das Statut der Hochschule Luzern tritt am 1. September 2013 in Kraft. Es ist zu 
 
 Luzern, 7. Juni 2013
 
-Im Namen des Fachhochschulrates Der Präsident: Anton Lauber Die Leiterin des Rechtsdienstes: Marija Bucher-Djordjevic Anhang 1
+Im Namen des Fachhochschulrates Der Präsident: Anton Lauber Die Leiterin des Rechtsdienstes: Marija Bucher-Djordjevic Anhang 1<sup>1</sup>
 
 Kompetenzenregelung der Führungsorgane und -personen der Hochschule Luzern
 
-A = Antrag <sup>KR = Konkordatsrat</sup>
-
-E = Erlass oder Entscheid <sup>FHR = Fachhochschulrat</sup>
-
-HSL = Hochschulleitung E* = Entscheid mit Genehmigungsvorbehalt G = Genehmigung <sup>Leiter/in M&K = Leiter/in Marketing & Kommunikation</sup>
-
-K = Kenntnisnahme <sup>Supportdienste = F&S, M&K</sup> M = Mitsprache <sup>R-/GHSA-Leiter/in = Leiter/in Ressort / gesamthochschulische Aufgabe</sup>
-
-M 1 = Mitsprache per Delegation
+A = Antrag <sup>KR = Konkordatsrat</sup> E = Erlass oder Entscheid <sup>FHR = Fachhochschulrat</sup> E* = Entscheid mit Genehmigungsvorbehalt <sup>HSL = Hochschulleitung</sup> G = Genehmigung <sup>Leiter/in M&K = Leiter/in Marketing & Kommunikation</sup> K = Kenntnisnahme <sup>Supportdienste = F&S, M&K</sup> M = Mitsprache <sup>R-/GHSA-Leiter/in = Leiter/in Ressort / gesamthochschulische Aufgabe</sup> M 1 = Mitsprache per Delegation
 
 R-/GSA- <sup>Verwaltungs-</sup>
 
@@ -342,7 +334,7 @@ R-/GSA- <sup>Verwaltungs-</sup>
 |---|---|---|---|---|---|---|
 | Leiter/in | direktor/in |
 
-<sup>1.</sup> Rechtsetzung / normative Entscheide
+1\. Rechtsetzung / normative Entscheide
 
 | Änderungen des Konkordats, Abschluss FHZ-Vereinbarung | E | M | M | |
 |---|---|---|---|---|
@@ -350,14 +342,22 @@ R-/GSA- <sup>Verwaltungs-</sup>
 | Erlass Personalverordnung | E | A | A | M |
 | Erlass Ausführungsbestimmungen zur Personalverordnung | M | E |
 | Erlass von Zulassungsbeschränkungen (numerus clausus) | E | A | A | M |
-| Regelung der Organisation der Hochschule durch Statut (inkl. Mitwirkung der Angehörigen) | E | A | M |
-| Erlass von Reglementen | E | A | M |
+
+Regelung der Organisation der Hochschule durch Statut (inkl. Mitwirkung der
+
+| E | A | M |
+|---|---|---|
+
+Angehörigen)
+
+| Erlass von Reglementen | E | A | M | |
+|---|---|---|---|---|
 | Erlass Gebührenverordnung | E | A | A | M |
 | Erlass übrige Gebühren | E | M | A | A |
 | Festlegung Vergütung Fachhochschulrat | E | A |
 | Unterschriftsreglement | E | A | A |
 
-<sup>2.</sup> Strategische Steuerungsprozesse
+2\. Strategische Steuerungsprozesse
 
 2.1 Werterahmen
 
@@ -371,12 +371,15 @@ R-/GSA- <sup>Verwaltungs-</sup>
 
 2.3 Strategien (inkl. Indikatoren, Zielwerte und Controllinginstrumente)
 
-| Strategie HSLU | K | E | A | M | | |
-|---|---|---|---|---|---|---|
+| Strategie HSLU | K | E | A | M | |
+|---|---|---|---|---|---|
 | Teilstrategien Departemente | G | E* | A |
 | Teilstrategien (Ressorts, Finanzen, Controlling, HR, Marketing, QM usw.) | G | E* | A | A | A |
-| R-/GSA- | Verwaltungs- |
+
+<sup>1</sup> <sup>Fassung gemäss Änderung vom 12. Juni 2017, in Kraft seit dem 1. August 2017 (G 2017 232).</sup> R-/GSA- <sup>Verwaltungs-</sup>
+
 | Aufgabe | KR | FHR | Rektor/in | HSL | Direktor/in | Leiter/in M&K |
+|---|---|---|---|---|---|---|
 | Leiter/in | direktor/in |
 
 2.4 Entwicklungs- und Finanzplan / Leistungsauftrag
@@ -403,11 +406,11 @@ R-/GSA- <sup>Verwaltungs-</sup>
 
 <sup>4.</sup> Leistungserbringung
 
-| Neuer Bachelor- oder Masterstudiengang | G | E* | A | M | M | A |
+| Neuer Bachelor- oder Master-Studiengang | G | E* | A | M | M | A |
 |---|---|---|---|---|---|---|
-| Neues MAS-Programm | G | E* | M | A |
-| Neues DAS-Programm | G | M | E* |
-| Neues CAS-Programm | K | E* |
+| Neues MAS-Programm | G | M | E* |
+| Neues DAS-Programm | M | E |
+| Neues CAS-Programm | M | E |
 | Forschungsschwerpunkte | G | M | E* |
 | Richtlinien Förderbeiträge | A | E | M |
 | Zusprache Förderbeiträge | M | E |
@@ -528,9 +531,7 @@ R-/GSA- <sup>Verwaltungs-</sup>
 | Kompetenzenregelung | E | A | M |
 |---|---|---|---|
 
-Die Abgrenzung Entscheid - Genehmigung bedeutet Folgendes:
-
-Ein Entscheid ist im Normalfall der Akt, mit dem das Organ oder die Behörde, die dafür zuständig ist bzw. die entsprechende Kompetenz hat, eine ganz bestimmte Angelegenheit mit <sup>rechtsverbindlicher Wirkung</sup><sup>“entscheidet” bzw. zum</sup> Abschluss bringt. Muss dieser Entscheid aber noch von einem anderen Organ genehmigt werden, dann ist der rechtsverbindliche Akt die Genehmigung und nicht der Entscheid. Mit anderen Worten bedarf es für die Rechtsverbindlichkeit eines “normalen” Entscheides manchmal zusätzlich der Entscheids-Genehmigung.
+Die Abgrenzung Entscheid - Genehmigung bedeutet Folgendes: Ein Entscheid ist im Normalfall der Akt, mit dem das Organ oder die Behörde, die dafür zuständig ist bzw. die entsprechende Kompetenz hat, eine ganz bestimmte Angelegenheit mit <sup>rechtsverbindlicher Wirkung</sup> “entscheidet” bzw. zum Abschluss bringt. Muss dieser Entscheid aber noch von einem anderen Organ genehmigt werden, dann ist der rechtsverbindliche Akt die Genehmigung und nicht der Entscheid. Mit anderen Worten bedarf es für die Rechtsverbindlichkeit eines “normalen” Entscheides manchmal zusätzlich der Entscheids-Genehmigung.
 
 Führungsgrundsatz: Entscheidet der Rektor/die Rektorin gegen die Mehrheit der Hochschulleitung, so begründet er/sie den Entscheid schriftlich und informiert den Fachhochschulrat. Dieser Grundsatz gilt analog auch auf Stufe Departementsleitung. Anhang 2
 
