@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [931.1](931.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Wald%20%28EG%20Waldgesetz%29.md) | Einführungsgesetz zum Bundesgesetz über den Wald | EG Waldgesetz | 2000-10-14 | 2013-10-01 ([ZG 2013/052](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2240/pdf_file)) |
+| [931.1](931.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Wald%20%28EG%20Waldgesetz%29.md) | Einführungsgesetz zum Bundesgesetz über den Wald | EG Waldgesetz | 2000-10-14 | 2017-08-01 ([ZG 2017/029](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2507/pdf_file)) |
 | [931.15](931.15%20Richtlinien%20f%C3%BCr%20die%20Bemessung%20von%20Beitr%C3%A4gen%20an%20forstliche%20Massnahmen.md) | Richtlinien für die Bemessung von Beiträgen an forstliche Massnahmen |  | 2000-01-01 | 2010-05-01 |
