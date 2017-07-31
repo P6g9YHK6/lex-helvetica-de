@@ -8,11 +8,11 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [413.31](413.31%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Berufsbildung%20%28EG%20BBG%29.md) | Einführungsgesetz zum Bundesgesetz über die Berufsbildung | EG BBG | 2005-05-01 | 2017-01-01 |
+| [413.31](413.31%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Berufsbildung%20%28EG%20BBG%29.md) | Einführungsgesetz zum Bundesgesetz über die Berufsbildung | EG BBG | 2005-05-01 | 2017-08-01 |
 | [413.311](413.311%20Verordnung%20zum%20EG%20BBG%20%28VEG%20BBG%29.md) | Verordnung zum EG BBG | VEG BBG | 1988-01-01 | 2014-08-18 |
 | [413.311.1](413.311.1%20Verordnung%20%C3%BCber%20die%20Zulassungsvoraussetzungen%20und%20die%20Abschlussbeurteilung%E2%80%A6%20%28ZABV%29.md) | Verordnung über die Zulassungsvoraussetzungen und die Abschlussbeurteilung der Berufsvorbereitungsjahre | ZABV | 2014-02-01 | 2017-01-01 |
 | [413.311.5](413.311.5%20Verordnung%20%C3%BCber%20die%20Anforderungen%20an%20Lehrpersonen%20in%20Berufsvorbereitungsjahren%20%28ALBV%29.md) | Verordnung über die Anforderungen an Lehrpersonen in Berufsvorbereitungsjahren | ALBV | 2014-08-18 | 2014-08-18 |
-| [413.312](413.312%20Verordnung%20%C3%BCber%20die%20Finanzierung%20von%20Leistungen%20der%20Berufsbildung%20%28VFin%20BBG%29.md) | Verordnung über die Finanzierung von Leistungen der Berufsbildung | VFin BBG | 2004-08-16 | 2017-01-01 |
+| [413.312](413.312%20Verordnung%20%C3%BCber%20die%20Finanzierung%20von%20Leistungen%20der%20Berufsbildung%20%28VFin%20BBG%29.md) | Verordnung über die Finanzierung von Leistungen der Berufsbildung | VFin BBG | 2004-08-16 | 2017-08-01 |
 | [413.313](413.313%20Verordnung%20%C3%BCber%20den%20Berufsbildungsfonds%20%28VBBF%29.md) | Verordnung über den Berufsbildungsfonds | VBBF | 2011-01-01 | 2011-01-01 |
 | [413.319](413.319%20Verordnung%20%C3%BCber%20die%20Berufs-%2C%20Studien-%20und%20Laufbahnberatung%20%28V%20BSLB%29.md) | Verordnung über die Berufs-, Studien- und Laufbahnberatung | V BSLB | 2005-05-01 | 2014-03-01 |
 | [413.322](413.322%20Disziplinarreglement%20Berufsbildung.md) | Disziplinarreglement Berufsbildung | Disziplinarreglement | 2004-10-04 | 2015-08-01 |
