@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [413.310](413.310%20Verordnung%20betreffend%20die%20Promotion%20und%20Leistungsbeurteilung%E2%80%A6%20%28Lernbeurteilungsverordnung%20WBS%29.md) | Verordnung betreffend die Promotion und Leistungsbeurteilung an der Weiterbildungsschule | Lernbeurteilungsverordnung WBS | 2005-01-01 | 2011-08-15 |
 | [413.400](413.400%20Verordnung%20%C3%BCber%20die%20Aufnahme%20in%20die%20Br%C3%BCckenangebote%20%28Aufnahmeverordnung%20Br%C3%BCckenangebote%29.md) | Verordnung über die Aufnahme in die Brückenangebote | Aufnahmeverordnung Brückenangebote | 2005-08-15 | 2012-08-13 |
 | [413.410](413.410%20Verordnung%20%C3%BCber%20die%20Lernbeurteilung%20und%20die%20Berichte%20%C3%BCber%20das%20Lern%E2%80%A6%20%28Lernbeurteilungsverordnung%20SBA%29.md) | Verordnung über die Lernbeurteilung und die Berichte über das Lern-, Arbeits- und Sozialverhalten der Schule für Brückenangebote | Lernbeurteilungsverordnung SBA | 2000-08-14 | 2012-08-13 |
 | [413.610](413.610%20Verordnung%20%C3%BCber%20die%20Aufnahmebedingungen%20der%20Fachmaturit%C3%A4tsschule%20%28Aufnahmeverordnung%20FMS%29.md) | Verordnung über die Aufnahmebedingungen der Fachmaturitätsschule | Aufnahmeverordnung FMS | 2005-08-15 | 2009-12-03 |
