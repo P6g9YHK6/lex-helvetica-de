@@ -11,7 +11,7 @@
 | [411.100](411.100%20Verordnung%20%C3%BCber%20die%20Staatliche%20Schulsynode%20des%20Kantons%20Basel-Stadt.md) | Verordnung über die Staatliche Schulsynode des Kantons Basel-Stadt |  | 1989-02-05 | 2010-05-20 |
 | [411.150](411.150%20Verordnung%20betreffend%20die%20T%C3%A4tigkeit%20der%20Schulr%C3%A4te%20der%20Volksschulen.md) | Verordnung betreffend die Tätigkeit der Schulräte der Volksschulen |  | 2009-08-10 | 2013-08-12 |
 | [411.200](411.200%20Verordnung%20%C3%BCber%20die%20Schulkommissionen%20der%20weiterf%C3%BChrenden%20Schulen.md) | Verordnung über die Schulkommissionen der weiterführenden Schulen |  | 2001-07-01 | 2001-07-01 |
-| [411.300](411.300%20Verordnung%20%C3%BCber%20die%20Volksschulleitung.md) | Verordnung über die Volksschulleitung |  | 2009-08-10 | 2012-08-13 |
+| [411.300](411.300%20Verordnung%20%C3%BCber%20die%20Volksschulleitung.md) | Verordnung über die Volksschulleitung |  | 2009-08-10 | 2017-08-14 ([BS 2017-050](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/339/pdf_file)) |
 | [411.350](411.350%20Verordnung%20f%C3%BCr%20die%20Schulleitungen%20der%20Volksschulen.md) | Verordnung für die Schulleitungen der Volksschulen |  | 2009-08-10 | 2014-08-18 |
 | [411.360](411.360%20Verordnung%20f%C3%BCr%20die%20Schulleitungen%20der%20weiterf%C3%BChrenden%20Schulen.md) | Verordnung für die Schulleitungen der weiterführenden Schulen |  | 2010-02-18 | 2014-08-18 |
 | [411.380](411.380%20Ordnung%20f%C3%BCr%20die%20Schulkonferenzen.md) | Ordnung für die Schulkonferenzen |  | 2009-08-10 | 2009-08-10 |
