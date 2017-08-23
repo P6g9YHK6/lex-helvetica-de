@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 97](https://img.shields.io/badge/Erlasse-97-A3261F)
+![Erlasse: 98](https://img.shields.io/badge/Erlasse-98-A3261F)
 
 ## Erlasse
 
@@ -101,6 +101,7 @@
 | [731.150.217](731.150.217%20Bebauungsplan%20217%20-%20Basel%20St.%20Alban-Anlage-Engelgasse-Lange%20Gasse-Areal%20Helvetia%20Campus%20%28BP%20217%29.md) | Bebauungsplan 217: Basel St. Alban-Anlage / Engelgasse / Lange Gasse / Areal Helvetia Campus | BP 217 | 2015-12-13 | 2015-12-13 |
 | [731.150.218](731.150.218%20Bebauungsplan%20218%20-%20Basel%E2%80%A6%20%28ehemals%20Areal%20De%20Bary%2C%20BP%20218%29.md) | Bebauungsplan 218: Basel Gellertstrasse / Redingstrasse / Lehenmattstrasse / Stadionstrasse / Areal Albanteich-Promenade (ehemals Areal De Bary) | BP 218 | 2016-01-31 | 2016-01-31 |
 | [731.150.220](731.150.220%20Bebauungsplan%20220%20-%20Basel%20Grenzacherstrasse-Peter%E2%80%A6%20%28Roche%20Nordareal%2C%20BP%20220%29.md) | Bebauungsplan 220: Basel Grenzacherstrasse / Peter Rot-Strasse / Wettsteinallee / Beuggenweg (Roche Nordareal) | BP 220 | 2016-07-24 | 2016-07-24 |
+| [731.150.222](731.150.222%20Bebauungsplan%20222%20-%20Basel%20Bereich%E2%80%A6%20%28Bethesda-Areal%2C%20BP%20222%29.md) | Bebauungsplan 222: Basel Bereich Scherkesselweg / Neusatzsteg / Neusatzweglein / Hardrain (Bethesda-Areal) | BP 222 | 2017-08-24 | 2017-08-24 |
 | [731.150.097.a](731.150.097.a%20Bebauungsplan%2097a%20-%20Basel%20Wittlingerstrasse-Rankstrasse-Allmendstrasse-Bahndamm%E2%80%A6%20%28BP%2097a%29.md) | Bebauungsplan 97a: Basel Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse / Hersbergerweg / Zeglingerweg / Ormalingerstrasse / Hirzbrunnen-Promenade | BP 97a | 1990-08-30 | 1990-08-30 |
 | [731.150.098.a](731.150.098.a%20Bebauungsplan%2098a%20-%20Basel%20Stadttheater%20Basel-Theaterstrasse%20%28BP%2098a%29.md) | Bebauungsplan 98a: Basel Stadttheater Basel / Theaterstrasse | BP 98a | 1990-08-30 | 1990-08-30 |
 | [731.150.214.A](731.150.214.A%20Bebauungsplan%20214.A%20-%20Basel%20Nauenstrasse-Gartenstrasse-Heumattstrasse%20%28Areal%20BIZ%2C%20BP%20214.A%29.md) | Bebauungsplan 214.A: Basel Nauenstrasse / Gartenstrasse / Heumattstrasse (Areal BIZ) | BP 214.A | 2015-04-26 | 2015-04-26 |
