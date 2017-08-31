@@ -4,7 +4,7 @@ nr: "35"
 title: "Geschäftsordnung des Regierungsrates"
 short: "GORR"
 link: "https://srl.lu.ch/app/de/texts_of_law/35"
-version_date: "2014-10-01"
+version_date: "2017-09-01"
 type: "Anderes"
 adopted: "2014-08-26"
 in_force_since: "2005-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GORR)
 
-vom 26.08.2014 (Stand 01.10.2014)
+vom 26.08.2014 (Stand 01.09.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -61,6 +61,12 @@ beschliesst:
 
 <sup>1</sup> Jedes Mitglied des Regierungsrates vertritt die Geschäfte aus dem Aufgabenbereich seines Departementes, der Staatsschreiber oder die Staatsschreiberin diejenigen aus dem Aufgabenbereich der Staatskanzlei.
 
+### § 4a Offenlegung der Interessenbindungen <a id="art-4a"></a>
+
+<sup>1</sup> Jedes Mitglied des Regierungsrates und der Staatsschreiber oder die Staatsschreiberin legt zu Beginn der Amtsdauer und bei Veränderungen die Interessenbindungen, die das Amt betreffen könnten, offen. Die Interessenbindungen werden im Internet veröffentlicht.
+
+<sup>2</sup> Bevor sie sich an Sitzungen zu einem Geschäft äussern, das ihre Interessen oder die Interessen Dritter, zu denen sie eine wesentliche persönliche, wirtschaftliche oder rechtliche Beziehung haben, unmittelbar berührt, legen sie ihre Interessenbindung offen.
+
 ### § 5 Stellvertretung, Ausstandsfolgen <a id="art-5"></a>
 
 <sup>1</sup> Ist ein Mitglied des Regierungsrates oder der Staatsschreiber oder die Staatsschreiberin verhindert oder im Ausstand, handelt der Stellvertreter oder die Stellvertreterin.
@@ -73,7 +79,7 @@ beschliesst:
 
 ### § 6 Überweisung von Eingaben <a id="art-6"></a>
 
-<sup>1</sup> Alle Eingaben an den Regierungsrat sowie Vernehmlassungen des Bundes werden von der Staatskanzlei dem zuständigen Departement oder der Staatskanzlei zur Antragstellung an den Regierungsrat oder zur direkten Erledigung überwiesen.
+<sup>1</sup> Alle Eingaben an den Regierungsrat werden von der Staatskanzlei dem zuständigen Departement oder der Staatskanzlei zur Antragstellung an den Regierungsrat oder zur direkten Erledigung überwiesen.
 
 <sup>2</sup> Eingaben, die für den Regierungsrat von besonderem Interesse sind oder zu deren Erledigung keine weiteren Abklärungen erforderlich sind, werden dem Regierungsrat an einer Sitzung eröffnet.
 
@@ -92,6 +98,8 @@ beschliesst:
 <sup>1</sup> Die Geschäfte, welche die Departemente und die Staatskanzlei dem Regierungsrat unterbreiten, setzen sich aus den Beschlussentwürfen und den Beratungsunterlagen zusammen.
 
 <sup>2</sup> Die Beschlussentwürfe gelten als Anträge des Departementes oder der Staatskanzlei an den Regierungsrat zur Geschäftserledigung. Sie sind in der Form abzufassen, in der sie vom Regierungsrat beschlossen werden sollen.
+
+<sup>3</sup> Über Ergebnisse von Mitberichtsverfahren ist der Regierungsrat bei der Antragstellung in Kenntnis zu setzen.
 
 ### § 9 Traktandenliste <a id="art-9"></a>
 
@@ -130,7 +138,7 @@ beschliesst:
 
 ### § 12 Reihenfolge der Geschäfte <a id="art-12"></a>
 
-<sup>1</sup> Zu Beginn der Sitzung des Regierungsrates findet ein Informations- und Meinungsaustausch über nicht traktandierte Themen statt. Weiter wird über Ordnungsanträge entschieden (Ergänzung der Traktandenliste, Verschiebung traktandierter Geschäfte, Beizug von Sachverständigen usw.).
+<sup>1</sup> Zu Beginn der Sitzung des Regierungsrates findet ein Informations- und Meinungsaustausch über nicht traktandierte Themen statt. Die Mitglieder und der Staatsschreiber oder die Staatsschreiberin orientieren insbesondere über bedeutende Geschäfte und wichtige Vorgänge in ihren Organisationseinheiten, in den Organisationen mit kantonaler Beteiligung und in interkantonalen Gremien sowie über wichtige Veranstaltungen und Medienauftritte. Weiter wird über Ordnungsanträge entschieden (Ergänzung der Traktandenliste, Verschiebung traktandierter Geschäfte, Beizug von Sachverständigen usw.).
 
 <sup>2</sup> Anschliessend werden die Geschäfte auf der Traktandenliste in der Reihenfolge A bis D behandelt. In dringenden Fällen kann der Regierungsrat Ausnahmen beschliessen.
 
@@ -202,7 +210,7 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat stellt im Einvernehmen mit der Redaktionskommission des Kantonsrates Richtlinien über die Gesetzestechnik auf.
 
-<sup>2</sup> Er erlässt Richtlinien über die Information der Öffentlichkeit durch den Regierungsrat und die kantonale Verwaltung.
+<sup>2</sup> …
 
 ### § 23 Weisungen der Staatskanzlei <a id="art-23"></a>
 
