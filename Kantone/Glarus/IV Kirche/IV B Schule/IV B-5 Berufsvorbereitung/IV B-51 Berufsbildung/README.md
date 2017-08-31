@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [IV B/51/1](IV%20B-51-1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Berufsbildung%20%28EG%20BBG%29.md) | Einführungsgesetz zum Bundesgesetz über die Berufsbildung | EG BBG | 2001-01-01 | 2011-01-01 |
+| [IV B/51/1](IV%20B-51-1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Berufsbildung%20%28EG%20BBG%29.md) | Einführungsgesetz zum Bundesgesetz über die Berufsbildung | EG BBG | 2001-01-01 | 2017-09-01 ([GL SBE 2017 18](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/267/pdf_file)) |
 | [IV B/51/2](IV%20B-51-2%20Verordnung%20%C3%BCber%20die%20Berufsbildung.md) | Verordnung über die Berufsbildung |  | 2008-01-01 | 2008-01-01 |
 | [IV B/51/3](IV%20B-51-3%20Verordnung%20%C3%BCber%20die%20Berufsfachschulen%20und%20den%20Vollzug%E2%80%A6%20%28Vollzugsverordnung%20Berufsbildung%29.md) | Verordnung über die Berufsfachschulen und den Vollzug in der Berufsbildung | Vollzugsverordnung Berufsbildung | 2008-01-01 | 2008-01-01 |
 | [IV B/51/4](IV%20B-51-4%20Schulordnung%20der%20gewerblich-industriellen%20Berufsfachschule%20Ziegelbr%C3%BCcke%20%28Schulordnung%20GIBGL%2C%20SoGIBGL%29.md) | Schulordnung der gewerblich-industriellen Berufsfachschule Ziegelbrücke | Schulordnung GIBGL, SoGIBGL | 2002-08-01 | 2014-08-01 ([GL SBE 2014 64](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/144/pdf_file)) |
