@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [212.11](212.11%20Verordnung%20%C3%BCber%20das%20Zivilstandswesen.md) | Verordnung über das Zivilstandswesen |  | 2003-07-01 | 2017-07-01 |
+| [212.11](212.11%20Verordnung%20%C3%BCber%20das%20Zivilstandswesen.md) | Verordnung über das Zivilstandswesen |  | 2003-07-01 | 2017-09-01 |
