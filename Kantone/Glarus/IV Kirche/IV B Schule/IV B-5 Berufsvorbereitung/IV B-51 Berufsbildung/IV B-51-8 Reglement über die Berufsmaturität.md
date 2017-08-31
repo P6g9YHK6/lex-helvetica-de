@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV B/51/8"
 title: "Reglement über die Berufsmaturität"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.51.8"
-version_date: "2015-09-01"
+version_date: "2017-09-01"
 type: "Reglement"
 adopted: "2015-03-09"
 in_force_since: "2000-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Reglement über die Berufsmaturität
 
-Vom 09.03.2015 (Stand 01.09.2015)
+Vom 09.03.2015 (Stand 01.09.2017)
 
 Die Berufsbildungskommission,
 
@@ -38,22 +38,26 @@ verordnet:
 
 <sup>2</sup> Prüfungsfrei in die Ausrichtung Technik, Architektur, Life Sciences eintreten kann, wer im Semesterzeugnis des zweiten Semesters der zweiten Klasse der Sekundarschule des Kantons Glarus in den Fächern Deutsch und Mathematik (zählt doppelt) einen Notendurchschnitt von mindestens 5,0 erreicht hat.
 
-<sup>3</sup> Prüfungsfrei in die BM2 der Ausrichtung Wirtschaft und Dienstleistungen eintreten kann:
+<sup>3</sup> Prüfungsfrei in die BM2 eintreten kann, wer über ein eidgenössisches Fähigkeitszeugnis (EFZ) in einer einschlägigen beruflichen Grundbildung verfügt und diese abgeschlossen hat mit einer Gesamtnote von:
 
-- a. wer gemäss eidgenössischem Fähigkeitszeugnis (EFZ) Kaufleute erweiterte Grundbildung (E-Profil) eine Gesamtnote von mindestens 4,5 erreicht hat;
-- b. wer gemäss eidgenössischem Fähigkeitszeugnis (EFZ) Detailhandelsfachleute oder Kaufleute B-Profil eine Gesamtnote von mindestens 4,8 erreicht hat und genügende Kenntnisse im Rechnungswesen sowie Französischkenntnisse auf Niveau B1 nachweisen kann.
+- a. 5,3 bei weniger als 1600 Lektionen schulische Grundbildung gemäss Bildungsverordnung;
+- b. 5,0 bei mindestens 1600 Lektionen schulische Grundbildung gemäss Bildungsverordnung.
+
+<sup>4</sup> Ein prüfungsfreier Eintritt ist in den gleichen Fällen zulässig, wenn im zweitletzten Semesterzeugnis der Berufsfachschule (ohne Sport) ein entsprechender Durchschnitt erreicht wurde.
+
+<sup>5</sup> Die Berufsbildungskommission erlässt eine Liste der einschlägigen beruflichen Grundbildungen.
 
 ## Art. 4 Gewichtung der Fächer der Aufnahmeprüfung <a id="art-4"></a>
 
 <sup>1</sup> Die Prüfungsfächer werden je nach Ausrichtung der Berufsmaturität wie folgt gewichtet:
 
-| Fächer | Technik, Architektur und Life Sciences | Wirtschaft und Dienstleitungen, Typ Wirtschaft (BM1) | Wirtschaft und Dienstleitungen, Typ Wirtschaft (BM2) |
-|---|---|---|---|
-| Mathematik | 2 | 2 |  |
-| Deutsch | 1 | 1 | 1 |
-| Französisch |  | 1 | 1 |
-| Englisch |  |  | 1 |
-| Wirtschaft und Gesellschaft |  |  | 1 |
+| Fächer | Technik, Architektur und Life Sciences | Natur, Landschaft und Lebensmittel | Gesundheit und Soziales | Wirtschaft und Dienstleistungen (nur BM1) | Wirtschaft und Dienstleistungen (nur BM2) |
+|---|---|---|---|---|---|
+| Mathematik | 2 | 2 | 2 | 2 |  |
+| Deutsch | 1 | 1 | 1 | 1 | 1 |
+| Französisch |  |  | 1 | 1 | 1 |
+| Englisch |  |  |  |  | 1 |
+| Wirtschaft |  |  |  |  | 1 |
 
 ## Art. 5 Zulassungsentscheid <a id="art-5"></a>
 
@@ -114,3 +118,17 @@ SBE 2015 05
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 09.03.2015 | 01.09.2015 | Erlass | Erstfassung | SBE 2015 05 |
+| 07.03.2017 | 01.09.2017 | Art. 3 Abs. 3 | geändert | SBE 2017 05 |
+| 07.03.2017 | 01.09.2017 | Art. 3 Abs. 3, a. | geändert | SBE 2017 05 |
+| 07.03.2017 | 01.09.2017 | Art. 3 Abs. 3, b. | geändert | SBE 2017 05 |
+| 07.03.2017 | 01.09.2017 | Art. 3 Abs. 4 | eingefügt | SBE 2017 05 |
+| 07.03.2017 | 01.09.2017 | Art. 3 Abs. 5 | eingefügt | SBE 2017 05 |
+| 07.03.2017 | 01.09.2017 | Art. 4 Abs. 1, Tabelle, "Natur, Landschaft und Lebensmittel" | umbenannt | SBE 2017 05 |
+| 07.03.2017 | 01.09.2017 | Art. 4 Abs. 1, Tabelle, "Mathematik" / "Gesundheit und Soziales" | geändert | SBE 2017 05 |
+| 07.03.2017 | 01.09.2017 | Art. 4 Abs. 1, Tabelle, "Gesundheit und Soziales" | umbenannt | SBE 2017 05 |
+| 07.03.2017 | 01.09.2017 | Art. 4 Abs. 1, Tabelle, "Wirtschaft und Dienstleistungen (nur BM1)" | eingefügt | SBE 2017 05 |
+| 07.03.2017 | 01.09.2017 | Art. 4 Abs. 1, Tabelle, "Wirtschaft und Dienstleistungen (nur BM2)" | eingefügt | SBE 2017 05 |
+| 07.03.2017 | 01.09.2017 | Art. 4 Abs. 1, Tabelle, "Französisch" / "Natur, Landschaft und Lebensmittel" | geändert | SBE 2017 05 |
+| 07.03.2017 | 01.09.2017 | Art. 4 Abs. 1, Tabelle, "Englisch" / "Gesundheit und Soziales" | geändert | SBE 2017 05 |
+| 07.03.2017 | 01.09.2017 | Art. 4 Abs. 1, Tabelle, "Wirtschaft" | umbenannt | SBE 2017 05 |
+| 07.03.2017 | 01.09.2017 | Art. 4 Abs. 1, Tabelle, "Wirtschaft" / "Gesundheit und Soziales" | geändert | SBE 2017 05 |
