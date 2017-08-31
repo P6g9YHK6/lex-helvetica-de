@@ -4,7 +4,7 @@ nr: "600a"
 title: "Verordnung zum Gesetz über die Steuerung der Finanzen und Leistungen"
 short: "FLV"
 link: "https://srl.lu.ch/app/de/texts_of_law/600a"
-version_date: "2017-01-01"
+version_date: "2017-09-01"
 type: "Verordnung"
 adopted: "2010-12-17"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FLV)
 
-vom 17.12.2010 (Stand 01.01.2017)
+vom 17.12.2010 (Stand 01.09.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -235,6 +235,8 @@ beschliesst:
 - c. Leistungsgruppen mit Globalbudget, Leistungen, Kosten, Zielen, Projekten und Indikatoren,
 - d. weitere Vorgaben.
 
+<sup>2</sup> Die Organisationseinheiten erstatten dem zuständigen Departement beziehungsweise dem Gericht oder der Staatskanzlei mindestens einmal jährlich Bericht über die Umsetzung des betrieblichen Leistungsauftrages.
+
 #### 2.5.3 Interne Verrechnungen
 
 ##### § 21 <a id="art-21"></a>
@@ -439,9 +441,9 @@ beschliesst:
 
 #### § 34 Form der Ausgabenbewilligung <a id="art-34"></a>
 
-<sup>1</sup> Die Ausgaben der Departemente und der Staatskanzlei werden durch Verfügung der zuständigen Stelle bewilligt.
+<sup>1</sup> Die Ausgaben der Departemente, der Staatskanzlei und der Dienststellen werden schriftlich durch die zuständige Stelle bewilligt.
 
-<sup>2</sup> In folgenden Fällen gilt die Unterzeichnung des Rechnungsbelegs durch die berechtigte Person als Ausgabenbewilligung:
+<sup>2</sup> In folgenden Fällen gilt die eigenhändige Unterzeichnung oder die elektronische Freigabe des Rechnungsbelegs durch die berechtigten Personen als Ausgabenbewilligung:
 
 - a. Ausgaben bis zum Betrag von 10 000 Franken,
 - b. Löhne und Sozialleistungen,
@@ -456,7 +458,7 @@ beschliesst:
 
 <sup>1</sup> Über die Bewilligung und die Verwendung einer Ausgabe kann gleichzeitig beschlossen werden.
 
-<sup>2</sup> Die Zuständigkeit für den Abschluss von Verträgen zur Umsetzung von Ausgabenbewilligungen richtet sich nach den Ausgabenkompetenzen für gebundene Ausgaben.
+<sup>2</sup> Die Zuständigkeit für den Abschluss von Verträgen zur Umsetzung von Ausgabenbewilligungen, insbesondere für die Vergabe von Aufträgen an Dritte, richtet sich nach den Ausgabenkompetenzen für gebundene Ausgaben.
 
 ### 3.3 Sonder- und Zusatzkredit
 
@@ -673,8 +675,8 @@ G 2010 371
 
 ## Anhänge
 
-- [Anhang 1: Liste der massgeblichen Rechnungslegungsnormen und der Abweichungen davon (§ 37 Abs. 3)](https://srl.lu.ch/api/annex_document_dictionaries/490)
-- [Anhang 2: Bestimmungen gemäss § 32 Absatz 1c](https://srl.lu.ch/api/annex_document_dictionaries/491)
+- [Anhang 1: Liste der massgeblichen Rechnungslegungsnormen und der Abweichungen davon (§ 37 Abs. 3)](https://srl.lu.ch/api/annex_document_dictionaries/1026)
+- [Anhang 2: Bestimmungen gemäss § 32 Absatz 1c](https://srl.lu.ch/api/annex_document_dictionaries/1027)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -707,3 +709,7 @@ G 2010 371
 | 15.12.2015 | 31.12.2015 | § 52 Abs. 2, b<sup>bis</sup>. | eingefügt | G 2015 369 |
 | 15.12.2015 | 31.12.2015 | § 52 Abs. 3 | eingefügt | G 2015 369 |
 | 27.09.2016 | 01.01.2017 | § 32 Abs. 2, a. | geändert | G 2016-46 |
+| 04.07.2017 | 01.09.2017 | § 20 Abs. 2 | eingefügt | G 2017-086 |
+| 04.07.2017 | 01.09.2017 | § 34 Abs. 1 | geändert | G 2017-086 |
+| 04.07.2017 | 01.09.2017 | § 34 Abs. 2 | geändert | G 2017-086 |
+| 04.07.2017 | 01.09.2017 | § 35 Abs. 2 | geändert | G 2017-086 |
