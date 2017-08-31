@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV B/51/2"
 title: "Verordnung über die Berufsbildung"
 link: "https://www.lexfind.ch/fe/de/tol/7512"
-version_date: "2008-01-01"
+version_date: "2017-09-01"
 type: "Dekret"
 in_force_since: "2008-01-01"
 source_format: "pdf"
@@ -13,39 +13,25 @@ source_format: "pdf"
 
 ## Verordnung über die Berufsbildung
 
-Vom 20. Juni 2007 (Stand 1. Januar 2008)
+Vom 20. Juni 2007 (Stand 1. September 2017)
 
 (Erlassen vom Landrat am 20. Juni 2007)
 
 ### Art.
 
-1 Angebot der Berufsfachschulen
-
-<sup>1</sup> Die Glarner Berufsfachschulen bieten schulische Grundbildung an und führen Berufsmaturitätsschulen, soweit dafür ein ausreichendes Bedürfnis besteht.
-
-<sup>2</sup> Sie führen ebenso Angebote für die berufsorientierte Weiterbildung, sofern dafür ein ausreichendes Bedürfnis besteht.
+1 * ……
 
 ### Art.
 
-2 Trägerschaft kaufmännische Berufsfachschule
-
-<sup>1</sup> Die Führung der kaufmännischen Berufsfachschule wird an den Kaufmännischen Verband übertragen. Der Kaufmännische Verband erlässt eine Schulordnung[^art-1], die der Genehmigung durch den Regierungsrat bedarf.
-
-[^art-1]: GS IV B/51/5
+2 * ……
 
 ### Art.
 
-3 Angebot der Pflegeschule
-
-<sup>1</sup> Die Pflegeschule bildet als Lehrbetrieb Fachangestellte Gesundheit (FAGE) aus und führt als höhere Fachschule einen Diplomlehrgang.
+3 * ……
 
 ### Art.
 
-4 Brückenangebot
-
-<sup>1</sup> Der Kanton führt im Rahmen des Freiwilligen Schulischen Zusatzangebots nach Bildungsgesetz ein Brückenangebot gemäss Artikel 3 Einführungsgesetz zum Bundesgesetz über die Berufsbildung (EG BBG)[^art-2].
-
-[^art-2]: GS IV B/51/1 SBE X/5 338
+4 * ……
 
 ### Art.
 
@@ -61,22 +47,13 @@ Vom 20. Juni 2007 (Stand 1. Januar 2008)
 
 <sup>1</sup> Ein volles Pensum für Lehrpersonen an den Berufsfachschulen beträgt im Jahresdurchschnitt 26 Unterrichtslektionen pro Woche.
 
-## IV B/51/2
+<sup>2</sup> …… *
 
-<sup>2</sup> Besoldung und Rechtsstellung der Lehrpersonen richten sich nach dem Bildungsgesetz[^iv_b_51_2-1] und der Verordnung über die Besoldung[^iv_b_51_2-2], bei den weiteren Angestellten nach dem kantonalen Personalrecht.
-
-<sup>3</sup> Vorbehalten bleiben abweichende Regelungen des Regierungsrates, namentlich für Schulen mit privater Trägerschaft und falls die betrieblichen Besonderheiten einer Schule dies erfordern.
-
-[^iv_b_51_2-1]: GS IV B/1/3
-[^iv_b_51_2-2]: GS II C/1/1, Lohnverordnung
+<sup>3</sup> …… *
 
 ### Art.
 
-7 Berufsbildungskommission
-
-<sup>1</sup> Die kantonale Berufsbildungskommission amtet als Prüfungskommission für die Lehrabschluss- und Berufsmaturitätsprüfungen. Der Regierungsrat kann ihr weitere Aufgaben zuweisen.
-
-<sup>2</sup> Die Kommission wird aus Delegierten der Berufsfachschulen sowie der kantonalen Amtsstelle gebildet. Jede Aufsichtskommission bestimmt ein Mitglied aus dem Kreis der Organisationen der Arbeitswelt und eine Vertretung ihrer Schulleitung. Der Regierungsrat regelt das Weitere.
+7 * ……
 
 ### Art.
 
@@ -85,3 +62,38 @@ Vom 20. Juni 2007 (Stand 1. Januar 2008)
 <sup>1</sup> Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
 <sup>2</sup> Mit Inkrafttreten der Verordnung des Regierungsrates gemäss Artikel 6 Absatz 1 EG BBG wird die Schulordnung der Kantonalen Gewerblichen Berufsschule Ziegelbrücke vom 6. März 2002 aufgehoben.
+
+## IV B/51/2
+
+Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 28.06.2017 | 01.09.2017 | Art. 1 | aufgehoben | SBE 2017 19 |
+| 28.06.2017 | 01.09.2017 | Art. 2 | aufgehoben | SBE 2017 19 |
+| 28.06.2017 | 01.09.2017 | Art. 3 | aufgehoben | SBE 2017 19 |
+| 28.06.2017 | 01.09.2017 | Art. 4 | aufgehoben | SBE 2017 19 |
+| 28.06.2017 | 01.09.2017 | Art. 6 Abs. 2 | aufgehoben | SBE 2017 19 |
+| 28.06.2017 | 01.09.2017 | Art. 6 Abs. 3 | aufgehoben | SBE 2017 19 |
+| 28.06.2017 | 01.09.2017 | Art. 7 | aufgehoben | SBE 2017 19 |
+
+## IV B/51/2
+
+Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+
+### Art. 1 <sup>28.06.2017</sup> <sup>01.09.2017</sup> <sup>aufgehoben</sup> <sup>SBE 2017 19</sup> <a id="art-1"></a>
+
+### Art. 2 <sup>28.06.2017</sup> <sup>01.09.2017</sup> <sup>aufgehoben</sup> <sup>SBE 2017 19</sup> <a id="art-2"></a>
+
+### Art. 3 <sup>28.06.2017</sup> <sup>01.09.2017</sup> <sup>aufgehoben</sup> <sup>SBE 2017 19</sup> <a id="art-3"></a>
+
+### Art. 4 <sup>28.06.2017</sup> <sup>01.09.2017</sup> <sup>aufgehoben</sup> <sup>SBE 2017 19</sup> <a id="art-4"></a>
+
+| Art. 6 Abs. 2 | 28.06.2017 | 01.09.2017 | aufgehoben | SBE 2017 19 |
+|---|---|---|---|---|
+| Art. 6 Abs. 3 | 28.06.2017 | 01.09.2017 | aufgehoben | SBE 2017 19 |
+
+### Art. 7 <sup>28.06.2017</sup> <sup>01.09.2017</sup> <sup>aufgehoben</sup> <sup>SBE 2017 19</sup> <a id="art-7"></a>
