@@ -2,8 +2,8 @@
 sr: "331"
 title: "Verordnung vom 29. September 2006 über das Strafregister (VOSTRA-Verordnung)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/694"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2006/694/20170301/de"
-version_date: "2017-03-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2006/694/20170901/de"
+version_date: "2017-09-01"
 type: "Verordnung des Bundesrates"
 adopted: "2006-09-29"
 in_force_since: "2007-01-01"
@@ -14,7 +14,7 @@ source_format: "pdf-a"
 
 ## (VOSTRA-Verordnung)
 
-vom 29. September 2006 (Stand am 1. März 2017)
+vom 29. September 2006 (Stand am 1. September 2017)
 
 Der Schweizerische Bundesrat,
 
@@ -396,21 +396,16 @@ Die Zivilstandsämter und Einwohnerkontrollen sind verpflichtet, den eintragungs
 - f. Führung der Meldestelle Geldwäscherei;
 - g. Verhängung und Aufhebung von Fernhaltemassnahmen gegenüber Ausländerinnen und Ausländern nach dem Bundesgesetz vom 26. März 1931[^art_21-5] über Aufenthalt und Niederlassung der Ausländer sowie Vorbereitung von Ausweisungsentscheiden gemäss Artikel 121 Absatz 2 der Bundesverfassung[^art_21-6];
 - h. Informationsvermittlung an das Europäische Polizeiamt Europol im Sinne von Artikel 355a StGB, sofern diese Daten von Europol für Zwecke gemäss den Buchstaben a und b benötigt werden;
-- i. …[^art_21-7]
+- i.[^art_21-7] …
 - j.[^art_21-8] Informationsvermittlung an ausländische SIRENE-Büros, sofern diese Daten zur Koordinierung und Durchführung von Fernhaltemassnahmen von Ausländerinnen und Ausländern benötigt werden.
 
 <sup>3</sup> Ferner können die für die Einbürgerung auf Stufe Kanton zuständigen kantonalen Behörden durch ein Abrufverfahren Einsicht nehmen in Daten über Urteile nach Artikel 366 Absätze 1, 2, 3 Buchstaben a, b und d und 3<sup>bis</sup> StGB sowie über hängige Strafverfahren, soweit dies für die Durchführung von Einbürgerungsverfahren nötig ist (Art. 367 Abs. 3 StGB).[^art_21-9]
 
-<sup>4</sup> Ausserdem kann der Nachrichtendienst des Bundes durch ein Abrufverfahren Einsicht in Daten über Urteile nach Artikel 366 Absätze 1, 2, 3 Buchstaben a, b und d und 3<sup>bis</sup> StGB sowie über hängige Strafverfahren nehmen, sofern dies zur Erfüllung folgender Aufgaben nötig ist (Art. 367 Abs. 3 StGB):[^art_21-10]
+<sup>4</sup> …[^art_21-10]
 
-- a. Verhütung von Straftaten nach Artikel 2 Absätze 1 und 2 BWIS, soweit sie in seinen Zuständigkeitsbereich fällt;
-- b. Informationsvermittlung an das Europäische Polizeiamt (Europol) im Sinne von Artikel 355a StGB, sofern diese Daten von Europol für Zwecke nach Buchstabe a benötigt werden;
-- c. Prüfung von Fernhaltemassnahmen gegenüber Ausländerinnen und Ausländern nach dem Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer sowie Vorbereitung von Ausweisungsentscheiden nach Artikel 121 Absatz 2 der Bundesverfassung;
-- d. Informationsvermittlung an ausländische Sicherheitsbehörden im Rahmen von Unbedenklichkeitsanfragen (Clearing-Anfragen); Daten, deren Weitergabe nicht im Interesse der betroffenen Person ist, können nur mit deren ausdrücklicher Zustimmung weitergegeben werden.[^art_21-11]
+<sup>5</sup> Die kantonalen Ausländerbehörden können durch ein Abrufverfahren Einsicht nehmen in Daten über Urteile nach Artikel 366 Absätze 1, 2, 3 Buchstaben a, b und d und 3<sup>bis</sup> StGB sowie über hängige Strafverfahren, soweit dies für Entscheide gemäss dem Ausländergesetz vom 16. Dezember 2005[^art_21-11], die anhand von Strafdaten getroffen werden müssen, nötig ist.[^art_21-12]
 
-<sup>5</sup> Die kantonalen Ausländerbehörden können durch ein Abrufverfahren Einsicht nehmen in Daten über Urteile nach Artikel 366 Absätze 1, 2, 3 Buchstaben a, b und d und 3<sup>bis</sup> StGB sowie über hängige Strafverfahren, soweit dies für Entscheide gemäss dem Ausländergesetz vom 16. Dezember 2005[^art_21-12], die anhand von Strafdaten getroffen werden müssen, nötig ist.[^art_21-13]
-
-<sup>6</sup> Behörden nach den Absätzen 2–5 können Urteile, die eine Landesverweisung aus der Schweiz enthalten, so lange einsehen, als die betroffene Person mit der Landesverweisung belegt ist. Dauert die Frist nach Artikel 369 Absätze 1–5 StGB länger, so ist sie für die Dauer der Einsichtsmöglichkeit massgebend.[^art_21-14]
+<sup>6</sup> Behörden nach den Absätzen 2–5 können Urteile, die eine Landesverweisung aus der Schweiz enthalten, so lange einsehen, als die betroffene Person mit der Landesverweisung belegt ist. Dauert die Frist nach Artikel 369 Absätze 1–5 StGB länger, so ist sie für die Dauer der Einsichtsmöglichkeit massgebend.[^art_21-13]
 
 [^art_21-1]: Fassung gemäss Ziff. I 10 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563). 
 [^art_21-2]: Fassung gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4461). 
@@ -421,11 +416,10 @@ Die Zivilstandsämter und Einwohnerkontrollen sind verpflichtet, den eintragungs
 [^art_21-7]: Aufgehoben durch Anhang Ziff. 13 der V vom 12. Dez. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 6305). 
 [^art_21-8]: Eingefügt durch Ziff. I 10 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563). 
 [^art_21-9]: Eingefügt durch Ziff. I der V vom 14. Dez. 2007 (AS 2008 51). Fassung gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4461). 
-[^art_21-10]: Fassung gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4461). 
-[^art_21-11]: Eingefügt durch Anhang Ziff. 13 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6305). 
-[^art_21-12]: SR 142.20 
+[^art_21-10]: Eingefügt durch Anhang Ziff. 13 der V vom 12. Dez. 2008 (AS 2008 6305). Aufgehoben durch Anhang 4 Ziff. II 4 der Nachrichtendienstverordnung vom 16. Aug. 2017, mit Wirkung seit 1. Sept. 2017 (AS 2017 4151). 
+[^art_21-11]: SR 142.20 
+[^art_21-12]: Eingefügt durch Ziff. I 10 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563). 
 [^art_21-13]: Eingefügt durch Ziff. I 10 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563). 
-[^art_21-14]: Eingefügt durch Ziff. I 10 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563). 
 
 ### Art. 22 Auszüge für Schweizer Behörden auf schriftliches Gesuch hin <a id="art-22"></a>
 
@@ -443,8 +437,9 @@ Bunddes  und der Kantone, die Strafentscheide gestützt auf Bundesrecht fällen:
 
 Rechtshilfe zuständige Stelle des  lieferungsverfahren; BJ:
 
-- d. die kantonalen und kommunalen  für die Verhängung und Aufhebung vor- Vormundschaftsbehörden[^art_22-2]: mundschaftlicher Massnahmen[^art_22-3];
-- e.[^art_22-4] die für den fürsorgerischen Frei- für die Verhängung und Aufhebung des heitsentzug zuständigen fürsorgerischen Freiheitsentzuges; kantonalen Behörden:
+d. die kantonalen und kommunalen  für die Verhängung und Aufhebung vor- Vormundschaftsbehörden[^art_22-2]: mundschaftlicher Massnahmen[^art_22-3];
+
+e.[^art_22-4] die für den fürsorgerischen Frei- für die Verhängung und Aufhebung des heitsentzug zuständigen fürsorgerischen Freiheitsentzuges; kantonalen Behörden:
 
 | f. | die für die Durchführung von | für zivile und militärische Sicherheits- |
 |---|---|---|
@@ -459,9 +454,11 @@ Behörden:
 
 Bundes und der Kantone:
 
-- h. …[^art_22-6]
-- i. die gemäss Artikel 22 Absatz 1  für die Risikobeurteilung von Personen, BWIS für den Personenschutz bei denen Anhaltspunkte bestehen, dass sie zuständige Stelle des Bundes: eine Gefahr für schützenswerte Personen im Sinne von Artikel 22 Absatz 1 BWIS darstellen könnten;
-- j.[^art_22-7] die Eidgenössische Revisions- für die Erteilung oder den Entzug von Zuaufsichtsbehörde: lassungen von Revisoren und Revisionsexperten sowie die Verhängung von Massnahmen gegenüber natürlichen Personen, die für staatlich beaufsichtigte Revisionsunternehmen tätig sind.
+h.[^art_22-6] …
+
+i. die gemäss Artikel 22 Absatz 1  für die Risikobeurteilung von Personen, BWIS für den Personenschutz bei denen Anhaltspunkte bestehen, dass sie zuständige Stelle des Bundes: eine Gefahr für schützenswerte Personen im Sinne von Artikel 22 Absatz 1 BWIS darstellen könnten;
+
+j.[^art_22-7] die Eidgenössische Revisions- für die Erteilung oder den Entzug von Zuaufsichtsbehörde: lassungen von Revisoren und Revisionsexperten sowie die Verhängung von Massnahmen gegenüber natürlichen Personen, die für staatlich beaufsichtigte Revisionsunternehmen tätig sind.
 
 <sup>1bis</sup> Die kantonale Behörde nach Artikel 316 Absatz 1<sup>bis</sup> des Zivilgesetzbuches[^art_22-8] kann zur Prüfung der Eignung künftiger Adoptiveltern nach Artikel 5 Absatz 6 der Adoptionsverordnung vom 29. Juni 2011[^art_22-9] Daten über Urteile nach Artikel 366 Absätze 1, 2, 3 Buchstaben a, b und d und 3<sup>bis</sup> StGB und über hängige Strafverfahren als Auszug aus VOSTRA einholen.[^art_22-10]
 
@@ -535,27 +532,46 @@ Zur Übernahme der Daten über die Landesverweisung in das Zentrale Migrationsin
 - 8. Bussenbetrag, -währung, Ersatzfreiheitsstrafe (Ziff. 4.14);
 - 9. Dauer der Probezeit (Ziff. 4.15);
 - 10. Art der Massnahme (Ziff. 4.16);
-- 11.[^art_25-3] beim Tätigkeitsverbot sowie Kontakt- und Rayonverbot: Inhalt gemäss Urteilsdispositiv, ohne Nennung des Namens derjenigen Person, zu welcher der Kontakt untersagt wird, Beginn (Datum), Dauer gemäss Urteilsdispositiv, Angaben zum Ruhen des Verbots (Datum des Antritts des Vollzugs, Datum des Austritts aus dem Vollzug), allfälliger Neubeginn des Fristenlaufs (Datum) und voraussichtliches Ende (Datum) des Verbots (Ziff. 4.17);
-- 12. Angabe, ob Weisung oder Bewährungshilfe (Ziff. 4.19);
-- 13. Nebenstrafen (Ziff. 4.20);
+
+11.[^art_25-3] beim Tätigkeitsverbot sowie Kontakt- und Rayonverbot: Inhalt gemäss Urteilsdispositiv, ohne Nennung des Namens derjenigen Person, zu welcher der Kontakt untersagt wird, Beginn (Datum), Dauer gemäss Urteilsdispositiv, Angaben zum Ruhen des Verbots (Datum des Antritts des Vollzugs, Datum des Austritts aus dem Vollzug), allfälliger Neubeginn des Fristenlaufs (Datum) und voraussichtliches Ende (Datum) des Verbots (Ziff. 4.17);
+
+<sup>12.</sup> Angabe, ob Weisung oder Bewährungshilfe (Ziff. 4.19);
+
+<sup>13.</sup> Nebenstrafen (Ziff. 4.20);
 
 13<sup>bis</sup>.[^art_25-4] bei der Landesverweisung: Dauer der Landesverweisung gemäss Urteilsdispositiv (Ziff. 4.22);
 
-- 14. Entscheiddatum (Ziff. 5.2);
-- 15. Entscheidbehörde (Ziff. 5.3);
-- 16. Entscheidtyp (Ziff. 5.4);
-- 17. Entlassungsdatum (Ziff. 5.5);
-- 18. Strafe vollzogen, nicht vollzogen (Ziff. 5.6);
-- 19. Massnahme (Aufhebung, Änderung oder neue Massnahme) (Ziff. 5.7);
-- 20. Dauer der verlängerten Probezeit (Ziff. 5.8); 21. Angabe, ob Weisung oder Bewährungshilfe (Ziff. 5.9);
-- 22. Verwarnung (Ziff. 5.10);
-- 23. Angabe, ob Widerruf oder kein Widerruf (Ziff. 5.11);
-- 24. Angabe, ob Rückversetzung oder keine Rückversetzung (Ziff. 5.12);
-- 25. Reststrafe (Ziff. 5.13);
-- 26. nachträglich bedingter Strafvollzug (Ziff. 5.14);
-- 27. Begnadigung und Amnestie (Ziff. 5.15);
-- 28.[^art_25-5] beim Tätigkeitsverbot sowie Kontakt- und Rayonverbot: Angaben gemäss Ziffer 11, Angaben des Referenzverbots, neuer Inhalt gemäss Entscheiddispositiv, ohne Nennung des Namens derjenigen Person, zu welcher der Kontakt untersagt wird, Angaben zur neuen Dauer, Datum der Wirksamkeit der Änderung, Aufhebungsdatum, Angaben zu Begleitmassnahmen (Ziff. 5.16);
-- 29.[^art_25-6] bei der Landesverweisung die folgenden nachträglich erhobenen Vollzugsdaten: das effektive Ausreisedatum oder, sofern dieses Datum nicht bekannt ist, das von der Vollzugsbehörde festgelegte Ausreisedatum sowie die Angabe des Ausreisegrundes: Ausschaffung, Auslieferung, Überstellung zum Zwecke des Sanktionsvollzugs im Ausland, freiwillige Ausreise (Ziff. 5.17).
+<sup>14.</sup> Entscheiddatum (Ziff. 5.2);
+
+<sup>15.</sup> Entscheidbehörde (Ziff. 5.3);
+
+<sup>16.</sup> Entscheidtyp (Ziff. 5.4);
+
+<sup>17.</sup> Entlassungsdatum (Ziff. 5.5);
+
+<sup>18.</sup> Strafe vollzogen, nicht vollzogen (Ziff. 5.6);
+
+<sup>19.</sup> Massnahme (Aufhebung, Änderung oder neue Massnahme) (Ziff. 5.7);
+
+<sup>20.</sup> Dauer der verlängerten Probezeit (Ziff. 5.8);
+
+<sup>21.</sup> Angabe, ob Weisung oder Bewährungshilfe (Ziff. 5.9);
+
+<sup>22.</sup> Verwarnung (Ziff. 5.10);
+
+<sup>23.</sup> Angabe, ob Widerruf oder kein Widerruf (Ziff. 5.11);
+
+<sup>24.</sup> Angabe, ob Rückversetzung oder keine Rückversetzung (Ziff. 5.12);
+
+<sup>25.</sup> Reststrafe (Ziff. 5.13);
+
+<sup>26.</sup> nachträglich bedingter Strafvollzug (Ziff. 5.14);
+
+<sup>27.</sup> Begnadigung und Amnestie (Ziff. 5.15);
+
+28.[^art_25-5] beim Tätigkeitsverbot sowie Kontakt- und Rayonverbot: Angaben gemäss Ziffer 11, Angaben des Referenzverbots, neuer Inhalt gemäss Entscheiddispositiv, ohne Nennung des Namens derjenigen Person, zu welcher der Kontakt untersagt wird, Angaben zur neuen Dauer, Datum der Wirksamkeit der Änderung, Aufhebungsdatum, Angaben zu Begleitmassnahmen (Ziff. 5.16);
+
+29.[^art_25-6] bei der Landesverweisung die folgenden nachträglich erhobenen Vollzugsdaten: das effektive Ausreisedatum oder, sofern dieses Datum nicht bekannt ist, das von der Vollzugsbehörde festgelegte Ausreisedatum sowie die Angabe des Ausreisegrundes: Ausschaffung, Auslieferung, Überstellung zum Zwecke des Sanktionsvollzugs im Ausland, freiwillige Ausreise (Ziff. 5.17).
 
 <sup>3</sup> Enthält das Strafregister kein Urteil oder keines, das gemäss Artikel 371 StGB im Privatauszug erscheinen müsste, so enthält der Auszug die Aussage: «Ist im Strafregister nicht verzeichnet».
 
@@ -727,7 +743,7 @@ Jede Datenbearbeitung in VOSTRA wird protokolliert.
 
 Die Bearbeitung von Personendaten aus VOSTRA zu Zwecken der Forschung, Planung und Statistik richtet sich nach Artikel 22 DSG[^art_32-1].
 
-[^art_32-1]: SR 235.1
+[^art_32-1]: SR 235.1 
 
 ### Art. 33 Datenbekanntgabe <a id="art-33"></a>
 
@@ -1766,6 +1782,6 @@ Datum des Ersuchens –
 
 Behörde
 
-<sup>105</sup> Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikatonsverodnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Die Anpassung wurde im ganzen Erlass berücksichtigt. 
+<sup>104</sup> Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikatonsverodnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Die Anpassung wurde im ganzen Erlass berücksichtigt. 
 
-<sup>108</sup> Seit Inkrafttreten des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht; AS 2011 725) am 1. Jan. 2013: ist diese Spalte gegenstandslos. 
+<sup>107</sup> Seit Inkrafttreten des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht; AS 2011 725) am 1. Jan. 2013: ist diese Spalte gegenstandslos. 
