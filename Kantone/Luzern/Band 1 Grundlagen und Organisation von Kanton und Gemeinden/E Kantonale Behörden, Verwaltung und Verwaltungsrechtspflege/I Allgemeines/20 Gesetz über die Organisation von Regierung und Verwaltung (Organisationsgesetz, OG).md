@@ -4,7 +4,7 @@ nr: "20"
 title: "Gesetz über die Organisation von Regierung und Verwaltung"
 short: "Organisationsgesetz, OG"
 link: "https://srl.lu.ch/app/de/texts_of_law/20"
-version_date: "2015-06-01"
+version_date: "2017-09-01"
 type: "Gesetz"
 adopted: "1995-03-13"
 in_force_since: "2003-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Organisationsgesetz, OG)
 
-vom 13.03.1995 (Stand 01.06.2015)
+vom 13.03.1995 (Stand 01.09.2017)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -121,7 +121,7 @@ beschliesst:
 
 <sup>1</sup> Die Staatskanzlei ist die allgemeine Stabsstelle des Regierungsrates.
 
-<sup>2</sup> Sie unterstützt den Regierungsrat namentlich bei der Leitung und Begleitung der Verwaltung und bei der Koordination der Aufgabenerfüllung durch die Departemente.
+<sup>2</sup> Sie unterstützt den Regierungsrat namentlich bei der Führung der Verwaltung und bei der Koordination der Aufgabenerfüllung durch die Departemente.
 
 <sup>3</sup> Sie informiert die Öffentlichkeit nach den Weisungen des Regierungsrates.
 
@@ -190,14 +190,40 @@ beschliesst:
 - e. im Rahmen der gesetzlichen Zuständigkeiten bei der Verwaltungsrechtspflege mitzuwirken,
 - f. im Rahmen des gesetzlichen Auftrags weitere Dienstleistungen zu erbringen.
 
-#### § 21 Grundsätze des Verwaltungshandelns <a id="art-21"></a>
+#### § 21 Grundsätze der Aufgabenerfüllung <a id="art-21"></a>
 
-<sup>1</sup> Das Handeln der Verwaltung muss
+<sup>1</sup> Die Verwaltung handelt rechtmässig und richtet ihr Handeln auf die Erfüllung der gesetzlichen Ziele und der Leistungsaufträge aus. Sie verwendet die öffentlichen Mittel wirtschaftlich und wirksam.
 
-- a. rechtmässig sein,
-- b. auf die Erfüllung der gesetzlichen Ziele und der Leistungsaufträge ausgerichtet sein,
-- c. auf möglichst wirtschaftliche, zeitgerechte, initiative und umweltverträgliche Leistungserbringung ausgerichtet sein,
-- d. den Bedürfnissen der Bevölkerung genügen.
+- a. …
+- b. …
+- c. …
+- d. …
+
+<sup>2</sup> Sie wahrt in ihrer Tätigkeit das öffentliche Interesse und trägt den Auswirkungen auf Gesellschaft, Wirtschaft und Umwelt Rechnung. Sie wägt die wesentlichen Interessen ab und berücksichtigt schutzwürdige private Interessen.
+
+<sup>3</sup> Sie erbringt ihre Leistungen in hoher Qualität und stellt Begründung und Nachvollziehbarkeit ihres Handelns sicher.
+
+<sup>4</sup> Sie informiert die Öffentlichkeit sachlich und rechtzeitig über ihre Ziele, ihre Tätigkeit und ihre Organisation sowie über Angelegenheiten von allgemeinem Interesse.
+
+<sup>5</sup> Sie ermöglicht der Öffentlichkeit die Mitwirkung bei wichtigen Rechtsetzungsvorhaben und Vorhaben von allgemeiner Tragweite mittels Vernehmlassungsverfahren. Der Regierungsrat regelt das Nähere durch Verordnung.
+
+#### § 21a Grundsätze der Verwaltungsführung <a id="art-21a"></a>
+
+<sup>1</sup> Der Regierungsrat und seine Mitglieder führen die Verwaltung, indem sie
+
+- a. die bedeutenden Entwicklungen und Risiken beurteilen und die politischen Schwerpunkte setzen,
+- b. im Rahmen der Rechtsordnung die wesentlichen Ziele und Mittel der Verwaltung festlegen und Prioritäten setzen,
+- c. für eine zweckmässige Delegation von Aufgaben, Kompetenzen und Verantwortlichkeiten sorgen,
+- d. die regelmässige Überprüfung der Leistungsaufträge und der Leistungserbringung der Verwaltung sicherstellen.
+
+<sup>2</sup> Sie regeln Geschäftsprozesse und Organisation, passen sie veränderten Verhältnissen an und setzen geeignete Führungsinstrumente ein.
+
+<sup>3</sup> Sie stellen ein systematisches, insbesondere auf die festgelegten Ziele und die Risiken der Verwaltungstätigkeit ausgerichtetes Controlling sicher.
+
+<sup>4</sup> Das Weitere regeln das Gesetz über die Steuerung der Finanzen und Leistungen (FLG) vom 13. September 2010[^art_21a-1] und das Personalgesetz vom 26. Juni 2001[^art_21a-2].
+
+[^art_21a-1]: SRL Nr. [600](https://srl.lu.ch/data/600/de)
+[^art_21a-2]: SRL Nr. [51](https://srl.lu.ch/data/51/de)
 
 ### 2.2 Verwaltungsorganisation
 
@@ -223,17 +249,27 @@ beschliesst:
 
 <sup>2</sup> Die Zuweisung hat so zu erfolgen, dass die Sachzusammenhänge soweit möglich gewahrt bleiben, die Arbeitsabläufe erleichtert und die Aufgaben möglichst gleichmässig auf die Departemente verteilt werden.
 
+#### § 24a Unterschriftsberechtigung <a id="art-24a"></a>
+
+<sup>1</sup> Der Regierungsrat regelt die Unterschriftsberechtigung durch Verordnung.
+
+<sup>2</sup> Kollektivunterschrift ist erforderlich für Ausgabenbewilligungen und für Verträge. Der Regierungsrat kann Ausnahmen vorsehen.
+
+<sup>3</sup> Einzeln unterschriftsberechtigt sind die Departementsvorsteher und -vorsteherinnen sowie der Staatsschreiber oder die Staatsschreiberin.
+
 #### § 25 Aufsicht <a id="art-25"></a>
 
-<sup>1</sup> Die unmittelbare Aufsicht über die Verwaltungsorgane ist Sache des vorgesetzten Organs.
+<sup>1</sup> Die unmittelbare Aufsicht ist Sache des vorgesetzten Organs.
 
-<sup>2</sup> Der Regierungsrat übt die Oberaufsicht über die gesamte Verwaltung aus.
+<sup>2</sup> Der Regierungsrat übt die mittelbare Aufsicht über die gesamte Verwaltung aus. Er kann von seinen Mitgliedern jederzeit Auskünfte verlangen und Abklärungen und weitere Massnahmen veranlassen, um die Funktionsfähigkeit der Verwaltung sicherzustellen.
+
+<sup>3</sup> Der Departementsvorsteher oder die Departementsvorsteherin verfügt im Rahmen der Rechtsordnung über umfassende Weisungs- und Kontrollrechte gegenüber den Dienststellen des eigenen Departements.
 
 ### 2.3 Departemente
 
 #### § 26 Departementszuteilung <a id="art-26"></a>
 
-<sup>1</sup> Der Regierungsrat teilt jedem seiner Mitglieder die Leitung eines Departements zu und bezeichnet ein anderes Mitglied als Stellvertreter oder Stellvertreterin.
+<sup>1</sup> Der Regierungsrat teilt jedem seiner Mitglieder die Führung eines Departements zu und bezeichnet ein anderes Mitglied als Stellvertreter oder Stellvertreterin.
 
 <sup>2</sup> Die Departementszuteilung ist zu veröffentlichen.
 
@@ -245,26 +281,30 @@ beschliesst:
 
 #### § 28 Departementsvorsteher, Departementsvorsteherin <a id="art-28"></a>
 
-<sup>1</sup> Der Departementsvorsteher oder die Departementsvorsteherin leitet das Departement nach den Grundsätzen gemäss § 21 des Gesetzes und im Rahmen der vom Regierungsrat vorgegebenen Ziele. Er oder sie informiert den Regierungsrat über alle wichtigen Vorgänge im Departement.
+<sup>1</sup> Der Departementsvorsteher oder die Departementsvorsteherin führt das Departement im Rahmen der vom Regierungsrat vorgegebenen Ziele und nach den Grundsätzen der §§ 21 und 21a.
 
-<sup>2</sup> Der Departementsvorsteher oder die Departementsvorsteherin ist insbesondere für folgende Bereiche verantwortlich:
+<sup>2</sup> Er oder sie ist insbesondere verantwortlich für
 
-- a. die Kontrolle und Begleitung der Verwaltungseinheiten des Departements,
-- b. die Vorbereitung der Regierungsgeschäfte,
-- c. den Vollzug der Regierungsratsbeschlüsse, entweder selber oder durch die Verwaltungseinheiten des Departements, soweit in der Rechtsordnung nichts anderes bestimmt ist,
-- d. eine zweckmässige Organisation des Departements.
+- a. die zweckmässige Organisation des Departements,
+- b. die unmittelbare Aufsicht über die Verwaltungseinheiten des Departements,
+- c. die Vorbereitung der Regierungsgeschäfte,
+- d. den Vollzug der Regierungsratsbeschlüsse, soweit in der Rechtsordnung nichts anderes bestimmt ist.
 
-<sup>3</sup> Entscheide und Kreisschreiben des Departements werden vom Departementsvorsteher oder der Departementsvorsteherin unterzeichnet. Die Unterschriftsberechtigung kann an den Departementssekretär oder die Departementssekretärin oder weitere Mitarbeiter und Mitarbeiterinnen delegiert werden. Für bestimmte Sachgebiete kann Kollektivunterschrift eingeräumt werden.
+<sup>3</sup> Er oder sie informiert den Regierungsrat rechtzeitig über
+
+- a. Ereignisse und Entwicklungen im Aufgabenbereich des Departements, die für den Kanton bedeutsam sein können,
+- b. Verhandlungen über wichtige Verträge und Verhandlungen in interkantonalen Gremien im Aufgabenbereich des Departements,
+- c. wichtige Vorgänge im Departement, insbesondere wenn sie Auswirkungen auf die gesamte Verwaltung haben können.
 
 #### § 29 Departementssekretär, Departementssekretärin <a id="art-29"></a>
 
-<sup>1</sup> Der Departementssekretär oder die Departementssekretärin ist Stabschef oder Stabschefin des Departements und in dieser Hinsicht vor allem zuständig für
+<sup>1</sup> Der Departementssekretär oder die Departementssekretärin ist Stabschef oder Stabschefin des Departements und sorgt in dieser Hinsicht vor allem für
 
 - a. die Planung und Koordination der Verwaltungstätigkeit,
-- b. die Durchsetzung der vom Departementsvorsteher oder der Departementsvorsteherin getroffenen Anordnungen,
-- c. die Führung des Personals und die Vorbereitung personeller Entscheidungen,
-- d. die Sicherstellung des Controllings im Departement,
-- e. den Informationsdienst des Departements.
+- b. die Unterstützung des Departementsvorstehers oder der Departementsvorsteherin in der Führung,
+- c. die Durchsetzung der vom Departementsvorsteher oder von der Departementsvorsteherin getroffenen Anordnungen,
+- d. …
+- e. die Organisation der Informationstätigkeit des Departements.
 
 #### § 30 Persönliche Mitarbeiter oder Mitarbeiterinnen <a id="art-30"></a>
 
@@ -274,7 +314,7 @@ beschliesst:
 
 #### § 31 Departementssekretariat <a id="art-31"></a>
 
-<sup>1</sup> Das Departementssekretariat ist die allgemeine Stabsstelle des Departements und steht unter der Leitung des Departementssekretärs oder der Departementssekretärin.
+<sup>1</sup> Das Departementssekretariat ist die allgemeine Stabsstelle des Departements und wird vom Departementssekretär oder von der Departementssekretärin geführt.
 
 <sup>2</sup> Es besorgt die allgemeinen Geschäfte des Departements und erfüllt weitere Sachaufgaben, die ihm durch die Rechtsordnung zugewiesen sind.
 
@@ -292,7 +332,7 @@ beschliesst:
 
 #### § 33 Stellung und Funktion <a id="art-33"></a>
 
-<sup>1</sup> Die Dienststellen sind die Strukturelemente der Departemente. Sie besorgen die Verwaltungsgeschäfte in ihrem Zuständigkeitsbereich selbständig und im eigenen Namen.
+<sup>1</sup> Die Dienststellen sind die Strukturelemente der Departemente. Sie besorgen die Verwaltungsgeschäfte in ihrem Zuständigkeitsbereich selbständig und im eigenen Namen. Vorbehalten bleiben besondere Weisungen.
 
 <sup>2</sup> Der Regierungsrat weist den Dienststellen durch Verordnung möglichst zusammenhängende Sachbereiche zu und legt ihre Aufgaben fest, soweit diese nicht bereits durch die Rechtsordnung bestimmt sind.
 
@@ -304,15 +344,23 @@ beschliesst:
 
 #### § 34 Gliederung <a id="art-34"></a>
 
-<sup>1</sup> Die Dienststellenleiter und -leiterinnen können ihre Dienststellen in Abteilungen gliedern.
+<sup>1</sup> Die Dienststellenleiter und -leiterinnen gliedern ihre Dienststellen mit Genehmigung des Departementsvorstehers oder der Departementsvorsteherin in Abteilungen.
 
-<sup>2</sup> Gleichzeitig mit der Gliederung sind die Aufgaben und Kompetenzen festzulegen.
+<sup>2</sup> Mit der Gliederung sind die Aufgaben und Kompetenzen der Abteilungen festzulegen.
 
 <sup>3</sup> Abteilungen sind unselbständig und besorgen die Verwaltungsgeschäfte in ihrem Zuständigkeitsbereich im Namen der Dienststelle.
 
+<sup>4</sup> Die Abteilungen können weiter unterteilt werden.
+
 #### § 35 Dienststellenleiter, Dienststellenleiterinnen <a id="art-35"></a>
 
-<sup>1</sup> Die Dienststellenleiter und -leiterinnen sind gegenüber ihren Vorgesetzten für die Erfüllung der ihren Dienststellen erteilten Leistungsaufträge verantwortlich.
+<sup>1</sup> Die Dienststellenleiter und -leiterinnen führen die Dienststellen nach den Grundsätzen der §§ 21 und 21a und im Rahmen der vom Departementsvorsteher oder von der Departementsvorsteherin vorgegebenen Ziele.
+
+<sup>2</sup> Sie sind gegenüber dem Departementsvorsteher oder der Departementsvorsteherin für die Erfüllung der Leistungsaufträge verantwortlich, die ihren Dienststellen erteilt worden sind.
+
+<sup>3</sup> Sie ernennen in Absprache mit dem Departementsvorsteher oder der Departementsvorsteherin einen Stellvertreter oder eine Stellvertreterin und die Abteilungsleiter und -leiterinnen. Vorbehalten bleiben besondere Regelungen.
+
+<sup>4</sup> Der Departementsvorsteher oder die Departementsvorsteherin ist rechtzeitig über alle wichtigen Vorgänge im Aufgabenbereich der Dienststelle zu informieren; § 28 Absatz 3 gilt sinngemäss.
 
 ### 2.5 Zusammenarbeit in der Verwaltung
 
@@ -497,7 +545,7 @@ beschliesst:
 
 ### § 69 Organisationsverordnung <a id="art-69"></a>
 
-<sup>1</sup> Der Regierungsrat regelt die Einzelheiten der Organisation, der Führung, der Beteiligung am Abschluss und der Kontrolle der kantonalen Verwaltung in einer Verordnung (Organisationsverordnung).
+<sup>1</sup> Der Regierungsrat regelt die Einzelheiten der Organisation, der Führung und der Kontrolle der Verwaltung sowie die Information der Öffentlichkeit und das Vernehmlassungsverfahren durch Verordnung.
 
 ### § 70 Neue Departementsbezeichnungen <a id="art-70"></a>
 
@@ -528,13 +576,9 @@ beschliesst:
 
 [^art_72-1]: G VIII 71 (SRL Nr. 20)
 
-### § 73 Wahlen der Strafverfolgungsbehörden <a id="art-73"></a>
+### § 73 … <a id="art-73"></a>
 
-<sup>1</sup> Die Strafverfolgungsbehörden werden erstmals auf Beginn der Amtsdauer 1997 bis 2000 nach den Bestimmungen dieses Gesetzes gewählt.
-
-### § 73a Übergangsbestimmung der Änderung vom 16. März 2015 <a id="art-73a"></a>
-
-<sup>1</sup> Der bei Inkrafttreten der Änderung vom 16. März 2015 amtierende Regierungspräsident oder die amtierende Regierungspräsidentin und der amtierende Vizepräsident oder die amtierende Vizepräsidentin können in Abweichung von § 7a Absatz 2 für die ganze Amtsdauer wiedergewählt werden.
+### § 73a … <a id="art-73a"></a>
 
 ### § 74 Inkrafttreten <a id="art-74"></a>
 
@@ -606,3 +650,48 @@ K 1995 739 | G 1995 263
 | 17.06.2013 | 01.07.2014 | § 44 | aufgehoben | G 2014 41 |
 | 16.03.2015 | 01.06.2015 | § 7a | eingefügt | G 2015 159 |
 | 16.03.2015 | 01.06.2015 | § 73a | eingefügt | G 2015 159 |
+| 15.05.2017 | 01.09.2017 | § 13 Abs. 2 | geändert | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 21 | Titel geändert | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 21 Abs. 1 | geändert | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 21 Abs. 1, a. | aufgehoben | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 21 Abs. 1, b. | aufgehoben | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 21 Abs. 1, c. | aufgehoben | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 21 Abs. 1, d. | aufgehoben | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 21 Abs. 2 | eingefügt | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 21 Abs. 3 | eingefügt | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 21 Abs. 4 | eingefügt | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 21 Abs. 5 | eingefügt | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 21a | eingefügt | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 24a | eingefügt | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 25 Abs. 1 | geändert | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 25 Abs. 2 | geändert | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 25 Abs. 3 | eingefügt | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 26 Abs. 1 | geändert | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 28 Abs. 1 | geändert | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 28 Abs. 2 | geändert | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 28 Abs. 2, a. | geändert | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 28 Abs. 2, b. | geändert | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 28 Abs. 2, c. | geändert | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 28 Abs. 2, d. | geändert | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 28 Abs. 3 | geändert | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 28 Abs. 3, a. | eingefügt | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 28 Abs. 3, b. | eingefügt | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 28 Abs. 3, c. | eingefügt | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 29 Abs. 1 | geändert | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 29 Abs. 1, b. | geändert | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 29 Abs. 1, c. | geändert | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 29 Abs. 1, d. | aufgehoben | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 29 Abs. 1, e. | geändert | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 31 Abs. 1 | geändert | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 33 Abs. 1 | geändert | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 34 Abs. 1 | geändert | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 34 Abs. 2 | geändert | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 34 Abs. 4 | eingefügt | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 35 Abs. 1 | geändert | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 35 Abs. 2 | eingefügt | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 35 Abs. 3 | eingefügt | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 35 Abs. 4 | eingefügt | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 50 Abs. 1 | geändert | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 69 Abs. 1 | geändert | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 73 | aufgehoben | G 2017-085 |
+| 15.05.2017 | 01.09.2017 | § 73a | aufgehoben | G 2017-085 |
