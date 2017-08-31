@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -21,5 +21,6 @@
 | [411.300](411.300%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Sonderschulung%20%28VGSS%29.md) | Verordnung zum Gesetz über die Sonderschulung | VGSS | 2001-06-01 | 2017-09-01 |
 | [411.35](411.35%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20im%20Bereich%20der%20Sonderp%C3%A4dagogik.md) | Interkantonale Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik |  | 2009-04-01 | 2009-04-01 |
 | [411.350](411.350%20Beschluss%20betreffend%20die%20provisorische%20Beschr%C3%A4nkung%20der%20Anerkennung%20durch%20die%20kantonale%20Dienststelle%E2%80%A6.md) | Beschluss betreffend die provisorische Beschränkung der Anerkennung durch die kantonale Dienststelle für die Jugend vom neuen Dienstleistungserbringern von pädagogisch-therapeutischen Massnahmen (Logopädie) zu Gunsten von Kindern und Jugendlichen von der Geburt an bis zum vollendetem 20. Lebensjahr |  | 2014-04-11 | 2014-04-11 |
+| [411.354](411.354%20Beschluss%20zur%20Definition%20der%20Liste%20der%20durch%20das%20Amt%20f%C3%BCr%20Sonderschulwesen%20anerkannten%20Fachstellen%E2%80%A6.md) | Beschluss zur Definition der Liste der durch das Amt für Sonderschulwesen anerkannten Fachstellen für das standardisierte Abklärungsverfahren im Rahmen der Zuteilung von Sonderschulmassnahmen |  | 2017-09-01 | 2017-09-01 |
 | [411.4](411.4%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20obligatorischen%20Schule%20%28HarmoS-Konkordat%29.md) | Interkantonale Vereinbarung über die Harmonisierung der obligatorischen Schule | HarmoS-Konkordat | 2008-10-01 | 2008-10-01 |
 | [411.5](411.5%20Westschweizer%20Schulvereinbarung.md) | Westschweizer Schulvereinbarung |  | 2008-10-01 | 2009-08-01 |
