@@ -3,8 +3,8 @@ sr: "361"
 title: "Bundesgesetz vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes (BPI)"
 short: "BPI"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/698"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/698/20161001/de"
-version_date: "2016-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/698/20170901/de"
+version_date: "2017-09-01"
 type: "Bundesgesetz"
 adopted: "2008-06-13"
 in_force_since: "2008-12-05"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (BPI)
 
-vom 13. Juni 2008 (Stand am 1. Oktober 2016)
+vom 13. Juni 2008 (Stand am 1. September 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -227,7 +227,13 @@ System internationale und interkantonale Polizeikooperation
 
 <sup>3</sup> Es enthält Daten über Personen, die fedpol gemeldet worden sind:
 
-- a. als Tatverdächtige, Geschädigte oder Auskunftspersonen im Rahmen kriminalpolizeilicher Ermittlungsverfahren in- oder ausländischer Strafverfolgungs- und Polizeibehörden oder im Rahmen einer Mitteilung von Behörden, die von Rechts wegen dazu befugt oder verpflichtet sind, fedpol zu informieren;
+- a. als Tatverdächtige, Geschädigte oder Auskunftspersonen im Rahmen krimi-
+
+| nalpolizeilicher | Ermittlungsverfahren | in- | oder | ausländischer | Straf- |
+|---|---|---|---|---|---|
+
+verfolgungs- und Polizeibehörden oder im Rahmen einer Mitteilung von Behörden, die von Rechts wegen dazu befugt oder verpflichtet sind, fedpol zu informieren;
+
 - b. im Zusammenhang mit polizeilichen Tätigkeiten zur Verhütung von Straftaten;
 - c. im Zusammenhang mit der Suche nach vermissten Personen und der Identifizierung von unbekannten Personen.
 
@@ -311,7 +317,8 @@ d<sup>bis</sup>.[^art_15-7] systematischer Abgleich der Daten des Passagier-Info
 - g. die Oberzolldirektion, zur Erfüllung der Aufgaben nach Absatz 1 Buchstaben a und g;
 - h. die Militärjustizbehörden, zur Erfüllung der Aufgaben nach Absatz 1 Buchstabe a;
 - i. die kantonalen Polizeibehörden, zur Erfüllung der Aufgaben nach Absatz 1;
-- j. weitere vom Bundesrat durch Verordnung bezeichnete kantonale Zivilbehörden, zur Erfüllung der Aufgaben nach Absatz 1 Buchstaben b, c, e, f, g und i.
+- j. weitere vom Bundesrat durch Verordnung bezeichnete kantonale Zivilbehörden, zur Erfüllung der Aufgaben nach Absatz 1 Buchstaben b, c, e, f, g und i;
+- k.[^art_15-14] der NDB zur Erfüllung der Aufgaben nach Absatz 1 Buchstabe j.
 
 <sup>4</sup> Folgende Behörden dürfen zur Erfüllung ihrer Aufgaben mittels Abrufverfahren Daten aus dem Informationssystem abrufen:
 
@@ -322,8 +329,9 @@ d<sup>bis</sup>.[^art_15-7] systematischer Abgleich der Daten des Passagier-Info
 - e. die Strassenverkehrsämter, soweit es um Fahrzeuge geht;
 - f. die Behörde, die nach Artikel 21 Absatz 1 BWIS mit der Durchführung von persönlichen Sicherheitsprüfungen betraut ist;
 - g. das Staatssekretariat für Wirtschaft und die kantonalen sowie kommunalen Migrations- und Arbeitsmarktbehörden, zwecks Abklärung, ob eine ausländische Staatsangehörige oder ein ausländischer Staatsangehöriger im Informationssystem verzeichnet ist;
-- h. die Behörden gemäss Artikel 4 des Ausweisgesetzes vom 22. Juni 2001[^art_15-14], zwecks Abklärung des Vorliegens allfälliger Gründe für die Verweigerung der Ausstellung eines Ausweises;
-- i.[^art_15-15] der NDB zur Feststellung des Aufenthaltsortes von Personen und des Standortes von Fahrzeugen nach Massgabe des BWIS;
+- h. die Behörden gemäss Artikel 4 des Ausweisgesetzes vom 22. Juni 2001[^art_15-15], zwecks Abklärung des Vorliegens allfälliger Gründe für die Verweigerung der Ausstellung eines Ausweises;
+- i.[^art_15-16] der NDB zur Feststellung des Aufenthaltsortes von Personen und des Standortes von Fahrzeugen nach Massgabe des Nachrichtendienstgesetzes vom
+- 25. September 2015[^art_15-17] (NDG);
 - j. weitere vom Bundesrat durch Verordnung bezeichnete Justiz- und Verwaltungsbehörden.
 
 <sup>5</sup> Das automatisierte Personen- und Sachfahndungssystem kann mit anderen Informationssystemen so verbunden werden, dass die Benutzenden des Systems nach Absatz 4 mit einer einzigen Abfrage andere Informationssysteme konsultieren können, sofern sie über die notwendigen Zugriffsberechtigungen verfügen.
@@ -341,8 +349,10 @@ d<sup>bis</sup>.[^art_15-7] systematischer Abgleich der Daten des Passagier-Info
 [^art_15-11]: SR 0.211.230.02 
 [^art_15-12]: SR 351.1 
 [^art_15-13]: Fassung gemäss Anhang Ziff. 3 des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), in Kraft seit 1. Okt. 2015 (AS 2015 3023; BBl 2013 2561). 
-[^art_15-14]: SR 143.1 
-[^art_15-15]: Fassung gemäss Ziff. I der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261). 
+[^art_15-14]: Eingefügt durch Anhang Ziff. II 7 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105). 
+[^art_15-15]: SR 143.1 
+[^art_15-16]: Fassung gemäss Anhang Ziff. II 7 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105). 
+[^art_15-17]: SR 121 
 
 ### Art. 16 <a id="art-16"></a>
 
@@ -383,9 +393,7 @@ Nationaler Teil des Schengener Informationssystems
 - a.[^art_16-7] fedpol, der NDB, die Bundesanwaltschaft, das BJ, die Polizei- und Strafverfolgungsbehörden der Kantone und die Zoll- und Grenzbehörden;
 - b. das SEM, die schweizerischen diplomatischen Vertretungen im Ausland und die Migrationsbehörden der Kantone und Gemeinden, soweit diese Behörden die Daten zur Kontrolle der Ausschreibungen nach Absatz 2 Buchstabe b benötigen;
 
-b<sup>bis</sup>.[^art_16-8] das SEM zur Erfüllung der Aufgaben nach Absatz 2 Buchstabe i;
-
-- c. die Strassenverkehrsämter der Kantone.
+b<sup>bis</sup>.[^art_16-8] das SEM zur Erfüllung der Aufgaben nach Absatz 2 Buchstabe i; c. die Strassenverkehrsämter der Kantone.
 
 <sup>6</sup> Der Zugriff auf Daten des N-SIS kann über eine gemeinsame Schnittstelle von anderen polizeilichen Informationssystemen aus erfolgen, soweit die Benutzenden die entsprechenden Berechtigungen haben.
 
@@ -404,7 +412,7 @@ b<sup>bis</sup>.[^art_16-8] das SEM zur Erfüllung der Aufgaben nach Absatz 2 Bu
 - 3. die nachträgliche Mitteilung nicht mit einem unverhältnismässigen Aufwand verbunden ist;
 - g. die Verantwortung der Organe des Bundes und der Kantone für den Datenschutz.
 
-<sup>9</sup> Hinsichtlich der Rechte nach Absatz 8 Buchstaben e und f bleiben Artikel 18 des BWIS[^art_16-10] und Artikel 8 vorbehalten.
+<sup>9</sup> Hinsichtlich der Rechte nach Absatz 8 Buchstaben e und f bleiben Artikel 8 dieses Gesetzes und die Artikel 63–66 NDG[^art_16-10] vorbehalten.[^art_16-11]
 
 [^art_16-1]: Fassung gemäss Anhang Ziff. 3 des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), in Kraft seit 1. Okt. 2015 (AS 2015 3023; BBl 2013 2561). 
 [^art_16-2]: Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (SR 0.362.31); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren (SR 0.362.33); Abk. vom 17. Dez. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstandes und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags (SR 0.362.32); Prot. vom 28. Febr. 2008 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (SR 0.362.311). 
@@ -415,7 +423,8 @@ b<sup>bis</sup>.[^art_16-8] das SEM zur Erfüllung der Aufgaben nach Absatz 2 Bu
 [^art_16-7]: Fassung gemäss Ziff. I der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261). 
 [^art_16-8]: Eingefügt durch Anhang Ziff. 3 des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), in Kraft seit 1. Okt. 2015 (AS 2015 3023; BBl 2013 2561). 
 [^art_16-9]: SR 142.51 
-[^art_16-10]: SR 120 
+[^art_16-10]: SR 121 
+[^art_16-11]: Fassung gemäss Anhang Ziff. II 7 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105). 
 
 ### Art. 17 <a id="art-17"></a>
 
@@ -452,8 +461,7 @@ Nationaler Polizeiindex
 
 j die militärische Sicherheit;
 
-- k. die Militärjustizbehörden;
-- l. die Behörde, die nach Artikel 21 Absatz 1 BWIS[^art_17-2] mit der Durchführung von Personensicherheitsprüfungen betraut ist.
+- k. die Militärjustizbehörden; l. die Behörde, die nach Artikel 21 Absatz 1 BWIS[^art_17-2] mit der Durchführung von Personensicherheitsprüfungen betraut ist.
 
 <sup>5</sup> Der Bundesrat ist ermächtigt, den Umfang des Zugriffs im Index für die Benutzenden nach Absatz 4 einzuschränken. Diese Einschränkung kann sowohl den Umfang der in Absatz 3 aufgeführten Daten wie auch die Systeme nach Absatz 1 betreffen.
 
@@ -527,6 +535,6 @@ Inkrafttreten
 
 Die folgenden Bundesgesetze werden wie folgt geändert: Anhang 2 (Art. 21)
 
-…<sup>56</sup>
+…<sup>59</sup>
 
-<sup>56</sup> Die Koordinationsbestimmungen können unter AS 2008 4989 konsultiert werden.
+<sup>59</sup> Die Koordinationsbestimmungen können unter AS 2008 4989 konsultiert werden.
