@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -18,10 +18,9 @@
 | [120.426](120.426%20Verordnung%20des%20EJPD%20%C3%BCber%20die%20Personensicherheitspr%C3%BCfungen%20%28PSPV-EJPD%29.md) | Verordnung des EJPD vom 26. Juni 2013 über die Personensicherheitsprüfungen (PSPV-EJPD) | PSPV-EJPD | 2013-09-01 | 2013-09-01 ([AS 2013 2633](https://fedlex.data.admin.ch/eli/oc/2013/531)) |
 | [120.427](120.427%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Personensicherheitspr%C3%BCfungen%20%28PSPV-EDI%29.md) | Verordnung des EDI vom 12. August 2013 über die Personensicherheitsprüfungen (PSPV-EDI) | PSPV-EDI | 2013-09-01 | 2013-09-01 ([AS 2013 2675](https://fedlex.data.admin.ch/eli/oc/2013/545)) |
 | [120.52](120.52%20Verordnung%20%C3%BCber%20verwaltungspolizeiliche%20Massnahmen%20des%20Bundesamtes%20f%C3%BCr%20Polizei%E2%80%A6%20%28VVMH%29.md) | Verordnung vom 4. Dezember 2009 über verwaltungspolizeiliche Massnahmen des Bundesamtes für Polizei und über das Informationssystem HOOGAN (VVMH) | VVMH | 2010-01-01 | 2013-02-01 ([AS 2013 1](https://fedlex.data.admin.ch/eli/oc/2013/1)) |
-| [120.6](120.6%20Verordnung%20%C3%BCber%20die%20finanziellen%20Leistungen%20an%20die%20Kantone%20zur%20Wahrung%E2%80%A6%20%28BWIS-Abgeltungsverordnung%29.md) | Verordnung vom 1. Dezember 1999 über die finanziellen Leistungen an die Kantone zur Wahrung der inneren Sicherheit (BWIS-Abgeltungsverordnung) |  | 2000-01-01 | 2010-01-01 ([AS 2009 6937](https://fedlex.data.admin.ch/eli/oc/2009/848)) |
-| [120.72](120.72%20Verordnung%20%C3%BCber%20das%20Sicherheitswesen%20in%20Bundesverantwortung%20%28VSB%29.md) | Verordnung vom 27. Juni 2001 über das Sicherheitswesen in Bundesverantwortung (VSB) | VSB | 2001-08-01 | 2014-08-01 ([AS 2014 2291](https://fedlex.data.admin.ch/eli/oc/2014/384)) |
+| [120.72](120.72%20Verordnung%20%C3%BCber%20das%20Sicherheitswesen%20in%20Bundesverantwortung%20%28VSB%29.md) | Verordnung vom 27. Juni 2001 über das Sicherheitswesen in Bundesverantwortung (VSB) | VSB | 2001-08-01 | 2017-09-01 ([AS 2017 4151](https://fedlex.data.admin.ch/eli/oc/2017/495)) |
 | [121](121%20Bundesgesetz%20%C3%BCber%20den%20Nachrichtendienst%20%28Nachrichtendienstgesetz%2C%20NDG%29.md) | Bundesgesetz vom 25. September 2015 über den Nachrichtendienst (Nachrichtendienstgesetz, NDG) | NDG | 2017-09-01 | 2017-09-01 ([AS 2017 4095](https://fedlex.data.admin.ch/eli/oc/2017/494)) |
-| [121.1](121.1%20Verordnung%20%C3%BCber%20den%20Nachrichtendienst%20des%20Bundes%20%28V-NDB%29.md) | Verordnung vom 4. Dezember 2009 über den Nachrichtendienst des Bundes (V-NDB) | V-NDB | 2010-01-01 | 2017-04-01 ([AS 2017 707](https://fedlex.data.admin.ch/eli/oc/2017/133)) |
+| [121.1](121.1%20Verordnung%20%C3%BCber%20den%20Nachrichtendienst%20%28Nachrichtendienstverordnung%2C%20NDV%29.md) | Verordnung vom 16. August 2017 über den Nachrichtendienst (Nachrichtendienstverordnung, NDV) | NDV | 2017-09-01 | 2017-09-01 ([AS 2017 4151](https://fedlex.data.admin.ch/eli/oc/2017/495)) |
 | [121.2](121.2%20Verordnung%20%C3%BCber%20die%20Informationssysteme%20des%20Nachrichtendienstes%20des%20Bundes%20%28ISV-NDB%29.md) | Verordnung vom 8. Oktober 2014 über die Informationssysteme des Nachrichtendienstes des Bundes (ISV-NDB) | ISV-NDB | 2014-11-01 | 2014-11-01 ([AS 2014 3231](https://fedlex.data.admin.ch/eli/oc/2014/554)) |
 | [121.22](121.22%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Datenfelder%20und%20die%20Zugriffsrechte%20in%20den%20Informationssystemen%20ISAS%E2%80%A6.md) | Verordnung des VBS vom 27. Juli 2015 über die Datenfelder und die Zugriffsrechte in den Informationssystemen ISAS und ISIS |  | 2015-09-01 | 2015-09-01 ([AS 2015 2685](https://fedlex.data.admin.ch/eli/oc/2015/504)) |
 | [122](122%20Bundesgesetz%20%C3%BCber%20das%20Verbot%20der%20Gruppierungen%20%C2%ABAl-Qa%C3%AFda%C2%BB%20und%20%C2%ABIslamischer%20Staat%C2%BB%20sowie%20verwandter%E2%80%A6.md) | Bundesgesetz vom 12. Dezember 2014 über das Verbot der Gruppierungen «Al-Qaïda» und «Islamischer Staat» sowie verwandter Organisationen |  | 2015-01-01 | 2015-01-01 ([AS 2014 4565](https://fedlex.data.admin.ch/eli/oc/2014/764)) |
