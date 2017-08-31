@@ -3,7 +3,7 @@ canton: "LU"
 nr: "409"
 title: "Verordnung über die Sonderschulung"
 link: "https://srl.lu.ch/app/de/texts_of_law/409"
-version_date: "2016-08-01"
+version_date: "2017-09-01"
 type: "Verordnung"
 adopted: "2007-12-11"
 in_force_since: "2005-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Sonderschulung
 
-vom 11.12.2007 (Stand 01.08.2016)
+vom 11.12.2007 (Stand 01.09.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -109,21 +109,15 @@ beschliesst:
 
 ### § 14a Präventive Massnahmen <a id="art-14a"></a>
 
-<sup>1</sup> Zur Vermeidung oder Aufschiebung einer Sonderschulung kann die Dienststelle Volksschulbildung präventive Massnahmen, wie zusätzliche Lektionen, Klassenhilfen oder Klassenassistenzen in Regelklassen, bewilligen.
+<sup>1</sup> Zur Vermeidung oder Aufschiebung einer Sonderschulung kann die Dienststelle Volksschulbildung präventive Massnahmen, wie zusätzliche Lektionen oder Klassenassistenzen in Regelklassen, bewilligen.
 
 ### § 15 Heilpädagogische Früherziehung <a id="art-15"></a>
 
 <sup>1</sup> Heilpädagogische Früherziehung dient der Frühförderung von Kindern mit einer bestehenden oder drohenden Behinderung von Geburt bis zum Eintritt in den Kindergarten beziehungsweise die Basisstufe. Zur Förderung und Unterstützung sinnesbehinderter Kinder bestehen spezialisierte Angebote.
 
-<sup>2</sup> Die Dienststelle Volksschulbildung ist zuständig für die heilpädagogische Früherziehung. Sie bearbeitet die auf kantonaler Ebene anfallenden Aufgaben.
+<sup>2</sup> …
 
-<sup>3</sup> Die heilpädagogischen Früherzieherinnen und -erzieher
-
-- a. klären Behinderungen und Entwicklungsverzögerungen von Kindern ab und führen heilpädagogische Frühförderung durch,
-- b. beraten Erziehungsberechtigte, schulische Bezugspersonen und andere Fachpersonen,
-- c. leisten Präventionsarbeit,
-- d. betreiben Öffentlichkeitsarbeit mit dem Ziel, eine bedarfsgerechte und chancengleiche heilpädagogische Förderung zu ermöglichen,
-- e. arbeiten mit den Schuldiensten der Gemeinden, mit den Kinderärztinnen und ‑ärzten, den Lehrpersonen und weiteren Fachpersonen zusammen.
+<sup>3</sup> …
 
 ## 3 Die Luzerner Sonderschulen
 
@@ -135,7 +129,7 @@ beschliesst:
 
 ### § 17 Sonderschule für Lernende mit einer Verhaltensbehinderung <a id="art-17"></a>
 
-<sup>1</sup> Für verhaltensbehinderte Lernende bestehen Sonderschulen in der Stiftung Schule und Wohnen Mariazell, Sursee, in der Stiftung Schul- und Wohnzentrum Schachen und in der Stiftung für sozialtherapeutische Arbeit Villa Erica, Nebikon.
+<sup>1</sup> Für verhaltensbehinderte Lernende bestehen Sonderschulen in der Stiftung Schule und Wohnen Mariazell, Sursee, in der Stiftung Schul- und Wohnzentrum, Malters, und in der Stiftung Villa Erica, Nebikon.
 
 <sup>2</sup> Weitere Sonderschulen für psychisch- und verhaltensbehinderte Lernende können bei Bedarf anerkannt werden.
 
@@ -149,7 +143,11 @@ beschliesst:
 
 <sup>3</sup> …
 
-<sup>4</sup> Körperbehinderte Lernende werden in der Sonderschule der Stiftung Rodtegg für Körperbehinderte in Luzern geschult.
+<sup>4</sup> Körperbehinderte Lernende werden in der Sonderschule der «Rodtegg Stiftung für Menschen mit körperlicher Behinderung», Luzern, geschult.
+
+### § 18a Fachstelle für Früherziehung und Sinnesbehinderungen <a id="art-18a"></a>
+
+<sup>1</sup> Die Fachstelle für Früherziehung und Sinnesbehinderungen bietet heilpädagogische Früherziehung und Beratung von Lernenden mit Sinnesbehinderungen an.
 
 ## 4 Abklärung
 
@@ -198,33 +196,37 @@ beschliesst:
 <sup>1</sup> Für die Klassenbildung wird je Lernende oder Lernenden maximal folgende Lektionenzahl zur Verfügung gestellt:
 
 - a. bei geistiger Behinderung, bei Schulbildungsfähigkeit
-  - 1. Kindergarten · 6,0
-  - 2. Basisstufe / Primarschule · 6,6
-  - 3. Sekundarschule · 7,7
+  - 1. Kindergarten · 5,7
+  - 2. Basisstufe / Primarschule · 6,3
+  - 3. Sekundarschule · 7,3
 - b. bei geistiger Behinderung, bei praktischer Bildungsfähigkeit
-  - 1. Kindergarten · 7,8
-  - 2. Basisstufe / Primarschule · 8,5
-  - 3. Sekundarschule · 10,2
-- c. bei geistiger Behinderung, bei schwerer mehrfacher Behinderung
-  - 1. Kindergarten · 12,8
-  - 2. Basisstufe / Primarschule · 13,5
-  - 3. Sekundarschule · 14,4
-- d. bei Körperbehinderung
-  - 1. Kindergarten · 7,6
-  - 2. Basisstufe / Primarschule · 8,3
+  - 1. Kindergarten · 7,4
+  - 2. Basisstufe / Primarschule · 8,1
   - 3. Sekundarschule · 9,7
+- c. bei geistiger Behinderung, bei schwerer mehrfacher Behinderung
+  - 1. Kindergarten · 12,2
+  - 2. Basisstufe / Primarschule · 12,8
+  - 3. Sekundarschule · 13,7
+- d. bei Körperbehinderung
+  - 1. Kindergarten · 7,2
+  - 2. Basisstufe / Primarschule · 9,0
+  - 3. Sekundarschule · 10,5
 - e. bei Sprachbehinderung
-  - 1. Basisstufe / Primarschule · 6,4
-  - 2. Sekundarschule · 8,0
+  - 1. Basisstufe / Primarschule · 6,1
+  - 2. Sekundarschule · 7,6
 - f. bei Verhaltensbehinderung
-  - 1. Basisstufe / Primarschule · 6,4
-  - 2. Sekundarschule · 7,8
+  - 1. Basisstufe / Primarschule · 6,1
+  - 2. Sekundarschule · 7,4
 
-<sup>2</sup> In den Lektionen gemäss Absatz 1 sind die Pensen der Fachlehrpersonen für zusätzliche unterrichtsbezogene, pädagogische und pädagogisch-therapeutische Massnahmen, die Pensen der Klassenassistenzen, der Praktikantinnen und Praktikanten sowie die Betreuung während des Mittagessens durch Lehrpersonen inbegriffen. Für die Lernenden, die während des Mittagessens nicht durch Lehrpersonen betreut werden, werden pro Lernende und Lernenden 5 Prozent der maximal zur Verfügung stehenden Lektionen abgezogen.
+<sup>2</sup> In den Lektionen gemäss Absatz 1 sind die Pensen der Fachlehrpersonen für zusätzliche unterrichtsbezogene, pädagogische und pädagogisch-therapeutische Massnahmen sowie die Pensen der Klassenassistenzen und der Praktikantinnen und Praktikanten inbegriffen.
 
 <sup>3</sup> Die Klassenlehrpersonen und die Fachlehrpersonen werden zu 100 Prozent, die Klassenassistenzen zu 50 Prozent und die Praktikantinnen und Praktikanten zu 25 Prozent gerechnet.
 
+<sup>3<sup>bis</sup></sup> Die Pensen der Tagesstrukturen werden separat berechnet.
+
 <sup>4</sup> Die zuständige Schulleitung kann für die einzelnen Klassen die Pensen unter der Bedingung reduzieren oder erhöhen, dass die Lehrpensen innerhalb der Institution im Durchschnitt eingehalten werden.
+
+<sup>4<sup>bis</sup></sup> Beim nachobligatorischen Überbrückungsangebot werden 10 Prozent der zur Verfügung stehenden Lektionen abgezogen.
 
 <sup>5</sup> Die Dienststelle Volksschulbildung kann für betreuungsintensive Lernende im Einzelfall zusätzliche Pensen bewilligen.
 
@@ -367,3 +369,28 @@ G 2007 506
 | 20.01.2015 | 01.08.2015 | § 25 Abs. 1 | geändert | G 2015 46 |
 | 24.05.2016 | 01.08.2016 | § 30 | Titel geändert | G 2016 83 |
 | 24.05.2016 | 01.08.2016 | § 30 Abs. 1 | geändert | G 2016 83 |
+| 22.08.2017 | 01.09.2017 | § 14a Abs. 1 | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 15 Abs. 2 | aufgehoben | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 15 Abs. 3 | aufgehoben | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 17 Abs. 1 | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 18 Abs. 4 | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 18a | eingefügt | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, a., 1. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, a., 2. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, a., 3. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, b., 1. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, b., 2. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, b., 3. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, c., 1. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, c., 2. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, c., 3. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, d., 1. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, d., 2. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, d., 3. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, e., 1. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, e., 2. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, f., 1. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 1, f., 2. | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 2 | geändert | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 3<sup>bis</sup> | eingefügt | G 2017-091 |
+| 22.08.2017 | 01.09.2017 | § 23 Abs. 4<sup>bis</sup> | eingefügt | G 2017-091 |
