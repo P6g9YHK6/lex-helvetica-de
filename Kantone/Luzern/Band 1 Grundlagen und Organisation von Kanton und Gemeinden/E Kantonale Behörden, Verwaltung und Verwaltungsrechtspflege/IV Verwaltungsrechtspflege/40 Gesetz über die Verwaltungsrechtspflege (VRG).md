@@ -4,7 +4,7 @@ nr: "40"
 title: "Gesetz über die Verwaltungsrechtspflege"
 short: "VRG"
 link: "https://srl.lu.ch/app/de/texts_of_law/40"
-version_date: "2015-09-01"
+version_date: "2017-09-01"
 type: "Gesetz"
 adopted: "1972-07-03"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (VRG)
 
-vom 03.07.1972 (Stand 01.09.2015)
+vom 03.07.1972 (Stand 01.09.2017)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -1457,6 +1457,7 @@ beschliesst:
 - a. das Departement, dessen Aufgabenbereich die Sache zugeordnet ist, bei Aufsichtsbeschwerden gegen die Gemeindebehörden, unter Vorbehalt von Unterabsatz b;
 - b. die Kollegialbehörden bei Aufsichtsbeschwerden gegen ihre Mitglieder;
 - c. die entscheidende Behörde bei Aufsichtsbeschwerden gegen ihre instruierende Instanz;
+- c<sup>bis</sup>. die Dienststellenleiter der kantonalen Verwaltung bei Aufsichtsbeschwerden gegen unterstellte Angestellte,
 - d. in den übrigen Fällen die vorgesetzte Behörde.
 
 <sup>2</sup> Vorbehalten bleiben Vorschriften, die eine andere Behörde als Beschwerdeinstanz bezeichnen.

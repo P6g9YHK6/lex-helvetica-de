@@ -4,7 +4,7 @@ nr: "260"
 title: "Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 short: "Justizgesetz, JusG"
 link: "https://srl.lu.ch/app/de/texts_of_law/260"
-version_date: "2017-04-01"
+version_date: "2017-09-01"
 type: "Gesetz"
 adopted: "2010-05-10"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Justizgesetz, JusG)
 
-vom 10.05.2010 (Stand 01.04.2017)
+vom 10.05.2010 (Stand 01.09.2017)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -268,11 +268,13 @@ beschliesst:
 
 <sup>1</sup> Das Kantonsgericht übt die Aufsicht über die erstinstanzlichen Gerichte und die Schlichtungsbehörden aus. Es ist zudem Aufsichtsbehörde im Grundbuchwesen und obere Aufsichtsbehörde im Schuldbetreibungs- und Konkurswesen.
 
-<sup>2</sup> Es prüft die Organisation und die Geschäftsführung dieser Gerichte und Behörden. Es kann aufsichtsrechtliche Weisungen erteilen und Untersuchungen anordnen.
+<sup>2</sup> Es leitet im Rahmen seiner Aufsicht die Gerichtsverwaltung und führt die ihm unterstellten Behörden. Für die Verwaltungsbereiche, die dem Gerichtswesen zugeteilt sind, finden die Grundsätze der §§ 21 und 21a des Organisationsgesetzes vom 13. März 1995[^art_21-1] sinngemäss Anwendung.
 
 <sup>3</sup> Es kann auf bestimmte Zeit oder für bestimmte Fälle ausserordentliche Mitglieder der ihm unterstellten Gerichte und Behörden ernennen.
 
 <sup>4</sup> Es genehmigt die Beschlüsse der ihm unterstellten Gerichte und Behörden, soweit die Rechtsordnung dies vorsieht.
+
+[^art_21-1]: SRL Nr. [20](https://srl.lu.ch/data/20/de)
 
 ##### § 22 Verwaltung <a id="art-22"></a>
 

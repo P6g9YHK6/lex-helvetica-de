@@ -4,7 +4,7 @@ nr: "600"
 title: "Gesetz über die Steuerung der Finanzen und Leistungen"
 short: "FLG"
 link: "https://srl.lu.ch/app/de/texts_of_law/600"
-version_date: "2013-08-01"
+version_date: "2017-09-01"
 type: "Gesetz"
 adopted: "2010-09-13"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FLG)
 
-vom 13.09.2010 (Stand 01.08.2013)
+vom 13.09.2010 (Stand 01.09.2017)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -65,7 +65,7 @@ beschliesst:
 
 <sup>2</sup> Das Controlling des Regierungsrates erstreckt sich insbesondere auf
 
-- a. die Leistungen,
+- a. die Leistungen, einschliesslich gewerblicher Leistungen der Verwaltung und Aufträgen an Dritte,
 - b. die Finanzen,
 - c. die Beteiligungen des Kantons an Organisationen des öffentlichen und des privaten Rechts gemäss § 46 des Organisationsgesetzes vom 13. März 1995[^art_4-1],
 - d. die Staatsbeiträge,
