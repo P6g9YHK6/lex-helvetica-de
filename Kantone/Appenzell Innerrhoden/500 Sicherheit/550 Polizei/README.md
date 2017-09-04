@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [550.000](550.000%20Polizeigesetz%20%28PolG%29.md) | Polizeigesetz | PolG | 2006-04-30 | 2015-04-26 |
+| [550.000](550.000%20Polizeigesetz%20%28PolG%29.md) | Polizeigesetz | PolG | 2006-04-30 | 2017-09-05 |
 | [550.010](550.010%20Verordnung%20zum%20Polizeigesetz%20%28PolV%29.md) | Verordnung zum Polizeigesetz | PolV | 2001-10-01 | 2006-10-23 |
 | [550.011](550.011%20Standeskommissionsbeschluss%20%C3%BCber%20das%20Dienstreglement%20der%20Kantonspolizei.md) | Standeskommissionsbeschluss über das Dienstreglement der Kantonspolizei |  | 1990-06-19 | 2012-04-10 |
 | [550.710](550.710%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2012-06-18 |
