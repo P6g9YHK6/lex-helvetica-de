@@ -3,7 +3,7 @@ canton: "GL"
 nr: "III F/2"
 title: "Verordnung über die Geschäftsführung und Organisation der Staats- und Jugendanwaltschaft"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-F.2"
-version_date: "2011-01-01"
+version_date: "2017-09-12"
 type: "Verordnung"
 adopted: "2010-11-30"
 in_force_since: "2011-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Geschäftsführung und Organisation der Staats- und Jugendanwaltschaft
 
-Vom 30.11.2010 (Stand 01.01.2011)
+Vom 30.11.2010 (Stand 12.09.2017)
 
 Der Regierungsrat,
 
@@ -98,7 +98,7 @@ verordnet:
 
 ## Art. 8 Wohnsitzpflicht <a id="art-8"></a>
 
-<sup>1</sup> Die Staatsanwälte und Jugendanwälte sowie das mit Untersuchungshandlungen betraute Sachbearbeitungspersonal haben im Kanton Glarus Wohnsitz zu nehmen.
+<sup>1</sup> Die Staatsanwälte und Jugendanwälte sowie das mit Untersuchungshandlungen betraute Sachbearbeitungspersonal haben im Kanton Glarus grundsätzlich Wohnsitz zu nehmen. Ausnahmen sind erlaubt, sofern dies mit der einwandfreien Aufgabenerfüllung vereinbar ist.
 
 ## Art. 9 Pikett <a id="art-9"></a>
 
@@ -131,3 +131,4 @@ XI/8 512
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 30.11.2010 | 01.01.2011 | Erlass | Erstfassung | XI/8 512 |
+| 12.09.2017 | 12.09.2017 | Art. 8 Abs. 1 | geändert | SBE 2017 21 |
