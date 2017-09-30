@@ -3,7 +3,7 @@ canton: "LU"
 nr: "521"
 title: "Studienordnung für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz"
 link: "https://srl.lu.ch/app/de/texts_of_law/521"
-version_date: "2017-01-25"
+version_date: "2017-10-01"
 type: "Anderes"
 adopted: "2014-06-13"
 in_force_since: "2005-10-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 521 Studienordnung für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz 
 
-## vom 13. Juni 2014* (Stand 25. Januar 2017)
+## vom 13. Juni 2014* (Stand 1. Oktober 2017)
 
 Der Fachhochschulrat der Hochschule Luzern,
 
-gestützt auf die Artikel 14 Absatz 1 und 22 Unterabsatz k der Zentralschweizer Fachhochschul-Vereinbarung (FHZ-Vereinbarung) vom 15. September 2011[^vom_13_juni_2014_stand_25_januar_2017-1],
+gestützt auf die Artikel 14 Absatz 1 und 22 Unterabsatz k der Zentralschweizer Fachhochschul-Vereinbarung (FHZ-Vereinbarung) vom 15. September 2011[^vom_13_juni_2014_stand_1_oktober_2017-1],
 
 beschliesst:
 
-[^vom_13_juni_2014_stand_25_januar_2017-1]: SRL Nr. 520
+[^vom_13_juni_2014_stand_1_oktober_2017-1]: SRL Nr. 520
 
 ## I. Allgemeines
 
@@ -475,7 +475,7 @@ Anhang 3
 
 ## Voraussetzungen für die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Soziale Arbeit 
 
-I. Zulassungsvoraussetzungen
+I. Zulassungsvoraussetzungen[^voraussetzungen_für_die_zulassung_zur-3]
 
 Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung gelten: a. eine anerkannte Berufsmaturität, b. eine anerkannte gymnasiale Maturität, c. ein anerkannter Fachmaturitätsabschluss für das Berufsfeld soziale Arbeit, d. ein Ausbildungsabschluss, der mit der Berufsmaturität oder mit der gymnasialen Maturität vergleichbar ist, oder e. das Bestehen eines Äquivalenzverfahrens, wodurch die Bewerberinnen und Bewerber nachweisen, dass sie fehlende formale Aufnahmequalifikationen durch materielle Leistungen kompensieren,
 
@@ -483,33 +483,37 @@ und in jedem Fall
 
 f. das Bestehen einer schulinternen Eignungsabklärung.
 
+In Ergänzung zu den Voraussetzungen gemäss a bis e wird von Bewerberinnen und Bewerbern nicht deutscher Muttersprache, welche die Grundausbildung ausserhalb des deutschsprachigen Raums abgeschlossen haben, ein anerkanntes Sprachdiplom in Deutsch auf Niveau C2 vorausgesetzt.
+
 II. Arbeitspraxis
 
-Mit Ausnahme der bereichsspezifischen Vorbildungen (Berufsmaturität Gesundheit/Soziales, anerkannte Fachmaturität für das Berufsfeld soziale Arbeit oder Diplom einer höheren Fachschule im Bereich soziale Arbeit) muss in jedem Fall der Nachweis einer mindestens einjährigen qualifizierten Arbeitspraxis erbracht werden.
+Mit Ausnahme der bereichsspezifischen Vorbildungen (Berufsmaturität Gesundheit/Soziales, anerkannte Fachmaturität für das Berufsfeld soziale Arbeit oder Diplom einer höheren Fachschule im Bereich soziale Arbeit) muss in jedem Fall der Nachweis einer mindestens einjährigen qualifizierten Arbeitspraxis erbracht werden. 23
 
 III. Eignungsprüfung
 
-Die zu bestehende Eignungsabklärung besteht aus einem Einzelgespräch, einem Gruppenelement und einer schriftlichen Einzelarbeit. 23
+Die zu bestehende Eignungsabklärung besteht aus einem Einzelgespräch, einem Gruppenelement und einer schriftlichen Einzelarbeit. 24
 
 Anhang 4
 
+[^voraussetzungen_für_die_zulassung_zur-3]: Fassung gemäss Änderung vom 31. August 2017, in Kraft seit dem 1. Oktober 2017 (G 2017 353).
+
 ## Voraussetzungen für die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Design und Kunst 
 
-I. Bachelor Bildende Kunst, Bachelor Film[^voraussetzungen_für_die_zulassung_zur-3]
+I. Bachelor Bildende Kunst, Bachelor Film[^voraussetzungen_für_die_zulassung_zur-4]
 
-Als Zulassungsvoraussetzungen zur Bachelor-Ausbildung für den Studiengang Bildende Kunst sowie den Studiengang Film gelten:[^voraussetzungen_für_die_zulassung_zur-4] a. eine eidgenössisch anerkannte oder gleichwertige gymnasiale Maturität, b. eine eidgenössisch anerkannte oder gleichwertige berufliche Grundausbildung mit Berufsmaturität, c. ein Abschluss einer Fachmittelschule mit Fachmaturität für das Berufsfeld Gestaltung und Kunst oder d. der Nachweis einer anderen anerkannten gleichwertigen allgemeinbildenden Ausbildung auf Sekundarstufe II
+Als Zulassungsvoraussetzungen zur Bachelor-Ausbildung für den Studiengang Bildende Kunst sowie den Studiengang Film gelten:[^voraussetzungen_für_die_zulassung_zur-5] a. eine eidgenössisch anerkannte oder gleichwertige gymnasiale Maturität, b. eine eidgenössisch anerkannte oder gleichwertige berufliche Grundausbildung mit Berufsmaturität, c. ein Abschluss einer Fachmittelschule mit Fachmaturität für das Berufsfeld Gestaltung und Kunst oder d. der Nachweis einer anderen anerkannten gleichwertigen allgemeinbildenden Ausbildung auf Sekundarstufe II
 
 sowie in jedem Fall
 
 e. dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache.
 
-Ia. Bachelor Vermittlung von Kunst und Design[^voraussetzungen_für_die_zulassung_zur-5]
+Ia. Bachelor Vermittlung von Kunst und Design[^voraussetzungen_für_die_zulassung_zur-6]
 
 Als Zulassungsvoraussetzungen zur Bachelor-Ausbildung für den Studiengang Vermittlung von Kunst und Design gelten: a. eine eidgenössisch anerkannte oder gleichwertige gymnasiale Maturität, b. ein Primarlehrdiplom oder c. ein gleichwertiger Abschluss (Berufsmaturität und bestandene Passerelle)
 
 sowie in jedem Fall
 
-d. dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache. 24
+d. dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache. 25
 
 II. Bachelor Design
 
@@ -531,20 +535,20 @@ IV. Eignungsabklärung Bachelor
 
 <sup>1</sup> Die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Design und Kunst setzt für alle Studienangebote mit Ausnahme der Studienrichtung Design Management International zusätzlich das erfolgreiche Bestehen einer künstlerischgestalterischen Eignungsabklärung an der Hochschule Luzern – Design und Kunst voraus.
 
-<sup>2</sup> In der Studienrichtung Design Management International wird im Rahmen der Eignungsabklärung das Verständnis für Kunst und Design geprüft. 25
+<sup>2</sup> In der Studienrichtung Design Management International wird im Rahmen der Eignungsabklärung das Verständnis für Kunst und Design geprüft. 26
 
 <sup>3</sup> Die Aufnahme in das Studium an der Hochschule Luzern – Design und Kunst wird bei Erfüllung der formalen Voraussetzungen insbesondere durch die Anzahl der zur Verfügung stehenden Studienplätze beschränkt.
 
 V. Bachelor «sur dossier»
 
-Insbesondere in den Studiengängen Bildende Kunst sowie Film kann in Ausnahmefällen von der Erfüllung einer Zulassungsvoraussetzung abgesehen werden, wenn eine ausserordentliche künstlerische Begabung nachgewiesen werden kann, der Bewerber oder die Bewerberin über ein geeignetes Bildungsniveau verfügt und das 18. Lebensjahr erreicht hat.[^voraussetzungen_für_die_zulassung_zur-6] 26
+Insbesondere in den Studiengängen Bildende Kunst sowie Film kann in Ausnahmefällen von der Erfüllung einer Zulassungsvoraussetzung abgesehen werden, wenn eine ausserordentliche künstlerische Begabung nachgewiesen werden kann, der Bewerber oder die Bewerberin über ein geeignetes Bildungsniveau verfügt und das 18. Lebensjahr erreicht hat.[^voraussetzungen_für_die_zulassung_zur-7] 27
 
 Anhang 5
 
-[^voraussetzungen_für_die_zulassung_zur-3]: Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016 (G 2016 239). 
 [^voraussetzungen_für_die_zulassung_zur-4]: Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016 (G 2016 239). 
-[^voraussetzungen_für_die_zulassung_zur-5]: Eingefügt durch Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016 (G 2016 239). 
-[^voraussetzungen_für_die_zulassung_zur-6]: Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016 (G 2016 239). 
+[^voraussetzungen_für_die_zulassung_zur-5]: Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016 (G 2016 239). 
+[^voraussetzungen_für_die_zulassung_zur-6]: Eingefügt durch Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016 (G 2016 239). 
+[^voraussetzungen_für_die_zulassung_zur-7]: Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016 (G 2016 239). 
 
 ## Voraussetzungen für die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Musik 
 
