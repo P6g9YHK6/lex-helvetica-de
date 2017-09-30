@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII E/25/2"
 title: "Verordnung über den A.-Bremicker-Fonds"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.25.2"
-version_date: "2014-09-01"
+version_date: "2017-10-01"
 type: "Verordnung"
 adopted: "1991-11-05"
 in_force_since: "1991-11-05"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über den A.-Bremicker-Fonds
 
-Vom 05.11.1991 (Stand 01.09.2014)
+Vom 05.11.1991 (Stand 01.10.2017)
 
 Der Regierungsrat,
 
@@ -28,7 +28,7 @@ verordnet:
 
 ## Art. 2 Zweck <a id="art-2"></a>
 
-<sup>1</sup> Der Fonds dient der Unterstützung von stationären und halbstationären Einrichtungen zur Betreuung von Personen mit körperlichen oder geistigen Behinderungen.
+<sup>1</sup> Der Fonds dient der Unterstützung von ambulanten Einrichtungen zur Betreuung von Personen mit körperlichen, geistigen oder seelischen Behinderungen.
 
 ## Art. 3 Verfügbare Mittel <a id="art-3"></a>
 
