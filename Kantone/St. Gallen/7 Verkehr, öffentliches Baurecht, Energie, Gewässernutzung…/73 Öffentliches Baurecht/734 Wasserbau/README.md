@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [734.1](734.1%20Wasserbaugesetz%20%28WBG%29.md) | Wasserbaugesetz | WBG | 2010-01-01 | 2010-01-01 |
+| [734.1](734.1%20Wasserbaugesetz%20%28WBG%29.md) | Wasserbaugesetz | WBG | 2010-01-01 | 2017-10-01 ([SG 2017-049](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1736/pdf_file)) |
 | [734.11](734.11%20Wasserbauverordnung%20%28WBV%29.md) | Wasserbauverordnung | WBV | 2010-01-01 | 2017-07-01 ([SG 2017-043](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1730/pdf_file)) |
 | [734.21](734.21%20Rheingesetz%20%28RhG%29.md) | Rheingesetz | RhG | 1988-01-01 | 2010-01-01 |
 | [734.211](734.211%20Wasserwehrverordnung.md) | Wasserwehrverordnung |  | 1994-01-01 | 1994-01-01 |
