@@ -4,7 +4,7 @@ nr: "211"
 title: "Gesetz über die Einführung des Zivilgesetzbuches"
 short: "EG ZGB"
 link: "https://bl.clex.ch/app/de/texts_of_law/211"
-version_date: "2017-01-01"
+version_date: "2017-10-01"
 type: "Gesetz"
 adopted: "2006-11-16"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EG ZGB)
 
-Vom 16.11.2006 (Stand 01.01.2017)
+Vom 16.11.2006 (Stand 01.10.2017)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -920,7 +920,7 @@ beschliesst:[^preamble-4]
 
 <sup>1</sup> Die Aufteilung von Grundstücken ausserhalb der Bauzonen und von Waldgrundstücken in kleinere Einheiten als 25 Aren und 15 Aren für Rebgrundstücke ist untersagt (Zerstückelungsverbot).
 
-<sup>2</sup> Die Volkswirtschafts- und Sanitätsdirektion kann Ausnahmen vom Zerstückelungsverbot bewilligen:
+<sup>2</sup> Die Volkswirtschafts- und Gesundheitsdirektion kann Ausnahmen vom Zerstückelungsverbot bewilligen:
 
 - a. für Haus- und Hofplätze, Gärten, Baumgärten, Pflanzplätze und Rebgrundstücke;
 - b. zum Zweck der Überbauung und zur Arrondierung von Nachbargrundstücken;
@@ -933,7 +933,7 @@ beschliesst:[^preamble-4]
 
 ### § 145 Verbot von neuen Parzellen ohne Anstoss an öffentlichen Fahrweg <a id="art-145"></a>
 
-<sup>1</sup> Es dürfen keine neuen Parzellen entstehen, die nicht an einen öffentlichen Fahrweg anstossen. Bei wichtigen Gründen kann die Volkswirtschafts- und Sanitätsdirektion Ausnahmen bewilligen.
+<sup>1</sup> Es dürfen keine neuen Parzellen entstehen, die nicht an einen öffentlichen Fahrweg anstossen. Aus wichtigen Gründen kann die Volkswirtschafts- und Gesundheitsdirektion Ausnahmen bewilligen.
 
 <sup>2</sup> Der direkte Anstoss kann über ein Anmerkungsgrundstück erfolgen.
 
@@ -1144,7 +1144,7 @@ beschliesst:[^preamble-4]
 
 ### § 171 Kantonale Vermessungsaufsicht und Geografisches Informationssystem <a id="art-171"></a>
 
-<sup>1</sup> Dem kantonalen Vermessungsamt obliegen folgende Aufsichts- und weitere Tätigkeiten:
+<sup>1</sup> Dem Amt für Geoinformation obliegen folgende Aufsichts- und weitere Tätigkeiten:
 
 - a. die Aufsicht über die Ausführung und über die Nachführung der amtlichen Vermessung;
 - b. die Nachführung der Lage- und Höhenfixpunkte 2 sowie der Kantonsgrenzen; sie kann dazu Dritte beauftragen;
@@ -1159,7 +1159,7 @@ beschliesst:[^preamble-4]
 
 ### § 173 Genehmigung der amtlichen Vermessungen <a id="art-173"></a>
 
-<sup>1</sup> Die amtlichen Vermessungen werden mit ihrer Genehmigung durch die zuständige Behörde rechtskräftig und erhalten die Eigenschaft von öffentlichen Urkunden. Die Genehmigung erfolgt, nachdem eine Prüfung der amtlichen Vermessung durch das kantonale Vermessungs- und Meliorationsamt und ein Auflage- oder Anzeigeverfahren zuhanden der betroffenen Grundeigentümerschaft vorausgegangen sind.
+<sup>1</sup> Die amtlichen Vermessungen werden mit ihrer Genehmigung durch die zuständige Behörde rechtskräftig und erlangen die Beweiskraft öffentlicher Urkunden. Die Genehmigung erfolgt, nachdem eine Prüfung der amtlichen Vermessung durch das Amt für Geoinformation und ein Auflage- oder Anzeigeverfahren zuhanden der betroffenen Grundeigentümerschaft erfolgt sind.
 
 ### § 174 Nachführungstarif <a id="art-174"></a>
 
@@ -1194,6 +1194,19 @@ beschliesst:[^preamble-4]
 <sup>3</sup> Wenn das öffentliche Interesse es gebietet oder die gesetzliche Aufgabenerfüllung es verlangt, können Personendaten mit raumbezogenen Daten verknüpft werden.
 
 <sup>4</sup> Ein ungeschützter Zugriff auf Personendaten oder auf Verknüpfungen von Geodaten mit Personendaten ist nicht zulässig. Vorbehalten bleiben anderweitige gesetzliche Regelungen.
+
+### § 177a Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (ÖREB-Kataster) <a id="art-177a"></a>
+
+<sup>1</sup> Der Regierungsrat regelt die Organisation des Katasters der öffentlich-rechtlichen Eigentumsbeschränkungen gemäss Art. 16 des Bundesgesetzes vom 5. Oktober 2007[^art_177a-1] über die Geoinformation (GeoIG).
+
+<sup>2</sup> Er erlässt Ausführungsbestimmungen insbesondere zu den Einzelheiten des Verfahrens für die Aufnahme von Daten in den Kataster, zur Beglaubigung von Auszügen und zum einfachen und unentgeltlichen Zugang zum Kataster.
+
+<sup>3</sup> Er legt fest, welche Geobasisdaten des kantonalen Rechts im Sinne von Art. 16 Abs. 3 GeoIG[^art_177a-2] Gegenstand des Katasters sind.
+
+<sup>4</sup> Das Amt für Geoinformation ist die für den Kataster verantwortliche Stelle.
+
+[^art_177a-1]: SR [510.62](https://db.clex.ch/link/Bund/510.62/de)
+[^art_177a-2]: SR [510.62](https://db.clex.ch/link/Bund/510.62/de)
 
 ## 9 Übergangs- und Schlussbestimmungen
 
@@ -1365,4 +1378,4 @@ GS 36.0153
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2094)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3053)
