@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [121.1](121.1%20Kantonsratsgesetz.md) | Kantonsratsgesetz |  | 1995-12-01 | 2017-01-01 ([SO GS 2016, 17](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1127/pdf_file)) |
+| [121.1](121.1%20Kantonsratsgesetz.md) | Kantonsratsgesetz |  | 1995-12-01 | 2017-10-01 ([SO GS 2017, 19](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1173/pdf_file)) |
 | [121.2](121.2%20Gesch%C3%A4ftsreglement%20des%20Kantonsrates%20von%20Solothurn.md) | Geschäftsreglement des Kantonsrates von Solothurn |  | 1995-12-01 | 2015-12-18 ([SO GS 2015, 45](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1091/pdf_file)) |
 | [121.211](121.211%20Pflichtenheft%20f%C3%BCr%20die%20Sachkommissionen%20des%20Kantonsrates%20von%20Solothurn.md) | Pflichtenheft für die Sachkommissionen des Kantonsrates von Solothurn |  | 1992-01-01 | 2001-12-18 |
 | [121.212](121.212%20Pflichtenheft%20f%C3%BCr%20die%20Gesch%C3%A4ftspr%C3%BCfungskommission%20%28GPK%29%20des%20Kantonsrates%20von%20Solothurn.md) | Pflichtenheft für die Geschäftsprüfungskommission (GPK) des Kantonsrates von Solothurn |  | 1992-01-01 | 2001-01-01 |
