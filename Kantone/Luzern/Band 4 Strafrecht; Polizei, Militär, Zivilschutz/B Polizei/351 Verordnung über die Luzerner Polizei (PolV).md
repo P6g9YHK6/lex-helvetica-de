@@ -4,7 +4,7 @@ nr: "351"
 title: "Verordnung über die Luzerner Polizei"
 short: "PolV"
 link: "https://srl.lu.ch/app/de/texts_of_law/351"
-version_date: "2017-05-01"
+version_date: "2017-10-01"
 type: "Verordnung"
 adopted: "2004-04-06"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PolV)
 
-vom 06.04.2004 (Stand 01.05.2017)
+vom 06.04.2004 (Stand 01.10.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -55,10 +55,13 @@ beschliesst:
 
 <sup>5</sup> …
 
+<sup>6</sup> Die Luzerner Polizei ist die kantonale Vollzugsbehörde im Sinn von Artikel 9 des Bundesgesetzes über den Nachrichtendienst (NDG) vom 25. September 2015[^art_2-5].
+
 [^art_2-1]: SR [120](https://db.clex.ch/link/Bund/120/de)
 [^art_2-2]: SRL Nr. [353](https://srl.lu.ch/data/353/de)
 [^art_2-3]: SRL Nr. [40](https://srl.lu.ch/data/40/de)
 [^art_2-4]: SRL Nr. [354](https://srl.lu.ch/data/354/de)
+[^art_2-5]: SR [121](https://db.clex.ch/link/Bund/121/de)
 
 ### § 3 Information <a id="art-3"></a>
 
@@ -285,3 +288,4 @@ G 2004 293
 | 22.03.2016 | 01.06.2016 | § 9 Abs. 1, e., 1. | geändert | G 2016 69 |
 | 22.03.2016 | 01.06.2016 | § 9 Abs. 1, e., 2. | geändert | G 2016 69 |
 | 14.03.2017 | 01.05.2017 | § 8 Abs. 1, f. | eingefügt | G 2017-050 |
+| 19.09.2017 | 01.10.2017 | § 2 Abs. 6 | eingefügt | G 2017-094 |
