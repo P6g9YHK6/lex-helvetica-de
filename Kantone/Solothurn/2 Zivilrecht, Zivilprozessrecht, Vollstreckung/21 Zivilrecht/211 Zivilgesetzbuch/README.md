@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [211.1](211.1%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Schweizerischen%20Zivilgesetzbuches%20%28EG%20ZGB%29.md) | Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches | EG ZGB | 1999-01-01 | 2016-01-01 ([SO GS 2015, 19](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1094/pdf_file)) |
+| [211.1](211.1%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Schweizerischen%20Zivilgesetzbuches%20%28EG%20ZGB%29.md) | Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches | EG ZGB | 1999-01-01 | 2017-10-01 ([SO GS 2017, 25](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1175/pdf_file)) |
 | [211.2](211.2%20In%20Kraft%20bleibende%20Bestimmungen%20des%20Gesetzes%20betreffend%20die%20Einf%C3%BChrung%20des%20Schweizerischen%E2%80%A6.md) | In Kraft bleibende Bestimmungen des Gesetzes vom 10. Dezember 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 |  | 1991-01-01 | 1991-01-01 |
