@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -12,4 +12,5 @@
 | [221.302](221.302%20Bundesgesetz%20%C3%BCber%20die%20Zulassung%20und%20Beaufsichtigung%20der%20Revisorinnen%E2%80%A6%20%28Revisionsaufsichtsgesetz%2C%20RAG%29.md) | Bundesgesetz vom 16. Dezember 2005 über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (Revisionsaufsichtsgesetz, RAG) | RAG | 2007-09-01 | 2017-10-01 ([AS 2017 4859](https://fedlex.data.admin.ch/eli/oc/2017/527)) |
 | [221.302.3](221.302.3%20Verordnung%20%C3%BCber%20die%20Zulassung%20und%20Beaufsichtigung%20der%20Revisorinnen%E2%80%A6%20%28Revisionsaufsichtsverordnung%2C%20RAV%29.md) | Verordnung vom 22. August 2007 über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (Revisionsaufsichtsverordnung, RAV) | RAV | 2007-09-01 | 2017-10-01 ([AS 2017 4863](https://fedlex.data.admin.ch/eli/oc/2017/528)) |
 | [221.302.32](221.302.32%20Verordnung%20der%20Eidgen%C3%B6ssischen%20Revisionsaufsichtsbeh%C3%B6rde%E2%80%A6%20%28Datenverordnung%20RAB%2C%20DV-RAB%29.md) | Verordnung der Eidgenössischen Revisionsaufsichtsbehörde vom 14. November 2008 über den elektronischen Zugriff auf die nicht öffentlich zugänglichen Daten (Datenverordnung RAB, DV-RAB) | DV-RAB | 2009-01-01 | 2016-01-01 ([AS 2015 5165](https://fedlex.data.admin.ch/eli/oc/2015/840)) |
-| [221.302.33](221.302.33%20Verordnung%20der%20Eidgen%C3%B6ssischen%20Revisionsaufsichtsbeh%C3%B6rde%E2%80%A6%20%28Aufsichtsverordnung%20RAB%2C%20ASV-RAB%29.md) | Verordnung der Eidgenössischen Revisionsaufsichtsbehörde vom 17. März 2008 über die Beaufsichtigung von Revisionsunternehmen (Aufsichtsverordnung RAB, ASV-RAB) | ASV-RAB | 2008-04-01 | 2015-01-01 ([AS 2014 4093](https://fedlex.data.admin.ch/eli/oc/2014/686)) |
+| [221.302.33](221.302.33%20Verordnung%20der%20Eidgen%C3%B6ssischen%20Revisionsaufsichtsbeh%C3%B6rde%E2%80%A6%20%28Aufsichtsverordnung%20RAB%2C%20ASV-RAB%29.md) | Verordnung der Eidgenössischen Revisionsaufsichtsbehörde vom 17. März 2008 über die Beaufsichtigung von Revisionsunternehmen (Aufsichtsverordnung RAB, ASV-RAB) | ASV-RAB | 2008-04-01 | 2017-10-01 ([AS 2017 4867](https://fedlex.data.admin.ch/eli/oc/2017/529)) |
+| [221.302.34](221.302.34%20Verordnung%20der%20Eidgen%C3%B6ssischen%20Revisionsaufsichtsbeh%C3%B6rde%E2%80%A6%20%28Bekanntmachungsverordnung%20RAB%2C%20BekV-RAB%29.md) | Verordnung vom 23. August 2017 der Eidgenössischen Revisionsaufsichtsbehörde über die Bekanntmachung der fehlenden staatlichen Beaufsichtigung von Revisionsunternehmen ausländischer Anleihensemittenten (Bekanntmachungsverordnung RAB, BekV-RAB) | BekV-RAB | 2017-10-01 | 2017-10-01 ([AS 2017 4867](https://fedlex.data.admin.ch/eli/oc/2017/529)) |
