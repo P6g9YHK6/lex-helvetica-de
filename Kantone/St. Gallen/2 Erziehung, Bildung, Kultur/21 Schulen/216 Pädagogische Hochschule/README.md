@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -16,11 +16,8 @@
 | [216.14](216.14%20Studienordnung%20der%20P%C3%A4dagogischen%20Hochschule%20St.Gallen.md) | Studienordnung der Pädagogischen Hochschule St.Gallen |  | 2007-09-01 | 2016-08-01 ([SG 2016-087](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1673/pdf_file)) |
 | [216.15](216.15%20Statut%20der%20P%C3%A4dagogischen%20Hochschule%20St.Gallen.md) | Statut der Pädagogischen Hochschule St.Gallen |  | 2003-10-01 | 2016-08-01 ([SG 2016-088](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1674/pdf_file)) |
 | [216.21](216.21%20Aufnahmereglement%20der%20P%C3%A4dagogischen%20Hochschule%20St.Gallen.md) | Aufnahmereglement der Pädagogischen Hochschule St.Gallen |  | 2007-09-01 | 2015-01-01 |
-| [216.23](216.23%20Reglement%20%C3%BCber%20die%20Zwischen-%20und%20Diplompr%C3%BCfungen%20f%C3%BCr%20Studierende%20an%20der%20P%C3%A4dagogischen%20Hochschule%E2%80%A6.md) | Reglement über die Zwischen- und Diplomprüfungen für Studierende an der Pädagogischen Hochschule des Kantons St.Gallen mit Studienbeginn vor dem Studienjahr 2007/08 |  | 2007-09-01 | 2007-09-01 |
 | [216.230](216.230%20Allgemeines%20Pr%C3%BCfungsreglement.md) | Allgemeines Prüfungsreglement |  | 2014-09-01 | 2014-09-01 |
-| [216.24](216.24%20Reglement%20%C3%BCber%20die%20Zwischenpr%C3%BCfung%20an%20der%20P%C3%A4dagogischen%20Hochschule%20des%20Kantons%20St.Gallen.md) | Reglement über die Zwischenprüfung an der Pädagogischen Hochschule des Kantons St.Gallen |  | 2007-09-01 | 2010-03-01 |
 | [216.240](216.240%20Pr%C3%BCfungsreglement%20Studiengang%20Kindergarten%20und%20Primarschule.md) | Prüfungsreglement Studiengang Kindergarten und Primarschule |  | 2014-09-01 | 2014-09-01 |
-| [216.25](216.25%20Reglement%20%C3%BCber%20die%20Diplompr%C3%BCfungen%20an%20der%20P%C3%A4dagogischen%20Hochschule%20des%20Kantons%20St.Gallen.md) | Reglement über die Diplomprüfungen an der Pädagogischen Hochschule des Kantons St.Gallen |  | 2008-09-01 | 2010-03-01 |
 | [216.250](216.250%20Pr%C3%BCfungsreglement%20Studiengang%20Sekundarstufe%20I.md) | Prüfungsreglement Studiengang Sekundarstufe I |  | 2014-09-01 | 2016-08-01 |
 | [216.260](216.260%20Reglement%20%C3%BCber%20den%20Diplom-Studiengang%20f%C3%BCr%20Lehrpersonen%20f%C3%BCr%20allgemeinbildenden%20Unterricht%E2%80%A6.md) | Reglement über den Diplom-Studiengang für Lehrpersonen für allgemeinbildenden Unterricht an Berufsfachschulen |  | 2013-08-12 | 2016-08-01 |
 | [216.270](216.270%20Reglement%20%C3%BCber%20den%20Diplom-Studiengang%20f%C3%BCr%20Lehrpersonen%20f%C3%BCr%20berufskundlichen%20Unterricht%E2%80%A6.md) | Reglement über den Diplom-Studiengang für Lehrpersonen für berufskundlichen Unterricht an Berufsfachschulen und für Lehrpersonen für Unterricht an höheren Fachschulen |  | 2013-08-12 | 2016-08-01 |
