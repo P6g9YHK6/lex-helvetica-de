@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [671.1](671.1%20Verordnung%20%C3%BCber%20den%20Schutz%20wildwachsender%20Pflanzen%20und%20freilebender%20Tiere%20%28Naturschutzverordnung%2C%20NSV%29.md) | Verordnung über den Schutz wildwachsender Pflanzen und freilebender Tiere (Naturschutzverordnung) | NSV | 2002-01-01 | 2007-10-30 |
+| [671.1](671.1%20Verordnung%20%C3%BCber%20den%20Schutz%20wildwachsender%20Pflanzen%20und%20freilebender%20Tiere%20%28Naturschutzverordnung%2C%20NSV%29.md) | Verordnung über den Schutz wildwachsender Pflanzen und freilebender Tiere (Naturschutzverordnung) | NSV | 2002-01-01 | 2017-10-01 ([SG 2017-050](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1737/pdf_file)) |
 | [671.511](671.511%20Regierungsratsbeschluss%20%C3%BCber%20das%20Naturschutzgebiet%20Thurau%20bei%20Wil.md) | Regierungsratsbeschluss über das Naturschutzgebiet Thurau bei Wil |  | 1984-05-29 | 1984-05-29 |
 | [671.512](671.512%20Regierungsratsbeschluss%20%C3%BCber%20das%20Naturschutzgebiet%20Fleuben%20in%20Altst%C3%A4tten.md) | Regierungsratsbeschluss über das Naturschutzgebiet Fleuben in Altstätten |  | 1984-05-29 | 1984-05-29 |
 | [671.513](671.513%20Regierungsratsbeschluss%20%C3%BCber%20das%20Pflanzenschutzgebiet%20Hoher%20Kasten-Kamor-Schw%C3%A4mme-Chienberg.md) | Regierungsratsbeschluss über das Pflanzenschutzgebiet Hoher Kasten-Kamor-Schwämme-Chienberg |  | 1984-05-29 | 1984-05-29 |
