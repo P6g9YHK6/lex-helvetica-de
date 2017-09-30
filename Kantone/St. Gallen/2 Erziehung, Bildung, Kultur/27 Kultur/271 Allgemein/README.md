@@ -14,4 +14,4 @@
 | [271.43](271.43%20Grossratsbeschluss%20%C3%BCber%20die%20Erhaltung%20des%20Alten%20Bades%20Pf%C3%A4fers.md) | Grossratsbeschluss über die Erhaltung des Alten Bades Pfäfers |  | 1983-01-06 | 1983-01-06 |
 | [271.44](271.44%20Kantonsratsbeschluss%20%C3%BCber%20Umnutzung%20und%20Restaurierung%20des%20Dorfbades%20Bad%20Ragaz.md) | Kantonsratsbeschluss über Umnutzung und Restaurierung des Dorfbades Bad Ragaz |  | 2005-11-22 | 2005-11-22 |
 | [271.51](271.51%20Verordnung%20betreffend%20den%20Schutz%20von%20Naturk%C3%B6rpern%20und%20Altert%C3%BCmern.md) | Verordnung betreffend den Schutz von Naturkörpern und Altertümern |  | 2002-01-01 | 2002-01-01 |
-| [271.52](271.52%20Verordnung%20%C3%BCber%20das%20Strahlen.md) | Verordnung über das Strahlen |  | 2000-12-05 | 2000-12-05 |
+| [271.52](271.52%20Verordnung%20%C3%BCber%20das%20Strahlen.md) | Verordnung über das Strahlen |  | 2000-12-05 | 2017-10-01 ([SG 2017-050](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1737/pdf_file)) |
