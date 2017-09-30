@@ -3,7 +3,7 @@ canton: "LU"
 nr: "521"
 title: "Studienordnung für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz"
 link: "https://srl.lu.ch/app/de/texts_of_law/521"
-version_date: "2017-01-25"
+version_date: "2017-10-01"
 type: "Anderes"
 adopted: "2014-06-13"
 in_force_since: "2005-10-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 521 Studienordnung für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz 
 
-## vom 13. Juni 2014* (Stand 25. Januar 2017)
+## vom 13. Juni 2014* (Stand 1. Oktober 2017)
 
 Der Fachhochschulrat der Hochschule Luzern,
 
-gestützt auf die Artikel 14 Absatz 1 und 22 Unterabsatz k der Zentralschweizer Fachhochschul-Vereinbarung (FHZ-Vereinbarung) vom 15. September 2011[^vom_13_juni_2014_stand_25_januar_2017-1],
+gestützt auf die Artikel 14 Absatz 1 und 22 Unterabsatz k der Zentralschweizer Fachhochschul-Vereinbarung (FHZ-Vereinbarung) vom 15. September 2011[^vom_13_juni_2014_stand_1_oktober_2017-1],
 
 beschliesst:
 
-[^vom_13_juni_2014_stand_25_januar_2017-1]: SRL Nr. 520
+[^vom_13_juni_2014_stand_1_oktober_2017-1]: SRL Nr. 520
 
 ## I. Allgemeines
 
@@ -441,9 +441,9 @@ Verfahrenskosten und Kostenvorschuss
 
 ### Anhang 3
 
-### 23 Anhang 4
+### Anhang 4
 
-### Anhang 5
+### 27 Anhang 5
 
 #### Art. 54 <a id="art-54"></a>
 
@@ -481,9 +481,15 @@ III. Bachelor Digital Ideation
 
 ## Voraussetzungen für die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Soziale Arbeit 
 
+23
+
+III. Eignungsprüfung
+
+Die zu bestehende Eignungsabklärung besteht aus einem Einzelgespräch, einem Gruppenelement und einer schriftlichen Einzelarbeit. 24
+
 ## Voraussetzungen für die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Design und Kunst 
 
-24
+25
 
 II. Bachelor Design
 
@@ -505,14 +511,14 @@ IV. Eignungsabklärung Bachelor
 
 <sup>1</sup> Die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Design und Kunst setzt für alle Studienangebote mit Ausnahme der Studienrichtung Design Management International zusätzlich das erfolgreiche Bestehen einer künstlerischgestalterischen Eignungsabklärung an der Hochschule Luzern – Design und Kunst voraus.
 
-<sup>2</sup> In der Studienrichtung Design Management International wird im Rahmen der Eignungsabklärung das Verständnis für Kunst und Design geprüft. 25
+<sup>2</sup> In der Studienrichtung Design Management International wird im Rahmen der Eignungsabklärung das Verständnis für Kunst und Design geprüft. 26
 
 <sup>3</sup> Die Aufnahme in das Studium an der Hochschule Luzern – Design und Kunst wird bei Erfüllung der formalen Voraussetzungen insbesondere durch die Anzahl der zur Verfügung stehenden Studienplätze beschränkt.
 
 V. Bachelor «sur dossier»
 
-Insbesondere in den Studiengängen Bildende Kunst sowie Film kann in Ausnahmefällen von der Erfüllung einer Zulassungsvoraussetzung abgesehen werden, wenn eine ausserordentliche künstlerische Begabung nachgewiesen werden kann, der Bewerber oder die Bewerberin über ein geeignetes Bildungsniveau verfügt und das 18. Lebensjahr erreicht hat.<sup>17</sup>
+Insbesondere in den Studiengängen Bildende Kunst sowie Film kann in Ausnahmefällen von der Erfüllung einer Zulassungsvoraussetzung abgesehen werden, wenn eine ausserordentliche künstlerische Begabung nachgewiesen werden kann, der Bewerber oder die Bewerberin über ein geeignetes Bildungsniveau verfügt und das 18. Lebensjahr erreicht hat.<sup>18</sup>
 
-<sup>17</sup> <sup>Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016</sup> (G 2016 239). 26
+<sup>18</sup> <sup>Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016</sup> (G 2016 239).
 
 ## Voraussetzungen für die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Musik 
