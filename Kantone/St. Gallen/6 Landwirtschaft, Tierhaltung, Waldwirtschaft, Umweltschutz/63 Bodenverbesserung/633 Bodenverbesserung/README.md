@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [633.1](633.1%20Meliorationsgesetz%20%28MelG%29.md) | Meliorationsgesetz | MelG | 2002-10-01 | 2007-01-23 |
+| [633.1](633.1%20Meliorationsgesetz%20%28MelG%29.md) | Meliorationsgesetz | MelG | 2002-10-01 | 2017-10-01 ([SG 2017-049](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1736/pdf_file)) |
 | [633.11](633.11%20Vollzugsverordnung%20zum%20Meliorationsgesetz.md) | Vollzugsverordnung zum Meliorationsgesetz |  | 2002-09-17 | 2002-09-17 |
 | [633.3](633.3%20Gesetz%20%C3%BCber%20die%20Melioration%20der%20Rheinebene%20und%20die%20Errichtung%20eines%20Arbeitsbeschaffungskontos.md) | Gesetz über die Melioration der Rheinebene und die Errichtung eines Arbeitsbeschaffungskontos |  | 2002-10-01 | 2016-06-01 ([SG 2016-050](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1636/pdf_file)) |
 | [633.31](633.31%20Reglement%20%C3%BCber%20Organisation%20und%20Gesch%C3%A4ftsordnung%20der%20Melioration%20der%20Rheinebene.md) | Reglement über Organisation und Geschäftsordnung der Melioration der Rheinebene |  | 1962-09-01 | 1962-09-01 |
