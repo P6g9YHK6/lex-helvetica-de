@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -21,4 +21,3 @@
 | [916.403](916.403%20Beschluss%20%C3%BCber%20die%20Interventionsmannschaft%20in%20F%C3%A4llen%20hochansteckender%20Seuchen.md) | Beschluss über die Interventionsmannschaft in Fällen hochansteckender Seuchen |  | 2001-05-18 | 2016-01-01 |
 | [916.406](916.406%20Gesetz%20zur%20Aufhebung%20des%20Gesetzes%20betreffend%20die%20Aus%C3%BCbung%20des%20interkantonalen%20Viehhandels.md) | Gesetz zur Aufhebung des Gesetzes betreffend die Ausübung des interkantonalen Viehhandels |  | 1925-01-01 | 2015-11-01 |
 | [916.472](916.472%20Reglement%20%C3%BCber%20die%20Kosten%20und%20Entsch%C3%A4digungen%E2%80%A6%20%28Reglement%20%C3%BCber%20die%20Kosten%20im%20Veterin%C3%A4rwesen%2C%20RKv%29.md) | Reglement über die Kosten und Entschädigungen im Bereich Veterinärwesen | Reglement über die Kosten im Veterinärwesen, RKv | 2005-06-01 | 2016-01-01 ([VS 2020-048](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/858/pdf_file)) |
-| [916.6](916.6%20Gesetz%20zur%20Aufhebung%20des%20es%20%C3%BCber%20die%20Viehversicherung.md) | Gesetz zur Aufhebung des es über die Viehversicherung |  | 1996-03-15 | 1996-03-15 |
