@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [811.121](811.121%20Gesundheitsberufeverordnung%20%28GesBV%29.md) | Gesundheitsberufeverordnung | GesBV | 2005-06-25 | 2015-09-01 |
+| [811.121](811.121%20Gesundheitsberufeverordnung%20%28GesBV%29.md) | Gesundheitsberufeverordnung | GesBV | 2005-06-25 | 2017-10-07 |
