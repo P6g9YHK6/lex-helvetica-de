@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [910.1](910.1%20Gesetz%20%C3%BCber%20die%20Landwirtschaft%20und%20die%20Entwicklung%20des%20l%C3%A4ndlichen%20Raumes%20%28Landwirtschaftsgesetz%2C%20kLwG%29.md) | Gesetz über die Landwirtschaft und die Entwicklung des ländlichen Raumes | Landwirtschaftsgesetz, kLwG | 1996-01-01 | 2016-06-01 |
+| [910.1](910.1%20Gesetz%20%C3%BCber%20die%20Landwirtschaft%20und%20die%20Entwicklung%20des%20l%C3%A4ndlichen%20Raumes%20%28Landwirtschaftsgesetz%2C%20kLwG%29.md) | Gesetz über die Landwirtschaft und die Entwicklung des ländlichen Raumes | Landwirtschaftsgesetz, kLwG | 1996-01-01 | 2017-11-01 |
 | [910.100](910.100%20Verordnung%20%C3%BCber%20die%20Landwirtschaft%20und%20die%20Entwicklung%20des%20l%C3%A4ndlichen%20Raumes%20%28kVLw%29.md) | Verordnung über die Landwirtschaft und die Entwicklung des ländlichen Raumes | kVLw | 1999-01-01 | 2017-01-01 |
 | [910.103](910.103%20Reglement%20zur%20Festlegung%20des%20Tarifs%20der%20kantonalen%20Leistungen%20in%20Sachen%20Landwirtschaft%20%28RTLSL%29.md) | Reglement zur Festlegung des Tarifs der kantonalen Leistungen in Sachen Landwirtschaft | RTLSL | 2017-02-01 | 2017-02-01 |
 | [910.105](910.105%20Beschluss%20betreffend%20die%20Entsch%C3%A4digungen%20an%20die%20Mitglieder%20der%20kantonalen%20Rekurskommission%E2%80%A6.md) | Beschluss betreffend die Entschädigungen an die Mitglieder der kantonalen Rekurskommission für den Bereich Landwirtschaft und Landumlegung |  | 2008-01-01 | 2013-06-01 |
