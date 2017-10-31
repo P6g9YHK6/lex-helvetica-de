@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -22,8 +22,7 @@
 | [784.102.11](784.102.11%20Verordnung%20des%20BAKOM%20%C3%BCber%20Frequenzmanagement%20und%20Funkkonzessionen%20%28VFKV%29%20%282007%29.md) | Verordnung des BAKOM vom 9. März 2007 über Frequenzmanagement und Funkkonzessionen (VFKV) | VFKV | 2007-04-01 | 2017-06-01 ([AS 2017 3203](https://fedlex.data.admin.ch/eli/oc/2017/319)) |
 | [784.103.1](784.103.1%20Verordnung%20des%20BAKOM%20%C3%BCber%20Dienste%20der%20elektronischen%20Zertifizierung.md) | Verordnung des BAKOM vom 15. August 2001 über Dienste der elektronischen Zertifizierung |  | 2001-09-01 | 2001-09-01 ([AS 2001 2148](https://fedlex.data.admin.ch/eli/oc/2001/314)) |
 | [784.104](784.104%20Verordnung%20%C3%BCber%20die%20Adressierungselemente%20im%20Fernmeldebereich%20%28AEFV%29.md) | Verordnung vom 6. Oktober 1997 über die Adressierungselemente im Fernmeldebereich (AEFV) | AEFV | 1998-01-01 | 2015-12-01 ([AS 2015 4051](https://fedlex.data.admin.ch/eli/oc/2015/676)) |
-| [784.104.2](784.104.2%20Verordnung%20%C3%BCber%20Internet-Domains%20%28VID%29.md) | Verordnung vom 5. November 2014 über Internet-Domains (VID) | VID | 2015-01-01 | 2015-01-01 ([AS 2014 4179](https://fedlex.data.admin.ch/eli/oc/2014/701)) |
-| [784.104.253](784.104.253%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Internet-Domain%20%C2%AB.swiss%C2%BB.md) | Verordnung des UVEK vom 11. August 2015 über die Internet-Domain «.swiss» |  | 2015-09-01 | 2015-09-01 ([AS 2015 2797](https://fedlex.data.admin.ch/eli/oc/2015/525)) |
+| [784.104.2](784.104.2%20Verordnung%20%C3%BCber%20Internet-Domains%20%28VID%29.md) | Verordnung vom 5. November 2014 über Internet-Domains (VID) | VID | 2015-01-01 | 2017-11-01 ([AS 2017 5225](https://fedlex.data.admin.ch/eli/oc/2017/576)) |
 | [784.106](784.106%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Fernmeldebereich%20%28Fernmeldegeb%C3%BChrenverordnung%2C%20GebV-FMG%29%20%282007%29.md) | Verordnung vom 7. Dezember 2007 über die Gebühren im Fernmeldebereich (Fernmeldegebührenverordnung, GebV-FMG) | GebV-FMG | 2008-01-01 | 2016-01-01 ([AS 2015 4427](https://fedlex.data.admin.ch/eli/oc/2015/735)) |
 | [784.106.12](784.106.12%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Verwaltungsgeb%C3%BChrenans%C3%A4tze%E2%80%A6%20%28Fernmeldegeb%C3%BChrenverordnung%20UVEK%29.md) | Verordnung des UVEK vom 7. Dezember 2007 über die Verwaltungsgebührenansätze im Fernmeldebereich (Fernmeldegebührenverordnung UVEK) |  | 2008-01-01 | 2015-09-01 ([AS 2015 2801](https://fedlex.data.admin.ch/eli/oc/2015/526)) |
 | [784.11](784.11%20Bundesgesetz%20%C3%BCber%20die%20Organisation%20der%20Telekommunikationsunternehmung%20des%20Bundes%E2%80%A6.md) | Bundesgesetz vom 30. April 1997 über die Organisation der Telekommunikationsunternehmung des Bundes (Telekommunikationsunternehmungsgesetz, TUG) | TUG | 1998-01-01 | 2001-01-01 ([AS 1997 2480](https://fedlex.data.admin.ch/eli/oc/1997/2480_2480_2480)) |
