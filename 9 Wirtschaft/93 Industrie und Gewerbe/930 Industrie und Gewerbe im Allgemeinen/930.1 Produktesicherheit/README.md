@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [930.113](930.113%20Verordnung%20%C3%BCber%20die%20Sicherheit%20von%20einfachen%20Druckbeh%C3%A4ltern%20%28Druckbeh%C3%A4lterverordnung%2C%20DBV%29.md) | Verordnung vom 25. November 2015 über die Sicherheit von einfachen Druckbehältern (Druckbehälterverordnung, DBV) | DBV | 2016-04-20 | 2016-04-20 ([AS 2016 227](https://fedlex.data.admin.ch/eli/oc/2016/27)) |
 | [930.114](930.114%20Verordnung%20%C3%BCber%20die%20Sicherheit%20von%20Druckger%C3%A4ten%20%28Druckger%C3%A4teverordnung%2C%20DGV%29.md) | Verordnung vom 25. November 2015 über die Sicherheit von Druckgeräten (Druckgeräteverordnung, DGV) | DGV | 2016-07-19 | 2016-07-19 ([AS 2016 233](https://fedlex.data.admin.ch/eli/oc/2016/28)) |
 | [930.115](930.115%20Verordnung%20%C3%BCber%20die%20Sicherheit%20von%20pers%C3%B6nlichen%20Schutzausr%C3%BCstungen%20%28PSA-Verordnung%2C%20PSAV%29.md) | Verordnung vom 25. Oktober 2017 über die Sicherheit von persönlichen Schutzausrüstungen (PSA-Verordnung, PSAV) | PSAV | 2017-11-06 | 2017-11-06 ([AS 2017 5859](https://fedlex.data.admin.ch/eli/oc/2017/635)) |
+| [930.116](930.116%20Verordnung%20%C3%BCber%20die%20Sicherheit%20von%20Gasger%C3%A4ten%20%28Gasger%C3%A4teverordnung%2C%20GaGV%29.md) | Verordnung vom 25. Oktober 2017 über die Sicherheit von Gasgeräten (Gasgeräteverordnung, GaGV) | GaGV | 2017-11-06 | 2017-11-06 ([AS 2017 5865](https://fedlex.data.admin.ch/eli/oc/2017/636)) |
