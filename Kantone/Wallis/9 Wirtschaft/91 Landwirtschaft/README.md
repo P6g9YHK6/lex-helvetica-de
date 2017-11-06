@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,5 +19,4 @@
 | [916.4](916.4%20Ausf%C3%BChrungsgesetz%20zum%20eidgen%C3%B6ssischen%20Tierseuchengesetz.md) | Ausführungsgesetz zum eidgenössischen Tierseuchengesetz |  | 2009-01-01 | 2009-01-01 |
 | [916.400](916.400%20Verordnung%20%C3%BCber%20die%20Entsorgung%20tierischer%20Nebenprodukte.md) | Verordnung über die Entsorgung tierischer Nebenprodukte |  | 2017-01-01 | 2017-01-01 |
 | [916.403](916.403%20Beschluss%20betreffend%20der%20Interventionsmannschaften%20in%20F%C3%A4llen%20hochansteckender%20Seuchen.md) | Beschluss betreffend der Interventionsmannschaften in Fällen hochansteckender Seuchen |  | 2001-05-18 | 2016-01-01 |
-| [916.406](916.406%20Gesetz%20zur%20Aufhebung%20des%20Gesetzes%20betreffend%20die%20Aus%C3%BCbung%20des%20interkantonalen%20Viehhandels.md) | Gesetz zur Aufhebung des Gesetzes betreffend die Ausübung des interkantonalen Viehhandels |  | 1925-01-01 | 2015-11-01 |
 | [916.472](916.472%20Reglement%20betreffend%20die%20Kosten%20und%20Entsch%C3%A4digungen%20im%20Bereich%20Veterin%C3%A4rwesen.md) | Reglement betreffend die Kosten und Entschädigungen im Bereich Veterinärwesen | Reglement über die Kosten im Veterinärwesen, RKv | 2005-06-01 | 2016-01-01 ([VS 2020-048](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/858/pdf_file)) |
