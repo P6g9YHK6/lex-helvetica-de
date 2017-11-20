@@ -3,7 +3,7 @@ canton: "LU"
 nr: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 link: "https://srl.lu.ch/app/de/texts_of_law/736a"
-version_date: "2017-07-04"
+version_date: "2017-11-21"
 type: "Anderes"
 adopted: "2017-07-04"
 in_force_since: "2017-07-04"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht
 
-vom 04.07.2017 (Stand 04.07.2017)
+vom 04.07.2017 (Stand 21.11.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -30,6 +30,7 @@ beschliesst:
 | Gemeinde | Beschlussfassung Gemeinde[^ziff_1-3] | Inkrafttreten[^ziff_1-4] |
 |---|---|---|
 | Eich | 18. Januar 2017 | 4. Juli 2017 |
+| Menznau | 21. Juni 2017 | 21. November 2017 |
 
 [^ziff_1-1]: SRL Nr. [735](https://srl.lu.ch/data/735/de)
 [^ziff_1-2]: SRL Nr. [736](https://srl.lu.ch/data/736/de)
