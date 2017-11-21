@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [946.231.143.6](946.231.143.6%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20Islamischen%20Republik%20Iran.md) | Verordnung vom 11. November 2015 über Massnahmen gegenüber der Islamischen Republik Iran |  | 2016-01-17 | 2017-05-02 ([AS 2017 2697](https://fedlex.data.admin.ch/eli/oc/2017/273)) |
 | [946.231.148.9](946.231.148.9%20Verordnung%20%C3%BCber%20Massnahmen%20betreffend%20Libanon.md) | Verordnung vom 1. November 2006 über Massnahmen betreffend Libanon |  | 2006-11-02 | 2006-11-02 ([AS 2006 4299](https://fedlex.data.admin.ch/eli/oc/2006/659)) |
 | [946.231.149.82](946.231.149.82%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Libyen.md) | Verordnung vom 30. März 2011 über Massnahmen gegenüber Libyen |  | 2011-03-31 | 2017-05-09 ([AS 2017 2805](https://fedlex.data.admin.ch/eli/oc/2017/287)) |
+| [946.231.154.1](946.231.154.1%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20Republik%20Mali.md) | Verordnung vom 22. November 2017 über Massnahmen gegenüber der Republik Mali |  | 2017-11-22 | 2017-11-22 ([AS 2017 6161](https://fedlex.data.admin.ch/eli/oc/2017/683)) |
 | [946.231.157.5](946.231.157.5%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Myanmar.md) | Verordnung vom 28. Juni 2006 über Massnahmen gegenüber Myanmar |  | 2006-06-29 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [946.231.169.4](946.231.169.4%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Somalia.md) | Verordnung vom 13. Mai 2009 über Massnahmen gegenüber Somalia |  | 2009-05-25 | 2016-03-04 ([AS 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
 | [946.231.169.9](946.231.169.9%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20Republik%20S%C3%BCdsudan.md) | Verordnung vom 12. August 2015 über Massnahmen gegenüber der Republik Südsudan |  | 2015-08-12 | 2016-03-04 ([AS 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
