@@ -13,7 +13,7 @@
 | [411.200](411.200%20Verordnung%20%C3%BCber%20die%20Schulkommissionen%20der%20weiterf%C3%BChrenden%20Schulen.md) | Verordnung über die Schulkommissionen der weiterführenden Schulen |  | 2001-07-01 | 2017-08-14 ([BS 2017-064](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/349/pdf_file)) |
 | [411.300](411.300%20Verordnung%20%C3%BCber%20die%20Volksschulleitung.md) | Verordnung über die Volksschulleitung |  | 2009-08-10 | 2017-08-14 ([BS 2017-050](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/339/pdf_file)) |
 | [411.350](411.350%20Verordnung%20f%C3%BCr%20die%20Schulleitungen%20der%20Volksschulen.md) | Verordnung für die Schulleitungen der Volksschulen |  | 2009-08-10 | 2014-08-18 |
-| [411.360](411.360%20Verordnung%20f%C3%BCr%20die%20Schulleitungen%20der%20weiterf%C3%BChrenden%20Schulen.md) | Verordnung für die Schulleitungen der weiterführenden Schulen |  | 2010-02-18 | 2014-08-18 |
+| [411.360](411.360%20Verordnung%20f%C3%BCr%20die%20Schulleitungen%20der%20weiterf%C3%BChrenden%20Schulen.md) | Verordnung für die Schulleitungen der weiterführenden Schulen |  | 2010-02-18 | 2017-11-23 ([BS 2017-145](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/420/pdf_file)) |
 | [411.380](411.380%20Ordnung%20f%C3%BCr%20die%20Schulkonferenzen.md) | Ordnung für die Schulkonferenzen |  | 2009-08-10 | 2009-08-10 |
 | [411.400](411.400%20Ordnung%20f%C3%BCr%20die%20Lehrpersonen.md) | Ordnung für die Lehrpersonen |  | 2005-01-01 | 2014-08-18 |
 | [411.450](411.450%20Ordnung%20%C3%BCber%20Auftrag%20und%20Arbeitszeit%20der%20Lehrpersonen.md) | Ordnung über Auftrag und Arbeitszeit der Lehrpersonen |  | 2000-07-01 | 2009-08-10 |
