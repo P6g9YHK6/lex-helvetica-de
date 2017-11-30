@@ -12,7 +12,7 @@
 | [415.111](415.111%20Universit%C3%A4tsordnung%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28UniO%29.md) | Universitätsordnung der Universität Zürich | UniO | 2006-01-01 | 2017-08-01 |
 | [415.111.1](415.111.1%20Organisationsreglement%20des%20Universit%C3%A4tsrats.md) | Organisationsreglement des Universitätsrats |  | 1998-10-19 | 1998-10-19 |
 | [415.111.41](415.111.41%20Reglement%20%C3%BCber%20die%20Benutzung%20von%20R%C3%A4umen%20und%20Aussenfl%C3%A4chen%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Reglement über die Benutzung von Räumen und Aussenflächen der Universität Zürich |  | 2010-01-01 | 2010-01-01 |
-| [415.111.411](415.111.411%20Allgemeine%20Hausordnung%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Allgemeine Hausordnung der Universität Zürich |  | 2010-04-01 | 2010-04-01 |
+| [415.111.411](415.111.411%20Allgemeine%20Hausordnung%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Allgemeine Hausordnung der Universität Zürich |  | 2010-04-01 | 2017-12-01 |
 | [415.111.42](415.111.42%20Verordnung%20%C3%BCber%20die%20Parkanlage%20der%20Universit%C3%A4t%20Z%C3%BCrich-Irchel.md) | Verordnung über die Parkanlage der Universität Zürich-Irchel |  | 1988-01-01 | 1988-01-01 |
 | [415.111.6](415.111.6%20Geb%C3%BChrenordnung%20f%C3%BCr%20die%20Ben%C3%BCtzung%20von%20Universit%C3%A4tsr%C3%A4umen.md) | Gebührenordnung für die Benützung von Universitätsräumen |  | 1986-10-01 | 1986-10-01 |
 | [415.111.7](415.111.7%20Verordnung%20%C3%BCber%20Organisation%20und%20Verfahren%20der%20Rekurskommission%20der%20Z%C3%BCrcher%20Hochschulen%20%28VoRK%29.md) | Verordnung über Organisation und Verfahren der Rekurskommission der Zürcher Hochschulen | VoRK | 2004-01-01 | 2007-08-01 |
