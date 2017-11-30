@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [747.224.111](747.224.111%20Rheinschifffahrtspolizeiverordnung.md) | Rheinschifffahrtspolizeiverordnung vom 1. Dezember 1993 |  | 1995-01-01 | 2016-12-01 ([AS 2015 2353](https://fedlex.data.admin.ch/eli/oc/2015/440)) |
+| [747.224.111](747.224.111%20Rheinschifffahrtspolizeiverordnung.md) | Rheinschifffahrtspolizeiverordnung vom 1. Dezember 1993 |  | 1995-01-01 | 2017-12-01 ([AS 2017 3709](https://fedlex.data.admin.ch/eli/oc/2017/426)) |
 | [747.224.111.1](747.224.111.1%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20der%20Rheinschifffahrtspolizeiverordnung.md) | Verordnung vom 10. Juni 1994 über die Inkraftsetzung der Rheinschifffahrtspolizeiverordnung |  | 1995-01-01 | 2008-01-01 ([AS 2007 7069](https://fedlex.data.admin.ch/eli/oc/2007/924)) |
 | [747.224.121](747.224.121%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Inkraftsetzung%20der%20Verordnung%20%C3%BCber%20das%20Schiffspersonal%20auf%20dem%20Rhein.md) | Verordnung des UVEK vom 11. Juni 2010 über die Inkraftsetzung der Verordnung über das Schiffspersonal auf dem Rhein |  | 2011-07-01 | 2017-12-01 ([AS 2017 669](https://fedlex.data.admin.ch/eli/oc/2017/119)) |
 | [747.224.122](747.224.122%20Lotsenordnung%20f%C3%BCr%20den%20Rhein%20zwischen%20Basel%20und%20Mannheim-Ludwigshafen.md) | Lotsenordnung vom 24. April 1968 für den Rhein zwischen Basel und Mannheim/Ludwigshafen |  | 1968-10-01 | 1968-10-01 ([AS 1968 1254](https://fedlex.data.admin.ch/eli/oc/1968/1254_1301_1216)) |
