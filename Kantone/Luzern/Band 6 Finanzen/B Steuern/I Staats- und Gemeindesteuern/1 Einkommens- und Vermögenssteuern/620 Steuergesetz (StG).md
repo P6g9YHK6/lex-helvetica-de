@@ -4,7 +4,7 @@ nr: "620"
 title: "Steuergesetz"
 short: "StG"
 link: "https://srl.lu.ch/app/de/texts_of_law/620"
-version_date: "2017-04-01"
+version_date: "2017-12-01"
 type: "Gesetz"
 adopted: "1999-11-22"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (StG)
 
-vom 22.11.1999 (Stand 01.04.2017)
+vom 22.11.1999 (Stand 01.12.2017)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -43,7 +43,7 @@ beschliesst:
 
 <sup>2</sup> Der Kantonsrat[^art_2-1] setzt jährlich im Anschluss an die Genehmigung des Voranschlags auf Antrag des Regierungsrates durch Kantonsratsbeschluss[^art_2-2] die zu beziehenden Staatssteuern in Einheiten oder Bruchteilen von Einheiten für Vermögen, Einkommen, Gewinn und Kapital fest.
 
-<sup>3</sup> Der Beschluss des Kantonsrates, aufgrund dieses Gesetzes eine Staatssteuer von mehr als 1,60 Einheiten zu beziehen, unterliegt dem fakultativen Referendum nach § 24 Unterabsatz e der Kantonsverfassung[^art_2-3].
+<sup>3</sup> Der Beschluss des Kantonsrates über die Festsetzung der Einheiten der zu beziehenden Staatssteuern unterliegt dem fakultativen Referendum nach § 24 Absatz 1e der Kantonsverfassung[^art_2-3], wenn mehr als 1,6 Einheiten festgesetzt werden und sich der Steuerfuss gegenüber dem Vorjahr erhöht.
 
 <sup>4</sup> Liegt nach Ablauf des Rechnungsjahres kein Beschluss zu den Steuereinheiten vor, gelten die letzten gültig festgesetzten Steuereinheiten.
 
@@ -51,7 +51,7 @@ beschliesst:
 
 [^art_2-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 2, 40 und 70 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
 [^art_2-2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss» ersetzt.
-[^art_2-3]: SRL Nr. [1](https://srl.lu.ch/data/1/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_2-3]: SRL Nr. [1](https://srl.lu.ch/data/1/de)
 
 #### § 3 Treuhandverhältnisse <a id="art-3"></a>
 
