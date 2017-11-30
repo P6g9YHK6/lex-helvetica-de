@@ -4,7 +4,7 @@ nr: "600"
 title: "Gesetz über die Steuerung der Finanzen und Leistungen"
 short: "FLG"
 link: "https://srl.lu.ch/app/de/texts_of_law/600"
-version_date: "2017-09-01"
+version_date: "2017-12-01"
 type: "Gesetz"
 adopted: "2010-09-13"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FLG)
 
-vom 13.09.2010 (Stand 01.09.2017)
+vom 13.09.2010 (Stand 01.12.2017)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -78,28 +78,54 @@ beschliesst:
 
 ### 2.2 Finanzpolitische Steuerung
 
-#### § 5 Ziel und Gegenstand <a id="art-5"></a>
+#### § 5 Ziele und Gegenstand <a id="art-5"></a>
 
-<sup>1</sup> Die finanzpolitische Steuerung dient dem Erhalt des Eigenkapitals und der Vermeidung neuer Schulden.
+<sup>1</sup> Ziele der finanzpolitischen Steuerung sind der Erhalt des Eigenkapitals und tragbare Schulden. Damit sollen die langfristige Handlungsfähigkeit des Kantons und eine sichere Finanzierung der staatlichen Leistungen und Infrastrukturen gewährleistet werden.
 
-<sup>2</sup> Gegenstand der finanzpolitischen Steuerung sind die Erfolgsrechnung und die Geldflussrechnung. Das ausserordentliche Ergebnis nach § 37 Absatz 4 ist ausgenommen.
+<sup>2</sup> Gegenstand der finanzpolitischen Steuerung sind die Erfolgsrechnung und die Nettoschulden. Das ausserordentliche Ergebnis nach § 37 Absatz 4 ist ausgenommen.
 
-<sup>3</sup> Der Kantonsrat kann beschliessen, dass Investitionen für Infrastrukturprojekte, die mindestens 3⁄10 einer Einheit der Staatssteuern beanspruchen, den §§ 6 und 7 nicht unterliegen. Er fasst diesen Beschluss im Rahmen der Ausgabenbewilligung.
+<sup>3</sup> Die Nettoschulden sind das Fremdkapital ohne die passivierten Investitionsbeiträge abzüglich des Finanzvermögens.
 
-#### § 6 Mittelfristiger Ausgleich <a id="art-6"></a>
+<sup>4</sup> Der Kantonsrat kann beschliessen, dass Investitionen für Infrastrukturprojekte, die mindestens 3/10 einer Einheit der Staatssteuern beanspruchen, dem § 6a nicht unterliegen. Er fasst diesen Beschluss im Rahmen der Ausgabenbewilligung.
 
-<sup>1</sup> Innert fünf Jahren sind auszugleichen:
+#### § 6 Ausgleich der Erfolgsrechnung (Schuldenbremse Erfolgsrechnung) <a id="art-6"></a>
 
-- a. die Erfolgsrechnung,
-- b. der Geldzufluss aus der betrieblichen Tätigkeit und der Geldabfluss aus der Investitionstätigkeit in das Verwaltungsvermögen.
+<sup>1</sup> Die ordentlichen Ergebnisse der Erfolgsrechnung werden ab dem Jahr 2018 in einem statistischen Ausgleichskonto kumuliert.
 
-<sup>2</sup> Wird eine der Vorgaben zum mittelfristigen Ausgleich verletzt, leitet der Regierungsrat Massnahmen ein und integriert sie in den Aufgaben- und Finanzplan. Reichen diese nicht aus, um beide Vorgaben zum mittelfristigen Ausgleich zu erfüllen, beantragt der Regierungsrat für das Voranschlagsjahr eine Erhöhung des Steuerfusses.
+- a. …
+- b. …
 
-#### § 7 Jährliche Vorgaben <a id="art-7"></a>
+<sup>2</sup> Für das statistische Ausgleichskonto wird per 1. Januar 2018 ein Ertragsüberschuss von 140 Millionen Franken als Anfangssaldo festgesetzt.
 
-<sup>1</sup> Der Voranschlag darf in der Erfolgsrechnung einen Aufwandüberschuss von höchstens 4 Prozent des Bruttoertrags einer Einheit der Staatssteuern aufweisen.
+<sup>3</sup> Das Ausgleichskonto darf keinen Aufwandüberschuss aufweisen.
 
-<sup>2</sup> Der budgetierte Geldzufluss aus der betrieblichen Tätigkeit muss mindestens 80 Prozent des budgetierten Geldabflusses aus der Investitionstätigkeit in das Verwaltungsvermögen betragen.
+#### § 6a Schuldengrenze (Schuldenbremse Nettoschulden) <a id="art-6a"></a>
+
+<sup>1</sup> Die Nettoschulden dürfen 90 Prozent des durchschnittlichen Bruttoertrages einer Einheit der Staatssteuern der vergangenen fünf Jahre nicht überschreiten.
+
+#### § 7 Auswirkung der Schuldenbremsen auf den Aufgaben- und Finanzplan <a id="art-7"></a>
+
+<sup>1</sup> Zeichnet sich im Aufgaben- und Finanzplan eine Überschreitung der Schuldengrenze ab oder liegt der Ertragsüberschuss des Ausgleichskontos im letzten Planjahr unter 100 Millionen Franken, leitet der Regierungsrat Massnahmen ein und integriert sie in den nächsten Aufgaben- und Finanzplan.
+
+<sup>2</sup> …
+
+#### § 7a Auswirkung der Schuldenbremsen auf den Voranschlag <a id="art-7a"></a>
+
+<sup>1</sup> Im Voranschlag muss das Ausgleichskonto mindestens ausgeglichen sein und die Schuldengrenze eingehalten werden.
+
+<sup>2</sup> Ein Aufwandüberschuss in der Erfolgsrechnung darf im Voranschlag nur vorgesehen werden, wenn die Vorgaben von Absatz 1 eingehalten werden. Er darf höchstens 4 Prozent des Bruttoertrages einer Einheit der Staatssteuern betragen.
+
+#### § 7b Auswirkung der Schuldenbremsen auf die Jahresrechnung <a id="art-7b"></a>
+
+<sup>1</sup> In der Jahresrechnung ist nachzuweisen, dass das Ausgleichskonto keinen Aufwandüberschuss aufweist und die Schuldengrenze eingehalten ist.
+
+#### § 7c Verletzung der Schuldenbremsen in der Jahresrechnung <a id="art-7c"></a>
+
+<sup>1</sup> Sind bei Rechnungsabschluss die Vorgaben zum Ausgleichskonto oder zur Schuldengrenze verletzt, dürfen nur noch die für die ordentliche und wirtschaftliche Staatstätigkeit unerlässlichen Ausgaben getätigt werden.
+
+<sup>2</sup> Zudem hat der Regierungsrat unverzüglich Massnahmen einzuleiten, mit denen im nächsten Aufgaben- und Finanzplan sowohl für das Voranschlagsjahr als auch für die nachfolgenden Planjahre die Anforderungen der Schuldenbremsen erfüllt werden.
+
+<sup>3</sup> Die Beschränkung der Ausgaben auf die für die ordentliche und wirtschaftliche Staatstätigkeit unerlässlichen Ausgaben gilt so lange, bis ein vom Kantonsrat beschlossener Voranschlag mit gültig festgesetzten Einheiten der Staatssteuern vorliegt, der die Anforderungen der Schuldenbremsen einhält.
 
 ### 2.3 Aufgaben- und Finanzplan
 
@@ -150,7 +176,7 @@ beschliesst:
 
 <sup>2</sup> DieVoranschlagskredite der Erfolgsrechnung werden als Saldo des Aufwandes und des Ertrags festgesetzt (Globalbudget). Aufwand und Ertrag werden separat ausgewiesen.
 
-<sup>3</sup> Die Voranschlagskredite der Investitionsrechnung umfassen die Investitionsausgaben. Die Investitionseinnahmen werden separat ausgewiesen.
+<sup>3</sup> Die Voranschlagskredite der Investitionsrechnung werden als Saldo der Investitionsausgaben und der Investitionseinnahmen festgesetzt (Globalbudget). Die Investitionsausgaben und die Investitionseinnahmen werden separat ausgewiesen.
 
 ##### § 13 Verbindlichkeit der Voranschlagskredite <a id="art-13"></a>
 
@@ -178,7 +204,7 @@ beschliesst:
 
 - a. wenn das Bundesrecht, ein kantonales Gesetz oder ein rechtskräftiger Entscheid eines Gerichtes eine Ausgabe unmittelbar vorschreiben oder eine andere unumgängliche Leistungspflicht besteht,
 - b. bei dringlichen Vorhaben aufgrund unvorhersehbarer Ereignisse, wenn der Aufschub für den Kanton nachteilige Folgen hätte,
-- c. für durchlaufende Beiträge,
+- c. …
 - d. für Abschreibungen und Wertberichtigungen nach § 47.
 
 <sup>2</sup> Die Kreditüberschreitung ist nur zulässig, wenn eine Kompensation innerhalb des bewilligten Voranschlagskredites unverhältnismässig wäre.
@@ -213,7 +239,7 @@ beschliesst:
 
 #### § 19 Betriebliche Steuerung <a id="art-19"></a>
 
-<sup>1</sup> Die Departemente, die Gerichte und die Staatskanzlei erstellen pro Aufgabenbereich eine mehrjährige, in der Regel vierjährige Leistungsplanung.
+<sup>1</sup> Die Departemente, die Gerichte und die Staatskanzlei erstellen pro Aufgabenbereich eine mehrjährige, in der Regel vierjährige Leistungsplanung. Diese ist im Rahmen des ersten Aufgaben- und Finanzplanes einer Legislatur zu erstellen.
 
 <sup>2</sup> Sie geben ihren Organisationseinheiten im Rahmen ihrer rechtlichen Zuständigkeiten einen betrieblichen Leistungsauftrag. Dieser konkretisiert die mehrjährige Leistungsplanung, den Aufgaben- und Finanzplan und den Voranschlag auf Stufe Leistungsgruppen und Leistungen.
 
@@ -271,6 +297,10 @@ Beteiligungsstrategie zur Genehmigung vor.
 <sup>1</sup> Der Regierungsrat bestimmt für jede Organisation, an der der Kanton beteiligt ist, eine Eignerstrategie.
 
 <sup>2</sup> Die Eignerstrategie enthält die unternehmerischen, wirtschaftlichen, politischen, ökologischen und sozialen Ziele des Kantons als Eigner sowie Vorgaben zur Führung, Kontrolle, Effizienz und Transparenz.
+
+<sup>3</sup> Die Eignerstrategie für die konsolidierten Einheiten gemäss § 42 enthält Vorgaben zur maximalen Verschuldung.
+
+<sup>4</sup> Bei Minderheitsbeteiligungen mit tiefem Risiko kann der Regierungsrat auf die Bestimmung einer Eignerstrategie verzichten.
 
 #### § 20f Wahrung der Eignerinteressen <a id="art-20f"></a>
 
@@ -495,7 +525,7 @@ Genehmigung zu unterbreiten.
 - a. führt das für die Rechnungslegung angewandte Regelwerk samt Abweichungen auf,
 - b. fasst die Rechnungslegungsgrundsätze, einschliesslich der wesentlichen Bilanzierungs- und Bewertungsgrundsätze, zusammen,
 - c. bezeichnet die von der Jahresrechnung erfassten Organisationseinheiten,
-- d. enthält einen Beteiligungsspiegel und einen Bericht über die Eventualverpflichtungen,
+- d. enthält einen Bericht über die Eventualverpflichtungen,
 - e. enthält zusätzliche Angaben, die für die Beurteilung der Vermögens-, Finanz- und Ertragslage des Kantons von Bedeutung sind.
 
 ### 4.3 Konsolidierte Rechnung
@@ -634,6 +664,14 @@ Genehmigung zu unterbreiten.
 - b. den Entwurf und die Genehmigung der dazugehörenden Staatsrechnung mit Ausnahme der Behandlung der Rechnungsüberschüsse.
 
 <sup>2</sup> Der konsolidierte Aufgaben- und Finanzplan wird erstmals für die Planjahre 2014 bis 2017 erstellt.
+
+### § 53a Übergangsbestimmung der Änderung vom 11. September 2017 <a id="art-53a"></a>
+
+<sup>1</sup> Für die Berichterstattung in der Jahresrechnung 2017 bleiben die Bestimmungen dieses Gesetzes vor dem Inkrafttreten der Änderung vom 11. September 2017 anwendbar.
+
+### § 53b Schuldenbremsen beim Voranschlag 2018 <a id="art-53b"></a>
+
+<sup>1</sup> Zur Konsolidierung des Finanzhaushaltes des Kantons Luzern darf in Abweichung von § 7a Absatz 2 dieses Gesetzes im Voranschlag 2018 in der Erfolgsrechnung einmalig ein Aufwandüberschuss von höchstens 7 Prozent des Bruttoertrages einer Einheit der Staatssteuern vorgesehen werden. Die übrigen Bestimmungen dieses Gesetzes zu den Schuldenbremsen und deren Auswirkungen gelten unverändert.
 
 ### § 54 Inkrafttreten <a id="art-54"></a>
 
