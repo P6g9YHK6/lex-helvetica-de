@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [653](653%20Automatischer%20Informationsaustausch%20in%20Steuersachen/) | Automatischer Informationsaustausch in Steuersachen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="653%20Automatischer%20Informationsaustausch%20in%20Steuersachen/653.1%20Bundesgesetz%20%C3%BCber%20den%20internationalen%20automatischen%20Informationsaustausch%20in%20Steuersachen%20%28AIAG%29.md">653.1</a> Bundesgesetz vom 18. Dezember 2015 über den internationalen automatischen Informationsaustausch in Steuersachen (AIAG)<br>📄 <a href="653%20Automatischer%20Informationsaustausch%20in%20Steuersachen/653.11%20Verordnung%20%C3%BCber%20den%20internationalen%20automatischen%20Informationsaustausch%20in%20Steuersachen%20%28AIAV%29.md">653.11</a> Verordnung vom 23. November 2016 über den internationalen automatischen Informationsaustausch in Steuersachen (AIAV)</details> |
-| [654](654%20L%C3%A4nderbezogene%20Berichterstattung%20in%20Steuersachen/) | Länderbezogene Berichterstattung in Steuersachen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="654%20L%C3%A4nderbezogene%20Berichterstattung%20in%20Steuersachen/654.1%20Bundesgesetz%20%C3%BCber%20den%20internationalen%20automatischen%20Austausch%20l%C3%A4nderbezogener%20Berichte%E2%80%A6%20%28ALBAG%29.md">654.1</a> Bundesgesetz vom 16. Juni 2017 über den internationalen automatischen Austausch länderbezogener Berichte multinationaler Konzerne (ALBAG)</details> |
+| [654](654%20L%C3%A4nderbezogene%20Berichterstattung%20in%20Steuersachen/) | Länderbezogene Berichterstattung in Steuersachen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="654%20L%C3%A4nderbezogene%20Berichterstattung%20in%20Steuersachen/654.1%20Bundesgesetz%20%C3%BCber%20den%20internationalen%20automatischen%20Austausch%20l%C3%A4nderbezogener%20Berichte%E2%80%A6%20%28ALBAG%29.md">654.1</a> Bundesgesetz vom 16. Juni 2017 über den internationalen automatischen Austausch länderbezogener Berichte multinationaler Konzerne (ALBAG)<br>📄 <a href="654%20L%C3%A4nderbezogene%20Berichterstattung%20in%20Steuersachen/654.11%20Verordnung%20%C3%BCber%20den%20internationalen%20automatischen%20Austausch%20l%C3%A4nderbezogener%20Berichte%E2%80%A6%20%28ALBAV%29.md">654.11</a> Verordnung vom 29. September 2017 über den internationalen automatischen Austausch länderbezogener Berichte multinationaler Konzerne (ALBAV)</details> |
 
 ## Erlasse
 
