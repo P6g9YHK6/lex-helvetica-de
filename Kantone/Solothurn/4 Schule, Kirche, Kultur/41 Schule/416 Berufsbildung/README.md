@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Bereiche
 
@@ -21,6 +21,7 @@
 | [416.112.1](416.112.1%20Gesch%C3%A4ftsreglement%20der%20Beschwerdekommission%20der%20Berufsbildung.md) | Geschäftsreglement der Beschwerdekommission der Berufsbildung |  | 2010-01-01 | 2012-05-01 ([SO GS 2012, 22](https://bgs.so.ch/api/de/change_documents/file_dictionaries/823/pdf_file)) |
 | [416.113.1](416.113.1%20Reglement%20%C3%BCber%20die%20Berufsmaturit%C3%A4t.md) | Reglement über die Berufsmaturität |  | 2014-01-01 | 2015-08-01 ([SO GS 2015, 14](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1036/pdf_file)) |
 | [416.114.1](416.114.1%20Reglement%20f%C3%BCr%20das%20Berufsvorbereitungsjahr%20%28BVJ-Reglement%29.md) | Reglement für das Berufsvorbereitungsjahr | BVJ-Reglement | 2014-04-01 | 2014-04-01 ([SO GS 2014, 3](https://bgs.so.ch/api/de/change_documents/file_dictionaries/966/pdf_file)) |
+| [416.114.2](416.114.2%20Reglement%20f%C3%BCr%20die%20Integrationsvorlehre%20%28INVOL-Reglement%29.md) | Reglement für die Integrationsvorlehre | INVOL-Reglement | 2017-12-01 | 2017-12-01 ([SO GS 2017, 54](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1197/pdf_file)) |
 | [416.116](416.116%20Einf%C3%BChrung%20neuer%20Formen%20der%20Berufsbildung%20im%20Kanton%20Solothurn.md) | Einführung neuer Formen der Berufsbildung im Kanton Solothurn |  | 1997-07-02 | 1997-07-02 |
 | [416.118](416.118%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20die%20Ausbildungskosten%20in%20der%20beruflichen%E2%80%A6.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV); Beitritt des Kantons Solothurn | Berufsfachschulvereinbarung, BFSV | 2002-09-10 | 2007-08-01 ([SO GS 102, 192](https://bgs.so.ch/api/de/change_documents/file_dictionaries/514/pdf_file)) |
 | [416.142](416.142%20Reglement%20%C3%BCber%20die%20Notengebung%20an%20den%20Berufsfachschulen.md) | Reglement über die Notengebung an den Berufsfachschulen |  | 1993-04-30 | 2015-08-01 ([SO GS 2015, 16](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1039/pdf_file)) |
