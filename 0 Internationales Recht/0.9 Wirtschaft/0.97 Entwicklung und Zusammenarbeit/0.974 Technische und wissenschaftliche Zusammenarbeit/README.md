@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 58](https://img.shields.io/badge/Erlasse-58-A3261F)
+![Erlasse: 59](https://img.shields.io/badge/Erlasse-59-A3261F)
 
 ## Bereiche
 
@@ -35,6 +35,7 @@
 | [0.974.224.5](0.974.224.5%20Rahmenabkommen%20%C3%BCber%20die%20wissenschaftliche%20und%20technische%20Zusammenarbeit%20mit%20der%20Republik%20Chile%20%281968%29.md) | Rahmenabkommen vom 5. Dezember 1968 über die wissenschaftliche und technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Chile |  | 1969-10-02 | 1969-10-02 ([AS 1969 1087](https://fedlex.data.admin.ch/eli/oc/1969/1087_1111_1109)) |
 | [0.974.224.9](0.974.224.9%20Abkommen%20mit%20der%20Volksrepublik%20China%20%C3%BCber%20wissenschaftlich-technische%20Zusammenarbeit%20%281989%29.md) | Abkommen vom 24. Februar 1989 zwischen der Schweizerischen Eidgenossenschaft und der Volksrepublik China über wissenschaftlich-technische Zusammenarbeit |  | 1989-02-24 | 1989-02-24 ([AS 1989 637](https://fedlex.data.admin.ch/eli/oc/1989/637_637_637)) |
 | [0.974.226.3](0.974.226.3%20Abkommen%20%C3%BCber%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Republik%20Kolumbien%20%281967%29.md) | Abkommen vom 1. Februar 1967 über technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Kolumbien |  | 1969-11-15 | 1969-11-15 ([AS 1970 238](https://fedlex.data.admin.ch/eli/oc/1970/238_242_242)) |
+| [0.974.227.3](0.974.227.3%20Rahmenabkommen%20mit%20der%20Regierung%20der%20Demokratischen%20Republik%20Kongo%20%C3%BCber%20die%20internationale%E2%80%A6%20%282017%29.md) | Rahmenabkommen vom 24. Oktober 2017 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Demokratischen Republik Kongo über die internationale Zusammenarbeit |  | 2017-12-05 | 2017-12-05 ([AS 2018 37](https://fedlex.data.admin.ch/eli/oc/2018/17)) |
 | [0.974.228.5](0.974.228.5%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Republik%20Costa%20Rica%20%281971%29.md) | Abkommen vom 17. November 1971 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Costa Rica |  | 1972-09-04 | 1972-09-04 ([AS 1972 3101](https://fedlex.data.admin.ch/eli/oc/1972/3101_3155_2937)) |
 | [0.974.232.1](0.974.232.1%20Rahmenabkommen%20mit%20der%20Regierung%20der%20Arabischen%20Republik%20%C3%84gypten%20%C3%BCber%20technische%20und%20finanzielle%E2%80%A6%20%282013%29.md) | Rahmenabkommen vom 20. Januar 2013 zwischen dem Schweizerischen Bundesrat und der Regierung der Arabischen Republik Ägypten über technische und finanzielle Zusammenarbeit sowie humanitäre Hilfe |  | 2013-11-26 | 2013-11-26 ([AS 2014 147](https://fedlex.data.admin.ch/eli/oc/2014/18)) |
 | [0.974.232.3](0.974.232.3%20Rahmenabkommen%20mit%20der%20Regierung%20der%20Republik%20El%20Salvador%20%281999%29.md) | Rahmenabkommen vom 23. Juli 1999 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik El Salvador |  | 1999-10-14 | 1999-10-14 ([AS 2001 60](https://fedlex.data.admin.ch/eli/oc/2001/12)) |
