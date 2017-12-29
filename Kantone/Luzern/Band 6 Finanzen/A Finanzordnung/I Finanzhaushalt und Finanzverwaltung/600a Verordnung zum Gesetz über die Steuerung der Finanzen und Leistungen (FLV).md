@@ -4,7 +4,7 @@ nr: "600a"
 title: "Verordnung zum Gesetz über die Steuerung der Finanzen und Leistungen"
 short: "FLV"
 link: "https://srl.lu.ch/app/de/texts_of_law/600a"
-version_date: "2017-09-01"
+version_date: "2017-12-30"
 type: "Verordnung"
 adopted: "2010-12-17"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FLV)
 
-vom 17.12.2010 (Stand 01.09.2017)
+vom 17.12.2010 (Stand 30.12.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -51,28 +51,31 @@ beschliesst:
 
 ## 2 Steuerung
 
+### 2.0 Controlling
+
+#### § 2a Controller-Gremium <a id="art-2a"></a>
+
+<sup>1</sup> Das Controller-Gremium koordiniert Finanz- und Controllingangelegenheiten, einschliesslich Risiko- und Versicherungsmanagement, zwischen der Dienststelle Finanzen, den Departementen, der Staatskanzlei, dem Kantonsgericht und der Finanzkontrolle und pflegt den Fachaustausch über diese Themen.
+
+<sup>2</sup> Es setzt sich aus einem Vertreter oder einer Vertreterin der Dienststelle Finanzen, den Departementscontrollerinnen und -controllern sowie je einem Vertreter oder einer Vertreterin der Staatskanzlei, des Kantonsgerichtes und der Finanzkontrolle zusammen.
+
+<sup>3</sup> Der Dienststelle Finanzen obliegt die Organisation und die Leitung des Controller-Gremiums sowie die Information der Konferenz der Departementssekretärinnen und -sekretäre über wichtige Themen.
+
 ### 2.1 Finanzpolitische Steuerung
 
 #### § 3 Schulden <a id="art-3"></a>
 
-<sup>1</sup> Schulden im Sinn von § 5 Absatz 1 des Gesetzes über die Steuerung der Finanzen und Leistungen vom 13. September 2010[^art_3-1] (FLG; im Folgenden: Gesetz) sind die kurzfristigen und die langfristigen Finanzverbindlichkeiten ohne die passivierten Investitionsbeiträge.
+<sup>1</sup> …
 
-<sup>2</sup> Die Schuldenziele werden im Legislaturprogramm unter Berücksichtigung allfälliger Ausnahmen von der finanzpolitischen Steuerung gemäss § 5 Absatz 3 des Gesetzes festgelegt.
+<sup>2</sup> Die Schuldenziele werden im Legislaturprogramm unter Berücksichtigung der Schuldengrenze gemäss § 6a Absatz 1 des Gesetzes über die Steuerung der Finanzen und Leistungen vom 13. September 2010[^art_3-1] (FLG; im Folgenden: Gesetz) festgelegt.
 
-[^art_3-1]: SRL Nr. [600](https://srl.lu.ch/data/600/de) (G 2010 252). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_3-1]: SRL Nr. [600](https://srl.lu.ch/data/600/de)
 
 #### § 4 Ausgenommene Infrastrukturprojekte <a id="art-4"></a>
 
-<sup>1</sup> Bei Infrastrukturprojekten gemäss § 5 Absatz 3 des Gesetzes sind Beiträge Dritter ausgenommen (Nettoprinzip). Folgekosten werden nicht berücksichtigt.
+<sup>1</sup> Bei Infrastrukturprojekten gemäss § 5 Absatz 4 des Gesetzes sind Beiträge Dritter ausgenommen (Nettoprinzip). Folgekosten werden nicht berücksichtigt.
 
-#### § 5 Mittelfristiger Ausgleich <a id="art-5"></a>
-
-<sup>1</sup> Massgebend für den fünfjährigen Berechnungszeitraum für den mittelfristigen Rechnungsausgleich gemäss § 6 des Gesetzes sind
-
-- a. der Voranschlagsentwurf (n),
-- b. der für das laufende Jahr festgesetzte Voranschlag ( n–1),
-- c. die Jahresrechnung des vorausgegangenen Jahres ( n–2),
-- d. die Planrechnungen der zwei folgenden Jahre gemäss Aufgaben- und Finanzplan (n+1, n+2).
+#### § 5 … <a id="art-5"></a>
 
 #### § 6 Kennzahlen <a id="art-6"></a>
 
@@ -116,7 +119,7 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat ordnet den Hauptaufgaben insgesamt höchstens 50 Aufgabenbereiche zu.
 
-<sup>2</sup> Die Darstellung der Aufgabenbereiche enthält insbesondere
+<sup>2</sup> Die Darstellung der Aufgabenbereiche basiert auf der mehrjährigen Leistungsplanung und enthält insbesondere
 
 - a. den Bezug zum Legislaturprogramm,
 - b. einen politischen Leistungsauftrag,
@@ -140,9 +143,9 @@ beschliesst:
 
 <sup>1</sup> Die Grundsätze der Rechnungslegung gemäss § 32 des Gesetzes sind auch für die Budgetierung massgebend.
 
-##### § 12 Fehlende Festsetzung des Voranschlags <a id="art-12"></a>
+##### § 12 Unerlässliche Ausgaben <a id="art-12"></a>
 
-<sup>1</sup> Unerlässliche Ausgaben gemäss § 14 Absatz 2 des Gesetzes sind insbesondere
+<sup>1</sup> Unerlässliche Ausgaben gemäss den §§ 7c Absatz 1 und 14 Absatz 2 des Gesetzes sind insbesondere
 
 - a. Personalausgaben für die bestehenden Anstellungen und für die Wiederbesetzung vakanter Stellen,
 - b. Ausgaben, für die aufgrund von § 16 Absatz 1 des Gesetzes eine Kreditüberschreitung bewilligt werden könnte,
@@ -169,7 +172,7 @@ beschliesst:
 
 <sup>4</sup> Über Ausgaben, die in die Zuständigkeit des Regierungsrates fallen, beschliesst dieser spätestens im Zeitpunkt des Nachtragskreditantrags.
 
-<sup>5</sup> Reicht ein Voranschlagskredit der Erfolgsrechnung nicht aus, weil Erträge tiefer als budgetiert ausfallen, ist kein Nachtragskredit erforderlich.
+<sup>5</sup> Reicht ein Voranschlagskredit nicht aus, weil Erträge oder Einnahmen tiefer als budgetiert ausfallen, ist kein Nachtragskredit erforderlich.
 
 ##### § 15 Bewilligte Kreditüberschreitung <a id="art-15"></a>
 
@@ -637,7 +640,7 @@ beschliesst:
 - c. eine Fondsrechnung,
 - d. die finanziellen Zusicherungen, wenn sie bis zum Bilanzstichtag erfolgt sind und nach diesem zu Verpflichtungen führen,
 - e. die Eventualforderungen,
-- f. die Programmvereinbarungen mit dem Bund,
+- f. …
 - g. die Anzahl Vollzeitstellen sowie die Zahl der Auszubildenden in einem Lehrverhältnis und der Praktikantinnen und Praktikanten.
 
 <sup>2</sup> Als finanzielle Zusicherungen gelten insbesondere
@@ -675,5 +678,5 @@ G 2010 371
 
 ## Anhänge
 
-- [Anhang 1: Liste der massgeblichen Rechnungslegungsnormen und der Abweichungen davon (§ 37 Abs. 3)](https://srl.lu.ch/api/annex_document_dictionaries/1026)
-- [Anhang 2: Bestimmungen gemäss § 32 Absatz 1c](https://srl.lu.ch/api/annex_document_dictionaries/1027)
+- [Anhang 1: Liste der massgeblichen Rechnungslegungsnormen und der Abweichungen davon (§ 37 Abs. 3)](https://srl.lu.ch/api/annex_document_dictionaries/1261)
+- [Anhang 2: Bestimmungen gemäss § 32 Absatz 1c](https://srl.lu.ch/api/annex_document_dictionaries/1262)
