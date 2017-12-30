@@ -2,14 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [962.1](962.1%20Einf%C3%BChrungsgesetz%20zur%20Schweizerischen%20Straf-%20und%20Jugendstrafprozessordnung%20%28EG-StPO%29.md) | Einführungsgesetz zur Schweizerischen Straf- und Jugendstrafprozessordnung | EG-StPO | 2003-07-01 | 2015-06-01 ([SG 2015-049](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1545/pdf_file)) |
-| [962.101](962.101%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20f%C3%BCr%20den%20Vollzug%20von%20Landesverweisungen.md) | Verordnung über die Zuständigkeit für den Vollzug von Landesverweisungen |  | 2016-10-01 | 2016-10-01 |
 | [962.11](962.11%20Strafprozessverordnung%20%28StPV%29.md) | Strafprozessverordnung | StPV | 2005-09-01 | 2013-11-01 ([SG 2013-016](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1415/pdf_file)) |
 | [962.13](962.13%20Verordnung%20%C3%BCber%20das%20Zwangsmassnahmengericht.md) | Verordnung über das Zwangsmassnahmengericht |  | 2003-07-01 | 2011-01-01 |
 | [962.14](962.14%20Verordnung%20%C3%BCber%20die%20Gef%C3%A4ngnisse%20und%20Vollzugsanstalten.md) | Verordnung über die Gefängnisse und Vollzugsanstalten |  | 2006-01-01 | 2013-01-01 |
