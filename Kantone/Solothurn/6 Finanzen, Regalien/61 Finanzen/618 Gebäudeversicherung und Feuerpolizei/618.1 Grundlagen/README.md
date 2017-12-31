@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -18,4 +18,3 @@
 | [618.115.1](618.115.1%20Beitritt%20der%20Solothurnischen%20Geb%C3%A4udeversicherung%20zum%20Schweizerischen%20Pool%20f%C3%BCr%20Erdbebenversicherung.md) | Beitritt der Solothurnischen Gebäudeversicherung zum Schweizerischen Pool für Erdbebenversicherung |  | 1978-10-25 | 1978-10-25 |
 | [618.181](618.181%20Pr%C3%A4mientarif%20der%20Solothurnischen%20Geb%C3%A4udeversicherung.md) | Prämientarif der Solothurnischen Gebäudeversicherung |  | 1998-01-01 | 2015-01-01 ([SO GS 2014, 17](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1012/pdf_file)) |
 | [618.182](618.182%20Reglement%20%C3%BCber%20die%20Einzelrisikobewertung.md) | Reglement über die Einzelrisikobewertung |  | 1987-01-01 | 1987-01-01 |
-| [618.185.1](618.185.1%20Kaminfegertarif%20f%C3%BCr%20den%20Kanton%20Solothurn.md) | Kaminfegertarif für den Kanton Solothurn |  | 2005-07-01 | 2009-07-01 |
