@@ -3,7 +3,7 @@ canton: "BL"
 nr: "371"
 title: "Kantonalbankgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/371"
-version_date: "2005-01-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "2004-06-24"
 in_force_since: "2005-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Kantonalbankgesetz
 
-Vom 24.06.2004 (Stand 01.01.2005)
+Vom 24.06.2004 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -42,9 +42,9 @@ beschliesst:
 
 ### § 4 Staatsgarantie <a id="art-4"></a>
 
-<sup>1</sup> Der Kanton haftet für alle Verbindlichkeiten der Bank, soweit ihre eigenen Mittel nicht ausreichen.
+<sup>1</sup> Der Kanton haftet für alle Verbindlichkeiten der Bank, soweit ihre eigenen Mittel nicht ausreichen. Das Zertifikatskapital ist von der Staatsgarantie ausgenommen.
 
-<sup>2</sup> Die Bank leistet dem Kanton für die Staatsgarantie eine Abgeltung, welche sich aus dem Risikobetrag und der Ausfallwahrscheinlichkeit berechnet. Die Verordnung regelt das Nähere.
+<sup>2</sup> Die Bank leistet dem Kanton für die Staatsgarantie eine Abgeltung. Der Regierungsrat regelt das Nähere.
 
 ## 2 Grundkapital und Reserven
 
@@ -52,7 +52,7 @@ beschliesst:
 
 <sup>1</sup> Das Grundkapital der Bank besteht aus dem Dotationskapital und dem Zertifikatskapital.
 
-<sup>2</sup> Das Dotationskapital wird vom Kanton beschafft und kann durch Beschluss des Landrates erhöht oder herabgesetzt werden. Die Bank verzinst es zu Selbstkosten.
+<sup>2</sup> Das Dotationskapital wird vom Kanton beschafft und kann durch Beschluss des Landrates erhöht oder herabgesetzt werden.
 
 <sup>3</sup> Das Zertifikatskapital wird von der Bank durch Ausgabe von Zertifikaten beschafft. Es darf höchstens die Hälfte des Dotationskapitals betragen. Die Zertifikate geben Anrecht auf eine Ausschüttung, auf den Bezug neuer Zertifikate und auf einen verhältnismässigen Anteil am Ergebnis einer allfälligen Liquidation. Bei Emissionen für eigene Zwecke kann der Bankrat das Bezugsrecht der bisherigen Zertifikatsinhaberinnen und -inhaber ganz oder teilweise ausschliessen. Mitwirkungsrechte sind mit den Zertifikaten nicht verbunden.
 
@@ -78,15 +78,13 @@ beschliesst:
 
 ## 4 Aufsicht und Verwaltung
 
-### § 8 Aufsicht <a id="art-8"></a>
+### § 8 Oberaufsicht <a id="art-8"></a>
 
 <sup>1</sup> Die Bank steht unter der Oberaufsicht des Landrates.
 
-<sup>2</sup> Dem Landrat steht auf Antrag des Regierungsrates die Genehmigung des vom Bankrat jährlich erstatteten Geschäftsberichtes und der Jahresrechnung zu. Die Finanzkommission des Landrates wird über den Geschäftsgang und andere wichtige Angelegenheiten vertraulich orientiert.
+<sup>2</sup> Die Finanzkommission des Landrates wird über den Geschäftsgang und andere wichtige Angelegenheiten vertraulich orientiert.
 
-<sup>3</sup> Die Bank untersteht der Aufsicht durch die Eidgenössische Bankenkommission (EBK) gemäss dem Bundesgesetz über die Banken und Sparkassen vom 8. November 1934[^art_8-1]. Neben der Aufsicht gemäss Absatz 1 überwacht der Regierungsrat den Vollzug rechtskräftiger Anordnungen der EBK.
-
-[^art_8-1]: SR [952.0](https://db.clex.ch/link/Bund/952.0/de)
+<sup>3</sup> …
 
 ### § 9 Verwaltungsorgane <a id="art-9"></a>
 
@@ -94,13 +92,15 @@ beschliesst:
 
 ### § 10 Bankrat <a id="art-10"></a>
 
-<sup>1</sup> Der Bankrat besteht aus 9 bis 11 Mitgliedern. 1 Mitglied des Regierungsrates gehört dem Bankrat an. Er wird vom Landrat auf Vorschlag des Regierungsrates gewählt. Der Landrat ist an die Wahlvorschläge gebunden.
+<sup>1</sup> Der Bankrat besteht aus 7 bis 9 Mitgliedern, darin eingeschlossen der Bankratspräsident oder die Bankratspräsidentin.
+
+<sup>1<sup>bis</sup></sup> Das Präsidium und die weiteren Mitglieder werden vom Regierungsrat gewählt. Im Übrigen konstituiert sich der Bankrat selbst.
 
 <sup>2</sup> Die Mitglieder des Bankrates sollen wirtschaftliche Zusammenhänge kennen, unternehmerisch denken und über allgemeine Kenntnisse des Bankgeschäfts oder andere für die Bank wichtige Kompetenzen verfügen.
 
-<sup>3</sup> Die Mitgliedschaft im Bankrat endet mit dem 70. Altersjahr.
+<sup>3</sup> …
 
-<sup>4</sup> Der Bankrat konstituiert sich selbst.
+<sup>4</sup> …
 
 ### § 11 Aufgaben des Bankrates <a id="art-11"></a>
 
@@ -112,7 +112,9 @@ beschliesst:
 
 ### § 12 Bankausschüsse <a id="art-12"></a>
 
-<sup>1</sup> Der Bankrat wählt aus seiner Mitte und auf die gleiche Amtsdauer ständige Bankausschüsse mit Fachaufgaben und regelt deren Organisation. Die Ausschüsse rapportieren dem Bankrat über ihre Tätigkeit.
+<sup>1</sup> Der Bankrat wählt aus seiner Mitte und auf die gleiche Amtsdauer ständige Bankausschüsse mit Fachaufgaben und regelt deren Organisation.
+
+<sup>2</sup> Die Ausschüsse rapportieren dem Bankrat über ihre Tätigkeit.
 
 ### § 13 Geschäftsleitung <a id="art-13"></a>
 
@@ -122,7 +124,7 @@ beschliesst:
 
 ### § 14 Externe und interne Revision <a id="art-14"></a>
 
-<sup>1</sup> Der Regierungsrat beauftragt eine von der Eidgenössischen Bankenkommission anerkannte Revisionsstelle mit der Prüfung der Jahresrechnung.
+<sup>1</sup> Der Regierungsrat beauftragt eine von der Eidgenössischen Finanzmarktaufsicht anerkannte Revisionsstelle mit der Prüfung der Jahresrechnung.
 
 <sup>2</sup> Die Revisionsstelle berichtet dem Regierungsrat zuhanden des Landrates über die Ergebnisse der Revision, insbesondere über:
 
@@ -148,11 +150,13 @@ beschliesst:
 
 ### § 16 Reingewinn <a id="art-16"></a>
 
-<sup>1</sup> Der verfügbare Reingewinn eines Geschäftsjahres ergibt sich aus dem nach den Vorschriften des Bundesgesetzes über die Banken und Sparkassen errechneten Jahresgewinn abzüglich der Verzinsung des Dotationskapitals und der Abgeltung der Staatsgarantie.
+<sup>1</sup> Der verfügbare Reingewinn eines Geschäftsjahres ergibt sich aus dem nach den Vorschriften des Bundesgesetzes vom 8. November 1934[^art_16-1] über die Banken und Sparkassen errechneten Jahresgewinn.
 
-<sup>2</sup> Von diesem Reingewinn ist die Ausschüttung auf die Zertifikate sowie ein angemessener Gewinnvortrag abzuziehen.
+<sup>2</sup> Von diesem verfügbaren Reingewinn wird eine Entschädigung für die Staatsgarantie abgezogen, sofern im betreffenden Berichtsjahr ein Jahresgewinn in ausreichendem Ausmass erzielt wird. Näheres regelt der Regierungsrat.
 
-<sup>3</sup> Der verbleibende Rest wird so aufgeteilt, dass die Ablieferung an die Staatskasse in der Regel gleich hoch ist wie die Reservedotierung.
+<sup>3</sup> Vom noch zur Verfügung stehenden Reingewinn erfolgen eine anteilsmässig gleich hohe Ausschüttung auf dem Dotations- und Zertifikatskapital sowie eine Zuweisung an die Reserve in der Regel in gleicher Höhe wie die Gewinnausschüttung auf dem Dotationskapital.
+
+[^art_16-1]: SR [952.0](https://db.clex.ch/link/Bund/952.0/de)
 
 ## 6 Schlussbestimmungen
 
@@ -168,12 +172,10 @@ beschliesst:
 
 [^art_18-1]: Vom Regierungsrat am 14. September 2004 auf den 1. Januar 2005 in Kraft gesetzt.
 
-### § 19 Übergangsbestimmung <a id="art-19"></a>
-
-<sup>1</sup> Die bisherigen Mitglieder des Bankrates sind bis zum Ablauf der laufenden Amtsperiode (30. Juni 2007) gewählt.
+### § 19 … <a id="art-19"></a>
 
 GS 35.0241
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2975)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2979)
