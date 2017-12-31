@@ -3,7 +3,7 @@ canton: "BL"
 nr: "311"
 title: "Finanzkontrollgesetz Basel-Landschaft"
 link: "https://bl.clex.ch/app/de/texts_of_law/311"
-version_date: "2014-04-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "2008-12-10"
 in_force_since: "2009-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Finanzkontrollgesetz Basel-Landschaft
 
-Vom 10.12.2008 (Stand 01.04.2014)
+Vom 10.12.2008 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -65,7 +65,7 @@ beschliesst[^preamble-2]
 
 <sup>1</sup> Das Personalrecht des Kantons findet auf die Vorsteherin oder den Vorsteher sowie das Personal der Finanzkontrolle Anwendung. Vorbehalten bleiben die Bestimmungen dieses Gesetzes oder Spezialbestimmungen in anderen Gesetzen.
 
-<sup>2</sup> Die Vorsteherin oder der Vorsteher der Finanzkontrolle ist im Rahmen des Voranschlags für alle Personalgeschäfte der Finanzkontrolle zuständig, insbesondere für Einstellungen, Beförderungen und Entlassungen.
+<sup>2</sup> Der Vorsteher oder die Vorsteherin ist im Rahmen des vom Landrat beschlossenen Budgetkredits für alle Personalgeschäfte der Finanzkontrolle zuständig, insbesondere für Einstellungen, Beförderungen und Entlassungen.
 
 <sup>3</sup> Personalgeschäfte betreffend die stellvertretende Vorsteherin oder den stellvertretenden Vorsteher, welche Anstellung, Kündigung oder wesentliche Änderungen des Arbeitsvertrags beinhalten, müssen vom Begleitausschuss genehmigt werden.
 
@@ -79,13 +79,24 @@ beschliesst[^preamble-2]
 
 <sup>1</sup> Für die Haushaltführung der Finanzkontrolle gilt die Finanzhaushaltgesetzgebung, soweit dieses Gesetz keine besonderen Vorschriften enthält.
 
-<sup>2</sup> Über die vom Landrat bewilligten Kredite verfügt die Finanzkontrolle in eigener Kompetenz.
+<sup>2</sup> Der Vorsteher oder die Vorsteherin:
 
-### § 8 Voranschlag <a id="art-8"></a>
+- a. verfügt in eigener Kompetenz über die vom Landrat beschlossenen Budgetkredite;
+- b. beschliesst in eigener Kompetenz über Kreditüberschreitungen und Kreditübertragungen;
+- c. bewilligt in eigener Kompetenz die Ausgaben, für die nicht der Landrat zuständig ist;
+- d. sorgt für ein zweckmässiges Controlling.
 
-<sup>1</sup> Der Voranschlagsentwurf und Nachtragskreditbegehren der Finanzkontrolle werden dem Landrat unverändert unterbreitet.
+<sup>3</sup> Nachtragskreditbegehren der Finanzkontrolle werden dem Landrat unverändert unterbreitet.
 
-<sup>2</sup> Regierungsrat und Begleitausschuss können sie zuhanden des Landrates kommentieren.
+<sup>4</sup> Der Regierungsrat kann dem Landrat Antrag auf Änderung der Nachtragkreditbegehren der Finanzkontrolle stellen.
+
+### § 8 Aufgaben- und Finanzplan <a id="art-8"></a>
+
+<sup>1</sup> Die Finanzkontrolle erstellt ihren eigenen Aufgaben- und Finanzplan.
+
+<sup>2</sup> Der Regierungsrat übernimmt den Aufgaben- und Finanzplan der Finanzkontrolle unverändert in denjenigen des Kantons.
+
+<sup>3</sup> Er kann dem Landrat Antrag auf Änderung des Aufgaben- und Finanzplans der Finanzkontrolle stellen.
 
 ### § 9 Rechnungsstellung von Leistungen <a id="art-9"></a>
 
@@ -296,4 +307,4 @@ GS 36.1117
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2711)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2715)
