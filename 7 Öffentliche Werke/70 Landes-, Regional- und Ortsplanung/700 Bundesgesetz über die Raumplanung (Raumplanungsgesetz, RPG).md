@@ -3,8 +3,8 @@ sr: "700"
 title: "Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)"
 short: "RPG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20160101/de"
-version_date: "2016-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20180101/de"
+version_date: "2018-01-01"
 type: "Bundesgesetz"
 adopted: "1979-06-22"
 in_force_since: "1980-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Raumplanungsgesetz, RPG)[^raumplanungsgesetz_rpg_1-1]
 
-vom 22. Juni 1979 (Stand am 1. Januar 2016)
+vom 22. Juni 1979 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -36,7 +36,7 @@ Ziele
 
 <sup>1</sup> Bund, Kantone und Gemeinden sorgen dafür, dass der Boden haushälterisch genutzt und das Baugebiet vom Nichtbaugebiet getrennt wird.[^art_1-1] Sie stimmen ihre raumwirksamen Tätigkeiten aufeinander ab und verwirklichen eine auf die erwünschte Entwicklung des Landes ausgerichtete Ordnung der Besiedlung. Sie achten dabei auf die natürlichen Gegebenheiten sowie auf die Bedürfnisse von Bevölkerung und Wirtschaft.
 
-<sup>2</sup> Sie unterstützen mit Massnahmen der Raumplanung insbesondere die Bestrebungen,
+<sup>2</sup> Sie unterstützen mit Massnahmen der Raumplanung insbesondere die Bestrebungen:
 
 - a. die natürlichen Lebensgrundlagen wie Boden, Luft, Wasser, Wald und die Landschaft zu schützen;
 
@@ -69,9 +69,9 @@ Planungspflicht
 
 Planungsgrundsätze
 
-<sup>1</sup> Die mit Planungsaufgaben betrauten Behörden achten auf die nachstehenden Grundsätze:
+<sup>1</sup> Die mit Planungsaufgaben betrauten Behörden achten auf die nachstehenden Grundsätze.
 
-<sup>2</sup> Die Landschaft ist zu schonen. Insbesondere sollen
+<sup>2</sup> Die Landschaft ist zu schonen. Insbesondere sollen:
 
 - a.[^art_3-1] der Landwirtschaft genügende Flächen geeigneten Kulturlandes, insbesondere Fruchtfolgeflächen, erhalten bleiben;
 - b. Siedlungen, Bauten und Anlagen sich in die Landschaft einordnen;
@@ -79,7 +79,7 @@ Planungsgrundsätze
 - d. naturnahe Landschaften und Erholungsräume erhalten bleiben;
 - e. die Wälder ihre Funktionen erfüllen können.
 
-<sup>3</sup> Die Siedlungen sind nach den Bedürfnissen der Bevölkerung zu gestalten und in ihrer Ausdehnung zu begrenzen. Insbesondere sollen
+<sup>3</sup> Die Siedlungen sind nach den Bedürfnissen der Bevölkerung zu gestalten und in ihrer Ausdehnung zu begrenzen. Insbesondere sollen:
 
 - a.[^art_3-2] Wohn- und Arbeitsgebiete einander zweckmässig zugeordnet sein und schwergewichtig an Orten geplant werden, die auch mit dem öffentlichen Verkehr angemessen erschlossen sind;
 
@@ -89,7 +89,7 @@ a<sup>bis</sup>.[^art_3-3] Massnahmen getroffen werden zur besseren Nutzung der 
 - d. günstige Voraussetzungen für die Versorgung mit Gütern und Dienstleistungen sichergestellt sein;
 - e. Siedlungen viele Grünflächen und Bäume enthalten.
 
-<sup>4</sup> Für die öffentlichen oder im öffentlichen Interesse liegenden Bauten und Anlagen sind sachgerechte Standorte zu bestimmen. Insbesondere sollen
+<sup>4</sup> Für die öffentlichen oder im öffentlichen Interesse liegenden Bauten und Anlagen sind sachgerechte Standorte zu bestimmen. Insbesondere sollen:
 
 - a. regionale Bedürfnisse berücksichtigt und störende Ungleichheiten abgebaut werden;
 - b. Einrichtungen wie Schulen, Freizeitanlagen oder öffentliche Dienste für die Bevölkerung gut erreichbar sein;
@@ -152,20 +152,32 @@ Grundlagen
 
 - a. sich für die Landwirtschaft eignen;
 - b. besonders schön, wertvoll, für die Erholung oder als natürliche Lebensgrundlage bedeutsam sind;
+
+b<sup>bis</sup>.[^art_6-3] sich für die Produktion von Elektrizität aus erneuerbaren Energien eignen;
+
 - c. durch Naturgefahren oder schädliche Einwirkungen erheblich bedroht sind.
 
-<sup>3</sup> In den Grundlagen geben sie auch Aufschluss über den Stand und die bisherige Entwicklung:[^art_6-3]
+<sup>3</sup> In den Grundlagen geben sie auch Aufschluss über den Stand und die bisherige Entwicklung:[^art_6-4] a.[^art_6-5] ihres Siedlungsgebietes;
 
-- a.[^art_6-4] ihres Siedlungsgebietes; b. des Verkehrs, der Versorgung sowie der öffentlichen Bauten und Anlagen.
-- c.[^art_6-5] ihres Kulturlandes.
+- b.[^art_6-6] des Verkehrs;
+
+b<sup>bis</sup>.[^art_6-7] der Versorgung, insbesondere mit Elektrizität aus erneuerbaren Energien;
+
+b<sup>ter</sup>.[^art_6-8] der öffentlichen Bauten und Anlagen;
+
+- c.[^art_6-9] ihres Kulturlandes.
 
 <sup>4</sup> Sie berücksichtigen die Konzepte und Sachpläne des Bundes, die Richtpläne der Nachbarkantone sowie regionale Entwicklungskonzepte und Pläne.
 
 [^art_6-1]: Aufgehoben durch Ziff. I des BG vom 15. Juni 2012, mit Wirkung seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049). 
 [^art_6-2]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049). 
-[^art_6-3]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049). 
+[^art_6-3]: Eingefügt durch Anhang Ziff. II 5 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561). 
 [^art_6-4]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049). 
-[^art_6-5]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049). 
+[^art_6-5]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049). 
+[^art_6-6]: Fassung gemäss Anhang Ziff. II 5 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561). 
+[^art_6-7]: Eingefügt durch Anhang Ziff. II 5 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561). 
+[^art_6-8]: Eingefügt durch Anhang Ziff. II 5 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561). 
+[^art_6-9]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049). 
 
 #### Art. 7 <a id="art-7"></a>
 
@@ -207,6 +219,14 @@ Richtplaninhalt im Bereich Siedlung
 
 [^art_8a-1]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Mai 2014 (AS 2014 899; BBl 2010 1049). 
 [^art_8a-2]: Urspünglich Art. 8 Abs. 2 und 3. Eingefügt durch Ziff. I des BG vom 17. Dez. 2010 (AS 2011 2913; BBl 2007 5765). Aufgehoben durch Art. 24 Ziff. 2 des Zweitwohnungsgesetzes vom 20. März 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5657; BBl 2014 2287). 
+
+#### Art. 8b[^art_8b-1] <a id="art-8b"></a>
+
+Richtplaninhalt im Bereich Energie
+
+Der Richtplan bezeichnet die für die Nutzung erneuerbarer Energien geeigneten Gebiete und Gewässerstrecken.
+
+[^art_8b-1]: Eingefügt durch Anhang Ziff. II 5 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561). 
 
 #### Art. 9 <a id="art-9"></a>
 
@@ -333,7 +353,7 @@ Zonenkonforme Bauten und Anlagen in der Landwirtschaftszone
 [^art_16a-2]: Eingefügt durch Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097). 
 [^art_16a-3]: Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097). 
 
-##### Art. 16a<sup>bis 34</sup> Bauten und Anlagen für die Haltung und Nutzung von Pferden <a id="art-16abis"></a>
+##### Art. 16a<sup>bis 39</sup> Bauten und Anlagen für die Haltung und Nutzung von Pferden <a id="art-16abis"></a>
 
 <sup>1</sup> Bauten und Anlagen, die zur Haltung von Pferden nötig sind, werden auf einem bestehenden landwirtschaftlichen Gewerbe im Sinne des Bundesgesetzes vom 4. Oktober 1991[^art_16a-4] über das bäuerliche Bodenrecht als zonenkonform bewilligt, wenn dieses Gewerbe über eine überwiegend betriebseigene Futtergrundlage und Weiden für die Pferdehaltung verfügt.
 
@@ -362,7 +382,7 @@ Benutzungsverbot und Beseitigung[^art_16b-2]
 
 Schutzzonen
 
-<sup>1</sup> Schutzzonen umfassen
+<sup>1</sup> Schutzzonen umfassen:
 
 - a. Bäche, Flüsse, Seen und ihre Ufer;
 - b. besonders schöne sowie naturkundlich oder kulturgeschichtlich wertvolle Landschaften;
@@ -433,9 +453,9 @@ Baubewilligung
 
 <sup>1</sup> Bauten und Anlagen dürfen nur mit behördlicher Bewilligung errichtet oder geändert werden.
 
-<sup>2</sup> Voraussetzung einer Bewilligung ist, dass
+<sup>2</sup> Voraussetzung einer Bewilligung ist, dass:
 
-- a. die Bauten und Anlagen dem Zweck der Nutzungszone entsprechen und
+- a. die Bauten und Anlagen dem Zweck der Nutzungszone entsprechen; und
 - b. das Land erschlossen ist.
 
 <sup>3</sup> Die übrigen Voraussetzungen des Bundesrechts und des kantonalen Rechts bleiben vorbehalten.
@@ -486,7 +506,7 @@ Nichtlandwirtschaftliche Nebenbetriebe ausserhalb der Bauzonen
 
 <sup>3</sup> Die Existenz des Nebenbetriebs ist im Grundbuch anzumerken.
 
-<sup>4</sup> Nichtlandwirtschaftliche Nebenbetriebe bilden Bestandteile des landwirtschaftlichen Gewerbes und unterstehen dem Realteilungs- und Zerstückelungsverbot nach den Artikeln 58–60 des Bundesgesetzes vom 4. Oktober 1991[^art_24b-8] über das bäuerliche Bodenrecht.
+<sup>4</sup> Nichtlandwirtschaftliche Nebenbetriebe bilden Bestandteile des landwirtschaftlichen Gewerbes und unterstehen dem Realteilungs- und Zerstückelungsverbot nach den Artikeln 58–60 des Bundesgesetzes vom 4. Oktober 1991 über das bäuerliche Bodenrecht.
 
 <sup>5</sup> Die Bestimmungen des Bundesgesetzes vom 4. Oktober 1991 über das bäuerliche Bodenrecht betreffend die nichtlandwirtschaftlichen Nebengewerbe finden auf die Nebenbetriebe keine Anwendung.
 
@@ -497,7 +517,6 @@ Nichtlandwirtschaftliche Nebenbetriebe ausserhalb der Bauzonen
 [^art_24b-5]: Eingefügt durch Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097). 
 [^art_24b-6]: Eingefügt durch Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097). 
 [^art_24b-7]: Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3637; BBl 2005 7097). 
-[^art_24b-8]: SR 211.412.11 
 
 ##### Art. 24c[^art_24c-1] <a id="art-24c"></a>
 
@@ -532,9 +551,8 @@ Landwirtschaftsfremde Wohnnutzung und schützenswerte Bauten und Anlagen[^art_24
 - a. diese von der zuständigen Behörde unter Schutz gestellt worden sind; und
 - b. ihre dauernde Erhaltung nicht anders sichergestellt werden kann.
 
-<sup>3</sup> Bewilligungen nach diesem Artikel dürfen nur erteilt werden, wenn:[^art_24d-6]
+<sup>3</sup> Bewilligungen nach diesem Artikel dürfen nur erteilt werden, wenn:[^art_24d-6] a. die Baute oder Anlage für den bisherigen Zweck nicht mehr benötigt wird, für die vorgesehene Nutzung geeignet ist und keine Ersatzbaute zur Folge hat, die nicht notwendig ist;
 
-- a. die Baute oder Anlage für den bisherigen Zweck nicht mehr benötigt wird, für die vorgesehene Nutzung geeignet ist und keine Ersatzbaute zur Folge hat, die nicht notwendig ist;
 - b. die äussere Erscheinung und die bauliche Grundstruktur im Wesentlichen unverändert bleiben;
 - c. höchstens eine geringfügige Erweiterung der bestehenden Erschliessung notwendig ist und sämtliche Infrastrukturkosten, die im Zusammenhang mit der vollständigen Zweckänderung der Bauten und Anlagen anfallen, auf deren Eigentümer überwälzt werden;
 - d. die landwirtschaftliche Bewirtschaftung des umliegenden Grundstücks nicht gefährdet ist;
@@ -669,7 +687,7 @@ Kantonales Recht
 
 <sup>2</sup> Das kantonale Recht sieht wenigstens ein Rechtsmittel vor gegen Verfügungen und Nutzungspläne, die sich auf dieses Gesetz und seine kantonalen und eidgenössischen Ausführungsbestimmungen stützen.
 
-<sup>3</sup> Es gewährleistet
+<sup>3</sup> Es gewährleistet:
 
 - a.[^art_33-1] die Legitimation mindestens im gleichen Umfang wie für die Beschwerde in öffentlich-rechtlichen Angelegenheiten an das Bundesgericht;
 - b. die volle Überprüfung durch wenigstens eine Beschwerdebehörde.
@@ -703,7 +721,7 @@ Bundesrecht
 
 Fristen für Nutzungspläne[^art_35-1]
 
-<sup>1</sup> Die Kantone sorgen dafür, dass
+<sup>1</sup> Die Kantone sorgen dafür, dass:
 
 - a.[^art_35-2] …
 - b. die Nutzungspläne rechtzeitig erstellt werden, spätestens jedoch acht Jahre nach Inkrafttreten dieses Gesetzes vorliegen.
