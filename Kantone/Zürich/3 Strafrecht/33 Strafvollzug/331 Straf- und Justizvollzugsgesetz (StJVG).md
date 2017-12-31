@@ -4,7 +4,7 @@ nr: "331"
 title: "Straf- und Justizvollzugsgesetz"
 short: "StJVG"
 link: "https://www.lexfind.ch/fe/de/tol/22445"
-version_date: "2017-01-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -39,6 +39,12 @@ Dieses Gesetz ergänzt den Deliktskatalog des Schweizerischen Strafgesetzbuches[
 <sup>2</sup> Die Bestimmungen des Strafgesetzbuches[^n6] (Art. 333 und 334) und des Jugendstrafgesetzes[^n7] über dessen Verhältnis zu den Vorschriften anderer Bundesgesetze gelten sinngemäss für das kantonale Strafrecht.
 
 <sup>3</sup> Der Regierungsrat kann durch Verordnung Bestimmungen über die Gegenstände erlassen, für die das Strafgesetzbuch[^n6] eine Verordnungskompetenz des Bundesrates begründet, soweit dieser keine Vorschriften erlässt.
+
+### Übertretungsstrafrecht der Gemeinden
+
+#### § 2 a.[^n20] <a id="art-2a"></a>
+
+Die Gemeinden sind befugt, in ihren Erlassen Bussen bis zu Fr. 500 vorzusehen.
 
 ### Zuständige Direktion
 
@@ -148,9 +154,9 @@ b. der Jugendanwaltschaft, wenn sie ein Verfahren gemäss Art. 3 Abs. 2 JStG[^
 
 #### a. Geldstrafen und Bussen
 
-##### § 15.[^n12] <a id="art-15"></a>
+##### § 15.[^n21] <a id="art-15"></a>
 
-Der Regierungsrat regelt unter Vorbehalt von §§ 92 und 170 Abs. 4 GOG[^n5] die Zuständigkeit für den Bezug von Bussen und Geldstrafen in einer Verordnung. Er kann eine einzige Stelle mit dem Bezug betrauen.
+Der Regierungsrat regelt unter Vorbehalt von §§ 92 und 173 GOG[^n5] die Zuständigkeit für den Bezug von Bussen und Geldstrafen in einer Verordnung. Er kann eine einzige Stelle mit dem Bezug betrauen.
 
 #### b. Massnahmen im Sinne von
 
@@ -639,3 +645,7 @@ Mit Inkrafttreten dieses Gesetzes wird das Gesetz über das kantonale Strafrecht
 [^n18]: Fassung gemäss G vom 6. Juni 2016 (OS 71, 461; ABl 2015-11-20). In Kraft seit 1. Januar 2017.
 
 [^n19]: Aufgehoben durch G vom 6. Juni 2016 (OS 71, 461; ABl 2015-11-20). In Kraft seit 1. Januar 2017.
+
+[^n20]: Eingefügt durch Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013- 04-19). In Kraft seit 1. Januar 2018.
+
+[^n21]: Fassung gemäss Berichtigung vom 24. Februar 2020 (OS 75, 31). In Kraft seit 24. Februar 2020.

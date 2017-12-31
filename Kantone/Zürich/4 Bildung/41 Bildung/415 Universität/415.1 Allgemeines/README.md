@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -15,9 +15,10 @@
 | [415.111.411](415.111.411%20Allgemeine%20Hausordnung%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Allgemeine Hausordnung der Universität Zürich |  | 2010-04-01 | 2017-12-01 |
 | [415.111.42](415.111.42%20Verordnung%20%C3%BCber%20die%20Parkanlage%20der%20Universit%C3%A4t%20Z%C3%BCrich-Irchel.md) | Verordnung über die Parkanlage der Universität Zürich-Irchel |  | 1988-01-01 | 1988-01-01 |
 | [415.111.6](415.111.6%20Geb%C3%BChrenordnung%20f%C3%BCr%20die%20Ben%C3%BCtzung%20von%20Universit%C3%A4tsr%C3%A4umen.md) | Gebührenordnung für die Benützung von Universitätsräumen |  | 1986-10-01 | 1986-10-01 |
-| [415.111.7](415.111.7%20Verordnung%20%C3%BCber%20Organisation%20und%20Verfahren%20der%20Rekurskommission%20der%20Z%C3%BCrcher%20Hochschulen%20%28VoRK%29.md) | Verordnung über Organisation und Verfahren der Rekurskommission der Zürcher Hochschulen | VoRK | 2004-01-01 | 2007-08-01 |
+| [415.111.7](415.111.7%20Verordnung%20%C3%BCber%20Organisation%20und%20Verfahren%20der%20Rekurskommission%20der%20Z%C3%BCrcher%20Hochschulen%20%28VoRK%29.md) | Verordnung über Organisation und Verfahren der Rekurskommission der Zürcher Hochschulen | VoRK | 2004-01-01 | 2018-01-01 |
 | [415.112](415.112%20Finanzreglement%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Finanzreglement der Universität Zürich |  | 2001-01-01 | 2010-01-01 |
 | [415.113](415.113%20Verordnung%20%C3%BCber%20die%20Einwerbung%20und%20die%20Verwendung%20zus%C3%A4tzlicher%20Mittel%20%28Fundraising%29%20der%20Universit%C3%A4t%E2%80%A6.md) | Verordnung über die Einwerbung und die Verwendung zusätzlicher Mittel (Fundraising) der Universität Zürich |  | 2015-06-01 | 2016-09-01 |
+| [415.114](415.114%20Verordnung%20%C3%BCber%20die%20Verleihung%20der%20W%C3%BCrde%20eines%20Ehrendoktorats%20durch%20die%20Erweiterte%E2%80%A6.md) | Verordnung über die Verleihung der Würde eines Ehrendoktorats durch die Erweiterte Universitätsleitung |  | 2018-01-01 | 2018-01-01 |
 | [415.115](415.115%20Evaluationsreglement%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Evaluationsreglement der Universität Zürich |  | 2000-06-01 | 2000-06-01 |
 | [415.116](415.116%20Reglement%20zum%20Schutz%20vor%20sexueller%20Bel%C3%A4stigung%20an%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Reglement zum Schutz vor sexueller Belästigung an der Universität Zürich |  | 2007-05-01 | 2007-05-01 |
 | [415.119](415.119%20Verordnung%20%C3%BCber%20die%20Senioren-Universit%C3%A4t.md) | Verordnung über die Senioren-Universität |  | 1991-12-04 | 1991-12-04 |
