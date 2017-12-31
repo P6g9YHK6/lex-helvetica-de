@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -12,9 +12,7 @@
 | [550.100](550.100%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Kantonspolizei%20%28VKantPol%29.md) | Verordnung zum Gesetz über die Kantonspolizei | VKantPol | 2006-01-01 | 2017-01-01 |
 | [550.102](550.102%20Reglement%20%C3%BCber%20die%20Schaffung%20eines%20Fonds%20f%C3%BCr%20die%20Finanzierung%20vertraulicher%20Ermittlungsaufgaben%E2%80%A6.md) | Reglement über die Schaffung eines Fonds für die Finanzierung vertraulicher Ermittlungsaufgaben der Polizei |  | 1998-09-18 | 1998-09-18 |
 | [550.103](550.103%20Reglement%20%C3%BCber%20die%20Schaffung%20eines%20Fonds%20f%C3%BCr%20die%20Finanzierung%20vertraulicher%20Ermittlungsaufgaben%E2%80%A6.md) | Reglement über die Schaffung eines Fonds für die Finanzierung vertraulicher Ermittlungsaufgaben der Polizei |  | 1998-09-18 | 1998-09-18 |
-| [550.104](550.104%20Dekret%20%C3%BCber%20die%20Finanzierung%20der%20Polizeileistungen.md) | Dekret über die Finanzierung der Polizeileistungen |  | 2016-01-01 | 2016-01-01 |
 | [550.110](550.110%20Verordnung%20betreffend%20die%20Besoldung%20der%20Mitglieder%20des%20Korps%20der%20Kantonspolizei%20%28BesPolV%29.md) | Verordnung betreffend die Besoldung der Mitglieder des Korps der Kantonspolizei | BesPolV | 2005-07-01 | 2008-05-01 |
-| [550.113](550.113%20Reglement%20betreffend%20die%20Entsch%C3%A4digungen%20an%20die%20Mitglieder%20der%20Kantonspolizei%20Wallis.md) | Reglement betreffend die Entschädigungen an die Mitglieder der Kantonspolizei Wallis |  | 2005-01-01 | 2011-07-01 |
 | [550.2](550.2%20Konkordat%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20in%20der%20Westschweiz.md) | Konkordat über die polizeiliche Zusammenarbeit in der Westschweiz |  | 1990-06-20 | 2016-01-01 |
 | [550.3](550.3%20Konkordat%20%C3%BCber%20die%20Sicherheitsunternehmen.md) | Konkordat über die Sicherheitsunternehmen |  | 2004-07-01 | 2014-04-01 |
 | [550.300](550.300%20Reglement%20betreffend%20die%20Sicherheitsunternehmen.md) | Reglement betreffend die Sicherheitsunternehmen |  | 1999-10-01 | 1999-10-01 |
