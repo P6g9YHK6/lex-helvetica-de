@@ -4,7 +4,7 @@ nr: "700"
 title: "Polizeigesetz"
 short: "PolG"
 link: "https://bl.clex.ch/app/de/texts_of_law/700"
-version_date: "2015-01-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "1996-11-28"
 in_force_since: "2006-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PolG)
 
-Vom 28.11.1996 (Stand 01.01.2015)
+Vom 28.11.1996 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -57,7 +57,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 <sup>1</sup> Die Polizei Basel-Landschaft erfüllt folgende Aufgaben:
 
 - a. Sie ergreift Massnahmen, um unmittelbar drohende Gefahren für die öffentliche Sicherheit und Ordnung sowie für Mensch, Tier und Umwelt abzuwehren und eingetretene Störungen zu beseitigen;
-- b. sie trifft Vorkehrungen zur Verhinderung und Bekämpfung von Straftaten;
+- b. sie trifft Vorkehrungen zur Erkennung, Verhinderung und Bekämpfung von Straftaten;
 - c. sie hilft Menschen, die unmittelbar an Leib und Leben bedroht oder anderweitig in Not sind;
 - d. sie wirkt mit bei der Strafverfolgung nach den Vorschriften der Schweizerischen Strafprozessordnung[^art_3-1];
 - e. sie erhebt Ordnungsbussen gemäss dem Ordnungsbussengesetz[^art_3-2] sowie dem Betäubungsmittelgesetz[^art_3-3];
@@ -950,6 +950,50 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>3</sup> Die Befugnisse gelten auch für die Kontrolle des Eingangs zu weiteren Behörden im gleichen Gebäude.
 
+## 9a Bedrohungsmanagement
+
+### § 47d Zweck und Aufgabe <a id="art-47d"></a>
+
+<sup>1</sup> Die für das Bedrohungsmanagement zuständige Stelle bezweckt die Erkennung und Verhinderung von Straftaten, welche von Personen mit einer erhöhten, gegen andere Personen gerichteten Gewaltbereitschaft («gefährdende Personen») konkret angedroht oder auf andere Weise in Aussicht gestellt werden und welche die physische, psychische oder sexuelle Integrität von anderen Personen schwer beeinträchtigen.
+
+<sup>2</sup> Die für das Bedrohungsmanagement zuständige Stelle trifft eine Einschätzung betreffend Risiko und kommuniziert mit den relevanten Stellen, namentlich anderen Behörden, Institutionen, Fachpersonen und Dritten, hinsichtlich allfälliger zu treffender Massnahmen.
+
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
+
+### § 47e Abklärung der Gefährdungslage, Gefährderansprache, Ermahnung <a id="art-47e"></a>
+
+<sup>1</sup> Droht eine gefährdende Person konkret damit, dass sie eine Straftat im Sinne von § 47d Absatz 1 begehen wird, oder stellt sie eine solche auf andere Weise in Aussicht, kann die für das Bedrohungsmanagement zuständige Stelle:
+
+- a. Abklärungen zur Einschätzung der Gefährlichkeit dieser Person und betreffend notwendige Massnahmen treffen;
+- b. die dafür notwendigen Daten einschliesslich besonderer Personendaten erheben und diese mit den relevanten Stellen austauschen;
+- c. die gefährdende Person auf ihr Verhalten ansprechen («Gefährderansprache») und sie über das gesetzeskonforme Verhalten sowie die Folgen der Missachtung informieren («Ermahnung»).
+
+<sup>2</sup> Die für das Bedrohungsmanagement zuständige Stelle kann die gefährdende Person vorladen. Sie kann sie nach § 25 vorführen lassen, wenn ihr Erscheinen unbedingt erforderlich ist und:
+
+- a. einer Vorladung bisher ohne hinreichenden Grund nicht Folge geleistet wurde oder
+- b. Gefahr im Verzug ist.
+
+<sup>3</sup> Die Abklärungen und die Gefährderansprache sowie die Ermahnung können auch am Aufenthaltsort der gefährdenden Person erfolgen, wenn es für die Einschätzung des Risikopotentials erforderlich ist, namentlich zur Einschätzung der Lebensumstände, der Familienverhältnisse oder der Paardynamik. Liegen Gründe gemäss Absatz 2 vor, sind auch eine zwangsweise Gefährderansprache und eine Ermahnung am Aufenthaltsort zulässig.
+
+<sup>4</sup> Die für das Bedrohungsmanagement zuständige Stelle informiert die gefährdende Person zu Beginn des Gesprächs darüber:
+
+- a. aus welchem Anlass das Gespräch erfolgt und mit welchem Zweck;
+- b. dass keinerlei Auskunfts- oder Mitwirkungspflichten bestehen;
+- c. dass Informationen an Dritte weitergeleitet werden können und Strafbehörden Einsicht in die Unterlagen verlangen können.
+
+<sup>5</sup> Ist ein Strafverfahren hängig, koordiniert die für das Bedrohungsmanagement zuständige Stelle ihr Vorgehen mit der Verfahrensleitung.
+
+### § 47f Datenbekanntgabe <a id="art-47f"></a>
+
+<sup>1</sup> Die für das Bedrohungsmanagement zuständige Stelle kann Daten von gefährdenden Personen an gefährdete Personen sowie an Behörden und Private weitergeben, wenn dies zur Abwehr oder Verhütung einer ernsthaften Gefahr erforderlich und geeignet ist.
+
+<sup>2</sup> Behörden nach § 3 Abs. 1 des Informations- und Datenschutzgesetzes[^art_47f-1] sowie Medizinalpersonen im Sinne von § 22 des Gesundheitsgesetzes[^art_47f-2] dürfen der für das Bedrohungsmanagement zuständigen Stelle Meldungen betreffend gefährdende Personen erstatten.
+
+<sup>3</sup> Die Datenweitergabe nach Absatz 1 wird der gefährdenden Person mitgeteilt, soweit und solange dadurch nicht die Erfüllung der gesetzlichen Aufgabe ernsthaft gefährdet wird.
+
+[^art_47f-1]: GS 37.1165, SGS [162](https://bl.clex.ch/data/162/de/art3)
+[^art_47f-2]: GS 36.0808, SGS [901](https://bl.clex.ch/data/901/de/art22)
+
 ## 10 Rechte und Pflichten Privater
 
 ### § 48 … <a id="art-48"></a>
@@ -1266,4 +1310,4 @@ GS 32.778
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2265)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3105)
