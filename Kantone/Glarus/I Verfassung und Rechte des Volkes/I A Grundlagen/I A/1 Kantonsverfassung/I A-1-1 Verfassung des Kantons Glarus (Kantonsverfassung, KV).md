@@ -4,7 +4,7 @@ nr: "I A/1/1"
 title: "Verfassung des Kantons Glarus"
 short: "Kantonsverfassung, KV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/I-A.1.1"
-version_date: "2014-09-01"
+version_date: "2018-01-01"
 type: "Verfassung"
 adopted: "1988-05-01"
 in_force_since: "2003-07-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verfassung des Kantons Glarus
 
-Vom 01.05.1988 (Stand 01.09.2014)
+Vom 01.05.1988 (Stand 01.01.2018)
 
 Das Volk des Landes Glarus, eingedenk seiner Verantwortung vor Gott, den Menschen und der Schweizerischen Eidgenossenschaft, gibt sich folgende
 
@@ -436,23 +436,23 @@ Verfassung:
 
 #### Art. 58 Memorialsanträge <a id="art-58"></a>
 
-<sup>1</sup> Die Stimmberechtigten haben das Recht, zuhanden der Landsgemeinde selbstständig oder gemeinsam mit andern Stimmberechtigten Memorialsanträge zu stellen. Dieses Recht steht auch den Gemeinden und ihren Vorsteherschaften zu.
+<sup>1</sup> Die Stimmberechtigten haben das Recht, jederzeit zuhanden der Landsgemeinde selbstständig oder gemeinsam mit anderen Stimmberechtigten Memorialsanträge zu stellen. Dieses Recht steht auch den Gemeinden und ihren Vorsteherschaften zu.
 
-<sup>2</sup> Ein Memorialsantrag kann jeden Gegenstand betreffen, der in die Zuständigkeit der Landsgemeinde fällt; er darf nichts enthalten, was dem Bundesrecht oder, wenn er nicht eine Verfassungsänderung betrifft, der Kantonsverfassung widerspricht.
+<sup>2</sup> Ein Memorialsantrag kann jeden Gegenstand betreffen, der in die Zuständigkeit der Landsgemeinde fällt.
 
-<sup>3</sup> Der Antrag kann in der Form einer allgemeinen Anregung oder eines ausgearbeiteten Entwurfs gestellt werden.
+<sup>3</sup> …
 
-<sup>4</sup> Zwischen den einzelnen Teilen des Antrags muss ein sachlicher Zusammenhang bestehen.
+<sup>4</sup> Verletzt der Antrag die Einheit der Form, die Einheit der Materie oder übergeordnetes Recht oder ist er undurchführbar, so erklärt ihn der Landrat für ganz oder teilweise unzulässig.
 
 <sup>5</sup> Der Antrag muss genau umschrieben, begründet und von den Antragstellern unterzeichnet sein.
 
-<sup>6</sup> Ein Memorialsantrag kann jederzeit dem Regierungsrat eingereicht werden. Er kann bis zum Beschluss über die Erheblichkeit zurückgezogen werden.
+<sup>6</sup> …
 
 #### Art. 59 Behandlung der Memorialsanträge <a id="art-59"></a>
 
-<sup>1</sup> Der Regierungsrat übermittelt die eingereichten Memorialsanträge mit seiner Stellungnahme zu ihrer rechtlichen Zulässigkeit innert drei Monaten dem Landrat.
+<sup>1</sup> …
 
-<sup>2</sup> Der Landrat entscheidet über die rechtliche Zulässigkeit der Anträge und beschliesst über deren Erheblichkeit; die zulässigen Anträge sind erheblich, wenn sie wenigstens zehn Stimmen auf sich vereinigen. Gegen die Entscheide des Landrates über die rechtliche Zulässigkeit besteht kein kantonales Rechtsmittel.
+<sup>2</sup> Der Landrat entscheidet über die rechtliche Zulässigkeit der Anträge und beschliesst über deren Erheblichkeit. Zulässige Anträge sind erheblich, wenn sie wenigstens zehn Stimmen auf sich vereinigen.
 
 <sup>3</sup> Der Landrat legt die Memorialsanträge nach dem Beschluss über die Erheblichkeit spätestens der übernächsten Landsgemeinde vor.
 
@@ -478,9 +478,9 @@ Verfassung:
 
 <sup>3</sup> Mit dem Memorial werden der Landsgemeinde die Jahresrechnung, der Finanzbericht sowie das Budget zur Kenntnis gebracht.
 
-<sup>4</sup> Das Landsgemeindememorial wird in einer ausreichenden Anzahl spätestens vier Wochen vor der Landsgemeinde an die Stimmberechtigten verteilt; für eine ausserordentliche Landsgemeinde kann der Landrat diese Frist verkürzen.
+<sup>4</sup> Das Landsgemeindememorial wird in einer ausreichenden Anzahl spätestens vier Wochen vor der Landsgemeinde an die Stimmberechtigten verteilt.
 
-<sup>5</sup> In dringenden Fällen kann der Landrat der Landsgemeinde auch ein Geschäft vorlegen, das im Memorial nicht enthalten ist; der Antrag des Landrates ist im Amtsblatt zu veröffentlichen.
+<sup>5</sup> …
 
 #### Art. 63 Einberufung <a id="art-63"></a>
 
@@ -490,7 +490,7 @@ Verfassung:
 
 <sup>3</sup> Eine ausserordentliche Landsgemeinde findet statt, wenn die Landsgemeinde es beschliesst, wenn es mindestens 2000 Stimmberechtigte unter Angabe der zu behandelnden Gegenstände verlangen oder wenn der Landrat die Stimmberechtigten zur Behandlung dringlicher Geschäfte zusammenruft.
 
-<sup>4</sup> Die Einberufung erfolgt spätestens 14 Tage vor der Versammlung durch das Amtsblatt.
+<sup>4</sup> …
 
 <sup>5</sup> Der Regierungsrat kann Massnahmen zur Erleichterung der Teilnahme treffen, besonders für Stimmberechtigte aus entfernteren Gemeinden.
 
@@ -595,7 +595,7 @@ Verfassung:
 
 <sup>1</sup> Eltern und Kinder, Geschwister, Ehegatten, eingetragene Partnerinnen oder Partner, Grosseltern und Enkelkinder, Schwäger und Schwägerinnen sowie Schwiegereltern und Schwiegerkinder können nicht der gleichen Kantons- oder Gemeindebehörde angehören.
 
-<sup>2</sup> Diese Vorschrift gilt nicht für den Landrat.
+<sup>2</sup> Diese Vorschrift gilt nicht für den Landrat und die Gemeindeparlamente.
 
 ### Art. 77 Ausstand <a id="art-77"></a>
 
@@ -732,7 +732,7 @@ Verfassung:
 
 - a. eine Standesinitiative einreicht;
 - b. zusammen mit andern Kantonen ein Standesreferendum ergreift;
-- c. zusammen mit andern Kantonen die Einberufung der Bundesversammlung verlangt.
+- c. …
 
 #### Art. 93 Übertragung von Befugnissen <a id="art-93"></a>
 
