@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -20,7 +20,6 @@
 | [832.105](832.105%20Verordnung%20%C3%BCber%20die%20Versichertenkarte%20f%C3%BCr%20die%20obligatorische%20Krankenpflegeversicherung%20%28VVK%29.md) | Verordnung vom 14. Februar 2007 über die Versichertenkarte für die obligatorische Krankenpflegeversicherung (VVK) | VVK | 2007-03-01 | 2009-01-01 ([AS 2007 497](https://fedlex.data.admin.ch/eli/oc/2007/101)) |
 | [832.105.1](832.105.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20technischen%20und%20grafischen%20Anforderungen%20an%20die%20Versichertenkarte%E2%80%A6%20%28VVK-EDI%29.md) | Verordnung des EDI vom 20. März 2008 über die technischen und grafischen Anforderungen an die Versichertenkarte für die obligatorische Krankenpflegeversicherung (VVK-EDI) | VVK-EDI | 2008-04-01 | 2008-04-01 ([AS 2008 1555](https://fedlex.data.admin.ch/eli/oc/2008/228)) |
 | [832.106](832.106%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Pr%C3%A4mienregionen.md) | Verordnung des EDI vom 25. November 2015 über die Prämienregionen |  | 2016-01-01 | 2018-01-01 ([AS 2017 5529](https://fedlex.data.admin.ch/eli/oc/2017/597)) |
-| [832.107.24](832.107.24%20Verordnung%20des%20BAG%20%C3%BCber%20die%20H%C3%B6he%20der%20Pr%C3%A4mienr%C3%BCckerstattung%20f%C3%BCr%202017.md) | Verordnung des BAG vom 16. Februar 2017 über die Höhe der Prämienrückerstattung für 2017 |  | 2017-02-27 | 2017-02-27 ([AS 2017 631](https://fedlex.data.admin.ch/eli/oc/2017/107)) |
 | [832.108](832.108%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Festsetzung%20des%20Beitrags%20f%C3%BCr%20die%20allgemeine%20Krankheitsverh%C3%BCtung.md) | Verordnung des EDI vom 1. Juli 2016 über die Festsetzung des Beitrags für die allgemeine Krankheitsverhütung |  | 2018-01-01 | 2018-01-01 ([AS 2016 2697](https://fedlex.data.admin.ch/eli/oc/2016/431)) |
 | [832.112.1](832.112.1%20Verordnung%20%C3%BCber%20den%20Risikoausgleich%20in%20der%20Krankenversicherung%20%28VORA%29.md) | Verordnung vom 12. April 1995 über den Risikoausgleich in der Krankenversicherung (VORA) | VORA | 1996-01-01 | 2017-01-01 ([AS 2014 3481](https://fedlex.data.admin.ch/eli/oc/2014/606)) |
 | [832.112.31](832.112.31%20Verordnung%20des%20EDI%20%C3%BCber%20Leistungen%20in%20der%20obligatorischen%E2%80%A6%20%28Krankenpflege-Leistungsverordnung%2C%20KLV%29.md) | Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) | KLV | 1996-01-01 | 2017-08-03 ([AS 2017 3881](https://fedlex.data.admin.ch/eli/oc/2017/460)) |
