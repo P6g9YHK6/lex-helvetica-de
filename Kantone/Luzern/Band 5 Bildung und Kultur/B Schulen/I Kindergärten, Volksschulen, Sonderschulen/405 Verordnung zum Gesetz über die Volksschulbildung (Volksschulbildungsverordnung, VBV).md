@@ -4,7 +4,7 @@ nr: "405"
 title: "Verordnung zum Gesetz über die Volksschulbildung"
 short: "Volksschulbildungsverordnung, VBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/405"
-version_date: "2017-08-01"
+version_date: "2018-01-01"
 type: "Verordnung"
 adopted: "2008-12-16"
 in_force_since: "2005-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Volksschulbildungsverordnung, VBV)
 
-vom 16.12.2008 (Stand 01.08.2017)
+vom 16.12.2008 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -366,7 +366,15 @@ beschliesst:
 
 ### § 26 Berechnungsgrundlagen der Kantonsbeiträge <a id="art-26"></a>
 
-<sup>1</sup> Die Kantonsbeiträge werden gestützt auf die gesamten Betriebskosten der drei letzten verfügbaren Jahre von der Dienststelle Volksschulbildung jährlich neu berechnet.
+<sup>1</sup> Die Kantonsbeiträge werden gestützt auf die gesamten Betriebskosten des vorletzten Jahres von der Dienststelle Volksschulbildung jährlich neu berechnet.
+
+<sup>1<sup>bis</sup></sup> Die Gemeinden ermitteln ihre Betriebskosten nach den folgenden Vorgaben:
+
+- a. Bei den Besoldungen der Lehrpersonen dürfen nur die Kosten berücksichtigt werden, die für kantonal vorgegebene Aufgaben anfallen.
+- b. Für Bereiche mit kantonalen Vorgaben, namentlich die Schulleitungspensen, dürfen nur die Kosten für Aufwände im vorgegebenen Umfang berücksichtigt werden.
+- c. Für Bereiche mit kantonalen Mindestvorgaben, namentlich die Integrative Förderung, dürfen nur die Kosten für Aufwände bis maximal fünf Prozent über der Mindestvorgabe berücksichtigt werden.
+- d. Bei den Kosten für Schulbauten ist ein pauschaler Abzug von zehn Prozent für nichtschulische Zwecke vorzunehmen, sofern die Gemeinde keine direkte Umlage auf andere Aufgabenbereiche ausweist.
+- e. Von den Kosten der allgemeinen Verwaltung, die Leistungen für die Schule erbringt, dürfen fünf Prozent eingerechnet werden, sofern die Gemeinde keine entsprechende Zeit- und Leistungserfassung führt.
 
 <sup>2</sup> Für die Berechnung der Kantonsbeiträge ist die Anzahl Lernender am 1. September des Vorjahres massgebend.
 
@@ -506,3 +514,5 @@ G 2008 478
 | 14.02.2017 | 01.08.2017 | § 22a | eingefügt | G 2017-037 |
 | 14.02.2017 | 01.08.2017 | § 22b | eingefügt | G 2017-037 |
 | 14.02.2017 | 01.08.2017 | § 22c | eingefügt | G 2017-037 |
+| 12.12.2017 | 01.01.2018 | § 26 Abs. 1 | geändert | G 2017-112 |
+| 12.12.2017 | 01.01.2018 | § 26 Abs. 1<sup>bis</sup> | eingefügt | G 2017-112 |
