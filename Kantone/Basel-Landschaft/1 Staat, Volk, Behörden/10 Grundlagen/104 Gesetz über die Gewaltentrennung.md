@@ -3,7 +3,7 @@ canton: "BL"
 nr: "104"
 title: "Gesetz über die Gewaltentrennung"
 link: "https://bl.clex.ch/app/de/texts_of_law/104"
-version_date: "2015-07-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "1999-06-23"
 in_force_since: "2003-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Gesetz über die Gewaltentrennung
 
-Vom 23.06.1999 (Stand 01.07.2015)
+Vom 23.06.1999 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -27,9 +27,14 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Mit Ausnahme der Friedensrichter und Friedensrichterinnen können die Mitglieder, Ersatzrichter und Ersatzrichterinnen sowie die Gerichtsschreiber und Gerichtsschreiberinnen der erstinstanzlichen Gerichte dem Landrat nicht angehören.
 
-## § 2 Selbständige kantonale Betriebe <a id="art-2"></a>
+## § 2 Beteiligungen <a id="art-2"></a>
 
-<sup>1</sup> Die Mitglieder des Bankrates und der Direktion der Basellandschaftlichen Kantonalbank, der Verwaltungskommission und der Direktion der Basellandschaftlichen Gebäudeversicherung, des Verwaltungsrates und der Geschäftsleitung der Basellandschaftlichen Pensionskasse sowie der Aufsichtskommission und der Geschäftsleitung der Sozialversicherungsanstalt Basel-Landschaft, der Geschäftsleitung der BLT Baselland Transport AG, der Fachhochschuldirektion sowie der Direktion des Universitäts-Kinderspitals beider Basel können dem Landrat nicht angehören.
+<sup>1</sup> Mitglieder der strategischen Führungsorgane von Beteiligungen im Sinne des Gesetzes vom 15. Juni 2017[^art_2-1] über die Beteiligungen (PCGG) können dem Landrat nicht angehören.
+
+<sup>2</sup> Mitglieder der operativen Führungsorgane der strategisch wichtigen Beteiligung im Sinne des Gesetzes vom 15. Juni 2017[^art_2-2] über die Beteiligungen (PCGG) können dem Landrat nicht angehören.
+
+[^art_2-1]: GS 2017.077, SGS [314](https://bl.clex.ch/data/314/de/art2)
+[^art_2-2]: GS 2017.077, SGS [314](https://bl.clex.ch/data/314/de/art3)
 
 ## § 3 Kantonale Verwaltung <a id="art-3"></a>
 
@@ -68,4 +73,4 @@ GS 33.0823
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2950)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2954)

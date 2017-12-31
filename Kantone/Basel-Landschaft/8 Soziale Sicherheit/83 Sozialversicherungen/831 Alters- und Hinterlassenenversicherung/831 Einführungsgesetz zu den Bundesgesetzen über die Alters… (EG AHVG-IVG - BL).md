@@ -4,7 +4,7 @@ nr: "831"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung"
 short: "EG AHVG/IVG - BL"
 link: "https://bl.clex.ch/app/de/texts_of_law/831"
-version_date: "2010-01-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "1994-09-22"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EG AHVG/IVG - BL)
 
-Vom 22.09.1994 (Stand 01.01.2010)
+Vom 22.09.1994 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -71,7 +71,7 @@ beschliesst:[^preamble-2]
 - c. die Revisionsstelle;
 - d. die Gemeindezweigstellen.
 
-<sup>2</sup> Die Mitglieder der Aufsichtskommission werden mit Ausnahmen der Präsidentin oder des Präsidenten vom Regierungsrat gewählt. Der Vorsteher oder die Vorsteherin der zuständigen Direktion gehört der Kommission von Amtes wegen an und führt den Vorsitz. Die Aufsichtskommission wählt die Geschäftsleitung. Das Weitere regelt die Verordnung.
+<sup>2</sup> Die Mitglieder der Aufsichtskommission werden vom Regierungsrat gewählt. Die Aufsichtskommission wählt die Geschäftsleitung. Das Weitere regelt die Verordnung.
 
 <sup>3</sup> Die Geschäftsleitung besteht aus den Leiterinnen oder Leitern der Ausgleichskasse und der IV-Stelle sowie dem Leiter oder der Leiterin des Verwaltungsdienstes. Den Vorsitz führt der Leiter oder die Leiterin der Ausgleichskasse oder der IV-Stelle. Das Weitere regelt die Verordnung.
 
@@ -195,4 +195,4 @@ GS 31.882
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2965)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2969)

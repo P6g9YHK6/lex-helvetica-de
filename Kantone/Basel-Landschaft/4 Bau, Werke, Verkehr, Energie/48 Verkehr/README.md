@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [480](480%20Gesetz%20zur%20F%C3%B6rderung%20des%20%C3%B6ffentlichen%20Verkehrs.md) | Gesetz zur Förderung des öffentlichen Verkehrs |  | 1998-01-01 | 2010-01-01 |
+| [480](480%20Gesetz%20zur%20F%C3%B6rderung%20des%20%C3%B6ffentlichen%20Verkehrs.md) | Gesetz zur Förderung des öffentlichen Verkehrs |  | 1998-01-01 | 2018-01-01 ([BL 2017.077](https://bl.clex.ch/api/de/change_documents/file_dictionaries/414/pdf_file)) |
 | [480.1](480.1%20Vereinbarung%20%C3%BCber%20die%20Basler%20Verkehrs-Betriebe%20und%20die%20BLT%20Baselland%20Transport%20AG.md) | Vereinbarung über die Basler Verkehrs-Betriebe und die BLT Baselland Transport AG |  | 1995-01-01 | 1995-01-01 |
 | [480.111](480.111%20Vereinbarung%20%C3%BCber%20die%20Beitragsleistung%20an%20Fahrten%20von%20mobilit%C3%A4tseingeschr%C3%A4nkten%20Personen.md) | Vereinbarung über die Beitragsleistung an Fahrten von mobilitätseingeschränkten Personen |  | 2001-01-01 | 2016-01-01 ([BL 2015.070](https://bl.clex.ch/api/de/change_documents/file_dictionaries/246/pdf_file)) |
 | [480.112](480.112%20Verordnung%20%C3%BCber%20die%20Beitragsleistung%20an%20Fahrten%20von%20mobilit%C3%A4tseingeschr%C3%A4nkten%20Personen.md) | Verordnung über die Beitragsleistung an Fahrten von mobilitätseingeschränkten Personen |  | 2016-08-01 | 2017-01-01 |
