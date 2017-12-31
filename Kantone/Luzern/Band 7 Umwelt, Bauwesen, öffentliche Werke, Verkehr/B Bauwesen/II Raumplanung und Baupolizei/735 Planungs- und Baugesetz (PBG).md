@@ -4,7 +4,7 @@ nr: "735"
 title: "Planungs- und Baugesetz"
 short: "PBG"
 link: "https://srl.lu.ch/app/de/texts_of_law/735"
-version_date: "2017-03-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "1989-03-07"
 in_force_since: "2004-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PBG)
 
-vom 07.03.1989 (Stand 01.03.2017)
+vom 07.03.1989 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -90,12 +90,16 @@ beschliesst:
 
 #### § 7 Kantonaler Richtplan <a id="art-7"></a>
 
-<sup>1</sup> Der Regierungsrat erlässt den kantonalen Richtplan.
+<sup>1</sup> Der Kantonsrat erlässt als Teil des kantonalen Richtplans die behördenverbindlichen raumordnungspolitischen Zielsetzungen. Dazu zählen insbesondere:
 
-<sup>2</sup> Dieser bedarf der Genehmigung des Kantonsrates[^art_7-1] in Form eines Kantonsratsbeschlusses[^art_7-2].
+- a. die Positionierung des Kantons innerhalb der Schweiz,
+- b. die Raumstrukturen (Räume, Achsen, Zentren),
+- c. die Verteilung der erwarteten Bevölkerungs- und Beschäftigtenentwicklung auf die Raumstrukturen,
+- d. die Entwicklungsziele und -strategien bezüglich Siedlung, Wirtschaft, Verkehr, Landschaft, Versorgung, insbesondere mit Energie, und Entsorgung.
 
-[^art_7-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 7 und 14 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
-[^art_7-2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss» ersetzt.
+<sup>2</sup> Der Regierungsrat erlässt die übrigen Inhalte des kantonalen Richtplans. Der Kantonsrat nimmt davon Kenntnis.
+
+<sup>3</sup> Ändert der Kantonsrat die ihm vom Regierungsrat im Entwurf vorgelegten raumordnungspolitischen Zielsetzungen, passt der Regierungsrat die übrigen Inhalte des kantonalen Richtplans soweit erforderlich an.
 
 #### § 8 Regionale Teilrichtpläne <a id="art-8"></a>
 
@@ -151,7 +155,7 @@ beschliesst:
 
 <sup>1</sup> …
 
-<sup>2</sup> Die Entwürfe der regionalen und kommunalen Richtpläne sind während 30 Tagen, der Entwurf des kantonalen Richtplans während 60 Tagen aufzulegen. Die Auflage ist öffentlich bekannt zu machen.
+<sup>2</sup> Die Entwürfe der regionalen und kommunalen Richtpläne sind während 30 Tagen, der Entwurf des kantonalen Richtplans während 60 Tagen, bei nur geringfügigen Anpassungen nach § 14 Absatz 4 während 30 Tagen aufzulegen. Die Auflage ist öffentlich bekannt zu machen.
 
 <sup>3</sup> Personen, Organisationen und Behörden der betroffenen Gebiete können sich zu den Entwürfen äussern. In den Bekanntmachungen ist auf dieses Recht hinzuweisen. Die Stellungnahmen sind im Sinne von § 6 Absatz 4 zu behandeln.
 
@@ -165,7 +169,7 @@ beschliesst:
 
 <sup>3</sup> Das Verfahren für die Anpassung der Richtpläne richtet sich nach § 13.
 
-<sup>4</sup> Der Regierungsrat kann den kantonalen Richtplan ohne Genehmigung des Kantonsrates geringfügig anpassen.
+<sup>4</sup> Der Regierungsrat kann in allen Teilen des kantonalen Richtplans geringfügige Anpassungen selber vornehmen.
 
 <sup>5</sup> Bei regionalen Richtplänen nimmt der Vorstand des regionalen Entwicklungsträgers, bei kommunalen Richtplänen die zuständige Stelle der Gemeinde geringfügige Anpassungen oder solche aufgrund übergeordneter Planungen vor. Eine Genehmigung des Regierungsrates ist nicht erforderlich.
 
@@ -209,9 +213,9 @@ beschliesst:
 
 <sup>1</sup> Verlangt es das öffentliche Interesse, kann der Regierungsrat eine Gemeinde nach ihrer Anhörung verpflichten, ihren Zonenplan mit dem Bau- und Zonenreglement, Bebauungspläne oder Gestaltungspläne zu ändern oder sie dem Richtplan des Kantons oder den regionalen Teilrichtplänen anzupassen.
 
-<sup>2</sup> Kommt eine Gemeinde dieser Verpflichtung innert gesetzter Frist nicht nach, trifft der Regierungsrat an ihrer Stelle und auf ihre Kosten die erforderlichen Massnahmen.
+<sup>2</sup> Kommt eine Gemeinde dieser Verpflichtung innert gesetzter Frist nicht nach, trifft der Regierungsrat an ihrer Stelle und auf ihre Kosten die erforderlichen Massnahmen. Falls notwendig kommt sinngemäss das Verfahren nach § 33b zur Anwendung.
 
-<sup>3</sup> Die Verwaltungsgerichtsbeschwerde gegen die Anordnungen des Regierungsrates ist ausgeschlossen.
+<sup>3</sup> …
 
 ##### § 19 Vorprüfung <a id="art-19"></a>
 
@@ -359,9 +363,9 @@ beschliesst:
 
 <sup>2</sup> Bei der Zonenabgrenzung berücksichtigen sie insbesondere die Anliegen der Landwirtschaft und des Gewerbes sowie die Interessen an der Erhaltung, Erneuerung und Erweiterung bestehender Betriebe. Der Regierungsrat regelt das Nähere in der Verordnung.
 
-<sup>3</sup> Die Bauzonen können unterteilt werden in Kern- oder Dorfzonen, Wohnzonen, Arbeitszonen, Weilerzonen, Zonen für öffentliche Zwecke, Zonen für Sport- und Freizeitanlagen, Grünzonen, Deponiezonen, Abbauzonen und Verkehrszonen.
+<sup>3</sup> Die Bauzonen können unterteilt werden in Kern- oder Dorfzonen, Wohnzonen, Arbeitszonen, Zonen für öffentliche Zwecke, Zonen für Sport- und Freizeitanlagen, Grünzonen und Verkehrszonen.
 
-<sup>4</sup> Die Nichtbauzonen können unterteilt werden in Landwirtschaftszonen, Reservezonen, Übrige Gebiete, Gefahrenzonen und Freihaltezonen.
+<sup>4</sup> Die Nichtbauzonen können unterteilt werden in Landwirtschaftszonen, Reservezonen, Übrige Gebiete, Gefahrenzonen, Freihaltezonen, Weilerzonen, Deponiezonen und Abbauzonen.
 
 <sup>5</sup> Die Gemeinden können weitere Bau- und Nichtbauzonen vorsehen. Sie können auch die Schutzzonen unterteilen.
 
@@ -391,8 +395,10 @@ beschliesst:
 - 16. Lager- und Ablagerungsplätze, Terrainveränderungen, Mauern und Einfriedungen,
 - 17. Baukontrollen und Bezugsbereitschaft neuer Wohnungen,
 - 18. Beschränkungen für die Erstellung von Zweitwohnungen,
-- 19. preisgünstigen Wohnungsbau,
+- 19. preisgünstigen oder gemeinnützigen Wohnungsbau,
 - 20. autoarmes oder autofreies Wohnen.
+
+<sup>3</sup> Die Gemeinden können im Bau- und Zonenreglement vorsehen, dass Ein- oder Umzonungen bei Vorliegen eines öffentlichen Interesses an Bedingungen oder Auflagen geknüpft werden oder dass dabei eine Frist zur Überbauung festgelegt und bei unbenütztem Fristablauf die Zonenzuweisung entschädigungslos wieder geändert wird.
 
 ###### § 37 Ausnahmen <a id="art-37"></a>
 
@@ -438,6 +444,10 @@ beschliesst:
 
 <sup>4</sup> Sie legt für bestimmte Gebiete eine bauliche Mindestnutzung für Neu- und Ersatzbauten fest.
 
+<sup>5</sup> Sie hebt privatrechtliche Baubeschränkungen, die der Siedlungsentwicklung nach innen entgegenstehen, im Verfahren nach Enteignungsgesetz[^art_39-1] auf. Der Regierungsrat kann in diesen Fällen das Enteignungsrecht auch Dritten erteilen. Die Höhe der Entschädigung wird im Streitfall von der Schätzungskommission festgesetzt. Die Gemeinde kann den interessierten Grundeigentümern die Kosten der Aufhebung der Baubeschränkungen nach Massgabe des ihnen erwachsenden Vorteils ganz oder teilweise überbinden.
+
+[^art_39-1]: SRL Nr. [730](https://srl.lu.ch/data/730/de)
+
 ###### § 40 … <a id="art-40"></a>
 
 ###### § 41 … <a id="art-41"></a>
@@ -463,7 +473,7 @@ beschliesst:
 - a. zum Wohnen und
 - b. für Dienstleistungs- und Gewerbebetriebe, sofern sich diese baulich und mit ihren Auswirkungen in die Wohnumgebung einfügen. Massgebend sind dabei die durch den Charakter und die Qualität des Wohnquartiers bestimmten örtlichen Verhältnisse.
 
-<sup>3</sup> Die Gemeinde kann Zonen für preisgünstigen Wohnungsbau ausscheiden, in denen eine gegenüber der zonengemässen Nutzung höhere Überbauungsziffer gewährt werden kann.
+<sup>3</sup> Die Gemeinde kann Zonen für preisgünstigen oder gemeinnützigen Wohnungsbau ausscheiden, in denen eine gegenüber der zonengemässen Nutzung höhere Überbauungsziffer gewährt werden kann.
 
 ###### § 46 Arbeitszone <a id="art-46"></a>
 
@@ -473,14 +483,7 @@ beschliesst:
 
 <sup>3</sup> Wohnungen dürfen nur für Betriebsinhaber und für betrieblich an den Standort gebundenes Personal erstellt werden. In Bebauungs- und Gestaltungsplänen können zur Schaffung harmonischer Übergänge zu Wohnzonen Ausnahmen vorgesehen werden.
 
-###### § 47 Weilerzone <a id="art-47"></a>
-
-<sup>1</sup> Die Weilerzone dient der Erhaltung und massvollen Entwicklung ländlicher Kleinsiedlungen. Sie darf nur für die durch die regionalen Entwicklungsträger als gemischt oder nicht landwirtschaftlich eingestuften Kleinsiedlungen festgelegt werden.
-
-<sup>2</sup> Zulässig sind Bauten, Anlagen und Nutzungen
-
-- a. für die Land- und die Forstwirtschaft und
-- b. für die im Bau- und Zonenreglement genau umschriebenen nicht land- und forstwirtschaftlichen Zwecke.
+###### § 47 … <a id="art-47"></a>
 
 ###### § 48 Zone für öffentliche Zwecke <a id="art-48"></a>
 
@@ -511,13 +514,7 @@ beschliesst:
 
 <sup>3</sup> Die Gemeinde bezeichnet im Zonenplan jene Flächen speziell, für die sie das Enteignungsrecht mit der Genehmigung des Zonenplans erhalten will.
 
-###### § 51 Deponiezone, Abbauzone <a id="art-51"></a>
-
-<sup>1</sup> Die Deponiezone dient dem Ablagern von Abfällen. Die Abbauzone dient dem Abbau von Erden (Stein, Kies, Lehm, Sand und dergleichen).
-
-<sup>2</sup> Zulässig sind Bauten, Anlagen und Nutzungen, die für die Ablagerung und die Wiederaufbereitung von Abfällen, den Abbau und die Aufbereitung von Erden oder die Rekultivierung und die Nachnutzung des Geländes erforderlich sind und die das Bau- und Zonenreglement für die betreffende Zone konkret vorsieht. Die Nachnutzung für die in die Deponie- oder in die Abbauzone einbezogene Fläche ist im Bau- und Zonenreglement, in einem kommunalen Richtplan oder in anderer geeigneter Weise aufzuzeigen.
-
-<sup>3</sup> Spätestens nach Abschluss der Deponie oder der Rekultivierung ist die betroffene Fläche im Zonenplanverfahren jener Zone zuzuteilen, die sich für die Nachnutzung eignet.
+###### § 51 … <a id="art-51"></a>
 
 ###### § 52 Verkehrszone <a id="art-52"></a>
 
@@ -579,6 +576,23 @@ beschliesst:
 <sup>3</sup> Die Gemeinde bezeichnet im Zonenplan jene Flächen speziell, für die sie das Enteignungsrecht mit der Genehmigung des Zonenplans erhalten will.
 
 ###### § 59 … <a id="art-59"></a>
+
+###### § 59a Weilerzone <a id="art-59a"></a>
+
+<sup>1</sup> Die Weilerzone dient der Erhaltung traditionell entstandener ländlicher Kleinsiedlungen. Sie darf nur für die durch die regionalen Entwicklungsträger als gemischt oder nicht landwirtschaftlich eingestuften Kleinsiedlungen festgelegt werden.
+
+<sup>2</sup> Zulässig sind Bauten, Anlagen und Nutzungen
+
+- a. für die Land- und die Forstwirtschaft und
+- b. für die im Bau- und Zonenreglement genau umschriebenen nicht land- und forst-wirtschaftlichen Zwecke, wobei nur untergeordnete bauliche Massnahmen (An-, Klein- und Umbauten, Nutzungsänderungen) und Ersatzneubauten zulässig sind.
+
+###### § 59b Deponiezone, Abbauzone <a id="art-59b"></a>
+
+<sup>1</sup> Die Deponiezone dient dem Ablagern von Abfällen. Die Abbauzone dient dem Abbau von Erden (Stein, Kies, Lehm, Sand und dergleichen).
+
+<sup>2</sup> Zulässig sind Bauten, Anlagen und Nutzungen, die für die Ablagerung und die Wiederaufbereitung von Abfällen, den Abbau und die Aufbereitung von Erden oder die Rekultivierung und die Nachnutzung des Geländes erforderlich sind und die das Bau- und Zonenreglement für die betreffende Zone konkret vorsieht. Die Nachnutzung für die in die Deponie- oder in die Abbauzone einbezogene Fläche ist im Bau- und Zonenreglement, in einem kommunalen Richtplan oder in anderer geeigneter Weise aufzuzeigen.
+
+<sup>3</sup> Spätestens nach Abschluss der Deponie oder der Rekultivierung ist die betroffene Fläche im Zonenplanverfahren jener Zone zuzuteilen, die sich für die Nachnutzung eignet.
 
 ##### 2.3.5.4 Schutzzonen
 
@@ -724,7 +738,7 @@ beschliesst:
 - d. ein qualitativ hochstehendes Konzept der Erschliessungsanlagen vorliegt,
 - e. besondere Massnahmen zum sparsamen Umgang mit Energie und zur Verwendung von erneuerbaren Energieträgern getroffen werden.
 
-<sup>4</sup> Sie kann im Bau- und Zonenreglement zur Gewährung von Abweichungen weitere Anforderungen (Qualität, gemeinnütziger Wohnungsbau usw.) vorsehen.
+<sup>4</sup> Sie kann im Bau- und Zonenreglement zur Gewährung von Abweichungen weitere Anforderungen (Qualität, preisgünstiger oder gemeinnütziger Wohnungsbau usw.) vorsehen.
 
 [^art_75-1]: Der Regierungsrat setzt die Bestimmung gemeindeweise in Kraft (vgl. Anhang 1).
 [^art_75-2]: Der Regierungsrat setzt die Bestimmung gemeindeweise in Kraft (vgl. Anhang 1).
@@ -912,17 +926,118 @@ beschliesst:
 
 <sup>2</sup> Die Gemeinde legt die neuen Grenzen, die allfällig zu leistenden Entschädigungen und die Verteilung der Kosten fest.
 
-## 4 Übernahmepflicht, Entschädigungen und Beiträge
+## 4 Planungsvorteile und -nachteile und Beiträge
 
-### 4.1 Übernahmepflicht
+### 4.1 Planungsvorteile
 
-#### § 105 Pflicht zur Übernahme von Grundstücken <a id="art-105"></a>
+#### § 105 Abgabepflicht <a id="art-105"></a>
 
-<sup>1</sup> Die Pflicht zur Übernahme von Baugrundstücken, die durch Baulinien zerschnitten werden, regelt sich nach den Vorschriften des Strassengesetzes.
+<sup>1</sup> Grundeigentümer, deren Land durch eine Änderung der Bau- und Zonenordnung oder den Erlass oder die Änderung eines Bebauungsplanes (Planänderung) einen Mehrwert erfährt, haben eine Mehrwertabgabe zu entrichten. Alle Rechtsnachfolger haften solidarisch für die im Zeitpunkt des Liegenschaftserwerbs noch ausstehenden Mehrwertabgaben.
 
-<sup>2</sup> Die Übernahmepflicht obliegt der Gemeinde, welche die Baulinien festgelegt hat. Bei Baulinien entlang Strassen bleiben die Bestimmungen des Strassengesetzes vorbehalten.
+<sup>2</sup> Gemeinwesen im Sinn von § 5 des Gesetzes über die Grundstückgewinnsteuer[^art_105-1] sind von der Abgabe befreit.
 
-### 4.2 Entschädigungen
+<sup>3</sup> Sofern ein Mehrwert von mehr als 100 000 Franken anfällt, wird eine Mehrwertabgabe erhoben:
+
+- a. bei der neuen und dauerhaften Zuweisung von Land in eine Bauzone (Einzonung),
+- b. bei der Umzonung von Land von einer Bauzone in eine andere Bauzonenart (Umzonung) in Gebieten mit Bebauungs- oder Gestaltungsplanpflicht,
+- c. bei der Anpassung von Nutzungsvorschriften (Aufzonung) in Gebieten mit Bebauungs- oder Gestaltungsplanpflicht,
+- d. beim Erlass oder bei der Änderung eines Bebauungsplanes.
+
+<sup>4</sup> Einzonungen von weniger als 300 m² sind von der Abgabe befreit.
+
+<sup>5</sup> Parzellierungen zur Umgehung der Abgabepflicht bleiben unbeachtlich.
+
+[^art_105-1]: SRL Nr. [647](https://srl.lu.ch/data/647/de)
+
+#### § 105a Vertraglicher Mehrwertausgleich <a id="art-105a"></a>
+
+<sup>1</sup> Die Gemeinde kann bei Um- und Aufzonungen in Gebieten mit Bebauungs- oder Gestaltungsplanpflicht sowie bei Erlass oder Änderung eines Bebauungsplanes anstelle der Veranlagung einer Mehrwertabgabe mit den Grundeigentümern einen verwaltungsrechtlichen Vertrag abschliessen.
+
+<sup>2</sup> Solche Verträge regeln Rechte und Pflichten der Grundeigentümer und des zuständigen Gemeinwesens im Zusammenhang mit der Verwirklichung eines Bauvorhabens. Gegenstand solcher Verträge können insbesondere sein:
+
+- a. die Beteiligung an der Infrastruktur, insbesondere an der Förderung des öffentlichen Verkehrs und der Zugänglichkeit seiner Haltestellen,
+- b. die Beteiligung an der Gestaltung des öffentlichen Raums, insbesondere an der Erstellung und Gestaltung von Parks, Plätzen und anderen öffentlich zugänglichen Freiräumen, Grünanlagen und Erholungseinrichtungen,
+- c. die Beteiligung an öffentlichen Einrichtungen und Anlagen von kommunaler Bedeutung für Soziales, Gesundheit, Bildung und erneuerbare Energien,
+- d. der Abtausch oder die Abtretung von Grundstücken oder Grundstücksteilen, die Einräumung von Bau- oder Nutzungsrechten für Bauten und Anlagen im öffentlichen Interesse,
+- e. die Schaffung von preisgünstigem oder gemeinnützigem Wohnraum,
+- f. die Verpflichtung zur Überbauung innert einer bestimmten Frist,
+- g. die Vereinbarung eines Kaufrechts zugunsten des Gemeinwesens im Fall der Nichtüberbauung,
+- h. die Verteilung der Planungskosten, die Finanzierung von Machbarkeitsstudien, Studienaufträgen und Wettbewerben.
+
+<sup>3</sup> Sind die Grundeigentümer mit einer vertraglichen Lösung nicht einverstanden, können sie die Veranlagung der Mehrwertabgabe verlangen.
+
+#### § 105b Höhe und Bemessung der Mehrwertabgabe <a id="art-105b"></a>
+
+<sup>1</sup> Die Höhe der Mehrwertabgabe beträgt bei Einzonungen, bei Um- und Aufzonungen in Gebieten mit Bebauungs- oder Gestaltungsplanpflicht sowie bei Erlass oder Änderung eines Bebauungsplanes 20 Prozent des Mehrwerts.
+
+<sup>2</sup> Der Mehrwert entspricht der Differenz zwischen dem Verkehrswert des Landes mit und ohne Planänderung. Er ist mit anerkannten Methoden zu bestimmen.
+
+<sup>3</sup> Der bei einer Einzonung errechnete Mehrwert ist um den Betrag zu kürzen, der innert zwei Jahren seit Rechtskraft der Einzonung zur Beschaffung einer landwirtschaftlichen Ersatzbaute zur Selbstbewirtschaftung im Sinn von Artikel 5 Absatz 1<sup>quater</sup> des Bundesgesetzes über die Raumplanung verwendet wird. Die Dauer des Baubewilligungs- und eines allfälligen Beschwerdeverfahrens oder eines Zivilverfahrens ist nicht mitzurechnen.
+
+#### § 105c Fälligkeit der Mehrwertabgabe und Rückerstattung <a id="art-105c"></a>
+
+<sup>1</sup> Bei Einzonungen wird die Mehrwertabgabe fällig
+
+- a. bei der Überbauung des Grundstücks nach Rechtskraft der Baubewilligung,
+- b. beim Verkauf des Grundstücks mit dem Eintritt der neuen Rechtslage.
+
+<sup>2</sup> Bei Um- und Aufzonungen in Gebieten mit Bebauungs- oder Gestaltungsplanpflicht sowie bei Erlass oder Änderung eines Bebauungsplanes wird die Mehrwertabgabe fällig
+
+- a. bei Neubauten oder erheblichen Änderungen an bestehenden Bauten nach Rechtskraft der Baubewilligung,
+- b. beim Verkauf des Grundstücks mit dem Eintritt der neuen Rechtslage.
+
+<sup>3</sup> Bei teilweiser Überbauung eines eingezonten Grundstücks und – auch wenn nur ein Teil der neu insgesamt zulässigen Nutzung realisiert wird – bei Um- und Aufzonungen in Gebieten mit Bebauungs- oder Gestaltungsplanpflicht sowie bei Erlass oder Änderung eines Bebauungsplanes wird die gesamte Mehrwertabgabe fällig.
+
+<sup>4</sup> Es besteht kein Anspruch auf Rückerstattung der Mehrwertabgabe bei einer späteren Nutzungsplanänderung.
+
+#### § 105d Verteilung und Verwendung der Erträge <a id="art-105d"></a>
+
+<sup>1</sup> Die Erträge aus der Mehrwertabgabe für Einzonungen werden einem vom Kanton verwalteten Fonds zugewiesen. Die Fondsmittel sind in erster Linie zur Finanzierung von Entschädigungen zur Reduktion überdimensionierter Bauzonen (Rückzonungen), inklusive Verfahrenskosten und Zinskosten bei Vorfinanzierung durch die Gemeinde, zu verwenden. Die überschüssigen Mittel sind hälftig für weitere kantonale Massnahmen der Raumplanung nach Artikel 3 des Raumplanungsgesetzes und für die Rückverteilung an die Gemeinden nach einem vom Regierungsrat festzusetzenden Schlüssel zu verwenden.
+
+<sup>2</sup> Einigen sich Kanton, Gemeinde und betroffene Grundeigentümer bei kompensatorischen Auszonungen gütlich über die dafür zu leistende Entschädigung, kann der als Mehrwertabgabe für die gleichzeitige Einzonung geschuldete Betrag ganz oder teilweise dafür eingesetzt werden.
+
+<sup>3</sup> Der Ertrag aus der Mehrwertabgabe für Um- und Aufzonungen in Gebieten mit Bebauungs- oder Gestaltungsplanpflicht sowie für den Erlass oder die Änderung eines Bebauungsplanes fällt der Standortgemeinde zu und ist für weitere Massnahmen der Raumplanung nach Artikel 3 des Raumplanungsgesetzes, insbesondere für Massnahmen zur inneren Verdichtung, für Aufwertungen des öffentlichen Raums und von Natur und Landschaft sowie für die Förderung der Siedlungsqualität und des preisgünstigen oder gemeinnützigen Wohnungsbaus zu verwenden.
+
+<sup>4</sup> Der Mittelbedarf für die Aufgaben nach Absatz 1 ist periodisch zu überprüfen. Die Mittelaufteilung ist anzupassen, wenn für die Äufnung von Mitteln zur Finanzierung der Entschädigungen nach Absatz 1 kein Bedarf mehr besteht. Nicht für Entschädigungen benötigte Fondsmittel werden an die Gemeinden rückverteilt.
+
+<sup>5</sup> Die Aufwendungen des Kantons für die Verwaltung des Fonds werden diesem vorab belastet.
+
+#### § 105e Verfahren <a id="art-105e"></a>
+
+<sup>1</sup> Die Gemeinde veranlagt die Mehrwertabgabe nach Rechtskraft der Planänderung, welche einen Mehrwert des Grundstücks zur Folge hat. Die Gemeinde kann die Veranlagung aufschieben, wenn zur Überbauung eines Gebiets zusätzlich der Erlass eines Bebauungs- oder Gestaltungsplanes erforderlich ist.
+
+<sup>2</sup> Gegen die Veranlagung kann bei der Veranlagungsbehörde innert 30 Tagen nach Zustellung der Verfügung schriftlich Einsprache erhoben werden. Die Bestimmungen von § 154 des Steuergesetzes[^art_105e-1] gelten sinngemäss. Gegen die Einspracheentscheide der Veranlagungsbehörde ist innert 30 Tagen seit Zustellung die Verwaltungsgerichtsbeschwerde zulässig. Dem Kantonsgericht steht auch die Ermessenskontrolle zu.
+
+<sup>3</sup> Wird die verfügte Mehrwertabgabe fällig, stellt die Gemeinde den Betrag in Rechnung. Bei der Fälligkeit infolge Überbauung des Grundstücks nach § 105c Absätze 1a und 2a kann die Gemeinde eine Zahlungsfrist von maximal 12 Monaten gewähren. Ist der Eintritt der Fälligkeit strittig, kann der Grundeigentümer innert 30 Tagen seit Zustellung der Rechnung einen mit Verwaltungsgerichtsbeschwerde anfechtbaren Entscheid zur Fälligkeit verlangen. Der Abgabebetrag ist nach Ablauf von 30 Tagen seit Rechnungstellung nach einem vom Regierungsrat festzusetzenden Zinssatz zu verzinsen. Eine Verwaltungsgerichtsbeschwerde hemmt den Zinsenlauf nicht.
+
+<sup>4</sup> Soweit in diesem Gesetz nichts anderes geregelt wird, gelten für die Veranlagung und den Bestand der Forderung sinngemäss die §§ 25, 27 Absätze 2 und 3, 28 Absätze 2 und 3, 32 Absatz 3, 33 Absätze 1 und 2 sowie 34 des Gesetzes über die Grundstückgewinnsteuer[^art_105e-2].
+
+<sup>5</sup> Der Gemeinde steht bei Einzonungen fünf Prozent des Abgabebetrags als pauschale Entschädigung für ihren Veranlagungs- und Bezugsaufwand zu.
+
+<sup>6</sup> Dem Kanton steht ein Einsichtsrecht in die kommunalen Akten der Veranlagungsverfahren für Einzonungen zu. Dem Bau-, Umwelt- und Wirtschaftsdepartement steht die Einsprache gegen Veranlagungsverfügungen und die Verwaltungsgerichtsbeschwerde gegen Einspracheentscheide der Gemeinde zu.
+
+<sup>7</sup> Der Status des Grundstücks bezüglich Mehrwertabgabe ist öffentlich.
+
+[^art_105e-1]: SRL Nr. [620](https://srl.lu.ch/data/620/de)
+[^art_105e-2]: SRL Nr. [647](https://srl.lu.ch/data/647/de)
+
+#### § 105f Gesetzliches Pfandrecht <a id="art-105f"></a>
+
+<sup>1</sup> Zur Sicherung der Forderungen und Verzugszinsen aus der Erhebung der Mehrwertabgabe besteht zugunsten des Kantons und der Gemeinden je ein den übrigen Pfandrechten im Rang vorgehendes gesetzliches Pfandrecht, und zwar für die Dauer von zwei Jahren seit Fälligkeit. Unter Vorbehalt von Artikel 836 Absatz 2 des Schweizerischen Zivilgesetzbuches[^art_105f-1] (ZGB) ist kein Eintrag im Grundbuch erforderlich.
+
+[^art_105f-1]: SR [210](https://db.clex.ch/link/Bund/210/de)
+
+#### § 105g Verhältnis zum Steuerrecht <a id="art-105g"></a>
+
+<sup>1</sup> Mehrwertabgaben sind anrechenbare Aufwendungen bei der Grundstückgewinnsteuer und geschäftsmässig begründeter Aufwand bei den ordentlichen Steuern.
+
+<sup>2</sup> Das gilt auch für einen vertraglich festgelegten Mehrwertausgleich bis höchstens 30 Prozent des Mehrwerts der Planänderung.
+
+#### § 105h Ergänzendes Recht <a id="art-105h"></a>
+
+<sup>1</sup> Der Regierungsrat regelt das Nähere in der Verordnung.
+
+### 4.2 Planungsnachteile
 
 #### § 106 Grundsatz <a id="art-106"></a>
 
@@ -1004,7 +1119,7 @@ beschliesst:
 
 <sup>1</sup> Die Benennung der öffentlichen und privaten Strassen, Plätze und Wege und die Häusernummerierung sind Sache der Gemeinde, die begründete Wünsche nach Möglichkeit zu berücksichtigen hat.
 
-<sup>2</sup> Ihr Entscheid kann mit Verwaltungsbeschwerde beim Regierungsrat angefochten werden. Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen.
+<sup>2</sup> Ihr Entscheid kann mit Verwaltungsbeschwerde beim Regierungsrat angefochten werden.
 
 #### § 116 Reklameverordnung <a id="art-116"></a>
 
@@ -1401,6 +1516,12 @@ beschliesst:
 
 <sup>3</sup> …
 
+##### § 154a Aussengeschoss- und Umgebungsflächen <a id="art-154a"></a>
+
+<sup>1</sup> Für Wohngebäude mit sechs und mehr Wohnungen sind in angemessenem Umfang qualitativ hochstehende, der Wohn- und Aufenthaltsqualität dienende Aussengeschoss- und Umgebungsflächen zu erstellen.
+
+<sup>2</sup> Die Gemeinde kann Ausnahmen bewilligen, wenn die Erstellung dieser Flächen aufgrund der örtlichen Verhältnisse nicht möglich oder zweckmässig ist oder die Wohn- und Aufenthaltsqualität anderweitig sichergestellt wird.
+
 ##### § 155 Isolationen <a id="art-155"></a>
 
 <sup>1</sup> Die zum Aufenthalt von Menschen bestimmten Räume sind gegen Lärm, Feuchtigkeit, Wärmeverlust sowie schädliche Temperatur- und Witterungseinflüsse fachgerecht zu isolieren.
@@ -1417,7 +1538,7 @@ beschliesst:
 
 <sup>2</sup> Bei der Erneuerung, Änderung und Erweiterung sind bestehende öffentlich zugängliche Bauten und Anlagen den Bedürfnissen der Behinderten anzupassen.
 
-<sup>3</sup> Bei der Errichtung, Erneuerung, Änderung und Erweiterung von Wohngebäuden mit zusammen mindestens sechs Wohnungen und von Gebäuden mit mehr als 25 Arbeitsplätzen sind die Bedürfnisse der Behinderten angemessen zu berücksichtigen.
+<sup>3</sup> Bei der Errichtung, Erneuerung, Änderung und Erweiterung von Wohngebäuden mit jeweils mindestens sechs Wohnungen und von Gebäuden mit jeweils mehr als 25 Arbeitsplätzen sind die Bedürfnisse der Behinderten angemessen zu berücksichtigen.
 
 <sup>4</sup> Auf Vorkehren für Behinderte darf nur verzichtet werden, wenn dadurch wesentliche betriebliche Nachteile oder unverhältnismässige Mehrkosten entstehen oder andere Interessen überwiegen.
 
@@ -1501,9 +1622,9 @@ beschliesst:
 
 #### § 166 <a id="art-166"></a>
 
-<sup>1</sup> Hochhäuser sind Bauten mit einer Gesamthöhe von mehr als 25 m.
+<sup>1</sup> Hochhäuser sind Bauten mit einer Gesamthöhe von mehr als 30 m.
 
-<sup>2</sup> Sie dürfen nur an ortsplanerisch geeigneten Orten und nur aufgrund eines Bebauungs- oder Gestaltungsplanes erstellt werden. Bei industriellen Bauten mit einer Gesamthöhe bis 35 m kann ausnahmsweise auf einen solchen Plan verzichtet werden. Für Hochhäuser mit einer Gesamthöhe von mehr als 35 m ist immer ein Bebauungsplan erforderlich.
+<sup>2</sup> Sie dürfen nur an ortsplanerisch geeigneten Orten und nur aufgrund eines Bebauungs- oder Gestaltungsplanes erstellt werden. Bei industriellen Bauten mit einer Gesamthöhe bis 40 m kann ausnahmsweise auf einen solchen Plan verzichtet werden. Für Hochhäuser mit einer Gesamthöhe von mehr als 40 m ist immer ein Bebauungsplan erforderlich.
 
 <sup>3</sup> Die Baubewilligung für ein Hochhaus ist an folgende erhöhte Anforderungen gebunden:
 
@@ -1785,7 +1906,7 @@ beschliesst:
 
 <sup>4</sup> Dem Bauherrn ist mit dem Entscheid ein Satz der geänderten Pläne zuzustellen, die mit dem Genehmigungsvermerk versehen sind.
 
-### § 203 Meldepflicht, Baukontrolle <a id="art-203"></a>
+### § 203 Meldepflicht, Bauaufsicht und -kontrolle <a id="art-203"></a>
 
 <sup>1</sup> Zur Erleichterung der Baukontrolle sind der Gemeinde folgende Baustadien schriftlich anzuzeigen:
 
@@ -1796,9 +1917,11 @@ beschliesst:
 
 <sup>2</sup> In der Baubewilligung kann vorgeschrieben werden, dass die Erfüllung der darin enthaltenen Auflagen zu melden ist.
 
-<sup>3</sup> Die Gemeinde hat innert drei Arbeitstagen seit Empfang der Anzeige die Übereinstimmung der Baute oder Anlage mit der Baubewilligung und mit den genehmigten Plänen und Unterlagen zu kontrollieren. Die amtlichen Stellen dürfen zur Ausübung ihrer Funktion das Baugrundstück und die benachbarten Grundstücke jederzeit betreten.
+<sup>3</sup> Die Gemeinde hat innert drei Arbeitstagen seit Empfang der Anzeige die Übereinstimmung der Baute oder Anlage mit der Baubewilligung und mit den genehmigten Plänen und Unterlagen zu kontrollieren.
 
 <sup>4</sup> Die Gemeinde kann verlangen, dass die Muster der Fassaden- und Dachgestaltung eingereicht werden.
+
+<sup>5</sup> Die amtlichen Stellen dürfen zur Ausübung ihrer Funktion das Baugrundstück und die benachbarten Grundstücke jederzeit betreten. Sie können nach Vorankündigung Flugaufnahmen von Grundstücken erstellen lassen.
 
 ### § 204 Sicherheitsleistung für den Vollzug von Auflagen <a id="art-204"></a>
 
@@ -1843,7 +1966,11 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat übt die Aufsicht über die Anwendung der Bau- und Nutzungsvorschriften aus. Er überwacht insbesondere die Erfüllung der Aufgaben, die den Gemeinden obliegen.
 
+<sup>1<sup>bis</sup></sup> Der Regierungsrat beaufsichtigt den Vollzug des Bundesgesetzes über Zweitwohnungen[^art_208-1].
+
 <sup>2</sup> Er sorgt für die Koordination der Verfahren bei den kantonalen Instanzen, die für Bauvorhaben eine Bewilligung erteilen müssen.
+
+[^art_208-1]: SR [702](https://db.clex.ch/link/Bund/702/de)
 
 ### § 209 Wiederherstellung des gesetzmässigen Zustandes <a id="art-209"></a>
 
@@ -1948,9 +2075,17 @@ beschliesst:
 
 <sup>1</sup> Die Zonenpläne und die Bau- und Zonenreglemente sind bis spätestens Ende 2023 den neuen Bestimmungen der Änderung vom 17. Juni 2013[^art_224-1] anzupassen.
 
+<sup>2</sup> Zum Zeitpunkt der öffentlichen Auflage der Zonenpläne und Bau- und Zonenreglemente gemäss Absatz 1 nicht oder nur teilweise realisierte Bebauungs- und Gestaltungspläne können bis spätestens Ende 2023 noch nach den weiter geltenden älteren Bestimmungen gemäss Anhang 1 fertiggestellt werden. Diese Regelung gilt nicht für die von der Gemeinde in der Bau- und Zonenordnung speziell bezeichneten Bebauungs- und Gestaltungspläne.
+
 [^art_224-1]: K 2013 1885 und G 2013 490
 
 #### § 225 … <a id="art-225"></a>
+
+#### § 225a Übergangsbestimmung der Änderung vom 19. Juni 2017 <a id="art-225a"></a>
+
+<sup>1</sup> Die §§ 105–105g über den Ausgleich von Planungsvorteilen sind anwendbar, wenn die zu einem Mehrwert führende Beschlussfassung der Stimmberechtigten oder des Gemeindeparlaments nach dem Inkrafttreten der Änderung vom 19. Juni 2017 erfolgt.
+
+<sup>2</sup> Ein Anspruch auf Rückerstattung von Entschädigungszahlungen aus dem Fonds gemäss § 105d Absatz 1 besteht für alle Rückzonungen, die sich auf Artikel 15 Absatz 2 der Änderung des Raumplanungsgesetzes vom 15. Juni 2012 stützen.
 
 #### § 226 Hängige Verfahren <a id="art-226"></a>
 
@@ -2437,3 +2572,53 @@ K 1989 376 | G 1989 97
 | 03.11.2014 | 01.06.2015 | § 204 Abs. 2 | geändert | G 2015 1 |
 | 03.11.2014 | 01.06.2015 | § 211 | geändert | G 2015 1 |
 | 12.12.2016 | 01.03.2017 | § 212 Abs. 3, a. | geändert | G 2017-021 |
+| 19.06.2017 | 01.01.2018 | § 7 Abs. 1 | geändert | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 7 Abs. 1, a. | eingefügt | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 7 Abs. 1, b. | eingefügt | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 7 Abs. 1, c. | eingefügt | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 7 Abs. 1, d. | eingefügt | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 7 Abs. 2 | geändert | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 7 Abs. 3 | eingefügt | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 13 Abs. 2 | geändert | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 14 Abs. 4 | geändert | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 18 Abs. 2 | geändert | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 18 Abs. 3 | aufgehoben | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 35 Abs. 3 | geändert | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 35 Abs. 4 | geändert | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 36 Abs. 2, 19. | geändert | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 36 Abs. 3 | eingefügt | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 39 Abs. 5 | eingefügt | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 45 Abs. 3 | geändert | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 47 | aufgehoben | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 51 | aufgehoben | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 59a | eingefügt | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 59b | eingefügt | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 75 Abs. 4 | geändert | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | Titel 4 | geändert | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | Titel 4.1 | geändert | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 105 | Titel geändert | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 105 Abs. 1 | geändert | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 105 Abs. 2 | geändert | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 105 Abs. 3 | eingefügt | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 105 Abs. 4 | eingefügt | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 105 Abs. 5 | eingefügt | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 105a | eingefügt | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 105b | eingefügt | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 105c | eingefügt | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 105d | eingefügt | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 105e | eingefügt | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 105f | eingefügt | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 105g | eingefügt | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 105h | eingefügt | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | Titel 4.2 | geändert | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 115 Abs. 2 | geändert | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 154a | eingefügt | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 157 Abs. 3 | geändert | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 166 Abs. 1 | geändert | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 166 Abs. 2 | geändert | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 203 | Titel geändert | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 203 Abs. 3 | geändert | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 203 Abs. 5 | eingefügt | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 208 Abs. 1<sup>bis</sup> | eingefügt | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 224 Abs. 2 | eingefügt | G 2017-104 |
+| 19.06.2017 | 01.01.2018 | § 225a | eingefügt | G 2017-104 |
