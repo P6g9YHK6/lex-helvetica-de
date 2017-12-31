@@ -4,7 +4,7 @@ nr: "150"
 title: "Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons"
 short: "Personalgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/150"
-version_date: "2015-01-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "1997-09-25"
 in_force_since: "2005-07-01"
@@ -15,16 +15,16 @@ source_format: "lexwork"
 
 (Personalgesetz)
 
-Vom 25.09.1997 (Stand 01.01.2015)
+Vom 25.09.1997 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 
-gestützt auf § 81 Absatz 1 Buchstabe b der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^preamble-1],
+gestützt auf § 81 Abs. 1 Bst. b der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^preamble-1],
 
 beschliesst:[^preamble-2]
 
-[^preamble-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de/art81)
-[^preamble-2]: In der Volksabstimmung vom 23. November 1997 angenommen
+[^preamble-1]: [SGS 100](https://bl.clex.ch/data/100/de/art81)
+[^preamble-2]: In der Volksabstimmung vom 23. November 1997 angenommen.
 
 ## 1 Allgemeine Bestimmungen
 
@@ -220,7 +220,7 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Die Anstellungsbehörde kann das Arbeitsverhältnis nach Ablauf der Probezeit kündigen, wenn wesentliche Gründe diese Massnahme rechtfertigen.
 
-<sup>3</sup> Wesentliche Gründe liegen vor:
+<sup>3</sup> Wesentliche Gründe liegen insbesondere vor:
 
 - a. wenn die Mitarbeiterin oder der Mitarbeiter längerfristig oder dauernd an der Aufgabenerfüllung verhindert ist;
 - b. wenn die Arbeitsstelle aufgehoben oder geänderten organisatorischen oder wirtschaftlichen Gegebenheiten angepasst wird und die Mitarbeiterin oder der Mitarbeiter die Annahme einer neuen oder einer anderen zumutbaren Arbeitsstelle ablehnt oder die Zuweisung einer anderen Arbeitsstelle nicht möglich ist;
@@ -253,9 +253,11 @@ beschliesst:[^preamble-2]
 
 <sup>4</sup> Die Verordnung regelt das Verfahren.
 
-#### § 21 Arbeitsunfähigkeit infolge von Invalidität <a id="art-21"></a>
+#### § 21 Arbeitsunfähigkeit bei Invalidität <a id="art-21"></a>
 
-<sup>1</sup> Das Arbeitsverhältnis endet mit dem Anspruch auf eine Invalidenrente. Bei der Zusprechung einer Teilinvalidenrente ist das Arbeitsverhältnis neu abzuschliessen.
+<sup>1</sup> Das Arbeitsverhältnis endet mit dem Anspruch auf eine Invalidenrente.
+
+<sup>2</sup> Bei der Zusprechung einer Invalidenrente aufgrund einer Teilinvalidität kann ein neues Arbeitsverhältnis begründet werden.
 
 #### § 22 … <a id="art-22"></a>
 
@@ -269,7 +271,7 @@ beschliesst:[^preamble-2]
 
 <sup>4</sup> Für Mitarbeiterinnen und Mitarbeiter, die im Rahmen befristeter Arbeitsverhältnisse beschäftigt werden, gilt keine Altersgrenze.
 
-<sup>5</sup> Im Falle einer Teilpensionierung darf die Summe des Teilpensionierungs- und des Beschäftigungsgrads nicht höher als 100% sein.
+<sup>5</sup> Im Falle einer Teilpensionierung darf die Summe des Teilpensionierungs- und des Beschäftigungsgrads nicht höher als 100 % sein.
 
 #### § 24 Beendigung im gegenseitigen Einvernehmen <a id="art-24"></a>
 
@@ -280,7 +282,7 @@ beschliesst:[^preamble-2]
 <sup>1</sup> Es kann eine Abgangsentschädigung zugesprochen werden:
 
 - a. wenn das Arbeitsverhältnis im gegenseitigen Einvernehmen aufgelöst wird;
-- b. wenn die Zuweisung einer anderen Arbeitsstelle gemäss § 19 Absatz 3 Buchstabe b nicht möglich ist.
+- b. wenn die Zuweisung einer anderen Arbeitsstelle gemäss § 19 Abs. 3 Bst. b nicht möglich ist.
 
 <sup>2</sup> Die Anstellungsbehörde kann eine Abgangsentschädigung von maximal 6 Monatslöhnen, der Regierungsrat und das Kantonsgericht auf Antrag der Anstellungsbehörde von maximal 12 Monatslöhnen zusprechen.
 
@@ -288,7 +290,7 @@ beschliesst:[^preamble-2]
 
 #### § 25b Härtefallmassnahmen <a id="art-25b"></a>
 
-<sup>1</sup> Die Anstellungsbehörde kann Mitarbeitenden, die aufgrund einer Kündigung nach § 19 Absatz 3 Buchstabe b dieses Gesetzes unverschuldet unzumutbare Folgen erleiden, einmalig eine Härtefallleistung gewähren.
+<sup>1</sup> Die Anstellungsbehörde kann Mitarbeitenden, die aufgrund einer Kündigung nach § 19 Abs. 3 Bst. b dieses Gesetzes unverschuldet unzumutbare Folgen erleiden, einmalig eine Härtefallleistung gewähren.
 
 <sup>2</sup> Das Nähere regelt die Verordnung.
 
@@ -392,6 +394,18 @@ beschliesst:[^preamble-2]
 
 <sup>4</sup> Die Verordnung kann Ausnahmen im Zusammenhang mit dem Informationsanspruch der Öffentlichkeit vorsehen.
 
+#### § 38a Meldung von Missständen <a id="art-38a"></a>
+
+<sup>1</sup> Mitarbeitende sind berechtigt, dem kantonalen Ombudsman Missstände zu melden.
+
+<sup>2</sup> Eine Meldung an die Öffentlichkeit ist nur zulässig, wenn der Ombudsman nach Eingang einer Meldung nicht tätig wird und sie in gutem Glauben sowie im öffentlichen Interesse erfolgt.
+
+<sup>3</sup> Zulässige Meldungen verstossen nicht gegen die Verschwiegenheitspflicht gemäss § 38 und stellen keine Amtsgeheimnisverletzung im Sinne von Art. 320 Strafgesetzbuch dar.
+
+<sup>4</sup> Mitarbeitende dürfen aufgrund von zulässigen Meldungen im Anstellungsverhältnis weder direkt noch indirekt benachteiligt werden.
+
+<sup>5</sup> Das Nähere regelt der Regierungsrat.
+
 #### § 39 Arbeitszeit <a id="art-39"></a>
 
 <sup>1</sup> Das Dekret legt die Arbeitsdauer gemäss einer Zeiteinheit fest.
@@ -453,31 +467,27 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Ausbildung umfasst alle grundlegenden Massnahmen zur Erlernung eines Berufes im Rahmen einer Tätigkeit beim Kanton.
 
-<sup>2</sup> Der Regierungsrat kann Ausbildungslehrgänge schaffen.
+<sup>2</sup> …
 
 <sup>3</sup> Der Kanton stellt Ausbildungsplätze zur Verfügung.
 
-#### § 46 Fortbildung <a id="art-46"></a>
+#### § 46 … <a id="art-46"></a>
 
-<sup>1</sup> Fortbildung ist die berufsbegleitende Fortsetzung der Ausbildung.
+#### § 46a Personalentwicklung <a id="art-46a"></a>
 
-<sup>2</sup> Sie soll die Mitarbeiterinnen und Mitarbeiter befähigen, den ständig wechselnden Anforderungen, die an ihre Arbeit gestellt werden, zu genügen. Sie schafft keinen Anspruch auf Beförderung.
+<sup>1</sup> Der Kanton fördert im Rahmen seiner Bedürfnisse als Arbeitgeber mit geeigneten Massnahmen eine nachhaltige Personalentwicklung.
 
-<sup>3</sup> Die Mitarbeiterinnen und Mitarbeiter sind zur Fortbildung verpflichtet. Diese kann von der vorgesetzten Stelle auch angeordnet werden.
+<sup>2</sup> Personalentwicklung umfasst alle Massnahmen, welche Mitarbeitende befähigen, die mit ihrer gegenwärtigen oder zukünftigen Funktion verbundenen Aufgaben zu erfüllen.
 
-<sup>4</sup> Der Kanton fördert die Fortbildung.
+<sup>3</sup> Personalentwicklungsmassnahmen können von den vorgesetzten Stellen angeordnet werden
 
-#### § 47 Weiterbildung <a id="art-47"></a>
+<sup>4</sup> Das Nähere regelt der Regierungsrat.
 
-<sup>1</sup> Unter Weiterbildung sind alle Massnahmen zu verstehen, die eine Mitarbeiterin oder einen Mitarbeiter befähigen, künftig eine neue Funktion oder einen neuen Beruf auszuüben.
-
-<sup>2</sup> Die Weiterbildung schafft keinen Anspruch auf Änderung des Arbeitsvertrages.
-
-<sup>3</sup> Der Kanton fördert die Weiterbildung im Rahmen seiner Bedürfnisse.
+#### § 47 … <a id="art-47"></a>
 
 #### § 48 Arbeitsverpflichtung und Kostentragung <a id="art-48"></a>
 
-<sup>1</sup> Mit der Bewilligung von Aus- und Weiterbildungsmassnahmen können wahlweise oder kumulativ eine befristete Verpflichtung zur Fortsetzung des Arbeitsverhältnisses und die Pflicht zur Kostentragung verbunden werden.
+<sup>1</sup> Mit der Bewilligung von Aus- und nicht angeordneten Personalentwicklungsmassnahmen können wahlweise oder kumulativ eine befristete Verpflichtung zur Fortsetzung des Arbeitsverhältnisses und die Pflicht zur Kostentragung verbunden werden.
 
 ## 4 Mitspracherecht
 
@@ -535,8 +545,8 @@ beschliesst:[^preamble-2]
 
 <sup>3</sup> Das Verfahren für die Geltendmachung von Forderungen gegen den Kanton richtet sich nach den §§ 71 und 72 dieses Gesetzes.
 
-[^art_55-1]: SGS [100](https://bl.clex.ch/data/100/de)
-[^art_55-2]: GS 36.732, SGS [105](https://bl.clex.ch/data/105/de)
+[^art_55-1]: [SGS 100](https://bl.clex.ch/data/100/de)
+[^art_55-2]: [SGS 105](https://bl.clex.ch/data/105/de)
 
 ## 6 Bestimmungen für auf Amtsperiode Gewählte
 
@@ -565,7 +575,7 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Die Kündigungsfrist beträgt 6 Monate auf Ende eines Monats.
 
-<sup>3</sup> Für die Zuständigkeit zur Anordnung der Kündigung sowie für das Beschwerderecht gelten die §§ 60 Absatz 1 und 72 sinngemäss.
+<sup>3</sup> Für die Zuständigkeit zur Anordnung der Kündigung sowie für das Beschwerderecht gelten die §§ 60 Abs. 1 und 72 sinngemäss.
 
 ### § 59 Disziplinarverfahren <a id="art-59"></a>
 
@@ -583,9 +593,9 @@ beschliesst:[^preamble-2]
 
 - a. der Landrat gegenüber den Präsidentinnen und Präsidenten sowie Richterinnen und Richtern des Kantonsgerichts, den Mitgliedern der Fachkommission Aufsicht Staatsanwaltschaft und Jugendanwaltschaft, den Vorsteherinnen bzw. Vorstehern der Besonderen Behörden sowie den Leitenden Staatsanwältinnen und Staatsanwälten;
 - b. die Geschäftsleitung des Kantonsgerichts gegenüber den Präsidentinnen und Präsidenten, Richterinnen und Richtern der erstinstanzlichen Gerichte und den Friedensrichterinnen und Friedensrichtern;
-- c. der Regierungsrat gegenüber den Notarinnen und Notaren der Gemeinden sowie gegenüber allen anderen nicht in den Buchstaben a - c genannten Inhaberinnen und Inhabern von Nebenämtern des Kantons.
+- c. der Regierungsrat gegenüber den Notarinnen und Notaren der Gemeinden sowie gegenüber allen anderen nicht in den Bst. a–c genannten Inhaberinnen und Inhabern von Nebenämtern des Kantons.
 
-<sup>2</sup> Ersatzpersonen der in Absatz 1 genannten Amtsinhaberinnen und Amtsinhaber sind diesen gleichgestellt.
+<sup>2</sup> Ersatzpersonen der in Abs. 1 genannten Amtsinhaberinnen und Amtsinhaber sind diesen gleichgestellt.
 
 <sup>3</sup> Die Disziplinarbehörde kann eine spezielle Untersuchungskommission mit der Untersuchung beauftragen.
 
@@ -621,7 +631,7 @@ beschliesst:[^preamble-2]
 
 ### § 66 Übrige Leistungen <a id="art-66"></a>
 
-<sup>1</sup> Die Leistungen des Kantons bei Ferien, Schwangerschaft, Mutterschaft, Vaterschaft, Adoption, Öffentlichkeitsdienst, Krankheit und Unfall sind mit der Vergütung abgegolten. Vorbehalten bleibt Absatz 2.
+<sup>1</sup> Die Leistungen des Kantons bei Ferien, Schwangerschaft, Mutterschaft, Vaterschaft, Adoption, Öffentlichkeitsdienst, Krankheit und Unfall sind mit der Vergütung abgegolten. Vorbehalten bleibt Abs. 2.
 
 <sup>2</sup> Für Richterinnen und Richter regelt die Verordnung die Leistungen des Kantons bei Schwangerschaft, Mutterschaft, Vaterschaft, Adoption, Öffentlichkeitsdienst, Krankheit und Unfall. Kein Leistungsanspruch besteht bei Krankheit, Unfall oder Öffentlichkeitsdienst von weniger als 30 Tagen.
 
@@ -655,19 +665,20 @@ beschliesst:[^preamble-2]
 
 ### § 71 Beschwerde gegen Verfügungen der Anstellungsbehörde <a id="art-71"></a>
 
-<sup>1</sup> Innert 10 Tagen kann Beschwerde erhoben werden
+<sup>1</sup> Innert 10 Tagen kann Beschwerde erhoben werden:
 
-- a. beim Regierungsrat gegen Verfügungen der verwaltungsinternen Anstellungsbehörde, unter Vorbehalt von Absatz 2;
-- b. beim Kantonsgericht gegen Verfügungen der gerichtlichen Anstellungsbehörde sowie des Ombudsman.
+- a. beim Regierungsrat gegen Verfügungen der verwaltungsinternen Anstellungsbehörde, unter Vorbehalt von Abs. 2;
+- a.<sup>bis</sup> beim Schulrat gegen Verfügungen der Schulleitung als Anstellungsbehörde;
+- b. beim Kantonsgericht gegen Verfügungen der gerichtlichen Anstellungsbehörde, der Aufsichtsstelle Datenschutz, der Finanzkontrolle sowie des Ombudsman.
 
 <sup>2</sup> Die Anfechtbarkeit von Verfügungen des Regierungsrates als Anstellungsbehörde richtet sich nach der Verwaltungsprozessordnung (VPO)[^art_71-1].
 
-<sup>3</sup> Das Beschwerdeverfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes Basel-Landschaft vom 13. Juni 1988[^art_71-2] kostenlos.
+<sup>3</sup> Das Beschwerdeverfahren ist unter Vorbehalt von § 20 Abs. 2 des Verwaltungsverfahrensgesetzes Basel-Landschaft vom 13. Juni 1988[^art_71-2] kostenlos.
 
 <sup>4</sup> Eine Beschwerde gegen die Kündigung eines öffentlich-rechtlichen Anstellungsverhältnisses hat keine aufschiebende Wirkung.
 
-[^art_71-1]: GS 31.847, SGS [271](https://bl.clex.ch/data/271/de)
-[^art_71-2]: GS 29.677, SGS [175](https://bl.clex.ch/data/175/de/art20)
+[^art_71-1]: [SGS 271](https://bl.clex.ch/data/271/de)
+[^art_71-2]: [SGS 175](https://bl.clex.ch/data/175/de/art20)
 
 ### § 72 Beschwerde gegen Entscheide der Disziplinarbehörde <a id="art-72"></a>
 
@@ -680,7 +691,7 @@ beschliesst:[^preamble-2]
 
 <sup>3</sup> Für das Verfahren vor dem Kantonsgericht sind die Bestimmungen der Verwaltungsprozessordnung (VPO)[^art_72-1] sinngemäss anwendbar.
 
-[^art_72-1]: GS 31.847, SGS [271](https://bl.clex.ch/data/271/de)
+[^art_72-1]: [SGS 271](https://bl.clex.ch/data/271/de)
 
 ## 9 Übergangsbestimmungen
 
@@ -692,7 +703,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Laufende Disziplinarverfahren sind gemäss den Bestimmungen des Beamtengesetzes vom 5. Juni 1978[^art_74-1] abzuschliessen.
 
-[^art_74-1]: GS 26.784, SGS [150](https://bl.clex.ch/data/150/de)
+[^art_74-1]: GS 26.784
 
 ## 10 Änderungsbestimmungen
 
@@ -712,27 +723,27 @@ beschliesst:[^preamble-2]
 - j. Gesetz betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz): Das Gesetz vom 30. Oktober 1941[^art_75-19] betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz) wird wie folgt geändert: ...[^art_75-20]
 - k. Gesetz über den Schutz von Personendaten (Datenschutzgesetz): Das Gesetz vom 7. März 1991[^art_75-21] über den Schutz von Personendaten (Datenschutzgesetz) wird wie folgt geändert: ...[^art_75-22]
 
-[^art_75-1]: GS 16.104, SGS [211](https://bl.clex.ch/data/211/de)
+[^art_75-1]: GS 16.104, SGS 211
 [^art_75-2]: GS 32.1024
-[^art_75-3]: GS 21.746, SGS [214](https://bl.clex.ch/data/214/de)
+[^art_75-3]: GS 21.746, SGS 214
 [^art_75-4]: GS 32.1024
-[^art_75-5]: GS 27.672, SGS [242](https://bl.clex.ch/data/242/de)
+[^art_75-5]: GS 27.672, SGS 242
 [^art_75-6]: GS 32.1024
-[^art_75-7]: GS 31.847, SGS [271](https://bl.clex.ch/data/271/de)
+[^art_75-7]: GS 31.847, SGS 271
 [^art_75-8]: GS 32.1025
-[^art_75-9]: GS 32.778, SGS [700](https://bl.clex.ch/data/700/de)
+[^art_75-9]: GS 32.778, SGS 700
 [^art_75-10]: GS 32.1025
-[^art_75-11]: GS 27.169, SGS [640](https://bl.clex.ch/data/640/de)
+[^art_75-11]: GS 27.169, SGS 640
 [^art_75-12]: GS 32.1025
-[^art_75-13]: GS 29.124, SGS [681](https://bl.clex.ch/data/681/de)
+[^art_75-13]: GS 29.124, SGS 681
 [^art_75-14]: GS 32.1028
-[^art_75-15]: GS 20.352, SGS [855](https://bl.clex.ch/data/855/de)
+[^art_75-15]: GS 20.352, SGS 855
 [^art_75-16]: GS 32.1028
-[^art_75-17]: GS 26.187, SGS [930](https://bl.clex.ch/data/930/de)
+[^art_75-17]: GS 26.187, SGS 930
 [^art_75-18]: GS 32.1029
-[^art_75-19]: GS 18.672, SGS [170](https://bl.clex.ch/data/170/de)
+[^art_75-19]: GS 18.672, SGS 170
 [^art_75-20]: GS 32.1030
-[^art_75-21]: GS 30.625, SGS [162](https://bl.clex.ch/data/162/de)
+[^art_75-21]: GS 30.625, SGS 162
 [^art_75-22]: GS 32.1031
 
 ## 11 Schlussbestimmungen
@@ -755,7 +766,7 @@ Fundstelle: GS 32.1008
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2533)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/10218)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -814,3 +825,17 @@ Fundstelle: GS 32.1008
 | 16.05.2013 | 01.07.2013 | § 35 | totalrevidiert | GS 38.223 |
 | 16.05.2013 | 01.07.2013 | § 60 Abs. 1, Bst. a. | geändert | GS 38.223 |
 | 16.05.2013 | 01.07.2013 | § 71 Abs. 1, Bst. b. | geändert | GS 38.223 |
+| 09.02.2017 | 01.01.2018 | § 19 Abs. 3 | geändert | GS 2017.075 |
+| 09.02.2017 | 01.01.2018 | § 21 | Titel geändert | GS 2017.075 |
+| 09.02.2017 | 01.01.2018 | § 21 Abs. 1 | geändert | GS 2017.075 |
+| 09.02.2017 | 01.01.2018 | § 21 Abs. 2 | eingefügt | GS 2017.075 |
+| 09.02.2017 | 01.01.2018 | § 38a | eingefügt | GS 2017.075 |
+| 09.02.2017 | 01.01.2018 | § 45 Abs. 2 | aufgehoben | GS 2017.075 |
+| 09.02.2017 | 01.01.2018 | § 46 | aufgehoben | GS 2017.075 |
+| 09.02.2017 | 01.01.2018 | § 46a | eingefügt | GS 2017.075 |
+| 09.02.2017 | 01.01.2018 | § 47 | aufgehoben | GS 2017.075 |
+| 09.02.2017 | 01.01.2018 | § 48 Abs. 1 | geändert | GS 2017.075 |
+| 09.02.2017 | 01.01.2018 | § 71 Abs. 1 | geändert | GS 2017.075 |
+| 09.02.2017 | 01.01.2018 | § 71 Abs. 1, Bst. a.<sup>bis</sup> | eingefügt | GS 2017.075 |
+| 09.02.2017 | 01.01.2018 | § 71 Abs. 1, Bst. b. | geändert | GS 2017.075 |
+| 09.02.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.075 |
