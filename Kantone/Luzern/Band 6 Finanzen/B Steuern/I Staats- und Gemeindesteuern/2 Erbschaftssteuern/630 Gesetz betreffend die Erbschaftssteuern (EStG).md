@@ -4,7 +4,7 @@ nr: "630"
 title: "Gesetz betreffend die Erbschaftssteuern"
 short: "EStG"
 link: "https://srl.lu.ch/app/de/texts_of_law/630"
-version_date: "2014-07-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "1908-05-27"
 in_force_since: "2002-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EStG)
 
-vom 27.05.1908 (Stand 01.07.2014)
+vom 27.05.1908 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -37,7 +37,7 @@ beschliesst:
 
 <sup>1</sup> Die Erbschaftssteuern werden berechnet:
 
-- a. von den im Kanton befindlichen liegenden sowie dem gesamten fahrenden Vermögen des Erblassers, wenn derselbe im Kanton seinen Wohnsitz hatte;
+- a. von dem im Kanton befindlichen liegenden sowie dem gesamten fahrenden Vermögen des Erblassers, wenn derselbe im Kanton seinen Wohnsitz hatte oder der Erbgang im Kanton eröffnet wurde;
 - b. von dem im Kanton befindlichen liegenden Vermögen, wenn der Erblasser auswärts wohnte;
 - c. von dem im Kanton zur Verteilung gelangenden Vermögen eines kantonsangehörigen Erblassers, der amtlich tot erklärt wurde.
 
@@ -116,7 +116,7 @@ beschliesst:
 - b. Vermächtnisse, Schenkungen, Nutzniessungen und Leibrenten von Dienstherrschaften zugunsten ihrer Dienstboten und von Arbeitgebern zugunsten ihrer Arbeitnehmer, soweit sie den Kapitalwert von Fr. 2000.– nicht übersteigen. Der diese Summe übersteigende Betrag ist mit 6% erbschaftssteuerpflichtig;
 - c. Vermächtnisse und Schenkungen an Unfall-, Kranken- und Pensionskassen;
 - d. Erbteile, Vermächtnisse und Schenkungen, welche den Betrag von Fr. 1000.– nicht übersteigen, sofern der Bedachte nicht ein Vermögen von über Fr. 10 000.– oder einen Erwerb von über Fr. 4000.– versteuert,
-- e. Erbteile, Vermächtnisse und Schenkungen an den Ehegatten sowie an den eingetragenen Partner.
+- e. Erbteile, Vermächtnisse und Schenkungen an den Ehegatten, an den eingetragenen Partner sowie an den Lebenspartner, sofern dieser mit der verstorbenen Person während mindestens zwei Jahren in einer eheähnlichen Beziehung zusammengelebt hat.
 
 <sup>2</sup> …
 
@@ -136,9 +136,9 @@ beschliesst:
 
 <sup>1</sup> Die Erbschaftssteuern veranlagt die Gemeinde:
 
-- a. im Falle von § 2a am letzten Wohnsitz des Erblassers;
-- b. im Falle von § 2b am Ort der gelegenen Sache;
-- c. im Falle von § 2c am letzten luzernischen Wohnsitz des Erblassers oder, wenn dieser im Kanton Luzern keinen Wohnsitz hatte, an seinem luzernischen Bürgerort.
+- a. im Falle von § 2 Absatz 1a am letzten Wohnsitz des Erblassers oder am Ort, an dem der Erbgang im Kanton eröffnet wurde,
+- b. im Falle von § 2 Absatz 1b am Ort der gelegenen Sache,
+- c. im Falle von § 2 Absatz 1c am letzten luzernischen Wohnsitz des Erblassers oder, wenn dieser im Kanton Luzern keinen Wohnsitz hatte, an seinem luzernischen Heimatort.
 
 <sup>2</sup> Die Gemeinde kann zur Erfüllung von Aufgaben, die ihr übertragen werden, eine Verwaltungsstelle bezeichnen. Mehrere Gemeinden können eine gemeinsame Verwaltungsstelle bezeichnen.
 
