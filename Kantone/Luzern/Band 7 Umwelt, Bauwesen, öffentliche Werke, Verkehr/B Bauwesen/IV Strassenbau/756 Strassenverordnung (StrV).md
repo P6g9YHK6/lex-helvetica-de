@@ -4,7 +4,7 @@ nr: "756"
 title: "Strassenverordnung"
 short: "StrV"
 link: "https://srl.lu.ch/app/de/texts_of_law/756"
-version_date: "2014-01-01"
+version_date: "2018-01-01"
 type: "Verordnung"
 adopted: "1996-01-19"
 in_force_since: "2004-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (StrV)
 
-vom 19.01.1996 (Stand 01.01.2014)
+vom 19.01.1996 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -60,9 +60,15 @@ beschliesst:
 - h. legt bei Kantonsstrassen Sichtzonen auf das angrenzende Land (§ 90 Abs. 4 des Strassengesetzes),
 - i . …
 
+<sup>5</sup> Die Dienststelle Umwelt und Energie
+
+- a. nimmt die im Einführungsgesetz zum Bundesgesetz über den Umweltschutz der Strassenverwaltungsbehörde übertragenen Aufgaben und Befugnisse für die Einhaltung der Vorschriften gegen den Lärm bei der Errichtung oder Änderung von Strassenverkehrsanlagen wahr (§ 18 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz, EGUSG, vom 30. März 1998[^art_1-4]),
+- b. führt die Sanierung bestehender Verkehrsanlagen durch und vollzieht die Schallschutzmassnahmen an bestehenden Gebäuden (§ 18 EGUSG).
+
 [^art_1-1]: SRL Nr. [755](https://srl.lu.ch/data/755/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_1-2]: SR [725.11](https://db.clex.ch/link/Bund/725.11/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_1-3]: Gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567), wurde in den §§ 1 und 10a die Bezeichnung «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» durch «Dienststelle Raum und Wirtschaft» ersetzt.
+[^art_1-4]: SRL Nr. [700](https://srl.lu.ch/data/700/de)
 
 ## 2 Strassenklassen
 
@@ -363,3 +369,4 @@ K 1996 163 | G 1996 19
 | 20.10.2009 | 01.01.2010 | § 1a Abs. 2 | geändert | G 2009 309 |
 | 20.10.2009 | 01.01.2010 | § 1a Abs. 3 | geändert | G 2009 309 |
 | 29.10.2013 | 01.01.2014 | § 5 Abs. 1, a. | geändert | G 2013 523 |
+| 26.09.2017 | 01.01.2018 | § 1 Abs. 5 | eingefügt | G 2017-097 |
