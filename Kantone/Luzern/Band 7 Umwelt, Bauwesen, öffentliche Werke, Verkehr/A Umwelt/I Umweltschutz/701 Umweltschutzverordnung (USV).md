@@ -4,7 +4,7 @@ nr: "701"
 title: "Umweltschutzverordnung"
 short: "USV"
 link: "https://srl.lu.ch/app/de/texts_of_law/701"
-version_date: "2017-03-01"
+version_date: "2018-01-01"
 type: "Verordnung"
 adopted: "1998-12-15"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (USV)
 
-vom 15.12.1998 (Stand 01.03.2017)
+vom 15.12.1998 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -178,13 +178,13 @@ beschliesst:
 
 ### § 19 Mehrjahrespläne für den Lärmschutz an Strassen <a id="art-19"></a>
 
-<sup>1</sup> Die Dienststelle Verkehr und Infrastruktur erarbeitet die Mehrjahrespläne zuhanden des Regierungsrates.
+<sup>1</sup> Die Dienststelle Umwelt und Energie erarbeitet die Mehrjahrespläne zuhanden des Regierungsrates.
 
 <sup>2</sup> Über die Aufnahme von sanierungsbedürftigen Gemeindestrassen oder Abschnitten davon in die Mehrjahrespläne entscheidet der Regierungsrat.
 
 ### § 19a Lärmsanierung der Eisenbahnen <a id="art-19a"></a>
 
-<sup>1</sup> Die Dienststelle Verkehr und Infrastruktur vollzieht die Schallschutzmassnahmen an bestehenden Gebäuden im Rahmen der Lärmsanierung der Eisenbahnen.
+<sup>1</sup> Die Dienststelle Umwelt und Energie vollzieht die Schallschutzmassnahmen an bestehenden Gebäuden im Rahmen der Lärmsanierung der Eisenbahnen.
 
 ## 5 Abfallbewirtschaftung
 
@@ -491,4 +491,4 @@ G 1998 553
 
 ## Anhänge
 
-- [Anhang 1: Zur Prüfung der Umweltverträglichkeit (UVP) massgebliche Verfahren](https://srl.lu.ch/api/annex_document_dictionaries/1062)
+- [Anhang 1: Zur Prüfung der Umweltverträglichkeit (UVP) massgebliche Verfahren](https://srl.lu.ch/api/annex_document_dictionaries/1152)
