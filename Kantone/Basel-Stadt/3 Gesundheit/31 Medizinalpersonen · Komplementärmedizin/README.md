@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [310.120](310.120%20Verordnung%20%C3%BCber%20die%20Fachpersonen%20und%20Betriebe%20im%20Gesundheitswesen%20%28Bewilligungsverordnung%29.md) | Verordnung über die Fachpersonen und Betriebe im Gesundheitswesen | Bewilligungsverordnung | 2004-05-09 | 2016-05-12 ([BS 2016-051](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/193/pdf_file)) |
+| [310.120](310.120%20Verordnung%20%C3%BCber%20die%20Fachpersonen%20und%20Betriebe%20im%20Gesundheitswesen%20%28Bewilligungsverordnung%29.md) | Verordnung über die Fachpersonen und Betriebe im Gesundheitswesen | Bewilligungsverordnung | 2004-05-09 | 2018-01-01 ([BS 2017-144](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/421/pdf_file)) |
 | [310.170](310.170%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Gesundheitswesen%20%28Geb%C3%BChrenverordnung%20Gesundheitsbereich%29.md) | Verordnung über die Gebühren im Gesundheitswesen | Gebührenverordnung Gesundheitsbereich | 2004-09-16 | 2015-07-16 ([BS 2015-080](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/90/pdf_file)) |
 | [310.500](310.500%20Verordnung%20%C3%BCber%20die%20Zulassung%20von%20Leistungserbringern%20im%20ambulanten%20Bereich%20%28Zulassungsverordnung%29.md) | Verordnung über die Zulassung von Leistungserbringern im ambulanten Bereich | Zulassungsverordnung | 2013-08-18 | 2016-07-03 |
 | [310.800](310.800%20Verordnung%20betreffend%20Ausrichtung%20von%20Inkonvenienzentsch%C3%A4digungen%20f%C3%BCr%20Geburtshilfe%E2%80%A6.md) | Verordnung betreffend Ausrichtung von Inkonvenienzentschädigungen für Geburtshilfe und Wochenbettbetreuung |  | 1999-01-01 | 2012-01-01 |
