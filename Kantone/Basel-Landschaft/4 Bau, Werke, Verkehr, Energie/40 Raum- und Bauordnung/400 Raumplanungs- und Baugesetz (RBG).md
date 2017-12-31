@@ -4,7 +4,7 @@ nr: "400"
 title: "Raumplanungs- und Baugesetz"
 short: "RBG"
 link: "https://bl.clex.ch/app/de/texts_of_law/400"
-version_date: "2015-09-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "1998-01-08"
 in_force_since: "2006-09-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (RBG)
 
-Vom 08.01.1998 (Stand 01.09.2015)
+Vom 08.01.1998 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -23,7 +23,7 @@ gestützt auf § 63 Absatz 1, § 116 und § 119 der Verfassung des Kantons Basel
 
 beschliesst:[^preamble-2]
 
-[^preamble-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de)
+[^preamble-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de/art63)
 [^preamble-2]: In der Volksabstimmung vom 15. März 1998 angenommen.
 
 ## § 1 Geltungsbereich <a id="art-1"></a>
@@ -177,7 +177,7 @@ beschliesst:[^preamble-2]
 
 <sup>5</sup> Die Einsprachen sind von der Bau- und Umweltschutzdirektion so weit als möglich auf dem Wege der Verständigung zu erledigen. Über die unerledigten Einsprachen entscheidet der Regierungsrat als Beschwerdebehörde. Das Verfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^art_13-1] kostenlos.
 
-[^art_13-1]: GS 29.677, SGS [175](https://bl.clex.ch/data/175/de)
+[^art_13-1]: GS 29.677, SGS [175](https://bl.clex.ch/data/175/de/art20)
 
 ### 1.3 Ortsplanung
 
@@ -206,7 +206,7 @@ beschliesst:[^preamble-2]
 
 <sup>3</sup> Die verdichtete Bauweise muss eine hohe Siedlungs- und Wohnqualität sowie eine gute Einfügung in die landschaftliche und bauliche Umgebung gewährleisten. Die verdichtete Bauweise ist sicherzustellen insbesondere durch:
 
-- a. Quartierpläne
+- a. Quartierpläne,
 - b. Ausnahmeüberbauungen nach einheitlichem Plan.
 
 <sup>4</sup> Die Gemeinden können im Richtplan grössere, nicht oder nur teilweise überbaute Gebiete bezeichnen, die im Interesse der verdichteten Bauweise nur mit einem Quartierplan überbaut werden sollen.
@@ -311,10 +311,10 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Zonen für öffentliche Werke und Anlagen umfassen Gebiete, die zur Erfüllung öffentlicher Aufgaben durch:
 
-- a. die Gemeinwesen;
-- b. andere Körperschaften und Anstalten des öffentlichen Rechts;
-- c. Inhaber staatlicher Konzessionen;
-- d. Personen des privaten Rechts, die öffentliche Aufgaben erfüllen, benötigt werden.
+- a. die Gemeinwesen,
+- b. andere Körperschaften und Anstalten des öffentlichen Rechts,
+- c. Inhaber staatlicher Konzessionen,
+- d. Personen des privaten Rechts, die öffentliche Aufgaben erfüllen,
 
 <sup>2</sup> Zusätzlich sind in beschränktem Umfange andere Nutzungen zulässig, sofern sie mit der Erfüllung der öffentlichen Aufgaben verträglich sind.
 
@@ -380,7 +380,7 @@ beschliesst:[^preamble-2]
 
 <sup>5</sup> Die Zonenvorschriften bedürfen der Genehmigung des Regierungsrates, der sie auf ihre Rechtmässigkeit und – sofern kantonale Anliegen betroffen sind – auf ihre Zweckmässigkeit prüft. Der Gemeinderat kann im Einvernehmen mit den betroffenen Grundeigentümerinnen und Grundeigentümern dem Regierungsrat beantragen, geringfügige Änderungen im Genehmigungsverfahren vorzunehmen.
 
-[^art_31-1]: GS 29.677, SGS [175](https://bl.clex.ch/data/175/de)
+[^art_31-1]: GS 29.677, SGS [175](https://bl.clex.ch/data/175/de/art20)
 
 ###### § 32 Behandlungsdauer <a id="art-32"></a>
 
@@ -485,7 +485,7 @@ beschliesst:[^preamble-2]
 
 ###### § 44 Übernahme des Grundstückes <a id="art-44"></a>
 
-<sup>1</sup> Grundeigentümerinnen und Grundeigentümer, die gegen den Quartierplan Einsprache erhoben haben, können innert eines Jahres nach Eintritt der Rechtskraft des Quartierplans von der Gemeinde die Übernahme ihrer im betroffenen Gebiet liegenden Grundstücke verlangen.
+<sup>1</sup> Grundeigentümerinnen und Grundeigentümer, die gegen den Quartierplan Einsprache erhoben haben, können innert 1 Jahr nach Eintritt der Rechtskraft des Quartierplans von der Gemeinde die Übernahme ihrer im betroffenen Gebiet liegenden Grundstücke verlangen.
 
 <sup>2</sup> Art und Höhe der Entschädigung werden im Streitfall vom Enteignungsgericht festgesetzt.
 
@@ -533,7 +533,7 @@ beschliesst:[^preamble-2]
 
 ###### § 51 Gebiete für neue Verkaufseinheiten <a id="art-51"></a>
 
-<sup>1</sup> Neue Verkaufseinheiten für Waren des täglichen und periodischen Bedarfs sind zulässig
+<sup>1</sup> Neue Verkaufseinheiten für Waren des täglichen und periodischen Bedarfs sind zulässig:
 
 - a. in den Wohn-, Wohn- und Geschäfts-, Kern- und Zentrumszonen bis zu einer Nettoladenfläche von 1'000 m²;
 - b. in den Gewerbe- und Industriezonen bis zu einer Nettoladenfläche von 500 m².
@@ -632,7 +632,7 @@ beschliesst:[^preamble-2]
 
 <sup>4</sup> Bleibt der Umlegungsperimeter unangefochten, erklärt der Gemeinderat die Baulandumlegung als beschlossen.
 
-[^art_59-1]: GS 29.677, SGS [175](https://bl.clex.ch/data/175/de)
+[^art_59-1]: GS 29.677, SGS [175](https://bl.clex.ch/data/175/de/art20)
 
 #### § 60 Teilnahmepflicht und Anmerkung im Grundbuch <a id="art-60"></a>
 
@@ -700,7 +700,7 @@ beschliesst:[^preamble-2]
 
 #### § 67 Bereinigung der Rechte und Lasten <a id="art-67"></a>
 
-<sup>1</sup> Dienstbarkeiten, Grundlasten, Vor- und Anmerkungen können aufgehoben, geändert oder auf neue Grundstücke verlegt werden. Für die Ordnung der Grundpfandverhältnisse finden die vom Schweizerischen Zivilgesetzbuchs für die Güterzusammenlegung aufgestellten Bestimmungen Anwendung (Artikel 802 ff. ZGB).
+<sup>1</sup> Dienstbarkeiten, Grundlasten, Vor- und Anmerkungen können aufgehoben, geändert oder auf neue Grundstücke verlegt werden. Für die Ordnung der Grundpfandverhältnisse finden die vom Schweizerischen Zivilgesetzbuchs für die Güterzusammenlegung aufgestellten Bestimmungen Anwendung (Art. 802 ff. ZGB).
 
 <sup>2</sup> Die Bereinigung der Rechte und Lasten ist Bestandteil der Neuzuteilung.
 
@@ -718,7 +718,7 @@ beschliesst:[^preamble-2]
 
 <sup>4</sup> Dinglich Berechtigte, welche von der Baulandumlegung unmittelbar betroffen sind, können innert der Auflagefrist bei der Vollzugskommission schriftlich und begründet Einsprache erheben. Die eingegangenen Einsprachen erledigt die Vollzugskommission so weit als möglich auf dem Wege der Verständigung. Über unerledigte Einsprachen entscheidet der Regierungsrat. Das Verfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^art_69-1] kostenlos.
 
-[^art_69-1]: GS 29.677, SGS [175](https://bl.clex.ch/data/175/de)
+[^art_69-1]: GS 29.677, SGS [175](https://bl.clex.ch/data/175/de/art20)
 
 #### § 70 Genehmigung und Eintrag im Grundbuch <a id="art-70"></a>
 
@@ -750,7 +750,7 @@ beschliesst:[^preamble-2]
 
 <sup>3</sup> Der Gemeinderat beschliesst nach Anhörung der betroffenen dinglich Berechtigten ohne Auflageverfahren über die Einleitung einer Grenzregulierung, über den neuen Grenzverlauf und über allfällige Ausgleichszahlungen. Dieser Beschluss kann beim Regierungsrat angefochten werden.
 
-[^art_72-1]: SR [843](https://db.clex.ch/link/Bund/843/de), Art. 7-11 WEG
+[^art_72-1]: SR [843](https://db.clex.ch/link/Bund/843/de), WEG, Art. 7 bis 11
 
 ### 2.5 Baulandumlegung nach privatrechtlicher Vereinbarung
 
@@ -915,9 +915,9 @@ beschliesst:[^preamble-2]
 |  | GZ 1 | GZ 2 | GZ 3 | GZ 4 | GZ 5 |
 |---|---|---|---|---|---|
 | FL bis 6 m | 2,0 | 2,5 | 3,0 | 3,5 | 4,0 |
-| FL über 6 m–12 m | 2,5 | 3,0 | 4,0 | 5,0 | 6,0 |
-| FL über 12 m–24 m | 3,0 | 4,0 | 5,5 | 7,0 | 8,5 |
-| FL über 24 m–36 m | 3,0 | 5,0 | 7,0 | 9,0 | 11,0 |
+| FL über 6 m bis 12 m | 2,5 | 3,0 | 4,0 | 5,0 | 6,0 |
+| FL über 12 m bis 24 m | 3,0 | 4,0 | 5,5 | 7,0 | 8,5 |
+| FL über 24 m bis 36 m | 3,0 | 5,0 | 7,0 | 9,0 | 11,0 |
 
 <sup>3</sup> Für weitergehende Längen- und Geschosszahlen von Gebäuden wird der Grenzabstand von der Baubewilligungsbehörde unter Berücksichtigung der örtlichen Verhältnisse festgelegt.
 
@@ -928,6 +928,8 @@ beschliesst:[^preamble-2]
 <sup>1</sup> Der Gebäudeabstand ist die Entfernung zwischen den projizierten Fassadenlinien zweier Gebäude.
 
 <sup>2</sup> Bei Bauten auf demselben Grundstück ist er in gleicher Weise einzuhalten, wie wenn eine Grenze zwischen ihnen läge, sofern es sich nicht um eingeschossige, unbewohnbare Nebenbauten wie Garagen, Schöpfe und Kleinbauten handelt.
+
+<sup>3</sup> Vorbehalten bleiben die Brandschutzabstände gemäss der Gesetzgebung über die Brand- und Naturgefahrenprävention.
 
 ##### § 92 Stützmauern und Einfriedigungen <a id="art-92"></a>
 
@@ -1038,12 +1040,15 @@ beschliesst:[^preamble-2]
 
 #### § 101 Sicherheit, Schutz der Gesundheit und Umweltschutz <a id="art-101"></a>
 
-<sup>1</sup> Alle Bauten und Anlagen müssen entsprechend ihrem Zweck die notwendige Standfestigkeit aufweisen und den Anforderungen der Hygiene, der Sicherheit, des Umweltschutzes, des Gewässerschutzes, der Energienutzung sowie den arbeits-, feuer- und gewerbepolizeilichen Vorschriften genügen. Insbesondere sind:
+<sup>1</sup> Alle Bauten und Anlagen müssen entsprechend ihrem Zweck die notwendige Standfestigkeit aufweisen und den Anforderungen der Hygiene, der Sicherheit, des Umweltschutzes, des Gewässerschutzes, der Energienutzung, des Schutzes vor gravitativen Naturgefahren (insbesondere Hochwasser, Steinschlag und Hangrutsch) sowie den arbeits-, feuer- und gewerbepolizeilichen Vorschriften genügen. Insbesondere sind:
 
 - a. Wohn- und Arbeitsräume durch geeignete Massnahmen gegen Feuchtigkeit, Temperatureinflüsse, Wärmeverluste und Lärm zu dämmen sowie ausreichend zu belichten und zu belüften;
-- b. Baumaterialien, die zu schädlichen oder lästigen Einwirkungen führen können, nicht zu verwenden.
+- b. Baumaterialien, die zu schädlichen oder lästigen Einwirkungen führen können, nicht zu verwenden;
+- c. verhältnismässige Massnahmen, die vor den Auswirkungen von gravitativen Naturgefahren nachhaltig schützen, bei Neubauten sowie bei naturgefahrrelevanten Umbauten bestehender Bauten und Anlagen zu planen und zu realisieren.
 
 <sup>2</sup> Ausfahrten und Ausgänge auf Strassen und Plätze dürfen nicht zu einer Behinderung und Gefährdung der Verkehrsteilnehmer führen. Garagen mit direkter Ausfahrt müssen mindestens einen Abstand von 5 m zur Strassenlinie einhalten.
+
+<sup>2<sup>bis</sup></sup> Die Anforderungen des Brandschutzes und des Schutzes vor Schäden durch gravitative Naturgefahren richten sich nach der Gesetzgebung über die Brand- und Naturgefahrenprävention.
 
 <sup>3</sup> Die Baubewilligungsbehörde kann auf Kosten der Bauherrschaft Untersuchungen über die Baugrundverhältnisse verlangen, wenn die Stabilität des Baugrundes in Frage gestellt ist.
 
@@ -1063,7 +1068,7 @@ beschliesst:[^preamble-2]
 <sup>1</sup> Der Regierungsrat erlässt in der Verordnung die Baupolizeivorschriften, insbesondere über:
 
 - a. die Minimalmasse von Räumen, Gängen und Treppen, Belichtungs- und Belüftungseinrichtungen;
-- b. den Brandschutz;
+- b. …
 - c. die Erstellung von Baugerüsten und die Schutzmassnahmen bei der Bauausführung;
 - d. die Benützung öffentlichen Areals beim Bauvorgang.
 
@@ -1083,7 +1088,7 @@ beschliesst:[^preamble-2]
 
 #### § 104b Solaranlagen <a id="art-104b"></a>
 
-<sup>1</sup> Solaranlagen in Bauzonen und in Landwirtschaftszonen sind grundsätzlich baubewilligungsfrei im Sinne von Artikel 18a Absatz 2 Buchstabe a des Bundesgesetzes vom 22. Juni 1979[^art_104b-1] über die Raumplanung (RPG). Sie sind der zuständigen Behörde vor der Realisierung zu melden.
+<sup>1</sup> Solaranlagen in Bauzonen und in Landwirtschaftszonen sind grundsätzlich baubewilligungsfrei im Sinne von Art. 18a Absatz 2 Buchstabe a des Bundesgesetzes vom 22. Juni 1979[^art_104b-1] über die Raumplanung (RPG). Sie sind der zuständigen Behörde vor der Realisierung zu melden.
 
 <sup>2</sup> Bewilligungspflichtig sind Solaranlagen, die in Kernzonen, in Ortsbildschutzzonen oder in Denkmalschutzzonen errichtet werden sollen. Solche Solaranlagen müssen auf Dächern genügend angepasst sein.
 
@@ -1219,7 +1224,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Ausnahmebewilligungen für die Errichtung und Zweckänderung von Bauten und Anlagen ausserhalb der Bauzonen richten sich nach den Vorschriften des Bundesrechtes.
 
-<sup>2</sup> Ausnahmen gemäss Artikel 24 d des Bundesgesetzes über die Raumplanung werden zugelassen.
+<sup>2</sup> Ausnahmen gemäss Art. 24d des Bundesgesetzes über die Raumplanung werden zugelassen.
 
 #### § 116 … <a id="art-116"></a>
 
@@ -1298,7 +1303,7 @@ beschliesst:[^preamble-2]
 
 #### § 123 Haftung <a id="art-123"></a>
 
-<sup>1</sup> Mit der Erteilung der Baubewilligung, der amtlichen Prüfung von Bauten, Einrichtungen oder Betrieben und mit der Kontrolle der Bauarbeiten übernimmt die Behörde keine Verantwortung für den Baugrund oder für die Schäden, die aus der Anlage oder ihrem Betrieb entstehen. Dagegen trägt das Gemeinwesen die Verantwortung für die von ihr getroffenen Anordnungen nach Massgabe der Bestimmungen über die Verantwortung der Behörden und Beamten.
+<sup>1</sup> Mit der Erteilung der Baubewilligung, der amtlichen Prüfung von Bauten, Einrichtungen oder Betrieben und mit der Kontrolle der Bauarbeiten übernimmt die Behörde keine Verantwortung für den Baugrund sowie für die Einwirkungen gravitativer Naturgefahren oder für die Schäden, die aus der Anlage oder ihrem Betrieb entstehen. Dagegen trägt das Gemeinwesen die Verantwortung für die von ihm getroffenen Anordnungen nach Massgabe des Gesetzes über die Haftung des Kantons und der Gemeinden (Haftungsgesetz).
 
 ### 6.3 Baubewilligungsverfahren
 
@@ -1340,13 +1345,13 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Wer gegen ein Bauvorhaben Einwendungen hat, kann Einsprache erheben.
 
-<sup>2</sup> Bei offensichtlich unzulässigen oder offensichtlich unbegründeten Einsprachen kann die Baubewilligungsbehörde Verfahrenskosten bis CHF 3000 erheben.
+<sup>2</sup> Bei offensichtlich unzulässigen oder offensichtlich unbegründeten Einsprachen kann die Baubewilligungsbehörde Verfahrenskosten bis CHF 3'000 erheben.
 
 <sup>3</sup> Der Gemeinderat ist verpflichtet, Einsprache zu erheben, wenn Bau- und Planungsvorschriften verletzt sind.
 
 <sup>4</sup> Einsprachen sind innerhalb der Auflagefrist schriftlich an die Baubewilligungsbehörde zu richten. Sie sind innert 10 Tagen nach Ablauf der Auflagefrist zu begründen.
 
-<sup>5</sup> Die Baubewilligungsbehörde tritt auf Einsprachen nicht ein, wenn
+<sup>5</sup> Die Baubewilligungsbehörde tritt auf Einsprachen nicht ein, wenn:
 
 - a. sie nicht innert Frist erhoben oder
 - b. nicht innert Frist begründet wurden.
@@ -1398,7 +1403,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Die Baubewilligung erlischt, wenn mit den Bauarbeiten nicht innerhalb 2 Jahre seit Eintritt der Rechtskraft begonnen wurde.
 
-<sup>2</sup> Die Frist kann auf schriftliches Gesuch hin aus wichtigen Gründen von der Baubewilligungsbehörde um ein Jahr verlängert werden.
+<sup>2</sup> Die Frist kann auf schriftliches Gesuch hin aus wichtigen Gründen von der Baubewilligungsbehörde um 1 Jahr verlängert werden.
 
 <sup>3</sup> Wird der Bau nicht innert nützlicher Frist beendet, setzt die Baubewilligungsbehörde unter Androhung des Erlöschens der Baubewilligung eine Fertigstellungsfrist an.
 
@@ -1469,7 +1474,7 @@ beschliesst:[^preamble-2]
 
 #### § 138 Beseitigung und Ersatzvornahme <a id="art-138"></a>
 
-<sup>1</sup> Unabhängig von einer Strafverfolgung kann unter Androhung einer Ungehorsamsstrafe gemäss Schweizerischem Strafgesetzbuch die Beseitigung vorschriftswidriger Zustände verfügt werden. Zuständig ist
+<sup>1</sup> Unabhängig von einer Strafverfolgung kann unter Androhung einer Ungehorsamsstrafe gemäss Schweizerischem Strafgesetzbuch die Beseitigung vorschriftswidriger Zustände verfügt werden. Zuständig ist:
 
 - a. die Bau- und Umweltschutzdirektion bei Bauten und Anlagen ausserhalb der Bauzonen;
 - b. die Baubewilligungsbehörde in allen anderen Fällen.
@@ -1498,7 +1503,7 @@ beschliesst:[^preamble-2]
 
 <sup>3</sup> Der Regierungsrat legt die notwendigen Anpassungen in der Verordnung vom 27. Oktober 1998[^art_139a-1] zum Raumplanungs- und Baugesetz fest. Für diejenigen Gemeinden, die ihre Zonenvorschriften noch nicht an die IVHB angepasst haben, gilt weiterhin das bisherige Recht.
 
-[^art_139a-1]: GS 33.340, SGS [400.11](https://bl.clex.ch/data/400.11/de)
+[^art_139a-1]: GS 33.0340, SGS [400.11](https://bl.clex.ch/data/400.11/de)
 
 ### 7.2 Änderung bisherigen Rechts
 
@@ -1611,8 +1616,8 @@ Fundstelle: GS 33.0289
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2027)
-- [Anhang 2: Skizzen IVHB-RBG](https://bl.clex.ch/api/annex_document_dictionaries/2028)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3682)
+- [Anhang 2: Skizzen IVHB-RBG](https://bl.clex.ch/api/annex_document_dictionaries/3683)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1664,3 +1669,12 @@ Fundstelle: GS 33.0289
 | 04.06.2015 | 01.09.2015 | § 119 Abs. 3 | geändert | GS 2015.050 |
 | 04.06.2015 | 01.09.2015 | § 119a | eingefügt | GS 2015.050 |
 | 04.06.2015 | 01.09.2015 | Anhang 1 | Inhalt geändert | GS 2015.050 |
+| 12.01.2017 | 01.01.2018 | § 101 Abs. 1 | geändert | GS 2017.042 |
+| 12.01.2017 | 01.01.2018 | § 101 Abs. 1, Bst. b. | geändert | GS 2017.042 |
+| 12.01.2017 | 01.01.2018 | § 101 Abs. 1, Bst. c. | eingefügt | GS 2017.042 |
+| 12.01.2017 | 01.01.2018 | § 123 Abs. 1 | geändert | GS 2017.042 |
+| 12.01.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.042 |
+| 12.01.2017 | 01.01.2018 | § 91 Abs. 3 | eingefügt | GS 2017.043 |
+| 12.01.2017 | 01.01.2018 | § 101 Abs. 2<sup>bis</sup> | eingefügt | GS 2017.043 |
+| 12.01.2017 | 01.01.2018 | § 103 Abs. 1, Bst. b. | aufgehoben | GS 2017.043 |
+| 12.01.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.043 |
