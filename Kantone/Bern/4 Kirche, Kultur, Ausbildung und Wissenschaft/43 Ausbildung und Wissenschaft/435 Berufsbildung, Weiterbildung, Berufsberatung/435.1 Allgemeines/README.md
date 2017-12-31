@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [435.111.1](435.111.1%20Direktionsverordnung%20%C3%BCber%20die%20Berufsbildung%2C%20die%20Weiterbildung%20und%20die%20Berufsberatung%20%28BerDV%29.md) | Direktionsverordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung | BerDV | 2006-08-01 | 2017-08-01 ([BE 17-034](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3035/pdf_file)) |
 | [435.111.2](435.111.2%20Direktionsverordnung%20%C3%BCber%20den%20Lehrplan%20Berufsvorbereitendes%20Schuljahr.md) | Direktionsverordnung über den Lehrplan Berufsvorbereitendes Schuljahr |  | 2016-01-01 | 2017-08-01 ([BE 17-035](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3037/pdf_file)) |
 | [435.111.3](435.111.3%20Lehrplan%20Wirtschaftsmittelschulen.md) | Lehrplan Wirtschaftsmittelschulen |  | 2015-08-01 | 2015-08-01 |
+| [435.111.4](435.111.4%20Direktionsverordnung%20%C3%BCber%20den%20Lehrplan%20Berufsmaturit%C3%A4t%20Technik%2C%20Architektur%2C%20Life%20Sciences.md) | Direktionsverordnung über den Lehrplan Berufsmaturität Technik, Architektur, Life Sciences |  | 2018-01-01 | 2018-01-01 ([BE 18-023](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3161/pdf_file)) |
