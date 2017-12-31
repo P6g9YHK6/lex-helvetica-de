@@ -3,7 +3,7 @@ canton: "BL"
 nr: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 link: "https://bl.clex.ch/app/de/texts_of_law/100"
-version_date: "2016-10-01"
+version_date: "2018-01-01"
 type: "Verfassung"
 adopted: "1984-05-17"
 in_force_since: "2005-06-06"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verfassung des Kantons Basel-Landschaft
 
-Vom 17.05.1984 (Stand 01.10.2016)
+Vom 17.05.1984 (Stand 01.01.2018)
 
 Das Baselbieter Volk,
 
@@ -306,8 +306,9 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 <sup>1</sup> Auf Begehren von 1500 Stimmberechtigten werden der Volksabstimmung unterbreitet:
 
 - a. durch Verfassung oder Gesetz der fakultativen Volksabstimmung unterstellte verbindliche Planungsbeschlüsse des Landrates von grundsätzlicher Bedeutung,
-- b. Beschlüsse des Landrates über neue einmalige Ausgaben von mehr als 500'000 Franken oder über neue jährlich wiederkehrende Ausgaben von mehr als 50'000 Franken,
-- c. Gesetze sowie Staatsverträge mit gesetzeswesentlichem Inhalt, die nicht der obligatorischen Volksabstimmung unterliegen.
+- b. Beschlüsse des Landrates über neue einmalige Ausgaben von mehr als CHF 1 Million oder über neue jährlich wiederkehrende Ausgaben von mehr als CHF 200'000;
+- c. Gesetze sowie Staatsverträge mit gesetzeswesentlichem Inhalt, die nicht der obligatorischen Volksabstimmung unterliegen;
+- d. als Ausnahme zu § 63 Absatz 3 die mittels Dekret beschlossene Festlegung des kantonalen Einkommenssteuerfusses für das folgende Steuerjahr bei einem anderen Wert als 100% der normalen Staatssteuer vom Einkommen der natürlichen Personen.
 
 <sup>2</sup> Das Begehren ist innert acht Wochen nach der Veröffentlichung zu stellen.
 
@@ -354,7 +355,7 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 <sup>1</sup> Die Befugnis zum Erlass grundlegender und wichtiger Bestimmungen darf vom Gesetzgeber nicht auf andere Organe übertragen werden.
 
-<sup>2</sup> Durch Gesetz kann der Landrat oder in Ausnahmefällen der Regierungsrat ermächtigt werden, Ausgaben endgültig zu beschliessen. Davon ausgenommen sind Ausgaben für Investitionen, die den Betrag von einer Million Franken übersteigen.
+<sup>2</sup> Durch Gesetz kann der Landrat oder in Ausnahmefällen der Regierungsrat ermächtigt werden, neue Ausgaben endgültig zu beschliessen.
 
 #### § 37 Gerichtliche Kontrolle <a id="art-37"></a>
 
@@ -431,7 +432,7 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 <sup>1</sup> Die Gemeinden sind im Rahmen von Verfassung und Gesetz befugt, sich selbst zu organisieren, ihre Behördenmitglieder sowie Mitarbeiterinnen und Mitarbeiter zu wählen oder anzustellen, ihre eigenen Aufgaben nach freiem Ermessen zu erfüllen und ihre öffentlichen Sachen selbständig zu verwalten.
 
-<sup>2</sup> Alle kantonalen Organe achten und schützen die Selbständigkeit der Gemeinden. Der Gesetzgeber gewährt ihnen möglichst grosse Handlungsfreiheit.
+<sup>2</sup> Alle kantonalen Organe achten und schützen die Selbständigkeit der Gemeinden.
 
 <sup>3</sup> Der Regierungsrat übt die Aufsicht über die Gemeinden aus.
 
@@ -455,15 +456,26 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 <sup>3</sup> Der Gemeinderat ist die oberste vollziehende Behörde. Er leitet die Verwaltung.
 
+#### § 47a Aufgabenzuordnung <a id="art-47a"></a>
+
+<sup>1</sup> Die Erlassgeber ordnen den Gemeinden die Aufgaben nach dem Grundsatz der Vorrangigkeit der Gemeinde zu (Subsidiarität). Sie tragen nach Möglichkeit dem Grundsatz Rechnung, dass die Zuständigkeit für eine Aufgabe und die dafür notwendigen finanziellen Ressourcen beim gleichen Gemeinwesen liegen (fiskalische Äquivalenz).
+
+<sup>2</sup> Sie gewähren den Gemeinden grösstmögliche Regelungs- und Vollzugsfreiheit (Gemeindeautonomie) und können für sie unterschiedliche Regelungen vorsehen (Variabilität).
+
+<sup>3</sup> Sie können vorsehen, dass den Gemeinden oder Gemeindeverbünden auf deren Begehren kantonale Vollzugsaufgaben übertragen werden.
+
 #### § 48 Zusammenarbeit <a id="art-48"></a>
 
-<sup>1</sup> Der Kanton fördert die Zusammenarbeit der Gemeinden.
+<sup>1</sup> Die Gemeinden streben die Zusammenarbeit an. Der Kanton unterstützt sie dabei.
 
-<sup>2</sup> Die Gemeinden können zur Erfüllung bestimmter Aufgaben mit anderen Gemeinden innerhalb und ausserhalb des Kantons Verträge abschliessen, Zweckverbände bilden sowie Anstalten und Amtsstellen gemeinsam führen. Gründung und Satzungen von Zweckverbänden und Anstalten bedürfen der Genehmigung des Regierungsrates.
+<sup>2</sup> Die Zusammenarbeit hat zum Ziel, die Aufgaben wirksamer zu erfüllen.
 
-<sup>3</sup> Ausnahmsweise kann der Landrat Gemeinden verpflichten, bestehenden Zweckverbänden beizutreten oder neue zu bilden.
+<sup>3</sup> Das Gesetz:
 
-<sup>4</sup> Die Mitwirkungsrechte der Stimmberechtigten in den Zweckverbänden sind zu wahren.
+- a. kann den Gemeinden auftragen, bestimmte Aufgaben gemeinsam zu erfüllen;
+- b. regelt die Formen der Zusammenarbeit sowie die Mitwirkungsrechte der Stimmberechtigten.
+
+<sup>4</sup> …
 
 #### § 49 Mitwirkung im Kanton <a id="art-49"></a>
 
@@ -598,25 +610,25 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 #### § 65 Planung <a id="art-65"></a>
 
-<sup>1</sup> Der Landrat genehmigt die grundlegenden Pläne der staatlichen Tätigkeiten, insbesondere das Regierungsprogramm und den Finanzplan. Er erlässt die kantonalen Richtpläne.
+<sup>1</sup> Der Landrat genehmigt die grundlegenden Pläne der staatlichen Tätigkeiten, insbesondere den mehrjährigen Aufgaben- und Finanzplan. Er erlässt die kantonalen Richtpläne.
 
 <sup>2</sup> Die erteilte Genehmigung bindet den Landrat und alle angesprochenen Behörden. Abweichungen vom Plan bedürfen einer Planänderung.
 
-<sup>3</sup> Der Landrat nimmt Kenntnis vom Jahresprogramm des Regierungsrates.
+<sup>3</sup> Der Landrat nimmt Kenntnis vom Regierungsprogramm.
 
 #### § 66 Finanzbeschlüsse <a id="art-66"></a>
 
 <sup>1</sup> Der Landrat:
 
-- a. beschliesst unter Vorbehalt der Zuständigkeit des Volkes über neue Ausgaben,
-- b. setzt im Rahmen des Finanzplanes den jährlichen Voranschlag fest,
-- c. nimmt die Staatsrechnung ab.
+- a. beschliesst das Budget als 1. Jahr des Aufgaben- und Finanzplans;
+- b. beschliesst über neue einmalige Ausgaben von mehr als CHF 1 Million sowie über neue jährlich wiederkehrende Ausgaben von mehr als CHF 200‘000;
+- c. genehmigt die Jahresrechnung.
 
 #### § 67 Weitere Zuständigkeiten <a id="art-67"></a>
 
 <sup>1</sup> Der Landrat:
 
-- a. genehmigt die jährlichen Amtsberichte des Regierungsrates, der kantonalen Gerichte und der selbständigen Verwaltungsbetriebe,
+- a. genehmigt den Jahresbericht des Regierungsrates über seine Geschäftstätigkeit sowie die Jahresberichte der kantonalen Gerichte;
 - b. übt die Mitwirkungsrechte aus, die den Kantonen in der Bundesverfassung eingeräumt werden,
 - c. entscheidet Kompetenzkonflikte, soweit nicht ein Gericht dafür zuständig ist,
 - d. regelt die vom Kanton ausgerichteten Besoldungen, Pensionen und Ruhegehälter,
@@ -662,9 +674,9 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 <sup>1</sup> Der Regierungsrat bestimmt die wichtigen Ziele und Mittel des staatlichen Handelns. Er plant und koordiniert die staatlichen Tätigkeiten.
 
-<sup>2</sup> Er erstellt zu Beginn jeder Amtsperiode ein Regierungsprogramm und einen Finanzplan und berichtet am Ende der Amtsperiode über die Ausführung.
+<sup>2</sup> Er erstellt zu Beginn jeder Amtsperiode ein Regierungsprogramm und berichtet am Ende der Amtsperiode über dessen Umsetzung.
 
-<sup>3</sup> Er hält die jährlichen Ziele und Hauptaufgaben von Regierungsrat und Verwaltung im Jahresprogramm fest und legt es dem Landrat gleichzeitig mit dem Voranschlag zur Kenntnisnahme vor.
+<sup>3</sup> Er erstellt jährlich den Entwurf des Aufgaben- und Finanzplans.
 
 <sup>4</sup> Vorbehalten bleiben die Befugnisse der Stimmberechtigten und des Landrates.
 
@@ -678,11 +690,17 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 #### § 75 Finanzbeschlüsse <a id="art-75"></a>
 
-<sup>1</sup> Der Regierungsrat ist befugt, neue einmalige Ausgaben bis zum Betrag von 50'000 Franken zu beschliessen sowie fremde Gelder im Rahmen von Finanzplan und Voranschlag aufzunehmen.
+<sup>1</sup> Der Regierungsrat:
 
-<sup>2</sup> Er verfügt über das Finanzvermögen.
+- a. beschliesst über neue einmalige Ausgaben bis CHF 1 Million sowie über neue jährlich wiederkehrende Ausgaben bis CHF 200‘000;
+- b. beschliesst über gebundene Ausgaben;
+- c. nimmt fremde Gelder im Rahmen des Aufgaben- und Finanzplans auf;
+- d. verfügt über das Finanzvermögen;
+- e. erstellt die Jahresrechnung.
 
-<sup>3</sup> Finanzielle Beteiligungen an privatrechtlichen Unternehmungen unterstehen den Regeln über die Ausgabenbefugnisse, sofern sie nicht ausschliesslich der Kapitalanlage dienen.
+<sup>2</sup> …
+
+<sup>3</sup> …
 
 #### § 76 Leitung und Verwaltung <a id="art-76"></a>
 
@@ -1161,7 +1179,11 @@ medizinischen Lehre und ordnet die Ausübung der Heilberufe.
 
 ### § 129 Finanzhaushalt und Finanzplanung <a id="art-129"></a>
 
-<sup>1</sup> Der Finanzhaushalt ist sparsam, wirtschaftlich und konjunkturgerecht zu führen. Auf die Dauer soll er ausgeglichen sein.
+<sup>1</sup> Der Finanzhaushalt ist sparsam, wirtschaftlich und konjunkturgerecht zu führen.
+
+<sup>1<sup>bis</sup></sup> Die Erfolgsrechnung ist mittelfristig auszugleichen.
+
+<sup>1<sup>ter</sup></sup> Unterschreitet das Eigenkapital den im Gesetz genannten Betrag, ist der Fehlbetrag mittelfristig zu beseitigen.
 
 <sup>2</sup> Kanton und Gemeinden sorgen für eine auf die öffentlichen Aufgaben abgestimmte Finanzplanung.
 
@@ -1398,7 +1420,7 @@ Fundstelle: GS 29.276
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3222)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4206)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1476,3 +1498,37 @@ Fundstelle: GS 29.276
 | 15.01.2015 | 01.10.2016 | § 3 Abs. 4 | eingefügt | GS 2016.053 |
 | 15.01.2015 | 01.10.2016 | § 3 Abs. 5 | eingefügt | GS 2016.053 |
 | 15.01.2015 | 01.10.2016 | Anhang 1 | Inhalt geändert | GS 2016.053 |
+| 21.05.2017 | 01.01.2018 | § 45 Abs. 2 | geändert | GS 2017.091 |
+| 21.05.2017 | 01.01.2018 | § 47a | eingefügt | GS 2017.091 |
+| 21.05.2017 | 01.01.2018 | § 48 Abs. 1 | geändert | GS 2017.091 |
+| 21.05.2017 | 01.01.2018 | § 48 Abs. 2 | geändert | GS 2017.091 |
+| 21.05.2017 | 01.01.2018 | § 48 Abs. 3 | geändert | GS 2017.091 |
+| 21.05.2017 | 01.01.2018 | § 48 Abs. 3, Bst. a. | eingefügt | GS 2017.091 |
+| 21.05.2017 | 01.01.2018 | § 48 Abs. 3, Bst. b. | eingefügt | GS 2017.091 |
+| 21.05.2017 | 01.01.2018 | § 48 Abs. 4 | aufgehoben | GS 2017.091 |
+| 21.05.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.091 |
+| 24.09.2017 | 01.01.2018 | § 31 Abs. 1, Bst. b. | geändert | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 36 Abs. 2 | geändert | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 65 Abs. 1 | geändert | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 65 Abs. 3 | geändert | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 66 Abs. 1, Bst. a. | geändert | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 66 Abs. 1, Bst. b. | geändert | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 66 Abs. 1, Bst. c. | geändert | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 67 Abs. 1, Bst. a. | geändert | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 73 Abs. 2 | geändert | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 73 Abs. 3 | geändert | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 75 Abs. 1 | geändert | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 75 Abs. 1, Bst. a. | eingefügt | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 75 Abs. 1, Bst. b. | eingefügt | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 75 Abs. 1, Bst. c. | eingefügt | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 75 Abs. 1, Bst. d. | eingefügt | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 75 Abs. 1, Bst. e. | eingefügt | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 75 Abs. 2 | aufgehoben | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 75 Abs. 3 | aufgehoben | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 129 Abs. 1 | geändert | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 129 Abs. 1<sup>bis</sup> | eingefügt | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 129 Abs. 1<sup>ter</sup> | eingefügt | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.092 |
+| 24.09.2017 | 01.01.2018 | § 31 Abs. 1, Bst. c. | geändert | GS 2017.093 |
+| 24.09.2017 | 01.01.2018 | § 31 Abs. 1, Bst. d. | eingefügt | GS 2017.093 |
+| 24.09.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.093 |
