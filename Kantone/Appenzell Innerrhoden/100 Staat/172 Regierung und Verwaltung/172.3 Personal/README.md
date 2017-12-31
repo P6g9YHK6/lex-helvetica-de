@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [172.314](172.314%20Personalregelungen%20f%C3%BCr%20das%20Kantonale%20Spital%20und%20das%20Pflegeheim%20Appenzell.md) | Personalregelungen für das Kantonale Spital und das Pflegeheim Appenzell |  | 2010-01-26 | 2017-01-01 |
 | [172.315](172.315%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Informatiknutzung.md) | Standeskommissionsbeschluss über die Informatiknutzung |  | 2012-12-18 | 2017-01-01 |
 | [172.316](172.316%20Reglement%20%C3%BCber%20Spesen%20und%20weitere%20Verg%C3%BCtungen%20%28Spesenreglement%29.md) | Reglement über Spesen und weitere Vergütungen | Spesenreglement | 2018-01-01 | 2018-01-01 |
+| [172.317](172.317%20Reglement%20%C3%BCber%20die%20Aus-%20und%20Weiterbildung.md) | Reglement über die Aus- und Weiterbildung |  | 2018-01-01 | 2018-01-01 |
