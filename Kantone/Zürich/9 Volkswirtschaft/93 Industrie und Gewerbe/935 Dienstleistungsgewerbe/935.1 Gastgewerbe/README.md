@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [935.11](935.11%20Gastgewerbegesetz.md) | Gastgewerbegesetz |  | 1998-01-01 | 2010-05-01 |
-| [935.12](935.12%20Verordnung%20zum%20Gastgewerbegesetz.md) | Verordnung zum Gastgewerbegesetz |  | 1998-01-01 | 2010-05-01 |
+| [935.11](935.11%20Gastgewerbegesetz.md) | Gastgewerbegesetz |  | 1998-01-01 | 2018-01-01 |
+| [935.12](935.12%20Verordnung%20zum%20Gastgewerbegesetz.md) | Verordnung zum Gastgewerbegesetz |  | 1998-01-01 | 2018-01-01 |

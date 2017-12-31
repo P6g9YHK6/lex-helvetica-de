@@ -4,7 +4,7 @@ nr: "522"
 title: "Zivilschutzgesetz"
 short: "ZSG"
 link: "https://www.lexfind.ch/fe/de/tol/22261"
-version_date: "2013-12-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 in_force_since: "1998-08-01"
 source_format: "pdf"
@@ -326,11 +326,12 @@ Der Regierungsrat behandelt Schadenersatzansprüche und Rückgriffsforderungen i
 
 <sup>1</sup> Die Statthalterämter untersuchen und beurteilen Übertretungen im Sinne von Art. 69 und 70 BZG[^art_24-1].
 
-<sup>2</sup> Die zuständige Direktion des Regierungsrates und der Gemeinderat sind für Verwarnungen zuständig.
+<sup>2</sup> Die zuständige Direktion des Regierungsrates und der Gemeindevorstand[^art_24-2] sind für Verwarnungen zuständig.
 
 <sup>3</sup> Strafentscheide und Einstellungsverfügungen sind der für den Zivilschutz zuständigen Stelle des Kantons unentgeltlich zuzustellen.
 
 [^art_24-1]: SR 520.1.
+[^art_24-2]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013- 04-19). In Kraft seit 1. Januar 2018.
 
 ## H. Schlussbestimmung
 
