@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [641.100](641.100%20Gesetz%20%C3%BCber%20die%20direkten%20Steuern.md) | Gesetz über die direkten Steuern |  | 2006-01-01 | 2017-01-01 |
 | [641.110](641.110%20Dekret%20betreffend%20die%20Organisation%20des%20Steuerwesens.md) | Dekret betreffend die Organisation des Steuerwesens |  | 2001-01-01 | 2001-01-01 |
-| [641.111](641.111%20Verordnung%20%C3%BCber%20die%20direkten%20Steuern.md) | Verordnung über die direkten Steuern |  | 2006-01-01 | 2017-01-01 |
+| [641.111](641.111%20Verordnung%20%C3%BCber%20die%20direkten%20Steuern.md) | Verordnung über die direkten Steuern |  | 2006-01-01 | 2018-01-01 |
 | [641.112](641.112%20Verf%C3%BCgung%20des%20Finanzdepartementes%20des%20Kantons%20Schaffhausen%20%C3%BCber%20Ausgleichs-%2C%20Verzugs%E2%80%A6.md) | Verfügung des Finanzdepartementes des Kantons Schaffhausen über Ausgleichs-, Verzugs- und Vergütungszinsen für Kantons- und Gemeindesteuern |  | 2006-01-01 | 2017-01-01 |
 | [641.120](641.120%20Dekret%20%C3%BCber%20die%20Festsetzung%20des%20Eigenmietwertes.md) | Dekret über die Festsetzung des Eigenmietwertes |  | 1999-01-01 | 2004-09-01 |
 | [641.200](641.200%20Beschluss%20%C3%BCber%20die%20Sanierung%20der%20alten%20Pflegetrakte%20des%20Kantonsspitals.md) | Beschluss über die Sanierung der alten Pflegetrakte des Kantonsspitals |  | 1999-12-06 | 1999-12-06 |
