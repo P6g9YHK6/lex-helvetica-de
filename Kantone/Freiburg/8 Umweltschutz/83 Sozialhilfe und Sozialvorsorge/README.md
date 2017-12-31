@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [830](830%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="830%20Allgemeine%20Bestimmungen/830.1%20Gesetz%20%C3%BCber%20die%20Pauschalentsch%C3%A4digung%20%28PEG%29.md">830.1</a> Gesetz über die Pauschalentschädigung</details> |
 | [831](831%20Sozialhilfe/) | Sozialhilfe | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="831%20Sozialhilfe/831.0%20Allgemeine%20Bestimmungen/">831.0</a> Allgemeine Bestimmungen (8)</details> |
 | [834](834%20Spezialisierte%20Anstalten%20und%20Heime/) | Spezialisierte Anstalten und Heime | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="834%20Spezialisierte%20Anstalten%20und%20Heime/834.0%20Allgemeine%20Bestimmungen/">834.0</a> Allgemeine Bestimmungen (1)<br>📂 <a href="834%20Spezialisierte%20Anstalten%20und%20Heime/834.1%20Heime%20f%C3%BCr%20Behinderte%20und%20Schwererziehbare/">834.1</a> Heime für Behinderte und Schwererziehbare (4)<br>📂 <a href="834%20Spezialisierte%20Anstalten%20und%20Heime/834.2%20Alters-%20und%20Pflegeheime/">834.2</a> Alters- und Pflegeheime (4)</details> |
 | [835](835%20Betreuung%20von%20Kindern%20im%20Vorschulalter%20und%20Jugendschutz/) | Betreuung von Kindern im Vorschulalter und Jugendschutz | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="835%20Betreuung%20von%20Kindern%20im%20Vorschulalter%20und%20Jugendschutz/835.1%20Gesetz%20%C3%BCber%20die%20familienerg%C3%A4nzenden%20Tagesbetreuungseinrichtungen%20%28FBG%29.md">835.1</a> Gesetz über die familienergänzenden Tagesbetreuungseinrichtungen<br>📄 <a href="835%20Betreuung%20von%20Kindern%20im%20Vorschulalter%20und%20Jugendschutz/835.11%20Reglement%20%C3%BCber%20die%20familienerg%C3%A4nzenden%20Tagesbetreuungseinrichtungen%20%28FBR%29.md">835.11</a> Reglement über die familienergänzenden Tagesbetreuungseinrichtungen<br>📄 <a href="835%20Betreuung%20von%20Kindern%20im%20Vorschulalter%20und%20Jugendschutz/835.5%20Jugendgesetz.md">835.5</a> Jugendgesetz<br>📄 <a href="835%20Betreuung%20von%20Kindern%20im%20Vorschulalter%20und%20Jugendschutz/835.51%20Jugendreglement%20%28JuR%29.md">835.51</a> Jugendreglement</details> |
