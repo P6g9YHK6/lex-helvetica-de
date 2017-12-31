@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [343.301](343.301%20Reglement%20%C3%BCber%20die%20Stiftung%20der%20lateinischen%20Schweiz%20Pilotprojekte%20-%20Sucht.md) | Reglement über die Stiftung der lateinischen Schweiz Pilotprojekte - Sucht |  | 1989-01-01 | 2014-06-01 |
 | [343.310](343.310%20Reglement%20%C3%BCber%20die%20Liste%20der%20Anstalten%20f%C3%BCr%20den%20Vollzug%20der%20strafrechtlichen%20Freiheitsentz%C3%BCge.md) | Reglement über die Liste der Anstalten für den Vollzug der strafrechtlichen Freiheitsentzüge |  | 2008-12-26 | 2011-01-01 |
 | [343.320](343.320%20Reglement%20%C3%BCber%20den%20Vollzug%20von%20Strafen%20in%20Form%20von%20gemeinn%C3%BCtziger%20Arbeit%20%28Reglement%20%C3%BCber%20die%20GA%29.md) | Reglement über den Vollzug von Strafen in Form von gemeinnütziger Arbeit | Reglement über die GA | 2018-01-01 | 2018-01-01 ([VS 2017-048](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/328/pdf_file)) |
+| [343.330](343.330%20Reglement%20%C3%BCber%20den%20Strafvollzug%20in%20Form%20von%20Halbgefangenschaft%20%28Reglement%20%C3%BCber%20die%20Halbgefangenschaft%29.md) | Reglement über den Strafvollzug in Form von Halbgefangenschaft | Reglement über die Halbgefangenschaft | 2018-01-01 | 2018-01-01 ([VS 2017-050](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/332/pdf_file)) |
 | [343.4](343.4%20%E2%80%A6%20%28und%20teilweise%20aus%20dem%20Kanton%20Tessin%2C%20Konkordat%20%C3%BCber%20die%20strafrechtliche%20Einschliessung%20Jugendlicher%29.md) | Konkordat über den Vollzug der strafrechtlichen Einschliessung Jugendlicher aus den Westschweizer Kantonen (und teilweise aus dem Kanton Tessin) | Konkordat über die strafrechtliche Einschliessung Jugendlicher | 2007-01-01 | 2007-01-01 |
 | [343.400](343.400%20Reglement%20%C3%BCber%20die%20Gew%C3%A4hrung%20von%20Ausgangsbewilligungen%20f%C3%BCr%20minderj%C3%A4hrige%20Verurteilte.md) | Reglement über die Gewährung von Ausgangsbewilligungen für minderjährige Verurteilte |  | 2014-01-01 | 2014-01-01 |
 | [343.401](343.401%20Reglement%20%C3%BCber%20das%20Disziplinarrecht%20f%C3%BCr%20Personen%20in%20strafrechtlicher%20Einschliessung%E2%80%A6.md) | Reglement über das Disziplinarrecht für Personen in strafrechtlicher Einschliessung oder Unterbringung in geschlossenen Anstalten für Jugendliche |  | 2014-01-01 | 2014-01-01 |
