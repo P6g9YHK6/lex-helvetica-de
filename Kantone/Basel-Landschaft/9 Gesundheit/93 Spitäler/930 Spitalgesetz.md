@@ -3,7 +3,7 @@ canton: "BL"
 nr: "930"
 title: "Spitalgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/930"
-version_date: "2013-01-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "2011-11-17"
 in_force_since: "2006-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Spitalgesetz
 
-Vom 17.11.2011 (Stand 01.01.2013)
+Vom 17.11.2011 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -230,7 +230,7 @@ beschliesst:[^preamble-2]
 - c. die Kredite für gemeinwirtschaftliche Leistungen;
 - d. die Kredite für andere besondere Leistungen.
 
-<sup>3</sup> Er genehmigt die Jahresrechnung und den Geschäftsbericht.
+<sup>3</sup> Er nimmt die Jahresrechnung und den Geschäftsbericht zur Kenntnis.
 
 <sup>4</sup> Er nimmt die Spitalliste zur Kenntnis.
 
@@ -243,7 +243,7 @@ beschliesst:[^preamble-2]
 - a. Er legt den Rechnungsstandard fest;
 - b. er beantragt dem Landrat das Grundkapital;
 - c. er beantragt dem Landrat die Bewilligung von Krediten für gemeinwirtschaftliche und andere besondere Leistungen, die die Unternehmen im Auftrag des Kantons erfüllen;
-- d. er beantragt dem Landrat die Genehmigung der Jahresrechnung und des Geschäftsberichtes;
+- d. er genehmigt die Jahresrechnung und den Geschäftsbericht;
 - e. er wählt die Verwaltungsräte der Unternehmen und deren Präsidien;
 - f. er bestimmt die Eigentümerstrategie der Unternehmen;
 - g. er genehmigt die Überführung einzelner Betriebsbereiche in rechtlich eigenständige Einheiten und die Beteiligung an anderen Unternehmen.
@@ -381,4 +381,4 @@ GS 37.0867
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2970)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2972)
