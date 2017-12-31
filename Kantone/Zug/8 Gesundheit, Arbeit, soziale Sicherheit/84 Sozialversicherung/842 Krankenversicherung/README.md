@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [842.13](842.13%20Verordnung%20%C3%BCber%20die%20Zulassung%20von%20%C3%84rztinnen%20und%20%C3%84rzten%20im%20ambulanten%20Bereich%20%28Zulassungsverordnung%29.md) | Verordnung über die Zulassung von Ärztinnen und Ärzten im ambulanten Bereich | Zulassungsverordnung | 2017-03-11 | 2017-03-11 ([ZG 2017/014](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2491/pdf_file)) |
 | [842.5](842.5%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Unfallversicherung.md) | Vollziehungsverordnung zum Bundesgesetz über die Unfallversicherung |  | 2001-01-01 | 2009-01-01 ([ZG 29/202](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/444/pdf_file)) |
 | [842.6](842.6%20Gesetz%20betreffend%20individuelle%20Pr%C3%A4mienverbilligung%E2%80%A6%20%28Pr%C3%A4mienverbilligungsgesetz%3B%20IPVG%29.md) | Gesetz betreffend individuelle Prämienverbilligung in der Krankenpflegeversicherung | Prämienverbilligungsgesetz; IPVG | 2005-01-01 | 2018-01-01 ([ZG 2017/065](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2544/pdf_file)) |
+| [842.61](842.61%20Verordnung%20zum%20Gesetz%20betreffend%20individuelle%20Pr%C3%A4mienverbilligung%20in%20der%20Krankenpflegeversicherung.md) | Verordnung zum Gesetz betreffend individuelle Prämienverbilligung in der Krankenpflegeversicherung |  | 2018-01-01 | 2018-01-01 ([ZG 2017/080](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2560/pdf_file)) |
