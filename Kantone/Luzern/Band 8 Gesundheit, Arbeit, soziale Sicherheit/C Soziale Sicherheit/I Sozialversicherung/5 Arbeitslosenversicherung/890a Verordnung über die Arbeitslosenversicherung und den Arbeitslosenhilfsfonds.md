@@ -3,7 +3,7 @@ canton: "LU"
 nr: "890a"
 title: "Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds"
 link: "https://srl.lu.ch/app/de/texts_of_law/890a"
-version_date: "2015-01-01"
+version_date: "2018-01-01"
 type: "Verordnung"
 adopted: "2002-11-05"
 in_force_since: "2006-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds
 
-vom 05.11.2002 (Stand 01.01.2015)
+vom 05.11.2002 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -87,7 +87,7 @@ beschliesst:
 
 ### § 6 Arbeitgeberbeitrag <a id="art-6"></a>
 
-<sup>1</sup> Der jährlich zu entrichtende Arbeitgeberbeitrag beträgt 0,07 Promille der jährlichen AHV-pflichtigen Lohnsumme, die für die Erhebung der Beiträge für die Familienzulagen massgebend ist.
+<sup>1</sup> Der jährlich zu entrichtende Arbeitgeberbeitrag beträgt 0,05 Promille der jährlichen AHV-pflichtigen Lohnsumme, die für die Erhebung der Beiträge für die Familienzulagen massgebend ist.
 
 ### § 6a Überweisung der Beiträge <a id="art-6a"></a>
 
