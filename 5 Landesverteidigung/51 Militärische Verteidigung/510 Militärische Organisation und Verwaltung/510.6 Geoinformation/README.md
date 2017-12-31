@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -18,4 +18,3 @@
 | [510.625](510.625%20Verordnung%20%C3%BCber%20die%20geografischen%20Namen%20%28GeoNV%29.md) | Verordnung vom 21. Mai 2008 über die geografischen Namen (GeoNV) | GeoNV | 2008-07-01 | 2017-07-01 ([AS 2017 3459](https://fedlex.data.admin.ch/eli/oc/2017/376)) |
 | [510.626](510.626%20Verordnung%20%C3%BCber%20die%20Landesvermessung%20%28Landesvermessungsverordnung%2C%20LVV%29.md) | Verordnung vom 21. Mai 2008 über die Landesvermessung (Landesvermessungsverordnung, LVV) | LVV | 2008-07-01 | 2008-07-01 ([AS 2008 2871](https://fedlex.data.admin.ch/eli/oc/2008/394)) |
 | [510.626.1](510.626.1%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Landesvermessung%20%28LVV-VBS%29.md) | Verordnung des VBS vom 5. Juni 2008 über die Landesvermessung (LVV-VBS) | LVV-VBS | 2008-07-01 | 2017-08-01 ([AS 2017 3685](https://fedlex.data.admin.ch/eli/oc/2017/419)) |
-| [510.661](510.661%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20von%20Betriebssicherheitsverfahren%20im%20Rahmen%20der%20europ%C3%A4ischen%E2%80%A6.md) | Verordnung vom 6. Juni 2014 über die Durchführung von Betriebssicherheitsverfahren im Rahmen der europäischen Satellitennavigationsprogramme Galileo und EGNOS |  | 2014-07-01 | 2014-07-01 ([AS 2014 1457](https://fedlex.data.admin.ch/eli/oc/2014/310)) |
