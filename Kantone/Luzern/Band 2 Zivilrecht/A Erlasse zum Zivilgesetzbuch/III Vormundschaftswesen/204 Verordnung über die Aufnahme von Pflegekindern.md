@@ -3,7 +3,7 @@ canton: "LU"
 nr: "204"
 title: "Verordnung über die Aufnahme von Pflegekindern"
 link: "https://srl.lu.ch/app/de/texts_of_law/204"
-version_date: "2014-07-01"
+version_date: "2018-01-01"
 type: "Verordnung"
 adopted: "2001-09-25"
 in_force_since: "2004-10-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Aufnahme von Pflegekindern
 
-vom 25.09.2001 (Stand 01.07.2014)
+vom 25.09.2001 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -46,9 +46,13 @@ beschliesst:
 
 ### § 2 Justiz- und Sicherheitsdepartement <a id="art-2"></a>
 
-<sup>1</sup> Das Justiz- und Sicherheitsdepartement ist zuständig für die Bewilligung der Pflegekinderaufnahme zum Zweck der späteren Adoption.
+<sup>1</sup> Das Justiz- und Sicherheitsdepartement ist zuständig für die Bewilligung der Pflegekinderaufnahme zum Zweck der späteren Adoption und für die Beaufsichtigung des Pflegeverhältnisses.
 
-<sup>2</sup> Es zieht für die Abklärung die Gemeinde, in welcher die gesuchstellende Person Wohnsitz hat, oder geeignete Fachpersonen bei. Die Gemeinde wird für ihre Mitarbeit angemessen entschädigt, sofern die Entschädigung den gesuchstellenden Personen auferlegt werden kann.
+<sup>2</sup> Für die Abklärung im Hinblick auf die Erteilung der Bewilligung zieht das Justiz- und Sicherheitsdepartement die Gemeinde am Wohnsitz der gesuchstellenden Person oder geeignete Fachpersonen bei.
+
+<sup>3</sup> Für die Beaufsichtigung des Pflegeverhältnisses zieht es einen Berufsbeistand oder eine Berufsbeiständin am Wohnsitz der Pflegeltern oder eine andere geeignete Fachperson bei.
+
+<sup>4</sup> Gemeinden und Fachpersonen werden angemessen entschädigt.
 
 ### § 3 Gesundheits- und Sozialdepartement <a id="art-3"></a>
 
@@ -117,3 +121,7 @@ G 2001 448
 | 07.04.2014 | 01.07.2014 | § 1 Abs. 2 | geändert | G 2014 181 |
 | 07.04.2014 | 01.07.2014 | § 1 Abs. 3 | aufgehoben | G 2014 181 |
 | 07.04.2014 | 01.07.2014 | § 2 | geändert | G 2014 181 |
+| 21.11.2017 | 01.01.2018 | § 2 Abs. 1 | geändert | G 2017-108 |
+| 21.11.2017 | 01.01.2018 | § 2 Abs. 2 | geändert | G 2017-108 |
+| 21.11.2017 | 01.01.2018 | § 2 Abs. 3 | eingefügt | G 2017-108 |
+| 21.11.2017 | 01.01.2018 | § 2 Abs. 4 | eingefügt | G 2017-108 |
