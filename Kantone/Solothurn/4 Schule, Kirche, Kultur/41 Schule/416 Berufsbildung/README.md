@@ -17,7 +17,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [416.111](416.111%20Gesetz%20%C3%BCber%20die%20Berufsbildung%20%28GBB%29.md) | Gesetz über die Berufsbildung | GBB | 1996-08-01 | 2012-01-01 ([SO GS 2011, 24](https://bgs.so.ch/api/de/change_documents/file_dictionaries/791/pdf_file)) |
-| [416.112](416.112%20Verordnung%20%C3%BCber%20die%20Berufsbildung%20%28VBB%29.md) | Verordnung über die Berufsbildung | VBB | 1997-08-01 | 2017-05-01 ([SO 2017, 3](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1149/pdf_file)) |
+| [416.112](416.112%20Verordnung%20%C3%BCber%20die%20Berufsbildung%20%28VBB%29.md) | Verordnung über die Berufsbildung | VBB | 1997-08-01 | 2018-01-01 ([SO GS 2017, 47](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1191/pdf_file)) |
 | [416.112.1](416.112.1%20Gesch%C3%A4ftsreglement%20der%20Beschwerdekommission%20der%20Berufsbildung.md) | Geschäftsreglement der Beschwerdekommission der Berufsbildung |  | 2010-01-01 | 2012-05-01 ([SO GS 2012, 22](https://bgs.so.ch/api/de/change_documents/file_dictionaries/823/pdf_file)) |
 | [416.113.1](416.113.1%20Reglement%20%C3%BCber%20die%20Berufsmaturit%C3%A4t.md) | Reglement über die Berufsmaturität |  | 2014-01-01 | 2015-08-01 ([SO GS 2015, 14](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1036/pdf_file)) |
 | [416.114.1](416.114.1%20Reglement%20f%C3%BCr%20das%20Berufsvorbereitungsjahr%20%28BVJ-Reglement%29.md) | Reglement für das Berufsvorbereitungsjahr | BVJ-Reglement | 2014-04-01 | 2014-04-01 ([SO GS 2014, 3](https://bgs.so.ch/api/de/change_documents/file_dictionaries/966/pdf_file)) |
