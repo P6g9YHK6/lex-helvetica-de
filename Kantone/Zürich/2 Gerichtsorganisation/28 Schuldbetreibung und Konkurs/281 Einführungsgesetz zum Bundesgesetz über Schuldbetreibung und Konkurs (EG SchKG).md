@@ -4,7 +4,7 @@ nr: "281"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 short: "EG SchKG"
 link: "https://www.lexfind.ch/fe/de/tol/22220"
-version_date: "2012-06-20"
+version_date: "2018-01-01"
 type: "Gesetz"
 in_force_since: "1999-07-01"
 source_format: "pdf"
@@ -51,7 +51,7 @@ a. den Sitz und die Bezeichnung des Betreibungsamtes,
 
 b. wer die Rechte und Pflichten wahrnimmt, die nach Gesetz der Gemeinde oder einem Gemeindeorgan zukommen.
 
-<sup>2</sup> Zuständig für den Vertragsabschluss sind die Gemeinderäte. Vorbehalten bleiben § 7 Abs. 2 und 3. Der Vertrag bedarf der Genehmigung des Regierungsrates.
+<sup>2</sup> Zuständig für den Vertragsabschluss sind die Gemeindevorstände<sup>19</sup>. Vorbehalten bleiben § 7 Abs. 2 und 3. Der Vertrag bedarf der Genehmigung des Regierungsrates.
 
 [^art_2-1]: Inkrafttreten: 1. Januar 2009.
 
@@ -81,15 +81,15 @@ Die vom Betreibungsamt erhobenen Gebühren fallen in die Gemeindekasse.
 
 [^art_5-1]: Inkrafttreten: 1. Juli 2010.
 
-#### Aufsicht des Gemeinderates
+#### Aufsicht des Gemeindevorstands19
 
 ##### § 6.[^art_6-1] <a id="art-6"></a>
 
-<sup>1</sup> Der Gemeinderat beaufsichtigt das Betreibungsamt in organisatorischer und personeller Hinsicht, soweit die Aufsicht nicht in die Zuständigkeit der Aufsichtsbehörden nach § 17 fällt.
+<sup>1</sup> Der Gemeindevorstand<sup>19</sup> beaufsichtigt das Betreibungsamt in organisatorischer und personeller Hinsicht, soweit die Aufsicht nicht in die Zuständigkeit der Aufsichtsbehörden nach § 17 fällt.
 
 <sup>2</sup> Er kann soweit in die Geschäftsführung des Betreibungsamtes Einsicht nehmen, als es für die Organisation des Amtes, die Abrechnung der vom Amt erhobenen Gebühren und die Festsetzung der Löhne erforderlich ist.
 
-<sup>3</sup> Die Aufsichtsbehörden nach § 17 und der Gemeinderat informieren sich gegenseitig über Wahrnehmungen, die für die Aufsichtstätigkeit der anderen Behörde von Bedeutung sein können, namentlich über getroffene Massnahmen.
+<sup>3</sup> Die Aufsichtsbehörden nach § 17 und der Gemeindevorstand<sup>19</sup> informieren sich gegenseitig über Wahrnehmungen, die für die Aufsichtstätigkeit der anderen Behörde von Bedeutung sein können, namentlich über getroffene Massnahmen.
 
 [^art_6-1]: Inkrafttreten: 1. Juli 2010.
 
@@ -103,7 +103,7 @@ Die vom Betreibungsamt erhobenen Gebühren fallen in die Gemeindekasse.
 
 <sup>2</sup> Umfasst ein Betreibungskreis mehrere Gemeinden, bestimmt sich das Wahlorgan wie folgt:
 
-a. Sehen alle Gemeinden die Wahl oder Ernennung durch den Gemeinderat vor, ist der Gemeinderat der Sitzgemeinde Wahlorgan. Der Vertrag regelt, ob die Betreibungsbeamtin oder der Betreibungsbeamte gewählt oder ernannt wird.
+a. Sehen alle Gemeinden die Wahl oder Ernennung durch den Gemeindevorstand<sup>19</sup> vor, ist der Gemeindevorstand<sup>19</sup> der Sitzgemeinde Wahlorgan. Der Vertrag regelt, ob die Betreibungsbeamtin oder der Betreibungsbeamte gewählt oder ernannt wird.
 
 b. In den übrigen Fällen erfolgt die Wahl durch die Gesamtheit der Stimmberechtigten des Betreibungskreises an der Urne.
 
@@ -116,7 +116,7 @@ b. In den übrigen Fällen erfolgt die Wahl durch die Gesamtheit der Stimmberech
 
 ##### § 8.[^art_8-1] <a id="art-8"></a>
 
-Der Gemeinderat ernennt nach vorgängiger Anhörung der Betreibungsbeamtin oder des Betreibungsbeamten die ordentliche und die ausserordentliche Stellvertretung.
+Der Gemeindevorstand<sup>19</sup> ernennt nach vorgängiger Anhörung der Betreibungsbeamtin oder des Betreibungsbeamten die ordentliche und die ausserordentliche Stellvertretung.
 
 [^art_8-1]: Inkrafttreten: 1. Juli 2010.
 
@@ -134,7 +134,7 @@ Der Gemeinderat ernennt nach vorgängiger Anhörung der Betreibungsbeamtin oder 
 
 ##### § 10.[^art_10-1] <a id="art-10"></a>
 
-Der Gemeinderat regelt die Arbeitsverhältnisse der Betreibungsbeamtin oder des Betreibungsbeamten und der weiteren Mitarbeitenden des Betreibungsamtes. Diese Personen unterstehen dem Personalrecht der Gemeinde und werden von ihr entlöhnt.
+Der Gemeindevorstand<sup>19</sup> regelt die Arbeitsverhältnisse der Betreibungsbeamtin oder des Betreibungsbeamten und der weiteren Mitarbeitenden des Betreibungsamtes. Diese Personen unterstehen dem Personalrecht der Gemeinde und werden von ihr entlöhnt.
 
 [^art_10-1]: Inkrafttreten: 1. Juli 2010.
 
@@ -233,7 +233,7 @@ Die Einteilung des Kantons in Konkurskreise und die Organisation der Konkursämt
 
 #### § 18.<sup>15</sup> <a id="art-18"></a>
 
-Soweit das Bundesrecht keine Regelung enthält, richten sich das Beschwerdeverfahren und der Weiterzug nach §§ 83 f. GOG[^art_18-1].
+Soweit das Bundesrecht keine Regelung enthält, richten sich das Beschwerdeverfahren und der Weiterzug nach §§ 83f. GOG[^art_18-1].
 
 [^art_18-1]: LS 211.1.
 
@@ -359,6 +359,12 @@ Dieses Gesetz tritt nach seiner Genehmigung durch den Bund[^art_28-2] auf den vo
 
 <sup>18</sup> Die Gemeinde Kyburg wurde nach dem Zusammenschluss mit der Gemeinde Illnau-Effretikon auf 1. Januar 2016 aus der Liste entfernt.
 
+<sup>19</sup> Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013- 04-19). In Kraft seit 1. Januar 2018.
+
+<sup>20</sup> Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
+
+<sup>21</sup> Die Gemeinde Hirzel wurde nach dem Zusammenschluss mit der Gemeinde Horgen auf 1. Januar 2018 aus der Liste entfernt.
+
 [^art_28-1]: Inkrafttreten: 1. Juli 2010.
 [^art_28-2]: SR 281.1.
 
@@ -380,10 +386,10 @@ Im Bezirk Zürich bildet jeder der zwölf Verwaltungskreise gemäss Art. 3 der G
 - Bonstetten, Hedingen, Stallikon, Wettswil a. A.
 - Aeugst a. A., Hausen a. A., Kappel a. A., Knonau, Maschwanden, Mettmenstetten und Rifferswil
 
-### Bezirk Horgen
+### Bezirk Horgen<sup>21</sup>
 
 - Adliswil, Langnau a. A.
-- Hirzel, Horgen, Oberrieden
+- Horgen, Oberrieden
 - Hütten, Richterswil, Schönenberg, Wädenswil
 - Kilchberg, Rüschlikon, Thalwil
 
@@ -413,10 +419,10 @@ Im Bezirk Zürich bildet jeder der zwölf Verwaltungskreise gemäss Art. 3 der G
 - Illnau-Effretikon, Lindau
 - Bauma, Wila, Wildberg
 
-### Bezirk Winterthur<sup>16</sup>
+### Bezirk Winterthur<sup>16</sup><sup>,</sup><sup>20</sup>
 
 - Dägerlen, Dättlikon, Dinhard, Hettlingen, Neftenbach, Pfungen, Seuzach
-- Altikon, Elgg, Ellikon a. d. Th., Elsau, Hagenbuch, Hofstetten, Rickenbach, Schlatt, Wiesendangen
+- Altikon, Elgg, Ellikon a. d. Th., Elsau, Hagenbuch, Rickenbach, Schlatt, Wiesendangen
 - Stadtkreis Oberwinterthur
 - Stadtkreise Wülflingen und Veltheim
 - Stadtkreise Winterthur-Stadt, Mattenbach, Seen und Töss sowie die Gemeinde Brütten
