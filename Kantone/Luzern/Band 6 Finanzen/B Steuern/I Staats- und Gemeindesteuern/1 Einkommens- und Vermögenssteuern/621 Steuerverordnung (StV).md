@@ -4,7 +4,7 @@ nr: "621"
 title: "Steuerverordnung"
 short: "StV"
 link: "https://srl.lu.ch/app/de/texts_of_law/621"
-version_date: "2017-01-01"
+version_date: "2018-01-01"
 type: "Verordnung"
 adopted: "2000-12-12"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (StV)
 
-vom 12.12.2000 (Stand 01.01.2017)
+vom 12.12.2000 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -138,24 +138,11 @@ beschliesst:
 
 [^art_12a-1]: SR [151.3](https://db.clex.ch/link/Bund/151.3/de)
 
-##### § 12b Aus- und Weiterbildungskosten <a id="art-12b"></a>
+##### § 12b … <a id="art-12b"></a>
 
-<sup>1</sup> Die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich der Umschulungskosten, sind bis zum Gesamtbetrag von 12 000 Franken abziehbar, sofern
+##### § 12c … <a id="art-12c"></a>
 
-- a. ein erster Abschluss auf der Sekundarstufe II vorliegt oder
-- b. das 20. Lebensjahr vollendet ist und es sich nicht um die Ausbildungskosten bis zum ersten Abschluss auf der Sekundarstufe II handelt.
-
-##### § 12c Gewinne aus Lotterien <a id="art-12c"></a>
-
-<sup>1</sup> Die einzelnen Gewinne bis zu einem Betrag von 1000 Franken aus Lotterien oder lotterieähnlichen Veranstaltungen sind steuerfrei.
-
-<sup>2</sup> Von den einzelnen Gewinnen aus Lotterien oder lotterieähnlichen Veranstaltungen werden 5 Prozent, jedoch höchstens 5000 Franken, als Einsatzkosten abgezogen.
-
-##### § 12d Sold der Milizfeuerwehrleute <a id="art-12d"></a>
-
-<sup>1</sup> Der Sold der Milizfeuerwehrleute für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr, namentlich Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeinen Schadenabwehr, Elementarschadenbewältigung und dergleichen, ist bis zum Betrag von jährlich 5000 Franken steuerfrei.
-
-<sup>2</sup> Zu versteuern sind Pauschalzulagen für Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt.
+##### § 12d … <a id="art-12d"></a>
 
 ##### § 13 Berechnung des Zweitverdienerabzugs <a id="art-13"></a>
 
@@ -173,9 +160,9 @@ beschliesst:
 
 <sup>1</sup> Bei getrennter Besteuerung der Eltern werden der Versicherungsabzug für Kinder nach § 40 Absatz 1g StG, der Kinderabzug nach § 42 Absatz 1a StG und der steuerfreie Betrag nach § 52 Absatz 1c StG hälftig geteilt, wenn das Kind unter gemeinsamer elterlicher Sorge steht und keine Unterhaltsbeiträge nach § 40 Absatz 1c StG für das Kind geltend gemacht werden.
 
-##### § 14b Kinderbetreuungskosten <a id="art-14b"></a>
+##### § 14b Kosten für die Drittbetreuung von Kindern <a id="art-14b"></a>
 
-<sup>1</sup> Erfüllen beide Elternteile die Voraussetzungen für den Abzug von Kinderbetreuungskosten, kann jeder Elternteil 1000 Franken für die eigene Betreuung abziehen; der Abzug erhöht sich auf höchstens 3350 Franken für Fremdbetreuungskosten, die infolge Berufstätigkeit der steuerpflichtigen Person entstehen. Eine andere Aufteilung der Fremdbetreuungskosten ist von den Elternteilen nachzuweisen. Betragen die dabei geltend gemachten Fremdbetreuungskosten beider Elternteile zusammen mehr als 4700 Franken, werden die Abzüge im Verhältnis der nachgewiesenen Kosten auf diesen Höchstbetrag gekürzt.
+<sup>1</sup> Erfüllen bei getrennter Besteuerung beide Elternteile die Voraussetzungen für den Abzug von Kinderbetreuungskosten, kann jeder Elternteil 500 Franken für die eigene Betreuung abziehen; der Abzug jedes Elternteils erhöht sich auf höchstens 2850 Franken für die ungedeckten Kosten der Drittbetreuung jedes Kindes, soweit diese Kosten in direktem Zusammenhang mit der Erwerbstätigkeit oder der Ausbildung des Elternteils stehen. Eine andere Aufteilung der Drittbetreuungskosten ist von den Elternteilen nachzuweisen. Betragen die dabei geltend gemachten Drittbetreuungskosten beider Elternteile zusammen mehr als 4700 Franken, werden die Abzüge der Elternteile im Verhältnis der nachgewiesenen Kosten auf diesen Höchstbetrag gekürzt.
 
 ##### § 15 Geschäftsjahr <a id="art-15"></a>
 
