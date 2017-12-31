@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [830.110](830.110%20Organisations-%20und%20Gesch%C3%A4ftsreglement%20des%20Kantonsspitals%20Obwalden.md) | Organisations- und Geschäftsreglement des Kantonsspitals Obwalden |  | 2018-01-01 | 2018-01-01 ([OW OGS 2017, 068 - ABl 2017, 2043](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4181/pdf_file)) |
 | [830.111](830.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20F%C3%BChrung%20des%20Kantonsspitals.md) | Ausführungsbestimmungen über die Führung des Kantonsspitals |  | 2004-01-01 | 2016-01-01 |
 | [830.113](830.113%20Taxordnung%20des%20Kantonsspitals.md) | Taxordnung des Kantonsspitals |  | 2013-01-01 | 2015-01-01 |
 | [830.114](830.114%20Tarif%20des%20Kantonsspitals%20f%C3%BCr%20den%20Rettungsdienst.md) | Tarif des Kantonsspitals für den Rettungsdienst |  | 2005-09-01 | 2015-01-01 ([OW OGS 2014, 058 - ABl 2014, 2209](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3952/pdf_file)) |
