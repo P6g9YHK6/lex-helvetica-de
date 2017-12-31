@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [10.1](10.1%20Verfassung%20des%20Kantons%20Freiburg%20%28KV%29.md) | Verfassung des Kantons Freiburg | KV | 2005-01-01 | 2009-01-01 ([FR 2008_073](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/901/pdf_file)) |
 | [10.2](10.2%20Gesetz%20%C3%BCber%20den%20Tag%20der%20Zweisprachigkeit%20%28ASFZG%29.md) | Gesetz über den Tag der Zweisprachigkeit | ASFZG | 2015-07-01 | 2015-07-01 ([FR 2015_014](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4153/pdf_file)) |
 | [10.3](10.3%20Gesetz%20%C3%BCber%20die%20Seniorinnen%20und%20Senioren%20%28SenG%29.md) | Gesetz über die Seniorinnen und Senioren | SenG | 2016-07-01 | 2016-07-01 ([FR 2016_073](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4605/pdf_file)) |
+| [10.4](10.4%20Gesetz%20%C3%BCber%20Menschen%20mit%20Behinderungen%20%28BehG%29.md) | Gesetz über Menschen mit Behinderungen | BehG | 2018-01-01 | 2018-01-01 ([FR 2017_087](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5001/pdf_file)) |
