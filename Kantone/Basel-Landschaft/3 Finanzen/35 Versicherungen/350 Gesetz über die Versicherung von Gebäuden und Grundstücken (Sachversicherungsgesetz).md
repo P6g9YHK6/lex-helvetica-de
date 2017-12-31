@@ -4,7 +4,7 @@ nr: "350"
 title: "Gesetz über die Versicherung von Gebäuden und Grundstücken"
 short: "Sachversicherungsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/350"
-version_date: "2011-01-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "2022-03-24"
 in_force_since: "2003-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Sachversicherungsgesetz)
 
-Vom 12.01.1981 (Stand 01.01.2011)
+Vom 12.01.1981 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -41,34 +41,38 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 ### § 4 Landrat <a id="art-4"></a>
 
-<sup>1</sup> Dem Landrat sind jährlich der Geschäftsbericht und die Rechnung zur Genehmigung vorzulegen.
+<sup>1</sup> Dem Landrat obliegt die Oberaufsicht über die Beteiligungen gemäss Gesetz vom 15. Juni 2017[^art_4-1] über die Beteiligungen (PCGG).
 
-<sup>2</sup> Er wählt 4 Mitglieder der Verwaltungskommission.
+<sup>2</sup> …
+
+[^art_4-1]: GS 2017.077, SGS [314](https://bl.clex.ch/data/314/de/art10)
 
 ### § 5 Regierungsrat <a id="art-5"></a>
 
 <sup>1</sup> Der Regierungsrat erlässt die erforderlichen allgemeinen Bestimmungen zum Vollzug dieses Gesetzes.
 
-<sup>2</sup> Er wählt 4 Mitglieder der Verwaltungskommission und die Kontrollstelle.
+<sup>2</sup> Er wählt die Mitglieder der Verwaltungskommission, den Präsidenten bzw. die Präsidentin der Verwaltungskommission und die Kontrollstelle.
 
 <sup>3</sup> Er kann kantonale Ämter zur Mitwirkung beim Vollzug dieses Gesetzes verpflichten.
 
+<sup>4</sup> Er bestimmt die Höhe der jährlichen Beiträge, die die privaten Versicherungsgesellschaften der BGV zur Förderung der Schadenverhütung und -bekämpfung zu leisten haben.
+
 ### § 6 Verwaltungskommission <a id="art-6"></a>
 
-<sup>1</sup> Die Verwaltungskommission besteht aus 9 Mitgliedern. Sie wird auf eine Amtsdauer von 4 Jahren gewählt.
+<sup>1</sup> Die Verwaltungskommission besteht aus 7 Mitgliedern, darin eingeschlossen der Präsident bzw. die Präsidentin. Sie wird auf eine Amtsdauer von 4 Jahren gewählt.
 
-<sup>2</sup> Der Vorsteher der zuständigen Direktion des Regierungsrates ist von Amtes wegen Mitglied und Präsident der Kommission.
+<sup>2</sup> …
 
 <sup>3</sup> Die Verwaltungskommission:
 
 - a. beaufsichtigt die Geschäftsführung der Direktion;
 - b. genehmigt den jährlichen Voranschlag;
-- c. erstattet Geschäftsberichte und Jahresrechnungen zuhanden des Landrates;
+- c. erstattet Geschäftsberichte und Jahresrechnungen zuhanden des Regierungsrates;
 - d. wählt die Direktion, das erforderliche Personal sowie die nebenamtlichen Schätzer;
 - e. entscheidet über die Zeichnungsberechtigung;
 - f. setzt den massgebenden Versicherungsindex fest;
 - g. bestimmt im Rahmen der gesetzlichen Vorschriften die Grundprämien und die Prämienzuschläge (kurz: Versicherungsprämien);
-- g<sup>bis</sup>. legt die Brandschutzabgaben fest;
+- g<sup>bis</sup>. legt die Präventions- und Interventionsbeiträge fest,
 - h. genehmigt die Rückversicherungsverträge;
 - i. entscheidet über die Anlage der Reserven;
 - k. regelt das Verfahren zur Festsetzung der Versicherungswerte und der Entschädigung im Schadenfall;
@@ -318,39 +322,39 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>2</sup> Wirkt sich die Gefahr auf Nachbargebäude oder -Grundstücke aus, ist der Prämienzuschlag auch für diese zu entrichten. Der belastete Eigentümer kann den Prämienzuschlag vom Verursacher zurückfordern, sofern vertraglich nicht etwas anderes vereinbart ist.
 
-#### § 34a Brandschutzabgabe <a id="art-34a"></a>
+#### § 34a Präventions- und Interventionsbeiträge <a id="art-34a"></a>
 
-<sup>1</sup> Die Gebäudeeigentümerinnen und Gebäudeeigentümer entrichten nebst der Versicherungsprämie für die Gebäudeversicherung eine zweckgebundene Abgabe zur Finanzierung von Beiträgen für den hoheitlichen Brandschutz (kurz: Brandschutzabgabe).
+<sup>1</sup> Die Gebäudeeigentümerinnen und Gebäudeeigentümer entrichten nebst der Versicherungsprämie zweckgebundene Beiträge zur Finanzierung von Beiträgen für den hoheitlichen, präventiven und interventiven Schutz von Personen vor Feuerschäden sowie von Gebäuden und Anlagen vor Feuer- und Elementarschäden (kurz: Präventions- und Interventionsbeiträge).
 
-<sup>2</sup> Die Brandschutzabgabe muss in einem angemessenen Verhältnis zur Versicherungsprämie stehen.
+<sup>2</sup> Die Präventions- und Interventionsbeiträge müssen in einem angemessenen Verhältnis zur Versicherungsprämie stehen.
 
 #### § 35 Gefahrenerhöhung und -verminderung <a id="art-35"></a>
 
 <sup>1</sup> Der Eigentümer hat der BGV jede wesentliche Gefahrenerhöhung innert Monatsfrist zu melden.
 
-<sup>2</sup> Hat die Eigentümerin oder der Eigentümer die wesentliche Gefahrenerhöhung nicht angezeigt, fordert die BGV die entgangenen Versicherungsprämien und Brandschutzabgaben nach.
+<sup>2</sup> Hat die Eigentümerin oder der Eigentümer die wesentliche Gefahrenerhöhung nicht angezeigt, fordert die BGV die entgangenen Versicherungsprämien und Präventions- und Interventionsbeiträge nach.
 
-<sup>3</sup> Bei Gefahrenverminderung sind die Versicherungsprämie und die Brandschutzabgabe von dem Zeitpunkt an zu berichtigen, da die Eigentümerin oder der Eigentümer der BGV die Änderung schriftlich mitgeteilt hat.
+<sup>3</sup> Bei Gefahrenverminderung sind die Versicherungsprämie und der Präventions- und Interventionsbeitrag von dem Zeitpunkt an zu berichtigen, da die Eigentümerin oder der Eigentümer der BGV die Änderung schriftlich mitgeteilt hat.
 
 #### § 36 Verjährung <a id="art-36"></a>
 
-<sup>1</sup> Der BGV entgangene oder von ihr zu Unrecht bezogene Versicherungsprämien und Brandschutzabgaben können höchstens für das laufende Jahr und die vorangegangenen 5 Jahre nach- oder zurückgefordert werden.
+<sup>1</sup> Der BGV entgangene oder von ihr zu Unrecht bezogene Versicherungsprämien und Präventions- und Interventionsbeiträge können höchstens für das laufende Jahr und die vorangegangenen 5 Jahre nach- oder zurückgefordert werden.
 
 #### § 37 Fälligkeit und Bezug <a id="art-37"></a>
 
-<sup>1</sup> Die Versicherungsprämie und die Brandschutzabgabe werden jährlich erhoben. Sie sind innert 30 Tagen nach Rechnungsstellung zu bezahlen.
+<sup>1</sup> Die Versicherungsprämie und der Präventions- und Interventionsbeitrag werden jährlich erhoben. Sie sind innert 30 Tagen nach Rechnungsstellung zu bezahlen.
 
-<sup>2</sup> Ändert der Versicherungswert oder die Schadengefahr während des Kalenderjahres, sind die Versicherungsprämie und die Brandschutzabgabe den neuen Verhältnissen anzupassen. Für angebrochene Monate werden sie voll berechnet.
+<sup>2</sup> Ändert der Versicherungswert oder die Schadengefahr während des Kalenderjahres, sind die Versicherungsprämie und der Präventions- und Interventionsbeitrag den neuen Verhältnissen anzupassen. Für angebrochene Monate werden sie voll berechnet.
 
-<sup>3</sup> Im Schadenfall sind die Versicherungsprämie und die Brandschutzabgabe für das laufende Jahr voll geschuldet.
+<sup>3</sup> Im Schadenfall sind die Versicherungsprämie und der Präventions- und Interventionsbeitrag für das laufende Jahr voll geschuldet.
 
 #### § 38 Haftung <a id="art-38"></a>
 
-<sup>1</sup> Die Erwerberin oder der Erwerber und die Veräussererin oder der Veräusserer eines Gebäudes oder Grundstückes haften der BGV solidarisch für noch ausstehende Versicherungsprämien und Brandschutzabgaben.
+<sup>1</sup> Die Erwerberin oder der Erwerber und die Veräussererin oder der Veräusserer eines Gebäudes oder Grundstückes haften der BGV solidarisch für noch ausstehende Versicherungsprämien und Präventions- und Interventionsbeiträge.
 
-<sup>2</sup> Für die Versicherungsprämien und die Brandschutzabgaben sowie für die Schätzungskosten besteht ohne Eintragung in das Grundbuch das gesetzliche Grundpfandrecht gemäss § 148 des Gesetzes vom 16. November 2006[^art_38-1] über die Einführung des Zivilgesetzbuches (EG ZGB).
+<sup>2</sup> Für die Versicherungsprämien und die Präventions- und Interventionsbeiträge sowie für die Schätzungskosten besteht ohne Eintragung in das Grundbuch das gesetzliche Grundpfandrecht gemäss § 148 des Gesetzes vom 16. November 2006[^art_38-1] über die Einführung des Zivilgesetzbuches (EG ZGB).
 
-<sup>3</sup> Die Versicherungsprämien-, die Brandschutzabgaben- und die Schätzungskostenrechnung sind einem vollstreckbaren Urteil im Sinne des Artikels 80 des Bundesgesetzes über Schuldbetreibung und Konkurs gleichgestellt.
+<sup>3</sup> Die Versicherungsprämien-, die Präventions- und Interventionsbeiträge- und die Schätzungskostenrechnung sind einem vollstreckbaren Urteil im Sinne des Artikels 80 des Bundesgesetzes über Schuldbetreibung und Konkurs gleichgestellt.
 
 [^art_38-1]: GS 36.153, SGS [211](https://bl.clex.ch/data/211/de)
 
@@ -358,9 +362,14 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 #### § 39 Ausschluss, Vorbehalt <a id="art-39"></a>
 
-<sup>1</sup> Ist die Schadengefahr besonders gross und durch zumutbare Abwehrmassnahmen nicht angemessen gemindert worden, kann die BGV ein Gebäude oder ein Grundstück teilweise im Sinne eines Deckungsvorbehaltes oder ganz von der Versicherung ausschliessen. Bei teilweisem Ausschluss ist die Versicherungsprämie und die Brandschutzabgabe voll zu entrichten.
+<sup>1</sup> Die BGV kann ein Gebäude oder ein Grundstück teilweise im Sinne eines Deckungsvorbehalts oder ganz von der Versicherung ausschliessen, wenn:
 
-<sup>2</sup> Derartige Verfügungen dürfen erst erlassen werden, wenn die Abwehrmassnahmen nicht fristgerecht getroffen worden sind. In ausserordentlichen Fällen kann ein Ausschluss oder ein Vorbehalt sofort verfügt werden.
+- a. die Schadengefahr besonders gross und durch zumutbare Abwehrmassnahmen nicht angemessen gemindert worden ist oder
+- b. eine angeordnete Schutzmassnahme gemäss der Gesetzgebung über die Brand- und Naturgefahrenprävention nicht oder nicht vollständig umgesetzt worden ist.
+
+<sup>1<sup>bis</sup></sup> Bei teilweisem Ausschluss ist die Versicherungsprämie und der Präventions- und Interventionsbeitrag vollständig zu entrichten.
+
+<sup>2</sup> Derartige Verfügungen dürfen erst erlassen werden, wenn die Massnahmen nicht fristgerecht getroffen worden sind. In ausserordentlichen Fällen kann ein Ausschluss oder ein Vorbehalt sofort verfügt werden.
 
 <sup>3</sup> Sobald der Eigentümer den Nachweis erbracht hat, dass der Gefahrenzustand beseitigt ist, hat die BGV das Gebäude oder das Grundstück wieder in die Versicherung aufzunehmen bzw. den Vorbehalt aufzuheben.
 
@@ -432,7 +441,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>4</sup> Der Eigentümer hat der BGV die Leistungen an die Grundpfandgläubiger zurückzuerstatten.
 
-<sup>5</sup> Bei einem vollständigen Ausschluss von der Versicherung ist die BGV gemäss Absatz 3 bis zur Rückzahlung der Grundpfandschulden entschädigungspflichtig, längstens jedoch während 2 Jahren. Für diese Zeit hat die Eigentümerin oder der Eigentümer die Versicherungsprämie und die Brandschutzabgabe uneingeschränkt zu entrichten.
+<sup>5</sup> Bei einem vollständigen Ausschluss von der Versicherung ist die BGV gemäss Absatz 3 bis zur Rückzahlung der Grundpfandschulden entschädigungspflichtig, längstens jedoch während 2 Jahren. Für diese Zeit hat die Eigentümerin oder der Eigentümer die Versicherungsprämie und den Präventions- und Interventionsbeitrag uneingeschränkt zu entrichten.
 
 #### § 50 Rückgriff <a id="art-50"></a>
 
@@ -488,7 +497,7 @@ Fundstelle: GS 27.690
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2955)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3907)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -524,3 +533,31 @@ Fundstelle: GS 27.690
 | 14.10.2010 | 01.01.2011 | § 38 | totalrevidiert | GS 37.345 |
 | 14.10.2010 | 01.01.2011 | § 39 Abs. 1 | geändert | GS 37.345 |
 | 14.10.2010 | 01.01.2011 | § 49 Abs. 5 | geändert | GS 37.345 |
+| 12.01.2017 | 01.01.2018 | § 5 Abs. 4 | eingefügt | GS 2017.043 |
+| 12.01.2017 | 01.01.2018 | § 6 Abs. 3, Bst. g<sup>bis</sup>. | geändert | GS 2017.043 |
+| 12.01.2017 | 01.01.2018 | § 34a | Titel geändert | GS 2017.043 |
+| 12.01.2017 | 01.01.2018 | § 34a Abs. 1 | geändert | GS 2017.043 |
+| 12.01.2017 | 01.01.2018 | § 34a Abs. 2 | geändert | GS 2017.043 |
+| 12.01.2017 | 01.01.2018 | § 35 Abs. 2 | geändert | GS 2017.043 |
+| 12.01.2017 | 01.01.2018 | § 35 Abs. 3 | geändert | GS 2017.043 |
+| 12.01.2017 | 01.01.2018 | § 36 Abs. 1 | geändert | GS 2017.043 |
+| 12.01.2017 | 01.01.2018 | § 37 Abs. 1 | geändert | GS 2017.043 |
+| 12.01.2017 | 01.01.2018 | § 37 Abs. 2 | geändert | GS 2017.043 |
+| 12.01.2017 | 01.01.2018 | § 37 Abs. 3 | geändert | GS 2017.043 |
+| 12.01.2017 | 01.01.2018 | § 38 Abs. 1 | geändert | GS 2017.043 |
+| 12.01.2017 | 01.01.2018 | § 38 Abs. 2 | geändert | GS 2017.043 |
+| 12.01.2017 | 01.01.2018 | § 38 Abs. 3 | geändert | GS 2017.043 |
+| 12.01.2017 | 01.01.2018 | § 39 Abs. 1 | geändert | GS 2017.043 |
+| 12.01.2017 | 01.01.2018 | § 39 Abs. 1, Bst. a. | eingefügt | GS 2017.043 |
+| 12.01.2017 | 01.01.2018 | § 39 Abs. 1, Bst. b. | eingefügt | GS 2017.043 |
+| 12.01.2017 | 01.01.2018 | § 39 Abs. 1<sup>bis</sup> | eingefügt | GS 2017.043 |
+| 12.01.2017 | 01.01.2018 | § 39 Abs. 2 | geändert | GS 2017.043 |
+| 12.01.2017 | 01.01.2018 | § 49 Abs. 5 | geändert | GS 2017.043 |
+| 12.01.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.043 |
+| 15.06.2017 | 01.01.2018 | § 4 Abs. 1 | geändert | GS 2017.077 |
+| 15.06.2017 | 01.01.2018 | § 4 Abs. 2 | aufgehoben | GS 2017.077 |
+| 15.06.2017 | 01.01.2018 | § 5 Abs. 2 | geändert | GS 2017.077 |
+| 15.06.2017 | 01.01.2018 | § 6 Abs. 1 | geändert | GS 2017.077 |
+| 15.06.2017 | 01.01.2018 | § 6 Abs. 2 | aufgehoben | GS 2017.077 |
+| 15.06.2017 | 01.01.2018 | § 6 Abs. 3, Bst. c. | geändert | GS 2017.077 |
+| 15.06.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.077 |
