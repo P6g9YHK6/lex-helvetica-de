@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [843](843%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Lebensmittel%E2%80%A6%20%28kantonale%20Lebensmittelverordnung%29.md) | Vollzugsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände | kantonale Lebensmittelverordnung | 2000-01-01 | 2016-01-01 ([LU 2015-91](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2028/pdf_file)) |
+| [843](843%20Kantonale%20Lebensmittelverordnung%20%28KLMV%29.md) | Kantonale Lebensmittelverordnung | KLMV | 2000-01-01 | 2018-01-01 ([LU 2017-117](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2230/pdf_file)) |
 | [844](844%20Kantonale%20Fleischhygieneverordnung.md) | Kantonale Fleischhygieneverordnung |  | 1996-07-01 | 2014-01-01 |
