@@ -4,7 +4,7 @@ nr: "IX D/633/5"
 title: "Verordnung über die Viehsteuer"
 short: "Viehsteuerverordnung, ViehStV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-D.633.5"
-version_date: "2016-03-01"
+version_date: "2018-01-01"
 type: "Verordnung"
 adopted: "2014-04-22"
 in_force_since: "2010-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Viehsteuerverordnung, ViehStv)
 
-Vom 22.04.2014 (Stand 01.03.2016)
+Vom 22.04.2014 (Stand 01.01.2018)
 
 Der Regierungsrat,
 
@@ -38,7 +38,7 @@ verordnet:
 - g. Kaninchen (jeden Alters) für Bestände mit mehr als 50 Zuchttieren · 0.10 Franken;
 - h. Geflügel für Bestände mit mehr als 250 Lege- oder Zuchttieren · 0.10 Franken.
 
-<sup>2</sup> Je Bienenvolk beträgt die Steuer 0.50 Franken.
+<sup>2</sup> Je Bienenvolk beträgt die Steuer 1.00 Franken.
 
 ## Art. 2 Einzug <a id="art-2"></a>
 
