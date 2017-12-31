@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -27,3 +27,4 @@
 | [140.551](140.551%20Benutzungsreglement%20Informatikmittel.md) | Benutzungsreglement Informatikmittel |  | 2003-01-01 | 2017-07-01 ([BL 2017.031](https://bl.clex.ch/api/de/change_documents/file_dictionaries/362/pdf_file)) |
 | [140.61](140.61%20Verordnung%20%C3%BCber%20das%20%C3%9Cbersetzungswesen.md) | Verordnung über das Übersetzungswesen |  | 2013-06-01 | 2018-01-01 ([BL 2017.086](https://bl.clex.ch/api/de/change_documents/file_dictionaries/422/pdf_file)) |
 | [140.611](140.611%20Reglement%20zur%20Verordnung%20%C3%BCber%20das%20%C3%9Cbersetzungswesen.md) | Reglement zur Verordnung über das Übersetzungswesen |  | 2015-01-01 | 2016-10-01 ([BL 2016.052](https://bl.clex.ch/api/de/change_documents/file_dictionaries/294/pdf_file)) |
+| [140.91](140.91%20Verordnung%20%C3%BCber%20die%20Administrativuntersuchung.md) | Verordnung über die Administrativuntersuchung |  | 2018-01-01 | 2018-01-01 ([BL 2017.087](https://bl.clex.ch/api/de/change_documents/file_dictionaries/424/pdf_file)) |
