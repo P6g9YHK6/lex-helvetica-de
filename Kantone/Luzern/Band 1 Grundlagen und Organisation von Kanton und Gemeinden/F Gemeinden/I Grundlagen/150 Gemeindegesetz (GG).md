@@ -4,7 +4,7 @@ nr: "150"
 title: "Gemeindegesetz"
 short: "GG"
 link: "https://srl.lu.ch/app/de/texts_of_law/150"
-version_date: "2016-08-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "2004-05-04"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GG)
 
-vom 04.05.2004 (Stand 01.08.2016)
+vom 04.05.2004 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -29,13 +29,13 @@ beschliesst:
 
 ### § 1 Gegenstand <a id="art-1"></a>
 
-<sup>1</sup> Das Gesetz regelt die Grundzüge der Organisation, der Zusammenarbeit und des Finanzhaushalts der Gemeinden sowie die kantonale Aufsicht über die Gemeinden.
+<sup>1</sup> Das Gesetz regelt die Grundzüge der Organisation und der Zusammenarbeit der Gemeinden sowie die kantonale Aufsicht über die Gemeinden.
 
 ### § 2 Geltungsbereich <a id="art-2"></a>
 
 <sup>1</sup> Das Gesetz ist anwendbar auf die Einwohnergemeinden des Kantons Luzern.
 
-<sup>2</sup> Für die römisch-katholischen und die evangelisch-reformierten Kirchgemeinden, die ihren Landeskirchen unterstellt sind, gilt das eigene landeskirchliche Recht. Soweit dieses keine Regelungen zur Organisation, zur Zusammenarbeit und zum Finanzhaushalt enthält, gelten die Bestimmungen dieses Gesetzes sinngemäss.
+<sup>2</sup> Für die römisch-katholischen und die evangelisch-reformierten Kirchgemeinden, die ihren Landeskirchen unterstellt sind, gilt das eigene landeskirchliche Recht. Soweit dieses keine Regelungen zur Organisation und zur Zusammenarbeit enthält, gelten die Bestimmungen dieses Gesetzes sinngemäss.
 
 <sup>3</sup> Für die christkatholische Kirchgemeinde gelten die Bestimmungen dieses Gesetzes sinngemäss.
 
@@ -61,7 +61,7 @@ beschliesst:
 
 #### § 5 Organisationskompetenz <a id="art-5"></a>
 
-<sup>1</sup> Die Gemeinde beschliesst über ihre Organisation und ihr Controlling-System in eigener Kompetenz und Verantwortung. Die zwingenden Bestimmungen dieses Gesetzes bleiben vorbehalten.
+<sup>1</sup> Die Gemeinde beschliesst über ihre Organisation und ihr Controlling-System in eigener Kompetenz und Verantwortung. Die zwingenden Bestimmungen dieses Gesetzes und des Gesetzes über den Finanzhaushalt der Gemeinden vom 20. Juni 2016[^art_5-1] (FHGG) bleiben vorbehalten.
 
 <sup>2</sup> Die Gemeindeorganisation und das Controlling-System haben folgende Mindestanforderungen zu erfüllen:
 
@@ -69,19 +69,15 @@ beschliesst:
 - b. rechtsstaatlich und verwaltungstechnisch korrekte Verwaltungsabläufe,
 - c. gesunde Entwicklung des Finanzhaushalts.
 
+[^art_5-1]: SRL Nr. [160](https://srl.lu.ch/data/160/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
 #### § 6 Kommunales Organisationsrecht <a id="art-6"></a>
 
 <sup>1</sup> Die Gemeinde regelt die Grundzüge ihrer Organisation in der Gemeindeordnung. Die Gemeindeordnung geht dem übrigen kommunalen Recht vor.
 
 <sup>2</sup> Die Gemeinde regelt die Zuständigkeiten ihrer Organe und Verwaltungseinheiten in einem rechtsetzenden Erlass.
 
-#### § 7 Wirkungsorientierte Verwaltungsführung <a id="art-7"></a>
-
-<sup>1</sup> Die Stimmberechtigten können die Einführung der wirkungsorientierten Verwaltungsführung (WOV), sinngemäss nach den Grundsätzen des Kantons, für die ganze Verwaltung oder Teile davon beschliessen.
-
-<sup>2</sup> Die Gemeinde hat für jene Teile der Verwaltung, die nach WOV geführt werden, ein Controlling-System anzuwenden, das den Führungsprozess der Planung, Beschlussfassung, Kontrolle und Steuerung in den Bereichen Personal, Leistungen und Finanzen umfasst.
-
-<sup>3</sup> Der Regierungsrat regelt das Nähere in einer Verordnung.
+#### § 7 … <a id="art-7"></a>
 
 ### 2.2 Stimmberechtigte
 
@@ -91,7 +87,7 @@ beschliesst:
 
 <sup>1</sup> Die Stimmberechtigten sind das oberste Organ der Gemeinde.
 
-<sup>2</sup> Die Stimmberechtigten wirken bei der politischen Führung der Gemeinde mit. Sie beteiligen sich an der politischen Planung, nehmen Wahlen vor, beschliessen über Sachgeschäfte, üben die Kontrolle über die Geschäftstätigkeit des Gemeinderates aus und nehmen die erforderliche Steuerung der Gemeinde wahr.
+<sup>2</sup> Die Stimmberechtigten wirken bei der politischen Führung der Gemeinde mit. Sie beteiligen sich mit Unterstützung des strategischen Controlling-Organs am strategischen Controlling des politischen Führungskreislaufes gemäss § 18 Absatz 2 FHGG, nehmen Wahlen vor und beschliessen über Sachgeschäfte.
 
 <sup>3</sup> Die Stimmberechtigten üben die Befugnisse nach Absatz 2 im Versammlungs- oder im Urnenverfahren aus. Werden diese an der Urne ausgeübt, stellt die Gemeindeordnung sicher, dass die Stimmberechtigten sie wirkungsvoll wahrnehmen können.
 
@@ -103,11 +99,11 @@ beschliesst:
 
 <sup>1</sup> Die Stimmberechtigten haben bei der politischen Planung der Gemeinde mindestens folgende Befugnisse:
 
-- a. Beschluss über den Voranschlag,
-- b. Kenntnisnahme vom Jahresprogramm,
-- c. Kenntnisnahme vom Finanz- und Aufgabenplan,
-- d. Kenntnisnahme von allfälligen Planungsberichten,
-- e. Kenntnisnahme von allfälligen Leitbildern.
+- a. Kenntnisnahme von der Gemeindestrategie,
+- b. Kenntnisnahme vom Legislaturprogramm,
+- c. Kenntnisnahme vom Aufgaben- und Finanzplan,
+- d. Anregung einer Planung und Kenntnisnahme von Planungsberichten.
+- e. …
 
 <sup>2</sup> Der Gemeinderat kann die Planungsbeschlüsse gemäss Absatz 1b–e einer Konsultativabstimmung unterstellen, sofern dies in einem rechtsetzenden Erlass der Gemeinde vorgesehen ist. Konsultativabstimmungen sind nach den Bestimmungen über die Sachgeschäfte des Stimmrechtsgesetzes vom 25. Oktober 1988[^art_9-1] durchzuführen.
 
@@ -127,32 +123,35 @@ beschliesst:
   - 2. Beschluss von Reglementen,
   - 3. Genehmigung rechtsetzender Verträge sowie der Übertragung von hoheitlichen Befugnissen an Dritte, soweit nicht der Gemeinderat durch einen Rechtssatz als zuständig erklärt wird.
 - c. Finanzgeschäfte:
-  - 1. Beschluss über den Voranschlag, den Steuerfuss und die für die Deckung des Finanzbedarfs notwendige Mittelaufnahme,
-  - 2. Beschluss über Nachtrags-, Sonder- und Zusatzkredite,
-  - 3. Genehmigung der Rechnung sowie der Abrechnungen über Sonder- und Zusatzkredite,
-  - 4. Genehmigung folgender Geschäfte, sofern der Wert den Ertrag einer Zehnteleinheit der Gemeindesteuern oder eine in einem rechtsetzenden Erlass der Gemeinde festgelegte andere Grösse übersteigt (der im Voranschlag für das laufende Rechnungsjahr eingesetzte Steuerertrag dient als Grundlage bei der Bestimmung der Zuständigkeitsgrenze):
-  - 4.1. Erwerb, Veräusserung und Belastung von Grundstücken,
-  - 4.2. Leistung von Eventualverpflichtungen,
-  - 4.3. Abschluss von Konzessionsverträgen,
-  - 4.4. Gründung von oder Beteiligung an privat- oder öffentlich-rechtlichen juristischen Personen oder einfachen Gesellschaften;
+  - 1. Beschluss über das Budget mit dem Steuerfuss sowie über die Nachtragskredite,
+  - 2. Genehmigung des Jahresberichts mit der Jahresrechnung,
+  - 3. Beschluss über die Sonder- und Zusatzkredite,
+  - 4. Genehmigung der Abrechnung über Sonder- und Zusatzkredite,
+  - 4.1. …
+  - 4.2. …
+  - 4.3. …
+  - 4.4. …
+  - 5. Abschluss von Konzessionsverträgen,
+  - 6. Gründung von oder Beteiligung an privat- oder öffentlich-rechtlichen juristischen Personen oder einfachen Gesellschaften, sofern der Wert den Ertrag einer Zehnteleinheit der Gemeindesteuern oder eine in einem rechtsetzenden Erlass der Gemeinde festgelegte andere Grösse übersteigt,
+  - 7. Beschluss über die Zweckänderung von Verwaltungsvermögen, sofern die Stimmberechtigten dessen Zweckbindung begründet haben.
 - d. Veränderungen im Gemeindebestand und im Gemeindegebiet: Beschluss über Veränderungen im Gemeindebestand oder im Gemeindegebiet und Mitwirkung bei der Ausgestaltung der Nebenfolgen.
 
 ##### § 11 Kontrolle und Steuerung <a id="art-11"></a>
 
 <sup>1</sup> Die Stimmberechtigten haben mindestens folgende Kontroll- und Steuerungsbefugnisse über die Geschäftstätigkeit des Gemeinderates:
 
-- a. Genehmigung der Rechnung sowie der Abrechnungen über Sonder- und Zusatzkredite,
-- b. Kenntnisnahme von den Berichten des Rechnungsprüfungsorgans und der allfälligen Controlling-Kommission,
-- c. Kenntnisnahme vom Jahresbericht des Gemeinderates,
-- d. Anregung einer Planung oder einer Änderung der Planung.
+- a. Kenntnisnahme von den Berichten des strategischen Controlling-Organs gemäss § 19 Absatz 2 FHGG,
+- b. Genehmigung des Jahresberichts des Gemeinderates mit dem Prüfungsbericht des Rechnungsprüfungsorgans,
+- c. Genehmigung der Jahresrechnung,
+- d. Genehmigung der Abrechnung über Sonder- und Zusatzkredite.
 
-<sup>2</sup> Das Rechnungsprüfungsorgan und die allfällige Controlling-Kommission unterstützen die Stimmberechtigten bei der Kontrolle und Steuerung.
+<sup>2</sup> …
 
 #### 2.2.3 Gemeinde mit Gemeindeparlament
 
 ##### § 12 Grundsätzliches <a id="art-12"></a>
 
-<sup>1</sup> Die Stimmberechtigten können dem Gemeindeparlament in der Gemeindeordnung ihre Befugnisse bei der politischen Planung, bei den Wahlen und Sachgeschäften, bei der Kontrolle über die Geschäftstätigkeit des Gemeinderates und bei der Steuerung der Gemeinde unter Vorbehalt von § 13 übertragen.
+<sup>1</sup> Die Stimmberechtigten können dem Gemeindeparlament in der Gemeindeordnung ihre Befugnisse beim strategischen Controlling des politischen Führungskreislaufs sowie bei den Wahlen und Sachgeschäften unter Vorbehalt von § 13 übertragen.
 
 <sup>2</sup> Sie wählen das Gemeindeparlament im Verhältniswahlverfahren nach den Bestimmungen des Stimmrechtsgesetzes alle vier Jahre, im gleichen Jahr wie den Gemeinderat. Das neu gewählte Gemeindeparlament tritt sein Amt am 1. September nach der Wahl an.
 
@@ -167,13 +166,14 @@ beschliesst:
 <sup>2</sup> Folgende Geschäfte unterstehen mindestens dem fakultativen Referendum:
 
 - a. Beschluss von Reglementen und Genehmigungen gemäss § 10 Unterabsatz b Ziffer 3,
-- b. Beschlüsse über den Voranschlag, den Steuerfuss und die für die Deckung des Finanzbedarfs notwendige Mittelaufnahme,
-- c. Beschlüsse über Nachtrags-, Sonder- und Zusatzkredite, sofern deren Wert die Limiten gemäss den §§ 83–85 oder eine in einem rechtsetzenden Erlass der Gemeinde festgelegte andere Grösse übersteigt,
-- d. Genehmigung folgender Finanzgeschäfte, sofern der Wert den Ertrag einer Zehnteleinheit der Gemeindesteuern oder eine in einem rechtsetzenden Erlass der Gemeinde festgelegte andere Grösse übersteigt:
-  - 1. Erwerb, Veräusserung und Belastung von Grundstücken,
-  - 2. Leistung von Eventualverpflichtungen,
-  - 3. Abschluss von Konzessionsverträgen,
-  - 4. Gründung von oder Beteiligung an privat- oder öffentlich-rechtlichen juristischen Personen oder einfachen Gesellschaften.
+- b. Beschluss über das Budget mit dem Steuerfuss,
+- c. Beschlüsse über Sonder- und Zusatzkredite,
+- d. Abschluss von Konzessionsverträgen,
+  - 1. …
+  - 2. …
+  - 3. …
+  - 4. …
+- e. Gründung von oder Beteiligung an privat- oder öffentlich-rechtlichen juristischen Personen oder einfachen Gesellschaften, sofern der Wert den Ertrag einer Zehnteleinheit der Gemeindesteuern oder eine in einem rechtsetzenden Erlass der Gemeinde festgelegte andere Grösse übersteigt.
 
 ### 2.3 Gemeinderat
 
@@ -211,21 +211,28 @@ beschliesst:
 
 <sup>2</sup> Der Gemeinderat entwickelt die politische Planung und ist verantwortlich für die Vorbereitung der Wahlen und Sachgeschäfte der Stimmberechtigten, informiert diese periodisch in angemessener Weise über seine Tätigkeit und schlägt die erforderlichen Steuerungsmassnahmen vor.
 
+<sup>3</sup> Die Instrumente der politischen Planung umfassen:
+
+- a. die Gemeindestrategie gemäss § 17a,
+- b. das Legislaturprogramm gemäss § 17b,
+- c. den Aufgaben- und Finanzplan gemäss den §§ 8 und 9 FHGG,
+- d. das Budget gemäss den §§ 10–13 FHGG.
+
+#### § 17a Gemeindestrategie <a id="art-17a"></a>
+
+<sup>1</sup> Der Gemeinderat erstellt spätestens zwei Jahre nach Beginn der Amtsdauer eine Gemeindestrategie mit langfristigen Zielen für die Gemeinde.
+
+#### § 17b Legislaturprogramm <a id="art-17b"></a>
+
+<sup>1</sup> Gestützt auf die Gemeindestrategie erstellt der Gemeinderat ein Legislaturprogramm, in dem die Legislaturziele und die wichtigsten Massnahmen festgehalten werden. Der Aufbau des Legislaturprogramms orientiert sich an den Aufgabenbereichen. Über dessen Umsetzung erstattet der Gemeinderat im Jahresbericht gemäss § 17 FHGG Bericht.
+
 #### § 18 Gesamtverantwortung für die Gemeindeverwaltung <a id="art-18"></a>
 
 <sup>1</sup> Der Gemeinderat trägt die Gesamtverantwortung für die Gemeindeverwaltung. Er legt im Rahmen der Rechtsordnung die Organisation und das Controlling-System der Gemeinde fest.
 
-#### § 19 Finanz- und Aufgabenplan <a id="art-19"></a>
+#### § 19 … <a id="art-19"></a>
 
-<sup>1</sup> Der Gemeinderat erstellt jährlich einen Finanz- und Aufgabenplan gemäss § 73 und unterbreitet diesen den Stimmberechtigten zur Kenntnisnahme.
-
-#### § 20 Jahresprogramm und -bericht <a id="art-20"></a>
-
-<sup>1</sup> Der Gemeinderat erstellt jährlich ein Jahresprogramm und einen Jahresbericht über seine Geschäftstätigkeit. Das Jahresprogramm wird den Stimmberechtigten zusammen mit dem Voranschlag, der Jahresbericht zusammen mit der Rechnung zur Kenntnisnahme vorgelegt.
-
-<sup>2</sup> Das Jahresprogramm gibt Auskunft über die wichtigsten Ziele des Gemeinderates im Planungsjahr.
-
-<sup>3</sup> Der Jahresbericht gibt Auskunft über die Geschäftstätigkeit des Gemeinderates in der Berichtsperiode. Der Gemeinderat informiert, ob und wie weit die gesetzten Ziele erreicht wurden. Er begründet Abweichungen gegenüber der Planung, weist auf veränderte Verhältnisse hin und schlägt die erforderlichen Massnahmen vor.
+#### § 20 … <a id="art-20"></a>
 
 ### 2.4 Bildungskommission
 
@@ -233,67 +240,31 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinde bestimmt in einem rechtsetzenden Erlass die Wahl, die Mitgliederzahl und die Befugnisse der Bildungskommission gemäss den Bestimmungen des Gesetzes über die Volksschulbildung vom 22. März 1999[^art_21-1].
 
-<sup>2</sup> Wählen die Stimmberechtigten die Bildungskommission, erfolgt diese Wahl nach den Bestimmungen des Stimmrechtsgesetzes[^art_21-2] alle vier Jahre im gleichen Jahr wie die Wahl des Gemeinderates. Die neu gewählte Bildungskommission tritt ihr Amt am 1. August nach der Wahl an.
+<sup>2</sup> Wählen die Stimmberechtigten die Bildungskommission, erfolgt diese Wahl nach den Bestimmungen des Stimmrechtsgesetzes alle vier Jahre im gleichen Jahr wie die Wahl des Gemeinderates. Die neu gewählte Bildungskommission tritt ihr Amt am 1. August nach der Wahl an.
 
 <sup>3</sup> Das für die Schule verantwortliche Mitglied des Gemeinderates gehört der Bildungskommission von Amtes wegen an.
 
 [^art_21-1]: SRL Nr. [400a](https://srl.lu.ch/data/400a/de)
-[^art_21-2]: SRL Nr. [10](https://srl.lu.ch/data/10/de)
 
 #### § 22 … <a id="art-22"></a>
 
-### 2.5 Kontroll- und Steuerungsinstanzen
+### 2.5
 
-#### 2.5.1 Rechnungsprüfungsorgan
+#### 2.5.1
 
-##### § 23 Grundsätze <a id="art-23"></a>
+##### § 23 … <a id="art-23"></a>
 
-<sup>1</sup> Die Stimmberechtigten wählen als Rechnungsprüfungsorgan eine Rechnungskommission oder bestimmen ein selbständiges und unabhängiges Fachorgan der Verwaltung oder eine externe Revisionsstelle.
+##### § 24 … <a id="art-24"></a>
 
-<sup>2</sup> Die Rechnungskommission amtet als Kollegialbehörde. Sie kann einzelne Prüfungsaufgaben Ausschüssen oder, gestützt auf einen Beschluss der Stimmberechtigten oder des Gemeinderates, Dritten übertragen.
+##### § 25 … <a id="art-25"></a>
 
-<sup>3</sup> Beauftragen die Stimmberechtigten eine externe Revisionsstelle mit der Rechnungsprüfung, gelten für diese sinngemäss die Bestimmungen des schweizerischen Obligationenrechts[^art_23-1] über die Aktiengesellschaft.
+#### 2.5.2
 
-[^art_23-1]: SR [220](https://db.clex.ch/link/Bund/220/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+##### § 26 … <a id="art-26"></a>
 
-##### § 24 Aufgaben <a id="art-24"></a>
+##### § 27 … <a id="art-27"></a>
 
-<sup>1</sup> Das Rechnungsprüfungsorgan prüft die Rechnung sowie die Rechnungsablage über Sonder- und Zusatzkredite hinsichtlich Richtigkeit und Vollständigkeit. Es prüft namentlich
-
-- a. die richtige Kreditverwendung,
-- b. die Ordnungsmässigkeit und Rechtmässigkeit der Buchführung,
-- c. die Übereinstimmung der Rechnungsablage, der Bücher und der dazugehörigen Register mit den Belegen,
-- d. das Vorhandensein der Vermögenswerte und die Einhaltung der Bewertungsgrundsätze.
-
-<sup>2</sup> Das Rechnungsprüfungsorgan erstattet zur Rechnung und zu den Abrechnungen über Sonder- und Zusatzkredite einen Prüfungsbericht zuhanden des Gemeinderates und der Stimmberechtigten und gibt diesen eine Empfehlung über die Genehmigung ab.
-
-##### § 25 Akteneinsichtsrecht und Auskunftspflicht <a id="art-25"></a>
-
-<sup>1</sup> Das Rechnungsprüfungsorgan kann zur Erfüllung seiner Aufgaben Einsicht in Akten der Gemeinde nehmen.
-
-<sup>2</sup> Die Gemeindeorgane sind verpflichtet, dem Rechnungsprüfungsorgan zur Erfüllung seiner Aufgaben Auskunft zu geben.
-
-#### 2.5.2 Controlling-Kommission
-
-##### § 26 Aufgaben <a id="art-26"></a>
-
-<sup>1</sup> Die Stimmberechtigten können zur Begleitung der politischen Planung, zur Vorberatung der Rechtsetzung und der Finanzgeschäfte sowie zur Kontrolle der Geschäftstätigkeit des Gemeinderates und zur Steuerung der Gemeinde eine Controlling-Kommission mit beratender Funktion wählen.
-
-<sup>2</sup> Die Controlling-Kommission erstattet zuhanden des Gemeinderates und der Stimmberechtigten einen Bericht zum Voranschlag und zum Finanz- und Aufgabenplan und gibt diesen eine Empfehlung über die Genehmigung des Voranschlags ab.
-
-<sup>3</sup> Gemeinden, welche die Grundsätze der WOV ganz oder teilweise anwenden, sind verpflichtet, eine Controlling-Kommission zu wählen. Die Controlling-Kommission erstattet zuhanden des Gemeinderates und der Stimmberechtigten für die WOV-Bereiche zusätzlich einen Rechenschaftsbericht über die Erfüllung der Leistungsaufträge gemäss Voranschlag.
-
-##### § 27 Informationsrechte <a id="art-27"></a>
-
-<sup>1</sup> Der Gemeinderat stellt der Controlling-Kommission die zur Erfüllung ihrer Aufgaben erforderlichen Akten zur Verfügung.
-
-<sup>2</sup> Die Gemeinde kann in einem rechtsetzenden Erlass weitere Regelungen zum Akteneinsichtsrecht treffen und die Auskunftspflicht der Gemeindeorgane regeln.
-
-##### § 28 Gemeinden ohne Controlling-Kommission <a id="art-28"></a>
-
-<sup>1</sup> In Gemeinden ohne Controlling-Kommission nimmt die Rechnungskommission die Aufgaben gemäss § 26 Absatz 2 wahr. Sie kontrolliert die Geschäftstätigkeit des Gemeinderates.
-
-<sup>2</sup> Diese Aufgaben dürfen weder einem selbständigen und unabhängigen Fachorgan der Verwaltung noch einer externen Revisionsstelle übertragen werden.
+##### § 28 … <a id="art-28"></a>
 
 ### 2.6 Gemeindeverwaltung
 
@@ -399,7 +370,7 @@ beschliesst:
 <sup>2</sup> Die Gemeindeinitiative ist unzulässig für folgende Geschäfte:
 
 - a. Aufnahme in das Gemeindebürgerrecht,
-- b. Beschluss über den Voranschlag und den Steuerfuss,
+- b. Beschluss über das Budget und den Steuerfuss,
 - c. Nachtragskredite,
 - d. Genehmigung von Rechnungen und Abrechnungen.
 
@@ -477,7 +448,9 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinde kann mit andern Gemeinwesen oder mit Privaten öffentlich-rechtliche Verträge abschliessen.
 
-<sup>2</sup> Sie kann durch öffentlich-rechtliche Verträge insbesondere einfache Gesellschaften des öffentlichen Rechts gründen und ihnen gemeinsam zu erfüllende öffentliche Aufgaben übertragen. Die Artikel 530 ff. des schweizerischen Obligationenrechts sind als kantonales öffentliches Recht anwendbar.
+<sup>2</sup> Sie kann durch öffentlich-rechtliche Verträge insbesondere einfache Gesellschaften des öffentlichen Rechts gründen und ihnen gemeinsam zu erfüllende öffentliche Aufgaben übertragen. Die Artikel 530 ff. des schweizerischen Obligationenrechts[^art_47-1] sind als kantonales öffentliches Recht anwendbar.
+
+[^art_47-1]: SR [220](https://db.clex.ch/link/Bund/220/de)
 
 ### 4.3 Gemeindeverband und Zweckverband
 
@@ -503,7 +476,7 @@ beschliesst:
 
 - a. Delegiertenversammlung, bestehend aus mindestens einer delegierten Person pro Mitglied (Gemeindevertretung); die Delegiertenversammlung tagt öffentlich,
 - b. Verbandsleitung, bestehend aus mindestens einer Person; diese darf nicht der Delegiertenversammlung angehören,
-- c. Kontrollstelle mit den in diesem Gesetz umschriebenen Aufgaben des Rechnungsprüfungsorgans.
+- c. Kontrollstelle mit den im FHGG umschriebenen Aufgaben des Rechnungsprüfungsorgans.
 
 ##### § 51 Statuten <a id="art-51"></a>
 
@@ -672,280 +645,91 @@ beschliesst:
 
 <sup>2</sup> Der Beschluss über die Veränderung im Gemeindegebiet unterliegt der Genehmigung des Regierungsrates. Der Regierungsrat genehmigt den Beschluss, sofern keine überwiegenden öffentlichen Interessen des Kantons oder der Nachbargemeinden entgegenstehen.
 
-## 6 Finanzhaushalt
+## 6
 
-### 6.1 Allgemeines
+### 6.1
 
-#### § 69 Grundsätze <a id="art-69"></a>
+#### § 69 … <a id="art-69"></a>
 
-<sup>1</sup> Die Gemeinden führen den Finanzhaushalt nach den Grundsätzen der Gesetzmässigkeit, der Dringlichkeit, der Sparsamkeit und der Wirtschaftlichkeit.
+#### § 70 … <a id="art-70"></a>
 
-<sup>2</sup> Die Rechnungsführung beruht auf den Grundsätzen der doppelten Buchführung, der Vollständigkeit, der Klarheit, der Stetigkeit, der Wahrheit, der Genauigkeit, der Spezifikation, der Sollverbuchung und des Bruttoprinzips.
+### 6.2
 
-<sup>3</sup> Rechnungsjahr ist das Kalenderjahr. Über Ausnahmen entscheidet der Regierungsrat.
+#### 6.2.1
 
-<sup>4</sup> Den Erfordernissen einer konjunktur- und wachstumsgerechten Finanzpolitik ist nach Möglichkeit Rechnung zu tragen.
+##### § 71 … <a id="art-71"></a>
 
-<sup>5</sup> Gemeinden, welche die Grundsätze der WOV für die ganze Verwaltung oder Teile davon anwenden, beachten für jene Teile, die sie nach WOV führen, den Grundsatz der Wirksamkeit. Sie können vom Bruttoprinzip und vom Grundsatz der Spezifikation abweichen.
+##### § 72 … <a id="art-72"></a>
 
-#### § 70 Verbände, Anstalten und Körperschaften <a id="art-70"></a>
+#### 6.2.2
 
-<sup>1</sup> Die Bestimmungen über den Finanzhaushalt gelten sinngemäss auch für die Gemeinde- und die Zweckverbände sowie für die öffentlich-rechtlichen Anstalten und Körperschaften der Gemeinden.
+##### § 73 … <a id="art-73"></a>
 
-<sup>2</sup> Der Regierungsrat kann einzelne Verbände, Anstalten und Körperschaften von der Verpflichtung gemäss Absatz 1 ausnehmen.
+#### 6.2.3
 
-### 6.2 Finanzordnung
+##### § 74 … <a id="art-74"></a>
 
-#### 6.2.1 Gemeindehaushalt
+##### § 75 … <a id="art-75"></a>
 
-##### § 71 Bestandteile der Finanzbuchhaltung <a id="art-71"></a>
+##### § 76 … <a id="art-76"></a>
 
-<sup>1</sup> Die Finanzbuchhaltung umfasst
+##### § 77 … <a id="art-77"></a>
 
-- a. die Verwaltungsrechnung,
-- b. die Bestandesrechnung.
+##### § 78 … <a id="art-78"></a>
 
-<sup>2</sup> Die Verwaltungsrechnung ist unterteilt in eine Laufende Rechnung und eine Investitionsrechnung.
+##### § 79 … <a id="art-79"></a>
 
-<sup>3</sup> Die Rechnungen von Anstalten und Betrieben ohne Rechtspersönlichkeit sind in die Gemeinderechnung einzugliedern.
+#### 6.2.4
 
-<sup>4</sup> Der Regierungsrat erlässt über die Gestaltung der Finanzbuchhaltung Weisungen. Er entscheidet über Ausnahmen vom Grundsatz gemäss Absatz 3.
+##### § 80 … <a id="art-80"></a>
 
-##### § 72 Finanz- und Verwaltungsvermögen <a id="art-72"></a>
+##### § 81 … <a id="art-81"></a>
 
-<sup>1</sup> Finanzvermögen sind jene Vermögenswerte, die nicht unmittelbar der Erfüllung öffentlicher Aufgaben dienen und die veräussert werden können, ohne diese zu beeinträchtigen.
+##### § 82 … <a id="art-82"></a>
 
-<sup>2</sup> Verwaltungsvermögen sind jene Vermögenswerte, die unmittelbar der Erfüllung öffentlicher Aufgaben dienen und die nicht veräussert werden können, ohne diese zu beeinträchtigen.
+##### § 83 … <a id="art-83"></a>
 
-#### 6.2.2 Finanz- und Aufgabenplan
+##### § 84 … <a id="art-84"></a>
 
-##### § 73 Inhalt <a id="art-73"></a>
+##### § 85 … <a id="art-85"></a>
 
-<sup>1</sup> Der Finanz- und Aufgabenplan gibt Aufschluss über die voraussichtliche Aufgaben- und Finanzentwicklung der Gemeinde in den nächsten fünf Jahren. Er wird jährlich überarbeitet.
+#### 6.2.5
 
-<sup>2</sup> Die Angaben zum ersten Jahr der Planungsperiode entsprechen dem Voranschlag und dem Jahresprogramm.
+##### § 86 … <a id="art-86"></a>
 
-#### 6.2.3 Voranschlag
+##### § 87 … <a id="art-87"></a>
 
-##### § 74 Form des Voranschlags <a id="art-74"></a>
+##### § 88 … <a id="art-88"></a>
 
-<sup>1</sup> Der Voranschlag umfasst die Laufende Rechnung und die Investitionsrechnung.
+##### § 89 … <a id="art-89"></a>
 
-<sup>2</sup> Die Gemeinden können den Voranschlag wie folgt unterbreiten:
+##### § 90 … <a id="art-90"></a>
 
-- a. in der Form des Harmonisierten Rechnungsmodells (HRM), detailliert auf je drei Stellen der Dezimalklassifikation (Artengliederung und funktionale Gliederung),
-- b. als eine zusammengefasste Form des HRM, ergänzt mit den Konti der Kostenrechnung (Modell KORE),
-- c. als Globalbudget für die ganze Verwaltung oder Teile davon nach den Grundsätzen der WOV.
+#### 6.2.6
 
-<sup>3</sup> Der Regierungsrat erlässt Weisungen über die Darstellung.
+##### § 91 … <a id="art-91"></a>
 
-##### § 75 Zusätzliche Erfordernisse für den Voranschlag nach dem Modell KORE <a id="art-75"></a>
+##### § 92 … <a id="art-92"></a>
 
-<sup>1</sup> In Gemeinden, die ihren Voranschlag nach dem Modell KORE erstellen, sind für jede Leistungsgruppe oder Leistung die direkten Kosten, die indirekten Kosten sowie die zurechenbaren Erlöse auszuweisen.
+### 6.3
 
-##### § 76 Zusätzliche Erfordernisse für den Voranschlag nach WOV <a id="art-76"></a>
+#### 6.3.1
 
-<sup>1</sup> In Gemeinden, die ihre ganze Verwaltung oder Teile davon nach den Grundsätzen der WOV führen, umfasst der Voranschlag für die betreffenden Verwaltungseinheiten
+##### § 93 … <a id="art-93"></a>
 
-- a. die Globalbudgets je Leistungsgruppe oder Leistung, die Gemeindebeiträge und die Investitionen; die Leistungen sind nach Umfang und Qualität festzulegen,
-- b. den Grundauftrag (politischen Leistungsauftrag) und die übergeordneten Ziele,
-- c. Informationen zu allfälligen gewerblichen Leistungen.
+##### § 94 … <a id="art-94"></a>
 
-<sup>2</sup> Das Globalbudget ist Teil des Leistungsauftrags der betreffenden Verwaltungseinheiten.
+#### 6.3.2
 
-<sup>3</sup> In besondern Fällen können auch bewilligte Investitionen im Sinn eines Globalbudgets behandelt werden.
+##### § 95 … <a id="art-95"></a>
 
-##### § 77 Kosten der Leistungen <a id="art-77"></a>
+##### § 96 … <a id="art-96"></a>
 
-<sup>1</sup> Alle Gemeinden haben die Brutto- und die Nettokosten für alle Leistungsgruppen und Leistungen im Sinn einer Vollkostenrechnung auszuweisen, auch wenn der Voranschlag in der Form des HRM unterbreitet wird.
+#### 6.3.3
 
-<sup>2</sup> Der Regierungsrat regelt das Nähere in einer Verordnung.
+##### § 97 … <a id="art-97"></a>
 
-##### § 78 Vollständigkeit des Voranschlags <a id="art-78"></a>
-
-<sup>1</sup> Der Voranschlag hat alle im Rechnungsjahr erwarteten Aufwände und Ausgaben sowie Erträge und Einnahmen zu umfassen. Beträge, die nicht genau feststehen, sind zu schätzen.
-
-<sup>2</sup> Der voraussehbare Aufwand und die voraussehbare Ausgabe eines Sonderkredits sind in den Voranschlag aufzunehmen. Sie sind als solche zu bezeichnen und bleiben bis zur Bewilligung des Sonderkredits gesperrt.
-
-##### § 79 Haushaltgleichgewicht <a id="art-79"></a>
-
-<sup>1</sup> Der Voranschlag der Laufenden Rechnung ist so zu gestalten, dass sich im Durchschnitt mehrerer Jahre ausgeglichene Rechnungsabschlüsse ergeben.
-
-<sup>2</sup> Der Voranschlag der Investitionsrechnung ist so festzusetzen, dass sich aus den Folgekosten der Investition, deren Verzinsung und deren Abschreibung für die Laufende Rechnung eine tragbare Belastung ergibt.
-
-#### 6.2.4 Kredite
-
-##### § 80 Begriff des Kredits und Grundsätze <a id="art-80"></a>
-
-<sup>1</sup> Kredit bedeutet die Bewilligung eines Aufwands oder einer Ausgabe. Jeder Aufwand und jede Ausgabe bedürfen eines Kredits.
-
-<sup>2</sup> Alle Kredite erfordern eine Rechtsgrundlage in einem Gesetz oder einem Beschluss der Stimmberechtigten. Die Kredithöhe ist aufgrund des voraussichtlichen Finanzbedarfs sorgfältig zu ermitteln.
-
-<sup>3</sup> Kredite sind für den Zweck zu verwenden, für den sie bewilligt wurden. Nicht beanspruchte Kredite verfallen.
-
-<sup>4</sup> Kredite werden als Voranschlags-, Nachtrags-, Sonder- oder Zusatzkredite gesprochen.
-
-##### § 81 Freibestimmbarer und gebundener Aufwand, freibestimmbare und gebundene Ausgabe <a id="art-81"></a>
-
-<sup>1</sup> Ein Aufwand oder eine Ausgabe sind freibestimmbar, wenn die entscheidende Behörde bezüglich Umfang des Aufwands oder der Ausgabe, Zeitpunkt oder anderer Modalitäten eine verhältnismässig grosse Handlungsfreiheit hat.
-
-<sup>2</sup> Ein Aufwand oder eine Ausgabe sind gebunden, wenn sie nicht freibestimmbar im Sinn von Absatz 1 sind.
-
-##### § 82 Voranschlagskredite <a id="art-82"></a>
-
-<sup>1</sup> Voranschlagskredite sind die beschlossenen Aufwand- und Ausgabenposten des Voranschlags. Sie sind für den Gemeinderat verbindlich. Sie verfallen, wenn sie nicht bis zum Jahresende beansprucht werden.
-
-<sup>2</sup> Für Verpflichtungen, die zulasten eines Voranschlagskredits eingegangen wurden, können Kreditübertragungen und Rückstellungen gemacht werden.
-
-<sup>3</sup> In den dafür vorgesehenen Fällen kann der Voranschlagskredit auch als Globalbudget bewilligt werden. Das Globalbudget ist der ausgewiesene Saldo zwischen Aufwand und Ertrag je Leistungsgruppe oder Leistung und muss verbindlich eingehalten werden.
-
-##### § 83 Nachtragskredite <a id="art-83"></a>
-
-<sup>1</sup> Reichen die Voranschlagskredite nicht aus, ist unter Vorbehalt von Absatz 3 rechtzeitig ein Nachtragskredit zu beantragen.
-
-<sup>2</sup> Bei Nachtragskrediten zu Globalbudgets ist, wenn notwendig, der Leistungsauftrag pro Leistungsgruppe oder Leistung anzupassen.
-
-<sup>3</sup> Nachtragskredite brauchen nicht verlangt zu werden
-
-- a. für teuerungsbedingten Mehraufwand und teuerungsbedingte Mehrausgaben,
-- b. für gebundenen Aufwand und gebundene Ausgaben,
-- c. für freibestimmbaren, nicht voraussehbaren Aufwand und freibestimmbare, nicht voraussehbare Ausgaben im Einzelfall je für einen Betrag bis zu zwei Prozent des Ertrags der Gemeindesteuern; im Maximum darf der Gesamtbetrag dieses zusätzlichen Aufwands und dieser zusätzlichen Ausgaben im Rechnungsjahr fünf Prozent des Ertrags der Gemeindesteuern nicht übersteigen,
-- d. für freibestimmbaren Aufwand und freibestimmbare Ausgaben, denen im Rechnungsjahr für denselben Zweck bestimmte Einnahmen in mindestens gleicher Höhe gegenüberstehen.
-
-<sup>4</sup> Die Gemeinde kann die in Absatz 3 vorgesehenen Prozentsätze in einem rechtsetzenden Erlass ändern.
-
-##### § 84 Sonderkredite <a id="art-84"></a>
-
-<sup>1</sup> Sonderkredite werden ausserhalb des Voranschlags und der Nachtragskredite erteilt. Sie sind erforderlich für freibestimmbare Aufwände oder freibestimmbare Ausgaben, welche
-
-- a. den Ertrag einer Zehnteleinheit der Gemeindesteuern übersteigen oder
-- b. für mehr als ein Rechnungsjahr verbindlich bewilligt werden sollen.
-
-<sup>2</sup> Die Gemeinde kann den in Absatz 1a vorgesehenen Ansatz in einem rechtsetzenden Erlass ändern.
-
-<sup>3</sup> Der Gemeinderat hat über die Beanspruchung der Sonderkredite eine Kontrolle zu führen, aus welcher der Stand der eingegangenen und der zur Vollendung des Vorhabens voraussichtlich erforderlichen Verpflichtungen sowie die geleisteten Zahlungen jederzeit ersichtlich sind.
-
-##### § 85 Zusatzkredite <a id="art-85"></a>
-
-<sup>1</sup> Reicht ein Sonderkredit nicht aus, ist den Stimmberechtigten unter Vorbehalt von Absatz 2 rechtzeitig ein Zusatzkredit zu beantragen.
-
-<sup>2</sup> Zusatzkredite brauchen nicht verlangt zu werden
-
-- a. für teuerungsbedingten Mehraufwand und teuerungsbedingte Mehrausgaben,
-- b. für gebundenen Aufwand und gebundene Ausgaben,
-- c. für freibestimmbaren, nicht voraussehbaren Aufwand und freibestimmbare, nicht voraussehbare Ausgaben, die den Sonderkredit je bis zu zehn Prozent der bewilligten Kreditsumme, höchstens jedoch 250 000 Franken, überschreiten.
-
-<sup>3</sup> Die Gemeinde kann den in Absatz 2c vorgesehenen Ansatz in einem rechtsetzenden Erlass ändern.
-
-#### 6.2.5 Rechnungsablage
-
-##### § 86 Allgemeines <a id="art-86"></a>
-
-<sup>1</sup> Bei der Rechnungsablage sind die Laufende Rechnung und die Investitionsrechnung gleich darzustellen wie im Voranschlag. Weichen Zahlen in der Rechnung wesentlich vom Voranschlag ab, sind sie zu begründen. Zudem ist bei der Rechnungsablage die Bestandesrechnung vorzulegen.
-
-<sup>2</sup> Es sind zusätzlich darzustellen:
-
-- a. die Rechnungen der Anstalten und Betriebe ohne Rechtspersönlichkeit, soweit sie nicht in die Gemeinderechnung eingegliedert sind,
-- b. die Bestände von Fonds, Stiftungen und Legaten, die durch den Gemeinderat verwaltet werden,
-- c. die Leasing-, Bürgschafts- und andern Eventualverpflichtungen,
-- d. die zugesicherten Gemeindebeiträge,
-- e. die Entwicklung der Finanzkennzahlen.
-
-<sup>3</sup> Die Aktiven und die Passiven, insbesondere die Grundstücke, die Wertschriften, das Fremdkapital und die Rückstellungen, sind in Form besonderer Übersichten zu belegen, soweit sich deren Zusammensetzung nicht bereits aus der Bestandesrechnung ergibt.
-
-<sup>4</sup> Gemeinden, die den Voranschlag und die Rechnung nach dem HRM führen, haben bei der Rechnungsablage zusätzlich die Angaben aus der Kostenrechnung anzufügen.
-
-##### § 87 Rechnungsablage in Gemeinden mit WOV <a id="art-87"></a>
-
-<sup>1</sup> In Gemeinden, welche ihre ganze Verwaltung oder Teile davon nach den Grundsätzen der WOV führen, enthält die Rechnung für die betreffenden Verwaltungseinheiten zusätzlich folgende Angaben:
-
-- a. die Globalrechnung je Leistungsgruppe beziehungsweise Leistung, die Gemeindebeiträge und die Investitionen,
-- b. Informationen über die Erfüllung des Grundauftrags der betreffenden Verwaltungseinheiten und die erreichten übergeordneten Ziele,
-- c. Informationen zu allfälligen gewerblichen Leistungen.
-
-##### § 88 Bewertung und Abschreibung der Aktiven <a id="art-88"></a>
-
-<sup>1</sup> Das Finanzvermögen ist höchstens zum Beschaffungs- oder Herstellungswert zu bilanzieren, zum Verkehrswert dann, wenn dieser tiefer ist. Buchmässige Aufwertungen von Finanzvermögen sind unzulässig. Über Ausnahmen entscheidet der Regierungsrat.
-
-<sup>2</sup> Das Verwaltungsvermögen wird entsprechend seiner Nutzungsdauer abgeschrieben. Für das Verwaltungsvermögen ist eine Anlagebuchhaltung zu führen, aus der die Investitionen, die Abschreibungsdauer und der Restwert ersichtlich sind.
-
-<sup>3</sup> Darlehen und Beteiligungen sind nach den Vorschriften für das Finanzvermögen zu bewerten. Der Regierungsrat regelt das Nähere in einer Verordnung.
-
-<sup>4</sup> Jeder zu aktivierende Aufwandüberschuss ist linear in zehn Jahren zulasten der Laufenden Rechnung abzuschreiben. Der Bilanzfehlbetrag darf insgesamt einen Drittel des ordentlichen Ertrags der Gemeindesteuern nicht übersteigen.
-
-<sup>5</sup> Übersteigt der aktivierte Bilanzfehlbetrag einen Drittel des ordentlichen Ertrags der Gemeindesteuern, ist die Differenz im nächstfolgenden Voranschlag vollumfänglich als zusätzliche Abschreibung zu berücksichtigen.
-
-##### § 89 Rechnungsüberschüsse <a id="art-89"></a>
-
-<sup>1</sup> Aufwandüberschüsse sind dem Eigenkapital zu belasten. Ist kein solches vorhanden, sind sie als Bilanzfehlbetrag zu aktivieren.
-
-<sup>2</sup> Ertragsüberschüsse sind zur Abtragung des Bilanzfehlbetrags zu verwenden. Ist kein solcher vorhanden, ist Verwaltungsvermögen zusätzlich abzuschreiben, frei verfügbares Eigenkapital zu bilden oder es sind Vorfinanzierungen zu tätigen.
-
-<sup>3</sup> Der Gemeinderat stellt einen Antrag für die Verwendung des Ertragsüberschusses.
-
-##### § 90 Vermögensanlage und Vermögensverwaltung <a id="art-90"></a>
-
-<sup>1</sup> Die Vermögensanlage und die Vermögensverwaltung obliegen unter Vorbehalt der Befugnisse der Stimmberechtigten dem Gemeinderat. Die Vermögensanlage umfasst sämtliche Veränderungen in der Zusammensetzung des Finanzvermögens.
-
-#### 6.2.6 Finanzkennzahlen und Gemeindefinanzstatistik
-
-##### § 91 Finanzkennzahlen <a id="art-91"></a>
-
-<sup>1</sup> Der Regierungsrat legt in Zusammenarbeit mit dem Verband Luzerner Gemeinden die für die Gemeinden massgeblichen Finanzkennzahlen fest.
-
-<sup>2</sup> Er legt in Zusammenarbeit mit dem Verband Luzerner Gemeinden für alle Finanzkennzahlen Bandbreiten fest, innerhalb deren eine gesunde Entwicklung des Finanzhaushalts sicherzustellen ist.
-
-##### § 92 Gemeindefinanzstatistik <a id="art-92"></a>
-
-<sup>1</sup> Die Lustat Statistik Luzern[^art_92-1] berechnet die Finanzkennzahlen und veröffentlicht sie in der Gemeindefinanzstatistik.
-
-<sup>2</sup> Die Gemeinden sind verpflichtet, der Lustat Statistik Luzern die dafür notwendigen Daten zu übermitteln.
-
-[^art_92-1]: Gemäss Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle vom 15. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 208), wurde die Bezeichnung «Dienststelle Statistik» durch «Lustat Statistik Luzern» ersetzt.
-
-### 6.3 Verfahren
-
-#### 6.3.1 Verfahren beim Voranschlag
-
-##### § 93 Beschluss des Voranschlags und Festsetzung des Steuerfusses <a id="art-93"></a>
-
-<sup>1</sup> Über den Voranschlag und den Steuerfuss für das kommende Jahr ist jährlich bis spätestens Ende Dezember zu beschliessen.
-
-##### § 94 Ablehnung des Voranschlags oder des beantragten Steuerfusses <a id="art-94"></a>
-
-<sup>1</sup> Wird der Voranschlag oder der beantragte Steuerfuss abgelehnt, legt der Gemeinderat bis spätestens Ende März des Voranschlagsjahres einen überarbeiteten Voranschlag oder einen neuen Antrag für den Steuerfuss vor.
-
-<sup>2</sup> Auf einen neuen Antrag für den Steuerfuss kann verzichtet werden, wenn ein Steuerfuss beschlossen wurde und der Gemeinderat nachträglich damit einverstanden ist.
-
-<sup>3</sup> Werden Voranschlag oder Steuerfuss bei einer zweiten Abstimmung erneut abgelehnt, unterbreitet der Gemeinderat den Voranschlag oder den Vorschlag für den Steuerfuss dem Regierungsrat zur Festlegung.
-
-#### 6.3.2 Verfahren bei der Rechnungsablage
-
-##### § 95 Genehmigung der Rechnung <a id="art-95"></a>
-
-<sup>1</sup> Der Gemeinderat legt die Rechnung jährlich spätestens im Juni zur Genehmigung vor.
-
-##### § 96 Nichtgenehmigung der Rechnung <a id="art-96"></a>
-
-<sup>1</sup> Wird die Rechnung nicht genehmigt, legt der Gemeinderat eine bereinigte und vom Rechnungsprüfungsorgan erneut geprüfte Rechnung vor.
-
-<sup>2</sup> Wird die Genehmigung wiederum verweigert, unterbreitet der Gemeinderat die Rechnung dem Regierungsrat zur Genehmigung.
-
-#### 6.3.3 Rechnungsablage über Sonder- und Zusatzkredite
-
-##### § 97 Abrechnungspflicht und Genehmigung <a id="art-97"></a>
-
-<sup>1</sup> Die Abrechnungen über Sonder- und Zusatzkredite sind den Stimmberechtigten in der Regel spätestens zwei Jahre nach Vollendung des Werks zu unterbreiten.
-
-<sup>2</sup> Wird der Kredit bei der Bewilligung in seiner Höhe definitiv und abschliessend festgelegt, ist keine Abrechnung vorzulegen.
-
-<sup>3</sup> Auf eine separate Rechnungsablage kann verzichtet werden, wenn die Abwicklung des Kredits in einem Rechnungsjahr erfolgt und sich die Kreditbeanspruchung aus der Rechnung der Gemeinde ergibt.
-
-##### § 98 Nichtgenehmigung der Abrechnung <a id="art-98"></a>
-
-<sup>1</sup> Wird die Abrechnung nicht genehmigt, legt der Gemeinderat eine bereinigte und vom Rechnungsprüfungsorgan geprüfte Abrechnung vor.
-
-<sup>2</sup> Wird die Genehmigung wiederum verweigert, unterbreitet der Gemeinderat die Abrechnung dem Regierungsrat zur Genehmigung.
+##### § 98 … <a id="art-98"></a>
 
 ## 7 Kantonale Aufsicht
 
@@ -973,14 +757,14 @@ beschliesst:
 <sup>1</sup> Die Gemeinde reicht der kantonalen Aufsichtsbehörde jährlich folgende Unterlagen ein:
 
 - a. …
-- b. Planungsunterlagen: Voranschlag, Jahresprogramm, Finanz- und Aufgabenplan,
+- b. Planungsunterlagen: Gemeindestrategie, Legislaturprogramm, Aufgaben- und Finanzplan sowie Budget,
 - c. Kontrollunterlagen: Rechnung samt Verhandlungsprotokoll und Jahresbericht, Berichte des Rechnungsprüfungsorgans mit den Revisionsunterlagen sowie Berichte der allfälligen Controlling-Kommission.
 
 #### § 102 Prüfungsumfang <a id="art-102"></a>
 
-<sup>1</sup> Die kantonale Aufsichtsbehörde prüft soweit erforderlich, ob die Organisation und die Führungsprozesse der Gemeinde mit den Bestimmungen dieses Gesetzes vereinbar sind und ob die Gemeinde die Mindestanforderungen für die rechtsstaatliche Steuerung erfüllt.
+<sup>1</sup> Die kantonale Aufsichtsbehörde prüft soweit erforderlich, ob die Organisation und die Führungsprozesse der Gemeinde mit den Bestimmungen dieses Gesetzes und denjenigen des FHGG vereinbar sind und ob die Gemeinde die Mindestanforderungen für die rechtsstaatliche Steuerung erfüllt.
 
-<sup>2</sup> Sie prüft jährlich, ob der Voranschlag und das Jahresprogramm, der Finanz- und Aufgabenplan sowie die Rechnung und der Jahresbericht mit dem übergeordneten Recht, insbesondere mit den Buchführungsvorschriften und den verlangten Finanzkennzahlen, vereinbar sind und ob die Gemeinde die Mindestanforderungen für eine gesunde Entwicklung des Finanzhaushalts erfüllt.
+<sup>2</sup> Sie prüft jährlich, ob das Budget und das Legislaturprogramm, der Aufgaben- und Finanzplan sowie der Jahresbericht mit dem übergeordneten Recht, insbesondere mit den Buchführungsvorschriften und den verlangten Finanzkennzahlen, vereinbar sind und ob die Gemeinde die Mindestanforderungen für eine gesunde Entwicklung des Finanzhaushalts erfüllt.
 
 <sup>3</sup> Der kantonalen Aufsichtsbehörde steht keine Prüfung der Zweckmässigkeit zu.
 
