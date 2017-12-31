@@ -4,7 +4,7 @@ nr: "III G/1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 short: "Verwaltungsrechtspflegegesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-G.1"
-version_date: "2014-09-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "1986-05-04"
 in_force_since: "2004-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Verwaltungsrechtspflegegesetz)
 
-Vom 04.05.1986 (Stand 01.09.2014)
+Vom 04.05.1986 (Stand 01.01.2018)
 
 Die Landsgemeinde,
 
@@ -1032,7 +1032,7 @@ beschliesst:
 
 ##### Art. 114 Zulässigkeit und Zuständigkeiten <a id="art-114"></a>
 
-<sup>1</sup> Wegen der Verletzung des Stimmrechts sowie wegen Unregelmässigkeiten bei der Vorbereitung und der Durchführung von Abstimmungen und Wahlen kann gegen Entscheide der Vorsteherschaften und Verwaltungsbehörden von Gemeinden und weiteren öffentlich-rechtlichen Körperschaften beim Regierungsrat Beschwerde erhoben werden.
+<sup>1</sup> Wegen der Verletzung des Stimmrechts, wegen Unregelmässigkeiten bei Abstimmungen und wegen Unregelmässigkeiten bei der Vorbereitung und Durchführung von Wahlen kann gegen Entscheide der Vorsteherschaften und Verwaltungsbehörden von Gemeinden und weiteren öffentlich-rechtlichen Körperschaften beim Regierungsrat Beschwerde erhoben werden.
 
 <sup>2</sup> Aus demselben Beschwerdegrund kann gegen Entscheide des Regierungsrates Beschwerde beim Verwaltungsgericht erhoben werden. Gegen Entscheide in eidgenössischen Wahlen und Abstimmungen ist aber nach den Artikeln 80 - 82 des Bundesgesetzes vom 17. Dezember 1976 über die politischen Rechte vor Bundesbehörden Beschwerde zu erheben.
 
