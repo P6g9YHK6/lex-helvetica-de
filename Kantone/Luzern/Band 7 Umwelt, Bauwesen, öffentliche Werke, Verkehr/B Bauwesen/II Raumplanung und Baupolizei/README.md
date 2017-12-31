@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [735](735%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 2004-04-01 | 2018-01-01 ([LU 2017-104](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2217/pdf_file)) |
-| [736](736%20Planungs-%20und%20Bauverordnung%20%28PBV%29.md) | Planungs- und Bauverordnung | PBV | 2004-07-01 | 2017-03-01 ([LU 2017-044](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2156/pdf_file)) |
+| [736](736%20Planungs-%20und%20Bauverordnung%20%28PBV%29.md) | Planungs- und Bauverordnung | PBV | 2004-07-01 | 2018-01-01 ([LU 2017-105](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2218/pdf_file)) |
 | [737](737%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%20%28IVHB%29.md) | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe | IVHB | 2014-01-01 | 2014-01-01 ([LU 2013-86](https://srl.lu.ch/api/de/change_documents/file_dictionaries/54/pdf_file)) |
 | [739](739%20Reklameverordnung.md) | Reklameverordnung |  | 2006-03-01 | 2016-01-01 ([LU 2015-99](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2036/pdf_file)) |
 | [736a](736a%20Beschluss%20%C3%BCber%20die%20gemeindeweise%20Inkraftsetzung%20von%20neuen%20Bestimmungen%20im%20Planungs-%20und%20Baurecht.md) | Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht |  | 2017-07-04 | 2017-11-21 ([LU 2017-103](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2216/pdf_file)) |
