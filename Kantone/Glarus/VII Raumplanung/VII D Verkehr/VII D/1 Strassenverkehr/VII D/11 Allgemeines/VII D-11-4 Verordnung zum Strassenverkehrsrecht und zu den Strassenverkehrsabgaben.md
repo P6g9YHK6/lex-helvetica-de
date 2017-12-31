@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII D/11/4"
 title: "Verordnung zum Strassenverkehrsrecht und zu den Strassenverkehrsabgaben"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-D.11.4"
-version_date: "2015-10-01"
+version_date: "2018-01-01"
 type: "Verordnung"
 adopted: "1985-12-16"
 in_force_since: "1994-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum Strassenverkehrsrecht und zu den Strassenverkehrsabgaben
 
-Vom 16.12.1985 (Stand 01.10.2015)
+Vom 16.12.1985 (Stand 01.01.2018)
 
 Der Regierungsrat,
 
@@ -28,6 +28,8 @@ beschliesst:
 ### Art. 1a Strassenverkehrs- und Schifffahrtsamt <a id="art-1a"></a>
 
 <sup>1</sup> Das Strassenverkehrs- und Schifffahrtsamt (Amt) ist die kantonale Strassenverkehrsbehörde.
+
+<sup>2</sup> Bei Ausnahmen für das Befahren von Waldstrassen bleiben die Zuständigkeiten gemäss Artikel 11 des Einführungsgesetzes zum Bundesgesetz über den Wald vorbehalten.
 
 ### Art. 1b Kantonspolizei als Ausnahmebewilligungsbehörde <a id="art-1b"></a>
 
