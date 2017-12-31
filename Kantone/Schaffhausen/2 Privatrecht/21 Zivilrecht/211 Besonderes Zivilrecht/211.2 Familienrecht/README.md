@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [211.221](211.221%20Kantonale%20Adoptionsverordnung.md) | Kantonale Adoptionsverordnung |  | 2003-01-01 | 2013-01-01 |
+| [211.221](211.221%20Kantonale%20Adoptionsverordnung.md) | Kantonale Adoptionsverordnung |  | 2003-01-01 | 2018-01-01 |
 | [211.222](211.222%20Verordnung%20%C3%BCber%20die%20Inkassohilfe%20und%20Bevorschussung%E2%80%A6%20%28Alimentenbevorschussungsverordnung%29.md) | Verordnung über die Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen für Kinder | Alimentenbevorschussungsverordnung | 2005-01-01 | 2017-01-01 |
 | [211.223](211.223%20Verordnung%20%C3%BCber%20die%20Zusammenarbeit%20in%20der%20Jugendpolitik%20und%20Jugendhilfe.md) | Verordnung über die Zusammenarbeit in der Jugendpolitik und Jugendhilfe |  | 2003-08-01 | 2018-01-01 |
 | [211.224](211.224%20Kantonale%20Pflegekinderverordnung.md) | Kantonale Pflegekinderverordnung | Kantonale Pflegekinderverordnung | 2003-01-01 | 2013-01-01 |
