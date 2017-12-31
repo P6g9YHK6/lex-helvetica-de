@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 239](https://img.shields.io/badge/Erlasse-239-A3261F)
+![Erlasse: 240](https://img.shields.io/badge/Erlasse-240-A3261F)
 
 ## Erlasse
 
@@ -233,6 +233,7 @@
 | [412.101.222.26](412.101.222.26%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20der%20Berufe%20im%20Berufsfeld%20Geb%C3%A4udeh%C3%BClle%E2%80%A6%20%28EFZ%29%20%282016%29.md) | Verordnung des SBFI vom 21. Oktober 2016 über die berufliche Grundbildung der Berufe im Berufsfeld Gebäudehülle mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2017-01-01 | 2017-01-01 ([AS 2016 3781](https://fedlex.data.admin.ch/eli/oc/2016/632)) |
 | [412.101.222.28](412.101.222.28%20Verordnung%20%C3%BCber%20die%20Aufhebung%20der%20Reglemente%20%C3%BCber%20die%20Lehrlingsausbildung%E2%80%A6.md) | Verordnung vom 12. Dezember 2016 über die Aufhebung der Reglemente über die Lehrlingsausbildung und die Mindestanforderungen der Lehrabschlussprüfung im Bogenmacher-Gewerbe |  | 2017-01-01 | 2017-01-01 ([AS 2016 5123](https://fedlex.data.admin.ch/eli/oc/2016/814)) |
 | [412.101.222.29](412.101.222.29%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 27. Juli 2016 über die berufliche Grundbildung Architekturmodellbauerin/Architekturmodellbauer mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2017-01-01 | 2017-01-01 ([AS 2016 4241](https://fedlex.data.admin.ch/eli/oc/2016/710)) |
+| [412.101.222.30](412.101.222.30%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung.%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 3. Oktober 2017 über die berufliche Grundbildung. Medizinproduktetechnologin/Medizinproduktetechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2018-01-01 | 2018-01-01 ([AS 2017 5891](https://fedlex.data.admin.ch/eli/oc/2017/643)) |
 | [412.101.241](412.101.241%20Verordnung%20des%20SBFI%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Allgemeinbildung%20in%20der%20beruflichen%E2%80%A6%20%282006%29.md) | Verordnung des SBFI vom 27. April 2006 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung |  | 2006-05-01 | 2014-03-04 ([AS 2014 557](https://fedlex.data.admin.ch/eli/oc/2014/115)) |
 | [412.101.61](412.101.61%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Mindestvorschriften%20f%C3%BCr%20h%C3%B6here%20Fachschulen%20%28MiVo-HF%29.md) | Verordnung des WBF vom 11. September 2017 über die Mindestvorschriften für höhere Fachschulen (MiVo-HF) | MiVo-HF | 2017-11-01 | 2017-11-01 ([AS 2017 5261](https://fedlex.data.admin.ch/eli/oc/2017/586)) |
 | [412.103.1](412.103.1%20Verordnung%20%C3%BCber%20die%20eidgen%C3%B6ssische%20Berufsmaturit%C3%A4t%20%28Berufsmaturit%C3%A4tsverordnung%2C%20BMV%29%20%282009%29.md) | Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) | BMV | 2009-08-01 | 2016-08-23 ([AS 2016 2965](https://fedlex.data.admin.ch/eli/oc/2016/497)) |
