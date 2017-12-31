@@ -17,7 +17,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [513.1](513.1%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20die%20Organisation%20der%20Armee%20%28Armeeorganisation%2C%20AO%29.md) | Verordnung der Bundesversammlung vom 4. Oktober 2002 über die Organisation der Armee (Armeeorganisation, AO) | AO | 2004-01-01 | 2010-01-01 ([AS 2009 6921](https://fedlex.data.admin.ch/eli/oc/2009/846)) |
+| [513.1](513.1%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20die%20Organisation%20der%20Armee%20%28Armeeorganisation%2C%20AO%29.md) | Verordnung der Bundesversammlung vom 18. März 2016 über die Organisation der Armee (Armeeorganisation, AO) | AO | 2018-01-01 | 2018-01-01 ([AS 2017 2303](https://fedlex.data.admin.ch/eli/oc/2017/217)) |
 | [513.11](513.11%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20Armee%20%28VOA%29.md) | Verordnung vom 26. November 2003 über die Organisation der Armee (VOA) | VOA | 2004-01-01 | 2015-01-01 ([AS 2013 4465](https://fedlex.data.admin.ch/eli/oc/2013/788)) |
 | [513.111](513.111%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Organisation%20der%20Armee%20%28VOA-VBS%29.md) | Verordnung des VBS vom 28. November 2003 über die Organisation der Armee (VOA-VBS) | VOA-VBS | 2004-01-01 | 2016-01-01 ([AS 2015 4915](https://fedlex.data.admin.ch/eli/oc/2015/803)) |
 | [513.12](513.12%20Verordnung%20%C3%BCber%20den%20Stab%20Bundesrat%20Nationale%20Alarmzentrale%20%28VSBN%29.md) | Verordnung vom 21. Mai 2008 über den Stab Bundesrat Nationale Alarmzentrale (VSBN) | VSBN | 2008-06-15 | 2016-07-01 ([AS 2016 2101](https://fedlex.data.admin.ch/eli/oc/2016/342)) |
