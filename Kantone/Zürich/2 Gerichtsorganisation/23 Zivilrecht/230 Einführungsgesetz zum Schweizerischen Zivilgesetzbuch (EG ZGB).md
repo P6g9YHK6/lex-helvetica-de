@@ -4,7 +4,7 @@ nr: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 short: "EG ZGB"
 link: "https://www.lexfind.ch/fe/de/tol/22160"
-version_date: "2016-04-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 in_force_since: "2005-06-01"
 source_format: "pdf"
@@ -48,7 +48,7 @@ Die Betreibungsbeamten führen die Protokolle für die Viehverpfändung (Art. 88
 
 #### § 27.[^n52] <a id="art-27"></a>
 
-Jeder Zivilstandskreis hat einen Zivilstandsbeamten und mindestens einen Stellvertreter, die vom Gemeinderat ernannt werden. Die vom Regierungsrat bezeichnete Direktion kann einem Zivilstandskreis bewilligen, mehrere Zivilstandsbeamte mit gegenseitiger Stellvertretung zu ernennen.
+Jeder Zivilstandskreis hat einen Zivilstandsbeamten und mindestens einen Stellvertreter, die vom Gemeindevorstand[^n78] ernannt werden. Die vom Regierungsrat bezeichnete Direktion kann einem Zivilstandskreis bewilligen, mehrere Zivilstandsbeamte mit gegenseitiger Stellvertretung zu ernennen.
 
 #### § 28.[^n50] <a id="art-28"></a>
 
@@ -64,7 +64,7 @@ Die Zivilstandsbeamten werden von den Gemeinden entschädigt.
 
 a. in fachlicher Hinsicht die vom Regierungsrat bezeichnete Direktion,
 
-b. in organisatorischer und personeller Hinsicht der Gemeinderat.
+b. in organisatorischer und personeller Hinsicht der Gemeindevorstand[^n78].
 
 <sup>2</sup> Die Direktion prüft die Amtstätigkeit der Zivilstandsämter regelmässig.
 
@@ -72,21 +72,21 @@ b. in organisatorischer und personeller Hinsicht der Gemeinderat.
 
 Der Regierungsrat erlässt zur Regelung des Zivilstandswesens die nötigen Ausführungsbestimmungen (Art. 49 Abs. 2 und 103 ZGB[^n20].
 
-### II. Gemeinderat
+### II. Gemeindevorstand[^n78]
 
 #### § 33.[^n52] <a id="art-33"></a>
 
-Der Präsident des Gemeinderates oder die durch Gemeindebeschluss bezeichnete Amtsstelle ist die zuständige Behörde für die Entgegennahme von Fundanzeigen und Genehmigung der Versteigerung gefundener Sachen (Art. 720 und 721 ZGB[^n20].
+Der Präsident des Gemeindevorstands[^n78] oder die durch Gemeindebeschluss bezeichnete Amtsstelle ist die zuständige Behörde für die Entgegennahme von Fundanzeigen und Genehmigung der Versteigerung gefundener Sachen (Art. 720 und 721 ZGB[^n20].
 
 #### § 34. <a id="art-34"></a>
 
-<sup>1</sup> Der Gemeinderat ist die zuständige Behörde:
+<sup>1</sup> Der Gemeindevorstand[^n78] ist die zuständige Behörde:
 
 1.[^n53] 2.[^n69] für die Aufsicht über Stiftungen, die nach ihrer Bestimmung der Gemeinde angehören (Art. 84 ZGB[^n20]; §§ 13 und 14 des Gesetzes über die BVG- und Stiftungsaufsicht (BVSG) vom 11. Juli 2011[^n14] gelten sinngemäss,
 
 3.[^n53]
 
-4.[^n53] 5. für die Anfechtung des Kindesverhältnisses (Art. 259 Abs. 2 Ziff. 3, Art. 260 a Abs. 1 und Art. 269a Abs. 1 ZGB[^n20],
+4.[^n53] 5. für die Anfechtung des Kindesverhältnisses (Art. 259 Abs. 2 Ziff. 3, Art. 260 a Abs. 1 und Art. 269 a Abs. 1 ZGB[^n20],
 
 6\. für Begehren von Amtes wegen um Verschollenerklärung (Art. 550 ZGB[^n20],
 
@@ -94,11 +94,11 @@ Der Präsident des Gemeinderates oder die durch Gemeindebeschluss bezeichnete Am
 
 8.[^n74]
 
-<sup>2</sup> Der Gemeinderat ist die zuständige Behörde, gegen welche sich im Falle von Art. 261 Abs. 2 a. E. ZGB[^n20] die Vaterschaftsklage zu richten hat.
+<sup>2</sup> Der Gemeindevorstand[^n78] ist die zuständige Behörde, gegen welche sich im Falle von Art. 261 Abs. 2 a. E. ZGB[^n20] die Vaterschaftsklage zu richten hat.
 
 #### § 35.[^n52] <a id="art-35"></a>
 
-Im Fall von § 34 Ziff. 5 ist sowohl der Gemeinderat des Wohnsitzes als auch der Gemeinderat des Heimatortes zuständig.
+Im Fall von § 34 Ziff. 5 ist sowohl der Gemeindevorstand[^n78] des Wohnsitzes als auch der Gemeindevorstand[^n78] des Heimatortes zuständig.
 
 #### § 36.[^n53] <a id="art-36"></a>
 
@@ -166,9 +166,7 @@ Die Oberstaatsanwaltschaft ist die zuständige Behörde: 1.[^n52] für Klagen au
 
 8\.
 
-<sup>2</sup> Die vom Regierungsrat bezeichnete Direktion ist zuständig: 9.[^n73] für die Aufsicht über die Kindes- und Erwachsenenschutzbehörde (KESB) gemäss Art. 441 ZGB[^n20],
-
-10.[^n53]
+<sup>2</sup> Die vom Regierungsrat bezeichnete Direktion ist zuständig: 9.[^n73] für die Aufsicht über die Kindes- und Erwachsenenschutzbehörde (KESB) gemäss Art. 441 ZGB[^n20], 10.[^n53]
 
 11.[^n38]
 
@@ -278,7 +276,7 @@ Die Zivilstandsämter melden die zusammen mit der Anerkennung abgegebene Erklär
 
 ##### § 71.[^n53] <a id="art-71"></a>
 
-§ 72.[^n53]
+§ 72.[^n53]
 
 §§ 73–75.[^n74]
 
@@ -671,9 +669,7 @@ b. für Forderungen der Gemeinde aus den im Interesse der Feuerpolizei getroffen
 
 c.[^n42] zugunsten des Staates oder der Gemeinden für Forderungen, die ihnen aus Hochwasserschutzmassnahmen und Konzessionen gegen einzelne Grundeigentümer erwachsen (Wasserwirtschaftsgesetz[^n12],
 
-d.
-
-e.[^n47] zugunsten der Gemeinden für die Grundsteuern (§ 208 Steuergesetz[^n9],
+d. e.[^n47] zugunsten der Gemeinden für die Grundsteuern (§ 208 Steuergesetz[^n9],
 
 f.[^n42] zugunsten des Staates, der Gemeinden und der Werkträger für Beiträge und Anschlussgebühren für öffentliche Unternehmungen und Erschliessungsanlagen, für Beiträge an die Kosten der Erstellung von Privatstrassen, für Ersatzabgaben aus der Befreiung von der Pflicht zur Erstellung von Fahrzeugabstellplätzen (§ 246 Planungs- und Baugesetz[^n10] und für Ersatzabgaben für Grundwasseranreicherungsanlagen (§ 71 Wasserwirtschaftsgesetz[^n12], g. zugunsten der öffentlichrechtlichen Genossenschaften und der vertraglich zusammengeschlossenen Grundeigentümer, welche gemeinschaftlich eine Verbesserungsmassnahme im Sinne der §§ 45 bis 140 des Landwirtschaftsgesetzes[^n17] durchführen oder ein geschaffenes Werk unterhalten oder betreiben, für die Ansprüche gegen die Beteiligten.
 
@@ -693,9 +689,7 @@ a und b.
 
 c. die Gemeinden für die Kosten des Vollzugs und der Ausführung von Quartierplänen sowie von Vollstreckungsmassnahmen, soweit sie Grundstücke betreffen,
 
-d. Staat, Gemeinden und andere Träger öffentlicher Werke für Gebühren aus der Inanspruchnahme öffentlichen Grundes.
-
-e.[^n41] der Staat für Staatsbeiträge an Investitionen, soweit nicht von Gesetzes wegen Pfandrechte gemäss § 194 lit. c und f bestehen und die Staatsbeiträge nicht Gemeinden oder Gemeindeverbindungen ausgerichtet werden.
+d. Staat, Gemeinden und andere Träger öffentlicher Werke für Gebühren aus der Inanspruchnahme öffentlichen Grundes. e.[^n41] der Staat für Staatsbeiträge an Investitionen, soweit nicht von Gesetzes wegen Pfandrechte gemäss § 194 lit. c und f bestehen und die Staatsbeiträge nicht Gemeinden oder Gemeindeverbindungen ausgerichtet werden.
 
 ##### § 198. <a id="art-198"></a>
 
@@ -713,7 +707,7 @@ Als übliche Zinstage gelten der erste Mai und der erste November (Art. 844 Abs.
 
 Die Kündbarkeit der Schuldbriefe kann nicht weiter beschränkt werden als so, dass der Schuldner nicht vor Ablauf von sechs Jahren, der Gläubiger nicht vor Ablauf von 24 Jahren auf die gesetzlich zulässige Zeit künden darf (Art. 844 Abs. 2 ZGB[^n20].
 
-#### F. Vorschriften über das Pfandleihgewerbe und die Kreditgeber und -vermittler[^n63]
+#### F.Vorschriften über das Pfandleihgewerbe und die Kreditgeber und -vermittler[^n63]
 
 ##### § 202. <a id="art-202"></a>
 
@@ -1277,3 +1271,5 @@ Sind in der Schirmlade einer Vormundschaftsbehörde Wertpapiere hinterlegt, die 
 [^n76]: Eingefügt durch G über das Meldewesen und die Einwohnerregister vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016.
 
 [^n77]: Eingefügt durch G vom 17. August 2015 (OS 71, 88; ABl 2014-10-31). In Kraft seit 1. April 2016.
+
+[^n78]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013- 04-19). In Kraft seit 1. Januar 2018.
