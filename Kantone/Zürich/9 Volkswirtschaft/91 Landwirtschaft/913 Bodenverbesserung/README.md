@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [913.11](913.11%20Kantonale%20Bodenverbesserungs-Verordnung.md) | Kantonale Bodenverbesserungs-Verordnung |  | 2003-08-01 | 2011-11-01 |
+| [913.11](913.11%20Kantonale%20Bodenverbesserungs-Verordnung.md) | Kantonale Bodenverbesserungs-Verordnung |  | 2003-08-01 | 2018-01-01 |
