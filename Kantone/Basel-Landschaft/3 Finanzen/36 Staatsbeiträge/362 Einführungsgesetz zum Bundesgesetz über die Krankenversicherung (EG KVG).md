@@ -4,7 +4,7 @@ nr: "362"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 short: "EG KVG"
 link: "https://bl.clex.ch/app/de/texts_of_law/362"
-version_date: "2015-03-16"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "1996-03-25"
 in_force_since: "2004-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EG KVG)
 
-Vom 25.03.1996 (Stand 16.03.2015)
+Vom 25.03.1996 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -218,7 +218,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 ### § 15a Finanzierung von Pflegeleistungen durch die Gemeinde <a id="art-15a"></a>
 
-<sup>1</sup> Bei Pflegeleistungen nach der Krankenversicherungsgesetzgebung, ausgenommen bei Leistungen der Akut- und Übergangspflege, übernimmt die Wohngemeinde die Differenz zwischen den anrechenbaren Kosten der Pflegeleistungen und dem Beitrag der obligatorischen Krankenversicherung abzüglich des Anteils der versicherten Person.
+<sup>1</sup> Bei Pflegeleistungen nach der Krankenversicherungsgesetzgebung, ausgenommen bei Leistungen der Akut- und Übergangspflege, übernimmt die Niederlassungsgemeinde die Differenz zwischen den anrechenbaren Kosten der Pflegeleistungen und dem Beitrag der obligatorischen Krankenversicherung abzüglich des Anteils der versicherten Person.
 
 <sup>2</sup> Die Beiträge der Gemeinde werden an den Leistungserbringer ausgerichtet und können pauschaliert werden.
 
@@ -228,9 +228,20 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>2</sup> Die Gemeinde finanziert die Pflegeleistungen von:
 
-- a. Spitex-Organisationen und Pflegefachpersonen, mit welchen die Gemeinde eine Leistungsvereinbarung abgeschlossen hat oder die im Einzelfall mit Einwilligung der Gemeinde beigezogen wurden;
+- a. Spitex-Organisationen mit Betriebsbewilligung und Pflegefachpersonen mit Bewilligung zur selbständigen Berufsausübung des Kantons;
+- a.<sup>bis</sup> Spitex-Organisationen und Pflegefachpersonen mit Bewilligung eines anderen Kantons, wenn sich die versicherte Person vorübergehend dort aufhält;
 - b. Pflegeheimen und Spitälern, die auf der Pflegeheimliste des Kantons aufgeführt sind;
 - c. anderen Pflegeheimen und Spitälern, jedoch höchstens mit demjenigen Betrag, den die Gemeinde bei einem Aufenthalt in einem Pflegeheim oder Spital, welches auf der Pflegeheimliste des Kantons aufgeführt ist, ausrichten würde.
+
+<sup>3</sup> Bei Personen, die in Heimen leben, welche über eine Anerkennung nach dem Behindertenhilfegesetz verfügen, werden die Beiträge nach § 15a durch den Kanton übernommen.
+
+### § 15b<sup>bis</sup> Pflegerischer Mehrbedarf <a id="art-15bbis"></a>
+
+<sup>1</sup> Übersteigt der Pflegebedarf einer Bewohnerin oder eines Bewohners eines Pflegeheims in medizinisch begründeten Einzelfällen denjenigen der höchsten Pflegestufe, wird der Mehrbedarf durch den Kanton abgegolten.
+
+<sup>2</sup> Der Pflegebedarf ist vorgängig durch die zuständige Direktion überprüfen zu lassen.
+
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
 
 ### § 15c Anrechenbare Normkosten der Pflegeleistungen <a id="art-15c"></a>
 
@@ -303,7 +314,7 @@ Fundstelle: GS 32.474
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/650)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3726)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -362,3 +373,9 @@ Fundstelle: GS 32.474
 | 23.10.2014 | 16.03.2015 | § 6 Abs. 2 | geändert | GS 2015.016 |
 | 23.10.2014 | 16.03.2015 | § 6 Abs. 3 | geändert | GS 2015.016 |
 | 23.10.2014 | 16.03.2015 | Anhang 1 | Inhalt geändert | GS 2015.016 |
+| 16.11.2017 | 01.01.2018 | § 15a Abs. 1 | geändert | GS 2018.005 |
+| 16.11.2017 | 01.01.2018 | § 15b Abs. 2, Bst. a. | geändert | GS 2018.005 |
+| 16.11.2017 | 01.01.2018 | § 15b Abs. 2, Bst. a.<sup>bis</sup> | eingefügt | GS 2018.005 |
+| 16.11.2017 | 01.01.2018 | § 15b Abs. 3 | eingefügt | GS 2018.005 |
+| 16.11.2017 | 01.01.2018 | § 15b<sup>bis</sup> | eingefügt | GS 2018.005 |
+| 16.11.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2018.005 |
