@@ -4,7 +4,7 @@ nr: "VI C/1/1"
 title: "Steuergesetz"
 short: "StG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-C.1.1"
-version_date: "2016-01-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "2000-05-07"
 in_force_since: "2005-01-01"
@@ -13,7 +13,9 @@ source_format: "lexwork"
 
 # Steuergesetz
 
-Vom 07.05.2000 (Stand 01.01.2016)
+(StG)
+
+Vom 07.05.2000 (Stand 01.01.2018)
 
 (Erlassen von der Landsgemeinde am 7. Mai 2000)
 
@@ -551,6 +553,10 @@ Vom 07.05.2000 (Stand 01.01.2016)
 
 <sup>2</sup> Mitarbeiterbeteiligungen nach den Artikeln 17b Absatz 3 und 17c sind bei Zuteilung ohne Steuerwert zu deklarieren.
 
+###### Art. 38b Bewertung von Beteiligungen an neu gegründeten Unternehmen von juristischen Personen <a id="art-38b"></a>
+
+<sup>1</sup> Für Beteiligungen an einem neu gegründeten Unternehmen einer juristischen Person mit Sitz oder mit tatsächlicher Verwaltung im Kanton, welches dem volkswirtschaftlichen Interesse des Kantons dient, kann der Regierungsrat auf Antrag der Inhaber der Beteiligungsrechte für die ersten zehn Geschäftsjahre einen reduzierten Verkehrswert festlegen. Gegen die Entscheide des Regierungsrates besteht kein kantonales Rechtsmittel.
+
 ###### Art. 39 Landwirtschaftliche Grundstücke <a id="art-39"></a>
 
 <sup>1</sup> Die unter den Geltungsbereich der Bundesgesetzgebung über das bäuerliche Bodenrecht fallenden Grundstücke, die überwiegend land- oder forstwirtschaftlich genutzt werden, werden zum Ertragswert berechnet.
@@ -846,6 +852,10 @@ Vom 07.05.2000 (Stand 01.01.2016)
 <sup>2</sup> Von den steuerbaren Erträgen der Vereine können die zu deren Erzielung erforderlichen Aufwendungen in vollem Umfang abgezogen werden, andere Aufwendungen nur insoweit, als sie die Mitgliederbeiträge übersteigen.
 
 <sup>3</sup> Die Anlagefonds unterliegen der Gewinnsteuer für den Ertrag aus direktem Grundbesitz.
+
+###### Art. 68a Gewinne von juristischen Personen mit ideellen Zwecken <a id="art-68a"></a>
+
+<sup>1</sup> Gewinne von juristischen Personen mit ideellen Zwecken werden nicht besteuert, sofern sie höchstens 20 000 Franken betragen und ausschliesslich und unwiderruflich diesen Zwecken gewidmet sind.
 
 ###### Art. 69 Verluste <a id="art-69"></a>
 
@@ -1469,6 +1479,8 @@ Vom 07.05.2000 (Stand 01.01.2016)
 <sup>1</sup> Wer mit dem Vollzug dieses Gesetzes betraut ist oder dazu beigezogen wird, muss über Tatsachen, die ihm in Ausübung seines Amtes bekannt werden, und über die Verhandlungen in den Behörden Stillschweigen bewahren und Dritten den Einblick in amtliche Akten verweigern.
 
 <sup>2</sup> Eine Auskunft, einschliesslich der Öffnung von Akten, ist zulässig, wenn hierfür eine ausdrückliche gesetzliche Grundlage im Recht des Bundes oder des Kantons gegeben ist. Fehlt eine solche Grundlage, ist eine Auskunft nur zulässig, soweit sie im öffentlichen Interesse geboten ist. Über entsprechende Begehren entscheidet das zuständige Departement. Der Entscheid des zuständigen Departements unterliegt der Beschwerde an das Verwaltungsgericht nach Artikel 166 dieses Gesetzes.
+
+<sup>2a</sup> Das zuständige Departement kann für bestimmte Auskünfte generelle Ermächtigungen erteilen, wenn die Auskunft über die Steuerdaten für die Erfüllung der öffentlichen Aufgabe notwendig ist, nicht auf andere Weise beschafft werden kann und keinen unverhältnismässigen Eingriff in die Rechte des Steuerpflichtigen darstellt. Es erlässt dazu eine Weisung.
 
 <sup>3</sup> Auf Verlangen der Gemeindevorsteherschaft sind jährlich für jede in ihrer Gemeinde steuerpflichtige natürliche und juristische Person die anfallenden Steuerbeträge und die ausstehenden Steuern bekannt zu geben.
 
@@ -2189,10 +2201,12 @@ wird ohne Rücksicht auf die Strafbarkeit des Steuerpflichtigen mit Busse bestra
 
 <sup>1</sup> Die Strafverfolgung verjährt:
 
-- 1. bei Verletzung von Verfahrenspflichten zwei Jahre und bei versuchter Steuerhinterziehung vier Jahre nach dem rechtskräftigen Abschluss des Verfahrens, in dem die Verfahrenspflichten verletzt oder die versuchte Steuerhinterziehung begangen wurden;
-- 2. bei vollendeter Steuerhinterziehung zehn Jahre nach dem Ablauf der Steuerperiode, für die der Steuerpflichtige nicht oder unvollständig eingeschätzt wurde oder der Steuerabzug an der Quelle nicht gesetzmässig erfolgte, oder zehn Jahre nach Ablauf des Kalenderjahrs, in dem eine unrechtmässige Rückerstattung oder ein ungerechtfertigter Erlass erwirkt wurde oder Vermögenswerte im Inventarverfahren verheimlicht oder beiseitegeschafft wurden.
+- 1. bei Verletzung von Verfahrenspflichten drei Jahre und bei versuchter Steuerhinterziehung sechs Jahre nach dem rechtskräftigen Abschluss des Verfahrens, in dem die Verfahrenspflichten verletzt oder die Steuern zu hinterziehen versucht wurden;
+- 2. bei vollendeter Steuerhinterziehung zehn Jahre nach Ablauf:
+  - a. der Steuerperiode, für welche die steuerpflichtige Person nicht oder unvollständig veranlagt wurde oder der Steuerabzug an der Quelle nicht gesetzmässig erfolgte;
+  - b. des Kalenderjahrs, in dem eine unrechtmässige Rückerstattung oder ein ungerechtfertigter Erlass erwirkt wurde oder Nachlasswerte im Inventarverfahren verheimlicht oder beiseitegeschafft wurden.
 
-<sup>2</sup> Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber dem Steuerpflichtigen oder gegenüber einer der in Artikel 213 dieses Gesetzes genannten Personen unterbrochen. Die Unterbrechung wirkt sowohl gegenüber dem Steuerpflichtigen wie gegenüber diesen andern Personen. Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen; sie kann aber insgesamt nicht um mehr als die Hälfte ihrer ursprünglichen Dauer verlängert werden.
+<sup>2</sup> Die Verjährung tritt nicht mehr ein, wenn die zuständige Behörde (Art. 219) vor Ablauf der Verjährungsfrist eine Verfügung erlassen hat.
 
 ### 3.2. Strafverfahren
 
@@ -2308,7 +2322,7 @@ wird ohne Rücksicht auf die Strafbarkeit des Steuerpflichtigen mit Busse bestra
 
 #### Art. 236 Steuerbetrug <a id="art-236"></a>
 
-<sup>1</sup> Wer zum Zweck der Steuerhinterziehung im Sinne der Artikel 211ff. dieses Gesetzes gefälschte, verfälschte oder inhaltlich unwahre Urkunden wie Geschäftsbücher, Bilanzen, Erfolgsrechnungen oder Lohnausweise und andere Bescheinigungen Dritter zur Täuschung gebraucht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
+<sup>1</sup> Wer zum Zweck der Steuerhinterziehung im Sinne der Artikel 211–216 gefälschte, verfälschte oder inhaltlich unwahre Urkunden wie Geschäftsbücher, Bilanzen, Erfolgsrechnungen oder Lohnausweise und andere Bescheinigungen Dritter zur Täuschung gebraucht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft. Eine bedingte Strafe kann mit Busse bis zu 10 000 Franken verbunden werden.
 
 <sup>2</sup> Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
 
@@ -2316,7 +2330,7 @@ wird ohne Rücksicht auf die Strafbarkeit des Steuerpflichtigen mit Busse bestra
 
 #### Art. 237 Veruntreuung von Quellensteuern <a id="art-237"></a>
 
-<sup>1</sup> Wer zum Steuerabzug an der Quelle verpflichtet ist und abgezogene Steuern zu seinem oder eines andern Nutzen verwendet, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
+<sup>1</sup> Wer zum Steuerabzug an der Quelle verpflichtet ist und abgezogene Steuern zu seinem oder eines andern Nutzen verwendet, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft. Eine bedingte Strafe kann mit Busse bis zu 10 000 Franken verbunden werden.
 
 <sup>2</sup> Werden Quellensteuern im Geschäftsbereich einer juristischen Person, eines Personenunternehmens, einer Körperschaft oder Anstalt des öffentlichen Rechts veruntreut, ist Absatz 1 auf die Personen anwendbar, die für sie gehandelt haben oder hätten handeln sollen.
 
@@ -2332,9 +2346,9 @@ wird ohne Rücksicht auf die Strafbarkeit des Steuerpflichtigen mit Busse bestra
 
 #### Art. 239 Verjährung der Strafverfolgung <a id="art-239"></a>
 
-<sup>1</sup> Die Strafverfolgung der Steuervergehen verjährt nach Ablauf von zehn Jahren, seitdem der Täter die letzte strafbare Tätigkeit ausgeführt hat.
+<sup>1</sup> Die Strafverfolgung der Steuervergehen verjährt 15 Jahre, nachdem der Täter die letzte strafbare Tätigkeit ausgeführt hat.
 
-<sup>2</sup> Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber dem Täter, dem Anstifter oder dem Gehilfen unterbrochen. Die Unterbrechung wirkt gegenüber allen Beteiligten. Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen; sie kann aber insgesamt nicht um mehr als fünf Jahre hinausgeschoben werden.
+<sup>2</sup> Die Verjährung tritt nicht mehr ein, wenn vor Ablauf der Verjährungsfrist ein erstinstanzliches Urteil ergangen ist.
 
 ## 4. Verteilung Grundstückgewinnsteuer, Erbschafts- und Schenkungssteuer
 
