@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [153.2](153.2%20Gesetz%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Gemeinden%20%28Geb%C3%BChrentarif%20f%C3%BCr%20die%20Gemeinden%29.md) | Gesetz über die Gebühren der Gemeinden | Gebührentarif für die Gemeinden | 2001-07-01 | 2013-01-01 |
+| [153.2](153.2%20Gesetz%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Gemeinden%20%28Geb%C3%BChrentarif%20f%C3%BCr%20die%20Gemeinden%29.md) | Gesetz über die Gebühren der Gemeinden | Gebührentarif für die Gemeinden | 2001-07-01 | 2018-01-01 |
