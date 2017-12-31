@@ -4,7 +4,7 @@ nr: "VIII A/1/1"
 title: "Gesetz über das Gesundheitswesen"
 short: "Gesundheitsgesetz, GesG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-A.1.1"
-version_date: "2017-01-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "2007-05-06"
 in_force_since: "1997-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gesundheitsgesetz, GesG)
 
-Vom 06.05.2007 (Stand 01.01.2017)
+Vom 06.05.2007 (Stand 01.01.2018)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -262,7 +262,7 @@ Vom 06.05.2007 (Stand 01.01.2017)
 
 #### Art. 25 Bewilligungspflicht <a id="art-25"></a>
 
-<sup>1</sup> Einer Berufsausübungsbewilligung des Departements bedarf, wer bei der selbstständigen Berufsausübung (Art. 30 Abs. 1):
+<sup>1</sup> Einer Bewilligung des Departements bedarf, wer bei privatwirtschaftlicher Berufsausübung in eigener fachlicher Verantwortung (Art. 29 Abs. 1):
 
 - a. den Titel eines medizinischen Berufes gemäss Artikel 26 verwendet;
 - b. medizinische Leistungen zu Lasten der Sozialversicherung erbringt;
@@ -273,13 +273,13 @@ Vom 06.05.2007 (Stand 01.01.2017)
 - g. Geburtshilfe ausübt;
 - h. übertragbare, die Allgemeinheit gefährdende Krankheiten feststellt oder behandelt.
 
-<sup>2</sup> Wer eine Tätigkeit gemäss Absatz 1 Buchstaben b-h in unselbstständigem Status (Art. 30 Abs. 2) ausübt, bedarf hierfür einer Bewilligung des Departementes, wenn:
+<sup>2</sup> Wer sonst ausserhalb einer Einrichtung gemäss Artikel 23 eine Tätigkeit gemäss Absatz 1 Buchstaben b–h ausübt, bedarf hierfür einer Bewilligung des Departementes, wenn:
 
-- a. die Ausübung des betreffenden Berufes einen Hochschulabschluss auf Lizentiats- oder Masterstufe voraussetzt;
-- b. die unselbstständige Tätigkeit länger als ein Jahr dauert und
-- c. die unselbstständige Tätigkeit nicht in einer Einrichtung gemäss Artikel 23 erfolgt.
+- a. die Ausübung des betreffenden Berufes einen Hochschulabschluss auf Lizentiats- oder Masterstufe voraussetzt und
+- b. die Tätigkeit länger als ein Jahr dauert.
+- c. …
 
-<sup>3</sup> Unselbstständige Tätigkeiten gemäss Absatz 2 von weniger als einem Jahr sind vorgängig der zuständigen kantonalen Verwaltungsbehörde zu melden.
+<sup>3</sup> Tätigkeiten gemäss Absatz 2 von bis zu einem Jahr sind vorgängig der zuständigen kantonalen Verwaltungsbehörde zu melden.
 
 #### Art. 26 Bewilligungspflichtige Gesundheitsberufe <a id="art-26"></a>
 
@@ -298,7 +298,8 @@ Vom 06.05.2007 (Stand 01.01.2017)
 - a. handlungsfähig ist;
 - b. einen guten Leumund hat;
 - c. nicht an einer körperlichen oder geistigen Krankheit leidet, die ihr die Berufsausübung verunmöglicht;
-- d. über eine geeignete Infrastruktur verfügt.
+- d. über eine geeignete Infrastruktur und
+- e. über ausreichende Kenntnisse der deutschen Sprache verfügt.
 
 <sup>2</sup> Die Bewilligung kann mit Bedingungen und Auflagen verbunden werden. Namentlich kann sie zeitlich, örtlich oder fachlich beschränkt werden.
 
@@ -314,19 +315,15 @@ Vom 06.05.2007 (Stand 01.01.2017)
 
 ### 5.2. Berufsausübung
 
-#### Art. 29 Persönliche Berufsausübung <a id="art-29"></a>
+#### Art. 29 Privatwirtschaftliche Berufsausübung in eigener fachlicher Verantwortung; Stellvertretung <a id="art-29"></a>
 
-<sup>1</sup> Der Inhaber der Bewilligung hat die bewilligte Tätigkeit persönlich und grundsätzlich unmittelbar am Patienten auszuüben. Er darf nur solche Tätigkeiten ausüben, für die er die Bewilligung erhalten hat.
+<sup>1</sup> Privatwirtschaftlich in eigener fachlicher Verantwortung übt den Beruf aus, wer einer privaten Erwerbstätigkeit nachgeht, ohne einer weisungsbefugten Aufsicht unterstellt zu sein.
 
-<sup>2</sup> Bei Abwesenheit, Krankheit, Unfall oder Tod ist vorübergehend eine Stellvertretung zulässig, sofern der Schutz der Patienten gewährleistet ist. Die Stellvertretung ist vorgängig der zuständigen kantonalen Verwaltungsbehörde zu melden.
+<sup>2</sup> Personen gemäss Absatz 1 haben die bewilligte Tätigkeit persönlich und grundsätzlich unmittelbar am Patienten auszuüben. Sie dürfen nur solche Tätigkeiten ausüben, für die sie die Bewilligung erhalten haben und nur jene Verrichtungen übertragen, zu deren Ausführung sie selbst berechtigt sind und die nicht ihre persönliche Berufsausübung erfordern.
 
-#### Art. 30 Selbstständige und unselbstständige Tätigkeit <a id="art-30"></a>
+<sup>3</sup> Bei Abwesenheit, Krankheit, Unfall oder Tod ist vorübergehend eine Stellvertretung zulässig, sofern der Schutz der Patienten gewährleistet ist. Die Stellvertretung ist vorgängig der zuständigen kantonalen Verwaltungsbehörde zu melden.
 
-<sup>1</sup> Selbstständig übt den Beruf aus, wer für Leistungen einer Praxis, einer Apotheke oder eines ähnlichen Betriebes Verantwortung trägt. Ausgenommen sind Einrichtungen gemäss Artikel 23.
-
-<sup>2</sup> Unselbstständig übt den Beruf aus, wer unter Aufsicht und Verantwortung einer Person gemäss Absatz 1 arbeitet. Die unselbstständig Tätigen müssen über eine ihrem Aufgabenkreis entsprechende fachliche Ausbildung verfügen.
-
-<sup>3</sup> Selbstständig Tätige dürfen nur Verrichtungen übertragen, zu deren Ausführung sie selbst berechtigt sind und die nicht ihre persönliche Berufsausübung erfordern.
+#### Art. 30 … <a id="art-30"></a>
 
 #### Art. 31 Pflichten im Allgemeinen <a id="art-31"></a>
 
