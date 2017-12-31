@@ -3,7 +3,7 @@ canton: "ZH"
 nr: "781"
 title: "Gesetz betreffend die Abtretung von Privatrechten"
 link: "https://www.lexfind.ch/fe/de/tol/22058"
-version_date: "2011-01-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 in_force_since: "1998-01-01"
 source_format: "pdf"
@@ -39,7 +39,7 @@ b. für Privatunternehmungen, welche im öffentlichen Interesse liegen, nach ein
 
 ### § 4. <a id="art-4"></a>
 
-Wo Gefahr im Verzug liegt, wie z. B. bei Feuerausbrüchen oder Wassersnot, kann die sofortige Abtretung von Privatrechten durch Beamte oder Beauftragte von Kantonal-, Bezirks- und Gemeindebehörden verfügt werden.
+Wo Gefahr im Verzug liegt, wie z.B. bei Feuerausbrüchen oder Wassersnot, kann die sofortige Abtretung von Privatrechten durch Beamte oder Beauftragte von Kantonal-, Bezirks- und Gemeindebehörden verfügt werden.
 
 ### § 5. <a id="art-5"></a>
 
@@ -117,7 +117,7 @@ Alle Bauten, welche infolge der Ausführung eines Unternehmens behufs Erhaltung 
 
 <sup>1</sup> Auf Verlangen einer öffentlichen Unternehmung können Eigentümer, deren Liegenschaft durch dieselbe in ungewöhnlicher Weise Nutzen erwächst, mit einem Beitrag an die Kosten des Unternehmens belegt werden, gleichviel ob sie Rechte abzutreten haben oder nicht. Dieser Beitrag darf im Falle eines eingetretenen Mehrwertes bis auf die Hälfte desselben und im Falle einer Befreiung von besonderen Lasten höchstens entsprechend dem halben Werte der letzteren angesetzt werden. Wo von einem Abtretungspflichtigen ein solcher Beitrag gefordert wird, ist derselbe mit der nach § 11 ausgemittelten Entschädigungssumme zu verrechnen.
 
-<sup>2</sup> Zugunsten von Privatunternehmungen (§ 3 lit. b) können solche Beiträge nicht gefordert werden.
+<sup>2</sup> Zugunsten von Privatunternehmungen (§ 3 lit. b) können solche Beiträge nicht gefordert werden.
 
 ### § 18. <a id="art-18"></a>
 
@@ -129,13 +129,13 @@ Wo es sich um Beiträge von grösserem Belange handelt, kann der Zahlungstermin,
 
 ### § 20. <a id="art-20"></a>
 
-Die Festsetzung der Beitragspflicht sowie die Bestimmung der Grösse und Verfallzeit der Beiträge geschieht durch die in den §§ 32ff. vorgesehenen Schätzungskommissionen beziehungsweise das Verwaltungsgericht.
+Die Festsetzung der Beitragspflicht sowie die Bestimmung der Grösse und Verfallzeit der Beiträge geschieht durch die in den §§ 32 ff. vorgesehenen Schätzungskommissionen beziehungsweise das Verwaltungsgericht.
 
 ## V. Administrativverfahren
 
 ### § 21. <a id="art-21"></a>
 
-<sup>1</sup> Wird für ein öffentliches oder Privatunternehmen (§ 3 lit. a und b) das Recht der Expropriation verlangt, so ist das Gesuch hiefür, begleitet von einem Plane des Projektes, dem Regierungsrat einzureichen.
+<sup>1</sup> Wird für ein öffentliches oder Privatunternehmen (§ 3 lit. a und b) das Recht der Expropriation verlangt, so ist das Gesuch hiefür, begleitet von einem Plane des Projektes, dem Regierungsrat einzureichen.
 
 <sup>2</sup> Der Regierungsrat prüft das Gesuch in bezug auf die öffentlichen Interessen sowie mit Rücksicht auf die Bestimmung des § 10.
 
@@ -153,23 +153,29 @@ Die Festsetzung der Beitragspflicht sowie die Bestimmung der Grösse und Verfall
 
 ### § 23. <a id="art-23"></a>
 
-Der Gemeinderat hat sofort nach Empfang dieses Planes in üblicher Weise öffentlich bekannt zu machen, dass derselbe während 20 Tagen, vom Tage der Bekanntmachung an gerechnet, zu jedermanns Einsicht bereit liege. Gleichzeitig gibt er den betreffenden Grundeigentümern von dem Umfang der an sie gestellten Ansprüche Kenntnis unter Ansetzung einer Frist von 20 Tagen, binnen welcher sie diesfällige Einsprachen sowie ihre Entschädigungsforderungen und andere Rechtsansprüche bei der Gemeinderatskanzlei schriftlich anzumelden haben. Unterlässt ein Grundeigentümer diese Anmeldung, so wird angenommen, er sei mit der ihm zugemuteten Abtretung beziehungsweise der gestellten Beitragsforderung einverstanden und anerkenne mit Bezug auf seine eigenen Ansprüche zum voraus die Richtigkeit des Entscheides der Schätzungskommission.
+Der Gemeindevorstand[^art_23-1] hat sofort nach Empfang dieses Planes in üblicher Weise öffentlich bekannt zu machen, dass derselbe während 20 Tagen, vom Tage der Bekanntmachung an gerechnet, zu jedermanns Einsicht bereit liege. Gleichzeitig gibt er den betreffenden Grundeigentümern von dem Umfang der an sie gestellten Ansprüche Kenntnis unter Ansetzung einer Frist von 20 Tagen, binnen welcher sie diesfällige Einsprachen sowie ihre Entschädigungsforderungen und andere Rechtsansprüche bei der Gemeinderatskanzlei schriftlich anzumelden haben. Unterlässt ein Grundeigentümer diese Anmeldung, so wird angenommen, er sei mit der ihm zugemuteten Abtretung beziehungsweise der gestellten Beitragsforderung einverstanden und anerkenne mit Bezug auf seine eigenen Ansprüche zum voraus die Richtigkeit des Entscheides der Schätzungskommission.
+
+[^art_23-1]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013- 04-19). In Kraft seit 1. Januar 2018.
 
 ### § 24. <a id="art-24"></a>
 
 <sup>1</sup> Glaubt ein Abtretungspflichtiger, dass ohne wesentliche Änderung des Projektes und ohne Nachteil für dasselbe die Abtretung ganz oder teilweise vermieden werden könne, so ist er auch innerhalb der Frist des § 23 befugt, eine Abänderung zu beantragen.
 
-<sup>2</sup> Werden durch eine solche Abänderung die Rechte anderer Abtretungspflichtiger oder dritter Personen betroffen, so hat der Gemeinderat diesen hievon Kenntnis zu geben und sie aufzufordern, ihre allfälligen Einsprachen sowie ihre Rechtsansprüche und Forderungen für den Fall eintretender Abänderung innerhalb bestimmter Frist anzumelden.
+<sup>2</sup> Werden durch eine solche Abänderung die Rechte anderer Abtretungspflichtiger oder dritter Personen betroffen, so hat der Gemeindevorstand[^art_24-1] diesen hievon Kenntnis zu geben und sie aufzufordern, ihre allfälligen Einsprachen sowie ihre Rechtsansprüche und Forderungen für den Fall eintretender Abänderung innerhalb bestimmter Frist anzumelden.
+
+[^art_24-1]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013- 04-19). In Kraft seit 1. Januar 2018.
 
 ### § 25. <a id="art-25"></a>
 
-Dem Gemeinderat liegt ob, nach Ablauf der in den §§ 23 und 24 vorgeschriebenen Frist ungesäumt die erhobenen Einsprachen und gestellten Forderungen dem Exproprianten in Abschrift mitzuteilen.
+Dem Gemeindevorstand[^art_25-1] liegt ob, nach Ablauf der in den §§ 23 und 24 vorgeschriebenen Frist ungesäumt die erhobenen Einsprachen und gestellten Forderungen dem Exproprianten in Abschrift mitzuteilen.
+
+[^art_25-1]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013- 04-19). In Kraft seit 1. Januar 2018.
 
 ### § 26. <a id="art-26"></a>
 
 <sup>1</sup> Vom Tage der öffentlichen Bekanntmachung des Bauplanes an (§ 23) dürfen, Notfälle vorbehalten, ohne Einwilligung der Unternehmung an der äussern Beschaffenheit des Abtretungsgegenstandes keine wesentlichen, mit Beziehung auf die rechtlichen Verhältnisse desselben aber gar keine Veränderungen vorgenommen werden. Diesfällige Streitigkeiten entscheidet der Bezirksgerichtspräsident im summarischen Verfahren nach freiem Ermessen.
 
-<sup>2</sup> Der Expropriant hat für den aus dieser Einschränkung des freien Verfügungsrechtes hervorgegangenen Schaden Ersatz zu leisten. Die Ausmittlung des Schadens erfolgt nach Massgabe der §§ 32ff.
+<sup>2</sup> Der Expropriant hat für den aus dieser Einschränkung des freien Verfügungsrechtes hervorgegangenen Schaden Ersatz zu leisten. Die Ausmittlung des Schadens erfolgt nach Massgabe der §§ 32 ff.
 
 <sup>3</sup> Nach Ablauf zweier Jahre vom Tage der öffentlichen Bekanntmachung an ist der Abtretungspflichtige nicht mehr an diese Einschränkung gebunden.
 
