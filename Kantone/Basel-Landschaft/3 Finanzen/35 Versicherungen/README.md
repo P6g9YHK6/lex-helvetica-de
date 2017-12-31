@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [350](350%20Geb%C3%A4udeversicherungsgesetz%20Basel-Landschaft%20%28GVG%20BL%29.md) | Gebäudeversicherungsgesetz Basel-Landschaft | GVG BL | 2003-01-01 | 2011-01-01 |
-| [350.11](350.11%20Verordnung%20zum%20Geb%C3%A4udeversicherungsgesetz%20Basel-Landschaft%20%28GVV%20BL%29.md) | Verordnung zum Gebäudeversicherungsgesetz Basel-Landschaft | GVV BL | 2002-01-01 | 2011-04-01 |
+| [350.11](350.11%20Verordnung%20zum%20Geb%C3%A4udeversicherungsgesetz%20Basel-Landschaft%20%28GVV%20BL%29.md) | Verordnung zum Gebäudeversicherungsgesetz Basel-Landschaft | GVV BL | 2002-01-01 | 2018-01-01 ([BL 2017.045](https://bl.clex.ch/api/de/change_documents/file_dictionaries/377/pdf_file)) |
 | [350.111](350.111%20Reglement%20%C3%BCber%20die%20obligatorische%20Versicherung%20der%20Geb%C3%A4ude%20%28Geb%C3%A4udeversicherungsreglement%2C%20GebVR%29.md) | Reglement über die obligatorische Versicherung der Gebäude | Gebäudeversicherungsreglement, GebVR | 2002-01-01 | 2011-01-01 |
 | [350.112](350.112%20Reglement%20%C3%BCber%20die%20obligatorische%20Versicherung%E2%80%A6%20%28Grundst%C3%BCckversicherungsreglement%2C%20GstVR%29.md) | Reglement über die obligatorische Versicherung der Grundstücke | Grundstückversicherungsreglement, GstVR | 1999-01-01 | 2011-01-01 |
 | [350.113](350.113%20Reglement%20%C3%BCber%20die%20freiwilligen%20Zusatzversicherungen%20%28Zusatzversicherungsreglement%2C%20ZVR%29.md) | Reglement über die freiwilligen Zusatzversicherungen | Zusatzversicherungsreglement, ZVR | 1989-01-01 | 2011-01-01 |
