@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 132](https://img.shields.io/badge/Erlasse-132-A3261F)
+![Erlasse: 133](https://img.shields.io/badge/Erlasse-133-A3261F)
 
 ## Erlasse
 
@@ -139,4 +139,5 @@
 | [790.526](790.526%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABHomberg%C2%BB%2C%20L%C3%A4ufelfingen%20und%20Buckten.md) | Verordnung über das Naturschutzgebiet «Homberg», Läufelfingen und Buckten |  | 2015-03-01 | 2015-03-01 ([BL 2015.008](https://bl.clex.ch/api/de/change_documents/file_dictionaries/149/pdf_file)) |
 | [790.527](790.527%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABHelfenbergr%C3%BCttenen%C2%BB%2C%20Langenbruck.md) | Verordnung über das Naturschutzgebiet «Helfenbergrüttenen», Langenbruck |  | 2016-10-01 | 2016-10-01 ([BL 2016.039](https://bl.clex.ch/api/de/change_documents/file_dictionaries/282/pdf_file)) |
 | [790.528](790.528%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSchafmatt%C2%BB%2C%20Oltingen.md) | Verordnung über das Naturschutzgebiet «Schafmatt», Oltingen |  | 2017-10-01 | 2017-10-01 ([BL 2017.050](https://bl.clex.ch/api/de/change_documents/file_dictionaries/383/pdf_file)) |
+| [790.529](790.529%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBl%C3%BCemlisalp%C2%BB%2C%20Waldenburg.md) | Verordnung über das Naturschutzgebiet «Blüemlisalp», Waldenburg |  | 2018-01-01 | 2018-01-01 ([BL 2017.073](https://bl.clex.ch/api/de/change_documents/file_dictionaries/407/pdf_file)) |
 | [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 1995-11-01 ([BL 2025.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1221/pdf_file)) |
