@@ -4,7 +4,7 @@ nr: "331"
 title: "Gesetz über die Staats- und Gemeindesteuern"
 short: "Steuergesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/331"
-version_date: "2017-01-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "1974-02-07"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Steuergesetz)
 
-Vom 07.02.1974 (Stand 01.01.2017)
+Vom 07.02.1974 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:[^preamble-1]
 
@@ -273,7 +273,9 @@ Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:[^preamble-1]
 
 #### § 19<sup>bis</sup> IXa. Kantonaler Einkommenssteuerfuss <a id="art-19bis"></a>
 
-<sup>1</sup> Aufgrund des beschlossenen Voranschlags legt der Landrat jährlich nach Massgabe des Finanzhaushaltsgesetzes durch Dekret den kantonalen Einkommenssteuerfuss in Prozenten der normalen Staatssteuer vom Einkommen der natürlichen Personen für das folgende Steuerjahr fest.
+<sup>1</sup> Aufgrund des Aufgaben- und Finanzplans legt der Landrat jährlich durch Dekret den kantonalen Einkommenssteuerfuss in Prozenten der normalen Staatssteuer vom Einkommen der natürlichen Personen für das folgende Steuerjahr fest, jedoch höchstens bei 105% und mindestens bei 95%.
+
+<sup>2</sup> Eine andere Festlegung als bei 100% untersteht dem fakultativen Referendum.
 
 #### § 20 X. Berücksichtigung der Geldwertveränderung – 1. Bei der Einkommenssteuer <a id="art-20"></a>
 
@@ -419,28 +421,30 @@ Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:[^preamble-1]
 
 <sup>4</sup> Der Korrekturfaktor für Stockwerkeigentumswohnungen im Sinne von Art. 712a ff. ZGB beträgt einheitlich 0,9.
 
-<sup>5</sup> Bis zu einem steuerlichen Brandlagerwert von CHF 20'000 beträgt der Eigenmietwert 64,53%. Für jeden um CHF 100 höheren steuerlichen Brandlagerwert reduziert sich dieser Satz gemäss nachstehender Tabelle.
+<sup>5</sup> Bis zu einem steuerlichen Brandlagerwert von CHF 20'000 beträgt der Eigenmietwert 63,23 %. Für jeden um CHF 100 höheren steuerlichen Brandlagerwert reduziert sich dieser Satz gemäss nachstehender Tabelle.
 
 | von CHF | bis CHF | um je % | auf % |
 |---|---|---|---|
-| 20'001 | 26'000 | 0,192925% | 52,95% |
-| 26'001 | 35'000 | 0,085723% | 45,23% |
-| 35'001 | 46'000 | 0,067129% | 37,85% |
-| 46'001 | 61'000 | 0,040658% | 31,75% |
-| 61'001 | 78'000 | 0,017280% | 28,81% |
-| 78'001 | 99'000 | 0,012379% | 26,21% |
-| 99'001 | 122'000 | 0,007457% | 24,49% |
-| 122'001 | 203'000 | 0,002375% | 22,57% |
-| 203'001 | 290'000 | 0,001960% | 20,86% |
-| 290'001 | 435'000 | 0,001701% | 18,39% |
+| 20'001 | 26'000 | 0,192963 % | 51,65 % |
+| 26'001 | 35'000 | 0,085751 % | 43,93 % |
+| 35'001 | 46'000 | 0,067110 % | 36,55 % |
+| 46'001 | 61'000 | 0,040663 % | 30,45 % |
+| 61'001 | 78'000 | 0,017287 % | 27,51 % |
+| 78'001 | 99'000 | 0,012380 % | 24,91 % |
+| 99'001 | 122'000 | 0,007468 % | 23,19 % |
+| 122'001 | 203'000 | 0,002373 % | 21,27 % |
+| 203'001 | 290'000 | 0,001963 % | 19,56 % |
+| 290'001 | 435'000 | 0,001702 % | 17,09 % |
 
-<sup>6</sup> Der gemäss vorstehender Tabelle ermittelte Eigenmietwert beträgt in jedem Fall mindestens 60% des marktüblichen Mietwertes; liegt dieser im Einzelfall nachweislich unter 60%, so wird er von Amtes wegen auf 60% erhöht.
+<sup>6</sup> Der gemäss vorstehender Tabelle ermittelte Eigenmietwert umfasst einen Bereich zwischen mindestens 60 % und maximal 65 % des marktüblichen Mietwertes. Liegt dieser aber im Einzelfall trotzdem nachweislich unter 60 %, so wird er von Amtes wegen auf 60 % erhöht. Das entsprechende Verfahren regelt der Regierungsrat in einer Verordnung. Diese umschreibt den Begriff des marktüblichen Mietwertes.
 
-<sup>7</sup> Kann der Steuerpflichtige nachweisen, dass der Eigenmietwert des von ihm selbst genutzten Wohneigentums mehr als 60% des marktüblichen Mietwertes beträgt, so beträgt der Eigenmietwert 60% des marktüblichen Mietwertes.
+<sup>7</sup> Kann der Steuerpflichtige nachweisen, dass der Eigenmietwert des von ihm selbst genutzten Wohneigentums mehr als 60 % des marktüblichen Mietwertes beträgt, so beträgt der Eigenmietwert 60 % des marktüblichen Mietwertes. Das Nähere regelt der Regierungsrat in einer Verordnung. Diese umschreibt insbesondere auch sachgerechte und für den Steuerpflichtigen praktikable Kriterien für den von diesem zu erbringenden Nachweis.
 
-<sup>8</sup> Der Regierungsrat überprüft nach Ablauf von 6 Jahren anhand einer repräsentativen Erhebung, ob auf Grund veränderter Marktverhältnisse eine Anpassung der Korrekturfaktoren und der in Absatz 5 aufgeführten Umrechnungssätze vorgenommen werden muss. Die erstmalige Überprüfung erfolgt im Kalenderjahr 2013.
+<sup>8</sup> Der Regierungsrat überprüft nach Ablauf von 6 Jahren anhand einer repräsentativen Erhebung, ob aufgrund veränderter Marktverhältnisse eine Anpassung der Korrekturfaktoren und der in Abs. 5 aufgeführten Umrechnungssätze vorgenommen werden muss. Die nächste Überprüfung erfolgt im Kalenderjahr 2024.
 
 <sup>9</sup> Einer erheblichen raummässigen Unternutzung des selbst genutzten Wohneigentums ist bei der behördlichen Festlegung des Eigenmietwertes auf Antrag Rechnung zu tragen. Das Nähere regelt der Regierungsrat.
+
+<sup>10</sup> Die kantonale Steuerverwaltung stellt den betroffenen Steuerpflichtigen jedes Jahr ein Informationsschreiben mit den jeweils aktuellen Angaben zu den individuellen Liegenschaftswerten zu. Aus diesem müssen der steuerliche Brandlagerwert und diejenigen weiteren Zahlen betreffend die Liegenschaft hervorgehen, welche die betroffenen Steuerpflichtigen für die Einreichung ihrer Steuererklärungen benötigen. Der Versand dieser Dokumente hat auch dann jährlich zu erfolgen, wenn sich keine Änderungen gegenüber dem Vorjahr ergeben haben.
 
 [^art_27ter-1]: GS 27.690, SGS [350](https://bl.clex.ch/data/350/de)
 
@@ -489,7 +493,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:[^preamble-1]
 - n. die Krankheits- und Unfallkosten des Steuerpflichtigen und der von ihm unterhaltenen Personen, soweit der Steuerpflichtige die Kosten selber trägt;
 - o. die Einsatzkosten im Umfang von 5% der einzelnen Gewinne aus einer Lotterie oder einer lotterieähnlichen Veranstaltung, jedoch höchstens CHF 5'000.
 
-<sup>2</sup> Bei Liegenschaften im Privatvermögen können die Unterhaltskosten, die Kosten der Instandstellung von neu erworbenen Liegenschaften, die Versicherungsprämien und die Kosten der Verwaltung durch Dritte abgezogen werden. Der Steuerpflichtige kann für solche Liegenschaften für jede Steuerperiode anstelle der tatsächlichen Kosten und Prämien einen Pauschalabzug geltend machen. Der Pauschalabzug beträgt bei über 10-jährigen Gebäuden 24% und bei bis zu 10-jährigen Gebäuden 12% des Eigenmietwertes für selbst genutzte Liegenschaften oder des Bruttomietertrages. Das Nähere regelt die Verordnung.
+<sup>2</sup> Bei Liegenschaften im Privatvermögen können die Unterhaltskosten, die Kosten der Instandstellung von neu erworbenen Liegenschaften, die Versicherungsprämien und die Kosten der Verwaltung durch Dritte abgezogen werden. Der Steuerpflichtige kann für solche Liegenschaften für jede Steuerperiode anstelle der tatsächlichen Kosten und Prämien einen Pauschalabzug geltend machen. Der Pauschalabzug beträgt bei über 10-jährigen Gebäuden 25 % und bei bis zu 10-jährigen Gebäuden 20 % des Eigenmietwertes für selbst genutzte Liegenschaften oder des Bruttomietertrages. Das Nähere regelt der Regierungsrat.
 
 <sup>2<sup>bis</sup></sup> Bei Liegenschaften des Privatvermögens werden Investitionen, die dem Energiesparen und dem Umweltschutz dienen, den Unterhaltskosten gemäss Absatz 2 gleichgestellt und können zusätzlich abgezogen werden, soweit sie auch bei der direkten Bundessteuer als abzugsfähig erklärt werden. Abziehbar sind ausserdem nicht durch Subventionen gedeckte Kosten denkmalpflegerischer Arbeiten, welche der Steuerpflichtige aufgrund gesetzlicher Vorschriften im Einvernehmen mit den Behörden oder auf deren Anordnung hin vorgenommen hat.
 
@@ -1090,7 +1094,7 @@ Je nach Höhe des satzbestimmenden Einkommens wird der Steuerbetrag für das Ste
 
 <sup>3</sup> Vorbehalten bleibt § 77 Absatz 3.
 
-<sup>4</sup> Bei Veräusserung eines ausserhalb des Kantons Basel-Landschaft gelegenen Ersatzobjektes innert 20 Jahren seit der Ersatzbeschaffung wird der gemäss § 73 Buchstabe h, i oder k aufgeschobene Grundstückgewinn nachbesteuert. Die Verjährungsfrist zur Einleitung der Besteuerung im Sinne von § 147 Absatz 1 beginnt mit der Kenntnisnahme der Veräusserung durch die Steuerbehörden zu laufen.
+<sup>4</sup> …
 
 <sup>5</sup> Die Ersatzbeschaffung unterbricht die Besitzdauer nicht.
 
@@ -2252,7 +2256,7 @@ Fundstelle: GS 25.427
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3290)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/5360)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -2743,3 +2747,34 @@ Fundstelle: GS 25.427
 | 12.01.2017 | 01.01.2016 | § 27<sup>ter</sup> Abs. 5, Tabelle, "290'001" / "" | geändert | GS 2017.022 |
 | 12.01.2017 | 01.01.2016 | § 27<sup>ter</sup> Abs. 5, Tabelle, "290'001" / "" | geändert | GS 2017.022 |
 | 12.01.2017 | 01.01.2016 | Anhang 1 | Inhalt geändert | GS 2017.022 |
+| 01.06.2017 | 01.01.2018 | § 19<sup>bis</sup> Abs. 1 | geändert | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 19<sup>bis</sup> Abs. 2 | eingefügt | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.063 |
+| 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 5 | geändert | GS 2018.087 |
+| 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 5, Tabelle, "20'001" / "um je %" | geändert | GS 2018.087 |
+| 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 5, Tabelle, "20'001" / "auf %" | geändert | GS 2018.087 |
+| 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 5, Tabelle, "26'001" / "" | geändert | GS 2018.087 |
+| 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 5, Tabelle, "26'001" / "" | geändert | GS 2018.087 |
+| 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 5, Tabelle, "35'001" / "" | geändert | GS 2018.087 |
+| 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 5, Tabelle, "35'001" / "" | geändert | GS 2018.087 |
+| 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 5, Tabelle, "46'001" / "" | geändert | GS 2018.087 |
+| 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 5, Tabelle, "46'001" / "" | geändert | GS 2018.087 |
+| 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 5, Tabelle, "61'001" / "" | geändert | GS 2018.087 |
+| 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 5, Tabelle, "61'001" / "" | geändert | GS 2018.087 |
+| 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 5, Tabelle, "78'001" / "" | geändert | GS 2018.087 |
+| 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 5, Tabelle, "78'001" / "" | geändert | GS 2018.087 |
+| 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 5, Tabelle, "99'001" / "" | geändert | GS 2018.087 |
+| 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 5, Tabelle, "99'001" / "" | geändert | GS 2018.087 |
+| 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 5, Tabelle, "122'001" / "" | geändert | GS 2018.087 |
+| 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 5, Tabelle, "122'001" / "" | geändert | GS 2018.087 |
+| 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 5, Tabelle, "203'001" / "" | geändert | GS 2018.087 |
+| 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 5, Tabelle, "203'001" / "" | geändert | GS 2018.087 |
+| 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 5, Tabelle, "290'001" / "" | geändert | GS 2018.087 |
+| 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 5, Tabelle, "290'001" / "" | geändert | GS 2018.087 |
+| 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 6 | geändert | GS 2018.087 |
+| 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 7 | geändert | GS 2018.087 |
+| 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 8 | geändert | GS 2018.087 |
+| 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 10 | eingefügt | GS 2018.087 |
+| 28.06.2018 | 01.01.2018 | § 29 Abs. 2 | geändert | GS 2018.087 |
+| 28.06.2018 | 01.01.2018 | § 75 Abs. 4 | aufgehoben | GS 2018.087 |
+| 28.06.2018 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2018.087 |
