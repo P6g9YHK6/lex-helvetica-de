@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VI E/331/3"
 title: "Ausführungsbestimmungen über die Fischerei im Linthkanal"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.331.3"
-version_date: "2011-01-01"
+version_date: "2018-01-01"
 type: "Interkantonale Vereinbarung"
 adopted: "2010-06-14"
 in_force_since: "1995-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Ausführungsbestimmungen über die Fischerei im Linthkanal
 
-Vom 14.06.2010 (Stand 01.01.2011)
+Vom 14.06.2010 (Stand 01.01.2018)
 
 Die Fischereikommission für den Zürichsee, Linthkanal und Walensee,
 
@@ -90,7 +90,7 @@ beschliesst:
 <sup>1</sup> Es gelten folgende Schonzeiten:
 
 - a. Forelle: 1. Oktober bis 31. Januar;
-- b. Äsche: 1. Februar bis 31. Mai;
+- b. Äsche: 1. Januar bis 31. Mai;
 - c. Felchen: 1. Dezember bis 31. Januar.
 
 ### Art. 9 Schonmasse <a id="art-9"></a>
@@ -98,7 +98,7 @@ beschliesst:
 <sup>1</sup> Die gefangenen Fische müssen von der Kopfspitze bis zum Ende der natürlich ausgebreiteten Schwanzflosse folgende Mindestmasse aufweisen:
 
 - a. Forelle: 32 cm;
-- b. Äsche: 32 cm;
+- b. Äsche: 35 cm;
 - c. Felchen: 25 cm.
 
 ### Art. 10 Fangzeiten <a id="art-10"></a>
