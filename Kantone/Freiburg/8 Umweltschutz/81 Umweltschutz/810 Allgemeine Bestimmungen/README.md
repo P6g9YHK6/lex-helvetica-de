@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [810.13](810.13%20Chemikalienverordnung%20%28KChemV%29.md) | Chemikalienverordnung | KChemV | 1990-05-01 | 2013-01-01 ([FR 2012_115](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3575/pdf_file)) |
+| [810.13](810.13%20Chemikalienverordnung%20%28KChemV%29.md) | Chemikalienverordnung | KChemV | 1990-05-01 | 2018-01-01 ([FR 2017_093](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5013/pdf_file)) |
 | [810.14](810.14%20Ausf%C3%BChrungsbeschluss%20zur%20St%C3%B6rfallverordnung%20des%20Bundes.md) | Ausführungsbeschluss zur Störfallverordnung des Bundes |  | 1996-07-01 | 2013-01-01 ([FR 2012_115](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3575/pdf_file)) |
 | [810.15](810.15%20Verordnung%20%C3%BCber%20die%20Umweltvertr%C3%A4glichkeitspr%C3%BCfungen%20und%20die%20massgeblichen%20Verfahren%20%28UVPVV%29.md) | Verordnung über die Umweltverträglichkeitsprüfungen und die massgeblichen Verfahren | UVPVV | 2002-07-01 | 2010-01-01 ([FR 2009_133](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/681/pdf_file)) |
 | [810.16](810.16%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Amtes%20f%C3%BCr%20Umwelt.md) | Verordnung über die Gebühren des Amtes für Umwelt |  | 1996-07-01 | 2012-01-01 ([FR 2011_155](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3321/pdf_file)) |
