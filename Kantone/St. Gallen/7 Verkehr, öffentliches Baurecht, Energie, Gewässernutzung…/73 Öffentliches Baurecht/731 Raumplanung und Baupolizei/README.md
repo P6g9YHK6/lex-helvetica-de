@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [731.1](731.1%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 2002-01-01 | 2017-10-01 |
+| [731.1](731.1%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 2002-01-01 | 2018-01-01 ([SG 2017-049](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1736/pdf_file)) |
 | [731.11](731.11%20Verordnung%20zum%20Planungs-%20und%20Baugesetz%20%28PBV%29.md) | Verordnung zum Planungs- und Baugesetz | PBV | 2003-02-01 | 2017-10-01 ([SG 2017-050](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1737/pdf_file)) |
 | [731.12](731.12%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20Zweitwohnungen.md) | Verordnung zum Bundesgesetz über Zweitwohnungen |  | 2016-01-01 | 2016-01-01 ([SG 2016-032](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1618/pdf_file)) |
