@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Bereiche
 
@@ -20,4 +20,3 @@
 |---|---|---|---|---|
 | [711.1](711.1%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 1997-07-01 | 2014-04-01 ([SO GS 2013, 28](https://bgs.so.ch/api/de/change_documents/file_dictionaries/967/pdf_file)) |
 | [711.15](711.15%20Verordnung%20%C3%BCber%20Verfahrenskoordination%20und%20Umweltvertr%C3%A4glichkeitspr%C3%BCfung%20%28VVK%29.md) | Verordnung über Verfahrenskoordination und Umweltverträglichkeitsprüfung | VVK | 1994-01-01 | 2018-01-01 ([SO GS 2017, 45](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1190/pdf_file)) |
-| [711.16](711.16%20Richtlinien%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20Umweltvertr%C3%A4glichkeitspr%C3%BCfung.md) | Richtlinien über die Durchführung der Umweltverträglichkeitsprüfung |  | 2002-07-01 | 2011-07-01 |
