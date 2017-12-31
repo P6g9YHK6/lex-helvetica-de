@@ -4,7 +4,7 @@ nr: "162"
 title: "Gesetz über die Information und den Datenschutz"
 short: "Informations- und Datenschutzgesetz, IDG"
 link: "https://bl.clex.ch/app/de/texts_of_law/162"
-version_date: "2015-01-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "2011-02-10"
 in_force_since: "1998-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Informations- und Datenschutzgesetz, IDG)
 
-Vom 10.02.2011 (Stand 01.01.2015)
+Vom 10.02.2011 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -372,11 +372,30 @@ beschliesst:[^preamble-2]
 
 ### § 38 Personal <a id="art-38"></a>
 
-<sup>1</sup> Die oder der Datenschutzbeauftragte ist im Rahmen des vom Landrat genehmigten Voranschlags für Anstellungen und Beförderungen der weiteren Mitarbeitenden der Aufsichtsstelle zuständig.
+<sup>1</sup> Die oder der Datenschutzbeauftragte ist im Rahmen des vom Landrat beschlossenen Budgetkredits für Anstellungen und Beförderungen der weiteren Mitarbeitenden der Aufsichtsstelle zuständig.
 
-### § 39 Voranschlag <a id="art-39"></a>
+### § 38a Haushaltführung <a id="art-38a"></a>
 
-<sup>1</sup> Die Aufsichtsstelle erstellt ihren eigenen Voranschlag. Der Regierungsrat leitet ihn unverändert an den Landrat weiter.
+<sup>1</sup> Für die Haushaltführung der Aufsichtsstelle gilt die Finanzhaushaltgesetzgebung, soweit dieses Gesetz keine besonderen Vorschriften enthält.
+
+<sup>2</sup> Die oder der Datenschutzbeauftragte:
+
+- a. verfügt in eigener Kompetenz über die vom Landrat beschlossenen Budgetkredite;
+- b. beschliesst in eigener Kompetenz über Kreditüberschreitungen und Kreditübertragungen;
+- c. bewilligt in eigener Kompetenz die Ausgaben, für die nicht der Landrat zuständig ist;
+- d. sorgt für ein zweckmässiges Controlling.
+
+<sup>3</sup> Nachtragskreditbegehren der Aufsichtsstelle werden dem Landrat unverändert unterbreitet.
+
+<sup>4</sup> Der Regierungsrat kann dem Landrat Antrag auf Änderung der Nachtragkreditbegehren der Aufsichtsstelle stellen.
+
+### § 39 Aufgaben- und Finanzplan <a id="art-39"></a>
+
+<sup>1</sup> Die Aufsichtsstelle erstellt ihren eigenen Aufgaben- und Finanzplan.
+
+<sup>2</sup> Der Regierungsrat übernimmt den Aufgaben- und Finanzplan der Aufsichtsstelle unverändert in denjenigen des Kantons.
+
+<sup>3</sup> Er kann dem Landrat Antrag auf Änderung des Aufgaben- und Finanzplans der Aufsichtsstelle stellen.
 
 ### § 40 Aufgaben <a id="art-40"></a>
 
@@ -511,7 +530,7 @@ Fundstelle: GS 37.1165
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2511)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2551)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -521,3 +540,10 @@ Fundstelle: GS 37.1165
 | 18.09.2014 | 01.01.2015 | § 36 Abs. 4 | geändert | GS 2014.120 |
 | 18.09.2014 | 01.01.2015 | § 41 Abs. 3 | eingefügt | GS 2014.120 |
 | 18.09.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.120 |
+| 01.06.2017 | 01.01.2018 | § 38 Abs. 1 | geändert | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 38a | eingefügt | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 39 | Titel geändert | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 39 Abs. 1 | geändert | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 39 Abs. 2 | eingefügt | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 39 Abs. 3 | eingefügt | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.063 |

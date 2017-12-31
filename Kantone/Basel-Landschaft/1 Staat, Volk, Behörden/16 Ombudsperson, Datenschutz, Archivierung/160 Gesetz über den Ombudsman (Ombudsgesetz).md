@@ -4,7 +4,7 @@ nr: "160"
 title: "Gesetz über den Ombudsman"
 short: "Ombudsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/160"
-version_date: "2011-01-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "1988-06-23"
 in_force_since: "2002-04-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Gesetz über den Ombudsman
 
-Vom 23.06.1988 (Stand 01.01.2011)
+Vom 23.06.1988 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -81,7 +81,30 @@ beschliesst:[^preamble-2]
 
 ### § 6 Mitarbeiter <a id="art-6"></a>
 
-<sup>1</sup> Der Ombudsman wählt seine Mitarbeiter im Rahmen des vom Landrat bewilligten Voranschlages. Sie arbeiten ausschliesslich nach seinen Weisungen.
+<sup>1</sup> Der Ombudsman wählt seine Mitarbeiter im Rahmen des vom Landrat beschlossenen Budgetkredits. Sie arbeiten ausschliesslich nach seinen Weisungen.
+
+### § 6a Haushaltführung <a id="art-6a"></a>
+
+<sup>1</sup> Für die Haushaltführung des Ombudsman gilt die Finanzhaushaltgesetzgebung, soweit dieses Gesetz keine besonderen Vorschriften enthält.
+
+<sup>2</sup> Der Ombudsman:
+
+- a. verfügt in eigener Kompetenz über die vom Landrat beschlossenen Budgetkredite;
+- b. beschliesst in eigener Kompetenz über Kreditüberschreitungen und Kreditübertragungen;
+- c. bewilligt in eigener Kompetenz die Ausgaben, für die nicht der Landrat zuständig ist;
+- d. sorgt für ein zweckmässiges Controlling.
+
+<sup>3</sup> Nachtragskreditbegehren des Ombudsman werden dem Landrat unverändert unterbreitet.
+
+<sup>4</sup> Der Regierungsrat kann dem Landrat Antrag auf Änderung der Nachtragkreditbegehren des Ombudsman stellen.
+
+### § 6b Aufgaben- und Finanzplan <a id="art-6b"></a>
+
+<sup>1</sup> Der Ombudsman erstellt seinen eigenen Aufgaben- und Finanzplan.
+
+<sup>2</sup> Der Regierungsrat übernimmt den Aufgaben- und Finanzplan des Ombudsman unverändert in denjenigen des Kantons.
+
+<sup>3</sup> Er kann dem Landrat Antrag auf Änderung des Aufgaben- und Finanzplans des Ombudsman stellen.
 
 ### § 7 Ausstand und Stellvertretung <a id="art-7"></a>
 
@@ -202,7 +225,7 @@ Fundstelle: GS 29.704
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/2507)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2549)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -222,3 +245,7 @@ Fundstelle: GS 29.704
 | 29.01.2009 | 01.07.2009 | § 10 Abs. 2 | geändert | GS 36.1129 |
 | 12.03.2009 | 01.01.2011 | § 7 Abs. 1 | geändert | GS 37.98 |
 | 12.03.2009 | 01.01.2011 | § 9 Abs. 1 | geändert | GS 37.98 |
+| 01.06.2017 | 01.01.2018 | § 6 Abs. 1 | geändert | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 6a | eingefügt | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 6b | eingefügt | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | Anhang 1 | Name und Inhalt geändert | GS 2017.063 |
