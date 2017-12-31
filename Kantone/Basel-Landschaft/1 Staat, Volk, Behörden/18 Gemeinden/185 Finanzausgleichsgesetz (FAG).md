@@ -4,7 +4,7 @@ nr: "185"
 title: "Finanzausgleichsgesetz"
 short: "FAG"
 link: "https://bl.clex.ch/app/de/texts_of_law/185"
-version_date: "2016-01-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "2009-06-25"
 in_force_since: "2003-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FAG)
 
-Vom 25.06.2009 (Stand 01.01.2016)
+Vom 25.06.2009 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -178,7 +178,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Zur Kompensation der Aufgabenverschiebung «EL-AHV/EL-IV» leistet der Kanton den Einwohnergemeinden jährlich CHF 14,3 Millionen.
 
-<sup>2</sup> Der einzelne Gemeindeanteil richtet sich nach der Einwohnerzahl.
+<sup>2</sup> Der einzelne Gemeindeanteil richtet sich nach der gewichteten Anzahl hochbetagter Einwohner und Einwohnerinnen sowie nach deren wirtschaftlichen Verhältnissen. Der Regierungsrat regelt die Einzelheiten.
 
 ## 5 Schlussbestimmungen
 
@@ -230,7 +230,7 @@ Fundstelle: GS 36.1176
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4299)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4304)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -279,3 +279,5 @@ Fundstelle: GS 36.1176
 | 24.09.2015 | 01.01.2016 | Anhang 1 | Inhalt geändert | GS 2015.081 |
 | 28.01.2016 | 01.01.2016 | § 15c | eingefügt | GS 2016.003 |
 | 28.01.2016 | 01.01.2016 | Anhang 1 | Inhalt geändert | GS 2016.003 |
+| 15.06.2017 | 01.01.2018 | § 15c Abs. 2 | geändert | GS 2017.046 |
+| 15.06.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.046 |
