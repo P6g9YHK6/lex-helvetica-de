@@ -4,7 +4,7 @@ nr: "135"
 title: "Reglement der Luzerner Pensionskasse"
 short: "LUPK-Reglement"
 link: "https://srl.lu.ch/app/de/texts_of_law/135"
-version_date: "2017-01-01"
+version_date: "2018-01-01"
 type: "Reglement"
 adopted: "2013-12-12"
 in_force_since: "2014-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (LUPK-Reglement)
 
-vom 12.12.2013 (Stand 01.01.2017)
+vom 12.12.2013 (Stand 01.01.2018)
 
 ## 1 Allgemeine Bestimmungen
 
@@ -563,7 +563,7 @@ vom 12.12.2013 (Stand 01.01.2017)
 - b. unter 95 Prozent aber nicht tiefer als 90 Prozent setzt der Vorstand Sanierungsbeiträge fest, die total mindestens 3 Prozent und höchstens 6 Prozent der versicherten Besoldung betragen.
 - c. unter 90 Prozent setzt der Vorstand Sanierungsbeiträge fest, die total mindestens 6 Prozent der versicherten Besoldung betragen und höchstens dem maximalen Sanierungsbeitrag gemäss § 63a Abs. 2 des Gesetzes über das öffentlich-rechtliche Arbeitsverhältnis (Personalgesetz) vom 26. Juni 2001[^art_48-1] entsprechen.
 
-<sup>2</sup> Der Stichtag ist der 30. Juni jeden Jahres.
+<sup>2</sup> Der Stichtag ist der 31. März jeden Jahres.
 
 <sup>3</sup> Die Sanierungsbeiträge werden zu gleichen Teilen von den Arbeitgebern und den aktiven Versicherten getragen. Der Vorstand kann festlegen, dass die aktiven Versicherten ihren Anteil ganz oder teilweise in Form einer Minderverzinsung der Altersguthaben gegenüber dem BVG-Mindestzinssatz leisten. Ausgeschlossen ist eine Negativverzinsung.
 
@@ -787,7 +787,7 @@ G 2013 648
 
 ## Anhänge
 
-- [Anhang 1: Versicherungsplan Plus (Art. 9)](https://srl.lu.ch/api/annex_document_dictionaries/637)
-- [Anhang 2: Tabelle für freiwillige Eintrittsleistungen (Art. 51.2a)](https://srl.lu.ch/api/annex_document_dictionaries/638)
-- [Anhang 3: Weiter geltende Bestimmungen der Verordnung über die Luzerner Pensionskasse (Art. 70)](https://srl.lu.ch/api/annex_document_dictionaries/639)
-- [Anhang 4: Umwandlungssätze für die Altersrente gemäss Übergangsbestimmung in § 72c Absätze 1 und 2](https://srl.lu.ch/api/annex_document_dictionaries/640)
+- [Anhang 1: Versicherungsplan Plus (Art. 9)](https://srl.lu.ch/api/annex_document_dictionaries/1245)
+- [Anhang 2: Tabelle für freiwillige Eintrittsleistungen (Art. 51.2a)](https://srl.lu.ch/api/annex_document_dictionaries/1246)
+- [Anhang 3: Weiter geltende Bestimmungen der Verordnung über die Luzerner Pensionskasse (Art. 70)](https://srl.lu.ch/api/annex_document_dictionaries/1247)
+- [Anhang 4: Umwandlungssätze für die Altersrente gemäss Übergangsbestimmung in § 72c Absätze 1 und 2](https://srl.lu.ch/api/annex_document_dictionaries/1248)
