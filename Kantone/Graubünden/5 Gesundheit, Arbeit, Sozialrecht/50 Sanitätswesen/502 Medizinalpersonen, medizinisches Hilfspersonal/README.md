@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [502.100](502.100%20Verordnung%20%C3%BCber%20die%20Amts%C3%A4rzte%20und%20Amts%C3%A4rztinnen.md) | Verordnung über die Amtsärzte und Amtsärztinnen |  | 1991-01-01 | 2016-01-01 ([GR 2015-019](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3034/pdf_file)) |
+| [502.100](502.100%20Verordnung%20%C3%BCber%20die%20Amts%C3%A4rzte%20und%20Amts%C3%A4rztinnen.md) | Verordnung über die Amtsärzte und Amtsärztinnen |  | 1991-01-01 | 2018-01-01 ([GR 2017-024](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3328/pdf_file)) |
