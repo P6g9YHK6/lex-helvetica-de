@@ -1,25 +1,25 @@
 ---
 canton: "LU"
 nr: "843"
-title: "Vollzugsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände"
-short: "kantonale Lebensmittelverordnung"
+title: "Kantonale Lebensmittelverordnung"
+short: "KLMV"
 link: "https://srl.lu.ch/app/de/texts_of_law/843"
-version_date: "2016-01-01"
+version_date: "2018-01-01"
 type: "Verordnung"
 adopted: "1995-12-05"
 in_force_since: "2000-01-01"
 source_format: "lexwork"
 ---
 
-# Vollzugsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände
+# Kantonale Lebensmittelverordnung
 
-(kantonale Lebensmittelverordnung)
+(KLMV)
 
-vom 05.12.1995 (Stand 01.01.2016)
+vom 05.12.1995 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 39 des Lebensmittelgesetzes vom 9. Oktober 1992[^preamble-1], Artikel 21 Absatz 2 der GUB/GGA-Verordnung vom 28. Mai 1997[^preamble-2], Artikel 34 Absatz 1 der Bio-Verordnung vom 22. September 1997[^preamble-3], Artikel 13 der Berg- und Alp-Verordnung vom 8. November 2006[^preamble-4], Artikel 7 Absatz 1 der Verordnung über die Primärproduktion vom 23. November 2005[^preamble-5] und Artikel 14 der Landwirtschaftlichen Deklarationsverordnung vom 26. November 2003[^preamble-6],
+gestützt auf Artikel 50 des Lebensmittelgesetzes vom 20. Juni 2014[^preamble-1], Artikel 21c Absatz 1 der GUB/GGA-Verordnung vom 28. Mai 1997[^preamble-2], Artikel 34 Absatz 1 der Bio-Verordnung vom 22. September 1997[^preamble-3], Artikel 14 Absatz 1 der Berg- und Alp-Verordnung vom 25. Mai 2011[^preamble-4], Artikel 7 Absatz 1 der Verordnung über die Primärproduktion vom 23. November 2005[^preamble-5], Artikel 14 der Landwirtschaftlichen Deklarationsverordnung vom 26. November 2003[^preamble-6], Artikel 6 Absatz 3 der Eierverordnung vom 26. November 2003[^preamble-7] und Artikel 14 der Verordnung über das Inverkehrbringen von Produkten nach ausländischen Vorschriften vom 19. Mai 2010[^preamble-8],
 
 auf Antrag des Gesundheits- und Sozialdepartementes,
 
@@ -30,7 +30,9 @@ beschliesst:
 [^preamble-3]: SR [910.18](https://db.clex.ch/link/Bund/910.18/de)
 [^preamble-4]: SR [910.19](https://db.clex.ch/link/Bund/910.19/de)
 [^preamble-5]: SR [916.020](https://db.clex.ch/link/Bund/916.020/de)
-[^preamble-6]: SR [916.51](https://db.clex.ch/link/Bund/916.51/de). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^preamble-6]: SR [916.51](https://db.clex.ch/link/Bund/916.51/de)
+[^preamble-7]: SR [916.371](https://db.clex.ch/link/Bund/916.371/de)
+[^preamble-8]: SR [946.513.8](https://db.clex.ch/link/Bund/946.513.8/de)
 
 ## 1 Geltungsbereich
 
@@ -38,7 +40,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung regelt den Vollzug der Lebensmittelgesetzgebung.
 
-<sup>2</sup> Ausgenommen sind die Bereiche Primärproduktion von Lebensmitteln tierischer Herkunft, Schlachtung, Schlachttier- und Fleischuntersuchung sowie Fleischverarbeitung und -lagerung, soweit sie mit einem Schlachtbetrieb direkt verbunden sind oder losgelöst von einem Verkaufsbetrieb erfolgen. Diese Bereiche regelt die Kantonale Fleischhygieneverordnung vom 21. Juni 1996[^art_1-1].
+<sup>2</sup> Ausgenommen sind die Bereiche Primärproduktion von Lebensmitteln tierischer Herkunft, Schlachtung, Schlachttier- und Fleischuntersuchung. Die Fleischverarbeitung und -lagerung sind ebenfalls ausgenommen, soweit sie mit einem Schlachtbetrieb direkt verbunden sind oder losgelöst von einem Verkaufsbetrieb erfolgen. Diese Bereiche regelt die Kantonale Fleischhygieneverordnung vom 21. Juni 1996[^art_1-1].
 
 [^art_1-1]: SRL Nr. [844](https://srl.lu.ch/data/844/de)
 
@@ -50,7 +52,7 @@ beschliesst:
 
 ### § 3 Vollzugsbehörde <a id="art-3"></a>
 
-<sup>1</sup> Die zuständige Vollzugsbehörde gemäss eidgenössischer Lebensmittelgesetzgebung ist der Kantonschemiker oder die Kantonschemikerin.
+<sup>1</sup> Die zuständige Vollzugsbehörde gemäss eidgenössischer Lebensmittelgesetzgebung ist die Dienststelle Lebensmittelkontrolle und Verbraucherschutz.
 
 ### § 4 Kontrollorgane <a id="art-4"></a>
 
@@ -62,7 +64,7 @@ beschliesst:
 
 <sup>2</sup> Für besondere Kontrollen kann der Kantonschemiker oder die Kantonschemikerin weitere Kontrollorgane einsetzen.
 
-<sup>3</sup> Als Kontrollorgane können nur Personen eingesetzt werden, welche die Voraussetzungen gemäss der eidgenössischen Verordnung über die Vollzugspersonen im Lebensmittelbereich vom 9. November 2011[^art_4-1] erfüllen.
+<sup>3</sup> Als Kontrollorgane können nur Personen eingesetzt werden, welche die Voraussetzungen gemäss der eidgenössischen Verordnung über den Vollzug der Lebensmittelgesetzgebung (LMVV) vom 16. Dezember 2016[^art_4-1] erfüllen.
 
 [^art_4-1]: SR [817.042](https://db.clex.ch/link/Bund/817.042/de)
 
@@ -74,19 +76,20 @@ beschliesst:
 
 <sup>3</sup> Soweit es Kapazität und Infrastruktur zulassen, kann die Dienststelle Lebensmittelkontrolle und Verbraucherschutz auch Untersuchungen für andere Amtsstellen und Private durchführen. Sie erhebt dafür kostendeckende Gebühren.
 
-<sup>4</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz ist die zuständige kantonale Vollzugsbehörde im Sinn von Artikel 7 der Landwirtschaftlichen Deklarationsverordnung.
+<sup>4</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz ist die zuständige kantonale Vollzugsbehörde im Sinn von Artikel 14 der Landwirtschaftlichen Deklarationsverordnung[^art_5-1].
 
 [^art_4-2]: Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in den §§ 5, 8, 11 und 13 die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
+[^art_5-1]: SR [916.51](https://db.clex.ch/link/Bund/916.51/de)
 
 ### § 6 Kantonschemiker / Kantonschemikerin <a id="art-6"></a>
 
-<sup>1</sup> Der Kantonschemiker oder die Kantonschemikerin leitet die Lebensmittelkontrolle in seinem oder ihrem Bereich, koordiniert die Tätigkeit der übrigen Kontrollorgane und sorgt für deren Aus- und Weiterbildung.
+<sup>1</sup> Der Kantonschemiker oder die Kantonschemikerin leitet die Lebensmittelkontrolle in seinem oder ihrem Bereich, koordiniert die Tätigkeit der übrigen Kontrollorgane und sorgt für deren Aus- und Weiterbildung. Er oder sie ist fachlich unabhängig.
 
 <sup>2</sup> …
 
 ### § 7 Lebensmittelinspektoren und -inspektorinnen sowie Lebensmittel- kontrolleure und -kontrolleurinnen <a id="art-7"></a>
 
-<sup>1</sup> Die Lebensmittelinspektoren und -inspektorinnen sowie die Lebensmittelkontrolleure und -kontrolleurinnen kontrollieren die Betriebe in ihrem Zuständigkeitsbereich regelmässig und risikobasiert gemäss den eidgenössischen Vorschriften und den Weisungen der Dienststelle Lebensmittelkontrolle und Verbraucherschutz.
+<sup>1</sup> Die Lebensmittelinspektoren und -inspektorinnen sowie die Lebensmittelkontrolleure und -kontrolleurinnen erfüllen die ihnen durch die Dienststelle Lebensmittelkontrolle und Verbraucherschutz übertragenen Aufgaben.
 
 <sup>2</sup> …
 
@@ -110,15 +113,15 @@ beschliesst:
 
 ### § 12 Gebühren und Auslagen <a id="art-12"></a>
 
-<sup>1</sup> Gebühren und Auslagen werden erhoben für
+<sup>1</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz erhebt Gebühren und Auslagen für Amtshandlungen nach Artikel 58 Absatz 2 des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände vom 20. Juni 2014[^art_12-1].
 
-- a. Kontrollen, die zu Beanstandungen führen,
-- b. besondere Dienstleistungen und Kontrollen, die nicht von Amtes wegen durchgeführt werden und einen Aufwand verursachen, der über die übliche Kontrolltätigkeit hinausgeht,
-- c. Bewilligungen.
+- a. …
+- b. …
+- c. …
 
-<sup>2</sup> Für Kontrollen, die zu Beanstandungen führen, gilt der Gebührenrahmen nach Artikel 75 der eidgenössischen Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 2005[^art_12-1].
+<sup>2</sup> Für Kontrollen, die zu Beanstandungen führen, gilt der Gebührenrahmen nach Artikel 113 LMVV.
 
-<sup>3</sup> Für besondere Dienstleistungen und Kontrollen nach Absatz 1b, wie beispielsweise Etiketten- und Planbeurteilungen, und für besondere Aufwendungen bei Inspektionen, wie beispielsweise Fotografien und erweiterte Abklärungen, beträgt der Stundenansatz 80 bis 170 Franken.
+<sup>3</sup> Für besondere Dienstleistungen und Kontrollen, die nicht von Amtes wegen durchgeführt werden, wie beispielsweise Etiketten- und Planbeurteilungen, sowie für besondere Aufwendungen bei Inspektionen, wie beispielsweise Fotografien und erweiterte Abklärungen, beträgt der Stundenansatz 80 bis 170 Franken.
 
 <sup>4</sup> Die Gebührenhöhe für Laboruntersuchungen bemisst sich nach dem vom Verband der Kantonschemiker der Schweiz erarbeiteten Gebührentarif. Der Wert eines Aufwandpunktes beträgt Fr. 2.20.
 
@@ -130,7 +133,7 @@ beschliesst:
 
 <sup>6</sup> Im Übrigen gelten der Gebührentarif und die Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^art_12-2].
 
-[^art_12-1]: SR [817.02](https://db.clex.ch/link/Bund/817.02/de)
+[^art_12-1]: SR [817.0](https://db.clex.ch/link/Bund/817.0/de)
 [^art_12-2]: SRL Nr. [681](https://srl.lu.ch/data/681/de)
 
 ## 4 Rechtsschutz
@@ -196,3 +199,17 @@ G 1995 477
 | 10.11.2015 | 01.01.2016 | § 7 Abs. 2 | aufgehoben | G 2015 317 |
 | 10.11.2015 | 01.01.2016 | § 8 | aufgehoben | G 2015 317 |
 | 10.11.2015 | 01.01.2016 | § 12 Abs. 4 | geändert | G 2015 317 |
+| 19.12.2017 | 01.01.2018 | Erlasstitel | geändert | G 2017-117 |
+| 19.12.2017 | 01.01.2018 | Ingress | geändert | G 2017-117 |
+| 19.12.2017 | 01.01.2018 | § 1 Abs. 2 | geändert | G 2017-117 |
+| 19.12.2017 | 01.01.2018 | § 3 Abs. 1 | geändert | G 2017-117 |
+| 19.12.2017 | 01.01.2018 | § 4 Abs. 3 | geändert | G 2017-117 |
+| 19.12.2017 | 01.01.2018 | § 5 Abs. 4 | geändert | G 2017-117 |
+| 19.12.2017 | 01.01.2018 | § 6 Abs. 1 | geändert | G 2017-117 |
+| 19.12.2017 | 01.01.2018 | § 7 Abs. 1 | geändert | G 2017-117 |
+| 19.12.2017 | 01.01.2018 | § 12 Abs. 1 | geändert | G 2017-117 |
+| 19.12.2017 | 01.01.2018 | § 12 Abs. 1, a. | aufgehoben | G 2017-117 |
+| 19.12.2017 | 01.01.2018 | § 12 Abs. 1, b. | aufgehoben | G 2017-117 |
+| 19.12.2017 | 01.01.2018 | § 12 Abs. 1, c. | aufgehoben | G 2017-117 |
+| 19.12.2017 | 01.01.2018 | § 12 Abs. 2 | geändert | G 2017-117 |
+| 19.12.2017 | 01.01.2018 | § 12 Abs. 3 | geändert | G 2017-117 |
