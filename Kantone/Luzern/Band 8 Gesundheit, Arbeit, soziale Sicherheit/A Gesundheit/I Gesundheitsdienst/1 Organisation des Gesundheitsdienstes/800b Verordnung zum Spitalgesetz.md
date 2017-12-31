@@ -3,7 +3,7 @@ canton: "LU"
 nr: "800b"
 title: "Verordnung zum Spitalgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/800b"
-version_date: "2016-01-01"
+version_date: "2018-01-01"
 type: "Verordnung"
 adopted: "2011-11-22"
 in_force_since: "2007-07-01"
@@ -12,11 +12,11 @@ source_format: "lexwork"
 
 # Verordnung zum Spitalgesetz
 
-vom 22.11.2011 (Stand 01.01.2016)
+vom 22.11.2011 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 6 Absatz 4, 6c Absätze 2 und 3, 17 Absatz 4 und 29a Absatz 3 des Spitalgesetzes vom 11. September 2006[^preamble-1],
+gestützt auf die §§ 6 Absatz 4, 6c Absätze 2 und 3, 6d Absatz 2, 17 Absatz 4 und 29a Absatz 3 des Spitalgesetzes vom 11. September 2006[^preamble-1],
 
 auf Antrag des Gesundheits- und Sozialdepartementes,
 
@@ -112,6 +112,16 @@ beschliesst:
 
 <sup>3</sup> Die Dienststelle Gesundheit und Sport sorgt für die Publikation der Referenztarife.
 
+### 2.3 Abgeltung der gemeinwirtschaftlichen Leistungen
+
+#### § 12a Beteiligung der Einwohnergemeinden <a id="art-12a"></a>
+
+<sup>1</sup> Zu den sozialpsychiatrischen Leistungen im Sinne von § 6d Absatz 2 des Spitalgesetzes gehören insbesondere die Beratung von Patientinnen und Patienten und Angehörigen sowie die Unterstützung bei der Arbeits- und Wohnungssuche oder bei der Geltendmachung von sozialversicherungsrechtlichen Ansprüchen. Diese Leistungen müssen im Zusammenhang mit einer Behandlung in einem Ambulatorium oder einer Tagesklinik erbracht werden.
+
+<sup>2</sup> Die Beteiligung der Einwohnergemeinden an den Kosten der Leistungen gemäss Absatz 1 beträgt pro Einwohner und Einwohnerin pauschal Fr. 2.50. Massgebend ist die mittlere Wohnbevölkerung gemäss der Verordnung über die Bevölkerungsstatistik vom 22. November 2011[^art_12a-1] jenes Jahres, für das die Beteiligung zu leisten ist.
+
+[^art_12a-1]: SRL Nr. [28d](https://srl.lu.ch/data/28d/de)
+
 ## 3 Kantonale Spitäler
 
 ### 3.1 Spitalräte
@@ -188,3 +198,6 @@ G 2011 340
 | 15.12.2015 | 01.01.2016 | § 15 Abs. 2, a. | eingefügt | G 2015 371 |
 | 15.12.2015 | 01.01.2016 | § 15 Abs. 2, b. | eingefügt | G 2015 371 |
 | 15.12.2015 | 01.01.2016 | § 15 Abs. 2, c. | eingefügt | G 2015 371 |
+| 09.01.2018 | 01.01.2018 | Ingress | geändert | G 2018-007 |
+| 09.01.2018 | 01.01.2018 | Titel 2.3 | eingefügt | G 2018-007 |
+| 09.01.2018 | 01.01.2018 | § 12a | eingefügt | G 2018-007 |
