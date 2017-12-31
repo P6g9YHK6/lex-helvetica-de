@@ -4,7 +4,7 @@ nr: "327"
 title: "Verordnung über den Justizvollzug"
 short: "JVV"
 link: "https://srl.lu.ch/app/de/texts_of_law/327"
-version_date: "2017-01-01"
+version_date: "2018-01-01"
 type: "Verordnung"
 adopted: "2016-03-24"
 in_force_since: "1975-05-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (JVV)
 
-vom 24.03.2016 (Stand 01.01.2017)
+vom 24.03.2016 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -75,10 +75,12 @@ beschliesst:
 - b. Verwahrungen,
 - c. stationäre Massnahmen,
 - d. ambulante Massnahmen,
-- e. gemeinnützige Arbeit,
+- e. …
 - f. Bewährungshilfe und Weisungen,
 - g. vorzeitig angeordnete Freiheitsstrafen und Massnahmen,
 - h. andere Massnahmen, soweit diese in dieser Verordnung oder einem anderen Erlass nicht einer anderen Behörde übertragen sind.
+
+<sup>2<sup>bis</sup></sup> Er kann im Rahmen des Sanktionenvollzuges technische Geräte, die mit der zu überwachenden Person fest verbunden sind, für die elektronische Überwachung einsetzen.
 
 <sup>3</sup> Er vollzieht auf dem Rechtshilfeweg im Rahmen der Verordnung zum Strafgesetz- buch und zum Militärstrafgesetz vom 19. September 2006[^art_4-2] Strafverfügungen und -urteile sowie Entscheide von Strafbehörden und Strafgerichten anderer Kantone und des Bundes sowie Strafverfügungen des Auditors und Urteile der Militärgerichte.
 
@@ -103,6 +105,8 @@ beschliesst:
 
 <sup>1</sup> Strafbefehle des Jugendanwalts oder der Jugendanwältin sowie Urteile des Jugendgerichtes und des Kantonsgerichtes im Bereich des Jugendstrafrechts werden von der Jugendanwaltschaft vollzogen.
 
+<sup>2</sup> Die Jugendanwaltschaft kann im Rahmen des Vollzuges technische Geräte, die mit der jugendlichen Person fest verbunden sind, zur elektronischen Überwachung von Massnahmen und Schutzmassnahmen einsetzen.
+
 ### § 7 Vollzugseinrichtungen <a id="art-7"></a>
 
 <sup>1</sup> Freiheitsstrafen und freiheitsentziehende Massnahmen werden in der Regel in den hierfür vorgesehenen Vollzugseinrichtungen des Konkordates der Kantone der Nordwest- und Innerschweiz über den Vollzug von Strafen und Massnahmen vom 5. Mai 2006[^art_7-1] (Strafvollzugskonkordat) vollzogen.
@@ -118,8 +122,8 @@ beschliesst:
 <sup>1</sup> Die Justizvollzugsanstalt Grosshof dient dem Vollzug der
 
 - a. Freiheits- und Ersatzfreiheitsstrafen im Normalvollzug,
-- b. Freiheits- und Ersatzfreiheitsstrafen in der Form der Halbgefangenschaft gemäss den Artikeln 77b und 79 StGB,
-- c. Freiheits- und Ersatzfreiheitsstrafen in der Form des tageweisen Vollzuges gemäss Artikel 79 StGB,
+- b. Freiheits- und Ersatzfreiheitsstrafen in der Form der Halbgefangenschaft (Art. 77b StGB)
+- c. …
 - d. Einschliessungsstrafen gemäss dem Bundesgesetz über das Jugendstrafrecht vom 20. Juni 2003[^art_8-1],
 - e. Untersuchungs- und Sicherheitshaft,
 - f. fürsorgerischen Unterbringung gemäss Artikel 426 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^art_8-2],
@@ -218,63 +222,69 @@ beschliesst:
 
 <sup>1</sup> Personen, die definitiv aus dem Sanktionenvollzug entlassen werden, können sich zwecks Unterstützung an den Vollzugs- und Bewährungsdienst wenden.
 
-### 3.2 Halbgefangenschaft und tageweiser Vollzug
+### 3.2 Besondere Vollzugsformen von Freiheitsstrafen
 
-#### 3.2.1 Halbgefangenschaft
+#### 3.2.1
 
 ##### § 22 Voraussetzungen <a id="art-22"></a>
 
-<sup>1</sup> Der Vollzugs- und Bewährungsdienst prüft auf Gesuch hin, ob die Voraussetzungen für die Halbgefangenschaft erfüllt sind (Art. 77b und 79 Abs. 1 und 3 StGB).
+<sup>1</sup> Der Vollzugs- und Bewährungsdienst prüft auf Gesuch hin, ob für den Vollzug von Freiheitsstrafen die Voraussetzungen für eine der folgenden besonderen Vollzugsformen erfüllt sind:
+
+- a. Halbgefangenschaft (Art. 77b StGB),
+- b. gemeinnützige Arbeit (Art. 79a StGB),
+- c. elektronische Überwachung (Art. 79b StGB).
 
 <sup>2</sup> Sofern die Voraussetzungen erfüllt sind, legt er im Vollzugsbefehl die Auflagen und Bedingungen sowie den zu zahlenden Vollzugskostenanteil fest.
 
-##### § 23 Durchführung <a id="art-23"></a>
+##### § 22<sup>bis</sup> Richtlinie über die besonderen Vollzugsformen[^art_22-1] <a id="art-22bis"></a>
 
-<sup>1</sup> Die verurteilte Person hält sich während der Arbeits- oder Ausbildungszeit, einschliesslich der Wegzeiten zur und von der Arbeit beziehungsweise der Ausbildung, ausserhalb der Vollzugseinrichtung auf und verbringt die übrige Zeit in der Vollzugseinrichtung.
+<sup>1</sup> Die Anordnung und der Vollzug von Halbgefangenschaft, gemeinnütziger Arbeit und elektronischer Überwachung richtet sich nach der Richtlinie des Strafvollzugskonkordates der Nordwest- und Innerschweiz betreffend die besonderen Vollzugsformen, insbesondere in Bezug auf
 
-<sup>2</sup> An den Arbeits- und Ausbildungstagen ist die Verpflegung in der Regel Sache der verurteilten Person. An den Ruhetagen wird die Verpflegung in der Vollzugseinrichtung abgegeben.
+- a. die zeitlichen und persönlichen Voraussetzungen,
+- b. das Bewilligungsverfahren,
+- c. den Vollzugsplan und die Vollzugsöffnungen,
+- d. die Folgen bei Regelverstössen oder bei Nichteinhalten des Vollzugsplans,
+- e. die Kostenbeteiligung,
+- f. die Anrechnung von Teilzahlungen,
+- g. die Änderungen der Zulassungsvoraussetzungen nach erteilter Bewilligung oder während des Vollzuges,
+- h. den Abbruch des Vollzuges,
+- i. die Beendigung des Vollzuges.
 
-##### § 24 Lohn und Unfallversicherung <a id="art-24"></a>
+[^art_22-1]: [https://www.konkordate.ch/konkordatliche-erlasse-ssed](https://www.konkordate.ch/konkordatliche-erlasse-ssed)
 
-<sup>1</sup> Ein allfälliger Arbeitslohn steht der verurteilten Person zu. Die Vollzugseinrichtung erstattet ihr keinen Verdienstanteil.
+##### § 23 … <a id="art-23"></a>
 
-<sup>2</sup> Die Versicherung gegen Unfälle auf dem Arbeitsweg und am Arbeitsort ist Sache der verurteilten Person.
+##### § 24 Lohn und Arbeitsentgelt <a id="art-24"></a>
 
-#### 3.2.2 Tageweiser Vollzug
+<sup>1</sup> Der während einer besonderen Vollzugsform erzielte Lohn steht der verurteilten Person zu.
 
-##### § 25 Voraussetzungen <a id="art-25"></a>
+<sup>2</sup> Ein Arbeitsentgelt im Sinne von Artikel 83 StGB wird nicht erstattet.
 
-<sup>1</sup> Der Vollzugs- und Bewährungsdienst prüft auf Gesuch hin, ob die Voraussetzungen für den tageweisen Vollzug der Freiheitsstrafe erfüllt sind (Art. 79 Abs. 2 und 3 StGB).
+##### § 24<sup>bis</sup> Unfallversicherung <a id="art-24bis"></a>
 
-<sup>2</sup> Sofern die Voraussetzungen erfüllt sind, legt er im Vollzugsbefehl die Auflagen und Bedingungen sowie den zu zahlenden Vollzugskostenanteil fest.
+<sup>1</sup> Bei den besonderen Vollzugsformen ist die Versicherung gegen Unfälle Sache der verurteilten Person.
 
-<sup>3</sup> Er teilt die Freiheitsstrafe im tageweisen Vollzug in höchstens vier Vollzugsabschnitte auf, die auf Ruhe- oder Ferientage der verurteilten Person fallen. Der tageweise Vollzug ist innert einer Frist von höchstens sechs Monaten durchzuführen.
+<sup>2</sup> Der Kanton versichert die verurteilte Person gegen die Folgen von Unfällen, soweit sie nicht bereits über einen ausreichenden Versicherungsschutz verfügt.
 
-<sup>4</sup> Lehnt er das Gesuch um tageweisen Vollzug ab, ordnet er die Verbüssung im Normalvollzug an, falls nicht die Voraussetzungen für den Vollzug in Halbgefangenschaft erfüllt sind.
+#### 3.2.2
 
-##### § 26 Durchführung <a id="art-26"></a>
+##### § 25 … <a id="art-25"></a>
 
-<sup>1</sup> Im tageweisen Vollzug umfasst ein Vollzugstag 24 Stunden. Diese Stundenzahl ist strikte einzuhalten.
+##### § 26 … <a id="art-26"></a>
 
-<sup>2</sup> Während des tageweisen Vollzuges wird weder Beziehungs- noch Sachurlaub gewährt.
+#### 3.2.3
 
-#### 3.2.3 Widerruf und Kostentragung
+##### § 27 … <a id="art-27"></a>
 
-##### § 27 Widerruf <a id="art-27"></a>
+##### § 28 Beteiligung an den Vollzugskosten der Halbgefangenschaft und der elektronischen Überwachung <a id="art-28"></a>
 
-<sup>1</sup> Der Vollzugs- und Bewährungsdienst kann die Bewilligung für die Halbgefangenschaft oder den tageweisen Vollzug widerrufen und den Vollzug der Strafe im Normalvollzug anordnen, wenn
-
-- a. die Voraussetzungen für den besonderen Vollzug nicht mehr erfüllt sind,
-- b. die verurteilte Person die Bedingungen und Auflagen des Vollzugsbefehls nicht einhält oder
-- c. die inhaftierte Person gegen die Hausordnung der Vollzugseinrichtung verstossen hat.
-
-<sup>2</sup> Beim Widerruf der Bewilligung für den tageweisen Vollzug ist zu prüfen, ob die Voraussetzungen für den Vollzug in Halbgefangenschaft erfüllt sind.
-
-##### § 28 Kostentragung <a id="art-28"></a>
-
-<sup>1</sup> Erzielt die verurteilte Person während des Vollzuges der Freiheitsstrafe in Halbgefangenschaft oder im tageweisen Vollzug mit ihrer Arbeit einen Lohn, hat sie sich an den Vollzugskosten mit einem Betrag von 30 Franken pro Vollzugstag zu beteiligen.
+<sup>1</sup> Die verurteilte Person hat sich während des Vollzuges der Freiheitsstrafe in der Form der Halbgefangenschaft oder der elektronischen Überwachung mit einem Betrag von 40 Franken pro Vollzugstag an den Vollzugskosten zu beteiligen.
 
 <sup>2</sup> Der Vollzugs- und Bewährungsdienst kann den Kostenbeitrag ganz oder teilweise erlassen, wenn die verurteilte Person zur Bezahlung ausserstande ist. Es gelten die Richtlinien des Kantonsgerichtes zum Existenzminimum.
+
+##### § 28<sup>bis</sup> Persönliche Aufwendungen beim Vollzug durch gemeinnützige Arbeit <a id="art-28bis"></a>
+
+<sup>1</sup> Die persönlichen Aufwendungen zur Leistung der gemeinnützigen Arbeit, namentlich die Auslagen für die Arbeitskleidung, den Arbeitsweg und die Verpflegung, trägt die verurteilte Person.
 
 ### 3.3 Arbeitsexternat und Wohn- und Arbeitsexternat
 
@@ -296,66 +306,33 @@ beschliesst:
 
 <sup>2</sup> Die Vollzugseinrichtung meldet dem Vollzugs- und Bewährungsdienst, wenn Widerrufsgründe vorliegen.
 
+#### § 30<sup>bis</sup> Elektronische Überwachung <a id="art-30bis"></a>
+
+<sup>1</sup> Auf Gesuch der verurteilten Person hin kann der Vollzugs- und Bewährungsdienst anstelle des Arbeitsexternates oder des Wohn- und Arbeitsexternates die elektronische Überwachung für die Dauer von drei bis zwölf Monaten anordnen.
+
+<sup>2</sup> Das Gesuch ist rechtzeitig, mindestens zwei Monate vor dem möglichen Beginn eines Arbeitsexternates über den Sozialdienst der Vollzugseinrichtung bei der Vollzugsbehörde einzureichen.
+
 #### § 31 Kostentragung <a id="art-31"></a>
 
-<sup>1</sup> Die verurteilte Person beteiligt sich an den Kosten des Arbeits- oder des Wohn- und Arbeitsexternates mit einem Beitrag von 43 Franken pro Vollzugstag.
+<sup>1</sup> Die verurteilte Person beteiligt sich an den Kosten des Arbeitsexternates oder des Wohn- und Arbeitsexternates mit einem Beitrag von 50 Franken pro Vollzugstag.
+
+<sup>1<sup>bis</sup></sup> Falls anstelle des Arbeitsexternates oder des Wohn- und Arbeitsexternates die elektronische Überwachung angeordnet wird, beteiligt sich die verurteilte Person an den Kosten mit einem Beitrag von 40 Franken pro Vollzugstag.
 
 <sup>2</sup> Der Vollzugs- und Bewährungsdienst kann den Kostenbeitrag ganz oder teilweise erlassen, wenn die verurteilte Person zur Bezahlung ausserstande ist. Es gelten die Richtlinien des Kantonsgerichtes zum Existenzminimum.
 
-## 4 Gemeinnützige Arbeit
+## 4
 
-### § 32 Zuständigkeit <a id="art-32"></a>
+### § 32 … <a id="art-32"></a>
 
-<sup>1</sup> Der Vollzugs- und Bewährungsdienst sorgt für die Durchführung der gemeinnützigen Arbeit gemäss den Artikeln 37 ff. und 107 StGB.
+### § 33 … <a id="art-33"></a>
 
-<sup>2</sup> Er bestimmt, welche Einsatzbetriebe für den Vollzug der gemeinnützigen Arbeit zugelassen sind. Er kann im Einzelfall den Einsatz zugunsten einer hilfebedürftigen Person bewilligen, sofern die Kontrolle der Tätigkeit gewährleistet ist.
+### § 34 … <a id="art-34"></a>
 
-### § 33 Einsatzbetrieb <a id="art-33"></a>
+### § 35 … <a id="art-35"></a>
 
-<sup>1</sup> Der Vollzugs- und Bewährungsdienst schliesst mit dem Einsatzbetrieb eine Vereinbarung ab. In dieser Vereinbarung wird die Person bezeichnet, die innerhalb des Einsatzbetriebes für die Leitung und Überwachung der gemeinnützigen Arbeit verantwortlich ist.
+### § 36 … <a id="art-36"></a>
 
-<sup>2</sup> Der Einsatzbetrieb meldet dem Vollzugs- und Bewährungsdienst Unregelmässigkeiten unverzüglich und erstattet Bericht über die geleisteten Arbeitsstunden sowie über Leistung und Verhalten der verurteilten Person.
-
-### § 34 Pflichten der verurteilten Person <a id="art-34"></a>
-
-<sup>1</sup> Die verurteilte Person hat sich an der Planung des Arbeitseinsatzes zu beteiligen und den Einsatz entsprechend zu absolvieren.
-
-<sup>2</sup> Sie hat die zugewiesene Arbeit in der vorgesehenen Zeit ordnungsgemäss zu erledigen.
-
-<sup>3</sup> Sie meldet dem Vollzugs- und Bewährungsdienst während des Vollzuges unverzüglich jeden Wohnortswechsel.
-
-### § 35 Vollzugsverfahren <a id="art-35"></a>
-
-<sup>1</sup> Der Vollzugs- und Bewährungsdienst
-
-- a plant mit der verurteilten Person den gemeinnützigen Einsatz,
-- b weist ihr den Arbeitsplatz zu,
-- c bestimmt den Zeitpunkt, bis zu dem die gemeinnützige Arbeit geleistet sein muss.
-
-<sup>2</sup> Er ermahnt die verurteilte Person,wenn
-
-- a. sie nicht zum Vorbereitungsgespräch erscheint,
-- b. sie ohne genügende Entschuldigung wiederholt der Arbeit fernbleibt oder die Arbeit abbricht,
-- c. sie gegen die angeordneten Bedingungen und Auflagen verstösst,
-- d. sie die Pflichten gemäss § 34 nicht erfüllt,
-- e. ihr bisheriges Verhalten die Weiterbeschäftigung in Frage stellt.
-
-<sup>3</sup> Er weist der verurteilten Person einen anderenArbeitsplatz zu, wenn
-
-- a. die verantwortliche Person im Einsatzbetrieb die Weiterbeschäftigung ohne Verschulden der verurteilten Person ablehnt,
-- b. die verurteilte Person eine erwiesenermassen ungeeignete Arbeit nicht fortsetzen kann.
-
-<sup>4</sup> Er stellt der richterlichen Behörde Antrag, wenn die gemeinnützige Arbeit nicht vollzogen werden kann.
-
-### § 36 Abschluss der gemeinnützigen Arbeit <a id="art-36"></a>
-
-<sup>1</sup> Der Abschluss des Arbeitseinsatzes ist der verurteilten Person zu bestätigen.
-
-### § 37 Kosten und Versicherung <a id="art-37"></a>
-
-<sup>1</sup> Die verurteilte Person trägt die persönlichen Aufwendungen zur Leistung der gemeinnützigen Arbeit, namentlich die Auslagen für die Arbeitskleidung, den Arbeitsweg und die Verpflegung.
-
-<sup>2</sup> Der Kanton versichert die verurteilte Person gegen die Folgen von Unfällen, soweit sie nicht bereits über einen ausreichenden Versicherungsschutz verfügt.
+### § 37 … <a id="art-37"></a>
 
 ## 5 Massnahmen und Verwahrung
 
@@ -455,7 +432,11 @@ beschliesst:
 
 <sup>2</sup> Der Vollzugs- und Bewährungsdienst überprüft im Fall von Absatz 1b die weiteren Vollzugsmöglichkeiten. Andernfalls hebt er die Massnahme oder die Weisung auf.
 
-### 5.5 Andere Massnahmen
+### 5.5 Ersatzmassnahmen, andere Massnahmen und Schutzmassnahmen
+
+#### § 51<sup>bis</sup> Überwachung von Ersatzmassnahmen <a id="art-51bis"></a>
+
+<sup>1</sup> Der Vollzugs- und Bewährungsdienst sorgt im Auftrag der Gerichte für die elektronische Überwachung von Ersatzmassnahmen nach Artikel 237 Absatz 3 StPO.
 
 #### § 52 Landesverweisung <a id="art-52"></a>
 
@@ -465,16 +446,27 @@ beschliesst:
 
 [^art_52-1]: SR [321.0](https://db.clex.ch/link/Bund/321.0/de)
 
-#### § 53 Tätigkeitsverbot, Rayon- und Kontaktverbot <a id="art-53"></a>
+#### § 53 Tätigkeitsverbot, Kontakt- und Rayonverbot <a id="art-53"></a>
 
 <sup>1</sup> Der Vollzugs- und Bewährungsdienst vollzieht
 
 - a. Tätigkeitsverbote gemäss den Artikeln 67 und 67a StGB,
-- b. Rayon- und Kontaktverbote gemäss Artikel 67b StGB.
+- b. Kontakt- und Rayonverbote gemäss Artikel 67b StGB.
+
+#### § 53<sup>bis</sup> Kostentragung beim Kontakt- und Rayonverbot <a id="art-53bis"></a>
+
+<sup>1</sup> Ist ein vom Gericht angeordnetes Kontakt- und Rayonverbot elektronisch überwacht, hat sich die betroffene Person mit einem Beitrag von 40 Franken pro Vollzugstag zu beteiligen.
 
 #### § 54 Fahrverbot <a id="art-54"></a>
 
 <sup>1</sup> Das Strassenverkehrsamt vollzieht die gerichtlich verfügten Fahrverbote gemäss Artikel 67e StGB.
+
+#### § 54<sup>bis</sup> Überwachung von Schutzmassnahmen im Jugendstrafrecht <a id="art-54bis"></a>
+
+<sup>1</sup> Die Jugendanwaltschaft kann die Einhaltung von Schutzmassnahmen elektronisch überwachen, insbesondere
+
+- a. bei einem Verbot, einen bestimmten Ort zu verlassen,
+- b. zur Einhaltung einer Tagesstruktur.
 
 ## 6 Hungerstreik
 
@@ -764,6 +756,12 @@ beschliesst:
 
 ## 13 Schlussbestimmungen
 
+### § 93<sup>bis</sup> Übergangsbestimmung der Änderung vom 1. Dezember 2017 <a id="art-93bis"></a>
+
+<sup>1</sup> Der Vollzugs- und Bewährungsdienst sorgt für die Durchführung der gemeinnützigen Arbeit, die nach den Artikeln 37 ff. und 107 StGB in der Fassung bis 31. Dezember 2017 von den Strafbehörden angeordnet worden ist.
+
+<sup>2</sup> Er stellt der zuständigen Strafbehörde Antrag, wenn die gemeinnützige Arbeit nicht vollzogen werden kann.
+
 ### § 94 Aufhebung eines Erlasses <a id="art-94"></a>
 
 <sup>1</sup> Die Verordnung über den Justizvollzug vom 12. Dezember 2006[^art_94-1] wird aufgehoben.
@@ -782,3 +780,45 @@ G 2016 42
 |---|---|---|---|---|
 | 24.03.2016 | 01.07.2016 | Erlass | Erstfassung | G 2016 42 |
 | 02.11.2016 | 01.01.2017 | § 3 Abs. 6 | eingefügt | G 2016-57 |
+| 01.12.2017 | 01.01.2018 | § 4 Abs. 2, e. | aufgehoben | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 4 Abs. 2<sup>bis</sup> | eingefügt | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 6 Abs. 2 | eingefügt | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 8 Abs. 1, b. | geändert | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 8 Abs. 1, c. | aufgehoben | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | Titel 3.2 | geändert | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | Titel 3.2.1 | aufgehoben | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 22 Abs. 1 | geändert | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 22 Abs. 1, a. | eingefügt | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 22 Abs. 1, b. | eingefügt | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 22 Abs. 1, c. | eingefügt | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 22<sup>bis</sup> | eingefügt | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 23 | aufgehoben | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 24 | Titel geändert | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 24 Abs. 1 | geändert | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 24 Abs. 2 | geändert | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 24<sup>bis</sup> | eingefügt | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | Titel 3.2.2 | aufgehoben | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 25 | aufgehoben | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 26 | aufgehoben | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | Titel 3.2.3 | aufgehoben | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 27 | aufgehoben | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 28 | Titel geändert | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 28 Abs. 1 | geändert | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 28<sup>bis</sup> | eingefügt | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 30<sup>bis</sup> | eingefügt | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 31 Abs. 1 | geändert | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 31 Abs. 1<sup>bis</sup> | eingefügt | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | Titel 4 | aufgehoben | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 32 | aufgehoben | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 33 | aufgehoben | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 34 | aufgehoben | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 35 | aufgehoben | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 36 | aufgehoben | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 37 | aufgehoben | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | Titel 5.5 | geändert | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 51<sup>bis</sup> | eingefügt | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 53 | Titel geändert | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 53 Abs. 1, b. | geändert | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 53<sup>bis</sup> | eingefügt | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 54<sup>bis</sup> | eingefügt | G 2017-111 |
+| 01.12.2017 | 01.01.2018 | § 93<sup>bis</sup> | eingefügt | G 2017-111 |
