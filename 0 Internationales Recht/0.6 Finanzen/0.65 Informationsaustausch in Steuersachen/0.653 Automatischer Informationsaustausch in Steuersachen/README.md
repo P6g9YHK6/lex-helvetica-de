@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [0.653.236.731](0.653.236.731%20Briefwechsel%20mit%20Guernsey%20%C3%BCber%20die%20vorzeitige%20Anwendung%20des%20Amtshilfe%C3%BCbereinkommens%20%282016%29.md) | Briefwechsel vom 26. Oktober/10. November 2016 zwischen der Schweiz und Guernsey über die vorzeitige Anwendung des Amtshilfeübereinkommens |  | 2017-01-01 | 2017-01-01 ([AS 2016 4759](https://fedlex.data.admin.ch/eli/oc/2016/760)) |
 | [0.653.236.736](0.653.236.736%20Briefwechsel%20mit%20der%20Insel%20Man%20%C3%BCber%20die%20vorzeitige%20Anwendung%20des%20Amtshilfe%C3%BCbereinkommens%20%282016%29.md) | Briefwechsel vom 26. Oktober/5. Dezember 2016 zwischen der Schweiz und der Insel Man über die vorzeitige Anwendung des Amtshilfeübereinkommens |  | 2017-01-01 | 2017-01-01 ([AS 2016 5287](https://fedlex.data.admin.ch/eli/oc/2016/833)) |
 | [0.653.236.752](0.653.236.752%20Briefwechsel%20mit%20Jersey%20%C3%BCber%20die%20vorzeitige%20Anwendung%20des%20Amtshilfe%C3%BCbereinkommens%20%282016%29.md) | Briefwechsel vom 26. Oktober/10. November 2016 zwischen der Schweiz und Jersey über die vorzeitige Anwendung des Amtshilfeübereinkommens |  | 2017-01-01 | 2017-01-01 ([AS 2016 4761](https://fedlex.data.admin.ch/eli/oc/2016/761)) |
+| [0.653.241.6](0.653.241.6%20Abkommen%20mit%20der%20Regierung%20der%20Besonderen%20Verwaltungsregion%20Hongkong%20der%20Volksrepublik%20China%E2%80%A6%20%282017%29.md) | Abkommen vom 13. Oktober 2017 zwischen dem Schweizerischen Bundesrat und der Regierung der Besonderen Verwaltungsregion Hongkong der Volksrepublik China über den automatischen Informationsaustausch über Finanzkonten zur Förderung der Steuerehrlichkeit bei internationalen Sachverhalten |  | 2018-01-01 | 2018-01-01 ([AS 2017 7757](https://fedlex.data.admin.ch/eli/oc/2017/882)) |
 | [0.653.244.5](0.653.244.5%20Briefwechsel%20mit%20Island%20%C3%BCber%20die%20vorzeitige%20Anwendung%20des%20Amtshilfe%C3%BCbereinkommens%20%282016%29.md) | Briefwechsel vom 26./28. Oktober 2016 zwischen der Schweiz und Island über die vorzeitige Anwendung des Amtshilfeübereinkommens |  | 2017-01-01 | 2017-01-01 ([AS 2016 5093](https://fedlex.data.admin.ch/eli/oc/2016/807)) |
 | [0.653.246.3](0.653.246.3%20Briefwechsel%20mit%20Japan%20%C3%BCber%20die%20vorzeitige%20Anwendung%20des%20Amtshilfe%C3%BCbereinkommens%20%282016%29.md) | Briefwechsel vom 8. Dezember 2016 zwischen der Schweiz und Japan über die vorzeitige Anwendung des Amtshilfeübereinkommens |  | 2017-01-01 | 2017-01-01 ([AS 2016 5289](https://fedlex.data.admin.ch/eli/oc/2016/834)) |
 | [0.653.259.8](0.653.259.8%20Briefwechsel%20mit%20Norwegen%20%C3%BCber%20die%20vorzeitige%20Anwendung%20des%20Amtshilfe%C3%BCbereinkommens%20%282016%29.md) | Briefwechsel vom 26. Oktober/13. Dezember 2016 zwischen der Schweiz und Norwegen über die vorzeitige Anwendung des Amtshilfeübereinkommens |  | 2017-01-01 | 2017-01-01 ([AS 2016 5291](https://fedlex.data.admin.ch/eli/oc/2016/835)) |
