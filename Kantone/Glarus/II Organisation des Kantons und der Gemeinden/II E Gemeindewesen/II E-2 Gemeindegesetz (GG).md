@@ -4,7 +4,7 @@ nr: "II E/2"
 title: "Gemeindegesetz"
 short: "GG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-E.2"
-version_date: "2017-08-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "2025-05-04"
 in_force_since: "2002-08-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Gemeindegesetz
 
-Vom 03.05.1992 (Stand 01.08.2017)
+Vom 03.05.1992 (Stand 01.01.2018)
 
 Die Landsgemeinde,
 
@@ -75,7 +75,7 @@ beschliesst:
 
 <sup>2</sup> Die Gemeindeordnung regelt die Bestellung, die Befugnisse, die Kompetenzaufteilung zwischen den Gemeindeorganen und das Verfahren des Gemeindeparlaments. Sie kann von diesem Gesetz abweichende Regelungen treffen, soweit dies durch diese Organisationsform bedingt ist. Subsidiär gilt die Landratsverordnung[^art_7a-1] sinngemäss.
 
-<sup>3</sup> Für die Wahlen in das Gemeindeparlament können die Gemeinden Wahlkreise bilden. Im Übrigen gilt das Gesetz über Wahlen und Abstimmungen an der Urne und dort namentlich das 2. Kapitel sinngemäss.
+<sup>3</sup> Für die Wahlen in das Gemeindeparlament können die Gemeinden Wahlkreise bilden.
 
 [^art_7a-1]: GS [II A/2/3](https://gesetze.gl.ch/data/II-A.2.3/de)
 
@@ -157,27 +157,7 @@ beschliesst:
 
 ### 3.1. Grundlagen
 
-#### Art. 21–23 … <a id="art-21"></a> <a id="art-22"></a> <a id="art-23"></a>
-
-#### Art. 24 Stimmregister <a id="art-24"></a>
-
-<sup>1</sup> Die Stimmberechtigten werden in das Stimmregister, wie es das Gesetz über die Wahlen und Abstimmungen an der Urne (Abstimmungsgesetz)[^art_24-1] vorsieht, eingetragen.
-
-<sup>2</sup> Die Gemeinde führt das Stimmregister.
-
-<sup>3</sup> Kirchgemeinden und Zweckverbände können das Stimmregister selber führen oder auf die Register der Gemeinden abstellen.
-
-<sup>4</sup> Das Stimmregister steht den Stimmberechtigten jederzeit zur Einsicht offen.
-
-[^art_24-1]: GS [I D/22/2](https://gesetze.gl.ch/data/I-D.22.2/de)
-
-#### Art. 25 Ausübung des Stimmrechts <a id="art-25"></a>
-
-<sup>1</sup> Das Stimmrecht kann grundsätzlich nur in der Wohnsitzgemeinde ausgeübt werden.
-
-<sup>2</sup> Die Stimmberechtigten müssen ihre Stimme persönlich abgeben; Stellvertretung ist untersagt. Vorbehalten bleiben bei Urnenwahlen und -abstimmungen die im Abstimmungsgesetz vorgesehenen Ausnahmen.
-
-<sup>3</sup> In jedem Fall muss die Stimmabgabe frei und ungehindert sowie bei Urnenwahlen und -abstimmungen geheim erfolgen.
+#### Art. 21–25 … <a id="art-21"></a> <a id="art-22"></a> <a id="art-23"></a> <a id="art-24"></a> <a id="art-25"></a>
 
 #### Art. 26 Information der Öffentlichkeit <a id="art-26"></a>
 
@@ -205,13 +185,13 @@ beschliesst:
 
 <sup>1</sup> Eine Urnenwahl oder Urnenabstimmung findet nur statt, soweit:
 
-- a. dieses Gesetz oder das Abstimmungsgesetz sie vorsieht;
+- a. dieses Gesetz sie vorsieht;
 - b. die Gemeindeordnung sie vorsieht;
 - c. die Gemeindeversammlung sie im Einzelfall beschliesst.
 
 <sup>2</sup> Wird an der Gemeindeversammlung beschlossen, eine Abstimmung nach der Versammlung an der Urne durchzuführen, kann die Vorlage dennoch beraten und abgeändert werden.
 
-<sup>3</sup> Soweit dieses Gesetz nichts Näheres bestimmt, gilt für die Durchführung von Urnenwahlen und -abstimmungen das Abstimmungsgesetz.
+<sup>3</sup> Soweit dieses Gesetz nichts Näheres bestimmt, gilt für die Durchführung von Urnenwahlen und -abstimmungen das Gesetz über die politischen Rechte.
 
 ### 3.3. Wahlen
 
@@ -229,13 +209,11 @@ beschliesst:
 - f. den Vermittler oder die Vermittlerin und die Stellvertretung;
 - g. in den Kirchgemeinden, die Vorsteherschaft, den Pfarrer oder die Pfarrerin sowie weitere kirchliche Bedienstete, soweit die kirchlichen Vorschriften dies vorsehen.
 
-#### Art. 31 Wahlverfahren für Vorsteherschaften <a id="art-31"></a>
-
-<sup>1</sup> Die Mitglieder der Vorsteherschaft und der übrigen Behörden werden nach dem Mehrheitswahlverfahren gewählt.
+#### Art. 31 … <a id="art-31"></a>
 
 #### Art. 32 Wahlvorschläge <a id="art-32"></a>
 
-<sup>1</sup> Jeder stimmberechtigten Person steht im Rahmen der Gesetzgebung das Recht zu, Wahlvorschläge für Behördenmitglieder zu machen.
+<sup>1</sup> …
 
 <sup>2</sup> Bei der Wahl von Angestellten sowie Pfarrerinnen und Pfarrern, die durch die Stimmberechtigten erfolgt, sind die von der Vorsteherschaft als wahlfähig erklärten Bewerbungen in die Wahl zu nehmen, wobei die Vorsteherschaft eine Wahlempfehlung abgeben kann.
 
@@ -243,9 +221,7 @@ beschliesst:
 
 <sup>1</sup> Alle Stimmberechtigten ab zurückgelegtem 18. Altersjahr sind als Mitglieder von Gemeindebehörden oder als Behördenmitglieder oder Delegierte für Zweckverbände wählbar.
 
-<sup>2</sup> …
-
-<sup>3</sup> In den Kirchgemeinden bestimmt sich die Wählbarkeit der Behördenmitglieder und Bediensteten nach den kirchlichen Vorschriften.
+<sup>2–3</sup> …
 
 <sup>4</sup> In beratende Kommissionen ohne Entscheidungs- oder Aufsichtsbefugnisse können auch nicht stimmberechtigte Personen gewählt werden.
 
@@ -277,23 +253,7 @@ beschliesst:
 
 <sup>1</sup> Ein Antrag auf Wiedererwägung eines Beschlusses der Gemeindeversammlung ist unzulässig, wenn bereits erhebliche Vollzugshandlungen erfolgt sind, wenn die Körperschaft bei Annahme des Antrages Treu und Glauben gegenüber Dritten verletzen müsste oder wenn der Beschluss nach dem Recht des Kantons oder des Bundes oder nach der Natur der Sache nicht mehr zurückgenommen werden kann.
 
-#### Art. 37 Behandlung der Anträge <a id="art-37"></a>
-
-<sup>1</sup> Die Vorsteherschaft prüft längstens innert drei Monaten die rechtliche Zulässigkeit der Anträge (Art. 35).
-
-<sup>2</sup> Erachtet sie einen Antrag als rechtlich unzulässig, so trifft sie darüber einen Entscheid, den die Antragsteller binnen 30 Tagen beim Regierungsrat anfechten können. Den Entscheid des Regierungsrates können die Vorsteherschaft und die Antragsteller an das Verwaltungsgericht weiterziehen. Die Vorsteherschaft orientiert die Stimmberechtigten an der nächsten Gemeindeversammlung über diese Entscheide.
-
-<sup>3</sup> Ist der Antrag rechtlich zulässig, so legt ihn die Vorsteherschaft längstens zwei Jahre nach Einreichung den Stimmberechtigten zusammen mit ihren Anträgen und allfälligen Gegenvorschlägen zur Abstimmung vor.
-
-<sup>4</sup> Wurde ein als allgemeine Anregung eingereichter Antrag von den Stimmberechtigten entgegen dem Antrag der Vorsteherschaft angenommen, so muss die ausgearbeitete Vorlage alsdann binnen zwei Jahren vorgelegt werden.
-
-<sup>5</sup> Die Gemeindeversammlung kann diese Fristen längstens um ein Jahr verlängern.
-
-#### Art. 38 Rückzug eines Antrags <a id="art-38"></a>
-
-<sup>1</sup> Ein Antrag kann bis zur Abstimmung an der Gemeindeversammlung und bis 30 Tage vor der Urnenabstimmung zurückgezogen werden.
-
-<sup>2</sup> Ein Antrag, der von der antragstellenden Person zurückgezogen wurde, kann von jeder anderen stimmberechtigten Person aufrecht erhalten werden.
+#### Art. 37–38 … <a id="art-37"></a> <a id="art-38"></a>
 
 ### 3.5. Obligatorische Abstimmungen
 
@@ -367,7 +327,7 @@ beschliesst:
 
 <sup>1</sup> In dringlichen Fällen kann die Vorsteherschaft, wenn alle anwesenden Mitglieder zustimmen, oder das Gemeindeparlament mit absoluter Mehrheit ausnahmsweise einen Beschluss anstelle der Stimmberechtigten fassen.
 
-<sup>2</sup> Dieser Beschluss muss von der Vorsteherschaft oder dem Gemeindeparlament mit der Begründung der Dringlichkeit umgehend im kantonalen Amtsblatt bekannt gemacht werden.
+<sup>2</sup> …
 
 <sup>3</sup> Mindestens 100 Stimmberechtigte, in Kirchgemeinden mindestens ein Zehntel der stimmberechtigten Konfessionsangehörigen, können innert 14 Tagen, nachdem der Beschluss bekannt gemacht wurde, verlangen, dass dieser als Antrag an die nächste Gemeindeversammlung oder die nächste Urnenabstimmung gelangt.
 
@@ -395,7 +355,7 @@ beschliesst:
 
 <sup>1</sup> Jede Person ist berechtigt, an die Gemeindebehörden Eingaben oder Petitionen (Gesuche) zu richten.
 
-<sup>2</sup> Die Gemeindebehörden haben die Eingabe oder Petition im Rahmen der Zuständigkeit der Gemeinde oder des Zweckverbandes zu beantworten oder an die sonst zuständige Stelle weiterzuleiten.
+<sup>2</sup> …
 
 ## 4. Durchführung der Gemeindeversammlung
 
@@ -417,35 +377,7 @@ beschliesst:
 
 ### 4.2. Vorbereitung
 
-#### Art. 49 Einberufung <a id="art-49"></a>
-
-<sup>1</sup> Die Gemeindeversammlung wird mindestens 14 Tage im Voraus durch öffentlichen Anschlag und allenfalls andere öffentliche Mitteilung einberufen.
-
-<sup>2</sup> In dringlichen Fällen kann die Frist bis auf fünf Tage verkürzt werden.
-
-#### Art. 50 Stimmrechtsausweis <a id="art-50"></a>
-
-<sup>1</sup> Die Gemeindeordnung kann die Abgabe eines Stimmrechtsausweises vorsehen.
-
-<sup>2</sup> Der Stimmrechtsausweis muss den Stimmberechtigten spätestens zehn Tage, in dringlichen Fällen spätestens fünf Tage vor der Gemeindeversammlung, zugestellt werden.
-
-<sup>3</sup> Er dient als Ausweis für den Eintritt in den Versammlungsraum und kann zum Ermitteln des Mehrs verwendet werden.
-
-#### Art. 51 Unterlagen <a id="art-51"></a>
-
-<sup>1</sup> Mit dem Tag der Einberufung, spätestens aber zehn Tage im Voraus, sind die Unterlagen für die Gemeindeversammlung in der Gemeinde öffentlich aufzulegen und den Stimmberechtigten mindestens in einem Exemplar pro Haushalt zuzustellen.
-
-<sup>2</sup> Zu den Unterlagen gehören insbesondere:
-
-- a. die Traktandenliste;
-- b. die Anträge und die Erläuterungen der Vorsteherschaft;
-- c. die Anträge der Stimmberechtigten mit den Stellungnahmen der Vorsteherschaft;
-- d. die Jahresrechnung, der Voranschlag sowie der zugehörige Bericht des Rechnungsprüfungsorgans respektive der Geschäftsprüfungskommission;
-- e. der Finanzplan.
-
-<sup>3</sup> In dringlichen Fällen kann die Zustellung der Unterlagen bis spätestens fünf Tage vor der Versammlung erfolgen.
-
-<sup>4</sup> Über Geschäfte, die nicht angekündigt und zu denen die Unterlagen nicht rechtzeitig zugestellt werden konnten, darf nicht Beschluss gefasst werden.
+#### Art. 49–51 … <a id="art-49"></a> <a id="art-50"></a> <a id="art-51"></a>
 
 #### Art. 52 Vorgängige Einreichung von Abänderungsanträgen zu Vorlagen <a id="art-52"></a>
 
@@ -467,19 +399,9 @@ beschliesst:
 
 <sup>1</sup> Der Präsident oder die Präsidentin der Vorsteherschaft leitet die Gemeindeversammlung. Im Verhinderungsfall oder im Fall einer Ausstandspflicht gilt Artikel 92 über die Stellvertretung.
 
-<sup>2</sup> Der oder die Vorsitzende sorgt für die rechtmässige Erledigung der Geschäfte und einen geordneten Gang der Verhandlungen.
+<sup>2–4</sup> …
 
-<sup>3</sup> Weitschweifige und unsachliche Redner oder Personen, welche die Achtung der Gemeindeversammlung oder einzelner Personen verletzen, werden zur Ordnung ermahnt, und es ist ihnen der Wortentzug anzudrohen. Nach erfolgter Androhung wird weiterhin fehlbaren Rednern das Wort entzogen.
-
-<sup>4</sup> Teilnehmer und Zuhörer, welche die Ruhe und Ordnung stören, können nach erfolgloser Mahnung weggewiesen oder nach Artikel 89 mit einer Busse bestraft werden. Der oder die Vorsitzende kann eine Gemeindeversammlung, in der die Ordnung nicht wieder hergestellt werden kann, als aufgelöst erklären.
-
-#### Art. 55 Verwendung technischer Hilfsmittel <a id="art-55"></a>
-
-<sup>1</sup> Für die Protokollführung können technische Hilfsmittel verwendet werden, wenn die Gemeindeordnung dies vorsieht oder wenn die Vorsteherschaft es beschliesst und bei Verhandlungsbeginn bekanntgibt.
-
-<sup>2</sup> Die Aufzeichnungen dürfen ohne Zustimmung der Gemeindeversammlung nicht zu andern Zwecken verwendet werden.
-
-<sup>3</sup> Im Übrigen dürfen an der Gemeindeversammlung Bild- und Tonaufnahmen nur mit deren Bewilligung gemacht werden.
+#### Art. 55 … <a id="art-55"></a>
 
 #### Art. 56 Stimmenzähler <a id="art-56"></a>
 
@@ -534,7 +456,7 @@ beschliesst:
 
 #### Art. 61 Erläuterung des Abstimmungsverfahrens <a id="art-61"></a>
 
-<sup>1</sup> Der oder die Vorsitzende nennt vor jeder Abstimmung die gestellten Anträge und gibt bekannt, in welcher Reihenfolge darüber abgestimmt wird.
+<sup>1</sup> …
 
 <sup>2</sup> Einwände gegen die Abstimmungsart sind vor Beginn der Abstimmung anzumelden; die Gemeindeversammlung entscheidet darüber.
 
@@ -542,17 +464,11 @@ beschliesst:
 
 #### Art. 62 Abstimmung über Anträge auf Nichteintreten, Rückweisung und Verschiebung <a id="art-62"></a>
 
-<sup>1</sup> Wird ein Antrag auf Nichteintreten, Rückweisung oder Verschiebung gestellt, wird zuerst darüber beraten und abgestimmt.
+<sup>1</sup> …
 
 <sup>2</sup> Wird Rückweisung oder Verschiebung beschlossen, so geht das Geschäft an die Vorsteherschaft zurück. Bei Rückweisung muss diese das Geschäft neu begutachten, bei Verschiebung nur, soweit zusätzliche Gesichtspunkte geprüft werden müssen.
 
-#### Art. 63 Abstimmung über Anträge auf Änderung oder Ablehnung <a id="art-63"></a>
-
-<sup>1</sup> Wird kein Antrag auf Änderung oder Ablehnung gestellt, so ist der Antrag der Vorsteherschaft genehmigt.
-
-<sup>2</sup> Sind zu einem Gegenstand mehrere sich ausschliessende Gegen- oder Abänderungsanträge gestellt worden, werden sie einander gegenüber gestellt, wobei jeweils jener Antrag wegfällt, der weniger Stimmen auf sich vereinigt; der obsiegende Gegen- oder Abänderungsantrag wird gegen den Hauptantrag in die Abstimmung gebracht.
-
-<sup>3</sup> Werden an einer Vorlage zwei oder mehr Abänderungen vorgenommen, so ist über die bereinigte Vorlage eine Schlussabstimmung durchzuführen. Diese muss verschoben werden, wenn die beschlossenen Änderungen neue Abklärungen erfordern.
+#### Art. 63 … <a id="art-63"></a>
 
 #### Art. 64 Ermittlung der Mehrheit <a id="art-64"></a>
 
@@ -586,28 +502,13 @@ beschliesst:
 
 <sup>2</sup> Werden zu einzelnen Positionen des Voranschlags Anträge gestellt, so ist zuerst über diese und danach über den bereinigten Voranschlag zu beschliessen.
 
-#### Art. 68 Abstimmungsverfahren bei Wahlen <a id="art-68"></a>
-
-<sup>1</sup> Bei Erneuerungswahlen von Behörden sind zuerst die verbleibenden Mitglieder in der Reihenfolge ihrer Amtszeit zur Wahl zu bringen. Die Wahl der verbleibenden Mitglieder kann auch gesamthaft erfolgen. Anschliessend werden die Ersatzwahlen für die zurückgetretenen Mitglieder vorgenommen.
-
-<sup>2</sup> Werden für eine Wahl drei oder mehr Vorschläge gemacht, fällt bei jedem Wahlgang jene Person aus der Wahl, die am wenigsten Stimmen auf sich vereinigt. Diese Regelung gilt nicht:
-
-- a. wenn auf eine der vorgeschlagenen Personen die Mehrheit sämtlicher Stimmen entfällt und damit die Wahl zustande gekommen ist;
-- b. wenn ausgesprochen geringe Stimmenzahlen es erlauben, gleichzeitig mehr als eine der vorgeschlagenen Personen aus der Wahl zu nehmen.
+#### Art. 68 … <a id="art-68"></a>
 
 #### Art. 69 Rechtsgültigkeit der Erlasse und Beschlüsse <a id="art-69"></a>
 
 <sup>1</sup> Die Erlasse und Beschlüsse der Gemeindeversammlung werden ohne besondere Publikation mit der Annahme rechtsgültig, ausser wenn etwas anderes ausdrücklich bestimmt ist.
 
-#### Art. 70 Protokoll <a id="art-70"></a>
-
-<sup>1</sup> Über die Verhandlungen der Gemeindeversammlung wird ein Protokoll geführt.
-
-<sup>2</sup> Dieses gibt insbesondere die verhandlungsleitende Person, die Anträge, die Beschlüsse und die Ergebnisse jeder Abstimmung oder Wahl sowie eine Zusammenfassung jeder Diskussion wieder. Es ist von der verhandlungsleitenden und der protokollführenden Person zu unterzeichnen.
-
-<sup>3</sup> Das Protokoll muss innert 30 Tagen ausgefertigt und von der Vorsteherschaft genehmigt werden.
-
-<sup>4</sup> Das Protokoll kann von den Stimmberechtigten sowie von anderen Personen, die ein berechtigtes Interesse glaubhaft machen, eingesehen werden. Über Einwendungen und Berichtigungsbegehren entscheidet die Vorsteherschaft.
+#### Art. 70 … <a id="art-70"></a>
 
 ### 4.5. Rechtsschutz
 
@@ -1513,3 +1414,27 @@ SBE V/3 134
 | 04.05.2014 | 01.09.2014 | Art. 89 Abs. 3 | eingefügt | SBE 2014 41 |
 | 01.05.2016 | 01.08.2017 | Art. 114 Abs. 1 | geändert | SBE 2017 11 |
 | 01.05.2016 | 01.08.2017 | Art. 114 Abs. 2 | eingefügt | SBE 2017 11 |
+| 07.05.2017 | 01.01.2018 | Art. 7a Abs. 3 | geändert | SBE 2017 25 |
+| 07.05.2017 | 01.01.2018 | Art. 24 | aufgehoben | SBE 2017 25 |
+| 07.05.2017 | 01.01.2018 | Art. 25 | aufgehoben | SBE 2017 25 |
+| 07.05.2017 | 01.01.2018 | Art. 29 Abs. 1, a. | geändert | SBE 2017 25 |
+| 07.05.2017 | 01.01.2018 | Art. 29 Abs. 3 | geändert | SBE 2017 25 |
+| 07.05.2017 | 01.01.2018 | Art. 31 | aufgehoben | SBE 2017 25 |
+| 07.05.2017 | 01.01.2018 | Art. 32 Abs. 1 | aufgehoben | SBE 2017 25 |
+| 07.05.2017 | 01.01.2018 | Art. 33 Abs. 3 | aufgehoben | SBE 2017 25 |
+| 07.05.2017 | 01.01.2018 | Art. 37 | aufgehoben | SBE 2017 25 |
+| 07.05.2017 | 01.01.2018 | Art. 38 | aufgehoben | SBE 2017 25 |
+| 07.05.2017 | 01.01.2018 | Art. 43 Abs. 2 | aufgehoben | SBE 2017 25 |
+| 07.05.2017 | 01.01.2018 | Art. 46 Abs. 2 | aufgehoben | SBE 2017 25 |
+| 07.05.2017 | 01.01.2018 | Art. 49 | aufgehoben | SBE 2017 25 |
+| 07.05.2017 | 01.01.2018 | Art. 50 | aufgehoben | SBE 2017 25 |
+| 07.05.2017 | 01.01.2018 | Art. 51 | aufgehoben | SBE 2017 25 |
+| 07.05.2017 | 01.01.2018 | Art. 54 Abs. 2 | aufgehoben | SBE 2017 25 |
+| 07.05.2017 | 01.01.2018 | Art. 54 Abs. 3 | aufgehoben | SBE 2017 25 |
+| 07.05.2017 | 01.01.2018 | Art. 54 Abs. 4 | aufgehoben | SBE 2017 25 |
+| 07.05.2017 | 01.01.2018 | Art. 55 | aufgehoben | SBE 2017 25 |
+| 07.05.2017 | 01.01.2018 | Art. 61 Abs. 1 | aufgehoben | SBE 2017 25 |
+| 07.05.2017 | 01.01.2018 | Art. 62 Abs. 1 | aufgehoben | SBE 2017 25 |
+| 07.05.2017 | 01.01.2018 | Art. 63 | aufgehoben | SBE 2017 25 |
+| 07.05.2017 | 01.01.2018 | Art. 68 | aufgehoben | SBE 2017 25 |
+| 07.05.2017 | 01.01.2018 | Art. 70 | aufgehoben | SBE 2017 25 |
