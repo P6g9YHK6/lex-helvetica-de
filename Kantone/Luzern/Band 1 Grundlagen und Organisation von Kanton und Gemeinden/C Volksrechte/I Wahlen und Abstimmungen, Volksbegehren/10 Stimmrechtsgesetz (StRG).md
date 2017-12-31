@@ -4,7 +4,7 @@ nr: "10"
 title: "Stimmrechtsgesetz"
 short: "StRG"
 link: "https://srl.lu.ch/app/de/texts_of_law/10"
-version_date: "2017-07-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "1988-10-25"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (StRG)
 
-vom 25.10.1988 (Stand 01.07.2017)
+vom 25.10.1988 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -433,7 +433,7 @@ beschliesst:
 
 <sup>2</sup> Bei Gemeindeabstimmungen im Urnenverfahren erhalten die Stimmberechtigten der Gemeinde spätestens drei Wochen vor dem Abstimmungstag zusätzlich
 
-- a. die Abstimmungsvorlage, von der Gemeinderechnung und vom Voranschlag jedoch nur einen Auszug,
+- a. die Abstimmungsvorlage, vom Jahresbericht mit der Jahresrechnung und vom Budget jedoch nur einen Auszug,
 - b. den Stimmzettel,
 - c. einen erläuternden Bericht der Gemeindebehörde, worin auch die Standpunkte beachtlicher Minderheiten des Gemeindeparlamentes sowie eines Initiativ- oder Referendumskomitees angemessen darzustellen sind.
 
@@ -1169,7 +1169,7 @@ beschliesst:
 
 #### § 118 Einzelberatung <a id="art-118"></a>
 
-<sup>1</sup> Voranschlag, Rechnungen, Reglemente und andere aus mehreren Teilen zusammengesetzte Vorlagen werden, wenn Eintreten beschlossen ist, in zweckmässiger Aufteilung im einzelnen beraten.
+<sup>1</sup> Budget, Jahresbericht, Reglemente und andere aus mehreren Teilen zusammengesetzte Vorlagen werden, wenn Eintreten beschlossen ist, in zweckmässiger Aufteilung im Einzelnen beraten.
 
 <sup>2</sup> Bei der Einzelberatung kann die Vorlage geändert und ergänzt werden.
 
@@ -1758,7 +1758,7 @@ K 1988 1430 | 1765 | G 1988 251
 
 ## Anhänge
 
-- [Anhang 1: Zuteilung der Gemeinden zu den Wahlkreisen (§ 95)](https://srl.lu.ch/api/annex_document_dictionaries/968)
+- [Anhang 1: Zuteilung der Gemeinden zu den Wahlkreisen (§ 95)](https://srl.lu.ch/api/annex_document_dictionaries/978)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -2015,4 +2015,6 @@ K 1988 1430 | 1765 | G 1988 251
 | 17.06.2013 | 01.07.2014 | § 149 Abs. 3 | geändert | G 2014 41 |
 | 16.03.2015 | 01.09.2015 | § 152 Abs. 1 | geändert | G 2015 197 |
 | 16.03.2015 | 01.06.2015 | § 157 Abs. 3 | geändert | G 2015 161 |
+| 20.06.2016 | 01.01.2018 | § 38 Abs. 2, a. | geändert | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 118 Abs. 1 | geändert | G 2016 173 |
 | 12.12.2016 | 01.07.2017 | § 16 Abs. 1, a., 2. | geändert | G 2017-017 |
