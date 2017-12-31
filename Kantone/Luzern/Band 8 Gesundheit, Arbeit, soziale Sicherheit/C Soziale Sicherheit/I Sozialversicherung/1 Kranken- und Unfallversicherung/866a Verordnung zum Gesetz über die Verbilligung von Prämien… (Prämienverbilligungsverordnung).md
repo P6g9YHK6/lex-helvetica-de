@@ -4,7 +4,7 @@ nr: "866a"
 title: "Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 short: "Prämienverbilligungsverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/866a"
-version_date: "2017-01-01"
+version_date: "2018-01-01"
 type: "Verordnung"
 adopted: "1995-12-12"
 in_force_since: "2002-06-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Prämienverbilligungsverordnung)
 
-vom 12.12.1995 (Stand 01.01.2017)
+vom 12.12.1995 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -35,31 +35,30 @@ beschliesst:
 
 ## 2 Anspruch auf Prämienverbilligung
 
-### § 2 Definitiver genereller Anspruch im Jahr 2017 <a id="art-2"></a>
+### § 2 Genereller Anspruch für das Jahr 2018 <a id="art-2"></a>
 
-<sup>1</sup> Ein Anspruch auf Prämienverbilligung nach § 7 Absatz 1 des Gesetzes über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 besteht für das Jahr 2017, soweit die anrechenbaren Prämien das massgebende Einkommen um einen bestimmten Prozentsatz übersteigen. Dieser Prozentsatz wird für das Jahr 2017 wie folgt definitiv festgesetzt:
+<sup>1</sup> Ein Anspruch auf Prämienverbilligung nach § 7 Absatz 1 des Gesetzes über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 besteht für das Jahr 2018, soweit die anrechenbaren Prämien das massgebende Einkommen um einen bestimmten Prozentsatz übersteigen. Dieser Prozentsatz beträgt für das Jahr 2018 mindestens 10 Prozent. Für jeden Franken des massgebenden Einkommens steigt er um 0,00020 Prozentpunkte an.
 
-- a. minimaler Prozentsatz 10 Prozent
-- b. Anstieg pro Franken des massgebenden Einkommens 0,00020 Prozent.
+- a. …
+- b. …
 
 <sup>2</sup> …
 
-<sup>3</sup> Die Ausgleichskasse berechnet den definitiven generellen Anspruch für das Jahr 2017. Ergeben sich gegenüber der provisorischen Berechnung des Anspruchs für das Jahr 2017 Abweichungen, zahlt die Ausgleichskasse den Krankenversicherern allfällige Restbeträge aus und fordert von ihnen allfällige zu viel ausbezahlte Beträge zurück.
+<sup>3</sup> …
 
-### § 2a Definitiver Anspruch auf Prämienverbilligung für Kinder und junge Erwachsene für das Jahr 2017 <a id="art-2a"></a>
+### § 2a Anspruch auf Prämienverbilligung für Kinder und junge Erwachsene für das Jahr 2018 <a id="art-2a"></a>
 
-<sup>1</sup> Eltern oder Elternteile, unter deren Obhut Kinder bis zum vollendeten 18. Lebensjahr leben, haben für das Jahr 2017 einen definitiven Anspruch auf die Verbilligung der anrechenbaren Prämien der Kinder um die Hälfte, sofern die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllt sind und ihr massgebendes Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes 54 000 Franken nicht übersteigt.[^art_2a-1]
+<sup>1</sup> Eltern oder Elternteile, unter deren Obhut Kinder bis zum vollendeten 18. Lebensjahr leben, haben für das Jahr 2018 Anspruch auf die Verbilligung der anrechenbaren Prämien der Kinder um die Hälfte, sofern die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllt sind und ihr massgebendes Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes 60 000 Franken nicht übersteigt.[^art_2a-1]
 
-<sup>2</sup> Die Prämien von jungen Erwachsenen bis zum vollendeten 25. Altersjahr werden für das Jahr 2017 definitiv um die Hälfte verbilligt, sofern diese die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllen und eine mindestens sechs Monate dauernde Ausbildung absolvieren, welche einen Anspruch auf eine Ausbildungszulage gemäss dem Bundesgesetz über die Familienzulagen vom 24. März 2006[^art_2a-2] begründet. Bei jungen Erwachsenen in Ausbildung, die bei ihren unterhaltspflichtigen Eltern wohnen, besteht der definitive Anspruch auf eine hälftige Verbilligung der Prämien zudem nur, wenn das gemeinsame massgebende Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes 54 000 Franken nicht übersteigt.[^art_2a-3]
+<sup>2</sup> Die Prämien von jungen Erwachsenen bis zum vollendeten 25. Altersjahr werden für das Jahr 2018 um die Hälfte verbilligt, sofern diese die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllen und eine mindestens sechs Monate dauernde Ausbildung absolvieren, welche einen Anspruch auf eine Ausbildungszulage gemäss dem Bundesgesetz über die Familienzulagen vom 24. März 2006[^art_2a-2] begründet. Bei jungen Erwachsenen in Ausbildung, die bei ihren unterhaltspflichtigen Eltern wohnen, besteht der Anspruch auf eine hälftige Verbilligung der Prämien zudem nur, wenn das gemeinsame massgebende Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes 60 000 Franken nicht übersteigt.[^art_2a-3]
 
 <sup>3</sup> …
 
-<sup>4</sup> Die Ausgleichskasse berechnet den definitiven Anspruch auf Prämienverbilligung für Kinder und junge Erwachsene in Ausbildung für das Jahr 2017. Ergeben sich gegenüber der provisorischen Berechnung des Anspruchs für das Jahr 2017 Differenzen, zahlt die Ausgleichskasse den Krankenversicherern allfällige Restbeträge aus und fordert von ihnen allfällige zu viel ausbezahlte Beträge zurück.[^art_2a-4]
+<sup>4</sup> …
 
-[^art_2a-1]: Das Bundesgericht hat § 2a Absätze 1, 2 und 4 mit Urteil 8C_228/2018 vom 22. Januar 2019 in der für das Jahr 2017 gültig gewesenen Fassung aufgehoben, worauf der Regierungsrat diese Fassung der Bestimmung mit Beschluss vom 5. Februar 2019 rückwirkend auf den 1. Januar 2017 geändert hat (s. Luzerner Kantonsblatt Nr. 6 vom 9. Februar 2019, S. 375, und Gesetzessammlung des Kantons Luzern [2019-005](https://www.luzernerkantonsblatt.ch/Kantonsblatt/Archiv/pdf_2019/gs-19-02.pdf#pagemode=bookmarks&page=4)).
+[^art_2a-1]: Das Bundesgericht hat § 2a Absätze 1, 2 und 4 mit Urteil 8C_228/2018 vom 22. Januar 2019 in der für das Jahr 2017 gültig gewesenen Fassung als bundesrechtswidrig aufgehoben. In der Folge hat der Regierungsrat auch die während des Jahres 2018 in Kraft gewesene Fassung der Bestimmung mit Beschluss vom 5. Februar 2019 rückwirkend auf den 1. Januar 2018 geändert (s. Luzerner Kantonsblatt Nr. 6 vom 9. Februar 2019, S. 377, und Gesetzessammlung des Kantons Luzern [2019-006](https://www.luzernerkantonsblatt.ch/Kantonsblatt/Archiv/pdf_2019/gs-19-02.pdf#pagemode=bookmarks&page=7)).
 [^art_2a-2]: SR [836.2](https://db.clex.ch/link/Bund/836.2/de)
-[^art_2a-3]: Das Bundesgericht hat § 2a Absätze 1, 2 und 4 mit Urteil 8C_228/2018 vom 22. Januar 2019 in der für das Jahr 2017 gültig gewesenen Fassung aufgehoben, worauf der Regierungsrat diese Fassung der Bestimmung mit Beschluss vom 5. Februar 2019 rückwirkend auf den 1. Januar 2017 geändert hat (s. Luzerner Kantonsblatt Nr. 6 vom 9. Februar 2019, S. 375, und Gesetzessammlung des Kantons Luzern [2019-005](https://www.luzernerkantonsblatt.ch/Kantonsblatt/Archiv/pdf_2019/gs-19-02.pdf#pagemode=bookmarks&page=4)).
-[^art_2a-4]: Das Bundesgericht hat § 2a Absätze 1, 2 und 4 mit Urteil 8C_228/2018 vom 22. Januar 2019 in der für das Jahr 2017 gültig gewesenen Fassung aufgehoben, worauf der Regierungsrat diese Fassung der Bestimmung mit Beschluss vom 5. Februar 2019 rückwirkend auf den 1. Januar 2017 geändert hat (s. Luzerner Kantonsblatt Nr. 6 vom 9. Februar 2019, S. 375, und Gesetzessammlung des Kantons Luzern [2019-005](https://www.luzernerkantonsblatt.ch/Kantonsblatt/Archiv/pdf_2019/gs-19-02.pdf#pagemode=bookmarks&page=4)).
+[^art_2a-3]: Das Bundesgericht hat § 2a Absätze 1, 2 und 4 mit Urteil 8C_228/2018 vom 22. Januar 2019 in der für das Jahr 2017 gültig gewesenen Fassung als bundesrechtswidrig aufgehoben. In der Folge hat der Regierungsrat auch die während des Jahres 2018 in Kraft gewesene Fassung der Bestimmung mit Beschluss vom 5. Februar 2019 rückwirkend auf den 1. Januar 2018 geändert (s. Luzerner Kantonsblatt Nr. 6 vom 9. Februar 2019, S. 377, und Gesetzessammlung des Kantons Luzern [2019-006](https://www.luzernerkantonsblatt.ch/Kantonsblatt/Archiv/pdf_2019/gs-19-02.pdf#pagemode=bookmarks&page=7)).
 
 ### § 2b Leistungen bei mehreren Ansprüchen <a id="art-2b"></a>
 
@@ -69,20 +68,20 @@ beschliesst:
 
 ### § 3 Anrechenbare Prämien <a id="art-3"></a>
 
-<sup>1</sup> Zur Berechnung des Anspruchs auf Prämienverbilligung für das Jahr 2017 gelten in den einzelnen Prämienregionen die folgenden Richtprämien pro Jahr in Franken:
+<sup>1</sup> Zur Berechnung des Anspruchs auf Prämienverbilligung für das Jahr 2018 gelten in den einzelnen Prämienregionen die folgenden Richtprämien pro Jahr in Franken:
 
 - a. Prämienregion 1:
-  - 1. Erwachsene · 4296.–
-  - 2. junge Erwachsene · 3984.–
-  - 3. Kinder · 996.–
+  - 1. Erwachsene · 4428.–
+  - 2. junge Erwachsene · 4128.–
+  - 3. Kinder · 1044.–
 - b. Prämienregion 2:
-  - 1. Erwachsene · 3960.–
-  - 2. junge Erwachsene · 3672.–
-  - 3. Kinder · 912.–
+  - 1. Erwachsene · 4068.–
+  - 2. junge Erwachsene · 3804.–
+  - 3. Kinder · 960.–
 - c. Prämienregion 3:
-  - 1. Erwachsene · 3792.–
-  - 2. junge Erwachsene · 3528.–
-  - 3. Kinder · 876.–
+  - 1. Erwachsene · 3900.–
+  - 2. junge Erwachsene · 3648.–
+  - 3. Kinder · 912.–
 
 <sup>2</sup> Für Personen, die Ergänzungsleistungen zur AHV/IV beziehen, gelten die vom Bund für die Berechnung der Ergänzungsleistungen festgelegten Durchschnittsprämien für die obligatorische Krankenpflegeversicherung.
 
