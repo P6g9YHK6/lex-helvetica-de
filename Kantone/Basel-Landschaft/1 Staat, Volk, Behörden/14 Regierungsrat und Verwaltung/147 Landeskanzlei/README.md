@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [147.11](147.11%20Dienstordnung%20der%20Landeskanzlei%20%28Do%20LKA%29.md) | Dienstordnung der Landeskanzlei | Do LKA | 2003-09-01 | 2015-03-03 ([BL 2015.012](https://bl.clex.ch/api/de/change_documents/file_dictionaries/154/pdf_file)) |
-| [147.13](147.13%20Verordnung%20%C3%BCber%20die%20Raumnutzung%20im%20Regierungsgeb%C3%A4ude%20%28VRG%29.md) | Verordnung über die Raumnutzung im Regierungsgebäude | VRG | 1989-01-01 | 1989-01-01 |
+| [147.13](147.13%20Verordnung%20%C3%BCber%20die%20Raumnutzung%20im%20Regierungsgeb%C3%A4ude%20%28VRG%29.md) | Verordnung über die Raumnutzung im Regierungsgebäude | VRG | 1989-01-01 | 2018-01-01 ([BL 2017.080](https://bl.clex.ch/api/de/change_documents/file_dictionaries/416/pdf_file)) |
