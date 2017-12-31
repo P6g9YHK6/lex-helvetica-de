@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [0.653.215.8](0.653.215.8%20Briefwechsel%20mit%20Australien%20%C3%BCber%20die%20vorzeitige%20Anwendung%20des%20Amtshilfe%C3%BCbereinkommens%20%282016%29.md) | Briefwechsel vom 8./14. Dezember 2016 zwischen der Schweiz und Australien über die vorzeitige Anwendung des Amtshilfeübereinkommens |  | 2017-01-01 | 2017-01-01 ([AS 2016 5279](https://fedlex.data.admin.ch/eli/oc/2016/831)) |
 | [0.653.223.2](0.653.223.2%20Briefwechsel%20mit%20Kanada%20%C3%BCber%20die%20vorzeitige%20Anwendung%20des%20Amtshilfe%C3%BCbereinkommens%20%282016%29.md) | Briefwechsel vom 9./22. Dezember 2016 zwischen der Schweiz und Kanada über die vorzeitige Anwendung des Amtshilfeübereinkommens |  | 2017-01-01 | 2017-10-17 ([AS 2017 5241](https://fedlex.data.admin.ch/eli/oc/2017/581)) |
 | [0.653.228.1](0.653.228.1%20Briefwechsel%20mit%20der%20Republik%20Korea%20%C3%BCber%20die%20vorzeitige%20Anwendung%20des%20Amtshilfe%C3%BCbereinkommens%20%282016%29.md) | Briefwechsel vom 26. Oktober/16. November 2016 zwischen der Schweiz und der Republik Korea über die vorzeitige Anwendung des Amtshilfeübereinkommens |  | 2017-01-01 | 2017-01-01 ([AS 2016 5283](https://fedlex.data.admin.ch/eli/oc/2016/832)) |
+| [0.653.228.5](0.653.228.5%20Briefwechsel%20mit%20Costa%20Rica%20zur%20Anwendbarkeit%20des%20Amtshilfe%C3%BCbereinkommens%20auf%20fr%C3%BChere%E2%80%A6%20%282017%29.md) | Briefwechsel vom 1./6. Dezember 2017 zwischen der Schweiz und Costa Rica zur Anwendbarkeit des Amtshilfeübereinkommens auf frühere Besteuerungszeiträume |  | 2018-01-01 | 2018-01-01 ([AS 2018 243](https://fedlex.data.admin.ch/eli/oc/2018/37)) |
 | [0.653.236.731](0.653.236.731%20Briefwechsel%20mit%20Guernsey%20%C3%BCber%20die%20vorzeitige%20Anwendung%20des%20Amtshilfe%C3%BCbereinkommens%20%282016%29.md) | Briefwechsel vom 26. Oktober/10. November 2016 zwischen der Schweiz und Guernsey über die vorzeitige Anwendung des Amtshilfeübereinkommens |  | 2017-01-01 | 2017-01-01 ([AS 2016 4759](https://fedlex.data.admin.ch/eli/oc/2016/760)) |
 | [0.653.236.736](0.653.236.736%20Briefwechsel%20mit%20der%20Insel%20Man%20%C3%BCber%20die%20vorzeitige%20Anwendung%20des%20Amtshilfe%C3%BCbereinkommens%20%282016%29.md) | Briefwechsel vom 26. Oktober/5. Dezember 2016 zwischen der Schweiz und der Insel Man über die vorzeitige Anwendung des Amtshilfeübereinkommens |  | 2017-01-01 | 2017-01-01 ([AS 2016 5287](https://fedlex.data.admin.ch/eli/oc/2016/833)) |
 | [0.653.236.752](0.653.236.752%20Briefwechsel%20mit%20Jersey%20%C3%BCber%20die%20vorzeitige%20Anwendung%20des%20Amtshilfe%C3%BCbereinkommens%20%282016%29.md) | Briefwechsel vom 26. Oktober/10. November 2016 zwischen der Schweiz und Jersey über die vorzeitige Anwendung des Amtshilfeübereinkommens |  | 2017-01-01 | 2017-01-01 ([AS 2016 4761](https://fedlex.data.admin.ch/eli/oc/2016/761)) |
