@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [830.100](830.100%20Gesetz%20%C3%BCber%20die%20Geb%C3%A4udeversicherung%20im%20Kanton%20Graub%C3%BCnden%20%28Geb%C3%A4udeversicherungsgesetz%2C%20GebVG%29.md) | Gesetz über die Gebäudeversicherung im Kanton Graubünden | Gebäudeversicherungsgesetz, GebVG | 2000-11-26 | 2011-01-01 ([GR 2010-023](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2227/pdf_file)) |
+| [830.100](830.100%20Gesetz%20%C3%BCber%20die%20Geb%C3%A4udeversicherung%20im%20Kanton%20Graub%C3%BCnden%20%28Geb%C3%A4udeversicherungsgesetz%2C%20GebVG%29.md) | Gesetz über die Gebäudeversicherung im Kanton Graubünden | Gebäudeversicherungsgesetz, GebVG | 2000-11-26 | 2018-01-01 ([GR 2017-032](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3352/pdf_file)) |
 | [830.110](830.110%20Verordnung%20zum%20Gesetz%E2%80%A6%20%28Verordnung%20zum%20Geb%C3%A4udeversicherungsgesetz%2C%20VOzGebVG%29.md) | Verordnung zum Gesetz über die Gebäudeversicherung im Kanton Graubünden | Verordnung zum Gebäudeversicherungsgesetz, VOzGebVG | 2011-01-01 | 2016-01-01 ([GR 2015-020](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3037/pdf_file)) |
