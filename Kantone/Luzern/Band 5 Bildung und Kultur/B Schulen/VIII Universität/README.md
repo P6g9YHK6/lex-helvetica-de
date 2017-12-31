@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 59](https://img.shields.io/badge/Erlasse-59-A3261F)
+![Erlasse: 60](https://img.shields.io/badge/Erlasse-60-A3261F)
 
 ## Erlasse
 
@@ -67,3 +67,4 @@
 | [543a](543a%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung | Interkantonale Universitätsvereinbarung, IUV | 1999-01-01 | 1999-01-01 |
 | [545a](545a%20Studien-%20und%20Pr%C3%BCfungsordnung%20der%20Wirtschaftswissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Luzern.md) | Studien- und Prüfungsordnung der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern |  | 2016-08-01 | 2016-08-01 ([LU 2016-29](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2067/pdf_file)) |
 | [545b](545b%20Promotionsordnung%20der%20Wirtschaftswissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Luzern.md) | Promotionsordnung der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern |  | 2016-10-01 | 2016-10-01 ([LU 2016-47](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2085/pdf_file)) |
+| [545c](545c%20Reglement%20%C3%BCber%20das%20Weiterbildungsangebot%20%28kumulatives%20Masterprogramm%29%20%C2%ABHumanitarian%20Leadership%C2%BB%E2%80%A6.md) | Reglement über das Weiterbildungsangebot (kumulatives Masterprogramm) «Humanitarian Leadership» der Universität Luzern und des Internationalen Komitees des Roten Kreuzes | Reglement «MAS in Humanitarian Leadership» | 2018-01-01 | 2018-01-01 ([LU 2017-121](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2234/pdf_file)) |
