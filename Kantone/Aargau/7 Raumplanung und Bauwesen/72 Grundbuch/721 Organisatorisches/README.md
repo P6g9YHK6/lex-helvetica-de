@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [721.115](721.115%20Kantonale%20Grundbuchverordnung%20%28KGBV%29.md) | Kantonale Grundbuchverordnung | KGBV | 2009-07-01 | 2015-10-01 ([AG 2017/9-15](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1127/pdf_file)) |
+| [721.115](721.115%20Kantonale%20Grundbuchverordnung%20%28KGBV%29.md) | Kantonale Grundbuchverordnung | KGBV | 2009-07-01 | 2018-01-01 |
