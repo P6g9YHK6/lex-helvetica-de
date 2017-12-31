@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [725.116.21](725.116.21%20Verordnung%20%C3%BCber%20die%20Verwendung%20der%20zweckgebundenen%20Mineral%C3%B6lsteuer%20und%20weiterer%E2%80%A6%20%28MinVV%29.md) | Verordnung vom 7. November 2007 über die Verwendung der zweckgebundenen Mineralölsteuer und weiterer für den Strassenverkehr zweckgebundener Mittel (MinVV) | MinVV | 2008-01-01 | 2016-01-01 ([AS 2015 2271](https://fedlex.data.admin.ch/eli/oc/2015/424)) |
 | [725.116.22](725.116.22%20Verordnung%20%C3%BCber%20die%20Verwendung%20der%20zweckgebundenen%20Mineral%C3%B6lsteuer%20f%C3%BCr%20Massnahmen%E2%80%A6%20%28MinLV%29.md) | Verordnung vom 29. Juni 2011 über die Verwendung der zweckgebundenen Mineralölsteuer für Massnahmen im Luftverkehr (MinLV) | MinLV | 2011-08-01 | 2016-01-01 ([AS 2015 4941](https://fedlex.data.admin.ch/eli/oc/2015/809)) |
 | [725.116.3](725.116.3%20Bundesgesetz%20%C3%BCber%20die%20Leistungen%20des%20Bundes%20zur%20Behebung%20der%20Unwettersch%C3%A4den%20im%20Jahr%202005%20im%20Kanton%E2%80%A6.md) | Bundesgesetz vom 19. Dezember 2008 über die Leistungen des Bundes zur Behebung der Unwetterschäden im Jahr 2005 im Kanton Obwalden |  | 2009-09-01 | 2009-09-01 ([AS 2009 4217](https://fedlex.data.admin.ch/eli/oc/2009/512)) |
+| [725.13](725.13%20Bundesgesetz%20%C3%BCber%20den%20Fonds%20f%C3%BCr%20die%20Nationalstrassen%20und%20den%20Agglomerationsverkehr%20%28NAFG%29.md) | Bundesgesetz vom 30. September 2016 über den Fonds für die Nationalstrassen und den Agglomerationsverkehr (NAFG) | NAFG | 2018-01-01 | 2018-01-01 ([AS 2017 5205](https://fedlex.data.admin.ch/eli/oc/2017/573)) |
 | [725.13](725.13%20Bundesgesetz%20%C3%BCber%20den%20Infrastrukturfonds%20f%C3%BCr%20den%20Agglomerationsverkehr%E2%80%A6%20%28Infrastrukturfondsgesetz%2C%20IFG%29%20%282006%29.md) | Bundesgesetz vom 6. Oktober 2006 über den Infrastrukturfonds für den Agglomerationsverkehr, das Nationalstrassennetz sowie Hauptstrassen in Berggebieten und Randregionen (Infrastrukturfondsgesetz, IFG) | IFG | 2008-01-01 | 2016-01-01 ([AS 2015 4009](https://fedlex.data.admin.ch/eli/oc/2015/672)) |
 | [725.14](725.14%20Bundesgesetz%20%C3%BCber%20den%20Strassentransitverkehr%20im%20Alpengebiet%20%28STVG%29.md) | Bundesgesetz vom 17. Juni 1994 über den Strassentransitverkehr im Alpengebiet (STVG) | STVG | 1995-01-01 | 2016-09-01 ([AS 2016 2997](https://fedlex.data.admin.ch/eli/oc/2016/505)) |
 | [725.151](725.151%20Bundesbeschluss%20betreffend%20die%20Genehmigung%20des%20Abkommens%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20den%20Bau%E2%80%A6.md) | Bundesbeschluss vom 17. Dezember 1958 betreffend die Genehmigung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über den Bau und Betrieb eines Strassentunnels unter dem Grossen St. Bernhard |  | 1959-06-13 | 1959-06-13 ([AS 1959 1331](https://fedlex.data.admin.ch/eli/oc/1959/1331_1385_1385)) |
