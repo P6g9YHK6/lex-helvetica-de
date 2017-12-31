@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [615.11](615.11%20Geb%C3%BChrentarif%20%28GT%29.md) | Gebührentarif | GT | 2005-08-01 | 2017-10-01 ([SO GS 2017, 27](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1178/pdf_file)) |
+| [615.11](615.11%20Geb%C3%BChrentarif%20%28GT%29.md) | Gebührentarif | GT | 2005-08-01 | 2018-01-01 ([SO GS 2016, 39](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1196/pdf_file)) |
 | [615.157.5](615.157.5%20Geb%C3%BChren%20des%20Kantonalen%20Gew%C3%A4sserschutzlaboratoriums.md) | Gebühren des Kantonalen Gewässerschutzlaboratoriums |  | 1973-01-12 | 1976-01-12 |
