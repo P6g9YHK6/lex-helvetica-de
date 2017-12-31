@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [211.2.1](211.2.1%20Zivilstandsgesetz%20%28ZStG%29.md) | Zivilstandsgesetz | ZStG | 2004-01-01 | 2016-01-01 ([FR 2015_054](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4239/pdf_file)) |
+| [211.2.1](211.2.1%20Zivilstandsgesetz%20%28ZStG%29.md) | Zivilstandsgesetz | ZStG | 2004-01-01 | 2018-01-01 ([FR 2017_118](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5065/pdf_file)) |
 | [211.2.11](211.2.11%20Zivilstandsreglement%20%28ZStR%29.md) | Zivilstandsreglement | ZStR | 1987-01-01 | 2017-01-01 ([FR 2016_057](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4569/pdf_file)) |
