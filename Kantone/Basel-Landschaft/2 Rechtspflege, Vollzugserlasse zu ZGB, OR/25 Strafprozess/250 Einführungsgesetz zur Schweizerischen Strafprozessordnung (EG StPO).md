@@ -4,7 +4,7 @@ nr: "250"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 short: "EG StPO"
 link: "https://bl.clex.ch/app/de/texts_of_law/250"
-version_date: "2015-01-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "2009-03-12"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EG StPO)
 
-Vom 12.03.2009 (Stand 01.01.2015)
+Vom 12.03.2009 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -332,6 +332,8 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>5</sup> Auf Ersuchen übermittelt das Gericht oder die Strafbehörde den Empfängerinnen oder den Empfängern der Meldung die notwendigen Angaben. Soweit erforderlich kann Akteneinsicht gewährt werden.
 
+<sup>6</sup> Auf Ersuchen oder von sich aus informieren das Gericht oder die Strafbehörde die für das Bedrohungsmanagement zuständige Stelle über hängige oder abgeschlossene Strafverfahren. Sie übermitteln die notwendigen Angaben und gewähren Akteneinsicht, soweit die für das Bedrohungsmanagement zuständige Stelle dies zur Erfüllung ihrer gesetzlichen Aufgabe benötigt. Die Bestimmungen der Absätze 2 bis 5 sowie § 30 sind nicht anwendbar.
+
 [^art_28-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
 [^art_29-1]: SR [311.0](https://db.clex.ch/link/Bund/311.0/de)
 
@@ -499,5 +501,5 @@ GS 37.0085
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3001)
-- [Anhang 2: Alte StPO](https://bl.clex.ch/api/annex_document_dictionaries/3002)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3433)
+- [Anhang 2: Alte StPO](https://bl.clex.ch/api/annex_document_dictionaries/3434)
