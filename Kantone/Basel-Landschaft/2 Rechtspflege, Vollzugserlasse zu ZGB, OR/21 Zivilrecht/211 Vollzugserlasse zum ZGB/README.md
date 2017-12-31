@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -16,10 +16,11 @@
 | [211.22](211.22%20Verordnung%20%C3%BCber%20die%20Beaufsichtigung%20der%20Stiftungen%20und%20der%20Vorsorgeeinrichtungen%20%28VBSV%29.md) | Verordnung über die Beaufsichtigung der Stiftungen und der Vorsorgeeinrichtungen | VBSV | 2005-01-01 | 2005-01-01 |
 | [211.5](211.5%20Dekret%20%C3%BCber%20die%20Kostentragung%20der%20amtlichen%20Vermessung.md) | Dekret über die Kostentragung der amtlichen Vermessung |  | 2006-01-01 | 2013-01-01 |
 | [211.501](211.501%20Vertrag%20zwischen%20dem%20Bund%20und%20den%20Kantonen%20betreffend%20der%20Abgeltung%20und%20der%20Modalit%C3%A4ten%E2%80%A6.md) | Vertrag zwischen dem Bund und den Kantonen betreffend der Abgeltung und der Modalitäten des Austauschs von Geobasisdaten des Bundesrechts unter Behörden |  | 2016-10-01 | 2016-10-01 ([BL 2016.051](https://bl.clex.ch/api/de/change_documents/file_dictionaries/293/pdf_file)) |
-| [211.53](211.53%20Kantonale%20Verordnung%20%C3%BCber%20die%20amtliche%20Vermessung%20%28KVAV%29.md) | Kantonale Verordnung über die amtliche Vermessung | KVAV | 1997-01-01 | 2012-07-01 |
+| [211.53](211.53%20Kantonale%20Verordnung%20%C3%BCber%20die%20amtliche%20Vermessung%20%28KVAV%29.md) | Kantonale Verordnung über die amtliche Vermessung | KVAV | 1997-01-01 | 2018-01-01 ([BL 2017.074](https://bl.clex.ch/api/de/change_documents/file_dictionaries/409/pdf_file)) |
 | [211.55](211.55%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Nachf%C3%BChrungsarbeiten%20in%20der%20amtlichen%20Vermessung.md) | Verordnung über die Gebühren für die Nachführungsarbeiten in der amtlichen Vermessung |  | 2006-01-01 | 2015-01-01 ([BL 2015.004](https://bl.clex.ch/api/de/change_documents/file_dictionaries/145/pdf_file)) |
 | [211.57](211.57%20Geb%C3%BChrenverordnung%20f%C3%BCr%20Geobasisdaten%20und%20Geodienste%20%28GeoGV%29.md) | Gebührenverordnung für Geobasisdaten und Geodienste | GeoGV | 2003-11-01 | 2015-01-01 ([BL 2015.004](https://bl.clex.ch/api/de/change_documents/file_dictionaries/145/pdf_file)) |
 | [211.58](211.58%20Kantonale%20Verordnung%20%C3%BCber%20Geoinformation%20%28KGeoIV%29.md) | Kantonale Verordnung über Geoinformation | KGeoIV | 2005-09-01 | 2018-01-01 ([BL 2017.032](https://bl.clex.ch/api/de/change_documents/file_dictionaries/363/pdf_file)) |
+| [211.59](211.59%20Kantonale%20Verordnung%20%C3%BCber%20den%20Kataster%20der%20%C3%B6ffentlich-rechtlichen%20Eigentumsbeschr%C3%A4nkungen%20%28K%C3%96REBKV%29.md) | Kantonale Verordnung über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen | KÖREBKV | 2018-01-01 | 2018-01-01 ([BL 2017.074](https://bl.clex.ch/api/de/change_documents/file_dictionaries/409/pdf_file)) |
 | [211.61](211.61%20Verordnung%20%C3%BCber%20das%20EDV-Grundbuch%20%28GBV%20BL%29.md) | Verordnung über das EDV-Grundbuch | GBV BL | 2005-10-01 | 2015-01-01 ([BL 2014.107](https://bl.clex.ch/api/de/change_documents/file_dictionaries/114/pdf_file)) |
 | [211.62](211.62%20Verordnung%20%C3%BCber%20die%20Ver%C3%B6ffentlichung%20von%20Eigentums%C3%BCbertragungen.md) | Verordnung über die Veröffentlichung von Eigentumsübertragungen |  | 1994-01-01 | 2007-08-01 |
 | [211.71](211.71%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20zum%20Zivilrecht%20%28GebV%29.md) | Verordnung über die Gebühren zum Zivilrecht | GebV | 2006-01-01 | 2013-01-01 |
