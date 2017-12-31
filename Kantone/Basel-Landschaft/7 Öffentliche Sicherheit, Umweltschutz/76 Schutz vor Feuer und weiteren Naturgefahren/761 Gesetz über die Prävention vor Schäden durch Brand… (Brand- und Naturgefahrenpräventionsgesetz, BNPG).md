@@ -4,160 +4,178 @@ nr: "761"
 title: "Gesetz über die Prävention vor Schäden durch Brand- und gravitative Naturgefahren"
 short: "Brand- und Naturgefahrenpräventionsgesetz, BNPG"
 link: "https://bl.clex.ch/app/de/texts_of_law/761"
-version_date: "2014-01-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "2017-01-12"
 in_force_since: "2001-01-01"
 source_format: "lexwork"
 ---
 
-# Gesetz über den Feuerschutz
+# Gesetz über die Prävention vor Schäden durch Brand- und gravitative Naturgefahren
 
-Vom 12.01.1981 (Stand 01.01.2014)
+(Brand- und Naturgefahrenpräventionsgesetz, BNPG)
 
-Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
+Vom 12.01.2017 (Stand 01.01.2018)
 
-[^preamble-1]: In der Volksabstimmung vom 5. April 1981 angenommen.
+Der Landrat des Kantons Basel-Landschaft,
 
-## 1 Allgemeines
+gestützt auf § 63 Absatz 1 der Kantonsverfassung vom 17. Mai 1984[^preamble-1],
 
-### § 1 Grundsatz <a id="art-1"></a>
+beschliesst:[^preamble-2]
 
-<sup>1</sup> Der Kanton hat durch geeignete Massnahmen dafür zu sorgen, dass Personen und Sachen vor Schaden durch Feuer oder Explosion bestmöglich geschützt sind.
+[^preamble-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de/art63)
+[^preamble-2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 16. März 2017. Mit Verfügung der Landeskanzlei vom 17. März 2017 für rechtskräftig erklärt.
 
-### § 2 Zuständigkeit <a id="art-2"></a>
+## 1 Allgemeine Bestimmungen
 
-<sup>1</sup> Mit der Erfüllung dieser Aufgabe wird die Basellandschaftliche Gebäudeversicherung (im folgenden: BGV) beauftragt.
+### § 1 Zweck und Regelungsbereich <a id="art-1"></a>
 
-<sup>2</sup> Sie fördert die Schadenverhütung und -bekämpfung durch Beiträge.
+<sup>1</sup> Dieses Gesetz bezweckt:
 
-<sup>3</sup> Sie kann bestimmte Aufgaben den Gemeinden oder anerkannten Fachorganisationen übertragen.
+- a. den vorbeugenden Schutz von Personen vor Bränden;
+- b. den vorbeugenden Schutz von Bauten und Anlagen vor Brandschäden sowie vor Schäden durch gravitative Naturgefahren.
 
-<sup>4</sup> Sie sorgt für die notwendige Zusammenarbeit mit allen auf diesem Gebiete zuständigen Behörden.
+<sup>2</sup> Es regelt die dazu notwendigen Sorgfaltspflichten und Schutzmassnahmen.
 
-<sup>5</sup> Die Verwaltungskommission erlässt die erforderlichen allgemeinen Richtlinien.
+### § 2 Sorgfaltspflichten <a id="art-2"></a>
 
-### § 3 Beiträge privater Versicherungen <a id="art-3"></a>
+<sup>1</sup> Jede Person ist verpflichtet, Brandschäden oder Schäden durch gravitative Naturgefahren zu verhindern oder zu begrenzen, soweit es ihr möglich und zumutbar ist.
 
-<sup>1</sup> Der Regierungsrat bestimmt die Höhe der jährlichen Beiträge, welche die privaten Versicherungen zur Förderung der Schadenverhütung und -bekämpfung zu leisten haben.
+<sup>2</sup> Die Sorgfaltspflichten zur Verhinderung von Brandschäden richten sich nach den Brandschutzvorschriften der Vereinigung Kantonaler Feuerversicherungen (VKF).
 
-## 2 Schadenverhütung
+<sup>3</sup> Die Eigentümer und Eigentümerinnen oder die Betreiber und Betreiberinnen von Feuerungsanlagen lassen diese hinsichtlich der Brandsicherheit periodisch durch eine Fachperson überprüfen. Das Dekret regelt die Einzelheiten.
 
-### § 4 Sorgfaltspflicht <a id="art-4"></a>
+### § 3 Definitionen <a id="art-3"></a>
 
-<sup>1</sup> Jedermann hat im Umgang mit feuer- und explosionsgefährlichen Stoffen, technischen Einrichtungen sowie Energien die erforderliche Vorsicht walten zulassen.
+<sup>1</sup> Die Definition der «Bauten und Anlagen» im Sinne dieses Gesetzes richtet sich nach der kantonalen Raumplanungs- und Baugesetzgebung.
 
-### § 5 Anforderungen an technische Anlagen <a id="art-5"></a>
+<sup>2</sup> «Brandschäden» im Sinne dieses Gesetzes sind Schäden, die aufgrund von Feuer, Rauch, Hitze, Blitzschlag oder Explosion entstehen.
 
-<sup>1</sup> Feuerungs-, Wärme- und andere technische Anlagen sind feuer- und explosionssicher zu erstellen und zu betreiben.
+<sup>3</sup> «Gravitative Naturgerfahren» im Sinne dieses Gesetzes sind Hochwasser, Überschwemmung, Steinschlag und Erdrutsch.
 
-<sup>2</sup> Alle dem Brandschutz dienenden Anlagen sind ordnungsgemäss zu unterhalten.
+<sup>4</sup> «Schutzmassnahmen» im Sinne dieses Gesetzes sind bauliche, technische, personelle und organisatorische Massnahmen.
 
-### § 6 Technische Vorschriften <a id="art-6"></a>
+<sup>5</sup> «Wiederkehrperiode» im Sinne dieses Gesetzes ist die Zeitspanne, in der sich ein Ereignis mit vergleichbarer Intensität wiederholt.
 
-<sup>1</sup> Der Regierungsrat kann anerkannte technische Wegleitungen auf dem Gebiet des Brandschutzes verbindlich erklären. Er kann ergänzende und in besonderen Fällen abweichende Bestimmungen erlassen.
+## 2 Schutzmassnahmen
 
-### § 7 Fluchtwege <a id="art-7"></a>
+### 2.1 Brandschäden
 
-<sup>1</sup> Gebäude, in denen sich zeitweilig oder ständig viele Menschen aufhalten, sind mit hinreichenden Fluchtwegen zu versehen.
+#### § 4 Umfang <a id="art-4"></a>
 
-<sup>2</sup> Diese sind sicher auszubauen, deutlich zu kennzeichnen und jederzeit freizuhalten.
+<sup>1</sup> Schutzmassnahmen gegen Brandschäden haben Personen sowie Bauten und Anlagen zu schützen und richten sich nach den Brandschutzvorschriften der VKF.
 
-### § 8 Brandschutzmassnahmen <a id="art-8"></a>
+#### § 5 Brandschutzabstände <a id="art-5"></a>
 
-<sup>1</sup> Für die zu treffenden Brandschutzmassnahmen in Gebäuden sind massgebend:
+<sup>1</sup> Zwischen Gebäuden gelten Brandschutzabstände. Diese richten sich nach der entsprechenden Brandschutzrichtlinie der VKF.
 
-- a. Zweckbestimmung, Bauart und Standort,
-- b. Grundfläche und Höhe,
-- c. Brandbelastung,
-- d. Zahl der Personen, die sich im Gebäude aufhalten,
-- e. Brennbarkeit der vorhandenen Materialien,
-- f. Verqualmungsgefahr.
+<sup>2</sup> Der Brandschutzabstand eines Gebäudes zur Grundstücksgrenze muss so gross sein, dass er auf den benachbarten Grundstücken keine Eigentumsbeschränkung bewirkt. Der Regierungsrat regelt die Einzelheiten.
 
-### § 9 Brandschutzauflagen <a id="art-9"></a>
+<sup>3</sup> Die Brandschutzabstände gelten zusätzlich zu den Abstandsvorschriften der Raumplanungs- und Baugesetzgebung.
 
-<sup>1</sup> Der Regierungsrat bestimmt die Gebäudekategorien und die technischen Einrichtungen, bei denen die BGV im Baubewilligungsverfahren die Brandschutzauflagen festzusetzen hat.
+#### § 6 Bestandesgarantie <a id="art-6"></a>
 
-<sup>2</sup> Bei allen anderen Baugesuchen haben die Bewilligungsbehörden die Brandschutzauflagen festzulegen.
+<sup>1</sup> Teile von Bauten und Anlagen, die vor dem Inkrafttreten dieses Gesetzes erstellt worden sind und die Brandschutzabstände gemäss § 5 unterschreiten, haben eine Bestandesgarantie.
 
-<sup>3</sup> Abnahmekontrollen bleiben vorbehalten.
+#### § 7 Anordnung <a id="art-7"></a>
 
-### § 10 Kontrollen <a id="art-10"></a>
+<sup>1</sup> Schutzmassnahmen gegen Brandschäden werden angeordnet, wenn eine Baute oder Anlage erstellt, erweitert, abgeändert oder in der Benützungsart geändert wird und dazu eine Baubewilligung oder eine arbeitsgesetzliche Plangenehmigung erforderlich ist.
 
-<sup>1</sup> Der Regierungsrat erlässt Bestimmungen über Feuerschau und Brandschutzkontrollen aller Art.
+<sup>2</sup> Vorbehalten bleibt § 8 Absatz 2.
 
-### § 11 Kaminfeger <a id="art-11"></a>
+#### § 8 Brandschutzkontrollen <a id="art-8"></a>
 
-<sup>1</sup> Der Regierungsrat erlässt Vorschriften über den Kaminfegerdienst und den Kaminfegertarif.
+<sup>1</sup> Die Basellandschaftliche Gebäudeversicherung (BGV) kann Bauten und Anlagen hinsichtlich der Einhaltung von Brandschutzvorschriften kontrollieren.
 
-### § 12 Mängelbehebung <a id="art-12"></a>
+<sup>2</sup> Sind Brandschutzvorschriften nicht eingehalten, ordnet die BGV die erforderlichen Schutzmassnahmen an.
 
-<sup>1</sup> Mängel sind dem Eigentümer unverzüglich schriftlich zu melden.
+### 2.2 Schäden durch gravitative Naturgefahren
 
-<sup>2</sup> Für die Behebung der Mängel ist eine angemessene Frist einzuräumen.
+#### § 9 Umfang <a id="art-9"></a>
 
-<sup>3</sup> Ist die Gefahr besonders gross, sind Sofortmassnahmen zu treffen.
+<sup>1</sup> Schutzmassnahmen gegen Schäden durch gravitative Naturgefahren haben Bauten und Anlagen zu schützen und richten sich nach den Schutzzielen gemäss § 10.
 
-<sup>4</sup> Nicht fristgerecht behobene Mängel sind von den Kontrollorganen der BGV zu melden. Diese ist berechtigt, alle erforderlichen Massnahmen, insbesondere eine Ersatzvornahme zulasten des Pflichtigen, anzuordnen.
+#### § 10 Schutzziele <a id="art-10"></a>
 
-## 3 Schadenbekämpfung
+<sup>1</sup> Das Schutzziel gegenüber:
 
-### § 13 … <a id="art-13"></a>
+- a. Hochwasser, Überschwemmung, Steinschlag und spontanem Erdrutsch ist die Verhinderung von Schäden aufgrund dieser Ereignisse mit einer Wiederkehrperiode bis 100 Jahre;
+- b. permanentem Erdrutsch ist die Verhinderung von Schäden aufgrund der aktuellen und der voraussichtlichen Rutschintensität.
 
-### § 14 … <a id="art-14"></a>
+#### § 11 Anordnung <a id="art-11"></a>
 
-### § 15 … <a id="art-15"></a>
+<sup>1</sup> Schutzmassnahmen gegen Schäden durch gravitative Naturgefahren werden angeordnet, wenn eine Baute oder Anlage erstellt, erweitert, abgeändert oder in der Benützungsart geändert wird und dazu eine Baubewilligung erforderlich ist. Vorbehalten bleibt § 12.
 
-### § 16 … <a id="art-16"></a>
+<sup>2</sup> Sie müssen wirtschaftlich sein, und ihre Kosten dürfen nicht unverhältnismässig im Vergleich zu den Kosten der übrigen baulichen Massnahmen sein.
 
-### § 17 … <a id="art-17"></a>
+<sup>3</sup> Sie werden nicht angeordnet, wenn Massnahmen an der Gefahrenquelle oder gegen die Gefahrenausbreitung beschlossen, jedoch noch nicht umgesetzt sind.
 
-### § 18 … <a id="art-18"></a>
+#### § 12 Erweiterungs- und Änderungsfälle <a id="art-12"></a>
 
-### § 19 … <a id="art-19"></a>
+<sup>1</sup> Schutzmassnahmen werden in den Erweiterungs- und Änderungsfällen gemäss § 11 Absatz 1 nur dann angeordnet, wenn die Erweiterung, die Abänderung oder die Art der Benützungsänderung für den vorbeugenden Schutz vor Schäden durch gravitative Naturgefahren von Bedeutung ist.
 
-### § 20 … <a id="art-20"></a>
+### 2.3 Gemeinsame Bestimmungen
 
-### § 21 … <a id="art-21"></a>
+#### § 13 Zuständigkeiten zur Anordnung von Schutzmassnahmen <a id="art-13"></a>
 
-### § 22 … <a id="art-22"></a>
+<sup>1</sup> Zuständig zur Anordnung von Schutzmassnahmen sind:
 
-## 4 Rechtspflege
+- a. die Baubewilligungsbehörden im Rahmen der Baubewilligungsverfahren;
+- b. die Plangenehmigungsbehörde im Rahmen der arbeitsgesetzlichen Plangenehmigung;
+- c. die BGV im Fall von § 8 Absatz 2.
 
-### § 23 Beschwerde <a id="art-23"></a>
+<sup>2</sup> Die Anordnung erfolgt in den Fällen von Absatz 1 Buchstaben a und b als Auflage der BGV zur Bewilligung und im Fall von Absatz 1 Buchstabe c als Verfügung der BGV.
 
-<sup>1</sup> Gegen Verfügungen der BGV oder der Gemeinde kann innert 10 Tagen beim Regierungsrat Beschwerde erhoben werden.
+#### § 14 Benachbarte Grundstücke <a id="art-14"></a>
 
-### § 24 Strafen <a id="art-24"></a>
+<sup>1</sup> Schutzmassnahmen können auch auf benachbarten Grundstücken umgesetzt werden.
 
-<sup>1</sup> Widerhandlungen gegen die Vorschriften dieses Gesetzes und der dazugehörigen Ausführungsbestimmungen sowie gegen Verfügungen werden mit Busse bestraft, soweit nicht andere Strafbestimmungen anwendbar sind.
+<sup>2</sup> Sie sind durch Dienstbarkeiten grundbuchlich zu sichern. Diese dürfen nur mit Zustimmung der anordnenden Behörde gelöscht werden.
 
-## 5 Schlussbestimmungen
+#### § 15 Instandhaltepflicht <a id="art-15"></a>
 
-### § 25 Übergangsbestimmungen <a id="art-25"></a>
+<sup>1</sup> Die Adressaten und Adressatinnen von angeordneten Schutzmassnahmen oder deren Rechtsnachfolgende sind verpflichtet, dafür zu sorgen, dass angeordnete Schutzmassnahmen wirksam sind und dauernd in Stand gehalten werden.
 
-<sup>1</sup> Werden Bauten, Anlagen und Einrichtungen erweitert, geändert oder einem neuen Zweck zugeführt, müssen sie, soweit zumutbar, den neuen Vorschriften angepasst werden.
+<sup>2</sup> Die Instandhaltepflicht gemäss Absatz 1 gilt auch bei Schutzmassnahmen, die die BGV mit Beiträgen unterstützt hat.
 
-<sup>2</sup> Bauten, Anlagen und Einrichtungen, die vor dem Inkrafttreten dieses Gesetzes erstellt wurden, sind den neuen Bestimmungen anzupassen, wenn die Schadengefahr besonders gross ist.
+#### § 16 Kontrollen <a id="art-16"></a>
 
-### § 26 Aufhebung bisherigen Rechts <a id="art-26"></a>
+<sup>1</sup> Die BGV ist zuständig für die Kontrollen von angeordneten Schutzmassnahmen sowie von solchen, die sie mit Beiträgen unterstützt hat. Vorbehalten bleibt die Kontrollzuständigkeit der Einwohnergemeinde im Falle des kleinen Baubewilligungsverfahrens der Gemeinden.
 
-<sup>1</sup> Es werden aufgehoben:
+<sup>2</sup> Die BGV bzw. die Einwohnergemeinde können Kontrollarbeiten ganz oder teilweise Dritten übertragen.
 
-- a. die §§ 67–80 des Gesetzes vom 26. August 1963[^art_26-1] über die Versicherung von Schäden an Gebäuden, Land, Kulturen und Mobilien sowie über die Förderung der Brandverhütung und des Löschwesens (Versicherungsgesetz),
-- b. die §§ 16–19 der Vollziehungsverordnung vom 19. Dezember 1963[^art_26-2] zum Gesetz über die Versicherung von Schäden an Gebäuden, Land, Kulturen und Mobilien sowie über die Förderung der Brandverhütung und des Löschwesens (Versicherungsgesetz).
+#### § 17 Vollzug <a id="art-17"></a>
 
-[^art_26-1]: GS 22.526
-[^art_26-2]: GS 22.576
+<sup>1</sup> Der Vollzug angeordneter, nicht umgesetzter Schutzmassnahmen richtet sich nach der Gesetzgebung über das Verwaltungsverfahren. Die Direktion der BGV bzw. der Gemeinderat gelten als sachlich zuständige Direktion.
 
-### § 27 Inkrafttreten <a id="art-27"></a>
+<sup>2</sup> Die Direktion der BGV kann auf den Vollzug angeordneter, nicht umgesetzter Schutzmassnahmen verzichten und die Baute oder Anlage von deren Versicherung ausschliessen. Die Einzelheiten richten sich nach der Sachversicherungsgesetzgebung.
 
-<sup>1</sup> Der Landrat beschliesst das Inkrafttreten dieses Gesetzes.[^art_27-1]
+#### § 18 Beiträge <a id="art-18"></a>
 
-[^art_27-1]: Durch LRB vom 30. April 1981 auf den 1. Januar 1982 in Kraft gesetzt.
+<sup>1</sup> Die BGV kann Beiträge an freiwillige Schutzmassnahmen leisten.
 
-GS 27.704
+<sup>2</sup> Sie kann auch Beiträge an Schutzmassnahmen gegen Schäden durch andere als gravitative Naturgefahren leisten.
+
+<sup>3</sup> Die Verwaltungskommission der BGV (Verwaltungskommission) regelt die Beiträge im Reglement.
+
+## 3 Schlussbestimmungen
+
+### § 19 Rechtspflege <a id="art-19"></a>
+
+<sup>1</sup> Die Anfechtung von Schutzmassnahmeauflagen zu Bewilligungen richtet sich nach den Rechtspflegebestimmungen der jeweiligen Bewilligungsverfahren.
+
+<sup>2</sup> Gegen Schutzmassnahmeverfügungen der BGV kann innert 10 Tagen beim Regierungsrat Beschwerde erhoben werden. Die Beschwerde ist innert weiteren 30 Tagen zu begründen.
+
+<sup>3</sup> Gegen Beitragsverfügungen der BGV kann innert 10 Tagen bei der Verwaltungskommission Beschwerde erhoben werden. Gegen ihre Beschwerdeentscheide kann innert 10 Tagen beim Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) Beschwerde erhoben werden.
+
+### § 20 Strafbestimmung <a id="art-20"></a>
+
+<sup>1</sup> Wer die Sorgfaltspflichten gemäss § 2 vorsätzlich oder fahrlässig verletzt, wird auf Antrag mit Busse bestraft.
+
+<sup>2</sup> Die Geschädigten sowie die BGV sind zur Antragsstellung berechtigt.
+
+GS 2017.043
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/195)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2366)
