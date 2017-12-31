@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [850.1](850.1%20Sozialhilfegesetz%20%28SHG%29.md) | Sozialhilfegesetz | SHG | 2003-10-01 | 2015-06-01 |
+| [850.1](850.1%20Sozialhilfegesetz%20%28SHG%29.md) | Sozialhilfegesetz | SHG | 2003-10-01 | 2018-01-01 |
 | [850.11](850.11%20Sozialhilfeverordnung%20%28SHV%29.md) | Sozialhilfeverordnung | SHV | 2006-01-01 | 2017-01-01 |
 | [850.6](850.6%20Interkantonale%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%20%28IVSE%29.md) | Interkantonale Vereinbarung für soziale Einrichtungen | IVSE | 1987-01-01 | 2008-01-01 |
 | [850.61](850.61%20Verordnung%20des%20Regierungsrates%20zur%20Interkantonalen%20Vereinbarung%20f%C3%BCr%20soziale%E2%80%A6%20%28IVSE-Verordnung%29.md) | Verordnung des Regierungsrates zur Interkantonalen Vereinbarung für soziale Einrichtungen | IVSE-Verordnung | 2008-01-01 | 2013-01-01 |
