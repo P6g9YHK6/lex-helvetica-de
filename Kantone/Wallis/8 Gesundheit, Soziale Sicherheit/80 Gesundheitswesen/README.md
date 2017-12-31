@@ -11,7 +11,7 @@
 | [800.001](800.001%20Verordnung%20%C3%BCber%20das%20elektronische%20Informationsaustauschsystem%20im%20Gesundheitswesen.md) | Verordnung über das elektronische Informationsaustauschsystem im Gesundheitswesen |  | 2013-10-01 | 2014-09-01 |
 | [800.1](800.1%20Gesundheitsgesetz%20%28GG%29.md) | Gesundheitsgesetz | GG | 2004-01-01 | 2018-01-01 |
 | [800.10](800.10%20Gesetz%20%C3%BCber%20die%20Krankenanstalten%20und%20-institutionen%20%28GKAI%29.md) | Gesetz über die Krankenanstalten und -institutionen | GKAI | 2004-07-16 | 2017-01-01 |
-| [800.100](800.100%20Verordnung%20%C3%BCber%20das%20Spital%20Wallis.md) | Verordnung über das Spital Wallis |  | 2012-01-01 | 2015-01-01 |
+| [800.100](800.100%20Verordnung%20%C3%BCber%20das%20Spital%20Wallis.md) | Verordnung über das Spital Wallis |  | 2012-01-01 | 2018-01-01 ([VS 2018-021](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/410/pdf_file)) |
 | [800.101](800.101%20Verordnung%20%C3%BCber%20die%20Zusammensetzung%20des%20Spital%20Wallis.md) | Verordnung über die Zusammensetzung des Spital Wallis |  | 2017-01-01 | 2017-01-01 |
 | [800.102](800.102%20Reglement%20%C3%BCber%20den%20Gesundheits-%20und%20Ethikrat%20--%20800.103%20%281996%29.md) | Reglement über den Gesundheits- und Ethikrat --> 800.103 |  | 1996-12-01 | 2017-01-01 |
 | [800.102](800.102%20Verordnung%20%C3%BCber%20die%20Ombudsstelle%20f%C3%BCr%20das%20Gesundheitswesen%20und%20die%20sozialen%20Institutionen.md) | Verordnung über die Ombudsstelle für das Gesundheitswesen und die sozialen Institutionen |  | 2018-01-01 | 2018-01-01 |
