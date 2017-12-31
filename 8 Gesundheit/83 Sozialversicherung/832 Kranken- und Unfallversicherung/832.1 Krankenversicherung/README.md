@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -22,7 +22,6 @@
 | [832.106](832.106%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Pr%C3%A4mienregionen.md) | Verordnung des EDI vom 25. November 2015 über die Prämienregionen |  | 2016-01-01 | 2018-01-01 ([AS 2017 5529](https://fedlex.data.admin.ch/eli/oc/2017/597)) |
 | [832.107.24](832.107.24%20Verordnung%20des%20BAG%20%C3%BCber%20die%20H%C3%B6he%20der%20Pr%C3%A4mienr%C3%BCckerstattung%20f%C3%BCr%202017.md) | Verordnung des BAG vom 16. Februar 2017 über die Höhe der Prämienrückerstattung für 2017 |  | 2017-02-27 | 2017-02-27 ([AS 2017 631](https://fedlex.data.admin.ch/eli/oc/2017/107)) |
 | [832.108](832.108%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Festsetzung%20des%20Beitrags%20f%C3%BCr%20die%20allgemeine%20Krankheitsverh%C3%BCtung.md) | Verordnung des EDI vom 1. Juli 2016 über die Festsetzung des Beitrags für die allgemeine Krankheitsverhütung |  | 2018-01-01 | 2018-01-01 ([AS 2016 2697](https://fedlex.data.admin.ch/eli/oc/2016/431)) |
-| [832.108](832.108%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Festsetzung%20des%20Beitrags%20f%C3%BCr%20die%20allgemeine%20Krankheitsverh%C3%BCtung%E2%80%A6%20%282016-430%29.md) | Verordnung des EDI vom 1. Juli 2016 über die Festsetzung des Beitrags für die allgemeine Krankheitsverhütung für das Jahr 2017 |  | 2017-01-01 | - |
 | [832.112.1](832.112.1%20Verordnung%20%C3%BCber%20den%20Risikoausgleich%20in%20der%20Krankenversicherung%20%28VORA%29.md) | Verordnung vom 12. April 1995 über den Risikoausgleich in der Krankenversicherung (VORA) | VORA | 1996-01-01 | 2017-01-01 ([AS 2014 3481](https://fedlex.data.admin.ch/eli/oc/2014/606)) |
 | [832.112.31](832.112.31%20Verordnung%20des%20EDI%20%C3%BCber%20Leistungen%20in%20der%20obligatorischen%E2%80%A6%20%28Krankenpflege-Leistungsverordnung%2C%20KLV%29.md) | Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) | KLV | 1996-01-01 | 2017-08-03 ([AS 2017 3881](https://fedlex.data.admin.ch/eli/oc/2017/460)) |
 | [832.112.4](832.112.4%20Verordnung%20%C3%BCber%20den%20Bundesbeitrag%20zur%20Pr%C3%A4mienverbilligung%20in%20der%20Krankenversicherung%20%28VPVK%29.md) | Verordnung vom 7. November 2007 über den Bundesbeitrag zur Prämienverbilligung in der Krankenversicherung (VPVK) | VPVK | 2008-01-01 | 2016-01-01 ([AS 2015 5165](https://fedlex.data.admin.ch/eli/oc/2015/840)) |
