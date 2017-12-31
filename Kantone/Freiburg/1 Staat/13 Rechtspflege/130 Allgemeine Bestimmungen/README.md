@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [130.1](130.1%20Justizgesetz%20%28JG%29.md) | Justizgesetz | JG | 2007-01-01 | 2015-07-01 ([FR 2014_103](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4101/pdf_file)) |
+| [130.1](130.1%20Justizgesetz%20%28JG%29.md) | Justizgesetz | JG | 2007-01-01 | 2018-01-01 ([FR 2016_127](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4717/pdf_file)) |
 | [130.11](130.11%20Justizreglement%20%28JR%29.md) | Justizreglement | JR | 2008-01-01 | 2018-01-01 ([FR 2017_076](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4979/pdf_file)) |
 | [130.16](130.16%20Tarif%20des%20Kantonsgerichts%20der%20Gerichtsgeb%C3%BChren%20f%C3%BCr%20verm%C3%B6gensrechtliche%20Streitigkeiten.md) | Tarif des Kantonsgerichts der Gerichtsgebühren für vermögensrechtliche Streitigkeiten |  | 2016-02-01 | 2016-02-01 ([FR 2016_011](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4473/pdf_file)) |
 | [130.21](130.21%20Reglement%20des%20Justizrats%20%28JRR%29.md) | Reglement des Justizrats | JRR | 2008-01-01 | 2011-01-01 ([FR 2011_035](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/71/pdf_file)) |
