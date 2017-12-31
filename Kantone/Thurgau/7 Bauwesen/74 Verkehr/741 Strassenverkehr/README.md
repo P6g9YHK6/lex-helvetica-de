@@ -10,4 +10,4 @@
 |---|---|---|---|---|
 | [741.1](741.1%20Gesetz%20%C3%BCber%20die%20Strassenverkehrsabgaben%20%28SVAG%29.md) | Gesetz über die Strassenverkehrsabgaben | SVAG | 2007-01-01 | 2011-01-01 |
 | [741.11](741.11%20Strassenverkehrsabgabenverordnung%20%28SVAV%29.md) | Strassenverkehrsabgabenverordnung | SVAV | 2009-01-01 | 2011-01-01 |
-| [741.2](741.2%20Verordnung%20des%20Regierungsrates%20zum%20Strassenverkehrsgesetz%20und%20den%20Nebenerlassen.md) | Verordnung des Regierungsrates zum Strassenverkehrsgesetz und den Nebenerlassen |  | 1997-04-01 | 2015-01-01 |
+| [741.2](741.2%20Verordnung%20des%20Regierungsrates%20zum%20Strassenverkehrsgesetz%20und%20den%20Nebenerlassen.md) | Verordnung des Regierungsrates zum Strassenverkehrsgesetz und den Nebenerlassen |  | 1997-04-01 | 2018-01-01 |
