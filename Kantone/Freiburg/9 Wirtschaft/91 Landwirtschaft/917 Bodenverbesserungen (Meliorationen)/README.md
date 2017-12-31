@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [917.1](917.1%20Gesetz%20%C3%BCber%20die%20Bodenverbesserungen%20%28BVG%29.md) | Gesetz über die Bodenverbesserungen | BVG | 1991-01-01 | 2014-01-01 ([FR 2012_084](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3511/pdf_file)) |
+| [917.1](917.1%20Gesetz%20%C3%BCber%20die%20Bodenverbesserungen%20%28BVG%29.md) | Gesetz über die Bodenverbesserungen | BVG | 1991-01-01 | 2018-01-01 ([FR 2016_050](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4555/pdf_file)) |
 | [917.11](917.11%20Ausf%C3%BChrungsreglement%20zum%20Gesetz%20%C3%BCber%20die%20Bodenverbesserungen.md) | Ausführungsreglement zum Gesetz über die Bodenverbesserungen |  | 1996-07-01 | 2007-03-01 ([FR 2007_044](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/817/pdf_file)) |
 | [917.16](917.16%20Beschluss%20%C3%BCber%20die%20Kantonsbeitr%C3%A4ge%20an%20die%20Bodenverbesserungen.md) | Beschluss über die Kantonsbeiträge an die Bodenverbesserungen |  | 1996-07-01 | 2014-01-01 ([FR 2013_114](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3845/pdf_file)) |
