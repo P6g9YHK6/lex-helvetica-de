@@ -4,7 +4,7 @@ nr: "120"
 title: "Gesetz über die politischen Rechte"
 short: "GpR"
 link: "https://bl.clex.ch/app/de/texts_of_law/120"
-version_date: "2016-01-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "1981-09-07"
 in_force_since: "2006-08-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Gesetz über die politischen Rechte
 
-Vom 07.09.1981 (Stand 01.01.2016)
+Vom 07.09.1981 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -216,6 +216,8 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Sofern der Gemeinderat bei kommunalen Vorlagen sachliche Erläuterungen beilegt, haben diese den Anforderungen von Absatz 1 zu entsprechen.
 
+<sup>2<sup>bis</sup></sup> Im Falle des Behördenreferendums legt die Geschäftsordnung des Einwohnerrats fest, wer den Standpunkt der Einwohnerratsmitglieder darstellt, die die Urnenabstimmung verlangen.
+
 <sup>3</sup> Die Erläuterungen sind den Stimmberechtigten gleichzeitig mit den Vorlagen zuzustellen.
 
 ### § 20 Mehrfachabstimmungen <a id="art-20"></a>
@@ -258,7 +260,7 @@ beschliesst:[^preamble-2]
 
 ### § 25 Anordnung <a id="art-25"></a>
 
-<sup>1</sup> Die kantonalen Wahlen werden vom Regierungsrat angeordnet.
+<sup>1</sup> Die kantonalen Wahlen werden vom Regierungsrat angeordnet. Die Wahl der Mitglieder des Landrats und der Mitglieder des Regierungsrats findet gleichzeitig statt.
 
 <sup>2</sup> Die Gemeindewahlen werden vom Gemeinderat bzw. Bürgerrat angeordnet.
 
@@ -279,7 +281,7 @@ beschliesst:[^preamble-2]
 <sup>1</sup> Nach dem Mehrheitswahlverfahren werden gewählt:
 
 - a. der Regierungsrat,
-- b. das Mitglied des Ständerats
+- b. das Mitglied des Ständerats,
 - c. die Präsidien und die Mitglieder der Zivilkreisgerichte,
 - d. die Friedensrichter und deren Stellvertreter,
 - e. die Behörden der Einwohnergemeinde gemäss Gemeindeordnung,
@@ -784,7 +786,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Die §§ 54–57, 59–63, 67–74, 78, 79, 81 und 91 gelten sinngemäss auch für Referendum und Volksinitiative in der Gemeinde. Vorbehalten bleiben die Bestimmungen des Gemeindegesetzes vom 28. Mai 1970[^art_82-1].
 
-<sup>2</sup> Die Veröffentlichungen erfolgen in geeigneter Weise.
+<sup>2</sup> Die Veröffentlichungen erfolgen im amtlichen Publikationsorgan der Gemeinde.
 
 <sup>3</sup> Zuständig sind: die Gemeindeverwaltung anstelle der Landeskanzlei, der Gemeinderat bzw. der Bürgerrat anstelle des Regierungsrates, die Gemeindeversammlung bzw. der Einwohnerrat anstelle des Landrates.
 
@@ -921,4 +923,4 @@ GS 27.820
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3284)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4105)
