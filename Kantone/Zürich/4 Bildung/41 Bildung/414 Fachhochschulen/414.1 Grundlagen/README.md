@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [414.10](414.10%20Fachhochschulgesetz%20%28FaHG%29.md) | Fachhochschulgesetz | FaHG | 2007-06-01 | 2017-01-01 |
+| [414.10](414.10%20Fachhochschulgesetz%20%28FaHG%29.md) | Fachhochschulgesetz | FaHG | 2007-06-01 | 2018-01-01 |
 | [414.101](414.101%20Verordnung%20zum%20Fachhochschulgesetz%20%28VFaHG%29.md) | Verordnung zum Fachhochschulgesetz | VFaHG | 2009-08-01 | 2009-08-01 |
 | [414.102](414.102%20Finanzverordnung%20der%20Z%C3%BCrcher%20Fachhochschule%20%28FVF%29.md) | Finanzverordnung der Zürcher Fachhochschule | FVF | 2012-01-01 | 2012-01-01 |
 | [414.112](414.112%20Personalverordnung%20der%20Z%C3%BCrcher%20Fachhochschule%20%28PVF%29.md) | Personalverordnung der Zürcher Fachhochschule | PVF | 2001-12-01 | 2017-03-01 |
