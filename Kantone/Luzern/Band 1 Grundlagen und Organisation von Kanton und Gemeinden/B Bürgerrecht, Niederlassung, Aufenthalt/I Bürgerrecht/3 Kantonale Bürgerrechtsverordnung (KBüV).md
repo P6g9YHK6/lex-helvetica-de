@@ -4,22 +4,22 @@ nr: "3"
 title: "Kantonale Bürgerrechtsverordnung"
 short: "KBüV"
 link: "https://srl.lu.ch/app/de/texts_of_law/3"
-version_date: "2016-01-01"
+version_date: "2018-01-01"
 type: "Verordnung"
 adopted: "1995-05-09"
 in_force_since: "2003-07-01"
 source_format: "lexwork"
 ---
 
-# Verordnung zum Bürgerrechtsgesetz
+# Kantonale Bürgerrechtsverordnung
 
-(kBüV)
+(KBüV)
 
-vom 09.05.1995 (Stand 01.01.2016)
+vom 09.05.1995 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 6 Absatz 3, 11 Absatz 2, 27 Absatz 3, 33 und 36 des Bürgerrechtsgesetzes vom 21. November 1994[^preamble-1] sowie auf § 148 des Stimmrechtsgesetzes vom 25. Oktober 1988[^preamble-2],
+gestützt auf die §§ 6 Absatz 3, 11 Absatz 2, 32 und 36 des Kantonalen Bürgerrechtsgesetzes (KBüG) vom 15. Mai 2017[^preamble-1] sowie auf § 148 des Stimmrechtsgesetzes vom 25. Oktober 1988[^preamble-2],
 
 auf Antrag des Justizdepartementes,
 
@@ -34,11 +34,11 @@ beschliesst:
 
 #### § 1 Zuständigkeit <a id="art-1"></a>
 
-<sup>1</sup> Sofern das Bürgerrechtsgesetz oder diese Verordnung und die rechtsetzenden Erlasse der Gemeinde nichts anderes regeln, ist die für das Bürgerrechtswesen zuständige Stelle der Gemeinde der Gemeinderat.
+<sup>1</sup> Sofern das Kantonale Bürgerrechtsgesetz oder diese Verordnung und die rechtsetzenden Erlasse der Gemeinde nichts anderes regeln, ist die für das Bürgerrechtswesen zuständige Stelle der Gemeinde der Gemeinderat.
 
 #### § 2 Gesuchsunterlagen <a id="art-2"></a>
 
-<sup>1</sup> Dem Gesuch um Einbürgerung nach § 11 des Bürgerrechtsgesetzes sind die erforderlichen Auszüge aus dem Schweizerischen Personenstandsregister, ein Auszug aus dem eidgenössischen Strafregister, ein Auszug aus dem Betreibungsregister der Wohnsitzgemeinde sowie der Ausweis über den Wohnsitz oder den Aufenthalt beizulegen. Ausländische Personen haben sich zu diesem Zweck vor der Gesuchseinreichung beim zuständigen Zivilstandsamt in das Schweizerische Personenstandsregister aufnehmen zu lassen.
+<sup>1</sup> Dem Gesuch um Einbürgerung nach § 11 des Kantonalen Bürgerrechtsgesetzes sind die erforderlichen Auszüge aus dem Schweizerischen Personenstandsregister, ein Auszug aus dem eidgenössischen Strafregister, ein Auszug aus dem Betreibungsregister der Wohnsitzgemeinde sowie der Ausweis über den Wohnsitz oder den Aufenthalt beizulegen. Ausländische Personen haben sich zu diesem Zweck vor der Gesuchseinreichung beim zuständigen Zivilstandsamt in das Schweizerische Personenstandsregister aufnehmen zu lassen.
 
 <sup>2</sup> Für Gesuchsteller und Gesuchstellerinnen der gleichen Familie genügt ein einziger Familienausweis.
 
@@ -84,7 +84,7 @@ beschliesst:
 
 <sup>1</sup> Sind die Gesuchsteller oder die Gesuchstellerinnen vor der Einbürgerung in mehr als einer Gemeinde Bürger, teilt ihnen die Gemeinde vor dem Einbürgerungsentscheid mit, dass jede Person höchstens zwei Bürgerrechte haben kann.
 
-<sup>2</sup> Sie gibt ihnen zugleich Gelegenheit, innert 30 Tagen den Nachweis zu erbringen, dass sie den Verzicht auf die überzähligen Bürgerrechte erklärt haben, und macht sie auf die Konsequenzen gemäss den §§ 16 und 20 des Bürgerrechtsgesetzes aufmerksam.
+<sup>2</sup> Sie gibt ihnen zugleich Gelegenheit, innert 30 Tagen den Nachweis zu erbringen, dass sie den Verzicht auf die überzähligen Bürgerrechte erklärt haben, und macht sie auf die Konsequenzen gemäss den §§ 14 und 27 des Kantonalen Bürgerrechtsgesetzes aufmerksam.
 
 <sup>3</sup> Verzichtet ein Gesuchsteller oder eine Gesuchstellerin bei der Einbürgerung in eine luzernische Gemeinde nicht nur auf die überzähligen, sondern auf weitere bisherige luzernische Bürgerrechte, so stellt der Gemeinderat der Einbürgerungsgemeinde zusammen mit dem Einbürgerungsentscheid auch den Verlust der betreffenden luzernischen Bürgerrechte fest und teilt diesen den betroffenen Heimatgemeinden mit.
 
@@ -92,7 +92,7 @@ beschliesst:
 
 #### § 10 Rechtswirksamkeit der Einbürgerung <a id="art-10"></a>
 
-<sup>1</sup> Haben die Gesuchsteller oder Gesuchstellerinnen mehr als ein ausserkantonales Bürgerrecht und weisen sie innert 30 Tagen nach der Einbürgerung nicht nach, dass sie den Verzicht auf die überzähligen ausserkantonalen Bürgerrechte erklärt haben, wird das erworbene luzernische Gemeindebürgerrecht nicht rechtskräftig (§ 16 Bürgerrechtsgesetz).
+<sup>1</sup> Haben die Gesuchsteller oder Gesuchstellerinnen mehr als ein ausserkantonales Bürgerrecht und weisen sie innert 30 Tagen nach der Einbürgerung nicht nach, dass sie den Verzicht auf die überzähligen ausserkantonalen Bürgerrechte erklärt haben, wird das erworbene luzernische Gemeindebürgerrecht nicht rechtskräftig (§ 14 Kantonales Bürgerrechtsgesetz).
 
 #### § 11 Einbürgerung in einem andern Kanton <a id="art-11"></a>
 
