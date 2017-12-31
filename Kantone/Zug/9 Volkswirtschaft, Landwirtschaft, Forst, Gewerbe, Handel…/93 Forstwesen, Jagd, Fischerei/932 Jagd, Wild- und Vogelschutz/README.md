@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [932.1](932.1%20Gesetz%20%C3%BCber%20die%20Jagd%20und%20den%20Schutz%20wildlebender%20S%C3%A4ugetiere%20und%20V%C3%B6gel%20%28Jagdgesetz%29.md) | Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel | Jagdgesetz | 2000-01-01 | 2012-01-01 ([ZG 31/21](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/723/pdf_file)) |
+| [932.1](932.1%20Gesetz%20%C3%BCber%20die%20Jagd%20und%20den%20Schutz%20wildlebender%20S%C3%A4ugetiere%20und%20V%C3%B6gel%20%28Jagdgesetz%29.md) | Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel | Jagdgesetz | 2000-01-01 | 2018-01-01 ([ZG 2017/075](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2555/pdf_file)) |
 | [932.11](932.11%20Verordnung%20%C3%BCber%20die%20Jagd%20und%20den%20Schutz%20wildlebender%20S%C3%A4ugetiere%20und%20V%C3%B6gel%20%28Jagdverordnung%29.md) | Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel | Jagdverordnung | 2004-07-10 | 2017-02-25 ([ZG 2017/010](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2488/pdf_file)) |
 | [932.13](932.13%20Reglement%20%C3%BCber%20die%20Jagdausbildung%20und%20-pr%C3%BCfung.md) | Reglement über die Jagdausbildung und -prüfung |  | 2000-06-01 | 2012-07-01 ([ZG 31/140](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/691/pdf_file)) |
