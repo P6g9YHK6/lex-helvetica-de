@@ -3,7 +3,7 @@ canton: "BL"
 nr: "480"
 title: "Gesetz zur Förderung des öffentlichen Verkehrs"
 link: "https://bl.clex.ch/app/de/texts_of_law/480"
-version_date: "2010-01-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "1985-04-18"
 in_force_since: "1998-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Gesetz zur Förderung des öffentlichen Verkehrs
 
-Vom 18.04.1985 (Stand 01.01.2010)
+Vom 18.04.1985 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -98,7 +98,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>1</sup> Dem Landrat sind Abrechnungen über die Angebotsvereinbarungen und die Rechenschaftsberichte der Unternehmen des öffentlichen Verkehrs über die Erfüllung des Generellen Leistungsauftrages zur Genehmigung vorzulegen.
 
-<sup>2</sup> Dem Landrat steht eine angemessene Vertretung in den Organen der Unternehmen des öffentlichen Verkehrs zu. Diese Vertretung kann nur durch amtierende Landräte ausgeübt werden.
+<sup>2</sup> …
 
 <sup>3</sup> Der Landrat legt auf Antrag des Regierungsrates die Höhe des Beitrages an jedes bezogene Tarifverbund-Abonnement fest.
 
@@ -140,4 +140,4 @@ GS 29.89
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2960)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2964)
