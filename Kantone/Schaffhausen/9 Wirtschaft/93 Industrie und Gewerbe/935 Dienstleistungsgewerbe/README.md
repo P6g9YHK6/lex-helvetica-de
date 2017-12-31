@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [935.100](935.100%20Gesetz%20%C3%BCber%20das%20Gastgewerbe%20und%20den%20Kleinhandel%20mit%20alkoholhaltigen%20Getr%C3%A4nken%20%28Gastgewerbegesetz%29.md) | Gesetz über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken | Gastgewerbegesetz | 2006-01-01 | 2013-01-01 |
 | [935.101](935.101%20Verordnung%20%C3%BCber%20das%20Gastgewerbe%20und%20den%20Kleinhandel%20mit%20alkoholhaltigen%E2%80%A6%20%28Gastgewerbeverordnung%29.md) | Verordnung über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken | Gastgewerbeverordnung | 2006-01-01 | 2016-04-01 |
+| [935.200](935.200%20Tourismusf%C3%B6rderungsgesetz.md) | Tourismusförderungsgesetz |  | 2018-01-01 | 2018-01-01 |
 | [935.500](935.500%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Geldspiele%20%28EG%20BGS%29.md) | Einführungsgesetz zum Bundesgesetz über Geldspiele | EG BGS | 2002-08-01 | 2007-01-01 |
 | [935.501](935.501%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Geldspiele%20%28Verordnung%20EG%20BGS%29.md) | Verordnung zum Einführungsgesetz zum Bundesgesetz über Geldspiele | Verordnung EG BGS | 2002-08-01 | 2002-08-01 |
 | [935.502](935.502%20Vereinbarung%20zwischen%20den%20Kantonen%20Appenzell%20Ausserrhoden%2C%20Appenzell%20Innerrhoden%2C%20Glarus%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Appenzell Ausserrhoden, Appenzell Innerrhoden, Glarus, Graubünden, Schaffhausen, St.Gallen und Thurgau sowie der Eidgenössischen Spielbankenkommission über die Zusammenarbeit bei der Verfolgung von Widerhandlungen gegen die eidgenössische Spielbankengesetzgebung |  | 2002-11-18 | 2002-11-18 |
