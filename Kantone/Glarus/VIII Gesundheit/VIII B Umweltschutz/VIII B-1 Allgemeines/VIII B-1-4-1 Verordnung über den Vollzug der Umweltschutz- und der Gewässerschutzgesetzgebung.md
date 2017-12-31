@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII B/1/4/1"
 title: "Verordnung über den Vollzug der Umweltschutz- und der Gewässerschutzgesetzgebung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-B.1.4.1"
-version_date: "2014-09-01"
+version_date: "2018-01-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über den Vollzug der Umweltschutz- und der Gewässerschutzgesetzgebung
 
-Vom 21.03.2006 (Stand 01.09.2014)
+Vom 21.03.2006 (Stand 01.01.2018)
 
 Der Regierungsrat,
 
@@ -72,13 +72,13 @@ verordnet:
 - g. die Verordnung über die Fachbewilligung für die Verwendung von Holzschutzmitteln und
 - h. die Verordnung über die Fachbewilligung für den Umgang mit Kältemitteln.
 
-<sup>3</sup> Die Fachstelle Lebensmittelkontrolle vollzieht folgende Erlasse des Bundes:
+<sup>3</sup> Der Kantonschemiker oder die Kantonschemikerin vollzieht folgende Erlasse des Bundes:
 
 - a. die Verordnung über den Schutz vor gefährlichen Stoffen und Zubereitungen;
 - b. die Verordnung über das Inverkehrbringen von und den Umgang mit Biozidprodukten;
 - c. die Verordnung über die Fachbewilligung für die Desinfektion des Badewassers in Gemeinschaftsbädern;
 - d. die Verordnung über die Chemikalien-Ansprechperson;
-- e. die Verordnung über die Einstufung und Kennzeichnung von Stoffen;
+- e. …
 - f. die Verordnung über die erforderliche Sachkenntnis zur Abgabe besonders gefährlicher Stoffe und Zubereitungen;
 - g. die Verordnung über das Inverkehrbringen von Dünger (mit Fachunterstützung der Abteilung Umweltschutz und Energie) und
 - h. die Verordnung über das Inverkehrbringen von Pflanzenschutzmitteln (mit Fachunterstützung der Abteilung Umweltschutz und Energie).
@@ -97,3 +97,5 @@ SBE IX/7 383
 |---|---|---|---|---|
 | 21.03.2006 | 07.05.2006 | Erlass | Erstfassung | SBE IX/7 383 |
 | 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 25 |
+| 19.12.2017 | 01.01.2018 | Art. 7 Abs. 3 | geändert | SBE 2017 35 |
+| 19.12.2017 | 01.01.2018 | Art. 7 Abs. 3, e. | aufgehoben | SBE 2017 35 |
