@@ -3,7 +3,7 @@ canton: "LU"
 nr: "800a"
 title: "Spitalgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/800a"
-version_date: "2013-06-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "2006-09-11"
 in_force_since: "2007-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Spitalgesetz
 
-vom 11.09.2006 (Stand 01.06.2013)
+vom 11.09.2006 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -129,6 +129,10 @@ beschliesst:
 #### § 6d Abgeltung gemeinwirtschaftlicher Leistungen <a id="art-6d"></a>
 
 <sup>1</sup> Der Kanton gewährt Listenspitälern zur Sicherstellung der Spitalversorgung im Rahmen der verfügbaren Mittel und des Leistungsauftrags nach § 5 Staatsbeiträge für die Erbringung gemeinwirtschaftlicher Leistungen.
+
+<sup>2</sup> Die Einwohnergemeinden beteiligen sich pauschal an den Kosten der sozialpsychiatrischen Leistungen der Listenspitäler, soweit im Leistungsauftrag dafür eine Abgeltung über die gemeinwirtschaftlichen Leistungen vorgesehen ist und die sozialpsychiatrischen Leistungen einen Zusammenhang mit der persönlichen Sozialhilfe im Sinn der §§ 24 ff. des Sozialhilfegesetzes vom 16. März 2015[^art_6d-1] aufweisen. Der Regierungsrat regelt die Einzelheiten durch Verordnung, insbesondere die Arten der sozialpsychiatrischen Leistungen, an denen sich die Gemeinden zu beteiligen haben, die Höhe der Beteiligung und die Aufteilung unter den Gemeinden. Er zieht die Gemeinden bei der Erarbeitung und Änderung des Verordnungsrechts in geeigneter Weise bei.
+
+[^art_6d-1]: SRL Nr. [892](https://srl.lu.ch/data/892/de)
 
 #### § 6e Modalitäten der Leistungsabgeltung <a id="art-6e"></a>
 
