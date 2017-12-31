@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -27,3 +27,4 @@
 | [187.182](187.182%20Reglement%20des%20Evangelischen%20Kirchenrates%20%C3%BCber%20den%20Fonds%20f%C3%BCr%20M%C3%BCtter%20in%20Not.md) | Reglement des Evangelischen Kirchenrates über den Fonds für Mütter in Not |  | 2005-07-01 | 2005-07-01 |
 | [187.183](187.183%20Verordnung%20der%20Evangelischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20die%20Unterst%C3%BCtzung%20von%20Institutionen.md) | Verordnung der Evangelischen Synode des Kantons Thurgau über die Unterstützung von Institutionen |  | 2006-01-01 | 2006-01-01 |
 | [187.19](187.19%20Verordnung%20des%20Evangelischen%20Kirchenrates%20des%20Kantons%20Thurgau%20%C3%BCber%20die%20Verwaltung%E2%80%A6.md) | Verordnung des Evangelischen Kirchenrates des Kantons Thurgau über die Verwaltung und das Rechnungswesen |  | 2003-01-01 | 2010-01-01 |
+| [187.191](187.191%20Verordnung%20des%20Evangelischen%20Kirchenrates%20des%20Kantons%20Thurgau%20%C3%BCber%20die%20Verwaltung%E2%80%A6.md) | Verordnung des Evangelischen Kirchenrates des Kantons Thurgau über die Verwaltung und das Rechnungswesen |  | 2018-01-01 | 2018-01-01 |
