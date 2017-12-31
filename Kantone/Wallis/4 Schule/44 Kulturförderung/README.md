@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [440.1](440.1%20Kulturf%C3%B6rderungsgesetz%20%28KFG%29.md) | Kulturförderungsgesetz | KFG | 1997-07-01 | 2015-01-01 |
 | [440.100](440.100%20Reglement%20zur%20Kulturf%C3%B6rderung%20%28RKF%29.md) | Reglement zur Kulturförderung | RKF | 1999-07-07 | 2010-11-19 |
+| [440.101](440.101%20Reglement%20f%C3%BCr%20die%20Musikschulen%20--%20440.104.md) | Reglement für die Musikschulen --> 440.104 |  | 2018-01-01 | 2018-01-01 |
 | [440.102](440.102%20Reglement%20betreffend%20die%20Archive%20der%20Staatsverwaltung%20--%20440.106%20%281982%29.md) | Reglement betreffend die Archive der Staatsverwaltung --> 440.106 |  | 1982-12-03 | 1982-12-03 |
 | [440.103](440.103%20Beschluss%20betreffend%20die%20Reorganisation%20der%20Gemeinde-%20und%20Burgerarchive%20--%20440.108.md) | Beschluss betreffend die Reorganisation der Gemeinde- und Burgerarchive --> 440.108 |  | 1991-01-01 | 1991-01-01 |
 | [440.106](440.106%20Reglement%20betreffend%20die%20Archive%20der%20Staatsverwaltung.md) | Reglement betreffend die Archive der Staatsverwaltung |  | 1982-12-03 | 1982-12-03 |
