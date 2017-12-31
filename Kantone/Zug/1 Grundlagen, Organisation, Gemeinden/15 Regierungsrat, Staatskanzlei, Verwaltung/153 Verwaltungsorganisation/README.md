@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [153.1](153.1%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20Staatsverwaltung%20%28Organisationsgesetz%29.md) | Gesetz über die Organisation der Staatsverwaltung | Organisationsgesetz | 2005-01-01 | 2014-01-01 ([ZG 2013/078](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2262/pdf_file)) |
+| [153.1](153.1%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20Staatsverwaltung%20%28Organisationsgesetz%2C%20OG%29.md) | Gesetz über die Organisation der Staatsverwaltung | Organisationsgesetz, OG | 2005-01-01 | 2018-01-01 ([ZG 2017/036](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2515/pdf_file)) |
 | [153.2](153.2%20Verordnung%20%C3%BCber%20die%20%C3%84mterzuteilung%20%28Organisationsverordnung%2C%20OV%29.md) | Verordnung über die Ämterzuteilung | Organisationsverordnung, OV | 2006-01-01 | 2017-12-01 ([ZG 2017/028](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2506/pdf_file)) |
 | [153.21](153.21%20Regierungsratsbeschluss%20betreffend%20Direktionswechsel%20von%20Kommissionen%2C%20anderen%E2%80%A6.md) | Regierungsratsbeschluss betreffend Direktionswechsel von Kommissionen, anderen Organisationseinheiten (ohne Ämter) und Sachbereichen aufgrund des neuen Organisationsgesetzes |  | 1999-03-16 | 2010-01-23 ([ZG 30/93](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/563/pdf_file)) |
 | [153.3](153.3%20Delegationsverordnung%20%28DelV%29.md) | Delegationsverordnung | DelV | 2006-01-01 | 2017-08-26 ([ZG 2017/031](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2510/pdf_file)) |
