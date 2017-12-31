@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [540.1](540.1%20Gesetz%20zum%20Schutz%20gegen%20Feuer%20und%20Naturelemente%20%28GSFN%29.md) | Gesetz zum Schutz gegen Feuer und Naturelemente | GSFN | 2005-01-01 | 2015-05-01 |
+| [540.1](540.1%20Gesetz%20zum%20Schutz%20gegen%20Feuer%20und%20Naturelemente%20%28GSFN%29.md) | Gesetz zum Schutz gegen Feuer und Naturelemente | GSFN | 2005-01-01 | 2018-01-01 |
 | [540.100](540.100%20Reglement%20welches%20die%20Ausf%C3%BChrungsbestimmungen%20zum%20Schutz%20gegen%20Feuer%20und%20Naturelemente%20festlegt%20%28RSFN%29.md) | Reglement welches die Ausführungsbestimmungen zum Schutz gegen Feuer und Naturelemente festlegt | RSFN | 2002-01-01 | 2012-01-01 |
 | [540.101](540.101%20Verordnung%20betreffend%20den%20Unterhalt%2C%20die%20Reinigung%20und%20die%20Kontrolle%20der%20Feuerungs%E2%80%A6.md) | Verordnung betreffend den Unterhalt, die Reinigung und die Kontrolle der Feuerungs- und Rauchabzugsanlagen |  | 2002-01-01 | 2017-03-01 |
 | [540.102](540.102%20Verordnung%20betreffend%20Brandverh%C3%BCtungsmassnahmen%20%28BVMV%29.md) | Verordnung betreffend Brandverhütungsmassnahmen | BVMV | 2002-01-01 | 2008-07-25 |
