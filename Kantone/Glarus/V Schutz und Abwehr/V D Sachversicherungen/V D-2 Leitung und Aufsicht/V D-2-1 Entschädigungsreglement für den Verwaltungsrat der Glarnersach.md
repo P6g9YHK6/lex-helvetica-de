@@ -3,7 +3,7 @@ canton: "GL"
 nr: "V D/2/1"
 title: "Entschädigungsreglement für den Verwaltungsrat der Glarnersach"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-D.2.1"
-version_date: "2011-01-01"
+version_date: "2018-01-01"
 type: "Reglement"
 adopted: "2011-01-19"
 in_force_since: "2011-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Entschädigungsreglement für den Verwaltungsrat der Glarnersach
 
-Vom 19.01.2011 (Stand 01.01.2011)
+Vom 19.01.2011 (Stand 01.01.2018)
 
 Der Verwaltungsrat,
 
@@ -30,21 +30,22 @@ beschliesst:
 
 <sup>1</sup> Die Aufwendungen für Akteneinsicht, -studium sowie Sitzungsvor- und -nachbearbeitung werden mit folgenden Fixentschädigungen pro Jahr abgegolten:
 
-- a. Verwaltungsratspräsident: · 7000 Franken
-- b. Mitglieder des Verwaltungsrates: · 2000 Franken
+- a. Verwaltungsratspräsident: · 10 000 Franken
+- b. Mitglieder des Verwaltungsrates: · 3000 Franken
 
 <sup>2</sup> Für Mitglieder des Verwaltungsrates werden zur Fixentschädigung folgende Zuschläge ausgerichtet:
 
-- a. Vizepräsident: · 1000 Franken
-- b. Ausschusspräsident (ständiger Ausschuss): · 1000 Franken
+- a. Vizepräsident: · 4000 Franken
+- b. Ausschusspräsident (ständiger Ausschuss): · 3000 Franken
+- c. Mitglieder eines ständigen Ausschusses · 1000 Franken
 
 ## Art. 3 Sitzungsgeld <a id="art-3"></a>
 
-<sup>1</sup> Zusätzlich zur Fixentschädigung wird für jede Arbeitssitzung sowie weitere angeordnete Einsätze zu Gunsten der Glarnersach ein Sitzungsgeld von 100 Franken pro Stunde ausbezahlt.
+<sup>1</sup> Zusätzlich zur Fixentschädigung wird für jede Arbeitssitzung sowie weitere angeordnete Einsätze zu Gunsten der Glarnersach ein Sitzungsgeld von 150 Franken pro Stunde ausbezahlt.
 
 ## Art. 4 Tagespauschalen <a id="art-4"></a>
 
-<sup>1</sup> Für die Teilnahme an vereinbarten ganz- oder mehrtägigen Veranstaltungen, Kursen oder Tagungen wird eine Tagespauschalentschädigung von 800 Franken (halber Tag 400 Fr.) ausgerichtet.
+<sup>1</sup> Für die Teilnahme an vereinbarten ganz- oder mehrtägigen Veranstaltungen, Kursen oder Tagungen wird eine Tagespauschalentschädigung von 1000 Franken (halber Tag 500 Fr.) ausgerichtet.
 
 ## Art. 5 Spesen <a id="art-5"></a>
 
@@ -69,3 +70,10 @@ SBE XII/1 24
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 19.01.2011 | 01.01.2011 | Erlass | Erstfassung | SBE XII/1 24 |
+| 21.08.2017 | 01.01.2018 | Art. 2 Abs. 1, a. | geändert | SBE 2017 22 |
+| 21.08.2017 | 01.01.2018 | Art. 2 Abs. 1, b. | geändert | SBE 2017 22 |
+| 21.08.2017 | 01.01.2018 | Art. 2 Abs. 2, a. | geändert | SBE 2017 22 |
+| 21.08.2017 | 01.01.2018 | Art. 2 Abs. 2, b. | geändert | SBE 2017 22 |
+| 21.08.2017 | 01.01.2018 | Art. 2 Abs. 2, c. | eingefügt | SBE 2017 22 |
+| 21.08.2017 | 01.01.2018 | Art. 3 Abs. 1 | geändert | SBE 2017 22 |
+| 21.08.2017 | 01.01.2018 | Art. 4 Abs. 1 | geändert | SBE 2017 22 |
