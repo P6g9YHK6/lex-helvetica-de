@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [210.500](210.500%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%20im%20Ausland%20%28EG%20BewG%29.md) | Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland | EG BewG | 1988-01-01 | 1988-01-01 |
 | [210.511](210.511%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%20im%20Ausland.md) | Verordnung zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland |  | 2005-09-01 | 2005-09-01 |
 | [210.700](210.700%20Gesetz%20%C3%BCber%20die%20BVG-%20und%20Stiftungsaufsicht%20%28G-BVSA%29.md) | Gesetz über die BVG- und Stiftungsaufsicht | G-BVSA | 2013-08-01 | 2018-01-01 ([AG 2017/9-09](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1121/pdf_file)) |
+| [210.701](210.701%20Vereinbarung%20der%20Kantone%20Aargau%20und%20Solothurn%20%C3%BCber%20die%20BVG-Aufsicht.md) | Vereinbarung der Kantone Aargau und Solothurn über die BVG-Aufsicht |  | 2018-01-01 | 2018-01-01 |
