@@ -16,5 +16,5 @@
 | [321.6](321.6%20Verordnung%20%C3%BCber%20die%20Mediation%20im%20Jugendstrafverfahren.md) | Verordnung über die Mediation im Jugendstrafverfahren |  | 2008-04-01 | 2011-01-01 |
 | [322](322%20Verordnung%20%C3%BCber%20die%20Jugendstrafrechtspflege%20%28JStV%29.md) | Verordnung über die Jugendstrafrechtspflege | JStV | 2005-01-01 | 2013-01-01 |
 | [322.2](322.2%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Amtskreise%20der%20Jugendanwaltschaften.md) | Beschluss des Regierungsrates über die Amtskreise der Jugendanwaltschaften |  | 2006-04-01 | 2007-06-01 |
-| [323.1](323.1%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%2C%20Auslagen%20und%20Entsch%C3%A4digungen%20der%20Strafverfolgungsbeh%C3%B6rden%20%28GebV%20StrV%29.md) | Verordnung über die Gebühren, Auslagen und Entschädigungen der Strafverfolgungsbehörden | GebV StrV | 2005-01-01 | 2012-01-01 |
+| [323.1](323.1%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%2C%20Auslagen%20und%20Entsch%C3%A4digungen%20der%20Strafverfolgungsbeh%C3%B6rden%20%28GebV%20StrV%29.md) | Verordnung über die Gebühren, Auslagen und Entschädigungen der Strafverfolgungsbehörden | GebV StrV | 2005-01-01 | 2018-01-01 |
 | [326](326%20Reglement%20f%C3%BCr%20das%20Kriminalistische%20Institut%20des%20Kantons%20Z%C3%BCrich.md) | Reglement für das Kriminalistische Institut des Kantons Zürich |  | 2006-05-01 | 2011-01-01 |
