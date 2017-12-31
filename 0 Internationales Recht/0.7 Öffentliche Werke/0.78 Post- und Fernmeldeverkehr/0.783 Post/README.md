@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [0.783.51](0.783.51%20Satzung%20des%20Weltpostvereins%20%281964%29.md) | Satzung des Weltpostvereins vom 10. Juli 1964 |  | 1966-01-01 | 2010-01-01 ([AS 2010 2191](https://fedlex.data.admin.ch/eli/oc/2010/305)) |
+| [0.783.51](0.783.51%20Satzung%20des%20Weltpostvereins%20%281964%29.md) | Satzung des Weltpostvereins vom 10. Juli 1964 |  | 1966-01-01 | 2018-01-01 ([AS 2018 5401](https://fedlex.data.admin.ch/eli/oc/2018/815)) |
 | [0.783.511](0.783.511%20Allgemeine%20Verfahrensordnung%20des%20Weltpostvereins%20%282004%29.md) | Allgemeine Verfahrensordnung des Weltpostvereins vom 5. Oktober 2004 |  | 2006-01-01 | 2010-01-01 ([AS 2010 2193](https://fedlex.data.admin.ch/eli/oc/2010/306)) |
 | [0.783.511](0.783.511%20Allgemeine%20Verfahrensordnung%20des%20Weltpostvereins%20%282012%29.md) | Allgemeine Verfahrensordnung vom 11. Oktober 2012 des Weltpostvereins |  | 2014-01-01 | 2014-01-01 ([AS 2019 2005](https://fedlex.data.admin.ch/eli/oc/2019/366)) |
 | [0.783.52](0.783.52%20Weltpostvertrag%20%282012%29.md) | Weltpostvertrag vom 11. Oktober 2012 |  | 2014-01-01 | 2014-01-01 ([AS 2019 2007](https://fedlex.data.admin.ch/eli/oc/2019/367)) |
