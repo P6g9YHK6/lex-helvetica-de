@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [930](930%20Spitalgesetz.md) | Spitalgesetz |  | 2006-01-01 | 2013-01-01 |
+| [930](930%20Spitalgesetz.md) | Spitalgesetz |  | 2006-01-01 | 2018-01-01 ([BL 2017.077](https://bl.clex.ch/api/de/change_documents/file_dictionaries/414/pdf_file)) |
 | [930.11](930.11%20Verordnung%20%C3%BCber%20die%20Taxen%20und%20Tarife%20der%20kantonalen%20Krankenh%C3%A4user%20%28Spitaltax-%20und%20Tarifverordnung%29.md) | Verordnung über die Taxen und Tarife der kantonalen Krankenhäuser | Spitaltax- und Tarifverordnung | 2006-01-01 | 2012-01-01 |
 | [930.122](930.122%20Spitalliste%20f%C3%BCr%20den%20Kanton%20Basel-Landschaft.md) | Spitalliste für den Kanton Basel-Landschaft |  | 2004-01-01 | 2015-01-01 |
 | [930.131](930.131%20Vertrag%20f%C3%BCr%20halbprivatversicherte%20Patientinnen%20und%20Patienten.md) | Vertrag für halbprivatversicherte Patientinnen und Patienten |  | 1998-01-01 | 1998-01-01 |
