@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [146.11](146.11%20Dienstordnung%20der%20Bildungs-%2C%20Kultur-%20und%20Sportdirektion%20%28Do%20BKSD%29.md) | Dienstordnung der Bildungs-, Kultur- und Sportdirektion | Do BKSD | 2004-08-01 | 2013-01-01 |
+| [146.11](146.11%20Dienstordnung%20der%20Bildungs-%2C%20Kultur-%20und%20Sportdirektion%20%28Do%20BKSD%29.md) | Dienstordnung der Bildungs-, Kultur- und Sportdirektion | Do BKSD | 2004-08-01 | 2018-01-01 ([BL 2017.086](https://bl.clex.ch/api/de/change_documents/file_dictionaries/422/pdf_file)) |
 | [146.12](146.12%20Dienstordnung%20des%20Generalsekretariates%20der%20Bildungs-%2C%20Kultur%20und%20Sportdirektion%20BL.md) | Dienstordnung des Generalsekretariates der Bildungs-, Kultur und Sportdirektion BL |  | 2003-08-01 | 2013-01-01 |
 | [146.13](146.13%20Dienstordnung%20des%20Sportamtes.md) | Dienstordnung des Sportamtes |  | 2004-04-01 | 2016-10-01 |
 | [146.14](146.14%20Dienstordnung%20der%20Dienststelle%20Gymnasien.md) | Dienstordnung der Dienststelle Gymnasien |  | 2003-08-01 | 2012-03-01 |
