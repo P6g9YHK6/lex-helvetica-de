@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
+![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [21](21%20Bundeszivilrecht%20-%20Erg%C3%A4nzende%20kantonale%20Erlasse/) | Bundeszivilrecht: Ergänzende kantonale Erlasse | <details><summary>20 Erlasse, Inhalt anzeigen</summary>📂 <a href="21%20Bundeszivilrecht%20-%20Erg%C3%A4nzende%20kantonale%20Erlasse/210%20Zivilgesetzbuch/">210</a> Zivilgesetzbuch – Zivilstand – Obligationenrecht (20)</details> |
+| [21](21%20Bundeszivilrecht%20-%20Erg%C3%A4nzende%20kantonale%20Erlasse/) | Bundeszivilrecht: Ergänzende kantonale Erlasse | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="21%20Bundeszivilrecht%20-%20Erg%C3%A4nzende%20kantonale%20Erlasse/210%20Zivilgesetzbuch/">210</a> Zivilgesetzbuch – Zivilstand – Obligationenrecht (11)</details> |
 | [22](22%20Zivilprozessrecht%20und%20verwandte%20Gebiete/) | Zivilprozessrecht und verwandte Gebiete | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="22%20Zivilprozessrecht%20und%20verwandte%20Gebiete/221%20Zivilprozess/">221</a> Zivilprozess – Verfahrenskosten – Gleichstellung von Frau und Mann (3)</details> |
 | [23](23%20Vollstreckung/) | Vollstreckung – Schuldbetreibung und Konkurs | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="23%20Vollstreckung/231%20Verfahren/">231</a> Verfahren (2)</details> |
 | [25](25%20Strafrecht/) | Strafrecht – Strafrechtspflege – Opferhilfe | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="25%20Strafrecht/251%20Strafprozess/">251</a> Strafprozess (3)<br>📂 <a href="25%20Strafrecht/253%20Strafvollzug/">253</a> Strafvollzug (6)<br>📂 <a href="25%20Strafrecht/255%20Opferhilfe/">255</a> Opferhilfe (1)</details> |
