@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,5 +13,4 @@
 | [143.111](143.111%20Verordnung%20des%20EJPD%20%C3%BCber%20die%20Ausweise%20f%C3%BCr%20Schweizer%20Staatsangeh%C3%B6rige.md) | Verordnung des EJPD vom 16. Februar 2010 über die Ausweise für Schweizer Staatsangehörige |  | 2010-03-01 | 2014-12-31 ([AS 2014 459](https://fedlex.data.admin.ch/eli/oc/2014/78)) |
 | [143.116](143.116%20Verordnung%20des%20EDA%20zur%20Ausweisverordnung%20%28VVAwG%29.md) | Verordnung des EDA vom 13. November 2002 zur Ausweisverordnung (VVAwG) | VVAwG | 2003-01-01 | 2012-03-01 ([AS 2012 697](https://fedlex.data.admin.ch/eli/oc/2012/104)) |
 | [143.13](143.13%20Verordnung%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Passes%202010.md) | Verordnung vom 21. Oktober 2009 über die Einführung des Passes 2010 |  | 2010-02-01 | 2010-02-01 ([AS 2009 5553](https://fedlex.data.admin.ch/eli/oc/2009/672)) |
-| [143.21](143.21%20Verordnung%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Passes%202003.md) | Verordnung vom 20. Dezember 2000 über die Einführung des Passes 2003 |  | 2003-01-01 | 2003-03-10 ([AS 2003 553](https://fedlex.data.admin.ch/eli/oc/2003/120)) |
 | [143.5](143.5%20Verordnung%20%C3%BCber%20die%20Ausstellung%20von%20Reisedokumenten%20f%C3%BCr%20ausl%C3%A4ndische%20Personen%20%28RDV%29.md) | Verordnung vom 14. November 2012 über die Ausstellung von Reisedokumenten für ausländische Personen (RDV) | RDV | 2012-12-01 | 2017-03-01 ([AS 2017 563](https://fedlex.data.admin.ch/eli/oc/2017/100)) |
