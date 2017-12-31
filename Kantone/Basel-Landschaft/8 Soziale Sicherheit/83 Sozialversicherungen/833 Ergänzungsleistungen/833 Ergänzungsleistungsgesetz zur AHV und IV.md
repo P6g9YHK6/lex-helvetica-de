@@ -3,7 +3,7 @@ canton: "BL"
 nr: "833"
 title: "Ergänzungsleistungsgesetz zur AHV und IV"
 link: "https://bl.clex.ch/app/de/texts_of_law/833"
-version_date: "2017-01-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "1973-02-15"
 in_force_since: "2003-08-01"
@@ -12,15 +12,15 @@ source_format: "lexwork"
 
 # Ergänzungsleistungsgesetz zur AHV und IV
 
-Vom 15.02.1973 (Stand 01.01.2017)
+Vom 15.02.1973 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 
-gestützt auf § 63 Absatz 1 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^preamble-1],
+gestützt auf § 63 Abs. 1 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^preamble-1],
 
 beschliesst:[^preamble-2]
 
-[^preamble-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de/art63)
+[^preamble-1]: [SGS 100](https://bl.clex.ch/data/100/de/art63)
 [^preamble-2]: In der Volksabstimmung vom 20. Mai 1973 angenommen.
 
 ## 1 Allgemeine Bestimmungen
@@ -29,7 +29,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Dieses Gesetz regelt die Ausrichtung von Leistungen nach der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung.
 
-### § 1a Heime (Art 25a Absatz 1 ELV[^art_1-1]) <a id="art-1a"></a>
+### § 1a Heime (Art. 25a Abs. 1 ELV[^art_1-1]) <a id="art-1a"></a>
 
 <sup>1</sup> Als im bundesrechtlichen Sinne kantonal bewilligte und anerkannte Heime gelten:
 
@@ -38,8 +38,8 @@ beschliesst:[^preamble-2]
 - c. die auf den kantonalen Pflegeheimlisten aufgeführten Heime;
 - d. die aufgrund interkantonaler Vereinbarungen anerkannten Heime.
 
-[^art_1-1]: SR [831.301](https://db.clex.ch/link/Bund/831.301/de)
-[^art_1a-1]: GS 2016.071, SGS [853](https://bl.clex.ch/data/853/de)
+[^art_1-1]: [SR 831.301](https://db.clex.ch/link/Bund/831.301/de)
+[^art_1a-1]: [SGS 853](https://bl.clex.ch/data/853/de)
 
 ### § 2 Persönliche Auslagen <a id="art-2"></a>
 
@@ -47,9 +47,40 @@ beschliesst:[^preamble-2]
 
 ### § 2a Anrechenbare Kosten in Alters- und Pflegeheimen und in Spitälern <a id="art-2a"></a>
 
-<sup>1</sup> Der Regierungsrat kann für Personen, die in Alters- und Pflegeheimen oder in Spitälern leben, die anrechenbaren Heim- und Spitalkosten begrenzen.
+<sup>1</sup> Der Regierungsrat begrenzt für Personen, die in Alters- und Pflegeheimen oder in Spitälern leben, die anrechenbaren Heim- und Spitalkosten (Obergrenze).
 
-<sup>2</sup> Er orientiert sich dabei an den Taxen der gemeinnützigen Alters- und Pflegeheime sowie der kantonalen Krankenhäuser für Unterbringung und Betreuung sowie am Kostenanteil der versicherten Person für Pflegeleistungen.
+<sup>2</sup> Er orientiert sich dabei an den Taxen der Alters- und Pflegeheime gemäss Pflegeheimliste des Kantons Basel-Landschaft sowie der kantonalen Spitäler für Unterbringung und Betreuung sowie am Kostenanteil der versicherten Person für Pflegeleistungen.
+
+### § 2a<sup>bis</sup> Zusatzbeiträge <a id="art-2abis"></a>
+
+<sup>1</sup> An Personen, die Ergänzungsleistungen erhalten und in Alters- und Pflegeheimen oder in Spitälern leben, deren Taxen über der Obergrenze liegen, werden auf Gesuch hin Zusatzbeiträge im Umfang der Differenz zwischen der Obergrenze und der Taxe ausgerichtet.
+
+<sup>2</sup> An Personen, die in Alters- und Pflegeheimen oder in Spitälern leben und die aufgrund der Obergrenze keine Ergänzungsleistungen erhalten, werden auf Gesuch hin Zusatzbeiträge im Umfang derjenigen Ergänzungsleistung ausgerichtet, die die Personen bei Nichtbestehen einer Obergrenze erhalten würden.
+
+### § 2a<sup>ter</sup> Zuständigkeiten <a id="art-2ater"></a>
+
+<sup>1</sup> Die Gemeinden sind zuständig für die Finanzierung und Ausrichtung derjenigen Zusatzbeiträge, die an die Personen gemäss § 13 Abs. 1 Bst. a auszurichten sind.
+
+<sup>2</sup> Zuständig ist diejenige Einwohnergemeinde, in welcher die Person vor dem Heim- oder Spitaleintritt ihre Niederlassung hatte.
+
+<sup>3</sup> Der Kanton ist zuständig für die Finanzierung derjenigen Zusatzbeiträge, die an die Personen gemäss § 13 Abs. 1 Bst. b auszurichten sind.
+
+### § 2a<sup>quater</sup> Begrenzung <a id="art-2aquater"></a>
+
+<sup>1</sup> Die Einwohnergemeinde kann per Reglement die Zusatzbeiträge begrenzen.
+
+<sup>2</sup> Kann die Einwohnergemeinde einer Person innert zumutbarer Frist keinen Platz in einem Alters- und Pflegeheim anbieten, in welchem der begrenzte Zusatzbeitrag zur Finanzierung ausreicht, so sind die Begrenzungen unwirksam, und es gilt § 2a<sup>bis</sup>.
+
+<sup>3</sup> Keine Begrenzung ist gegenüber Personen zulässig, die sich aus medizinischen Gründen auf der Langzeitpflegeabteilung in einem Spital oder einer psychiatrischen Klinik im Kanton Basel-Landschaft aufhalten.
+
+### § 2a<sup>quinquies</sup> Rückzahlung, Übergangsrecht <a id="art-2aquinquies"></a>
+
+<sup>1</sup> Die Einwohnergemeinde kann per Reglement:
+
+- a. die Zusatzbeiträge als rückzahlbar erklären und die entsprechenden Details regeln;
+- b. Übergangsregelungen zu § 2a<sup>quater</sup> Abs. 1 sowie zu Bst. a für Personen vorsehen, die vor dem Inkrafttreten der Änderung vom 15. Juni 2017 in ein Alters- und Pflegeheim oder in ein Spital eingetreten sind.
+
+<sup>2</sup> Die jeweiligen Reglementsbestimmungen gemäss § 2a<sup>quater</sup> Abs. 1 sowie gemäss Abs. 1 gelten auch für die Personen, deren Zusatzbeiträge der Kanton finanziert.
 
 ### § 2b Anrechenbare Kosten in Heimen für Kinder, Jugendliche und Erwachsene <a id="art-2b"></a>
 
@@ -57,7 +88,7 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> In der Behindertenhilfe entsprechen die Taxen den Kosten für die nicht personalen Leistungen gemäss § 19 des Gesetzes vom 29. September 2016[^art_2b-1] über die Behindertenhilfe (BHG).
 
-[^art_2b-1]: GS 2016.071, SGS [853](https://bl.clex.ch/data/853/de/art19)
+[^art_2b-1]: [SGS 853](https://bl.clex.ch/data/853/de/art19)
 
 ### § 2c Krankheits- und Behinderungskosten <a id="art-2c"></a>
 
@@ -66,7 +97,7 @@ beschliesst:[^preamble-2]
 - a. die Vergütungen für die einzelnen Krankheits- und Behinderungskosten;
 - b. die Höchstbeträge für die zusätzlich zur jährlichen Ergänzungsleistung vergüteten Krankheits- und Behinderungskosten.
 
-<sup>2</sup> Er orientiert sich bei der Festlegung der Vergütungen gemäss Absatz 1 Buchstabe a an einer wirtschaftlichen und zweckmässigen Leistungserbringung.
+<sup>2</sup> Er orientiert sich bei der Festlegung der Vergütungen gemäss Abs. 1 Bst. a an einer wirtschaftlichen und zweckmässigen Leistungserbringung.
 
 ### § 3 … <a id="art-3"></a>
 
@@ -78,9 +109,11 @@ beschliesst:[^preamble-2]
 
 ### § 6 Durchführungsorgane und Verwaltungskosten <a id="art-6"></a>
 
-<sup>1</sup> Die Durchführung dieses Gesetzes wird der Ausgleichskasse des Kantons Basel-Landschaft übertragen. Die sich daraus ergebenden Verwaltungskosten werden ihr aus der Staatskasse vergütet. Die Ausgleichskasse informiert die möglichen Anspruchsberechtigten durch regelmässige und gezielte Massnahmen.
+<sup>1</sup> Die Durchführung dieses Gesetzes wird mit Ausnahme der Gemeindezuständigkeiten an die Ausgleichskasse des Kantons Basel-Landschaft übertragen. Die sich daraus ergebenden Verwaltungskosten werden ihr aus der Staatskasse vergütet. Die Ausgleichskasse informiert die möglichen Anspruchsberechtigten durch regelmässige und gezielte Massnahmen.
 
 <sup>2</sup> Die Mitwirkung der Gemeindezweigstellen richtet sich sinngemäss nach der Gesetzgebung über die Alters- und Hinterlassenenversicherung. Die Kosten, die den Gemeindezweigstellen aufgrund dieses Gesetzes erwachsen, gehen zulasten der Einwohnergemeinden.
+
+<sup>3</sup> Die Ausgleichskasse meldet den Einwohnergemeinden die Daten, die diese für die Durchführung von § 2a<sup>ter</sup> benötigen.
 
 ### § 7 Auskunfts- und Schweigepflicht <a id="art-7"></a>
 
@@ -134,9 +167,9 @@ beschliesst:[^preamble-2]
 [^art_15-1]: GS 23.286
 [^art_15-2]: GS 24.835
 
-### § 16 In-Kraft-Treten, Verordnung <a id="art-16"></a>
+### § 16 Inkrafttreten, Verordnung <a id="art-16"></a>
 
-<sup>1</sup> Der Landrat bestimmt das In-Kraft-Treten dieses Gesetzes.[^art_16-1]
+<sup>1</sup> Der Landrat bestimmt das Inkrafttreten dieses Gesetzes.[^art_16-1]
 
 <sup>2</sup> Der Regierungsrat erlässt die Verordnung zu diesem Gesetz.
 
@@ -146,7 +179,7 @@ Fundstelle: GS 25.130
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3350)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/8853)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -179,3 +212,12 @@ Fundstelle: GS 25.130
 | 29.09.2016 | 01.01.2017 | § 2b Abs. 1 | geändert | GS 2016.071 |
 | 29.09.2016 | 01.01.2017 | § 2b Abs. 2 | eingefügt | GS 2016.071 |
 | 29.09.2016 | 01.01.2017 | Anhang 1 | Inhalt geändert | GS 2016.071 |
+| 15.06.2017 | 01.01.2018 | § 2a Abs. 1 | geändert | GS 2017.046 |
+| 15.06.2017 | 01.01.2018 | § 2a Abs. 2 | geändert | GS 2017.046 |
+| 15.06.2017 | 01.01.2018 | § 2a<sup>bis</sup> | eingefügt | GS 2017.046 |
+| 15.06.2017 | 01.01.2018 | § 2a<sup>ter</sup> | eingefügt | GS 2017.046 |
+| 15.06.2017 | 01.01.2018 | § 2a<sup>quater</sup> | eingefügt | GS 2017.046 |
+| 15.06.2017 | 01.01.2018 | § 2a<sup>quinquies</sup> | eingefügt | GS 2017.046 |
+| 15.06.2017 | 01.01.2018 | § 6 Abs. 1 | geändert | GS 2017.046 |
+| 15.06.2017 | 01.01.2018 | § 6 Abs. 3 | eingefügt | GS 2017.046 |
+| 15.06.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.046 |
