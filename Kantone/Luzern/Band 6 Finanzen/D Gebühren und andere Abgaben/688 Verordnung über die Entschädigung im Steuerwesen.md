@@ -3,7 +3,7 @@ canton: "LU"
 nr: "688"
 title: "Verordnung über die Entschädigung im Steuerwesen"
 link: "https://srl.lu.ch/app/de/texts_of_law/688"
-version_date: "2008-08-01"
+version_date: "2018-01-01"
 type: "Verordnung"
 adopted: "2002-12-10"
 in_force_since: "2005-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Entschädigung im Steuerwesen
 
-vom 10.12.2002 (Stand 01.08.2008)
+vom 10.12.2002 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -40,9 +40,9 @@ beschliesst:
 
 <sup>1</sup> Der Kanton vergütet den Einwohnergemeinden die Veranlagung und das Inkasso
 
-- a. der nachträglichen Vermögenssteuer,
+- a. …
 - b. der Personalsteuer,
-- c. der Liegenschaftssteuer,
+- c. …
 - d. der Handänderungssteuer,
 - e. der Grundstückgewinnsteuer
 
@@ -50,21 +50,19 @@ beschliesst:
 
 ### § 5 Zusätzliche Entschädigung <a id="art-5"></a>
 
-<sup>1</sup> Der Kanton vergütet den Einwohnergemeinden, welche die Funktionen nach § 125 Absatz 2 StG[^art_5-1] für die Staats-, die Gemeinde- und die direkte Bundessteuer übernehmen, für jede Steuererklärung von natürlichen Personen Fr. 10.50.
+<sup>1</sup> …
 
-<sup>2</sup> Er vergütet den Einwohnergemeinden nebst dem Aufwand nach den §§ 3–5 Absatz 1 zusätzliche Vorkehren. Die Höhe der Vergütung bemisst sich nach dem zusätzlichen Aufwand und wird im Einzelfall vom Kanton festgelegt.
-
-[^art_5-1]: SRL Nr. [620](https://srl.lu.ch/data/620/de)
+<sup>2</sup> Der Kanton vergütet den Einwohnergemeinden nebst dem Aufwand nach den §§ 3 und 4 zusätzliche Vorkehren. Die Höhe der Vergütung bemisst sich nach dem zusätzlichen Aufwand und wird im Einzelfall vom Kanton festgelegt.
 
 ### § 6 Umfang der Entschädigung <a id="art-6"></a>
 
-<sup>1</sup> Mit den Entschädigungen nach den §§ 3–5 Absatz 1 sind sämtliche Aufwendungen, einschliesslich der Kosten von Rechtsmittelverfahren, abgegolten.
+<sup>1</sup> Mit den Entschädigungen nach den §§ 3 und 4 sind sämtliche Aufwendungen, einschliesslich der Kosten von Rechtsmittelverfahren, abgegolten.
 
 ## 2 Entschädigung der Einwohnergemeinden an den Staat
 
 ### § 7 Kürzung der Entschädigung an die Einwohnergemeinden <a id="art-7"></a>
 
-<sup>1</sup> Hat der Kanton bei der Erledigung der unter den §§ 3–5 Absatz 1 angeführten Arbeiten in ausserordentlichem Mass mitgewirkt, wird das Total der Entschädigungsforderungen der Einwohnergemeinde für die entsprechende Steuerart gekürzt. Die Kürzung erfolgt durch Verrechnung der Entschädigungsforderung des Kantons für seine geleisteten Dienste. Die Höhe der Entschädigung bemisst sich nach dem Zeitaufwand im Einzelfall. Der Stundenansatz richtet sich nach § 2 Ziffer 5 des Gebührentarifs und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^art_7-1].
+<sup>1</sup> Hat der Kanton bei der Erledigung der unter den §§ 3 und 4 angeführten Arbeiten in ausserordentlichem Mass mitgewirkt, wird das Total der Entschädigungsforderungen der Einwohnergemeinde für die entsprechende Steuerart gekürzt. Die Kürzung erfolgt durch Verrechnung der Entschädigungsforderung des Kantons für seine geleisteten Dienste. Die Höhe der Entschädigung bemisst sich nach dem Zeitaufwand im Einzelfall. Der Stundenansatz richtet sich nach § 2 Ziffer 6 des Gebührentarifs und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^art_7-1].
 
 [^art_7-1]: SRL Nr. [681](https://srl.lu.ch/data/681/de)
 
