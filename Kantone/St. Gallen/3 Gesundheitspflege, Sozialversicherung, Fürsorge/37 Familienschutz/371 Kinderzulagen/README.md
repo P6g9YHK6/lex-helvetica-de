@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [371.1](371.1%20Kinderzulagengesetz%20%28KZG%29.md) | Kinderzulagengesetz | KZG | 2003-01-01 | 2013-01-01 |
+| [371.1](371.1%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Familienzulagen%20%28KZG%29.md) | Einführungsgesetz zur Bundesgesetzgebung über die Familienzulagen | KZG | 2003-01-01 | 2018-01-01 ([SG 2017-063](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1750/pdf_file)) |
 | [371.11](371.11%20Kinderzulagenverordnung%20%28KZV%29.md) | Kinderzulagenverordnung | KZV | 2001-01-01 | 2013-01-01 |
 | [371.15](371.15%20Reglement%20der%20kantonalen%20Familienausgleichskasse.md) | Reglement der kantonalen Familienausgleichskasse |  | 1976-01-01 | 1976-01-01 |
 | [371.151](371.151%20Regierungsratsbeschluss%20%C3%BCber%20die%20Beitr%C3%A4ge%20der%20Arbeitgeber%20an%20die%20kantonale%20Familienausgleichskasse.md) | Regierungsratsbeschluss über die Beiträge der Arbeitgeber an die kantonale Familienausgleichskasse |  | 1992-01-01 | 1992-01-01 |
