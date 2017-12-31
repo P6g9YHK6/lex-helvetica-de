@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 225](https://img.shields.io/badge/Erlasse-225-A3261F)
+![Erlasse: 226](https://img.shields.io/badge/Erlasse-226-A3261F)
 
 ## Erlasse
 
@@ -232,4 +232,5 @@
 | [412.106.12](412.106.12%20Reglement%20des%20EHB-Rates%20%C3%BCber%20die%20Bildungsangebote%20und%20Abschl%C3%BCsse%20am%E2%80%A6%20%28EHB-Studienreglement%29.md) | Reglement des EHB-Rates über die Bildungsangebote und Abschlüsse am Eidgenössischen Hochschulinstitut für Berufsbildung (EHB-Studienreglement) | EHB-Studienreglement | 2010-08-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.106.141](412.106.141%20Verordnung%20des%20EHB-Rates%20%C3%BCber%20das%20Personal%20des%20Eidgen%C3%B6ssischen%E2%80%A6%20%28EHB-Personalverordnung%29.md) | Verordnung des EHB-Rates vom 10. November 2015 über das Personal des Eidgenössischen Hochschulinstituts für Berufsbildung (EHB-Personalverordnung) |  | 2016-03-01 | 2016-03-01 ([AS 2016 587](https://fedlex.data.admin.ch/eli/oc/2016/109)) |
 | [412.106.16](412.106.16%20Verordnung%20des%20EHB-Rates%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Eidgen%C3%B6ssischen%E2%80%A6%20%28EHB-Geb%C3%BChrenverordnung%29.md) | Verordnung des EHB-Rates über die Gebühren des Eidgenössischen Hochschulinstituts für Berufsbildung (EHB-Gebührenverordnung) |  | 2011-08-01 | 2017-08-01 ([AS 2017 3639](https://fedlex.data.admin.ch/eli/oc/2017/409)) |
+| [412.108.1](412.108.1%20Verordnung%20%C3%BCber%20die%20Informationssysteme%20im%20Berufsbildungs-%20und%20im%20Hochschulbereich%20%28IBH-V%29.md) | Verordnung vom 15. September 2017 über die Informationssysteme im Berufsbildungs- und im Hochschulbereich (IBH-V) | IBH-V | 2018-01-01 | 2018-01-01 ([AS 2017 5215](https://fedlex.data.admin.ch/eli/oc/2017/574)) |
 | [412.109.3](412.109.3%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Aufgabenbereich%E2%80%A6%20%28Geb%C3%BChrenverordnung%20SBFI%2C%20GebV-SBFI%29.md) | Verordnung vom 16. Juni 2006 über die Gebühren im Aufgabenbereich des Staatssekretariates für Bildung, Forschung und Innovation (Gebührenverordnung SBFI, GebV-SBFI) | GebV-SBFI | 2006-08-01 | 2017-01-01 ([AS 2016 4569](https://fedlex.data.admin.ch/eli/oc/2016/741)) |
