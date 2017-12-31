@@ -4,430 +4,279 @@ nr: "140"
 title: "Gesetz über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft"
 short: "Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL"
 link: "https://bl.clex.ch/app/de/texts_of_law/140"
-version_date: "2015-07-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "2017-09-28"
 in_force_since: "2002-04-01"
 source_format: "lexwork"
 ---
 
-# Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung
+# Gesetz über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft
 
-(Verwaltungsorganisationsgesetz)
+(Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL)
 
-Vom 06.06.1983 (Stand 01.07.2015)
+Vom 28.09.2017 (Stand 01.01.2018)
 
-Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
+Der Landrat des Kantons Basel-Landschaft,
 
-[^preamble-1]: In der Volksabstimmung vom 4. Dezember 1983 angenommen.
+gestützt auf § 81 Abs. 1 Bst. a der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^preamble-1],
 
-## 1 Der Regierungsrat
+beschliesst:[^preamble-2]
 
-### 1.1 Stellung und Aufgaben des Regierungsrates
+[^preamble-1]: [SGS 100](https://bl.clex.ch/data/100/de/art81)
+[^preamble-2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 30. November 2017. Mit Verfügung der Landeskanzlei vom 1. Dezember 2017 für rechtskräftig erklärt.
 
-#### § 1 Stellung des Regierungsrates <a id="art-1"></a>
+## 1 Regierungsrat
 
-<sup>1</sup> Der Regierungsrat ist die leitende und die oberste vollziehende Behörde des Kantons.
+### 1.1 Zusammensetzung, Aufgaben
 
-<sup>2</sup> Er ist eine Kollegialbehörde und besteht aus 5 Mitgliedern.
+#### § 1 Zusammensetzung <a id="art-1"></a>
 
-#### § 2 Aufgaben im allgemeinen <a id="art-2"></a>
+<sup>1</sup> Der Regierungsrat besteht aus 5 Mitgliedern.
 
-<sup>1</sup> Der Regierungsrat erfüllt seine Aufgaben, indem er:
+<sup>2</sup> Jedes Regierungsmitglied ist Vorsteherin oder Vorsteher einer Direktion der kantonalen Verwaltung und untersteht als solche oder solcher dem Regierungsrat als Gesamtbehörde.
 
-- a. seine Regierungstätigkeit ausübt,
-- b. die kantonale Verwaltung leitet,
-- c. wichtige Verwaltungshandlungen selbst vornimmt,
-- d. in der Verwaltungsrechtspflege tätig ist,
-- e. bei der Rechtsetzung des Bundes und des Kantons mitwirkt,
-- f. für die Verbindung zwischen den Behörden und der Öffentlichkeit sorgt.
+#### § 2 Aufgaben des Regierungsrats <a id="art-2"></a>
 
-<sup>2</sup> Er handelt dabei im Rahmen von Verfassung und Gesetz sowie unter Wahrung der Rechte des Volkes und des Landrates.
+<sup>1</sup> Die Aufgaben des Regierungsrats richten sich nach der Kantonsverfassung, insbesondere den §§ 73 ff., sowie nach der Gesetzgebung.
 
-#### § 3 Regierungstätigkeit <a id="art-3"></a>
+<sup>2</sup> Bei der Erfüllung seiner Aufgaben räumt der Regierungsrat der Planung, Koordination und Steuerung des staatlichen Handelns den Vorrang ein.
 
-<sup>1</sup> Die Regierungstätigkeit im Sinne einer politischen Führungsaufgabe hat den Vorrang vor allen anderen Aufgaben des Regierungsrates.
+<sup>3</sup> Der Regierungsrat übt die ständige und systematische Aufsicht über die kantonale Verwaltung aus. Er regelt das Verfahren zur Durchführung von Administrativuntersuchungen.
 
-<sup>2</sup> Der Regierungsrat übt seine Regierungstätigkeit aus, indem er insbesondere:
+#### § 3 Aufgaben der Direktionsvorsteherinnen und Direktionsvorsteher <a id="art-3"></a>
 
-- a. alle für den Kanton und die Region bedeutsamen Entwicklungen laufend beobachtet und rechtzeitig zweckmässige Vorkehren anordnet,
-- b. die grundlegenden Ziele und Mittel des staatlichen Handelns in Richtlinien periodisch festlegt,
-- c. die Regierungspolitik bestimmt, sie vor dem Parlament vertritt und für deren Verwirklichung sorgt,
-- d. die ihm übertragenen Wahlen durchführt,
-- e. die staatliche Tätigkeit auf der Regierungsebene koordiniert,
-- f. den Kanton nach innen und aussen vertritt.
+<sup>1</sup> Die Direktionsvorsteherin oder der Direktionsvorsteher nimmt die Amtspflichten wahr, indem sie oder er insbesondere:
 
-#### § 4 Leitung der kantonalen Verwaltung <a id="art-4"></a>
+- a. Aufgaben und Ziele der Direktion und ihrer Dienststellen periodisch festlegt sowie mittel- und langfristige Programme aufstellt;
+- b. die zur Erreichung dieser Ziele notwendigen Entscheide und organisatorischen Massnahmen trifft;
+- c. die Organisation und die Programme periodisch überprüft und bei Abweichungen die notwendigen Korrekturen vornimmt;
+- d. den Vollzug sämtlicher Rechtserlasse gewährleistet und, wenn nötig, Erlassänderungen vorschlägt;
+- e. den Regierungsrat laufend über alle wichtigen Vorgänge in der Direktion unterrichtet und die dem Regierungsrat zustehenden Entscheide vorbereitet;
+- f. die Tätigkeiten der Dienststellen koordiniert und steuert;
+- g. für eine effiziente und effektive Verwendung der Ressourcen und die Einhaltung der Planvorgaben in der Direktion und ihren Dienststellen sorgt.
 
-<sup>1</sup> Der Regierungsrat stellt die rechtmässige, zweckmässige und leistungsfähige Tätigkeit der gesamten kantonalen Verwaltung sicher.
+### 1.2 Organisation
 
-<sup>2</sup> Er sorgt für die Koordination auf allen Ebenen der kantonalen Verwaltung sowie zwischen dieser und anderen Trägern von Verwaltungsaufgaben.
+#### § 4 Zuteilung der Direktionen, Stellvertretung <a id="art-4"></a>
 
-<sup>3</sup> Er übt die regelmässige und systematische Aufsicht über die kantonale Verwaltung aus.
+<sup>1</sup> Der Regierungsrat teilt jedem seiner Mitglieder die Leitung einer Direktion zu.
 
-#### § 5 Verwaltungshandlungen <a id="art-5"></a>
+<sup>2</sup> Er bezeichnet für jede Direktion eine Stellvertreterin oder einen Stellvertreter.
 
-<sup>1</sup> Der Regierungsrat entscheidet über alle Geschäfte als Kollegialbehörde. Vorbehalten bleiben abweichende gesetzliche Bestimmungen.
+<sup>3</sup> Die Zuteilung erfolgt:
 
-<sup>2</sup> Überdies kann der Landrat durch Verordnung den Regierungsrat ermächtigen, Geschäfte an eine Direktion zu delegieren.
+- a. zu Beginn jeder Amtsperiode;
+- b. nach Ersatzwahlen; oder
+- c. wenn besondere Umstände es rechtfertigen.
 
-#### § 6 Rechtspflege <a id="art-6"></a>
+#### § 5 Regierungspräsidium <a id="art-5"></a>
 
-<sup>1</sup> Der Regierungsrat entscheidet über Beschwerden nach Massgabe der Gesetzgebung.
+<sup>1</sup> Die Regierungspräsidentin oder der Regierungspräsident leitet die Tätigkeit des Regierungsrats und vertritt ihn nach aussen.
 
-#### § 7 Rechtsetzung <a id="art-7"></a>
+<sup>2</sup> Sie oder er sorgt für:
 
-<sup>1</sup> Der Regierungsrat beteiligt sich an der Rechtsetzung, indem er insbesondere:
+- a. die koordinierte, sach- und zeitgerechte Abwicklung der Regierungsgeschäfte;
+- b. die Vorbereitung der Verhandlungen des Regierungsrats;
+- c. die Koordination mit dem Landrat;
+- d. die Information nach innen und aussen.
 
-- a. das Verfahren zur Erarbeitung von Gesetzesentwürfen leitet,
-- b. dem Landrat Verfassungsänderungen, Gesetze, Verordnungen und Beschlüsse vorschlägt,
-- c. im Rahmen seiner Befugnisse eigene Verordnungen erlässt,
-- d. die Vernehmlassungen an den Bund verfasst.
+<sup>3</sup> Ist die Regierungspräsidentin oder der Regierungspräsident an der Amtsführung verhindert, übernimmt die Vizepräsidentin oder der Vizepräsident die Stellvertretung. Ist auch sie oder er verhindert, nimmt das amtsälteste verfügbare Regierungsmitglied die präsidialen Aufgaben wahr.
 
-#### § 7a Anhörung der Gemeinden <a id="art-7a"></a>
+### 1.3 Geschäftsführung
 
-<sup>1</sup> Der Regierungsrat sorgt für die rechtzeitige und geeignete Anhörung der Gemeinden, wenn sie durch beabsichtigte Erlasse und Beschlüsse betroffen sind.
+#### § 6 Regierungssitzungen <a id="art-6"></a>
 
-#### § 8 Übertragung von Befugnissen an Dienststellen <a id="art-8"></a>
+<sup>1</sup> Der Regierungsrat versammelt sich, so oft es die Geschäfte erfordern. Er tagt in der Regel einmal pro Woche.
 
-<sup>1</sup> Der Regierungsrat kann Befugnisse der Direktionen an ihre Dienststellen abtreten.
+<sup>2</sup> Die Regierungssitzungen sind nicht öffentlich.
 
-### 1.2 Organisation des Regierungsrates
+<sup>3</sup> Sie werden im Auftrag der Regierungspräsidentin oder des Regierungspräsidenten einberufen.
 
-#### § 9 Amtsperiode <a id="art-9"></a>
+<sup>4</sup> Wenigstens 2 Mitglieder des Regierungsrats können jederzeit die Einberufung einer ausserordentlichen Sitzung verlangen.
 
-<sup>1</sup> Die Mitglieder des Regierungsrates werden auf eine Dauer von 4 Jahren jeweils gleichzeitig mit den Mitgliedern des Landrates gewählt.
+#### § 7 Vorsitz, Teilnahme <a id="art-7"></a>
 
-#### § 10 Verteilung der Direktionen <a id="art-10"></a>
+<sup>1</sup> Die Regierungspräsidentin oder der Regierungspräsident leitet die Sitzungen des Regierungsrats.
 
-<sup>1</sup> Zu Beginn jeder Amtsperiode beschliesst der Regierungsrat über die Verteilung der Direktionen und benennt für jeden Direktionsvorsteher einen Stellvertreter.
+<sup>2</sup> An den Regierungssitzungen nehmen die Mitglieder des Regierungsrats teil sowie die Landschreiber/-innen, die das Protokoll führen und beratende Funktion haben.
 
-<sup>2</sup> Hat während der Amtsperiode eine Ersatzwahl stattgefunden, entscheidet der Regierungsrat erneut über die Verteilung der Direktionen.
+<sup>3</sup> Der Regierungsrat kann zu seiner Information verwaltungsinterne oder -externe Sachverständige beiziehen.
 
-<sup>3</sup> Nach 8 Jahren hat in der Regel ein Wechsel der Direktionen stattzufinden.
+#### § 8 Beschlussfassung <a id="art-8"></a>
 
-#### § 11 Präsidium <a id="art-11"></a>
+<sup>1</sup> Der Regierungsrat ist beschlussfähig, wenn wenigstens 3 stimmberechtigte Mitglieder anwesend sind.
 
-<sup>1</sup> Der Landrat wählt auf die Dauer eines Jahres den Präsidenten und den Vizepräsidenten des Regierungsrates.
+<sup>2</sup> Jedes stimmberechtigte Mitglied ist zur Stimmabgabe verpflichtet.
 
-#### § 12 Regierungsratspräsident <a id="art-12"></a>
+<sup>3</sup> Der Regierungsrat entscheidet mit Stimmenmehrheit; bei Stimmengleichheit steht der Präsidentin oder dem Präsidenten der Stichentscheid zu.
 
-<sup>1</sup> Der Regierungsratspräsident leitet die Tätigkeit des Regierungsrates und vertritt ihn nach aussen.
+<sup>4</sup> Die Beschlüsse des Regierungsrats werden protokolliert.
 
-<sup>2</sup> Er sorgt dafür, dass die Aufgaben des Regierungsrates rechtzeitig in Angriff genommen sowie zweckmässig und sachgerecht erledigt werden.
+#### § 9 Zirkulationsbeschlüsse, Präsidialbeschlüsse <a id="art-9"></a>
 
-<sup>3</sup> Er ist überdies verantwortlich für die Gesamtplanung, die Information nach innen und aussen sowie für die Koordination mit dem Landrat.
+<sup>1</sup> In dringenden Fällen kann die Regierungspräsidentin oder der Regierungspräsident anordnen, dass ein Beschluss im Zirkulationsverfahren gefasst wird.
 
-#### § 13 Stellvertretung des Regierungsratspräsidenten <a id="art-13"></a>
+<sup>2</sup> Zirkulationsbeschlüsse bedürfen der Zustimmung von wenigstens 3 Regierungsmitgliedern.
 
-<sup>1</sup> Der Vizepräsident ist der ordentliche Stellvertreter des Regierungsratspräsidenten.
+<sup>3</sup> Ist das Zirkulationsverfahren aus zeitlichen Gründen nicht durchführbar und erträgt ein Geschäft keinen Aufschub, kann die Regierungspräsidentin oder der Regierungspräsident an Stelle der Gesamtbehörde einen Präsidialbeschluss fassen.
 
-<sup>2</sup> In Abwesenheit oder bei Verhinderung des Präsidenten und des Vizepräsidenten amtet an ihrer Stelle das amtsälteste anwesende Mitglied des Regierungsrates.
+<sup>4</sup> Präsidialbeschlüsse sind dem Regierungsrat nachträglich ohne Verzug zur Genehmigung vorzulegen.
 
-#### § 14 Mitgliedschaft in der Bundesversammlung <a id="art-14"></a>
+#### § 10 Veröffentlichung der Beschlüsse <a id="art-10"></a>
 
-<sup>1</sup> Der Bundesversammlung darf gleichzeitig nur 1 Mitglied des Regierungsrates angehören. Ein in den Ständerat gewähltes Mitglied des Regierungsrates hat den Vorrang in der Ausübung des eidgenössischen Mandates.
+<sup>1</sup> Verordnungen, wichtige Beschlüsse und Wahlen, die der Regierungsrat vornimmt, sind im Amtsblatt zu veröffentlichen.
 
-<sup>2</sup> Entfallen auf mehrere Mitglieder des Regierungsrates gleichzeitig Sitze im gleichen Rat der Bundesversammlung, so entscheidet das Los. Es wird vom Regierungsratspräsidenten in einer Regierungsratssitzung gezogen.
+<sup>2</sup> Die Verordnungen sind überdies in die chronologische Gesetzessammlung (GS) aufzunehmen.
 
-#### § 15 Amtssitz <a id="art-15"></a>
+#### § 11 Geschäftsordnung <a id="art-11"></a>
 
-<sup>1</sup> Der Amtssitz des Regierungsrates ist Liestal.
+<sup>1</sup> Der Regierungsrat erlässt die weiteren Organisations- und Verfahrensbestimmungen in der Geschäftsordnung.
 
-### 1.3 Geschäftsgang
+#### § 12 Inkrafttreten der Erlasse <a id="art-12"></a>
 
-#### § 16 Einberufung der Sitzungen <a id="art-16"></a>
+<sup>1</sup> Legt der Landrat den Zeitpunkt des Inkrafttretens nicht im Erlass selbst fest, so wird er vom Regierungsrat bestimmt.
 
-<sup>1</sup> Der Regierungsrat tritt in der Regel einmal in der Woche zur ordentlichen Sitzung zusammen. In dringenden Fällen und bei wichtigen umfangreichen Vorlagen kann er sich zu ausserordentlichen Sitzungen versammeln.
+## 2 Stabsstellen des Regierungsrats
 
-<sup>2</sup> Die Sitzungen werden auf Einladung des Präsidenten oder auf Verlangen von wenigstens 2 Mitgliedern einberufen.
+### 2.1 Landeskanzlei
 
-<sup>3</sup> …
+#### § 13 Stellung, Aufsicht, Leitung <a id="art-13"></a>
 
-#### § 17 Weitere Teilnehmer an den Sitzungen <a id="art-17"></a>
+<sup>1</sup> Die Landeskanzlei ist die allgemeine Stabsstelle des Regierungsrats und des Landrats (§ 79 Abs. 3 Kantonsverfassung[^art_13-1]).
 
-<sup>1</sup> An den Sitzungen des Regierungsrates nehmen die Landschreiber teil. Sie führen das Protokoll.
+<sup>2</sup> Die Aufsicht über die Landeskanzlei übt ein durch die Geschäftsleitung des Landrats auf Antrag des Regierungsrats für die Dauer einer Legislaturperiode bezeichnetes Regierungsmitglied aus.
 
-<sup>2</sup> Der Regierungsrat zieht Beamte und Angestellte bei, wenn er es zu seiner Information als angezeigt erachtet.
+<sup>3</sup> Die Landeskanzlei wird von der Landschreiberin oder vom Landschreiber geleitet (§ 79 Abs. 3 Kantonsverfassung[^art_13-2]).
 
-#### § 18 Beschlussfähigkeit <a id="art-18"></a>
+<sup>4</sup> Die Stellvertretung nimmt die 2. Landschreiberin oder der 2. Landschreiber wahr; sie oder er wird vom Regierungsrat angestellt.
 
-<sup>1</sup> Der Regierungsrat ist beschlussfähig, wenn wenigstens 3 Mitglieder anwesend sind.
+[^art_13-1]: [SGS 100](https://bl.clex.ch/data/100/de/art79)
+[^art_13-2]: [SGS 100](https://bl.clex.ch/data/100/de/art79)
 
-#### § 19 Beschlussfassung <a id="art-19"></a>
+#### § 14 Aufgaben <a id="art-14"></a>
 
-<sup>1</sup> Der Regierungsrat entscheidet mit Stimmenmehrheit. Jedes Mitglied stimmt mit.
+<sup>1</sup> Regierungsrat und Landrat legen für ihre Bereiche die Aufgaben der Landeskanzlei fest.
 
-<sup>2</sup> Bei Abstimmungen und Wahlen gibt im Falle von Stimmengleichheit der Präsident den Stichentscheid.
+<sup>2</sup> Der Landeskanzlei obliegen insbesondere:
 
-#### § 20 Zirkulationsbeschlüsse <a id="art-20"></a>
+- a. die Besorgung der Stabs- und Verwaltungsaufgaben des Regierungsrats und des Landrats sowie ihrer Delegationen;
+- b. die Vorbereitung und Durchführung von Wahlen und Abstimmungen;
+- c. die Veröffentlichung der Rechtserlasse;
+- d. die Herausgabe der Gesetzessammlung und des Amtsblatts;
+- e. die Information nach innen und aussen.
 
-<sup>1</sup> In Fällen von Dringlichkeit kann der Präsident anordnen, dass die Beschlüsse auf dem Zirkulationsweg gefasst werden. Jeder dieser Beschlüsse bedarf der Zustimmung von wenigstens 3 Mitgliedern des Regierungsrates.
+<sup>3</sup> Die Landeskanzlei nimmt alle an den Landrat oder den Regierungsrat gerichteten Eingaben in Empfang und leitet sie an die zuständigen Behörden weiter.
 
-#### § 21 Präsidialverfügung <a id="art-21"></a>
+#### § 15 Dienstordnung <a id="art-15"></a>
 
-<sup>1</sup> Ist in dringlichen Fällen das Verfahren des Zirkulationsbeschlusses aus zeitlichen Gründen nicht möglich, entscheidet der Regierungsratspräsident anstelle des Regierungsrates.
+<sup>1</sup> Die Landschreiberin oder der Landschreiber erlässt eine Dienstordnung der Landeskanzlei. Diese bedarf der Genehmigung durch den Regierungsrat.
 
-<sup>2</sup> Seine Entscheide sind dem Regierungsrat nachträglich zur Genehmigung zu unterbreiten.
+<sup>2</sup> Der Regierungsrat bezeichnet die Mitarbeitenden der Landeskanzlei, die zur Vornahme von Beglaubigungen ermächtigt sind.
 
-#### § 22 Protokoll <a id="art-22"></a>
+### 2.2 Rechtsdienst von Regierungsrat und Landrat
 
-<sup>1</sup> Das Protokoll hat eine genaue Bezeichnung aller in der Sitzung behandelten Geschäfte sowie die Beschlüsse und Verfügungen zu enthalten.
+#### § 16 Stellung, Aufgaben <a id="art-16"></a>
 
-#### § 23 Unterzeichnung und Veröffentlichung der Beschlüsse <a id="art-23"></a>
-
-<sup>1</sup> Die Unterschriftsberechtigung wird vom Regierungsrat geregelt.
-
-<sup>2</sup> Verordnungen, wichtige Beschlüsse und Wahlen, die der Regierungsrat vornimmt, sind im Amtsblatt zu veröffentlichen.
-
-<sup>3</sup> Die Verordnungen sind überdies in die chronologische Gesetzessammlung (GS) aufzunehmen.
-
-#### § 24 Geschäftsreglement <a id="art-24"></a>
-
-<sup>1</sup> Der Regierungsrat erlässt zur Regelung der Einzelheiten des Geschäftsganges ein Geschäftsreglement.
-
-#### § 25 Inkrafttreten der Erlasse <a id="art-25"></a>
-
-<sup>1</sup> Ist über den Zeitpunkt des Inkrafttretens eines Erlasses im Erlass selbst vom Landrat nichts bestimmt worden, so wird er vom Regierungsrat festgesetzt.
-
-<sup>2</sup> Der Zeitpunkt des Inkrafttretens soll in der Regel nicht früher als 8 Tage nach der Veröffentlichung angesetzt werden.
-
-## 2 Landeskanzlei, der Rechtsdienst von Regierungsrat und Landrat und weitere Stabstellen des Regierungsrates
-
-### 2.1 Die Landeskanzlei
-
-#### § 26 Aufgaben <a id="art-26"></a>
-
-<sup>1</sup> Die Landeskanzlei ist die allgemeine Stabsstelle des Regierungsrates und des Landrates, die für ihre Bereiche die Aufgaben festlegen.
-
-#### § 27 Leitung <a id="art-27"></a>
-
-<sup>1</sup> Die Landeskanzlei wird vom Landschreiber bzw. von der Landschreiberin geleitet. Sein Stellvertreter bzw. seine Stellvertreterin ist der 2. Landschreiber bzw. die 2. Landschreiberin.
-
-### 2.1<sup>bis</sup> Rechtsdienst von Regierungsrat und Landrat
-
-#### § 27a Aufgaben <a id="art-27a"></a>
-
-<sup>1</sup> Der Rechtsdienst von Regierungsrat und Landrat ist die Stabstelle des Regierungsrates und des Landrats in rechtlichen Belangen.
+<sup>1</sup> Der Rechtsdienst von Regierungsrat und Landrat ist die Stabsstelle des Regierungsrats und des Landrats in rechtlichen Belangen.
 
 <sup>2</sup> Regierungsrat und Landrat legen für ihre Bereiche die Aufgaben fest.
 
-### 2.2 Weitere Stabsstellen des Regierungsrates
+## 3 Kantonale Verwaltung
 
-#### § 28 Besondere Stabsstellen <a id="art-28"></a>
+### 3.1 Grundlagen
 
-<sup>1</sup> Der Regierungsrat kann bei zwingendem Bedürfnis Stabsstellen für Sonderfragen bilden. Er unterstellt sie administrativ entweder der Landeskanzlei oder derjenigen Direktion, die den engsten Sachbezug aufweist.
+#### § 17 Grundsätze der Verwaltungsorganisation <a id="art-17"></a>
 
-<sup>2</sup> Besondere Stabsstellen können dauernd oder auf Zeit bestellt werden. Sie informieren, beraten und unterstützen den Regierungsrat.
+<sup>1</sup> Der Regierungsrat:
 
-#### § 29 Aussenstehende Berater <a id="art-29"></a>
+- a. sorgt für eine zweckmässige Verwaltungsorganisation mit effizienten Abläufen und fördert die Leistungs- und Erneuerungsfähigkeit der Verwaltung;
+- b. beachtet die Grundsätze zeitgemässer Verwaltungsführung und insbesondere den Grundsatz der Übereinstimmung von Aufgaben, Kompetenzen und Verantwortung;
+- c. koordiniert und steuert die Verwaltungstätigkeit der Direktionen und passt die Organisation der Verwaltung veränderten Verhältnissen an.
 
-<sup>1</sup> Der Regierungsrat kann Sachkundige beiziehen, die nicht der kantonalen Verwaltung angehören.
+#### § 18 Grundsätze des Verwaltungshandelns <a id="art-18"></a>
 
-## 3 Die Direktionen
+<sup>1</sup> Die kantonale Verwaltung:
 
-### 3.1 Grundsätze der Organisation
+- a. handelt nach Verfassung und Gesetz und beachtet dabei die Grundsätze der Wirtschaftlichkeit, der Bürgernähe und der Nachhaltigkeit;
+- b. richtet ihr Handeln an den Zielen und Prioritäten des Regierungsrats aus;
+- c. verfolgt laufend wichtige Entwicklungen, prüft frühzeitig den Handlungsbedarf, schlägt dem Regierungsrat zweckmässige Ziele, Mittel und Massnahmen vor und erarbeitet entsprechende Umsetzungsmöglichkeiten.
 
-#### § 30 Verteilung der Aufgaben <a id="art-30"></a>
+#### § 19 Führung von Informations- und Dokumentationssystemen <a id="art-19"></a>
 
-<sup>1</sup> Die Aufgaben der gesamten Verwaltung werden, soweit sie nicht unmittelbar vom Regierungsrat oder von der Landeskanzlei wahrgenommen werden, auf 5 Direktionen verteilt.
+<sup>1</sup> Zur Registrierung, Verwaltung, Indexierung und Überwachung ihres Geschäftsverkehrs und ihrer Geschäfte sowie zu deren Kommunikation darf jede Behörde der kantonalen Verwaltung nach Massgabe der kantonalen Gesetzgebung ein Informations- und Dokumentationssystem führen.
 
-<sup>2</sup> Die Aufgaben sind so zu verteilen, dass sowohl die Sachzusammenhänge gewahrt und die Arbeitsabläufe erleichtert werden als auch die Arbeitslast gleichmässig auf die Direktionsvorsteher verteilt wird.
+<sup>2</sup> Dieses System darf besonders schützenswerte Daten und Persönlichkeitsprofile enthalten, soweit sich diese aus dem Geschäftsverkehr oder aus der Art des Geschäfts ergeben.
 
-<sup>3</sup> Eine Dienststelle soll nicht als Kontrollinstanz bei Aufgaben, die sie selbst ausgeführt hat, eingesetzt werden.
+<sup>3</sup> Die betreffende Behörde der kantonalen Verwaltung darf Personendaten nur speichern, wenn sie dazu dienen:
 
-<sup>4</sup> Vorbehalten bleibt die gesetzliche Zuweisung von Verwaltungsaufgaben an kantonale Anstalten und Betriebe sowie an öffentlichrechtliche Einrichtungen oder Private.
+- a. ihre Geschäfte zu bearbeiten;
+- b. die Arbeitsabläufe zu organisieren;
+- c. festzustellen, ob sie Daten über eine bestimmte Person bearbeitet;
+- d. den Zugang zur Dokumentation zu erleichtern.
 
-#### § 31 Gliederung der Direktionen <a id="art-31"></a>
+<sup>4</sup> Zugang zu den Personendaten haben alle Stellen der kantonalen Verwaltung, soweit die Voraussetzungen von § 9 des Informations- und Datenschutzgesetzes[^art_19-1] erfüllt sind.
 
-<sup>1</sup> Die Direktionen werden in Dienststellen gegliedert.
+[^art_19-1]: [SGS 162](https://bl.clex.ch/data/162/de/art9)
 
-<sup>2</sup> Jede Direktion umfasst ein Generalsekretariat und in der Regel nicht mehr als 10 weitere Dienststellen.
+### 3.2 Die Direktionen
 
-<sup>3</sup> Dienststellen innerhalb einer Direktion können bestimmten Bereichen zugeordnet werden.
+#### § 20 Bezeichnung, Zuweisung der Aufgabenbereiche <a id="art-20"></a>
 
-#### § 31a Unterstellungen <a id="art-31a"></a>
+<sup>1</sup> Der Regierungsrat bezeichnet die Direktionen und weist ihnen die Aufgabenbereiche zu.
 
-<sup>1</sup> Die Bereiche sowie die Dienststellen, die keinem Bereich zugeordnet sind, sind der Direktionsvorsteherin oder dem Direktionsvorsteher unmittelbar unterstellt.
+<sup>2</sup> Bei der Aufgabenzuweisung beachtet er insbesondere folgende Aspekte:
 
-<sup>2</sup> Die Dienststellen, die einem Bereich zugeordnet sind, sind der Bereichsleiterin oder dem Bereichsleiter unmittelbar unterstellt.
+- a. Zusammenhang der Aufgaben;
+- b. effiziente Aufgabenerfüllung und ausgewogene Verteilung der Arbeitslast;
+- c. sachliche und politische Ausgewogenheit unter den Direktionen.
 
-#### § 32 Zuständigkeiten <a id="art-32"></a>
+<sup>3</sup> Der Regierungsrat entscheidet endgültig über Kompetenzkonflikte zwischen den Direktionen.
 
-<sup>1</sup> Der Landrat
+<sup>4</sup> Der Regierungsrat kann Befugnisse der Direktionen an ihre Dienststellen übertragen.
 
-- a. bezeichnet die Direktionen,
-- b. bestimmt die Dienststellen,
-- c. kann innerhalb einer Direktion auf Antrag des Regierungsrats in Kenntnis der zugeordneten Dienststellen Bereiche bestimmen.
+<sup>5</sup> Vorbehalten bleibt die gesetzliche Zuweisung von Verwaltungsaufgaben an kantonale Anstalten und Betriebe oder an Private.
 
-<sup>2</sup> Der Regierungsrat
+#### § 21 Organisatorische Gliederung, Zuständigkeiten <a id="art-21"></a>
 
-- a. ordnet die Dienststellen zu,
-- b. ordnet bei Direktionen mit Bereichsstruktur die Dienststellen den Bereichen zu.
+<sup>1</sup> Der Regierungsrat legt die Organisation der Direktionen in den Grundzügen fest.
 
-<sup>3</sup> Die Direktionsvorsteherin oder der Direktionsvorsteher bezeichnet die Bereichsleiterinnen und die Bereichsleiter aus dem Kreis der Dienststellenleiterinnen und der Dienststellenleiter.
+<sup>2</sup> Die Direktionen wirken bei der Vorbereitung der Regierungsgeschäfte mit und erfüllen die ihnen per Gesetz, Dekret, Verordnung oder Regierungsratsbeschluss zugewiesenen Aufgaben.
 
-### 3.2 Erfüllung der Aufgaben
+<sup>3</sup> Sie führen und beaufsichtigen die ihnen unterstellten Verwaltungseinheiten.
 
-#### § 33 Aufgaben der Direktionen <a id="art-33"></a>
+#### § 22 Zusammenarbeit <a id="art-22"></a>
 
-<sup>1</sup> Jeder Direktionsvorsteher ist für seinen Zuständigkeitsbereich im Rahmen der vom Regierungsrat beschlossenen Ziele für die Planung, Durchführung und Kontrolle aller Geschäfte sowie für die Koordination mit anderen Direktionen und der Landeskanzlei verantwortlich.
+<sup>1</sup> Die Direktionen und die weiteren Verwaltungseinheiten sind bei der Erfüllung ihrer Aufgaben zur Zusammenarbeit verpflichtet.
 
-#### § 34 Leitung <a id="art-34"></a>
+<sup>2</sup> Mitglieder von Kommissionen legen ihre Interessenbindungen vor der Wahl durch den Regierungsrat offen; wer sich weigert, ist nicht wählbar. Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
 
-<sup>1</sup> Jeder Vorgesetzte organisiert und leitet die ihm unterstellte Verwaltungseinheit nach den Grundsätzen einer rechtmässigen, sachgerechten und rationellen Verwaltungsführung und den vom Regierungsrat beschlossenen Zielen.
+### 3.3 Andere Träger öffentlicher Aufgaben
 
-<sup>2</sup> Der Regierungsrat erlässt Richtlinien für die Verwaltungsführung.
+#### § 23 Übertragung öffentlicher Aufgaben <a id="art-23"></a>
 
-### 3.3 Stabsstellen der Direktionen
+<sup>1</sup> Die Erfüllung öffentlicher Aufgaben kann Dritten übertragen werden, wenn die Aufgabe ausserhalb der kantonalen Verwaltung wirksamer und wirtschaftlicher erfüllt werden kann.
 
-#### § 35 Das Generalsekretariat <a id="art-35"></a>
+<sup>2</sup> Die Übertragung einer öffentlichen Aufgabe erfordert eine gesetzliche Grundlage sowie insbesondere die Sicherstellung:
 
-<sup>1</sup> Das Generalsekretariat ist die allgemeine Stabsstelle der Direktion.
+- a. der Aufsicht;
+- b. des Rechtsschutzes;
+- c. des Amtsgeheimnisses;
+- d. des Datenschutzes.
 
-<sup>2</sup> Es können ihm auch andere als Stabsaufgaben übertragen werden.
+### 4 Vollzug des Gesetzes
 
-#### § 36 Kommissionen <a id="art-36"></a>
+#### § 24 Ausführungsbestimmungen <a id="art-24"></a>
 
-<sup>1</sup> Soweit ein zwingendes Bedürfnis besteht, können den Direktionen zur Beratung in Sachfragen und zur Unterstützung in der Rechtsetzung Kommissionen oder Arbeitsgruppen beigegeben werden.
+<sup>1</sup> Der Regierungsrat erlässt die Ausführungsbestimmungen zu diesem Gesetz, insbesondere über:
 
-<sup>2</sup> Die Kommissionen werden vom Regierungsrat auf Amtsperiode gewählt.
+- a. die Geschäftsordnung des Regierungsrats;
+- b. die Bezeichnung der Direktionen und ihrer Aufgabenbereiche;
+- c. die organisatorische Gliederung der Direktionen samt Bezeichnung der Dienststellen;
+- d. die Durchführung von Administrativuntersuchungen.
 
-<sup>3</sup> Die Arbeitsgruppen werden für die Dauer des Auftrages vom Regierungsrat oder von einer Direktion bestellt.
-
-### 3.4 Zusammenarbeit in der kantonalen Verwaltung
-
-#### § 37 Mitberichtsverfahren <a id="art-37"></a>
-
-<sup>1</sup> Berührt ein Geschäft den Bereich mehrerer Direktionen, muss die federführende Direktion vor der Beschlussfassung die Stellungnahmen der beteiligten Direktionen einholen.
-
-#### § 38 Koordinierende Stellen <a id="art-38"></a>
-
-<sup>1</sup> Für die Behandlung koordinationsbedürftiger Geschäfte kann der Regierungsrat, dauernd oder auf Zeit, Dienststellen einsetzen oder andere koordinierende Einrichtungen schaffen, wie insbesondere regelmässige Konferenzen von Dienststellen verschiedener Direktionen. In solche Koordinationsstellen können auch aussenstehende Sachverständige berufen werden.
-
-## 4
-
-### 4.1
-
-#### § 39 … <a id="art-39"></a>
-
-#### § 40 … <a id="art-40"></a>
-
-#### § 41 … <a id="art-41"></a>
-
-#### § 42 … <a id="art-42"></a>
-
-#### § 43 … <a id="art-43"></a>
-
-#### § 44 … <a id="art-44"></a>
-
-### 4.3
-
-#### § 45 … <a id="art-45"></a>
-
-#### § 46 … <a id="art-46"></a>
-
-#### § 47 … <a id="art-47"></a>
-
-## 4<sup>bis</sup> Beteiligungen
-
-### § 47a Beteiligungen <a id="art-47a"></a>
-
-<sup>1</sup> Der Regierungsrat legt die Eigentümerziele für folgende Beteiligungen fest:
-
-- a. Öffentlich-rechtliche Körperschaften und Anstalten;
-- b. privatrechtliche Institutionen, sofern sie vom Kanton kapital- und stimmenmässig beherrscht werden oder für den Kanton von grosser strategischer Bedeutung sind.
-
-## 5 Schlussbestimmungen
-
-### § 48 Verordnungskompetenz <a id="art-48"></a>
-
-<sup>1</sup> Der Landrat erlässt die in diesem Gesetz erwähnten Ausführungsbestimmungen. Die übrigen Vollzugsbestimmungen erlässt der Regierungsrat.
-
-### § 49 … <a id="art-49"></a>
-
-### § 50 Änderung des Organisationsgesetzes <a id="art-50"></a>
-
-<sup>1</sup> Das Gesetz vom 28. April 1958[^art_50-1] über die Organisation der Staats- und Bezirksverwaltung und das Verfahren vor den Verwaltungsbehörden des Kantons und der Bezirke (Organisationsgesetz) wird wie folgt geändert: ...[^art_50-2]
-
-[^art_50-1]: GS 21.303
-[^art_50-2]: GS 28.444
-
-### § 51 Änderung des Bürgerrechtsgesetzes <a id="art-51"></a>
-
-<sup>1</sup> Das Gesetz vom 3. Juni 1965[^art_51-1] betreffend Erwerb und Verlust des Gemeinde- und des Kantonsbürgerrechts (Bürgerrechtsgesetz) wird wie folgt geändert: ...[^art_51-2]
-
-[^art_51-1]: GS 23.174
-[^art_51-2]: GS 28.444
-
-### § 52 Änderung des Gemeindegesetzes <a id="art-52"></a>
-
-<sup>1</sup> Das Gesetz vom 28. Mai 1970[^art_52-1] über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...[^art_52-2]
-
-[^art_52-1]: GS 24.293
-[^art_52-2]: GS 28.444
-
-### § 53 Änderung des Beamtengesetzes <a id="art-53"></a>
-
-<sup>1</sup> Das Gesetz vom 5. Juni 1978[^art_53-1] über den öffentlichen Dienst (Beamtengesetz) wird wie folgt geändert: ...[^art_53-2]
-
-[^art_53-1]: GS 26.784
-[^art_53-2]: GS 28.445
-
-### § 54 Änderung des Ladenschlussgesetzes <a id="art-54"></a>
-
-<sup>1</sup> Das Ladenschlussgesetz vom 6. September 1976[^art_54-1] wird wie folgt geändert: ...[^art_54-2]
-
-[^art_54-1]: GS 26.235
-[^art_54-2]: GS 28.445
-
-### § 55 Änderung des Gesundheitsgesetzes <a id="art-55"></a>
-
-<sup>1</sup> Das Gesetz vom 10. Dezember 1973[^art_55-1] über das Gesundheitswesen wird wie folgt geändert: ...[^art_55-2]
-
-[^art_55-1]: GS 25.379
-[^art_55-2]: GS 28.445
-
-### § 56 Änderung des Einführungsgesetzes zum ZGB <a id="art-56"></a>
-
-<sup>1</sup> Das Gesetz vom 30. Mai 1911[^art_56-1] betreffend die Einführung des Schweizerischen Zivilgesetzbuches wird wie folgt geändert: ...[^art_56-2]
-
-[^art_56-1]: GS 16.104
-[^art_56-2]: GS 28.446
-
-### § 57 Änderung des Gerichtsverfassungsgesetzes <a id="art-57"></a>
-
-<sup>1</sup> Das Gesetz vom 30. Oktober 1941[^art_57-1] betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz) wird wie folgt geändert: ...[^art_57-2]
-
-[^art_57-1]: GS 18.672
-[^art_57-2]: GS 28.447
-
-### § 58 Änderung des Einführungsgesetzes zum StGB <a id="art-58"></a>
-
-<sup>1</sup> Im Gesetz vom 30. Oktober 1941[^art_58-1] betreffend die Einführung des Schweizerischen Strafgesetzbuches wird das Wort «Untersuchungsbeamter», durch «Statthalter» ersetzt.
-
-[^art_58-1]: GS 18.592
-
-### § 59 Änderung der Strafprozessordnung <a id="art-59"></a>
-
-<sup>1</sup> Im Gesetz vom 30. Oktober 1941[^art_59-1] betreffend die Strafprozessordnung (StPO) wird das Wort «Untersuchungsbeamter» durch «Statthalter» ersetzt.
-
-[^art_59-1]: GS 18.609
-
-### § 60 Aufhebung bisherigen Rechts <a id="art-60"></a>
-
-<sup>1</sup> Das Gesetz vom 2. März 1865[^art_60-1] über die Militärorganisation des Kantons Basel-Landschaft wird aufgehoben.
-
-[^art_60-1]: GS 8.585
-
-### § 61 Inkrafttreten <a id="art-61"></a>
-
-<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten[^art_61-1] dieses Gesetzes.
-
-[^art_61-1]: Vom RR auf den 1. Januar 1984 in Kraft gesetzt.
-
-GS 28.436
+GS 2017.083
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/812)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/10364)
