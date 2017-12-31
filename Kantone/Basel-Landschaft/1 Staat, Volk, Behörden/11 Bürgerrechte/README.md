@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [110](110%20B%C3%BCrgerrechtsgesetz%20%28B%C3%BCG%20BL%29.md) | Bürgerrechtsgesetz | BüG BL | 2001-01-01 | 2014-03-01 ([BL 2014.004](https://bl.clex.ch/api/de/change_documents/file_dictionaries/8/pdf_file)) |
+| [110](110%20B%C3%BCrgerrechtsgesetz%20Basel-Landschaft%20%28B%C3%BCG%20BL%29.md) | Bürgerrechtsgesetz Basel-Landschaft | BüG BL | 2001-01-01 | 2018-01-01 ([BL 2018.046](https://bl.clex.ch/api/de/change_documents/file_dictionaries/475/pdf_file)) |
 | [111](111%20Anmeldungs-%20und%20Registergesetz%20%28ARG%29.md) | Anmeldungs- und Registergesetz | ARG | 1972-07-01 | 2016-07-01 ([BL 2016.005](https://bl.clex.ch/api/de/change_documents/file_dictionaries/276/pdf_file)) |
 | [111.11](111.11%20Anmeldungs-%20und%20Registerverordnung%20%28ARV%29.md) | Anmeldungs- und Registerverordnung | ARV | 1973-11-01 | 2018-01-01 ([BL 2017.052](https://bl.clex.ch/api/de/change_documents/file_dictionaries/386/pdf_file)) |
 | [112](112%20Kantonales%20Gesetz%20%C3%BCber%20die%20Zwangsmassnahmen%20im%20Ausl%C3%A4nderrecht.md) | Kantonales Gesetz über die Zwangsmassnahmen im Ausländerrecht |  | 2006-01-01 | 2011-01-01 |
