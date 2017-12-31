@@ -3,8 +3,8 @@ sr: "120"
 title: "Bundesgesetz vom 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS)"
 short: "BWIS"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20170901/de"
-version_date: "2017-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20180101/de"
+version_date: "2018-01-01"
 type: "Bundesgesetz"
 adopted: "1997-03-21"
 in_force_since: "1998-07-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (BWIS)
 
-vom 21. März 1997 (Stand am 1. September 2017)
+vom 21. März 1997 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -178,14 +178,13 @@ Fedpol kann gefährliche Gegenstände nach Artikel 4 Absatz 6 des Waffengesetzes
 
 <sup>2</sup> Die Kantone können für ihre Bediensteten, die unmittelbar bei Aufgaben des Bundes nach diesem Gesetz mitwirken, ebenfalls eine Sicherheitsprüfung durchführen. Sie können die Mitwirkung des NDB beanspruchen.
 
-<sup>3</sup> Die Sicherheitsprüfung wird durchgeführt, bevor das Amt oder die Funktion übertragen oder der Auftrag erteilt wird; im Falle von Ernennungen durch den Bundesrat, bevor die Person für die Ernennung oder die Übertragung der Funktion vorgeschlagen wird. Die zu prüfende Person muss der Durchführung der Prüfung zustimmen; vorbehalten bleibt Artikel 113 Absatz 1 Buchstabe d des Militärgesetzes vom 3. Februar 1995[^art_19personenkreis-3]. Der Bundesrat kann die periodische Wiederholung vorsehen.[^art_19personenkreis-4]
+<sup>3</sup> Die Sicherheitsprüfung wird durchgeführt, bevor das Amt oder die Funktion übertragen oder der Auftrag erteilt wird. Die Prüfung darf nur durchgeführt werden, wenn die betreffende Person ihre Einwilligung gegeben hat. Angehörige der Armee dürfen auch ohne Einwilligung überprüft werden, sofern die Prüfung für die Ausübung der aktuellen oder vorgesehenen militärischen Funktion erforderlich ist. Der Bundesrat kann die periodische Wiederholung vorsehen.[^art_19personenkreis-3]
 
 <sup>4</sup> Der Bundesrat erlässt eine Liste der Ämter in der Bundesverwaltung und der Funktionen der Armee, für die eine Sicherheitsprüfung durchgeführt werden muss. Die Departementsvorsteher und der Bundeskanzler können in Ausnahmefällen Personen prüfen lassen, deren Amt oder Funktion noch nicht in der Liste aufgenommen ist, jedoch die Voraussetzungen nach Absatz 1 erfüllt.
 
 [^art_19personenkreis-1]: Fassung gemäss Ziff. II 1 des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5891; BBl 2010 6055).
 [^art_19personenkreis-2]: Fassung gemäss Ziff. II 1 des BG vom 17. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5891; BBl 2010 6055).
-[^art_19personenkreis-3]: SR 510.10
-[^art_19personenkreis-4]: Fassung gemäss Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012 (AS 2012 3745; BBl 2007 5037, 2010 7841).
+[^art_19personenkreis-3]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
 
 ### Art. 20 Prüfungsinhalt <a id="art-20"></a>
 
@@ -196,12 +195,12 @@ Fedpol kann gefährliche Gegenstände nach Artikel 4 Absatz 6 des Waffengesetzes
 - a. über den NDB aus den Registern der Sicherheits- und der Strafverfolgungsorgane von Bund und Kantonen sowie aus dem Strafregister;
 - b. aus den Registern der Betreibungs- und Konkursbehörden der Kantone und der Einwohnerkontrollen;
 - c. [^art_20pr-1] im Auftrag der Prüfbehörden (Art. 21 Abs. 1) durch Erhebung der zuständigen kantonalen Polizei über die zu prüfende Person;
-- d. [^art_20pr-2] durch Einholen von Auskünften bei den zuständigen Strafverfolgungsorganen über laufende, abgeschlossene oder eingestellte Strafverfahren sowie die sich darauf beziehenden Gerichts- und Untersuchungsakten;
+- d. [^art_20pr-2] durch Einholen von Auskünften und Akten bei den zuständigen Strafverfolgungsbehörden, Gerichten und Strafvollzugsbehörden über laufende, abgeschlossene oder eingestellte Strafverfahren sowie Strafvollzüge;
 - e. durch Befragung von Drittpersonen, wenn die betroffene Person zugestimmt hat;
 - f. durch persönliche Befragung der betroffenen Person.
 
 [^art_20pr-1]: Fassung gemäss Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012 (AS 2012 3745; BBl 2007 5037, 2010 7841).
-[^art_20pr-2]: Fassung gemäss Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012 (AS 2012 3745; BBl 2007 5037, 2010 7841).
+[^art_20pr-2]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
 
 ### Art. 21 Durchführung der Prüfung <a id="art-21"></a>
 

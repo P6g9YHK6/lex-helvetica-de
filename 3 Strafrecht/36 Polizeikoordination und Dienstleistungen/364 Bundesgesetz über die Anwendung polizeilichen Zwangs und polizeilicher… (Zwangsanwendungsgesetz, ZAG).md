@@ -3,28 +3,28 @@ sr: "364"
 title: "Bundesgesetz vom 20. März 2008 über die Anwendung polizeilichen Zwangs und polizeilicher Massnahmen im Zuständigkeitsbereich des Bundes (Zwangsanwendungsgesetz, ZAG)"
 short: "ZAG"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/759"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/759/20170101/de"
-version_date: "2017-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/759/20180101/de"
+version_date: "2018-01-01"
 type: "Bundesgesetz"
 adopted: "2008-03-20"
 in_force_since: "2009-01-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Bundesgesetz über die Anwendung polizeilichen Zwangs und polizeilicher Massnahmen im Zuständigkeitsbereich des Bundes 
+# Bundesgesetz über die Anwendung polizeilichen Zwangs und polizeilicher Massnahmen im Zuständigkeitsbereich des Bundes
 
-## (Zwangsanwendungsgesetz, ZAG)
+(Zwangsanwendungsgesetz, ZAG)
 
-vom 20. März 2008 (Stand am 1. Januar 2017)
+vom 20. März 2008 (Stand am 1. Januar 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Artikel 57 Absatz 2, 121 und 123 Absatz 1 der Bundesverfassung[^zwangsanwendungsgesetz_zag-1], nach Einsicht in die Botschaft des Bundesrates vom 18. Januar 2006[^zwangsanwendungsgesetz_zag-2],
+gestützt auf die Artikel 57 Absatz 2, 121 und 123 Absatz 1 der Bundesverfassung[^preamble-1], nach Einsicht in die Botschaft des Bundesrates vom 18. Januar 2006[^preamble-2],
 
 beschliesst:
 
-[^zwangsanwendungsgesetz_zag-1]: SR 101 
-[^zwangsanwendungsgesetz_zag-2]: BBl 2006 2489 
+[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: [BBl **2006** 2489](https://fedlex.data.admin.ch/eli/fga/2006/250)
 
 ## 1. Abschnitt: Gegenstand und Geltungsbereich
 
@@ -42,9 +42,10 @@ Dieses Gesetz regelt die Grundsätze der Anwendung polizeilichen Zwangs und poli
 - d. für alle kantonalen Behörden, die im Auftrag einer Bundesbehörde Personen mit Freiheitsbeschränkungen transportieren;
 - e. für Private, die von diesen Behörden für die Erfüllung ihrer Aufgaben beigezogen werden.
 
-<sup>2</sup> Für die Armee gilt das Gesetz nur, soweit sie im Inland Assistenzdienst für zivile Behörden des Bundes leistet.
+<sup>2</sup> Für die Armee gilt das Gesetz nur, soweit sie im Inland Assistenzdienst oder Spontanhilfe für zivile Polizeiorgane des Bundes oder der Kantone oder das Grenzwachtkorps leistet.[^art_2-2]
 
-[^art_2-1]: Fassung gemäss Anhang Ziff. II 11 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125). 
+[^art_2-1]: Fassung gemäss Anhang Ziff. II 11 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 ([AS **2010** 3267](https://fedlex.data.admin.ch/eli/oc/2010/444); [BBl **2008** 8125](https://fedlex.data.admin.ch/eli/fga/2008/1395)).
+[^art_2-2]: Fassung gemäss Anhang Ziff. 5 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 ([AS **2016** 4277](https://fedlex.data.admin.ch/eli/oc/2016/714), [**2017** 2297](https://fedlex.data.admin.ch/eli/oc/2017/215); [BBl **2014** 6955](https://fedlex.data.admin.ch/eli/fga/2014/1566)).
 
 ### Art. 3 Verhältnis zum Verfahrensrecht des Bundes <a id="art-3"></a>
 
@@ -73,9 +74,7 @@ Als polizeiliche Massnahmen gelten:
 - c. die Durchsuchung von Räumen und Fahrzeugen;
 - d. die Beschlagnahme von Gegenständen.
 
-### Art. 7 <a id="art-7"></a>
-
-Zur Anwendung polizeilichen Zwangs und polizeilicher Massnahmen berechtigte Behörden
+### Art. 7 Zur Anwendung polizeilichen Zwangs und polizeilicher Massnahmen berechtigte Behörden <a id="art-7"></a>
 
 Die Spezialgesetze bezeichnen die Behörden, die zur Anwendung polizeilichen Zwangs und polizeilicher Massnahmen berechtigt sind.
 
@@ -85,8 +84,9 @@ Personen, die zur Anwendung polizeilichen Zwangs und polizeilicher Massnahmen ei
 
 ### Art. 9 Grundsätze <a id="art-9"></a>
 
-<sup>1</sup> Polizeilicher Zwang und polizeiliche Massnahmen dürfen nur zur Aufrechterhaltung oder Herstellung eines rechtmässigen Zustandes  angewendet werden, insbesondere: a. zur Abwehr einer Gefahr;
+<sup>1</sup> Polizeilicher Zwang und polizeiliche Massnahmen dürfen nur zur Aufrechterhaltung oder Herstellung eines rechtmässigen Zustandes angewendet werden, insbesondere:
 
+- a. zur Abwehr einer Gefahr;
 - b. zum Schutz von Behörden, Gebäuden und Einrichtungen des Bundes;
 - c. zur Durchführung des Transportes von Personen, die Freiheitsbeschränkungen unterstehen;
 - d. zur Verhinderung der Flucht von Personen, die Freiheitsbeschränkungen unterstehen;
@@ -158,16 +158,14 @@ Der Bundesrat erlässt eine Liste der für die jeweiligen Aufgaben zugelassenen 
 
 <sup>2</sup> Die Ausrüstung der Polizeiorgane der Kantone richtet sich nach kantonalem Recht.
 
-Anhörung der Kantone
-
-### Art. 18 <a id="art-18"></a>
+### Art. 18 Anhörung der Kantone <a id="art-18"></a>
 
 Der Bundesrat hört die Kantone an, bevor er:
 
 - a. die Liste der Hilfsmittel nach Artikel 14 Absatz 1 erlässt;
 - b. die Liste der Hilfsmittel und Waffen nach Artikel 16 erlässt.
 
-## 4. Abschnitt: Besondere Bestimmungen zu den polizeilichen Massnahmen 
+## 4. Abschnitt: Besondere Bestimmungen zu den polizeilichen Massnahmen
 
 ### Art. 19 Kurzfristiges Festhalten <a id="art-19"></a>
 
@@ -178,9 +176,7 @@ Der Bundesrat hört die Kantone an, bevor er:
 
 <sup>2</sup> Eine Person darf nur solange festgehalten werden, als die Umstände dies erfordern, höchstens aber 24 Stunden.
 
-### Art. 20 <a id="art-20"></a>
-
-Durchsuchen und Abtasten von Personen sowie Untersuchungen im Intimbereich
+### Art. 20 Durchsuchen und Abtasten von Personen sowie Untersuchungen im Intimbereich <a id="art-20"></a>
 
 <sup>1</sup> Eine Durchsuchung, die mit Körperkontakten verbunden ist, darf nur von Personen vorgenommen werden, die das gleiche Geschlecht wie die durchsuchte Person haben.
 
@@ -194,7 +190,7 @@ Durchsuchen und Abtasten von Personen sowie Untersuchungen im Intimbereich
 
 Soweit für die Beschlagnahme von Gegenständen keine spezialgesetzliche Regelung gilt, ist Artikel 47 des Bundesgesetzes vom 22. März 1974[^art_21-1] über das Verwaltungsstrafrecht anwendbar.
 
-[^art_21-1]: SR 313.0 
+[^art_21-1]: [SR **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
 
 ## 5. Abschnitt: Medizinische Versorgung und Einsatz von Arzneimitteln
 
@@ -219,7 +215,7 @@ Eine festgehaltene oder transportierte Person muss durch eine medizinisch geschu
 
 <sup>2</sup> Sie dürfen nur gestützt auf eine medizinische Indikation und von den nach der Heilmittelgesetzgebung zuständigen Personen verschrieben, abgegeben oder verabreicht werden.
 
-## 6. Abschnitt: Transport von Personen, die Freiheitsbeschränkungen unterstehen 
+## 6. Abschnitt: Transport von Personen, die Freiheitsbeschränkungen unterstehen
 
 ### Art. 26 Vorschriften des Bundesrats <a id="art-26"></a>
 
@@ -249,9 +245,9 @@ Eine festgehaltene oder transportierte Person muss durch eine medizinisch geschu
 
 <sup>2</sup> Während des Fluges unterstehen die rückzuführenden Personen und die Begleitpersonen der Bordgewalt des Kommandanten oder der Kommandantin des Luftfahrzeugs.
 
-## 7. Abschnitt: Aus- und Weiterbildung[^7_abschnitt_aus_und_weiterbildung5-1]
+## 7. Abschnitt: Aus- und Weiterbildung**[^7_abschnitt_aus_und_weiterbildung-1]**
 
-[^7_abschnitt_aus_und_weiterbildung5-1]: Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017, betrifft nur den italienischen Text (AS 2016 689; BBl 2013 3729). 
+[^7_abschnitt_aus_und_weiterbildung-1]: Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017, betrifft nur den italienischen Text ([AS **2016** 689](https://fedlex.data.admin.ch/eli/oc/2016/132); [BBl **2013** 3729](https://fedlex.data.admin.ch/eli/fga/2013/823)).
 
 ### Art. 29 Programme und Koordination <a id="art-29"></a>
 
@@ -284,7 +280,7 @@ In der Aus- und Weiterbildung werden insbesondere folgende Themen behandelt:
 
 <sup>2</sup> Hat der Bund Ersatz geleistet, so steht ihm der Rückgriff auf den Kanton zu, in dessen Dienst die Person steht, die den Schaden verursacht hat. Das Verfahren richtet sich nach Artikel 10 Absatz 1 des Verantwortlichkeitsgesetzes vom 14. März 1958.
 
-[^art_31-1]: SR 170.32 
+[^art_31-1]: [SR **170.32**](https://fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489)
 
 ## 9. Abschnitt: Schlussbestimmungen
 
@@ -296,7 +292,15 @@ Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten. Anhang (Art. 32)
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
+
+Datum des Inkrafttretens: 1. Januar 2009[^art_33-1]
+
+[^art_33-1]: BRB vom 12. Nov. 2008
+
+## Anhang
+
+(Art. 32)
 
 ### Änderung bisherigen Rechts
 
@@ -304,8 +308,4 @@ Die nachstehenden Bundesgesetze werden wir folgt geändert:
 
 …[^änderung_bisherigen_rechts-1]
 
-[^änderung_bisherigen_rechts-1]: Die Änderungen können unter AS 2008 5463 konsultiert werden. 
-
-Datum des Inkrafttretens: 1. Januar 20097
-
-<sup>7</sup> BRB vom 12. Nov. 2008 
+[^änderung_bisherigen_rechts-1]: Die Änderungen können unter [AS **2008** 5463](https://fedlex.data.admin.ch/eli/oc/2008/759)konsultiert werden.
