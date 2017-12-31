@@ -4,7 +4,7 @@ nr: "400a"
 title: "Gesetz über die Volksschulbildung"
 short: "VBG"
 link: "https://srl.lu.ch/app/de/texts_of_law/400a"
-version_date: "2017-02-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "1999-03-22"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (VBG)
 
-vom 22.03.1999 (Stand 01.02.2017)
+vom 22.03.1999 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -493,9 +493,9 @@ Grafik gemäss Anhang 2
 
 - a. legt das kommunale Volksschulangebot der Gemeinde unter Berücksichtigung der kantonalen Vorgaben fest,
 - b. legt den Leistungsauftrag der Volksschule mit den zu erreichenden Zielen fest,
-- c. erstellt die mehrjährige Sach- und Finanzplanung, die Kreditanträge sowie den Voranschlag und die Rechenschaftsberichte im Bereich des kommunalen Volksschulangebots,
+- c. erstellt die mehrjährige Sach- und Finanzplanung, die Kreditanträge sowie das Budget und die Rechenschaftsberichte im Bereich des kommunalen Volksschulangebots,
 - d. sorgt für Erstellung, Betrieb, Ausrüstung und Unterhalt der Anlagen für das kommunale Volksschulangebot,
-- e. prüft die Einhaltung des Voranschlags für die Volksschule im Sinn der Rechtskontrolle.
+- e. prüft die Einhaltung des Budgets für die Volksschule im Sinn der Rechtskontrolle.
 - f. …
 
 ### § 47 Bildungskommission <a id="art-47"></a>
@@ -759,8 +759,8 @@ K 1999 745 | G 1999 429
 
 ## Anhänge
 
-- [Anhang 1: Grafik § 2](https://srl.lu.ch/api/annex_document_dictionaries/710)
-- [Anhang 2: Grafik § 6](https://srl.lu.ch/api/annex_document_dictionaries/711)
+- [Anhang 1: Grafik § 2](https://srl.lu.ch/api/annex_document_dictionaries/1241)
+- [Anhang 2: Grafik § 6](https://srl.lu.ch/api/annex_document_dictionaries/1242)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -885,4 +885,6 @@ K 1999 745 | G 1999 429
 | 14.03.2016 | 01.08.2016 | § 67b | eingefügt | G 2016 73 |
 | 14.03.2016 | 01.08.2016 | Anhang 1 | Inhalt geändert | G 2016 73 |
 | 14.03.2016 | 01.08.2016 | Anhang 2 | Inhalt geändert | G 2016 73 |
+| 20.06.2016 | 01.01.2018 | § 46 Abs. 2, c. | geändert | G 2016 173 |
+| 20.06.2016 | 01.01.2018 | § 46 Abs. 2, e. | geändert | G 2016 173 |
 | 07.11.2016 | 01.02.2017 | § 49b | eingefügt | G 2017-002 |
