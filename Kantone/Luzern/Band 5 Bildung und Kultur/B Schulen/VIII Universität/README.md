@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 59](https://img.shields.io/badge/Erlasse-59-A3261F)
+![Erlasse: 60](https://img.shields.io/badge/Erlasse-60-A3261F)
 
 ## Erlasse
 
@@ -67,3 +67,4 @@
 | [543a](543a%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6%20%28Interkantonale%20Universit%C3%A4tsvereinbarung%2C%20IUV%29.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen | Interkantonale Universitätsvereinbarung, IUV | 1999-01-01 | 1999-01-01 |
 | [545a](545a%20Studien-%20und%20Pr%C3%BCfungsordnung%20der%20Wirtschaftswissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Luzern.md) | Studien- und Prüfungsordnung der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern |  | 2016-08-01 | 2016-08-01 ([LU 2016-29](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2067/pdf_file)) |
 | [545b](545b%20Promotionsordnung%20der%20Wirtschaftswissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Luzern.md) | Promotionsordnung der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern |  | 2016-10-01 | 2016-10-01 ([LU 2016-47](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2085/pdf_file)) |
+| [545c](545c%20Reglement%20%C3%BCber%20die%20Weiterbildungsangebote%20%C2%ABMAS%E2%80%A6%20%28Reglement%20%C2%ABMAS%20in%20Humanitarian%20Leadership%C2%BB%29.md) | Reglement über die Weiterbildungsangebote «MAS in Humanitarian Leadership» der Universität Luzern in Kooperation mit dem Internationalen Komitee vom Roten Kreuz, «CAS in Leading by Example», «CAS in Leading High Performing and Multidisciplinary Teams» und «CAS in Leading Complex Operations and Transformations» | Reglement «MAS in Humanitarian Leadership» | 2018-01-01 | 2018-01-01 ([LU 2017-121](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2234/pdf_file)) |
