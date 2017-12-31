@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [31](31%20Strafrecht/) | Strafrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="31%20Strafrecht/31.1%20Einf%C3%BChrungsgesetz%20zum%20Strafgesetzbuch%20%28EGStGB%29.md">31.1</a> Einführungsgesetz zum Strafgesetzbuch</details> |
-| [34](34%20STRAF-%20und%20Massnahmenvollzug/) | STRAF- und Massnahmenvollzug | <details><summary>20 Erlasse, Inhalt anzeigen</summary>📂 <a href="34%20STRAF-%20und%20Massnahmenvollzug/340%20Allgemeine%20Bestimmungen/">340</a> Allgemeine Bestimmungen (8)<br>📂 <a href="34%20STRAF-%20und%20Massnahmenvollzug/341%20Anstalten/">341</a> Anstalten (8)<br>📂 <a href="34%20STRAF-%20und%20Massnahmenvollzug/342%20Interkantonale%20Zusammenarbeit/">342</a> Interkantonale Zusammenarbeit (4)</details> |
+| [34](34%20STRAF-%20und%20Massnahmenvollzug/) | STRAF- und Massnahmenvollzug | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="34%20STRAF-%20und%20Massnahmenvollzug/340%20Allgemeine%20Bestimmungen/">340</a> Allgemeine Bestimmungen (2)<br>📂 <a href="34%20STRAF-%20und%20Massnahmenvollzug/341%20Anstalten/">341</a> Anstalten (1)<br>📂 <a href="34%20STRAF-%20und%20Massnahmenvollzug/342%20Interkantonale%20Zusammenarbeit/">342</a> Interkantonale Zusammenarbeit (4)</details> |
