@@ -4,7 +4,7 @@ nr: "VIII E/21/4"
 title: "Verordnung über die wirtschaftliche Hilfe und den Zugang zum Arbeitsmarkt im Asyl- und Flüchtlingsbereich"
 short: "Asyl- und Flüchtlingsverordnung, AFV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.21.4"
-version_date: "2016-10-01"
+version_date: "2018-01-01"
 type: "Verordnung"
 adopted: "2016-09-20"
 in_force_since: "2016-10-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Asyl- und Flüchtlingsverordnung, AFV)
 
-Vom 20.09.2016 (Stand 01.10.2016)
+Vom 20.09.2016 (Stand 01.01.2018)
 
 Der Regierungsrat,
 
@@ -133,7 +133,7 @@ erlässt:
 
 <sup>3</sup> Vorläufig aufgenommenen Personen kann eine Arbeitsbewilligung für alle Berufe und für maximal zwölf Monate erteilt werden. Um eine allfällige Verlängerung muss vor Ablauf der Bewilligung nachgesucht werden.
 
-<sup>4</sup> Bis zum 60. Monat seit der Einreise ist die Erteilung einer Arbeitsbewilligung von einer Einzelfallprüfung, der Arbeitsmarktlage und der Gewährleistung des Inländervorrangs abhängig zu machen. Es können damit Auflagen und Bedingungen verbunden werden, insbesondere hinsichtlich einer orts- und branchenüblichen Entlöhnung oder der Einhaltung anderer Arbeits- oder Anstellungsbedingungen.
+<sup>4</sup> Bis zum 60. Monat seit der Einreise ist die Erteilung einer Arbeitsbewilligung zusätzlich von einer Einzelfallprüfung und der Arbeitsmarktlage abhängig zu machen. Es können damit Auflagen und Bedingungen verbunden werden, insbesondere hinsichtlich einer orts- und branchenüblichen Entlöhnung oder der Einhaltung anderer Arbeits- oder Anstellungsbedingungen.
 
 ### Art. 15 Erlöschen der Arbeitsbewilligung <a id="art-15"></a>
 
@@ -196,3 +196,4 @@ SBE 2016 26
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 20.09.2016 | 01.10.2016 | Erlass | Erstfassung | SBE 2016 26 |
+| 19.12.2017 | 01.01.2018 | Art. 14 Abs. 4 | geändert | SBE 2017 36 |
