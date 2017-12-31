@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [725.100](725.100%20Gesetz%20%C3%BCber%20die%20Grundbuchabgaben.md) | Gesetz über die Grundbuchabgaben |  | 1999-08-01 | 2012-01-01 ([AG 2009 Seiten 105-106](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/752/pdf_file)) |
+| [725.100](725.100%20Gesetz%20%C3%BCber%20die%20Grundbuchabgaben.md) | Gesetz über die Grundbuchabgaben |  | 1999-08-01 | 2018-01-01 ([AG 2019/7-18](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1406/pdf_file)) |
 | [725.110](725.110%20Dekret%20%C3%BCber%20die%20Grundbuchgeb%C3%BChren.md) | Dekret über die Grundbuchgebühren |  | 2004-05-01 | 2018-01-01 |
 | [725.131](725.131%20Verordnung%20%C3%BCber%20die%20Kanzleigeb%C3%BChren%20im%20Grundbuchbereich.md) | Verordnung über die Kanzleigebühren im Grundbuchbereich |  | 2004-01-01 | 2009-07-01 ([AG 2019/6-02](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1381/pdf_file)) |
