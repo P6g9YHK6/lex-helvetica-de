@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [420.21](420.21%20Verordnung%20%C3%BCber%20die%20Vorbereitung%20der%20Betriebsaufnahme%20der%20Innosuisse.md) | Verordnung vom 16. November 2016 über die Vorbereitung der Betriebsaufnahme der Innosuisse |  | 2017-01-01 | 2017-01-01 ([AS 2016 4275](https://fedlex.data.admin.ch/eli/oc/2016/713)) |
 | [420.231](420.231%20Verordnung%20der%20Schweizerischen%20Agentur%20f%C3%BCr%20Innovationsf%C3%B6rderung%E2%80%A6%20%28Beitragsverordnung%20Innosuisse%29.md) | Verordnung vom 20. September 2017 der Schweizerischen Agentur für Innovationsförderung über ihre Förderbeiträge und anderen Unterstützungsmassnahmen (Beitragsverordnung Innosuisse) |  | 2018-01-01 | 2018-01-01 ([AS 2017 6615](https://fedlex.data.admin.ch/eli/oc/2017/734)) |
 | [420.232](420.232%20Verordnung%20der%20Schweizerischen%20Agentur%20f%C3%BCr%20Innovationsf%C3%B6rderung%E2%80%A6%20%28Personalverordnung%20Innosuisse%29.md) | Verordnung vom 20. September 2017 der Schweizerischen Agentur für Innovationsförderung über ihr Personal (Personalverordnung Innosuisse) |  | 2018-01-01 | 2018-01-01 ([AS 2017 6641](https://fedlex.data.admin.ch/eli/oc/2017/736)) |
+| [420.233](420.233%20Verordnung%20der%20Schweizerischen%20Agentur%20f%C3%BCr%20Innovationsf%C3%B6rderung%E2%80%A6%20%28Entsch%C3%A4digungsverordnung%20Innosuisse%29.md) | Verordnung vom 20. September 2017 der Schweizerischen Agentur für Innovationsförderung über die Honorare und die weiteren Vertragsbedingungen der Mitglieder des Innovationsrats und über die Entschädigung der Expertinnen und Experten (Entschädigungsverordnung Innosuisse) |  | 2018-01-01 | 2018-01-01 ([AS 2017 6643](https://fedlex.data.admin.ch/eli/oc/2017/737)) |
