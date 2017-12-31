@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -15,7 +15,8 @@
 | [751.162](751.162%20Vertrag%20zwischen%20dem%20Kanton%20und%20der%20Einwohnergemeinde%20Zug%20%C3%BCber%20die%20Kanalisation%20in%20der%20Baarerstrasse.md) | Vertrag zwischen dem Kanton und der Einwohnergemeinde Zug über die Kanalisation in der Baarerstrasse |  | 1954-11-12 | 1954-11-12 |
 | [751.21](751.21%20Verordnung%20%C3%BCber%20den%20Strassenverkehr%20und%20die%20Strassensignalisation.md) | Verordnung über den Strassenverkehr und die Strassensignalisation |  | 2002-01-01 | 2016-07-01 ([ZG 2015/074](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2420/pdf_file)) |
 | [751.22](751.22%20Gesetz%20%C3%BCber%20die%20Steuern%20im%20Strassenverkehr%20%28Strassenverkehrssteuergesetz%3B%20SVStG%29.md) | Gesetz über die Steuern im Strassenverkehr | Strassenverkehrssteuergesetz; SVStG | 1999-01-01 | 2018-01-01 ([ZG 2017/061](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2540/pdf_file)) |
-| [751.221](751.221%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Strassenverkehr%20%28VO%20GS%29.md) | Verordnung über die Gebühren im Strassenverkehr | VO GS | 2006-01-01 | 2016-01-01 ([ZG 2015/055](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2400/pdf_file)) |
+| [751.221](751.221%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Strassenverkehr%20%28VO%20GS%29.md) | Verordnung über die Gebühren im Strassenverkehr | VO GS | 2006-01-01 | 2018-01-01 ([ZG 2017/078](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2558/pdf_file)) |
+| [751.222](751.222%20Verordnung%20%C3%BCber%20die%20Kontrollschildnummern%20%28KnV%29.md) | Verordnung über die Kontrollschildnummern | KnV | 2018-01-01 | 2018-01-01 ([ZG 2017/078](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2558/pdf_file)) |
 | [751.31](751.31%20Gesetz%20%C3%BCber%20den%20%C3%B6ffentlichen%20Verkehr.md) | Gesetz über den öffentlichen Verkehr |  | 2000-10-14 | 2018-01-01 ([ZG 2017/075](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2555/pdf_file)) |
 | [751.312](751.312%20Einf%C3%BChrungsverordnung%20zur%20Verordnung%20des%20Bundes%20%C3%BCber%20die%20Personenbef%C3%B6rderung.md) | Einführungsverordnung zur Verordnung des Bundes über die Personenbeförderung |  | 1999-09-01 | 2010-01-01 ([ZG 30/103](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/671/pdf_file)) |
 | [751.314](751.314%20Kantonsratsbeschluss%20betreffend%20Festlegung%20der%20Bahnhaltestellen%20und%20der%20Knotenpunkte%E2%80%A6.md) | Kantonsratsbeschluss betreffend Festlegung der Bahnhaltestellen und der Knotenpunkte des öffentlichen Verkehrs |  | 2007-12-09 | 2011-11-05 ([ZG 2023/051](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3031/pdf_file)) |
