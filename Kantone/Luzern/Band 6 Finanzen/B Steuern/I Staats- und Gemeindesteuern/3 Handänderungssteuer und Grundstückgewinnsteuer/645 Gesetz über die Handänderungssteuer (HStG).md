@@ -4,7 +4,7 @@ nr: "645"
 title: "Gesetz über die Handänderungssteuer"
 short: "HStG"
 link: "https://srl.lu.ch/app/de/texts_of_law/645"
-version_date: "2014-07-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "1983-06-28"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (HStG)
 
-vom 28.06.1983 (Stand 01.07.2014)
+vom 28.06.1983 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -49,8 +49,8 @@ beschliesst:
 <sup>1</sup> Steuerfreie Handänderungen sind:
 
 - 1. der Übergang eines Grundstücks im Zusammenhang mit Landumlegungen und Grenzregulierungen nach den Bestimmungen des Planungs- und Baugesetzes[^art_3-1] und im Zusammenhang mit Güterzusammenlegungen nach den Bestimmungen des Gesetzes über die Unterstützung der Bodenverbesserungen[^art_3-2], des Gesetzes betreffend Güterzusammenlegungen und Siedlungen[^art_3-3] und des Forstgesetzes[^art_3-4].
-- 2. Rechtsgeschäfte zwischen Ehegatten, auch als Folge der güterrechtlichen Auseinandersetzung, zwischen eingetragenen Partnern sowie zwischen Verwandten in auf- und absteigender Linie, gleichgültig, ob das Grundstück unter Lebenden oder durch Erbschaft erworben wird,
-- 3. der Übergang eines Grundstücks vom Erblasser an die Erbengemeinschaft, ausgenommen bei Veräusserung eines Grundstücks durch die Erbengemeinschaft an einen Dritten sowie bei Übergang eines Grundstücks an einen Alleinerben. Vorbehalten bleibt die Steuerbefreiung nach Ziffer 2,
+- 2. Rechtsgeschäfte zwischen Ehegatten, auch als Folge der güterrechtlichen Auseinandersetzung, zwischen eingetragenen Partnern, zwischen Lebenspartnern, die während mindestens zwei Jahren in einer eheähnlichen Beziehung zusammengelebt haben, sowie zwischen Verwandten in auf- und absteigender Linie einschliesslich ihrer Partner (Ehegatten, eingetragene Partner oder Lebenspartner),
+- 3. der Erbgang (Erbfolge, Erbteilung, Vermächtnis),
 - 4. die Umwandlung von Gesamteigentum in Miteigentum und umgekehrt, soweit die Beteiligungsverhältnisse nicht ändern, sowie die Realteilung von Gemeinschaftsgut, soweit die zugeteilten Grundstücke den bisherigen Anteilen entsprechen. Vorbehalten bleiben die Fälle, wo die Umwandlung oder Realteilung im Rahmen einer Erbteilung erfolgt,
 - 5. der Übergang eines Grundstücks bei Umstrukturierungen im Sinn der §§ 26 und 75 des Steuergesetzes,
 - 6. Rechtsgeschäfte mit einem Handänderungswert von weniger als Fr. 20 000.–.
@@ -334,3 +334,5 @@ G 1983 151
 | 17.06.2013 | 01.07.2014 | § 11 Abs. 1 | geändert | G 2014 41 |
 | 17.06.2013 | 01.07.2014 | § 18 Abs. 2 | geändert | G 2014 41 |
 | 17.06.2013 | 01.07.2014 | § 25 | geändert | G 2014 41 |
+| 12.12.2016 | 01.01.2018 | § 3 Abs. 1, 2. | geändert | G 2017-035 |
+| 12.12.2016 | 01.01.2018 | § 3 Abs. 1, 3. | geändert | G 2017-035 |
