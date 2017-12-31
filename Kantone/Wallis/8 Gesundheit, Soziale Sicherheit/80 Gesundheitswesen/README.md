@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -28,3 +28,4 @@
 | [805.1](805.1%20Gesetz%20%C3%BCber%20die%20Langzeitpflege%20%28GLP%29.md) | Gesetz über die Langzeitpflege | GLP | 2010-09-01 | 2015-01-01 |
 | [805.10](805.10%20Verordnung%20%C3%BCber%20die%20Planung%20und%20die%20Finanzierung%20der%20Langzeitpflege%20%28VPFL%29.md) | Verordnung über die Planung und die Finanzierung der Langzeitpflege | VPFL | 2011-01-01 | 2015-01-01 |
 | [805.100](805.100%20Beschluss%20betreffend%20die%20Festsetzung%20der%20fakturierbaren%20Kosten%20und%20der%20Restbeitr%C3%A4ge%20der%20%C3%B6ffentlichen%E2%80%A6.md) | Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Alters- und Pflegeheime, die Wartebetten in den Spitälern, die Tagespflegestrukturen, die selbständigen Pflegefachpersonen und die Organisationen für Krankenpflege zu Hause |  | 2012-01-01 | 2018-01-01 |
+| [805.110](805.110%20Beschluss%20%C3%BCber%20die%20Festsetzung%20der%20fakturierbaren%20Kosten%20und%20der%20Restbeitr%C3%A4ge%20der%20%C3%B6ffentlichen%20Hand%E2%80%A6.md) | Beschluss über die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Alters- und Pflegeheime, die Wartebetten in den Spitälern und die Hospize für Palliative Care |  | 2018-01-01 | 2018-01-01 |
