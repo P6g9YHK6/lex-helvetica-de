@@ -4,7 +4,7 @@ nr: "730"
 title: "Enteignungsgesetz"
 short: "EntG"
 link: "https://srl.lu.ch/app/de/texts_of_law/730"
-version_date: "2016-01-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "1970-06-29"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EntG)
 
-vom 29.06.1970 (Stand 01.01.2016)
+vom 29.06.1970 (Stand 01.01.2018)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -632,6 +632,10 @@ beschliesst:
 <sup>1</sup> Kann keine gütliche Einigung erzielt werden, so entscheidet die Schätzungskommission über das Bestehen einer Entschädigungspflicht und über die Höhe der Entschädigung.
 
 <sup>2</sup> Zur Einleitung des Schätzungsverfahrens sind sowohl der von der Eigentumsbeschränkung Betroffene als auch das Gemeinwesen berechtigt.
+
+<sup>3</sup> Bei Entschädigungsansprüchen infolge der Reduktion überdimensionierter Bauzonen nach Artikel 15 Absatz 2 des Raumplanungsgesetzes[^art_78-1] ist dem Kanton Luzern die Gelegenheit zu eröffnen, sich als Partei am Verfahren zu beteiligen.
+
+[^art_78-1]: SR [700](https://db.clex.ch/link/Bund/700/de)
 
 ### § 79 IV. Frist <a id="art-79"></a>
 
