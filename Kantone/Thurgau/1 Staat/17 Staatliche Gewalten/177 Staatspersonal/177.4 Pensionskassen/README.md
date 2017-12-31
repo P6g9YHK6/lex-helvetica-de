@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [177.41](177.41%20Verordnung%20des%20Grossen%20Rates%20%C3%BCber%20die%20berufliche%20Vorsorge%E2%80%A6%20%28Pensionskassenverordnung%29.md) | Verordnung des Grossen Rates über die berufliche Vorsorge des Staatspersonals und der Lehrkräfte | Pensionskassenverordnung | 2006-01-01 | 2014-01-01 |
-| [177.42](177.42%20Reglement%20der%20Pensionskasse%20Thurgau%20%28R%20PKTG%29.md) | Reglement der Pensionskasse Thurgau | R PKTG | 2006-01-01 | 2017-01-01 |
+| [177.42](177.42%20Reglement%20der%20Pensionskasse%20Thurgau%20%28R%20PKTG%29.md) | Reglement der Pensionskasse Thurgau | R PKTG | 2006-01-01 | 2018-01-01 |
