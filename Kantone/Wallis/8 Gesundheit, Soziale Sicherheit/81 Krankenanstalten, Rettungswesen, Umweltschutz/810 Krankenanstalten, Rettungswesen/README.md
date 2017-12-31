@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [810.10](810.10%20Verordnung%20%C3%BCber%20die%20Gesundheitsplanung%20und%20die%20Subventionierung%20der%20Krankenanstalten%E2%80%A6.md) | Verordnung über die Gesundheitsplanung und die Subventionierung der Krankenanstalten und -institutionen |  | 2000-01-01 | 2012-01-01 |
 | [810.12](810.12%20Verordnung%20%C3%BCber%20die%20Betriebsbewilligungen%20f%C3%BCr%20Gesundheitsinstitutionen.md) | Verordnung über die Betriebsbewilligungen für Gesundheitsinstitutionen |  | 1996-12-01 | 1996-12-01 |
-| [810.13](810.13%20Verordnung%20%C3%BCber%20die%20ausserkantonalen%20Hospitalisierungen.md) | Verordnung über die ausserkantonalen Hospitalisierungen |  | 1998-01-01 | 2013-05-01 |
+| [810.13](810.13%20Verordnung%20%C3%BCber%20die%20ausserkantonalen%20Hospitalisierungen.md) | Verordnung über die ausserkantonalen Hospitalisierungen |  | 1998-01-01 | 2018-01-01 |
 | [810.20](810.20%20Verordnung%20%C3%BCber%20die%20Spitalplanung%20und%20Spitalfinanzierung.md) | Verordnung über die Spitalplanung und Spitalfinanzierung |  | 2012-01-01 | 2015-01-01 |
 | [810.40](810.40%20Verordnung%20%C3%BCber%20das%20Walliser%20Gesundheitsobservatorium.md) | Verordnung über das Walliser Gesundheitsobservatorium |  | 2015-01-01 | 2017-01-01 |
 | [810.41](810.41%20Verordnung%20%C3%BCber%20die%20kantonale%20Gesundheitsstatistik.md) | Verordnung über die kantonale Gesundheitsstatistik |  | 2015-01-01 | 2015-01-01 |
