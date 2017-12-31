@@ -3,7 +3,7 @@ canton: "LU"
 nr: "170"
 title: "Gesetz über die Korporationen"
 link: "https://srl.lu.ch/app/de/texts_of_law/170"
-version_date: "2014-07-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "2013-12-09"
 in_force_since: "2014-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Gesetz über die Korporationen
 
-vom 09.12.2013 (Stand 01.07.2014)
+vom 09.12.2013 (Stand 01.01.2018)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -493,7 +493,7 @@ beschliesst:
 
 <sup>2</sup> Die Korporationen unterbreiten den Voranschlag in der Form des Harmonisierten Rechnungsmodells (HRM).
 
-<sup>3</sup> Sie können den Voranschlag auch als eine zusammengefasste Form des HRM, ergänzt mit den Konti der Kostenrechnung (Modell Kore) oder als Globalbudget für die ganze Verwaltung oder Teile davon nach den Grundsätzen der WOV vorlegen. Die entsprechenden Vorschriften des Gemeindegesetzes sind sinngemäss anwendbar.
+<sup>3</sup> Sie können den Voranschlag auch als eine zusammengefasste Form des HRM, ergänzt mit den Konti der Kostenrechnung (Modell Kore) oder als Globalbudget für die ganze Verwaltung oder Teile davon nach den Grundsätzen der WOV vorlegen.
 
 <sup>4</sup> Die zuständige kantonale Aufsichtsbehörde erlässt Weisungen über die Darstellung.
 
@@ -786,3 +786,4 @@ K 2013 3767 | G 2014 53
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 09.12.2013 | 01.07.2014 | Erlass | Erstfassung | K 2013 3767 \| G 2014 53 |
+| 20.06.2016 | 01.01.2018 | § 49 Abs. 3 | geändert | 2016 173 |
