@@ -3,7 +3,7 @@ canton: "LU"
 nr: "778"
 title: "Verordnung über den Gebührenbezug des Strassenverkehrsamtes"
 link: "https://srl.lu.ch/app/de/texts_of_law/778"
-version_date: "2017-07-01"
+version_date: "2018-01-01"
 type: "Verordnung"
 adopted: "2001-10-30"
 in_force_since: "2006-05-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über den Gebührenbezug des Strassenverkehrsamtes
 
-vom 30.10.2001 (Stand 01.07.2017)
+vom 30.10.2001 (Stand 01.01.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -60,7 +60,7 @@ beschliesst:
 
 ### § 5 Rechnungstellung <a id="art-5"></a>
 
-<sup>1</sup> Das Strassenverkehrsamt stellt Rechnung.
+<sup>1</sup> Das Strassenverkehrsamt stellt Rechnung. Für eine Papierrechnung wird eine Gebühr von Fr. 1.50 erhoben.
 
 <sup>2</sup> Die gebührenpflichtige Person kann innert zehn Tagen seit Zustellung der Rechnung unentgeltlich einen beschwerdefähigen Entscheid verlangen.
 
@@ -201,7 +201,7 @@ beschliesst:
 - e. die Zustellung eines Einzelkontrollschildes per Post · Fr. 6.–
 - f. den Austausch der Kontrollschilder per Post · Fr. 18.–
 
-<sup>3</sup> Die Gebühr für die Übertragung von Kontrollschildern mit weissem Grund und schwarzer Schrift auf einen anderen Halter oder eine andere Halterin im Rahmen von § 16c Absatz 2 der Strassenverkehrsverordnung vom 9. Dezember 1986[^art_19-1] beträgt 100 Franken. Sie beträgt 50 Franken bei der Übertragung von Kontrollschildern infolge Geschäftsübernahme beziehungsweise Namensänderung von Firmen bei gleichbleibender Kombination Fahrzeug - Kontrollschildnummer sowie infolge Erbgangs.
+<sup>3</sup> Die Gebühr für die Übertragung von Kontrollschildern mit weissem Grund und schwarzer Schrift auf einen anderen Halter oder eine andere Halterin im Rahmen von § 16c Absatz 2 der Strassenverkehrsverordnung vom 9. Dezember 1986[^art_19-1] beträgt 100 Franken.
 
 <sup>4</sup> Für die Zuteilung einer bestimmten Kontrollschildnummer mit weissem Grund und schwarzer Schrift für Motorwagen, Motorräder, Klein- und dreirädrige Motorfahrzeuge gemäss dem Wunsch des Halters oder der Halterin verlangt das Strassenverkehrsamt eine Zusatzgebühr, welche sich an der Nachfrage orientiert.
 
