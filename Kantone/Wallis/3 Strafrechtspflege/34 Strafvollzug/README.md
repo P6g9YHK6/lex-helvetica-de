@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [340.100](340.100%20Verordnung%20%C3%BCber%20die%20Rechte%20und%20Pflichten%20von%20Gefangenen.md) | Verordnung über die Rechte und Pflichten von Gefangenen |  | 2014-01-01 | 2015-01-01 |
+| [340.100](340.100%20Verordnung%20%C3%BCber%20die%20Rechte%20und%20Pflichten%20von%20inhaftierten%20Personen.md) | Verordnung über die Rechte und Pflichten von inhaftierten Personen |  | 2014-01-01 | 2018-01-01 |
 | [340.104](340.104%20Verordnung%20betreffend%20die%20Organisation%2C%20die%20Rechte%20und%20Pflichten%20des%20Personals%20der%20Dienststelle%E2%80%A6.md) | Verordnung betreffend die Organisation, die Rechte und Pflichten des Personals der Dienststelle für Straf- und Massnahmenvollzug |  | 2017-05-01 | 2017-05-01 |
 | [343.3](343.3%20Konkordat%20%C3%BCber%20den%20Vollzug%20der%20Freiheitsstrafen%20und%20Massnahmen%20an%20Erwachsenen%20und%20jungen%20Erwachsenen%E2%80%A6.md) | Konkordat über den Vollzug der Freiheitsstrafen und Massnahmen an Erwachsenen und jungen Erwachsenen in den Kantonen der lateinischen Schweiz | Konkordat über den strafrechtlichen Freiheitsentzug an Erwachsenen | 1989-01-01 | 2007-11-01 |
 | [343.300](343.300%20Reglement%20%C3%BCber%20die%20Gew%C3%A4hrung%20von%20Ausgangsbewilligungen%20f%C3%BCr%20erwachsene%20und%20junge%20erwachsene%E2%80%A6.md) | Reglement über die Gewährung von Ausgangsbewilligungen für erwachsene und junge erwachsene Verurteilte |  | 2008-12-26 | 2014-04-04 |
