@@ -10,6 +10,6 @@
 |---|---|---|---|---|
 | [570](570%20Kantonales%20Waldgesetz%20%28kWaG%29.md) | Kantonales Waldgesetz | kWaG | 2004-07-01 | 2007-01-01 |
 | [570.1](570.1%20Dekret%20%C3%BCber%20die%20Bewilligung%20f%C3%BCr%20Veranstaltungen%20im%20Wald.md) | Dekret über die Bewilligung für Veranstaltungen im Wald |  | 1999-01-01 | 1999-01-01 |
-| [570.11](570.11%20Kantonale%20Waldverordnung%20%28kWaV%29.md) | Kantonale Waldverordnung | kWaV | 2005-01-01 | 2017-11-01 ([BL 2017.048](https://bl.clex.ch/api/de/change_documents/file_dictionaries/381/pdf_file)) |
+| [570.11](570.11%20Kantonale%20Waldverordnung%20%28kWaV%29.md) | Kantonale Waldverordnung | kWaV | 2005-01-01 | 2018-01-01 ([BL 2017.074](https://bl.clex.ch/api/de/change_documents/file_dictionaries/409/pdf_file)) |
 | [570.12](570.12%20Verordnung%20%C3%BCber%20die%20Investitionskredite%20in%20der%20Forstwirtschaft.md) | Verordnung über die Investitionskredite in der Forstwirtschaft |  | 1999-12-01 | 1999-12-01 |
 | [571.12](571.12%20Vereinbarung%20%C3%BCber%20das%20Forstamt%20beider%20Basel.md) | Vereinbarung über das Forstamt beider Basel |  | 1994-10-31 | 1994-10-31 |
