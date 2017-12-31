@@ -4,7 +4,7 @@ nr: "170"
 title: "Gesetz über die Organisation der Gerichte"
 short: "Gerichtsorganisationsgesetz, GOG"
 link: "https://bl.clex.ch/app/de/texts_of_law/170"
-version_date: "2015-01-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "2001-02-22"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gerichtsorganisationsgesetz, GOG)
 
-Vom 22.02.2001 (Stand 01.01.2015)
+Vom 22.02.2001 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -142,13 +142,14 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 - a. sie nimmt die ihr in diesem Gesetz übertragenen Anstellungen vor;
 - b. sie reiht nach vorgängiger Anhörung die erstinstanzlichen Gerichtspräsidien gestützt auf den Einreihungsplan und die Modellumschreibungen in eine Lohnklasse ein und weist ihnen eine Anlauf- oder Erfahrungsstufe zu;
-- c. sie erstellt den Voranschlag der Gerichte zu Handen des Regierungsrates und des Landrates und erstellt die Stellenpläne;
+- c. sie erstellt den Aufgaben- und Finanzplan der Gerichte zuhanden des Regierungsrates und des Landrates und erstellt die Stellenpläne;
 - d. sie erlässt bei Uneinigkeit Regeln über die Zuweisung der Geschäfte innerhalb der Gerichte;
 - e. sie bereitet die Geschäfte der Gerichtskonferenz vor;
 - f. sie schlägt dem Landrat die Einzelrichterinnen und Einzelrichter gemäss § 3 Absatz 2 des kantonalen Gesetzes vom 20. Mai 1996[^art_12-1] über Zwangsmassnahmen im Ausländerrecht aus dem Kreis der Gerichtsschreiberinnen und Gerichtsschreiber des Kantonsgerichts zur Wahl vor;
 - g. sie erlässt das Geschäfts- und Organisationsreglement sowie die Stellenpläne der Gerichte und richterlichen Behörden und kann an den erstinstanzlichen Gerichten ein vorsitzendes Präsidium bezeichnen, sofern sich ein erstinstanzliches Gericht auf kein solches einigt;
-- h. sie verabschiedet jährlich den Amtsbericht der Gerichte zuhanden des Landrates;
-- i. sie wählt die Mitglieder der Anwaltsaufsichtskommission und erlässt auf deren Antrag das Prüfungsreglement sowie die Verordnung über die Gebühren zum Anwaltsgesetz.
+- h. sie verabschiedet jährlich den Bericht der Gerichte zuhanden des Landrates;
+- i. sie wählt die Mitglieder der Anwaltsaufsichtskommission und erlässt auf deren Antrag das Prüfungsreglement sowie die Verordnung über die Gebühren zum Anwaltsgesetz;
+- j. sie sorgt im Rahmen ihrer Führungsverantwortung für ein zweckmässiges Controlling.
 
 <sup>4</sup> Sie hört vorgängig die betroffenen Gerichte an.
 
@@ -285,18 +286,32 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 - a. die Anstellung der Mitarbeiterinnen und Mitarbeiter des Gerichts;
 - b. die Geschäfts- und Personalführung innerhalb des Gerichts;
 - c. die Einteilung der Kammern und Abteilungen, deren Besetzung sowie die Zuweisung der Geschäfte;
-- d. die Erstellung des Voranschlags und der Rechnung des Gerichts;
+- d. die Erstellung des Aufgaben- und Finanzplanes und der Jahresrechnung des Gerichts;
 - e. die Aufgaben der Gerichtskanzlei.
 
 <sup>2</sup> Die Gerichte nehmen die Justizverwaltung selbständig wahr, soweit nicht andere Organe zuständig sind.
 
 #### § 25 Voranschlag und Nachtragskreditbegehren, Teilnahme an Landratssitzungen <a id="art-25"></a>
 
-<sup>1</sup> Das Kantonsgericht leitet den Voranschlag für die richterlichen Behörden und die Nachtragskreditbegehren an den Regierungsrat weiter.
+<sup>1</sup> Für die Haushaltsführung der richterlichen Behörden gilt die Finanzhaushaltsgesetzgebung, soweit dieses Gesetz keine besonderen Vorschriften enthält.
 
-<sup>2</sup> Stimmen die Anträge des Regierungsrats und des Kantonsgerichts nicht überein, legt der Regierungsrat dem Landrat beide Anträge vor.
+<sup>2</sup> Die richterlichen Behörden:
 
-<sup>3</sup> Das Präsidium des Kantonsgerichts nimmt von Amtes wegen an den Sitzungen des Landrates zum Voranschlag, zur Rechnung und zum Amtsbericht der Gerichte teil. Es hat beratende Stimme und das Recht, Anträge zu stellen.
+- a. verfügen in eigener Kompetenz über die vom Landrat beschlossenen Budgetkredite;
+- b. beschliessen in eigener Kompetenz über Kreditüberschreitungen und Kreditübertragungen;
+- c. bewilligen in eigener Kompetenz die Ausgaben, für die nicht der Landrat zuständig ist.
+
+<sup>3</sup> Nachtragskreditbegehren des Kantonsgerichts werden dem Landrat unverändert unterbreitet.
+
+<sup>4</sup> Der Regierungsrat kann dem Landrat Antrag auf Änderung der Nachtragkreditbegehren des Kantonsgerichts stellen.
+
+#### § 25a Aufgaben- und Finanzplan <a id="art-25a"></a>
+
+<sup>1</sup> Das Kantonsgericht leitet den Aufgaben- und Finanzplan für die richterlichen Behörden an den Regierungsrat weiter.
+
+<sup>2</sup> Der Regierungsrat übernimmt den Aufgaben- und Finanzplan der Gerichte unverändert in denjenigen des Kantons.
+
+<sup>3</sup> Er kann dem Landrat Antrag auf Änderung des Aufgaben- und Finanzplans der Gerichte stellen.
 
 ## 2 ...
 
@@ -758,7 +773,7 @@ Fundstelle: GS 34.0161
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4062)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4066)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -849,3 +864,17 @@ Fundstelle: GS 34.0161
 | 21.06.2012 | 01.01.2013 | § 53a | eingefügt | GS 37.1049 |
 | 16.01.2014 | 01.01.2015 | § 21 Abs. 3 | eingefügt | GS 2014.045 |
 | 16.01.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.045 |
+| 01.06.2017 | 01.01.2018 | § 12 Abs. 3, Bst. c. | geändert | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 12 Abs. 3, Bst. h. | geändert | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 12 Abs. 3, Bst. i. | geändert | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 12 Abs. 3, Bst. j. | eingefügt | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 24 Abs. 1, Bst. d. | geändert | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 25 Abs. 1 | geändert | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 25 Abs. 2 | geändert | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 25 Abs. 2, Bst. a. | eingefügt | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 25 Abs. 2, Bst. b. | eingefügt | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 25 Abs. 2, Bst. c. | eingefügt | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 25 Abs. 3 | geändert | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 25 Abs. 4 | eingefügt | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | § 25a | eingefügt | GS 2017.063 |
+| 01.06.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.063 |
