@@ -2,9 +2,9 @@
 canton: "GL"
 nr: "VIII A/211/1"
 title: "Verordnung über das Kantonsspital Glarus"
-short: "Spitalverordnung"
+short: "Spitalverordnung, SpitalV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-A.211.1"
-version_date: "2012-01-01"
+version_date: "2018-01-01"
 type: "Dekret"
 adopted: "2010-08-18"
 in_force_since: "2002-01-01"
@@ -13,17 +13,17 @@ source_format: "lexwork"
 
 # Verordnung über das Kantonsspital Glarus
 
-(Spitalverordnung)
+(Spitalverordnung, SpitalV)
 
-Vom 18.08.2010 (Stand 01.01.2012)
+Vom 18.08.2010 (Stand 01.01.2018)
 
-Der Landrat des Kantons Glarus,
+Der Landrat,
 
-gestützt auf die Artikel 16, 16a und 16b des Gesetzes vom 6. Mai 2007 über das Gesundheitswesen (Gesundheitsgesetz),[^preamble-1]
+gestützt auf die Artikel 16, 16a und 16b des Gesetzes vom 6. Mai 2007 über das Gesundheitswesen (Gesundheitsgesetz, GesG)[^preamble-1],
 
-verordnet:
+erlässt:
 
-[^preamble-1]: GS [VIII A /1/1](https://gesetze.gl.ch/data/VIII-A-.1.1/de)
+[^preamble-1]: GS [VIII A/1/1](https://gesetze.gl.ch/data/VIII-A.1.1/de)
 
 ## 1. Allgemeine Bestimmung
 
@@ -35,7 +35,9 @@ verordnet:
 
 ### Art. 2 Rechtsform <a id="art-2"></a>
 
-<sup>1</sup> Das Kantonsspital ist eine privatrechtliche Aktiengesellschaft des Schweizerischen Obligationenrechts (OR) mit Sitz in Glarus. Es wird unter der Firma «Kantonsspital Glarus AG» geführt.
+<sup>1</sup> Das Kantonsspital ist eine privatrechtliche Aktiengesellschaft des Schweizerischen Obligationenrechts (OR)[^art_2-1] mit Sitz in Glarus. Es wird unter der Firma «Kantonsspital Glarus AG» geführt.
+
+[^art_2-1]: SR [220](https://db.clex.ch/link/Bund/220/de)
 
 ### Art. 3 Rechte des Kantons <a id="art-3"></a>
 
@@ -67,6 +69,8 @@ verordnet:
 
 <sup>1</sup> Soweit diese Verordnung keine Vorschriften enthält, richtet sich die Organisation des Kantonsspitals nach den Statuten.
 
+<sup>2</sup> Das Kantonsspital richtet weder Dividenden noch Tantiemen aus.
+
 ## 3. Leistungen des Kantonsspitals
 
 ### 3.1. Leistungsauftrag
@@ -85,7 +89,7 @@ verordnet:
 
 <sup>3</sup> Im Auftrag mit eingeschlossen sind Begleitung und Betreuung sterbender Patientinnen und Patienten und ihrer Bezugspersonen.
 
-<sup>4</sup> Das Kantonsspital betreibt einen Rettungsdienst rund um die Uhr nach den einschlägigen Richtlinien der Fachgesellschaft sowie die Notrufzentrale 144.
+<sup>4</sup> …
 
 ### 3.2. Leistungen im Einzelnen; Leistungsermittlung, Kostenerfassung; Leistungsvereinbarung
 
@@ -93,8 +97,8 @@ verordnet:
 
 <sup>1</sup> Das Kantonsspital hat Leistungen in nachfolgenden Pflichtleistungsbereichen im Rahmen der medizinischen Grundversorgung anzubieten. Der Regierungsrat regelt die Einzelheiten in der Leistungsvereinbarung:
 
-- a. Chirurgie insbesondere Traumatologie, Viszeral-, Gefäss-, Thorax-, Handchirurgie, Orthopädie, Urologie, ORL und Ophtalmologie;
-- b. Medizin insbesondere Kardiologie, Gastroenterologie, Nephrologie, Akutgeriatrie, Onkologie;
+- a. Chirurgie, insbesondere Traumatologie, Viszeral-, Gefäss-, Thorax-, Handchirurgie, Orthopädie, Urologie, Oto-Rhino-Laryngologie und Ophthalmologie;
+- b. Medizin, insbesondere Kardiologie, Gastroenterologie, Nephrologie inklusive Dialyse, Akutgeriatrie, Onkologie/Hämatologie und Neurologie;
 - c. Gynäkologie und Geburtshilfe;
 - d. Pädiatrie;
 - e. Psychiatrie;
@@ -109,19 +113,22 @@ verordnet:
 - c. Operationssäle;
 - d. Radiologie (insbesondere MRI, CT, Röntgen, Ultraschall);
 - e. Labor;
-- f. Schockraum.
+- f. Notfallstation mit Schockraum;
+- g. Anästhesie.
 
-#### Art. 10 Gemeinwirtschaftliche Leistungen (Service public) <a id="art-10"></a>
+#### Art. 10 Gemeinwirtschaftliche Leistungen <a id="art-10"></a>
 
-<sup>1</sup> Bei den gemeinwirtschaftlichen Leistungen handelt es sich insbesondere um:
+<sup>1</sup> Gemeinwirtschaftliche Leistungen sind insbesondere:
 
-- a. Vorhalteleistungen in Pflichtleistungsbereichen;
-- b. fallunabhängige Vorhalteleistungen wie der Betrieb einer Intensivpflegestation, eines Rettungsdienstes oder eines Notfalldienstes und der Notrufzentrale rund um die Uhr.
+- a. Vorhalteleistungen in Pflichtleistungsbereichen gemäss Artikel 9, sofern deren Kosten nicht in die Berechnung der Tarife gemäss Bundesgesetz über die Krankenversicherung (KVG)[^art_10-1] einfliessen;
+- b. Beiträge für Rettungsdienste gemäss Artikel 17 GesG;
+- c. die universitäre Lehre und Forschung.
 
-<sup>2</sup> Das Kantonsspital ist verpflichtet, die Leistungen nach Absatz 1 Buchstabe a bereitzuhalten. Diese sind gemäss Artikel 49 Absatz 3 des Bundesgesetzes über die Krankenversicherung (KVG) nicht den Krankenversicherern belastbar. Es sind dies insbesondere Vorhalteleistungen für:
+<sup>1a</sup> Der Regierungsrat regelt die Einzelheiten in der Leistungsvereinbarung.
 
-- a. die Geburtshilfe;
-- b. die Pädiatrie.
+<sup>2</sup> …
+
+[^art_10-1]: SR [832.10](https://db.clex.ch/link/Bund/832.10/de)
 
 #### Art. 11 Zusammenarbeit mit Dritten <a id="art-11"></a>
 
@@ -133,31 +140,29 @@ verordnet:
 
 #### Art. 13 Leistungsvereinbarung <a id="art-13"></a>
 
-<sup>1</sup> Der Regierungsrat schliesst namens des Kantons mit dem Kantonsspital eine Vereinbarung über die gemäss den Artikeln 9 und 10 zu erbringenden Leistungen ab (Leistungsvereinbarung). Diese detailliert den Leistungsauftrag. In der Leistungsvereinbarung werden mindestens festgelegt:
+<sup>1</sup> Der Regierungsrat schliesst namens des Kantons mit dem Kantonsspital eine Vereinbarung über die zu erbringenden Leistungen ab (Leistungsvereinbarung). In der Leistungsvereinbarung werden mindestens festgelegt:
 
-- a. Inhalt und Umfang der zu erbringenden Leistungen (Leistungsprogramm nach Leistungsgruppen) gestützt auf Artikel 9 und die kantonale Versorgungsplanung (Art. 39 Abs. 1 Bst. d und e KVG);
+- a. Inhalt und Umfang der zu erbringenden Leistungen gestützt auf Artikel 9 und auf die kantonale Spitalplanung (Art. 39 Abs. 1 Bst. d und e KVG; Art. 26 EG KVG[^art_13-1]);
 - b. Art, Inhalt, Umfang und Abgeltung im Detail der zu erbringenden gemeinwirtschaftlichen Leistungen gemäss Artikel 10;
 - c. die Unterlagen, die das Kantonsspital für die Budgetierung des Kantons und das Reporting bereit zu stellen hat;
 - d. Einzelheiten bezüglich der Qualitätsmessungen;
 - e. die Verfügbarkeitsziele.
 
-<sup>2</sup> Die Leistungsvereinbarung gilt unbefristet, eine angemessene Kündigungsfrist per Ende jeden Jahres ist vorzusehen.
+<sup>2</sup> …
+
+[^art_13-1]: GS [VIII D/21/1](https://gesetze.gl.ch/data/VIII-D.21.1/de)
 
 ## 4. Abgeltung der Leistungen und Investitionen des Kantonsspitals
 
 ### Art. 14 Abgeltung von Leistungen <a id="art-14"></a>
 
-<sup>1</sup> Für die Abgeltung der Leistungen zu Lasten der obligatorischen Krankenpflegeversicherung gelten die Bestimmungen über die Spitalfinanzierung gemäss Bundesgesetzgebung über die Krankenversicherung sinngemäss.
+<sup>1</sup> Für die Abgeltung der Leistungen zulasten der obligatorischen Krankenpflegeversicherung gelten die Bestimmungen des KVG.
 
-<sup>2</sup> Die Abgeltung für gemeinwirtschaftliche Leistungen erfolgt pauschal im Voraus. Sie ist in der Leistungsvereinbarung festzulegen. Der Landrat entscheidet mit dem Budget über die kantonale Abgeltung der gemeinwirtschaftlichen Leistungen gemäss Artikel 10.
+<sup>2</sup> Die Abgeltung für gemeinwirtschaftliche Leistungen gemäss Artikel 10 richtet sich nach der Leistungsvereinbarung gemäss Artikel 13.
 
 <sup>3</sup> Der Verwaltungsrat regelt die Abgeltung für privatärztliche Tätigkeit im Kantonsspital.
 
-### Art. 15 Abgeltung von Investitionen <a id="art-15"></a>
-
-<sup>1</sup> Die Investitionen in Immobilien und Mobilien werden dem Kantonsspital gemäss Bundesgesetzgebung über die Krankenversicherung (Anteil an den leistungsbezogenen Pauschalen) abgegolten.
-
-<sup>2</sup> Der Landrat entscheidet im Rahmen des Budgets über die kantonale Abgeltung von Investitionen für die Erbringung von gemeinwirtschaftlichen Leistungen gemäss Artikel 10.
+### Art. 15 … <a id="art-15"></a>
 
 ## 5. Berichtswesen und Controlling
 
@@ -224,3 +229,25 @@ SBE XI/7 461
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 18.08.2010 | 01.01.2012 | Erlass | Erstfassung | SBE XI/7 461 |
+| 06.12.2017 | 01.01.2018 | Erlasstitel | geändert | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Ingress | geändert | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 2 Abs. 1 | geändert | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 6 Abs. 2 | eingefügt | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 8 Abs. 4 | aufgehoben | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 9 Abs. 1, a. | geändert | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 9 Abs. 1, b. | geändert | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 9 Abs. 3, f. | geändert | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 9 Abs. 3, g. | eingefügt | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 10 | Sachüberschrift geänd. | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 10 Abs. 1 | geändert | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 10 Abs. 1, a. | geändert | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 10 Abs. 1, b. | geändert | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 10 Abs. 1, c. | eingefügt | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 10 Abs. 1a | eingefügt | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 10 Abs. 2 | aufgehoben | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 13 Abs. 1 | geändert | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 13 Abs. 1, a. | geändert | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 13 Abs. 2 | aufgehoben | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 14 Abs. 1 | geändert | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 14 Abs. 2 | geändert | SBE 2017 31 |
+| 06.12.2017 | 01.01.2018 | Art. 15 | aufgehoben | SBE 2017 31 |
