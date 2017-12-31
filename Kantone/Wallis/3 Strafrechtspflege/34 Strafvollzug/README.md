@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -20,3 +20,4 @@
 | [343.4](343.4%20%E2%80%A6%20%28und%20teilweise%20aus%20dem%20Kanton%20Tessin%2C%20Konkordat%20%C3%BCber%20die%20strafrechtliche%20Einschliessung%20Jugendlicher%29.md) | Konkordat über den Vollzug der strafrechtlichen Einschliessung Jugendlicher aus den Westschweizer Kantonen (und teilweise aus dem Kanton Tessin) | Konkordat über die strafrechtliche Einschliessung Jugendlicher | 2007-01-01 | 2007-01-01 |
 | [343.400](343.400%20Reglement%20%C3%BCber%20die%20Gew%C3%A4hrung%20von%20Ausgangsbewilligungen%20f%C3%BCr%20minderj%C3%A4hrige%20Verurteilte.md) | Reglement über die Gewährung von Ausgangsbewilligungen für minderjährige Verurteilte |  | 2014-01-01 | 2014-01-01 |
 | [343.401](343.401%20Reglement%20%C3%BCber%20das%20Disziplinarrecht%20f%C3%BCr%20Personen%20in%20strafrechtlicher%20Einschliessung%E2%80%A6.md) | Reglement über das Disziplinarrecht für Personen in strafrechtlicher Einschliessung oder Unterbringung in geschlossenen Anstalten für Jugendliche |  | 2014-01-01 | 2014-01-01 |
+| [343.340-1](343.340-1%20Reglement%20%C3%BCber%20den%20Vollzug%20von%20Freiheitsstrafen%20unter%20elektronischer%20%C3%9Cberwachung.md) | Reglement über den Vollzug von Freiheitsstrafen unter elektronischer Überwachung |  | 2018-01-01 | 2018-01-01 |
