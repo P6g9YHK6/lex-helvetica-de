@@ -4,7 +4,7 @@ nr: "854"
 title: "Gesetz über die Betreuung und Pflege im Alter"
 short: "GeBPA"
 link: "https://www.lexfind.ch/fe/de/tol/3412"
-version_date: "2014-10-01"
+version_date: "2018-01-01"
 type: "Verordnung"
 in_force_since: "2006-01-01"
 source_format: "pdf"
@@ -14,7 +14,7 @@ source_format: "pdf"
 
 # Gesetz über die Betreuung und Pflege im Alter (GeBPA)
 
-Vom 20. Oktober 2005 (Stand 1. Oktober 2014)
+Vom 20. Oktober 2005 (Stand 1. Januar 2018)
 
 Der Landrat,
 
@@ -242,13 +242,15 @@ GS 35.0828 8
 
 #### § 38 <sup>*</sup> Gemeindebeiträge <a id="art-38"></a>
 
-<sup>1</sup> Die Gemeinde richtet Bewohnerinnen und Bewohnern, deren Einkommen und Barvermögen unter Berücksichtigung allfälliger Ergänzungsleitungen nicht ausreicht, rückzahlbare Beiträge zur Deckung der Heimkosten aus.
+<sup>1</sup> Die Gemeinde richtet Bewohnerinnen und Bewohnern, deren Einkommen und Barvermögen unter Berücksichtigung allfälliger Ergänzungsleistungen sowie allfälliger Zusatzbeiträge gemäss § 2a<sup>bis</sup> des Ergänzungsleistungsgesetzes zur AHV und IV<sup>1)</sup> nicht ausreichen, rückzahlbare Beiträge zur Deckung der Heimkosten aus. <sup>*</sup>
+
+1\) <sup>GS 25.130, SGS</sup><sup>833</sup>
+
+GS 35.0828 9
 
 <sup>2</sup> Zuständig ist die Gemeinde, in welcher die Bewohnerin oder der Bewohner vor dem Heimeintritt Wohnsitz gehabt hat.
 
-<sup>3</sup> Gemeindebeiträge sind gegenüber Ergänzungsleistungen subsidiär.
-
-GS 35.0828 9
+<sup>3</sup> Gemeindebeiträge sind gegenüber Ergänzungsleistungen und Zusatzbeiträgen subsidiär. <sup>*</sup>
 
 #### § 38a <sup>*</sup> Rückforderung von Gemeindebeiträgen <a id="art-38a"></a>
 
@@ -280,35 +282,33 @@ GS 35.0828 9
 
 <sup>1</sup> Der Regierungsrat regelt nach Anhören der Gemeinden den Übergang der Berechnung der finanziellen Leistungskraft und der Gemeindebeiträge von der Direktion auf die Gemeinden. Er sorgt für eine Instruktion des kommunalen Fachpersonals durch das kantonale Fachpersonal.
 
-<sup>2</sup> Die Investitionsbeiträge des Kantons werden für die Dauer von 5 Jahren ab Inkrafttreten dieses Gesetzes wahlweise auf Wunsch des Heimträgers nach diesem Gesetz oder aber nach den bisher geltenden Bestimmungen der §§ 3-5 des Alters- und Pflegeheimdekretes vom 19. Februar 1990<sup>1)</sup> gewährt.
-
-1\) <sup>SGS</sup><sup>854.1</sup><sup>, GS 30.250</sup>
-
 GS 35.0828 10
+
+<sup>2</sup> Die Investitionsbeiträge des Kantons werden für die Dauer von 5 Jahren ab Inkrafttreten dieses Gesetzes wahlweise auf Wunsch des Heimträgers nach diesem Gesetz oder aber nach den bisher geltenden Bestimmungen der §§ 3-5 des Alters- und Pflegeheimdekretes vom 19. Februar 1990<sup>1)</sup> gewährt.
 
 ### § 43 <sup>*</sup> … <a id="art-43"></a>
 
 ### § 44 Änderung des Spitexgesetzes <a id="art-44"></a>
 
-<sup>1</sup> Das Spitexgesetz vom 19. September 1996<sup>1)</sup> wird wie folgt geändert: ...<sup>2)</sup>
+<sup>1</sup> Das Spitexgesetz vom 19. September 1996<sup>2)</sup> wird wie folgt geändert: ...<sup>3)</sup>
 
 ### § 45 Änderung des Spitalgesetzes <a id="art-45"></a>
 
-<sup>1</sup> Das Spitalgesetz vom 24. Juni 1976<sup>3)</sup> wird wie folgt geändert: ...<sup>4)</sup>
+<sup>1</sup> Das Spitalgesetz vom 24. Juni 1976<sup>4)</sup> wird wie folgt geändert: ...<sup>5)</sup>
 
 ### § 46 Änderung des Gesetzes über die Staats- und Gemeindesteuern (Steuergesetz) <a id="art-46"></a>
 
-<sup>1</sup> Das Gesetz vom 7. Februar 1974<sup>5)</sup> über die Staats- und Gemeindesteuern (Steuergesetz) wird wie folgt geändert: ...<sup>6)</sup>
+<sup>1</sup> Das Gesetz vom 7. Februar 1974<sup>6)</sup> über die Staats- und Gemeindesteuern (Steuergesetz) wird wie folgt geändert: ...<sup>7)</sup>
 
 ### § 47 Aufhebung bisherigen Rechts <a id="art-47"></a>
 
-<sup>1</sup> Das Alters- und Pflegeheimdekret vom 19. Februar 1990<sup>7)</sup> wird aufgehoben.
+<sup>1</sup> Das Alters- und Pflegeheimdekret vom 19. Februar 1990<sup>8)</sup> wird aufgehoben.
 
 ### § 48 Inkrafttreten <a id="art-48"></a>
 
-<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes<sup>8)</sup>.
+<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes<sup>9)</sup>.
 
-1\) <sup>SGS</sup><sup>903</sup><sup>, GS 32.799</sup> 2) <sup>GS 35.840</sup> 3) <sup>SGS</sup><sup>930</sup><sup>, GS 26.187</sup> 4) <sup>GS 35.840</sup> 5) <sup>SGS</sup><sup>331</sup><sup>, GS 25.427</sup> 6) <sup>GS 35.841</sup> 7) <sup>GS 30.250, SGS 854.1</sup> 8) <sup>Vom Regierungsrat am 13. Dezember 2005 auf den 1. Januar 2006 in Kraft gesetzt.</sup>
+1\) <sup>SGS</sup><sup>854.1</sup><sup>, GS 30.250</sup> 2) <sup>SGS</sup><sup>903</sup><sup>, GS 32.799</sup> 3) <sup>GS 35.840</sup> 4) <sup>SGS</sup><sup>930</sup><sup>, GS 26.187</sup> 5) <sup>GS 35.840</sup> 6) <sup>SGS</sup><sup>331</sup><sup>, GS 25.427</sup> 7) <sup>GS 35.841</sup> 8) <sup>GS 30.250, SGS 854.1</sup> 9) <sup>Vom Regierungsrat am 13. Dezember 2005 auf den 1. Januar 2006 in Kraft gesetzt.</sup>
 
 GS 35.0828 11
 
@@ -349,6 +349,9 @@ GS 35.0828 11
 | 20.02.2014 | 01.10.2014 | § 38 | totalrevidiert | GS 2014.091 |
 | 20.02.2014 | 01.10.2014 | § 38a | eingefügt | GS 2014.091 |
 | 20.02.2014 | 01.10.2014 | § 39 | aufgehoben | GS 2014.091 |
+| 15.06.2017 | 01.01.2018 | § 38 Abs. 1 | geändert | GS 2017.046 |
+| 15.06.2017 | 01.01.2018 | § 38 Abs. 3 | geändert | GS 2017.046 |
+| 15.06.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.046 |
 
 GS 35.0828 * Änderungstabellen am Schluss des Erlasses 12
 
@@ -406,6 +409,10 @@ GS 35.0828 * Änderungstabellen am Schluss des Erlasses 12
 
 ### § 38 <sup>20.02.2014</sup> <sup>01.10.2014</sup> <sup>totalrevidiert</sup> <sup>GS 2014.091</sup> <a id="art-38-3"></a>
 
+| § 38 Abs. 1 | 15.06.2017 | 01.01.2018 | geändert | GS 2017.046 |
+|---|---|---|---|---|
+| § 38 Abs. 3 | 15.06.2017 | 01.01.2018 | geändert | GS 2017.046 |
+
 ### § 38a <sup>20.02.2014</sup> <sup>01.10.2014</sup> <sup>eingefügt</sup> <sup>GS 2014.091</sup> <a id="art-38a-2"></a>
 
 ### § 39 <sup>20.02.2014</sup> <sup>01.10.2014</sup> <sup>aufgehoben</sup> <sup>GS 2014.091</sup> <a id="art-39-2"></a>
@@ -417,6 +424,9 @@ GS 35.0828 * Änderungstabellen am Schluss des Erlasses 12
 ### § 40 <sup>21.06.2007</sup> <sup>01.01.2008</sup> <sup>aufgehoben</sup> <sup>GS 36.270</sup> <a id="art-40-2"></a>
 
 ### § 43 <sup>21.06.2007</sup> <sup>01.01.2008</sup> <sup>aufgehoben</sup> <sup>GS 36.270</sup> <a id="art-43-2"></a>
+
+| Anhang 1 | 15.06.2017 | 01.01.2018 | Inhalt geändert | GS 2017.046 |
+|---|---|---|---|---|
 
 GS 35.0828 * Änderungstabellen am Schluss des Erlasses Erlasstitel Gesetz über die Betreuung und Pflege im Alter (GeBPA)
 
@@ -436,6 +446,7 @@ Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), wosel
 
 | Datum | GS-Nr. | In Kraft seit | Bemerkungen |
 |---|---|---|---|
+| 15.06.2017 | 2017.046 | 01.01.2018 | LRV 2016-167 |
 | 20.02.2014 | 2014.091 | 01.10.2014 |
 | 08.03.2012 | 37.893 | 01.01.2013 | wg. Kindesschutz; EG ZGB |
 | 21.06.2007 | 36.270 | 01.01.2008 | LRV 2007-021 |
