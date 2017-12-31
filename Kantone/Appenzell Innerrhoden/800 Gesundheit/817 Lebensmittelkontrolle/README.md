@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,5 +10,4 @@
 |---|---|---|---|---|
 | [817.010](817.010%20Einf%C3%BChrungsverordnung%20zum%20Lebensmittelgesetz%20%28EV%20LMG%29.md) | Einführungsverordnung zum Lebensmittelgesetz | EV LMG | 2004-10-25 | 2014-12-01 |
 | [817.210](817.210%20Verordnung%20%C3%BCber%20die%20Fleischhygiene%20%28VFH%29.md) | Verordnung über die Fleischhygiene | VFH | 2004-10-25 | 2004-10-25 |
-| [817.211](817.211%20Standeskommissionsbeschluss%20%C3%BCber%20Entsch%C3%A4digungen%20und%20Geb%C3%BChren%20zur%20Verordnung%20%C3%BCber%20die%20Fleischhygiene.md) | Standeskommissionsbeschluss über Entschädigungen und Gebühren zur Verordnung über die Fleischhygiene |  | 2004-08-16 | 2007-04-01 |
 | [817.401](817.401%20Standeskommissionsbeschluss%20%C3%BCber%20den%20Geb%C3%BChrentarif%20f%C3%BCr%20das%20Interkantonale%20Labor%20%28StKB%20Laborgeb%C3%BChren%29.md) | Standeskommissionsbeschluss über den Gebührentarif für das Interkantonale Labor | StKB Laborgebühren | 2004-08-16 | 2004-08-16 |
