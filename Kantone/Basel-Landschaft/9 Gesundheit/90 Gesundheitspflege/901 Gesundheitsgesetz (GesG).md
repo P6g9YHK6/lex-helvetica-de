@@ -4,7 +4,7 @@ nr: "901"
 title: "Gesundheitsgesetz"
 short: "GesG"
 link: "https://bl.clex.ch/app/de/texts_of_law/901"
-version_date: "2016-01-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "2008-02-21"
 in_force_since: "2003-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GesG)
 
-Vom 21.02.2008 (Stand 01.01.2016)
+Vom 21.02.2008 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -241,8 +241,14 @@ beschliesst:[^preamble-2]
 
 - a. bei Einwilligung der oder des Berechtigten;
 - b. mit schriftlicher Bewilligung der Direktion als Aufsichtsbehörde im Sinne des Artikels 321 Ziffer 2 StGB;
-- c. bei der Verfolgung ihrer wirtschaftlichen Interessen bei unbezahlten Rechnungen aus ihren Behandlungen gegenüber den gesetzlich vorgesehenen Instanzen;
+- c. zur Durchsetzung von Forderungen aus dem Behandlungsverhältnis gegenüber den gesetzlich vorgesehenen Instanzen;
 - d. gegenüber der Strafverfolgungsbehörde in Bezug auf Wahrnehmungen, die auf ein verübtes oder drohendes Verbrechen oder Vergehen gegen Leib und Leben, die öffentliche Gesundheit oder die sexuelle Integrität schliessen lassen.
+- e. zur Verteidigung in zivil- und strafrechtlichen Verfahren sowie in Verfahren medizinischer Staatshaftung;
+- f. gegenüber der bei medizinischen Massnahmen vertretungsberechtigten Person gemäss Art. 378 ZGB[^art_22-1];
+- g. gegenüber den in § 45 Abs. 2 und 3 erwähnten Bezugs- und Fachpersonen während der jeweiligen Behandlungsdauer;
+- h. gegenüber der für das Bedrohungsmanagement zuständigen Stelle betreffend Personen mit einer erhöhten, gegen andere Personen gerichteten Gewaltbereitschaft, wenn Gewalt konkret angedroht oder in anderer Weise in Aussicht gestellt worden ist und die physische, psychische oder sexuelle Integrität anderer Personen schwer beeinträchtigen würde.
+
+[^art_22-1]: SR [210](https://db.clex.ch/link/Bund/210/de)
 
 ### § 23 Meldepflicht <a id="art-23"></a>
 
@@ -369,7 +375,8 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Ausgenommen sind:
 
-- a. Spitäler und Heime der Spital- und Pflegheimliste;
+- a. Spitäler;
+- a.<sup>bis</sup> Institutionen, welche über eine Betriebsbewilligung nach dem Altersbetreuungs- und Pflegegesetz verfügen;
 - b. Institutionen, welche über eine Betriebsbewilligung einer Bundesbehörde verfügen.
 
 ### § 38 Voraussetzungen <a id="art-38"></a>
@@ -385,7 +392,7 @@ beschliesst:[^preamble-2]
 
 <sup>3</sup> Die Bewilligung wird unter folgenden besonderen fachlichen Voraussetzungen erteilt:
 
-- a. an Organisationen der spitalexternen Krankenpflege (Spitex), wenn sie die Voraussetzungen erfüllen, um Leistungen zu Lasten der obligatorischen Krankenpflegeversicherung zu erbringen;
+- a. …
 - b. an Geburtshäuser, wenn sie die Voraussetzungen erfüllen, um Leistungen zu Lasten der obligatorischen Krankenpflegeversicherung zu erbringen;
 - c. an medizinischen Laboratorien und Blutspendedienste, wenn sie die Voraussetzungen erfüllen, um Leistungen zu Lasten der obligatorischen Krankenpflegeversicherung zu erbringen, soweit das Bundesrecht nicht etwas anderes vorsieht;
 - d. an Krankentransport- und Rettungsunternehmen, wenn sie gesamtschweizerisch anerkannten Qualitätsanforderungen entsprechen.
@@ -475,16 +482,18 @@ beschliesst:[^preamble-2]
 
 ### § 45 Auskünfte <a id="art-45"></a>
 
-<sup>1</sup> Auskünfte an Dritte über Patientinnen und Patienten dürfen nur mit deren ausdrücklichen Zustimmung erteilt werden.
+<sup>1</sup> Auskünfte an Dritte über Patientinnen und Patienten dürfen nur mit deren ausdrücklicher Zustimmung erteilt werden.
 
 <sup>2</sup> Sofern aus den Umständen nicht auf einen Geheimhaltungswillen der Patientin oder des Patienten geschlossen werden muss, wird die Zustimmung vermutet für:
 
 - a. Auskünfte an Bezugspersonen;
 - b. medizinisch notwendige Auskünfte an die zuweisenden und nachbehandelnden Ärztinnen und Ärzte sowie an andere Fachpersonen, welche die Behandlung und Betreuung unmittelbar übernehmen.
 
-<sup>3</sup> Wurden von der Patientin oder vom Patienten keine Personen bezeichnet, gelten als Bezugspersonen in 1. Linie die Lebenspartnerin oder der Lebenspartner sowie in 2. Linie die nächsten Verwandten.
+<sup>3</sup> Wurden von der Patientin oder vom Patienten keine Personen bezeichnet, gelten als Bezugspersonen die Personen gemäss Art. 378 Absatz 1 ZGB[^art_45-1].
 
 <sup>4</sup> Vorbehalten bleiben gesetzliche Auskunftspflichten und -rechte sowie Auskünfte aufgrund einer Entbindung vom Berufsgeheimnis durch die Aufsichtsbehörde.
+
+[^art_45-1]: SR [210](https://db.clex.ch/link/Bund/210/de)
 
 ### § 46 Pflichten der Patientinnen und Patienten <a id="art-46"></a>
 
@@ -741,17 +750,7 @@ beschliesst:[^preamble-2]
 
 ## 7.7 Besondere Aufgaben der Gemeinden
 
-### § 79 Spitex <a id="art-79"></a>
-
-<sup>1</sup> Die Gemeinden stellen die Koordination und das Angebot der spitalexternen Haus- und Krankenpflege (Spitex) sicher. Sie tragen die daraus entstehenden Kosten nach Abzug der Beiträge Dritter und eines angemessenen Anteils der Leistungsbezüger.
-
-<sup>2</sup> Das Spitex-Angebot umfasst mindestens die Leistungen, welche durch die Sozialversicherungen als Pflichtleistungen vergütet werden, die erforderlichen Hauswirtschaftsleistungen, die Betreuungsangebote, die Mahlzeitendienste sowie die Tages- und Nachtangebote.
-
-<sup>3</sup> Der Regierungsrat erlässt unter Mitwirkung der Gemeinden die erforderlichen Standards für eine kantonsweit einheitliche Qualitätssicherung. Er kann diesbezüglich bereits bestehende Qualitätsstandards von Fachorganisationen als verbindlich erklären.
-
-<sup>4</sup> Die Gemeinden vollziehen die Übergangsbestimmung zu Art. 101<sup>bis</sup> gemäss Ziffer 24 des Bundesgesetzes vom 6. Oktober 2006[^art_79-1] über die Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) und tragen die daraus entstehenden Kosten.
-
-[^art_79-1]: Bbl 2006 8341
+### § 79 … <a id="art-79"></a>
 
 ### § 80 Lokale Gesundheitspolizei <a id="art-80"></a>
 
@@ -834,4 +833,4 @@ GS 36.0808
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3069)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3837)
