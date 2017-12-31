@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [814.011](814.011%20Verordnung%20des%20Regierungsrates%20zur%20Umweltvertr%C3%A4glichkeitspr%C3%BCfung.md) | Verordnung des Regierungsrates zur Umweltverträglichkeitsprüfung |  | 2000-01-01 | 2017-01-28 |
+| [814.011](814.011%20Verordnung%20des%20Regierungsrates%20zur%20Umweltvertr%C3%A4glichkeitspr%C3%BCfung.md) | Verordnung des Regierungsrates zur Umweltverträglichkeitsprüfung |  | 2000-01-01 | 2018-01-01 |
 | [814.03](814.03%20Verordnung%20des%20Regierungsrates%20zur%20Umweltschutzgesetzgebung%20%28USGV%29.md) | Verordnung des Regierungsrates zur Umweltschutzgesetzgebung | USGV | 1998-05-26 | 2011-12-31 |
 | [814.04](814.04%20Gesetz%20%C3%BCber%20die%20Abfallbewirtschaftung%20%28Abfallgesetz%29.md) | Gesetz über die Abfallbewirtschaftung | Abfallgesetz | 2002-04-01 | 2013-01-01 |
 | [814.041](814.041%20Verordnung%20des%20Regierungsrates%20zum%20Gesetz%20%C3%BCber%20die%20Abfallbewirtschaftung%20%28Abfallverordnung%29.md) | Verordnung des Regierungsrates zum Gesetz über die Abfallbewirtschaftung | Abfallverordnung | 1995-07-15 | 2011-12-31 |
