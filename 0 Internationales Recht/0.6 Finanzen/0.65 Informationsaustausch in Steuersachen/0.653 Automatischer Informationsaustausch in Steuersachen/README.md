@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.653.1](0.653.1%20Multilaterale%20Vereinbarung%20der%20zust%C3%A4ndigen%20Beh%C3%B6rden%20%C3%BCber%20den%20automatischen%E2%80%A6%20%28mit%20Beilage%29.md) | Multilaterale Vereinbarung vom 29. Oktober 2014 der zuständigen Behörden über den automatischen Informationsaustausch über Finanzkonten (mit Beilage) |  | 2017-01-01 | 2018-01-01 ([AS 2017 7673](https://fedlex.data.admin.ch/eli/oc/2017/840)) |
+| [0.653.211.8](0.653.211.8%20Briefwechsel%20mit%20S%C3%BCdafrika%20zur%20Anwendbarkeit%20des%20Amtshilfe%C3%BCbereinkommens%20auf%20fr%C3%BChere%E2%80%A6%20%282017%29.md) | Briefwechsel vom 1./7. Dezember 2017 zwischen der Schweiz und Südafrika zur Anwendbarkeit des Amtshilfeübereinkommens auf frühere Besteuerungszeiträume |  | 2018-01-01 | 2018-01-01 ([AS 2018 1197](https://fedlex.data.admin.ch/eli/oc/2018/184)) |
 | [0.653.215.8](0.653.215.8%20Briefwechsel%20mit%20Australien%20%C3%BCber%20die%20vorzeitige%20Anwendung%20des%20Amtshilfe%C3%BCbereinkommens%20%282016%29.md) | Briefwechsel vom 8./14. Dezember 2016 zwischen der Schweiz und Australien über die vorzeitige Anwendung des Amtshilfeübereinkommens |  | 2017-01-01 | 2017-01-01 ([AS 2016 5279](https://fedlex.data.admin.ch/eli/oc/2016/831)) |
 | [0.653.223.2](0.653.223.2%20Briefwechsel%20mit%20Kanada%20%C3%BCber%20die%20vorzeitige%20Anwendung%20des%20Amtshilfe%C3%BCbereinkommens%20%282016%29.md) | Briefwechsel vom 9./22. Dezember 2016 zwischen der Schweiz und Kanada über die vorzeitige Anwendung des Amtshilfeübereinkommens |  | 2017-01-01 | 2017-10-17 ([AS 2017 5241](https://fedlex.data.admin.ch/eli/oc/2017/581)) |
 | [0.653.228.1](0.653.228.1%20Briefwechsel%20mit%20der%20Republik%20Korea%20%C3%BCber%20die%20vorzeitige%20Anwendung%20des%20Amtshilfe%C3%BCbereinkommens%20%282016%29.md) | Briefwechsel vom 26. Oktober/16. November 2016 zwischen der Schweiz und der Republik Korea über die vorzeitige Anwendung des Amtshilfeübereinkommens |  | 2017-01-01 | 2017-01-01 ([AS 2016 5283](https://fedlex.data.admin.ch/eli/oc/2016/832)) |
