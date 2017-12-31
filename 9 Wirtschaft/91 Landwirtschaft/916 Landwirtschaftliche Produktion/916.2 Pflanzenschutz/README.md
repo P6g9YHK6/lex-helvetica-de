@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -12,4 +12,3 @@
 | [916.202.1](916.202.1%20Verordnung%20des%20BLW%20%C3%BCber%20phytosanit%C3%A4re%20Massnahmen%20f%C3%BCr%20die%20Landwirtschaft%E2%80%A6%20%28VpM-BLW%29.md) | Verordnung des BLW vom 29. November 2017 über phytosanitäre Massnahmen für die Landwirtschaft und den produzierenden Gartenbau (VpM-BLW) | VpM-BLW | 2018-01-01 | 2018-01-01 ([AS 2017 7587](https://fedlex.data.admin.ch/eli/oc/2017/824)) |
 | [916.202.2](916.202.2%20Verordnung%20des%20BAFU%20%C3%BCber%20phytosanit%C3%A4re%20Massnahmen%20f%C3%BCr%20den%20Wald%20%28VpM-BAFU%29.md) | Verordnung des BAFU vom 29. November 2017 über phytosanitäre Massnahmen für den Wald (VpM-BAFU) | VpM-BAFU | 2018-01-01 | 2018-01-01 ([AS 2017 7603](https://fedlex.data.admin.ch/eli/oc/2017/825)) |
 | [916.205.1](916.205.1%20Verordnung%20des%20WBF%20%C3%BCber%20die%20verbotenen%20Pflanzen.md) | Verordnung des WBF vom 15. April 2002 über die verbotenen Pflanzen |  | 2002-05-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
-| [916.207.136.3](916.207.136.3%20Verordnung%20des%20BLW%20%C3%BCber%20das%20Einfuhrverbot%20f%C3%BCr%20bestimmtes%20Gem%C3%BCse%20mit%20Ursprung%20in%20Ghana.md) | Verordnung des BLW vom 23. November 2015 über das Einfuhrverbot für bestimmtes Gemüse mit Ursprung in Ghana |  | 2015-12-15 | 2017-01-01 ([AS 2016 4953](https://fedlex.data.admin.ch/eli/oc/2016/798)) |
