@@ -4,7 +4,7 @@ nr: "211"
 title: "Gesetz über die Einführung des Zivilgesetzbuches"
 short: "EG ZGB"
 link: "https://bl.clex.ch/app/de/texts_of_law/211"
-version_date: "2017-10-01"
+version_date: "2018-01-01"
 type: "Gesetz"
 adopted: "2006-11-16"
 in_force_since: "2005-01-01"
@@ -15,17 +15,17 @@ source_format: "lexwork"
 
 (EG ZGB)
 
-Vom 16.11.2006 (Stand 01.10.2017)
+Vom 16.11.2006 (Stand 01.01.2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 
-gestützt auf Artikel 52 Schlusstitel des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^preamble-1] und des Bundesgesetzes vom 18. Juni 2004[^preamble-2] über die eingetragene Partnerschaft gleichgeschlechtlicher Paare (Partnerschaftsgesetz) und § 63 Absatz 1 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^preamble-3],
+gestützt auf Art. 52 Schlusstitel des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^preamble-1] und des Bundesgesetzes vom 18. Juni 2004[^preamble-2] über die eingetragene Partnerschaft gleichgeschlechtlicher Paare (Partnerschaftsgesetz) und § 63 Absatz 1 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^preamble-3],
 
 beschliesst:[^preamble-4]
 
 [^preamble-1]: SR [210](https://db.clex.ch/link/Bund/210/de)
 [^preamble-2]: SR [211.231](https://db.clex.ch/link/Bund/211.231/de)
-[^preamble-3]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de)
+[^preamble-3]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de/art63)
 [^preamble-4]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 18. Januar 2007.
 
 ## 1 Allgemeine Bestimmungen
@@ -955,7 +955,7 @@ beschliesst:[^preamble-4]
 - b. die Immobiliensteuern gemäss § 70 des Gesetzes vom 7. Februar 1974[^art_148-1] über die Staats- und Gemeindesteuern (Steuergesetz);
 - c. die Erbschafts- und Schenkungssteuern gemäss § 23 des Gesetzes vom 7. Januar 1980[^art_148-2] über die Erbschafts- und die Schenkungssteuer;
 - d. die Beurkundungs- und Grundbuchgebühren für Grundstückgeschäfte sowie die Vermessungskosten für Kanton und Gemeinden;
-- e. die Versicherungsprämien, die Brandschutzabgaben und die Schätzungskosten der Gebäude- und Grundstückversicherung gemäss § 38 des Gesetzes vom 12. Januar 1981[^art_148-3] über die Versicherung von Gebäuden und Grundstücken (Sachversicherungsgesetz);
+- e. die Versicherungsprämien, die Präventions- und Interventionsbeiträge sowie die Schätzungskosten der Gebäude- und Grundstückversicherung gemäss § 38 des Gesetzes vom 12. Januar 1981[^art_148-3] über die Versicherung von Gebäuden und Grundstücken (Sachversicherungsgesetz);
 - f. für Kosten, Beiträge und Gebühren zugunsten des Kantons und der Gemeinden sowie für Kosten im Zusammenhang mit Ersatzvornahmen gestützt auf die §§ 16, 19, 32 und 34 des Gesetzes vom 1. April 2004[^art_148-4] über den Wasserbau und die Nutzung der Gewässer;
 - g. den Wasser- und Abwasserzins, welchen eine Gemeinde von der Grundeigentümerschaft für das vergangene und für das laufende Jahr zu fordern hat;
 - h. die an Kanton oder Gemeinden zu bezahlenden Beiträge an Wasserleitungen und Kanalisationen;
@@ -1378,7 +1378,7 @@ Fundstelle: GS 36.0153
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3053)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3539)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1507,6 +1507,8 @@ Fundstelle: GS 36.0153
 | 16.06.2016 | 01.01.2017 | Titel 4.2.9 | eingefügt | GS 2016.040 |
 | 16.06.2016 | 01.01.2017 | § 93a | eingefügt | GS 2016.040 |
 | 16.06.2016 | 01.01.2017 | Anhang 1 | Inhalt geändert | GS 2016.040 |
+| 12.01.2017 | 01.01.2018 | § 148 Abs. 1, Bst. e. | geändert | GS 2017.043 |
+| 12.01.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.043 |
 | 15.06.2017 | 01.10.2017 | § 144 Abs. 2 | geändert | GS 2017.040 |
 | 15.06.2017 | 01.10.2017 | § 145 Abs. 1 | geändert | GS 2017.040 |
 | 15.06.2017 | 01.10.2017 | § 171 Abs. 1 | geändert | GS 2017.040 |
