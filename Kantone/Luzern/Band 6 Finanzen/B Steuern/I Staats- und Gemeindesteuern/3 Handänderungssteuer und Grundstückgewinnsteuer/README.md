@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [467](467%20Reglement%20%C3%BCber%20die%20Diplomierung%20an%20der%20Akademie%20f%C3%BCr%20Erwachsenenbildung%20in%20Luzern.md) | Reglement über die Diplomierung an der Akademie für Erwachsenenbildung in Luzern |  | 1993-12-01 | 2008-01-20 |
 | [645](645%20Gesetz%20%C3%BCber%20die%20Hand%C3%A4nderungssteuer%20%28HStG%29.md) | Gesetz über die Handänderungssteuer | HStG | 2005-01-01 | 2018-01-01 ([LU 2017-035](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2147/pdf_file)) |
 | [647](647%20Gesetz%20%C3%BCber%20die%20Grundst%C3%BCckgewinnsteuer%20%28GGStG%29.md) | Gesetz über die Grundstückgewinnsteuer | GGStG | 2005-01-01 | 2014-07-01 ([LU 2014-12](https://srl.lu.ch/api/de/change_documents/file_dictionaries/601/pdf_file)) |
 | [820](820%20Reglement%20%C3%BCber%20die%20Organisation%20des%20Luzerner%20Kantonsspitals%20%28Spitalverordnung%29.md) | Reglement über die Organisation des Luzerner Kantonsspitals | Spitalverordnung | 2006-04-01 | 2012-01-01 |
