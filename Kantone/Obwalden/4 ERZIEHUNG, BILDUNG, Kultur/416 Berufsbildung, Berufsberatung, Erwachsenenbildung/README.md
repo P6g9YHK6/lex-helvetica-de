@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [416.111](416.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Berufsbildung%20und%20die%20Weiterbildung.md) | Ausführungsbestimmungen über die Berufsbildung und die Weiterbildung |  | 2005-01-01 | 2014-01-01 ([OW OGS 2013, 022 - ABl 2013, 606](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3865/pdf_file)) |
+| [416.111](416.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Berufsbildung%20und%20die%20Weiterbildung.md) | Ausführungsbestimmungen über die Berufsbildung und die Weiterbildung |  | 2005-01-01 | 2018-01-01 ([OW OGS 2017, 046 - ABl 2017, 1511](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4159/pdf_file)) |
 | [416.211](416.211%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Br%C3%BCckenangebote.md) | Ausführungsbestimmungen über die Brückenangebote |  | 2005-01-01 | 2006-08-01 ([OW OGS 2006, 063 - ABl 2006, 1239](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/901/pdf_file)) |
 | [416.212](416.212%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Berufsmaturit%C3%A4tsschule.md) | Ausführungsbestimmungen über die Berufsmaturitätsschule |  | 2004-10-01 | 2015-08-01 ([OW OGS 2015, 013 - ABl 2015, 441](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3970/pdf_file)) |
 | [416.213](416.213%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Aufnahme%20in%20Fachmittelschulen%20und%20Mittelschulen%20mit%20Berufsabschluss.md) | Ausführungsbestimmungen über die Aufnahme in Fachmittelschulen und Mittelschulen mit Berufsabschluss |  | 2007-02-01 | 2008-10-01 ([OW OGS 2008, 066 - ABl 2008, 1367](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1094/pdf_file)) |
