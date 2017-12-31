@@ -3,7 +3,7 @@ canton: "ZH"
 nr: "255"
 title: "Verordnung über die amtliche Vermessung"
 link: "https://www.lexfind.ch/fe/de/tol/21966"
-version_date: "2012-11-01"
+version_date: "2018-01-01"
 type: "Verordnung"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -39,7 +39,7 @@ e. Waldabstandslinien gemäss § 66 PBG[^art_5-4],
 
 f. Waldgrenzen im Sinne von Art. 13 des Bundesgesetzes über den Wald[^art_5-5].
 
-<sup>2</sup> Bei kommunalen Festsetzungen bestätigt der Gemeinderat, im übrigen die zuständige kantonale Amtsstelle die Richtigkeit der Übertragung in die amtliche Vermessung.
+<sup>2</sup> Bei kommunalen Festsetzungen bestätigt der Gemeindevorstand[^art_5-6], im Übrigen die zuständige kantonale Amtsstelle die Richtigkeit der Übertragung in die amtliche Vermessung.
 
 <sup>3</sup> Das Amt für Raumordnung und Vermessung regelt die Datenbeschreibung und die Anforderungen an die Genauigkeit und Zuverlässigkeit der Daten.
 
@@ -48,6 +48,7 @@ f. Waldgrenzen im Sinne von Art. 13 des Bundesgesetzes über den Wald[^art_5-5]
 [^art_5-3]: LS 700.1.
 [^art_5-4]: LS 700.1.
 [^art_5-5]: SR 921.0.
+[^art_5-6]: Bezeichnung gemäss RRB vom 29. Juni 2016 (OS 72, 324; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
 
 ### §§ 6–50.[^art_6-1] <a id="art-6"></a> <a id="art-7"></a> <a id="art-8"></a> <a id="art-9"></a> <a id="art-10"></a> <a id="art-11"></a> <a id="art-12"></a> <a id="art-13"></a> <a id="art-14"></a> <a id="art-15"></a> <a id="art-16"></a> <a id="art-17"></a> <a id="art-18"></a> <a id="art-19"></a> <a id="art-20"></a> <a id="art-21"></a> <a id="art-22"></a> <a id="art-23"></a> <a id="art-24"></a> <a id="art-25"></a> <a id="art-26"></a> <a id="art-27"></a> <a id="art-28"></a> <a id="art-29"></a> <a id="art-30"></a> <a id="art-31"></a> <a id="art-32"></a> <a id="art-33"></a> <a id="art-34"></a> <a id="art-35"></a> <a id="art-36"></a> <a id="art-37"></a> <a id="art-38"></a> <a id="art-39"></a> <a id="art-40"></a> <a id="art-41"></a> <a id="art-42"></a> <a id="art-43"></a> <a id="art-44"></a> <a id="art-45"></a> <a id="art-46"></a> <a id="art-47"></a> <a id="art-48"></a> <a id="art-49"></a> <a id="art-50"></a>
 
