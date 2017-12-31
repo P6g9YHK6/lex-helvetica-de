@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -14,4 +14,5 @@
 | [142.312](142.312%20Asylverordnung%202%20%C3%BCber%20Finanzierungsfragen%20%28Asylverordnung%202%2C%20AsylV%202%29.md) | Asylverordnung 2 vom 11. August 1999 über Finanzierungsfragen (Asylverordnung 2, AsylV 2) | AsylV 2 | 1999-10-01 | 2017-03-01 ([AS 2017 563](https://fedlex.data.admin.ch/eli/oc/2017/100)) |
 | [142.314](142.314%20Asylverordnung%203%20%C3%BCber%20die%20Bearbeitung%20von%20Personendaten%20%28Asylverordnung%203%2C%20AsylV%203%29.md) | Asylverordnung 3 vom 11. August 1999 über die Bearbeitung von Personendaten (Asylverordnung 3, AsylV 3) | AsylV 3 | 1999-10-01 | 2017-04-15 ([AS 2017 2175](https://fedlex.data.admin.ch/eli/oc/2017/200)) |
 | [142.315](142.315%20Verordnung%20%C3%BCber%20das%20automatisierte%20Personenregistratursystem%20AUPER%20%28AUPER-Verordnung%29.md) | Verordnung vom 18. November 1992 über das automatisierte Personenregistratursystem AUPER (AUPER-Verordnung) |  | 1993-01-01 | 2006-05-29 ([AS 2006 1945](https://fedlex.data.admin.ch/eli/oc/2006/303)) |
+| [142.316](142.316%20Verordnung%20%C3%BCber%20das%20Plangenehmigungsverfahren%20im%20Asylbereich%20%28VPGA%29.md) | Verordnung vom 25. Oktober 2017 über das Plangenehmigungsverfahren im Asylbereich (VPGA) | VPGA | 2018-01-01 | 2018-01-01 ([AS 2017 6175](https://fedlex.data.admin.ch/eli/oc/2017/687)) |
 | [142.318.1](142.318.1%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20von%20Testphasen%E2%80%A6%20%28Testphasenverordnung%2C%20TestV%29.md) | Verordnung vom 4. September 2013 über die Durchführung von Testphasen zu den Beschleunigungsmassnahmen im Asylbereich (Testphasenverordnung, TestV) | TestV | 2013-10-01 | 2017-03-01 ([AS 2017 563](https://fedlex.data.admin.ch/eli/oc/2017/100)) |
