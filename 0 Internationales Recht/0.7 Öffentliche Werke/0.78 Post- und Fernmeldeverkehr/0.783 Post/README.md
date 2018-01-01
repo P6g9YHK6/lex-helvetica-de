@@ -2,14 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.783.51](0.783.51%20Satzung%20des%20Weltpostvereins%20%281964%29.md) | Satzung des Weltpostvereins vom 10. Juli 1964 |  | 1966-01-01 | 2018-01-01 ([AS 2018 5401](https://fedlex.data.admin.ch/eli/oc/2018/815)) |
-| [0.783.511](0.783.511%20Allgemeine%20Verfahrensordnung%20des%20Weltpostvereins%20%282004%29.md) | Allgemeine Verfahrensordnung des Weltpostvereins vom 5. Oktober 2004 |  | 2006-01-01 | 2018-01-01 ([AS 2018 5413](https://fedlex.data.admin.ch/eli/oc/2018/816)) |
 | [0.783.511](0.783.511%20Allgemeine%20Verfahrensordnung%20des%20Weltpostvereins%20%282012%29.md) | Allgemeine Verfahrensordnung vom 11. Oktober 2012 des Weltpostvereins |  | 2014-01-01 | 2014-01-01 ([AS 2019 2005](https://fedlex.data.admin.ch/eli/oc/2019/366)) |
 | [0.783.52](0.783.52%20Weltpostvertrag%20%282016%29.md) | Weltpostvertrag vom 6. Oktober 2016 |  | 2018-01-01 | 2018-01-01 ([AS 2018 5415](https://fedlex.data.admin.ch/eli/oc/2018/817)) |
 | [0.783.523](0.783.523%20Postzahlungsdienste-%C3%9Cbereinkommen%20%282016%29.md) | Postzahlungsdienste-Übereinkommen vom 6. Oktober 2016 |  | 2018-01-01 | 2018-01-01 ([AS 2018 5417](https://fedlex.data.admin.ch/eli/oc/2018/818)) |
