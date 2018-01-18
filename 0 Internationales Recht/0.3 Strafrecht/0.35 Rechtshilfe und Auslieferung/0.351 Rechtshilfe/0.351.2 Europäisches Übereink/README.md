@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [0.351.21](0.351.21%20Zusatzprotokoll%20zum%20Europ%C3%A4ischen%20%C3%9Cbereinkommen%20betreffend%20Ausk%C3%BCnfte%20%C3%BCber%20ausl%C3%A4ndisches%20Recht%20%281978%29.md) | Zusatzprotokoll vom 15. März 1978 zum Europäischen Übereinkommen betreffend Auskünfte über ausländisches Recht |  | 1985-06-12 | 2007-03-08 ([AS 2007 1379](https://fedlex.data.admin.ch/eli/oc/2007/233)) |
+| [0.351.21](0.351.21%20Zusatzprotokoll%20zum%20Europ%C3%A4ischen%20%C3%9Cbereinkommen%20betreffend%20Ausk%C3%BCnfte%20%C3%BCber%20ausl%C3%A4ndisches%20Recht%20%281978%29.md) | Zusatzprotokoll vom 15. März 1978 zum Europäischen Übereinkommen betreffend Auskünfte über ausländisches Recht |  | 1985-06-12 | 2018-01-19 ([AS 1985 712](https://fedlex.data.admin.ch/eli/oc/1985/712_712_712)) |
