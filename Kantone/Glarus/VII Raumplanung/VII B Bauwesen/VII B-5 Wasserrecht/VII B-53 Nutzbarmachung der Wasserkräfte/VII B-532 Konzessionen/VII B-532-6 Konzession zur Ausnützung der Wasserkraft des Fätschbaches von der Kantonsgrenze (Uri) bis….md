@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII B/532/6"
 title: "Konzession zur Ausnützung der Wasserkraft des Fätschbaches von der Kantonsgrenze (Uri) bis zur Wasserrückgabe in die Linth"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-B.532.6"
-version_date: "1989-06-28"
+version_date: "2018-01-24"
 type: "Anderes"
 adopted: "1946-11-06"
 in_force_since: "1989-06-28"
@@ -12,15 +12,17 @@ source_format: "lexwork"
 
 # Konzession zur Ausnützung der Wasserkraft des Fätschbaches von der Kantonsgrenze (Uri) bis zur Wasserrückgabe in die Linth
 
-Vom 06.11.1946 (Stand 28.06.1989)
+Vom 06.11.1946 (Stand 24.01.2018)
 
 (Erlassen vom Landrat am 6. November 1946)
 
 ## Art. 1 Erteilung der Konzession und des Enteignungsrechtes <a id="art-1"></a>
 
-<sup>1</sup> Der Landrat des Kantons Glarus erteilt hiermit den NOK, im Folgenden mit Konzessionär bezeichnet, die Konzession für die Ausnützung der Wasserkraft des Fätschbaches von der Kantonsgrenze Uri bis zur Wasserrückgabe in die Linth, oberhalb der Wuhrtanne der Fabrik Bebié & Co. in Linthal, ca. Kote 670 m ü. M., zum Zwecke der Kraftgewinnung gemäss Planvorlage und technischem Bericht Nr. 3571 der NOK vom 31. Januar 1945.
+<sup>1</sup> Der Landrat des Kantons Glarus erteilt hiermit den NOK[^art_1-1], im Folgenden mit Konzessionär bezeichnet, die Konzession für die Ausnützung der Wasserkraft des Fätschbaches von der Kantonsgrenze Uri bis zur Wasserrückgabe in die Linth, oberhalb der Wuhrtanne der Fabrik Bebié & Co. in Linthal, ca. Kote 670 m ü. M., zum Zwecke der Kraftgewinnung gemäss Planvorlage und technischem Bericht Nr. 3571 der NOK vom 31. Januar 1945.
 
 <sup>2</sup> Dem Konzessionär werden die hiezu erforderlichen Enteignungsrechte nach Massgabe der hierfür geltenden Gesetzgebung erteilt.
+
+[^art_1-1]: Neu: Kraftwerk Fätschbach AG (B LR 24. Januar 2018)
 
 ## Art. 2 Umfang der Konzession <a id="art-2"></a>
 
@@ -164,3 +166,4 @@ N 11 651
 | 28.06.1989 | 28.06.1989 | Art. 15 | totalrevidiert | SBE IV/1 113 |
 | 28.06.1989 | 28.06.1989 | Art. 19 | totalrevidiert | SBE IV/1 113 |
 | 28.06.1989 | 28.06.1989 | Art. 22 Abs. 2 | geändert | SBE IV/1 113 |
+| 24.01.2018 | 24.01.2018 | Art. 1 Abs. 1 | geändert | SBE 2018 03 |
