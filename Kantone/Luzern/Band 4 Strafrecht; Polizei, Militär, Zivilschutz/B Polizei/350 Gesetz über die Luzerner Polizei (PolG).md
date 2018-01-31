@@ -4,7 +4,7 @@ nr: "350"
 title: "Gesetz über die Luzerner Polizei"
 short: "PolG"
 link: "https://srl.lu.ch/app/de/texts_of_law/350"
-version_date: "2017-01-18"
+version_date: "2018-02-01"
 type: "Gesetz"
 adopted: "1998-01-27"
 in_force_since: "2005-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PolG)
 
-vom 27.01.1998 (Stand 18.01.2017)
+vom 27.01.1998 (Stand 01.02.2018)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -45,7 +45,7 @@ beschliesst:
 
 ### § 1a Vorbehalt der Strafprozessordnungen <a id="art-1a"></a>
 
-<sup>1</sup> Für die Tätigkeit der Polizei in der Strafverfolgung und der Strafuntersuchung gelten die Schweizerische Strafprozessordnung vom 5. Oktober 2007[^art_1a-1] und die Schweizerische Jugendstrafprozessordnung vom 20. März 2009[^art_1a-2].
+<sup>1</sup> Für die Tätigkeit der Polizei in der Verfolgung der Straftaten gelten die Schweizerische Strafprozessordnung (StPO) vom 5. Oktober 2007[^art_1a-1] und die Schweizerische Jugendstrafprozessordnung vom 20. März 2009[^art_1a-2].
 
 [^art_1a-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
 [^art_1a-2]: SR [312.1](https://db.clex.ch/link/Bund/312.1/de)
@@ -65,15 +65,54 @@ beschliesst:
 
 <sup>1</sup> Die Luzerner Polizei informiert die Öffentlichkeit über ihre Tätigkeit, soweit keine schützenswerten übergeordneten Interessen entgegenstehen.
 
-### § 4 Polizeiliche Daten <a id="art-4"></a>
+### § 4 Grundsätze der Datenbearbeitung <a id="art-4"></a>
 
-<sup>1</sup> Die Luzerner Polizei führt im Rahmen der geltenden Datenschutzgesetzgebung die zur recht- und zweckmässigen Erfüllung ihrer Aufgaben notwendigen Datensammlungen.
+<sup>1</sup> Die Luzerner Polizei kann zur recht- und zweckmässigen Erfüllung ihrer Aufgaben
 
-<sup>2</sup> Sie kann Daten im Rahmen der Zusammenarbeit mit Polizeiorganen anderer Gemeinwesen und mit staatlichen Institutionen erheben, bearbeiten und weitergeben. Daten dürfen nur weitergegeben werden, wenn dies zur Erfüllung der gesetzlichen Aufgaben der Informationsempfängerinnen und -empfänger erforderlich ist.
+- a. Personendaten bearbeiten,
+- b. geeignete Datenbearbeitungssysteme sowie Datensammlungen führen,
+- c. besonders schützenswerte Personendaten bearbeiten, soweit dies zur Erfüllung ihrer Aufgaben unentbehrlich ist.
 
-<sup>3</sup> Das Zwangsmassnahmengericht ist zuständig für die Verlängerung der Löschungsfrist gemäss Artikel 13 Absatz 1 der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 2009[^art_4-1].
+<sup>2</sup> Sie kann zur recht- und zweckmässigen Erfüllung ihrer Aufgaben auch nicht verifizierte Personendaten bearbeiten. Die Daten sind auf ihre Richtigkeit zu überprüfen. Stellen sich die Daten als unrichtig heraus, sind sie zu vernichten oder als unrichtig zu kennzeichnen.
 
-[^art_4-1]: SRL Nr. [354](https://srl.lu.ch/data/354/de)
+<sup>3</sup> Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990[^art_4-1].
+
+<sup>4</sup> Für die Überwachung von öffentlich zugänglichen Orten durch Bildübermittlungs- und Bildaufzeichnungsgeräte gelten die Bestimmungen des Gesetzes über die Videoüberwachung vom 20. Juni 2011[^art_4-2].
+
+[^art_4-1]: SRL Nr. [38](https://srl.lu.ch/data/38/de)
+[^art_4-2]: SRL Nr. [39](https://srl.lu.ch/data/39/de)
+
+### § 4<sup>bis</sup> Datenbekanntgabe <a id="art-4bis"></a>
+
+<sup>1</sup> Die Luzerner Polizei kann anderen Behörden und Dritten Personendaten unter den Voraussetzungen des Datenschutzgesetzes[^art_4bis-1] bekannt geben.
+
+<sup>2</sup> Die Behörden des Kantons und der Gemeinden geben der Luzerner Polizei im Rahmen ihrer Verpflichtungen zur Leistung von Amts- und Rechtshilfe sowie unter der Voraussetzung von § 9 des Datenschutzgesetzes Personendaten bekannt.
+
+<sup>3</sup> Die Datenbekanntgabe im Abrufverfahren mittels Drittsystems ist den kantonalen Migrations-, Strafverfolgungs- und Strassenverkehrsbehörden erlaubt, sofern
+
+- a. das Drittsystem die Regeln des Datenschutzgesetzes und des Informatikgesetzes vom 7. März 2005[^art_4bis-2] gewährleistet und
+- b. die Datenbekanntgabe protokolliert wird.
+
+[^art_4bis-1]: SRL Nr. [38](https://srl.lu.ch/data/38/de)
+[^art_4bis-2]: SRL Nr. [26](https://srl.lu.ch/data/26/de)
+
+### § 4<sup>ter</sup> Datenvernichtung <a id="art-4ter"></a>
+
+<sup>1</sup> Personendaten sind zu vernichten, wenn feststeht, dass sie nicht mehr benötigt werden.
+
+<sup>2</sup> Aufzeichnungen von Telefongesprächen mit der Einsatzleitzentrale der Luzerner Polizei sind spätestens nach einem Jahr zu vernichten, soweit sie nicht für ein Straf-, Zivil- oder Verwaltungsverfahren beigezogen wurden.
+
+<sup>3</sup> Für Personendaten aus Vorermittlungen gelten folgende Vernichtungsfristen, soweit die Daten nicht für ein Straf-, Zivil- oder Verwaltungsverfahren beigezogen wurden:
+
+- a. Bild- und Tonaufzeichnungen · spätestens nach 100 Tagen
+- b. Überwachungen im Internet (§ 15d) · spätestens nach 1 Jahr
+- c. übrige Personendaten · spätestens nach 5 Jahren
+
+### § 4<sup>quater</sup> ViCLAS-Konkordat <a id="art-4quater"></a>
+
+<sup>1</sup> Das Zwangsmassnahmengericht ist zuständig für die Verlängerung der Löschungsfrist gemäss Artikel 13 Absatz 1 der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 2009[^art_4quater-1].
+
+[^art_4quater-1]: SRL Nr. [354](https://srl.lu.ch/data/354/de)
 
 ### § 4a Abrufverfahren <a id="art-4a"></a>
 
@@ -130,9 +169,17 @@ beschliesst:
 - b. Massnahmen gegen die pflichtigen Personen gemäss § 6 nicht rechtzeitig möglich oder erfolgversprechend sind und
 - c. es den betroffenen Personen zumutbar ist.
 
+### § 7a Schutz privater Rechte <a id="art-7a"></a>
+
+<sup>1</sup> Die Luzerner Polizei kann zum Schutz privater Rechte ausnahmsweise vorsorgliche Massnahmen treffen, wenn
+
+- a. der Bestand der privaten Rechte glaubhaft erscheint,
+- b. der Schutz durch ein Gericht oder eine Verwaltungsbehörde nicht rechtzeitig zu erlangen ist und
+- c. ansonsten die Ausübung des Rechts vereitelt oder unverhältnismässig erschwert würde.
+
 ### § 8 Polizeiliche Befugnisse <a id="art-8"></a>
 
-<sup>1</sup> Die Luzerner Polizei trifft zur Erfüllung ihres Auftrags die Massnahmen nach Massgabe der §§ 5–7.
+<sup>1</sup> Die Luzerner Polizei trifft zur Erfüllung ihres Auftrags die Massnahmen nach Massgabe der §§ 5–7a.
 
 ### § 9 Anhaltung und Identitätsfeststellung <a id="art-9"></a>
 
@@ -152,11 +199,11 @@ beschliesst:
 
 ### § 10a Vermisstensuche <a id="art-10a"></a>
 
-<sup>1</sup> Das Polizeikommando kann die Überwachung des Fernmeldeverkehrs anordnen, um eine vermisste Person zu finden (Art. 3a Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 6. Oktober 2000[^art_10a-1]).
+<sup>1</sup> Das Polizeikommando kann die Überwachung des Fernmeldeverkehrs anordnen, um eine vermisste Person zu finden (Art. 35 und 37 Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 18. März 2016[^art_10a-1]; bis zu dessen Inkrafttreten Art. 3 in der Fassung vom 16. Juli 2012).
 
 <sup>2</sup> Die Anordnung bedarf der Genehmigung des Zwangsmassnahmengerichtes.
 
-[^art_10a-1]: SR [780.1](https://db.clex.ch/link/Bund/780.1/de)
+[^art_10a-1]: BBl 2016 1991 und SR [780.1](https://db.clex.ch/link/Bund/780.1/de)
 
 ### § 11 Ausschreibung <a id="art-11"></a>
 
@@ -170,6 +217,10 @@ beschliesst:
 - f. sie vermisst wird.
 
 <sup>2</sup> Die Ausschreibung wird widerrufen, sobald der Grund entfällt.
+
+### § 11a Verdeckte Registrierung und gezielte Kontrolle <a id="art-11a"></a>
+
+<sup>1</sup> Die Luzerner Polizei kann Personen, Fahrzeuge, Wasserfahrzeuge, Luftfahrzeuge und Container zum Zweck der verdeckten Registrierung oder gezielten Kontrolle im Schengener Informationssystem ausschreiben, sofern die vom Bund festgelegten Voraussetzungen erfüllt sind.
 
 ### § 12 Öffentliche Fahndung <a id="art-12"></a>
 
@@ -189,6 +240,34 @@ beschliesst:
 
 <sup>3</sup> Besteht kein hinreichender Grund zur Registrierung erkennungsdienstlicher Unterlagen, sind diese zu vernichten und entsprechende Registraturhinweise zu löschen. Betroffene können die Vernichtung beantragen.
 
+### § 13a Gefährderansprache <a id="art-13a"></a>
+
+<sup>1</sup> Die Luzerner Polizei kann Personen, bei denen aufgrund ihres Verhaltens oder ihrer Äusserungen eine ernsthafte, gegen Dritte gerichtete Gewaltbereitschaft anzunehmen ist, darauf ansprechen und auf allfällige Straffolgen hinweisen.
+
+<sup>2</sup> Zu diesem Zweck kann sie die Gefährderinnen und Gefährder unter Androhung der Straffolgen von Artikel 292 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^art_13a-1] vorladen.
+
+<sup>3</sup> Die Polizei kann Gefährderinnen und Gefährder auch schriftlich ansprechen.
+
+[^art_13a-1]: SR [311.0](https://db.clex.ch/link/Bund/311.0/de)
+
+### § 13b Gefährdungsmeldung <a id="art-13b"></a>
+
+<sup>1</sup> Die Luzerner Polizei kann Personendaten von Gefährderinnen und Gefährdern, insbesondere solche über die Beendigung von administrativen und strafrechtlichen Massnahmen und Sanktionen, gefährdeten Personen, Behörden und Dritten bekannt geben, wenn dies zur Abwehr einer unmittelbar drohenden Gefahr erforderlich ist.
+
+<sup>2</sup> Bei der Meldung hat die Luzerner Polizei die Persönlichkeitsrechte der Gefährderin oder des Gefährders soweit möglich zu wahren.
+
+<sup>3</sup> Die Meldung erfolgt in der Regel unter gleichzeitiger Information der Gefährderin oder des Gefährders. Letztere kann aufgeschoben oder unterlassen werden, wenn dies zum Schutz überwiegender öffentlicher oder privater Interessen notwendig ist.
+
+<sup>4</sup> Die Behörden des Kantons und der Gemeinden dürfen der Luzerner Polizei Personendaten nach Absatz 1 bekannt geben.
+
+<sup>5</sup> Das Justiz- und Sicherheitsdepartement kann die Zusammenarbeit zwischen der Luzerner Polizei, anderen Behörden sowie Dritten koordinieren und darf zu diesem Zweck Personendaten nach Absatz 1 bearbeiten. Der Regierungsrat regelt das Nähere.
+
+### § 13c Gefährder-Datensammlung <a id="art-13c"></a>
+
+<sup>1</sup> Die Luzerner Polizei kann zur Abwehr von Gefahren und zur Verhütung von Straftaten Personendaten von Gefährderinnen und Gefährdern bearbeiten und zu diesem Zweck eine Datensammlung führen.
+
+<sup>2</sup> Auf die Gefährder-Datensammlung haben einzig die Einsatzleitzentrale und die mit dem Gewaltschutz betrauten Polizeiangehörigen Zugriff.
+
 ### § 14 Durchsuchung von Personen <a id="art-14"></a>
 
 <sup>1</sup> Die Polizei kann eine Person durchsuchen, wenn
@@ -206,10 +285,30 @@ beschliesst:
 <sup>1</sup> Die Luzerner Polizei kann Fahrzeuge und andere Sachen durchsuchen, wenn
 
 - a. sie von einer Person mitgeführt werden, die gemäss § 14 durchsucht werden darf,
+- a<sup>bis</sup>. dies zum Schutz der Polizeiangehörigen oder anderer Personen erforderlich ist,
 - b. der Verdacht besteht, dass sich in ihnen eine Person befindet, die widerrechtlich festgehalten wird oder die in Gewahrsam zu nehmen ist, oder
 - c. der Verdacht besteht, dass sich in ihnen ein Gegenstand befindet, der sicherzustellen ist.
 
 <sup>2</sup> Die Massnahme wird wenn möglich in Gegenwart der Person vorgenommen, welche die Sachherrschaft ausübt. Ist diese Person abwesend, soll eine Vertreterin oder ein Vertreter oder eine Zeugin oder ein Zeuge beigezogen werden.
+
+### § 15<sup>bis</sup> Durchsuchung von Grundstücken und Räumen <a id="art-15bis"></a>
+
+<sup>1</sup> Die Luzerner Polizei kann private Grundstücke betreten und Räume durchsuchen, wenn die Umstände ein sofortiges Handeln nötig machen, um
+
+- a. eine ernste Gefahr für Leib und Leben oder für die Freiheit einer Person abzuwehren,
+- b. Tiere oder Gegenstände von namhaftem Wert zu schützen,
+- c. eine Person in Gewahrsam zu nehmen, sofern hinreichende Anzeichen dafür bestehen, dass sie sich in den zu durchsuchenden Räumen befindet,
+- d. Waffen gestützt auf das Bundesgesetz über Waffen, Waffenzubehör und Munition vom 20. Juni 1997[^art_15bis-1] zu beschlagnahmen.
+
+<sup>2</sup> Anwesende Inhaberinnen und Inhaber der zu betretenden Grundstücke und der zu durchsuchenden Räume haben der Durchsuchung beizuwohnen. Sind sie abwesend, so ist nach Möglichkeit ein volljähriges Familienmitglied, eine Vertretung der kommunalen Behörden oder eine andere geeignete Person beizuziehen.
+
+<sup>3</sup> Die Luzerner Polizei gibt der an der Sache berechtigten Person oder deren Vertretung den Grund der Durchsuchung unverzüglich bekannt, soweit dadurch der Zweck der Massnahme nicht vereitelt wird.
+
+[^art_15bis-1]: SR [514.54](https://db.clex.ch/link/Bund/514.54/de)
+
+### § 15<sup>ter</sup> Vorermittlungen <a id="art-15ter"></a>
+
+<sup>1</sup> Die Luzerner Polizei kann aufgrund von Hinweisen oder eigenen Wahrnehmungen im Vorfeld eines Strafverfahrens Vorermittlungen durchführen, um eine drohende Gefahr für die öffentliche Sicherheit abzuwehren oder um festzustellen, ob Straftaten zu verhindern oder aufzuklären sind.
 
 ### § 15a Verdeckte Ermittlung im Vorfeld von Strafverfahren <a id="art-15a"></a>
 
@@ -227,7 +326,7 @@ beschliesst:
 
 <sup>5</sup> Sobald sich im Rahmen einer verdeckten Ermittlung ein konkreter Tatverdacht gegen eine bestimmte Person ergibt, ist ein polizeiliches Ermittlungsverfahren nach Artikel 306 StPO einzuleiten und, falls die Voraussetzungen nach Artikel 307 Absatz 1 StPO erfüllt sind, die Staatsanwaltschaft zu informieren.
 
-[^art_15a-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_15a-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
 
 ### § 15b Verdeckte Fahndung im Vorfeld von Strafverfahren <a id="art-15b"></a>
 
@@ -246,9 +345,38 @@ beschliesst:
 
 <sup>6</sup> Sobald sich im Rahmen einer verdeckten Fahndung ein konkreter Tatverdacht gegen eine bestimmte Person ergibt, ist ein polizeiliches Ermittlungsverfahren nach Artikel 306 StPO einzuleiten und, falls die Voraussetzungen nach Artikel 307 Absatz 1 StPO erfüllt sind, die Staatsanwaltschaft zu informieren.
 
-<sup>7</sup> Hat eine verdeckte Fahndung einen Monat gedauert, so bedarf ihre Fortsetzung der Genehmigung durch einen Polizeioffizier. Die Genehmigung wird für höchstens einen Monat erteilt. Sie kann einmal oder mehrmals um jeweils einen Monat verlängert werden.
+<sup>7</sup> Hat eine verdeckte Fahndung einen Monat gedauert, so bedarf ihre Fortsetzung der Genehmigung durch das Zwangsmassnahmengericht oder sie ist in ein ordentliches Strafverfahren überzuführen. Für die Genehmigung durch das Zwangsmassnahmengericht gilt Artikel 289 StPO[^art_15b-1] sinngemäss.
 
 <sup>8</sup> Für die Mitteilung der verdeckten Fahndung gilt Artikel 298 Absätze 1 und 3 StPO sinngemäss.
+
+[^art_15b-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
+
+### § 15c Observation im Vorfeld von Strafverfahren <a id="art-15c"></a>
+
+<sup>1</sup> Die Luzerner Polizei kann Personen und Sachen an öffentlich zugänglichen Orten verdeckt beobachten und dabei Bild- und Tonaufzeichnungen machen, wenn
+
+- a. hinreichende Anzeichen bestehen, dass es zu Verbrechen oder Vergehen kommen könnte, oder wenn dies für die Gewährleistung der öffentlichen Sicherheit erforderlich ist, namentlich zur Unterstützung von Sicherheitskräften, und
+- b. die Ermittlungen oder die Massnahmen zur Gewährleistung der öffentlichen Sicherheit sonst aussichtslos wären oder unverhältnismässig erschwert würden.
+
+<sup>2</sup> Hat eine Observation einen Monat gedauert, so bedarf ihre Fortsetzung der Genehmigung durch das Zwangsmassnahmengericht oder sie ist in ein ordentliches Strafverfahren überzuführen. Für die Genehmigung durch das Zwangsmassnahmengericht gilt Artikel 289 StPO[^art_15c-1] sinngemäss.
+
+<sup>3</sup> Für die Mitteilung der Observation und den Rechtsschutz gelten die Artikel 283 und 298 Absatz 3 StPO sinngemäss.
+
+[^art_15c-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
+
+### § 15d Überwachung mit technischen Hilfsmitteln im Internet <a id="art-15d"></a>
+
+<sup>1</sup> Die Kommandantin oder der Kommandant kann im Vorfeld von Strafverfahren die Überwachung mit technischen Hilfsmitteln von Internet-Kommunikationsplattformen anordnen, die nur einem beschränkten Benutzerkreis zugänglich sind, wenn
+
+- a. hinreichende Anzeichen bestehen, dass es zu einer schweren Straftat gegen Leib und Leben, das Vermögen oder die sexuelle Integrität kommen könnte, namentlich zu Amokläufen, Hooliganismus, schwerer Gewaltausübung an Personen, gewerbsmässigem Betrug oder schweren Sexualstraftaten,
+- b. die Schwere der Straftat die Überwachung rechtfertigt und
+- c. andere Massnahmen zur Erkennung der Vorbereitung oder zur Verhinderung von solchen Straftaten erfolglos geblieben sind oder die Ermittlungen sonst aussichtslos wären oder unverhältnismässig erschwert würden.
+
+<sup>2</sup> Die Überwachung mit technischen Hilfsmitteln im Internet bedarf der vorgängigen Genehmigung durch das Zwangsmassnahmengericht. Für die Genehmigung durch das Zwangsmassnahmengericht gilt Artikel 274 StPO[^art_15d-1] sinngemäss.
+
+<sup>3</sup> Für das Verfahren, die Mitteilung der Überwachung und den Rechtsschutz gelten die Regeln der StPO über die Überwachung des Post- und Fernmeldeverkehrs sinngemäss.
+
+[^art_15d-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
 
 ### § 16 Polizeigewahrsam <a id="art-16"></a>
 
@@ -261,6 +389,13 @@ beschliesst:
 <sup>2</sup> Die in Gewahrsam genommene Person ist über den Grund dieser Massnahme in Kenntnis zu setzen, sobald sie ansprechbar ist.
 
 <sup>3</sup> Die Person darf nicht länger als unbedingt notwendig in polizeilichem Gewahrsam gehalten werden, höchstens jedoch 24 Stunden.
+
+<sup>4</sup> Das Zwangsmassnahmengericht überprüft auf Gesuch der betroffenen Person die Rechtmässigkeit des Gewahrsams. Dem Begehren kommt keine aufschiebende Wirkung zu. Das Verfahren richtet sich nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_16-1].
+
+<sup>5</sup> Für den Polizeigewahrsam nach Artikel 8 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007/2. Februar 2012[^art_16-2] gilt Absatz 4 sinngemäss.
+
+[^art_16-1]: SRL Nr. [40](https://srl.lu.ch/data/40/de)
+[^art_16-2]: SRL Nr. [353](https://srl.lu.ch/data/353/de)
 
 ### § 17 Zuführung Minderjähriger und von Personen unter umfassender Beistandschaft <a id="art-17"></a>
 
@@ -294,10 +429,14 @@ dass sie
 
 <sup>3</sup> In besonderen Fällen, namentlich wenn eine Person wiederholt von einem Ort weggewiesen oder ferngehalten werden musste, kann die Luzerner Polizei das Verbot unter Androhung der Straffolgen von Artikel 292 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^art_19-1] verfügen.
 
-<sup>4</sup> Die Anfechtung von Entscheiden im Sinn der Absätze 2 und 3 richtet sich unter Vorbehalt dieser Bestimmungen nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_19-2]. Der Einreichung eines Rechtsmittels kommt keine aufschiebende Wirkung zu.
+<sup>4</sup> Entscheide im Sinn der Absätze 2 und 3 können beim Zwangsmassnahmengericht angefochten werden. Das Verfahren richtet sich unter Vorbehalt dieser Bestimmungen nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_19-2]. Der Einreichung eines Rechtsmittels kommt keine aufschiebende Wirkung zu.
+
+<sup>5</sup> Für das Rayonverbot und die Meldeauflage nach den Artikeln 5 und 6 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen[^art_19-3] sowie für die Ausreisebeschränkung nach Artikel 24c des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit vom 21. März 1997[^art_19-4] gilt Absatz 4 sinngemäss.
 
 [^art_19-1]: SR [311.0](https://db.clex.ch/link/Bund/311.0/de)
 [^art_19-2]: SRL Nr. [40](https://srl.lu.ch/data/40/de)
+[^art_19-3]: SRL Nr. [353](https://srl.lu.ch/data/353/de)
+[^art_19-4]: SR [120](https://db.clex.ch/link/Bund/120/de)
 
 ### § 20 Ausübung unmittelbaren Zwangs <a id="art-20"></a>
 
@@ -321,13 +460,9 @@ dass sie
 
 ## 3 Gemeindepolizeiliche Aufgaben
 
-### § 22 Gemeinden mit eigener Gemeindepolizei <a id="art-22"></a>
+### § 22 … <a id="art-22"></a>
 
-<sup>1</sup> Die Gemeinden können mit Bewilligung des Regierungsrates eigene Polizeiorgane schaffen.
-
-<sup>2</sup> Deren Aufgaben, Handlungsvorschriften und Zuständigkeiten sowie die Abgeltung für die Erfüllung kantonaler Aufgaben sind in einem öffentlich-rechtlichen Vertrag festzulegen.
-
-### § 23 Gemeinden ohne eigene Gemeindepolizei <a id="art-23"></a>
+### § 23 <a id="art-23"></a>
 
 <sup>1</sup> Die Gemeinden können die Luzerner Polizei für gemeindepolizeiliche Belange wie die Regelung des örtlichen und des ruhenden Verkehrs, die Verkehrs- und Sicherheitspolizei bei Veranstaltungen in der Gemeinde sowie die Ausführung von Aufträgen der Verwaltungsorgane der Gemeinde in Anspruch nehmen.
 
@@ -349,6 +484,21 @@ dass sie
 
 <sup>2</sup> Die Grundausbildung erfolgt an der Interkantonalen Polizeischule Hitzkirch.
 
+### § 25a Sicherheitsassistentinnen und -assistenten <a id="art-25a"></a>
+
+<sup>1</sup> Die Luzerner Polizei kann Sicherheitsassistentinnen und -assistenten zur Erfüllung folgender und ähnlicher Aufgaben mit geringem Komplexitätsgrad einsetzen:
+
+- a. Aufnahme und Zuführung von Gefangenen,
+- b. Zutrittskontrollen und Objektschutz,
+- c. Vollzug von sitzungspolizeilichen Massnahmen,
+- d. Kontrolle des ruhenden Verkehrs.
+
+<sup>2</sup> Unter Begleitung und Führung durch Angehörige des Polizeikorps können Sicherheitsassistentinnen und -assistenten auch für weitere Aufgaben eingesetzt werden.
+
+<sup>3</sup> Die Sicherheitsassistentinnen und -assistenten können für die in Absatz 1a-c genannten Aufgaben mit einer Schusswaffe ausgerüstet werden, falls dies erforderlich ist.
+
+<sup>4</sup> Die Sicherheitsassistentinnen und -assistenten sind für ihre Aufgaben auszubilden. Bewaffnete Sicherheitsassistentinnen und -assistenten haben eine gleichwertige Waffenausbildung zu durchlaufen wie die Angehörigen des Polizeikorps.
+
 ### § 26 Wohnsitz <a id="art-26"></a>
 
 <sup>1</sup> Die Kommandantin oder der Kommandant kann Angehörige der Luzerner Polizei aus dienstlichen Gründen zur Wohnsitznahme an ihrem Dienstort verpflichten.
@@ -369,7 +519,7 @@ einen Rechtsbeistand bestellen, wenn gegen sie wegen einer Handlung, die sie in 
 
 <sup>1</sup> Der Regierungsrat kann auf Antrag der Kommandantin oder des Kommandanten Private mit der Erfüllung von Aufgaben der Luzerner Polizei beauftragen, sofern sie die dafür notwendigen Voraussetzungen erfüllen.
 
-<sup>2</sup> Gemeinden mit eigener Gemeindepolizei können Private mit der Erfüllung von polizeilichen Aufgaben beauftragen, soweit dies in einem öffentlich-rechtlichen Vertrag gemäss § 22 vorgesehen ist.
+<sup>2</sup> …
 
 <sup>3</sup> Aufträge, die polizeiliches Handeln gemäss den §§ 9–21 bedingen, dürfen nicht an Private übertragen werden.
 
@@ -427,11 +577,13 @@ einen Rechtsbeistand bestellen, wenn gegen sie wegen einer Handlung, die sie in 
 
 <sup>1</sup> Bei Veranstaltungen, bei denen Gewalt an Personen oder Sachen verübt wurde, können dem Veranstalter und den an der Gewaltausübung beteiligten Personen zusätzlich zum Kostenersatz nach § 32a die Kosten des Polizeieinsatzes ab Beginn der Gewaltausübung in Rechnung gestellt werden.
 
-<sup>2</sup> Die Kosten des Polizeieinsatzes ab Beginn der Gewaltausübung werden zu höchstens 40 Prozent auf den Veranstalter und zu 60 Prozent auf die an der Gewaltausübung beteiligten Personen aufgeteilt.
+<sup>2</sup> Die Kosten des Polizeieinsatzes ab Beginn der Gewaltausübung werden zu höchstens 40 Prozent auf den Veranstalter und zu höchstens 60 Prozent auf die an der Gewaltausübung beteiligten Personen aufgeteilt.
 
 <sup>3</sup> Der Veranstalter wird nur kostenpflichtig, wenn er nicht über die erforderliche Bewilligung verfügt oder Bewilligungsauflagen vorsätzlich oder grobfahrlässig nicht eingehalten hat. Je nach Einhaltung der Bewilligungsauflagen ist der vom Veranstalter zu tragende Anteil zu reduzieren. Dem Veranstalter können höchstens 30 000 Franken in Rechnung gestellt werden.
 
 <sup>4</sup> …
+
+<sup>4a</sup> Der Kostenanteil, der von den an der Gewaltausübung beteiligten Personen zu tragen ist, wird unter Berücksichtigung des individuellen Tatbeitrags und der individuellen Verursachung des Polizeieinsatzes auf die einzelnen Personen aufgeteilt. Einer einzelnen Person können höchstens 10 000 Franken, in besonders schweren Fällen höchstens 30 000 Franken in Rechnung gestellt werden. Personen, die sich auf behördliche Aufforderung hin von der gewaltausübenden Gruppe entfernen, bleiben kostenfrei, wenn sie weder selbst Gewalt angewendet noch zur Gewaltanwendung aufgefordert haben.
 
 ## 8 Schlussbestimmungen
 
