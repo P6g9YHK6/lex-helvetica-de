@@ -3,7 +3,7 @@ canton: "LU"
 nr: "705"
 title: "Verordnung über die Gebühren im Bereich des Umweltschutzes und des Gewässerschutzes"
 link: "https://srl.lu.ch/app/de/texts_of_law/705"
-version_date: "2017-03-01"
+version_date: "2018-02-01"
 type: "Verordnung"
 adopted: "1999-07-06"
 in_force_since: "2004-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Gebühren im Bereich des Umweltschutzes und des Gewässerschutzes
 
-vom 06.07.1999 (Stand 01.03.2017)
+vom 06.07.1999 (Stand 01.02.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -346,15 +346,17 @@ beschliesst:
 
 #### § 30 Rechnungsstellung <a id="art-30"></a>
 
-<sup>1</sup> Nach jedem Einsatz stellen die Stützpunkte der Öl-, Chemie- und Strahlenwehr, die Fachberaterinnen und -berater sowie zugezogene Dritte der Dienststelle Umwelt und Energie nach deren Weisungen Rechnung für die Kosten des Einsatzes.
+<sup>1</sup> Nach jedem Einsatz stellen die Stützpunkte der ABC-Wehren (Strahlen-, Bio-, Chemie- und Ölwehr), die Fachberaterinnen und -berater sowie zugezogene Dritte der Dienststelle Umwelt und Energie nach deren Weisungen Rechnung für die Kosten des Einsatzes.
 
-<sup>2</sup> Die Dienststelle Umwelt und Energie stellt den Verursacherinnen und den Verursachern die Kosten des Öl-, Chemie- und Strahlenwehreinsatzes in Rechnung.
+<sup>2</sup> Die Dienststelle Umwelt und Energie stellt den Verursacherinnen und den Verursachern die Kosten des Einsatzes der ABC-Wehren in Rechnung.
 
-<sup>3</sup> Sie vergütet den Stützpunkten der Öl-, Chemie- und Strahlenwehr, den Fachberaterinnen und -beratern sowie Dritten die Aufwendungen.
+<sup>3</sup> Sie vergütet den Stützpunkten der ABC-Wehren, den Fachberaterinnen und -beratern sowie Dritten die Aufwendungen.
+
+<sup>4</sup> Die Dienststelle Umwelt und Energie kann die Aufgaben gemäss den Absätzen 2 und 3 im Rahmen einer Leistungsvereinbarung an das kantonale Feuerwehrinspektorat delegieren.
 
 #### § 31 Kostenerlass <a id="art-31"></a>
 
-<sup>1</sup> In besondern Fällen kann die Dienststelle Umwelt und Energie auf Gesuch hin den Verursacherinnen und Verursachern die Kosten des Öl-, Chemie- und Strahlenwehreinsatzes ganz oder teilweise, höchstens jedoch bis zu einem Betrag von 5000 Franken, erlassen. Zuständig für weiter gehende Kostenerlasse ist das Bau-, Umwelt- und Wirtschaftsdepartement.
+<sup>1</sup> In besondern Fällen kann die Dienststelle Umwelt und Energie auf Gesuch hin den Verursacherinnen und Verursachern die Kosten des Einsatzes der ABC-Wehren ganz oder teilweise, höchstens jedoch bis zu einem Betrag von 5000 Franken, erlassen. Zuständig für weiter gehende Kostenerlasse ist das Bau-, Umwelt- und Wirtschaftsdepartement.
 
 ## 11 Übergangs- und Schlussbestimmungen
 
