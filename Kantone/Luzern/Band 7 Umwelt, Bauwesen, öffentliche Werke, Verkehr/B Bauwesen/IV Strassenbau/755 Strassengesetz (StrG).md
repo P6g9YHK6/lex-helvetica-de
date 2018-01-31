@@ -4,7 +4,7 @@ nr: "755"
 title: "Strassengesetz"
 short: "StrG"
 link: "https://srl.lu.ch/app/de/texts_of_law/755"
-version_date: "2017-03-01"
+version_date: "2018-02-01"
 type: "Gesetz"
 adopted: "1995-03-21"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (StrG)
 
-vom 21.03.1995 (Stand 01.03.2017)
+vom 21.03.1995 (Stand 01.02.2018)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -206,9 +206,9 @@ beschliesst:
 
 ### § 20 Vorprüfung und Genehmigung von Strassenreglementen <a id="art-20"></a>
 
-<sup>1</sup> Die Strassenreglemente der Gemeinden sind dem zuständigen Departement zur Vorprüfung einzureichen.
+<sup>1</sup> Die Strassenreglemente der Gemeinden können dem zuständigen Departement vor ihrem Erlass freiwillig zur Vorprüfung eingereicht werden. Die Vorprüfung ist gebührenpflichtig.
 
-<sup>2</sup> Nach ihrem Erlass durch die Stimmberechtigten oder das Gemeindeparlament sind sie dem Regierungsrat zur Genehmigung einzureichen. Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen.
+<sup>2</sup> …
 
 ## 2 Benützung der Strasse
 
@@ -975,9 +975,9 @@ beschliesst:
 
 <sup>1</sup> Die Gemeindevorschriften gemäss den §§ 93–95 sind von der Gemeinde im Bau- und Zonenreglement oder in einem besonderen Reglement zu erlassen.
 
-<sup>2</sup> Die Gemeindevorschriften sind vor ihrem Erlass dem zuständigen Departement zur Vorprüfung einzureichen.
+<sup>2</sup> Die Gemeindevorschriften können dem zuständigen Departement vor ihrem Erlass freiwillig zur Vorprüfung eingereicht werden. Die Vorprüfung ist gebührenpflichtig.
 
-<sup>3</sup> Nach ihrem Erlass durch die Stimmberechtigten oder das Gemeindeparlament sind sie dem Regierungsrat zur Genehmigung einzureichen. Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen.
+<sup>3</sup> …
 
 ### § 97 Beiträge an die Kosten öffentlicher Abstellflächen <a id="art-97"></a>
 
@@ -1224,3 +1224,7 @@ K 1995 949 | G 1995 207
 | 03.11.2014 | 01.06.2015 | § 103 Abs. 1 | geändert | G 2015 1 |
 | 12.12.2016 | 01.03.2017 | § 83 Abs. 1, b. | geändert | G 2017-027 |
 | 12.12.2016 | 01.03.2017 | § 83 Abs. 1, d. | geändert | G 2017-027 |
+| 30.10.2017 | 01.02.2018 | § 20 Abs. 1 | geändert | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 20 Abs. 2 | aufgehoben | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 96 Abs. 2 | geändert | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 96 Abs. 3 | aufgehoben | G 2018-005 |
