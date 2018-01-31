@@ -3,16 +3,16 @@ canton: "LU"
 nr: "541a"
 title: "Studien- und Prüfungsordnung für die Diplom-, Bachelor- und Masterstudiengänge der Theologischen Fakultät der Universität Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/541a"
-version_date: "2013-08-01"
+version_date: "2018-02-01"
 type: "Anderes"
 adopted: "2022-03-30"
 in_force_since: "2004-10-01"
 source_format: "lexwork"
 ---
 
-# Studien- und Prüfungsordnung Bachelor- und Masterstudiengang Theologie als Vollstudium der Fakultät I für Römisch-katholische Theologie der Universität Luzern
+# Studien- und Prüfungsordnung Bachelor- und Masterstudiengang Theologie als Vollstudium der Theologischen Fakultät der Universität Luzern
 
-vom 24.04.2013 (Stand 01.08.2013)
+vom 24.04.2013 (Stand 01.02.2018)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -77,7 +77,7 @@ beschliesst:
 
 <sup>1</sup> Im Studiengang wird zwischen benoteten Prüfungen, schriftlichen Seminararbeiten sowie unbenoteten Leistungsnachweisen unterschieden.
 
-<sup>2</sup> Die benoteten Prüfungen erfolgen mündlich. Dauer und Zeitpunkt der Prüfungen sind in der Wegleitung zur Rahmenstudienordnung umschrieben.
+<sup>2</sup> Dauer und Zeitpunkt der Prüfungen sind in der Wegleitung zur Rahmenstudienordnung umschrieben.
 
 <sup>3</sup> Die unbenoteten Leistungsnachweise können mündlich oder schriftlich verlangt werden. Die zur Wahl stehenden Modi und das Vorgehen sind in der Wegleitung zur vorliegenden Studien- und Prüfungsordnung näher beschrieben.
 
