@@ -1,25 +1,25 @@
 ---
 canton: "LU"
 nr: "541k"
-title: "Studien- und Prüfungsordnung Bachelor- und Masterstudiengang Theologie als Hauptfach-Nebenfach-Studium der Fakultät I für Römisch-katholische Theologie der Universität Luzern"
+title: "Studien- und Prüfungsordnung Bachelor- und Masterstudiengang Theologie als Hauptfach-Nebenfach-Studium der Theologischen Fakultät der Universität Luzern"
 link: "https://www.lexfind.ch/fe/de/tol/11841"
-version_date: "2013-08-01"
+version_date: "2018-02-01"
 type: "Anderes"
 in_force_since: "2013-08-01"
 source_format: "pdf"
 ---
 
-# Nr. 541k Studien- und Prüfungsordnung Bachelor- und Masterstudiengang Theologie als Hauptfach-Nebenfach-Studium der Fakultät I für Römisch-katholische Theologie der Universität Luzern
+# Nr. 541k Studien- und Prüfungsordnung Bachelor- und Masterstudiengang Theologie als Hauptfach-Nebenfach-Studium der Theologischen Fakultät der Universität Luzern *
 
-## vom 26. Juni 2013 (Stand 1. August 2013)
+## vom 26. Juni 2013 (Stand 1. Februar 2018)
 
 Der Universitätsrat der Universität Luzern,
 
-gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000[^vom_26_juni_2013_stand_1_august_2013-1], auf Antrag des Senats,
+gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000[^vom_26_juni_2013_stand_1_februar_2018-1], auf Antrag des Senats,
 
 beschliesst:
 
-[^vom_26_juni_2013_stand_1_august_2013-1]: SRL Nr. 539
+[^vom_26_juni_2013_stand_1_februar_2018-1]: SRL Nr. 539
 
 ### 1 Allgemeine Bestimmungen
 
@@ -67,7 +67,7 @@ beschliesst:
 
 <sup>1</sup> Im Studiengang wird zwischen benoteten Prüfungen, schriftlichen Seminararbeiten sowie unbenoteten Leistungsnachweisen unterschieden.
 
-<sup>2</sup> Die benoteten Prüfungen erfolgen mündlich. Dauer und Zeitpunkt der Prüfungen sind in der Wegleitung zur Rahmenstudienordnung umschrieben.
+<sup>2</sup> Dauer und Zeitpunkt der Prüfungen sind in der Wegleitung zur Rahmenstudienordnung umschrieben. *
 
 <sup>3</sup> Die unbenoteten Leistungsnachweise können mündlich oder schriftlich verlangt werden. Die zur Wahl stehenden Modi und das Vorgehen sind in der Wegleitung zur vorliegenden Studien- und Prüfungsordnung näher beschrieben.
 
@@ -302,6 +302,8 @@ q. 20 Cr: durch die Masterarbeit r. 5 Cr: durch die Masterprüfung s. 9 Cr: im W
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 26.06.2013 | 01.08.2013 | Erstfassung | G 2013 321 |
+| Erlasstitel | 24.01.2018 | 01.02.2018 | geändert | G 2018-010 |
+| § 7 Abs. 2 | 24.01.2018 | 01.02.2018 | geändert | G 2018-010 |
 
 15
 
@@ -310,3 +312,5 @@ q. 20 Cr: durch die Masterarbeit r. 5 Cr: durch die Masterprüfung s. 9 Cr: im W
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 26.06.2013 | 01.08.2013 | Erlass | Erstfassung | G 2013 321 |
+| 24.01.2018 | 01.02.2018 | Erlasstitel | geändert | G 2018-010 |
+| 24.01.2018 | 01.02.2018 | § 7 Abs. 2 | geändert | G 2018-010 |
