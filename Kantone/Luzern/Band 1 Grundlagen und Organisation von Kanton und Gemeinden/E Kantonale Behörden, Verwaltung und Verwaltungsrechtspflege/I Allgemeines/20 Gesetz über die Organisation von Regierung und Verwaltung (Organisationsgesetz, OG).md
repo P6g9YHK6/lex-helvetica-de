@@ -4,7 +4,7 @@ nr: "20"
 title: "Gesetz über die Organisation von Regierung und Verwaltung"
 short: "Organisationsgesetz, OG"
 link: "https://srl.lu.ch/app/de/texts_of_law/20"
-version_date: "2017-09-01"
+version_date: "2018-02-01"
 type: "Gesetz"
 adopted: "1995-03-13"
 in_force_since: "2003-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Organisationsgesetz, OG)
 
-vom 13.03.1995 (Stand 01.09.2017)
+vom 13.03.1995 (Stand 01.02.2018)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -506,6 +506,10 @@ beschliesst:
 #### § 54 Entschädigung <a id="art-54"></a>
 
 <sup>1</sup> Der Regierungsrat bestimmt die Entschädigung für die Mitglieder des strategischen Leitungsorgans der Anstalt oder genehmigt diese.
+
+<sup>2</sup> Die Anstalt gibt im Geschäftsbericht Auskunft über die Grundzüge der Entschädigungen für das strategische und für das operative Leitungsorgan.
+
+<sup>3</sup> Auszuweisen sind die Gesamtsummen der Entschädigungen aller Mitglieder der einzelnen Leitungsorgane sowie zusätzlich die Entschädigungen für die Leiterinnen und Leiter dieser Organe.
 
 #### § 55 Beteiligung an weiteren Organisationen <a id="art-55"></a>
 
