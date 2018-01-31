@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [211.432.1](211.432.1%20Grundbuchverordnung%20%28GBV%29.md) | Grundbuchverordnung vom 23. September 2011 (GBV) | GBV | 2012-01-01 | 2017-01-01 ([AS 2016 4667](https://fedlex.data.admin.ch/eli/oc/2016/753)) |
+| [211.432.1](211.432.1%20Grundbuchverordnung%20%28GBV%29.md) | Grundbuchverordnung vom 23. September 2011 (GBV) | GBV | 2012-01-01 | 2018-02-01 |
 | [211.432.11](211.432.11%20Technische%20Verordnung%20des%20EJPD%20und%20des%20VBS%20%C3%BCber%20das%20Grundbuch%20%28TGBV%29.md) | Technische Verordnung des EJPD und des VBS vom 28. Dezember 2012 über das Grundbuch (TGBV) | TGBV | 2013-02-01 | 2013-02-01 ([AS 2013 9](https://fedlex.data.admin.ch/eli/oc/2013/3)) |
 | [211.432.2](211.432.2%20Verordnung%20%C3%BCber%20die%20amtliche%20Vermessung%20%28VAV%29.md) | Verordnung vom 18. November 1992 über die amtliche Vermessung (VAV) | VAV | 1993-01-01 | 2008-07-01 ([AS 2008 2745](https://fedlex.data.admin.ch/eli/oc/2008/385)) |
 | [211.432.21](211.432.21%20Technische%20Verordnung%20des%20VBS%20%C3%BCber%20die%20amtliche%20Vermessung%20%28TVAV%29%20%281994%29.md) | Technische Verordnung des VBS vom 10. Juni 1994 über die amtliche Vermessung (TVAV) | TVAV | 1994-07-01 | 2008-07-01 ([AS 2008 2759](https://fedlex.data.admin.ch/eli/oc/2008/386)) |
