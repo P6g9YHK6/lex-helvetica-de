@@ -4,7 +4,7 @@ nr: "200"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 short: "EGZGB"
 link: "https://srl.lu.ch/app/de/texts_of_law/200"
-version_date: "2017-07-01"
+version_date: "2018-02-01"
 type: "Gesetz"
 adopted: "2000-11-20"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EGZGB)
 
-vom 20.11.2000 (Stand 01.07.2017)
+vom 20.11.2000 (Stand 01.02.2018)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -353,19 +353,19 @@ beschliesst:
 
 ##### § 23 Rechtspersönlichkeit <a id="art-23"></a>
 
-<sup>1</sup> Allmendgenossenschaften und ähnliche Körperschaften gemäss Artikel 59 Absatz 3 ZGB erlangen das Recht der Persönlichkeit mit der Genehmigung der Statuten durch das zuständige Departement.
+<sup>1</sup> Allmendgenossenschaften und ähnliche Körperschaften gemäss Artikel 59 Absatz 3 ZGB erlangen das Recht der Persönlichkeit mit der Genehmigung der Statuten durch die Gemeinde.
 
 ##### § 24 Statuten, subsidiäres Recht <a id="art-24"></a>
 
 <sup>1</sup> Der Inhalt der Statuten richtet sich nach § 18 Absatz 1.
 
-<sup>2</sup> Die Änderung des Mindestinhalts der Statuten bedarf der Genehmigung des zuständigen Departements.
+<sup>2</sup> Die Änderung des Mindestinhalts der Statuten bedarf der Genehmigung der Gemeinde.
 
 <sup>3</sup> Soweit die Statuten keine Regelungen enthalten, sind die Bestimmungen des Vereinsrechts (Art. 60 ff. ZGB) sinngemäss anwendbar.
 
 ##### § 25 Rechtsschutz <a id="art-25"></a>
 
-<sup>1</sup> Der Rechtsschutz gegen Entscheide des Departements richtet sich nach den Rechtsmittelvorschriften des VRG.
+<sup>1</sup> Der Rechtsschutz gegen Entscheide der Gemeinde richtet sich nach den Rechtsmittelvorschriften des VRG.
 
 ### 4.4 Stiftungswesen und berufliche Vorsorge
 
@@ -1331,3 +1331,6 @@ K 2000 2916 | G 2001 1
 | 14.03.2017 | 01.04.2017 | § 29 Abs. 1 | geändert | G 2017-049 |
 | 14.03.2017 | 01.04.2017 | § 96 Abs. 1 | geändert | G 2017-049 |
 | 14.03.2017 | 01.04.2017 | § 97 Abs. 1 | geändert | G 2017-049 |
+| 30.10.2017 | 01.02.2018 | § 23 Abs. 1 | geändert | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 24 Abs. 2 | geändert | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 25 Abs. 1 | geändert | G 2018-005 |
