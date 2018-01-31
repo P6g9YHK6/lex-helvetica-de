@@ -3,7 +3,7 @@ canton: "LU"
 nr: "506"
 title: "Reglement für die Maturitätsprüfungen im Kanton Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/506"
-version_date: "2017-08-01"
+version_date: "2018-02-01"
 type: "Reglement"
 adopted: "2008-04-15"
 in_force_since: "2006-10-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Reglement für die Maturitätsprüfungen im Kanton Luzern
 
-vom 15.04.2008 (Stand 01.08.2017)
+vom 15.04.2008 (Stand 01.02.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -220,7 +220,7 @@ beschliesst:
 - d. die Angabe der Zeit, während der die Inhaberin oder der Inhaber die Schule besucht hat,
 - e. die Noten der Maturitätsfächer nach § 7 Unterabsätze a–d und den Durchschnitt,
 - f. das Thema der Maturaarbeit,
-- g. die Maturitätsnote in den Fächern Turnen und Sport sowie Wirtschaft und Recht,
+- g. die Maturitätsnote in den Fächern Sport sowie Wirtschaft und Recht,
 - h. die Freifachnoten mit Angabe der besuchten Semesterstunden,
 - i. gegebenenfalls den Hinweis auf die Zweisprachigkeit der Matur mit Angabe der zweiten Sprache.
 
