@@ -4,7 +4,7 @@ nr: "700"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 short: "EGUSG"
 link: "https://srl.lu.ch/app/de/texts_of_law/700"
-version_date: "2017-03-01"
+version_date: "2018-02-01"
 type: "Gesetz"
 adopted: "1998-03-30"
 in_force_since: "2002-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EGUSG)
 
-vom 30.03.1998 (Stand 01.03.2017)
+vom 30.03.1998 (Stand 01.02.2018)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -234,7 +234,7 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden entsorgen die Siedlungsabfälle und sorgen für die Errichtung und den Betrieb der erforderlichen Anlagen zu deren Verwertung und Behandlung.
 
-<sup>2</sup> Jede Gemeinde erlässt ein Reglement über die Abfallentsorgung. Die Reglemente der Gemeinden bedürfen der Genehmigung des Regierungsrates.
+<sup>2</sup> Jede Gemeinde erlässt ein Reglement über die Abfallentsorgung. Das Reglement kann dem zuständigen Departement vor seinem Erlass freiwillig zur Vorprüfung eingereicht werden. Die Vorprüfung ist gebührenpflichtig.
 
 <sup>3</sup> Die Gemeinden können die Inhaberinnen und Inhaber von Siedlungsabfällen verpflichten, diese einer bestimmten Sammelstelle oder Anlage zur Verwertung oder Behandlung zuzuführen.
 
@@ -264,11 +264,11 @@ beschliesst:
 
 <sup>3</sup> Nach unbenutztem Ablauf dieser Frist befindet der Regierungsrat anstelle der Gemeinde über das Baugesuch.
 
-#### § 27 Betriebsbewilligung für Deponien, Abfallanlagen und Materialabbaustellen <a id="art-27"></a>
+#### § 27 Betriebsbewilligung für Abfallanlagen und Deponien <a id="art-27"></a>
 
-<sup>1</sup> Bevor Abfallanlagen, die eine Umweltverträglichkeitsprüfung erfordern, sowie Deponien ihren Betrieb aufnehmen und Materialabbaustellen aufgefüllt werden, muss dafür eine Betriebsbewilligung von der zuständigen kantonalen Behörde eingeholt werden. Alle andern Abfallanlagen bedürfen einer Betriebsbewilligung der Gemeinde.
+<sup>1</sup> Bevor Abfallanlagen, in denen jährlich mehr als 100 Tonnen Abfälle entsorgt werden, sowie Deponien ihren Betrieb aufnehmen, muss dafür eine Betriebsbewilligung von der zuständigen kantonalen Behörde eingeholt werden.
 
-<sup>2</sup> Die Betriebsbewilligung ist in der Regel auf fünf Jahre befristet. Sie kann auf Gesuch verlängert werden.
+<sup>2</sup> Die Betriebsbewilligung ist auf höchstens fünf Jahre befristet. Sie kann auf Gesuch verlängert werden.
 
 #### § 28 Kontrolle <a id="art-28"></a>
 
@@ -338,33 +338,37 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat regelt das Verfahren bei der Ergreifung von Massnahmen, die für den Schutz der Menschen und der Umwelt vor schweren Schädigungen durch ausserordentliche Ereignisse notwendig sind, soweit dieses nicht durch Bundesrecht geordnet ist.
 
-<sup>2</sup> Er erlässt Vorschriften über Organisation, Ausrüstung, Ausbildung, Einsatz und Kosten der Öl- sowie der Chemie- und Strahlenwehr.
+<sup>2</sup> Er erlässt Vorschriften über Organisation, Ausrüstung, Ausbildung, Einsatz und Kosten der Strahlen-, Bio-, Chemie- und Ölwehren (ABC-Wehren).
 
 <sup>3</sup> Er regelt in der Verordnung die notwendige Koordination und bezeichnet die Meldestelle.
 
 ### § 37 Aufgaben <a id="art-37"></a>
 
-<sup>1</sup> Die Ölwehr ergreift bei Gefährdung oder Schädigung der Umwelt durch Mineralöl oder Treibstoffe in Zusammenarbeit mit der Polizei und der zuständigen kantonalen Behörde die nötigen Massnahmen.
+<sup>1</sup> Die nötigen Massnahmen in Zusammenarbeit mit der Polizei und der zuständigen kantonalen Behörde ​trifft:
 
-<sup>2</sup> Die Chemie- und Strahlenwehr ergreift bei Gefährdung oder Schädigung des Menschen oder der Umwelt durch chemische Stoffe oder Strahlen in Zusammenarbeit mit der Polizei und der zuständigen kantonalen Behörde die nötigen Massnahmen.
+- a. bei Gefährdung oder Schädigung des Menschen oder der Umwelt durch atomare Strahlen die A-Wehr (Strahlenwehr),
+- b. bei Gefährdung oder Schädigung des Menschen oder der Umwelt durch biologische Agenzien die B-Wehr (Biowehr),
+- c. bei Gefährdung oder Schädigung des Menschen oder der Umwelt durch chemische Stoffe, Mineralöl oder Treibstoffe die C-Wehr (Chemie- und Ölwehr).
+
+<sup>2</sup> …
 
 <sup>3</sup> Die Gemeinden übernehmen den Ersteinsatz und kleinere Ölwehreinsätze.
 
-<sup>4</sup> Untersuchungs- und Sanierungsmassnahmen, welche die Ölwehr oder die Chemie- und Strahlenwehr nicht durchführen können, sind Dritten zu übertragen.
+<sup>4</sup> Untersuchungs- und Sanierungsmassnahmen, welche die ABC-Wehren nicht durchführen können, sind Dritten zu übertragen.
 
 ### § 38 Finanzierung <a id="art-38"></a>
 
-<sup>1</sup> Die Kosten für Ausrüstung, Ausbildung und Unterhalt der kantonalen Öl-, Chemie- und Strahlenwehrstützpunkte trägt der Kanton.
+<sup>1</sup> Die Kosten für Ausrüstung, Ausbildung und Unterhalt der kantonalen Stützpunkte der ABC-Wehren trägt der Kanton.
 
 <sup>2</sup> Die Kosten für die Erstausrüstung der Ölwehren der Ortsfeuerwehren trägt der Kanton. Die Ausbildung und den Unterhalt bei Ölwehren und die Ausbildung bei Chemie- und Strahlenwehren der Ortsfeuerwehren tragen die Gemeinden.
 
 ### § 39 Einsatzkosten <a id="art-39"></a>
 
-<sup>1</sup> Die Verursacherin oder der Verursacher trägt die Kosten des Öl-, Chemie- oder Strahlenwehreinsatzes und leistet als Beitrag an die Ausrüstungs-, Unterhalts- und Ausbildungskosten eine Gebühr, deren Höhe vom Regierungsrat aufgrund der tatsächlichen Aufwendungen festgelegt wird.
+<sup>1</sup> Die Verursacherin oder der Verursacher trägt die Kosten des Einsatzes der ABC-Wehren und leistet als Beitrag an die Ausrüstungs-, Unterhalts- und Ausbildungskosten eine Gebühr, deren Höhe vom Regierungsrat aufgrund der tatsächlichen Aufwendungen festgelegt wird.
 
 <sup>2</sup> Kann die Verursacherin oder der Verursacher nicht ermittelt werden oder ist sie oder er zahlungsunfähig, tragen die Gemeinden ihre Kosten und der Kanton seine Kosten, sofern ein Stützpunkt im Einsatz war.
 
-<sup>3</sup> Die Kosten von Öl-, Chemie- oder Strahlenwehreinsätzen auf National- und Kantonsstrassen werden, wenn die Verursacherin oder der Verursacher nicht ermittelt werden kann oder zahlungsunfähig ist, der Strassenrechnung des Kantons belastet.
+<sup>3</sup> Die Kosten von Einsätzen der ABC-Wehren auf National- und Kantonsstrassen werden, wenn die Verursacherin oder der Verursacher nicht ermittelt werden kann oder zahlungsunfähig ist, der Strassenrechnung des Kantons belastet.
 
 ## 9 Lenkungsabgaben
 
