@@ -4,7 +4,7 @@ nr: "701"
 title: "Umweltschutzverordnung"
 short: "USV"
 link: "https://srl.lu.ch/app/de/texts_of_law/701"
-version_date: "2018-01-01"
+version_date: "2018-02-01"
 type: "Verordnung"
 adopted: "1998-12-15"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (USV)
 
-vom 15.12.1998 (Stand 01.01.2018)
+vom 15.12.1998 (Stand 01.02.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -365,7 +365,7 @@ beschliesst:
 
 <sup>1</sup> Die Dienststelle Umwelt und Energie nimmt die Aufgaben im Zusammenhang mit dem Katastrophenschutz (Art. 10 USG) wahr, soweit sie nicht in die Zuständigkeit anderer Dienststellen fallen und in dieser Verordnung keine anderslautenden Bestimmungen enthalten sind.
 
-<sup>2</sup> Es unterhält einen Pikettdienst für Öl- und Chemieunfälle.
+<sup>2</sup> Sie unterhält einen Pikettdienst für ABC-Ereignisse.
 
 #### § 38 Arbeitsgruppe Störfallverhütung <a id="art-38"></a>
 
@@ -393,11 +393,11 @@ beschliesst:
 
 [^art_41a-1]: SR [741.622](https://db.clex.ch/link/Bund/741.622/de)
 
-### 8.2 Öl-, Chemie- und Strahlenwehr
+### 8.2 ABC-Wehren (Strahlen-, Bio-, Chemie- und Ölwehr)
 
 #### § 42 Kantonale Stützpunkte und kantonale Strassenrettung <a id="art-42"></a>
 
-<sup>1</sup> Einen Ölwehrstützpunkt führen die Feuerwehren von Luzern und Sursee, einen Chemiewehrstützpunkt führt die Feuerwehr von Emmen und einen Strahlenwehrstützpunkt die Feuerwehr von Luzern.
+<sup>1</sup> Einen Strahlenwehrstützpunkt (A) führt die Feuerwehr Luzern, einen Bio- und einen Chemiewehrstützpunkt (B,C) führt die Feuerwehr Emmen und einen Ölwehrstützpunkt (C) führen die Feuerwehren von Luzern und Sursee.
 
 <sup>2</sup> Ölwehraufgaben bei Strassenrettungen nehmen folgende Feuerwehren wahr: Luzern, Emmen, Hochdorf, Sursee, Wolhusen, Willisau, Schüpfheim.
 
@@ -409,7 +409,7 @@ beschliesst:
 
 #### § 43 Kantonsexpertinnen und -experten <a id="art-43"></a>
 
-<sup>1</sup> Der Regierungsrat ernennt Kantonsexpertinnen und -experten für die Öl-, die Chemie- und die Strahlenwehr. Sie sind dem kantonalen Feuerwehrinspektorat unterstellt.
+<sup>1</sup> Der Regierungsrat ernennt Kantonsexpertinnen und -experten für die Strahlenwehr, die Biowehr sowie die Chemie- und Ölwehr. Sie sind dem kantonalen Feuerwehrinspektorat unterstellt.
 
 <sup>2</sup> Ihre Aufgaben werden in einem Pflichtenheft festgelegt, das vom Justiz- und Sicherheitsdepartement genehmigt werden muss.
 
@@ -417,7 +417,7 @@ beschliesst:
 
 #### § 44 Aufgaben des Feuerwehrinspektorats <a id="art-44"></a>
 
-<sup>1</sup> Das kantonale Feuerwehrinspektorat leitet in Zusammenarbeit mit den Kantonsexpertinnen und -experten die Ausbildung und sorgt für die nötige Ausrüstung.
+<sup>1</sup> Das kantonale Feuerwehrinspektorat leitet in Zusammenarbeit mit den Kantonsexpertinnen und -experten die Ausbildung und sorgt für die nötige Ausrüstung und deren Beschaffung.
 
 <sup>2</sup> Es kann Fachberaterinnen oder -berater ernennen, deren Aufgaben und Entschädigungen vom Justiz- und Sicherheitsdepartement festgelegt werden.
 
@@ -429,11 +429,13 @@ beschliesst:
 
 #### § 46 Rechnungsführung <a id="art-46"></a>
 
-<sup>1</sup> Die Kosten für einen Einsatz der Orts- oder der Betriebsfeuerwehr stellen die Gemeinden direkt der Verursacherin oder dem Verursacher in Rechnung.
+<sup>1</sup> Die Kosten für einen Einsatz der Orts- oder der Betriebsfeuerwehr stellen die Gemeinden gemäss den Weisungen des kantonalen Feuerwehrinspektorats direkt der Verursacherin oder dem Verursacher in Rechnung.
 
 <sup>2</sup> Die Kosten für einen Einsatz des Stützpunkts stellt die Dienststelle Umwelt und Energie der Verursacherin oder dem Verursacher in Rechnung.
 
 <sup>3</sup> Die Rechnung für die Stützpunkte führt die Dienststelle Umwelt und Energie.
+
+<sup>4</sup> Die Dienststelle Umwelt und Energie kann die Aufgaben gemäss den Absätzen 2 und 3 im Rahmen einer Leistungsvereinbarung an das kantonale Feuerwehrinspektorat delegieren.
 
 ## 9 Umweltverträglichkeitsprüfung
 
@@ -491,7 +493,7 @@ G 1998 553
 
 ## Anhänge
 
-- [Anhang 1: Zur Prüfung der Umweltverträglichkeit (UVP) massgebliche Verfahren](https://srl.lu.ch/api/annex_document_dictionaries/1152)
+- [Anhang 1: Zur Prüfung der Umweltverträglichkeit (UVP) massgebliche Verfahren](https://srl.lu.ch/api/annex_document_dictionaries/1292)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -535,3 +537,10 @@ G 1998 553
 | 27.06.2017 | 01.03.2017 | § 32a Abs. 4 | eingefügt | G 2017-073 |
 | 26.09.2017 | 01.01.2018 | § 19 Abs. 1 | geändert | G 2017-097 |
 | 26.09.2017 | 01.01.2018 | § 19a Abs. 1 | geändert | G 2017-097 |
+| 09.01.2018 | 01.02.2018 | § 37 Abs. 2 | geändert | G 2018-006 |
+| 09.01.2018 | 01.02.2018 | Titel 8.2 | geändert | G 2018-006 |
+| 09.01.2018 | 01.02.2018 | § 42 Abs. 1 | geändert | G 2018-006 |
+| 09.01.2018 | 01.02.2018 | § 43 Abs. 1 | geändert | G 2018-006 |
+| 09.01.2018 | 01.02.2018 | § 44 Abs. 1 | geändert | G 2018-006 |
+| 09.01.2018 | 01.02.2018 | § 46 Abs. 1 | geändert | G 2018-006 |
+| 09.01.2018 | 01.02.2018 | § 46 Abs. 4 | eingefügt | G 2018-006 |
