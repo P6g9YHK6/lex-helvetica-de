@@ -4,7 +4,7 @@ nr: "702"
 title: "Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 short: "EGGSchG"
 link: "https://srl.lu.ch/app/de/texts_of_law/702"
-version_date: "2015-06-01"
+version_date: "2018-02-01"
 type: "Gesetz"
 adopted: "1997-01-27"
 in_force_since: "2003-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EGGSchG)
 
-vom 27.01.1997 (Stand 01.06.2015)
+vom 27.01.1997 (Stand 01.02.2018)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -169,7 +169,7 @@ beschliesst:
 
 <sup>1</sup> Das Reglement über die Siedlungsentwässerung, das von der Gemeinde zu erstellen ist, regelt die vom Regierungsrat in der Gewässerschutzverordnung bezeichneten Bereiche.
 
-<sup>2</sup> Das Reglement bedarf der Genehmigung durch die zuständige kantonale Behörde.
+<sup>2</sup> Das Reglement kann dem zuständigen Departement vor seinem Erlass freiwillig zur Vorprüfung eingereicht werden. Die Vorprüfung ist gebührenpflichtig.
 
 ### § 18 Private Abwasseranlagen <a id="art-18"></a>
 
@@ -194,8 +194,8 @@ beschliesst:
 <sup>2</sup> Zuständige Behörde für die Projektgenehmigung ist
 
 - a. für Abwasserreinigungsanlagen, Regenbecken (Spezialbauwerke) und Verbandsleitungen: die zuständige kantonale Behörde,
-- b. für kommunale Anlagen und Leitungen sowie für private Abwasserleitungen: die zuständige kantonale Behörde; sie kann Gemeinden, die über die nötigen Voraussetzungen verfügen, diese Befugnis übertragen,
-- c. für Hausanschlüsse: die Gemeinde.
+- b. für kommunale Anlagen und Leitungen, für private Abwasserleitungen, sowie für Hausanschlüsse: die Gemeinde.
+- c. …
 
 <sup>3</sup> Muss für die Erstellung einer Abwasseranlage die Enteignung beantragt werden, so ist in Abweichung von Absatz 2b das Projekt in jedem Fall durch den Regierungsrat zu genehmigen.
 
