@@ -4,7 +4,7 @@ nr: "800"
 title: "Gesundheitsgesetz"
 short: "GesG"
 link: "https://srl.lu.ch/app/de/texts_of_law/800"
-version_date: "2017-02-01"
+version_date: "2018-02-01"
 type: "Gesetz"
 adopted: "2005-09-13"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GesG)
 
-vom 13.09.2005 (Stand 01.02.2017)
+vom 13.09.2005 (Stand 01.02.2018)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -228,7 +228,7 @@ beschliesst:
 
 <sup>1</sup> Bewilligungsinhaberinnen und -inhaber haben aussergewöhnliche Todesfälle umgehend der Strafverfolgungsbehörde zu melden.
 
-<sup>2</sup> Sie sind berechtigt, der Strafverfolgungsbehörde Wahrnehmungen zu melden, die auf ein Verbrechen oder Vergehen gegen Leib und Leben, die öffentliche Gesundheit oder die sexuelle Integrität schliessen lassen.
+<sup>2</sup> Sie sind berechtigt, der Strafverfolgungsbehörde Wahrnehmungen zu melden, die auf ein begangenes oder bevorstehendes Verbrechen oder Vergehen gegen Leib und Leben, die öffentliche Gesundheit oder die sexuelle Integrität schliessen lassen.
 
 ##### § 28 Tarife <a id="art-28"></a>
 

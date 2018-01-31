@@ -3,7 +3,7 @@ canton: "LU"
 nr: "39"
 title: "Gesetz über die Videoüberwachung"
 link: "https://srl.lu.ch/app/de/texts_of_law/39"
-version_date: "2012-01-01"
+version_date: "2018-02-01"
 type: "Gesetz"
 adopted: "2011-06-20"
 in_force_since: "2012-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Gesetz über die Videoüberwachung
 
-vom 20.06.2011 (Stand 01.01.2012)
+vom 20.06.2011 (Stand 01.02.2018)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -42,9 +42,11 @@ beschliesst:
 
 - a. durch private Personen,
 - b. zur Beschattung von bestimmten tatverdächtigen Personen im Dienste der Strafverfolgung,
+- b<sup>bis</sup>. im Rahmen der Observation im Vorfeld von Strafverfahren gemäss § 15c des Gesetzes über die Luzerner Polizei vom 27. Januar 1998[^art_2-2],
 - c. bei denen keine Personen identifizierbar sind.
 
 [^art_2-1]: SRL Nr. [40](https://srl.lu.ch/data/40/de)
+[^art_2-2]: SRL Nr. [350](https://srl.lu.ch/data/350/de)
 
 ### § 3 Einsatz <a id="art-3"></a>
 
