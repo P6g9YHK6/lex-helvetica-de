@@ -3,7 +3,7 @@ canton: "ZH"
 nr: "101"
 title: "Verfassung des Kantons Zürich"
 link: "https://www.lexfind.ch/fe/de/tol/21736"
-version_date: "2013-05-01"
+version_date: "2018-02-01"
 type: "Verfassung"
 in_force_since: "2006-01-01"
 source_format: "pdf"
@@ -386,9 +386,7 @@ b. zusätzlich zur ganzen Vorlage auch über einzelne Bestimmungen abstimmen zu 
 
 <sup>2</sup> Findet keine Volksabstimmung statt, so gilt die vom Kantonsrat verabschiedete Hauptvorlage.
 
-##### Art. 35[^art_35-1] <a id="art-35"></a>
-
-[^art_35-1]: Aufgehoben durch Änderung vom 23. April 2012 (OS 68, 131; ABl 2011, 3157). In Kraft seit 1. Mai 2013. Vom Bund gewährleistet durch Bundesbeschluss vom 24. September 2014 (BBl 2014, 7859).
+##### Art. 35<sup>6</sup> <a id="art-356"></a>
 
 #### Konkurrierende Vorlagen
 
@@ -1118,6 +1116,8 @@ Kanton und Gemeinden sorgen für eine geordnete Besiedlung, die zweckmässige un
 
 <sup>2</sup> Der Kanton übt die Hoheit über die Staatsstrassen aus.
 
+<sup>2bis</sup> Der Kanton sorgt für ein leistungsfähiges Staatsstrassennetz für den motorisierten Privatverkehr. Eine Verminderung der Leistungsfähigkeit einzelner Abschnitte ist im umliegenden Strassennetz mindestens auszugleichen.<sup>7</sup>
+
 <sup>3</sup> Kanton und Gemeinden fördern den öffentlichen Personenverkehr im ganzen Kantonsgebiet.
 
 #### Wasser
@@ -1324,8 +1324,6 @@ b. die Grundsätze der Bemessung;
 
 c. den Kreis der abgabepflichtigen Personen.
 
-### Finanzausgleich
-
 #### Art. 127 <a id="art-127"></a>
 
 <sup>1</sup> Der Kanton stellt den Finanzausgleich sicher.
@@ -1374,9 +1372,7 @@ c. die christkatholische Kirchgemeinde.
 
 <sup>2</sup> Die evangelisch-reformierte Landeskirche, die römisch-katholische Körperschaft und die christkatholische Kirchgemeinde sind im Rahmen des kantonalen Rechts autonom. Sie regeln:
 
-a. das Stimm- und Wahlrecht in ihren eigenen Angelegenheiten nach rechtsstaatlichen und demokratischen Grundsätzen in einem Erlass, welcher dem obligatorischen Referendum untersteht;
-
-b. die Zuständigkeit für die Neubildung, den Zusammenschluss und die Auflösung von Kirchgemeinden.
+a. das Stimm- und Wahlrecht in ihren eigenen Angelegenheiten nach rechtsstaatlichen und demokratischen Grundsätzen in einem Erlass, welcher dem obligatorischen Referendum untersteht; b. die Zuständigkeit für die Neubildung, den Zusammenschluss und die Auflösung von Kirchgemeinden.
 
 <sup>3</sup> Das Gesetz regelt:
 
@@ -1442,13 +1438,11 @@ Bei einer teilweisen Änderung der Verfassung muss die Einheit der Materie gewah
 
 <sup>2</sup> Die Verfassung des eidgenössischen Standes Zürich vom 18. April 1869 ist aufgehoben.
 
-### Umsetzung der Verfassung
+### Umsetzung der Verfassung Weitergeltung bisheriger Rechtsakte
 
 #### Art. 136 <a id="art-136"></a>
 
 Die rechtsetzenden und die rechtsanwendenden Behörden setzen diese Verfassung ohne Verzug um.
-
-### Weitergeltung bisheriger Rechtsakte
 
 #### Art. 137 <a id="art-137"></a>
 
@@ -1525,3 +1519,7 @@ Die Zweckverbände regeln innert vier Jahren nach Inkrafttreten dieser Verfassun
 ### Übergangsbestimmung zur Änderung vom 23. April 2012 (OS 68, 131)
 
 Hat der Kantonsrat vor Inkraftsetzung dieser Verfassungsänderung eine Vorlage beschlossen, so gilt für das Referendum das bisherige Recht.
+
+<sup>6</sup> Aufgehoben durch Änderung vom 23. April 2012 (OS 68, 131; ABl 2011, 3157). In Kraft seit 1. Mai 2013. Vom Bund gewährleistet durch Bundesbeschluss vom 24. September 2014 (BBl 2014, 7859).
+
+<sup>7</sup> Eingefügt durch Änderung vom 13. März 2017 (OS 73, 5; ABl 2016-02-05). In Kraft seit 1. Februar 2018. Vom Bund gewährleistet durch Bundesbeschluss vom 17. September 2018 (BBl 2018, 6287).
