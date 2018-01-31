@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [501](501%20Gesetz%20%C3%BCber%20die%20Gymnasialbildung%20%28GymBG%29.md) | Gesetz über die Gymnasialbildung | GymBG | 2001-08-01 | 2016-08-01 ([LU 2016-13](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2051/pdf_file)) |
+| [501](501%20Gesetz%20%C3%BCber%20die%20Gymnasialbildung%20%28GymBG%29.md) | Gesetz über die Gymnasialbildung | GymBG | 2001-08-01 | 2018-02-01 ([LU 2018-004](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2239/pdf_file)) |
 | [502](502%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Gymnasialbildung%20%28GymBV%29.md) | Verordnung zum Gesetz über die Gymnasialbildung | GymBV | 2005-10-01 | 2017-08-01 ([LU 2017-072](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2184/pdf_file)) |
 | [503](503%20Verordnung%20%C3%BCber%20die%20Ben%C3%BCtzung%20kantonaler%20Schulanlagen%20durch%20Dritte.md) | Verordnung über die Benützung kantonaler Schulanlagen durch Dritte |  | 2004-01-01 | 2014-09-01 ([LU 2014-58](https://srl.lu.ch/api/de/change_documents/file_dictionaries/647/pdf_file)) |
 | [506](506%20Reglement%20f%C3%BCr%20die%20Maturit%C3%A4tspr%C3%BCfungen%20im%20Kanton%20Luzern.md) | Reglement für die Maturitätsprüfungen im Kanton Luzern |  | 2006-10-01 | 2017-08-01 ([LU 2017-052](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2164/pdf_file)) |
