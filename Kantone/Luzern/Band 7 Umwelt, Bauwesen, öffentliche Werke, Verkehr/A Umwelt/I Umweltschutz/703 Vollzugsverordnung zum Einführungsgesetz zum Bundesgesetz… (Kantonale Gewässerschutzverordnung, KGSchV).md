@@ -4,7 +4,7 @@ nr: "703"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 short: "Kantonale Gewässerschutzverordnung, KGSchV"
 link: "https://srl.lu.ch/app/de/texts_of_law/703"
-version_date: "2017-08-01"
+version_date: "2018-02-01"
 type: "Verordnung"
 adopted: "1997-09-23"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonale Gewässerschutzverordnung, KGSchV)
 
-vom 23.09.1997 (Stand 01.08.2017)
+vom 23.09.1997 (Stand 01.02.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -257,7 +257,7 @@ beschliesst:
 
 ### § 30 Reglement über die Siedlungsentwässerung <a id="art-30"></a>
 
-<sup>1</sup> Die Gemeinden haben ein Reglement über die Siedlungsentwässerung zu erlassen. Es bedarf der Genehmigung durch den Regierungsrat.
+<sup>1</sup> Die Gemeinden haben ein Reglement über die Siedlungsentwässerung zu erlassen.
 
 <sup>2</sup> Das Reglement über die Siedlungsentwässerung enthält mindestens
 
@@ -269,12 +269,12 @@ beschliesst:
 
 ### § 31 Projektgenehmigungen und Sanierungsverfügungen <a id="art-31"></a>
 
-<sup>1</sup> Die Dienststelle Umwelt und Energie genehmigt Projekte
+<sup>1</sup> Die Dienststelle Umwelt und Energie genehmigt Projekte für Abwasserreinigungsanlagen, Spezialbauwerke und Verbandsleitungen.
 
-- a. für Abwasserreinigungsanlagen, Spezialbauwerke und Verbandsleitungen,
-- b. für kommunale Anlagen und Leitungen sowie für private Abwasserleitungen; in diesen Fällen kann die Dienststelle die Genehmigungsbefugnis Gemeinden übertragen.
+- a. …
+- b. …
 
-<sup>2</sup> Die Gemeinde genehmigt Projekte für Hausanschlüsse.
+<sup>2</sup> Die Gemeinde genehmigt Projekte für kommunale Anlagen und Leitungen, für private Abwasserleitungen sowie für Hausanschlüsse.
 
 <sup>3</sup> Die Behörden, die nach den Absätzen 1 und 2 für die Projektgenehmigung zuständig sind, ordnen bei Bedarf die Sanierung der Anlagen an.
 

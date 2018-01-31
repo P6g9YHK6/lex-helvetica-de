@@ -3,7 +3,7 @@ canton: "LU"
 nr: "681"
 title: "Gebührentarif und Kostenverordnung für die Staatsverwaltung"
 link: "https://srl.lu.ch/app/de/texts_of_law/681"
-version_date: "2017-01-01"
+version_date: "2018-02-01"
 type: "Anderes"
 adopted: "1982-05-28"
 in_force_since: "2006-10-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Gebührentarif und Kostenverordnung für die Staatsverwaltung
 
-vom 28.05.1982 (Stand 01.01.2017)
+vom 28.05.1982 (Stand 01.02.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -59,6 +59,7 @@ beschliesst:
 - 4. Rechtskraftbescheinigungen: Fr. 35.–
 - 5. Vermittlung von Erbbetreffnissen aus dem Ausland – vom Wert: 1 %, mindestens Fr. 50.–, höchstens Fr. 2500.–
 - 6. Schriftliche Auskunftserteilung und Stellungnahmen mit erheblichem Aufwand, wenn der Anfrager ein wirtschaftliches Interesse an der Auskunft hat, nach Zeitaufwand, pro Stunde: Fr. 55.– bis Fr. 275.–
+- 6<sup>bis</sup>. Vorprüfung von kommunalen Reglementen und Statuten von öffentlich-rechtlichen Genossenschaften des kantonalen Rechts, nach Zeitaufwand, pro Stunde: Fr. 55.– bis Fr. 275.–
 - 7. Versenden eines Telefax, je Seite: Fr. 2.30. Dazu kommt die Telekommunikations-Übertragungsgebühr.
 
 ## 3 Staatsarchiv
