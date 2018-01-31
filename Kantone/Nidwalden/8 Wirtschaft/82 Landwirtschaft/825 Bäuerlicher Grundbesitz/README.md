@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [825.1](825.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20das%20b%C3%A4uerliche%20Bodenrecht%20%28EG%20BGBB%29.md) | Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht | EG BGBB | 2006-08-01 | 2013-03-11 |
+| [825.1](825.1%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20den%20b%C3%A4uerlichen%E2%80%A6%20%28B%C3%A4uerliches%20Grundbesitzgesetz%2C%20BGBG%29.md) | Einführungsgesetz zur Bundesgesetzgebung über den bäuerlichen Grundbesitz | Bäuerliches Grundbesitzgesetz, BGBG | 2006-08-01 | 2018-02-01 |
 | [825.11](825.11%20Vollzugsverordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20das%20b%C3%A4uerliche%20Bodenrecht.md) | Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht | Kantonale bäuerliche Bodenrechtsverordnung, kBäuBV | 2002-01-01 | 2011-01-01 |
