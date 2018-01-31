@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2017-08-01"
+version_date: "2018-02-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalverordnung, PVO)
 
-vom 24.09.2002 (Stand 01.08.2017)
+vom 24.09.2002 (Stand 01.02.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -698,9 +698,9 @@ beschliesst:
 
 <sup>2</sup> Zuständige Behörden für die Lehrpersonen und die Fachpersonen der schulischen Dienste der kantonalen Schulen sind:
 
-- a. die Vorsteherin oder der Vorsteher der Dienststelle für die Schulleitungen,
-- b. die Schulkommissionen für die Lehrpersonen und die Fachpersonen der schulischen Dienste der Kantonsschulen,
-- c. die Schulleitungen für die Lehrpersonen und die Fachpersonen der schulischen Dienste der heilpädagogischen Zentren, der Berufsfachschulen, der Fachmittelschulen, der Wirtschaftsmittelschulen, der höheren Fachschulen und der Fachhochschulen.
+- a. die Vorsteherin oder der Vorsteher der zuständigen Dienststelle für die Rektorinnen und Rektoren der Kantonsschulen, für die Schulleiterin oder den Schulleiter der Maturitätsschule für Erwachsene und für die Schulleitungen der weiteren kantonalen Schulen,
+- b. die Rektorinnen und Rektoren der Kantonsschulen für die weiteren Schulleitungsmitglieder,
+- c. die Schulleitungen für die Lehrpersonen und die Fachpersonen der schulischen Dienste.
 
 <sup>3</sup> Die zuständige Behörde kann die Zeichnungsbefugnis für personalrechtliche Entscheide nach den Vorschriften der Organisationsverordnung vom 22. August 1995[^art_66-1] intern regeln oder übertragen.
 
@@ -916,8 +916,8 @@ G 2002 342
 
 ## Anhänge
 
-- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 3)](https://srl.lu.ch/api/annex_document_dictionaries/1058)
-- [Anhang 2: Entlastungen an kantonalen Schulen (§ 80)](https://srl.lu.ch/api/annex_document_dictionaries/1059)
+- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 3)](https://srl.lu.ch/api/annex_document_dictionaries/1280)
+- [Anhang 2: Entlastungen an kantonalen Schulen (§ 80)](https://srl.lu.ch/api/annex_document_dictionaries/1281)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -992,3 +992,6 @@ G 2002 342
 | 14.02.2017 | 01.08.2017 | § 83 Abs. 1 | geändert | G 2017-037 |
 | 14.02.2017 | 01.08.2017 | § 83 Abs. 2 | geändert | G 2017-037 |
 | 04.04.2017 | 01.05.2017 | § 44 Abs. 6 | geändert | G 2017-053 |
+| 16.01.2018 | 01.02.2018 | § 66 Abs. 2, a. | geändert | G 2018-008 |
+| 16.01.2018 | 01.02.2018 | § 66 Abs. 2, b. | geändert | G 2018-008 |
+| 16.01.2018 | 01.02.2018 | § 66 Abs. 2, c. | geändert | G 2018-008 |
