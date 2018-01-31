@@ -4,7 +4,7 @@ nr: "502"
 title: "Verordnung zum Gesetz über die Gymnasialbildung"
 short: "GymBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/502"
-version_date: "2017-08-01"
+version_date: "2018-02-01"
 type: "Verordnung"
 adopted: "2001-06-19"
 in_force_since: "2005-10-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GymBV)
 
-vom 19.06.2001 (Stand 01.08.2017)
+vom 19.06.2001 (Stand 01.02.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -50,7 +50,7 @@ beschliesst:
 
 ### § 2 Ausbildungsgänge <a id="art-2"></a>
 
-<sup>1</sup> Langzeitgymnasium, Kurzzeitgymnasium und Maturitätsschule führen zur schweizerisch anerkannten Maturität.
+<sup>1</sup> Langzeitgymnasium, Kurzzeitgymnasium und Maturitätsschule für Erwachsene führen zur schweizerisch anerkannten Maturität.
 
 <sup>2</sup> Die Maturitätsprüfungen richten sich nach dem Reglement über die Maturitätsprüfungen im Kanton Luzern vom 15. April 2008[^art_2-1].
 
@@ -68,7 +68,7 @@ beschliesst:
 
 <sup>1</sup> Grundlagenfächer sind Deutsch, Französisch oder Italienisch, Englisch oder Latein oder Griechisch, Mathematik, Biologie, Physik, Chemie, Geschichte, Geografie, Philosophie, Bildnerisches Gestalten und/oder Musik.
 
-<sup>2</sup> Zusatzfächer sind Wirtschaft und Recht, Informatik, Turnen und Sport, Religionskunde und Ethik, Latein, Naturlehre, Tastaturschreiben, Technisches Gestalten, Hauswirtschaft, die Klassenstunde sowie weitere schulinterne Fächer, die im Rahmen der Wochenstundentafel genehmigt worden sind.
+<sup>2</sup> Zusatzfächer sind Wirtschaft und Recht, Informatik, Sport, Religionskunde und Ethik, Latein, Naturlehre, Tastaturschreiben, Technisches Gestalten, Hauswirtschaft, die Klassenstunde sowie weitere schulinterne Fächer, die im Rahmen der Wochenstundentafel genehmigt worden sind.
 
 ### § 5 Schwerpunkt- und Ergänzungsfächer <a id="art-5"></a>
 
@@ -138,9 +138,10 @@ beschliesst:
 
 <sup>1</sup> Die Schulkommission
 
-- a. überprüft die Umsetzung der kantonalen Strategie sowie des Konzeptes für die Qualitätssicherung und -entwicklung an der Schule,
+- a. überprüft die Umsetzung der Massnahmen aus der kantonalen Strategie, die Erreichung der Jahresziele der Schule und die Umsetzung der Massnahmen der Qualitätssicherung und -entwicklung an der Schule,
+- a<sup>bis</sup>. nimmt den jährlichen Bericht der Schulleitung zur Kenntnis,
 - b. sorgt im Rahmen der kantonalen Mittelschulpolitik zusammen mit der Schulleitung für die Verankerung der Schule in der Region,
-- c. arbeitet mit der Schulleitung zusammen und wird von ihr regelmässig über das Angebot, die Organisation und den Schulbetrieb informiert,
+- c. arbeitet mit der Schulleitung und der Dienststelle Gymnasialbildung zusammen und wird von ihnen regelmässig über das Angebot, die Organisation, den Schulbetrieb und übergeordnete Themen aus dem Bildungsbereich informiert,
 - d. pflegt den Kontakt zu den Lehrpersonen,
 - e. gibt sich ein Geschäftsreglement.
 
@@ -368,7 +369,7 @@ beschliesst:
 
 <sup>3</sup> Von den Bestimmungen über die Wirkung der Einzelnoten können Ausnahmen gemacht werden, wenn schwere gesundheitliche Störungen oder andere triftige Gründe ungenügende Leistungen in einzelnen Fächern milder beurteilen lassen.
 
-<sup>4</sup> Die Promotion kann Lernenden verweigert werden, wenn sie mehr als einen Sechstel der erteilten Unterrichtsstunden nicht besucht haben.
+<sup>4</sup> Die Promotion und die Zulassung zu den Abschlussprüfungen kann Lernenden verweigert werden, wenn sie nicht mindestens 85 Prozent des Präsenzunterrichts und 85 Prozent der Unterrichtstunden in den einzelnen Fächer besucht haben.
 
 ### § 34 Notendurchschnitt und Mangelpunkte <a id="art-34"></a>
 
