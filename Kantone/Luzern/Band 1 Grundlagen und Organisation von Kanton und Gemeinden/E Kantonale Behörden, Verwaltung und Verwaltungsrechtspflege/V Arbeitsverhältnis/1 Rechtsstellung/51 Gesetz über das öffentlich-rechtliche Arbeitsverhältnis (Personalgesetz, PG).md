@@ -4,7 +4,7 @@ nr: "51"
 title: "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis"
 short: "Personalgesetz, PG"
 link: "https://srl.lu.ch/app/de/texts_of_law/51"
-version_date: "2017-03-01"
+version_date: "2018-02-01"
 type: "Gesetz"
 adopted: "2001-06-26"
 in_force_since: "2003-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalgesetz, PG)
 
-vom 26.06.2001 (Stand 01.03.2017)
+vom 26.06.2001 (Stand 01.02.2018)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -659,7 +659,7 @@ Es gelten folgende Abweichungen:
 - a. der Regierungsrat für die durch Verordnung bezeichneten Angestellten, die Vorsteherin oder der Vorsteher der Dienststellen für die übrigen Angestellten,
 - b. das Kantonsgericht für seine Angestellten und für die Angestellten der dem Kantonsgericht unterstellten Gerichte und Organisationseinheiten; das Kantonsgericht legt durch Verordnung fest, welche personalrechtlichen Entscheide die ihm unterstellten Gerichte und Organisationseinheiten selber vornehmen,
 - c. die oberste Verwaltungsbehörde eines Gemeinwesens für ihre Angestellten und für die Angestellten ihrer öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften,
-- d. die Schulleitung für die Lehrpersonen, die Fachpersonen der schulischen Dienste und der Tagesstrukturen an den öffentlichen Schulen der Gemeinden; die Bildungskommission oder der Gemeinderat für die Schulleitung der öffentlichen Schulen der Gemeinden; die Schulkommissionen beziehungsweise andere vom Regierungsrat bezeichnete Organe für die Lehrpersonen der öffentlichen Schulen des Kantons.
+- d. die Schulleitung für die Lehrpersonen, die Fachpersonen der schulischen Dienste und der Tagesstrukturen an den öffentlichen Schulen der Gemeinden; die Bildungskommission oder der Gemeinderat für die Schulleitung der öffentlichen Schulen der Gemeinden; der Vorsteher oder die Vorsteherin der zuständigen Dienststelle beziehungsweise andere vom Regierungsrat bezeichnete Organe für die Lehrpersonen der öffentlichen Schulen des Kantons.
 
 #### § 67 Zuständige Behörde für die übrigen personalrechtlichen Entscheide <a id="art-67"></a>
 
