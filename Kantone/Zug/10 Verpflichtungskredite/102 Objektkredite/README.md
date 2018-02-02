@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [1021.001](1021.001%20Kantonsratsbeschluss%20betreffend%20Objektkredit%20f%C3%BCr%20die%20Instandsetzung%20und%20Erweiterung%E2%80%A6.md) | Kantonsratsbeschluss betreffend Objektkredit für die Instandsetzung und Erweiterung des Ausbildungszentrums Schönau auf dem GS 2257, Lorzenstrasse 4, Cham |  | 2018-01-20 | 2018-01-20 ([ZG 2018/003](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2564/pdf_file)) |
+| [1021.002](1021.002%20Kantonsratsbeschluss%20betreffend%20Freigabe%20eines%20Objektkredits%20f%C3%BCr%20das%20Projekt%20Ersatz%20und%20Erweiterung%E2%80%A6.md) | Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt Ersatz und Erweiterung der übergeordneten Kommunikation und Leittechnik für Betriebs- und Sicherheitsausrüstungen der Kantonsstrassen |  | 2018-02-03 | 2018-02-03 ([ZG 2018/004](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2566/pdf_file)) |
