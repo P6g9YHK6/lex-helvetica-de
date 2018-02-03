@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [172d](172d%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Umwandlung%20der%20Realkorporation%20Sigigen%20in%20eine%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Umwandlung der Realkorporation Sigigen in eine öffentlich-rechtliche Genossenschaft |  | 2016-12-18 | 2016-12-18 ([LU 2016-67](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2105/pdf_file)) |
 | [172e](172e%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Umwandlung%20der%20Realkorporation%20Oberebersol%20in%20eine%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Umwandlung der Realkorporation Oberebersol in eine öffentlich-rechtliche Genossenschaft |  | 2017-05-21 | 2017-05-21 ([LU 2017-057](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2169/pdf_file)) |
 | [172f](172f%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Umwandlung%20der%20Realkorporation%20Mettmenschongau%20in%20eine%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Umwandlung der Realkorporation Mettmenschongau in eine öffentlich-rechtliche Genossenschaft |  | 2018-02-04 | 2018-02-04 ([LU 2018-012](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2247/pdf_file)) |
+| [172g](172g%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Umwandlung%20der%2018er%20Realkorporation%20Wolhusen-Markt%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Umwandlung der 18er Realkorporation Wolhusen-Markt in eine öffentlich-rechtliche Genossenschaft |  | 2018-02-04 | 2018-02-04 ([LU 2018-013](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2248/pdf_file)) |
 | [177a](177a%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Korporationsgemeinden%20Wetzwil-Schlierbach.md) | Gesetz über die Vereinigung der Korporationsgemeinden Wetzwil/Schlierbach |  | 1971-02-10 | 2008-08-01 |
 | [178a](178a%20Gesetz%20%C3%BCber%20die%20Aufhebung%20der%20Realkorporationsgemeinde%20Langnau.md) | Gesetz über die Aufhebung der Realkorporationsgemeinde Langnau |  | 2005-04-01 | 2008-08-01 |
 | [178b](178b%20Gesetz%20%C3%BCber%20die%20Aufhebung%20der%20Realkorporationsgemeinde%20Ottenhusen.md) | Gesetz über die Aufhebung der Realkorporationsgemeinde Ottenhusen |  | 2005-04-01 | 2008-08-01 |
