@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [RiE 750.100](RiE%20750.100%20Ordnung%20betreffend%20Strassen-%20und%20Kanalisationsbeitr%C3%A4ge%20sowie%E2%80%A6%20%28Strassen-%20und%20Kanalisationsordnung%29.md) | Ordnung betreffend Strassen- und Kanalisationsbeiträge sowie Gebühren für die Ableitung von Abwasser | Strassen- und Kanalisationsordnung | 2009-01-01 | 2009-01-01 |
+| [RiE 750.100](RiE%20750.100%20Ordnung%20betreffend%20Strassen-%20und%20Kanalisationsbeitr%C3%A4ge%20sowie%E2%80%A6%20%28Strassen-%20und%20Kanalisationsordnung%29.md) | Ordnung betreffend Strassen- und Kanalisationsbeiträge sowie Gebühren für die Ableitung von Abwasser | Strassen- und Kanalisationsordnung | 2009-01-01 | 2018-02-08 ([BS 2017-125](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/487/pdf_file)) |
 | [RiE 750.110](RiE%20750.110%20Reglement%20betreffend%20Strassen-%20und%20Kanalisationsbeitr%C3%A4ge%20sowie%E2%80%A6%20%28Strassen-%20und%20Kanalisationsreglement%29.md) | Reglement betreffend Strassen- und Kanalisationsbeiträge sowie Gebühren für die Ableitung von Abwasser | Strassen- und Kanalisationsreglement | 2010-03-25 | 2016-03-10 ([BS 2016-028](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/170/pdf_file)) |
