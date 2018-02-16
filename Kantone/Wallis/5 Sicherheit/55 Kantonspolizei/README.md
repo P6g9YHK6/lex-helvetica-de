@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -11,7 +11,6 @@
 | [550.1](550.1%20Gesetz%20%C3%BCber%20die%20Kantonspolizei%20%28PolG%29.md) | Gesetz über die Kantonspolizei | PolG | 2005-01-01 | 2018-01-01 ([VS 2020-007](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/772/pdf_file)) |
 | [550.100](550.100%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Kantonspolizei%20%28PolV%29.md) | Verordnung zum Gesetz über die Kantonspolizei | PolV | 2006-01-01 | 2018-01-01 |
 | [550.101](550.101%20Verordnung%20%C3%BCber%20die%20Anwendung%20von%20Zwangsmitteln%20durch%20die%20Kantonspolizei%20%28kZAV%29.md) | Verordnung über die Anwendung von Zwangsmitteln durch die Kantonspolizei | kZAV | 2018-01-01 | 2018-01-01 |
-| [550.102](550.102%20Reglement%20%C3%BCber%20die%20Schaffung%20eines%20Fonds%20f%C3%BCr%20die%20Finanzierung%20vertraulicher%20Ermittlungsaufgaben%E2%80%A6%20%281998%29.md) | Reglement über die Schaffung eines Fonds für die Finanzierung vertraulicher Ermittlungsaufgaben der Polizei |  | 1998-09-18 | - |
 | [550.102](550.102%20Verordnung%20%C3%BCber%20Video-%20und%20Audio%C3%BCberwachungsmassnahmen%20durch%20die%20Kantonspolizei%20%28VidPolV%29.md) | Verordnung über Video- und Audioüberwachungsmassnahmen durch die Kantonspolizei | VidPolV | 2018-01-01 | 2018-01-01 |
 | [550.103](550.103%20Reglement%20%C3%BCber%20die%20Schaffung%20eines%20Fonds%20f%C3%BCr%20die%20Finanzierung%20vertraulicher%20Ermittlungsaufgaben%E2%80%A6.md) | Reglement über die Schaffung eines Fonds für die Finanzierung vertraulicher Ermittlungsaufgaben der Polizei |  | 1998-09-18 | 1998-09-18 |
 | [550.110](550.110%20Verordnung%20%C3%BCber%20Besoldung%2C%20Auslagen%20und%20Spesen%20der%20Mitglieder%20des%20Korps%20der%20Kantonspolizei%20%28BesPolV%29.md) | Verordnung über Besoldung, Auslagen und Spesen der Mitglieder des Korps der Kantonspolizei | BesPolV | 2005-07-01 | 2018-01-01 |
