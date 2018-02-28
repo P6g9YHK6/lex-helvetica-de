@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [784.10](784.10%20Fernmeldegesetz%20%28FMG%29.md) | Fernmeldegesetz vom 30. April 1997 (FMG) | FMG | 1997-10-20 | 2018-01-01 ([AS 2017 5607](https://fedlex.data.admin.ch/eli/oc/2017/605)) |
+| [784.10](784.10%20Fernmeldegesetz%20%28FMG%29.md) | Fernmeldegesetz vom 30. April 1997 (FMG) | FMG | 1997-10-20 | 2018-03-01 ([AS 2018 117](https://fedlex.data.admin.ch/eli/oc/2018/31)) |
 | [784.101.1](784.101.1%20Verordnung%20%C3%BCber%20Fernmeldedienste%20%28FDV%29%20%281997%29.md) | Verordnung vom 6. Oktober 1997 über Fernmeldedienste (FDV) | FDV | 1998-01-01 | 2002-01-01 ([AS 2001 3111](https://fedlex.data.admin.ch/eli/oc/2001/468)) |
 | [784.101.1](784.101.1%20Verordnung%20%C3%BCber%20Fernmeldedienste%20%28FDV%29%20%282001%29.md) | Verordnung vom 31. Oktober 2001 über Fernmeldedienste (FDV) | FDV | 2001-11-15 | 2008-01-01 ([AS 2006 3939](https://fedlex.data.admin.ch/eli/oc/2006/592)) |
 | [784.101.1](784.101.1%20Verordnung%20%C3%BCber%20Fernmeldedienste%20%28FDV%29.md) | Verordnung vom 9. März 2007 über Fernmeldedienste (FDV) | FDV | 2007-04-01 | 2018-01-01 ([AS 2017 13](https://fedlex.data.admin.ch/eli/oc/2017/4)) |
