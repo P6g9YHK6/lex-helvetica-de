@@ -4,7 +4,7 @@ nr: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 short: "CRG"
 link: "https://www.lexfind.ch/fe/de/tol/22892"
-version_date: "2017-04-01"
+version_date: "2018-03-01"
 type: "Gesetz"
 in_force_since: "2001-07-01"
 source_format: "pdf"
@@ -525,9 +525,7 @@ a. sie zur Erfüllung von gesetzlich vorgeschriebenen Verwaltungsaufgaben zwinge
 
 b. sie zur Erhaltung und zeitgemässen Ausstattung der vorhandenen Bausubstanz nötig ist,
 
-c.<sup>15</sup> sie für Mietverträge erforderlich ist, die zwecks Erfüllung staatlicher Aufgaben abgeschlossen werden; vorbehalten bleiben Finanzierungsleasinggeschäfte,
-
-d. sie die Planungs- und Projektierungskosten zur Vorbereitung eines Vorhabens betrifft.
+c.<sup>15</sup> sie für Mietverträge erforderlich ist, die zwecks Erfüllung staatlicher Aufgaben abgeschlossen werden; vorbehalten bleiben Finanzierungsleasinggeschäfte, d.<sup>25</sup> sie die Planungs- und Projektierungskosten zur Vorbereitung eines Vorhabens sowie bei Hochbauvorhaben Kosten für die vorgezogene Ausführungsplanung bis 3 Millionen Franken betrifft.
 
 [^art_37-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
@@ -953,3 +951,5 @@ Entscheidet der Kantonsrat über ein Gesuch vor dem Inkrafttreten der Änderung 
 <sup>23</sup> Fassung gemäss Kantonsratsgesetz vom 12. September 2016 (OS 72, 95; ABl 2016-01-22). In Kraft seit 1. April 2017.
 
 <sup>24</sup> Aufgehoben durch Kantonsratsgesetz vom 12. September 2016 (OS 72, 95; ABl 2016-01-22). In Kraft seit 1. April 2017.
+
+<sup>25</sup> Fassung gemäss G vom 4. September 2017 (OS 73, 73; ABl 2016-06-24). In Kraft seit 1. März 2018.
