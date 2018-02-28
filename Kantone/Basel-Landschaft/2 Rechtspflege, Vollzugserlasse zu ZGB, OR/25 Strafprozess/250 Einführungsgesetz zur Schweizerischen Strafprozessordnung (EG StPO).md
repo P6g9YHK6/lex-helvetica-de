@@ -4,7 +4,7 @@ nr: "250"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 short: "EG StPO"
 link: "https://bl.clex.ch/app/de/texts_of_law/250"
-version_date: "2018-01-01"
+version_date: "2018-03-01"
 type: "Gesetz"
 adopted: "2009-03-12"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EG StPO)
 
-Vom 12.03.2009 (Stand 01.01.2018)
+Vom 12.03.2009 (Stand 01.03.2018)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -57,13 +57,33 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>1</sup> Der Regierungsrat übt die Aufsicht unter Beizug einer Fachkommission aus.
 
-<sup>2</sup> Die Fachkommission besteht aus 3 Mitgliedern. Mindestens 2 Mitglieder sind Präsidentinnen oder Präsidenten eines basellandschaftlichen Gerichts. In die Fachkommission ist wählbar, wer über die erforderlichen Fachkenntnisse und Praxiserfahrung in der Strafrechtspflege (namentlich in den Bereichen Strafuntersuchung und Anklageerhebung) verfügt.
+<sup>2</sup> Die Fachkommission besteht aus 3 Mitgliedern und 1 Aktuarin oder 1 Aktuar. Mindestens 1 Mitglied ist Präsidentin oder Präsident eines basellandschaftlichen Gerichts. Die Mitglieder müssen ausgewiesene Fachleute im Bereich Strafprozessrecht und Strafrecht sein. Die Fachkommission bestimmt das Aktuariat.
 
-<sup>3</sup> Der Landrat wählt die Mitglieder der Fachkommission. Das Kantonsgericht hat ein Vorschlagsrecht für die gerichtlichen Mitglieder der Fachkommission. Nicht wählbar sind Mitglieder der basellandschaftlichen Strafverfolgungsbehörden sowie praktizierende Anwältinnen und Anwälte.
+<sup>3</sup> Der Landrat wählt die Mitglieder der Fachkommission. Das Kantonsgericht hat ein Vorschlagsrecht für das gerichtliche Mitglied der Fachkommission. Nicht wählbar sind Mitglieder der basellandschaftlichen Strafverfolgungsbehörden sowie Parteivertreter, die vor den Strafbehörden des Kantons Basel-Landschaft auftreten oder basellandschaftliche Fälle vor dem Bundesgericht vertreten.
 
 <sup>4</sup> Die Fachkommission führt im Auftrag des Regierungsrats oder von sich aus Inspektionen durch. Die Mitglieder der Fachkommission können bei der Staatsanwaltschaft Auskünfte verlangen und Einsicht in die Akten nehmen. Sie unterstehen dem Amtsgeheimnis.
 
-<sup>5</sup> Die Fachkommission berichtet dem Regierungsrat und der Justiz- und Sicherheitskommission zuhanden des Landrats über die Ergebnisse ihrer Tätigkeit und stellt eventuelle Anträge für Massnahmen an den Regierungsrat. Der Regierungsrat berichtet der Fachkommission und der Justiz- und Sicherheitskommission über die Umsetzung der Massnahmen.
+<sup>5</sup> …
+
+### § 5a Inspektionsbericht der Fachkommission <a id="art-5a"></a>
+
+<sup>1</sup> Die Fachkommission erstattet dem Regierungsrat gestützt auf die Inspektion, in deren Rahmen die Staatsanwaltschaft anzuhören ist, einen Inspektionsbericht und kann ihm Anträge für Massnahmen stellen.
+
+### § 5b Entscheid durch den Regierungsrat <a id="art-5b"></a>
+
+<sup>1</sup> Der Regierungsrat beschliesst gestützt auf den Inspektionsbericht über die Anträge der Fachkommission.
+
+<sup>2</sup> Er leitet seine Beschlüsse zusammen mit dem Inspektionsbericht der Fachkommission an die Justiz- und Sicherheitskommission weiter.
+
+<sup>3</sup> Die Beschlüsse des Regierungsrats und der Inspektionsbericht der Fachkommission sind ab dem Zeitpunkt der Beschlussfassung durch den Regierungsrat zu veröffentlichen. Der Inspektionsbericht ist in jedem Fall spätestens nach Ablauf von 3 Monaten seit seiner Einreichung beim Regierungsrat durch diesen zu veröffentlichen.
+
+### § 5c Stellungnahme der Justiz- und Sicherheitskommission <a id="art-5c"></a>
+
+<sup>1</sup> Die Justiz- und Sicherheitskommission nimmt zuhanden des Landrats Stellung zum Bericht der Fachkommission und zu den Beschlüssen des Regierungsrats.
+
+### § 5d Bericht über die Umsetzung <a id="art-5d"></a>
+
+<sup>1</sup> Der Regierungsrat berichtet der Fachkommission und der Justiz- und Sicherheitskommission über die Umsetzung der beschlossenen Massnahmen.
 
 ### § 6 Gebühren <a id="art-6"></a>
 
@@ -121,6 +141,10 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 <sup>1</sup> Die Untersuchungsbeauftragten sind befugt, unter der Leitung oder im Auftrag der Staatsanwältinnen und Staatsanwälte Untersuchungshandlungen vorzunehmen.
 
 <sup>2</sup> Untersuchungsbeauftragte haben im Pikettdienst ausserhalb der Bürozeiten (Arbeitstage 8-12 Uhr und 13.30-18 Uhr) die Kompetenz, Zwangsmassnahmen anzuordnen beziehungsweise dem Zwangsmassnahmengericht Haft zu beantragen und die Pikettfälle vor diesem zu vertreten.
+
+### § 12a Strafbefehle durch Untersuchungsbeauftragte <a id="art-12a"></a>
+
+<sup>1</sup> Die Erste Staatsanwältin oder der Erste Staatsanwalt kann Untersuchungsbeauftragte, welche die Voraussetzungen von § 11 erfüllen, ermächtigen, Strafbefehle in Übertretungsstrafsachen zu erlassen.
 
 ### § 13 Dienstordnung <a id="art-13"></a>
 
@@ -501,8 +525,8 @@ Fundstelle: GS 37.0085
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3433)
-- [Anhang 2: Alte StPO](https://bl.clex.ch/api/annex_document_dictionaries/3434)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4016)
+- [Anhang 2: Alte StPO](https://bl.clex.ch/api/annex_document_dictionaries/4017)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -522,3 +546,12 @@ Fundstelle: GS 37.0085
 | 16.01.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.045 |
 | 28.09.2017 | 01.01.2018 | § 29 Abs. 6 | eingefügt | GS 2017.072 |
 | 28.09.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.072 |
+| 02.11.2017 | 01.03.2018 | § 5 Abs. 2 | geändert | GS 2018.006 |
+| 02.11.2017 | 01.03.2018 | § 5 Abs. 3 | geändert | GS 2018.006 |
+| 02.11.2017 | 01.03.2018 | § 5 Abs. 5 | aufgehoben | GS 2018.006 |
+| 02.11.2017 | 01.03.2018 | § 5a | eingefügt | GS 2018.006 |
+| 02.11.2017 | 01.03.2018 | § 5b | eingefügt | GS 2018.006 |
+| 02.11.2017 | 01.03.2018 | § 5c | eingefügt | GS 2018.006 |
+| 02.11.2017 | 01.03.2018 | § 5d | eingefügt | GS 2018.006 |
+| 02.11.2017 | 01.03.2018 | § 12a | eingefügt | GS 2018.006 |
+| 02.11.2017 | 01.03.2018 | Anhang 1 | Inhalt geändert | GS 2018.006 |
