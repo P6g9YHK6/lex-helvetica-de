@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 286](https://img.shields.io/badge/Erlasse-286-A3261F)
+![Erlasse: 287](https://img.shields.io/badge/Erlasse-287-A3261F)
 
 ## Bereiche
 
@@ -13,4 +13,4 @@
 | [72](72%20%C3%96ffentliche%20Werke/) | Öffentliche Werke | <details><summary>25 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20%C3%96ffentliche%20Werke/721%20Wasserbau%20und%20Wasserwirtschaft/">721</a> Wasserbau und Wasserwirtschaft (13)<br>📂 <a href="72%20%C3%96ffentliche%20Werke/725%20Verkehrswege/">725</a> Verkehrswege (12)</details> |
 | [73](73%20Energie/) | Energie | <details><summary>45 Erlasse, Inhalt anzeigen</summary>📂 <a href="73%20Energie/730%20Energie%20im%20Allgemeinen/">730</a> Energie im Allgemeinen (8)<br>📂 <a href="73%20Energie/732%20Kernenergie/">732</a> Kernenergie (21)<br>📂 <a href="73%20Energie/734%20Elektrische%20Anlagen/">734</a> Elektrische Anlagen (16)</details> |
 | [74](74%20Verkehr/) | Verkehr | <details><summary>173 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20Verkehr/740%20Kombinierter%20Verkehr/">740</a> Kombinierter Verkehr (1)<br>📂 <a href="74%20Verkehr/741%20Strassenverkehr/">741</a> Strassenverkehr (38)<br>📂 <a href="74%20Verkehr/742%20Eisenbahnen/">742</a> Eisenbahnen (38)<br>📂 <a href="74%20Verkehr/743%20Seilbahnen/">743</a> Seilbahnen (7)<br>📂 <a href="74%20Verkehr/744%20Automobilunternehmen%20und%20Trolleybusunternehmen/">744</a> Automobilunternehmen und Trolleybusunternehmen (4)<br>📂 <a href="74%20Verkehr/745%20Personenbef%C3%B6rderung/">745</a> Personenbeförderung (6)<br>📂 <a href="74%20Verkehr/746%20Rohrleitungsanlagen/">746</a> Rohrleitungsanlagen (3)<br>📂 <a href="74%20Verkehr/747%20Schifffahrt/">747</a> Schifffahrt (36)<br>📂 <a href="74%20Verkehr/748%20Luftfahrt/">748</a> Luftfahrt (40)</details> |
-| [78](78%20Post-%20und%20Fernmeldeverkehr/) | Post- und Fernmeldeverkehr | <details><summary>29 Erlasse, Inhalt anzeigen</summary>📂 <a href="78%20Post-%20und%20Fernmeldeverkehr/780%20%C3%9Cberwachung/">780</a> Überwachung (5)<br>📂 <a href="78%20Post-%20und%20Fernmeldeverkehr/783%20Post/">783</a> Post (6)<br>📂 <a href="78%20Post-%20und%20Fernmeldeverkehr/784%20Fernmeldeverkehr/">784</a> Fernmeldeverkehr (18)</details> |
+| [78](78%20Post-%20und%20Fernmeldeverkehr/) | Post- und Fernmeldeverkehr | <details><summary>30 Erlasse, Inhalt anzeigen</summary>📂 <a href="78%20Post-%20und%20Fernmeldeverkehr/780%20%C3%9Cberwachung/">780</a> Überwachung (6)<br>📂 <a href="78%20Post-%20und%20Fernmeldeverkehr/783%20Post/">783</a> Post (6)<br>📂 <a href="78%20Post-%20und%20Fernmeldeverkehr/784%20Fernmeldeverkehr/">784</a> Fernmeldeverkehr (18)</details> |
