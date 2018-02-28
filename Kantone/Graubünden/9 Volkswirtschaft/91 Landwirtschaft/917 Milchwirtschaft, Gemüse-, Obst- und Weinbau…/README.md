@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [917.200](917.200%20Reglement%20%C3%BCber%20die%20kantonale%20Alpk%C3%A4sepr%C3%A4mierung.md) | Reglement über die kantonale Alpkäseprämierung |  | 2003-08-01 | 2003-08-01 |
-| [917.400](917.400%20Ausf%C3%BChrungsbestimmungen%20zur%20Verordnung%20%C3%BCber%20den%20Rebbau%20und%20die%20Einfuhr%20von%20Wein%20%28Weinverordnung%29.md) | Ausführungsbestimmungen zur Verordnung über den Rebbau und die Einfuhr von Wein | Weinverordnung | 2004-10-01 | 2011-08-01 ([GR 2011-034](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2449/pdf_file)) |
+| [917.200](917.200%20Reglement%20%C3%BCber%20die%20kantonale%20Alpk%C3%A4sepr%C3%A4mierung.md) | Reglement über die kantonale Alpkäseprämierung |  | 2003-08-01 | 2018-03-01 ([GR 2018-004](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3421/pdf_file)) |
+| [917.400](917.400%20Ausf%C3%BChrungsbestimmungen%20zur%20Verordnung%20%C3%BCber%20den%20Rebbau%20und%20die%20Einfuhr%E2%80%A6%20%28kantonale%20Weinverordnung%29.md) | Ausführungsbestimmungen zur Verordnung über den Rebbau und die Einfuhr von Wein | kantonale Weinverordnung | 2004-10-01 | 2018-03-01 ([GR 2018-004](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3421/pdf_file)) |
