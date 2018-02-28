@@ -3,8 +3,8 @@ sr: "121"
 title: "Bundesgesetz vom 25. September 2015 über den Nachrichtendienst (Nachrichtendienstgesetz, NDG) "
 short: "NDG"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/494"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20170901/de"
-version_date: "2017-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20180301/de"
+version_date: "2018-03-01"
 type: "Bundesgesetz"
 adopted: "2015-09-25"
 in_force_since: "2017-09-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (Nachrichtendienstgesetz, NDG)
 
-vom 25. September 2015*(Stand am 1. September 2017)*
+vom 25. September 2015*(Stand am 1. März 2018)*
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -348,9 +348,10 @@ Bei Auskünften nach Artikel 19 oder 20 bleibt das gesetzlich geschützte Berufs
 - a. von einer natürlichen oder juristischen Person, die gewerbsmässig Transporte durchführt oder Transportmittel zur Verfügung stellt oder vermittelt: Auskunft über eine von ihr erbrachte Leistung;
 - b. von privaten Betreiberinnen und Betreibern von Sicherheitsinfrastrukturen, insbesondere von Bildübertragungs- und Bildaufzeichnungsgeräten: die Herausgabe von Aufzeichnungen, einschliesslich Aufzeichnungen von Vorgängen auf öffentlichem Grund.
 
-<sup>2</sup> Der NDB kann ferner Auskünfte nach Artikel 14 des Bundesgesetzes vom 6. Oktober 2000[^art_25besondere-1] betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF) einholen.
+<sup>2</sup> Der NDB kann ferner Auskünfte nach Artikel 15 des Bundesgesetzes vom 18. März 2016[^art_25besondere-1] betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF) einholen.[^art_25besondere-2]
 
 [^art_25besondere-1]: SR 780.1
+[^art_25besondere-2]: Fassung gemäss Art. 46 Ziff. 2 des BG vom 18. März 2016 betreffend die Überwachung des Post- und Fernmeldeverkehrs, in Kraft seit 1. März 2018 (AS 2018 117; BBl 2013 2683).
 
 ### 4. Abschnitt: Genehmigungspflichtige Beschaffungsmassnahmen
 
@@ -358,7 +359,8 @@ Bei Auskünften nach Artikel 19 oder 20 bleibt das gesetzlich geschützte Berufs
 
 <sup>1</sup> Die folgenden Beschaffungsmassnahmen sind genehmigungspflichtig:
 
-- a. Überwachungen des Post- und Fernmeldeverkehrs nach dem BÜPF[^art_26arten-1];
+- a. [^art_26arten-1] Überwachungen des Postverkehrs und des Fernmeldeverkehrs und Verlangen von Randdaten des Postverkehrs und des Fernmeldeverkehrs gemäss BÜPF[^art_26arten-2];
+- abis. [^art_26arten-3] der Einsatz von besonderen technischen Geräten zur Überwachung des Fernmeldeverkehrs, um Übermittlungen zu erfassen oder eine Person oder Sache zu identifizieren oder deren Standort zu ermitteln, wenn Überwachungen nach Buchstabe a erfolglos geblieben sind, aussichtslos wären oder unverhältnismässig erschwert würden und die fernmelderechtlichen Bewilligungen für die besonderen technischen Geräte vorliegen;
 - b. der Einsatz von Ortungsgeräten zur Feststellung des Standorts und der Bewegungen von Personen oder Sachen;
 - c. der Einsatz von Überwachungsgeräten, um das nicht öffentlich gesprochene Wort abzuhören oder aufzuzeichnen oder um Vorgänge an nicht öffentlichen oder nicht allgemein zugänglichen Orten zu beobachten oder aufzuzeichnen;
 - d. das Eindringen in Computersysteme und Computernetzwerke, um:
@@ -368,7 +370,9 @@ Bei Auskünften nach Artikel 19 oder 20 bleibt das gesetzlich geschützte Berufs
 
 <sup>2</sup> Die Massnahmen werden verdeckt durchgeführt; die betroffene Person wird darüber nicht in Kenntnis gesetzt.
 
-[^art_26arten-1]: SR 780.1
+[^art_26arten-1]: Fassung gemäss Art. 46 Ziff. 2 des BG vom 18. März 2016 betreffend die Überwachung des Post- und Fernmeldeverkehrs, in Kraft seit 1. März 2018 (AS 2018 117; BBl 2013 2683).
+[^art_26arten-2]: SR 780.1
+[^art_26arten-3]: Eingefügt durch Art. 46 Ziff. 2 des BG vom 18. März 2016 betreffend die Überwachung des Post- und Fernmeldeverkehrs, in Kraft seit 1. März 2018 (AS 2018 117; BBl 2013 2683).
 
 #### Art. 27 Grundsatz <a id="art-27"></a>
 
