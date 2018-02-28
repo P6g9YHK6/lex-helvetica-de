@@ -3,7 +3,7 @@ canton: "LU"
 nr: "187"
 title: "Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden)"
 link: "https://srl.lu.ch/app/de/texts_of_law/187"
-version_date: "2014-07-01"
+version_date: "2018-03-01"
 type: "Gesetz"
 adopted: "1964-12-21"
 in_force_since: "2005-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden)
 
-vom 21.12.1964 (Stand 01.07.2014)
+vom 21.12.1964 (Stand 01.03.2018)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -24,7 +24,9 @@ beschliesst:
 
 ## 1 Gemeinsame Bestimmungen
 
-### § 1 Landeskirche <a id="art-1"></a>
+### 1.1 Organisation
+
+#### § 1 Landeskirche <a id="art-1"></a>
 
 <sup>1</sup> Die stimmberechtigten Angehörigen einer Konfession können eine kantonale Kirchenverfassung (Synodalverfassung) beschliessen, die der Genehmigung durch den Kantonsrat[^art_1-1] bedarf.
 
@@ -40,7 +42,7 @@ beschliesst:
 [^art_1-2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 1 und 7 die Bezeichnung «Staatsverfassung» durch «Kantonsverfassung» ersetzt.
 [^art_1-3]: SRL Nr. [150](https://srl.lu.ch/data/150/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-### § 2 Organisation <a id="art-2"></a>
+#### § 2 Organisation <a id="art-2"></a>
 
 <sup>1</sup> Die Kirchenverfassung muss folgende Organisation vorsehen:
 
@@ -50,7 +52,7 @@ beschliesst:
 
 <sup>2</sup> Die Kirchenverfassung kann für diese Behörden auch andere Bezeichnungen wählen.
 
-### § 3 Kirchgemeinden <a id="art-3"></a>
+#### § 3 Kirchgemeinden <a id="art-3"></a>
 
 <sup>1</sup> Die Organisation der Kirchgemeinden ist sinngemäss nach den Bestimmungen des Gemeindegesetzes zu gestalten für:
 
@@ -63,7 +65,7 @@ beschliesst:
 
 <sup>3</sup> Die Kirchenverfassung kann die Kirchgemeinden verpflichten, an die Landeskirche zur Deckung ihres Finanzbedarfs Beiträge zu leisten.
 
-### § 4 Synode <a id="art-4"></a>
+#### § 4 Synode <a id="art-4"></a>
 
 <sup>1</sup> Die Synode ist die oberste kantonale Behörde im Rahmen der Kirchenverfassung.
 
@@ -89,7 +91,7 @@ beschliesst:
 
 <sup>6</sup> Die Kirchenverfassung kann weitere Beschlüsse dem Referendum unterstellen.
 
-### § 5 Synodalrat <a id="art-5"></a>
+#### § 5 Synodalrat <a id="art-5"></a>
 
 <sup>1</sup> Der Synodalrat ist die kantonale verwaltende und vollziehende Behörde im Rahmen der Kirchenverfassung.
 
@@ -103,33 +105,80 @@ beschliesst:
 
 <sup>4</sup> Die Kirchenverfassung kann für die Beurteilung von Verwaltungsstreitsachen der Landeskirche und der Kirchgemeinden eine besondere Behörde vorsehen.
 
-### § 6 Weitere Befugnisse der Synode und des Synodalrates <a id="art-6"></a>
+#### § 6 Weitere Befugnisse der Synode und des Synodalrates <a id="art-6"></a>
 
 <sup>1</sup> Die Kirchenverfassung kann der Synode und dem Synodalrat weitere Befugnisse übertragen. Vorbehalten bleiben die Rechte der Stimmberechtigten.
 
-### § 7 Wahlen und Abstimmungen <a id="art-7"></a>
+#### § 7 Wahlen und Abstimmungen <a id="art-7"></a>
 
 <sup>1</sup> Für die Wahlen und Abstimmungen, die Wählbarkeit und die Amtsdauer gelten sinngemäss die Vorschriften der Kantonsverfassung und der Gesetze, sofern die Kirchenverfassung hierüber keine besonderen Bestimmungen enthält.
 
 <sup>2</sup> Die Kirchenverfassung kann für die Wahl der Behörden der Landeskirche und der Kirchgemeinden stille Wahlen vorsehen.
 
-### § 8 Initiativrecht <a id="art-8"></a>
+#### § 8 Initiativrecht <a id="art-8"></a>
 
 <sup>1</sup> Ein Zehntel der stimmberechtigten Konfessionsangehörigen kann jederzeit bei der Synode die Abänderung oder die Aufhebung der Kirchenverfassung oder den Erlass, die Abänderung oder die Aufhebung von Rechtssätzen nach § 4 Abs. 3 Ziff. 4 verlangen. Die Kirchenverfassung kann das Initiativrecht auf weitere Gegenstände ausdehnen.
 
 <sup>2</sup> Die Kirchenverfassung hat zu gewährleisten, dass gültige Initiativen innert angemessener Frist unter Vorbehalt des obligatorischen oder fakultativen Referendums durch die Synode verwirklicht oder durch Volksabstimmung erledigt werden.
 
-### § 9 Behörden und Angestellte <a id="art-9"></a>
+#### § 9 Behörden und Angestellte <a id="art-9"></a>
 
 <sup>1</sup> Für die Behördenmitglieder und Angestellten der Landeskirchen und ihrer Kirchgemeinden, mit Ausnahme der Mitglieder der Synode, gelten sinngemäss die Vorschriften des Personalgesetzes.
 
 <sup>2</sup> Die Kirchenverfassung kann bestimmte Funktionäre der Kirchgemeinden ausschliesslich der Disziplinarbefugnis unterstellen, die dem Synodalrat über die landeskirchlichen Angestellten zusteht.
 
-### § 9<sup>bis</sup> Aufsicht über kirchliche Stiftungen <a id="art-9bis"></a>
+#### § 9<sup>bis</sup> Aufsicht über kirchliche Stiftungen <a id="art-9bis"></a>
 
 <sup>1</sup> Die Aufsicht der Kirchgemeinden über kirchliche Stiftungen, die nach ihrer Zweckbestimmung durch ihre finanziellen Leistungen den Gemeindehaushalt entlasten oder belasten, ist durch die Kirchenverfassung sinngemäss nach den Bestimmungen des Gemeindegesetzes zu ordnen.
 
 <sup>2</sup> Durch die Kirchenverfassung können andere kirchliche Stiftungen sowie die Verwaltung andern Kirchengutes der eigenen Konfession der Aufsicht der Landeskirche oder der Kirchgemeinden unterstellt werden.
+
+### 1.2 Kirchensteuer juristischer Personen
+
+#### § 9<sup>ter</sup> Geltungsbereich <a id="art-9ter"></a>
+
+<sup>1</sup> Die Bestimmungen dieses Abschnittes gelten für alle als Körperschaften des öffentlichen Rechts anerkannten Religionsgemeinschaften.
+
+#### § 9<sup>quater</sup> Verwendungszweck <a id="art-9quater"></a>
+
+<sup>1</sup> Die Erträge der Kirchensteuer juristischer Personen sind für soziale und kulturelle Tätigkeiten einzusetzen. Sie dürfen nicht für Kultuszwecke verwendet werden. Im Übrigen entscheiden die als Körperschaften des öffentlichen Rechts anerkannten Religionsgemeinschaften selbständig über die Verwendung der Steuererträge.
+
+#### § 9<sup>quinquies</sup> Soziale Tätigkeiten <a id="art-9quinquies"></a>
+
+<sup>1</sup> Soziale Tätigkeiten im Sinn von § 9<sup>quater</sup> sind namentlich
+
+- a. Generationenarbeit: Seniorenarbeit, Unterstützung junger Familien, Ehe- und Partnerschaftsberatung;
+- b. offene Jugendarbeit;
+- c. Unterstützung des sozialen Lebens, kirchliche Sozialberatung;
+- d. Integrationsarbeit;
+- e. Initiierung von sozialen Projekten (z.B. zur Förderung der Freiwilligenarbeit, der Flüchtlingsbetreuung oder der Sterbebegleitung);
+- f. Begleitung von Menschen in schwierigen Lebenssituationen, Sozialarbeit und Einzelfallhilfe;
+- g. weltweite Katastrophenhilfe, Entwicklungszusammenarbeit;
+- h. Zusammenarbeit mit sozialen Institutionen;
+- i. Unterstützung von sozialen Institutionen.
+
+#### § 9<sup>sexies</sup> Kulturelle Tätigkeiten <a id="art-9sexies"></a>
+
+<sup>1</sup> Kulturelle Tätigkeiten im Sinn von § 9<sup>quater</sup> sind namentlich
+
+- a. Unterhalt von Kulturgütern, Denkmalschutz;
+- b. Unterhalt von wertvollen Instrumenten, wie Orgeln;
+- c. Archivierung von Akten der Kirchgemeinden sowie von Bau-, Kulturgüter- und Pfarreiakten;
+- d. Leistungen an kulturell tätige Organisationen;
+- e. kulturelle Veranstaltungen, wie Konzerte;
+- f. Unterstützung des kulturellen Lebens, Beiträge ans Dorf- und Stadtleben, Quartierarbeit.
+
+#### § 9<sup>septies</sup> Statistische Daten <a id="art-9septies"></a>
+
+<sup>1</sup> Die als Körperschaften des öffentlichen Rechts anerkannten Religionsgemeinschaften beziehen die statistischen Daten über ihren Anteil an den Kirchensteuern juristischer Personen von der für die Steuern zuständigen Dienststelle des Kantons.
+
+#### § 9<sup>octies</sup> Konsolidierte Betrachtungsweise <a id="art-9octies"></a>
+
+<sup>1</sup> Die Zweckbindung der Kirchensteuern juristischer Personen für soziale und kulturelle Zwecke ist von den als Körperschaften des öffentlichen Rechts anerkannten Religionsgemeinschaften über den ganzen Kanton betrachtet einzuhalten.
+
+#### § 9<sup>nonies</sup> Berichterstattung <a id="art-9nonies"></a>
+
+<sup>1</sup> Die als Körperschaften des öffentlichen Rechts anerkannten Religionsgemeinschaften weisen im jährlichen Rechenschaftsbericht und in der Jahresrechnung die Einhaltung der Zweckbindung für die Verwendung der Kirchensteuern juristischer Personen nach.
 
 ## 2 Besondere Bestimmungen
 
@@ -194,3 +243,12 @@ G XVI 604
 | 28.04.2008 | 01.08.2008 | Ingress | geändert | G 2008 256 |
 | 16.06.2008 | 01.01.2009 | § 9 | geändert | G 2008 333 |
 | 17.06.2013 | 01.07.2014 | § 5 Abs. 2, 1. | geändert | G 2014 41 |
+| 30.10.2017 | 01.03.2018 | Titel 1.1 | eingefügt | G 2018-002 |
+| 30.10.2017 | 01.03.2018 | Titel 1.2 | eingefügt | G 2018-002 |
+| 30.10.2017 | 01.03.2018 | § 9<sup>ter</sup> | eingefügt | G 2018-002 |
+| 30.10.2017 | 01.03.2018 | § 9<sup>quater</sup> | eingefügt | G 2018-002 |
+| 30.10.2017 | 01.03.2018 | § 9<sup>quinquies</sup> | eingefügt | G 2018-002 |
+| 30.10.2017 | 01.03.2018 | § 9<sup>sexies</sup> | eingefügt | G 2018-002 |
+| 30.10.2017 | 01.03.2018 | § 9<sup>septies</sup> | eingefügt | G 2018-002 |
+| 30.10.2017 | 01.03.2018 | § 9<sup>octies</sup> | eingefügt | G 2018-002 |
+| 30.10.2017 | 01.03.2018 | § 9<sup>nonies</sup> | eingefügt | G 2018-002 |
