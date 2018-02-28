@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [531.215.11](531.215.11%20Verordnung%20%C3%BCber%20die%20Pflichtlagerhaltung%20von%20Nahrungs-%20und%20Futtermitteln.md) | Verordnung vom 10. Mai 2017 über die Pflichtlagerhaltung von Nahrungs- und Futtermitteln |  | 2017-06-01 | 2017-06-01 ([AS 2017 3135](https://fedlex.data.admin.ch/eli/oc/2017/310)) |
+| [531.215.11](531.215.11%20Verordnung%20%C3%BCber%20die%20Pflichtlagerhaltung%20von%20Nahrungs-%20und%20Futtermitteln.md) | Verordnung vom 10. Mai 2017 über die Pflichtlagerhaltung von Nahrungs- und Futtermitteln |  | 2017-06-01 | 2018-03-01 ([AS 2018 697](https://fedlex.data.admin.ch/eli/oc/2018/83)) |
