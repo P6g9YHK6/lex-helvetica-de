@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [152.040.1](152.040.1%20Kantonale%20Datenschutzverordnung%20%28KDSV%29.md) | Kantonale Datenschutzverordnung | KDSV | 2009-01-01 | 2009-01-01 |
 | [152.040.2](152.040.2%20Direktionsverordnung%20%C3%BCber%20Informationssicherheit%20und%20Datenschutz%20%28ISDS%20DV%29.md) | Direktionsverordnung über Informationssicherheit und Datenschutz | ISDS DV | 2011-04-01 | 2011-04-01 |
 | [152.041.1](152.041.1%20Verordnung%20%C3%BCber%20die%20Bekanntgabe%20von%20Personaldaten%20%28Personaldatenbekanntgabeverordnung%2C%20PDBV%29.md) | Verordnung über die Bekanntgabe von Personaldaten | Personaldatenbekanntgabeverordnung, PDBV | 2006-02-01 | 2015-01-01 |
+| [152.042](152.042%20Verordnung%20%C3%BCber%20die%20Informations-%20und%20Telekommunikationstechnik%20der%20Kantonsverwaltung%20%28ICTV%29.md) | Verordnung über die Informations- und Telekommunikationstechnik der Kantonsverwaltung | ICTV | 2018-03-01 | 2018-03-01 |
 | [152.05](152.05%20Gesetz%20%C3%BCber%20die%20zentralen%20Personendatensammlungen%20%28Personendatensammlungsgesetz%2C%20PDSG%29.md) | Gesetz über die zentralen Personendatensammlungen | Personendatensammlungsgesetz, PDSG | 2007-07-01 | 2013-01-01 |
 | [152.051](152.051%20Verordnung%20%C3%BCber%20die%20Gemeinderegistersysteme-Plattform%20%28GERES%20V%29.md) | Verordnung über die Gemeinderegistersysteme-Plattform | GERES V | 2008-06-01 | 2016-08-01 ([BE 16-042](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2867/pdf_file)) |
 | [152.061](152.061%20Verordnung%20%C3%BCber%20den%20Repr%C3%A4sentationskredit%20des%20Regierungsrates.md) | Verordnung über den Repräsentationskredit des Regierungsrates |  | 1998-01-01 | 2010-01-01 |
