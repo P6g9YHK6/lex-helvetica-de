@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [0.451.41](0.451.41%20%C3%9Cbereinkommen%20zum%20Schutz%20des%20Kultur-%20und%20Naturgutes%20der%20Welt%20%281972%29.md) | Übereinkommen vom 23. November 1972 zum Schutz des Kultur- und Naturgutes der Welt |  | 1975-12-17 | 2016-10-05 ([AS 2016 3531](https://fedlex.data.admin.ch/eli/oc/2016/591)) |
 | [0.451.43](0.451.43%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Biologische%20Vielfalt%20%281992%29.md) | Übereinkommen vom 5. Juni 1992 über die Biologische Vielfalt (mit Anhängen) |  | 1995-02-19 | 2017-01-04 ([AS 1995 1407](https://fedlex.data.admin.ch/eli/oc/1995/1407_1407_1407)) |
 | [0.451.431](0.451.431%20Protokoll%20von%20Cartagena%20%C3%BCber%20die%20biologische%20Sicherheit%20zum%20%C3%9Cbereinkommen%20%C3%BCber%20die%20biologische%E2%80%A6%20%282000%29.md) | Protokoll von Cartagena vom 29. Januar 2000 über die biologische Sicherheit zum Übereinkommen über die biologische Vielfalt (mit Anlagen) |  | 2003-09-11 | 2015-02-03 ([AS 2015 591](https://fedlex.data.admin.ch/eli/oc/2015/91)) |
+| [0.451.431.1](0.451.431.1%20Zusatzprotokoll%20von%20Nagoya-Kuala%20Lumpur%20%C3%BCber%20Haftung%20und%20Wiedergutmachung%20zum%20Protokoll%E2%80%A6%20%282010%29.md) | Zusatzprotokoll von Nagoya/Kuala Lumpur vom 15. Oktober 2010 über Haftung und Wiedergutmachung zum Protokoll von Cartagena über die biologische Sicherheit |  | 2018-03-05 | 2018-03-05 ([AS 2018 881](https://fedlex.data.admin.ch/eli/oc/2018/121)) |
 | [0.451.432](0.451.432%20Protokoll%20von%20Nagoya%20%C3%BCber%20den%20Zugang%20zu%20genetischen%20Ressourcen%20und%20die%20ausgewogene%20und%20gerechte%E2%80%A6%20%282010%29.md) | Protokoll von Nagoya vom 29. Oktober 2010 über den Zugang zu genetischen Ressourcen und die ausgewogene und gerechte Aufteilung der sich aus ihrer Nutzung ergebenden Vorteile zum Übereinkommen über die biologische Vielfalt (mit Anhang) |  | 2014-10-12 | 2017-09-05 ([AS 2017 5073](https://fedlex.data.admin.ch/eli/oc/2017/555)) |
 | [0.451.45](0.451.45%20%C3%9Cbereinkommen%20%C3%BCber%20Feuchtgebiete%2C%20insbesondere%20als%20Lebensraum%20f%C3%BCr%20Wasser-%20und%20Watv%C3%B6gel%E2%80%A6%20%281971%29.md) | Übereinkommen vom 2. Februar 1971 über Feuchtgebiete, insbesondere als Lebensraum für Wasser- und Watvögel, von internationaler Bedeutung |  | 1976-05-16 | 2016-07-07 ([AS 1975 2221](https://fedlex.data.admin.ch/eli/oc/1975/2221_2221_2221)) |
 | [0.451.451](0.451.451%20Protokoll%20zur%20%C3%84nderung%20des%20%C3%9Cbereinkommens%20%C3%BCber%20Feuchtgebiete%2C%20insbesondere%20als%20Lebensraum%E2%80%A6%20%281982%29.md) | Protokoll vom 3. Dezember 1982 zur Änderung des Übereinkommens über Feuchtgebiete, insbesondere als Lebensraum für Wasser- und Watvögel, von internationaler Bedeutung |  | 1986-10-01 | 2016-07-11 ([AS 2016 2763](https://fedlex.data.admin.ch/eli/oc/2016/448)) |
