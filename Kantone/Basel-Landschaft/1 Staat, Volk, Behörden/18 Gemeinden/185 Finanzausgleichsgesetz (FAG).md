@@ -4,7 +4,7 @@ nr: "185"
 title: "Finanzausgleichsgesetz"
 short: "FAG"
 link: "https://bl.clex.ch/app/de/texts_of_law/185"
-version_date: "2018-01-01"
+version_date: "2018-03-05"
 type: "Gesetz"
 adopted: "2009-06-25"
 in_force_since: "2003-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FAG)
 
-Vom 25.06.2009 (Stand 01.01.2018)
+Vom 25.06.2009 (Stand 05.03.2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -178,6 +178,8 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Zur Kompensation der Aufgabenverschiebung «EL-AHV/EL-IV» leistet der Kanton den Einwohnergemeinden jährlich CHF 14,3 Millionen.
 
+<sup>1<sup>bis</sup></sup> Zur Kompensation der EL-Entlastung des Kantons durch die kommunale Pflegefinanzierung in den Jahren 2011-2015 erstattet der Kanton den Einwohnergemeinden bis Ende des Jahres 2020 insgesamt CHF 45 Millionen. An diesen Betrag wird die Zahlung von CHF 15 Millionen gemäss Beschluss des Landrats vom 28. Januar 2016 angerechnet.
+
 <sup>2</sup> Der einzelne Gemeindeanteil richtet sich nach der gewichteten Anzahl hochbetagter Einwohner und Einwohnerinnen sowie nach deren wirtschaftlichen Verhältnissen. Der Regierungsrat regelt die Einzelheiten.
 
 ## 5 Schlussbestimmungen
@@ -230,4 +232,4 @@ GS 36.1176
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4304)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4687)
