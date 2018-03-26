@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -23,7 +23,6 @@
 | [121.1](121.1%20Verordnung%20%C3%BCber%20den%20Nachrichtendienst%20%28Nachrichtendienstverordnung%2C%20NDV%29.md) | Verordnung vom 16. August 2017 über den Nachrichtendienst (Nachrichtendienstverordnung, NDV) | NDV | 2017-09-01 | 2017-09-01 ([AS 2017 4151](https://fedlex.data.admin.ch/eli/oc/2017/495)) |
 | [121.2](121.2%20Verordnung%20%C3%BCber%20die%20Informations-%20und%20Speichersysteme%20des%20Nachrichtendienstes%20des%20Bundes%20%28VIS-NDB%29.md) | Verordnung vom 16. August 2017 über die Informations- und Speichersysteme des Nachrichtendienstes des Bundes (VIS-NDB) | VIS-NDB | 2017-09-01 | 2017-09-01 ([AS 2017 4193](https://fedlex.data.admin.ch/eli/oc/2017/496)) |
 | [121.3](121.3%20Verordnung%20%C3%BCber%20die%20Aufsicht%20%C3%BCber%20die%20nachrichtendienstlichen%20T%C3%A4tigkeiten%20%28VAND%29.md) | Verordnung vom 16. August 2017 über die Aufsicht über die nachrichtendienstlichen Tätigkeiten (VAND) | VAND | 2017-09-01 | 2017-09-01 ([AS 2017 4231](https://fedlex.data.admin.ch/eli/oc/2017/497)) |
-| [121.31](121.31%20Gesch%C3%A4ftsordnung%20der%20unabh%C3%A4ngigen%20Aufsichtsbeh%C3%B6rde%20%C3%BCber%20die%20nachrichtendienstlichen%20T%C3%A4tigkeiten.md) | Geschäftsordnung vom 26. Februar 2018 der unabhängigen Aufsichtsbehörde über die nachrichtendienstlichen Tätigkeiten |  | 2018-03-15 | 2018-03-15 ([AS 2018 953](https://fedlex.data.admin.ch/eli/oc/2018/133)) |
 | [122](122%20Bundesgesetz%20%C3%BCber%20das%20Verbot%20der%20Gruppierungen%20%C2%ABAl-Qa%C3%AFda%C2%BB%20und%20%C2%ABIslamischer%20Staat%C2%BB%20sowie%20verwandter%E2%80%A6.md) | Bundesgesetz vom 12. Dezember 2014 über das Verbot der Gruppierungen «Al-Qaïda» und «Islamischer Staat» sowie verwandter Organisationen |  | 2015-01-01 | 2015-01-01 ([AS 2014 4565](https://fedlex.data.admin.ch/eli/oc/2014/764)) |
 | [124](124%20Verordnung%20%C3%BCber%20den%20Einsatz%20von%20privaten%20Sicherheitsunternehmen%20f%C3%BCr%20Schutzaufgaben%20durch%E2%80%A6.md) | Verordnung vom 24. Juni 2015 über den Einsatz von privaten Sicherheitsunternehmen für Schutzaufgaben durch Bundesbehörden (Verordnung über den Einsatz von Sicherheitsunternehmen, VES) | VES | 2015-09-01 | 2015-10-20 ([AS 2015 3975](https://fedlex.data.admin.ch/eli/oc/2015/668)) |
 | [125](125%20Verordnung%20%C3%BCber%20das%20Tragen%20ausl%C3%A4ndischer%20Uniformen%20in%20der%20Schweiz%20und%20schweizerischer%E2%80%A6.md) | Verordnung vom 4. November 1970 über das Tragen ausländischer Uniformen in der Schweiz und schweizerischer Militäruniformen im Ausland |  | 1971-01-01 | 2001-10-01 ([AS 2001 2323](https://fedlex.data.admin.ch/eli/oc/2001/338)) |
