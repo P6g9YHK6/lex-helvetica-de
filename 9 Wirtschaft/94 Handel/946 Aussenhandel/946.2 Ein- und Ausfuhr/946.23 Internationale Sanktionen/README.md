@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -28,5 +28,6 @@
 | [946.231.169.9](946.231.169.9%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20Republik%20S%C3%BCdsudan.md) | Verordnung vom 12. August 2015 über Massnahmen gegenüber der Republik Südsudan |  | 2015-08-12 | 2018-03-28 ([AS 2018 1213](https://fedlex.data.admin.ch/eli/oc/2018/190)) |
 | [946.231.172.7](946.231.172.7%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Syrien.md) | Verordnung vom 8. Juni 2012 über Massnahmen gegenüber Syrien |  | 2012-06-09 | 2018-03-27 ([AS 2018 1207](https://fedlex.data.admin.ch/eli/oc/2018/188)) |
 | [946.231.176.72](946.231.176.72%20Verordnung%20%C3%BCber%20Massnahmen%20zur%20Vermeidung%20der%20Umgehung%20internationaler%20Sanktionen%20im%20Zusammenhang%E2%80%A6.md) | Verordnung über Massnahmen zur Vermeidung der Umgehung internationaler Sanktionen im Zusammenhang mit der Situation in der Ukraine |  | 2014-08-27 | 2018-03-21 ([AS 2018 1177](https://fedlex.data.admin.ch/eli/oc/2018/176)) |
+| [946.231.178.5](946.231.178.5%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Venezuela.md) | Verordnung vom 28. März 2018 über Massnahmen gegenüber Venezuela |  | 2018-03-28 | 2018-03-28 ([AS 2018 1217](https://fedlex.data.admin.ch/eli/oc/2018/191)) |
 | [946.231.179.8](946.231.179.8%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Jemen.md) | Verordnung vom 5. Dezember 2014 über Massnahmen gegenüber Jemen |  | 2014-12-05 | 2016-03-04 ([AS 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
 | [946.231.18](946.231.18%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20dem%20Sudan.md) | Verordnung vom 25. Mai 2005 über Massnahmen gegenüber dem Sudan |  | 2005-05-26 | 2016-03-04 ([AS 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
