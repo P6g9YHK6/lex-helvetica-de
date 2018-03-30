@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -19,7 +19,6 @@
 | [146.56](146.56%20Dienstordnung%20der%20Schul-%20und%20B%C3%BCromaterialverwaltung%20und%20des%20Verlags%20des%20Kantons%20Basel-Landschaft.md) | Dienstordnung der Schul- und Büromaterialverwaltung und des Verlags des Kantons Basel-Landschaft |  | 2003-08-01 | 2015-03-03 |
 | [146.61](146.61%20Dienstordnung%20des%20Amtes%20f%C3%BCr%20Kind%2C%20Jugend%20und%20Behindertenangebote.md) | Dienstordnung des Amtes für Kind, Jugend und Behindertenangebote |  | 2006-01-01 | 2014-01-01 |
 | [146.71](146.71%20Dienstordnung%20des%20Amts%20f%C3%BCr%20Kultur%20%28Do%20AfK%29.md) | Dienstordnung des Amts für Kultur | Do AfK | 2004-01-01 | 2017-01-01 |
-| [146.91](146.91%20Verordnung%20%C3%BCber%20die%20kantonale%20Bibliothekskommission.md) | Verordnung über die kantonale Bibliothekskommission |  | 1991-12-01 | 1991-12-01 |
 | [146.94](146.94%20Dienstordnung%20der%20Fachstelle%20Erwachsenenbildung.md) | Dienstordnung der Fachstelle Erwachsenenbildung |  | 2003-08-01 | 2015-01-01 |
 | [146.95](146.95%20Dienstordnung%20des%20Schulpsychologischen%20Dienstes.md) | Dienstordnung des Schulpsychologischen Dienstes |  | 2003-08-01 | 2015-08-01 |
 | [146.96](146.96%20Verordnung%20%C3%BCber%20den%20Jugendrat%20Baselland.md) | Verordnung über den Jugendrat Baselland |  | 1998-04-01 | 1998-04-01 |
