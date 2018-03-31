@@ -4,7 +4,7 @@ nr: "263"
 title: "Geschäftsordnung für das Kantonsgericht des Kantons Luzern"
 short: "GOKG"
 link: "https://srl.lu.ch/app/de/texts_of_law/263"
-version_date: "2013-06-01"
+version_date: "2018-04-01"
 type: "Anderes"
 adopted: "2013-03-26"
 in_force_since: "2008-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GOKG)
 
-vom 26.03.2013 (Stand 01.06.2013)
+vom 26.03.2013 (Stand 01.04.2018)
 
 Das Kantonsgericht des Kantons Luzern,
 
@@ -257,7 +257,8 @@ beschliesst:
 - j. Verwaltungsgerichtsbeschwerden gegen Entscheide der Aufsichtsbehörden über die Anwälte sowie über die Notare,
 - k. Verwaltungsgerichtsbeschwerden gegen Entscheide betreffend Fähigkeitsprüfungen im Justizwesen,
 - l. Verwaltungsgerichtsbeschwerden gegen Entscheide betreffend Opferhilfeleistungen,
-- m. Verfahren um unentgeltliche Rechtspflege in ihrem Zuständigkeitsbereich.
+- m. Verfahren um unentgeltliche Rechtspflege in ihrem Zuständigkeitsbereich,
+- n. die Aufgaben der Fachaufsicht über die Staatsanwaltschaft unter Einbezug der zweiten Abteilung.
 
 [^art_14-1]: SR [210](https://db.clex.ch/link/Bund/210/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_14-2]: SR [272](https://db.clex.ch/link/Bund/272/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -270,13 +271,14 @@ beschliesst:
 - b. Verfahren als einzige Instanz im Familienrecht,
 - c. Berufungsverfahren im Strafrecht,
 - d. die übrigen Revisionen im Strafrecht,
-- e. selbständige nachträgliche Entscheide (Art. 363 ff. StPO[^art_15-1]),
+- e. Rechtsmittel betreffend selbständige nachträgliche Entscheide des Gerichts (Art. 363 ff. StPO[^art_15-1]) und Beschwerden bezüglich des Vollzugs von jugendstrafrechtlichen Sanktionen (Art. 43 JStPO[^art_15-2]),
 - f. Verwaltungsgerichtsbeschwerden betreffend Strafvollzug,
-- g. die Aufgaben der Fachaufsicht über die Staatsanwaltschaft,
+- g. die Aufgaben der Fachaufsicht über die Staatsanwaltschaft unter Einbezug der ersten Abteilung,
 - h. Verfahren um unentgeltliche Rechtspflege in ihrem Zuständigkeitsbereich,
 - i. Entscheide, die nicht einer anderen Abteilung zugewiesen sind.
 
 [^art_15-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_15-2]: SR [312.1](https://db.clex.ch/link/Bund/312.1/de)
 
 ### § 16 Dritte Abteilung <a id="art-16"></a>
 
@@ -503,3 +505,7 @@ G 2013 101
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 26.03.2013 | 01.06.2013 | Erlass | Erstfassung | G 2013 101 |
+| 12.03.2018 | 01.04.2018 | § 14 Abs. 1, m. | geändert | G 2018-019 |
+| 12.03.2018 | 01.04.2018 | § 14 Abs. 1, n. | eingefügt | G 2018-019 |
+| 12.03.2018 | 01.04.2018 | § 15 Abs. 1, e. | geändert | G 2018-019 |
+| 12.03.2018 | 01.04.2018 | § 15 Abs. 1, g. | geändert | G 2018-019 |
