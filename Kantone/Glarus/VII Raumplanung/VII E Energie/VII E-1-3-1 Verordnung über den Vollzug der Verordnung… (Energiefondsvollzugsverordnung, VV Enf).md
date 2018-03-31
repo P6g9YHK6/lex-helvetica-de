@@ -4,7 +4,7 @@ nr: "VII E/1/3/1"
 title: "Verordnung über den Vollzug der Verordnung über den Energiefonds"
 short: "Energiefondsvollzugsverordnung, VV Enf"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-E.1.3.1"
-version_date: "2016-01-01"
+version_date: "2018-04-01"
 type: "Verordnung"
 adopted: "2018-03-06"
 in_force_since: "2011-01-01"
@@ -15,174 +15,137 @@ source_format: "lexwork"
 
 (Energiefondsvollzugsverordnung, VV Enf)
 
-Vom 21.12.2010 (Stand 01.01.2016)
+Vom 06.03.2018 (Stand 01.04.2018)
 
 Der Regierungsrat,
 
-gestützt auf die Artikel 7 und 8 der Verordnung über den Energiefonds[^preamble-1],
+gestützt auf die Artikel 7–9 der Verordnung über den Energiefonds[^preamble-1],
 
-verordnet:
+erlässt:
 
 [^preamble-1]: GS [VII E/1/3](https://gesetze.gl.ch/data/VII-E.1.3/de)
 
-## 1. Vorhaben im Gebäudebereich
+## 1. Allgemeine Bestimmungen
 
-### Art. 1 Energetische Teil- und Gesamtsanierungen von Gebäuden <a id="art-1"></a>
+### Art. 1 Gegenstand <a id="art-1"></a>
 
-<sup>1</sup> Die Beiträge des nationalen Gebäudeprogramms der Kantone werden für Vorhaben in den Gemeinden Glarus Nord und Glarus um 40 Prozent und in der Gemeinde Glarus Süd um 50 Prozent erhöht. Der Maximalbeitrag wird auf 30 000 Franken pro Gesuch beschränkt. Voraussetzung ist, dass die Anforderungen des nationalen Gebäudeprogramms eingehalten werden.
+<sup>1</sup> Diese Verordnung regelt die Höhe und die Anforderungen von finanziellen Beiträgen aus dem Energiefonds in den einzelnen Förderbereichen.
 
-<sup>2</sup> Als Gesamtsanierungsbonus wird ein Pauschalbeitrag von 10 000 Franken für Ein- und Zweifamilienhäuser bzw. 15 000 Franken für Mehrfamilienhäuser ausbezahlt, falls 80 Prozent der Aussenhülle (Dach, Wand, Fenster) gleichzeitig saniert werden. Beiträge nach Absatz 1 entfallen. Der Förderbeitrag ist in Glarus Süd um 25 Prozent erhöht. Voraussetzung ist die Einhaltung der Anforderungen des nationalen Gebäudeprogramms.
+### Art. 2 Anwendungsbereich <a id="art-2"></a>
 
-<sup>3</sup> Der Ersatz von Einscheibengläser durch Isolierverglasung bei Schaufenstern von Verkaufsgeschäften wird mit einem Flächenbeitrag unterstützt, im Maximum 15 000 Franken pro Objekt.
+<sup>1</sup> Vorhaben für kantonale Bauten sowie Bauten des Bundes erhalten keine Beiträge aus dem kantonalen Förderprogramm (Energiefonds).
 
-| Isolierverglasung | Beitrag pro Quadratmeter Mauerlichtmass |
-|---|---|
-| 2-fach | 400 Fr. |
-| 3-fach | 600 Fr. |
+### Art. 3 Förderbedingungen <a id="art-3"></a>
 
-### Art. 1a Ersatzneubauten <a id="art-1a"></a>
+<sup>1</sup> Gesuche sind vollständig ausgefüllt und unterschrieben vor Baubeginn einzureichen. Auf zu spät eingereichte Gesuche wird nicht eingetreten, ein Anspruch auf Fördergelder entfällt.
 
-<sup>1</sup> Für Ersatzneubauten, welche die Anforderungen von Artikel 7 und 10 der Verordnung über den Energiefonds erfüllen, wird ein Pauschalbeitrag von 10 000 Franken pro abgebrochenes Gebäude und ein Flächenbeitrag von 100 Franken pro Quadratmeter Energiebezugsfläche (bezogen auf die Energiebezugsfläche des abgebrochenen Gebäudes), maximal 30 000 Franken pro Gebäude, gewährt.
+<sup>2</sup> Bei Umbauten oder Renovationen gilt als Baubeginn entweder das Aufstellen des Baugerüstes oder der Beginn der Demontagearbeiten im Gebäude. Bei Neubauten gilt der Aushub als Baubeginn. Beim Ersatz von Heizungssystemen gilt die Demontage der zu ersetzenden technischen Einrichtungen als Baubeginn.
 
-<sup>2</sup> Werden bei Überbauungen mehr als drei Gebäude abgebrochen bzw. bei Bauvorhaben mit mehreren Abbruchobjekten wird der Förderbeitrag im Einzelfall pauschal festgelegt.
+<sup>3</sup> Bei unvollständig ausgefüllten Gesuchen wird eine Frist zur Nachreichung der fehlenden Unterlagen gewährt. Als Stichtag für die Einreichung gilt der Zeitpunkt der vollständig eingereichten Unterlagen.
 
-### Art. 2 Minergiebauten, Neubauten <a id="art-2"></a>
+<sup>4</sup> Die detaillierten Förderbedingungen sind den spezifischen Gesuchsformularen zu entnehmen. Die modulspezifischen Bestimmungen des durch die Konferenz der kantonalen Energiedirektoren am 21. August 2015 verabschiedeten harmonisierten Fördermodells (HFM 2015) sind verbindlich.
 
-<sup>1</sup> Für Neubauten (EFH) im Minergiestandard wird ein Pauschalbeitrag von 8000 Franken gewährt.
+### Art. 4 Anrechenbare Kosten <a id="art-4"></a>
 
-<sup>2</sup> Für grössere Neubauten (MFH ab drei Wohnungen) im Minergiestandard wird ein Beitrag von 20 Franken pro Quadratmeter Energiebezugsfläche, maximal 16 000 Franken, gewährt.
+<sup>1</sup> Es werden maximal 50 Prozent der ausgewiesenen Investitionskosten vergütet.
 
-<sup>3</sup> Beiträge für spezielle Minergie-Standards werden gegenüber den Ansätzen für die Grundversion wie folgt multipliziert:
+### Art. 5 Anhänge <a id="art-5"></a>
 
-- a. Minergie-ECO · 1,25,
-- b. Minergie-P · 1,5,
-- c. Minergie-P-ECO · 2,0,
-- d. Minergie-A-(ECO) · 4,0.
+<sup>1</sup> Die Anhänge dieser Verordnung regeln die Anforderungen an die Gesuche um Förderbeiträge und legen die Förderansätze fest.
 
-<sup>4</sup> Gebühren für die Zertifizierung von Minergiebauten werden vom Kanton übernommen.
+<sup>2</sup> Sie sind integrierender Bestandteil dieser Verordnung.
 
-### Art. 3 Minergiebauten, Sanierungen <a id="art-3"></a>
+## 2. Förderbereich Gebäudehülle
 
-<sup>1</sup> Für Sanierungen von Einfamilienhäusern (inkl. Doppel-EFH) im Minergiestandard wird ein Pauschalbeitrag von 16 000 Franken gewährt. Für grössere Bauten (MFH ab drei Wohnungen) gilt ein Beitrag von 40 Franken pro Quadratmeter, im Maximum 30 000 Franken.
+### Art. 6 Sanierung von Einzelbauteilen <a id="art-6"></a>
 
-<sup>2</sup> Die Beiträge für spezielle Minergie-Standards werden gegenüber den Ansätzen für die Grundversion wie folgt multipliziert:
+<sup>1</sup> Für Teilsanierungen von Altbauten werden pauschale Förderbeiträge pro Quadratmeter sanierter Fläche gewährt.
 
-- a. Minergie-ECO · 1,25,
-- b. Minergie-P · 1,5,
-- c. Minergie-P-ECO · 2,0,
-- d. Minergie-A-(ECO) · 4,0.
+### Art. 7 Gesamtsanierung <a id="art-7"></a>
 
-<sup>3</sup> Gebühren für die Zertifizierung von Minergiebauten werden vom Kanton übernommen.
+<sup>1</sup> Für die Gesamtsanierung (mehr als 90 % aller Aussenflächen Dach, Fassaden und Fenster) wird ein Bonusbeitrag ausbezahlt.
 
-### Art. 3a Energieeffizienz <a id="art-3a"></a>
+### Art. 8 Ersatzneubauten <a id="art-8"></a>
 
-<sup>1</sup> …
+<sup>1</sup> Für Ersatzneubauten, welche die Anforderungen von Artikel 7 und 10 der Verordnung über den Energiefonds erfüllen, wird ein Pauschalbeitrag pro abgebrochenes Gebäude und ein Flächenbeitrag pro Quadratmeter Energiebezugsfläche (bezogen auf die Energiebezugsfläche des abgebrochenen Gebäudes) gewährt.
 
-<sup>2</sup> Für den Ersatz der Beleuchtung in Industrie, Gewerbe, Bürobauten und Verkaufslokalen wird ein Beitrag von 15 Prozent bzw. maximal 10 000 Franken gewährt.
+<sup>2</sup> Bei Bauvorhaben mit drei und mehr Abbruchobjekten wird der Förderbeitrag im Einzelfall pauschal festgelegt.
 
-<sup>3</sup> …
+### Art. 9 Sanierung nach einem Niedrigenergiestandard <a id="art-9"></a>
 
-<sup>4</sup> Für Betriebe, die als Grossverbraucher gelten, kann der Kanton an die Kosten für eine Bestandesaufnahme (Energie-Check-up) nach den Vorgaben der mit der Umsetzung und dem Monitoring von Zielvereinbarungen und bei der CO2-Abgabebefreiung betrauten Organisationen einen Beitrag leisten. Der Beitrag beträgt 50 Prozent der Kosten der Bestandesaufnahme, im Maximum 8000 Franken. Diese Fördermassnahme ist bis zum 31. Dezember 2016 befristet.
+<sup>1</sup> Für Altbauten, die gesamthaft nach einem Niedrigenergiestandard saniert werden, wird ein Förderbeitrag entsprechend dem gewählten Standard pro Quadratmeter Energiebezugsfläche gewährt.
 
-### Art. 3b * Energieeffizienz-Gebäudetechnik <a id="art-3b"></a>
+### Art. 10 Neubauten nach einem Niedrigenergiestandard <a id="art-10"></a>
 
-<sup>1</sup> Für Massnahmen im Bereich der Gebäudeautomatik (GA) und dem technischen Gebäudemanagement (TGM) nach der Norm SIA 386.110 (EN 15232) wird ein Beitrag gewährt.
+<sup>1</sup> Für Neubauten, die nach Minergie-P oder -A gebaut werden, wird ein Förderbeitrag pro Quadratmeter Energiebezugsfläche gewährt.
 
-<sup>2</sup> …
+## 3. Förderbereich erneuerbare Energie und Haustechnik
 
-<sup>3</sup> Der Beitrag wird pro Quadratmeter Energiebezugsfläche in den in der Norm bezeichneten sieben Gewerken festgelegt und gilt pro Gewerk:
+### Art. 11 Ersatz von Heizöl-, Erdgas- oder Elektroheizungen <a id="art-11"></a>
 
-|  | D -> B | D -> A | C -> B | C -> A | Max. pro Objekt (über alle Gewerke) |
-|---|---|---|---|---|---|
-| Neubauten |  |  | 3.00 Fr. | 5.00 Fr. | 15 000 Fr. |
-| Sanierungen | 4.00 Fr. | 6.00 Fr. | 3.00 Fr. | 5.00 Fr. | 20 000 Fr. |
+<sup>1</sup> Für den Ersatz von Heizöl-, Erdgas- oder Elektroheizungen durch Holzfeuerungen, Luft/Wasser-, Sole/Wasser- oder Wasser/Wasser-Wärmepumpen wird ein Förderbeitrag gewährt.
 
-### Art. 4 Energiecoaching <a id="art-4"></a>
+<sup>2</sup> Beim Ersatz von Elektro-Einzelspeicher durch Wärmepumpen, Holzzentralheizungen oder Anschluss an ein Fernwärmenetz wird an den Einbau des hydraulischen Systems ein Förderbeitrag gewährt.
 
-<sup>1</sup> Neubauten und Totalsanierungen können durch Energie-Coaches begleitet werden. Energie-Coaches sind ausgewiesene und unabhängige Energiefachpersonen, die von der kantonalen Energiefachstelle als Energie-Coaches zugelassen werden.
+### Art. 12 Automatische Holzfeuerungen <a id="art-12"></a>
 
-<sup>2</sup> In der Vorstudienphase gewährt der Kanton einen Beitrag von 1200 Franken für Ein- und Zweifamilienhäuser bzw. 1400 Franken für Mehrfamilienhäuser.
+<sup>1</sup> Für automatische Holzfeuerungen ohne Wärmenetz mit über 70 Kilowatt Feuerungswärmeleistung wird ein Förderbeitrag gewährt.
 
-<sup>3</sup> …
+<sup>2</sup> Für automatische Holzfeuerungen mit Wärmenetz mit einer Feuerungswärmeleistung zwischen 70 und 300 Kilowatt wird ein Förderbeitrag gewährt.
 
-### Art. 4a Gebäudeenergieausweis <a id="art-4a"></a>
+<sup>3</sup> Für automatische Holzfeuerungen mit Wärmenetz mit über 300 Kilowatt Feuerungswärmeleistung wird ein Förderbeitrag gemäss Artikel 15 gewährt.
 
-<sup>1</sup> Für die Erarbeitung des Gebäudeenergieausweises der Kantone (GEAKplus) wird ein Beitrag von 800 Franken für Ein- und Zweifamilienhäuser bzw. 1000 Franken für Mehrfamilienhäuser gewährt.
+### Art. 13 Thermische Solarnutzung <a id="art-13"></a>
 
-## 2. Vorhaben im Bereich erneuerbare Energie
+<sup>1</sup> Für Anlagen zur thermischen Nutzung der Sonnenenergie wird ein Förderbeitrag gewährt.
 
-### Art. 5 Holzheizungen <a id="art-5"></a>
+### Art. 14 Anschluss an Wärmenetze <a id="art-14"></a>
 
-<sup>1</sup> Es sind nur Zentralheizungskessel mit einem Speicher beitragsberechtigt. Die Kessel müssen mit dem Qualitätsgütesiegel von Holzenergie Schweiz ausgezeichnet sein. Die Vorgaben der Luftreinhalteverordnung 2012 müssen eingehalten sein.
+<sup>1</sup> Beim Anschluss an ein bestehendes oder neues Wärmenetz wird ein Förderbeitrag gewährt.
 
-<sup>2</sup> …
+### Art. 15 Neubau und Erweiterung Wärmenetze <a id="art-15"></a>
 
-<sup>3</sup> Für Holzfeuerungen mit einer Leistung über 70 Kilowatt wird ein Beitrag von 10 Prozent der Kosten, im Maximum 12 000 Franken gewährt.
+<sup>1</sup> Es werden Förderbeiträge gewährt für den Neubau und die Erweiterung von:
 
-### Art. 6 Thermische Sonnennutzung <a id="art-6"></a>
+- a. Wärmenetzen;
+- b. Wärmeerzeugungsanlagen.
 
-<sup>1</sup> Für thermische Solaranlagen wird ein Grundbeitrag von 2000 Franken und ein Flächenbeitrag von 250 Franken pro Quadratmeter gewährt. Hybridkollektoren werden mit einem Faktor von 1.6 bewertet. Für thermische Solaranlagen wird maximal ein Förderbeitrag von 10 000 Franken ausbezahlt.
+### Art. 16 Förderung im Einzelfall <a id="art-16"></a>
 
-<sup>2</sup> Für solare Heubelüftungsanlagen beträgt der Förderbeitrag 30 Prozent der nicht amortisierbaren Mehrkosten, im Maximum 10 000 Franken pro Objekt.
+<sup>1</sup> Um zukunftsgerichteten Technologien zur Marktreife zu verhelfen, werden folgende Projekte mit Beitragszahlungen unterstützt:
 
-### Art. 7 Ersatz von Elektroheizungen <a id="art-7"></a>
+- a. Abwärmenutzung;
+- b. Wärmekraftkopplungsanlagen;
+- c. wegweisende Projekte für den Kanton zur Energienutzung (Leuchtturmprojekte);
+- d. Nutzungsgradverbesserungen (gewerbliche/industrielle Prozesse);
+- e. Weiterbildungskurse, Informationsveranstaltungen;
+- f. energetische Bestandesaufnahmen (Energie-Check-Up);
+- g. zeitlich oder mengenmässig befristete Förderprojekte.
 
-<sup>1</sup> Für den Ersatz von Elektroheizungen durch Holzfeuerungen, Sole/Wasser- oder Wasser/Wasser-Wärmepumpen wird bis zum 31. Dezember 2016 ein Beitrag von 5000 Franken gewährt. Gefördert werden nur Wärmepumpen, die den zertifizierten Standard Wärmepumpen-System-Modul der Fachvereinigung Wärmepumpen Schweiz FWS aufweisen und in der Liste Wärmepumpen-System-Modul aufgeführt sind.
+## 4. Förderbereich Energiecoaching / Energieeffizienz
 
-<sup>2</sup> …
+### Art. 17 Energiecoaching und Gebäudeenergieausweis der Kantone (GEAK plus) <a id="art-17"></a>
 
-<sup>3</sup> Beim Ersatz von Elektro-Einzelspeicher durch Wärmepumpen oder Holzzentralheizungen wird an den Einbau des hydraulischen Systems ein Beitrag von 20 Prozent der Investitionen, maximal 5000 Franken für Ein- und Zweifamilienhäuser oder 3000 Franken pro Wohnung in einem Mehrfamilienhaus gewährt.
+<sup>1</sup> Energie-Coaches sind durch den Kanton zertifizierte ausgewiesene und unabhängige Energiefachpersonen.
 
-<sup>4</sup> Ohne gültigen GEAKplus reduziert sich der Beitrag um 800 Franken für Ein- und Zweifamilienhäuser bzw. um 1200 Franken für Mehrfamilienhäuser.
+<sup>2</sup> Die Begleitung einer Sanierung durch einen Energie-Coach wird mit Förderbeiträgen unterstützt.
 
-### Art. 7a Anschluss an Wärmenetze <a id="art-7a"></a>
+<sup>3</sup> Im Rahmen der Beratung ist der Gebäudeenergieausweis der Kantone (GEAK plus) zu erstellen.
 
-<sup>1</sup> Für den Anschluss an Wärmenetze wird ein pauschaler Beitrag von 4500 Franken für Ein- und Zweifamilienhäuser, 9000 Franken für Mehrfamilienhäuser, 9000 Franken für Nichtwohnbauten gewährt, wenn das Wärmenetz im Jahresmittel zu mehr als 50 Prozent mit erneuerbaren Energiequellen gespiesen wird.
+### Art. 18 Energieeffizienz Beleuchtung <a id="art-18"></a>
 
-<sup>2</sup> Ohne gültigen GEAKplus reduziert sich der Beitrag um 800 Franken für Ein- oder Zweifamilienhäuser bzw. um 1200 Franken für Mehrfamilienhäuser.
+<sup>1</sup> Für den Ersatz der Beleuchtung in Industrie, Gewerbe, Bürobauten und Verkaufslokalen wird ein Förderbeitrag gewährt.
 
-### Art. 7b * Mikro-Blockheizkraftwerke <a id="art-7b"></a>
+### Art. 19 Energieeffizienz Gebäudetechnik <a id="art-19"></a>
 
-<sup>1</sup> Für den Einsatz eines Mikro-Blockheizkraftwerks für Ein- und Zweifamilienhäuser wird ein einmaliger Investitionsbeitrag von 8000 Franken gewährt.
+<sup>1</sup> Für Massnahmen im Bereich der Gebäudeautomatik (GA) und dem technischen Gebäudemanagement (TGM) nach der SIA-Norm 386.110 (EN 15232) wird ein Beitrag gewährt.
 
-<sup>2</sup> Für Mehrfamilienhäuser (ab drei Wohneinheiten) und für Nicht-Wohnbauten beträgt der Beitrag 2000 Franken pro kW elektrischer Leistung. Der maximale Beitrag pro Anlage beträgt 50 000 Franken. Im Sinne einer Förderung von Pilotanlagen werden maximal zehn Anlagen bis Ende 2015 unterstützt.
+<sup>2</sup> Der Beitrag wird pro Quadratmeter Energiebezugsfläche in den in der Norm bezeichneten sieben Gewerken festgelegt und gilt pro Gewerk.
 
-<sup>3</sup> Ein Zusatzbeitrag soll ausbezahlt werden, wenn auch das hydraulische System (Wärmeverteilung im Haus, Radiatoren in den einzelnen Räumen) neu erstellt wird. Es gelten hier dieselben Bedingungen bezüglich des Einsatzes von erneuerbaren Energien wie beim Ersatz von Elektroheizungen (Art. 7 Abs. 2).
+SBE 2018 04
 
-### Art. 7c Eisspeicher-Wärmepumpenanlagen <a id="art-7c"></a>
+## Anhänge
 
-<sup>1</sup> Es werden vier Pilotanlagen mit einem Beitrag gefördert. Die Anlagen müssen über eine geeignete Messausrüstung für den Nachweis der Anlageneffizienz verfügen und es wird eine mindestens zweijährige Optimierungsphase verlangt. Der Förderbeitrag beträgt 20 Prozent der Anlagekosten, maximal 25 000 Franken.
-
-### Art. 7d Ersatz von Oel- und Gasheizungen <a id="art-7d"></a>
-
-<sup>1</sup> Beim Ersatz einer bestehenden, über zehn Jahre alten, Öl- oder Gaszentralheizung durch eine Holzheizung oder eine Wärmepumpenheizung wird bis zum 31. Dezember 2017 ein Beitrag von 2500 Franken gewährt. Gefördert werden nur Wärmepumpen, die den zertifizierten Standard Wärmepumpen-System-Modul der Fachvereinigung Wärmepumpen Schweiz FWS aufweisen und in der Liste Wärmepumpen-System-Modul aufgeführt sind.
-
-<sup>2</sup> Ohne gültigen GEAKplus reduziert sich der Beitrag um 800 Franken für Ein- und Zweifamilienhäuser bzw. um 1200 Franken für Mehrfamilienhäuser.
-
-### Art. 8 Einzelfallweise Festlegung von Beiträgen <a id="art-8"></a>
-
-<sup>1</sup> Für folgende Vorhaben werden die Kantonsbeiträge im Einzelfall festgelegt:
-
-- a. Fernwärmenetze,
-- b. Wärmeverbunde (mit einer erneuerbaren oder teilerneuerbaren Energiequelle),
-- c. Abwärmenutzungen,
-- d. Wärmekraftkopplungsanlagen (mit einer erneuerbaren Energiequelle),
-- e. wegweisende Projekte für den Kanton zur Energienutzung (Leuchtturmprojekte),
-- f. Nutzungsgradverbesserungen (gewerbliche/industrielle Prozesse),
-- g. Weiterbildungskurse, Informationsveranstaltungen.
-
-## 3. Allgemeine Bestimmungen
-
-### Art. 9 Kumulierung von Beiträgen <a id="art-9"></a>
-
-<sup>1</sup> Beiträge für Vorhaben im Gebäudebereich und im Bereich erneuerbare Energie können kumuliert werden, sofern die Förderkriterien in den einzelnen Bereichen erfüllt sind.
-
-### Art. 10 Ausgeschlossene Vorhaben <a id="art-10"></a>
-
-<sup>1</sup> Vorhaben für kantonale Bauten sowie Bauten des Bundes erhalten keine Förderbeiträge aus dem kantonalen Förderprogramm (Energiefonds).
-
-### Art. 11 Inkrafttreten <a id="art-11"></a>
-
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2011 in Kraft.
-
-SBE XI/8 527
+- [Anhang A1: Anhang_A1](https://gesetze.gl.ch/api/annex_document_dictionaries/177)
+- [Anhang A2: Anhang_A2](https://gesetze.gl.ch/api/annex_document_dictionaries/178)
+- [Anhang A3: Anhang_A3](https://gesetze.gl.ch/api/annex_document_dictionaries/179)
