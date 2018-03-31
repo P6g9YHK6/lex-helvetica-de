@@ -4,7 +4,7 @@ nr: "260"
 title: "Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 short: "Justizgesetz, JusG"
 link: "https://srl.lu.ch/app/de/texts_of_law/260"
-version_date: "2017-09-01"
+version_date: "2018-04-01"
 type: "Gesetz"
 adopted: "2010-05-10"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Justizgesetz, JusG)
 
-vom 10.05.2010 (Stand 01.09.2017)
+vom 10.05.2010 (Stand 01.04.2018)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -71,7 +71,8 @@ beschliesst:
 <sup>1</sup> Strafverfolgungsbehörden sind
 
 - a. die Polizei nach dem Gesetz über die Luzerner Polizei vom 27. Januar 1988[^art_4-1],
-- b. die Staatsanwaltschaft.
+- b. die Staatsanwaltschaft,
+- c. andere Personen, denen in der Gesetzgebung entsprechende polizeiliche Aufgaben übertragen sind.
 
 <sup>2</sup> Die in Strafverfahren zuständigen Gerichte sind
 
@@ -1214,3 +1215,4 @@ K 2010 1415 | G 2010 129
 | 12.12.2016 | 01.04.2017 | § 35 Abs. 2<sup>bis</sup> | eingefügt | G 2017-036 |
 | 12.12.2016 | 01.04.2017 | § 100<sup>bis</sup> | eingefügt | G 2017-036 |
 | 15.05.2017 | 01.09.2017 | § 21 Abs. 2 | geändert | G 2017-085 |
+| 04.12.2017 | 01.04.2018 | § 4 Abs. 1, c. | eingefügt | G 2018-014 |
