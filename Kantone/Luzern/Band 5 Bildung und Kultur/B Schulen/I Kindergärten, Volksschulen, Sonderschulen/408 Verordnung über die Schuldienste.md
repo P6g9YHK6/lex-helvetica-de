@@ -3,7 +3,7 @@ canton: "LU"
 nr: "408"
 title: "Verordnung über die Schuldienste"
 link: "https://srl.lu.ch/app/de/texts_of_law/408"
-version_date: "2016-08-01"
+version_date: "2018-04-01"
 type: "Verordnung"
 adopted: "1999-12-21"
 in_force_since: "2003-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Schuldienste
 
-vom 21.12.1999 (Stand 01.08.2016)
+vom 21.12.1999 (Stand 01.04.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -40,14 +40,14 @@ beschliesst:
 
 <sup>2</sup> …
 
-### § 3 Richtwerte für Stellenerrichtung <a id="art-3"></a>
+### § 3 Mindestvorgaben für die Stellenerrichtung <a id="art-3"></a>
 
-<sup>1</sup> Für die Errichtung einer vollamtlichen Schuldienststelle gelten folgende Richtzahlen:
+<sup>1</sup> Für die Errichtung von Stellen der Schuldienste gelten folgende Mindestvorgaben:
 
-- a. Schulpsychologischer Dienst: 1600 Lernende des Kindergartens, der Primarstufe und der Sekundarschule,
-- b. Logopädischer Dienst: 750 Lernende des Kindergartens und der Primarstufe,
-- c. Psychomotorische Therapiestelle: 1500 Lernende des Kindergartens und der Primarstufe,
-- d. Schulsozialarbeit: 750 Lernende des Kindergartens, der Primarstufe und der Sekundarschule.
+- a. Schulpsychologischer Dienst: 100 Stellenprozente für 1600 Lernende des Kindergartens, der Primarschule und der Sekundarschule,
+- b. Logopädischer Dienst: 100 Stellenprozente für 750 Lernende des Kindergartens und der Primarschule,
+- c. Psychomotorische Therapiestelle: 100 Stellenprozente für 1500 Lernende des Kindergartens und der Primarschule,
+- d. Schulsozialarbeit: 100 Stellenprozente für 750 Lernende des Kindergartens, der Primarschule und der Sekundarschule.
 
 ### § 4 Massnahmen <a id="art-4"></a>
 
@@ -208,7 +208,7 @@ beschliesst:
 
 <sup>1</sup> In den vom Kanton gestützt auf § 62 des Gesetzes über die Volksschulbildung[^art_18-1] gewährten Staatsbeiträgen an die Volksschulen sind die Beiträge an die Schuldienste enthalten.
 
-<sup>2</sup> Für die Schulsozialarbeit werden den Standortgemeinden so lange separate Betriebsbeiträge im Rahmen der vom Kantonsrat bewilligten Mittel ausgerichtet, bis diese Kosten in die Normkosten eingerechnet werden können.
+<sup>2</sup> Für die Schulsozialarbeit werden den Standortgemeinden separate Betriebsbeiträge im Rahmen der vom Kantonsrat bewilligten Mittel ausgerichtet.
 
 [^art_18-1]: SRL Nr. [400a](https://srl.lu.ch/data/400a/de)
 
@@ -237,9 +237,11 @@ beschliesst:
 [^art_21-2]: G 1993 71 (SRL Nr. 549)
 [^art_21-3]: G 1993 71 (SRL Nr. 549)
 
-### § 21a Übergangsbestimmung der Änderung vom 24. Mai 2016 <a id="art-21a"></a>
+### § 21a … <a id="art-21a"></a>
 
-<sup>1</sup> Die Bestimmung gemäss § 18 Absatz 2 über die Entrichtung von Betriebsbeiträgen für die Schulsozialarbeit gilt für die Sekundarschule bis Ende 2017 und für den Kindergarten und die Primarschule bis Ende 2022.
+### § 21b Übergangsbestimmung der Änderung vom 20. Februar 2018 <a id="art-21b"></a>
+
+<sup>1</sup> Die Kosten für die Schulsozialarbeit an der Sekundarschule werden bis 31. Dezember 2018 in die Betriebskosten für die Sekundarschule eingerechnet und in Form von pauschalen Pro-Kopf-Beiträgen für Lernende entrichtet.
 
 ### § 22 Inkrafttreten <a id="art-22"></a>
 
