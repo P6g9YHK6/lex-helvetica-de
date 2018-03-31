@@ -4,7 +4,7 @@ nr: "170"
 title: "Gesetz über die Organisation der Gerichte"
 short: "Gerichtsorganisationsgesetz, GOG"
 link: "https://bl.clex.ch/app/de/texts_of_law/170"
-version_date: "2018-01-01"
+version_date: "2018-04-01"
 type: "Gesetz"
 adopted: "2001-02-22"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gerichtsorganisationsgesetz, GOG)
 
-Vom 22.02.2001 (Stand 01.01.2018)
+Vom 22.02.2001 (Stand 01.04.2018)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -379,6 +379,8 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 <sup>3</sup> Mitarbeiterinnen und Mitarbeiter des Kantons und der Gemeinden können nicht in eine Abteilung des Kantonsgerichts Einsitz nehmen, die Verfassungs- und Verwaltungssachen zu beurteilen hat.
 
 <sup>4</sup> Richterinnen und Richter sowie Gerichtsschreiberinnen und Gerichtsschreiber können vor dem Gericht, dem sie angehören, keine Parteivertretung wahrnehmen.
+
+<sup>4<sup>bis</sup></sup> Mitglieder des Kantonsgerichts sowie dessen Gerichtsschreiberinnen und Gerichtsschreiber dürfen überdies vor Gerichten und Behörden keine Parteivertretung wahrnehmen, wenn das Verfahren auf dem Rechtsmittelweg vor eine Abteilung des Kantonsgerichts gezogen werden kann, der das Gerichtsmitglied oder die Gerichtsschreiberin oder der Gerichtsschreiber zugeteilt ist.
 
 <sup>5</sup> Die Unvereinbarkeitsvorschriften anderer Gesetze bleiben vorbehalten.
 
@@ -773,7 +775,7 @@ Fundstelle: GS 34.0161
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4066)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4070)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -864,6 +866,8 @@ Fundstelle: GS 34.0161
 | 21.06.2012 | 01.01.2013 | § 53a | eingefügt | GS 37.1049 |
 | 16.01.2014 | 01.01.2015 | § 21 Abs. 3 | eingefügt | GS 2014.045 |
 | 16.01.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.045 |
+| 03.12.2015 | 01.04.2018 | § 34 Abs. 4<sup>bis</sup> | eingefügt | GS 2016.031 |
+| 03.12.2015 | 01.04.2018 | Anhang 1 | Inhalt geändert | GS 2016.031 |
 | 01.06.2017 | 01.01.2018 | § 12 Abs. 3, Bst. c. | geändert | GS 2017.063 |
 | 01.06.2017 | 01.01.2018 | § 12 Abs. 3, Bst. h. | geändert | GS 2017.063 |
 | 01.06.2017 | 01.01.2018 | § 12 Abs. 3, Bst. i. | geändert | GS 2017.063 |
