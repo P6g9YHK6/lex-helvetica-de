@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [0.311.32](0.311.32%20Internationales%20%C3%9Cbereinkommen%20zur%20Bek%C3%A4mpfung%20des%20M%C3%A4dchenhandels%20%28mit%20Schlussprotokoll%29.md) | Internationales Übereinkommen vom 4. Mai 1910 zur Bekämpfung des Mädchenhandels (mit Schlussprotokoll) |  | 1926-02-01 | 2017-04-05 ([AS 2004 3711](https://fedlex.data.admin.ch/eli/oc/2004/517)) |
 | [0.311.33](0.311.33%20Internationales%20%C3%9Cbereinkommen%20zur%20Unterdr%C3%BCckung%20des%20Frauen-%20und%20Kinderhandels%20%28mit%20Schlussakte%29.md) | Internationales Übereinkommen vom 30. September 1921 zur Unterdrückung des Frauen- und Kinderhandels (mit Schlussakte) |  | 1926-02-01 | 2016-06-23 ([AS 2016 2369](https://fedlex.data.admin.ch/eli/oc/2016/384)) |
 | [0.311.34](0.311.34%20Internationales%20Abkommen%20%C3%BCber%20die%20Unterdr%C3%BCckung%20des%20Handels%20mit%20vollj%C3%A4hrigen%20Frauen%20%281933%29.md) | Internationales Abkommen vom 11. Oktober 1933 über die Unterdrückung des Handels mit volljährigen Frauen |  | 1934-09-15 | 2016-11-04 ([AS 2016 3857](https://fedlex.data.admin.ch/eli/oc/2016/649)) |
+| [0.311.35](0.311.35%20%C3%9Cbereinkommen%20des%20Europarats%20zur%20Verh%C3%BCtung%20und%20Bek%C3%A4mpfung%20von%20Gewalt%20gegen%20Frauen%E2%80%A6%20%28Istanbul-Konvention%29.md) | Übereinkommen des Europarats vom 11. Mai 2011 zur Verhütung und Bekämpfung von Gewalt gegen Frauen und häuslicher Gewalt (Istanbul-Konvention) (mit Anhang) |  | 2018-04-01 | 2018-04-01 ([AS 2018 1119](https://fedlex.data.admin.ch/eli/oc/2018/168)) |
 | [0.311.37](0.311.37%20Sklavereiabkommen%20%281926%29.md) | Sklavereiabkommen vom 25. September 1926 |  | 1930-11-01 | 2017-03-31 ([AS 1954 315](https://fedlex.data.admin.ch/eli/oc/1954/315_323_208)) |
 | [0.311.371](0.311.371%20Zusatz%C3%BCbereinkommen%20%C3%BCber%20die%20Abschaffung%20der%20Sklaverei%2C%20des%20Sklavenhandels%E2%80%A6%20%281956%29.md) | Zusatzübereinkommen vom 7. September 1956 über die Abschaffung der Sklaverei, des Sklavenhandels und sklavereiähnlicher Einrichtungen und Praktiken |  | 1964-07-28 | 2017-04-04 ([AS 1965 133](https://fedlex.data.admin.ch/eli/oc/1965/133_137_137)) |
 | [0.311.40](0.311.40%20%C3%9Cbereinkommen%20des%20Europarats%20zum%20Schutz%20von%20Kindern%20vor%20sexueller%20Ausbeutung%20und%20sexuellem%E2%80%A6%20%282007%29.md) | Übereinkommen des Europarats vom 25. Oktober 2007 zum Schutz von Kindern vor sexueller Ausbeutung und sexuellem Missbrauch |  | 2014-07-01 | 2016-07-28 ([AS 2016 2893](https://fedlex.data.admin.ch/eli/oc/2016/479)) |
