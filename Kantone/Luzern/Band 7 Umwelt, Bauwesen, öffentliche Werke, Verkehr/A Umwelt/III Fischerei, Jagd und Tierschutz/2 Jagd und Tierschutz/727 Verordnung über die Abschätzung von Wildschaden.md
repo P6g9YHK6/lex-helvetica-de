@@ -3,7 +3,7 @@ canton: "LU"
 nr: "727"
 title: "Verordnung über die Abschätzung von Wildschaden"
 link: "https://srl.lu.ch/app/de/texts_of_law/727"
-version_date: "2013-06-01"
+version_date: "2018-04-01"
 type: "Verordnung"
 adopted: "1976-03-22"
 in_force_since: "1976-04-01"
@@ -12,11 +12,11 @@ source_format: "lexwork"
 
 # Verordnung über die Abschätzung von Wildschaden
 
-vom 22.03.1976 (Stand 01.06.2013)
+vom 22.03.1976 (Stand 01.04.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 63 des Gesetzes über Jagd und Vogelschutz vom 21. März 1960[^preamble-1],
+gestützt auf § 43 Absatz 7 des Kantonalen Jagdgesetzes vom 4. Dezember 2017[^preamble-1],
 
 auf Antrag des Volkswirtschaftsdepartementes,
 
@@ -42,11 +42,11 @@ beschliesst:
 - b. der Name des Jagdpächters, bei einer Mehrzahl von Jagdpächtern (Jagdgesellschaft) der Name desjenigen, der ins Recht gefasst werden soll,
 - c. der Schadenort,
 - d. der Forderungsbetrag,
-- e. sofern der Streitwert mehr als Fr. 100.– beträgt, der Name des vom Geschädigten zu ernennenden Kommissionsmitgliedes.
+- e. sofern der Streitwert mehr als Fr. 500.– beträgt, der Name des vom Geschädigten zu ernennenden Kommissionsmitgliedes.
 
 ### § 4 Bestellung der Schätzungskommission <a id="art-4"></a>
 
-<sup>1</sup> Beträgt der Streitwert mehr als Fr. 100.– und hat der Geschädigte das von ihm zu ernennende Mitglied der Kommission bezeichnet, so fordert der Obmann den Jagdpächter zur Bekanntgabe des von ihm zu ernennenden Mitgliedes auf.
+<sup>1</sup> Beträgt der Streitwert mehr als Fr. 500.– und hat der Geschädigte das von ihm zu ernennende Mitglied der Kommission bezeichnet, so fordert der Obmann den Jagdpächter zur Bekanntgabe des von ihm zu ernennenden Mitgliedes auf.
 
 <sup>2</sup> Kommt der Jagdpächter der Aufforderung nicht nach, so ernennt der Obmann selber das Mitglied.
 
@@ -56,7 +56,7 @@ beschliesst:
 
 ### § 5 Ort und Zeitpunkt der Verhandlung <a id="art-5"></a>
 
-<sup>1</sup> Die Verhandlung hat, sofern nicht besondere Gründe gegeben sind, bei Streitigkeiten bis zu Fr. 100.– innert zehn Tagen nach Geltendmachung des Schadens, bei Streitigkeiten über Fr. 100.– innert zehn Tagen nach Bestellung der Schätzungskommission am Schadenort stattzufinden.
+<sup>1</sup> Die Verhandlung hat, sofern nicht besondere Gründe gegeben sind, bei Streitigkeiten bis zu Fr. 500.– innert zehn Tagen nach Geltendmachung des Schadens, bei Streitigkeiten über Fr. 500.– innert zehn Tagen nach Bestellung der Schätzungskommission am Schadenort stattzufinden.
 
 ### § 6 Vorladung der Parteien <a id="art-6"></a>
 
@@ -118,9 +118,7 @@ beschliesst:
 
 ### § 15 Milderung der Ersatzpflicht <a id="art-15"></a>
 
-<sup>1</sup> Die Unterlassung der Meldung von besonders schutzwürdigen Pflanzungen und Jungwald durch den Grundbesitzer ist bei der Bemessung des Schadenersatzes zugunsten des Jagdpächters angemessen zu berücksichtigen (§ 38 des Jagdgesetzes[^art_15-1]).
-
-[^art_15-1]: SRL Nr. [725](https://srl.lu.ch/data/725/de)
+<sup>1</sup> Die Unterlassung der Meldung von besonders schutzwürdigen Pflanzungen und Jungwald durch den Grundbesitzer ist bei der Bemessung des Schadenersatzes zugunsten des Jagdpächters angemessen zu berücksichtigen.
 
 ## 3 Inkrafttreten
 
@@ -139,3 +137,8 @@ G 1976 42
 | 22.03.1976 | 01.04.1976 | Erlass | Erstfassung | G 1976 42 |
 | 14.12.2010 | 01.01.2011 | § 1 | geändert | G 2010 358 |
 | 30.04.2013 | 01.06.2013 | § 11 | geändert | G 2013 187 |
+| 23.01.2018 | 01.04.2018 | Ingress | geändert | G 2018-015 |
+| 23.01.2018 | 01.04.2018 | § 3 Abs. 1, e. | geändert | G 2018-015 |
+| 23.01.2018 | 01.04.2018 | § 4 Abs. 1 | geändert | G 2018-015 |
+| 23.01.2018 | 01.04.2018 | § 5 Abs. 1 | geändert | G 2018-015 |
+| 23.01.2018 | 01.04.2018 | § 15 Abs. 1 | geändert | G 2018-015 |
