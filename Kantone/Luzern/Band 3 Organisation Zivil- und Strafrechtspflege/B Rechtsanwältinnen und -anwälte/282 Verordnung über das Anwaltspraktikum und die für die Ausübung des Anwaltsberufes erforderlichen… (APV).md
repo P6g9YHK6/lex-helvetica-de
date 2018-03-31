@@ -4,7 +4,7 @@ nr: "282"
 title: "Verordnung über das Anwaltspraktikum und die für die Ausübung des Anwaltsberufes erforderlichen Prüfungen"
 short: "APV"
 link: "https://srl.lu.ch/app/de/texts_of_law/282"
-version_date: "2016-01-01"
+version_date: "2018-04-01"
 type: "Verordnung"
 adopted: "2002-05-16"
 in_force_since: "2002-06-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (APV)
 
-vom 16.05.2002 (Stand 01.01.2016)
+vom 16.05.2002 (Stand 01.04.2018)
 
 Das Obergericht des Kantons Luzern,
 
@@ -216,6 +216,8 @@ beschliesst:
 
 <sup>3</sup> Hat die Kandidatin oder der Kandidat den mündlichen Teil nicht bestanden, ist die gesamte mündliche Prüfung zu wiederholen.
 
+<sup>4</sup> Die Prüfungskommission kann eine Tonaufnahme anordnen. Sie gibt dies den anwesenden Personen vorgängig bekannt.
+
 ### § 24 Eröffnung der Prüfungsergebnisse <a id="art-24"></a>
 
 <sup>1</sup> Die Bewertung der schriftlichen Arbeiten wird der Kandidatin oder dem Kandidaten schriftlich eröffnet. Bei der Eröffnung wird auf das Recht auf Akteneinsicht gemäss § 26 hingewiesen.
@@ -330,7 +332,7 @@ beschliesst:
 
 <sup>1</sup> Für die übrigen in Anwendung dieser Verordnung erforderlichen Amtshandlungen richten sich die Kosten und Gebühren nach der Verordnung über die Kosten in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren (Justiz-Kostenverordnung)[^art_38-1].
 
-[^art_38-1]: SRL Nr. 265
+[^art_38-1]: SRL Nr. [265](https://srl.lu.ch/data/265/de)
 
 ## 7 Schlussbestimmungen
 
@@ -372,3 +374,4 @@ G 2002 155
 | 14.12.2012 | 01.01.2013 | § 29 Abs. 1 | geändert | G 2012 429 |
 | 14.12.2012 | 01.01.2013 | § 33 Abs. 1 | geändert | G 2012 429 |
 | 12.10.2015 | 01.01.2016 | § 36 Abs. 1 | geändert | G 2015 247 |
+| 12.03.2018 | 01.04.2018 | § 23 Abs. 4 | eingefügt | G 2018-020 |
