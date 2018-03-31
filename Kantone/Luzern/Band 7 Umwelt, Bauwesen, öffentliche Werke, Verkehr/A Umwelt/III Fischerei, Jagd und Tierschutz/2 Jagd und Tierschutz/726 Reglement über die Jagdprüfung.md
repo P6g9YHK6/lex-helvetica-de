@@ -3,7 +3,7 @@ canton: "LU"
 nr: "726"
 title: "Reglement über die Jagdprüfung"
 link: "https://srl.lu.ch/app/de/texts_of_law/726"
-version_date: "2015-06-01"
+version_date: "2018-04-01"
 type: "Reglement"
 adopted: "2011-07-05"
 in_force_since: "2004-04-01"
@@ -12,11 +12,11 @@ source_format: "lexwork"
 
 # Reglement über die Jagdprüfung
 
-vom 05.07.2011 (Stand 01.06.2015)
+vom 05.07.2011 (Stand 01.04.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 16 Absatz 2 des Kantonalen Jagdgesetzes vom 5. Dezember 1989[^preamble-1],
+gestützt auf § 13 Absatz 1 des Kantonalen Jagdgesetzes vom 4. Dezember 2017[^preamble-1],
 
 auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
 
@@ -68,11 +68,9 @@ beschliesst:
 
 ### § 7 Inhalt und Umfang des Jagdlehrgangs <a id="art-7"></a>
 
-<sup>1</sup> Der Jagdlehrgang umfasst die Mitarbeit bei der Hege und der Reviergestaltung, die Mitwirkung im Jagdbetrieb sowie die Teilnahme an Kursen über Themen gemäss der Ausbildungsgrundlage der Schweizerischen Jagd- und Fischereiverwalterkonferenz und an Kursen zur Erlangung des Sachkundenachweises über Kenntnisse betreffend die Haltung von Hunden und den Umgang mit ihnen nach den Bestimmungen der eidgenössischen Tierschutzverordnung vom 23. April 2008[^art_7-1].
+<sup>1</sup> Der Jagdlehrgang umfasst die Mitarbeit bei der Hege und der Reviergestaltung, die Mitwirkung im Jagdbetrieb sowie die Teilnahme an Kursen über Themen gemäss der Ausbildungsgrundlage der Schweizerischen Jagd- und Fischereiverwalterkonferenz.
 
 <sup>2</sup> Der Jagdlehrgang umfasst mindestens 100 Stunden.
-
-[^art_7-1]: SR [455.1](https://db.clex.ch/link/Bund/455.1/de)
 
 ### § 8 Einreichung des Lehrganghefts <a id="art-8"></a>
 
@@ -97,7 +95,7 @@ beschliesst:
 <sup>1</sup> Zur Jagdprüfung wird zugelassen, wer
 
 - a. volljährig ist,
-- b. nicht nach § 17 des Kantonalen Jagdgesetzes vom 5. Dezember 1989[^art_10-1] von der Jagd ausgeschlossen ist.
+- b. nicht nach § 16 des Kantonalen Jagdgesetzes vom 4. Dezember 2017[^art_10-1] von der Jagd ausgeschlossen ist.
 
 <sup>2</sup> Die Dienststelle Landwirtschaft und Wald entscheidet über die Zulassung zur Jagdprüfung.
 
@@ -253,3 +251,5 @@ G 2011 218
 | 26.11.2013 | 01.04.2014 | § 11 Abs. 3 | eingefügt | G 2013 615 |
 | 24.03.2015 | 01.06.2015 | § 1 Abs. 1 | geändert | G 2015 113 |
 | 24.03.2015 | 01.06.2015 | § 17 Abs. 1 | geändert | G 2015 113 |
+| 23.01.2018 | 01.04.2018 | Ingress | geändert | G 2018-015 |
+| 23.01.2018 | 01.04.2018 | § 7 Abs. 1 | geändert | G 2018-015 |
