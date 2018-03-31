@@ -4,7 +4,7 @@ nr: "161"
 title: "Gesetz über die politischen Rechte"
 short: "GPR"
 link: "https://www.lexfind.ch/fe/de/tol/22647"
-version_date: "2018-01-01"
+version_date: "2018-04-01"
 type: "Gesetz"
 in_force_since: "2005-04-01"
 source_format: "pdf"
@@ -214,15 +214,13 @@ d. Ruhe und Ordnung im und um das Stimmlokal sicherstellen.
 
 ###### Delegation von Aufgaben
 
-###### § 18.[^n18] <a id="art-18"></a>
+###### § 18.[^n42] <a id="art-18"></a>
 
-<sup>1</sup> Die Schul- und Kirchgemeinden können die Aufgaben der Wahlleitung ganz oder teilweise einer politischen Gemeinde übertragen, die in ihrem Gebiet liegt oder in deren Gebiet sie liegen.[^n21]
+<sup>1</sup> Die Schulgemeinden können die Aufgaben der Wahlleitung ganz oder teilweise einer politischen Gemeinde übertragen, die in ihrem Gebiet liegt oder in deren Gebiet sie liegen.
 
-<sup>2</sup> Bei kantonalen kirchlichen Wahlen und Abstimmungen sowie bei Wahlen in die Behörden der kirchlichen Bezirke oder Regionen können die Aufgaben der wahlleitenden Behörde dem Kanton beziehungsweise dem entsprechenden Bezirk übertragen werden.
+<sup>2</sup> Die Aufgaben des Wahlbüros werden in jedem Fall durch die Wahlbüros der politischen Gemeinden erledigt.
 
-<sup>3</sup> Die politischen Gemeinden, die Bezirke oder der Kanton sind verpflichtet, die Aufgaben gegen Ersatz der Auslagen und angemessene Entschädigung zu übernehmen.
-
-<sup>4</sup> Die Aufgaben des Wahlbüros werden in jedem Fall durch die Wahlbüros der politischen Gemeinden erledigt.
+<sup>3</sup> Die politischen Gemeinden sind verpflichtet, die Aufgaben gegen Ersatz der Auslagen und angemessene Entschädigung zu übernehmen.
 
 #### B. Urnen
 
@@ -312,7 +310,7 @@ c. Mitglied des Gemeindeparlaments[^n34] und des Gemeindevorstands[^n34],
 
 d. Mitglied des Gemeindevorstands[^n34], Friedensrichterin oder Friedensrichter, Betreibungsbeamtin oder Betreibungsbeamter[^n34] innerhalb derselben Gemeinde.
 
-. . .[^n26] e.
+e. . . .[^n26]
 
 ##### b. Aufsichtsverhältnis
 
@@ -324,7 +322,9 @@ d. Mitglied des Gemeindevorstands[^n34], Friedensrichterin oder Friedensrichter,
 
 a. die Mitglieder eines Parlamentes gegenüber den Exekutivorganen des betreffenden Gemeinwesens sowie den Angestellten, die der unmittelbaren Aufsicht eines Direktions- oder Departementsvorstandes dieses Gemeinwesens unterstehen, wie Generalsekretärinnen und -sekretäre, Amtsleiterinnen und -leiter,
 
-b. die Mitglieder der Rechnungsprüfungskommission gegenüber jedem andern Amt oder jeder andern Anstellung in der Gemeinde, mit Ausnahme der Mitgliedschaft im Wahlbüro, c. die kantonale Ombudsperson und die Datenschutzbeauftragte oder den Datenschutzbeauftragten gegenüber jedem anderen Amt und jeder anderen Anstellung auf der Ebene des Kantons, eines Bezirks oder einer Gemeinde,
+b. die Mitglieder der Rechnungsprüfungskommission gegenüber jedem andern Amt oder jeder andern Anstellung in der Gemeinde, mit Ausnahme der Mitgliedschaft im Wahlbüro,
+
+c. die kantonale Ombudsperson und die Datenschutzbeauftragte oder den Datenschutzbeauftragten gegenüber jedem anderen Amt und jeder anderen Anstellung auf der Ebene des Kantons, eines Bezirks oder einer Gemeinde,
 
 d. die Leiterin oder den Leiter der Finanzkontrolle gegenüber jedem Amt und jeder andern Anstellung auf der Ebene des Kantons oder eines Bezirks.
 
@@ -505,12 +505,11 @@ In den Gemeinden werden folgende Organe und Behörden, soweit vorhanden, wie fol
 a. an der Urne:
 
 - 1. Gemeindeparlament (Mitglieder),
-- 2. Gemeindevorstand (Mitglieder und Präsidentin oder Präsident), 3. Schulpflege (Mitglieder und gegebenenfalls Präsidentin oder Präsident),
+- 2. Gemeindevorstand (Mitglieder und Präsidentin oder Präsident),
+- 3. Schulpflege (Mitglieder und gegebenenfalls Präsidentin oder Präsident),
 - 4. Rechnungsprüfungskommission in Versammlungsgemeinden (Mitglieder und Präsidentin oder Präsident),
 - 5. Friedensrichterin oder Friedensrichter,
-- 6. Bürgerrechtskommission (Mitglieder),
-
-b. durch die Gemeindeversammlung oder das Gemeindeparlament, sofern die Gemeindeordnung keine Wahl durch den Gemeindevorstand vorsieht: die Mitglieder des Wahlbüros,
+- 6. Bürgerrechtskommission (Mitglieder), b. durch die Gemeindeversammlung oder das Gemeindeparlament, sofern die Gemeindeordnung keine Wahl durch den Gemeindevorstand vorsieht: die Mitglieder des Wahlbüros,
 
 c. durch den Gemeindevorstand, sofern die Gemeindeordnung weder eine Urnenwahl noch die Wahl durch das Gemeindeparlament vorsieht:
 
@@ -608,7 +607,7 @@ c. bei der Wahl der Notarinnen und Notare.
 
 <sup>2</sup> Jede Person darf höchstens auf einem der Wahlvorschläge und dort höchstens einmal genannt sein.
 
-##### c. Unterzeichnung und
+##### c. Unterzeichnung und Vertretung
 
 ###### § 51. <a id="art-51"></a>
 
@@ -913,7 +912,9 @@ d. wesentliche Teile fehlen.
 
 <sup>2</sup> Bei der brieflichen Stimmabgabe sind die Wahl- oder Stimmzettel zudem ungültig, wenn
 
-a. der Stimmrechtsausweis nicht beiliegt oder nicht unterschrieben ist, b. im Antwortkuvert mehr Stimmzettelkuverts als Stimmrechtsausweise liegen,
+a. der Stimmrechtsausweis nicht beiliegt oder nicht unterschrieben ist,
+
+b. im Antwortkuvert mehr Stimmzettelkuverts als Stimmrechtsausweise liegen,
 
 c. das Stimmzettelkuvert zur gleichen Sache mehrere Wahl- oder Stimmzettel unterschiedlichen Inhalts enthält. Lauten sie gleich, ist einer von ihnen gültig.
 
@@ -1361,61 +1362,11 @@ Auf die konstituierende Sitzung des Kantonsrates hin stellt der Regierungsrat Be
 
 ##### § 112.[^n26] <a id="art-112"></a>
 
-#### Pfarrwahlen
-
-#### a. Wahlleitende Behörde
-
-##### § 113.[^n18] <a id="art-113"></a>
-
-Bei Neuwahlen und Bestätigungswahlen der Pfarrer beziehungsweise Pfarrerinnen ist die Kirchenpflege die wahlleitende Behörde.
+##### § 113.[^n43] <a id="art-113"></a>
 
 ##### § 114.[^n19] <a id="art-114"></a>
 
-#### b. Unvereinbarkeit und vorzeitige Entlassung
-
-##### § 115.[^n18] <a id="art-115"></a>
-
-Die kantonalen kirchlichen Körperschaften regeln die Unvereinbarkeit und die vorzeitige Entlassung in ihren Kirchenordnungen.
-
-#### c. Neuwahl von Gemeindepfarrerinnen beziehungsweise Gemeindepfarrern
-
-##### § 116.[^n18] <a id="art-116"></a>
-
-<sup>1</sup> Die Kirchgemeinden wählen ihre Pfarrerinnen beziehungsweise Pfarrer auf eine Amtsdauer von höchstens sechs Jahren.
-
-<sup>2</sup> Die Kirchenordnung bestimmt, ob die Wahl der Pfarrerinnen beziehungsweise Pfarrer durch die Kirchgemeindeversammlung oder durch die Urne erfolgen soll. Sie kann diesen Entscheid auch den Kirchgemeinden zur Regelung in der Kirchgemeindeordnung übertragen.
-
-<sup>3</sup> Die während einer Amtsperiode gewählten Pfarrerinnen beziehungsweise Pfarrer sind für den Rest der laufenden Amtsdauer gewählt.
-
-<sup>4</sup> Das weitere Verfahren bei Neuwahlen von Pfarrerinnen beziehungsweise Pfarrern wird durch die Kirchenordnung geregelt.
-
-#### d. Stille Bestätigungswahl
-
-##### § 117. <a id="art-117"></a>
-
-<sup>1</sup> Schreibt die Kirchenordnung nicht zwingend die Bestätigungswahl an der Urne vor, beschliesst die Kirchenpflege vor Ablauf der Amtsdauer, welche Pfarrerinnen und Pfarrer sie den Stimmberechtigten zur Bestätigung vorschlagen will.[^n21]
-
-<sup>2</sup> Die Vorschläge der Kirchenpflege werden veröffentlicht.
-
-<sup>3</sup> Die Vorgeschlagenen gelten als bestätigt, sofern nicht innert 20 Tagen, von der Veröffentlichung an gerechnet, ein Zehntel der Stimmberechtigten bei der Präsidentin oder dem Präsidenten der Kirchenpflege schriftlich das Begehren um Vornahme der Bestätigungswahl an der Urne stellt. In den Gemeinden mit mehr als 2000 Stimmberechtigten genügen 200 Unterschriften. In der Veröffentlichung wird darauf hingewiesen.
-
-#### e. Bestätigungswahl an der Urne
-
-##### § 118.[^n21] <a id="art-118"></a>
-
-<sup>1</sup> Die Kirchenpflege ordnet die Bestätigungswahl an der Urne an, wenn
-
-a. sie beschlossen hat, den Stimmberechtigten die Nichtbestätigung von Pfarrerinnen und Pfarrern zu beantragen,
-
-b. Stimmberechtigte ein Begehren gemäss § 117 Abs. 3 gestellt haben, oder
-
-c. die Kirchenordnung zwingend die Bestätigungswahl an der Urne vorschreibt.
-
-<sup>2</sup> Bei einer Bestätigungswahl an der Urne werden die Namen aller im Amt stehenden Pfarrerinnen und Pfarrer, die sich der Bestätigungswahl stellen, auf den Wahlzettel gedruckt und mit dem Antrag der Kirchenpflege auf Bestätigung oder Nichtbestätigung ergänzt.
-
-<sup>3</sup> Die Stimmberechtigten werden gefragt, ob sie die Pfarrerin oder den Pfarrer im Amt bestätigen wollen. Sie können mit Ja oder Nein antworten oder sich der Stimme enthalten.
-
-<sup>4</sup> Stimmen für andere als auf dem Wahlzettel aufgeführte Personen und Wiederholungen des gleichen Namens sind ungültig.
+§§ 115–118.[^n43]
 
 ## III. Teil: Kantonale Initiativen
 
@@ -1637,17 +1588,27 @@ d. innert 36 Monaten nach Einreichung der Initiative, wenn der Kantonsrat beschl
 
 ###### Umsetzung nach der Volksabstimmung
 
-###### § 138.[^n21] <a id="art-138"></a>
+###### § 138.[^n40] <a id="art-138"></a>
 
-<sup>1</sup> Wird die Initiative oder der Gegenvorschlag in der Form der allgemeinen Anregung von den Stimmberechtigten angenommen, arbeitet der Regierungsrat innert eines Jahres nach der Volksabstimmung eine Umsetzungsvorlage aus.
+<sup>1</sup> Nehmen die Stimmberechtigten die Initiative oder den Gegenvorschlag in der Form der allgemeinen Anregung an, unterbreitet der Regierungsrat dem Kantonsrat innert eines Jahres nach der Volksabstimmung eine Umsetzungsvorlage.
 
-<sup>2</sup> Die Schlussabstimmung des Kantonsrates über die Umsetzungsvorlage erfolgt innert zwei Jahren nach der Volksabstimmung.
+<sup>2</sup> Der Kantonsrat beschliesst innert zweier Jahre nach der Volksabstimmung eine Umsetzungsvorlage. Der Beschluss über die Abstimmungsempfehlung schliesst die Beratungen ab.
+
+<sup>3</sup> Die Umsetzungsvorlage untersteht nach Massgabe der Kantonsverfassung dem Referendum.
+
+<sup>4</sup> Beschliesst der Kantonsrat einen Gegenvorschlag zur Umsetzungsvorlage, findet eine Volksabstimmung über beide Vorlagen statt.
 
 #### D. Gemeinsame Bestimmungen[^n20]
 
+##### Gegenstand von Umsetzungsvorlage und Gegenvorschlag
+
+###### § 138 a.[^n39] <a id="art-138a"></a>
+
+Der Gegenstand einer Umsetzungsvorlage oder eines Gegenvorschlags muss dem Gegenstand einer Initiative gemäss Art. 23 KV[^n5] entsprechen.
+
 ##### Gegenvorschlag
 
-###### § 138 a.[^n20] <a id="art-138a"></a>
+###### § 138 b.[^n20]<sup>,</sup><sup>41</sup> <a id="art-138b"></a>
 
 Der Gegenvorschlag muss
 
@@ -1657,9 +1618,9 @@ b. denselben Regelungsgegenstand betreffen wie die Initiative bzw. die Umsetzung
 
 c. eine selbstständige, von der Initiative unabhängige Vorlage bilden.
 
-##### Begründung durch das Initiativkomitee
+##### Begründung durch das Initia
 
-###### § 138 b.[^n20] <a id="art-138b"></a>
+###### § 138 c.[^n20]<sup>,</sup><sup>41</sup> <a id="art-138c"></a>
 
 <sup>1</sup> Das Initiativkomitee kann die Initiative zuhanden des Kantonsrates in schriftlicher Form begründen.
 
@@ -1667,9 +1628,9 @@ c. eine selbstständige, von der Initiative unabhängige Vorlage bilden.
 
 ##### Rückzug der Initiative
 
-##### a. Im
+##### a. Im Allgemeinen
 
-###### § 138 c.[^n20] <a id="art-138c"></a>
+###### § 138 d.[^n20]<sup>,</sup><sup>41</sup> <a id="art-138d"></a>
 
 <sup>1</sup> Die Mehrheit der Mitglieder des Initiativkomitees kann die Volksinitiative mit schriftlicher Erklärung an die Direktion zurückziehen.
 
@@ -1681,7 +1642,7 @@ c. eine selbstständige, von der Initiative unabhängige Vorlage bilden.
 
 ##### b. Bedingter Rückzug
 
-###### § 138 d.[^n20] <a id="art-138d"></a>
+###### § 138 e.[^n20]<sup>,</sup><sup>41</sup> <a id="art-138e"></a>
 
 Liegt eine ausformulierte Initiative vor und hat der Kantonsrat dazu einen dem fakultativen Referendum unterstehenden Gegenvorschlag beschlossen, kann das Komitee die Initiative unter der Bedingung zurückziehen, dass gegen den Gegenvorschlag kein Referendum zustande kommt.
 
@@ -1713,7 +1674,9 @@ Liegt eine ausformulierte Initiative vor und hat der Kantonsrat dazu einen dem f
 
 <sup>1</sup> Der Kantonsrat beschliesst wie folgt:
 
-a. bei Initiativen in der Form des ausgearbeiteten Entwurfs: Zustimmung oder Ablehnung der Initiative, b. bei Initiativen in der Form der allgemeinen Anregung: Ablehnung der Initiative oder Zustimmung oder Ablehnung der vom Regierungsrat beantragten Umsetzungsvorlage.
+a. bei Initiativen in der Form des ausgearbeiteten Entwurfs: Zustimmung oder Ablehnung der Initiative,
+
+b. bei Initiativen in der Form der allgemeinen Anregung: Ablehnung der Initiative oder Zustimmung oder Ablehnung der vom Regierungsrat beantragten Umsetzungsvorlage.
 
 <sup>2</sup> Lehnt der Kantonsrat die Initiative und eine allfällige Umsetzungsvorlage ab, kann er einen ausformulierten Gegenvorschlag beschliessen.
 
@@ -1875,9 +1838,9 @@ b. An die Stelle des Amtsblattes tritt das Publikationsorgan der Gemeinde.
 
 #### b. Gegenstände der Urnenabstimmung
 
-##### § 152.[^n24]<sup>,</sup><sup>33</sup> <a id="art-152"></a>
+##### § 152. <a id="art-152"></a>
 
-<sup>1</sup> Betrifft die Einzelinitiative einen Gegenstand, welcher der Urnenabstimmung untersteht, bringt der Gemeindevorstand die Initiative zur Abstimmung an der Urne. Er kann den Stimmberechtigten einen Gegenvorschlag beantragen. Für den Gegenvorschlag gilt § 138 a.
+<sup>1</sup> Betrifft die Einzelinitiative einen Gegenstand, welcher der Urnenabstimmung untersteht, bringt der Gemeindevorstand die Initiative zur Abstimmung an der Urne. Er kann den Stimmberechtigten einen Gegenvorschlag beantragen. Für den Gegenvorschlag gilt § 138 b.[^n40]
 
 <sup>2</sup> Die Urnenabstimmung findet innert sechs Monaten nach dem Beschluss über die Gültigkeit der Initiative statt.
 
@@ -1901,9 +1864,7 @@ Wird die Einzelinitiative oder der Gegenvorschlag in der Form der allgemeinen An
 
 ##### § 155.[^n34] <a id="art-155"></a>
 
-Für Volks- und Einzelinitiativen in Parlamentsgemeinden gelten §§ 122–139 b sinngemäss, unter Beachtung folgender Besonderheiten:
-
-a. Behördeninitiativen sind ausgeschlossen.
+Für Volks- und Einzelinitiativen in Parlamentsgemeinden gelten §§ 122–139 b sinngemäss, unter Beachtung folgender Besonderheiten: a. Behördeninitiativen sind ausgeschlossen.
 
 b. Die vorläufige Unterstützung von Einzelinitiativen erfordert die Zustimmung eines Drittels der Mitglieder des Parlaments. Die Gemeindeordnung kann ein höheres Quorum festlegen.
 
@@ -2138,3 +2099,13 @@ Hat der Kantonsrat vor Inkrafttreten dieser Gesetzesänderung eine Vorlage besch
 [^n37]: Eingefügt durch G vom 28. August 2017 (OS 72, 523; ABl 2016-12-16). In Kraft seit 1. Januar 2018.
 
 [^n38]: Fassung gemäss G vom 28. August 2017 (OS 72, 523; ABl 2016-12-16). In Kraft seit 1. Januar 2018.
+
+[^n39]: Eingefügt durch G vom 26. Juni 2017 (OS 73, 115; ABl 2016-10-14). In Kraft seit 1. April 2018.
+
+[^n40]: Fassung gemäss G vom 26. Juni 2017 (OS 73, 115; ABl 2016-10-14). In Kraft seit 1. April 2018.
+
+[^n41]: Nummerierung gemäss G vom 26. Juni 2017 (OS 73, 115; ABl 2016-10-14). In Kraft seit 1. April 2018.
+
+[^n42]: Fassung gemäss Kirchengesetz vom 28. August 2017 (OS 73, 117; ABl 2016-09- 23). In Kraft seit 1. April 2018.
+
+[^n43]: Aufgehoben durch Kirchengesetz vom 28. August 2017 (OS 73, 117; ABl 2016- 09-23). In Kraft seit 1. April 2018.
