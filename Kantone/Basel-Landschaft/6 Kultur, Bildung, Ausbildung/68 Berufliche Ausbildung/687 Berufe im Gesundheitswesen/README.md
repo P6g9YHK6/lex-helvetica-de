@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -12,5 +12,3 @@
 | [687.13](687.13%20Verordnung%20%C3%BCber%20die%20Berufsschule%20f%C3%BCr%20Pflege.md) | Verordnung über die Berufsschule für Pflege |  | 2000-04-01 | 2000-04-01 |
 | [687.14](687.14%20Vertrag%20zwischen%20den%20Kantonen%20Basel-Landschaft%20und%20Basel-Stadt%E2%80%A6%20%28Vertrag%20Gesundheitsberufe%29.md) | Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die Abgeltung der Kosten der nichtakademischen Berufsausbildungen im Gesundheitswesen auf Sekundarstufe II und auf Tertiärstufe | Vertrag Gesundheitsberufe | 2005-01-01 | 2005-01-01 |
 | [687.20](687.20%20Regionales%20Schulabkommen%20%C3%BCber%20die%20Finanzierung%20der%20Aus-%20und%20Weiterbildung%20f%C3%BCr%20Gesundheitsberufe.md) | Regionales Schulabkommen über die Finanzierung der Aus- und Weiterbildung für Gesundheitsberufe |  | 2001-01-01 | 2001-01-01 |
-| [687.7](687.7%20Leistungsvereinbarung%20%C3%BCber%20den%20Berufsfachschulunterricht%20im%20Lehrberuf%20Medizinische%E2%80%A6.md) | Leistungsvereinbarung über den Berufsfachschulunterricht im Lehrberuf Medizinische Praxisassistentin / Medizinischer Praxisassistent EFZ |  | 1996-01-01 | 2010-08-01 |
-| [687.8](687.8%20Leistungsvereinbarung%20%C3%BCber%20den%20Berufsfachschulunterricht%20im%20Lehrberuf%E2%80%A6.md) | Leistungsvereinbarung über den Berufsfachschulunterricht im Lehrberuf Dentalassistentin / Dentalassistent EFZ |  | 2010-08-01 | 2010-08-01 |
