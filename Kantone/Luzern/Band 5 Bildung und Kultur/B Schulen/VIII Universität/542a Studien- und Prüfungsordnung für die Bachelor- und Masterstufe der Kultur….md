@@ -3,7 +3,7 @@ canton: "LU"
 nr: "542a"
 title: "Studien- und Prüfungsordnung für die Bachelor- und Masterstufe der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/542a"
-version_date: "2017-08-01"
+version_date: "2018-05-01"
 type: "Anderes"
 adopted: "2016-06-29"
 in_force_since: "2006-10-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Studien- und Prüfungsordnung für die Bachelor- und Masterstufe der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern
 
-vom 29.06.2016 (Stand 01.08.2017)
+vom 29.06.2016 (Stand 01.05.2018)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -269,11 +269,13 @@ beschliesst:
 
 <sup>6</sup> Studierenden steht ein Einsichtsrecht in die Prüfungsakten zu.
 
-### § 33 Prüfungssprache <a id="art-33"></a>
+### § 33 Prüfungssprache, Verlängerung der Prüfungsdauer <a id="art-33"></a>
 
 <sup>1</sup> Wird vor der Prüfung nichts anderes bekannt gegeben, ist die Prüfungssprache Deutsch.
 
 <sup>2</sup> Auf Antrag kann die Prüferin oder der Prüfer eine andere Prüfungssprache bewilligen. Der Antrag muss spätestens vier Wochen vor der Prüfung schriftlich gestellt werden.
+
+<sup>3</sup> Auf Antrag kann der Prüfungsausschuss beim Vorliegen triftiger Gründe, insbesondere wegen einer anderen Maturitätssprache als Deutsch, die Dauer von Vorlesungsprüfungen und schriftlichen Abschlussprüfungen verlängern. Die Einzelheiten regelt ein Merkblatt.
 
 ### § 34 Bestehen, Nichtbestehen und Wiederholen von Lehrveranstaltungen <a id="art-34"></a>
 
@@ -379,31 +381,31 @@ beschliesst:
 <sup>1</sup> Bachelorabschluss:
 
 - a. Bei den Fächerstudiengängen und integrierten Studiengängen Kulturwissenschaften, Gesellschafts- und Kommunikationswissenschaften sowie Philosophy, Politics and Economics errechnet sich die Gesamtnote wie folgt:
-  - 1. sechs benotete Seminararbeiten, jeweils einfach gewichtet: 6⁄20
-  - 2. Bachelorarbeit, zehnfach gewichtet: 10⁄20
-  - 3. mündliche Bachelorprüfung, zweifach gewichtet: 2⁄20
-  - 4. schriftliche oder zweite mündliche Bachelorprüfung, zweifach gewichtet: 2⁄20
+  - 1. sechs benotete Seminararbeiten, jeweils einfach gewichtet: 6/20
+  - 2. Bachelorarbeit, zehnfach gewichtet: 10/20
+  - 3. mündliche Bachelorprüfung, zweifach gewichtet: 2/20
+  - 4. schriftliche oder zweite mündliche Bachelorprüfung, zweifach gewichtet: 2/20
 - b. Sind extern erbrachte Studienleistungen anzurechnen, legt der Prüfungsausschuss die Zusammensetzung der Gesamtnote fest.
 
 <sup>2</sup> Masterabschluss:
 
 - a. Bei den Fächerstudiengängen errechnet sich die Gesamtnote wie folgt:
-  - 1. zwei benotete Masterseminararbeiten im Major, jeweils zweifach gewichtet: 4⁄21
-  - 2. eine benotete Masterseminararbeit im Minor, einfach gewichtet: 1⁄21
-  - 3. Masterarbeit, zehnfach gewichtet: 10⁄21
-  - 4. mündliche Masterprüfung im Major, vierfach gewichtet: 4⁄21
-  - 5. schriftliche Masterprüfung im Minor, zweifach gewichtet: 2⁄21
+  - 1. zwei benotete Masterseminararbeiten im Major, jeweils zweifach gewichtet: 4/21
+  - 2. eine benotete Masterseminararbeit im Minor, einfach gewichtet: 1/21
+  - 3. Masterarbeit, zehnfach gewichtet: 10/21
+  - 4. mündliche Masterprüfung im Major, vierfach gewichtet: 4/21
+  - 5. schriftliche Masterprüfung im Minor, zweifach gewichtet: 2/21
 - b. Beim integrierten Studiengang Gesellschafts- und Kommunikationswissenschaften errechnet sich die Gesamtnote wie folgt:
-  - 1. zwei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 4⁄20
-  - 2. eine benotete Forschungsarbeit, zweifach gewichtet: 2⁄20
-  - 3. Masterarbeit, zehnfach gewichtet: 10⁄20
-  - 4. mündliche Masterprüfung, vierfach gewichtet: 4⁄20
+  - 1. zwei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 4/20
+  - 2. eine benotete Forschungsarbeit, zweifach gewichtet: 2/20
+  - 3. Masterarbeit, zehnfach gewichtet: 10/20
+  - 4. mündliche Masterprüfung, vierfach gewichtet: 4/20
 - b<sup>bis</sup>. Beim integrierten Studiengang Weltgesellschaft und Weltpolitik errechnet sich die Gesamtnote wie folgt, je nach Schwerpunktfächern und den Angaben auf dem Anmeldeformular zum Masterabschlussverfahren:
   - 1. Beide Schwerpunktfächer sind Fächer der KSF:
   - 1.1. zwei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 4/20
-  - 1.2. eine benotete Forschungsarbeit, zweifach gewichtet: 2⁄20
-  - 1.3. Masterarbeit, zehnfach gewichtet: 10⁄20
-  - 1.4. mündliche Masterprüfung, vierfach gewichtet: 4⁄20
+  - 1.2. eine benotete Forschungsarbeit, zweifach gewichtet: 2/20
+  - 1.3. Masterarbeit, zehnfach gewichtet: 10/20
+  - 1.4. mündliche Masterprüfung, vierfach gewichtet: 4/20
   - 2. Masterarbeit im Schwerpunktfach Rechtswissenschaft:
   - 2.1. zwei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 4/20
   - 2.2. eine benotete Forschungsarbeit, zweifach gewichtet: 2/20
@@ -416,15 +418,15 @@ beschliesst:
   - 3.3. Masterarbeit, zehnfach gewichtet: 10/20
   - 3.4. an der Rechtswissenschaftlichen Fakultät geleistete Veranstaltungen, vierfach gewichtet: 4/20
 - c. Beim integrierten Studiengang Kulturwissenschaften errechnet sich die Gesamtnote wie folgt:
-  - 1. drei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 6⁄20
-  - 2. Masterarbeit, zehnfach gewichtet: 10⁄20
-  - 3. mündliche Masterprüfung, vierfach gewichtet: 4⁄20
+  - 1. drei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 6/20
+  - 2. Masterarbeit, zehnfach gewichtet: 10/20
+  - 3. mündliche Masterprüfung, vierfach gewichtet: 4/20
 - d. Beim fachspezifischen Studiengang Soziologie errechnet sich die Gesamtnote wie folgt:
-  - 1. eine benotete Masterseminararbeit aus dem Modul Methoden oder Theorien, zweifach gewichtet: 2⁄20
-  - 2. zwei benotete Forschungsarbeiten aus dem Modul Forschungspraxis, jeweils einfach gewichtet: 2⁄20
-  - 3. eine benotete Masterseminararbeit aus dem sozialwissenschaftlichen Schwerpunktmodul, zweifach gewichtet: 2⁄20
-  - 4. Masterarbeit, zehnfach gewichtet: 10⁄20
-  - 5. mündliche Masterprüfung, vierfach gewichtet: 4⁄20
+  - 1. eine benotete Masterseminararbeit aus dem Modul Methoden oder Theorien, zweifach gewichtet: 2/20
+  - 2. zwei benotete Forschungsarbeiten aus dem Modul Forschungspraxis, jeweils einfach gewichtet: 2/20
+  - 3. eine benotete Masterseminararbeit aus dem sozialwissenschaftlichen Schwerpunktmodul, zweifach gewichtet: 2/20
+  - 4. Masterarbeit, zehnfach gewichtet: 10/20
+  - 5. mündliche Masterprüfung, vierfach gewichtet: 4/20
 - d<sup>bis</sup>. Beim integrierten Studiengang Philosophy, Politics and Economics errechnet sich die Gesamtnote wie folgt:
   - 1. eine benotete Masterseminararbeit im Modul Philosophie, zweifach gewichtet: 2/12
   - 2. eine benotete Masterseminararbeit im Modul Politikwissenschaft, zweifach gewichtet: 2/12
@@ -528,3 +530,5 @@ G 2016 127
 | 28.06.2017 | 01.08.2017 | § 49 Abs. 1, e. | geändert | G 2017-077 |
 | 28.06.2017 | 01.08.2017 | § 53 Abs. 4 | geändert | G 2017-077 |
 | 28.06.2017 | 01.08.2017 | § 53 Abs. 5 | eingefügt | G 2017-077 |
+| 25.04.2018 | 01.05.2018 | § 33 | Titel geändert | G 2018-031 |
+| 25.04.2018 | 01.05.2018 | § 33 Abs. 3 | eingefügt | G 2018-031 |
