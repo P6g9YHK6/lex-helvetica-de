@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [922.11](922.11%20Gesetz%20%C3%BCber%20Jagd%20und%20Wildtierschutz%20%28JWG%29.md) | Gesetz über Jagd und Wildtierschutz | JWG | 2003-05-01 | 2011-06-01 |
+| [922.11](922.11%20Gesetz%20%C3%BCber%20Jagd%20und%20Wildtierschutz%20%28JWG%29.md) | Gesetz über Jagd und Wildtierschutz | JWG | 2003-05-01 | 2018-05-01 ([BE 17-066](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3099/pdf_file)) |
 | [922.111](922.111%20Jagdverordnung%20%28JaV%29.md) | Jagdverordnung | JaV | 2006-09-01 | 2017-05-01 ([BE 16-049](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2881/pdf_file)) |
 | [922.111.1](922.111.1%20Direktionsverordnung%20%C3%BCber%20die%20Jagd%20%28JaDV%29.md) | Direktionsverordnung über die Jagd | JaDV | 2003-06-01 | 2017-08-01 ([BE 17-032](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3031/pdf_file)) |
 | [922.111.2](922.111.2%20Direktionsverordnung%20%C3%BCber%20die%20Jagdpr%C3%BCfung%20%28JDV%29.md) | Direktionsverordnung über die Jagdprüfung | JDV | 2004-08-01 | 2017-05-01 |
