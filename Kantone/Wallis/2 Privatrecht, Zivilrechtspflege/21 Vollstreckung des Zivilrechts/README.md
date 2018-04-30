@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -27,4 +27,5 @@
 | [211.621](211.621%20Beschluss%20betreffend%20die%20Inkraftsetzung%20des%20Grundbuches%20in%20der%20Gemeinde%20Eggerberg%2C%20Lose%201%20%285R%29%20-%202%20%E2%80%A6.md) | Beschluss betreffend die Inkraftsetzung des Grundbuches in der Gemeinde Eggerberg, Lose 1 (5R) - 2 - 3 - 4, Pläne 1-21 der amtlichen Vermessung, ausser Grundstück AV Nr. 309 Fol. 3 |  | 2016-03-01 | 2016-03-01 |
 | [211.622](211.622%20Beschluss%20betreffend%20die%20Inkraftsetzung%20des%20Grundbuches%20in%20der%20Gemeinde%20Fieschertal%2C%20Lose%201%20%284R%29%20-%202%E2%80%A6.md) | Beschluss betreffend die Inkraftsetzung des Grundbuches in der Gemeinde Fieschertal, Lose 1 (4R) - 2 - 3, Pläne 1-21 der amtlichen Vermessung |  | 2018-03-01 | 2018-03-01 |
 | [211.623](211.623%20Beschluss%20betreffend%20die%20Inkraftsetzung%20des%20Grundbuches%20in%20der%20Gemeinde%20Embd%2C%20Los%202%2C%20Pl%C3%A4ne%2010-18%E2%80%A6.md) | Beschluss betreffend die Inkraftsetzung des Grundbuches in der Gemeinde Embd, Los 2, Pläne 10-18 der amtlichen Vermessung |  | 2018-04-01 | 2018-04-01 |
+| [211.624](211.624%20Beschluss%20betreffend%20die%20Inkraftsetzung%20des%20Grundbuches%20in%20der%20Gemeinde%20Saint-L%C3%A9onard%2C%20Los%201-5%E2%80%A6.md) | Beschluss betreffend die Inkraftsetzung des Grundbuches in der Gemeinde Saint-Léonard, Los 1-5, Pläne 1-23 der amtlichen Vermessung |  | 2018-05-01 | 2018-05-01 |
 | [211.7](211.7%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Geoinformation%20%28kGeoIG%29.md) | Ausführungsgesetz zum Bundesgesetz über Geoinformation | kGeoIG | 2016-07-01 | 2016-07-01 |
