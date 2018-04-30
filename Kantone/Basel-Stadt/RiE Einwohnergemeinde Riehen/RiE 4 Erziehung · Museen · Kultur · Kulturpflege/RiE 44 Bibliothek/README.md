@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [RiE 440.100](RiE%20440.100%20Reglement%20f%C3%BCr%20die%20Gemeindebibliothek%20Riehen.md) | Reglement für die Gemeindebibliothek Riehen |  | 1999-03-04 | 2017-10-01 |
+| [RiE 440.100](RiE%20440.100%20Reglement%20f%C3%BCr%20die%20Gemeindebibliothek%20Riehen.md) | Reglement für die Gemeindebibliothek Riehen |  | 1999-03-04 | 2018-05-01 ([BS 2018-044](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/526/pdf_file)) |
