@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [514.20](514.20%20Verordnung%20des%20VBS%20%C3%BCber%20das%20Armeematerial%20%28Armeematerialverordnung%2C%20VAMAT%29%20%282007%29.md) | Verordnung des VBS vom 6. Dezember 2007 über das Armeematerial (Armeematerialverordnung, VAMAT) | VAMAT | 2007-12-15 | 2011-01-01 ([AS 2010 6099](https://fedlex.data.admin.ch/eli/oc/2010/871)) |
+| [514.20](514.20%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Beschaffung%2C%20die%20Nutzung%E2%80%A6%20%28Materialverordnung%20VBS%2C%20MatV%29.md) | Verordnung des VBS vom 26. März 2018 über die Beschaffung, die Nutzung und die Ausserdienststellung von Material (Materialverordnung VBS, MatV) | MatV | 2018-05-01 | 2018-05-01 ([AS 2018 1391](https://fedlex.data.admin.ch/eli/oc/2018/225)) |
 | [514.28](514.28%20Verordnung%20%C3%BCber%20die%20Feldzeichen%20in%20der%20Armee%20%28Feldzeichenverordnung%29.md) | Verordnung vom 10. September 2003 über die Feldzeichen in der Armee (Feldzeichenverordnung) |  | 2004-01-01 | 2004-01-01 ([AS 2003 3485](https://fedlex.data.admin.ch/eli/oc/2003/491)) |
