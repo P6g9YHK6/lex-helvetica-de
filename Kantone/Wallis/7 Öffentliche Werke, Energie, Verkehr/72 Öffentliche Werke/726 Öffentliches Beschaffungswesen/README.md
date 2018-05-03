@@ -9,6 +9,6 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [726.1](726.1%20Gesetz%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Wallis%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28kGIV%C3%B6B%29.md) | Gesetz über den Beitritt des Kantons Wallis zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. November 2019 | kGIVöB | 2003-06-01 | 2012-01-01 |
-| [726.100](726.100%20Verordnung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28kV%C3%B6B%29.md) | Verordnung über das öffentliche Beschaffungswesen | kVöB | 2005-08-01 | 2012-01-01 |
+| [726.100](726.100%20Verordnung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28kV%C3%B6B%29.md) | Verordnung über das öffentliche Beschaffungswesen | kVöB | 2005-08-01 | 2018-05-04 ([VS 2018-030](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/434/pdf_file)) |
 | [726.101](726.101%20Verordnung%20%C3%BCber%20die%20Verzeichnisse%20der%20Unternehmen%20welche%20die%20Teilnahmebedingungen%E2%80%A6%20%28VVTE%29.md) | Verordnung über die Verzeichnisse der Unternehmen welche die Teilnahmebedingungen und die Eignungskriterien erfüllen | VVTE | 2003-06-01 | 2003-06-01 |
 | [726.1-1](726.1-1%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28IV%C3%B6B%29.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen | IVöB | 2010-07-01 | 2010-07-01 |
