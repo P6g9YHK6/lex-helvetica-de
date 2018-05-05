@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV D/1/1"
 title: "Gesetz über die Förderung von Turnen und Sport"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-D.1.1"
-version_date: "2014-09-01"
+version_date: "2018-05-06"
 type: "Gesetz"
 adopted: "1973-05-06"
 in_force_since: "1986-05-04"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Gesetz über die Förderung von Turnen und Sport
 
-Vom 06.05.1973 (Stand 01.09.2014)
+Vom 06.05.1973 (Stand 06.05.2018)
 
 (Erlassen von der Landsgemeinde am 6. Mai 1973)
 
@@ -28,9 +28,9 @@ Vom 06.05.1973 (Stand 01.09.2014)
 
 ### Art. 3 Regierungsrat <a id="art-3"></a>
 
-<sup>1</sup> Der Regierungsrat entscheidet über Beiträge gemäss Artikel 10 dieses Gesetzes.
+<sup>1</sup> …
 
-<sup>2</sup> Er wählt die Sportkommission.
+<sup>2</sup> Der Regierungsrat wählt die Sportkommission.
 
 <sup>3</sup> Er regelt das Weitere, namentlich die Aufgaben der Fachstelle in einer Verordnung.
 
@@ -56,19 +56,44 @@ Vom 06.05.1973 (Stand 01.09.2014)
 
 ### Art. 9 Beiträge des Kantons <a id="art-9"></a>
 
-<sup>1</sup> Der Kanton leistet Beiträge an die Errichtung und Erweiterung von Sportanlagen, sofern diese mindestens einem kantonalen Bedürfnis entsprechen und die Gemeinden und/oder Dritte sich mit angemessenen Beiträgen beteiligen.
+<sup>1</sup> Der Kanton kann Beiträge an die Errichtung, Erweiterung und Sanierung von Sportanlagen leisten, sofern diese mindestens einem kantonalen Bedürfnis entsprechen und die Gemeinden und/oder Dritte sich mit angemessenen Beiträgen beteiligen.
 
-<sup>2</sup> Der Regierungsrat koordiniert die verschiedenen Bauvorhaben.
+<sup>2–3</sup> …
 
-<sup>3</sup> …
+### Art. 9a Planung <a id="art-9a"></a>
 
-### Art. 10 Höhe der Beiträge <a id="art-10"></a>
+<sup>1</sup> Der Regierungsrat koordiniert die finanzielle Unterstützung der verschiedenen Bauvorhaben und legt seine Planung dem Landrat periodisch zur Genehmigung vor.
 
-<sup>1</sup> …
+<sup>2</sup> Der Landrat kann für eine Planungsperiode von vier Jahren einen Rahmenkredit bis zu fünf Millionen Franken bewilligen.
 
-<sup>2</sup> Der Kantonsanteil beträgt je nach der Bedeutung der Anlage und der finanziellen Leistungsfähigkeit privater Empfänger 20–40 Prozent der anerkannten Gesamtkosten; die Kosten für den Landerwerb werden nicht subventioniert.
+### Art. 9b Ordentliche Beiträge <a id="art-9b"></a>
 
-### Art. 11 … <a id="art-11"></a>
+<sup>1</sup> Der Kantonsanteil beträgt je nach der Bedeutung der Anlage und der finanziellen Leistungsfähigkeit privater Empfänger 20–40 Prozent der anerkannten Gesamtkosten; die Kosten für den Landerwerb werden nicht subventioniert.
+
+### Art. 9c Erweiterte Beiträge <a id="art-9c"></a>
+
+<sup>1</sup> An Sportanlagen mit einem hohen Investitionsbedarf kann ein erweiterter, über Artikel 9b hinausgehender Kantonsbeitrag ausgerichtet werden, wenn sie:
+
+- a. ohne erweiterte Unterstützung durch den Kanton weder von den Standortgemeinden noch von Dritten finanziert werde können; und
+- b. eine Gesamtwirkung erzielen, welche über die sportliche Betätigung hinausgeht und damit ein übergeordnetes Zentrum mit hoher Anziehungskraft bilden.
+
+<sup>2</sup> Erweiterte Beiträge werden mit Mitwirkungsrechten des Kantons und Verpflichtungen der Gemeinden verknüpft.
+
+### Art. 9d Entscheidkompetenz <a id="art-9d"></a>
+
+<sup>1</sup> Der Regierungsrat befindet über die Gewährung von ordentlichen Beiträgen im Rahmen der bewilligten Rahmenkredite.
+
+<sup>2</sup> Die Zuständigkeit für Entscheide über erweiterte Beiträge richtet sich nach der verfassungsmässigen Kompetenzordnung.
+
+### Art. 9e Abschreibung Gemeindeanteil für erweiterte Beiträge gemäss Artikel 9c <a id="art-9e"></a>
+
+<sup>1</sup> Der Anteil der Standortgemeinde an Projekten, die mit erweiterten Kantonsbeiträgen unterstützt werden, kann in Abweichung zu Artikel 61 Absatz 2 des Gesetzes über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden[^art_9e-1] über die Nutzungsdauer linear abgeschrieben werden.
+
+<sup>2</sup> Die Gemeindeversammlung entscheidet mit der Bemessung des Gemeindeanteils über die anzuwendende Abschreibungsmethode.
+
+[^art_9e-1]: GS [VI A/1/2](https://gesetze.gl.ch/data/VI-A.1.2/de)
+
+### Art. 10–11 … <a id="art-10"></a> <a id="art-11"></a>
 
 ### Art. 12 Rückerstattung von Beiträgen <a id="art-12"></a>
 
@@ -126,3 +151,13 @@ N 37 2757
 | 04.05.2014 | 01.09.2014 | Art. 13 | aufgehoben | SBE 2014 38 |
 | 04.05.2014 | 01.09.2014 | Art. 14 | aufgehoben | SBE 2014 38 |
 | 04.05.2014 | 01.09.2014 | Art. 15 Abs. 1 | aufgehoben | SBE 2014 38 |
+| 06.05.2018 | 06.05.2018 | Art. 3 Abs. 1 | aufgehoben | SBE 2018 25 |
+| 06.05.2018 | 06.05.2018 | Art. 3 Abs. 2 | geändert | SBE 2018 25 |
+| 06.05.2018 | 06.05.2018 | Art. 9 Abs. 1 | geändert | SBE 2018 25 |
+| 06.05.2018 | 06.05.2018 | Art. 9 Abs. 2 | aufgehoben | SBE 2018 25 |
+| 06.05.2018 | 06.05.2018 | Art. 9a | eingefügt | SBE 2018 25 |
+| 06.05.2018 | 06.05.2018 | Art. 9b | eingefügt | SBE 2018 25 |
+| 06.05.2018 | 06.05.2018 | Art. 9c | eingefügt | SBE 2018 25 |
+| 06.05.2018 | 06.05.2018 | Art. 9d | eingefügt | SBE 2018 25 |
+| 06.05.2018 | 06.05.2018 | Art. 9e | eingefügt | SBE 2018 25 |
+| 06.05.2018 | 06.05.2018 | Art. 10 | aufgehoben | SBE 2018 25 |
