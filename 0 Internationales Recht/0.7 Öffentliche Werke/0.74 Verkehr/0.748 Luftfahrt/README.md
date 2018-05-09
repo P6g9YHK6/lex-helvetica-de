@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 183](https://img.shields.io/badge/Erlasse-183-A3261F)
+![Erlasse: 184](https://img.shields.io/badge/Erlasse-184-A3261F)
 
 ## Erlasse
 
@@ -150,6 +150,7 @@
 | [0.748.127.197.58](0.748.127.197.58%20Abkommen%20%C3%BCber%20den%20Luftverkehr%20mit%20Tunesien%20%281960%29.md) | Abkommen vom 21. Mai 1960 über den Luftverkehr zwischen der Schweiz und Tunesien |  | 1962-11-22 | 1962-11-22 ([AS 1961 885](https://fedlex.data.admin.ch/eli/oc/1961/885_899_919)) |
 | [0.748.127.197.63](0.748.127.197.63%20Provisorische%20Vereinbarung%20betreffend%20Luftverkehrslinien%20mit%20der%20T%C3%BCrkei%20%281949%29.md) | Provisorische Vereinbarung vom 16. Februar 1949 betreffend Luftverkehrslinien zwischen der Schweiz und der Türkei (mit Anhang) |  | 1949-06-16 | 1998-02-04 ([AS 1951 573](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.197.67](0.748.127.197.67%20Abkommen%20mit%20der%20Ukraine%20%C3%BCber%20den%20Luftlinienverkehr%20%281993%29.md) | Abkommen vom 21. Juli 1993 zwischen der Schweizerischen Eidgenossenschaft und der Ukraine über den Luftlinienverkehr (mit Anhang) |  | 1997-03-25 | 1997-03-25 ([AS 2001 2455](https://fedlex.data.admin.ch/eli/oc/2001/361)) |
+| [0.748.127.197.76](0.748.127.197.76%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20%C3%96stlich%20des%20Uruguay%20%C3%BCber%20den%20Luftlinienverkehr%20%282014%29.md) | Abkommen vom 6. Juni 2014 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Östlich des Uruguay über den Luftlinienverkehr (mit Anhang) |  | 2018-05-10 | 2018-05-10 ([AS 2018 2295](https://fedlex.data.admin.ch/eli/oc/2018/326)) |
 | [0.748.127.197.85](0.748.127.197.85%20Abkommen%20mit%20der%20Republik%20Venezuela%20%C3%BCber%20den%20Luftlinienverkehr%20%281991%29.md) | Abkommen vom 9. August 1991 zwischen der Schweizerischen Eidgenossenschaft und der Republik Venezuela über den Luftlinienverkehr (mit Anhang) |  | 1993-03-10 | 1993-03-10 ([AS 1993 1512](https://fedlex.data.admin.ch/eli/oc/1993/1512_1512_1512)) |
 | [0.748.127.197.89](0.748.127.197.89%20Abkommen%20mit%20der%20Sozialistischen%20Republik%20Vietnam%20%C3%BCber%20den%20Luftverkehr%20%281979%29.md) | Abkommen vom 6. Dezember 1979 zwischen der Schweizerischen Eidgenossenschaft und der Sozialistischen Republik Vietnam über den Luftverkehr (mit Anhang) |  | 1981-11-20 | 1999-04-30 ([AS 1981 1830](https://fedlex.data.admin.ch/eli/oc/1981/1830_1830_1830)) |
 | [0.748.127.197.98](0.748.127.197.98%20Abkommen%20mit%20der%20Republik%20Jemen%20%C3%BCber%20den%20Luftlinienverkehr%20%281991%29.md) | Abkommen vom 19. Dezember 1991 zwischen der Schweizerischen Eidgenossenschaft und der Republik Jemen über den Luftlinienverkehr (mit Anhang) |  | 2000-05-31 | 2000-05-31 ([AS 1993 1512](https://fedlex.data.admin.ch/eli/oc/1993/1512_1512_1512)) |
