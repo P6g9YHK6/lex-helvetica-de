@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [730.0](730.0%20Energiegesetz%20%28EnG%29.md) | Energiegesetz vom 30. September 2016 (EnG) | EnG | 2018-01-01 | 2018-01-01 ([AS 2017 6839](https://fedlex.data.admin.ch/eli/oc/2017/762)) |
+| [730.0](730.0%20Energiegesetz%20%28EnG%29.md) | Energiegesetz vom 30. September 2016 (EnG) | EnG | 2018-01-01 | 2018-05-15 ([AS 2018 1811](https://fedlex.data.admin.ch/eli/oc/2018/271)) |
 | [730.01](730.01%20Energieverordnung%20%28EnV%29.md) | Energieverordnung vom 1. November 2017 (EnV) | EnV | 2018-01-01 | 2018-01-01 ([AS 2017 6889](https://fedlex.data.admin.ch/eli/oc/2017/763)) |
 | [730.010.1](730.010.1%20Verordnung%20des%20UVEK%20%C3%BCber%20den%20Herkunftsnachweis%20und%20die%20Stromkennzeichnung%20%28HKSV%29.md) | Verordnung des UVEK vom 1. November 2017 über den Herkunftsnachweis und die Stromkennzeichnung (HKSV) | HKSV | 2018-01-01 | 2018-01-01 ([AS 2017 6939](https://fedlex.data.admin.ch/eli/oc/2017/764)) |
 | [730.011.1](730.011.1%20Verordnung%20des%20UVEK%20%C3%BCber%20Angaben%20auf%20der%20Energieetikette%20von%20neuen%20Personenwagen%20%28VEE-PW%29.md) | Verordnung des UVEK vom 2. August 2017 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW) | VEE-PW | 2018-01-01 | 2018-01-01 ([AS 2017 3887](https://fedlex.data.admin.ch/eli/oc/2017/463)) |
