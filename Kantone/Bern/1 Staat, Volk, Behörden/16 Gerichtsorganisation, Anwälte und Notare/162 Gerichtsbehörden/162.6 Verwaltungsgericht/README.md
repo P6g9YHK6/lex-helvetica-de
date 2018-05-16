@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [162.621](162.621%20Organisationsreglement%20des%20Verwaltungsgerichts%20%28OrR%20VG%29.md) | Organisationsreglement des Verwaltungsgerichts | OrR VG | 2004-11-01 | 2018-01-01 ([BE 17-013](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2993/pdf_file)) |
 | [162.621.1](162.621.1%20Reglement%20%C3%BCber%20die%20Organisation%20der%20Rechtsprechung%20der%20sozialversicherungsrechtlichen%E2%80%A6%20%28OrR%20SVA%29.md) | Reglement über die Organisation der Rechtsprechung der sozialversicherungsrechtlichen Abteilung des Verwaltungsgerichts des Kantons Bern | OrR SVA | 2011-01-01 | 2011-01-01 ([BE 19-022](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3375/pdf_file)) |
+| [162.621.2](162.621.2%20Reglement%20%C3%BCber%20die%20Organisation%20der%20Rechtsprechung%20der%20verwaltungsrechtlichen%20Abteilung%E2%80%A6%20%28OrR%20VRA%29.md) | Reglement über die Organisation der Rechtsprechung der verwaltungsrechtlichen Abteilung des Verwaltungsgerichts | OrR VRA | 2018-05-17 | 2018-05-17 ([BE 19-021](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3373/pdf_file)) |
 | [162.621.3](162.621.3%20Reglement%20%C3%BCber%20die%20Organisation%20der%20Rechtsprechung%20der%20Abteilung%20f%C3%BCr%20franz%C3%B6sischsprachige%E2%80%A6%20%28OrR%20CALF%29.md) | Reglement über die Organisation der Rechtsprechung der Abteilung für französischsprachige Geschäfte des Verwaltungsgerichts | OrR CALF | 2011-01-01 | 2011-01-01 ([BE 19-020](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3371/pdf_file)) |
 | [162.622](162.622%20Aufsichtsreglement%20des%20Verwaltungsgerichts%20%28AufsR%20VG%29.md) | Aufsichtsreglement des Verwaltungsgerichts | AufsR VG | 2011-01-01 | 2011-01-01 |
 | [162.624](162.624%20Gesch%C3%A4ftsreglement%20der%20Steuerrekurskommission%20%28GeschR%20StRK%29.md) | Geschäftsreglement der Steuerrekurskommission | GeschR StRK | 2011-01-01 | 2011-01-01 |
