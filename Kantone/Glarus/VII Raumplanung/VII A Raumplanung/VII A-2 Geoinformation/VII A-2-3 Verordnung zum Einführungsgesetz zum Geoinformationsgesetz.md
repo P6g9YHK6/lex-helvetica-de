@@ -4,7 +4,7 @@ nr: "VII A/2/3"
 title: "Verordnung zum Einführungsgesetz zum Geoinformationsgesetz"
 short: "Kantonale Geoinformationsverordnung, kGeoIV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-A.2.3"
-version_date: "2013-12-01"
+version_date: "2018-06-01"
 type: "Verordnung"
 adopted: "2012-08-21"
 in_force_since: "2012-09-01"
@@ -15,13 +15,15 @@ source_format: "lexwork"
 
 (Kantonale Geoinformationsverordnung, kGeoIV)
 
-Vom 21.08.2012 (Stand 01.12.2013)
+Vom 21.08.2012 (Stand 01.06.2018)
 
 Der Regierungsrat,
 
-gestützt auf die Artikel 4, 8 Absatz 2, 11, 12, 14 Absatz 6, 19 Absatz 5, 20, 22 und 24 des Einführungsgesetzes vom 2. Mai 2010 zum Geoinformationsgesetz (EG GeoIG),
+gestützt auf das Einführungsgesetz zum Geoinformationsgesetz (EG GeoIG)[^preamble-1],
 
 beschliesst:
+
+[^preamble-1]: GS [VII A/2/1](https://gesetze.gl.ch/data/VII-A.2.1/de)
 
 ## 1. Allgemeine Bestimmungen
 
@@ -55,7 +57,7 @@ beschliesst:
 
 ### Art. 4 Zuständige kantonale Verwaltungsbehörde <a id="art-4"></a>
 
-<sup>1</sup> Die zuständige kantonale Verwaltungsbehörde pro Geodatensatz wird in den Katalogen Anhang 1-3 aufgelistet.
+<sup>1</sup> Die zuständige kantonale Verwaltungsbehörde pro Geodatensatz wird in den Katalogen gemäss den Anhängen 1–3 aufgelistet.
 
 ### Art. 5 Fachstelle Geoinformation <a id="art-5"></a>
 
@@ -81,7 +83,7 @@ beschliesst:
 
 <sup>4</sup> Die Fachgruppe wird durch den Vorsteher / die Vorsteherin des Departements Bau und Umwelt geleitet.
 
-<sup>5</sup> Wird der Betrieb des Raumdatenpools einer privat- oder öffentlich-rechtlichen Trägerschaft übertragen (Art. 3 Abs. 1 Bst. g EG), nimmt diese mit einer Vertretung Einsitz.
+<sup>5</sup> Wird der Betrieb des Raumdatenpools gemäss Artikel 3 Absatz 1 Buchstabe g EG GeolG einer privat- oder öffentlich-rechtlichen Trägerschaft übertragen, nimmt diese mit einer Vertretung Einsitz.
 
 <sup>6</sup> Die Fachgruppe wird mindestens einmal jährlich, oder wenn die Geschäfte dies erfordern, einberufen. Sie hat ferner zusammenzutreten, wenn es der Regierungsrat, das Departement oder mindestens vier Mitglieder verlangen.
 
@@ -99,9 +101,9 @@ beschliesst:
 
 ## 3. Amtlicher Lagebezug
 
-### Art. 10 <a id="art-10"></a>
+### Art. 10 Amtlicher Lagebezug <a id="art-10"></a>
 
-<sup>1</sup> Bis zum 30. September 2016 gilt als amtlicher Lagebezug das Lagebezugssystem CH1903 mit dem Lagebezugsrahmen LV03.
+<sup>1</sup> Als amtlicher Lagebezug gilt das Lagebezugssystem CH1903+ mit dem Lagebezugsrahmen der «Landesvermessung 95» (LV95).
 
 ## 4. Geodatenmodelle
 
@@ -131,7 +133,7 @@ beschliesst:
 
 ## 5. Darstellungsmodelle
 
-### Art. 14 <a id="art-14"></a>
+### Art. 14 Darstellungsmodelle <a id="art-14"></a>
 
 <sup>1</sup> Die jeweils zuständige Fachstelle des Kantons resp. der Gemeinde gibt zusammen mit der Fachstelle Geoinformation in ihrem Fachbereich ein oder mehrere Darstellungsmodelle vor und beschreibt diese. Die Beschreibung legt insbesondere den Detaillierungsgrad, die Signaturen und die Legenden fest.
 
@@ -202,7 +204,7 @@ beschliesst:
 
 ### Art. 21 Zugang <a id="art-21"></a>
 
-<sup>1</sup> Geometadaten werden zusammen mit den Geodaten, die sie beschreiben, öffentlich zugänglich gemacht.
+<sup>1</sup> Die Geometadaten werden zusammen mit den Geodaten, die sie beschreiben, öffentlich zugänglich gemacht.
 
 <sup>2</sup> Der Zugang kann nur beschränkt werden, wenn ein regierungsrätlicher Beschluss dies vorsieht.
 
@@ -224,9 +226,11 @@ beschliesst:
 - b. beschränkt öffentlich zugängliche Geodaten: Zugangsberechtigungsstufe B;
 - c. nicht öffentlich zugängliche Geodaten: Zugangsberechtigungsstufe C.
 
-<sup>2</sup> Die Zugangsberechtigungsstufen sind in den Anhängen 2 und 3 festgelegt.
+<sup>2</sup> Die Zugangsberechtigungsstufen der Geobasisdaten des kantonalen und kommunalen Rechts und anderen Geodaten des Kantons und der Gemeinden sind in den Anhängen 2 und 3 festgelegt.
 
-<sup>3</sup> Für den Zugang zu den Zugangsberechtigungsstufen A, B und C gelten die Bestimmungen nach den Artikeln 22-24 Geodatenverordnung des Bundes sinngemäss.
+<sup>3</sup> Für den Zugang zu den Zugangsberechtigungsstufen A, B und C gelten die Bestimmungen nach den Artikeln 22–24 der Geoinformationsverordnung[^art_23-1] sinngemäss.
+
+[^art_23-1]: SR 510.620
 
 ### Art. 24 Einwilligung zur Nutzung <a id="art-24"></a>
 
@@ -234,7 +238,7 @@ beschliesst:
 
 <sup>2</sup> Die Nutzung kann befristet werden, wenn Aktualitätsverlust zu einer Gefährdung führen könnte.
 
-<sup>3</sup> Die Einwilligung kann hinsichtlich Zweck, Intensität oder Dauer beschränkt werden, wenn die Gebühr von diesen Faktoren abhängt.
+<sup>3</sup> Die Einwilligung kann hinsichtlich Zweck, Intensität oder Dauer beschränkt werden.
 
 ### Art. 25 Verweigerung der Einwilligung <a id="art-25"></a>
 
@@ -248,19 +252,25 @@ beschliesst:
 
 ### Art. 27 Nutzungsvorschriften <a id="art-27"></a>
 
-<sup>1</sup> Für die Nutzung von Geodaten gelten die entsprechenden Bestimmungen des Urheberrechtsgesetzes sinngemäss.
+<sup>1</sup> …
+
+<sup>1a</sup> Bei Geodaten der Zugangsberechtigungsstufe A wird grundsätzlich die freie Nutzung und Weitergabe gewährt. Die freie Nutzung und Weitergabe ist in den Anhängen 1–3 festgelegt.
+
+<sup>1b</sup> Für die freie Nutzung und Weitergabe gelten folgende Nutzungsbestimmungen:
+
+- a. die Daten dürfen nicht-kommerziell und kommerziell genutzt werden;
+- b. die Daten dürfen Dritten zu den gleichen Bedingungen weitergegeben werden;
+- c. eine Quellenangabe soll in geeigneter Weise angebracht werden.
+
+<sup>1c</sup> Wenn ein überwiegendes öffentliches oder privates Interesse gegen die freie Nutzung und Weitergabe spricht, definiert die zuständige Verwaltungsbehörde die spezifischen Nutzungsbestimmungen.
+
+<sup>1d</sup> Die Nutzenden sind für die Einhaltung der Nutzungsbestimmungen verantwortlich.
 
 <sup>2</sup> Die Nutzenden haben die Vorschriften zum Datenschutz einzuhalten.
 
-<sup>3</sup> Für die Nutzung von Geodaten des Kantons und der Gemeinden sind in jedem Fall die von der Fachstelle Geoinformation publizierten besonderen Nutzungsbedingungen einzuhalten.
+<sup>3</sup> …
 
 ### Art. 28 Weitergabe an Dritte <a id="art-28"></a>
-
-<sup>1</sup> Werden Geodaten weitergegeben, so gelten die Rechte und Pflichten der Nutzenden auch für die empfangenden Dritten.
-
-<sup>2</sup> Geodaten dürfen nur mit der Angabe der Quelle und des Urheberrechts sowie unter Einhaltung und Überbindung der allgemeinen Nutzungsbedingungen weitergegeben werden.
-
-<sup>3</sup> …
 
 ### Art. 29 Vertragliche Regelungen <a id="art-29"></a>
 
@@ -282,9 +292,9 @@ beschliesst:
 <sup>1</sup> Die Geodaten werden durch folgende Geodienste zugänglich und nutzbar gemacht:
 
 - a. durch Darstellungsdienste: alle Geodaten der Zugangsberechtigungsstufe A;
-- b. durch Download-Dienste: die in den Anhängen 2 und 3 bezeichneten Geodaten.
+- b. durch Download-Dienste: die in den Anhängen 1–3 bezeichneten Geodaten.
 
-<sup>2</sup> Für die Nutzung von Download-Diensten kann eine Benutzerregistrierung verlangt werden.
+<sup>2</sup> …
 
 <sup>3</sup> Geometadaten werden durch Suchdienste zugänglich gemacht.
 
@@ -307,7 +317,7 @@ beschliesst:
 
 <sup>1a</sup> Die sachbereichsübergreifenden Geodienste dürfen innerhalb der kantonalen und kommunalen Verwaltungsbehörden mit der Sammlung der Personendaten verknüpft und für die Verwaltungstätigkeit genutzt werden, sofern die Zugriffsberechtigungen für diese Personendaten eingehalten werden. Diese Regelung betrifft Name, Vorname, Aliasname, Allianzname, Zustelladresse, eidgenössischer Gebäudeidentifikator (EGID) und eidgenössischer Wohnungsidentifikator (EWID).
 
-<sup>2</sup> Die Geodienste des Kantons dürfen mit Zustimmung der Fachstelle Geoinformation mit Geoportalen und Geodiensten anderer staatlicher und privater Institutionen vernetzt werden.
+<sup>2</sup> …
 
 ### Art. 34 Rechtswirkungen der Geodienste <a id="art-34"></a>
 
@@ -317,7 +327,7 @@ beschliesst:
 
 ## 11. Datenbezug
 
-### Art. 35 <a id="art-35"></a>
+### Art. 35 Datenbezug <a id="art-35"></a>
 
 <sup>1</sup> Der Datenbezug erfolgt mittels Download über den Raumdatenpool. Im Bedarfsfall kann er direkt bei der Fachstelle Geoinformation oder bei den kommunalen Fachstellen erfolgen.
 
@@ -347,17 +357,57 @@ beschliesst:
 
 <sup>2</sup> Bei der Weitergabe von Geodaten gehen alle Verpflichtungen der Behörde zusätzlich auf die empfangenden Dritten über.
 
-<sup>3</sup> Geodaten dürfen nur mit der Angabe der Quelle und des Urheberrechts sowie unter Beilage der Nutzungsbedingungen weitergegeben werden.
+<sup>3</sup> Geodaten dürfen mit der Angabe der Quelle und dem Verweis auf die Nutzungsbedingungen weitergegeben werden.
+
+## 12a. Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (ÖREB-Kataster)
+
+### Art. 38a Organisation des ÖREB-Katasters <a id="art-38a"></a>
+
+<sup>1</sup> Führung und Betrieb des ÖREB-Kataster richten sich nach den Bestimmungen des Bundesrechts, insbesondere nach der Verordnung über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen[^art_38a-1].
+
+<sup>2</sup> Die Abteilung Raumentwicklung und Geoinformation ist die katasterverantwortliche Stelle.
+
+<sup>3</sup> Für die Aufnahme von Daten in den Kataster legt die katasterverantwortliche Stelle in Absprache mit den zuständigen kantonalen und kommunalen Verwaltungsbehörden den Bearbeitungsablauf fest.
+
+[^art_38a-1]: SR 510.622.4
+
+### Art. 38b Katasterführung und Katasterbearbeitung <a id="art-38b"></a>
+
+<sup>1</sup> Die Führung des Katasters obliegt der katasterverantwortlichen Stelle.
+
+<sup>2</sup> Sie kann einzelne Bearbeitungsvorgänge Dritten übertragen.
+
+### Art. 38c ÖREB-Katasterdaten, Nachführung und Eintragung im Kataster <a id="art-38c"></a>
+
+<sup>1</sup> Die Zugehörigkeit von Geodaten zum ÖREB-Kataster ist in den Anhängen 1–3 festgelegt.
+
+<sup>2</sup> Die zuständigen Verwaltungsbehörden sind für die materielle Richtigkeit der im Kataster publizierten Daten verantwortlich.
+
+<sup>3</sup> Die zuständige Verwaltungsbehörde veranlasst spätestens mit dem Erlass- beziehungsweise dem Genehmigungsentscheid den entsprechenden Eintrag im Kataster.
+
+<sup>4</sup> Öffentlich-rechtliche Eigentumsbeschränkungen sind innert dreissig Tagen seit Erlass des massgebenden Entscheids gemäss Anhang 4 in den Kataster einzutragen. Der Kataster ist laufend zu aktualisieren.
+
+<sup>5</sup> Der Eintrag in den Kataster entfaltet keine Rechtswirkung.
+
+### Art. 38d Kosten <a id="art-38d"></a>
+
+<sup>1</sup> Der Kanton trägt die Kosten für den Aufbau und den Betrieb des Katasters.
+
+<sup>2</sup> Die zuständigen Verwaltungsbehörden des Kantons und der Gemeinden tragen die Kosten für die Aufbereitung ihrer ÖREB-Katasterdaten und der zugehörigen Rechtsvorschriften.
+
+### Art. 38e Einsicht in den Kataster <a id="art-38e"></a>
+
+<sup>1</sup> Bei der katasterverantwortlichen Stelle kann der Inhalt des ÖREB-Katasters eingesehen werden.
 
 ## 13. Gebühren
 
-### Art. 39 <a id="art-39"></a>
+### Art. 39 Gebühren <a id="art-39"></a>
 
-<sup>1</sup> Die Gebührenerhebung richtet sich nach der Gebührenverordnung mit den Gebührentarifen für kantonale und kommunale Geodaten. Wo der Bund für einen bestimmten Bereich einen Gebührentarif für den Bezug von Geodaten festlegt, gilt dieser auch für die Gebührenerhebung gestützt auf das EG GeoIG.
+<sup>1</sup> Die Gebührenerhebung richtet sich nach der Geodatengebührenverordnung[^art_39-1]. Wo der Bund für einen bestimmten Bereich einen Gebührentarif für den Bezug von Geodaten festlegt, gilt dieser auch für die Gebührenerhebung gestützt auf das EG GeoIG.
 
-<sup>2</sup> Der Gebührentarif für kantonale Geodaten wird durch die Fachstelle Geoinformation gemäss den Vorgaben des EG GeoIG erarbeitet und vom Regierungsrat erlassen.
+<sup>2–3</sup> …
 
-<sup>3</sup> Der Gebührentarif für kommunale Geodaten wird durch die Gemeinden gemäss den Vorgaben des EG GeoIG erarbeitet und vom Regierungsrat erlassen.
+[^art_39-1]: GS [VII A/2/4](https://gesetze.gl.ch/data/VII-A.2.4/de)
 
 ## 14. Schlussbestimmungen
 
@@ -365,7 +415,7 @@ beschliesst:
 
 <sup>1</sup> Für die Umsetzung der Artikel 2, 11-22 und 31-33 wird den kantonalen Fachstellen und den Gemeinden eine Frist von fünf Jahren ab Inkrafttreten dieser Verordnung gewährt. Verweist die Verordnung auf technische Normen und Vorgaben, die beim Inkrafttreten noch nicht bestehen, so gilt die Übergangsfrist ab dem Zeitpunkt, in dem diese den Fachstellen zur Verfügung stehen.
 
-<sup>2</sup> Die Fachstelle Geoinformation ist ad interim Ansprechstelle für den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen bis der Regierungsrat gemäss Artikel 15 EG GeoIG die Einzelheiten regelt.
+<sup>2</sup> …
 
 ### Art. 41 Inkrafttreten <a id="art-41"></a>
 
@@ -375,9 +425,10 @@ SBE XII/5
 
 ## Anhänge
 
-- [Anhang 1: Geobasisdaten des Bundesrechts in Zuständigkeit des Kantons](https://gesetze.gl.ch/api/annex_document_dictionaries/77)
-- [Anhang 2: Geobasisdaten des kantonalen Rechts und andere Geodaten des Kantons](https://gesetze.gl.ch/api/annex_document_dictionaries/78)
-- [Anhang 3: Geobasisdaten des kommunalen Rechts und andere Geodaten der Gemeinden](https://gesetze.gl.ch/api/annex_document_dictionaries/79)
+- [Anhang 1: Geobasisdaten des Bundesrechts in Zuständigkeit des Kantons](https://gesetze.gl.ch/api/annex_document_dictionaries/159)
+- [Anhang 2: Geobasisdaten des kantonalen Rechts und andere Geodaten des Kantons](https://gesetze.gl.ch/api/annex_document_dictionaries/160)
+- [Anhang 3: Geobasisdaten des kommunalen Rechts und andere Geodaten der Gemeinden](https://gesetze.gl.ch/api/annex_document_dictionaries/161)
+- [Anhang 4: Massgebende Entscheide für den Eintrag im ÖREB-Kataster](https://gesetze.gl.ch/api/annex_document_dictionaries/185)
 
 ## Änderungstabelle - Nach Beschluss
 
@@ -391,3 +442,41 @@ SBE XII/5
 | 12.11.2013 | 01.12.2013 | Art. 28 Abs. 1 | geändert | SBE 2013 41 |
 | 12.11.2013 | 01.12.2013 | Art. 28 Abs. 2 | geändert | SBE 2013 41 |
 | 12.11.2013 | 01.12.2013 | Art. 28 Abs. 3 | aufgehoben | SBE 2013 41 |
+| 01.05.2018 | 01.06.2018 | Ingress | geändert | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 4 Abs. 1 | geändert | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 7 Abs. 5 | geändert | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 10 | Sachüberschrift geänd. | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 10 Abs. 1 | geändert | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 14 | Sachüberschrift geänd. | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 21 Abs. 1 | geändert | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 23 Abs. 2 | geändert | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 23 Abs. 3 | geändert | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 24 Abs. 3 | geändert | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 27 Abs. 1 | aufgehoben | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 27 Abs. 1a | eingefügt | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 27 Abs. 1b | eingefügt | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 27 Abs. 1c | eingefügt | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 27 Abs. 1d | eingefügt | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 27 Abs. 3 | aufgehoben | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 28 Abs. 1 | aufgehoben | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 28 Abs. 2 | aufgehoben | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 31 Abs. 1, b. | geändert | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 31 Abs. 2 | aufgehoben | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 33 Abs. 2 | aufgehoben | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 35 | Sachüberschrift geänd. | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 38 Abs. 3 | geändert | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Titel 12a. | eingefügt | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 38a | eingefügt | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 38b | eingefügt | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 38c | eingefügt | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 38d | eingefügt | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 38e | eingefügt | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 39 | Sachüberschrift geänd. | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 39 Abs. 1 | geändert | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 39 Abs. 2 | aufgehoben | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 39 Abs. 3 | aufgehoben | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Art. 40 Abs. 2 | aufgehoben | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Anhang 1 | Inhalt geändert | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Anhang 2 | Inhalt geändert | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Anhang 3 | Inhalt geändert | SBE 2018 10 |
+| 01.05.2018 | 01.06.2018 | Anhang 4 | eingefügt | SBE 2018 10 |
