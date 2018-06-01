@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -21,7 +21,6 @@
 | [414.414](414.414%20Reglement%20%C3%BCber%20die%20Pr%C3%BCfungen%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement über die Prüfungen an der Pädagogischen Hochschule Zürich |  | 2005-06-01 | 2014-07-01 |
 | [414.416.3](414.416.3%20Verordnung%20%C3%BCber%20die%20Berufseinf%C3%BChrung%20der%20Lehrpersonen%20der%20Volksschule%20%28BLVV%29.md) | Verordnung über die Berufseinführung der Lehrpersonen der Volksschule | BLVV | 2002-10-01 | 2012-08-01 |
 | [414.417](414.417%20Reglement%20betreffend%20Erweiterungsstudien%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement betreffend Erweiterungsstudien an der Pädagogischen Hochschule Zürich |  | 2006-10-23 | 2017-08-01 |
-| [414.417.2](414.417.2%20Reglement%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich%20zum%20kantonalen%20Stufenumstieg%20Sekundarstufe%20I.md) | Reglement der Pädagogischen Hochschule Zürich zum kantonalen Stufenumstieg Sekundarstufe I |  | 2012-09-01 | 2012-09-01 |
 | [414.418](414.418%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Hochschule%E2%80%A6.md) | Beschluss des Regierungsrates über den Beitritt zur Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-02-07 | 2001-02-07 |
 | [414.419](414.419%20Weisung%20zu%20Weiterbildungsveranstaltungen%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Weisung zu Weiterbildungsveranstaltungen der Pädagogischen Hochschule Zürich |  | 2009-04-01 | 2015-10-01 |
 | [414.421.1](414.421.1%20Diplomreglement%20zum%20Master%20of%20Advanced%20Studies%20P%C3%A4dagogische%20Hochschule%20Z%C3%BCrich%20in%20Bildungsmanagement%E2%80%A6.md) | Diplomreglement zum Master of Advanced Studies Pädagogische Hochschule Zürich in Bildungsmanagement sowie zum Master of Advanced Studies Pädagogische Hochschule Zürich in Bildungsinnovation |  | 2007-10-01 | 2015-10-01 |
