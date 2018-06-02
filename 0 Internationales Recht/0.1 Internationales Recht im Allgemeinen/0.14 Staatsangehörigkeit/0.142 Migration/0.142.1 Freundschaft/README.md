@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 232](https://img.shields.io/badge/Erlasse-232-A3261F)
+![Erlasse: 233](https://img.shields.io/badge/Erlasse-233-A3261F)
 
 ## Bereiche
 
@@ -96,6 +96,7 @@
 | [0.142.113.182](0.142.113.182%20Abkommen%20mit%20der%20Regierung%20der%20Dominikanischen%20Republik%20%C3%BCber%20die%20gegenseitige%20Aufhebung%E2%80%A6%20%282016%29.md) | Abkommen vom 14. Januar 2016 zwischen dem Schweizerischen Bundesrat und der Regierung der Dominikanischen Republik über die gegenseitige Aufhebung der Visumpflicht für Inhaberinnen und Inhaber eines Diplomaten-, offiziellen, Sonder- oder Dienstpasses |  | 2016-01-14 | 2018-04-08 ([AS 2018 1255](https://fedlex.data.admin.ch/eli/oc/2018/204)) |
 | [0.142.113.211](0.142.113.211%20Freundschaftsvertrag%20mit%20%C3%84gypten%20%281934%29.md) | Freundschaftsvertrag vom 7. Juni 1934 zwischen der Schweiz und Ägypten |  | 1935-03-10 | 1935-03-10 ([AS 51 243](https://fedlex.data.admin.ch/eli/oc/51/243_250_281)) |
 | [0.142.113.252](0.142.113.252%20Memorandum%20of%20Understanding%20mit%20der%20Regierung%20der%20Vereinigten%20Arabischen%20Emirate%E2%80%A6%20%282010%29.md) | Memorandum of Understanding vom 6. Juni 2010 zwischen dem Schweizerischen Bundesrat und der Regierung der Vereinigten Arabischen Emirate über die gegenseitige Aufhebung der Visumpflicht für Inhaberinnen und Inhaber eines Diplomaten- oder Sonder-/Dienstpasses |  | 2010-07-15 | 2010-07-15 ([AS 2010 3115](https://fedlex.data.admin.ch/eli/oc/2010/416)) |
+| [0.142.113.253](0.142.113.253%20Abkommen%20mit%20den%20Vereinigten%20Arabischen%20Emiraten%20%C3%BCber%20die%20Befreiung%20von%20der%20Visumpflicht%E2%80%A6%20%282017%29.md) | Abkommen vom 31. Oktober 2017 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Arabischen Emiraten über die Befreiung von der Visumpflicht für Kurzaufenthalte von Inhaberinnen und Inhabern von ordentlichen Pässen |  | 2018-06-03 | 2018-06-03 ([AS 2018 2119](https://fedlex.data.admin.ch/eli/oc/2018/297)) |
 | [0.142.113.271](0.142.113.271%20Freundschafts-%2C%20Niederlassungs-%20und%20Handelsvertrag%20mit%20der%20Republik%20Ecuador%20%281888%29.md) | Freundschafts-, Niederlassungs- und Handelsvertrag vom 22. Juni 1888 zwischen der Schweiz und der Republik Ecuador |  | 1889-10-21 | 1889-10-21 ([AS 11 210](https://fedlex.data.admin.ch/eli/oc/11/210_195_210)) |
 | [0.142.113.272](0.142.113.272%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Ecuador%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%E2%80%A6%20%282016%29.md) | Abkommen vom 1. April 2016 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Ecuador über die gegenseitige Aufhebung der Visumpflicht für Inhaberinnen und Inhaber eines Diplomaten-, Sonder-, Dienst- oder offiziellen Passes |  | 2016-04-01 | 2018-01-17 ([AS 2018 285](https://fedlex.data.admin.ch/eli/oc/2018/47)) |
 | [0.142.113.321](0.142.113.321%20Niederlassungsvertrag%20mit%20Spanien%20%281879%29.md) | Niederlassungsvertrag vom 14. November 1879 zwischen der Schweiz und Spanien |  | 1880-05-25 | 1880-05-25 ([AS 5 97](https://fedlex.data.admin.ch/eli/oc/5/97_86_97)) |
