@@ -11,7 +11,7 @@
 | [131.211](131.211%20Verfassung%20des%20Kantons%20Z%C3%BCrich.md) | Verfassung des Kantons Zürich, vom 27. Februar 2005 |  | 2006-01-01 | 2014-09-24 |
 | [131.212](131.212%20Verfassung%20des%20Kantons%20Bern%20%28KV%29.md) | Verfassung des Kantons Bern, vom 6. Juni 1993 (KV) | KV | 1995-01-01 | 2015-03-11 |
 | [131.213](131.213%20Verfassung%20des%20Kantons%20Luzern.md) | Verfassung des Kantons Luzern, vom 17. Juni 2007 |  | 2008-01-01 | 2016-03-03 |
-| [131.214](131.214%20Verfassung%20des%20Kantons%20Uri.md) | Verfassung des Kantons Uri, vom 28. Oktober 1984 |  | 1985-01-01 | 2015-03-11 |
+| [131.214](131.214%20Verfassung%20des%20Kantons%20Uri.md) | Verfassung des Kantons Uri, vom 28. Oktober 1984 |  | 1985-01-01 | 2018-06-06 |
 | [131.215](131.215%20Verfassung%20des%20Kantons%20Schwyz.md) | Verfassung des Kantons Schwyz, vom 24. November 2010 |  | 2013-01-01 | 2016-03-03 |
 | [131.216.1](131.216.1%20Verfassung%20des%20Kantons%20Obwalden.md) | Verfassung des Kantons Obwalden, vom 19. Mai 1968 |  | 1969-04-27 | 2011-09-29 |
 | [131.216.2](131.216.2%20Verfassung%20des%20Kantons%20Nidwalden.md) | Verfassung des Kantons Nidwalden, vom 10. Oktober 1965 |  | 1965-10-10 | 2011-03-02 |
