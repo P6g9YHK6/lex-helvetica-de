@@ -3,7 +3,7 @@ canton: "GL"
 nr: "III F/1/1"
 title: "Kantonale Ordnungsbussenverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-F.1.1"
-version_date: "2017-07-01"
+version_date: "2018-07-01"
 type: "Verordnung"
 adopted: "2013-09-17"
 in_force_since: "2014-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Kantonale Ordnungsbussenverordnung
 
-Vom 17.09.2013 (Stand 01.07.2017)
+Vom 17.09.2013 (Stand 01.07.2018)
 
 Der Regierungsrat,
 
@@ -37,7 +37,7 @@ verordnet:
 <sup>2</sup> Nicht zur Anwendung gelangt das Ordnungsbussenverfahren, wenn:
 
 - a. die beschuldigte Person jemanden gefährdet oder verletzt oder erheblichen Sachschaden verursacht hat;
-- b. der beschuldigten Person eine Widerhandlung vorgeworfen wird, die im konkreten Fall offensichtlich nicht mehr leicht wiegt oder in den Artikeln 12–16 nicht aufgeführt ist;
+- b. der beschuldigten Person eine Widerhandlung vorgeworfen wird, die im konkreten Fall offensichtlich nicht mehr leicht wiegt;
 - c. die beschuldigte Person das Ordnungsbussenverfahren für die ihr vorgeworfene Widerhandlung oder für einen Teil der ihr vorgeworfenen Widerhandlungen ablehnt.
 
 <sup>3</sup> Liegt nur ein geringfügiges Versehen vor, kann vom zuständigen Polizei- oder Kontrollorgan von einer Ordnungsbusse abgesehen werden.
@@ -178,15 +178,11 @@ verordnet:
 - 3. Abbrennen von dürrem Gras, Streue, Schilf oder Hecken (Art. 22 Abs. 3 Kantonale Natur- und Heimatschutzverordnung · 100.–
 - 4. Ausführen oder ausführen lassen gewerbsmässiger Holzernte- und Motorsägearbeiten ohne Grundausbildung (Art. 27 Einführungsgesetz zum Bundesgesetz über den Wald)[^art_14-3] · 150.–
 - 5. Unrechtmässiges Entfachen von Feuer im Wald (Art. 26 Einführungsgesetz zum Bundesgesetz über den Wald) · 200.–
-- 6. Unbewilligtes Einsetzen von alpfremden Dünger auf Alpen (Art. 12 Abs. 2 Kantonales Landwirtschaftsgesetz)[^art_14-4] · 200.–
-- 7. Wegführen von Raufutter und Dünger von Alpen (Art. 12 Abs. 4 Kantonales Landwirtschaftsgesetz) · 200.–
-- 8. Vornahme einer unbewilligten Überstossung einer Alp (Art. 13 Abs. 1 und 2 Kantonales Landwirtschaftsgesetz) · 200.–
-- 9. Missachtung des Alpabfahrtstermins (Art. 14 Kantonales Landwirtschaftsgesetz) · 200.–
+- 6.–9. …
 
 [^art_14-1]: GS [VIII B/21/1](https://gesetze.gl.ch/data/VIII-B.21.1/de)
 [^art_14-2]: GS [VIII B/1/3](https://gesetze.gl.ch/data/VIII-B.1.3/de)
 [^art_14-3]: GS [IX E/1/1](https://gesetze.gl.ch/data/IX-E.1.1/de)
-[^art_14-4]: GS [IX D/1/1](https://gesetze.gl.ch/data/IX-D.1.1/de)
 
 ### Art. 15 Jagd <a id="art-15"></a>
 
@@ -203,7 +199,7 @@ verordnet:
 - 9. Nichtmitführen der Abschussmeldung oder des Abschusskontrollbuches während dem Wildtransport (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften) · 100.–
 - 10. Verstoss gegen die Bestimmungen über die Benützung von Motorfahrzeugen (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften) · 100.–
 - 11. Verstoss gegen die Deklarationspflicht von Fahrzeugen inklusive unerlaubtes Parkieren auf Waldstrassen während der Jagd (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften) · 40.–
-- 12. Verstoss gegen die Kennzeichnungspflicht von Katasterfallen (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften) · 50.–
+- 12. Verstoss gegen die Kennzeichnungspflicht von Kastenfallen (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften) · 50.–
 - 13. Betreten der Wildruhezonen mit Hängegleitern, Fallschirmen und ähnlichen Fluggeräten (Art. 6 Abs. 1 Bst. c Wildruhezonenverordnung) · 150.–
 - 14. Starten, Landen und Überfliegen mit unbemannten Fluggeräten bis 30 Kilogramm (Art. 6 Abs. 1 Bst. d Wildruhezonenverordnung) · 200.–
 
@@ -255,3 +251,8 @@ SBE 2013 36
 | 25.10.2016 | 01.07.2017 | Art. 15 Abs. 1, 4. | geändert | SBE 2016 31 |
 | 25.10.2016 | 01.07.2017 | Art. 15 Abs. 1, 13. | eingefügt | SBE 2016 31 |
 | 25.10.2016 | 01.07.2017 | Art. 15 Abs. 1, 14. | eingefügt | SBE 2016 31 |
+| 26.06.2018 | 01.07.2018 | Art. 2 Abs. 2, b. | geändert | SBE 2018 19 |
+| 26.06.2018 | 01.07.2018 | Art. 14 Abs. 1, 6. | aufgehoben | SBE 2018 19 |
+| 26.06.2018 | 01.07.2018 | Art. 14 Abs. 1, 7. | aufgehoben | SBE 2018 19 |
+| 26.06.2018 | 01.07.2018 | Art. 14 Abs. 1, 8. | aufgehoben | SBE 2018 19 |
+| 26.06.2018 | 01.07.2018 | Art. 14 Abs. 1, 9. | aufgehoben | SBE 2018 19 |
