@@ -4,7 +4,7 @@ nr: "III A/2"
 title: "Gerichtsorganisationsgesetz"
 short: "GOG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-A.2"
-version_date: "2013-01-01"
+version_date: "2018-07-01"
 type: "Gesetz"
 adopted: "2021-09-05"
 in_force_since: "2003-05-04"
@@ -13,9 +13,9 @@ source_format: "lexwork"
 
 # Gesetz über die Gerichtsorganisation des Kantons Glarus
 
-(Gerichtsorganisationsgesetz)
+(Gerichtsorganisationsgesetz, GOG)
 
-Vom 06.05.1990 (Stand 01.01.2013)
+Vom 06.05.1990 (Stand 01.07.2018)
 
 Erlassen von der Landsgemeinde am 6. Mai 1990
 
@@ -39,9 +39,9 @@ Erlassen von der Landsgemeinde am 6. Mai 1990
 
 ### Art. 3 Verbotene Parteivertretung <a id="art-3"></a>
 
-<sup>1</sup> Die Gerichtspräsidenten dürfen nicht als Parteivertreter vor glarnerischen Gerichten und Vermittlerämtern auftreten.
+<sup>1</sup> Die Gerichtspräsidenten dürfen nicht als Parteivertreter vor glarnerischen Gerichten und der Kantonalen Schlichtungsbehörde auftreten.
 
-<sup>2</sup> Die Mitglieder des Obergerichtes und des Kantonsgerichtes dürfen in Zivil- und Strafsachen nicht als Parteivertreter vor glarnerischen Gerichten und Vermittlerämtern auftreten und die Mitglieder des Verwaltungsgerichtes und der verwaltungsunabhängigen Rekurskommissionen nicht vor ihrer eigenen Behörde und deren Vorinstanzen.
+<sup>2</sup> Die Mitglieder des Obergerichtes, des Kantonsgerichtes und der Kantonalen Schlichtungsbehörde dürfen in Zivil- und Strafsachen nicht als Parteivertreter vor glarnerischen Gerichten und der Kantonalen Schlichtungsbehörde auftreten. Die Mitglieder des Verwaltungsgerichtes und der verwaltungsunabhängigen Rekurskommissionen dürfen vor ihrer eigenen Behörde und deren Vorinstanzen nicht als Parteivertreter auftreten.
 
 <sup>3–4</sup> …
 
@@ -70,31 +70,43 @@ Erlassen von der Landsgemeinde am 6. Mai 1990
 
 <sup>1</sup> Den Mitgliedern der gerichtlichen Behörden ist es untersagt, im Zusammenhang mit amtlichen Tätigkeiten oder im Hinblick auf solche für sich oder Dritte irgendwelche Zuwendungen wie Geschenke, Barbeträge und dergleichen anzunehmen, sich Vorteile zu verschaffen oder versprechen zu lassen. Widerrechtlich angenommene Zuwendungen und andere Vorteile verfallen dem Kanton.
 
-## 2. Vermittlerämter
+## 2. Kantonale Schlichtungsbehörde
 
 ### Art. 4 Bestand und Wahl <a id="art-4"></a>
 
-<sup>1</sup> In jeder Gemeinde besteht ein Vermittleramt.
+<sup>1</sup> Die Kantonale Schlichtungsbehörde besteht aus dem Präsidenten, dem Vizepräsidenten und acht nebenamtlichen paritätischen Mitgliedern.
 
-<sup>2</sup> Die Gemeinde wählt für die verfassungsmässige Amtsdauer den Vermittler und dessen Stellvertretung.
+<sup>2</sup> In den Fällen nach Artikel 200 Absatz 1 und Absatz 2 der Zivilprozessordnung tagt die Kantonale Schlichtungsbehörde in Dreierbesetzung mit dem Vorsitzenden und zwei paritätischen Mitgliedern. Bei Streitigkeiten aus privatrechtlichen Arbeitsverhältnissen und aus dem Arbeitsvermittlungsgesetz tagt sie in Dreierbesetzung mit dem Vorsitzenden sowie einer paritätischen Vertretung der Arbeitgeber- und Arbeitnehmerseite. Im Übrigen tagt sie in Einerbesetzung.
 
-### Art. 5 Ausserordentliche Stellvertretung <a id="art-5"></a>
+<sup>3</sup> Der Landrat wählt für die verfassungsmässige Amtsdauer den Präsidenten und den Vizepräsidenten der Kantonalen Schlichtungsbehörde auf Vorschlag der Verwaltungskommission der Gerichte.
 
-<sup>1</sup> Befinden sich Vermittler und Stellvertretung im Ausstand oder sind diese verhindert, so amtet der Vermittler einer nicht beteiligten Gemeinde.
+<sup>4</sup> Für die Wahl der paritätischen Mitglieder der Kantonalen Schlichtungsbehörde ist die Verwaltungskommission der Gerichte zuständig.
 
-<sup>2</sup> Nötigenfalls wird der ausserordentliche Stellvertreter durch den Präsidenten der beiden Zivilkammern des Kantonsgerichtes bezeichnet.
+<sup>5</sup> Der Präsident und der Vizepräsident der Kantonalen Schlichtungsbehörde unterstehen dem Personalgesetz, wobei der Vizepräsident auch im Nebenamt tätig sein kann.
 
-### Art. 6 Entschädigung <a id="art-6"></a>
+### Art. 5 Ausstand und Verhinderung <a id="art-5"></a>
 
-<sup>1</sup> Die Gemeinden sorgen für eine angemessene Entschädigung der Vermittler und der Stellvertreter.
+<sup>1</sup> Befinden sich der Präsident und der Vizepräsident oder alle paritätischen Mitglieder im Sinne von Artikel 200 ZPO im Ausstand, beziehungsweise sind diese verhindert, wird durch die Verwaltungskommission der Gerichte eine ausserordentliche Stellvertretung bestimmt.
 
-<sup>2</sup> Sie stellen die für die Amtsausübung notwendige Infrastruktur zur Verfügung und bestimmen, ob die anfallenden Gebühren der Gemeinde oder dem Vermittleramt zufallen.
+<sup>2</sup> …
+
+### Art. 6 Zuständigkeit <a id="art-6"></a>
+
+<sup>1</sup> Die Kantonale Schlichtungsbehörde führt sämtliche Schlichtungsverhandlungen nach den Artikeln 197 ff. ZPO durch und ist Rechtsberatungsstelle im Sinne von Artikel 201 Absatz 2 ZPO.
+
+<sup>2</sup> Streitigkeiten über Gleichstellungsfragen bei öffentlich-rechtlichen Arbeitsverhältnissen richten sich nach Artikel 7 des Kantonalen Gleichstellungsgesetzes[^art_6-1].
+
+[^art_6-1]: GS [I E/1/1](https://gesetze.gl.ch/data/I-E.1.1/de)
+
+### Art. 6a Geschäfts- und Verfahrensleitung <a id="art-6a"></a>
+
+<sup>1</sup> Die Geschäftsleitung der Kantonalen Schlichtungsbehörde obliegt dem Präsidenten. Dieser, der Vizepräsident oder ein weiteres Mitglied leitet die ihm zugewiesenen Verfahren und fällt die prozessleitenden Entscheide.
 
 ### Art. 7 Aufsicht <a id="art-7"></a>
 
-<sup>1</sup> Dem Präsidenten der beiden Zivilkammern des Kantonsgerichtes obliegt die Aufsicht über die Vermittlerämter.
+<sup>1</sup> Dem Präsidenten der Zivilabteilung des Kantonsgerichtes obliegt die Aufsicht über die Kantonale Schlichtungsbehörde.
 
-<sup>2</sup> Er führt mindestens alle vier Jahre bei jedem Vermittleramt eine Inspektion durch und er stattet darüber dem Obergericht Bericht. Der Inspektionsbericht wird auch den Gemeinden zur Kenntnis gebracht.
+<sup>2</sup> Er erstattet dem Obergericht jährlich Bericht über die Tätigkeit während des abgelaufenen Amtsjahres.
 
 ## 3. Kantonsgericht und Einzelrichter
 
@@ -228,9 +240,9 @@ Erlassen von der Landsgemeinde am 6. Mai 1990
 
 <sup>1</sup> Die nachfolgenden Bestimmungen regeln die Gerichtsergänzung und Stellvertretung in Fällen, da die Amtsinhaber in Ausstand treten müssen oder sonst an der Ausübung ihres Amtes verhindert sind.
 
-<sup>2</sup> Kommt eine Gerichtsperson dem Ausstandsbegehren einer Partei nicht nach, entscheidet unter dem Vorbehalt von Artikel 59 der Schweizerischen Strafprozessordnung darüber:
+<sup>2</sup> Kommt eine Gerichtsperson dem Ausstandsbegehren einer Partei nicht nach, entscheidet unter dem Vorbehalt von Artikel 59 Strafprozessordnung darüber:
 
-- a. beim Vermittleramt und bei Mitgliedern von Schlichtungsbehörden einer der Kantonsgerichtspräsidenten;
+- a. beim Präsidenten, Vizepräsidenten und den weiteren Mitgliedern der Kantonalen Schlichtungsbehörde der Präsident der Zivilabteilung des Kantonsgerichtes;
 - b. bei den Kantonsgerichtspräsidenten, beim Obergerichtspräsidenten, beim Verwaltungsgerichtspräsidenten die Stellvertretung gemäss Artikel 26 dieses Gesetzes;
 - c. bei Mitgliedern eines Kollegialgerichts, bei Gerichtsschreibern oder Protokollführern der Präsident des zuständigen Gerichts.
 
@@ -449,9 +461,9 @@ Erlassen von der Landsgemeinde am 6. Mai 1990
 
 ### Art. 54 Aufgaben <a id="art-54"></a>
 
-<sup>1</sup> Die Gerichtskanzlei erledigt die administrativen Arbeiten der Gerichte und Gerichtspräsidenten.
+<sup>1</sup> Die Gerichtskanzlei erledigt die administrativen Arbeiten der Kantonalen Schlichtungsbehörde sowie der Gerichte und Gerichtspräsidenten.
 
-<sup>2</sup> Die Gerichtskasse betreut das Rechnungswesen und vollstreckt alle Geldforderungen aus Entscheiden der Gerichte. Ihr kann die Vollstreckung weiterer finanzieller Leistungen im Sinne von Artikel 442 StPO übertragen werden.
+<sup>2</sup> Die Gerichtskasse betreut das Rechnungswesen und vollstreckt alle Geldforderungen aus Entscheiden der Gerichte sowie der Kantonalen Schlichtungsbehörde. Ihr kann die Vollstreckung weiterer finanzieller Leistungen im Sinne von Artikel 442 StPO übertragen werden.
 
 <sup>3</sup> Die Gerichtskasse veranlasst die Nachzahlung in Fällen von unentgeltlicher Rechtspflege oder amtlicher Verteidigung. Die Verwaltungsbehörden des Kantons erteilen der Gerichtskasse alle für die Nachzahlung erforderlichen Auskünfte zu Einkommen und Vermögen der kostenpflichtigen Partei.
 
@@ -491,11 +503,12 @@ Erlassen von der Landsgemeinde am 6. Mai 1990
 
 ### Art. 74 Gebühren und Tarife <a id="art-74"></a>
 
-<sup>1</sup> Der Landrat erlässt eine Verordnung[^art_74-1] über die in der Straf-, Zivil- und Verwaltungsrechtspflege zu erhebenden Spruch- und Kanzleigebühren sowie über den Vermittlertarif.
+<sup>1</sup> Der Landrat regelt die in der Straf-, Zivil-[^art_74-1] und in der Verwaltungsrechtspflege[^art_74-2] zu erhebenden Spruch- und Kanzleigebühren.
 
 <sup>2</sup> Die Spruchgebühren richten sich nach dem Streitwert oder dem sonstigen Interesse der Parteien an der Beurteilung der Angelegenheit sowie nach dem erforderlichen Zeit- und Verwaltungsaufwand.
 
-[^art_74-1]: V über die amtlichen Kosten im Zivil- und Strafprozess, GS III [A/5](https://gesetze.gl.ch/data/A.5/de) / V über amtliche Kosten im Verwaltungsverfahren und in der Verwaltungsrechtspflege, GS III [G/2](https://gesetze.gl.ch/data/G.2/de)
+[^art_74-1]: GS [III A/5](https://gesetze.gl.ch/data/III-A.5/de)
+[^art_74-2]: GS [III G/2](https://gesetze.gl.ch/data/III-G.2/de)
 
 ### Art. 75 Barauslagen <a id="art-75"></a>
 
@@ -530,6 +543,8 @@ Erlassen von der Landsgemeinde am 6. Mai 1990
 <sup>1</sup> Dieses Gesetz tritt mit der Bestellung der Gerichte gemäss der Kantonsverfassung vom 1. Mai 1988 durch die Landsgemeinde in Kraft[^art_78-1].
 
 <sup>2</sup> Es gilt für alle Verfahren, welche im Zeitpunkt des Inkrafttretens noch nicht rechtskräftig erledigt sind.
+
+<sup>3</sup> Die im Zeitpunkt des Inkrafttretens der Änderungen vom 7. Mai 2017 hängigen Schlichtungsverfahren werden von der Kantonalen Schlichtungsbehörde weitergeführt.
 
 [^art_78-1]: LG 6. Mai 1990
 
