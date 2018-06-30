@@ -4,7 +4,7 @@ nr: "IX D/1/2"
 title: "Kantonale Landwirtschaftsverordnung"
 short: "LwVO"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-D.1.2"
-version_date: "2015-01-01"
+version_date: "2018-07-01"
 type: "Verordnung"
 adopted: "2014-12-16"
 in_force_since: "2000-10-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (LwVO)
 
-Vom 16.12.2014 (Stand 01.01.2015)
+Vom 16.12.2014 (Stand 01.07.2018)
 
 Der Regierungsrat,
 
@@ -29,7 +29,7 @@ verordnet:
 
 ### Art. 1 Gegenstand <a id="art-1"></a>
 
-<sup>1</sup> Die Verordnung regelt die Zuständigkeiten, Modalitäten der Beitragsgewährung, die Bewirtschaftung der Alpen sowie das Boden- und Pachtrecht.
+<sup>1</sup> Diese Verordnung regelt die Zuständigkeiten, die Modalitäten der Beitragsgewährung, die Bewirtschaftung der Alpen sowie das Boden- und Pachtrecht.
 
 <sup>2</sup> Sie regelt zudem den Vollzug der eidgenössischen und kantonalen Landwirtschaftsgesetzgebung, soweit dieser nicht in Spezialverordnungen geregelt wird.
 
@@ -48,19 +48,22 @@ verordnet:
 
 - a. überwacht den Vollzug der eidgenössischen und kantonalen Landwirtschaftsgesetzgebung und des bäuerlichen Boden- und Pachtrechts;
 - b. vertritt den Kanton in interkantonalen Institutionen der Landwirtschaft sowie des bäuerlichen Boden- und Pachtrechts;
-- c. erlässt Richtlinien für die Verwendung der Marke Glarnerland im Lebensmittelbereich;
+- c. erlässt Richtlinien, namentlich eine solche über die Verwendung der Marke Glarnerland im Lebensmittelbereich;
 - d. ist die beschwerdeberechtigte Aufsichtsbehörde im Sinne von Artikel 90 Buchstabe b des Bundesgesetzes über das bäuerliche Bodenrecht (BGBB);
 - e. kann die Kontrolle für den Vollzug der Förderung der Biodiversität und der Landschaftsqualität Organisationen übertragen, die für eine sachgemässe und unabhängige Kontrolle Gewähr bieten;
-- f. kann für Beratungsangebote Leistungsvereinbarungen mit Dritten abschliessen;
-- g. kann Richtlinien erlassen.
+- f. regelt die landwirtschaftliche Beratung über eine Leistungsvereinbarung mit dem Landwirtschaftlichen Bildungs- und Beratungszentrum Plantahof;
+- g. …
+- h. kann für Beratungsangebote weitere Leistungsvereinbarungen mit Dritten abschliessen.
 
 ### Art. 4 Abteilung Landwirtschaft <a id="art-4"></a>
 
-<sup>1</sup> Soweit keine andere Zuständigkeit vorgesehen ist, ist die Abteilung Landwirtschaft die kantonale Vollzugsbehörde. Sie ist insbesondere die zuständige kantonale Fachstelle im Sinne der eidgenössischen Verordnung über die Direktzahlungen an die Landwirtschaft (DZV) und zuständig für:
+<sup>1</sup> Soweit keine andere Zuständigkeit vorgesehen ist, ist die Abteilung Landwirtschaft die kantonale Vollzugsbehörde. Sie ist insbesondere die zuständige kantonale Fachstelle im Sinne der Verordnung über die Direktzahlungen an die Landwirtschaft (DZV)[^art_4-1] und zuständig für:
 
 - b. die Aufsicht über die Kontrollorganisationen gemäss DZV;
-- c. die Genehmigung der Alpordnung, die Führung des Alpurbars, Änderungen der höchstzulässigen Bestossung und der Bewirtschaftung sowie die Bewilligung des höchstzulässigen Pachtzinses;
+- c. die Genehmigung der Alpordnung, die Führung des Alpurbars, Änderungen der Bewirtschaftung, die Bewilligung des höchstzulässigen Pachtzinses und die Festlegung des Normalbesatzes;
 - d. die Bewilligungen nach Artikel 84 und 90 Buchstaben a, c, d und e BGBB sowie Artikel 49 und 53 des Bundesgesetzes über die landwirtschaftliche Pacht.
+
+<sup>1a</sup> Vor der Festlegung des Normalbesatzes nach Absatz 1 Buchstabe c holt sie die Stellungnahme der Landwirtschaftskommission ein. Diese kann eine Änderung des Normalbesatzes beantragen.
 
 <sup>2</sup> Sie sorgt für die landwirtschaftliche Beratung:
 
@@ -68,6 +71,8 @@ verordnet:
 - b. zur Umsetzung der agrarpolitischen Massnahmen von Bund und Kantonen.
 
 <sup>3</sup> Sie kann zur Erfüllung ihrer Aufgaben mit anderen Organisationen und kantonalen Institutionen zusammenarbeiten und unter ihrer Kontrolle auch Arbeiten anderen Organisationen übertragen oder Aufträge Dritten vergeben, sofern hierzu keine Leistungsvereinbarung notwendig ist.
+
+[^art_4-1]: SR 910.13
 
 ### Art. 5 Landwirtschaftskommission <a id="art-5"></a>
 
@@ -87,7 +92,7 @@ verordnet:
 
 ### Art. 7 Örtlicher Anwendungsbereich <a id="art-7"></a>
 
-<sup>1</sup> Die Förderung der Biodiversität und der Landschaftsqualität durch Beiträge bezieht sich auf beitragsberechtigte Flächen im Kanton Glarus.
+<sup>1</sup> Zur Förderung der Biodiversität und der Landschaftsqualität können Beiträge für beitragsberechtigte Flächen im Kanton Glarus ausgerichtet werden.
 
 ### Art. 8 Förderung spezieller Bewirtschaftungsmethoden <a id="art-8"></a>
 
@@ -97,7 +102,7 @@ verordnet:
 
 <sup>1</sup> Der jährliche Beitrag an eine landwirtschaftliche Organisation beträgt maximal 1000 Franken. Davon ausgenommen sind Mitgliederbeiträge an landwirtschaftliche Organisationen, bei welchen der Kanton Mitglied ist.
 
-<sup>2</sup> Für weitergehende Beiträge ist eine Leistungsvereinbarung nötig.
+<sup>2</sup> Für weitergehende Beiträge bedarf es einer Leistungsvereinbarung.
 
 ### Art. 10 Tierzuchtförderung <a id="art-10"></a>
 
@@ -105,7 +110,7 @@ verordnet:
 
 <sup>2</sup> Sie veranstalten jährlich eine Rindvieh- und eine Kleinviehschau und erlassen die dazu nötigen Bestimmungen.
 
-<sup>3</sup> Das Departement legt in einer Leistungsvereinbarung mit den kantonalen Zuchtorgansationen die Rahmenbedingungen und die finanzielle Abgeltung fest.
+<sup>3</sup> Das Departement legt in einer Leistungsvereinbarung mit den kantonalen Zuchtorgansationen die Rahmenbedingungen und die finanziellen Abgeltungen fest.
 
 ### Art. 11 Qualitätsförderung <a id="art-11"></a>
 
@@ -119,7 +124,7 @@ verordnet:
 
 <sup>1</sup> Beitragsberechtigt nach Artikel 9 bis 12 sind Organisationen mit Sitz im Kanton Glarus. Sofern ein Projekt oder eine Massnahme von wesentlicher Bedeutung für die Glarner Land- und Alpwirtschaft ist, können ausnahmsweise auch ausserkantonale Organisationen unterstützt werden.
 
-<sup>2</sup> Die Beitragsleistung setzt Eigenleistung von mindestens 30 Prozent der Projektkosten voraus.
+<sup>2</sup> Die Beitragsgewährung setzt Eigenleistungen von mindestens 30 Prozent der Projektkosten voraus.
 
 ### Art. 14 Verfahren <a id="art-14"></a>
 
@@ -141,27 +146,23 @@ verordnet:
 
 ### Art. 16 Klein- und Grossvieh <a id="art-16"></a>
 
-<sup>1</sup> Als Grossvieh gelten Tiere der Rinder-, der Pferdegattung und Wasserbüffel und als Kleinvieh Schafe, Ziegen, Alpakas und Lamas gemäss Anhang zu Artikel 27 der eidgenössischen Verordnung über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen (LBV).
+<sup>1</sup> Als Grossvieh gelten Tiere der Rinder- und der Pferdegattung sowie Wasserbüffel. Als Kleinvieh gelten Schafe, Ziegen, Alpakas und Lamas.
 
 ### Art. 17 Alpurbar <a id="art-17"></a>
 
 <sup>1</sup> Das Alpurbar ist das kantonale Verzeichnis aller Alpen.
 
-<sup>2</sup> Es hält die jeweilige höchstzulässige Bestossung mit Gross- und Kleinvieh und den Normalbesatz fest.
+<sup>2</sup> Es hält den Normalbesatz und die Nutzung mit Gross- und Kleinvieh fest.
 
 ### Art. 18 Anforderungen an die Bewirtschaftung <a id="art-18"></a>
 
-<sup>1</sup> Die Aufgabe der Bewirtschaftung von grösseren Weideflächen ist vom Alpeigentümer der Vollzugsbehörde zu melden. Diese veranlasst die Überprüfung der höchstzulässigen Bestossung.
+<sup>1</sup> Der Alpeigentümer hat die Aufgabe der Bewirtschaftung grösserer Weideflächen der Vollzugsbehörde zu melden.
 
 ### Art. 19 Alpordnung <a id="art-19"></a>
 
 <sup>1</sup> Geltendem Recht widersprechende Alpordnungen sind bis zur nächstfolgenden Alpsaison anzupassen und genehmigen zu lassen.
 
-### Art. 20 Berechnung der Bestossung <a id="art-20"></a>
-
-<sup>1</sup> Für die Umrechnung der Tierkategorien in Stösse gelten die Faktoren für die Berechnung von rauhfutterverzehrenden Grossvieheinheiten der LBV.
-
-<sup>2</sup> Das Ersetzen von Grossvieh durch Kleinvieh der Gattung Ziegen im Sinne von Artikel 4 Absatz 3 des EG LwG ist nur für Alpen erlaubt, die ausschliesslich mit Grossvieh und/oder Kleinvieh der Gattung Schafe bestossen sind.
+### Art. 20 … <a id="art-20"></a>
 
 ### Art. 21 Alpviehzählung <a id="art-21"></a>
 
@@ -169,21 +170,13 @@ verordnet:
 
 <sup>2</sup> Die Vollzugsbehörde kann Alpviehzählungen durchführen oder durch die Gemeinde anordnen.
 
-### Art. 22 Höchstzulässigen Bestossung <a id="art-22"></a>
-
-<sup>1</sup> Die höchstzulässige Bestossung wird auf Gesuch des Alpeigentümers oder des Bewirtschafters mit Zustimmung des Alpeigentümers oder auf Antrag der Landwirtschaftskommission, gestützt auf den alpeigenen Futterertrag bei umweltschonender Bewirtschaftung und die betriebsnotwendige Infrastruktur, befristet auf mindestens drei und maximal fünf Jahre, festgesetzt.
-
-<sup>2</sup> Einer befristeten Änderung kann eine weitere befristete Änderung der höchstzulässigen Bestossung folgen, wobei die Befristung insgesamt nicht länger als zehn Jahre dauern darf.
-
-<sup>3</sup> Die definitive Änderung der höchstzulässigen Bestossung setzt voraus, dass sich die befristete höchstzulässige Bestossung während einer Versuchsperiode von mindestens drei Jahren bewährt hat.
-
-<sup>4</sup> Vor ihrem Entscheid holt die Vollzugsbehörde die Stellungnahme der Landwirtschaftskommission ein. Diese kann eine Änderung der höchstzulässigen Bestossung beantragen.
+### Art. 22 … <a id="art-22"></a>
 
 ### Art. 23 Alpauf- und Alpabfahrt <a id="art-23"></a>
 
 <sup>1</sup> Soweit in der Alpordnung nichts anderes geregelt ist, bestimmt der Alpbewirtschafter den Zeitpunkt der Alpauffahrt. Die genügende Futterversorgung der Tiere ist zu gewährleisten.
 
-<sup>2</sup> Das Auswechseln von Tieren während der Alpzeit ist zulässig, sofern die höchstzulässige Bestossung nicht überschritten wird.
+<sup>2</sup> …
 
 <sup>3</sup> Wird in der Alpordnung ein Alpabfahrtstermin festgelegt, hat er sich nach den durchschnittlichen Vegetationsverhältnissen mehrerer Jahre zu richten.
 
@@ -207,9 +200,9 @@ verordnet:
 
 ### Art. 26 Ertragswertschätzung <a id="art-26"></a>
 
-<sup>1</sup> Verpächter und Pächter tragen die Kosten einer amtlichen Ertragswertschätzung je zur Hälfte.
+<sup>1</sup> Ertragswertschätzungen werden dem Auftraggeber in Rechnung gestellt.
 
-<sup>2</sup> In den übrigen Fällen wird dem Auftraggeber Rechnung gestellt.
+<sup>2</sup> …
 
 <sup>3</sup> Die Kosten werden nach Aufwand berechnet.
 
