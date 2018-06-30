@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII B/1/2"
 title: "Bauverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-B.1.2"
-version_date: "2014-09-01"
+version_date: "2018-07-01"
 type: "Dekret"
 adopted: "2011-02-23"
 in_force_since: "2000-09-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Bauverordnung
 
-Vom 23.02.2011 (Stand 01.09.2014)
+Vom 23.02.2011 (Stand 01.07.2018)
 
 Der Landrat,
 
@@ -48,15 +48,21 @@ beschliesst:
 
 <sup>2</sup> Die einvernehmliche und die durch Zwischenentscheid angeordnete Sistierung des Beschwerdeverfahrens unterbricht den Lauf dieser Frist.
 
+### Art. 3a Vorprüfung von Planungsinstrumenten durch den Kanton <a id="art-3a"></a>
+
+<sup>1</sup> Kommunale Richtpläne, Zonenpläne und Baureglemente werden innert zwölf Wochen seit Eingang der vollständigen Unterlagen vorgeprüft.
+
+<sup>2</sup> Sondernutzungspläne sowie Teilanpassungen von kommunalen Richtplänen, Zonenplänen und Baureglementen werden innert acht Wochen seit Eingang der vollständigen Unterlagen vorgeprüft.
+
 ### Art. 4 Genehmigung von Planungsinstrumenten durch den Kanton <a id="art-4"></a>
 
-<sup>1</sup> Teilzonenpläne und Sondernutzungspläne, inkl. Baureglements- oder Sonderbauvorschriften, die keine Differenzen zur Vorprüfung aufweisen, werden innert vier Wochen seit Eingang des vollständigen Gesuchs durch Genehmigungsentscheid erledigt.
+<sup>1</sup> Sondernutzungspläne sowie Teilanpassungen von kommunalen Richtplänen, Zonenplänen und Baureglementen, die keine Differenzen zur Vorprüfung aufweisen, werden innert vier Wochen seit Eingang des vollständigen Gesuchs durch Genehmigungsentscheid erledigt.
 
-<sup>2</sup> Teilzonenpläne und Sondernutzungspläne, inkl. Baureglements- oder Sonderbauvorschriften, die Differenzen zur Vorprüfung aufweisen, werden innert zwölf Wochen seit Eingang des vollständigen Gesuchs durch Genehmigungsentscheid erledigt.
+<sup>2</sup> Sondernutzungspläne sowie Teilanpassungen von kommunalen Richtplänen, Zonenplänen und Baureglementen, die Differenzen zur Vorprüfung aufweisen, werden innert zwölf Wochen seit Eingang des vollständigen Gesuchs durch Genehmigungsentscheid erledigt.
 
-<sup>3</sup> Gesamtrevisionen der Ortsplanung, die keine Differenzen zur Vorprüfung aufweisen, werden innert zehn Wochen seit Eingang des vollständigen Gesuchs durch Genehmigungsentscheid erledigt.
+<sup>3</sup> Kommunale Richtpläne, Zonenpläne und Baureglemente, die keine Differenzen zur Vorprüfung aufweisen, werden innert zehn Wochen seit Eingang des vollständigen Gesuchs durch Genehmigungsentscheid erledigt.
 
-<sup>4</sup> Gesamtrevisionen der Ortsplanung, die Differenzen zur Vorprüfung aufweisen, werden innert 16 Wochen seit Eingang des vollständigen Gesuchs durch Genehmigungsentscheid erledigt.
+<sup>4</sup> Kommunale Richtpläne, Zonenpläne und Baureglemente, die Differenzen zur Vorprüfung aufweisen, werden innert 16 Wochen seit Eingang des vollständigen Gesuchs durch Genehmigungsentscheid erledigt.
 
 ## 2. Raumplanung / Planung
 
@@ -72,7 +78,7 @@ beschliesst:
 
 <sup>4</sup> Wo es das Kantonsinteresse erfordert, bestimmt das zuständige Departement die Abgrenzung des funktionalen Raumes in Absprache mit den Gemeinden.
 
-### 2.2. Kantonale Raumplanung
+### 2.2. Kantonale Richtplanung
 
 #### Art. 6 Bereich Siedlung <a id="art-6"></a>
 
@@ -152,7 +158,7 @@ beschliesst:
 
 <sup>1</sup> Freihalte- und Grünzonen umfassen Gebiete, die nicht überbaut und je nach Zweck nur bedingt bewirtschaftet werden dürfen. Sie dienen insbesondere der:
 
-- a. Freihaltung von Flächen vor Überbauung, insbesondere zum Zweck der Gliederung des Siedlungsgebietes, der Freihaltung von Aussichtslagen und von Waldrändern;
+- a. Freihaltung von Flächen vor Überbauung, insbesondere zum Zweck der Gliederung des Siedlungsgebietes, der Freihaltung von Aussichtslagen, Gewässerräumen und Waldrändern;
 - b. Erhaltung und Schaffung von Park- und Erholungsanlagen.
 
 <sup>2</sup> Die genaue Zweckbestimmung ist im Zonenplan zu bezeichnen.
@@ -181,7 +187,8 @@ beschliesst:
 
 - a. Erhaltung von schutzwürdigen Gegenständen nach der Natur- und Heimatschutzgesetzgebung;
 - b. Sicherung von Grundwasserschutzarealen und Grundwasserschutzzonen;
-- c. Freihaltung von Wildtierkorridoren.
+- c. Freihaltung von Wildtierkorridoren;
+- d. Freihaltung von Gewässerräumen.
 
 <sup>2</sup> Die genaue Zweckbestimmung ist im Zonenplan zu bezeichnen.
 
@@ -203,9 +210,9 @@ beschliesst:
 
 <sup>3</sup> Die Deponiezone kann befristet werden.
 
-#### Art. 23 Übriges Gebiet <a id="art-23"></a>
+#### Art. 23 Übriges Gebiet und Gebiete, für die eine bestimmte Nutzung erst später zugelassen wird <a id="art-23"></a>
 
-<sup>1</sup> Das übrige Gebiet umfasst das unproduktive Land sowie Restflächen, für die keine andere Nutzung in Frage kommt sowie Gebiete, für die noch keine bestimmte Nutzung vorgesehen ist.
+<sup>1</sup> Das übrige Gebiet umfasst das unproduktive Land sowie Restflächen, für die keine andere Nutzung in Frage kommt sowie Gebiete, deren Nutzung noch nicht bestimmt ist oder in denen eine bestimmte Nutzung erst später zugelassen wird.
 
 <sup>2</sup> Die Zulässigkeit von Bauten und Anlagen richtet sich nach dem Bundesrecht für Bauten und Anlagen ausserhalb der Bauzonen.
 
@@ -246,6 +253,46 @@ beschliesst:
 
 <sup>2</sup> Der genaue Zweck, der Umfang und die Intensität der Nutzung sind im Zonenplan bzw. im Baureglement näher zu regeln.
 
+### 2.4. Mehrwertabgabe
+
+#### Art. 30a Abgabebefreiung <a id="art-30a"></a>
+
+<sup>1</sup> Beträgt der Mehrwert weniger als 50 000 Franken, wird keine Abgabe erhoben.
+
+### 2.5. Förderung der Überbauung
+
+#### 2.5.1. Landumlegung
+
+##### Art. 30b Umfang und Zuständigkeit <a id="art-30b"></a>
+
+<sup>1</sup> Die Landumlegung kann überbaute oder unüberbaute Grundstücke innerhalb und ausserhalb der Bauzonen umfassen.
+
+<sup>2</sup> Die Landumlegung wird vom Gemeinderat angeordnet.
+
+##### Art. 30c Neuzuteilung <a id="art-30c"></a>
+
+<sup>1</sup> Der Umlegungsplan regelt die Neuzuteilung des Landes, die Lastenbereinigung, den Wertausgleich, die Entschädigungen sowie die Kostenverlegung.
+
+<sup>2</sup> Dienstbarkeiten, Grundlasten sowie vor- oder angemerkte Rechte und Lasten werden aufgehoben, abgeändert oder neu begründet, soweit es die Neuzuteilung erfordert. Vor- und Nachteile werden in Geld ausgeglichen.
+
+##### Art. 30d Wertermittlung <a id="art-30d"></a>
+
+<sup>1</sup> Erfolgt die Neuzuteilung ganz oder teilweise nach dem Verhältnis der Werte und können sich die Beteiligten nicht darüber einigen, sind die Bestimmungen des Einführungsgesetzes zum Zivilgesetzbuch[^art_30d-1] betreffend Enteignung sinngemäss anwendbar.
+
+[^art_30d-1]: GS [III B/1/1](https://gesetze.gl.ch/data/III-B.1.1/de)
+
+##### Art. 30e Verfahren <a id="art-30e"></a>
+
+<sup>1</sup> Das Verfahren der Neuzuteilung richtet sich sinngemäss nach den Bestimmungen zum Erlass eines Sondernutzungsplanes. Das fakultative Referendum ist ausgeschlossen.
+
+#### 2.5.2. Grenzbereinigung
+
+##### Art. 30f Durchführung, Verfahren <a id="art-30f"></a>
+
+<sup>1</sup> Die Grenze wird unter bestmöglicher Wahrung der Flächen der einbezogenen Grundstücke angepasst.
+
+<sup>2</sup> Im Übrigen sind die Bestimmungen über die Landumlegung sinngemäss anzuwenden.
+
 ## 3. Baurecht
 
 ### 3.1. Begriffsbestimmungen (Graphiken im Anhang)
@@ -260,23 +307,23 @@ beschliesst:
 
 #### Art. 33 Klein- und Nebenbauten <a id="art-33"></a>
 
-<sup>1</sup> Klein- und Nebenbauten sind freistehende Gebäude, die in ihren Dimensionen die zulässigen Masse nicht überschreiten und die nur Nebennutzflächen enthalten.
+<sup>1</sup> Klein- und Nebenbauten sind freistehende Gebäude. Sie dürfen die im kommunalen Baureglement festgelegten Masse nicht überschreiten und nur Nebennutzflächen enthalten.
 
 #### Art. 34 Anbauten <a id="art-34"></a>
 
-<sup>1</sup> Anbauten sind mit einem anderen Gebäude zusammengebaut und überschreiten in ihren Dimensionen die zulässigen Masse nicht.
+<sup>1</sup> Anbauten sind mit einem anderen Gebäude zusammengebaut. Sie dürfen die im kommunalen Baureglement festgelegten Masse nicht überschreiten und nur Nebennutzflächen enthalten.
 
 #### Art. 35 Unterirdische Bauten <a id="art-35"></a>
 
-<sup>1</sup> Unterirdische Bauten sind Gebäude, die mit Ausnahme der Erschliessung sowie der Geländer und Brüstungen, vollständig unter dem massgebenden, respektive unter dem tiefer gelegten Terrain liegen.
+<sup>1</sup> Unterirdische Bauten sind Gebäude, die mit Ausnahme der Erschliessung sowie der Geländer und Brüstungen, vollständig unter dem massgebenden, beziehungsweise unter dem tiefer gelegten Terrain liegen.
 
 #### Art. 36 Unterniveaubauten <a id="art-36"></a>
 
-<sup>1</sup> Unterniveaubauten sind Gebäude, die höchstens bis zum zulässigen Mass über das massgebende, respektive über das tiefer gelegte Terrain hinausragen.
+<sup>1</sup> Unterniveaubauten sind Gebäude, die höchstens bis zu dem im kommunalen Baureglement festgelegten Mass über das massgebende, beziehungsweise über das tiefer gelegte Terrain hinausragen.
 
 #### Art. 37 Fassadenflucht <a id="art-37"></a>
 
-<sup>1</sup> Die Fassadenflucht ist die Mantelfläche, gebildet aus den lotrechten Geraden durch die äussersten Punkte des Baukörpers über dem massgebenden Terrain; vorspringende und unbedeutend rückspringende Gebäudeteile werden nicht berücksichtigt.
+<sup>1</sup> Die Fassadenflucht ist die Mantelfläche, gebildet aus den lotrechten Geraden durch die äussersten Punkte des Baukörpers über dem massgebenden Terrain; vorspringende und unbedeutend rückspringende Gebäudeteile nach Artikel 40 und Artikel 41 Absatz 2 werden nicht berücksichtigt.
 
 #### Art. 38 Fassadenlinie <a id="art-38"></a>
 
@@ -288,15 +335,19 @@ beschliesst:
 
 #### Art. 40 Vorspringende Gebäudeteile <a id="art-40"></a>
 
-<sup>1</sup> Vorspringende Gebäudeteile ragen höchstens bis zum zulässigen Mass (für die Tiefe) über die Fassadenflucht hinaus und dürfen - mit Ausnahme der Dachvorsprünge - das zulässige Mass (für die Breite), beziehungsweise den zulässigen Anteil bezüglich des zugehörigen Fassadenabschnitts, nicht überschreiten.
+<sup>1</sup> Vorspringende Gebäudeteile ragen höchstens bis zu dem im kommunalen Baureglement festgelegten Mass (für die Tiefe) über die Fassadenflucht hinaus und dürfen – mit Ausnahme der Dachvorsprünge – das im Baureglement festgelegte Mass (für die Breite), beziehungsweise den festgelegten Anteil bezüglich des zugehörigen Fassadenabschnitts, nicht überschreiten.
 
 #### Art. 41 Rückspringende Gebäudeteile <a id="art-41"></a>
 
 <sup>1</sup> Rückspringende Gebäudeteile sind gegenüber der Hauptfassade zurückversetzt.
 
+<sup>2</sup> Unbedeutende Rücksprünge werden bei der Bestimmung der Fassadenflucht dann nicht berücksichtigt, wenn im kommunalen Baureglement Höchstmasse für deren maximale Tiefe und Breite festgelegt sind.
+
 #### Art. 42 Gebäudelänge <a id="art-42"></a>
 
 <sup>1</sup> Die Gebäudelänge ist die längere Seite des flächenkleinsten Rechtecks, welches die projizierte Fassadenlinie umfasst.
+
+<sup>2</sup> Anbauten nach Artikel 34 werden nicht angerechnet, soweit sie nicht zwei andere Gebäude miteinander verbinden.
 
 #### Art. 43 Gebäudebreite <a id="art-43"></a>
 
@@ -330,15 +381,15 @@ beschliesst:
 
 #### Art. 50 Untergeschoss <a id="art-50"></a>
 
-<sup>1</sup> Untergeschosse sind Geschosse, bei denen die Oberkante des fertigen Bodens, gemessen in der Fassadenflucht, im Mittel höchstens bis zum zulässigen Mass über die Fassadenlinie hinausragt.
+<sup>1</sup> Untergeschosse sind Geschosse, bei denen die Oberkante des fertigen Bodens, gemessen in der Fassadenflucht, im Mittel höchstens bis zu dem im kommunalen Baureglement festgelegten Mass über die Fassadenlinie hinausragt.
 
 #### Art. 51 Dachgeschoss <a id="art-51"></a>
 
-<sup>1</sup> Dachgeschosse sind Geschosse, deren Kniestockhöhen das zulässige Mass nicht überschreiten.
+<sup>1</sup> Dachgeschosse sind Geschosse, deren Kniestockhöhen das im kommunalen Baureglement festgelegte Mass nicht überschreiten.
 
 #### Art. 52 Attikageschoss <a id="art-52"></a>
 
-<sup>1</sup> Attikageschosse sind auf Flachdächern aufgesetzte, zusätzliche Geschosse. Das Attikageschoss muss bei mindestens einer ganzen Fassade gegenüber dem darunter liegenden Geschoss um ein festgelegtes Mass zurückversetzt sein.
+<sup>1</sup> Attikageschosse sind auf Flachdächern aufgesetzte, zusätzliche Geschosse. Das Attikageschoss muss bei mindestens einer ganzen Fassade gegenüber dem darunter liegenden Geschoss um ein im kommunalen Baureglement festgelegtes Mass zurückversetzt sein.
 
 #### Art. 53 Grenzabstand <a id="art-53"></a>
 
@@ -376,7 +427,7 @@ beschliesst:
 - d. Konstruktionsflächen KF,
 - e. Funktionsflächen FF.
 
-<sup>3</sup> Nicht angerechnet werden Flächen, deren lichte Höhe unter einem festgelegten Mindestmass liegt.
+<sup>3</sup> Nicht angerechnet werden Flächen, deren lichte Höhe unter einem im kommunalen Baureglement festgelegten Mindestmass liegt.
 
 #### Art. 59 Baumassenziffer <a id="art-59"></a>
 
@@ -384,7 +435,7 @@ beschliesst:
 
 <sup>2</sup> Als Bauvolumen über dem massgebenden Terrain gilt das Volumen des Baukörpers in seinen Aussenmassen.
 
-<sup>3</sup> Die Volumen offener Gebäudeteile, die weniger als zur Hälfte durch Abschlüsse (beispielsweise Wände) umgrenzt sind, werden nicht (zu einem festgelegten Anteil) angerechnet.
+<sup>3</sup> Die Volumen offener Gebäudeteile, die weniger als zur Hälfte durch Abschlüsse (bspw. Wände) umgrenzt sind, werden nur angerechnet, wenn im kommunalen Baureglement ein anzurechnender Anteil festgelegt ist.
 
 #### Art. 60 Überbauungsziffer <a id="art-60"></a>
 
@@ -490,17 +541,18 @@ beschliesst:
 - a. Hochbauten, einschliesslich Vor-, An- und Aufbauten jeglicher Art;
 - b. Tiefbauten wie Strassen, Wege, Plätze aller Art, Sport- und Freizeitanlagen, unterirdische Bauten, Schwimmbassins;
 - c. alle materiellen oder gestalterischen Veränderungen an Kulturobjekten nach Natur- und Heimatschutzgesetz;
-- d. Eingriffe ins Orts- oder Landschaftsbild wie Terrainveränderungen und Umgebungsgestaltungen, Einrichtungen der Versorgung und Entsorgung, Aussenreklamen;
-- e. Fassadenänderungen;
+- d. Eingriffe ins Orts- oder Landschaftsbild wie Terrainveränderungen und Umgebungsgestaltungen, Einrichtungen der Versorgung und Entsorgung, frei stehende Solaranlagen, Wärmepumpen, Aussenreklamen;
+- e. Dach- und Fassadenänderungen;
 - f. Eingriffe in offene oder eingedolte Wasserläufe und in den Wasserhaushalt des Bodens (Drainagen, Entwässerungen);
 - g. die Sicherheit von Menschen oder Sachen gefährdende Anlagen und Einbauten wie Einrichtungen zur Wärmeerzeugung, zur Lagerung und Verarbeitung von feuer- und explosionsgefährlichen sowie umweltgefährdenden Stoffen;
-- h. die Umwelt belastende Anlagen wie Deponien, Feuerungs- und Tankanlagen, abwasserproduzierende Einrichtungen, Erdsonden und Erdkollektoren, Sondier- und Probebohrungen, Sendeanlagen, Lichtanlagen mit erheblicher Strahlungsintensität;
+- h. die Umwelt belastende Anlagen wie Deponien, Feuerungs- und Tankanlagen, abwasserproduzierende Einrichtungen, Erdsonden und Erdkollektoren, Sendeanlagen, Lichtanlagen mit erheblicher Strahlungsintensität;
 - i. die Umwelt belastende Produktionsanlagen;
 - k. die Umwelt entlastende Anlagen wie Gewässerschutz- und Kanalisationsanlagen, Lärmschutzanlagen und Ähnliches;
 - l. Nutzungsänderungen innerhalb der Bauzonen, welche Auswirkungen auf die Umgebung, die Einhaltung der Brandschutzvorschriften oder eine wesentliche Vergrösserung des Benutzendenkreises haben;
 - m. Nutzungsänderungen ausserhalb der Bauzonen;
 - n. Bauten, einschliesslich Um- und Innenumbauten, die dem Eidgenössischen Lebensmittelgesetz unterstellt sind;
-- o. Abbruch von Bauten und Anlagen.
+- o. Abbruch von Bauten und Anlagen;
+- p. Solaranlagen, die nicht genügend an die Baute angepasst sind oder sich auf Kulturobjekten oder in geschützten Ortsbildern befinden.
 
 <sup>2</sup> Betreffen Vorhaben nur Teile einer bestehenden Baute oder Anlage, sind sie ebenfalls bewilligungspflichtig, sofern sie baupolizeilich oder in ihren Auswirkungen auf die Umwelt oder auf geschützte und schützenswerte Objekte und Ortsbilder oder deren Umgebung erheblich sind. Die Bewilligungspflicht erstreckt sich grundsätzlich auch auf provisorische oder mit dem Baugrund nicht fest verbundene Bauten und Anlagen.
 
@@ -508,12 +560,12 @@ beschliesst:
 
 <sup>1</sup> Ein Meldeverfahren kann die Gemeinde insbesondere vorsehen bei:
 
-- a. Fassaden- und anderen baulichen Änderungen innerhalb der Bauzonen, welche nach aussen nur unwesentlich in Erscheinung treten (Einbau von Türen, Fenstern, Zweckänderung von Räumen usw.);
+- a. Dach-, Fassaden- und anderen baulichen Änderungen innerhalb der Bauzonen, welche nach aussen nur unwesentlich in Erscheinung treten (Einbau von Türen, Fenstern, Zweckänderung von Räumen usw.);
 - b. Änderung der Raumaufteilung von bestehenden Wohnbauten;
 - c. Einbau von Bädern, WC, Küchen, soweit damit nicht eine Wohnraumerweiterung verbunden ist;
 - d. Abbrucharbeiten;
 - e. provisorische Bauten, soweit sie nicht bewilligungsfrei sind;
-- f. ausser in Schutzzonen und an Kulturobjekten: sorgfältig in Dach- und Fassadenflächen integrierte Solaranlagen bis 15 m².
+- f. …
 
 <sup>2</sup> Werden dabei Bestimmungen der Brandschutzgesetzgebung tangiert, muss das Vorhaben der Brandschutzbehörde vorgelegt werden.
 
@@ -521,14 +573,16 @@ beschliesst:
 
 #### Art. 75 Nicht bewilligungspflichtige Vorhaben <a id="art-75"></a>
 
-<sup>1</sup> Einfache kleine Bauten mit einer maximalen Grundfläche von 10 m² und einer maximalen Gesamthöhe von 2 m oder nur für eine Dauer von drei Monaten erstellte Bauten und Anlagen, die wegen ihrer untergeordneten Bedeutung weder nachbarliche noch öffentliche Interessen berühren, sind baurechtlich weder melde- noch bewilligungspflichtig.
+<sup>1</sup> Innerhalb der Bauzonen sind einfache kleine Bauten mit einer maximalen Grundfläche von 10 m² und einer maximalen Gesamthöhe von 2 m oder nur für eine Dauer von drei Monaten erstellte Bauten und Anlagen, die wegen ihrer untergeordneten Bedeutung weder nachbarliche noch öffentliche Interessen berühren, baurechtlich weder melde- noch bewilligungspflichtig.
+
+<sup>1a</sup> Ausserhalb der Bauzone sind ohne Bewilligung ausschliesslich temporäre Bauten und Anlagen, die für eine Dauer von maximal drei Monaten errichtet werden und keine nachbarlichen öffentlichen Interessen berühren, sowie Reparaturen und Unterhaltsarbeiten an bestehenden Bauten und Anlagen ohne Auswirkung auf die Nutzung, das Erscheinungsbild und die Umwelt zulässig.
 
 <sup>2</sup> Namentlich gilt dies für:
 
 - a. Erneuerungen, Renovationen, die dem normalen Unterhalt dienen und gegenüber dem Bestehenden keine nach aussen sichtbare Veränderung mit sich bringen, ausser an geschützten oder inventarisierten Kulturobjekten;
-- b. ortsübliche offene Einfriedungen wie Häge, Zäune und dergleichen;
+- b. …
 - c. Mauern und geschlossene Einfriedungen, welche eine Höhe von 1,2 m nicht überschreiten;
-- d. ausser in Schutzzonen und in der näheren Umgebung von Kulturobjekten und sofern keine Gewässer oder Biotope betroffen werden: einmalige Terrainveränderungen (Aufschüttung, Abgrabung) bis zu einer maximalen Differenz von höchstens 1,5 m zum gewachsenen Terrain und einer veränderten Bodenfläche von höchstens 100 m²;
+- d. ausser in Schutzzonen und in der näheren Umgebung von Kulturobjekten und sofern keine Gewässer oder Biotope betroffen werden: einmalige Terrainveränderungen (Aufschüttung, Abgrabung) bis zu einer Differenz von höchstens 1 m zum gewachsenen Terrain und einer veränderten Bodenfläche von höchstens 100 m², Probe- und Sondierbohrungen;
 - e. ausser an Kulturobjekten:
   - 1. Parabolantennen bis zu 0,85 m Durchmesser, sofern sie bezüglich der Farbgebung dem Hintergrund angepasst werden;
   - 2. nicht leuchtende Eigenreklamen auf privatem Grund bis zu einer Fläche von 1,2 m²; an Kulturobjekten und in Ortsbildern von nationaler Bedeutung bis zu einer Fläche von 0,25 m²;
@@ -536,6 +590,8 @@ beschliesst:
 - f. kleinere Anlagen der Garten- und Aussenraumgestaltung im ortsüblichen Rahmen, wie Gartenwege, Treppen, Brunnen, kleine Teiche, Sandkästen, Gartencheminées, Planschbecken, Kinderspielgeräte, künstlerische Plastiken.
 
 <sup>3</sup> Die Errichtung von baubewilligungsfreien Bauten und Anlagen entbindet nicht von der Einhaltung aller übrigen Vorschriften, insbesondere der Gestaltungs-, Grenzabstands-, Brandschutz- und Immissionsvorschriften. Die Befreiung erstreckt sich auf die Pflicht zur Einreichung eines Baugesuchs sowie auf die Visierung und öffentliche Bekanntmachung des Vorhabens. Falls notwendig, trifft die Gemeindebaubehörde nach Anhörung der Betroffenen die erforderlichen Anordnungen.
+
+<sup>4</sup> Auf Dächern installierte, genügend angepasste Solaranlagen unterstehen nicht der Bewilligungspflicht; sie sind der Baubewilligungsbehörde jedoch anzuzeigen.
 
 #### Art. 76 Visierung <a id="art-76"></a>
 
@@ -652,7 +708,7 @@ SBE XII/1 31
 
 ## Anhänge
 
-- [Anhang 1: Anhang: Erläuterungen und Skizzen zu den Begriffsbestimmungen (Art. 31–63)](https://gesetze.gl.ch/api/annex_document_dictionaries/119)
+- [Anhang 1: Anhang: Erläuterungen und Skizzen zu den Begriffsbestimmungen (Art. 31–63)](https://gesetze.gl.ch/api/annex_document_dictionaries/180)
 
 ## Änderungstabelle - Nach Beschluss
 
@@ -660,3 +716,49 @@ SBE XII/1 31
 |---|---|---|---|---|
 | 23.02.2011 | 01.07.2011 | Erlass | Erstfassung | SBE XII/1 31 |
 | 25.06.2014 | 01.09.2014 | Art. 68 Abs. 3 | geändert | SBE 2014 51 |
+| 28.02.2018 | 01.07.2018 | Art. 3a | eingefügt | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 4 Abs. 1 | geändert | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 4 Abs. 2 | geändert | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 4 Abs. 3 | geändert | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 4 Abs. 4 | geändert | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Titel 2.2. | geändert | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 16 Abs. 1, a. | geändert | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 20 Abs. 1, c. | geändert | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 20 Abs. 1, d. | eingefügt | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 23 | Sachüberschrift geänd. | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 23 Abs. 1 | geändert | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Titel 2.4. | eingefügt | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 30a | eingefügt | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Titel 2.5. | eingefügt | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Titel 2.5.1. | eingefügt | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 30b | eingefügt | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 30c | eingefügt | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 30d | eingefügt | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 30e | eingefügt | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Titel 2.5.2. | eingefügt | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 30f | eingefügt | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 33 Abs. 1 | geändert | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 34 Abs. 1 | geändert | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 35 Abs. 1 | geändert | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 36 Abs. 1 | geändert | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 37 Abs. 1 | geändert | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 40 Abs. 1 | geändert | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 41 Abs. 2 | eingefügt | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 42 Abs. 2 | eingefügt | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 50 Abs. 1 | geändert | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 51 Abs. 1 | geändert | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 52 Abs. 1 | geändert | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 58 Abs. 3 | geändert | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 59 Abs. 3 | geändert | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 73 Abs. 1, d. | geändert | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 73 Abs. 1, e. | geändert | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 73 Abs. 1, h. | geändert | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 73 Abs. 1, o. | geändert | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 73 Abs. 1, p. | eingefügt | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 74 Abs. 1, a. | geändert | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 74 Abs. 1, f. | aufgehoben | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 75 Abs. 1 | geändert | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 75 Abs. 1a | eingefügt | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 75 Abs. 2, b. | aufgehoben | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 75 Abs. 2, d. | geändert | SBE 2018 06 |
+| 28.02.2018 | 01.07.2018 | Art. 75 Abs. 4 | eingefügt | SBE 2018 06 |
