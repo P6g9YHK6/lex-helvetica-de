@@ -4,7 +4,7 @@ nr: "II A/2/3"
 title: "Landratsverordnung"
 short: "LRV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.2.3"
-version_date: "2010-06-30"
+version_date: "2018-07-01"
 type: "Dekret"
 adopted: "1994-04-13"
 in_force_since: "2001-01-01"
@@ -13,7 +13,9 @@ source_format: "lexwork"
 
 # Landratsverordnung
 
-Vom 13.04.1994 (Stand 30.06.2010)
+(LRV)
+
+Vom 13.04.1994 (Stand 01.07.2018)
 
 Der Landrat des Kantons Glarus,
 
@@ -53,25 +55,21 @@ beschliesst:
 
 ### 1.2. Vereidigung
 
-#### Art. 4 <a id="art-4"></a>
+#### Art. 4 Eidesformel, Gelübde <a id="art-4"></a>
 
 <sup>1</sup> Nach der Konstituierung des Rates und nach jeder späteren Wahlgenehmigung legt jedes Mitglied, dessen Wahl gültig erklärt worden ist, den Eid oder das Gelübde ab.
 
 <sup>2</sup> Vor der Eidesleistung erheben sich alle Anwesenden von den Sitzen.
 
-<sup>3</sup> Der Präsident lässt die Eidesformel vorlesen, welche lautet: «Ich gelobe und schwöre, die Verfassung und die verfassungsmässigen Gesetze strenge zu befolgen, die Rechte und Freiheiten des Volkes und der Bürger zu achten und die Vorschriften und Pflichten meines Amtes treu und gewissenhaft zu erfüllen, so wahr als ich bitte, dass mir Gott helfe.»
+<sup>3</sup> Der Präsident lässt die Eidesformel vorlesen, welche lautet: «Ich gelobe und schwöre, die Verfassung und die verfassungsmässigen Gesetze strenge zu befolgen, die Rechte und Freiheiten des Volkes und der Menschen zu achten und die Vorschriften und Pflichten meines Amtes treu und gewissenhaft zu erfüllen, so wahr als ich bitte, dass mir Gott helfe.» Wer den Eid leistet, spricht stehend und mit erhobenen Schwurfingern die Worte: «Dieses schwöre ich.»
 
-Wer den Eid leistet, spricht stehend und mit erhobenen Schwurfingern die Worte: «Dieses schwöre ich.»
-
-<sup>4</sup> Wer den Eid nicht leisten will, legt ein Gelübde ab. Die Gelübdeformel lautet: «Ich gelobe, die Verfassung und die verfassungsmässigen Gesetze strenge zu befolgen, die Rechte und Freiheiten des Volkes und der Bürger zu achten und die Vorschriften und Pflichten meines Amtes treu und gewissenhaft zu erfüllen.»
-
-Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
+<sup>4</sup> Wer den Eid nicht leisten will, legt ein Gelübde ab. Die Gelübdeformel lautet: «Ich gelobe, die Verfassung und die verfassungsmässigen Gesetze strenge zu befolgen, die Rechte und Freiheiten des Volkes und der Menschen zu achten und die Vorschriften und Pflichten meines Amtes treu und gewissenhaft zu erfüllen.» Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 
 <sup>5</sup> Wer weder den Eid noch das Gelübde leistet, darf an den Verhandlungen des Landrates und seiner Kommissionen nicht teilnehmen.
 
 ### 1.3. Funktionsbezeichnung
 
-#### Art. 5 <a id="art-5"></a>
+#### Art. 5 Gleichstellung der Geschlechter <a id="art-5"></a>
 
 <sup>1</sup> Die in dieser Verordnung genannten Funktionen beziehen sich stets auf beide Geschlechter.
 
@@ -85,7 +83,7 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 
 <sup>1</sup> Die Einberufung mit Traktandenliste und Beratungsunterlagen hat spätestens zehn Tage vor der Sitzung zu erfolgen. Sie ist im Amtsblatt zu veröffentlichen.
 
-<sup>2</sup> In dringlichen Fällen kann die Einberufung und die Zustellung der Unterlagen bis spätestens fünf Tage vor der Sitzung erfolgen.
+<sup>2</sup> In dringlichen Fällen kann die Einberufung und die Zustellung der Unterlagen bis spätestens fünf Tage vor der Sitzung erfolgen. Die Öffentlichkeit ist angemessen zu informieren.
 
 #### Art. 8 Ort und Termine <a id="art-8"></a>
 
@@ -164,7 +162,7 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 
 ### 2.1. Die Organe
 
-#### Art. 17 <a id="art-17"></a>
+#### Art. 17 Organe <a id="art-17"></a>
 
 <sup>1</sup> Die Organe des Landrates sind:
 
@@ -242,7 +240,7 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 
 - a. die Festsetzung der Geschäftsplanung und der Sitzungsdaten;
 - b. die Wahl der Präsidenten und Mitglieder der besonderen Kommissionen;
-- c. die Genehmigung der Landratsprotokolle;
+- c. die Genehmigung der Landratsprotokolle sowie der Protokolle des erweiterten Büros;
 - d. die Ermittlung der Ergebnisse von Abstimmungen und Wahlen;
 - e. die Vorbereitung ratseigener Angelegenheiten;
 - f. die Zuweisung von Ratsgeschäften an die Kommissionen;
@@ -253,11 +251,18 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 - l. die Festsetzung von ausserordentlichen Entschädigungen sowie die Bewilligung von Ausgaben landrätlicher Kommissionen bis zum Betrag von 20'000 Franken im Einzelfall;
 - m. weitere Geschäfte, die ihm der Landrat zuweist oder für die kein anderes Ratsorgan zuständig ist;
 - n. Anträge zur Änderung der Landratsverordnung;
-- o. die Überwachung der Jahresplanung des Regierungsrates.
+- o. die Überwachung der Jahresplanung des Regierungsrates;
+- p. die Berichtigung von durch den Landrat verabschiedeten Erlasstexten bei offensichtlichen Versehen oder in einfachen Fällen;
+- q. die Bedienung der elektronischen Abstimmungsanlage;
+- r. die Prüfung und Weiterleitung eines Auskunftsbegehrens nach Artikel 23 Absatz 3 des Kantonalbankgesetzes[^art_24-1] an die Kantonalbank oder ihre Revisionsstelle.
+
+<sup>1a</sup> Es kann Beschlüsse auf dem Zirkularweg fassen.
 
 <sup>2</sup> Es kann von Regierungsrat und Kommissionen das Ausarbeiten von Mitberichten, zusätzlichen Berichten und Unterlagen verlangen.
 
-<sup>3</sup> Es wird in seiner Tätigkeit durch den Parlamentsdienst und die Finanzkontrolle unterstützt.
+<sup>3</sup> Es wird in seiner Tätigkeit durch die Finanzkontrolle unterstützt.
+
+[^art_24-1]: GS [IX B/31/1](https://gesetze.gl.ch/data/IX-B.31.1/de)
 
 #### Art. 25 Erweitertes Büro <a id="art-25"></a>
 
@@ -283,6 +288,8 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 ##### Art. 26 Allgemeine Bestimmungen <a id="art-26"></a>
 
 <sup>1</sup> Die Kommissionen dienen dem Landrat zur Vorbereitung seiner Beratungsgegenstände, zur Ausübung der Oberaufsicht und für besondere Untersuchungen.
+
+<sup>1a</sup> Sie haben das Recht, Motionen und Postulate in ihrem Zuständigkeitsbereich einzureichen. Dazu ist eine Mehrheit von zwei Dritteln der anwesenden Kommissionsmitglieder erforderlich.
 
 <sup>2</sup> Sie beraten die ihnen zugewiesenen Ratsgeschäfte, treffen die notwendigen Abklärungen und erstatten dem Landrat Bericht und Antrag.
 
@@ -314,7 +321,7 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 
 <sup>1</sup> Die Amtsdauer in den ständigen Kommissionen beträgt vier Jahre.
 
-<sup>2</sup> Einer ständigen Kommission gemäss Artikel 37 kann ein Mitglied höchstens während zwölf Jahren angehören, wovon höchstens vier als Präsident. Bei der Berechnung der Amtsdauer wird ein angebrochenes Amtsjahr nicht gezählt. Für die Amtszeitbeschränkung fällt die Ersatzmitgliedschaft ausser Betracht.
+<sup>2</sup> Einer ständigen Kommission gemäss Artikel 37 kann ein Mitglied höchstens während zwölf Jahren angehören, wovon höchstens vier Jahre als Präsident. Erfolgt der Amtsantritt während einer laufenden Legislatur, so ist eine einmalige Wiederwahl zum Präsidenten zulässig. Für die Amtszeitbeschränkung fällt die Ersatzmitgliedschaft ausser Betracht.
 
 <sup>3</sup> Vorbehalten bleiben die Fälle, in denen der Präsident oder ein Mitglied der betreffenden Kommission von Amtes wegen angehört.
 
@@ -350,7 +357,7 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 
 ##### Art. 34 Berichterstattung <a id="art-34"></a>
 
-<sup>1</sup> Die Kommissionen erstatten dem Landrat schriftlich Bericht über ihre Anträge, die Beratung sowie die Stellungnahmen wesentlicher Minderheiten und teilen den Abschluss der Beratungen dem Parlamentsdienst mit.
+<sup>1</sup> Die Kommissionen erstatten dem Landrat schriftlich Bericht über ihre Anträge, die Beratung sowie die Stellungnahmen wesentlicher Minderheiten und teilen den Abschluss der Beratungen dem Ratssekretariat mit.
 
 <sup>2</sup> Werden grössere Abweichungen zur regierungsrätlichen Vorlage beschlossen, unterbreitet die Kommission dem Landrat eine bereinigte Fassung der gesamten Vorlage; die Abweichungen sind hervorzuheben oder der ursprünglichen Fassung gegenüber zu stellen.
 
@@ -364,7 +371,9 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 
 <sup>2</sup> Die Sitzungsprotokolle und Unterlagen dürfen nur den Mitgliedern und Ersatzmitgliedern der betreffenden Kommission zugänglich gemacht werden. Vorbehalten bleiben die Vorschriften zum Informationsaustausch zwischen den Aufsichtskommissionen.
 
-<sup>3</sup> Die Kommissionsmitglieder können, unter Wahrung des Amtsgeheimnisses, ihre Fraktionen über die Ergebnisse der Kommissionsberatungen unterrichten.
+<sup>3</sup> …
+
+<sup>4</sup> Über die Einsichtnahme in Sitzungsprotokolle und Unterlagen abgeschlossener Geschäfte zu wissenschaftlichen Zwecken entscheidet das Büro.
 
 ##### Art. 36 Information <a id="art-36"></a>
 
@@ -393,9 +402,7 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 
 #### 2.4.3. Aufsichtskommissionen
 
-##### Art. 39 Anträge <a id="art-39"></a>
-
-<sup>1</sup> Anträge der Aufsichtskommissionen, insbesondere bei der Behandlung des Budgets, der Jahresrechnung und des Amtsberichtes, sind je nach Verbindlichkeit der Forderung den Motionen oder Postulaten gleichgestellt. Über deren Überweisung entscheidet der Rat nach der Stellungnahme des Regierungsrates bei der Behandlung des entsprechenden Geschäfts.
+##### Art. 39 … <a id="art-39"></a>
 
 ##### Art. 40 Beschränkung der Wählbarkeit <a id="art-40"></a>
 
@@ -426,17 +433,17 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 
 <sup>2</sup> Sie achtet dabei insbesondere auf Rechtmässigkeit, Wirksamkeit und Wirtschaftlichkeit der betreffenden Amts- bzw. Geschäftsführung.
 
-<sup>3</sup> Sie nimmt Stellung zum Amtsbericht und sofern notwendig zu Geschäftsberichten der kantonalen Anstalten.
+<sup>3</sup> Sie nimmt Stellung zum Tätigkeitsbericht und sofern notwendig zu Geschäftsberichten der kantonalen Anstalten.
 
 <sup>4</sup> Sie überwacht die staatliche Tätigkeit auch während des laufenden Geschäftsjahres und stellt gegebenenfalls dem Landrat Bericht und Antrag; überdies nimmt sie Stellung zu eingegangenen Beschwerden.
 
 <sup>5</sup> Sie nimmt Stellung zum Stand der Umsetzung der Legislaturplanung.
 
-<sup>6</sup> Sie überwacht den Vollzug von Aufträgen, welche die Landsgemeinde oder der Landrat erteilt haben.
+<sup>6</sup> Sie überwacht in ihrem Zuständigkeitsbereich den Vollzug von Aufträgen, welche die Landsgemeinde oder der Landrat erteilt haben.
 
-<sup>7</sup> Sie wird in ihrer Tätigkeit durch den Parlamentsdienst unterstützt.
+<sup>7</sup> Sie wird in ihrer Tätigkeit durch das Ratssekretariat unterstützt.
 
-<sup>8</sup> Sie kann über ihre Tätigkeit jederzeit Bericht und Antrag stellen. Das Geschäft ist beförderlich zu behandeln.
+<sup>8</sup> Sie kann über ihre Tätigkeit jederzeit Bericht und Antrag an den Landrat stellen. Das Geschäft ist beförderlich zu behandeln.
 
 ##### Art. 44 Finanzaufsichtskommission <a id="art-44"></a>
 
@@ -446,9 +453,11 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 
 <sup>3</sup> Sie prüft die von den anderen Kommissionen vorberatenen, mit finanziellen Auswirkungen verbundenen Vorlagen und Geschäfte auf ihre finanzielle Tragweite, ihre Wirtschaftlichkeit und Einordnung in den Finanzplan und den gesamten staatlichen Finanzhaushalt.
 
-<sup>4</sup> Sie wird in ihrer Tätigkeit durch die Finanzkontrolle und den Parlamentsdienst unterstützt.
+<sup>3a</sup> Sie überwacht in ihrem Zuständigkeitsbereich den Vollzug von Aufträgen, welche die Landsgemeinde oder der Landrat erteilt haben.
 
-<sup>5</sup> Sie kann über ihre Tätigkeit jederzeit Bericht und Antrag stellen. Das Geschäft ist beförderlich zu behandeln.
+<sup>4</sup> Sie wird in ihrer Tätigkeit durch die Finanzkontrolle und das Ratssekretariat unterstützt.
+
+<sup>5</sup> Sie kann über ihre Tätigkeit jederzeit Bericht und Antrag an den Landrat stellen. Das Geschäft ist beförderlich zu behandeln.
 
 [^art_44-1]: GS [VI A/1/2](https://gesetze.gl.ch/data/VI-A.1.2/de)
 
@@ -474,7 +483,7 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 
 - a. Finanzen;
 - b. Steuern;
-- c. Personal (inkl. berufliche Vorsorge);
+- c. Personalwesen (inkl. berufliche Vorsorge);
 - d. Organisation, Informatik.
 
 ##### Art. 48 Bildung/Kultur und Volkswirtschaft/Inneres <a id="art-48"></a>
@@ -495,7 +504,11 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 - b. Militär und Zivilschutz (Katastrophenhilfe);
 - c. Justizwesen;
 - d. Kantonale Sachversicherung;
-- e. Gerichtswesen (Zivil-, Straf- und Verwaltungsrechtspflege).
+- e. Gerichtswesen (Zivil-, Straf- und Verwaltungsrechtspflege);
+- f. Begnadigungen;
+- g. Ermächtigungen zur strafrechtlichen Verfolgung;
+- h. Aufhebungen der parlamentarischen Immunität;
+- i. Staatshaftungsbegehren.
 
 ##### Art. 50 Bau, Raumplanung und Verkehr <a id="art-50"></a>
 
@@ -577,21 +590,9 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 
 #### 2.4.6. Ständige Kommissionen gemäss Gesetzgebung
 
-##### Art. 57 <a id="art-57"></a>
+##### Art. 57 Ausserparlamentarische Kommissionen <a id="art-57"></a>
 
-<sup>1</sup> Der Landrat wählt gemäss der entsprechenden Gesetzgebung die Mitglieder dieser Kommissionen, nämlich:
-
-- a. Kantonsschulrat: sechs Mitglieder (Art. 29 Schulordnung der Kantonsschule)[^art_57-1];
-- b. Landesschatzungskommission: Präsident, vier Mitglieder, zwei Ersatzmitglieder (Art. 2 Gesetz über die kantonale Schatzungskommission)[^art_57-2];
-- c. Anwaltskommission: fünf ordentliche Mitglieder, fünf Ersatzmitglieder (Art. 5 Anwaltsgesetz)[^art_57-3];
-- d. Steuerrekurskommission: Präsident, vier ordentliche Mitglieder, vier Ersatzmitglieder (Art. 28 Verordnung zum Steuergesetz)[^art_57-4];
-- e. Rekurskommission gemäss Energiegesetz: ein Vorsitzender, zwei Mitglieder sowie Ersatzleute für den Vorsitzenden und die beiden Mitglieder (Art. 8 Abs. 2 Energiegesetz)[^art_57-5].
-
-[^art_57-1]: GS [IV B/4/2](https://gesetze.gl.ch/data/IV-B.4.2/de)
-[^art_57-2]: GS [II A/5/1](https://gesetze.gl.ch/data/II-A.5.1/de)
-[^art_57-3]: GS [III I/1](https://gesetze.gl.ch/data/III-I.1/de)
-[^art_57-4]: GS [VI C/1/2](https://gesetze.gl.ch/data/VI-C.1.2/de)
-[^art_57-5]: GS [VII E/1/1](https://gesetze.gl.ch/data/VII-E.1.1/de)
+<sup>1</sup> Der Landrat wählt die Mitglieder der ausserparlamentarischen Kommissionen gemäss Gesetzgebung.
 
 #### 2.4.7. Besondere Kommissionen
 
@@ -619,33 +620,57 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 
 #### Art. 60 Rechte und Pflichten <a id="art-60"></a>
 
-<sup>1</sup> Die Fraktionen haben das Recht, Motionen, Postulate und Interpellationen einzureichen.
+<sup>1</sup> Die Fraktionen haben das Recht, Motionen, Postulate, Interpellationen und Auskunftsbegehren nach Artikel 23 Absatz 3 des Kantonalbankgesetzes einzureichen.
 
-<sup>2</sup> Sie geben dem Parlamentsdienst die Namen des Präsidenten und der Mitglieder bekannt.
+<sup>2</sup> Sie geben dem Ratssekretariat die Namen des Präsidenten und der Mitglieder bekannt.
 
 ### 2.6. Der Parlamentsdienst
 
-#### Art. 61 Ratsschreiber <a id="art-61"></a>
+#### Art. 60a Staatskanzlei <a id="art-60a"></a>
 
-<sup>1</sup> Der Ratsschreiber gewährleistet das Zusammenwirken von Landrat und Regierungsrat. Er nimmt an den Sitzungen des Landrates, des Büros und des erweiterten Büros teil.
+<sup>1</sup> Die Staatskanzlei ist die zentrale Stabsstelle des Landrates.
 
-<sup>2</sup> Er unterstützt und berät den Landrat und seine Organe bei der Erfüllung ihrer Aufgaben; insbesondere steht er dem Präsidenten in der Amtsführung zur Seite.
+<sup>2</sup> Sie beinhaltet das Ratssekretariat und stellt die zur Aufgabenerfüllung erforderlichen Ressourcen bereit.
 
-<sup>3</sup> Der Ratsschreiber führt den Parlamentsdienst.
+<sup>3</sup> Der Ratsschreiber koordiniert das Zusammenwirken von Landrat und Regierungsrat. Er leitet den Parlamentsdienst und nimmt an den Sitzungen des Landrates, des Büros und des erweiterten Büros teil.
 
-#### Art. 62 Ratssekretariat <a id="art-62"></a>
+#### Art. 61 … <a id="art-61"></a>
 
-<sup>1</sup> Der Ratssekretär ist für die Protokollführung des Landrates verantwortlich und besorgt den Dokumentationsdienst desselben.
+#### Art. 62 Ratssekretariat, a. Stellung und Aufgaben <a id="art-62"></a>
 
-<sup>2</sup> Der Ratssekretär unterstützt den Präsidenten, das Büro, das erweiterte Büro sowie die einzelnen Ratsmitglieder in ihrer parlamentarischen Tätigkeit.
+<sup>1</sup> …
 
-<sup>3</sup> Er erhält Aufträge vom Präsidenten und vom Ratsschreiber und ist diesem in administrativer Hinsicht unterstellt.
+<sup>1a</sup> Das Ratssekretariat ist gegenüber dem Präsidenten und dem Büro verantwortlich. Es arbeitet nach deren Weisungen.
 
-<sup>4</sup> Das Ratssekretariat unterstützt die Aufsichtskommissionen in ihren administrativen Arbeiten, insbesondere in der Protokollführung, bei der Beschaffung von Expertengutachten und Studien und bei der Erstellung der Kommissionsberichte.
+<sup>2</sup> Es unterstützt den Landrat, seine Organe sowie die einzelnen Ratsmitglieder in ihrer parlamentarischen Tätigkeit.
 
-#### Art. 63 Departementssekretariate <a id="art-63"></a>
+<sup>2a</sup> Das Ratssekretariat erfüllt insbesondere folgende Aufgaben:
 
-<sup>1</sup> Die zuständigen Departemente unterstützen die Kommissionen in ihren administrativen Arbeiten, insbesondere in der Protokollführung, bei der Beschaffung von Expertengutachten und Studien und bei der Erstellung der Kommissionsberichte.
+- a. Führung des Sekretariates des Landrates;
+- b. Führung der Sekretariate des Büros, des erweiterten Büros und der Aufsichtskommissionen;
+- c. Protokollführung des Landrates;
+- d. Informations- und Dokumentationsdienst;
+- e. Beratung der Organe und Ratsmitglieder in Verfahrens-, Rechts- und Sachfragen;
+- f. Vorbereitung parlamentseigener Projekte, Vorlagen und Geschäfte;
+- g. Vertretung des Landrates in Gremien gemäss Auftrag.
+
+<sup>3–4</sup> …
+
+#### Art. 62a Ratssekretariat, b. Leitung und Aufsicht <a id="art-62a"></a>
+
+<sup>1</sup> Das Ratssekretariat ist administrativ dem Ratsschreiber, fachlich dem Büro und dem Präsidenten unterstellt.
+
+<sup>2</sup> Der Ratssekretär führt das Ratssekretariat.
+
+<sup>3</sup> Der Ratsschreiber und der Ratssekretär unterstehen für die Aufgaben, die sie für den Landrat verrichten, der Aufsicht des Büros.
+
+<sup>4</sup> Bei der Anstellung des Ratsschreibers und des Ratssekretärs ist das Büro vorgängig anzuhören.
+
+#### Art. 63 Kantonale Verwaltung <a id="art-63"></a>
+
+<sup>1</sup> Die zuständigen Departemente führen die Kommissionssekretariate.
+
+<sup>2</sup> Das Ratssekretariat kann zur Erfüllung seiner Aufgaben nach Absprache mit dem zuständigen Departementsvorsteher weitere Organisationseinheiten der kantonalen Verwaltung beiziehen.
 
 ## 3. Informationsrechte und Amtsgeheimnis
 
@@ -704,6 +729,18 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 
 <sup>1</sup> Für die Erteilung von Auskünften an parlamentarische Untersuchungskommissionen müssen Behördenmitglieder und Staatsangestellte nicht vom Amtsgeheimnis entbunden werden.
 
+#### Art. 69a Interkantonale Verträge <a id="art-69a"></a>
+
+<sup>1</sup> Der zuständige Departementsvorsteher informiert die zuständige Sachkommission regelmässig über wichtige interkantonale Entwicklungen.
+
+<sup>2</sup> Die zuständige Sachkommission kann gegenüber dem Regierungsrat zu rechtsetzenden interkantonalen Verträgen Stellung nehmen.
+
+<sup>3</sup> Der Regierungsrat lässt die Stellungnahme der zuständigen Sachkommission in die kantonale Vernehmlassung einfliessen.
+
+#### Art. 69b Wahlgeschäfte <a id="art-69b"></a>
+
+<sup>1</sup> Der zuständige Departementsvorsteher informiert die zuständige Kommission über bevorstehende Wahlgeschäfte.
+
 #### Art. 70 Wahrung des Amtsgeheimnisses <a id="art-70"></a>
 
 <sup>1</sup> Soweit Kommissionsmitglieder und die übrigen Teilnehmer an Kommissionssitzungen Kenntnis von Äusserungen oder Akten erhalten, die dem Amtsgeheimnis unterstehen, sind sie ihrerseits an das Amtsgeheimnis gebunden.
@@ -712,7 +749,7 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 
 ### 3.3. Informationsrecht des Präsidenten
 
-#### Art. 71 <a id="art-71"></a>
+#### Art. 71 Auskunftsrecht <a id="art-71"></a>
 
 <sup>1</sup> Der Landratspräsident kann sich beim Regierungsrat über den Stand der Geschäfte, die den Landrat betreffen, Auskunft geben lassen.
 
@@ -731,6 +768,14 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 <sup>1</sup> Die Mitglieder sollen sich bei den Verhandlungen der Würde des Rates entsprechend verhalten und dies auch durch schickliche Kleidung zum Ausdruck bringen.
 
 <sup>2</sup> Die Mitglieder des Landrates sind gehalten, sich in die Aufsichts- und Sachaufgaben einzuarbeiten. Das Büro entscheidet auf Antrag des Kommissionspräsidenten über Kostenbeteiligungen für Aus- und Weiterbildung.
+
+#### Art. 73a Offenlegungspflicht <a id="art-73a"></a>
+
+<sup>1</sup> Die Mitglieder legen bei Eintritt in den Landrat sowie bei Veränderung der Verhältnisse ihre Interessenbindungen offen.
+
+<sup>2</sup> Das Ratssekretariat erstellt ein öffentliches Register über die Angaben der Mitglieder.
+
+<sup>3</sup> Das Büro sorgt für die Einhaltung der Offenlegungspflicht. Es kann Ratsmitglieder dazu auffordern, sich im Register eintragen zu lassen.
 
 #### Art. 74 Ausstandspflicht <a id="art-74"></a>
 
@@ -773,13 +818,14 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 - c. Ordnungsanträge zu stellen;
 - d. parlamentarische Vorstösse einzureichen;
 - e. Wahlvorschläge zu unterbreiten;
-- f. zur Abwehr eines Angriffs gegen sich selbst oder seine Fraktion eine kurze persönliche Erklärung abzugeben.
+- f. zur Abwehr eines Angriffs gegen sich selbst oder seine Fraktion eine kurze persönliche Erklärung abzugeben;
+- g. ein Auskunftsbegehren nach Artikel 23 Absatz 3 des Kantonalbankgesetzes beim Landratsbüro einzureichen.
 
 ## 5. Beratungsgegenstände
 
 ### 5.1. Memorialsanträge
 
-#### Art. 77 <a id="art-77"></a>
+#### Art. 77 Zulässig- und Erheblicherklärung <a id="art-77"></a>
 
 <sup>1</sup> Der Landrat entscheidet vorerst über die rechtliche Zulässigkeit der Memorialsanträge und beschliesst anschliessend über deren Erheblichkeit. Die zulässigen Anträge sind erheblich, wenn sie wenigstens zehn Stimmen auf sich vereinigen (Art. 59 Abs. 2 KV).
 
@@ -797,7 +843,9 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 
 #### Art. 79 Verabschiedung der Landsgemeindevorlagen <a id="art-79"></a>
 
-<sup>1</sup> Der Landrat hat spätestens bis zum 10. März alle Vorlagen abschliessend zu verabschieden, welche der Landsgemeinde des gleichen Jahres vorzulegen sind.
+<sup>1</sup> Der Regierungsrat verabschiedet spätestens bis zum 10. Dezember alle Vorlagen zuhanden des Landrates, welche der Landsgemeinde des nächsten Jahres vorzulegen sind. Über Ausnahmen entscheidet das Büro.
+
+<sup>2</sup> Der Landrat verabschiedet spätestens bis zum 10. März alle Vorlagen, welche der Landsgemeinde des gleichen Jahres vorzulegen sind.
 
 ### 5.3. Parlamentarische Vorstösse
 
@@ -839,7 +887,7 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 
 ##### Art. 84 Einreichung <a id="art-84"></a>
 
-<sup>1</sup> Motionen und Postulate werden dem Präsidenten und dem Parlamentsdienst schriftlich und unterzeichnet eingereicht. Sind sie von mehreren Ratsmitgliedern unterzeichnet, gilt der Erstunterzeichner als Urheber.
+<sup>1</sup> Motionen und Postulate werden dem Präsidenten und dem Ratssekretariat schriftlich und unterzeichnet oder elektronisch eingereicht. Sind sie von mehreren Ratsmitgliedern unterzeichnet, gilt der Erstunterzeichner als Urheber.
 
 ##### Art. 85 Rückzug <a id="art-85"></a>
 
@@ -863,7 +911,7 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 
 <sup>1</sup> Der Regierungsrat nimmt längstens innert sechs Monaten schriftlich Stellung zur Frage, ob der Landrat die Motion oder das Postulat überweisen oder ablehnen soll. Eine Erstreckung dieser Frist ist auf begründetes Ersuchen des Regierungsrates möglich und durch den Rat zu beschliessen.
 
-<sup>2</sup> Der Regierungsrat kann dem Landrat auch beantragen, die Motion als Postulat entgegenzunehmen.
+<sup>2</sup> Der Regierungsrat kann dem Landrat beantragen, die Motion als Postulat entgegenzunehmen oder ein Postulat als bereits mit seiner Stellungnahme erfüllt abzuschreiben.
 
 ##### Art. 89 Behandlung <a id="art-89"></a>
 
@@ -873,7 +921,7 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 
 <sup>3</sup> Danach entscheidet der Landrat, ob er die Motion oder das Postulat ganz oder teilweise an die Regierung überweisen will.
 
-<sup>4</sup> Eine Motion kann auch, ganz oder teilweise, als Postulat überwiesen werden.
+<sup>4</sup> Eine Motion kann auch, ganz oder teilweise, als Postulat überwiesen, ein Postulat als mit der Stellungnahme des Regierungsrates erfüllt abgeschrieben werden.
 
 ##### Art. 90 Erfüllung der Motionen und Postulate <a id="art-90"></a>
 
@@ -881,13 +929,13 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 
 <sup>2</sup> Eine Erstreckung dieser Frist ist auf begründetes Ersuchen des Regierungsrates möglich und durch den Rat zu beschliessen.
 
-<sup>3</sup> Der Regierungsrat beantragt im Rahmen einer Vorlage oder mit dem Amtsbericht die Abschreibung von erledigten Motionen und Postulaten.
+<sup>3</sup> Der Regierungsrat beantragt im Rahmen einer Vorlage oder mit dem Tätigkeitsbericht die Abschreibung von erledigten Motionen und Postulaten.
 
 #### 5.3.3. Verfahren bei Interpellationen
 
 ##### Art. 91 Einreichung <a id="art-91"></a>
 
-<sup>1</sup> Die Interpellation wird dem Präsidenten und dem Parlamentsdienst schriftlich und unterzeichnet eingereicht. Sie kann von mehreren Ratsmitgliedern unterzeichnet werden. Der Erstunterzeichner gilt als Urheber.
+<sup>1</sup> Die Interpellation wird dem Präsidenten und dem Ratssekretariat schriftlich und unterzeichnet oder elektronisch eingereicht. Sie kann von mehreren Ratsmitgliedern unterzeichnet werden. Der Erstunterzeichner gilt als Urheber.
 
 <sup>2</sup> Die Interpellation soll mit einer kurzen Begründung versehen sein.
 
@@ -902,6 +950,26 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 <sup>3</sup> Der Interpellant kann eine kurze Erklärung abgeben.
 
 <sup>4</sup> Eine vom Büro als dringlich erklärte Interpellation ist innerhalb von einem Monat nach deren Dringlichkeitserklärung schriftlich zu beantworten.
+
+#### 5.3.4. Verfahren bei Auskunftsbegehren nach Kantonalbankgesetz
+
+##### Art. 92a Einreichung <a id="art-92a"></a>
+
+<sup>1</sup> Ein Auskunftsbegehren nach Artikel 23 Absatz 3 des Kantonalbankgesetzes ist dem Präsidenten und dem Ratssekretariat schriftlich und unterzeichnet oder elektronisch einzureichen. Es kann von mehreren Ratsmitgliedern unterzeichnet sein. Der Erstunterzeichner gilt als Urheber.
+
+<sup>2</sup> Das Auskunftsbegehren ist mit einer kurzen Begründung zu versehen.
+
+<sup>3</sup> Das Büro prüft das Begehren, leitet es an die Kantonalbank oder deren Revisionsstelle zur Beantwortung weiter und bringt es dem Regierungsrat, dem Landrat und der Öffentlichkeit zur Kenntnis.
+
+##### Art. 92b Beantwortung <a id="art-92b"></a>
+
+<sup>1</sup> Die Auskunft ist innert drei Monaten unter Vorbehalt gesetzlicher und regulatorischer Vorschriften zu erteilen oder begründet zu verweigern.
+
+<sup>2</sup> Die Begehrensteller und der Regierungsrat können mündliche Erklärungen zur Auskunft oder deren Verweigerung abgeben.
+
+<sup>3</sup> Eine Diskussion findet nur statt, wenn sie der Landrat beschliesst.
+
+<sup>4</sup> Das Büro kann einen Vertreter des strategischen Führungsgremiums der Kantonalbank oder einen Vertreter der Revisionsstelle zur Teilnahme an der Verhandlung nach Artikel 126a einladen.
 
 ## 6. Verhandlungsordnung
 
@@ -949,17 +1017,26 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 
 #### Art. 100 Eintreten <a id="art-100"></a>
 
-<sup>1</sup> Der Rat beschliesst zuerst, ob er auf die Vorlage eintreten will.
+<sup>1</sup> Der Rat beschliesst zuerst, ob er auf ein Geschäft eintreten will.
 
-<sup>2</sup> Eintreten ist obligatorisch bei der Behandlung von Memorialsanträgen und Begnadigungsgesuchen.
+<sup>2</sup> Eintreten ist obligatorisch:
+
+- a. bei Memorialsanträgen;
+- b. beim Budget;
+- c. bei der Jahresrechnung;
+- d. beim Tätigkeitsbericht und Geschäftsberichten;
+- e. bei Begnadigungsgesuchen;
+- f. bei Gesuchen um Ermächtigung zur strafrechtlichen Verfolgung;
+- g. bei Gesuchen um Aufhebung der parlamentarischen Immunität;
+- h. bei weiteren Geschäften, deren Behandlung die Gesetzgebung vorschreibt.
 
 <sup>3</sup> Besteht eine Vorlage aus wenigen Artikeln, kann unmittelbar mit der Detailberatung begonnen werden.
 
 #### Art. 101 Detailberatung <a id="art-101"></a>
 
-<sup>1</sup> Ist Eintreten beschlossen, folgt die artikelweise Beratung.
+<sup>1</sup> Ist Eintreten beschlossen oder obligatorisch, folgt die Detailberatung.
 
-<sup>2</sup> Der Rat kann auf Antrag des Präsidenten beschliessen, die Vorlage abschnittweise oder in ihrer Gesamtheit zu beraten.
+<sup>2</sup> Das Geschäft kann artikelweise, abschnittsweise, nach Sachgebieten oder in seiner Gesamtheit beraten werden.
 
 #### Art. 102 Ordnungsanträge <a id="art-102"></a>
 
@@ -989,7 +1066,7 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 
 #### Art. 106 Schlussabstimmung <a id="art-106"></a>
 
-<sup>1</sup> Nach der artikelweisen Beratung ist eine Schlussabstimmung vorzunehmen, ob das Ganze angenommen werden soll oder nicht.
+<sup>1</sup> Wird an einer Vorlage mehr als eine Änderung vorgenommen, so ist eine Schlussabstimmung durchzuführen.
 
 <sup>2</sup> Unterliegt die Vorlage einer zweiten Lesung, findet die Schlussabstimmung erst danach statt.
 
@@ -1017,13 +1094,19 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 
 <sup>2</sup> Für die Berechnung des Mehrs ist die Zahl der Stimmenden massgebend. Zu einem gültigen Beschluss bedarf es der Mehrheit der Stimmenden. Vorbehalten bleibt die Beschlussfähigkeit des Landrates.
 
+<sup>3</sup> Sobald die technischen Einrichtungen bestehen, erfolgt die Stimmabgabe elektronisch.
+
 #### Art. 110 Feststellung der Mehrheit <a id="art-110"></a>
 
-<sup>1</sup> Unbestrittene Anträge erklärt der Präsident ohne Abstimmung als angenommen.
+<sup>1</sup> Ohne anderslautenden Antrag erklärt der Präsident unbestrittene Anträge ohne Abstimmung als angenommen.
 
 <sup>2</sup> Ist das Ergebnis einer Abstimmung offensichtlich, so kann auf das Zählen der Stimmen verzichtet werden.
 
 <sup>3</sup> Ist das Ergebnis nicht eindeutig, ist die Abstimmung zu wiederholen und das Mehr durch die Stimmenzähler zu ermitteln.
+
+<sup>4</sup> Sobald die technischen Einrichtungen bestehen, werden die Stimmen elektronisch ausgezählt.
+
+<sup>5</sup> Bei offenen Abstimmungen wird das Abstimmungsverhalten der einzelnen Mitglieder aufgezeigt. Bei geheimen Abstimmungen wird das Ergebnis lediglich als Summe dargestellt.
 
 #### Art. 111 Namensaufruf <a id="art-111"></a>
 
@@ -1032,6 +1115,8 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 <sup>2</sup> Die Mitglieder antworten auf die vom Präsidenten vorgelegte Abstimmungsfrage von ihrem Platz aus mit: «Ja», «Nein» oder «Enthaltung».
 
 <sup>3</sup> Erfolgt die Abstimmung unter Namensaufruf, wird die Stimmabgabe sämtlicher Ratsmitglieder im Protokoll vermerkt.
+
+<sup>4</sup> Abstimmungen mit Namensaufruf werden nicht elektronisch ausgezählt.
 
 #### Art. 112 Begnadigungsgesuche <a id="art-112"></a>
 
@@ -1058,6 +1143,8 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 <sup>2</sup> Die Eintretensfrage wird nicht gestellt und eine Diskussion entfällt.
 
 <sup>3</sup> Der Landrat entscheidet in geheimer Abstimmung gestützt auf Bericht und Antrag der Kommission Recht, Sicherheit und Justiz.
+
+<sup>4</sup> Davon ausgenommen sind offensichtlich unbegründete Anzeigen und Ermächtigungsgesuche. Diese kann die Kommission Recht, Sicherheit und Justiz durch einstimmigen Entscheid ohne weitere Abklärungen, ohne Beizug von Akten und ohne schriftliche Stellungnahme der betroffenen Person selbstständig abweisen.
 
 ### 6.3. Wahlen
 
@@ -1144,7 +1231,7 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 
 ### 7.2. Richterliche Behörden
 
-#### Art. 125 <a id="art-125"></a>
+#### Art. 125 Mitwirkung Verwaltungskommission der Gerichte <a id="art-125"></a>
 
 <sup>1</sup> Die Mitwirkung der Verwaltungskommission der Gerichte an den Beratungen des Landrates über Budget und Rechnung richtet sich nach dem Gerichtsorganisationsgesetz[^art_125-1].
 
@@ -1158,9 +1245,21 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 
 ### 7.3. Sachverständige
 
-#### Art. 126 <a id="art-126"></a>
+#### Art. 126 Teilnahme an Verhandlungen <a id="art-126"></a>
 
-<sup>1</sup> Auf Antrag einer Kommission oder des Regierungsrates und auf Beschluss des Büros können Sachverständige zur Teilnahme an den Verhandlungen eingeladen werden. Sie haben beratende Stimme.
+<sup>1</sup> Das Büro kann Sachverständige zur Teilnahme an den Verhandlungen einladen. Sie haben beratende Stimme.
+
+### 7.4. Vertreter von Organisationen
+
+#### Art. 126a Teilnahme an Verhandlungen <a id="art-126a"></a>
+
+<sup>1</sup> Das Büro kann Vertreter aus strategischen Führungsgremien selbstständiger kantonaler öffentlich-rechtlicher Anstalten und Körperschaften sowie von weiteren Unternehmen, an denen der Kanton eine Mehrheitsbeteiligung hält, zu den Verhandlungen einladen.
+
+<sup>2</sup> Die Teilnahme ist auf die Abnahme der Geschäftsberichte beschränkt.
+
+<sup>3</sup> Die Eingeladenen nehmen mit beratender Stimme an den Verhandlungen teil.
+
+<sup>4</sup> Über die Teilnahme eines Vertreters nach Absatz 1 sowie von Vertretern weiterer Organisationen an den Beratungen in den Kommissionen entscheiden die Kommissionspräsidenten.
 
 ## 8. Protokoll
 
@@ -1174,7 +1273,8 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 - d. den wesentlichen Inhalt aller Stellungnahmen, die Anträge mit den Namen der Antragsteller, sowie den Entscheid über alle Anträge mit Angabe der Stimmenzahl, sofern sie gezählt wurde;
 - e. bei Abstimmungen mit Namensaufruf die Namen der Stimmenden;
 - f. die Ergebnisse von Wahlen und die Namen der Gewählten;
-- g. die Ordnungsrufe.
+- g. die Ordnungsrufe;
+- h. bei elektronischen Abstimmungen das Abstimmungsverhalten der Stimmenden.
 
 <sup>2</sup> Werden die Verhandlungen auf Tonträger aufgenommen, dienen die Aufnahmen ausschliesslich als Hilfsmittel der Protokollführung.
 
@@ -1182,7 +1282,7 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 
 ### Art. 128 Aufnahme im vollen Wortlaut <a id="art-128"></a>
 
-<sup>1</sup> Der Rat kann die Aufnahme der Verhandlungen über besonders wichtige Beratungsgegenstände im vollen Wortlaut beschliessen. Der Parlamentsdienst trifft dazu die notwendigen Vorkehrungen.
+<sup>1</sup> Der Rat kann die Aufnahme der Verhandlungen über besonders wichtige Beratungsgegenstände im vollen Wortlaut beschliessen. Das Ratssekretariat trifft dazu die notwendigen Vorkehrungen.
 
 ### Art. 129 Beilagen <a id="art-129"></a>
 
@@ -1191,6 +1291,8 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 ### Art. 130 Genehmigung, Einsprachen <a id="art-130"></a>
 
 <sup>1</sup> Das Protokoll ist dem Büro in der Regel vor der nächsten Landratssitzung zur Genehmigung zu unterbreiten und danach vom Präsidenten und vom Protokollführer zu unterzeichnen.
+
+<sup>1a</sup> Die Genehmigung kann auf dem Zirkularweg erfolgen.
 
 <sup>2</sup> Einsprachen von Mitgliedern des Landrates und des Regierungsrates sind beim Büro innert 30 Tagen nach der Genehmigung vorzubringen und von diesem zu entscheiden. Sie dürfen sich nur auf Irrtümer oder auf inhaltsverfälschende Wiedergaben und Auslassungen beziehen.
 
@@ -1208,7 +1310,7 @@ Wer das Gelübde ablegt, spricht stehend die Worte: «Dieses gelobe ich.»
 
 ## 9. Entschädigungen
 
-### Art. 133 <a id="art-133"></a>
+### Art. 133 Ratsmitglieder <a id="art-133"></a>
 
 <sup>1</sup> Die Entschädigung der Ratsmitglieder richtet sich nach der Lohnverordnung.
 
@@ -1345,3 +1447,103 @@ SBE V/7 367
 | 05.05.2010 | 30.06.2010 | Art. 131 | totalrevidiert | SBE XI/6 423 |
 | 05.05.2010 | 30.06.2010 | Art. 133 | eingefügt | SBE XI/6 423 |
 | 05.05.2010 | 30.06.2010 | Art. 139 | aufgehoben | SBE XI/6 423 |
+| 29.08.2018 | 01.07.2018 | Erlasstitel | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 4 | Sachüberschrift geänd. | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 4 Abs. 3 | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 4 Abs. 4 | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 5 | Sachüberschrift geänd. | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 7 Abs. 2 | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 17 | Sachüberschrift geänd. | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 24 Abs. 1, c. | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 24 Abs. 1, o. | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 24 Abs. 1, p. | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 24 Abs. 1, q. | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 24 Abs. 1, r. | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 24 Abs. 1a | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 24 Abs. 3 | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 26 Abs. 1a | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 28 Abs. 2 | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 34 Abs. 1 | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 35 Abs. 3 | aufgehoben | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 35 Abs. 4 | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 39 | aufgehoben | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 43 Abs. 3 | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 43 Abs. 6 | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 43 Abs. 7 | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 43 Abs. 8 | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 44 Abs. 3a | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 44 Abs. 4 | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 44 Abs. 5 | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 47 Abs. 1, c. | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 49 Abs. 1, e. | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 49 Abs. 1, f. | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 49 Abs. 1, g. | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 49 Abs. 1, h. | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 49 Abs. 1, i. | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 57 | Sachüberschrift geänd. | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 57 Abs. 1 | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 57 Abs. 1, a. | aufgehoben | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 57 Abs. 1, b. | aufgehoben | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 57 Abs. 1, c. | aufgehoben | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 57 Abs. 1, d. | aufgehoben | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 57 Abs. 1, e. | aufgehoben | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 60 Abs. 1 | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 60 Abs. 2 | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 60a | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 61 | aufgehoben | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 62 | Sachüberschrift geänd. | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 62 Abs. 1 | aufgehoben | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 62 Abs. 1a | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 62 Abs. 2 | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 62 Abs. 2a | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 62 Abs. 3 | aufgehoben | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 62 Abs. 4 | aufgehoben | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 62a | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 63 | Sachüberschrift geänd. | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 63 Abs. 1 | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 63 Abs. 2 | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 69a | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 69b | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 71 | Sachüberschrift geänd. | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 73a | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 76 Abs. 1, f. | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 76 Abs. 1, g. | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 77 | Sachüberschrift geänd. | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 79 Abs. 1 | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 79 Abs. 2 | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 84 Abs. 1 | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 88 Abs. 2 | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 89 Abs. 4 | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 90 Abs. 3 | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 91 Abs. 1 | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Titel 5.3.4. | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 92a | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 92b | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 100 Abs. 1 | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 100 Abs. 2 | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 100 Abs. 2, a. | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 100 Abs. 2, b. | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 100 Abs. 2, c. | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 100 Abs. 2, d. | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 100 Abs. 2, e. | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 100 Abs. 2, f. | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 100 Abs. 2, g. | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 100 Abs. 2, h. | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 101 Abs. 1 | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 101 Abs. 2 | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 106 Abs. 1 | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 109 Abs. 3 | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 110 Abs. 1 | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 110 Abs. 4 | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 110 Abs. 5 | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 111 Abs. 4 | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 112b Abs. 4 | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 125 | Sachüberschrift geänd. | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 126 | Sachüberschrift geänd. | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 126 Abs. 1 | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Titel 7.4. | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 126a | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 127 Abs. 1, g. | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 127 Abs. 1, h. | eingefügt | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 128 Abs. 1 | geändert | SBE 2018 32 |
+| 29.08.2018 | 01.07.2018 | Art. 130 Abs. 1a | eingefügt | SBE 2018 32 |
