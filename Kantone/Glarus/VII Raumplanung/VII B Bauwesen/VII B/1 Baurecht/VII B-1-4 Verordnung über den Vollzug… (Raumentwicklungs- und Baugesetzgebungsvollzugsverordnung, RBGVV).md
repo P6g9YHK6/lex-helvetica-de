@@ -4,7 +4,7 @@ nr: "VII B/1/4"
 title: "Verordnung über den Vollzug der Raumentwicklungs- und Baugesetzgebung"
 short: "Raumentwicklungs- und Baugesetzgebungsvollzugsverordnung, RBGVV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-B.1.4"
-version_date: "2016-01-01"
+version_date: "2018-07-01"
 type: "Verordnung"
 adopted: "2011-06-07"
 in_force_since: "1989-10-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Raumentwicklungs- und Baugesetzgebungsvollzugsverordnung, RBGVV)
 
-Vom 07.06.2011 (Stand 01.01.2016)
+Vom 07.06.2011 (Stand 01.07.2018)
 
 Der Regierungsrat,
 
@@ -61,10 +61,11 @@ verordnet:
 
 <sup>1</sup> Mit dem Baugesuch sind folgende Pläne einzureichen:
 
-- a. aktueller, vom Geometer unterzeichneter Katasterplan;
-- b. der Situationsplan im Massstab des Grundbuchplans, aus welchem die Stellung und der Abstand der Baute oder der Anlage zum öffentlichen Grund und zu den anstossenden Gebäuden und Grundstücken ersichtlich ist;
-- c. die Grundrisse aller Stockwerke, des Kellers und des Dachgeschosses und die zur Klarlegung erforderlichen Schnitte im Massstab 1:100;
-- d. die Fassadenpläne im Massstab 1:100 mit genauer Angabe der Höhenlage des Erdgeschossbodens gegenüber dem bestehenden Terrain, Schnittplan mit dem Terrain sowie der neue Terrainverlauf mit Anschüttungen und Abgrabungen.
+- a. …
+- b. Situationsplan, aus welchem die Stellung und der Abstand der Baute oder der Anlage zum öffentlichen Grund und zu den anstossenden Gebäuden und Grundstücken ersichtlich ist;
+- c. Grundrisse aller Stockwerke, des Kellers und des Dachgeschosses und die zur Klarlegung erforderlichen Schnitte im Massstab 1:100;
+- d. Fassadenpläne im Massstab 1:100 mit genauer Angabe der Höhenlage des Erdgeschossbodens gegenüber dem bestehenden Terrain, Schnittplan mit dem Terrain sowie der neue Terrainverlauf mit Anschüttungen und Abgrabungen;
+- e. Umgebungsplan bei Neubauten oder einer Veränderung der Umgebung.
 
 <sup>2</sup> Bei Änderung von Bauten und Anlagen ist der Zustand vor und nach der beabsichtigten Änderung darzustellen.
 
@@ -105,17 +106,17 @@ verordnet:
 <sup>1</sup> Die Kontrollpflicht gilt mindestens für folgende Baustadien:
 
 - a. schriftliche Meldung an die zuständige Gemeindebaubehörde:
-  - 1. tatsächlicher Baubeginn,
-  - 2. Erstellung des Schnurgerüstes,
-  - 3. Fertigstellung des Rohbaus nach erfolgter Raumunterteilung,
-  - 4. Fertigstellung der Rohplanie,
-  - 5. Fertigstellung der Bauarbeiten vor Bezug oder Inbetriebnahme;
+  - 1. tatsächlicher Baubeginn;
+  - 2. Erstellung des Schnurgerüstes;
+  - 3. Fertigstellung des Rohbaus nach erfolgter Raumunterteilung;
+  - 4. Fertigstellung der Rohplanie;
+  - 5. Fertigstellung der Bauarbeiten vor Bezug oder Inbetriebnahme.
 - b. mündliche Meldung an die zuständige Gemeindebaubehörde:
-  - 1. alle Kanalisationsleitungen vor dem Eindecken;
+  - 1. alle Kanalisationsleitungen vor dem Eindecken.
 - c. mündliche Meldung an die Brandschutzbehörde:
   - 1. Erstellung der Kamine und Feuerstätten.
 
-<sup>2</sup> Die Erstellung bewilligungsfreier Solaranlagen ist 30 Tage vor dem tatsächlichen Baubeginn der zuständigen Gemeindebaubehörde schriftlich und unter Einreichung des Projektbeschriebs, des Dachaufsichts- und -ansichtsplans und des Schnittplans zu melden.
+<sup>2</sup> Die Erstellung bewilligungsfreier Solaranlagen ist 30 Tage vor dem Baubeginn der zuständigen Gemeindebaubehörde schriftlich und unter Einreichung des Projektbeschriebs, des Dachaufsichts- und -ansichtsplans und des Schnittplans anzuzeigen.
 
 ## 4. Verbindliche Normen von Fachorganisationen
 
