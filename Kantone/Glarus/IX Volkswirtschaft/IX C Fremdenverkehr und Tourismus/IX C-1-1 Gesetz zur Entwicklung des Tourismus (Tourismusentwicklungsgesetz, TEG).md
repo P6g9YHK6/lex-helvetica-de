@@ -4,7 +4,7 @@ nr: "IX C/1/1"
 title: "Gesetz zur Entwicklung des Tourismus"
 short: "Tourismusentwicklungsgesetz, TEG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-C.1.1"
-version_date: "2011-07-01"
+version_date: "2018-07-01"
 type: "Gesetz"
 adopted: "2007-05-06"
 in_force_since: "1992-01-01"
@@ -13,9 +13,9 @@ source_format: "lexwork"
 
 # Gesetz zur Entwicklung des Tourismus
 
-(Tourismusentwicklungsgesetz)
+(Tourismusentwicklungsgesetz, TEG)
 
-Vom 06.05.2007 (Stand 01.07.2011)
+Vom 06.05.2007 (Stand 01.07.2018)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -36,15 +36,15 @@ Vom 06.05.2007 (Stand 01.07.2011)
 
 ### Art. 2 Instrumente <a id="art-2"></a>
 
-<sup>1</sup> Der Kanton
+<sup>1</sup> Der Kanton und die Gemeinden:
 
-- a. erleichtert die Verwirklichung innovativer und nachhaltiger Projekte,
-- b. schafft gute Rahmenbedingungen für den glarnerischen Tourismus,
-- c. unterstützt die Zusammenarbeit im Tourismus über politische und institutionelle Grenzen hinweg,
-- d. kann konzeptionelle Grundlagen wie Statistiken, Wertschöpfungs- und Machbarkeitsstudien erstellen oder unterstützen,
-- e. kann sich an Institutionen beteiligen.
+- a. erleichtern die Verwirklichung innovativer und nachhaltiger Projekte,
+- b. schaffen gute Rahmenbedingungen für den glarnerischen Tourismus,
+- c. unterstützen die Zusammenarbeit im Tourismus über politische und institutionelle Grenzen hinweg,
+- d. können konzeptionelle Grundlagen wie Statistiken, Wertschöpfungs- und Machbarkeitsstudien erstellen oder unterstützen,
+- e. können sich an Institutionen beteiligen.
 
-<sup>2</sup> In ausgewählten Fällen kann er Finanzhilfen gewähren für
+<sup>2</sup> In ausgewählten Fällen können sie Finanzhilfen gewähren für:
 
 - a. innovative und nachhaltige Projekte im Tourismus,
 - b. Qualifizierungsmassnahmen und Qualitätssicherung,
@@ -82,9 +82,11 @@ Vom 06.05.2007 (Stand 01.07.2011)
 
 <sup>2</sup> Bei wiederkehrend ausgerichteten Finanzhilfen legt die zuständige kantonale Verwaltungsbehörde regelmässig die Leistungsziele in einer Leistungsvereinbarung fest.
 
-### Art. 5 Ansatz <a id="art-5"></a>
+### Art. 5 Ansätze <a id="art-5"></a>
 
 <sup>1</sup> Der Ansatz beträgt bis zu 50 Prozent der massgebenden Kosten bei Projekten und bis zu 25 Prozent bei Infrastruktur-Investitionen.
+
+<sup>2</sup> Für Investitionen in systemrelevante, touristische Kerninfrastrukturen zumindest regionaler Bedeutung, die ansonsten nicht kostendeckend erstellt und betrieben werden könnten, gilt ein Maximalansatz von 40 Prozent.
 
 ### Art. 6 Bemessung <a id="art-6"></a>
 
@@ -134,7 +136,7 @@ Vom 06.05.2007 (Stand 01.07.2011)
 
 <sup>2</sup> Der Tourismusfonds wird als Spezialfinanzierung gemäss der Gesetzgebung über den Finanzhaushalt[^art_10-1] geführt und von der Staatskasse verwaltet.
 
-<sup>3</sup> Der Landrat setzt die Einlagen in den Tourismusfonds jeweils für vier Jahre im Rahmen des Finanzplans fest.
+<sup>3</sup> Der Landrat kann jeweils bis zu vier Millionen Franken für vier Jahre in den Tourismusfonds einlegen.
 
 [^art_10-1]: GS [VI A](https://gesetze.gl.ch/data/VI-A/de)
 
@@ -154,9 +156,9 @@ Vom 06.05.2007 (Stand 01.07.2011)
 
 ### Art. 12 Grundsatz <a id="art-12"></a>
 
-<sup>1</sup> Die Gemeinden erheben eine Kurtaxe für das Beherbergen von Gästen. Sie können ausserdem eine Tourismusförderungsabgabe erheben.
+<sup>1</sup> Die Gemeinden erheben eine Kurtaxe für das Beherbergen von Gästen sowie für den Aufenthalt in Ferienhäusern und Ferienwohnungen. Sie können ausserdem eine Tourismusförderungsabgabe erheben.
 
-<sup>2</sup> Als Beherbergen gilt das entgeltliche und unentgeltliche Überlassen von Wohnraum, Platz in einem Massenlager oder der Möglichkeit zum Campieren. Dauert das Überlassen länger als einen Monat, so können Pauschalen geleistet werden.
+<sup>2</sup> Als Beherbergen gilt das entgeltliche und unentgeltliche Überlassen von Wohnraum, Platz in einem Massenlager oder der Möglichkeit zum Campieren. Dauert das Überlassen länger als einen Monat, so können Pauschalen erhoben werden.
 
 <sup>3</sup> Die Gemeinden haben die Bestimmungen über Kurtaxen und Tourismusförderungsabgaben dem zuständigen Departement zur Genehmigung vorzulegen.
 
@@ -187,9 +189,9 @@ Vom 06.05.2007 (Stand 01.07.2011)
 
 <sup>2</sup> Kinder und Jugendliche zwischen sechs und 16 Jahren haben die hälftigen Abgaben zu entrichten.
 
-### Art. 15 Ansätze <a id="art-15"></a>
+### Art. 15 Ansätze für Kurtaxen <a id="art-15"></a>
 
-<sup>1</sup> Der Regierungsrat setzt die Höchstbeträge und die Höchstpauschalen für Kurtaxen und Tourismusförderungsabgaben fest.
+<sup>1</sup> Die Gemeinden legen die Tagestaxen und die Pauschalen fest. Die Tagestaxe für Gäste beträgt höchstens fünf Franken. Die Jahrespauschalen betragen höchstens 450 Franken pro Objekt oder neun Franken pro Schlafplatz in Gruppenunterkünften und Clubhäusern.
 
 <sup>2</sup> Die Kurtaxe wird grundsätzlich pro Übernachtung des Gastes erhoben.
 
@@ -199,7 +201,7 @@ Vom 06.05.2007 (Stand 01.07.2011)
 
 ### Art. 16 Verwendung der Mittel <a id="art-16"></a>
 
-<sup>1</sup> Die Kurtaxen und die Tourismusförderungsabgabe sind zur Förderung und Entwicklung des Tourismus vor Ort sowie zur Unterstützung der Marktbearbeitung im Tourismus einzusetzen.
+<sup>1</sup> Die Kurtaxen sind für die Finanzierung von touristischen Einrichtungen, Veranstaltungen und Dienstleistungen zu verwenden, die überwiegend im Interesse der Gäste liegen. Die Tourismusförderungsabgaben sind für die Marktbearbeitung im Tourismus zu verwenden.
 
 <sup>2</sup> Die Gemeinden können die Erhebung und Verwendung dieser Abgaben Tourismusorganisationen übertragen, die hierüber dem Gemeinderat alljährlich Rechenschaft abzulegen haben.
 
