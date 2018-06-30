@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 233](https://img.shields.io/badge/Erlasse-233-A3261F)
+![Erlasse: 234](https://img.shields.io/badge/Erlasse-234-A3261F)
 
 ## Bereiche
 
@@ -176,6 +176,7 @@
 | [0.142.115.652.1](0.142.115.652.1%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Moldau%20%C3%BCber%20die%20Erleichterung%20der%20Visaerteilung%20%282010%29.md) | Abkommen vom 19. Mai 2010 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Moldau über die Erleichterung der Visaerteilung |  | 2011-02-01 | 2011-02-01 ([AS 2011 163](https://fedlex.data.admin.ch/eli/oc/2011/24)) |
 | [0.142.115.659](0.142.115.659%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Moldau%E2%80%A6%20%28mit%20Durchf%C3%BChrungsprotokoll%20und%20Anh%C3%A4ngen%29.md) | Abkommen vom 19. Mai 2010 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Moldau über die Rückübernahme von Personen mit unbefugtem Aufenthalt (mit Durchführungsprotokoll und Anhängen) |  | 2011-02-01 | 2011-02-01 ([AS 2011 665](https://fedlex.data.admin.ch/eli/oc/2011/108)) |
 | [0.142.115.677](0.142.115.677%20Abkommen%20mit%20der%20Regierung%20S.D.%20dem%20F%C3%BCrsten%20von%20Monaco%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281996%29.md) | Abkommen vom 25. März 1996 zwischen dem Schweizerischen Bundesrat und der Regierung S.D. dem Fürsten von Monaco über den Austausch von Stagiaires |  | 1996-03-25 | 1996-03-25 ([AS 1996 1236](https://fedlex.data.admin.ch/eli/oc/1996/1236_1236_1236)) |
+| [0.142.115.729](0.142.115.729%20Abkommen%20mit%20der%20Regierung%20der%20Mongolei%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%E2%80%A6%20%28mit%20Protokoll%20und%20Anh%C3%A4ngen%29.md) | Abkommen vom 5. April 2018 zwischen dem Schweizerischen Bundesrat und der Regierung der Mongolei über die Rückübernahme von Personen mit unbefugtem Aufenthalt (mit Protokoll und Anhängen) |  | 2018-07-01 | 2018-07-01 ([AS 2018 2393](https://fedlex.data.admin.ch/eli/oc/2018/345)) |
 | [0.142.115.731](0.142.115.731%20Notenaustausch%20mit%20Montenegro%20zur%20Best%C3%A4tigung%20der%20Weitergeltung%20des%20Niederlassungs%E2%80%A6%20%282007%29.md) | Notenaustausch vom 29. Juni/10. Juli 2007 zwischen der Schweiz und Montenegro zur Bestätigung der Weitergeltung des Niederlassungs- und Konsularvertrages vom 16. Februar 1888 zwischen der Schweiz und Serbien |  | 2007-07-10 | 2007-07-10 ([AS 2008 1735](https://fedlex.data.admin.ch/eli/oc/2008/249)) |
 | [0.142.115.732](0.142.115.732%20Abkommen%20mit%20Montenegro%20%C3%BCber%20die%20Erleichterung%20der%20Visaerteilung%20%282011%29.md) | Abkommen vom 4. März 2011 zwischen der Schweizerischen Eidgenossenschaft und Montenegro über die Erleichterung der Visaerteilung |  | 2012-03-01 | 2012-03-01 ([AS 2025 158](https://fedlex.data.admin.ch/eli/oc/2025/158)) |
 | [0.142.115.739](0.142.115.739%20Abkommen%20mit%20Montenegro%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20von%20Personen%20mit%20unbefugtem%E2%80%A6%20%28mit%20Durchf%C3%BChrungsprotokoll%29.md) | Abkommen vom 4. März 2011 zwischen der Schweizerischen Eidgenossenschaft und Montenegro über die Rückübernahme von Personen mit unbefugtem Aufenthalt (mit Durchführungsprotokoll) |  | 2011-12-01 | 2011-12-01 ([AS 2011 6033](https://fedlex.data.admin.ch/eli/oc/2011/829)) |
