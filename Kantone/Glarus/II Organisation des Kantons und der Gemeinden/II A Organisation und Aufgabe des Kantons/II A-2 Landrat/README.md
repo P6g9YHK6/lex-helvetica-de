@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [II A/2/3](II%20A-2-3%20Landratsverordnung%20%28LRV%29.md) | Landratsverordnung | LRV | 2001-01-01 | 2010-06-30 |
+| [II A/2/3](II%20A-2-3%20Landratsverordnung%20%28LRV%29.md) | Landratsverordnung | LRV | 2001-01-01 | 2018-07-01 |
