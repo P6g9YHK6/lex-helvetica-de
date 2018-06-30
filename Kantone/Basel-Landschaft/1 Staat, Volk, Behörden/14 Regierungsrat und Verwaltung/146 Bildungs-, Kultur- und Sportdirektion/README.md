@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -10,11 +10,10 @@
 |---|---|---|---|---|
 | [146.11](146.11%20Dienstordnung%20der%20Bildungs-%2C%20Kultur-%20und%20Sportdirektion%20BL%20%28Do%20BKSD%29.md) | Dienstordnung der Bildungs-, Kultur- und Sportdirektion BL | Do BKSD | 2004-08-01 | 2018-01-01 ([BL 2017.086](https://bl.clex.ch/api/de/change_documents/file_dictionaries/422/pdf_file)) |
 | [146.111](146.111%20Reglement%20%C3%BCber%20die%20Zust%C3%A4ndigkeiten%20f%C3%BCr%20Ausgabenbewilligungen%20in%20der%20Bildungs-%2C%20Kultur%E2%80%A6.md) | Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Bildungs-, Kultur- und Sportdirektion |  | 2018-01-01 | 2018-01-01 ([BL 2018.018](https://bl.clex.ch/api/de/change_documents/file_dictionaries/445/pdf_file)) |
-| [146.12](146.12%20Dienstordnung%20des%20Generalsekretariates%20der%20Bildungs-%2C%20Kultur%20und%20Sportdirektion%20BL.md) | Dienstordnung des Generalsekretariates der Bildungs-, Kultur und Sportdirektion BL |  | 2003-08-01 | 2013-01-01 |
+| [146.12](146.12%20Dienstordnung%20des%20Generalsekretariates%20der%20Bildungs-%2C%20Kultur%20und%20Sportdirektion%20BL.md) | Dienstordnung des Generalsekretariates der Bildungs-, Kultur und Sportdirektion BL |  | 2003-08-01 | 2018-07-01 |
 | [146.13](146.13%20Dienstordnung%20des%20Sportamtes.md) | Dienstordnung des Sportamtes |  | 2004-04-01 | 2016-10-01 |
-| [146.14](146.14%20Dienstordnung%20der%20Dienststelle%20Gymnasien.md) | Dienstordnung der Dienststelle Gymnasien |  | 2003-08-01 | 2012-03-01 |
 | [146.41](146.41%20Dienstordnung%20des%20Amtes%20f%C3%BCr%20Volksschulen.md) | Dienstordnung des Amtes für Volksschulen |  | 2003-08-01 | 2014-08-01 |
-| [146.54](146.54%20Dienstordnung%20des%20Amtes%20f%C3%BCr%20Berufsbildung%20und%20Berufsberatung.md) | Dienstordnung des Amtes für Berufsbildung und Berufsberatung |  | 2003-08-01 | 2010-02-01 |
+| [146.55](146.55%20Dienstordnung%20der%20Dienststelle%20Berufsbildung%2C%20Mittelschulen%20und%20Hochschulen%20%28BMH%29.md) | Dienstordnung der Dienststelle Berufsbildung, Mittelschulen und Hochschulen (BMH) |  | 2018-07-01 | 2018-07-01 |
 | [146.551](146.551%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Hauptabteilung%20Berufsbildung%E2%80%A6%20%28BMH%2C%20Geb%C3%BChrenverordnung%20BMH%29.md) | Verordnung über die Gebühren der Hauptabteilung Berufsbildung und Berufsberatung der Dienststelle Berufsbildung, Mittelschulen und Hochschulen (BMH) | Gebührenverordnung BMH | 2003-01-01 | 2018-07-01 ([BL 2018.026](https://bl.clex.ch/api/de/change_documents/file_dictionaries/457/pdf_file)) |
 | [146.56](146.56%20Dienstordnung%20der%20Schul-%20und%20B%C3%BCromaterialverwaltung%20und%20des%20Verlags%20des%20Kantons%20Basel-Landschaft.md) | Dienstordnung der Schul- und Büromaterialverwaltung und des Verlags des Kantons Basel-Landschaft |  | 2003-08-01 | 2015-03-03 |
 | [146.61](146.61%20Dienstordnung%20des%20Amtes%20f%C3%BCr%20Kind%2C%20Jugend%20und%20Behindertenangebote.md) | Dienstordnung des Amtes für Kind, Jugend und Behindertenangebote |  | 2006-01-01 | 2014-01-01 |
