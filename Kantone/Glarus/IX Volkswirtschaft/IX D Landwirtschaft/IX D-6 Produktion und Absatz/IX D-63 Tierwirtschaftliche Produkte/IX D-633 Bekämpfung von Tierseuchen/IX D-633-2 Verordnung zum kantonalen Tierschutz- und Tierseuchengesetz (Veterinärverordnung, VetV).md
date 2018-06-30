@@ -4,7 +4,7 @@ nr: "IX D/633/2"
 title: "Verordnung zum kantonalen Tierschutz- und Tierseuchengesetz"
 short: "Veterinärverordnung, VetV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-D.633.2"
-version_date: "2017-08-01"
+version_date: "2018-07-01"
 type: "Verordnung"
 adopted: "2013-09-17"
 in_force_since: "1997-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Veterinärverordnung, VetV)
 
-Vom 17.09.2013 (Stand 01.08.2017)
+Vom 17.09.2013 (Stand 01.07.2018)
 
 Der Regierungsrat,
 
@@ -184,11 +184,7 @@ verordnet:
 - l. Belgischer Schäferhund;
 - m. Mischlinge dieser Rassen.
 
-### Art. 20 Mehrhundehaltung <a id="art-20"></a>
-
-<sup>1</sup> Mehrhundehaltung im Sinne von Artikel 27 Absatz 1 des Gesetzes liegt vor, wenn mehr als ein Hund in derselben Wohneinheit länger als drei Monate gehalten wird. Das gilt auch für Hunde, die auf verschiedene Personen registriert sind.
-
-<sup>2</sup> Für Arbeitshunde auf Alpen wird die Meldepflicht in den Sömmerungsvorschriften geregelt.
+### Art. 20 … <a id="art-20"></a>
 
 ### Art. 21 Bewilligungsvoraussetzungen <a id="art-21"></a>
 
@@ -201,9 +197,7 @@ verordnet:
 
 <sup>2</sup> Für die Haltung von Hunden gemäss Artikel 19 Buchstaben a–f sowie Mischlingen mit Anteilen der betreffenden Rassen wird zudem vorausgesetzt, dass der Halter oder die Halterin mindestens 18 Jahre alt ist und die Lebensführung eine sichere und tierschutzkonforme Haltung des Hundes erwarten lässt.
 
-<sup>3</sup> Die Bewilligung zur Mehrhundehaltung (Art. 20) wird erteilt, wenn innert eines Jahres nach Erwerb des Hundes ein Nachweis über Kenntnisse und Fähigkeiten betreffend die Haltung von Hunden und den Umgang mit ihnen (Art. 23a) erbracht wird sowie kein spezielles Risiko und keine Missachtung des Tierschutzes erkennbar sind.
-
-<sup>4</sup> Gehört zur Mehrhundehaltung mindestens ein Hund der in Artikel 19 aufgelisteten Rassen, setzt die Bewilligungserteilung grundsätzlich voraus, dass alle Hunde die Prüfung über Gehorsam und Führigkeit bestanden haben. Stösst ein solcher Hund zu einer bereits bewilligten Hundegruppe, so bedarf es einer neuen Bewilligung.
+<sup>3–4</sup> …
 
 <sup>5</sup> Vorbehalten bleibt die Übergangsbestimmung (Art. 37).
 
@@ -239,9 +233,11 @@ verordnet:
 - a. ein eidgenössischer Sachkundenachweis oder
 - b. das Bestehen des kantonalen Ausbildungslehrganges.
 
-<sup>2</sup> Bei Hunden mit erhöhtem Gefährdungspotenzial (Art. 19) ist der Nachweis gemäss Absatz 1 mit jedem Hund zu erbringen. Bei Mehrhundehaltungen (Art. 20) ist der Nachweis gemäss Absatz 1 einmalig zu erbringen.
+<sup>2</sup> Bei Hunden mit erhöhtem Gefährdungspotenzial (Art. 19) ist der Nachweis gemäss Absatz 1 mit jedem Hund zu erbringen.
 
 <sup>3</sup> Der Kantonstierarzt bzw. die Kantonstierärztin regelt die Einzelheiten des kantonalen Ausbildungslehrganges.
+
+<sup>4</sup> Ersthundehalter sind verpflichtet, spätestens einen Monat nach Erwerb des Nachweises dem Einwohneramt der Wohngemeinde unaufgefordert eine Kopie zuzustellen.
 
 ### Art. 24 Anerkannte Prüfungen <a id="art-24"></a>
 
@@ -392,7 +388,7 @@ verordnet:
 
 <sup>1</sup> Als anerkannte Prüfungen im Sinne von Artikel 24 gelten:
 
-- 1. Hundehalterbrevet (HHB);
+- 1. Nationales Hundehalterbrevet (NHB);
 - 2. Begleithund (BH);
 - 3. Vielseitigkeitsprüfung für Gebrauchshunde (VPG);
 - 4. Sanitätshunde (SanH);
@@ -465,3 +461,9 @@ SBE 2013 35
 | 06.07.2017 | 01.08.2017 | Art. A1-1 Abs. 2, 3. | geändert | SBE 2017 13 |
 | 06.07.2017 | 01.08.2017 | Art. A1-1 Abs. 2, 4. | geändert | SBE 2017 13 |
 | 06.07.2017 | 01.08.2017 | Art. A1-1 Abs. 2, 5. | eingefügt | SBE 2017 13 |
+| 26.06.2018 | 01.07.2018 | Art. 20 | aufgehoben | SBE 2018 17 |
+| 26.06.2018 | 01.07.2018 | Art. 21 Abs. 3 | aufgehoben | SBE 2018 17 |
+| 26.06.2018 | 01.07.2018 | Art. 21 Abs. 4 | aufgehoben | SBE 2018 17 |
+| 26.06.2018 | 01.07.2018 | Art. 23a Abs. 2 | geändert | SBE 2018 17 |
+| 26.06.2018 | 01.07.2018 | Art. 23a Abs. 4 | eingefügt | SBE 2018 17 |
+| 26.06.2018 | 01.07.2018 | Art. A1-1 Abs. 1, 1. | geändert | SBE 2018 17 |
