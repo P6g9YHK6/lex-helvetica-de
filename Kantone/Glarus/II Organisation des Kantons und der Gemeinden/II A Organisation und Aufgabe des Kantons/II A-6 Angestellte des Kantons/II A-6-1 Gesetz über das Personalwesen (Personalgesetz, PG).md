@@ -4,7 +4,7 @@ nr: "II A/6/1"
 title: "Gesetz über das Personalwesen"
 short: "Personalgesetz, PG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.6.1"
-version_date: "2017-08-01"
+version_date: "2018-07-01"
 type: "Gesetz"
 adopted: "2002-05-05"
 in_force_since: "2002-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalgesetz, PG)
 
-Vom 05.05.2002 (Stand 01.08.2017)
+Vom 05.05.2002 (Stand 01.07.2018)
 
 (Erlassen von der Landsgemeinde am 5. Mai 2002)
 
@@ -204,9 +204,7 @@ Vom 05.05.2002 (Stand 01.08.2017)
 
 ### Art. 24 Ferien und Urlaub; Ausgleich von Mehrarbeit <a id="art-24"></a>
 
-<sup>1</sup> Der Regierungsrat regelt die Ferien und die Urlaube[^art_24-1] sowie den Ausgleich für angeordnete Mehrarbeit von erheblichem Umfang.
-
-[^art_24-1]: GS [II A/6/6](https://gesetze.gl.ch/data/II-A.6.6/de)
+<sup>1</sup> Der Regierungsrat regelt die Ferien und die Urlaube sowie den Ausgleich für angeordnete Mehrarbeit von erheblichem Umfang.
 
 ## 4. Pflichten des Personals
 
@@ -249,7 +247,8 @@ Vom 05.05.2002 (Stand 01.08.2017)
 - f. die Mitglieder der Schulleitungen kantonaler Schulen;
 - g. die ordentlichen Staats- und Jugendanwältinnen und -anwälte;
 - h. die ordentlichen Gerichtsschreiberinnen und -schreiber;
-- i. die ständigen Mitglieder der Kindes- und Erwachsenenschutzbehörde.
+- i. die ständigen Mitglieder der Kindes- und Erwachsenenschutzbehörde;
+- j. der Präsident bzw. die Präsidentin sowie der Vizepräsident bzw. die Vizepräsidentin der Kantonalen Schlichtungsbehörde.
 
 ### Art. 29 Arbeitszeit <a id="art-29"></a>
 
