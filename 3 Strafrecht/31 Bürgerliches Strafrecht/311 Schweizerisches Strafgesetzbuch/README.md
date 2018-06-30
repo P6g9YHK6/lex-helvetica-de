@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -14,4 +14,5 @@
 | [311.039.2](311.039.2%20Verordnung%20%C3%BCber%20die%20Eidgen%C3%B6ssische%20Fachkommission%20zur%20Beurteilung%20der%20Behandelbarkeit%20lebensl%C3%A4nglich%E2%80%A6.md) | Verordnung vom 26. Juni 2013 über die Eidgenössische Fachkommission zur Beurteilung der Behandelbarkeit lebenslänglich verwahrter Straftäter |  | 2014-01-01 | 2014-01-01 ([AS 2013 2109](https://fedlex.data.admin.ch/eli/oc/2013/447)) |
 | [311.039.3](311.039.3%20Verordnung%20%C3%BCber%20Massnahmen%20zur%20Verh%C3%BCtung%20von%20Straftaten%E2%80%A6%20%28Verordnung%20gegen%20Menschenhandel%29.md) | Verordnung vom 23. Oktober 2013 über Massnahmen zur Verhütung von Straftaten im Zusammenhang mit Menschenhandel (Verordnung gegen Menschenhandel) |  | 2014-01-01 | 2014-01-01 ([AS 2013 3625](https://fedlex.data.admin.ch/eli/oc/2013/680)) |
 | [311.039.4](311.039.4%20Verordnung%20%C3%BCber%20Massnahmen%20zur%20Verh%C3%BCtung%20von%20Straftaten%20im%20Zusammenhang%20mit%20Prostitution.md) | Verordnung vom 18. November 2015 über Massnahmen zur Verhütung von Straftaten im Zusammenhang mit Prostitution |  | 2016-01-01 | 2016-01-01 ([AS 2015 4905](https://fedlex.data.admin.ch/eli/oc/2015/800)) |
+| [311.039.5](311.039.5%20Verordnung%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20und%20Bek%C3%A4mpfung%20von%20Radikalisierung%20und%20gewaltt%C3%A4tigem%E2%80%A6.md) | Verordnung vom 16. Mai 2018 über Massnahmen zur Verhinderung und Bekämpfung von Radikalisierung und gewalttätigem Extremismus (Verordnung gegen Radikalisierung und Extremismus) |  | 2018-07-01 | 2018-07-01 ([AS 2018 2343](https://fedlex.data.admin.ch/eli/oc/2018/335)) |
 | [311.1](311.1%20Bundesgesetz%20%C3%BCber%20das%20Jugendstrafrecht%20%28Jugendstrafgesetz%2C%20JStG%29.md) | Bundesgesetz vom 20. Juni 2003 über das Jugendstrafrecht (Jugendstrafgesetz, JStG) | JStG | 2007-01-01 | 2018-01-01 ([AS 2016 1249](https://fedlex.data.admin.ch/eli/oc/2016/249)) |
