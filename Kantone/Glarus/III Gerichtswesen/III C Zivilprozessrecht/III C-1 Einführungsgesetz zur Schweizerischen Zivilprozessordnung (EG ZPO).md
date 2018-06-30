@@ -4,7 +4,7 @@ nr: "III C/1"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 short: "EG ZPO"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-C.1"
-version_date: "2011-01-01"
+version_date: "2018-07-01"
 type: "Gesetz"
 adopted: "2010-05-02"
 in_force_since: "2002-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EG ZPO)
 
-Vom 02.05.2010 (Stand 01.01.2011)
+Vom 02.05.2010 (Stand 01.07.2018)
 
 (Erlassen von der Landsgemeinde am 2. Mai 2010)
 
@@ -43,9 +43,8 @@ Vom 02.05.2010 (Stand 01.01.2011)
 - b. das Obergerichtspräsidium;
 - c. das Kantonsgericht;
 - d. das Kantonsgerichtspräsidium;
-- e. die Schlichtungsbehörde für Mietverhältnisse;
-- f. die Schlichtungsstelle für Gleichstellungssachen;
-- g. die Vermittlerämter.
+- e. die Kantonale Schlichtungsbehörde;
+- f.–g. …
 
 ## 2. Besondere Zuständigkeiten
 
@@ -85,33 +84,9 @@ Vom 02.05.2010 (Stand 01.01.2011)
 - c. Verkauf und Hinterlegung von Frachtgut (Art. 444, 445 und 453 OR);
 - d. Hinterlegung der Wechselsumme mangels Vorlegung des Wechsels zur Zahlung (Art. 1032 OR).
 
-## 3. Schlichtungsbehörden und Rechtsberatungsstellen
+## 3.
 
-### Art. 8 Schlichtungsbehörde für Mietverhältnisse <a id="art-8"></a>
-
-<sup>1</sup> Die kantonale Schlichtungsbehörde für Mietverhältnisse führt bei Streitigkeiten aus Miete und Pacht das Schlichtungsverfahren nach den Artikeln 197ff. ZPO durch.
-
-<sup>2</sup> Sie besteht aus dem Präsidium, dem Vizepräsidium und vier paritätischen Vertretern im Sinne von Artikel 200 Absatz 1 ZPO. Sie entscheidet in der Besetzung mit drei Mitgliedern.
-
-<sup>3</sup> Der Regierungsrat wählt die Mitglieder der Schlichtungsbehörde auf eine verfassungsmässige Amtsdauer. Es können auch Personen mit Schweizer Bürgerrecht gewählt werden, die im Kanton nicht stimmberechtigt sind.
-
-<sup>4</sup> Das zuständige Departement bestellt und führt das Sekretariat.
-
-### Art. 9 Schlichtungsstelle für Gleichstellungssachen <a id="art-9"></a>
-
-<sup>1</sup> Die kantonale Schlichtungsstelle für Gleichstellungssachen führt bei Streitigkeiten nach dem Bundesgesetz über die Gleichstellung von Mann und Frau das Schlichtungsverfahren nach den Artikeln 197 ff. ZPO durch.
-
-### Art. 10 Vermittleramt <a id="art-10"></a>
-
-<sup>1</sup> Das Vermittleramt führt alle Schlichtungsverfahren durch, welche dieses Gesetz nicht einer anderen Schlichtungsbehörde zuweist.
-
-<sup>2</sup> Innerhalb des Kantons Glarus bestimmt sich die örtliche Zuständigkeit der Vermittlerämter nach den Artikeln 9 ff. ZPO.
-
-### Art. 11 Rechtsberatungsstellen <a id="art-11"></a>
-
-<sup>1</sup> Das Sekretariat der kantonalen Schlichtungsbehörde für Mietverhältnisse und das Sekretariat der kantonalen Schlichtungsstelle für Gleichstellungssachen sind Rechtsberatungsstellen im Sinne von Artikel 201 Absatz 2 ZPO.
-
-<sup>2</sup> Das Sekretariat ist insbesondere bei der Einleitung des Verfahrens behilflich.
+### Art. 8–11 … <a id="art-8"></a>
 
 ## 4. Ergänzende Verfahrensbestimmungen
 
