@@ -4,7 +4,7 @@ nr: "VI C/1/2"
 title: "Verordnung zum Steuergesetz"
 short: "Steuerverordnung; StV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-C.1.2"
-version_date: "2016-01-01"
+version_date: "2018-07-01"
 type: "Dekret"
 adopted: "2001-02-28"
 in_force_since: "2001-01-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verordnung zum Steuergesetz
 
-Vom 28.02.2001 (Stand 01.01.2016)
+Vom 28.02.2001 (Stand 01.07.2018)
 
 Der Landrat,
 
@@ -237,7 +237,7 @@ beschliesst:
 
 #### Art. 32 Entschädigungen <a id="art-32"></a>
 
-<sup>1</sup> Die Entschädigung des Präsidenten oder der Präsidentin und der Mitglieder richtet sich nach Artikel 16 der Lohnverordnung[^art_32-1].
+<sup>1</sup> Die Entschädigung des Präsidenten oder der Präsidentin und der Mitglieder richtet sich nach Artikel 30 der Lohnverordnung[^art_32-1].
 
 <sup>2</sup> …
 
@@ -378,3 +378,4 @@ SBE VII/9 417
 | 30.09.2015 | 01.01.2016 | Art. 32 Abs. 1 | geändert | SBE 2015 42 |
 | 30.09.2015 | 01.01.2016 | Art. 32 Abs. 2 | aufgehoben | SBE 2015 42 |
 | 30.09.2015 | 01.01.2016 | Art. 32 Abs. 3 | geändert | SBE 2015 42 |
+| 28.06.2017 | 01.07.2018 | Art. 32 Abs. 1 | geändert | SBE 2018 14 |
