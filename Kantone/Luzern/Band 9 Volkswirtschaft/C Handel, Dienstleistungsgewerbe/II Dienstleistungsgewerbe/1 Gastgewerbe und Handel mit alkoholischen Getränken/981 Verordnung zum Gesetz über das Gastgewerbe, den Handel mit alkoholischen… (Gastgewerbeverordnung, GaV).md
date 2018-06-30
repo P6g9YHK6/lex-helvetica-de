@@ -4,7 +4,7 @@ nr: "981"
 title: "Verordnung zum Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht"
 short: "Gastgewerbeverordnung, GaV"
 link: "https://srl.lu.ch/app/de/texts_of_law/981"
-version_date: "2016-04-01"
+version_date: "2018-07-01"
 type: "Verordnung"
 adopted: "1998-01-30"
 in_force_since: "2004-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gastgewerbeverordnung, GaV)
 
-vom 30.01.1998 (Stand 01.04.2016)
+vom 30.01.1998 (Stand 01.07.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -59,7 +59,7 @@ beschliesst:
 <sup>2</sup> Mit der Anmeldung sind einzureichen:
 
 - a. ein kurzer Lebenslauf mit Angaben über Alter, Zivilstand, bisherige Ausbildung und Tätigkeit,
-- b. eine Bestätigung über die Handlungsfähigkeit.
+- b. …
 
 <sup>3</sup> Die Prüfungstermine sind im Luzerner Kantonsblatt zu veröffentlichen.
 
@@ -116,10 +116,10 @@ beschliesst:
 
 <sup>1</sup> Der Nachweis ausreichender Kenntnisse gilt als erbracht durch
 
-- a. Ausweise oder Zeugnisse anderer Kantone, wenn diese aufgrund einer Prüfung ausgestellt wurden und alle Bereiche des öffentlichen Rechts gemäss § 10 Absatz 1 des Gesetzes geprüft wurden,
+- a. Ausweise oder Zeugnisse anderer Kantone, wenn diese als gleichwertig anerkannt werden können,
 - b. vom Justiz- und Sicherheitsdepartement[^art_9-1] anerkannte Ausweise oder Zeugnisse gastgewerblicher Fachschulen.
 
-<sup>2</sup> In nicht geprüften Bereichen des öffentlichen Rechts gemäss § 10 Absatz 1 des Gesetzes ist für die Anerkennung der Ausweise oder Zeugnisse eine Ergänzungsprüfung zu bestehen.
+<sup>2</sup> Ist die Gleichwertigkeit nicht oder nur teilweise gegeben, ist in nicht geprüften Bereichen des öffentlichen Rechts gemäss § 10 Absatz 1 des Gesetzes für die Anerkennung der Ausweise oder Zeugnisse eine Ergänzungsprüfung zu bestehen.
 
 [^art_9-1]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurden die Bezeichnungen «Volkswirtschaftsdepartement» bzw. «Wirtschaftsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
 
@@ -135,11 +135,13 @@ beschliesst:
 
 ### § 11 Raummasse <a id="art-11"></a>
 
-<sup>1</sup> Wirtschaftsräume und Küchenräume müssen eine durchschnittliche Mindesthöhe von 2,40 m im Licht aufweisen.
+<sup>1</sup> In Bezug auf die Raummasse gelten die Vorgaben gemäss § 154 des Planungs- und Baugesetzes vom 7. März 1989[^art_11-1].
 
 <sup>2</sup> Für Toilettenanlagen können Ausnahmen bewilligt werden.
 
 <sup>3</sup> Bei unterschiedlichen Raumhöhen (insbesondere auf Gängen und Treppen) darf die Sicherheit der Gäste nicht beeinträchtigt werden.
+
+[^art_11-1]: SRL Nr. [735](https://srl.lu.ch/data/735/de)
 
 ### § 12 Raumgestaltung <a id="art-12"></a>
 
@@ -161,7 +163,9 @@ beschliesst:
 
 ### § 15 Toilettenanlagen <a id="art-15"></a>
 
-<sup>1</sup> Gastgewerbliche Betriebe gemäss § 6 Absatz 1a–c und Einzelanlässe gemäss § 6 Absatz 1e des Gesetzes müssen in genügender Anzahl über getrennte Toilettenanlagen für Damen und Herren mit Handwascheinrichtungen im Vorraum verfügen. Die Toilettenanlagen müssen ungehindert zugänglich sein. Die Betriebe gemäss § 6 Absatz 1a–c des Gesetzes müssen mindestens über ein rollstuhlgängiges Klosett verfügen.
+<sup>1</sup> Gastgewerbliche Betriebe gemäss § 6 Absatz 1a–c und Einzelanlässe gemäss § 6 Absatz 1e des Gesetzes müssen in genügender Anzahl über Toilettenanlagen mit Handwascheinrichtungen im Vorraum verfügen. Die Toilettenanlagen müssen ungehindert zugänglich sein. Die Betriebe gemäss § 6 Absatz 1a–c des Gesetzes müssen mindestens über ein rollstuhlgängiges Klosett verfügen.
+
+<sup>1<sup>bis</sup></sup> Bei Toilettenanlagen, die von beiden Geschlechtern benutzt werden, dürfen die Urinoirs nicht einsehbar sein.
 
 <sup>2</sup> Bei der Zahl der Klosetts und Urinoirs sind die Art, die Grösse und die Anzahl Konsumationsplätze des Betriebs zu berücksichtigen.
 
@@ -245,7 +249,7 @@ beschliesst:
 
 <sup>1</sup> Dem Gesuch für die Führung eines gastgewerblichen Betriebs oder eines Getränkehandelbetriebs sind beizulegen:
 
-- a. Handlungsfähigkeitszeugnis,
+- a. …
 - b. Strafregisterauszug,
 - c. soweit notwendig der Nachweis der gastgewerblichen Kenntnisse gemäss § 11 Absatz 1 des Gesetzes,
 - d. bei Gerantenverhältnissen die schriftliche Bestätigung, dass der Betrieb vom Gesuchsteller oder der Gesuchstellerin persönlich geführt wird.
@@ -312,3 +316,10 @@ K 1998 348 | G 1998 45
 | 16.02.2016 | 01.04.2016 | Titel 1 | geändert | G 2016 7 |
 | 16.02.2016 | 01.04.2016 | § 1 | Titel geändert | G 2016 7 |
 | 16.02.2016 | 01.04.2016 | § 1a | eingefügt | G 2016 7 |
+| 15.06.2018 | 01.07.2018 | § 3 Abs. 2, b. | aufgehoben | G 2018-039 |
+| 15.06.2018 | 01.07.2018 | § 9 Abs. 1, a. | geändert | G 2018-039 |
+| 15.06.2018 | 01.07.2018 | § 9 Abs. 2 | geändert | G 2018-039 |
+| 15.06.2018 | 01.07.2018 | § 11 Abs. 1 | geändert | G 2018-039 |
+| 15.06.2018 | 01.07.2018 | § 15 Abs. 1 | geändert | G 2018-039 |
+| 15.06.2018 | 01.07.2018 | § 15 Abs. 1<sup>bis</sup> | eingefügt | G 2018-039 |
+| 15.06.2018 | 01.07.2018 | § 26 Abs. 1, a. | aufgehoben | G 2018-039 |
