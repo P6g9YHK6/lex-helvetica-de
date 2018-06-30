@@ -4,7 +4,7 @@ nr: "III A/3"
 title: "Reglement über die Gerichtsverwaltung des Kantons Glarus"
 short: "Gerichtsverwaltungsreglement"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-A.3"
-version_date: "2005-06-01"
+version_date: "2018-07-01"
 type: "Reglement"
 adopted: "2005-04-27"
 in_force_since: "1968-03-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gerichtsverwaltungsreglement)
 
-Vom 27.04.2005 (Stand 01.06.2005)
+Vom 27.04.2005 (Stand 01.07.2018)
 
 Die Verwaltungskommission der Gerichte des Kantons Glarus,
 
@@ -27,11 +27,11 @@ erlässt nachstehendes Reglement:
 
 ## Art. 1 Unterstellung <a id="art-1"></a>
 
-<sup>1</sup> Die Gerichtskanzlei untersteht in administrativer und personeller Hinsicht der Verwaltungskommission der Gerichte. In fachlicher Hinsicht erteilen das jeweilige Gerichtspräsidium sowie die Gerichtsschreiberinnen und Gerichtsschreiber unmittelbar Weisungen.
+<sup>1</sup> Die Gerichtskanzlei untersteht in administrativer und personeller Hinsicht der Verwaltungskommission der Gerichte. In fachlicher Hinsicht erteilen das jeweilige Gerichtspräsidium, das Präsidium der Schlichtungsbehörde sowie die Gerichtsschreiberinnen und Gerichtsschreiber unmittelbar Weisungen.
 
 ## Art. 2 Zuteilung des Personals <a id="art-2"></a>
 
-<sup>1</sup> Die Verwaltungskommission der Gerichte teilt die Gerichtsschreiberinnen und Gerichtsschreiber dem Obergericht, dem Verwaltungsgericht und dem Kantonsgericht zu. Bei unterschiedlichem Arbeitsanfall kann eine wechselnde oder gerichtsüberschreitende Zuteilung erfolgen. Dem Kanzleipersonal wird ein Arbeitsbereich zugeteilt. Die Praktikantinnen und Praktikanten werden für eine bestimmte Zeit einem Gerichtspräsidium zugeteilt.
+<sup>1</sup> Die Verwaltungskommission der Gerichte teilt die Gerichtsschreiberinnen und Gerichtsschreiber dem Obergericht, dem Verwaltungsgericht und dem Kantonsgericht zu. Bei unterschiedlichem Arbeitsanfall kann eine wechselnde oder gerichtsüberschreitende Zuteilung erfolgen. Dem Kanzleipersonal wird ein Arbeitsbereich zugeteilt.
 
 ## Art. 3 Stellvertretung <a id="art-3"></a>
 
@@ -41,9 +41,7 @@ erlässt nachstehendes Reglement:
 
 <sup>1</sup> Wechselproteste nehmen die Gerichtsschreiberinnen und Gerichtsschreiber auf.
 
-## Art. 5 Beurkundung <a id="art-5"></a>
-
-<sup>1</sup> Als Urkundspersonen im Rahmen der Beurkundungsbefugnisse der Gerichtskanzlei amten die im Kanton Glarus wohnhaften Gerichtsschreiberinnen und Gerichtsschreiber.
+## Art. 5 … <a id="art-5"></a>
 
 ## Art. 6 Beglaubigung <a id="art-6"></a>
 
@@ -51,13 +49,13 @@ erlässt nachstehendes Reglement:
 
 ## Art. 7 Rechnungswesen <a id="art-7"></a>
 
-<sup>1</sup> Die für die Gerichtskasse zuständige Person betreut das Rechnungswesen der Gerichte und des Verhöramtes.
+<sup>1</sup> Die für die Gerichtskasse zuständige Person betreut das Rechnungswesen der Gerichte, der Schlichtungsbehörde sowie der Staats- und Jugendanwaltschaft.
 
-<sup>2</sup> Die von der Verwaltungskommission der Gerichte bezeichneten Personen sind befugt, Ratenzahlungen und Zahlungsaufschub bis zu einem Jahr zu bewilligen. Die Präsidien der einzelnen Gerichte oder der zuständige Verhörrichter genehmigen die Abschreibung von Guthaben.
+<sup>2</sup> Die von der Verwaltungskommission der Gerichte bezeichneten Personen sind befugt, Ratenzahlungen und Zahlungsaufschub bis zu einem Jahr zu bewilligen. Die Präsidien der einzelnen Gerichte, das Präsidium der Schlichtungsbehörde oder die Staats- und Jugendanwaltschaft genehmigen die Abschreibung von Guthaben.
 
 ## Art. 8 Hinterlegte oder beschlagnahmte Gegenstände und Werte <a id="art-8"></a>
 
-<sup>1</sup> Bei der Gerichtskasse hinterlegte oder beschlagnahmte Gegenstände und Werte dürfen nur gestützt auf einen rechtskräftigen Entscheid oder mit dem Visum des zuständigen Präsidiums bzw. des Verhörrichters herausgegeben werden.
+<sup>1</sup> Bei der Gerichtskasse hinterlegte oder beschlagnahmte Gegenstände und Werte dürfen nur gestützt auf einen rechtskräftigen Entscheid oder mit dem Visum der Staats- und Jugendanwaltschaft beziehungsweise des zuständigen Präsidiums herausgegeben werden.
 
 ## Art. 9 Spruchbücher <a id="art-9"></a>
 
@@ -65,7 +63,7 @@ erlässt nachstehendes Reglement:
 
 ## Art. 10 Archivierung und Akteneinsicht <a id="art-10"></a>
 
-<sup>1</sup> Die Gerichtsakten werden geordnet archiviert. Über Gesuche um Einsicht in archivierte Akten entscheidet das Präsidium des zuständigen Gerichts.
+<sup>1</sup> Die Akten werden geordnet archiviert. Über Gesuche um Einsicht in archivierte Akten entscheidet das Präsidium des zuständigen Gerichts oder der Schlichtungsbehörde.
 
 ## Art. 11 Unterschriftsberechtigung <a id="art-11"></a>
 
