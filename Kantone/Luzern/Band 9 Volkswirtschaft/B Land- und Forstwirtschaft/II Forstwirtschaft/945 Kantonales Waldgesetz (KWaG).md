@@ -4,7 +4,7 @@ nr: "945"
 title: "Kantonales Waldgesetz"
 short: "KWaG"
 link: "https://srl.lu.ch/app/de/texts_of_law/945"
-version_date: "2014-03-01"
+version_date: "2018-07-01"
 type: "Gesetz"
 adopted: "1999-02-01"
 in_force_since: "2004-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (KWaG)
 
-vom 01.02.1999 (Stand 01.03.2014)
+vom 01.02.1999 (Stand 01.07.2018)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -37,7 +37,7 @@ beschliesst:
 <sup>2</sup> Es hat den Zweck
 
 - a. den Wald in seiner Fläche und in seiner räumlichen Verteilung zu erhalten,
-- b. den Wald als naturnahe Lebensgemeinschaft zu schützen,
+- b. den Wald als naturnahe, vernetzte Lebensgemeinschaft zu schützen,
 - c. dafür zu sorgen, dass der Wald seine Funktionen, namentlich die Schutz-, die Wohlfahrts- und die Nutzfunktion (Waldfunktionen), erfüllen kann,
 - d. die Waldwirtschaft, insbesondere die Nutzung des Waldes als nachwachsenden Rohstoff- und Energielieferanten sowie die Verwendung von einheimischem Holz, zu fördern und zu erhalten.
 
@@ -73,15 +73,11 @@ beschliesst:
 
 <sup>2</sup> Die öffentliche Bekanntmachung und Auflage des Rodungsgesuchs richtet sich nach den Verfahrensvorschriften des Projekts, für welches die Rodung anbegehrt wird. Gleiches gilt für Einsprachen gegen das Rodungsvorhaben.
 
-#### § 4 Ersatzabgaben <a id="art-4"></a>
-
-<sup>1</sup> Die zuständige Dienststelle erhebt Ersatzabgaben gemäss Artikel 8 des Waldgesetzes.
-
-<sup>2</sup> Diese sind dem kantonalen Fonds für Walderhaltung zuzuweisen.
+#### § 4 … <a id="art-4"></a>
 
 #### § 5 Ausgleichsbeitrag <a id="art-5"></a>
 
-<sup>1</sup> Der Ausgleichsbeitrag, den die Empfängerin oder der Empfänger der Rodungsbewilligung nach Artikel 9 des Waldgesetzes zu leisten hat, entspricht der Hälfte des durch die neue Nutzung entstandenen Mehrwertes. Massgeblich für die Ermittlung des Mehrwertes ist die Differenz zwischen dem Verkehrswert des Waldbodens (Rodungsfläche) und dem Wert der mit der Rodung ermöglichten neuen Bodennutzung, abzüglich Rodungsersatzkosten und allfällige Ersatzabgabe gemäss § 4.
+<sup>1</sup> Der Ausgleichsbeitrag, den der Empfänger oder die Empfängerin der Rodungsbewilligung nach Artikel 9 des Waldgesetzes zu leisten hat, entspricht der Hälfte des durch die neue Nutzung entstandenen Mehrwertes. Massgeblich für die Ermittlung des Mehrwertes ist die Differenz zwischen dem Verkehrswert des Waldbodens (Rodungsfläche) und dem Wert der mit der Rodung ermöglichten neuen Bodennutzung, abzüglich Rodungsersatzkosten.
 
 <sup>2</sup> Die zuständige Dienststelle setzt den Ausgleichsbeitrag fest.
 
@@ -91,7 +87,10 @@ beschliesst:
 
 <sup>1</sup> Soweit das Begehren um Waldfeststellung nicht im Zusammenhang mit einem Rodungsgesuch steht, entscheidet darüber die zuständige Dienststelle.
 
-<sup>2</sup> Beim Erlass und bei der Revision von Nutzungsplänen nach dem Bundesgesetz über die Raumplanung vom 22. Juni 1979[^art_6-1] hat die Gemeinde bei der zuständigen Dienststelle Waldfeststellungen in jenen Bereichen zu beantragen, in denen Bauzonen an den Wald grenzen oder in Zukunft grenzen sollen.
+<sup>2</sup> Beim Erlass und bei der Revision von Nutzungsplänen nach dem Bundesgesetz über die Raumplanung vom 22. Juni 1979[^art_6-1] hat die Gemeinde bei der zuständigen Dienststelle Waldfeststellungen zu beantragen
+
+- a. in Gebieten, in denen Bauzonen an den Wald grenzen oder in Zukunft grenzen sollen,
+- b. in Gebieten ausserhalb der Bauzonen, in denen gemäss kantonalem Richtplan eine Zunahme des Waldes verhindert werden soll.
 
 [^art_6-1]: SR [700](https://db.clex.ch/link/Bund/700/de)
 
@@ -192,6 +191,16 @@ beschliesst:
 
 <sup>3</sup> Bei der Erarbeitung neuer Instruktionen und Ausführungsbestimmungen zur Waldbewirtschaftung durch die zuständige Dienststelle ist die Mitwirkung der Waldeigentümerinnen und -eigentümer sichergestellt.
 
+#### § 18a Bearbeiten von Sach- und Personendaten <a id="art-18a"></a>
+
+<sup>1</sup> Die zuständige Dienststelle kann für die Planung der Waldbewirtschaftung und für die Pflege und Nutzung des Waldes Sach- und Personendaten bearbeiten. Sie betreibt dafür eine zentrale Datenbank.
+
+<sup>2</sup> Die zuständige Dienststelle kann Sach- und Personendaten, die das Gebiet der Organisationen betreffen, denen gemäss § 40 Aufgaben übertragen worden sind, diesen zur Erfüllung ihrer Aufgaben bekannt geben oder mittels eines Abrufverfahrens zugänglich machen.
+
+<sup>3</sup> Sie kann zur Sicherung und Förderung der Selbsthilfemassnahmen der Wald- und Holzwirtschaft Angaben zur Holznutzung von Waldeigentümerinnen und -eigentümern, die nicht Mitglied einer Organisation sind, der entsprechenden privaten Institution der Wald- und Holzwirtschaft bekannt geben.
+
+<sup>4</sup> Der Regierungsrat regelt das Nähere, insbesondere zu den Daten, die bekannt gegeben oder zugänglich gemacht werden dürfen, in der Verordnung.
+
 #### § 19 Waldentwicklungspläne <a id="art-19"></a>
 
 <sup>1</sup> Die zuständige Dienststelle erarbeitet für den Wald des gesamten Kantonsgebiets Waldentwicklungspläne (WEP) unter Berücksichtigung der Vorgaben des kantonalen Richtplans. Der Regierungsrat erlässt die WEP. Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen.
@@ -243,13 +252,11 @@ beschliesst:
 
 #### § 24 Veräusserung und Teilung von Wald im Eigentum des Staates und der Gemeinden <a id="art-24"></a>
 
-<sup>1</sup> Die Veräusserung und die Teilung von Wald im Eigentum der Gemeinden bedarf der Bewilligung durch den Regierungsrat. Diese darf nur erteilt werden, wenn die Veräusserung oder Teilung zu einer Stärkung von Waldfunktionen führt.
+<sup>1</sup> Die Veräusserung und die Teilung von Wald im Eigentum der Gemeinden bedarf der Bewilligung durch den Regierungsrat. Diese darf nur erteilt werden, wenn die Veräusserung oder Teilung zu einer Stärkung von Waldfunktionen führt oder dadurch ein Werk verwirklicht werden kann, an dem das öffentliche Interesse grösser ist als die forstlichen Interessen.
 
 <sup>2</sup> Wald im Eigentum des Staates mit überwiegender Schutzfunktion darf grundsätzlich weder veräussert noch geteilt werden. Der Regierungsrat kann Ausnahmen zum Zwecke der Arrondierung bewilligen.
 
-<sup>3</sup> Die Veräusserung oder die Teilung der übrigen Wälder im Eigentum des Staates bedarf der Genehmigung des Kantonsrates[^art_24-1], wenn die Waldfläche 50 ha übersteigt. Bei einer Waldfläche unter 50 ha ist der Regierungsrat zuständig. Die Bewilligung darf nur erteilt werden, wenn die Veräusserung oder Teilung zu einer Stärkung von Waldfunktionen führt.
-
-[^art_24-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
+<sup>3</sup> Die Veräusserung oder die Teilung der übrigen Wälder im Eigentum des Staates bedarf der Genehmigung des Kantonsrates, wenn die Waldfläche 50 ha übersteigt. Bei einer Waldfläche unter 50 ha ist der Regierungsrat zuständig. Die Bewilligung darf nur erteilt werden, wenn die Veräusserung oder Teilung zu einer Stärkung von Waldfunktionen führt oder dadurch ein Werk verwirklicht werden kann, an dem das öffentliche Interesse grösser ist als die forstlichen Interessen.
 
 ### 4.2 Verhütung und Behebung von Waldschäden
 
@@ -257,7 +264,7 @@ beschliesst:
 
 <sup>1</sup> Die zuständige Dienststelle überwacht ergänzend zu den Waldeigentümerinnen und -eigentümern den Gesundheitszustand des Waldes, insbesondere die Ausbreitung von Schädlingen und Krankheiten.
 
-<sup>2</sup> Sie ordnet Massnahmen gemäss den Artikeln 28 (Verhütung von Waldschäden) und 29 (Behebung von Waldschäden) der Waldverordnung an.
+<sup>2</sup> Sie ordnet Massnahmen gemäss Artikel 27 Absatz 1 des Waldgesetzes an.
 
 #### § 26 Wildschäden <a id="art-26"></a>
 
@@ -275,7 +282,7 @@ beschliesst:
 
 <sup>1</sup> Die zuständige Dienststelle sorgt unter Mitwirkung von Berufsverbänden und forstlichen Organisationen für die Kurse im Lehrlingswesen sowie für die Weiter- und Fortbildung des gesamten Forstpersonals. Sie kann Kurse obligatorisch erklären.
 
-<sup>2</sup> Die Inhaberinnen und Inhaber von Forstbetrieben und -unternehmungen dürfen nur Personen für Holzernte- und Motorsägearbeiten einsetzen, welche über eine Mindestausbildung nach den Richtlinien der Eidgenössischen forstlichen Ausbildungskommission verfügen.
+<sup>2</sup> Zur Gewährleistung der Arbeitssicherheit gilt Artikel 21a des Waldgesetzes.
 
 <sup>3</sup> Der Kanton kann sich an den Kosten von forstlichen Fach- und Spezialkursen beteiligen.
 
@@ -310,13 +317,13 @@ beschliesst:
 <sup>1</sup> Der Kanton fördert im Rahmen der verfügbaren Kredite vorab
 
 - a. Massnahmen, die Menschen und erhebliche Sachwerte vor Naturereignissen schützen,
-- b. Massnahmen, die zur Erfüllung der Schutzfunktion des Waldes notwendig sind,
+- b. Massnahmen, die zur Erhaltung des Waldes und zur Erfüllung seiner Funktionen gemäss § 1 Absatz 2c notwendig sind,
 - c. Massnahmen, die zur Erhaltung und Verbesserung der biologischen Vielfalt im Wald beitragen,
 - d. Massnahmen, welche die Wirtschaftlichkeit der Waldbewirtschaftung verbessern,
 - e. die forstliche Aus- und Weiterbildung,
 - f. die Öffentlichkeitsarbeit.
 
-<sup>2</sup> Die Massnahmen müssen wirtschaftlich, fachkundig und nach den Grundsätzen des naturnahen Waldbaus ausgeführt werden.
+<sup>2</sup> Die Massnahmen müssen wirtschaftlich, fachkundig und nach den Grundsätzen des naturnahen Waldbaus ausgeführt werden. Es können auch Massnahmen ausserhalb des Waldes angeordnet werden.
 
 <sup>3</sup> Der Kanton kann seine finanziellen Leistungen davon abhängig machen, dass
 
@@ -330,6 +337,8 @@ beschliesst:
 #### § 32 Beiträge <a id="art-32"></a>
 
 <sup>1</sup> An die Kosten der Massnahmen gemäss § 31 Absatz 1 kann der Kanton Beiträge von 10 bis 50 Prozent leisten. In Härtefällen können diese Beiträge um bis zu 10 Prozent erhöht werden.
+
+<sup>1<sup>bis</sup></sup> Die Beiträge können auch auf der Grundlage von Zielvereinbarungen ausbezahlt werden.
 
 <sup>2</sup> Der Kanton trägt die nach Abzug allfälliger Beiträge Dritter verbleibenden Restkosten für Massnahmen in Wäldern mit besonderer Schutzfunktion. Vorbehalten bleibt § 31 Absatz 3.
 
@@ -353,7 +362,7 @@ beschliesst:
 
 #### § 35 <a id="art-35"></a>
 
-<sup>1</sup> Die zuständige Dienststelle führt den kantonalen Fonds für Walderhaltung gemäss den §§ 4 und 5.
+<sup>1</sup> Die zuständige Dienststelle führt den kantonalen Fonds für Walderhaltung gemäss § 5.
 
 <sup>2</sup> Der Regierungsrat erlässt Vorschriften über die Verwendung der Mittel.
 
@@ -388,8 +397,16 @@ beschliesst:
 
 - a. die zu erfüllenden Aufgaben,
 - b. Qualität und Ausmass der Aufgabenerfüllung,
-- c. die Abgeltung unter dem Vorbehalt der Genehmigung des jeweiligen Voranschlagskredites durch den Kantonsrat,
-- d. die Berichterstattung.
+- c. die Abgeltung,
+- d. die Berichterstattung mit dem Nachweis, dass die Aufgaben nach wirtschaftlichen, ökologischen und nachhaltigen Grundsätzen gemäss § 1 Absatz 2 erfüllt wurden.
+
+<sup>3</sup> Sie kann ihnen auf Gesuch hin die Beratung der nicht organisierten Waldeigentümerinnen und -eigentümer in ihrem Gebiet übertragen.
+
+<sup>4</sup> Sie kann sie ermächtigen, im Einvernehmen mit den Waldeigentümerinnen und -eigentümern deren Vertretung bei Holznutzungs- und Förderprojektbewilligungsverfahren zu übernehmen.
+
+### § 40a Gebiete der Organisationen <a id="art-40a"></a>
+
+<sup>1</sup> Können sich Organisationen, denen nach § 40 Aufgaben übertragen worden sind, nicht über die Abgrenzung ihrer Gebiete einigen, legt die zuständige Dienststelle unter Anhörung der Beteiligten die Gebiete fest.
 
 ### § 41 … <a id="art-41"></a>
 
@@ -447,6 +464,10 @@ beschliesst:
 <sup>1</sup> Wer einer eidgenössischen oder kantonalen Vorschrift über den Wald oder einer gestützt darauf erlassenen Verfügung zuwiderhandelt oder eine Bedingung oder Auflage nicht erfüllt, hat auf seine Kosten den rechtswidrigen Zustand zu beseitigen.
 
 <sup>2</sup> Die zuständige Dienststelle hat nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege für die Wiederherstellung des rechtmässigen Zustands zu sorgen.
+
+### § 45a Kostentragung durch Verursacherinnen und Verursacher <a id="art-45a"></a>
+
+<sup>1</sup> Die Kosten von Massnahmen, welche die zuständige Dienststelle zur Abwehr einer unmittelbar drohenden Gefährdung oder Beeinträchtigung des Waldes sowie zu deren Feststellung und Behebung trifft oder anordnet, werden dem schuldhaften Verursacher oder der schuldhaften Verursacherin überbunden.
 
 ## 9 Schlussbestimmungen
 
