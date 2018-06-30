@@ -15,5 +15,5 @@
 | [542.220](542.220%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20betreffend%20die%20gemeinsame%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen |  | 2006-12-01 | 2006-12-01 |
 | [542.220.1](542.220.1%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Geldspielen%20%28IKV%202020%29.md) | Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen | IKV 2020 | 2006-12-01 | 2006-12-01 |
 | [543.110](543.110%20Gesetz%20%C3%BCber%20die%20Errichtung%20und%20den%20Betrieb%20%C3%B6ffentlicher%20Zeltpl%C3%A4tze.md) | Gesetz über die Errichtung und den Betrieb öffentlicher Zeltplätze |  | 1974-03-01 | 2014-01-01 |
-| [545.110](545.110%20Ruhetagsgesetz.md) | Ruhetagsgesetz |  | 2002-01-01 | 2017-04-01 |
+| [545.110](545.110%20Ruhetagsgesetz.md) | Ruhetagsgesetz |  | 2002-01-01 | 2018-07-01 |
 | [546.100](546.100%20Gesetz%20%C3%BCber%20das%20Halten%20von%20Hunden%20%28HuG%29.md) | Gesetz über das Halten von Hunden | HuG | 1984-01-01 | 2014-01-01 |

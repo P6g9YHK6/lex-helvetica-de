@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [172.200](172.200%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2006-03-01 | 2017-01-01 |
+| [172.200](172.200%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2006-03-01 | 2018-07-01 |
 | [172.211](172.211%20Vollzugsverordnung%20zum%20Steuergesetz%20%28VVStG%29.md) | Vollzugsverordnung zum Steuergesetz | VVStG | 2005-01-01 | 2018-01-01 |
 | [172.212](172.212%20Steuerbezugsverordnung%20%28BezV%29.md) | Steuerbezugsverordnung | BezV | 2005-01-01 | 2017-01-01 |
 | [172.213](172.213%20Grundst%C3%BCckgewinnsteuerverordnung%20%28GGStV%29.md) | Grundstückgewinnsteuerverordnung | GGStV | 2001-01-01 | 2018-01-01 |
