@@ -8,10 +8,10 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [611.01](611.01%20Gesetz%20%C3%BCber%20die%20Raumplanung%20und%20das%20%C3%B6ffentliche%20Baurecht%20%28Baugesetz%2C%20BauG%29.md) | Gesetz über die Raumplanung und das öffentliche Baurecht | Baugesetz, BauG | 2015-01-01 | 2018-04-01 |
+| [611.01](611.01%20Gesetz%20%C3%BCber%20die%20Raumplanung%20und%20das%20%C3%B6ffentliche%20Baurecht%20%28Baugesetz%2C%20BauG%29.md) | Gesetz über die Raumplanung und das öffentliche Baurecht | Baugesetz, BauG | 2015-01-01 | 2018-07-01 |
 | [611.011](611.011%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Raumplanung%20und%20das%20%C3%B6ffentliche%20Baurecht%20%28Bauverordnung%29.md) | Vollziehungsverordnung zum Gesetz über die Raumplanung und das öffentliche Baurecht | Bauverordnung | 2015-01-01 | 2015-01-01 |
 | [611.1](611.1%20Gesetz%20%C3%BCber%20die%20Raumplanung%20und%20das%20%C3%B6ffentliche%20Baurecht%20%28Planungs-%20und%20Baugesetz%2C%20PBG%29.md) | Gesetz über die Raumplanung und das öffentliche Baurecht | Planungs- und Baugesetz, PBG | 2004-07-01 | 2018-06-01 |
-| [611.11](611.11%20Verordnung%20zum%20Planungs-%20und%20Baugesetz%20%28Planungs-%20und%20Bauverordnung%2C%20PBV%29.md) | Verordnung zum Planungs- und Baugesetz | Planungs- und Bauverordnung, PBV | 2002-01-01 | 2018-04-01 |
+| [611.11](611.11%20Verordnung%20zum%20Planungs-%20und%20Baugesetz%20%28Planungs-%20und%20Bauverordnung%2C%20PBV%29.md) | Verordnung zum Planungs- und Baugesetz | Planungs- und Bauverordnung, PBV | 2002-01-01 | 2018-07-01 |
 | [611.111](611.111%20Regierungsratsbeschluss%20%C3%BCber%20das%20Inkrafttreten%20der%20Planungs-%20und%20Baugesetzgebung.md) | Regierungsratsbeschluss über das Inkrafttreten der Planungs- und Baugesetzgebung |  | 2015-01-01 | 2018-04-01 |
 | [611.12](611.12%20Verordnung%20%C3%BCber%20Aussen-%20und%20Strassenreklamen%20%28Reklamenverordnung%2C%20ReklV%29.md) | Verordnung über Aussen- und Strassenreklamen | Reklamenverordnung, ReklV | 2006-01-01 | 2016-01-01 |
 | [611.19](611.19%20Richtplan%20des%20Kantons%20Nidwalden.md) | Richtplan des Kantons Nidwalden |  | 2002-04-17 | 2009-04-01 |
