@@ -4,7 +4,7 @@ nr: "II E/2"
 title: "Gemeindegesetz"
 short: "GG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-E.2"
-version_date: "2018-01-01"
+version_date: "2018-07-01"
 type: "Gesetz"
 adopted: "2025-05-04"
 in_force_since: "2002-08-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Gemeindegesetz
 
-Vom 03.05.1992 (Stand 01.01.2018)
+Vom 03.05.1992 (Stand 01.07.2018)
 
 Die Landsgemeinde,
 
@@ -206,7 +206,7 @@ beschliesst:
 - c. die Mitglieder des kommunalen Wahlbüros (Art. 56);
 - d. die Vorsitzenden und die weiteren Mitglieder von Kommissionen, die nach der Gemeindeordnung durch die Stimmberechtigten zu bestellen sind;
 - e. nach Massgabe der Gemeindeordnung die Delegierten der Gemeinde in den Zweckverbänden, oder die Vertreter der Gemeinde in der Vorsteherschaft und in der Geschäftsprüfungskommission oder dem Rechnungsprüfungsorgan eines Zweckverbandes, soweit dieser keine Delegiertenversammlung vorsieht (Art. 125 und 126);
-- f. den Vermittler oder die Vermittlerin und die Stellvertretung;
+- f. …
 - g. in den Kirchgemeinden, die Vorsteherschaft, den Pfarrer oder die Pfarrerin sowie weitere kirchliche Bedienstete, soweit die kirchlichen Vorschriften dies vorsehen.
 
 #### Art. 31 … <a id="art-31"></a>
