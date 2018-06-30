@@ -4,7 +4,7 @@ nr: "III B/1/1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus"
 short: "Einführungsgesetz zum Zivilgesetzbuch; EG ZGB"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.1.1"
-version_date: "2014-09-01"
+version_date: "2018-07-01"
 type: "Gesetz"
 adopted: "1911-05-07"
 in_force_since: "2002-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Einführungsgesetz zum Zivilgesetzbuch; EG ZGB)
 
-Vom 07.05.1911 (Stand 01.09.2014)
+Vom 07.05.1911 (Stand 01.07.2018)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1911)
 
@@ -243,7 +243,7 @@ Vom 07.05.1911 (Stand 01.09.2014)
 
 <sup>1</sup> Beschlüsse einer Korporation, welche über den Bereich ihres Zweckes hinausgehen oder in statutenwidriger Form geschehen oder in wohlerworbene Rechte einzelner Mitglieder eingreifen, können von der Minderheit bestritten werden.
 
-<sup>2</sup> Eine derartige Bestreitung ist innerhalb Monatsfrist bei dem zuständigen Vermittleramte oder, falls dafür in den Statuten ein Schiedsgericht vorgesehen ist, durch Einreichung des Rechtsbegehrens beim Schiedsgericht bzw. durch Zustellung des Rechtsbegehrens an die Gegenpartei mit der Aufforderung zum Abschluss des Schiedsvertrages, gemäss den Bestimmungen der Zivilprozessordnung, anhängig zu machen.[^art_38-1]
+<sup>2</sup> Eine derartige Bestreitung ist innerhalb Monatsfrist bei der Kantonalen Schlichtungsbehörde oder, falls dafür in den Statuten ein Schiedsgericht vorgesehen ist, durch Einreichung des Rechtsbegehrens beim Schiedsgericht beziehungsweise durch Zustellung des Rechtsbegehrens an die Gegenpartei mit der Aufforderung zum Abschluss des Schiedsvertrages, gemäss den Bestimmungen der Zivilprozessordnung, anhängig zu machen.[^art_38-1]
 
 [^art_38-1]: Bereinigt durch LBK
 
@@ -1377,7 +1377,7 @@ Vom 07.05.1911 (Stand 01.09.2014)
 <sup>1</sup> Ein gesetzliches Grundpfandrecht besteht ohne Eintragung in das Grundbuch (vgl. Art. 836 ZGB):
 
 - 1. zugunsten der kantonalen Gebäude- und Kulturschadenversicherung für die von den Eigentümern geschuldeten zwei letzten zur Zeit der Konkurseröffnung oder des Pfandverwertungsbegehrens verfallenen Prämien und für die Prämie des laufenden Jahres;
-- 2. zugunsten des Kantons und der Gemeinden auf den im Kanton Glarus liegenden Grundstücken für die Staats-, die Grundstückgewinn-, die Erbschafts- und Schenkungssteuer, die kantonale Bausteuer und die Gemeindesteuern sowie für die Kosten der ersatzweisen Wiederherstellung des gesetzmässigen Zustandes nach dem Raumentwicklungs- und Baugesetz;
+- 2. zugunsten des Kantons und der Gemeinden auf den im Kanton Glarus liegenden Grundstücken für die Staats-, die Grundstückgewinn-, die Erbschafts- und Schenkungssteuer, die kantonale Bausteuer und die Gemeindesteuern, für die Kosten der ersatzweisen Wiederherstellung des gesetzmässigen Zustandes sowie für die Mehrwertabgabe nach dem Raumentwicklungs- und Baugesetz;
 - 3. zugunsten des Kantons für die Rückerstattung von Kantonsbeiträgen an bauliche Massnahmen gemäss Artikel 39 des Sozialhilfegesetzes wegen Zweckentfremdung.
 
 <sup>2</sup> Nicht im Grundbuch eingetragene, gesetzliche Grundpfandrechte von über 1000 Franken, die nicht binnen vier Monaten nach der Fälligkeit der zugrunde liegenden Forderung, spätestens jedoch binnen zweier Jahre seit der Entstehung der Forderung in das Grundbuch eingetragen werden, können nach Ablauf der Eintragungsfrist Dritten, die sich in gutem Glauben auf das Grundbuch verlassen, nicht mehr entgegengehalten werden.
