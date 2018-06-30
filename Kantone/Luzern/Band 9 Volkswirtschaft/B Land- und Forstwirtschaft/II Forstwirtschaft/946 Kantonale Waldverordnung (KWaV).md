@@ -4,7 +4,7 @@ nr: "946"
 title: "Kantonale Waldverordnung"
 short: "KWaV"
 link: "https://srl.lu.ch/app/de/texts_of_law/946"
-version_date: "2014-03-01"
+version_date: "2018-07-01"
 type: "Verordnung"
 adopted: "1999-08-24"
 in_force_since: "2004-04-01"
@@ -15,11 +15,11 @@ source_format: "lexwork"
 
 (KWaV)
 
-vom 24.08.1999 (Stand 01.03.2014)
+vom 24.08.1999 (Stand 01.07.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 2a, 8 Absatz 3, 9 Absatz 1, 10, 12 Absatz 3, 17 Absatz 3, 23 Absatz 3, 26 Absatz 3, 28 Absatz 1, 33 Absatz 2, 35 Absatz 2 und 38 Absatz 2 des Kantonalen Waldgesetzes vom 1. Februar 1999[^preamble-1],
+gestützt auf die §§ 2a, 8 Absatz 3, 9 Absatz 1, 10, 12 Absatz 3, 17 Absatz 3, 18a Absatz 4, 23 Absatz 3, 26 Absatz 3, 28 Absatz 1, 33 Absatz 2, 35 Absatz 2 und 38 Absatz 2 des Kantonalen Waldgesetzes vom 1. Februar 1999[^preamble-1],
 
 auf Antrag des Volkswirtschaftsdepartementes,
 
@@ -174,6 +174,16 @@ beschliesst:
 
 ## 4 Pflege und Nutzung des Waldes
 
+### § 12a Bearbeiten von Sach- und Personendaten <a id="art-12a"></a>
+
+<sup>1</sup> Für die Planung der Waldbewirtschaftung und für die Pflege und Nutzung des Waldes kann die Dienststelle Landwirtschaft und Wald folgende Sach- und Personendaten von Waldeigentümerinnen und -eigentümern bearbeiten und den Organisationen, denen gemäss § 40 KWaG Aufgaben übertragen worden sind, bekannt geben oder zugänglich machen:
+
+- a. Parzellendaten und Adressen,
+- b. Daten zum Waldbestand, zur Holznutzung, zur Waldpflege und zu Förderprojekten,
+- c. Daten zu Infrastrukturanlagen in den Bereichen Walderschliessung, Erholung, Naturschutz und Wildschadenverhütung.
+
+<sup>2</sup> Die Dienststelle Landwirtschaft und Wald kann Daten zur Holznutzung sowie die Parzellendaten und Adressen der Waldeigentümerinnen und -eigentümer, die nicht Mitglied einer Organisation sind, der gemäss § 40 KWaG Aufgaben übertragen worden sind, der Inkassostelle der privaten Institution der Wald- und Holzwirtschaft bekannt geben.
+
 ### § 13 Waldreservate und Naturobjekte im Wald <a id="art-13"></a>
 
 <sup>1</sup> Waldreservate können als Totalreservate oder als Teilreservate ausgeschieden werden.
@@ -244,6 +254,20 @@ beschliesst:
 
 <sup>2</sup> Weitere Dienstleistungen können gegen Entgelt angeboten werden.
 
+### § 21b Beteiligung an Selbsthilfemassnahmen <a id="art-21b"></a>
+
+<sup>1</sup> Namentlich bei folgenden Förderungsmassnahmen werden die finanziellen Leistungen des Kantons im Sinn von § 31 Absatz 3f KWaG von der Beteiligung der Leistungsempfängerinnen und -empfänger an Selbsthilfemassnahmen der Wald- und Holzwirtschaft abhängig gemacht:
+
+- a. Seilkraneinsätze,
+- b. Beförsterung gemäss Leistungsvereinbarung,
+- c. Jungwaldpflege.
+
+### § 21c Verfahren für Abfindung <a id="art-21c"></a>
+
+<sup>1</sup> Gesuche um Abfindung der Kosten nach Artikel 37b des Waldgesetzes sind nach Feststellung des Schadens, spätestens aber ein Jahr nach Durchführung der Massnahmen, bei der Dienststelle Landwirtschaft und Wald einzureichen und zu begründen.
+
+<sup>2</sup> Diese entscheidet endgültig über die Abfindung in einem kostenlosen Verfahren.
+
 ### § 22 Fonds für Walderhaltung <a id="art-22"></a>
 
 <sup>1</sup> Die Mittel des Fonds sind für Massnahmen im Bereich der Walderhaltung zu verwenden. Insbesondere können damit Pflegemassnahmen und ökologische Aufwertungen von Wäldern unterstützt werden.
@@ -270,13 +294,24 @@ beschliesst:
 
 [^art_25-1]: SRL Nr. [40](https://srl.lu.ch/data/40/de)
 
-## 7 Waldgenossenschaften
+## 7 Forstorganisation
 
-### § 26 <a id="art-26"></a>
+### § 26 Waldgenossenschaften <a id="art-26"></a>
 
 <sup>1</sup> Die Bildung von Waldgenossenschaften richtet sich nach den §§ 58–61 der Kantonalen Landwirtschaftsverordnung[^art_26-1].
 
 [^art_26-1]: SRL Nr. [903](https://srl.lu.ch/data/903/de)
+
+### § 26a Übertragung von Aufgaben <a id="art-26a"></a>
+
+<sup>1</sup> Die Beratung der nicht organisierten Waldeigentümerinnen und -eigentümer kann Organisationen im Sinn von § 40 KWaG übertragen und die Ermächtigung zur einvernehmlichen Vertretung bei Holznutzungs- und Förderprojektbewilligungsverfahren kann diesen erteilt werden, wenn
+
+- a. sie einen hohen Organisationsgrad aufweisen,
+- b. die personellen Ressourcen der zuständigen Forstfachpersonen vorhanden sind,
+- c. sie die Leistungsvereinbarung bisher erfüllt haben und
+- d. sie die übergeordneten, insbesondere die wettbewerbsrechtlichen Bestimmungen einhalten.
+
+<sup>2</sup> In Wäldern mit hohem öffentlichem Interesse, wie Schutzwald oder Wald mit Naturvorrang, erfolgt die Beratung unter der Leitung der Revierförsterin oder des Revierförsters.
 
 ## 8 Schlussbestimmungen
 
@@ -347,3 +382,10 @@ K 1999 2099 | G 1999 271
 | 11.02.2014 | 01.03.2014 | § 15 | geändert | G 2014 33 |
 | 11.02.2014 | 01.03.2014 | § 16 | geändert | G 2014 33 |
 | 11.02.2014 | 01.03.2014 | § 21a | eingefügt | G 2014 33 |
+| 12.06.2018 | 01.07.2018 | Ingress | geändert | G 2018-038 |
+| 12.06.2018 | 01.07.2018 | § 12a | eingefügt | G 2018-038 |
+| 12.06.2018 | 01.07.2018 | § 21b | eingefügt | G 2018-038 |
+| 12.06.2018 | 01.07.2018 | § 21c | eingefügt | G 2018-038 |
+| 12.06.2018 | 01.07.2018 | Titel 7 | geändert | G 2018-038 |
+| 12.06.2018 | 01.07.2018 | § 26 | Titel geändert | G 2018-038 |
+| 12.06.2018 | 01.07.2018 | § 26a | eingefügt | G 2018-038 |
