@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII C/11/1"
 title: "Strassengesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-C.11.1"
-version_date: "2011-07-01"
+version_date: "2018-07-01"
 type: "Gesetz"
 adopted: "1971-05-02"
 in_force_since: "2001-05-06"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Strassengesetz
 
-Vom 02.05.1971 (Stand 01.07.2011)
+Vom 02.05.1971 (Stand 01.07.2018)
 
 (Erlassen von der Landsgemeinde am 2. Mai 1971)
 
@@ -36,7 +36,7 @@ Vom 02.05.1971 (Stand 01.07.2011)
   - 1. Nationalstrassen I., II. und III. Klasse,
   - 2. Kantonsstrassen I. Klasse (Hauptstrassen),
   - 3. Kantonsstrassen II. Klasse;
-- b. Gemeindeverbindungsstrassen;
+- b. …
 - c. Gemeindestrassen;
 - d. Korporationsstrassen;
 - e. Güterstrassen, Flurwege und Waldstrassen;
@@ -47,12 +47,12 @@ Vom 02.05.1971 (Stand 01.07.2011)
 <sup>1</sup> Zur Einreihung der Strassen in die verschiedenen Kategorien und Klassen sind zuständig:
 
 - a. der Landrat für die Kantonsstrassen I. und II. Klasse;
-- b. der Regierungsrat für die Gemeindeverbindungsstrassen und Korporationsstrassen, die verschiedene Gemeinden umfassen;
+- b. der Regierungsrat für die Korporationsstrassen, die verschiedene Gemeinden umfassen;
 - c. der Gemeinderat für die Gemeindestrassen und übrigen Korporationsstrassen.
 
 <sup>2</sup> Zur Versetzung von Strassen in eine andere Kategorie sind zuständig:
 
-- a. der Landrat für eine Gemeindeverbindungs- und Gemeindestrasse in eine Kantonsstrasse und von einer Kantonsstrasse II. Klasse in eine solche I. Klasse und umgekehrt;
+- a. der Landrat für eine Gemeindestrasse in eine Kantonsstrasse und von einer Kantonsstrasse II. Klasse in eine solche I. Klasse und umgekehrt;
 - b. der Regierungsrat nach Anhören des zuständigen Gemeinderates für eine Korporations-, Wald- oder Güterstrasse oder andere private Fahrstrasse in die Kategorie der Gemeindestrassen und umgekehrt.
 
 ### Art. 4 Voraussetzungen für die Aufnahme in die Strassenkategorien <a id="art-4"></a>
@@ -85,13 +85,11 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 <sup>2</sup> Kantonsstrassen II. Klasse sind vorwiegend dem inneren Verkehr einzelner Kantonsteile untereinander und der Verbindung mit einer Kantonsstrasse I. Klasse dienende öffentliche Strassen.
 
-### Art. 9 Gemeindeverbindungsstrassen <a id="art-9"></a>
-
-<sup>1</sup> Gemeindeverbindungsstrassen sind vorwiegend dem inneren Verkehr der Gemeinden untereinander oder zur Verbindung mit Kantonsstrassen dienende öffentliche Strassen.
+### Art. 9 … <a id="art-9"></a>
 
 ### Art. 10 Gemeindestrassen <a id="art-10"></a>
 
-<sup>1</sup> Gemeindestrassen sind vorwiegend dem inneren Verkehr der Gemeinde und der Erschliessung dienende öffentliche Strassen, welche Teile einer Ortschaft miteinander oder mit Kantons- oder Gemeindeverbindungsstrassen verbinden.
+<sup>1</sup> Gemeindestrassen sind vorwiegend dem inneren Verkehr der Gemeinde und der Erschliessung dienende öffentliche Strassen, welche Teile einer Gemeinde miteinander, mit anderen Gemeinde- oder Kantonsstrassen verbinden.
 
 ### Art. 11 Korporationsstrassen <a id="art-11"></a>
 
@@ -148,7 +146,7 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 ### Art. 19 Strassenverzeichnisse <a id="art-19"></a>
 
-<sup>1</sup> Die Strassenverzeichnisse für die Kantonsstrassen, Gemeindeverbindungsstrassen, alten Landstrassen, Passwege und mit Kantonsbeiträgen erstellten Wanderwege werden vom zuständigen Departement, für die übrigen Strassen vom Gemeinderat geführt.
+<sup>1</sup> Die Strassenverzeichnisse für die Kantonsstrassen, alten Landstrassen, Passwege und mit Kantonsbeiträgen erstellten Wanderwege werden vom zuständigen Departement, für die übrigen Strassen vom Gemeinderat geführt.
 
 <sup>2</sup> Der Inhalt und die Art und Weise der Führung der Verzeichnisse werden durch ein Reglement des Regierungsrates festgelegt.
 
@@ -271,65 +269,17 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 <sup>1</sup> Der Kanton ist Eigentümer der Kantonsstrassen und trägt für diese die Strassenbaulast.
 
-#### Art. 36 Gemeindebeiträge an die Erstellungskosten <a id="art-36"></a>
-
-<sup>1</sup> Gemeinden, durch deren Gebiet sich die Kantonsstrasse zieht, oder welche in der Umgebung des Strassenzuges liegen und ein besonderes Interesse an der Strasse haben, sind zu einer angemessenen Beitragsleistung an die Neubau-, Korrektions-, Belagseinbau- und Belagsänderungskosten der Strassenstrecken innerhalb der geschlossenen Ortslage verpflichtet.
-
-<sup>2</sup> Diese Beiträge werden vom zuständigen Departement festgesetzt und betragen 10–40 Prozent der nach Abzug einer allfälligen Bundessubvention verbleibenden Nettoanlagekosten.
-
-<sup>3</sup> Bei Festsetzung des Beitrages sind insbesondere zu berücksichtigen:
-
-- a. die Grösse und Bevölkerungsdichte der Gemeinde;
-- b. …
-- c. die bisherigen Leistungen der Gemeinde im Strassenwesen;
-- d. die Vorteile, welche die Strasse der Gemeinde bringt;
-- e. die Entfernung der Gemeinde von der Strasse.
+#### Art. 36 … <a id="art-36"></a>
 
 #### Art. 37 Ortsumfahrungen und andere Strassenverlegungen <a id="art-37"></a>
 
-<sup>1</sup> Die Strassenbaulast für Ortsumfahrungen von Kantonsstrassen obliegt dem Kanton. Die Beiträge der Gemeinden an die Erstellungskosten richten sich nach Artikel 36.
+<sup>1</sup> Die Strassenbaulast für Ortsumfahrungen von Kantonsstrassen obliegt dem Kanton.
 
-<sup>2</sup> Bei Ortsumfahrungen und Verlegungen von Kantonsstrassen und Gemeindeverbindungsstrassen entscheidet der Regierungsrat nach Anhören des Gemeinderates über Eigentum und Baulast der bisherigen Strasse.
+<sup>2</sup> Bei Ortsumfahrungen und Verlegungen von Kantonsstrassen entscheidet der Regierungsrat nach Anhören des Gemeinderates über Eigentum und Baulast der bisherigen Strasse.
 
-### 2.3. Gemeindeverbindungsstrassen
+### 2.3.
 
-#### Art. 38 Baubeschlusskompetenz <a id="art-38"></a>
-
-<sup>1</sup> Die Gemeinde beschliesst den Bau neuer und die Korrektion bestehender Gemeindeverbindungsstrassen.
-
-<sup>2</sup> Der Regierungsrat kann eine Gemeinde zur Korrektion einer Gemeindeverbindungsstrasse verhalten, wenn das Verkehrsinteresse den durchgehenden Ausbau eines Strassenzuges erfordert.
-
-#### Art. 39 Eigentum und Strassenbaulast <a id="art-39"></a>
-
-<sup>1</sup> Die Gemeinde ist Eigentümerin der Gemeindeverbindungsstrassen und trägt für diese die Strassenbaulast.
-
-#### Art. 40 Gemeindebeiträge an die Erstellungskosten <a id="art-40"></a>
-
-<sup>1</sup> Die Gemeinden können zu einer angemessenen Beitragsleistung an die Erstellungs-, Korrektions-, Belagseinbau- und Belagsänderungskosten für Gemeindeverbindungsstrassen verpflichtet werden, die nicht in ihrem Gebiet liegen, an denen sie aber ein besonderes Interesse haben.
-
-<sup>2</sup> An Gemeindeverbindungsstrassen, die bloss äussere Teile einer Gemeinde durchziehen, ohne dem Verkehr eines erheblichen Teiles der Gemeinde zu dienen, sollen diejenigen Gemeinden, welche dadurch unmittelbar miteinander verbunden werden, einen angemessenen Beitrag leisten.
-
-<sup>3</sup> Das zuständige Departement setzt die Beiträge fest.
-
-#### Art. 41 Kantonsbeitrag an die Erstellungskosten <a id="art-41"></a>
-
-<sup>1</sup> Von den Kosten für Neubau, Korrektion, Belagseinbau und Belagsänderung der Gemeindeverbindungsstrassen übernimmt der Kanton 25–35 Prozent.
-
-<sup>2</sup> Die Festsetzung erfolgt nach Massgabe von Artikel 36 Absatz 3.
-
-<sup>3</sup> Beiträge bis zu 100'000 Franken beschliesst das zuständige Departement, höhere Beiträge der Regierungsrat.
-
-#### Art. 42 Gemeindebeiträge an die Unterhaltskosten <a id="art-42"></a>
-
-<sup>1</sup> Bei dem in Artikel 40 Absatz 2 vorgesehenen Fall können die unmittelbar verbundenen Gemeinden auch zu einer Beitragsleistung an den Unterhalt desjenigen Strassenstückes, welches bloss äussere Teile einer andern Gemeinde durchzieht und nicht dem Verkehr eines erheblichen Teiles dieser Gemeinde dient, angehalten werden.
-
-<sup>2</sup> Das zuständige Departement setzt die Beiträge fest.
-
-#### Art. 43 Kantonsbeitrag an die Unterhaltskosten <a id="art-43"></a>
-
-<sup>1</sup> Bei Gemeindeverbindungsstrassen mit besonders beschwerlichem Unterhalt kann der Kanton einen Beitrag an die Unterhaltskosten ausrichten.
-
-<sup>2</sup> Beiträge bis zu 100'000 Franken beschliesst das zuständige Departement, höhere Beiträge der Regierungsrat.
+#### Art. 38–43 … <a id="art-38"></a> <a id="art-39"></a> <a id="art-40"></a> <a id="art-41"></a> <a id="art-42"></a> <a id="art-43"></a>
 
 ### 2.4. Gemeindestrassen
 
@@ -341,13 +291,7 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 <sup>1</sup> Die Gemeinde ist Eigentümerin der Gemeindestrassen und trägt für diese die Strassenbaulast.
 
-#### Art. 46 Kantonsbeitrag an die Erstellungskosten <a id="art-46"></a>
-
-<sup>1</sup> Der Kanton kann an die Erstellungs-, Korrektions-, Belagseinbau- und Belagsänderungskosten der Gemeindestrassen von besonderer Bedeutung Beiträge bis zu höchstens 30 Prozent ausrichten.
-
-<sup>2</sup> Die Höhe der Beiträge wird nach der Bedeutung der Strasse festgesetzt.
-
-<sup>3</sup> Beiträge bis zu 100'000 Franken beschliesst das zuständige Departement, höhere Beiträge der Regierungsrat.
+#### Art. 46 … <a id="art-46"></a>
 
 #### Art. 47 Anstösser und Interessentenbeiträge an die Erstellungskosten <a id="art-47"></a>
 
@@ -355,11 +299,7 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 <sup>2</sup> Der Gemeinderat setzt den Perimeter fest.
 
-#### Art. 48 Kantonsbeitrag an die Unterhaltskosten <a id="art-48"></a>
-
-<sup>1</sup> Der Kanton richtet an die Unterhaltskosten der Gemeindestrassen Beiträge aus, gemäss den Bestimmungen des Gesetzes über die Motorfahrzeugsteuern[^art_48-1].
-
-[^art_48-1]: nun in Art. 10 EG SVG (GS [VII D/11/1](https://gesetze.gl.ch/data/VII-D.11.1/de)) geregelt
+#### Art. 48 … <a id="art-48"></a>
 
 ### 2.5. Korporationsstrassen
 
@@ -375,7 +315,7 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 <sup>1</sup> Der Kanton kann an die Erstellungs-, Korrektions-, Belagseinbau- und Belagsänderungskosten der Korporationsstrassen von besonderer Bedeutung Beiträge bis zu höchstens 20 Prozent ausrichten, sofern aufgrund anderer Bestimmungen keine Beiträge ausgerichtet werden können.
 
-<sup>2</sup> Wenn Korporationsstrassen die Funktion von Gemeindestrassen mit besonderer Bedeutung erfüllen, können Beiträge gemäss Artikel 46 ausgerichtet werden.
+<sup>2</sup> Wenn Korporationsstrassen die Funktion von Gemeindestrassen mit besonderer Bedeutung erfüllen, können Beiträge bis zu höchstens 30 Prozent ausgerichtet werden.
 
 <sup>3</sup> Die Höhe der Beiträge wird nach den ökonomischen Verhältnissen privater Korporationsmitglieder und nach der Bedeutung der Strasse festgesetzt.
 
@@ -413,7 +353,7 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 <sup>1</sup> Die Schneeräumung auf den Kantonsstrassen ist Sache des Kantons.
 
-<sup>2</sup> Auf den Gemeindeverbindungs- und Gemeindestrassen obliegt die Schneeräumung den Gemeinden und auf den übrigen Strassen den Strasseneigentümern.
+<sup>2</sup> Auf den Gemeindestrassen obliegt die Schneeräumung den Gemeinden und auf den übrigen Strassen den Strasseneigentümern.
 
 <sup>3</sup> Die Glatteisbekämpfung ist Sache des Strasseneigentümers. Auf den Trottoirs innerhalb der geschlossenen Ortslage längs der Kantonsstrassen obliegt sie der Gemeinde.
 
@@ -443,7 +383,7 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 ### Art. 60 Genehmigungsverfahren <a id="art-60"></a>
 
-<sup>1</sup> Nach Ablauf der Einsprachefrist hat der Gemeinderat die Strassenpläne betreffend die Kantons- und Gemeindeverbindungsstrassen nebst allfälligen Einsprachen mit seiner Vernehmlassung dem Regierungsrat zur Genehmigung einzureichen. Die übrigen Strassenpläne unterliegen der Genehmigung durch den Gemeinderat.
+<sup>1</sup> Nach Ablauf der Einsprachefrist hat der Gemeinderat die Strassenpläne betreffend die Kantonsstrassen nebst allfälligen Einsprachen mit seiner Vernehmlassung dem Regierungsrat zur Genehmigung einzureichen. Die übrigen Strassenpläne unterliegen der Genehmigung durch den Gemeinderat.
 
 <sup>2</sup> Der Beschluss der Genehmigungsbehörde ist durch den Gemeinderat sofort öffentlich bekannt zu geben, womit die Rechtswirkungen des Strassenplanes eintreten.
 
@@ -516,11 +456,11 @@ Vom 02.05.1971 (Stand 01.07.2011)
 <sup>1</sup> Neue bauliche Anlagen, einschliesslich Tankanlagen, Verkaufsautomaten, Schaukästen und dergleichen, die sich über das Erdniveau erheben, müssen mit der Flucht folgende Mindestabstände zur Strassengrenze einhalten:
 
 - a. an Kantonsstrassen 6 Meter;
-- b. an Gemeindeverbindungsstrassen 5 Meter;
+- b. …
 - c. an Gemeindestrassen 4 Meter;
 - d. an den übrigen, dem öffentlichen Verkehr dienenden Strassen 3 Meter.
 
-<sup>2</sup> Bei neuen baulichen Anlagen unter der Erdoberfläche beträgt der Mindestabstand zu den Kantons-, Gemeindeverbindungsstrassen und Gemeindestrassen 4 Meter und zu allen übrigen, dem öffentlichen Verkehr dienenden Strassen 2 Meter.
+<sup>2</sup> Bei neuen baulichen Anlagen unter der Erdoberfläche beträgt der Mindestabstand zu den Kantons- und Gemeindestrassen 4 Meter und zu allen übrigen, dem öffentlichen Verkehr dienenden Strassen 2 Meter.
 
 <sup>3</sup> Sofern ein genehmigter Bebauungs- oder Strassenplan vorliegt, sind die in diesem Plan festgelegten Strassenabstände massgebend. Die Normalien des Bundes bleiben vorbehalten.
 
@@ -566,7 +506,7 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 <sup>2</sup> Einfriedungen, Zäune usw., die ausschliesslich der Sicherheit des Strassenverkehrs dienen, müssen durch den Strasseneigentümer erstellt und unterhalten werden.
 
-<sup>3</sup> Entlang von Kantons-, Gemeindeverbindungs- und Gemeindestrassen ausserhalb des eigentlichen Alpgebietes besteht bei freiem Weidgang für den Anstösser Abschrankungspflicht.
+<sup>3</sup> Entlang von Kantons- und Gemeindestrassen ausserhalb des eigentlichen Alpgebietes besteht bei freiem Weidgang für den Anstösser Abschrankungspflicht.
 
 ### Art. 78 Kostentragung bei Änderungen bestehender Anlagen <a id="art-78"></a>
 
@@ -584,7 +524,7 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 ### Art. 80 Strassenabstand für Wald <a id="art-80"></a>
 
-<sup>1</sup> Für Wälder längs öffentlicher Strassen ist von der Strassengrenze bei Kantonsstrassen ein Abstand von 3 bis 6 Meter, bei Gemeindeverbindungsstrassen von 3 bis 4 Meter und bei Gemeindestrassen ein solcher von 2 bis 3 Meter einzuhalten.
+<sup>1</sup> Für Wälder längs öffentlicher Strassen ist von der Strassengrenze bei Kantonsstrassen ein Abstand von 3 bis 6 Meter und bei Gemeindestrassen ein solcher von 2 bis 3 Meter einzuhalten.
 
 <sup>2</sup> Wo bei Inkrafttreten dieses Gesetzes die Abstandsvorschriften nicht erfüllt sind, ist durch den natürlichen Abgang und die normale Waldnutzung die Einhaltung der Abstände anzustreben.
 
@@ -655,16 +595,7 @@ Vom 02.05.1971 (Stand 01.07.2011)
 
 ## 7. Finanzierung
 
-### Art. 88 Zweckgebundene Einnahmen, weitere Einnahmen <a id="art-88"></a>
-
-<sup>1</sup> Für die Finanzierung der Erstellungs-, Korrektions-, Belagseinbau-, Belagsänderungs-, Betriebs- und Unterhaltskosten der Strassen verwendet der Kanton folgende Einnahmen:
-
-- a. die Beiträge des Bundes;
-- b. die dem Kanton zufallenden Anteile am Benzinzoll;
-- c. die Nettoeinnahmen aus dem Motorfahrzeug- und Fahrradverkehr;
-- d. die Beiträge der Gemeinden.
-
-<sup>2</sup> Reichen die zweckgebundenen Einnahmen gemäss Absatz 1 nicht aus, können durch den Landrat weitere Einnahmen aus der ordentlichen Verwaltungsrechnung für die Finanzierung beschlossen werden.
+### Art. 88 … <a id="art-88"></a>
 
 ## 8. Vereinbarungen
 
@@ -683,8 +614,6 @@ Vom 02.05.1971 (Stand 01.07.2011)
 <sup>1</sup> Die Strassenverzeichnisse sind von den Strassenbaubehörden innerhalb von zwei Jahren seit Inkrafttreten dieses Gesetzes anzulegen.
 
 ### Art. 91 Neueinteilung <a id="art-91"></a>
-
-<sup>1</sup> Bei Strassen, die infolge Neueinteilung in eine höhere Kategorie versetzt werden, sind die allfällig notwendigen Erweiterungen oder Verbesserungen als Erstellung oder Korrektion im Sinne der Artikel 36, 40 und 41 dieses Gesetzes zu behandeln.
 
 ### Art. 92 Ablösung der privatrechtlichen Unterhaltspflicht bei Neubau und Korrektion <a id="art-92"></a>
 
@@ -793,3 +722,30 @@ N 35 2518
 | 02.05.2010 | 01.07.2011 | Art. 74 | aufgehoben | SBE XI/5 379 |
 | 02.05.2010 | 01.07.2011 | Art. 87 Abs. 2 | geändert | SBE XI/5 379 |
 | 02.05.2010 | 01.07.2011 | Art. 87 Abs. 3 | aufgehoben | SBE XI/5 379 |
+| 06.05.2018 | 01.07.2018 | Art. 2 Abs. 1, b. | aufgehoben | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 3 Abs. 1, b. | geändert | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 3 Abs. 2, a. | geändert | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 9 | aufgehoben | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 10 Abs. 1 | geändert | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 19 Abs. 1 | geändert | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 36 | aufgehoben | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 37 Abs. 1 | geändert | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 37 Abs. 2 | geändert | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Titel 2.3. | aufgehoben | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 38 | aufgehoben | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 39 | aufgehoben | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 40 | aufgehoben | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 41 | aufgehoben | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 42 | aufgehoben | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 43 | aufgehoben | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 46 | aufgehoben | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 48 | aufgehoben | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 51 Abs. 2 | geändert | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 56 Abs. 2 | geändert | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 60 Abs. 1 | geändert | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 70 Abs. 1, b. | aufgehoben | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 70 Abs. 2 | geändert | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 77 Abs. 3 | geändert | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 80 Abs. 1 | geändert | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 88 | aufgehoben | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 91 Abs. 1 | aufgehoben | SBE 2018 28 |
