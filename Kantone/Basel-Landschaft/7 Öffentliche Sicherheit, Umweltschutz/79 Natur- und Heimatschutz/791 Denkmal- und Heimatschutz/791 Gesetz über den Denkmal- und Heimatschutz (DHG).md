@@ -4,7 +4,7 @@ nr: "791"
 title: "Gesetz über den Denkmal- und Heimatschutz"
 short: "DHG"
 link: "https://bl.clex.ch/app/de/texts_of_law/791"
-version_date: "2015-01-01"
+version_date: "2018-07-01"
 type: "Gesetz"
 adopted: "1992-04-09"
 in_force_since: "2002-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (DHG)
 
-Vom 09.04.1992 (Stand 01.01.2015)
+Vom 09.04.1992 (Stand 01.07.2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -38,7 +38,11 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Kanton und Einwohnergemeinden fördern den fachgerechten Unterhalt und die wissenschaftliche Erforschung der Kulturdenkmäler.
 
-<sup>3</sup> Kulturdenkmäler sind nach Möglichkeit in ihrem gewachsenen Zusammenhang zu sichern. Die Nutzung darf ihre Erhaltung nicht beeinträchtigen.
+<sup>3</sup> Kulturdenkmäler sind nach Möglichkeit in ihrem gewachsenen Zusammenhang zu sichern.
+
+<sup>4</sup> Kulturdenkmäler können nach den Bedürfnissen des heutigen Lebens und Wohnens für bisherige oder passende neue Zwecke genutzt und unter Berücksichtigung ihres Wertes verändert werden.
+
+<sup>5</sup> Fachinventare wie auch Resultate aus der wissenschaftlichen Erforschung von Kulturdenkmälern sind zu veröffentlichen.
 
 ### § 2a Schlösser Bottmingen und Wildenstein (inklusive Hofgut)[^art_2-1] <a id="art-2a"></a>
 
@@ -67,12 +71,12 @@ beschliesst:[^preamble-2]
 
 ## 3 Schutzmassnahmen
 
-### § 5 Sicherstellung von Kulturdenkmälern <a id="art-5"></a>
+### § 5 Sicherstellung von kantonal und kommunal schützenswerten Kulturdenkmälern <a id="art-5"></a>
 
 <sup>1</sup> Schutz und Unterhalt von schützenswerten Kulturdenkmälern können erreicht werden durch:
 
-- a. Ausscheidung und Bezeichnung in Zonenplänen;
-- b. Aufnahme in das Inventar der geschützten Kulturdenkmäler;
+- a. Ausscheidung und Bezeichnung von kommunal schützenswerten Kulturdenkmälern in Zonenplänen;
+- b. Aufnahme von kantonal schützenswerten Kulturdenkmälern in das Inventar der kantonal geschützten Kulturdenkmäler;
 - c. Erwerb.
 
 <sup>2</sup> Nach Möglichkeit sind einvernehmliche Lösungen anzustreben.
@@ -91,11 +95,11 @@ beschliesst:[^preamble-2]
 
 <sup>4</sup> Reklameeinrichtungen haben auf das Orts- und Landschaftsbild Rücksicht zu nehmen.
 
-### § 8 Inventar der geschützten Kulturdenkmäler <a id="art-8"></a>
+### § 8 Inventar der kantonal geschützten Kulturdenkmäler <a id="art-8"></a>
 
-<sup>1</sup> Der Regierungsrat nimmt nach Anhören der Einwohnergemeinden schützenswerte Kulturdenkmäler in das Inventar der geschützten Kulturdenkmäler auf.
+<sup>1</sup> Der Regierungsrat nimmt mit Einverständnis der Eigentümerschaft und nach Anhörung der Standortgemeinde kantonal schützenswerte Kulturdenkmäler in das Inventar der kantonal geschützten Kulturdenkmäler auf.
 
-<sup>2</sup> Das Inventar der geschützten Kulturdenkmäler enthält eine Beschreibung des Kulturdenkmals und die Begründung seiner Schutzwürdigkeit. Es beinhaltet die zur Erhaltung notwendigen Schutzmassnahmen wie lnstandhaltungs- und Instandsetzungspflichten, sowie Bewilligungspflichten für Umgestaltung oder Änderungen am Bestand oder am Erscheinungsbild des Kulturdenkmals.
+<sup>2</sup> Das Inventar der geschützten Kulturdenkmäler enthält eine Beschreibung des Kulturdenkmals und die Begründung seiner Schutzwürdigkeit. Es beinhaltet die zur Erhaltung notwendigen Schutzmassnahmen wie lnstandhaltungs- und Instandsetzungspflichten sowie Bewilligungspflichten für Umgestaltung oder Änderungen am Bestand oder am Erscheinungsbild des Kulturdenkmals.
 
 <sup>3</sup> Bewilligungspflichtig sind namentlich die Standortverlegung, die Beseitigung oder der Abbruch eines Kulturdenkmals, Renovationen und Umbauten, Veränderungen am Äussern und im Innern, technische Einrichtungen sowie das Anbringen von Aufschriften und Reklameeinrichtungen.
 
@@ -103,7 +107,9 @@ beschliesst:[^preamble-2]
 
 ### § 9 Einbezug der Umgebung <a id="art-9"></a>
 
-<sup>1</sup> Geschützte Kulturdenkmäler dürfen durch bauliche oder technische Veränderungen in ihrer Umgebung nicht beeinträchtigt werden. Als Umgebung gilt der nähere Sichtbereich des Kulturdenkmals.
+<sup>1</sup> Kantonal geschützte Kulturdenkmäler dürfen durch bauliche oder technische Veränderungen in ihrer Umgebung nicht beeinträchtigt werden.
+
+<sup>2</sup> Als Umgebung gelten in der Regel die angrenzende unbebaute Fläche sowie die benachbarten resp. gegenüberliegenden Bauten und Anlagen eines kantonal geschützten Kulturdenkmals.
 
 ### § 10 Nutzung von Kulturdenkmälern <a id="art-10"></a>
 
@@ -129,18 +135,21 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Der Regierungsrat wählt eine aus 7 Mitgliedern bestehende Denkmal- und Heimatschutzkommission und ernennt aus ihrer Mitte den Präsidenten oder die Präsidentin.
 
-<sup>2</sup> Er berücksichtigt vorab verwaltungsunabhängige Vertreter und Vertreterinnen aus den betreffenden Fachkreisen und Fachorganisationen. Der Leiter oder die Leiterin der Fachstelle gehört der Kommission von Amtes wegen an.
+<sup>2</sup> Er berücksichtigt vorab verwaltungsunabhängige Vertreter und Vertreterinnen aus den betreffenden Fachbereichen, wobei mindestens 3 Personen praktisch tätige Berufsleute aus der Baubranche sein sollen.
+
+<sup>3</sup> Der Leiter oder die Leiterin der Fachstelle gehört der Kommission mit beratender Stimme von Amtes wegen an.
 
 ### § 14 Aufgaben der Kommission <a id="art-14"></a>
 
-<sup>1</sup> Die Denkmal- und Heimatschutzkommission ist beratendes Fachorgan des Kantons und der Einwohnergemeinden. Sie nimmt namentlich folgende Aufgaben wahr:
+<sup>1</sup> Die Denkmal- und Heimatschutzkommission ist beratendes Fachorgan des Kantons und der Einwohnergemeinden. Bei ihrer Beratungstätigkeit berücksichtigt sie die Finanzierbarkeit, die energetischen Optimierungsmöglichkeiten und den Grundsatz der verdichteten Bauweise. Sie nimmt namentlich folgende Aufgaben wahr:
 
 - a. Sie pflegt Kontakt mit zielverwandten privaten Organisationen, staatlichen Stellen sowie mit Gemeindebehörden;
 - b. sie fördert die Anliegen und Bestrebungen des Denkmal- und des Heimatschutzes;
 - c. sie gewährt Beiträge bis CHF 50'000 im Rahmen des Budgets;
 - d. sie begutachtet Gesuche für Bauten und Anlagen, Projekte für Tiefbauten und Planungen, die das Orts- und Landschaftsbild wesentlich verändern würden;
 - e. sie beantragt dem Regierungsrat die Aufnahme in das Inventar mit den zugehörigen Schutzmassnahmen;
-- f. sie erstattet jährlich Bericht über ihre Tätigkeit.
+- f. sie erstattet jährlich Bericht über ihre Tätigkeit;
+- g. die Einwohnergemeinden haben das Recht auf Anhörung zu einzelnen Traktanden, die ihre Gemeinde betreffen.
 
 <sup>2</sup> Die Kommission ist in allen Belangen des Denkmal- und des Heimatschutzes einsprache- und beschwerdeberechtigt.
 
@@ -189,7 +198,11 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Das Inventar der geschützten Kulturdenkmäler ist laufend nachzuführen und den veränderten Verhältnissen anzupassen.
 
-<sup>2</sup> Der Regierungsrat kann nach Anhören der Kommission ein geschütztes Kulturdenkmal aus dem Inventar streichen, wenn die Gründe, die zur Aufnahme in das Inventar führten, nicht mehr gegeben sind, oder wenn überwiegende Gründe des öffentlichen Interesses dies verlangen. Der Streichungsbeschluss ist im Amtsblatt zu veröffentlichen.
+<sup>2</sup> Der Regierungsrat kann nach Anhörung der Kommission oder auf Antrag der Grundeigentümerinnen bzw. Grundeigentümer ein geschütztes Kulturdenkmal aus dem Inventar streichen, wenn die Gründe, die zur Aufnahme in das Inventar führten, nicht mehr gegeben sind oder wenn überwiegende Gründe des öffentlichen Interesses dies verlangen. Der Streichungsbeschluss ist im Amtsblatt zu veröffentlichen.
+
+<sup>3</sup> Die Grundeigentümerinnen bzw. Grundeigentümer können solche Anträge frühestens 10 Jahre nach Aufnahme ihres Gebäudes respektive ab der letzten Prüfung stellen.
+
+<sup>4</sup> Gegen den Entscheid des Regierungsrats steht den Grundeigentümerinnen bzw. Grundeigentümern die Beschwerde an das Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) offen. Das Kantonsgericht ist in seiner Beurteilung frei.
 
 ### § 21 Aufsicht <a id="art-21"></a>
 
@@ -249,7 +262,7 @@ Fundstelle: GS 31.132
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3818)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3822)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -260,3 +273,23 @@ Fundstelle: GS 31.132
 | 21.04.2005 | 01.01.2007 | § 26 | totalrevidiert | GS 35.1089 |
 | 18.09.2014 | 01.01.2015 | § 2a | eingefügt | GS 2014.117 |
 | 18.09.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.117 |
+| 08.02.2018 | 01.07.2018 | § 2 Abs. 3 | geändert | GS 2018.038 |
+| 08.02.2018 | 01.07.2018 | § 2 Abs. 4 | eingefügt | GS 2018.038 |
+| 08.02.2018 | 01.07.2018 | § 2 Abs. 5 | eingefügt | GS 2018.038 |
+| 08.02.2018 | 01.07.2018 | § 5 | Titel geändert | GS 2018.038 |
+| 08.02.2018 | 01.07.2018 | § 5 Abs. 1, Bst. a. | geändert | GS 2018.038 |
+| 08.02.2018 | 01.07.2018 | § 5 Abs. 1, Bst. b. | geändert | GS 2018.038 |
+| 08.02.2018 | 01.07.2018 | § 8 | Titel geändert | GS 2018.038 |
+| 08.02.2018 | 01.07.2018 | § 8 Abs. 1 | geändert | GS 2018.038 |
+| 08.02.2018 | 01.07.2018 | § 8 Abs. 2 | geändert | GS 2018.038 |
+| 08.02.2018 | 01.07.2018 | § 9 Abs. 1 | geändert | GS 2018.038 |
+| 08.02.2018 | 01.07.2018 | § 9 Abs. 2 | eingefügt | GS 2018.038 |
+| 08.02.2018 | 01.07.2018 | § 13 Abs. 2 | geändert | GS 2018.038 |
+| 08.02.2018 | 01.07.2018 | § 13 Abs. 3 | eingefügt | GS 2018.038 |
+| 08.02.2018 | 01.07.2018 | § 14 Abs. 1 | geändert | GS 2018.038 |
+| 08.02.2018 | 01.07.2018 | § 14 Abs. 1, Bst. f. | geändert | GS 2018.038 |
+| 08.02.2018 | 01.07.2018 | § 14 Abs. 1, Bst. g. | eingefügt | GS 2018.038 |
+| 08.02.2018 | 01.07.2018 | § 20 Abs. 2 | geändert | GS 2018.038 |
+| 08.02.2018 | 01.07.2018 | § 20 Abs. 3 | eingefügt | GS 2018.038 |
+| 08.02.2018 | 01.07.2018 | § 20 Abs. 4 | eingefügt | GS 2018.038 |
+| 08.02.2018 | 01.07.2018 | Anhang 1 | Inhalt geändert | GS 2018.038 |
