@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [VII D/11/1](VII%20D-11-1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Strassenverkehr%20%28EG%20SVG%29.md) | Einführungsgesetz zum Bundesgesetz über den Strassenverkehr | EG SVG | 2004-07-01 | 2012-01-01 |
+| [VII D/11/1](VII%20D-11-1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Strassenverkehr%20%28EG%20SVG%29.md) | Einführungsgesetz zum Bundesgesetz über den Strassenverkehr | EG SVG | 2004-07-01 | 2018-07-01 ([GL SBE 2018 28](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/313/pdf_file)) |
 | [VII D/11/2](VII%20D-11-2%20Verordnung%20%C3%BCber%20den%20Strassenverkehr.md) | Verordnung über den Strassenverkehr |  | 1996-10-01 | 2006-05-07 |
 | [VII D/11/3](VII%20D-11-3%20Gesetz%20%C3%BCber%20die%20Verwendung%20von%20Motorfahrzeugen%20ausserhalb%20der%20%C3%B6ffentlichen%20Strassen%20und%20Wege.md) | Gesetz über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege |  | 1987-10-01 | 2014-09-01 ([GL SBE 2014 41](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/121/pdf_file)) |
 | [VII D/11/4](VII%20D-11-4%20Verordnung%20zum%20Strassenverkehrsrecht%20und%20zu%20den%20Strassenverkehrsabgaben.md) | Verordnung zum Strassenverkehrsrecht und zu den Strassenverkehrsabgaben |  | 1994-01-01 | 2018-01-01 ([GL SBE 2017 32](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/281/pdf_file)) |
