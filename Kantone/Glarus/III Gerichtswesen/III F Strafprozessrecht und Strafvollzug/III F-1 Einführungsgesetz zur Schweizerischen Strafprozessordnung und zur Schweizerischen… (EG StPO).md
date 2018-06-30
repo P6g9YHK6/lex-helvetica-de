@@ -4,7 +4,7 @@ nr: "III F/1"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung"
 short: "EG StPO"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-F.1"
-version_date: "2014-09-01"
+version_date: "2018-07-01"
 type: "Gesetz"
 adopted: "2010-05-02"
 in_force_since: "2003-05-04"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EG StPO)
 
-Vom 02.05.2010 (Stand 01.09.2014)
+Vom 02.05.2010 (Stand 01.07.2018)
 
 (Erlassen von der Landsgemeinde am 2. Mai 2010)
 
@@ -58,7 +58,7 @@ Vom 02.05.2010 (Stand 01.09.2014)
 
 <sup>3</sup> Die personal- und organisationsrechtliche Stellung der Kantonspolizei sowie der weiteren polizeilichen Behörden richtet sich nach den allgemeinen personal- und organisationsrechtlichen Bestimmungen und dem Polizeigesetz[^art_5-1], die Strafverfolgungstätigkeit nach der StPO.
 
-[^art_5-1]: GS [V A /11/1](https://gesetze.gl.ch/data/V-A-.11.1/de)
+[^art_5-1]: GS [V A/11/1](https://gesetze.gl.ch/data/V-A.11.1/de)
 
 ### Art. 6 Zeugeneinvernahmen, vorläufige Festnahme, Zwangsmassnahmen (Art. 142 Abs. 2, 219 Abs. 5, 198 Abs. 2 StPO) <a id="art-6"></a>
 
@@ -96,7 +96,7 @@ Vom 02.05.2010 (Stand 01.09.2014)
 
 <sup>4</sup> Des Weiteren ist der Regierungsrat zuständig für die Bestimmung von ausserordentlichen Staatsanwälten und Jugendanwälten in Ausstands- und Verhinderungsfällen oder bei besonderer Geschäftslast.
 
-[^art_10-1]: GS [II A /2/3](https://gesetze.gl.ch/data/II-A-.2.3/de)
+[^art_10-1]: GS [II A/2/3](https://gesetze.gl.ch/data/II-A.2.3/de)
 
 ### Art. 11 Erster Staatsanwalt <a id="art-11"></a>
 
@@ -151,11 +151,11 @@ Vom 02.05.2010 (Stand 01.09.2014)
 
 <sup>1</sup> Das Verfahren bei der internationalen Rechtshilfe richtet sich unter dem Vorbehalt abweichender Bestimmungen des Bundesrechts sinngemäss nach der Schweizerischen Strafprozessordnung.
 
-#### Art. 18 Anzeigepflicht (Art. 302 Abs. 2 StPO) <a id="art-18"></a>
+#### Art. 18 Anzeigerecht und Anzeigepflicht (Art. 302 Abs. 2 StPO) <a id="art-18"></a>
 
-<sup>1</sup> Die Anzeigepflicht der Strafbehörden richtet sich nach Artikel 302 StPO.
+<sup>1</sup> Behördenmitglieder sowie Hauptabteilungs- und Abteilungsleiter des Kantons oder der Gemeinden sind bei Übertretungen, die sie oder ihnen unterstellte Personen anlässlich ihrer amtlichen Tätigkeit wahrnehmen, anzeigeberechtigt. Bei Verbrechen und Vergehen besteht eine entsprechende Anzeigepflicht.
 
-<sup>2</sup> Die Anzeigepflicht anderer Behörden und von Privaten richtet sich nach den entsprechenden Sonderbestimmungen.
+<sup>2</sup> Vorbehalten bleiben die Anzeigepflichten und -rechte gemäss anderen Erlassen des Bundes, des Kantons und der Gemeinde. Absatz 1 gelangt für die öffentlich-rechtlichen Anstalten des Kantons und der Gemeinden sinngemäss zur Anwendung.
 
 #### Art. 19 Mitteilungsrechte, Mitteilungspflichten und Zusammenarbeit (Art. 75 Abs. 4 StPO, Art. 31 JStPO) <a id="art-19"></a>
 
