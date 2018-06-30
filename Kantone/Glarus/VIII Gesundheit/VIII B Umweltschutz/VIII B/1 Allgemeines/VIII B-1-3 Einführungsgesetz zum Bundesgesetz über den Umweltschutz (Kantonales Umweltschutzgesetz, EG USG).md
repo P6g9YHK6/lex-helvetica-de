@@ -4,7 +4,7 @@ nr: "VIII B/1/3"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 short: "Kantonales Umweltschutzgesetz, EG USG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-B.1.3"
-version_date: "2011-07-01"
+version_date: "2018-07-01"
 type: "Gesetz"
 adopted: "1989-05-07"
 in_force_since: "2004-05-01"
@@ -13,9 +13,9 @@ source_format: "lexwork"
 
 # Einführungsgesetz zum Bundesgesetz über den Umweltschutz
 
-(Kantonales Umweltschutzgesetz)
+(Kantonales Umweltschutzgesetz, EG USG)
 
-Vom 07.05.1989 (Stand 01.07.2011)
+Vom 07.05.1989 (Stand 01.07.2018)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1989)
 
@@ -65,6 +65,12 @@ Vom 07.05.1989 (Stand 01.07.2011)
 
 <sup>3</sup> Die Gemeinden sorgen für die Information ihrer Bevölkerung.
 
+### Art. 7a Private Kontrolle <a id="art-7a"></a>
+
+<sup>1</sup> Die Vollzugsbehörden von Kanton und Gemeinden können Private mit Vollzugsaufgaben bei der Kontrolle und Überwachung betrauen.
+
+<sup>2</sup> Der Regierungsrat kann interkantonale Vereinbarungen über die Kontrolle umweltrechtlicher Vorgaben durch Private abschliessen.
+
 ### Art. 8 Forschung und Entwicklung <a id="art-8"></a>
 
 <sup>1</sup> Der Kanton kann Forschungs- und Pilotprojekte im Umweltschutzbereich fördern.
@@ -85,6 +91,12 @@ Vom 07.05.1989 (Stand 01.07.2011)
 
 [^art_11-1]: GS [VIII B/1/5](https://gesetze.gl.ch/data/VIII-B.1.5/de)
 
+### Art. 11a Geodaten <a id="art-11a"></a>
+
+<sup>1</sup> Umweltrechtliche Geodaten und Geoinformationen sind öffentlich zugänglich und gemäss den Bestimmungen der Geoinformationsgesetzgebung frei nutzbar.
+
+<sup>2</sup> Für behördliche Zwecke dürfen umweltrechtliche Geodaten mit Personendaten verknüpft werden. Weitergehende Bestimmungen in der Geoinformationsgesetzgebung des Bundes oder des Kantons bleiben vorbehalten.
+
 ## 2. Begrenzung der Umweltbelastung
 
 ### 2.1. Schutz vor Luftverunreinigungen
@@ -95,7 +107,7 @@ Vom 07.05.1989 (Stand 01.07.2011)
 
 <sup>2</sup> Die landrätliche Verordnung legt fest, welche Anlagen dem Kanton und welche den Gemeinden zur Kontrolle unterstellt sind.
 
-<sup>3</sup> Der Gemeinderat oder, wenn die Kontrolle dem Kanton obliegt, das zuständige Departement kann die sofortige Stilllegung einer Anlage verfügen, wenn diese eine Umweltgefährdung darstellt oder wenn die massgebenden Grenzwerte deutlich oder seit langer Zeit überschritten werden.
+<sup>3</sup> Die Gemeinde oder, wenn die Kontrolle dem Kanton obliegt, das zuständige Departement kann die sofortige Stilllegung einer Anlage verfügen, wenn diese eine Umweltgefährdung darstellt oder wenn die massgebenden Grenzwerte deutlich oder seit langer Zeit überschritten werden.
 
 #### Art. 13 Aufgaben der Gemeinden <a id="art-13"></a>
 
@@ -122,9 +134,9 @@ Vom 07.05.1989 (Stand 01.07.2011)
 
 #### Art. 16 Verbote <a id="art-16"></a>
 
-<sup>1</sup> Abfälle dürfen ausserhalb von Anlagen nicht verbrannt werden; ausgenommen ist das Verbrennen natürlicher Wald-, Feld- und Gartenabfälle, wenn dadurch keine übermässigen Immissionen entstehen. Der Gemeinderat ist zuständig für die Durchsetzung dieses Verbotes. Er veranlasst Kontrollen von Anlagen, die zu Klagen Anlass geben, und kann vorbeugende Kontrollen bei allen Holzfeuerungen durchführen.
+<sup>1</sup> Abfälle dürfen ausserhalb von Anlagen nicht verbrannt werden; ausgenommen ist das Verbrennen natürlicher Wald-, Feld- und Gartenabfälle, wenn dadurch keine übermässigen Immissionen entstehen. Die Gemeinden sind zuständig für die Durchsetzung dieses Verbots. Sie veranlassen Kontrollen von Anlagen, die zu Klagen Anlass geben, und führen periodische Kontrollen bei allen Holzfeuerungen durch.
 
-<sup>2</sup> Gewerbliche Tätigkeiten, bei denen lästige oder schädliche Luftverunreinigungen entstehen und die nach dem Stand der Technik in Gebäuden oder Anlagen durchgeführt werden, sind im Freien verboten. Der Gemeinderat ordnet die notwendigen Massnahmen an.
+<sup>2</sup> Gewerbliche Tätigkeiten, bei denen lästige oder schädliche Luftverunreinigungen entstehen und die nach dem Stand der Technik in Gebäuden oder Anlagen durchgeführt werden, sind im Freien verboten. Die Gemeinden ordnen die notwendigen Massnahmen an.
 
 #### Art. 17 Ergänzendes Recht <a id="art-17"></a>
 
@@ -140,11 +152,14 @@ Vom 07.05.1989 (Stand 01.07.2011)
 
 #### Art. 19 Aufgaben der Gemeinden <a id="art-19"></a>
 
-<sup>1</sup> Soweit nicht privatrechtliche Verhältnisse vorliegen oder eine andere Behörde zuständig ist, ergreift der Gemeinderat die notwendigen Massnahmen gegen übermässigen Lärm. Die Umweltschutzfachstelle unterstützt die Gemeinden mit Empfehlungen und Beratungen.
+<sup>1</sup> Soweit weder eine kantonale Behörde noch eine Bundesbehörde zuständig ist, ergreift die Gemeinde die notwendigen Massnahmen gegen übermässigen Lärm. Die Umweltschutzfachstelle unterstützt die Gemeinden mit Empfehlungen und Beratungen.
 
-<sup>2</sup> Unter Vorbehalt von Artikel 20 vollzieht der Gemeinderat im Rahmen des Baubewilligungsverfahrens die Vorschriften der eidgenössischen Lärmschutzverordnung und erteilt die Zustimmung zu Bau und Änderung von lärmigen Anlagen, die keine Baubewilligung bzw. keine Bewilligung nach dem eidgenössischen Arbeitsgesetz benötigen.
+<sup>2</sup> Unter Vorbehalt von Artikel 20 vollzieht die Gemeinde im Rahmen des Baubewilligungsverfahrens die Vorschriften der eidgenössischen Lärmschutzverordnung[^art_19-1] und erteilt die Zustimmung zu Bau und Änderung von lärmigen Anlagen, die keine Baubewilligung bzw. keine Bewilligung nach dem eidgenössischen Arbeitsgesetz[^art_19-2] benötigen.
 
-<sup>3</sup> Der Gemeinderat kann seine Kontrollaufgaben auch Privaten übertragen.
+<sup>3</sup> Die Gemeinde kann ihre Kontrollaufgaben auch Privaten übertragen.
+
+[^art_19-1]: SR 814.41
+[^art_19-2]: SR 822.11
 
 #### Art. 19a Aufgaben der kantonalen Behörden <a id="art-19a"></a>
 
@@ -180,9 +195,12 @@ Vom 07.05.1989 (Stand 01.07.2011)
 
 ### 2.3. Umweltgefährdende Chemikalien und Organismen
 
-#### Art. 23 Aufgabe der Gemeinden <a id="art-23"></a>
+#### Art. 23 Aufgaben der Gemeinden <a id="art-23"></a>
 
-<sup>1</sup> Die Gemeinden sorgen in Zusammenarbeit mit der zuständigen kantonalen Verwaltungsbehörde für den Vollzug und die Kontrolle der im Rahmen der eidgenössischen Chemikalienrisikoreduktionsverordnung erlassenen Anwendungseinschränkungen von Dünger (Anhang 2.6 Ziff. 32 und 33). Die zuständige kantonale Verwaltungsbehörde koordiniert die Massnahmen der Gemeinden.
+<sup>1</sup> Die Gemeinden sorgen in Zusammenarbeit mit der zuständigen kantonalen Verwaltungsbehörde für den Vollzug und die Kontrolle der im Rahmen der eidgenössischen Chemikalienrisikoreduktionsverordnung (ChemRRV)[^art_23-1] und der Gewässerschutzverordnung (GSchV)[^art_23-2] erlassenen Anwendungseinschränkungen von Dünger (Anhang 2.6 Ziff. 32 und 33 ChemRRV und Art. 41c Abs. 3 GSchV). Die zuständige kantonale Verwaltungsbehörde koordiniert die Massnahmen der Gemeinden.
+
+[^art_23-1]: SR 814.81
+[^art_23-2]: SR 814.201
 
 #### Art. 24 Unkrautvertilgungsmittel <a id="art-24"></a>
 
@@ -192,9 +210,11 @@ Vom 07.05.1989 (Stand 01.07.2011)
 
 ### 2.4. Bodenschutz
 
-#### Art. 25 <a id="art-25"></a>
+#### Art. 25 Bodenschutz <a id="art-25"></a>
 
 <sup>1</sup> Das zuständige Departement sorgt für die Beobachtung der physikalischen und chemischen Belastung des Bodens im Kanton. Für den Erlass von Massnahmenplänen zur Verringerung der Schadstoff-Belastung des Bodens und zur Erhaltung der Bodenfruchtbarkeit ist der Regierungsrat zuständig.
+
+<sup>1a</sup> Das zuständige Departement kann Richtlinien über den Schutz des Bodens erlassen.
 
 <sup>2</sup> Die zuständige kantonale Verwaltungsbehörde veranlasst die erforderlichen Massnahmen im Sinne von Artikel 34 Absatz 1 des Bundesgesetzes, wenn die Bodenfruchtbarkeit langfristig nicht mehr gewährleistet ist.
 
@@ -214,7 +234,7 @@ Vom 07.05.1989 (Stand 01.07.2011)
 
 <sup>1</sup> Der Regierungsrat sorgt für den Aufbau und den Unterhalt der Dienste für den Katastrophenschutz und bezeichnet eine Melde- und Koordinationsstelle.
 
-<sup>2</sup> Die Kosten des Einsatzes des Katastrophenschutzes trägt grundsätzlich der Verursacher.
+<sup>2</sup> Die Kosten des Einsatzes des Katastrophenschutzes trägt grundsätzlich der Verursacher. Die zuständige kantonale Verwaltungsbehörde erlässt die entsprechenden Anordnungen.
 
 <sup>3</sup> Der Regierungsrat bezeichnet in der Vollzugsverordnung die im Sinne der Strahlenschutzverordnung zuständige Behörde.
 
@@ -238,17 +258,23 @@ Vom 07.05.1989 (Stand 01.07.2011)
 
 #### Art. 30 Aufgaben der Gemeinden <a id="art-30"></a>
 
-<sup>1</sup> Die Gemeinden sorgen dafür, dass die festen Siedlungsabfälle aus Haushalt, Gewerbe und Industrie durch getrennte Einsammlung, stoffgerechte Verwertung oder Beseitigung umweltschonend entsorgt werden. Sie können Betrieben und Privaten vorschreiben, dass wiederverwertbare oder kompostierbare Abfälle gesondert der Verwertung zu übergeben sind.
+<sup>1</sup> Die Gemeinden sorgen dafür, dass die festen Siedlungsabfälle aus Haushalt und Unternehmen gemäss den Vorgaben des Bundesrechts durch getrennte Einsammlung, stoffgerechte Verwertung oder Beseitigung umweltschonend entsorgt werden. Sie können Betrieben und Privaten vorschreiben, dass wiederverwertbare oder kompostierbare Abfälle gesondert der Verwertung zu übergeben sind.
 
 <sup>2</sup> Die Gemeinden erlassen ein Kehrichtreglement, das vom zuständigen Departement zu genehmigen ist.
 
 <sup>3</sup> Die Gemeinden finanzieren ihre Aufgaben auf dem Gebiet der Abfallentsorgung mit kostendeckenden Gebühren. Die Gebührentarife haben dem Verursacherprinzip Rechnung zu tragen.
 
+<sup>4</sup> Die Gemeinden sorgen für die notwendige Infrastruktur und die Durchführung von Sammlungen für Siedlungsabfall und verwertbare Abfälle.
+
+<sup>5</sup> Sie können bei Bauvorhaben vorschreiben, dass zentrale ober- oder unterirdische Sammelbehälter für Siedlungsabfall und einzelne verwertbare Abfälle errichtet werden und Vorgaben für deren Lage, den Bau, den Benutzerkreis, den Betrieb und die erforderlichen technischen Einrichtungen machen. Die Gemeinden regeln die massgebenden Kriterien im Abfallreglement.
+
+<sup>6</sup> Die Gemeinden können an die Errichtung und den Betrieb dieser Behälter Beiträge ausrichten.
+
 #### Art. 31 Aufgaben des Kantons <a id="art-31"></a>
 
-<sup>1</sup> Der Regierungsrat erlässt ein Konzept für die Abfallbewirtschaftung. Er überprüft alle fünf Jahre die Wirksamkeit der Massnahmenpläne und nimmt die erforderlichen Anpassungen vor.
+<sup>1</sup> Das zuständige Departement erlässt eine Abfallplanung. Es überprüft alle fünf Jahre die Wirksamkeit der Abfallplanung und nimmt die erforderlichen Anpassungen vor.
 
-<sup>2</sup> Das Konzept für die Abfallbewirtschaftung gibt den Bedarf an Entsorgungs- und Aufbereitungsanlagen an und hält deren mögliche Standorte fest.
+<sup>2</sup> Die Abfallplanung gibt den Bedarf an Entsorgungs- und Aufbereitungsanlagen an und hält deren mögliche Standorte fest.
 
 <sup>3</sup> Das zuständige Departement überwacht die Massnahmen der Gemeinden und erlässt dazu Weisungen. Es fördert insbesondere die Vermeidung und Verminderung von Abfällen.
 
@@ -256,7 +282,7 @@ Vom 07.05.1989 (Stand 01.07.2011)
 
 #### Art. 31a Pflichten der Verursacher und Inhaber von Abfällen <a id="art-31a"></a>
 
-<sup>1</sup> Die zuständige kantonale Verwaltungsbehörde kann die Verursacher von Abfällen verpflichten, ihre Abfälle geeigneten Entsorgungs- oder Verwertungsanlagen zuzuführen, wenn dies zur Sicherstellung einer stoffgerechten Behandlung nötig ist oder wenn ein Abgeber grössere Abfallmengen in einer weiter entfernten Anlage entsorgen bzw. verwerten will, obwohl eine näher gelegene Anlage dazu gleichermassen geeignet wäre.
+<sup>1</sup> Die zuständige kantonale Verwaltungsbehörde kann im Rahmen des Bundesrechts die Verursacher von Abfällen verpflichten, ihre Abfälle geeigneten Entsorgungs- oder Verwertungsanlagen zuzuführen, wenn dies zur Sicherstellung einer stoffgerechten Behandlung nötig ist oder wenn ein Abgeber grössere Abfallmengen in einer weiter entfernten Anlage entsorgen bzw. verwerten will, obwohl eine näher gelegene Anlage dazu gleichermassen geeignet wäre.
 
 <sup>2</sup> Kann der Inhaber von Abfällen nicht ermittelt werden oder kann er die Pflicht nach Artikel 32 Absatz 1 des Bundesgesetzes wegen Zahlungsunfähigkeit nicht erfüllen, so tragen grundsätzlich die Gemeinden die Kosten der Entsorgung. Ausnahmen regelt die landrätliche Verordnung.
 
@@ -274,17 +300,19 @@ Vom 07.05.1989 (Stand 01.07.2011)
 
 <sup>1</sup> Die Entsorgung von Sonderabfällen aus Industrie-, Gewerbe- und Landwirtschaftsbetrieben obliegt dem Verursacher.
 
-<sup>2</sup> Wer Gifte oder schadstoffhaltige Produkte verkauft, muss die entstandenen Abfälle oder Resten zurücknehmen und einer umweltgerechten Entsorgung zuführen.
+<sup>2</sup> Wer gefährliche Stoffe oder Zubereitungen im Sinne der Chemikaliengesetzgebung verkauft, muss die entstandenen Abfälle oder Reste von nicht gewerblichen Verwenderinnen und Verwendern zurücknehmen und einer umweltgerechten Entsorgung zuführen.
 
-<sup>3</sup> Fallen in einem privaten Haushalt kleine Mengen von Sonderabfällen an, müssen diese dem Verkäufer des ursprünglichen Produkts oder einer öffentlichen Sammelstelle übergeben werden.
+<sup>3</sup> Fallen in einem privaten Haushalt kleine Mengen von Sonderabfällen, gefährlichen Stoffen oder Zubereitungen an, müssen diese den Verkaufsstellen derartiger Produkte oder einer öffentlichen Sammelstelle übergeben werden. Die Verkaufsstellen sind verpflichtet, diese Abfälle anzunehmen und korrekt zu entsorgen.
 
-<sup>4</sup> Der Kanton sorgt zusammen mit den Betroffenen für die Einrichtung von Sammelstellen für Sonderabfälle aus Haushaltungen. Die landrätliche Verordnung regelt die Einzelheiten.
+<sup>4</sup> Der Kanton bzw. ab dem 1. Juli 2021 die Gemeinden sorgen dafür, dass Sonderabfälle aus Haushalten und nicht betriebsspezifische Sonderabfälle bis zu 20 Kilogramm pro Anlieferung aus Unternehmen mit weniger als zehn Vollzeitstellen getrennt gesammelt und entsorgt werden. Sie sorgen für die Bereitstellung der notwendigen Infrastruktur, insbesondere für die Einrichtung von Sammelstellen.
+
+<sup>5</sup> Die Gemeinden können sich für die Sammlung von Sonderabfällen zusammenschliessen oder Dritte damit beauftragen.
 
 #### Art. 34 Deponien und andere durch Abfälle belastete Standorte <a id="art-34"></a>
 
-<sup>1</sup> Das zuständige Departement erstellt ein öffentlich zugängliches Verzeichnis der Deponien und der anderen durch Abfälle belasteten Standorte im Kantonsgebiet.
+<sup>1</sup> Das zuständige Departement erstellt ein öffentlich zugängliches Verzeichnis der Deponien und der anderen durch Abfälle belasteten Standorte im Kantonsgebiet. Die zuständige kantonale Verwaltungsbehörde sorgt dafür, dass die nötigen Untersuchungen dieser Standorte durchgeführt werden.
 
-<sup>2</sup> Es sorgt dafür, dass Deponien und andere durch Abfälle belastete Standorte saniert werden, wenn sie zu schädlichen oder lästigen Einwirkungen führen oder die konkrete Gefahr besteht, dass solche Einwirkungen entstehen.
+<sup>2</sup> Das zuständige Departement sorgt dafür, dass Deponien und andere durch Abfälle belastete Standorte saniert werden, wenn sie zu schädlichen oder lästigen Einwirkungen führen oder die konkrete Gefahr besteht, dass solche Einwirkungen entstehen.
 
 <sup>3</sup> Die Pflicht zur Kostentragung bei Sanierungen richtet sich nach Artikel 32d des Bundesgesetzes.
 
@@ -305,6 +333,34 @@ Vom 07.05.1989 (Stand 01.07.2011)
 <sup>2</sup> Findet sich zum Betrieb einer Entsorgungsanlage weder eine private Trägerschaft noch eine Gemeinde oder ein Gemeindeverband, so kann der Kanton entsprechende Anlagen erstellen und nötigenfalls selbst betreiben.
 
 <sup>3</sup> Der Landrat erlässt die näheren Bestimmungen.
+
+### 2.7. Invasive gebietsfremde Organismen
+
+#### Art. 36a Melde- und Bekämpfungspflicht <a id="art-36a"></a>
+
+<sup>1</sup> Der Kanton kann die an Grundstücken berechtigten Personen verpflichten, den zuständigen Behörden invasive gebietsfremde Organismen auf ihrem Grundstück zu melden.
+
+<sup>2</sup> Er kann sie, ergänzend zu den bundesrechtlichen Bestimmungen, zur Bekämpfung invasiver gebietsfremder Organismen auf dem entsprechenden Grundstück verpflichten, sofern zu erwarten ist, dass durch das Vorhandensein der jeweiligen Organismen oder ihre Ausbreitung Schutzgüter gemäss Artikel 52 der Freisetzungsverordnung[^art_36a-1] beeinträchtigt werden.
+
+<sup>3</sup> Der Kanton leistet an die Kosten dieser Bekämpfungsmassnahmen einen finanziellen Beitrag.
+
+<sup>4</sup> Der Kanton übernimmt die Kosten von Pilotversuchen zur Bekämpfung von invasiven gebietsfremden Arten.
+
+<sup>5</sup> Der Landrat regelt die Einzelheiten der Meldepflicht, die Voraussetzungen und den Umfang der Bekämpfungspflicht, die Bemessung der Kantonsbeiträge an Bekämpfungsmassnahmen und die Definition von Pilotversuchen.
+
+[^art_36a-1]: SR 814.911
+
+#### Art. 36b Aufgaben des Kantons <a id="art-36b"></a>
+
+<sup>1</sup> Die zuständige kantonale Verwaltungsbehörde:
+
+- a. informiert die Öffentlichkeit über den Umgang mit invasiven gebietsfremden Organismen;
+- b. erfasst die Standorte von invasiven gebietsfremden Organismen in einem Verzeichnis;
+- c. ordnet die notwendigen Bekämpfungsmassnahmen gemäss der Freisetzungsverordnung an.
+
+#### Art. 36c Aufgaben der Gemeinden <a id="art-36c"></a>
+
+<sup>1</sup> Die Gemeinden sorgen im Rahmen der Abfallentsorgung dafür, dass Kleinmengen an invasiven gebietsfremden Organismen aus Haushalten korrekt entsorgt werden können.
 
 ## 3. Schlussbestimmungen
 
@@ -329,7 +385,7 @@ Vom 07.05.1989 (Stand 01.07.2011)
 
 <sup>1</sup> Für Kontrollen und besondere Dienstleistungen nach diesem Gesetz und den zugehörigen Ausführungsvorschriften werden Gebühren erhoben.
 
-<sup>2</sup> Der Regierungsrat erlässt eine Gebührenverordnung.
+<sup>2</sup> …
 
 ### Art. 40 Strafbestimmungen <a id="art-40"></a>
 
