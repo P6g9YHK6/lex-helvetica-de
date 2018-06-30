@@ -4,7 +4,7 @@ nr: "VII D/11/1"
 title: "Einführungsgesetz zum Bundesgesetz über den Strassenverkehr"
 short: "EG SVG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-D.11.1"
-version_date: "2012-01-01"
+version_date: "2018-07-01"
 type: "Gesetz"
 adopted: "1985-05-05"
 in_force_since: "2004-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EG SVG)
 
-Vom 05.05.1985 (Stand 01.01.2012)
+Vom 05.05.1985 (Stand 01.07.2018)
 
 (Erlassen von der Landsgemeinde am 5. Mai 1985)
 
@@ -111,13 +111,14 @@ Vom 05.05.1985 (Stand 01.01.2012)
 
 ### Art. 10 Verwendung des Steuerertrages <a id="art-10"></a>
 
-<sup>1</sup> Ein Sechstel der Verkehrssteuern wird gemäss Artikel 48 des Strassengesetzes[^art_10-1] auf die Ortsgemeinden als Beitrag an die Unterhaltskosten der Gemeindestrassen gemäss einem vom Landrat aufzustellenden Schlüssel verteilt.
+<sup>1</sup> Die Verkehrssteuern sind zur Deckung der mit dem Strassenverkehr zusammenhängenden Kosten zu verwenden.
 
-<sup>2</sup> Von den übrig bleibenden fünf Sechsteln werden 10 Prozent für die Verzinsung und Abschreibung der Anlagekosten der für den Einzug von Strassenverkehrsabgaben und Gebühren zuständigen Behörde und 15 Prozent für die Verzinsung und Abschreibung der Kantonsleistung (Darlehen und à fonds perdu Beitrag) für die Erneuerung der Standseilbahn Linthal-Braunwald verwendet.
+<sup>2</sup> Sie werden wie folgt aufgeteilt:
 
-<sup>3</sup> Der übrig bleibende Teil der Verkehrssteuern sowie die andern Erträge des Strassenverkehrsamtes werden für die laufenden Kosten der für den Einzug von Strassenverkehrsabgaben und Gebühren zuständigen Behörde, der Kantonsstrassen sowie für die Tilgung der Strassenbauschuld verwendet.
+- a. fünf Sechstel zugunsten des Kantons;
+- b. ein Sechstel zugunsten der Gemeinden.
 
-[^art_10-1]: GS [VII C/11/1](https://gesetze.gl.ch/data/VII-C.11.1/de)
+<sup>3</sup> Der den Gemeinden zustehende Anteil wird gemäss einem vom Landrat definierten Schlüssel verteilt.
 
 ### Art. 11 Strassenverkehrsgebühren <a id="art-11"></a>
 
@@ -203,3 +204,8 @@ SBE II/9 438
 | 01.05.2011 | 01.01.2012 | Art. 8a | eingefügt | SBE XII/2 120 |
 | 01.05.2011 | 01.01.2012 | Art. 11a | eingefügt | SBE XII/2 120 |
 | 01.05.2011 | 01.01.2012 | Art. 15 | aufgehoben | SBE XII/2 120 |
+| 06.05.2018 | 01.07.2018 | Art. 10 Abs. 1 | geändert | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 10 Abs. 2 | geändert | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 10 Abs. 2, a. | eingefügt | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 10 Abs. 2, b. | eingefügt | SBE 2018 28 |
+| 06.05.2018 | 01.07.2018 | Art. 10 Abs. 3 | geändert | SBE 2018 28 |
