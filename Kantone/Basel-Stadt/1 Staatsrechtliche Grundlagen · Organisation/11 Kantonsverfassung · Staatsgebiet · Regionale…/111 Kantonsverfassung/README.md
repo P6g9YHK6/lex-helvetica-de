@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [111.100](111.100%20Verfassung%20des%20Kantons%20Basel-Stadt.md) | Verfassung des Kantons Basel-Stadt |  | 2000-07-01 | 2017-07-01 ([BS 2016-040](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/317/pdf_file)) |
+| [111.100](111.100%20Verfassung%20des%20Kantons%20Basel-Stadt.md) | Verfassung des Kantons Basel-Stadt |  | 2000-07-01 | 2018-07-05 ([BS 2016-139](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/562/pdf_file)) |
