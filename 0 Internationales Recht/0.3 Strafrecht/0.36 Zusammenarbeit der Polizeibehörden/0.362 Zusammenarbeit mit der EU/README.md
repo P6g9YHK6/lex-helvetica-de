@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 78](https://img.shields.io/badge/Erlasse-78-A3261F)
+![Erlasse: 79](https://img.shields.io/badge/Erlasse-79-A3261F)
 
 ## Erlasse
 
@@ -86,3 +86,4 @@
 | [0.362.380.073](0.362.380.073%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%202017-850%E2%80%A6%20%282017%29.md) | Notenaustausch vom 7. Juni 2017 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) 2017/850 zur Änderung der Verordnung (EG) Nr. 539/2001 zur Aufstellung der Liste der Drittländer, deren Staatsangehörige beim Überschreiten der Aussengrenzen im Besitz eines Visums sein müssen (Weiterentwicklung des Schengen-Besitzstands) |  | 2017-06-07 | 2017-06-07 ([AS 2017 3531](https://fedlex.data.admin.ch/eli/oc/2017/387)) |
 | [0.362.380.074](0.362.380.074%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%202017-1370%E2%80%A6%20%282017%29.md) | Notenaustausch vom 17. August 2017 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) 2017/1370 zur Änderung der Verordnung (EG) Nr. 1683/95 über eine einheitliche Visagestaltung (Weiterentwicklung des Schengen-Besitzstands) |  | 2017-08-17 | 2017-08-17 ([AS 2017 4851](https://fedlex.data.admin.ch/eli/oc/2017/523)) |
 | [0.362.380.075](0.362.380.075%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%202017-1954%E2%80%A6%20%282017%29.md) | Notenaustausch vom 13. Dezember 2017 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) 2017/1954 zur Änderung der Verordnung (EG) Nr. 1030/2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatsangehörige (Weiterentwicklung des Schengen-Besitzstands) |  | 2017-12-13 | 2017-12-13 ([AS 2018 23](https://fedlex.data.admin.ch/eli/oc/2018/10)) |
+| [0.362.380.076](0.362.380.076%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%20Nr.%E2%80%A6%20%282017%29.md) | Notenaustausch vom 19. September 2017 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) Nr. 514/2014 zur Festlegung allgemeiner Bestimmungen für den Asyl-, Migrations- und Integrationsfonds (Weiterentwicklung des Schengen-Besitzstands) |  | 2018-07-17 | 2018-07-17 ([AS 2018 2817](https://fedlex.data.admin.ch/eli/oc/2018/429)) |
