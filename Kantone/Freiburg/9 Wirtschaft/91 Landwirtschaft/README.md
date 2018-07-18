@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [910](910%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="910%20Allgemeine%20Bestimmungen/910.1%20Landwirtschaftsgesetz%20%28LandwG%29.md">910.1</a> Landwirtschaftsgesetz<br>📄 <a href="910%20Allgemeine%20Bestimmungen/910.11%20Landwirtschaftsreglement%20%28LandwR%29.md">910.11</a> Landwirtschaftsreglement<br>📄 <a href="910%20Allgemeine%20Bestimmungen/910.311%20Verordnung%20ILFD%20%C3%BCber%20die%20%C3%B6rtlichen%20Landwirtschaftsverantwortlichen.md">910.311</a> Verordnung ILFD über die örtlichen Landwirtschaftsverantwortlichen<br>📄 <a href="910%20Allgemeine%20Bestimmungen/910.61%20Ausf%C3%BChrungsbeschluss%20zur%20Bundesverordnung%20%C3%BCber%20die%20Deklaration%20f%C3%BCr%20landwirtschaftliche%20Erzeugnisse%E2%80%A6.md">910.61</a> Ausführungsbeschluss zur Bundesverordnung über die Deklaration für landwirtschaftliche Erzeugnisse aus in der Schweiz verbotener Produktion</details> |
-| [911](911%20Bildung%20und%20Forschung/) | Bildung und Forschung | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="911%20Bildung%20und%20Forschung/911.1%20Landwirtschaftliches%20Institut%20des%20Kantons%20Freiburg/">911.1</a> Landwirtschaftliches Institut des Kantons Freiburg (3)<br>📂 <a href="911%20Bildung%20und%20Forschung/911.2%20Andere%20landwirtschaftliche%20Schulen/">911.2</a> Andere landwirtschaftliche Schulen (1)</details> |
+| [911](911%20Bildung%20und%20Forschung/) | Bildung und Forschung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="911%20Bildung%20und%20Forschung/911.1%20Landwirtschaftliches%20Institut%20des%20Kantons%20Freiburg/">911.1</a> Landwirtschaftliches Institut des Kantons Freiburg (3)</details> |
 | [912](912%20Pflanzenbau/) | Pflanzenbau | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="912%20Pflanzenbau/912.4%20Rebbau/">912.4</a> Rebbau (3)<br>📂 <a href="912%20Pflanzenbau/912.5%20Pflanzenschutz/">912.5</a> Pflanzenschutz (3)</details> |
 | [913](913%20Tierwirtschaftliche%20Produktion/) | Tierwirtschaftliche Produktion | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="913%20Tierwirtschaftliche%20Produktion/913.4%20Bienen/">913.4</a> Bienen (3)</details> |
 | [914](914%20Tierseuchen%2C%20Viehversicherung%20und%20Viehhandel/) | Tierseuchen, Viehversicherung und Viehhandel | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="914%20Tierseuchen%2C%20Viehversicherung%20und%20Viehhandel/914.1%20Bek%C3%A4mpfung%20von%20Tierseuchen/">914.1</a> Bekämpfung von Tierseuchen (9)<br>📂 <a href="914%20Tierseuchen%2C%20Viehversicherung%20und%20Viehhandel/914.2%20Viehversicherung%20und%20andere%20Tierversicherungen/">914.2</a> Viehversicherung und andere Tierversicherungen (3)</details> |
