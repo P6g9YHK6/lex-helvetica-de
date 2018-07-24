@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [0.443.934.9](0.443.934.9%20Vereinbarung%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20auf%20dem%20Gebiet%20des%20Films%20%282004%29.md) | Vereinbarung vom 7. Dezember 2004 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Französischen Republik auf dem Gebiet des Films (mit Anhängen) |  | 2005-10-01 | 2005-10-01 ([AS 2005 4671](https://fedlex.data.admin.ch/eli/oc/2005/613)) |
 | [0.443.945.4](0.443.945.4%20Koproduktionsabkommen%20mit%20Italien%20auf%20dem%20Gebiet%20des%20Films%20%281990%29.md) | Koproduktionsabkommen vom 15. Mai 1990 zwischen der Schweiz und Italien auf dem Gebiet des Films |  | 1993-12-23 | 2007-07-10 ([AS 2007 4109](https://fedlex.data.admin.ch/eli/oc/2007/546)) |
 | [0.443.951.8](0.443.951.8%20Abkommen%20mit%20der%20Regierung%20des%20Grossherzogtums%20Luxemburg%20auf%E2%80%A6%20%28Koproduktionsabkommen%20mit%20Luxemburg%29.md) | Abkommen vom 15. Mai 2011 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung des Grossherzogtums Luxemburg auf dem Gebiet des Films (Koproduktionsabkommen zwischen der Schweiz und Luxemburg) (mit Anhängen) |  | 2013-08-01 | 2013-08-01 ([AS 2013 2655](https://fedlex.data.admin.ch/eli/oc/2013/539)) |
+| [0.443.956.3](0.443.956.3%20Filmkoproduktionsabkommen%20mit%20den%20Vereinigten%20Staaten%20von%20Mexiko%20%282017%29.md) | Filmkoproduktionsabkommen vom 24. August 2017 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Staaten von Mexiko (mit Anhang) |  | 2018-07-25 | 2018-07-25 ([AS 2018 2703](https://fedlex.data.admin.ch/eli/oc/2018/398)) |
