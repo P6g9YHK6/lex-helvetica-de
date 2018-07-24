@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -15,4 +15,5 @@
 | [0.444.132.11](0.444.132.11%20Vereinbarung%20mit%20der%20Regierung%20der%20Arabischen%20Republik%20%C3%84gypten%20%C3%BCber%20die%20rechtswidrige%20Einfuhr%E2%80%A6%20%282010%29.md) | Vereinbarung vom 14. April 2010 zwischen dem Schweizerischen Bundesrat und der Regierung der Arabischen Republik Ägypten über die rechtswidrige Einfuhr und Durchfuhr sowie die Rückführung von Altertümern in deren Herkunftsland (mit Anhang) |  | 2011-02-20 | 2011-02-20 ([AS 2011 1711](https://fedlex.data.admin.ch/eli/oc/2011/257)) |
 | [0.444.137.21](0.444.137.21%20Vereinbarung%20zwischen%20dem%20Bundesrat%20der%20Schweizerischen%20Eidgenossenschaft%20und%20der%20Regierung%E2%80%A6%20%282007%29.md) | Vereinbarung vom 15. Mai 2007 zwischen dem Bundesrat der Schweizerischen Eidgenossenschaft und der Regierung der Hellenischen Republik über die Einfuhr, die Durchfuhr und die Rückführung von Kulturgut (mit Anhängen) |  | 2011-04-13 | 2011-04-13 ([AS 2011 1537](https://fedlex.data.admin.ch/eli/oc/2011/223)) |
 | [0.444.145.41](0.444.145.41%20Vereinbarung%20mit%20der%20Regierung%20der%20Republik%20Italien%20%C3%BCber%20die%20Einfuhr%20und%20die%20R%C3%BCckf%C3%BChrung%E2%80%A6%20%282006%29.md) | Vereinbarung vom 20. Oktober 2006 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Italien über die Einfuhr und die Rückführung von Kulturgut (mit Anhang) |  | 2008-04-27 | 2008-04-27 ([AS 2008 2023](https://fedlex.data.admin.ch/eli/oc/2008/287)) |
+| [0.444.156.31](0.444.156.31%20Vereinbarung%20mit%20der%20Regierung%20der%20Vereinigten%20Mexikanischen%20Staaten%20%C3%BCber%20die%20Einfuhr%E2%80%A6%20%282017%29.md) | Vereinbarung vom 24. August 2017 zwischen dem Schweizerischen Bundesrat und der Regierung der Vereinigten Mexikanischen Staaten über die Einfuhr und Rückführung von Kulturgut (mit Anhängen) |  | 2018-07-25 | 2018-07-25 ([AS 2018 2713](https://fedlex.data.admin.ch/eli/oc/2018/399)) |
 | [0.444.164.11](0.444.164.11%20Vereinbarung%20mit%20der%20Regierung%20der%20Republik%20Peru%20%C3%BCber%20die%20Zusammenarbeit%20zur%20Verh%C3%BCtung%E2%80%A6%20%282016%29.md) | Vereinbarung vom 12. Juli 2016 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Peru über die Zusammenarbeit zur Verhütung des rechtswidrigen Handels mit Kulturgütern (mit Anhängen) |  | 2016-10-19 | 2016-10-19 ([AS 2016 3503](https://fedlex.data.admin.ch/eli/oc/2016/590)) |
