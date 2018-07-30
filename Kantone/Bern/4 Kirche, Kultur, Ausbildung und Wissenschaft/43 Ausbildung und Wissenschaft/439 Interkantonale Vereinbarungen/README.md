@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 71](https://img.shields.io/badge/Erlasse-71-A3261F)
+![Erlasse: 69](https://img.shields.io/badge/Erlasse-69-A3261F)
 
 ## Bereiche
 
@@ -46,7 +46,6 @@
 | [439.38](439.38%20Gesetz%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20f%C3%BCr%20Schulen%E2%80%A6.md) | Gesetz betreffend den Beitritt zur Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte |  | 2008-08-01 | 2013-08-01 |
 | [439.51](439.51%20Regierungsratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Vereinbarung%20zwischen%20den%20Kantonen%20Bern%E2%80%A6%20%28IKOLAB%29.md) | Regierungsratsbeschluss betreffend den Beitritt zur Vereinbarung zwischen den Kantonen Bern und Jura zur Errichtung der interjurassischen Kommission für land- und hauswirtschaftliche Berufsbildung (IKOLAB) |  | 2007-01-01 | 2007-01-01 |
 | [439.52](439.52%20Regierungsratsbeschluss%20betreffend%20den%20Vertrag%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%E2%80%A6%20%28MIKT%29.md) | Regierungsratsbeschluss betreffend den Vertrag zwischen den Kantonen Bern und Jura über das interjurassische Zentrum für Medien und Informations- und Kommunikationstechnologien (MIKT) |  | 2007-03-01 | 2007-03-01 |
-| [439.53](439.53%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Einf%C3%BChrung%E2%80%A6%20%28FEUV%29.md) | Grossratsbeschluss über den Beitritt zur interkantonalen Vereinbarung über die Einführung des Französischunterrichts ab dem 3. und des Englischunterrichts ab dem 5. Schuljahr sowie die gemeinsame Entwicklung des Fremdsprachenunterrichts (FEUV) |  | 2006-08-01 | 2006-08-01 |
 | [439.12-1](439.12-1%20Vertrag%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%20%C3%BCber%20die%20Sekundarschule%20La%20Courtine%20in%20Bellelay.md) | Vertrag zwischen den Kantonen Bern und Jura über die Sekundarschule La Courtine in Bellelay |  | 2002-01-01 | 2002-01-01 |
 | [439.121-1](439.121-1%20Convention%20entre%20le%20Canton%20de%20Berne%20et%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20concernant%20les%20%C3%A9colages%20li%C3%A9s%E2%80%A6.md) | Convention entre le Canton de Berne et la République et Canton du Jura concernant les écolages liés aux fréquentations scolaires transfrontalières dans le cadre de la scolarité obligatoire |  | 2016-08-01 | 2016-08-01 |
 | [439.13-1](439.13-1%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1988-11-22 | 1988-11-22 |
@@ -73,4 +72,3 @@
 | [439.38-1](439.38-1%20Interkantonale%20Vereinbarung%20f%C3%BCr%20Schulen%20mit%20spezifisch-strukturierten%20Angeboten%20f%C3%BCr%20Hochbegabte.md) | Interkantonale Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte |  | 2015-08-01 | 2015-08-01 |
 | [439.51-1](439.51-1%20Vereinbarung%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%20zur%20Errichtung%20der%20interjurassischen%E2%80%A6%20%28IKOLAB%29.md) | Vereinbarung zwischen den Kantonen Bern und Jura zur Errichtung der interjurassischen Kommission für die land- und hauswirtschaftliche Berufsbildung (IKOLAB) |  | 2007-01-01 | 2007-01-01 |
 | [439.52-1](439.52-1%20Vertrag%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%20%C3%BCber%20das%20interjurassische%20MIKT-Zentrum.md) | Vertrag zwischen den Kantonen Bern und Jura über das interjurassische MIKT-Zentrum |  | 2007-03-01 | 2007-03-01 |
-| [439.53-1](439.53-1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Franz%C3%B6sischunterrichts%20ab%20dem%203.%E2%80%A6%20%28FEUV%29.md) | Interkantonale Vereinbarung über die Einführung des Französischunterrichts ab dem 3. und des Englischunterrichts ab dem 5. Schuljahr sowie die gemeinsame Entwicklung des Fremdsprachenunterrichts | FEUV | 2014-08-01 | 2014-08-01 |
