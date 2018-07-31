@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [405.112](405.112%20Verordnung%20%C3%BCber%20die%20Schuldienste%20%28V%20Schuldienste%29.md) | Verordnung über die Schuldienste | V Schuldienste | 2018-01-01 | 2018-01-01 ([AG 2017/8-03](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1109/pdf_file)) |
+| [405.112](405.112%20Verordnung%20%C3%BCber%20die%20Schuldienste%20%28V%20Schuldienste%29.md) | Verordnung über die Schuldienste | V Schuldienste | 2018-01-01 | 2018-08-01 ([AG 2019/2-03](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1353/pdf_file)) |
