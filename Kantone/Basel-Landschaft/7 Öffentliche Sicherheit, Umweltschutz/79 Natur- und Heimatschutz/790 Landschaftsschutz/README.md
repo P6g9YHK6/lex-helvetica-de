@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 134](https://img.shields.io/badge/Erlasse-134-A3261F)
+![Erlasse: 135](https://img.shields.io/badge/Erlasse-135-A3261F)
 
 ## Erlasse
 
@@ -140,5 +140,6 @@
 | [790.527](790.527%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABHelfenbergr%C3%BCttenen%C2%BB%2C%20Langenbruck.md) | Verordnung über das Naturschutzgebiet «Helfenbergrüttenen», Langenbruck |  | 2016-10-01 | 2016-10-01 ([BL 2016.039](https://bl.clex.ch/api/de/change_documents/file_dictionaries/282/pdf_file)) |
 | [790.528](790.528%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSchafmatt%C2%BB%2C%20Oltingen.md) | Verordnung über das Naturschutzgebiet «Schafmatt», Oltingen |  | 2017-10-01 | 2017-10-01 ([BL 2017.050](https://bl.clex.ch/api/de/change_documents/file_dictionaries/383/pdf_file)) |
 | [790.529](790.529%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBl%C3%BCemlisalp%C2%BB%2C%20Waldenburg.md) | Verordnung über das Naturschutzgebiet «Blüemlisalp», Waldenburg |  | 2018-01-01 | 2018-01-01 ([BL 2017.073](https://bl.clex.ch/api/de/change_documents/file_dictionaries/407/pdf_file)) |
+| [790.530](790.530%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBirshollen%C2%BB%2C%20Laufen.md) | Verordnung über das Naturschutzgebiet «Birshollen», Laufen |  | 2018-08-01 | 2018-08-01 ([BL 2018.043](https://bl.clex.ch/api/de/change_documents/file_dictionaries/472/pdf_file)) |
 | [790.531](790.531%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABHolzmatt%C2%BB%2C%20Biel-Benken.md) | Verordnung über das Naturschutzgebiet «Holzmatt», Biel-Benken |  | 2018-08-01 | 2018-08-01 ([BL 2018.042](https://bl.clex.ch/api/de/change_documents/file_dictionaries/471/pdf_file)) |
 | [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 1995-11-01 ([BL 2025.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1221/pdf_file)) |
