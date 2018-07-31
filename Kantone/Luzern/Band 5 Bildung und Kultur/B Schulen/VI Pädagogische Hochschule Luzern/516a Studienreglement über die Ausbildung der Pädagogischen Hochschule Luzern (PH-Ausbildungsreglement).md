@@ -4,7 +4,7 @@ nr: "516a"
 title: "Studienreglement über die Ausbildung der Pädagogischen Hochschule Luzern"
 short: "PH-Ausbildungsreglement"
 link: "https://srl.lu.ch/app/de/texts_of_law/516a"
-version_date: "2017-08-01"
+version_date: "2018-08-01"
 type: "Reglement"
 adopted: "2013-09-20"
 in_force_since: "2013-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PH-Ausbildungsreglement)
 
-vom 20.09.2013 (Stand 01.08.2017)
+vom 20.09.2013 (Stand 01.08.2018)
 
 Der Rektor der Pädagogischen Hochschule Luzern,
 
@@ -69,6 +69,14 @@ beschliesst:
 
 [^art_4-1]: Reglement über die Anerkennung der Lehrdiplome für Maturitätsschulen vom 4. Juni 1998 (Ziff. 4.2.2.1. [Erlasssammlung der EDK](http://www.edk.ch)); Reglement über die Anerkennung der Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik) vom 12. Juni 2008 (Ziff. 4.2.2.2. Erlasssammlung der EDK); Richtlinien für den Vollzug des Reglements über die Anerkennung der Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik) vom 11. September 2008 (Ziff. 4.2.2.2.1. Erlasssammlung der EDK); Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe vom 10. Juni 1999 (Ziff. 4.2.2.3. Erlasssammlung der EDK); Richtlinien für die Anerkennung von Lehrbefähigungen für zusätzliche Fächer und zusätzliche Klassenstufen der Vorschul- und Primarstufe sowie für zusätzliche Fächer der Sekundarstufe I vom 28. Oktober 2010 (Ziff. 4.2.2.3.1. Erlasssammlung der EDK); Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I vom 26. August 1999 (Ziff. 4.2.2.4. Erlasssammlung der EDK); Richtlinien für die Anerkennung einer Ausbildung zur Lehrperson der Sekundarstufe I auf Masterstufe für Lehrpersonen der Vorschul- und Primarstufe sowie der Primarstufe vom 28. Oktober 2010 (Ziff. 4.2.2.4.1. Erlasssammlung der EDK). Auf diese Erlasse wird im Folgenden nicht mehr hingewiesen.
 
+#### Art. 4a Persönliche Voraussetzungen für die Aufnahme <a id="art-4a"></a>
+
+<sup>1</sup> Bewerberinnen und Bewerber müssen für die Aufnahme in einen Studiengang der PH Luzern die persönlichen Voraussetzungen, die für die Ausübung des Lehrberufs erforderlich sind, erfüllen.
+
+<sup>2</sup> Für die Abklärung der persönlichen Voraussetzungen der Bewerberinnen und Bewerber kann ein aktueller Auszug aus dem Strafregister verlangt werden. Bei Wohnsitz im Ausland ist eine gleichwertige Urkunde vorzulegen. Die Rektorin oder der Rektor kann von den Bewerberinnen und Bewerbern zusätzliche Auskünfte und Unterlagen verlangen.
+
+<sup>3</sup> Die Aufnahme in einen Studiengang der PH Luzern wird verweigert, wenn die persönlichen Voraussetzungen fehlen.
+
 #### Art. 5 Ausländische Vorbildung <a id="art-5"></a>
 
 <sup>1</sup> Die Anerkennung von ausländischen Vorbildungen für die Aufnahme in einen Studiengang der PH Luzern richtet sich nach den Empfehlungen der Rektorenkonferenz der schweizerischen Hochschulen.
@@ -96,7 +104,7 @@ beschliesst:
 <sup>1</sup> Die Zulassung zum Studium im Studiengang Fachdidaktik setzt voraus:
 
 - a. einen universitären Lizentiats-, Master-, oder Bachelorabschluss in der entsprechenden Studienrichtung sowie fachwissenschaftliche und fachdidaktische Studienleistungen im Umfang von mindestens 60 ECTS-Punkten im Fach der entsprechenden Studienrichtung oder
-- b. bei Bewerberinnen und Bewerbern, welche ein EDK-anerkanntes Lehrdiplom, einen Bachelorabschluss Sekundarstufe I einer pädagogischen Hochschule oder einen universitären Bachelorabschluss in Erziehungswissenschaften vorweisen:
+- b. bei Bewerberinnen und Bewerbern, welche einen Bachelorabschluss Kindergarten und Unterstufe der Primarschule, Primarstufe oder Sekundarstufe I einer pädagogischen Hochschule oder einen universitären Bachelorabschluss in Erziehungswissenschaften vorweisen:
   - 1. für die Studienrichtung Geschichtsdidaktik und öffentliche Geschichtsvermittlung fachwissenschaftliche und fachdidaktische Studienleistungen im Umfang von mindestens 36 ECTS-Punkten im Fach der entsprechenden Studienrichtung oder
   - 2. für die Studienrichtung Natur, Mensch, Gesellschaft und Nachhaltige Entwicklung fachwissenschaftliche und fachdidaktische Studienleistungen im Umfang von mindestens 30 ECTS-Punkten im Fach der entsprechenden Studienrichtung.
 
@@ -104,7 +112,7 @@ beschliesst:
 
 #### Art. 8 Sprachennachweis <a id="art-8"></a>
 
-<sup>1</sup> Von Bewerberinnen und Bewerbern, deren Erstsprache nicht Deutsch ist und welche die für die Aufnahme anerkannten Vorbildungsausweise nicht an einer Schule mit der Unterrichtssprache Deutsch erworben haben, wird ein Nachweis der Sprachkompetenz in Deutsch mündlich und schriftlich, in der Regel auf dem Niveau C2 des gemeinsamen Europäischen Referenzrahmens für Sprachen, verlangt.
+<sup>1</sup> Von Bewerberinnen und Bewerbern eines EDK-anerkannten Studiengangs, deren Erstsprache nicht Deutsch ist, wird ein Nachweis der Sprachkompetenz in Deutsch mündlich und schriftlich, in der Regel auf dem Niveau C2 des gemeinsamen Europäischen Referenzrahmens für Sprachen, verlangt. Bewerberinnen und Bewerber, welche die für die Aufnahme anerkannten Vorbildungsausweise an einer Schule mit der Unterrichtssprache Deutsch erworben haben, können davon ausgenommen werden.
 
 #### Art. 9 Aufnahme mit Karenzfrist <a id="art-9"></a>
 
@@ -158,7 +166,7 @@ beschliesst:
 - c. Prüfungen in drei Fächern aus dem Fachbereich Naturwissenschaften,
 - d. Prüfungen in zwei Fächern aus dem Fachbereich Geistes- und Sozialwissenschaften,
 - e. Prüfungen in zwei Fächern aus dem Fachbereich Gestaltung, Musik, Bewegung und Sport sowie
-- f. im erweiterten Aufnahmeverfahren für die Sekundarstufe I das Verfassen von zwei Vertiefungsarbeiten.
+- f. im erweiterten Aufnahmeverfahren für die Sekundarstufe I das Verfassen einer Vertiefungsarbeit.
 
 <sup>3</sup> Die Leiterin oder der Leiter Erweitertes Aufnahmeverfahren kann eine Bewerberin oder einen Bewerber von den Prüfungen gemäss Absatz 2b bis e aufgrund der Vorbildung befreien.
 
@@ -178,7 +186,7 @@ beschliesst:
 - b. höchstens zwei Noten der Fachbereiche unter 4,0 liegen,
 - c. die Summe der Notenabweichungen aller Fachbereiche von 4,0 nach unten nicht mehr als 1 Punkt beträgt,
 - d. die Fachbereiche Deutsch und Französisch oder Englisch je mit mindestens der Note 4,0 bewertet wurden und
-- e. die Vertiefungsarbeiten im erweiterten Aufnahmeverfahren für die Sekundarstufe I je mit mindestens der Note 4,0 bewertet wurden.
+- e. die Vertiefungsarbeit im erweiterten Aufnahmeverfahren für die Sekundarstufe I mit mindestens der Note 4,0 bewertet wurde.
 
 <sup>1<sup>bis</sup></sup> Die Aufnahmeprüfung «sur dossier» ist bestanden, wenn das Bewerbungsdossier, die Einzelarbeit und die Prüfungsgespräche mit «erfüllt» bewertet wurden.
 
@@ -205,9 +213,11 @@ beschliesst:
 
 <sup>2</sup> Die Regelstudiendauer beträgt für die Studiengänge Kindergarten und Unterstufe der Primarschule, Primarstufe sowie für das berufsbegleitende Studium im Studiengang Schulische Heilpädagogik je sechs Semester, für das Vollzeitstudium im Studiengang Schulische Heilpädagogik vier Semester, für den Studiengang Sekundarstufe I neun Semester sowie für den Studiengang Lehrdiplom Sekundarstufe II für Maturitätsschulen zwei Semester. Das Studium muss spätestens ein Jahr nach Ablauf der doppelten Regelstudiendauer beendet sein. Studierende, welche das Studium bis dahin nicht beendet haben, werden von der PH Luzern ausgeschlossen. Aus wichtigen Gründen kann eine Verlängerung des Studiums bewilligt werden.
 
+<sup>3</sup> Für den Studiengang Fachdidaktik beträgt die Regelstudiendauer vier Semester. Das Studium muss spätestens nach Ablauf von acht Semestern beendet sein. Studierende, welche das Studium bis dahin nicht beendet haben, werden aus dem Studiengang ausgeschlossen. Aus wichtigen Gründen kann eine Verlängerung des Studiums bewilligt werden.
+
 #### Art. 17 Gliederung der Studiengänge <a id="art-17"></a>
 
-<sup>1</sup> Die Studiengänge sind in Studienbereiche gegliedert, die aus verschiedenen Fächern bestehen können. Die Fächer bieten Haupt- und Teilmodule an.
+<sup>1</sup> Die Studiengänge sind in Studienbereiche gegliedert, die aus verschiedenen Fächern und Themenbereichen bestehen können.
 
 <sup>2</sup> Jedem Studiengang liegt ein Studienplan zugrunde. Dieser ist in Haupt- und Teilmodule gegliedert.
 
@@ -238,7 +248,7 @@ beschliesst:
 
 <sup>2</sup> Im Studiengang Lehrdiplom Sekundarstufe II für Maturitätsschulen müssen mindestens 30 ECTS-Punkte und in den übrigen Studiengängen in der Regel mindestens 60 ECTS-Punkte an der PH Luzern erbracht werden.
 
-[^art_20-1]: Richtlinien für die Anrechnung bereits erbrachter formaler Bildungsleistungen im Rahmen der Anerkennung von Hochschuldiplomen für die Vorschul- und Primarstufe, für die Sekundarstufe I sowie für Logopädie und Psychomotoriktherapie vom 18. März 2014; Richtlinien für die Anrechnung bereits erbrachter Studienleistungen im Rahmen der Anerkennung von Lehrdiplomen für Maturitätsschulen sowie von Hochschuldiplomen im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik) vom 18. März 2014.
+[^art_20-1]: Richtlinien der EDK-Anerkennungskommissionen für die Anrechnung bereits erbrachter formaler Bildungs- und Studienleistungen vom 2. Dezember 2019.
 
 #### Art. 21 Studienleistungen <a id="art-21"></a>
 
@@ -314,7 +324,7 @@ beschliesst:
 
 <sup>6</sup> Die Masterprüfung im Studiengang Sekundarstufe I besteht aus
 
-- a. je einer Prüfungen in den gewählten Fächern des Studienbereichs «Fachwissenschaften und Fachdidaktiken»,
+- a. je einer Prüfung in den gewählten Fächern des Studienbereichs «Fachwissenschaften und Fachdidaktiken»,
 - b. einer Prüfung im Studienbereich «Berufsstudien»,
 - c. einer Prüfung im Studienbereich «Bildungs- und Sozialwissenschaften» und
 - d. der Masterarbeit.
@@ -323,7 +333,7 @@ beschliesst:
 
 - a. Prüfungen im Studienbereich «Berufsstudien»,
 - b. Prüfungen im Studienbereich «Fachdidaktiken» und
-- c. einer Prüfung im Studienbereich «Erziehungswissenschaften».
+- c. einer Prüfung im Studienbereich «Bildungs- und Sozialwissenschaften».
 
 <sup>8</sup> Die Masterprüfung im Studiengang Schulische Heilpädagogik besteht aus
 
@@ -332,10 +342,10 @@ beschliesst:
 - c. einer praktischen Prüfung im Studienbereich «Berufsstudien» und
 - d. der Masterarbeit.
 
-<sup>9</sup> Die Masterprüfung im Studiengang Fachdidaktik besteht aus:
+<sup>9</sup> Die Masterprüfung im Studiengang Fachdidaktik beinhaltet:
 
-- a. Prüfungen in jedem Studienbereich und
-- b. der Masterarbeit.
+- a. in der Studienrichtung Geschichtsdidaktik und öffentliche Geschichtsvermittlung: Prüfungen in jedem Studienbereich und die Masterarbeit,
+- b. in der Studienrichtung Natur, Mensch, Gesellschaft und Nachhaltige Entwicklung: die Masterarbeit zusammen mit einer Abschlussprüfung.
 
 #### Art. 27 Bachelor- oder Masterarbeit <a id="art-27"></a>
 
@@ -361,7 +371,7 @@ beschliesst:
 
 <sup>1<sup>ter</sup></sup> Die Erteilung des Diploms im Studiengang Schulische Heilpädagogik setzt eine nachgewiesene studienbegleitende Berufstätigkeit in einem heilpädagogischen Tätigkeitsfeld im Umfang von mindestens 600 Stunden voraus.
 
-<sup>1<sup>quater</sup></sup> Die Erteilung des Diploms im Studiengang Fachdidaktik setzt bei Studierenden, die gemäss Artikel 7a Absatz 1b zum Studium zugelassen wurden, nachgewiesene fachwissenschaftliche und fachdidaktische Studienleistungen im Fach der entsprechenden Studienrichtung im Umfang von mindestens 60 ECTS-Punkten voraus.
+<sup>1<sup>quater</sup></sup> Die Erteilung des Diploms im Studiengang Fachdidaktik setzt nachgewiesene fachwissenschaftliche und fachdidaktische Studienleistungen im Fach der entsprechenden Studienrichtung im Umfang von mindestens 60 ECTS-Punkten voraus.
 
 <sup>2</sup> Der Titel, der mit dem Diplom für EDK-anerkannte Studiengänge verliehen wird, richtet sich nach den massgebenden Anerkennungsreglementen und nach den massgebenden Richtlinien sowie nach dem Titelreglement[^art_30-1] der EDK. Der Titel, der mit dem Diplom für die übrigen Studiengänge verliehen wird, wird in den Ausführungsbestimmungen festgelegt.
 
@@ -574,3 +584,16 @@ G 2013 452
 | 29.05.2017 | 01.08.2017 | Art. 36 Abs. 1<sup>bis</sup> | eingefügt | G 2017-074 |
 | 29.05.2017 | 01.08.2017 | Art. 36 Abs. 2 | geändert | G 2017-074 |
 | 29.05.2017 | 01.08.2017 | Art. 36 Abs. 2<sup>bis</sup> | eingefügt | G 2017-074 |
+| 30.05.2018 | 01.08.2018 | Art. 4a | eingefügt | G 2018-040 |
+| 30.05.2018 | 01.08.2018 | Art. 7a Abs. 1, b. | geändert | G 2018-040 |
+| 30.05.2018 | 01.08.2018 | Art. 8 Abs. 1 | geändert | G 2018-040 |
+| 30.05.2018 | 01.08.2018 | Art. 14 Abs. 2, f. | geändert | G 2018-040 |
+| 30.05.2018 | 01.08.2018 | Art. 15 Abs. 1, e. | geändert | G 2018-040 |
+| 30.05.2018 | 01.08.2018 | Art. 16 Abs. 3 | eingefügt | G 2018-040 |
+| 30.05.2018 | 01.08.2018 | Art. 17 Abs. 1 | geändert | G 2018-040 |
+| 30.05.2018 | 01.08.2018 | Art. 26 Abs. 6, a. | geändert | G 2018-040 |
+| 30.05.2018 | 01.08.2018 | Art. 26 Abs. 7, c. | geändert | G 2018-040 |
+| 30.05.2018 | 01.08.2018 | Art. 26 Abs. 9 | geändert | G 2018-040 |
+| 30.05.2018 | 01.08.2018 | Art. 26 Abs. 9, a. | geändert | G 2018-040 |
+| 30.05.2018 | 01.08.2018 | Art. 26 Abs. 9, b. | geändert | G 2018-040 |
+| 30.05.2018 | 01.08.2018 | Art. 30 Abs. 1<sup>quater</sup> | geändert | G 2018-040 |
