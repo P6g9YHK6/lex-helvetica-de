@@ -4,7 +4,7 @@ nr: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 short: "Schulgeldverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/544"
-version_date: "2017-08-01"
+version_date: "2018-08-01"
 type: "Verordnung"
 adopted: "2015-03-03"
 in_force_since: "2006-10-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Schulgeldverordnung)
 
-vom 03.03.2015 (Stand 01.08.2017)
+vom 03.03.2015 (Stand 01.08.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -87,6 +87,8 @@ beschliesst:
   - 1. Studierende der Primar- oder der Sekundarstufe mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton · Fr. 650.–
   - 2. Den übrigen Studierenden der Primar- oder der Sekundarstufe wird nebst der allgemeinen Studiengebühr eine Gebühr auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
 
+<sup>3<sup>bis</sup></sup> Bei Abbruch des Studiums oder des Vorbereitungskurses bis vier Wochen nach Semesterbeginn wird maximal die Hälfte der regulären Schul- und Studiengelder erhoben.
+
 <sup>4</sup> Von den Hörerinnen und Hörern wird pro Semesterwochenstunde eine Gebühr von 150 Franken erhoben.
 
 <sup>5</sup> Die Gebühren für Weiterbildungsangebote werden je nach Dauer und Umfang von der Prorektorin oder vom Prorektor Weiterbildung im Rahmen von 50 bis 60 000 Franken festgelegt, wobei weitgehende Kostendeckung zu erreichen ist.
@@ -131,7 +133,7 @@ beschliesst:
 <sup>1</sup> Es werden folgende Aufnahmegebühren erhoben:
 
 - a. Gebühr für die Aufnahmeprüfung · Fr. 70.–
-- b. Gebühr für das gestalterische Aufnahmeverfahren in die Fachklasse Grafik, sofern im gleichen Zeitraum keine Gebühr gemäss § 6 Absatz 4b geleistet wurde · Fr. 125.–
+- b. Gebühr für das gestalterische Aufnahmeverfahren in die Fachklasse Grafik · Fr. 125.–
 
 <sup>2</sup> Es werden pro Schuljahr sowie für einsemestrige Bildungsgänge folgende Schulgelder erhoben:
 
@@ -146,7 +148,7 @@ beschliesst:
   - 2. freiwilliger Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete) beim ersten freiwilligen Instrument oder Gesang · Fr. 1030.–
   - 3. freiwilliger Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete) beim zweiten freiwilligen Instrument oder Gesang · Fr. 2100.–
 - e. Vorbereitungskurs auf die Aufnahmeprüfung Berufsmaturität Fachklasse Grafik · Fr. 150.–
-- f. Grundlagenkurs Grafik · Fr. 550.–
+- f. Grundlagenkurs Grafik · Fr. 580.–
 
 <sup>3</sup> Es werden für Schulmaterial für Lernende der Fachklasse Grafik folgende Gebühren erhoben:
 
@@ -172,9 +174,9 @@ beschliesst:
   - 2. Lernende ohne Lehrvertrag · Fr. 200.–
 - b. Schulbesuch
   - 1. Lernende mit einem Lehrvertrag · unentgeltlich
-  - 2. Lernende ohne Lehrvertrag mit einer Zulassung zum Qualifikationsverfahren des Kantons Luzern · unentgeltlich
-  - 3. Lernende des Lehrgangs Allgemeinbildung für Erwachsene mit Wohnsitz im Kanton Luzern und einer Bewilligung der Dienststelle Berufs- und Weiterbildung · unentgeltlich
-  - 4. übrige Lernende: Betrag pro Semester- oder Jahreswochenlektion der anwendbaren Schulgeldvereinbarung, sofern der zuständige Kanton diese Kosten nicht übernimmt.
+  - 2. Lernende ohne Lehrvertrag mit einer Zulassung zum Qualifikationsverfahren und Wohnsitz im Kanton Luzern oder einem Vereinbarungskanton: Fr. 150.– pro Jahreswochenlektion (max. Fr. 1000.– pro Jahr)
+  - 3. Lernende des Lehrgangs Allgemeinbildung für Erwachsene mit Wohnsitz im Kanton Luzern und einer Bewilligung der Dienststelle Berufs- und Weiterbildung · Fr. 750.–
+  - 4. übrige Lernende: nebst einem allfälligen Schulgeld den Betrag pro Semester- oder Jahreswochenlektion der anwendbaren Schulgeldvereinbarung, sofern der zuständige Kanton diese Kosten nicht übernimmt.
 
 <sup>2</sup> Durch die Berufsfachschulen werden für die Berufsmaturität folgende Schulgelder und Gebühren erhoben:
 
@@ -250,6 +252,8 @@ beschliesst:
   - 2. Diplomprüfung · Fr. 250.–
   - 3. Sprachprüfung · Fr. 250.–
   - 4. Ergänzungsprüfung Passerellen-Lehrgang · Fr. 250.–
+- c.<sup>bis</sup> Fachmittelschulen:
+  - 1. Fachmittelschulabschlussprüfung · Fr. 250.–
 - d. Berufsfachschulen: Nachholbildung, Modulprüfung ohne Unterrichtsbesuch · Fr. 125.–
 - e. alle übrigen Diplomprüfungen · Fr. 250.–
 
@@ -260,7 +264,7 @@ beschliesst:
 <sup>1</sup> Für das Ausfertigen von Diplomen, Zeugnissen, Zertifikaten und Bescheinigungen werden folgende Gebühren erhoben:
 
 - a. Doktorat · Fr. 220.–
-- b. alle übrigen Diplome, Zertifikate, Fachmittelschulausweise, Maturitäts-, Berufsmaturitäts- und Fachmaturitätszeugnisse · Fr. 220.–
+- b. alle übrigen Diplome, Zertifikate, Fachmittelschulausweise und gymnasiale Maturitätszeugnisse ohne Berufs- und Fachmaturitätszeugnisse · Fr. 220.–
 - c. Bescheinigung über abgelegte Prüfungen · Fr. 100.–
 - d. Nachträgliche Ausstellung von Duplikaten:
   - 1. Semesterzeugnisse pro Stück · Fr. 50.–
@@ -289,7 +293,7 @@ beschliesst:
 
 ### § 15 Benützungsgebühren und Beiträge zur Schadendeckung <a id="art-15"></a>
 
-<sup>1</sup> Die Schulleitungen sind ermächtigt, von Lernenden, Studierenden und Auszubildenden einen Beitrag von höchstens 30 Franken pro Jahr zur Deckung von Schäden aus Diebstählen und Entwendungen in den Schulgebäuden, aus Beschädigungen von Brillen im Turn- und Sportbetrieb, aus Verlusten der Schulbibliothek sowie für allfällige Benützungsgebühren zu erheben.
+<sup>1</sup> Die Schulleitungen sind ermächtigt, von Lernenden, Studierenden und Auszubildenden einen Beitrag von höchstens 50 Franken pro Jahr zur Deckung von Schäden aus Diebstählen und Entwendungen in den Schulgebäuden, aus Beschädigungen von Brillen im Turn- und Sportbetrieb, aus Verlusten der Schulbibliothek sowie für allfällige Benützungsgebühren zu erheben.
 
 ### § 16 Rechnungstellung <a id="art-16"></a>
 
@@ -309,7 +313,7 @@ beschliesst:
 
 ### § 20 Erlass und Teilzahlung <a id="art-20"></a>
 
-<sup>1</sup> In Härtefällen können die Rektorate der Universität Luzern und der Pädagogischen Hochschule Luzern Zahlungspflichtigen das Schul- und Studiengeld ganz oder teilweise erlassen oder Teilzahlungen bewilligen. Bei den übrigen Schulen liegt diese Kompetenz bei Zahlungspflichtigen mit Wohnsitz im Kanton Luzern bei den Schulleitungen, bei ausserkantonalen Zahlungspflichtigen beim Bildungs- und Kulturdepartement. Beim freiwilligen Instrumental- und Gesangsunterricht können die Schulleitungen das Schulgeld anteilsmässig erlassen, wenn besondere Gründe (Relegation, Schulaustritt, Arztzeugnis usw.) vorliegen. Dem Bildungs- und Kulturdepartement ist von jedem Erlass Kenntnis zu geben. Werden Sozialhilfe, Stipendien oder Studiendarlehen bezogen, ist ein Erlass ausgeschlossen. Gebühren für Aufnahmeverfahren können nicht erlassen werden.
+<sup>1</sup> In Härtefällen können die Rektorate der Universität Luzern und der Pädagogischen Hochschule Luzern Zahlungspflichtigen das Schul- und Studiengeld ganz oder teilweise erlassen oder Teilzahlungen bewilligen. Bei den übrigen Schulen liegt diese Kompetenz bei Zahlungspflichtigen mit Wohnsitz im Kanton Luzern bei den Schulleitungen, bei ausserkantonalen Zahlungspflichtigen beim Bildungs- und Kulturdepartement. Beim freiwilligen Instrumental- und Gesangsunterricht können die Schulleitungen das Schulgeld anteilsmässig erlassen, wenn besondere Gründe (Relegation, Schulaustritt, Arztzeugnis usw.) vorliegen. Werden Sozialhilfe, Stipendien oder Studiendarlehen bezogen, ist ein Erlass ausgeschlossen. Gebühren für Aufnahmeverfahren können nicht erlassen werden.
 
 ### § 21 Gaststudierende <a id="art-21"></a>
 
@@ -320,6 +324,10 @@ beschliesst:
 <sup>1</sup> Die Schulleitungen und die schulischen Dienste können von Lernenden, Studierenden und anderen Leistungsnachfragenden für schuldhaft verursachten Mehraufwand eine Gebühr von höchstens 50 Franken erheben, sofern dies im Voraus schriftlich angekündigt wurde.
 
 ## 4 Schlussbestimmungen
+
+### § 22a Übergangsbestimmung der Änderung vom 19. September 2017 <a id="art-22a"></a>
+
+<sup>1</sup> Für Lernende, welche die Nachholbildung vor dem 1. August 2018 an einer Berufsfachschule begonnen haben, gilt § 6 Absatz 1b in der Fassung vom 1. August 2017.
 
 ### § 23 Aufhebung eines Erlasses <a id="art-23"></a>
 
@@ -382,3 +390,14 @@ G 2015 94
 | 16.06.2017 | 01.08.2017 | § 5 Abs. 2, c. | geändert | G 2017-067 |
 | 16.06.2017 | 01.08.2017 | § 14 Abs. 1 | geändert | G 2017-067 |
 | 16.06.2017 | 01.08.2017 | § 14a | eingefügt | G 2017-067 |
+| 19.09.2017 | 01.08.2018 | § 6 Abs. 1, b., 2. | geändert | G 2017-095 |
+| 19.09.2017 | 01.08.2018 | § 6 Abs. 1, b., 3. | geändert | G 2017-095 |
+| 19.09.2017 | 01.08.2018 | § 6 Abs. 1, b., 4. | geändert | G 2017-095 |
+| 19.09.2017 | 01.08.2018 | § 22a | eingefügt | G 2017-095 |
+| 13.03.2018 | 01.08.2018 | § 2 Abs. 3<sup>bis</sup> | eingefügt | G 2018-021 |
+| 13.03.2018 | 01.08.2018 | § 4 Abs. 1, b. | geändert | G 2018-021 |
+| 13.03.2018 | 01.08.2018 | § 4 Abs. 2, f. | geändert | G 2018-021 |
+| 13.03.2018 | 01.08.2018 | § 10 Abs. 1, c.<sup>bis</sup> | eingefügt | G 2018-021 |
+| 13.03.2018 | 01.08.2018 | § 11 Abs. 1, b. | geändert | G 2018-021 |
+| 13.03.2018 | 01.08.2018 | § 15 Abs. 1 | geändert | G 2018-021 |
+| 13.03.2018 | 01.08.2018 | § 20 Abs. 1 | geändert | G 2018-021 |
