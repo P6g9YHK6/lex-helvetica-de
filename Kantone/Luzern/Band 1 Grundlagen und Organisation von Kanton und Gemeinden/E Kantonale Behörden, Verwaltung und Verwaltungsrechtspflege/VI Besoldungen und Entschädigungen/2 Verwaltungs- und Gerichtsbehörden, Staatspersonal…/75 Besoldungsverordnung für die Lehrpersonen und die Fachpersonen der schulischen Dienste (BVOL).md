@@ -4,7 +4,7 @@ nr: "75"
 title: "Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 short: "BVOL"
 link: "https://srl.lu.ch/app/de/texts_of_law/75"
-version_date: "2017-10-01"
+version_date: "2018-08-01"
 type: "Verordnung"
 adopted: "2005-06-17"
 in_force_since: "2006-08-01"
@@ -15,11 +15,11 @@ source_format: "lexwork"
 
 (BVOL)
 
-vom 17.06.2005 (Stand 01.10.2017)
+vom 17.06.2005 (Stand 01.08.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1, 31 Absatz 2, 32, 35 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^preamble-1] und § 4 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai 2005[^preamble-2],
+gestützt auf die §§ 1, 31 Absatz 2, 32, 35, 38 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^preamble-1] und § 4 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai 2005[^preamble-2],
 
 auf Antrag des Bildungs- und Kulturdepartementes,
 
@@ -156,6 +156,14 @@ beschliesst:
 
 [^art_11-1]: SRL Nr. [52](https://srl.lu.ch/data/52/de)
 
+## 2a Spesenersatz
+
+### § 11a Entschädigung für private mobile Endgeräte <a id="art-11a"></a>
+
+<sup>1</sup> Für die Verwendung eines privaten mobilen Endgerätes haben Lehrpersonen Anspruch auf eine pauschale Entschädigung von maximal 300 Franken pro Schuljahr, wenn sie das Gerät regelmässig für die Erfüllung ihrer Dienstpflicht benützen müssen und ihnen kein kantonales Gerät zur Verfügung gestellt wird.
+
+<sup>2</sup> Das Bildungs- und Kulturdepartement regelt das Nähere in einer Weisung. Es bestimmt insbesondere die Fälle, in denen kein kantonales Gerät zur Verfügung gestellt wird.
+
 ## 3 Übergangs- und Schlussbestimmungen
 
 ### § 12 Besoldungsbesitzstand <a id="art-12"></a>
@@ -204,5 +212,5 @@ G 2005 153
 
 ## Anhänge
 
-- [Anhang 1: Umschreibung der Funktionen](https://srl.lu.ch/api/annex_document_dictionaries/1154)
-- [Anhang 2: Funktionszulagen und besondere Entschädigungen](https://srl.lu.ch/api/annex_document_dictionaries/1155)
+- [Anhang 1: Umschreibung der Funktionen](https://srl.lu.ch/api/annex_document_dictionaries/1394)
+- [Anhang 2: Funktionszulagen und besondere Entschädigungen](https://srl.lu.ch/api/annex_document_dictionaries/1395)
