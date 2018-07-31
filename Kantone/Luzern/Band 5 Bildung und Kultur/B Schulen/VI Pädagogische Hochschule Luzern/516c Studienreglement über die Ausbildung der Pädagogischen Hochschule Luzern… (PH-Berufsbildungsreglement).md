@@ -4,7 +4,7 @@ nr: "516c"
 title: "Studienreglement über die Ausbildung der Pädagogischen Hochschule Luzern im Bereich der Berufsbildung"
 short: "PH-Berufsbildungsreglement"
 link: "https://srl.lu.ch/app/de/texts_of_law/516c"
-version_date: "2014-08-01"
+version_date: "2018-08-01"
 type: "Reglement"
 adopted: "2014-02-14"
 in_force_since: "2014-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PH-Berufsbildungsreglement)
 
-vom 14.02.2014 (Stand 01.08.2014)
+vom 14.02.2014 (Stand 01.08.2018)
 
 Der Rektor der Pädagogischen Hochschule Luzern,
 
@@ -64,6 +64,14 @@ beschliesst:
 ### Art. 4 Grundsätze <a id="art-4"></a>
 
 <sup>1</sup> Die Aufnahme in einen Studiengang der PH Luzern richtet sich nach den massgebenden Bundeserlassen, sofern diese in den Ausführungsbestimmungen nicht ergänzt werden.
+
+### Art. 4a Persönliche Voraussetzungen für die Aufnahme <a id="art-4a"></a>
+
+<sup>1</sup> Bewerberinnen und Bewerber müssen für die Aufnahme in einen Studiengang der PH Luzern die persönlichen Voraussetzungen, die für die Ausübung des Lehrberufs relevant sind, erfüllen.
+
+<sup>2</sup> Für die Abklärung der persönlichen Voraussetzungen der Bewerberinnen und Bewerber kann ein aktueller Auszug aus dem Strafregister verlangt werden. Bei Wohnsitz im Ausland ist eine gleichwertige Urkunde vorzulegen. Die Rektorin oder der Rektor kann von den Bewerberinnen und Bewerbern zusätzliche Auskünfte und Unterlagen verlangen.
+
+<sup>3</sup> Die Aufnahme in einen Studiengang der PH Luzern wird verweigert, wenn die persönlichen Voraussetzungen fehlen.
 
 ### Art. 5 Anerkennung von Vorleistungen <a id="art-5"></a>
 
@@ -251,3 +259,4 @@ G 2014 168
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 14.02.2014 | 01.08.2014 | Erlass | Erstfassung | G 2014 168 |
+| 30.05.2018 | 01.08.2018 | Art. 4a | eingefügt | G 2018-041 |
