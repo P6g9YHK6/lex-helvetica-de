@@ -3,7 +3,7 @@ canton: "LU"
 nr: "521"
 title: "Studienordnung für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz"
 link: "https://srl.lu.ch/app/de/texts_of_law/521"
-version_date: "2017-10-01"
+version_date: "2018-08-01"
 type: "Anderes"
 adopted: "2014-06-13"
 in_force_since: "2005-10-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 521 Studienordnung für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz 
 
-## vom 13. Juni 2014* (Stand 1. Oktober 2017)
+## vom 13. Juni 2014* (Stand 1. August 2018)
 
 Der Fachhochschulrat der Hochschule Luzern,
 
-gestützt auf die Artikel 14 Absatz 1 und 22 Unterabsatz k der Zentralschweizer Fachhochschul-Vereinbarung (FHZ-Vereinbarung) vom 15. September 2011[^vom_13_juni_2014_stand_1_oktober_2017-1],
+gestützt auf die Artikel 14 Absatz 1 und 22 Unterabsatz k der Zentralschweizer Fachhochschul-Vereinbarung (FHZ-Vereinbarung) vom 15. September 2011[^vom_13_juni_2014_stand_1_august_2018-1],
 
 beschliesst:
 
-[^vom_13_juni_2014_stand_1_oktober_2017-1]: SRL Nr. 520
+[^vom_13_juni_2014_stand_1_august_2018-1]: SRL Nr. 520
 
 ## I. Allgemeines
 
@@ -68,7 +68,7 @@ Fachhochschulrat Der Fachhochschulrat genehmigt a. die Ausbildungskonzepte neuer
 
 ### Art. 6 Direktorin oder Direktor <a id="art-6"></a>
 
-<sup>1</sup> Die Direktorin oder der Direktor eines Departementes der Hochschule Luzern trägt unter Vorbehalt anderer im übergeordneten Recht geregelter Zuständigkeiten die abschliessende Verantwortung für die Ausbildung. Insbesondere hat sie oder er folgende Aufgaben: a. Verabschiedung der Studienreglemente für die Bachelor- und Master-Studiengänge, b. Abschluss von Kooperationsvereinbarungen für die Bachelor- und Master- Studiengänge, c. Entscheid über die Erteilung der Bachelor- und Master-Diplome, d. Sicherstellung einer hochstehenden Qualität der Ausbildung.
+<sup>1</sup> Die Direktorin oder der Direktor eines Departementes der Hochschule Luzern trägt unter Vorbehalt anderer im übergeordneten Recht geregelter Zuständigkeiten die abschliessende Verantwortung für die Ausbildung. Insbesondere hat sie oder er folgende Aufgaben: a. Verabschiedung der Studienreglemente für die Bachelor- und Master-Studiengänge, b. Abschluss von Kooperationsvereinbarungen für die Bachelor- und Master-Studiengänge, c. Entscheid über die Erteilung der Bachelor- und Master-Diplome, d. Sicherstellung einer hochstehenden Qualität der Ausbildung.
 
 <sup>2</sup> Die Direktorin oder der Direktor legt im Studienreglement die operativen Zuständigkeiten innerhalb des Departementes entsprechend der jeweiligen Organisationsstruktur fest. 4
 
@@ -96,7 +96,7 @@ Fachhochschulrat Der Fachhochschulrat genehmigt a. die Ausbildungskonzepte neuer
 
 #### Art. 10 <a id="art-10"></a>
 
-Studienaufwand Der Studienaufwand gemäss dem ECTS wird wie folgt ausgewiesen: a. jedem Modul wird eine Anzahl Credits zugeordnet, b. ein Credit entspricht einem Studienaufwand von rund 30 Stunden, ein Vollzeit- Studienjahr entspricht einem Pensum von 1800 Stunden beziehungsweise 60 Credits bestehend aus Kontakt- und/oder begleitetem oder nicht begleitetem Selbststudium, c. Studierende erhalten pro bestandenes Modul die im Voraus festgelegte Anzahl Credits gemäss den Modulbeschreibungen der Departemente, wobei entweder alle festgelegten Credits oder gar keine vergeben werden. 5
+Studienaufwand Der Studienaufwand gemäss dem ECTS wird wie folgt ausgewiesen: a. jedem Modul wird eine Anzahl Credits zugeordnet, b. ein Credit entspricht einem Studienaufwand von rund 30 Stunden, ein Vollzeit-Studienjahr entspricht einem Pensum von 1800 Stunden beziehungsweise 60 Credits bestehend aus Kontakt- und/oder begleitetem oder nicht begleitetem Selbststudium, c. Studierende erhalten pro bestandenes Modul die im Voraus festgelegte Anzahl Credits gemäss den Modulbeschreibungen der Departemente, wobei entweder alle festgelegten Credits oder gar keine vergeben werden. 5
 
 #### Art. 11 Studienleistungen <a id="art-11"></a>
 
@@ -108,9 +108,11 @@ Studienaufwand Der Studienaufwand gemäss dem ECTS wird wie folgt ausgewiesen: a
 
 <sup>1</sup> Die Leistungsnachweise bescheinigen den Kompetenzerwerb.
 
-<sup>2</sup> Die Departemente können insbesondere folgende Leistungsnachweise verlangen: a. schriftliche oder mündliche Prüfungen, b. schriftliche (wissenschaftliche) Arbeiten, Projektarbeiten, Übungen und Berichte, c. Vorträge, Präsentationen, künstlerische Performances, Konzerte, gestalterischkünstlerische Arbeiten und Ausstellungen, d. Praktikumsberichte.
+<sup>2</sup> Die Departemente können insbesondere folgende Leistungsnachweise verlangen: a. schriftliche, mündliche oder elektronisch unterstützte Prüfungen,[^art_12-1] b. schriftliche (wissenschaftliche) Arbeiten, Projektarbeiten, Übungen und Berichte, c. Vorträge, Präsentationen, künstlerische Performances, Konzerte, gestalterisch-künstlerische Arbeiten und Ausstellungen, d. Praktikumsberichte.
 
 <sup>3</sup> Der Nachteilsausgleich bei Studierenden, die wegen einer Behinderung oder einer chronischen Krankheit bei der Erbringung von Studienleistungen oder Leistungsnachweisen nachweislich benachteiligt sind, richtet sich nach dem Behindertengleichstellungsgesetz. Anträge auf Nachteilsausgleich sind mit den erforderlichen Nachweisen zu belegen und möglichst vor Studienbeginn, spätestens jedoch vor Antritt zum betreffenden Leistungsnachweis beziehungsweise unmittelbar nach Bekanntwerden des Nachteils zu stellen. Zuständig für Massnahmen zum Nachteilsausgleich ist die Leitung Bachelor- beziehungsweise Master-Ausbildung.
+
+[^art_12-1]: Fassung gemäss Änderung vom 14. Juni 2018, in Kraft seit dem 1. August 2018 (G 2018-042).
 
 #### Art. 13 Unterrichtssprache <a id="art-13"></a>
 
@@ -154,9 +156,9 @@ Studienaufwand Der Studienaufwand gemäss dem ECTS wird wie folgt ausgewiesen: a
 
 #### Art. 17 Diplomurkunde, Diplomzeugnis und Diplomzusatz <a id="art-17"></a>
 
-<sup>1</sup> Erfolgreiche Absolventinnen und Absolventen der Bachelor- oder der Master- Ausbildung erhalten folgende Dokumente: a. Diplomurkunde, b. Diplomzeugnis, c. Diplomzusatz.
+<sup>1</sup> Erfolgreiche Absolventinnen und Absolventen der Bachelor- oder der Master-Ausbildung erhalten folgende Dokumente: a. Diplomurkunde, b. Diplomzeugnis, c. Diplomzusatz.
 
-<sup>2</sup> Die Diplomurkunde gilt als Ausweis über das bestandene Bachelor- oder Master- Studium und wird vom Fachhochschulrat ausgestellt sowie von der Direktorin oder dem Direktor des zuständigen Departementes der Hochschule Luzern mitunterzeichnet. Der mit der Diplomurkunde verliehene Titel richtet sich nach den Vorschriften des Bundes. Vorbehalten bleibt Artikel 29.
+<sup>2</sup> Die Diplomurkunde gilt als Ausweis über das bestandene Bachelor- oder Master-Studium und wird vom Fachhochschulrat ausgestellt sowie von der Direktorin oder dem Direktor des zuständigen Departementes der Hochschule Luzern mitunterzeichnet. Der mit der Diplomurkunde verliehene Titel richtet sich nach den Vorschriften des Bundes. Vorbehalten bleibt Artikel 29.
 
 <sup>3</sup> Bei Kooperations-Master-Studiengängen werden gemeinsame Diplomurkunden ausgestellt.
 
@@ -258,9 +260,11 @@ Informationen im Zusammenhang mit dem Studium Die Studierenden haben das Recht a
 
 ### Art. 33 <a id="art-33"></a>
 
-Pflichten Die Studierenden sind insbesondere verpflichtet, a. die Studienordnung, die Studienreglemente, Modulbeschriebe, Richtlinien und Weisungen einzuhalten und sich regelmässig über Änderungen zu informieren, b. sich regelmässig über den Studienbetrieb zu informieren und ihre Erreichbarkeit sicherzustellen, c. die Gebühren gemäss der Gebührenverordnung HSLU vom 14. Dezember 2012[^art_33-1] sowie den Gebührenweisungen der Hochschule Luzern zu entrichten, d. die vorgeschriebenen Module zu belegen, um die entsprechenden Credits zu erwerben, e. die ihnen zur Verfügung gestellte Infrastruktur (z.B. Software, Werkstätten) ausschliesslich zu Studienzwecken und mit der gebotenen Sorgfalt zu nutzen. 12
+Pflichten Die Studierenden sind insbesondere verpflichtet, a. die Studienordnung, die Studienreglemente, Modulbeschriebe, Richtlinien und Weisungen einzuhalten und sich regelmässig über Änderungen zu informieren, b. sich regelmässig über den Studienbetrieb zu informieren, ihre Erreichbarkeit sicherzustellen sowie Informationen auf ihrem HSLU-E-Mail-Konto und auf dem Webportal «MyCampus» regelmässig abzurufen,[^art_33-1] c. die Gebühren gemäss der Gebührenverordnung HSLU vom 14. Dezember 2012[^art_33-2] sowie den Gebührenweisungen der Hochschule Luzern zu entrichten, d. die vorgeschriebenen Module zu belegen, um die entsprechenden Credits zu erwerben, e. die ihnen zur Verfügung gestellte Infrastruktur (z.B. Software, Werkstätten) ausschliesslich zu Studienzwecken und mit der gebotenen Sorgfalt zu nutzen, f. sich einverstanden zu erklären, dass ihnen Entscheide auf elektronischem Weg zugestellt werden dürfen[^art_33-3]. 12
 
-[^art_33-1]: SRL Nr. 520e
+[^art_33-1]: Fassung gemäss Änderung vom 14. Juni 2018, in Kraft seit dem 1. August 2018 (G 2018-042).
+[^art_33-2]: SRL Nr. 520e
+[^art_33-3]: Fassung gemäss Änderung vom 14. Juni 2018, in Kraft seit dem 1. August 2018 (G 2018-042).
 
 ## VI. Geistiges Eigentum
 
@@ -278,13 +282,11 @@ Audiovisuelle Werke Bei audiovisuellen Werken treten Studierende der Hochschule 
 
 <sup>1</sup> Die Hochschule Luzern verwendet die ihr übertragenen Rechte grundsätzlich zu Zwecken im Zusammenhang mit dem Studium. Dazu gehören insbesondere die Archivierung, Dokumentation, Information, Katalogisierung in der Bibliothek beziehungsweise Mediothek, Werbung sowie Öffentlichkeitsarbeit. Darüber hinaus ist die Hochschule Luzern berechtigt, Dritten im Rahmen einer Zusammenarbeit, insbesondere bei studentischen Abschluss- und Projektarbeiten, in den Bereichen anwendungsorientierter Forschung und Entwicklung sowie bei Dienstleistungen, Rechte an urheberrechtlich geschützten studentischen Werken, verwandten Schutzrechten oder Erfindungen einzuräumen oder zu übertragen.
 
-<sup>2</sup> Die Hochschule Luzern darf nach vorgängiger Information der oder des Studierenden Aufnahmen von Vorträgen, Aufführungen oder Vorführungen eines Werkes auf Ton-, Tonbild- oder Datenträger machen. Die Aufnahmen dürfen von der Hochschule Luzern ins Internet gestellt werden (Live-Stream, Podcast).
+<sup>2</sup> Die Hochschule Luzern darf nach vorgängiger Information der oder des Studierenden Aufnahmen von Vorträgen, Aufführungen oder Vorführungen eines Werkes auf Ton-, Tonbild- oder Datenträger machen. Die Aufnahmen dürfen von der Hochschule Luzern ins Internet gestellt werden (Live-Stream, Podcast). 13
 
 ### Art. 37 Vergütung <a id="art-37"></a>
 
-<sup>1</sup> Wird bei der Verwendung urheberrechtlich geschützter Werke, verwandter Schutzrechte und Erfindungen zu wirtschaftlichen und kommerziellen Zwecken ein wirtschaftlicher 13
-
-Gewinn erzielt, ist die Hochschule Luzern verpflichtet, mit der oder dem Studierenden eine angemessene Vergütung zu vereinbaren.
+<sup>1</sup> Wird bei der Verwendung urheberrechtlich geschützter Werke, verwandter Schutzrechte und Erfindungen zu wirtschaftlichen und kommerziellen Zwecken ein wirtschaftlicher Gewinn erzielt, ist die Hochschule Luzern verpflichtet, mit der oder dem Studierenden eine angemessene Vergütung zu vereinbaren.
 
 <sup>2</sup> Ein wirtschaftlicher Gewinn wird namentlich dann erzielt, wenn die Nettoeinnahmen insgesamt die durch die Hochschule Luzern getragene, ungedeckt gebliebene Finanzierung (z.B. Produktionskosten) übersteigen.
 
@@ -306,9 +308,9 @@ Gewinn erzielt, ist die Hochschule Luzern verpflichtet, mit der oder dem Studier
 
 <sup>2</sup> Werden im Rahmen des Zulassungsverfahrens oder anlässlich der Erbringung eines Leistungsnachweises unerlaubte Hilfsmittel mitgenommen oder verwendet oder werden sonstige Unredlichkeiten begangen, wie namentlich unerlaubte Kommunikation mit Dritten während eines Leistungsnachweises, nicht selbständige Erarbeitung des Portfolios, der Bachelor-Arbeit oder der Master-Thesis, Plagiarismus oder Erschleichung der Zulassung gestützt auf unrichtige oder unvollständige Angaben, wird die Zulassung zum Studium verwehrt beziehungsweise der betroffene Leistungsnachweis als «nicht bestanden» erklärt.
 
-<sup>3</sup> Wird ein derartiges unlauteres Verhalten nachträglich aufgedeckt, können Departemente einen bereits verliehenen Titel entziehen oder die Zulassung rückwirkend widerrufen.
+<sup>3</sup> Wird ein derartiges unlauteres Verhalten nachträglich aufgedeckt, können Departemente einen bereits verliehenen Titel entziehen oder die Zulassung rückwirkend widerrufen. 14
 
-<sup>4</sup> Die Verfügung weiterer Disziplinarmassnahmen bleibt vorbehalten. 14
+<sup>4</sup> Die Verfügung weiterer Disziplinarmassnahmen bleibt vorbehalten.
 
 #### Art. 40 Verhinderung oder Abmeldung bei Leistungsnachweisen und Modulen <a id="art-40"></a>
 
@@ -342,6 +344,14 @@ Gewinn erzielt, ist die Hochschule Luzern verpflichtet, mit der oder dem Studier
 
 <sup>2</sup> Die Einsprache im Sinn dieser Studienordnung verpflichtet die zuständige Instanz, den angefochtenen Entscheid zu überprüfen und nochmals über die Sache zu entscheiden.
 
+### Art. 43a[^art_43azustellung-1]Zustellung Notenentscheid <a id="art-43azustellung"></a>
+
+<sup>1</sup> Notenentscheide werden in elektronischer Form auf dem Webportal «MyCampus» im persönlichen elektronischen Studierendendossier zugestellt. Die Studierenden werden zudem per E-Mail auf die Bekanntgabe der Notenentscheide im persönlichen elektronischen Studierendendossier hingewiesen.
+
+<sup>2</sup> Ein Notenentscheid gilt ab dem Tag, ab dem er im persönlichen elektronischen Studierendendossier abrufbar ist, als verbindlich zugestellt.
+
+[^art_43azustellung-1]: Fassung gemäss Änderung vom 14. Juni 2018, in Kraft seit dem 1. August 2018 (G 2018-042).
+
 ### Art. 44 Einspracheinstanz <a id="art-44"></a>
 
 <sup>1</sup> Zuständig für den Einspracheentscheid ist die Leitung Bachelor- oder die Leitung Master-Ausbildung des Departementes, bei welchem der Entscheid ergangen ist.
@@ -360,7 +370,7 @@ Einsicht Die zur Einsprache berechtigten Studierenden können Einsicht in die Be
 
 ### Art. 47 Wirkung der Einsprache <a id="art-47"></a>
 
-<sup>1</sup> Der Einsprache kommt keine aufschiebende Wirkung zu.
+<sup>1</sup> Der Einsprache kommt keine aufschiebende Wirkung zu. 16
 
 <sup>2</sup> Die Einspracheinstanz entscheidet über die Fortsetzung der Ausbildung nach freiem Ermessen und kann vorsorgliche Massnahmen anordnen.
 
@@ -370,7 +380,7 @@ Vernehmlassungen Wenn sich die Einsprache nicht sofort als unzulässig oder unbe
 
 ### Art. 49 <a id="art-49"></a>
 
-Instruktion Die Einspracheinstanz kann den Rechtsdienst der Hochschule Luzern oder andere juristisch befähigte Personen mit der Instruktion beauftragen. 16
+Instruktion Die Einspracheinstanz kann den Rechtsdienst der Hochschule Luzern oder andere juristisch befähigte Personen mit der Instruktion beauftragen.
 
 ### Art. 50 Einspracheentscheid <a id="art-50"></a>
 
@@ -390,7 +400,7 @@ Rückzug der Einsprache und Wiedererwägung Bis zum Einspracheentscheid kann die
 
 <sup>2</sup> Eine Parteientschädigung wird im Einspracheverfahren nicht zugesprochen.
 
-<sup>3</sup> Die Einspracheinstanz kann von der oder dem Studierenden einen angemessenen Vorschuss zur Sicherstellung der amtlichen Kosten verlangen. Wenn die oder der Studierende den Kostenvorschuss trotz Androhung der Folgen innert eingeräumter Frist nicht leistet, braucht die Einspracheinstanz auf die Rechtsvorkehr nicht einzutreten. Im Übrigen findet das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_52-1] Anwendung.
+<sup>3</sup> Die Einspracheinstanz kann von der oder dem Studierenden einen angemessenen Vorschuss zur Sicherstellung der amtlichen Kosten verlangen. Wenn die oder der Studierende den Kostenvorschuss trotz Androhung der Folgen innert eingeräumter Frist nicht leistet, braucht die Einspracheinstanz auf die Rechtsvorkehr nicht einzutreten. Im Übrigen findet das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_52-1] Anwendung. 17
 
 <sup>4</sup> Die Kostenansätze richten sich nach § 2 Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^art_52-2]. Die Höhe der Amtskosten bemisst sich nach dem Zeit- und Arbeitsaufwand. Die Einspracheinstanz kann im Härtefall die Amtskosten ganz oder teilweise erlassen.
 
@@ -401,7 +411,7 @@ Rückzug der Einsprache und Wiedererwägung Bis zum Einspracheentscheid kann die
 
 ### Art. 53 <a id="art-53"></a>
 
-Aufhebung bisherigen Rechts Die Studienordnung für die Ausbildung an der Hochschule Luzern, FH-Zentralschweiz vom 4. September 2013[^art_53-1] wird aufgehoben. 17
+Aufhebung bisherigen Rechts Die Studienordnung für die Ausbildung an der Hochschule Luzern, FH-Zentralschweiz vom 4. September 2013[^art_53-1] wird aufgehoben.
 
 [^art_53-1]: G 2013 395 (SRL Nr. 521)
 
@@ -533,11 +543,11 @@ III. Bachelor-Studienrichtung Design Management International
 
 IV. Eignungsabklärung Bachelor
 
-<sup>1</sup> Die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Design und Kunst setzt für alle Studienangebote mit Ausnahme der Studienrichtung Design Management International zusätzlich das erfolgreiche Bestehen einer künstlerischgestalterischen Eignungsabklärung an der Hochschule Luzern – Design und Kunst voraus.
+<sup>1</sup> Die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Design und Kunst setzt für alle Studienangebote mit Ausnahme der Studienrichtung Design Management International zusätzlich das erfolgreiche Bestehen einer künstlerisch-gestalterischen Eignungsabklärung an der Hochschule Luzern – Design und Kunst voraus.
 
-<sup>2</sup> In der Studienrichtung Design Management International wird im Rahmen der Eignungsabklärung das Verständnis für Kunst und Design geprüft. 26
+<sup>2</sup> In der Studienrichtung Design Management International wird im Rahmen der Eignungsabklärung das Verständnis für Kunst und Design geprüft.
 
-<sup>3</sup> Die Aufnahme in das Studium an der Hochschule Luzern – Design und Kunst wird bei Erfüllung der formalen Voraussetzungen insbesondere durch die Anzahl der zur Verfügung stehenden Studienplätze beschränkt.
+<sup>3</sup> Die Aufnahme in das Studium an der Hochschule Luzern – Design und Kunst wird bei Erfüllung der formalen Voraussetzungen insbesondere durch die Anzahl der zur Verfügung stehenden Studienplätze beschränkt. 26
 
 V. Bachelor «sur dossier»
 
