@@ -2,11 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [414.651](414.651%20Verordnung%20%C3%BCber%20den%20Religionsunterricht%20an%20den%20Kantonsschulen.md) | Verordnung über den Religionsunterricht an den Kantonsschulen |  | 2002-08-01 | 2013-01-01 |
-| [414.691](414.691%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20von%20Studienwochen%20an%20den%20Kantonsschulen.md) | Verordnung über die Durchführung von Studienwochen an den Kantonsschulen |  | 2002-08-01 | 2002-08-01 |
