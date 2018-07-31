@@ -3,7 +3,7 @@ canton: "BL"
 nr: "640"
 title: "Bildungsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/640"
-version_date: "2017-08-01"
+version_date: "2018-08-01"
 type: "Gesetz"
 adopted: "2002-06-06"
 in_force_since: "2005-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Bildungsgesetz
 
-Vom 06.06.2002 (Stand 01.08.2017)
+Vom 06.06.2002 (Stand 01.08.2018)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -46,6 +46,8 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 <sup>5</sup> Die Behörden fördern die interkommunale und interkantonale Zusammenarbeit im Bildungswesen und tragen zu einer kontinuierlichen Weiterentwicklung der in ihrer Obhut stehenden Schulen bei.
 
 <sup>6</sup> Die Schulen und ihre Behörden sowie die Dienststellen der Bildungs-, Kultur- und Sportdirektion beachten bei ihrer Tätigkeit die Grundsätze der geschlechterdifferenzierten Pädagogik.
+
+<sup>7</sup> Sie sorgen für einen diskriminierungsfreien Schulbetrieb und Umgang aller Schulbeteiligten untereinander.
 
 #### § 3 Begriffe <a id="art-3"></a>
 
@@ -106,6 +108,8 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>1</sup> Die Integration der ausländischen sowie fremdsprachigen Schülerinnen und Schüler in die öffentlichen Schulen wird durch gezielte Massnahmen gefördert.
 
+<sup>1<sup>bis</sup></sup> Die Schulleitung ist verpflichtet, wesentliche Probleme im Zusammenhang mit der Integration ausländischer Schülerinnen und Schüler der kantonalen Ausländerbehörde zu melden, wenn die zumutbaren pädagogischen Bemühungen erfolglos geblieben sind.
+
 <sup>2</sup> Die öffentlichen Schulen ermöglichen ihren fremdsprachigen Schülerinnen und Schülern den Besuch von Kursen zur Vermittlung der heimatlichen Sprache und Kultur. Sie stellen den nötigen Schulraum unentgeltlich zur Verfügung. Der Kursbesuch hat in der Regel ausserhalb der regulären Unterrichtszeit der Schülerinnen und Schüler zu erfolgen. Über Ausnahmen entscheidet die Schulleitung.
 
 <sup>3</sup> Kurse zur Vermittlung der heimatlichen Sprache und Kultur, welche in den Räumen der öffentlichen Schulen durchgeführt werden, bedürfen der Bewilligung der Bildungs-, Kultur- und Sportdirektion.
@@ -153,6 +157,12 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>5</sup> Sieht der Regierungsrat Ausnahmen vor, sind alternative Angebote, die zur Anschlussfähigkeit oder einer anderweitigen sozialen oder beruflichen Integration der Schülerinnen und Schüler führen, vorzusehen.
 
+#### § 7b Stufenlehrpläne Volksschule <a id="art-7b"></a>
+
+<sup>1</sup> Die Stufenlehrpläne der Primarstufe und der Sekundarstufe I enthalten Stoffinhalte, Themen und Kompetenzbeschreibungen.
+
+<sup>2</sup> Für die Sekundarstufe I sind sie nach Jahreszielen und Anforderungsniveaus differenziert und abgestimmt auf die Inhalte und Anforderungen der beruflichen Grundbildung mit oder ohne Berufsmaturität, der Fachmittelschule und des Gymnasiums.
+
 #### § 8 Ausserkantonaler Schulbesuch <a id="art-8"></a>
 
 <sup>1</sup> Der Besuch ausserkantonaler staatlicher oder staatlich anerkannter Schulen steht grundsätzlich frei.
@@ -171,7 +181,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 - a. die schulpsychologischen und kinder- und jugendpsychiatrischen Abklärungen und Beratungen während der obligatorischen Schulzeit;
 - b. die Berufs- und Studienberatung;
-- c. der Schulsozialdienst ab der Sekundarschule;
+- c. der Schulsozialdienst;
 - d. die Beratung von Schülerinnen und Schülern mit einer Behinderung und ihren Erziehungsberechtigten.
 
 #### § 10 Kostenbeiträge <a id="art-10"></a>
@@ -179,6 +189,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 <sup>1</sup> Für folgende Bildungs-, Beratungs- und Betreuungsangebote und Unterrichtsmittel können die Einwohnergemeinden und der Kanton Kostenbeiträge erheben:
 
 - a. die Veranstaltungen der Schulen ausserhalb des Unterrichts;
+- a<sup>bis</sup>. den Besuch besonderer Programme ausserhalb des Unterrichts im Rahmen von Disziplinarmassnahmen;
 - b. den Unterricht und die Miete von Instrumenten an der Musikschule;
 - c. die Betreuung und Verpflegung ausserhalb des Unterrichts;
 - d. die Lehrmittel ab der Sekundarstufe II;
@@ -228,8 +239,9 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 <sup>1</sup> Die Einwohnergemeinden sind Trägerinnen:
 
 - a. des Kindergartens und seiner Speziellen Förderung;
-- b. der Primarschule und ihrer Speziellen Förderung,
-- c. der Musikschule.
+- b. der Primarschule und ihrer Speziellen Förderung;
+- c. der Musikschule;
+- d. des Schulsozialdienstes auf der Primarstufe.
 
 #### § 14 Kanton <a id="art-14"></a>
 
@@ -241,7 +253,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 - d. des Gymnasiums und seiner Speziellen Förderung;
 - e. der Sonderschulung;
 - f. der Erwachsenenbildung, sofern der Kanton Aufgaben des Bundes ausführt oder selber Ausbildungen anbietet;
-- g. der Schuldienste.
+- g. der kantonalen Schuldienste.
 
 #### § 15 Aufgaben der Trägerschaft <a id="art-15"></a>
 
@@ -258,11 +270,13 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 #### § 16 Zusammenlegung und Übertragung von Aufgaben <a id="art-16"></a>
 
-<sup>1</sup> Die Einwohnergemeinden können ihre Schulen mit anderen Einwohnergemeinden führen. Sie können Teile ihres Unterrichtsangebots an der Musikschule Privatschulen übertragen, sofern diese die an die öffentliche Musikschule gestellten Anforderungen erfüllen.
+<sup>1</sup> Die Einwohnergemeinden können ihre Schulen und den Schulsozialdienst auf der Primarstufe mit anderen Einwohnergemeinden führen. Sie können Teile ihres Unterrichtsangebots an der Musikschule Privatschulen übertragen, sofern diese die an die öffentliche Musikschule gestellten Anforderungen erfüllen.
 
 <sup>2</sup> Der Kanton kann Schulen zusammen mit anderen Kantonen führen und Teile seines Bildungsangebots Privatschulen übertragen, sofern diese die an die öffentlichen Schulen gestellten Anforderungen erfüllen.
 
-<sup>3</sup> Für die Übertragung der vom Kanton getragenen Bildungsangebote ist die Bildungs-, Kultur- und Sportdirektion zuständig.
+<sup>2<sup>bis</sup></sup> Die Einwohnergemeinden können ihre Schulsozialdienste anderen Einwohnergemeinden, dem Kanton oder Privaten übertragen, und der Kanton kann seine Schulsozialdienste Einwohnergemeinden oder Privaten übertragen.
+
+<sup>3</sup> Für die Übertragung der vom Kanton getragenen Angebote ist die Bildungs-, Kultur- und Sportdirektion zuständig.
 
 <sup>4</sup> Der Kanton koordiniert seine Aufgaben im Rahmen der Interkantonalen Vereinbarung über die Harmonisierung der obligatorischen Schule.
 
@@ -653,6 +667,8 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 - d. die Fortbildung, Beratung und Unterstützung der Lehrerinnen und Lehrer der öffentlichen Schulen des Kantons und der Einwohnergemeinden;
 - e. die Beratung von Schülerinnen und Schülern mit einer Behinderung sowie ihrer Erziehungsberechtigten.
 
+<sup>1<sup>bis</sup></sup> Die Einwohnergemeinden können auf der Primarstufe einen Schulsozialdienst führen.
+
 <sup>2</sup> Das Nähere regelt die Verordnung.
 
 ## 3 Schulen des Kantons und der Einwohnergemeinden
@@ -820,7 +836,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 <sup>1</sup> Die Schülerinnen und Schüler:
 
 - a. sind ihrem Alter und ihrer Schulstufe entsprechend für ihren Bildungsprozess mitverantwortlich;
-- b. tragen mit ihrem Verhalten zum Erfolg des Unterrichts sowie der Klassen- und Schulgemeinschaft bei;
+- b. tragen mit ihrem Verhalten zum Erfolg des Unterrichts sowie der Klassen- und Schulgemeinschaft bei und achten dabei die Werte einer freiheitlichen, gleichberechtigten und solidarischen Gesellschaft;
 - c. besuchen den Unterricht und die Schulveranstaltungen lückenlos und begründen allfällige Abwesenheiten;
 - d. halten die Weisungen der Lehrerinnen und Lehrer sowie der Schulbehörden ein und tragen zu Material und Einrichtung Sorge.
 
@@ -868,7 +884,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 - a. sind für die Erziehung ihrer Kinder verantwortlich;
 - b. unterstützen und fördern den Bildungsprozess ihrer Kinder;
 - c. arbeiten mit den Lehrerinnen und Lehrern sowie der Schule ihrer Kinder zusammen und suchen bei hängigen Fragen den direkten Kontakt mit ihnen;
-- d. halten ihre Kinder an, die Regeln und Weisungen der Schule einzuhalten und den Unterricht lückenlos zu besuchen.
+- d. halten ihre Kinder an, die Regeln und Weisungen der Schule unter Berücksichtigung der Werte einer freiheitlichen, gleichberechtigten und solidarischen Gesellschaft einzuhalten und den Unterricht sowie die Schulveranstaltungen lückenlos zu besuchen.
 
 <sup>2</sup> Erziehungsberechtigte, die ihren Pflichten der Schule gegenüber nicht nachkommen, können vom Schulrat ermahnt oder mit Busse bis zu CHF 5'000.– bestraft werden.
 
@@ -1473,4 +1489,4 @@ GS 34.0637
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6445)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6453)
