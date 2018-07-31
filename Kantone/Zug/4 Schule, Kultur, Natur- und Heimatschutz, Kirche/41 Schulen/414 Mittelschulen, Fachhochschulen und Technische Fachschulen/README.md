@@ -2,29 +2,28 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
+![Erlasse: 39](https://img.shields.io/badge/Erlasse-39-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [414.11](414.11%20Gesetz%20%C3%BCber%20die%20kantonalen%20Schulen.md) | Gesetz über die kantonalen Schulen |  | 2005-02-26 | 2018-01-01 ([ZG 2017/075](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2555/pdf_file)) |
-| [414.111](414.111%20Verordnung%20%C3%BCber%20die%20Kantonsschule%20Zug.md) | Verordnung über die Kantonsschule Zug |  | 2005-05-28 | 2016-08-01 |
-| [414.112](414.112%20Verordnung%20%C3%BCber%20die%20Kantonsschule%20Menzingen.md) | Verordnung über die Kantonsschule Menzingen |  | 2005-05-28 | 2015-10-24 |
+| [414.111](414.111%20Verordnung%20%C3%BCber%20die%20Kantonsschule%20Zug.md) | Verordnung über die Kantonsschule Zug |  | 2005-05-28 | 2018-08-01 |
+| [414.112](414.112%20Verordnung%20%C3%BCber%20die%20Kantonsschule%20Menzingen.md) | Verordnung über die Kantonsschule Menzingen |  | 2005-05-28 | 2018-08-01 |
 | [414.121](414.121%20Reglement%20f%C3%BCr%20den%20Eintritt%20in%20die%20und%20den%20Wechsel%20zwischen%20den%20kantonalen%20Mittelschulen.md) | Reglement für den Eintritt in die und den Wechsel zwischen den kantonalen Mittelschulen |  | 2018-08-01 | 2018-08-01 ([ZG 2018/027](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2589/pdf_file)) |
 | [414.131](414.131%20Promotionsordnung%20f%C3%BCr%20das%20Langzeitgymnasium%20der%20Kantonsschule%20Zug%20%28PO%20LZG%20KSZ%29.md) | Promotionsordnung für das Langzeitgymnasium der Kantonsschule Zug | PO LZG KSZ | 2004-08-01 | 2017-08-01 ([ZG 2017/003](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2481/pdf_file)) |
 | [414.132](414.132%20Promotionsordnung%20f%C3%BCr%20das%20Langzeitgymnasium%20der%20Kantonsschule%20Menzingen%20%28PO%20LZG%20KSM%29.md) | Promotionsordnung für das Langzeitgymnasium der Kantonsschule Menzingen | PO LZG KSM | 2015-08-01 | 2017-08-01 ([ZG 2017/011](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2489/pdf_file)) |
 | [414.133](414.133%20Promotionsordnung%20f%C3%BCr%20das%20Kurzzeitgymnasium%20der%20Kantonsschule%20Menzingen%20%28PO%20KZG%20KSM%29.md) | Promotionsordnung für das Kurzzeitgymnasium der Kantonsschule Menzingen | PO KZG KSM | 2015-08-01 | 2018-08-01 ([ZG 2018/016](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2578/pdf_file)) |
 | [414.14](414.14%20Reglement%20%C3%BCber%20die%20Maturit%C3%A4tspr%C3%BCfungen%20an%20den%20kantonalen%20und%20an%20den%20anerkannten%20privaten%20Gymnasien.md) | Reglement über die Maturitätsprüfungen an den kantonalen und an den anerkannten privaten Gymnasien |  | 2005-08-01 | 2018-08-01 ([ZG 2018/026](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2588/pdf_file)) |
 | [414.151](414.151%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Wirtschaftsmittelschule%20Zug.md) | Reglement über die Abschlussprüfungen an der Wirtschaftsmittelschule Zug |  | 2005-08-01 | 2011-08-01 ([ZG 31/55](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/756/pdf_file)) |
-| [414.151.1](414.151.1%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Wirtschaftsmittelschule%20der%20Kantonsschule%20Zug.md) | Reglement über die Abschlussprüfungen an der Wirtschaftsmittelschule der Kantonsschule Zug |  | 2005-08-01 | 2009-08-01 |
 | [414.153](414.153%20Promotionsordnung%20f%C3%BCr%20die%20Wirtschaftsmittelschule%20Zug.md) | Promotionsordnung für die Wirtschaftsmittelschule Zug |  | 2006-08-01 | 2011-08-01 |
 | [414.153.1](414.153.1%20Weitergeltung%20bisherigen%20Rechts%20-%20Promotionsordnung%20f%C3%BCr%20die%20Wirtschaftsmittelschule%20Zug.md) | Weitergeltung bisherigen Rechts: Promotionsordnung für die Wirtschaftsmittelschule Zug |  | 2006-08-01 | 2009-01-01 |
 | [414.154](414.154%20Promotionsordnung%20f%C3%BCr%20die%20Wirtschaftsmittelschule%20Zug%20%28PO%20WMS%29.md) | Promotionsordnung für die Wirtschaftsmittelschule Zug | PO WMS | 2015-08-01 | 2015-08-01 ([ZG 2015/035](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2379/pdf_file)) |
 | [414.164](414.164%20Absenzenordnung%20f%C3%BCr%20die%20kantonalen%20Gymnasien%2C%20die%20Fachmittelschule%20und%20die%20Wirtschaftsmittelschule%20%28AO%29.md) | Absenzenordnung für die kantonalen Gymnasien, die Fachmittelschule und die Wirtschaftsmittelschule | AO | 2015-08-01 | 2015-08-01 ([ZG 2015/028](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2373/pdf_file)) |
 | [414.17](414.17%20Disziplinarordnung%20f%C3%BCr%20die%20kantonalen%20Gymnasien%2C%20die%20Fachmittelschule%E2%80%A6.md) | Disziplinarordnung für die kantonalen Gymnasien, die Fachmittelschule und die Wirtschaftsmittelschule |  | 2014-08-01 | 2014-08-01 ([ZG 2014/041](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2309/pdf_file)) |
 | [414.185](414.185%20Reglement%20%C3%BCber%20die%20Br%C3%BCckenangebote.md) | Reglement über die Brückenangebote |  | 2010-05-01 | 2018-01-01 ([ZG 2017/076](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2557/pdf_file)) |
-| [414.19](414.19%20Verordnung%20%C3%BCber%20die%20Fachmittelschule.md) | Verordnung über die Fachmittelschule |  | 2005-08-01 | 2015-10-24 |
+| [414.19](414.19%20Verordnung%20%C3%BCber%20die%20Fachmittelschule.md) | Verordnung über die Fachmittelschule |  | 2005-08-01 | 2018-08-01 |
 | [414.191](414.191%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Fachmittelschule.md) | Reglement über die Abschlussprüfungen an der Fachmittelschule |  | 2004-06-01 | 2016-07-02 ([ZG 2016/023](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2445/pdf_file)) |
 | [414.192](414.192%20Promotionsordnung%20f%C3%BCr%20die%20Fachmittelschule.md) | Promotionsordnung für die Fachmittelschule |  | 2005-08-01 | 2010-08-01 ([ZG 30/158](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/627/pdf_file)) |
 | [414.22](414.22%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Abschl%C3%BCsse%20von%20Fachmittelschulen.md) | Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen |  | 2004-08-01 | 2007-10-27 |
