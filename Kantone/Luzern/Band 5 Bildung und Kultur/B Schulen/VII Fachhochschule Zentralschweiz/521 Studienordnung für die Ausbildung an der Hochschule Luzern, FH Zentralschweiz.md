@@ -3,7 +3,7 @@ canton: "LU"
 nr: "521"
 title: "Studienordnung für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz"
 link: "https://srl.lu.ch/app/de/texts_of_law/521"
-version_date: "2017-10-01"
+version_date: "2018-08-01"
 type: "Anderes"
 adopted: "2014-06-13"
 in_force_since: "2005-10-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 521 Studienordnung für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz 
 
-## vom 13. Juni 2014* (Stand 1. Oktober 2017)
+## vom 13. Juni 2014* (Stand 1. August 2018)
 
 Der Fachhochschulrat der Hochschule Luzern,
 
-gestützt auf die Artikel 14 Absatz 1 und 22 Unterabsatz k der Zentralschweizer Fachhochschul-Vereinbarung (FHZ-Vereinbarung) vom 15. September 2011[^vom_13_juni_2014_stand_1_oktober_2017-1],
+gestützt auf die Artikel 14 Absatz 1 und 22 Unterabsatz k der Zentralschweizer Fachhochschul-Vereinbarung (FHZ-Vereinbarung) vom 15. September 2011[^vom_13_juni_2014_stand_1_august_2018-1],
 
 beschliesst:
 
-[^vom_13_juni_2014_stand_1_oktober_2017-1]: SRL Nr. 520
+[^vom_13_juni_2014_stand_1_august_2018-1]: SRL Nr. 520
 
 ## I. Allgemeines
 
@@ -110,9 +110,11 @@ Präsenzpflicht
 
 <sup>1</sup> Die Leistungsnachweise bescheinigen den Kompetenzerwerb.
 
-<sup>2</sup> Die Departemente können insbesondere folgende Leistungsnachweise verlangen: a. schriftliche oder mündliche Prüfungen, b. schriftliche (wissenschaftliche) Arbeiten, Projektarbeiten, Übungen und Berichte, c. Vorträge, Präsentationen, künstlerische Performances, Konzerte, gestalterischkünstlerische Arbeiten und Ausstellungen, d. Praktikumsberichte.
+<sup>2</sup> Die Departemente können insbesondere folgende Leistungsnachweise verlangen: a. schriftliche, mündliche oder elektronisch unterstützte Prüfungen,[^art_12-1] b. schriftliche (wissenschaftliche) Arbeiten, Projektarbeiten, Übungen und Berichte, c. Vorträge, Präsentationen, künstlerische Performances, Konzerte, gestalterisch-künstlerische Arbeiten und Ausstellungen, d. Praktikumsberichte.
 
 <sup>3</sup> Der Nachteilsausgleich bei Studierenden, die wegen einer Behinderung oder einer chronischen Krankheit bei der Erbringung von Studienleistungen oder Leistungsnachweisen nachweislich benachteiligt sind, richtet sich nach dem Behindertengleichstellungsgesetz. Anträge auf Nachteilsausgleich sind mit den erforderlichen Nachweisen zu belegen und möglichst vor Studienbeginn, spätestens jedoch vor Antritt zum betreffenden Leistungsnachweis beziehungsweise unmittelbar nach Bekanntwerden des Nachteils zu stellen. Zuständig für Massnahmen zum Nachteilsausgleich ist die Leitung Bachelor- beziehungsweise Master-Ausbildung.
+
+[^art_12-1]: Fassung gemäss Änderung vom 14. Juni 2018, in Kraft seit dem 1. August 2018 (G 2018-042).
 
 #### Art. 13 <a id="art-13"></a>
 
@@ -142,21 +144,21 @@ Präsenzpflicht
 
 7
 
-<sup>1bis</sup> Ausnahmsweise kann ein nicht bestandenes Modul ein zweites Mal wiederholt werden, sofern die Departemente in den Studienreglementen ausdrücklich eine zweite Wiederholungsmöglichkeit vorsehen.<sup>5</sup>
+<sup>1bis</sup> Ausnahmsweise kann ein nicht bestandenes Modul ein zweites Mal wiederholt werden, sofern die Departemente in den Studienreglementen ausdrücklich eine zweite Wiederholungsmöglichkeit vorsehen.<sup>6</sup>
 
 <sup>2</sup> Konsekutivmodule können erst besucht werden, wenn das jeweils vorherige Modul bestanden wird.
 
 <sup>3</sup> Studierende, die ein Pflicht- oder Wahlpflichtmodul auch im Rahmen der Wiederholung nicht bestehen, können das Studium nicht weiterführen und sind vom Besuch aller weiteren Module per sofort ausgeschlossen. Für den Ausschluss aus dem Studium aufgrund wiederholt ungenügender Leistung ist die Leitung Bachelor- beziehungsweise Master-Ausbildung zuständig.
 
-<sup>4</sup> Ist ein Modul bestanden, können für das gleiche oder ein inhaltlich ähnliches Modul keine weiteren Credits erworben werden. Ferner ist es nicht möglich, durch erneutes Absolvieren solcher Module eine bessere Bewertung zu erreichen. Ausnahmsweise können die Departemente in den Studienreglementen ausdrücklich eine abweichende Regelung vorsehen.<sup>6</sup>
+<sup>4</sup> Ist ein Modul bestanden, können für das gleiche oder ein inhaltlich ähnliches Modul keine weiteren Credits erworben werden. Ferner ist es nicht möglich, durch erneutes Absolvieren solcher Module eine bessere Bewertung zu erreichen. Ausnahmsweise können die Departemente in den Studienreglementen ausdrücklich eine abweichende Regelung vorsehen.<sup>7</sup>
 
 #### Art. 17 <a id="art-17"></a>
 
 Diplomurkunde, Diplomzeugnis und Diplomzusatz
 
-<sup>1</sup> Erfolgreiche Absolventinnen und Absolventen der Bachelor- oder der Master- Ausbildung erhalten folgende Dokumente: a. Diplomurkunde, b. Diplomzeugnis, c. Diplomzusatz.
+<sup>1</sup> Erfolgreiche Absolventinnen und Absolventen der Bachelor- oder der Master-Ausbildung erhalten folgende Dokumente: a. Diplomurkunde, b. Diplomzeugnis, c. Diplomzusatz.
 
-<sup>2</sup> Die Diplomurkunde gilt als Ausweis über das bestandene Bachelor- oder Master- Studium und wird vom Fachhochschulrat ausgestellt sowie von der Direktorin oder dem Direktor des zuständigen Departementes der Hochschule Luzern mitunterzeichnet. Der mit der Diplomurkunde verliehene Titel richtet sich nach den Vorschriften des Bundes. Vorbehalten bleibt Artikel 29.
+<sup>2</sup> Die Diplomurkunde gilt als Ausweis über das bestandene Bachelor- oder Master-Studium und wird vom Fachhochschulrat ausgestellt sowie von der Direktorin oder dem Direktor des zuständigen Departementes der Hochschule Luzern mitunterzeichnet. Der mit der Diplomurkunde verliehene Titel richtet sich nach den Vorschriften des Bundes. Vorbehalten bleibt Artikel 29.
 
 <sup>3</sup> Bei Kooperations-Master-Studiengängen werden gemeinsame Diplomurkunden ausgestellt.
 
@@ -164,9 +166,9 @@ Diplomurkunde, Diplomzeugnis und Diplomzusatz
 
 <sup>5</sup> Der Diplomzusatz gibt in standardisierter Form Auskunft über Studieninhalte und über akademische und berufliche Qualifikationen.
 
-<sup>5</sup> <sup>Eingefügt durch Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016</sup> (G 2016 239).
+<sup>6</sup> <sup>Eingefügt durch Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016</sup> (G 2016 239).
 
-<sup>6</sup> <sup>Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016</sup> (G 2016 239). 8
+<sup>7</sup> <sup>Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016</sup> (G 2016 239). 8
 
 ## 2. Bachelor-Ausbildung
 
@@ -288,19 +290,17 @@ Urheberrechte und Erfindungen
 
 Audiovisuelle Werke Bei audiovisuellen Werken treten Studierende der Hochschule Luzern als Produzentin sämtliche Verwendungs- und Verwertungsrechte zum ausschliesslichen Gebrauch ab, verbunden mit dem Recht, diese unentgeltlich sowie zeitlich und örtlich unbeschränkt verwenden und verwerten zu dürfen. Die Hochschule Luzern kann diese Rechte Dritten übertragen oder an die Studierenden rückübertragen.
 
-### Art. 36 <a id="art-36"></a>
+### 13
+
+#### Art. 36 <a id="art-36"></a>
 
 Verwendungszweck
 
-<sup>1</sup> Die Hochschule Luzern verwendet die ihr übertragenen Rechte grundsätzlich zu Zwecken im Zusammenhang mit dem Studium. Dazu gehören insbesondere die Archivierung, Dokumentation, Information, Katalogisierung in der Bibliothek beziehungsweise Mediothek, Werbung sowie Öffentlichkeitsarbeit. Darüber hinaus ist die Hochschule Luzern berechtigt, Dritten im Rahmen einer Zusammenarbeit, insbesondere bei studentischen Abschluss- und Projektarbeiten, in den Bereichen anwendungsorientierter Forschung und Entwicklung sowie bei Dienstleistungen, Rechte an urheberrechtlich geschützten studentischen Werken, verwandten Schutzrechten oder Erfindungen einzuräumen oder zu übertragen.
-
-<sup>2</sup> Die Hochschule Luzern darf nach vorgängiger Information der oder des Studierenden Aufnahmen von Vorträgen, Aufführungen oder Vorführungen eines Werkes auf Ton-, Tonbild- oder Datenträger machen. Die Aufnahmen dürfen von der Hochschule Luzern ins Internet gestellt werden (Live-Stream, Podcast).
-
-### 13
-
 #### Art. 37 <a id="art-37"></a>
 
-Gewinn erzielt, ist die Hochschule Luzern verpflichtet, mit der oder dem Studierenden eine angemessene Vergütung zu vereinbaren.
+Vergütung
+
+<sup>1</sup> Wird bei der Verwendung urheberrechtlich geschützter Werke, verwandter Schutzrechte und Erfindungen zu wirtschaftlichen und kommerziellen Zwecken ein wirtschaftlicher Gewinn erzielt, ist die Hochschule Luzern verpflichtet, mit der oder dem Studierenden eine angemessene Vergütung zu vereinbaren.
 
 <sup>2</sup> Ein wirtschaftlicher Gewinn wird namentlich dann erzielt, wenn die Nettoeinnahmen insgesamt die durch die Hochschule Luzern getragene, ungedeckt gebliebene Finanzierung (z.B. Produktionskosten) übersteigen.
 
@@ -321,6 +321,8 @@ Verletzung der Rechtsordnung der Hochschule Luzern
 ### Art. 39 <a id="art-39"></a>
 
 14
+
+<sup>4</sup> Die Verfügung weiterer Disziplinarmassnahmen bleibt vorbehalten.
 
 ### Art. 40 <a id="art-40"></a>
 
@@ -358,6 +360,14 @@ Begriff
 
 <sup>2</sup> Die Einsprache im Sinn dieser Studienordnung verpflichtet die zuständige Instanz, den angefochtenen Entscheid zu überprüfen und nochmals über die Sache zu entscheiden.
 
+### Art. 43a[^art_43azustellung-1]Zustellung Notenentscheid <a id="art-43azustellung"></a>
+
+<sup>1</sup> Notenentscheide werden in elektronischer Form auf dem Webportal «MyCampus» im persönlichen elektronischen Studierendendossier zugestellt. Die Studierenden werden zudem per E-Mail auf die Bekanntgabe der Notenentscheide im persönlichen elektronischen Studierendendossier hingewiesen.
+
+<sup>2</sup> Ein Notenentscheid gilt ab dem Tag, ab dem er im persönlichen elektronischen Studierendendossier abrufbar ist, als verbindlich zugestellt.
+
+[^art_43azustellung-1]: Fassung gemäss Änderung vom 14. Juni 2018, in Kraft seit dem 1. August 2018 (G 2018-042).
+
 ### Art. 44 <a id="art-44"></a>
 
 Einspracheinstanz
@@ -380,23 +390,25 @@ Einsicht Die zur Einsprache berechtigten Studierenden können Einsicht in die Be
 
 ### Art. 47 <a id="art-47"></a>
 
-Wirkung der Einsprache
-
-<sup>1</sup> Der Einsprache kommt keine aufschiebende Wirkung zu.
+16
 
 <sup>2</sup> Die Einspracheinstanz entscheidet über die Fortsetzung der Ausbildung nach freiem Ermessen und kann vorsorgliche Massnahmen anordnen.
 
-### Art. 48 <a id="art-48"></a>
+### Vernehmlassungen
 
-Vernehmlassungen Wenn sich die Einsprache nicht sofort als unzulässig oder unbegründet erweist, gibt die Einspracheinstanz involvierten Personen Gelegenheit zur Stellungnahme.
+#### Art. 48 <a id="art-48"></a>
 
-### Art. 49 <a id="art-49"></a>
+Wenn sich die Einsprache nicht sofort als unzulässig oder unbegründet erweist, gibt die Einspracheinstanz involvierten Personen Gelegenheit zur Stellungnahme.
 
-16
+### Instruktion
 
-### Art. 50 <a id="art-50"></a>
+#### Art. 49 <a id="art-49"></a>
 
-Einspracheentscheid
+Die Einspracheinstanz kann den Rechtsdienst der Hochschule Luzern oder andere juristisch befähigte Personen mit der Instruktion beauftragen.
+
+### Einspracheentscheid
+
+#### Art. 50 <a id="art-50"></a>
 
 <sup>1</sup> Die Einspracheinstanz ist an die Anträge der oder des Studierenden nicht gebunden. Sie kann den angefochtenen Entscheid zugunsten oder zuungunsten der oder des Studierenden abändern.
 
@@ -404,30 +416,27 @@ Einspracheentscheid
 
 <sup>3</sup> Der Einspracheentscheid tritt an die Stelle des angefochtenen Entscheids.
 
-### Art. 51 <a id="art-51"></a>
+### Rückzug der Einsprache und Wiedererwägung
 
-Rückzug der Einsprache und Wiedererwägung Bis zum Einspracheentscheid kann die Einsprache zurückgezogen oder der angefochtene Entscheid in Wiedererwägung gezogen werden. In diesen Fällen wird das Einspracheverfahren gegenstandslos oder infolge Rückzugs abgeschrieben.
+#### Art. 51 <a id="art-51"></a>
 
-### Art. 52 <a id="art-52"></a>
+Bis zum Einspracheentscheid kann die Einsprache zurückgezogen oder der angefochtene Entscheid in Wiedererwägung gezogen werden. In diesen Fällen wird das Einspracheverfahren gegenstandslos oder infolge Rückzugs abgeschrieben.
 
-Verfahrenskosten und Kostenvorschuss
+### 17
 
-<sup>1</sup> Für das Einspracheverfahren können amtliche Kosten (Spruch-, Schreibgebühr usw.) erhoben werden.
+#### Art. 52 <a id="art-52"></a>
 
-<sup>2</sup> Eine Parteientschädigung wird im Einspracheverfahren nicht zugesprochen.
+<sup>4</sup> Die Kostenansätze richten sich nach § 2 Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^art_52-1]. Die Höhe der Amtskosten bemisst sich nach dem Zeit- und Arbeitsaufwand. Die Einspracheinstanz kann im Härtefall die Amtskosten ganz oder teilweise erlassen.
 
-<sup>3</sup> Die Einspracheinstanz kann von der oder dem Studierenden einen angemessenen Vorschuss zur Sicherstellung der amtlichen Kosten verlangen. Wenn die oder der Studierende den Kostenvorschuss trotz Androhung der Folgen innert eingeräumter Frist nicht leistet, braucht die Einspracheinstanz auf die Rechtsvorkehr nicht einzutreten. Im Übrigen findet das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_52-1] Anwendung.
-
-<sup>4</sup> Die Kostenansätze richten sich nach § 2 Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^art_52-2]. Die Höhe der Amtskosten bemisst sich nach dem Zeit- und Arbeitsaufwand. Die Einspracheinstanz kann im Härtefall die Amtskosten ganz oder teilweise erlassen.
-
-[^art_52-1]: SRL Nr. 40
-[^art_52-2]: SRL Nr. 681
+[^art_52-1]: SRL Nr. 681
 
 ## IX. Schlussbestimmungen
 
 ### Art. 53 <a id="art-53"></a>
 
-17
+Aufhebung bisherigen Rechts Die Studienordnung für die Ausbildung an der Hochschule Luzern, FH-Zentralschweiz vom 4. September 2013[^art_53-1] wird aufgehoben.
+
+[^art_53-1]: G 2013 395 (SRL Nr. 521)
 
 ### Anhang 1
 
@@ -447,11 +456,7 @@ Verfahrenskosten und Kostenvorschuss
 
 #### Art. 54 <a id="art-54"></a>
 
-Inkrafttreten Die Studienordnung für die Ausbildung an der Hochschule Luzern, FH-Zentralschweiz tritt am 1. September 2014 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 13. Juni 2014
-
-Im Namen des Fachhochschulrates Der Präsident: Anton Lauber Die Leiterin Rechtsdienst: Marija Bucher-Djordjevic 18
+18
 
 ## Voraussetzungen für die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Technik und Architektur 
 
@@ -509,16 +514,16 @@ III. Bachelor-Studienrichtung Design Management International
 
 IV. Eignungsabklärung Bachelor
 
-<sup>1</sup> Die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Design und Kunst setzt für alle Studienangebote mit Ausnahme der Studienrichtung Design Management International zusätzlich das erfolgreiche Bestehen einer künstlerischgestalterischen Eignungsabklärung an der Hochschule Luzern – Design und Kunst voraus.
+<sup>1</sup> Die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Design und Kunst setzt für alle Studienangebote mit Ausnahme der Studienrichtung Design Management International zusätzlich das erfolgreiche Bestehen einer künstlerisch-gestalterischen Eignungsabklärung an der Hochschule Luzern – Design und Kunst voraus.
 
-<sup>2</sup> In der Studienrichtung Design Management International wird im Rahmen der Eignungsabklärung das Verständnis für Kunst und Design geprüft. 26
+<sup>2</sup> In der Studienrichtung Design Management International wird im Rahmen der Eignungsabklärung das Verständnis für Kunst und Design geprüft.
 
-<sup>3</sup> Die Aufnahme in das Studium an der Hochschule Luzern – Design und Kunst wird bei Erfüllung der formalen Voraussetzungen insbesondere durch die Anzahl der zur Verfügung stehenden Studienplätze beschränkt.
+<sup>3</sup> Die Aufnahme in das Studium an der Hochschule Luzern – Design und Kunst wird bei Erfüllung der formalen Voraussetzungen insbesondere durch die Anzahl der zur Verfügung stehenden Studienplätze beschränkt. 26
 
 V. Bachelor «sur dossier»
 
-Insbesondere in den Studiengängen Bildende Kunst sowie Film kann in Ausnahmefällen von der Erfüllung einer Zulassungsvoraussetzung abgesehen werden, wenn eine ausserordentliche künstlerische Begabung nachgewiesen werden kann, der Bewerber oder die Bewerberin über ein geeignetes Bildungsniveau verfügt und das 18. Lebensjahr erreicht hat.<sup>18</sup>
+Insbesondere in den Studiengängen Bildende Kunst sowie Film kann in Ausnahmefällen von der Erfüllung einer Zulassungsvoraussetzung abgesehen werden, wenn eine ausserordentliche künstlerische Begabung nachgewiesen werden kann, der Bewerber oder die Bewerberin über ein geeignetes Bildungsniveau verfügt und das 18. Lebensjahr erreicht hat.<sup>22</sup>
 
-<sup>18</sup> <sup>Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016</sup> (G 2016 239).
+<sup>22</sup> <sup>Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016</sup> (G 2016 239).
 
 ## Voraussetzungen für die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Musik 
