@@ -3,7 +3,7 @@ canton: "LU"
 nr: "438"
 title: "Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/438"
-version_date: "2017-08-01"
+version_date: "2018-08-01"
 type: "Reglement"
 adopted: "2004-12-14"
 in_force_since: "2006-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern
 
-vom 14.12.2004 (Stand 01.08.2017)
+vom 14.12.2004 (Stand 01.08.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -34,7 +34,7 @@ beschliesst:
 - b. die Persönlichkeitsentwicklung durch die Stärkung der Sozial- und der Selbstkompetenz fördern und
 - c. auf Studiengänge im nichtuniversitären Tertiärbereich vorbereiten.
 
-<sup>2</sup> Im Kanton Luzern werden Studiengänge für die Berufsfelder Pädagogik, Musik und Soziales angeboten. Sie werden mit dem Fachmittelschulausweis sowie zusätzlich mit der Fachmaturität (Studiengänge Pädagogik und Musik) abgeschlossen.
+<sup>2</sup> Im Kanton Luzern werden Studiengänge für die Berufsfelder Pädagogik, Musik und Soziale Arbeit angeboten. Sie werden mit dem Fachmittelschulausweis sowie zusätzlich mit der Fachmaturität (Studiengänge Pädagogik und Musik) abgeschlossen.
 
 <sup>3</sup> Der Abschluss an einer Fachmittelschule öffnet
 
@@ -67,7 +67,7 @@ beschliesst:
 
 ### § 6 Allgemeinbildende und berufsfeldbezogene Fächer, Instrumentalunterricht und Freifächer <a id="art-6"></a>
 
-<sup>1</sup> Allgemeinbildende Fächer sind Deutsch, Französisch, Italienisch, Englisch, Mathematik, Biologie, Physik, Chemie, Geschichte, Geografie, Wirtschaft und Recht, Informatik, Religionskunde und Ethik, Sport sowie weitere im Rahmen der Wochenstundentafel genehmigte Fächer.
+<sup>1</sup> Allgemeinbildende Fächer sind Deutsch, Französisch, Englisch, Mathematik, Biologie, Physik, Chemie, Geschichte, Geografie, Wirtschaft und Recht, Informatik, Religion/Ethik, Sport sowie weitere im Rahmen der Wochenstundentafel genehmigte Fächer.
 
 <sup>2</sup> Die berufsfeldbezogenen Fächer richten sich nach dem Lehrplan in dem gewählten Profil.
 
@@ -79,9 +79,7 @@ beschliesst:
 
 <sup>1</sup> Die Klassenbestände betragen mindestens 14 und höchstens 24 Lernende.
 
-<sup>2</sup> Die Dienststelle Berufs- und Weiterbildung[^art_7-1] kann Ausnahmen bewilligen.
-
-[^art_7-1]: Gemäss Beschluss über die Änderung von Reglementen im Zusammenhang mit der Strukturreform BKD vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 18), wurde in den §§ 7, 16a, 29 und 32 die Bezeichnung «Bildungs- und Kulturdepartement» durch «Dienststelle Berufs- und Weiterbildung» ersetzt.
+<sup>2</sup> Die Dienststelle Gymnasialbildung kann in Absprache mit der Dienststelle Berufs- und Weiterbildung Ausnahmen bewilligen.
 
 ### § 8 Leistungsbewertung <a id="art-8"></a>
 
@@ -108,32 +106,34 @@ beschliesst:
 
 ## 3 Organe
 
-### § 10 Dienststelle Berufs- und Weiterbildung <a id="art-10"></a>
+### § 10 Zuständige Dienststellen <a id="art-10"></a>
 
-<sup>1</sup> Die Dienststelle Berufs- und Weiterbildung organisiert und koordiniert die kantonalen Fachmittelschulen.
+<sup>1</sup> Die Dienststelle Gymnasialbildung organisiert und koordiniert die pädagogischen und fachlichen Belange der kantonalen Fachmittelschulen.
 
-<sup>2</sup> Sie trifft alle Entscheide im Fachmittelschulbereich, die nicht einer anderen Behörde oder Stelle zugeordnet sind. Sie kann ihre Befugnisse delegieren.
+<sup>2</sup> Sie trifft alle diesbezüglichen Entscheide im Fachmittelschulbereich, die nicht einer anderen Behörde oder Stelle zugeordnet sind. Sie kann ihre Befugnisse delegieren.
 
 <sup>3</sup> Sie hat namentlich folgende Aufgaben: Sie
 
-- a. ist verantwortlich für die Vorbereitung, Durchführung und Überwachung der Abschlussprüfungen an Fachmittelschulen,
+- a. ist verantwortlich für die Vorbereitung, Durchführung und Überwachung der Aufnahme- und Abschlussprüfungen an Fachmittelschulen,
 - b. wählt auf Antrag der Schulleitung die Prüfungsexpertinnen und -experten und
 - c. erlässt Weisungen über das Verfassen der selbständigen Abschlussarbeit und der Fachmaturitätsarbeit.
 
+<sup>4</sup> In personellen und betrieblichen Belangen ist für die Schulstandorte Baldegg und Sursee die Dienststelle Gymnasialbildung und für den Schulstandort Luzern die Dienststelle Berufs- und Weiterbildung zuständig.
+
 ### § 10a Koordinationsgruppe Aufnahmeprüfungen <a id="art-10a"></a>
 
-<sup>1</sup> Die Dienststelle Berufs- und Weiterbildung setzt für die Vorbereitung, Durchführung und Überwachung der Aufnahmeprüfungen an die Fachmittelschulen sowie für weitere ihr übertragene Aufgaben eine Koordinationsgruppe von fünf bis sieben Mitgliedern ein.
+<sup>1</sup> …
 
 ### § 11 Schulleitung <a id="art-11"></a>
 
-<sup>1</sup> Die Schulleitung ist zuständig für die pädagogische, personelle, organisatorische und administrative Führung der Fachmittelschule sowie für die Schulentwicklung vor Ort. Sie kann Befugnisse und Aufgaben delegieren.
+<sup>1</sup> Die Schulleitung ist zuständig für die pädagogische, personelle, betriebliche und administrative Führung der Fachmittelschule sowie für die Schulentwicklung vor Ort. Sie kann Befugnisse und Aufgaben delegieren.
 
-<sup>2</sup> Die Schulleitung
+<sup>2</sup> Die Schulleitung entscheidet nach den Vorgaben der zuständigen Dienststelle
 
 - a. …
-- b. entscheidet über die Aufnahme der Lernenden,
-- c. entscheidet über die Zulassung der Lernenden zu den Abschlussprüfungen und über die Dispensationsgesuche in einzelnen Fächern,
-- d. entscheidet über alle übrigen Fragen des Angebots, der Organisation und des Betriebs , soweit dieses Reglement keine anderen Zuständigkeiten vorsieht.
+- b. über die Aufnahme der Lernenden,
+- c. über die Zulassung der Lernenden zu den Abschlussprüfungen und über die Dispensationsgesuche in einzelnen Fächern,
+- d. über alle übrigen Fragen des Angebots, der Organisation und des Betriebs, soweit dieses Reglement keine anderen Zuständigkeiten vorsieht.
 
 ### § 12 Klassenkonferenz <a id="art-12"></a>
 
@@ -222,7 +222,11 @@ beschliesst:
 
 <sup>1</sup> Lernende dürfen nur einmal ein Schuljahr wiederholen.
 
-<sup>2</sup> Die Wiederholung des ersten Schuljahres ist in der Regel nicht möglich.
+<sup>2</sup> Die Wiederholung des ersten Schuljahres ist in der Regel nicht möglich. Über Ausnahmen entscheidet die Schulleitung.
+
+### § 20a Übertritt in die Fachmaturitätsausbildung im Studiengang Musik <a id="art-20a"></a>
+
+<sup>1</sup> Im Studiengang Musik muss für den Übertritt in die Fachmaturitätsausbildung der Fachmittelschulausweis erfolgreich erworben und dabei im Fach Musik mindestens die Note 4,5 erreicht werden.
 
 ## 5 Abschlussprüfungen
 
@@ -236,7 +240,7 @@ beschliesst:
 
 <sup>1</sup> Die schulischen Abschlussprüfungen finden nach drei Jahren statt. Sie sind auch Teil der Fachmaturität.
 
-<sup>2</sup> Höchstens drei Prüfungsfächer können vorher, frühestens Ende des vierten Semesters abgeschlossen werden. Die Dienststelle Berufs- und Weiterbildung legt die vorgängig abzuschliessenden Prüfungsfächer fest.
+<sup>2</sup> Höchstens drei Prüfungsfächer können vorher, frühestens Ende des vierten Semesters abgeschlossen werden. Die Dienststelle Gymnasialbildung legt die vorgängig abzuschliessenden Prüfungsfächer fest.
 
 <sup>3</sup> In den Prüfungen wird im Wesentlichen der Unterrichtsstoff der beiden letzten Jahre geprüft.
 
@@ -250,9 +254,15 @@ beschliesst:
 
 <sup>4</sup> In den prüfungsfreien Fächern ist die Erfahrungsnote zugleich die Abschlussnote.
 
+#### § 23a Verhinderung <a id="art-23a"></a>
+
+<sup>1</sup> Wer eine Abschlussprüfung aus wichtigen Gründen nicht antreten oder zu Ende führen kann, hat die Schulleitung umgehend zu informieren und gegebenenfalls ein Arztzeugnis einzureichen. Die Schulleitung kann bei begründeter Absenz besondere Nachprüfungen anordnen.
+
+<sup>2</sup> Bleibt jemand einer Prüfung unentschuldigt fern, gilt die gesamte Abschlussprüfung als abgelegt und nicht bestanden.
+
 #### § 24 Wiederholung der Abschlussprüfung <a id="art-24"></a>
 
-<sup>1</sup> Wer die Abschlussprüfung nicht besteht, kann sich frühestens nach einem Jahr erneut dazu anmelden.
+<sup>1</sup> Wer die Abschlussprüfung für den Fachmittelschulausweis nicht besteht, kann sich frühestens nach einem Jahr erneut dazu anmelden.
 
 <sup>2</sup> Eine zweite Wiederholung ist ausgeschlossen.
 
@@ -260,7 +270,7 @@ beschliesst:
 
 <sup>1</sup> Bei Unredlichkeiten im Zusammenhang mit der selbständigen Arbeit, der Fachmaturitätsarbeit oder der Abschlussprüfung, insbesondere durch Mitbringen und Gebrauch unerlaubter Hilfsmittel, kann die Prüfung von der Schulleitung als nicht bestanden erklärt werden.
 
-<sup>2</sup> Die Schulleitung entscheidet auf Antrag der Notenkonferenz, ob die Prüfung wiederholt werden kann.
+<sup>2</sup> Die Schulleitung entscheidet, ob die Prüfung wiederholt werden kann.
 
 <sup>3</sup> Über jeden Vorfall ist ein Protokoll zuhanden der Schulleitung aufzunehmen.
 
@@ -268,14 +278,14 @@ beschliesst:
 
 #### § 26 Abschluss mit Fachmittelschulausweis <a id="art-26"></a>
 
-<sup>1</sup> Der Abschluss mit Fachmittelschulausweis umfasst neun Noten, nämlich in
+<sup>1</sup> Der Abschluss mit Fachmittelschulausweis umfasst neun Fachnoten, nämlich in
 
 - a. Deutsch,
-- b. Französisch oder Italienisch,
+- b. Französisch,
 - c. Englisch,
 - d. Mathematik,
-- e. den drei Lernbereichen Naturwissenschaften (Durchschnitt der Einzelnoten in Biologie, Chemie und Physik), Sozialwissenschaften (Durchschnitt der Einzelnoten in Geschichte, Geografie und Wirtschaft) sowie Musische Aktivitäten und Sport (Durchschnitt der Einzelnoten in Musik, Bildnerischem Gestalten/Technischem Gestalten und Sport),
-- f. einem berufsfeldbezogenen Fach gemäss gewähltem Berufsfeld, welches nicht identisch ist mit den Fächern gemäss den Unterabsätzen a bis e (z.B. Pädagogische Psychologie, Religionskunde, Ethik, Philosophie, berufsfeldbezogene Sozialwissenschaften oder berufsfeldbezogene Naturwissenschaften),
+- e. den drei Lernbereichen Naturwissenschaften (Durchschnitt der Einzelnoten in Biologie, Chemie und Physik), Sozialwissenschaften (Durchschnitt der Einzelnoten in Geschichte, Geografie sowie Wirtschaft und Recht) sowie Musische Aktivitäten und Sport (Durchschnitt der Einzelnoten in Musik, Bildnerischem Gestalten/Technischem Gestalten und Sport),
+- f. einem berufsfeldbezogenen Fach gemäss gewähltem Berufsfeld, welches nicht identisch ist mit den Fächern gemäss Absatz 1a–e,
 - g. einer selbständigen Arbeit.
 
 <sup>2</sup> Der Fachmittelschulausweis wird erteilt, wenn gleichzeitig
@@ -288,7 +298,7 @@ beschliesst:
 
 <sup>1</sup> Mit der selbständigen Arbeit sollen die Lernenden nachweisen, dass sie fähig sind, eine anspruchsvolle Aufgabenstellung aus dem Bereich der Allgemeinbildung oder des Berufsfeldes selbständig zu lösen und zu präsentieren.
 
-<sup>2</sup> Die selbständige Arbeit muss innert einer bestimmten Frist verfasst und präsentiert werden. Die Lernenden werden dabei von einer oder mehreren Lehrpersonen begleitet.
+<sup>2</sup> Die selbständige Arbeit muss innert einer von der Schulleitung bestimmten Frist verfasst und präsentiert werden. Die Lernenden werden dabei von einer oder mehreren Lehrpersonen begleitet.
 
 #### § 28 Abschlussprüfung <a id="art-28"></a>
 
@@ -309,7 +319,7 @@ beschliesst:
 
 #### § 29 Fachmittelschulausweis <a id="art-29"></a>
 
-<sup>1</sup> Der Fachmittelschulausweis wird von der Dienststelle Berufs- und Weiterbildung ausgestellt und von der Schulleitung mitunterzeichnet.
+<sup>1</sup> Der Fachmittelschulausweis wird von der Dienststelle Gymnasialbildung ausgestellt und von der Schulleitung mitunterzeichnet.
 
 <sup>2</sup> Der Fachmittelschulausweis enthält
 
@@ -322,17 +332,25 @@ beschliesst:
 
 #### § 30 Abschluss mit Fachmaturität <a id="art-30"></a>
 
-<sup>1</sup> Das Fachmaturitätszeugnis umfasst
+<sup>1</sup> Der Abschluss mit Fachmaturität umfasst
 
 - a. den Fachmittelschulausweis in Allgemeinbildung mit gewähltem Berufsfeld,
-- b. den Ausweis von Praktika im gewählten Berufsfeld von mindestens 12 und höchstens 40 Wochen Dauer oder von praktischen individuellen Leistungen von mindestens 120 Lektionen Dauer oder einer ergänzenden Allgemeinbildung für den Zugang zu den pädagogischen Hochschulen und
-- c. den Nachweis einer Fachmaturitätsarbeit im gewählten Berufsfeld in Form eines Praktikumsberichtes mit Evaluation oder in Form einer Arbeit aus dem Bereich der praktischen Leistungen, die schriftlich oder praktisch abzulegen und schriftlich oder mündlich zu verteidigen ist.
+- b. den Nachweis von praktischen Leistungen von mindestens 120 Lektionen Dauer (Fachmaturität Musik) oder einer ergänzenden Allgemeinbildung für den Zugang zu den pädagogischen Hochschulen (Fachmaturität Pädagogik) und
+- c. den Nachweis einer Fachmaturitätsarbeit im gewählten Berufsfeld in Form einer Arbeit aus dem Bereich der praktischen Leistungen beziehungsweise der ergänzenden Allgemeinbildung.
 
-<sup>2</sup> An Stelle von ausgewiesenen Praktika beziehungsweise praktischen Leistungen zählt für das Berufsfeld Pädagogik eine ergänzte Allgemeinbildung.
+<sup>2</sup> …
 
-<sup>3</sup> Die praktischen Leistungen und die Fachmaturitätsarbeit werden von der Fachmittelschule in Zusammenarbeit mit den Betreuerinnen und Betreuern des Praktikums oder der individuellen Leistungen bewertet.
+<sup>2<sup>bis</sup></sup> Die praktischen Leistungen beziehungsweise die ergänzende Allgemeinbildung wird mit einer Abschlussprüfung abgeschlossen, die sich aus verschiedenen Teilprüfungen zusammensetzt. Für die Zulassung zur Abschlussprüfung muss die Fachmaturitätsarbeit mindestens mit genügend bewertet sein.
 
-<sup>4</sup> Die Fachmaturität ist bestanden, wenn die Voraussetzungen für die Erteilung des Fachmittelschulausweises gegeben sind und die praktischen Leistungen sowie die Fachmaturitätsarbeit mindestens mit genügend bewertet wurden.
+<sup>3</sup> …
+
+<sup>4</sup> Die Fachmaturität ist bestanden, wenn die Voraussetzungen für die Erteilung des Fachmittelschulausweises gegeben sind und
+
+- a. die Abschlussprüfung sowie die Fachmaturitätsarbeit mindestens mit genügend bewertet wurden,
+- b. höchstens zwei Noten der Abschlussprüfung ungenügend sind und
+- c. die Summe der Notenabweichungen von 4,0 nach unten nicht mehr als 1,0 Punkt beträgt.
+
+<sup>5</sup> Wer die Abschlussprüfung gemäss Absatz 2<sup>bis</sup> nicht besteht, kann die Prüfung einmal wiederholen. Die Wiederholung der Fachmaturitätsarbeit richtet sich nach § 31 Absatz 3.
 
 #### § 31 Fachmaturitätsarbeit <a id="art-31"></a>
 
@@ -340,11 +358,11 @@ beschliesst:
 
 <sup>2</sup> Sie wird von der betreuenden Lehrperson und von einer weiteren, von der Schulleitung bestimmten Fachlehrperson beurteilt und bewertet.
 
-<sup>3</sup> Ist die Fachmaturitätsarbeit ungenügend, kann innerhalb eines Jahres eine neue Arbeit vorgelegt werden. Eine weitere Wiederholung ist ausgeschlossen.
+<sup>3</sup> Ist die Fachmaturitätsarbeit ungenügend, kann innerhalb einer von der Schulleitung festgelegten Frist eine neue Arbeit vorgelegt werden. Eine weitere Wiederholung ist ausgeschlossen.
 
 #### § 32 Fachmaturitätszeugnis <a id="art-32"></a>
 
-<sup>1</sup> Das Fachmaturitätszeugnis wird von der Dienststelle Berufs- und Weiterbildung ausgestellt und von der Schulleitung mitunterzeichnet.
+<sup>1</sup> Das Fachmaturitätszeugnis wird von der Dienststelle Gymnasialbildung ausgestellt und von der Schulleitung mitunterzeichnet.
 
 <sup>2</sup> Das Fachmaturitätszeugnis enthält
 
@@ -352,7 +370,7 @@ beschliesst:
 - b. die persönlichen Angaben der Absolventin oder des Absolventen,
 - c. die Noten in den allgemeinbildenden und den belegten berufsfeldbezogenen Fächern,
 - d. das Thema und die Bewertung der selbständigen Arbeit,
-- e. die Beurteilung der praktischen Leistungen beziehungsweise der zusätzlichen Allgemeinbildung für den Zugang zu den pädagogischen Hochschulen,
+- e. die Beurteilung der praktischen Leistungen beziehungsweise der ergänzenden Allgemeinbildung für den Zugang zu den pädagogischen Hochschulen,
 - f. das Thema und die Bewertung der Fachmaturitätsarbeit.
 
 ### 5.4
