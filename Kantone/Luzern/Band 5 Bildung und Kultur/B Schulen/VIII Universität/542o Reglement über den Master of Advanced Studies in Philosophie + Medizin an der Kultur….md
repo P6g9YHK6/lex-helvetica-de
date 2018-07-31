@@ -3,16 +3,16 @@ canton: "LU"
 nr: "542o"
 title: "Reglement über den Master of Advanced Studies in Philosophie + Medizin an der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/542o"
-version_date: "2013-02-01"
+version_date: "2018-08-01"
 type: "Reglement"
 adopted: "2013-02-22"
 in_force_since: "2013-02-01"
 source_format: "lexwork"
 ---
 
-# Reglement über den Master of Advanced Studies in Philosophie + Medizin an der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern
+# Reglement über den Master of Advanced Studies in Philosophie + Medizin an der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern
 
-vom 22.02.2013 (Stand 01.02.2013)
+vom 22.02.2013 (Stand 01.08.2018)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -38,7 +38,7 @@ beschliesst:
 
 ### § 2 Organisation <a id="art-2"></a>
 
-<sup>1</sup> Der MAS Philosophie + Medizin wird im Auftrag der Fakultät II für Kultur- und Sozialwissenschaften unter der Verantwortung eines ordentlichen Professors oder einer ordentlichen Professorin der Fakultät (wissenschaftliche Gesamtleitung) sowie eines Co-Leiters oder einer Co-Leiterin (operative Studienleitung) durchgeführt. Diese werden von der Fakultät eingesetzt und bilden gemeinsam die Studienleitung.
+<sup>1</sup> Der MAS Philosophie + Medizin wird im Auftrag der Kultur- und Sozialwissenschaftlichen Fakultät unter der Verantwortung eines ordentlichen Professors oder einer ordentlichen Professorin der Fakultät (wissenschaftliche Gesamtleitung) sowie eines Co-Leiters oder einer Co-Leiterin (operative Studienleitung) durchgeführt. Diese werden von der Fakultät eingesetzt und bilden gemeinsam die Studienleitung.
 
 <sup>2</sup> Zur Durchführung kann die Studienleitung Partnerschaften mit anderen Institutionen aus der akademischen Lehre und Forschung oder aus der medizinischen Weiterbildung eingehen.
 
@@ -56,28 +56,28 @@ beschliesst:
 
 ### § 4 Umfang und Struktur des Studiengangs <a id="art-4"></a>
 
-<sup>1</sup> Der Studiengang ist ein «Master of Advanced Studies» der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern.
+<sup>1</sup> Der Studiengang ist ein «Master of Advanced Studies» der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern.
 
 <sup>2</sup> Der Studiengang wird berufsbegleitend durchgeführt.
 
-<sup>3</sup> Der Studiengang wird durch Themenblöcke strukturiert. Jeder Themenblock besteht aus einer oder mehreren Lerneinheiten. Der gesamte Studiengang umfasst 42 Lerneinheiten. Eine Lerneinheit besteht aus Präsenzstunden (jeweils 1 Kurstag) sowie Vor- und Nachbereitungszeit.
+<sup>3</sup> Der Studiengang ist modular aufgebaut. Jedes Modul enthält vier thematische Einheiten (Seminare). Der gesamte Studiengang umfasst 10 Module plus 4 Methodikseminare. Ein Seminar besteht aus Präsenzstunden (jeweils 1 Kurstag) sowie Vor- und Nachbereitungszeit.
 
 <sup>4</sup> Zusätzlich zur Absolvierung der Module muss eine kürzere schriftliche Arbeit und eine umfangreichere Masterarbeit erstellt und eine mündliche Prüfung abgelegt werden.
 
-<sup>5</sup> Im Masterstudiengang sind Studienleistungen im Umfang von 64 ECTS-Credits (Cr) wie folgt zu erbringen:
+<sup>5</sup> Im Masterstudiengang sind Studienleistungen im Umfang von 60 ECTS-Punkten wie folgt zu erbringen:
 
-- a. 42 Cr durch die erfolgreiche Absolvierung von 42 Lerneinheiten,
-- b. 5 Cr durch die Abfassung einer kürzeren schriftlichen Arbeit,
-- c. 15 Cr durch die Abfassung der Masterarbeit inklusive einer Masterprojektpräsentation,
-- d. 2 Cr durch Absolvierung der mündlichen Prüfung.
+- a. 40 ECTS durch die erfolgreiche Absolvierung von 10 Modulen und den jeweils geforderten Leistungsnachweis,
+- b. 2 ECTS durch die erfolgreiche Absolvierung von 4 Methodikseminaren, wovon 2 ein Basisseminar sein müssen,
+- c. 5 ECTS durch die erfolgreiche Abfassung einer schriftlichen Qualifikationsarbeit,
+- d. 13 ECTS durch die erfolgreiche Abfassung der Masterarbeit.
 
-<sup>6</sup> In vergleichbaren Studiengängen absolvierte Cr sind anrechenbar. Über die Anrechnung entscheidet die Studienleitung.
+<sup>6</sup> In vergleichbaren Studiengängen absolvierte ECTS-Punkte sind anrechenbar. Über die Anrechnung entscheidet die Studienleitung.
 
-### § 5 Themenblöcke, schriftliche Arbeiten und Abschlussprüfung <a id="art-5"></a>
+### § 5 Module und schriftliche Arbeiten <a id="art-5"></a>
 
-<sup>1</sup> Die Themenblöcke sind erfolgreich absolviert durch ein Referat oder eine schriftliche Arbeit, durch bestätigte Teilnahme am Unterricht oder den Nachweis von im Selbststudium erbrachten Studienleistungen. Zudem müssen 80 Prozent des erforderlichen Präsenzunterrichts besucht werden. Absenzen, die über 20 Prozent der Präsenzzeiten hinausgehen, müssen kompensiert werden.
+<sup>1</sup> Die Module sind erfolgreich absolviert durch bestätigte Teilnahme am Unterricht und den jeweils geforderten Leistungsnachweis. Für die Leistungsnachweise werden die Wertungen «bestanden» oder «nicht bestanden» erteilt. Zudem müssen 80 Prozent des erforderlichen Präsenzunterrichts besucht werden. Absenzen, die über 20 Prozent der Präsenzzeiten hinausgehen, müssen kompensiert werden.
 
-<sup>2</sup> Die Studiengangsleitung kann zusätzliche schriftliche Arbeiten vergeben, welche mit Kreditpunkten versehen sind.
+<sup>2</sup> …
 
 <sup>3</sup> Die schriftlichen Arbeiten sollen die Befähigung zur Integration des Unterrichtsstoffes in die eigene Berufspraxis anhand eines konkreten Praxisfalls im Sinne von § 1 Absatz 1 nachweisen.
 
@@ -89,13 +89,13 @@ beschliesst:
 
 ### § 6 Bestehen des Studiengangs <a id="art-6"></a>
 
-<sup>1</sup> Der Weiterbildungsstudiengang ist bestanden, wenn die erforderlichen Kreditpunkte vorhanden sind, die Masterarbeit bestanden und der Notendurchschnitt nicht weniger als 4.0 beträgt.
+<sup>1</sup> Der Weiterbildungsstudiengang ist bestanden, wenn die erforderlichen ECTS-Punkte vorhanden sind, die Masterarbeit bestanden und der Notendurchschnitt nicht weniger als 4.0 beträgt.
 
 ## 4 Weitere Regelungen
 
 ### § 7 Lehrkörper <a id="art-7"></a>
 
-<sup>1</sup> Der Lehrkörper setzt sich zusammen aus Dozentinnen und Dozenten der Universität Luzern, vornehmlich der Fakultät II für Kultur- und Sozialwissenschaften, sowie aus beigezogenen Dozentinnen und Dozenten, die an anderen Universitäten und Hochschulen oder in der Praxis tätig sind. Die Studienleitung ist für die Auswahl des Lehrkörpers verantwortlich, die nach wissenschaftlichen und didaktischen Kriterien erfolgt.
+<sup>1</sup> Der Lehrkörper setzt sich zusammen aus Dozentinnen und Dozenten der Universität Luzern, vornehmlich der Kultur- und Sozialwissenschaftlichen Fakultät, sowie aus beigezogenen Dozentinnen und Dozenten, die an anderen Universitäten und Hochschulen oder in der Praxis tätig sind. Die Studienleitung ist für die Auswahl des Lehrkörpers verantwortlich, die nach wissenschaftlichen und didaktischen Kriterien erfolgt.
 
 <sup>2</sup> Der Lehrkörper wird für seine Tätigkeit separat entschädigt. Der Honoraransatz ist einheitlich und wird von der Studienleitung festgelegt.
 
@@ -115,7 +115,7 @@ beschliesst:
 
 ### § 10 Master-Diplom <a id="art-10"></a>
 
-<sup>1</sup> Wer den Studiengang erfolgreich abschliesst, erwirbt den universitären Abschluss «Master of Advanced Studies». Das Dokument wird von der Studienleitung ausgestellt und zusätzlich vom Dekan oder von der Dekanin der Fakultät II für Kultur- und Sozialwissenschaften unterzeichnet.
+<sup>1</sup> Wer den Studiengang erfolgreich abschliesst, erwirbt den universitären Abschluss «Master of Advanced Studies». Das Dokument wird von der Studienleitung ausgestellt und zusätzlich vom Dekan oder von der Dekanin der Kultur- und Sozialwissenschaftlichen Fakultät unterzeichnet.
 
 <sup>2</sup> Das Diplom enthält die Bezeichnung «Master of Advanced Studies (MAS) in Philosophie + Medizin der Universität Luzern».
 
