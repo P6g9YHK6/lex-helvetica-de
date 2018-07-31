@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 39](https://img.shields.io/badge/Erlasse-39-A3261F)
+![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [414.11](414.11%20Gesetz%20%C3%BCber%20die%20kantonalen%20Schulen.md) | Gesetz über die kantonalen Schulen |  | 2005-02-26 | 2018-01-01 ([ZG 2017/075](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2555/pdf_file)) |
 | [414.111](414.111%20Verordnung%20%C3%BCber%20die%20Kantonsschule.md) | Verordnung über die Kantonsschule |  | 2005-05-28 | 2016-08-01 |
 | [414.112](414.112%20Verordnung%20%C3%BCber%20die%20Kantonsschule%20Menzingen.md) | Verordnung über die Kantonsschule Menzingen |  | 2005-05-28 | 2015-10-24 |
+| [414.121](414.121%20Reglement%20f%C3%BCr%20den%20Eintritt%20in%20die%20und%20den%20Wechsel%20zwischen%20den%20kantonalen%20Mittelschulen.md) | Reglement für den Eintritt in die und den Wechsel zwischen den kantonalen Mittelschulen |  | 2018-08-01 | 2018-08-01 ([ZG 2018/027](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2589/pdf_file)) |
 | [414.131](414.131%20Promotionsordnung%20f%C3%BCr%20das%20Langzeitgymnasium%20der%20Kantonsschule%20Zug%20%28PO%20LZG%20KSZ%29.md) | Promotionsordnung für das Langzeitgymnasium der Kantonsschule Zug | PO LZG KSZ | 2004-08-01 | 2017-08-01 ([ZG 2017/003](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2481/pdf_file)) |
 | [414.132](414.132%20Promotionsordnung%20f%C3%BCr%20das%20Langzeitgymnasium%20der%20Kantonsschule%20Menzingen%20%28PO%20LZG%20KSM%29.md) | Promotionsordnung für das Langzeitgymnasium der Kantonsschule Menzingen | PO LZG KSM | 2015-08-01 | 2017-08-01 ([ZG 2017/011](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2489/pdf_file)) |
 | [414.133](414.133%20Promotionsordnung%20f%C3%BCr%20das%20Kurzzeitgymnasium%20der%20Kantonsschule%20Menzingen%20%28PO%20KZG%20KSM%29.md) | Promotionsordnung für das Kurzzeitgymnasium der Kantonsschule Menzingen | PO KZG KSM | 2015-08-01 | 2018-08-01 ([ZG 2018/016](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2578/pdf_file)) |
