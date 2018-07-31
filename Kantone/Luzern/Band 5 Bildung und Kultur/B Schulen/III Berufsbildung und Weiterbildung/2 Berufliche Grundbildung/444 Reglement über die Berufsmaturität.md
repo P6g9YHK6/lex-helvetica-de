@@ -3,7 +3,7 @@ canton: "LU"
 nr: "444"
 title: "Reglement über die Berufsmaturität"
 link: "https://srl.lu.ch/app/de/texts_of_law/444"
-version_date: "2017-08-01"
+version_date: "2018-08-01"
 type: "Reglement"
 adopted: "2013-07-02"
 in_force_since: "2006-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Reglement über die Berufsmaturität
 
-vom 02.07.2013 (Stand 01.08.2017)
+vom 02.07.2013 (Stand 01.08.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -52,11 +52,13 @@ beschliesst:
 
 <sup>4</sup> Berufsmaturitätsangebote nach Abschluss der beruflichen Grundbildung vermitteln Inhaberinnen und Inhabern eines eidgenössischen Fähigkeitszeugnisses die erweiterte Allgemeinbildung. Sie sind als Voll- oder Teilzeitangebote ausgestaltet.
 
-### § 3 Dienststelle Berufs- und Weiterbildung <a id="art-3"></a>
+### § 3 Zuständige Dienststellen <a id="art-3"></a>
 
-<sup>1</sup> Die Dienststelle Berufs- und Weiterbildung organisiert und koordiniert die kantonalen Angebote.
+<sup>1</sup> Die Dienststelle Berufs- und Weiterbildung organisiert und koordiniert die pädagogischen und fachlichen Belange der kantonalen Angebote.
 
-<sup>2</sup> Sie trifft alle Entscheide im Bereich der Berufsmaturität, die nicht einer anderen Behörde oder Stelle zugeordnet sind. Sie kann ihre Befugnisse delegieren.
+<sup>2</sup> Sie trifft alle diesbezüglichen Entscheide im Bereich der Berufsmaturität, die nicht einer anderen Behörde oder Stelle zugeordnet sind. Sie kann ihre Befugnisse delegieren.
+
+<sup>3</sup> In personellen und betrieblichen Belangen ist die Dienststelle Berufs- und Weiterbildung zuständig für sämtliche Angebote mit Ausnahme der Wirtschaftsmittelschule Willisau. Für diese ist die Dienststelle Gymnasialbildung zuständig.
 
 ### § 4 … <a id="art-4"></a>
 
@@ -308,3 +310,7 @@ G 2013 296
 | 14.02.2017 | 01.08.2017 | § 20 Abs. 4 | aufgehoben | G 2017-041 |
 | 14.02.2017 | 01.08.2017 | § 21 | aufgehoben | G 2017-041 |
 | 27.06.2017 | 01.08.2017 | § 13a Abs. 2 | aufgehoben | G 2017-072 |
+| 05.06.2018 | 01.08.2018 | § 3 | Titel geändert | G 2018-037 |
+| 05.06.2018 | 01.08.2018 | § 3 Abs. 1 | geändert | G 2018-037 |
+| 05.06.2018 | 01.08.2018 | § 3 Abs. 2 | geändert | G 2018-037 |
+| 05.06.2018 | 01.08.2018 | § 3 Abs. 3 | eingefügt | G 2018-037 |
