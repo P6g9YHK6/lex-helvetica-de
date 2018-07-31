@@ -4,7 +4,7 @@ nr: "516"
 title: "Statut der Pädagogischen Hochschule Luzern"
 short: "PH-Statut"
 link: "https://srl.lu.ch/app/de/texts_of_law/516"
-version_date: "2013-08-01"
+version_date: "2018-08-01"
 type: "Anderes"
 adopted: "2013-09-20"
 in_force_since: "2002-10-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PH-Statut)
 
-vom 20.09.2013 (Stand 01.08.2013)
+vom 20.09.2013 (Stand 01.08.2018)
 
 Der Rat der Pädagogischen Hochschule Luzern,
 
@@ -123,7 +123,7 @@ beschliesst:
 
 ### Art. 10 Hochschulleitung <a id="art-10"></a>
 
-<sup>1</sup> Die Hochschulleitung setzt sich aus der Rektorin oder dem Rektor, der stellvertretenden Rektorin oder dem stellvertretenden Rektor, den Leitenden der Leistungsbereiche und dem Leiter oder der Leiterin Verwaltung zusammen.
+<sup>1</sup> Die Hochschulleitung setzt sich aus der Rektorin oder dem Rektor, den Leitenden der Leistungsbereiche und der Leiterin oder dem Leiter Verwaltung zusammen.
 
 <sup>2</sup> Die Bereichsleiterinnen oder Bereichsleiter der Leistungsbereiche Ausbildung, Weiterbildung, Forschung und Entwicklung sowie Dienstleistungen sind Prorektorinnen oder Prorektoren der PH Luzern. Die Bereichsleiterin oder der Bereichsleiter der Verwaltung ist Verwaltungsdirektorin oder Verwaltungsdirektor der PH Luzern.
 
@@ -135,7 +135,7 @@ beschliesst:
 
 <sup>4</sup> Die Rektorin oder der Rektor steht der Hochschulleitung vor.
 
-<sup>5</sup> Die Rektorin oder der Rektor kann der stellvertretenden Rektorin oder dem stellvertretenden Rektor Aufgaben zur selbständigen Erledigung übertragen.
+<sup>5</sup> Die Rektorin oder der Rektor kann seiner Stellvertreterin oder seinem Stellvertreter Aufgaben zur selbständigen Erledigung übertragen.
 
 <sup>6</sup> Die Hochschulleitung regelt ihre Organisation und Geschäftstätigkeit.
 
