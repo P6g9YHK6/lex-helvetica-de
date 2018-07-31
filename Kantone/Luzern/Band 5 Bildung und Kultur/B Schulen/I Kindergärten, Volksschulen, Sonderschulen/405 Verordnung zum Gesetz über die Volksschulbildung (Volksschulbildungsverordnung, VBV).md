@@ -4,7 +4,7 @@ nr: "405"
 title: "Verordnung zum Gesetz über die Volksschulbildung"
 short: "Volksschulbildungsverordnung, VBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/405"
-version_date: "2018-01-01"
+version_date: "2018-08-01"
 type: "Verordnung"
 adopted: "2008-12-16"
 in_force_since: "2005-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Volksschulbildungsverordnung, VBV)
 
-vom 16.12.2008 (Stand 01.01.2018)
+vom 16.12.2008 (Stand 01.08.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -61,7 +61,7 @@ beschliesst:
 
 <sup>1</sup> Der Kindergarten dauert zwei Jahre, wovon ein Jahr obligatorisch und das zweite Jahr freiwillig besucht wird.
 
-<sup>2</sup> Der Unterricht im Kindergarten findet mindestens an fünf Vormittagen statt.
+<sup>2</sup> Der Unterricht im Kindergarten findet mindestens an fünf Vormittagen und an einem Nachmittag statt.
 
 <sup>3</sup> Der Eintritt in den Kindergarten ist halbjährlich möglich.
 
@@ -71,7 +71,7 @@ beschliesst:
 
 <sup>2</sup> Sie dauert in der Regel vier Jahre. Je nach individueller Entwicklung des oder der Lernenden kann die Dauer drei bis fünf Jahre betragen.
 
-<sup>3</sup> Der Unterricht in der Basisstufe findet mindestens an fünf Vormittagen statt.
+<sup>3</sup> Der Unterricht in der Basisstufe findet mindestens an fünf Vormittagen und an einem Nachmittag statt.
 
 <sup>4</sup> Der Eintritt in die Basisstufe ist halbjährlich möglich.
 
@@ -94,6 +94,8 @@ beschliesst:
 <sup>1</sup> Die Niveaufächer werden in Jahrgangsgruppen geführt.
 
 <sup>2</sup> Bei weniger als 6 Lernenden im Niveau A oder im Niveau B können die beiden Niveaus binnendifferenziert gemeinsam unterrichtet oder es kann die Lektionenzahl in den Niveaugruppen reduziert werden.
+
+<sup>2<sup>bis</sup></sup> Die Niveaugruppen im Niveau C in den Fächern Englisch, Französisch und Mathematik werden immer separat geführt. Bei weniger als 6 Lernenden kann die Lektionenzahl um je eine pro Niveaufach reduziert werden.
 
 <sup>3</sup> Deutsch kann auch bei mehr als 6 Lernenden binnendifferenziert unterrichtet werden.
 
@@ -141,11 +143,14 @@ beschliesst:
 - d. für Klassen der Niveaus A und B der Sekundarschule mindestens 15 und höchstens 24 Lernende,
 - e. für Klassen des Niveaus C der Sekundarschule mindestens 12 und höchstens 20 Lernende,
 - f. für Stammklassen im integrierten Modell mindestens 15 und höchstens 22 Lernende,
-- g. in den Fächern Technisches Gestalten und Hauswirtschaft mindestens 8 und höchstens 16 Lernende, für Klassen des Niveaus C mindestens 6 und höchstens 12 Lernende.
+- g. ab der 3. Primarklasse in den Fächern Technisches Gestalten und Hauswirtschaft mindestens 8 und höchstens 16 Lernende, für Klassen des Niveaus C mindestens 6 und höchstens 12 Lernende.
 
 <sup>2</sup> Bei integrativer Sonderschulung von behinderten Kindern gilt der Maximalbestand gemäss Verordnung über die Sonderschulung vom 11. Dezember 2007[^art_7-1].
 
-<sup>3</sup> 3\. bis 6. Klassen der Primarschule mit 20 und mehr Lernenden erhalten eine zusätzliche Lektion für den Fremdsprachenunterricht.
+<sup>3</sup> 3\. bis 6. Klassen der Primarschule erhalten unter den folgenden Voraussetzungen je eine zusätzliche Lektion für den Fremdsprachenunterricht:
+
+- a. 20 und mehr Lernende in der Klasse,
+- b. Anteil fremdsprachiger Kinder über 40 Prozent.
 
 <sup>4</sup> Die Zahl der fremdsprachigen Lernenden mit keinen oder ungenügenden Kenntnissen der deutschen Sprache ist bei der Klassenbildung angemessen zu berücksichtigen.
 
@@ -155,9 +160,9 @@ beschliesst:
 
 ## 2 Betriebliche Bestimmungen
 
-### § 8 Lehrmittel und Schulmaterial <a id="art-8"></a>
+### § 8 Lehrmittel, Schulmaterial und Schulveranstaltungen <a id="art-8"></a>
 
-<sup>1</sup> Lehrmittel und allgemeines Schulmaterial, die zum Erreichen der Lernziele im Rahmen der Volksschule notwendig sind, sind unentgeltlich.
+<sup>1</sup> Lehrmittel und allgemeines Schulmaterial, die zum Erreichen der Lernziele im Rahmen der Volksschule notwendig sind, sowie obligatorische Schulveranstaltungen sind unentgeltlich.
 
 <sup>2</sup> Lehrmittel wie Bücher und Unterrichtshefte dienen der Gestaltung des Unterrichts und werden den Lernenden von der Schulstandortsgemeinde zum Gebrauch abgegeben.
 
@@ -165,7 +170,9 @@ beschliesst:
 
 <sup>4</sup> Allgemeines Schulmaterial, wie zum Beispiel Schreibhefte und Bleistifte, oder für bestimmte Fächer notwendiges Unterrichtsmaterial wird von der Schulstandortsgemeinde zur Verfügung gestellt.
 
-<sup>5</sup> Für die Verpflegung der Lernenden im Hauswirtschaftsunterricht sowie für die Herstellung von Gegenständen im Technischen Gestalten kann von den Erziehungsberechtigen ein angemessener Beitrag verlangt werden.
+<sup>5</sup> Für die Verpflegung der Lernenden im Hauswirtschaftsunterricht und während obligatorischen Schulveranstaltungen sowie für die Herstellung von Gegenständen im Textilen und Technischen Gestalten kann von den Erziehungsberechtigen ein angemessener Beitrag verlangt werden.
+
+<sup>6</sup> Die Dienststelle Volksschulbildung erlässt Vorgaben zur Höhe der Gemeindebeiträge an die obligatorischen Schulveranstaltungen.
 
 ### § 8a Kantonale Lehrmittelkommission <a id="art-8a"></a>
 
@@ -516,3 +523,14 @@ G 2008 478
 | 14.02.2017 | 01.08.2017 | § 22c | eingefügt | G 2017-037 |
 | 12.12.2017 | 01.01.2018 | § 26 Abs. 1 | geändert | G 2017-112 |
 | 12.12.2017 | 01.01.2018 | § 26 Abs. 1<sup>bis</sup> | eingefügt | G 2017-112 |
+| 01.05.2018 | 01.08.2018 | § 3a Abs. 2 | geändert | G 2018-029 |
+| 01.05.2018 | 01.08.2018 | § 3b Abs. 3 | geändert | G 2018-029 |
+| 01.05.2018 | 01.08.2018 | § 3d Abs. 2<sup>bis</sup> | eingefügt | G 2018-029 |
+| 01.05.2018 | 01.08.2018 | § 7 Abs. 1, g. | geändert | G 2018-029 |
+| 01.05.2018 | 01.08.2018 | § 7 Abs. 3 | geändert | G 2018-029 |
+| 01.05.2018 | 01.08.2018 | § 7 Abs. 3, a. | eingefügt | G 2018-029 |
+| 01.05.2018 | 01.08.2018 | § 7 Abs. 3, b. | eingefügt | G 2018-029 |
+| 26.06.2018 | 01.08.2018 | § 8 | Titel geändert | G 2018-043 |
+| 26.06.2018 | 01.08.2018 | § 8 Abs. 1 | geändert | G 2018-043 |
+| 26.06.2018 | 01.08.2018 | § 8 Abs. 5 | geändert | G 2018-043 |
+| 26.06.2018 | 01.08.2018 | § 8 Abs. 6 | eingefügt | G 2018-043 |
