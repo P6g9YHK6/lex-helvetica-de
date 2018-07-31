@@ -3,7 +3,7 @@ canton: "LU"
 nr: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 link: "https://srl.lu.ch/app/de/texts_of_law/432"
-version_date: "2017-08-01"
+version_date: "2018-08-01"
 type: "Verordnung"
 adopted: "2006-06-06"
 in_force_since: "2006-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung
 
-vom 06.06.2006 (Stand 01.08.2017)
+vom 06.06.2006 (Stand 01.08.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -342,6 +342,10 @@ beschliesst:
 
 #### 2.6.2 Betriebliche Bestimmungen
 
+##### § 32a Zweisprachiger Unterricht an den Berufsfachschulen <a id="art-32a"></a>
+
+<sup>1</sup> Die Schulleitung kann den zweisprachigen Unterricht an der Berufsfachschule in Absprache mit der Dienststelle Berufs- und Weiterbildung und den Organisationen der Arbeitswelt für Lernende bestimmter Berufe für obligatorisch erklären, sofern die entsprechende Bildungsverordnung des Bundes den zweisprachigen Unterricht empfiehlt.
+
 ##### § 33 Lehrmittel und Schulmaterial <a id="art-33"></a>
 
 <sup>1</sup> In der beruflichen Grundbildung tragen die Lernenden die Kosten für persönliche Lehrmittel, wie Bücher und Kopien, und persönliches Schulmaterial, soweit dafür gemäss Lehrvertrag nicht der Anbieter der Bildung in beruflicher Praxis aufkommt. Das Bildungs- und Kulturdepartement legt einen Höchstbetrag fest.
@@ -651,7 +655,7 @@ beschliesst:
 
 <sup>2</sup> Sie prüft die Voraussetzungen, welche die Lernenden mitbringen, und legt die noch zu erbringenden Lernleistungen fest.
 
-<sup>3</sup> Für Lernende auf der Sekundarstufe II ist die Nachholbildung kostenlos.
+<sup>3</sup> Wer in der Nachholbildung eine Berufsfachschule besucht, hat ein Schulgeld zu entrichten. Lernende mit Wohnsitz im Kanton Luzern, die eine ausserkantonale Berufsfachschule besuchen, leisten eine Kostenbeteiligung in der Höhe jenes Schulgeldes, welches sie beim Besuch eines entsprechenden Angebotes im Kanton Luzern entrichten würden.
 
 ## 7 Beratungsangebote
 
@@ -701,7 +705,7 @@ beschliesst:
 
 <sup>1</sup> Abschlüsse privater Anbieterinnen können anerkannt werden, wenn diese die gesetzlichen Vorgaben und die erforderlichen Qualitätsstandards erfüllen.
 
-<sup>2</sup> Anbieterinnen anerkannter Abschlüsse unterliegen der Aufsicht der Dienststelle Berufs- und Weiterbildung. Diese kann die Anerkennung entziehen, wenn der Leistungsauftrag ungenügend erfüllt wird.
+<sup>2</sup> Anbieterinnen anerkannter Abschlüsse unterliegen der Aufsicht der zuständigen Dienststelle. Diese kann die Anerkennung entziehen, wenn der Leistungsauftrag ungenügend erfüllt wird.
 
 ### § 74a Zulassung zu Qualifikationsverfahren <a id="art-74a"></a>
 
@@ -794,7 +798,7 @@ beschliesst:
 
 #### § 85 Beiträge an Projekte <a id="art-85"></a>
 
-<sup>1</sup> Die Dienststelle Berufs- und Weiterbildung kann im Rahmen der verfügbaren Mittel Pilotprojekte und Lehrstellenförderungsprojekte unterstützen, wenn
+<sup>1</sup> Die zuständige Dienststelle kann im Rahmen der verfügbaren Mittel Pilotprojekte und Lehrstellenförderungsprojekte unterstützen, wenn
 
 - a. die Ziele des Projektes mittel- und langfristig der Berufsbildung oder der Weiterbildung dienen,
 - b. das Projekt den inhaltlichen und formalen Anforderungen zur Erreichung der Projektziele genügt,
@@ -815,6 +819,10 @@ beschliesst:
 [^art_87-1]: SRL Nr. [544](https://srl.lu.ch/data/544/de)
 
 ## 10 Schlussbestimmungen
+
+### § 87a Übergangsbestimmung der Änderung vom 19. September 2017 <a id="art-87a"></a>
+
+<sup>1</sup> Für Lernende, welche die Nachholbildung vor dem 1. August 2018 an einer Berufsfachschule begonnen haben, gilt § 69 Absatz 3 in der Fassung vom 1. August 2017.
 
 ### § 88 Aufhebung von Erlassen <a id="art-88"></a>
 
@@ -927,3 +935,8 @@ G 2006 116
 | 23.05.2017 | 01.08.2017 | § 67 Abs. 1 | geändert | G 2017-058 |
 | 23.05.2017 | 01.08.2017 | § 84 Abs. 3 | geändert | G 2017-058 |
 | 27.06.2017 | 01.08.2017 | § 30 Abs. 3 | eingefügt | G 2017-072 |
+| 19.09.2017 | 01.08.2018 | § 69 Abs. 3 | geändert | G 2017-095 |
+| 19.09.2017 | 01.08.2018 | § 87a | eingefügt | G 2017-095 |
+| 27.02.2018 | 01.08.2018 | § 32a | eingefügt | G 2018-017 |
+| 05.06.2018 | 01.08.2018 | § 74 Abs. 2 | geändert | G 2018-037 |
+| 05.06.2018 | 01.08.2018 | § 85 Abs. 1 | geändert | G 2018-037 |
