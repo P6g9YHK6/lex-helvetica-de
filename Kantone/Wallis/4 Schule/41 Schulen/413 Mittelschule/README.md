@@ -13,7 +13,7 @@
 | [413.101](413.101%20Verordnung%20%C3%BCber%20die%20Direktionen%20der%20allgemeinen%20Mittelschulen.md) | Verordnung über die Direktionen der allgemeinen Mittelschulen |  | 1974-09-01 | 2012-09-01 |
 | [413.105](413.105%20Reglement%20%C3%BCber%20die%20Fachmaturit%C3%A4t%20im%20Berufsfeld%20P%C3%A4dagogik%20des%20Kantons%20Wallis%20%28RFMP%29.md) | Reglement über die Fachmaturität im Berufsfeld Pädagogik des Kantons Wallis | RFMP | 2011-08-01 | 2013-09-01 |
 | [413.106](413.106%20Reglement%20der%20Handelsmittelschulen%20%28RHMS%29.md) | Reglement der Handelsmittelschulen | RHMS | 1991-08-01 | 2015-08-01 |
-| [413.108](413.108%20Reglement%20%C3%BCber%20die%20Fachmittelschulen.md) | Reglement über die Fachmittelschulen |  | 2002-01-30 | 2008-09-01 |
+| [413.108](413.108%20Reglement%20%C3%BCber%20die%20Fachmittelschulen.md) | Reglement über die Fachmittelschulen |  | 2002-01-30 | 2018-08-01 ([VS 2018-015](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/402/pdf_file)) |
 | [413.109](413.109%20Reglement%20der%20Schule%20f%C3%BCr%20Berufsvorbereitung%20des%20Kantons%20Wallis.md) | Reglement der Schule für Berufsvorbereitung des Kantons Wallis |  | 2006-08-21 | 2007-09-01 |
 | [413.110](413.110%20Reglement%20%C3%BCber%20die%20Schulzeit%20am%20Gymnasium%20und%20die%20Maturit%C3%A4tspr%C3%BCfungen.md) | Reglement über die Schulzeit am Gymnasium und die Maturitätsprüfungen |  | 2001-08-01 | 2017-08-01 |
 | [413.111](413.111%20Reglement%20%C3%BCber%20die%20Fachmaturit%C3%A4t%20im%20Berufsfeld%20Soziales%20des%20Kantons%20Wallis%20%28RFMSA%29.md) | Reglement über die Fachmaturität im Berufsfeld "Soziales" des Kantons Wallis | RFMSA | 2010-08-01 | 2010-09-01 |
