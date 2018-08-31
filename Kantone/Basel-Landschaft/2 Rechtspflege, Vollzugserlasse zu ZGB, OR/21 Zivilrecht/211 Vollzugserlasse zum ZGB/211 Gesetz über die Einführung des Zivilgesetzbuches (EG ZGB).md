@@ -4,7 +4,7 @@ nr: "211"
 title: "Gesetz über die Einführung des Zivilgesetzbuches"
 short: "EG ZGB"
 link: "https://bl.clex.ch/app/de/texts_of_law/211"
-version_date: "2018-01-01"
+version_date: "2018-09-01"
 type: "Gesetz"
 adopted: "2006-11-16"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EG ZGB)
 
-Vom 16.11.2006 (Stand 01.01.2018)
+Vom 16.11.2006 (Stand 01.09.2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -1028,19 +1028,22 @@ beschliesst:[^preamble-4]
 
 <sup>1</sup> Die Angaben über Eigentumsübertragungen an Grundstücken werden mit Ausnahme des Erwerbs durch Erbgang im kantonalen Amtsblatt oder auf andere angemessene Weise veröffentlicht. Das Nähere regelt der Regierungsrat.
 
-<sup>2</sup> Von den Eigentumsübertragungen an Grundstücken erstattet die Bezirksschreiberei Handänderungsanzeige an:
+<sup>2</sup> Von den Eigentumsübertragungen an Grundstücken erstattet die Zivilrechtsverwaltung Handänderungsanzeige an:
 
 - a. das Statistische Amt,
 - b. die Steuerverwaltung,
+- b.<sup>bis</sup> den Bereich Immobilien der Bau- und Umweltschutzdirektion,
 - c. die Basellandschaftliche Gebäudeversicherung,
 - d. die Gemeinden,
 - e. die Betreiberinnen und Betreiber von Elektrizitätsverteilnetzen.
+
+<sup>2<sup>bis</sup></sup> Der Abteilung Enteignungsgericht des Steuer- und Enteignungsgerichts sind vom Bereich Immobilien der Bau- und Umweltschutzdirektion auf schriftliche Anfrage hin sämtliche Informationen im Zusammenhang mit Eigentumsübertragungen herauszugeben.
 
 <sup>3</sup> Die Übermittlung der Handänderungsanzeigen kann auch in elektronischer Form erfolgen.
 
 ### § 157 Katasterwesen <a id="art-157"></a>
 
-<sup>1</sup> Die Gemeinde führt das Katasterbuch auf Grund der Handänderungsanzeigen der Bezirksschreiberei.
+<sup>1</sup> Die Gemeinde führt das Katasterbuch aufgrund der Handänderungsanzeigen der Zivilrechtsverwaltung.
 
 <sup>2</sup> Die Gemeinde führt kein eigenes Katasterbuch, wenn sie einen elektronischen Zugriff auf die Daten des Grundbuchs hat, soweit dies zur Erfüllung ihrer gesetzlichen Aufgaben notwendig ist.
 
@@ -1378,4 +1381,4 @@ GS 36.0153
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3539)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3544)
