@@ -4,7 +4,7 @@ nr: "261"
 title: "Gesetz über den Vollzug von Strafen und Massnahmen"
 short: "Strafvollzugsgesetz, StVG"
 link: "https://bl.clex.ch/app/de/texts_of_law/261"
-version_date: "2015-01-01"
+version_date: "2018-09-01"
 type: "Gesetz"
 adopted: "2005-04-21"
 in_force_since: "2007-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Strafvollzugsgesetz, StVG)
 
-Vom 21.04.2005 (Stand 01.01.2015)
+Vom 21.04.2005 (Stand 01.09.2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -92,11 +92,11 @@ beschliesst:
 
 ### § 8 Gemeinnützige Arbeit (Art. 37-39, 107 und 375 StGB) <a id="art-8"></a>
 
-<sup>1</sup> Zeigt sich im Verlauf der Strafuntersuchung, dass als Sanktion gemeinnützige Arbeit in Frage kommt, informiert die Verfahrensleitung die angeschuldigte Person über die Möglichkeiten und Bedingungen. Sie kann die angeschuldigte Person für nähere Informationen an die Vollzugsbehörde verweisen oder bei der Vollzugsbehörde einen Bericht über die konkrete Möglichkeit von gemeinnütziger Arbeit einholen.
+<sup>1</sup> …
 
-<sup>2</sup> Die Vollzugsbehörde prüft die Möglichkeiten im konkreten Fall und erstattet der Verfahrensleitung Bericht.
+<sup>2</sup> …
 
-<sup>3</sup> Zuständig für die Umwandlung der gemeinnützigen Arbeit in eine Geld- oder Freiheitsstrafe ist das Präsidium des urteilenden Gerichts.
+<sup>3</sup> …
 
 <sup>4</sup> Die Vollzugsbehörde kann andere Kantone oder, wenn Gewähr für eine korrekte Durchführung gegeben ist, auch öffentliche oder private Organisationen mit dem Vollzug von gemeinnütziger Arbeit beauftragen.
 
@@ -139,6 +139,28 @@ beschliesst:
 
 ### § 13 … <a id="art-13"></a>
 
+### § 13a Verfahren betreffend Nachentscheide (Art. 363 StPO) <a id="art-13a"></a>
+
+<sup>1</sup> Im Verfahren gemäss Art. 363 ff. StPO sind die verurteilte Person und die Staatsanwaltschaft Partei. Die Vollzugsbehörde wird beigeladen und hat die Rechte und Pflichten einer Partei, ist aber nicht legitimiert, gegen einen Entscheid Rechtsmittel einzulegen.
+
+### § 13b Sicherheitshaft in Verfahren betreffend nachträgliche Entscheide <a id="art-13b"></a>
+
+<sup>1</sup> Die Vollzugsbehörde kann eine Person vor oder mit der Einleitung eines Verfahrens auf Erlass eines nachträglichen richterlichen Entscheides gemäss Art. 363 ff. StPO in Sicherheitshaft setzen, wenn eine hinreichende Wahrscheinlichkeit besteht, dass es zur Rückversetzung in den Straf- oder Massnahmenvollzug oder zur Anordnung des Vollzugs einer freiheitsentziehenden Massnahme oder einer Freiheitsstrafe kommt und:
+
+- a. die Öffentlichkeit oder bestimmte Personen ohne Inhaftierung erheblich gefährdet wären, oder
+- b. die Inhaftierung zur Erfüllung des Massnahmenzwecks erforderlich ist, oder
+- c. Fluchtgefahr vorliegt.
+
+<sup>2</sup> Die Vollzugsbehörde führt in sinngemässer Anwendung von Art. 224 StPO ein Haftverfahren durch. Soll die inhaftierte Person in Haft bleiben, beantragt die Vollzugsbehörde dem Zwangsmassnahmengericht die Anordnung der Sicherheitshaft. Für das Verfahren vor dem Zwangsmassnahmengericht sind Art. 225 und 226 StPO sinngemäss anwendbar.
+
+### § 13c Sicherheitshaft während des Gerichtsverfahrens <a id="art-13c"></a>
+
+<sup>1</sup> Nach der Einleitung eines Verfahrens gemäss Art. 363 ff. StPO ist die Verfahrensleitung zuständig für die Inhaftierung, das Haftverfahren und den Antrag an das Zwangsmassnahmengericht betreffend Anordnung der Sicherheitshaft im Sinne von § 13b.
+
+<sup>2</sup> Bei Gefahr im Verzug kann anstelle der Verfahrensleitung die Vollzugsbehörde die Massnahmen gemäss Absatz 1 treffen.
+
+<sup>3</sup> Die Bestimmungen der Art. 227 und 230-233 StPO sind sinngemäss anwendbar.
+
 ### § 14 Berufsverbot (Art. 67f. StGB) <a id="art-14"></a>
 
 <sup>1</sup> Zuständig für die Einschränkung oder Aufhebung eines Berufsverbots gemäss Art. 67a Absätze 3-5 StGB ist die Vollzugsbehörde.
@@ -147,9 +169,9 @@ beschliesst:
 
 <sup>1</sup> Die Vollzugsplanung erfolgt gemeinsam zwischen den Institutionen des Straf- und Massnahmevollzugs und der Vollzugsbehörde. Die verurteilte Person wird in geeigneter Weise miteinbezogen.
 
-### § 16 Elektronisch überwachter Freiheitsentzug <a id="art-16"></a>
+### § 16 Elektronische Überwachung im Freiheitsentzug <a id="art-16"></a>
 
-<sup>1</sup> Freiheitsstrafen einschliesslich Halbgefangenschaft und Arbeits-/Wohnexternat können im Rahmen der bundesrechtlichen Vorgaben in Form des elektronisch überwachten Freiheitsentzuges vollzogen werden. Der Regierungsrat regelt die Einzelheiten.
+<sup>1</sup> Die Vollzugsbehörde kann zur Überwachung von Vollzugsmodalitäten oder -lockerungen technische Geräte einsetzen, die mit der verurteilten Person fest verbunden sind und insbesondere der Feststellung ihres Standorts dienen.
 
 ### § 17 Unterbrechung des Vollzugs (Art. 92 StGB) <a id="art-17"></a>
 
@@ -171,7 +193,21 @@ beschliesst:
 
 ### § 20 … <a id="art-20"></a>
 
+### § 20a Suchtmittelkontrollen <a id="art-20a"></a>
+
+<sup>1</sup> Die Vollzugsbehörde kann im Rahmen des stationären oder ambulanten Straf- und Massnahmenvollzugs einschliesslich der Probezeit nach bedingter Entlassung zur Abklärung des Konsums von Suchtmitteln Atemluft-, Urin-, Blut- und Haarkontrollen anordnen.
+
+<sup>2</sup> Bei begründetem Verdacht auf Suchtmittelkonsum können diese Kontrollen zwangsweise erfolgen.
+
 ### § 21 … <a id="art-21"></a>
+
+### § 21a Massnahmenindizierte Zwangsmedikation <a id="art-21a"></a>
+
+<sup>1</sup> Die Vollzugsbehörde kann gegenüber Personen, an denen eine richterlich angeordnete stationäre therapeutische Massnahme gemäss Art. 59 StGB, eine Suchtbehandlung gemäss Art. 60 StGB oder eine richterlich angeordnete ambulante Massnahme gemäss Art. 63 StGB zu vollziehen ist, eine dem Zweck der Massnahme entsprechende medikamentöse Massnahme ohne Einwilligung der betroffenen Person («Zwangsmedikation») verfügen, soweit dies zur Durchführung dieser Massnahme notwendig ist.
+
+<sup>2</sup> Die massnahmenindizierte Zwangsmedikation ist nur aufgrund einer entsprechenden Indikation durch eine psychiatrische Ärztin oder einen psychiatrischen Arzt zulässig.
+
+<sup>3</sup> Die massnahmenindizierte Zwangsmedikation wird unter fachärztlicher Leitung durchgeführt.
 
 ### § 22 Koordinationsstelle Strafregister <a id="art-22"></a>
 
@@ -189,9 +225,9 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat erlässt Vorschriften über den Straf- und Massnahmenvollzug im Sinne der Art. 377 ff. StGB.
 
-<sup>2</sup> Die Sicherheitsdirektion übt die Aufsicht über die Bezirksgefängnisse und die Vollzugseinrichtungen im Kanton sowie über Privatanstalten gemäss Art. 379 StGB aus.
+<sup>2</sup> Die Sicherheitsdirektion übt die Aufsicht über die Gefängnisse und die Vollzugseinrichtungen im Kanton sowie über Privatanstalten gemäss Art. 379 StGB aus, soweit diese nicht der Aufsicht anderer kantonaler Stellen unterstehen.
 
-<sup>3</sup> Der Regierungsrat erlässt Vorschriften über den Betrieb und die Organisation der Einrichtungen nach Absatz 2. Die Freiheit der Gefangenen darf nur so weit beschränkt werden, als es der Zweck der Haft und die Aufrechterhaltung des Anstaltsbetriebs erfordern.
+<sup>3</sup> Der Regierungsrat erlässt Vorschriften über den Betrieb und die Organisation der Einrichtungen nach Absatz 2. Die Freiheit der platzierten Personen darf nur so weit beschränkt werden, als es der Zweck des Freiheitsentzugs und die Aufrechterhaltung des Anstaltsbetriebs erfordern.
 
 <sup>4</sup> Für die Verpflegung und die Betreuung der Gefangenen können Kostenanteile erhoben werden. Der Regierungsrat regelt die Kostenansätze.
 
@@ -248,7 +284,7 @@ Fundstelle: GS 35.1092
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3253)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4147)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -273,3 +309,16 @@ Fundstelle: GS 35.1092
 | 16.01.2014 | 01.01.2015 | § 24 Abs. 2 | geändert | GS 2014.045 |
 | 16.01.2014 | 01.01.2015 | § 27 Abs. 1 | geändert | GS 2014.045 |
 | 16.01.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.045 |
+| 17.05.2018 | 01.09.2018 | § 8 Abs. 1 | aufgehoben | GS 2018.052 |
+| 17.05.2018 | 01.09.2018 | § 8 Abs. 2 | aufgehoben | GS 2018.052 |
+| 17.05.2018 | 01.09.2018 | § 8 Abs. 3 | aufgehoben | GS 2018.052 |
+| 17.05.2018 | 01.09.2018 | § 13a | eingefügt | GS 2018.052 |
+| 17.05.2018 | 01.09.2018 | § 13b | eingefügt | GS 2018.052 |
+| 17.05.2018 | 01.09.2018 | § 13c | eingefügt | GS 2018.052 |
+| 17.05.2018 | 01.09.2018 | § 16 | Titel geändert | GS 2018.052 |
+| 17.05.2018 | 01.09.2018 | § 16 Abs. 1 | geändert | GS 2018.052 |
+| 17.05.2018 | 01.09.2018 | § 20a | eingefügt | GS 2018.052 |
+| 17.05.2018 | 01.09.2018 | § 21a | eingefügt | GS 2018.052 |
+| 17.05.2018 | 01.09.2018 | § 24 Abs. 2 | geändert | GS 2018.052 |
+| 17.05.2018 | 01.09.2018 | § 24 Abs. 3 | geändert | GS 2018.052 |
+| 17.05.2018 | 01.09.2018 | Anhang 1 | Inhalt geändert | GS 2018.052 |
