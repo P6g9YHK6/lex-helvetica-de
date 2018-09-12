@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [154.150](154.150%20Organisationsreglement%20des%20Appellationsgerichts.md) | Organisationsreglement des Appellationsgerichts |  | 2017-03-14 | 2017-03-14 ([BS 2017-085](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/373/pdf_file)) |
 | [154.170](154.170%20Organisationsreglement%20des%20Zivilgerichts.md) | Organisationsreglement des Zivilgerichts |  | 2017-06-16 | 2017-06-16 ([BS 2017-132](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/412/pdf_file)) |
 | [154.180](154.180%20Organisationsreglement%20des%20Strafgerichts.md) | Organisationsreglement des Strafgerichts |  | 2017-06-05 | 2017-06-05 ([BS 2017-076](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/357/pdf_file)) |
+| [154.190](154.190%20Organisationsreglement%20des%20Jugendgerichts.md) | Organisationsreglement des Jugendgerichts |  | 2018-09-13 | 2018-09-13 ([BS 2018-103](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/582/pdf_file)) |
 | [154.200](154.200%20Gesetz%20%C3%BCber%20das%20Sozialversicherungsgericht%20des%20Kantons%E2%80%A6%20%28Sozialversicherungsgerichtsgesetz%2C%20SVGG%29.md) | Gesetz über das Sozialversicherungsgericht des Kantons Basel-Stadt und über das Schiedsgericht in Sozialversicherungssachen | Sozialversicherungsgerichtsgesetz, SVGG | 2002-04-01 | 2016-07-01 ([BS 2015-054](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/138/pdf_file)) |
 | [154.250](154.250%20Reglement%20des%20Sozialversicherungsgerichts%20und%20des%20Schiedsgerichts%20in%20Sozialversicherungssachen%20%5B1%5D.md) | Reglement des Sozialversicherungsgerichts und des Schiedsgerichts in Sozialversicherungssachen [1] |  | 2016-07-31 | 2016-07-31 ([BS 2017-110](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/392/pdf_file)) |
 | [154.300](154.300%20Entsch%C3%A4digungsreglement%20der%20Gerichte%20Basel-Stadt.md) | Entschädigungsreglement der Gerichte Basel-Stadt |  | 2003-07-01 | 2013-07-01 |
