@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [154.123](154.123%20Reglement%20%C3%BCber%20das%20von%20den%20Pr%C3%A4sidentinnen%20und%20Pr%C3%A4sidenten%2C%20nebenamtlichen%20Richterinnen%20und%20Richtern%E2%80%A6.md) | Reglement über das von den Präsidentinnen und Präsidenten, nebenamtlichen Richterinnen und Richtern, Gerichtsschreiberinnen und Gerichtsschreibern sowie den Mitarbeitenden der Gerichte abzulegende Handgelübde |  | 2016-07-01 | 2016-07-01 ([BS 2016-093](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/247/pdf_file)) |
 | [154.130](154.130%20Verordnung%20betreffend%20das%20Arbeitsgericht.md) | Verordnung betreffend das Arbeitsgericht |  | 2003-07-01 | 2016-07-01 ([BS 2016-062](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/212/pdf_file)) |
 | [154.150](154.150%20Organisationsreglement%20des%20Appellationsgerichts.md) | Organisationsreglement des Appellationsgerichts |  | 2017-03-14 | 2017-03-14 ([BS 2017-085](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/373/pdf_file)) |
+| [154.160](154.160%20Organisationsreglement%20des%20Gerichts%20f%C3%BCr%20f%C3%BCrsorgerische%20Unterbringungen.md) | Organisationsreglement des Gerichts für fürsorgerische Unterbringungen |  | 2018-09-13 | 2018-09-13 ([BS 2018-104](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/583/pdf_file)) |
 | [154.170](154.170%20Organisationsreglement%20des%20Zivilgerichts.md) | Organisationsreglement des Zivilgerichts |  | 2017-06-16 | 2017-06-16 ([BS 2017-132](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/412/pdf_file)) |
 | [154.180](154.180%20Organisationsreglement%20des%20Strafgerichts.md) | Organisationsreglement des Strafgerichts |  | 2017-06-05 | 2017-06-05 ([BS 2017-076](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/357/pdf_file)) |
 | [154.190](154.190%20Organisationsreglement%20des%20Jugendgerichts.md) | Organisationsreglement des Jugendgerichts |  | 2018-09-13 | 2018-09-13 ([BS 2018-103](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/582/pdf_file)) |
