@@ -3,8 +3,8 @@ sr: "360"
 title: "Bundesgesetz vom 7. Oktober 1994 über die kriminalpolizeilichen Zentralstellen des Bundes und gemeinsame Zentren für Polizei- und Zollzusammenarbeit mit anderen Staaten (ZentG)"
 short: "ZentG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20140801/de"
-version_date: "2014-08-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20180915/de"
+version_date: "2018-09-15"
 type: "Bundesgesetz"
 adopted: "1994-10-07"
 in_force_since: "1995-03-15"
@@ -17,7 +17,7 @@ source_format: "pdf-a"
 
 ## (ZentG)[^zentg_2-1]
 
-vom 7. Oktober 1994 (Stand am 1. August 2014)
+vom 7. Oktober 1994 (Stand am 15. September 2018)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -80,11 +80,15 @@ Die Zentralstellen beschaffen die Informationen, die zur Erfüllung der Aufgaben
 
 <sup>1</sup> Polizeiverbindungsleute in ausgewählten schweizerischen Vertretungen im Ausland oder bei internationalen Organisationen unterstützen die Strafverfolgungsbehörden bei der Verfolgung von Straftaten im Zuständigkeitsbereich der Zentralstellen. Sie arbeiten im Rahmen der nachfolgenden Bestimmungen als Angehörige der Zentralstelle direkt mit den zuständigen Behörden des Empfangsstaates und bestimmter Drittländer zusammen.
 
+<sup>1bis</sup> Das Bundesamt für Polizei (fedpol) kann im Einvernehmen mit der Eidgenössischen Zollverwaltung (EZV) Aufgaben der Polizeiverbindungsleute an die Verbindungsleute der EZV delegieren. Soweit dies für die Aufgabenerfüllung erforderlich ist, sind die Verbindungleute der EZV im Rahmen der von fedpol übertragenen Aufgaben den Polizeiverbindungsleuten bezüglich des Zugriffs auf Informationssysteme und der Berechtigung zur Datenbearbeitung gleichgestellt.[^art_5-1]
+
 <sup>2</sup> Die Polizeiverbindungsleute können auch bei Fahndungen und Ermittlungen zur Verfolgung von Verbrechen und Vergehen, bei denen die Schweiz Rechtshilfe gewähren kann, eingesetzt werden.
 
 <sup>3</sup> Der Bundesrat vereinbart mit den Empfangsstaaten die Einzelheiten des Einsatzes.
 
 <sup>4</sup> Der Bundesrat wird ermächtigt, mit den zuständigen Behörden des Auslandes die Stationierung von ausländischen Polizeiverbindungsleuten in der Schweiz zu vereinbaren.
+
+[^art_5-1]: Eingefügt durch Anhang Ziff. 2 des BB vom 15. Dez. 2017 (Übernahme der Verordnung [EU] 2016/1624 über die Europäische Grenz- und Küstenwache), in Kraft seit 15. Sept. 2018 (AS 2018 3161; BBl 2017 4155). 
 
 ### Art. 6 Schaffung von Zentralstellen <a id="art-6"></a>
 
@@ -186,6 +190,6 @@ Der Bundesrat regelt durch Verordnung:
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 15. März 199523
+Datum des Inkrafttretens: 15. März 199524
 
-<sup>23</sup> BRB vom 22. Febr. 1995 
+<sup>24</sup> BRB vom 22. Febr. 1995 
