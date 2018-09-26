@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -11,7 +11,6 @@
 | [821.0.1](821.0.1%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 2001-01-01 | 2018-01-01 ([FR 2016_127](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4717/pdf_file)) |
 | [821.0.11](821.0.11%20Reglement%20%C3%BCber%20Gesundheitsf%C3%B6rderung%20und%20Pr%C3%A4vention%20%28GPR%29.md) | Reglement über Gesundheitsförderung und Prävention | GPR | 2004-06-01 | 2016-03-07 ([FR 2016_033](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4519/pdf_file)) |
 | [821.0.12](821.0.12%20Verordnung%20%C3%BCber%20die%20Pflegeleistungserbringer%20%28PLV%29.md) | Verordnung über die Pflegeleistungserbringer | PLV | 2004-01-01 | 2010-04-01 ([FR 2010_036](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/149/pdf_file)) |
-| [821.0.121](821.0.121%20Reglement%20der%20%C3%84rztegesellschaft%20des%20Kantons%20Freiburg%20f%C3%BCr%20den%20%C3%A4rztlichen%20Bereitschaftsdienst%E2%80%A6.md) | Reglement der Ärztegesellschaft des Kantons Freiburg für den ärztlichen Bereitschaftsdienst im Kanton Freiburg |  | 2003-03-01 | 2008-02-01 |
 | [821.0.13](821.0.13%20Verordnung%20%C3%BCber%20den%20Gesundheitsrat.md) | Verordnung über den Gesundheitsrat |  | 2001-01-01 | 2012-01-01 ([FR 2011_136](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3283/pdf_file)) |
 | [821.0.14](821.0.14%20Verordnung%20%C3%BCber%20das%20Verfahren%20bei%20straflosem%20Schwangerschaftsabbruch.md) | Verordnung über das Verfahren bei straflosem Schwangerschaftsabbruch |  | 2002-10-01 | 2017-01-01 ([FR 2016_093](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4647/pdf_file)) |
 | [821.0.15](821.0.15%20Verordnung%20%C3%BCber%20den%20Schutz%20vor%20dem%20Passivrauchen.md) | Verordnung über den Schutz vor dem Passivrauchen |  | 2009-07-01 | 2010-01-01 ([FR 2009_131](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/677/pdf_file)) |
