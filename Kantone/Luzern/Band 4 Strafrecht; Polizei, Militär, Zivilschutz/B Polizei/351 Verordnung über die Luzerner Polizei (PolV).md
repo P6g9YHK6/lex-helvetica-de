@@ -4,7 +4,7 @@ nr: "351"
 title: "Verordnung über die Luzerner Polizei"
 short: "PolV"
 link: "https://srl.lu.ch/app/de/texts_of_law/351"
-version_date: "2017-10-01"
+version_date: "2018-10-01"
 type: "Verordnung"
 adopted: "2004-04-06"
 in_force_since: "2006-01-01"
@@ -15,11 +15,11 @@ source_format: "lexwork"
 
 (PolV)
 
-vom 06.04.2004 (Stand 01.10.2017)
+vom 06.04.2004 (Stand 01.10.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1 Absatz 3, 24, 27 Absatz 2, 29 und 30 Absatz 2 des Gesetzes über die Luzerner Polizei vom 27. Januar 1998[^preamble-1], auf § 81 des Personalgesetzes vom 26. Juni 2001[^preamble-2] und auf Artikel 7 des Polizeikonkordats Zentralschweiz vom 6. November 2009[^preamble-3],
+gestützt auf die §§ 1 Absatz 3, 2 Absatz 3, 13b Absatz 5, 24, 27 Absatz 2, 29 und 30 Absatz 2 des Gesetzes über die Luzerner Polizei vom 27. Januar 1998[^preamble-1], auf § 81 des Personalgesetzes vom 26. Juni 2001[^preamble-2] und auf Artikel 7 des Polizeikonkordats Zentralschweiz vom 6. November 2009[^preamble-3],
 
 auf Antrag des Justiz- und Sicherheitsdepartementes,
 
@@ -49,7 +49,7 @@ beschliesst:
 - a. Massnahmen nach dem Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) vom 21. März 1997[^art_2-1]; insbesondere kann sie beim zuständigen Bundesamt Ausreisebeschränkungen beantragen,
 - b. Bewilligungen nach Artikel 3a Absatz 1 und Massnahmen nach den Artikeln 3a Absätze 2–4, 3b und 4–9 sowie Meldungen nach Artikel 13 Absatz 3 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007/2. Februar 2012[^art_2-2].
 
-<sup>3</sup> Die in Anwendung des BWIS und des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_2-3] angefochten werden. Vorbehalten bleiben besondere Bestimmungen über die Anfechtbarkeit im BWIS oder im Konkordat.
+<sup>3</sup> Die in Anwendung des BWIS und des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_2-3] angefochten werden. Vorbehalten bleiben besondere Bestimmungen über die Anfechtbarkeit im BWIS, im Konkordat oder im Gesetz über die Luzerner Polizei.
 
 <sup>4</sup> Die Luzerner Polizei nimmt die Aufgaben gemäss der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 2009[^art_2-4] wahr, soweit diese Aufgaben nicht anderen Behörden zugewiesen sind. Sie führt insbesondere die ViCLAS-Aussenstelle Zentralschweiz.
 
@@ -57,15 +57,28 @@ beschliesst:
 
 <sup>6</sup> Die Luzerner Polizei ist die kantonale Vollzugsbehörde im Sinn von Artikel 9 des Bundesgesetzes über den Nachrichtendienst (NDG) vom 25. September 2015[^art_2-5].
 
+<sup>7</sup> Das Polizeikommando kann die Überwachung des Post- und Fernmeldeverkehrs anordnen, um eine verurteilte Person zu finden (Art. 36 und 37 Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 18. März 2016[^art_2-6]). Die Anordnung bedarf der Genehmigung des Zwangsmassnahmengerichtes.
+
 [^art_2-1]: SR [120](https://db.clex.ch/link/Bund/120/de)
 [^art_2-2]: SRL Nr. [353](https://srl.lu.ch/data/353/de)
 [^art_2-3]: SRL Nr. [40](https://srl.lu.ch/data/40/de)
 [^art_2-4]: SRL Nr. [354](https://srl.lu.ch/data/354/de)
 [^art_2-5]: SR [121](https://db.clex.ch/link/Bund/121/de)
+[^art_2-6]: SR [780.1](https://db.clex.ch/link/Bund/780.1/de)
+
+### § 2a Zusammenarbeit <a id="art-2a"></a>
+
+<sup>1</sup> Die Luzerner Polizei ist befugt, Vereinbarungen mit dem Bund, mit anderen Kantonen und Dritten abzuschliessen, sofern dabei keine hoheitlichen Aufgaben übertragen werden und die finanziellen Auswirkungen die Ausgabenkompetenz der Luzerner Polizei nicht übersteigen.
 
 ### § 3 Information <a id="art-3"></a>
 
 <sup>1</sup> Der Regierungsrat kann Weisungen über die Informationsbefugnisse der Luzerner Polizei erlassen.
+
+### § 3a Koordination Gefährdungsmeldungen <a id="art-3a"></a>
+
+<sup>1</sup> Das Departementssekretariat des Justiz- und Sicherheitsdepartementes koordiniert die Zusammenarbeit zwischen der Luzerner Polizei, anderen Behörden sowie Dritten bei Gefährdungsmeldungen nach § 13b des Gesetzes über die Luzerner Polizei.
+
+<sup>2</sup> Innerhalb des Departementssekretariates sind einzig die Mitarbeitenden der Anlaufstelle Kantonales Bedrohungsmanagement berechtigt, die Personendaten gemäss § 13b des Gesetzes über die Luzerner Polizei einzusehen und zu bearbeiten.
 
 ## 2 Dienstrechtliche Vorschriften
 
