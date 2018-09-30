@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -12,7 +12,6 @@
 | [831.201](831.201%20Verordnung%20%C3%BCber%20die%20Invalidenversicherung%20%28IVV%29.md) | Verordnung vom 17. Januar 1961 über die Invalidenversicherung (IVV) | IVV | 1961-01-01 | 2018-01-01 ([AS 2017 7581](https://fedlex.data.admin.ch/eli/oc/2017/822)) |
 | [831.201.26](831.201.26%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Zulassung%20von%20P%C3%A4dakustikern%20und%20P%C3%A4dakustikerinnen.md) | Verordnung des EDI vom 25. Mai 2011 über die Zulassung von Pädakustikern und Pädakustikerinnen |  | 2011-07-01 | 2011-07-01 ([AS 2011 2661](https://fedlex.data.admin.ch/eli/oc/2011/368)) |
 | [831.201.7](831.201.7%20Verordnung%20des%20BSV%20%C3%BCber%20Pilotversuche%20nach%20dem%20Bundesgesetz%20%C3%BCber%20die%20Invalidenversicherung.md) | Verordnung des BSV vom 9. Juni 2008 über Pilotversuche nach dem Bundesgesetz über die Invalidenversicherung |  | 2008-07-01 | 2008-07-01 ([AS 2008 2905](https://fedlex.data.admin.ch/eli/oc/2008/399)) |
-| [831.201.71](831.201.71%20Verordnung%20des%20BSV%20%C3%BCber%20den%20Pilotversuch%20%C2%ABStartkapital%C2%BB.md) | Verordnung des BSV vom 16. August 2010 über den Pilotversuch «Startkapital» |  | 2010-09-01 | 2010-09-01 ([AS 2010 3555](https://fedlex.data.admin.ch/eli/oc/2010/512)) |
 | [831.201.72](831.201.72%20Verordnung%20des%20BSV%20%C3%BCber%20den%20Pilotversuch%20%C2%ABPforte%20Arbeitsmarkt%C2%BB.md) | Verordnung des BSV vom 9. Februar 2012 über den Pilotversuch «Pforte Arbeitsmarkt» |  | 2012-04-01 | 2015-04-01 ([AS 2015 785](https://fedlex.data.admin.ch/eli/oc/2015/144)) |
 | [831.232.21](831.232.21%20Verordnung%20%C3%BCber%20Geburtsgebrechen%20%28GgV%29.md) | Verordnung vom 9. Dezember 1985 über Geburtsgebrechen (GgV) | GgV | 1986-01-01 | 2016-03-01 ([AS 2016 605](https://fedlex.data.admin.ch/eli/oc/2016/112)) |
 | [831.232.51](831.232.51%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Abgabe%20von%20Hilfsmitteln%20durch%20die%20Invalidenversicherung%20%28HVI%29.md) | Verordnung des EDI vom 29. November 1976 über die Abgabe von Hilfsmitteln durch die Invalidenversicherung (HVI) | HVI | 1977-01-01 | 2017-01-01 ([AS 2016 4343](https://fedlex.data.admin.ch/eli/oc/2016/720)) |
