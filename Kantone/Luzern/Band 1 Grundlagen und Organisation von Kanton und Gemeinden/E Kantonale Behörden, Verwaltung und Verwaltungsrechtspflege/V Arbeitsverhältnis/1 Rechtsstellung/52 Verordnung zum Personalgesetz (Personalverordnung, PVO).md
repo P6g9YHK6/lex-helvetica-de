@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2018-02-01"
+version_date: "2018-10-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalverordnung, PVO)
 
-vom 24.09.2002 (Stand 01.02.2018)
+vom 24.09.2002 (Stand 01.10.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -208,8 +208,8 @@ beschliesst:
 <sup>1</sup> Arbeitsfrei sind
 
 - a. Sonntage,
-- b. Neujahr, Berchtoldstag, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Fronleichnam, 1. August, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis, Weihnachten, Stephanstag,
-- c. Nachmittage 24. und 31. Dezember.
+- b. Neujahr, Berchtoldstag, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Fronleichnam, 1. August, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis, Nachmittag 24. Dezember, Weihnachten, Stephanstag, Nachmittag 31. Dezember.
+- c. …
 
 <sup>1<sup>bis</sup></sup> Für andere öffentliche Ruhetage am Arbeitsort, die auf einen Arbeitstag fallen und an denen die Angestellten nicht arbeiten, muss die Soll-Arbeitszeit im Verlauf des Jahres vor- oder nachgeholt oder durch Ferientage kompensiert werden.
 
@@ -916,5 +916,5 @@ G 2002 342
 
 ## Anhänge
 
-- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 3)](https://srl.lu.ch/api/annex_document_dictionaries/1280)
-- [Anhang 2: Entlastungen an kantonalen Schulen (§ 80)](https://srl.lu.ch/api/annex_document_dictionaries/1281)
+- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 3)](https://srl.lu.ch/api/annex_document_dictionaries/1582)
+- [Anhang 2: Entlastungen an kantonalen Schulen (§ 80)](https://srl.lu.ch/api/annex_document_dictionaries/1583)
