@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [111.311](111.311%20Gesetz%20%C3%BCber%20die%20Herausgabe%20einer%20Bereinigten%20Sammlung%20der%20solothurnischen%20Erlasse.md) | Gesetz über die Herausgabe einer Bereinigten Sammlung der solothurnischen Erlasse |  | 2003-01-01 | 2003-01-01 |
 | [111.312](111.312%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Herausgabe%20einer%20Bereinigten%20Sammlung%20der%20solothurnischen%E2%80%A6.md) | Vollzugsverordnung zum Gesetz über die Herausgabe einer Bereinigten Sammlung der solothurnischen Erlasse |  | 2000-08-01 | 2000-08-01 |
+| [111.32](111.32%20Verordnung%20%C3%BCber%20die%20amtlichen%20Publikationsorgane%20%28Publikationsverordnung%2C%20PuV%29.md) | Verordnung über die amtlichen Publikationsorgane | Publikationsverordnung, PuV | 2018-10-01 | 2018-10-01 ([SO GS 2018, 15](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1231/pdf_file)) |
 | [111.321](111.321%20Verordnung%20%C3%BCber%20die%20amtlichen%20Bekanntmachungen.md) | Verordnung über die amtlichen Bekanntmachungen |  | 1971-04-29 | 1971-04-29 |
