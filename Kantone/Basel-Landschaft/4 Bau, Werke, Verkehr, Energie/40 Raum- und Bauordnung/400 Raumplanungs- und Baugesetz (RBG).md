@@ -4,7 +4,7 @@ nr: "400"
 title: "Raumplanungs- und Baugesetz"
 short: "RBG"
 link: "https://bl.clex.ch/app/de/texts_of_law/400"
-version_date: "2018-01-01"
+version_date: "2018-10-01"
 type: "Gesetz"
 adopted: "1998-01-08"
 in_force_since: "2006-09-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (RBG)
 
-Vom 08.01.1998 (Stand 01.01.2018)
+Vom 08.01.1998 (Stand 01.10.2018)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -1443,7 +1443,7 @@ beschliesst:[^preamble-2]
 
 #### § 135 Gebühren <a id="art-135"></a>
 
-<sup>1</sup> Für die Bewilligung von Bauten und Anlagen sowie für Zweckänderungen wird eine Gebühr bis CHF 100'000 erhoben. Der Regierungsrat erlässt eine Gebührenordnung.
+<sup>1</sup> Für die Bewilligung von Bauten und Anlagen sowie für Zweckänderungen wird eine Gebühr erhoben. Der Regierungsrat erlässt eine Gebührenordnung.
 
 <sup>2</sup> Die Gebühr richtet sich nach Art und Umfang des Bauobjektes und den Prüfungskosten. Sie wird auch für Vorabklärungen erhoben. In besonders aufwendigen Verfahren oder bei Verfahren, welche eine Umweltverträglichkeitsprüfung erfordern, kann die Gebühr angemessen erhöht werden.
 
@@ -1616,8 +1616,8 @@ Fundstelle: GS 33.0289
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3682)
-- [Anhang 2: Skizzen IVHB-RBG](https://bl.clex.ch/api/annex_document_dictionaries/3683)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3690)
+- [Anhang 2: Skizzen IVHB-RBG](https://bl.clex.ch/api/annex_document_dictionaries/3691)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1678,3 +1678,5 @@ Fundstelle: GS 33.0289
 | 12.01.2017 | 01.01.2018 | § 101 Abs. 2<sup>bis</sup> | eingefügt | GS 2017.043 |
 | 12.01.2017 | 01.01.2018 | § 103 Abs. 1, Bst. b. | aufgehoben | GS 2017.043 |
 | 12.01.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.043 |
+| 30.11.2017 | 01.10.2018 | § 135 Abs. 1 | geändert | GS 2018.051 |
+| 30.11.2017 | 01.10.2018 | Anhang 1 | Inhalt geändert | GS 2018.051 |
