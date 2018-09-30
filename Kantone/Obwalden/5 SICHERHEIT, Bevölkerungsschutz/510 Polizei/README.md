@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [510.113](510.113%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20zentrale%20Alarmanlage.md) | Ausführungsbestimmungen über die zentrale Alarmanlage |  | 2013-01-01 | 2013-01-01 ([OW OGS 2012, 082 - ABl 2012, 2202](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3839/pdf_file)) |
 | [510.114](510.114%20Verwaltungsvereinbarung%20%C3%BCber%20die%20%C3%9Cbernahme%20der%20Polizeiaufgaben%20im%20Gebiet%20der%20Luftseilbahn%E2%80%A6.md) | Verwaltungsvereinbarung über die Übernahme der Polizeiaufgaben im Gebiet der Luftseilbahn Sörenberg–Brienzer Rothorn AG |  | 1994-03-01 | 1994-03-01 ([OW OGS 1995, 008 - LB XXIII, 034](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1405/pdf_file)) |
 | [510.115](510.115%20Vereinbarung%20betreffend%20die%20%C3%9Cbernahme%20der%20Seepolizeikontrollen%20auf%20dem%20Alpnachersee.md) | Vereinbarung betreffend die Übernahme der Seepolizeikontrollen auf dem Alpnachersee |  | 2002-01-01 | 2002-01-01 |
+| [510.116](510.116%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Aufsicht%20%C3%BCber%20die%20nachrichtendienstlichen%20T%C3%A4tigkeiten.md) | Ausführungsbestimmungen über die Aufsicht über die nachrichtendienstlichen Tätigkeiten |  | 2018-10-01 | 2018-10-01 ([OW OGS 2018, 031 - ABl 2018, 1348](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4214/pdf_file)) |
 | [510.2](510.2%20Konkordat%20%C3%BCber%20die%20Grundlagen%20der%20Polizei-Zusammenarbeit%20in%20der%20Zentralschweiz.md) | Konkordat über die Grundlagen der Polizei-Zusammenarbeit in der Zentralschweiz |  | 1980-02-27 | 2011-01-13 ([OW OGS 2010, 030 - ABl 2010, 1013](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/524/pdf_file)) |
 | [510.211](510.211%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20im%20Bereiche%20der%20polizeilichen%20Begleitung%E2%80%A6.md) | Interkantonale Vereinbarung über die Zusammenarbeit im Bereiche der polizeilichen Begleitung von Ausnahmetransporten |  | 2014-04-01 | 2014-04-01 |
 | [510.3](510.3%20Konkordat%20%C3%BCber%20Errichtung%20und%20Betrieb%20einer%20interkantonalen%20Polizeischule%20Hitzkirch.md) | Konkordat über Errichtung und Betrieb einer interkantonalen Polizeischule Hitzkirch |  | 2005-01-01 | 2005-01-01 ([OW OGS 2004, 026 - ABl 2004, 310](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/676/pdf_file)) |
