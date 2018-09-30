@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 135](https://img.shields.io/badge/Erlasse-135-A3261F)
+![Erlasse: 136](https://img.shields.io/badge/Erlasse-136-A3261F)
 
 ## Erlasse
 
@@ -52,7 +52,7 @@
 | [790.439](790.439%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABOerlenberg%C2%BB%2C%20Waldenburg.md) | Verordnung über das Naturschutzgebiet «Oerlenberg», Waldenburg |  | 2013-01-01 | 2013-01-01 |
 | [790.440](790.440%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSteingraben%C2%BB%2C%20Hemmiken.md) | Verordnung über das Naturschutzgebiet «Steingraben», Hemmiken |  | 2007-01-01 | 2007-01-01 |
 | [790.441](790.441%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABMeistelberg-Bohlberg%C2%BB%2C%20Liesberg.md) | Verordnung über das Naturschutzgebiet «Meistelberg-Bohlberg», Liesberg |  | 2000-10-01 | 2007-01-01 |
-| [790.442](790.442%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSch%C3%B6ntalfluh-Holznacht%C2%BB%2C%20Langenbruck.md) | Verordnung über das Naturschutzgebiet «Schöntalfluh-Holznacht», Langenbruck |  | 2013-01-01 | 2013-01-01 |
+| [790.442](790.442%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSch%C3%B6ntalfluh-Spittelweid%C2%BB%2C%20Langenbruck.md) | Verordnung über das Naturschutzgebiet «Schöntalfluh-Spittelweid», Langenbruck |  | 2013-01-01 | 2018-10-01 ([BL 2018.059](https://bl.clex.ch/api/de/change_documents/file_dictionaries/490/pdf_file)) |
 | [790.443](790.443%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABWisenberg%C2%BB%2C%20H%C3%A4felfingen.md) | Verordnung über das Naturschutzgebiet «Wisenberg», Häfelfingen |  | 2000-10-01 | 2007-01-01 |
 | [790.444](790.444%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABTeufleten%C2%BB%2C%20H%C3%A4felfingen.md) | Verordnung über das Naturschutzgebiet «Teufleten», Häfelfingen |  | 2007-01-01 | 2007-01-01 |
 | [790.445](790.445%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABMuniloch-Aletenfluh%C2%BB%2C%20Lauwil.md) | Verordnung über das Naturschutzgebiet «Muniloch-Aletenfluh», Lauwil |  | 2007-01-01 | 2007-01-01 |
@@ -142,4 +142,5 @@
 | [790.529](790.529%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBl%C3%BCemlisalp%C2%BB%2C%20Waldenburg.md) | Verordnung über das Naturschutzgebiet «Blüemlisalp», Waldenburg |  | 2018-01-01 | 2018-01-01 ([BL 2017.073](https://bl.clex.ch/api/de/change_documents/file_dictionaries/407/pdf_file)) |
 | [790.530](790.530%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBirshollen%C2%BB%2C%20Laufen.md) | Verordnung über das Naturschutzgebiet «Birshollen», Laufen |  | 2018-08-01 | 2018-08-01 ([BL 2018.043](https://bl.clex.ch/api/de/change_documents/file_dictionaries/472/pdf_file)) |
 | [790.531](790.531%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABHolzmatt%C2%BB%2C%20Biel-Benken.md) | Verordnung über das Naturschutzgebiet «Holzmatt», Biel-Benken |  | 2018-08-01 | 2018-08-01 ([BL 2018.042](https://bl.clex.ch/api/de/change_documents/file_dictionaries/471/pdf_file)) |
+| [790.532](790.532%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABHolznacht%C2%BB%2C%20Waldenburg%20und%20Langenbruck.md) | Verordnung über das Naturschutzgebiet «Holznacht», Waldenburg und Langenbruck |  | 2018-10-01 | 2018-10-01 ([BL 2018.059](https://bl.clex.ch/api/de/change_documents/file_dictionaries/490/pdf_file)) |
 | [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 1995-11-01 ([BL 2025.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1221/pdf_file)) |
