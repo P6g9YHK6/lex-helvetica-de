@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [741](741%20Allgemeines/) | Allgemeines | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="741%20Allgemeines/741.1%20Kantonales%20Energiegesetz%20%28KEnG%29.md">741.1</a> Kantonales Energiegesetz<br>📄 <a href="741%20Allgemeines/741.111%20Kantonale%20Energieverordnung%20%28KEnV%29.md">741.111</a> Kantonale Energieverordnung</details> |
+| [741](741%20Allgemeines/) | Allgemeines | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="741%20Allgemeines/741.1%20Kantonales%20Energiegesetz%20%28KEnG%29.md">741.1</a> Kantonales Energiegesetz<br>📄 <a href="741%20Allgemeines/741.111%20Kantonale%20Energieverordnung%20%28KEnV%29.md">741.111</a> Kantonale Energieverordnung<br>📄 <a href="741%20Allgemeines/741.3%20Gesetz%20%C3%BCber%20die%20Beteiligung%20des%20Kantons%20an%20der%20BKW%20AG%20%28BKW-Gesetz%2C%20BKWG%29.md">741.3</a> Gesetz über die Beteiligung des Kantons an der BKW AG</details> |
