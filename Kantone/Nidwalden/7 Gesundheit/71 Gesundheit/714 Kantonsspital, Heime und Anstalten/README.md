@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -14,4 +14,3 @@
 | [714.125](714.125%20Spitalratsbeschluss%20%C3%BCber%20die%20Tarife%20des%20Kantonsspitals%20f%C3%BCr%20Ambulanzfahrten.md) | Spitalratsbeschluss über die Tarife des Kantonsspitals für Ambulanzfahrten |  | 2005-07-01 | 2014-08-01 |
 | [714.13](714.13%20Verordnung%20%C3%BCber%20den%20Patientenfonds%20des%20Kantonsspitals.md) | Verordnung über den Patientenfonds des Kantonsspitals |  | 1983-10-10 | 2010-04-01 |
 | [714.153](714.153%20Spitalabkommen%20%C3%BCber%20die%20Behandlung%20von%20Engelberger%20Patientinnen%E2%80%A6%20%28Spitalabkommen%20Engelberg%29.md) | Spitalabkommen über die Behandlung von Engelberger Patientinnen und Patienten im Kantonsspital Nidwalden | Spitalabkommen Engelberg | 2004-02-03 | 2004-02-03 |
-| [714.341](714.341%20Landratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Leistungsvereinbarung%20betreffend%20F%C3%BChrung%20einer%E2%80%A6.md) | Landratsbeschluss über die Genehmigung der Leistungsvereinbarung betreffend Führung einer Spezialabteilung für Menschen mit einer Demenzerkrankung zwischen dem Kanton Nidwalden und dem Alters- und Pflegeheim Nidwalden |  | 2013-05-29 | 2013-05-29 |
