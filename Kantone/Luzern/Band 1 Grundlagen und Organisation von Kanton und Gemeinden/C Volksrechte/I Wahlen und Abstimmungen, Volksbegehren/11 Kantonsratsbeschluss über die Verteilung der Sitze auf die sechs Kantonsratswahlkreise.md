@@ -3,7 +3,7 @@ canton: "LU"
 nr: "11"
 title: "Kantonsratsbeschluss über die Verteilung der Sitze auf die sechs Kantonsratswahlkreise"
 link: "https://srl.lu.ch/app/de/texts_of_law/11"
-version_date: "2014-09-14"
+version_date: "2018-10-28"
 type: "Anderes"
 adopted: "2026-10-20"
 in_force_since: "2002-09-09"
@@ -12,41 +12,31 @@ source_format: "lexwork"
 
 # Kantonsratsbeschluss über die Verteilung der Sitze auf die sechs Kantonsratswahlkreise
 
-vom 08.09.2014 (Stand 14.09.2014)
+vom 23.10.2018 (Stand 28.10.2018)
 
-Der Kantonsratsrat des Kantons Luzern,
+Der Kantonsrat des Kantons Luzern,
 
 gestützt auf § 19 Absatz 3 der Kantonsverfassung vom 17. Juni 2007[^preamble-1] und § 95 Absatz 3 des Stimmrechtsgesetzes vom 25. Oktober 1988[^preamble-2],
 
-nach Einsicht in die Botschaft des Regierungsrates vom 19. August 2014[^preamble-3],
+nach Einsicht in die Botschaft des Regierungsrates vom 4. September 2018[^preamble-3],
 
 beschliesst:
 
 [^preamble-1]: SRL Nr. [1](https://srl.lu.ch/data/1/de)
 [^preamble-2]: SRL Nr. [10](https://srl.lu.ch/data/10/de)
-[^preamble-3]: KR 2014 1430
+[^preamble-3]: B 138-2018
 
 ## § 1 <a id="art-1"></a>
 
-<sup>1</sup> Die 120 Sitze des Kantonsrates werden für die Kantonsratswahlen von 2015 wie folgt auf die sechs Wahlkreise verteilt:
+<sup>1</sup> Die 120 Sitze des Kantonsrates werden für die Kantonsratswahlen von 2019 wie folgt auf die sechs Wahlkreise verteilt:
 
 | Wahlkreis | ständige Wohnbevölkerung | Sitzzahl |
 |---|---|---|
-| Luzern-Stadt | 80'501 | 25 |
-| Luzern-Land | 97'958 | 30 |
-| Hochdorf | 68'692 | 21 |
-| Sursee | 69'213 | 21 |
-| Willisau | 51'009 | 16 |
-| Entlebuch | 22'976 | 7 |
+| Luzern-Stadt | 81 401 | 24 |
+| Luzern-Land | 100 689 | 30 |
+| Hochdorf | 72 902 | 21 |
+| Sursee | 74 131 | 22 |
+| Willisau | 53 875 | 16 |
+| Entlebuch | 23 508 | 7 |
 
-## § 2 <a id="art-2"></a>
-
-<sup>1</sup> Der Kantonsratsbeschluss über die Verteilung der Sitze auf die sechs Kantonsratswahlkreise vom 6. Dezember 2010[^art_2-1] wird aufgehoben.
-
-[^art_2-1]: G 2010 342 (SRL Nr. 11)
-
-## § 3 <a id="art-3"></a>
-
-<sup>1</sup> Dieser Kantonsratsbeschluss tritt sofort in Kraft. Er ist zu veröffentlichen.
-
-K 2014 2578 | G 2014 349
+G 2018-059
