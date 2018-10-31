@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
+![Erlasse: 39](https://img.shields.io/badge/Erlasse-39-A3261F)
 
 ## Bereiche
 
@@ -32,6 +32,7 @@
 | [700.012](700.012%20Standeskommissionsbeschluss%20%C3%BCber%20Schatzung%20von%20Pistensch%C3%A4den.md) | Standeskommissionsbeschluss über Schatzung von Pistenschäden |  | 2004-08-16 | 2014-09-16 |
 | [700.014](700.014%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Festlegung%20der%20Anzahl%20Abstellpl%C3%A4tze%E2%80%A6%20%28StKB%20Abstellpl%C3%A4tze%29.md) | Standeskommissionsbeschluss über die Festlegung der Anzahl Abstellplätze für Motorfahrzeuge bei Bauten mit besonderem Publikumsandrang | StKB Abstellplätze | 2009-12-15 | 2014-09-16 |
 | [700.015](700.015%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Baubewilligungspflicht%20von%20Solaranlagen.md) | Standeskommissionsbeschluss über die Baubewilligungspflicht von Solaranlagen |  | 2014-06-10 | 2014-07-01 |
+| [700.016](700.016%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Marktwert-%20und%20Bodenmehrwertsch%C3%A4tzung.md) | Standeskommissionsbeschluss über die Marktwert- und Bodenmehrwertschätzung |  | 2018-11-01 | 2018-11-01 |
 | [700.910](700.910%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%20%28IVHB%29.md) | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe | IVHB | 2016-01-01 | 2016-01-01 |
 | [700.911](700.911%20Grossratsbeschluss%20f%C3%BCr%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%E2%80%A6%20%28IVHB%29.md) | Grossratsbeschluss für den Beitritt zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe | IVHB | 2016-01-01 | 2016-01-01 |
 | [700.910_A1](700.910_A1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%2C%20Anhang%201%20-%20Begriffe%E2%80%A6%20%28IVHB%29.md) | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe, Anhang 1: Begriffe und Messweisen | IVHB | 2016-01-01 | 2016-01-01 |
