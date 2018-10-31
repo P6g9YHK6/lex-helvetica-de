@@ -3,7 +3,7 @@ canton: "BL"
 nr: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 link: "https://bl.clex.ch/app/de/texts_of_law/100"
-version_date: "2018-01-01"
+version_date: "2018-11-01"
 type: "Verfassung"
 adopted: "1984-05-17"
 in_force_since: "2005-06-06"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verfassung des Kantons Basel-Landschaft
 
-Vom 17.05.1984 (Stand 01.01.2018)
+Vom 17.05.1984 (Stand 01.11.2018)
 
 Das Baselbieter Volk,
 
@@ -668,7 +668,7 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 <sup>1</sup> Die Mitglieder des Regierungsrates dürfen keine bezahlte private Tätigkeit ausüben. In Erwerbsunternehmungen können sie nur als Vertreter des Kantons tätig sein.
 
-<sup>2</sup> Es darf nicht mehr als ein Mitglied des Regierungsrates der Bundesversammlung angehören.
+<sup>2</sup> Die Mitglieder des Regierungsrates können nicht gleichzeitig der Bundesversammlung angehören.
 
 #### § 73 Planung <a id="art-73"></a>
 
@@ -1420,4 +1420,4 @@ GS 29.276
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4206)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4208)
