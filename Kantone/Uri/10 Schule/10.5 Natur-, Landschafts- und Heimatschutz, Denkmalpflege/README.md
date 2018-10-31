@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [10.5111](10.5111%20Reglement%20%C3%BCber%20den%20Schutz%20der%20Region%20Maderanertal%20und%20Fellital.md) | Reglement über den Schutz der Region Maderanertal und Fellital |  | 1986-05-01 | 2014-10-01 |
 | [10.5112](10.5112%20Reglement%20%C3%BCber%20den%20Schutz%20von%20Hoch-%20und%20Flachmooren%20und%20von%20Quellen%20auf%20dem%20Urnerboden.md) | Reglement über den Schutz von Hoch- und Flachmooren und von Quellen auf dem Urnerboden |  | 1988-06-01 | 1988-06-01 |
 | [10.5113](10.5113%20Reglement%20%C3%BCber%20den%20Schutz%20der%20Flach-%20und%20%C3%9Cbergangsmoore%20%C2%ABBrunnen%C2%BB%20und%20%C2%ABFliesmatt%C2%BB%20inkl.%20Moorlehrpfad%E2%80%A6.md) | Reglement über den Schutz der Flach- und Übergangsmoore «Brunnen» und «Fliesmatt» inkl. Moorlehrpfad in der Gemeinde Andermatt |  | 2000-03-01 | 2000-03-01 |
+| [10.5114](10.5114%20Reglement%20%C3%BCber%20den%20Schutz%20der%20Moore%20und%20Trockenwiesen%20auf%20Gitschenen%20in%20der%20Gemeinde%20Isenthal.md) | Reglement über den Schutz der Moore und Trockenwiesen auf Gitschenen in der Gemeinde Isenthal |  | 2018-11-01 | 2018-11-01 |
 | [10.5115](10.5115%20Reglement%20%C3%BCber%20den%20Schutz%20des%20Gebiets%20Wilerschachen%20%28%C2%ABPolenschachen%C2%BB%29%20in%20der%20Gemeinde%20Erstfeld.md) | Reglement über den Schutz des Gebiets Wilerschachen («Polenschachen») in der Gemeinde Erstfeld |  | 2011-08-01 | 2011-08-01 |
 | [10.5116](10.5116%20Reglement%20%C3%BCber%20den%20Schutz%20renaturierter%20B%C3%A4che%20in%20der%20unteren%20Urner%20Reussebene.md) | Reglement über den Schutz renaturierter Bäche in der unteren Urner Reussebene |  | 2012-01-01 | 2012-01-01 |
 | [10.5117](10.5117%20Reglement%20%C3%BCber%20das%20Naturschutzgebiet%20B%C3%A4z%20in%20Andermatt.md) | Reglement über das Naturschutzgebiet Bäz in Andermatt |  | 2012-01-01 | 2012-01-01 |
