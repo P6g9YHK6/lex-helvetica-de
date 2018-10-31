@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -12,7 +12,7 @@
 | [413.311](413.311%20Verordnung%20zum%20EG%20BBG%20%28VEG%20BBG%29.md) | Verordnung zum EG BBG | VEG BBG | 1988-01-01 | 2014-08-18 |
 | [413.311.1](413.311.1%20Verordnung%20%C3%BCber%20die%20Zulassungsvoraussetzungen%20und%20die%20Abschlussbeurteilung%E2%80%A6%20%28ZABV%29.md) | Verordnung über die Zulassungsvoraussetzungen und die Abschlussbeurteilung der Berufsvorbereitungsjahre | ZABV | 2014-02-01 | 2017-01-01 |
 | [413.311.5](413.311.5%20Verordnung%20%C3%BCber%20die%20Anforderungen%20an%20Lehrpersonen%20in%20Berufsvorbereitungsjahren%20%28ALBV%29.md) | Verordnung über die Anforderungen an Lehrpersonen in Berufsvorbereitungsjahren | ALBV | 2014-08-18 | 2014-08-18 |
-| [413.312](413.312%20Verordnung%20%C3%BCber%20die%20Finanzierung%20von%20Leistungen%20der%20Berufsbildung%20%28VFin%20BBG%29.md) | Verordnung über die Finanzierung von Leistungen der Berufsbildung | VFin BBG | 2004-08-16 | 2017-08-01 |
+| [413.312](413.312%20Verordnung%20%C3%BCber%20die%20Finanzierung%20von%20Leistungen%20der%20Berufsbildung%20%28VFin%20BBG%29.md) | Verordnung über die Finanzierung von Leistungen der Berufsbildung | VFin BBG | 2004-08-16 | 2018-11-01 |
 | [413.313](413.313%20Verordnung%20%C3%BCber%20den%20Berufsbildungsfonds%20%28VBBF%29.md) | Verordnung über den Berufsbildungsfonds | VBBF | 2011-01-01 | 2018-07-01 |
 | [413.319](413.319%20Verordnung%20%C3%BCber%20die%20Berufs-%2C%20Studien-%20und%20Laufbahnberatung%20%28V%20BSLB%29.md) | Verordnung über die Berufs-, Studien- und Laufbahnberatung | V BSLB | 2005-05-01 | 2018-06-01 |
 | [413.322](413.322%20Disziplinarreglement%20Berufsbildung.md) | Disziplinarreglement Berufsbildung | Disziplinarreglement | 2004-10-04 | 2015-08-01 |
@@ -23,4 +23,3 @@
 | [413.332](413.332%20Reglement%20%C3%BCber%20die%20Ausbildung%20und%20die%20Lehrabschlusspr%C3%BCfung%20des%20Mechapraktikers-der%20Mechapraktikerin.md) | Reglement über die Ausbildung und die Lehrabschlussprüfung des Mechapraktikers / der Mechapraktikerin |  | 1997-09-01 | 1997-09-01 |
 | [413.333](413.333%20Reglement%20%C3%BCber%20die%20Ausbildung%20und%20die%20Lehrabschlusspr%C3%BCfung%20des%20Betriebspraktikers-der%E2%80%A6.md) | Reglement über die Ausbildung und die Lehrabschlussprüfung des Betriebspraktikers/der Betriebspraktikerin |  | 1999-01-01 | 1999-01-01 |
 | [413.334](413.334%20Reglement%20%C3%BCber%20die%20Ausbildung%20und%20die%20Lehrabschlusspr%C3%BCfung%20des%20Elektropraktikers-der%E2%80%A6.md) | Reglement über die Ausbildung und die Lehrabschlussprüfung des Elektropraktikers/der Elektropraktikerin |  | 2000-07-01 | 2000-07-01 |
-| [413.351](413.351%20Reglement%20%C3%BCber%20die%20Aufgaben%20und%20Befugnisse%20der%20Inspektoren%20f%C3%BCr%20die%20Beaufsichtigung%E2%80%A6.md) | Reglement über die Aufgaben und Befugnisse der Inspektoren für die Beaufsichtigung der Lehrverhältnisse und der Berufs- und Fachschulen |  | 1968-01-19 | 1968-01-19 |
