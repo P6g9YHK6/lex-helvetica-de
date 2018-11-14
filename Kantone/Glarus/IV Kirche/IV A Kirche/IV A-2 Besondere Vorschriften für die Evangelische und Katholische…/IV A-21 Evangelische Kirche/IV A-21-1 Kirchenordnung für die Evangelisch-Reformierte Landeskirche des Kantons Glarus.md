@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV A/21/1"
 title: "Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-A.21.1"
-version_date: "2017-06-01"
+version_date: "2018-11-15"
 type: "Anderes"
 adopted: "1991-01-24"
 in_force_since: "2002-05-30"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus
 
-Vom 24.01.1991 (Stand 01.06.2017)
+Vom 24.01.1991 (Stand 15.11.2018)
 
 (Beschlossen an der ausserordentlichen Synode vom 24. Januar 1991)
 
@@ -1347,7 +1347,7 @@ Vom 24.01.1991 (Stand 01.06.2017)
 - 1. ihre regionalen Dienste;
 - 2. Einsitz in der Stiftung Beratungs- und Therapiestelle Sonenhügel (BTS);
 - 3.–4. …
-- 5. die Mitgliedschaft im Verein «Fachstelle für Schuldenfragen».
+- 5. die Mitgliedschaft in den Vereinen «ALOJOB» und «Schuldenberatung Glarnerland».
 
 <sup>4</sup> Sie wirkt mit an der Lösung neu entstehender sozialer und ökologischer Probleme.
 
@@ -1381,8 +1381,8 @@ Vom 24.01.1991 (Stand 01.06.2017)
 
 <sup>1</sup> Die Evangelisch-Reformierte Landeskirche ist insbesondere Mitglied
 
-- 1. des Schweizerischen Evangelischen Kirchenbundes SEK und der ihm angeschlossenen oder unterstellten Werke;
-- 2. der Deutschschweizerischen Kirchenkonferenz Kiko;
+- 1. der Evangelisch-reformierten Kirche Schweiz und der ihr angeschlossenen oder unterstellten Werke;
+- 2. der Deutschschweizerischen Kirchenkonferenz KIKO;
 - 3. der Reformierten Medien;
 - 4. …
 - 5. der Liturgie- und Gesangbuchkonferenz;
@@ -1393,7 +1393,7 @@ Vom 24.01.1991 (Stand 01.06.2017)
 
 - 1. …
 - 2. der Protestantischen Solidarität Schweiz und der Reformationsstiftung;
-- 3. des KiK-Verbandes und des Schweizerischen Sonntagsschulverbandes.
+- 3. des Verbandes Kind und Kirche.
 
 <sup>3</sup> …
 
@@ -1909,3 +1909,4 @@ SBE IV/6 415
 | 01.06.2017 | 01.06.2017 | Art. 189 Abs. 2 | eingefügt | SBE 2018 02 |
 | 01.06.2017 | 01.06.2017 | Art. 189 Abs. 3 | eingefügt | SBE 2018 02 |
 | 01.06.2017 | 01.06.2017 | Art. 189a Abs. 1 | geändert | SBE 2018 02 |
+| 15.11.2018 | 15.11.2018 | Art. 196 Abs. 3, 5. | geändert | SBE 2019 06 |
