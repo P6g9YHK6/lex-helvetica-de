@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 187](https://img.shields.io/badge/Erlasse-187-A3261F)
+![Erlasse: 188](https://img.shields.io/badge/Erlasse-188-A3261F)
 
 ## Erlasse
 
@@ -130,6 +130,7 @@
 | [0.748.127.196.32](0.748.127.196.32%20Abkommen%20mit%20der%20Republik%20Paraguay%20%C3%BCber%20den%20Luftlinienverkehr%20%281985%29.md) | Abkommen vom 5. Juni 1985 zwischen der Schweizerischen Eidgenossenschaft und der Republik Paraguay über den Luftlinienverkehr (mit Anhang) |  | 1987-11-06 | 1987-11-06 ([AS 1987 1626](https://fedlex.data.admin.ch/eli/oc/1987/1626_1626_1626)) |
 | [0.748.127.196.36](0.748.127.196.36%20Provisorische%20Vereinbarung%20mit%20den%20Niederlanden%20betreffend%20Luftverkehrslinien%20%281949%29.md) | Provisorische Vereinbarung vom 7. März 1949 zwischen der Schweiz und den Niederlanden betreffend Luftverkehrslinien |  | 1949-03-07 | 1962-11-01 ([AS 1951 573](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.196.41](0.748.127.196.41%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Peru%20%C3%BCber%20den%20Luftlinienverkehr%20%282000%29.md) | Abkommen vom 24. Januar 2000 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Peru über den Luftlinienverkehr (mit Anhang) |  | 2001-03-23 | 2001-03-23 ([AS 2003 2555](https://fedlex.data.admin.ch/eli/oc/2003/391)) |
+| [0.748.127.196.45](0.748.127.196.45%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20der%20Philippinen%20%C3%BCber%20den%20Luftlinienverkehr%20%282018%29.md) | Abkommen vom 20. November 2018 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik der Philippinen über den Luftlinienverkehr |  | 2018-11-20 | 2018-11-20 ([AS 2019 479](https://fedlex.data.admin.ch/eli/oc/2019/86)) |
 | [0.748.127.196.49](0.748.127.196.49%20Abkommen%20mit%20der%20Regierung%20der%20Volksrepublik%20Polen%20%C3%BCber%20den%20zivilen%20Luftverkehr%20%281961%29.md) | Abkommen vom 18. Mai 1961 zwischen dem Schweizerischen Bundesrat und der Regierung der Volksrepublik Polen über den zivilen Luftverkehr |  | 1963-05-13 | 1970-07-27 ([AS 1963 411](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.196.54](0.748.127.196.54%20Provisorische%20Vereinbarung%20mit%20Portugal%20betreffend%20Lufttransporte%20%28mit%20Notenaustausch%29.md) | Provisorische Vereinbarung vom 9. Dezember 1946 zwischen der Schweiz und Portugal betreffend Lufttransporte (mit Notenaustausch) |  | 1946-12-09 | 1975-08-30 ([AS 1951 573](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.196.56](0.748.127.196.56%20Abkommen%20mit%20dem%20Staat%20Katar%20%C3%BCber%20den%20Luftlinienverkehr%20%281995%29.md) | Abkommen vom 11. Juli 1995 zwischen der Schweizerischen Eidgenossenschaft und dem Staat Katar über den Luftlinienverkehr (mit Anhang) |  | 2002-05-30 | 2006-11-01 ([AS 2012 4889](https://fedlex.data.admin.ch/eli/oc/2012/581)) |
