@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 60](https://img.shields.io/badge/Erlasse-60-A3261F)
+![Erlasse: 61](https://img.shields.io/badge/Erlasse-61-A3261F)
 
 ## Bereiche
 
@@ -12,5 +12,5 @@
 | [92](92%20Strafrecht/) | Strafrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="92%20Strafrecht/921%20Strafrecht/">921</a> Strafrecht (1)</details> |
 | [94](94%20Gerichtsorganisation%20und%20-verfahren/) | Gerichtsorganisation und -verfahren | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="94%20Gerichtsorganisation%20und%20-verfahren/941%20Gerichtsorganisation%20und%20-verfahren/">941</a> Gerichtsorganisation und -verfahren (11)</details> |
 | [95](95%20Verwaltungsrechtspflege/) | Verwaltungsrechtspflege | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="95%20Verwaltungsrechtspflege/951%20Verwaltungsrechtspflege/">951</a> Verwaltungsrechtspflege (1)</details> |
-| [96](96%20Zivil-%20und%20Strafrechtspflege/) | Zivil- und Strafrechtspflege | <details><summary>19 Erlasse, Inhalt anzeigen</summary>📂 <a href="96%20Zivil-%20und%20Strafrechtspflege/961%20Zivilrechtspflege/">961</a> Zivilrechtspflege (1)<br>📂 <a href="96%20Zivil-%20und%20Strafrechtspflege/962%20Strafrechtspflege/">962</a> Strafrechtspflege (14)<br>📂 <a href="96%20Zivil-%20und%20Strafrechtspflege/963%20Rechtsanw%C3%A4lte%20und%20Rechtsagenten/">963</a> Rechtsanwälte und Rechtsagenten (4)</details> |
+| [96](96%20Zivil-%20und%20Strafrechtspflege/) | Zivil- und Strafrechtspflege | <details><summary>20 Erlasse, Inhalt anzeigen</summary>📂 <a href="96%20Zivil-%20und%20Strafrechtspflege/961%20Zivilrechtspflege/">961</a> Zivilrechtspflege (1)<br>📂 <a href="96%20Zivil-%20und%20Strafrechtspflege/962%20Strafrechtspflege/">962</a> Strafrechtspflege (15)<br>📂 <a href="96%20Zivil-%20und%20Strafrechtspflege/963%20Rechtsanw%C3%A4lte%20und%20Rechtsagenten/">963</a> Rechtsanwälte und Rechtsagenten (4)</details> |
 | [97](97%20Schuldbetreibung%20und%20Konkurs/) | Schuldbetreibung und Konkurs | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="97%20Schuldbetreibung%20und%20Konkurs/971%20Schuldbetreibung%20und%20Konkurs/">971</a> Schuldbetreibung und Konkurs (1)</details> |
