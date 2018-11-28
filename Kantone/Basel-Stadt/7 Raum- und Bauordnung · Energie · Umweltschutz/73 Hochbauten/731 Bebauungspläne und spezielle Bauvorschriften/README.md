@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 100](https://img.shields.io/badge/Erlasse-100-A3261F)
+![Erlasse: 101](https://img.shields.io/badge/Erlasse-101-A3261F)
 
 ## Erlasse
 
@@ -108,3 +108,4 @@
 | [731.150.098.a](731.150.098.a%20Bebauungsplan%2098a%20-%20Basel%20Stadttheater%20Basel-Theaterstrasse%20%28BP%2098a%29.md) | Bebauungsplan 98a: Basel Stadttheater Basel / Theaterstrasse | BP 98a | 1990-08-30 | 1990-08-30 |
 | [731.150.214.A](731.150.214.A%20Bebauungsplan%20214.A%20-%20Basel%20Nauenstrasse-Gartenstrasse-Heumattstrasse%20%28Areal%20BIZ%2C%20BP%20214.A%29.md) | Bebauungsplan 214.A: Basel Nauenstrasse / Gartenstrasse / Heumattstrasse (Areal BIZ) | BP 214.A | 2015-04-26 | 2015-04-26 |
 | [731.150.221.A](731.150.221.A%20Bebauungsplan%20221.A%20-%20Basel%20Areal%20Felix%E2%80%A6%20%28BP%20221.A%29.md) | Bebauungsplan 221.A: Basel Areal Felix Platter / Luzernerring / Burgfelderstrasse / Ensisheimerstrasse / Hegenheimerstrasse | BP 221.A | 2016-12-08 | 2016-12-08 |
+| [731.150.221.B](731.150.221.B%20Bebauungsplan%20221.B%20-%20Basel%20Bereich%E2%80%A6%20%28BP%20221.B%29.md) | Bebauungsplan 221.B: Basel Bereich Luzernerring / Burgfelderstrasse / Ensisheimerstrasse / Hegenheimerstrasse (Areal Westfeld, ehemaliges Areal Felix Platter) | BP 221.B | 2018-11-29 | 2018-11-29 |
