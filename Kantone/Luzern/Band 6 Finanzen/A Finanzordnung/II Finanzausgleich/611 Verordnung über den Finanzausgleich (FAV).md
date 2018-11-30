@@ -4,7 +4,7 @@ nr: "611"
 title: "Verordnung über den Finanzausgleich"
 short: "FAV"
 link: "https://srl.lu.ch/app/de/texts_of_law/611"
-version_date: "2016-01-01"
+version_date: "2018-12-01"
 type: "Verordnung"
 adopted: "2002-12-03"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FAV)
 
-vom 03.12.2002 (Stand 01.01.2016)
+vom 03.12.2002 (Stand 01.12.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -130,7 +130,7 @@ beschliesst:
 <sup>2</sup> Für die Berechnung der Anteile sind folgende Grundlagen massgebend:
 
 - a. die Wohngebäude mit mehr als drei Geschossen gemäss eidgenössischer Gebäude- und Wohnungsstatistik,
-- b. die Beschäftigten der Wirtschaftssektoren 2 und 3 nach eidgenössischer Betriebszählung,
+- b. die Beschäftigten der Wirtschaftssektoren 2 und 3 gemäss eidgenössischer Statistik der Unternehmensstruktur,
 - c. die mittlere Wohnbevölkerung gemäss Verordnung über die Bevölkerungsstatistik.
 
 <sup>3</sup> Es wird für die beiden Teilbereiche je ein entsprechender Index berechnet. Der kantonale Mittelwert wird als Basis verwendet und gleich 100 gesetzt.
@@ -220,17 +220,17 @@ beschliesst:
 
 ### § 18 Berechnung <a id="art-18"></a>
 
-<sup>1</sup> Der fusionierten Gemeinde wird bei der Berechnung des Besitzstandes ein prozentualer Zuschlag bei der Mindestausstattung angerechnet, welcher den Verlust, bezogen auf den Anspruch auf Ressourcenausgleich vor der Fusion, ausgleicht. Dieser Zuschlag wird nach § 23 des Gesetzes berechnet und jährlich bei der Neuberechnung des Ressourcenausgleichs berücksichtigt, solange die neue Gemeinde besitzstandberechtigt ist.
+<sup>1</sup> Die Mindestaustattung und die einzelnen Teile des Lastenausgleichs werden für die beteiligten Gemeinden für das erste Jahr der Fusion mit und ohne Fusion berechnet. Der Differenzbetrag wird der fusionierten Gemeinde als voller Besitzstand nach § 23 des Gesetzes garantiert.
 
-<sup>2</sup> Die einzelnen Teile des Lastenausgleichs werden vor und nach der Fusion einzeln gerechnet, und die Differenz wird als Besitzstand festgehalten. Während der Zeit der Besitzstandwahrung werden die einzelnen Beträge der Entwicklung der einzelnen Gefässe angepasst.
+<sup>2</sup> Der volle Besitzstandbetrag bleibt während der Dauer der Besitzstandwahrung unverändert.
 
-<sup>3</sup> Resultiert aus einem Methodenwechsel im Finanzausgleich für eine fusionierte Gemeinde ein Verlust, wird der bestehende Besitzstand um den Verlust erhöht.
+<sup>3</sup> …
 
-<sup>4</sup> Resultiert aus einem Methodenwechsel im Finanzausgleich für eine fusionierte Gemeinde ein Gewinn, wird er vom bestehenden Besitzstand abgezogen, soweit der Besitzstand des einzelnen Ausgleichsgefässes dadurch nicht negativ wird. Ein Abzug entfällt, wenn der bestehende Besitzstand negativ ist.
+<sup>4</sup> …
 
-<sup>5</sup> Als Methodenwechsel gelten Änderungen im Finanzausgleichssystem des Kantons, die mit Änderungen des Gesetzes oder des zugehörigen Verordnungsrechtes beschlossen werden.
+<sup>5</sup> …
 
-<sup>6</sup> Geht eine Gemeinde aus mehr als einer Fusion hervor, werden die Verluste und Gewinne aus Methodenwechseln nach den Absätzen 4 und 5 auf die gemäss § 23 Absatz 2 des Gesetzes separat verwaltete Besitzstanddauer jeder Fusion verteilt. Die Verteilung erfolgt für jedes Ausgleichsgefäss im Verhältnis der Beiträge der einzelnen Fusionen zum Besitzstand.
+<sup>6</sup> …
 
 ## 7 Inkrafttreten
 
@@ -242,12 +242,12 @@ G 2002 558
 
 ## Anhänge
 
-- [Anhang 1: Mindestausstattung (§ 4 Abs. 1)](https://srl.lu.ch/api/annex_document_dictionaries/100)
-- [Anhang 2: Topografischer Lastenausgleich (§ 5)](https://srl.lu.ch/api/annex_document_dictionaries/101)
-- [Anhang 3: Bildungslastenausgleich (§ 6)](https://srl.lu.ch/api/annex_document_dictionaries/102)
-- [Anhang 4: Lasten aus der Bevölkerungszusammensetzung (§ 7)](https://srl.lu.ch/api/annex_document_dictionaries/103)
-- [Anhang 5: Infrastrukturlastenausgleich (§ 8)](https://srl.lu.ch/api/annex_document_dictionaries/104)
-- [Anhang 6: Berechnung der Nettovermögenserträge (§ 3 Abs. 1)](https://srl.lu.ch/api/annex_document_dictionaries/105)
+- [Anhang 1: Mindestausstattung (§ 4 Abs. 1)](https://srl.lu.ch/api/annex_document_dictionaries/1695)
+- [Anhang 2: Topografischer Lastenausgleich (§ 5)](https://srl.lu.ch/api/annex_document_dictionaries/1696)
+- [Anhang 3: Bildungslastenausgleich (§ 6)](https://srl.lu.ch/api/annex_document_dictionaries/1697)
+- [Anhang 4: Lasten aus der Bevölkerungszusammensetzung (§ 7)](https://srl.lu.ch/api/annex_document_dictionaries/1698)
+- [Anhang 5: Infrastrukturlastenausgleich (§ 8)](https://srl.lu.ch/api/annex_document_dictionaries/1699)
+- [Anhang 6: Berechnung der Nettovermögenserträge (§ 3 Abs. 1)](https://srl.lu.ch/api/annex_document_dictionaries/1700)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -300,3 +300,14 @@ G 2002 558
 | 24.11.2015 | 01.01.2016 | § 11 Abs. 1, a. | eingefügt | G 2015 341 |
 | 24.11.2015 | 01.01.2016 | § 11 Abs. 1, b. | eingefügt | G 2015 341 |
 | 24.11.2015 | 01.01.2016 | § 11 Abs. 2 | geändert | G 2015 341 |
+| 06.11.2018 | 01.12.2018 | § 8 Abs. 2, b. | geändert | G 2018-068 |
+| 06.11.2018 | 01.12.2018 | § 18 Abs. 1 | geändert | G 2018-068 |
+| 06.11.2018 | 01.12.2018 | § 18 Abs. 2 | geändert | G 2018-068 |
+| 06.11.2018 | 01.12.2018 | § 18 Abs. 3 | aufgehoben | G 2018-068 |
+| 06.11.2018 | 01.12.2018 | § 18 Abs. 4 | aufgehoben | G 2018-068 |
+| 06.11.2018 | 01.12.2018 | § 18 Abs. 5 | aufgehoben | G 2018-068 |
+| 06.11.2018 | 01.12.2018 | § 18 Abs. 6 | aufgehoben | G 2018-068 |
+| 06.11.2018 | 01.12.2018 | Anhang 2 | Inhalt geändert | G 2018-068 |
+| 06.11.2018 | 01.12.2018 | Anhang 3 | Inhalt geändert | G 2018-068 |
+| 06.11.2018 | 01.12.2018 | Anhang 4 | Inhalt geändert | G 2018-068 |
+| 06.11.2018 | 01.12.2018 | Anhang 5 | Inhalt geändert | G 2018-068 |
