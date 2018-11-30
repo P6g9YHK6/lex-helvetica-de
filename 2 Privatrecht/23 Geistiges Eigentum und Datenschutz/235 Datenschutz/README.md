@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [235.22](235.22%20Verordnung%20%C3%BCber%20das%20Informationssystem%20E-VERA%20%28Verordnung%20E-VERA%2C%20VEVERA%29.md) | Verordnung vom 17. August 2016 über das Informationssystem E-VERA (Verordnung E-VERA, VEVERA) | VEVERA | 2016-09-01 | 2016-09-01 ([AS 2016 2933](https://fedlex.data.admin.ch/eli/oc/2016/487)) |
 | [235.23](235.23%20Verordnung%20%C3%BCber%20das%20Informationssystem%20EDA-CV%20%28Verordnung%20EDA-CV%29%20%282017%29.md) | Verordnung vom 26. April 2017 über das Informationssystem EDA-CV (Verordnung EDA-CV) |  | 2017-06-01 | 2017-06-01 ([AS 2017 2809](https://fedlex.data.admin.ch/eli/oc/2017/289)) |
 | [235.24](235.24%20Verordnung%20%C3%BCber%20das%20Informationssystem%20EDAssist%2B.md) | Verordnung vom 9. Dezember 2011 über das Informationssystem EDAssist+ |  | 2012-02-01 | 2016-09-01 ([AS 2016 2933](https://fedlex.data.admin.ch/eli/oc/2016/487)) |
+| [235.25](235.25%20Verordnung%20%C3%BCber%20das%20Datenbearbeitungssystem%20%C2%ABe-vent%C2%BB%20der%20Kommunikation%20EDA%20%28Verordnung%20%C2%ABe-vent%C2%BB%29.md) | Verordnung vom 17. Oktober 2018 über das Datenbearbeitungssystem «e-vent» der Kommunikation EDA (Verordnung «e-vent») |  | 2018-12-01 | 2018-12-01 ([AS 2018 4021](https://fedlex.data.admin.ch/eli/oc/2018/650)) |
