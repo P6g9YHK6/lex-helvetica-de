@@ -3,7 +3,7 @@ canton: "LU"
 nr: "803"
 title: "Verordnung über den schulärztlichen Dienst und die Schulzahnpflege an den kantonalen Schulen und an den Privatschulen"
 link: "https://srl.lu.ch/app/de/texts_of_law/803"
-version_date: "2015-01-01"
+version_date: "2018-12-01"
 type: "Verordnung"
 adopted: "2008-06-10"
 in_force_since: "2008-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über den schulärztlichen Dienst und die Schulzahnpflege an den kantonalen Schulen und an den Privatschulen
 
-vom 10.06.2008 (Stand 01.01.2015)
+vom 10.06.2008 (Stand 01.12.2018)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -204,13 +204,13 @@ beschliesst:
 
 ### § 22 Entschädigung <a id="art-22"></a>
 
-<sup>1</sup> Die Entschädigung der Schulzahnärztinnen und -zahnärzte beträgt für den Untersuch nach den §§ 11 Absatz 2a und 21 Fr. 26.50 pro Lernenden und Lernende. Damit sind auch die Leistungen nach § 11 Absatz 2b und 2d abgegolten.
+<sup>1</sup> Die Entschädigung der Schulzahnärztinnen und -zahnärzte beträgt für den Untersuch nach den §§ 11 Absatz 2a und 21 Fr. 33.10 pro Lernenden und Lernende. Damit sind auch die Leistungen nach § 11 Absatz 2b und 2d abgegolten.
 
 <sup>2</sup> Die Entschädigung für bestellte Leistungen nach § 11 Absatz 2c beträgt 220 Franken pro Stunde.
 
-<sup>3</sup> Für die Behandlung durch den Schulzahnarzt oder die Schulzahnärztin gilt der Tarif der Schweizerischen Zahnärzte-Gesellschaft (SSO). Der Taxpunktwert beträgt Fr. 3.25.
+<sup>3</sup> Für die Behandlung durch den Schulzahnarzt oder die Schulzahnärztin gilt der Tarif der Schweizerischen Zahnärzte-Gesellschaft (SSO). Der Taxpunktwert beträgt Fr. 1.00.
 
-<sup>4</sup> Die Schulzahnpflegeinstruktorinnen und -instruktoren werden pro Lektion pauschal mit 45 Franken entschädigt (inkl. Vorbereitung der Lektion, Wegentschädigung und ähnliche Spesen).
+<sup>4</sup> Die Schulzahnpflegeinstruktorinnen und -instruktoren werden pro Lektion pauschal mit Fr. 68.10 Franken entschädigt (inkl. Vorbereitung der Lektion, Wegentschädigung und ähnliche Spesen).
 
 <sup>5</sup> Die Abrechnung für die erbrachten Leistungen gemäss den §§ 11 Absatz 2a, 12 Absatz 2 und 21 ist der zuständigen Schule einzureichen. Diese stellen die Leistungen der jeweiligen Wohnsitzgemeinde der Lernenden in Rechnung. Die Kosten für die Behandlung sind den Erziehungsberechtigten direkt in Rechnung zu stellen.
 
