@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [412.015](412.015%20Weisung%20des%20Erziehungsdepartements%20betreffend%20die%20Anstellung%20des%20Assistenzpersonals%20am%20Gymnasium%E2%80%A6.md) | Weisung des Erziehungsdepartements betreffend die Anstellung des Assistenzpersonals am Gymnasium Appenzell |  | 1999-08-01 | 1999-08-01 |
 | [412.016](412.016%20Weisung%20des%20Erziehungsdepartements%20%C3%BCber%20die%20Kostentragung%20f%C3%BCr%20Leistungen%20am%20Gymnasium%20Appenzell.md) | Weisung des Erziehungsdepartements über die Kostentragung für Leistungen am Gymnasium Appenzell |  | 2011-01-01 | 2018-08-01 |
 | [412.901](412.901%20Vereinbarung%20%C3%BCber%20die%20Leistung%20von%20Schulbeitr%C3%A4gen%20f%C3%BCr%20Auszubildende%E2%80%A6%20%28Regionales%20Schulabkommen%29.md) | Vereinbarung über die Leistung von Schulbeiträgen für Auszubildende an Schulen der Sekundarstufe II | Regionales Schulabkommen | 2001-08-01 | 2001-08-01 |
+| [412.910](412.910%20Interkantonale%20Vereinbarung%20f%C3%BCr%20Schulen%20mit%20spezifisch-strukturierten%20Angeboten%20f%C3%BCr%20Hochbegabte.md) | Interkantonale Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte |  | 2018-12-03 | 2018-12-03 |
