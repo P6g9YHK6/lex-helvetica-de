@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -12,7 +12,6 @@
 | [211.010](211.010%20Grossratsbeschluss%20%C3%BCber%20die%20Beschr%C3%A4nkung%20der%20Taxen%20f%C3%BCr%20den%20Einkauf%20in%20Korporationen.md) | Grossratsbeschluss über die Beschränkung der Taxen für den Einkauf in Korporationen |  | 2003-06-23 | 2014-12-01 |
 | [211.110](211.110%20Zivilstandsverordnung.md) | Zivilstandsverordnung | ZiV | 2004-07-01 | 2017-07-01 |
 | [211.210](211.210%20Adoptions-%20und%20Pflegekinderverordnung%20%28APV%29.md) | Adoptions- und Pflegekinderverordnung | APV | 2003-06-23 | 2014-12-01 |
-| [211.310](211.310%20Verordnung%20%C3%BCber%20die%20F%C3%BChrung%20der%20Waisen-%20und%20Erbschaftslade.md) | Verordnung über die Führung der Waisen- und Erbschaftslade |  | 2003-06-23 | 2014-12-01 |
 | [211.400](211.400%20Gesetz%20%C3%BCber%20die%20Verpf%C3%A4ndung%20der%20Liegenschaften%20%28Zeddelgesetz%3B%20ZeG%29.md) | Gesetz über die Verpfändung der Liegenschaften | Zeddelgesetz; ZeG | 2003-04-27 | 2015-04-26 |
 | [211.410](211.410%20Grossratsbeschluss%20betreffend%20Erl%C3%A4uterung%20des%20Zeddelgesetzes.md) | Grossratsbeschluss betreffend Erläuterung des Zeddelgesetzes |  | 2002-11-18 | 2014-12-01 |
 | [211.430](211.430%20Verordnung%20%C3%BCber%20die%20Viehverpf%C3%A4ndung%20%28VVP%29.md) | Verordnung über die Viehverpfändung | VVP | 2003-06-23 | 2014-12-01 |
