@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 101](https://img.shields.io/badge/Erlasse-101-A3261F)
+![Erlasse: 103](https://img.shields.io/badge/Erlasse-103-A3261F)
 
 ## Erlasse
 
@@ -55,6 +55,7 @@
 | [731.150.160](731.150.160%20Bebauungsplan%20160%20-%20Basel%20Areal%20Bahnhof%20S%C3%BCd-Gundeldingen%E2%80%A6%20%28BP%20160%29.md) | Bebauungsplan 160: Basel Areal Bahnhof Süd / Gundeldingen zwischen Margarethenstrasse / Güterstrasse / Solothurnerstrasse / Bahnareal [1] | BP 160 | 2001-03-04 | 2001-03-04 |
 | [731.150.162](731.150.162%20Bebauungsplan%20-%20162%20-%20Areal%20des%20Diakonats%20Bethesda%20an%20der%20Ecke%20Gellertstrasse-Hardrain%20%28BP%20162%29.md) | Bebauungsplan: 162: Areal des Diakonats Bethesda an der Ecke Gellertstrasse / Hardrain | BP 162 | 2002-01-20 | 2002-01-20 |
 | [731.150.164](731.150.164%20Bebauungsplan%20164%20-%20Basel%20Areal%20Dornacherstrasse%20324%20%28Feldschl%C3%B6sschen-Areal%2C%20neu%20%E2%80%A6%20%28BP%20164%29.md) | Bebauungsplan 164: Basel Areal Dornacherstrasse 324 (Feldschlösschen-Areal, neu: «Falkensteinerpark») / Falkensteinerstrasse / Dornacherstrasse / Gilgenbergerstrasse / Arlesheimerstrasse | BP 164 | 2002-07-28 | 2002-07-28 |
+| [731.150.165](731.150.165%20Bebauungsplan%20165%20-%20Basel%20Bahnhof%20St.%20Johann-Voltastrasse%20%28BP%20165%29.md) | Bebauungsplan 165: Basel Bahnhof St. Johann / Voltastrasse | BP 165 | 2018-12-03 | 2018-12-03 ([BS 2018-059](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/607/pdf_file)) |
 | [731.150.167](731.150.167%20Bebauungsplan%20167%20-%20Basel%20Liegenschaft%20Dufourstrasse%2036%20%28Ecke%20Dufourstrasse-Brunng%C3%A4sslein%2C%20BP%20167%29.md) | Bebauungsplan 167: Basel Liegenschaft Dufourstrasse 36 (Ecke Dufourstrasse / Brunngässlein) | BP 167 | 2004-09-09 | 2004-09-09 |
 | [731.150.168](731.150.168%20Bebauungsplan%20168%20-%20Basel%20Areal%20%C2%ABGrosspeter%C2%BB-Grosspeterstrasse-M%C3%BCnchensteinerstrasse-St.%E2%80%A6%20%28BP%20168%29.md) | Bebauungsplan 168: Basel Areal «Grosspeter» / Grosspeterstrasse / Münchensteinerstrasse / St. Alban-Ring | BP 168 | 2004-12-05 | 2004-12-05 |
 | [731.150.169](731.150.169%20Bebauungsplan%20169%20-%20Basel%20St.%20Jakobs-Turm%20und%20Stadion-Garage-Birsstrasse-St.%E2%80%A6%20%28BP%20169%29.md) | Bebauungsplan 169: Basel St. Jakobs-Turm und Stadion-Garage / Birsstrasse / St. Jakobs-Strasse / Stadion | BP 169 | 2005-01-23 | 2005-01-23 |
@@ -109,3 +110,4 @@
 | [731.150.214.A](731.150.214.A%20Bebauungsplan%20214.A%20-%20Basel%20Nauenstrasse-Gartenstrasse-Heumattstrasse%20%28Areal%20BIZ%2C%20BP%20214.A%29.md) | Bebauungsplan 214.A: Basel Nauenstrasse / Gartenstrasse / Heumattstrasse (Areal BIZ) | BP 214.A | 2015-04-26 | 2015-04-26 |
 | [731.150.221.A](731.150.221.A%20Bebauungsplan%20221.A%20-%20Basel%20Areal%20Felix%E2%80%A6%20%28BP%20221.A%29.md) | Bebauungsplan 221.A: Basel Areal Felix Platter / Luzernerring / Burgfelderstrasse / Ensisheimerstrasse / Hegenheimerstrasse | BP 221.A | 2016-12-08 | 2016-12-08 |
 | [731.150.221.B](731.150.221.B%20Bebauungsplan%20221.B%20-%20Basel%20Bereich%E2%80%A6%20%28BP%20221.B%29.md) | Bebauungsplan 221.B: Basel Bereich Luzernerring / Burgfelderstrasse / Ensisheimerstrasse / Hegenheimerstrasse (Areal Westfeld, ehemaliges Areal Felix Platter) | BP 221.B | 2018-11-29 | 2018-11-29 |
+| [731.150.226.A](731.150.226.A%20Bebauungsplan%20226.A%20-%20Basel%20Bereich%20Lysb%C3%BCchelstrasse%2C%20Els%C3%A4sserstrasse%20%28Areal%20VoltaNord%29%20%5B1%5D%20%28BP%20226.A%29.md) | Bebauungsplan 226.A: Basel Bereich Lysbüchelstrasse, Elsässerstrasse (Areal VoltaNord) [1] | BP 226.A | 2018-12-03 | 2018-12-03 ([BS 2018-059](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/607/pdf_file)) |
