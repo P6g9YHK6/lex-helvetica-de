@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -17,7 +17,6 @@
 | [946.231.123.6](946.231.123.6%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20Zentralafrikanischen%20Republik.md) | Verordnung vom 14. März 2014 über Massnahmen gegenüber der Zentralafrikanischen Republik |  | 2014-03-15 | 2016-03-04 ([AS 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
 | [946.231.127.6](946.231.127.6%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20Demokratischen%20Volksrepublik%20Korea.md) | Verordnung vom 18. Mai 2016 über Massnahmen gegenüber der Demokratischen Volksrepublik Korea |  | 2016-05-18 | 2018-05-23 ([AS 2018 2137](https://fedlex.data.admin.ch/eli/oc/2018/302)) |
 | [946.231.128.9](946.231.128.9%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%20gewisse%20Personen%20aus%20C%C3%B4te%20d%27Ivoire.md) | Verordnung vom 19. Januar 2011 über Massnahmen gegen gewisse Personen aus Côte d'Ivoire |  | 2011-01-19 | 2013-01-22 ([AS 2013 331](https://fedlex.data.admin.ch/eli/oc/2013/56)) |
-| [946.231.132.9](946.231.132.9%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Eritrea.md) | Verordnung vom 3. Februar 2010 über Massnahmen gegenüber Eritrea |  | 2010-02-04 | 2016-03-04 ([AS 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
 | [946.231.138.1](946.231.138.1%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Guinea.md) | Verordnung vom 24. Februar 2010 über Massnahmen gegenüber Guinea |  | 2010-02-25 | 2018-11-08 ([AS 2018 3907](https://fedlex.data.admin.ch/eli/oc/2018/623)) |
 | [946.231.138.3](946.231.138.3%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Guinea-Bissau.md) | Verordnung vom 1. Juni 2012 über Massnahmen gegenüber Guinea-Bissau |  | 2012-06-02 | 2016-03-04 ([AS 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
 | [946.231.143.6](946.231.143.6%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20Islamischen%20Republik%20Iran%20%282015%29.md) | Verordnung vom 11. November 2015 über Massnahmen gegenüber der Islamischen Republik Iran |  | 2016-01-17 | 2018-06-20 ([AS 2018 2421](https://fedlex.data.admin.ch/eli/oc/2018/349)) |
