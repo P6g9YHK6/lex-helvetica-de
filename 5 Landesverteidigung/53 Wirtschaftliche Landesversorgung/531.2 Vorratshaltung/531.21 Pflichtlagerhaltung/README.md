@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
@@ -15,3 +15,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [531.211.31](531.211.31%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Pflichtlagerfreigabe%20von%20Antibiotika%20%282017%29.md) | Verordnung des WBF vom 1. März 2017 über die Pflichtlagerfreigabe von Antibiotika |  | 2017-03-20 | 2017-03-20 ([AS 2017 711](https://fedlex.data.admin.ch/eli/oc/2017/135)) |
+| [531.211.32](531.211.32%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Pflichtlagerfreigabe%20von%20D%C3%BCnger%20%282018%29.md) | Verordnung des WBF vom 26. November 2018 über die Pflichtlagerfreigabe von Dünger |  | 2018-12-10 | 2018-12-10 ([AS 2018 4325](https://fedlex.data.admin.ch/eli/oc/2018/697)) |
