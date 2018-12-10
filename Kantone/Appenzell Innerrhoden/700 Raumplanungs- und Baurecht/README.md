@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 39](https://img.shields.io/badge/Erlasse-39-A3261F)
+![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
 
 ## Bereiche
 
@@ -35,5 +35,3 @@
 | [700.016](700.016%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Marktwert-%20und%20Bodenmehrwertsch%C3%A4tzung.md) | Standeskommissionsbeschluss über die Marktwert- und Bodenmehrwertschätzung |  | 2018-11-01 | 2018-11-01 |
 | [700.910](700.910%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%20%5B1%5D%20%28IVHB%29.md) | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe [1] | IVHB | 2016-01-01 | 2016-01-01 |
 | [700.911](700.911%20Grossratsbeschluss%20f%C3%BCr%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%E2%80%A6%20%28IVHB%29.md) | Grossratsbeschluss für den Beitritt zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe | IVHB | 2016-01-01 | 2016-01-01 |
-| [700.910_A1](700.910_A1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%2C%20Anhang%201%20-%20Begriffe%E2%80%A6%20%28IVHB%29.md) | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe, Anhang 1: Begriffe und Messweisen | IVHB | 2016-01-01 | 2016-01-01 |
-| [700.910_A2](700.910_A2%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%2C%20Anhang%201%20-%20Skizzen%20%28IVHB%29.md) | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe, Anhang 1: Skizzen | IVHB | 2016-01-01 | 2016-01-01 |
