@@ -3,7 +3,7 @@ canton: "LU"
 nr: "26a"
 title: "Informatikverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/26a"
-version_date: "2016-07-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "2016-06-17"
 in_force_since: "2008-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Informatikverordnung
 
-vom 17.06.2016 (Stand 01.07.2016)
+vom 17.06.2016 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -29,16 +29,15 @@ beschliesst:
 
 ### § 1 Zweck <a id="art-1"></a>
 
-<sup>1</sup> Diese Verordnung regelt die Informatikorganisation. Vorbehalten bleiben einschlägige Bestimmungen des Datenschutzes sowie die Verordnung über die Benutzung von Informatikmitteln am Arbeitsplatz vom 10. Dezember 2002[^art_1-1] und die Verordnung über die Informatiksicherheit vom 2. Februar 2010[^art_1-2].
+<sup>1</sup> Diese Verordnung regelt die Informatikorganisation. Vorbehalten bleiben einschlägige Bestimmungen des Datenschutzes sowie die Verordnung über die Informatiksicherheit und über die Nutzung von Informatikmitteln vom 22. November 2016[^art_1-1].
 
-[^art_1-1]: SRL Nr. [26c](https://srl.lu.ch/data/26c/de)
-[^art_1-2]: SRL Nr. [26b](https://srl.lu.ch/data/26b/de)
+[^art_1-1]: SRL Nr. [26b](https://srl.lu.ch/data/26b/de)
 
 ### § 2 Geltungsbereich <a id="art-2"></a>
 
 <sup>1</sup> Diese Verordnung gilt für die kantonale Verwaltung, einschliesslich der kantonalen Schulen, und für die Gerichte.
 
-<sup>2</sup> Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung Luzern, die Luzerner Pensionskasse, die Lustat Statistik Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler (Luzerner Kantonsspital, Luzerner Psychiatrie), die Pädagogische Hochschule Luzern und die Universität.
+<sup>2</sup> Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung Luzern, die Luzerner Pensionskasse, die Lustat Statistik Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler (Luzerner Kantonsspital, Luzerner Psychiatrie), die Pädagogische Hochschule Luzern, die Universität und die Hochschule Luzern.
 
 <sup>3</sup> Sie gilt jedoch auch für die in Absatz 2 genannten sowie für weitere Stellen und Körperschaften, soweit diese Informatikmittel des Kantons Luzern benutzen.
 
@@ -320,3 +319,5 @@ G 2016 101
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 17.06.2016 | 01.07.2016 | Erlass | Erstfassung | G 2016 101 |
+| 20.11.2018 | 01.01.2019 | § 1 Abs. 1 | geändert | G 2018-071 |
+| 20.11.2018 | 01.01.2019 | § 2 Abs. 2 | geändert | G 2018-071 |
