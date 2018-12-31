@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 243](https://img.shields.io/badge/Erlasse-243-A3261F)
+![Erlasse: 242](https://img.shields.io/badge/Erlasse-242-A3261F)
 
 ## Erlasse
 
@@ -113,7 +113,6 @@
 | [412.101.221.04](412.101.221.04%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Anlagenf%C3%BChrerin-Anlagenf%C3%BChrer%E2%80%A6%20%28EFZ%29%20%282016%29.md) | Verordnung des SBFI vom 8. Dezember 2016 über die berufliche Grundbildung Anlagenführerin/Anlagenführer mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2017-02-01 | 2018-01-01 ([AS 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.221.05](412.101.221.05%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Vergolderin-Einrahmerin-Vergolder-Einrahmer%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 21. April 2009 über die berufliche Grundbildung Vergolderin-Einrahmerin/Vergolder-Einrahmer mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2010-01-01 | 2018-02-01 ([AS 2018 51](https://fedlex.data.admin.ch/eli/oc/2018/21)) |
 | [412.101.221.06](412.101.221.06%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20K%C3%B6chin-Koch%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29%20%282009%29.md) | Verordnung des SBFI vom 5. Mai 2009 über die berufliche Grundbildung Köchin/Koch mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2010-01-01 | 2018-01-01 ([AS 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
-| [412.101.221.07](412.101.221.07%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Medizinische%20Praxisassistentin-Medizinischer%E2%80%A6%20%28EFZ%29%20%282009%29.md) | Verordnung des SBFI vom 8. Juli 2009 über die berufliche Grundbildung Medizinische Praxisassistentin/Medizinischer Praxisassistent mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2010-01-01 | 2018-01-01 ([AS 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.221.08](412.101.221.08%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Goldschmiedin-Goldschmied%E2%80%A6%20%28EFZ%29%20%282009%29.md) | Verordnung des SBFI vom 8. Juli 2009 über die berufliche Grundbildung Goldschmiedin/Goldschmied mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2010-01-01 | 2018-01-01 ([AS 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.221.09](412.101.221.09%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Tierpflegerin-Tierpfleger%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 8. Juli 2009 über die berufliche Grundbildung Tierpflegerin/Tierpfleger mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2010-01-01 | 2018-01-01 ([AS 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.221.10](412.101.221.10%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Grafikerin-Grafiker%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29%20%282009%29.md) | Verordnung des SBFI vom 10. August 2009 über die berufliche Grundbildung Grafikerin/Grafiker mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2010-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
