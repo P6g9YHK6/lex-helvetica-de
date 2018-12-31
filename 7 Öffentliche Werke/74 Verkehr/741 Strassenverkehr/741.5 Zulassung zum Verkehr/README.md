@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [741.56](741.56%20Verordnung%20%C3%BCber%20das%20automatisierte%20Fahrzeug-%20und%20Fahrzeughalterregister%20%28MOFIS-Register-Verordnung%29.md) | Verordnung vom 3. September 2003 über das automatisierte Fahrzeug- und Fahrzeughalterregister (MOFIS-Register-Verordnung) |  | 2003-10-01 | 2010-06-01 ([AS 2010 1657](https://fedlex.data.admin.ch/eli/oc/2010/249)) |
 | [741.57](741.57%20Verordnung%20%C3%BCber%20das%20Informationssystem%20Strassenverkehrsunf%C3%A4lle%20%28ISUV%29.md) | Verordnung vom 30. November 2018 über das Informationssystem Strassenverkehrsunfälle (ISUV) | ISUV | 2019-01-01 | 2019-01-01 ([AS 2018 4987](https://fedlex.data.admin.ch/eli/oc/2018/782)) |
 | [741.57](741.57%20Verordnung%20%C3%BCber%20das%20Strassenverkehrsunfall-Register%20%28SURV%29%20%282010%29.md) | Verordnung vom 14. April 2010 über das Strassenverkehrsunfall-Register (SURV) | SURV | 2010-06-01 | - |
+| [741.58](741.58%20Verordnung%20%C3%BCber%20das%20Informationssystem%20Verkehrszulassung%20%28IVZV%29.md) | Verordnung vom 30. November 2018 über das Informationssystem Verkehrszulassung (IVZV) | IVZV | 2019-01-01 | 2019-01-01 ([AS 2018 4997](https://fedlex.data.admin.ch/eli/oc/2018/783)) |
