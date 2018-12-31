@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -19,4 +19,5 @@
 | [812.213.6](812.213.6%20Verordnung%20betreffend%20die%20Liste%20der%20verschreibungspflichtigen%20Medizinprodukte%20%28VLvM%29.md) | Verordnung vom 22. Juni 2006 betreffend die Liste der verschreibungspflichtigen Medizinprodukte (VLvM) | VLvM | 2006-10-01 | 2006-10-01 ([AS 2006 3679](https://fedlex.data.admin.ch/eli/oc/2006/560)) |
 | [812.214.11](812.214.11%20Verordnung%20des%20Schweizerischen%20Heilmittelinstituts%20%C3%BCber%20den%20Erlass%20der%20Pharmakop%C3%B6e%E2%80%A6.md) | Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern |  | 2002-01-01 | 2019-01-01 ([AS 2018 3233](https://fedlex.data.admin.ch/eli/oc/2018/519)) |
 | [812.214.5](812.214.5%20Verordnung%20des%20Schweizerischen%20Heilmittelinstituts%20%C3%BCber%20seine%20Geb%C3%BChren%20%28GebV-Swissmedic%29.md) | Verordnung vom 14. September 2018 des Schweizerischen Heilmittelinstituts über seine Gebühren (GebV-Swissmedic) |  | 2019-01-01 | 2019-01-01 ([AS 2018 3719](https://fedlex.data.admin.ch/eli/oc/2018/593)) |
+| [812.214.6](812.214.6%20Verordnung%20%C3%BCber%20die%20Aufsichtsabgabe%20an%20das%20Schweizerische%E2%80%A6%20%28Heilmittel-Aufsichtsabgabeverordnung%29.md) | Verordnung vom 21. September 2018 über die Aufsichtsabgabe an das Schweizerische Heilmittelinstitut (Heilmittel-Aufsichtsabgabeverordnung) |  | 2019-01-01 | 2019-01-01 ([AS 2018 3729](https://fedlex.data.admin.ch/eli/oc/2018/594)) |
 | [812.216.2](812.216.2%20Verordnung%20des%20Schweizerischen%20Heilmittelinstituts%20%C3%BCber%20die%20vereinfachte%E2%80%A6%20%28Allergenverordnung%2C%20AllergV%29.md) | Verordnung vom 11. Dezember 2009 des Schweizerischen Heilmittelinstituts über die vereinfachte Zulassung von Allergenpräparaten (Allergenverordnung, AllergV) | AllergV | 2010-03-01 | 2019-01-01 ([AS 2018 3657](https://fedlex.data.admin.ch/eli/oc/2018/590)) |
