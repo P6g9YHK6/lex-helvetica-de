@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [741.62](741.62%20Dekret%20%C3%BCber%20die%20Anwendung%20von%20Artikel%2066%20des%20Strassengesetzes%20%28Beitr%C3%A4ge%29.md) | Dekret über die Anwendung von Artikel 66 des Strassengesetzes vom 15. Dezember 1967 (Beiträge) |  | 1988-10-04 | 1988-10-04 ([FR BL/AGS 1988 f 301 / d 306](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10487/pdf_file)) |
 | [741.8](741.8%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Nationalstrassen%20%28AGNSG%29.md) | Ausführungsgesetz zum Bundesgesetz vom 8. März 1960 über die Nationalstrassen | AGNSG | 2004-02-01 | 2007-03-01 |
 | [741.83](741.83%20Beschluss%20%C3%BCber%20den%20Unterhalt%2C%20die%20Instandsetzung%20und%20die%20Erneuerung%20von%20%C3%9Cber-%20und%20Unterf%C3%BChrungen%E2%80%A6.md) | Beschluss über den Unterhalt, die Instandsetzung und die Erneuerung von Über- und Unterführungen von Nationalstrassen |  | 2003-01-01 | 2003-01-01 |
+| [741.9](741.9%20Vereinbarung%20%C3%BCber%20den%20interkantonalen%20Unterhaltsdienst%E2%80%A6%20%28SIERA-Vereinbarung%29.md) | Vereinbarung über den interkantonalen Unterhaltsdienst für das Nationalstrassennetz | SIERA-Vereinbarung | 2019-01-01 | 2019-01-01 ([FR 2018_102](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5299/pdf_file)) |
