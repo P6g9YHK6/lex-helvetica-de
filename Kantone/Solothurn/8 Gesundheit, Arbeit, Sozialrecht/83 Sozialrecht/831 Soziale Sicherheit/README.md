@@ -10,4 +10,4 @@
 |---|---|---|---|---|
 | [831.1](831.1%20Sozialgesetz%20%28SG%29.md) | Sozialgesetz | SG | 2008-01-01 | 2019-01-01 ([SO GS 2018, 11](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1229/pdf_file)) |
 | [831.2](831.2%20Sozialverordnung%20%28SV%29.md) | Sozialverordnung | SV | 2008-01-01 | 2019-01-01 ([SO GS 2018, 27](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1246/pdf_file)) |
-| [831.3](831.3%20Reglement%20%C3%BCber%20die%20Verg%C3%BCtung%20von%20Krankheits-%20und%20Behinderungskosten%20bei%20den%20Erg%C3%A4nzungsleistungen%20%28RKEL%29.md) | Reglement über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen | RKEL | 2011-01-01 | 2011-01-01 |
+| [831.3](831.3%20Reglement%20%C3%BCber%20die%20Verg%C3%BCtung%20von%20Krankheits-%20und%20Behinderungskosten%20bei%20den%20Erg%C3%A4nzungsleistungen%20%28RKEL%29.md) | Reglement über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen | RKEL | 2011-01-01 | 2019-01-01 ([SO GS 2019, 2](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1249/pdf_file)) |
