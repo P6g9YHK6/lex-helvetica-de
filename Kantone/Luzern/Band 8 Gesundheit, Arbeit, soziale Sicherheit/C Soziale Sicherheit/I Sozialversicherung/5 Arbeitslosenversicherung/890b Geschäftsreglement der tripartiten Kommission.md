@@ -3,7 +3,7 @@ canton: "LU"
 nr: "890b"
 title: "Geschäftsreglement der tripartiten Kommission"
 link: "https://srl.lu.ch/app/de/texts_of_law/890b"
-version_date: "2008-01-01"
+version_date: "2019-01-01"
 type: "Reglement"
 adopted: "2002-11-05"
 in_force_since: "2002-12-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Geschäftsreglement der tripartiten Kommission
 
-vom 05.11.2002 (Stand 01.01.2008)
+vom 05.11.2002 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -26,9 +26,7 @@ beschliesst:
 
 ## § 1 Vorschlagsrecht <a id="art-1"></a>
 
-<sup>1</sup> Die Vertreterinnen und Vertreter der Arbeitsmarktbehörde und der Arbeitslosenkasse des Kantons Luzern werden auf Vorschlag der Dienststelle Wirtschaft und Arbeit[^art_1-1], die übrigen Mitglieder auf Vorschlag der Arbeitgeber- und der Arbeitnehmerorganisationen gewählt.
-
-[^art_1-1]: Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde in den §§ 1, 4, 6, 10 und 14 die Bezeichnung «kantonales Arbeitsamt» durch «Dienststelle Wirtschaft und Arbeit» ersetzt.
+<sup>1</sup> Die Vertreterinnen und Vertreter der Arbeitsmarktbehörde und der Arbeitslosenkasse des Kantons Luzern werden auf Vorschlag des Geschäftsfeldes Wirtschaft und Arbeit des Sozialversicherungszentrums, die übrigen Mitglieder auf Vorschlag der Arbeitgeber- und der Arbeitnehmerorganisationen gewählt.
 
 ## § 2 Beratung der regionalen Arbeitsvermittlungszentren <a id="art-2"></a>
 
@@ -44,7 +42,7 @@ beschliesst:
 
 ## § 4 Information der tripartiten Kommission <a id="art-4"></a>
 
-<sup>1</sup> Die Dienststelle Wirtschaft und Arbeit sorgt dafür, dass die tripartite Kommission die für ihre Tätigkeit benötigten Informationen erhält. Die tripartite Kommission kann die Leiterinnen und Leiter der regionalen Arbeitsvermittlungszentren direkt anhören.
+<sup>1</sup> Das Geschäftsfeld Wirtschaft und Arbeit sorgt dafür, dass die tripartite Kommission die für ihre Tätigkeit benötigten Informationen erhält. Die tripartite Kommission kann die Leiterinnen und Leiter der regionalen Arbeitsvermittlungszentren direkt anhören.
 
 ## § 5 Zustimmung nach Artikel 16 Absatz 2i AVIG <a id="art-5"></a>
 
@@ -56,7 +54,7 @@ beschliesst:
 
 ## § 6 Prüfung von Programmen <a id="art-6"></a>
 
-<sup>1</sup> Die tripartite Kommission überprüft zuhanden der Dienststelle Wirtschaft und Arbeit die Gesuche um Beiträge an Programme für die vorübergehende Beschäftigung von Versicherten hinsichtlich ihrer Konkurrenzierung der privaten Wirtschaft.
+<sup>1</sup> Die tripartite Kommission überprüft zuhanden des Geschäftsfeldes Wirtschaft und Arbeit die Gesuche um Beiträge an Programme für die vorübergehende Beschäftigung von Versicherten hinsichtlich ihrer Konkurrenzierung der privaten Wirtschaft.
 
 ## § 7 Einberufung <a id="art-7"></a>
 
@@ -80,7 +78,7 @@ beschliesst:
 
 ## § 10 Sekretariat <a id="art-10"></a>
 
-<sup>1</sup> Die Dienststelle Wirtschaft und Arbeit besorgt das Sekretariat. Sie führt insbesondere das Sitzungsprotokoll und die Geschäftskontrolle, erledigt die Korrespondenz und das Rechnungswesen und archiviert die Akten.
+<sup>1</sup> Das Geschäftsfeld Wirtschaft und Arbeit besorgt das Sekretariat. Es führt insbesondere das Sitzungsprotokoll und die Geschäftskontrolle, erledigt die Korrespondenz und das Rechnungswesen und archiviert die Akten.
 
 ## § 11 Beizug von Sachverständigen <a id="art-11"></a>
 
@@ -102,7 +100,7 @@ beschliesst:
 
 <sup>1</sup> Die Vertreterinnen und Vertreter der Arbeitnehmer- und der Arbeitgeberschaft erhalten vom Kanton Sitzungsgelder und die Reiseentschädigungen nach den Ansätzen der Ausgleichsstelle der eidgenössischen Arbeitslosenversicherung.
 
-<sup>2</sup> Die Dienstelle Wirtschaft und Arbeit führt eine spezielle Rubrik, über die sie die Sitzungsgelder und die Reiseentschädigungen der Vertreterinnen und Vertreter der Arbeitgeber- und der Arbeitnehmerschaft budgetieren und mit dem Bund abrechnen kann.
+<sup>2</sup> Das Geschäftsfeld Wirtschaft und Arbeit führt eine spezielle Rubrik, über die es die Sitzungsgelder und die Reiseentschädigungen der Vertreterinnen und Vertreter der Arbeitgeber- und der Arbeitnehmerschaft budgetieren und mit dem Bund abrechnen kann.
 
 ## § 15 Aufhebung eines Erlasses <a id="art-15"></a>
 
@@ -121,3 +119,8 @@ G 2002 512
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 05.11.2002 | 01.12.2002 | Erlass | Erstfassung | G 2002 512 |
+| 20.11.2018 | 01.01.2019 | § 1 Abs. 1 | geändert | G 2018-092 |
+| 20.11.2018 | 01.01.2019 | § 4 Abs. 1 | geändert | G 2018-092 |
+| 20.11.2018 | 01.01.2019 | § 6 Abs. 1 | geändert | G 2018-092 |
+| 20.11.2018 | 01.01.2019 | § 10 Abs. 1 | geändert | G 2018-092 |
+| 20.11.2018 | 01.01.2019 | § 14 Abs. 2 | geändert | G 2018-092 |
