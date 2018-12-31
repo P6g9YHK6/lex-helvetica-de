@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [171.000](171.000%20Gesetz%20%C3%BCber%20das%20%C3%96ffentlichkeitsprinzip%20%28%C3%96ffentlichkeitsgesetz%29.md) | Gesetz über das Öffentlichkeitsprinzip | Öffentlichkeitsgesetz | 2016-11-01 | 2016-11-01 ([GR 2016-019](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3208/pdf_file)) |
 | [171.100](171.100%20Kantonales%20Datenschutzgesetz%20%28KDSG%29.md) | Kantonales Datenschutzgesetz | KDSG | 2002-05-01 | 2019-01-01 ([GR 2018-023](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3496/pdf_file)) |
+| [171.120](171.120%20Verordnung%20%C3%BCber%20die%20Bild%C3%BCberwachung%20des%20%C3%B6ffentlichen%20und%20%C3%B6ffentlich%E2%80%A6%20%28Bild%C3%BCberwachungsverordnung%2C%20VB%C3%9C%29.md) | Verordnung über die Bildüberwachung des öffentlichen und öffentlich zugänglichen Raums | Bildüberwachungsverordnung, VBÜ | 2019-01-01 | 2019-01-01 ([GR 2018-026](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3505/pdf_file)) |
 | [171.200](171.200%20Gesetz%20%C3%BCber%20die%20Einwohnerregister%20und%20weitere%20Personen%E2%80%A6%20%28Einwohnerregistergesetz%2C%20ERG%29.md) | Gesetz über die Einwohnerregister und weitere Personen- und Objektregister | Einwohnerregistergesetz, ERG | 2010-12-01 | 2018-01-01 ([GR 2017-034](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3358/pdf_file)) |
 | [171.210](171.210%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Einwohnerregister%20und%20weitere%E2%80%A6%20%28Einwohnerregisterverordnung%2C%20ERV%29.md) | Verordnung zum Gesetz über die Einwohnerregister und weitere Personen- und Objektregister | Einwohnerregisterverordnung, ERV | 2008-10-01 | 2015-03-01 ([GR 2015-013](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3016/pdf_file)) |
