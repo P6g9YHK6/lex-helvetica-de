@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 63](https://img.shields.io/badge/Erlasse-63-A3261F)
+![Erlasse: 64](https://img.shields.io/badge/Erlasse-64-A3261F)
 
 ## Erlasse
 
@@ -71,3 +71,4 @@
 | [545b](545b%20Promotionsordnung%20der%20Wirtschaftswissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Luzern.md) | Promotionsordnung der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern |  | 2016-10-01 | 2016-10-01 ([LU 2016-47](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2085/pdf_file)) |
 | [545c](545c%20Reglement%20%C3%BCber%20das%20Weiterbildungsangebot%20%28kumulatives%20Masterprogramm%29%20%C2%ABHumanitarian%20Leadership%C2%BB%E2%80%A6.md) | Reglement über das Weiterbildungsangebot (kumulatives Masterprogramm) «Humanitarian Leadership» der Universität Luzern und des Internationalen Komitees des Roten Kreuzes | Reglement «MAS in Humanitarian Leadership» | 2018-01-01 | 2018-01-01 ([LU 2017-121](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2234/pdf_file)) |
 | [545d](545d%20Reglement%20%C3%BCber%20das%20Weiterbildungsangebot%20%C2%ABMAS%20in%20Effective%20Leadership%C2%BB%2C%20%C2%ABCAS%20in%20Decision%20Making%E2%80%A6.md) | Reglement über das Weiterbildungsangebot «MAS in Effective Leadership», «CAS in Decision Making and Leadership», «CAS in Human Factors in Leadership» und «CAS in Information Management and Leadership» der Universität Luzern in Kooperation mit der Höheren Kaderausbildung der Armee |  | 2018-01-01 | 2018-01-01 ([LU 2017-122](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2235/pdf_file)) |
+| [546a](546a%20Reglement%20%C3%BCber%20das%20Weiterbildungsangebot%20CAS%20%C2%ABComprehensive%20Palliative%20Care%C2%BB%20der%20Universit%C3%A4t%20Luzern%E2%80%A6.md) | Reglement über das Weiterbildungsangebot CAS «Comprehensive Palliative Care» der Universität Luzern und des Luzerner Kantonsspitals |  | 2019-01-01 | 2019-01-01 ([LU 2018-107](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2342/pdf_file)) |
