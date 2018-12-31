@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [857](857%20Vollzugsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20in%20die%20Schweiz%20entsandten%20Arbeitnehmerinnen%E2%80%A6.md) | Vollzugsverordnung zur Bundesgesetzgebung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer |  | 2004-06-01 | 2019-01-01 ([LU 2018-083](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2318/pdf_file)) |
-| [857a](857a%20Gesch%C3%A4ftsreglement%20der%20tripartiten%20Arbeitsmarktkommission.md) | Geschäftsreglement der tripartiten Arbeitsmarktkommission |  | 2004-06-01 | 2004-06-01 ([LU 2004-67](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1169/pdf_file)) |
+| [857a](857a%20Gesch%C3%A4ftsreglement%20der%20tripartiten%20Arbeitsmarktkommission.md) | Geschäftsreglement der tripartiten Arbeitsmarktkommission |  | 2004-06-01 | 2019-01-01 ([LU 2018-084](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2319/pdf_file)) |
