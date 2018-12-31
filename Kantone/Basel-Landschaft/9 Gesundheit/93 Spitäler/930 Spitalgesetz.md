@@ -3,7 +3,7 @@ canton: "BL"
 nr: "930"
 title: "Spitalgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/930"
-version_date: "2018-01-01"
+version_date: "2019-01-01"
 type: "Gesetz"
 adopted: "2011-11-17"
 in_force_since: "2006-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Spitalgesetz
 
-Vom 17.11.2011 (Stand 01.01.2018)
+Vom 17.11.2011 (Stand 01.01.2019)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -29,87 +29,34 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Dieses Gesetz bezweckt:
 
-- a. die Gewährleistung einer bedarfsgerechten, zweckmässigen und wirtschaftlichen Spitalversorgung für die Kantonseinwohner und Kantonseinwohnerinnen;
+- a. …
 - b. den Betrieb der kantonalen Spitäler und der Kantonalen Psychiatrischen Dienste als öffentlich-rechtliche Anstalten mit eigener Rechtspersönlichkeit.
 
-<sup>2</sup> Die Spitalversorgung umfasst:
-
-- a. stationäre Leistungen;
-- b. gemeinwirtschaftliche und andere besondere Leistungen, die den Spitälern durch Gesetz, Verträge, Leistungsaufträge und Leistungsvereinbarungen übertragen werden.
+<sup>2</sup> …
 
 ### § 2 Massnahmen <a id="art-2"></a>
 
 <sup>1</sup> Der Kanton erfüllt seine Aufgabe durch:
 
-- a. die Durchführung einer Spitalplanung im Sinne des Bundesgesetzes vom 18.März 1994[^art_2-1] über die Krankenversicherung (KVG);
-- b. den Erlass einer nach Leistungsaufträgen in Kategorien gegliederten Spitalliste im Sinne des KVG und deren Ausführungsbestimmungen;
+- a. …
+- b. …
 - c. den Betrieb kantonaler Spitäler der Akutmedizin und der Psychiatrie sowie des Universitäts-Kinderspitals beider Basel;
-- d. den Abschluss von Verträgen mit privaten Spitälern und ausserkantonalen Spitälern;
-- e. die Förderung des Nachwuchses für die Berufe im Gesundheitswesen.
+- d. …
+- e. …
 
-<sup>2</sup> Der Regierungsrat bezeichnet eine Stelle, bei der sich Patientinnen und Patienten beschweren können, denen die Aufnahme in ein Listenspital oder Geburtshaus im Sinne von Art. 41a, Absätze 1 und 2 KVG verweigert wurde.
+<sup>2</sup> …
 
-[^art_2-1]: SR [832.10](https://db.clex.ch/link/Bund/832.10/de)
+## 2
 
-## 2 Spitalplanung und Spitalfinanzierung
+### § 3 … <a id="art-3"></a>
 
-### § 3 Spitalplanung <a id="art-3"></a>
+### § 4 … <a id="art-4"></a>
 
-<sup>1</sup> Die zuständige Direktion plant die bedarfsgerechte Spitalversorgung nach den Vorgaben des KVG.
+### § 5 … <a id="art-5"></a>
 
-<sup>2</sup> Der Bedarf wird ausgehend von der bisherigen Nachfrage auf der Grundlage medizinischer Leistungseinheiten insbesondere unter Berücksichtigung der prognostizierten medizinischen und demographischen Entwicklung ermittelt.
+### § 6 … <a id="art-6"></a>
 
-<sup>3</sup> Die Spitalplanung bezweckt insbesondere:
-
-- a. die Gewährleistung einer zweckmässigen, qualitativ hochstehenden und wirtschaftlichen Versorgung der Bevölkerung entsprechend dem gemäss Absatz 2 ermittelten Bedarf;
-- b. die Zusammenfassung von Leistungen zu zweckmässigen Angeboten und die Nutzung von Synergien;
-- c. die Gewährleistung einer zeitgerecht zugänglichen Notfallversorgung für die Patientinnen und Patienten aus dem gesamten Kantonsgebiet;
-- d. die Koordination mit den Nachbarkantonen.
-
-### § 4 Spitalliste <a id="art-4"></a>
-
-<sup>1</sup> Der Regierungsrat legt in der Spitalliste die aufgrund der Spitalplanung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung (OKP) zugelassenen Spitäler und Geburtshäuser sowie deren Leistungsauftrag fest.
-
-<sup>2</sup> Ein Spital kann auch für einzelne Leistungseinheiten seines stationären Angebotes auf die Spitalliste aufgenommen werden.
-
-<sup>3</sup> Der Regierungsrat überprüft die Spitalliste periodisch und passt sie bei Bedarf nach Anhörung der Betroffenen an.
-
-<sup>4</sup> Bei schweren oder wiederholten Verstössen gegen den Leistungsauftrag kann der Regierungsrat diesen ganz oder teilweise entziehen.
-
-<sup>5</sup> Der Regierungsrat bringt die Spitalliste im Sinne einer Orientierung dem Landrat zur Kenntnis.
-
-### § 5 Anforderungen an die Leistungserbringer <a id="art-5"></a>
-
-<sup>1</sup> Die Aufnahme eines Spitals oder eines Geburtshauses auf die Spitalliste kann von der Erfüllung von Auflagen betreffend Qualität und Wirtschaftlichkeit abhängig gemacht werden, insbesondere von:
-
-- a. der Einhaltung der Aufnahmepflicht im Sinne des KVG;
-- b. der Einhaltung von Qualitätsstandards sowie der Durchführung von Qualitätsmessungen;
-- c. der Beteiligung am Notfalldienst;
-- d. dem Nachweis eines Nachversorgungskonzeptes;
-- e. dem Nachweis der Aus- und Weiterbildung einer angemessenen Zahl von Angehörigen der Berufe im Gesundheitswesen.
-
-### § 6 Abgeltungssystem <a id="art-6"></a>
-
-<sup>1</sup> Der Regierungsrat legt den für alle Kantonseinwohner und -einwohnerinnen geltenden Anteil des Kantons an den Pauschalen gemäss KVG fest.
-
-<sup>2</sup> Die Volkswirtschafts- und Gesundheitsdirektion richtet den Anteil des Kantons an den Pauschalen gemäss Absatz 1 aus.
-
-<sup>3</sup> Sie regelt in Absprache mit den Versicherern die Kontrolle der in Rechnung gestellten Pauschalen.
-
-<sup>4</sup> Sie kann insbesondere jährliche Codierrevisionen durchführen.
-
-<sup>5</sup> Sie richtet den Spitälern und Geburtshäusern die Abgeltungen für die vom Kanton in Auftrag gegebenen gemeinwirtschaftlichen oder anderen besonderen Leistungen aus.
-
-### § 7 Leistungsvereinbarungen <a id="art-7"></a>
-
-<sup>1</sup> Die Volkswirtschafts- und Gesundheitsdirektion schliesst mit den auf der Spitalliste aufgeführten Spitälern und Geburtshäusern Leistungsvereinbarungen ab.
-
-<sup>2</sup> Darin werden insbesondere geregelt:
-
-- a. die im Auftrag des Kantons zu übernehmenden gemeinwirtschaftlichen und anderen besonderen Leistungen;
-- b. die Modalitäten der Rechnungsstellung und Abgeltung.
-
-<sup>3</sup> Kommt keine Einigung zustande, kann die Direktion den Inhalt der Leistungsvereinbarung verfügen.
+### § 7 … <a id="art-7"></a>
 
 ## 3 Kantonale Spitäler
 
@@ -381,7 +328,7 @@ Fundstelle: GS 37.0867
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2972)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4776)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -392,3 +339,17 @@ Fundstelle: GS 37.0867
 | 15.06.2017 | 01.01.2018 | § 19 Abs. 3 | geändert | GS 2017.077 |
 | 15.06.2017 | 01.01.2018 | § 20 Abs. 2, Bst. d. | geändert | GS 2017.077 |
 | 15.06.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.077 |
+| 13.09.2018 | 01.01.2019 | § 1 Abs. 1, Bst. a. | aufgehoben | GS 2018.076 |
+| 13.09.2018 | 01.01.2019 | § 1 Abs. 2 | aufgehoben | GS 2018.076 |
+| 13.09.2018 | 01.01.2019 | § 2 Abs. 1, Bst. a. | aufgehoben | GS 2018.076 |
+| 13.09.2018 | 01.01.2019 | § 2 Abs. 1, Bst. b. | aufgehoben | GS 2018.076 |
+| 13.09.2018 | 01.01.2019 | § 2 Abs. 1, Bst. d. | aufgehoben | GS 2018.076 |
+| 13.09.2018 | 01.01.2019 | § 2 Abs. 1, Bst. e. | aufgehoben | GS 2018.076 |
+| 13.09.2018 | 01.01.2019 | § 2 Abs. 2 | aufgehoben | GS 2018.076 |
+| 13.09.2018 | 01.01.2019 | Titel 2 | aufgehoben | GS 2018.076 |
+| 13.09.2018 | 01.01.2019 | § 3 | aufgehoben | GS 2018.076 |
+| 13.09.2018 | 01.01.2019 | § 4 | aufgehoben | GS 2018.076 |
+| 13.09.2018 | 01.01.2019 | § 5 | aufgehoben | GS 2018.076 |
+| 13.09.2018 | 01.01.2019 | § 6 | aufgehoben | GS 2018.076 |
+| 13.09.2018 | 01.01.2019 | § 7 | aufgehoben | GS 2018.076 |
+| 13.09.2018 | 01.01.2019 | Anhang 1 | Inhalt geändert | GS 2018.076 |
