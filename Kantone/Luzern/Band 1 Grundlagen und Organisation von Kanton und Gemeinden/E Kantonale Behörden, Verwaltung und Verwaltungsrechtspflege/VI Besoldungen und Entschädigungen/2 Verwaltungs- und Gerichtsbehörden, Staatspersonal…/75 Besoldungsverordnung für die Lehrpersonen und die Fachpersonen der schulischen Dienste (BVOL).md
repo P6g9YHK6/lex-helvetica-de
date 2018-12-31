@@ -4,7 +4,7 @@ nr: "75"
 title: "Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 short: "BVOL"
 link: "https://srl.lu.ch/app/de/texts_of_law/75"
-version_date: "2018-08-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "2005-06-17"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (BVOL)
 
-vom 17.06.2005 (Stand 01.08.2018)
+vom 17.06.2005 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -47,7 +47,7 @@ beschliesst:
 - e. § 15: über die besondere Sozialzulage,
 - f. § 20: über die Vergütung für Verbesserungsvorschläge,
 - g. §§ 22–30: über den Spesenersatz,
-- h. § 32: über die Abfindung,
+- h. §§ 32 und 32a: über die Abfindung und deren Rückforderung,
 - i. § 33: über das Dienstaltersgeschenk,
 - j. § 34: über die Dienstjahre,
 - k. § 35: über die Leistungen im Todesfall,
@@ -212,8 +212,8 @@ G 2005 153
 
 ## Anhänge
 
-- [Anhang 1: Umschreibung der Funktionen](https://srl.lu.ch/api/annex_document_dictionaries/1394)
-- [Anhang 2: Funktionszulagen und besondere Entschädigungen](https://srl.lu.ch/api/annex_document_dictionaries/1395)
+- [Anhang 1: Umschreibung der Funktionen](https://srl.lu.ch/api/annex_document_dictionaries/1881)
+- [Anhang 2: Funktionszulagen und besondere Entschädigungen](https://srl.lu.ch/api/annex_document_dictionaries/1882)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -256,3 +256,4 @@ G 2005 153
 | 05.06.2018 | 01.08.2018 | Ingress | geändert | G 2018-036 |
 | 05.06.2018 | 01.08.2018 | Titel 2a | eingefügt | G 2018-036 |
 | 05.06.2018 | 01.08.2018 | § 11a | eingefügt | G 2018-036 |
+| 20.11.2018 | 01.01.2019 | § 2 Abs. 1, h. | geändert | G 2018-073 |
