@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -15,4 +15,5 @@
 | [741.53](741.53%20Verordnung%20%C3%BCber%20das%20Fahrberechtigungsregister.md) | Verordnung vom 23. August 2000 über das Fahrberechtigungsregister |  | 2000-10-01 | 2011-10-01 ([AS 2011 3903](https://fedlex.data.admin.ch/eli/oc/2011/553)) |
 | [741.55](741.55%20Verordnung%20%C3%BCber%20das%20automatisierte%20Administrativmassnahmen-Register%20%28ADMAS-Register-Verordnung%29.md) | Verordnung vom 18. Oktober 2000 über das automatisierte Administrativmassnahmen-Register (ADMAS-Register-Verordnung) |  | 2001-01-01 | 2010-06-01 ([AS 2010 1655](https://fedlex.data.admin.ch/eli/oc/2010/248)) |
 | [741.56](741.56%20Verordnung%20%C3%BCber%20das%20automatisierte%20Fahrzeug-%20und%20Fahrzeughalterregister%20%28MOFIS-Register-Verordnung%29.md) | Verordnung vom 3. September 2003 über das automatisierte Fahrzeug- und Fahrzeughalterregister (MOFIS-Register-Verordnung) |  | 2003-10-01 | 2010-06-01 ([AS 2010 1657](https://fedlex.data.admin.ch/eli/oc/2010/249)) |
-| [741.57](741.57%20Verordnung%20%C3%BCber%20das%20Strassenverkehrsunfall-Register%20%28SURV%29.md) | Verordnung vom 14. April 2010 über das Strassenverkehrsunfall-Register (SURV) | SURV | 2010-06-01 | 2013-01-01 ([AS 2012 7153](https://fedlex.data.admin.ch/eli/oc/2012/864)) |
+| [741.57](741.57%20Verordnung%20%C3%BCber%20das%20Informationssystem%20Strassenverkehrsunf%C3%A4lle%20%28ISUV%29.md) | Verordnung vom 30. November 2018 über das Informationssystem Strassenverkehrsunfälle (ISUV) | ISUV | 2019-01-01 | 2019-01-01 ([AS 2018 4987](https://fedlex.data.admin.ch/eli/oc/2018/782)) |
+| [741.57](741.57%20Verordnung%20%C3%BCber%20das%20Strassenverkehrsunfall-Register%20%28SURV%29%20%282010%29.md) | Verordnung vom 14. April 2010 über das Strassenverkehrsunfall-Register (SURV) | SURV | 2010-06-01 | - |
