@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -20,4 +20,3 @@
 | [831.232.51](831.232.51%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Abgabe%20von%20Hilfsmitteln%20durch%20die%20Invalidenversicherung%20%28HVI%29.md) | Verordnung des EDI vom 29. November 1976 über die Abgabe von Hilfsmitteln durch die Invalidenversicherung (HVI) | HVI | 1977-01-01 | 2017-01-01 ([AS 2016 4343](https://fedlex.data.admin.ch/eli/oc/2016/720)) |
 | [831.26](831.26%20Bundesgesetz%20%C3%BCber%20die%20Institutionen%20zur%20F%C3%B6rderung%20der%20Eingliederung%20von%20invaliden%20Personen%20%28IFEG%29.md) | Bundesgesetz vom 6. Oktober 2006 über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG) | IFEG | 2008-01-01 | 2017-01-01 ([AS 2016 689](https://fedlex.data.admin.ch/eli/oc/2016/132)) |
 | [831.261](831.261%20Verordnung%20%C3%BCber%20die%20beschwerdeberechtigten%20Organisationen%20im%20Bereich%20der%20Institutionen%20zur%20F%C3%B6rderung%E2%80%A6.md) | Verordnung vom 7. November 2007 über die beschwerdeberechtigten Organisationen im Bereich der Institutionen zur Förderung der Eingliederung von invaliden Personen |  | 2008-01-01 | 2008-01-01 ([AS 2007 6053](https://fedlex.data.admin.ch/eli/oc/2007/803)) |
-| [831.27](831.27%20Bundesgesetz%20%C3%BCber%20die%20Sanierung%20der%20Invalidenversicherung.md) | Bundesgesetz vom 13. Juni 2008 über die Sanierung der Invalidenversicherung |  | 2011-01-01 | 2011-01-01 ([AS 2010 3835](https://fedlex.data.admin.ch/eli/oc/2010/548)) |
