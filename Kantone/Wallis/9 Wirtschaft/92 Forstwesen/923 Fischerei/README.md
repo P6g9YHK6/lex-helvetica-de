@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [923.1](923.1%20Kantonales%20Fischereigesetz%20%28kFG%29.md) | Kantonales Fischereigesetz | kFG | 1999-01-01 | 2018-01-01 |
-| [923.100](923.100%20Verordnung%20%C3%BCber%20die%20Fischerei%20%28kVGF%29.md) | Verordnung über die Fischerei | kVGF | 2003-09-01 | 2014-01-01 |
+| [923.100](923.100%20Verordnung%20%C3%BCber%20die%20Fischerei%20%28kVGF%29.md) | Verordnung über die Fischerei | kVGF | 2003-09-01 | 2019-01-01 ([VS 2018-074](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/528/pdf_file)) |
 | [923.150](923.150%20Reglement%20%C3%BCber%20die%20Verwaltung%20und%20Verwendung%20des%20Fischereifonds.md) | Reglement über die Verwaltung und Verwendung des Fischereifonds |  | 2012-06-01 | 2012-06-01 |
 | [923.9](923.9%20Concordat%20sur%20la%20p%C3%AAche%20dans%20le%20lac%20L%C3%A9man%20%28nur%20auf%20franz%C3%B6sisch%29.md) | Concordat sur la pêche dans le lac Léman (nur auf französisch) |  | 2001-01-01 | 2001-01-01 |
 | [923.900](923.900%20R%C3%A8glement%20d%27ex%C3%A9cution%20du%20concordat%20intercantonal%20sur%20la%20p%C3%AAche%20dans%20le%20lac%20L%C3%A9man%20%28nur%20auf%20franz%C3%B6sisch%29.md) | Règlement d'exécution du concordat intercantonal sur la pêche dans le lac Léman (nur auf französisch) |  | 2001-01-01 | 2001-01-01 |
