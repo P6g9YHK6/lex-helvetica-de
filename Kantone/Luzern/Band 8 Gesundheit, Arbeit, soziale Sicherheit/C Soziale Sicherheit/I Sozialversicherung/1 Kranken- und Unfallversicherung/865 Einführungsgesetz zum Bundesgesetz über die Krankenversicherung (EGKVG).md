@@ -4,7 +4,7 @@ nr: "865"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 short: "EGKVG"
 link: "https://srl.lu.ch/app/de/texts_of_law/865"
-version_date: "2017-02-01"
+version_date: "2019-01-01"
 type: "Gesetz"
 adopted: "1998-03-23"
 in_force_since: "1998-08-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Einführungsgesetz zum Bundesgesetz über die Krankenversicherung
 
-vom 23.03.1998 (Stand 01.02.2017)
+vom 23.03.1998 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -79,7 +79,7 @@ beschliesst:
 
 ### § 5 Stelle für ausstehende Prämien und Kostenbeteiligungen <a id="art-5"></a>
 
-<sup>1</sup> Der Kanton führt bei der Ausgleichskasse Luzern eine Stelle für ausstehende Prämien und Kostenbeteiligungen der obligatorischen Krankenpflegeversicherung.
+<sup>1</sup> Das Sozialversicherungszentrum des Kantons Luzern führt eine Stelle für ausstehende Prämien und Kostenbeteiligungen der obligatorischen Krankenpflegeversicherung.
 
 <sup>2</sup> Die Versicherer melden der Stelle die Schuldnerinnen und Schuldner, die von ihnen wegen ausstehender Prämien und Kostenbeteiligungen der obligatorischen Krankenpflegeversicherung sowie Verzugszinsen betrieben werden. Die Stelle orientiert die zuständige Gemeinde über die Meldung.
 
