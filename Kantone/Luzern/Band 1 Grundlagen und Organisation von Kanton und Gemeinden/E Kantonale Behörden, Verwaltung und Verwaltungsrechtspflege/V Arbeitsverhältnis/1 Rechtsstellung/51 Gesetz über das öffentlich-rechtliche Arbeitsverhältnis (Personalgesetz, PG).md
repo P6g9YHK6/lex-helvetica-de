@@ -4,7 +4,7 @@ nr: "51"
 title: "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis"
 short: "Personalgesetz, PG"
 link: "https://srl.lu.ch/app/de/texts_of_law/51"
-version_date: "2018-02-01"
+version_date: "2019-01-01"
 type: "Gesetz"
 adopted: "2001-06-26"
 in_force_since: "2003-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalgesetz, PG)
 
-vom 26.06.2001 (Stand 01.02.2018)
+vom 26.06.2001 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -161,6 +161,12 @@ beschliesst:
 
 <sup>3</sup> Durch eine Dienstanweisung kann der oder dem Angestellten ein anderer zumutbarer Aufgaben-, Kompetenz- und Verantwortungsbereich zugewiesen werden, wenn das dienstliche Interesse dies verlangt und dadurch nicht ein wesentlicher Bestandteil des Arbeitsverhältnisses verändert wird.
 
+#### § 12a Änderung wesentlicher Bestandteile des Arbeitsverhältnisses im gegenseitigen Einvernehmen <a id="art-12a"></a>
+
+<sup>1</sup> Wesentliche Bestandteile des Arbeitsverhältnisses können im gegenseitigen Einvernehmen abweichend von den Bestimmungen dieses Gesetzes verändert werden.
+
+<sup>2</sup> Wird die Funktion ab dem Zeitpunkt, in dem eine Rente der Vorsorgeeinrichtung gemäss § 63 bezogen werden kann, verändert und resultiert daraus eine Lohneinbusse, kann eine Abfindung ausgerichtet werden, deren Höhe maximal der Lohneinbusse für ein Jahr entspricht.
+
 #### § 13 Administrativuntersuchung <a id="art-13"></a>
 
 <sup>1</sup> Bestehen Anhaltspunkte, dass Dienstpflichten verletzt worden sind, kann die zuständige Behörde zur Klärung des Sachverhalts eine Administrativuntersuchung einleiten.
@@ -244,9 +250,9 @@ beschliesst:
 
 #### § 22 Beendigung aus Altersgründen <a id="art-22"></a>
 
-<sup>1</sup> Das Arbeitsverhältnis endet spätestens am Monatsende nach der Erfüllung des 65. Altersjahres der oder des Angestellten. Für Lehrpersonen und Fachpersonen der schulischen Dienste endet es im Jahr, in welchem sie das 65. Altersjahr erfüllen, am Ende des Schuljahres.
+<sup>1</sup> Das Arbeitsverhältnis endet spätestens am Monatsende nach der Erfüllung des 65. Altersjahres der oder des Angestellten. Für Lehrpersonen und Fachpersonen der schulischen Dienste endet es am Ende des Schuljahres, in welchem sie das 65. Altersjahr erfüllen.
 
-<sup>2</sup> Die zuständige Behörde kann das Arbeitsverhältnis aus Altersgründen vorzeitig beenden, frühestens jedoch auf den Zeitpunkt, in welchem der oder die Angestellte das Rentenalter der Vorsorgeeinrichtung gemäss § 63 erreicht hat. Es ist eine Frist von sechs Monaten einzuhalten. Sie berücksichtigt beim Entscheid wichtige betriebliche Gründe, die Situation des Arbeitsmarktes und berechtigte Interessen der oder des Angestellten.
+<sup>2</sup> Die zuständige Behörde kann das Arbeitsverhältnis aus wichtigen betrieblichen Gründen oder bei nachgewiesener Leistungseinbusse trotz bestehender Leistungsbereitschaft vorzeitig aus Altersgründen beenden, frühestens jedoch ab dem Zeitpunkt, in dem eine Rente der Vorsorgeeinrichtung gemäss § 63 bezogen werden kann. Es ist eine Frist von sechs Monaten einzuhalten. Die zuständige Behörde berücksichtigt beim Entscheid die berechtigten Interessen der oder des Angestellten.
 
 <sup>3</sup> Die zuständige Behörde kann Angestellte beschäftigen, die das 65. Altersjahr bereits erfüllt haben. Der Regierungsrat regelt das Nähere.
 
@@ -273,6 +279,8 @@ beschliesst:
 
 <sup>1</sup> Angestellte mit wenigstens zehn Dienstjahren, deren Arbeitsverhältnis auf Veranlassung der zuständigen Behörde und aus Gründen, für die sie nicht einzustehen haben, beendet wird, haben Anspruch auf eine Abfindung, sofern sie mindestens 40-jährig sind. In Ausnahmefällen kann aus sozialen Gründen von dieser Regelung abgewichen werden.
 
+<sup>1<sup>bis</sup></sup> Bei Angestellten, deren Arbeitsverhältnis gemäss § 22 Absatz 2 vorzeitig aus Altersgründen beendet wird, besteht der Anspruch auf eine Abfindung bereits mit wenigstens fünf Dienstjahren.
+
 <sup>2</sup> Wird die Stelle aufgehoben, ist den Angestellten nach Möglichkeit eine andere zumutbare Stelle anzubieten.
 
 <sup>3</sup> Kein Anspruch auf Abfindung besteht in den folgenden Fällen der Beendigung des Arbeitsverhältnisses:
@@ -280,14 +288,16 @@ beschliesst:
 - a. wegen Kündigung der oder des Angestellten,
 - b. wegen Ablauf der Amtsdauer mit Verzicht auf Wiederwahl,
 - c. bei Entlassung gewählter Angestellter auf eigenes Gesuch,
-- d. bei Beendigung aus Altersgründen,
+- d. bei Beendigung aus Altersgründen gemäss § 22 Absatz 1,
 - e. bei Beendigung durch Ablauf einer befristeten Anstellung mit oder ohne Kündigungsmöglichkeit,
 - f. infolge Arbeitsunfähigkeit,
 - g. bei Tod.
 
-<sup>4</sup> Die Abfindung beträgt höchstens zwölf Monatslöhne. Der Regierungsrat regelt das Nähere.
+<sup>4</sup> Die Abfindung beträgt höchstens einen Jahreslohn (13 Monatslöhne). Der Regierungsrat regelt das Nähere.
 
 <sup>5</sup> Die Abfindung wird nach den Umständen des Einzelfalls festgelegt. Angemessen berücksichtigt werden insbesondere die persönlichen Verhältnisse, die Dienstzeit, das Lebensalter, der Beendigungsgrund sowie der neue Lohn, falls die oder der Angestellte eine neue Erwerbstätigkeit ausübt.
+
+<sup>6</sup> Angestellten, die während der Abfindungsdauer ein neues Erwerbseinkommen erzielen, welches bei der Festlegung der Abfindung noch nicht bekannt war, wird die Abfindung gekürzt. Der Regierungsrat regelt das Nähere.
 
 #### § 26 Sozialplan <a id="art-26"></a>
 
@@ -847,3 +857,10 @@ K 2001 1707 | G 2002 305
 | 07.11.2016 | 01.03.2017 | § 46a | eingefügt | G 2017-001 |
 | 07.11.2016 | 01.03.2017 | § 52 Abs. 4 | eingefügt | G 2017-001 |
 | 30.10.2017 | 01.02.2018 | § 66 Abs. 1, d. | geändert | G 2018-004 |
+| 10.09.2018 | 01.01.2019 | § 12a | eingefügt | G 2018-060 |
+| 10.09.2018 | 01.01.2019 | § 22 Abs. 1 | geändert | G 2018-060 |
+| 10.09.2018 | 01.01.2019 | § 22 Abs. 2 | geändert | G 2018-060 |
+| 10.09.2018 | 01.01.2019 | § 25 Abs. 1<sup>bis</sup> | eingefügt | G 2018-060 |
+| 10.09.2018 | 01.01.2019 | § 25 Abs. 3, d. | geändert | G 2018-060 |
+| 10.09.2018 | 01.01.2019 | § 25 Abs. 4 | geändert | G 2018-060 |
+| 10.09.2018 | 01.01.2019 | § 25 Abs. 6 | eingefügt | G 2018-060 |
