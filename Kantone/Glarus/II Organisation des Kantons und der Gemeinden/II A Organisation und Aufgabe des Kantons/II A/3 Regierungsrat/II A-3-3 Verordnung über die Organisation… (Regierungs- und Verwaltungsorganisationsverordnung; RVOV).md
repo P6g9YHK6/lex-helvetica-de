@@ -4,7 +4,7 @@ nr: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 short: "Regierungs- und Verwaltungsorganisationsverordnung; RVOV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.3.3"
-version_date: "2016-01-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.01.2016)
+Vom 21.03.2006 (Stand 01.01.2019)
 
 Der Regierungsrat,
 
@@ -638,6 +638,7 @@ verordnet:
 
 - a. Departementssekretariat
   - 0.1. Beschwerdewesen
+  - 0.2. Zivilstandsinspektorat
 - b. Hauptabteilung Kantonspolizei
   - 1. Abteilung Spezialdienste
   - 2. Abteilung Regionalpolizei
@@ -654,7 +655,8 @@ verordnet:
   - 2. Abteilung Migration und Passbüro
   - 3. Strassenverkehrs- und Schifffahrtsamt
   - 4. Betreibungs- und Konkursamt
-  - 5. Zivilstandsamt und Zivilstands- und Bürgerrechtsdienst (Zivilstandsinspektorat)
+  - 5. Zivilstands- und Bürgerrechtsdienst
+  - 5.1. Zivilstandsamt
 - e. Hauptabteilung Staats- und Jugendanwaltschaft (gemäss Art. 25 Abs. 1 RVOG administrativ zugewiesen)
   - 1. Abteilung Allgemeines
   - 2. Abteilung Verkehr und Übertretungen
