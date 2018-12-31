@@ -4,7 +4,7 @@ nr: "40"
 title: "Gesetz über die Verwaltungsrechtspflege"
 short: "VRG"
 link: "https://srl.lu.ch/app/de/texts_of_law/40"
-version_date: "2017-09-01"
+version_date: "2019-01-01"
 type: "Gesetz"
 adopted: "1972-07-03"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (VRG)
 
-vom 03.07.1972 (Stand 01.09.2017)
+vom 03.07.1972 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -1607,7 +1607,11 @@ beschliesst:
 
 <sup>2</sup> Wenn die Art der Streitsache es rechtfertigt, weist die Behörde einer bedürftigen Partei auf begründetes Gesuch hin einen nach dem Anwaltsgesetz zur Parteivertretung zugelassenen Anwalt zu.
 
-<sup>3</sup> Die Anwaltskosten gehen, soweit keine Gegenpartei dafür aufkommt, zulasten der Gerichtskasse. Wenn die Partei später dazu imstande ist, hat sie der Gerichtskasse dafür Ersatz zu leisten. Ausgenommen sind das Opfer und seine Angehörigen gemäss Artikel 30 Absatz 3 des Bundesgesetzes über die Hilfe an Opfer von Straftaten (Opferhilfegesetz) vom 23. März 2007[^art_204-1].
+<sup>3</sup> Die amtlichen Kosten und die Anwaltskosten gehen, soweit keine Gegenpartei dafür aufkommt, zulasten des Gemeinwesens.
+
+<sup>4</sup> Eine Partei, der die unentgeltliche Rechtspflege gewährt wurde, ist zur Nachzahlung der Kosten gemäss Absatz 3 verpflichtet, sobald sie dazu in der Lage ist. Ausgenommen sind das Opfer und seine Angehörigen gemäss Artikel 30 Absatz 3 des Bundesgesetzes über die Hilfe an Opfer von Straftaten (Opferhilfegesetz) vom 23. März 2007[^art_204-1].
+
+<sup>5</sup> Der Anspruch des Gemeinwesens auf Nachzahlung verjährt zehn Jahre nach Abschluss des Verfahrens.
 
 [^art_204-1]: SR [312.5](https://db.clex.ch/link/Bund/312.5/de)
 
@@ -1865,3 +1869,6 @@ G XVIII 193
 | 16.03.2015 | 01.09.2015 | § 198 Abs. 3 | geändert | G 2015 197 |
 | 16.03.2015 | 01.09.2015 | § 201 Abs. 1 | geändert | G 2015 197 |
 | 15.05.2017 | 01.09.2017 | § 183 Abs. 1, c<sup>bis</sup>. | eingefügt | G 2017-085 |
+| 10.09.2018 | 01.01.2019 | § 204 Abs. 3 | geändert | G 2018-063 |
+| 10.09.2018 | 01.01.2019 | § 204 Abs. 4 | eingefügt | G 2018-063 |
+| 10.09.2018 | 01.01.2019 | § 204 Abs. 5 | eingefügt | G 2018-063 |
