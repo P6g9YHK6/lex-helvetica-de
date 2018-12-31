@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [281.1](281.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs%20%28EGSchKG%29.md) | Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs | EGSchKG | 2003-08-01 | 2011-01-01 |
+| [281.1](281.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs%20%28EGSchKG%29.md) | Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs | EGSchKG | 2003-08-01 | 2019-01-01 ([BE 18-015](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3145/pdf_file)) |
