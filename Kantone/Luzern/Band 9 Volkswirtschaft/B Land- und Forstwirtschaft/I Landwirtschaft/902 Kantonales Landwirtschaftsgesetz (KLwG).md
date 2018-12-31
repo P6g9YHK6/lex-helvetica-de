@@ -4,7 +4,7 @@ nr: "902"
 title: "Kantonales Landwirtschaftsgesetz"
 short: "KLwG"
 link: "https://srl.lu.ch/app/de/texts_of_law/902"
-version_date: "2015-06-01"
+version_date: "2019-01-01"
 type: "Gesetz"
 adopted: "1995-09-12"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (KLwG)
 
-vom 12.09.1995 (Stand 01.06.2015)
+vom 12.09.1995 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -396,7 +396,11 @@ beschliesst:
 
 ##### § 58 Landwirtschaftliches Gewerbe[^art_57-2] <a id="art-58"></a>
 
-<sup>1</sup> Als landwirtschaftliches Gewerbe gilt eine Gesamtheit von landwirtschaftlichen Grundstücken, Bauten und Anlagen, die als Grundlage der landwirtschaftlichen Produktion dient und die im Berggebiet und in der Voralpinen Hügelzone gemäss Eidgenössischem Landwirtschaftlichem Produktionskataster mindestens zwei Fünftel Arbeitskraft einer bäuerlichen Familie, in den übrigen Zonen mindestens die halbe Arbeitskraft einer bäuerlichen Familie beansprucht.
+<sup>1</sup> Als landwirtschaftliches Gewerbe im Sinn der Artikel 5 Unterabsatz a und 7 BGBB gelten landwirtschaftliche Betriebe mit einem Arbeitsaufkommen von mindestens
+
+- a. 0,6 Standardarbeitskräften (SAK) im Berggebiet,
+- b. 0,8 SAK in der Hügelzone,
+- c. 1,0 SAK in der Talzone.
 
 [^art_57-2]: Vom Bund genehmigt am 23. Juni 1997.
 
@@ -761,3 +765,7 @@ K 1995 2576 | G 1995 421
 | 10.09.2007 | 01.01.2008 | § 68 | aufgehoben | G 2007 342 |
 | 03.11.2014 | 01.06.2015 | § 40 Abs. 1 | geändert | G 2015 1 |
 | 03.11.2014 | 01.06.2015 | § 72 Abs. 2 | geändert | G 2015 1 |
+| 22.10.2018 | 01.01.2019 | § 58 Abs. 1 | geändert | G 2018-102 |
+| 22.10.2018 | 01.01.2019 | § 58 Abs. 1, a. | eingefügt | G 2018-102 |
+| 22.10.2018 | 01.01.2019 | § 58 Abs. 1, b. | eingefügt | G 2018-102 |
+| 22.10.2018 | 01.01.2019 | § 58 Abs. 1, c. | eingefügt | G 2018-102 |
