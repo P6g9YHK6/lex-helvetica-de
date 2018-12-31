@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [864](864%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Massnahmen%20zur%20Bek%C3%A4mpfung%20der%20Schwarzarbeit.md) | Vollzugsverordnung zum Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit |  | 2008-01-01 | 2008-01-01 ([LU 2007-52](https://srl.lu.ch/api/de/change_documents/file_dictionaries/826/pdf_file)) |
+| [864](864%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Massnahmen%20zur%20Bek%C3%A4mpfung%20der%20Schwarzarbeit.md) | Vollzugsverordnung zum Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit |  | 2008-01-01 | 2019-01-01 ([LU 2018-086](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2321/pdf_file)) |
