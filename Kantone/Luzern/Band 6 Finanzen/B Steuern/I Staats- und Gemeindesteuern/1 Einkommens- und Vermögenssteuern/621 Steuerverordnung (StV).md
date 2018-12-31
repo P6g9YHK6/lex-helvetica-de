@@ -4,7 +4,7 @@ nr: "621"
 title: "Steuerverordnung"
 short: "StV"
 link: "https://srl.lu.ch/app/de/texts_of_law/621"
-version_date: "2018-01-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "2000-12-12"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (StV)
 
-vom 12.12.2000 (Stand 01.01.2018)
+vom 12.12.2000 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -81,13 +81,26 @@ beschliesst:
 
 <sup>1</sup> Für die Festlegung des steuerbaren Einkommens wird die Verordnung über die Besteuerung nach dem Aufwand bei der direkten Bundessteuer sinngemäss angewendet.
 
-<sup>2</sup> Das steuerbare Vermögen wird unter Berücksichtigung des dem Aufwand entsprechenden steuerbaren Einkommens festgelegt. Es entspricht wenigstens dem Gesamtbetrag, der sich aus den in § 21 Absatz 3 StG erwähnten Vermögenswerten ergibt.
+<sup>2</sup> Das steuerbare Vermögen wird unter Berücksichtigung des dem Aufwand entsprechenden steuerbaren Einkommens festgelegt. Es entspricht wenigstens dem Gesamtbetrag, der sich aus den in § 21 Absatz 5 StG erwähnten Vermögenswerten ergibt.
 
 #### 1.2.2 Einkommenssteuer
 
 ##### § 8 Salärnachgenuss <a id="art-8"></a>
 
 <sup>1</sup> Leistungen, die der Arbeitgeber oder die Arbeitgeberin einer unselbständigerwerbenden Person nach deren Tod noch erbringt (Gehalt usw.), sind bei der Person, die diese Leistungen erhält, als steuerpflichtiges Einkommen zu erfassen.
+
+##### § 8a Geldspielgewinne <a id="art-8a"></a>
+
+<sup>1</sup> Steuerfrei sind nur
+
+- a. die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt werden, die nach dem Geldspielgesetz vom 29. September 2017[^art_8a-1] (BGS) zugelassen sind, sofern diese Gewinne nicht aus selbständiger Erwerbstätigkeit stammen,
+- b. die einzelnen Gewinne bis zum Betrag von 1 Million Franken aus der Teilnahme an Grossspielen, die nach dem BGS zugelassen sind, und aus der Online-Teilnahme an Spielbankenspielen, die nach dem BGS zugelassen sind,
+- c. die Gewinne aus Kleinspielen, die nach dem BGS zugelassen sind,
+- d. die einzelnen Gewinne aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung, die nach Artikel 1 Absatz 2d und e BGS diesem nicht unterstehen, sofern die Grenze von 1000 Franken nicht überschritten wird.
+
+<sup>2</sup> Von den einzelnen Gewinnen aus der Teilnahme an Geldspielen, welche nicht nach Absatz 1b–d steuerfrei sind, werden fünf Prozent, jedoch höchstens 5000 Franken, als Einsatzkosten abgezogen. Von den einzelnen Gewinnen aus der Online-Teilnahme an Spielbankenspielen nach Absatz 1b werden die vom Online-Spielerkonto abgebuchten Spieleinsätze im Steuerjahr, jedoch höchstens 25 000 Franken, abgezogen.
+
+[^art_8a-1]: SR [935.51](https://db.clex.ch/link/Bund/935.51/de); BBl 2017 6245
 
 ##### § 9 Unterhaltsbeiträge <a id="art-9"></a>
 
@@ -156,9 +169,7 @@ beschliesst:
 
 <sup>1</sup> Die Abzüge nach § 40 Absätze 1g und k StG werden nach den Verhältnissen am Ende der Steuerperiode oder der Steuerpflicht festgesetzt.
 
-##### § 14a Teilung des Versicherungsabzugs für Kinder, des Kinderabzugs und des Steuerfreibetrages für Kinder <a id="art-14a"></a>
-
-<sup>1</sup> Bei getrennter Besteuerung der Eltern werden der Versicherungsabzug für Kinder nach § 40 Absatz 1g StG, der Kinderabzug nach § 42 Absatz 1a StG und der steuerfreie Betrag nach § 52 Absatz 1c StG hälftig geteilt, wenn das Kind unter gemeinsamer elterlicher Sorge steht und keine Unterhaltsbeiträge nach § 40 Absatz 1c StG für das Kind geltend gemacht werden.
+##### § 14a … <a id="art-14a"></a>
 
 ##### § 14b Kosten für die Drittbetreuung von Kindern <a id="art-14b"></a>
 
@@ -319,7 +330,7 @@ beschliesst:
 
 #### § 36a Akontorechnungen <a id="art-36a"></a>
 
-<sup>1</sup> Akontorechnungen werden unter Berücksichtigung der bis zum 15. Mai des Steuerjahres der Dienststelle Steuern des Kantons gemeldeten Steuereinheiten erstellt. Liegt bis zu diesem Zeitpunkt keine Meldung vor, erfolgt die Rechnungsstellung mit den Steuereinheiten des letzten Steuerjahres.
+<sup>1</sup> Akontorechnungen werden unter Berücksichtigung der bis zum 30. April des Steuerjahres der Dienststelle Steuern des Kantons gemeldeten Steuereinheiten erstellt. Liegt bis zu diesem Zeitpunkt keine Meldung vor, erfolgt die Rechnungsstellung mit den Steuereinheiten des letzten Steuerjahres.
 
 #### § 37 Rückerstattung bezahlter Beträge <a id="art-37"></a>
 
@@ -360,11 +371,14 @@ beschliesst:
 
 #### § 42 Erlassentscheid <a id="art-42"></a>
 
-<sup>1</sup> Bei Behandlung von Erlassgesuchen ist die Verordnung über die Behandlung von Erlassgesuchen für die direkte Bundessteuer sinngemäss anzuwenden.
+<sup>1</sup> Bei Behandlung von Erlassgesuchen sind das Bundesgesetz über die direkte Bundessteuer (DBG)[^art_42-1] und die Verordnung des EFD über die Behandlung von Gesuchen um Erlass der direkten Bundessteuer (Steuererlassverordnung)[^art_42-2] sinngemäss anzuwenden.
 
 <sup>2</sup> Ein Erlass ist für alle beteiligten Gemeinwesen im gleichen Verhältnis auszusprechen.
 
 <sup>3</sup> Der Entscheid über den Erlass kann an Bedingungen (Abschlagszahlungen, Sicherheitsleistungen usw.) geknüpft werden.
+
+[^art_42-1]: SR [642.11](https://db.clex.ch/link/Bund/642.11/de)
+[^art_42-2]: SR [642.121](https://db.clex.ch/link/Bund/642.121/de)
 
 ## 2 Gemeindesteuern
 
@@ -545,3 +559,8 @@ G 2000 430
 | 14.03.2017 | 01.01.2018 | § 12d | aufgehoben | G 2017-051 |
 | 14.03.2017 | 01.01.2018 | § 14b | Titel geändert | G 2017-051 |
 | 14.03.2017 | 01.01.2018 | § 14b Abs. 1 | geändert | G 2017-051 |
+| 18.12.2018 | 01.01.2019 | § 7 Abs. 2 | geändert | G 2018-103 |
+| 18.12.2018 | 01.01.2019 | § 8a | eingefügt | G 2018-103 |
+| 18.12.2018 | 01.01.2019 | § 14a | aufgehoben | G 2018-103 |
+| 18.12.2018 | 01.01.2019 | § 36a Abs. 1 | geändert | G 2018-103 |
+| 18.12.2018 | 01.01.2019 | § 42 Abs. 1 | geändert | G 2018-103 |
