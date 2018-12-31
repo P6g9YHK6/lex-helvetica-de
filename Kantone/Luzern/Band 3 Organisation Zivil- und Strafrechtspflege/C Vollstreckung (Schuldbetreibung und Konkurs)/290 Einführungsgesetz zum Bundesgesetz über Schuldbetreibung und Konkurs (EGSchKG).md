@@ -4,7 +4,7 @@ nr: "290"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 short: "EGSchKG"
 link: "https://srl.lu.ch/app/de/texts_of_law/290"
-version_date: "2016-05-01"
+version_date: "2019-01-01"
 type: "Gesetz"
 adopted: "1996-10-22"
 in_force_since: "2002-06-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EGSchKG)
 
-vom 22.10.1996 (Stand 01.05.2016)
+vom 22.10.1996 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -75,6 +75,10 @@ beschliesst:
 <sup>1</sup> Depositenanstalten im Sinn der Artikel 9 und 24 SchKG sind alle Bankinstitute, die dem Bundesgesetz über die Banken und Sparkassen vom 8. November 1934[^art_7-1] unterstellt sind.
 
 [^art_7-1]: SR [952.0](https://db.clex.ch/link/Bund/952.0/de)
+
+#### § 7a Verbote der gewerbsmässigen Vertretung <a id="art-7a"></a>
+
+<sup>1</sup> Die untere Aufsichtsbehörde ist zuständig für Verbote der gewerbsmässigen Vertretung gemäss Artikel 27 Absatz 1 SchKG.
 
 ### 1.3 Übernahme von Sachwaltermandaten
 
