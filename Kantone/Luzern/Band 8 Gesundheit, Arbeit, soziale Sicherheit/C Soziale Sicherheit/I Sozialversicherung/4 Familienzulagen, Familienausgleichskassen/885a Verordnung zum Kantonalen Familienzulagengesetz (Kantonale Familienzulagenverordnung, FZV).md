@@ -4,7 +4,7 @@ nr: "885a"
 title: "Verordnung zum Kantonalen Familienzulagengesetz"
 short: "Kantonale Familienzulagenverordnung, FZV"
 link: "https://srl.lu.ch/app/de/texts_of_law/885a"
-version_date: "2015-01-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "2008-11-28"
 in_force_since: "1995-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonale Familienzulagenverordnung, FZV)
 
-vom 28.11.2008 (Stand 01.01.2015)
+vom 28.11.2008 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -99,7 +99,7 @@ beschliesst:
 
 ### § 13 Beitragssatz <a id="art-13"></a>
 
-<sup>1</sup> Die Familienausgleichskasse des Kantons Luzern erhebt einen Arbeitgeberbeitrag von 1,45 Prozent des AHV-pflichtigen Einkommens.
+<sup>1</sup> Die Familienausgleichskasse des Kantons Luzern erhebt einen Arbeitgeberbeitrag von 1,35 Prozent des AHV-pflichtigen Einkommens.
 
 ## 5 Lastenausgleich
 
@@ -145,3 +145,4 @@ G 2008 428
 | 18.12.2012 | 01.01.2013 | § 11 | aufgehoben | G 2012 425 |
 | 18.12.2012 | 01.01.2013 | § 12 | aufgehoben | G 2012 425 |
 | 02.07.2014 | 01.01.2015 | § 13 | geändert | G 2014 295 |
+| 17.04.2018 | 01.01.2019 | § 13 Abs. 1 | geändert | G 2018-028 |
