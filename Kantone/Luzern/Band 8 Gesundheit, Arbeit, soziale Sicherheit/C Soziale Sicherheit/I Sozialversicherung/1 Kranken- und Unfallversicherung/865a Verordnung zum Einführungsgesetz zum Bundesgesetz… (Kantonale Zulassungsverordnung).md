@@ -4,7 +4,7 @@ nr: "865a"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 short: "Kantonale Zulassungsverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/865a"
-version_date: "2015-01-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "2012-05-22"
 in_force_since: "2005-07-04"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung
 
-vom 22.05.2012 (Stand 01.01.2015)
+vom 22.05.2012 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -44,7 +44,7 @@ beschliesst:
 - b. die Leistungserbringer gemäss Artikel 35 Absatz 2 KVG,
 - c. die Dienststelle Gesundheit und Sport[^art_2-1],
 - d. das Amt für Migration,
-- e. die Ausgleichskasse Luzern.
+- e. das Sozialversicherungszentrum.
 
 <sup>2</sup> Die Zugriffsberechtigung wird nur jenen natürlichen Personen erteilt, die bei den gemäss Absatz 1 berechtigten Benutzerinnen und Benutzern Aufgaben erfüllen, die eine Einsicht in die Liste notwendig machen können. Der Stelle für ausstehende Prämien und Kostenbeteiligungen sind Name, Vorname, Funktion und Adresse dieser Personen am Arbeitsplatz anzugeben. Die Leistungserbringer gemäss Absatz 1b haben zudem ihre Zahlstellennummer mitzuteilen.
 
@@ -99,3 +99,4 @@ K 2012 1606 | G 2012 125
 |---|---|---|---|---|
 | 22.05.2012 | 01.10.2012 | Erlass | Erstfassung | K 2012 1606 \| G 2012 125 |
 | 11.06.2013 | 01.07.2013 | § 2 Abs. 1 | eingefügt | G 2013 275 |
+| 20.11.2018 | 01.01.2019 | § 2 Abs. 1, e. | geändert | G 2018-087 |
