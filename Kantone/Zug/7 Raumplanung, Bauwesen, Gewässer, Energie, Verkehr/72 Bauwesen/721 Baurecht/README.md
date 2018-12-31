@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [721.11](721.11%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 2003-06-07 | 2019-01-01 ([ZG 2018/053](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2615/pdf_file)) |
-| [721.111](721.111%20Verordnung%20zum%20Planungs-%20und%20Baugesetz%20%28V%20PBG%29.md) | Verordnung zum Planungs- und Baugesetz | V PBG | 2004-08-28 | 2012-07-01 ([ZG 31/138](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/689/pdf_file)) |
+| [721.111](721.111%20Verordnung%20zum%20Planungs-%20und%20Baugesetz%20%28V%20PBG%29.md) | Verordnung zum Planungs- und Baugesetz | V PBG | 2004-08-28 | 2019-01-01 ([ZG 2018/056](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2618/pdf_file)) |
 | [721.253](721.253%20Kantonsratsbeschluss%20betreffend%20Verfahren%20f%C3%BCr%20die%20Planung%20von%20kantonalen%20Hochbauten.md) | Kantonsratsbeschluss betreffend Verfahren für die Planung von kantonalen Hochbauten |  | 2017-02-04 | 2017-02-04 ([ZG 2017/007](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2484/pdf_file)) |
 | [721.51](721.51%20Submissionsgesetz%20%28SubG%29.md) | Submissionsgesetz | SubG | 2005-10-01 | 2005-10-01 ([ZG 28/128](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/133/pdf_file)) |
 | [721.52](721.52%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28IV%C3%B6B%29.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen | IVöB | 2001-03-15 | 2010-07-01 ([ZG 28/129](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/134/pdf_file)) |
