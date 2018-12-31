@@ -16,4 +16,4 @@
 | [651.212](651.212%20Verordnung%20%C3%BCber%20die%20Bewertung%20der%20Grundst%C3%BCcke%20%28VBG%29.md) | Verordnung über die Bewertung der Grundstücke | VBG | 2003-01-01 | 2017-01-01 |
 | [651.271](651.271%20Verordnung%20%C3%BCber%20das%20Nachlassinventar.md) | Verordnung über das Nachlassinventar |  | 2005-09-01 | 2018-01-01 |
 | [651.313](651.313%20Verordnung%20%C3%BCber%20Verg%C3%BCtungs-%2C%20Ausgleichs-%20und%20Verzugszinsen%20%28Zinsverordnung%29.md) | Verordnung über Vergütungs-, Ausgleichs- und Verzugszinsen | Zinsverordnung | 2014-01-01 | 2018-01-01 ([AG 2018/7-14](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1212/pdf_file)) |
-| [651.711](651.711%20Verordnung%20%C3%BCber%20die%20Quellensteuer%20%28QStV-AG%29.md) | Verordnung über die Quellensteuer | QStV-AG | 2006-01-01 | 2018-01-01 |
+| [651.711](651.711%20Verordnung%20%C3%BCber%20die%20Quellensteuer%20%28QStV-AG%29.md) | Verordnung über die Quellensteuer | QStV-AG | 2006-01-01 | 2019-01-01 |
