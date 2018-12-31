@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 74](https://img.shields.io/badge/Erlasse-74-A3261F)
+![Erlasse: 73](https://img.shields.io/badge/Erlasse-73-A3261F)
 
 ## Bereiche
 
@@ -21,7 +21,7 @@
 | [942](942%20Konsumentenschutz/) | Konsumentenschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="942%20Konsumentenschutz/942.010%20Verordnung%20%C3%BCber%20die%20Bekanntgabe%20von%20Preisen.md">942.010</a> Verordnung über die Bekanntgabe von Preisen</details> |
 | [943](943%20Handelshemmnisse/) | Handelshemmnisse | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="943%20Handelshemmnisse/943.010%20Interkantonale%20Vereinbarung%20zum%20Abbau%20technischer%20Handelshemmnisse%20%28IVTH%29.md">943.010</a> Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse<br>📄 <a href="943%20Handelshemmnisse/943.011%20Grossratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20zum%20Abbau%20technischer%E2%80%A6%20%28IVTH%29.md">943.011</a> Grossratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung zum Abbau technischer Handelshemmnisse (IVTH)</details> |
 | [944](944%20Konsumkredit/) | Konsumkredit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="944%20Konsumkredit/944.010%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Konsumkredit%20%28EV%20KKG%29.md">944.010</a> Einführungsverordnung zum Bundesgesetz über den Konsumkredit</details> |
-| [951](951%20Kantonalbank/) | Kantonalbank | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="951%20Kantonalbank/951.000%20Gesetz%20%C3%BCber%20die%20Appenzeller%20Kantonalbank%20%28KBG%29.md">951.000</a> Gesetz über die Appenzeller Kantonalbank<br>📄 <a href="951%20Kantonalbank/951.010%20Verordnung%20%C3%BCber%20die%20Appenzeller%20Kantonalbank.md">951.010</a> Verordnung über die Appenzeller Kantonalbank</details> |
+| [951](951%20Kantonalbank/) | Kantonalbank | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="951%20Kantonalbank/951.000%20Gesetz%20%C3%BCber%20die%20Appenzeller%20Kantonalbank%20%28KBG%29.md">951.000</a> Gesetz über die Appenzeller Kantonalbank</details> |
 | [963](963%20Feuerschutz%20und%20Elementarsch%C3%A4den/) | Feuerschutz und Elementarschäden | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📄 <a href="963%20Feuerschutz%20und%20Elementarsch%C3%A4den/963.100%20Gesetz%20%C3%BCber%20den%20Feuerschutz%20%28Feuerschutzgesetz%2C%20FSG%29.md">963.100</a> Gesetz über den Feuerschutz<br>📄 <a href="963%20Feuerschutz%20und%20Elementarsch%C3%A4den/963.110%20Verordnung%20zum%20Gesetz%20%C3%BCber%20den%20Feuerschutz%20%28Feuerschutzverordnung%2C%20FSV%29.md">963.110</a> Verordnung zum Gesetz über den Feuerschutz<br>📄 <a href="963%20Feuerschutz%20und%20Elementarsch%C3%A4den/963.111%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Verwendung%20des%20Feuerwehrfonds.md">963.111</a> Standeskommissionsbeschluss über die Verwendung des Feuerwehrfonds<br>📄 <a href="963%20Feuerschutz%20und%20Elementarsch%C3%A4den/963.112%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Feuerwehrersatzabgabe.md">963.112</a> Standeskommissionsbeschluss über die Feuerwehrersatzabgabe<br>📄 <a href="963%20Feuerschutz%20und%20Elementarsch%C3%A4den/963.401%20Standeskommissionsbeschluss%20%C3%BCber%20den%20Elementarschaden-Hilfsfonds.md">963.401</a> Standeskommissionsbeschluss über den Elementarschaden-Hilfsfonds</details> |
 
 ## Erlasse
