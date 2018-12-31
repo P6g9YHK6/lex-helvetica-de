@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [512.1](512.1%20Polizeigesetz%20%28PolG%29.md) | Polizeigesetz | PolG | 2005-01-01 | 2014-05-03 ([ZG 2014/015](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2283/pdf_file)) |
+| [512.1](512.1%20Polizeigesetz%20%28PolG%29.md) | Polizeigesetz | PolG | 2005-01-01 | 2019-01-01 ([ZG 2018/045](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2607/pdf_file)) |
 | [512.14](512.14%20Verordnung%20%C3%BCber%20die%20Ausr%C3%BCstung%20der%20Polizei.md) | Verordnung über die Ausrüstung der Polizei |  | 2008-01-01 | 2008-01-01 ([ZG 29/104](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/346/pdf_file)) |
 | [512.15](512.15%20Verordnung%20%C3%BCber%20Datenbearbeitungssysteme%20f%C3%BCr%20die%20Polizei.md) | Verordnung über Datenbearbeitungssysteme für die Polizei |  | 2009-01-01 | 2018-03-03 ([ZG 2018/008](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2570/pdf_file)) |
 | [512.2](512.2%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20Polizei%20%28Polizei-Organisationsgesetz%29.md) | Gesetz über die Organisation der Polizei | Polizei-Organisationsgesetz | 2008-01-01 | 2018-01-01 ([ZG 2017/052](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2530/pdf_file)) |
