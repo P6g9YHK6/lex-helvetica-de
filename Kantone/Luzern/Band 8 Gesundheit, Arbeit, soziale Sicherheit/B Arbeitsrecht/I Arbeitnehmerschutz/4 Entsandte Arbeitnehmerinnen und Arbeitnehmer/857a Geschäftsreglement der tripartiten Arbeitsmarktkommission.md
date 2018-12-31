@@ -3,7 +3,7 @@ canton: "LU"
 nr: "857a"
 title: "Geschäftsreglement der tripartiten Arbeitsmarktkommission"
 link: "https://srl.lu.ch/app/de/texts_of_law/857a"
-version_date: "2004-06-01"
+version_date: "2019-01-01"
 type: "Reglement"
 adopted: "2004-05-25"
 in_force_since: "2004-06-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Geschäftsreglement der tripartiten Arbeitsmarktkommission
 
-vom 25.05.2004 (Stand 01.06.2004)
+vom 25.05.2004 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -53,7 +53,7 @@ beschliesst:
 
 ## § 5 Protokolle <a id="art-5"></a>
 
-<sup>1</sup> Die mit der Kontrolle in den Betrieben betrauten Personen halten die von ihnen gemachten Feststellungen in einem Protokoll fest. Sie lassen das Protokoll unverzüglich von den kontrollierten Personen unterzeichnen und stellen es der Dienststelle Wirtschaft und Arbeit zu.
+<sup>1</sup> Die mit der Kontrolle in den Betrieben betrauten Personen halten die von ihnen gemachten Feststellungen in einem Protokoll fest. Sie lassen das Protokoll unverzüglich von den kontrollierten Personen unterzeichnen und stellen es dem Geschäftsfeld Wirtschaft und Arbeit des Sozialversicherungszentrums zu.
 
 ## § 6 Berichterstattung <a id="art-6"></a>
 
@@ -70,3 +70,4 @@ G 2004 325
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 25.05.2004 | 01.06.2004 | Erlass | Erstfassung | G 2004 325 |
+| 20.11.2018 | 01.01.2019 | § 5 Abs. 1 | geändert | G 2018-084 |
