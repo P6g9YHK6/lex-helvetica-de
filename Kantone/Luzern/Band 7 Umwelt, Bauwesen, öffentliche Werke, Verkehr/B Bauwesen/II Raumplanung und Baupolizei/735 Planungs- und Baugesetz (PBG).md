@@ -4,7 +4,7 @@ nr: "735"
 title: "Planungs- und Baugesetz"
 short: "PBG"
 link: "https://srl.lu.ch/app/de/texts_of_law/735"
-version_date: "2018-01-01"
+version_date: "2019-01-01"
 type: "Gesetz"
 adopted: "1989-03-07"
 in_force_since: "2004-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PBG)
 
-vom 07.03.1989 (Stand 01.01.2018)
+vom 07.03.1989 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -1592,31 +1592,13 @@ beschliesst:
 
 <sup>1</sup> Räume, die zum Aufenthalt von Menschen bestimmt sind, dürfen erst bezogen werden, wenn sie fertiggestellt und genügend ausgetrocknet sind, der Anschluss an die Trinkwasserversorgung und die Kanalisation vollzogen ist, keine Gefahr für Gesundheit und Sicherheit der Bewohner besteht und die Bedingungen und Auflagen der Baubewilligung, soweit möglich, erfüllt sind.
 
-### 5.8 Energie
+### 5.8
 
-#### § 163 Ausnützung der Energie <a id="art-163"></a>
+#### § 163 … <a id="art-163"></a>
 
-<sup>1</sup> Gesamtüberbauungen und Einzelbauten sind so zu erstellen, dass sie mit möglichst geringem Aufwand an Energie wirtschaftlich genutzt werden können und die Umweltbelastung möglichst klein gehalten wird.
+#### § 164 … <a id="art-164"></a>
 
-<sup>2</sup> Bei der Planung von Gesamtüberbauungen und Einzelbauten ist der Einfluss von Besonnung, Wind, Höhenlage, Nutzung, Form der Bauten usw. auf den Wärmehaushalt angemessen zu berücksichtigen.
-
-#### § 164 Isolation gegen Wärmeverlust <a id="art-164"></a>
-
-<sup>1</sup> Neubauten müssen die vorgeschriebenen Mindestanforderungen an die Wärmeisolation erfüllen.
-
-<sup>2</sup> Bei erheblichen Änderungen an bestehenden Bauten, welche die Mindestanforderungen an die Wärmeisolation nicht erfüllen, ist die Wärmeisolation zu verbessern, soweit dadurch weder wesentliche Nachteile noch unzumutbare Kosten entstehen. Dabei sind die für Neubauten geltenden Vorschriften sinngemäss anzuwenden. Abweichungen von diesen Vorschriften sind bei Einreichung des Baugesuches schriftlich zu begründen.
-
-<sup>3</sup> Der Regierungsrat regelt in einer Verordnung die Mindestanforderungen an die Wärmeisolation der Bauten. Er kann für bestimmte Bauten und Anlagen einen vereinfachten Nachweis vorsehen.
-
-#### § 165 Gemeinsame Heizzentralen und Fernheizwerke <a id="art-165"></a>
-
-<sup>1</sup> Bei Überbauungen mit mehr als 3000 m² anrechenbarer Geschossfläche kann die Gemeinde verlangen, dass eine Heizungsanlage mit gemeinsamer Zentrale erstellt wird, auch wenn sich das Bauland im Eigentum verschiedener Grundeigentümer befindet. Bei besonderen Verhältnissen wie starker Wohndichte, ungünstigen lufthygienischen oder energietechnischen Voraussetzungen kann sie dies bereits für Überbauungen mit einer kleineren anrechenbaren Geschossfläche fordern.
-
-<sup>2</sup> Im Einzugsgebiet von Fernheizwerken kann die Gemeinde in der Baubewilligung verlangen, dass Neubauten an diese anzuschliessen sind. Der Anschluss kann nur verfügt werden, wenn die Anschluss- und Betriebsgebühren öffentlicher Fernheizwerke oder die Wärmebezugspreise privater Fernheizwerke angemessen sind.
-
-<sup>3</sup> Die Anschluss- und Betriebsgebühren öffentlicher Fernheizwerke sind in einem rechtsetzenden Erlass der Gemeinde festzulegen. Über die Anschluss- und Betriebsgebühren wird in der Baubewilligung aufgrund der Gemeindevorschriften entschieden.
-
-<sup>4</sup> Die Festlegung und die Erhöhung der Wärmebezugspreise privater Fernheizwerke bedürfen der Bewilligung der Gemeinde.
+#### § 165 … <a id="art-165"></a>
 
 ### 5.9 Hochhäuser
 
@@ -2101,7 +2083,7 @@ beschliesst:
 
 [^art_227-2]: Der Kanton Luzern trat auf den 1. Januar 2014 der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB) [SRL Nr. [737](https://srl.lu.ch/data/737/de)] bei und passte auf dieses Datum hin das Planungs- und Baugesetze (PBG) an diese Vereinbarung an. Gemäss Teil III der Änderung des PBG vom 17. Juni 2013 (G 2013 490) gelten für die Gemeinden die im Folgenden aufgeführten älteren Bestimmungen des PBG, Stand 1. Juni 2013, bis zur gemeindeweisen Inkraftsetzung der neuen Bestimmungen durch den Regierungsrat weiter. Der Regierungsrat bezeichnet die Gemeinden, in denen die neuen Bestimmungen gelten, in einem separaten Beschluss (vgl. SRL Nr. [736a](https://srl.lu.ch/data/736a/de)). Der Regierungsrat erlässt den Beschluss mit der Bezeichnung der ersten Gemeinde, in der die neuen Bestimmungen gelten.
 
-### § A1-23 Zweck und Andwendungsbereich der Bauziffern
+### § A1-23 Zweck und Anwendungsbereich der Bauziffern
 
 <sup>1</sup> Zur Bestimmung der zulässigen maximalen und minimalen Nutzung in den Bauzonen können im Bau- und Zonenreglement Bauziffern festgelegt werden.
 
@@ -2622,3 +2604,7 @@ K 1989 376 | G 1989 97
 | 19.06.2017 | 01.01.2018 | § 208 Abs. 1<sup>bis</sup> | eingefügt | G 2017-104 |
 | 19.06.2017 | 01.01.2018 | § 224 Abs. 2 | eingefügt | G 2017-104 |
 | 19.06.2017 | 01.01.2018 | § 225a | eingefügt | G 2017-104 |
+| 04.12.2017 | 01.01.2019 | Titel 5.8 | aufgehoben | G 2018-055 |
+| 04.12.2017 | 01.01.2019 | § 163 | aufgehoben | G 2018-055 |
+| 04.12.2017 | 01.01.2019 | § 164 | aufgehoben | G 2018-055 |
+| 04.12.2017 | 01.01.2019 | § 165 | aufgehoben | G 2018-055 |
