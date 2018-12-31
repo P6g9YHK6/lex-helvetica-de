@@ -4,7 +4,7 @@ nr: "II E/2/1"
 title: "Korporationsverordnung"
 short: "KorpV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-E.2.1"
-version_date: "2017-07-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "2017-05-23"
 in_force_since: "2017-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (KorpV)
 
-Vom 23.05.2017 (Stand 01.07.2017)
+Vom 23.05.2017 (Stand 01.01.2019)
 
 Der Regierungsrat,
 
@@ -60,7 +60,7 @@ erlässt:
 
 ## 2. Pflichten der Korporationen
 
-### Art. 4 Berichterstattung <a id="art-4"></a>
+### Art. 4 Aufgabenerfüllung und Berichterstattung <a id="art-4"></a>
 
 <sup>1</sup> Die Korporationen erfüllen ihre statutarischen Aufgaben und unterbreiten der Aufsichtsbehörde unaufgefordert innert sechs Monaten nach Abschluss des Geschäftsjahres, in welchem statutengemäss eine Versammlung durchzuführen war, folgende Unterlagen über die statutarische Berichtsperiode:
 
@@ -69,6 +69,8 @@ erlässt:
 - c. die Berichte der Revisionsstelle, soweit eine solche zu bestellen ist.
 
 <sup>2</sup> Sie reichen auf Verlangen weitere Unterlagen ein.
+
+<sup>3</sup> Privatrechtliche Korporationen sind nicht verpflichtet, periodisch Bericht zu erstatten. Sie sowie Dritte im Verkehr mit diesen wenden sich bei Bedarf an die Aufsichtsbehörde.
 
 ### Art. 5 Informationspflicht <a id="art-5"></a>
 
@@ -95,9 +97,9 @@ erlässt:
 
 [^art_7-1]: GS III G/1
 
-### Art. 8 Verwendung von Korporationsdaten <a id="art-8"></a>
+### Art. 8 Korporationsdaten <a id="art-8"></a>
 
-<sup>1</sup> Die Aufsichtsbehörde verwaltet die für die Wahrnehmung der Aufsichtstätigkeit notwendigen Daten. Sie betreffen insbesondere Zweck und Art der Korporation, Adressen der verantwortlichen Personen, Gründungsdaten, Statuten, Rechnungsablagen, Bilanzzahlen sowie weitere zur Wahrnehmung der Aufsichtstätigkeit dienliche Sachverhalte (Bemerkungen zur Berichterstattung usw.).
+<sup>1</sup> Die Aufsichtsbehörde beschafft und verwaltet die für die Wahrnehmung der Aufsichtstätigkeit notwendigen Daten. Sie betreffen insbesondere Zweck und Art der Korporation, Adressen der verantwortlichen Personen, Gründungsdaten, Statuten, Rechnungsablagen, Bilanzzahlen sowie weitere zur Wahrnehmung der Aufsichtstätigkeit dienliche Sachverhalte (Bemerkungen zur Berichterstattung usw.).
 
 <sup>2</sup> Die Bekanntgabe von Daten ist beschränkt auf Adresse und Zweckbestimmung.
 
@@ -131,3 +133,7 @@ SBE 2017 07
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 23.05.2017 | 01.07.2017 | Erlass | Erstfassung | SBE 2017 07 |
+| 04.12.2018 | 01.01.2019 | Art. 4 | Sachüberschrift geänd. | SBE 2018 47 |
+| 04.12.2018 | 01.01.2019 | Art. 4 Abs. 3 | eingefügt | SBE 2018 47 |
+| 04.12.2018 | 01.01.2019 | Art. 8 | Sachüberschrift geänd. | SBE 2018 47 |
+| 04.12.2018 | 01.01.2019 | Art. 8 Abs. 1 | geändert | SBE 2018 47 |
