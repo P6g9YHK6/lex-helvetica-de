@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [514.1](514.1%20Bewaffnung/) | Bewaffnung. Persönliche Ausrüstung. Inspektion | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="514.1%20Bewaffnung/514.10%20Verordnung%20%C3%BCber%20die%20pers%C3%B6nliche%20Ausr%C3%BCstung%20der%20Armeeangeh%C3%B6rigen%20%28VPAA%29%20%282003%29.md">514.10</a> Verordnung vom 5. Dezember 2003 über die persönliche Ausrüstung der Armeeangehörigen (VPAA)<br>📄 <a href="514.1%20Bewaffnung/514.101%20Verordnung%20des%20VBS%20%C3%BCber%20die%20pers%C3%B6nliche%20Ausr%C3%BCstung%20der%20Armeeangeh%C3%B6rigen%20%28VPAA-VBS%29.md">514.101</a> Verordnung des VBS vom 9. Dezember 2003 über die persönliche Ausrüstung der Armeeangehörigen (VPAA-VBS)</details> |
+| [514.1](514.1%20Bewaffnung/) | Bewaffnung. Persönliche Ausrüstung. Inspektion | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="514.1%20Bewaffnung/514.10%20Verordnung%20%C3%BCber%20die%20pers%C3%B6nliche%20Ausr%C3%BCstung%20der%20Armeeangeh%C3%B6rigen%20%28VPAA%29.md">514.10</a> Verordnung vom 21. November 2018 über die persönliche Ausrüstung der Armeeangehörigen (VPAA)</details> |
 | [514.2](514.2%20Armeematerial/) | Armeematerial | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="514.2%20Armeematerial/514.20%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Beschaffung%2C%20die%20Nutzung%E2%80%A6%20%28Materialverordnung%20VBS%2C%20MatV%29.md">514.20</a> Verordnung des VBS vom 26. März 2018 über die Beschaffung, die Nutzung und die Ausserdienststellung von Material (Materialverordnung VBS, MatV)<br>📄 <a href="514.2%20Armeematerial/514.28%20Verordnung%20%C3%BCber%20die%20Feldzeichen%20in%20der%20Armee%20%28Feldzeichenverordnung%29.md">514.28</a> Verordnung vom 10. September 2003 über die Feldzeichen in der Armee (Feldzeichenverordnung)</details> |
 | [514.3](514.3%20Fahrzeuge/) | Fahrzeuge | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="514.3%20Fahrzeuge/514.31%20Verordnung%20%C3%BCber%20die%20Fahrzeuge%20des%20Bundes%20und%20ihre%20F%C3%BChrer%20und%20F%C3%BChrerinnen%20%28VFBF%29.md">514.31</a> Verordnung vom 23. Februar 2005 über die Fahrzeuge des Bundes und ihre Führer und Führerinnen (VFBF)</details> |
 | [514.4](514.4%20Armeetiere/) | Armeetiere | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="514.4%20Armeetiere/514.42%20Verordnung%20%C3%BCber%20die%20Armeetiere.md">514.42</a> Verordnung vom 26. März 2014 über die Armeetiere<br>📄 <a href="514.4%20Armeetiere/514.421%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Armeetiere.md">514.421</a> Verordnung des VBS vom 27. März 2014 über die Armeetiere</details> |
