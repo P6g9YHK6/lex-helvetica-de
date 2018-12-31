@@ -3,7 +3,7 @@ canton: "GL"
 nr: "V A/11/2"
 title: "Polizeiverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-A.11.2"
-version_date: "2014-09-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "2008-04-29"
 in_force_since: "2002-10-29"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Polizeiverordnung
 
-Vom 29.04.2008 (Stand 01.09.2014)
+Vom 29.04.2008 (Stand 01.01.2019)
 
 Der Regierungsrat,
 
@@ -179,13 +179,11 @@ verordnet:
 
 ### Art. 21 Arbeitszeit <a id="art-21"></a>
 
-<sup>1</sup> Bei der Kantonspolizei wird täglich 8,5 Stunden nach festen Arbeitszeiten gearbeitet.
+<sup>1</sup> …
 
 <sup>2</sup> Korpsangehörige können auch zu unregelmässigen Zeiten sowie an Feiertagen und arbeitsfreien Tagen zum Einsatz aufgeboten werden.
 
-<sup>3</sup> Der Polizeikommandant regelt die Einzelheiten der Arbeits- und Dienstplanung. Er kann in besonderen Fällen die Anwendung der Bestimmungen des kantonalen Arbeitszeitreglementes[^art_21-1] vorsehen.
-
-[^art_21-1]: GS [II A/6/7](https://gesetze.gl.ch/data/II-A.6.7/de)
+<sup>3</sup> Der Polizeikommandant regelt die Einzelheiten der Arbeits- und Dienstplanung.
 
 ### Art. 22 Ausgleichsruhetage <a id="art-22"></a>
 
@@ -197,23 +195,23 @@ verordnet:
 
 ### Art. 23 Bezug von Ausgleichsruhetagen <a id="art-23"></a>
 
-<sup>1</sup> Ausgleichsruhetage sind grundsätzlich innerhalb eines Monats zu beziehen. Sie beginnen um 06.00 Uhr eines Tages und enden um 06.00 Uhr des nächsten Tages.
+<sup>1</sup> Ausgleichsruhetage sind grundsätzlich innerhalb eines Monats zu beziehen.
 
 <sup>2</sup> Über den Zeitpunkt des Bezuges befindet das Polizeikommando im Rahmen der Arbeits- und Dienstplanung. Es berücksichtigt nach Möglichkeit die Wünsche und Bedürfnisse der Korpsangehörigen, wobei der Dienstbetrieb vorgeht.
 
-<sup>3</sup> Ausgleichsruhetage für an den arbeitsfreien Nachmittagen des 24. und 31. Dezember geleisteten Dienst können beliebig bezogen werden. Gleiches gilt für den Ausgleich der um eine Stunde reduzierten Arbeitszeit vor dem Fahrtsfest, dem Karfreitag, der Auffahrt, dem 1. August und dem 1. November sowie des infolge der festen täglichen Arbeitszeit von 8,5 Stunden zusätzlich geleisteten Dienstes von 0,5 Stunden wöchentlich.
+<sup>3</sup> …
 
 ### Art. 24 Mehrstunden <a id="art-24"></a>
 
-<sup>1</sup> Geleistete Mehrstunden sind grundsätzlich mit Freizeit von gleicher Dauer zu kompensieren, wobei höchstens 40 Mehrstunden auf ein neues Kalenderjahr übertragen werden dürfen.
+<sup>1</sup> Geleistete Mehrstunden sind grundsätzlich mit Freizeit von gleicher Dauer zu kompensieren.
 
 <sup>2</sup> Die Kompensation von Mehrstunden ist mit dem Polizeikommando frühzeitig abzusprechen.
 
 ### Art. 25 Abwesenheiten, Urlaube <a id="art-25"></a>
 
-<sup>1</sup> Abwesenheiten für private Zwecke (gelegentliche Arzt- und Zahnarztbesuche usw.) gelten nicht als Arbeitszeit und haben grundsätzlich ausserhalb derselben zu erfolgen.
+<sup>1</sup> …
 
-<sup>2</sup> Der Bezug von bezahlten Urlaubstagen gemäss Artikel 30 Absatz 1 der Personalverordnung[^art_25-1] ist so früh wie möglich mit dem Polizeikommando abzusprechen.
+<sup>2</sup> Der Bezug von bezahlten Urlaubstagen gemäss Artikel 16 der Personalverordnung[^art_25-1] ist so früh wie möglich mit dem Polizeikommando abzusprechen.
 
 <sup>3</sup> Unbezahlter Urlaub bis zu einem Monat kann vom Polizeikommandanten gewährt werden, wenn die betrieblichen Verhältnisse es gestatten.
 
@@ -357,3 +355,10 @@ SBE X/7 458
 | 03.07.2014 | 01.09.2014 | Art. 31b | eingefügt | SBE 2014 57 |
 | 03.07.2014 | 01.09.2014 | Art. 31c | eingefügt | SBE 2014 57 |
 | 03.07.2014 | 01.09.2014 | Titel 7. | geändert | SBE 2014 57 |
+| 19.06.2018 | 01.01.2019 | Art. 21 Abs. 1 | aufgehoben | SBE 2018 16 |
+| 19.06.2018 | 01.01.2019 | Art. 21 Abs. 3 | geändert | SBE 2018 16 |
+| 19.06.2018 | 01.01.2019 | Art. 23 Abs. 1 | geändert | SBE 2018 16 |
+| 19.06.2018 | 01.01.2019 | Art. 23 Abs. 3 | aufgehoben | SBE 2018 16 |
+| 19.06.2018 | 01.01.2019 | Art. 24 Abs. 1 | geändert | SBE 2018 16 |
+| 19.06.2018 | 01.01.2019 | Art. 25 Abs. 1 | aufgehoben | SBE 2018 16 |
+| 19.06.2018 | 01.01.2019 | Art. 25 Abs. 2 | geändert | SBE 2018 16 |
