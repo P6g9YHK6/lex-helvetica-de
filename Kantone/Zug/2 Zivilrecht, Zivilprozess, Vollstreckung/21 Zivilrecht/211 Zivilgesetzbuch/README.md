@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [211.1](211.1%20Gesetz%20betreffend%20die%20Einf%C3%BChrung%20des%20Schweizerischen%20Zivilgesetzbuches%20f%C3%BCr%20den%20Kanton%20Zug%20%28EG%20ZGB%29.md) | Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug | EG ZGB | 2007-01-01 | 2018-01-01 ([ZG 2017/075](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2555/pdf_file)) |
+| [211.1](211.1%20Gesetz%20betreffend%20die%20Einf%C3%BChrung%20des%20Schweizerischen%20Zivilgesetzbuches%20f%C3%BCr%20den%20Kanton%20Zug%20%28EG%20ZGB%29.md) | Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug | EG ZGB | 2007-01-01 | 2019-01-01 ([ZG 2018/053](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2615/pdf_file)) |
