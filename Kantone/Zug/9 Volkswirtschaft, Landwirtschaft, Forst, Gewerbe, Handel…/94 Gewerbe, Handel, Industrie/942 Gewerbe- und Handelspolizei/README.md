@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [942.11](942.11%20Vollziehungsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20das%20Messwesen.md) | Vollziehungsverordnung zur Bundesgesetzgebung über das Messwesen |  | 1999-01-01 | 2016-01-01 ([ZG 2015/015](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2359/pdf_file)) |
+| [942.11](942.11%20Vollziehungsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20das%20Messwesen.md) | Vollziehungsverordnung zur Bundesgesetzgebung über das Messwesen |  | 1999-01-01 | 2019-01-01 ([ZG 2018/060](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2622/pdf_file)) |
 | [942.12](942.12%20Verwaltungsvereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20im%20Bereich%20Messwesen%20%28Messwesen-Vereinbarung%29.md) | Verwaltungsvereinbarung über die Zusammenarbeit im Bereich Messwesen | Messwesen-Vereinbarung | 2007-01-01 | 2007-01-01 ([ZG 29/163](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/405/pdf_file)) |
 | [942.22](942.22%20Interkantonale%20Vereinbarung%20zum%20Abbau%20technischer%20Handelshemmnisse%20%28IVTH%29.md) | Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse | IVTH | 2001-04-07 | 2001-04-07 ([ZG 27/13](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1055/pdf_file)) |
 | [942.31](942.31%20Ruhetags-%20und%20Laden%C3%B6ffnungsgesetz.md) | Ruhetags- und Ladenöffnungsgesetz |  | 2004-01-01 | 2008-05-10 ([ZG 29/147](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/389/pdf_file)) |
