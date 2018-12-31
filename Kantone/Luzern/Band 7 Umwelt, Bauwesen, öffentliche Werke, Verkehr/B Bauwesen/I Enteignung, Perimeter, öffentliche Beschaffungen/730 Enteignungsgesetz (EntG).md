@@ -4,7 +4,7 @@ nr: "730"
 title: "Enteignungsgesetz"
 short: "EntG"
 link: "https://srl.lu.ch/app/de/texts_of_law/730"
-version_date: "2018-01-01"
+version_date: "2019-01-01"
 type: "Gesetz"
 adopted: "1970-06-29"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EntG)
 
-vom 29.06.1970 (Stand 01.01.2018)
+vom 29.06.1970 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -347,11 +347,11 @@ beschliesst:
 - h. Rückforderungsrecht des Enteigneten und die damit zusammenhängenden Begehren (§ 75);
 - i. alle anderen Begehren, die der Schätzungskommission in diesem Gesetz oder durch Vereinbarung zum Entscheid übertragen werden.
 
+<sup>1<sup>bis</sup></sup> Der Präsident der Schätzungskommission entscheidet in sämtlichen Verfahren, die ohne Entscheid in der Sache beendet werden können.
+
 <sup>2</sup> Sind der Schätzungskommission in anderen Gesetzen weitere Aufgaben übertragen, so gelten, unter Vorbehalt abweichender Vorschriften, sinngemäss die Bestimmungen dieses Gesetzes.
 
-<sup>3</sup> Die Schätzungskommission entscheidet selber über ihre Zuständigkeit. Der Entscheid ist rekursfähig[^art_40-1].
-
-[^art_40-1]: Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (G XVIII 193), ist der Ausdruck «rekursfähig» überholt; neue Bezeichnung: «beschwerdefähig».
+<sup>3</sup> Die Schätzungskommission entscheidet selber über ihre Zuständigkeit. Der Entscheid ist beschwerdefähig.
 
 ### § 40a … <a id="art-40a"></a>
 
