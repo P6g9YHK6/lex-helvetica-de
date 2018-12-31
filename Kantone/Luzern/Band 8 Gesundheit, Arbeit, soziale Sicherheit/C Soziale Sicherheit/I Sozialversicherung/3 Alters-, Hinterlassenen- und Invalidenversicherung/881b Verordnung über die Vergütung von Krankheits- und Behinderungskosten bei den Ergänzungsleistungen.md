@@ -3,7 +3,7 @@ canton: "LU"
 nr: "881b"
 title: "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 link: "https://srl.lu.ch/app/de/texts_of_law/881b"
-version_date: "2016-01-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "2010-12-03"
 in_force_since: "2011-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen
 
-vom 03.12.2010 (Stand 01.01.2016)
+vom 03.12.2010 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -42,7 +42,7 @@ beschliesst:
 
 ### § 3 Auszahlung <a id="art-3"></a>
 
-<sup>1</sup> In Rechnung gestellte Krankheits-, Behinderungs- und Hilfsmittelkosten, die noch nicht bezahlt sind, kann die Ausgleichskasse Luzern direkt dem Rechnungssteller oder der Rechnungsstellerin vergüten.
+<sup>1</sup> In Rechnung gestellte Krankheits-, Behinderungs- und Hilfsmittelkosten, die noch nicht bezahlt sind, kann das Sozialversicherungszentrum direkt dem Rechnungssteller oder der Rechnungsstellerin vergüten.
 
 <sup>2</sup> Kosten von total weniger als 50 Franken werden halbjährlich vergütet.
 
@@ -106,11 +106,11 @@ beschliesst:
 
 <sup>2</sup> Für die Vergütung sind der UV/MV/IV-Tarif über die Honorierung zahnärztlicher Leistungen und der UV/MV/IV-Tarif für zahntechnische Arbeiten massgebend. Rechnungen und Kostenvoranschläge sind nach den entsprechenden Tarifpositionen zu gliedern. Sie haben den Namen des behandelnden Zahnarztes oder der behandelnden Zahnärztin zu enthalten.
 
-<sup>3</sup> Liegen die Kosten einer Zahnbehandlung (inkl. Labor) voraussichtlich höher als 600 Franken, ist der Ausgleichskasse Luzern vor der Behandlung ein detaillierter Kostenvoranschlag (inkl. Labor) einzureichen. Wurde eine Behandlung von über 600 Franken ohne genehmigten Kostenvoranschlag durchgeführt, werden höchstens 600 Franken vergütet. Eine höhere Vergütung ist möglich, wenn der oder die Versicherte nachweisen kann, dass eine höhere Vergütung aufgrund einer notwendigen, zweckmässigen und wirtschaftlichen Behandlung gerechtfertigt war.
+<sup>3</sup> Liegen die Kosten einer Zahnbehandlung (inkl. Labor) voraussichtlich höher als 600 Franken, ist dem Sozialversicherungszentrum vor der Behandlung ein detaillierter Kostenvoranschlag (inkl. Labor) einzureichen. Wurde eine Behandlung von über 600 Franken ohne genehmigten Kostenvoranschlag durchgeführt, werden höchstens 600 Franken vergütet. Eine höhere Vergütung ist möglich, wenn der oder die Versicherte nachweisen kann, dass eine höhere Vergütung aufgrund einer notwendigen, zweckmässigen und wirtschaftlichen Behandlung gerechtfertigt war.
 
 <sup>4</sup> Kieferorthopädische Behandlungen bei Kindern und Jugendlichen bis zu 18 Jahren können vergütet werden, wenn die Kriterien der Behandlungsempfehlungen der Vereinigung der Kantonszahnärzte und Kantonszahnärztinnen der Schweiz im Bereich Ergänzungsleistungen erfüllt sind. Kieferorthopädische Behandlungen im Erwachsenenalter werden nicht vergütet.
 
-<sup>5</sup> Die Ausgleichskasse Luzern kann die Vergütung um maximal 20 Prozent kürzen, wenn die Zahnbehandlung auf wiederholte Vernachlässigung der üblichen Prophylaxe zurückzuführen ist.
+<sup>5</sup> Das Sozialversicherungszentrum kann die Vergütung um maximal 20 Prozent kürzen, wenn die Zahnbehandlung auf wiederholte Vernachlässigung der üblichen Prophylaxe zurückzuführen ist.
 
 [^art_10-1]: zu beziehen bei der Suva, Schweizerische Unfallversicherungsanstalt, Abteilung Medizinaltarife, Postfach 4358, 6002 Luzern
 
@@ -168,7 +168,7 @@ beschliesst:
 - a. nicht im gleichen Haushalt lebt oder
 - b. nicht über eine anerkannte Spitex-Organisation eingesetzt wird.
 
-<sup>5</sup> Die Ausgleichskasse Luzern kann zur Prüfung der Notwendigkeit und des Umfangs der hauswirtschaftlichen Hilfe und Betreuung Zusatzabklärungen veranlassen.
+<sup>5</sup> Das Sozialversicherungszentrum kann zur Prüfung der Notwendigkeit und des Umfangs der hauswirtschaftlichen Hilfe und Betreuung Zusatzabklärungen veranlassen.
 
 <sup>6</sup> Eine Vergütung setzt voraus, dass für die pflegende oder betreuende Person Beiträge an die obligatorischen Sozialversicherungen (AHV, IV, EO, ALV, FAK, UV, BV) abgerechnet werden. Die Beiträge der gepflegten oder betreuten Person an die obligatorischen Sozialversicherungen werden im Rahmen des Höchstbetrages vergütet.
 
@@ -213,7 +213,7 @@ beschliesst:
 
 ### § 19 Betreutes Wohnen <a id="art-19"></a>
 
-<sup>1</sup> Die Kosten für betreutes Wohnen werden vergütet, sofern die Betreuung durch eine von der Ausgleichskasse Luzern anerkannte öffentliche oder gemeinnützige Institution erfolgt. Pro Kalenderjahr werden maximal 4800 Franken vergütet.
+<sup>1</sup> Die Kosten für betreutes Wohnen werden vergütet, sofern die Betreuung durch eine vom Sozialversicherungszentrum anerkannte öffentliche oder gemeinnützige Institution erfolgt. Pro Kalenderjahr werden maximal 4800 Franken vergütet.
 
 ### § 20 Transportkosten <a id="art-20"></a>
 
@@ -278,7 +278,7 @@ G 2010 331
 
 ## Anhänge
 
-- [Anhang 1: Liste der Hilfsmittel und Hilfsgeräte gemäss § 21](https://srl.lu.ch/api/annex_document_dictionaries/142)
+- [Anhang 1: Liste der Hilfsmittel und Hilfsgeräte gemäss § 21](https://srl.lu.ch/api/annex_document_dictionaries/1706)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -294,3 +294,8 @@ G 2010 331
 | 10.11.2015 | 01.01.2016 | § 15 Abs. 4 | geändert | G 2015 321 |
 | 10.11.2015 | 01.01.2016 | § 17 Abs. 2<sup>bis</sup> | eingefügt | G 2015 321 |
 | 10.11.2015 | 01.01.2016 | § 18 Abs. 1<sup>bis</sup> | eingefügt | G 2015 321 |
+| 20.11.2018 | 01.01.2019 | § 3 Abs. 1 | geändert | G 2018-090 |
+| 20.11.2018 | 01.01.2019 | § 10 Abs. 3 | geändert | G 2018-090 |
+| 20.11.2018 | 01.01.2019 | § 10 Abs. 5 | geändert | G 2018-090 |
+| 20.11.2018 | 01.01.2019 | § 15 Abs. 5 | geändert | G 2018-090 |
+| 20.11.2018 | 01.01.2019 | § 19 Abs. 1 | geändert | G 2018-090 |
