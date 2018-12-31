@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [142.1](142.1%20Gesetz%20%C3%BCber%20den%20interkommunalen%20Finanzausgleich%20%28IFAG%29.md) | Gesetz über den interkommunalen Finanzausgleich | IFAG | 2003-01-01 | 2011-01-01 ([FR 2009_123](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/649/pdf_file)) |
+| [142.1](142.1%20Gesetz%20%C3%BCber%20den%20interkommunalen%20Finanzausgleich%20%28IFAG%29.md) | Gesetz über den interkommunalen Finanzausgleich | IFAG | 2003-01-01 | 2019-01-01 |
 | [142.11](142.11%20Verordnung%20%C3%BCber%20den%20interkommunalen%20Finanzausgleich%20im%20Jahr%202019%20%28IFAV%202019%29.md) | Verordnung über den interkommunalen Finanzausgleich im Jahr 2019 | IFAV 2019 | 2006-01-01 | 2019-01-01 ([FR 2018_073](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5237/pdf_file)) |
