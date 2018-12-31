@@ -4,222 +4,242 @@ nr: "774"
 title: "Kantonale Energieverordnung"
 short: "KEnV"
 link: "https://srl.lu.ch/app/de/texts_of_law/774"
-version_date: "2014-01-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "2018-09-25"
 in_force_since: "2004-07-01"
 source_format: "lexwork"
 ---
 
-# Energieverordnung
+# Kantonale Energieverordnung
 
-vom 11.12.1990 (Stand 01.01.2014)
+(KEnV)
+
+vom 25.09.2018 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 164 Absatz 3 des Planungs- und Baugesetzes vom 7. März 1989[^preamble-1] und die §§ 5 Absatz 1, 6, 7, 11 Absatz 2, 12 Absatz 4, 16 Absatz 1 und 23 des Energiegesetzes vom 7. März 1989[^preamble-2],
+gestützt auf die §§ 8, 10 Absätze 1 und 2, 12 Absatz 4, 13 Absatz 4, 14 Absatz 5, 15 Absätze 2 und 3, 18 Absatz 2, 19 Absatz 3, 20 Absatz 3, 24 Absatz 3, 26 Absatz 1, 28 Absatz 3, 30 Absätze 1 und 3 sowie 32 Absatz 2 des Kantonalen Energiegesetzes vom 4. Dezember 2017[^preamble-1],
 
-auf Antrag des Volkswirtschaftsdepartementes,
+auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
 
 beschliesst:
 
-[^preamble-1]: SRL Nr. [735](https://srl.lu.ch/data/735/de)
-[^preamble-2]: SRL Nr. [773](https://srl.lu.ch/data/773/de)
+[^preamble-1]: SRL Nr. [773](https://srl.lu.ch/data/773/de)
 
-## 1 Zuständigkeit
+## 1 Allgemeine Bestimmungen
 
-### § 1 <a id="art-1"></a>
+### § 1 Technische Anforderungen <a id="art-1"></a>
 
-<sup>1</sup> Das Bau-, Umwelt- und Wirtschaftsdepartement ist das zuständige Departement nach dem Energiegesetz vom 7. März 1989[^art_1-1].
+<sup>1</sup> Massnahmen gemäss dieser Verordnung sind nach dem Stand der Technik zu planen und auszuführen. Soweit nichts anderes bestimmt ist, gelten als Stand der Technik die Anforderungen und Rechenmethoden der geltenden Normen und Empfehlungen der Fachorganisationen sowie der Konferenz der kantonalen Energiedirektoren und der Energiefachstellenkonferenz. Diese werden regelmässig vom Bau-, Umwelt- und Wirtschaftsdepartement bezeichnet und öffentlich publiziert.
 
-<sup>2</sup> Die Dienststelle Umwelt und Energie
+### § 2 Zuständige Dienststelle <a id="art-2"></a>
 
-- a. bearbeitet energiewirtschaftliche und energietechnische Fragen innerhalb der kantonalen Verwaltung,
-- b. koordiniert die Tätigkeiten des Kantons im Bereich der Energie,
-- c. ist die Kontaktstelle zu den für die Energie zuständigen Bundesstellen, zu den Gemeinden , den Fachschulen, den privaten Fachorganisationen und zu den Unternehmungen der Energiewirtschaft,
-- d. bewilligt Ausnahmen im Sinn von § 20 des Energiegesetzes,
-- e. erlässt eine Vollzugsrichtlinie zu den energetischen Bauvorschriften.
+<sup>1</sup> Die Dienststelle Umwelt und Energie nimmt die in § 30 Absatz 3 des Kantonalen Energiegesetzes (KEnG) vom 4. Dezember 2017[^art_2-1] (im Folgenden Gesetz) der zuständigen Dienststelle übertragenen Aufgaben wahr.
 
-[^art_1-1]: SRL Nr. [773](https://srl.lu.ch/data/773/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_2-1]: SRL Nr. [773](https://srl.lu.ch/data/773/de)
 
-## 2 Energiesparmassnahmen
+## 2 Energieplanung und -versorgung
 
-### 2.1 Allgemeines
+### § 3 Kommunale Energieplanung <a id="art-3"></a>
 
-#### § 2 Grundsätze <a id="art-2"></a>
+<sup>1</sup> Die Gemeinden führen einen auf ihre Verhältnisse abgestimmten «Energiestadt»-Prozess oder ein vergleichbares Verfahren durch und prüfen allfällige Massnahmen.
 
-<sup>1</sup> Energieverluste von beheizten, gekühlten oder klimatisierten Gebäuden und Räumen sind, soweit technisch möglich, durch eine gute Wärmedämmung und geringe Luftdurchlässigkeit der Gebäudehülle zu vermeiden.
+<sup>2</sup> Besteht ergänzend dazu Bedarf für eine weiter gehende kommunale Energieplanung, kann diese aufbauend auf dem «Energiestadt»-Prozess insbesondere folgende Inhalte aufweisen:
 
-<sup>2</sup> Bei Heizungs-, Lüftungs-, Klima- und Warmwasserbereitungsanlagen und bei gewerblichen und industriellen Kühlanlagen sind die Erzeugungs-, Speicher- und Verteil-verluste, soweit technisch möglich, geringzuhalten. Zudem ist der Verbrauch von elektrischer Energie durch die Wahl sparsamer Apparate und Verfahren und durch Anwendung geeigneter Steuer- und Regelkonzepte, soweit technisch möglich, tiefzuhalten.
+- a. Ziele und Grundsätze für die kommunale Energieversorgung in Abstimmung mit der räumlichen Entwicklung, unter Berücksichtigung der Ziele des Kantonalen Energiegesetzes, der kantonalen Energiestrategie und der übergeordneten Energie- und Raumplanung,
+- b. energierelevante Grundsätze für die Siedlungsentwicklung,
+- c. Bilanzierung des Energieverbrauchs und der Energienutzung (Ist-Soll-Vergleich und Handlungsbedarf),
+- d. Festlegung der Massnahmen zur Steigerung der Energieeffizienz und zur Reduktion des Energieverbrauchs,
+- e. Festlegung der Massnahmen zur Begrenzung des Verbrauchs fossiler Energieträger,
+- f. Festlegung der prioritären Versorgungsgebiete für die verschiedenen Erzeugungs-, Verteilungs- und Nutzungssysteme,
+- g. Festlegung der prioritären Standorte für grössere Energieanlagen sowie grosse oder wichtige Verteilinfrastrukturen für leitungsgebundene Energieträger,
+- h. Umgang mit gemeindeeigenen Bauten und Anlagen.
 
-<sup>3</sup> Haustechnische Anlagen sind fachgerecht zu warten und zu betreiben.
+<sup>3</sup> Die in Absatz 2 erwähnten Inhalte können Gegenstand eines Konzepts oder eines behördenverbindlichen Richtplans bilden und, sofern zweckmässig, in der Nutzungsplanung umgesetzt werden.
 
-#### § 3 Stand der Technik <a id="art-3"></a>
+### § 4 Thermische Netze <a id="art-4"></a>
 
-<sup>1</sup> Die gemäss dieser Verordnung notwendigen energetischen und raumlufthygienischen Massnahmen sind nach dem Stand der Technik zu planen und auszuführen. Soweit das Energiegesetz und diese Verordnung nichts anderes bestimmen, gelten als Stand der Technik die Anforderungen und Rechenmethoden der geltenden Normen und Empfehlungen der Fachorganisationen sowie der Konferenz der kantonalen Energiedirektoren und der Energiefachstellenkonferenz. Diese werden regelmässig vom Bau-, Umwelt- und Wirtschaftsdepartement bezeichnet und öffentlich publiziert.
+<sup>1</sup> Wird gleichzeitig mit dem Baubewilligungsverfahren für ein thermisches Netz ein Enteignungsverfahren durchgeführt, erfolgt eine gemeinsame öffentliche Auflage aller Gesuchsunterlagen. Der Regierungsrat erlässt zusammen mit seinem Entscheid über das Enteignungsrecht allfällige Bewilligungen und Verfügungen aller kantonalen Stellen und eröffnet die Baubewilligung der Gemeinde.
 
-#### § 4 Mustervorschriften der Kantone im Energiebereich <a id="art-4"></a>
+### § 5 Energiebezugsfläche <a id="art-5"></a>
 
-<sup>1</sup> Für den Wärmeschutz von Gebäuden, die Anforderungen an haustechnische Anlagen und den Höchstanteil an nichterneuerbaren Energien bei Neubauten gelten die im Anhang dieser Verordnung aufgeführten Mustervorschriften der Kantone im Energiebereich (MuKEn) vom 4. April 2008.
+<sup>1</sup> Die Energiebezugsfläche berechnet sich nach der SIA-Norm 380 über die Grundlagen für energetische Berechnungen von Gebäuden.
 
-<sup>2</sup> …
+## 3 Energienutzung
 
-#### § 4a Wärmeschutz <a id="art-4a"></a>
+### 3.1 Gebäude
 
-<sup>1</sup> Als Neubauten im Sinn von § 164 Absatz 1 des Planungs- und Baugesetzes vom 7. März 1989[^art_4a-1] (PBG) gelten auch Anbauten und neubauähnliche Änderungen an bestehenden Bauten.
+#### § 6 Mustervorschriften der Kantone im Energiebereich <a id="art-6"></a>
 
-<sup>2</sup> Als erheblich im Sinn von § 164 Absatz 2 PBG gelten Änderungen an bestehenden Bauten,
+<sup>1</sup> Für die folgenden Bereiche gelten die im Anhang 1 aufgeführten Mustervorschriften der Kantone im Energiebereich (MuKEn):
 
-- a. wenn die voraussichtlichen Baukosten 200 000 Franken oder 30 Prozent des Gebäudeversicherungswertes überschreiten oder
-- b. wenn mit der neuen Nutzung eine Erhöhung der Raumlufttemperatur verbunden und dadurch ein höherer Energieverbrauch zu erwarten ist.
+- a. Wärmeschutz von Gebäuden,
+- b. Anforderungen an gebäudetechnische Anlagen,
+- c. Anforderungen an die Deckung des Wärmebedarfs von Neubauten,
+- d. erneuerbare Wärme beim Wärmeerzeugerersatz,
+- e. elektrische Energie (SIA-Norm 387/4),
+- f. Sanierungspflicht zentrale Elektroheizungen,
+- g. verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung in Neubauten und bei wesentlichen Erneuerungen,
+- h. Betriebsoptimierung.
 
-[^art_4a-1]: SRL Nr. [735](https://srl.lu.ch/data/735/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+#### § 7 Wärmeschutz <a id="art-7"></a>
 
-#### § 5 Inbetriebsetzung und Abnahme haustechnischer Anlagen <a id="art-5"></a>
+<sup>1</sup> Das Gesuch um Erleichterung oder Befreiung bei den Anforderungen an den Wärmeschutz gemäss § 11 Absatz 4 des Gesetzes ist mit dem Baugesuch einzureichen und zu begründen. Es sind angemessene Wärmeschutzmassnahmen aufzuzeigen.
 
-<sup>1</sup> Der Ersteller hat die haustechnischen Anlagen fachgerecht in Betrieb zu setzen und einzuregulieren.
+<sup>2</sup> Die Gemeinde entscheidet über das Gesuch im Rahmen des Baubewilligungsverfahrens.
 
-<sup>2</sup> Der Planer hat die haustechnischen Anlagen abzunehmen, die Einhaltung der energierechtlichen Vorschriften zu überprüfen und in einem Abnahmeprotokoll zu bestätigen. Er hat das Abnahmeprotokoll der Baubewilligungsbehörde auf Verlangen einzureichen.
+<sup>3</sup> Wo dies nötig ist, kann die Gemeinde für die Prüfung der Berechnung des Wärmeschutzes auf Kosten der Bauherrschaft aussenstehende Fachleute zuziehen.
 
-### 2.2 Öl- und Gasbrenner
+#### § 8 Gebäudeenergieausweis <a id="art-8"></a>
 
-#### § 6 … <a id="art-6"></a>
+<sup>1</sup> GEAK-pflichtig im Sinn von § 10 Absatz 1 des Gesetzes sind Gebäude der Kategorien I bis IV gemäss SIA-Norm 380/1.
 
-#### § 7 … <a id="art-7"></a>
+<sup>2</sup> Eigentümerinnen und Eigentümer, die für Sanierungsmassnahmen an der Gebäudehülle eine Finanzhilfe nach § 10 Absatz 2 des Gesetzes beantragen, haben zusammen mit dem Beitragsgesuch einen gültigen Gebäudeenergieausweis mit Beratungsbericht (GEAK Plus) für das betreffende Gebäude einzureichen, soweit der GEAK Plus für diese Gebäudekategorie zur Verfügung steht und die Finanzhilfe 10 000 Franken übersteigt.
 
-#### § 8 … <a id="art-8"></a>
+<sup>3</sup> Die Dienststelle Umwelt und Energie ist für den Vollzug der Vorschriften zum Gebäudeenergieausweis zuständig. Sie kann andere kantonale Stellen beiziehen. Bei Neubauten ist der Gebäudeenergieausweis im Rahmen des Baubewilligungsverfahrens zusammen mit der Ausführungsbestätigung gemäss § 28 von der Baubewilligungsbehörde einzuverlangen.
 
-#### § 9 … <a id="art-9"></a>
+#### § 9 Ortsfeste elektrische Widerstandsheizungen <a id="art-9"></a>
 
-#### § 10 … <a id="art-10"></a>
+<sup>1</sup> Von § 12 des Gesetzes erfasst sind ausschliesslich ortsfeste elektrische Widerstandsheizungen zur Gebäudebeheizung, nicht dagegen jene zur Bereitstellung produktionsnotwendiger Energie.
 
-#### § 11 Messgeräte <a id="art-11"></a>
+#### § 10 Messgeräte <a id="art-10"></a>
 
-<sup>1</sup> Öl- und Gasbrenner sind mit Betriebsstundenzählern auszurüsten. Die Betriebsstundenzähler müssen jede Leistungsstufe getrennt erfassen. Bei modulierenden Öl- und Gasbrennern sind Öl- oder Gaszähler einzubauen.
+<sup>1</sup> Neue und zu ersetzende Wärme- und Kälteerzeugungsanlagen sind mit Messgeräten für den Energieverbrauch auszurüsten.
 
-<sup>2</sup> Bestehende Anlagen sind innert sieben Jahren auf den Stand gemäss Absatz 1 nachzurüsten.
+#### § 11 Biogas <a id="art-11"></a>
 
-#### § 12 … <a id="art-12"></a>
+<sup>1</sup> Als Gasnetze im Sinn von § 13 Absatz 2d des Gesetzes gelten bestehende und neu zu erstellende Netze. Neben dem übergeordneten Gasnetz gelten auch lokal begrenzte, nicht mit diesem verbundene Netze als Gasnetze.
 
-#### § 13 … <a id="art-13"></a>
+<sup>2</sup> Der Nachweis gemäss § 13 Absatz 2d des Gesetzes gilt als erbracht, wenn im Rahmen der Meldepflicht gemäss § 13 Absatz 3 des Gesetzes für 20 Prozent des massgebenden Energiebedarfs gemäss Artikel 1.29 des Anhangs 1 dieser Verordnung für eine Betriebsdauer von 20 Jahren Herkunftszertifikate für Biogas aus netzeinspeisenden Anlagen mit Standort im Kanton Luzern oder in angrenzenden Kantonen bei der Vollzugsbehörde einmalig hinterlegt werden. Diese Herkunftszertifikate müssen von einer von Gaslieferanten unabhängigen, anerkannten Zertifizierungsstelle ausgestellt werden.
 
-#### § 14 … <a id="art-14"></a>
+<sup>3</sup> Erfolgt die Versorgung über ein lokal begrenztes Gasnetz, sind für die Erbringung des Nachweises keine Herkunftszertifikate zu hinterlegen.
 
-#### § 15 … <a id="art-15"></a>
+#### § 12 Meldepflicht <a id="art-12"></a>
 
-#### § 16 … <a id="art-16"></a>
+<sup>1</sup> Die Meldung über den Ersatz eines Wärmeerzeugers (§ 13 KEnG) oder eines zentralen Elektro-Wassererwärmers (§ 14 KEnG) oder über die Sanierung, den Ersatz oder wesentliche Änderungen von technischen Einrichtungen zur Beheizung von Freiluftbädern (§ 25 KEnG) ist nach den Vorgaben des Bau-, Umwelt- und Wirtschaftsdepartementes spätestens 20 Tage vor Beginn der Arbeiten an die zuständige kommunale Behörde zu erstatten.
 
-#### § 17 … <a id="art-17"></a>
+<sup>2</sup> Nach Abschluss der Arbeiten ist der zuständigen kommunalen Behörde eine Ausführungsbestätigung gemäss § 28 einzureichen.
 
-### 2.3 Raumklima
+### 3.2 Eigenstromerzeugung bei Neubauten
 
-#### § 18 Klima- und Lüftungsanlagen <a id="art-18"></a>
+#### § 13 Mindestvorgabe, Art der Stromerzeugung <a id="art-13"></a>
 
-<sup>1</sup> Klima- und Lüftungsanlagen bedürfen einer Bewilligung. Der Bedarfsnachweis ist im Sinn von § 12 Absatz 2 des Energiegesetzes zu erbringen, wenn beim Bauvorhaben
+<sup>1</sup> Die auf dem, am oder im Gebäude installierte Elektrizitätserzeugungsanlage muss bei Neubauten mindestens eine installierte Leistung von 10 W pro m² Energiebezugsfläche erbringen, insgesamt jedoch nicht mehr als 30 kW.
 
-- a. die gesamte installierte Lufterhitzerleistung 20 kW übersteigt,
-- b. die gesamte installierte Kälteleistung 10 kW übersteigt,
-- c. die gesamte installierte elektrische Heizleistung für die Befeuchtung 10 kW übersteigt.
+<sup>2</sup> Die Art der Eigenstromerzeugung ist bei Neubauten frei wählbar, soweit sie auf dem, am oder im Gebäude erfolgt.
 
-<sup>2</sup> …
+<sup>3</sup> Elektrizität aus Wärmekraftkopplungsanlagen kann nur berücksichtigt werden, wenn sie nicht zur Erfüllung der Anforderungen an die Deckung des Wärmebedarfs (gemäss Art. 1.23 Anhang 1) eingerechnet wird.
 
-<sup>3</sup> …
+#### § 14 Nachweis, Ersatzabgabe <a id="art-14"></a>
 
-<sup>4</sup> …
+<sup>1</sup> Der Nachweis der minimal zu installierenden Leistung gemäss § 13 Absatz 1 ist im Baubewilligungsverfahren mittels Formular zu erbringen.
 
-<sup>5</sup> …
+<sup>2</sup> Bei der Bauabnahme ist zu belegen, dass die effektiv installierte Leistung der im Nachweis errechneten minimalen Leistung entspricht. Ab einer Abweichung von ≥ 1 kW nicht realisierter Leistung ist die Ersatzabgabe geschuldet.
 
-<sup>6</sup> …
+<sup>3</sup> Die Ersatzabgabe beträgt 1000 Franken pro kW nicht realisierter Leistung und ist der Gemeinde zu bezahlen.
 
-<sup>7</sup> …
+#### § 15 Befreiung <a id="art-15"></a>
 
-<sup>8</sup> …
+<sup>1</sup> Befreit von der Pflicht zur Eigenstromerzeugung sind Erweiterungen von bestehenden Gebäuden, wenn die neu geschaffene Energiebezugsfläche weniger als 50 m² oder maximal 20 Prozent der Energiebezugsfläche des bestehenden Gebäudeteils und nicht mehr als 1000 m² beträgt.
 
-<sup>9</sup> …
+### 3.3 Grossverbraucher
 
-#### § 19 … <a id="art-19"></a>
+#### § 16 Zumutbare Massnahmen <a id="art-16"></a>
 
-### 2.4 Verbrauchsabhängige Wärmekostenverteilung
+<sup>1</sup> Die aufgrund einer Verbrauchsanalyse zu realisierenden Massnahmen sind für Grossverbraucher zumutbar, wenn sie
 
-#### § 20 Grundsätze <a id="art-20"></a>
+- a. dem Stand der Technik entsprechen,
+- b. über die Nutzungsdauer der Investition wirtschaftlich sind und
+- c. nicht mit wesentlichen betrieblichen Nachteilen verbunden sind.
 
-<sup>1</sup> In zentral beheizten Neubauten mit mehr als sechs Wärmebezügern sind die Kosten des Energieverbrauchs für Heizung und Warmwasser unter Berücksichtigung des tatsächlichen Verbrauchs auf die einzelnen Bezüger zu verteilen.
+#### § 17 Vereinbarungen, Gruppen <a id="art-17"></a>
 
-<sup>2</sup> Ist die räumliche Aufteilung von Neubauten noch unklar, ist pro Stockwerk oder pro mögliche Nutzzone mindestens eine Wärmemessung einzurichten.
+<sup>1</sup> Die zuständige Behörde kann im Sinn von § 19 Absatz 2 des Gesetzes mit einzelnen oder mit Gruppen von Grossverbrauchern mittel- und langfristige Verbrauchsziele vereinbaren. Dabei werden die Effizienz des Energieeinsatzes zum Zeitpunkt der Zielfestlegung und die absehbare technische und wirtschaftliche Entwicklung der Verbraucher mitberücksichtigt. Für die Dauer der Vereinbarung können diese Grossverbraucher von der Einhaltung der §§ 13, 15, 17, 20, 25 und 26 des Gesetzes entbunden werden. Die zuständige Behörde kann die Vereinbarung aufheben, wenn die Verbrauchsziele nicht erreicht werden.
 
-#### § 21 Ausrüstung <a id="art-21"></a>
+<sup>2</sup> Grossverbraucher können sich zu Gruppen zusammenschliessen. Sie organisieren sich selbst und regeln die Aufnahme und den Ausschluss von Mitgliedern.
 
-<sup>1</sup> Die abrechnungspflichtigen Bauten sind mit Erfassungsgeräten zur Ermittlung des Wärmeverbrauchs der einzelnen Bezüger auszurüsten. Zudem sind Einrichtungen anzubringen, die es erlauben, in jedem beheizten Raum die Temperatur einzeln einzustellen und selbsttätig zu regulieren (z.B. mittels Raumthermostaten oder Thermostatventilen).
+### 3.4 Weitere Anforderungen
 
-<sup>2</sup> Für die verbrauchsabhängige Wärmekostenverteilung können Systeme nach folgenden Messprinzipien eingesetzt werden:
+#### § 18 Wärmekraftkopplungsanlagen <a id="art-18"></a>
 
-- a. Wärmezähler,
-- b. elektronische Heizkostenverteiler,
-- c. Heizkostenverteiler nach dem Verdunsterprinzip; sie dürfen nur verwendet werden, wenn die durchschnittliche Oberflächentemperatur der Heizkörper während der Heizperiode über 40 °C liegt, wobei der Einfluss von Thermostatventilen und der Nachtabsenkung zu berücksichtigen ist,
-- d. integrale Wärmeregelungs-, Verteil- und Messsysteme.
+<sup>1</sup> Wärmeerzeugungsanlagen, die mit fossiler Energie betrieben werden und eine thermische Leistung von weniger als 2 MW aufweisen, müssen nicht als Wärmekraftkopplungsanlagen ausgestaltet werden.
 
-<sup>3</sup> Bei Flächenheizungen ist für den Bauteil zwischen der Wärmeabgabe und der angrenzenden Nutzeinheit ein U-Wert von maximal 0,7 W/m²K einzuhalten.
+#### § 19 Heizungen im Freien <a id="art-19"></a>
 
-#### § 22 Befreiung bei Neubauten und wesentlichen Erneuerungen <a id="art-22"></a>
+<sup>1</sup> Zulässig gemäss § 24 Absatz 3 des Gesetzes sind mobile Heizungen für nicht ständige Arbeitsplätze im Freien, insbesondere
 
-<sup>1</sup> Von der Ausrüstungs- und Abrechnungspflicht des Heizwärmeverbrauchs befreit sind Bauten,
+- a. in Festzelten,
+- b. an Marktständen,
+- c. in Bergbahnstationen,
+- d. in Schutzbauten.
 
-- a. deren installierte Wärmeerzeugerleistung (inkl. Warmwasser) weniger als 20 W/m² Energiebezugsfläche beträgt oder
-- b. die einen Minergie-Standard einhalten.
+#### § 20 Beheizte Freiluftbäder <a id="art-20"></a>
 
-#### § 23 Abrechnungspflicht <a id="art-23"></a>
+<sup>1</sup> Als Freiluftbäder im Sinn von § 25 des Gesetzes gelten Wasserbecken mit einem Inhalt von mehr als 8 m³.
 
-<sup>1</sup> In Bauten, für die eine Ausrüstungspflicht besteht, sind die Kosten für den Wärmeverbrauch (Heizenergie und evtl. Warmwasser) zum überwiegenden Teil anhand des gemessenen Verbrauchs der einzelnen Wärmebezüger abzurechnen.
+#### § 21 Vorbild öffentliche Hand <a id="art-21"></a>
 
-<sup>2</sup> Für die entsprechenden Abrechnungen dürfen nur Geräte verwendet werden, deren Konformität durch das Bundesamt für Metrologie anerkannt ist.
+<sup>1</sup> Für Bauten des Kantons gilt für Neubauten der Minergie-Standard mit dem Zusatz P oder A, der Standard nachhaltiges Bauen Schweiz (SNBS) oder der Zielwert der Schweizer Norm SN 520 380/1 (Ausgabe 2016) zum Heizwärmebedarf. Für Sanierungen von Bauten des Kantons gilt der Minergie-Standard oder der Neubaugrenzwert der Schweizer Norm SN 520 380/1 (Ausgabe 2016) zum Heizwärmebedarf. Die Gemeinden orientieren sich am Gebäudestandard «Energiestadt 2015».
 
-<sup>3</sup> Für die Verteilung der Kosten sind die im Abrechnungsmodell des Bundesamtes für Energie formulierten Grundsätze einzuhalten.
+<sup>2</sup> Ist die Einhaltung des Standards aus technischen, wirtschaftlichen, finanz- oder sozialpolitischen Gründen nicht zumutbar oder wegen des Denkmalschutzes nicht möglich, kann die für den Baubeschluss zuständige Behörde Ausnahmen bewilligen.
 
-#### § 24 … <a id="art-24"></a>
+## 4 Förderung
 
-#### § 25 … <a id="art-25"></a>
+### § 22 Förderprogramme <a id="art-22"></a>
 
-#### § 26 Vollzug <a id="art-26"></a>
+<sup>1</sup> Das Bau-, Umwelt- und Wirtschaftsdepartement legt die Einzelheiten der Förderprogramme fest. Deren Umfang richtet sich nach den jährlich im Voranschlag eingestellten Mitteln.
 
-<sup>1</sup> Die Ausrüstung der Neubauten wird im Baubewilligungsverfahren angeordnet.
+<sup>2</sup> Beiträge des Bundes werden bis zu ihrer zweckbestimmten Verwendung als Verbindlichkeit in der Bilanz geführt.
 
-#### § 27 … <a id="art-27"></a>
+<sup>3</sup> Erfordern es die Vorgaben des Bundes oder die in der Regel mehrjährige Programmumsetzung, werden im Voranschlag eingestellte, noch nicht beanspruchte kantonale Mittel auf das nächste Jahr übertragen. Eine Übertragung ist höchstens im Umfang des nicht ausgeschöpften Voranschlagskredites des Aufgabenbereichs möglich.
 
-### 2.5 Ausnahmeverfahren
+### § 23 Förderbeiträge <a id="art-23"></a>
 
-#### § 28 <a id="art-28"></a>
+<sup>1</sup> Auf Förderbeiträge besteht kein Rechtsanspruch.
 
-<sup>1</sup> Gesuche um die Bewilligung von Ausnahmen gemäss § 20 des Energiegesetzes sind mit einer ausführlichen Begründung bei der Dienststelle Umwelt und Energie einzureichen.
+<sup>2</sup> Förderbeiträge werden im Rahmen der zur Verfügung stehenden finanziellen Mittel als nichtrückzahlbare Beiträge ausgerichtet.
 
-## 3 Förderungsmassnahmen
+<sup>3</sup> Sie können auch neben Beiträgen Dritter ausgerichtet werden.
 
-### § 29 Gebührenreduktion <a id="art-29"></a>
+### § 24 Form und Inhalt der Gesuche <a id="art-24"></a>
 
-<sup>1</sup> Für in Betrieb stehende und neue Kleinwasserkraftwerke mit einer Leistung bis höchstens 300 kW kann auf Gesuch hin auf die Erhebung von Wasserzinsen und Verwaltungsgebühren verzichtet werden, wenn die erzeugte Energie dem Eigenverbrauch dient und nicht anderweitig veräussert wird.
+<sup>1</sup> Gesuche um Förderbeiträge sind vor Baubeginn schriftlich einzureichen. Bestehen dafür amtliche Formulare, sind diese zu verwenden.
 
-### § 30 Beiträge an Energieforschung und Energienutzung <a id="art-30"></a>
+<sup>2</sup> Gesuche um Förderbeiträge haben alle für die Überprüfung der gesetzlichen, technischen und betrieblichen Voraussetzungen erforderlichen Angaben und Unterlagen zu enthalten.
 
-<sup>1</sup> Beiträge an die Erstellung und den Betrieb von Versuchs- und Demonstrationsanlagen gemäss § 24 des Energiegesetzes können ausgerichtet werden, wenn das Vorhaben
+### § 25 Vorzeitiger Baubeginn <a id="art-25"></a>
 
-- a. von öffentlichem Interesse ist und
-- b. ohne finanzielle Unterstützung des Kantons nicht realisiert werden kann.
+<sup>1</sup> Beginnen Gesuchstellerinnen oder Gesuchsteller mit der Ausführung ihres Vorhabens vor der Beitragszusicherung, werden ihnen keine Förderbeiträge gewährt, es sei denn, dass ihnen der vorzeitige Baubeginn bewilligt wurde. Die Bewilligung des vorzeitigen Baubeginns verleiht keinen Anspruch auf einen Beitrag.
 
-### § 31 Verfahren <a id="art-31"></a>
+### § 26 Auszahlung <a id="art-26"></a>
 
-<sup>1</sup> Beitragsgesuche sind vor der Ausführung eines Vorhabens mit den Projektunterlagen der Dienststelle Umwelt und Energie einzureichen.
+<sup>1</sup> Förderbeiträge werden nur gestützt auf vollständige Abrechnungsunterlagen und, wo vorgesehen, nach der Kontrolle des Vorhabens gemäss den Vorgaben der Dienststelle Umwelt und Energie ausbezahlt.
 
-### § 32 Pflichten des Empfängers <a id="art-32"></a>
+<sup>2</sup> Weicht die realisierte Baute oder Anlage von der Projekteingabe ab, die der Beitragsverfügung zugrunde liegt, kann die Dienststelle Umwelt und Energie die Beiträge an das Vorhaben kürzen oder streichen und gegebenenfalls zurückfordern.
 
-<sup>1</sup> Die Empfänger der Beiträge sind zur Zusammenarbeit mit dem Kanton verpflichtet. Insbesondere haben sie Einblick in den Stand und die Ergebnisse der Untersuchungen zu gewähren.
+## 5 Vollzug
 
-## 4 Schlussbestimmungen
+### § 27 Projektnachweis <a id="art-27"></a>
 
-### § 33 Inkrafttreten <a id="art-33"></a>
+<sup>1</sup> Für jede geplante energierelevante Massnahme ist der zuständigen Behörde ein Projektnachweis einzureichen, mit dem belegt wird, dass die energierelevanten Vorschriften von Bund und Kanton eingehalten werden. Ein Minergie-Zertifikat gilt als Projektnachweis.
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 1991 in Kraft. Sie ist zu veröffentlichen.
+<sup>2</sup> Der Projektnachweis ist von der Bauherrschaft und von dem oder der Projektverantwortlichen zu unterzeichnen.
 
-G 1990 620
+### § 28 Ausführungsbestätigung <a id="art-28"></a>
+
+<sup>1</sup> Wo ein Projektnachweis einzureichen ist, hat die Bauherrschaft nach Abschluss der Arbeiten und vor dem Bezug der Baute oder der Inbetriebsetzung der Anlage gegenüber der Gemeinde zu bestätigen, dass gemäss bewilligtem Projektnachweis gebaut wurde.
+
+<sup>2</sup> Die Bestätigung hat schriftlich und, wo ein Baubewilligungsverfahren erforderlich ist, im Rahmen der Baukontrolle zu erfolgen. Sie ist von der Bauherrschaft und von dem oder der Projektverantwortlichen zu unterzeichnen.
+
+### § 29 Inbetriebsetzung und Abnahme gebäudetechnischer Anlagen <a id="art-29"></a>
+
+<sup>1</sup> Gebäudetechnische Anlagen sind fachgerecht in Betrieb zu setzen und einzuregulieren.
+
+<sup>2</sup> Der Planer oder die Planerin hat die gebäudetechnischen Anlagen abzunehmen, die Einhaltung der energierechtlichen Vorschriften zu überprüfen und in einem Abnahmeprotokoll zu bestätigen. Er oder sie hat das Abnahmeprotokoll der Baubewilligungsbehörde oder der Dienststelle Umwelt und Energie auf deren Verlangen einzureichen.
+
+G 2018-56
 
 ## Anhänge
 
-- [Anhang 1: Mustervorschriften der Kantone im Energiebereich gemäss § 4 (MuKEn; Auszug)](https://srl.lu.ch/api/annex_document_dictionaries/57)
+- [Anhang 1: Mustervorschriften der Kantone im Energiebereich gemäss § 6 (MuKEn; Auszug)](https://srl.lu.ch/api/annex_document_dictionaries/1567)
