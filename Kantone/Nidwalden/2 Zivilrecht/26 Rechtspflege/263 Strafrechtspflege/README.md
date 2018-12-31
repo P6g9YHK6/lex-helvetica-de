@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [263.14](263.14%20Einf%C3%BChrungsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Bearbeitung%20biometrischer%E2%80%A6.md) | Einführungsverordnung zur Bundesgesetzgebung über die Bearbeitung biometrischer erkennungsdienstlicher Daten |  | 2015-07-01 | 2015-07-01 |
 | [263.2](263.2%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20bei%20der%20Verfolgung%20von%20Wirtschaftsdelikten.md) | Vereinbarung über die Zusammenarbeit bei der Verfolgung von Wirtschaftsdelikten |  | 2011-01-01 | 2011-01-01 |
 | [263.31](263.31%20Konvention%20betreffend%20die%20Ausbildung%20des%20Strafvollzugspersonals.md) | Konvention betreffend die Ausbildung des Strafvollzugspersonals |  | 1981-04-21 | 1981-04-21 |
+| [263.4](263.4%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Hilfe%20an%20Opfer%E2%80%A6%20%28Kantonales%20Opferhilfegesetz%2C%20kOHG%29.md) | Einführungsgesetz zum Bundesgesetz über die Hilfe an Opfer von Straftaten | Kantonales Opferhilfegesetz, kOHG | 2019-01-01 | 2019-01-01 |
