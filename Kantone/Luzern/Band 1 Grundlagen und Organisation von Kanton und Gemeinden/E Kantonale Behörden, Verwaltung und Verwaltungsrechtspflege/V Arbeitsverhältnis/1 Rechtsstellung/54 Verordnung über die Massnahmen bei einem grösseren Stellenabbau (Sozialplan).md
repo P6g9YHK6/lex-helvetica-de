@@ -4,7 +4,7 @@ nr: "54"
 title: "Verordnung über die Massnahmen bei einem grösseren Stellenabbau"
 short: "Sozialplan"
 link: "https://srl.lu.ch/app/de/texts_of_law/54"
-version_date: "2014-01-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "2004-02-10"
 in_force_since: "2004-03-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Sozialplan)
 
-vom 10.02.2004 (Stand 01.01.2014)
+vom 10.02.2004 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -63,7 +63,7 @@ beschliesst:
 
 #### § 5 <a id="art-5"></a>
 
-<sup>1</sup> Für alle Massnahmen gemäss den §§ 10 bis 17 besteht ein Maximalanspruch im Gegenwert von zwölf Monatslöhnen.
+<sup>1</sup> Für alle Massnahmen gemäss den §§ 10 bis 17 besteht ein Maximalanspruch im Gegenwert von 13 Monatslöhnen.
 
 <sup>2</sup> Vorrang vor allen anderen Massnahmen hat die Unterstützung bei der Suche nach einer neuen Stelle. Die verschiedenen Massnahmen sind kombinier- und kumulierbar.
 
@@ -125,18 +125,18 @@ beschliesst:
 
 <sup>1</sup> Voraussetzung, Anspruch und Höhe der Abfindungsleistungen richten sich nach § 25 des Personalgesetzes vom 26. Juni 2001[^art_13-1] sowie nach § 32 der Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^art_13-2].
 
-<sup>2</sup> Angestellte, die im Zeitpunkt der Beendigung des Arbeitsverhältnisses das 63. Altersjahr vollendet haben, haben keinen Anspruch auf eine Abfindung.
+<sup>2</sup> …
 
 [^art_13-1]: SRL Nr. [51](https://srl.lu.ch/data/51/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_13-2]: SRL Nr. [73a](https://srl.lu.ch/data/73a/de)
 
 #### § 14 Vorzeitige Pensionierung <a id="art-14"></a>
 
-<sup>1</sup> Für Angestellte, die zum Zeitpunkt der Beendigung des Arbeitsverhältnisses das 58. Altersjahr vollendet haben und sich vorzeitig pensionieren lassen, bezahlt der Kanton der Luzerner Pensionskasse eine freiwillige Eintrittsleistung gemäss dem Reglement der Luzerner Pensionskasse[^art_14-1]. Diese soll die Altersrente bei der vorzeitigen Pensionierung höchstens bis zu jenem Betrag erhöhen, welcher der Altersrente entspricht, die der oder die Angestellte erhalten hätte, wenn er oder sie bis zum 63. Altersjahr weitergearbeitet hätte. Die freiwillige Eintrittsleistung darf die Summe von zwölf Monatslöhnen nicht übersteigen. Auf Wunsch der oder des Angestellten kann diese Leistung auch als Abfindung gemäss § 13 ausgerichtet werden.
+<sup>1</sup> Für Angestellte, die zum Zeitpunkt der Beendigung des Arbeitsverhältnisses das 60. Altersjahr vollendet haben und sich vorzeitig pensionieren lassen, bezahlt der Kanton der Luzerner Pensionskasse eine freiwillige Eintrittsleistung gemäss dem Reglement der Luzerner Pensionskasse[^art_14-1]. Diese soll die Altersrente bei der vorzeitigen Pensionierung höchstens bis zu jenem Betrag erhöhen, welcher der Altersrente entspricht, die der oder die Angestellte erhalten hätte, wenn er oder sie bis zum 65. Altersjahr weitergearbeitet hätte. Die freiwillige Eintrittsleistung darf die Summe eines Jahreslohnes (13 Monatslöhne) nicht übersteigen. Auf Wunsch der oder des Angestellten kann diese Leistung auch als Abfindung gemäss § 13 ausgerichtet werden.
 
-<sup>2</sup> Personen gemäss Absatz 1 erhalten neben ihrer Altersrente ab dem 62. Altersjahr die AHV-Ersatzrente gemäss dem Reglement der Luzerner Pensionskasse. § 5 Absatz 1 findet keine Anwendung.
+<sup>2</sup> …
 
-<sup>3</sup> Die Absätze 1 und 2 gelten sinngemäss auch bei einer Teilpensionierung, welche der Überbrückung des sukzessiven Abbaus des Arbeitspensums dient.
+<sup>3</sup> Absatz 1 gilt sinngemäss auch bei einer Teilpensionierung, welche der Überbrückung des sukzessiven Abbaus des Arbeitspensums dient.
 
 [^art_14-1]: SRL Nr. [135](https://srl.lu.ch/data/135/de). Auf dieses Reglement wird im Folgenden nicht mehr hingewiesen.
 
@@ -229,3 +229,8 @@ G 2004 47
 | 17.12.2010 | 01.01.2011 | § 23 Abs. 2 | geändert | G 2010 394 |
 | 03.12.2013 | 01.01.2014 | § 14 Abs. 1 | geändert | G 2013 620 |
 | 03.12.2013 | 01.01.2014 | § 14 Abs. 2 | geändert | G 2013 620 |
+| 20.11.2018 | 01.01.2019 | § 5 Abs. 1 | geändert | G 2018-073 |
+| 20.11.2018 | 01.01.2019 | § 13 Abs. 2 | aufgehoben | G 2018-073 |
+| 20.11.2018 | 01.01.2019 | § 14 Abs. 1 | geändert | G 2018-073 |
+| 20.11.2018 | 01.01.2019 | § 14 Abs. 2 | aufgehoben | G 2018-073 |
+| 20.11.2018 | 01.01.2019 | § 14 Abs. 3 | geändert | G 2018-073 |
