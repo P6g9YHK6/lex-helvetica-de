@@ -4,7 +4,7 @@ nr: "351"
 title: "Verordnung über die Luzerner Polizei"
 short: "PolV"
 link: "https://srl.lu.ch/app/de/texts_of_law/351"
-version_date: "2018-10-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "2004-04-06"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PolV)
 
-vom 06.04.2004 (Stand 01.10.2018)
+vom 06.04.2004 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -89,7 +89,7 @@ beschliesst:
 - a. das Schweizer Bürgerrecht besitzt und
 - b. in der Regel die Interkantonale Polizeischule Hitzkirch mit Erfolg absolviert hat.
 
-<sup>2</sup> Wer keine polizeiliche Ausbildung absolviert hat, ist nicht befugt, polizeiliche Vollzugsmassnahmen anzuordnen oder auszuführen.
+<sup>2</sup> Wer keine polizeiliche Ausbildung absolviert hat, ist nicht befugt, polizeiliche Vollzugsmassnahmen anzuordnen oder auszuführen. Vorbehalten bleiben die Befugnisse des Kommandanten oder der Kommandantin, der Abteilungsleiterinnen und -leiter sowie der Sicherheitsassistentinnen und -assistenten gemäss § 25a des Gesetzes über die Luzerner Polizei.
 
 ### § 5 Rekrutierung von Polizeianwärterinnen und -anwärtern <a id="art-5"></a>
 
@@ -117,18 +117,20 @@ beschliesst:
 
 <sup>1</sup> Die Luzerner Polizei besteht aus den Abteilungen
 
-- a. Operationen,
+- a. …
 - b. Kriminalpolizei,
 - c. Sicherheits- und Verkehrspolizei,
 - d. Technik und Logistik,
 - e. Stab,
-- f. Human Resources Management.
+- f. Human Resources Management,
+- g. Planung und Einsatz,
+- h. Verwaltungspolizei.
 
-<sup>2</sup> Jede Abteilung wird von einem Leiter oder einer Leiterin geführt. Der Leiter oder die Leiterin der Abteilung Operationen ist gleichzeitig stellvertretender Kommandant oder stellvertretende Kommandantin.
+<sup>2</sup> Jede Abteilung wird von einem Leiter oder einer Leiterin geführt.
 
-### § 8a Wahl der Abteilungsleiterinnen und -leiter <a id="art-8a"></a>
+### § 8a Wahl der Abteilungsleiterinnen und -leiter sowie des stellvertretenden Kommandanten oder der stellvertretenden Kommandantin <a id="art-8a"></a>
 
-<sup>1</sup> Der Vorsteher oder die Vorsteherin des Justiz- und Sicherheitsdepartementes wählt auf Antrag des Kommandanten oder der Kommandantin die Leiterinnen und Leiter der Abteilungen.
+<sup>1</sup> Der Vorsteher oder die Vorsteherin des Justiz- und Sicherheitsdepartementes wählt auf Antrag des Kommandanten oder der Kommandantin die Abteilungsleiterinnen und -leiter sowie aus ihrem Kreis den stellvertretenden Kommandanten oder die stellvertretende Kommandantin.
 
 ### § 9 Polizeiregionen und Postenkreise <a id="art-9"></a>
 
@@ -307,3 +309,11 @@ G 2004 293
 | 04.09.2018 | 01.10.2018 | § 2 Abs. 7 | eingefügt | G 2018-051 |
 | 04.09.2018 | 01.10.2018 | § 2a | eingefügt | G 2018-051 |
 | 04.09.2018 | 01.10.2018 | § 3a | eingefügt | G 2018-051 |
+| 27.11.2018 | 01.01.2019 | § 4 Abs. 2 | geändert | G 2018-097 |
+| 27.11.2018 | 01.01.2019 | § 8 Abs. 1, a. | aufgehoben | G 2018-097 |
+| 27.11.2018 | 01.01.2019 | § 8 Abs. 1, f. | geändert | G 2018-097 |
+| 27.11.2018 | 01.01.2019 | § 8 Abs. 1, g. | eingefügt | G 2018-097 |
+| 27.11.2018 | 01.01.2019 | § 8 Abs. 1, h. | eingefügt | G 2018-097 |
+| 27.11.2018 | 01.01.2019 | § 8 Abs. 2 | geändert | G 2018-097 |
+| 27.11.2018 | 01.01.2019 | § 8a | Titel geändert | G 2018-097 |
+| 27.11.2018 | 01.01.2019 | § 8a Abs. 1 | geändert | G 2018-097 |
