@@ -4,7 +4,7 @@ nr: "200"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 short: "EGZGB"
 link: "https://srl.lu.ch/app/de/texts_of_law/200"
-version_date: "2018-02-01"
+version_date: "2019-01-01"
 type: "Gesetz"
 adopted: "2000-11-20"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EGZGB)
 
-vom 20.11.2000 (Stand 01.02.2018)
+vom 20.11.2000 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -81,7 +81,7 @@ beschliesst:
 
 - a. Bewilligung der Namensänderung (Art. 30 Abs. 1 und 2 ZGB),
 - b. Klage auf Auflösung eines Vereins, wenn dessen Zweck widerrechtlich oder unsittlich ist (Art. 78 ZGB),
-- c. Klage auf Ungültigerklärung der Ehe oder der eingetragenen Partnerschaft (Art. 106 ZGB und Art. 9 PartG[^art_5-1],
+- c. Klage auf Ungültigerklärung der Ehe oder der eingetragenen Partnerschaft (Art. 106 ZGB und Art. 9 PartG[^art_5-1]),
 - d. Verfahren für die Aufnahme von Kindern zur Adoption (Art. 264 ZGB und Art. 316 Abs. 1<sup>bis</sup> ZGB) und Entscheid über die Adoption (Art. 268 Abs. 1 ZGB),
 - e. Bewilligung der Eheschliessung von Ausländerinnen und Ausländern ohne Wohnsitz in der Schweiz (Art. 43 Abs. 2 Bundesgesetz über das Internationale Privatrecht[^art_5-2] und Art. 163[^art_5-3] Zivilstandsverordnung[^art_5-4]).
 
@@ -628,6 +628,8 @@ beschliesst:
 
 <sup>1</sup> Entscheide der Kindes- und Erwachsenenschutzbehörde können mit Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) beim Kantonsgericht angefochten werden. Dem Kantonsgericht steht auch die Ermessenskontrolle zu.
 
+<sup>2</sup> Das Kantonsgericht kann bei der Auferlegung der Prozesskosten von den Verteilungsgrundsätzen nach den §§ 198 ff. VRG abweichen und diese nach Ermessen verteilen.
+
 ##### § 54 Bei der fürsorgerischen Unterbringung <a id="art-54"></a>
 
 <sup>1</sup> Entscheide der Einrichtung, des anordnenden Arztes oder der anordnenden Ärztin können mit Beschwerde beim Einzelrichter oder bei der Einzelrichterin des Bezirksgerichtes am Ort der Einrichtung angefochten werden.
@@ -984,7 +986,7 @@ beschliesst:
 
 <sup>1</sup> Entscheide gemäss Artikel 956a ZGB können mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht angefochten werden. Dem Kantonsgericht steht auch die Ermessenskontrolle zu.
 
-<sup>2</sup> Das Kantonsgericht entscheidet bei Beschwerden, welche die Grundbuchabgaben betreffen, in Einzelrichterbesetzung, wenn der Streitwert weniger als 10 000 Franken beträgt.
+<sup>2</sup> Das Kantonsgericht entscheidet bei Beschwerden, welche die Grundbuchabgaben betreffen, in Einzelrichterbesetzung, wenn der Streitwert weniger als 20 000 Franken beträgt.
 
 <sup>3</sup> Für das Verfahren vor Kantonsgericht gelten sinngemäss die Bestimmungen des VRG.
 
@@ -1334,3 +1336,5 @@ K 2000 2916 | G 2001 1
 | 30.10.2017 | 01.02.2018 | § 23 Abs. 1 | geändert | G 2018-005 |
 | 30.10.2017 | 01.02.2018 | § 24 Abs. 2 | geändert | G 2018-005 |
 | 30.10.2017 | 01.02.2018 | § 25 Abs. 1 | geändert | G 2018-005 |
+| 10.09.2018 | 01.01.2019 | § 53 Abs. 2 | eingefügt | G 2018-063 |
+| 10.09.2018 | 01.01.2019 | § 93k Abs. 2 | geändert | G 2018-063 |
