@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [641.20](641.20%20Bundesgesetz%20%C3%BCber%20die%20Mehrwertsteuer%20%28Mehrwertsteuergesetz%2C%20MWSTG%29.md) | Bundesgesetz vom 12. Juni 2009 über die Mehrwertsteuer (Mehrwertsteuergesetz, MWSTG) | MWSTG | 2010-01-01 | 2018-01-01 ([AS 2017 3575](https://fedlex.data.admin.ch/eli/oc/2017/396)) |
+| [641.20](641.20%20Bundesgesetz%20%C3%BCber%20die%20Mehrwertsteuer%20%28Mehrwertsteuergesetz%2C%20MWSTG%29.md) | Bundesgesetz vom 12. Juni 2009 über die Mehrwertsteuer (Mehrwertsteuergesetz, MWSTG) | MWSTG | 2010-01-01 | 2019-01-01 ([AS 2017 3575](https://fedlex.data.admin.ch/eli/oc/2017/396)) |
 | [641.201](641.201%20Mehrwertsteuerverordnung%20%28MWSTV%29.md) | Mehrwertsteuerverordnung vom 27. November 2009 (MWSTV) | MWSTV | 2010-01-01 | 2018-01-30 ([AS 2018 521](https://fedlex.data.admin.ch/eli/oc/2018/56)) |
 | [641.201.511](641.201.511%20Verordnung%20des%20EFD%20%C3%BCber%20elektronische%20Daten%20und%20Informationen%20%28ElDI-V%29.md) | Verordnung des EFD vom 11. Dezember 2009 über elektronische Daten und Informationen (ElDI-V) | ElDI-V | 2010-01-01 | 2018-01-01 ([AS 2017 6327](https://fedlex.data.admin.ch/eli/oc/2017/697)) |
 | [641.202.2](641.202.2%20Verordnung%20des%20EFD%20%C3%BCber%20die%20Steuerbefreiung%20von%20Inlandlieferungen%20von%20Gegenst%C3%A4nden%20zwecks%20Ausfuhr%E2%80%A6.md) | Verordnung des EFD vom 24. März 2011 über die Steuerbefreiung von Inlandlieferungen von Gegenständen zwecks Ausfuhr im Reiseverkehr |  | 2011-05-01 | 2011-05-01 ([AS 2011 1245](https://fedlex.data.admin.ch/eli/oc/2011/186)) |
