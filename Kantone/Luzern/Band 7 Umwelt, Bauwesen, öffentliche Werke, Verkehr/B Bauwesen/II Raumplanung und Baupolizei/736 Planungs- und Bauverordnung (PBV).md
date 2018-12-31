@@ -4,7 +4,7 @@ nr: "736"
 title: "Planungs- und Bauverordnung"
 short: "PBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/736"
-version_date: "2018-01-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "2013-10-29"
 in_force_since: "2004-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PBV)
 
-vom 29.10.2013 (Stand 01.01.2018)
+vom 29.10.2013 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -193,10 +193,10 @@ beschliesst:
 <sup>1</sup> Für Gebäude erhöht sich die zonengemässe Überbauungsziffer um 5 Prozent, wenn
 
 - a. bei Neubauten
-  - 1. der Zielwert der Schweizer Norm SN 520 380/1 (Ausgabe 2009) zur thermischen Energie im Hochbau oder
+  - 1. der Zielwert der Schweizer Norm SN 520 380/1 (Ausgabe 2016) zum Heizwärmebedarf oder
   - 2. eine Zertifizierung des Labels Minergie mit dem Zusatz P oder A erreicht wird,
 - b. bei Umbauten
-  - 1. der Neubaugrenzwert der Schweizer Norm SN 520 380/1 (Ausgabe 2009) zur thermischen Energie im Hochbau oder
+  - 1. der Neubaugrenzwert der Schweizer Norm SN 520 380/1 (Ausgabe 2016) zum Heizwärmebedarf oder
   - 2. eine Zertifizierung des Labels Minergie erreicht wird.
 
 <sup>2</sup> Die höhere maximal mögliche Überbauungsziffer gemäss § 75 Absätze 1 und 2 PBG darf dabei nicht überschritten werden.
@@ -658,13 +658,13 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
 - a. ein aktueller Situationsplan, in der Regel im Massstab 1:500, in dem das geplante Vorhaben, die Nachbargebäude, die massgebenden Abstände (Grenz-, Gebäude-, Strassen-, Gewässer- und Waldabstände), die Baulinien und die Zu- und Wegfahrten eingezeichnet und vermasst sind,
 - b. die Grundrisspläne aller Geschosse, die Fassaden- und Schnittpläne, alle im Mindestmassstab 1:100; die Pläne müssen vollständige Angaben enthalten über Erdgeschoss-, Fassaden- und Gesamthöhen in Metern über Meer, Innen- und Aussenmasse, Art der Fundation, Mauerstärken, Geschoss- und lichte Raumhöhen, Dachkonstruktionen, Fensterflächen, Bodenflächen, Zweckbestimmung der Räume, Feuerstellen und Kamine, Tankanlagen sowie den bestehenden und projektierten Terrainverlauf mit den wichtigsten Höhenkoten,
 - c. ein Plan über die Umgebungsgestaltung im Massstab 1:100, in dem namentlich die Abstellflächen für Fahrzeuge, die interne Erschliessung, die vorhandenen und geplanten Leitungen und die Spielplätze und Freizeitanlagen eingezeichnet und vermasst sind,
-- d. der Nachweis des genügenden Wärmeschutzes und die dazu erforderlichen Angaben für die Berechnung des Wärmeschutzes, nach den Vorgaben der Dienststelle Umwelt und Energie,
+- d. der Nachweis der energetischen Massnahmen gemäss den §§ 11–18 des Kantonalen Energiegesetzes vom 14. Dezember 2017[^art_55-1] (Energienachweis); liegen diese Unterlagen, die den Vorgaben der Dienststelle Umwelt und Energie zu entsprechen haben, noch nicht vor, sind sie spätestens vor Baubeginn nachzureichen,
 - e. die Pläne für die Abwasseranlagen im Massstab 1:100 mit Vermassung, Höhenkoten und Angaben zum Gefälle und dem verwendeten Material,
 - f. ein Übersichtsplan im Massstab 1:500 bis 1:2000 mit der weiteren Umgebung, ein Modell und ein Schattenwurfdiagramm bei Hochhäusern,
 - g. die «Deklaration Erdbebensicherheit Kanton Luzern» mit den darin geforderten Beilagen,
 - h. Brandschutzpläne für Bauten, die infolge ihrer Nutzung ein erhöhtes Risiko aufweisen, nach den Vorgaben der Gebäudeversicherung,
 - i. detaillierte Berechnungen zum Nachweis der Einhaltung der vorgeschriebenen Bauziffern,
-- j. Nachweis der Bodenverwertung gemäss eidgenössischer Abfallverordnung[^art_55-1],
+- j. Nachweis der Bodenverwertung gemäss eidgenössischer Abfallverordnung[^art_55-2],
 - k. Angaben über die Art, die Qualität und die Menge der anfallenden Abfälle und über die vorgesehene Verwertung und Entsorgung nach den Vorgaben der Dienststelle Umwelt und Energie.
 
 <sup>3</sup> Die Gemeinde kann weitere für die Prüfung und Beurteilung des Bauvorhabens notwendige Unterlagen (Fotografien, Grundbuchauszüge, Modelle usw.) einverlangen.
@@ -673,7 +673,8 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
 
 <sup>5</sup> Die Beilagen sind zu datieren und die Pläne mit einer Nummer zu versehen. Beilagen und Pläne sind von der Bauherrschaft, den Verfasserinnen und Verfassern sowie den Grundeigentümerinnen und -eigentümern zu unterzeichnen.
 
-[^art_55-1]: SR [814.600](https://db.clex.ch/link/Bund/814.600/de)
+[^art_55-1]: SRL Nr. [773](https://srl.lu.ch/data/773/de)
+[^art_55-2]: SR [814.600](https://db.clex.ch/link/Bund/814.600/de)
 
 #### § 56 Unterzeichnung des Baugesuchs <a id="art-56"></a>
 
@@ -799,9 +800,18 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
 
 ### § 68 Übergangsbestimmung <a id="art-68"></a>
 
-<sup>1</sup> Die §§ 8–19, 23–26 und 42 der Planungs- und Bauverordnung vom 27. November 2001, Stand 1. Oktober 2011, haben in den einzelnen Gemeinden bis zum Inkrafttreten der Bestimmungen gemäss § 69 Absatz 2 weiterhin Geltung. Sie sind im Anhang zu dieser Verordnung aufgeführt.
+<sup>1</sup> Die §§ 8–10 Absatz 1, 11–19, 23–26 und 42 der Planungs- und Bauverordnung vom 27. November 2001, Stand 1. Oktober 2011, haben in den einzelnen Gemeinden bis zum Inkrafttreten der Bestimmungen gemäss § 69 Absatz 2 weiterhin Geltung. Sie sind im Anhang zu dieser Verordnung aufgeführt.
 
 <sup>2</sup> Das Recht auf Realisierung übertragener Ausnützung im Sinn von § 14 der aufgehobenen Planungs- und Bauverordnung verwirkt mit der gemeindeweisen Einführung der Überbauungsziffer.
+
+<sup>3</sup> Bis zur gemeindeweisen Inkraftsetzung der neuen Bestimmungen gemäss § 69 Absatz 2 werden bei der Berechnung der Ausnützungsziffer 5 Prozent der anrechenbaren Geschossflächen nicht angerechnet, wenn
+
+- a. bei Neubauten
+  - 1. der Zielwert der Schweizer Norm SN 520 380/1 (Ausgabe 2016) zum Heizwärmebedarf oder
+  - 2. eine Zertifizierung des Labels Minergie mit dem Zusatz P oder A erreicht wird,
+- b. bei Umbauten
+  - 1. der Neubaugrenzwert der Schweizer Norm SN 520 380/1 (Ausgabe 2016) zum Heizwärmebedarf oder
+  - 2. eine Zertifizierung des Labels Minergie erreicht wird.
 
 ### § 69 Inkrafttreten <a id="art-69"></a>
 
@@ -839,7 +849,7 @@ Ausnützungsziffer = anrechenbare Geschossflächen / anrechenbare Grundstücksfl
 - f. in der Baubewilligung vorgeschriebenen Pflichtabstellflächen für Motorfahrzeuge, soweit sie nicht gewerblichen Zwecken dienen, sowie der Eingänge und Zufahrten dazu,
 - g. Dachgeschosse, soweit ihre lichte Raumhöhe weniger als 1,5 m beträgt.
 
-<sup>2</sup> Ist ein Gebäude Minergie-zertifiziert oder werden mindestens 75 Prozent des Wärmebedarfs für Heizungen und Warmwasser mit erneuerbaren Energien gedeckt, werden 5 Prozent der anrechenbaren Geschossflächen nicht angerechnet.
+<sup>2</sup> …
 
 ### § A1-11 Abzüge für behindertengerechtes Bauen
 
@@ -997,3 +1007,9 @@ G 2013 523
 | 01.12.2017 | 01.01.2018 | § 55 Abs. 2, i. | eingefügt | G 2017-105 |
 | 01.12.2017 | 01.01.2018 | § 55 Abs. 2, j. | eingefügt | G 2017-105 |
 | 01.12.2017 | 01.01.2018 | § 55 Abs. 2, k. | eingefügt | G 2017-105 |
+| 25.09.2018 | 01.01.2019 | § 14 Abs. 1, a., 1. | geändert | G 2018-056 |
+| 25.09.2018 | 01.01.2019 | § 14 Abs. 1, b., 1. | geändert | G 2018-056 |
+| 25.09.2018 | 01.01.2019 | § 55 Abs. 2, d. | geändert | G 2018-056 |
+| 25.09.2018 | 01.01.2019 | § 68 Abs. 1 | geändert | G 2018-056 |
+| 25.09.2018 | 01.01.2019 | § 68 Abs. 3 | eingefügt | G 2018-056 |
+| 25.09.2018 | 01.01.2019 | § A1-10 Abs. 2 | aufgehoben | G 2018-056 |
