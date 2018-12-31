@@ -3,7 +3,7 @@ canton: "LU"
 nr: "545a"
 title: "Studien- und Prüfungsordnung der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/545a"
-version_date: "2018-08-01"
+version_date: "2019-01-01"
 type: "Anderes"
 adopted: "2018-01-24"
 in_force_since: "2016-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Studien- und Prüfungsordnung der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern
 
-vom 24.01.2018 (Stand 01.08.2018)
+vom 24.01.2018 (Stand 01.01.2019)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -123,27 +123,29 @@ beschliesst:
 
 <sup>1</sup> Während eines Masterstudiengangs mit der Regelstudienzeit von drei Semestern (bei Vollzeitstudium) sind mindestens 90 Credits zu erwerben.
 
-<sup>2</sup> Der Masterstudiengang gliedert sich in einen Pflichtteil (Grundlagen) im Gesamtumfang von 24 Credits, eine Vertiefungsrichtung inklusive Masterarbeit (54 Credits) sowie einen Wahlbereich im Umfang von 12 Credits.
+<sup>2</sup> Der Masterstudiengang gliedert sich in einen Pflichtteil (Grundlagen) im Gesamtumfang von 24 Credits, einen Wahlpflichtbereich oder eine Spezialisierung (36 Credits), einen Wahlbereich (12 Credits) sowie eine Masterarbeit (18 Credits).
 
 ### § 14 Aufbau <a id="art-14"></a>
 
 <sup>1</sup> Der Pflichtteil (Grundlagen) umfasst Lehrveranstaltungen in den Bereichen Volkswirtschaftslehre, Betriebswirtschaftslehre und Methoden.
 
-<sup>2</sup> Die Fakultät bietet Vertiefungsrichtungen in den Bereichen «Politische Ökonomie» («Political Economics»), «Unternehmerisches Management» («Entrepreneurial Management») sowie «Gesundheitsökonomie und Gesundheitsmanagement» («Health Economics and Management») an.
+<sup>2</sup> Innerhalb des Wahlpflichtbereichs sind Lehrveranstaltungen des gesamten Masterangebots der Fakultät wählbar.
 
-<sup>3</sup> Im Wahlbereich können Studienleistungen aus dem Lehrangebot aller Fakultäten der Universität Luzern erworben werden.
+<sup>3</sup> Bei der Wahl einer Spezialisierung anstelle des Wahlpflichtbereichs stehen drei Spezialisierungen zur Verfügung: «Politische Ökonomie» («Political Economics»), «Marktorientiertes Management» («Market-oriented Management») sowie «Gesundheitsökonomie und -management» («Health Economics and Management»).
 
-<sup>4</sup> Aufbau, Module, Lehrveranstaltungen, Credits sowie spezifische Sprach- und Prüfungsanforderungen sind in einer Wegleitung geregelt.
+<sup>4</sup> Im Wahlbereich können Studienleistungen aus dem Lehrangebot aller Fakultäten der Universität Luzern erworben werden.
 
-<sup>5</sup> Bis zum Abschluss des Bachelorstudiums können maximal 30 Credits aus dem Masterstudium erworben werden.
+<sup>5</sup> Aufbau, Module, Lehrveranstaltungen, Credits sowie spezifische Sprach- und Prüfungsanforderungen sind in einer Wegleitung geregelt.
+
+<sup>6</sup> Bis zum Abschluss des Bachelorstudiums an der Universität Luzern können maximal 36 Credits aus dem Masterstudium erworben werden.
 
 ## 6 Bachelorarbeit und Masterarbeit
 
 ### § 15 Voraussetzungen <a id="art-15"></a>
 
-<sup>1</sup> Voraussetzung zur Zulassung zu einer Bachelorarbeit ist die erfolgreiche Absolvierung der Orientierungsstufe sowie von mindestens 60 Credits im Hauptstudium, einer bestandenen Semesterarbeit sowie einem gewichteten Gesamtnotenschnitt von mindestens 5,0 oder einer Note von mindestens 5,5 bei der Semesterarbeit.
+<sup>1</sup> Voraussetzung zur Zulassung zu einer Bachelorarbeit ist die erfolgreiche Absolvierung der Orientierungsstufe sowie von mindestens 45 Credits im Hauptstudium, einer bestandenen Semesterarbeit sowie einem gewichteten Gesamtnotenschnitt von mindestens 5,0 oder einer Note von mindestens 5,5 bei der Semesterarbeit.
 
-<sup>2</sup> Voraussetzung zur Zulassung zur Masterarbeit ist die erfolgreiche Absolvierung von mindestens 30 Credits im Masterstudium.
+<sup>2</sup> …
 
 ### § 16 Gutachterinnen und Gutachter <a id="art-16"></a>
 
@@ -184,15 +186,15 @@ beschliesst:
 
 - a. Vorlesung (3 Credits),
 - b. Vorlesung mit Übung (6 Credits),
-- c. Seminarveranstaltungen (3-4 Credits).
+- c. Seminarveranstaltungen (3-4,5 Credits).
 
 <sup>3</sup> Für die obligatorische schriftliche Semesterarbeit im Bachelorstudium werden 10 Credits vergeben, die Bachelorarbeit umfasst 20 Credits, die Masterarbeit 18 Credits.
 
 ### § 22 Extracurriculare Leistungen <a id="art-22"></a>
 
-<sup>1</sup> Im Wahlbereich des Bachelor- und des Masterstudiums sind studentische Leistungen, die ausserhalb des Curriculums erbracht werden, bis zu einem Gesamtumfang von jeweils 6 Credits anrechenbar.
+<sup>1</sup> Im Wahlbereich und im Wahlpflichtbereich des Bachelor- und des Masterstudiums sind studentische Leistungen, die ausserhalb des Curriculums erbracht werden, bis zu einem Gesamtumfang von 9 Credits anrechenbar.
 
-<sup>2</sup> Zu diesen Leistungen zählen z.B. Projekte, Tutorate, die Mitarbeit in Forschungsprojekten oder in der studentischen Selbstverwaltung sowie qualifizierte Praktika. Details zu den Voraussetzungen und zur Anrechnung sind in einer Wegleitung geregelt.
+<sup>2</sup> Zu diesen Leistungen zählen z.B. Projekte, Tutorate, die Mitarbeit in Forschungsprojekten sowie qualifizierte Praktika und höhere militärische Kaderausbildungen. Details zu den Voraussetzungen, maximalen Credits und zur Anrechnung sind in einer Wegleitung geregelt.
 
 ### § 23 Zulassung zu Lehrveranstaltungen <a id="art-23"></a>
 
@@ -232,7 +234,7 @@ beschliesst:
 
 <sup>6</sup> Im Falle inhaltlicher Äquivalenz werden im Pflichtbereich auch Fehlversuche bei der Anrechnung berücksichtigt.
 
-<sup>7</sup> Es sind nur Studienleistungen für einen Abschluss anrechenbar, deren Erwerb nicht mehr als acht Jahre zurückliegt.
+<sup>7</sup> Es sind nur Studienleistungen für einen Abschluss anrechenbar, deren Erwerb zum Zeitpunkt der Anrechnung nicht mehr als acht Jahre zurückliegt.
 
 ### § 26 Mobilität <a id="art-26"></a>
 
@@ -248,7 +250,7 @@ beschliesst:
 
 <sup>3</sup> Prüfungen können schriftlich und/oder mündlich erfolgen.
 
-<sup>4</sup> Prüfungsart und Prüfungsdauer werden von den Dozierenden festgelegt und jeweils im Vorlesungsverzeichnis bekanntgegeben.
+<sup>4</sup> Prüfungsart und Prüfungsdauer werden von den Dozierenden festgelegt und jeweils im Prüfungsplan bekanntgegeben.
 
 ### § 28 Seminarleistungen <a id="art-28"></a>
 
@@ -270,11 +272,11 @@ beschliesst:
 
 ### § 31 Anmeldung zu Studienleistungen und Prüfungen, Rückzug <a id="art-31"></a>
 
-<sup>1</sup> Die Anmeldung für Prüfungen und andere Studienleistungen erfolgt elektronisch innerhalb einer zuvor kommunizierten Anmeldefrist. Eine An- oder Abmeldung ist nach Ablauf dieser Frist nicht mehr möglich. Detailregelungen können in einer Wegleitung umschrieben werden.
+<sup>1</sup> Die Anmeldung für Prüfungen und andere Studienleistungen erfolgt elektronisch innerhalb einer zuvor kommunizierten Anmeldefrist. Eine An- oder Abmeldung ist nach Ablauf dieser Frist nicht mehr möglich. Detailregelungen sind in einer Wegleitung umschrieben.
 
 ### § 32 Verzicht auf Prüfungsantritt und Prüfungsabbruch <a id="art-32"></a>
 
-<sup>1</sup> Tritt die Kandidatin bzw. der Kandidat die Prüfung ohne triftigen Grund nicht an, so gilt die Prüfung als nicht bestanden und wird mit der Note 1,0 bewertet. Triftige Gründe sind namentlich eigene, durch Arztzeugnis nachgewiesene Krankheit oder schwere Erkrankung oder Todesfall in der Familie. Details können in einer Wegleitung geregelt werden.
+<sup>1</sup> Tritt die Kandidatin bzw. der Kandidat die Prüfung ohne triftigen Grund nicht an, so gilt die Prüfung als nicht bestanden und wird mit der Note 1,0 bewertet. Triftige Gründe sind namentlich eigene, durch Arztzeugnis nachgewiesene Krankheit oder schwere Erkrankung oder Todesfall in der Familie. Details sind in einer Wegleitung geregelt.
 
 ### § 33 Nachteilsausgleich allgemein und Verlängerung der Prüfungsdauer <a id="art-33"></a>
 
@@ -323,7 +325,7 @@ beschliesst:
 
 ### § 39 Abschluss des Studiums <a id="art-39"></a>
 
-<sup>1</sup> Ein Bachelor- oder Masterstudium schliesst ab, wer alle Studienleistungen gemäss gültiger Wegleitung zum Studienaufbau bestanden hat.
+<sup>1</sup> Ein Bachelor- oder Masterstudium schliesst ab, wer alle Studienleistungen gemäss gültiger Wegleitung zum Studienaufbau bestanden und mit einer Gesamtnote von mindestens 4,0 abgeschlossen hat.
 
 <sup>2</sup> Wer das Studium endgültig nicht besteht, erhält auf Wunsch eine Bestätigung über die bestandenen Einzelprüfungen.
 
@@ -384,9 +386,7 @@ beschliesst:
 [^art_47-1]: SRL Nr. [539](https://srl.lu.ch/data/539/de)
 [^art_47-2]: SRL Nr. [40](https://srl.lu.ch/data/40/de)
 
-### § 48 Übergangsbestimmung <a id="art-48"></a>
-
-<sup>1</sup> Vor dem 1. August 2018 begonnene Studien werden unter den Bestimmungen der Studien- und Prüfungsordnung der Wirtschaftswissenschaftlichen Fakultät vom 29. Juni 2016 weitergeführt und beendet.
+### § 48 … <a id="art-48"></a>
 
 G 2018-011
 
@@ -395,3 +395,20 @@ G 2018-011
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 24.01.2018 | 01.08.2018 | Erlass | Erstfassung | G 2018-011 |
+| 19.12.2018 | 01.01.2019 | § 13 Abs. 2 | geändert | G 2018-106 |
+| 19.12.2018 | 01.01.2019 | § 14 Abs. 2 | geändert | G 2018-106 |
+| 19.12.2018 | 01.01.2019 | § 14 Abs. 3 | geändert | G 2018-106 |
+| 19.12.2018 | 01.01.2019 | § 14 Abs. 4 | geändert | G 2018-106 |
+| 19.12.2018 | 01.01.2019 | § 14 Abs. 5 | geändert | G 2018-106 |
+| 19.12.2018 | 01.01.2019 | § 14 Abs. 6 | eingefügt | G 2018-106 |
+| 19.12.2018 | 01.01.2019 | § 15 Abs. 1 | geändert | G 2018-106 |
+| 19.12.2018 | 01.01.2019 | § 15 Abs. 2 | aufgehoben | G 2018-106 |
+| 19.12.2018 | 01.01.2019 | § 21 Abs. 2, c. | geändert | G 2018-106 |
+| 19.12.2018 | 01.01.2019 | § 22 Abs. 1 | geändert | G 2018-106 |
+| 19.12.2018 | 01.01.2019 | § 22 Abs. 2 | geändert | G 2018-106 |
+| 19.12.2018 | 01.01.2019 | § 25 Abs. 7 | geändert | G 2018-106 |
+| 19.12.2018 | 01.01.2019 | § 27 Abs. 4 | geändert | G 2018-106 |
+| 19.12.2018 | 01.01.2019 | § 31 Abs. 1 | geändert | G 2018-106 |
+| 19.12.2018 | 01.01.2019 | § 32 Abs. 1 | geändert | G 2018-106 |
+| 19.12.2018 | 01.01.2019 | § 39 Abs. 1 | geändert | G 2018-106 |
+| 19.12.2018 | 01.01.2019 | § 48 | aufgehoben | G 2018-106 |
