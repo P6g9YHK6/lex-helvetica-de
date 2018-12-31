@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 229](https://img.shields.io/badge/Erlasse-229-A3261F)
+![Erlasse: 228](https://img.shields.io/badge/Erlasse-228-A3261F)
 
 ## Erlasse
 
@@ -213,7 +213,6 @@
 | [412.101.222.16](412.101.222.16%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Mikrozeichnerin-Mikrozeichner%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 8. Dezember 2014 über die berufliche Grundbildung Mikrozeichnerin/Mikrozeichner mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2015-02-01 | 2018-01-01 ([AS 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.222.17](412.101.222.17%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Uhrmacherin%20Produktion-Uhrmacher%20Produktion%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 19. Dezember 2014 über die berufliche Grundbildung Uhrmacherin Produktion/Uhrmacher Produktion mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2015-03-01 | 2018-01-01 ([AS 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.222.18](412.101.222.18%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Uhrmacherin-Uhrmacher%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 19. Dezember 2014 über die berufliche Grundbildung Uhrmacherin/Uhrmacher mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2015-03-01 | 2018-01-01 ([AS 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
-| [412.101.222.19](412.101.222.19%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20Aufhebung%20des%20Reglements%20%C3%BCber%20die%20Ausbildung%E2%80%A6.md) | Verordnung des SBFI vom 5. Dezember 2014 über die Aufhebung des Reglements über die Ausbildung und die Lehrabschlussprüfung des Laboristen/der Laboristin und des dazugehörigen Lehrplans für den beruflichen Unterricht |  | 2015-03-01 | 2015-03-01 ([AS 2015 619](https://fedlex.data.admin.ch/eli/oc/2015/96)) |
 | [412.101.222.20](412.101.222.20%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Bootbauerin-Bootbauer%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 6. August 2015 über die berufliche Grundbildung Bootbauerin/Bootbauer mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2016-01-01 | 2018-01-01 ([AS 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.222.21](412.101.222.21%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Bootfachwartin-Bootfachwart%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 6. August 2015 über die berufliche Grundbildung Bootfachwartin/Bootfachwart mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2016-01-01 | 2018-01-01 ([AS 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.222.22](412.101.222.22%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20H%C3%B6rsystemakustikerin-H%C3%B6rsystemakustiker%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 7. September 2015 über die berufliche Grundbildung Hörsystemakustikerin/Hörsystemakustiker mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2016-01-01 | 2018-01-01 ([AS 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
