@@ -4,7 +4,7 @@ nr: "221"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 short: "EG ZPO"
 link: "https://bl.clex.ch/app/de/texts_of_law/221"
-version_date: "2014-04-01"
+version_date: "2019-01-01"
 type: "Gesetz"
 adopted: "2010-09-23"
 in_force_since: "2005-08-01"
@@ -15,15 +15,15 @@ source_format: "lexwork"
 
 (EG ZPO)
 
-Vom 23.09.2010 (Stand 01.04.2014)
+Vom 23.09.2010 (Stand 01.01.2019)
 
 Der Landrat des Kantons Basel-Landschaft,
 
-gestützt auf Art. 4 Absatz 1 Schweizerische Zivilprozessordnung[^preamble-1],
+gestützt auf Art. 4 Abs. 1 Schweizerische Zivilprozessordnung[^preamble-1],
 
 beschliesst:[^preamble-2]
 
-[^preamble-1]: SR [272](https://db.clex.ch/link/Bund/272/de)
+[^preamble-1]: [SR 272](https://db.clex.ch/link/Bund/272/de)
 [^preamble-2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 25. November 2010.
 
 ## 1 Allgemeine Bestimmung
@@ -40,7 +40,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Zuständig für Schlichtungsversuche sind:
 
-- a. die Friedensrichterinnen und Friedensrichter im ordentlichen und im vereinfachten Verfahren, soweit es sich nicht um Streitigkeiten gemäss den Buchstaben b - e handelt;
+- a. die Friedensrichterinnen und Friedensrichter im ordentlichen und im vereinfachten Verfahren, soweit es sich nicht um Streitigkeiten gemäss den Bst. b–e handelt;
 - b. die Schlichtungsstelle für Diskriminierungsstreitigkeiten im Erwerbsleben bei Streitigkeiten nach dem Gleichstellungsgesetz;
 - c. die Zivilkreisgerichtspräsidien bei familien- und erbrechtlichen Streitigkeiten;
 - d. die Schlichtungsstelle für Mietangelegenheiten bei Streitigkeiten aus Miete und Pacht von unbeweglichen Sachen;
@@ -69,13 +69,13 @@ beschliesst:[^preamble-2]
 <sup>1</sup> Das Präsidium der Abteilung Zivilrecht des Kantonsgerichts beurteilt:
 
 - a. Berufungen gegen Entscheide der Präsidien der Zivilkreisgerichte, die im summarischen Verfahren ergangen sind;
-- b. Beschwerden gegen Entscheide der Friedensrichterinnen und Friedensrichter und der Präsidien der Zivilkreisgerichte;
+- b. Beschwerden gegen Entscheide der Präsidien der Zivilkreisgerichte, der Friedensrichterinnen und Friedensrichter, der Schlichtungsstelle für Diskriminierungsstreitigkeiten im Erwerbsleben bei Streitigkeiten nach dem Gleichstellungsgesetz sowie der Schlichtungsstelle für Mietangelegenheiten bei Streitigkeiten aus Miete und Pacht von unbeweglichen Sachen;
 - c. Streitigkeiten, die in die Zuständigkeit des Kantongerichts, Abteilung Zivilrecht, als einziger kantonaler Instanz fallen, in denen das summarische Verfahren zur Anwendung gelangt;
 - d. die Wiederherstellung im Verfahren vor Kantonsgericht.
 
-<sup>2</sup> Das Präsidium der Abteilung Zivilrecht des Kantonsgerichts ist zuständig gemäss Art. 356 Absatz 2 ZPO[^art_5-1].
+<sup>2</sup> Das Präsidium der Abteilung Zivilrecht des Kantonsgerichts ist zuständig gemäss Art. 356 Abs. 2 ZPO[^art_5-1].
 
-[^art_5-1]: SR [272](https://db.clex.ch/link/Bund/272/de)
+[^art_5-1]: [SR 272](https://db.clex.ch/link/Bund/272/de)
 
 #### § 6 Dreierkammer der Abteilung Zivilrecht des Kantonsgerichts <a id="art-6"></a>
 
@@ -86,20 +86,20 @@ beschliesst:[^preamble-2]
 - c. Berufungen gegen Entscheide der Präsidien der Zivilkreisgerichte, sofern diese nicht in die Zuständigkeit des Präsidiums fallen;
 - d. Berufungen gegen Entscheide der Dreierkammern der Zivilkreisgerichte;
 - e. Beschwerden gegen Entscheide der Dreierkammern der Zivilkreisgerichte;
-- f. Beschwerden gegen Entscheide des Präsidiums der Abteilung Zivilrecht des Kantonsgerichts betreffend unentgeltliche Rechtspflege vor zweiter Instanz;
+- f. …
 - g. Rechtsverzögerungsbeschwerden gegen die unteren Instanzen.
 
-<sup>2</sup> Streitigkeiten gemäss § 5 Absatz 1 Buchstaben a und b sind auf Antrag einer Partei durch die Dreierkammer der Abteilung Zivilrecht des Kantonsgerichts zu beurteilen. Der Antrag ist spätestens mit der ersten Rechtsschrift einzureichen.
+<sup>2</sup> Streitigkeiten gemäss § 5 Abs. 1 Bst. a und b sind auf Antrag einer Partei durch die Dreierkammer der Abteilung Zivilrecht des Kantonsgerichts zu beurteilen. Der Antrag ist spätestens mit der ersten Rechtsschrift einzureichen.
 
-<sup>3</sup> Die Dreierkammer der Abteilung Zivilrecht des Kantonsgerichts ist zuständig gemäss Art. 356 Absatz 1 ZPO[^art_6-1].
+<sup>3</sup> Die Dreierkammer der Abteilung Zivilrecht des Kantonsgerichts ist zuständig gemäss Art. 356 Abs. 1 ZPO[^art_6-1].
 
-[^art_6-1]: SR [272](https://db.clex.ch/link/Bund/272/de)
+[^art_6-1]: [SR 272](https://db.clex.ch/link/Bund/272/de)
 
 ## 3 Prozessleitung
 
 ### § 7 Prozessleitung <a id="art-7"></a>
 
-<sup>1</sup> Das Präsidium des mit einem Fall befassten Gerichts ist zuständig für die Prozessleitung .
+<sup>1</sup> Das Präsidium des mit einem Fall befassten Gerichts ist zuständig für die Prozessleitung.
 
 <sup>2</sup> Die Friedensrichterinnen und Friedensrichter sind in ihrem Zuständigkeitsbereich für die Prozessleitung zuständig.
 
@@ -162,10 +162,10 @@ beschliesst:[^preamble-2]
 
 ### § 10 Aufhebung bisherigen Rechts <a id="art-10"></a>
 
-<sup>1</sup> Das Gesetz vom 21. September 1961[^art_10-1] betreffend die Zivilprozessordnung (ZPO) wird unter Vorbehalt der Übergangsbestimmung von Art. 404 Absatz 1 ZPO[^art_10-2] aufgehoben.
+<sup>1</sup> Das Gesetz vom 21. September 1961[^art_10-1] betreffend die Zivilprozessordnung (ZPO) wird unter Vorbehalt der Übergangsbestimmung von Art. 404 Abs. 1 ZPO[^art_10-2] aufgehoben.
 
 [^art_10-1]: GS 22.34, SGS 221
-[^art_10-2]: SR [272](https://db.clex.ch/link/Bund/272/de)
+[^art_10-2]: [SR 272](https://db.clex.ch/link/Bund/272/de)
 
 ## 6 Schlussbestimmung
 
@@ -173,15 +173,15 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Dieses Gesetz tritt auf den Zeitpunkt des Inkrafttretens der Schweizerischen Zivilprozessordnung[^art_11-1] in Kraft.[^art_11-2]
 
-[^art_11-1]: SR [272](https://db.clex.ch/link/Bund/272/de)
+[^art_11-1]: [SR 272](https://db.clex.ch/link/Bund/272/de)
 [^art_11-2]: In Kraft seit 1. Januar 2011.
 
 Fundstelle: GS 37.0256
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/2997)
-- [Anhang 2: Alte ZPO](https://bl.clex.ch/api/annex_document_dictionaries/2998)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/21520)
+- [Anhang 2: Alte ZPO](https://bl.clex.ch/api/annex_document_dictionaries/21521)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -199,3 +199,6 @@ Fundstelle: GS 37.0256
 | 22.03.2012 | 01.04.2014 | § 6 Abs. 1, Bst. c. | geändert | wg. GS 38.37 |
 | 22.03.2012 | 01.04.2014 | § 6 Abs. 1, Bst. d. | geändert | wg. GS 38.37 |
 | 22.03.2012 | 01.04.2014 | § 6 Abs. 1, Bst. e. | geändert | wg. GS 38.37 |
+| 17.05.2018 | 01.01.2019 | § 5 Abs. 1, Bst. b. | geändert | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 6 Abs. 1, Bst. f. | aufgehoben | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | Anhang 1 | Name und Inhalt geändert | GS 2018.069 |

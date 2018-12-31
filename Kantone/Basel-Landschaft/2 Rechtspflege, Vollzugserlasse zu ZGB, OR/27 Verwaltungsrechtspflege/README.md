@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [271](271%20Gesetz%20%C3%BCber%20die%20Verfassungs-%20und%20Verwaltungsprozessordnung%20%28Verwaltungsprozessordnung%2C%20VPO%29.md) | Gesetz über die Verfassungs- und Verwaltungsprozessordnung | Verwaltungsprozessordnung, VPO | 2006-03-01 | 2017-02-01 ([BL 2016.075](https://bl.clex.ch/api/de/change_documents/file_dictionaries/318/pdf_file)) |
+| [271](271%20Gesetz%20%C3%BCber%20die%20Verfassungs-%20und%20Verwaltungsprozessordnung%20%28Verwaltungsprozessordnung%2C%20VPO%29.md) | Gesetz über die Verfassungs- und Verwaltungsprozessordnung | Verwaltungsprozessordnung, VPO | 2006-03-01 | 2019-01-01 ([BL 2018.069](https://bl.clex.ch/api/de/change_documents/file_dictionaries/514/pdf_file)) |
