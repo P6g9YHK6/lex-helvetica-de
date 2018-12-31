@@ -16,7 +16,7 @@
 | [412.101.6](412.101.6%20Reglement%20%C3%BCber%20die%20Aufsicht%20%C3%BCber%20den%20Privatunterricht.md) | Reglement über die Aufsicht über den Privatunterricht |  | 2009-08-17 | 2009-08-17 |
 | [412.103](412.103%20Verordnung%20%C3%BCber%20die%20sonderp%C3%A4dagogischen%20Massnahmen%20%28VSM%29.md) | Verordnung über die sonderpädagogischen Massnahmen | VSM | 2008-08-18 | 2017-08-01 |
 | [412.104](412.104%20Verordnung%20%C3%BCber%20Schulversuche%20an%20der%20Volksschule.md) | Verordnung über Schulversuche an der Volksschule |  | 2007-09-01 | 2012-08-01 |
-| [412.105](412.105%20Finanzverordnung%20zum%20Volksschulgesetz.md) | Finanzverordnung zum Volksschulgesetz |  | 2008-01-01 | 2018-08-01 |
+| [412.105](412.105%20Finanzverordnung%20zum%20Volksschulgesetz.md) | Finanzverordnung zum Volksschulgesetz |  | 2008-01-01 | 2019-01-01 |
 | [412.106](412.106%20Verordnung%20%C3%BCber%20die%20Finanzierung%20der%20Sonderschulung%20%28VFiSo%29.md) | Verordnung über die Finanzierung der Sonderschulung | VFiSo | 2008-01-01 | 2016-01-01 |
 | [412.106.1](412.106.1%20Verordnung%20%C3%BCber%20die%20Aufsicht%20%C3%BCber%20die%20Sonderschulung.md) | Verordnung über die Aufsicht über die Sonderschulung |  | 2009-08-17 | 2012-08-01 |
 | [412.106.2](412.106.2%20Verordnung%20%C3%BCber%20die%20Versorgertaxen%20in%20beitragsberechtigten%20Sonderschulen%2C%20Schulheimen%2C%20Kinder%E2%80%A6.md) | Verordnung über die Versorgertaxen in beitragsberechtigten Sonderschulen, Schulheimen, Kinder- und Jugendheimen sowie Spitalschulen |  | 2018-01-01 | 2018-01-01 |
