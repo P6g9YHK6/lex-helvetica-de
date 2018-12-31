@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [810.000](810.000%20Spitalgesetz%20%28SpitG%29.md) | Spitalgesetz | SpitG | 2003-04-27 | 2003-04-27 |
+| [810.000](810.000%20Gesetz%20%C3%BCber%20das%20Gesundheitszentrum%20Appenzell%20%28GGZ%29.md) | Gesetz über das Gesundheitszentrum Appenzell | GGZ | 2003-04-27 | 2019-01-01 |
 | [810.010](810.010%20Verordnung%20%C3%BCber%20das%20Spital%20und%20Pflegeheim%20Appenzell%20%28Spitalverordnung%2C%20SpitV%29.md) | Verordnung über das Spital und Pflegeheim Appenzell | Spitalverordnung, SpitV | 2003-06-23 | 2017-01-01 |
 | [810.011](810.011%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Amtsdauer%20der%20Mitglieder%20des%20Spitalrates.md) | Standeskommissionsbeschluss über die Amtsdauer der Mitglieder des Spitalrates |  | 2009-08-10 | 2009-08-10 |
 | [810.013](810.013%20Personalregelungen%20f%C3%BCr%20das%20Kantonale%20Spital%20und%20das%20Pflegeheim%20Appenzell.md) | Personalregelungen für das Kantonale Spital und das Pflegeheim Appenzell |  | 2010-01-26 | 2017-01-01 |
