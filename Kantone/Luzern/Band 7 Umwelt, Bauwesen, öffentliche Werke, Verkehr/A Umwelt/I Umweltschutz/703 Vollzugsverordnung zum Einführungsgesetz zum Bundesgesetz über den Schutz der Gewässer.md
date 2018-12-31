@@ -4,7 +4,7 @@ nr: "703"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 short: "Kantonale Gewässerschutzverordnung, KGSchV"
 link: "https://srl.lu.ch/app/de/texts_of_law/703"
-version_date: "2018-02-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "1997-09-23"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonale Gewässerschutzverordnung, KGSchV)
 
-vom 23.09.1997 (Stand 01.02.2018)
+vom 23.09.1997 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -135,7 +135,15 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden passen die Breite des Gewässerraums in dicht überbauten Gebieten wo nötig den baulichen Gegebenheiten an, soweit der Schutz vor Hochwasser gewährleistet ist.
 
-<sup>2</sup> Als dicht überbaute Gebiete gelten in der Regel weitgehend überbaute Bauzonen im engeren Siedlungsgebiet.
+<sup>2</sup> Als dicht überbaute Gebiete gelten insbesondere Gebiete, in denen im Sinn von Artikel 1 Absatz 2 a<sup>bis</sup> des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^art_11b-1] die Siedlungsentwicklung nach innen gelenkt werden soll.
+
+[^art_11b-1]: SR [700](https://db.clex.ch/link/Bund/700/de)
+
+### § 11b<sup>bis</sup> Gewässerraum bei grossen Fliessgewässern <a id="art-11bbis"></a>
+
+<sup>1</sup> Ausserhalb der Bauzone kann der Gewässerraum bei Fliessgewässern mit einer natürlichen Gerinnesohlenbreite von über 15 m zur Differenzierung der zulässigen Bewirtschaftung gemäss § 11e aufgeteilt werden in einen inneren Korridor, in dem das Gewässer verläuft, und beidseitig je einen äusseren Korridor.
+
+<sup>2</sup> Die Breite des inneren Korridors hat mindestens die aktuelle Gerinnesohlenbreite zuzüglich 30 m (beidseitiger Uferstreifen von je 15 m ab Uferlinie) zu betragen. Bei Vorliegen wichtiger Gründe ist der innere Korridor angemessen zu verbreitern.
 
 ### § 11c Verzicht auf Festlegung des Gewässerraums <a id="art-11c"></a>
 
@@ -158,6 +166,22 @@ beschliesst:
 
 [^art_11d-1]: Gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567), wurde die Bezeichnung «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» durch «Dienststelle Raum und Wirtschaft» ersetzt.
 
+### § 11e Bewirtschaftung des Gewässerraums <a id="art-11e"></a>
+
+<sup>1</sup> Die zulässige Bewirtschaftung des Gewässerraums richtet sich nach den Bestimmungen von Artikel 41c GSchV.
+
+<sup>2</sup> Im inneren Korridor des Gewässerraums grosser Fliessgewässer ist einzig eine extensive Bewirtschaftung gemäss den Bestimmungen von Artikel 41c Absätze 3 und 4 GSchV zulässig. In den beiden äusseren Korridoren kann die zuständige Behörde Ausnahmen von den Vorgaben der extensiven Bewirtschaftung gemäss Artikel 41c Absätze 3 und 4 GSchV bewilligen, wenn gewährleistet ist, dass keine Dünger oder Pflanzenschutzmittel ins Gewässer gelangen können, und keine überwiegenden Interessen insbesondere des Natur- und Landschaftsschutzes entgegenstehen.
+
+<sup>3</sup> Die Ausnahmebewilligung für die äusseren Korridore kann von der zuständigen Behörde entzogen oder angepasst werden, wenn
+
+- a. sich die Gerinnesohlenbreite insbesondere infolge Hochwassers, Erosion oder eines Wasserbau- oder Revitalisierungsprojektes geändert hat,
+- b. nicht mehr gewährleistet ist, dass weder Dünger noch Pflanzenschutzmittel ins Gewässer gelangen können,
+- c. andere wichtige Gründe vorliegen.
+
+<sup>4</sup> Zuständig für die Erteilung, den Entzug und die Anpassung von Ausnahmebewilligungen gemäss Absatz 2 und für die Bewilligung von Ausnahmen gemäss Artikel 41c Absatz 4<sup>bis</sup> GSchV ist die Dienststelle Umwelt und Energie. Sind die Bewilligungen zusammen mit der Genehmigung einer Nutzungsplanung oder der Bewilligung eines Wasserbauprojekts zu erteilen, zu entziehen oder anzupassen, ist der Regierungsrat zuständig.
+
+<sup>5</sup> Erwächst die Festlegung des Gewässerraums in der Nutzungsplanung zwischen dem 1. Januar und dem 31. Juli eines Jahres in Rechtskraft, sind die Vorgaben zur Bewirtschaftung ab dem 1. Mai des nächsten Jahres einzuhalten. Tritt die Rechtskraft zwischen dem 1. August und dem 31. Dezember eines Jahres ein, sind die Vorgaben ab dem 1. Mai des übernächsten Jahres einzuhalten.
+
 ### § 12 Einleitung von Abwasser <a id="art-12"></a>
 
 <sup>1</sup> Die Dienststelle Umwelt und Energie bewilligt
@@ -176,12 +200,10 @@ beschliesst:
 - b. bei nicht verschmutztem Abwasser:
   - 1. bei oberflächlichen Versickerungen und Versickerungen über die belebte Humusschicht (Versickerungsmulden): die Gemeinde,
   - 2. bei unterirdischen Versickerungsanlagen (Versickerungsschächte): die Dienststelle Umwelt und Energie,
-  - 3. bei Betrieben, die dem Plangenehmigungsverfahren nach der eidgenössischen Arbeitsgesetzgebung unterstellt sind: die Dienststelle Wirtschaft und Arbeit[^art_13-1],
+  - 3. bei Betrieben, die dem Plangenehmigungsverfahren nach der eidgenössischen Arbeitsgesetzgebung unterstellt sind: das Geschäftsfeld Wirtschaft und Arbeit des Sozialversicherungszentrums,
   - 4. in besonders gefährdeten Bereichen: die Dienststelle Umwelt und Energie.
 
 <sup>2</sup> Die Dienststelle Umwelt und Energie erlässt Richtlinien über die Versickerung von nicht verschmutztem Abwasser.
-
-[^art_13-1]: Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde die Bezeichnung «kantonales Amt für Industrie, Gewerbe und Handel» durch «Dienststelle Wirtschaft und Arbeit» ersetzt.
 
 ## 4
 
@@ -500,3 +522,7 @@ G 1997 311
 | 09.01.2018 | 01.02.2018 | § 31 Abs. 1, a. | aufgehoben | G 2018-006 |
 | 09.01.2018 | 01.02.2018 | § 31 Abs. 1, b. | aufgehoben | G 2018-006 |
 | 09.01.2018 | 01.02.2018 | § 31 Abs. 2 | geändert | G 2018-006 |
+| 20.11.2018 | 01.01.2019 | § 13 Abs. 1, b., 3. | geändert | G 2018-078 |
+| 11.12.2018 | 01.01.2019 | § 11b Abs. 2 | geändert | G 2018-100 |
+| 11.12.2018 | 01.01.2019 | § 11b<sup>bis</sup> | eingefügt | G 2018-100 |
+| 11.12.2018 | 01.01.2019 | § 11e | eingefügt | G 2018-100 |
