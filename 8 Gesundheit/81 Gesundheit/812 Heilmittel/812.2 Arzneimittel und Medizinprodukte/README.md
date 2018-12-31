@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -13,7 +13,6 @@
 | [812.212.1](812.212.1%20Verordnung%20%C3%BCber%20die%20Bewilligungen%20im%20Arzneimittelbereich%20%28Arzneimittel-Bewilligungsverordnung%2C%20AMBV%29%20%282001%29.md) | Verordnung vom 17. Oktober 2001 über die Bewilligungen im Arzneimittelbereich (Arzneimittel-Bewilligungsverordnung, AMBV) | AMBV | 2002-01-01 | 2018-01-01 ([AS 2017 2785](https://fedlex.data.admin.ch/eli/oc/2017/281)) |
 | [812.212.22](812.212.22%20Verordnung%20des%20Schweizerischen%20Heilmittelinstituts%E2%80%A6%20%28Arzneimittel-Zulassungsverordnung%2C%20AMZV%29.md) | Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über die Anforderungen an die Zulassung von Arzneimitteln (Arzneimittel-Zulassungsverordnung, AMZV) | AMZV | 2002-01-01 | 2013-01-01 ([AS 2012 5651](https://fedlex.data.admin.ch/eli/oc/2012/659)) |
 | [812.212.23](812.212.23%20Verordnung%20des%20Schweizerischen%20Heilmittelinstituts%20%C3%BCber%20die%20vereinfachte%20Zulassung%E2%80%A6%20%28VAZV%29.md) | Verordnung des Schweizerischen Heilmittelinstituts vom 22. Juni 2006 über die vereinfachte Zulassung von Arzneimitteln und die Zulassung von Arzneimitteln im Meldeverfahren (VAZV) | VAZV | 2006-10-01 | 2013-01-01 ([AS 2012 5677](https://fedlex.data.admin.ch/eli/oc/2012/660)) |
-| [812.212.24](812.212.24%20Verordnung%20des%20Schweizerischen%20Heilmittelinstituts%20%C3%BCber%20die%20vereinfachte%20Zulassung%20von%20Komplement%C3%A4r%E2%80%A6%20%282006%29.md) | Verordnung des Schweizerischen Heilmittelinstituts vom 22. Juni 2006 über die vereinfachte Zulassung von Komplementär- und Phytoarzneimitteln (Komplementär- und Phytoarzneimittelverordnung, KPAV) | KPAV | 2006-10-01 | 2011-06-01 ([AS 2011 1787](https://fedlex.data.admin.ch/eli/oc/2011/273)) |
 | [812.212.27](812.212.27%20Verordnung%20%C3%BCber%20die%20Tierarzneimittel%20%28Tierarzneimittelverordnung%2C%20TAMV%29.md) | Verordnung vom 18. August 2004 über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV) | TAMV | 2004-09-01 | 2017-05-01 ([AS 2017 283](https://fedlex.data.admin.ch/eli/oc/2017/63)) |
 | [812.212.5](812.212.5%20Verordnung%20%C3%BCber%20die%20Arzneimittelwerbung%20%28Arzneimittel-Werbeverordnung%2C%20AWV%29.md) | Verordnung vom 17. Oktober 2001 über die Arzneimittelwerbung (Arzneimittel-Werbeverordnung, AWV) | AWV | 2002-01-01 | 2016-05-01 ([AS 2016 1171](https://fedlex.data.admin.ch/eli/oc/2016/218)) |
 | [812.213](812.213%20Medizinprodukteverordnung%20%28MepV%29%20%282001%29.md) | Medizinprodukteverordnung vom 17. Oktober 2001 (MepV) | MepV | 2002-01-01 | 2017-11-26 ([AS 2017 5935](https://fedlex.data.admin.ch/eli/oc/2017/650)) |
