@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Erlasse
 
@@ -34,4 +34,5 @@
 | [RiE 731.150.201](RiE%20731.150.201%20Bebauungsplan%20201%20-%20Riehen%20Kohlistieg-R%C3%BCchligweg-Rauracherstrasse%20%28Parzellen%20RD%20770%20und%202095%2C%20BP%20201%29.md) | Bebauungsplan 201: Riehen Kohlistieg / Rüchligweg / Rauracherstrasse (Parzellen RD 770 und 2095) | BP 201 | 2013-04-05 | 2013-04-05 |
 | [RiE 731.150.219](RiE%20731.150.219%20Bebauungsplan%20219%20-%20Riehen%20L%C3%B6rracherstrasse%20139%20%28BP%20219%29.md) | Bebauungsplan 219: Riehen Lörracherstrasse 139 | BP 219 | 2014-04-15 | 2014-04-15 |
 | [RiE 731.150.224](RiE%20731.150.224%20Bebauungsplan%20224%20-%20Riehen%20Nutzungsplanung%20Stettenfeld%20%28BP%20224%29.md) | Bebauungsplan 224: Riehen Nutzungsplanung Stettenfeld | BP 224 | 2017-01-01 | 2017-01-01 ([BS 2014-146](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/509/pdf_file)) |
+| [RiE 731.150.227](RiE%20731.150.227%20Bebauungsplan%20227%20-%20Riehen%20Liegenschaft%20Kilchgrundstrasse%2062%20und%2070%20%28BP%20227%29.md) | Bebauungsplan 227: Riehen Liegenschaft Kilchgrundstrasse 62 und 70 | BP 227 | 2019-01-01 | 2019-01-01 ([BS 2017-201](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/643/pdf_file)) |
 | [RiE 731.150.231](RiE%20731.150.231%20Bebauungsplan%20231%20-%20Riehen%20Pflanz-%20und%20Kleing%C3%A4rten%20Im%20Br%C3%BChl%2C%20Auf%20Hutzlen%E2%80%A6%20%28BP%20231%29.md) | Bebauungsplan 231: Riehen Pflanz- und Kleingärten Im Brühl, Auf Hutzlen und In den Wenkenmatten | BP 231 | 2017-01-01 | 2017-01-01 ([BS 2014-147](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/510/pdf_file)) |
