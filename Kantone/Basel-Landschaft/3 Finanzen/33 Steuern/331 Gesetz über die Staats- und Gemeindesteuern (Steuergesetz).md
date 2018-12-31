@@ -4,7 +4,7 @@ nr: "331"
 title: "Gesetz über die Staats- und Gemeindesteuern"
 short: "Steuergesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/331"
-version_date: "2018-01-01"
+version_date: "2019-01-01"
 type: "Gesetz"
 adopted: "1974-02-07"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Steuergesetz)
 
-Vom 07.02.1974 (Stand 01.01.2018)
+Vom 07.02.1974 (Stand 01.01.2019)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:[^preamble-1]
 
@@ -470,7 +470,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:[^preamble-1]
 
 <sup>1</sup> Von den steuerbaren Einkünften werden abgezogen:
 
-- a. bei unselbständiger Erwerbstätigkeit die Erwerbsunkosten wie Kosten für Fahrten zwischen Wohn- und Arbeitsstätte bis zu einem jährlichen Maximalbetrag von CHF 6'000, Mehrkosten der Verpflegung und für Schichtarbeit, die Kosten für Berufskleider, Schwerarbeit, besonderen Kleiderverschleiss, Berufswerkzeuge, Fachliteratur, die statutarischen Mitgliederbeiträge des Berufsverbandes und übrige Berufsauslagen (vorbehältlich § 29 Absatz 1 Buchstabe k<sup>ter</sup>) sowie eine zusätzliche Pauschale von CHF 500; der Umfang dieser Erwerbsunkosten wird durch den Regierungsrat näher geregelt;
+- a. bei unselbständiger Erwerbstätigkeit die Erwerbsunkosten wie Kosten für Fahrten zwischen Wohn- und Arbeitsstätte bis zu einem jährlichen Maximalbetrag von CHF 6'000, Mehrkosten der Verpflegung und für Schichtarbeit, die Kosten für Berufskleider, Schwerarbeit, besonderen Kleiderverschleiss, Berufswerkzeuge, Fachliteratur, die statutarischen Mitgliederbeiträge des Berufsverbandes und übrige Berufsauslagen (vorbehältlich § 29 Abs. 1 Bst. k<sup>ter</sup>) sowie eine zusätzliche Pauschale von CHF 500; der Umfang dieser Erwerbsunkosten wird durch den Regierungsrat näher geregelt; zu den Erwerbsunkosten gehören insbesondere die Kosten für das private Arbeitszimmer; der Regierungsrat regelt in einer Verordnung die Voraussetzungen und die Berechnung dieses Arbeitszimmerabzugs für Mieter und für das Wohneigentum selbstnutzende Eigentümer;
 - b. bei selbständiger Erwerbstätigkeit die für die Erzielung des Erwerbseinkommens geschäfts- oder berufsmässig begründeten Aufwendungen unter Ausschluss der Zahlungen von Bestechungsgeldern im Sinne des schweizerischen Strafrechts an schweizerische oder fremde Amtsträger, die Prämien des Unternehmers für Betriebsunfallversicherung, die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, des eigenen Personals, die geschäftsmässig begründeten Abschreibungen und Rückstellungen sowie die eingetretenen und verbuchten Verluste auf Geschäftsvermögen, Zinsen auf Geschäftsschulden sowie Zinsen, die auf Beteiligungen nach § 24 Buchstabe b entfallen;
 - c. die nachgewiesenen und selbst getragenen Kosten, jedoch höchstens CHF 5'500 pro Jahr, für die Drittbetreuung jedes Kindes, welches das 14. Altersjahr noch nicht vollendet hat und mit der steuerpflichtigen Person, die für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten in direktem kausalem Zusammenhang mit der Erwerbstätigkeit, Ausbildung oder Erwerbsunfähigkeit der steuerpflichtigen Person stehen;
 - d. die Beiträge des Arbeitgebers an Einrichtungen der beruflichen Vorsorge zugunsten des eigenen Personals, sofern jede zweckwidrige Verwendung ausgeschlossen ist;
@@ -1579,15 +1579,15 @@ Je nach Höhe des satzbestimmenden Einkommens wird der Steuerbetrag für das Ste
 
 ##### § 129 IV. Zuständigkeit <a id="art-129"></a>
 
-<sup>1</sup> Der Präsident des Steuergerichts beurteilt als Einzelrichter Rekurse, deren umstrittener Steuerbetrag CHF 2'000 nicht übersteigt.
+<sup>1</sup> Die präsidierende Person des Steuergerichts beurteilt Rekurse, deren umstrittener Steuerbetrag CHF 3'000 nicht übersteigt.
 
-<sup>2</sup> Der Präsident und 2 Richterinnen und Richter beurteilen Rekurse, deren umstrittener Steuerbetrag CHF 8'000 nicht übersteigt.
+<sup>2</sup> Die Dreierkammer beurteilt Rekurse, deren umstrittener Steuerbetrag CHF 10'000 nicht übersteigt.
 
-<sup>3</sup> Der Präsident und 4 Richterinnen und Richter beurteilen Rekurse mit höherem Streitwert sowie Rekurse gegen Neuschätzungen gemäss § 121 Absatz 8.
+<sup>3</sup> Die Fünferkammer beurteilt Rekurse mit höherem Streitwert sowie Rekurse gegen Neuschätzungen gemäss § 121 Abs. 8.
 
 <sup>4</sup> Bei periodischen Steuern ist der umstrittene Steuerbetrag pro Steuerjahr für die Berechnung des Streitwerts gemäss den Absätzen 1-3 massgebend.
 
-<sup>5</sup> Stellen sich bei Rekursen gemäss den Absätzen 1 und 2 Rechtsfragen von grundsätzlicher Bedeutung, kann der Einzelrichter beziehungsweise das Dreiergremium den Fall dem Fünfergremium zur Beurteilung übertragen.
+<sup>5</sup> Stellen sich bei Rekursen gemäss Abs. 1 komplexe Sachverhaltsfragen oder Rechtsfragen von grundsätzlicher Bedeutung, kann die präsidierende Person den Fall der Dreierkammer zur Beurteilung überweisen.
 
 ##### § 130 V. Gesetz über die Verfassungs- und Verwaltungsprozessordnung <a id="art-130"></a>
 
@@ -2252,11 +2252,29 @@ Je nach Höhe des satzbestimmenden Einkommens wird der Steuerbetrag für das Ste
 
 <sup>1</sup> Für die Beurteilung von Straftaten, die in den Steuerperioden vor 2017 begangen wurden, ist das neue Recht anwendbar, sofern dieses milder ist als das in jenen Steuerperioden geltende Recht.
 
+### § 206 XVII. Holding- und Domizilgesellschaften <a id="art-206"></a>
+
+<sup>1</sup> Wurden juristische Personen nach §§ 63–65 besteuert, so werden die bei Ende dieser Besteuerung bestehenden stillen Reserven einschliesslich des selbst geschaffenen Mehrwerts, soweit diese bisher nicht steuerbar gewesen wären, im Falle ihrer Realisation innert den nächsten 5 Jahren gesondert besteuert.
+
+<sup>2</sup> Die Höhe der von der juristischen Person geltend gemachten stillen Reserven einschliesslich des selbst geschaffenen Mehrwerts wird von der Veranlagungsbehörde mittels Verfügung festgesetzt.
+
+<sup>3</sup> Der für die gesonderte Besteuerung der stillen Reserven nach Abs. 1 massgebliche Steuersatz beträgt für die Staatssteuer:
+
+- a. bis 31. Dezember 2022 1,5 %;
+- b. ab dem 1. Januar 2023 bis 31. Dezember 2024 1,6 %.
+
+<sup>4</sup> Der für die gesonderte Besteuerung der stillen Reserven nach Abs. 1 massgebliche Steuersatz beträgt für die Gemeindesteuer:
+
+- a. bis 31. Dezember 2022 0,625 %;
+- b. ab dem 1. Januar 2023 bis 31. Dezember 2024 höchstens 55 % der Staatssteuer; die Gemeinden setzen den Steuerfuss jährlich fest.
+
+<sup>5</sup> Der Reinertrag von juristischen Personen, welche nach §§ 63–65 besteuert wurden, wird auf Antrag mit maximal 4,4 % (Staatssteuer) bzw. 2,42 % (Gemeindesteuer) besteuert. Ausgenommen davon sind Nettobeteiligungserträge nach § 59 sowie Erträge aus schweizerischem Grundeigentum.
+
 Fundstelle: GS 25.427
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/5360)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6378)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -2750,6 +2768,11 @@ Fundstelle: GS 25.427
 | 01.06.2017 | 01.01.2018 | § 19<sup>bis</sup> Abs. 1 | geändert | GS 2017.063 |
 | 01.06.2017 | 01.01.2018 | § 19<sup>bis</sup> Abs. 2 | eingefügt | GS 2017.063 |
 | 01.06.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.063 |
+| 17.05.2018 | 01.01.2019 | § 129 Abs. 1 | geändert | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 129 Abs. 2 | geändert | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 129 Abs. 3 | geändert | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 129 Abs. 5 | geändert | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | Anhang 1 | Inhalt geändert | GS 2018.069 |
 | 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 5 | geändert | GS 2018.087 |
 | 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 5, Tabelle, "20'001" / "um je %" | geändert | GS 2018.087 |
 | 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 5, Tabelle, "20'001" / "auf %" | geändert | GS 2018.087 |
@@ -2775,6 +2798,9 @@ Fundstelle: GS 25.427
 | 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 7 | geändert | GS 2018.087 |
 | 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 8 | geändert | GS 2018.087 |
 | 28.06.2018 | 01.01.2018 | § 27<sup>ter</sup> Abs. 10 | eingefügt | GS 2018.087 |
+| 28.06.2018 | 01.01.2019 | § 29 Abs. 1, Bst. a. | geändert | GS 2018.087 |
 | 28.06.2018 | 01.01.2018 | § 29 Abs. 2 | geändert | GS 2018.087 |
 | 28.06.2018 | 01.01.2018 | § 75 Abs. 4 | aufgehoben | GS 2018.087 |
 | 28.06.2018 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2018.087 |
+| 06.06.2019 | 01.01.2019 | § 206 | eingefügt | GS 2019.075 |
+| 06.06.2019 | 01.01.2019 | Anhang 1 | Inhalt geändert | GS 2019.075 |
