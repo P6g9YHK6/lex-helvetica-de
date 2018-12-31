@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [721.52](721.52%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28IV%C3%B6B%29.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen | IVöB | 2001-03-15 | 2010-07-01 ([ZG 28/129](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/134/pdf_file)) |
 | [721.53](721.53%20Submissionsverordnung%20%28SubV%29.md) | Submissionsverordnung | SubV | 2005-10-01 | 2018-01-01 ([ZG 2017/041](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2520/pdf_file)) |
 | [721.6](721.6%20Gesetz%20%C3%BCber%20die%20Nutzung%20des%20Untergrunds%20%28GNU%29.md) | Gesetz über die Nutzung des Untergrunds | GNU | 2019-01-01 | 2019-01-01 ([ZG 2018/053](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2615/pdf_file)) |
+| [721.61](721.61%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Nutzung%20des%20Untergrunds%20%28V%20GNU%29.md) | Verordnung zum Gesetz über die Nutzung des Untergrunds | V GNU | 2019-01-01 | 2019-01-01 ([ZG 2018/054](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2616/pdf_file)) |
 | [721.7](721.7%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%20%28IVHB%29.md) | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe | IVHB | 2015-05-01 | 2015-05-01 ([ZG 2018/057](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2619/pdf_file)) |
 | [721.52-A1](721.52-A1%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28Anhang%201%20-%20Schwellenwerte%E2%80%A6%20%28IV%C3%B6B%29.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen (Anhang 1: Schwellenwerte im Staatsvertragsbereich) | IVöB | 2010-07-01 | 2010-07-01 |
 | [721.52-A2](721.52-A2%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28Anhang%202%20-%20Schwellenwerte%E2%80%A6%20%28IV%C3%B6B%29.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen (Anhang 2: Schwellenwerte und Verfahren im von Staatsverträgen nicht erfassten Bereich) | IVöB | 2010-07-01 | 2010-07-01 |
