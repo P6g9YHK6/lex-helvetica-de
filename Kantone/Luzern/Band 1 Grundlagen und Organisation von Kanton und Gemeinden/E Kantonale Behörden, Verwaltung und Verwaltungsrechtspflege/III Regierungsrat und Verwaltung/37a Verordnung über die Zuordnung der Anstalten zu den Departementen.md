@@ -3,7 +3,7 @@ canton: "LU"
 nr: "37a"
 title: "Verordnung über die Zuordnung der Anstalten zu den Departementen"
 link: "https://srl.lu.ch/app/de/texts_of_law/37a"
-version_date: "2013-08-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "2012-12-04"
 in_force_since: "2003-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Zuordnung der Anstalten zu den Departementen
 
-vom 04.12.2012 (Stand 01.08.2013)
+vom 04.12.2012 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -40,6 +40,7 @@ beschliesst:
 - d. Gesundheits- und Sozialdepartement
   - 1. Luzerner Kantonsspital
   - 2. Luzerner Psychiatrie
+  - 2<sup>bis</sup> Sozialversicherungszentrum
   - 3. Ausgleichskasse Luzern
   - 4. IV-Stelle Luzern
   - 5. Familienausgleichskasse des Kantons Luzern
