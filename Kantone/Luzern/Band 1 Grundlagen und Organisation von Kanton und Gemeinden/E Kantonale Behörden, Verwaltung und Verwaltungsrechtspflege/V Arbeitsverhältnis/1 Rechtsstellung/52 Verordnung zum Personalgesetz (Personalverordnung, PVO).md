@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2018-10-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalverordnung, PVO)
 
-vom 24.09.2002 (Stand 01.10.2018)
+vom 24.09.2002 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -108,7 +108,7 @@ beschliesst:
 
 #### § 8a Angestellte an einem besonderen Arbeitsplatz <a id="art-8a"></a>
 
-<sup>1</sup> Für Angestellte an einem besonderen Arbeitsplatz gemäss § 62 des Personalgesetzes ist § 9 Absatz 2 des Personalgesetzes nicht anwendbar. Sie können befristet in einem beiderseits auflösbaren Arbeitsverhältnis von bis zu fünf Jahren angestellt werden. Die Befristung kann um maximal drei Jahre verlängert werden. Das Arbeitsverhältnis endet spätestens am Monatsende nach der Erfüllung des 63. Altersjahres. Die zuständige Behörde kann im Einzelfall Angestellte bis zur Erfüllung des 65. Altersjahres beschäftigen.
+<sup>1</sup> Für Angestellte an einem besonderen Arbeitsplatz gemäss § 62 des Personalgesetzes ist § 9 Absatz 2 des Personalgesetzes nicht anwendbar. Sie können befristet in einem beiderseits auflösbaren Arbeitsverhältnis von bis zu fünf Jahren angestellt werden. Die Befristung kann um maximal drei Jahre verlängert werden.
 
 #### § 8b Angestellte nach Erfüllung des 65. Altersjahres <a id="art-8b"></a>
 
@@ -134,28 +134,55 @@ beschliesst:
 
 <sup>1</sup> Die allgemeine wöchentliche Arbeitszeit der Angestellten im Vollamt beträgt im Jahresdurchschnitt 43,25 Stunden, die allgemeine tägliche Arbeitszeit 8,65 Stunden. Die Dienststelle Personal errechnet unter Berücksichtigung der allgemeinen wöchentlichen Arbeitszeit und der arbeitsfreien Tage die jährliche Soll-Arbeitszeit.
 
-<sup>2</sup> Die Angestellten können im Rahmen der Bestimmungen dieser Verordnung ihre Arbeitszeit flexibel gestalten. Sie haben dabei die Erfüllung des Leistungsauftrags und die Kundenbedürfnisse zu berücksichtigen. Vorbehalten bleiben die Bestimmungen gemäss § 12 sowie Weisungen der vorgesetzten Person zur Gewährleistung des Dienstbetriebs.
+<sup>2</sup> Die Angestellten können im Rahmen der Bestimmungen dieser Verordnung ihre Arbeitszeit flexibel gestalten. Sie haben dabei die Erfüllung des Leistungsauftrags und die Kundenbedürfnisse zu berücksichtigen. Vorbehalten bleiben die Bestimmungen gemäss § 11c sowie Weisungen der vorgesetzten Person zur Gewährleistung des Dienstbetriebs, insbesondere hinsichtlich der Erreichbarkeit und der Betriebszeiten.
 
 <sup>3</sup> Zur Arbeitszeit zählt eine Pause von 15 Minuten pro Halbtag.
 
 <sup>4</sup> Bei einer täglichen Arbeitszeit von mehr als 6 Stunden ist ein Unterbruch der Arbeit von mindestens 30 Minuten einzuhalten. Dieser gilt nicht als Arbeitszeit.
 
-### § 12 Besondere Regelung der Arbeitszeit <a id="art-12"></a>
+<sup>5</sup> Angestellte und zuständige Behörden können einvernehmlich vereinbaren, dass die Arbeit ganz oder teilweise ausserhalb des Arbeitsplatzes geleistet wird. Die Dienststelle Personal erlässt Weisungen dazu.
 
-<sup>1</sup> Die Vorsteherin oder der Vorsteher der Dienststelle kann unter Berücksichtigung der Mitspracherechte der Angestellten gemäss § 61 des Personalgesetzes abweichende schriftliche Weisungen erlassen, falls die Dienststelle
+### § 11a Arbeitszeitmodelle <a id="art-11a"></a>
+
+<sup>1</sup> Die Angestellten leisten ihre Arbeit nach einem der folgenden Arbeitszeitmodelle:
+
+- a. Arbeitszeitmodelle mit flexiblen Arbeitszeiten: Gleitzeit, Jahresarbeitszeit,
+- b. Arbeitszeitmodelle mit betrieblich vorgegebenen Arbeitszeiten: feste Arbeitszeiten, Schichtarbeit, Arbeit nach Dienstplänen,
+- c. Vertrauensarbeitszeit.
+
+<sup>2</sup> Die zuständige Behörde bestimmt die Arbeitszeitmodelle ihrer Angestellten. Sie erlässt nach den Vorgaben der Dienststelle Personal ein Arbeitszeitreglement.
+
+### § 11b Gleitzeit und Jahresarbeitszeit <a id="art-11b"></a>
+
+<sup>1</sup> Bei Gleitzeit sind die Arbeitszeitsalden gemäss § 14 Absätze 2 und 3 jeweils am Ende eines Monats einzuhalten.
+
+<sup>2</sup> Bei Jahresarbeitszeit sind die Arbeitszeitsalden gemäss § 14 Absätze 2 und 3 einmal im Jahr, in der Regel am 31. Dezember, einzuhalten.
+
+### § 11c Betrieblich vorgegebene Arbeitszeiten <a id="art-11c"></a>
+
+<sup>1</sup> Die zuständige Behörde kann die Arbeitszeiten ihrer Angestellten vorgeben, falls sie
 
 - a. aus betrieblichen Gründen an feste Arbeitszeiten gebunden ist und der Dienstbetrieb nicht anders sichergestellt werden kann,
 - b. aus betrieblichen Gründen an Schichtarbeit oder Dienstpläne gebunden ist,
-- c. aufgrund saisonaler Schwankungen im Arbeitsanfall die Arbeitszeit anpassen muss,
-- d. aufgrund ihres Leistungsauftrags darauf angewiesen ist.
+- c. aufgrund ihres Leistungsauftrags darauf angewiesen ist.
 
-<sup>2</sup> Die Befugnis zur besonderen Regelung der Arbeitszeit steht auch den Gerichten zu.
+### § 11d Vertrauensarbeitszeit <a id="art-11d"></a>
 
-<sup>3</sup> Von den §§ 11 Absätze 1 und 3, 14 Absatz 1, 15 Absätze 2–5 sowie 16–19 darf nicht abgewichen werden.
+<sup>1</sup> Für die Angestellten der Funktionsgruppe Ia gemäss § 2 der Besoldungsordnung für das Staatspersonal vom 12. September 2011[^art_11d-1] gilt Vertrauensarbeitszeit.
+
+<sup>2</sup> Angestellte ab Lohnklasse 14 gemäss § 1 der Besoldungsordnung für das Staatspersonal und zuständige Behörden können einvernehmlich Vertrauensarbeitszeit vereinbaren. Die Vereinbarung hat schriftlich zu erfolgen und kann jeweils auf das Ende eines Kalenderjahres widerrufen werden. Die Dienststelle Personal erlässt Weisungen zum Vorgehen beim Wechsel zur Vertrauensarbeitszeit.
+
+<sup>3</sup> Angestellte mit Vertrauensarbeitszeit sind von der Arbeitszeiterfassung gemäss § 19 befreit. Sie erfassen lediglich die Abwesenheiten gemäss den Vorgaben der Dienststelle Personal.
+
+<sup>4</sup> Für die Angestellten mit Vertrauensarbeitszeit finden die §§ 14 und 15 keine Anwendung. Sie haben Anspruch auf 10 Kompensationstage pro Kalenderjahr. Nicht bezogene Kompensationstage können weder vergütet noch auf das neue Kalenderjahr übertragen werden. § 36 Absatz 3 findet sinngemäss Anwendung.
+
+[^art_11d-1]: SRL Nr. [73](https://srl.lu.ch/data/73/de)
+
+### § 12 … <a id="art-12"></a>
 
 ### § 13 Allgemeine tägliche Arbeitszeit <a id="art-13"></a>
 
-<sup>1</sup> Die tägliche Arbeit ist von Montag bis Freitag zwischen 6.00 Uhr und 20.00 Uhr zu leisten. Aus betrieblichen Gründen können Blockzeiten definiert werden. Vorbehalten bleibt eine besondere Regelung der Arbeitszeit gemäss § 12.
+<sup>1</sup> Die tägliche Arbeit ist von Montag bis Freitag zwischen 6.00 Uhr und 20.00 Uhr zu leisten. Vorbehalten bleibt § 11c.
 
 <sup>2</sup> Die Angestellten, die ihre Arbeitszeit frei wählen, haben keinen Anspruch auf eine Vergütung gemäss § 18 der Besoldungsverordnung für das Staatspersonal.
 
@@ -163,9 +190,9 @@ beschliesst:
 
 <sup>1</sup> Ein positiver oder negativer Arbeitszeitsaldo errechnet sich aus der Differenz zwischen der tatsächlich geleisteten Arbeitszeit und der täglichen Soll-Arbeitszeit.
 
-<sup>2</sup> Der positive Arbeitszeitsaldo darf Ende Monat 75 Stunden nicht überschreiten. Ein höherer Saldo ist weder auf den nächsten Monat übertragbar noch wird er ausbezahlt. In begründeten Fällen kann die zuständige Behörde Ausnahmen bewilligen.
+<sup>2</sup> Der positive Arbeitszeitsaldo darf am Ende einer Periode 75 Stunden nicht überschreiten. Ein höherer Arbeitszeitsaldo kann weder auf die nächste Periode übertragen noch vergütet werden. In begründeten Fällen kann die zuständige Behörde Ausnahmen bewilligen.
 
-<sup>3</sup> Der negative Arbeitszeitsaldo darf Ende Monat 30 Stunden nicht überschreiten. In begründeten Fällen kann die zuständige Behörde Ausnahmen oder unbesoldeten Urlaub bewilligen.
+<sup>3</sup> Der negative Arbeitszeitsaldo darf am Ende einer Periode 30 Stunden nicht überschreiten. In begründeten Fällen kann die zuständige Behörde Ausnahmen oder unbesoldeten Urlaub bewilligen.
 
 ### § 15 Ausgleich des Arbeitszeitsaldos <a id="art-15"></a>
 
@@ -173,7 +200,7 @@ beschliesst:
 
 <sup>2</sup> Die Vergütung eines positiven Arbeitszeitsaldos muss von der zuständigen Behörde bewilligt werden; vorbehalten bleiben die Absätze 3–5. Ein negativer Arbeitszeitsaldo führt spätestens im Zeitpunkt der Beendigung des Arbeitsverhältnisses zu einer Besoldungsrückforderung.
 
-<sup>3</sup> Angestellte der Funktionsgruppen Ia und Ib gemäss § 2 der Besoldungsordnung für das Staatspersonal vom 12. September 2011[^art_15-1] und Angestellte gemäss Anhang 2a der Besoldungsverordnung für das Staatspersonal vom 24. September 2002 haben keinen Anspruch auf Vergütung des positiven Arbeitszeitsaldos.
+<sup>3</sup> Angestellte der Funktionsgruppe Ib gemäss § 2 der Besoldungsordnung für das Staatspersonal und Angestellte gemäss Anhang 2a der Besoldungsverordnung für das Staatspersonal haben keinen Anspruch auf Vergütung des positiven Arbeitszeitsaldos.
 
 <sup>4</sup> Angestellten der Funktionsgruppe II, die eine Fachleitungs- oder Leitungsfunktion gemäss Anhang 1 der Besoldungsverordnung für das Staatspersonal ausüben, darf die Vergütung eines positiven Arbeitszeitsaldos nur in den folgenden Fällen bewilligt werden:
 
@@ -183,25 +210,23 @@ beschliesst:
 
 <sup>5</sup> Die Vergütung eines positiven Arbeitszeitsaldos gemäss Absatz 4 muss vom zuständigen Departement, von der Staatskanzlei beziehungsweise vom obersten Gericht bewilligt werden, wenn eine einmalige Vergütung den Betrag von 5000 Franken oder die Vergütungen pro Kalenderjahr den Betrag von 10 000 Franken übersteigen.
 
-[^art_15-1]: SRL Nr. [73](https://srl.lu.ch/data/73/de)
-
 ### § 16 Abwesenheiten <a id="art-16"></a>
 
 <sup>1</sup> Private Abwesenheiten sind nicht an die Arbeitszeit anzurechnen. Vorbehalten bleiben unaufschiebbare private Verpflichtungen nach § 42 Absatz 1.
 
-<sup>2</sup> Bei besoldeten Abwesenheiten, insbesondere bei Arbeitsverhinderung infolge Krankheit oder Unfall bei Schichtarbeit und bei Arbeit nach Dienstplan (inklusive Kompensationstagen), werden pro Tag maximal 8,65 Stunden und pro Halbtag 4,33 Stunden angerechnet.
+<sup>2</sup> Bei besoldeten Abwesenheiten, insbesondere bei Arbeitsverhinderung infolge Krankheit oder Unfall bei Schichtarbeit und bei Arbeit nach Dienstplan (inkl. Kompensationstagen), wird pro Tag maximal die Soll-Arbeitszeit angerechnet.
 
 ### § 17 Überstunden <a id="art-17"></a>
 
-<sup>1</sup> Als Überstunden gilt die Arbeitszeit, die bei der Arbeit nach Dienstplan oder bei Schichtarbeit auf Anordnung der vorgesetzten Person über die persönliche Arbeitsverpflichtung hinaus geleistet wird. Die oder der Angestellte ist verpflichtet, in besonderen Fällen Überstunden in zumutbarem Ausmass zu leisten.
+<sup>1</sup> Als Überstunden gilt die Arbeitszeit, die bei der Arbeit nach Dienstplan oder bei Schichtarbeit auf Anordnung der vorgesetzten Person über die persönliche Arbeitsverpflichtung hinaus geleistet wird, sofern diese pro Einsatz mehr als 15 Minuten beträgt. Die oder der Angestellte ist verpflichtet, in besonderen Fällen Überstunden in zumutbarem Ausmass zu leisten.
 
 <sup>2</sup> Überstunden sind durch Freizeit im gleichen Ausmass zuzüglich eines Zuschlags von 15 Minuten pro Überstunde auszugleichen, sobald dies betrieblich möglich ist.
 
-<sup>3</sup> Ist ein Ausgleich durch Freizeit innerhalb eines Jahres aus betrieblichen Gründen nicht möglich, entscheidet die zuständige Behörde über den späteren Ausgleich durch Freizeit oder die Vergütung der Überstunden gemäss § 17 der Besoldungsverordnung für das Staatspersonal.
+<sup>3</sup> Ist ein Ausgleich durch Freizeit innerhalb eines Jahres aus betrieblichen Gründen nicht möglich, entscheidet die zuständige Behörde über den späteren Ausgleich durch Freizeit oder die Vergütung der Überstunden gemäss § 17 der Besoldungsverordnung für das Staatspersonal. Der Zeitzuschlag gemäss Absatz 2 kann bereits im Monat der Entstehung vergütet werden.
 
 <sup>4</sup> Der Anspruch auf Ausgleich oder Vergütung muss spätestens ein Jahr nach der Leistung der Überstunden geltend gemacht werden.
 
-<sup>5</sup> Die zuständige Behörde kann in begründeten Fällen zusätzlich zu den in Absatz 1 genannten Arbeitsverhältnissen einen positiven Arbeitssaldo als Überstunden bezeichnen.
+<sup>5</sup> …
 
 ### § 18 Arbeitsfreie Tage <a id="art-18"></a>
 
@@ -213,15 +238,15 @@ beschliesst:
 
 <sup>1<sup>bis</sup></sup> Für andere öffentliche Ruhetage am Arbeitsort, die auf einen Arbeitstag fallen und an denen die Angestellten nicht arbeiten, muss die Soll-Arbeitszeit im Verlauf des Jahres vor- oder nachgeholt oder durch Ferientage kompensiert werden.
 
-<sup>2</sup> Vorbehalten bleibt die besondere Regelung der Arbeitszeit gemäss § 12 Absatz 1.
+<sup>2</sup> Vorbehalten bleibt die besondere Regelung der Arbeitszeit gemäss § 11c.
 
 <sup>3</sup> Die Angestellten, welche die arbeitsfreien Tage ganz oder teilweise nicht beziehen können, haben Anspruch auf regelmässige freie Tage, insbesondere auf mindestens ein arbeitsfreies Wochenende pro Monat.
 
-### § 19 Arbeitszeitkontrolle <a id="art-19"></a>
+### § 19 Arbeitszeiterfassung <a id="art-19"></a>
 
-<sup>1</sup> Die Angestellten haben über die geleisteten Arbeitsstunden eine Arbeitszeitkontrolle zu führen.
+<sup>1</sup> Die Angestellten haben die pro Tag geleisteten Arbeitsstunden und die Abweichungen zur täglichen Soll-Arbeitszeit zu erfassen. Die Dienststelle Personal erlässt Weisungen dazu.
 
-<sup>2</sup> Die Organisation und die Überwachung der Arbeitszeitkontrolle werden von der Vorsteherin oder dem Vorsteher der Dienststelle oder vom Gericht festgelegt.
+<sup>2</sup> Die Organisation und die Kontrolle der Arbeitszeiterfassung werden von der zuständigen Behörde festgelegt.
 
 ## 4 Arbeitsverhinderung
 
@@ -380,9 +405,9 @@ beschliesst:
 
 ### § 38 Nicht bezogene Ferien <a id="art-38"></a>
 
-<sup>1</sup> Ferien, die im laufenden Kalenderjahr nicht bezogen werden, können nicht nachbezogen werden.
+<sup>1</sup> Von den Ferientagen, die im laufenden Kalenderjahr nicht bezogen werden, können maximal fünf Tage auf das nächste Kalenderjahr übertragen werden.
 
-<sup>2</sup> Die zuständige Behörde kann aus wichtigen Gründen die Übertragung des Ferienanspruchs von einem Kalenderjahr auf das nächstfolgende Kalenderjahr gestatten.
+<sup>2</sup> Die zuständige Behörde kann die Übertragung von mehr als fünf Ferientagen von einem Kalenderjahr auf das nächstfolgende Kalenderjahr aus wichtigen Gründen gestatten.
 
 <sup>3</sup> Bei Beendigung des Arbeitsverhältnisses wird der Ferienanspruch für das Austrittsjahr in Geld entschädigt, wenn die Ferien aus betrieblichen Gründen nicht bezogen werden können.
 
@@ -786,14 +811,17 @@ beschliesst:
 <sup>2</sup> Folgende Bestimmungen dieser Verordnung finden für die Lehrpersonen und die Fachpersonen der schulischen Dienste keine Anwendung:
 
 - a. § 11 Absätze 1–3 Grundsatz zur Arbeitszeit,
-- b. § 12 Besondere Regelung der Arbeitszeit,
+- a<sup>bis</sup>. § 11a Arbeitszeitmodelle,
+- a<sup>ter</sup>. § 11b Gleitzeit und Jahresarbeitszeit,
+- b. § 11c Betrieblich vorgegebene Arbeitszeiten,
+- b<sup>bis</sup>. § 11d Vertrauensarbeitszeit,
 - c. § 13 Allgemeine tägliche Arbeitszeit,
 - d. § 14 Arbeitszeitsaldo,
 - e. § 15 Ausgleich des Arbeitszeitsaldos,
 - f. § 16 Abwesenheiten,
 - g. § 17 Überstunden,
 - h. § 18 Absatz 2 Arbeitsfreie Tage,
-- i. § 19 Arbeitszeitkontrolle,
+- i. § 19 Arbeitszeiterfassung,
 - j. § 34 Ordentlicher Ferienanspruch,
 - k. § 35 Anteilsmässiger Ferienanspruch.
 
@@ -916,8 +944,8 @@ G 2002 342
 
 ## Anhänge
 
-- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 3)](https://srl.lu.ch/api/annex_document_dictionaries/1582)
-- [Anhang 2: Entlastungen an kantonalen Schulen (§ 80)](https://srl.lu.ch/api/annex_document_dictionaries/1583)
+- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 3)](https://srl.lu.ch/api/annex_document_dictionaries/1816)
+- [Anhang 2: Entlastungen an kantonalen Schulen (§ 80)](https://srl.lu.ch/api/annex_document_dictionaries/1817)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -995,5 +1023,32 @@ G 2002 342
 | 16.01.2018 | 01.02.2018 | § 66 Abs. 2, a. | geändert | G 2018-008 |
 | 16.01.2018 | 01.02.2018 | § 66 Abs. 2, b. | geändert | G 2018-008 |
 | 16.01.2018 | 01.02.2018 | § 66 Abs. 2, c. | geändert | G 2018-008 |
+| 18.09.2018 | 01.01.2019 | § 11 Abs. 2 | geändert | G 2018-054 |
+| 18.09.2018 | 01.01.2019 | § 11 Abs. 5 | eingefügt | G 2018-054 |
+| 18.09.2018 | 01.01.2019 | § 11a | eingefügt | G 2018-054 |
+| 18.09.2018 | 01.01.2019 | § 11b | eingefügt | G 2018-054 |
+| 18.09.2018 | 01.01.2019 | § 11c | eingefügt | G 2018-054 |
+| 18.09.2018 | 01.01.2019 | § 11d | eingefügt | G 2018-054 |
+| 18.09.2018 | 01.01.2019 | § 12 | aufgehoben | G 2018-054 |
+| 18.09.2018 | 01.01.2019 | § 13 Abs. 1 | geändert | G 2018-054 |
+| 18.09.2018 | 01.01.2019 | § 14 Abs. 2 | geändert | G 2018-054 |
+| 18.09.2018 | 01.01.2019 | § 14 Abs. 3 | geändert | G 2018-054 |
+| 18.09.2018 | 01.01.2019 | § 15 Abs. 3 | geändert | G 2018-054 |
+| 18.09.2018 | 01.01.2019 | § 16 Abs. 2 | geändert | G 2018-054 |
+| 18.09.2018 | 01.01.2019 | § 17 Abs. 1 | geändert | G 2018-054 |
+| 18.09.2018 | 01.01.2019 | § 17 Abs. 3 | geändert | G 2018-054 |
+| 18.09.2018 | 01.01.2019 | § 17 Abs. 5 | aufgehoben | G 2018-054 |
 | 18.09.2018 | 01.10.2018 | § 18 Abs. 1, b. | geändert | G 2018-054 |
 | 18.09.2018 | 01.10.2018 | § 18 Abs. 1, c. | aufgehoben | G 2018-054 |
+| 18.09.2018 | 01.01.2019 | § 18 Abs. 2 | geändert | G 2018-054 |
+| 18.09.2018 | 01.01.2019 | § 19 | Titel geändert | G 2018-054 |
+| 18.09.2018 | 01.01.2019 | § 19 Abs. 1 | geändert | G 2018-054 |
+| 18.09.2018 | 01.01.2019 | § 19 Abs. 2 | geändert | G 2018-054 |
+| 18.09.2018 | 01.01.2019 | § 38 Abs. 1 | geändert | G 2018-054 |
+| 18.09.2018 | 01.01.2019 | § 38 Abs. 2 | geändert | G 2018-054 |
+| 18.09.2018 | 01.01.2019 | § 75 Abs. 2, a<sup>bis</sup>. | eingefügt | G 2018-054 |
+| 18.09.2018 | 01.01.2019 | § 75 Abs. 2, a<sup>ter</sup>. | eingefügt | G 2018-054 |
+| 18.09.2018 | 01.01.2019 | § 75 Abs. 2, b. | geändert | G 2018-054 |
+| 18.09.2018 | 01.01.2019 | § 75 Abs. 2, b<sup>bis</sup>. | eingefügt | G 2018-054 |
+| 18.09.2018 | 01.01.2019 | § 75 Abs. 2, i. | geändert | G 2018-054 |
+| 20.11.2018 | 01.01.2019 | § 8a Abs. 1 | geändert | G 2018-073 |
