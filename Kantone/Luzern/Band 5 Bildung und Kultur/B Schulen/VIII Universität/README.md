@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 63](https://img.shields.io/badge/Erlasse-63-A3261F)
+![Erlasse: 64](https://img.shields.io/badge/Erlasse-64-A3261F)
 
 ## Erlasse
 
@@ -71,3 +71,4 @@
 | [545b](545b%20Promotionsordnung%20der%20Wirtschaftswissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Luzern.md) | Promotionsordnung der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern |  | 2016-10-01 | 2016-10-01 ([LU 2016-47](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2085/pdf_file)) |
 | [545c](545c%20Reglement%20%C3%BCber%20die%20Weiterbildungsangebote%20%C2%ABMAS%E2%80%A6%20%28Reglement%20%C2%ABMAS%20in%20Humanitarian%20Leadership%C2%BB%29.md) | Reglement über die Weiterbildungsangebote «MAS in Humanitarian Leadership» der Universität Luzern in Kooperation mit dem Internationalen Komitee vom Roten Kreuz, «CAS in Leading by Example», «CAS in Leading High Performing and Multidisciplinary Teams» und «CAS in Leading Complex Operations and Transformations» | Reglement «MAS in Humanitarian Leadership» | 2018-01-01 | 2018-01-01 ([LU 2017-121](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2234/pdf_file)) |
 | [545d](545d%20Reglement%20%C3%BCber%20die%20Weiterbildungsangebote%20%C2%ABMAS%20in%20Effective%20Leadership%C2%BB%20der%20Universit%C3%A4t%20Luzern%E2%80%A6.md) | Reglement über die Weiterbildungsangebote «MAS in Effective Leadership» der Universität Luzern in Kooperation mit der Höheren Kaderausbildung der Armee, «CAS in Decision Making and Leadership», «CAS in Information Management and Leadership», «CAS in Human Factors and Leadership», «CAS in Decisive Leadership» und «CAS in Human Potential and Leadership» |  | 2018-01-01 | 2018-01-01 ([LU 2017-122](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2235/pdf_file)) |
+| [546a](546a%20Reglement%20%C3%BCber%20das%20Weiterbildungsangebot%20CAS%20in%20%C2%ABSpezialisierter%20Palliative%20Care%C2%BB%20der%20Universit%C3%A4t%E2%80%A6.md) | Reglement über das Weiterbildungsangebot CAS in «Spezialisierter Palliative Care» der Universität Luzern und des Luzerner Kantonsspitals |  | 2019-01-01 | 2019-01-01 ([LU 2018-107](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2342/pdf_file)) |
