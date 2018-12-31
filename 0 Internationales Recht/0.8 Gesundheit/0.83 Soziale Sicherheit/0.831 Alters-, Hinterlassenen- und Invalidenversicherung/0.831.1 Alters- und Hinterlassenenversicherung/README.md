@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 108](https://img.shields.io/badge/Erlasse-108-A3261F)
+![Erlasse: 109](https://img.shields.io/badge/Erlasse-109-A3261F)
 
 ## Erlasse
 
@@ -102,6 +102,7 @@
 | [0.831.109.654.12](0.831.109.654.12%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20Portugal%20%C3%BCber%20Soziale%20Sicherheit%20%281976%29.md) | Verwaltungsvereinbarung vom 24. September 1976 zur Durchführung des Abkommens zwischen der Schweiz und Portugal über Soziale Sicherheit vom 11. September 1975 (mit Anlagen) |  | 1977-03-01 | 1979-07-12 ([AS 1980 215](https://fedlex.data.admin.ch/eli/oc/1980/215_215_215)) |
 | [0.831.109.672.1](0.831.109.672.1%20Briefwechsel%20%C3%BCber%20die%20Soziale%20Sicherheit%20mit%20der%20Republik%20San%20Marino%20%281981%29.md) | Briefwechsel vom 16. Dezember 1981 über die Soziale Sicherheit zwischen der Schweiz und der Republik San Marino |  | 1983-03-01 | 1983-03-01 ([AS 1983 219](https://fedlex.data.admin.ch/eli/oc/1983/219_219_219)) |
 | [0.831.109.682.1](0.831.109.682.1%20Abkommen%20mit%20der%20Republik%20Serbien%20%C3%BCber%20soziale%20Sicherheit%20%282010%29.md) | Abkommen vom 11. Oktober 2010 zwischen der Schweizerischen Eidgenossenschaft und der Republik Serbien über soziale Sicherheit |  | 2019-01-01 | 2019-01-01 ([AS 2019 105](https://fedlex.data.admin.ch/eli/oc/2019/18)) |
+| [0.831.109.682.11](0.831.109.682.11%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20der%20Republik%20Serbien%20%C3%BCber%20Soziale%E2%80%A6%20%282010%29.md) | Verwaltungsvereinbarung vom 11. Oktober 2010 zur Durchführung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Republik Serbien über Soziale Sicherheit |  | 2019-01-01 | 2019-01-01 ([AS 2019 215](https://fedlex.data.admin.ch/eli/oc/2019/33)) |
 | [0.831.109.690.1](0.831.109.690.1%20Abkommen%20mit%20der%20Slowakischen%20Republik%20%C3%BCber%20Soziale%20Sicherheit%20%281996%29.md) | Abkommen vom 7. Juni 1996 zwischen der Schweizerischen Eidgenossenschaft und der Slowakischen Republik über Soziale Sicherheit |  | 1997-12-01 | 1997-12-01 ([AS 1998 2181](https://fedlex.data.admin.ch/eli/oc/1998/2181_2181_2181)) |
 | [0.831.109.690.12](0.831.109.690.12%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20der%20Slowakischen%20Republik%E2%80%A6%20%281997%29.md) | Verwaltungsvereinbarung vom 11. Dezember 1997 zur Durchführung des Abkommens vom 7. Juni 1996 zwischen der Schweizerischen Eidgenossenschaft und der Slowakischen Republik über Soziale Sicherheit |  | 1997-12-01 | 1997-12-01 ([AS 1998 2195](https://fedlex.data.admin.ch/eli/oc/1998/2195_2195_2195)) |
 | [0.831.109.691.1](0.831.109.691.1%20Abkommen%20mit%20der%20Republik%20Slowenien%20%C3%BCber%20Soziale%20Sicherheit%20%281996%29.md) | Abkommen vom 10. April 1996 zwischen der Schweizerischen Eidgenossenschaft und der Republik Slowenien über Soziale Sicherheit |  | 1997-08-01 | 1997-08-01 ([AS 1998 2236](https://fedlex.data.admin.ch/eli/oc/1998/2236_2236_2236)) |
