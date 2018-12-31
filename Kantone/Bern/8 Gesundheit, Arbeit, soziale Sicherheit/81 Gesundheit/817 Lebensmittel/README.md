@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [817.191](817.191%20Fleischkontrollverordnung%20%28FlKV%29.md) | Fleischkontrollverordnung | FlKV | 2004-01-01 | 2014-01-01 |
+| [817.191](817.191%20Fleischkontrollverordnung%20%28FlKV%29.md) | Fleischkontrollverordnung | FlKV | 2004-01-01 | 2019-01-01 |
