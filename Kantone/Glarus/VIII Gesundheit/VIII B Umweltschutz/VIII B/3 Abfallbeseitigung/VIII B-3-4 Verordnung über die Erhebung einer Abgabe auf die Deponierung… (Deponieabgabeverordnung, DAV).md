@@ -4,16 +4,18 @@ nr: "VIII B/3/4"
 title: "Verordnung über die Erhebung einer Abgabe auf die Deponierung von Abfällen"
 short: "Deponieabgabeverordnung, DAV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-B.3.4"
-version_date: "2014-01-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "2003-04-01"
 in_force_since: "2004-01-01"
 source_format: "lexwork"
 ---
 
-# Verordnung über die Erhebung einer Abfallabgabe auf die Deponierung von Inertstoffen und unverschmutztem Aushub
+# Verordnung über die Erhebung einer Abgabe auf die Deponierung von Abfällen
 
-Vom 01.04.2003 (Stand 01.01.2014)
+(Deponieabgabeverordnung, DAV)
+
+Vom 01.04.2003 (Stand 01.01.2019)
 
 Der Regierungsrat,
 
@@ -25,15 +27,17 @@ beschliesst:
 
 ## Art. 1 Gegenstand <a id="art-1"></a>
 
-<sup>1</sup> Für die Deponierung von Inertstoffen wird eine Abfallabgabe eingefordert. Diese Abgabe ist zweckgebunden und dient der Bezahlung von Kosten, die beim Kanton zufolge der Sanierung von Deponien und andern durch Abfälle belastete Standorte sowie für entsprechende Abklärungen anfallen.
+<sup>1</sup> Für die Deponierung von Abfällen, welche auf Deponien des Types A und B gemäss Artikel 35 Absatz 1 der Abfallverordnung[^art_1-1] zugelassen sind, wird eine Abfallabgabe eingefordert. Diese Abgabe ist zweckgebunden und dient der Bezahlung von Kosten, die beim Kanton zufolge der Sanierung von Deponien und andern durch Abfälle belastete Standorte sowie für entsprechende Abklärungen anfallen.
+
+[^art_1-1]: SR [814.600](https://db.clex.ch/link/Bund/814.600/de)
 
 ## Art. 2 Abgabepflicht <a id="art-2"></a>
 
-<sup>1</sup> Die Abgabe ist vom Betreiber von Deponien und Rekultivierungen geschuldet, auf denen Inertstoffe und/oder unverschmutzter Aushub abgelagert werden.
+<sup>1</sup> Die Abgabe ist vom Betreiber von Deponien des Types A und B geschuldet.
 
 ## Art. 3 Abgabesatz <a id="art-3"></a>
 
-<sup>1</sup> Die Abgabe beträgt 2 Franken (plus Mehrwertsteuer) pro losen Kubikmeter deponierten Inertstoff und 1 Franken (plus Mehrwertsteuer) pro losen Kubikmeter deponierten Aushub.
+<sup>1</sup> Die Abgabe beträgt zwei Franken pro losen Kubikmeter bzw. 1.25 Franken pro Tonne Typ B-Material und einen Franken pro losen Kubikmeter Typ A-Material.
 
 <sup>2</sup> Der Abgabeschuldner ist verpflichtet, über die angelieferten Mengen Buch zu führen und auf Verlangen Einsicht zu gewähren.
 
