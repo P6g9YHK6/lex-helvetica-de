@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 107](https://img.shields.io/badge/Erlasse-107-A3261F)
+![Erlasse: 108](https://img.shields.io/badge/Erlasse-108-A3261F)
 
 ## Erlasse
 
@@ -87,6 +87,7 @@
 | [0.831.109.518.2](0.831.109.518.2%20Abkommen%20mit%20dem%20Grossherzogtum%20Luxemburg%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 3. Juni 1967 zwischen der Schweizerischen Eidgenossenschaft und dem Grossherzogtum Luxemburg über Soziale Sicherheit (mit Schlussprotokoll) |  | 1969-05-01 | 1977-12-01 ([AS 1969 410](https://fedlex.data.admin.ch/eli/oc/1969/410_418_416)) |
 | [0.831.109.518.21](0.831.109.518.21%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20dem%20Grossherzogtum%20Luxemburg%E2%80%A6%20%281970%29.md) | Verwaltungsvereinbarung vom 17. Februar 1970 zur Durchführung des Abkommens vom         3. Juni 1967 zwischen der Schweizerischen Eidgenossenschaft und dem Grossherzogtum Luxemburg über Soziale Sicherheit (mit Anlage) |  | 1969-05-01 | 1969-05-01 ([AS 1979 651](https://fedlex.data.admin.ch/eli/oc/1979/651_651_651)) |
 | [0.831.109.520.1](0.831.109.520.1%20Abkommen%20mit%20der%20Republik%20Mazedonien%20%C3%BCber%20Soziale%20Sicherheit%20%281999%29.md) | Abkommen vom 9. Dezember 1999 zwischen der Schweizerischen Eidgenossenschaft und der Republik Mazedonien über Soziale Sicherheit |  | 2002-01-01 | 2009-01-01 ([AS 2002 3685](https://fedlex.data.admin.ch/eli/oc/2002/567)) |
+| [0.831.109.573.1](0.831.109.573.1%20Abkommen%20mit%20Montenegro%20%C3%BCber%20soziale%20Sicherheit%20%282010%29.md) | Abkommen vom 7. Oktober 2010 zwischen der Schweizerischen Eidgenossenschaft und Montenegro über soziale Sicherheit |  | 2019-01-01 | 2019-01-01 ([AS 2019 105](https://fedlex.data.admin.ch/eli/oc/2019/18)) |
 | [0.831.109.573.1](0.831.109.573.1%20Notenaustausch%20mit%20Montenegro%20zur%20Best%C3%A4tigung%20der%20Weitergeltung%20des%20Abkommens%20mit%20der%20F%C3%B6deration%E2%80%A6%20%282007%29.md) | Notenaustausch vom 29. Juni/10. Juli 2007 zwischen der Schweiz und Montenegro zur Bestätigung der Weitergeltung des Abkommens vom 8. Juni 1962 zwischen der Schweizerischen Eidgenossenschaft und der Föderation Volksrepublik Jugoslawien über Sozialversicherung |  | 2007-07-10 | 2007-07-10 ([AS 2008 1751](https://fedlex.data.admin.ch/eli/oc/2008/256)) |
 | [0.831.109.573.12](0.831.109.573.12%20Notenaustausch%20mit%20Montenegro%20zur%20Best%C3%A4tigung%20der%20Weitergeltung%20der%20Verwaltungsvereinbarung%E2%80%A6%20%282007%29.md) | Notenaustausch vom 29. Juni/10. Juli 2007 zwischen der Schweiz und Montenegro zur Bestätigung der Weitergeltung der Verwaltungsvereinbarung vom 5. Juli 1963 betreffend die Durchführung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Föderativen Volksrepublik Jugoslawien über Sozialversicherung |  | 2007-07-10 | 2007-07-10 ([AS 2008 1753](https://fedlex.data.admin.ch/eli/oc/2008/257)) |
 | [0.831.109.598.1](0.831.109.598.1%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20Norwegen%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 21. Februar 1979 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Norwegen über Soziale Sicherheit (mit Schlussprotokoll) |  | 1980-11-01 | 1980-11-01 ([AS 1980 1840](https://fedlex.data.admin.ch/eli/oc/1980/1840_1840_1840)) |
