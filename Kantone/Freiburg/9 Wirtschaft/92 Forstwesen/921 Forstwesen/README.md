@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [921.1](921.1%20Gesetz%20%C3%BCber%20den%20Wald%20und%20den%20Schutz%20vor%20Naturereignissen%20%28WSG%29.md) | Gesetz über den Wald und den Schutz vor Naturereignissen | WSG | 1999-11-01 | 2018-01-01 ([FR 2016_050](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4555/pdf_file)) |
+| [921.1](921.1%20Gesetz%20%C3%BCber%20den%20Wald%20und%20den%20Schutz%20vor%20Naturereignissen%20%28WSG%29.md) | Gesetz über den Wald und den Schutz vor Naturereignissen | WSG | 1999-11-01 | 2019-01-01 ([FR 2018_074](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5239/pdf_file)) |
 | [921.11](921.11%20Reglement%20%C3%BCber%20den%20Wald%20und%20den%20Schutz%20vor%20Naturereignissen%20%28WSR%29.md) | Reglement über den Wald und den Schutz vor Naturereignissen | WSR | 2002-01-01 | 2016-03-01 ([FR 2015_092](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4319/pdf_file)) |
 | [921.111](921.111%20Verordnung%20ILFD%20%C3%BCber%20die%20Festlegung%20der%20Forstkreise.md) | Verordnung ILFD über die Festlegung der Forstkreise |  | 2016-03-01 | 2017-04-01 ([FR 2017_025](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4871/pdf_file)) |
 | [921.12](921.12%20Verordnung%20%C3%BCber%20die%20Bek%C3%A4mpfung%20des%20Borkenk%C3%A4fers.md) | Verordnung über die Bekämpfung des Borkenkäfers |  | 2005-03-01 | 2005-03-01 ([FR 2005_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1955/pdf_file)) |
