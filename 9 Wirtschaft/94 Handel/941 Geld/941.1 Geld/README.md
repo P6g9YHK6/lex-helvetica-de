@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [941.10](941.10%20Bundesgesetz%20%C3%BCber%20die%20W%C3%A4hrung%20und%20die%20Zahlungsmittel%20%28WZG%29.md) | Bundesgesetz vom 22. Dezember 1999 über die Währung und die Zahlungsmittel (WZG) | WZG | 2000-05-01 | 2016-01-01 ([AS 2015 4009](https://fedlex.data.admin.ch/eli/oc/2015/672)) |
-| [941.101](941.101%20M%C3%BCnzverordnung%20%28M%C3%BCnzV%29.md) | Münzverordnung vom 12. April 2000 (MünzV) | MünzV | 2000-05-01 | 2012-12-01 ([AS 2012 6089](https://fedlex.data.admin.ch/eli/oc/2012/721)) |
+| [941.101](941.101%20M%C3%BCnzverordnung%20%28M%C3%BCnzV%29.md) | Münzverordnung vom 12. April 2000 (MünzV) | MünzV | 2000-05-01 | 2019-01-01 ([AS 2018 3149](https://fedlex.data.admin.ch/eli/oc/2018/502)) |
 | [941.103.1](941.103.1%20Tarif%20f%C3%BCr%20ausser%20Kurs%20gesetzte%20M%C3%BCnzen.md) | Tarif vom 7. April 2006 für ausser Kurs gesetzte Münzen |  | 2007-01-01 | 2007-01-01 ([AS 2006 1797](https://fedlex.data.admin.ch/eli/oc/2006/282)) |
 | [941.103.2](941.103.2%20Verordnung%20%C3%BCber%20die%20Ausserkurssetzung%20von%20Umlaufm%C3%BCnzen.md) | Verordnung vom 26. November 2003 über die Ausserkurssetzung von Umlaufmünzen |  | 2004-01-01 | 2004-01-01 ([AS 2003 4401](https://fedlex.data.admin.ch/eli/oc/2003/659)) |
 | [941.103.3](941.103.3%20Verordnung%20%C3%BCber%20die%20Ausserkurssetzung%20der%20Einrappenst%C3%BCcke.md) | Verordnung vom 12. April 2006 über die Ausserkurssetzung der Einrappenstücke |  | 2007-01-01 | 2007-01-01 ([AS 2006 1799](https://fedlex.data.admin.ch/eli/oc/2006/283)) |
