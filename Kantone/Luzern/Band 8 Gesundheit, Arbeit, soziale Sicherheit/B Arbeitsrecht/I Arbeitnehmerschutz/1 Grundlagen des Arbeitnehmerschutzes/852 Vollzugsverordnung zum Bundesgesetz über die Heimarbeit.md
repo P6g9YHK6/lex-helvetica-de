@@ -3,7 +3,7 @@ canton: "LU"
 nr: "852"
 title: "Vollzugsverordnung zum Bundesgesetz über die Heimarbeit"
 link: "https://srl.lu.ch/app/de/texts_of_law/852"
-version_date: "2004-04-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "1983-03-11"
 in_force_since: "2004-04-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Vollzugsverordnung zum Bundesgesetz über die Heimarbeit
 
-vom 11.03.1983 (Stand 01.04.2004)
+vom 11.03.1983 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -26,7 +26,7 @@ beschliesst:
 
 ## § 1 Vollzugsbehörde <a id="art-1"></a>
 
-<sup>1</sup> Die Dienststelle Wirtschaft und Arbeit ist zuständig für alle Aufgaben, die das Bundesgesetz über die Heimarbeit vom 20. März 1981[^art_1-1] der kantonalen Vollzugsbehörde zuweist.
+<sup>1</sup> Das Geschäftsfeld Wirtschaft und Arbeit des Sozialversicherungszentrums ist zuständig für alle Aufgaben, die das Bundesgesetz über die Heimarbeit vom 20. März 1981[^art_1-1] der kantonalen Vollzugsbehörde zuweist.
 
 [^art_1-1]: SR [822.31](https://db.clex.ch/link/Bund/822.31/de)
 
@@ -42,7 +42,7 @@ beschliesst:
 
 ## § 3 Rechtsmittel <a id="art-3"></a>
 
-<sup>1</sup> Die Entscheide der Dienststelle Wirtschaft und Arbeit können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_3-1] angefochten werden.
+<sup>1</sup> Die Entscheide des Geschäftsfeldes Wirtschaft und Arbeit können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_3-1] angefochten werden.
 
 [^art_3-1]: SRL Nr. [40](https://srl.lu.ch/data/40/de)
 
@@ -66,3 +66,5 @@ G 1983 57
 | 23.03.2004 | 01.04.2004 | § 1 | geändert | G 2004 246 |
 | 23.03.2004 | 01.04.2004 | § 2 Abs. 1, e. | geändert | G 2004 246 |
 | 23.03.2004 | 01.04.2004 | § 3 | geändert | G 2004 246 |
+| 20.11.2018 | 01.01.2019 | § 1 Abs. 1 | geändert | G 2018-082 |
+| 20.11.2018 | 01.01.2019 | § 3 Abs. 1 | geändert | G 2018-082 |
