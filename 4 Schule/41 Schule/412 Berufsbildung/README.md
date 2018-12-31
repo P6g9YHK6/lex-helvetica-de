@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 228](https://img.shields.io/badge/Erlasse-228-A3261F)
+![Erlasse: 227](https://img.shields.io/badge/Erlasse-227-A3261F)
 
 ## Erlasse
 
@@ -74,7 +74,6 @@
 | [412.101.220.72](412.101.220.72%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Spenglerin-Spengler%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 12. Dezember 2007 über die berufliche Grundbildung Spenglerin/Spengler mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2008-02-01 | 2018-01-01 ([AS 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.220.73](412.101.220.73%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Sanit%C3%A4rinstallateurin-Sanit%C3%A4rinstallateur%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 12. Dezember 2007 über die berufliche Grundbildung Sanitärinstallateurin/Sanitärinstallateur mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2008-02-01 | 2018-01-01 ([AS 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.220.74](412.101.220.74%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Heizungsinstallateurin-Heizungsinstallateur%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 12. Dezember 2007 über die berufliche Grundbildung Heizungsinstallateurin/Heizungsinstallateur mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2008-02-01 | 2018-01-01 ([AS 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
-| [412.101.220.75](412.101.220.75%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20L%C3%BCftungsanlagenbauerin-L%C3%BCftungsanlagenbauer%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 12. Dezember 2007 über die berufliche Grundbildung Lüftungsanlagenbauerin/Lüftungsanlagenbauer mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2008-02-01 | 2018-01-01 ([AS 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.220.76](412.101.220.76%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Haustechnikpraktikerin-Haustechnikpraktiker%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 12. Dezember 2007 über die berufliche Grundbildung Haustechnikpraktikerin/Haustechnikpraktiker mit eidgenössischem Berufsattest (EBA) |  | 2008-02-01 | 2018-01-01 ([AS 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.220.77](412.101.220.77%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Pferdefachfrau-Pferdefachmann%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 4. November 2013 über die berufliche Grundbildung Pferdefachfrau/Pferdefachmann mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2014-01-01 | 2018-01-01 ([AS 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.220.78](412.101.220.78%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Pferdewartin-Pferdewart%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 4. November 2013 über die berufliche Grundbildung Pferdewartin/Pferdewart mit eidgenössischem Berufsattest (EBA) |  | 2014-01-01 | 2018-01-01 ([AS 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
