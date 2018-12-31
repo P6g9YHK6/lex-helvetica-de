@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [172.121](172.121%20Beschluss%20des%20Regierungsrates%20betreffend%20die%20amtliche%20Schreibweise%20der%20Gemeindenamen.md) | Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen |  | 2005-01-01 | 2018-01-01 |
+| [172.121](172.121%20Beschluss%20des%20Regierungsrates%20betreffend%20die%20amtliche%20Schreibweise%20der%20Gemeindenamen.md) | Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen |  | 2005-01-01 | 2019-01-01 |
