@@ -4,7 +4,7 @@ nr: "866a"
 title: "Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 short: "Prämienverbilligungsverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/866a"
-version_date: "2018-01-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "1995-12-12"
 in_force_since: "2002-06-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Prämienverbilligungsverordnung)
 
-vom 12.12.1995 (Stand 01.01.2018)
+vom 12.12.1995 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -35,9 +35,9 @@ beschliesst:
 
 ## 2 Anspruch auf Prämienverbilligung
 
-### § 2 Genereller Anspruch für das Jahr 2018 <a id="art-2"></a>
+### § 2 Genereller Anspruch für das Jahr 2019 <a id="art-2"></a>
 
-<sup>1</sup> Ein Anspruch auf Prämienverbilligung nach § 7 Absatz 1 des Gesetzes über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 besteht für das Jahr 2018, soweit die anrechenbaren Prämien das massgebende Einkommen um einen bestimmten Prozentsatz übersteigen. Dieser Prozentsatz beträgt für das Jahr 2018 mindestens 10 Prozent. Für jeden Franken des massgebenden Einkommens steigt er um 0,00020 Prozentpunkte an.
+<sup>1</sup> Ein Anspruch auf Prämienverbilligung nach § 7 Absatz 1 des Gesetzes über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 besteht für das Jahr 2019, soweit die anrechenbaren Prämien das massgebende Einkommen um einen bestimmten Prozentsatz übersteigen. Dieser Prozentsatz beträgt für das Jahr 2019 mindestens 10 Prozent. Für jeden Franken des massgebenden Einkommens steigt er um 0,00020 Prozentpunkte an.
 
 - a. …
 - b. …
@@ -46,19 +46,21 @@ beschliesst:
 
 <sup>3</sup> …
 
-### § 2a Anspruch auf Prämienverbilligung für Kinder und junge Erwachsene für das Jahr 2018 <a id="art-2a"></a>
+### § 2a Anspruch auf Prämienverbilligung für Kinder und junge Erwachsene für das Jahr 2019 <a id="art-2a"></a>
 
-<sup>1</sup> Eltern oder Elternteile, unter deren Obhut Kinder bis zum vollendeten 18. Lebensjahr leben, haben für das Jahr 2018 Anspruch auf die Verbilligung der anrechenbaren Prämien der Kinder um die Hälfte, sofern die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllt sind und ihr massgebendes Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes 60 000 Franken nicht übersteigt.[^art_2a-1]
+<sup>1</sup> Eltern oder Elternteile, unter deren Obhut Kinder bis zum vollendeten 18. Lebensjahr leben, haben für das Jahr 2019 Anspruch auf die Verbilligung der anrechenbaren Prämien der Kinder um die Hälfte, sofern die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllt sind und ihr massgebendes Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes 78 154 Franken nicht übersteigt.
 
-<sup>2</sup> Die Prämien von jungen Erwachsenen bis zum vollendeten 25. Altersjahr werden für das Jahr 2018 um die Hälfte verbilligt, sofern diese die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllen und eine mindestens sechs Monate dauernde Ausbildung absolvieren, welche einen Anspruch auf eine Ausbildungszulage gemäss dem Bundesgesetz über die Familienzulagen vom 24. März 2006[^art_2a-2] begründet. Bei jungen Erwachsenen in Ausbildung, die bei ihren unterhaltspflichtigen Eltern wohnen, besteht der Anspruch auf eine hälftige Verbilligung der Prämien zudem nur, wenn das gemeinsame massgebende Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes 60 000 Franken nicht übersteigt.[^art_2a-3]
+<sup>2</sup> Die Prämien von jungen Erwachsenen bis zum vollendeten 25. Altersjahr werden für das Jahr 2019 um die Hälfte verbilligt, sofern diese die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllen und eine mindestens sechs Monate dauernde Ausbildung absolvieren, welche einen Anspruch auf eine Ausbildungszulage gemäss dem Bundesgesetz über die Familienzulagen vom 24. März 2006[^art_2a-1] begründet. Bei jungen Erwachsenen in Ausbildung, die bei ihren unterhaltspflichtigen Eltern wohnen, besteht der Anspruch auf eine hälftige Verbilligung der Prämien zudem nur, wenn das gemeinsame massgebende Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes 78 154 Franken nicht übersteigt.
+
+<sup>2<sup>bis</sup></sup> Personen, die für das Jahr 2019 kein Gesuch um Verbilligung der Prämien für Kinder und junge Erwachsene in Ausbildung gestellt haben, können dies bis Ende Oktober 2019 nachholen.
+
+<sup>2<sup>ter</sup></sup> Das Sozialversicherungszentrum des Kantons Luzern prüft die abgewiesenen Gesuche und die neu eingereichten Gesuche um Verbilligung von Prämien für Kinder und junge Erwachsene in Ausbildung für das Jahr 2019 gestützt auf die Einkommensgrenze gemäss den Absätzen 1 und 2. Allfällige geschuldete Beträge sind den Krankenversicherern auszuzahlen.
 
 <sup>3</sup> …
 
 <sup>4</sup> …
 
-[^art_2a-1]: Das Bundesgericht hat § 2a Absätze 1, 2 und 4 mit Urteil 8C_228/2018 vom 22. Januar 2019 in der für das Jahr 2017 gültig gewesenen Fassung als bundesrechtswidrig aufgehoben. In der Folge hat der Regierungsrat auch die während des Jahres 2018 in Kraft gewesene Fassung der Bestimmung mit Beschluss vom 5. Februar 2019 rückwirkend auf den 1. Januar 2018 geändert (s. Luzerner Kantonsblatt Nr. 6 vom 9. Februar 2019, S. 377, und Gesetzessammlung des Kantons Luzern [2019-006](https://www.luzernerkantonsblatt.ch/Kantonsblatt/Archiv/pdf_2019/gs-19-02.pdf#pagemode=bookmarks&page=7)).
-[^art_2a-2]: SR [836.2](https://db.clex.ch/link/Bund/836.2/de)
-[^art_2a-3]: Das Bundesgericht hat § 2a Absätze 1, 2 und 4 mit Urteil 8C_228/2018 vom 22. Januar 2019 in der für das Jahr 2017 gültig gewesenen Fassung als bundesrechtswidrig aufgehoben. In der Folge hat der Regierungsrat auch die während des Jahres 2018 in Kraft gewesene Fassung der Bestimmung mit Beschluss vom 5. Februar 2019 rückwirkend auf den 1. Januar 2018 geändert (s. Luzerner Kantonsblatt Nr. 6 vom 9. Februar 2019, S. 377, und Gesetzessammlung des Kantons Luzern [2019-006](https://www.luzernerkantonsblatt.ch/Kantonsblatt/Archiv/pdf_2019/gs-19-02.pdf#pagemode=bookmarks&page=7)).
+[^art_2a-1]: SR [836.2](https://db.clex.ch/link/Bund/836.2/de)
 
 ### § 2b Leistungen bei mehreren Ansprüchen <a id="art-2b"></a>
 
@@ -68,20 +70,20 @@ beschliesst:
 
 ### § 3 Anrechenbare Prämien <a id="art-3"></a>
 
-<sup>1</sup> Zur Berechnung des Anspruchs auf Prämienverbilligung für das Jahr 2018 gelten in den einzelnen Prämienregionen die folgenden Richtprämien pro Jahr in Franken:
+<sup>1</sup> Zur Berechnung des Anspruchs auf Prämienverbilligung für das Jahr 2019 gelten in den einzelnen Prämienregionen die folgenden Richtprämien pro Jahr in Franken:
 
 - a. Prämienregion 1:
-  - 1. Erwachsene · 4428.–
-  - 2. junge Erwachsene · 4128.–
-  - 3. Kinder · 1044.–
+  - 1. Erwachsene · 4488.–
+  - 2. junge Erwachsene · 3528.–
+  - 3. Kinder · 1056.–
 - b. Prämienregion 2:
-  - 1. Erwachsene · 4068.–
-  - 2. junge Erwachsene · 3804.–
-  - 3. Kinder · 960.–
+  - 1. Erwachsene · 4128.–
+  - 2. junge Erwachsene · 3180.–
+  - 3. Kinder · 972.–
 - c. Prämienregion 3:
-  - 1. Erwachsene · 3900.–
-  - 2. junge Erwachsene · 3648.–
-  - 3. Kinder · 912.–
+  - 1. Erwachsene · 3960.–
+  - 2. junge Erwachsene · 3036.–
+  - 3. Kinder · 936.–
 
 <sup>2</sup> Für Personen, die Ergänzungsleistungen zur AHV/IV beziehen, gelten die vom Bund für die Berechnung der Ergänzungsleistungen festgelegten Durchschnittsprämien für die obligatorische Krankenpflegeversicherung.
 
@@ -97,23 +99,23 @@ beschliesst:
 
 ### § 4 Letzte rechtskräftige Steuerveranlagung <a id="art-4"></a>
 
-<sup>1</sup> Die Ausgleichskasse berücksichtigt in Fällen gemäss § 7 Absatz 4 Sätze 2 und 3 des Prämienverbilligungsgesetzes auch rechtskräftige Steuerveranlagungen für vorangehende Veranlagungsperioden mit Auswirkungen auf das Jahr, für das Prämienverbilligung beansprucht wird (Anspruchsjahr).
+<sup>1</sup> Das Sozialversicherungszentrum berücksichtigt in Fällen gemäss § 7 Absatz 4 Sätze 2 und 3 des Prämienverbilligungsgesetzes auch rechtskräftige Steuerveranlagungen für vorangehende Veranlagungsperioden mit Auswirkungen auf das Jahr, für das Prämienverbilligung beansprucht wird (Anspruchsjahr).
 
 <sup>2</sup> Bei mehreren Veranlagungsverfügungen mit gleichem Datum ist diejenige massgebend, die den jüngeren Veranlagungszeitraum vor dem Anspruchsjahr betrifft.
 
-<sup>3</sup> Nötigenfalls sistiert die Ausgleichskasse das Verfahren.
+<sup>3</sup> Nötigenfalls wird das Verfahren sistiert.
 
 ### § 5 Abstellen auf die wirtschaftliche Leistungsfähigkeit <a id="art-5"></a>
 
 <sup>1</sup> Wird mit dem Abstellen auf die Steuerwerte der letzten rechtskräftigen Steuerveranlagung der Zweck der Prämienverbilligung nicht erreicht, sind beim Entscheid die tatsächlichen Einkommens- und Vermögensverhältnisse zu berücksichtigen. Vorbehalten bleibt § 6 dieser Verordnung.
 
-<sup>2</sup> Die zuständige Steuerbehörde meldet der Ausgleichskasse Sachverhalte im Sinn von Absatz 1 und macht die notwendigen Berechnungen.
+<sup>2</sup> Die zuständige Steuerbehörde meldet dem Sozialversicherungszentrum Sachverhalte im Sinn von Absatz 1 und macht die notwendigen Berechnungen.
 
 ### § 6 Bezüger von Sozialhilfe <a id="art-6"></a>
 
 <sup>1</sup> Obligatorisch Versicherte haben insoweit Anspruch auf die volle Vergütung der Richtprämien nach § 3 Absatz 1 dieser Verordnung, als sie wirtschaftliche Sozialhilfe gemäss den §§ 27 Absatz 1, 28 Absatz 1, 53 Absatz 1 und 54 Absatz 1 des Sozialhilfegesetzes vom 16. März 2015[^art_6-1] beziehen.
 
-<sup>2</sup> Die zuständige Sozialbehörde meldet der Ausgleichskasse Beginn und Ende der wirtschaftlichen Sozialhilfe.
+<sup>2</sup> Die zuständige Sozialbehörde meldet dem Sozialversicherungszentrum Beginn und Ende der wirtschaftlichen Sozialhilfe.
 
 <sup>3</sup> Die Absätze 1 und 2 gelten nicht für unterstützungsbedürftige Asylbewerber (Art. 10a Abs. 1 der Asylverordnung 2 über Finanzierungsfragen vom 22. Mai 1991[^art_6-2]) und vorläufig aufgenommene Ausländer ohne Flüchtlingseigenschaft mit Ausländerausweis F.
 
@@ -143,13 +145,13 @@ beschliesst:
 
 ### § 6d Meldungen der Krankenversicherer <a id="art-6d"></a>
 
-<sup>1</sup> Der Krankenversicherer teilt der Ausgleichskasse innert 14 Tagen mit, ob er die Meldung der Ausgleichskasse gemäss § 17 Absatz 2 des Prämienverbilligungsgesetzes einer bei ihm versicherten Person zuordnen kann.
+<sup>1</sup> Der Krankenversicherer teilt dem Sozialversicherungszentrum innert 14 Tagen mit, ob er die Meldung des Sozialversicherungszentrums gemäss § 17 Absatz 2 des Prämienverbilligungsgesetzes einer bei ihm versicherten Person zuordnen kann.
 
-<sup>2</sup> Er meldet der Ausgleichskasse innert 14 Tagen wesentliche Änderungen im Verhältnis zwischen ihm und der versicherten Person im Sinn von § 17 Absatz 3 des Prämienverbilligungsgesetzes.
+<sup>2</sup> Er meldet dem Sozialversicherungszentrum innert 14 Tagen wesentliche Änderungen im Verhältnis zwischen ihm und der versicherten Person im Sinn von § 17 Absatz 3 des Prämienverbilligungsgesetzes.
 
 ### § 6e Vorlage der Jahresrechnung <a id="art-6e"></a>
 
-<sup>1</sup> Die Krankenversicherer haben der Ausgleichskasse die Jahresrechnung im Sinn von § 20 Absatz 4 des Prämienverbilligungsgesetzes bis zum 31. März des Folgejahres vorzulegen.
+<sup>1</sup> Die Krankenversicherer haben dem Sozialversicherungszentrum die Jahresrechnung im Sinn von § 20 Absatz 4 des Prämienverbilligungsgesetzes bis zum 31. März des Folgejahres vorzulegen.
 
 ## 5 Geringfügige Beträge
 
@@ -159,11 +161,10 @@ beschliesst:
 
 ### § 7a Meldung an die Dienststelle Steuern des Kantons[^art_7-1] <a id="art-7a"></a>
 
-<sup>1</sup> Zur richtigen Durchführung von Artikel 33 Absatz 1g des Bundesgesetzes über die direkte Bundessteuer vom 14. Dezember 1990[^art_7a-1] meldet die Ausgleichskasse der Dienststelle Steuern des Kantons[^art_7a-2] diejenigen Prämienverbilligungen, die sie ab 1997 ausgerichtet hat.
+<sup>1</sup> Zur richtigen Durchführung von Artikel 33 Absatz 1g des Bundesgesetzes über die direkte Bundessteuer vom 14. Dezember 1990[^art_7a-1] meldet das Sozialversicherungszentrum der Dienststelle Steuern des Kantons diejenigen Prämienverbilligungen, die sie ab 1997 ausgerichtet hat.
 
 [^art_7-1]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt.
 [^art_7a-1]: SR [642.11](https://db.clex.ch/link/Bund/642.11/de)
-[^art_7a-2]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt.
 
 ## 6 Schlussbestimmungen
 
@@ -277,3 +278,30 @@ K 1995 3554 | G 1995 502
 | 19.12.2017 | 01.01.2018 | § 2a Abs. 1 | geändert | G 2017-118 |
 | 19.12.2017 | 01.01.2018 | § 2a Abs. 2 | geändert | G 2017-118 |
 | 19.12.2017 | 01.01.2018 | § 2a Abs. 4 | aufgehoben | G 2017-118 |
+| 20.11.2018 | 01.01.2019 | § 2 | Titel geändert | G 2018-074 |
+| 20.11.2018 | 01.01.2019 | § 2 Abs. 1 | geändert | G 2018-074 |
+| 20.11.2018 | 01.01.2019 | § 2a | Titel geändert | G 2018-074 |
+| 20.11.2018 | 01.01.2019 | § 2a Abs. 1 | geändert | G 2018-074 |
+| 20.11.2018 | 01.01.2019 | § 2a Abs. 2 | geändert | G 2018-074 |
+| 20.11.2018 | 01.01.2019 | § 3 Abs. 1 | geändert | G 2018-074 |
+| 20.11.2018 | 01.01.2019 | § 3 Abs. 1, a., 1. | geändert | G 2018-074 |
+| 20.11.2018 | 01.01.2019 | § 3 Abs. 1, a., 2. | geändert | G 2018-074 |
+| 20.11.2018 | 01.01.2019 | § 3 Abs. 1, a., 3. | geändert | G 2018-074 |
+| 20.11.2018 | 01.01.2019 | § 3 Abs. 1, b., 1. | geändert | G 2018-074 |
+| 20.11.2018 | 01.01.2019 | § 3 Abs. 1, b., 2. | geändert | G 2018-074 |
+| 20.11.2018 | 01.01.2019 | § 3 Abs. 1, b., 3. | geändert | G 2018-074 |
+| 20.11.2018 | 01.01.2019 | § 3 Abs. 1, c., 1. | geändert | G 2018-074 |
+| 20.11.2018 | 01.01.2019 | § 3 Abs. 1, c., 2. | geändert | G 2018-074 |
+| 20.11.2018 | 01.01.2019 | § 3 Abs. 1, c., 3. | geändert | G 2018-074 |
+| 20.11.2018 | 01.01.2019 | § 4 Abs. 1 | geändert | G 2018-089 |
+| 20.11.2018 | 01.01.2019 | § 4 Abs. 3 | geändert | G 2018-089 |
+| 20.11.2018 | 01.01.2019 | § 5 Abs. 2 | geändert | G 2018-089 |
+| 20.11.2018 | 01.01.2019 | § 6 Abs. 2 | geändert | G 2018-089 |
+| 20.11.2018 | 01.01.2019 | § 6d Abs. 1 | geändert | G 2018-089 |
+| 20.11.2018 | 01.01.2019 | § 6d Abs. 2 | geändert | G 2018-089 |
+| 20.11.2018 | 01.01.2019 | § 6e Abs. 1 | geändert | G 2018-089 |
+| 20.11.2018 | 01.01.2019 | § 7a Abs. 1 | geändert | G 2018-089 |
+| 05.02.2019 | 01.01.2019 | § 2a Abs. 1 | geändert | G 2019-007 |
+| 05.02.2019 | 01.01.2019 | § 2a Abs. 2 | geändert | G 2019-007 |
+| 05.02.2019 | 01.01.2019 | § 2a Abs. 2<sup>bis</sup> | eingefügt | G 2019-007 |
+| 05.02.2019 | 01.01.2019 | § 2a Abs. 2<sup>ter</sup> | eingefügt | G 2019-007 |
