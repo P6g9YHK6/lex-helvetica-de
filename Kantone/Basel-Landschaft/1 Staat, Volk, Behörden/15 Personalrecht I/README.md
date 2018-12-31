@@ -17,7 +17,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [150](150%20Gesetz%20%C3%BCber%20die%20Arbeitsverh%C3%A4ltnisse%20der%20Mitarbeiterinnen%20und%20Mitarbeiter%20des%20Kantons%20%28Personalgesetz%29.md) | Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons | Personalgesetz | 2005-07-01 | 2018-01-01 ([BL 2017.075](https://bl.clex.ch/api/de/change_documents/file_dictionaries/412/pdf_file)) |
-| [150.1](150.1%20Dekret%20zum%20Personalgesetz%20%28Personaldekret%29.md) | Dekret zum Personalgesetz | Personaldekret | 2005-08-01 | 2017-08-01 ([BL 2016.042](https://bl.clex.ch/api/de/change_documents/file_dictionaries/285/pdf_file)) |
+| [150.1](150.1%20Dekret%20zum%20Personalgesetz%20%28Personaldekret%29.md) | Dekret zum Personalgesetz | Personaldekret | 2005-08-01 | 2019-01-01 ([BL 2018.090](https://bl.clex.ch/api/de/change_documents/file_dictionaries/526/pdf_file)) |
 | [150.11](150.11%20Verordnung%20zum%20Personalgesetz%20%28Personalverordnung%29.md) | Verordnung zum Personalgesetz | Personalverordnung | 2005-07-01 | 2018-07-01 ([BL 2018.010](https://bl.clex.ch/api/de/change_documents/file_dictionaries/448/pdf_file)) |
 | [150.21](150.21%20Verordnung%20%C3%BCber%20den%20Umgang%20mit%20Personaldaten.md) | Verordnung über den Umgang mit Personaldaten |  | 2013-05-01 | 2015-11-16 ([BL 2015.065](https://bl.clex.ch/api/de/change_documents/file_dictionaries/208/pdf_file)) |
 | [151.11](151.11%20Verordnung%20%C3%BCber%20den%20Sozialplan.md) | Verordnung über den Sozialplan |  | 2012-07-01 | 2015-01-01 ([BL 2015.010](https://bl.clex.ch/api/de/change_documents/file_dictionaries/150/pdf_file)) |
