@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [721.1](721.1%20Immobilienverordnung%20%28ImV%29.md) | Immobilienverordnung | ImV | 1955-01-01 | 2007-02-01 |
+| [721.1](721.1%20Immobilienverordnung%20%28ImV%29.md) | Immobilienverordnung | ImV | 1955-01-01 | 2019-01-01 |
