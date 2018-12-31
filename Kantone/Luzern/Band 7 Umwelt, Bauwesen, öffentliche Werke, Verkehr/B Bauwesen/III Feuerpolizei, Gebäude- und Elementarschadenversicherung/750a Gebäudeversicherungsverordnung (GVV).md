@@ -4,7 +4,7 @@ nr: "750a"
 title: "Gebäudeversicherungsverordnung"
 short: "GVV"
 link: "https://srl.lu.ch/app/de/texts_of_law/750a"
-version_date: "2017-03-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "1976-09-10"
 in_force_since: "1998-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GVV)
 
-vom 10.09.1976 (Stand 01.03.2017)
+vom 10.09.1976 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -35,7 +35,7 @@ beschliesst:
 
 <sup>2</sup> Die Grundbuchämter haben der Gebäudeversicherung die erforderlichen Grundbuchauszüge zu liefern.
 
-<sup>3</sup> Die Polizei oder die Feuerwehr haben Schäden unverzüglich der Gebäudeversicherung telefonisch zu melden.
+<sup>3</sup> Die Polizei oder die Feuerwehr haben der Gebäudeversicherung Schäden unverzüglich zu melden.
 
 <sup>4</sup> Die amtliche Untersuchung über die Schadenursache erfolgt nach den strafprozessualen Vorschriften.
 
@@ -75,6 +75,10 @@ beschliesst:
 <sup>4</sup> Die Vollendung des Gebäudes hat der Eigentümer der Gebäudeversicherung zu melden (vgl. § 12). Als vollendet gilt ein Gebäude, wenn es bezogen ist oder beziehbar wäre.
 
 <sup>5</sup> Ein vollständiger oder teilweiser Abbruch eines Gebäudes ist der Gebäudeversicherung vom Eigentümer zu melden. Die Gebäudeversicherung kann von der Gemeinde eine Bestätigung der Abbruchmeldung verlangen.
+
+### § 5a Vertretung des Eigentümers <a id="art-5a"></a>
+
+<sup>1</sup> Sind mehrere Personen Eigentümer eines Gebäudes oder hat der Eigentümer Wohnsitz oder Sitz im Ausland oder hält er sich für länger als ein Jahr nicht an seinem Domizil in der Schweiz auf, ist für den Geschäftsverkehr mit der Gebäudeversicherung ein Vertreter mit Wohnsitz oder Sitz in der Schweiz zu bevollmächtigen.
 
 ### § 6 Ausschluss, Verfahren <a id="art-6"></a>
 
@@ -119,7 +123,7 @@ beschliesst:
 
 <sup>1</sup> Der Eigentümer hat der Gebäudeversicherung nicht nur die Vollendung des Gebäudes zu melden (vgl. § 5 Abs. 4), sondern auch von allen sonstigen wertvermehrenden Um- und Ausbauten Kenntnis zu geben. Der Eigentümer ist von der Gebäudeversicherung in geeigneter Form auf diese Meldepflicht hinzuweisen.
 
-<sup>2</sup> Vom Zeitpunkt an, da die Meldung der Gebäudeversicherung der Gemeinde oder der Post übergeben worden ist, gelten die gemeldeten Mehrwerte als versichert.
+<sup>2</sup> Ab dem Zeitpunkt der Übergabe der schriftlichen Meldung des Eigentümers an die Post, die Gebäudeversicherung oder die Gemeinde oder ab dem Zeitpunkt der Sendung der elektronischen Meldung an die Gebäudeversicherung gelten die gemeldeten Mehrwerte als versichert.
 
 ### § 13 Schatzungsgrundsatz <a id="art-13"></a>
 
@@ -153,11 +157,18 @@ beschliesst:
 
 ### § 18 Erhöhte Schadengefahr – Prämienzuschläge <a id="art-18"></a>
 
-<sup>1</sup> Gebäude mit erhöhter Schadengefahr werden mit Prämienzuschlägen belastet.
+<sup>1</sup> Gebäude, welche die Anforderungen der Schweizerischen Brandschutzvorschriften der Vereinigung Kantonaler Feuerversicherungen (VKF)[^art_18-1] nicht erfüllen, stellen Gebäude mit erhöhter Schadengefahr dar und werden mit Prämienzuschlägen belastet.
 
-<sup>2</sup> Die Prämienzuschläge sind zu ermässigen, wenn gemessen am Risiko wirksame Feuerschutzmassnahmen getroffen worden sind.
+<sup>2</sup> Bei bestehenden Gebäuden kann auf Prämienzuschläge verzichtet werden,
 
-<sup>3</sup> Die Prämienzuschläge sind nach den Richtlinien der Vereinigung kantonaler Feuerversicherungen über die Risikoberechnung festzusetzen.
+- a. solange keine baulichen Veränderungen vorgenommen werden oder
+- b. wenn die Behebung der feuerpolizeilichen Mängel unverhältnismässig wäre.
+
+<sup>3</sup> Der Prämienzuschlag beträgt maximal 2 ‰ des Versicherungswertes.
+
+<sup>4</sup> Die Gebäudeversicherung erlässt ein Reglement über die Festlegung der Prämienzuschläge.
+
+[^art_18-1]: [https://www.bsvonline.ch](https://www.bsvonline.ch)
 
 ### § 19 Massgebender Versicherungswert <a id="art-19"></a>
 
@@ -177,9 +188,15 @@ beschliesst:
 
 <sup>4</sup> Säumige haben nach Ablauf einer 14tägigen Nachfrist einen angemessenen Verzugszins zu bezahlen. Die Verwaltungskommission bestimmt die Höhe des Zinssatzes.
 
-### § 22 Höhe des Reservefonds <a id="art-22"></a>
+### § 22 Reservefonds, risikotragendes Kapital <a id="art-22"></a>
 
-<sup>1</sup> Der Reservefonds ist so lange zu äufnen, bis er 3 ‰ des Versicherungskapitals erreicht.
+<sup>1</sup> Der Reservefonds bildet zusammen mit den Rückstellungen das risikotragende Kapital der Gebäudeversicherung.
+
+<sup>2</sup> Die Verwaltungskommission berechnet das Risikomass, die Mindesthöhe und die angestrebte Höhe des risikotragenden Kapitals nach der in Anhang 1 festgelegten Methode und publiziert diese Werte im Geschäftsbericht.
+
+<sup>3</sup> Unterschreitet das risikotragende Kapital die festgelegte Mindesthöhe, sind Massnahmen zur Erhöhung des Kapitals zu ergreifen. Wird die angestrebte Höhe überschritten, sind Prämienrabatte oder Prämiensenkungen zu prüfen.
+
+<sup>4</sup> Die Berechnungsmethode und die Werte des risikotragenden Kapitals sind regelmässig durch eine externe Stelle überprüfen zu lassen.
 
 ## 5 Versicherte Gefahren
 
@@ -278,6 +295,10 @@ beschliesst:
 
 G 1976 179
 
+## Anhänge
+
+- [Anhang 1: Risikotragendes Kapital](https://srl.lu.ch/api/annex_document_dictionaries/1539)
+
 ## Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
@@ -309,3 +330,18 @@ G 1976 179
 | 17.02.2017 | 01.03.2017 | § 32 Abs. 2 | geändert | G 2017-042 |
 | 17.02.2017 | 01.03.2017 | § 32 Abs. 3 | eingefügt | G 2017-042 |
 | 17.02.2017 | 01.03.2017 | Titel 9 | eingefügt | G 2017-042 |
+| 04.09.2018 | 01.01.2019 | § 1 Abs. 3 | geändert | G 2018-050 |
+| 04.09.2018 | 01.01.2019 | § 5a | eingefügt | G 2018-050 |
+| 04.09.2018 | 01.01.2019 | § 12 Abs. 2 | geändert | G 2018-050 |
+| 04.09.2018 | 01.01.2019 | § 18 Abs. 1 | geändert | G 2018-050 |
+| 04.09.2018 | 01.01.2019 | § 18 Abs. 2 | geändert | G 2018-050 |
+| 04.09.2018 | 01.01.2019 | § 18 Abs. 2, a. | eingefügt | G 2018-050 |
+| 04.09.2018 | 01.01.2019 | § 18 Abs. 2, b. | eingefügt | G 2018-050 |
+| 04.09.2018 | 01.01.2019 | § 18 Abs. 3 | geändert | G 2018-050 |
+| 04.09.2018 | 01.01.2019 | § 18 Abs. 4 | eingefügt | G 2018-050 |
+| 04.09.2018 | 01.01.2019 | § 22 | Titel geändert | G 2018-050 |
+| 04.09.2018 | 01.01.2019 | § 22 Abs. 1 | geändert | G 2018-050 |
+| 04.09.2018 | 01.01.2019 | § 22 Abs. 2 | eingefügt | G 2018-050 |
+| 04.09.2018 | 01.01.2019 | § 22 Abs. 3 | eingefügt | G 2018-050 |
+| 04.09.2018 | 01.01.2019 | § 22 Abs. 4 | eingefügt | G 2018-050 |
+| 04.09.2018 | 01.01.2019 | Anhang 1 | eingefügt | G 2018-050 |
