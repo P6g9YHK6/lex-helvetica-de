@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [495.010](495.010%20Vereinbarung%20%C3%BCber%20die%20interkantonale%20Zusammenarbeit%E2%80%A6%20%28Interkantonale%20Kulturlastenvereinbarung%29.md) | Vereinbarung über die interkantonale Zusammenarbeit im Bereich überregionaler Kultureinrichtungen | Interkantonale Kulturlastenvereinbarung | 2010-01-01 | 2016-01-01 ([AG 2018/7-09](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1207/pdf_file)) |
+| [495.010](495.010%20Vereinbarung%20%C3%BCber%20die%20interkantonale%20Zusammenarbeit%E2%80%A6%20%28Interkantonale%20Kulturlastenvereinbarung%29.md) | Vereinbarung über die interkantonale Zusammenarbeit im Bereich überregionaler Kultureinrichtungen | Interkantonale Kulturlastenvereinbarung | 2010-01-01 | 2019-01-01 ([AG 2024/10-01](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1809/pdf_file)) |
 | [495.200](495.200%20Kulturgesetz%20%28KG%29.md) | Kulturgesetz | KG | 2010-01-01 | 2013-08-01 ([AG 2009 Seiten 288-306](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/822/pdf_file)) |
 | [495.211](495.211%20Verordnung%20zum%20Kulturgesetz%20%28VKG%29.md) | Verordnung zum Kulturgesetz | VKG | 2010-01-01 | 2017-07-01 ([AG 2019/5-01](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1379/pdf_file)) |
 | [495.221](495.221%20Gesch%C3%A4ftsreglement%20des%20Aargauer%20Kuratoriums.md) | Geschäftsreglement des Aargauer Kuratoriums |  | 2010-01-01 | 2010-01-01 |
