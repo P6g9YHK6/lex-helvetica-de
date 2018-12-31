@@ -4,7 +4,7 @@ nr: "III B/5/2"
 title: "Verordnung über den Vollzug der eidgenössischen Zivilstandsverordnung"
 short: "Kantonale Zivilstandsverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.5.2"
-version_date: "2014-09-01"
+version_date: "2019-01-01"
 type: "Dekret"
 adopted: "2006-01-10"
 in_force_since: "1988-02-19"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonale Zivilstandsverordnung)
 
-Vom 10.01.2006 (Stand 01.09.2014)
+Vom 10.01.2006 (Stand 01.01.2019)
 
 Der Regierungsrat,
 
@@ -45,7 +45,7 @@ verordnet:
 
 ### Art. 4 Zivilstandsinspektorat <a id="art-4"></a>
 
-<sup>1</sup> Der Zivilstands- und Bürgerrechtsdienst amtet als Zivilstandsinspektorat und ist unmittelbar für alle Aufgaben der Aufsichtsbehörde zuständig, soweit nicht ausdrücklich eine andere Behörde oder Instanz bezeichnet ist.
+<sup>1</sup> Das Zivilstandsinspektorat und der Zivilstands- und Bürgerrechtsdienst üben die Aufsicht über das Zivilstandswesen aus, sofern nicht eine andere Behörde oder Stelle hierfür als zuständig bezeichnet ist.
 
 ## 3. Weitere Bestimmungen
 
