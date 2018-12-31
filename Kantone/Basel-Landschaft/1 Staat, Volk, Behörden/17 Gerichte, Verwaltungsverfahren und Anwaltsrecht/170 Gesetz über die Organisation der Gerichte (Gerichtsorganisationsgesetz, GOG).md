@@ -4,7 +4,7 @@ nr: "170"
 title: "Gesetz über die Organisation der Gerichte"
 short: "Gerichtsorganisationsgesetz, GOG"
 link: "https://bl.clex.ch/app/de/texts_of_law/170"
-version_date: "2018-04-01"
+version_date: "2019-01-01"
 type: "Gesetz"
 adopted: "2001-02-22"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gerichtsorganisationsgesetz, GOG)
 
-Vom 22.02.2001 (Stand 01.04.2018)
+Vom 22.02.2001 (Stand 01.01.2019)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -56,13 +56,21 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 #### § 4 Allgemeine Organisation, Zahl der Gerichtsmitglieder, Zuständigkeit <a id="art-4"></a>
 
-<sup>1</sup> Jedes Gericht besteht aus dem Präsidium oder mehreren Präsidien sowie mit Ausnahme des Zwangsmassnahmengerichts aus dem Vizepräsidium oder mehreren Vizepräsidien und aus den Richterinnen und Richtern.
+<sup>1</sup> Die Gerichte bestehen aus Präsidien, Vizepräsidien und aus Richterinnen und Richtern.
 
 <sup>1 <sup>bis</sup></sup> In Einzelfällen kann das Gerichtspräsidium einem Mitglied des Gerichts mit seinem Einverständnis präsidiale Funktionen übertragen.
 
 <sup>2</sup> Jedem Gericht ist eine Gerichtskanzlei beigegeben.
 
-<sup>3</sup> Der Landrat legt auf Antrag der Gerichtskonferenz die Zahl der Präsidien und deren maximales Gesamtpensum sowie die Zahl der Richterinnen und Richter fest. Im Übrigen konstituieren sich die Gerichte selbst. Vorbehalten bleiben die Bestimmungen des Dekrets über die Organisation und die Spruchkörper der Gerichte.
+<sup>3</sup> Der Landrat legt auf Antrag der Gerichtskonferenz die Zahl der Präsidien und deren maximales Gesamtpensum sowie die Zahl der Richterinnen und Richter fest. Im Übrigen konstituiert sich das jeweilige Gesamtgericht selbst. Vorbehalten bleiben die Bestimmungen des Dekrets über die Organisation und die Spruchkörper der Gerichte.
+
+#### § 4a Befristete Stellvertretung bei Verhinderung <a id="art-4a"></a>
+
+<sup>1</sup> Die Stellvertretung der Präsidien erfolgt in erster Linie durch die Präsidien und Vizepräsidien desselben Gerichts. Vorbehalten bleiben § 4 Abs. 1<sup>bis</sup> und § 17 Abs. 3.
+
+<sup>2</sup> Ist bei längerfristiger Verhinderung eines erstinstanzlichen Präsidiums die Stellvertretung nach Absatz 1 nicht möglich, kann die Geschäftsleitung mit deren Einverständnis Präsidien oder Vizepräsidien anderer Gerichte für eine Dauer von bis zu 6 Monaten als befristete Stellvertretung einsetzen.
+
+<sup>3</sup> Sofern beim Landrat ein Antrag auf Wahl eines ausserordentlichen Präsidiums gemäss § 5 gestellt worden ist, kann ein Einsatz gemäss Absatz 2 durch die Geschäftsleitung maximal bis zum Amtsantritt des durch den Landrat gewählten ausserordentlichen Präsidiums verlängert werden.
 
 #### § 5 Ausserordentliche Mitglieder der Gerichte <a id="art-5"></a>
 
@@ -115,11 +123,11 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>3</sup> Das Präsidium des Kantonsgerichts vertritt die Gerichtskonferenz sowie die Geschäftsleitung nach aussen und leitet deren Sitzungen. Im Falle der Verhinderung wird es durch das Vizepräsidium oder, wenn auch dieses verhindert ist, durch ein anderes Mitglied der Geschäftsleitung vertreten.
 
-<sup>4</sup> Der Landrat wählt aus der Mitte der Abteilungspräsidien für die Dauer einer Amtsperiode das Präsidium und das Vizepräsidium des Kantonsgerichts.
+<sup>4</sup> …
 
-<sup>5</sup> Die Präsidien der erstinstanzlichen Gerichte, die nebenamtlichen Kantonsrichterinnen und Kantonsrichter und die nebenamtlichen Richterinnen und Richter der erstinstanzlichen Gerichte wählen ihre Vertretung in die Gerichtskonferenz bzw. in die Geschäftsleitung aus ihrer Mitte für die Dauer einer Amtsperiode mit der Mehrheit der Stimmenden.
+<sup>5</sup> …
 
-<sup>6</sup> Die Abteilungspräsidien wählen für die Dauer einer Amtsperiode aus ihrer Mitte ihre Vertretung in die Geschäftsleitung und die 2 Ersatzmitglieder mit Ausnahme des Kantonsgerichtspräsidiums und des Kantonsgerichtsvizepräsidiums.
+<sup>6</sup> …
 
 #### § 11 Gerichtskonferenz <a id="art-11"></a>
 
@@ -136,7 +144,9 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>1</sup> Die Geschäftsleitung besteht aus einem Präsidium aus jeder Abteilung des Kantonsgerichts, sowie einem Mitglied und einem Ersatzmitglied aus dem Kreise der erstinstanzlichen Präsidien.
 
-<sup>2</sup> Die Geschäftsleitung übt die Aufsicht über die erstinstanzlichen Gerichte aus und vertritt die Gerichte unter Einbezug der betroffenen Präsidien im Verkehr nach aussen.
+<sup>2</sup> Die Geschäftsleitung vertritt die Gerichte unter Einbezug der betroffenen Präsidien im Verkehr nach aussen.
+
+<sup>2<sup>bis</sup></sup> Die Geschäftsleitung übt in Beachtung der richterlichen Unabhängigkeit die Aufsicht über die erstinstanzlichen Gerichte aus. Die Vertretung der erstinstanzlichen Präsidien tritt hierbei in den Ausstand. Die anderen Abteilungspräsidien können beigezogen werden.
 
 <sup>3</sup> Die Geschäftsleitung nimmt insbesondere folgende Aufgaben wahr:
 
@@ -159,16 +169,16 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 #### § 13 Gerichtsverwaltung <a id="art-13"></a>
 
-<sup>1</sup> Der Geschäftsleitung ist eine Leiterin oder ein Leiter der Gerichtsverwaltung und eine Erste Gerichtsschreiberin oder ein Erster Gerichtsschreiber unterstellt.
+<sup>1</sup> Der Geschäftsleitung ist eine Leiterin oder ein Leiter der Gerichtsverwaltung unterstellt.
 
-<sup>2</sup> Diese nehmen mit beratender Stimme und Antragsrecht in der Regel an den Sitzungen der Geschäftsleitung und der Gerichtskonferenz teil.
+<sup>2</sup> Diese bzw. dieser nimmt mit beratender Stimme und Antragsrecht in der Regel an den Sitzungen der Geschäftsleitung und der Gerichtskonferenz teil.
 
 <sup>3</sup> Die Gerichtsverwaltung:
 
 - a. bereitet die Geschäfte der Gerichtskonferenz und der Geschäftsleitung vor und amtet als deren Sekretariat;
 - b. erledigt die weiteren ihr von der Gerichtskonferenz und der Geschäftsleitung zugewiesenen Aufgaben.
 
-<sup>4</sup> Die Erste Gerichtsschreiberin oder der Erste Gerichtsschreiber bereitet die juristischen Geschäfte der Gerichtskonferenz und der Geschäftsleitung vor und verfasst insbesondere Vernehmlassungs- und Mitberichtsvorlagen sowie Vorlagen an den Landrat.
+<sup>4</sup> …
 
 #### § 14 … <a id="art-14"></a>
 
@@ -264,12 +274,9 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>2</sup> Jede Abteilung behandelt ihre Fälle selbständig.
 
-<sup>3</sup> Für das Verfahren des Steuer- und Enteignungsgerichts gelten die Bestimmungen des Steuer- und Finanzgesetzes vom 7. Februar 1974[^art_22-1] beziehungsweise des Gesetzes vom 19. Juni 1950[^art_22-2] über die Enteignung.
+<sup>3</sup> …
 
 <sup>4</sup> Die Abteilungen des Steuer- und Enteignungsgerichts ergänzen sich aus den Richterinnen und Richtern der anderen Abteilung.
-
-[^art_22-1]: GS 25.427, SGS [331](https://bl.clex.ch/data/331/de)
-[^art_22-2]: GS 20.169, SGS [410](https://bl.clex.ch/data/410/de)
 
 ### 1.10 Weitere Gerichte
 
@@ -338,8 +345,8 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>2</sup> Der Landrat wählt:
 
-- a. das Präsidium und das Vizepräsidium des Kantonsgerichts;
-- b. die Abteilungspräsidien, die Abteilungsvizepräsidien und die Mitglieder des Kantonsgerichts;
+- a. die Abteilungspräsidien, die Abteilungsvizepräsidien und die Mitglieder des Kantonsgerichts;
+- b. aus allen Abteilungspräsidien das Kantonsgerichtspräsidium und das Kantonsgerichtsvizepräsidium, welche nicht der gleichen Abteilung angehören;
 - c. die Präsidien, die Vizepräsidien des Strafgerichts und des Steuer- und Enteignungsgerichts sowie die Mitglieder des Strafgerichts, des Jugendgerichts, und des Steuer- und Enteignungsgerichts;
 - d. die ausserordentlichen Präsidien, die ausserordentlichen Vizepräsidien und die ausserordentlichen Mitglieder der Gerichte;
 - e. auf Vorschlag der Geschäftsleitung des Kantonsgerichts die Einzelrichterinnen und Einzelrichter gemäss § 3 Absatz 2 des kantonalen Gesetzes über Zwangsmassnahmen im Ausländerrecht aus dem Kreis der Gerichtsschreiberinnen und Gerichtsschreiber des Kantonsgerichts.
@@ -348,11 +355,31 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>4</sup> Die Zivilkreisgerichte wählen aus ihrer Mitte die Vizepräsidien für die Dauer einer Amtsperiode.
 
+<sup>5</sup> Der Landrat regelt das Nähere über die Wahlen durch den Landrat.
+
+#### § 31a Gerichtsinterne Besetzung der Organe <a id="art-31a"></a>
+
+<sup>1</sup> Die Gerichte bestellen die Organe der Gerichtsleitung, soweit nicht der Landrat zuständig ist.
+
+<sup>2</sup> Die Präsidien jeder Abteilung des Kantonsgerichts delegieren ihre Vertretung in die Geschäftsleitung, sofern die betreffende Abteilung nicht bereits vertreten ist.
+
+<sup>3</sup> Bei Uneinigkeit in einer Abteilung wählen die Abteilungspräsidien des Kantonsgerichts mit der Mehrheit der Stimmenden die Vertreterin oder den Vertreter dieser Abteilung in der Geschäftsleitung.
+
+<sup>4</sup> Die Präsidien der erstinstanzlichen Gerichte wählen aus ihrer Mitte mit der Mehrheit der Stimmenden ihre Vertretung in der Geschäftsleitung sowie ein Ersatzmitglied.
+
+<sup>5</sup> Die Präsidien der erstinstanzlichen Gerichte, die nebenamtlichen Kantonsrichterinnen und Kantonsrichter sowie die nebenamtlichen Richterinnen und Richter der erstinstanzlichen Gerichte wählen jeweils aus ihrer Mitte mit der Mehrheit der Stimmenden ihre Vertretungen in der Gerichtskonferenz.
+
+<sup>6</sup> Bei Stimmengleichheit anlässlich einer gerichtsinternen Wahl in ein Organ der Gerichtsleitung entscheidet das Los.
+
+<sup>7</sup> Die gerichtsinterne Bestellung der Organe der Gerichtsleitung erfolgt für die Dauer der Amtsperiode. Vorbehalten bleibt ein zwischenzeitlich die Zusammensetzung des Organs verändernder Wahlakt des Landrats.
+
+<sup>8</sup> Die Gerichte ordnen das Nähere reglementarisch.
+
 #### § 32 Zuständigkeit für Anstellungen <a id="art-32"></a>
 
 <sup>1</sup> Die Geschäftsleitung stellt an:
 
-- a. die Leiterin oder den Leiter der Gerichtsverwaltung und die Erste Gerichtsschreiberin oder den Ersten Gerichtsschreiber;
+- a. die Leiterin oder den Leiter der Gerichtsverwaltung;
 - b. die Gerichtsschreiberinnen und Gerichtsschreiber sowie die weiteren Mitarbeiterinnen und Mitarbeiter des Kantonsgerichts;
 - c. die Gerichtsschreiberinnen und Gerichtsschreiber sowie die weiteren Mitarbeiterinnen und Mitarbeiter der erstinstanzlichen Gerichte auf Antrag des betroffenen Gerichts.
 
@@ -366,7 +393,13 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 - a. die Präsidien und die Vizepräsidien der Gerichte;
 - b. die Gerichtsschreiberinnen und Gerichtsschreiber;
-- c. die Jugendanwältinnen und Jugendanwälte
+- c. …
+
+<sup>3</sup> Fachrichterinnen und Fachrichter der Abteilung Steuergericht des Steuer- und Enteignungsgerichts verfügen über Kenntnisse als Steuerexperten, Treuhänder, Wirtschaftsprüfer oder Experten in Rechnungslegung und Controlling.
+
+<sup>4</sup> Fachrichterinnen und Fachrichter der Abteilung Enteignungsgericht des Steuer- und Enteignungsgerichts verfügen über baufachliche Kenntnisse.
+
+<sup>5</sup> Das Dekret legt die Zahl der Fachrichterinnen und Fachrichter des Steuer- und Enteignungsgerichts fest.
 
 #### § 34 Unvereinbarkeit <a id="art-34"></a>
 
@@ -775,7 +808,7 @@ Fundstelle: GS 34.0161
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4070)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4111)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -882,3 +915,25 @@ Fundstelle: GS 34.0161
 | 01.06.2017 | 01.01.2018 | § 25 Abs. 4 | eingefügt | GS 2017.063 |
 | 01.06.2017 | 01.01.2018 | § 25a | eingefügt | GS 2017.063 |
 | 01.06.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.063 |
+| 17.05.2018 | 01.01.2019 | § 4 Abs. 1 | geändert | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 4 Abs. 3 | geändert | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 4a | eingefügt | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 10 Abs. 4 | aufgehoben | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 10 Abs. 5 | aufgehoben | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 10 Abs. 6 | aufgehoben | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 12 Abs. 2 | geändert | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 12 Abs. 2<sup>bis</sup> | eingefügt | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 13 Abs. 1 | geändert | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 13 Abs. 2 | geändert | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 13 Abs. 4 | aufgehoben | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 22 Abs. 3 | aufgehoben | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 31 Abs. 2, Bst. a. | geändert | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 31 Abs. 2, Bst. b. | geändert | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 31 Abs. 5 | eingefügt | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 31a | eingefügt | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 32 Abs. 1, Bst. a. | geändert | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 33 Abs. 2, Bst. c. | aufgehoben | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 33 Abs. 3 | eingefügt | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 33 Abs. 4 | eingefügt | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | § 33 Abs. 5 | eingefügt | GS 2018.069 |
+| 17.05.2018 | 01.01.2019 | Anhang 1 | Inhalt geändert | GS 2018.069 |
