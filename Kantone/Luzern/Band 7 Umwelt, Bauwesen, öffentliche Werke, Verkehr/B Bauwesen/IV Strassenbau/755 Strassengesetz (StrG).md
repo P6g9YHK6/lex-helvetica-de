@@ -4,7 +4,7 @@ nr: "755"
 title: "Strassengesetz"
 short: "StrG"
 link: "https://srl.lu.ch/app/de/texts_of_law/755"
-version_date: "2018-02-01"
+version_date: "2019-01-01"
 type: "Gesetz"
 adopted: "1995-03-21"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (StrG)
 
-vom 21.03.1995 (Stand 01.02.2018)
+vom 21.03.1995 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -270,7 +270,7 @@ beschliesst:
 
 ### § 26 Befreiung von Gebühren und Verzicht auf Gebührenerhebung <a id="art-26"></a>
 
-<sup>1</sup> Für Bauten und Anlagen des öffentlichen Verkehrs sowie für Leitungen, die der Ver- oder Entsorgung mit Wasser dienen, werden keine Gebühren erhoben.
+<sup>1</sup> Für Bauten und Anlagen des öffentlichen Verkehrs sowie für Leitungen, die der Versorgung mit oder der Entsorgung von Wasser dienen, werden keine Gebühren erhoben. Für Leitungen thermischer Netze werden keine Gebühren erhoben, wenn die über das thermische Netz gelieferte Energie zu mindestens 50 Prozent aus erneuerbaren Energien oder Abwärme besteht.
 
 <sup>2</sup> Der Regierungsrat kann in einer Verordnung für die Kantonsstrassen, die Gemeinde in einem Reglement für die übrigen Strassen, bestimmte Bauten und Anlagen wie Vordächer, Dachvorsprünge, Isolationen gegen Wärmeverlust von Gebühren befreien.
 
@@ -1228,3 +1228,4 @@ K 1995 949 | G 1995 207
 | 30.10.2017 | 01.02.2018 | § 20 Abs. 2 | aufgehoben | G 2018-005 |
 | 30.10.2017 | 01.02.2018 | § 96 Abs. 2 | geändert | G 2018-005 |
 | 30.10.2017 | 01.02.2018 | § 96 Abs. 3 | aufgehoben | G 2018-005 |
+| 04.12.2017 | 01.01.2019 | § 26 Abs. 1 | geändert | G 2018-055 |
