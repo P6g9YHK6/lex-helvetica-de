@@ -3,7 +3,7 @@ canton: "LU"
 nr: "838"
 title: "Vollzugsverordnung zur eidgenössischen Verordnung über den Strahlenschutz"
 link: "https://srl.lu.ch/app/de/texts_of_law/838"
-version_date: "2004-04-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "1984-01-16"
 in_force_since: "1984-02-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Vollzugsverordnung zur eidgenössischen Verordnung über den Strahlenschutz
 
-vom 16.01.1984 (Stand 01.04.2004)
+vom 16.01.1984 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -29,10 +29,9 @@ beschliesst:
 <sup>1</sup> Zuständige kantonale Stellen nach Art. 11 Abs. 2, 23 Abs. 3 und 49 Abs. 2 der eidgenössischen Verordnung über den Strahlenschutz vom 30. Juni 1976 sind:
 
 - a. das Gesundheits- und Sozialdepartement[^art_1-1] für Medizinalpersonen, für Personen, die einen andern Beruf der Gesundheitspflege ausüben, sowie für Heilanstalten, Schulen und Forschungsanstalten;
-- b. die Dienststelle Wirtschaft und Arbeit[^art_1-2] in allen übrigen Fällen.
+- b. das Geschäftsfeld Wirtschaft und Arbeit des Sozialversicherungszentrums in allen übrigen Fällen.
 
 [^art_1-1]: Departementsbezeichnung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263).
-[^art_1-2]: Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde die Bezeichnung «kantonales Amt für Industrie, Gewerbe und Handel» durch «Dienststelle Wirtschaft und Arbeit» ersetzt.
 
 ## § 2 Bisheriges Recht <a id="art-2"></a>
 
@@ -51,3 +50,4 @@ G 1984 3
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 16.01.1984 | 01.02.1984 | Erlass | Erstfassung | G 1984 3 |
+| 20.11.2018 | 01.01.2019 | § 1 Abs. 1, b. | geändert | G 2018-080 |
