@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
+![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
 
 ## Erlasse
 
@@ -42,3 +42,4 @@
 | [153.766](153.766%20Delegationsverordnung%20der%20Gesundheitsdirektion%20%28DelV%20GD%29.md) | Delegationsverordnung der Gesundheitsdirektion | DelV GD | 2015-01-01 | 2017-09-02 ([ZG 2017/033](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2512/pdf_file)) |
 | [153.771](153.771%20Verf%C3%BCgung%20%C3%BCber%20die%20Zeichnungsberechtigung%20und%20die%20Delegation%20von%20Zust%C3%A4ndigkeiten%E2%80%A6.md) | Verfügung über die Zeichnungsberechtigung und die Delegation von Zuständigkeiten in der Finanzdirektion |  | 2012-03-01 | 2018-01-01 ([ZG 2017/076](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2557/pdf_file)) |
 | [153.772](153.772%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Zust%C3%A4ndigkeiten%20der%20Finanzdirektion%20bei%20der%20F%C3%BChrung%E2%80%A6.md) | Verfügung über die Delegation von Zuständigkeiten der Finanzdirektion bei der Führung von erstinstanzlichen Verwaltungsverfahren, Verwaltungsbeschwerde- sowie Verwaltungsgerichtsbeschwerdeverfahren |  | 2016-01-18 | 2016-01-18 ([ZG 2016/003](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2425/pdf_file)) |
+| [153.8](153.8%20Kantonsratsbeschluss%20betreffend%20%C3%84nderung%20der%20namentlichen%20Nennung%20der%20Direktionen%20und%20der%20%C3%84mter%E2%80%A6.md) | Kantonsratsbeschluss betreffend Änderung der namentlichen Nennung der Direktionen und der Ämter in den Gesetzessammlungen durch die neutralen Bezeichnungen «zuständige Direktion» und «zuständiges Amt» |  | 2019-01-01 | 2019-01-01 ([ZG 2018/059](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2621/pdf_file)) |
