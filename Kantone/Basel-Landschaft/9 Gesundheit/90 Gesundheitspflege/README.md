@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -23,3 +23,4 @@
 | [904](904%20Gesetz%20%C3%BCber%20das%20Begr%C3%A4bniswesen.md) | Gesetz über das Begräbniswesen |  | 1983-01-01 | 2009-01-01 |
 | [904.12](904.12%20Vertrag%20%C3%BCber%20die%20Kremation%20von%20Leichen%20aus%20dem%20Kanton%20Basel-Landschaft%20und%20die%20Abdankung%E2%80%A6.md) | Vertrag über die Kremation von Leichen aus dem Kanton Basel-Landschaft und die Abdankung im Krematorium der Stadt Basel |  | 1975-01-28 | 1975-01-28 |
 | [905](905%20Kantonales%20Alkohol-%20und%20Tabakgesetz%20%28KaATG%29.md) | Kantonales Alkohol- und Tabakgesetz | KaATG | 2006-09-24 | 2013-01-01 |
+| [906.111](906.111%20Vereinbarung%20zwischen%20dem%20Kanton%20Basel-Stadt%20und%20dem%20Kanton%E2%80%A6%20%28Krebsregistervereinbarung%29.md) | Vereinbarung zwischen dem Kanton Basel-Stadt und dem Kanton Basel-Landschaft über das Krebsregister beider Basel | Krebsregistervereinbarung | 2019-01-01 | 2019-01-01 ([BL 2019.041](https://bl.clex.ch/api/de/change_documents/file_dictionaries/565/pdf_file)) |
