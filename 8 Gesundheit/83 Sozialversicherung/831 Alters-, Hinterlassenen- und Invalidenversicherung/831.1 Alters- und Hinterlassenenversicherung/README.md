@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -20,3 +20,4 @@
 | [831.143.32](831.143.32%20Verordnung%20des%20EFD%20%C3%BCber%20die%20Zentrale%20Ausgleichsstelle%20%28ZAS-Verordnung%29.md) | Verordnung des EFD vom 3. Dezember 2008 über die Zentrale Ausgleichsstelle (ZAS-Verordnung) |  | 2009-01-01 | 2017-04-01 ([AS 2017 1653](https://fedlex.data.admin.ch/eli/oc/2017/169)) |
 | [831.143.41](831.143.41%20Verordnung%20des%20EDI%20%C3%BCber%20den%20H%C3%B6chstansatz%20der%20Verwaltungskostenbeitr%C3%A4ge%20in%20der%20AHV.md) | Verordnung des EDI vom 19. Oktober 2011 über den Höchstansatz der Verwaltungskostenbeiträge in der AHV |  | 2012-01-01 | 2012-01-01 ([AS 2011 4765](https://fedlex.data.admin.ch/eli/oc/2011/675)) |
 | [831.143.42](831.143.42%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Verwaltungskostenzusch%C3%BCsse%20an%20die%20kantonalen%20Ausgleichskassen%20der%20AHV.md) | Verordnung des EDI vom 21. Oktober 2009 über die Verwaltungskostenzuschüsse an die kantonalen Ausgleichskassen der AHV |  | 2010-01-01 | 2010-01-01 ([AS 2009 5335](https://fedlex.data.admin.ch/eli/oc/2009/637)) |
+| [831.192.11](831.192.11%20Personalverordnung%20der%20Anstalt%20zur%20Verwaltung%20der%20Ausgleichsfonds%20von%20AHV%2C%20IV%20und%20EO%20%C2%ABCompenswiss%C2%BB.md) | Personalverordnung vom 15. November 2018 der Anstalt zur Verwaltung der Ausgleichsfonds von AHV, IV und EO «Compenswiss» |  | 2019-01-01 | 2019-01-01 ([AS 2018 5081](https://fedlex.data.admin.ch/eli/oc/2018/791)) |
