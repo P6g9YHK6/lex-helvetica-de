@@ -3,7 +3,7 @@ canton: "LU"
 nr: "890a"
 title: "Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds"
 link: "https://srl.lu.ch/app/de/texts_of_law/890a"
-version_date: "2018-01-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "2002-11-05"
 in_force_since: "2006-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds
 
-vom 05.11.2002 (Stand 01.01.2018)
+vom 05.11.2002 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -26,23 +26,21 @@ beschliesst:
 
 ## 1 Vollzug der Arbeitslosenversicherung
 
-### § 1 Dienststelle Wirtschaft und Arbeit <a id="art-1"></a>
+### § 1 Geschäftsfeld Wirtschaft und Arbeit <a id="art-1"></a>
 
-<sup>1</sup> Die Dienststelle Wirtschaft und Arbeit ist die Behörde im Sinn von Artikel 85 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 25. Juni 1982[^art_1-1] (AVIG) und die zuständige Dienststelle gemäss dem Gesetz über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds vom 18. Januar 2000[^art_1-2].
+<sup>1</sup> Das Geschäftsfeld Wirtschaft und Arbeit des Sozialversicherungszentrums ist die kantonale Amtsstelle im Sinn von Artikel 85 des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 25. Juni 1982[^art_1-1].
 
-<sup>2</sup> Neben der Erfüllung der ihr durch das Bundesgesetz übertragenen Aufgaben ist die Dienststelle Wirtschaft und Arbeit zuständig für
+<sup>2</sup> Neben der Erfüllung der ihm durch das Bundesgesetz übertragenen Aufgaben ist das Geschäftsfeld Wirtschaft und Arbeit zuständig für
 
 - a. die Aufsicht über die Gemeindearbeitsämter,
 - b. die vertragliche Regelung der Zusammenarbeit zwischen den privaten Stellenvermittlungen und den regionalen Arbeitsvermittlungszentren,
-- c. die Lösungssuche bei Massenentlassungen nach Artikel 335g OR[^art_1-3],
+- c. die Lösungssuche bei Massenentlassungen nach Artikel 335g OR[^art_1-2],
 - d. die Koordination der Tätigkeiten der tripartiten Kommission.
 
-<sup>3</sup> Die Dienststelle Wirtschaft und Arbeit[^art_1-4] informiert die tripartite Kommission periodisch über die Tätigkeiten in den regionalen Arbeitsvermittlungszentren, insbesondere über das Angebot an vorübergehender Beschäftigung.
+<sup>3</sup> Das Geschäftsfeld Wirtschaft und Arbeit informiert die tripartite Kommission periodisch über die Tätigkeiten in den regionalen Arbeitsvermittlungszentren, insbesondere über das Angebot an vorübergehender Beschäftigung.
 
 [^art_1-1]: SR [837.0](https://db.clex.ch/link/Bund/837.0/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^art_1-2]: SRL Nr. [890](https://db.clex.ch/link/Bund/890/de)
-[^art_1-3]: SR [220](https://db.clex.ch/link/Bund/220/de)
-[^art_1-4]: Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde in den §§ 1 und 3 die Bezeichnung «Kantonales Arbeitsamt» durch «Dienststelle Wirtschaft und Arbeit» ersetzt.
+[^art_1-2]: SR [220](https://db.clex.ch/link/Bund/220/de)
 
 ### § 2 Arbeitsvermittlungsregionen <a id="art-2"></a>
 
@@ -56,9 +54,9 @@ beschliesst:
 
 ### § 3 Regionale Arbeitsvermittlungszentren <a id="art-3"></a>
 
-<sup>1</sup> Die regionalen Arbeitsvermittlungszentren sind Abteilungen der Dienststelle Wirtschaft und Arbeit.
+<sup>1</sup> Die regionalen Arbeitsvermittlungszentren sind dem Geschäftsfeld Wirtschaft und Arbeit des Sozialversicherungszentrums angegliedert.
 
-<sup>2</sup> Die regionalen Arbeitsvermittlungszentren treffen in ihrem Zuständigkeitsbereich im Namen der Dienststelle Wirtschaft und Arbeit folgende Entscheide gemäss Artikel 85b AVIG:
+<sup>2</sup> Die regionalen Arbeitsvermittlungszentren treffen in ihrem Zuständigkeitsbereich im Namen des Geschäftsfeldes Wirtschaft und Arbeit folgende Entscheide gemäss Artikel 85b AVIG:
 
 - a. Sie stellen die Versicherten in der Anspruchsberechtigung ein,
   - 1. wenn sie sich persönlich nicht genügend um zumutbare Arbeit bemühen (Art. 30 Abs. 1c AVIG),
@@ -66,7 +64,7 @@ beschliesst:
 - b. Sie können Versicherte zum Besuch von Kursen zur Umschulung, Weiterbildung oder Eingliederung anhalten (Art. 59 ff. AVIG).
 - c. Sie entscheiden über Gesuche
   - 1. für den Besuch eines Kurses (Art. 60 Abs. 2 AVIG),
-  - 2. für den Besuch eines Kurses von Personen, die weder die Beitragszeit erfüllen noch von der Erfüllung der Beitragszeit befreit sind (Art. 60 Abs. 4 AVIG), nur mit Zustimmung der Dienststelle Wirtschaft und Arbeit,
+  - 2. für den Besuch eines Kurses von Personen, die weder die Beitragszeit erfüllen noch von der Erfüllung der Beitragszeit befreit sind (Art. 60 Abs. 4 AVIG), nur mit Zustimmung des Geschäftsfeldes Wirtschaft und Arbeit,
   - 3. um Einarbeitungs- und Ausbildungszuschüsse (Art. 67 Abs. 1 AVIG),
   - 4. um Pendlerkostenbeiträge und Beiträge an Wochenaufenthalter (Art. 68 Abs. 1 AVIG),
   - 5. um vorübergehende Beschäftigung und Berufspraktika (Art. 72a AVIG).
@@ -91,7 +89,7 @@ beschliesst:
 
 ### § 6a Überweisung der Beiträge <a id="art-6a"></a>
 
-<sup>1</sup> Die Ausgleichskasse Luzern überweist der Dienststelle Wirtschaft und Arbeit die eingegangenen Beiträge jeweils bis spätestens am 30. Juni.
+<sup>1</sup> Die Ausgleichskasse Luzern überweist dem Sozialversicherungszentrum die eingegangenen Beiträge jeweils bis spätestens am 30. Juni.
 
 ### § 6b Entschädigung <a id="art-6b"></a>
 
@@ -135,3 +133,11 @@ G 2002 548
 | 23.09.2014 | 01.01.2015 | § 6a | eingefügt | G 2014 354 |
 | 23.09.2014 | 01.01.2015 | § 6b | eingefügt | G 2014 354 |
 | 14.11.2017 | 01.01.2018 | § 6 Abs. 1 | geändert | G 2017-102 |
+| 20.11.2018 | 01.01.2019 | § 1 | Titel geändert | G 2018-091 |
+| 20.11.2018 | 01.01.2019 | § 1 Abs. 1 | geändert | G 2018-091 |
+| 20.11.2018 | 01.01.2019 | § 1 Abs. 2 | geändert | G 2018-091 |
+| 20.11.2018 | 01.01.2019 | § 1 Abs. 3 | geändert | G 2018-091 |
+| 20.11.2018 | 01.01.2019 | § 3 Abs. 1 | geändert | G 2018-091 |
+| 20.11.2018 | 01.01.2019 | § 3 Abs. 2 | geändert | G 2018-091 |
+| 20.11.2018 | 01.01.2019 | § 3 Abs. 2, c., 2. | geändert | G 2018-091 |
+| 20.11.2018 | 01.01.2019 | § 6a Abs. 1 | geändert | G 2018-091 |
