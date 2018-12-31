@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -13,4 +13,3 @@
 | [822.22](822.22%20Bundesgesetz%20%C3%BCber%20die%20Erm%C3%A4chtigung%20des%20Bundesrates%20zur%20Genehmigung%20von%20%C3%84nderungen%E2%80%A6%20%28AETR%29.md) | Bundesgesetz vom 18. März 2016 über die Ermächtigung des Bundesrates zur Genehmigung von Änderungen des Europäischen Übereinkommens vom 1. Juli 1970 über die Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals (AETR) |  | 2016-10-01 | 2016-10-01 ([AS 2016 3237](https://fedlex.data.admin.ch/eli/oc/2016/544)) |
 | [822.221](822.221%20Verordnung%20%C3%BCber%20die%20Arbeits-%20und%20Ruhezeit%20der%20berufsm%C3%A4ssigen%E2%80%A6%20%28Chauffeurverordnung%2C%20ARV%201%29.md) | Verordnung vom 19. Juni 1995 über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen (Chauffeurverordnung, ARV 1) | ARV 1 | 1995-10-01 | 2019-01-01 |
 | [822.222](822.222%20Verordnung%20%C3%BCber%20die%20Arbeits-%20und%20Ruhezeit%20der%20berufsm%C3%A4ssigen%20F%C3%BChrer%20von%20leichten%E2%80%A6%20%28ARV%202%29.md) | Verordnung vom 6. Mai 1981 über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen (ARV 2) | ARV 2 | 1981-09-01 | 2012-01-01 ([AS 2011 3909](https://fedlex.data.admin.ch/eli/oc/2011/555)) |
-| [822.223](822.223%20Verordnung%20%C3%BCber%20das%20Fahrtschreiberkartenregister%20%28FKRV%29.md) | Verordnung vom 29. März 2006 über das Fahrtschreiberkartenregister (FKRV) | FKRV | 2006-11-01 | 2011-10-01 ([AS 2011 3911](https://fedlex.data.admin.ch/eli/oc/2011/556)) |
