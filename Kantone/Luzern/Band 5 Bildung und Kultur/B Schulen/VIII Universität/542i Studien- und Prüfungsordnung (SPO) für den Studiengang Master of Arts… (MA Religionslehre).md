@@ -3,7 +3,7 @@ canton: "LU"
 nr: "542i"
 title: "Studien- und Prüfungsordnung (SPO) für den Studiengang Master of Arts in Religionslehre mit Lehrdiplom für Maturitätsschulen im Schulfach Religionslehre (MA Religionslehre)"
 link: "https://www.lexfind.ch/fe/de/tol/11769"
-version_date: "2011-02-01"
+version_date: "2019-01-01"
 type: "Anderes"
 in_force_since: "2009-08-01"
 source_format: "pdf"
@@ -11,15 +11,15 @@ source_format: "pdf"
 
 # Nr. 542i Studien- und Prüfungsordnung (SPO) für den Studiengang Master of Arts in Religionslehre mit Lehrdiplom für Maturitätsschulen im Schulfach Religionslehre (MA Religionslehre)
 
-## vom 29. April 2009 (Stand 1. Februar 2011)
+## vom 29. April 2009 (Stand 1. Januar 2019)
 
 Der Universitätsrat der Universität Luzern,
 
-gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000[^vom_29_april_2009_stand_1_februar_2011-1], auf Antrag des Senats
+gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000[^vom_29_april_2009_stand_1_januar_2019-1], auf Antrag des Senats
 
 beschliesst:
 
-[^vom_29_april_2009_stand_1_februar_2011-1]: SRL Nr. 539 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 2010 43 
+[^vom_29_april_2009_stand_1_januar_2019-1]: SRL Nr. 539 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 2010 43 
 
 ### 1 Allgemeine Bestimmungen
 
@@ -31,7 +31,7 @@ beschliesst:
 
 <sup>1</sup> Der Titel «Master of Arts in Religionslehre» wird von der Theologischen Fakultät der Universität Luzern verliehen und bescheinigt den erfolgreichen Abschluss des genannten Studiengangs. 2
 
-<sup>2</sup> Das von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) am 25. November 2009 anerkannte Lehrdiplom für Maturitätsschulen im Schulfach Religionslehre wird von der Theologischen Fakultät der Universität Luzern verliehen und bescheinigt den erfolgreichen Abschluss einer pädagogisch-didaktischen Grundausbildung für die Lehrtätigkeit im Unterrichtsfach Religionslehre an Maturitätsschulen. Das Lehrdiplom qualifiziert zudem zur Lehrtätigkeit in weiteren Unterrichtsfächern mit Schwerpunkt Religion und Ethik an Maturitätsschulen und Fachmittelschulen.
+<sup>2</sup> Das von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) am 25. November 2009 anerkannte Lehrdiplom für Maturitätsschulen im Schulfach Religionslehre wird von der Theologischen Fakultät der Universität Luzern verliehen und bescheinigt den erfolgreichen Abschluss einer pädagogisch-didaktischen Grundausbildung für die Lehrtätigkeit im Unterrichtsfach Religionslehre an Maturitätsschulen. *
 
 #### § 3 Trägerschaft <a id="art-3"></a>
 
@@ -51,15 +51,15 @@ beschliesst:
 
 #### § 6 Dekanin/Dekan der Theologischen Fakultät <a id="art-6"></a>
 
-<sup>1</sup> Die Dekanin oder der Dekan der Theologischen Fakultät der Universität Luzern ist für den Studienbetrieb verantwortlich. 3
+<sup>1</sup> Die Dekanin oder der Dekan der Theologischen Fakultät der Universität Luzern ist für den Studienbetrieb verantwortlich.
 
 #### § 7 Studienleitung <a id="art-7"></a>
 
-<sup>1</sup> Die Studienleiterin oder der Studienleiter des Studiengangs MA Religionslehre und des Lehrdiplomstudiums entscheidet im Regelungsbereich der vorliegenden Studien- und Prüfungsordnung über Anträge der Studierenden. Er/sie entscheidet über die Anerkennung bereits erbrachter Studienleistungen.
+<sup>1</sup> Die Studienleiterin oder der Studienleiter des Studiengangs MA Religionslehre und des Lehrdiplomstudiums entscheidet im Regelungsbereich der vorliegenden Studien- und Prüfungsordnung über Anträge der Studierenden. Er/sie entscheidet über die Anerkennung bereits erbrachter Studienleistungen. 3
 
 #### § 8 Fakultätsversammlung <a id="art-8"></a>
 
-<sup>1</sup> Die Fakultätsversammlung der Theologischen Fakultät der Universität Luzern a. genehmigt den Studienplan für den Studiengang MA Religionslehre und das Lehrdiplomstudium und allfällige Ausführungsbestimmungen zur vorliegenden SPO, b. genehmigt die Vergabe von Lehraufträgen für das Lehrdiplomstudium gemäss den Qualifikationsanforderungen des Reglements über die Anerkennung der Lehrdiplome für Maturitätsschulen (EDK), c. legt mit den Stimmen ihrer Mitglieder, die einen Masterabschluss oder einen gleichwertigen Abschluss besitzen, die Noten der Masterarbeiten fest, sofern diese in einem der Theologischen Fakultät angegliederten Fach verfasst worden sind.
+<sup>1</sup> Die Fakultätsversammlung der Theologischen Fakultät der Universität Luzern a. genehmigt den Studienplan für den Studiengang MA Religionslehre und das Lehrdiplomstudium und allfällige Ausführungsbestimmungen zur vorliegenden SPO, b. * genehmigt die Vergabe von Lehraufträgen für das Lehrdiplomstudium gemäss den Qualifikationsanforderungen des Reglements über die Anerkennung der Lehrdiplome für Maturitätsschulen der EDK, c. legt mit den Stimmen ihrer Mitglieder, die einen Masterabschluss oder einen gleichwertigen Abschluss besitzen, die Noten der Masterarbeiten fest, sofern diese in einem der Theologischen Fakultät angegliederten Fach verfasst worden sind.
 
 <sup>2</sup> Masterarbeiten, die im Fach Religionswissenschaft verfasst werden, werden nach dem Reglement der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern beurteilt.
 
@@ -139,7 +139,7 @@ Nachzuweisende Credits für Studierende mit Bachelordiplom in Religionswissensch
 
 ##### § 14 Studierende mit Bachelordiplom in Religionspädagogik <a id="art-14"></a>
 
-<sup>1</sup> Studierende mit Bachelordiplom in Religionspädagogik, mit einem Bachelor-Lehramtsstudium für das Schulfach Religionslehre oder einem integrierten Zwei- Fach-Bachelordiplom für das Lehramt mit dem Fach Theologie, Religionslehre oder Religionswissenschaft werden zum MA Religionslehre zugelassen. Je nach fachlichem Profil können zusätzliche Ergänzungsstudien verlangt werden.
+<sup>1</sup> Studierende mit Bachelordiplom in Religionspädagogik, mit einem Bachelor- Lehramtsstudium für das Schulfach Religionslehre oder einem integrierten Zwei-Fach- Bachelordiplom für das Lehramt mit dem Fach Theologie, Religionslehre oder Religionswissenschaft werden zum MA Religionslehre zugelassen. Je nach fachlichem Profil können zusätzliche Ergänzungsstudien verlangt werden.
 
 ##### § 15 Masterarbeit <a id="art-15"></a>
 
@@ -165,23 +165,25 @@ c. den Titel «Master of Arts in Religionslehre», d. die Gesamtnote und das ent
 
 #### 4.1 Allgemeines
 
-##### § 18 Umfang und Dauer <a id="art-18"></a>
+##### § 18 Umfang, Dauer und Ziele * <a id="art-18"></a>
 
 <sup>1</sup> Der Studiengang zum Erwerb des Lehrdiploms für Maturitätsschulen im Fach «Religionslehre» umfasst 60 Credit Points (Cr) nach dem European Credit Transfer and Accumulation System (ECTS).
 
 <sup>2</sup> Die Lehrangebote des Lehrdiplomstudiums können parallel zu den Veranstaltungen des Studiengangs MA Religionslehre besucht werden.
 
+<sup>3</sup> Die Lehrangebote des Lehrdiplomstudiums richten sich nach den Zielen gemäss Artikel 5 des Reglements über die Anerkennung der Lehrdiplome für Maturitätssschulen der EDK (1998/2012). *
+
 ##### § 19 Abschluss <a id="art-19"></a>
 
 <sup>1</sup> Das nach erfolgreichem Abschluss verliehene Lehrdiplom ist von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) mit Beschluss vom 25. November 2009 als Lehrdiplom für die Maturitätsschule im Schulfach Religionslehre, anerkannt.
 
-<sup>2</sup> Die Verleihung des Lehrdiploms setzt den Abschluss MA Religionslehre voraus.
+<sup>2</sup> Die Verleihung des Lehrdiploms setzt den Abschluss MA Religionslehre voraus. 8
 
 #### 4.2 Zulassungs- und Studienvoraussetzungen
 
 ##### § 20 Zulassungsbedingung <a id="art-20"></a>
 
-<sup>1</sup> Zum Lehrdiplomstudium wird nur zugelassen, wer für den Studiengang MA Religionslehre zugelassen und immatrikuliert ist. 8
+<sup>1</sup> Zum Lehrdiplomstudium wird nur zugelassen, wer für den Studiengang MA Religionslehre zugelassen und immatrikuliert ist.
 
 #### 4.3 Struktur des Studiums
 
@@ -206,15 +208,13 @@ c. den Titel «Master of Arts in Religionslehre», d. die Gesamtnote und das ent
 
 <sup>3</sup> Im Rahmen der berufspraktischen Ausbildung findet eine Eignungsbeurteilung statt. Wird bei einer Studentin oder einem Studenten festgestellt, dass sie oder er sich für den Lehrberuf nicht eignet, erfolgt der Ausschluss vom weiteren Studium.
 
-<sup>4</sup> Eine Ausschlussverfügung erfolgt durch das Dekanat der Theologischen Fakultät der Universität Luzern und kann nach den Bestimmungen von § 24 der SPO angefochten werden.
+<sup>4</sup> Eine Ausschlussverfügung erfolgt durch das Dekanat der Theologischen Fakultät der Universität Luzern und kann nach den Bestimmungen von § 24 der SPO angefochten werden. 9
 
 ##### § 23 Diplom und Diplomurkunde <a id="art-23"></a>
 
 <sup>1</sup> Das Lehrdiplom für Maturitätsschulen wird verliehen, wenn alle Bedingungen gemäss Studienordnung erfüllt sind.
 
-<sup>2</sup> Die Diplomurkunde enthält a. die Bezeichnungen «Universität Luzern» und «Theologische Fakultät», b. die Personalien der oder des Diplomierten, 9
-
-c. den Vermerk «Lehrdiplom für Maturitätsschulen», d. die Fachbezeichnung «Religionslehre», e. die Unterschrift der Dekanin oder des Dekans der Theologischen Fakultät der Universität Luzern, f. den Ort und das Datum, g. den Vermerk «Das Diplom ist vom Kanton Luzern und schweizerisch anerkannt (Beschluss der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom 25. November 2009)».
+<sup>2</sup> Die Diplomurkunde enthält a. die Bezeichnungen «Universität Luzern» und «Theologische Fakultät», b. die Personalien der oder des Diplomierten, c. den Vermerk «Lehrdiplom für Maturitätsschulen», d. die Fachbezeichnung «Religionslehre», e. die Unterschrift der Dekanin oder des Dekans der Theologischen Fakultät der Universität Luzern, f. den Ort und das Datum, g. * den Vermerk «Das Diplom ist schweizerisch anerkannt (Beschluss der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom 25. November 2009)».
 
 ### 5 Schlussbestimmungen
 
@@ -238,8 +238,18 @@ c. den Vermerk «Lehrdiplom für Maturitätsschulen», d. die Fachbezeichnung «
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 29.04.2009 | 01.08.2009 | Erstfassung | G 2010 43 |
+| § 2 Abs. 2 | 19.12.2018 | 01.01.2019 | geändert | G 2018-105 |
 | § 5 Abs. 2 | 17.12.2010 | 01.02.2011 | geändert | G 2010 478 |
+| § 8 Abs. 1, b. | 19.12.2018 | 01.01.2019 | geändert | G 2018-105 |
 | § 12 Abs. 4 | 17.12.2010 | 01.02.2011 | geändert | G 2010 478 |
+
+[^art_25-1]: publiziert auf der Homepage der Theologischen Fakultät der Universität Luzern
+
+#### § 18 <sup>19.12.2018</sup> <sup>01.01.2019</sup> <sup>Titel geändert</sup> <sup>G 2018-105</sup> <a id="art-18-2"></a>
+
+| § 18 Abs. 3 | 19.12.2018 | 01.01.2019 | eingefügt | G 2018-105 |
+|---|---|---|---|---|
+| § 23 Abs. 2, g. | 19.12.2018 | 01.01.2019 | geändert | G 2018-105 |
 
 11
 
@@ -250,5 +260,8 @@ c. den Vermerk «Lehrdiplom für Maturitätsschulen», d. die Fachbezeichnung «
 | 29.04.2009 | 01.08.2009 | Erlass | Erstfassung | G 2010 43 |
 | 17.12.2010 | 01.02.2011 | § 5 Abs. 2 | geändert | G 2010 478 |
 | 17.12.2010 | 01.02.2011 | § 12 Abs. 4 | geändert | G 2010 478 |
-
-[^art_25-1]: publiziert auf der Homepage der Theologischen Fakultät der Universität Luzern
+| 19.12.2018 | 01.01.2019 | § 2 Abs. 2 | geändert | G 2018-105 |
+| 19.12.2018 | 01.01.2019 | § 8 Abs. 1, b. | geändert | G 2018-105 |
+| 19.12.2018 | 01.01.2019 | § 18 | Titel geändert | G 2018-105 |
+| 19.12.2018 | 01.01.2019 | § 18 Abs. 3 | eingefügt | G 2018-105 |
+| 19.12.2018 | 01.01.2019 | § 23 Abs. 2, g. | geändert | G 2018-105 |
