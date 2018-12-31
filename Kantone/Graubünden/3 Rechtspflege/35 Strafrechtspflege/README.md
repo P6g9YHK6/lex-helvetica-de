@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [350.100](350.100%20Einf%C3%BChrungsgesetz%20zur%20Schweizerischen%20Strafprozessordnung%20%28EGzStPO%29.md) | Einführungsgesetz zur Schweizerischen Strafprozessordnung | EGzStPO | 2008-05-01 | 2019-01-01 ([GR 2018-023](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3496/pdf_file)) |
-| [350.110](350.110%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zur%20Schweizerischen%20Strafprozessordnung%20%28RVzEGzStPO%29.md) | Verordnung zum Einführungsgesetz zur Schweizerischen Strafprozessordnung | RVzEGzStPO | 2011-01-01 | 2017-01-01 ([GR 2016-010](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3181/pdf_file)) |
+| [350.110](350.110%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zur%20Schweizerischen%20Strafprozessordnung%20%28RVzEGzStPO%29.md) | Verordnung zum Einführungsgesetz zur Schweizerischen Strafprozessordnung | RVzEGzStPO | 2011-01-01 | 2019-01-01 ([GR 2018-024](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3499/pdf_file)) |
 | [350.140](350.140%20Verordnung%20%C3%BCber%20die%20Leumundszeugnisse.md) | Verordnung über die Leumundszeugnisse |  | 1992-09-01 | 2011-01-01 |
 | [350.150](350.150%20Verordnung%20zur%20DNA-Profil-Gesetzgebung%20des%20Bundes.md) | Verordnung zur DNA-Profil-Gesetzgebung des Bundes |  | 2008-01-01 | 2010-01-01 |
 | [350.210](350.210%20Verordnung%20%C3%BCber%20die%20Gerichtsgeb%C3%BChren%20in%20Strafverfahren%20%28VGS%29.md) | Verordnung über die Gerichtsgebühren in Strafverfahren | VGS | 2011-01-01 | 2017-01-01 ([GR 2016-033](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3250/pdf_file)) |
