@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -27,3 +27,4 @@
 | [805.1](805.1%20Gesetz%20%C3%BCber%20die%20Langzeitpflege%20%28GLP%29.md) | Gesetz über die Langzeitpflege | GLP | 2010-09-01 | 2015-01-01 |
 | [805.10](805.10%20Verordnung%20%C3%BCber%20die%20Planung%20und%20die%20Finanzierung%20der%20Langzeitpflege%20%28VPFL%29.md) | Verordnung über die Planung und die Finanzierung der Langzeitpflege | VPFL | 2011-01-01 | 2015-01-01 |
 | [805.110](805.110%20Beschluss%20betreffend%20die%20Festsetzung%20der%20fakturierbaren%20Kosten%20und%20der%20Restbeitr%C3%A4ge%20der%20%C3%B6ffentlichen%E2%80%A6.md) | Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Alters- und Pflegeheime und die Wartebetten in den Spitälern |  | 2018-01-01 | 2018-01-01 |
+| [805.120](805.120%20Beschluss%20betreffend%20die%20Festsetzung%20der%20fakturierbaren%20Kosten%20und%20der%20Restbeitr%C3%A4ge%20der%20%C3%B6ffentlichen%E2%80%A6.md) | Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Tages- oder Nachtpflegestrukturen |  | 2019-01-01 | 2019-01-01 ([VS 2019-009](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/558/pdf_file)) |
