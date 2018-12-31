@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [916.350.2](916.350.2%20Verordnung%20%C3%BCber%20die%20Zulagen%20und%20die%20Datenerfassung%20im%20Milchbereich%20%28Milchpreisst%C3%BCtzungsverordnung%2C%20MSV%29.md) | Verordnung vom 25. Juni 2008 über die Zulagen und die Datenerfassung im Milchbereich (Milchpreisstützungsverordnung, MSV) | MSV | 2009-01-01 | 2015-01-01 ([AS 2014 4049](https://fedlex.data.admin.ch/eli/oc/2014/678)) |
+| [916.350.2](916.350.2%20Verordnung%20%C3%BCber%20die%20Zulagen%20und%20die%20Datenerfassung%20im%20Milchbereich%20%28Milchpreisst%C3%BCtzungsverordnung%2C%20MSV%29.md) | Verordnung vom 25. Juni 2008 über die Zulagen und die Datenerfassung im Milchbereich (Milchpreisstützungsverordnung, MSV) | MSV | 2009-01-01 | 2019-01-01 ([AS 2018 3955](https://fedlex.data.admin.ch/eli/oc/2018/634)) |
 | [916.350.3](916.350.3%20Verordnung%20f%C3%BCr%20den%20%C3%9Cbergang%20zur%20neuen%20Milchmarktordnung%20%28%C3%9Cbergangsverordnung%20Milch%29.md) | Verordnung vom 7. Dezember 1998 für den Übergang zur neuen Milchmarktordnung (Übergangsverordnung Milch) |  | 1999-05-01 | 2004-01-01 ([AS 2003 4941](https://fedlex.data.admin.ch/eli/oc/2003/732)) |
 | [916.350.4](916.350.4%20Verordnung%20%C3%BCber%20den%20Ausstieg%20aus%20der%20Milchkontingentierung%20%28VAMK%29.md) | Verordnung vom 10. November 2004 über den Ausstieg aus der Milchkontingentierung (VAMK) | VAMK | 2005-01-01 | 2008-05-01 ([AS 2008 373](https://fedlex.data.admin.ch/eli/oc/2008/98)) |
 | [916.351.0](916.351.0%20Milchpr%C3%BCfungsverordnung%20%28MiPV%29.md) | Milchprüfungsverordnung vom 20. Oktober 2010 (MiPV) | MiPV | 2011-01-01 | 2018-06-01 ([AS 2018 2069](https://fedlex.data.admin.ch/eli/oc/2018/292)) |
