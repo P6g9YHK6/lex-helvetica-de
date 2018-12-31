@@ -4,7 +4,7 @@ nr: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 short: "BVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/73a"
-version_date: "2016-01-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -15,11 +15,11 @@ source_format: "lexwork"
 
 (BVO)
 
-vom 24.09.2002 (Stand 01.01.2016)
+vom 24.09.2002 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 25 Absatz 4, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 2 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^preamble-1],
+gestützt auf die §§ 25 Absätze 4 und 6, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 2 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^preamble-1],
 
 auf Antrag des Finanzdepartementes,
 
@@ -322,11 +322,17 @@ beschliesst:
 
 - a. bis zum 45. Altersjahr: einen bis sechs Monatslöhne,
 - b. vom 46. bis 50. Altersjahr beziehungsweise ab dem 40. Altersjahr bei wenigstens 15 Dienstjahren: zwei bis neun Monatslöhne,
-- c. ab dem 51. Altersjahr: drei bis zwölf Monatslöhne.
+- c. ab dem 51. Altersjahr: drei bis 13 Monatslöhne, wobei sie nicht mehr Monatslöhne betragen darf, als das Arbeitsverhältnis bis zur Beendigung aus Altersgründen gemäss § 22 Absatz 1 des Personalgesetzes noch gedauert hätte.
 
-<sup>2</sup> In Ausnahmefällen kann die oberste Verwaltungsbehörde des Gemeinwesens vor Erreichen des 51. Altersjahres eine Abfindung von bis zu zwölf Monatslöhnen zusprechen.
+<sup>2</sup> In Ausnahmefällen kann die oberste Verwaltungsbehörde des Gemeinwesens vor Erreichen des 51. Altersjahres eine Abfindung von bis zu 13 Monatslöhnen zusprechen.
 
 <sup>3</sup> Die Ausrichtung einer Abfindung ist ausgeschlossen, wenn der oder dem wegen dauernder Arbeitsunfähigkeit entlassenen Angestellten keine Entschädigung gemäss § 24 der Personalverordnung ausgerichtet wird.
+
+### § 32a Rückforderung der Abfindung <a id="art-32a"></a>
+
+<sup>1</sup> Wird während der Abfindungsdauer ein neues Erwerbseinkommen beim Kanton oder bei den öffentlichen Schulen des Kantons und der Gemeinden erzielt, wird die Abfindung um dieses gekürzt. Davon ausgenommen sind Anstellungen, die maximal vier Wochen dauern.
+
+<sup>2</sup> Die Angestellten sind verpflichtet, das neue Erwerbseinkommen umgehend der Dienststelle Personal oder gegebenenfalls der zuständigen Stelle gemäss § 61 der Personalverordnung zu melden. Diese fordern bereits ausbezahlte Abfindungen gemäss Absatz 1 zurück.
 
 ### § 33 Dienstaltersgeschenk <a id="art-33"></a>
 
@@ -336,7 +342,7 @@ beschliesst:
 
 ### § 34 Dienstjahre <a id="art-34"></a>
 
-<sup>1</sup> Die Dienstjahre werden längstens bis zum 65. Altersjahr berücksichtigt. Wurde das Arbeitsverhältnis unterbrochen, werden die Dienstjahre vor dem Unterbruch mitgezählt.
+<sup>1</sup> Die Dienstjahre werden längstens bis zum Zeitpunkt der Beendigung des Arbeitsverhältnisses aus Altersgründen gemäss § 22 Absatz 1 des Personalgesetzes berücksichtigt. Wurde das Arbeitsverhältnis unterbrochen, werden die Dienstjahre vor dem Unterbruch mitgezählt.
 
 <sup>2</sup> Die bis zum 31. Dezember 1989 anrechenbaren Dienstjahre werden nach dem bis zu diesem Zeitpunkt gültigen Recht berechnet.
 
@@ -384,12 +390,12 @@ G 2002 379
 
 ## Anhänge
 
-- [Anhang 1: Zuordnung der beruflichen Tätigkeiten der Funktionsgruppen II und III zu den Funktionskategorien und Lohnklassen](https://srl.lu.ch/api/annex_document_dictionaries/492)
-- [Anhang 2: Einreihung der Funktionsgruppen Ia und Ib in die Lohnklassen](https://srl.lu.ch/api/annex_document_dictionaries/493)
-- [Anhang 2a: Einreihung der obersten Führungskader von öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften des Kantons](https://srl.lu.ch/api/annex_document_dictionaries/494)
-- [Anhang 3: Entschädigungen für Kommissionsmitglieder und für Angestellte im Nebenamt gemäss § 5 der Verordnung zum Personalgesetz sowie Stundenlöhne gemäss § 3 der Besoldungsordnung](https://srl.lu.ch/api/annex_document_dictionaries/495)
+- [Anhang 1: Zuordnung der beruflichen Tätigkeiten der Funktionsgruppen II und III zu den Funktionskategorien und Lohnklassen](https://srl.lu.ch/api/annex_document_dictionaries/1734)
+- [Anhang 2: Einreihung der Funktionsgruppen Ia und Ib in die Lohnklassen](https://srl.lu.ch/api/annex_document_dictionaries/1735)
+- [Anhang 2a: Einreihung der obersten Führungskader von öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften des Kantons](https://srl.lu.ch/api/annex_document_dictionaries/1736)
+- [Anhang 3: Entschädigungen für Kommissionsmitglieder und für Angestellte im Nebenamt gemäss § 5 der Verordnung zum Personalgesetz sowie Stundenlöhne gemäss § 3 der Besoldungsordnung](https://srl.lu.ch/api/annex_document_dictionaries/1737)
 - [Anhang 4: Ausser Kraft](#)
-- [Anhang 5: Funktionszulagen gemäss § 13 Absatz 4 der Besoldungsverordnung](https://srl.lu.ch/api/annex_document_dictionaries/497)
+- [Anhang 5: Funktionszulagen gemäss § 13 Absatz 4 der Besoldungsverordnung](https://srl.lu.ch/api/annex_document_dictionaries/1739)
 - [Anhang 6: Ausser Kraft](#)
 
 ## Änderungstabelle - nach Beschlussdatum
@@ -441,3 +447,8 @@ G 2002 379
 | 31.03.2015 | 01.07.2015 | § 14a | eingefügt | G 2015 116 |
 | 15.12.2015 | 01.01.2016 | Anhang 3 | Inhalt geändert | G 2015 367 |
 | 15.12.2015 | 01.01.2016 | Anhang 5 | Inhalt geändert | G 2015 367 |
+| 20.11.2018 | 01.01.2019 | Ingress | geändert | G 2018-073 |
+| 20.11.2018 | 01.01.2019 | § 32 Abs. 1, c. | geändert | G 2018-073 |
+| 20.11.2018 | 01.01.2019 | § 32 Abs. 2 | geändert | G 2018-073 |
+| 20.11.2018 | 01.01.2019 | § 32a | eingefügt | G 2018-073 |
+| 20.11.2018 | 01.01.2019 | § 34 Abs. 1 | geändert | G 2018-073 |
