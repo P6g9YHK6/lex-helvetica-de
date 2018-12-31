@@ -3,8 +3,8 @@ sr: "291"
 title: "Bundesgesetz vom 18. Dezember 1987 über das Internationale Privatrecht (IPRG)"
 short: "IPRG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20170401/de"
-version_date: "2017-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20190101/de"
+version_date: "2019-01-01"
 type: "Bundesgesetz"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (IPRG)
 
-vom 18. Dezember 1987 (Stand am 1. April 2017)
+vom 18. Dezember 1987 (Stand am 1. Januar 2019)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -722,7 +722,7 @@ Scheidung und Trennung unterstehen schweizerischem Recht.
 
 ## 3a. Kapitel:[^3a_kapitel_34_eingetragene_partnerschaft-1] Eingetragene Partnerschaft[^3a_kapitel_34_eingetragene_partnerschaft-2]
 
-[^3a_kapitel_34_eingetragene_partnerschaft-1]: Eingefügt durch Anhang Ziff. 17 des Partnerschaftsgesetzes vom 18. Juni 2004 (AS 
+[^3a_kapitel_34_eingetragene_partnerschaft-1]: Eingefügt durch Anhang Ziff. 17 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).  
 [^3a_kapitel_34_eingetragene_partnerschaft-2]: Fassung gemäss Ziff. I 5 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangsheiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185). 
 
 ### I. Anwendung des dritten Kapitels
@@ -941,7 +941,7 @@ Die nach Artikel 79 und 80 zuständigen schweizerischen Gerichte entscheiden ebe
 
 <sup>4</sup> Massnahmen, die in einem Staat ergangen sind, der nicht Vertragsstaat der in den Absätzen 1 und 2 erwähnten Übereinkommen ist, werden anerkannt, wenn sie im Staat des gewöhnlichen Aufenthalts des Kindes oder des Erwachsenen ergangen sind oder dort anerkannt werden.
 
-[^art_85-1]: Fassung gemäss Art. 15 des BG vom 21. Dez. 2007 über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen, in Kraft seit 1. Juli 2009 (AS 2009 3078; BBl 2007 2595). 
+[^art_85-1]: Fassung gemäss Art. 15 des BG vom 21. Dez. 2007 über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen, in Kraft seit 1. Juli 2009 (AS 2009 3077; BBl 2007 2595). 
 [^art_85-2]: SR 0.211.231.011 
 [^art_85-3]: SR 0.211.232.1 
 
@@ -1163,7 +1163,7 @@ Die Bestimmungen anderer Gesetze über dingliche Rechte an Schiffen, Luftfahrzeu
 
 - a. wenn sie im Staat ergangen sind, in dem der Beklagte seinen Wohnsitz hat; oder
 - b. wenn sie im Staat, in dem die Sache liegt, ergangen sind, sofern der Beklagte dort seinen gewöhnlichen Aufenthalt hatte.
-- c. …[^art_108-1]
+- c.[^art_108-1] …
 
 [^art_108-1]: Aufgehoben durch Art. 2 des BB vom 3. Okt. 2008 über die Genehmigung und die Umsetzung des Übereinkommens über die auf bestimmte Rechte an intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung, mit Wirkung seit 1. Jan. 2010 (AS 2009 6579; BBl 2006 9315). 
 
@@ -1856,7 +1856,7 @@ Werden die Geschäfte einer Gesellschaft, die nach ausländischem Recht gegründ
 
 [^art_163-1]: Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004 2617; BBl 2000 4337). 
 [^art_163-2]: SR 221.301 
-[^art_163-3]: SR 531 
+[^art_163-3]: [AS 1983 931, 1992 288 Anhang Ziff. 24, 1995 1018 1794, 1996 3371 Anhang 2 Ziff. 1, 
 
 #### 3. Fusion
 
@@ -1898,7 +1898,7 @@ Werden die Geschäfte einer Gesellschaft, die nach ausländischem Recht gegründ
 
 [^art_163c-1]: Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004 2617; BBl 2000 4337). 
 
-#### 4. Spaltung und Vermögensübertragung
+#### 4. Spaltung und Vermögens-
 
 ##### Art. 163d[^art_163d-1] <a id="art-163d"></a>
 
@@ -1928,7 +1928,7 @@ Werden die Geschäfte einer Gesellschaft, die nach ausländischem Recht gegründ
 [^art_164-3]: Fassung gemäss Anhang Ziff. 4 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
 [^art_164-4]: Fassung gemäss Anhang Ziff. 4 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969). 
 
-##### b. Betreibungsort und Gerichts-
+##### b. Betreibungsort und Gerichtsstand
 
 ###### Art. 164a[^art_164a-1] <a id="art-164a"></a>
 
@@ -1962,17 +1962,23 @@ Die Unterstellung einer ausländischen Gesellschaft unter eine andere ausländis
 
 ## 11. Kapitel: Konkurs und Nachlassvertrag
 
-### Art. 166 <a id="art-166"></a>
+### I. Anerkennung
 
-<sup>1</sup> Ein ausländisches Konkursdekret, das am Wohnsitz des Schuldners ergangen ist, wird auf Antrag der ausländischen Konkursverwaltung oder eines Konkursgläubigers anerkannt:
+#### Art. 166[^art_166-1] <a id="art-166"></a>
 
-- a. wenn das Dekret im Staat, in dem es ergangen ist, vollstreckbar ist;
-- b. wenn kein Verweigerungsgrund nach Artikel 27 vorliegt, und
-- c. wenn der Staat, in dem das Dekret ergangen ist, Gegenrecht hält.
+<sup>1</sup> Ein ausländisches Konkursdekret wird auf Antrag der ausländischen Konkursverwaltung, des Schuldners oder eines Konkursgläubigers anerkannt, wenn:
 
-<sup>2</sup> Hat der Schuldner eine Zweigniederlassung in der Schweiz, so ist ein Verfahren nach Artikel 50 Absatz 1 des Bundesgesetzes vom 11. April 1889[^art_166-1] über Schuldbetreibung- und Konkurs bis zur Rechtskraft des Kollokationsplanes nach Artikel 172 dieses Gesetzes zulässig.
+- a. das Dekret im Staat, in dem es ergangen ist, vollstreckbar ist;
+- b. kein Verweigerungsgrund nach Artikel 27 vorliegt; und
+- c. es ergangen ist: 1. im Wohnsitzstaat des Schuldners, oder
+- 2. im Staat des Mittelpunktes der hauptsächlichen Interessen des Schuldners, vorausgesetzt, dieser hatte im Zeitpunkt der Eröffnung des ausländischen Verfahrens seinen Wohnsitz nicht in der Schweiz.
 
-[^art_166-1]: SR 281.1 
+<sup>2</sup> Hat der Schuldner eine Zweigniederlassung in der Schweiz, so ist ein Verfahren nach Artikel 50 Absatz 1 des Bundesgesetzes vom 11. April 1889[^art_166-2] über Schuldbetreibung und Konkurs (SchKG) bis zur Veröffentlichung der Anerkennung nach Artikel 169 dieses Gesetzes zulässig.
+
+<sup>3</sup> Ist ein Verfahren nach Artikel 50 Absatz 1 SchKG bereits eröffnet und die Frist nach Artikel 250 SchKG nicht abgelaufen, so wird dieses Verfahren nach der Anerkennung des ausländischen Konkursdekrets eingestellt. Bereits angemeldete Forderungen werden nach Massgabe von Artikel 172 in den Kollokationsplan des Hilfskonkursverfahrens aufgenommen. Die aufgelaufenen Verfahrenskosten werden dem Hilfskonkursverfahren zugeschlagen.
+
+[^art_166-1]: Fassung gemäss Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125). 
+[^art_166-2]: SR 281.1 
 
 ### II. Verfahren
 
@@ -1980,19 +1986,23 @@ Die Unterstellung einer ausländischen Gesellschaft unter eine andere ausländis
 
 ##### Art. 167 <a id="art-167"></a>
 
-<sup>1</sup> Ein Antrag auf Anerkennung des ausländischen Konkursdekrets ist an das zuständige Gericht am Ort des Vermögens in der Schweiz zu richten. Artikel 29 ist sinngemäss anwendbar.
+<sup>1</sup> Hat der Schuldner in der Schweiz eine im Handelsregister eingetragene Zweigniederlassung, so ist der Antrag auf Anerkennung des ausländischen Konkursdekrets an das zuständige Gericht an ihrem Sitz zu richten. In allen anderen Fällen ist der Antrag an das Gericht am Ort des Vermögens in der Schweiz zu richten. Artikel 29 ist sinngemäss anwendbar.[^art_167-1]
 
-<sup>2</sup> Befindet sich Vermögen an mehreren Orten, so ist das zuerst angerufene Gericht zuständig.
+<sup>2</sup> Hat der Schuldner mehrere Zweigniederlassungen oder befindet sich Vermögen an mehreren Orten, so ist das zuerst angerufene Gericht zuständig.[^art_167-2]
 
 <sup>3</sup> Forderungen des Gemeinschuldners gelten als dort gelegen, wo der Schuldner des Gemeinschuldners seinen Wohnsitz hat.
+
+[^art_167-1]: Fassung gemäss Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125). 
+[^art_167-2]: Fassung gemäss Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125). 
 
 #### 2. Sichernde Massnahmen
 
 ##### Art. 168 <a id="art-168"></a>
 
-Sobald die Anerkennung des ausländischen Konkursdekrets beantragt ist, kann das Gericht auf Begehren des Antragstellers die sichernden Massnahmen nach den Artikeln 162–165 und 170 des Bundesgesetzes vom 11. April 1889[^art_168-1] über Schuldbetreibung und Konkurs anordnen.
+Sobald die Anerkennung des ausländischen Konkursdekrets beantragt ist, kann das Gericht auf Begehren des Antragstellers die sichernden Massnahmen nach den Artikeln 162–165 und 170 SchKG[^art_168-1] [^art_168-2] anordnen.
 
 [^art_168-1]: SR 281.1 
+[^art_168-2]: Ausdruck gemäss Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125). Die Änd. wurde im ganzen Text berücksichtigt. 
 
 #### 3. Veröffentlichung
 
@@ -2000,9 +2010,10 @@ Sobald die Anerkennung des ausländischen Konkursdekrets beantragt ist, kann das
 
 <sup>1</sup> Die Entscheidung über die Anerkennung des ausländischen Konkursdekrets wird veröffentlicht.
 
-<sup>2</sup> Diese Entscheidung wird dem Betreibungsamt, dem Konkursamt, dem Grundbuchamt und dem Handelsregister am Ort des Vermögens sowie gegebenenfalls dem eidgenössischen Institut für geistiges Eigentum[^art_169-1] mitgeteilt. Das Gleiche gilt für den Abschluss und die Einstellung des Konkursverfahrens sowie für den Widerruf des Konkurses.
+<sup>2</sup> Diese Entscheidung wird dem Betreibungsamt, dem Konkursamt, dem Grundbuchamt und dem Handelsregister am Ort des Vermögens sowie gegebenenfalls dem eidgenössischen Institut für geistiges Eigentum[^art_169-1] mitgeteilt. Das Gleiche gilt für den Abschluss und die Einstellung des Hilfskonkursverfahrens, für den Widerruf des Konkurses sowie für den Verzicht auf die Durchführung eines Hilfskonkursverfahrens.[^art_169-2]
 
 [^art_169-1]: Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. 
+[^art_169-2]: Fassung des Satzes gemäss Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125). 
 
 ### III. Rechtsfolgen
 
@@ -2014,15 +2025,20 @@ Sobald die Anerkennung des ausländischen Konkursdekrets beantragt ist, kann das
 
 <sup>2</sup> Die Fristen nach schweizerischem Recht beginnen mit der Veröffentlichung der Entscheidung über die Anerkennung.
 
-<sup>3</sup> Es wird weder eine Gläubigerversammlung noch ein Gläubigerausschuss gebildet.
+<sup>3</sup> Der Konkurs wird im summarischen Verfahren durchgeführt, sofern nicht die ausländische Konkursverwaltung oder ein Gläubiger nach Artikel 172 Absatz 1 vor der Verteilung des Erlöses beim Konkursamt das ordentliche Verfahren verlangt und für die voraussichtlich ungedeckten Kosten hinreichende Sicherheit leistet.[^art_170-1]
+
+[^art_170-1]: Fassung gemäss Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125). 
 
 #### 2. Anfechtungsklage
 
 ##### Art. 171 <a id="art-171"></a>
 
-Die Anfechtungsklage untersteht den Artikeln 285–292 des Bundesgesetzes vom 11. April 1889[^art_171-1] über Schuldbetreibung und Konkurs. Sie kann auch durch die ausländische Konkursverwaltung oder durch einen dazu berechtigten Konkursgläubiger erhoben werden.
+<sup>1</sup> Die Anfechtungsklage untersteht den Artikeln 285–292 SchKG[^art_171-1]. Sie kann auch durch die ausländische Konkursverwaltung oder durch einen dazu berechtigten Konkursgläubiger erhoben werden.
+
+<sup>2</sup> Massgebend für die Berechnung der Fristen nach den Artikeln 285–288a und 292 SchKG ist der Zeitpunkt der ausländischen Konkurseröffnung.[^art_171-2]
 
 [^art_171-1]: SR 281.1 
+[^art_171-2]: Eingefügt durch Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125). 
 
 #### 3. Kollokationsplan
 
@@ -2030,15 +2046,17 @@ Die Anfechtungsklage untersteht den Artikeln 285–292 des Bundesgesetzes vom 11
 
 <sup>1</sup> In den Kollokationsplan werden nur aufgenommen:
 
-- a. die pfandversicherten Forderungen nach Artikel 219 des Bundesgesetzes vom 11. April 1889[^art_172-1] über Schuldbetreibung und Konkurs; und
-- b.[^art_172-2] die nicht pfandgesicherten, aber privilegierten Forderungen von Gläubigern mit Wohnsitz in der Schweiz.
+- a. die pfandgesicherten Forderungen nach Artikel 219 SchKG[^art_172-1];
+- b. die nicht pfandgesicherten, aber privilegierten Forderungen von Gläubigern mit Wohnsitz in der Schweiz; und
+- c. die Forderungen aus Verbindlichkeiten, die auf Rechnung einer im Handelsregister eingetragenen Zweigniederlassung des Schuldners eingegangen worden sind.[^art_172-2]
 
-<sup>2</sup> Zur Kollokationsklage nach Artikel 250 des Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkurs sind nur Gläubiger nach Absatz 1 berechtigt.
+<sup>2</sup> Zur Kollokationsklage nach Artikel 250 SchKG sind nur Gläubiger nach Absatz 1 sowie die ausländische Konkursverwaltung berechtigt.[^art_172-3]
 
 <sup>3</sup> Ist ein Gläubiger in einem ausländischen Verfahren, das mit dem Konkurs in Zusammenhang steht, teilweise befriedigt worden, so ist dieser Teil nach Abzug der ihm entstandenen Kosten im schweizerischen Verfahren auf die Konkursdividende anzurechnen.
 
 [^art_172-1]: SR 281.1 
-[^art_172-2]: Fassung gemäss Anhang Ziff. 22 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1). 
+[^art_172-2]: Fassung gemäss Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125). 
+[^art_172-3]: Fassung gemäss Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125). 
 
 #### 4. Verteilung
 
@@ -2056,18 +2074,50 @@ Die Anfechtungsklage untersteht den Artikeln 285–292 des Bundesgesetzes vom 11
 
 ###### Art. 174 <a id="art-174"></a>
 
-<sup>1</sup> Wird der ausländische Kollokationsplan nicht anerkannt, so ist ein Überschuss an die Gläubiger der dritten Klasse mit Wohnsitz in der Schweiz gemäss Artikel 219 Absatz 4 des Bundesgesetzes vom 11. April 1889[^art_174-1] über Schuldbetreibung und Konkurs zu verteilen.[^art_174-2]
+<sup>1</sup> Wird der ausländische Kollokationsplan nicht anerkannt, so ist ein Überschuss an die Gläubiger der dritten Klasse mit Wohnsitz in der Schweiz gemäss Artikel 219 Absatz 4 SchKG[^art_174-1] zu verteilen.[^art_174-2]
 
 <sup>2</sup> Das Gleiche gilt, wenn der Kollokationsplan nicht innert der vom Richter angesetzten Frist zur Anerkennung vorgelegt wird.
 
-[^art_174-1]: SR 281.1 
+[^art_174-1]: SR 281.1
 [^art_174-2]: Fassung gemäss Anhang Ziff. 22 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1). 
+
+#### 5. Verzicht auf Durchführung eines Hilfskonkursverfahrens
+
+##### Art. 174a[^art_174a-1] <a id="art-174a"></a>
+
+<sup>1</sup> Auf Antrag der ausländischen Konkursverwaltung kann auf die Durchführung eines Hilfskonkursverfahrens verzichtet werden, wenn keine Forderungen nach Artikel 172 Absatz 1 angemeldet wurden.
+
+<sup>2</sup> Haben Gläubiger, die ihren Wohnsitz in der Schweiz haben, andere als die in Artikel 172 Absatz 1 erwähnten Forderungen angemeldet, so kann das Gericht auf die Durchführung eines Hilfskonkursverfahrens verzichten, wenn die Forderungen dieser Gläubiger im ausländischen Verfahren angemessen berücksichtigt werden. Diese Gläubiger werden angehört.
+
+<sup>3</sup> Das Gericht kann den Verzicht mit Bedingungen und Auflagen versehen.
+
+<sup>4</sup> Wird auf die Durchführung eines Hilfskonkursverfahrens verzichtet, so darf die ausländische Konkursverwaltung unter Beachtung des schweizerischen Rechts sämtliche Befugnisse ausüben, die ihr nach dem Recht des Staates der Konkurseröffnung zustehen; sie darf insbesondere Vermögenswerte ins Ausland verbringen und Prozesse führen. Diese Befugnisse umfassen nicht die Vornahme hoheitlicher Handlungen, die Anwendung von Zwangsmitteln oder das Recht, Streitigkeiten zu entscheiden.
+
+[^art_174a-1]: Eingefügt durch Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125). 
+
+### IIIbis. Koordination
+
+#### Art. 174b[^art_174b-1] <a id="art-174b"></a>
+
+Bei Verfahren, die in einem sachlichen Zusammenhang stehen, können die beteiligten Behörden und Organe ihre Handlungen untereinander sowie mit ausländischen Behörden und Organen koordinieren.
+
+[^art_174b-1]: Eingefügt durch Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125). 
+
+### IIIter. Anerkennung ausländischer Entscheidungen über Anfechtungsansprüche und ähnlicher Entscheidungen
+
+#### Art. 174c[^art_174c-1] <a id="art-174c"></a>
+
+Ausländische Entscheidungen über Anfechtungsansprüche und andere gläubigerschädigende Handlungen, die in einem engen Zusammenhang mit einem in der Schweiz anerkannten Konkursdekret stehen, werden nach den Artikeln 25–27 anerkannt, wenn sie im Ursprungsstaat des Konkursdekrets ergangen sind oder in diesem Staat anerkannt werden und der Beklagte seinen Wohnsitz nicht in der Schweiz hatte.
+
+[^art_174c-1]: Eingefügt durch Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125). 
 
 ### IV. Anerkennung ausländischer Nachlassverträge und ähnlicher Verfahren
 
 #### Art. 175 <a id="art-175"></a>
 
-Eine von der zuständigen ausländischen Behörde ausgesprochene Genehmigung eines Nachlassvertrages oder eines ähnlichen Verfahrens wird in der Schweiz anerkannt. Die Artikel 166–170 gelten sinngemäss. Die Gläubiger mit Wohnsitz in der Schweiz werden angehört.
+Eine von der zuständigen ausländischen Behörde ausgesprochene Genehmigung eines Nachlassvertrages oder eines ähnlichen Verfahrens wird in der Schweiz anerkannt. Die Artikel 166–170 und 174a– 174c gelten sinngemäss.[^art_175-1] Die Gläubiger mit Wohnsitz in der Schweiz werden angehört.
+
+[^art_175-1]: Fassung des Satzes gemäss Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125). 
 
 ## 12. Kapitel: Internationale Schiedsgerichtsbarkeit
 
@@ -2083,7 +2133,7 @@ Eine von der zuständigen ausländischen Behörde ausgesprochene Genehmigung ein
 
 <sup>3</sup> Der Sitz des Schiedsgerichts wird von den Parteien oder der von ihnen benannten Schiedsgerichtsinstitution, andernfalls von den Schiedsrichtern bezeichnet.
 
-[^art_176-1]: SR 272 
+[^art_176-1]: SR 272
 [^art_176-2]: Fassung gemäss Anhang 1 Ziff. II 18 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221). 
 
 ### II. Schiedsfähigkeit
@@ -2116,7 +2166,7 @@ Eine von der zuständigen ausländischen Behörde ausgesprochene Genehmigung ein
 
 <sup>3</sup> Ist ein staatlicher Richter mit der Ernennung eines Schiedsrichters betraut, so muss er diesem Begehren stattgeben, es sei denn, eine summarische Prüfung ergebe, dass zwischen den Parteien keine Schiedsvereinbarung besteht.
 
-[^art_179-1]: SR 272 
+[^art_179-1]: SR 272
 [^art_179-2]: Fassung gemäss Anhang 1 Ziff. II 18 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221). 
 
 #### 2. Ablehnung eines Schiedsrichters
@@ -2302,7 +2352,7 @@ Die Aufhebung und Änderung des geltenden Bundesrechts stehen im Anhang; dieser 
 
 Für Klagen oder Begehren, die beim Inkrafttreten dieses Gesetzes in erster Instanz hängig sind, bestimmt sich das anwendbare Recht nach diesem Gesetz.
 
-##### 3. Anerkennung und Voll-
+##### 3. Anerkennung und Vollstreckung ausländischer Entscheidungen
 
 ###### Art. 199 <a id="art-199"></a>
 
@@ -2341,8 +2391,10 @@ Es werden aufgehoben:
 
 <sup>1994</sup> 1634 Ziff. I 8.1 2876, 1995 146 Ziff. II 1 4356, 1997 2372 2394, 1998 1582. AS 1999 2262 Art. 120 Bst. a]. Heute: BG vom 26. Juni 1998 (SR 142.31). 
 
-Datum des Inkrafttretens: 1. Januar 1989105
+<sup>2001</sup> 1439, 2006 2197 Anhang Ziff. 48, 2010 1881 Anhang 1 Ziff. II 18, 2012 3655 Ziff. I 15. AS 2017 3097 Anhang 2 Ziff. I]. Siehe heute: das Landesversorgungsgesetz vom 17. Juni 2016 (SR 531). 
 
-<sup>105</sup> BRB vom 27. Okt. 1988 
+Datum des Inkrafttretens: 1. Januar 1989117
 
-<sup>112</sup> Die Änderungen können unter AS 1988 1776 konsultiert werden.
+<sup>117</sup> BRB vom 27. Okt. 1988 
+
+<sup>124</sup> Die Änderungen können unter AS 1988 1776 konsultiert werden.
