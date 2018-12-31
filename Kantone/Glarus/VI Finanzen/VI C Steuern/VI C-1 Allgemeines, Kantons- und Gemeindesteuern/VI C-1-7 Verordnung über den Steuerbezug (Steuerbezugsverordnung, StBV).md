@@ -4,7 +4,7 @@ nr: "VI C/1/7"
 title: "Verordnung über den Steuerbezug"
 short: "Steuerbezugsverordnung, StBV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-C.1.7"
-version_date: "2015-01-01"
+version_date: "2019-01-01"
 type: "Dekret"
 adopted: "2000-11-22"
 in_force_since: "2001-01-01"
@@ -13,7 +13,9 @@ source_format: "lexwork"
 
 # Verordnung über den Steuerbezug
 
-Vom 22.11.2000 (Stand 01.01.2015)
+(Steuerbezugsverordnung, StBV)
+
+Vom 22.11.2000 (Stand 01.01.2019)
 
 Der Landrat,
 
@@ -25,13 +27,13 @@ verordnet:
 
 ## Art. 1 Fälligkeitstermine periodische Steuern <a id="art-1"></a>
 
-<sup>1</sup> Der Bezug des in der provisorischen oder endgültigen Steuerrechnung ausgewiesenen Betrages erfolgt in drei Raten per 1. Juni, 1. September und 1. Dezember mit jeweils 30 Tagen Zahlungsfrist.
+<sup>1</sup> Der Bezug des in der provisorischen Rechnung ausgewiesenen Betrages erfolgt in drei Raten per 1. Juni, 1. September und 1. Dezember mit jeweils 30 Tagen Zahlungsfrist.
 
 <sup>2</sup> …
 
 ## Art. 2 Fälligkeitstermine nicht periodische Steuern <a id="art-2"></a>
 
-<sup>1</sup> Vorbehältlich der besonderen Bestimmungen über die Grundstückgewinnsteuer (Art. 108 Abs. 3 StG) sowie über die Erbschafts- und Schenkungssteuer (Art. 123 StG) werden nicht periodische Steuern im Sinne der Artikel 35, 36, 40 und 75 StG mit der Zustellung der definitiven, auf der Einschätzung beruhenden Steuerrechnung fällig.
+<sup>1</sup> Vorbehältlich der besonderen Bestimmungen über die Grundstückgewinnsteuer (Art. 108 Abs. 3 StG) sowie über die Erbschafts- und Schenkungssteuer (Art. 123 StG) werden nicht periodische Steuern im Sinne der Artikel 35, 36, 40 und 75 StG mit der Zustellung der definitiven Rechnung fällig.
 
 <sup>2</sup> Die Zahlungsfrist beträgt 30 Tage nach Eintritt der Fälligkeit. Allfällige Rechtsmittelverfahren hemmen die Zahlungsfrist nicht.
 
@@ -60,7 +62,7 @@ verordnet:
 <sup>2</sup> Mit der Schlussabrechnung werden Ausgleichszinsen im Sinne von Artikel 190 Absatz 3 StG berechnet:
 
 - a. zu Gunsten der Steuerpflichtigen auf zuviel bezahlten Steuerbeträgen, die sie aufgrund von provisorischen Rechnungen bis zur Schlussabrechnung bezahlt haben, oder
-- b. zu Lasten der Steuerpflichtigen auf zu wenig bezahlten Steuerbeträgen aufgrund der definitiven Schlussabrechnung.
+- b. zu Lasten der Steuerpflichtigen auf zu wenig bezahlten Steuerbeträgen, die sie aufgrund von provisorischen Rechnungen bis zur Schlussabrechnung bezahlt haben.
 
 <sup>3</sup> …
 
@@ -70,13 +72,21 @@ verordnet:
 
 <sup>2</sup> Bei Beginn der Steuerpflicht nach dem 31. Dezember des Vorjahres gilt der 30. September gemäss Absatz 1 als Verfalltag, sofern bis zum 30. Juni eine provisorische Rechnung zugestellt wird. In den übrigen Fällen verschiebt sich der Verfalltag auf den 31. Dezember des laufenden Kalenderjahres.
 
+## Art. 7a Verrechnung <a id="art-7a"></a>
+
+<sup>1</sup> Rückzahlbare Steuerbeträge können mit sämtlichen Forderungen verrechnet werden, für deren Bezug die kantonale Steuerverwaltung zuständig ist.
+
+<sup>2</sup> Die Verrechnung erfolgt zunächst mit gleichen Gegenforderungen.
+
+<sup>3</sup> Eine Rückzahlung von Guthaben erfolgt grundsätzlich nur in Ausnahmefällen, insbesondere im Todesfall, bei Wegzug aus dem Kanton, aussergewöhnlich hohen Verrechnungssteuerguthaben oder Heirat.
+
 ## Art. 8 Ablieferung der Gemeindesteuern <a id="art-8"></a>
 
 <sup>1</sup> Die Ablieferung der vereinnahmten Steuern an die politischen Gemeinden und Kirchgemeinden erfolgt per Ende Januar, April, Juli und Oktober.
 
-## Art. 9 Ablieferung der Gemeindesteuern bei den Spezialsteuern <a id="art-9"></a>
+## Art. 9 Ablieferung der Grundstückgewinnsteuer und Quellensteuer <a id="art-9"></a>
 
-<sup>1</sup> Der Anteil an der Grundstückgewinnsteuer, den Nach- und Strafsteuern sowie der Quellensteuer wird den Gemeinden bis spätestens Ende Januar des dem Zahlungseingang folgenden Jahres überwiesen.
+<sup>1</sup> Der Anteil an der Grundstückgewinnsteuer und Quellensteuer wird den Gemeinden bis spätestens Ende Januar des dem Zahlungseingang folgenden Jahres überwiesen.
 
 ## Art. 10 Quellensteuern <a id="art-10"></a>
 
@@ -103,11 +113,7 @@ verordnet:
 
 <sup>1</sup> Die Schlussabrechnung mit den Gemeinden über Steuern, Zinsen und Skonti sowie über deren Aufteilung zwischen Kanton und Gemeinden über das abgelaufene Steuerjahr erfolgt bis spätestens Ende Februar des folgenden Jahres.
 
-## Art. 12 Bezugsregister <a id="art-12"></a>
-
-<sup>1</sup> Die kantonale Steuerverwaltung legt für die periodischen Steuern ein Bezugsregister an.
-
-<sup>2</sup> Die Gemeinden melden der kantonalen Steuerverwaltung nach deren Weisungen die in ihrem Gebiet wohnhaften Personen, welche die Feuerwehrpflichtersatzabgabe zu entrichten haben, sowie die natürlichen Personen, die einer der beiden Landeskirchen angehören.
+## Art. 12 … <a id="art-12"></a>
 
 ## Art. 13 Aufhebung bisherigen Rechts, Übergangsrecht und Inkrafttreten <a id="art-13"></a>
 
@@ -130,3 +136,11 @@ SBE XI/8 493
 | 25.06.2014 | 01.01.2015 | Art. 3 Abs. 2 | aufgehoben | SBE 2014 48 |
 | 25.06.2014 | 01.01.2015 | Art. 6 Abs. 1 | aufgehoben | SBE 2014 48 |
 | 25.06.2014 | 01.01.2015 | Art. 6 Abs. 3 | aufgehoben | SBE 2014 48 |
+| 13.02.2019 | 01.01.2019 | Erlasstitel | geändert | SBE 2019 04 |
+| 13.02.2019 | 01.01.2019 | Art. 1 Abs. 1 | geändert | SBE 2019 04 |
+| 13.02.2019 | 01.01.2019 | Art. 2 Abs. 1 | geändert | SBE 2019 04 |
+| 13.02.2019 | 01.01.2019 | Art. 6 Abs. 2, b. | geändert | SBE 2019 04 |
+| 13.02.2019 | 01.01.2019 | Art. 7a | eingefügt | SBE 2019 04 |
+| 13.02.2019 | 01.01.2019 | Art. 9 | Sachüberschrift geänd. | SBE 2019 04 |
+| 13.02.2019 | 01.01.2019 | Art. 9 Abs. 1 | geändert | SBE 2019 04 |
+| 13.02.2019 | 01.01.2019 | Art. 12 | aufgehoben | SBE 2019 04 |
