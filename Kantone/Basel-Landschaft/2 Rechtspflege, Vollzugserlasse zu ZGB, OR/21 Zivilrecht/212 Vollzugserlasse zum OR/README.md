@@ -10,4 +10,4 @@
 |---|---|---|---|---|
 | [212](212%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Obligationenrechts%20%28EG%20OR%29.md) | Gesetz über die Einführung des Obligationenrechts | EG OR | 2003-04-01 | 2014-01-01 |
 | [212.31](212.31%20Normalarbeitsvertrag%20f%C3%BCr%20landwirtschaftliche%20Arbeitnehmer%20%28NAV%20LW%29.md) | Normalarbeitsvertrag für landwirtschaftliche Arbeitnehmer | NAV LW | 1998-01-01 | 2007-01-01 |
-| [212.34](212.34%20Verordnung%20%C3%BCber%20den%20Normalarbeitsvertrag%20f%C3%BCr%20Hauspersonal.md) | Verordnung über den Normalarbeitsvertrag für Hauspersonal |  | 2002-01-01 | 2015-01-01 ([BL 2014.107](https://bl.clex.ch/api/de/change_documents/file_dictionaries/114/pdf_file)) |
+| [212.34](212.34%20Verordnung%20%C3%BCber%20den%20Normalarbeitsvertrag%20f%C3%BCr%20Hauspersonal.md) | Verordnung über den Normalarbeitsvertrag für Hauspersonal |  | 2002-01-01 | 2019-01-01 ([BL 2018.040](https://bl.clex.ch/api/de/change_documents/file_dictionaries/469/pdf_file)) |
