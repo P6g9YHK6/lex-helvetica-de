@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [369.200](369.200%20Reglement%20f%C3%BCr%20den%20Betrieb%20einer%20Tierk%C3%B6rpersammelstelle%20%28TKS%29.md) | Reglement für den Betrieb einer Tierkörpersammelstelle (TKS) |  | 1999-06-27 | 2012-05-17 |
-| [369.400](369.400%20Beschluss%20des%20Regierungsrates%20betreffend%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Ben%C3%BCtzung%20der%20Tierk%C3%B6rpersammelstelle%E2%80%A6.md) | Beschluss des Regierungsrates betreffend die Gebühren für die Benützung der Tierkörpersammelstelle (TKS) des Veterinäramtes des Kantons Basel-Stadt |  | 2005-07-01 | 2009-07-01 |
+| [369.400](369.400%20Beschluss%20des%20Regierungsrates%20betreffend%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Ben%C3%BCtzung%20der%20Tierk%C3%B6rpersammelstelle%E2%80%A6.md) | Beschluss des Regierungsrates betreffend die Gebühren für die Benützung der Tierkörpersammelstelle (TKS) des Veterinäramtes des Kantons Basel-Stadt |  | 2005-07-01 | 2019-01-01 ([BS 2018-149](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/624/pdf_file)) |
