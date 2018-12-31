@@ -3,7 +3,7 @@ canton: "LU"
 nr: "865b"
 title: "Verordnung zum Bundesgesetz über die Unfallversicherung"
 link: "https://srl.lu.ch/app/de/texts_of_law/865b"
-version_date: "2013-06-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "1983-09-09"
 in_force_since: "2004-04-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum Bundesgesetz über die Unfallversicherung
 
-vom 09.09.1983 (Stand 01.06.2013)
+vom 09.09.1983 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -39,11 +39,11 @@ beschliesst:
 [^art_1-1]: SR [832.20](https://db.clex.ch/link/Bund/832.20/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_1-2]: SR [832.202](https://db.clex.ch/link/Bund/832.202/de). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
-### § 2 Dienststelle Wirtschaft und Arbeit <a id="art-2"></a>
+### § 2 Geschäftsfeld Wirtschaft und Arbeit <a id="art-2"></a>
 
-<sup>1</sup> Die Dienststelle Wirtschaft und Arbeit verhindert die Benützung von gefährlichen Räumen oder Einrichtungen und verfügt die Beschlagnahme von Stoffen und Gegenständen, nötigenfalls unter Beizug anderer kantonaler Dienststellen (Art. 86 Abs. 2 UVG).
+<sup>1</sup> Das Geschäftsfeld Wirtschaft und Arbeit des Sozialversicherungszentrums verhindert die Benützung von gefährlichen Räumen oder Einrichtungen und verfügt die Beschlagnahme von Stoffen und Gegenständen, nötigenfalls unter Beizug kantonaler Dienststellen (Art. 86 Abs. 2 UVG).
 
-<sup>2</sup> In besonders schweren Fällen schliesst die Dienststelle Wirtschaft und Arbeit den Betrieb bis zur Behebung des sicherheitswidrigen Zustandes (Art. 86 Abs. 2 UVG).
+<sup>2</sup> In besonders schweren Fällen schliesst das Geschäftsfeld Wirtschaft und Arbeit des Sozialversicherungszentrums den Betrieb bis zur Behebung des sicherheitswidrigen Zustandes (Art. 86 Abs. 2 UVG).
 
 ### § 3 … <a id="art-3"></a>
 
@@ -55,7 +55,7 @@ beschliesst:
 
 ### § 5 Auskunftsstellen <a id="art-5"></a>
 
-<sup>1</sup> Alle Behörden und Dienststellen des Kantons und der Gemeinden erteilen den Versicherern auf Antrag die zur Ermittlung des Unfalltatbestandes erforderlichen Auskünfte im Rahmen ihrer Zuständigkeit (Art. 54 UVV).
+<sup>1</sup> Alle Behörden und Dienststellen des Kantons und der Gemeinden sowie das Geschäftsfeld Wirtschaft und Arbeit des Sozialversicherungszentrums erteilen den Versicherern auf Antrag die zur Ermittlung des Unfalltatbestandes erforderlichen Auskünfte im Rahmen ihrer Zuständigkeit (Art. 54 UVV).
 
 ## 2 Verfahren und Rechtspflege
 
@@ -96,3 +96,7 @@ G 1984 135
 | 23.03.2004 | 01.04.2004 | § 5 | geändert | G 2004 248 |
 | 30.04.2013 | 01.06.2013 | § 6 | geändert | G 2013 187 |
 | 30.04.2013 | 01.06.2013 | § 7 | geändert | G 2013 187 |
+| 20.11.2018 | 01.01.2019 | § 2 | Titel geändert | G 2018-088 |
+| 20.11.2018 | 01.01.2019 | § 2 Abs. 1 | geändert | G 2018-088 |
+| 20.11.2018 | 01.01.2019 | § 2 Abs. 2 | geändert | G 2018-088 |
+| 20.11.2018 | 01.01.2019 | § 5 Abs. 1 | geändert | G 2018-088 |
