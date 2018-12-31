@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [497.100](497.100%20Gesetz%20%C3%BCber%20den%20Denkmalschutz.md) | Gesetz über den Denkmalschutz |  | 2005-03-06 | 2014-01-26 |
-| [497.110](497.110%20Verordnung%20betreffend%20die%20Denkmalpflege%20%28Denkmalpflegeverordnung%2C%20DPV%29.md) | Verordnung betreffend die Denkmalpflege | Denkmalpflegeverordnung, DPV | 1997-07-24 | 2017-02-26 |
+| [497.110](497.110%20Verordnung%20betreffend%20die%20Denkmalpflege%20%28Denkmalpflegeverordnung%2C%20DPV%29.md) | Verordnung betreffend die Denkmalpflege | Denkmalpflegeverordnung, DPV | 1997-07-24 | 2019-01-01 ([BS 2018-061](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/542/pdf_file)) |
 | [497.120](497.120%20Verordnung%20betreffend%20die%20kantonale%20Arch%C3%A4ologie%20%28AV%29.md) | Verordnung betreffend die kantonale Archäologie | AV | 2009-01-01 | 2009-01-01 |
 | [497.150](497.150%20Richtlinien%20der%20Kommission%20f%C3%BCr%20Denkmalsubventionen.md) | Richtlinien der Kommission für Denkmalsubventionen |  | 1996-03-21 | 2018-11-15 ([BS 2018-123](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/596/pdf_file)) |
 | [497.300](497.300%20Denkmalverzeichnis.md) | Denkmalverzeichnis |  | 2005-07-17 | 2018-10-25 ([BS 2018-111](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/588/pdf_file)) |
