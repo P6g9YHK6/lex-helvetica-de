@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [122.70.12](122.70.12%20Reglement%20%C3%BCber%20die%20Arbeitszeit%20des%20Staatspersonals.md) | Reglement über die Arbeitszeit des Staatspersonals |  | 2003-01-01 | 2010-01-01 ([FR 2009_069](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/425/pdf_file)) |
 | [122.70.13](122.70.13%20Verordnung%20%C3%BCber%20die%20Weiterbildung%20des%20Staatspersonals%20%28AWBV%29.md) | Verordnung über die Weiterbildung des Staatspersonals | AWBV | 2013-01-01 | 2015-06-01 ([FR 2015_076](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4285/pdf_file)) |
 | [122.70.14](122.70.14%20Verordnung%20%C3%BCber%20Mobbing%2C%20sexuelle%20Bel%C3%A4stigung%20und%20zwischenmenschliche%20Probleme%20am%20Arbeitsplatz%20%28MobV%29.md) | Verordnung über Mobbing, sexuelle Belästigung und zwischenmenschliche Probleme am Arbeitsplatz | MobV | 2016-07-01 | 2016-07-01 ([FR 2015_140](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4425/pdf_file)) |
+| [122.70.15](122.70.15%20Verordnung%20%C3%BCber%20den%20Espace%20Gesundheit-Soziales.md) | Verordnung über den Espace Gesundheit-Soziales |  | 2019-01-01 | 2019-01-01 ([FR 2018_129](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5357/pdf_file)) |
 | [122.70.17](122.70.17%20Verordnung%20%C3%BCber%20die%20%C3%9Cberwachung%20der%20Nutzung%20des%20Internets%20durch%20das%20Staatspersonal.md) | Verordnung über die Überwachung der Nutzung des Internets durch das Staatspersonal |  | 2002-10-01 | 2015-02-01 ([FR 2015_001](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4127/pdf_file)) |
 | [122.70.18](122.70.18%20Verordnung%20%C3%BCber%20den%20Unterst%C3%BCtzungsbeitrag%20an%20die%20Personalverb%C3%A4nde.md) | Verordnung über den Unterstützungsbeitrag an die Personalverbände |  | 2007-01-01 | 2007-01-01 ([FR 2006_168](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2135/pdf_file)) |
 | [122.70.22](122.70.22%20Reglement%20%C3%BCber%20die%20Rechtsmittel%20im%20Bereiche%20der%20periodischen%20Qualifikation%20des%20Staatspersonals.md) | Reglement über die Rechtsmittel im Bereiche der periodischen Qualifikation des Staatspersonals |  | 2003-01-01 | 2003-01-01 |
