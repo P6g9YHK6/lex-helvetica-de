@@ -4,7 +4,7 @@ nr: "25a"
 title: "Verordnung zum Registergesetz"
 short: "Registerverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/25a"
-version_date: "2018-01-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "2009-11-27"
 in_force_since: "2010-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Registerverordnung)
 
-vom 27.11.2009 (Stand 01.01.2018)
+vom 27.11.2009 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -42,6 +42,12 @@ beschliesst:
 - c. die Gebäudeversicherung Luzern[^art_2-1].
 
 [^art_2-1]: Gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247), wurde die Bezeichnung «Gebäudeversicherung des Kantons Luzern» durch «Gebäudeversicherung Luzern» ersetzt.
+
+## § 3a Mehrjahresprogramm <a id="art-3a"></a>
+
+<sup>1</sup> Die zentrale Statistikstelle des Kantons erarbeitet in Zusammenarbeit mit den Gemeinden und den für die kantonalen Register verantwortlichen Stellen und nach Anhören der interessierten Kreise sowie in Koordination mit dem Bundesamt für Statistik für jede Legislaturperiode in einem Mehrjahresprogramm eine vierjährige Leistungsplanung. Diese ist durch den Regierungsrat zu beschliessen.
+
+<sup>2</sup> Im Mehrjahresprogramm werden die mittelfristigen Entwicklungsschwerpunkte und Leistungsziele bestimmt, um die Aktualität, die Richtigkeit und die Vollständigkeit der Register sicherzustellen sowie die technischen Voraussetzungen für den Aufbau und den Betrieb der kantonalen Register festzulegen, und die geplanten Finanzierungsbeiträge des Kantons festgehalten.
 
 ## § 3 Nachführung des kantonalen Betriebs- und Unternehmensregisters <a id="art-3"></a>
 
@@ -93,6 +99,12 @@ beschliesst:
 
 <sup>4</sup> Die zentrale Statistikstelle des Kantons stellt den Gemeinden die von ihnen zu tragenden Kosten in Rechnung.
 
+## § 7a Abgeltung <a id="art-7a"></a>
+
+<sup>1</sup> Der Kanton trägt die Kosten der zentralen Statistikstelle für die Aufgaben der Registerharmonisierung und der Führung der kantonalen Register, soweit diese nicht durch Gebühren gedeckt werden.
+
+<sup>2</sup> Die Leistungsvereinbarung berücksichtigt bei der Abgeltung insbesondere die Kosten für den laufenden Betrieb sowie die Kosten für die Optimierung der Einwohnerregister und der kantonalen Register sowie die dafür erforderliche Koordination und Beratung von Verwaltungsorganen des Bundes, der Kantone, der Gemeinden und von Dritten.
+
 ## § 8 Inkrafttreten <a id="art-8"></a>
 
 <sup>1</sup> Die Verordnung tritt am 1. Januar 2010 in Kraft. Sie ist zu veröffentlichen.
@@ -101,9 +113,9 @@ G 2009 431
 
 ## Anhänge
 
-- [Anhang 1: Zugriffsberechtigungen kantonale Einwohnerplattform (§ 9 Registergesetz; § 4 Registerverordnung)](https://srl.lu.ch/api/annex_document_dictionaries/1202)
-- [Anhang 2: Zugriffsberechtigungen kantonales Gebäude- und Wohnungsregister (§ 10 Registergesetz, § 4 Registerverordnung)](https://srl.lu.ch/api/annex_document_dictionaries/1203)
-- [Anhang 3: Zugriffsberechtigungen kantonales Betriebs- und Unternehmensregister (§ 11 Registergesetz, § 4 Registerverordnung)](https://srl.lu.ch/api/annex_document_dictionaries/1204)
+- [Anhang 1: Zugriffsberechtigungen kantonale Einwohnerplattform (§ 9 Registergesetz; § 4 Registerverordnung)](https://srl.lu.ch/api/annex_document_dictionaries/1866)
+- [Anhang 2: Zugriffsberechtigungen kantonales Gebäude- und Wohnungsregister (§ 10 Registergesetz, § 4 Registerverordnung)](https://srl.lu.ch/api/annex_document_dictionaries/1867)
+- [Anhang 3: Zugriffsberechtigungen kantonales Betriebs- und Unternehmensregister (§ 11 Registergesetz, § 4 Registerverordnung)](https://srl.lu.ch/api/annex_document_dictionaries/1868)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -118,3 +130,8 @@ G 2009 431
 | 22.11.2016 | 01.01.2017 | Anhang 1 | Inhalt geändert | G 2016-53 |
 | 14.03.2017 | 01.04.2017 | Anhang 1 | Inhalt geändert | G 2017-049 |
 | 21.11.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | G 2017-106 |
+| 27.11.2018 | 01.01.2019 | § 3a | eingefügt | G 2018-098 |
+| 27.11.2018 | 01.01.2019 | § 7a | eingefügt | G 2018-098 |
+| 11.12.2018 | 01.01.2019 | Anhang 1 | Inhalt geändert | G 2018-101 |
+| 11.12.2018 | 01.01.2019 | Anhang 2 | Inhalt geändert | G 2018-101 |
+| 11.12.2018 | 01.01.2019 | Anhang 3 | Inhalt geändert | G 2018-101 |
