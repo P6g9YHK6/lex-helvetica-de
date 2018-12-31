@@ -3,7 +3,7 @@ canton: "LU"
 nr: "834"
 title: "Vollzugsverordnung zur eidgenössischen Chemikaliengesetzgebung"
 link: "https://srl.lu.ch/app/de/texts_of_law/834"
-version_date: "2014-01-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "2009-04-28"
 in_force_since: "2005-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Vollzugsverordnung zur eidgenössischen Chemikaliengesetzgebung
 
-vom 28.04.2009 (Stand 01.01.2014)
+vom 28.04.2009 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -35,11 +35,11 @@ beschliesst:
 
 [^art_1-1]: Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in den §§ 1, 2 sowie 4–6 die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
 
-### § 2 Dienststelle Wirtschaft und Arbeit <a id="art-2"></a>
+### § 2 Geschäftsfeld Wirtschaft und Arbeit <a id="art-2"></a>
 
-<sup>1</sup> Die Dienststelle Wirtschaft und Arbeit vollzieht die Chemikaliengesetzgebung, soweit diese den Schutz der Arbeitnehmerinnen und Arbeitnehmer in Betrieben, die dem eidgenössischen Arbeitsgesetz unterstehen, bezweckt.
+<sup>1</sup> Das Geschäftsfeld Wirtschaft und Arbeit des Sozialversicherungszentrums vollzieht die Chemikaliengesetzgebung, soweit diese den Schutz der Arbeitnehmerinnen und Arbeitnehmer in Betrieben, die dem eidgenössischen Arbeitsgesetz unterstehen, bezweckt.
 
-<sup>2</sup> Die Dienststelle Wirtschaft und Arbeit und die Dienststelle Lebensmittelkontrolle und Verbraucherschutz koordinieren ihre Arbeit.
+<sup>2</sup> Das Geschäftsfeld Wirtschaft und Arbeit und die Dienststelle Lebensmittelkontrolle und Verbraucherschutz koordinieren ihre Arbeit.
 
 ### § 3 Informationsaustausch <a id="art-3"></a>
 
@@ -92,3 +92,6 @@ G 2009 125
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 28.04.2009 | 01.06.2009 | Erlass | Erstfassung | G 2009 125 |
+| 20.11.2018 | 01.01.2019 | § 2 | Titel geändert | G 2018-079 |
+| 20.11.2018 | 01.01.2019 | § 2 Abs. 1 | geändert | G 2018-079 |
+| 20.11.2018 | 01.01.2019 | § 2 Abs. 2 | geändert | G 2018-079 |
