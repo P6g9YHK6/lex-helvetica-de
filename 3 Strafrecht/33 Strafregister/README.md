@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [331](331%20Verordnung%20%C3%BCber%20das%20Strafregister%20%28VOSTRA-Verordnung%29.md) | Verordnung vom 29. September 2006 über das Strafregister (VOSTRA-Verordnung) |  | 2007-01-01 | 2017-09-01 ([AS 2017 4151](https://fedlex.data.admin.ch/eli/oc/2017/495)) |
+| [331](331%20Verordnung%20%C3%BCber%20das%20Strafregister%20%28VOSTRA-Verordnung%29.md) | Verordnung vom 29. September 2006 über das Strafregister (VOSTRA-Verordnung) |  | 2007-01-01 | 2019-01-01 ([AS 2018 4779](https://fedlex.data.admin.ch/eli/oc/2018/766)) |
