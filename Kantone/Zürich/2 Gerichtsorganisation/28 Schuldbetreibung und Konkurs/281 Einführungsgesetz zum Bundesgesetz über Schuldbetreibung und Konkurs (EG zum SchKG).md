@@ -4,7 +4,7 @@ nr: "281"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 short: "EG zum SchKG"
 link: "https://www.lexfind.ch/fe/de/tol/22220"
-version_date: "2018-01-01"
+version_date: "2019-01-01"
 type: "Gesetz"
 in_force_since: "1999-07-01"
 source_format: "pdf"
@@ -363,6 +363,10 @@ Dieses Gesetz tritt nach seiner Genehmigung durch den Bund[^art_28-2] auf den vo
 
 <sup>21</sup> Die Gemeinde Hirzel wurde nach dem Zusammenschluss mit der Gemeinde Horgen auf 1. Januar 2018 aus der Liste entfernt.
 
+<sup>22</sup> Die Gemeinden Oberstammheim, Unterstammheim und Waltalingen wurden nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar 2019 aus der Liste entfernt.
+
+<sup>23</sup> Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
+
 [^art_28-1]: Inkrafttreten: 1. Juli 2010.
 [^art_28-2]: SR 281.1.
 
@@ -384,11 +388,11 @@ Im Bezirk Zürich bildet jeder der zwölf Verwaltungskreise gemäss Art. 3 der G
 - Bonstetten, Hedingen, Stallikon, Wettswil a. A.
 - Aeugst a. A., Hausen a. A., Kappel a. A., Knonau, Maschwanden, Mettmenstetten und Rifferswil
 
-### Bezirk Horgen<sup>21</sup>
+### Bezirk Horgen<sup>21</sup><sup>,</sup><sup>23</sup>
 
 - Adliswil, Langnau a. A.
 - Horgen, Oberrieden
-- Hütten, Richterswil, Schönenberg, Wädenswil
+- Richterswil, Wädenswil
 - Kilchberg, Rüschlikon, Thalwil
 
 ### Bezirk Meilen
@@ -426,9 +430,9 @@ Im Bezirk Zürich bildet jeder der zwölf Verwaltungskreise gemäss Art. 3 der G
 - Stadtkreise Winterthur-Stadt, Mattenbach, Seen und Töss sowie die Gemeinde Brütten
 - Turbenthal, Zell
 
-### Bezirk Andelfingen
+### Bezirk Andelfingen<sup>22</sup>
 
-- Adlikon, Andelfingen, Berg a. I., Buch a. I., Dorf, Flaach, Henggart, Humlikon, Kleinandelfingen, Oberstammheim, Ossingen, Thalheim a. d. Th., Truttikon, Unterstammheim, Volken, Waltalingen
+- Adlikon, Andelfingen, Berg a. I., Buch a. I., Dorf, Flaach, Henggart, Humlikon, Kleinandelfingen, Ossingen, Stammheim, Thalheim a. d. Th., Truttikon und Volken
 - Benken, Dachsen, Feuerthalen, Flurlingen, Laufen-Uhwiesen, Marthalen, Rheinau, Trüllikon
 
 ### Bezirk Bülach
