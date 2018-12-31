@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [741.1](741.1%20Verkehrsabgabengesetz%20%28VAG%29.md) | Verkehrsabgabengesetz | VAG | 1998-01-01 | 2018-01-01 |
+| [741.1](741.1%20Verkehrsabgabengesetz%20%28VAG%29.md) | Verkehrsabgabengesetz | VAG | 1998-01-01 | 2019-01-01 |
 | [741.11](741.11%20Verkehrsabgabenverordnung%20%28VAV%29.md) | Verkehrsabgabenverordnung | VAV | 2006-05-01 | 2018-01-01 |
 | [741.2](741.2%20Kantonale%20Signalisationsverordnung%20%28KSigV%29.md) | Kantonale Signalisationsverordnung | KSigV | 2006-05-01 | 2010-07-01 |
 | [741.3](741.3%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20das%20Sonntags-%20und%20Nachtfahrverbot%20f%C3%BCr%20schwere%20Motorwagen%E2%80%A6.md) | Beschluss des Regierungsrates über das Sonntags- und Nachtfahrverbot für schwere Motorwagen zur Güterbeförderung |  | 1963-03-14 | 1963-03-14 |

@@ -3,7 +3,7 @@ canton: "ZH"
 nr: "523"
 title: "Verordnung über geschützte zivile sanitätsdienstliche Anlagen (Basisspitäler)"
 link: "https://www.lexfind.ch/fe/de/tol/22552"
-version_date: "2006-05-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 in_force_since: "2006-05-01"
 source_format: "pdf"
@@ -83,7 +83,7 @@ mit den Notspitälern Dietikon Küsnacht Oetwil a. S. Wiesendangen Zürich (3 La
 
 ### § 6.[^n5] <a id="art-6"></a>
 
-Die Gemeinden[^n8]<sup>,</sup><sup>9</sup><sup>,</sup><sup>10</sup><sup>,</sup><sup>11</sup><sup>,</sup><sup>12</sup> müssen sich an den Kosten für die geschützten Operationsstellen mit Pflegeräumen und für die Notspitäler gemäss nachstehender Tabelle beteiligen:
+Die Gemeinden[^n8]<sup>,</sup><sup>9</sup><sup>,</sup><sup>10</sup><sup>,</sup><sup>11</sup><sup>,</sup><sup>12</sup><sup>,</sup><sup>13</sup><sup>,</sup><sup>14</sup> müssen sich an den Kosten für die geschützten Operationsstellen mit Pflegeräumen und für die Notspitäler gemäss nachstehender Tabelle beteiligen:
 
 | Geschützte Operationsstellen | Gemeinden | Notspital |
 |---|---|---|
@@ -182,9 +182,9 @@ Krankenhaus
 | Thalwil | Oberrieden | – |
 |---|---|---|
 | Krankenhaus | Thalwil |
-| – | Hütten | Wädenswil |
+| – | Richterswil | Wädenswil |
 
-Richterswil Schönenberg Wädenswil
+Wädenswil
 
 | Affoltern a. A. | Affoltern a. A. | Hausen a. A. |
 |---|---|---|
@@ -197,7 +197,7 @@ Mettmenstetten Obfelden Ottenbach Rifferswil Rüschlikon Stallikon Wettswil
 | – | Adlikon | Andelfingen |
 |---|---|---|
 
-Andelfingen Benken Berg a. I. Buch a. I. Dachsen Dorf Feuerthalen Flaach Flurlingen Henggart Humlikon Kleinandelfingen Laufen-Uhwiesen Marthalen Oberstammheim Ossingen Rheinau Thalheim Trüllikon Truttikon Unterstammheim Volken Waltalingen
+Andelfingen Benken Berg a. I. Buch a. I. Dachsen Dorf Feuerthalen Flaach Flurlingen Henggart Humlikon Kleinandelfingen Laufen-Uhwiesen Marthalen Ossingen Rheinau Stammheim Thalheim Trüllikon Truttikon Volken
 
 ### § 7. <a id="art-7"></a>
 
@@ -268,3 +268,7 @@ Diese Verordnung tritt am Tage nach ihrer Veröffentlichung im Amtsblatt[^n2] in
 [^n11]: Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
 
 [^n12]: Die Gemeinde Hirzel wurde nach dem Zusammenschluss mit der Gemeinde Horgen auf 1. Januar 2018 aus der Liste entfernt.
+
+[^n13]: Die Gemeinden Oberstammheim, Unterstammheim und Waltalingen wurden nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar 2019 aus der Liste entfernt.
+
+[^n14]: Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
