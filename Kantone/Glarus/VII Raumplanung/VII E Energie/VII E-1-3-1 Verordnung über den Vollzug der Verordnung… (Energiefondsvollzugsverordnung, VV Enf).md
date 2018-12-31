@@ -4,7 +4,7 @@ nr: "VII E/1/3/1"
 title: "Verordnung über den Vollzug der Verordnung über den Energiefonds"
 short: "Energiefondsvollzugsverordnung, VV Enf"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-E.1.3.1"
-version_date: "2018-04-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "2018-03-06"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Energiefondsvollzugsverordnung, VV Enf)
 
-Vom 06.03.2018 (Stand 01.04.2018)
+Vom 06.03.2018 (Stand 01.01.2019)
 
 Der Regierungsrat,
 
@@ -124,13 +124,15 @@ erlässt:
 
 ## 4. Förderbereich Energiecoaching / Energieeffizienz
 
-### Art. 17 Energiecoaching und Gebäudeenergieausweis der Kantone (GEAK plus) <a id="art-17"></a>
+### Art. 17 Energiecoaching, Gebäudeenergieausweis der Kantone (GEAK plus) und Heizungsersatz <a id="art-17"></a>
 
 <sup>1</sup> Energie-Coaches sind durch den Kanton zertifizierte ausgewiesene und unabhängige Energiefachpersonen.
 
 <sup>2</sup> Die Begleitung einer Sanierung durch einen Energie-Coach wird mit Förderbeiträgen unterstützt.
 
 <sup>3</sup> Im Rahmen der Beratung ist der Gebäudeenergieausweis der Kantone (GEAK plus) zu erstellen.
+
+<sup>4</sup> Für die Impulsberatung Heizungsersatz wird ein Förderbeitrag gewährt.
 
 ### Art. 18 Energieeffizienz Beleuchtung <a id="art-18"></a>
 
@@ -146,12 +148,16 @@ SBE 2018 04
 
 ## Anhänge
 
-- [Anhang A1: Anhang_A1](https://gesetze.gl.ch/api/annex_document_dictionaries/177)
-- [Anhang A2: Anhang_A2](https://gesetze.gl.ch/api/annex_document_dictionaries/178)
-- [Anhang A3: Anhang_A3](https://gesetze.gl.ch/api/annex_document_dictionaries/179)
+- [Anhang A1: Anhang_A1](https://gesetze.gl.ch/api/annex_document_dictionaries/210)
+- [Anhang A2: Anhang_A2](https://gesetze.gl.ch/api/annex_document_dictionaries/211)
+- [Anhang A3: Anhang_A3](https://gesetze.gl.ch/api/annex_document_dictionaries/212)
 
 ## Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 06.03.2018 | 01.04.2018 | Erlass | Erstfassung | SBE 2018 04 |
+| 11.12.2018 | 01.01.2019 | Art. 17 | Sachüberschrift geänd. | SBE 2018 48 |
+| 11.12.2018 | 01.01.2019 | Art. 17 Abs. 4 | eingefügt | SBE 2018 48 |
+| 11.12.2018 | 01.01.2019 | Anhang A1 | Inhalt geändert | SBE 2018 48 |
+| 11.12.2018 | 01.01.2019 | Anhang A3 | Inhalt geändert | SBE 2018 48 |
