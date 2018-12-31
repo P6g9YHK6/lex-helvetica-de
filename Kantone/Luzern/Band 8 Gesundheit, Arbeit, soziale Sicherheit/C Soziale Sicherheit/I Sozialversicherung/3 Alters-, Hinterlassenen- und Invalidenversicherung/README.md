@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -11,5 +11,6 @@
 | [880](880%20Einf%C3%BChrungsgesetz%20zu%20den%20Bundesgesetzen%20%C3%BCber%20die%20Alters-%20und%20Hinterlassenenversicherung%E2%80%A6.md) | Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung | Gesetz über das Sozialversicherungszentrum; SoVZG | 2003-01-01 | 2019-01-01 ([LU 2018-066](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2301/pdf_file)) |
 | [881](881%20Gesetz%20%C3%BCber%20die%20Erg%C3%A4nzungsleistungen%20zur%20AHV-IV.md) | Gesetz über die Ergänzungsleistungen zur AHV/IV |  | 2003-01-01 | 2019-01-01 ([LU 2018-066](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2301/pdf_file)) |
 | [880a](880a%20Verordnung%20%C3%BCber%20die%20Bestellung%20des%20Verwaltungsrates%20des%20Sozialversicherungszentrums.md) | Verordnung über die Bestellung des Verwaltungsrates des Sozialversicherungszentrums |  | 2018-11-20 | 2018-11-20 ([LU 2018-067](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2302/pdf_file)) |
+| [880b](880b%20Gesch%C3%A4ftsreglement%20des%20Sozialversicherungszentrums.md) | Geschäftsreglement des Sozialversicherungszentrums |  | 2019-01-01 | 2019-01-01 ([LU 2018-095](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2330/pdf_file)) |
 | [881a](881a%20Verordnung%20%C3%BCber%20die%20Erg%C3%A4nzungsleistungen%20zur%20AHV-IV.md) | Verordnung über die Ergänzungsleistungen zur AHV/IV |  | 2008-01-01 | 2011-01-01 ([LU 2010-77](https://srl.lu.ch/api/de/change_documents/file_dictionaries/468/pdf_file)) |
 | [881b](881b%20Verordnung%20%C3%BCber%20die%20Verg%C3%BCtung%20von%20Krankheits-%20und%20Behinderungskosten%20bei%20den%20Erg%C3%A4nzungsleistungen.md) | Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen |  | 2011-01-01 | 2019-01-01 ([LU 2018-090](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2325/pdf_file)) |
