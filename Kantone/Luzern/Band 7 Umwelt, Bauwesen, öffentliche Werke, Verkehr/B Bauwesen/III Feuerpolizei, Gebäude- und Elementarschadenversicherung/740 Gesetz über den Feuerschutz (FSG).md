@@ -4,7 +4,7 @@ nr: "740"
 title: "Gesetz über den Feuerschutz"
 short: "FSG"
 link: "https://srl.lu.ch/app/de/texts_of_law/740"
-version_date: "2013-06-01"
+version_date: "2019-01-01"
 type: "Gesetz"
 adopted: "1957-11-05"
 in_force_since: "2006-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FSG)
 
-vom 05.11.1957 (Stand 01.06.2013)
+vom 05.11.1957 (Stand 01.01.2019)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -534,7 +534,7 @@ beschliesst:
 
 #### § 104 Ersatzabgabe <a id="art-104"></a>
 
-<sup>1</sup> Feuerwehrpflichtige, die nicht Feuerwehrdienst leisten, haben in der Wohnsitzgemeinde eine jährliche Feuerwehrersatzabgabe zu entrichten, die höchstens 400 Franken, unabhängig vom Einkommen jedoch mindestens 30 Franken beträgt.
+<sup>1</sup> Feuerwehrpflichtige, die nicht Feuerwehrdienst leisten, haben in der Wohnsitzgemeinde eine jährliche Feuerwehrersatzabgabe zu entrichten, die höchstens 500 Franken, unabhängig vom Einkommen jedoch mindestens 50 Franken beträgt.
 
 <sup>2</sup> Wer während des Jahres vom Feuerwehrdienst befreit wird, schuldet die Ersatzabgabe ab dem folgenden Jahr.
 
@@ -542,19 +542,29 @@ beschliesst:
 
 #### § 105 Bemessung der Ersatzabgabe <a id="art-105"></a>
 
-<sup>1</sup> Die Ersatzabgabe wird von der Gemeinde veranlagt. Sie beträgt im Rahmen der Mindest- und Höchstbeträge gemäss § 104 Absatz 1 drei Promille von dem im Kanton Luzern steuerbaren Einkommen. Die Abgabe von in ungetrennter Ehe oder in ungetrennter eingetragener Partnerschaft lebenden Personen wird aufgrund des gemeinsamen Einkommens einmal erhoben.
+<sup>1</sup> Die Ersatzabgabe wird von der Gemeinde veranlagt. Sie beträgt im Rahmen der Mindest- und Höchstbeträge gemäss § 104 Absatz 1 zwischen 1,5 und 6 Promille des im Kanton Luzern steuerbaren Einkommens. Die Abgabe von in ungetrennter Ehe oder in ungetrennter eingetragener Partnerschaft lebenden Personen wird aufgrund des gemeinsamen Einkommens einmal erhoben.
 
 <sup>2</sup> Leistet eine in ungetrennter Ehe oder in ungetrennter eingetragener Partnerschaft lebende Person Feuerwehrdienst oder ist sie nicht feuerwehrpflichtig, beträgt die Ersatzabgabe ein Drittel der ordentlichen Ansätze.
 
-<sup>3</sup> Die Ansätze gemäss den Absätzen 1 und 2 können von der Einwohnergemeinde um höchstens die Hälfte erhöht oder herabgesetzt werden. Für die Herabsetzung ist die Genehmigung des Regierungsrates erforderlich.
+<sup>3</sup> Die Einwohnergemeinde legt den Ansatz gemäss Absatz 1 fest.
 
 <sup>4</sup> Ergänzend sind die Vorschriften des Steuergesetzes über die Staatssteuern sinngemäss anzuwenden.
 
 <sup>5</sup> Der Ertrag aus der Ersatzabgabe ist für das Feuerwehr- und Löschwesen zu verwenden.
 
+#### § 105a Ersatzabgabe quellensteuerpflichtiger Personen <a id="art-105a"></a>
+
+<sup>1</sup> Quellensteuerpflichtigen natürlichen Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton Luzern wird als Ersatzabgabe an der Quelle eine Pauschale in der Höhe von 100 Franken pro Jahr abgezogen. Personen, die nachträglich ordentlich veranlagt werden, entrichten die Ersatzabgabe nach den §§ 104 und 105. Die an der Quelle erhobene Ersatzabgabe wird angerechnet.
+
+<sup>2</sup> Ist die Person mit dem vorgenommenen Abzug der Ersatzabgabe an der Quelle nicht einverstanden, kann sie unter Verwirkungsfolge bis Ende März des folgenden Kalenderjahres bei der Gemeinde eine ordentliche Veranlagung der Ersatzabgabe verlangen. Hat die Gemeinde Kenntnis von einer fehlenden Abgabepflicht, erstattet sie die an der Quelle erhobene Ersatzabgabe im folgenden Kalenderjahr von Amtes wegen zurück.
+
+<sup>3</sup> Im Übrigen gelten die Bestimmungen des Steuergesetzes[^art_105a-1] sinngemäss.
+
+[^art_105a-1]: SRL Nr. [620](https://srl.lu.ch/data/620/de)
+
 #### § 106 Befreiung von der Ersatzabgabe <a id="art-106"></a>
 
-<sup>1</sup> Von der Ersatzabgabe ist befreit, wer wegen einer erheblichen körperlichen, geistigen oder psychischen Behinderung als dienstuntauglich gilt und im Ersatzjahr ein im Kanton Luzern steuerbares Jahreseinkommen von unter 60 000 Franken erzielt.
+<sup>1</sup> Von der Ersatzabgabe ist befreit, wer wegen einer erheblichen körperlichen, geistigen oder psychischen Behinderung als dienstuntauglich gilt und im Ersatzjahr ein im Kanton Luzern steuerbares Jahreseinkommen von unter 60 000 Franken erzielt. Bei quellensteuerpflichtigen Personen wird das massgebende steuerbare Jahreseinkommen aufgrund einer nachträglichen ordentlichen Veranlagung ermittelt.
 
 <sup>2</sup> Die Gemeinden können in ihren Feuerwehrreglementen aus dem aktiven Dienst ausgeschiedene Feuerwehrleute nach mindestens fünfzehn Dienstjahren von der Leistung einer Ersatzabgabe ganz oder teilweise befreien.
 
@@ -829,3 +839,8 @@ G XV 328
 | 19.06.2007 | 01.01.2008 | § 117 Abs. 4 | eingefügt | G 2007 271 |
 | 16.06.2008 | 01.01.2009 | § 84 | aufgehoben | G 2008 333 |
 | 16.06.2008 | 01.01.2009 | § 123 | geändert | G 2008 333 |
+| 10.09.2018 | 01.01.2019 | § 104 Abs. 1 | geändert | G 2018-062 |
+| 10.09.2018 | 01.01.2019 | § 105 Abs. 1 | geändert | G 2018-062 |
+| 10.09.2018 | 01.01.2019 | § 105 Abs. 3 | geändert | G 2018-062 |
+| 10.09.2018 | 01.01.2019 | § 105a | eingefügt | G 2018-062 |
+| 10.09.2018 | 01.01.2019 | § 106 Abs. 1 | geändert | G 2018-062 |
