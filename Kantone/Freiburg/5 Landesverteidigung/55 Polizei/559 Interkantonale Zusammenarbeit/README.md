@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -16,4 +16,3 @@
 | [559.7](559.7%20Gesetz%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Freiburg%20zum%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%E2%80%A6.md) | Gesetz über den Beitritt des Kantons Freiburg zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2014-04-01 ([FR 2013_130](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3879/pdf_file)) |
 | [559.71](559.71%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2014-04-01 ([FR 2013_130](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3879/pdf_file)) |
 | [559.72](559.72%20Verordnung%20zur%20Organisation%20der%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Verordnung zur Organisation der Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-05-01 | 2014-05-01 ([FR 2014_031](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3951/pdf_file)) |
-| [559.8](559.8%20Interkantonale%20Vereinbarung%20%28bzw.%20Konkordat%29%20%C3%BCber%20die%20computergest%C3%BCtzte%E2%80%A6%20%28ViCLAS-%20Konkordat%29.md) | Interkantonale Vereinbarung (bzw. Konkordat) über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten | ViCLAS- Konkordat | 2010-12-01 | 2010-12-01 |

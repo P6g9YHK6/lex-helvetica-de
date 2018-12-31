@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -13,7 +13,6 @@
 | [822.0.21](822.0.21%20Verordnung%20%C3%BCber%20die%20Liste%20der%20Spit%C3%A4ler%20und%20Geburtsh%C3%A4user.md) | Verordnung über die Liste der Spitäler und Geburtshäuser |  | 2005-08-01 | 2017-01-01 ([FR 2016_156](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4777/pdf_file)) |
 | [822.0.3](822.0.3%20Gesetz%20%C3%BCber%20die%20Finanzierung%20der%20Spit%C3%A4ler%20und%20Geburtsh%C3%A4user%20%28SFiG%29.md) | Gesetz über die Finanzierung der Spitäler und Geburtshäuser | SFiG | 2012-01-01 | 2012-01-01 ([FR 2011_122](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3255/pdf_file)) |
 | [822.0.35](822.0.35%20Verordnung%20zur%20Festlegung%20der%20provisorischen%20Tarife%20der%20Spit%C3%A4ler%20und%20Geburtsh%C3%A4user.md) | Verordnung zur Festlegung der provisorischen Tarife der Spitäler und Geburtshäuser |  | 2013-01-01 | 2014-01-01 |
-| [822.0.36](822.0.36%20Verordnung%20%C3%BCber%20die%20provisorischen%20Tarife%202018%20des%20freiburger%20spitals.md) | Verordnung über die provisorischen Tarife 2018 des freiburger spitals |  | 2012-01-01 | 2018-03-19 |
 | [822.0.37](822.0.37%20Verordnung%20%C3%BCber%20die%20Referenztarife%20der%20Spit%C3%A4ler%20und%20Geburtsh%C3%A4user.md) | Verordnung über die Referenztarife der Spitäler und Geburtshäuser |  | 2012-01-01 | 2019-01-01 ([FR 2018_115](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5331/pdf_file)) |
 | [822.0.38](822.0.38%20Verordnung%20zur%20Festlegung%20einer%20provisorischen%20Pauschale%20f%C3%BCr%20die%20Nutzung%20der%20Infrastruktur%20bei%E2%80%A6.md) | Verordnung zur Festlegung einer provisorischen Pauschale für die Nutzung der Infrastruktur bei ambulanten Geburten in Geburtshäusern |  | 2012-01-01 | 2012-01-01 ([FR 2012_041](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3411/pdf_file)) |
 | [822.0.42](822.0.42%20Beschluss%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20der%20Assistenz%C3%A4rztinnen%20und%20-%C3%A4rzte%20der%20kantonalen%20Spit%C3%A4ler%E2%80%A6.md) | Beschluss über das Dienstverhältnis der Assistenzärztinnen und -ärzte der kantonalen Spitäler und Dienste |  | 2003-01-01 | 2007-01-01 |
