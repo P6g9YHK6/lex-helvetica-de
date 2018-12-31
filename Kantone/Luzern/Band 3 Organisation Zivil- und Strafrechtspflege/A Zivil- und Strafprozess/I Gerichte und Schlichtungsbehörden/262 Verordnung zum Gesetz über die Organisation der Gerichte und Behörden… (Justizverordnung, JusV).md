@@ -4,7 +4,7 @@ nr: "262"
 title: "Verordnung zum Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 short: "Justizverordnung, JusV"
 link: "https://srl.lu.ch/app/de/texts_of_law/262"
-version_date: "2016-01-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "2013-03-26"
 in_force_since: "2004-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Justizverordnung, JusV)
 
-vom 26.03.2013 (Stand 01.01.2016)
+vom 26.03.2013 (Stand 01.01.2019)
 
 Das Kantonsgericht des Kantons Luzern,
 
@@ -604,7 +604,7 @@ beschliesst:
 
 <sup>4</sup> Es darf höchstens ein Richter oder eine Richterin gleichzeitig mehr als einer Abteilung des Gerichts fest zugewiesen werden. In begründeten Ausnahmefällen kann das Kantonsgericht eine abweichende Regelung gestatten.
 
-<sup>5</sup> Diese Regelung gilt nicht für das Arbeitsgericht, das Zwangsmassnahmengericht und die Schätzungskommission gemäss Enteignungsgesetz.
+<sup>5</sup> Diese Regelung gilt nicht für das Arbeitsgericht, das Kriminalgericht, das Zwangsmassnahmengericht und die Schätzungskommission gemäss Enteignungsgesetz.
 
 ###### § 61 Summe der Stellenprozente <a id="art-61"></a>
 
@@ -612,7 +612,7 @@ beschliesst:
 
 <sup>2</sup> Die Summe der Stellenprozente ist die Obergrenze, welche für die Wahl in ordentliche Richterfunktionen zu beachten ist.
 
-<sup>3</sup> Die Gruppe erstinstanzliche Gerichte kann zur Optimierung der Stellenbesetzung Verschiebungen bis zu 50 Stellenprozenten zwischen den einzelnen Gerichten oder zwischen den Gerichten und den frei einsetzbaren Richterstellen vornehmen. Die für die Gruppe geltende Gesamtsumme darf dabei nicht überschritten werden.
+<sup>3</sup> Die Gruppe erstinstanzliche Gerichte kann zur Optimierung der Stellenbesetzung Verschiebungen bis zu 200 Stellenprozenten zwischen den einzelnen Gerichten oder zwischen den Gerichten und den frei einsetzbaren Richterstellen vornehmen. Die für die Gruppe geltende Gesamtsumme darf dabei nicht überschritten werden.
 
 ###### § 62 Verhältnis Richterinnen und Richter–Gerichtsschreiberinnen und Gerichtsschreiber <a id="art-62"></a>
 
@@ -795,7 +795,7 @@ beschliesst:
 - b. 2 Abteilungspräsidentinnen und -präsidenten,
 - c. 4 Richterinnen und Richtern.
 
-<sup>2</sup> Die Summe der Stellenprozente beträgt 500.
+<sup>2</sup> Die Summe der Stellenprozente beträgt 550.
 
 ###### § 79 Jugendgericht <a id="art-79"></a>
 
@@ -819,7 +819,7 @@ beschliesst:
 
 <sup>2</sup> Zwei Richterstellen dürfen nicht als Teilzeitstellen ausgestaltet werden.
 
-<sup>3</sup> Die Summe der Stellenprozente beträgt 480.
+<sup>3</sup> Die Summe der Stellenprozente beträgt 430.
 
 ###### § 82 Geschäftsordnung <a id="art-82"></a>
 
@@ -837,10 +837,10 @@ beschliesst:
 
 <sup>1</sup> Das Pensum des Friedensrichters oder der Friedensrichterin beträgt
 
-- a. im Kreis Luzern 80 Stellenprozente,
+- a. im Kreis Luzern 70 Stellenprozente,
 - b. im Kreis Kriens 50 Stellenprozente,
 - c. im Kreis Hochdorf 50 Stellenprozente,
-- d. im Kreis Willisau 60 Stellenprozente.
+- d. im Kreis Willisau 70 Stellenprozente.
 
 ##### § 85 Sitz, Kanzlei <a id="art-85"></a>
 
@@ -1345,3 +1345,9 @@ G 2013 65
 | 12.10.2015 | 01.01.2016 | § 69 Abs. 2<sup>bis</sup> | eingefügt | G 2015 245 |
 | 12.10.2015 | 01.01.2016 | § 73 Abs. 3 | geändert | G 2015 245 |
 | 12.10.2015 | 01.01.2016 | § 73 Abs. 4 | eingefügt | G 2015 245 |
+| 06.12.2017 | 01.01.2019 | § 60 Abs. 5 | geändert | G 2018-027 |
+| 06.12.2017 | 01.01.2019 | § 61 Abs. 3 | geändert | G 2018-027 |
+| 06.12.2017 | 01.01.2019 | § 78 Abs. 2 | geändert | G 2018-027 |
+| 06.12.2017 | 01.01.2019 | § 81 Abs. 3 | geändert | G 2018-027 |
+| 06.12.2017 | 01.01.2019 | § 84 Abs. 1, a. | geändert | G 2018-024 |
+| 06.12.2017 | 01.01.2019 | § 84 Abs. 1, d. | geändert | G 2018-024 |
