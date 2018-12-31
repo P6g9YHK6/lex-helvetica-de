@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -14,7 +14,6 @@
 | [632.111.72](632.111.72%20Bundesgesetz%20%C3%BCber%20die%20Einfuhr%20von%20Erzeugnissen%20aus%20Landwirtschaftsprodukten.md) | Bundesgesetz vom 15. Dezember 2017 über die Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten |  | 2019-01-01 | 2019-01-01 ([AS 2018 3933](https://fedlex.data.admin.ch/eli/oc/2018/629)) |
 | [632.111.722](632.111.722%20Verordnung%20%C3%BCber%20die%20Industrieschutzelemente%20und%20die%20beweglichen%20Teilbetr%C3%A4ge%20bei%20der%20Einfuhr%E2%80%A6.md) | Verordnung vom 23. November 2011 über die Industrieschutzelemente und die beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten |  | 2012-02-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [632.111.722.1](632.111.722.1%20Verordnung%20des%20EFD%20%C3%BCber%20die%20anwendbaren%20beweglichen%20Teilbetr%C3%A4ge%20bei%20der%20Einfuhr%20von%20Erzeugnissen%20aus%E2%80%A6.md) | Verordnung des EFD vom 27. Januar 2005 über die anwendbaren beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten |  | 2005-02-01 | 2018-05-01 ([AS 2018 1401](https://fedlex.data.admin.ch/eli/oc/2018/226)) |
-| [632.111.723](632.111.723%20Verordnung%20%C3%BCber%20die%20Ausfuhrbeitr%C3%A4ge%20f%C3%BCr%20Erzeugnisse%20aus%E2%80%A6%20%28Ausfuhrbeitragsverordnung%29.md) | Verordnung vom 23. November 2011 über die Ausfuhrbeiträge für Erzeugnisse aus Landwirtschaftsprodukten (Ausfuhrbeitragsverordnung) |  | 2012-01-01 | 2018-12-01 ([AS 2018 3935](https://fedlex.data.admin.ch/eli/oc/2018/630)) |
 | [632.111.723.1](632.111.723.1%20Verordnung%20des%20EFD%20%C3%BCber%20die%20Ausfuhrbeitragsans%C3%A4tze%20f%C3%BCr%20landwirtschaftliche%20Grundstoffe.md) | Verordnung des EFD vom 9. Januar 2012 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe |  | 2012-01-01 | 2018-12-01 ([AS 2019 231](https://fedlex.data.admin.ch/eli/oc/2019/38)) |
 | [632.115.01](632.115.01%20Verordnung%20%C3%BCber%20die%20zollfreie%20Einfuhr%20von%20auf%20Handwebst%C3%BChlen%20hergestellten%20Geweben.md) | Verordnung vom 17. Februar 1982 über die zollfreie Einfuhr von auf Handwebstühlen hergestellten Geweben |  | 1982-03-01 | 2016-01-01 ([AS 2015 4935](https://fedlex.data.admin.ch/eli/oc/2015/807)) |
 | [632.13](632.13%20Taraverordnung.md) | Taraverordnung vom 4. November 1987 |  | 1988-01-01 | 2017-01-01 ([AS 2016 2445](https://fedlex.data.admin.ch/eli/oc/2016/393)) |
