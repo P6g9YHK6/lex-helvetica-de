@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [150.200](150.200%20Haftungsgesetz%20%28HG%29.md) | Haftungsgesetz | HG | 2010-03-01 | 2010-03-01 ([AG 2010 Seiten 12-19](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/345/pdf_file)) |
 | [150.211](150.211%20Haftungsverordnung%20%28HV%29.md) | Haftungsverordnung | HV | 2010-03-01 | 2010-03-01 |
-| [150.300](150.300%20Unvereinbarkeitsgesetz%20%28UG%29.md) | Unvereinbarkeitsgesetz | UG | 2005-08-01 | 2013-01-01 ([AG 2018/7-03](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1201/pdf_file)) |
+| [150.300](150.300%20Unvereinbarkeitsgesetz%20%28UG%29.md) | Unvereinbarkeitsgesetz | UG | 2005-08-01 | 2019-01-01 ([AG 2007 Seiten 317-330](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1299/pdf_file)) |
 | [150.600](150.600%20Gesetz%20%C3%BCber%20die%20amtlichen%20Publikationsorgane%20%28Publikationsgesetz%2C%20PuG%29.md) | Gesetz über die amtlichen Publikationsorgane | Publikationsgesetz, PuG | 2012-01-01 | 2012-01-01 ([AG 2011/6-04](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/40/pdf_file)) |
 | [150.700](150.700%20Gesetz%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%2C%20den%20Datenschutz%20und%20das%20Archivwesen%20%28IDAG%29.md) | Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen | IDAG | 2008-07-01 | 2018-08-01 |
 | [150.711](150.711%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%2C%20den%20Datenschutz%E2%80%A6%20%28VIDAG%29.md) | Verordnung zum Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen | VIDAG | 2005-09-01 | 2018-08-01 |
