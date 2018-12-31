@@ -3,7 +3,7 @@ canton: "LU"
 nr: "850"
 title: "Vollzugsverordnung zum Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel"
 link: "https://srl.lu.ch/app/de/texts_of_law/850"
-version_date: "2008-01-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "2002-11-05"
 in_force_since: "2002-12-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Vollzugsverordnung zum Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel
 
-vom 05.11.2002 (Stand 01.01.2008)
+vom 05.11.2002 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -28,20 +28,18 @@ beschliesst:
 
 <sup>1</sup> Für den Vollzug des Arbeitsgesetzes und der bundesrätlichen Verordnungen dazu sind zuständig:
 
-- a. die Dienststelle Wirtschaft und Arbeit[^art_1-1],
+- a. das Geschäftsfeld Wirtschaft und Arbeit des Sozialversicherungszentrums,
 - b. die Gemeinden.
 
-[^art_1-1]: Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde in den §§ 1–3 die Bezeichnung «Amt für Industrie, Gewerbe und Handel» durch «Dienststelle Wirtschaft und Arbeit» ersetzt.
+## § 2 Geschäftsfeld Wirtschaft und Arbeit <a id="art-2"></a>
 
-## § 2 Dienststelle Wirtschaft und Arbeit <a id="art-2"></a>
-
-<sup>1</sup> Die Dienststelle Wirtschaft und Arbeit ist unter Vorbehalt von § 3 zuständig für den Vollzug des Arbeitsgesetzes und entscheidet in erster Instanz.
+<sup>1</sup> Das Geschäftsfeld Wirtschaft und Arbeit ist unter Vorbehalt von § 3 zuständig für den Vollzug des Arbeitsgesetzes und entscheidet in erster Instanz.
 
 ## § 3 Gemeinde <a id="art-3"></a>
 
 <sup>1</sup> Der Gemeinde obliegt
 
-- a. die Meldung sämtlicher Baugesuche für Industrie-, Gewerbe-, Handels- und Dienstleistungsbetriebe an die Dienststelle Wirtschaft und Arbeit,
+- a. die Meldung sämtlicher Baugesuche für Industrie-, Gewerbe-, Handels- und Dienstleistungsbetriebe an das Geschäftsfeld Wirtschaft und Arbeit,
 - b. die Führung eines Ortsregisters über die Betriebe und Betriebsteile, die den Sondervorschriften für industrielle Betriebe unterstehen.
 
 ## § 4 Rechtsmittel <a id="art-4"></a>
@@ -72,3 +70,7 @@ G 2002 498
 | 11.12.2007 | 01.01.2008 | § 1 Abs. 1, b. | geändert | G 2007 445 |
 | 11.12.2007 | 01.01.2008 | § 3 | Titel geändert | G 2007 445 |
 | 11.12.2007 | 01.01.2008 | § 3 Abs. 1 | geändert | G 2007 445 |
+| 20.11.2018 | 01.01.2019 | § 1 Abs. 1, a. | geändert | G 2018-081 |
+| 20.11.2018 | 01.01.2019 | § 2 | Titel geändert | G 2018-081 |
+| 20.11.2018 | 01.01.2019 | § 2 Abs. 1 | geändert | G 2018-081 |
+| 20.11.2018 | 01.01.2019 | § 3 Abs. 1, a. | geändert | G 2018-081 |
