@@ -3,7 +3,7 @@ canton: "LU"
 nr: "977"
 title: "Vollzugsverordnung zum eidgenössischen Sprengstoffgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/977"
-version_date: "2010-01-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "1981-02-16"
 in_force_since: "2004-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Vollzugsverordnung zum eidgenössischen Sprengstoffgesetz
 
-vom 16.02.1981 (Stand 01.01.2010)
+vom 16.02.1981 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -57,11 +57,9 @@ beschliesst:
 
 [^art_2-3]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde in den §§ 3 und 6 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 
-### § 4 Die Dienststelle Wirtschaft und Arbeit[^art_3-1] <a id="art-4"></a>
+### § 4 Geschäftsfeld Wirtschaft und Arbeit <a id="art-4"></a>
 
-<sup>1</sup> Der Dienststelle Wirtschaft und Arbeit obliegt der Vollzug der Massnahmen zum Schutze der Arbeitnehmer in Betrieben, die dem Arbeitsgesetz unterstehen (Art. 23 und 34 Sprengstoffgesetz).
-
-[^art_3-1]: Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde die Bezeichnung «Amt für Industrie, Gewerbe und Handel» durch «Dienststelle Wirtschaft und Arbeit» ersetzt.
+<sup>1</sup> Dem Geschäftsfeld Wirtschaft und Arbeit des Sozialversicherungszentrums obliegt der Vollzug der Massnahmen zum Schutze der Arbeitnehmer in Betrieben, die dem Arbeitsgesetz unterstehen (Art. 23 und 34 Sprengstoffgesetz).
 
 ## 2 Verfahren
 
@@ -112,3 +110,5 @@ G 1981 41
 | 16.02.1981 | 01.03.1981 | Erlass | Erstfassung | G 1981 41 |
 | 16.12.2003 | 01.01.2004 | § 7 Abs. 2 | geändert | G 2003 463 |
 | 11.12.2007 | 01.01.2008 | § 6 Abs. 1 | geändert | G 2007 445 |
+| 20.11.2018 | 01.01.2019 | § 4 | Titel geändert | G 2018-093 |
+| 20.11.2018 | 01.01.2019 | § 4 Abs. 1 | geändert | G 2018-093 |
