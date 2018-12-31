@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [831.201.7](831.201.7%20Verordnung%20des%20BSV%20%C3%BCber%20Pilotversuche%20nach%20dem%20Bundesgesetz%20%C3%BCber%20die%20Invalidenversicherung.md) | Verordnung des BSV vom 9. Juni 2008 über Pilotversuche nach dem Bundesgesetz über die Invalidenversicherung |  | 2008-07-01 | 2008-07-01 ([AS 2008 2905](https://fedlex.data.admin.ch/eli/oc/2008/399)) |
 | [831.201.72](831.201.72%20Verordnung%20des%20BSV%20%C3%BCber%20den%20Pilotversuch%20%C2%ABPforte%20Arbeitsmarkt%C2%BB.md) | Verordnung des BSV vom 9. Februar 2012 über den Pilotversuch «Pforte Arbeitsmarkt» |  | 2012-04-01 | 2015-04-01 ([AS 2015 785](https://fedlex.data.admin.ch/eli/oc/2015/144)) |
 | [831.201.73](831.201.73%20Verordnung%20des%20BSV%20%C3%BCber%20den%20Pilotversuch%20%C2%ABOptima%C2%BB.md) | Verordnung des BSV vom 7. August 2018 über den Pilotversuch «Optima» |  | 2018-10-01 | 2018-10-01 ([AS 2018 3147](https://fedlex.data.admin.ch/eli/oc/2018/501)) |
+| [831.201.74](831.201.74%20Verordnung%20des%20BSV%20%C3%BCber%20den%20Pilotversuch%20%C2%ABIntensive%20Fr%C3%BChintervention%20bei%20Kindern%20mit%20fr%C3%BChkindlichem%E2%80%A6.md) | Verordnung des BSV vom 17. Oktober 2018 über den Pilotversuch «Intensive Frühintervention bei Kindern mit frühkindlichem Autismus» |  | 2019-01-01 | 2019-01-01 ([AS 2018 3885](https://fedlex.data.admin.ch/eli/oc/2018/615)) |
 | [831.203](831.203%20Verordnung%20%C3%BCber%20den%20Pilotversuch%20%C2%ABAssistenzbudget%C2%BB.md) | Verordnung vom 10. Juni 2005 über den Pilotversuch «Assistenzbudget» |  | 2005-08-01 | 2010-01-01 ([AS 2009 3171](https://fedlex.data.admin.ch/eli/oc/2009/400)) |
 | [831.22](831.22%20Bundesgesetz%20betreffend%20die%20%C3%9Cberweisung%20von%20Mitteln%20des%20Ausgleichsfonds%20der%20Erwerbsersatzordnung%E2%80%A6.md) | Bundesgesetz vom 4. Oktober 2002 betreffend die Überweisung von Mitteln des Ausgleichsfonds der Erwerbsersatzordnung in die Invalidenversicherung |  | 2003-02-01 | 2003-02-01 ([AS 2003 256](https://fedlex.data.admin.ch/eli/oc/2003/44)) |
 | [831.232.21](831.232.21%20Verordnung%20%C3%BCber%20Geburtsgebrechen%20%28GgV%29.md) | Verordnung vom 9. Dezember 1985 über Geburtsgebrechen (GgV) | GgV | 1986-01-01 | 2016-03-01 ([AS 2016 605](https://fedlex.data.admin.ch/eli/oc/2016/112)) |
