@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [217.11](217.11%20Gesetz%20%C3%BCber%20die%20Universit%C3%A4t%20St.Gallen.md) | Gesetz über die Universität St.Gallen |  | 2000-11-01 | 2016-06-01 |
+| [217.11](217.11%20Gesetz%20%C3%BCber%20die%20Universit%C3%A4t%20St.Gallen.md) | Gesetz über die Universität St.Gallen |  | 2000-11-01 | 2019-01-01 |
 | [217.14](217.14%20Verordnung%20%C3%BCber%20Berichterstattung%2C%20Rechnung%20und%20Eigenkapital%20der%20Universit%C3%A4t%20St.Gallen.md) | Verordnung über Berichterstattung, Rechnung und Eigenkapital der Universität St.Gallen |  | 2016-01-01 | 2016-01-01 ([SG 2016-005](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1591/pdf_file)) |
 | [217.15](217.15%20Universit%C3%A4tsstatut%20%28US%29.md) | Universitätsstatut | US | 2003-10-01 | 2017-06-01 ([SG 2017-035](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1722/pdf_file)) |
 | [217.17](217.17%20Habilitationsordnung%20der%20Universit%C3%A4t%20St.Gallen%20%28HO%29.md) | Habilitationsordnung der Universität St.Gallen | HO | 1999-10-01 | 2018-08-01 ([SG 2018-046](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1802/pdf_file)) |
@@ -19,7 +19,6 @@
 | [217.311](217.311%20Regierungsratsbeschluss%20%C3%BCber%20die%20Erh%C3%B6hung%20der%20Geh%C3%A4lter%20des%20Lehrk%C3%B6rpers%20der%20Hochschule%20St.Gallen%E2%80%A6.md) | Regierungsratsbeschluss über die Erhöhung der Gehälter des Lehrkörpers der Hochschule St.Gallen für Wirtschafts- und Sozialwissenschaften |  | 1984-01-01 | 1984-01-01 |
 | [217.312](217.312%20Regierungsratsbeschluss%20%C3%BCber%20die%20Erh%C3%B6hung%20der%20Geh%C3%A4lter%20des%20Lehrk%C3%B6rpers%20der%20Hochschule%20St.Gallen.md) | Regierungsratsbeschluss über die Erhöhung der Gehälter des Lehrkörpers der Hochschule St.Gallen |  | 1989-01-01 | 1989-01-01 |
 | [217.43](217.43%20Geb%C3%BChrenordnung%20der%20Universit%C3%A4t%20St.Gallen%20%28GebR%29.md) | Gebührenordnung der Universität St.Gallen | GebR | 2003-07-01 | 2017-08-01 ([SG 2017-047](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1734/pdf_file)) |
-| [217.54](217.54%20Satzung%20f%C3%BCr%20die%20Nachdiplomstudieng%C3%A4nge%20Executive%20MBA%20HSG.md) | Satzung für die Nachdiplomstudiengänge Executive MBA HSG |  | 2003-07-05 | 2013-01-01 |
 | [217.638](217.638%20Satzung%20f%C3%BCr%20das%20Nachdiplomstudium%20im%20Europ%C3%A4ischen%20und%20Internationalen%20Wirtschaftsrecht.md) | Satzung für das Nachdiplomstudium im Europäischen und Internationalen Wirtschaftsrecht |  | 2001-01-01 | 2001-01-01 |
 | [217.8](217.8%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Universit%C3%A4tsvereinbarung.md) | Grossratsbeschluss über den Beitritt zur Interkantonalen Universitätsvereinbarung |  | 1998-11-30 | 1998-11-30 |
 | [217.81](217.81%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung |  | 1998-12-23 | 1998-12-23 |
