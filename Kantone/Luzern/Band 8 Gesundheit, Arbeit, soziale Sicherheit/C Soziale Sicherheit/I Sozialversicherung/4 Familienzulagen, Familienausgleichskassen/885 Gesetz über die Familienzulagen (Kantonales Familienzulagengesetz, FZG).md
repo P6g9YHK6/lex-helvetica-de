@@ -4,7 +4,7 @@ nr: "885"
 title: "Gesetz über die Familienzulagen"
 short: "Kantonales Familienzulagengesetz, FZG"
 link: "https://srl.lu.ch/app/de/texts_of_law/885"
-version_date: "2013-01-01"
+version_date: "2019-01-01"
 type: "Gesetz"
 adopted: "2008-09-08"
 in_force_since: "2001-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonales Familienzulagengesetz, FZG)
 
-vom 08.09.2008 (Stand 01.01.2013)
+vom 08.09.2008 (Stand 01.01.2019)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -80,7 +80,7 @@ beschliesst:
 - a. die «Familienausgleichskasse des Kantons Luzern» als kantonale Familienausgleichskasse,
 - b. die Familienausgleichskassen, welche durch die AHV-Ausgleichskassen geführt werden.
 
-<sup>2</sup> Familienausgleichskassen gemäss Absatz 1b, die im Kanton tätig sein wollen, haben sich bei der Geschäftsstelle der kantonalen Aufsichtskommission anzumelden.
+<sup>2</sup> Familienausgleichskassen gemäss Absatz 1b, die im Kanton tätig sein wollen, haben sich bei der Geschäftsstelle der kantonalen Aufsichtsbehörde anzumelden.
 
 #### § 7 Familienausgleichskasse des Kantons Luzern <a id="art-7"></a>
 
@@ -144,13 +144,13 @@ beschliesst:
 
 <sup>2</sup> Er setzt die Beiträge an die Familienausgleichskasse des Kantons Luzern fest und genehmigt ihre Jahresrechnung und ihren Jahresbericht.
 
-#### § 13 Kantonale Aufsichtskommission <a id="art-13"></a>
+#### § 13 Kantonale Aufsichtsbehörde <a id="art-13"></a>
 
-<sup>1</sup> Die Aufsichtskommission für die Ausgleichskasse Luzern überwacht als kantonale Aufsichtskommission die Familienausgleichskassen, die im Kanton tätig sind.
+<sup>1</sup> Der Verwaltungsrat für die Ausgleichskasse Luzern gemäss dem Gesetz über das Sozialversicherungszentrum vom 10. September 2018[^art_13-1] ist die kantonale Aufsichtsbehörde über die Familienausgleichskassen, die im Kanton tätig sind.
 
-<sup>2</sup> Die Ausgleichskasse Luzern führt die Geschäftsstelle der kantonalen Aufsichtskommission als übertragene Aufgabe. Der Kanton vergütet der Ausgleichskasse die daraus entstehenden Kosten.
+<sup>2</sup> Die Ausgleichskasse Luzern führt die Geschäftsstelle der kantonalen Aufsichtsbehörde als übertragene Aufgabe. Der Kanton vergütet der Ausgleichskasse die daraus entstehenden Kosten.
 
-<sup>3</sup> Die kantonale Aufsichtskommission hat insbesondere folgende Aufgaben:
+<sup>3</sup> Die kantonale Aufsichtsbehörde hat insbesondere folgende Aufgaben:
 
 - a. Beratung des Regierungsrates in Fragen der Familienzulagenordnung und bei der Genehmigung der Jahresrechnung und des Jahresberichts der Familienausgleichskasse des Kantons Luzern,
 - b. Erlass des Anlagereglements der Familienausgleichskasse des Kantons Luzern,
@@ -160,7 +160,9 @@ beschliesst:
 - f. Verfügen von Massnahmen gegenüber Familienausgleichskassen, die ihre gesetzlichen Aufgaben oder Pflichten nicht oder mangelhaft erfüllen,
 - g. Festsetzung des Beitrages an die Verbandsabrechnungsstellen für deren Verwaltungskosten gemäss § 9 Absatz 4.
 
-<sup>4</sup> Die im Kanton Luzern tätigen Familienausgleichskassen haben der kantonalen Aufsichtskommission oder deren Geschäftsstelle die verlangten Auskünfte über die Geschäftsführung zu erteilen.
+<sup>4</sup> Die im Kanton Luzern tätigen Familienausgleichskassen haben der kantonalen Aufsichtsbehörde oder deren Geschäftsstelle die verlangten Auskünfte über die Geschäftsführung zu erteilen.
+
+[^art_13-1]: SRL Nr. [880](https://srl.lu.ch/data/880/de)
 
 ## 4 Finanzierung
 
@@ -291,3 +293,9 @@ K 2008 2400 | G 2008 386
 | 10.09.2012 | 01.01.2013 | § 20 Abs. 3 | geändert | G 2012 243 |
 | 10.09.2012 | 01.01.2013 | § 20 Abs. 4 | geändert | G 2012 243 |
 | 10.09.2012 | 01.01.2013 | § 25a | eingefügt | G 2012 243 |
+| 10.09.2018 | 01.01.2019 | § 6 Abs. 2 | geändert | G 2018-066 |
+| 10.09.2018 | 01.01.2019 | § 13 | Titel geändert | G 2018-066 |
+| 10.09.2018 | 01.01.2019 | § 13 Abs. 1 | geändert | G 2018-066 |
+| 10.09.2018 | 01.01.2019 | § 13 Abs. 2 | geändert | G 2018-066 |
+| 10.09.2018 | 01.01.2019 | § 13 Abs. 3 | geändert | G 2018-066 |
+| 10.09.2018 | 01.01.2019 | § 13 Abs. 4 | geändert | G 2018-066 |
