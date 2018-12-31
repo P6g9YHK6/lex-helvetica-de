@@ -3,7 +3,7 @@ canton: "LU"
 nr: "28b"
 title: "Statistikverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/28b"
-version_date: "2015-02-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "2007-12-11"
 in_force_since: "2008-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Statistikverordnung
 
-vom 11.12.2007 (Stand 01.02.2015)
+vom 11.12.2007 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -75,13 +75,7 @@ beschliesst:
 
 <sup>5</sup> Der vom Regierungsrat mit dem Mehrjahresprogramm beschlossene Finanzbedarf wird in den Aufgaben- und Finanzplan des Kantons aufgenommen.
 
-## § 6 Jährliche Aktualisierung des Mehrjahresprogramms <a id="art-6"></a>
-
-<sup>1</sup> Die zentrale Statistikstelle ist jährlich über den Stand der Realisierung der geplanten statistischen Tätigkeiten zu informieren.
-
-<sup>2</sup> Wird eine neue statistische Tätigkeit, eine grundlegende Änderung oder die Aufhebung einer bestehenden statistischen Tätigkeit geplant, so ist die zentrale Statistikstelle umgehend zu orientieren.
-
-<sup>3</sup> Die zentrale Statistikstelle berichtet dem Regierungsrat jährlich im ersten Quartal über den Stand der Realisierung des Mehrjahresprogramms und unterbreitet ihm allfällige Änderungen zum Beschluss.
+## § 6 … <a id="art-6"></a>
 
 ## § 7 Qualitätssicherung <a id="art-7"></a>
 
@@ -153,3 +147,4 @@ G 2007 488
 | 20.10.2009 | 01.01.2010 | § 2 Abs. 1, f. | eingefügt | G 2009 309 |
 | 20.01.2015 | 01.02.2015 | § 5 Abs. 3 | geändert | G 2015 43 |
 | 20.01.2015 | 01.02.2015 | § 5 Abs. 5 | geändert | G 2015 43 |
+| 27.11.2018 | 01.01.2019 | § 6 | aufgehoben | G 2018-098 |
