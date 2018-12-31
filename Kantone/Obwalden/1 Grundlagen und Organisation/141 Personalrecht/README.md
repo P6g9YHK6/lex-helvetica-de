@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [141.11](141.11%20Personalverordnung%20%28PV%29.md) | Personalverordnung | PV | 2005-07-01 | 2012-01-01 ([OW OGS 2011, 070 - ABl 2011, 2081](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/109/pdf_file)) |
+| [141.11](141.11%20Personalverordnung%20%28PV%29.md) | Personalverordnung | PV | 2005-07-01 | 2019-01-01 ([OW OGS 2018, 046 - ABl 2018, 1974](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4231/pdf_file)) |
 | [141.111](141.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Stellenbewertung%20und%20Entl%C3%B6hnung.md) | Ausführungsbestimmungen über die Stellenbewertung und Entlöhnung |  | 2006-01-01 | 2015-01-01 ([OW OGS 2014, 041 - ABl 2014, 1704](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3936/pdf_file)) |
 | [141.112](141.112%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Anstellungsbefugnisse%20und%20das%20Personaldossier.md) | Ausführungsbestimmungen über die Anstellungsbefugnisse und das Personaldossier |  | 1999-07-01 | 2016-02-01 ([OW OGS 2016, 003 - ABl 2016, 152](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4029/pdf_file)) |
 | [141.113](141.113%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Arbeitszeit%20bei%20der%20kantonalen%20Verwaltung.md) | Ausführungsbestimmungen über die Arbeitszeit bei der kantonalen Verwaltung |  | 1989-01-01 | 2017-01-01 ([OW OGS 2016, 084 - ABl 2016, 2196](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4110/pdf_file)) |
