@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -13,9 +13,6 @@
 | [811.14](811.14%20Regierungsbeschluss%20%C3%BCber%20die%20Ausgleichs-%2C%20Verzugs-%20und%20R%C3%BCckerstattungszinsen%20f%C3%BCr%20Steuerbetr%C3%A4ge.md) | Regierungsbeschluss über die Ausgleichs-, Verzugs- und Rückerstattungszinsen für Steuerbeträge |  | 2003-01-01 | 2017-01-01 ([SG 2017-010](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1696/pdf_file)) |
 | [811.15](811.15%20Regierungsbeschluss%20%C3%BCber%20Tarife%20der%20Quellensteuer%20f%C3%BCr%20die%20Steuerperiode%202018.md) | Regierungsbeschluss über Tarife der Quellensteuer für die Steuerperiode 2018 |  | 2006-01-01 | 2018-01-01 ([SG 2018-014](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1771/pdf_file)) |
 | [811.3](811.3%20Konkordat%20zwischen%20den%20Kantonen%20der%20schweizerischen%20Eidgenossenschaft%20%C3%BCber%20den%20Ausschluss%E2%80%A6.md) | Konkordat zwischen den Kantonen der schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen |  | 1949-10-06 | 1949-10-06 |
-| [811.4](811.4%20Gesetz%20%C3%BCber%20die%20Bildung%20von%20Arbeitsbeschaffungsreserven%20der%20privaten%20Wirtschaft.md) | Gesetz über die Bildung von Arbeitsbeschaffungsreserven der privaten Wirtschaft |  | 1971-01-01 | 1971-01-01 |
-| [811.41](811.41%20Gesetz%20%C3%BCber%20steuerbeg%C3%BCnstigte%20Arbeitsbeschaffungsreserven%20%28GsA%29.md) | Gesetz über steuerbegünstigte Arbeitsbeschaffungsreserven | GsA | 1988-12-01 | 1988-12-01 |
-| [811.411](811.411%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20steuerbeg%C3%BCnstigte%20Arbeitsbeschaffungsreserven.md) | Vollzugsverordnung zum Gesetz über steuerbegünstigte Arbeitsbeschaffungsreserven |  | 1988-12-01 | 1988-12-01 |
 | [811.711](811.711%20Vereinbarung%20zwischen%20der%20Regierung%20des%20F%C3%BCrstentums%20Liechtenstein%20und%20dem%20Regierungsrat%20des%20Kantons%E2%80%A6.md) | Vereinbarung zwischen der Regierung des Fürstentums Liechtenstein und dem Regierungsrat des Kantons St.Gallen über die Befreiung von Zuwendungen an gemeinnützige und wohltätige Zwecke von der Erbschafts-, Vermächtnis- und Schenkungssteuer |  | 1957-06-22 | 1957-06-22 |
 | [811.714](811.714%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Basel-Landschaft%20und%20dem%20Regierungsrat%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Basel-Landschaft und dem Regierungsrat des Kantons St.Gallen betreffend die Erbschafts-, Vermächtnis- und Schenkungssteuer |  | 1960-12-05 | 1960-12-05 |
 | [811.715](811.715%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Z%C3%BCrich%20und%20dem%20Regierungsrat%20des%20Kantons%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Zürich und dem Regierungsrat des Kantons St.Gallen betreffend Steuerbefreiung für Zuwendungen an gemeinnützige, wohltätige oder kirchliche Zwecke |  | 1964-07-23 | 1964-07-23 |
