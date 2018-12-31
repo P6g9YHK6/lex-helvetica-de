@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -24,6 +24,7 @@
 | [140.32](140.32%20Verordnung%20%C3%BCber%20die%20Anh%C3%B6rung%20der%20Gemeinden.md) | Verordnung über die Anhörung der Gemeinden |  | 2006-07-01 | 2018-01-01 ([BL 2017.086](https://bl.clex.ch/api/de/change_documents/file_dictionaries/422/pdf_file)) |
 | [140.41](140.41%20Verordnung%20%C3%BCber%20die%20regierungsr%C3%A4tlichen%20Kommissionen%20%28Kommissionsverordnung%2C%20KoV%29.md) | Verordnung über die regierungsrätlichen Kommissionen | Kommissionsverordnung, KoV | 2015-05-01 | 2017-09-01 ([BL 2017.039](https://bl.clex.ch/api/de/change_documents/file_dictionaries/380/pdf_file)) |
 | [140.51](140.51%20Verordnung%20%C3%BCber%20die%20Informatik%20%28Informatikverordnung%29.md) | Verordnung über die Informatik | Informatikverordnung | 2003-01-01 | 2017-03-01 ([BL 2017.011](https://bl.clex.ch/api/de/change_documents/file_dictionaries/340/pdf_file)) |
+| [140.52](140.52%20Verordnung%20%C3%BCber%20das%20IT-Forum%20Kanton-Gemeinden.md) | Verordnung über das IT-Forum Kanton-Gemeinden |  | 2019-01-01 | 2019-01-01 ([BL 2018.070](https://bl.clex.ch/api/de/change_documents/file_dictionaries/488/pdf_file)) |
 | [140.551](140.551%20Benutzungsreglement%20Informatikmittel.md) | Benutzungsreglement Informatikmittel |  | 2003-01-01 | 2017-07-01 ([BL 2017.031](https://bl.clex.ch/api/de/change_documents/file_dictionaries/362/pdf_file)) |
 | [140.61](140.61%20Verordnung%20%C3%BCber%20das%20%C3%9Cbersetzungswesen.md) | Verordnung über das Übersetzungswesen |  | 2013-06-01 | 2018-01-01 ([BL 2017.086](https://bl.clex.ch/api/de/change_documents/file_dictionaries/422/pdf_file)) |
 | [140.611](140.611%20Reglement%20zur%20Verordnung%20%C3%BCber%20das%20%C3%9Cbersetzungswesen.md) | Reglement zur Verordnung über das Übersetzungswesen |  | 2015-01-01 | 2016-10-01 ([BL 2016.052](https://bl.clex.ch/api/de/change_documents/file_dictionaries/294/pdf_file)) |
