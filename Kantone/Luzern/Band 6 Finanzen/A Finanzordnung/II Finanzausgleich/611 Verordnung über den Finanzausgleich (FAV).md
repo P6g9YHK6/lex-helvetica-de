@@ -4,7 +4,7 @@ nr: "611"
 title: "Verordnung über den Finanzausgleich"
 short: "FAV"
 link: "https://srl.lu.ch/app/de/texts_of_law/611"
-version_date: "2018-12-01"
+version_date: "2019-01-01"
 type: "Verordnung"
 adopted: "2002-12-03"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FAV)
 
-vom 03.12.2002 (Stand 01.12.2018)
+vom 03.12.2002 (Stand 01.01.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -34,6 +34,8 @@ beschliesst:
 <sup>1</sup> Das Finanzdepartement ist zuständiges Departement gemäss Gesetz über den Finanzausgleich vom 5. März 2002[^art_1-1] (Gesetz).
 
 <sup>2</sup> Die Lustat Statistik Luzern berechnet die Finanzausgleichsleistungen, insbesondere das Ressourcenpotenzial, den Ressourcenausgleich, die Beiträge an den Disparitätenabbau, den Lastenausgleich und den Pro-Kopf-Beitrag an Gemeindefusionen, zuhanden des Finanzdepartementes. Sie wendet dabei die in den Anhängen 1 bis 5 publizierten statistischen Formeln an.
+
+<sup>3</sup> Die Kosten der Lustat Statistik Luzern für ihre Leistungen nach Absatz 2 werden durch den Kanton getragen.
 
 [^art_1-1]: SRL Nr. [610](https://srl.lu.ch/data/610/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -242,12 +244,12 @@ G 2002 558
 
 ## Anhänge
 
-- [Anhang 1: Mindestausstattung (§ 4 Abs. 1)](https://srl.lu.ch/api/annex_document_dictionaries/1695)
-- [Anhang 2: Topografischer Lastenausgleich (§ 5)](https://srl.lu.ch/api/annex_document_dictionaries/1696)
-- [Anhang 3: Bildungslastenausgleich (§ 6)](https://srl.lu.ch/api/annex_document_dictionaries/1697)
-- [Anhang 4: Lasten aus der Bevölkerungszusammensetzung (§ 7)](https://srl.lu.ch/api/annex_document_dictionaries/1698)
-- [Anhang 5: Infrastrukturlastenausgleich (§ 8)](https://srl.lu.ch/api/annex_document_dictionaries/1699)
-- [Anhang 6: Berechnung der Nettovermögenserträge (§ 3 Abs. 1)](https://srl.lu.ch/api/annex_document_dictionaries/1700)
+- [Anhang 1: Mindestausstattung (§ 4 Abs. 1)](https://srl.lu.ch/api/annex_document_dictionaries/1848)
+- [Anhang 2: Topografischer Lastenausgleich (§ 5)](https://srl.lu.ch/api/annex_document_dictionaries/1849)
+- [Anhang 3: Bildungslastenausgleich (§ 6)](https://srl.lu.ch/api/annex_document_dictionaries/1850)
+- [Anhang 4: Lasten aus der Bevölkerungszusammensetzung (§ 7)](https://srl.lu.ch/api/annex_document_dictionaries/1851)
+- [Anhang 5: Infrastrukturlastenausgleich (§ 8)](https://srl.lu.ch/api/annex_document_dictionaries/1852)
+- [Anhang 6: Berechnung der Nettovermögenserträge (§ 3 Abs. 1)](https://srl.lu.ch/api/annex_document_dictionaries/1853)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -311,3 +313,4 @@ G 2002 558
 | 06.11.2018 | 01.12.2018 | Anhang 3 | Inhalt geändert | G 2018-068 |
 | 06.11.2018 | 01.12.2018 | Anhang 4 | Inhalt geändert | G 2018-068 |
 | 06.11.2018 | 01.12.2018 | Anhang 5 | Inhalt geändert | G 2018-068 |
+| 27.11.2018 | 01.01.2019 | § 1 Abs. 3 | eingefügt | G 2018-098 |
