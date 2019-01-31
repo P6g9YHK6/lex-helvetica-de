@@ -3,7 +3,7 @@ canton: "LU"
 nr: "28e"
 title: "Verordnung über die kantonalen Bevölkerungsbefragungen"
 link: "https://srl.lu.ch/app/de/texts_of_law/28e"
-version_date: "2017-09-01"
+version_date: "2019-02-01"
 type: "Verordnung"
 adopted: "2013-03-05"
 in_force_since: "2009-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die kantonalen Bevölkerungsbefragungen
 
-vom 05.03.2013 (Stand 01.09.2017)
+vom 05.03.2013 (Stand 01.02.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -63,7 +63,7 @@ beschliesst:
 - b. ist zuständig für die Ziehung der Stichprobe aus den Einwohnerregistern,
 - c. legt in Zusammenarbeit mit den Departementen und der Staatskanzlei den Fragenkatalog fest,
 - d. legt die Befragungsmethode fest,
-- e. beauftragt für die Durchführung der Befragungen ein externes Befragungsinstitut.
+- e. kann für die Durchführung der Befragungen ein externes Befragungsinstitut beauftragen.
 
 ## § 5 Periodizität und Erhebungszeitpunkt <a id="art-5"></a>
 
@@ -93,3 +93,4 @@ G 2013 54
 |---|---|---|---|---|
 | 05.03.2013 | 01.04.2013 | Erlass | Erstfassung | G 2013 54 |
 | 04.07.2017 | 01.09.2017 | § 5 Abs. 2 | geändert | G 2017-080 |
+| 15.01.2019 | 01.02.2019 | § 4 Abs. 1, e. | geändert | G 2019-001 |
