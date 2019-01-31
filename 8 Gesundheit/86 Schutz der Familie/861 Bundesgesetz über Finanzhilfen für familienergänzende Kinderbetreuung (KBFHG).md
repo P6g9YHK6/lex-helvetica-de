@@ -2,34 +2,35 @@
 sr: "861"
 title: "Bundesgesetz vom 4. Oktober 2002 über Finanzhilfen für familienergänzende Kinderbetreuung (KBFHG)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/31"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/31/20180701/de"
-version_date: "2018-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/31/20190201/de"
+version_date: "2019-02-01"
 type: "Bundesgesetz"
 adopted: "2002-10-04"
 in_force_since: "2003-02-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Bundesgesetz über Finanzhilfen für familienergänzende Kinderbetreuung 
+# Bundesgesetz über Finanzhilfen für familienergänzende Kinderbetreuung
 
-## (KBFHG)[^kbfhg_1-1]
+(KBFHG)**[^preface-1]**
 
-vom 4. Oktober 2002 (Stand am 1. Juli 2018)
+vom 4. Oktober 2002 (Stand am 1. Februar 2019)
+
+[^preface-1]: Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 ([AS **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [BBl **2016** 6377](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf Artikel 116 Absatz 1 der Bundesverfassung[^kbfhg_1-2], nach Einsicht in den Bericht der Kommission für soziale Sicherheit und Gesundheit des Nationalrates vom 22. Februar 2002[^kbfhg_1-3] und in die Stellungnahme des Bundesrates vom 27. März 2002[^kbfhg_1-4],
+gestützt auf Artikel 116 Absatz 1 der Bundesverfassung[^preamble-1], nach Einsicht in den Bericht der Kommission für soziale Sicherheit und Gesundheit des Nationalrates vom 22. Februar 2002[^preamble-2] *** ***und in die Stellungnahme des Bundesrates vom 27. März 2002[^preamble-3],
 
 beschliesst:
 
-[^kbfhg_1-1]: Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377). 
-[^kbfhg_1-2]: SR 101 
-[^kbfhg_1-3]: BBl 2002 4219 
-[^kbfhg_1-4]: BBl 2002 4262 
+[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: [BBl **2002** 4219](https://fedlex.data.admin.ch/eli/fga/2002/624)
+[^preamble-3]: [BBl **2002** 4262](https://fedlex.data.admin.ch/eli/fga/2002/627)
 
-## 1. Abschnitt:[^1_abschnitt_5_zweck_und_massnahmen-1] Zweck und Massnahmen
+## 1. Abschnitt:**[^1_abschnitt_zweck_und_massnahmen-1]** Zweck und Massnahmen
 
-[^1_abschnitt_5_zweck_und_massnahmen-1]: Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377). 
+[^1_abschnitt_zweck_und_massnahmen-1]: Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 ([AS **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [BBl **2016** 6377](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
 ### Art. 1 <a id="art-1"></a>
 
@@ -41,9 +42,9 @@ beschliesst:
 - b. die Erhöhung von kantonalen und kommunalen Subventionen für die familienergänzende Kinderbetreuung, wenn dadurch die Drittbetreuungskosten der Eltern reduziert werden können;
 - c. Projekte zur besseren Abstimmung des familienergänzenden Betreuungsangebotes auf die Bedürfnisse der Eltern.
 
-## 2. Abschnitt: Finanzhilfen für die Schaffung von familienergänzenden Betreuungsplätzen für Kinder und für Projekte mit Innovationscharakter[^2_abschnitt-1] 
+## 2. Abschnitt: Finanzhilfen für die Schaffung von familienergänzenden Betreuungsplätzen für Kinder und für Projekte mit Innovationscharakter**[^2_abschnitt_finanzhilfen_für_die_schaffu-1]**
 
-[^2_abschnitt-1]: Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377). 
+[^2_abschnitt_finanzhilfen_für_die_schaffu-1]: Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 ([AS **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [BBl **2016** 6377](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
 ### Art. 2 Empfängerinnen und Empfänger[^art_2-1] <a id="art-2"></a>
 
@@ -56,8 +57,8 @@ beschliesst:
 
 <sup>2</sup> Die Finanzhilfen werden in erster Linie für neue Institutionen gewährt. Sie können auch für bestehende Institutionen gewährt werden, die ihr Angebot wesentlich erhöhen.
 
-[^art_2-1]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 307; BBl 2010 1627). 
-[^art_2-2]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 307; BBl 2010 1627). 
+[^art_2-1]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011 ([AS **2011** 307](https://fedlex.data.admin.ch/eli/oc/2011/47); [BBl **2010** 1627](https://fedlex.data.admin.ch/eli/fga/2010/288)).
+[^art_2-2]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011 ([AS **2011** 307](https://fedlex.data.admin.ch/eli/oc/2011/47); [BBl **2010** 1627](https://fedlex.data.admin.ch/eli/fga/2010/288)).
 
 ### Art. 3 Voraussetzungen <a id="art-3"></a>
 
@@ -80,19 +81,15 @@ beschliesst:
 
 <sup>4</sup> Die Finanzhilfen werden nur ausgerichtet, wenn die Kantone, öffentlich-rechtliche Gebietskörperschaften, Arbeitgeber oder andere Dritte sich ebenfalls angemessen finanziell beteiligen.[^art_3-3]
 
-[^art_3-1]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 307; BBl 2010 1627). 
-[^art_3-2]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 307; BBl 2010 1627). 
-[^art_3-3]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377). 
+[^art_3-1]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011 ([AS **2011** 307](https://fedlex.data.admin.ch/eli/oc/2011/47); [BBl **2010** 1627](https://fedlex.data.admin.ch/eli/fga/2010/288)).
+[^art_3-2]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011 ([AS **2011** 307](https://fedlex.data.admin.ch/eli/oc/2011/47); [BBl **2010** 1627](https://fedlex.data.admin.ch/eli/fga/2010/288)).
+[^art_3-3]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 ([AS **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [BBl **2016** 6377](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
-## 2a. Abschnitt:[^2a_abschnitt_12-1]
+## 2*a*. Abschnitt:**[^2a_abschnitt_finanzhilfen_für_die_erhöhu-1]** Finanzhilfen für die Erhöhung von Subventionen und für Projekte zur besseren Abstimmung des familienergänzenden Betreuungsangebots auf die Bedürfnisse der Eltern
 
-[^2a_abschnitt_12-1]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377). 
+[^2a_abschnitt_finanzhilfen_für_die_erhöhu-1]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 ([AS **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [BBl **2016** 6377](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
-### Finanzhilfen für die Erhöhung von Subventionen und für Projekte zur besseren Abstimmung des familienergänzenden Betreuungsangebots auf die Bedürfnisse der Eltern 
-
-#### Art. 3a <a id="art-3a"></a>
-
-Finanzhilfen für die Erhöhung von kantonalen und kommunalen Subventionen für die familienergänzende Kinderbetreuung
+### Art. 3*a* Finanzhilfen für die Erhöhung von kantonalen und kommunalen Subventionen für die familienergänzende Kinderbetreuung <a id="art-3a"></a>
 
 <sup>1</sup> Die Finanzhilfen für die Erhöhung von kantonalen und kommunalen Subventionen für die familienergänzende Kinderbetreuung können Kantonen gewährt werden, die gewährleisten, die Summe der Subventionen von Kanton und Gemeinden für die familienergänzende Kinderbetreuung zu erhöhen mit dem Ziel, die Drittbetreuungskosten der Eltern zu reduzieren. Als Referenz für den Vergleich gilt das Kalenderjahr vor Gewährung der Finanzhilfen. Von Kantonen oder Gemeinden gesetzlich vorgeschriebene Beiträge der Arbeitgeber an die Erhöhung der Subventionen werden angerechnet.
 
@@ -100,9 +97,7 @@ Finanzhilfen für die Erhöhung von kantonalen und kommunalen Subventionen für 
 
 <sup>3</sup> Sie können einem Kanton während der Laufzeit dieses Gesetzes nur einmal gewährt werden.
 
-#### Art. 3b <a id="art-3b"></a>
-
-Finanzhilfen für Projekte zur besseren Abstimmung des familienergänzenden Betreuungsangebots auf die Bedürfnisse der Eltern
+### Art. 3*b* Finanzhilfen für Projekte zur besseren Abstimmung des familienergänzenden Betreuungsangebots auf die Bedürfnisse der Eltern <a id="art-3b"></a>
 
 <sup>1</sup> Die Finanzhilfen für Projekte zur besseren Abstimmung des familienergänzenden Betreuungsangebots auf die Bedürfnisse der Eltern können Kantonen, Gemeinden, weiteren juristischen sowie natürlichen Personen gewährt werden.
 
@@ -114,13 +109,13 @@ Finanzhilfen für Projekte zur besseren Abstimmung des familienergänzenden Betr
 
 <sup>3</sup> Die Projekte müssen den kantonalen Qualitätsanforderungen genügen.
 
-## 2b. Abschnitt: Verfügbare Mittel, Bemessung und Dauer der Finanzhilfen[^2b_abschnitt-1] 
+## 2*b*. Abschnitt: Verfügbare Mittel, Bemessung und Dauer der Finanzhilfen**[^2b_abschnitt_verfügbare_mittel_bemessung-1]**
 
-[^2b_abschnitt-1]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377). 
+[^2b_abschnitt_verfügbare_mittel_bemessung-1]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 ([AS **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [BBl **2016** 6377](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
 ### Art. 4 Verfügbare Mittel <a id="art-4"></a>
 
-<sup>1</sup> Die Bundesversammlung beschliesst für die Finanzhilfen nach dem 2. Abschnitt (Art. 2 und 3) und dem 2a. Abschnitt (Art. 3a und 3b) je einen mehrjährigen Verpflichtungskredit.[^art_4-1]
+<sup>1</sup> Die Bundesversammlung beschliesst für die Finanzhilfen nach dem 2. Abschnitt (Art. 2 und 3) und dem 2*a*. Abschnitt (Art. 3*a* und 3*b*) je einen mehrjährigen Verpflichtungskredit.[^art_4-1]
 
 <sup>2</sup> …[^art_4-2]
 
@@ -128,13 +123,11 @@ Finanzhilfen für Projekte zur besseren Abstimmung des familienergänzenden Betr
 
 <sup>3</sup> Übersteigen die Gesuche die zur Verfügung stehenden Mittel, so erlässt das Eidgenössische Departement des Innern eine Prioritätenordnung; dabei wird eine ausgewogene regionale Verteilung angestrebt.
 
-[^art_4-1]: Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377). 
-[^art_4-2]: Aufgehoben durch Ziff. I des BG vom 16. Juni 2017, mit Wirkung seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377). 
-[^art_4-3]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2010 (AS 2011 307; BBl 2010 1627). Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377). 
+[^art_4-1]: Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 ([AS **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [BBl **2016** 6377](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
+[^art_4-2]: Aufgehoben durch Ziff. I des BG vom 16. Juni 2017, mit Wirkung seit 1. Juli 2018 ([AS **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [BBl **2016** 6377](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
+[^art_4-3]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2010 ([AS **2011** 307](https://fedlex.data.admin.ch/eli/oc/2011/47); [BBl **2010** 1627](https://fedlex.data.admin.ch/eli/fga/2010/288)). Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 ([AS **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [BBl **2016** 6377](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
-### Art. 5[^art_5-1] <a id="art-5"></a>
-
-Bemessung und Dauer der Finanzhilfen
+### Art. 5[^art_5-1] Bemessung und Dauer der Finanzhilfen <a id="art-5"></a>
 
 <sup>1</sup> Die Finanzhilfen an Kindertagesstätten und Einrichtungen für die schulergänzende Betreuung decken höchstens einen Drittel der Investitions- und Betriebskosten. Sie dürfen pro Platz und Jahr 5000 Franken nicht übersteigen.
 
@@ -142,23 +135,21 @@ Bemessung und Dauer der Finanzhilfen
 
 <sup>3</sup> Die Finanzhilfen für Projekte mit Innovationscharakter decken höchstens einen Drittel der Kosten des Projekts einschliesslich seiner Evaluation.
 
-<sup>3bis</sup> Die Finanzhilfen nach Artikel 3a werden während der ersten drei Jahre der Subventionserhöhung gewährt. Sie betragen im ersten Jahr 65 Prozent, im zweiten Jahr 35 Prozent und im dritten Jahr 10 Prozent der Subventionserhöhung.[^art_5-2]
+<sup>3bis</sup> Die Finanzhilfen nach Artikel 3*a* werden während der ersten drei Jahre der Subventionserhöhung gewährt. Sie betragen im ersten Jahr 65 Prozent, im zweiten Jahr 35 Prozent und im dritten Jahr 10 Prozent der Subventionserhöhung.[^art_5-2]
 
-<sup>3ter</sup> Die Finanzhilfen nach Artikel 3b decken höchstens die Hälfte der Kosten des Projekts einschliesslich seiner Evaluation.[^art_5-3]
+<sup>3ter</sup> Die Finanzhilfen nach Artikel 3*b* decken höchstens die Hälfte der Kosten des Projekts einschliesslich seiner Evaluation.[^art_5-3]
 
 <sup>4</sup> Die Finanzhilfen werden während höchstens drei Jahren ausgerichtet.
 
-[^art_5-1]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 307; BBl 2010 1627). 
-[^art_5-2]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377). 
-[^art_5-3]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377). 
+[^art_5-1]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011 ([AS **2011** 307](https://fedlex.data.admin.ch/eli/oc/2011/47); [BBl **2010** 1627](https://fedlex.data.admin.ch/eli/fga/2010/288)).
+[^art_5-2]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 ([AS **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [BBl **2016** 6377](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
+[^art_5-3]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 ([AS **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [BBl **2016** 6377](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
-## 3. Abschnitt: Verfahren[^3_abschnitt_verfahren20-1]
+## 3. Abschnitt: Verfahren**[^3_abschnitt_verfahren-1]**
 
-[^3_abschnitt_verfahren20-1]: Fassung gemäss Anhang Ziff. 121 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
+[^3_abschnitt_verfahren-1]: Fassung gemäss Anhang Ziff. 121 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 ([AS **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)[1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [BBl **2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-### Art. 6[^art_6-1] <a id="art-6"></a>
-
-Gesuche um Finanzhilfen
+### Art. 6[^art_6-1] Gesuche um Finanzhilfen <a id="art-6"></a>
 
 <sup>1</sup> Gesuche um Finanzhilfen sind beim Bundesamt für Sozialversicherungen (BSV) einzureichen.
 
@@ -168,17 +159,15 @@ Gesuche um Finanzhilfen
 
 <sup>4</sup> Natürliche Personen, Kantone, Gemeinden und weitere juristische Personen müssen das Gesuch vor Beginn des Projekts mit Innovationscharakter einreichen.
 
-<sup>5</sup> Die Kantone müssen das Gesuch um Finanzhilfen nach Artikel 3a vor der Erhöhung von kantonalen und kommunalen Subventionen für die familienergänzende Kinderbetreuung einreichen.[^art_6-2]
+<sup>5</sup> Die Kantone müssen das Gesuch um Finanzhilfen nach Artikel 3*a* vor der Erhöhung von kantonalen und kommunalen Subventionen für die familienergänzende Kinderbetreuung einreichen.[^art_6-2]
 
-<sup>6</sup> Kantone, Gemeinden, weitere juristische sowie natürliche Personen müssen das Gesuch um Finanzhilfen nach Artikel 3b vor Beginn des Projekts einreichen. Sofern es sich nicht um ein Gesuch eines Kantons handelt, ist dem Gesuch eine Stellungnahme der betreffenden Kantone beizulegen.[^art_6-3]
+<sup>6</sup> Kantone, Gemeinden, weitere juristische sowie natürliche Personen müssen das Gesuch um Finanzhilfen nach Artikel 3*b* vor Beginn des Projekts einreichen. Sofern es sich nicht um ein Gesuch eines Kantons handelt, ist dem Gesuch eine Stellungnahme der betreffenden Kantone beizulegen.[^art_6-3]
 
-[^art_6-1]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 307; BBl 2010 1627). 
-[^art_6-2]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377). 
-[^art_6-3]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377). 
+[^art_6-1]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011 ([AS **2011** 307](https://fedlex.data.admin.ch/eli/oc/2011/47); [BBl **2010** 1627](https://fedlex.data.admin.ch/eli/fga/2010/288)).
+[^art_6-2]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 ([AS **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [BBl **2016** 6377](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
+[^art_6-3]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 ([AS **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [BBl **2016** 6377](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
-### Art. 7[^art_7-1] <a id="art-7"></a>
-
-Entscheid und Leistungsverträge[^art_7-2]
+### Art. 7[^art_7-1] Entscheid und Leistungsverträge[^art_7-2] <a id="art-7"></a>
 
 <sup>1</sup> Das BSV entscheidet durch Verfügung über die Gesuche der Kindertagesstätten, der Einrichtungen für die schulergänzende Betreuung und der Strukturen für die Koordination der Betreuung in Tagesfamilien; es hört vorher die zuständige Behörde des Kantons an.
 
@@ -186,9 +175,9 @@ Entscheid und Leistungsverträge[^art_7-2]
 
 <sup>3</sup> Das BSV entscheidet durch Verfügung über die Gesuche um Finanzhilfen für die Erhöhung von Subventionen für die familienergänzende Kinderbetreuung und für Projekte zur besseren Abstimmung des familienergänzenden Betreuungsangebotes auf die Bedürfnisse der Eltern.[^art_7-3]
 
-[^art_7-1]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 307; BBl 2010 1627). 
-[^art_7-2]: Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377). 
-[^art_7-3]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377). 
+[^art_7-1]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011 ([AS **2011** 307](https://fedlex.data.admin.ch/eli/oc/2011/47); [BBl **2010** 1627](https://fedlex.data.admin.ch/eli/fga/2010/288)).
+[^art_7-2]: Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 ([AS **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [BBl **2016** 6377](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
+[^art_7-3]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 ([AS **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [BBl **2016** 6377](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
 ## 4. Abschnitt: Evaluation
 
@@ -198,21 +187,23 @@ Die Auswirkung dieses Gesetzes wird regelmässig evaluiert.
 
 ## 5. Abschnitt: Schlussbestimmungen
 
-### Art. 9[^art_9-1] <a id="art-9"></a>
-
-Ausführungsbestimmungen
+### Art. 9[^art_9-1] Ausführungsbestimmungen <a id="art-9"></a>
 
 Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-[^art_9-1]: Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377). 
+[^art_9-1]: Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 ([AS **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [BBl **2016** 6377](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
-### Art. 9a[^art_9a-1] <a id="art-9a"></a>
-
-Übergangsbestimmung zur Änderung vom 16. Juni 2017
+### Art. 9*a*[^art_9a-1] Übergangsbestimmung zur Änderung vom 16. Juni 2017 <a id="art-9a"></a>
 
 Das BSV gewährt Finanzhilfen nach dem 2. Abschnitt (Art. 2 und 3) längstens bis zum 31. Januar 2019.
 
-[^art_9a-1]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377). 
+[^art_9a-1]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 ([AS **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [BBl **2016** 6377](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
+
+### Art. 9*b*[^art_9b-1] Verlängerung der Frist nach Artikel 9*a* <a id="art-9b"></a>
+
+Die Frist nach Artikel 9*a* wird bis zum 31. Januar 2023 verlängert.
+
+[^art_9b-1]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2018, in Kraft seit 1. Febr. 2019 ([AS **2019** 349](https://fedlex.data.admin.ch/eli/oc/2019/58); [BBl **2018** 3335](https://fedlex.data.admin.ch/eli/fga/2018/1271)[3361](https://fedlex.data.admin.ch/eli/fga/2018/1274)).
 
 ### Art. 10 Referendum, Geltungsdauer und Inkrafttreten <a id="art-10"></a>
 
@@ -228,10 +219,9 @@ Das BSV gewährt Finanzhilfen nach dem 2. Abschnitt (Art. 2 und 3) längstens bi
 
 <sup>6</sup> Die Geltungsdauer des Gesetzes wird ab Inkrafttreten der Änderung vom 16. Juni 2017 um fünf Jahre verlängert.[^art_10-3]
 
-[^art_10-1]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 307; BBl 2010 1627). 
-[^art_10-2]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit1. Febr. 2015 (AS 2015 513; BBl 2014 6619 6643). 
-[^art_10-3]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 (AS 2018 2247; BBl 2016 6377). 
+Datum des Inkrafttretens: 1. Febr. 2003[^art_10-4]
 
-Datum des Inkrafttretens: 1. Febr. 200332
-
-<sup>32</sup> BRB vom 9. Dez. 2002 
+[^art_10-1]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Febr. 2011 ([AS **2011** 307](https://fedlex.data.admin.ch/eli/oc/2011/47); [BBl **2010** 1627](https://fedlex.data.admin.ch/eli/fga/2010/288)).
+[^art_10-2]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit1. Febr. 2015 ([AS **2015** 513](https://fedlex.data.admin.ch/eli/oc/2015/70); [BBl **2014** 6619](https://fedlex.data.admin.ch/eli/fga/2014/1496)[6643](https://fedlex.data.admin.ch/eli/fga/2014/1499)).
+[^art_10-3]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Juli 2018 ([AS **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [BBl **2016** 6377](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
+[^art_10-4]: BRB vom 9. Dez. 2002
