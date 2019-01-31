@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [830.110](830.110%20Organisations-%20und%20Gesch%C3%A4ftsreglement%20des%20Kantonsspitals%20Obwalden.md) | Organisations- und Geschäftsreglement des Kantonsspitals Obwalden |  | 2018-01-01 | 2018-01-01 ([OW OGS 2017, 068 - ABl 2017, 2043](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4181/pdf_file)) |
 | [830.111](830.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20F%C3%BChrung%20des%20Kantonsspitals%20als%20Regiebetrieb%20nach%20den%20Grunds%C3%A4tzen%E2%80%A6.md) | Ausführungsbestimmungen über die Führung des Kantonsspitals als Regiebetrieb nach den Grundsätzen der neuen Verwaltungsführung |  | 2004-01-01 | 2016-01-01 |
-| [830.113](830.113%20Taxordnung%20des%20Kantonsspitals.md) | Taxordnung des Kantonsspitals |  | 2013-01-01 | 2015-01-01 |
 | [830.114](830.114%20Tarif%20des%20Kantonsspitals%20f%C3%BCr%20den%20Rettungsdienst.md) | Tarif des Kantonsspitals für den Rettungsdienst |  | 2005-09-01 | 2015-01-01 ([OW OGS 2014, 058 - ABl 2014, 2209](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3952/pdf_file)) |
 | [830.115](830.115%20Reglement%20%C3%BCber%20den%20Fonds%20f%C3%BCr%20Personen%20in%20wirtschaftlicher%20Notlage.md) | Reglement über den Fonds für Personen in wirtschaftlicher Notlage |  | 2007-06-01 | 2007-06-01 ([OW OGS 2008, 010 - ABl 2008, 60](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1038/pdf_file)) |
 | [830.511](830.511%20Regierungsratsbeschluss%20%C3%BCber%20den%20Erlass%20der%20Spitalliste.md) | Regierungsratsbeschluss über den Erlass der Spitalliste |  | 2005-01-01 | 2017-01-01 ([OW OGS 2016, 059 - ABl 2016, 1788](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4087/pdf_file)) |
