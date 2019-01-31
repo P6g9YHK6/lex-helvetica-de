@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [955.34](955.34%20Gesetz%20%C3%BCber%20die%20Spielautomaten%20und%20Spielbetriebe.md) | Gesetz über die Spielautomaten und Spielbetriebe |  | 2001-01-01 | 2007-01-01 |
 | [955.34.1](955.34.1%20Vorl%C3%A4ufige%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Spielautomaten%20und%20Spielbetriebe.md) | Vorläufige Verordnung zum Gesetz über die Spielautomaten und Spielbetriebe |  | 2004-01-01 | 2005-11-01 |
 | [955.35](955.35%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Aufsicht%20sowie%20die%20Bewilligung%20und%20Ertragsverwendung%E2%80%A6%20%28GSK%29.md) | Interkantonale Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten | GSK | 2006-07-01 | 2006-07-01 |
+| [955.351](955.351%20Zusatzvereinbarung%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Aufsicht%20sowie%20die%20Bewilligung%E2%80%A6%20%28IVLW%29.md) | Zusatzvereinbarung zur Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten vom 7.1.2005 | IVLW | 2019-02-01 | 2019-02-01 |
