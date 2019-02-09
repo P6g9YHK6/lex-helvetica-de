@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -22,5 +22,6 @@
 | [211.6](211.6%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Hochschule%E2%80%A6.md) | Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-11-01 | 2001-11-01 |
 | [211.61](211.61%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Heilp%C3%A4dagogik%20Z%C3%BCrich.md) | Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-02-07 | 2001-02-07 |
 | [211.72](211.72%20Kantonsratsbeschluss%20%C3%BCber%20den%20Sonderkredit%20zur%20Umsetzung%20des%20Konzeptes%20Informatik-Bildungsoffensive.md) | Kantonsratsbeschluss über den Sonderkredit zur Umsetzung des Konzeptes Informatik-Bildungsoffensive |  | 2003-04-03 | 2003-04-03 |
+| [211.73](211.73%20Kantonsratsbeschluss%20%C3%BCber%20einen%20Sonderkredit%20f%C3%BCr%20die%20IT-Bildungsoffensive.md) | Kantonsratsbeschluss über einen Sonderkredit für die IT-Bildungsoffensive |  | 2019-02-10 | 2019-02-10 ([SG 2019-032](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1869/pdf_file)) |
 | [211.81](211.81%20Vereinbarung%20%C3%BCber%20die%20Leistung%20von%20Schulbeitr%C3%A4gen%20f%C3%BCr%20Auszubildende%E2%80%A6%20%28Regionales%20Schulabkommen%29.md) | Vereinbarung über die Leistung von Schulbeiträgen für Auszubildende an Schulen der Sekundarstufe II (Regionales Schulabkommen) | Regionales Schulabkommen | 2001-08-13 | 2001-08-13 |
 | [211.83](211.83%20Interkantonale%20Vereinbarung%20f%C3%BCr%20Schulen%20mit%20spezifisch%20strukturierten%20Angeboten%20f%C3%BCr%20Hochbegabte.md) | Interkantonale Vereinbarung für Schulen mit spezifisch strukturierten Angeboten für Hochbegabte |  | 2004-08-01 | 2004-08-01 |
