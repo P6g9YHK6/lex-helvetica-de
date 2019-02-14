@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -30,6 +30,5 @@
 | [916.443.111](916.443.111%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Tieren%20und%20Tierprodukten%E2%80%A6%20%28EDAV-EU-EDI%29.md) | Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen sowie Nordirland (EDAV-EU-EDI) | EDAV-EU-EDI | 2016-01-01 | 2018-12-15 ([AS 2018 4701](https://fedlex.data.admin.ch/eli/oc/2018/745)) |
 | [916.443.112](916.443.112%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Dermatitis%20nodularis%E2%80%A6.md) | Verordnung des BLV vom 10. April 2017 über Massnahmen zur Verhinderung der Einschleppung der Dermatitis nodularis (Lumpy skin disease) aus bestimmten Mitgliedstaaten der Europäischen Union |  | 2017-04-12 | 2017-07-07 ([AS 2017 3677](https://fedlex.data.admin.ch/eli/oc/2017/417)) |
 | [916.443.113](916.443.113%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Chronisch%20auszehrenden%E2%80%A6.md) | Verordnung des BLV vom 4. November 2016 über Massnahmen zur Verhinderung der Einschleppung der Chronisch auszehrenden Krankheit (Chronic wasting disease) aus Norwegen, Schweden und Finnland |  | 2016-11-05 | 2017-12-02 ([AS 2017 6519](https://fedlex.data.admin.ch/eli/oc/2017/717)) |
-| [916.443.115](916.443.115%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Pest%20der%20kleinen%E2%80%A6.md) | Verordnung des BLV vom 4. Juli 2018 über Massnahmen zur Verhinderung der Einschleppung der Pest der kleinen Wiederkäuer aus Bulgarien |  | 2018-07-06 | 2018-10-13 ([AS 2018 3343](https://fedlex.data.admin.ch/eli/oc/2018/541)) |
 | [916.443.14](916.443.14%20Verordnung%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Heimtieren%20%28EDAV-Ht%29.md) | Verordnung vom 28. November 2014 über die Ein-, Durch- und Ausfuhr von Heimtieren (EDAV-Ht) | EDAV-Ht | 2014-12-29 | 2018-03-01 ([AS 2016 1765](https://fedlex.data.admin.ch/eli/oc/2016/317)) |
 | [916.472](916.472%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Bundesamtes%20f%C3%BCr%20Lebensmittelsicherheit%E2%80%A6%20%28Geb%C3%BChrenverordnung%20BLV%29.md) | Verordnung vom 30. Oktober 1985 über die Gebühren des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (Gebührenverordnung BLV) |  | 1986-01-01 | 2016-01-01 ([AS 2015 5201](https://fedlex.data.admin.ch/eli/oc/2015/843)) |
