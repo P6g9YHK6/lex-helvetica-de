@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -18,4 +18,5 @@
 | [713.140](713.140%20Grossratsbeschluss%20%C3%BCber%20den%20kantonalen%20Richtplan.md) | Grossratsbeschluss über den kantonalen Richtplan |  | 2011-12-26 | 2019-01-01 ([AG 2019/3-06](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1364/pdf_file)) |
 | [713.150](713.150%20Grossratsbeschluss%20%C3%BCber%20den%20kantonalen%20Nutzungsplan%20Durchgangsplatz%20Augsterstich%20%28Gemeinde%20Kaiseraugst%29.md) | Grossratsbeschluss über den kantonalen Nutzungsplan Durchgangsplatz Augsterstich | Gemeinde Kaiseraugst | 2003-12-11 | 2003-12-11 |
 | [713.160](713.160%20Kantonaler%20Nutzungsplan%20f%C3%BCr%20den%20Schutz%20der%20Thermalquellen%20in%20Baden%20und%20Ennetbaden%20%28Gemeinden%20Baden%E2%80%A6.md) | Kantonaler Nutzungsplan für den Schutz der Thermalquellen in Baden und Ennetbaden (Gemeinden Baden, Ennetbaden und Obersiggenthal) |  | 2017-02-27 | 2017-02-27 ([AG 2017/1-04](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1047/pdf_file)) |
+| [713.170](713.170%20Kantonaler%20Nutzungsplan%20f%C3%BCr%20den%20Schutz%20der%20Thermalquelle%20Bad%20Schinznach%20%28Gemeinden%20Schinznach-Bad%20%E2%80%A6.md) | Kantonaler Nutzungsplan für den Schutz der Thermalquelle Bad Schinznach (Gemeinden Schinznach-Bad , Bözberg, Brugg , Habsburg, Hausen, Holderbank, Lupfig, Schinznach, Veltheim, Villnachern und Zeihen) |  | 2019-02-28 | 2019-02-28 ([AG 2019/1-03](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1345/pdf_file)) |
 | [713.510](713.510%20Dekret%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20die%20Raumplanung.md) | Dekret über die Beiträge an die Raumplanung |  | 2000-01-01 | 2017-12-31 ([AG 2026/05-08](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1945/pdf_file)) |
