@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [154.115](154.115%20Medien-%20und%20Informationsreglement%20der%20Gerichte.md) | Medien- und Informationsreglement der Gerichte |  | 2016-07-06 | 2016-07-06 ([BS 2016-092](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/246/pdf_file)) |
 | [154.120](154.120%20Reglement%20%C3%BCber%20das%20Dolmetscherwesen%20an%20den%20Gerichten.md) | Reglement über das Dolmetscherwesen an den Gerichten |  | 2017-01-12 | 2018-05-24 ([BS 2018-056](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/540/pdf_file)) |
 | [154.123](154.123%20Reglement%20%C3%BCber%20das%20von%20den%20Pr%C3%A4sidentinnen%20und%20Pr%C3%A4sidenten%2C%20nebenamtlichen%20Richterinnen%20und%20Richtern%E2%80%A6.md) | Reglement über das von den Präsidentinnen und Präsidenten, nebenamtlichen Richterinnen und Richtern, Gerichtsschreiberinnen und Gerichtsschreibern sowie den Mitarbeitenden der Gerichte abzulegende Handgelübde |  | 2016-07-01 | 2016-07-01 ([BS 2016-093](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/247/pdf_file)) |
+| [154.125](154.125%20Reglement%20%C3%BCber%20das%20Finanz-%20und%20Rechnungswesen%2C%20das%20Inkasso%E2%80%A6%20%28Finanzreglement%29.md) | Reglement über das Finanz- und Rechnungswesen, das Inkasso- und das Nachzahlungsverfahren der Gerichte | Finanzreglement | 2019-02-28 | 2019-02-28 ([BS RS-BS75-0000000011](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/661/pdf_file)) |
 | [154.130](154.130%20Verordnung%20betreffend%20das%20Arbeitsgericht.md) | Verordnung betreffend das Arbeitsgericht |  | 2003-07-01 | 2016-07-01 ([BS 2016-062](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/212/pdf_file)) |
 | [154.150](154.150%20Organisationsreglement%20des%20Appellationsgerichts.md) | Organisationsreglement des Appellationsgerichts |  | 2017-03-14 | 2018-10-04 ([BS 2018-108](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/586/pdf_file)) |
 | [154.160](154.160%20Organisationsreglement%20des%20Gerichts%20f%C3%BCr%20f%C3%BCrsorgerische%20Unterbringungen.md) | Organisationsreglement des Gerichts für fürsorgerische Unterbringungen |  | 2018-09-13 | 2018-09-13 ([BS 2018-104](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/583/pdf_file)) |
