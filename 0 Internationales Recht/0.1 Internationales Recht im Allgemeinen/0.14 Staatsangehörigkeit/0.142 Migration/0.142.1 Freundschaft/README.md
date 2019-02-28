@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 237](https://img.shields.io/badge/Erlasse-237-A3261F)
+![Erlasse: 238](https://img.shields.io/badge/Erlasse-238-A3261F)
 
 ## Bereiche
 
@@ -244,6 +244,7 @@
 | [0.142.117.673](0.142.117.673%20Abkommen%20mit%20dem%20Ministerkabinett%20der%20Ukraine%20%C3%BCber%20die%20Erleichterung%20der%20Visaerteilung%20%282017%29.md) | Abkommen vom 7. Juni 2017 zwischen dem Schweizerischen Bundesrat und dem Ministerkabinett der Ukraine über die Erleichterung der Visaerteilung |  | 2019-03-01 | 2019-03-01 ([AS 2019 721](https://fedlex.data.admin.ch/eli/oc/2019/126)) |
 | [0.142.117.677](0.142.117.677%20Abkommen%20mit%20dem%20Ministerkabinett%20der%20Ukraine%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%282003%29.md) | Abkommen vom 28. November 2003 zwischen dem Schweizerischen Bundesrat und dem Ministerkabinett der Ukraine über den Austausch von Stagiaires |  | 2008-10-27 | 2008-10-27 ([AS 2009 189](https://fedlex.data.admin.ch/eli/oc/2009/30)) |
 | [0.142.117.679](0.142.117.679%20Abkommen%20mit%20dem%20Ministerkabinett%20der%20Ukraine%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20von%20Personen%20mit%20unbefugtem%E2%80%A6%20%282003%29.md) | Abkommen vom 11. Juli 2003 zwischen dem Schweizerischen Bundesrat und dem Ministerkabinett der Ukraine über die Rückübernahme von Personen mit unbefugtem Aufenthalt (mit Anhang) |  | 2004-10-01 | 2004-10-01 ([AS 2005 93](https://fedlex.data.admin.ch/eli/oc/2005/20)) |
+| [0.142.117.679.1](0.142.117.679.1%20Abkommen%20mit%20der%20Ukraine%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20von%20Personen%20%282017%29.md) | Abkommen vom 7. Juni 2017 zwischen der Schweizerischen Eidgenossenschaft und der Ukraine über die Rückübernahme von Personen |  | 2019-03-01 | 2019-03-01 ([AS 2019 733](https://fedlex.data.admin.ch/eli/oc/2019/127)) |
 | [0.142.117.855](0.142.117.855%20Briefwechsel%20mit%20Venezuela%20betreffend%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%20f%C3%BCr%20Inhaber%E2%80%A6%20%281988%29.md) | Briefwechsel vom 14. September 1988 zwischen der Schweiz und Venezuela betreffend die gegenseitige Aufhebung der Visumpflicht für Inhaber eines Diplomaten-, Dienst- oder Sonderpasses |  | 1988-10-14 | 1988-10-14 ([AS 1988 2241](https://fedlex.data.admin.ch/eli/oc/1988/2241_2241_2241)) |
 | [0.142.117.892](0.142.117.892%20Abkommen%20mit%20der%20Regierung%20der%20Sozialistischen%20Republik%20Vietnam%20%C3%BCber%20die%20Aufhebung%E2%80%A6%20%282009%29.md) | Abkommen vom 22. Mai 2009 zwischen dem Schweizerischen Bundesrat und der Regierung der Sozialistischen Republik Vietnam über die Aufhebung der Visumpflicht für Inhaberinnen und Inhaber eines Diplomatenpasses |  | 2009-08-16 | 2009-08-16 ([AS 2009 3939](https://fedlex.data.admin.ch/eli/oc/2009/498)) |
 | [0.142.117.899](0.142.117.899%20Abkommen%20mit%20der%20Regierung%20der%20Sozialistischen%20Republik%20Vietnam%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%E2%80%A6%20%282006%29.md) | Abkommen vom 12. September 2006 zwischen dem Schweizerischen Bundesrat und der Regierung der Sozialistischen Republik Vietnam über die Rückübernahme vietnamesischer Staatsangehöriger mit unbefugtem Aufenthalt |  | 2006-11-11 | 2006-11-11 ([AS 2007 175](https://fedlex.data.admin.ch/eli/oc/2007/35)) |
