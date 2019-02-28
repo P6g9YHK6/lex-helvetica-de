@@ -4,7 +4,7 @@ nr: "VIII E/21/4"
 title: "Verordnung über die wirtschaftliche Hilfe und den Zugang zum Arbeitsmarkt im Asyl- und Flüchtlingsbereich"
 short: "Asyl- und Flüchtlingsverordnung, AFV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.21.4"
-version_date: "2018-01-01"
+version_date: "2019-03-01"
 type: "Verordnung"
 adopted: "2016-09-20"
 in_force_since: "2016-10-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Asyl- und Flüchtlingsverordnung, AFV)
 
-Vom 20.09.2016 (Stand 01.01.2018)
+Vom 20.09.2016 (Stand 01.03.2019)
 
 Der Regierungsrat,
 
@@ -88,7 +88,7 @@ erlässt:
 
 ### Art. 10 Zuständigkeiten <a id="art-10"></a>
 
-<sup>1</sup> Für die Gewährung wirtschaftlicher Hilfe ist unter Vorbehalt von Absatz 2 die Fachstelle Asylwesen zuständig.
+<sup>1</sup> Für die Gewährung wirtschaftlicher Hilfe ist die Fachstelle Asylwesen zuständig. Vorbehalten bleiben die Zuständigkeiten der Abteilung Migration im Bereich des Vollzugs der Nothilfe und gemäss Absatz 2.
 
 <sup>2</sup> Für die Gewährung wirtschaftlicher Hilfe an vorläufig aufgenommene Personen mit mehr als sieben Jahren Aufenthalt, vorläufig aufgenommene Flüchtlinge und Flüchtlinge ist die Abteilung Soziale Dienste zuständig.
 
@@ -197,3 +197,4 @@ SBE 2016 26
 |---|---|---|---|---|
 | 20.09.2016 | 01.10.2016 | Erlass | Erstfassung | SBE 2016 26 |
 | 19.12.2017 | 01.01.2018 | Art. 14 Abs. 4 | geändert | SBE 2017 36 |
+| 13.11.2018 | 01.03.2019 | Art. 10 Abs. 1 | geändert | SBE 2018 36 |
