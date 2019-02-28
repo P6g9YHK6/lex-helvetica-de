@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [721.1](721.1%20Gesetz%20%C3%BCber%20den%20Wasserbau%20und%20den%20Schutz%20vor%20gravitativen%20Naturgefahren%20%28WBSNG%29.md) | Gesetz über den Wasserbau und den Schutz vor gravitativen Naturgefahren | WBSNG | 2002-04-01 | 2018-01-01 |
+| [721.1](721.1%20Gesetz%20%C3%BCber%20den%20Wasserbau%20und%20den%20Schutz%20vor%20gravitativen%20Naturgefahren%20%28WBSNG%29.md) | Gesetz über den Wasserbau und den Schutz vor gravitativen Naturgefahren | WBSNG | 2002-04-01 | 2019-03-01 |
 | [721.11](721.11%20Verordnung%20des%20Regierungsrates%20zum%20Gesetz%20%C3%BCber%20den%20Wasserbau%20und%20den%20Schutz%20vor%20gravitativen%E2%80%A6%20%28WBSNV%29.md) | Verordnung des Regierungsrates zum Gesetz über den Wasserbau und den Schutz vor gravitativen Naturgefahren | WBSNV | 1997-11-18 | 2019-02-09 |
 | [721.21](721.21%20%C3%9Cbereinkunft%20betreffend%20die%20Korrektion%20der%20Goldach%20bei%20Horn.md) | Übereinkunft betreffend die Korrektion der Goldach bei Horn |  | 1891-02-27 | 1891-02-27 |
 | [721.3](721.3%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentliche%20Zug%C3%A4nglichkeit%20der%20Ufer.md) | Gesetz über die öffentliche Zugänglichkeit der Ufer |  | 1993-01-01 | 1993-01-01 |
