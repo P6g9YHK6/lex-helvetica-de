@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [717.1](717.1%20Gesetz%20%C3%BCber%20Lebensmittel%20und%20das%20Veterin%C3%A4rwesen%20%28Lebensmittel-%20und%20Veterin%C3%A4rgesetz%2C%20LVG%29.md) | Gesetz über Lebensmittel und das Veterinärwesen | Lebensmittel- und Veterinärgesetz, LVG | 2002-01-01 | 2012-01-01 |
+| [717.1](717.1%20Gesetz%20%C3%BCber%20Lebensmittel%20und%20das%20Veterin%C3%A4rwesen%20%28Lebensmittel-%20und%20Veterin%C3%A4rgesetz%2C%20LVG%29.md) | Gesetz über Lebensmittel und das Veterinärwesen | Lebensmittel- und Veterinärgesetz, LVG | 2002-01-01 | 2019-03-01 |
 | [717.11](717.11%20Vollzugsverordnung%20zum%20Lebensmittel-%20und%20Veterin%C3%A4rgesetz.md) | Vollzugsverordnung zum Lebensmittel- und Veterinärgesetz | Lebensmittel- und Veterinärverordnung, LVV | 2012-01-01 | 2012-01-01 |
 | [717.3](717.3%20Konkordat%20betreffend%20das%20Laboratorium%20der%20Urkantone.md) | Konkordat betreffend das Laboratorium der Urkantone |  | 2004-01-01 | 2009-01-01 |
 | [717.311](717.311%20Geb%C3%BChren%20f%C3%BCr%20hoheitliche%20T%C3%A4tigkeiten%20des%20Laboratoriums%20der%20Urkantone.md) | Gebühren für hoheitliche Tätigkeiten des Laboratoriums der Urkantone |  | 2007-11-01 | 2015-01-01 |
