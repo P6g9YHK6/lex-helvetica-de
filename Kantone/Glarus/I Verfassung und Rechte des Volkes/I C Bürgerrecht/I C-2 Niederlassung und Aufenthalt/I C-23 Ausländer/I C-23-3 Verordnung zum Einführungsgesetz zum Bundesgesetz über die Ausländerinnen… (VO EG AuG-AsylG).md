@@ -4,7 +4,7 @@ nr: "I C/23/3"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz"
 short: "VO EG AuG/AsylG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/I-C.23.3"
-version_date: "2015-07-01"
+version_date: "2019-03-01"
 type: "Verordnung"
 adopted: "2008-07-03"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (VO EG AuG/AsylG)
 
-Vom 03.07.2008 (Stand 01.07.2015)
+Vom 03.07.2008 (Stand 01.03.2019)
 
 Der Regierungsrat,
 
@@ -34,11 +34,11 @@ verordnet:
 
 ### Art. 2 Departement Volkswirtschaft und Inneres <a id="art-2"></a>
 
-<sup>1</sup> Das Departement Volkswirtschaft und Inneres beaufsichtigt den Vollzug der Sozial- und Nothilfe (insbesondere Betreuung, Unterstützung) zugunsten der asylsuchenden Personen sowie die Arbeitsmarktbehörde.
+<sup>1</sup> Das Departement Volkswirtschaft und Inneres beaufsichtigt den Vollzug der Sozialhilfe (insbesondere Betreuung, Unterstützung) zugunsten der asylsuchenden Personen sowie die Arbeitsmarktbehörde.
 
 ### Art. 3 Abteilung Migration <a id="art-3"></a>
 
-<sup>1</sup> Die Abteilung Migration ist die zuständige Behörde im Sinne von Artikel 3 des Einführungsgesetzes zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz.
+<sup>1</sup> Die Abteilung Migration ist die zuständige Behörde im Sinne von Artikel 3 des Einführungsgesetzes zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz und im Bereich des Vollzugs der Nothilfe.
 
 ### Art. 3a Anmeldefrist <a id="art-3a"></a>
 
@@ -180,3 +180,5 @@ SBE XI/1 7
 | 02.07.2015 | 01.07.2015 | Art. 6 Abs. 2 | geändert | SBE 2015 32 |
 | 02.07.2015 | 01.07.2015 | Art. 6 Abs. 4 | geändert | SBE 2015 32 |
 | 02.07.2015 | 01.07.2015 | Art. 6 Abs. 5 | geändert | SBE 2015 32 |
+| 13.11.2018 | 01.03.2019 | Art. 2 Abs. 1 | geändert | SBE 2018 36 |
+| 13.11.2018 | 01.03.2019 | Art. 3 Abs. 1 | geändert | SBE 2018 36 |
