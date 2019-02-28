@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -16,4 +16,5 @@
 | [861.31](861.31%20Tarifordnung%20f%C3%BCr%20die%20Aufwendungen%20der%20ABC-Wehr.md) | Tarifordnung für die Aufwendungen der ABC-Wehr |  | 2006-03-01 | 2013-03-01 |
 | [861.32](861.32%20Tarifordnung%20f%C3%BCr%20die%20Aufwendungen%20von%20Feuerwehreins%C3%A4tzen%20bei%20Verkehrsunf%C3%A4llen%20und%20Fahrzeugbr%C3%A4nden.md) | Tarifordnung für die Aufwendungen von Feuerwehreinsätzen bei Verkehrsunfällen und Fahrzeugbränden |  | 2009-06-01 | 2013-03-01 |
 | [861.33](861.33%20Tarifordnung%20f%C3%BCr%20die%20Aufschaltung%20der%20Alarmkriterien%20von%20Gefahrenmeldeanlagen%20auf%E2%80%A6.md) | Tarifordnung für die Aufschaltung der Alarmkriterien von Gefahrenmeldeanlagen auf die Einsatzleitzentrale der Feuerwehr |  | 2018-04-01 | 2018-04-01 |
+| [861.34](861.34%20Tarifordnung%20f%C3%BCr%20den%20Bezug%20von%20Alarmierungskomponenten%20der%20GVZ%20Geb%C3%A4udeversicherung%20Kanton%20Z%C3%BCrich%E2%80%A6%20%28ELZ%29.md) | Tarifordnung für den Bezug von Alarmierungskomponenten der GVZ Gebäudeversicherung Kanton Zürich und Alarmierungsdienstleistungen der Einsatzleitzentrale (ELZ) |  | 2019-03-01 | 2019-03-01 |
 | [861.51](861.51%20Staatsvertrag%20zwischen%20dem%20Kanton%20Z%C3%BCrich%20und%20dem%20Kanton%20Thurgau%20%C3%BCber%20den%20Zweckverband%20Feuerwehr%E2%80%A6.md) | Staatsvertrag zwischen dem Kanton Zürich und dem Kanton Thurgau über den Zweckverband Feuerwehr Weinland |  | 2014-01-01 | 2014-01-01 |
