@@ -4,7 +4,7 @@ nr: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 short: "EG ZGB"
 link: "https://www.lexfind.ch/fe/de/tol/22160"
-version_date: "2018-01-01"
+version_date: "2019-03-26"
 type: "Gesetz"
 in_force_since: "2005-06-01"
 source_format: "pdf"
@@ -176,9 +176,9 @@ Die Oberstaatsanwaltschaft ist die zuständige Behörde: 1.[^n52] für Klagen au
 
 17\. für die Bewilligung zur Ausgabe von Warenpapieren durch Lagerhalter (Art. 482 und 1153–1155 OR[^n23].
 
-#### § 45.[^n65] <a id="art-45"></a>
+#### § 45.[^n79] <a id="art-45"></a>
 
-Entscheide der zuständigen Direktion betreffend Namensänderung (§ 44 Ziff. 15) können beim Obergericht angefochten werden (§§ 50 und 198 GOG[^n2].
+Entscheide der zuständigen Direktion betreffend Namensänderung (§ 44 Ziff. 15) können beim Obergericht angefochten werden (§§ 50 und 176 GOG[^n2].
 
 §§ 45 a und 46.[^n53]
 
@@ -1273,3 +1273,5 @@ Sind in der Schirmlade einer Vormundschaftsbehörde Wertpapiere hinterlegt, die 
 [^n77]: Eingefügt durch G vom 17. August 2015 (OS 71, 88; ABl 2014-10-31). In Kraft seit 1. April 2016.
 
 [^n78]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013- 04-19). In Kraft seit 1. Januar 2018.
+
+[^n79]: Fassung gemäss Berichtigung vom 26. März 2019 (OS 74, 149). In Kraft seit 26. März 2019.
