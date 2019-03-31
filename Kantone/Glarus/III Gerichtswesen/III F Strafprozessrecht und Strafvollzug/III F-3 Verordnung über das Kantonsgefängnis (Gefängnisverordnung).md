@@ -4,7 +4,7 @@ nr: "III F/3"
 title: "Verordnung über das Kantonsgefängnis vom 14. Mai 1996"
 short: "Gefängnisverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-F.3"
-version_date: "2014-09-01"
+version_date: "2019-04-01"
 type: "Verordnung"
 adopted: "1996-05-14"
 in_force_since: "1997-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gefängnisverordnung)
 
-Vom 14.05.1996 (Stand 01.09.2014)
+Vom 14.05.1996 (Stand 01.04.2019)
 
 Der Regierungsrat,
 
@@ -283,7 +283,7 @@ verordnet:
 
 #### Art. 34 Gefängnisarzt <a id="art-34"></a>
 
-<sup>1</sup> Als Gefängnisarzt amtet der Bezirksarzt für das Glarner Mittelland, bei Verhinderung ein anderer Bezirksarzt.
+<sup>1</sup> Die Fachstelle Justizvollzug sorgt für die medizinische Versorgung der Gefangenen durch eine Gefängnisärztin oder einen Gefängnisarzt und deren Stellvertretung.
 
 ### 2.3. Verkehr der Gefangenen mit Dritten; Seelsorge und Vergünstigungen
 
@@ -563,3 +563,4 @@ SBE VI/3 256
 | 22.04.2014 | 01.09.2014 | Art. 52 Abs. 1 | geändert | SBE 2014 27 |
 | 22.04.2014 | 01.09.2014 | Art. 52 Abs. 3 | geändert | SBE 2014 27 |
 | 22.04.2014 | 01.09.2014 | Art. 55 Abs. 1 | geändert | SBE 2014 27 |
+| 18.12.2018 | 01.04.2019 | Art. 34 Abs. 1 | geändert | SBE 2018 52 |
