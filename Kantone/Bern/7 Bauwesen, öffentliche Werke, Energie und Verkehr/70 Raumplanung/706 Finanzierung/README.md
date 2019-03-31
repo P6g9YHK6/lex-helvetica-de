@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [706.111](706.111%20Verordnung%20%C3%BCber%20die%20Leistungen%20des%20Kantons%20an%20Massnahmen%E2%80%A6%20%28Planungsfinanzierungsverordnung%3B%20PFV%29.md) | Verordnung über die Leistungen des Kantons an Massnahmen und Entschädigungen im Interesse der Raumplanung | Planungsfinanzierungsverordnung; PFV | 2006-01-01 | 2014-01-01 |
+| [706.111](706.111%20Planungsfinanzierungsverordnung%20%28PFV%29.md) | Planungsfinanzierungsverordnung | PFV | 2006-01-01 | 2019-04-01 ([BE 19-012](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3343/pdf_file)) |
