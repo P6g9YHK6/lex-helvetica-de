@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII B/6/1"
 title: "Verordnung über die Öl-, Chemie- und Strahlenwehr"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-B.6.1"
-version_date: "2006-05-07"
+version_date: "2019-04-01"
 type: "Verordnung"
 adopted: "2001-10-09"
 in_force_since: "2002-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Öl-, Chemie- und Strahlenwehr
 
-Vom 09.10.2001 (Stand 07.05.2006)
+Vom 09.10.2001 (Stand 01.04.2019)
 
 Der Regierungsrat,
 
@@ -52,7 +52,7 @@ beschliesst:
 
 <sup>3</sup> Die Einsatzleitung obliegt dem Kommandanten der zuerst aufgebotenen Feuer- bzw. der Öl- und Chemiewehr oder der zugezogenen Strahlenwehr.
 
-<sup>4</sup> Dem Einsatzleiter oder der Abteilung bleibt es vorbehalten, bei Schadenfällen den zuständigen Bezirksarzt beizuziehen.
+<sup>4</sup> …
 
 ### Art. 5 Organisation der kantonalen Öl-, Chemie- und Strahlenwehr <a id="art-5"></a>
 
