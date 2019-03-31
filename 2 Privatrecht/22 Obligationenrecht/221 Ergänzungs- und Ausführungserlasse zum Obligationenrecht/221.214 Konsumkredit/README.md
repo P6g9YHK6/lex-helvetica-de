@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [221.214.1](221.214.1%20Bundesgesetz%20%C3%BCber%20den%20Konsumkredit%20%28KKG%29.md) | Bundesgesetz vom 23. März 2001 über den Konsumkredit (KKG) | KKG | 2003-01-01 | 2016-01-01 ([AS 2015 4107](https://fedlex.data.admin.ch/eli/oc/2015/689)) |
+| [221.214.1](221.214.1%20Bundesgesetz%20%C3%BCber%20den%20Konsumkredit%20%28KKG%29.md) | Bundesgesetz vom 23. März 2001 über den Konsumkredit (KKG) | KKG | 2003-01-01 | 2019-04-01 ([AS 2017 7317](https://fedlex.data.admin.ch/eli/oc/2017/796)) |
 | [221.214.11](221.214.11%20Verordnung%20zum%20Konsumkreditgesetz%20%28VKKG%29.md) | Verordnung vom 6. November 2002 zum Konsumkreditgesetz (VKKG) | VKKG | 2003-01-01 | 2019-01-01 ([AS 2018 4581](https://fedlex.data.admin.ch/eli/oc/2018/720)) |
 | [221.214.111](221.214.111%20Verordnung%20des%20EJPD%20%C3%BCber%20den%20H%C3%B6chstzinssatz%20f%C3%BCr%20Konsumkredite.md) | Verordnung des EJPD vom 7. November 2018 über den Höchstzinssatz für Konsumkredite |  | 2019-01-01 | 2019-01-01 ([AS 2018 4581](https://fedlex.data.admin.ch/eli/oc/2018/720)) |
