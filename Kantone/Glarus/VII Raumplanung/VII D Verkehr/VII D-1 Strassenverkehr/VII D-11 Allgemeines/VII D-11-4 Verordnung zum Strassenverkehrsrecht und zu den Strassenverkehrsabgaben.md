@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII D/11/4"
 title: "Verordnung zum Strassenverkehrsrecht und zu den Strassenverkehrsabgaben"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-D.11.4"
-version_date: "2018-01-01"
+version_date: "2019-04-01"
 type: "Verordnung"
 adopted: "1985-12-16"
 in_force_since: "1994-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum Strassenverkehrsrecht und zu den Strassenverkehrsabgaben
 
-Vom 16.12.1985 (Stand 01.01.2018)
+Vom 16.12.1985 (Stand 01.04.2019)
 
 Der Regierungsrat,
 
@@ -155,15 +155,11 @@ beschliesst:
 
 <sup>2</sup> Einer vertrauensärztlichen Kontrolluntersuchung unterliegen alle Inhaber eines Führerausweises der Kategorien B1, C, D und D1, die Fahrlehrer, die Ausweisinhaber von mehr als 70 Jahren, Motorfahrzeugführer nach schweren Unfallverletzungen und nach schweren Krankheiten.
 
-### Art. 24 Vertrauensärzte <a id="art-24"></a>
+### Art. 24 Anerkannte Ärzte <a id="art-24"></a>
 
-<sup>1</sup> Als Vertrauensärzte des Amtes gelten die nach der Gesundheitsgesetzgebung bestellten Bezirksärzte.
+<sup>1</sup> Das Amt anerkennt die Ärzte für verkehrsmedizinische Untersuchungen.
 
-<sup>2</sup> Wenn der Bezirksarzt bereits Hausarzt des zu Untersuchenden ist, hat die Untersuchung durch einen anderen Bezirksarzt zu erfolgen.
-
-<sup>3</sup> Für die Untersuchung der Fahrtüchtigkeit von über 70-jährigen Fahrzeugführern, die keinen unter Artikel 23 Absatz 2 fallenden Führerausweis besitzen, amtet der Hausarzt des zu Untersuchenden als Vertrauensarzt. Der Hausarzt kann die Untersuchung einem Bezirksarzt abtreten.
-
-<sup>4</sup> Der Kantonsarzt erstellt im Zweifelsfalle eine Oberexpertise. Er entscheidet bei Streitigkeiten über die Zuständigkeit eines Bezirksarztes. Sofern der Kantonsarzt bereits Hausarzt des zu Untersuchenden ist, hat die Oberexpertise durch den Chefarzt der Medizinischen Abteilung des Kantonsspitals zu erfolgen.
+<sup>2–4</sup> …
 
 ### Art. 25 Untersuchungsbericht <a id="art-25"></a>
 
@@ -171,7 +167,7 @@ beschliesst:
 
 ### Art. 26 Oberexpertise <a id="art-26"></a>
 
-<sup>1</sup> Ist der Untersuchte oder das Amt mit dem Untersuchungsbericht gemäss Artikel 24 Absatz 4 bzw. Artikel 25 nicht einverstanden, so können diese innert 30 Tagen eine Oberexpertise durch den Kantonsarzt verlangen.
+<sup>1</sup> Ist der Untersuchte oder das Amt mit dem Untersuchungsbericht gemäss Artikel 25 nicht einverstanden, so können diese innert 30 Tagen eine Oberexpertise durch den Kantonsarzt verlangen.
 
 ### Art. 27 Kostentragung <a id="art-27"></a>
 
@@ -234,3 +230,9 @@ SBE II/10 468
 | 03.05.2015 | 01.01.2018 | Art. 1a Abs. 2 | eingefügt | SBE 2017 32 |
 | 15.09.2015 | 01.10.2015 | Titel 5a. | eingefügt | SBE 2015 39 |
 | 15.09.2015 | 01.10.2015 | Art. 28a | eingefügt | SBE 2015 39 |
+| 18.12.2018 | 01.04.2019 | Art. 24 | Sachüberschrift geänd. | SBE 2018 52 |
+| 18.12.2018 | 01.04.2019 | Art. 24 Abs. 1 | geändert | SBE 2018 52 |
+| 18.12.2018 | 01.04.2019 | Art. 24 Abs. 2 | aufgehoben | SBE 2018 52 |
+| 18.12.2018 | 01.04.2019 | Art. 24 Abs. 3 | aufgehoben | SBE 2018 52 |
+| 18.12.2018 | 01.04.2019 | Art. 24 Abs. 4 | aufgehoben | SBE 2018 52 |
+| 18.12.2018 | 01.04.2019 | Art. 26 Abs. 1 | geändert | SBE 2018 52 |
