@@ -3,7 +3,7 @@ canton: "BL"
 nr: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 link: "https://bl.clex.ch/app/de/texts_of_law/100"
-version_date: "2018-11-01"
+version_date: "2019-04-01"
 type: "Verfassung"
 adopted: "1984-05-17"
 in_force_since: "2005-06-06"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verfassung des Kantons Basel-Landschaft
 
-Vom 17.05.1984 (Stand 01.11.2018)
+Vom 17.05.1984 (Stand 01.04.2019)
 
 Das Baselbieter Volk,
 
@@ -242,8 +242,8 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 - a. den Landrat,
 - b. den Regierungsrat,
-- c. die Zivilkreisgerichte,
-- d. die Friedensrichter.
+- c. …
+- d. die Friedensrichterinnen und Friedensrichter.
 
 <sup>2</sup> Das Gesetz kann weitere Volkswahlen vorsehen.
 
@@ -412,9 +412,9 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 <sup>1</sup> Kantonale Wahlen und Abstimmungen werden in Wahlkreisen innerhalb der Bezirksgrenzen durchgeführt.
 
-<sup>2</sup> Die Wahl der Mitglieder der Zivilkreisgerichte wird innerhalb der Zivilgerichtskreise durchgeführt.
+<sup>2</sup> …
 
-<sup>3</sup> Das Gesetz regelt Aufgaben, Bestand und Organisation der Wahlkreise und der Zivilgerichtskreise.
+<sup>3</sup> Das Gesetz regelt Aufgaben, Bestand und Organisation der Wahlkreise.
 
 ### 4.3 Gemeinden
 
@@ -1420,7 +1420,7 @@ Fundstelle: GS 29.276
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4208)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/5028)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1534,3 +1534,8 @@ Fundstelle: GS 29.276
 | 24.09.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.093 |
 | 04.03.2018 | 01.11.2018 | § 72 Abs. 2 | geändert | GS 2018.063 |
 | 04.03.2018 | 01.11.2018 | Anhang 1 | Inhalt geändert | GS 2018.063 |
+| 25.11.2018 | 01.04.2019 | § 25 Abs. 1, Bst. c. | aufgehoben | GS 2018.069 |
+| 25.11.2018 | 01.04.2019 | § 25 Abs. 1, Bst. d. | geändert | GS 2018.069 |
+| 25.11.2018 | 01.04.2019 | § 43 Abs. 2 | aufgehoben | GS 2018.069 |
+| 25.11.2018 | 01.04.2019 | § 43 Abs. 3 | geändert | GS 2018.069 |
+| 25.11.2018 | 01.04.2019 | Anhang 1 | Inhalt geändert | GS 2018.069 |
