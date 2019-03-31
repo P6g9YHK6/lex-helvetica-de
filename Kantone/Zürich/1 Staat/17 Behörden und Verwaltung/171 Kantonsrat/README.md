@@ -13,4 +13,4 @@
 | [171.13](171.13%20Beschluss%20des%20Kantonsrates%20%C3%BCber%20die%20Festsetzung%20der%20Entsch%C3%A4digungen%20f%C3%BCr%20die%20Mitglieder%E2%80%A6.md) | Beschluss des Kantonsrates über die Festsetzung der Entschädigungen für die Mitglieder des Kantonsrates und für die Fraktionen |  | 2002-05-01 | 2002-05-01 |
 | [171.3](171.3%20Verordnung%20%C3%BCber%20die%20Parlamentsdienste%20%28VoPD%29.md) | Verordnung über die Parlamentsdienste | VoPD | 1996-05-01 | 1996-05-01 |
 | [171.31](171.31%20Verordnung%20%C3%BCber%20Organisation%20und%20Aufgaben%20der%20Parlamentsdienste.md) | Verordnung über Organisation und Aufgaben der Parlamentsdienste |  | 1996-05-01 | 1996-05-01 |
-| [171.41](171.41%20Verordnung%20%C3%BCber%20das%20kantonale%20Jugendparlament%20%28VJP%29.md) | Verordnung über das kantonale Jugendparlament | VJP | 2017-05-01 | 2017-05-01 |
+| [171.41](171.41%20Verordnung%20%C3%BCber%20das%20kantonale%20Jugendparlament%20%28VJP%29.md) | Verordnung über das kantonale Jugendparlament | VJP | 2017-05-01 | 2019-04-01 |
