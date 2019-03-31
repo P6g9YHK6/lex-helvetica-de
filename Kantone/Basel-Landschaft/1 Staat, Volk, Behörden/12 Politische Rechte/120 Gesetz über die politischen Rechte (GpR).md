@@ -4,7 +4,7 @@ nr: "120"
 title: "Gesetz über die politischen Rechte"
 short: "GpR"
 link: "https://bl.clex.ch/app/de/texts_of_law/120"
-version_date: "2018-01-01"
+version_date: "2019-04-01"
 type: "Gesetz"
 adopted: "1981-09-07"
 in_force_since: "2006-08-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Gesetz über die politischen Rechte
 
-Vom 07.09.1981 (Stand 01.01.2018)
+Vom 07.09.1981 (Stand 01.04.2019)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -240,8 +240,8 @@ beschliesst:[^preamble-2]
 - b. des Verfassungsrates,
 - c. des Regierungsrates,
 - d. des Mitglieds des Ständerates,
-- e. der Präsidien und der Mitglieder der Zivilkreisgerichte,
-- f. der Friedensrichter und deren Stellvertreter.
+- e. …
+- f. der Friedensrichterinnen und Friedensrichter.
 - g. ...
 
 ### § 23 Gemeindewahlen <a id="art-23"></a>
@@ -282,8 +282,8 @@ beschliesst:[^preamble-2]
 
 - a. der Regierungsrat,
 - b. das Mitglied des Ständerats,
-- c. die Präsidien und die Mitglieder der Zivilkreisgerichte,
-- d. die Friedensrichter und deren Stellvertreter,
+- c. …
+- d. die Friedensrichterinnen und Friedensrichter,
 - e. die Behörden der Einwohnergemeinde gemäss Gemeindeordnung,
 - f. die Behörden der Bürgergemeinde (Gemeindegesetz § 142 Absatz 2).
 - g. ...
@@ -306,7 +306,7 @@ beschliesst:[^preamble-2]
 
 ### § 30 Stille Wahl <a id="art-30"></a>
 
-<sup>1</sup> Die Stille Wahl ist möglich bei der Wahl der Präsidien und der Mitglieder der Zivilkreisgerichte sowie der Friedensrichterinnen, Friedensrichter und deren Stellvertretungen.
+<sup>1</sup> Die Stille Wahl ist möglich bei der Wahl der Friedensrichterinnen und Friedensrichter.
 
 <sup>2</sup> Für welche Gemeindewahlen die Stille Wahl möglich ist, bestimmen die Gemeinden in der Gemeindeordnung.
 
@@ -923,7 +923,7 @@ Fundstelle: GS 27.820
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4105)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4107)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1062,3 +1062,9 @@ Fundstelle: GS 27.820
 | 01.06.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.041 |
 | 28.09.2017 | 01.01.2018 | § 25 Abs. 1 | geändert | GS 2017.083 |
 | 28.09.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.083 |
+| 17.05.2018 | 01.04.2019 | § 22 Abs. 1, Bst. e. | aufgehoben | GS 2018.069 |
+| 17.05.2018 | 01.04.2019 | § 22 Abs. 1, Bst. f. | geändert | GS 2018.069 |
+| 17.05.2018 | 01.04.2019 | § 27 Abs. 1, Bst. c. | aufgehoben | GS 2018.069 |
+| 17.05.2018 | 01.04.2019 | § 27 Abs. 1, Bst. d. | geändert | GS 2018.069 |
+| 17.05.2018 | 01.04.2019 | § 30 Abs. 1 | geändert | GS 2018.069 |
+| 17.05.2018 | 01.04.2019 | Anhang 1 | Inhalt geändert | GS 2018.069 |
