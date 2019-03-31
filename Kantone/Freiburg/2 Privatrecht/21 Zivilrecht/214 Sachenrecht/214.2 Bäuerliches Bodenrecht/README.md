@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [214.2.1](214.2.1%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20das%20b%C3%A4uerliche%20Bodenrecht%20%28AGBGBB%29.md) | Ausführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht | AGBGBB | 1996-07-01 | 2007-03-01 ([FR 2006_111](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1735/pdf_file)) |
+| [214.2.1](214.2.1%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20das%20b%C3%A4uerliche%20Bodenrecht%20%28AGBGBB%29.md) | Ausführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht | AGBGBB | 1996-07-01 | 2019-04-01 ([FR 2019_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5439/pdf_file)) |
