@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV B/51/8"
 title: "Reglement über die Berufsmaturität"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.51.8"
-version_date: "2017-09-01"
+version_date: "2019-04-01"
 type: "Reglement"
 adopted: "2015-03-09"
 in_force_since: "2000-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Reglement über die Berufsmaturität
 
-Vom 09.03.2015 (Stand 01.09.2017)
+Vom 09.03.2015 (Stand 01.04.2019)
 
 Die Berufsbildungskommission,
 
@@ -36,7 +36,7 @@ verordnet:
 
 <sup>1</sup> Prüfungsfrei in alle Ausrichtungen der BM1 eintreten kann, wer am Ende des ersten Semesters der dritten oder einer höheren Klasse des Gymnasiums die Bedingungen für eine definitive Promotion erfüllt hat.
 
-<sup>2</sup> Prüfungsfrei in die Ausrichtung Technik, Architektur, Life Sciences eintreten kann, wer im Semesterzeugnis des zweiten Semesters der zweiten Klasse der Sekundarschule des Kantons Glarus in den Fächern Deutsch und Mathematik (zählt doppelt) einen Notendurchschnitt von mindestens 5,0 erreicht hat.
+<sup>2</sup> Prüfungsfrei in alle Ausrichtungen der BM1 an der Gewerblich-Industriellen Berufsfachschule in Ziegelbrücke eintreten kann, wer im Semesterzeugnis des zweiten Semesters der zweiten Klasse der Sekundarschule des Kantons Glarus in den Fächern gemäss Artikel 4 und mit der entsprechenden Gewichtung einen Durchschnitt von mindestens 5,0 erreicht hat.
 
 <sup>3</sup> Prüfungsfrei in die BM2 eintreten kann, wer über ein eidgenössisches Fähigkeitszeugnis (EFZ) in einer einschlägigen beruflichen Grundbildung verfügt und diese abgeschlossen hat mit einer Gesamtnote von:
 
@@ -132,3 +132,4 @@ SBE 2015 05
 | 07.03.2017 | 01.09.2017 | Art. 4 Abs. 1, Tabelle, "Englisch" / "Gesundheit und Soziales" | geändert | SBE 2017 05 |
 | 07.03.2017 | 01.09.2017 | Art. 4 Abs. 1, Tabelle, "Wirtschaft" | umbenannt | SBE 2017 05 |
 | 07.03.2017 | 01.09.2017 | Art. 4 Abs. 1, Tabelle, "Wirtschaft" / "Gesundheit und Soziales" | geändert | SBE 2017 05 |
+| 18.12.2018 | 01.04.2019 | Art. 3 Abs. 2 | geändert | SBE 2019 08 |
