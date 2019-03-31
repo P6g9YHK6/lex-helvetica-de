@@ -3,7 +3,7 @@ canton: "LU"
 nr: "778"
 title: "Verordnung über den Gebührenbezug des Strassenverkehrsamtes"
 link: "https://srl.lu.ch/app/de/texts_of_law/778"
-version_date: "2018-01-01"
+version_date: "2019-04-01"
 type: "Verordnung"
 adopted: "2001-10-30"
 in_force_since: "2006-05-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über den Gebührenbezug des Strassenverkehrsamtes
 
-vom 30.10.2001 (Stand 01.01.2018)
+vom 30.10.2001 (Stand 01.04.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -151,7 +151,7 @@ beschliesst:
 
 <sup>1</sup> Kann eine angesetzte Prüfung wegen unentschuldigten Fernbleibens oder verspäteter Abmeldung, wegen fehlender Ausweise, wegen nicht vorschriftsgemässen Prüfungsfahrzeuges, wegen fahrunfähigen Zustandes der zu prüfenden Person oder wegen mangelhafter Sicherheitsausrüstung bei Motorradprüfungen nicht stattfinden, ist die Grundgebühr zu entrichten.
 
-<sup>2</sup> Eine Abmeldung gilt als verspätet, wenn sie nicht spätestens 7 Tage vor dem Prüfungstermin schriftlich erfolgt.
+<sup>2</sup> Eine Abmeldung gilt als verspätet, wenn sie dem Strassenverkehrsamt nicht spätestens 7 Tage vor dem Prüfungstermin schriftlich vorliegt.
 
 ## 3 Zulassungsgebühren
 
@@ -201,7 +201,16 @@ beschliesst:
 - e. die Zustellung eines Einzelkontrollschildes per Post · Fr. 6.–
 - f. den Austausch der Kontrollschilder per Post · Fr. 18.–
 
-<sup>3</sup> Die Gebühr für die Übertragung von Kontrollschildern mit weissem Grund und schwarzer Schrift auf einen anderen Halter oder eine andere Halterin im Rahmen von § 16c Absatz 2 der Strassenverkehrsverordnung vom 9. Dezember 1986[^art_19-1] beträgt 100 Franken.
+<sup>3</sup> Die Gebühr für die Übertragung von Kontrollschildern mit weissem Grund und schwarzer Schrift auf einen anderen Halter oder eine andere Halterin im Rahmen von § 16c Absatz 2 der Strassenverkehrsverordnung vom 9. Dezember 1986[^art_19-1] beträgt:
+
+- a. bei bis zu 5 Fahrzeugen pro Übertragung · Fr. 70.–
+- b. für jedes weitere Fahrzeug pro Übertragung · Fr. 40.–
+
+<sup>3<sup>bis</sup></sup> In folgenden Fällen ist die Übertragung von Kontrollschildern gemäss Absatz 3 gebührenfrei:
+
+- a. Namensänderungen natürlicher Personen,
+- b. Namensänderungen von Einzelunternehmen sowie von Kollektiv- und Kommanditgesellschaften ohne Änderung der Rechtsform,
+- c. Firmenänderungen von Einzelunternehmen sowie von juristischen Personen ohne Änderung der Rechtsform.
 
 <sup>4</sup> Für die Zuteilung einer bestimmten Kontrollschildnummer mit weissem Grund und schwarzer Schrift für Motorwagen, Motorräder, Klein- und dreirädrige Motorfahrzeuge gemäss dem Wunsch des Halters oder der Halterin verlangt das Strassenverkehrsamt eine Zusatzgebühr, welche sich an der Nachfrage orientiert.
 
@@ -227,9 +236,11 @@ beschliesst:
 - d. die Ausschreibung von Kontrollschildern und Ausweisen im Ripol · Fr. 20.–
 - e. den technischen Beschrieb für den Fahrzeugexport · Fr. 30.–
 - f. Adressnachforschungen bei unbekanntem Wohnort · Fr. 30.–
-- g. schriftliche Halterauskünfte gemäss Artikel 126 VZV[^art_21-1]
-  - 1. pro Anfrage · Fr. 10.–
-  - 2. für jeden weiteren Halter · Fr. 2.–
+- g. schriftliche Auskünfte gemäss Artikel 89g des Strassenverkehrsgesetzes (SVG)[^art_21-1] pro Anfrage
+  - 1. bis 10 Halter oder Fahrzeuge · Fr. 10.–
+  - 2. bis 30 Halter oder Fahrzeuge · Fr. 20.–
+  - 3. bis 50 Halter oder Fahrzeuge · Fr. 30.–
+  - 4. ab 51 Haltern oder Fahrzeugen · Fr. 40.–
 - h. Auskünfte an Versicherer (pro Fahrzeug) · Fr. 8.–
 - i. das Ausstellen der internationalen Versicherungskarte · Fr. 20.–
 - j. den Eignungstest nach dreimaligem Prüfungsversagen · Fr. 230.–
@@ -243,7 +254,7 @@ beschliesst:
 
 <sup>3</sup> Für die nicht ausdrücklich genannten Bewilligungen und Bescheinigungen kann das Strassenverkehrsamt eine Gebühr bis 50 Franken erheben.
 
-[^art_21-1]: Verordnung über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr vom 27. Oktober 1976 (SR [741.51](https://db.clex.ch/link/Bund/741.51/de)). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^art_21-1]: SR [741.01](https://db.clex.ch/link/Bund/741.01/de)
 
 ## 4 Bewilligungen
 
@@ -251,15 +262,19 @@ beschliesst:
 
 <sup>1</sup> Die Gebühr für die Behandlung eines Gesuchs um die Bewilligung für Sonntags- und Nachtfahrten, für Ausnahmefahrzeuge, für Ausnahmetransporte und für werkinternen Verkehr auf öffentlichen Strassen sowie für die Erneuerung einer solchen Bewilligung beträgt 50 bis 500 Franken.
 
-### § 23 Selbstabnahmebewilligung <a id="art-23"></a>
+### § 23 Bewilligung zur Selbstabnahme und zum Ausstellen von Bremsprotokollen <a id="art-23"></a>
 
 <sup>1</sup> Für das Erteilen der Selbstabnahmebewilligung von typengeprüften neuen Fahrzeugen oder Schiffen wird folgende Gebühr erhoben:
 
-- a. erstmalige Erteilung der Bewilligung für Motorwagen und Schiffe inklusive Prüfung des Gesuchs und der Einrichtungen sowie Instruktion des Abnahmepersonals · Fr. 300.–
-- b. erstmalige Erteilung der Bewilligung für Motorräder inklusive Prüfung des Gesuchs und der Einrichtungen sowie Instruktion des Abnahmepersonals · Fr. 200.–
+- a. erstmalige Erteilung der Bewilligung inklusive Prüfung des Gesuchs und der Einrichtungen sowie Instruktion des Abnahmepersonals · Fr. 250.–
+- b. …
 - c. Änderungen der Bewilligung (andere Fahrzeugmarken, andere Berechtigte) · Fr. 20.– bis Fr. 100.–
 
 <sup>2</sup> Die Gebühr für die Kontrolle der abnahmeberechtigten Betriebe wird nach Aufwand erhoben. Der Stundenansatz beträgt 130 Franken.
+
+<sup>3</sup> Für die Erteilung der Bewilligung zum Ausstellen von Bremsprotokollen inklusive Prüfung des Gesuchs und Instruktion des Abnahmepersonals wird eine Gebühr von 300 Franken erhoben.
+
+<sup>4</sup> Werden die Instruktionen nach den Absätzen 1a und 3 ausserhalb des Strassenverkehrsamtes durchgeführt, wird zusätzlich zur Gebühr ein Wegzuschlag von 10 bis 200 Franken erhoben.
 
 ### § 24 Veranstaltungen <a id="art-24"></a>
 
@@ -421,3 +436,18 @@ G 2001 369
 | 30.05.2017 | 01.07.2017 | § 27 Abs. 2<sup>bis</sup> | eingefügt | G 2017-061 |
 | 12.12.2017 | 01.01.2018 | § 5 Abs. 1 | geändert | G 2017-115 |
 | 12.12.2017 | 01.01.2018 | § 19 Abs. 3 | geändert | G 2017-115 |
+| 19.03.2019 | 01.04.2019 | § 16 Abs. 2 | geändert | G 2019-011 |
+| 19.03.2019 | 01.04.2019 | § 19 Abs. 3 | geändert | G 2019-011 |
+| 19.03.2019 | 01.04.2019 | § 19 Abs. 3, a. | eingefügt | G 2019-011 |
+| 19.03.2019 | 01.04.2019 | § 19 Abs. 3, b. | eingefügt | G 2019-011 |
+| 19.03.2019 | 01.04.2019 | § 19 Abs. 3<sup>bis</sup> | eingefügt | G 2019-011 |
+| 19.03.2019 | 01.04.2019 | § 21 Abs. 1, g. | geändert | G 2019-011 |
+| 19.03.2019 | 01.04.2019 | § 21 Abs. 1, g., 1. | geändert | G 2019-011 |
+| 19.03.2019 | 01.04.2019 | § 21 Abs. 1, g., 2. | geändert | G 2019-011 |
+| 19.03.2019 | 01.04.2019 | § 21 Abs. 1, g., 3. | eingefügt | G 2019-011 |
+| 19.03.2019 | 01.04.2019 | § 21 Abs. 1, g., 4. | eingefügt | G 2019-011 |
+| 19.03.2019 | 01.04.2019 | § 23 | Titel geändert | G 2019-011 |
+| 19.03.2019 | 01.04.2019 | § 23 Abs. 1, a. | geändert | G 2019-011 |
+| 19.03.2019 | 01.04.2019 | § 23 Abs. 1, b. | aufgehoben | G 2019-011 |
+| 19.03.2019 | 01.04.2019 | § 23 Abs. 3 | eingefügt | G 2019-011 |
+| 19.03.2019 | 01.04.2019 | § 23 Abs. 4 | eingefügt | G 2019-011 |
