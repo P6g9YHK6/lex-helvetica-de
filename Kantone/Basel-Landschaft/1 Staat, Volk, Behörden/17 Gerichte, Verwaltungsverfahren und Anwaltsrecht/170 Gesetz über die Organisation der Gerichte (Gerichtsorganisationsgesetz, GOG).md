@@ -4,7 +4,7 @@ nr: "170"
 title: "Gesetz über die Organisation der Gerichte"
 short: "Gerichtsorganisationsgesetz, GOG"
 link: "https://bl.clex.ch/app/de/texts_of_law/170"
-version_date: "2019-01-01"
+version_date: "2019-04-01"
 type: "Gesetz"
 adopted: "2001-02-22"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gerichtsorganisationsgesetz, GOG)
 
-Vom 22.02.2001 (Stand 01.01.2019)
+Vom 22.02.2001 (Stand 01.04.2019)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -338,22 +338,22 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 #### § 31 Zuständigkeit für Wahlen <a id="art-31"></a>
 
-<sup>1</sup> Das Volk wählt:
+<sup>1</sup> Das Volk wählt die Friedensrichterinnen und Friedensrichter.
 
-- a. die Präsidien und die Mitglieder der Zivilkreisgerichte;
-- b. die Friedensrichterinnen und Friedensrichter.
+- a. …
+- b. …
 
 <sup>2</sup> Der Landrat wählt:
 
 - a. die Abteilungspräsidien, die Abteilungsvizepräsidien und die Mitglieder des Kantonsgerichts;
 - b. aus allen Abteilungspräsidien das Kantonsgerichtspräsidium und das Kantonsgerichtsvizepräsidium, welche nicht der gleichen Abteilung angehören;
-- c. die Präsidien, die Vizepräsidien des Strafgerichts und des Steuer- und Enteignungsgerichts sowie die Mitglieder des Strafgerichts, des Jugendgerichts, und des Steuer- und Enteignungsgerichts;
+- c. die Präsidien, die Vizepräsidien und die Mitglieder des Strafgerichts, des Steuer- und Enteignungsgerichts und der Zivilkreisgerichte sowie die Mitglieder des Jugendgerichts;
 - d. die ausserordentlichen Präsidien, die ausserordentlichen Vizepräsidien und die ausserordentlichen Mitglieder der Gerichte;
 - e. auf Vorschlag der Geschäftsleitung des Kantonsgerichts die Einzelrichterinnen und Einzelrichter gemäss § 3 Absatz 2 des kantonalen Gesetzes über Zwangsmassnahmen im Ausländerrecht aus dem Kreis der Gerichtsschreiberinnen und Gerichtsschreiber des Kantonsgerichts.
 
 <sup>3</sup> …
 
-<sup>4</sup> Die Zivilkreisgerichte wählen aus ihrer Mitte die Vizepräsidien für die Dauer einer Amtsperiode.
+<sup>4</sup> …
 
 <sup>5</sup> Der Landrat regelt das Nähere über die Wahlen durch den Landrat.
 
@@ -808,7 +808,7 @@ Fundstelle: GS 34.0161
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4111)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/5037)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -927,8 +927,13 @@ Fundstelle: GS 34.0161
 | 17.05.2018 | 01.01.2019 | § 13 Abs. 2 | geändert | GS 2018.069 |
 | 17.05.2018 | 01.01.2019 | § 13 Abs. 4 | aufgehoben | GS 2018.069 |
 | 17.05.2018 | 01.01.2019 | § 22 Abs. 3 | aufgehoben | GS 2018.069 |
+| 17.05.2018 | 01.04.2019 | § 31 Abs. 1 | geändert | GS 2018.069 |
+| 17.05.2018 | 01.04.2019 | § 31 Abs. 1, Bst. a. | aufgehoben | GS 2018.069 |
+| 17.05.2018 | 01.04.2019 | § 31 Abs. 1, Bst. b. | aufgehoben | GS 2018.069 |
 | 17.05.2018 | 01.01.2019 | § 31 Abs. 2, Bst. a. | geändert | GS 2018.069 |
 | 17.05.2018 | 01.01.2019 | § 31 Abs. 2, Bst. b. | geändert | GS 2018.069 |
+| 17.05.2018 | 01.04.2019 | § 31 Abs. 2, Bst. c. | geändert | GS 2018.069 |
+| 17.05.2018 | 01.04.2019 | § 31 Abs. 4 | aufgehoben | GS 2018.069 |
 | 17.05.2018 | 01.01.2019 | § 31 Abs. 5 | eingefügt | GS 2018.069 |
 | 17.05.2018 | 01.01.2019 | § 31a | eingefügt | GS 2018.069 |
 | 17.05.2018 | 01.01.2019 | § 32 Abs. 1, Bst. a. | geändert | GS 2018.069 |
