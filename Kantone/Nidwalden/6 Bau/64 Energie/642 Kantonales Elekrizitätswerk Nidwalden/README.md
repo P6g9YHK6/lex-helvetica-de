@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Bereiche
 
@@ -20,7 +20,6 @@
 | [642.121](642.121%20Reglement%20f%C3%BCr%20Anschl%C3%BCsse%20an%20das%20Verteilnetz%20des%20EWN.md) | Reglement für Anschlüsse an das Verteilnetz des EWN |  | 1995-01-01 | 2015-01-01 |
 | [642.123](642.123%20Bestimmungen%20f%C3%BCr%20den%20Anschluss%20von%20elektrischen%20Raumheizungen%20im%20Versorgungsgebiet%20des%20EWN.md) | Bestimmungen für den Anschluss von elektrischen Raumheizungen im Versorgungsgebiet des EWN |  | 1999-01-01 | 1999-01-01 |
 | [642.21](642.21%20Konditionen%20f%C3%BCr%20die%20Kunden%20des%20EWN%20%28Konditionen%20EWN%29.md) | Konditionen für die Kunden des EWN | Konditionen EWN | 2003-03-13 | 2009-01-01 |
-| [642.25](642.25%20Preis%20f%C3%BCr%20Naturstrom-Zertifikate%20RegioMix%20%28Preis%20RegioMix%202007%29.md) | Preis für Naturstrom-Zertifikate "RegioMix" (Preis RegioMix 2007) |  | 2006-11-24 | 2007-10-01 |
 | [642.121_Anhang_1](642.121_Anhang_1%20Reglement%20f%C3%BCr%20Anschl%C3%BCsse%20an%20das%20Verteilnetz%20des%20EWN%20%28Anhang%201%20-%20Prinzipschema%20Anschluss%E2%80%A6.md) | Reglement für Anschlüsse an das Verteilnetz des EWN (Anhang 1: Prinzipschema Anschluss an das Niederspannungsnetz) |  | 2015-01-01 | 2015-01-01 |
 | [642.121_Anhang_2](642.121_Anhang_2%20Reglement%20f%C3%BCr%20Anschl%C3%BCsse%20an%20das%20Verteilnetz%20des%20EWN%20%28Anhang%202%20-%20Gr%C3%B6sse%20Anschlussstromunterbrecher%E2%80%A6.md) | Reglement für Anschlüsse an das Verteilnetz des EWN (Anhang 2: Grösse Anschlussstromunterbrecher (Niederspannungsnetz)) |  | 2015-01-01 | 2015-01-01 |
 | [642.121_Anhang_3](642.121_Anhang_3%20Reglement%20f%C3%BCr%20Anschl%C3%BCsse%20an%20das%20Verteilnetz%20des%20EWN%20%28Anhang%203%20-%20Netzkosten%E2%80%A6.md) | Reglement für Anschlüsse an das Verteilnetz des EWN (Anhang 3: Netzkosten- und Netzanschlussbeiträge) |  | 2015-01-01 | 2015-01-01 |
