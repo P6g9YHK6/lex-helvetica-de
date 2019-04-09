@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -17,4 +17,5 @@
 | [700.120](700.120%20Beschluss%20des%20Kantonsrates%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28IVHB%29.md) | Beschluss des Kantonsrates betreffend den Beitritt zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB) |  | 2010-09-10 | 2010-09-10 |
 | [700.200](700.200%20Mehrwertausgleichsgesetz%20%28MAG%29.md) | Mehrwertausgleichsgesetz | MAG | 2019-01-01 | 2019-01-01 |
 | [700.210](700.210%20Beschluss%20des%20Kantonsrates%20des%20Kantons%20Schaffhausen%20%C3%BCber%20die%20Genehmigung%20des%20kantonalen%20Richtplanes.md) | Beschluss des Kantonsrates des Kantons Schaffhausen über die Genehmigung des kantonalen Richtplanes |  | 2000-10-30 | 2015-10-21 |
+| [700.220](700.220%20Beschluss%20des%20Kantonsrates%20des%20Kantons%20Schaffhausen%20%C3%BCber%20die%20Genehmigung%20des%20kantonalen%20Richtplanes%E2%80%A6.md) | Beschluss des Kantonsrates des Kantons Schaffhausen über die Genehmigung des kantonalen Richtplanes «Anpassung Siedlung inkl. Raumkonzept» |  | 2019-04-10 | 2019-04-10 |
 | [700.401](700.401%20Verordnung%20%C3%BCber%20den%20Energiehaushalt%20in%20Geb%C3%A4uden%20und%20Anlagen%20%28Energiehaushaltverordnung%2C%20EHV%29.md) | Verordnung über den Energiehaushalt in Gebäuden und Anlagen | Energiehaushaltverordnung, EHV | 2005-04-01 | 2018-04-01 |
