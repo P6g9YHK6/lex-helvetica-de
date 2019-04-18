@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [701.1](701.1%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Raumplanung%20%28kRPG%29.md) | Ausführungsgesetz zum Bundesgesetz über die Raumplanung | kRPG | 1999-06-01 | 2019-04-15 ([VS 2019-023](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/586/pdf_file)) |
 | [701.102](701.102%20Beschluss%20%C3%BCber%20die%20Genehmigung%20des%20kantonalen%20Raumentwicklungskonzepts.md) | Beschluss über die Genehmigung des kantonalen Raumentwicklungskonzepts |  | 1992-10-02 | 2015-01-01 |
+| [701.105](701.105%20Reglement%20betreffend%20die%20F%C3%B6rderungsmassnahmen%20und%20die%20Ausgleichsregelung%20in%20Sachen%20Raumplanung.md) | Reglement betreffend die Förderungsmassnahmen und die Ausgleichsregelung in Sachen Raumplanung |  | 2019-04-19 | 2019-04-19 ([VS 2019-036](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/610/pdf_file)) |
 | [701.2](701.2%20Gesetz%20%C3%BCber%20die%20Landumlegung%20und%20die%20Grenzregulierung.md) | Gesetz über die Landumlegung und die Grenzregulierung |  | 1991-06-19 | 2007-07-01 |
 | [701.201](701.201%20Reglement%20zur%20Festlegung%20des%20Tarifs%20der%20kantonalen%20Leistungen%20in%20Sachen%20Baulandumlegungen.md) | Reglement zur Festlegung des Tarifs der kantonalen Leistungen in Sachen Baulandumlegungen |  | 2009-01-01 | 2009-01-01 |
 | [701.6](701.6%20Gesetz%20%C3%BCber%20die%20Erhebung%20von%20Grundeigent%C3%BCmerbeitr%C3%A4gen%E2%80%A6%20%28Grundeigent%C3%BCmerbeitragsgesetz%29.md) | Gesetz über die Erhebung von Grundeigentümerbeiträgen an die Erschliessungskosten und an weitere öffentliche Werke | Grundeigentümerbeitragsgesetz | 1989-01-01 | 1989-01-01 |
