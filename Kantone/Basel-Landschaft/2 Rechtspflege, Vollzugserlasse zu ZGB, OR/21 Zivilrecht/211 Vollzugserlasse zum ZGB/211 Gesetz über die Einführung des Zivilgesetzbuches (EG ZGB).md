@@ -4,7 +4,7 @@ nr: "211"
 title: "Gesetz über die Einführung des Zivilgesetzbuches"
 short: "EG ZGB"
 link: "https://bl.clex.ch/app/de/texts_of_law/211"
-version_date: "2018-09-01"
+version_date: "2019-05-01"
 type: "Gesetz"
 adopted: "2006-11-16"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EG ZGB)
 
-Vom 16.11.2006 (Stand 01.09.2018)
+Vom 16.11.2006 (Stand 01.05.2019)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -961,7 +961,8 @@ beschliesst:[^preamble-4]
 - h. die an Kanton oder Gemeinden zu bezahlenden Beiträge an Wasserleitungen und Kanalisationen;
 - i. die an den Kanton und die Gemeinden zu bezahlenden Beiträge und Anschlussgebühren an öffentliche Erschliessungswerke gemäss § 94 des Gesetzes vom 19. Juni 1950[^art_148-5] über die Enteignung;
 - j. die Umlegungskosten und Ausgleichszahlungen gemäss § 71 und für die Kosten der Ersatzvornahme gemäss § 138 des Raumplanungs- und Baugesetzes vom 8. Januar 1998[^art_148-6] (RBG);
-- k. die Restkosten bei Bodenverbesserungen zugunsten der durchführenden Körperschaft sowie für die Unterhaltsbeiträge zu Gunsten der Unterhaltsgenossenschaft.
+- k. die Restkosten bei Bodenverbesserungen zugunsten der durchführenden Körperschaft sowie für die Unterhaltsbeiträge zugunsten der Unterhaltsgenossenschaft;
+- l. die Mehrwertabgabe gemäss [§ 3](https://bl.clex.ch/data/404/de/art3) des Gesetzes vom 27. September 2018[^art_148-7] über die Abgeltung von Planungsmehrwerten.
 
 [^art_148-1]: GS 25.427, SGS [331](https://bl.clex.ch/data/331/de)
 [^art_148-2]: GS 27.476, SGS [334](https://bl.clex.ch/data/334/de)
@@ -969,6 +970,7 @@ beschliesst:[^preamble-4]
 [^art_148-4]: GS 35.0316, SGS [445](https://bl.clex.ch/data/445/de)
 [^art_148-5]: GS 20.169, SGS [410](https://bl.clex.ch/data/410/de)
 [^art_148-6]: GS 33.0289, SGS [400](https://bl.clex.ch/data/400/de)
+[^art_148-7]: GS 2019.019, SGS 404
 
 ### § 149 Gesetzliche Grundpfandrechte, Rangordnung, Verwertung <a id="art-149"></a>
 
@@ -1381,7 +1383,7 @@ Fundstelle: GS 36.0153
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3544)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4866)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1523,3 +1525,6 @@ Fundstelle: GS 36.0153
 | 31.05.2018 | 01.09.2018 | § 156 Abs. 2<sup>bis</sup> | eingefügt | GS 2018.056 |
 | 31.05.2018 | 01.09.2018 | § 157 Abs. 1 | geändert | GS 2018.056 |
 | 31.05.2018 | 01.09.2018 | Anhang 1 | Inhalt geändert | GS 2018.056 |
+| 27.09.2018 | 01.05.2019 | § 148 Abs. 1, Bst. k. | geändert | GS 2019.019 |
+| 27.09.2018 | 01.05.2019 | § 148 Abs. 1, Bst. l. | eingefügt | GS 2019.019 |
+| 27.09.2018 | 01.05.2019 | Anhang 1 | Inhalt geändert | GS 2019.019 |
