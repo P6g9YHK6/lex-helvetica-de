@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -19,7 +19,6 @@
 | [612.1](612.1%20Gesetz%20%C3%BCber%20die%20Ausgaben-%20und%20Schuldenbremse.md) | Gesetz über die Ausgaben- und Schuldenbremse |  | 2005-01-01 | 2005-01-01 |
 | [612.3](612.3%20Gesetz%20%C3%BCber%20den%20Fonds%20zur%20Finanzierung%20der%20Investitionen%20und%20der%20Gesch%C3%A4ftsf%C3%BChrung%E2%80%A6%20%28Fonds%20FIGI%29.md) | Gesetz über den Fonds zur Finanzierung der Investitionen und der Geschäftsführung staatlicher Immobilien | Fonds FIGI | 2018-11-01 | 2018-11-01 ([VS 2018-060](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/506/pdf_file)) |
 | [612.5](612.5%20Gesetz%20betreffend%20die%20Finanzierung%20der%20Infrastrukturgrossprojekte%20des%2021.%20Jahrhunderts.md) | Gesetz betreffend die Finanzierung der Infrastrukturgrossprojekte des 21. Jahrhunderts |  | 2011-12-31 | 2012-02-01 |
-| [612.500](612.500%20Dekret%20zur%20Schaffung%20eines%20Finanzierungsfonds%20f%C3%BCr%20das%20Projekt%20der%203.%20Rhonekorrektion.md) | Dekret zur Schaffung eines Finanzierungsfonds für das Projekt der 3. Rhonekorrektion |  | 2014-10-03 | 2014-10-03 |
 | [612.7](612.7%20Gesetz%20%C3%BCber%20die%20Finanzierung%20der%203.%20Rhonekorrektion%20%28GFinR3%29.md) | Gesetz über die Finanzierung der 3. Rhonekorrektion | GFinR3 | 2019-05-01 | 2019-05-01 ([VS 2019-037](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/612/pdf_file)) |
 | [613.1](613.1%20Gesetz%20%C3%BCber%20den%20interkommunalen%20Finanzausgleich%20%28GIFA%29.md) | Gesetz über den interkommunalen Finanzausgleich | GIFA | 2012-01-01 | 2012-01-01 |
 | [613.100](613.100%20Verordnung%20%C3%BCber%20den%20interkommunalen%20Finanzausgleich%20%28VIFA%29.md) | Verordnung über den interkommunalen Finanzausgleich | VIFA | 2005-07-01 | 2012-01-01 |
