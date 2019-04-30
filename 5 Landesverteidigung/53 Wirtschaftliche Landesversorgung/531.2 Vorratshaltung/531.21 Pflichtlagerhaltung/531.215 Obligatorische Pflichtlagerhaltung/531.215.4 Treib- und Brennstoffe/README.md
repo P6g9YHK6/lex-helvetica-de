@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [531.215.41](531.215.41%20Verordnung%20%C3%BCber%20die%20Pflichtlagerhaltung%20von%20fl%C3%BCssigen%20Treib%E2%80%A6%20%28Mineral%C3%B6lpflichtlagerverordnung%29.md) | Verordnung vom 10. Mai 2017 über die Pflichtlagerhaltung von flüssigen Treib- und Brennstoffen (Mineralölpflichtlagerverordnung) |  | 2017-06-01 | 2018-02-01 ([AS 2018 7](https://fedlex.data.admin.ch/eli/oc/2018/4)) |
+| [531.215.41](531.215.41%20Verordnung%20%C3%BCber%20die%20Pflichtlagerhaltung%20von%20fl%C3%BCssigen%20Treib%E2%80%A6%20%28Mineral%C3%B6lpflichtlagerverordnung%29.md) | Verordnung vom 10. Mai 2017 über die Pflichtlagerhaltung von flüssigen Treib- und Brennstoffen (Mineralölpflichtlagerverordnung) |  | 2017-06-01 | 2019-05-01 ([AS 2019 1205](https://fedlex.data.admin.ch/eli/oc/2019/224)) |
 | [531.215.42](531.215.42%20Verordnung%20%C3%BCber%20die%20Pflichtlagerhaltung%20von%20Erdgas%20%28Erdgaspflichtlagerverordnung%29.md) | Verordnung vom 10. Mai 2017 über die Pflichtlagerhaltung von Erdgas (Erdgaspflichtlagerverordnung) |  | 2017-06-01 | 2017-06-01 ([AS 2017 3189](https://fedlex.data.admin.ch/eli/oc/2017/315)) |
