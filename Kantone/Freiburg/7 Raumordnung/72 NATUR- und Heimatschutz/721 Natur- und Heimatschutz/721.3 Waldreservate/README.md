@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -22,3 +22,4 @@
 | [721.3.23](721.3.23%20Verordnung%20%C3%BCber%20das%20Waldreservat%20Les%20Marais-de-Courtes-Poses%2C%20Gemeinde%20Vuissens.md) | Verordnung über das Waldreservat Les Marais-de-Courtes-Poses, Gemeinde Vuissens |  | 2013-02-19 | 2019-04-01 ([FR 2019_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5439/pdf_file)) |
 | [721.3.24](721.3.24%20Verordnung%20%C3%BCber%20das%20Waldreservat%20%C2%ABPetite-Sarine%C2%BB%20in%20den%20Gemeinden%20Arconciel%2C%20Rossens%20und%20Treyvaux.md) | Verordnung über das Waldreservat «Petite-Sarine» in den Gemeinden Arconciel, Rossens und Treyvaux |  | 2015-09-01 | 2019-04-01 ([FR 2019_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5439/pdf_file)) |
 | [721.3.25](721.3.25%20Verordnung%20%C3%BCber%20das%20Waldreservat%20%C2%ABHongrin%C2%BB%20in%20der%20Gemeinde%20Haut-Intyamon.md) | Verordnung über das Waldreservat «Hongrin» in der Gemeinde Haut-Intyamon |  | 2016-03-01 | 2019-04-01 ([FR 2019_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5439/pdf_file)) |
+| [721.3.26](721.3.26%20Verordnung%20%C3%BCber%20das%20Waldreservat%20Seisefl%C3%BCe%20in%20den%20Gemeinden%20Ueberstorf%2C%20Heitenried%20und%20St.%20Antoni.md) | Verordnung über das Waldreservat Seiseflüe in den Gemeinden Ueberstorf, Heitenried und St. Antoni |  | 2019-05-01 | 2019-05-01 ([FR 2019_044](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5501/pdf_file)) |
