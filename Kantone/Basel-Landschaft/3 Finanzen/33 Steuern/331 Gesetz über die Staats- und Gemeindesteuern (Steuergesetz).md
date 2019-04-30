@@ -4,7 +4,7 @@ nr: "331"
 title: "Gesetz über die Staats- und Gemeindesteuern"
 short: "Steuergesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/331"
-version_date: "2019-01-01"
+version_date: "2019-05-01"
 type: "Gesetz"
 adopted: "1974-02-07"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Steuergesetz)
 
-Vom 07.02.1974 (Stand 01.01.2019)
+Vom 07.02.1974 (Stand 01.05.2019)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:[^preamble-1]
 
@@ -1118,7 +1118,8 @@ Je nach Höhe des satzbestimmenden Einkommens wird der Steuerbetrag für das Ste
 
 - a. Kosten für Bauten, Umbauten, Bodenmeliorationen und andere dauernde Verbesserungen, die eine Werterhöhung des Grundstückes bewirkt haben;
 - b. Grundeigentümerbeiträge für den Anschluss des Grundstückes an Strassen und öffentliche Werke;
-- c. Kosten, die mit dem Erwerb und der Veräusserung des Grundstückes verbunden sind, mit Einschluss der üblichen Mäklerprovision.
+- c. Kosten, die mit dem Erwerb und der Veräusserung des Grundstücks verbunden sind, mit Einschluss der üblichen Maklerprovision;
+- d. die Mehrwertabgabe gemäss § 3 Abs. 6 des Gesetzes vom 27. September 2018[^art_78-1] über die Abgeltung von Planungsmehrwerten.
 
 <sup>2</sup> Aufwendungen, die bei der Einkommenssteuer bzw. Ertragssteuer als Abzüge berücksichtigt worden sind, können nicht mehr geltend gemacht werden.
 
@@ -1127,6 +1128,8 @@ Je nach Höhe des satzbestimmenden Einkommens wird der Steuerbetrag für das Ste
 <sup>4</sup> Aufwendungen Dritter, für die der Veräusserer nicht ersatz- oder rückerstattungspflichtig ist, sind von den Gestehungskosten abzuziehen. Nicht als Dritte gelten der Erblasser im Verhältnis zum Erben und der Schenker im Verhältnis zum Beschenkten.
 
 <sup>5</sup> Anrechenbar sind die in der massgebenden Besitzesdauer gemachten Aufwendungen.
+
+[^art_78-1]: GS 2019.019, [SGS 404](https://bl.clex.ch/data/404/de/art3)
 
 ##### § 78<sup>bis</sup> 4. Ermässigung bei selbstbewohnten Liegenschaften <a id="art-78bis"></a>
 
@@ -2274,4 +2277,4 @@ GS 25.427
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6378)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6393)
