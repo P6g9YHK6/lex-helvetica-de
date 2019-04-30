@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [935.11](935.11%20Gastgewerbegesetz%20%28GGG%29.md) | Gastgewerbegesetz | GGG | 2000-12-01 | 2013-04-01 |
+| [935.11](935.11%20Gastgewerbegesetz%20%28GGG%29.md) | Gastgewerbegesetz | GGG | 2000-12-01 | 2019-05-01 |
 | [935.111](935.111%20Gastgewerbeverordnung%20%28GGV%29.md) | Gastgewerbeverordnung | GGV | 2003-05-01 | 2019-01-01 ([BE 18-066](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3247/pdf_file)) |
