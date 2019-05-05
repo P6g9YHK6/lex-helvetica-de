@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -21,6 +21,7 @@
 | [172.15](172.15%20Verordnung%20%C3%BCber%20das%20Rekursverfahren%20vor%20dem%20Regierungsrat.md) | Verordnung über das Rekursverfahren vor dem Regierungsrat |  | 1999-10-01 | 2007-09-01 |
 | [172.16](172.16%20Verordnung%20%C3%BCber%20das%20Rechtsetzungsverfahren%20in%20der%20kantonalen%20Verwaltung%20%28Rechtsetzungsverordnung%29.md) | Verordnung über das Rechtsetzungsverfahren in der kantonalen Verwaltung | Rechtsetzungsverordnung | 2001-01-01 | 2001-01-01 |
 | [172.18](172.18%20Beschluss%20des%20Kantonsrates%20%C3%BCber%20die%20Festsetzung%20der%20Entsch%C3%A4digung%20f%C3%BCr%20die%20Mitglieder%E2%80%A6.md) | Beschluss des Kantonsrates über die Festsetzung der Entschädigung für die Mitglieder des Regierungsrates |  | 1997-01-01 | 2019-01-01 |
+| [172.181](172.181%20Vollzugsregelung%20zum%20Beschluss%20des%20Kantonsrates%20%C3%BCber%20die%20Festsetzung%20der%20Entsch%C3%A4digung%E2%80%A6.md) | Vollzugsregelung zum Beschluss des Kantonsrates über die Festsetzung der Entschädigung für die Mitglieder des Regierungsrates vom 31. August 2015 |  | 2019-05-06 | 2019-05-06 |
 | [172.311](172.311%20Verordnung%20%C3%BCber%20die%20Kantonale%20Drucksachen-%20und%20Materialzentrale%20%28KDMZ%29.md) | Verordnung über die Kantonale Drucksachen- und Materialzentrale (KDMZ) |  | 1997-01-01 | 1997-01-01 |
 | [172.4](172.4%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20wirtschaftliche%20Landesversorgung%20%28WLV%29.md) | Verordnung zum Bundesgesetz über die wirtschaftliche Landesversorgung | WLV | 2011-03-01 | 2018-10-01 |
 | [172.5](172.5%20Verordnung%20%C3%BCber%20die%20strategische%20F%C3%BChrung%20und%20den%20Einsatz%20der%20kantonalen%20F%C3%BChrungsorganisation%20%28KFOV%29.md) | Verordnung über die strategische Führung und den Einsatz der kantonalen Führungsorganisation | KFOV | 2006-05-01 | 2011-04-01 |
