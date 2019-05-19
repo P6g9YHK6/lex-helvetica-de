@@ -4,7 +4,7 @@ nr: "101"
 title: "Verfassung des Kantons Thurgau"
 short: "KV"
 link: "https://www.rechtsbuch.tg.ch/app/de/texts_of_law/101"
-version_date: "2017-04-01"
+version_date: "2019-05-20"
 type: "Verfassung"
 adopted: "1987-03-16"
 in_force_since: "2004-06-01"
@@ -13,9 +13,11 @@ source_format: "lexwork"
 
 # Verfassung des Kantons Thurgau
 
-Kantonsverfassung (KV)
+KV
 
-vom 16.03.1987 (Stand 01.04.2017)
+(KV)
+
+vom 16.03.1987 (Stand 20.05.2019)
 
 ## 1. Stellung des Kantons
 
@@ -86,11 +88,17 @@ vom 16.03.1987 (Stand 01.04.2017)
 
 <sup>1</sup> Der Aufbau des Staates und die Ausübung staatlicher Macht beruhen auf dem Grundsatz der Gewaltenteilung.
 
-#### § 11 Öffentlichkeit <a id="art-11"></a>
+#### § 11 Öffentlichkeit[^art_10-1] <a id="art-11"></a>
 
 <sup>1</sup> Rechtssetzende Erlasse müssen veröffentlicht werden.
 
 <sup>2</sup> Die Behörden informieren über ihre Tätigkeit.
+
+<sup>3</sup> Der Kanton sowie die politischen Gemeinden und Schulgemeinden gewähren Einsicht in amtliche Akten, soweit nicht überwiegende öffentliche oder private Interessen entgegenstehen.
+
+<sup>4</sup> Das Gesetz regelt die Einzelheiten, insbesondere das anwendbare Verfahren.
+
+[^art_10-1]: Mit Übergangsbestimmung in § 99a.
 
 #### § 12 Petitionsrecht <a id="art-12"></a>
 
@@ -157,13 +165,13 @@ vom 16.03.1987 (Stand 01.04.2017)
 
 ### § 22 Volksabstimmung über Gesetze <a id="art-22"></a>
 
-<sup>1</sup> Gesetze sowie Beschlüsse des Grossen Rates über Staatsverträge und Konkordate unterliegen der Volksabstimmung, wenn sich 30 Mitglieder des Grossen Rates dafür aussprechen oder 2000 Stimmberechtigte dies innert drei Monaten seit der Veröffentlichung verlangen.
+<sup>1</sup> Gesetze sowie Beschlüsse des Grossen Rates über Staatsverträge und Konkordate unterliegen der Volksabstimmung, wenn sich 30 Mitglieder des Grossen Rates dafür aussprechen oder 2'000 Stimmberechtigte dies innert drei Monaten seit der Veröffentlichung verlangen.
 
 ### § 23 Volksabstimmung über Finanzbeschlüsse <a id="art-23"></a>
 
-<sup>1</sup> Beschlüsse des Grossen Rates, die neue einmalige Ausgaben von mehr als 3 000 000 Franken oder neue jährlich wiederkehrende Ausgaben von mehr als 600 000 Franken vorsehen, unterliegen der Volksabstimmung.
+<sup>1</sup> Beschlüsse des Grossen Rates, die neue einmalige Ausgaben von mehr als Fr. 3'000'000 oder neue jährlich wiederkehrende Ausgaben von mehr als Fr. 600'000 vorsehen, unterliegen der Volksabstimmung.
 
-<sup>2</sup> Beschlüsse, die neue einmalige Ausgaben von mehr als 1 000 000 Franken oder neue jährlich wiederkehrende Ausgaben von mehr als 200 000 Franken vorsehen, unterliegen der Volksabstimmung, wenn 2 000 Stimmberechtigte dies innert drei Monaten seit der Veröffentlichung verlangen.
+<sup>2</sup> Beschlüsse, die neue einmalige Ausgaben von mehr als Fr. 1'000'000 oder neue jährlich wiederkehrende Ausgaben von mehr als Fr. 200'000 vorsehen, unterliegen der Volksabstimmung, wenn 2'000 Stimmberechtigte dies innert drei Monaten seit der Veröffentlichung verlangen.
 
 <sup>3</sup> Beschlüsse über Ausgaben, die durch Bundesrecht oder durch Gesetz in Zweck und Umfang notwendig vorbestimmt sind, unterliegen nicht der Volksabstimmung.
 
@@ -175,7 +183,7 @@ vom 16.03.1987 (Stand 01.04.2017)
 
 ### § 25 Abberufung <a id="art-25"></a>
 
-<sup>1</sup> 20 000 Stimmberechtigte können die Abberufung des Grossen Rates oder des Regierungsrates verlangen.
+<sup>1</sup> 20'000 Stimmberechtigte können die Abberufung des Grossen Rates oder des Regierungsrates verlangen.
 
 <sup>2</sup> Die Frist zum Sammeln der Unterschriften beträgt drei Monate. Das Begehren ist innert weiteren drei Monaten der Volksabstimmung zu unterbreiten.
 
@@ -183,7 +191,7 @@ vom 16.03.1987 (Stand 01.04.2017)
 
 ### § 26 Volksinitiative <a id="art-26"></a>
 
-<sup>1</sup> 4 000 Stimmberechtigte können den Erlass, die Änderung oder die Aufhebung von Verfassungs- oder Gesetzesbestimmungen verlangen.
+<sup>1</sup> 4'000 Stimmberechtigte können den Erlass, die Änderung oder die Aufhebung von Verfassungs- oder Gesetzesbestimmungen verlangen.
 
 <sup>2</sup> Die Frist zum Sammeln der Unterschriften beträgt sechs Monate.
 
@@ -349,9 +357,9 @@ vom 16.03.1987 (Stand 01.04.2017)
 
 <sup>1</sup> Der Regierungsrat unterbreitet den Voranschlag und führt die Staatsrechnung. Er verwaltet die Staatsfinanzen.
 
-<sup>2</sup> Er beschliesst über die Aufnahme von Krediten oder Darlehen und über Erwerb oder Veräusserung von dinglichen Rechten an Grundstücken bis zu 500 000 Franken.
+<sup>2</sup> Er beschliesst über die Aufnahme von Krediten oder Darlehen und über Erwerb oder Veräusserung von dinglichen Rechten an Grundstücken bis zu Fr. 500'000.
 
-<sup>3</sup> Er beschliesst über neue einmalige Ausgaben bis zu 100 000 Franken und über neue jährlich wiederkehrende Ausgaben bis zu 20 000 Franken.
+<sup>3</sup> Er beschliesst über neue einmalige Ausgaben bis zu Fr. 100'000 und über neue jährlich wiederkehrende Ausgaben bis zu Fr. 20'000.
 
 #### § 46 Vertretung, Leitung, Aufsicht <a id="art-46"></a>
 
@@ -736,15 +744,21 @@ vom 16.03.1987 (Stand 01.04.2017)
 
 <sup>2</sup> Die Bildung der politischen Gemeinden hat innert zehn Jahren nach Inkrafttreten dieser Verfassung zu erfolgen. Danach bezeichnet das Gesetz die politischen Gemeinden, deren Bestand diese Verfassung gewährleistet.
 
-<sup>3</sup> Die Neuordnungen gemäss den Absätzen 1 und 2 haben innert 15 Jahren nach Inkrafttreten dieser Verfassung zu erfolgen.
+<sup>3</sup> Die Neuordnungen gemäss Abs. 1 und Abs. 2 haben innert 15 Jahren nach Inkrafttreten dieser Verfassung zu erfolgen.
 
 ### § 99 Ende der laufenden Amtsdauern <a id="art-99"></a>
 
-<sup>1</sup> Die im Zeitpunkt des Inkrafttretens dieses Gesetzes laufenden Amtsdauern der Friedensrichter, der Betreibungsbeamten, der Bezirksstatthalter, der Vizestatthalter, der Untersuchungsrichter, des Jugendanwaltes, der Staatsanwälte sowie der Mitglieder und Ersatzmitglieder der Bezirksgerichte, der Anklagekammer und des Obergerichtes enden mit dem Inkrafttreten der Schweizerischen Zivilprozessordnung[^art_99-1], der Schweizerischen Strafprozessordnung[^art_99-2] und der Schweizerischen Jugendstrafprozessordnung[^art_99-3].
+<sup>1</sup> Die im Zeitpunkt des Inkrafttretens dieses Gesetzes laufenden Amtsdauern der Friedensrichter, der Betreibungsbeamten, der Bezirksstatthalter, der Vizestatthalter, der Untersuchungsrichter, des Jugendanwaltes, der Staatsanwälte sowie der Mitglieder und Ersatzmitglieder der Bezirksgerichte, der Anklagekammer und des Obergerichtes enden mit dem Inkrafttreten der Schweizerischen Zivilprozessordnung (ZPO)[^art_99-1], der Schweizerischen Strafprozessordnung (StPO)[^art_99-2] und der Schweizerischen Jugendstrafprozessordnung (JStPO)[^art_99-3].
 
 [^art_99-1]: SR [272](https://db.clex.ch/link/Bund/272/de)
 [^art_99-2]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
 [^art_99-3]: SR [312.1](https://db.clex.ch/link/Bund/312.1/de)
+
+### § 99a Übergangsbestimmungen zu § 11 Abs. 3 und Abs. 4 <a id="art-99a"></a>
+
+<sup>1</sup> § 11 Abs. 3 ist auf amtliche Akten anwendbar, die nach der Annahme dieser Verfassungsbestimmung durch das Volk von einer Behörde erstellt oder empfangen wurden.
+
+<sup>2</sup> Tritt die entsprechende Gesetzgebung nach Annahme von § 11 Abs. 3 und Abs. 4 nicht innerhalb von drei Jahren in Kraft, so erlässt der Regierungsrat die nötigen Ausführungsbestimmungen durch Verordnung.
 
 ### § 100 Inkrafttreten <a id="art-100"></a>
 
