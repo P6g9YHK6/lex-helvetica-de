@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 70](https://img.shields.io/badge/Erlasse-70-A3261F)
+![Erlasse: 71](https://img.shields.io/badge/Erlasse-71-A3261F)
 
 ## Erlasse
 
@@ -78,3 +78,4 @@
 | [0.362.380.079](0.362.380.079%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Richtlinie%20%28EU%29%202016-680%E2%80%A6%20%282016%29.md) | Notenaustausch vom 1. September 2016 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Richtlinie (EU) 2016/680 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung (Weiterentwicklung des Schengen-Besitzstands) |  | 2019-01-18 | 2019-01-18 ([AS 2019 357](https://fedlex.data.admin.ch/eli/oc/2019/61)) |
 | [0.362.380.080](0.362.380.080%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%202018-1806%E2%80%A6%20%282019%29.md) | Notenaustausch vom 16. Januar 2019 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) 2018/1806 zur Aufstellung der Liste der Drittländer, deren Staatsangehörige beim Überschreiten der Aussengrenzen im Besitz eines Visums sein müssen (Weiterentwicklung des Schengen-Besitzstands) |  | 2019-01-16 | 2019-01-16 ([AS 2019 575](https://fedlex.data.admin.ch/eli/oc/2019/97)) |
 | [0.362.380.081](0.362.380.081%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%202019-592%E2%80%A6%20%282019%29.md) | Notenaustausch vom 29. April 2019 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) 2019/592 zur Änderung der Verordnung (EU) 2018/1806 zur Aufstellung der Liste der Drittländer, deren Staatsangehörige beim Überschreiten der Aussengrenzen im Besitz eines Visums sein müssen (Weiterentwicklung des Schengen-Besitzstands) |  | 2019-04-29 | 2019-04-29 ([AS 2019 1403](https://fedlex.data.admin.ch/eli/oc/2019/274)) |
+| [0.362.380.082](0.362.380.082%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Richtlinie%20%28EU%29%202017-853%E2%80%A6%20%282017%29.md) | Notenaustausch vom 16. Juni 2017 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Richtlinie (EU) 2017/853 zur Änderung der Richtlinie 91/477/EWG über die Kontrolle des Erwerbs und des Besitzes von Waffen (Weiterentwicklung des Schengen-Besitzstands) |  | 2019-05-23 | 2019-05-23 ([AS 2019 2415](https://fedlex.data.admin.ch/eli/oc/2019/449)) |
