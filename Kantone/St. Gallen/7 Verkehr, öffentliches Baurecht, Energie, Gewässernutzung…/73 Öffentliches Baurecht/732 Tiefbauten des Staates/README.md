@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -14,11 +14,6 @@
 | [732.15](732.15%20Kantonsratsbeschluss%20%C3%BCber%20den%20Kantonsstrassenplan.md) | Kantonsratsbeschluss über den Kantonsstrassenplan |  | 2002-07-01 | 2014-01-01 ([SG 2015-014](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1507/pdf_file)) |
 | [732.21](732.21%20Regierungsratsbeschluss%20%C3%BCber%20die%20Bezeichnung%20der%20Fuss-%20und%20Wanderwegnetze.md) | Regierungsratsbeschluss über die Bezeichnung der Fuss- und Wanderwegnetze |  | 1988-10-18 | 1988-10-18 |
 | [732.326](732.326%20Vereinbarung%20zwischen%20den%20Kantonen%20St.Gallen%20und%20Glarus%20%C3%BCber%20den%20Unterhalt%20der%20Br%C3%BCcke%E2%80%A6.md) | Vereinbarung zwischen den Kantonen St.Gallen und Glarus über den Unterhalt der Brücke über den Linthkanal bei Ziegelbrücke |  | 1991-01-01 | 2012-04-24 |
-| [732.41](732.41%20Grossratsbeschluss%20%C3%BCber%20den%20Bau%20der%20Umfahrungsstrasse%20Wagen-Eschenbach-Schmerikon%20%28T%208-A%208%29.md) | Grossratsbeschluss über den Bau der Umfahrungsstrasse Wagen-Eschenbach-Schmerikon (T 8/A 8) |  | 1991-12-09 | 1991-12-09 |
-| [732.42](732.42%20Grossratsbeschluss%20%C3%BCber%20die%20Verkehrssanierung%20Rheineck%20%281.%20Etappe%29.md) | Grossratsbeschluss über die Verkehrssanierung Rheineck (1. Etappe) |  | 1992-01-09 | 1992-01-09 |
-| [732.43](732.43%20Grossratsbeschluss%20%C3%BCber%20den%20Bau%20einer%20Thurbr%C3%BCcke%20bei%20L%C3%BCtisburg%20samt%20Geh-%20und%20Radweg%20entlang%E2%80%A6.md) | Grossratsbeschluss über den Bau einer Thurbrücke bei Lütisburg samt Geh- und Radweg entlang der Toggenburger Strasse |  | 1994-04-07 | 1994-04-07 |
-| [732.44](732.44%20Grossratsbeschluss%20%C3%BCber%20den%20Neu-%20und%20Umbau%20des%20Autobahnpolizei-St%C3%BCtzpunktes%20Thal-Buriet.md) | Grossratsbeschluss über den Neu- und Umbau des Autobahnpolizei-Stützpunktes Thal-Buriet |  | 1996-04-11 | 1996-04-11 |
-| [732.45](732.45%20Grossratsbeschluss%20%C3%BCber%20den%20Bau%20der%20Umfahrungsstrasse%20Bazenheid.md) | Grossratsbeschluss über den Bau der Umfahrungsstrasse Bazenheid |  | 1997-11-06 | 1997-11-06 |
 | [732.46](732.46%20Kantonsratsbeschluss%20%C3%BCber%20den%20Bau%20der%20Umfahrungsstrasse%20Wattwil%20%282.%20Etappe%29.md) | Kantonsratsbeschluss über den Bau der Umfahrungsstrasse Wattwil (2. Etappe) |  | 2010-01-26 | 2010-01-26 |
 | [732.47](732.47%20Kantonsratsbeschluss%20%C3%BCber%20den%20Bau%20der%20Umfahrungsstrasse%20B%C3%BCtschwil.md) | Kantonsratsbeschluss über den Bau der Umfahrungsstrasse Bütschwil |  | 2010-01-26 | 2010-01-26 |
 | [732.48](732.48%20Kantonsratsbeschluss%20%C3%BCber%20den%20Bau%20der%20Br%C3%BCcke%20Pf%C3%A4fers%E2%80%93Valens.md) | Kantonsratsbeschluss über den Bau der Brücke Pfäfers–Valens |  | 2011-04-19 | 2011-04-19 |
