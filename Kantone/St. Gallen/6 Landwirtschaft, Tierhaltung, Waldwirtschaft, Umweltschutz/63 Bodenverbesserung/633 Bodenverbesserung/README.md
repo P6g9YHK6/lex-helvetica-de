@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -24,4 +24,3 @@
 | [633.82](633.82%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Birt-Strassen-Korporation.md) | Interkantonale Vereinbarung über die Birt-Strassen-Korporation |  | 2018-09-25 | 2018-09-25 ([SG 2018-070](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1826/pdf_file)) |
 | [633.920](633.920%20Grossratsbeschluss%20%C3%BCber%20einen%20Staatsbeitrag%20an%20die%20Melioration%20Niederhelfenschwil.md) | Grossratsbeschluss über einen Staatsbeitrag an die Melioration Niederhelfenschwil |  | 1969-01-01 | 1969-01-01 |
 | [633.921](633.921%20Grossratsbeschluss%20%C3%BCber%20einen%20Staatsbeitrag%20an%20die%20Melioration%20Sennwald.md) | Grossratsbeschluss über einen Staatsbeitrag an die Melioration Sennwald |  | 1972-01-24 | 1972-01-24 |
-| [633.923](633.923%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20die%20Melioration%20Kirchberg.md) | Grossratsbeschluss über den Staatsbeitrag an die Melioration Kirchberg |  | 1979-05-21 | 1979-05-21 |
