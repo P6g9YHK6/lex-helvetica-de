@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -16,7 +16,3 @@
 | [711.70](711.70%20Gesetz%20%C3%BCber%20die%20Strassenverkehrsabgaben%20%28SVAG%29.md) | Gesetz über die Strassenverkehrsabgaben | SVAG | 2004-01-01 | 2018-01-01 ([SG 2017-067](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1754/pdf_file)) |
 | [711.73](711.73%20Verordnung%20%C3%BCber%20den%20Erlass%20der%20Motorfahrzeugsteuer%20f%C3%BCr%20emissionsarme%20Motorfahrzeuge%20%28SVAV%29.md) | Verordnung über den Erlass der Motorfahrzeugsteuer für emissionsarme Motorfahrzeuge | SVAV | 2009-01-01 | 2009-01-01 |
 | [711.74](711.74%20Regierungsratsbeschluss%20%C3%BCber%20den%20Vollzug%20der%20eidgen%C3%B6ssischen%20Vorschriften%E2%80%A6.md) | Regierungsratsbeschluss über den Vollzug der eidgenössischen Vorschriften über die Schwerverkehrsabgabe und die Nationalstrassenabgabe |  | 1985-01-01 | 2013-01-01 |
-| [711.93](711.93%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20einer%20Motorfahrzeugpr%C3%BCfhalle%20in%20Mels.md) | Grossratsbeschluss über den Neubau einer Motorfahrzeugprüfhalle in Mels |  | 1978-12-07 | 1978-12-07 |
-| [711.96](711.96%20Grossratsbeschluss%20%C3%BCber%20die%20Erweiterung%20der%20Motorfahrzeug-Pr%C3%BCfhalle%20Oberb%C3%BCren.md) | Grossratsbeschluss über die Erweiterung der Motorfahrzeug-Prüfhalle Oberbüren |  | 1990-07-01 | 1990-07-01 |
-| [711.97](711.97%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20des%20Werkhofs%20und%20der%20Polizeistation%20Buchs.md) | Grossratsbeschluss über den Neubau des Werkhofs und der Polizeistation Buchs |  | 2002-04-04 | 2002-04-04 |
-| [711.98](711.98%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20des%20Werkhofs%20und%20des%20Polizeist%C3%BCtzpunkts%20Schmerikon.md) | Grossratsbeschluss über den Neubau des Werkhofs und des Polizeistützpunkts Schmerikon |  | 2002-04-04 | 2002-04-04 |
