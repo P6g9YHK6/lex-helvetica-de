@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -15,9 +15,6 @@
 | [325.31](325.31%20Verordnung%20%C3%BCber%20den%20Friedrich-Bartholme-Fonds.md) | Verordnung über den Friedrich-Bartholme-Fonds |  | 1976-01-01 | 2012-06-01 |
 | [325.41](325.41%20Grossratsbeschluss%20%C3%BCber%20die%20Tagesklinik%20f%C3%BCr%20psychisch%20kranke%20Erwachsene.md) | Grossratsbeschluss über die Tagesklinik für psychisch kranke Erwachsene |  | 1996-01-01 | 1996-01-01 |
 | [325.51](325.51%20Vollzugsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Schwangerschaftsberatungsstellen.md) | Vollzugsverordnung zur Bundesgesetzgebung über die Schwangerschaftsberatungsstellen |  | 2003-11-18 | 2003-11-18 |
-| [325.71](325.71%20Grossratsbeschluss%20%C3%BCber%20die%20%C3%9Cbernahme%20der%20Ostschweizerischen%20Pleoptik-%20und%20Orthoptikschule%20durch%E2%80%A6.md) | Grossratsbeschluss über die Übernahme der Ostschweizerischen Pleoptik- und Orthoptikschule durch den Staat |  | 1988-01-01 | 1988-01-01 |
-| [325.912](325.912%20Grossratsbeschluss%20%C3%BCber%20die%20Staatsbeitr%C3%A4ge%20an%20Ausbau%20und%20Betrieb%20des%20Ostschweizerischen%20S%C3%A4uglings%E2%80%A6.md) | Grossratsbeschluss über die Staatsbeiträge an Ausbau und Betrieb des Ostschweizerischen Säuglings- und Kinderspitals St.Gallen |  | 1985-09-22 | 2012-01-31 |
-| [325.918](325.918%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20des%20Kantonalen%20Laboratoriums.md) | Grossratsbeschluss über den Neubau des Kantonalen Laboratoriums |  | 1996-06-10 | 1996-06-10 |
 | [325.920](325.920%20Kantonsratsbeschluss%20%C3%BCber%20den%20Kantonsbeitrag%20an%20den%20Neubau%20des%20Kinder-%20und%20Jugendpsychiatrischen%E2%80%A6.md) | Kantonsratsbeschluss über den Kantonsbeitrag an den Neubau des Kinder- und Jugendpsychiatrischen Zentrums Sonnenhof in Ganterschwil |  | 2007-06-19 | 2007-06-19 |
 | [325.921](325.921%20Kantonsratsbeschluss%20%C3%BCber%20die%20Gew%C3%A4hrung%20eines%20Darlehens%20an%20die%20Stiftung%20Ostschweizer%20Kinderspital%E2%80%A6.md) | Kantonsratsbeschluss über die Gewährung eines Darlehens an die Stiftung Ostschweizer Kinderspital für den Neubau des Kinderspitals auf dem Areal des Kantonsspitals St.Gallen |  | 2015-01-01 | 2015-01-01 ([SG 2015-032](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1528/pdf_file)) |
 | [325.921.0](325.921.0%20Kantonsratsbeschluss%20%C3%BCber%20die%20Gew%C3%A4hrung%20eines%20zus%C3%A4tzlichen%20Darlehens%20an%20die%20Stiftung%20Ostschweizer%E2%80%A6.md) | Kantonsratsbeschluss über die Gewährung eines zusätzlichen Darlehens an die Stiftung Ostschweizer Kinderspital für den Neubau des Kinderspitals auf dem Areal des Kantonsspitals St.Gallen |  | 2018-06-26 | 2018-06-26 ([SG 2018-054](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1810/pdf_file)) |
