@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -18,7 +18,6 @@
 | [320.30](320.30%20Statut%20der%20Spitalverbunde%20des%20Kantons%20St.Gallen%20%28SSV%29.md) | Statut der Spitalverbunde des Kantons St.Gallen | SSV | 2006-01-01 | 2017-10-01 ([SG 2017-061](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1748/pdf_file)) |
 | [320.31](320.31%20Taxordnung%20des%20Kantonsspitals%20St.Gallen.md) | Taxordnung des Kantonsspitals St.Gallen |  | 2017-01-01 | 2017-01-01 |
 | [320.32](320.32%20Taxordnung%20der%20Spitalregion%20Rheintal%20Werdenberg%20Sarganserland%2C%20des%20Spitals%20Linth%E2%80%A6.md) | Taxordnung der Spitalregion Rheintal Werdenberg Sarganserland, des Spitals Linth und der Spitalregion Fürstenland Toggenburg |  | 2017-06-01 | 2017-06-01 |
-| [320.4](320.4%20Gesetz%20%C3%BCber%20den%20Kantonsanteil%20an%20den%20Abgeltungen%20der%20station%C3%A4ren%20Spitalleistungen.md) | Gesetz über den Kantonsanteil an den Abgeltungen der stationären Spitalleistungen |  | 2013-01-01 | 2013-01-01 |
 | [320.41](320.41%20Verordnung%20%C3%BCber%20die%20Besoldung%20der%20Kader%C3%A4rztinnen%20und%20Kader%C3%A4rzte%20%28VBK%29.md) | Verordnung über die Besoldung der Kaderärztinnen und Kaderärzte | VBK | 2007-01-01 | 2012-01-01 |
 | [320.5](320.5%20Gesetz%20%C3%BCber%20die%20Psychiatrieverbunde%20%28GPV%29.md) | Gesetz über die Psychiatrieverbunde | GPV | 2012-01-01 | 2016-06-01 ([SG 2016-049](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1635/pdf_file)) |
 | [320.50](320.50%20Statut%20der%20Psychiatrieverbunde%20%28SPV%29.md) | Statut der Psychiatrieverbunde | SPV | 2012-01-01 | 2016-06-01 ([SG 2016-079](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1665/pdf_file)) |

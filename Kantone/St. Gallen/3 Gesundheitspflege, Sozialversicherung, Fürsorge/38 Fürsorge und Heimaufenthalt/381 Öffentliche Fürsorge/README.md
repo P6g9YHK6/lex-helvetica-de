@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -21,11 +21,4 @@
 | [381.4](381.4%20Gesetz%20%C3%BCber%20die%20soziale%20Sicherung%20und%20Integration%20von%20Menschen%20mit%20Behinderung%20%28BehG%29.md) | Gesetz über die soziale Sicherung und Integration von Menschen mit Behinderung | BehG | 2013-01-01 | 2019-04-01 ([SG 2019-024](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1859/pdf_file)) |
 | [381.41](381.41%20Verordnung%20%C3%BCber%20die%20soziale%20Sicherung%20und%20Integration%20von%20Menschen%20mit%20Behinderung%20%28BehV%29.md) | Verordnung über die soziale Sicherung und Integration von Menschen mit Behinderung | BehV | 2013-01-01 | 2013-01-01 |
 | [381.42](381.42%20Regierungsbeschluss%20%C3%BCber%20die%20H%C3%B6chstans%C3%A4tze%20f%C3%BCr%20Leistungen%20in%20anerkannten%20Einrichtungen%E2%80%A6.md) | Regierungsbeschluss über die Höchstansätze für Leistungen in anerkannten Einrichtungen für erwachsene Menschen mit Behinderung |  | 2016-01-01 | 2017-01-01 ([SG 2016-093](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1679/pdf_file)) |
-| [381.917](381.917%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20das%20regionale%20Pflegeheim%20in%20Gossau.md) | Grossratsbeschluss über den Staatsbeitrag an das regionale Pflegeheim in Gossau |  | 1975-01-09 | 1975-01-09 |
-| [381.924](381.924%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20den%20Neubau%20des%20Betagtenheims%20Kirchberg.md) | Grossratsbeschluss über den Staatsbeitrag an den Neubau des Betagtenheims Kirchberg |  | 1988-04-07 | 1988-04-07 |
-| [381.925](381.925%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20Umbau%20und%20Erweiterung%20des%20Alters-%20und%20Pflegeheims%E2%80%A6.md) | Grossratsbeschluss über den Staatsbeitrag an Umbau und Erweiterung des Alters- und Pflegeheims Lindenhof in St.Gallen |  | 1990-11-08 | 1990-11-08 |
-| [381.926](381.926%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20Umbau%20und%20Erweiterung%20des%20Altersheims%20Feldhof%E2%80%A6.md) | Grossratsbeschluss über den Staatsbeitrag an Umbau und Erweiterung des Altersheims Feldhof in Oberriet |  | 1991-11-14 | 1991-11-14 |
-| [381.927](381.927%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20den%20Neubau%20des%20Betagtenheims%20in%20Eschenbach.md) | Grossratsbeschluss über den Staatsbeitrag an den Neubau des Betagtenheims in Eschenbach |  | 1994-01-13 | 1994-01-13 |
 | [381.928](381.928%20Grossratsbeschluss%20%C3%BCber%20Staatsbeitr%C3%A4ge%20an%20Umbau%20und%20Erneuerung%20des%20B%C3%BCrgerspitals%20St.Gallen.md) | Grossratsbeschluss über Staatsbeiträge an Umbau und Erneuerung des Bürgerspitals St.Gallen |  | 1996-01-11 | 1996-01-11 |
-| [381.929](381.929%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20den%20Neubau%20des%20Betagtenheims%20in%20Rorschacherberg.md) | Grossratsbeschluss über den Staatsbeitrag an den Neubau des Betagtenheims in Rorschacherberg |  | 1997-04-03 | 1997-04-03 |
-| [381.930](381.930%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20den%20Neubau%20des%20Betagtenheims%20in%20Sennwald.md) | Grossratsbeschluss über den Staatsbeitrag an den Neubau des Betagtenheims in Sennwald |  | 1998-04-02 | 1998-04-02 |
