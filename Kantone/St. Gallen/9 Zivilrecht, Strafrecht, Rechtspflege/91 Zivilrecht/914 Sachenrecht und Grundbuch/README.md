@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -21,4 +21,3 @@
 | [914.71](914.71%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20amtliche%20Vermessung.md) | Verordnung zum Gesetz über die amtliche Vermessung |  | 2005-07-01 | 2017-07-01 |
 | [914.711](914.711%20Geb%C3%BChrentarif%20f%C3%BCr%20die%20amtliche%20Vermessung.md) | Gebührentarif für die amtliche Vermessung |  | 2004-10-01 | 2004-10-01 |
 | [914.715](914.715%20Regierungsratsbeschluss%20%C3%BCber%20die%20Ermittlung%20der%20landwirtschaftlich%20genutzten%20Fl%C3%A4chen%E2%80%A6.md) | Regierungsratsbeschluss über die Ermittlung der landwirtschaftlich genutzten Flächen in den unvermessenen Gemeinden |  | 1977-12-01 | 2008-01-01 |
-| [914.75](914.75%20Verordnung%20%C3%BCber%20die%20Erhebung%20und%20Schreibweise%20der%20Lokalnamen.md) | Verordnung über die Erhebung und Schreibweise der Lokalnamen |  | 2000-05-01 | 2008-01-01 |

@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -12,15 +12,9 @@
 | [217.14](217.14%20Verordnung%20%C3%BCber%20Berichterstattung%2C%20Rechnung%20und%20Eigenkapital%20der%20Universit%C3%A4t%20St.Gallen.md) | Verordnung über Berichterstattung, Rechnung und Eigenkapital der Universität St.Gallen |  | 2016-01-01 | 2016-01-01 ([SG 2016-005](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1591/pdf_file)) |
 | [217.15](217.15%20Universit%C3%A4tsstatut%20%28US%29.md) | Universitätsstatut | US | 2003-10-01 | 2019-04-01 ([SG 2019-033](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1870/pdf_file)) |
 | [217.17](217.17%20Habilitationsordnung%20der%20Universit%C3%A4t%20St.Gallen%20%28HO%29.md) | Habilitationsordnung der Universität St.Gallen | HO | 1999-10-01 | 2019-04-01 ([SG 2019-034](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1871/pdf_file)) |
-| [217.27](217.27%20Kantonsratsbeschluss%20%C3%BCber%20Sanierung%20und%20Erweiterung%20der%20Universit%C3%A4t%20St.Gallen.md) | Kantonsratsbeschluss über Sanierung und Erweiterung der Universität St.Gallen |  | 2005-06-06 | 2005-06-06 |
-| [217.28](217.28%20Kantonsratsbeschluss%20%C3%BCber%20die%20Erweiterung%20des%20Weiterbildungszentrums%20Holzweid%20der%20Universit%C3%A4t%E2%80%A6.md) | Kantonsratsbeschluss über die Erweiterung des Weiterbildungszentrums Holzweid der Universität St.Gallen |  | 2004-06-29 | 2004-06-29 |
-| [217.29](217.29%20Grossratsbeschluss%20%C3%BCber%20den%20Erg%C3%A4nzungsbau%20der%20Hochschule%20St.Gallen%20f%C3%BCr%20Wirtschafts%E2%80%A6.md) | Grossratsbeschluss über den Ergänzungsbau der Hochschule St.Gallen für Wirtschafts- und Sozialwissenschaften |  | 1985-09-23 | 1985-09-23 |
 | [217.31](217.31%20Gehaltsordnung%20f%C3%BCr%20den%20Lehrk%C3%B6rper%20und%20das%20Verwaltungspersonal%20der%20Hochschule%20St.Gallen%E2%80%A6.md) | Gehaltsordnung für den Lehrkörper und das Verwaltungspersonal der Hochschule St.Gallen für Wirtschafts- und Sozialwissenschaften |  | 1998-01-01 | 2008-01-01 |
-| [217.311](217.311%20Regierungsratsbeschluss%20%C3%BCber%20die%20Erh%C3%B6hung%20der%20Geh%C3%A4lter%20des%20Lehrk%C3%B6rpers%20der%20Hochschule%20St.Gallen%E2%80%A6.md) | Regierungsratsbeschluss über die Erhöhung der Gehälter des Lehrkörpers der Hochschule St.Gallen für Wirtschafts- und Sozialwissenschaften |  | 1984-01-01 | 1984-01-01 |
-| [217.312](217.312%20Regierungsratsbeschluss%20%C3%BCber%20die%20Erh%C3%B6hung%20der%20Geh%C3%A4lter%20des%20Lehrk%C3%B6rpers%20der%20Hochschule%20St.Gallen.md) | Regierungsratsbeschluss über die Erhöhung der Gehälter des Lehrkörpers der Hochschule St.Gallen |  | 1989-01-01 | 1989-01-01 |
 | [217.32](217.32%20Personalreglement%20der%20Universit%C3%A4t%20St.Gallen%20%28HSG%29.md) | Personalreglement der Universität St.Gallen (HSG) |  | 2019-01-01 | 2019-01-01 |
 | [217.43](217.43%20Geb%C3%BChrenordnung%20der%20Universit%C3%A4t%20St.Gallen%20%28GebR%29.md) | Gebührenordnung der Universität St.Gallen | GebR | 2003-07-01 | 2017-08-01 ([SG 2017-047](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1734/pdf_file)) |
-| [217.638](217.638%20Satzung%20f%C3%BCr%20das%20Nachdiplomstudium%20im%20Europ%C3%A4ischen%20und%20Internationalen%20Wirtschaftsrecht.md) | Satzung für das Nachdiplomstudium im Europäischen und Internationalen Wirtschaftsrecht |  | 2001-01-01 | 2001-01-01 |
 | [217.8](217.8%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Universit%C3%A4tsvereinbarung.md) | Grossratsbeschluss über den Beitritt zur Interkantonalen Universitätsvereinbarung |  | 1998-11-30 | 1998-11-30 |
 | [217.81](217.81%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung |  | 1998-12-23 | 1998-12-23 |
 | [217.92](217.92%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Regierungsbeschlusses%E2%80%A6%20%28Hochschulkonkordat%29.md) | Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zur Interkantonalen Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat) |  | 2014-11-18 | 2014-11-18 ([SG 2015-007](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1500/pdf_file)) |
