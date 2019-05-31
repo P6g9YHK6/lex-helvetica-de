@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
+![Erlasse: 50](https://img.shields.io/badge/Erlasse-50-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [91](91%20Zivilrecht/) | Zivilrecht | <details><summary>26 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Zivilrecht/911%20Allgemein/">911</a> Allgemein (7)<br>📂 <a href="91%20Zivilrecht/912%20Personen-%20und%20Familienrecht/">912</a> Personen- und Familienrecht (6)<br>📂 <a href="91%20Zivilrecht/914%20Sachenrecht%20und%20Grundbuch/">914</a> Sachenrecht und Grundbuch (13)</details> |
+| [91](91%20Zivilrecht/) | Zivilrecht | <details><summary>22 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Zivilrecht/911%20Allgemein/">911</a> Allgemein (7)<br>📂 <a href="91%20Zivilrecht/912%20Personen-%20und%20Familienrecht/">912</a> Personen- und Familienrecht (6)<br>📂 <a href="91%20Zivilrecht/914%20Sachenrecht%20und%20Grundbuch/">914</a> Sachenrecht und Grundbuch (9)</details> |
 | [92](92%20Strafrecht/) | Strafrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="92%20Strafrecht/921%20Strafrecht/">921</a> Strafrecht (1)</details> |
 | [94](94%20Gerichtsorganisation%20und%20-verfahren/) | Gerichtsorganisation und -verfahren | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="94%20Gerichtsorganisation%20und%20-verfahren/941%20Gerichtsorganisation%20und%20-verfahren/">941</a> Gerichtsorganisation und -verfahren (11)</details> |
 | [95](95%20Verwaltungsrechtspflege/) | Verwaltungsrechtspflege | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="95%20Verwaltungsrechtspflege/951%20Verwaltungsrechtspflege/">951</a> Verwaltungsrechtspflege (2)</details> |
