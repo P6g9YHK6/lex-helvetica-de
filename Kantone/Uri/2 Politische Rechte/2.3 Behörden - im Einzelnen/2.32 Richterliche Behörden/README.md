@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [2.3221](2.3221%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20richterlichen%20Beh%C3%B6rden%20%28Gerichtsorganisationsgesetz%2C%20GOG%29.md) | Gesetz über die Organisation der richterlichen Behörden | Gerichtsorganisationsgesetz, GOG | 1993-09-15 | 2011-01-01 |
+| [2.3221](2.3221%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20richterlichen%20Beh%C3%B6rden%20%28Gerichtsorganisationsgesetz%3B%20GOG%29.md) | Gesetz über die Organisation der richterlichen Behörden | Gerichtsorganisationsgesetz; GOG | 1993-09-15 | 2019-06-01 |
 | [2.3231](2.3231%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20und%20Entsch%C3%A4digungen%20vor%20Gerichtsbeh%C3%B6rden%20%28Gerichtsgeb%C3%BChrenverordnung%29.md) | Verordnung über die Gebühren und Entschädigungen vor Gerichtsbehörden | Gerichtsgebührenverordnung | 1995-06-01 | 2011-01-01 |
 | [2.3232](2.3232%20Reglement%20%C3%BCber%20die%20Geb%C3%BChren%20und%20Entsch%C3%A4digungen%20vor%20Gerichtsbeh%C3%B6rden%20%28Gerichtsgeb%C3%BChrenreglement%29.md) | Reglement über die Gebühren und Entschädigungen vor Gerichtsbehörden | Gerichtsgebührenreglement | 2001-01-01 | 2011-01-01 |
