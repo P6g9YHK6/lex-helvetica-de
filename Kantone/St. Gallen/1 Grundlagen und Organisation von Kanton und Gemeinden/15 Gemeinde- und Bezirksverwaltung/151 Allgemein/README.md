@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -18,4 +18,3 @@
 | [151.308](151.308%20Kantonsratsbeschluss%20%C3%BCber%20die%20F%C3%B6rderbeitr%C3%A4ge%20an%20die%20Vereinigung%20der%20Gemeinden%20Nesslau-Krummenau%E2%80%A6.md) | Kantonsratsbeschluss über die Förderbeiträge an die Vereinigung der Gemeinden Nesslau-Krummenau und Stein |  | 2012-08-07 | 2012-08-07 |
 | [151.51](151.51%20Verordnung%20%C3%BCber%20die%20%C3%B6ffentliche%20Beurkundung%20und%20die%20Beglaubigung.md) | Verordnung über die öffentliche Beurkundung und die Beglaubigung |  | 2006-01-01 | 2006-01-01 |
 | [151.53](151.53%20Verordnung%20%C3%BCber%20den%20Finanzhaushalt%20der%20Gemeinden%20%28FHGV%29.md) | Verordnung über den Finanzhaushalt der Gemeinden | FHGV | 2004-01-01 | 2019-01-01 ([SG 2018-061](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1817/pdf_file)) |
-| [151.57](151.57%20Verordnung%20%C3%BCber%20die%20Gemeindearchive.md) | Verordnung über die Gemeindearchive |  | 1985-01-01 | 1985-01-01 |
