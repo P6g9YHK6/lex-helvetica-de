@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -17,7 +17,3 @@
 | [914.41](914.41%20Verordnung%20%C3%BCber%20das%20Alpbuch%20%28VSAA%29.md) | Verordnung über das Alpbuch | VSAA | 1994-01-01 | 2014-03-01 ([SG 2014-041](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1460/pdf_file)) |
 | [914.45](914.45%20Verordnung%20%C3%BCber%20die%20Pr%C3%BCfung%20und%20den%20F%C3%A4higkeitsausweis%20der%20Grundbuchverwalter.md) | Verordnung über die Prüfung und den Fähigkeitsausweis der Grundbuchverwalter |  | 1976-05-01 | 2017-01-01 ([SG 2017-012](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1698/pdf_file)) |
 | [914.5](914.5%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20Amtshandlungen%20der%20Grundbuch%C3%A4mter%20und%20f%C3%BCr%20die%20Durchf%C3%BChrung%E2%80%A6%20%28GB-GebV%29.md) | Verordnung über die Gebühren für Amtshandlungen der Grundbuchämter und für die Durchführung von Grundstückschätzungen (GB-GebV) | GB-GebV | 2004-10-01 | 2016-04-01 ([SG 2016-035](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1621/pdf_file)) |
-| [914.7](914.7%20Gesetz%20%C3%BCber%20die%20amtliche%20Vermessung%20%28VermG%29.md) | Gesetz über die amtliche Vermessung | VermG | 1996-03-01 | 2008-01-01 |
-| [914.71](914.71%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20amtliche%20Vermessung.md) | Verordnung zum Gesetz über die amtliche Vermessung |  | 2005-07-01 | 2017-07-01 |
-| [914.711](914.711%20Geb%C3%BChrentarif%20f%C3%BCr%20die%20amtliche%20Vermessung.md) | Gebührentarif für die amtliche Vermessung |  | 2004-10-01 | 2004-10-01 |
-| [914.715](914.715%20Regierungsratsbeschluss%20%C3%BCber%20die%20Ermittlung%20der%20landwirtschaftlich%20genutzten%20Fl%C3%A4chen%E2%80%A6.md) | Regierungsratsbeschluss über die Ermittlung der landwirtschaftlich genutzten Flächen in den unvermessenen Gemeinden |  | 1977-12-01 | 2008-01-01 |
