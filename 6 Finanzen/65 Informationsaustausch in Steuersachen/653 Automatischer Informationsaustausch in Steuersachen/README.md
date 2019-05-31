@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [653.1](653.1%20Bundesgesetz%20%C3%BCber%20den%20internationalen%20automatischen%20Informationsaustausch%20in%20Steuersachen%20%28AIAG%29.md) | Bundesgesetz vom 18. Dezember 2015 über den internationalen automatischen Informationsaustausch in Steuersachen (AIAG) | AIAG | 2016-05-27 | 2017-01-01 ([AS 2016 1297](https://fedlex.data.admin.ch/eli/oc/2016/259)) |
 | [653.11](653.11%20Verordnung%20%C3%BCber%20den%20internationalen%20automatischen%20Informationsaustausch%20in%20Steuersachen%20%28AIAV%29.md) | Verordnung vom 23. November 2016 über den internationalen automatischen Informationsaustausch in Steuersachen (AIAV) | AIAV | 2017-01-01 | 2019-01-01 ([AS 2018 4333](https://fedlex.data.admin.ch/eli/oc/2018/700)) |
+| [653.241.6](653.241.6%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Abkommens%20mit%20Hongkong%20%C3%BCber%20den%20automatischen%E2%80%A6.md) | Bundesbeschluss	vom 14. Dezember 2018 über die Genehmigung des Abkommens mit Hongkong über den automatischen Informationsaustausch über Finanzkonten |  | 2019-06-01 | 2019-06-01 ([AS 2019 1625](https://fedlex.data.admin.ch/eli/oc/2019/314)) |
