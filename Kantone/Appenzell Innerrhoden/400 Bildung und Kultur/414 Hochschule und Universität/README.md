@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [414.931](414.931%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Universit%C3%A4tsvereinbarung.md) | Grossratsbeschluss über den Beitritt zur Interkantonalen Universitätsvereinbarung |  | 1997-06-16 | 2006-10-23 |
 | [414.940](414.940%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20schweizerischen%20Hochschulbereich%20%28Hochschulkonkordat%29.md) | Interkantonale Vereinbarung über den schweizerischen Hochschulbereich | Hochschulkonkordat | 2015-01-01 | 2015-01-01 |
 | [414.941](414.941%20Grossratsbeschluss%20f%C3%BCr%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20den%20schweizerischen%E2%80%A6.md) | Grossratsbeschluss für den Beitritt zur Interkantonalen Vereinbarung über den schweizerischen Hochschulbereich |  | 2015-06-22 | 2015-06-22 |
+| [414.960](414.960%20Vereinbarung%20%C3%BCber%20die%20Ost%20-%20Ostschweizer%20Fachhochschule.md) | Vereinbarung über die Ost - Ostschweizer Fachhochschule |  | 2019-06-24 | 2019-06-24 |
