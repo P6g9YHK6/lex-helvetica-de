@@ -17,4 +17,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [0.230](0.230%20%C3%9Cbereinkommen%20zur%20Errichtung%20der%20Weltorganisation%20f%C3%BCr%20geistiges%20Eigentum%20%281967%29.md) | Übereinkommen vom 14. Juli 1967 zur Errichtung der Weltorganisation für geistiges Eigentum |  | 1970-04-26 | 2016-02-24 ([AS 2016 769](https://fedlex.data.admin.ch/eli/oc/2016/147)) |
+| [0.230](0.230%20%C3%9Cbereinkommen%20zur%20Errichtung%20der%20Weltorganisation%20f%C3%BCr%20geistiges%20Eigentum%20%281967%29.md) | Übereinkommen vom 14. Juli 1967 zur Errichtung der Weltorganisation für geistiges Eigentum |  | 1970-04-26 | 2019-06-26 ([AS 1970 600](https://fedlex.data.admin.ch/eli/oc/1970/600_601_601)) |
