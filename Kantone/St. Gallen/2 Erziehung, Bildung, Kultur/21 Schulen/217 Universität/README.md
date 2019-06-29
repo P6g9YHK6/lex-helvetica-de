@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [217.14](217.14%20Verordnung%20%C3%BCber%20Berichterstattung%2C%20Rechnung%20und%20Eigenkapital%20der%20Universit%C3%A4t%20St.Gallen.md) | Verordnung über Berichterstattung, Rechnung und Eigenkapital der Universität St.Gallen |  | 2016-01-01 | 2016-01-01 ([SG 2016-005](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1591/pdf_file)) |
 | [217.15](217.15%20Universit%C3%A4tsstatut%20%28US%29.md) | Universitätsstatut | US | 2003-10-01 | 2019-04-01 ([SG 2019-033](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1870/pdf_file)) |
 | [217.17](217.17%20Habilitationsordnung%20der%20Universit%C3%A4t%20St.Gallen%20%28HO%29.md) | Habilitationsordnung der Universität St.Gallen | HO | 1999-10-01 | 2019-04-01 ([SG 2019-034](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1871/pdf_file)) |
+| [217.26](217.26%20Kantonsratsbeschluss%20%C3%BCber%20die%20Erstellung%20des%20Campus%20Platztor%20der%20Universit%C3%A4t%20St.Gallen.md) | Kantonsratsbeschluss über die Erstellung des Campus Platztor der Universität St.Gallen |  | 2019-06-30 | 2019-06-30 ([SG 2019-055](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1892/pdf_file)) |
 | [217.31](217.31%20Gehaltsordnung%20f%C3%BCr%20den%20Lehrk%C3%B6rper%20und%20das%20Verwaltungspersonal%20der%20Hochschule%20St.Gallen%E2%80%A6.md) | Gehaltsordnung für den Lehrkörper und das Verwaltungspersonal der Hochschule St.Gallen für Wirtschafts- und Sozialwissenschaften |  | 1998-01-01 | 2008-01-01 |
 | [217.32](217.32%20Personalreglement%20der%20Universit%C3%A4t%20St.Gallen%20%28HSG%29.md) | Personalreglement der Universität St.Gallen (HSG) |  | 2019-01-01 | 2019-01-01 |
 | [217.43](217.43%20Geb%C3%BChrenordnung%20der%20Universit%C3%A4t%20St.Gallen%20%28GebR%29.md) | Gebührenordnung der Universität St.Gallen | GebR | 2003-07-01 | 2017-08-01 ([SG 2017-047](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1734/pdf_file)) |
