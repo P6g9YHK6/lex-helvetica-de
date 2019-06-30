@@ -4,7 +4,7 @@ nr: "IX B/21/1"
 title: "Gesetz über die öffentlichen Ruhetage"
 short: "Ruhetagsgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-B.21.1"
-version_date: "2014-09-01"
+version_date: "2019-07-01"
 type: "Gesetz"
 adopted: "2012-05-06"
 in_force_since: "2000-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Ruhetagsgesetz)
 
-Vom 06.05.2012 (Stand 01.09.2014)
+Vom 06.05.2012 (Stand 01.07.2019)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2012)
 
@@ -59,16 +59,17 @@ Vom 06.05.2012 (Stand 01.09.2014)
 
 #### Art. 4 Hohe Feiertage <a id="art-4"></a>
 
-<sup>1</sup> An hohen Feiertagen sind neben den in Artikel 3 Absatz 1 aufgeführten Tätigkeiten folgende weitere Tätigkeiten und Veranstaltungen untersagt:
+<sup>1</sup> An hohen Feiertagen sind überdies untersagt:
 
-- a. öffentliche Versammlungen, Veranstaltungen und Umzüge nicht religiöser Art;
-- b. Veranstaltungen des Unterhaltungsgewerbes, wie insbesondere Schaustellungen, Zirkusaufführungen, Tanz- und Musikveranstaltungen sowie Kino- und Theatervorstellungen im Freien;
-- c. Sportveranstaltungen sowie zugehörige Festlichkeiten;
+- a. öffentliche Versammlungen und Umzüge nicht religiöser Art;
+- b. Konzert-, Tanz-, Theater-, Film- und Messeveranstaltungen, die nicht in geschlossenen Räumen stattfinden;
+- c. Sportveranstaltungen sowie zugehörige Festlichkeiten, die nicht in geschlossenen Räumen stattfinden;
 - d. Schiessübungen;
-- e. das Offenhalten von Ausstellungen mit kommerziellem Charakter;
-- f. der Betrieb von Autowaschanlagen.
+- e. das Offenhalten von Ausstellungen mit kommerziellem Charakter, die nicht in geschlossenen Räumen stattfinden;
+- f. der Betrieb von Autowaschanlagen und Spielsalons;
+- g. Märkte, Schaustellungen und Zirkusveranstaltungen, die nicht in geschlossenen Räumen stattfinden.
 
-<sup>2</sup> Verkaufgeschäfte und Dienstleistungsbetriebe sind geschlossen zu halten. Ausgenommen sind die in Artikel 5 erwähnten Betriebe.
+<sup>2</sup> Verkaufsgeschäfte und Dienstleistungsbetriebe sind geschlossen zu halten. Ausgenommen sind die in Artikel 5 erwähnten Betriebe.
 
 ### 2.2. Gestattete Tätigkeiten und Veranstaltungen
 
