@@ -10,6 +10,6 @@
 |---|---|---|---|---|
 | [500.100](500.100%20Bev%C3%B6lkerungsschutzgesetz%20%28BevSG%29.md) | Bevölkerungsschutzgesetz | BevSG | 2005-01-01 | 2017-01-01 |
 | [500.101](500.101%20Bev%C3%B6lkerungsschutzverordnung%20%28BevSV%29.md) | Bevölkerungsschutzverordnung | BevSV | 2005-01-01 | 2019-07-01 |
-| [500.102](500.102%20Kantonale%20Alarmierungsverordnung%20%28KAV%29.md) | Kantonale Alarmierungsverordnung | KAV | 2017-04-01 | 2017-04-01 |
+| [500.102](500.102%20Kantonale%20Alarmierungsverordnung%20%28KAV%29.md) | Kantonale Alarmierungsverordnung | KAV | 2017-04-01 | 2019-07-01 |
 | [500.510](500.510%20Dekret%20%C3%BCber%20den%20kantonalen%20Winkelriedfonds.md) | Dekret über den kantonalen Winkelriedfonds |  | 1987-01-01 | 2018-04-01 |
 | [500.6 SR 0.131.313.6](500.6%20SR%200.131.313.6%20Abkommen%20mit%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20die%20gegenseitige%20Hilfeleistung%20bei%20Katastrophen%E2%80%A6.md) | Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die gegenseitige Hilfeleistung bei Katastrophen oder schweren Unglücksfällen |  | 1988-12-01 | 1988-12-01 |
