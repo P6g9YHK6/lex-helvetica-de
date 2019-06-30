@@ -4,7 +4,7 @@ nr: "VIII A/1/1"
 title: "Gesetz über das Gesundheitswesen"
 short: "Gesundheitsgesetz, GesG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-A.1.1"
-version_date: "2018-01-01"
+version_date: "2019-07-01"
 type: "Gesetz"
 adopted: "2007-05-06"
 in_force_since: "1997-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gesundheitsgesetz, GesG)
 
-Vom 06.05.2007 (Stand 01.01.2018)
+Vom 06.05.2007 (Stand 01.07.2019)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -61,11 +61,13 @@ Vom 06.05.2007 (Stand 01.01.2018)
 
 #### Art. 5 Aufgaben Gemeinden <a id="art-5"></a>
 
-<sup>1</sup> Die Gemeinden sind zuständig für
+<sup>1</sup> Die Gemeinden sind zuständig für:
 
 - a. das Bestattungswesen,
 - b. die Sicherstellung der stationären Langzeitpflege,
 - c. die Sicherstellung der ambulanten Langzeitpflege.
+
+<sup>2</sup> Sie können in Absprache mit dem Kanton einzelne Grundversorgungsangebote von kommunalem Interesse fördern.
 
 #### Art. 6 … <a id="art-6"></a>
 
@@ -110,6 +112,8 @@ Vom 06.05.2007 (Stand 01.01.2018)
 #### Art. 9 Weitere kantonale Verwaltungsbehörden <a id="art-9"></a>
 
 <sup>1</sup> Dem Departement nachgeordnete Verwaltungsbehörden erfüllen Aufgaben im Gesundheitswesen nach Massgabe dieses Gesetzes und seiner Ausführungsvorschriften.
+
+<sup>2</sup> Der Regierungsrat kann Entscheide, die nach Massgabe dieses Gesetzes dem Departement obliegen, durch Verordnung nachgeordneten Verwaltungseinheiten übertragen.
 
 #### Art. 10 Gemeindebehörden <a id="art-10"></a>
 
@@ -217,13 +221,69 @@ Vom 06.05.2007 (Stand 01.01.2018)
 
 <sup>1</sup> Der Kanton kann nach Massgabe der verfügbaren Mittel Beiträge an weitere Einrichtungen der Gesundheitsversorgung leisten, die im öffentlichen Interesse liegen.
 
-#### Art. 22 … <a id="art-22"></a>
+#### Art. 22–22a … <a id="art-22"></a>
 
-#### Art. 22a Wohnortnahe oder innovative Angebote und Versorgungsmodelle <a id="art-22a"></a>
+### 4.1a Förderung der medizinischen Grundversorgung
 
-<sup>1</sup> Um den Zugang der Bevölkerung zu versorgungspolitisch sinnvollen medizinischen Leistungen sicherzustellen, kann der Regierungsrat für innovative oder wohnortnahe ambulante Angebote beziehungsweise Versorgungsmodelle mit anderen Kantonen oder Dritten Vereinbarungen abschliessen.
+#### Art. 22b Ziele und Grundsätze <a id="art-22b"></a>
 
-<sup>2</sup> Der Regierungsrat kann Beiträge an die ungedeckten Kosten für Leistungen gemäss Absatz 1 gewähren, sofern die Tarife die Kosten einer wirtschaftlichen Leistungserbringung nicht decken und die ungedeckten Kosten nicht durch Gewinne aus Zusatzleistungen gedeckt werden.
+<sup>1</sup> Der Kanton setzt sich für eine flächendeckende, bedarfsgerechte und wohnortnahe medizinische Grundversorgung ein.
+
+<sup>2</sup> Er ergreift Massnahmen, um die medizinische Grundversorgung zu stärken, um strukturellen Versorgungsproblemen zu begegnen und um attraktive Rahmenbedingungen für Anbieterinnen und Anbieter der medizinischen Grundversorgung zu schaffen.
+
+<sup>3</sup> Er fördert medizinische Grundversorgungsangebote, die ohne Unterstützung nicht oder nicht ausreichend bereitgestellt werden können.
+
+<sup>4</sup> Im Rahmen der Förderung der medizinischen Grundversorgung sind die Angebote der ambulanten Leistungserbringer und das Angebot gemäss Leistungsauftrag des Kantonsspitals Glarus aufeinander abzustimmen.
+
+<sup>5</sup> Ein Rechtsanspruch auf Förderungsmassnahmen besteht nicht.
+
+#### Art. 22c Förderung der Aus-, Weiter- und Fortbildung <a id="art-22c"></a>
+
+<sup>1</sup> Der Kanton fördert die Aus-, Weiter- und Fortbildung von Berufen der medizinischen Grundversorgung. Er kann hierfür Beiträge gewähren.
+
+#### Art. 22d Förderung innovativer Vorhaben <a id="art-22d"></a>
+
+<sup>1</sup> Der Kanton fördert die Entwicklung und Verbreitung von neuen und innovativen Versorgungs-, Organisations-, Arbeits- und Betriebsmodellen, die zur Verbesserung der medizinischen Grundversorgung beitragen. Er kann hierfür Beiträge gewähren.
+
+<sup>2</sup> Gefördert werden insbesondere:
+
+- a. überbetriebliche und interdisziplinäre Kooperations- und Gemeinschaftsvorhaben;
+- b. Vorhaben mit Wirkung für medizinische Grundversorgungsleistungen, die im Kantonsgebiet nicht ausreichend angeboten werden;
+- c. Vorhaben der integrierten Versorgung sowie Netzwerke.
+
+#### Art. 22e Förderung einzelner Grundversorgungsangebote <a id="art-22e"></a>
+
+<sup>1</sup> Der Kanton fördert Anbieterinnen und Anbieter der medizinischen Grundversorgung.
+
+<sup>2</sup> Die Gemeinden können in Absprache mit dem Kanton Anbieterinnen und Anbieter der medizinischen Grundversorgung von kommunalem Interesse fördern.
+
+<sup>3</sup> Kanton und Gemeinden können Anbieterinnen und Anbietern der medizinischen Grundversorgung Beiträge gewähren, wenn:
+
+- a. sie für den gesamten Kanton beziehungsweise die Gemeinde von gesundheitspolitischer und versorgungstechnischer Bedeutung sind;
+- b. dadurch bestehende medizinische Grundversorgungsangebote erhalten und optimiert werden können;
+- c. dem medizinischen Grundversorgungsangebot eine klare Nachfrage gegenübersteht;
+- d. das medizinische Grundversorgungsangebot auf dem überregionalen Markt unterversorgt ist; und
+- e. die gesundheitspolizeilichen Bestimmungen eingehalten werden.
+
+#### Art. 22f Kollektive Anreizsysteme <a id="art-22f"></a>
+
+<sup>1</sup> Der Landrat kann kollektive Anreizsysteme für medizinische Grundversorgerinnen und Grundversorger schaffen, um den Zugang der Bevölkerung zu gesundheitspolitisch und versorgungstechnisch sinnvollen medizinischen Leistungen sicherzustellen.
+
+#### Art. 22g Beitragsart und Beitragshöhe <a id="art-22g"></a>
+
+<sup>1</sup> Beiträge können als Anschub- und Teilfinanzierung, Darlehen, Zinsvergünstigungen, Bürgschaften, Vermittlung oder Überlassung von Betriebsstätten zu Vorzugsbedingungen oder andere geldwerte Leistungen ausgerichtet werden.
+
+<sup>2</sup> Beiträge zur Förderung einzelner Grundversorgungsangebote können nur dann als Anschub- und Teilfinanzierung ausgerichtet werden, wenn mit den übrigen Beitragsarten gemäss Absatz 1 die Förderziele nicht erreicht werden können.
+
+<sup>3</sup> Die Höhe der Beiträge und deren Art richten sich nach der Bedeutung des Vorhabens für die Versorgung.
+
+<sup>4</sup> Über die Gewährung von Beiträgen entscheidet beim Kanton der Regierungsrat und bei den Gemeinden der Gemeinderat.
+
+#### Art. 22h Bedingungen, Auflagen und Kriterien <a id="art-22h"></a>
+
+<sup>1</sup> Unterstützt werden nur Vorhaben, die den Zielen dieses Kapitels förderlich sind.
+
+<sup>2</sup> Beiträge müssen mit Bedingungen und Auflagen verbunden oder mit einer Vereinbarung gekoppelt werden. Namentlich können sie von Eigenleistungen oder von Beiträgen Dritter abhängig gemacht und befristet werden.
 
 ### 4.2. Gesundheitspolizeiliche Aufsicht
 
@@ -390,9 +450,11 @@ Vom 06.05.2007 (Stand 01.01.2018)
 - a. die Zusammenarbeit mit dem Kantonsspital und
 - b. die Rechte und Pflichten der Notfalldienstpflichtigen in Übereinstimmung mit diesem Gesetz und den übrigen anwendbaren Normen.
 
-<sup>2</sup> Sie entscheidet über die Befreiung der Notfalldienstpflicht sowie die Höhe und Verwendung der Ersatzabgabe. Sie regelt die Einzelheiten.
+<sup>2</sup> Sie entscheidet über die Befreiung von der Notfalldienstpflicht. Sie regelt die Einzelheiten.
 
 <sup>3</sup> Ärztinnen und Ärzte, die nicht Mitglied der Standesorganisation sind, steht in Fragen des Notfalldienstes ein gleiches Stimmrecht wie den Mitgliedern zu.
+
+<sup>4</sup> Der Kanton kann einen Beitrag an die mit der Organisation des Notfalldienstes verbundenen Kosten leisten.
 
 #### Art. 35 Anzeigepflicht und Anzeigerecht <a id="art-35"></a>
 
@@ -595,7 +657,7 @@ Vom 06.05.2007 (Stand 01.01.2018)
 
 ### Art. 59–60 … <a id="art-59"></a> <a id="art-60"></a>
 
-## 9. Straf-, Rechtsschutz- und Schlussbestimmungen
+## 9. Schlussbestimmungen
 
 ### Art. 61 Busse <a id="art-61"></a>
 
@@ -621,7 +683,7 @@ Vom 06.05.2007 (Stand 01.01.2018)
 
 <sup>4</sup> Gegen die Anordnung von Zwangsmassnahmen gemäss Artikel 49 kann unmittelbar Beschwerde beim Verwaltungsgericht erhoben werden. Bei notfallmässig durchgeführten Zwangsmassnahmen kann mittels Beschwerde die nachträgliche Überprüfung durch das Verwaltungsgericht verlangt werden; die Beschwerdefrist beginnt nach Wegfall der Zwangsmassnahme zu laufen.
 
-<sup>5</sup> Gegen Entscheide betreffend Kantonsbeiträge, auf welche das Gesetz oder das Ausführungsrecht keinen Anspruch verankert, ist die Beschwerde an das Verwaltungsgericht ausgeschlossen.
+<sup>5</sup> Gegen Entscheide betreffend Beiträge, auf welche das Gesetz oder das Ausführungsrecht keinen Anspruch verankert, ist die Beschwerde an das Verwaltungsgericht ausgeschlossen.
 
 [^art_63-1]: GS [III G/1](https://gesetze.gl.ch/data/III-G.1/de)
 
@@ -759,3 +821,19 @@ SBE X/4 212
 | 04.05.2014 | 01.01.2018 | Art. 30 | aufgehoben | SBE 2017 33 |
 | 01.05.2016 | 01.01.2017 | Erlasstitel | geändert | SBE 2016 14 |
 | 01.05.2016 | 01.01.2017 | Art. 35 Abs. 3 | geändert | SBE 2016 14 |
+| 05.05.2019 | 01.07.2019 | Art. 5 Abs. 1 | geändert | SBE 2019 17 |
+| 05.05.2019 | 01.07.2019 | Art. 5 Abs. 2 | eingefügt | SBE 2019 17 |
+| 05.05.2019 | 01.07.2019 | Art. 9 Abs. 2 | eingefügt | SBE 2019 17 |
+| 05.05.2019 | 01.07.2019 | Art. 22a | aufgehoben | SBE 2019 17 |
+| 05.05.2019 | 01.07.2019 | Titel 4.1a | eingefügt | SBE 2019 17 |
+| 05.05.2019 | 01.07.2019 | Art. 22b | eingefügt | SBE 2019 17 |
+| 05.05.2019 | 01.07.2019 | Art. 22c | eingefügt | SBE 2019 17 |
+| 05.05.2019 | 01.07.2019 | Art. 22d | eingefügt | SBE 2019 17 |
+| 05.05.2019 | 01.07.2019 | Art. 22e | eingefügt | SBE 2019 17 |
+| 05.05.2019 | 01.07.2019 | Art. 22f | eingefügt | SBE 2019 17 |
+| 05.05.2019 | 01.07.2019 | Art. 22g | eingefügt | SBE 2019 17 |
+| 05.05.2019 | 01.07.2019 | Art. 22h | eingefügt | SBE 2019 17 |
+| 05.05.2019 | 01.07.2019 | Art. 34b Abs. 2 | geändert | SBE 2019 17 |
+| 05.05.2019 | 01.07.2019 | Art. 34b Abs. 4 | eingefügt | SBE 2019 17 |
+| 05.05.2019 | 01.07.2019 | Titel 9. | geändert | SBE 2019 17 |
+| 05.05.2019 | 01.07.2019 | Art. 63 Abs. 5 | geändert | SBE 2019 17 |
