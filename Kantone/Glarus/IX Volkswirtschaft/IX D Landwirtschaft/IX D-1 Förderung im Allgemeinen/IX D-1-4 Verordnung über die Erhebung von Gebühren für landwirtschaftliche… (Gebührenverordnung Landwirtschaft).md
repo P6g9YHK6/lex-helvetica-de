@@ -4,7 +4,7 @@ nr: "IX D/1/4"
 title: "Verordnung über die Erhebung von Gebühren für landwirtschaftliche Beratungen des Kantons Glarus"
 short: "Gebührenverordnung Landwirtschaft"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-D.1.4"
-version_date: "2015-06-01"
+version_date: "2019-07-01"
 type: "Verordnung"
 adopted: "2015-03-10"
 in_force_since: "2015-06-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gebührenverordnung Landwirtschaft)
 
-Vom 10.03.2015 (Stand 01.06.2015)
+Vom 10.03.2015 (Stand 01.07.2019)
 
 Der Regierungsrat,
 
@@ -42,25 +42,25 @@ verordnet:
 
 <sup>1</sup> Die Gebühren bemessen sich nach Zeitaufwand und danach inwieweit die Beratungen im öffentlichen oder privaten Interesse liegen.
 
-<sup>2</sup> Für die Berechnung des Zeitaufwands sind die Beratungszeit sowie die Vor- und die Nachbereitungszeit massgebend.
+<sup>2</sup> Berechnet wird der Zeitaufwand für die Beratung, die Vor- und Nachbereitung sowie für die Fahrten.
 
-<sup>3</sup> Beratungen, die telefonisch erfolgen und weniger als 30 Minuten dauern, werden nicht verrechnet.
+<sup>2a</sup> Spesen werden zusätzlich in Rechnung gestellt. Bei Beratungen im überwiegend öffentlichen Interesse nach Artikel 3 werden keine Spesen berechnet.
 
-## Art. 3 Beratungen in überwiegend öffentlichem Interesse (Kategorie 1) <a id="art-3"></a>
+<sup>3</sup> Einmalige telefonische Auskünfte unter 30 Minuten werden nicht in Rechnung gestellt.
 
-<sup>1</sup> Beratungen in überwiegend öffentlichem Interesse sind unentgeltlich. In diese Kategorie fallen insbesondere Beratungen in folgenden Bereichen:
+## Art. 3 Beratungen im überwiegend öffentlichen Interesse (Kategorie 1) <a id="art-3"></a>
+
+<sup>1</sup> Beratungen im überwiegend öffentlichen Interesse sind unentgeltlich, sofern ein Projektauftrag der Abteilung Landwirtschaft vorliegt. In diese Kategorie fallen insbesondere Beratungen in folgenden Bereichen:
 
 - a. Vollzugsberatung in den Bereichen Gewässerschutz-, Tierschutz- und Umweltschutzrecht sowie des Herdenschutzes;
 - b. Beratungen in enger Zusammenarbeit mit kantonalen Stellen, Gemeinden und landwirtschaftlichen Organisationen;
 - c. Gruppenberatungen und Flurbegehungen.
 
-## Art. 4 Beratungen mit hohem Anteil öffentlichem Interesse (Kategorie 2) <a id="art-4"></a>
+## Art. 4 … <a id="art-4"></a>
 
-<sup>1</sup> Spezialberatungen mit einem hohen, aber nicht überwiegenden Anteil an öffentlichem Interesse sind der Trägerschaft mit 30 Franken pro Stunde inklusive Mehrwertsteuer in Rechnung zu stellen. In diese Kategorie fallen insbesondere Beratungen für gemeinsame Projektinitiativen wie beispielsweise Vermarktungsaktivitäten oder überbetriebliche Kostensenkungsmassnahmen.
+## Art. 5 Beratungen im teilweise öffentlichen Interesse (Kategorie 2) <a id="art-5"></a>
 
-## Art. 5 Beratungen mit teilweise öffentlichem Interesse (Kategorie 3) <a id="art-5"></a>
-
-<sup>1</sup> Die Gebühr für Beratungen in teilweise öffentlichem Interesse beträgt 54 Franken pro Stunde inklusive Mehrwertsteuer. In diese Kategorie fallen namentlich Beratungen in folgenden Bereichen:
+<sup>1</sup> Beratungen im teilweise öffentlichen Interesse werden der Trägerschaft mit 54 Franken pro Stunde inklusive Mehrwertsteuer in Rechnung gestellt. Darunter fallen namentlich Beratungen in folgenden Bereichen:
 
 - a. Betriebs- und Haushaltsführung;
 - b. Landwirtschaftliches Boden- und Pachtrecht;
@@ -68,15 +68,18 @@ verordnet:
 - d. überbetriebliche Zusammenarbeit;
 - e. Bio-, RAUS-, BTS- und Label-Produktionen;
 - f. Betriebsumstellungen im Rahmen neuer agrarpolitischer Massnahmen;
-- g. Betriebsübergaben;
-- h. milchwirtschaftliche Produktionsberatung auf Alpen.
+- g. …
+- h. milchwirtschaftliche Produktionsberatung auf Alpen;
+- i. Berichtsverfahren zu Händen von privaten Hilfsorganisationen;
+- k. gemeinsame Projektinitiativen wie beispielsweise Vermarktungsaktivitäten oder überbetriebliche Kostensenkungsmassnahmen.
 
-## Art. 6 Beratungen in überwiegend privatem Interesse (Kategorie 4) <a id="art-6"></a>
+## Art. 6 Beratungen im privaten Interesse (Kategorie 3) <a id="art-6"></a>
 
-<sup>1</sup> Die Gebühr für Beratungen in überwiegend privatem Interesse des Auftraggebers beträgt 97 Franken pro Stunde inklusive Mehrwertsteuer. In diese Kategorie fallen insbesondere Beratungen in folgenden Bereichen:
+<sup>1</sup> Die Gebühr für Beratungen im privaten Interesse des Auftraggebers beträgt 97 Franken pro Stunde inklusive Mehrwertsteuer. Darunter fallen insbesondere Gutachten für Private.
 
-- a. Gutachten für Private, Behörden und Gerichte;
-- b. Projektarbeit ausserhalb des vorgegebenen Budgetrahmens.
+<sup>2</sup> Für Beratungen im Zusammenhang mit Betriebsübergaben gilt der agrotreuhänderische Ansatz von 105 Franken pro Stunde inklusive Mehrwertsteuer.
+
+<sup>3</sup> Für Beratungen im Zusammenhang mit Gutachten für Behörden und Gerichte gilt der Ansatz der Koordinationskonferenz der Bau- und Liegenschaftsorgane der öffentlichen Bauten (KBOB) von 140 Franken pro Stunde inklusive Mehrwertsteuer.
 
 ## Art. 7 Auslagen <a id="art-7"></a>
 
@@ -84,7 +87,9 @@ verordnet:
 
 ## Art. 8 Spesen <a id="art-8"></a>
 
-<sup>1</sup> Für Fahrzeit und Reisespesen wird pro Betriebsbesuch eine Pauschale von 30 Franken in Rechnung gestellt.
+<sup>1</sup> Bei Beratungsbesuchen nach Artikel 5 und Artikel 6 Absatz 1 wird für Reisespesen eine Pauschale von 30 Franken in Rechnung gestellt.
+
+<sup>2</sup> Bei Beratungsbesuchen nach Artikel 6 Absatz 2 und 3 werden zum übrigen Aufwand Reisespesen von 70 Rappen pro Kilometer in Rechnung gestellt.
 
 ## Art. 9 Härtefälle <a id="art-9"></a>
 
@@ -98,6 +103,10 @@ verordnet:
 
 [^art_10-1]: GS [III G/1](https://gesetze.gl.ch/data/III-G.1/de)
 
+## Art. 11 Übergangsrecht <a id="art-11"></a>
+
+<sup>1</sup> Die am 1. Juli 2019 hängigen Verfahren werden nach bisherigem Recht behandelt.
+
 SBE 2015 04
 
 ## Änderungstabelle - Nach Beschluss
@@ -105,3 +114,24 @@ SBE 2015 04
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 10.03.2015 | 01.06.2015 | Erlass | Erstfassung | SBE 2015 04 |
+| 18.06.2019 | 01.07.2019 | Art. 2 Abs. 2 | geändert | SBE 2019 12 |
+| 18.06.2019 | 01.07.2019 | Art. 2 Abs. 2a | eingefügt | SBE 2019 12 |
+| 18.06.2019 | 01.07.2019 | Art. 2 Abs. 3 | geändert | SBE 2019 12 |
+| 18.06.2019 | 01.07.2019 | Art. 3 | Sachüberschrift geänd. | SBE 2019 12 |
+| 18.06.2019 | 01.07.2019 | Art. 3 Abs. 1 | geändert | SBE 2019 12 |
+| 18.06.2019 | 01.07.2019 | Art. 4 | aufgehoben | SBE 2019 12 |
+| 18.06.2019 | 01.07.2019 | Art. 5 | Sachüberschrift geänd. | SBE 2019 12 |
+| 18.06.2019 | 01.07.2019 | Art. 5 Abs. 1 | geändert | SBE 2019 12 |
+| 18.06.2019 | 01.07.2019 | Art. 5 Abs. 1, g. | aufgehoben | SBE 2019 12 |
+| 18.06.2019 | 01.07.2019 | Art. 5 Abs. 1, h. | geändert | SBE 2019 12 |
+| 18.06.2019 | 01.07.2019 | Art. 5 Abs. 1, i. | eingefügt | SBE 2019 12 |
+| 18.06.2019 | 01.07.2019 | Art. 5 Abs. 1, k. | eingefügt | SBE 2019 12 |
+| 18.06.2019 | 01.07.2019 | Art. 6 | Sachüberschrift geänd. | SBE 2019 12 |
+| 18.06.2019 | 01.07.2019 | Art. 6 Abs. 1 | geändert | SBE 2019 12 |
+| 18.06.2019 | 01.07.2019 | Art. 6 Abs. 1, a. | aufgehoben | SBE 2019 12 |
+| 18.06.2019 | 01.07.2019 | Art. 6 Abs. 1, b. | aufgehoben | SBE 2019 12 |
+| 18.06.2019 | 01.07.2019 | Art. 6 Abs. 2 | eingefügt | SBE 2019 12 |
+| 18.06.2019 | 01.07.2019 | Art. 6 Abs. 3 | eingefügt | SBE 2019 12 |
+| 18.06.2019 | 01.07.2019 | Art. 8 Abs. 1 | geändert | SBE 2019 12 |
+| 18.06.2019 | 01.07.2019 | Art. 8 Abs. 2 | eingefügt | SBE 2019 12 |
+| 18.06.2019 | 01.07.2019 | Art. 11 | eingefügt | SBE 2019 12 |
