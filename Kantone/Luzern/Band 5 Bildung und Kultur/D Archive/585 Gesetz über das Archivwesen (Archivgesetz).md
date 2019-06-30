@@ -4,7 +4,7 @@ nr: "585"
 title: "Gesetz über das Archivwesen"
 short: "Archivgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/585"
-version_date: "2013-06-01"
+version_date: "2019-07-01"
 type: "Gesetz"
 adopted: "2003-06-16"
 in_force_since: "2004-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Archivgesetz)
 
-vom 16.06.2003 (Stand 01.06.2013)
+vom 16.06.2003 (Stand 01.07.2019)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -122,11 +122,18 @@ beschliesst:
 
 ### § 11 Verlängerte Schutzfristen und weitere Beschränkungen der Einsichtnahme <a id="art-11"></a>
 
-<sup>1</sup> Besonders schützenswerte Personendaten unterliegen einer Schutzfrist von 50 Jahren.
+<sup>1</sup> Besonders schützenswerte Personendaten unterliegen einer Schutzfrist von 100 Jahren.
 
-<sup>2</sup> Die verlängerte Schutzfrist für besonders schützenswerte Personendaten endet vorzeitig, wenn seit dem Tod der betroffenen Person 10 Jahre vergangen sind. Der entsprechende Todesnachweis ist dem Staatsarchiv von derjenigen Person vorzulegen, die Einsicht in das Archivgut nehmen will.
+<sup>2</sup> Die verlängerte Schutzfrist für besonders schützenswerte Personendaten endet auf Gesuch hin vorzeitig, wenn die betroffene Person
+
+- a. vor mindestens 10 Jahren verstorben ist,
+- b. vor mindestens 100 Jahren geboren wurde und ihr Todeszeitpunkt nicht bekannt ist.
+
+<sup>2<sup>bis</sup></sup> Die Schutzfrist für Behandlungsdokumentationen beträgt 120 Jahre. Vorbehalten bleibt § 32a des Spitalgesetzes vom 11. September 2006[^art_11-1].
 
 <sup>3</sup> Das Staatsarchiv kann bei überwiegenden schutzwürdigen öffentlichen oder privaten Interessen die Einsichtnahme für bestimmte Kategorien oder im Einzelfall nach Ablauf der Schutzfrist für höchstens weitere 20 Jahre beschränken oder untersagen. Es holt den Mitbericht der Stelle ein, welche die Unterlagen abgeliefert hat.
+
+[^art_11-1]: SRL Nr. [800a](https://srl.lu.ch/data/800a/de)
 
 ### § 12 Berechnung der Schutzfrist <a id="art-12"></a>
 
@@ -150,11 +157,19 @@ beschliesst:
 
 <sup>3</sup> Das Staatsarchiv holt den Mitbericht der Stelle ein, welche die Unterlagen abgeliefert hat. Sind besonders schützenswerte Personendaten betroffen, zieht es den Datenschutzbeauftragten oder die Datenschutzbeauftragte bei.
 
+<sup>4</sup> Die Einsichtnahme in archivierte Behandlungsdokumentationen der Luzerner Psychiatrie richtet sich während der laufenden Schutzfrist nach den Bestimmungen des Patientenreglementes für die Luzerner Psychiatrie vom 18. Januar 2008[^art_15-1].
+
+[^art_15-1]: SRL Nr. [822b](https://srl.lu.ch/data/822b/de)
+
 ### § 16 Einsichtnahme in Deposita <a id="art-16"></a>
 
 <sup>1</sup> Für die Einsichtnahme in Deposita gelten die Bestimmungen dieses Gesetzes über die Benutzung des Archivguts.
 
 <sup>2</sup> Andere Benutzungsregeln können bei der Ablieferung der Unterlagen vertraglich vereinbart werden.
+
+### § 16a Einsichtnahme über Internet <a id="art-16a"></a>
+
+<sup>1</sup> Das Staatsarchiv kann Verzeichnungsdaten und elektronische Fassungen von Akten im Internet öffentlich zugänglich machen, wenn die Schutzfrist für das betreffende Archivgut nach den §§ 10 und 11 abgelaufen ist.
 
 ### § 17 Gebühren <a id="art-17"></a>
 
@@ -210,3 +225,10 @@ K 2003 1636 | G 2003 275
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 16.06.2003 | 01.01.2004 | Erlass | Erstfassung | K 2003 1636 \| G 2003 275 |
+| 03.12.2018 | 01.07.2019 | § 11 Abs. 1 | geändert | G 2019-004 |
+| 03.12.2018 | 01.07.2019 | § 11 Abs. 2 | geändert | G 2019-004 |
+| 03.12.2018 | 01.07.2019 | § 11 Abs. 2, a. | eingefügt | G 2019-004 |
+| 03.12.2018 | 01.07.2019 | § 11 Abs. 2, b. | eingefügt | G 2019-004 |
+| 03.12.2018 | 01.07.2019 | § 11 Abs. 2<sup>bis</sup> | eingefügt | G 2019-004 |
+| 03.12.2018 | 01.07.2019 | § 15 Abs. 4 | eingefügt | G 2019-004 |
+| 03.12.2018 | 01.07.2019 | § 16a | eingefügt | G 2019-004 |
