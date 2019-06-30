@@ -4,7 +4,7 @@ nr: "740"
 title: "Gesetz über den Feuerschutz"
 short: "FSG"
 link: "https://srl.lu.ch/app/de/texts_of_law/740"
-version_date: "2019-01-01"
+version_date: "2019-07-01"
 type: "Gesetz"
 adopted: "1957-11-05"
 in_force_since: "2006-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FSG)
 
-vom 05.11.1957 (Stand 01.01.2019)
+vom 05.11.1957 (Stand 01.07.2019)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -61,7 +61,7 @@ beschliesst:
 - 1. die Gemeinderäte; eine abweichende Regelung in einem rechtsetzenden Erlass der Gemeinde bleibt vorbehalten;
 - 2. die Gebäudeversicherung[^art_3-1];
 - 3. …
-- 4. die Kaminfegermeister;
+- 4. die Inhaber von Bewilligungen gemäss § 70;
 - 5. der kantonale Feuerwehrinspektor;
 - 6. die Feuerwehrinstruktoren;
 - 7. die Gemeindefeuerwehren;
@@ -130,7 +130,7 @@ beschliesst:
 
 ### § 19 … <a id="art-19"></a>
 
-## 3 Feuerungs- und Rauchabzugsanlagen
+## 3 Feuerungs- und Abgasanlagen
 
 ### § 20 … <a id="art-20"></a>
 
@@ -138,9 +138,9 @@ beschliesst:
 
 ### § 22 Meldepflicht <a id="art-22"></a>
 
-<sup>1</sup> Werden Feuerungs- und Rauchabzugsanlagen neu erstellt oder abgeändert, so hat dies der Eigentümer oder Besitzer vor der Ausführung dem zuständigen Kaminfegermeister anzuzeigen.
+<sup>1</sup> Werden Feuerungs- und Abgasanlagen neu erstellt oder abgeändert, so hat dies der Gebäudeeigentümer oder der Bauherr vor der Ausführung der Gemeinde anzuzeigen.
 
-<sup>2</sup> Jede im Rohbau fertige, neue oder umgeänderte Feuerungs- und Rauchabzugsanlage ist dem Kaminfegermeister zur Kontrolle anzumelden, bevor sie eingedeckt oder verputzt wird.
+<sup>2</sup> Jede im Rohbau fertige, neue oder abgeänderte Feuerungs- und Abgasanlage ist der Gemeinde zur Kontrolle anzumelden, bevor sie eingedeckt oder verputzt wird.
 
 ### § 23 … <a id="art-23"></a>
 
@@ -252,6 +252,12 @@ beschliesst:
 
 <sup>1</sup> Vor der Erstellung und dem Umbau von Gebäuden oder Räumen, die der Aufnahme einer grösseren Anzahl von Personen dienen, wie Hotels, Krankenhäuser, Heime, Warenhäuser, Theater, Kinos, ist die Bewilligung der Gebäudeversicherung einzuholen.
 
+#### § 58a Kontrolle <a id="art-58a"></a>
+
+<sup>1</sup> Gebäude und Räume, die der Aufnahme einer grösseren Anzahl von Personen dienen, sind von der Gebäudeversicherung periodisch auf die Einhaltung der Vorschriften betreffend den Feuerschutz zu kontrollieren.
+
+<sup>2</sup> Der Regierungsrat regelt das Nähere in einer Verordnung.
+
 #### § 59 Lage <a id="art-59"></a>
 
 <sup>1</sup> Räume, die der Aufnahme einer grösseren Anzahl von Personen dienen, müssen so gelegen sein, dass ein rasches Verlassen durch direkte Ausgänge auf freie Plätze mit genügender Aufnahme- und Fluchtmöglichkeit sichergestellt ist.
@@ -282,91 +288,96 @@ beschliesst:
 
 ### 8.1 Kaminfegerdienst
 
-#### § 70 Wahl <a id="art-70"></a>
+#### § 70 Bewilligungspflicht und -voraussetzungen <a id="art-70"></a>
 
-<sup>1</sup> Der Kanton wird in Kaminfegerkreise eingeteilt. Für jeden Kreis wählt das Justiz- und Sicherheitsdepartement einen Kaminfegermeister und nötigenfalls einen Meister-Stellvertreter.
+<sup>1</sup> Wer Kaminfegerarbeiten ausführt oder durch seine Angestellten ausführen lässt, bedarf einer Bewilligung der zuständigen Behörde. Die zuständige Behörde führt eine öffentliche Liste der Bewilligungsinhaber.
 
-<sup>2</sup> Zum Meister oder Stellvertreter wählbar ist jeder Kaminfeger, der im Besitze des schweizerischen Meisterdiploms ist und sich bei der Gebäudeversicherung über ausreichende Kenntnis der Feuerschutzvorschriften ausgewiesen hat. Die Wahl des Meisters erfolgt für die Dauer von vier Jahren. Der Meister hat in seinem Kreise, in der Stadt Luzern auf Stadtgebiet, Wohnsitz zu nehmen.
+<sup>2</sup> Eine Bewilligung wird Personen erteilt, die das eidgenössische Diplom als Kaminfegermeister erlangt haben oder ein als gleichwertig anerkanntes ausländisches Diplom vorweisen können und Gewähr für die einwandfreie Ausführung der Feuerschau bieten (im Folgenden: zugelassene Kaminfegermeister).
 
-<sup>3</sup> Die Ernennung eines Meisters oder Meister-Stellvertreters wird hinfällig bei wiederholten schweren Pflichtvernachlässigungen oder bleibender Dienstunfähigkeit. Beim Tod des Meisters kann der Witwe oder dem Überlebenden einer eingetragenen Partnerschaft auf Antrag der Gebäudeversicherung durch das Justiz- und Sicherheitsdepartement für höchstens zwei Jahre die Fortführung des Geschäfts auf eigene Rechnung bewilligt werden. In diesem Fall und bei längerer dienstlicher Verhinderung des Meisters ist die Wahl eines Meister-Stellvertreters unerlässlich.
+<sup>3</sup> Der Regierungsrat regelt das Nähere in einer Verordnung.
 
-#### § 71 Zuständigkeit <a id="art-71"></a>
+#### § 71 Inhalt und Umfang der Bewilligung <a id="art-71"></a>
 
-<sup>1</sup> Dem Kaminfegermeister steht allein das Recht zu, in seinem Kreise Kaminfegerarbeiten auszuführen oder durch seine Angestellten ausführen zu lassen.
+<sup>1</sup> Die Bewilligung kann an Auflagen und Bedingungen geknüpft werden.
 
-#### § 72 Verantwortung <a id="art-72"></a>
+<sup>2</sup> Sie ist nicht übertragbar.
 
-<sup>1</sup> Die Verantwortlichkeit des Kaminfegermeisters, des Stellvertreters und der Angestellten richtet sich nach dem schweizerischen Obligationenrecht.
+#### § 72 Erlöschen und Entzug der Bewilligung <a id="art-72"></a>
 
-<sup>2</sup> Der Meister und der Stellvertreter sind verpflichtet, im Einvernehmen mit der Gebäudeversicherung eine ausreichende Haftpflichtversicherung abzuschliessen.
+<sup>1</sup> Die Bewilligung erlischt mit der Verzichtserklärung oder dem Tod des Bewilligungsinhabers.
 
-#### § 73 Pflichten der Gebäudeeigentümer, Mieter und Pächter <a id="art-73"></a>
+<sup>2</sup> Die zuständige Behörde kann die Bewilligung nach vorgängiger Androhung entziehen, wenn
 
-<sup>1</sup> Gebäudeeigentümer sowie Mieter und Pächter sind verpflichtet, die Kaminfegerarbeiten in ihren Räumen frei und ungehindert und zu den vorgeschriebenen Terminen durchführen zu lassen.
+- a. die Bewilligungsvoraussetzungen nicht mehr erfüllt sind,
+- b. der Bewilligungsinhaber wiederholt gegen seine in diesem Gesetz genannten Pflichten verstossen hat.
 
-#### § 74 Kontrolle <a id="art-74"></a>
+#### § 73 Versicherungspflicht <a id="art-73"></a>
 
-<sup>1</sup> Der Kaminfegermeister beziehungsweise der Stellvertreter hat über seine beruflichen Verrichtungen eine Kontrolle zu führen, die durch die Organe der Gebäudeversicherung periodisch zu überprüfen ist.
+<sup>1</sup> Der zugelassene Kaminfegermeister ist verpflichtet, eine Berufshaftpflichtversicherung abzuschliessen.
 
-#### § 75 Tarif <a id="art-75"></a>
+<sup>2</sup> Der Regierungsrat bestimmt die erforderliche Höhe der Deckungssumme in einer Verordnung.
 
-<sup>1</sup> Die Kosten der Kaminfegerarbeiten fallen zu Lasten des Wohnungs- oder Betriebsinhabers. Subsidiär haftet dafür der Gebäudeeigentümer.
+#### § 74 … <a id="art-74"></a>
 
-<sup>2</sup> Der Regierungsrat erlässt für die Berechnung dieser Kosten einen Gebührentarif.
+#### § 75 … <a id="art-75"></a>
 
-#### § 76 Russpflicht <a id="art-76"></a>
+#### § 76 Reinigungspflicht <a id="art-76"></a>
 
-<sup>1</sup> Alle Feuerungs- und Rauchabzugsanlagen müssen entsprechend der Beanspruchung in regelmässigen Zeitabständen durch den Kaminfeger sorgfältig und gründlich gereinigt werden.
+<sup>1</sup> Gebäudeeigentümer haben ihre Feuerungs- und Abgasanlagen entsprechend der Beanspruchung in regelmässigen Zeitabständen von einem zugelassenen Kaminfegermeister kontrollieren und wenn nötig reinigen zu lassen.
+
+<sup>2</sup> Gebäudeeigentümer müssen die Kontrollen und Reinigungen belegen können. Die Gebäudeversicherung kann die Erfüllung der Reinigungspflicht mit Stichproben kontrollieren.
+
+<sup>3</sup> Der Regierungsrat regelt das Nähere in einer Verordnung.
 
 #### § 77 Ausbrennen <a id="art-77"></a>
 
-<sup>1</sup> Das Ausbrennen von Feuerungs- und Rauchabzugsanlagen darf nur bei Bedürfnis und ausschliesslich durch den Kaminfegermeister oder dessen beauftragten Arbeiter vorgenommen werden.
+<sup>1</sup> Das Ausbrennen von Feuerungs- und Abgasanlagen darf nur bei Bedarf und ausschliesslich von einem zugelassenen Kaminfegermeister oder dessen Angestellten vorgenommen werden.
 
 <sup>2</sup> Bei Brandgefahr sind das Feuerwehrkommando und die Nachbarschaft zu verständigen.
 
-#### § 78 Beanstandungen[^art_77-1] <a id="art-78"></a>
-
-<sup>1</sup> Über Beanstandungen, die sich auf die Anordnung der Russarbeiten, auf die Russfristen, Löhne und Berufsausübung beziehen, entscheidet die Gebäudeversicherung.
-
-[^art_77-1]: Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973, wurde der Ausdruck «Beschwerden» in der Marginalie und im Text durch «Beanstandungen» und «über Beanstandungen» ersetzt.
+#### § 78 … <a id="art-78"></a>
 
 ### 8.2 Feuerschau
 
-#### § 79 Aufgaben <a id="art-79"></a>
+#### § 79 Rohbaukontrolle <a id="art-79"></a>
 
-<sup>1</sup> Die Feuerschau hat, soweit durch Gesetz und Verordnung nicht besondere Kontrollen anderer Organe vorgesehen sind, folgende Aufgaben:
+<sup>1</sup> Die Gemeinden überprüfen neu erstellte oder abgeänderte Feuerungs- und Abgasanlagen im Rohbau sofort auf die Einhaltung der Vorschriften betreffend den Feuerschutz.
 
-- a. Aufsicht über die Einhaltung der Vorschriften betreffend den Feuerschutz;
-- b. Kontrolle der Feuerungs- und Rauchabzugsanlagen;
-- c. Kontrolle der Lagerung feuergefährlicher Stoffe und Waren;
-- d. Kontrolle über das Einstellen von Fahrzeugen und Maschinen mit Verbrennungsmotoren;
-- e. Überprüfung der allgemeinen Feuersicherheit in Haus und Hof.
+- a. …
+- b. …
+- c. …
+- d. …
+- e. …
 
-#### § 80 Kaminfegermeister <a id="art-80"></a>
+<sup>2</sup> Die Kontrolle ist von einem Brandschutzfachmann mit eidgenössischem Fachausweis oder von einer Person mit einer vergleichbaren Ausbildung durchzuführen. Die Gemeinden können die Kontrolle einem zugelassenen Kaminfegermeister oder einer anderen genügend qualifizierten Person übertragen.
 
-<sup>1</sup> Der Kaminfegermeister ist verpflichtet, jährlich mindestens einmal alle Gebäude seines Kreises im Sinne von § 79 zu kontrollieren.
+#### § 79a Periodische Feuerschau <a id="art-79a"></a>
 
-<sup>2</sup> Neu- und Umbauten wie auch die Erstellung und Abänderung von Anlagen oder Einrichtungen sind sofort zu untersuchen.
+<sup>1</sup> Der zugelassene Kaminfegermeister ist verpflichtet, die Feuerungs- und Abgasanlagen, die Aufstellräume und die Lagerung der Brennstoffe anlässlich der Reinigung auf die Einhaltung der Vorschriften betreffend den Feuerschutz zu kontrollieren.
 
-<sup>3</sup> Vorschriftswidrige Zustände sind beim Gebäudeeigentümer beziehungsweise Wohnungsinhaber und nötigenfalls beim Unternehmer sofort schriftlich zu beanstanden. Für die Beseitigung ist eine angemessene Frist anzusetzen.
+#### § 80 Vorgehen bei Mängeln <a id="art-80"></a>
+
+<sup>1</sup> …
+
+<sup>2</sup> …
+
+<sup>3</sup> Vorschriftswidrige Zustände sind vom zugelassenen Kaminfegermeister oder von der Gemeinde beim Gebäudeeigentümer oder beim Bauherrn sofort schriftlich zu beanstanden. Für die Beseitigung der Mängel ist eine angemessene Frist anzusetzen.
 
 <sup>4</sup> Nach Ablauf der Frist ist zu kontrollieren, ob die Mängel behoben worden sind.
 
-<sup>5</sup> Auf begründetes Gesuch hin kann der Kaminfegermeister die Frist verlängern, sofern es der Zustand der beanstandeten Anlage erlaubt.
+<sup>5</sup> Auf begründetes Gesuch hin kann die Frist verlängert werden, sofern es der Zustand der beanstandeten Anlage erlaubt.
 
 <sup>6</sup> In dringenden Fällen müssen sofort die notwendigen Massnahmen angeordnet werden. Im Weigerungsfalle ist unverzüglich die Gebäudeversicherung zu orientieren.
 
 #### § 81 Überweisung an Gebäudeversicherung <a id="art-81"></a>
 
-<sup>1</sup> Wenn der pflichtige Gebäudeeigentümer oder Besitzer der Räumlichkeiten die verlangten Massnahmen ablehnt oder innert der angesetzten Frist nicht ausführt, überweist der Kaminfegermeister den Fall an die Gebäudeversicherung.
+<sup>1</sup> Wenn der pflichtige Gebäudeeigentümer oder Bauherr die verlangten Massnahmen ablehnt oder innert der angesetzten Frist nicht ausführt, überweist der zugelassene Kaminfegermeister oder die Gemeinde den Fall an die Gebäudeversicherung.
 
 #### § 82 Verfügung <a id="art-82"></a>
 
-<sup>1</sup> Die Direktion der Gebäudeversicherung[^art_82-1] prüft die ihr von den Kaminfegermeistern überwiesenen Fälle und erlässt die nötigen Verfügungen.
+<sup>1</sup> Die Direktion der Gebäudeversicherung prüft die ihr von den zugelassenen Kaminfegermeistern oder den Gemeinden überwiesenen Fälle und erlässt die nötigen Verfügungen.
 
 <sup>2</sup> Die Verwaltung kann die Behebung von Mängeln auch anordnen, ohne dass vorgängig das Verfahren nach § 80 zu eröffnen oder abzuschliessen ist.
-
-[^art_82-1]: Gemäss § 45 des Gebäudeversicherungsgesetzes vom 29. Juni 1976, in Kraft seit dem 1. Januar 1977, wurde der Ausdruck «Verwaltung der Brandversicherungsanstalt» durch «Direktion der Gebäudeversicherung» ersetzt.
 
 #### § 83 Ersatzvornahme <a id="art-83"></a>
 
@@ -388,13 +399,13 @@ beschliesst:
 
 #### § 89 Kosten <a id="art-89"></a>
 
-<sup>1</sup> Die Entschädigung des Kaminfegermeisters für die Feuerschauarbeiten übernimmt die Gebäudeversicherung.
+<sup>1</sup> Die Kosten der Feuerschauarbeiten tragen die Gebäudeeigentümer oder die Bauherren.
 
 <sup>2</sup> …
 
-<sup>3</sup> Für die Feuerschaukontrolle von bewilligungspflichtigen Neu- und Umbauten wird der Kaminfegermeister nach einem vom Regierungsrat aufgestellten Gebührentarif durch die Gemeinde zu Lasten des Gebäudeeigentümers entschädigt.
+<sup>3</sup> …
 
-<sup>4</sup> Für jede Feuerschauanzeige kann durch die Gebäudeversicherung eine vom Regierungsrat festgesetzte Gebühr zu Lasten des Gebäudeeigentümers erhoben werden.
+<sup>4</sup> …
 
 ## 9 Feuerwehr- und Löschwesen
 
@@ -672,7 +683,7 @@ beschliesst:
 
 ### § 124 Strafe <a id="art-124"></a>
 
-<sup>1</sup> Die vorsätzliche oder grobfahrlässige Widerhandlung gegen die §§ 6, 22, 26, 33, 43, 56–59, 73, 76, 77, 79, 80, 95 Absatz 2, 98, 101, 115 und 119 dieses Gesetzes und die sich darauf stützenden Verordnungen des Regierungsrates wird durch die Strafbehörde mit Busse bestraft.
+<sup>1</sup> Die vorsätzliche oder grobfahrlässige Widerhandlung gegen die §§ 6, 22, 26, 33, 43, 56–59, 76, 77, 79a, 95 Absatz 2, 98, 101, 115 und 119 dieses Gesetzes und die sich darauf stützenden Verordnungen des Regierungsrates wird durch die Strafbehörde mit Busse bestraft.
 
 ### § 125 … <a id="art-125"></a>
 
@@ -839,8 +850,56 @@ G XV 328
 | 19.06.2007 | 01.01.2008 | § 117 Abs. 4 | eingefügt | G 2007 271 |
 | 16.06.2008 | 01.01.2009 | § 84 | aufgehoben | G 2008 333 |
 | 16.06.2008 | 01.01.2009 | § 123 | geändert | G 2008 333 |
+| 10.09.2018 | 01.07.2019 | § 3 Abs. 1, 4. | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | Titel 3 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 22 Abs. 1 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 22 Abs. 2 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 58a | eingefügt | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 70 | Titel geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 70 Abs. 1 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 70 Abs. 2 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 70 Abs. 3 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 71 | Titel geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 71 Abs. 1 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 71 Abs. 2 | eingefügt | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 72 | Titel geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 72 Abs. 1 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 72 Abs. 2 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 72 Abs. 2, a. | eingefügt | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 72 Abs. 2, b. | eingefügt | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 73 | Titel geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 73 Abs. 1 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 73 Abs. 2 | eingefügt | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 74 | aufgehoben | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 75 | aufgehoben | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 76 | Titel geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 76 Abs. 1 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 76 Abs. 2 | eingefügt | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 76 Abs. 3 | eingefügt | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 77 Abs. 1 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 78 | aufgehoben | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 79 | Titel geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 79 Abs. 1 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 79 Abs. 1, a. | aufgehoben | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 79 Abs. 1, b. | aufgehoben | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 79 Abs. 1, c. | aufgehoben | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 79 Abs. 1, d. | aufgehoben | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 79 Abs. 1, e. | aufgehoben | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 79 Abs. 2 | eingefügt | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 79a | eingefügt | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 80 | Titel geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 80 Abs. 1 | aufgehoben | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 80 Abs. 2 | aufgehoben | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 80 Abs. 3 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 80 Abs. 5 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 81 Abs. 1 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 82 Abs. 1 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 89 Abs. 1 | geändert | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 89 Abs. 3 | aufgehoben | G 2018-061 |
+| 10.09.2018 | 01.07.2019 | § 89 Abs. 4 | aufgehoben | G 2018-061 |
 | 10.09.2018 | 01.01.2019 | § 104 Abs. 1 | geändert | G 2018-062 |
 | 10.09.2018 | 01.01.2019 | § 105 Abs. 1 | geändert | G 2018-062 |
 | 10.09.2018 | 01.01.2019 | § 105 Abs. 3 | geändert | G 2018-062 |
 | 10.09.2018 | 01.01.2019 | § 105a | eingefügt | G 2018-062 |
 | 10.09.2018 | 01.01.2019 | § 106 Abs. 1 | geändert | G 2018-062 |
+| 10.09.2018 | 01.07.2019 | § 124 Abs. 1 | geändert | G 2018-061 |
