@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [740](740%20Gesetz%20%C3%BCber%20den%20Feuerschutz%20%28FSG%29.md) | Gesetz über den Feuerschutz | FSG | 2006-07-01 | 2019-01-01 ([LU 2018-062](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2297/pdf_file)) |
+| [740](740%20Gesetz%20%C3%BCber%20den%20Feuerschutz%20%28FSG%29.md) | Gesetz über den Feuerschutz | FSG | 2006-07-01 | 2019-07-01 ([LU 2018-061](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2296/pdf_file)) |
 | [750](750%20Geb%C3%A4udeversicherungsgesetz%20%28GVG%29.md) | Gebäudeversicherungsgesetz | GVG | 2002-01-01 | 2017-03-01 ([LU 2017-020](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2132/pdf_file)) |
 | [740a](740a%20Verordnung%20zum%20Gesetz%20%C3%BCber%20den%20Feuerschutz.md) | Verordnung zum Gesetz über den Feuerschutz |  | 2006-07-01 | 2015-01-01 ([LU 2014-70](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1372/pdf_file)) |
 | [750a](750a%20Geb%C3%A4udeversicherungsverordnung%20%28GVV%29.md) | Gebäudeversicherungsverordnung | GVV | 1998-01-01 | 2019-01-01 ([LU 2018-050](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2285/pdf_file)) |
