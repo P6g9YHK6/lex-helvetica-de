@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2019-01-01"
+version_date: "2019-07-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalverordnung, PVO)
 
-vom 24.09.2002 (Stand 01.01.2019)
+vom 24.09.2002 (Stand 01.07.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -343,7 +343,7 @@ beschliesst:
 <sup>2</sup> Der Besoldungsanspruch entfällt für die Zeit der zusätzlichen Dienstleistungen,
 
 - a. wenn der Militärdienst oder der zivile Ersatzdienst während der letzten vier Jahre insgesamt länger als zwölf Monate gedauert hat,
-- b. wenn Instruktions- und Pflichtdienste im Zivilschutz während des Kalenderjahres insgesamt länger als 15 Arbeitstage gedauert haben,
+- b. …
 - c. wenn der humanitäre Einsatz während der letzten zwei Jahre insgesamt länger als vier Monate gedauert hat,
 - d. wenn die ausserschulische Jugendarbeit während des Kalenderjahres länger als fünf Arbeitstage gedauert hat,
 - e. wenn die übrigen Dienstleistungen im Sinne von § 29 Unterabsätze e–i während des Kalenderjahres insgesamt länger als zehn Arbeitstage gedauert haben.
@@ -944,8 +944,8 @@ G 2002 342
 
 ## Anhänge
 
-- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 3)](https://srl.lu.ch/api/annex_document_dictionaries/1816)
-- [Anhang 2: Entlastungen an kantonalen Schulen (§ 80)](https://srl.lu.ch/api/annex_document_dictionaries/1817)
+- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 3)](https://srl.lu.ch/api/annex_document_dictionaries/2067)
+- [Anhang 2: Entlastungen an kantonalen Schulen (§ 80)](https://srl.lu.ch/api/annex_document_dictionaries/2068)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -1052,3 +1052,4 @@ G 2002 342
 | 18.09.2018 | 01.01.2019 | § 75 Abs. 2, b<sup>bis</sup>. | eingefügt | G 2018-054 |
 | 18.09.2018 | 01.01.2019 | § 75 Abs. 2, i. | geändert | G 2018-054 |
 | 20.11.2018 | 01.01.2019 | § 8a Abs. 1 | geändert | G 2018-073 |
+| 11.06.2019 | 01.07.2019 | § 31 Abs. 2, b. | aufgehoben | G 2019-020 |
