@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [122.70.15](122.70.15%20Verordnung%20%C3%BCber%20den%20Espace%20Gesundheit-Soziales.md) | Verordnung über den Espace Gesundheit-Soziales |  | 2019-01-01 | 2019-01-01 ([FR 2018_129](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5357/pdf_file)) |
 | [122.70.17](122.70.17%20Verordnung%20%C3%BCber%20die%20%C3%9Cberwachung%20der%20Nutzung%20des%20Internets%20durch%20das%20Staatspersonal.md) | Verordnung über die Überwachung der Nutzung des Internets durch das Staatspersonal |  | 2002-10-01 | 2015-02-01 ([FR 2015_001](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4127/pdf_file)) |
 | [122.70.18](122.70.18%20Verordnung%20%C3%BCber%20den%20Unterst%C3%BCtzungsbeitrag%20an%20die%20Personalverb%C3%A4nde.md) | Verordnung über den Unterstützungsbeitrag an die Personalverbände |  | 2007-01-01 | 2007-01-01 ([FR 2006_168](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2135/pdf_file)) |
+| [122.70.19](122.70.19%20Verordnung%20%C3%BCber%20das%20Schlichtungs-%20und%20Schiedsorgan%20bei%20kollektiven%20Streitigkeiten%E2%80%A6%20%28SSOV%29.md) | Verordnung über das Schlichtungs- und Schiedsorgan bei kollektiven Streitigkeiten mit dem Staatspersonal | SSOV | 2019-07-01 | 2019-07-01 ([FR 2019_050](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5513/pdf_file)) |
 | [122.70.22](122.70.22%20Reglement%20%C3%BCber%20die%20Rechtsmittel%20im%20Bereiche%20der%20periodischen%20Qualifikation%20des%20Staatspersonals.md) | Reglement über die Rechtsmittel im Bereiche der periodischen Qualifikation des Staatspersonals |  | 2003-01-01 | 2003-01-01 |
 | [122.70.31](122.70.31%20Verordnung%20%C3%BCber%20die%20Telearbeit%20des%20Staatspersonals.md) | Verordnung über die Telearbeit des Staatspersonals |  | 2017-07-01 | 2017-07-01 ([FR 2017_008](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4819/pdf_file)) |
 | [122.70.43](122.70.43%20Beschluss%20%C3%BCber%20die%20Anstellung%20invalider%20Personen%20%28WEV%29.md) | Beschluss über die Anstellung invalider Personen | WEV | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
