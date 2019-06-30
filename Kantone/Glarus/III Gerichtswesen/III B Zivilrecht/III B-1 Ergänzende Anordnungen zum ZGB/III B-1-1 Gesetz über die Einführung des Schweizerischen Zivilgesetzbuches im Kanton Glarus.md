@@ -4,7 +4,7 @@ nr: "III B/1/1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus"
 short: "Einführungsgesetz zum Zivilgesetzbuch; EG ZGB"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.1.1"
-version_date: "2018-07-01"
+version_date: "2019-07-01"
 type: "Gesetz"
 adopted: "1911-05-07"
 in_force_since: "2002-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Einführungsgesetz zum Zivilgesetzbuch; EG ZGB)
 
-Vom 07.05.1911 (Stand 01.07.2018)
+Vom 07.05.1911 (Stand 01.07.2019)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1911)
 
@@ -45,9 +45,11 @@ Vom 07.05.1911 (Stand 01.07.2018)
 
 <sup>2</sup> Sie ist auch in all jenen Fällen zuständig, in denen in den Bereichen Kindesrecht (7. und 8. Titel Art. 252 ff. ZGB), Familiengemeinschaft (9. Titel Art. 328 ff. ZGB) und Erwachsenenschutz (3. Abteilung Art. 360 ff. ZGB) vom Kanton eine zuständige Behörde zu bezeichnen ist und keine abweichende Regelung im Bundesrecht oder im kantonalen Recht besteht.
 
+<sup>2a</sup> Sie nimmt Vorsorgeaufträge (Art. 360 ff. ZGB) zur Aufbewahrung entgegen.
+
 <sup>3</sup> …
 
-<sup>4</sup> Die Kindes- und Erwachsenenschutzbehörde nimmt die erbrechtlichen Aufgaben wahr, die das Bundesrecht der zuständigen Behörde zuweist.
+<sup>4</sup> Sie nimmt die erbrechtlichen Aufgaben wahr, welche das Bundesrecht der zuständigen Behörde zuweist.
 
 #### Art. 9b <a id="art-9b"></a>
 
@@ -190,6 +192,16 @@ Vom 07.05.1911 (Stand 01.07.2018)
 
 ##### Art. 28 … <a id="art-28"></a>
 
+##### 2.2.1a. Wohnsitz
+
+###### Art. 28a <a id="art-28a"></a>
+
+<sup>1</sup> Als Sitz der Kindes- und Erwachsenenschutzbehörde im Sinne von Artikel 25 und 26 ZGB bei bevormundeten Kindern und bei unter umfassender Beistandschaft stehenden Volljährigen gilt die Gemeinde:
+
+- a. in welcher die betroffene Person bei der Errichtung der Vormundschaft oder der umfassenden Beistandschaft ihren Wohnsitz hat; oder
+- b. in welche sie mit Zustimmung der Kindes- und Erwachsenenschutzbehörde innerhalb deren Zuständigkeitsbereich ihren gewöhnlichen Aufenthalt verlegt; oder
+- c. in welcher sie bei Übertragung der Massnahme von einer anderen Kindes- und Erwachsenenschutzbehörde ihren gewöhnlichen Aufenthalt hat.
+
 #### 2.2.2. Zivilstandswesen (Art. 40 ZGB)
 
 ##### Art. 29 <a id="art-29"></a>
@@ -283,35 +295,11 @@ Vom 07.05.1911 (Stand 01.07.2018)
 
 <sup>2</sup> Anzeigepflichtig sind alle öffentlichen Angestellten, namentlich Polizeibeamte, die in Ausübung ihres Amtes von einem solchen Falle Kenntnis erhalten, sowie unter den gleichen Voraussetzungen Sozial- und Schulbehörden, Geistliche und Lehrpersonen, Gerichtsbehörden und Ärzte. Die Berechtigung zur Anzeige steht jedermann zu.
 
-##### Art. 45–48 … <a id="art-45"></a> <a id="art-46"></a> <a id="art-47"></a> <a id="art-48"></a>
-
-##### Art. 49 <a id="art-49"></a>
-
-<sup>1</sup> Die durch die Anordnungen der Kindes- und Erwachsenenschutzbehörde entstehenden Kosten für Unterhalt und Erziehung eines Kindes tragen in erster Linie die Eltern und, wenn diese dazu nicht im Stande sind, das Kind (Art. 276 und 277 ZGB).
-
-<sup>2</sup> Das Kindesvermögen ist erforderlichenfalls zur Sicherstellung der Versorgungskosten in Vermögensverwaltung zu nehmen (Art. 324 und 325 ZGB).
-
-<sup>3</sup> Würde das Kind mangels eigener Mittel in Not geraten, so sind die Verwandten unterstützungspflichtig (Art. 328 und 329 ZGB).
-
-##### Art. 50 <a id="art-50"></a>
-
-<sup>1</sup> Können die nötigen Kosten weder durch die Eltern noch vom Kind bezahlt werden, so werden sie subsidiär gemäss den Bestimmungen des Gesetzes über die öffentliche Sozialhilfe von der Sozialhilfe übernommen.
-
-##### Art. 50a–53 … <a id="art-50a"></a>
-
-##### Art. 53a <a id="art-53a"></a>
-
-<sup>1</sup> Die Aufsicht über die Kindes- und Erwachsenenschutzbehörde als zuständige Pflegekinderaufsicht richtet sich nach der Verordnung des Bundesrates vom 19. Oktober 1977 über die Aufnahme von Kindern zur Pflege und zur Adoption. Das zuständige Departement erlässt hierüber ergänzende Weisungen.
-
-##### Art. 53b–53c … <a id="art-53b"></a>
+##### Art. 45–53c … <a id="art-45"></a>
 
 #### 2.3.3. Vaterschaftsklage (Art. 307–327 ZGB)
 
-##### Art. 54–62 … <a id="art-54"></a> <a id="art-55"></a> <a id="art-56"></a> <a id="art-57"></a> <a id="art-58"></a> <a id="art-59"></a> <a id="art-60"></a> <a id="art-61"></a> <a id="art-62"></a>
-
-##### Art. 63 <a id="art-63"></a>
-
-<sup>1</sup> Jeder Anspruch über ein Verfahren zur Feststellung oder Anfechtung des Kindesverhältnisses ist vom Gericht den beteiligten Zivilstandsämtern und der Kindes- und Erwachsenenschutzbehörde zur Kenntnis zu bringen (vgl. Art. 309 ZGB).
+##### Art. 54–63 … <a id="art-54"></a> <a id="art-55"></a> <a id="art-56"></a> <a id="art-57"></a> <a id="art-58"></a> <a id="art-59"></a> <a id="art-60"></a> <a id="art-61"></a> <a id="art-62"></a> <a id="art-63"></a>
 
 #### 2.3.4. Kindes- und Erwachsenenschutz
 
@@ -329,19 +317,13 @@ Vom 07.05.1911 (Stand 01.07.2018)
 
 <sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde ist eine interdisziplinär zusammengesetzte Fachbehörde. Ihr angegliedert sind unterstützende Dienste.
 
-<sup>2</sup> Sie besteht aus der Präsidentin oder dem Präsidenten, zwei ständigen und drei bis fünf weiteren Mitgliedern. Die Dreierbesetzung ist die ordentliche, die Fünferbesetzung die ausserordentliche.
+<sup>2</sup> Sie besteht aus der Präsidentin oder dem Präsidenten, mindestens drei ständigen und drei bis fünf weiteren Mitgliedern. Die Dreierbesetzung ist die ordentliche, die Fünferbesetzung die ausserordentliche.
 
-<sup>3</sup> Der Präsidentin oder dem Präsidenten obliegt die Leitung der unterstützenden Dienste in administrativer, fachlicher und personeller Hinsicht.
+<sup>3</sup> Die Präsidentin oder der Präsident leitet die unterstützenden Dienste in administrativer, fachlicher und personeller Hinsicht.
 
 <sup>4</sup> Der Regierungsrat erlässt Vorschriften über die fachlichen Anforderungen an die Mitglieder der Kindes- und Erwachsenenschutzbehörde.
 
-###### Art. 63ba <a id="art-63ba"></a>
-
-<sup>1</sup> Die ständigen Mitglieder der Kindes- und Erwachsenenschutzbehörde üben ihre Tätigkeit hauptamtlich aus. Der Präsident oder die Präsidentin kann vollamtlich beschäftigt werden.
-
-<sup>2</sup> Die weiteren Mitglieder üben ihr Amt nebenamtlich aus.
-
-<sup>3</sup> Die Entschädigung der ständigen Mitglieder erfolgt nach Massgabe der Lohnverordnung. Die weiteren Mitglieder beziehen Sitzungsgelder.
+###### Art. 63ba … <a id="art-63ba"></a>
 
 ###### Art. 63bb <a id="art-63bb"></a>
 
@@ -349,17 +331,17 @@ Vom 07.05.1911 (Stand 01.07.2018)
 
 ###### Art. 63bc <a id="art-63bc"></a>
 
-<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde kann Dritte, namentlich die Sozialen Dienste, mit der Abklärung oder Begutachtung beauftragen oder bei diesen Auskünfte einholen.
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde kann Dritte, namentlich die Abteilung Soziale Dienste, mit der Abklärung oder Begutachtung beauftragen oder bei diesen Auskünfte einholen.
 
 ###### Art. 63c <a id="art-63c"></a>
 
-<sup>1</sup> Die Mitglieder und Ersatzmitglieder der Kindes- und Erwachsenenschutzbehörde können nicht zugleich Mitglied oder Mitarbeitende des Verwaltungsgerichts, der Aufsichtsbehörde oder bei den Vollzugsorganen der Sozialhilfe sein.
+<sup>1</sup> Die Mitglieder der Kindes- und Erwachsenenschutzbehörde können nicht zugleich Mitglied oder Mitarbeitende des Verwaltungsgerichts, der Aufsichtsbehörde oder bei den Vollzugsorganen der Sozialhilfe sein.
 
-<sup>2</sup> Die ständigen Mitglieder dürfen einzig im Rahmen jenes Pensums, welches nicht durch die Behördentätigkeit beansprucht wird, andere berufliche Tätigkeiten ausüben.
+<sup>2</sup> …
 
 ###### Art. 63d <a id="art-63d"></a>
 
-<sup>1</sup> Der Regierungsrat wählt die Präsidentin oder den Präsidenten, die beiden ständigen sowie die weiteren Mitglieder. Im Übrigen konstituiert sich die Behörde selbst.
+<sup>1</sup> Der Regierungsrat wählt die Präsidentin oder den Präsidenten und die Mitglieder. Im Übrigen konstituiert sich die Behörde selbst.
 
 ###### Art. 63e <a id="art-63e"></a>
 
@@ -373,45 +355,59 @@ Vom 07.05.1911 (Stand 01.07.2018)
 
 ###### Art. 64 <a id="art-64"></a>
 
-<sup>1</sup> Der Regierungsrat erlässt weitere Bestimmungen zur Organisation der Kindes- und Erwachsenenschutzbehörde sowie zum Verfahren vor der Kindes- und Erwachsenenschutzbehörde.
+<sup>1</sup> Der Regierungsrat erlässt weitere Bestimmungen zur Organisation der Kindes- und Erwachsenenschutzbehörde sowie zum Verfahren.
 
 ###### Art. 65 <a id="art-65"></a>
 
-<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde entscheidet grundsätzlich in Dreierbesetzung.
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde entscheidet als Kollegialbehörde in Dreierbesetzung.
 
 <sup>2</sup> Folgende Entscheide sind in Fünferbesetzung zu fällen:
 
-- 1. Sorgerechts- und Obhutsentzug gegen den Willen eines sorgeberechtigten Elternteils (Art. 310 ZGB);
-- 2. handlungsfähigkeitseinschränkende Erwachsenenschutzmassnahmen (Art. 394 Abs. 2, 396, 397 und 398 ZGB);
+- 1. Sorgerechts- und Obhutsentzug gegen den Willen eines sorgeberechtigten Elternteils (Art. 310 und 311 ZGB);
+- 2. handlungsfähigkeitseinschränkende Erwachsenenschutzmassnahmen (Art. 394 Abs. 2, 396 und 398 ZGB);
 - 3. elterliche Sorge einschränkende Kindesschutzmassnahmen (Art. 308 Abs. 3 ZGB).
 
 <sup>3</sup> Im Übrigen kann jedes ständige Mitglied im Einzelfall eine Entscheidung in Fünferbesetzung verlangen.
 
-<sup>4</sup> In dringlichen Fällen fällt das verfahrensleitende ständige Mitglied und bei dessen Verhinderung die Präsidentin oder der Präsident die notwendigen Beschlüsse alleine (Art. 445 Abs. 2 ZGB).
+<sup>4</sup> In dringlichen Fällen fällt das verfahrensleitende Mitglied und bei dessen Verhinderung die Präsidentin oder der Präsident die notwendigen Beschlüsse alleine (Art. 445 Abs. 2 ZGB).
 
-<sup>5</sup> Folgende Geschäfte kann die Behörde einem einzelnen ständigen Mitglied übertragen:
+<sup>5</sup> In die Einzelzuständigkeit jedes Mitgliedes fallen folgende Geschäfte des Kindes- und Erwachsenenschutzes:
 
 - 1. Gewährung der Vollstreckungshilfe, soweit das kantonale Recht hierfür nicht eine andere Behörde für zuständig erklärt (Art. 131 und 290 ZGB);
 - 2. Antragstellung auf Neuregelung der elterlichen Sorge beim Scheidungs- oder Trennungsgericht sowie beim Eheschutzgericht (Art. 134 Abs. 1 ZGB);
-- 3. Genehmigung von Unterhaltsverträgen sowie Neuregelung der elterlichen Sorge bei Einigkeit der Eltern (Art. 134 Abs. 3 und 287 ZGB);
-- 4. Antragstellung zur Anordnung einer Kindesvertretung im Scheidungs- oder Trennungsprozess (Art. 299 f. ZPO);
+- 3. Bei Einigkeit der Eltern die Neuregelung der elterlichen Sorge, der Obhut sowie die Genehmigung von Unterhaltsverträgen (Art. 134 Abs. 3 ZGB);
+- 4. Antragstellung zur Anordnung einer Kindesvertretung im Scheidungs- oder Trennungsprozess (Art. 299 Abs. 2 Bst. b ZPO);
 - 5. Entgegennahme der Zustimmungserklärung von Vater und Mutter zur Adoption (Art. 265a Abs. 2 ZGB);
-- 6. Übertragung der elterlichen Sorge an anderen Elternteil auf gemeinsamen Antrag (Art. 298 Abs. 3 ZGB);
-- 7. Übertragung der gemeinsamen elterlichen Sorge auf gemeinsamen Antrag (Art. 298a Abs. 1 ZGB);
+- 6. Beratung der Eltern vor Abgabe der Erklärung zur gemeinsamen elterlichen Sorge sowie Entgegennahme derselben (Art. 298a Abs. 1 und 3 ZGB);
+- 6a. Errichtung einer Beistandschaft für Mineurs non accompagnés (Art. 306 Abs. 2 ZGB);
+- 7. …
+- 7a. Aufforderung an die Eltern zu einem Mediationsversuch (Art. 314 Abs. 2 ZGB) oder zur Durchführung eines Familienrates (Art. 70a);
+- 7b. Anordnung einer Vertretung des Kindes (Art. 314a<sup>bis</sup> ZGB);
+- 7c. Vollzug gerichtlich angeordneter Kindesschutzmassnahmen (Art. 315a Abs. 1 ZGB);
+- 7d. Bewilligung zur Aufnahme von Pflegekindern (Art. 316 Abs. 1 und Abs. 1<sup>bis</sup> ZGB);
 - 8. Entgegennahme des Kindesvermögensinventars (Art. 318 Abs. 2 ZGB) und Anordnung der periodischen Rechnungsstellung und Berichterstattung über das Kindesvermögen (Art. 318 Abs. 3 und 322 Abs. 2 ZGB);
 - 9. Bewilligung zur Anzehrung des Kindesvermögens (Art. 320 Abs. 2 ZGB);
-- 10. Anordnung einer Vertretungsbeistandschaft für das ungeborene Kind zur Wahrung erbrechtlicher Ansprüche (Art. 544 Abs. 1<sup>bis</sup> ZGB);
-- 11. Auslegung und Ergänzung des Vorsorgeauftrags (Art. 364 ZGB), Abklärung, ob ein Vorsorgeauftrag besteht (Art. 363 Abs. 1 ZGB), Prüfung der Kündigung eines Vorsorgeauftrags (Art. 367 Abs. 1 ZGB);
+- 10. …
+- 11. Prüfung, Validierung (Art. 363 ZGB), Auslegung und Ergänzung (Art. 364 ZGB) sowie Entgegennahme der Kündigung des Vorsorgeauftrages (Art. 367 ZGB);
 - 12. Zustimmung zu Rechtshandlungen des Ehegatten und des eingetragenen Partners/der eingetragenen Partnerin im Rahmen der ausserordentlichen Vermögensverwaltung (Art. 374 Abs. 3 ZGB);
-- 13. Festlegung der Vertretungsberechtigung bei medizinischen Massnahmen (Art. 381 ZGB);
+- 13. Festlegung der Vertretungsberechtigung bei medizinischen Massnahmen (Art. 381 Abs. 2 ZGB);
 - 14. Aufnahme eines Inventars (Art. 405 Abs. 2 ZGB) und Anordnung zur Aufnahme eines öffentlichen Inventars (Art. 405 Abs. 3 ZGB);
-- 15. Bericht- und Rechnungsprüfung (Art. 415 Abs. 1 und 2 und 425 Abs. 2 ZGB);
-- 16. Mitteilung eingeschränkter oder entzogener Handlungsfähigkeit an Schuldner (Art. 452 Abs. 2 ZGB);
+- 15. Bericht- und Rechnungsprüfung sowie Genehmigung (Art. 415 Abs. 1 und 2 ZGB);
+- 15a. Mandatsträgerwechsel zufolge Beendigung des Arbeitsverhältnisses der Berufsbeiständin oder des Berufsbeistandes (Art. 421 Ziff. 3 ZGB);
+- 15b. Entlassung der Beiständin oder des Beistandes (Art. 422 und 423 ZGB);
+- 15c. Entbindung der Berufsbeiständin oder des Berufsbeistandes von der Pflicht, einen Schlussbericht und eine Schlussrechnung abzulegen (Art. 425 Abs. 1 Satz 2 ZGB);
+- 15d. Schlussberichts- und Schlussrechnungsprüfung und Genehmigung (Art. 425 Abs. 2 ZGB), Entlassung der Beiständin oder des Beistandes nach der Übertragung einer Massnahme, Entlassung aus dem Amt;
+- 16. …
+- 16a. Verfahren betreffend Übernahme und Übertragung einer bestehenden Massnahme (Art. 442 und 444 ZGB);
+- 16b. Anordnung einer Vertretung (Art. 449a ZGB);
 - 17. Gewährung des Akteneinsichtsrechts und entsprechende Einschränkung (Art. 449b ZGB);
-- 18. Meldung an das Zivilstandsamt bezüglich umfassender Beistandschaft und Vorsorgeauftrag (Art. 449c ZGB);
+- 18. …
+- 18a. Anordnung einer Vertretungsbeistandschaft für das ungeborene Kind zur Wahrung erbrechtlicher Ansprüche (Art. 544 Abs. 1<sup>bis</sup> ZGB);
 - 19. Antrag auf Anordnung eines Erbschaftsinventars (Art. 553 Abs. 1 Ziff. 3 ZGB);
-- 20. Einleitung der Übertragung der bestehenden Massnahme an die Behörde des neuen Wohnsitzes (Art. 442 und 444 ZGB);
-- 21. erbrechtlichen Aufgaben gemäss Artikel 9a Absatz 4 EG ZGB.
+- 20. …
+- 21. erbrechtliche Aufgaben gemäss Artikel 9a Absatz 4.
+
+<sup>6</sup> Im Übrigen kann das zuständige Mitglied im Einzelfall eine Entscheidung in Dreierbesetzung verlangen.
 
 ###### Art. 66 … <a id="art-66"></a>
 
@@ -423,15 +419,15 @@ Vom 07.05.1911 (Stand 01.07.2018)
 
 <sup>1</sup> Die im Kanton über eine Bewilligung zur selbstständigen Berufsausübung verfügenden Ärztinnen und Ärzte der Grundversorgung oder der Psychiatrie sowie die zuständige Ärztin oder der zuständige Arzt der überweisenden Einrichtung können eine fürsorgerische Unterbringung anordnen, jedoch höchstens für sechs Wochen.
 
-<sup>2</sup> Hält die ärztliche Leitung der Einrichtung eine längere Unterbringung für notwendig, stellt sie der Kindes- und Erwachsenenschutzbehörde einen begründeten Antrag. Diese entscheidet unverzüglich.
+<sup>2</sup> Halten sie eine längere Unterbringung für notwendig, stellen sie der Kindes- und Erwachsenenschutzbehörde einen begründeten Antrag. Diese entscheidet unverzüglich.
 
 <sup>3</sup> Zum Erlass eines vollstreckbaren Unterbringungsentscheides nach Artikel 427 Absatz 2 ZGB sind die Kindes- und Erwachsenenschutzbehörde oder Ärztinnen und Ärzte, die über einen Facharzttitel in Psychiatrie und Psychotherapie oder Kinder- und Jugendpsychiatrie und -psychotherapie verfügen, zuständig.
 
-<sup>4</sup> Für die Verlegung einer untergebrachten Person in eine andere Einrichtung ist kein neues Einweisungsverfahren erforderlich. Die Zuständigkeit für den Verlegungsentscheid richtet sich nach der Zuständigkeit für die Entlassung aus der Einrichtung. Beruht die Unterbringung auf einem Entscheid der Kindes- und Erwachsenenschutzbehörde, teilt die ärztliche Leitung der Einrichtung dieser die Verlegung mit.
+<sup>4</sup> Für die Verlegung einer untergebrachten Person in eine andere Einrichtung ist kein neues Einweisungsverfahren erforderlich. Die Zuständigkeit für den Verlegungsentscheid richtet sich nach der Zuständigkeit für die Entlassung aus der Einrichtung. Beruht die Unterbringung auf einem Entscheid der Kindes- und Erwachsenenschutzbehörde, teilt die Einrichtung dieser die Verlegung mit.
 
 <sup>5</sup> Jede fürsorgerische Unterbringung ist von der verfügenden Stelle der Kindes- und Erwachsenenschutzbehörde mitzuteilen.
 
-<sup>6</sup> Ist die Einrichtung nicht selbst für die Entlassung zuständig, stellt die ärztliche Leitung der Einrichtung der Kindes- und Erwachsenenschutzbehörde einen begründeten Entlassungsantrag, sobald die Voraussetzungen für die Unterbringung nicht mehr erfüllt sind. Diese entscheidet unverzüglich.
+<sup>6</sup> Ist die Einrichtung nicht selbst für die Entlassung zuständig, stellt die behandelnde Ärztin oder der behandelnde Arzt oder die behandelnde Psychiaterin oder der behandelnde Psychiater der Kindes- und Erwachsenenschutzbehörde einen begründeten Entlassungsantrag, sobald die Voraussetzungen für die Unterbringung nicht mehr erfüllt sind. Diese entscheidet unverzüglich.
 
 ###### 2.3.4.2b.2. Ambulante Massnahmen
 
@@ -453,10 +449,10 @@ Vom 07.05.1911 (Stand 01.07.2018)
 
 ###### Art. 66c <a id="art-66c"></a>
 
-<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde ordnet ambulante Massnahmen an, gestützt auf
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde ordnet ambulante Massnahmen an, gestützt auf:
 
-- a. einen begründeten Antrag der ärztlichen Leitung der Einrichtung, wenn diese für die Entlassung der betroffenen Person zuständig ist,
-- b. einen Bericht der ärztlichen Leitung der Einrichtung, wenn die Kindes- und Erwachsenenschutzbehörde für die Entlassung zuständig ist.
+- a. einen begründeten Antrag der behandelnden Ärztin oder des behandelnden Arztes oder der behandelnden Psychiaterin oder des behandelnden Psychiaters der Einrichtung, wenn diese für die Entlassung der betroffenen Person zuständig ist;
+- b. einen Bericht der behandelnden Ärztin oder des behandelnden Arztes oder der behandelnden Psychiaterin oder des behandelnden Psychiaters der Einrichtung, wenn die Kindes- und Erwachsenenschutzbehörde für die Entlassung zuständig ist.
 
 ###### Art. 66d <a id="art-66d"></a>
 
@@ -470,7 +466,7 @@ Vom 07.05.1911 (Stand 01.07.2018)
 
 ###### Art. 66e <a id="art-66e"></a>
 
-<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde stellt für jede Person, die aus der fürsorgerischen Unterbringung entlassen wird, eine angemessene Nachbetreuung sicher. Sie holt vorgängig einen Bericht der ärztlichen Leitung ein.
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde stellt für jede Person, die aus der fürsorgerischen Unterbringung entlassen wird, eine angemessene Nachbetreuung sicher. Sie holt vorgängig einen Bericht der behandelnden Ärztin oder des behandelnden Arztes oder der behandelnden Psychiaterin oder des behandelnden Psychiaters ein.
 
 <sup>2</sup> Die Nachbetreuung bezweckt die nachhaltige Stabilisierung des Gesundheitszustandes und die Vermeidung von Rückfällen.
 
@@ -482,7 +478,7 @@ Vom 07.05.1911 (Stand 01.07.2018)
 
 ###### Art. 67 <a id="art-67"></a>
 
-<sup>1</sup> Gegen Entscheide der Kindes- und Erwachsenenschutzbehörde und gegen ärztliche Verfügungen im Sinne von Artikel 66a Absätze 1 und 3 EG ZGB kann beim Verwaltungsgericht Beschwerde geführt werden (Art. 450 ZGB).
+<sup>1</sup> Gegen Entscheide der Kindes- und Erwachsenenschutzbehörde und gegen ärztliche Verfügungen im Sinne von Artikel 66a Absätze 1 und 3 kann beim Verwaltungsgericht Beschwerde geführt werden (Art. 450 ZGB).
 
 ###### 2.3.4.1c.2.
 
@@ -500,7 +496,13 @@ Vom 07.05.1911 (Stand 01.07.2018)
 
 <sup>1</sup> Die Meldepflicht gemäss Artikel 443 Absatz 2 ZGB obliegt auch den Verwandten in gerader Linie wie auch in Seitenlinie ersten und zweiten Grades.
 
-###### Art. 70–74 … <a id="art-70"></a> <a id="art-71"></a> <a id="art-72"></a> <a id="art-73"></a> <a id="art-74"></a>
+###### Art. 70 … <a id="art-70"></a>
+
+###### Art. 70a <a id="art-70a"></a>
+
+<sup>1</sup> Die Behörde kann die von einer bestehenden oder künftigen Kindes- oder Erwachsenenschutzmassnahme betroffenen Familien auffordern einen Familienrat durchzuführen.
+
+###### Art. 71–74 … <a id="art-71"></a> <a id="art-72"></a> <a id="art-73"></a> <a id="art-74"></a>
 
 ###### 2.3.4.2.2. Beistandspersonen
 
@@ -508,11 +510,11 @@ Vom 07.05.1911 (Stand 01.07.2018)
 
 ###### Art. 76 <a id="art-76"></a>
 
-<sup>1</sup> Als Beiständin oder Beistand kann jede natürliche Person ernannt werden, welche die für die vorgesehenen Aufgaben notwendigen persönlichen und fachlichen Voraussetzungen erfüllt (Art. 400 ZGB).
+<sup>1</sup> Als Beistandsperson kann jede natürliche Person ernannt werden, welche die für die vorgesehenen Aufgaben notwendigen persönlichen und fachlichen Voraussetzungen erfüllt (Art. 400 ZGB).
 
-<sup>2</sup> Betreuungs- und Verwaltungsmandate, welche die Kindes- und Erwachsenenschutzbehörde nicht einer geeigneten Privatperson gemäss Absatz 1 überträgt, können Berufsbeiständinnen und Berufsbeiständen übertragen werden.
+<sup>2</sup> Betreuungs- und Verwaltungsmandate, welche die Kindes- und Erwachsenenschutzbehörde nicht einer geeigneten Privatperson gemäss Absatz 1 überträgt, können Berufsbeistandspersonen übertragen werden.
 
-<sup>3</sup> Berufsbeiständinnen und Berufsbeistände werden nach den Bestimmungen des kantonalen Personalrechts angestellt, soweit sie nicht im Auftragsverhältnis arbeiten.
+<sup>3</sup> Berufsbeistandspersonen werden nach den Bestimmungen des kantonalen Personalrechts angestellt, soweit sie nicht im Auftragsverhältnis arbeiten.
 
 ##### 2.3.4.3.
 
@@ -524,7 +526,7 @@ Vom 07.05.1911 (Stand 01.07.2018)
 
 ###### Art. 85 <a id="art-85"></a>
 
-<sup>1</sup> Die Rechnung der Beiständin oder des Beistands muss alle Einnahmen und Ausgaben während der Rechnungsperiode enthalten, mit den erforderlichen Belegen versehen sein und den Bestand des verwalteten Vermögens ausweisen.
+<sup>1</sup> Die Rechnung der Beistandsperson muss alle Einnahmen und Ausgaben während der Rechnungsperiode enthalten, mit den erforderlichen Belegen versehen sein und den Bestand des verwalteten Vermögens ausweisen.
 
 ###### Art. 86–90 … <a id="art-86"></a> <a id="art-87"></a> <a id="art-88"></a> <a id="art-89"></a> <a id="art-90"></a>
 
@@ -532,11 +534,11 @@ Vom 07.05.1911 (Stand 01.07.2018)
 
 ###### Art. 91 <a id="art-91"></a>
 
-<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde legt die Entschädigung und den Spesenersatz der Beiständinnen und Beistände fest.
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde legt die Vergütung und den Spesenersatz der Beistandspersonen im Einzelfall fest (Art. 404 Abs. 2 ZGB).
 
 <sup>2</sup> Können Entschädigung und Spesenersatz nicht oder nur teilweise aus dem Vermögen der betroffenen Person bezahlt werden, so sind die Kosten vom Staat zu übernehmen.
 
-<sup>3</sup> Der Regierungsrat erlässt die weiteren erforderlichen Bestimmungen über die Berufsbeistandschaft, die Entschädigung der Beiständinnen und Beistände, sowie die Entschädigung der Vorsorgebeauftragten.
+<sup>3</sup> Der Regierungsrat erlässt die weiteren erforderlichen Bestimmungen über die Berufsbeistandschaft und über die Vergütungen der Beistandspersonen (Art. 404 Abs. 3 ZGB) sowie der Vorsorgebeauftragten (Art. 366 Abs. 1 ZGB).
 
 ###### Art. 92 <a id="art-92"></a>
 
@@ -580,7 +582,7 @@ Vom 07.05.1911 (Stand 01.07.2018)
 
 <sup>3</sup> Die letztwilligen Verfügungen und Erbverträge können bei der Einwohnerkontrolle der Gemeinde offen oder verschlossen abgegeben werden. Der Empfang ist zu bescheinigen. Über Ein- und Ausgang der Urkunden führt die Einwohnerkontrolle ein besonderes Verzeichnis. Sie ist für die richtige Aufbewahrung verantwortlich. Bei Wegzug aus der Gemeinde sollen hinterlegte letztwillige Verfügungen und Erbverträge den Berechtigten bei der Abmeldung mitgegeben werden. Bei Todesfällen sind sie der zuständigen Behörde zur Eröffnung einzureichen.
 
-<sup>4</sup> Vorsorgeaufträge können bei der Kindes- und Erwachsenenschutzbehörde hinterlegt werden (Art. 361 Abs. 3 ZGB).
+<sup>4</sup> …
 
 #### 2.4.4. Sicherung des Erbganges (Art. 551 ff. ZGB)
 
@@ -624,7 +626,7 @@ Vom 07.05.1911 (Stand 01.07.2018)
 
 ##### Art. 112 <a id="art-112"></a>
 
-<sup>1</sup> Jede Person, welche eine Erbschaft auszuschlagen beabsichtigt, hat dem Kantonsgerichtspräsidenten den Nachweis darüber zu leisten, dass sie erb berechtigt ist.
+<sup>1</sup> Jede Person, welche eine Erbschaft auszuschlagen beabsichtigt, hat dem Kantonsgerichtspräsidenten den Nachweis darüber zu leisten, dass sie erbberechtigt ist.
 
 <sup>2</sup> Für die gesetzlichen Erben erfolgt dieser Nachweis durch zivilstandsamtliche Akten, für die eingesetzten Erben durch Vorlage der Verfügungen des Erblassers.[^art_112-1]
 
@@ -640,7 +642,7 @@ Vom 07.05.1911 (Stand 01.07.2018)
 
 ##### Art. 114 <a id="art-114"></a>
 
-<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde oder ein von ihr bestellter Sachverwalter hat nach Eingang der Anzeige die Inventarisierung (Art. 581 ZGB) in der Regel binnen spätestens dreier Monate zu vollenden. Falls erforderlich, beauftragt sie einen Sachwalter zur Verwaltung der Erbschaft.
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde oder ein von ihr bestellter Sachwalter hat nach Eingang der Anzeige die Inventarisierung (Art. 581 ZGB) in der Regel binnen dreier Monate zu vollenden. Falls erforderlich, beauftragt sie einen Sachwalter zur Verwaltung der Erbschaft.
 
 ##### Art. 115 <a id="art-115"></a>
 
@@ -662,7 +664,7 @@ Vom 07.05.1911 (Stand 01.07.2018)
 
 ##### Art. 118 <a id="art-118"></a>
 
-<sup>1</sup> Die Bestimmung über das öffentliche Inventar (Art. 113-117 dieses Gesetzes) finden sinngemässe Anwendung auf den Rechnungsruf gemäss Artikel 592 ZGB.
+<sup>1</sup> Die Bestimmungen über das öffentliche Inventar (Art. 113–117) finden sinngemässe Anwendung auf den Rechnungsruf gemäss Artikel 592 ZGB.
 
 #### 2.4.7. Bescheinigung auf Auskunft
 
@@ -2383,3 +2385,68 @@ LB 4 1
 | 04.05.2014 | 01.09.2014 | Art. 32a Abs. 2 | aufgehoben | SBE 2014 41 |
 | 07.05.2017 | 01.07.2018 | Art. 38 Abs. 2 | geändert | SBE 2017 16 |
 | 07.05.2017 | 01.07.2018 | Art. 227 Abs. 1, 2. | geändert | SBE 2018 05 |
+| 05.05.2019 | 01.07.2019 | Art. 9a Abs. 2a | eingefügt | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 9a Abs. 4 | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Titel 2.2.1a. | eingefügt | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 28a | eingefügt | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 49 | aufgehoben | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 50 | aufgehoben | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 53a | aufgehoben | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 63 | aufgehoben | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 63b Abs. 2 | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 63b Abs. 3 | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 63ba | aufgehoben | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 63bc Abs. 1 | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 63c Abs. 1 | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 63c Abs. 2 | aufgehoben | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 63d Abs. 1 | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 64 Abs. 1 | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 65 Abs. 1 | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 65 Abs. 2, 1. | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 65 Abs. 2, 2. | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 65 Abs. 4 | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 65 Abs. 5 | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 65 Abs. 5, 3. | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 65 Abs. 5, 4. | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 65 Abs. 5, 6. | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 65 Abs. 5, 6a. | eingefügt | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 65 Abs. 5, 7. | aufgehoben | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 65 Abs. 5, 7a. | eingefügt | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 65 Abs. 5, 7b. | eingefügt | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 65 Abs. 5, 7c. | eingefügt | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 65 Abs. 5, 7d. | eingefügt | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 65 Abs. 5, 10. | aufgehoben | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 65 Abs. 5, 11. | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 65 Abs. 5, 13. | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 65 Abs. 5, 15. | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 65 Abs. 5, 15a. | eingefügt | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 65 Abs. 5, 15b. | eingefügt | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 65 Abs. 5, 15c. | eingefügt | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 65 Abs. 5, 15d. | eingefügt | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 65 Abs. 5, 16. | aufgehoben | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 65 Abs. 5, 16a. | eingefügt | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 65 Abs. 5, 16b. | eingefügt | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 65 Abs. 5, 18. | aufgehoben | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 65 Abs. 5, 18a. | eingefügt | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 65 Abs. 5, 20. | aufgehoben | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 65 Abs. 5, 21. | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 65 Abs. 6 | eingefügt | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 66a Abs. 2 | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 66a Abs. 4 | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 66a Abs. 6 | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 66c Abs. 1 | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 66c Abs. 1, a. | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 66c Abs. 1, b. | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 66e Abs. 1 | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 67 Abs. 1 | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 70a | eingefügt | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 76 Abs. 1 | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 76 Abs. 2 | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 76 Abs. 3 | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 85 Abs. 1 | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 91 Abs. 1 | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 91 Abs. 3 | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 104a Abs. 4 | aufgehoben | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 112 Abs. 1 | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 114 Abs. 1 | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.07.2019 | Art. 118 Abs. 1 | geändert | SBE 2019 16 |
