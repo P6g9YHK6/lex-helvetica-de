@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [170](170%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20Gerichte%20%28Gerichtsorganisationsgesetz%2C%20GOG%29.md) | Gesetz über die Organisation der Gerichte | Gerichtsorganisationsgesetz, GOG | 2006-08-01 | 2019-04-01 ([BL 2018.069](https://bl.clex.ch/api/de/change_documents/file_dictionaries/514/pdf_file)) |
 | [170.1](170.1%20Dekret%20zum%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20Gerichte%20%28Gerichtsorganisationsdekret%2C%20GOD%29.md) | Dekret zum Gesetz über die Organisation der Gerichte | Gerichtsorganisationsdekret, GOD | 2006-04-01 | 2019-01-01 ([BL 2018.069](https://bl.clex.ch/api/de/change_documents/file_dictionaries/514/pdf_file)) |
 | [170.111](170.111%20Reglement%20%C3%BCber%20die%20Gerichtsverwaltung.md) | Reglement über die Gerichtsverwaltung |  | 2004-05-01 | 2019-06-01 ([BL 2020.060](https://bl.clex.ch/api/de/change_documents/file_dictionaries/671/pdf_file)) |
+| [170.112](170.112%20Reglement%20%C3%BCber%20die%20Fallzuteilung%20an%20den%20Gerichten%20des%20Kantons%20Basel-Landschaft%20%28GOR%29.md) | Reglement über die Fallzuteilung an den Gerichten des Kantons Basel-Landschaft | GOR | 2019-07-01 | 2019-07-01 |
 | [170.31](170.31%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Gerichte%20%28Geb%C3%BChrentarif%2C%20GebT%29.md) | Verordnung über die Gebühren der Gerichte | Gebührentarif, GebT | 2004-07-01 | 2019-02-01 ([BL 2018.089](https://bl.clex.ch/api/de/change_documents/file_dictionaries/516/pdf_file)) |
 | [175](175%20Verwaltungsverfahrensgesetz%20Basel-Landschaft%20%28VwVG%20BL%29.md) | Verwaltungsverfahrensgesetz Basel-Landschaft | VwVG BL | 2005-01-01 | 2012-01-01 |
 | [175.11](175.11%20Verordnung%20zum%20Verwaltungsverfahrensgesetz%20Basel-Landschaft%20%28Vo%20VwVG%20BL%29.md) | Verordnung zum Verwaltungsverfahrensgesetz Basel-Landschaft | Vo VwVG BL | 2005-01-01 | 2018-01-01 ([BL 2017.086](https://bl.clex.ch/api/de/change_documents/file_dictionaries/422/pdf_file)) |
