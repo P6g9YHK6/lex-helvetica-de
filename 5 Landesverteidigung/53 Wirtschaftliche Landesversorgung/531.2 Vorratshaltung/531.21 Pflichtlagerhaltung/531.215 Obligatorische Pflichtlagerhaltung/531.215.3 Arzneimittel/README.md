@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [531.215.31](531.215.31%20Verordnung%20%C3%BCber%20die%20Pflichtlagerhaltung%20von%20Arzneimitteln.md) | Verordnung vom 10. Mai 2017 über die Pflichtlagerhaltung von Arzneimitteln |  | 2017-06-01 | 2017-06-01 ([AS 2017 3173](https://fedlex.data.admin.ch/eli/oc/2017/312)) |
+| [531.215.311](531.215.311%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Pflichtlagerhaltung%20von%20Arzneimitteln.md) | Verordnung des WBF vom 20. Mai 2019 über die Pflichtlagerhaltung von Arzneimitteln |  | 2019-07-01 | 2019-07-01 ([AS 2019 1911](https://fedlex.data.admin.ch/eli/oc/2019/351)) |
