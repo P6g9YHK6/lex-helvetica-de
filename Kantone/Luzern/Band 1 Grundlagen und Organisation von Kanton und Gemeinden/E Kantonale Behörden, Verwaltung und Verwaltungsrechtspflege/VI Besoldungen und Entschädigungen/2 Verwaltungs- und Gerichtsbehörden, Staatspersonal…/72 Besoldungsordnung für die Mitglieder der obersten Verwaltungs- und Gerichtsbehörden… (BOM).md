@@ -4,7 +4,7 @@ nr: "72"
 title: "Besoldungsordnung für die Mitglieder der obersten Verwaltungs- und Gerichtsbehörden und für den Staatsschreiber"
 short: "BOM"
 link: "https://srl.lu.ch/app/de/texts_of_law/72"
-version_date: "2013-06-01"
+version_date: "2019-07-01"
 type: "Anderes"
 adopted: "1989-09-11"
 in_force_since: "2003-01-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Besoldungsordnung für die Mitglieder der obersten Verwaltungs- und Gerichtsbehörden und für den Staatsschreiber
 
-vom 11.09.1989 (Stand 01.06.2013)
+vom 11.09.1989 (Stand 01.07.2019)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -59,11 +59,20 @@ beschliesst:
 
 <sup>1</sup> Im ersten Amtsjahr richtet sich die Besoldung nach dem niedrigsten Prozentwert des Besoldungsmaximums der jeweils geltenden Besoldungsordnung für das Staatspersonal.
 
-<sup>2</sup> Danach erfolgt jährlich auf Beginn des Kalenderjahres eine Erhöhung der Besoldung um einen Prozentwert des Besoldungsmaximums der jeweils geltenden Besoldungsordnung für das Staatspersonal bis zum Erreichen des maximalen Prozentsatzes nach acht Amtsjahren.
+<sup>2</sup> Danach erfolgt jährlich auf den 1. März eine Erhöhung der Besoldung um einen Prozentwert des Besoldungsmaximums der jeweils geltenden Besoldungsordnung für das Staatspersonal bis zum Erreichen des maximalen Prozentsatzes nach acht Amtsjahren.
 
-## § 6 Sozialzulagen und Dienstaltersgeschenk <a id="art-6"></a>
+## § 5c Besoldungsanspruch bei Arbeitsunfähigkeit <a id="art-5c"></a>
 
-<sup>1</sup> Für die Sozialzulagen und das Dienstaltersgeschenk gelten die Bestimmungen für das Staatspersonal.
+<sup>1</sup> Die Fortzahlung der Besoldung bei vorübergehender oder dauernder Arbeitsunfähigkeit richtet sich nach den §§ 23 und 24 der Verordnung zum Personalgesetz (Personalverordnung, PVO) vom 24. September 2002[^art_5c-1].
+
+<sup>2</sup> Der Anspruch auf Fortzahlung der Besoldung oder die Entschädigung wird um die Höhe allfälliger Sonderleistungen des Kantons gemäss dem Grossratsbeschluss über die Pensionsordnung der Mitglieder der obersten Verwaltungs- und Gerichtsbehörden sowie des Staatsschreibers (Magistratenpensionsordnung) vom 31. März 2003[^art_5c-2] gekürzt. Taggeld- und Rentenleistungen von in- und ausländischen Sozialversicherern sind von den Anspruchsberechtigten geltend zu machen und fallen an den Kanton. Sie können mit der Besoldung verrechnet werden, sofern sie bereits ausbezahlt worden sind.
+
+[^art_5c-1]: SRL Nr. [52](https://srl.lu.ch/data/52/de)
+[^art_5c-2]: SRL Nr. [130](https://srl.lu.ch/data/130/de)
+
+## § 6 Sozialzulagen, Dienstaltersgeschenk und Leistungen im Todesfall <a id="art-6"></a>
+
+<sup>1</sup> Für die Sozialzulagen, das Dienstaltersgeschenk und die Leistungen im Todesfall gelten die Bestimmungen für das Staatspersonal.
 
 ## § 7 Aufhebung eines Erlasses <a id="art-7"></a>
 
@@ -91,3 +100,7 @@ K 1989 1734 | G 1989 318
 | 14.05.2012 | 01.06.2013 | § 4 | geändert | G 2012 205 |
 | 14.05.2012 | 01.06.2013 | § 5 | aufgehoben | G 2012 205 |
 | 04.11.2013 | 01.06.2013 | § 4 Abs. 3 | eingefügt | G 2013 585 |
+| 18.06.2019 | 01.07.2019 | § 5b Abs. 2 | geändert | G 2019-024 |
+| 18.06.2019 | 01.07.2019 | § 5c | eingefügt | G 2019-024 |
+| 18.06.2019 | 01.07.2019 | § 6 | Titel geändert | G 2019-024 |
+| 18.06.2019 | 01.07.2019 | § 6 Abs. 1 | geändert | G 2019-024 |
