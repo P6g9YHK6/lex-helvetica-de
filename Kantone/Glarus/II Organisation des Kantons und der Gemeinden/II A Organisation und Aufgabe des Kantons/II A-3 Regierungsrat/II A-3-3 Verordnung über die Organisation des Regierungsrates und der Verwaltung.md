@@ -4,7 +4,7 @@ nr: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 short: "Regierungs- und Verwaltungsorganisationsverordnung; RVOV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.3.3"
-version_date: "2019-01-01"
+version_date: "2019-07-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.01.2019)
+Vom 21.03.2006 (Stand 01.07.2019)
 
 Der Regierungsrat,
 
@@ -618,7 +618,7 @@ verordnet:
   - 0.4. Kommission für Behindertenbauten
   - 1. Abteilung Kindes- und Erwachsenenschutz
   - 1.1. Kindes- und Erwachsenenschutz
-  - 1.2. Erbschaftswesen
+  - 1.2. Erbschaft
   - 2. Abteilung Soziale Dienste
   - 2.1. Sozialhilfe (bildet das Grundangebot und wird in drei Stützpunkten Nord, Mitte, Süd angeboten)
   - 2.2. Alimentenhilfe
@@ -652,6 +652,7 @@ verordnet:
   - 1.1. Gewerbepolizei
   - 1.2. Messwesen
   - 1.3. Justizvollzug
+  - 1.4. Gefängnis
   - 2. Abteilung Migration und Passbüro
   - 3. Strassenverkehrs- und Schifffahrtsamt
   - 4. Betreibungs- und Konkursamt
@@ -731,3 +732,5 @@ SBE IX/6 318
 | 18.12.2018 | 01.01.2019 | Art. A2-6 Abs. 1, a., 0.2. | eingefügt | SBE 2018 51 |
 | 18.12.2018 | 01.01.2019 | Art. A2-6 Abs. 1, d., 5. | geändert | SBE 2018 51 |
 | 18.12.2018 | 01.01.2019 | Art. A2-6 Abs. 1, d., 5.1. | eingefügt | SBE 2018 51 |
+| 18.06.2019 | 01.07.2019 | Art. A2-5 Abs. 1, c., 1.2. | geändert | SBE 2019 11 |
+| 25.06.2019 | 01.07.2019 | Art. A2-6 Abs. 1, d., 1.4. | eingefügt | SBE 2019 13 |
