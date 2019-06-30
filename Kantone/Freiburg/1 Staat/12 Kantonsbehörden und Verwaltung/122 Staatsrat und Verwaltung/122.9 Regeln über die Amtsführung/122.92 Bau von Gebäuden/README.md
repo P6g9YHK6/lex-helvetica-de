@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [122.92.12](122.92.12%20Reglement%20%C3%BCber%20die%20staatlichen%20Baukommissionen.md) | Reglement über die staatlichen Baukommissionen |  | 2003-01-01 | 2003-01-01 |
+| [122.92.12](122.92.12%20Reglement%20%C3%BCber%20die%20staatlichen%20Baukommissionen.md) | Reglement über die staatlichen Baukommissionen |  | 2003-01-01 | 2019-07-01 |
