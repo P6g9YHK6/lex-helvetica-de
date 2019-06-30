@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -26,4 +26,3 @@
 | [821.0.51](821.0.51%20Verordnung%20%C3%BCber%20die%20Inbetriebnahme%20schwerer%20technischer%20und%20anderer%20spitzenmedizinischer%E2%80%A6.md) | Verordnung über die Inbetriebnahme schwerer technischer und anderer spitzenmedizinischer Ausrüstungen |  | 2016-03-14 | 2018-01-01 ([FR 2017_112](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5051/pdf_file)) |
 | [821.0.61](821.0.61%20Verordnung%20%C3%BCber%20den%20Tarif%20der%20Geb%C3%BChren%20im%20Zusammenhang%20mit%20der%20Anwendung%20des%20Gesundheitsgesetzes.md) | Verordnung über den Tarif der Gebühren im Zusammenhang mit der Anwendung des Gesundheitsgesetzes |  | 2011-07-01 | 2013-01-01 ([FR 2012_115](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3575/pdf_file)) |
 | [821.0.81](821.0.81%20Verordnung%20%C3%BCber%20die%20schul%C3%A4rztliche%20Betreuung%20im%20Kindergarten.md) | Verordnung über die schulärztliche Betreuung im Kindergarten |  | 2004-09-01 | 2008-01-01 ([FR 2007_117](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1101/pdf_file)) |
-| [821.0.82](821.0.82%20Verordnung%20%C3%BCber%20die%20schul%C3%A4rztliche%20Betreuung%20in%20der%20Primarschule.md) | Verordnung über die schulärztliche Betreuung in der Primarschule |  | 2005-02-01 | 2006-09-01 |
