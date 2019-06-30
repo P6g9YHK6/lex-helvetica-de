@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [414.205.4](414.205.4%20Richtlinien%20des%20Hochschulrates%20f%C3%BCr%20die%20Umsetzung%20der%20Erkl%C3%A4rung%E2%80%A6%20%28Bologna-Richtlinien%20FH%20und%20PH%29.md) | Richtlinien des Hochschulrates vom 28. Mai 2015 für die Umsetzung der Erklärung von Bologna an den Fachhochschulen und den pädagogischen Hochschulen (Bologna-Richtlinien FH und PH) |  | 2015-01-01 | 2015-01-01 ([AS 2015 1631](https://fedlex.data.admin.ch/eli/oc/2015/323)) |
 | [414.205.5](414.205.5%20Verordnung%20des%20Hochschulrates%20%C3%BCber%20die%20Gew%C3%A4hrung%20von%20festen%20Beitr%C3%A4gen%20an%20Hochschulinstitutionen.md) | Verordnung des Hochschulrates vom 25. Februar 2016 über die Gewährung von festen Beiträgen an Hochschulinstitutionen |  | 2017-01-01 | 2017-01-01 ([AS 2016 4857](https://fedlex.data.admin.ch/eli/oc/2016/779)) |
 | [414.205.6](414.205.6%20Verordnung%20des%20Schweizerischen%20Akkreditierungsrats%20%C3%BCber%20die%20Geb%C3%BChren%E2%80%A6%20%28Geb%C3%BChrenverordnung%20SAR%2C%20GebV-SAR%29.md) | Verordnung vom 23. März 2018 des Schweizerischen Akkreditierungsrats über die Gebühren für die Akkreditierungsverfahren und für Leistungen im Auftrag Dritter (Gebührenverordnung SAR, GebV-SAR) | GebV-SAR | 2018-07-01 | 2018-07-01 ([AS 2018 2349](https://fedlex.data.admin.ch/eli/oc/2018/336)) |
+| [414.207.2](414.207.2%20Verordnung%20der%20Schweizerischen%20Hochschulkonferenz%20%C3%BCber%20die%20Ermittlung%E2%80%A6%20%28Referenzkostenverordnung%20SHK%29.md) | Verordnung vom 20. Mai 2019 der Schweizerischen Hochschulkonferenz über die Ermittlung des Bedarfs an öffentlichen Finanzmitteln für die Hochschulen (Referenzkostenverordnung SHK) |  | 2019-07-01 | 2019-07-01 ([AS 2019 1813](https://fedlex.data.admin.ch/eli/oc/2019/337)) |
