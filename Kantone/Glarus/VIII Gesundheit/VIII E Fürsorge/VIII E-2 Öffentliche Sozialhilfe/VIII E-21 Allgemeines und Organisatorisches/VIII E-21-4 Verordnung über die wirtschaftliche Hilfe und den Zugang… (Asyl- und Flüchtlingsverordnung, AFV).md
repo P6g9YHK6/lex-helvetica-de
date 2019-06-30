@@ -4,7 +4,7 @@ nr: "VIII E/21/4"
 title: "Verordnung über die wirtschaftliche Hilfe und den Zugang zum Arbeitsmarkt im Asyl- und Flüchtlingsbereich"
 short: "Asyl- und Flüchtlingsverordnung, AFV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.21.4"
-version_date: "2019-03-01"
+version_date: "2019-07-01"
 type: "Verordnung"
 adopted: "2016-09-20"
 in_force_since: "2016-10-01"
@@ -15,17 +15,18 @@ source_format: "lexwork"
 
 (Asyl- und Flüchtlingsverordnung, AFV)
 
-Vom 20.09.2016 (Stand 01.03.2019)
+Vom 20.09.2016 (Stand 01.07.2019)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 12 der Bundesverfassung der Schweizerischen Eidgenossenschaft[^preamble-1] und Artikel 43, 75 und 80 ff. des Asylgesetzes[^preamble-2] sowie auf Artikel 24a Absatz 4 des Sozialhilfegesetzes[^preamble-3],
+gestützt auf Artikel 12 der Bundesverfassung der Schweizerischen Eidgenossenschaft[^preamble-1], Artikel 85a und 86 des Ausländer- und Integrationsgesetzes[^preamble-2] und Artikel 43, 61, 75 und 80 ff. des Asylgesetzes[^preamble-3] sowie auf Artikel 24a Absatz 4 des Sozialhilfegesetzes[^preamble-4],
 
 erlässt:
 
 [^preamble-1]: SR 101
-[^preamble-2]: SR 142.31
-[^preamble-3]: GS [VIII E/21/3](https://gesetze.gl.ch/data/VIII-E.21.3/de)
+[^preamble-2]: SR 142.20
+[^preamble-3]: SR 142.31
+[^preamble-4]: GS [VIII E/21/3](https://gesetze.gl.ch/data/VIII-E.21.3/de)
 
 ## 1. Allgemeine Bestimmungen
 
@@ -35,7 +36,13 @@ erlässt:
 
 ### Art. 2 Geltungsbereich <a id="art-2"></a>
 
-<sup>1</sup> Diese Verordnung gilt für Asyl suchende Personen, schutzbedürftige Personen, Personen mit rechtskräftigem negativem Asylentscheid und für vorläufig aufgenommene Personen.
+<sup>1</sup> Diese Verordnung gilt für:
+
+- a. Asyl suchende Personen;
+- b. schutzbedürftige Personen;
+- c. Personen mit rechtskräftigem negativem Asylentscheid;
+- d. vorläufig aufgenommene Personen;
+- e. vorläufig aufgenommene und anerkannte Flüchtlinge.
 
 ## 2. Wirtschaftliche Hilfe
 
@@ -43,9 +50,18 @@ erlässt:
 
 <sup>1</sup> Personen mit rechtskräftigem negativem Asylentscheid haben Anspruch auf minimale Nothilfe.
 
-<sup>2</sup> Asyl suchende Personen, schutzbedürftige Personen und vorläufig aufgenommene Personen mit weniger als sieben Jahren Aufenthalt in der Schweiz haben Anspruch auf reduzierte Sozialhilfe.
+<sup>2</sup> Anspruch auf reduzierte Sozialhilfe besteht für:
 
-<sup>3</sup> Vorläufig aufgenommene Personen mit mehr als sieben Jahren Aufenthalt, Flüchtlinge und Lernende aus dem Asylbereich haben Anspruch auf reguläre Sozialhilfe.
+- a. Asyl suchende Personen;
+- b. schutzbedürftige Personen;
+- c. vorläufig aufgenommene Personen mit weniger als sieben Jahren Aufenthalt in der Schweiz;
+- d. vorläufig aufgenommene und anerkannte Flüchtlinge während der ersten sechs Monate des Aufenthalts im Kanton Glarus.
+
+<sup>3</sup> Anspruch auf reguläre Sozialhilfe besteht für:
+
+- a. vorläufig aufgenommene Personen mit mehr als sieben Jahren Aufenthalt in der Schweiz;
+- b. vorläufig aufgenommene und anerkannte Flüchtlinge mit mehr als sechs Monaten Aufenthalt im Kanton Glarus;
+- c. Lernende aus dem Asylbereich.
 
 ### Art. 4 Minimale Nothilfe <a id="art-4"></a>
 
@@ -76,6 +92,10 @@ erlässt:
 
 <sup>1</sup> Zur Sicherung der Beiträge für die Prämien der obligatorischen Krankenversicherung, der Franchise und des Selbstbehalts sowie für allfällige Mietkosten haben erwerbstätige Asyl suchende Personen, schutzbedürftige Personen und vorläufig aufgenommene Personen mit weniger als sieben Jahren Aufenthalt in der Schweiz künftige Lohnforderungen gegenüber der zuständigen Stelle abzutreten.
 
+### Art. 7a Krankenversicherung <a id="art-7a"></a>
+
+<sup>1</sup> Das Departement bestimmt für Asyl suchende Personen, schutzbedürftige Personen und für vorläufig aufgenommene Personen die Krankenversicherung.
+
 ### Art. 8 Rückerstattung <a id="art-8"></a>
 
 <sup>1</sup> Die Rückerstattungspflicht richtet sich sinngemäss nach Artikel 32 Sozialhilfegesetz und gilt für den Zeitraum kantonaler finanzieller Zuständigkeit.
@@ -88,9 +108,9 @@ erlässt:
 
 ### Art. 10 Zuständigkeiten <a id="art-10"></a>
 
-<sup>1</sup> Für die Gewährung wirtschaftlicher Hilfe ist die Fachstelle Asylwesen zuständig. Vorbehalten bleiben die Zuständigkeiten der Abteilung Migration im Bereich des Vollzugs der Nothilfe und gemäss Absatz 2.
+<sup>1</sup> Für die Gewährung wirtschaftlicher Hilfe ist die Fachstelle Asylwesen zuständig. Vorbehalten bleiben die Zuständigkeiten der Abteilung Migration im Bereich des Vollzugs der Nothilfe und diejenigen der Abteilung Soziale Dienste gemäss Absatz 2.
 
-<sup>2</sup> Für die Gewährung wirtschaftlicher Hilfe an vorläufig aufgenommene Personen mit mehr als sieben Jahren Aufenthalt, vorläufig aufgenommene Flüchtlinge und Flüchtlinge ist die Abteilung Soziale Dienste zuständig.
+<sup>2</sup> Für die Gewährung wirtschaftlicher Hilfe an vorläufig aufgenommene Personen mit mehr als sieben Jahren Aufenthalt in der Schweiz sowie an vorläufig aufgenommene und anerkannte Flüchtlinge mit mehr als sechs Monaten Aufenthalt im Kanton Glarus ist die Abteilung Soziale Dienste zuständig.
 
 ## 3. Zugang zum Arbeitsmarkt
 
@@ -106,7 +126,7 @@ erlässt:
 
 ### Art. 12 Bewilligungspflicht <a id="art-12"></a>
 
-<sup>1</sup> Die Aufnahme einer Erwerbstätigkeit ist bewilligungspflichtig.
+<sup>1</sup> Die Aufnahme einer Erwerbstätigkeit für Asyl suchende Personen, schutzbedürftige Personen und Personen mit rechtskräftigem negativen Asylentscheid ist bewilligungspflichtig.
 
 <sup>2</sup> Der Bewilligungspflicht unterliegen des Weiteren:
 
@@ -114,57 +134,48 @@ erlässt:
 - b. Änderungen des Arbeitsumfangs;
 - c. Verlängerungen der Anstellung bei demselben Arbeitgeber.
 
-### Art. 13 Inländervorrang <a id="art-13"></a>
+<sup>3</sup> Den Zugang zum Arbeitsmarkt für vorläufig aufgenommene Personen und Flüchtlinge sowie anerkannte Flüchtlinge regelt die Bundesgesetzgebung abschliessend.
 
-<sup>1</sup> Im Verfahren um die Erteilung von Arbeitsbewilligungen gilt ein Vorrang für stellensuchende Staatsangehörige der Schweiz, der Europäischen Union (EU), der Europäischen Freihandelsassoziation (EFTA) sowie von in der Schweiz niedergelassenen Personen.
-
-<sup>2</sup> Im Weiteren werden Arbeitsbewilligungen mit folgender Priorität erteilt:
-
-- a. Personen mit einer Aufenthaltsbewilligung (Ausweis B) und vorläufig aufgenommene Flüchtlinge;
-- b. vorläufig aufgenommene Personen;
-- c. schutzbedürftige Personen;
-- d. Asyl suchende Personen.
+### Art. 13 … <a id="art-13"></a>
 
 ### Art. 14 Arbeitsbewilligung für Personen ohne Anspruch <a id="art-14"></a>
 
-<sup>1</sup> Asyl suchende Personen, schutzbedürftige Personen und vorläufig aufgenommene Ausländer haben keinen Anspruch auf die Erteilung einer Arbeitsbewilligung.
+<sup>1</sup> Asyl suchende Personen und schutzbedürftige Personen haben keinen Anspruch auf die Erteilung einer Arbeitsbewilligung.
 
-<sup>2</sup> Asyl suchenden und schutzbedürftigen Personen kann während eines hängigen Asylverfahrens für die Zeit ab dem siebten Monat nach der Einreise eine Arbeitsbewilligung erteilt werden. Die Bewilligung wird nur für Mangelberufe und in der Regel befristet auf sechs Monate ausgestellt. Ausnahmsweise kann eine maximale Frist von elf Monaten festgesetzt werden.
+<sup>2</sup> Asyl suchenden und schutzbedürftigen Personen kann während eines hängigen Asylverfahrens für die Zeit ab dem siebten Monat nach der Einreise eine Arbeitsbewilligung erteilt werden. Die Bewilligung wird nur für Berufe nach Artikel 16 und in der Regel befristet auf sechs Monate ausgestellt. Ausnahmsweise kann eine maximale Frist von elf Monaten festgesetzt werden.
 
-<sup>3</sup> Vorläufig aufgenommenen Personen kann eine Arbeitsbewilligung für alle Berufe und für maximal zwölf Monate erteilt werden. Um eine allfällige Verlängerung muss vor Ablauf der Bewilligung nachgesucht werden.
-
-<sup>4</sup> Bis zum 60. Monat seit der Einreise ist die Erteilung einer Arbeitsbewilligung zusätzlich von einer Einzelfallprüfung und der Arbeitsmarktlage abhängig zu machen. Es können damit Auflagen und Bedingungen verbunden werden, insbesondere hinsichtlich einer orts- und branchenüblichen Entlöhnung oder der Einhaltung anderer Arbeits- oder Anstellungsbedingungen.
+<sup>3–4</sup> …
 
 ### Art. 15 Erlöschen der Arbeitsbewilligung <a id="art-15"></a>
 
 <sup>1</sup> Die einmal erteilte Arbeitsbewilligung erlischt:
 
 - a. bei einem Verlust der Arbeitsstelle;
-- b. nach einer rechtskräftigen Aufhebung der vorläufigen Aufnahme sowie mit Ablauf der mit dem rechtskräftigen negativen Ausgang des Asylverfahrens festgesetzten Ausreisefrist, und zwar unabhängig davon, ob ein ausserordentliches Rechtsmittel oder ein Rechtsbehelf ergriffen oder die Wegweisung ausgesetzt worden ist.
+- b. mit Ablauf der mit dem rechtskräftigen negativen Ausgang des Asylverfahrens festgesetzten Ausreisefrist, und zwar unabhängig davon, ob ein ausserordentliches Rechtsmittel oder ein Rechtsbehelf ergriffen oder die Wegweisung ausgesetzt worden ist.
 
 <sup>2</sup> Von einem Verlust der Arbeitsstelle betroffene Asyl suchende und schutzbedürftige Personen gelten als nicht vermittlungsfähig. Sie sind namentlich nicht berechtigt eine andere Arbeit anzunehmen und sie haben keinen Anspruch auf Arbeitslosenentschädigung.
 
-### Art. 16 Mangelberufe <a id="art-16"></a>
+### Art. 16 Zugelassene Berufe <a id="art-16"></a>
 
-<sup>1</sup> Als Mangelberufe gelten Anstellungen in folgenden Branchen:
+<sup>1</sup> Asyl suchenden Personen, schutzbedürftigen Personen und Personen mit rechtskräftigem negativen Asylentscheid kann für Berufe in folgenden Branchen eine Bewilligung erteilt werden:
 
 - a. Spitäler, Heime (nur Pflege, Reinigungsdienst und Küche);
 - b. Gastgewerbe, Kantinen;
 - c. Landwirtschaft, Forstwirtschaft, Sägereien;
 - d. Abfallentsorgung;
-- e. Wäschereien, Chemische Reinigungen;
+- e. Wäschereien, Chemische Reinigungen.
 
 <sup>2</sup> Durch die Arbeitsmarktbehörde bewilligte Beschäftigungsprogramme werden im Sinne von Absatz 1 behandelt.
 
-<sup>3</sup> Im Bereich der Mangelberufe zu besetzende Stellen sind mindestens einen Monat bevor das Gesuch eingereicht wird beim zuständigen Regionalen Arbeitsvermittlungszentrum (RAV) zu melden und auszuschreiben.
+<sup>3</sup> Zu besetzende Stellen sind mindestens einen Monat bevor das Gesuch eingereicht wird beim zuständigen Regionalen Arbeitsvermittlungszentrum (RAV) zu melden und auszuschreiben.
 
 ### Art. 17 Gesuch, Eröffnung <a id="art-17"></a>
 
-<sup>1</sup> Der Arbeitgeber hat das Gesuch um Erteilung einer Arbeitsbewilligung der Arbeitsmarktbehörde einzureichen.
+<sup>1</sup> Der Arbeitgeber hat das Gesuch um Erteilung einer Arbeitsbewilligung nach Artikel 16 der Arbeitsmarktbehörde einzureichen.
 
 <sup>2</sup> Dem erstmaligen Antrag ist das Gesuchsformular Ausländerbewilligung, der Ausländerausweis im Original und der gegenseitig unterzeichnete Arbeitsvertrag beizulegen.
 
-<sup>3</sup> Betrifft das Gesuch eine Asyl suchende oder eine schutzbedürftige Person sind mit dem Gesuch die Bestätigung der Stellenmeldung beim RAV, Kopien der Inserate und die Bewerberliste inklusive Beurteilung, Bewertung und Ablehnungsgründe beizulegen.
+<sup>3</sup> Dem Gesuch ist die Bestätigung der Stellenmeldung beim RAV, Kopien der Inserate und die Bewerberliste inklusive Beurteilung, Bewertung und Ablehnungsgründe beizulegen.
 
 <sup>4</sup> Der Entscheid ist dem gesuchstellenden Arbeitgeber schriftlich zu eröffnen.
 
@@ -198,3 +209,36 @@ SBE 2016 26
 | 20.09.2016 | 01.10.2016 | Erlass | Erstfassung | SBE 2016 26 |
 | 19.12.2017 | 01.01.2018 | Art. 14 Abs. 4 | geändert | SBE 2017 36 |
 | 13.11.2018 | 01.03.2019 | Art. 10 Abs. 1 | geändert | SBE 2018 36 |
+| 26.03.2019 | 01.07.2019 | Ingress | geändert | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 2 Abs. 1 | geändert | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 2 Abs. 1, a. | eingefügt | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 2 Abs. 1, b. | eingefügt | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 2 Abs. 1, c. | eingefügt | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 2 Abs. 1, d. | eingefügt | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 2 Abs. 1, e. | eingefügt | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 3 Abs. 2 | geändert | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 3 Abs. 2, a. | eingefügt | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 3 Abs. 2, b. | eingefügt | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 3 Abs. 2, c. | eingefügt | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 3 Abs. 2, d. | eingefügt | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 3 Abs. 3 | geändert | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 3 Abs. 3, a. | eingefügt | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 3 Abs. 3, b. | eingefügt | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 3 Abs. 3, c. | eingefügt | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 7a | eingefügt | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 10 Abs. 1 | geändert | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 10 Abs. 2 | geändert | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 12 Abs. 1 | geändert | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 12 Abs. 3 | eingefügt | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 13 | aufgehoben | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 14 Abs. 1 | geändert | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 14 Abs. 2 | geändert | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 14 Abs. 3 | aufgehoben | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 14 Abs. 4 | aufgehoben | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 15 Abs. 1, b. | geändert | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 16 | Sachüberschrift geänd. | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 16 Abs. 1 | geändert | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 16 Abs. 1, e. | geändert | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 16 Abs. 3 | geändert | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 17 Abs. 1 | geändert | SBE 2019 07 |
+| 26.03.2019 | 01.07.2019 | Art. 17 Abs. 3 | geändert | SBE 2019 07 |
