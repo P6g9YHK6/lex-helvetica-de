@@ -1,18 +1,18 @@
 ---
 canton: "LU"
 nr: "546a"
-title: "Reglement über das Weiterbildungsangebot CAS «Comprehensive Palliative Care» der Universität Luzern und des Luzerner Kantonsspitals"
+title: "Reglement über das Weiterbildungsangebot CAS «Palliative Care» der Universität Luzern und des Luzerner Kantonsspitals"
 link: "https://srl.lu.ch/app/de/texts_of_law/546a"
-version_date: "2019-01-01"
+version_date: "2019-07-01"
 type: "Reglement"
 adopted: "2018-12-19"
 in_force_since: "2019-01-01"
 source_format: "lexwork"
 ---
 
-# Reglement über das Weiterbildungsangebot CAS «Comprehensive Palliative Care» der Universität Luzern und des Luzerner Kantonsspitals
+# Reglement über das Weiterbildungsangebot CAS «Palliative Care» der Universität Luzern und des Luzerner Kantonsspitals
 
-vom 19.12.2018 (Stand 01.01.2019)
+vom 19.12.2018 (Stand 01.07.2019)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -28,7 +28,7 @@ beschliesst:
 
 ### § 1 Zweck und Lernziele <a id="art-1"></a>
 
-<sup>1</sup> Das universitäre Weiterbildungsangebot CAS «Comprehensive Palliative Care» ist ein Zertifikatslehrgang der Universität Luzern und des Luzerner Kantonsspitals (LUKS).
+<sup>1</sup> Das universitäre Weiterbildungsangebot CAS «Palliative Care» ist ein Zertifikatslehrgang der Universität Luzern und des Luzerner Kantonsspitals (LUKS).
 
 <sup>2</sup> Ziel dieses Zertifikatslehrgangs ist es, qualifizierte Personen auf wissenschaftlich hohem Niveau und praxisorientiert im Bereich Palliative Care weiterzubilden.
 
@@ -159,7 +159,7 @@ beschliesst:
 
 ### § 12 Certificate of Advanced Studies (CAS) <a id="art-12"></a>
 
-<sup>1</sup> Für den Erwerb eines «Certificate of Advanced Studies in Comprehensive Palliative Care der Universität Luzern» muss der erfolgreiche Abschluss des entsprechenden Zertifikatlehrgangs im Umfang von 15 ECTS-Punkten nachgewiesen werden.
+<sup>1</sup> Für den Erwerb eines «Certificate of Advanced Studies in Palliative Care der Universität Luzern» muss der erfolgreiche Abschluss des entsprechenden Zertifikatlehrgangs im Umfang von 15 ECTS-Punkten nachgewiesen werden.
 
 <sup>2</sup> Ein Diploma Supplement wird mit dem Abschluss ausgestellt; es gibt Aufschluss über Inhalt und Umfang des Studiengangs sowie über die Thematik der schriftlichen Arbeit.
 
@@ -190,3 +190,6 @@ G 2018-107
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 19.12.2018 | 01.01.2019 | Erlass | Erstfassung | G 2018-107 |
+| 26.06.2019 | 01.07.2019 | Erlasstitel | geändert | G 2019-033 |
+| 26.06.2019 | 01.07.2019 | § 1 Abs. 1 | geändert | G 2019-033 |
+| 26.06.2019 | 01.07.2019 | § 12 Abs. 1 | geändert | G 2019-033 |
