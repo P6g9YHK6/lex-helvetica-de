@@ -3,7 +3,7 @@ canton: "LU"
 nr: "800a"
 title: "Spitalgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/800a"
-version_date: "2018-01-01"
+version_date: "2019-07-01"
 type: "Gesetz"
 adopted: "2006-09-11"
 in_force_since: "2007-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Spitalgesetz
 
-vom 11.09.2006 (Stand 01.01.2018)
+vom 11.09.2006 (Stand 01.07.2019)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -445,6 +445,23 @@ beschliesst:
 <sup>3</sup> Unheilbar kranke und sterbende Patientinnen und Patienten haben Anspruch auf eine angepasste Betreuung sowie auf Linderung ihrer Leiden und Schmerzen nach den Grundsätzen der Palliativmedizin und -pflege.
 
 <sup>4</sup> Die Patientinnen und Patienten tragen im Rahmen ihrer Möglichkeiten zum guten Verlauf ihrer Behandlung bei. Insbesondere erteilen sie dem Spitalarzt oder der Spitalärztin möglichst vollständige Auskunft über ihren Gesundheitszustand und befolgen die Anordnungen, in die sie eingewilligt haben.
+
+#### § 32a Archivierung und Vernichtung von Behandlungsdokumentationen <a id="art-32a"></a>
+
+<sup>1</sup> Die Luzerner Psychiatrie bietet die Behandlungsdokumentationen von stationär behandelten Patientinnen und Patienten ungeachtet der beruflichen Schweigepflicht dem Staatsarchiv zur Übernahme an, sofern sie diese Dokumentationen zur Erfüllung ihrer Aufgaben nicht mehr benötigt oder deren Aufbewahrungsfrist abgelaufen ist.
+
+<sup>2</sup> Patientinnen und Patienten der Luzerner Psychiatrie können verlangen, dass
+
+- a. ihre Behandlungsdokumentation nicht archiviert wird; in diesem Fall wird sie nach Ablauf der Aufbewahrungsfrist auf Wunsch herausgegeben oder vernichtet; ausgenommen sind Behandlungsdokumentationen von behördlich angeordneten Zwangsmassnahmen,
+- b. ihre vom Staatsarchiv übernommene Behandlungsdokumentation nicht öffentlich zugänglich ist, sondern Dritten nur zu nicht personenbezogenen Forschungszwecken zugänglich gemacht wird.
+
+<sup>3</sup> Die Herausgabe nach Absatz 2a kann mit Rücksicht auf schutzwürdige Interessen Dritter eingeschränkt werden.
+
+<sup>4</sup> Die Benutzung der archivierten Behandlungsdokumentationen richtet sich nach den Bestimmungen des Archivgesetzes vom 18. Juni 2003[^art_32a-1].
+
+<sup>5</sup> Die Luzerner Psychiatrie vernichtet Behandlungsdokumentationen nach Ablauf der Aufbewahrungsfrist, wenn sie weder im Staatsarchiv archiviert noch herausgegeben werden.
+
+[^art_32a-1]: SRL Nr. [585](https://srl.lu.ch/data/585/de)
 
 #### § 33 Haftung <a id="art-33"></a>
 
