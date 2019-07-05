@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [1021.004](1021.004%20Kantonsratsbeschluss%20betreffend%20Objektkredit%20f%C3%BCr%20Instandsetzung%20und%20Umbau%20des%20Theilerhauses%E2%80%A6.md) | Kantonsratsbeschluss betreffend Objektkredit für Instandsetzung und Umbau des Theilerhauses an der Hofstrasse, Zug |  | 2019-03-02 | 2019-03-02 ([ZG 2019/018](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2647/pdf_file)) |
 | [1021.005](1021.005%20Kantonsratsbeschluss%20betreffend%20Investitionsbeitrag%20und%20B%C3%BCrgschaft%20f%C3%BCr%20den%20neuen%20Hauptst%C3%BCtzpunkt%E2%80%A6.md) | Kantonsratsbeschluss betreffend Investitionsbeitrag und Bürgschaft für den neuen Hauptstützpunkt der Zugerland Verkehrsbetriebe AG und die damit verbundenen Landgeschäfte sowie betreffend Darlehen für die Finanzierung des Neubaus und Objektkredit für den Mieterausbau für den Rettungsdienst und die kantonale Verwaltung im Neubau auf dem Areal An der Aa, Zug |  | 2019-05-18 | 2019-05-18 ([ZG 2019/031](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2663/pdf_file)) |
 | [1021.006](1021.006%20Kantonsratsbeschluss%20betreffend%20Freigabe%20eines%20Objektkredits%20f%C3%BCr%20das%20Projekt%20Ausbau%E2%80%A6.md) | Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt Ausbau Hinterburgmülibach, Gemeinde Neuheim |  | 2019-05-18 | 2019-05-18 ([ZG 2019/032](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2665/pdf_file)) |
+| [1021.007](1021.007%20Kantonsratsbeschluss%20betreffend%20Freigabe%20eines%20Objektkredits%20f%C3%BCr%20das%20Projekt%20Sanierung%E2%80%A6.md) | Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt Sanierung Sihlbruggstrasse (KS P), Abschnitt «Knoten Sand AG–Knoten Industrie» einschliesslich eines Radstreifens bergwärts, Gemeinde Neuheim |  | 2019-07-06 | 2019-07-06 ([ZG 2019/040](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2673/pdf_file)) |
