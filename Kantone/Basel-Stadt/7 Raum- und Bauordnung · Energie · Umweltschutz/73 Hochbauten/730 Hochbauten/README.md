@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [730.150.007](730.150.007%20Test%20-%20Riehen%20Gottesacker%20am%20H%C3%B6rnli%20-%20Vorplatz.md) | Test - Riehen Gottesacker am Hörnli: Vorplatz |  | 1990-08-30 | 1990-08-30 |
 | [730.150.031](730.150.031%20Basel%20Elisabethenstrasse-Klosterberg.md) | Basel Elisabethenstrasse / Klosterberg |  | 1990-08-30 | 1990-08-30 |
 | [730.150.132](730.150.132%20Basel%20Breite-Zentrum%20%28Areal%29-Areal%20zwischen%20Z%C3%BCrcherstrasse-Farnsburgerstrasse-St.%E2%80%A6.md) | Basel Breite-Zentrum (Areal) / Areal zwischen Zürcherstrasse / Farnsburgerstrasse / St. Alban-Rheinweg / Nationalstrasse N2 (Breitebrücken) / Schwarzwaldbrücke |  | 1988-04-20 | 1988-04-20 |
+| [730.210](730.210%20Kantonale%20Verordnung%20%C3%BCber%20Fuss-%20und%20Wanderwege%20%28KFWV%29.md) | Kantonale Verordnung über Fuss- und Wanderwege | KFWV | 2019-07-11 | 2019-07-11 ([BS RS-BS45-0000000083](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/712/pdf_file)) |
 | [730.310](730.310%20Verordnung%20%C3%BCber%20die%20Erstellung%20von%20Parkpl%C3%A4tzen%20f%C3%BCr%20Personenwagen%20%28Parkplatzverordnung%2C%20PPV%29.md) | Verordnung über die Erstellung von Parkplätzen für Personenwagen | Parkplatzverordnung, PPV | 2003-10-26 | 2013-01-20 |
 | [730.320](730.320%20Verordnung%20%C3%BCber%20die%20Erstellung%20von%20Abstellpl%C3%A4tzen%20f%C3%BCr%20Velos%E2%80%A6%20%28Veloparkplatzverordnung%2C%20VeloPPV%29.md) | Verordnung über die Erstellung von Abstellplätzen für Velos und Mofas | Veloparkplatzverordnung, VeloPPV | 2017-01-29 | 2017-01-29 ([BS 2017-021](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/305/pdf_file)) |
 | [730.400](730.400%20Verordnung%20%C3%BCber%20den%20Abbruch%20und%20die%20Zweckentfremdung%20von%20Wohnraum%20%28VAZW%29.md) | Verordnung über den Abbruch und die Zweckentfremdung von Wohnraum | VAZW | 2014-07-01 | 2018-03-08 |
