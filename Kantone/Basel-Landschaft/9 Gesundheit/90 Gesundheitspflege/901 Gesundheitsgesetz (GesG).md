@@ -4,7 +4,7 @@ nr: "901"
 title: "Gesundheitsgesetz"
 short: "GesG"
 link: "https://bl.clex.ch/app/de/texts_of_law/901"
-version_date: "2018-01-01"
+version_date: "2019-08-01"
 type: "Gesetz"
 adopted: "2008-02-21"
 in_force_since: "2003-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GesG)
 
-Vom 21.02.2008 (Stand 01.01.2018)
+Vom 21.02.2008 (Stand 01.08.2019)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -84,7 +84,7 @@ beschliesst:[^preamble-2]
 - d. die Kommission für stationäre Drogentherapien;
 - e. ...
 - f. die Rettungskommission;
-- g. die Schulgesundheitskommission;
+- g. …
 - h. die Kommission für Gesundheitsförderung und Prävention.
 
 <sup>2</sup> Der Regierungsrat ordnet die Zusammensetzung und Tätigkeit der Kommissionen. Er kann ihnen in ihren Fachbereichen eigenständige Entscheidbefugnisse zuweisen.
@@ -833,7 +833,7 @@ Fundstelle: GS 36.0808
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3837)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/5122)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -881,3 +881,5 @@ Fundstelle: GS 36.0808
 | 16.11.2017 | 01.01.2018 | § 38 Abs. 3, Bst. a. | aufgehoben | GS 2018.005 |
 | 16.11.2017 | 01.01.2018 | § 79 | aufgehoben | GS 2018.005 |
 | 16.11.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2018.005 |
+| 17.01.2019 | 01.08.2019 | § 6 Abs. 1, Bst. g. | aufgehoben | GS 2019.037 |
+| 17.01.2019 | 01.08.2019 | Anhang 1 | Inhalt geändert | GS 2019.037 |
