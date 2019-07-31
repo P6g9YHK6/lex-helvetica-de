@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [410.1](410.1%20Bildungsgesetz%20%28Schulgesetz%29.md) | Bildungsgesetz | Schulgesetz | 2005-08-01 | 2018-09-01 ([OW OGS 2018, 026 - ABl 2018, 1043](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4209/pdf_file)) |
+| [410.1](410.1%20Bildungsgesetz%20%28Schulgesetz%29.md) | Bildungsgesetz | Schulgesetz | 2005-08-01 | 2019-08-01 ([OW OGS 2018, 026 - ABl 2018, 1043](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4209/pdf_file)) |
 | [410.11](410.11%20Bildungsverordnung%20%28BiV%29.md) | Bildungsverordnung | BiV | 2006-08-01 | 2018-09-01 |
 | [410.12](410.12%20Verordnung%20%C3%BCber%20das%20Anstellungsverh%C3%A4ltnis%20der%20Lehrpersonen%20%28Lehrpersonenverordnung%29.md) | Verordnung über das Anstellungsverhältnis der Lehrpersonen | Lehrpersonenverordnung | 2008-08-01 | 2019-08-01 ([OW OGS 2018, 024 - ABl 2018, 1037](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4207/pdf_file)) |
 | [410.13](410.13%20Verordnung%20%C3%BCber%20Leistungsangebote%20in%20den%20Bereichen%20Sozialp%C3%A4dagogik%2C%20Sonderschulung%20und%20F%C3%B6rderung%E2%80%A6.md) | Verordnung über Leistungsangebote in den Bereichen Sozialpädagogik, Sonderschulung und Förderung von Menschen mit einer Behinderung |  | 2011-01-01 | 2013-02-01 ([OW OGS 2012, 069 - ABl 2012, 2125](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3826/pdf_file)) |
