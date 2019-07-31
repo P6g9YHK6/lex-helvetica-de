@@ -3,7 +3,7 @@ canton: "LU"
 nr: "542a"
 title: "Studien- und Prüfungsordnung für die Bachelor- und Masterstufe der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/542a"
-version_date: "2018-05-01"
+version_date: "2019-08-01"
 type: "Anderes"
 adopted: "2016-06-29"
 in_force_since: "2006-10-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Studien- und Prüfungsordnung für die Bachelor- und Masterstufe der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern
 
-vom 29.06.2016 (Stand 01.05.2018)
+vom 29.06.2016 (Stand 01.08.2019)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -386,6 +386,14 @@ beschliesst:
   - 3. mündliche Bachelorprüfung, zweifach gewichtet: 2/20
   - 4. schriftliche oder zweite mündliche Bachelorprüfung, zweifach gewichtet: 2/20
 - b. Sind extern erbrachte Studienleistungen anzurechnen, legt der Prüfungsausschuss die Zusammensetzung der Gesamtnote fest.
+- b<sup>bis</sup>. Wird bei einem Fächerstudiengang der Major mit einem externen Minor ergänzt, so errechnet sich die Gesamtnote wie folgt:
+  - 1. vier benotete Seminararbeiten, jeweils einfach gewichtet: 4/20
+  - 2. Bachelorarbeit, zehnfach gewichtet: 10/20
+  - 3. mündliche Bachelorprüfung, zweifach gewichtet: 2/20
+  - 4. Note externer Minor, vierfach gewichtet: 4/20
+- b<sup>ter</sup>. Wird nur der Minor in Luzern studiert, so errechnet sich die Note für das Abschlusszeugnis wie folgt:
+  - 1. zwei benotete Seminararbeiten, jeweils einfach gewichtet: 2/4
+  - 2. schriftliche Bachelorprüfung, zweifach gewichtet: 2/4
 
 <sup>2</sup> Masterabschluss:
 
@@ -432,7 +440,19 @@ beschliesst:
   - 2. eine benotete Masterseminararbeit im Modul Politikwissenschaft, zweifach gewichtet: 2/12
   - 3. zwei benotete Vorlesungsprüfungen im Modul Ökonomie, jeweils einfach gewichtet: 2/12
   - 4. Masterarbeit sechsfach gewichtet: 6/12
+- d<sup>ter</sup>. Beim integrierten Studiengang Lucerne Master in Computational Social Sciences (LUMACSS) errechnet sich die Gesamtnote wie folgt:
+  - 1. zwei benotete Masterseminararbeiten, jeweils dreifach gewichtet: 6/20
+  - 2. Masterarbeit, zehnfach gewichtet: 10/20
+  - 3. mündliche Masterprüfung (Verteidigung), vierfach gewichtet: 4/20
 - e. Bei spezialisierten, fachspezifischen, Joint-Degree- und Double-Degree-Studiengängen wird die Zusammensetzung der Gesamtnote in den jeweiligen Verordnungen festgelegt.
+- e<sup>bis</sup>. Wird bei einem Fächerstudiengang der Major mit einem externen Minor ergänzt, so errechnet sich die Gesamtnote wie folgt:
+  - 1. zwei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 4/21
+  - 2. Masterarbeit, zehnfach gewichtet: 10/21
+  - 3. mündliche Masterprüfung, vierfach gewichtet: 4/21
+  - 4. Note externer Minor, dreifach gewichtet: 3/21
+- e<sup>ter</sup>. Wird nur der Minor in Luzern studiert, so errechnet sich die Note für das Abschlusszeugnis wie folgt:
+  - 1. eine benotete Masterseminararbeit, einfach gewichtet: 1/3
+  - 2. schriftliche Masterprüfung, zweifach gewichtet: 2/3
 - f. Sind extern erbrachte Studienleistungen anzurechnen, legt der Prüfungsausschuss die Zusammensetzung der Gesamtnote fest.
 
 ### § 47 Diplom und Diplomzusatz <a id="art-47"></a>
@@ -494,6 +514,8 @@ beschliesst:
 
 <sup>4</sup> Die Änderung vom 28. Juni 2017 gilt für Studienbeginn ab 1. August 2017. Zulassungen zum Masterstudiengang Philosophy, Politics and Economics sind ab dem 1. August 2018 möglich.
 
+<sup>4<sup>bis</sup></sup> Die Änderung vom 27. März 2019 gilt für Studienbeginn ab 1. August 2019.
+
 <sup>5</sup> Teilzeitstudierenden können Ausnahmen erlaubt werden.
 
 ### § 54 Inkrafttreten <a id="art-54"></a>
@@ -532,3 +554,9 @@ G 2016 127
 | 28.06.2017 | 01.08.2017 | § 53 Abs. 5 | eingefügt | G 2017-077 |
 | 25.04.2018 | 01.05.2018 | § 33 | Titel geändert | G 2018-031 |
 | 25.04.2018 | 01.05.2018 | § 33 Abs. 3 | eingefügt | G 2018-031 |
+| 27.03.2019 | 01.08.2019 | § 46 Abs. 1, b<sup>bis</sup>. | eingefügt | G 2019-014 |
+| 27.03.2019 | 01.08.2019 | § 46 Abs. 1, b<sup>ter</sup>. | eingefügt | G 2019-014 |
+| 27.03.2019 | 01.08.2019 | § 46 Abs. 2, d<sup>ter</sup>. | eingefügt | G 2019-014 |
+| 27.03.2019 | 01.08.2019 | § 46 Abs. 2, e<sup>bis</sup>. | eingefügt | G 2019-014 |
+| 27.03.2019 | 01.08.2019 | § 46 Abs. 2, e<sup>ter</sup>. | eingefügt | G 2019-014 |
+| 27.03.2019 | 01.08.2019 | § 53 Abs. 4<sup>bis</sup> | eingefügt | G 2019-014 |
