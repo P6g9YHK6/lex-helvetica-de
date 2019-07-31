@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Bereiche
 
@@ -13,6 +13,7 @@
 | [684](684%20Berufe%20in%20der%20chemischen%20Industrie/) | Berufe in der chemischen Industrie | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="684%20Berufe%20in%20der%20chemischen%20Industrie/684.12%20Vertrag%20zwischen%20aprentas%20und%20dem%20Kanton%20Basel-Landschaft%20%C3%BCber%20die%20F%C3%BChrung%20einer%E2%80%A6%20%28Vertrag%20aprentas%29.md">684.12</a> Vertrag zwischen aprentas und dem Kanton Basel-Landschaft über die Führung einer Berufsfachschule</details> |
 | [686](686%20Landwirtschaftliche%20Schule/) | Landwirtschaftliche Schule | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="686%20Landwirtschaftliche%20Schule/686.13%20Verordnung%20%C3%BCber%20die%20landwirtschaftliche%20berufliche%20Grundbildung%20und%20die%20Vorlehre%E2%80%A6.md">686.13</a> Verordnung über die landwirtschaftliche berufliche Grundbildung und die Vorlehre hauswirtschaftlicher Richtung<br>📄 <a href="686%20Landwirtschaftliche%20Schule/686.14%20Verordnung%20%C3%BCber%20die%20land-%20und%20hauswirtschaftliche%20Weiterbildung%20und%20Beratung%20sowie%20die%20F%C3%BChrung%20einer%E2%80%A6.md">686.14</a> Verordnung über die land- und hauswirtschaftliche Weiterbildung und Beratung sowie die Führung einer Tagungsstätte am Ebenrain</details> |
 | [687](687%20Berufe%20im%20Gesundheitswesen/) | Berufe im Gesundheitswesen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="687%20Berufe%20im%20Gesundheitswesen/687.12%20Regierungsratsverordnung%20%C3%BCber%20die%20Ausbildung%20und%20die%20Lehrabschlusspr%C3%BCfung%E2%80%A6%20%28Spital%29.md">687.12</a> Regierungsratsverordnung über die Ausbildung und die Lehrabschlussprüfung der hauswirtschaftlichen Angestellten im Kollektivhaushalt (Spital)<br>📄 <a href="687%20Berufe%20im%20Gesundheitswesen/687.13%20Verordnung%20%C3%BCber%20die%20Berufsschule%20f%C3%BCr%20Pflege.md">687.13</a> Verordnung über die Berufsschule für Pflege<br>📄 <a href="687%20Berufe%20im%20Gesundheitswesen/687.14%20Vertrag%20zwischen%20den%20Kantonen%20Basel-Landschaft%20und%20Basel-Stadt%E2%80%A6%20%28Vertrag%20Gesundheitsberufe%29.md">687.14</a> Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die Abgeltung der Kosten der nichtakademischen Berufsausbildungen im Gesundheitswesen auf Sekundarstufe II und auf Tertiärstufe<br>📄 <a href="687%20Berufe%20im%20Gesundheitswesen/687.20%20Regionales%20Schulabkommen%20%C3%BCber%20die%20Finanzierung%20der%20Aus-%20und%20Weiterbildung%20f%C3%BCr%20Gesundheitsberufe.md">687.20</a> Regionales Schulabkommen über die Finanzierung der Aus- und Weiterbildung für Gesundheitsberufe</details> |
+| [689](689%20Berufe%20im%20Bereich%20Informations-%20und%20Kommunikationstechnik%E2%80%A6/) | Berufe im Bereich Informations- und Kommunikationstechnik (IKT) | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="689%20Berufe%20im%20Bereich%20Informations-%20und%20Kommunikationstechnik%E2%80%A6/689.12%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20H%C3%B6here%20Fachschule%20ICT%20%28HF%20ICT%29.md">689.12</a> Verordnung über die Gebühren für die Höhere Fachschule ICT (HF ICT)</details> |
 
 ## Erlasse
 
