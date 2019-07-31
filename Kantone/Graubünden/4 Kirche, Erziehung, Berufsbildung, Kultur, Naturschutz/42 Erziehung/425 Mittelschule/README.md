@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [425.130](425.130%20Verordnung%20%C3%BCber%20die%20Handelsmittelschule%20%28HMSV%29.md) | Verordnung über die Handelsmittelschule | HMSV | 2004-08-15 | 2019-08-01 ([GR 2019-009](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3535/pdf_file)) |
 | [425.135](425.135%20F%C3%BChrung%20einer%20Diplommittelschule%20an%20der%20B%C3%BCndner%20Kantonsschule.md) | Führung einer Diplommittelschule an der Bündner Kantonsschule |  | 1997-08-01 | 1997-08-01 |
 | [425.140](425.140%20Verordnung%20%C3%BCber%20die%20Fachmittelschule%20%28FMSV%29.md) | Verordnung über die Fachmittelschule | FMSV | 2005-08-01 | 2019-08-01 ([GR 2019-009](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3535/pdf_file)) |
+| [425.170](425.170%20Verordnung%20%C3%BCber%20die%20Wohnheime%20im%20Mittelschulwesen%20%28VWM%29.md) | Verordnung über die Wohnheime im Mittelschulwesen | VWM | 2019-08-01 | 2019-08-01 ([GR 2019-014](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3550/pdf_file)) |
 | [425.185](425.185%20Anerkennung%20der%20F%C3%A4higkeitspr%C3%BCfungen%20f%C3%BCr%20Sekundarlehrer%20und%20Fachlehrer%20auf%20Sekundarschulstufe%E2%80%A6.md) | Anerkennung der Fähigkeitsprüfungen für Sekundarlehrer und Fachlehrer auf Sekundarschulstufe an der Universität Zürich |  | 1983-02-07 | 1983-02-07 |
 | [425.400](425.400%20Romanischkurse%20f%C3%BCr%20die%20Nichtromanen%20an%20der%20B%C3%BCndner%20Kantonsschule.md) | Romanischkurse für die Nichtromanen an der Bündner Kantonsschule |  | 1947-09-01 | 1947-09-01 |
 | [425.450](425.450%20Reglement%20f%C3%BCr%20die%20Kadettenmusik%20der%20Kantonsschule.md) | Reglement für die Kadettenmusik der Kantonsschule |  | 2005-09-01 | 2005-09-01 |
