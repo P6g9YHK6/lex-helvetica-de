@@ -4,7 +4,7 @@ nr: "405"
 title: "Verordnung zum Gesetz über die Volksschulbildung"
 short: "Volksschulbildungsverordnung, VBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/405"
-version_date: "2018-08-01"
+version_date: "2019-08-01"
 type: "Verordnung"
 adopted: "2008-12-16"
 in_force_since: "2005-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Volksschulbildungsverordnung, VBV)
 
-vom 16.12.2008 (Stand 01.08.2018)
+vom 16.12.2008 (Stand 01.08.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -143,7 +143,7 @@ beschliesst:
 - d. für Klassen der Niveaus A und B der Sekundarschule mindestens 15 und höchstens 24 Lernende,
 - e. für Klassen des Niveaus C der Sekundarschule mindestens 12 und höchstens 20 Lernende,
 - f. für Stammklassen im integrierten Modell mindestens 15 und höchstens 22 Lernende,
-- g. ab der 3. Primarklasse in den Fächern Technisches Gestalten und Hauswirtschaft mindestens 8 und höchstens 16 Lernende, für Klassen des Niveaus C mindestens 6 und höchstens 12 Lernende.
+- g. im Fach Textiles und Technisches Gestalten ab der 3. Klasse der Primarschule und im Fach Wirtschaft, Arbeit, Haushalt in der 2. Klasse der Sekundarschule sowie im Wahlpflichtfach Wirtschaft, Arbeit, Haushalt in der 3. Klasse der Sekundarschule mindestens 8 und höchstens 16 Lernende, für Klassen des Niveaus C mindestens 6 und höchstens 12 Lernende.
 
 <sup>2</sup> Bei integrativer Sonderschulung von behinderten Kindern gilt der Maximalbestand gemäss Verordnung über die Sonderschulung vom 11. Dezember 2007[^art_7-1].
 
@@ -170,7 +170,7 @@ beschliesst:
 
 <sup>4</sup> Allgemeines Schulmaterial, wie zum Beispiel Schreibhefte und Bleistifte, oder für bestimmte Fächer notwendiges Unterrichtsmaterial wird von der Schulstandortsgemeinde zur Verfügung gestellt.
 
-<sup>5</sup> Für die Verpflegung der Lernenden im Hauswirtschaftsunterricht und während obligatorischen Schulveranstaltungen sowie für die Herstellung von Gegenständen im Textilen und Technischen Gestalten kann von den Erziehungsberechtigen ein angemessener Beitrag verlangt werden.
+<sup>5</sup> Für die Verpflegung der Lernenden im Fach Wirtschaft, Arbeit, Haushalt und während obligatorischen Schulveranstaltungen sowie für die Herstellung von Gegenständen im Textilen und Technischen Gestalten kann von den Erziehungsberechtigen ein angemessener Beitrag verlangt werden.
 
 <sup>6</sup> Die Dienststelle Volksschulbildung erlässt Vorgaben zur Höhe der Gemeindebeiträge an die obligatorischen Schulveranstaltungen.
 
@@ -192,6 +192,8 @@ beschliesst:
 ### § 10 Dispensationen vom Unterricht <a id="art-10"></a>
 
 <sup>1</sup> Lernende können auf begründetes Gesuch der Erziehungsberechtigten hin vom Unterricht ganz oder teilweise dispensiert werden.
+
+<sup>1<sup>bis</sup></sup> Dispensationen vom Fremdsprachenunterricht werden nur für eine Fremdsprache und frühestens ab der 5. Klasse der Primarschule bewilligt.
 
 <sup>2</sup> Für Dispensationen vom Unterricht ist bis zu drei Tagen die Klassenlehrperson, für längere Dispensationen sowie für generelle Dispensationen von einzelnen Fächern die Schulleitung zuständig. Die Bildungskommission erlässt Richtlinien.
 
@@ -347,7 +349,7 @@ beschliesst:
 
 ### § 23a Elemente des Qualitätsmanagements <a id="art-23a"></a>
 
-<sup>1</sup> Das Qualitätskonzept umfasst die Elemente Qualitätsgruppen, Selbstbeurteilung, Beurteilungs- und Fördergespräch, interne Evaluation sowie Weiterbildung.
+<sup>1</sup> Das Qualitätskonzept umfasst die Elemente Qualitätsgruppen, Selbstbeurteilung, Beurteilungs- und Fördergespräch, Leistungsmessungen, interne Evaluation sowie Weiterbildung.
 
 <sup>2</sup> Die Dienststelle Volksschulbildung kann für die einzelnen Elemente Mindeststandards festlegen.
 
@@ -361,13 +363,13 @@ beschliesst:
 
 ### § 25 Externe Evaluation <a id="art-25"></a>
 
-<sup>1</sup> Die Dienststelle Volksschulbildung führt alle fünf Jahre eine externe Evaluation der einzelnen Schule nach einem von ihr festgelegten Ablauf- und Zeitplan durch.
+<sup>1</sup> Die Dienststelle Volksschulbildung führt alle sechs Jahre eine externe Evaluation der einzelnen Schule nach einem von ihr festgelegten Ablauf- und Zeitplan durch.
 
 <sup>2</sup> Die Schulleitung stellt der Dienststelle Volksschulbildung die erforderlichen Unterlagen zur Verfügung und trifft schulintern die nötigen Vorbereitungen für die Durchführung der externen Evaluation.
 
 <sup>3</sup> Die Dienststelle Volksschulbildung erstellt zuhanden der Schulleitung und der Bildungskommission einen Bericht über die Evaluationsergebnisse. Der Bericht ist zu veröffentlichen. Die Dienststelle entscheidet über den Inhalt und die Form der Veröffentlichung.
 
-<sup>4</sup> Gestützt auf die Evaluationsergebnisse erstellt die Schulleitung in Absprache mit der Bildungskommission einen Massnahmenplan, der von der Dienststelle Volksschulbildung zu genehmigen ist.
+<sup>4</sup> Gestützt auf die Evaluationsergebnisse setzt die Schulleitung in Absprache mit der Bildungskommission die Entwicklungsziele um.
 
 ## 7 Finanzielles
 
@@ -534,3 +536,9 @@ G 2008 478
 | 26.06.2018 | 01.08.2018 | § 8 Abs. 1 | geändert | G 2018-043 |
 | 26.06.2018 | 01.08.2018 | § 8 Abs. 5 | geändert | G 2018-043 |
 | 26.06.2018 | 01.08.2018 | § 8 Abs. 6 | eingefügt | G 2018-043 |
+| 11.06.2019 | 01.08.2019 | § 7 Abs. 1, g. | geändert | G 2019-021 |
+| 11.06.2019 | 01.08.2019 | § 8 Abs. 5 | geändert | G 2019-021 |
+| 11.06.2019 | 01.08.2019 | § 10 Abs. 1<sup>bis</sup> | eingefügt | G 2019-021 |
+| 11.06.2019 | 01.08.2019 | § 23a Abs. 1 | geändert | G 2019-021 |
+| 11.06.2019 | 01.08.2019 | § 25 Abs. 1 | geändert | G 2019-021 |
+| 11.06.2019 | 01.08.2019 | § 25 Abs. 4 | geändert | G 2019-021 |
