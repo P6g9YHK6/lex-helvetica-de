@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [612.110](612.110%20Personal-%20und%20Besoldungsgesetz%20f%C3%BCr%20die%20Lehrpersonen%20an%20der%20Volksschule%20%28PGL%29.md) | Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule | PGL | 2005-01-01 | 2018-07-01 |
-| [612.111](612.111%20Personal-%20und%20Besoldungsverordnung%20f%C3%BCr%20die%20Lehrpersonen%20an%20der%20Volksschule%20%28PVL%29.md) | Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule | PVL | 2005-08-12 | 2015-08-01 |
+| [612.111](612.111%20Personal-%20und%20Besoldungsverordnung%20f%C3%BCr%20die%20Lehrpersonen%20an%20der%20Volksschule%20%28PVL%29.md) | Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule | PVL | 2005-08-12 | 2019-08-01 |
 | [612.211](612.211%20Weisungen%20zur%20Weiterbildung%20der%20Volksschullehrpersonen.md) | Weisungen zur Weiterbildung der Volksschullehrpersonen |  | 2005-08-01 | 2015-08-01 |
