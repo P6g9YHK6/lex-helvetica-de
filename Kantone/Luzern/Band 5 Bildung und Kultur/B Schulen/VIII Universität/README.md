@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 64](https://img.shields.io/badge/Erlasse-64-A3261F)
+![Erlasse: 65](https://img.shields.io/badge/Erlasse-65-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [542](542%20Reglement%20der%20Fakult%C3%A4t%20II%20f%C3%BCr%20Kultur-%20und%20Sozialwissenschaften%20der%20Universit%C3%A4t%E2%80%A6%20%28Fakult%C3%A4tsreglement%29.md) | Reglement der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern | Fakultätsreglement | 2002-11-01 | 2013-10-01 ([LU 2013-80](https://srl.lu.ch/api/de/change_documents/file_dictionaries/21/pdf_file)) |
 | [543](543%20Dekret%20%C3%BCber%20die%20Durchf%C3%BChrung%20des%20klinischen%20Unterrichts%20am%20Kantonsspital%20Luzern.md) | Dekret über die Durchführung des klinischen Unterrichts am Kantonsspital Luzern |  | 1973-06-25 | 1973-09-09 |
 | [545](545%20Reglement%20der%20Wirtschaftswissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Luzern%20%28Fakult%C3%A4tsreglement%29.md) | Reglement der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern | Fakultätsreglement | 2016-07-01 | 2016-07-01 ([LU 2016-17](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2055/pdf_file)) |
+| [546](546%20Reglement%20des%20Departements%20f%C3%BCr%20Gesundheitswissenschaften%20und%20Medizin%E2%80%A6%20%28Departementsreglement%29.md) | Reglement des Departements für Gesundheitswissenschaften und Medizin der Universität Luzern | Departementsreglement | 2019-08-01 | 2019-08-01 ([LU 2019-016](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2358/pdf_file)) |
 | [539a](539a%20Personalverordnung%20der%20Universit%C3%A4t%20Luzern.md) | Personalverordnung der Universität Luzern |  | 2006-01-01 | 2013-12-01 ([LU 2013-98](https://srl.lu.ch/api/de/change_documents/file_dictionaries/38/pdf_file)) |
 | [539c](539c%20Statut%20der%20Universit%C3%A4t%20Luzern%20%28Universit%C3%A4tsstatut%29.md) | Statut der Universität Luzern | Universitätsstatut | 2005-10-01 | 2019-08-01 ([LU 2019-013](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2355/pdf_file)) |
 | [539d](539d%20Berufungsreglement%20der%20Universit%C3%A4t%20Luzern.md) | Berufungsreglement der Universität Luzern |  | 2006-11-01 | 2013-08-01 ([LU 2013-34](https://srl.lu.ch/api/de/change_documents/file_dictionaries/146/pdf_file)) |
