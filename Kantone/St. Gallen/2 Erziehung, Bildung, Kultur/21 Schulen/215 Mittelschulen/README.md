@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -12,7 +12,6 @@
 | [215.11](215.11%20Mittelschulverordnung%20%28MSV%29.md) | Mittelschulverordnung | MSV | 2000-08-01 | 2015-08-01 ([SG 2015-046](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1542/pdf_file)) |
 | [215.110](215.110%20Aufnahmereglement%20der%20Mittelschule.md) | Aufnahmereglement der Mittelschule |  | 2011-08-01 | 2016-08-01 ([SG 2017-003](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1689/pdf_file)) |
 | [215.111](215.111%20Aufnahmereglement%20des%20Untergymnasiums.md) | Aufnahmereglement des Untergymnasiums |  | 1998-10-01 | 1998-10-01 |
-| [215.14](215.14%20Verordnung%20%C3%BCber%20die%20Verleihung%20des%20Professortitels%20an%20Lehrer%20der%20Mittelschulen.md) | Verordnung über die Verleihung des Professortitels an Lehrer der Mittelschulen |  | 1981-08-01 | 1981-08-01 |
 | [215.15](215.15%20Tarif%20der%20Schulgelder%20und%20Geb%C3%BChren%20der%20staatlichen%20Mittelschulen%20%28TSG%29.md) | Tarif der Schulgelder und Gebühren der staatlichen Mittelschulen | TSG | 2006-03-01 | 2017-08-01 ([SG 2017-034](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1721/pdf_file)) |
 | [215.180](215.180%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20zwischen%20dem%20Kanton%20St.Gallen%20und%20dem%20F%C3%BCrstentum%20Liechtenstein%E2%80%A6.md) | Vereinbarung über die Zusammenarbeit zwischen dem Kanton St.Gallen und dem Fürstentum Liechtenstein in der akademischen Berufsberatung |  | 1981-07-01 | 1981-07-01 |
 | [215.351](215.351%20Vereinbarung%20zwischen%20dem%20F%C3%BCrstentum%20Liechtenstein%20und%20dem%20Kanton%20St.Gallen%20%C3%BCber%20den%20Besuch%E2%80%A6.md) | Vereinbarung zwischen dem Fürstentum Liechtenstein und dem Kanton St.Gallen über den Besuch der Kantonsschule Sargans durch Schüler aus dem Fürstentum Liechtenstein |  | 1985-04-16 | 1985-04-16 |
