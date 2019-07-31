@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2019-07-01"
+version_date: "2019-08-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalverordnung, PVO)
 
-vom 24.09.2002 (Stand 01.07.2019)
+vom 24.09.2002 (Stand 01.08.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -802,13 +802,17 @@ beschliesst:
 
 ## 16 Sonderbestimmungen
 
-### 16.1 Sonderbestimmungen für die Lehrpersonen und die Fachpersonen der schulischen Dienste
+### 16.1 Sonderbestimmungen für Lehrpersonen sowie für die Schulleitungen und die Fachpersonen der schulischen Dienste der kantonalen Schulen
 
 #### § 75 Geltung der Personalverordnung <a id="art-75"></a>
 
-<sup>1</sup> Für die Lehrpersonen und die Fachpersonen der Schulischen Dienste sind die Bestimmungen dieser Verordnung anzuwenden, unter Vorbehalt der Ausnahmen gemäss den folgenden Absätzen sowie der Sonderbestimmungen der §§ 76 ff.
+<sup>1</sup> Die Bestimmungen dieser Verordnung sind, unter Vorbehalt der Ausnahmen gemäss den folgenden Absätzen sowie der Sonderbestimmungen der §§ 76–83, anzuwenden für
 
-<sup>2</sup> Folgende Bestimmungen dieser Verordnung finden für die Lehrpersonen und die Fachpersonen der schulischen Dienste keine Anwendung:
+- a. die Lehrpersonen der öffentlichen Schulen des Kantons und der Gemeinden,
+- b. die Schulleitungen der kantonalen Schulen, ausgenommen die Sonderschulen und Sonderschulheime des Kantons,
+- c. die Fachpersonen der schulischen Dienste der kantonalen Schulen, ausgenommen die Sonderschulen und Sonderschulheime des Kantons.
+
+<sup>2</sup> Folgende Bestimmungen dieser Verordnung finden für die Angestellten gemäss Absatz 1 keine Anwendung:
 
 - a. § 11 Absätze 1–3 Grundsatz zur Arbeitszeit,
 - a<sup>bis</sup>. § 11a Arbeitszeitmodelle,
@@ -825,7 +829,7 @@ beschliesst:
 - j. § 34 Ordentlicher Ferienanspruch,
 - k. § 35 Anteilsmässiger Ferienanspruch.
 
-<sup>3</sup> Folgende Bestimmungen dieser Verordnung finden für die Lehrpersonen und die Fachpersonen der schulischen Dienste sinngemäss Anwendung:
+<sup>3</sup> Folgende Bestimmungen dieser Verordnung finden für die Angestellten gemäss Absatz 1 sinngemäss Anwendung:
 
 - a. § 36 Ferienbezug,
 - b. § 37 Krankheit oder Unfall während der Ferien,
@@ -901,6 +905,24 @@ beschliesst:
 
 <sup>2</sup> Sie soll im mehrjährigen Mittel fünf Prozent der Arbeitszeit einer Lehrperson an den Volksschulen sowie an den Berufs- und Mittelschulen umfassen und in der Regel während der unterrichtsfreien Zeit stattfinden. Die schulinterne Weiterbildung findet ausserhalb der Unterrichtszeit statt.
 
+### 16.1a Sonderbestimmungen für die Schulleitungen, die Fachpersonen der schulischen Dienste und weitere Angestellte der Volksschulen
+
+#### § 83a Geltung der Personalverordnung <a id="art-83a"></a>
+
+<sup>1</sup> Die Bestimmungen dieser Verordnung sind, unter Vorbehalt der Ausnahmen gemäss den Absätzen 3–5, für die Schulleitungen, die Fachpersonen der schulischen Dienste sowie die weiteren Angestellten der kommunalen und kantonalen Volksschulen anzuwenden.
+
+<sup>2</sup> Als weitere Angestellte der Volksschulen gelten die Fachpersonen der Tagesstrukturen, Sozialpädagoginnen und Sozialpädagogen, Klassenassistentinnen und Klassenassistenten sowie die Angestellten der kantonalen Fachstelle für Früherziehung und Sinnesbehinderungen.
+
+<sup>3</sup> Die Bestimmungen zum Beurteilungs- und Fördergespräch gemäss den §§ 62–65 finden sinngemäss Anwendung, wobei die Beurteilung nicht lohnwirksam ist.
+
+<sup>4</sup> Schulleiterinnen und Schulleiter und die zuständige Behörde können einvernehmlich Vertrauensarbeitszeit vereinbaren. § 11d findet sinngemäss Anwendung.
+
+<sup>5</sup> Für die kommunalen Volksschulen finden die §§ 2 und 68–74 keine Anwendung.
+
+#### § 83b Berechnung des Pensums der Schulleitung <a id="art-83b"></a>
+
+<sup>1</sup> Das Pensum der Schulleitung einer Volksschule berechnet sich gemäss Anhang 2 dieser Verordnung.
+
 ### 16.2 Sonderbestimmungen für die Angestellten in landwirtschaftlichen Betrieben und Haushalten
 
 #### § 84 <a id="art-84"></a>
@@ -944,8 +966,8 @@ G 2002 342
 
 ## Anhänge
 
-- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 3)](https://srl.lu.ch/api/annex_document_dictionaries/2067)
-- [Anhang 2: Entlastungen an kantonalen Schulen (§ 80)](https://srl.lu.ch/api/annex_document_dictionaries/2068)
+- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 3)](https://srl.lu.ch/api/annex_document_dictionaries/2119)
+- [Anhang 2: Entlastungen (§ 80)](https://srl.lu.ch/api/annex_document_dictionaries/2120)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -1052,4 +1074,16 @@ G 2002 342
 | 18.09.2018 | 01.01.2019 | § 75 Abs. 2, b<sup>bis</sup>. | eingefügt | G 2018-054 |
 | 18.09.2018 | 01.01.2019 | § 75 Abs. 2, i. | geändert | G 2018-054 |
 | 20.11.2018 | 01.01.2019 | § 8a Abs. 1 | geändert | G 2018-073 |
+| 15.01.2019 | 01.08.2019 | Titel 16.1 | geändert | G 2019-003 |
+| 15.01.2019 | 01.08.2019 | § 75 Abs. 1 | geändert | G 2019-003 |
+| 15.01.2019 | 01.08.2019 | § 75 Abs. 1, a. | eingefügt | G 2019-003 |
+| 15.01.2019 | 01.08.2019 | § 75 Abs. 1, b. | eingefügt | G 2019-003 |
+| 15.01.2019 | 01.08.2019 | § 75 Abs. 1, c. | eingefügt | G 2019-003 |
+| 15.01.2019 | 01.08.2019 | § 75 Abs. 2 | geändert | G 2019-003 |
+| 15.01.2019 | 01.08.2019 | § 75 Abs. 3 | geändert | G 2019-003 |
+| 15.01.2019 | 01.08.2019 | Titel 16.1a | eingefügt | G 2019-003 |
+| 15.01.2019 | 01.08.2019 | § 83a | eingefügt | G 2019-003 |
+| 15.01.2019 | 01.08.2019 | § 83b | eingefügt | G 2019-003 |
+| 15.01.2019 | 01.08.2019 | Anhang 1 | Inhalt geändert | G 2019-003 |
+| 15.01.2019 | 01.08.2019 | Anhang 2 | Name und Inhalt geändert | G 2019-003 |
 | 11.06.2019 | 01.07.2019 | § 31 Abs. 2, b. | aufgehoben | G 2019-020 |
