@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Bereiche
 
@@ -19,6 +19,7 @@
 | [IV B/1/3](IV%20B-1-3%20Gesetz%20%C3%BCber%20Schule%20und%20Bildung%20%28Bildungsgesetz%29.md) | Gesetz über Schule und Bildung | Bildungsgesetz | 2004-08-01 | 2017-08-01 ([GL SBE 2017 11](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/260/pdf_file)) |
 | [IV B/1/4](IV%20B-1-4%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20Schulhausbauten%20%282006%29.md) | Verordnung über Beiträge an Schulhausbauten |  | 2006-05-07 | - |
 | [IV B/1/4](IV%20B-1-4%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20kantonalen%20Schulen%20%28Schulorganisationsverordnung%2C%20SOV%29.md) | Verordnung über die Organisation der kantonalen Schulen | Schulorganisationsverordnung, SOV | 2019-08-01 | 2019-08-01 ([GL SBE 2019 26](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/363/pdf_file)) |
+| [IV B/1/5](IV%20B-1-5%20Verordnung%20%C3%BCber%20das%20kantonale%20Bildungsangebot%20%28Bildungsangebotsverordnung%2C%20BAV%29.md) | Verordnung über das kantonale Bildungsangebot | Bildungsangebotsverordnung, BAV | 2019-08-01 | 2019-08-01 ([GL SBE 2019 27](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/364/pdf_file)) |
 | [IV B/1/7](IV%20B-1-7%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20im%20Bereich%20der%20Sonderp%C3%A4dagogik.md) | Interkantonale Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik |  | 2012-08-14 | 2012-08-14 ([GL XII/5 Nr. 04](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/5/pdf_file)) |
 | [IV B/1/8](IV%20B-1-8%20Beitritt%20des%20Kantons%20Glarus%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Beitritt des Kantons Glarus zum Konkordat über die Schulkoordination |  | 1971-04-28 | 1971-04-28 |
 | [IV B/1/9](IV%20B-1-9%20Richtlinien%20%C3%BCber%20Bau%2C%20Einrichtung%20und%20Betrieb%20der%20Sch%C3%BClerbibliotheken.md) | Richtlinien über Bau, Einrichtung und Betrieb der Schülerbibliotheken |  | 1988-01-26 | 1988-01-26 |
