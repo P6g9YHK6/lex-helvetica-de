@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [811.1](811.1%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2005-11-29 | 2019-08-01 ([SG 2018-073](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1829/pdf_file)) |
-| [811.11](811.11%20Steuerverordnung%20%28StV%29.md) | Steuerverordnung | StV | 2006-01-01 | 2019-01-01 ([SG 2019-014](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1849/pdf_file)) |
+| [811.11](811.11%20Steuerverordnung%20%28StV%29.md) | Steuerverordnung | StV | 2006-01-01 | 2019-08-01 |
 | [811.14](811.14%20Regierungsbeschluss%20%C3%BCber%20die%20Ausgleichs-%2C%20Verzugs-%20und%20R%C3%BCckerstattungszinsen%20f%C3%BCr%20Steuerbetr%C3%A4ge.md) | Regierungsbeschluss über die Ausgleichs-, Verzugs- und Rückerstattungszinsen für Steuerbeträge |  | 2003-01-01 | 2017-01-01 ([SG 2017-010](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1696/pdf_file)) |
 | [811.15](811.15%20Regierungsbeschluss%20%C3%BCber%20Tarife%20der%20Quellensteuer%20f%C3%BCr%20die%20Steuerperiode%202019.md) | Regierungsbeschluss über Tarife der Quellensteuer für die Steuerperiode 2019 |  | 2006-01-01 | 2019-01-01 ([SG 2019-016](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1851/pdf_file)) |
 | [811.3](811.3%20Konkordat%20zwischen%20den%20Kantonen%20der%20schweizerischen%20Eidgenossenschaft%20%C3%BCber%20den%20Ausschluss%E2%80%A6.md) | Konkordat zwischen den Kantonen der schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen |  | 1949-10-06 | 1949-10-06 |
