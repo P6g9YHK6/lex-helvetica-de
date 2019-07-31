@@ -4,7 +4,7 @@ nr: "IV B/51/2/1"
 title: "Verordnung über die Steuerung und die Aufgaben in der Berufsbildung"
 short: "Berufsbildungsverordnung, BBV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.51.2.1"
-version_date: "2017-09-01"
+version_date: "2019-08-01"
 type: "Verordnung"
 adopted: "2017-06-28"
 in_force_since: "2017-09-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Berufsbildungsverordnung, BBV)
 
-Vom 28.06.2017 (Stand 01.09.2017)
+Vom 28.06.2017 (Stand 01.08.2019)
 
 Der Landrat,
 
@@ -71,9 +71,9 @@ erlässt:
 
 ## Art. 7 Berufsbildungskommission <a id="art-7"></a>
 
-<sup>1</sup> Die kantonale Berufsbildungskommission amtet als Prüfungskommission für die Lehrabschluss- und Berufsmaturitätsprüfungen. Der Regierungsrat kann ihr weitere Aufgaben zuweisen.
+<sup>1</sup> Die kantonale Berufsbildungskommission amtet als Prüfungskommission.
 
-<sup>2</sup> Die Kommission wird aus Delegierten der Berufsfachschulen sowie der kantonalen Amtsstelle gebildet. Jede Aufsichtskommission bestimmt ein Mitglied aus dem Kreis der Organisationen der Arbeitswelt und eine Vertretung ihrer Schulleitung.
+<sup>2</sup> Der Regierungsrat regelt die Zusammensetzung sowie die weiteren Aufgaben der Kommission.
 
 SBE 2017 19
 
@@ -82,3 +82,5 @@ SBE 2017 19
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 28.06.2017 | 01.09.2017 | Erlass | Erstfassung | SBE 2017 19 |
+| 24.10.2018 | 01.08.2019 | Art. 7 Abs. 1 | geändert | SBE 2019 26 |
+| 24.10.2018 | 01.08.2019 | Art. 7 Abs. 2 | geändert | SBE 2019 26 |
