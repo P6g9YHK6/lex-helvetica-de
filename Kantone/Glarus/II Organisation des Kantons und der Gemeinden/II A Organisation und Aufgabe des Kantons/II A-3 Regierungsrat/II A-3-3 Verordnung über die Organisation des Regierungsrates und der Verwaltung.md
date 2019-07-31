@@ -4,7 +4,7 @@ nr: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 short: "Regierungs- und Verwaltungsorganisationsverordnung; RVOV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.3.3"
-version_date: "2019-07-01"
+version_date: "2019-08-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.07.2019)
+Vom 21.03.2006 (Stand 01.08.2019)
 
 Der Regierungsrat,
 
@@ -523,25 +523,25 @@ verordnet:
 - b. Hauptabteilung Volksschule und Sport
   - 0.1. Sport
   - 0.2. Sonderpädagogik
-  - 0.3. Beratung für Fremdsprachige/Integration
-  - 0.4. Sportschule (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+  - 0.3. Integration
+  - 0.4. …
   - 0.5. Familie
   - 1. Abteilung Volksschule
   - 1.1. Aufsicht und Qualitätsmanagement
   - 1.2. Lehrmittelverlag
   - 2. Abteilung Abklärungsstelle
   - 2.1. Schulpsychologischer Dienst
-  - 2.2. Logopädischer Dienst
+  - 2.2. …
 - c. Hauptabteilung Höheres Schulwesen und Berufsbildung
   - 0.1. Berufsbildung
-  - 0.1.1. Berufsbildungskommission (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+  - 0.1.1. …
   - 0.2. Berufsberatung
   - 0.3. Fach-/Fachhochschulen, Universitäten
-  - 1. Kantonsschule (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
-  - 2. Berufsmaturitätskommission (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
-  - 3. Gewerblich-industrielle Berufsfachschule (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
-  - 4. Pflegeschule (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
-  - 5. Schulisches Zusatzangebot (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+  - 1. Kantonsschule mit Sportschule (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+  - 2. Berufsbildungskommission (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+  - 3. Gewerblich-industrielle Berufsfachschule mit Brückenangebot (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+  - 4. Bildungszentrum Gesundheit und Soziales, BZGS (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+  - 5. …
 - d. Hauptabteilung Kultur
   - 0.1. Landesarchiv
   - 0.2. Kulturpflege
@@ -733,4 +733,13 @@ SBE IX/6 318
 | 18.12.2018 | 01.01.2019 | Art. A2-6 Abs. 1, d., 5. | geändert | SBE 2018 51 |
 | 18.12.2018 | 01.01.2019 | Art. A2-6 Abs. 1, d., 5.1. | eingefügt | SBE 2018 51 |
 | 18.06.2019 | 01.07.2019 | Art. A2-5 Abs. 1, c., 1.2. | geändert | SBE 2019 11 |
+| 18.06.2019 | 01.08.2019 | Art. A2-3 Abs. 1, b., 0.3. | geändert | SBE 2019 27 |
+| 18.06.2019 | 01.08.2019 | Art. A2-3 Abs. 1, b., 0.4. | aufgehoben | SBE 2019 27 |
+| 18.06.2019 | 01.08.2019 | Art. A2-3 Abs. 1, b., 2.2. | aufgehoben | SBE 2019 27 |
+| 18.06.2019 | 01.08.2019 | Art. A2-3 Abs. 1, c., 0.1.1. | aufgehoben | SBE 2019 27 |
+| 18.06.2019 | 01.08.2019 | Art. A2-3 Abs. 1, c., 1. | geändert | SBE 2019 27 |
+| 18.06.2019 | 01.08.2019 | Art. A2-3 Abs. 1, c., 2. | geändert | SBE 2019 27 |
+| 18.06.2019 | 01.08.2019 | Art. A2-3 Abs. 1, c., 3. | geändert | SBE 2019 27 |
+| 18.06.2019 | 01.08.2019 | Art. A2-3 Abs. 1, c., 4. | geändert | SBE 2019 27 |
+| 18.06.2019 | 01.08.2019 | Art. A2-3 Abs. 1, c., 5. | aufgehoben | SBE 2019 27 |
 | 25.06.2019 | 01.07.2019 | Art. A2-6 Abs. 1, d., 1.4. | eingefügt | SBE 2019 13 |
