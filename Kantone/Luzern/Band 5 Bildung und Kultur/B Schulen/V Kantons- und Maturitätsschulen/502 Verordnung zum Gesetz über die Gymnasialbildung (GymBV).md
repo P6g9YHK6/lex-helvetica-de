@@ -4,7 +4,7 @@ nr: "502"
 title: "Verordnung zum Gesetz über die Gymnasialbildung"
 short: "GymBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/502"
-version_date: "2018-02-01"
+version_date: "2019-08-01"
 type: "Verordnung"
 adopted: "2001-06-19"
 in_force_since: "2005-10-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GymBV)
 
-vom 19.06.2001 (Stand 01.02.2018)
+vom 19.06.2001 (Stand 01.08.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -68,7 +68,7 @@ beschliesst:
 
 <sup>1</sup> Grundlagenfächer sind Deutsch, Französisch oder Italienisch, Englisch oder Latein oder Griechisch, Mathematik, Biologie, Physik, Chemie, Geschichte, Geografie, Philosophie, Bildnerisches Gestalten und/oder Musik.
 
-<sup>2</sup> Zusatzfächer sind Wirtschaft und Recht, Informatik, Sport, Religionskunde und Ethik, Latein, Naturlehre, Tastaturschreiben, Technisches Gestalten, Hauswirtschaft, die Klassenstunde sowie weitere schulinterne Fächer, die im Rahmen der Wochenstundentafel genehmigt worden sind.
+<sup>2</sup> Zusatzfächer sind Wirtschaft und Recht, Informatik und ICT, Sport, Religionskunde und Ethik, Naturwissenschaften und Technik, Technisches Gestalten, Hauswirtschaft, die Klassenstunde sowie weitere schulinterne Fächer, die im Rahmen der Wochenstundentafel genehmigt worden sind.
 
 ### § 5 Schwerpunkt- und Ergänzungsfächer <a id="art-5"></a>
 
@@ -375,7 +375,7 @@ beschliesst:
 
 <sup>1</sup> Für den Durchschnitt im Zeugnis zählen sämtliche Promotionsfächer gemäss § 32.
 
-<sup>2</sup> Für die Berechnung der Mangelpunkte zählen sämtliche Promotionsfächer gemäss § 32 mit Ausnahme von Tastaturschreiben, Technischem Gestalten und Hauswirtschaft.
+<sup>2</sup> Für die Berechnung der Mangelpunkte zählen sämtliche Promotionsfächer gemäss § 32 mit Ausnahme von Technischem Gestalten und Hauswirtschaft.
 
 ### § 35 … <a id="art-35"></a>
 
@@ -667,3 +667,5 @@ G 2001 170
 | 16.01.2018 | 01.02.2018 | § 11 Abs. 1, a<sup>bis</sup>. | eingefügt | G 2018-008 |
 | 16.01.2018 | 01.02.2018 | § 11 Abs. 1, c. | geändert | G 2018-008 |
 | 16.01.2018 | 01.02.2018 | § 33a Abs. 4 | geändert | G 2018-008 |
+| 11.06.2019 | 01.08.2019 | § 4 Abs. 2 | geändert | G 2019-022 |
+| 11.06.2019 | 01.08.2019 | § 34 Abs. 2 | geändert | G 2019-022 |
