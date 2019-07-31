@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV B/4/4"
 title: "Verordnung über die Aufnahme in die Kantonsschule"
 link: "https://www.lexfind.ch/fe/de/tol/6932"
-version_date: "2016-10-01"
+version_date: "2019-08-01"
 type: "Verordnung"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -13,7 +13,7 @@ source_format: "pdf"
 
 ## Verordnung über die Aufnahme in die Kantonsschule *
 
-## Vom 6. Juni 1995 (Stand 1. Oktober 2016)
+## Vom 6. Juni 1995 (Stand 1. August 2019)
 
 ## Der Regierungsrat, gestützt auf Artikel 8 Absatz 2 der Schulordnung der Kantonsschule1), verordnet:
 
@@ -25,9 +25,9 @@ source_format: "pdf"
 
 #### Art. 2 Aufnahmeberechtigung <a id="art-2"></a>
 
-### 1 Anspruch auf Aufnahme in die Kantonsschule haben Schülerinnen und Schüler mit Wohnsitz im Kanton Glarus, welche die Aufnahmebedingungen gemäss dieser Verordnung erfüllen. *
+### 1 Anspruch auf Aufnahme in die Kantonsschule haben Lernende mit Wohnsitz im Kanton Glarus, welche die Aufnahmebedingungen gemäss dieser Verordnung erfüllen. *
 
-### 2 Auswärtige Schülerinnen und Schüler, welche die Aufnahmebedingungen erfüllen, können aufgenommen werden, soweit dies die Klassengrössen erlauben. Sind weniger Plätze als auswärtige Bewerberinnen und Bewerber vorhanden, erfolgt die Auswahl aufgrund der Eignung.
+### 2 Auswärtige Lernende, welche die Aufnahmebedingungen erfüllen, können aufgenommen werden, soweit dies die Klassengrössen erlauben. Sind weniger Plätze als auswärtige Bewerberinnen und Bewerber vorhanden, erfolgt die Auswahl aufgrund der Eignung. *
 
 ### 3 Vorbehalten bleiben anderslautende interkantonale Vereinbarungen. *
 
@@ -49,7 +49,7 @@ source_format: "pdf"
 
 ### 1 Für die Eignungsanforderungen sind die Lehrpläne und die zugelassenen Lehrmittel der glarnerischen Schulen massgebend.
 
-1\) GS IV B/4/2
+1\) GS IV B/4/2
 
 ## SBE VI/1 98
 
@@ -73,21 +73,21 @@ source_format: "pdf"
 
 ### 2 Die Note «Fachleistung» besteht aus dem Durchschnitt der nach Promotionsordnung geltenden Bereichsnoten des letzten Zeugnisses. Es zählen grundsätzlich die Fächer, welche am Gymnasium promotionswirksam sind. *
 
-### 3 Für auswärtige Schülerinnen und Schüler werden möglichst gleichartige Beurteilungen der abgebenden Schule beigezogen. *
+### 3 Für auswärtige Lernende werden möglichst gleichartige Beurteilungen der abgebenden Schule beigezogen. *
 
 ### 4 Über Einzelheiten entscheidet die Schulleitung. *
 
 #### Art. 5a * Beurteilung der abgebenden Schule für die Fachmittelschule * <a id="art-5a"></a>
 
-### 1 Die Schülerinnen und Schüler bringen aus der abgebenden Schule eine Beurteilung mit, die sich aus den drei Noten für a. Fachleistung, b. Arbeitsverhalten, c. Schüler-/Schülerinnenpersönlichkeit zu gleichen Teilen zusammensetzt.
+### 1 Die Lernenden bringen aus der abgebenden Schule eine Beurteilung mit, die sich aus folgenden Noten zusammensetzt: * a. * Fachleistung; b. * Arbeitsverhalten; c. * Persönlichkeit.
 
 ### 2 Die Note «Fachleistung» besteht aus dem Durchschnitt der nach Promotionsordnung geltenden Bereichsnoten des letzten Zeugnisses. Es zählen grundsätzlich die Fächer, welche an der Fachmittelschule promotionswirksam sind. *
 
 ### 3 Die Note «Arbeitsverhalten» beurteilt mit Hilfe eines entsprechenden Beurteilungsbogens die Einstellung zum Lernen.
 
-### 4 Die Note «Schüler-/Schülerinnenpersönlichkeit» beurteilt mit Hilfe eines entsprechenden Beurteilungsbogens vor allem Sozialverhalten und Motivation.
+### 4 Die Note «Persönlichkeit» beurteilt mit Hilfe eines entsprechenden Beurteilungsbogens vor allem Sozialverhalten und Motivation. *
 
-### 5 Für auswärtige Schülerinnen und Schüler werden möglichst gleichartige Beurteilungen der abgebenden Schule beigezogen. *
+### 5 Für auswärtige Lernende werden möglichst gleichartige Beurteilungen der abgebenden Schule beigezogen. *
 
 ### 6 Über Einzelheiten entscheidet die Schulleitung. *
 
@@ -95,7 +95,7 @@ source_format: "pdf"
 
 ### Art. 6 Aufnahmeprüfung <a id="art-6"></a>
 
-### 1 Schriftliche Prüfungsfächer für das Gymnasium sowie für die Fachmittelschule sind Deutsch und Mathematik. Die mündliche Prüfung besteht aus einem Gespräch, dessen wählbares Thema aus dem Bereich Mensch und Umwelt, Musik oder Bildnerisches Gestalten durch die Wahlarbeit festgelegt wird. Die Einzelheiten regelt die Schulleitung in einer Wegleitung. *
+### 1 Schriftliche Prüfungsfächer für das Gymnasium sowie für die Fachmittelschule sind Deutsch und Mathematik. Die mündliche Prüfung besteht aus einem Gespräch, dessen wählbares Thema aus dem Bereich Natur, Mensch, Gesellschaft (NMG), Musik oder Bildnerisches Gestalten durch die Wahlarbeit festgelegt wird. Die Einzelheiten regelt die Schulleitung in einer Wegleitung. *
 
 ### 2 …… *
 
@@ -125,17 +125,21 @@ source_format: "pdf"
 
 ##### Art. 10 Übertritt * <a id="art-10"></a>
 
-### 1 Schülerinnen und Schüler aus staatlich anerkannten Mittelschulen werden gemäss ihrem Promotionsstand in die Kantonsschule aufgenommen. *
+### 1 Lernende aus staatlich anerkannten Mittelschulen werden gemäss ihrem Promotionsstand in die Kantonsschule aufgenommen. *
 
 ### 2 Die Schulleitung kann auch einer Aufnahme zustimmen, wenn eine gleichwertige Vorbildung nachgewiesen ist. *
 
 ### 3 …… *
 
-#### Art. 11 * …… <a id="art-11"></a>
-
 ## IV B/4/4
 
-### Art. 12 Letztes Schuljahr <a id="art-12"></a>
+### 4 Lernende des Gymnasiums der Kantonsschule Glarus, welche am Ende der
+
+### 3. Klasse die Promotionsbedingungen erfüllen, werden prüfungsfrei in die Fachmittelschule aufgenommen. *
+
+#### Art. 11 * …… <a id="art-11"></a>
+
+#### Art. 12 Letztes Schuljahr <a id="art-12"></a>
 
 ### 1 Eine Aufnahme nach Beginn des letzten Schuljahres ist nicht möglich.
 
@@ -218,6 +222,18 @@ source_format: "pdf"
 | 27.09.2016 | 01.10.2016 | Art. 6 Abs. 1 | geändert | SBE 2016 27 |
 | 27.09.2016 | 01.10.2016 | Art. 6 Abs. 3 | aufgehoben | SBE 2016 27 |
 | 27.09.2016 | 01.10.2016 | Art. 7 Abs. 3 | geändert | SBE 2016 27 |
+| 04.07.2019 | 01.08.2019 | Art. 2 Abs. 1 | geändert | SBE 2019 14 |
+| 04.07.2019 | 01.08.2019 | Art. 2 Abs. 2 | geändert | SBE 2019 14 |
+| 04.07.2019 | 01.08.2019 | Art. 5 Abs. 3 | geändert | SBE 2019 14 |
+| 04.07.2019 | 01.08.2019 | Art. 5a Abs. 1 | geändert | SBE 2019 14 |
+| 04.07.2019 | 01.08.2019 | Art. 5a Abs. 1, a. | geändert | SBE 2019 14 |
+| 04.07.2019 | 01.08.2019 | Art. 5a Abs. 1, b. | geändert | SBE 2019 14 |
+| 04.07.2019 | 01.08.2019 | Art. 5a Abs. 1, c. | geändert | SBE 2019 14 |
+| 04.07.2019 | 01.08.2019 | Art. 5a Abs. 4 | geändert | SBE 2019 14 |
+| 04.07.2019 | 01.08.2019 | Art. 5a Abs. 5 | geändert | SBE 2019 14 |
+| 04.07.2019 | 01.08.2019 | Art. 6 Abs. 1 | geändert | SBE 2019 14 |
+| 04.07.2019 | 01.08.2019 | Art. 10 Abs. 1 | geändert | SBE 2019 14 |
+| 04.07.2019 | 01.08.2019 | Art. 10 Abs. 4 | eingefügt | SBE 2019 14 |
 
 ## IV B/4/4
 
@@ -228,6 +244,8 @@ source_format: "pdf"
 | Erlasstitel | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 55 |
 |---|---|---|---|---|
 | Art. 2 Abs. 1 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 55 |
+| Art. 2 Abs. 1 | 04.07.2019 | 01.08.2019 | geändert | SBE 2019 14 |
+| Art. 2 Abs. 2 | 04.07.2019 | 01.08.2019 | geändert | SBE 2019 14 |
 | Art. 2 Abs. 3 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 55 |
 | Art. 3 Abs. 1 | 18.10.2005 | 01.01.2006 | geändert | SBE IX/5 260 |
 | Art. 3 Abs. 3 | 22.06.2004 | 01.08.2004 | geändert | SBE IX/2 133 |
@@ -270,6 +288,7 @@ source_format: "pdf"
 | Art. 5 Abs. 2 | 27.09.2016 | 01.10.2016 | geändert | SBE 2016 27 |
 | Art. 5 Abs. 3 | 22.06.2004 | 01.08.2004 | geändert | SBE IX/2 133 |
 | Art. 5 Abs. 3 | 27.09.2016 | 01.10.2016 | geändert | SBE 2016 27 |
+| Art. 5 Abs. 3 | 04.07.2019 | 01.08.2019 | geändert | SBE 2019 14 |
 | Art. 5 Abs. 4 | 27.09.2016 | 01.10.2016 | eingefügt | SBE 2016 27 |
 
 ### Art. 5a <a id="art-5a-2"></a>
@@ -281,15 +300,28 @@ source_format: "pdf"
 
 | 27.09.2016 | 01.10.2016 | Sachüberschrift geänd. | SBE 2016 27 | |
 |---|---|---|---|---|
+| Art. 5a Abs. 1 | 04.07.2019 | 01.08.2019 | geändert | SBE 2019 14 |
+| Art. 5a Abs. 1, a. | 04.07.2019 | 01.08.2019 | geändert | SBE 2019 14 |
+| Art. 5a Abs. 1, b. | 04.07.2019 | 01.08.2019 | geändert | SBE 2019 14 |
+| Art. 5a Abs. 1, c. | 04.07.2019 | 01.08.2019 | geändert | SBE 2019 14 |
 | Art. 5a Abs. 2 | 27.09.2016 | 01.10.2016 | geändert | SBE 2016 27 |
+| Art. 5a Abs. 4 | 04.07.2019 | 01.08.2019 | geändert | SBE 2019 14 |
 | Art. 5a Abs. 5 | 27.09.2016 | 01.10.2016 | geändert | SBE 2016 27 |
+| Art. 5a Abs. 5 | 04.07.2019 | 01.08.2019 | geändert | SBE 2019 14 |
 | Art. 5a Abs. 6 | 27.09.2016 | 01.10.2016 | eingefügt | SBE 2016 27 |
 | Art. 6 Abs. 1 | 04.07.2013 | 01.08.2013 | geändert | SBE 2013 30 |
 | Art. 6 Abs. 1 | 27.09.2016 | 01.10.2016 | geändert | SBE 2016 27 |
+| Art. 6 Abs. 1 | 04.07.2019 | 01.08.2019 | geändert | SBE 2019 14 |
 | Art. 6 Abs. 2 | 04.07.2013 | 01.08.2013 | aufgehoben | SBE 2013 30 |
 | Art. 6 Abs. 3 | 22.06.2004 | 01.08.2004 | geändert | SBE IX/2 133 |
 | Art. 6 Abs. 3 | 04.07.2013 | 01.08.2013 | geändert | SBE 2013 30 |
+
+## IV B/4/4
+
+## Element Beschluss Inkrafttreten Änderung SBE Fundstelle
+
 | Art. 6 Abs. 3 | 27.09.2016 | 01.10.2016 | aufgehoben | SBE 2016 27 |
+|---|---|---|---|---|
 | Art. 7 Abs. 1 | 04.07.2013 | 01.08.2013 | geändert | SBE 2013 30 |
 | Art. 7 Abs. 1 | 16.06.2015 | 01.08.2015 | geändert | SBE 2015 18 |
 | Art. 7 Abs. 1a | 16.06.2015 | 01.08.2015 | eingefügt | SBE 2015 18 |
@@ -304,10 +336,6 @@ source_format: "pdf"
 | 14.12.2004 | 01.01.2005 | eingefügt | SBE IX/3 181 |
 |---|---|---|---|
 
-## IV B/4/4
-
-## Element Beschluss Inkrafttreten Änderung SBE Fundstelle
-
 ### Art. 8a <a id="art-8a-3"></a>
 
 | 23.10.2007 | 01.04.2006 | aufgehoben | SBE X/6 370 | |
@@ -321,8 +349,10 @@ source_format: "pdf"
 | 04.07.2013 | 01.08.2013 | Sachüberschrift geänd. | SBE 2013 30 | |
 |---|---|---|---|---|
 | Art. 10 Abs. 1 | 04.07.2013 | 01.08.2013 | geändert | SBE 2013 30 |
+| Art. 10 Abs. 1 | 04.07.2019 | 01.08.2019 | geändert | SBE 2019 14 |
 | Art. 10 Abs. 2 | 04.07.2013 | 01.08.2013 | geändert | SBE 2013 30 |
 | Art. 10 Abs. 3 | 04.07.2013 | 01.08.2013 | aufgehoben | SBE 2013 30 |
+| Art. 10 Abs. 4 | 04.07.2019 | 01.08.2019 | eingefügt | SBE 2019 14 |
 
 ### Art. 11 <a id="art-11-2"></a>
 
