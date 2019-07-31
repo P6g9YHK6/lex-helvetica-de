@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [962.1](962.1%20Einf%C3%BChrungsgesetz%20zur%20Schweizerischen%20Straf-%20und%20Jugendstrafprozessordnung%20%28EG-StPO%29.md) | Einführungsgesetz zur Schweizerischen Straf- und Jugendstrafprozessordnung | EG-StPO | 2003-07-01 | 2018-07-01 ([SG 2018-038](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1794/pdf_file)) |
-| [962.11](962.11%20Strafprozessverordnung%20%28StPV%29.md) | Strafprozessverordnung | StPV | 2005-09-01 | 2018-01-30 ([SG 2018-029](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1784/pdf_file)) |
+| [962.11](962.11%20Strafprozessverordnung%20%28StPV%29.md) | Strafprozessverordnung | StPV | 2005-09-01 | 2019-08-01 ([SG 2019-048](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1884/pdf_file)) |
 | [962.13](962.13%20Verordnung%20%C3%BCber%20das%20Zwangsmassnahmengericht.md) | Verordnung über das Zwangsmassnahmengericht |  | 2003-07-01 | 2011-01-01 |
 | [962.14](962.14%20Verordnung%20%C3%BCber%20die%20Gef%C3%A4ngnisse%20und%20Vollzugsanstalten.md) | Verordnung über die Gefängnisse und Vollzugsanstalten |  | 2006-01-01 | 2018-01-30 ([SG 2018-030](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1785/pdf_file)) |
 | [962.17](962.17%20Verordnung%20%C3%BCber%20die%20Bew%C3%A4hrungshilfe.md) | Verordnung über die Bewährungshilfe |  | 2003-01-01 | 2018-01-01 ([SG 2018-029](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1784/pdf_file)) |
