@@ -4,7 +4,7 @@ nr: "75"
 title: "Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 short: "BVOL"
 link: "https://srl.lu.ch/app/de/texts_of_law/75"
-version_date: "2019-01-01"
+version_date: "2019-08-01"
 type: "Verordnung"
 adopted: "2005-06-17"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (BVOL)
 
-vom 17.06.2005 (Stand 01.01.2019)
+vom 17.06.2005 (Stand 01.08.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -112,7 +112,7 @@ beschliesst:
 - b. Auszeichnung durch Lehrerfolg und Engagement und
 - c. mindestens fünf Jahre einschlägige Erfahrung auf der betreffenden Schulstufe.
 
-<sup>8</sup> Entscheide nach den Absätzen 1–2<sup>bis</sup> sowie 4–7 sind von der zuständigen Behörde zur Gewährleistung einer einheitlichen Einreihungs- und Einstufungspraxis in Zusammenarbeit mit der Dienststelle Personal zu treffen.
+<sup>8</sup> Entscheide nach den Absätzen 1–2<sup>bis</sup> sowie 4–7 sind von der zuständigen Behörde zur Gewährleistung einer einheitlichen Einreihungs- und Einstufungspraxis in Zusammenarbeit mit der Dienststelle Personal zu treffen. Bei den kommunalen und kantonalen Volksschulen ist für eine Höhereinreihung nach den Absätzen 5 und 6 die Dienststelle Volksschulbildung die zuständige Behörde.
 
 <sup>9</sup> Die Dienststelle Volksschulbildung erlässt für die Volksschule in Zusammenarbeit mit der Dienststelle Personal Richtlinien über die Handhabung der Regelungen in den Absätzen 1–2<sup>bis</sup> sowie 4–7. Für die kantonalen Schulen erlässt die Dienststelle Personal diese Richtlinien in Zusammenarbeit mit den zuständigen Dienststellen des Bildungs- und Kulturdepartementes. In den Richtlinien kann namentlich bei Vorhandensein eines altrechtlichen Abschlussdiploms die Voraussetzung gemäss Absatz 7a ausser Acht gelassen werden.
 
@@ -212,8 +212,8 @@ G 2005 153
 
 ## Anhänge
 
-- [Anhang 1: Umschreibung der Funktionen](https://srl.lu.ch/api/annex_document_dictionaries/1881)
-- [Anhang 2: Funktionszulagen und besondere Entschädigungen](https://srl.lu.ch/api/annex_document_dictionaries/1882)
+- [Anhang 1: Umschreibung der Funktionen](https://srl.lu.ch/api/annex_document_dictionaries/1919)
+- [Anhang 2: Funktionszulagen und besondere Entschädigungen](https://srl.lu.ch/api/annex_document_dictionaries/1920)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -257,3 +257,5 @@ G 2005 153
 | 05.06.2018 | 01.08.2018 | Titel 2a | eingefügt | G 2018-036 |
 | 05.06.2018 | 01.08.2018 | § 11a | eingefügt | G 2018-036 |
 | 20.11.2018 | 01.01.2019 | § 2 Abs. 1, h. | geändert | G 2018-073 |
+| 15.01.2019 | 01.08.2019 | § 6 Abs. 8 | geändert | G 2019-003 |
+| 15.01.2019 | 01.08.2019 | Anhang 1 | Inhalt geändert | G 2019-003 |
