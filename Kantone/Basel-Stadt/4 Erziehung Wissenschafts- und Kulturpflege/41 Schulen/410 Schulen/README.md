@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [410.100](410.100%20Schulgesetz.md) | Schulgesetz |  | 2005-08-15 | 2018-08-13 |
+| [410.100](410.100%20Schulgesetz.md) | Schulgesetz |  | 2005-08-15 | 2019-08-12 ([BS 2014-122](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/106/pdf_file)) |
 | [410.120](410.120%20Verordnung%20%C3%BCber%20die%20Rechte%20und%20Pflichten%20der%20Sch%C3%BClerinnen%E2%80%A6%20%28Sch%C3%BClerinnen-%20und%20Sch%C3%BClerverordnung%29.md) | Verordnung über die Rechte und Pflichten der Schülerinnen und Schüler | Schülerinnen- und Schülerverordnung | 2014-08-18 | 2014-08-18 |
 | [410.130](410.130%20Verordnung%20%C3%BCber%20den%20Schulbesuch%2C%20die%20Absenzen%2C%20Dispensationen%E2%80%A6%20%28Absenzen-%20und%20Disziplinarverordnung%29.md) | Verordnung über den Schulbesuch, die Absenzen, Dispensationen und Disziplinarmassnahmen | Absenzen- und Disziplinarverordnung | 2014-08-18 | 2017-08-14 ([BS 2017-089](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/369/pdf_file)) |
 | [410.140](410.140%20Verordnung%20%C3%BCber%20die%20Kooperation%20zwischen%20der%20Schule%20und%20den%20Erziehungsberechtigten.md) | Verordnung über die Kooperation zwischen der Schule und den Erziehungsberechtigten | Verordnung Kooperation Erziehungsberechtigte | 2014-08-18 | 2014-08-18 |
