@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [234.110.11](234.110.11%20Vereinbarung%20zwischen%20den%20Tr%C3%A4gern%20der%20Hochschule%20f%C3%BCr%20Technik%20Buchs%20%28NTB%29%20%C3%BCber%20die%20Finanzierung%E2%80%A6.md) | Vereinbarung zwischen den Trägern der Hochschule für Technik Buchs (NTB) über die Finanzierung der Erneuerungsinvestitionen an der NTB |  | 2012-03-15 | 2012-03-15 |
 | [234.111](234.111%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Technik%20Buchs.md) | Vereinbarung über die Hochschule für Technik Buchs |  | 2002-07-01 | 2002-07-01 |
 | [234.111.1](234.111.1%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Regierungsbeschlusses%20%C3%BCber%20den%20Beitritt%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zur Vereinbarung zur Aufhebung der «Vereinbarung über die Hochschule für Technik Buchs» |  | 2019-08-13 | 2019-08-13 ([SG 2019-070](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1917/pdf_file)) |
+| [234.111.10](234.111.10%20Regierungsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20zur%20Aufhebung%20der%20%C2%ABVereinbarung%E2%80%A6.md) | Regierungsbeschluss über den Beitritt zur Vereinbarung zur Aufhebung der «Vereinbarung über die Hochschule für Technik Buchs» |  | 2019-08-13 | 2019-08-13 ([SG 2019-071](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1914/pdf_file)) |
 | [234.112](234.112%20Vereinbarung%20%C3%BCber%20die%20Beteiligung%20des%20Landes%20Vorarlberg%20am%20Neu-Technikum%20Buchs.md) | Vereinbarung über die Beteiligung des Landes Vorarlberg am Neu-Technikum Buchs |  | 1977-01-01 | 1977-01-01 |
 | [234.12](234.12%20Beschluss%20des%20Technikumsrates%20des%20Neu-Technikums%20Buchs%20betreffend%20anzuwendende%E2%80%A6.md) | Beschluss des Technikumsrates des Neu-Technikums Buchs betreffend anzuwendende Verfahrensvorschriften |  | 1992-05-19 | 1992-05-19 |
 | [234.14](234.14%20Reglement%20f%C3%BCr%20das%20Nachdiplomstudium%20am%20Neu-Technikum%20Buchs%20%28R-NDS%29.md) | Reglement für das Nachdiplomstudium am Neu-Technikum Buchs | R-NDS | 1992-11-16 | 1992-11-16 |
