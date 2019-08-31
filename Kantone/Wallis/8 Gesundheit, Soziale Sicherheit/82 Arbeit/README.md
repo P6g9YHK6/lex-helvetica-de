@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -18,5 +18,3 @@
 | [822.201](822.201%20Reglement%20betreffend%20die%20Laden%C3%B6ffnung%20%28RL%C3%96%29.md) | Reglement betreffend die Ladenöffnung | RLÖ | 2002-11-01 | 2002-11-01 |
 | [823.1](823.1%20Ausf%C3%BChrungsgesetz%20zum%20Entsendegesetz%20und%20zum%20Bundesgesetz%20gegen%20die%20Schwarzarbeit%20%28AGEntsGBGSA%29.md) | Ausführungsgesetz zum Entsendegesetz und zum Bundesgesetz gegen die Schwarzarbeit | AGEntsGBGSA | 2005-05-01 | 2016-10-01 |
 | [823.100](823.100%20Verordnung%20zum%20Ausf%C3%BChrungsgesetz%20zum%20Entsendegesetz%20und%20zum%20Bundesgesetz%20gegen%20die%20Schwarzarbeit.md) | Verordnung zum Ausführungsgesetz zum Entsendegesetz und zum Bundesgesetz gegen die Schwarzarbeit |  | 2008-01-01 | 2016-10-01 |
-| [823.33](823.33%20Gesetz%20%C3%BCber%20die%20Bildung%20steuerbeg%C3%BCnstigter%20Arbeitsbeschaffungsreserven.md) | Gesetz über die Bildung steuerbegünstigter Arbeitsbeschaffungsreserven |  | 1989-01-01 | 1989-01-01 |
-| [823.330](823.330%20Ausf%C3%BChrungsreglement%20zum%20Gesetz%20%C3%BCber%20die%20Bildung%20steuerbeg%C3%BCnstigter%20Arbeitsbeschaffungsreserven.md) | Ausführungsreglement zum Gesetz über die Bildung steuerbegünstigter Arbeitsbeschaffungsreserven |  | 1989-11-29 | 1989-11-29 |
