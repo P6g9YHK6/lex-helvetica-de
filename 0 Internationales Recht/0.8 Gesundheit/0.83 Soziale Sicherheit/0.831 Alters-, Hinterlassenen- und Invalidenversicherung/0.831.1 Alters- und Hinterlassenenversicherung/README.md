@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 109](https://img.shields.io/badge/Erlasse-109-A3261F)
+![Erlasse: 110](https://img.shields.io/badge/Erlasse-110-A3261F)
 
 ## Erlasse
 
@@ -78,6 +78,7 @@
 | [0.831.109.454.241](0.831.109.454.241%20Verwaltungsvereinbarung%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20Zweiten%20Zusatzvereinbarung%20%C3%BCber%20Soziale%E2%80%A6%20%281982%29.md) | Verwaltungsvereinbarung vom 30. Januar 1982 über die Durchführung der Zweiten Zusatzvereinbarung über Soziale Sicherheit vom 2. April 1980 sowie die Revision der Verwaltungsvereinbarung vom 18. Dezember 1963 |  | 1982-02-01 | 1982-02-01 ([AS 1982 547](https://fedlex.data.admin.ch/eli/oc/1982/547_547_547)) |
 | [0.831.109.463.1](0.831.109.463.1%20Abkommen%20mit%20Japan%20%C3%BCber%20soziale%20Sicherheit%20%282010%29.md) | Abkommen vom 22. Oktober 2010 zwischen der Schweizerischen Eidgenossenschaft und Japan über soziale Sicherheit |  | 2012-03-01 | 2012-03-01 ([AS 2012 1577](https://fedlex.data.admin.ch/eli/oc/2012/227)) |
 | [0.831.109.463.11](0.831.109.463.11%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20Japan%20%C3%BCber%20soziale%20Sicherheit%20%282011%29.md) | Verwaltungsvereinbarung vom 30. Juni 2011 zur Durchführung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und Japan über soziale Sicherheit |  | 2012-03-01 | 2012-03-01 ([AS 2021 126](https://fedlex.data.admin.ch/eli/oc/2021/126)) |
+| [0.831.109.475.1](0.831.109.475.1%20Abkommen%20mit%20der%20Republik%20Kosovo%20%C3%BCber%20soziale%20Sicherheit%20%282018%29.md) | Abkommen vom 8. Juni 2018 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kosovo über soziale Sicherheit |  | 2019-09-01 | 2019-09-01 ([AS 2019 2597](https://fedlex.data.admin.ch/eli/oc/2019/484)) |
 | [0.831.109.514.1](0.831.109.514.1%20Abkommen%20mit%20dem%20F%C3%BCrstentum%20Liechtenstein%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 8. März 1989 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über Soziale Sicherheit (mit Schlussprotokoll) |  | 1990-05-01 | 2002-08-14 ([AS 1990 637](https://fedlex.data.admin.ch/eli/oc/1990/637_637_637)) |
 | [0.831.109.514.11](0.831.109.514.11%20Erstes%20Zusatzabkommen%20zum%20Abkommen%20mit%20dem%20F%C3%BCrstentum%20Liechtenstein%20%C3%BCber%20Soziale%20Sicherheit%20%281996%29.md) | Erstes Zusatzabkommen vom 9. Februar 1996 zum Abkommen vom 8. März 1989 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über Soziale Sicherheit |  | 1996-11-01 | 2002-08-14 ([AS 1997 1569](https://fedlex.data.admin.ch/eli/oc/1997/1569_1569_1569)) |
 | [0.831.109.514.12](0.831.109.514.12%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20dem%20F%C3%BCrstentum%20Liechtenstein%E2%80%A6%20%281990%29.md) | Verwaltungsvereinbarung vom 16. März 1990 zur Durchführung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über Soziale Sicherheit vom 8. März 1989 |  | 1990-05-01 | 1990-05-01 ([AS 1990 656](https://fedlex.data.admin.ch/eli/oc/1990/656_656_656)) |
