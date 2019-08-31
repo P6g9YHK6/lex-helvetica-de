@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [811.13](811.13%20Verordnung%20%C3%BCber%20die%20Amtei%C3%A4rzte%20und%20Amtei%C3%A4rztinnen.md) | Verordnung über die Amteiärzte und Amteiärztinnen |  | 2004-10-01 | 2013-01-01 ([SO GS 2012, 55](https://bgs.so.ch/api/de/change_documents/file_dictionaries/871/pdf_file)) |
 | [811.131](811.131%20Verordnung%20%C3%BCber%20die%20bedarfsabh%C3%A4ngige%20Zulassung%20von%20%C3%84rzten%20und%20%C3%84rztinnen%20%28Zulassungsstopp-Verordnung%29.md) | Verordnung über die bedarfsabhängige Zulassung von Ärzten und Ärztinnen | Zulassungsstopp-Verordnung | 2013-09-01 | 2019-07-01 |
 | [811.14](811.14%20Verordnung%20zum%20Schutz%20vor%20Passivrauchen.md) | Verordnung zum Schutz vor Passivrauchen |  | 2009-07-01 | 2010-05-01 ([SO GS 105, 14](https://bgs.so.ch/api/de/change_documents/file_dictionaries/686/pdf_file)) |
+| [811.16](811.16%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20eidgen%C3%B6ssischen%E2%80%A6%20%28kantonale%20Epidemienverordnung%2C%20V%20EpG%29.md) | Verordnung über den Vollzug der eidgenössischen Epidemiengesetzgebung | kantonale Epidemienverordnung, V EpG | 2019-09-01 | 2019-09-01 ([SO GS 2019, 12](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1261/pdf_file)) |
