@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
@@ -28,12 +28,10 @@
 | [172.240](172.240%20Reglement%20%C3%BCber%20das%20Management%20von%20Konflikten%20und%20Gewalt%20am%20Arbeitsplatz.md) | Reglement über das Management von Konflikten und Gewalt am Arbeitsplatz |  | 2013-01-01 | 2013-01-01 |
 | [172.4](172.4%20Gesetz%20betreffend%20die%20Besoldung%20der%20Angestellten%20des%20Staates%20Wallis.md) | Gesetz betreffend die Besoldung der Angestellten des Staates Wallis |  | 1999-01-01 | 2011-07-01 |
 | [172.410](172.410%20Verordnung%20%C3%BCber%20die%20Besoldung%20der%20Angestellten%20des%20Staates%20Wallis%20%28VBes%29.md) | Verordnung über die Besoldung der Angestellten des Staates Wallis | VBes | 2005-08-01 | 2012-01-01 |
-| [172.415](172.415%20Ausf%C3%BChrungsreglement%20betreffend%20die%20Einf%C3%BChrung%20und%20Anwendung%20des%20dreizehnten%20Monatslohnes.md) | Ausführungsreglement betreffend die Einführung und Anwendung des dreizehnten Monatslohnes |  | 1990-01-01 | 1990-01-01 |
 | [172.431](172.431%20Spesenreglement.md) | Spesenreglement |  | 2005-08-01 | 2018-05-01 ([VS 2018-019](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/406/pdf_file)) |
 | [172.432](172.432%20Reglement%20welches%20die%20verschiedenen%20Spesen-%20und%20Reiseentsch%C3%A4digungen%20f%C3%BCr%20die%20Arbeiter%E2%80%A6.md) | Reglement welches die verschiedenen Spesen- und Reiseentschädigungen für die Arbeiter und die Strassenwärter der Dienststelle für Mobilität festlegt |  | 2005-01-01 | 2017-07-01 |
 | [172.433](172.433%20Beschluss%20%C3%BCber%20die%20Kommissionsentsch%C3%A4digungen.md) | Beschluss über die Kommissionsentschädigungen |  | 1999-07-01 | 2008-01-01 |
 | [172.5](172.5%20Gesetz%20%C3%BCber%20die%20staatlichen%20Vorsorgeeinrichtungen.md) | Gesetz über die staatlichen Vorsorgeeinrichtungen |  | 2007-01-01 | 2014-01-01 |
 | [172.510](172.510%20Reglement%20%C3%BCber%20die%20Delegiertenversammlung%20der%20PKWAL.md) | Reglement über die Delegiertenversammlung der PKWAL |  | 2010-01-01 | 2010-01-01 |
-| [172.520](172.520%20Beschluss%20%C3%BCber%20die%20Bestimmung%20der%20Ausgangsdeckungsgrade%20der%20PKWAL%20und%20der%20Bildung%20einer%E2%80%A6.md) | Beschluss über die Bestimmung der Ausgangsdeckungsgrade der PKWAL und der Bildung einer Wertschwankungsreserve |  | 2013-12-31 | 2013-12-31 |
 | [172.6](172.6%20Gesetz%20%C3%BCber%20das%20Verwaltungsverfahren%20und%20die%20Verwaltungsrechtspflege%20%28VVRG%29.md) | Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege | VVRG | 2001-01-01 | 2018-01-01 |
 | [172.61](172.61%20Gesetz%20zur%20Aufhebung%20einer%20verwaltungsinternen%20Beschwerdeinstanz.md) | Gesetz zur Aufhebung einer verwaltungsinternen Beschwerdeinstanz |  | 1996-03-15 | 1996-03-15 |
