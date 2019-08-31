@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [811.11](811.11%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 1996-01-01 | 2014-01-01 ([SO GS 2013, 36](https://bgs.so.ch/api/de/change_documents/file_dictionaries/956/pdf_file)) |
+| [811.11](811.11%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 1996-01-01 | 2019-09-01 ([SO GS 2018, 34](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1258/pdf_file)) |
 | [811.12](811.12%20Vollzugsverordnung%20zum%20Gesundheitsgesetz%20%28GesV%29.md) | Vollzugsverordnung zum Gesundheitsgesetz | GesV | 1992-05-01 | 2014-01-01 ([SO GS 2013, 40](https://bgs.so.ch/api/de/change_documents/file_dictionaries/949/pdf_file)) |
 | [811.13](811.13%20Verordnung%20%C3%BCber%20die%20Amtei%C3%A4rzte%20und%20Amtei%C3%A4rztinnen.md) | Verordnung über die Amteiärzte und Amteiärztinnen |  | 2004-10-01 | 2013-01-01 ([SO GS 2012, 55](https://bgs.so.ch/api/de/change_documents/file_dictionaries/871/pdf_file)) |
 | [811.131](811.131%20Verordnung%20%C3%BCber%20die%20bedarfsabh%C3%A4ngige%20Zulassung%20von%20%C3%84rzten%20und%20%C3%84rztinnen%20%28Zulassungsstopp-Verordnung%29.md) | Verordnung über die bedarfsabhängige Zulassung von Ärzten und Ärztinnen | Zulassungsstopp-Verordnung | 2013-09-01 | 2019-07-01 |
