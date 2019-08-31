@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [901.100](901.100%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Regionalpolitik.md) | Verordnung zum Gesetz über die Regionalpolitik |  | 2010-01-01 | 2019-01-01 ([VS 2018-066](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/518/pdf_file)) |
 | [902.1](902.1%20Gesetz%20zur%20F%C3%B6rderung%20der%20Bergbahnen%20%28GFBB%29.md) | Gesetz zur Förderung der Bergbahnen | GFBB | 2019-03-01 | 2019-03-01 |
 | [902.100](902.100%20Verordnung%20zum%20Gesetz%20zur%20F%C3%B6rderung%20der%20Bergbahnen%20%28VGFBB%29.md) | Verordnung zum Gesetz zur Förderung der Bergbahnen | VGFBB | 2019-03-01 | 2019-03-01 ([VS 2019-022](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/584/pdf_file)) |
+| [902.110](902.110%20Reglement%20%C3%BCber%20den%20Kantonalen%20Bergbahnfonds.md) | Reglement über den Kantonalen Bergbahnfonds |  | 2019-09-01 | 2019-09-01 ([VS 2019-079](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/710/pdf_file)) |
