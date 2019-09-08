@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 188](https://img.shields.io/badge/Erlasse-188-A3261F)
+![Erlasse: 189](https://img.shields.io/badge/Erlasse-189-A3261F)
 
 ## Erlasse
 
@@ -85,6 +85,7 @@
 | [0.748.127.194.16](0.748.127.194.16%20Abkommen%20mit%20der%20Regierung%20von%20Hong%20Kong%20%C3%BCber%20den%20Luftlinienverkehr%20%281988%29.md) | Abkommen vom 26. Januar 1988 zwischen dem Schweizerischen Bundesrat und der Regierung von Hong Kong über den Luftlinienverkehr |  | 1993-02-01 | 2007-03-26 ([AS 1993 1512](https://fedlex.data.admin.ch/eli/oc/1993/1512_1512_1512)) |
 | [0.748.127.194.18](0.748.127.194.18%20Abkommen%20mit%20der%20Volksrepublik%20Ungarn%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281967%29.md) | Abkommen vom 19. Juli 1967 zwischen der Schweizerischen Eidgenossenschaft und der Volksrepublik Ungarn über den regelmässigen Luftverkehr |  | 1968-07-22 | 2004-09-30 ([AS 1968 1097](https://fedlex.data.admin.ch/eli/oc/1968/1097_1137_1053)) |
 | [0.748.127.194.23](0.748.127.194.23%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Indien%20%C3%BCber%20den%20Luftlinienverkehr%20%282001%29.md) | Abkommen vom 2. Mai 2001 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Indien über den Luftlinienverkehr (mit Anhang) |  | 2002-01-11 | 2017-12-07 ([AS 2021 520](https://fedlex.data.admin.ch/eli/oc/2021/520)) |
+| [0.748.127.194.27](0.748.127.194.27%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Indonesien%20%C3%BCber%20den%20Luftlinienverkehr%20%282016%29.md) | Abkommen vom 31. März 2016 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Indonesien über den Luftlinienverkehr |  | 2019-09-09 | 2019-09-09 ([AS 2019 3015](https://fedlex.data.admin.ch/eli/oc/2019/549)) |
 | [0.748.127.194.32](0.748.127.194.32%20Abkommen%20%C3%BCber%20den%20Luftverkehr%20mit%20dem%20K%C3%B6nigreich%20Irak%20%281952%29.md) | Abkommen vom 31. März 1952 über den Luftverkehr zwischen der Schweiz und dem Königreich Irak |  | 1956-06-30 | 1962-04-01 ([AS 1953 1207](https://fedlex.data.admin.ch/eli/oc/1953/1207_1233_1275)) |
 | [0.748.127.194.36](0.748.127.194.36%20Abkommen%20%C3%BCber%20den%20Luftverkehr%20mit%20der%20Regierung%20der%20Islamischen%20Republik%20Iran%20%282004%29.md) | Abkommen vom 24. Mai 2004 über den Luftverkehr zwischen dem Schweizerischen Bundesrat und der Regierung der Islamischen Republik Iran (mit Anhang) |  | 2007-01-16 | 2007-01-16 ([AS 2007 443](https://fedlex.data.admin.ch/eli/oc/2007/92)) |
 | [0.748.127.194.41](0.748.127.194.41%20Provisorische%20Vereinbarung%20mit%20Irland%20betreffend%20Luftverkehrslinien%20%281948%29.md) | Provisorische Vereinbarung vom 6. Mai 1948 zwischen der Schweiz und Irland betreffend Luftverkehrslinien |  | 1948-05-06 | 1957-11-07 ([AS 1951 573](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
