@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
+![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
 
 ## Erlasse
 
@@ -42,3 +42,4 @@
 | [153.771](153.771%20Verf%C3%BCgung%20%C3%BCber%20die%20Zeichnungsberechtigung%20und%20die%20Delegation%20von%20Zust%C3%A4ndigkeiten%E2%80%A6.md) | Verfügung über die Zeichnungsberechtigung und die Delegation von Zuständigkeiten in der Finanzdirektion |  | 2012-03-01 | 2019-01-05 ([ZG 2019/007](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2634/pdf_file)) |
 | [153.772](153.772%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Zust%C3%A4ndigkeiten%20der%20Finanzdirektion%20bei%20der%20F%C3%BChrung%E2%80%A6.md) | Verfügung über die Delegation von Zuständigkeiten der Finanzdirektion bei der Führung von erstinstanzlichen Verwaltungsverfahren, Verwaltungsbeschwerde- sowie Verwaltungsgerichtsbeschwerdeverfahren |  | 2016-01-18 | 2016-01-18 ([ZG 2016/003](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2425/pdf_file)) |
 | [153.8](153.8%20Kantonsratsbeschluss%20betreffend%20%C3%84nderung%20der%20namentlichen%20Nennung%20der%20Direktionen%20und%20der%20%C3%84mter%E2%80%A6.md) | Kantonsratsbeschluss betreffend Änderung der namentlichen Nennung der Direktionen und der Ämter in den Gesetzessammlungen durch die neutralen Bezeichnungen «zuständige Direktion» und «zuständiges Amt» |  | 2019-01-01 | 2019-01-01 ([ZG 2018/059](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2621/pdf_file)) |
+| [153.81](153.81%20Verordnung%20betreffend%20%C3%84nderung%20der%20namentlichen%20Nennung%20der%20Direktionen%20und%20der%20%C3%84mter%E2%80%A6.md) | Verordnung betreffend Änderung der namentlichen Nennung der Direktionen und der Ämter in den Gesetzessammlungen durch die neutralen Bezeichnungen «zuständige Direktion» und «zuständiges Amt» |  | 2019-09-14 | 2019-09-14 ([ZG 2019/053](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2686/pdf_file)) |
