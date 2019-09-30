@@ -1,0 +1,254 @@
+---
+canton: "BL"
+nr: "501"
+title: "Gesetz zur Förderung der Standortqualität"
+short: "Standortförderungsgesetz"
+link: "https://bl.clex.ch/app/de/texts_of_law/501"
+version_date: "2019-10-01"
+type: "Gesetz"
+adopted: "2007-04-19"
+in_force_since: "1993-01-11"
+source_format: "lexwork"
+---
+
+# Gesetz zur Förderung der Standortqualität
+
+(Standortförderungsgesetz)
+
+Vom 19.04.2007 (Stand 01.10.2019)
+
+Der Landrat des Kantons Basel-Landschaft,
+
+gestützt auf § 63 Absatz 1 und § 121 der Kantonsverfassung vom 17. Mai 1984[^preamble-1],
+
+beschliesst:[^preamble-2]
+
+[^preamble-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de/art63)
+[^preamble-2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 21. Juni 2007.
+
+## 1 Geltungsbereich
+
+### § 1 Zweck <a id="art-1"></a>
+
+<sup>1</sup> Der Kanton fördert zusammen mit den Gemeinden und den Wirtschaftsverbänden die volkswirtschaftliche Entwicklung mit dem Ziel, die Leistungs- und Wettbewerbsfähigkeit der Wirtschaft mit geeigneten Massnahmen zu stärken und damit bestehende Arbeitsplätze zu sichern und neue zu schaffen.
+
+<sup>2</sup> Er setzt sich in allen Bereichen seiner Zuständigkeit für die Verbesserung der Rahmenbedingungen ein, welche der Stärkung der Wirtschafts- und Innovationskraft sowie der Standortqualität förderlich sind. Dazu zählen insbesondere Massnahmen betreffend:
+
+- a. Ausschöpfung des Arbeitskräftepotenzials,
+- b. Vereinbarkeit von Familie und Beruf,
+- c. Attraktivitätssteigerung der dualen Berufsbildung,
+- d. Verkehrserschliessung und Raumplanung,
+- e. administrative Entlastung von kleineren und mittleren Unternehmen,
+- f. Verbesserung eines innovationsfördernden Umfelds sowie
+- g. Erhöhung der steuerlichen Attraktivität.
+
+<sup>3</sup> Der Regierungsrat sorgt für eine institutionalisierte interdirektionale, überregionale und kommunale Koordination und Vernetzung der verschiedenen staatlichen Aufgaben im Hinblick auf die Förderung der wirtschaftlichen Entwicklung und der Standortqualität.
+
+<sup>4</sup> Die Massnahmen dieses Gesetzes dürfen nicht zu Wettbewerbsverzerrungen führen.
+
+## 2 Massnahmen
+
+### § 2 Wirtschafts- und standortpolitische Massnahmen <a id="art-2"></a>
+
+<sup>1</sup> Der Kanton kann im Rahmen seiner Wirtschafts- und Standortpolitik insbesondere Massnahmen ergreifen zur:
+
+- a. Unterstützung von Projekten und Vorhaben, welche zu einer Verbesserung der Wettbewerbsfähigkeit des Standortes führen;
+- b. Ansiedlung von wertschöpfungsintensiven und wachstumsfähigen Unternehmen;
+- c. Beobachtung und Analyse der Wirtschaftsentwicklung;
+- d. …
+- e. …
+- f. Verbesserung der Wahrnehmung und des Bekanntheitsgrades der Wirtschaftsregion im In- und Ausland;
+- g. Arealentwicklung, welche die Attraktivität von Arbeitsgebieten steigert und die Anzahl verfügbarer Wirtschaftsflächen erhöht, sowie zur Unterstützung von Unternehmen und der Standortgemeinden bei An-, Um- und Erweiterungsbauplänen.
+
+### § 3 … <a id="art-3"></a>
+
+### § 3a Weitere Massnahmen <a id="art-3a"></a>
+
+<sup>1</sup> Der Kanton kann Beiträge leisten, insbesondere an:
+
+- a. die Erarbeitung von Studien und Konzepten;
+- b. überbetriebliche Kooperations- und Gemeinschaftsprojekte;
+- c. flankierende Massnahmen im Sinne der kantonalen Standortförderung;
+- d. regionale Gründungs-, Innovations- oder Technologiezentren;
+- e. Förderpreise für herausragende Leistungen zur Stärkung der regionalen Wirtschaft;
+- f. kantonale Messen und Ausstellungen.
+
+### § 3b Regionale und überregionale Institutionen und Organisationen sowie Gemeinden <a id="art-3b"></a>
+
+<sup>1</sup> An regionale und überregionale Institutionen und Organisationen sowie an Gemeinden können Finanzierungsbeiträge gewährt werden, wenn sie durch ihre Tätigkeit massgeblich dazu beitragen:
+
+- a. die Attraktivität und Sichtbarkeit von Gemeinden und Regionen als Wirtschaftsstandort oder von Branchen zu erhöhen,
+- b. die Wettbewerbsfähigkeit des regionalen Wirtschaftsraumes zu steigern oder
+- c. die volks- und betriebswirtschaftlichen Grundlagen für die Entwicklung von Strategien, Konzepten und Programmen für Gemeinden, Regionen oder Branchen bereitzustellen.
+
+### § 4 Kooperationen <a id="art-4"></a>
+
+<sup>1</sup> Der Kanton arbeitet mit Organisationen des Bundes, anderer Kantone und Regionen sowie mit Gemeinden, Sozialpartnern, Wirtschaftsverbänden und mit anderen öffentlichen und privaten Institutionen sowie mit Unternehmen im In- und Ausland zusammen.
+
+<sup>2</sup> Er kann Aufgaben mit einem Leistungsauftrag für eine bestimmte Zeit ganz oder teilweise übertragen, insbesondere an:
+
+- a. Wissens- und Technologietransferstellen;
+- b. Wirtschaftsverbände;
+- c. regionale und überregionale Organisationen.
+
+### § 5a Finanzierung <a id="art-5a"></a>
+
+<sup>1</sup> Das zuständige Organ bewilligt die Ausgaben für die in diesem Gesetz vorgesehenen Förderungs- und Unterstützungsmassnahmen in der Regel für 4 Jahre.
+
+<sup>2</sup> Ausgaben für spezielle Förderungs- und Unterstützungsmassnahmen im Interesse der Standortattraktivität werden dem Landrat mit einer ebenfalls auf jeweils 4 Jahre befristeten Rahmenausgabenbewilligung beantragt.
+
+## 3
+
+### § 5 … <a id="art-5"></a>
+
+### § 6 … <a id="art-6"></a>
+
+### § 7 Leistungsanspruch <a id="art-7"></a>
+
+<sup>1</sup> Es besteht kein Rechtsanspruch auf Gewährung der in diesem Gesetz vorgesehenen Förderungs- oder Unterstützungsleistungen. Diese können zudem an Bedingungen und Sicherheiten geknüpft werden.
+
+<sup>2</sup> Die Ausrichtung von Unterstützungsleistungen setzt die Einreichung eines begründeten Gesuchs voraus.
+
+<sup>3</sup> Auf Gesuche wird in der Regel nicht eingetreten, wenn zum Zeitpunkt der Einreichung bereits mit der Ausführung des Projektes begonnen wurde.
+
+## 4 Organisation und Zuständigkeit
+
+### § 8 … <a id="art-8"></a>
+
+### § 8a Zuständigkeit <a id="art-8a"></a>
+
+<sup>1</sup> Die Volkswirtschafts- und Gesundheitsdirektion ist zuständig für den Vollzug des Gesetzes.
+
+<sup>2</sup> Sie sorgt beim Erlass und bei der Anwendung von Vorschriften, die den Geltungsbereich des Gesetzes und der Verordnung berühren, für die notwendige Koordination.
+
+### § 8b Standortförderungskommission <a id="art-8b"></a>
+
+<sup>1</sup> Der Regierungsrat wählt eine Standortförderungskommission.
+
+<sup>2</sup> Sie berät den Regierungsrat in strategischen standortpolitischen Fragen.
+
+<sup>3</sup> Die Kommission besteht aus 7–9 verwaltungsexternen Mitgliedern und setzt sich zusammen aus:
+
+- a. 2 Vertreterinnen oder Vertretern der Gemeinden;
+- b. 2 Vertreterinnen oder Vertretern der Wirtschaftsverbände;
+- c. 1 Vertreterin oder Vertreter der Arbeitnehmendenorganisationen;
+- d. erfahrenen Führungs- und Fachpersonen der Wirtschaft mit regionaler Verankerung.
+
+<sup>4</sup> Die Vorsteherin oder der Vorsteher der Volkswirtschafts- und Gesundheitsdirektion nimmt an den Kommissionssitzungen ohne Stimmrecht teil und übernimmt von Amtes wegen deren Vorsitz.
+
+<sup>5</sup> Die Dienststellenleiterin oder der Dienststellenleiter der Standortförderung nimmt an den Sitzungen der Kommission ohne Stimmrecht teil.
+
+<sup>6</sup> Die Dienststelle Standortförderung führt das Aktuariat der Kommission.
+
+### § 9 Zuständigkeit der Kommission <a id="art-9"></a>
+
+<sup>1</sup> Die Standortförderungskommission hat insbesondere folgende Aufgaben:
+
+- a. jährliche Beurteilung der strategischen Ausrichtung der Wirtschafts- und der Standortförderung auf deren Schwerpunktsetzung sowie der darauf basierenden Massnahmen auf deren Angemessenheit und Wirkung mit anschliessender Berichterstattung in Form eines schriftlichen Jahresberichts an den Regierungsrat;
+- b. periodische Beurteilung des Mittelbedarfs und der Mittelverwendung;
+- c. Beratung des Regierungsrates in Fragen der administrativen Entlastung von Unternehmen sowie in allen weiteren Fragen, die im Zusammenhang mit der Wirtschafts- und Standortförderung stehen.
+
+<sup>2</sup> …
+
+<sup>3</sup> …
+
+<sup>4</sup> …
+
+### § 10 Beratungs- und Koordinationsstelle <a id="art-10"></a>
+
+<sup>1</sup> …
+
+<sup>2</sup> Der Kanton führt eine Anlauf-, Informations-, Beratungs- und Koordinationsstelle für die Anliegen der Wirtschaft, der Verwaltung und der Gemeinden und sorgt für die Vermittlung von Auskünften sowie Kontakten im Zusammenhang mit Fragen der Wirtschafts- und Standortförderung.
+
+<sup>3</sup> Ihr obliegen alle administrativen Aufgaben, die sich aus der Umsetzung dieses Gesetzes ergeben.
+
+<sup>4</sup> Sie arbeitet mit den regionalen und kommunalen Wirtschaftsförderungsstellen zusammen.
+
+<sup>5</sup> Die überdirektionale Zusammenarbeit im Bereich der Wirtschafts- und Standortförderung regelt der Regierungsrat auf dem Verordnungsweg.
+
+### § 11 Einreichung von Gesuchen <a id="art-11"></a>
+
+<sup>1</sup> Gesuche sind an die Dienststelle Standortförderung zu richten.
+
+<sup>2</sup> Die Gesuchsteller sind verpflichtet, alle zur Beurteilung notwendigen Auskünfte zu erteilen und Einsicht in die Geschäftsbücher und andere Unterlagen zu gewähren.
+
+<sup>3</sup> Im Falle der Verletzung der Auskunftspflicht, trügerischer Auskünfte, des Verschweigens von Tatsachen oder der Irreführung wird die Zusicherung oder Gewährung der Unterstützung sofort rückgängig gemacht. Bereits erfolgte Leistungen sind zurückzuzahlen. Die strafrechtliche Verfolgung bleibt vorbehalten.
+
+## 5 Übergangs- und Schlussbestimmungen
+
+### § 12 Aufhebung bisherigen Rechts <a id="art-12"></a>
+
+<sup>1</sup> Es werden aufgehoben:
+
+- a. Das Wirtschaftsförderungsgesetz vom 28. Januar 1980[^art_12-1].
+- b. Das Wirtschaftsförderungsdekret vom 28. Januar 1980[^art_12-2].
+
+[^art_12-1]: GS 27.483, SGS 501
+[^art_12-2]: GS 27.486, SGS 501.1
+
+### § 13 Übergangsbestimmungen <a id="art-13"></a>
+
+<sup>1</sup> Dieses Gesetz findet auch auf Verfahren Anwendung, die im Zeitpunkt des In-Kraft-Tretens bereits hängig sind.
+
+<sup>2</sup> Für Beiträge, die nach altem Recht zugesprochen worden sind, gelten weiterhin die Bestimmungen des Wirtschaftsförderungsgesetzes vom 28. Januar 1980[^art_13-1].
+
+[^art_13-1]: GS 27.483
+
+### § 14 Inkrafttreten <a id="art-14"></a>
+
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes.[^art_14-1]
+
+[^art_14-1]: Vom Regierungsrat am 26. Juni 2007 auf den 1. August 2007 in Kraft gesetzt.
+
+Fundstelle: GS 36.0140
+
+## Anhänge
+
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4988)
+
+## Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 19.04.2007 | 01.08.2007 | Erlass | Erstfassung | GS 36.0140 |
+| 13.12.2018 | 01.10.2019 | Erlasstitel | geändert | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 1 | Titel geändert | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 1 Abs. 1 | geändert | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 1 Abs. 2 | geändert | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 1 Abs. 2, Bst. a. | eingefügt | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 1 Abs. 2, Bst. b. | eingefügt | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 1 Abs. 2, Bst. c. | eingefügt | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 1 Abs. 2, Bst. d. | eingefügt | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 1 Abs. 2, Bst. e. | eingefügt | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 1 Abs. 2, Bst. f. | eingefügt | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 1 Abs. 2, Bst. g. | eingefügt | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 2 Abs. 1, Bst. a. | geändert | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 2 Abs. 1, Bst. d. | aufgehoben | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 2 Abs. 1, Bst. e. | aufgehoben | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 2 Abs. 1, Bst. f. | geändert | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 2 Abs. 1, Bst. g. | eingefügt | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 3 | aufgehoben | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 3a | eingefügt | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 3b | eingefügt | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 5a | eingefügt | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | Titel 3 | aufgehoben | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 5 | aufgehoben | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 6 | aufgehoben | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 7 Abs. 2 | eingefügt | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 7 Abs. 3 | eingefügt | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 8 | aufgehoben | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 8a | eingefügt | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 8b | eingefügt | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 9 Abs. 1 | geändert | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 9 Abs. 1, Bst. a. | eingefügt | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 9 Abs. 1, Bst. b. | eingefügt | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 9 Abs. 1, Bst. c. | eingefügt | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 9 Abs. 2 | aufgehoben | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 9 Abs. 3 | aufgehoben | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 9 Abs. 4 | aufgehoben | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 10 Abs. 1 | aufgehoben | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 10 Abs. 2 | geändert | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 10 Abs. 5 | eingefügt | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 11 Abs. 1 | geändert | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | § 11 Abs. 2 | geändert | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | Anhang 1 | Inhalt geändert | GS 2019.015 |
