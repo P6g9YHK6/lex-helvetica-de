@@ -4,18 +4,18 @@ nr: "501"
 title: "Gesetz zur Förderung der Standortqualität"
 short: "Standortförderungsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/501"
-version_date: "2007-08-01"
+version_date: "2019-10-01"
 type: "Gesetz"
 adopted: "2007-04-19"
 in_force_since: "1993-01-11"
 source_format: "lexwork"
 ---
 
-# Gesetz zur Förderung der Wirtschaft
+# Gesetz zur Förderung der Standortqualität
 
-(Wirtschaftsförderungsgesetz)
+(Standortförderungsgesetz)
 
-Vom 19.04.2007 (Stand 01.08.2007)
+Vom 19.04.2007 (Stand 01.10.2019)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -28,11 +28,19 @@ beschliesst:[^preamble-2]
 
 ## 1 Geltungsbereich
 
-### § 1 Grundsätze <a id="art-1"></a>
+### § 1 Zweck <a id="art-1"></a>
 
-<sup>1</sup> Der Kanton fördert zusammen mit den Gemeinden die volkswirtschaftliche Entwicklung mit dem Ziel, die Leistungs- und Wettbewerbsfähigkeit der Wirtschaft mit geeigneten Massnahmen zu stärken und damit bestehende Arbeitsplätze zu sichern und neue zu schaffen.
+<sup>1</sup> Der Kanton fördert zusammen mit den Gemeinden und den Wirtschaftsverbänden die volkswirtschaftliche Entwicklung mit dem Ziel, die Leistungs- und Wettbewerbsfähigkeit der Wirtschaft mit geeigneten Massnahmen zu stärken und damit bestehende Arbeitsplätze zu sichern und neue zu schaffen.
 
-<sup>2</sup> Er setzt sich in allen Bereichen seiner Zuständigkeit für nachhaltige Rahmenbedingungen ein, welche der Standortqualität förderlich sind.
+<sup>2</sup> Er setzt sich in allen Bereichen seiner Zuständigkeit für die Verbesserung der Rahmenbedingungen ein, welche der Stärkung der Wirtschafts- und Innovationskraft sowie der Standortqualität förderlich sind. Dazu zählen insbesondere Massnahmen betreffend:
+
+- a. Ausschöpfung des Arbeitskräftepotenzials,
+- b. Vereinbarkeit von Familie und Beruf,
+- c. Attraktivitätssteigerung der dualen Berufsbildung,
+- d. Verkehrserschliessung und Raumplanung,
+- e. administrative Entlastung von kleineren und mittleren Unternehmen,
+- f. Verbesserung eines innovationsfördernden Umfelds sowie
+- g. Erhöhung der steuerlichen Attraktivität.
 
 <sup>3</sup> Der Regierungsrat sorgt für eine institutionalisierte interdirektionale, überregionale und kommunale Koordination und Vernetzung der verschiedenen staatlichen Aufgaben im Hinblick auf die Förderung der wirtschaftlichen Entwicklung und der Standortqualität.
 
@@ -44,32 +52,34 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Der Kanton kann im Rahmen seiner Wirtschafts- und Standortpolitik insbesondere Massnahmen ergreifen zur:
 
-- a. Unterstützung von einzelbetrieblichen oder betriebsübergreifenden Projekten und Vorhaben, welche zu einer Verbesserung der Wettbewerbsfähigkeit einer Unternehmung, einer Gruppierung oder einer Branche oder zur Verbesserung der Standortqualität führen;
+- a. Unterstützung von Projekten und Vorhaben, welche zu einer Verbesserung der Wettbewerbsfähigkeit des Standortes führen;
 - b. Ansiedlung von wertschöpfungsintensiven und wachstumsfähigen Unternehmen;
 - c. Beobachtung und Analyse der Wirtschaftsentwicklung;
-- d. Schaffung neuer Lehrstellen und Lehrbetriebsverbünde sowie zur Steigerung der Attraktivität der Berufslehre;
-- e. Förderung der Vereinbarkeit von Familie und Beruf;
-- f. Verbesserung der Wahrnehmung und des Bekanntheitsgrades der Wirtschaftsregion im In- und Ausland.
+- d. …
+- e. …
+- f. Verbesserung der Wahrnehmung und des Bekanntheitsgrades der Wirtschaftsregion im In- und Ausland;
+- g. Arealentwicklung, welche die Attraktivität von Arbeitsgebieten steigert und die Anzahl verfügbarer Wirtschaftsflächen erhöht, sowie zur Unterstützung von Unternehmen und der Standortgemeinden bei An-, Um- und Erweiterungsbauplänen.
 
-### § 3 Einzelbetriebliche Massnahmen <a id="art-3"></a>
+### § 3 … <a id="art-3"></a>
 
-<sup>1</sup> Einzelbetriebliche Massnahmen umfassen insbesondere die:
+### § 3a Weitere Massnahmen <a id="art-3a"></a>
 
-- a. einfache Verbürgung von Bankkrediten während maximal 5 Jahren;
-- b. Finanzierung von Projekten, welche den Zugang zu neuen Technologien und zu Auslandmärkten schaffen;
-- c. Finanzierung von konkreten Innovations- oder Transformationsprojekten von zukunftsfähigen Unternehmen, deren Existenz für den Kanton, die Gemeinden oder die Region wichtig sind.
+<sup>1</sup> Der Kanton kann Beiträge leisten, insbesondere an:
 
-<sup>2</sup> Einzelbetriebliche Massnahmen können getroffen werden, wenn:
+- a. die Erarbeitung von Studien und Konzepten;
+- b. überbetriebliche Kooperations- und Gemeinschaftsprojekte;
+- c. flankierende Massnahmen im Sinne der kantonalen Standortförderung;
+- d. regionale Gründungs-, Innovations- oder Technologiezentren;
+- e. Förderpreise für herausragende Leistungen zur Stärkung der regionalen Wirtschaft;
+- f. kantonale Messen und Ausstellungen.
 
-- a. das Vorhaben von erheblicher volkswirtschaftlicher Bedeutung für den Kanton, die Gemeinden oder die Region ist; und
-- b. damit die Zukunftsaussichten bestehender Arbeitsplätze verbessert oder neue Arbeitsplätze geschaffen werden; und
-- c. die eigenen Anstrengungen und Vorkehrungen der privaten Wirtschaft nicht ausreichen.
+### § 3b Regionale und überregionale Institutionen und Organisationen sowie Gemeinden <a id="art-3b"></a>
 
-<sup>3</sup> Die finanzielle Unterstützung wird in einer Vereinbarung geregelt und darf in der Regel 25% der Investitions- oder 50% der Projektkosten nicht überschreiten.
+<sup>1</sup> An regionale und überregionale Institutionen und Organisationen sowie an Gemeinden können Finanzierungsbeiträge gewährt werden, wenn sie durch ihre Tätigkeit massgeblich dazu beitragen:
 
-<sup>4</sup> Finanzierungsbeiträge sind zurückzuzahlen, falls der Betrieb oder dessen Sitz innert 10 Jahren ganz oder teilweise ausserhalb des Kantons verlegt oder aufgehoben wird.
-
-<sup>5</sup> Der Regierungsrat ist ermächtigt, die Rückzahlung ganz oder teilweise zu erlassen, wenn es besondere Verhältnisse aus volkswirtschaftlichen Gründen erfordern.
+- a. die Attraktivität und Sichtbarkeit von Gemeinden und Regionen als Wirtschaftsstandort oder von Branchen zu erhöhen,
+- b. die Wettbewerbsfähigkeit des regionalen Wirtschaftsraumes zu steigern oder
+- c. die volks- und betriebswirtschaftlichen Grundlagen für die Entwicklung von Strategien, Konzepten und Programmen für Gemeinden, Regionen oder Branchen bereitzustellen.
 
 ### § 4 Kooperationen <a id="art-4"></a>
 
@@ -81,79 +91,86 @@ beschliesst:[^preamble-2]
 - b. Wirtschaftsverbände;
 - c. regionale und überregionale Organisationen.
 
-## 3 Wirtschaftsförderungsfonds
+### § 5a Finanzierung <a id="art-5a"></a>
 
-### § 5 Fondsfinanzierung <a id="art-5"></a>
+<sup>1</sup> Das zuständige Organ bewilligt die Ausgaben für die in diesem Gesetz vorgesehenen Förderungs- und Unterstützungsmassnahmen in der Regel für 4 Jahre.
 
-<sup>1</sup> Zur Finanzierung der in diesem Gesetz vorgesehenen Förderungs- und Unterstützungsmassnahmen besteht ein Fonds für die Wirtschaftsförderung.
+<sup>2</sup> Ausgaben für spezielle Förderungs- und Unterstützungsmassnahmen im Interesse der Standortattraktivität werden dem Landrat mit einer ebenfalls auf jeweils 4 Jahre befristeten Rahmenausgabenbewilligung beantragt.
 
-<sup>2</sup> Er wird aus den Mitteln des kantonalen Finanzhaushaltes auf maximal CHF 20 Millionen aufgestockt.
+## 3
 
-<sup>3</sup> Der Fonds wird in der Folge jährlich mit einem Betrag in der Höhe von CHF 1 Million aus dem der Staatskasse zufallenden Anteil am Reingewinn der Basellandschaftlichen Kantonalbank geäufnet.
+### § 5 … <a id="art-5"></a>
 
-<sup>4</sup> Das Fondsvermögen ist jährlich zu marktüblichen Konditionen zu verzinsen. Der daraus hervorgehende Zinsertrag ist dem Fonds gutzuschreiben.
-
-<sup>5</sup> Das Fondsvermögen darf eine Untergrenze von CHF 5 Millionen nicht unterschreiten.
-
-<sup>6</sup> Der Gesamtbetrag der eingegangenen Bürgschaften darf in der Regel CHF 10 Millionen nicht übersteigen.
-
-<sup>7</sup> Erweisen sich die Mittel des Fonds als nicht ausreichend, ist der Landrat befugt, den Fonds aus den Mitteln des kantonalen Finanzhaushaltes zu erhöhen. Ein solcher Beschluss untersteht dem fakultativen Finanzreferendum.
-
-### § 6 Mittelverwendung <a id="art-6"></a>
-
-<sup>1</sup> Der Kanton kann aus dem Wirtschaftsförderungsfonds in Ergänzung zu den Massnahmen in § 2, § 3 und § 4 Beiträge leisten, insbesondere an:
-
-- a. die Erarbeitung von Studien und Konzepten;
-- b. Institutionen und regionale Organisationen, welche sich mit Standortförderung und Standortentwicklung befassen;
-- c. überbetriebliche Kooperations- und Gemeinschaftsprojekte;
-- d. die Finanzierung flankierender Massnahmen im Sinne der kantonalen Wirtschaftsförderung.
+### § 6 … <a id="art-6"></a>
 
 ### § 7 Leistungsanspruch <a id="art-7"></a>
 
 <sup>1</sup> Es besteht kein Rechtsanspruch auf Gewährung der in diesem Gesetz vorgesehenen Förderungs- oder Unterstützungsleistungen. Diese können zudem an Bedingungen und Sicherheiten geknüpft werden.
 
+<sup>2</sup> Die Ausrichtung von Unterstützungsleistungen setzt die Einreichung eines begründeten Gesuchs voraus.
+
+<sup>3</sup> Auf Gesuche wird in der Regel nicht eingetreten, wenn zum Zeitpunkt der Einreichung bereits mit der Ausführung des Projektes begonnen wurde.
+
 ## 4 Organisation und Zuständigkeit
 
-### § 8 Wirtschaftsförderungskommission <a id="art-8"></a>
+### § 8 … <a id="art-8"></a>
 
-<sup>1</sup> Der Regierungsrat wählt eine Wirtschaftsförderungskommission, die ihm beim Vollzug dieses Gesetzes unterstützend zur Seite steht.
+### § 8a Zuständigkeit <a id="art-8a"></a>
 
-<sup>2</sup> Sie umfasst 9 Personen und besteht aus jeweils gleich vielen Vertreterinnen und Vertretern der kantonalen Verwaltung sowie der Arbeitgeber- und der Arbeitnehmerorganisationen.
+<sup>1</sup> Die Volkswirtschafts- und Gesundheitsdirektion ist zuständig für den Vollzug des Gesetzes.
 
-<sup>3</sup> Mitglieder treten in den Ausstand, wenn Gesuche von Personen, Betrieben oder Institutionen behandelt werden, mit denen sie persönlich oder wirtschaftlich verbunden sind.
+<sup>2</sup> Sie sorgt beim Erlass und bei der Anwendung von Vorschriften, die den Geltungsbereich des Gesetzes und der Verordnung berühren, für die notwendige Koordination.
 
-<sup>4</sup> Die Sitzungen der Kommission und deren Protokolle sind nicht öffentlich.
+### § 8b Standortförderungskommission <a id="art-8b"></a>
 
-<sup>5</sup> Die Mitglieder der Kommission sind zur Verschwiegenheit über Angelegenheiten verpflichtet, die ihrer Natur nach oder gemäss besonderer Vorschrift geheim zu halten sind.
+<sup>1</sup> Der Regierungsrat wählt eine Standortförderungskommission.
+
+<sup>2</sup> Sie berät den Regierungsrat in strategischen standortpolitischen Fragen.
+
+<sup>3</sup> Die Kommission besteht aus 7–9 verwaltungsexternen Mitgliedern und setzt sich zusammen aus:
+
+- a. 2 Vertreterinnen oder Vertretern der Gemeinden;
+- b. 2 Vertreterinnen oder Vertretern der Wirtschaftsverbände;
+- c. 1 Vertreterin oder Vertreter der Arbeitnehmendenorganisationen;
+- d. erfahrenen Führungs- und Fachpersonen der Wirtschaft mit regionaler Verankerung.
+
+<sup>4</sup> Die Vorsteherin oder der Vorsteher der Volkswirtschafts- und Gesundheitsdirektion nimmt an den Kommissionssitzungen ohne Stimmrecht teil und übernimmt von Amtes wegen deren Vorsitz.
+
+<sup>5</sup> Die Dienststellenleiterin oder der Dienststellenleiter der Standortförderung nimmt an den Sitzungen der Kommission ohne Stimmrecht teil.
+
+<sup>6</sup> Die Dienststelle Standortförderung führt das Aktuariat der Kommission.
 
 ### § 9 Zuständigkeit der Kommission <a id="art-9"></a>
 
-<sup>1</sup> Der Wirtschaftsförderungskommission sind vorgängig sämtliche ausgabenwirksamen Vollzugsmassnahmen zur Beurteilung zu unterbreiten und die erforderlichen Entscheidungsgrundlagen zugänglich zu machen.
+<sup>1</sup> Die Standortförderungskommission hat insbesondere folgende Aufgaben:
 
-<sup>2</sup> Sie kann zu den Geschäften Vertreter und Vertreterinnen der Gesuchsteller sowie sachverständige Personen aus der Wirtschaft, der Wissenschaft, den Behörden und den Verbänden zur Anhörung einladen.
+- a. jährliche Beurteilung der strategischen Ausrichtung der Wirtschafts- und der Standortförderung auf deren Schwerpunktsetzung sowie der darauf basierenden Massnahmen auf deren Angemessenheit und Wirkung mit anschliessender Berichterstattung in Form eines schriftlichen Jahresberichts an den Regierungsrat;
+- b. periodische Beurteilung des Mittelbedarfs und der Mittelverwendung;
+- c. Beratung des Regierungsrates in Fragen der administrativen Entlastung von Unternehmen sowie in allen weiteren Fragen, die im Zusammenhang mit der Wirtschafts- und Standortförderung stehen.
 
-<sup>3</sup> Sie entscheidet selbständig und abschliessend pro Einzelfall über:
+<sup>2</sup> …
 
-- a. die Gewährung einfacher Bürgschaften bis zu einer Summe in der Höhe von CHF 1 Million;
-- b. die Vergabe von Beiträgen bis maximal CHF 50'000.
+<sup>3</sup> …
 
-<sup>4</sup> Bei einfachen Bürgschaften und Beiträgen, die die in Absatz 3 aufgeführten Höchstbeträge übersteigen, stellt sie Antrag an den Regierungsrat.
+<sup>4</sup> …
 
 ### § 10 Beratungs- und Koordinationsstelle <a id="art-10"></a>
 
-<sup>1</sup> Der Kanton führt eine Fachstelle für die Wirtschaftsförderung.
+<sup>1</sup> …
 
-<sup>2</sup> Sie ist Anlauf-, Informations-, Beratungs- und Koordinationsstelle für die Anliegen der Wirtschaft und sorgt für die Vermittlung von Auskünften sowie Kontakten im Zusammenhang mit Fragen der Wirtschaftsförderung.
+<sup>2</sup> Der Kanton führt eine Anlauf-, Informations-, Beratungs- und Koordinationsstelle für die Anliegen der Wirtschaft, der Verwaltung und der Gemeinden und sorgt für die Vermittlung von Auskünften sowie Kontakten im Zusammenhang mit Fragen der Wirtschafts- und Standortförderung.
 
 <sup>3</sup> Ihr obliegen alle administrativen Aufgaben, die sich aus der Umsetzung dieses Gesetzes ergeben.
 
 <sup>4</sup> Sie arbeitet mit den regionalen und kommunalen Wirtschaftsförderungsstellen zusammen.
 
+<sup>5</sup> Die überdirektionale Zusammenarbeit im Bereich der Wirtschafts- und Standortförderung regelt der Regierungsrat auf dem Verordnungsweg.
+
 ### § 11 Einreichung von Gesuchen <a id="art-11"></a>
 
-<sup>1</sup> Gesuche sind an die Wirtschaftsförderungsstelle zu richten.
+<sup>1</sup> Gesuche sind an die Dienststelle Standortförderung zu richten.
 
-<sup>2</sup> Die Gesuchsteller sind verpflichtet, alle zur Beurteilung notwendigen Auskünfte zu erteilen und insbesondere der Wirtschaftsförderungskommission Einsicht in die Geschäftsbücher und andere Unterlagen zu gewähren.
+<sup>2</sup> Die Gesuchsteller sind verpflichtet, alle zur Beurteilung notwendigen Auskünfte zu erteilen und Einsicht in die Geschäftsbücher und andere Unterlagen zu gewähren.
 
 <sup>3</sup> Im Falle der Verletzung der Auskunftspflicht, trügerischer Auskünfte, des Verschweigens von Tatsachen oder der Irreführung wird die Zusicherung oder Gewährung der Unterstützung sofort rückgängig gemacht. Bereits erfolgte Leistungen sind zurückzuzahlen. Die strafrechtliche Verfolgung bleibt vorbehalten.
 
@@ -187,4 +204,4 @@ GS 36.0140
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4031)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4988)
