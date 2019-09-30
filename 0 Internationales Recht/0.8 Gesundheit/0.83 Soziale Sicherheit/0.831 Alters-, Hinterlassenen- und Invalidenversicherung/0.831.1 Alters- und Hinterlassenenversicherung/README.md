@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 111](https://img.shields.io/badge/Erlasse-111-A3261F)
+![Erlasse: 112](https://img.shields.io/badge/Erlasse-112-A3261F)
 
 ## Erlasse
 
@@ -28,6 +28,7 @@
 | [0.831.109.163.15](0.831.109.163.15%20Vereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20Soziale%20Sicherheit%20%281968%29.md) | Vereinbarung vom 1. Oktober 1968 zur Durchführung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über Soziale Sicherheit |  | 1969-01-01 | 1990-01-01 ([AS 1990 369](https://fedlex.data.admin.ch/eli/oc/1990/369_369_369)) |
 | [0.831.109.172.1](0.831.109.172.1%20Abkommen%20%C3%BCber%20Soziale%20Sicherheit%20mit%20dem%20K%C3%B6nigreich%20Belgien%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 24. September 1975 über Soziale Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Belgien (mit  Schlussprotokoll) |  | 1977-05-01 | 1977-05-01 ([AS 1977 709](https://fedlex.data.admin.ch/eli/oc/1977/709_709_709)) |
 | [0.831.109.172.12](0.831.109.172.12%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20dem%20K%C3%B6nigreich%20Belgien%20%C3%BCber%20Soziale%E2%80%A6%20%281978%29.md) | Verwaltungsvereinbarung vom 30. November 1978 zur Durchführung des Abkommens vom  24. September 1975 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Belgien über Soziale Sicherheit |  | 1977-05-01 | 1977-05-01 ([AS 1979 721](https://fedlex.data.admin.ch/eli/oc/1979/721_721_721)) |
+| [0.831.109.198.1](0.831.109.198.1%20Abkommen%20mit%20der%20F%C3%B6derativen%20Republik%20Brasilien%20%C3%BCber%20soziale%20Sicherheit%20%282014%29.md) | Abkommen vom 3. April 2014 zwischen der Schweizerischen Eidgenossenschaft und der Föderativen Republik Brasilien über soziale Sicherheit |  | 2019-10-01 | 2019-10-01 ([AS 2019 2863](https://fedlex.data.admin.ch/eli/oc/2019/522)) |
 | [0.831.109.214.1](0.831.109.214.1%20Abkommen%20mit%20der%20Republik%20Bulgarien%20%C3%BCber%20Soziale%20Sicherheit%20%282006%29.md) | Abkommen vom 15. März 2006 zwischen der Schweizerischen Eidgenossenschaft und der Republik Bulgarien über Soziale Sicherheit |  | 2007-12-01 | 2007-12-01 ([AS 2007 6967](https://fedlex.data.admin.ch/eli/oc/2007/903)) |
 | [0.831.109.232.1](0.831.109.232.1%20Abkommen%20%C3%BCber%20Soziale%20Sicherheit%20mit%20Kanada%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 24. Februar 1994 über Soziale Sicherheit zwischen der Schweizerischen Eidgenossenschaft und Kanada (mit Schlussprotokoll) |  | 1995-10-01 | 1995-10-01 ([AS 1995 4282](https://fedlex.data.admin.ch/eli/oc/1995/4282_4282_4282)) |
 | [0.831.109.232.12](0.831.109.232.12%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20Kanada%20%C3%BCber%20Soziale%20Sicherheit%20%281994%29.md) | Verwaltungsvereinbarung vom 24. Februar 1994 zur Durchführung des Abkommens vom 24. Februar 1994 zwischen der Schweizerischen Eidgenossenschaft und Kanada über Soziale Sicherheit |  | 1995-10-01 | 1995-10-01 ([AS 1995 4296](https://fedlex.data.admin.ch/eli/oc/1995/4296_4296_4296)) |
