@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [501](501%20Gesetz%20zur%20F%C3%B6rderung%20der%20Wirtschaft%20%28Wirtschaftsf%C3%B6rderungsgesetz%29.md) | Gesetz zur Förderung der Wirtschaft | Wirtschaftsförderungsgesetz | 1993-01-11 | 2007-08-01 |
+| [501](501%20Gesetz%20zur%20F%C3%B6rderung%20der%20Standortqualit%C3%A4t%20%28Standortf%C3%B6rderungsgesetz%29.md) | Gesetz zur Förderung der Standortqualität | Standortförderungsgesetz | 1993-01-11 | 2019-10-01 ([BL 2019.015](https://bl.clex.ch/api/de/change_documents/file_dictionaries/534/pdf_file)) |
 | [501.01](501.01%20Verordnung%20zur%20Regelung%20der%20%C3%BCberdirektionalen%20Zusammenarbeit%20im%20Bereich%20der%20Standortf%C3%B6rderung.md) | Verordnung zur Regelung der überdirektionalen Zusammenarbeit im Bereich der Standortförderung |  | 2016-06-01 | 2016-06-01 ([BL 2016.013](https://bl.clex.ch/api/de/change_documents/file_dictionaries/250/pdf_file)) |
 | [501.12](501.12%20Verordnung%20zum%20Wirtschaftsf%C3%B6rderungsgesetz.md) | Verordnung zum Wirtschaftsförderungsgesetz |  | 2007-08-01 | 2007-08-01 |
 | [502.11](502.11%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20Holzschnitzel-%20und%20St%C3%BCckholzfeuerungen.md) | Verordnung über Beiträge an Holzschnitzel- und Stückholzfeuerungen |  | 1993-05-01 | 1993-05-01 |
