@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [426](426%20Beschluss%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Angebote%20der%20Berufs-%2C%20Studien-%20und%20Laufbahnberatung.md) | Beschluss über die Gebühren für die Angebote der Berufs-, Studien- und Laufbahnberatung |  | 2005-04-01 | 2018-10-01 |
+| [622](622%20Gesetz%20%C3%BCber%20den%20Steuerfussabtausch%20zur%20Aufgaben-%20und%20Finanzreform%2018.md) | Gesetz über den Steuerfussabtausch zur Aufgaben- und Finanzreform 18 |  | 2019-10-01 | 2019-10-01 |
 | [625](625%20Mietwertverordnung.md) | Mietwertverordnung |  | 2005-01-01 | 2019-01-01 |
 | [626](626%20Gesetz%20%C3%BCber%20die%20amtliche%20Schatzung%20des%20unbeweglichen%20Verm%C3%B6gens%20%28Schatzungsgesetz%2C%20SchG%29.md) | Gesetz über die amtliche Schatzung des unbeweglichen Vermögens | Schatzungsgesetz, SchG | 2001-01-01 | 2015-06-01 |
 | [627](627%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20amtliche%20Schatzung%E2%80%A6%20%28Schatzungsverordnung%2C%20SchV%29.md) | Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens | Schatzungsverordnung, SchV | 2001-01-01 | 2015-06-01 |
