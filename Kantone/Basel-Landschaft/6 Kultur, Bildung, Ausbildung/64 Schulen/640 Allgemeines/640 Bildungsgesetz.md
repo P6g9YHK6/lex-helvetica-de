@@ -3,7 +3,7 @@ canton: "BL"
 nr: "640"
 title: "Bildungsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/640"
-version_date: "2018-08-01"
+version_date: "2019-10-01"
 type: "Gesetz"
 adopted: "2002-06-06"
 in_force_since: "2005-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Bildungsgesetz
 
-Vom 06.06.2002 (Stand 01.08.2018)
+Vom 06.06.2002 (Stand 01.10.2019)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -1198,7 +1198,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 - b. an die Kosten von Einrichtungen und ausserordentlichen Anschaffungen;
 - c. an die Kosten für Massnahmen, die der Qualitätssicherung und -entwicklung der Ausbildung dienen.
 
-<sup>3</sup> Der Kanton kann weitere Beiträge an Firmen und privatrechtliche Organisationen für die Führung von berufsvorbereitenden Angeboten, Lehrwerkstätten, beruflichen Grundschulen, Lehrlingsheimen und Fort- und Weiterbildungsveranstaltungen sowie an interkantonale Einrichtungen und Veranstaltungen ausrichten.
+<sup>3</sup> Der Kanton kann weitere Beiträge an Firmen und privatrechtliche Organisationen ausrichten für die Führung von berufsvorbereitenden Angeboten, Lehrwerkstätten, beruflichen Grundschulen, Lehrlingsheimen, an Fort- und Weiterbildungsveranstaltungen, an Massnahmen zur Lehrstellenförderung und zur Steigerung der Attraktivität der Berufsbildung sowie an interkantonale Einrichtungen und Veranstaltungen.
 
 <sup>4</sup> Das Nähere regelt die Verordnung.
 
@@ -1489,7 +1489,7 @@ Fundstelle: GS 34.0637
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6453)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6461)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1666,3 +1666,5 @@ Fundstelle: GS 34.0637
 | 17.05.2018 | 01.08.2018 | § 64 Abs. 1, Bst. b. | geändert | GS 2018.055 |
 | 17.05.2018 | 01.08.2018 | § 69 Abs. 1, Bst. d. | geändert | GS 2018.055 |
 | 17.05.2018 | 01.08.2018 | Anhang 1 | Inhalt geändert | GS 2018.055 |
+| 13.12.2018 | 01.10.2019 | § 98 Abs. 3 | geändert | GS 2019.015 |
+| 13.12.2018 | 01.10.2019 | Anhang 1 | Inhalt geändert | GS 2019.015 |
