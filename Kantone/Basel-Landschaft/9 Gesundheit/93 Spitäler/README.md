@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [930.133](930.133%20Vertrag%20f%C3%BCr%20die%20station%C3%A4re%20Behandlung%20von%20grundversicherten%20Patienten%20%28Spitaltaxvertrag%20station%C3%A4r%29.md) | Vertrag für die stationäre Behandlung von grundversicherten Patienten | Spitaltaxvertrag stationär | 2006-01-01 | 2008-01-01 |
 | [930.134](930.134%20Vertrag%20f%C3%BCr%20die%20Physio-%20und%20Ergotherapie%2C%20Logop%C3%A4die%20und%20Ern%C3%A4hrungsberatung.md) | Vertrag für die Physio- und Ergotherapie, Logopädie und Ernährungsberatung |  | 2002-01-01 | 2002-01-01 |
 | [931](931%20Spitalversorgungsgesetz%20%28SpiVG%29.md) | Spitalversorgungsgesetz | SpiVG | 2019-01-01 | 2019-01-01 ([BL 2018.076](https://bl.clex.ch/api/de/change_documents/file_dictionaries/499/pdf_file)) |
+| [931.11](931.11%20Verordnung%20zum%20Spitalversorgungsgesetz%20%28SpiVV%29.md) | Verordnung zum Spitalversorgungsgesetz | SpiVV | 2019-10-01 | 2019-10-01 ([BL 2019.049](https://bl.clex.ch/api/de/change_documents/file_dictionaries/573/pdf_file)) |
 | [932.4](932.4%20Staatsvertrag%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Basel-Landschaft%E2%80%A6%20%28Kinderspitalvertrag%29.md) | Staatsvertrag zwischen den Kantonen Basel-Stadt und Basel-Landschaft über das Universitäts-Kinderspital beider Basel | Kinderspitalvertrag | 2003-07-01 | 2013-01-01 |
 | [932.41](932.41%20Statuten%20des%20Universit%C3%A4ts-Kinderspitals%20beider%20Basel%20%28Spitalstatut%20UKBB%29.md) | Statuten des Universitäts-Kinderspitals beider Basel | Spitalstatut UKBB | 2004-02-06 | 2004-02-06 |
 | [934.11](934.11%20Verordnung%20%C3%BCber%20die%20Organisation%20des%20Kranken-%2C%20Rettungs-%20und%20Leichentransports.md) | Verordnung über die Organisation des Kranken-, Rettungs- und Leichentransports |  | 2000-03-01 | 2018-03-06 ([BL 2018.009](https://bl.clex.ch/api/de/change_documents/file_dictionaries/435/pdf_file)) |
