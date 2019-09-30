@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -20,5 +20,6 @@
 | [710.35](710.35%20Verordnung%20%C3%BCber%20%C3%84nderungen%20des%20kantonalen%20Richtplans.md) | Verordnung über Änderungen des kantonalen Richtplans |  | 2011-05-03 | 2011-05-03 |
 | [710.36](710.36%20Verordnung%20zur%20%C3%84nderung%20des%20kantonalen%20Richtplans.md) | Verordnung zur Änderung des kantonalen Richtplans |  | 2011-12-01 | 2011-12-01 |
 | [710.37](710.37%20Verordnung%20%C3%BCber%20die%20%C3%84nderungen%20des%20kantonalen%20Richtplans.md) | Verordnung über die Änderungen des kantonalen Richtplans |  | 2014-04-01 | 2014-04-01 |
+| [710.38](710.38%20Verordnung%20%C3%BCber%20die%20%C3%84nderungen%20des%20kantonalen%20Richtplans.md) | Verordnung über die Änderungen des kantonalen Richtplans |  | 2019-10-01 | 2019-10-01 |
 | [710.61](710.61%20Verordnung%20%C3%BCber%20die%20finanziellen%20Sicherheiten%20f%C3%BCr%20Materialausbeutungen%20und%20Deponien%20%28FSV%29.md) | Verordnung über die finanziellen Sicherheiten für Materialausbeutungen und Deponien | FSV | 2012-01-01 | 2015-10-01 ([FR 2015_094](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4323/pdf_file)) |
 | [710.7](710.7%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%20%28IVHB%29.md) | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe | IVHB | 2010-01-01 | 2015-05-01 ([FR 2021_070](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6613/pdf_file)) |
