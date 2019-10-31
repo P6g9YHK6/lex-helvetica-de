@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -15,4 +15,5 @@
 | [311.039.3](311.039.3%20Verordnung%20%C3%BCber%20Massnahmen%20zur%20Verh%C3%BCtung%20von%20Straftaten%E2%80%A6%20%28Verordnung%20gegen%20Menschenhandel%29.md) | Verordnung vom 23. Oktober 2013 über Massnahmen zur Verhütung von Straftaten im Zusammenhang mit Menschenhandel (Verordnung gegen Menschenhandel) |  | 2014-01-01 | 2014-01-01 ([AS 2013 3625](https://fedlex.data.admin.ch/eli/oc/2013/680)) |
 | [311.039.4](311.039.4%20Verordnung%20%C3%BCber%20Massnahmen%20zur%20Verh%C3%BCtung%20von%20Straftaten%20im%20Zusammenhang%20mit%20Prostitution.md) | Verordnung vom 18. November 2015 über Massnahmen zur Verhütung von Straftaten im Zusammenhang mit Prostitution |  | 2016-01-01 | 2016-01-01 ([AS 2015 4905](https://fedlex.data.admin.ch/eli/oc/2015/800)) |
 | [311.039.5](311.039.5%20Verordnung%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20und%20Bek%C3%A4mpfung%20von%20Radikalisierung%20und%20gewaltt%C3%A4tigem%E2%80%A6.md) | Verordnung vom 16. Mai 2018 über Massnahmen zur Verhinderung und Bekämpfung von Radikalisierung und gewalttätigem Extremismus (Verordnung gegen Radikalisierung und Extremismus) |  | 2018-07-01 | 2018-07-01 ([AS 2018 2343](https://fedlex.data.admin.ch/eli/oc/2018/335)) |
+| [311.039.6](311.039.6%20Verordnung%20%C3%BCber%20Massnahmen%20zur%20Unterst%C3%BCtzung%20der%20Sicherheit%20von%20Minderheiten%20mit%20besonderen%E2%80%A6%20%28VSMS%29.md) | Verordnung vom 9. Oktober 2019 über Massnahmen zur Unterstützung der Sicherheit von Minderheiten mit besonderen Schutzbedürfnissen (VSMS) | VSMS | 2019-11-01 | 2019-11-01 ([AS 2019 3173](https://fedlex.data.admin.ch/eli/oc/2019/584)) |
 | [311.1](311.1%20Bundesgesetz%20%C3%BCber%20das%20Jugendstrafrecht%20%28Jugendstrafgesetz%2C%20JStG%29.md) | Bundesgesetz vom 20. Juni 2003 über das Jugendstrafrecht (Jugendstrafgesetz, JStG) | JStG | 2007-01-01 | 2019-07-01 ([AS 2019 1809](https://fedlex.data.admin.ch/eli/oc/2019/336)) |
