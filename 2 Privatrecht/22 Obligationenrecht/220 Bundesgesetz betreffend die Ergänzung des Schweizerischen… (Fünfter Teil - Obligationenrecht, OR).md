@@ -3,8 +3,8 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20170401/de"
-version_date: "2017-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20191101/de"
+version_date: "2019-11-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 1. April 2017)
+vom 30. März 1911 (Stand am 1. November 2019)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -2257,7 +2257,9 @@ Vorkaufs- und Rückkaufsrechte dürfen für höchstens 25 Jahre, Kaufsrechte fü
 
 [^art_216b-1]: Eingefügt durch Ziff. II des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
 
-##### Aquater. Vorkaufsrechte I. Vorkaufsfall
+##### Aquater. Vorkaufsrechte
+
+###### I. Vorkaufsfall
 
 ###### Art. 216*c*[^art_216c-1] <a id="art-216c"></a>
 
@@ -4184,7 +4186,7 @@ Der Arbeitnehmer hat die vertraglich übernommene Arbeit in eigener Person zu le
 
 <sup>3</sup> Bei Schwangerschaft und Niederkunft der Arbeitnehmerin hat der Arbeitgeber die gleichen Leistungen zu gewähren.
 
-###### 3. Bei der Bearbeitung von Personendaten
+###### 3. bei der Bearbeitung von Personendaten
 
 ###### Art. 328*b*[^art_328b-1] <a id="art-328b"></a>
 
@@ -5473,7 +5475,7 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 
 ###### Art. 362 <a id="art-362"></a>
 
-1 Durch Abrede, Normalarbeitsvertrag oder Gesamtarbeitsvertrag darf von den folgenden Vorschriften zuungunsten der Arbeitnehmerin oder des Arbeitnehmers nicht abgewichen werden:[^art_362-1]
+<sup>1</sup> Durch Abrede, Normalarbeitsvertrag oder Gesamtarbeitsvertrag darf von den folgenden Vorschriften zuungunsten der Arbeitnehmerin oder des Arbeitnehmers nicht abgewichen werden:[^art_362-1]
 
 | Artikel 321*e*: | (Haftung des Arbeitnehmers) |
 |---|---|
@@ -8312,18 +8314,27 @@ Das Aktienkapital muss mindestens 100 000 Franken betragen.
 
 <sup>1</sup> Die Aktien lauten auf den Namen oder auf den Inhaber. Als Bucheffekten im Sinne des Bucheffektengesetzes vom 3. Oktober 2008[^art_622-1] ausgegebene Aktien werden aktienrechtlich entweder als Namen- oder Inhaberaktien ausgestaltet.[^art_622-2]
 
+<sup>1bis</sup> Inhaberaktien sind nur zulässig, wenn die Gesellschaft Beteiligungspapiere an einer Börse kotiert hat oder die Inhaberaktien als Bucheffekten im Sinne des Bucheffektengesetzes vom 3. Oktober 2008 ausgestaltet und bei einer von der Gesellschaft bezeichneten Verwahrungsstelle in der Schweiz hinterlegt oder im Hauptregister eingetragen sind.[^art_622-3]
+
 <sup>2</sup> Beide Arten von Aktien können in einem durch die Statuten bestimmten Verhältnis nebeneinander bestehen.
+
+<sup>2bis</sup> Eine Gesellschaft mit Inhaberaktien muss im Handelsregister eintragen lassen, ob sie Beteiligungspapiere an einer Börse kotiert hat oder ihre Inhaberaktien als Bucheffekten ausgestaltet sind.[^art_622-4]
+
+<sup>2ter</sup> Werden sämtliche Beteiligungspapiere dekotiert, so muss die Gesellschaft die bestehenden Inhaberaktien innerhalb einer Frist von sechs Monaten entweder in Namenaktien umwandeln oder als Bucheffekten ausgestalten.[^art_622-5]
 
 <sup>3</sup> Die Statuten können bestimmen, dass Namenaktien später in Inhaberaktien oder Inhaberaktien in Namenaktien umgewandelt werden sollen oder dürfen.
 
-<sup>4</sup> Der Nennwert der Aktie muss mindestens 1 Rappen betragen.[^art_622-3]
+<sup>4</sup> Der Nennwert der Aktie muss mindestens 1 Rappen betragen.[^art_622-6]
 
-<sup>5</sup> Die Aktientitel müssen durch mindestens ein Mitglied des Verwaltungsrates[^art_622-4] unterschrieben sein. Die Gesellschaft kann bestimmen, dass auch auf Aktien, die in grosser Zahl ausgegeben werden, mindestens eine Unterschrift eigenhändig beigesetzt werden muss.
+<sup>5</sup> Die Aktientitel müssen durch mindestens ein Mitglied des Verwaltungsrates[^art_622-7] unterschrieben sein. Die Gesellschaft kann bestimmen, dass auch auf Aktien, die in grosser Zahl ausgegeben werden, mindestens eine Unterschrift eigenhändig beigesetzt werden muss.
 
 [^art_622-1]: SR 957.1
 [^art_622-2]: Fassung gemäss Anhang Ziff. 3 des Bucheffektengesetzes vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 3577; BBl 2006 9315).
-[^art_622-3]: Fassung gemäss Ziff. I des BG vom 15. Dez. 2000, in Kraft seit 1. Mai 2001 (AS 2001 1047; BBl 2000 4337 Ziff. 2.2.1 5501).
-[^art_622-4]: Ausdruck gemäss Ziff. II 3 des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745). Diese Änderung ist im ganzen Erlass berücksichtigt.
+[^art_622-3]: Eingefügt durch Ziff. I 1 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Nov. 2019 (AS 2019 3161; BBl 2019 279).
+[^art_622-4]: Eingefügt durch Ziff. I 1 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Nov. 2019 (AS 2019 3161; BBl 2019 279).
+[^art_622-5]: Eingefügt durch Ziff. I 1 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Nov. 2019 (AS 2019 3161; BBl 2019 279).
+[^art_622-6]: Fassung gemäss Ziff. I des BG vom 15. Dez. 2000, in Kraft seit 1. Mai 2001 (AS 2001 1047; BBl 2000 4337 Ziff. 2.2.1 5501).
+[^art_622-7]: Ausdruck gemäss Ziff. II 3 des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733; BBl 1983 II 745). Diese Änderung ist im ganzen Erlass berücksichtigt.
 
 ###### II. Zerlegung und Zusammenlegung
 
@@ -9818,14 +9829,17 @@ Das Stimmrecht entsteht, sobald auf die Aktie der gesetzlich oder statutarisch f
 
 ###### Art. 697*j*[^art_697j-1] <a id="art-697j"></a>
 
-<sup>1</sup> Wer allein oder in gemeinsamer Absprache mit Dritten Aktien einer Gesellschaft, deren Aktien nicht an einer Börse kotiert sind, erwirbt und dadurch den Grenzwert von 25 Prozent des Aktienkapitals oder der Stimmen erreicht oder überschreitet, muss der Gesellschaft innert Monatsfrist den Vor- und den Nachnamen und die Adresse der natürlichen Person melden, für die er letztendlich handelt (wirtschaftlich berechtigte Person).
+<sup>1</sup> Wer allein oder in gemeinsamer Absprache mit Dritten Aktien einer Gesellschaft, deren Beteiligungsrechte nicht an einer Börse kotiert sind, erwirbt und dadurch den Grenzwert von 25 Prozent des Aktienkapitals oder der Stimmrechte erreicht oder überschreitet, muss der Gesellschaft innert Monatsfrist den Vor- und den Nachnamen und die Adresse der natürlichen Person melden, für die er letztendlich handelt (wirtschaftlich berechtigte Person).
 
-<sup>2</sup> Der Aktionär muss der Gesellschaft jede Änderung des Vor- oder des Nachnamens oder der Adresse der wirtschaftlich berechtigten Person melden.
+<sup>2</sup> Ist der Aktionär eine juristische Person oder Personengesellschaft, so muss als wirtschaftlich berechtigte Person jede natürliche Person gemeldet werden, die den Aktionär in sinngemässer Anwendung von Artikel 963 Absatz 2 kontrolliert. Gibt es keine solche Person, so muss der Aktionär dies der Gesellschaft melden.
 
-<sup>3</sup> Die Meldepflicht besteht nicht, wenn die Aktien nach dem Bucheffektengesetz vom 3. Oktober 2008[^art_697j-2] als Bucheffekten ausgestaltet sind. Die Gesellschaft bezeichnet die Verwahrungsstelle, bei der die Aktien hinterlegt oder ins Hauptregister eingetragen werden; die Verwahrungsstelle muss in der Schweiz sein.
+<sup>3</sup> Ist der Aktionär eine Kapitalgesellschaft, deren Beteiligungsrechte an einer Börse kotiert sind, wird er von einer solchen Gesellschaft im Sinne von Artikel 963 Absatz 2 kontrolliert oder kontrolliert er in diesem Sinne eine solche Gesellschaft, so muss er nur diese Tatsache sowie die Firma und den Sitz der Kapitalgesellschaft melden.
 
-[^art_697j-1]: Eingefügt durch Ziff. I 2 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Juli 2015 (AS 2015 1389; BBl 2014 605).
-[^art_697j-2]: SR 957.1
+<sup>4</sup> Der Aktionär muss der Gesellschaft innert 3 Monaten jede Änderung des Vor- oder des Nachnamens oder der Adresse der wirtschaftlich berechtigten Person melden.
+
+<sup>5</sup> Die Meldepflicht besteht nicht, wenn die Aktien als Bucheffekten ausgestaltet und bei einer Verwahrungsstelle in der Schweiz hinterlegt oder im Hauptregister eingetragen sind. Die Gesellschaft bezeichnet die Verwahrungsstelle.
+
+[^art_697j-1]: Eingefügt durch Ziff. I 2 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière (AS 2015 1389; BBl 2014 605). Fassung gemäss Ziff. I 1 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Nov. 2019 (AS 2019 3161; BBl 2019 279).
 
 ###### III. Meldung an einen Finanzintermediär und Auskunftspflicht des Finanzintermediärs
 
@@ -10559,15 +10573,24 @@ Ist die Gesellschaft offensichtlich überschuldet und unterlässt der Verwaltung
 
 ###### Art. 731*b* <a id="art-731b"></a>
 
-<sup>1</sup> Fehlt der Gesellschaft eines der vorgeschriebenen Organe oder ist eines dieser Organe nicht rechtmässig zusammengesetzt, so kann ein Aktionär, ein Gläubiger oder der Handelsregisterführer dem Richter beantragen, die erforderlichen Massnahmen zu ergreifen. Der Richter kann insbesondere:
+<sup>1</sup> Ein Aktionär, ein Gläubiger oder der Handelsregisterführer kann dem Gericht bei folgenden Mängeln in der Organisation der Gesellschaft beantragen, die erforderlichen Massnahmen zu ergreifen:
 
-- 1. der Gesellschaft unter Androhung ihrer Auflösung eine Frist ansetzen, binnen derer der rechtmässige Zustand wieder herzustellen ist;
+- 1. Der Gesellschaft fehlt eines der vorgeschriebenen Organe.
+- 2. Ein vorgeschriebenes Organ der Gesellschaft ist nicht richtig zusammengesetzt.
+- 3. Die Gesellschaft führt das Aktienbuch oder das Verzeichnis über die ihr gemeldeten wirtschaftlich berechtigten Personen nicht vorschriftsgemäss.[^art_731b-1]
+
+<sup>1bis</sup> Das Gericht kann insbesondere:
+
+- 1. der Gesellschaft unter Androhung ihrer Auflösung eine Frist ansetzen, binnen deren der rechtmässige Zustand wiederherzustellen ist;
 - 2. das fehlende Organ oder einen Sachwalter ernennen;
-- 3. die Gesellschaft auflösen und ihre Liquidation nach den Vorschriften über den Konkurs anordnen.
+- 3. die Gesellschaft auflösen und ihre Liquidation nach den Vorschriften über den Konkurs anordnen.[^art_731b-2]
 
 <sup>2</sup> Ernennt der Richter das fehlende Organ oder einen Sachwalter, so bestimmt er die Dauer, für die die Ernennung gültig ist. Er verpflichtet die Gesellschaft, die Kosten zu tragen und den ernannten Personen einen Vorschuss zu leisten.
 
 <sup>3</sup> Liegt ein wichtiger Grund vor, so kann die Gesellschaft vom Richter die Abberufung von Personen verlangen, die dieser eingesetzt hat.
+
+[^art_731b-1]: Fassung gemäss Ziff. I 1 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Nov. 2019 (AS 2019 3161; BBl 2019 279). Mit Inkrafttreten der Änd. vom 17. März 2017 des OR (Handelsregisterrecht) (BBl 2017 2433), erhält Abs. 1 den Wortlaut von Ziff. II dieser Änd.
+[^art_731b-2]: Eingefügt durch Ziff. I 1 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Nov. 2019 (AS 2019 3161; BBl 2019 279).
 
 #### Vierter Abschnitt: Herabsetzung des Aktienkapitals
 
@@ -11326,13 +11349,17 @@ Jeder Beschluss der Gesellschafterversammlung über eine Änderung der Statuten 
 
 ###### Art. 790*a*[^art_790a-1] <a id="art-790a"></a>
 
-<sup>1</sup> Wer allein oder in gemeinsamer Absprache mit Dritten Stammanteile erwirbt und dadurch den Grenzwert von 25 Prozent des Stammkapitals oder der Stimmen erreicht oder überschreitet, muss der Gesellschaft innert Monatsfrist den Vor- und den Nachnamen und die Adresse der natürlichen Person melden, für die er letztendlich handelt (wirtschaftlich berechtigte Person).
+<sup>1</sup> Wer allein oder in gemeinsamer Absprache mit Dritten Stammanteile erwirbt und dadurch den Grenzwert von 25 Prozent des Stammkapitals oder der Stimmrechte erreicht oder überschreitet, muss der Gesellschaft innert Monatsfrist den Vor- und den Nachnamen und die Adresse der natürlichen Person melden, für die er letztendlich handelt (wirtschaftlich berechtigte Person).
 
-<sup>2</sup> Der Gesellschafter muss der Gesellschaft jede Änderung des Vor- oder des Nachnamens oder der Adresse der wirtschaftlich berechtigten Person melden.
+<sup>2</sup> Ist der Gesellschafter eine juristische Person oder Personengesellschaft, so muss als wirtschaftlich berechtigte Person jede natürliche Person gemeldet werden, die den Gesellschafter in sinngemässer Anwendung von Artikel 963 Absatz 2 kontrolliert. Gibt es keine solche Person, so muss der Gesellschafter dies der Gesellschaft melden.
 
-<sup>3</sup> Die Bestimmungen des Aktienrechts betreffend das Verzeichnis über die wirtschaftlich berechtigten Personen (Art. 697*l*) und die Folgen der Nichteinhaltung der Meldepflichten (Art. 697*m*) sind sinngemäss anwendbar.
+<sup>3</sup> Ist der Gesellschafter eine Kapitalgesellschaft, deren Beteiligungsrechte an einer Börse kotiert sind, wird er von einer solchen Gesellschaft im Sinne von Artikel 963 Absatz 2 kontrolliert oder kontrolliert er in diesem Sinne eine solche Gesellschaft, so muss er nur diese Tatsache sowie die Firma und den Sitz dieser Kapitalgesellschaft melden.
 
-[^art_790a-1]: Eingefügt durch Ziff. I 2 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Juli 2015 (AS 2015 1389; BBl 2014 605).
+<sup>4</sup> Der Gesellschafter muss der Gesellschaft innert 3 Monaten jede Änderung des Vor- oder des Nachnamens oder der Adresse der wirtschaftlich berechtigten Person melden.
+
+<sup>5</sup> Die Bestimmungen des Aktienrechts betreffend das Verzeichnis über die wirtschaftlich berechtigten Personen (Art. 697*l*) und die Folgen der Nichteinhaltung der Meldepflichten (Art. 697*m*) sind sinngemäss anwendbar.
+
+[^art_790a-1]: Eingefügt durch Ziff. I 2 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière (AS 2015 1389; BBl 2014 605). Fassung gemäss Ziff. I 1 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Nov. 2019 (AS 2019 3161; BBl 2019 279).
 
 ###### IV. Eintragung ins Handelsregister
 
@@ -16165,29 +16192,110 @@ Kollektiv-, Kommandit- und Kommanditaktiengesellschaften, die im Zeitpunkt des I
 
 Wurde die Firma einer Kollektiv-, Kommandit- oder Kommanditaktiengesellschaft vor dem Inkrafttreten der Änderung vom 25. September 2015 ins Handelsregister eingetragen, so beurteilt sich ihre Ausschliesslichkeit nach Artikel 946 des geltenden und nach Artikel 951 des bisherigen Rechts.
 
+## Übergangsbestimmungen zur Änderung vom 21. Juni 2019[^übergangsbestimmungen_zur_änderung_vom_2-1]
+
+[^übergangsbestimmungen_zur_änderung_vom_2-1]: AS 2019 3161; BBl 2019 279
+
+### A. Allgemeine Bestimmungen
+
+#### Art. 1 <a id="art-1-7"></a>
+
+<sup>1</sup> Die Artikel 1–4 des Schlusstitels des Zivilgesetzbuches[^art_1-5] gelten für dieses Gesetz, soweit die folgenden Bestimmungen nichts anderes vorsehen.
+
+<sup>2</sup> Die Bestimmungen der Änderung vom 21. Juni 2019 werden mit Inkrafttreten auf bestehende Gesellschaften anwendbar.
+
+[^art_1-5]: SR 210
+
+### B. Meldung der Ausnahmefälle beim Handelsregisteramt
+
+#### Art. 2 <a id="art-2-7"></a>
+
+Aktiengesellschaften und Kommanditaktiengesellschaften mit Inhaberaktien, die Beteiligungspapiere an einer Börse kotiert haben oder deren Inhaberaktien als Bucheffekten ausgestaltet sind, müssen vom Handelsregisteramt innerhalb einer Frist von 18 Monaten ab dem Inkrafttreten von Artikel 622 Absatz 1bis die Eintragung nach Artikel 622 Absatz 2bis verlangen.
+
+### C. Gesellschaften ohne börsenkotierte Beteiligungspapiere mit nicht als Bucheffekten ausgestalteten Inhaberaktien
+
+#### 1. Geltungsbereich
+
+##### Art. 3 <a id="art-3-6"></a>
+
+Die Artikel 4–8 gelten für Gesellschaften, die keine Beteiligungspapiere an einer Börse kotiert haben und deren Inhaberaktien nicht als Bucheffekten ausgestaltet sind, sowie für Gesellschaften, die keine Eintragung nach Artikel 622 Absatz 2bis verlangt haben.
+
+#### 2. Umwandlung von Inhaberaktien in Namenaktien
+
+##### Art. 4 <a id="art-4-4"></a>
+
+<sup>1</sup> Haben Aktiengesellschaften und Kommanditaktiengesellschaften 18 Monate nach Inkrafttreten von Artikel 622 Absatz 1bis noch Inhaberaktien, die nicht Gegenstand einer Eintragung nach Artikel 622 Absatz 2bis sind, so werden diese von Gesetzes wegen in Namenaktien umgewandelt. Die Umwandlung wirkt gegenüber jeder Person, unabhängig von allfälligen anderslautenden Statutenbestimmungen oder Handelsregistereinträgen und unabhängig davon, ob Aktientitel ausgegeben worden sind oder nicht.
+
+<sup>2</sup> Das Handelsregisteramt nimmt die sich aus Absatz 1 ergebenden Änderungen der Einträge von Amtes wegen vor. Es trägt auch eine Bemerkung ein, dass die Belege vom Eintrag abweichende Angaben enthalten.
+
+<sup>3</sup> Die umgewandelten Aktien behalten ihren Nennwert, ihre Liberierungsquote und ihre Eigenschaften in Bezug auf das Stimmrecht und die vermögensrechtlichen Ansprüche. Ihre Übertragbarkeit ist nicht beschränkt.
+
+#### 3. Anpassung der Statuten und Eintragung ins Handelsregister
+
+##### Art. 5 <a id="art-5-3"></a>
+
+<sup>1</sup> Die Aktiengesellschaften und Kommanditaktiengesellschaften, deren Aktien umgewandelt worden sind, müssen bei der nächsten Statutenänderung die Statuten an die Umwandlung anpassen.
+
+<sup>2</sup> Das Handelsregisteramt weist jede Anmeldung zur Eintragung einer anderen Statutenänderung in das Handelsregister zurück, solange diese Anpassung nicht vorgenommen worden ist.
+
+<sup>3</sup> Eine Gesellschaft, die börsenkotierte Beteiligungspapiere hat oder deren umgewandelte Aktien als Bucheffekten ausgestaltet sind, muss ihre Statuten nicht anpassen, sofern:
+
+- a. die Generalversammlung beschliesst, die umgewandelten Aktien in Inhaberaktien umzuwandeln, ohne die Anzahl, den Nennwert oder die Aktienkategorie zu ändern; und
+- b. die Gesellschaft die Eintragung nach Artikel 622 Absatz 2bis verlangt.
+
+<sup>4</sup> Hat die Gesellschaft die Statuten nach Absatz 1 an die Umwandlung angepasst oder ist eine Anpassung nach Absatz 3 nicht erforderlich, so löscht das Handelsregisteramt die Bemerkung nach Artikel 4 Absatz 2.
+
+#### 4. Aktualisierung des Aktienbuchs und Suspendierung von Rechten
+
+##### Art. 6 <a id="art-6-3"></a>
+
+<sup>1</sup> Nach der Umwandlung von Inhaberaktien in Namenaktien trägt die Gesellschaft die Aktionäre, die ihre in Artikel 697*i* des bisherigen Rechts vorgesehene Meldepflicht erfüllt haben, in das Aktienbuch ein.
+
+<sup>2</sup> Die Mitgliedschaftsrechte der Aktionäre, die der Meldepflicht nicht nachgekommen sind, ruhen, und die Vermögensrechte verwirken. Der Verwaltungsrat stellt sicher, dass keine Aktionäre unter Verletzung dieser Bestimmung ihre Rechte ausüben.
+
+<sup>3</sup> In das Aktienbuch wird eingetragen, dass diese Aktionäre der Meldepflicht nicht nachgekommen sind und die mit den Aktien verbundenen Rechte nicht ausgeübt werden können.
+
+#### 5. Nachholen der Meldung
+
+##### Art. 7 <a id="art-7-3"></a>
+
+<sup>1</sup> Aktionäre, die ihrer Meldepflicht nach Artikel 697*i* des bisherigen Rechts nicht nachgekommen sind und deren Inhaberaktien nach Artikel 4 in Namenaktien umgewandelt worden sind, können innert fünf Jahren nach Inkrafttreten von Artikel 622 Absatz 1bis mit vorgängiger Zustimmung der Gesellschaft beim Gericht ihre Eintragung in das Aktienbuch der Gesellschaft beantragen. Das Gericht heisst den Antrag gut, wenn der Aktionär seine Aktionärseigenschaft nachweist.
+
+<sup>2</sup> Das Gericht entscheidet im summarischen Verfahren. Der Aktionär trägt die Gerichtskosten.
+
+<sup>3</sup> Heisst das Gericht den Antrag gut, so nimmt die Gesellschaft die Eintragung vor. Die Aktionäre können die ab diesem Zeitpunkt entstehenden Vermögensrechte geltend machen.
+
+#### 6. Endgültiger Verlust der Aktionärseigenschaft
+
+##### Art. 8 <a id="art-8-3"></a>
+
+<sup>1</sup> Aktien von Aktionären, die fünf Jahre nach Inkrafttreten von Artikel 622 Absatz 1bis beim Gericht ihre Eintragung in das Aktienbuch der Gesellschaft nach Artikel 7 nicht beantragt haben, werden von Gesetzes wegen nichtig. Die Aktionäre verlieren ihre mit den Aktien verbundenen Rechte. Die nichtigen Aktien werden durch eigene Aktien ersetzt.
+
+<sup>2</sup> Aktionäre, deren Aktien ohne eigenes Verschulden nichtig geworden sind, können unter Nachweis ihrer Aktionärseigenschaft zum Zeitpunkt des Nichtigwerdens der Aktien innerhalb von zehn Jahren nach diesem Zeitpunkt gegenüber der Gesellschaft einen Anspruch auf Entschädigung geltend machen. Die Entschädigung entspricht dem wirklichen Wert der Aktien zum Zeitpunkt ihrer Umwandlung nach Artikel 4. Ist der wirkliche Wert der Aktien zum Zeitpunkt der Geltendmachung des Anspruchs tiefer als zum Zeitpunkt ihrer Umwandlung, so schuldet die Gesellschaft diesen tieferen Wert. Eine Entschädigung ist ausgeschlossen, wenn die Gesellschaft nicht über das erforderliche frei verwendbare Eigenkapital verfügt.
+
 ## Schlussbestimmungen zum VIII. Titel und zum VIIIbis. Titel[^schlussbestimmungen_zum_viii_titel_und_z-1]
 
 [^schlussbestimmungen_zum_viii_titel_und_z-1]: Eingefügt durch Ziff. II des BG vom 15. Dez. 1989, in Kraft seit 1. Juli 1990 (AS 1990 802; BBl 1985 I 1389).
 
-### Art. 1 <a id="art-1-7"></a>
+### Art. 1 <a id="art-1-8"></a>
 
-Der Bundesbeschluss vom 30. Juni 1972[^art_1-5] über Massnahmen gegen Missbräuche im Mietwesen wird aufgehoben.
+Der Bundesbeschluss vom 30. Juni 1972[^art_1-6] über Massnahmen gegen Missbräuche im Mietwesen wird aufgehoben.
 
-[^art_1-5]: [AS 1972 1502, 1977 1269, 1982 1234, 1987 1189]
+[^art_1-6]: [AS 1972 1502, 1977 1269, 1982 1234, 1987 1189]
 
-### Art. 2–4 <a id="art-2-7"></a> <a id="art-3-6"></a> <a id="art-4-4"></a>
+### Art. 2–4 <a id="art-2-8"></a> <a id="art-3-7"></a> <a id="art-4-5"></a>
 
 …[^art_2-2]
 
 [^art_2-2]: Die Änderungen können unter AS 1990 802 konsultiert werden.
 
-### Art. 5 <a id="art-5-3"></a>
+### Art. 5 <a id="art-5-4"></a>
 
 <sup>1</sup> Die Vorschriften über den Kündigungsschutz bei Miete und Pacht von Wohn- und Geschäftsräumen sind auf alle Miet- und Pachtverhältnisse anwendbar, die nach dem Inkrafttreten dieses Gesetzes gekündigt werden.
 
 <sup>2</sup> Wurde jedoch ein Miet- oder Pachtverhältnis vor dem Inkrafttreten dieses Gesetzes, aber mit Wirkung auf einen Zeitpunkt danach gekündigt, so beginnen die Fristen für die Anfechtung der Kündigung und das Erstreckungsbegehren (Art. 273) mit dem Inkrafttreten des Gesetzes.
 
-### Art. 6 <a id="art-6-3"></a>
+### Art. 6 <a id="art-6-4"></a>
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
@@ -16199,15 +16307,15 @@ Der Bundesbeschluss vom 30. Juni 1972[^art_1-5] über Massnahmen gegen Missbräu
 
 ### Änderung des OR
 
-#### Art. 1 <a id="art-1-8"></a>
+#### Art. 1 <a id="art-1-9"></a>
 
-…[^art_1-6]
+…[^art_1-7]
 
-[^art_1-6]: Die Änderungen können unter AS 1971 1465 konsultiert werden.
+[^art_1-7]: Die Änderungen können unter AS 1971 1465 konsultiert werden.
 
 ### Änderung des ZGB
 
-#### Art. 2 <a id="art-2-8"></a>
+#### Art. 2 <a id="art-2-9"></a>
 
 …[^art_2-3]
 
@@ -16215,7 +16323,7 @@ Der Bundesbeschluss vom 30. Juni 1972[^art_1-5] über Massnahmen gegen Missbräu
 
 ### Änderung des Versicherungsvertragsgesetzes
 
-#### Art. 3 <a id="art-3-7"></a>
+#### Art. 3 <a id="art-3-8"></a>
 
 …[^art_3-3]
 
@@ -16223,7 +16331,7 @@ Der Bundesbeschluss vom 30. Juni 1972[^art_1-5] über Massnahmen gegen Missbräu
 
 ### Änderung des Landwirtschaftsgesetzes
 
-#### Art. 4 <a id="art-4-5"></a>
+#### Art. 4 <a id="art-4-6"></a>
 
 …[^art_4-1]
 
@@ -16231,7 +16339,7 @@ Der Bundesbeschluss vom 30. Juni 1972[^art_1-5] über Massnahmen gegen Missbräu
 
 ### Änderung des Arbeitsgesetzes
 
-#### Art. 5 <a id="art-5-4"></a>
+#### Art. 5 <a id="art-5-5"></a>
 
 …[^art_5-1]
 
@@ -16239,7 +16347,7 @@ Der Bundesbeschluss vom 30. Juni 1972[^art_1-5] über Massnahmen gegen Missbräu
 
 ### Aufhebung eidgenössischer Vorschriften
 
-#### Art. 6 <a id="art-6-4"></a>
+#### Art. 6 <a id="art-6-5"></a>
 
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
@@ -16271,7 +16379,7 @@ Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
 ### Anpassung altrechtlicher Verhältnisse
 
-#### Art. 7 <a id="art-7-3"></a>
+#### Art. 7 <a id="art-7-4"></a>
 
 <sup>1</sup> Die im Zeitpunkt des Inkrafttretens dieses Gesetzes bestehenden Arbeitsverträge (Einzelarbeitsverträge, Normalarbeitsverträge und Gesamtarbeitsverträge) sind innert der Frist von einem Jahr seinen Vorschriften anzupassen; nach Ablauf dieser Frist sind seine Vorschriften auf alle Arbeitsverträge anwendbar.
 
@@ -16282,7 +16390,7 @@ Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
 ### Inkrafttreten des Gesetzes
 
-#### Art. 8 <a id="art-8-3"></a>
+#### Art. 8 <a id="art-8-4"></a>
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
@@ -16292,7 +16400,7 @@ Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
 ### A. Übergangsrecht
 
-#### Art. 1 <a id="art-1-9"></a>
+#### Art. 1 <a id="art-1-10"></a>
 
 <sup>1</sup> Auf die beim Inkrafttreten des neuen Rechts bereits bestehenden Agenturverträge finden die Artikel 418*d* Absatz 1, 418*f* Absatz 1, 418*k* Absatz 2, 418*o*, 418*p*, 418*r* und 418*s* sofort Anwendung.
 
@@ -16302,7 +16410,7 @@ Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
 ### B. Konkursprivileg
 
-#### Art. 2 <a id="art-2-9"></a>
+#### Art. 2 <a id="art-2-10"></a>
 
 …[^art_2-4]
 
@@ -16310,7 +16418,7 @@ Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
 ### C. Inkrafttreten
 
-#### Art. 3 <a id="art-3-8"></a>
+#### Art. 3 <a id="art-3-9"></a>
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
@@ -16342,17 +16450,17 @@ Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
 ### A. Anwendbarkeit des Schlusstitels
 
-#### Art. 1 <a id="art-1-10"></a>
+#### Art. 1 <a id="art-1-11"></a>
 
-Die Vorschriften des Schlusstitels des Zivilgesetzbuches[^art_1-7] finden auch Anwendung auf dieses Gesetz.
+Die Vorschriften des Schlusstitels des Zivilgesetzbuches[^art_1-8] finden auch Anwendung auf dieses Gesetz.
 
-[^art_1-7]: SR 210
+[^art_1-8]: SR 210
 
 ### B. Anpassung alter Gesellschaften an das neue Recht
 
 #### I. Im Allgemeinen
 
-##### Art. 2 <a id="art-2-10"></a>
+##### Art. 2 <a id="art-2-11"></a>
 
 <sup>1</sup> Aktiengesellschaften, Kommanditaktiengesellschaften und Genossenschaften, die im Zeitpunkte des Inkrafttretens dieses Gesetzes im Handelsregister eingetragen sind, jedoch den gesetzlichen Vorschriften nicht entsprechen, haben binnen einer Frist von fünf Jahren ihre Statuten den neuen Bestimmungen anzupassen.
 
@@ -16364,14 +16472,14 @@ Die Vorschriften des Schlusstitels des Zivilgesetzbuches[^art_1-7] finden auch A
 
 #### II. Wohlfahrtsfonds
 
-##### Art. 3 <a id="art-3-9"></a>
+##### Art. 3 <a id="art-3-10"></a>
 
 Haben Aktiengesellschaften, Kommanditaktiengesellschaften und Genossenschaften vor dem Inkrafttreten dieses Gesetzes Vermögensteile zur Gründung und Unterstützung von Wohlfahrtseinrichtungen für Angestellte und Arbeiter sowie für Genossenschafter erkennbar gewidmet, so haben sie diese Fonds binnen fünf Jahren den Bestimmungen der Artikel 673[^art_3-4] und 862[^art_3-5] anzupassen.
 
 [^art_3-4]: Dieser Art. hat heute eine neue Fassung.
 [^art_3-5]: Dieser Art. hat heute eine neue Fassung.
 
-##### Art. 4[^art_4-2] <a id="art-4-6"></a>
+##### Art. 4[^art_4-2] <a id="art-4-7"></a>
 
 [^art_4-2]: Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
 
@@ -16379,7 +16487,7 @@ Haben Aktiengesellschaften, Kommanditaktiengesellschaften und Genossenschaften v
 
 #### I. Vorbehalt ausserordentlicher Verhältnisse
 
-##### Art. 5 <a id="art-5-5"></a>
+##### Art. 5 <a id="art-5-6"></a>
 
 <sup>1</sup> Der Bundesrat ist berechtigt, wenn ausserordentliche wirtschaftliche Verhältnisse es erfordern, Bestimmungen zu erlassen, die den Bilanzpflichtigen Abweichungen von den in diesem Gesetz aufgestellten Bilanzierungsvorschriften gestatten. Ein solcher Beschluss des Bundesrates ist zu veröffentlichen.
 
@@ -16387,13 +16495,13 @@ Haben Aktiengesellschaften, Kommanditaktiengesellschaften und Genossenschaften v
 
 #### II. …
 
-##### Art. 6[^art_6-13] <a id="art-6-5"></a>
+##### Art. 6[^art_6-13] <a id="art-6-6"></a>
 
 [^art_6-13]: Gegenstandslos.
 
 ### D. Haftungsverhältnisse der Genossenschafter
 
-#### Art. 7 <a id="art-7-4"></a>
+#### Art. 7 <a id="art-7-5"></a>
 
 <sup>1</sup> Durch Veränderungen, die nach den Vorschriften dieses Gesetzes in den Haftungsverhältnissen der Genossenschafter eintreten, werden die Rechte der im Zeitpunkte des Inkrafttretens vorhandenen Gläubiger nicht beeinträchtigt.
 
@@ -16405,7 +16513,7 @@ Haben Aktiengesellschaften, Kommanditaktiengesellschaften und Genossenschaften v
 
 ### E. Geschäftsfirmen
 
-#### Art. 8 <a id="art-8-4"></a>
+#### Art. 8 <a id="art-8-5"></a>
 
 <sup>1</sup> Die beim Inkrafttreten dieses Gesetzes bestehenden Firmen, die dessen Vorschriften nicht entsprechen, dürfen während zwei Jahren von diesem Zeitpunkte an unverändert fortbestehen.
 
@@ -16511,17 +16619,17 @@ Mit dem Inkrafttreten dieses Gesetzes sind die damit im Widerspruch stehenden zi
 
 ### A. Schlusstitel des Zivilgesetzbuches
 
-#### Art. 1 <a id="art-1-11"></a>
+#### Art. 1 <a id="art-1-12"></a>
 
-Der Schlusstitel des Zivilgesetzbuches[^art_1-8] gilt für dieses Gesetz.
+Der Schlusstitel des Zivilgesetzbuches[^art_1-9] gilt für dieses Gesetz.
 
-[^art_1-8]: SR 210
+[^art_1-9]: SR 210
 
 ### B. Anpassung an das neue Recht
 
 #### I. Im Allgemeinen
 
-##### Art. 2 <a id="art-2-11"></a>
+##### Art. 2 <a id="art-2-12"></a>
 
 <sup>1</sup> Aktiengesellschaften und Kommanditaktiengesellschaften, die im Zeitpunkt des Inkrafttretens dieses Gesetzes im Handelsregister eingetragen sind, jedoch den neuen gesetzlichen Vorschriften nicht entsprechen, müssen innert fünf Jahren ihre Statuten den neuen Bestimmungen anpassen.
 
@@ -16533,25 +16641,23 @@ Der Schlusstitel des Zivilgesetzbuches[^art_1-8] gilt für dieses Gesetz.
 
 ##### 1. Partizipations- und Genussscheine
 
-###### Art. 3 <a id="art-3-10"></a>
+###### Art. 3 <a id="art-3-11"></a>
 
 <sup>1</sup> Die Artikel 656*a*, 656*b* Absätze 2 und 3, 656*c* und 656*d* sowie 656*g* gelten für bestehende Gesellschaften mit dem Inkrafttreten dieses Gesetzes, auch wenn ihnen die Statuten oder Ausgabebedingungen widersprechen. Sie gelten für Titel, die als Partizipationsscheine oder Genussscheine bezeichnet sind, einen Nennwert haben und in den Passiven der Bilanz ausgewiesen sind.
 
-<sup>2</sup> Die Gesellschaften müssen für die in Absatz 1 genannten Titel innert fünf Jahren die Ausgabebedingungen in den Statuten niederlegen und Artikel 656*f* anpassen, die erforderlichen
-
-Eintragungen in das Handelsregister veranlassen und die Titel, die sich im Umlauf befinden und nicht als Partizipationsscheine bezeichnet sind, mit dieser Bezeichnung versehen.
+<sup>2</sup> Die Gesellschaften müssen für die in Absatz 1 genannten Titel innert fünf Jahren die Ausgabebedingungen in den Statuten niederlegen und Artikel 656*f* anpassen, die erforderlichen Eintragungen in das Handelsregister veranlassen und die Titel, die sich im Umlauf befinden und nicht als Partizipationsscheine bezeichnet sind, mit dieser Bezeichnung versehen.
 
 <sup>3</sup> Für andere als in Absatz 1 genannte Titel gelten die neuen Vorschriften über die Genussscheine, auch wenn sie als Partizipationsscheine bezeichnet sind. Innert fünf Jahren müssen sie nach dem neuen Recht bezeichnet werden und dürfen keinen Nennwert mehr angeben. Die Statuten sind entsprechend abzuändern. Vorbehalten bleibt die Umwandlung in Partizipationsscheine.
 
 ##### 2. Ablehnung von Namenaktionären
 
-###### Art. 4 <a id="art-4-7"></a>
+###### Art. 4 <a id="art-4-8"></a>
 
 In Ergänzung zu Artikel 685*d* Absatz 1 kann die Gesellschaft, aufgrund statutarischer Bestimmung, Personen als Erwerber börsenkotierter Namenaktien ablehnen, soweit und solange deren Anerkennung die Gesellschaft daran hindern könnte, durch Bundesgesetze geforderte Nachweise über die Zusammensetzung des Kreises der Aktionäre zu erbringen.
 
 ##### 3. Stimmrechtsaktien
 
-###### Art. 5 <a id="art-5-6"></a>
+###### Art. 5 <a id="art-5-7"></a>
 
 Gesellschaften, die in Anwendung von Artikel 10 der Schluss- und Übergangsbestimmungen des Bundesgesetzes vom 18. Dezember 1936 über die Revision der Titel 24–33 des Obligationenrechtes[^art_5-2] Stimmrechtsaktien mit einem Nennwert von unter zehn Franken beibehalten haben, sowie Gesellschaften, bei denen der Nennwert der grösseren Aktien mehr als das Zehnfache des Nennwertes der kleineren Aktien beträgt, müssen ihre Statuten dem Artikel 693 Absatz 2 zweiter Satz nicht anpassen. Sie dürfen jedoch keine neuen Aktien mehr ausgeben, deren Nennwert mehr als das Zehnfache des Nennwertes der kleineren Aktien oder weniger als zehn Prozent des Nennwertes der grösseren Aktien beträgt.
 
@@ -16559,13 +16665,13 @@ Gesellschaften, die in Anwendung von Artikel 10 der Schluss- und Übergangsbesti
 
 ##### 4. Qualifizierte Mehrheiten
 
-###### Art. 6 <a id="art-6-6"></a>
+###### Art. 6 <a id="art-6-7"></a>
 
 Hat eine Gesellschaft durch blosse Wiedergabe von Bestimmungen des bisherigen Rechts für bestimmte Beschlüsse Vorschriften über qualifizierte Mehrheiten in die Statuten übernommen, so kann binnen eines Jahres seit dem Inkrafttreten dieses Gesetzes mit absoluter Mehrheit aller an einer Generalversammlung vertretenen Aktienstimmen die Anpassung an das neue Recht beschlossen werden.
 
 ### C. Änderung von Bundesgesetzen
 
-#### Art. 7 <a id="art-7-5"></a>
+#### Art. 7 <a id="art-7-6"></a>
 
 …[^art_7-4]
 
@@ -16573,7 +16679,7 @@ Hat eine Gesellschaft durch blosse Wiedergabe von Bestimmungen des bisherigen Re
 
 ### D. Referendum
 
-#### Art. 8 <a id="art-8-5"></a>
+#### Art. 8 <a id="art-8-6"></a>
 
 Dieses Gesetz untersteht dem fakultativen Referendum.
 
