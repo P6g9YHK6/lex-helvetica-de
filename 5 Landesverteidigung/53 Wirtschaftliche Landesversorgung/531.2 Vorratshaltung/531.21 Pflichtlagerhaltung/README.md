@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Bereiche
 
@@ -14,4 +14,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [531.211.31](531.211.31%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Pflichtlagerfreigabe%20von%20Antibiotika.md) | Verordnung des WBF über die Pflichtlagerfreigabe von Antibiotika |  | 2019-11-01 | 2019-11-01 ([AS 2019 3211](https://fedlex.data.admin.ch/eli/oc/2019/588)) |
 | [531.211.36](531.211.36%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Pflichtlagerfreigabe%20von%20Tollwut-Impfstoffen.md) | Verordnung des WBF vom 3. September 2019 über die Pflichtlagerfreigabe von Tollwut-Impfstoffen |  | 2019-09-25 | 2019-09-25 ([AS 2019 2913](https://fedlex.data.admin.ch/eli/oc/2019/529)) |
