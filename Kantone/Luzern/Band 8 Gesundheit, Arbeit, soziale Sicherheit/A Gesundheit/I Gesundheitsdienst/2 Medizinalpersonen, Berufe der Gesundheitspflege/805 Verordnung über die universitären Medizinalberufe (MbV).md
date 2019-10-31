@@ -4,7 +4,7 @@ nr: "805"
 title: "Verordnung über die universitären Medizinalberufe"
 short: "MbV"
 link: "https://srl.lu.ch/app/de/texts_of_law/805"
-version_date: "2017-05-01"
+version_date: "2019-11-01"
 type: "Verordnung"
 adopted: "2009-04-28"
 in_force_since: "1995-07-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verordnung über die universitären Medizinalberufe
 
-vom 28.04.2009 (Stand 01.05.2017)
+vom 28.04.2009 (Stand 01.11.2019)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -217,7 +217,7 @@ beschliesst:
 
 <sup>3</sup> Die Bewilligung ist befristet:
 
-- a. bei Ärztinnen und Ärzten sowie Chiropraktorinnen und Chiropraktoren längstens bis zum Erwerb des Weiterbildungstitels,
+- a. bei Ärztinnen und Ärzten, Apothekerinnen und Apothekern sowie Chiropraktorinnen und Chiropraktoren längstens bis zum Erwerb des Weiterbildungstitels,
 - b. bei Zahnärztinnen und Zahnärzten für die nach Artikel 42 der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^art_17-1] erforderliche zweijährige praktische Weiterbildung nach Erwerb des Diploms oder für die praktische Weiterbildung im Hinblick auf den Erwerb eines eidgenössischen Weiterbildungstitels als Fachzahnarzt oder Fachzahnärztin.
 
 <sup>4</sup> Die Bewilligung ist für jeden Assistenten und für jede Assistentin einzeln zu beantragen. Bei einem Vollzeitpensum des Bewilligungsinhabers oder der -inhaberin werden Assistentinnen und Assistenten im Umfang von gesamthaft höchstens 200 Stellenprozenten bewilligt. Die zuständige Dienststelle gemäss § 3 Absatz 1 kann in begründeten Fällen Ausnahmen bewilligen.
@@ -333,3 +333,5 @@ G 2009 89
 | 11.04.2017 | 01.05.2017 | § 7a Abs. 1 | geändert | G 2017-054 |
 | 11.04.2017 | 01.05.2017 | § 11 Abs. 2 | eingefügt | G 2017-054 |
 | 11.04.2017 | 01.05.2017 | § 14 Abs. 1<sup>bis</sup> | eingefügt | G 2017-054 |
+| 15.10.2019 | 01.11.2019 | § 17 Abs. 2 | geändert | G 2019-047 |
+| 15.10.2019 | 01.11.2019 | § 17 Abs. 3, a. | geändert | G 2019-047 |
