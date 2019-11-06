@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 72](https://img.shields.io/badge/Erlasse-72-A3261F)
+![Erlasse: 73](https://img.shields.io/badge/Erlasse-73-A3261F)
 
 ## Erlasse
 
@@ -80,3 +80,4 @@
 | [0.362.380.082](0.362.380.082%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Richtlinie%20%28EU%29%202017-853%E2%80%A6%20%282017%29.md) | Notenaustausch vom 16. Juni 2017 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Richtlinie (EU) 2017/853 zur Änderung der Richtlinie 91/477/EWG über die Kontrolle des Erwerbs und des Besitzes von Waffen (Weiterentwicklung des Schengen-Besitzstands) |  | 2019-05-23 | 2019-05-23 ([AS 2019 2415](https://fedlex.data.admin.ch/eli/oc/2019/449)) |
 | [0.362.380.083](0.362.380.083%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%202019-1240%E2%80%A6%20%282019%29.md) | Notenaustausch vom 10. Juli 2019 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) 2019/1240 zur Schaffung eines europäischen Netzes von Verbindungsbeamten für Zuwanderungsfragen (Weiterentwicklung des Schengen-Besitzstands) |  | 2019-07-10 | 2019-07-10 ([AS 2019 2541](https://fedlex.data.admin.ch/eli/oc/2019/468)) |
 | [0.362.380.084](0.362.380.084%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%E2%80%A6%20%28Visakodex%29.md) | Notenaustausch vom 14. August 2019 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) 2019/1155 zur Änderung der Verordnung (EG) Nr. 810/2009 über einen Visakodex der Gemeinschaft (Visakodex) |  | 2019-08-14 | 2019-08-14 ([AS 2019 2941](https://fedlex.data.admin.ch/eli/oc/2019/534)) |
+| [0.362.380.087](0.362.380.087%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%202017-2225%E2%80%A6%20%282018%29.md) | Notenaustausch vom 14. Februar 2018 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) 2017/2225 zur Änderung der Verordnung (EU) 2016/399 in Bezug auf die Nutzung des Einreise-/Ausreisesystems (EES) (Weiterentwicklung des Schengen-Besitzstands) |  | 2019-11-07 | 2019-11-07 ([AS 2020 1377](https://fedlex.data.admin.ch/eli/oc/2020/265)) |
