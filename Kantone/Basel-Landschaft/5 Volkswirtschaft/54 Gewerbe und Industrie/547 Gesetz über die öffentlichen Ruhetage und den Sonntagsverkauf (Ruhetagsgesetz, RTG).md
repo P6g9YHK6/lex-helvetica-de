@@ -4,7 +4,7 @@ nr: "547"
 title: "Gesetz über die öffentlichen Ruhetage und den Sonntagsverkauf"
 short: "Ruhetagsgesetz, RTG"
 link: "https://bl.clex.ch/app/de/texts_of_law/547"
-version_date: "2011-11-17"
+version_date: "2019-12-01"
 type: "Gesetz"
 adopted: "2010-06-10"
 in_force_since: "2005-01-31"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Ruhetagsgesetz, RTG)
 
-Vom 10.06.2010 (Stand 17.11.2011)
+Vom 10.06.2010 (Stand 01.12.2019)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -111,11 +111,13 @@ beschliesst:[^preamble-3]
 
 <sup>2</sup> 2 der bewilligungsfreien Sonntage dienen dem Saisonverkauf und 2 dem Adventsverkauf.
 
-<sup>3</sup> Die 4 bewilligungsfreien Sonntage dürfen nicht auf einen Feiertag gemäss § 2 fallen. Vorbehalten bleibt § 9 Abs. 3.
+<sup>3</sup> Die 4 bewilligungsfreien Sonntage dürfen nicht auf einen Feiertag gemäss § 2 fallen. Vorbehalten bleibt § 8 Abs. 1<sup>bis</sup>.
 
 ### § 8 Saisonverkäufe <a id="art-8"></a>
 
 <sup>1</sup> Die Volkswirtschafts- und Gesundheitsdirektion bestimmt jährlich 2 bewilligungsfreie Sonntage für die Saisonverkäufe; diese können nach Regionen unterschiedlich festgelegt werden.
+
+<sup>1<sup>bis</sup></sup> In der Gemeinde Laufen kann einer der Saisonverkäufe auf den 1. Mai festgelegt werden.
 
 <sup>2</sup> Den massgebenden Dachorganisationen der Arbeitgebenden- und der Arbeitnehmendenverbände steht ein gemeinsames Vorschlagsrecht zu.
 
@@ -129,7 +131,7 @@ beschliesst:[^preamble-3]
 
 <sup>2</sup> Die Gemeinden können durch Beschluss des Gemeinderates 1 oder 2 andere Adventssonntage bestimmen.
 
-<sup>3</sup> Die Gemeinde Laufen kann durch Beschluss des Gemeinderates anstelle eines zweiten Adventssonntages den 1. Mai als bewilligungsfreien Sonntag bestimmen.
+<sup>3</sup> …
 
 <sup>4</sup> Die abweichenden Beschlüsse sind der zuständigen Behörde mittels Einreichung der entsprechenden Protokollauszüge zur Kenntnis zu bringen.
 
@@ -184,7 +186,7 @@ Fundstelle: GS 37.0198
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/5670)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6019)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -192,3 +194,7 @@ Fundstelle: GS 37.0198
 |---|---|---|---|---|
 | 10.06.2010 | 01.01.2011 | Erlass | Erstfassung | GS 37.0198 |
 | 17.11.2011 | 17.11.2011 | § 6<sup>bis</sup> | eingefügt | GS 37.715 |
+| 12.09.2019 | 01.12.2019 | § 7 Abs. 3 | geändert | GS 2019.066 |
+| 12.09.2019 | 01.12.2019 | § 8 Abs. 1<sup>bis</sup> | eingefügt | GS 2019.066 |
+| 12.09.2019 | 01.12.2019 | § 9 Abs. 3 | aufgehoben | GS 2019.066 |
+| 12.09.2019 | 01.12.2019 | Anhang 1 | Inhalt geändert | GS 2019.066 |
