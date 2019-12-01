@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [656.010](656.010%20Grossratsbeschluss%20zur%20Festsetzung%20der%20Steuerparameter%20f%C3%BCr%20das%20Jahr%202019.md) | Grossratsbeschluss zur Festsetzung der Steuerparameter für das Jahr 2019 |  | 2005-11-21 | 2018-12-03 |
+| [656.010](656.010%20Grossratsbeschluss%20zur%20Festsetzung%20der%20Steuerparameter%20f%C3%BCr%20das%20Jahr%202020.md) | Grossratsbeschluss zur Festsetzung der Steuerparameter für das Jahr 2020 |  | 2005-11-21 | 2019-12-02 |
