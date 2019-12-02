@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -27,3 +27,4 @@
 | [0.512.166.51](0.512.166.51%20Abkommen%20mit%20der%20Regierung%20der%20Russischen%20F%C3%B6deration%20%C3%BCber%20die%20bilaterale%20Zusammenarbeit%20auf%E2%80%A6%20%282011%29.md) | Abkommen vom 11. April 2011 zwischen dem Schweizerischen Bundesrat und der Regierung der Russischen Föderation über die bilaterale Zusammenarbeit auf dem Gebiet der militärischen Ausbildung |  | 2011-04-11 | 2011-04-11 ([AS 2011 3753](https://fedlex.data.admin.ch/eli/oc/2011/528)) |
 | [0.512.171.41](0.512.171.41%20Abkommen%20mit%20der%20Regierung%20des%20K%C3%B6nigreichs%20Schweden%20%C3%BCber%20die%20bilaterale%20Zusammenarbeit%20auf%E2%80%A6%20%282014%29.md) | Abkommen vom 14. März 2014 zwischen dem Schweizerischen Bundesrat und der Regierung des Königreichs Schweden über die bilaterale Zusammenarbeit auf dem Gebiet der militärischen Ausbildung |  | 2014-03-14 | 2014-03-14 ([AS 2014 941](https://fedlex.data.admin.ch/eli/oc/2014/207)) |
 | [0.512.176.71](0.512.176.71%20Zusammenarbeitsabkommen%20zwischen%20dem%20Eidgen%C3%B6ssischen%20Departement%20f%C3%BCr%20Verteidigung%E2%80%A6%20%282002%29.md) | Zusammenarbeitsabkommen vom 2. September 2002 zwischen dem Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport und dem Verteidigungsministerium der Ukraine |  | 2002-09-02 | 2002-09-02 ([AS 2003 2681](https://fedlex.data.admin.ch/eli/oc/2003/414)) |
+| [0.512.21](0.512.21%20Abkommen%20mit%20der%20Organisation%20der%20Vereinten%20Nationen%20%C3%BCber%20die%20Zusammenarbeit%20zur%20Organisation%E2%80%A6%20%282019%29.md) | Abkommen vom 3. Dezember 2019 zwischen dem Schweizerischen Bundesrat und der Organisation der Vereinten Nationen über die Zusammenarbeit zur Organisation von Ausbildungsaktivitäten für internationale Friedenseinsätze und über die Vereinbarungen zu den im Hinblick auf diese Aktivitäten zu gewährenden Vorrechten und Immunitäten (mit Anhang) |  | 2019-12-03 | 2019-12-03 ([AS 2019 5049](https://fedlex.data.admin.ch/eli/oc/2019/798)) |
