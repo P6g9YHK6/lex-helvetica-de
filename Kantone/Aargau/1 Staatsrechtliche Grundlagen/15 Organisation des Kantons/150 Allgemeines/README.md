@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [150.700](150.700%20Gesetz%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%2C%20den%20Datenschutz%20und%20das%20Archivwesen%20%28IDAG%29.md) | Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen | IDAG | 2008-07-01 | 2018-08-01 |
 | [150.711](150.711%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%2C%20den%20Datenschutz%E2%80%A6%20%28VIDAG%29.md) | Verordnung zum Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen | VIDAG | 2005-09-01 | 2018-08-01 |
 | [150.713](150.713%20Verordnung%20%C3%BCber%20die%20Datenbanksysteme%20der%20Kantonspolizei.md) | Verordnung über die Datenbanksysteme der Kantonspolizei |  | 2017-05-01 | 2017-05-01 |
+| [150.717](150.717%20Interkantonale%20bzw.%20interbeh%C3%B6rdliche%20Vereinbarung%20%C3%BCber%20den%20Datenaustausch%20zum%20Betrieb%20von%20Lage%E2%80%A6.md) | Interkantonale bzw. interbehördliche Vereinbarung über den Datenaustausch zum Betrieb von Lage- und Analysesystemen im Bereich der seriellen Kriminalität |  | 2019-12-11 | 2019-12-11 |
 | [150.721](150.721%20Verwaltungsvereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20von%20Schweizer%20Kantonen%E2%80%A6%20%28Archivverbund%20DIMAG%20Schweiz%29.md) | Verwaltungsvereinbarung über die Zusammenarbeit von Schweizer Kantonen bezüglich Errichtung und Betrieb eines Verbundes für die Archivierung elektronischer Unterlagen | Archivverbund DIMAG Schweiz | 2019-12-03 | 2019-12-03 |
 | [150.910](150.910%20Submissionsdekret%20%28SubmD%29.md) | Submissionsdekret | SubmD | 2006-01-01 | 2011-01-01 |
 | [150.950](150.950%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28IV%C3%B6B%29.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen | IVöB | 2006-01-01 | 2010-07-01 |
