@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -17,5 +17,6 @@
 | [257.500](257.500%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20der%20Schweizerischen%20Jugendstrafprozessordnung%20%28EG%20JStPO%29.md) | Gesetz über die Einführung der Schweizerischen Jugendstrafprozessordnung | EG JStPO | 1999-10-01 | 2016-07-01 ([BS 2015-054](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/138/pdf_file)) |
 | [257.810](257.810%20Interkantonale%20Vereinbarung%20%28bzw.%20Konkordat%29%20%C3%BCber%20die%20computergest%C3%BCtzte%E2%80%A6%20%28ViCLAS-Konkordat%29.md) | Interkantonale Vereinbarung (bzw. Konkordat) über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten vom 2. April 2009 | ViCLAS-Konkordat | 2011-01-01 | 2011-01-01 |
 | [257.815](257.815%20Verordnung%20betreffend%20die%20Einf%C3%BChrung%20der%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28ViCLAS-Verordnung%29.md) | Verordnung betreffend die Einführung der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten | ViCLAS-Verordnung | 2010-11-08 | 2011-01-01 |
+| [257.820](257.820%20Interkantonale%20bzw.%20interbeh%C3%B6rdliche%20Vereinbarung%20%C3%BCber%20den%20Datenaustausch%20zum%20Betrieb%20von%20Lage%E2%80%A6.md) | Interkantonale bzw. interbehördliche Vereinbarung über den Datenaustausch zum Betrieb von Lage- und Analysesystemen im Bereich der seriellen Kriminalität |  | 2019-12-11 | 2019-12-11 ([BS RS-BS40-0000000112](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/824/pdf_file)) |
 | [257.900](257.900%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Hilfe%20an%20Opfer%20von%20Straftaten%20%28EG%20OHG%29.md) | Einführungsgesetz zum Bundesgesetz über die Hilfe an Opfer von Straftaten | EG OHG | 1993-01-01 | 2011-01-01 |
 | [257.920](257.920%20Vertrag%20%C3%BCber%20die%20Opferberatungsstellen%20beider%20Basel.md) | Vertrag über die Opferberatungsstellen beider Basel |  | 1999-01-01 | 2009-01-01 |
