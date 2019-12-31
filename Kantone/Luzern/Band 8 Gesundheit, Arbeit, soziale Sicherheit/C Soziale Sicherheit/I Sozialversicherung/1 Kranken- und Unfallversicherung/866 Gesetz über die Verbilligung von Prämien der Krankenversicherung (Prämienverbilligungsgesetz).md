@@ -4,7 +4,7 @@ nr: "866"
 title: "Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 short: "Prämienverbilligungsgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/866"
-version_date: "2019-01-01"
+version_date: "2020-01-01"
 type: "Gesetz"
 adopted: "1995-01-24"
 in_force_since: "2003-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Prämienverbilligungsgesetz)
 
-vom 24.01.1995 (Stand 01.01.2019)
+vom 24.01.1995 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -145,7 +145,7 @@ beschliesst:
 
 ### § 10 Finanzierung <a id="art-10"></a>
 
-<sup>1</sup> Die aus der Durchführung des Gesetzes entstehenden Kosten werden durch die Beiträge des Bundes und durch die Beiträge des Kantons finanziert. Die Beiträge des Kantons werden zu 50 Prozent von den Gemeinden getragen.
+<sup>1</sup> Die aus der Durchführung des Gesetzes entstehenden Kosten werden durch die Beiträge des Bundes, des Kantons und der Gemeinden finanziert. Die Beiträge an Bezügerinnen und Bezüger von wirtschaftlicher Sozialhilfe gemäss § 8 Absatz 3 tragen vollumfänglich die Gemeinden. Die Beiträge an die übrigen Anspruchsberechtigten werden nach Abzug des Beitrages des Bundes je hälftig vom Kanton und den Gemeinden getragen.
 
 <sup>2</sup> Das Gesundheits- und Sozialdepartement[^art_10-1] macht die Bundesbeiträge geltend.
 
@@ -348,3 +348,4 @@ K 1995 217 | G 1995 72
 | 10.09.2018 | 01.01.2019 | § 20 Abs. 5 | geändert | G 2018-066 |
 | 10.09.2018 | 01.01.2019 | § 21 Abs. 1 | geändert | G 2018-066 |
 | 10.09.2018 | 01.01.2019 | § 21 Abs. 2 | geändert | G 2018-066 |
+| 18.02.2019 | 01.01.2020 | § 10 Abs. 1 | geändert | G 2019-017 |
