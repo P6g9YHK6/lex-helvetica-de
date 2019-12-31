@@ -4,7 +4,7 @@ nr: "758a"
 title: "Weggesetz"
 short: "WegG"
 link: "https://srl.lu.ch/app/de/texts_of_law/758a"
-version_date: "2014-01-01"
+version_date: "2020-01-01"
 type: "Gesetz"
 adopted: "1990-10-23"
 in_force_since: "2004-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (WegG)
 
-vom 23.10.1990 (Stand 01.01.2014)
+vom 23.10.1990 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -183,7 +183,7 @@ beschliesst:
 
 <sup>2</sup> Die Vorschriften in den §§ 7–14 über den Bau und Unterhalt von Fuss- und Wanderwegen finden sinngemäss Anwendung. Bei Reitwegen können die Gemeinden mit privaten Reitorganisationen öffentlich-rechtliche Verträge über die Kosten für den Bau und den Unterhalt abschliessen.
 
-<sup>3</sup> Vorbehalten bleiben die Bestimmungen des Strassengesetzes über Wege, die Bestandteile einer Strasse sind, und jene über Uferwege in § 9 des Wasserbaugesetzes.
+<sup>3</sup> Vorbehalten bleiben die Bestimmungen des Strassengesetzes über Wege, die Bestandteile einer Strasse sind, und jene des Wasserbaugesetzes über Wege für den Gewässerunterhalt.
 
 ### § 24 … <a id="art-24"></a>
 
@@ -333,3 +333,4 @@ K 1990 2155 | G 1991 3
 | 28.04.2008 | 01.08.2008 | Ingress | geändert | G 2008 256 |
 | 17.06.2013 | 01.01.2014 | § 1 | geändert | G 2013 490 |
 | 17.06.2013 | 01.01.2014 | § 2 | geändert | G 2013 490 |
+| 17.06.2019 | 01.01.2020 | § 23 Abs. 3 | geändert | G 2019-043 |
