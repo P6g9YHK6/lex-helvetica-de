@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [831.0.1](831.0.1%20Sozialhilfegesetz%20%28SHG%29.md) | Sozialhilfegesetz | SHG | 1992-04-07 | 2013-01-01 ([FR 2012_016](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3359/pdf_file)) |
+| [831.0.1](831.0.1%20Sozialhilfegesetz%20%28SHG%29.md) | Sozialhilfegesetz | SHG | 1992-04-07 | 2020-01-01 ([FR 2019_091](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5793/pdf_file)) |
 | [831.0.11](831.0.11%20Ausf%C3%BChrungsreglement%20zum%20Sozialhilfegesetz%20%28ARSHG%29.md) | Ausführungsreglement zum Sozialhilfegesetz | ARSHG | 2000-01-01 | 2012-08-01 ([FR 2012_058](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3459/pdf_file)) |
 | [831.0.12](831.0.12%20Verordnung%20%C3%BCber%20die%20Richts%C3%A4tze%20f%C3%BCr%20die%20Bemessung%20der%20materiellen%20Hilfe%20nach%20dem%20Sozialhilfegesetz.md) | Verordnung über die Richtsätze für die Bemessung der materiellen Hilfe nach dem Sozialhilfegesetz |  | 2004-01-01 | 2017-01-01 ([FR 2016_098](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4655/pdf_file)) |
 | [831.0.21](831.0.21%20Verordnung%20%C3%BCber%20die%20Errichtung%20eines%20kantonalen%20Sozialfonds.md) | Verordnung über die Errichtung eines kantonalen Sozialfonds |  | 2007-01-01 | 2010-05-01 ([FR 2010_054](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/299/pdf_file)) |
