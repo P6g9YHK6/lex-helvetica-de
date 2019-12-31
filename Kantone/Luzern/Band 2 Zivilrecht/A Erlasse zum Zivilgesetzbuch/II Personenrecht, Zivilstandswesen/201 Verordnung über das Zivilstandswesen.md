@@ -3,7 +3,7 @@ canton: "LU"
 nr: "201"
 title: "Verordnung über das Zivilstandswesen"
 link: "https://srl.lu.ch/app/de/texts_of_law/201"
-version_date: "2017-04-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "2001-09-25"
 in_force_since: "2005-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über das Zivilstandswesen
 
-vom 25.09.2001 (Stand 01.04.2017)
+vom 25.09.2001 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -116,7 +116,7 @@ G 2001 437
 
 ## Anhänge
 
-- [Anhang 1: Luzerner Zivilstandskreise (§ 1a)](https://srl.lu.ch/api/annex_document_dictionaries/830)
+- [Anhang 1: Luzerner Zivilstandskreise (§ 1a)](https://srl.lu.ch/api/annex_document_dictionaries/2164)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -138,3 +138,4 @@ G 2001 437
 | 04.12.2012 | 01.01.2013 | Anhang 1 | Inhalt geändert | G 2012 349 |
 | 22.09.2015 | 01.01.2016 | § 1c | eingefügt | G 2015 237 |
 | 14.03.2017 | 01.04.2017 | § 4 Abs. 1 | geändert | G 2017-049 |
+| 20.08.2019 | 01.01.2020 | Anhang 1 | Inhalt geändert | G 2019-036 |
