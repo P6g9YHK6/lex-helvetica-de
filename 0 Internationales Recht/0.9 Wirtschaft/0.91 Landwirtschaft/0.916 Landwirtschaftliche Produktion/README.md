@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -11,7 +11,6 @@
 | [0.916.026.81](0.916.026.81%20Abkommen%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20%C3%BCber%20den%20Handel%20mit%20landwirtschaftlichen%20Erzeugnissen%20%281999%29.md) | Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen (mit Anhängen und Schlussakte) |  | 2002-06-01 | 2018-06-12 ([AS 2018 3013](https://fedlex.data.admin.ch/eli/oc/2018/468)) |
 | [0.916.026.811](0.916.026.811%20Beschluss%20Nr.%203-2005%20des%20mit%20dem%20Abkommen%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20%C3%BCber%20den%20Handel%E2%80%A6%20%282005%29.md) | Beschluss Nr. 3/2005 vom 19. Dezember 2005 des mit dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen eingesetzten Gemischten Ausschusses für Landwirtschaft über die Anpassung der Anhänge 1 und 2 des Abkommens |  | 2006-01-01 | 2006-01-01 ([AS 2006 1893](https://fedlex.data.admin.ch/eli/oc/2006/296)) |
 | [0.916.026.812](0.916.026.812%20Zusatzabkommen%20zwischen%20der%20Schweizerischen%20Eidgenossenschaft%2C%20dem%20F%C3%BCrstentum%20Liechtenstein%E2%80%A6%20%282007%29.md) | Zusatzabkommen vom 27. September 2007 zwischen der Schweizerischen Eidgenossenschaft, dem Fürstentum Liechtenstein und der Europäischen Gemeinschaft über die Einbeziehung des Fürstentums Liechtenstein in das Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen (mit Anhang) |  | 2007-09-27 | 2014-05-01 ([AS 2014 995](https://fedlex.data.admin.ch/eli/oc/2014/225)) |
-| [0.916.051.41](0.916.051.41%20Vereinbarung%20in%20Form%20eines%20Notenaustauschs%20mit%20dem%20F%C3%BCrstentum%20Liechtenstein%20zur%20Regelung%E2%80%A6%20%282003%29.md) | Vereinbarung in Form eines Notenaustauschs vom 31. Januar 2003 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein zur Regelung der Beteiligung Liechtensteins an Markt- und Preisstützungsmassnahmen der schweizerischen Landwirtschaftspolitik (mit Anlage und Anhängen) |  | 2003-12-23 | 2019-01-01 ([AS 2004 903](https://fedlex.data.admin.ch/eli/oc/2004/102)) |
 | [0.916.111.311](0.916.111.311%20Internationales%20Getreideabkommen%20von%201995%20%281994%29.md) | Internationales Getreideabkommen von 1995 |  | 1995-07-01 | 2019-07-01 ([AS 1996 2641](https://fedlex.data.admin.ch/eli/oc/1996/2641_2641_2641)) |
 | [0.916.111.312](0.916.111.312%20Ern%C3%A4hrungshilfe-%C3%9Cbereinkommen%20%282012%29.md) | Ernährungshilfe-Übereinkommen vom 25. April 2012 |  | 2013-01-01 | 2017-07-04 ([AS 2017 3733](https://fedlex.data.admin.ch/eli/oc/2017/435)) |
 | [0.916.113.1](0.916.113.1%20Internationales%20Zucker-%C3%9Cbereinkommen%20von%201992%20%281992%29.md) | Internationales Zucker-Übereinkommen von 1992 vom 20. März 1992 (mit Anhang) |  | 1993-01-20 | 2020-01-01 ([AS 1994 1803](https://fedlex.data.admin.ch/eli/oc/1994/1803_1803_1803)) |
