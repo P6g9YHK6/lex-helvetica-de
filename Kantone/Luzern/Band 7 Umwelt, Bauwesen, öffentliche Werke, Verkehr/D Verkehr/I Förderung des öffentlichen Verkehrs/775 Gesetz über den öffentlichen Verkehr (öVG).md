@@ -4,7 +4,7 @@ nr: "775"
 title: "Gesetz über den öffentlichen Verkehr"
 short: "öVG"
 link: "https://srl.lu.ch/app/de/texts_of_law/775"
-version_date: "2017-03-01"
+version_date: "2020-01-01"
 type: "Gesetz"
 adopted: "2009-06-22"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (öVG)
 
-vom 22.06.2009 (Stand 01.03.2017)
+vom 22.06.2009 (Stand 01.01.2020)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -288,8 +288,8 @@ beschliesst:
 
 <sup>1</sup> Der Kanton verwendet zur Finanzierung seiner Aufwendungen für den öffentlichen Personenverkehr und den Schienengüterverkehr folgende Mittel:
 
-- a. 25 Prozent des dem Kanton zufallenden Anteils aus der leistungsabhängigen Schwerverkehrsabgabe nach dem Bundesgesetz über eine leistungsabhängige Schwerverkehrsabgabe vom 19. Dezember 1997[^art_26-1],
-- b. 25 Prozent der aus den Verkehrssteuern resultierenden Einnahmen nach dem Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 1994[^art_26-2].
+- a. 35 Prozent des dem Kanton zufallenden Anteils aus der leistungsabhängigen Schwerverkehrsabgabe nach dem Bundesgesetz über eine leistungsabhängige Schwerverkehrsabgabe vom 19. Dezember 1997[^art_26-1],
+- b. 35 Prozent der aus den Verkehrssteuern resultierenden Einnahmen nach dem Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 1994[^art_26-2].
 - c. weitere dafür bereitgestellte Beträge.
 
 <sup>2</sup> Für Bauten und Anlagen für den öffentlichen Personenverkehr und den Schienengüterverkehr verwendet der Kanton zudem Programmbeiträge des Bundes aus dem Infrastrukturfonds an die Kosten für Massnahmen zur Verbesserung der Verkehrsinfrastruktur in Städten und Agglomerationen nach dem Bundesgesetz über den Infrastrukturfonds für den Agglomerationsverkehr, das Nationalstrassennetz sowie Hauptstrassen in Berggebieten und Randregionen vom 6. Oktober 2006[^art_26-3].
@@ -386,3 +386,5 @@ K 2009 1757 | G 2009 295
 | 01.12.2014 | 01.07.2015 | § 22 | geändert | G 2015 64 |
 | 12.12.2016 | 01.03.2017 | § 26 Abs. 1, a. | geändert | G 2017-027 |
 | 12.12.2016 | 01.03.2017 | § 26 Abs. 1, b. | geändert | G 2017-027 |
+| 18.02.2019 | 01.01.2020 | § 26 Abs. 1, a. | geändert | G 2019-017 |
+| 18.02.2019 | 01.01.2020 | § 26 Abs. 1, b. | geändert | G 2019-017 |

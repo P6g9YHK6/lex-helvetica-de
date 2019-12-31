@@ -4,7 +4,7 @@ nr: "501"
 title: "Gesetz über die Gymnasialbildung"
 short: "GymBG"
 link: "https://srl.lu.ch/app/de/texts_of_law/501"
-version_date: "2018-02-01"
+version_date: "2020-01-01"
 type: "Gesetz"
 adopted: "2001-02-12"
 in_force_since: "2001-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GymBG)
 
-vom 12.02.2001 (Stand 01.02.2018)
+vom 12.02.2001 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -35,7 +35,7 @@ beschliesst:
 
 <sup>1</sup> Die Gymnasialbildung ist wie folgt in das Bildungswesen eingebettet:
 
-Grafik gemäss Anhang 1
+![](../../../../../assets/0321c0bed819d18768d53da13028981134a7dfb5ba924d9c4c5d5da6791d1cf3.png)
 
 ## 2 Bildungsziele
 
@@ -65,7 +65,7 @@ Grafik gemäss Anhang 1
 
 <sup>1</sup> Die Gymnasialbildung gliedert sich wie folgt:
 
-Grafik gemäss Anhang 2
+![](../../../../../assets/8237e1a607238d708e2bd802eb7e11249748598cc39cb88e1b9fabe6e16dea4f.png)
 
 <sup>2</sup> Die ersten drei Schuljahre des Langzeitgymnasiums sind Teil der obligatorischen Schulzeit.
 
@@ -221,6 +221,8 @@ Grafik gemäss Anhang 2
 ### § 21 Trägerschaft des Kantons <a id="art-21"></a>
 
 <sup>1</sup> Das Angebot des Kantons in der Gymnasialbildung umfasst die Kantonsschulen und eine Maturitätsschule für Erwachsene sowie die Schulberatung und die Berufs-, Studien- und Laufbahnberatung.
+
+<sup>1<sup>bis</sup></sup> Der Kanton erbringt das Angebot in der Regel in eigener Trägerschaft; er kann es auch teilweise durch Dritte erbringen lassen.
 
 <sup>2</sup> Der Kantonsrat[^art_21-1] errichtet durch Dekret neue Kantonsschulen und Maturitätsschulen für Erwachsene und hebt bestehende durch Dekret auf.
 
@@ -447,8 +449,8 @@ K 2001 367 | G 2001 153
 
 ## Anhänge
 
-- [Anhang 1: Grafik § 2](https://srl.lu.ch/api/annex_document_dictionaries/1165)
-- [Anhang 2: Grafik § 5](https://srl.lu.ch/api/annex_document_dictionaries/1166)
+- [Anhang 1: Ausser Kraft](#)
+- [Anhang 2: Ausser Kraft](#)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -482,3 +484,4 @@ K 2001 367 | G 2001 153
 | 30.10.2017 | 01.02.2018 | § 28 Abs. 2, b<sup>bis</sup>. | eingefügt | G 2018-004 |
 | 30.10.2017 | 01.02.2018 | § 28 Abs. 2, f. | geändert | G 2018-004 |
 | 30.10.2017 | 01.02.2018 | § 28 Abs. 2, k. | geändert | G 2018-004 |
+| 18.02.2019 | 01.01.2020 | § 21 Abs. 1<sup>bis</sup> | eingefügt | G 2019-017 |
