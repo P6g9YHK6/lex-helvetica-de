@@ -3,7 +3,7 @@ canton: "LU"
 nr: "787"
 title: "Verordnung über die Schifffahrt"
 link: "https://srl.lu.ch/app/de/texts_of_law/787"
-version_date: "2016-02-15"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "2011-02-18"
 in_force_since: "2004-04-01"
@@ -12,11 +12,11 @@ source_format: "lexwork"
 
 # Verordnung über die Schifffahrt
 
-vom 18.02.2011 (Stand 15.02.2016)
+vom 18.02.2011 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 58 des Bundesgesetzes über die Binnenschifffahrt vom 3. Oktober 1975[^preamble-1], auf Artikel 165 der Verordnung über die Schifffahrt auf schweizerischen Gewässern (Binnenschifffahrtsverordnung) vom 8. November 1978[^preamble-2], auf § 2 des Gesetzes über die Wasserrechte vom 2. März 1875[^preamble-3] sowie auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^preamble-4],
+gestützt auf Artikel 58 des Bundesgesetzes über die Binnenschifffahrt vom 3. Oktober 1975[^preamble-1], auf Artikel 165 der Verordnung über die Schifffahrt auf schweizerischen Gewässern (Binnenschifffahrtsverordnung) vom 8. November 1978[^preamble-2], auf § 5 Absatz 1 des Wasserbaugesetzes vom 17. Juni 2019[^preamble-3] sowie auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^preamble-4],
 
 auf Antrag des Justiz- und Sicherheitsdepartementes,
 
@@ -24,7 +24,7 @@ beschliesst:
 
 [^preamble-1]: SR [747.201](https://db.clex.ch/link/Bund/747.201/de)
 [^preamble-2]: SR [747.201.1](https://db.clex.ch/link/Bund/747.201.1/de)
-[^preamble-3]: G VI 123 und Z III 347. § 2 des Gesetzes über die Wasserrechte vom 2. März 1875 lautet:«¹ Die öffentlichen Gewässer bilden ein zur allgemeinen Benutzung bestimmtes Gemeingut. ² Die Regelung dieser Benutzung und die Festsetzung besonderer Beschränkungen derselben stehen dem Regierungsrat zu. ³ Er erlässt zu diesem Behufe Schiffahrts- und Flussverordnungen sowie auch andere zum Schutze der öffentlichen Gewässer und ihrer Ufer erforderliche Anordnungen.»
+[^preamble-3]: SRL Nr. [760](https://srl.lu.ch/data/760/de)
 [^preamble-4]: SRL Nr. [709a](https://srl.lu.ch/data/709a/de)
 
 ## 1 Gemeinsame Bestimmungen
@@ -47,11 +47,17 @@ beschliesst:
 
 <sup>2</sup> Schifffahrtsbehörde ist das Strassenverkehrsamt. Dieses ist, vorbehältlich anderslautender Bestimmungen, zuständig für den Vollzug aller eidgenössischen und kantonalen Vorschriften über die Binnenschifffahrt.
 
-<sup>3</sup> Die Luzerner Polizei sorgt für die öffentliche Sicherheit, Ruhe und Ordnung auf den Gewässern. Sie bewilligt die Durchführung nautischer Veranstaltungen nach Artikel 72 der eidgenössischen Binnenschifffahrtsverordnung vom 8. November 1978[^art_3-1], erteilt in Einzelfällen Sonderbewilligungen für Veranstaltungen auf den Gewässern und stellt Schiffe gemäss § 19 sicher.
+<sup>3</sup> Die Luzerner Polizei
+
+- a. sorgt für die öffentliche Sicherheit und Ordnung auf den Gewässern,
+- b. bewilligt die Durchführung nautischer Veranstaltungen nach Artikel 72 der eidgenössischen Binnenschifffahrtsverordnung vom 8. November 1978[^art_3-1],
+- c. erteilt in Einzelfällen Sonderbewilligungen für Veranstaltungen auf den Gewässern,
+- d. stellt Schiffe gemäss § 19 sicher,
+- e. erhebt Ordnungsbussen.
 
 <sup>4</sup> Die Dienststelle Raum und Wirtschaft[^art_3-2] bewilligt Standplätze sowie Anlege- oder Gästeplätze.
 
-[^art_3-1]: SR [747.201.1](https://db.clex.ch/link/Bund/747.201.1/de). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^art_3-1]: SR [747.201.1](https://db.clex.ch/link/Bund/747.201.1/de)
 [^art_3-2]: Gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567), wurde die Bezeichnung «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» durch «Dienststelle Raum und Wirtschaft» ersetzt.
 
 #### § 4 Begriffe <a id="art-4"></a>
@@ -338,11 +344,12 @@ beschliesst:
 
 - a. Schiffe von mehr als 7,5 m Länge oder mehr als 2,5 m Breite oder mit festen Aufbauten von mehr als 1,5 m Höhe über der Wasserlinie,
 - b. Wasserflugzeuge, Luftkissen-, Tragflügel- und Unterseeboote sowie ähnliche Schwimmkörper,
-- c. bewegliche Flosse mit Aufbauten.
+- c. bewegliche Flosse mit Aufbauten,
+- d. Schiffe mit Verbrennungsmotoren ohne Standplatz auf oder am Hallwilersee.
 
-<sup>2</sup> Die Höchstmasse gemäss Absatz 1a gelten nicht für Güterschiffe, Schiffe der öffentlichen Dienste und Schiffe für Forschungszwecke sowie für schwimmende Geräte für Arbeiten auf dem Wasser.
+<sup>2</sup> Die Höchstmasse gemäss Absatz 1a gelten nicht für Güterschiffe, Schiffe der öffentlichen Dienste, Schiffe für Forschungszwecke und für schwimmende Geräte für Arbeiten auf dem Wasser, für Weidlinge, Rennruderboote, Übersetzboote der Pontonier- und Wasserfahrvereine sowie für Boote mit Bewilligung für nautische Veranstaltungen.
 
-<sup>3</sup> Das Strassenverkehrsamt kann bei Vorliegen triftiger Gründe für die Berufsfischer Ausnahmen von den Höchstmassen bewilligen.
+<sup>3</sup> Das Strassenverkehrsamt kann bei Vorliegen triftiger Gründe für die Schiffe der Berufsfischer Ausnahmen von den Höchstmassen und für Schiffe zum gewerbsmässigen Fahrschulunterricht Ausnahmen vom Höchstmass für feste Aufbauten bewilligen.
 
 #### § 36 Beschränkung der Schiffszahl <a id="art-36"></a>
 
@@ -368,9 +375,11 @@ beschliesst:
 
 <sup>4</sup> Wird ein Halterwechsel nicht gemeldet und dadurch die Zulassungsbewilligung missbräuchlich verwendet, ist diese zu entziehen.
 
-#### § 38 Saisonbewilligung <a id="art-38"></a>
+#### § 38 Weitere Bewilligungen <a id="art-38"></a>
 
-<sup>1</sup> Motorlose Segelschiffe ohne Standplatz auf oder am See dürfen nur mit einer zusätzlichen Saisonbewilligung verkehren. Diese wird in Form von Vignetten erteilt, die beidseitig am Bug des Schiffes gut sichtbar anzubringen sind. Die Bewilligung für die erste Saisonhälfte ist gültig bis zum 31. Juli und diejenige für die zweite Saisonhälfte ab 1. August. Bei der Bewilligungserteilung für die zweite Saisonhälfte werden zuerst diejenigen Gesuchstellerinnen und Gesuchsteller berücksichtigt, die für die erste Saisonhälfte keine Bewilligung erhalten haben.
+<sup>1</sup> Segelschiffe ohne Standplatz auf oder am Hallwilersee dürfen auf diesem nur mit einer zusätzlichen Saisonbewilligung verkehren.
+
+<sup>2</sup> Das Fahren mit Flossen mit einer Seitenlänge von mehr als 2,5 m sowie deren vorübergehendes Stationieren und Verankern bedarf einer Bewilligung des Strassenverkehrsamtes. Die Flosse sind vor dem Einsatz durch dieses zu prüfen.
 
 #### § 39 Warteliste <a id="art-39"></a>
 
@@ -386,7 +395,7 @@ beschliesst:
 
 <sup>2</sup> Ausserhalb der Uferzone beträgt die zulässige Höchstgeschwindigkeit 20 km/h.
 
-<sup>3</sup> Das Fahren mit Wasserski und ähnlichen Geräten sowie mit Drachensegelbrettern ist untersagt.
+<sup>3</sup> Das Fahren mit Wasserski und ähnlichen Geräten sowie mit Drachensegelbrettern ist untersagt. Segelbretter dürfen nicht bei Nacht verwendet werden.
 
 ### 2.4 Zugersee
 
@@ -440,3 +449,18 @@ G 2011 87
 | 19.01.2016 | 15.02.2016 | § 40 Abs. 3 | geändert | G 2016 1 |
 | 19.01.2016 | 15.02.2016 | Titel 2.4 | eingefügt | G 2016 1 |
 | 19.01.2016 | 15.02.2016 | § 40a | eingefügt | G 2016 1 |
+| 15.10.2019 | 01.01.2020 | Ingress | geändert | G 2019-044 |
+| 26.11.2019 | 01.01.2020 | § 3 Abs. 3 | geändert | G 2019-067 |
+| 26.11.2019 | 01.01.2020 | § 3 Abs. 3, a. | eingefügt | G 2019-067 |
+| 26.11.2019 | 01.01.2020 | § 3 Abs. 3, b. | eingefügt | G 2019-067 |
+| 26.11.2019 | 01.01.2020 | § 3 Abs. 3, c. | eingefügt | G 2019-067 |
+| 26.11.2019 | 01.01.2020 | § 3 Abs. 3, d. | eingefügt | G 2019-067 |
+| 26.11.2019 | 01.01.2020 | § 3 Abs. 3, e. | eingefügt | G 2019-067 |
+| 26.11.2019 | 01.01.2020 | § 35 Abs. 1, c. | geändert | G 2019-067 |
+| 26.11.2019 | 01.01.2020 | § 35 Abs. 1, d. | eingefügt | G 2019-067 |
+| 26.11.2019 | 01.01.2020 | § 35 Abs. 2 | geändert | G 2019-067 |
+| 26.11.2019 | 01.01.2020 | § 35 Abs. 3 | geändert | G 2019-067 |
+| 26.11.2019 | 01.01.2020 | § 38 | Titel geändert | G 2019-067 |
+| 26.11.2019 | 01.01.2020 | § 38 Abs. 1 | geändert | G 2019-067 |
+| 26.11.2019 | 01.01.2020 | § 38 Abs. 2 | eingefügt | G 2019-067 |
+| 26.11.2019 | 01.01.2020 | § 40 Abs. 3 | geändert | G 2019-067 |
