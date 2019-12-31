@@ -2,13 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
-
-## Bereiche
-
-| SR | Bereich | Erlasse |
-|---|---|---|
-| [IV B](IV%20B/) | Erlasse ohne SR-Nummer | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20B/711%20Hochschule%20Rapperswil/">IV B/711</a> Hochschule Rapperswil (2)</details> |
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
