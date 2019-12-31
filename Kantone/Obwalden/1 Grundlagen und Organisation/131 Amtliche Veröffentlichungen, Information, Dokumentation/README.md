@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [131.1](131.1%20Gesetz%20%C3%BCber%20die%20Gesetzessammlung%20und%20das%20Amtsblatt%20%28Publikationsgesetz%29.md) | Gesetz über die Gesetzessammlung und das Amtsblatt | Publikationsgesetz | 2005-03-01 | 2011-01-01 ([OW OGS 2010, 033 - ABl 2010, 1030](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/527/pdf_file)) |
+| [131.1](131.1%20Gesetz%20%C3%BCber%20die%20Gesetzessammlung%20und%20das%20Amtsblatt%20%28Publikationsgesetz%2C%20kPublG%29.md) | Gesetz über die Gesetzessammlung und das Amtsblatt | Publikationsgesetz, kPublG | 2005-03-01 | 2020-01-01 ([OW OGS 2019, 031 - ABl 2019, 978](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4274/pdf_file)) |
 | [131.111](131.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%20durch%E2%80%A6%20%28Informationsrichtlinien%29.md) | Ausführungsbestimmungen über die Information der Öffentlichkeit durch den Regierungsrat und die kantonale Verwaltung | Informationsrichtlinien | 1992-02-01 | 1992-02-01 |
 | [131.112](131.112%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Geb%C3%BChren%20und%20Anzeigebedingungen%20f%C3%BCr%20das%20Amtsblatt.md) | Ausführungsbestimmungen über die Gebühren und Anzeigebedingungen für das Amtsblatt |  | 2005-01-01 | 2009-01-01 |
 | [131.21](131.21%20Verordnung%20%C3%BCber%20das%20Staatsarchiv.md) | Verordnung über das Staatsarchiv |  | 2005-07-01 | 2005-07-01 ([OW OGS 2005, 029 - ABl 2005, 553](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/775/pdf_file)) |
