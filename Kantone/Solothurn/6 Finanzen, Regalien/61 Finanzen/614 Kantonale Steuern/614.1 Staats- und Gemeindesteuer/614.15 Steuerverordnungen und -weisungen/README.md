@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -25,3 +25,4 @@
 | [614.159.16](614.159.16%20Steuerverordnung%20Nr.%2016%20-%20Unterhalts-%2C%20Betriebs-%20und%20Verwaltungskosten%20von%20Liegenschaften%E2%80%A6.md) | Steuerverordnung Nr. 16: Unterhalts-, Betriebs- und Verwaltungskosten von Liegenschaften im Privatvermögen |  | 1995-01-01 | 2020-01-01 ([SO GS 2019, 41](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1295/pdf_file)) |
 | [614.159.18](614.159.18%20Steuerverordnung%20Nr.%2018%20-%20Besteuerung%20nach%20dem%20Aufwand.md) | Steuerverordnung Nr. 18: Besteuerung nach dem Aufwand |  | 1986-07-01 | 2016-01-01 |
 | [614.159.20](614.159.20%20Steuerverordnung%20Nr.%2020%20-%20Anpassung%20von%20Tarifstufen%2C%20allgemeinen%20Abz%C3%BCgen%20und%20Sozialabz%C3%BCgen%E2%80%A6.md) | Steuerverordnung Nr. 20: Anpassung von Tarifstufen, allgemeinen Abzügen und Sozialabzügen an die Teuerung |  | 1997-01-01 | 2009-01-01 |
+| [614.159.21](614.159.21%20Steuerverordnung%20Nr.%2021%20-%20Elektronisches%20Einreichen%20der%20Steuererkl%C3%A4rung.md) | Steuerverordnung Nr. 21: Elektronisches Einreichen der Steuererklärung |  | 2020-01-01 | 2020-01-01 ([SO GS 2019, 42](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1296/pdf_file)) |
