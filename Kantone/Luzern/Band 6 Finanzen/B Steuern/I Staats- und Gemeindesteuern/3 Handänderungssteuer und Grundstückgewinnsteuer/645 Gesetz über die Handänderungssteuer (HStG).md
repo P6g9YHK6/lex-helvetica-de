@@ -4,7 +4,7 @@ nr: "645"
 title: "Gesetz über die Handänderungssteuer"
 short: "HStG"
 link: "https://srl.lu.ch/app/de/texts_of_law/645"
-version_date: "2018-01-01"
+version_date: "2020-01-01"
 type: "Gesetz"
 adopted: "1983-06-28"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (HStG)
 
-vom 28.06.1983 (Stand 01.01.2018)
+vom 28.06.1983 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -229,8 +229,8 @@ beschliesst:
 
 <sup>1</sup> Der Steuerertrag, einschliesslich der Bussen, wird wie folgt aufgeteilt:
 
-- a. ½ an die Einwohnergemeinde, in welcher das Grundstück liegt;
-- b ½ an den Kanton, nach Abzug einer vom Regierungsrat festzulegenden Veranlagungs- und Inkassoprovision.
+- a. 30 Prozent an die Einwohnergemeinde, in welcher das Grundstück liegt,
+- b 70 Prozent an den Kanton, nach Abzug einer vom Regierungsrat festzulegenden Veranlagungs- und Inkassoprovision.
 
 ### § 23 … <a id="art-23"></a>
 
