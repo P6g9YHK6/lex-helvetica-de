@@ -3,28 +3,28 @@ sr: "531"
 title: "Bundesgesetz vom 17. Juni 2016 über die wirtschaftliche Landesversorgung (Landesversorgungsgesetz, LVG)"
 short: "LVG"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/308/20170601/de"
-version_date: "2017-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/308/20200101/de"
+version_date: "2020-01-01"
 type: "Bundesgesetz"
 adopted: "2016-06-17"
 in_force_since: "2017-06-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Bundesgesetz über die wirtschaftliche Landesversorgung 
+# Bundesgesetz über die wirtschaftliche Landesversorgung
 
-## (Landesversorgungsgesetz, LVG)
+(Landesversorgungsgesetz, LVG)
 
-vom 17. Juni 2016 (Stand am 1. Juni 2017)
+vom 17. Juni 2016 (Stand am 1. Januar 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf Artikel 102 der Bundesverfassung[^landesversorgungsgesetz_lvg-1], nach Einsicht in die Botschaft des Bundesrates vom 3. September 2014[^landesversorgungsgesetz_lvg-2],
+gestützt auf Artikel 102 der Bundesverfassung[^preamble-1], nach Einsicht in die Botschaft des Bundesrates vom 3. September 2014[^preamble-2],
 
 beschliesst:
 
-[^landesversorgungsgesetz_lvg-1]: SR 101 
-[^landesversorgungsgesetz_lvg-2]: BBl 2014 7119 
+[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: [BBl **2014** 7119](https://fedlex.data.admin.ch/eli/fga/2014/1571)
 
 ## 1. Kapitel: Allgemeine Bestimmungen
 
@@ -36,10 +36,10 @@ Dieses Gesetz regelt Massnahmen zur Sicherstellung der Versorgung des Landes mit
 
 In diesem Gesetz bedeuten:
 
-- a. wirtschaftliche Landesversorgung: Versorgung des Landes mit lebenswichtigen Gütern und Dienstleistungen;
-- b. schwere Mangellage: erhebliche Gefährdung der wirtschaftlichen Landesversorgung mit unmittelbar drohenden, grossen volkswirtschaftlichen Schäden oder erhebliche Störung der wirtschaftlichen Landesversorgung;
-- c. Fachbereiche: aus Fachleuten der Wirtschaft, des Bundes, der Kantone und der Gemeinden zusammengesetzte Organisationseinheiten zum Vollzug dieses Gesetzes;
-- d. Inverkehrbringen: das entgeltliche oder unentgeltliche Überlassen von Pflichtlagergütern.
+- a. *wirtschaftliche Landesversorgung:* Versorgung des Landes mit lebenswichtigen Gütern und Dienstleistungen;
+- b. *schwere Mangellage:* erhebliche Gefährdung der wirtschaftlichen Landesversorgung mit unmittelbar drohenden, grossen volkswirtschaftlichen Schäden oder erhebliche Störung der wirtschaftlichen Landesversorgung;
+- c. *Fachbereiche:* aus Fachleuten der Wirtschaft, des Bundes, der Kantone und der Gemeinden zusammengesetzte Organisationseinheiten zum Vollzug dieses Gesetzes;
+- d. *Inverkehrbringen:* das entgeltliche oder unentgeltliche Überlassen von Pflichtlagergütern.
 
 ### Art. 3 Grundsätze <a id="art-3"></a>
 
@@ -138,7 +138,7 @@ Im Pflichtlagervertrag sind insbesondere zu regeln:
 
 <sup>3</sup> Ist es zur Nutzung bestehender Kapazitäten oder zum Bau von Lagerraum oder von Anlagen für Pflichtlagerwaren notwendig, so erteilt das WBF das Enteignungsrecht. Das Verfahren richtet sich nach dem Enteignungsgesetz vom 20. Juni 1930[^art_11-1].
 
-[^art_11-1]: SR 711 
+[^art_11-1]: [SR **711**](https://fedlex.data.admin.ch/eli/cc/47/689_701_723)
 
 #### Art. 12 Eigentum an Pflichtlagern <a id="art-12"></a>
 
@@ -194,7 +194,7 @@ Der Bundesrat kann zur Einhaltung internationaler Verpflichtungen eine Obergrenz
 
 Wird die Grenzbelastung aufgrund internationaler Abkommen oder aufgrund der geltenden Marktordnungen reduziert, so erfolgt zuerst der Abbau bei den Zöllen und erst danach bei den Garantiefondsbeiträgen.
 
-### 4. Abschnitt: Finanzierung der Vorratshaltung, Abgaben und Sicherheiten 
+### 4. Abschnitt: Finanzierung der Vorratshaltung, Abgaben und Sicherheiten
 
 #### Art. 20 Warenfinanzierung <a id="art-20"></a>
 
@@ -227,22 +227,22 @@ Der Bund gewährt den darlehensgebenden Banken Garantien für die Finanzierung d
 
 <sup>2</sup> Zivilrechtliche und öffentlich-rechtliche Ansprüche Dritter aus Gesetz oder Vertrag bleiben unwirksam, soweit dem Bund ein Aussonderungs- oder Pfandrecht zusteht. Ausgenommen bleibt das Retentionsrecht der Besitzer von Lagerräumen für Forderungen nach Artikel 485 des Obligationenrechts[^art_23-1].
 
-[^art_23-1]: SR 220 
+[^art_23-1]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
 #### Art. 24 Aussonderungsrecht <a id="art-24"></a>
 
 <sup>1</sup> Übernimmt der Bund oder ein Drittunternehmen die Verpflichtungen des Pflichtlagereigentümers aus dem garantierten Darlehen (Art. 20), so gehen das Eigentum am Pflichtlager und allfällige Ersatzansprüche des Pflichtlagereigentümers unmittelbar auf den Bund beziehungsweise das Drittunternehmen über, wenn:
 
 - a. der Konkurs über den Pflichtlagereigentümer eines Lagers eröffnet wird;
-- b. der Konkurs nach den Artikeln 725a, 764, 820 oder 903 des Obligationenrechts[^art_24-1] oder nach Artikel 84a des Zivilgesetzbuches[^art_24-2] aufgeschoben wird; oder
+- b. der Konkurs nach den Artikeln 725*a*, 764, 820 oder 903 des Obligationenrechts[^art_24-1] oder nach Artikel 84*a* des Zivilgesetzbuches[^art_24-2] aufgeschoben wird; oder
 - c. dem Pflichtlagereigentümer eine Nachlass- oder Notstundung bewilligt worden ist.
 
 <sup>2</sup> Übersteigt der Wert des Pflichtlagers oder der Ersatzansprüche nach Abzug aller Kosten im Zeitpunkt der tatsächlichen Übernahme oder der abgeschlossenen Verwertung die Forderungen des Bundes oder des Drittunternehmens aus den übernommenen Darlehen, so erfüllt der Bund beziehungsweise das Drittunternehmen zunächst die Verpflichtungen des Pflichtlagereigentümers gegenüber dem Garantiefonds. Der Rest ist der Konkursmasse oder, bei Konkursaufschub, Nachlass- und Notstundungsverfahren, dem Schuldner auszuhändigen.
 
 <sup>3</sup> Wird der Bund oder das Drittunternehmen durch die Waren, die er oder es übernommen oder verwertet hat, nach Abzug aller Kosten nicht voll befriedigt, so nimmt er oder es am Konkurs oder am Nachlassvertrag teil. Bei Konkursaufschub und Notstundung erhält er oder es eine verzinsliche und unverjährbare Forderung gegen den Schuldner.
 
-[^art_24-1]: SR 220 
-[^art_24-2]: SR 210 
+[^art_24-1]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_24-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 
 #### Art. 25 Pfandrecht <a id="art-25"></a>
 
@@ -256,7 +256,7 @@ Der Bund gewährt den darlehensgebenden Banken Garantien für die Finanzierung d
 
 Anfechtungsansprüche nach den Artikeln 285–292 des Bundesgesetzes vom 11. April 1889[^art_26-1] über Schuldbetreibung und Konkurs, die sich aus Verfügungen über Waren ergeben, für die dem Bund oder einem Drittunternehmen ein Aussonderungsrecht nach Artikel 24 dieses Gesetzes oder ein Pfandrecht nach Artikel 25 zusteht, können erst an einen Gläubiger abgetreten werden, wenn der Bund oder das Drittunternehmen auf die Geltendmachung der Ansprüche verzichtet hat.
 
-[^art_26-1]: SR 281.1 
+[^art_26-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 
 ### 5. Abschnitt: Transporte und andere Dienstleistungen
 
@@ -285,7 +285,7 @@ Der Bundesrat kann im Hinblick auf schwere Mangellagen Vorschriften über die Si
 
 Der Bund sorgt, insbesondere durch raumplanerische Massnahmen, für die Erhaltung von genügend geeignetem Kulturland, insbesondere von Fruchtfolgeflächen, damit in Zeiten einer schweren Mangellage die ausreichende Versorgungsbasis des Landes gewährleistet werden kann.
 
-## 3. Kapitel: Wirtschaftliche Interventionsmassnahmen gegen schwere Mangellagen 
+## 3. Kapitel: Wirtschaftliche Interventionsmassnahmen gegen schwere Mangellagen
 
 ### Art. 31 Vorschriften über lebenswichtige Güter <a id="art-31"></a>
 
@@ -337,9 +337,7 @@ Der Bund sorgt, insbesondere durch raumplanerische Massnahmen, für die Erhaltun
 
 ## 4. Kapitel: Förderung, Abgeltungen und Versicherungen
 
-### Art. 35 <a id="art-35"></a>
-
-Förderung von Massnahmen privatrechtlicher und öffentlich-rechtlicher Unternehmen
+### Art. 35 Förderung von Massnahmen privatrechtlicher und öffentlich‑rechtlicher Unternehmen <a id="art-35"></a>
 
 <sup>1</sup> Der Bund kann im Rahmen der bewilligten Mittel Massnahmen von privatrechtlichen und öffentlich-rechtlichen Unternehmen zur Sicherstellung der wirtschaftlichen Landesversorgung fördern, sofern die Massnahmen:
 
@@ -424,7 +422,7 @@ Werden Bestimmungen dieses Gesetzes, der ausführenden Verordnungen, Verfügunge
 
 <sup>5</sup> Rückforderungen und Verfall nach dieser Bestimmung gehen der strafrechtlichen Einziehung nach den Artikeln 70–72 des Strafgesetzbuches[^art_41-1] vor.
 
-[^art_41-1]: SR 311.0 
+[^art_41-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
 ### Art. 42 Verfügung von Verwaltungsmassnahmen <a id="art-42"></a>
 
@@ -440,13 +438,15 @@ Werden Bestimmungen dieses Gesetzes, der ausführenden Verordnungen, Verfügunge
 
 <sup>3</sup> Die Verhängung einer Konventionalstrafe entbindet nicht von der Vertragserfüllung.
 
-### Art. 44 Verjährung <a id="art-44"></a>
+### Art. 44[^art_44-1] Verjährung <a id="art-44"></a>
 
-<sup>1</sup> Ansprüche des Bundes nach den Artikeln 41 und 43 verjähren ein Jahr, nachdem die zuständigen Behörden des Bundes vom Rechtsgrund des Anspruchs Kenntnis erlangt haben, spätestens jedoch fünf Jahre nach dem Entstehen des Anspruchs. Entsteht der Anspruch aus einer strafbaren Handlung, für die das Strafrecht eine längere Verjährungsfrist vorsieht, so gilt diese.
+<sup>1</sup> Ansprüche des Bundes nach den Artikeln 41 und 43 verjähren innert drei Jahren, nachdem die zuständigen Behörden des Bundes vom Anspruch Kenntnis erlangt haben, spätestens jedoch zehn Jahre seit dem Entstehen des Anspruchs.
 
-<sup>2</sup> Die Verjährung wird durch jede Einforderungshandlung unterbrochen; sie ruht, solange das betroffene Unternehmen in der Schweiz rechtlich nicht belangt werden kann.
+<sup>2</sup> Hat der Pflichtige durch sein Verhalten eine strafbare Handlung begangen, so verjähren die Ansprüche des Bundes frühestens mit Eintritt der strafrechtlichen Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht mehr ein, so verjährt der Anspruch frühestens mit Ablauf von drei Jahren seit Eröffnung des Urteils.
 
-<sup>3</sup> Die Ansprüche geschädigter Dritter nach Artikel 41 Absatz 4 verjähren ein Jahr, nachdem sie von der Einziehung der unrechtmässig erlangten Waren oder Vermögensvorteile durch den Bund Kenntnis erhalten haben, spätestens jedoch fünf Jahre nach der Einziehung.
+<sup>3</sup> Die Ansprüche Geschädigter nach Artikel 41 Absatz 4 verjähren innert drei Jahren, nachdem der Geschädigte von der Einziehung der unrechtmässig erlangten Waren oder Vermögensvorteile durch den Bund Kenntnis erhalten hat, spätestens jedoch zehn Jahre nach der Einziehung.
+
+[^art_44-1]: Fassung gemäss Anhang Ziff. 8 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 ([AS **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [BBl **2014** 235](https://fedlex.data.admin.ch/eli/fga/2014/65)).
 
 ## 6. Kapitel: Rechtsmittel
 
@@ -482,9 +482,7 @@ Die Zivilgerichte beurteilen Streitigkeiten über:
 
 ## 7. Kapitel: Strafbestimmungen
 
-### Art. 49 <a id="art-49"></a>
-
-Widerhandlungen gegen Massnahmen der wirtschaftlichen Landesversorgung
+### Art. 49 Widerhandlungen gegen Massnahmen der wirtschaftlichen Landesversorgung <a id="art-49"></a>
 
 <sup>1</sup> Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:
 
@@ -502,7 +500,7 @@ Wer aufgrund von Artikel 64, einer darauf beruhenden Ausführungsbestimmung, ein
 
 Für Leistungs- und Abgabebetrug, Urkundenfälschung, Erschleichen einer falschen Beurkundung und Unterdrückung von Urkunden gelten die Artikel 14–16 des Bundesgesetzes vom 22. März 1974[^art_51-1] über das Verwaltungsstrafrecht. Die Strafe ist jedoch Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe.
 
-[^art_51-1]: SR 313.0 
+[^art_51-1]: [SR **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
 
 ### Art. 52 Hehlerei <a id="art-52"></a>
 
@@ -512,7 +510,7 @@ Für Leistungs- und Abgabebetrug, Urkundenfälschung, Erschleichen einer falsche
 
 ### Art. 53 Begünstigung <a id="art-53"></a>
 
-<sup>1</sup> Wer in einem Strafverfahren aufgrund einer Widerhandlung nach den Artikeln 49–52 jemanden der Strafverfolgung oder dem Strafvollzug entzieht oder dazu beiträgt, einem Täter oder Teilnehmer die Vorteile einer solchen Widerhandlung zu sichern, wird nach der Strafdrohung bestraft, die auf den Täter anwendbar ist.
+<sup>1</sup> Wer in einem Strafverfahren aufgrund einer Widerhandlung nach den Artikeln <br>49–52 jemanden der Strafverfolgung oder dem Strafvollzug entzieht oder dazu beiträgt, einem Täter oder Teilnehmer die Vorteile einer solchen Widerhandlung zu sichern, wird nach der Strafdrohung bestraft, die auf den Täter anwendbar ist.
 
 <sup>2</sup> Wer dazu beiträgt, den Vollzug einer Massnahme nach diesem Gesetz oder darauf beruhenden Ausführungsbestimmungen zu verunmöglichen, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 
@@ -582,7 +580,7 @@ Das BWL kann im Verfahren die Rechte einer Privatklägerschaft wahrnehmen und au
 - b. die Mitwirkung in internationalen Gremien zur Versorgungssicherheit;
 - c. die Vorbereitung, den Einsatz und die Koordination von Massnahmen zur Bewältigung von Versorgungskrisen.
 
-<sup>2</sup> Er kann zur Erfüllung internationaler Verpflichtungen auch wirtschaftliche Inter-ventionsmassnahmen ergreifen, wenn im Inland keine Mangellage droht oder besteht.
+<sup>2</sup> Er kann zur Erfüllung internationaler Verpflichtungen auch wirtschaftliche Interventionsmassnahmen ergreifen, wenn im Inland keine Mangellage droht oder besteht.
 
 ### Art. 62 Beobachtung der Versorgungslage und statistische Erhebungen <a id="art-62"></a>
 
@@ -602,7 +600,7 @@ Wer beim Vollzug des Gesetzes mitwirkt, ist zur Verschwiegenheit verpflichtet.
 
 <sup>3</sup> Ungeachtet der Geheimhaltungspflicht stellt die EZV dem BWL, den Fachbereichen, den die Garantiefonds verwaltenden Trägerschaften und den Organisationen der Wirtschaft Belege und Daten zur Verfügung, soweit dies für den Vollzug dieses Gesetzes unerlässlich ist.
 
-[^art_64-1]: SR 312.0 
+[^art_64-1]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
 
 ## 9. Kapitel: Schlussbestimmungen
 
@@ -614,15 +612,27 @@ Die Aufhebung und die Änderung anderer Erlasse werden im Anhang 2 geregelt.
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten. Anhang 1 (Art. 34 Abs. 1 und 4)
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-### Vorübergehende Nichtanwendbarkeit von Bestimmungen anderer Erlasse 
+Datum des Inkrafttretens: 1. Juni 2017[^art_66-1]
+
+[^art_66-1]: BRB vom 10. Mai 2017
+
+## Anhang 1
+
+(Art. 34 Abs. 1 und 4)
+
+### Vorübergehende Nichtanwendbarkeit von Bestimmungen anderer Erlasse
 
 Der Bundesrat kann folgende Bestimmungen vorübergehend für nicht anwendbar erklären:
 
-- 1. Artikel 2 Absatz 2 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^vorübergehende_nichtanwendbarkeit_von_be-1]. Anhang 2 (Art. 65)
+- 1. Artikel 2 Absatz 2 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^vorübergehende_nichtanwendbarkeit_von_be-1].
 
-[^vorübergehende_nichtanwendbarkeit_von_be-1]: SR 741.01 
+[^vorübergehende_nichtanwendbarkeit_von_be-1]: [SR **741.01**](https://fedlex.data.admin.ch/eli/cc/1959/679_705_685)
+
+## Anhang 2
+
+(Art. 65)
 
 ### Aufhebung und Änderung anderer Erlasse
 
@@ -630,14 +640,12 @@ I
 
 Das Landesversorgungsgesetz vom 8. Oktober 1982[^aufhebung_und_änderung_anderer_erlasse-1] wird aufgehoben.
 
+[^aufhebung_und_änderung_anderer_erlasse-1]: [[AS **1983** 931](https://fedlex.data.admin.ch/eli/oc/1983/931_931_931), [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)Anhang Ziff. 24, [**1995** 1018](https://fedlex.data.admin.ch/eli/oc/1995/1018_1018_1018)[1794](https://fedlex.data.admin.ch/eli/oc/1995/1794_1794_1794), [**1996** 3371](https://fedlex.data.admin.ch/eli/oc/1996/3371_3371_3371)Anhang 2 Ziff. 1, [**2001** 1439](https://fedlex.data.admin.ch/eli/oc/2001/205), [**2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)Anhang Ziff. 48, [**2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267)Anhang 1 Ziff. II 18, [**2012** 3655](https://fedlex.data.admin.ch/eli/oc/2012/419)Ziff. I 15]
+
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-[^aufhebung_und_änderung_anderer_erlasse-1]: [AS 1983 931, 1992 288 Anhang Ziff. 24, 1995 1018 1794, 1996 3371 Anhang 2 Ziff. 1, 2001 1439, 2006 2197 Anhang Ziff. 48, 2010 1881 Anhang 1 Ziff. II 18, 2012 3655 Ziff. I 15] 
+…[^aufhebung_und_änderung_anderer_erlasse-2]
 
-Datum des Inkrafttretens: 1. Juni 201711
-
-<sup>11</sup> BRB vom 10. Mai 2017 
-
-<sup>14</sup> Die Änderung kann unter AS 2017 3097 konsultiert werden. 
+[^aufhebung_und_änderung_anderer_erlasse-2]: Die Änderung kann unter [AS **2017** 3097](https://fedlex.data.admin.ch/eli/oc/2017/308)konsultiert werden.
