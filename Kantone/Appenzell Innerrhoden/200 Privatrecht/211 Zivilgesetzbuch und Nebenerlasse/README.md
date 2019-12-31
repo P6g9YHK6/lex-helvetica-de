@@ -18,7 +18,7 @@
 | [211.450](211.450%20Verordnung%20%C3%BCber%20die%20Sch%C3%A4tzung%20von%20Grundst%C3%BCcken.md) | Verordnung über die Schätzung von Grundstücken |  | 1998-06-15 | 2020-01-01 |
 | [211.451](211.451%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Sch%C3%A4tzung%20von%20Grundst%C3%BCcken.md) | Standeskommissionsbeschluss über die Schätzung von Grundstücken |  | 1998-03-04 | 2014-03-11 |
 | [211.500](211.500%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%20im%20Ausland%20%28EG%20BewG%29.md) | Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland | EG BewG | 2003-04-27 | 2011-01-01 |
-| [211.600](211.600%20Geodatengesetz%20%28GeoDG%29.md) | Geodatengesetz | GeoDG | 2003-03-27 | 2011-07-01 |
+| [211.600](211.600%20Geodatengesetz%20%28GeoDG%29.md) | Geodatengesetz | GeoDG | 2003-03-27 | 2020-01-01 |
 | [211.601](211.601%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20Geodaten%20und%20Geodienste.md) | Standeskommissionsbeschluss über die Gebühren für Geodaten und Geodienste |  | 2011-07-01 | 2019-09-01 |
 | [211.620](211.620%20Verordnung%20%C3%BCber%20das%20Grundbuch%20%28VGB%29.md) | Verordnung über das Grundbuch | VGB | 2005-10-31 | 2019-06-24 |
 | [211.640](211.640%20Verordnung%20%C3%BCber%20das%20Alpregister%20im%20Grundbuch.md) | Verordnung über das Alpregister im Grundbuch |  | 2004-11-22 | 2014-12-01 |
