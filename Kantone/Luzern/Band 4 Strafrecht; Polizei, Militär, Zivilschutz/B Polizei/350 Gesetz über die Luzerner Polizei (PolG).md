@@ -4,7 +4,7 @@ nr: "350"
 title: "Gesetz über die Luzerner Polizei"
 short: "PolG"
 link: "https://srl.lu.ch/app/de/texts_of_law/350"
-version_date: "2018-02-01"
+version_date: "2020-01-01"
 type: "Gesetz"
 adopted: "1998-01-27"
 in_force_since: "2005-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PolG)
 
-vom 27.01.1998 (Stand 01.02.2018)
+vom 27.01.1998 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -43,12 +43,14 @@ beschliesst:
 
 [^art_1-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde im Titel sowie in den §§ 1–5, 8–11, 15–17, 19–21, 23-28, 31 und 32 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 
-### § 1a Vorbehalt der Strafprozessordnungen <a id="art-1a"></a>
+### § 1a Vorbehalt des eidgenössischen Strafverfahrensrechts <a id="art-1a"></a>
 
-<sup>1</sup> Für die Tätigkeit der Polizei in der Verfolgung der Straftaten gelten die Schweizerische Strafprozessordnung (StPO) vom 5. Oktober 2007[^art_1a-1] und die Schweizerische Jugendstrafprozessordnung vom 20. März 2009[^art_1a-2].
+<sup>1</sup> Für die Tätigkeit der Polizei in der Verfolgung der Straftaten gelten die Schweizerische Strafprozessordnung (StPO) vom 5. Oktober 2007[^art_1a-1] und die Schweizerische Jugendstrafprozessordnung vom 20. März 2009[^art_1a-2]. Vorbehalten bleibt das Ordnungsbussenverfahren nach dem Ordnungsbussengesetz vom 18. März 2016[^art_1a-3] und dem Übertretungsstrafgesetz vom 14. September 1976[^art_1a-4].
 
 [^art_1a-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
 [^art_1a-2]: SR [312.1](https://db.clex.ch/link/Bund/312.1/de)
+[^art_1a-3]: SR [314.1](https://db.clex.ch/link/Bund/314.1/de) (AS 2017 6559)
+[^art_1a-4]: SRL Nr. [300](https://srl.lu.ch/data/300/de)
 
 ### § 2 Zusammenarbeit <a id="art-2"></a>
 
@@ -679,3 +681,5 @@ K 1998 262 | G 1998 233
 | 30.10.2017 | 01.02.2018 | § 28 Abs. 2 | aufgehoben | G 2018-003 |
 | 30.10.2017 | 01.02.2018 | § 32b Abs. 2 | geändert | G 2018-003 |
 | 30.10.2017 | 01.02.2018 | § 32b Abs. 4a | eingefügt | G 2018-003 |
+| 09.09.2019 | 01.01.2020 | § 1a | Titel geändert | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 1a Abs. 1 | geändert | G 2019-059 |
