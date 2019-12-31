@@ -4,7 +4,7 @@ nr: "946"
 title: "Kantonale Waldverordnung"
 short: "KWaV"
 link: "https://srl.lu.ch/app/de/texts_of_law/946"
-version_date: "2018-07-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "1999-08-24"
 in_force_since: "2004-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (KWaV)
 
-vom 24.08.1999 (Stand 01.07.2018)
+vom 24.08.1999 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -47,6 +47,8 @@ beschliesst:
 - b. Erteilung von Nutzungsbewilligungen für das Fällen von Bäumen im Wald,
 - c. Prüfung der Abschusspläne der Jagdgesellschaften zur Regulierung der Wildbestände nach wildbiologischen Grundsätzen,
 - d. Beratung der Waldeigentümerinnen und -eigentümer zur Wahrung der Waldfunktionen.
+
+<sup>4</sup> Die Dienststelle Verkehr und Infrastruktur nimmt die in den §§ 17 bis 17b KWaG der zuständigen Dienststelle übertragenen Aufgaben und Befugnisse wahr, soweit es sich nicht um waldbauliche Massnahmen nach § 17a Absatz 2 KWaG handelt.
 
 [^art_1a-1]: SRL Nr. [945](https://srl.lu.ch/data/945/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -159,18 +161,25 @@ beschliesst:
 
 ## 3 Schutz vor Naturereignissen
 
-### § 12 <a id="art-12"></a>
+### § 12 Schutzziele <a id="art-12"></a>
 
-<sup>1</sup> Die Planungsgrundlagen für den Schutz vor Naturereignissen, insbesondere Gefahrenkataster und Gefahrenkarten, sind in der Richt- und Nutzungsplanung zu berücksichtigen.
+<sup>1</sup> Die in § 2 der Gewässerverordnung[^art_12-1] festgelegten Ziele des Hochwasserschutzes für verschiedene Objektkategorien gelten sinngemäss auch für den Schutz vor Massenbewegungen.
 
-<sup>2</sup> Massnahmen gemäss § 17 Absatz 2 KWaG können angeordnet werden, wo es der Schutz von Menschen oder erheblichen Sachwerten erfordert.
+<sup>2</sup> …
 
-<sup>3</sup> Die Planung und die Koordination von Massnahmen zum Schutz vor Naturereignissen gemäss Artikel 19 des Bundesgesetzes über den Wald[^art_12-1] obliegen der Dienststelle Verkehr und Infrastruktur.
+<sup>3</sup> …
 
-<sup>4</sup> Für die Projektierung und Ausführung der Massnahmen zur Sicherung von Gefahrengebieten sowie für das Bewilligungsverfahren gelten sinngemäss die §§ 19–25 des Wasserbaugesetzes[^art_12-2]. Die in diesem Gesetz der zuständigen Dienststelle übertragenen Aufgaben nimmt die Dienststelle Verkehr und Infrastruktur wahr.
+<sup>4</sup> …
 
-[^art_12-1]: SR [921.0](https://db.clex.ch/link/Bund/921.0/de)
-[^art_12-2]: SRL Nr. [760](https://srl.lu.ch/data/760/de)
+[^art_12-1]: SRL Nr. [760a](https://srl.lu.ch/data/760a/de)
+
+### § 12<sup>bis</sup> Massnahmenplanung der Gemeinden <a id="art-12bis"></a>
+
+<sup>1</sup> Besteht für ein von der Gemeinde geplantes Einzelprojekt ein Anspruch auf Bundesgelder, leitet die Dienststelle Verkehr und Infrastruktur die Projektunterlagen zusammen mit ihrer Stellungnahme an den Bund weiter. Bei einem Projekt, welches über eine Programmvereinbarung mit dem Bund mitfinanziert wird, beurteilt die Dienststelle den Anspruch auf Bundesgelder selber.
+
+### § 12<sup>ter</sup> Vernehmlassung <a id="art-12ter"></a>
+
+<sup>1</sup> Den interessierten kantonalen Stellen ist Gelegenheit zu geben, zu Massnahmen zur Sicherung von Gefahrengebieten innert der gesetzten Frist Stellung zu nehmen.
 
 ## 4 Pflege und Nutzung des Waldes
 
@@ -389,3 +398,11 @@ K 1999 2099 | G 1999 271
 | 12.06.2018 | 01.07.2018 | Titel 7 | geändert | G 2018-038 |
 | 12.06.2018 | 01.07.2018 | § 26 | Titel geändert | G 2018-038 |
 | 12.06.2018 | 01.07.2018 | § 26a | eingefügt | G 2018-038 |
+| 15.10.2019 | 01.01.2020 | § 1a Abs. 4 | eingefügt | G 2019-044 |
+| 15.10.2019 | 01.01.2020 | § 12 | Titel geändert | G 2019-044 |
+| 15.10.2019 | 01.01.2020 | § 12 Abs. 1 | geändert | G 2019-044 |
+| 15.10.2019 | 01.01.2020 | § 12 Abs. 2 | aufgehoben | G 2019-044 |
+| 15.10.2019 | 01.01.2020 | § 12 Abs. 3 | aufgehoben | G 2019-044 |
+| 15.10.2019 | 01.01.2020 | § 12 Abs. 4 | aufgehoben | G 2019-044 |
+| 15.10.2019 | 01.01.2020 | § 12<sup>bis</sup> | eingefügt | G 2019-044 |
+| 15.10.2019 | 01.01.2020 | § 12<sup>ter</sup> | eingefügt | G 2019-044 |
