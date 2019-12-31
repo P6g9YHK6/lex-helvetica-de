@@ -4,7 +4,7 @@ nr: "849"
 title: "Verordnung über das Halten von Hunden"
 short: "HuV"
 link: "https://srl.lu.ch/app/de/texts_of_law/849"
-version_date: "2016-01-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "1973-12-10"
 in_force_since: "2002-01-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verordnung über das Halten von Hunden
 
-vom 10.12.1973 (Stand 01.01.2016)
+vom 10.12.1973 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -128,9 +128,13 @@ beschliesst:
 
 ### § 11 Strafen <a id="art-11"></a>
 
-<sup>1</sup> Widerhandlungen gegen die §§ 1, 2, 3, 4, 6, 7 und 7a Absatz 3 dieser Verordnung werden mit Busse bestraft.
+<sup>1</sup> Widerhandlungen gegen die §§ 1, 2, 3, 4, 6, 7 und 7a Absatz 3 dieser Verordnung werden mit Busse bestraft. Vorbehalten bleibt das Ordnungsbussenverfahren.
+
+<sup>1<sup>bis</sup></sup> Bei Widerhandlungen gegen die §§ 2 und 3 erhebt die Luzerner Polizei Ordnungsbussen. Bei Widerhandlungen gegen den § 3 in Naturschutzgebieten, welche die Wildhüterinnen und -hüter nach § 47 des Kantonalen Jagdgesetzes[^art_11-1] bei ihrer Tätigkeit feststellen, erheben diese wie die Luzerner Polizei Ordnungsbussen.
 
 <sup>2</sup> Vorbehalten bleiben die Strafbestimmungen des Bundes.
+
+[^art_11-1]: SRL Nr. [725](https://srl.lu.ch/data/725/de)
 
 ### § 12 Aufhebung bisherigen Rechts <a id="art-12"></a>
 
@@ -171,3 +175,5 @@ V XVIII 795
 | 01.12.2006 | 01.01.2007 | § 11 | geändert | G 2006 373 |
 | 10.11.2015 | 01.01.2016 | § 7c Abs. 1 | geändert | G 2015 319 |
 | 10.11.2015 | 01.01.2016 | § 7d Abs. 1 | geändert | G 2015 319 |
+| 26.11.2019 | 01.01.2020 | § 11 Abs. 1 | geändert | G 2019-070 |
+| 26.11.2019 | 01.01.2020 | § 11 Abs. 1<sup>bis</sup> | eingefügt | G 2019-070 |
