@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [637.21](637.21%20Beschluss%20%C3%BCber%20den%20Vollzug%20der%20Bundesverordnung%20und%207.%20Dezember%201981%20%C3%BCber%20die%20pauschale%E2%80%A6.md) | Beschluss über den Vollzug der Bundesverordnung vom 22. August 1967 und 7. Dezember 1981 über die pauschale Steueranrechnung |  | 1983-05-01 | 1983-05-01 |
+| [637.21](637.21%20Ausf%C3%BChrungsverordnung%20zur%20Bundesverordnung%20%C3%BCber%20die%20pauschale%20Steueranrechnung.md) | Ausführungsverordnung zur Bundesverordnung über die pauschale Steueranrechnung |  | 1983-05-01 | 2020-01-01 ([FR 2020_112](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6173/pdf_file)) |
