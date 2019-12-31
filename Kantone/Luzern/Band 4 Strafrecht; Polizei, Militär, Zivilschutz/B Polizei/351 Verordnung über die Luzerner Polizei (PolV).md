@@ -4,7 +4,7 @@ nr: "351"
 title: "Verordnung über die Luzerner Polizei"
 short: "PolV"
 link: "https://srl.lu.ch/app/de/texts_of_law/351"
-version_date: "2019-01-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "2004-04-06"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PolV)
 
-vom 06.04.2004 (Stand 01.01.2019)
+vom 06.04.2004 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -165,7 +165,7 @@ beschliesst:
 - g. Polizeiregion Willisau mit folgenden Postenkreisen und zugeteilten Gemeinden:
   - 1. Willisau: Willisau, Gettnau, Hergiswil, Menznau
   - 2. Pfaffnau: Pfaffnau, Roggliswil
-  - 3. Schötz: Schötz, Alberswil, Ebersecken, Egolzwil, Ettiswil, Nebikon, Wauwil
+  - 3. Schötz: Schötz, Alberswil, Egolzwil, Ettiswil, Nebikon, Wauwil
   - 4. Zell: Zell, Altbüron, Fischbach, Grossdietwil, Luthern, Ufhusen
   - 5. Ruswil: Ruswil, Buttisholz, Grosswangen
   - 6. Wolhusen: Wolhusen, Werthenstein
@@ -317,3 +317,4 @@ G 2004 293
 | 27.11.2018 | 01.01.2019 | § 8 Abs. 2 | geändert | G 2018-097 |
 | 27.11.2018 | 01.01.2019 | § 8a | Titel geändert | G 2018-097 |
 | 27.11.2018 | 01.01.2019 | § 8a Abs. 1 | geändert | G 2018-097 |
+| 20.08.2019 | 01.01.2020 | § 9 Abs. 1, g., 3. | geändert | G 2019-036 |
