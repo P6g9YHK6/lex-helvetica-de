@@ -3,7 +3,7 @@ canton: "GL"
 nr: "III F/1/1"
 title: "Kantonale Ordnungsbussenverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-F.1.1"
-version_date: "2018-07-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "2013-09-17"
 in_force_since: "2014-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Kantonale Ordnungsbussenverordnung
 
-Vom 17.09.2013 (Stand 01.07.2018)
+Vom 17.09.2013 (Stand 01.01.2020)
 
 Der Regierungsrat,
 
@@ -121,7 +121,10 @@ verordnet:
 - 9. Herbeiführen einer Gefahr durch Reizen oder Scheumachen von Tieren (Art. 13 EG StGB) · 150.–
 - 10. Verrichten der Notdurft (Art. 15 Abs. 1 EG StGB) · 100.–
 - 11. Verunreinigungen von Gebäuden und Anlagen (Art. 15 Abs. 2 EG StGB) · 150.–
-- 12. Verbotenes Beseitigen von Kleinabfällen, sog. Littering (Art. 15 Abs. 3 EG StGB) · 60.–
+- 12. Littering (Art. 15 Abs. 3 EG StGB):
+  - a. einzelne Abfälle (Zigarettenstummel, Getränkedosen usw.) · 60.–
+  - b. mehrere Abfälle bis zum Volumen von fünf Litern, Aschenbecherinhalt · 150.–
+  - c. Kehrichtsack · 300.–
 - 13. Plakatentfernung (Art. 16 EG StGB) · 150.–
 - 14. Unbewilligtes Anbringen von Reklamen an Kantonsstrassen (Art. 4 Abs. 2 Reklameverordnung)[^art_12-2] · 150.–
 - 15. Ausübung verbotener Tätigkeiten an öffentlichen Ruhetagen (Art. 3 Ruhetagsgesetz)[^art_12-3] · 300.–
@@ -188,19 +191,20 @@ verordnet:
 
 <sup>1</sup> Übertretungen in diesem Bereich werden mit folgenden Bussen geahndet:
 
-- 1. Nichtmitführen des Jagdpatents (Art. 21 Jagdverordnung) · 40.–
+- 1. …
 - 2. Leisten von Jagdbeihilfe ohne Jagdberechtigung (Art. 24 Jagdverordnung) · 150.–
 - 3. Unnötige Beunruhigung oder Störung des Wildes (Art. 33 Abs. 1 Jagdverordnung, Art. 5 Wildruhezonenverordnung) · 150.–
 - 4. Verstoss gegen die Leinenpflicht (Art. 30 Abs. 1 Jagdverordnung, Art. 6 Abs. 1 Bst. a Wildruhezonenverordnung) · 100.–
 - 5. Verstoss gegen den Einsatz von Jagdhunden (Art. 4 Jagdhundeverordnung)[^art_15-1] · 100.–
 - 6. Verstoss gegen das Führen von Hunden auf der Jagd (Art. 8 Jagdhundeverordnung) · 100.–
+- 6a. Verstoss gegen die Markierungspflicht bei erlegtem Schalenwild (Art. 7 Abs. 1 Bst. c Jagdgesetz, Jagdvorschriften). · 40.–
 - 7. Verstoss gegen die Vorweisungspflicht bei markierten Tieren (Art. 7 Abs. 3 Jagdgesetz,[^art_15-2] Jagdvorschriften) · 100.–
 - 8. Unvollständiges Ausfüllen der Abschussmeldung ohne die zwingenden Angaben wie Geschlecht des Schalenwildes, Laktationszustand des Gesäuges (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften) · 40.–
 - 9. Nichtmitführen der Abschussmeldung oder des Abschusskontrollbuches während dem Wildtransport (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften) · 100.–
 - 10. Verstoss gegen die Bestimmungen über die Benützung von Motorfahrzeugen (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften) · 100.–
 - 11. Verstoss gegen die Deklarationspflicht von Fahrzeugen inklusive unerlaubtes Parkieren auf Waldstrassen während der Jagd (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften) · 40.–
 - 12. Verstoss gegen die Kennzeichnungspflicht von Kastenfallen (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften) · 50.–
-- 13. Betreten der Wildruhezonen mit Hängegleitern, Fallschirmen und ähnlichen Fluggeräten (Art. 6 Abs. 1 Bst. c Wildruhezonenverordnung) · 150.–
+- 13. Betreten der Wildruhezonen mit Hängegleitern, Fallschirmen und ähnlichen Fluggeräten (Art. 6 Abs. 1 Bst. c Wildruhezonenverordnung) · 100.–
 - 14. Starten, Landen und Überfliegen mit unbemannten Fluggeräten bis 30 Kilogramm (Art. 6 Abs. 1 Bst. d Wildruhezonenverordnung) · 200.–
 
 [^art_15-1]: GS [VI E/212/3](https://gesetze.gl.ch/data/VI-E.212.3/de)
@@ -213,15 +217,16 @@ verordnet:
 - 1. Fischen ohne Patent (Art. 12 Kantonales Fischereigesetz) · 200.–
 - 2. Missachtung eines Uferbegehungsverbotes (Art. 13 Abs. 3 Kantonales Fischereigesetz) · 100.–
 - 3. Betreten und Befischen von Schilfgebieten in stehenden Gewässern (Art. 14 Kantonales Fischereigesetz) · 100.–
-- 4. Das freie Laufenlassen von Enten und Gänsen in öffentlichen Gewässern vom 1. Oktober bis 31. März (Art. 16 Kantonales Fischereigesetz) · 100.–
+- 4. …
 - 5. Nichtmitführen des Fischereipatentes (Art. 10 Abs. 1 Verordnung über die Fischerei)[^art_16-1] · 40.–
 - 6. Verstoss gegen die zulässige Anzahl Angelgeräte (Art. 1 Abs. 2 Verordnung über die Fischerei; Art. 6 Abs. 2 Verordnung über den Vollzug zur Fischereigesetzgebung[^art_16-2]) · 150.–
 - 7. Fischen von einem Boot oder einem anderen schwimmenden Gegenstand aus (ausser im Klöntalersee) (Art. 9 Abs. 1 Verordnung über den Vollzug zur Fischereigesetzgebung) · 100.–
 - 8. Verstoss gegen das Wat- und Betretungsverbot (Art. 14 Abs. 2 Verordnung über den Vollzug zur Fischereigesetzgebung) · 200.–
 - 9. Verstoss gegen das Nachtfangverbot (Art. 14 Abs. 1 Verordnung über den Vollzug zur Fischereigesetzgebung) · 100.–
-- 10. Unterschreitung des festgelegten Schonmasses bis 2 cm (Art. 17 Abs. 1 Verordnung über den Vollzug zur Fischereigesetzgebung) · 100.–
+- 10. …
 - 11. Nichtmitführen, unkorrektes oder verspätetes Ausfüllen der Fischfangstatistik (Art. 19 Abs. 1, 4 und 5 Verordnung über den Vollzug zur Fischereigesetzgebung) · 50.–
 - 12. Verwendung unerlaubter Köder, Verwendung lebender Köderfische und Anfütterung der Fische (Art. 10 Abs. 1 bis 3 Verordnung über den Vollzug zur Fischereigesetzgebung) · 100.-
+- 13. Verstoss gegen die Bestimmungen über die Verwendung von Widerhaken (Art. 6 Abs. 3 und 4 Verordnung über den Vollzug der Fischereigesetzgebung) · 150.–
 
 [^art_16-1]: GS [VI E/31/2](https://gesetze.gl.ch/data/VI-E.31.2/de)
 [^art_16-2]: GS [VI E/31/3](https://gesetze.gl.ch/data/VI-E.31.3/de)
@@ -256,3 +261,13 @@ SBE 2013 36
 | 26.06.2018 | 01.07.2018 | Art. 14 Abs. 1, 7. | aufgehoben | SBE 2018 19 |
 | 26.06.2018 | 01.07.2018 | Art. 14 Abs. 1, 8. | aufgehoben | SBE 2018 19 |
 | 26.06.2018 | 01.07.2018 | Art. 14 Abs. 1, 9. | aufgehoben | SBE 2018 19 |
+| 18.02.2020 | 01.01.2020 | Art. 12 Abs. 1, 12. | geändert | SBE 2020 04 |
+| 18.02.2020 | 01.01.2020 | Art. 12 Abs. 1, 12., a. | eingefügt | SBE 2020 04 |
+| 18.02.2020 | 01.01.2020 | Art. 12 Abs. 1, 12., b. | eingefügt | SBE 2020 04 |
+| 18.02.2020 | 01.01.2020 | Art. 12 Abs. 1, 12., c. | eingefügt | SBE 2020 04 |
+| 18.02.2020 | 01.01.2020 | Art. 15 Abs. 1, 1. | aufgehoben | SBE 2020 04 |
+| 18.02.2020 | 01.01.2020 | Art. 15 Abs. 1, 6a. | eingefügt | SBE 2020 04 |
+| 18.02.2020 | 01.01.2020 | Art. 15 Abs. 1, 13. | geändert | SBE 2020 04 |
+| 18.02.2020 | 01.01.2020 | Art. 16 Abs. 1, 4. | aufgehoben | SBE 2020 04 |
+| 18.02.2020 | 01.01.2020 | Art. 16 Abs. 1, 10. | aufgehoben | SBE 2020 04 |
+| 18.02.2020 | 01.01.2020 | Art. 16 Abs. 1, 13. | eingefügt | SBE 2020 04 |
