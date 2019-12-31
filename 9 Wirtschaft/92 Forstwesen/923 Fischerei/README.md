@@ -10,4 +10,4 @@
 |---|---|---|---|---|
 | [923.0](923.0%20Bundesgesetz%20%C3%BCber%20die%20Fischerei%20%28BGF%29.md) | Bundesgesetz vom 21. Juni 1991 über die Fischerei (BGF) | BGF | 1994-01-01 | 2017-05-01 ([AS 2017 249](https://fedlex.data.admin.ch/eli/oc/2017/62)) |
 | [923.01](923.01%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Fischerei%20%28VBGF%29.md) | Verordnung vom 24. November 1993 zum Bundesgesetz über die Fischerei (VBGF) | VBGF | 1994-01-01 | 2018-05-01 ([AS 2017 2613](https://fedlex.data.admin.ch/eli/oc/2017/249)) |
-| [923.31](923.31%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Fischerei%20im%20Bodensee-Obersee.md) | Verordnung des UVEK vom 9. Oktober 1997 über die Fischerei im Bodensee-Obersee |  | 1997-11-15 | 2019-01-01 ([AS 2018 4707](https://fedlex.data.admin.ch/eli/oc/2018/747)) |
+| [923.31](923.31%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Fischerei%20im%20Bodensee-Obersee.md) | Verordnung des UVEK vom 9. Oktober 1997 über die Fischerei im Bodensee-Obersee |  | 1997-11-15 | 2020-01-01 ([AS 2019 4271](https://fedlex.data.admin.ch/eli/oc/2019/735)) |
