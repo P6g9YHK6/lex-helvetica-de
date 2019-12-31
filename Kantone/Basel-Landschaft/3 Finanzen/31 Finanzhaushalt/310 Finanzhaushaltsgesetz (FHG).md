@@ -4,7 +4,7 @@ nr: "310"
 title: "Finanzhaushaltsgesetz"
 short: "FHG"
 link: "https://bl.clex.ch/app/de/texts_of_law/310"
-version_date: "2018-01-01"
+version_date: "2020-01-01"
 type: "Gesetz"
 adopted: "2017-06-01"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FHG)
 
-Vom 01.06.2017 (Stand 01.01.2018)
+Vom 01.06.2017 (Stand 01.01.2020)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -558,45 +558,17 @@ beschliesst:
 
 <sup>3</sup> Ist auf einer Position des Verwaltungsvermögens eine dauernde Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
 
-## 5 Beteiligungen und Staatsbeiträge
+## 5 Beteiligungen
 
 ### § 59 Beteiligungen <a id="art-59"></a>
 
 <sup>1</sup> Der Regierungsrat sorgt für eine zielgerichtete, systematische und angemessene Steuerung und Aufsicht über die Beteiligungen des Kantons.
 
-### § 60 Staatsbeiträge <a id="art-60"></a>
+### § 60 … <a id="art-60"></a>
 
-<sup>1</sup> Staatsbeiträge werden als Subventionen oder Abgeltungen ausgerichtet und erfolgen entweder in Verfügungs- oder in Vertragsform.
+### § 61 … <a id="art-61"></a>
 
-<sup>2</sup> Die Direktionen sorgen für das Controlling der Staatsbeiträge in ihrem Zuständigkeitsbereich.
-
-### § 61 Subventionen <a id="art-61"></a>
-
-<sup>1</sup> Subventionen sind geldwerte, zweckgerichtete Hilfen des Staates, mit denen eine im öffentlichen Interesse liegende, freiwillig erbrachte Tätigkeit Dritter gefördert oder erhalten wird.
-
-<sup>2</sup> Ein Anspruch auf Subventionen besteht nicht.
-
-<sup>3</sup> Subventionen dürfen nur gewährt werden, wenn folgende Voraussetzungen erfüllt sind:
-
-- a. rechtliche Grundlage;
-- b. Nachweis eines öffentlichen Interesses an der Aufgabenerfüllung;
-- c. Nachweis, dass eine Aufgabe ohne die Subvention nicht oder nicht hinreichend erfüllt werden kann;
-- d. Gewährleistung der sachgerechten Aufgabenerfüllung durch den Subventionsempfänger;
-- e. Nachweis angemessener Eigenleistungen des Subventionsempfängers und Nutzung seiner Ertragsmöglichkeiten.
-
-<sup>4</sup> Die Gewährung von Subventionen kann mit Bedingungen und Auflagen verbunden werden. Subventionsverhältnisse sind so zu gestalten, dass die Aufgabe mit einem Mindestmass an öffentlichen Mitteln und Verwaltungsaufwand erfüllt wird.
-
-<sup>5</sup> Soll der laufende Aufwand eines Betriebes subventioniert werden, hat die zuständige Behörde für angemessene Mitsprache- und Einsichtsrechte zu sorgen.
-
-<sup>6</sup> Eine Subventionsverfügung darf auf höchstens 4 Jahre erlassen werden und wird in der Regel nicht indexiert.
-
-<sup>7</sup> Der Regierungsrat kann den Zeitpunkt von Subventionsauszahlungen der Finanz- und Liquiditätssituation des Kantons anpassen.
-
-<sup>8</sup> Die zuständige Direktion hat die Einhaltung der Auflagen und Bedingungen und die richtige Erfüllung der subventionierten Aufgabe zu überwachen. Allenfalls trifft sie die erforderlichen Massnahmen.
-
-### § 62 Abgeltungen <a id="art-62"></a>
-
-<sup>1</sup> Abgeltungen sind geldwerte Leistungen des Staates an Dritte zur Milderung oder zum Ausgleich von finanziellen Lasten, die diesen aus der Übertragung von kantonalen Aufgaben entstehen.
+### § 62 … <a id="art-62"></a>
 
 ## 6 Zuständigkeiten
 
@@ -674,10 +646,15 @@ Fundstelle: GS 2017.063
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/5627)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/5636)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 01.06.2017 | 01.01.2018 | Erlass | Erstfassung | GS 2017.063 |
+| 27.06.2019 | 01.01.2020 | Titel 5 | geändert | GS 2019.079 |
+| 27.06.2019 | 01.01.2020 | § 60 | aufgehoben | GS 2019.079 |
+| 27.06.2019 | 01.01.2020 | § 61 | aufgehoben | GS 2019.079 |
+| 27.06.2019 | 01.01.2020 | § 62 | aufgehoben | GS 2019.079 |
+| 27.06.2019 | 01.01.2020 | Anhang 1 | Inhalt geändert | GS 2019.079 |
