@@ -4,7 +4,7 @@ nr: "845"
 title: "Kantonale Tierseuchenverordnung"
 short: "Kantonale Tierseuchenverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/845"
-version_date: "2019-03-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "2011-11-22"
 in_force_since: "2004-04-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Kantonale Tierseuchenverordnung
 
-vom 22.11.2011 (Stand 01.03.2019)
+vom 22.11.2011 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -198,9 +198,9 @@ beschliesst:
 <sup>1</sup> Für Tierhaltungen im Kanton Luzern sind folgende Beiträge an die Tierseuchenkasse zu leisten:
 
 - a. Beiträge des Kantons
-  - 1. Fr. 1.– je Einwohner und Einwohnerin
+  - 1. Fr. 2.– je Einwohner und Einwohnerin
   - 2. Fr. 0.– zusätzlicher Beitrag
-- b. Beitrag der Einwohnergemeinde: Fr. 1.– je Einwohner und Einwohnerin
+- b. Beitrag der Einwohnergemeinde: Fr. 2.– je Einwohner und Einwohnerin
 - c. Beitrag für Tiere der Rindergattung, inkl. Büffel, Yak, Bisons usw.: Fr. 4.– je Tier gemäss Durchschnittsbestand in den letzten 12 Monaten vor dem Stichtag bzw. für Bisons je Tier gemäss Bestand am Stichtag.
 - d. Beitrag für Schweine
   - 1. Zuchtsauen und Zuchteber: Fr. 2.– je Tier gemäss Durchschnittsbestand in den letzten 12 Monaten vor dem Stichtag
@@ -211,6 +211,7 @@ beschliesst:
 - h. Beitrag für Tiere der Equiden: Fr. 10.– je Tier gemäss Bestand am Stichtag
 - i. Beitrag für Geflügel: Fr. –.05 je Tier gemäss Durchschnittsbestand in den letzten 12 Monaten vor dem Stichtag
 - j. Beitrag für Lamas und Alpakas: Fr. 2.– je Tier gemäss Bestand am Stichtag
+- k. Beitrag für Bienen: Fr. 20.– Grundgebühr pro Imker und Imkerin sowie Fr. 4.– pro besetzten Bienenstand in den letzten 12 Monaten vor dem Stichtag
 
 <sup>2</sup> Die Beiträge der Einwohnergemeinden werden jeweils aufgrund der ständigen Wohnbevölkerung des Vorjahres, jene der Tierhalterinnen und -halter aufgrund der aktuellen Daten der Dienststelle Landwirtschaft und Wald festgesetzt. Beiträge unter 20 Franken werden nicht eingezogen.
 
@@ -332,3 +333,7 @@ G 2011 345
 | 22.01.2019 | 01.03.2019 | § 24 Abs. 2, b. | eingefügt | G 2019-002 |
 | 22.01.2019 | 01.03.2019 | § 24 Abs. 2, c. | eingefügt | G 2019-002 |
 | 22.01.2019 | 01.03.2019 | § 25 Abs. 1 | geändert | G 2019-002 |
+| 29.10.2019 | 01.01.2020 | § 20 Abs. 1, a., 1. | geändert | G 2019-048 |
+| 29.10.2019 | 01.01.2020 | § 20 Abs. 1, b. | geändert | G 2019-048 |
+| 29.10.2019 | 01.01.2020 | § 20 Abs. 1, k. | eingefügt | G 2019-048 |
+| 12.03.2021 | 01.01.2020 | § 20 Abs. 1, k. | geändert | G 2021-017 |
