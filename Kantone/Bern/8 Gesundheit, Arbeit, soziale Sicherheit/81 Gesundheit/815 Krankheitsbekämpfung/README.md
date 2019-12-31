@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [815.1](815.1%20%C3%9Cbertragbare%20Krankheiten/) | Übertragbare Krankheiten | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="815.1%20%C3%9Cbertragbare%20Krankheiten/815.122%20Einf%C3%BChrungsverordnung%20zur%20eidgen%C3%B6ssischen%20Epidemiengesetzgebung%20%28EV%20EpG%29.md">815.122</a> Einführungsverordnung zur eidgenössischen Epidemiengesetzgebung</details> |
+| [815.2](815.2%20Krebseerkrankungen/) | Krebseerkrankungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="815.2%20Krebseerkrankungen/815.21%20Einf%C3%BChrungsgesetz%20zur%20eidgen%C3%B6ssischen%20Krebsregistrierungsgesetzgebung%20%28EG%20KRG%29.md">815.21</a> Einführungsgesetz zur eidgenössischen Krebsregistrierungsgesetzgebung</details> |
