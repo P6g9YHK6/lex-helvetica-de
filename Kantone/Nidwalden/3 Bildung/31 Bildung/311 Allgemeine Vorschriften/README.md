@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -16,7 +16,6 @@
 | [311.312](311.312%20Interkantonale%20Vereinbarung%20f%C3%BCr%20Schulen%20mit%20spezifisch-strukturierten%20Angeboten%20f%C3%BCr%20Hochbegabte.md) | Interkantonale Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte |  | 2004-12-01 | 2004-12-01 |
 | [311.4](311.4%20Gesetz%20%C3%BCber%20die%20Ausbildungsbeitr%C3%A4ge%20%28Stipendiengesetz%2C%20StipG%29.md) | Gesetz über die Ausbildungsbeiträge | Stipendiengesetz, StipG | 1995-04-30 | 2013-01-01 |
 | [311.41](311.41%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Ausbildungsbeitr%C3%A4ge%20%28Stipendienverordnung%2C%20StipV%29.md) | Vollziehungsverordnung zum Gesetz über die Ausbildungsbeiträge | Stipendienverordnung, StipV | 2001-01-01 | 2016-01-01 |
-| [311.411](311.411%20Reglement%20%C3%BCber%20die%20Ausbildungsbeitr%C3%A4ge%20%28Stipendienreglement%29.md) | Reglement über die Ausbildungsbeiträge | Stipendienreglement | 2002-01-01 | 2002-01-01 |
 | [311.5](311.5%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1995-01-01 | 2017-01-01 |
 | [311.51](311.51%20Reglemente%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Erziehungsdirektoren%20%28EDK%29%E2%80%A6.md) | Reglemente der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung von Diplomen |  | 1900-01-01 | 1900-01-01 |
 | [311.52](311.52%20Verordnung%20zum%20Register%20%C3%BCber%20die%20Gesundheitsfachpersonen%20NAREG%20%28NAREG-VO%29.md) | Verordnung zum Register über die Gesundheitsfachpersonen NAREG | NAREG-VO | 2017-01-01 | 2018-06-28 |
