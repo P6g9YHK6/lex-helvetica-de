@@ -3,7 +3,7 @@ canton: "LU"
 nr: "438"
 title: "Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/438"
-version_date: "2018-08-01"
+version_date: "2020-01-01"
 type: "Reglement"
 adopted: "2004-12-14"
 in_force_since: "2006-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern
 
-vom 14.12.2004 (Stand 01.08.2018)
+vom 14.12.2004 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -39,7 +39,7 @@ beschliesst:
 <sup>3</sup> Der Abschluss an einer Fachmittelschule öffnet
 
 - a. mit dem Fachmittelschulausweis den Zugang zu den entsprechenden höheren Fachschulen,
-- b. mit dem Fachmaturitätszeugnis unter Vorbehalt der entsprechenden Aufnahmebedingungen den Zugang zu den entsprechenden Fachhochschulen.
+- b. mit dem Fachmaturitätszeugnis unter Vorbehalt der entsprechenden Aufnahmebedingungen den Zugang zu den entsprechenden Fachhochschulen oder pädagogischen Hochschulen.
 
 ### § 2 Fachmittelschulangebot <a id="art-2"></a>
 
@@ -47,7 +47,7 @@ beschliesst:
 
 ### § 3 Rechtsverweis <a id="art-3"></a>
 
-<sup>1</sup> Die Ausbildung und die Abschlussprüfungen richten sich nach den Bestimmungen des Reglementes über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren[^art_3-1] (EDK-Reglement).
+<sup>1</sup> Die Ausbildung und die Abschlussprüfungen richten sich nach den Bestimmungen des Reglementes über die Anerkennung der Abschlüsse von Fachmittelschulen vom 25. Oktober 2018 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren[^art_3-1] (EDK-Reglement).
 
 [^art_3-1]: vgl. www.edk.ch, [Rechtssammlung der EDK](http://www.edk.ch), Nr. 4.2.1.2
 
@@ -57,9 +57,15 @@ beschliesst:
 
 <sup>1</sup> Die Ausbildung an Fachmittelschulen schliesst in der Regel an die 3. Klasse der Sekundarschule an und dauert bis zum Erwerb des Fachmittelschulausweises drei Jahre.
 
-<sup>2</sup> In den Studiengängen Pädagogik und Musik erwerben die Lernenden in einem vierten Ausbildungsjahr die notwendigen Qualifikationen zum Bestehen der Fachmaturität, welche zum Eintritt in eine pädagogische Hochschule oder eine Fachhochschule für Musik vorbereiten.
+<sup>2</sup> In den Studiengängen Pädagogik und Musik erwerben die Lernenden in einem vierten Ausbildungsjahr die notwendigen Qualifikationen zum Bestehen der Fachmaturität, welche ihnen den Zugang zu einer pädagogischen Hochschule oder zu einer Fachhochschule für Musik ermöglicht.
 
 <sup>3</sup> …
+
+### § 4a Wechsel des Berufsfeldes <a id="art-4a"></a>
+
+<sup>1</sup> Ein Wechsel des gewählten Berufsfeldes während der Ausbildung ist möglich.
+
+<sup>2</sup> Fehlen für die Ausbildung im neuen Berufsfeld vorausgesetzte Kompetenzen, sind diese zu erwerben. Die Schulleitung entscheidet über die Art und den Umfang der zu erbringenden ergänzenden Leistungen.
 
 ### § 5 Wochenstundentafel und Lehrpläne <a id="art-5"></a>
 
@@ -69,11 +75,11 @@ beschliesst:
 
 <sup>1</sup> Allgemeinbildende Fächer sind Deutsch, Französisch, Englisch, Mathematik, Biologie, Physik, Chemie, Geschichte, Geografie, Wirtschaft und Recht, Informatik, Religion/Ethik, Sport sowie weitere im Rahmen der Wochenstundentafel genehmigte Fächer.
 
-<sup>2</sup> Die berufsfeldbezogenen Fächer richten sich nach dem Lehrplan in dem gewählten Profil.
+<sup>2</sup> Die berufsfeldbezogenen Fächer richten sich nach dem Lehrplan im gewählten Berufsfeld.
 
 <sup>3</sup> Für Lernende mit Berufsfeld Pädagogik oder Musik ist Instrumental- oder Sologesangsunterricht obligatorisch. Die Lernenden können von der Schulleitung verpflichtet werden, in einem Ensemble der Schule mitzuwirken.
 
-<sup>4</sup> Lernende, die in den Semesterzeugnissen einen Durchschnitt von mindestens 4,5 erreichen, können von der Schulleitung zu den an der Schule angebotenen Freifächern zugelassen werden. Die Schulleitung kann Ausnahmen bewilligen.
+<sup>4</sup> …
 
 ### § 7 Klassenbestände <a id="art-7"></a>
 
@@ -167,17 +173,18 @@ beschliesst:
 
 ### § 16 Aufnahme <a id="art-16"></a>
 
-<sup>1</sup> Voraussetzungen für die Aufnahme in eine Fachmittelschule sind
+<sup>1</sup> Voraussetzungen für die Aufnahme in eine Fachmittelschule sind neben dem Abschluss der obligatorischen Schulzeit im laufenden Schuljahr
 
-- a. ein bestandenes Übertrittsverfahren in ein Kurzzeitgymnasium,
-- b. ein bestandenes Aufnahmeverfahren in ein Berufsmaturitätsangebot oder
-- c. das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch und Englisch sowie Mathematik.
+- a. das Erfüllen der Richtwerte für den Übertritt in ein Kurzzeitgymnasium im ersten Semester der 3. Klasse einer öffentlichen Sekundarschule,
+- a<sup>bis</sup>. das Erzielen mindestens je der Note 4,5 in den Fächern Deutsch, Französisch, Englisch und Mathematik im ersten Semester der 3. Klasse eines Langzeitgymnasiums oder der 1. Klasse eines Kurzeitgymnasiums oder
+- b. …
+- c. das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik.
 
 <sup>2</sup> …
 
 <sup>3</sup> Die Aufnahme in den Studiengang Musik ist provisorisch. Die definitive Aufnahme hängt vom Bestehen einer Eignungsabklärung ab, welche in der Regel im zweiten Semester des ersten Schuljahres durchgeführt wird. Bei Nichtbestehen dieser Eignungsabklärung ist ein Wechsel in einen anderen Studiengang möglich. Die Eignungsabklärung kann nicht wiederholt werden.
 
-<sup>4</sup> Die Schulleitung entscheidet über die Aufnahme.
+<sup>4</sup> …
 
 ### § 16a Beschränkte Platzzahl <a id="art-16a"></a>
 
@@ -190,7 +197,11 @@ beschliesst:
 
 ### § 16b Ausserordentliche Aufnahme <a id="art-16b"></a>
 
-<sup>1</sup> Die Aufnahme von Lernenden aus anderen Mittelschulen und ausserkantonalen Fachmittelschulen ist möglich. Die Schulleitung entscheidet aufgrund eines Aufnahmegesprächs und der vorliegenden Zeugnisse. Sie kann eine Aufnahmeprüfung, eine Eignungsabklärung durch den Schulpsychologischen Dienst oder beides anordnen. Die Aufnahme erfolgt probeweise für ein Semester.
+<sup>1</sup> Die Aufnahme von weiteren Lernenden, insbesondere aus anderen Mittelschulen, Berufsfachschulen und ausserkantonalen Fachmittelschulen, ist möglich. Die Schulleitung entscheidet aufgrund eines Aufnahmegesprächs und der vorliegenden Zeugnisse. Sie kann eine Aufnahmeprüfung, eine Eignungsabklärung durch den Schulpsychologischen Dienst oder beides anordnen.
+
+<sup>2</sup> In der Regel wird nur aufgenommen, wer zu Beginn des ersten Schuljahres das 18. Altersjahr noch nicht vollendet hat. Die Schulleitung kann Ausnahmen bewilligen.
+
+<sup>3</sup> Die Schulleitung kann die probeweise Aufnahme verfügen. Sie entscheidet in diesen Fällen nach einem Semester über die definitive Aufnahme.
 
 ### § 17 Zeugnis und Promotion <a id="art-17"></a>
 
@@ -234,25 +245,21 @@ beschliesst:
 
 #### § 21 Zulassung <a id="art-21"></a>
 
-<sup>1</sup> Zu den Abschlussprüfungen werden Lernende zugelassen, die im dritten Studienjahr eine Fachmittelschule besuchen.
+<sup>1</sup> Zu den Abschlussprüfungen für den Fachmittelschulausweis werden Lernende zugelassen, die im dritten Studienjahr eine Fachmittelschule besuchen.
+
+<sup>2</sup> Die Zulassung zu den Abschlussprüfungen für die Fachmaturität richtet sich nach § 30 Absatz 2<sup>bis</sup>.
 
 #### § 22 Abschlussprüfungen <a id="art-22"></a>
 
-<sup>1</sup> Die schulischen Abschlussprüfungen finden nach drei Jahren statt. Sie sind auch Teil der Fachmaturität.
+<sup>1</sup> Die Abschlussprüfungen für den Fachmittelschulausweis finden am Ende des dritten Studienjahres statt.
 
-<sup>2</sup> Höchstens drei Prüfungsfächer können vorher, frühestens Ende des vierten Semesters abgeschlossen werden. Die Dienststelle Gymnasialbildung legt die vorgängig abzuschliessenden Prüfungsfächer fest.
+<sup>2</sup> …
 
 <sup>3</sup> In den Prüfungen wird im Wesentlichen der Unterrichtsstoff der beiden letzten Jahre geprüft.
 
-#### § 23 Abschlussnoten <a id="art-23"></a>
+<sup>4</sup> Die Abschlussprüfungen für die Fachmaturität finden am Ende des Studienganges statt.
 
-<sup>1</sup> Die Abschlussnoten der einzelnen Prüfungsfächer ergeben sich aus dem Durchschnitt der Erfahrungsnote und der Prüfungsnote im entsprechenden Fach. Sie werden auf eine Dezimalstelle gerundet.
-
-<sup>2</sup> Die Prüfungsnote ergibt sich bei den Prüfungsfächern, die schriftlich sowie mündlich oder praktisch geprüft werden, aus dem Durchschnitt der beiden Noten. Sie wird auf eine Dezimalstelle gerundet.
-
-<sup>3</sup> Die Erfahrungsnote ergibt sich aus dem Durchschnitt der beiden Semesternoten des letzten Jahres. Sie wird auf eine Dezimalstelle gerundet.
-
-<sup>4</sup> In den prüfungsfreien Fächern ist die Erfahrungsnote zugleich die Abschlussnote.
+#### § 23 … <a id="art-23"></a>
 
 #### § 23a Verhinderung <a id="art-23a"></a>
 
@@ -260,11 +267,7 @@ beschliesst:
 
 <sup>2</sup> Bleibt jemand einer Prüfung unentschuldigt fern, gilt die gesamte Abschlussprüfung als abgelegt und nicht bestanden.
 
-#### § 24 Wiederholung der Abschlussprüfung <a id="art-24"></a>
-
-<sup>1</sup> Wer die Abschlussprüfung für den Fachmittelschulausweis nicht besteht, kann sich frühestens nach einem Jahr erneut dazu anmelden.
-
-<sup>2</sup> Eine zweite Wiederholung ist ausgeschlossen.
+#### § 24 … <a id="art-24"></a>
 
 #### § 25 Unredlichkeiten <a id="art-25"></a>
 
@@ -278,15 +281,21 @@ beschliesst:
 
 #### § 26 Abschluss mit Fachmittelschulausweis <a id="art-26"></a>
 
-<sup>1</sup> Der Abschluss mit Fachmittelschulausweis umfasst neun Fachnoten, nämlich in
+<sup>1</sup> Der Abschluss mit Fachmittelschulausweis umfasst zehn Fachnoten, nämlich in
 
 - a. Deutsch,
 - b. Französisch,
 - c. Englisch,
 - d. Mathematik,
-- e. den drei Lernbereichen Naturwissenschaften (Durchschnitt der Einzelnoten in Biologie, Chemie und Physik), Sozialwissenschaften (Durchschnitt der Einzelnoten in Geschichte, Geografie sowie Wirtschaft und Recht) sowie Musische Aktivitäten und Sport (Durchschnitt der Einzelnoten in Musik, Bildnerischem Gestalten/Technischem Gestalten und Sport),
+- e. den vier Lernbereichen
+  - 1. Naturwissenschaften (Durchschnitt der Einzelnoten in Biologie, Chemie und Physik),
+  - 2. Geistes- und Sozialwissenschaften (Durchschnitt der Einzelnoten in Geschichte, Geografie sowie Wirtschaft und Recht),
+  - 3. Musische Fächer (Durchschnitt der Einzelnoten in Musik und Bildnerischem Gestalten/Technischem Gestalten) sowie
+  - 4. Sport,
 - f. einem berufsfeldbezogenen Fach gemäss gewähltem Berufsfeld, welches nicht identisch ist mit den Fächern gemäss Absatz 1a–e,
 - g. einer selbständigen Arbeit.
+
+<sup>1<sup>bis</sup></sup> Die Berechnung der Fachnoten richtet sich nach Artikel 19 EDK-Reglement.
 
 <sup>2</sup> Der Fachmittelschulausweis wird erteilt, wenn gleichzeitig
 
@@ -307,13 +316,14 @@ beschliesst:
 - a. Deutsch,
 - b. eine Fremdsprache,
 - c. Mathematik und
-- d. drei Fächer aus je einem der Lernbereiche
+- d. drei Fächer aus den Lernbereichen
   - 1. Sprachen,
   - 2. Naturwissenschaften,
-  - 3. Sozialwissenschaften und
-  - 4. Musik, Bildnerisches Gestalten/Technisches Gestalten, Sport.
+  - 3. Geistes- und Sozialwissenschaften,
+  - 4. Musische Fächer und
+  - 5. Sport.
 
-<sup>2</sup> Von den Fächern gemäss Unterabsatz d sind eines oder zwei Fächer berufsfeldbezogen.
+<sup>2</sup> Von den Fächern gemäss Absatz 1d sind eines oder zwei Fächer berufsfeldbezogen.
 
 <sup>3</sup> Die Prüfung wird in Deutsch und der gewählten Fremdsprache schriftlich und mündlich, in Mathematik schriftlich, in den übrigen Fächern schriftlich oder mündlich oder praktisch durchgeführt.
 
@@ -325,8 +335,15 @@ beschliesst:
 
 - a. die Bezeichnung Kanton Luzern, den Namen der Schule und den Vermerk «gesamtschweizerisch anerkannter Fachmittelschulausweis»,
 - b. die persönlichen Angaben der Absolventin oder des Absolventen,
+- b<sup>bis</sup>. die Bezeichnung des Berufsfeldes,
 - c. die Noten in den allgemeinbildenden und den belegten berufsfeldbezogenen Fächern,
 - d. das Thema und die Bewertung der selbständigen Arbeit.
+
+#### § 29a Wiederholung <a id="art-29a"></a>
+
+<sup>1</sup> Wer die Voraussetzungen für den Abschluss mit Fachmittelschulausweis nicht erfüllt, kann die ungenügende selbständige Arbeit oder die Abschlussprüfungen je einmal wiederholen.
+
+<sup>2</sup> Wer den Abschluss aufgrund ungenügender Abschlussprüfungen nicht besteht, muss in der Regel das letzte Schuljahr wiederholen. Über Ausnahmen entscheidet die Schulleitung.
 
 ### 5.3 Fachmaturität
 
@@ -343,6 +360,10 @@ beschliesst:
 <sup>2<sup>bis</sup></sup> Die praktischen Leistungen beziehungsweise die ergänzende Allgemeinbildung wird mit einer Abschlussprüfung abgeschlossen, die sich aus verschiedenen Teilprüfungen zusammensetzt. Für die Zulassung zur Abschlussprüfung muss die Fachmaturitätsarbeit mindestens mit genügend bewertet sein.
 
 <sup>3</sup> …
+
+<sup>3<sup>bis</sup></sup> Die Abschlussprüfung für die Fachmaturität im Berufsfeld Musik setzt sich zusammen aus einer Prüfung im Hauptinstrument, mehreren Teilprüfungen in Musiktheorie und im Nebenfach Klavier, einer bewerteten öffentlichen Aufführung sowie der Note aus dem Sprachzertifikat im Fach Englisch. Die Dienststelle Gymnasialbildung legt Inhalt und Gewichtung der einzelnen Bestandteile der Abschlussprüfung fest.
+
+<sup>3<sup>ter</sup></sup> Die Abschlussprüfung im Berufsfeld Pädagogik richtet sich nach den Richtlinien über die zusätzlichen Leistungen für die Fachmaturität gemäss dem Anhang des EDK-Reglementes.
 
 <sup>4</sup> Die Fachmaturität ist bestanden, wenn die Voraussetzungen für die Erteilung des Fachmittelschulausweises gegeben sind und
 
@@ -368,6 +389,7 @@ beschliesst:
 
 - a. die Bezeichnung Kanton Luzern, den Namen der Schule und den Vermerk «gesamtschweizerisch anerkanntes Fachmaturitätszeugnis»,
 - b. die persönlichen Angaben der Absolventin oder des Absolventen,
+- b<sup>bis</sup>. die Bezeichnung des Berufsfeldes,
 - c. die Noten in den allgemeinbildenden und den belegten berufsfeldbezogenen Fächern,
 - d. das Thema und die Bewertung der selbständigen Arbeit,
 - e. die Beurteilung der praktischen Leistungen beziehungsweise der ergänzenden Allgemeinbildung für den Zugang zu den pädagogischen Hochschulen,
@@ -392,6 +414,10 @@ beschliesst:
 <sup>2</sup> Die Beschwerdefrist beträgt 20 Tage.
 
 [^art_35-1]: SRL Nr. [430](https://srl.lu.ch/data/430/de)
+
+### § 35a Übergangsbestimmung der Änderung vom 12. November 2019 <a id="art-35a"></a>
+
+<sup>1</sup> Für Lernende, welche die Fachmittelschule vor dem 1. August 2020 begonnen haben, gilt das Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern vom 14. Dezember 2004 in der Fassung vom 1. August 2018.
 
 ### § 36 Inkraftsetzung <a id="art-36"></a>
 
@@ -473,3 +499,43 @@ G 2004 612
 | 05.06.2018 | 01.08.2018 | § 31 Abs. 3 | geändert | G 2018-037 |
 | 05.06.2018 | 01.08.2018 | § 32 Abs. 1 | geändert | G 2018-037 |
 | 05.06.2018 | 01.08.2018 | § 32 Abs. 2, e. | geändert | G 2018-037 |
+| 12.11.2019 | 01.01.2020 | § 1 Abs. 3, b. | geändert | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 3 Abs. 1 | geändert | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 4 Abs. 2 | geändert | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 4a | eingefügt | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 6 Abs. 2 | geändert | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 6 Abs. 4 | aufgehoben | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 16 Abs. 1 | geändert | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 16 Abs. 1, a. | geändert | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 16 Abs. 1, a<sup>bis</sup>. | eingefügt | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 16 Abs. 1, b. | aufgehoben | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 16 Abs. 1, c. | geändert | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 16 Abs. 4 | aufgehoben | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 16b Abs. 1 | geändert | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 16b Abs. 2 | eingefügt | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 16b Abs. 3 | eingefügt | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 21 Abs. 1 | geändert | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 21 Abs. 2 | eingefügt | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 22 Abs. 1 | geändert | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 22 Abs. 2 | aufgehoben | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 22 Abs. 4 | eingefügt | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 23 | aufgehoben | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 24 | aufgehoben | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 26 Abs. 1 | geändert | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 26 Abs. 1, e. | geändert | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 26 Abs. 1, e., 1. | eingefügt | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 26 Abs. 1, e., 2. | eingefügt | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 26 Abs. 1, e., 3. | eingefügt | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 26 Abs. 1, e., 4. | eingefügt | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 26 Abs. 1<sup>bis</sup> | eingefügt | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 28 Abs. 1, d. | geändert | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 28 Abs. 1, d., 3. | geändert | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 28 Abs. 1, d., 4. | geändert | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 28 Abs. 1, d., 5. | eingefügt | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 28 Abs. 2 | geändert | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 29 Abs. 2, b<sup>bis</sup>. | eingefügt | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 29a | eingefügt | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 30 Abs. 3<sup>bis</sup> | eingefügt | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 30 Abs. 3<sup>ter</sup> | eingefügt | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 32 Abs. 2, b<sup>bis</sup>. | eingefügt | G 2019-050 |
+| 12.11.2019 | 01.01.2020 | § 35a | eingefügt | G 2019-050 |
