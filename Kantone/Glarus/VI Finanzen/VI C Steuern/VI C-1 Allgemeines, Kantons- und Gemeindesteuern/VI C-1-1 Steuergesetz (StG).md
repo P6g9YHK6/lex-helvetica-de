@@ -4,7 +4,7 @@ nr: "VI C/1/1"
 title: "Steuergesetz"
 short: "StG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-C.1.1"
-version_date: "2018-01-01"
+version_date: "2020-01-01"
 type: "Gesetz"
 adopted: "2000-05-07"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (StG)
 
-Vom 07.05.2000 (Stand 01.01.2018)
+Vom 07.05.2000 (Stand 01.01.2020)
 
 (Erlassen von der Landsgemeinde am 7. Mai 2000)
 
@@ -42,7 +42,7 @@ Vom 07.05.2000 (Stand 01.01.2018)
 
 <sup>3</sup> Der Steuerfuss gilt für die Einkommens- und Vermögenssteuern natürlicher Personen, für die Gewinn- und Kapitalsteuern juristischer Personen sowie für die Quellensteuern von bestimmten natürlichen und juristischen Personen.
 
-<sup>4</sup> Holdinggesellschaften gemäss Artikel 73 und Verwaltungsgesellschaften gemäss Artikel 74 dieses Gesetzes entrichten die einfache Steuer unabhängig vom Steuerfuss.
+<sup>4</sup> …
 
 #### Art. 2a Eingetragene Partnerschaft <a id="art-2a"></a>
 
@@ -62,17 +62,18 @@ Vom 07.05.2000 (Stand 01.01.2018)
 
 ##### Art. 4 Wirtschaftliche Zugehörigkeit <a id="art-4"></a>
 
-<sup>1</sup> Natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt im Kanton sind aufgrund wirtschaftlicher Zugehörigkeit steuerpflichtig, wenn sie
+<sup>1</sup> Natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt im Kanton sind aufgrund wirtschaftlicher Zugehörigkeit steuerpflichtig, wenn sie:
 
 - 1. im Kanton Geschäftsbetriebe oder Betriebsstätten unterhalten;
-- 2. an Grundstücken im Kanton Eigentum, dingliche Rechte oder diesen wirtschaftlich gleichkommende persönliche Nutzungsrechte haben.
+- 2. an Grundstücken im Kanton Eigentum, dingliche Rechte oder diesen wirtschaftlich gleichkommende persönliche Nutzungsrechte haben;
+- 3. mit im Kanton gelegenen Grundstücken handeln.
 
-<sup>2</sup> Natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz sind aufgrund wirtschaftlicher Zugehörigkeit steuerpflichtig, wenn sie
+<sup>2</sup> Natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz sind aufgrund wirtschaftlicher Zugehörigkeit steuerpflichtig, wenn sie:
 
 - 1. im Kanton eine Erwerbstätigkeit ausüben;
 - 2. als Mitglieder der Verwaltung oder Geschäftsführung von juristischen Personen mit Sitz oder Betriebsstätte im Kanton Tantiemen, Sitzungsgelder, feste Entschädigungen, Mitarbeiterbeteiligungen oder ähnliche Vergütungen beziehen;
 - 3. Gläubiger oder Nutzniesser von Forderungen sind, die durch Grund- oder Faustpfand auf Grundstücken im Kanton gesichert sind;
-- 4. im Kanton gelegene Grundstücke vermitteln oder damit handeln;
+- 4. im Kanton gelegene Grundstücke vermitteln;
 - 5. Pensionen, Ruhegehälter oder andere Leistungen erhalten, die aufgrund eines früheren öffentlich-rechtlichen Arbeitsverhältnisses von einem Arbeitgeber oder einer Vorsorgeeinrichtung mit Sitz im Kanton ausgerichtet werden;
 - 6. Leistungen aus schweizerischen privatrechtlichen Einrichtungen der beruflichen Vorsorge oder aus anerkannten Formen der gebundenen Selbstvorsorge mit Sitz oder Betriebsstätte im Kanton erhalten;
 - 7. für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeuges oder bei einem Transport auf der Strasse Lohn oder andere Vergütungen von einem Arbeitgeber mit Sitz oder Betriebsstätte im Kanton erhalten.
@@ -260,6 +261,16 @@ Vom 07.05.2000 (Stand 01.01.2018)
 
 <sup>3</sup> Wird bei einer Erbteilung der Geschäftsbetrieb nicht von allen Erben fortgeführt, so wird die Besteuerung der stillen Reserven auf Gesuch der den Betrieb übernehmenden Erben bis zur späteren Realisierung aufgeschoben, so weit diese Erben die bisherigen für die Einkommenssteuer massgebenden Werte übernehmen.
 
+###### Art. 18b Teilbesteuerung der Einkünfte aus Beteiligungen des Geschäftsvermögens <a id="art-18b"></a>
+
+<sup>1</sup> Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte Vorteile aus Aktien, Anteilen an Gesellschaften mit beschränkter Haftung, Genossenschaftsanteilen und Partizipationsscheinen sowie Gewinne aus der Veräusserung solcher Beteiligungsrechte sind nach Abzug des zurechenbaren Aufwandes im Umfang von 70 Prozent steuerbar, wenn diese Beteiligungsrechte mindestens 10 Prozent des Grund- oder Stammkapitals einer Kapitalgesellschaft oder Genossenschaft darstellen.
+
+<sup>2</sup> Die Teilbesteuerung auf Veräusserungsgewinnen wird nur gewährt, wenn die veräusserten Beteiligungsrechte mindestens ein Jahr im Eigentum der steuerpflichtigen Person oder des Personenunternehmens waren.
+
+###### Art. 18c Einkommen aus Patenten und vergleichbaren Rechten bei selbstständiger Erwerbstätigkeit <a id="art-18c"></a>
+
+<sup>1</sup> Für das Einkommen aus Patenten und vergleichbaren Rechten bei selbstständiger Erwerbstätigkeit sind die Artikel 63a und 63b sinngemäss anwendbar.
+
 ###### Art. 19 Selbstständige Erwerbstätigkeit: Umstrukturierungen, Umwandlungen, Zusammenschlüsse, Teilungen <a id="art-19"></a>
 
 <sup>1</sup> Stille Reserven einer Personenunternehmung (Einzelfirma, Personengesellschaft) werden bei Umstrukturierungen, insbesondere im Fall der Fusion, Spaltung oder Umwandlung, nicht besteuert, soweit die Steuerpflicht in der Schweiz fortbesteht und die bisher für die Einkommenssteuer massgeblichen Werte übernommen werden:
@@ -281,16 +292,30 @@ Vom 07.05.2000 (Stand 01.01.2018)
 - 5. Einkünfte aus Anteilen an Anlagefonds gemäss Artikel 53 Absatz 2 dieses Gesetzes, soweit die Gesamterträge des Anlagefonds die Erträge aus direktem Grundbesitz übersteigen;
 - 6. Einkünfte aus immateriellen Gütern.
 
+<sup>1a</sup> Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte Vorteile aus Aktien, Anteilen an Gesellschaften mit beschränkter Haftung, Genossenschaftsanteilen und Partizipationsscheinen (einschliesslich Gratisaktien, Gratisnennwerterhöhungen und dergleichen) sind im Umfang von 70 Prozent steuerbar, wenn diese Beteiligungsrechte mindestens 10 Prozent des Grund- oder Stammkapitals einer Kapitalgesellschaft oder Genossenschaft darstellen.
+
 <sup>2</sup> Nicht steuerbar ist der Erlös aus Bezugsrechten, die zum Privatvermögen des Steuerpflichtigen gehören.
 
-<sup>3</sup> Die Rückzahlung von Einlagen, Aufgeldern und Zuschüssen, die von den Inhabern der Beteiligungsrechte nach dem 31. Dezember 1996 geleistet worden sind, wird gleich behandelt wie die Rückzahlung von Grund- oder Stammkapital.
+<sup>3</sup> Die Rückzahlung von Einlagen, Aufgeldern und Zuschüssen (Reserven aus Kapitaleinlagen), die von den Inhabern der Beteiligungsrechte nach dem 31. Dezember 1996 geleistet worden sind, wird gleich behandelt wie die Rückzahlung von Grund- oder Stammkapital. Absatz 4 bleibt vorbehalten.
+
+<sup>4</sup> Schüttet eine Kapitalgesellschaft oder Genossenschaft, die an einer schweizerischen Börse kotiert ist, bei der Rückzahlung von Reserven aus Kapitaleinlagen nach Absatz 3 nicht mindestens im gleichen Umfang übrige Reserven aus, so ist die Rückzahlung im Umfang der halben Differenz zwischen der Rückzahlung und der Ausschüttung der übrigen Reserven steuerbar, höchstens aber im Umfang der in der Gesellschaft vorhandenen, handelsrechtlich ausschüttungsfähigen übrigen Reserven.
+
+<sup>5</sup> Absatz 4 ist nicht anwendbar auf Reserven aus Kapitaleinlagen:
+
+- 1. die bei fusionsähnlichen Zusammenschlüssen durch Einbringen von Beteiligungs- und Mitgliedschaftsrechten an einer ausländischen Kapitalgesellschaft oder Genossenschaft nach Artikel 66 Absatz 1 Ziffer 3 oder durch eine grenzüberschreitende Übertragung auf eine inländische Tochtergesellschaft nach Artikel 66 Absatz 1 Ziffer 4 nach dem 24. Februar 2008 entstanden sind;
+- 2. die im Zeitpunkt einer grenzüberschreitenden Fusion oder Umstrukturierung nach Artikel 66 Absatz 1 Ziffer 2 und Absatz 3 oder der Verlegung des Sitzes oder der tatsächlichen Verwaltung nach dem 24. Februar 2008 bereits in einer ausländischen Kapitalgesellschaft oder Genossenschaft vorhanden waren;
+- 3. im Falle der Liquidation der Kapitalgesellschaft oder Genossenschaft.
+
+<sup>6</sup> Die Absätze 4 und 5 gelten sinngemäss auch für Reserven aus Kapitaleinlagen, die für die Ausgabe von Gratisaktien oder für Gratisnennwerterhöhungen verwendet werden.
+
+<sup>7</sup> Entspricht bei der Rückgabe von Beteiligungsrechten an einer Kapitalgesellschaft oder Genossenschaft, die an einer schweizerischen Börse kotiert ist, die Rückzahlung der Reserven aus Kapitaleinlagen nicht mindestens der Hälfte des erhaltenen Liquidationsüberschusses, so vermindert sich der steuerbare Anteil dieses Liquidationsüberschusses um die halbe Differenz zwischen diesem Anteil und der Rückzahlung, höchstens aber im Umfang der in der Gesellschaft vorhandenen Reserven aus Kapitaleinlagen, die auf diese Beteiligungsrechte entfallen.
 
 ###### Art. 20a Besondere Fälle <a id="art-20a"></a>
 
 <sup>1</sup> Als Vermögensertrag im Sinne von Artikel 20 Absatz 1 gilt auch:
 
 - 1. der Erlös aus dem Verkauf einer Beteiligung von mindestens 20 Prozent am Grund- oder Stammkapital einer Kapitalgesellschaft oder Genossenschaft aus dem Privatvermögen in das Geschäftsvermögen einer anderen natürlichen oder einer juristischen Person, soweit innert fünf Jahren nach dem Verkauf, unter Mitwirkung des Verkäufers, nicht betriebsnotwendige Substanz ausgeschüttet wird, die im Zeitpunkt des Verkaufs bereits vorhanden und handelsrechtlich ausschüttungsfähig war; dies gilt sinngemäss auch, wenn innert fünf Jahren mehrere Beteiligte eine solche Beteiligung gemeinsam verkaufen oder Beteiligungen von insgesamt mindestens 20 Prozent verkauft werden; ausgeschüttete Substanz wird beim Verkäufer gegebenenfalls im Verfahren nach Artikel 174 nachträglich besteuert;
-- 2. der Erlös aus der Übertragung einer Beteiligung von mindestens 5 Prozent am Grund- oder Stammkapital einer Kapitalgesellschaft oder Genossenschaft aus dem Privatvermögen in das Geschäftsvermögen einer Personenunternehmung oder einer juristischen Person, an welcher der Veräusserer oder Einbringer nach der Übertragung zu mindestens 50 Prozent am Kapital beteiligt ist, soweit die gesamthaft erhaltene Gegenleistung den Nennwert der übertragenen Beteiligung übersteigt; dies gilt sinngemäss auch, wenn mehrere Beteiligte die Übertragung gemeinsam vornehmen.
+- 2. der Erlös aus der Übertragung einer Beteiligung am Grund- oder Stammkapital einer Kapitalgesellschaft oder Genossenschaft aus dem Privatvermögen in das Geschäftsvermögen einer Personenunternehmung oder einer juristischen Person, an welcher der Veräusserer oder Einbringer nach der Übertragung zu mindestens 50 Prozent am Kapital beteiligt ist, soweit die gesamthaft erhaltene Gegenleistung die Summe aus dem Nennwert der übertragenen Beteiligung und den Reserven aus Kapitaleinlagen nach Artikel 20 Absätze 3–7 übersteigt; dies gilt sinngemäss auch, wenn mehrere Beteiligte die Übertragung gemeinsam vornehmen.
 
 <sup>2</sup> Mitwirkung im Sinne von Absatz 1 Ziffer 1 liegt vor, wenn der Verkäufer weiss oder wissen muss, dass der Gesellschaft zwecks Finanzierung des Kaufpreises Mittel entnommen und nicht wieder zugeführt werden.
 
@@ -321,7 +346,7 @@ Vom 07.05.2000 (Stand 01.01.2018)
 - 2. einmalige oder wiederkehrende Zahlungen bei Tod sowie für bleibende körperliche oder gesundheitliche Nachteile;
 - 3. Entschädigungen für die Aufgabe oder Nichtausübung einer Tätigkeit;
 - 4. Entschädigungen für die Nichtausübung eines Rechtes;
-- 5. die einzelnen Gewinne von über 1000 Franken aus einer Lotterie oder einer lotterieähnlichen Veranstaltung, ausgenommen die Gewinne in Spielbanken gemäss Artikel 24 Ziffer 11 dieses Gesetzes;
+- 5. …
 - 6. Unterhaltsbeiträge, die ein Steuerpflichtiger bei Scheidung, gerichtlicher oder tatsächlicher Trennung für sich erhält, sowie Unterhaltsbeiträge, die ein Elternteil für die unter seiner elterlichen Sorge oder Obhut stehenden Kinder erhält.
 
 ##### 1.2.2.2. Steuerfreie Einkünfte
@@ -341,8 +366,12 @@ Vom 07.05.2000 (Stand 01.01.2018)
 - 9. die Zahlung von Genugtuungssummen;
 - 9a. der Sold der Milizfeuerwehrleute bis zum Betrag von 5000 Franken für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr, wie Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeine Schadenwehr, Elementarschadenbewältigung. Ausgenommen sind Pauschalzulagen für Kader sowie Funktionszulagen und Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt;
 - 10. die Einkünfte aufgrund der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung;
-- 11. die bei Glücksspielen in Spielbanken gemäss Bundesgesetz über Glücksspiele und Spielbanken erzielten Gewinne;
-- 12. die einzelnen Gewinne bis zu einem Betrag von 1000 Franken aus einer Lotterie oder einer lotterieähnlichen Veranstaltung.
+- 11. die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt werden, die nach dem Geldspielgesetz vom 29. September 2017 (BGS)[^art_24-1] zugelassen sind, sofern diese Gewinne nicht aus selbstständiger Erwerbstätigkeit stammen;
+- 11a. die einzelnen Gewinne bis zum Betrag von 1 Million Franken aus der Teilnahme an Grossspielen, die nach dem BGS zugelassen sind, und aus der Online-Teilnahme an Spielbankenspielen, die nach dem BGS zugelassen sind;
+- 11b. die Gewinne aus Kleinspielen, die nach dem BGS zugelassen sind;
+- 12. die einzelnen Gewinne aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung, die nach Artikel 1 Absatz 2 Buchstaben d und e BGS diesem nicht unterstehen, sofern die Grenze von 1000 Franken nicht überschritten wird.
+
+[^art_24-1]: SR 935.51
 
 ##### 1.2.2.3. Ermittlung des Reineinkommens
 
@@ -395,7 +424,9 @@ Vom 07.05.2000 (Stand 01.01.2018)
 
 <sup>1</sup> Bei beweglichem Privatvermögen können die Kosten der Verwaltung durch Dritte und die weder rückforderbaren noch anrechenbaren ausländischen Quellensteuern abgezogen werden.
 
-<sup>2</sup> Bei Liegenschaften im Privatvermögen können die Unterhaltskosten, die Kosten der Instandstellung von neu erworbenen Liegenschaften, die Versicherungsprämien und die Kosten der Verwaltung durch Dritte abgezogen werden. Den Unterhaltskosten sind Investitionen gleichgestellt, die dem Energiesparen und dem Umweltschutz dienen, soweit sie bei der direkten Bundessteuer abziehbar sind.
+<sup>2</sup> Bei Liegenschaften im Privatvermögen können die Unterhaltskosten, die Kosten der Instandstellung von neu erworbenen Liegenschaften, die Versicherungsprämien und die Kosten der Verwaltung durch Dritte abgezogen werden. Den Unterhaltskosten sind Investitionen gleichgestellt, die dem Energiesparen und dem Umweltschutz dienen, soweit sie bei der direkten Bundessteuer abziehbar sind. Den Unterhaltskosten gleichgestellt sind auch die Rückbaukosten im Hinblick auf den Ersatzneubau, soweit sie bei der direkten Bundessteuer abziehbar sind.
+
+<sup>2a</sup> Investitionskosten sowie Rückbaukosten im Hinblick auf einen Ersatzneubau nach Absatz 2 sind in den zwei nachfolgenden Steuerperioden abziehbar, soweit sie in der laufenden Steuerperiode, in welcher die Aufwendungen angefallen sind, steuerlich nicht vollständig berücksichtigt werden können.
 
 <sup>3</sup> Die den Erträgen aus Grundstücken gegenüberstehenden Baurechtszinsen können abgezogen werden.
 
@@ -413,8 +444,8 @@ Vom 07.05.2000 (Stand 01.01.2018)
 - 4. die gemäss Gesetz, Statut oder Reglement geleisteten Einlagen, Prämien und Beiträge zum Erwerb von Ansprüchen aus der Alters-, Hinterlassenen- und Invalidenversicherung und aus Einrichtungen der beruflichen Vorsorge;
 - 5. Einlagen, Prämien und Beiträge zum Erwerb von vertraglichen Ansprüchen aus anerkannten Formen der gebundenen Selbstvorsorge im Sinn und im Umfang von Artikel 82 BVG;
 - 6. die Prämien und Beiträge für die Erwerbsersatzordnung, die Arbeitslosenversicherung und die obligatorische Unfallversicherung;
-- 7. die Einlagen, Prämien und Beiträge für die Lebens-, die Kranken- und die nicht unter Ziffer 6 fallende Unfallversicherung sowie die Zinsen von Sparkapitalien des Steuerpflichtigen und der von ihm unterhaltenen Personen, bis zum Gesamtbetrag von 4800 Franken für in ungetrennter Ehe lebende Steuerpflichtige und von bis zu 2400 Franken für die übrigen Steuerpflichtigen. Für Steuerpflichtige ohne Beiträge gemäss den Ziffern 4 und 5 erhöhen sich diese Ansätze um die Hälfte. Zudem erhöhen sich diese Abzüge um 800 Franken für jedes Kind, für das der Steuerpflichtige einen Kinderabzug geltend machen kann;
-- 8. die Krankheits- und Unfallkosten des Steuerpflichtigen und der von ihm unterhaltenen Personen, soweit der Steuerpflichtige die Kosten selbst trägt und diese 3 Prozent der Nettoeinkünfte übersteigen;
+- 7. die Einlagen, Prämien und Beiträge für die Lebens-, die Kranken- und die nicht unter Ziffer 6 fallende Unfallversicherung sowie die Zinsen von Sparkapitalien des Steuerpflichtigen und der von ihm unterhaltenen Personen, bis zum Gesamtbetrag von 6000 Franken für in ungetrennter Ehe lebende Steuerpflichtige und von bis zu 3000 Franken für die übrigen Steuerpflichtigen. Für Steuerpflichtige ohne Beiträge gemäss den Ziffern 4 und 5 erhöhen sich diese Ansätze um die Hälfte. Zudem erhöhen sich diese Abzüge um 1000 Franken für jedes Kind, für das der Steuerpflichtige einen Kinderabzug geltend machen kann;
+- 8. die Krankheits- und Unfallkosten des Steuerpflichtigen und der von ihm unterhaltenen Personen, soweit der Steuerpflichtige die Kosten selbst trägt und diese 2 Prozent der Nettoeinkünfte übersteigen;
 - 8a. die behinderungsbedingten Kosten des Steuerpflichtigen oder der von ihm unterhaltenen Personen mit Behinderungen im Sinne des Behindertengleichstellungsgesetzes vom 13. Dezember 2002, soweit der Steuerpflichtige die Kosten selber trägt;
 - 9. die freiwilligen Leistungen von Geld und übrigen Vermögenswerten an juristische Personen mit Sitz in der Schweiz, die im Hinblick auf ihre öffentlichen oder gemeinnützigen Zwecke von der Steuerpflicht befreit sind (Art. 60 Abs. 1 Ziff. 7), wenn diese Leistungen im Steuerjahr 100 Franken erreichen und insgesamt 20 Prozent der um die Aufwendungen (Art. 26–31) verminderten Einkünfte nicht übersteigen. Im gleichen Umfang abzugsfähig sind entsprechende freiwillige Leistungen an Bund, Kantone, Gemeinden und deren Anstalten (Art. 60 Abs. 1 Ziff. 1–4).
 - 10. die nachgewiesenen Kosten, jedoch höchstens 10 000 Franken[^art_31-1], für die Drittbetreuung jedes Kindes, das das 14. Altersjahr noch nicht vollendet hat und mit der steuerpflichtigen Person, die für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten in direktem und kausalem Zusammenhang mit der Erwerbstätigkeit, Ausbildung oder Erwerbsunfähigkeit der steuerpflichtigen Person stehen;
@@ -428,7 +459,7 @@ Vom 07.05.2000 (Stand 01.01.2018)
 
 <sup>2</sup> Leben Ehegatten in rechtlich und tatsächlich ungetrennter Ehe und erzielen beide ein Erwerbseinkommen, so werden vom niedrigeren Erwerbseinkommen 10 Prozent, jedoch mindestens 3500 Franken und höchstens 10'000 Franken abgezogen. Als Erwerbseinkommen gelten die steuerbaren Einkünfte aus unselbständiger oder selbständiger Erwerbstätigkeit abzüglich der Aufwendungen nach den Artikeln 26–29 und der allgemeinen Abzüge nach Absatz 1 Ziffern 4–6. Bei erheblicher Mitarbeit eines Ehegatten im Beruf, Geschäft oder Gewerbe des andern Ehegatten oder bei gemeinsamer selbständiger Erwerbstätigkeit wird jedem Ehegatten die Hälfte des gemeinsamen Erwerbseinkommens zugewiesen. Eine abweichende Aufteilung ist vom Ehepaar nachzuweisen.
 
-<sup>3</sup> Von den einzelnen Gewinnen aus Lotterien oder lotterieähnlichen Veranstaltungen (Art. 23 Ziff. 5) werden 5 Prozent, jedoch höchstens 5000 Franken, als Einsatzkosten abgezogen.
+<sup>3</sup> Von den einzelnen Gewinnen aus der Teilnahme an Geldspielen, welche nicht nach Artikel 24 Ziffern 11–12 steuerfrei sind, werden 5 Prozent, jedoch höchstens 5000 Franken, als Einsatzkosten abgezogen. Von den einzelnen Gewinnen aus der Online-Teilnahme an Spielbankenspielen nach Artikel 24 Ziffer 11a werden die vom Online-Spielerkonto abgebuchten Spieleinsätze im Steuerjahr, jedoch höchstens 25 000 Franken abgezogen.
 
 [^art_31-1]: SBE 2015 47; B RR 10. November 2015, angepasst: 10‘100 Franken.
 [^art_31-2]: SBE 2015 47; B RR 10. November 2015, angepasst: 10‘100 Franken.
@@ -495,7 +526,7 @@ Vom 07.05.2000 (Stand 01.01.2018)
 
 <sup>2</sup> Für in ungetrennter Ehe lebende Steuerpflichtige sowie für getrennt lebende, geschiedene, verwitwete und ledige Steuerpflichtige, die mit Kindern im Sinne von Artikel 33 dieses Gesetzes zusammenleben, ist für die Ermittlung des satzbestimmenden Einkommens das steuerbare Gesamteinkommen durch den Divisor 1,6 zu teilen.
 
-<sup>3</sup> Bei Dividenden, Gewinnanteilen, Liquidationsüberschüssen und geldwerten Vorteilen aus Beteiligungen aller Art wird die Steuer mit 35 Prozent des Satzes des steuerbaren Gesamteinkommens berechnet, wenn diese Beteiligungsrechte mindestens 10 Prozent des Grund- oder Stammkapitals einer Kapitalgesellschaft oder Genossenschaft ausmachen.
+<sup>3</sup> …
 
 ###### Art. 35 Kapitalabfindungen für wiederkehrende Leistungen <a id="art-35"></a>
 
@@ -540,6 +571,8 @@ Vom 07.05.2000 (Stand 01.01.2018)
 <sup>1</sup> Das Vermögen wird zum Verkehrswert bewertet. Dabei kann der Ertragswert angemessen berücksichtigt werden.
 
 <sup>2</sup> Immaterielle Güter und bewegliches Vermögen, die zum Geschäftsvermögen der steuerpflichtigen Person gehören, werden zu dem für die Einkommenssteuer massgeblichen Wert bewertet.
+
+<sup>2a</sup> Das steuerbare Vermögen ermässigt sich im Verhältnis der Patente und vergleichbaren Rechte nach Artikel 63a zum gesamten Geschäftsvermögen.
 
 <sup>3</sup> Der Landrat erlässt die für eine gleichmässige Bewertung von Grundstücken notwendige Verordnung[^art_38-1].
 
@@ -687,16 +720,17 @@ Vom 07.05.2000 (Stand 01.01.2018)
 
 ##### Art. 55 Wirtschaftliche Zugehörigkeit <a id="art-55"></a>
 
-<sup>1</sup> Juristische Personen mit Sitz oder mit tatsächlicher Verwaltung ausserhalb des Kantons sind steuerpflichtig, wenn sie
+<sup>1</sup> Juristische Personen mit Sitz oder mit tatsächlicher Verwaltung ausserhalb des Kantons sind steuerpflichtig, wenn sie:
 
 - 1. Teilhaber an Geschäftsbetrieben im Kanton sind;
 - 2. im Kanton Betriebsstätten unterhalten;
-- 3. an Grundstücken im Kanton Eigentum, dingliche Rechte oder diesen wirtschaftlich gleichkommende persönliche Nutzungsrechte haben.
+- 3. an Grundstücken im Kanton Eigentum, dingliche Rechte oder diesen wirtschaftlich gleichkommende persönliche Nutzungsrechte haben;
+- 4. mit im Kanton gelegenen Grundstücken handeln.
 
-<sup>2</sup> Juristische Personen mit Sitz und tatsächlicher Verwaltung im Ausland sind ausserdem steuerpflichtig, wenn sie
+<sup>2</sup> Juristische Personen mit Sitz und tatsächlicher Verwaltung im Ausland sind ausserdem steuerpflichtig, wenn sie:
 
 - 1. Gläubiger oder Nutzniesser von Forderungen sind, die durch Grund- oder Faustpfand auf Grundstücken im Kanton gesichert sind;
-- 2. im Kanton gelegene Grundstücke vermitteln oder damit handeln.
+- 2. im Kanton gelegene Grundstücke vermitteln.
 
 ##### Art. 56 Umfang der Steuerpflicht <a id="art-56"></a>
 
@@ -733,7 +767,7 @@ Vom 07.05.2000 (Stand 01.01.2018)
 - 1. Geschäftsbetriebe oder Betriebsstätten im Kanton auflösen;
 - 2. Grundstücke im Kanton oder durch solche Grundstücke gesicherte Forderungen veräussern oder verwerten.
 
-<sup>3</sup> Käufer und Verkäufer einer im Kanton gelegenen Liegenschaft haften für die aus der Vermittlungstätigkeit geschuldeten Steuern solidarisch bis zu 5 Prozent der Kaufsumme, wenn die die Liegenschaft vermittelnde juristische Person in der Schweiz weder ihren Sitz noch ihre tatsächliche Verwaltung hat.
+<sup>3</sup> Käufer und Verkäufer einer im Kanton gelegenen Liegenschaft haften für die aus der Vermittlungs- oder Handelstätigkeit geschuldeten Steuern solidarisch bis zu 5 Prozent der Kaufsumme, wenn die die Liegenschaft vermittelnde oder handelnde juristische Person in der Schweiz weder ihren Sitz noch ihre tatsächliche Verwaltung hat.
 
 <sup>4</sup> Für Steuern ausländischer Handelsgesellschaften und anderer ausländischer Personengesamtheiten ohne juristische Persönlichkeit haften die Teilhaber solidarisch.
 
@@ -792,6 +826,44 @@ Vom 07.05.2000 (Stand 01.01.2018)
 
 <sup>3</sup> Leistungen, welche gemischtwirtschaftliche, im öffentlichen Interesse tätige Unternehmen überwiegend an nahestehende Personen erbringen, können zum jeweiligen Marktpreis, zu den jeweiligen Gestehungskosten zuzüglich eines angemessenen Aufschlages oder zum jeweiligen Endverkaufspreis abzüglich einer angemessenen Gewinnmarge bewertet werden; das Ergebnis eines jeden Unternehmens ist entsprechend zu berichtigen.
 
+###### Art. 63a Patente und vergleichbare Rechte, a. Begriffe <a id="art-63a"></a>
+
+<sup>1</sup> Als Patente gelten:
+
+- 1. Patente nach dem Europäischen Patentübereinkommen vom 5. Oktober 1973 in seiner revidierten Fassung vom 29. November 2000 mit Benennung Schweiz[^art_63a-1];
+- 2. Patente nach dem Patentgesetz vom 25. Juni 1954[^art_63a-2];
+- 3. ausländische Patente, die den Patenten nach den Ziffern 1 oder 2 entsprechen.
+
+<sup>2</sup> Als vergleichbare Rechte gelten:
+
+- 1. ergänzende Schutzzertifikate nach dem Patentgesetz vom 25. Juni 1954 und deren Verlängerung;
+- 2. Topographien, die nach dem Topographiengesetz vom 9. Oktober 1992 geschützt sind[^art_63a-3];
+- 3. Pflanzensorten, die nach dem Sortenschutzgesetz vom 20. März 1975 geschützt sind[^art_63a-4];
+- 4. Unterlagen, die nach dem Heilmittelgesetz vom 15. Dezember 2000 geschützt sind[^art_63a-5];
+- 5. Berichte, für die gestützt auf Ausführungsbestimmungen zum Landwirtschaftsgesetz vom 29. April 1998 ein Berichtschutz besteht[^art_63a-6];
+- 6. ausländische Rechte, die den Rechten nach den Ziffern 1–5 entsprechen.
+
+[^art_63a-1]: SR 0.232.142.2
+[^art_63a-2]: SR 232.14
+[^art_63a-3]: SR 231.2
+[^art_63a-4]: SR 232.16
+[^art_63a-5]: SR 812.21
+[^art_63a-6]: SR 910.1
+
+###### Art. 63b Patente und vergleichbare Rechte, b. Besteuerung <a id="art-63b"></a>
+
+<sup>1</sup> Der Reingewinn aus Patenten und vergleichbaren Rechten wird auf Antrag der steuerpflichtigen Person im Verhältnis des qualifizierenden Forschungs- und Entwicklungsaufwands zum gesamten Forschungs- und Entwicklungs-aufwand pro Patent oder vergleichbares Recht (Nexusquotient) mit einer Ermässigung von 10 Prozent in die Berechnung des steuerbaren Reingewinns einbezogen.
+
+<sup>2</sup> Der Reingewinn aus Patenten und vergleichbaren Rechten, die in Produkten enthalten sind, ermittelt sich, indem der Reingewinn aus diesen Produkten jeweils um 6 Prozent der diesen Produkten zugewiesenen Kosten sowie um das Markenentgelt vermindert wird.
+
+<sup>3</sup> Wird der Reingewinn aus Patenten und vergleichbaren Rechten erstmals ermässigt besteuert, so werden der in vergangenen Steuerperioden bereits berücksichtigte Forschungs- und Entwicklungsaufwand zum steuerbaren Reingewinn hinzugerechnet. Im Umfang des hinzugerechneten Betrags ist eine versteuerte stille Reserve zu bilden.
+
+###### Art. 63c Entlastungsbegrenzung <a id="art-63c"></a>
+
+<sup>1</sup> Die gesamte steuerliche Ermässigung nach Artikel 63b Absätze 1 und 2 darf nicht höher sein als 10 Prozent des steuerbaren Gewinns vor Verlustverrechnung, wobei der Nettobeteiligungsertrag nach Artikel 71 und 72 ausgeklammert wird, und vor Abzug der vorgenommenen Ermässigungen.
+
+<sup>2</sup> Es dürfen weder aus den einzelnen Ermässigungen noch aus der gesamten steuerlichen Ermässigung Verlustvorträge resultieren.
+
 ###### Art. 64 Geschäftsmässig begründeter Aufwand <a id="art-64"></a>
 
 <sup>1</sup> Zum geschäftsmässig begründeten Aufwand gehören auch:
@@ -822,18 +894,31 @@ Vom 07.05.2000 (Stand 01.01.2018)
 - 3. beim Austausch von Beteiligungs- oder Mitgliedschaftsrechten anlässlich von Umstrukturierungen oder von fusionsähnlichen Zusammenschlüssen;
 - 4. bei der Übertragung von Betrieben oder Teilbetrieben, sowie von Gegenständen des betrieblichen Anlagevermögens auf eine inländische Tochtergesellschaft. Als Tochtergesellschaft gilt eine Kapitalgesellschaft oder Genossenschaft, an der die übertragende Kapitalgesellschaft oder Genossenschaft zu mindestens 20 Prozent am Grund- oder Stammkapital beteiligt ist.
 
-<sup>2</sup> Überträgt eine Kapitalgesellschaft oder Genossenschaft, die nicht unter die Artikel 73 und 74 dieses Gesetzes fällt, eine Beteiligung auf eine ausländische Konzerngesellschaft, so wird für die Differenz zwischen dem Gewinnsteuerwert und dem Verkehrswert der Beteiligung die Besteuerung aufgeschoben. Der Steueraufschub entfällt, wenn die übertragene Beteiligung an einen konzernfremden Dritten veräussert wird, wenn die Gesellschaft, deren Beteiligungsrechte übertragen wurden, ihre Aktiven und Passiven in wesentlichem Umfang veräussert oder wenn sie liquidiert wird.
+<sup>2</sup> Überträgt eine Kapitalgesellschaft oder Genossenschaft eine Beteiligung auf eine ausländische Konzerngesellschaft, so wird für die Differenz zwischen dem Gewinnsteuerwert und dem Verkehrswert der Beteiligung die Besteuerung aufgeschoben. Der Steueraufschub entfällt, wenn die übertragene Beteiligung an einen konzernfremden Dritten veräussert wird, wenn die Gesellschaft, deren Beteiligungsrechte übertragen wurden, ihre Aktiven und Passiven in wesentlichem Umfang veräussert oder wenn sie liquidiert wird.
 
 <sup>3</sup> Bei einer Übertragung auf eine Tochtergesellschaft nach Absatz 1 Ziffer 4 werden die übertragenen stillen Reserven im Verfahren nach Artikel 174 nachträglich besteuert, soweit während den der Umstrukturierung nachfolgenden fünf Jahren die übertragenen Vermögenswerte oder Beteiligungs- oder Mitgliedschaftsrechte an der Tochtergesellschaft veräussert werden; die Tochtergesellschaft kann in diesem Fall entsprechende, als Gewinn versteuerte stille Reserven geltend machen.
 
-<sup>4</sup> Zwischen inländischen Kapitalgesellschaften und Genossenschaften, welche nach dem Gesamtbild der tatsächlichen Verhältnisse durch Stimmenmehrheit oder auf andere Weise unter einheitlicher Leitung einer Kapitalgesellschaft oder Genossenschaft zusammengefasst sind, können direkt oder indirekt gehaltene Beteiligungen von mindestens 20 Prozent am Grund- oder Stammkapital einer anderen Kapitalgesellschaft oder Genossenschaft, Betriebe oder Teilbetriebe sowie Gegenstände des betrieblichen Anlagevermögens zu den bisher für die Gewinnsteuer massgeblichen Werten übertragen werden. Vorbehalten bleiben:
-
-- 1. die Übertragung auf eine Tochtergesellschaft nach Absatz 1 Ziffer 4;
-- 2. die Übertragung von Gegenständen des betrieblichen Anlagevermögens auf eine Gesellschaft, die nach den Artikeln 73 und 74 besteuert wird.
+<sup>4</sup> Zwischen inländischen Kapitalgesellschaften und Genossenschaften, welche nach dem Gesamtbild der tatsächlichen Verhältnisse durch Stimmenmehrheit oder auf andere Weise unter einheitlicher Leitung einer Kapitalgesellschaft oder Genossenschaft zusammengefasst sind, können direkt oder indirekt gehaltene Beteiligungen von mindestens 20 Prozent am Grund- oder Stammkapital einer anderen Kapitalgesellschaft oder Genossenschaft, Betriebe oder Teilbetriebe sowie Gegenstände des betrieblichen Anlagevermögens zu den bisher für die Gewinnsteuer massgeblichen Werten übertragen werden. Vorbehalten bleibt die Übertragung auf eine Tochtergesellschaft nach Absatz 1 Ziffer 4.
 
 <sup>5</sup> Werden im Fall einer Übertragung nach Absatz 4 während der nachfolgenden fünf Jahre die übertragenen Vermögenswerte veräussert oder wird während dieser Zeit die einheitliche Leitung aufgegeben, so werden die übertragenen stillen Reserven im Verfahren nach Artikel 174 nachträglich besteuert. Die begünstigte juristische Person kann in diesem Fall entsprechende, als Gewinn versteuerte stille Reserven geltend machen. Die im Zeitpunkt der Sperrfristverletzung unter einheitlicher Leitung zusammengefassten inländischen Kapitalgesellschaften und Genossenschaften haften für die Nachsteuer solidarisch.
 
 <sup>6</sup> Entsteht durch die Übernahme der Aktiven und Passiven einer Kapitalgesellschaft oder einer Genossenschaft, deren Beteiligungsrechte der übernehmenden Kapitalgesellschaft oder Genossenschaft gehören, ein Buchverlust auf der Beteiligung, so kann dieser steuerlich nicht abgezogen werden; ein allfälliger Buchgewinn auf der Beteiligung wird besteuert.
+
+###### Art. 66a Aufdeckung stiller Reserven bei Beginn der Steuerpflicht <a id="art-66a"></a>
+
+<sup>1</sup> Deckt die steuerpflichtige Person bei Beginn der Steuerpflicht stille Reserven einschliesslich des selbst geschaffenen Mehrwerts auf, so unterliegen diese nicht der Gewinnsteuer. Nicht aufgedeckt werden dürfen stille Reserven einer Kapitalgesellschaft oder Genossenschaft aus Beteiligungen von mindestens 10 Prozent am Grund- oder Stammkapital oder am Gewinn und an den Reserven einer anderen Gesellschaft.
+
+<sup>2</sup> Als Beginn der Steuerpflicht gelten die Verlegung von Vermögenswerten, Betrieben, Teilbetrieben oder Funktionen aus dem Ausland in einen inländischen Geschäftsbetrieb oder in eine inländische Betriebsstätte, das Ende einer Steuerbefreiung nach Artikel 60 sowie die Verlegung des Sitzes oder der tatsächlichen Verwaltung in die Schweiz.
+
+<sup>3</sup> Die aufgedeckten stillen Reserven sind jährlich zum Satz abzuschreiben, der für Abschreibungen auf den betreffenden Vermögenswerten steuerlich angewendet wird.
+
+<sup>4</sup> Der aufgedeckte selbst geschaffene Mehrwert ist innert zehn Jahren abzuschreiben.
+
+###### Art. 66b Besteuerung stiller Reserven am Ende der Steuerpflicht <a id="art-66b"></a>
+
+<sup>1</sup> Endet die Steuerpflicht, so werden die in diesem Zeitpunkt vorhandenen, nicht versteuerten stillen Reserven einschliesslich des selbst geschaffenen Mehrwerts besteuert.
+
+<sup>2</sup> Als Ende der Steuerpflicht gelten die Verlegung von Vermögenswerten, Betrieben, Teilbetrieben oder Funktionen aus dem Inland in einen ausländischen Geschäftsbetrieb oder in eine ausländische Betriebsstätte, der Übergang zu einer Steuerbefreiung nach Artikel 60 sowie die Verlegung des Sitzes oder der tatsächlichen Verwaltung ins Ausland.
 
 ###### Art. 67 Ersatzbeschaffungen <a id="art-67"></a>
 
@@ -867,7 +952,7 @@ Vom 07.05.2000 (Stand 01.01.2018)
 
 ###### Art. 70 Kapitalgesellschaften und Genossenschaften <a id="art-70"></a>
 
-<sup>1</sup> Die einfache Gewinnsteuer der Kapitalgesellschaften und Genossenschaften beträgt 8 Prozent des steuerbaren Gewinnes.
+<sup>1</sup> Die einfache Gewinnsteuer der Kapitalgesellschaften und Genossenschaften beträgt 4,5 Prozent des steuerbaren Gewinnes.
 
 ###### Art. 71 Gemischte Beteiligungsgesellschaften; Grundsatz <a id="art-71"></a>
 
@@ -892,31 +977,7 @@ Vom 07.05.2000 (Stand 01.01.2018)
 
 <sup>4</sup> Die Gestehungskosten werden um die vorgenommenen Abschreibungen herabgesetzt, soweit diese eine Kürzung der Ermässigung gemäss Artikel 71 Absatz 3 dieses Gesetzes zur Folge hatten. Nach einer Aufwertung gemäss Artikel 670 OR werden die Gestehungskosten entsprechend erhöht. Bei Beteiligungen, die bei einer erfolgsneutralen Umstrukturierung zu Buchwerten übertragen worden sind, wird auf die ursprünglichen Gestehungskosten abgestellt.
 
-###### Art. 73 Holdinggesellschaften <a id="art-73"></a>
-
-<sup>1</sup> Kapitalgesellschaften und Genossenschaften, deren statutarischer Zweck zur Hauptsache in der dauernden Verwaltung von Beteiligungen besteht und die in der Schweiz keine Geschäftstätigkeit ausüben, entrichten auf dem Reingewinn keine Steuer, sofern die Beteiligungen oder die Erträge aus den Beteiligungen längerfristig mindestens zwei Drittel der gesamten Aktiven oder Erträge ausmachen.
-
-<sup>2</sup> Erträge aus glarnerischem Grundeigentum solcher Gesellschaften und Genossenschaften werden zum ordentlichen Tarif besteuert. Dabei werden die einer üblichen hypothekarischen Belastung entsprechenden Abzüge gewährt.
-
-###### Art. 74 Verwaltungsgesellschaften (Domizilgesellschaften) <a id="art-74"></a>
-
-<sup>1</sup> Kapitalgesellschaften, Genossenschaften und Stiftungen, die in der Schweiz eine Verwaltungstätigkeit, aber keine Geschäftstätigkeit ausüben, entrichten die Gewinnsteuer wie folgt:
-
-- 1. Erträge aus Beteiligungen gemäss Artikel 71 dieses Gesetzes sowie Kapital- und Aufwertungsgewinne auf solchen Beteiligungen sind steuerfrei;
-- 2. die übrigen Einkünfte aus der Schweiz werden zum ordentlichen Tarif besteuert;
-- 3. die übrigen Einkünfte aus dem Ausland werden nach der Bedeutung der Verwaltungstätigkeit in der Schweiz zum ordentlichen Tarif besteuert.
-
-<sup>2</sup> Der geschäftsmässig begründete Aufwand, der mit bestimmten Einkünften in wirtschaftlichem Zusammenhang steht, wird von diesen vorweg abgezogen. Verluste auf Beteiligungen gemäss Absatz 1 Ziffer 1 können nur mit Erträgen gemäss Absatz 1 Ziffer 1 verrechnet werden.
-
-<sup>3</sup> Kapitalgesellschaften und Genossenschaften, deren Geschäftstätigkeit überwiegend auslandbezogen ist und die in der Schweiz nur eine untergeordnete Geschäftstätigkeit ausüben, entrichten die Gewinnsteuer gemäss Absatz 1. Die übrigen Einkünfte aus dem Ausland gemäss Absatz 1 Ziffer 3 werden nach Massgabe des Umfangs der Geschäftstätigkeit in der Schweiz besteuert.
-
-<sup>4</sup> Von der Ermässigung ausgeschlossen sind Einkünfte, für die eine Entlastung von ausländischen Quellensteuern beansprucht wird und für die der Staatsvertrag die ordentliche Besteuerung in der Schweiz voraussetzt.
-
-###### Art. 75 Gesonderte Besteuerung von Kapital- und Aufwertungsgewinnen auf Beteiligungen <a id="art-75"></a>
-
-<sup>1</sup> Werden Beteiligungen gemäss Artikel 71 dieses Gesetzes, die zu Buchwerten in eine nach den Artikeln 73 und 74 dieses Gesetzes besteuerte Kapitalgesellschaft oder Genossenschaft gelangt sind, innert zehn Jahren veräussert oder aufgewertet, wird eine Jahressteuer von 18 Prozent des Kapital- oder Aufwertungsgewinns erhoben. Auf diesem Gewinn werden keine Abzüge gewährt.
-
-<sup>2</sup> Die Besteuerung der Kapital- und Aufwertungsgewinne entfällt, soweit sie Kapital- und Aufwertungsgewinne betrifft, für die im Zeitpunkt des Aufschubs der Besteuerung eine Ermässigung auf der Gewinnsteuer gemäss Artikel 72 dieses Gesetzes möglich gewesen wäre.
+###### Art. 73–75 … <a id="art-73"></a> <a id="art-74"></a> <a id="art-75"></a>
 
 ###### Art. 76 Vereine, Stiftungen und übrige juristische Personen sowie Anlagefonds <a id="art-76"></a>
 
@@ -934,9 +995,11 @@ Vom 07.05.2000 (Stand 01.01.2018)
 
 ##### Art. 78 Kapitalgesellschaften und Genossenschaften <a id="art-78"></a>
 
-<sup>1</sup> Das steuerbare Eigenkapital besteht bei Kapitalgesellschaften und Genossenschaften aus dem einbezahlten Aktien-, Grund- oder Stammkapital, dem Partizipationskapital, den offenen und den aus versteuertem Gewinn gebildeten stillen Reserven sowie den in der Handelsbilanz ausgewiesenen Einlagen, Aufgeldern und Zuschüssen im Sinne von Artikel 20 Absatz 3. Bei Holding- und Verwaltungsgesellschaften kommt jener Teil der stillen Reserven hinzu, der im Falle der Gewinnbesteuerung aus versteuertem Gewinn gebildet worden wäre.
+<sup>1</sup> Das steuerbare Eigenkapital besteht bei Kapitalgesellschaften und Genossenschaften aus dem einbezahlten Aktien-, Grund- oder Stammkapital, dem Partizipationskapital, den offenen und den aus versteuertem Gewinn gebildeten stillen Reserven sowie den in der Handelsbilanz ausgewiesenen Einlagen, Aufgeldern und Zuschüssen im Sinne von Artikel 20 Absatz 3.
 
 <sup>2</sup> Steuerbar ist mindestens das einbezahlte Aktien-, Grund- oder Stammkapital, einschliesslich des einbezahlten Partizipationskapitals.
+
+<sup>3</sup> Das steuerbare Eigenkapital ermässigt sich im Verhältnis der Beteiligungen nach Artikel 71 Absatz 1, der Patente und vergleichbaren Rechte nach Artikel 63a sowie der Darlehen an die Konzerngesellschaft zu den gesamten Aktiven.
 
 ##### Art. 79 Verdecktes Eigenkapital <a id="art-79"></a>
 
@@ -955,7 +1018,7 @@ Vom 07.05.2000 (Stand 01.01.2018)
 
 ##### Art. 81 Steuerberechnung <a id="art-81"></a>
 
-<sup>1</sup> Die Kapitalsteuer beträgt für Holding- und Verwaltungsgesellschaften 0,05 Promille, mindestens aber 500 Franken, für alle anderen juristischen Personen 2 Promille des steuerbaren Eigenkapitals.
+<sup>1</sup> Die Kapitalsteuer beträgt 2 Promille des steuerbaren Eigenkapitals.
 
 <sup>2</sup> Eigenkapital der Vereine, Stiftungen und übrigen juristischen Personen, einschliesslich der Anlagefonds, unter 50 000 Franken wird nicht besteuert.
 
@@ -1431,9 +1494,9 @@ Vom 07.05.2000 (Stand 01.01.2018)
 
 #### Art. 130 Steuerobjekt und Verfahren <a id="art-130"></a>
 
-<sup>1</sup> Die Bausteuer wird in prozentualen Zuschlägen zur Kantons- sowie zur Erbschafts- und Schenkungssteuer erhoben.
+<sup>1</sup> Die Bausteuer wird in einem prozentualen Zuschlag der einfachen Steuer sowie auf die Erbschafts- und Schenkungssteuer erhoben.
 
-<sup>2</sup> Auf der Gewinn- und Kapitalsteuer von Holding- und Verwaltungsgesellschaften wird keine Bausteuer erhoben.
+<sup>2</sup> …
 
 <sup>3</sup> Die Vorschriften über das Einsprache- und Beschwerdeverfahren sowie über den Steuerbezug, die Sicherung und den Erlass der Steuern werden sinngemäss angewendet.
 
@@ -1929,7 +1992,7 @@ Vom 07.05.2000 (Stand 01.01.2018)
 
 ##### Art. 186 Bezugsbehörde; Ratabezug; Ablieferung der Steuern <a id="art-186"></a>
 
-<sup>1</sup> Die Kantonssteuern (Einkommens- und Vermögenssteuern von natürlichen Personen, Gewinn- und Kapitalsteuern von juristischen Personen, Quellensteuern von bestimmten natürlichen und juristischen Personen, Grundstückgewinnsteuern, Erbschafts- und Schenkungssteuern, kantonale Bausteuer) sowie die Gemeindesteuern werden zentral durch die kantonale Steuerverwaltung bezogen.
+<sup>1</sup> Die Kantonssteuern (Einkommens- und Vermögenssteuern von natürlichen Personen, Gewinn- und Kapitalsteuern von juristischen Personen, Quellensteuern von bestimmten natürlichen und juristischen Personen, Grundstückgewinnsteuern, Erbschafts- und Schenkungssteuern, Bausteuer) sowie die Gemeindesteuern werden zentral durch die kantonale Steuerverwaltung bezogen.
 
 <sup>2</sup> Der Bezug der Steuern erfolgt in Raten.
 
@@ -2042,7 +2105,9 @@ Vom 07.05.2000 (Stand 01.01.2018)
 <sup>1</sup> Die politischen Gemeinden und die Kirchgemeinden erheben als ordentliche Gemeindesteuern jährlich:
 
 - 1. Einkommens- und Vermögenssteuern von natürlichen Personen;
-- 2. Gewinn- und Kapitalsteuern von juristischen Personen, ausgenommen von Holding- und Verwaltungsgesellschaften.
+- 2. Gewinn- und Kapitalsteuern von juristischen Personen.
+
+<sup>2</sup> Die politischen Gemeinden können zudem eine kommunale Bausteuer auf Steuern im Sinne von Absatz 1 erheben.
 
 #### Art. 202 Steuerfüsse <a id="art-202"></a>
 
@@ -2058,7 +2123,9 @@ Vom 07.05.2000 (Stand 01.01.2018)
 
 #### Art. 204 Verlegung des Wohnsitzes oder Sitzes <a id="art-204"></a>
 
-<sup>1</sup> Verlegt ein Steuerpflichtiger seinen steuerrechtlichen Wohnsitz oder seinen Sitz in eine andere Gemeinde des Kantons, dauert die Steuerhoheit der Wegzugsgemeinde für die laufende Steuerperiode unverändert fort.
+<sup>1</sup> Verlegt ein Steuerpflichtiger seinen steuerrechtlichen Wohnsitz oder seinen Sitz in eine andere Gemeinde des Kantons, kommt die Steuerhoheit für die laufende Steuerperiode der Zuzugsgemeinde zu.
+
+<sup>2</sup> Kapitalleistungen gemäss Artikel 36 sind in der Gemeinde steuerbar, in welcher der Steuerpflichtige im Zeitpunkt der Fälligkeit der Leistung seinen Wohnsitz hat.
 
 #### Art. 205 Steuerpflicht in mehreren Gemeinden <a id="art-205"></a>
 
@@ -2072,11 +2139,29 @@ Vom 07.05.2000 (Stand 01.01.2018)
 
 <sup>2</sup> Gegen diesen Entscheid der kantonalen Steuerverwaltung kann Beschwerde an das Verwaltungsgericht erhoben werden. Die Bestimmungen über das Beschwerdeverfahren (Art. 166 und 167 dieses Gesetzes) gelten sinngemäss.
 
+### 2.2a. Kommunale Bausteuer
+
+#### Art. 206a Zweck der Bausteuer <a id="art-206a"></a>
+
+<sup>1</sup> Für die Finanzierung grosser Bauvorhaben können die politischen Gemeinden eine zweck- und objektgebundene Bausteuer erheben.
+
+#### Art. 206b Steuerobjekt und Verfahren <a id="art-206b"></a>
+
+<sup>1</sup> Die Bausteuer wird in einem prozentualen Zuschlag der einfachen Steuer erhoben.
+
+<sup>2</sup> Die Vorschriften über das Einsprache- und Beschwerdeverfahren sowie über den Steuerbezug, die Sicherung und den Erlass der Steuern werden sinngemäss angewendet.
+
+#### Art. 206c Steuermass <a id="art-206c"></a>
+
+<sup>1</sup> Die Bausteuer darf 10 Prozent der einfachen Steuer im Sinne von Artikel 202 nicht übersteigen.
+
+<sup>2</sup> Die politischen Gemeinden setzen alljährlich die Höhe und die Verwendung der kommunalen Bausteuer zusammen mit dem Steuerfuss (Art. 202) für das Folgejahr fest.
+
 ### 2.3. Kirchensteuer
 
 #### Art. 207 Steuerpflicht <a id="art-207"></a>
 
-<sup>1</sup> Die staatlich anerkannten Kirchgemeinden erheben von den Angehörigen ihrer Konfession und den juristischen Personen, ausgenommen Holding- und Verwaltungsgesellschaften, die Kirchensteuer.
+<sup>1</sup> Die staatlich anerkannten Kirchgemeinden erheben von den Angehörigen ihrer Konfession und den juristischen Personen die Kirchensteuer.
 
 #### Art. 208 Besteuerung konfessionell gemischter Ehen <a id="art-208"></a>
 
@@ -2462,6 +2547,14 @@ wird ohne Rücksicht auf die Strafbarkeit des Steuerpflichtigen mit Busse bestra
 
 <sup>1</sup> Für natürliche Personen, die am 1. Januar 2016 nach dem Aufwand besteuert wurden, gilt während fünf Jahren weiterhin Artikel 13 dieses Gesetzes in der bisherigen Fassung.
 
+##### Art. 260b Übergangsbestimmung zur Änderung vom 5. Mai 2019 <a id="art-260b"></a>
+
+<sup>1</sup> Wurden juristische Personen nach Artikel 73 und 74 des bisherigen Rechts besteuert, so werden die bei Ende dieser Besteuerung bestehenden stillen Reserven einschliesslich des selbst geschaffenen Mehrwerts, soweit diese bisher nicht steuerbar gewesen wären, im Falle ihrer Realisation innert den nächsten fünf Jahren gesondert besteuert. Die einfache Steuer beträgt in diesem Fall 1,5 Prozent.
+
+<sup>2</sup> Die Höhe der von der juristischen Person geltend gemachten stillen Reserven einschliesslich des selbst geschaffenen Mehrwerts wird von der Veranlagungsbehörde mit Verfügung festgesetzt.
+
+<sup>3</sup> Abschreibungen auf stillen Reserven einschliesslich des selbst geschaffenen Mehrwerts, die bei Ende der Besteuerung nach Artikel 73 und 74 des bisherigen Rechts aufgedeckt wurden, werden in die Berechnung der Entlastungsbegrenzung nach Artikel 63c einbezogen.
+
 ### 5.2. Inkrafttreten
 
 #### Art. 261 <a id="art-261"></a>
@@ -2765,3 +2858,65 @@ SBE VII/6 197
 | 07.05.2017 | 01.01.2018 | Art. 237 Abs. 1 | geändert | SBE 2017 14 |
 | 07.05.2017 | 01.01.2018 | Art. 239 Abs. 1 | geändert | SBE 2017 14 |
 | 07.05.2017 | 01.01.2018 | Art. 239 Abs. 2 | geändert | SBE 2017 14 |
+| 05.05.2019 | 01.01.2020 | Art. 4 Abs. 1 | geändert | SBE 2019 18 |
+| 05.05.2019 | 01.01.2020 | Art. 4 Abs. 1, 2. | geändert | SBE 2019 18 |
+| 05.05.2019 | 01.01.2020 | Art. 4 Abs. 1, 3. | eingefügt | SBE 2019 18 |
+| 05.05.2019 | 01.01.2020 | Art. 4 Abs. 2 | geändert | SBE 2019 18 |
+| 05.05.2019 | 01.01.2020 | Art. 4 Abs. 2, 4. | geändert | SBE 2019 18 |
+| 05.05.2019 | 01.01.2020 | Art. 23 Abs. 1, 5. | aufgehoben | SBE 2019 18 |
+| 05.05.2019 | 01.01.2020 | Art. 24 Abs. 1, 11. | geändert | SBE 2019 18 |
+| 05.05.2019 | 01.01.2020 | Art. 24 Abs. 1, 11a. | eingefügt | SBE 2019 18 |
+| 05.05.2019 | 01.01.2020 | Art. 24 Abs. 1, 11b. | eingefügt | SBE 2019 18 |
+| 05.05.2019 | 01.01.2020 | Art. 24 Abs. 1, 12. | geändert | SBE 2019 18 |
+| 05.05.2019 | 01.01.2020 | Art. 30 Abs. 2 | geändert | SBE 2019 18 |
+| 05.05.2019 | 01.01.2020 | Art. 30 Abs. 2a | eingefügt | SBE 2019 18 |
+| 05.05.2019 | 01.01.2020 | Art. 31 Abs. 3 | geändert | SBE 2019 18 |
+| 05.05.2019 | 01.01.2020 | Art. 55 Abs. 1 | geändert | SBE 2019 18 |
+| 05.05.2019 | 01.01.2020 | Art. 55 Abs. 1, 3. | geändert | SBE 2019 18 |
+| 05.05.2019 | 01.01.2020 | Art. 55 Abs. 1, 4. | eingefügt | SBE 2019 18 |
+| 05.05.2019 | 01.01.2020 | Art. 55 Abs. 2 | geändert | SBE 2019 18 |
+| 05.05.2019 | 01.01.2020 | Art. 55 Abs. 2, 2. | geändert | SBE 2019 18 |
+| 05.05.2019 | 01.01.2020 | Art. 59 Abs. 3 | geändert | SBE 2019 18 |
+| 05.05.2019 | 01.01.2020 | Art. 204 Abs. 1 | geändert | SBE 2019 18 |
+| 05.05.2019 | 01.01.2020 | Art. 204 Abs. 2 | eingefügt | SBE 2019 18 |
+| 05.05.2019 | 01.01.2020 | Art. 130 Abs. 1 | geändert | SBE 2019 20 |
+| 05.05.2019 | 01.01.2020 | Art. 186 Abs. 1 | geändert | SBE 2019 20 |
+| 05.05.2019 | 01.01.2020 | Art. 201 Abs. 2 | eingefügt | SBE 2019 20 |
+| 05.05.2019 | 01.01.2020 | Titel 2.2a. | eingefügt | SBE 2019 20 |
+| 05.05.2019 | 01.01.2020 | Art. 206a | eingefügt | SBE 2019 20 |
+| 05.05.2019 | 01.01.2020 | Art. 206b | eingefügt | SBE 2019 20 |
+| 05.05.2019 | 01.01.2020 | Art. 206c | eingefügt | SBE 2019 20 |
+| 05.05.2019 | 01.01.2020 | Art. 31 Abs. 1, 7. | geändert | SBE 2019 21 |
+| 05.05.2019 | 01.01.2020 | Art. 31 Abs. 1, 8. | geändert | SBE 2019 21 |
+| 05.05.2019 | 01.01.2020 | Art. 2 Abs. 4 | aufgehoben | SBE 2019 22 |
+| 05.05.2019 | 01.01.2020 | Art. 18b | eingefügt | SBE 2019 22 |
+| 05.05.2019 | 01.01.2020 | Art. 18c | eingefügt | SBE 2019 22 |
+| 05.05.2019 | 01.01.2020 | Art. 20 Abs. 1a | eingefügt | SBE 2019 22 |
+| 05.05.2019 | 01.01.2020 | Art. 20 Abs. 3 | geändert | SBE 2019 22 |
+| 05.05.2019 | 01.01.2020 | Art. 20 Abs. 4 | eingefügt | SBE 2019 22 |
+| 05.05.2019 | 01.01.2020 | Art. 20 Abs. 5 | eingefügt | SBE 2019 22 |
+| 05.05.2019 | 01.01.2020 | Art. 20 Abs. 6 | eingefügt | SBE 2019 22 |
+| 05.05.2019 | 01.01.2020 | Art. 20 Abs. 7 | eingefügt | SBE 2019 22 |
+| 05.05.2019 | 01.01.2020 | Art. 20a Abs. 1, 2. | geändert | SBE 2019 22 |
+| 05.05.2019 | 01.01.2020 | Art. 34 Abs. 3 | aufgehoben | SBE 2019 22 |
+| 05.05.2019 | 01.01.2020 | Art. 38 Abs. 2a | eingefügt | SBE 2019 22 |
+| 05.05.2019 | 01.01.2020 | Art. 63a | eingefügt | SBE 2019 22 |
+| 05.05.2019 | 01.01.2020 | Art. 63b | eingefügt | SBE 2019 22 |
+| 05.05.2019 | 01.01.2020 | Art. 63c | eingefügt | SBE 2019 22 |
+| 05.05.2019 | 01.01.2020 | Art. 66 Abs. 2 | geändert | SBE 2019 22 |
+| 05.05.2019 | 01.01.2020 | Art. 66 Abs. 4 | geändert | SBE 2019 22 |
+| 05.05.2019 | 01.01.2020 | Art. 66 Abs. 4, 1. | aufgehoben | SBE 2019 22 |
+| 05.05.2019 | 01.01.2020 | Art. 66 Abs. 4, 2. | aufgehoben | SBE 2019 22 |
+| 05.05.2019 | 01.01.2020 | Art. 66a | eingefügt | SBE 2019 22 |
+| 05.05.2019 | 01.01.2020 | Art. 66b | eingefügt | SBE 2019 22 |
+| 05.05.2019 | 01.01.2020 | Art. 70 Abs. 1 | geändert | SBE 2019 22 |
+| 05.05.2019 | 01.01.2020 | Art. 73 | aufgehoben | SBE 2019 22 |
+| 05.05.2019 | 01.01.2020 | Art. 74 | aufgehoben | SBE 2019 22 |
+| 05.05.2019 | 01.01.2020 | Art. 75 | aufgehoben | SBE 2019 22 |
+| 05.05.2019 | 01.01.2020 | Art. 78 Abs. 1 | geändert | SBE 2019 22 |
+| 05.05.2019 | 01.01.2020 | Art. 78 Abs. 3 | eingefügt | SBE 2019 22 |
+| 05.05.2019 | 01.01.2020 | Art. 81 Abs. 1 | geändert | SBE 2019 22 |
+| 05.05.2019 | 01.01.2020 | Art. 130 Abs. 2 | aufgehoben | SBE 2019 22 |
+| 05.05.2019 | 01.01.2020 | Art. 201 Abs. 1, 2. | geändert | SBE 2019 22 |
+| 05.05.2019 | 01.01.2020 | Art. 207 Abs. 1 | geändert | SBE 2019 22 |
+| 05.05.2019 | 01.01.2020 | Art. 260b | eingefügt | SBE 2019 22 |
