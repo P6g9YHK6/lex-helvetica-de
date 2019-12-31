@@ -3,7 +3,7 @@ canton: "LU"
 nr: "881"
 title: "Gesetz über die Ergänzungsleistungen zur AHV/IV"
 link: "https://srl.lu.ch/app/de/texts_of_law/881"
-version_date: "2019-01-01"
+version_date: "2020-01-01"
 type: "Gesetz"
 adopted: "2007-09-10"
 in_force_since: "2003-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Gesetz über die Ergänzungsleistungen zur AHV/IV
 
-vom 10.09.2007 (Stand 01.01.2019)
+vom 10.09.2007 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -36,13 +36,13 @@ beschliesst:
 
 ### § 3 Anrechenbare Tagestaxen <a id="art-3"></a>
 
-<sup>1</sup> Der Regierungsrat legt die Höhe der anrechenbaren Tagestaxen für Personen, die dauernd oder längere Zeit in einem Heim oder in einem Spital leben, durch Verordnung fest. Die Gemeinden sind bei der Erarbeitung der Verordnung in geeigneter Weise beizuziehen.
+<sup>1</sup> Der Regierungsrat legt die Höhe der anrechenbaren Tagestaxen für Personen, die dauernd oder längere Zeit in einem Heim oder in einem Spital leben, durch Verordnung fest. Die Gemeinden sind bei der Erarbeitung der Verordnung in geeigneter Weise beizuziehen. Die Mehrheit der Gemeinden, welche zugleich die Mehrheit der ständigen Wohnbevölkerung des Vorjahres gemäss den Erhebungen der Lustat Statistik Luzern umfasst, kann eine Anpassung der Verordnung beantragen.
 
 <sup>2</sup> Der Regierungsrat berücksichtigt bei der Festlegung insbesondere den allgemeinen Lebensbedarf, die notwendigen Leistungen und deren Kosten sowie die Höhe der Tagestaxen anderer Kantone.
 
 ### § 4 Betrag für persönliche Auslagen <a id="art-4"></a>
 
-<sup>1</sup> Der Regierungsrat legt für Personen, die dauernd oder längere Zeit in einem Heim oder in einem Spital leben, den anrechenbaren Betrag für persönliche Auslagen durch Verordnung fest. Er kann ihn nach dem Grad der Pflegebedürftigkeit abstufen. Die Gemeinden sind bei der Erarbeitung der Verordnung in geeigneter Weise beizuziehen.
+<sup>1</sup> Der Regierungsrat legt für Personen, die dauernd oder längere Zeit in einem Heim oder in einem Spital leben, den anrechenbaren Betrag für persönliche Auslagen durch Verordnung fest. Er kann ihn nach dem Grad der Pflegebedürftigkeit abstufen. Die Gemeinden sind bei der Erarbeitung der Verordnung in geeigneter Weise beizuziehen. Die Mehrheit der Gemeinden, welche zugleich die Mehrheit der ständigen Wohnbevölkerung des Vorjahres gemäss den Erhebungen der Lustat Statistik Luzern umfasst, kann eine Anpassung der Verordnung beantragen.
 
 ### § 5 Vermögensverzehr <a id="art-5"></a>
 
@@ -52,13 +52,13 @@ beschliesst:
 
 <sup>1</sup> Krankheits- und Behinderungskosten für Leistungen im Sinn von Artikel 14 Absatz 1 ELG werden übernommen, wenn die Leistungen wirtschaftlich und zweckmässig sind und die Kosten nicht von Versicherungen oder Dritten übernommen wurden. Das Sozialversicherungszentrum des Kantons Luzern kann die Wirtschaftlichkeit und die Zweckmässigkeit abklären lassen.
 
-<sup>2</sup> Der Regierungsrat regelt die Einzelheiten in einer Verordnung. Insbesondere bezeichnet er die Krankheits- und Behinderungskosten, die zu vergüten sind.
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten in einer Verordnung. Insbesondere bezeichnet er die Krankheits- und Behinderungskosten, die zu vergüten sind. Die Gemeinden sind bei der Erarbeitung der Verordnung in geeigneter Weise beizuziehen. Die Mehrheit der Gemeinden, welche zugleich die Mehrheit der ständigen Wohnbevölkerung des Vorjahres gemäss den Erhebungen der Lustat Statistik Luzern umfasst, kann eine Anpassung der Verordnung beantragen.
 
 ## 2 Organisation und Verfahren
 
 ### § 7 Organisation <a id="art-7"></a>
 
-<sup>1</sup> Die Durchführung dieses Gesetzes wird dem Sozialversicherungszentrum übertragen. Der Kanton vergütet ihm die daraus entstehenden Verwaltungskosten. Die Gemeinden tragen 50 Prozent dieser Kosten. Für die Ermittlung des Anteils der einzelnen Gemeinden gilt § 12 Absatz 3 sinngemäss.
+<sup>1</sup> Die Durchführung dieses Gesetzes wird der Ausgleichskasse Luzern übertragen. Die Gemeinden vergüten ihr die daraus entstehenden Verwaltungskosten. Für die Ermittlung des Anteils der einzelnen Gemeinden und das Inkasso gilt § 12 Absätze 3 und 4 sinngemäss.
 
 <sup>2</sup> Die AHV-Zweigstellen nehmen die ihnen vom Sozialversicherungszentrum übertragenen Aufgaben aus diesem Gesetz wahr. Die damit verbundenen Verwaltungskosten trägt die Gemeinde.
 
@@ -84,11 +84,13 @@ beschliesst:
 
 ### § 12 <a id="art-12"></a>
 
-<sup>1</sup> Bund, Kanton und Gemeinden finanzieren die Ergänzungsleistungen.
+<sup>1</sup> Bund und Gemeinden finanzieren die Ergänzungsleistungen.
 
-<sup>2</sup> Vom Aufwand, der nach Abzug des Bundesbeitrags verbleibt, tragen der Kanton 30 Prozent und die Gesamtheit der Gemeinden 70 Prozent. Vom 1. Januar 2018 bis zum 31. Dezember 2019 trägt die Gesamtheit der Gemeinden 100 Prozent des verbleibenden Aufwands für Ergänzungsleistungen zu einer AHV-Rente.
+<sup>2</sup> Die Gemeinden tragen den Aufwand, der nach Abzug des Bundesbeitrages verbleibt.
 
 <sup>3</sup> Der Anteil der einzelnen Gemeinden am Aufwand berechnet sich nach Massgabe der ständigen Wohnbevölkerung des Vorjahres gemäss den Erhebungen der Lustat Statistik Luzern.
+
+<sup>4</sup> Die Ausgleichskasse Luzern stellt den Gemeinden deren Anteil am Aufwand in Rechnung.
 
 ## 4 Schlussbestimmungen
 
@@ -128,3 +130,10 @@ K 2007 2497 | G 2007 372
 | 10.09.2018 | 01.01.2019 | § 8 Abs. 1 | geändert | G 2018-066 |
 | 10.09.2018 | 01.01.2019 | § 9 Abs. 1 | geändert | G 2018-066 |
 | 10.09.2018 | 01.01.2019 | § 12 Abs. 3 | geändert | G 2018-066 |
+| 18.02.2019 | 01.01.2020 | § 3 Abs. 1 | geändert | G 2019-017 |
+| 18.02.2019 | 01.01.2020 | § 4 Abs. 1 | geändert | G 2019-017 |
+| 18.02.2019 | 01.01.2020 | § 6 Abs. 2 | geändert | G 2019-017 |
+| 18.02.2019 | 01.01.2020 | § 7 Abs. 1 | geändert | G 2019-017 |
+| 18.02.2019 | 01.01.2020 | § 12 Abs. 1 | geändert | G 2019-017 |
+| 18.02.2019 | 01.01.2020 | § 12 Abs. 2 | geändert | G 2019-017 |
+| 18.02.2019 | 01.01.2020 | § 12 Abs. 4 | eingefügt | G 2019-017 |
