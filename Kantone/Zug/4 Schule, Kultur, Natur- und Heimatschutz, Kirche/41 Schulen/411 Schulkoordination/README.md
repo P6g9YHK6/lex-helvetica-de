@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [411.1](411.1%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1971-04-29 | 1971-07-09 |
 | [411.2](411.2%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1995-01-01 | 2017-01-01 ([ZG 2017/026](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2508/pdf_file)) |
+| [411.213](411.213%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Lehrdiplomen%20f%C3%BCr%20den%20Unterricht%20auf%20der%20Primarstufe%E2%80%A6.md) | Reglement über die Anerkennung von Lehrdiplomen für den Unterricht auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen |  | 2020-01-01 | 2020-01-01 ([ZG 2023/030](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3009/pdf_file)) |
 | [411.218](411.218%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Diplome%20im%20Bereich%20der%20Sonderp%C3%A4dagogik%20%28Vertiefungsrichtung%E2%80%A6.md) | Reglement über die Anerkennung der Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik) |  | 1999-01-01 | 2008-08-01 ([ZG 29/176](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/418/pdf_file)) |
 | [411.3](411.3%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%E2%80%A6%20%28Maturit%C3%A4ts-Anerkennungsreglement%20MAR%29.md) | Reglement über die Anerkennung von gymnasialen Maturitätsausweisen | Maturitäts-Anerkennungsreglement MAR | 1995-08-01 | 2007-08-01 ([ZG 30/69](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/539/pdf_file)) |
 | [411.5](411.5%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung |  | 1999-01-01 | 1999-01-01 |
