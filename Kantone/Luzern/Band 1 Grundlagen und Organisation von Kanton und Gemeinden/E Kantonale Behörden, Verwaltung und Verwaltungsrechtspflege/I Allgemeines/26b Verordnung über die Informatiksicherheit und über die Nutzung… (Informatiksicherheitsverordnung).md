@@ -4,7 +4,7 @@ nr: "26b"
 title: "Verordnung über die Informatiksicherheit und über die Nutzung von Informatikmitteln"
 short: "Informatiksicherheitsverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/26b"
-version_date: "2019-01-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "2016-11-22"
 in_force_since: "2010-03-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Informatiksicherheitsverordnung)
 
-vom 22.11.2016 (Stand 01.01.2019)
+vom 22.11.2016 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -386,7 +386,7 @@ beschliesst:
 
 <sup>1</sup> Die Umsetzung der §§ 15 Absatz 4, 20 und 32 Absatz 1 hat bis zum 31. Dezember 2018 zu erfolgen.
 
-<sup>2</sup> Die Umsetzung der §§ 8 Absatz 3 und 24 Absatz 1 hat bis zum 31. Dezember 2019 zu erfolgen.
+<sup>2</sup> Die Umsetzung der §§ 8 Absatz 3 und 24 Absatz 1 hat bis zum 31. Dezember 2022 zu erfolgen.
 
 G 2016-54
 
@@ -396,3 +396,4 @@ G 2016-54
 |---|---|---|---|---|
 | 22.11.2016 | 01.01.2017 | Erlass | Erstfassung | G 2016-54 |
 | 20.11.2018 | 01.01.2019 | § 2 Abs. 1 | geändert | G 2018-072 |
+| 10.12.2019 | 01.01.2020 | § 35 Abs. 2 | geändert | G 2019-075 |
