@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -24,6 +24,7 @@
 | [331.4](331.4%20Dekret%20%C3%BCber%20den%20Steuerfuss%202017.md) | Dekret über den Steuerfuss 2017 |  | 2017-01-01 | 2017-01-01 |
 | [331.5](331.5%20Dekret%20%C3%BCber%20den%20Steuerfuss%202018.md) | Dekret über den Steuerfuss 2018 |  | 2018-01-01 | 2018-01-01 |
 | [331.6](331.6%20Dekret%20%C3%BCber%20den%20Steuerfuss%202019.md) | Dekret über den Steuerfuss 2019 |  | 2019-01-01 | 2019-01-01 |
+| [331.7](331.7%20Dekret%20%C3%BCber%20den%20Steuerfuss%202020.md) | Dekret über den Steuerfuss 2020 |  | 2020-01-01 | 2020-01-01 |
 | [332](332%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20eines%20zweistufigen%20Instanzenzugs%E2%80%A6%20%28Staats-%20und%20direkte%20Bundessteuer%29.md) | Gesetz über die Einführung eines zweistufigen Instanzenzugs in Steuersachen (Staats- und direkte Bundessteuer) |  | 2006-03-01 | 2006-03-01 |
 | [334](334%20Gesetz%20%C3%BCber%20die%20Erbschafts-%20und%20die%20Schenkungssteuer.md) | Gesetz über die Erbschafts- und die Schenkungssteuer |  | 2003-08-01 | 2013-01-01 |
 | [334.11](334.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Erbschafts-%20und%20die%20Schenkungssteuer.md) | Verordnung zum Gesetz über die Erbschafts- und die Schenkungssteuer |  | 1994-04-12 | 2014-05-01 |
