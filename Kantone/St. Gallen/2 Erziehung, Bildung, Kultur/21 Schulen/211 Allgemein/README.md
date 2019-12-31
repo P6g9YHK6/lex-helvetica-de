@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [211.21](211.21%20Verordnung%20%C3%BCber%20den%20Schul%C3%A4rztlichen%20Dienst%20%28VS%C3%A4D%29.md) | Verordnung über den Schulärztlichen Dienst | VSäD | 2005-08-01 | 2005-08-01 |
+| [211.21](211.21%20Verordnung%20%C3%BCber%20den%20Schul%C3%A4rztlichen%20Dienst%20%28VS%C3%A4D%29.md) | Verordnung über den Schulärztlichen Dienst | VSäD | 2005-08-01 | 2020-01-01 ([SG 2019-040](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1877/pdf_file)) |
 | [211.3](211.3%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Grossratsbeschluss über den Beitritt zum Konkordat über die Schulkoordination |  | 1971-07-04 | 1971-07-04 |
 | [211.31](211.31%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1971-06-09 | 1971-06-09 |
 | [211.4](211.4%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Regierungsbeschlusses%20%C3%BCber%20den%20Beitritt%20des%20Kantons%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt des Kantons St.Gallen zur Interkantonalen Vereinbarung über die Harmonisierung der obligatorischen Schule |  | 2009-03-01 | 2009-03-01 |
