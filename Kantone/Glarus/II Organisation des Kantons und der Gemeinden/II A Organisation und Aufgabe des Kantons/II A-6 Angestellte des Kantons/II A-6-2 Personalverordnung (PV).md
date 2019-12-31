@@ -4,7 +4,7 @@ nr: "II A/6/2"
 title: "Personalverordnung"
 short: "PV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.6.2"
-version_date: "2017-08-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "2017-07-06"
 in_force_since: "2007-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PV)
 
-Vom 06.07.2017 (Stand 01.08.2017)
+Vom 06.07.2017 (Stand 01.01.2020)
 
 Der Regierungsrat,
 
@@ -1294,6 +1294,7 @@ erlässt:
 - a. Kilometerentschädigung für Dienstfahrten:
   - 1. mit dem Privatauto: 70 Rp./km;
   - 2. mit dem Motorrad: 35 Rp./km;
+  - 3. mit dem Elektro-Bike: 20 Rp./km;
 - b. pauschale Entschädigung für Wildhüter: Festlegung Departement Bau und Umwelt;
 - c. Kilometerentschädigung für Kreisforstingenieure: 80 Rp./km.
 
@@ -1331,3 +1332,4 @@ SBE 2017 12
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 06.07.2017 | 01.08.2017 | Erlass | Erstfassung | SBE 2017 12 |
+| 10.12.2019 | 01.01.2020 | Art. A1-1 Abs. 1, a., 3. | eingefügt | SBE 2019 39 |
