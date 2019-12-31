@@ -4,7 +4,7 @@ nr: "756"
 title: "Strassenverordnung"
 short: "StrV"
 link: "https://srl.lu.ch/app/de/texts_of_law/756"
-version_date: "2018-01-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "1996-01-19"
 in_force_since: "2004-04-01"
@@ -15,11 +15,11 @@ source_format: "lexwork"
 
 (StrV)
 
-vom 19.01.1996 (Stand 01.01.2018)
+vom 19.01.1996 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 61 Absätze 1 und 2 des Bundesgesetzes über die Nationalstrassen vom 8. März 1960[^preamble-1] sowie die §§ 2a, 7 Absatz 2, 8 Absatz 2, 25 Absätze 3 und 4, 26 Absätze 2 und 3, 52 Absatz 2, 56 Absatz 3, 60 Absatz 3, 65 Absatz 3, 66a Absatz 2b, 68 Absatz 2, 69 Absatz 1, 71b Absatz 2b, 72, 77 Absatz 3, 83a Absatz 2 und 91 Absatz 2 des Strassengesetzes vom 21. März 1995[^preamble-2],
+gestützt auf Artikel 61 Absätze 1 und 2 des Bundesgesetzes über die Nationalstrassen vom 8. März 1960[^preamble-1] sowie die §§ 2a, 7 Absatz 2, 8 Absatz 2, 25 Absätze 3 und 4, 26 Absätze 2 und 3, 52 Absatz 2, 56 Absatz 3, 60 Absatz 3, 65 Absatz 3, 66a Absatz 2b, 68 Absatz 2, 69 Absatz 1, 71b Absatz 2b, 72, 77 Absatz 3 und 91 Absatz 2 des Strassengesetzes vom 21. März 1995[^preamble-2],
 
 auf Antrag des Baudepartementes,
 
@@ -151,13 +151,7 @@ beschliesst:
 
 <sup>3</sup> Ein Staatsbeitrag wird nur ausgerichtet, wenn die Baukosten mindestens 20 000 Franken betragen.
 
-### § 8a Beiträge aus Schwerverkehrsabgabe und Verkehrssteuer <a id="art-8a"></a>
-
-<sup>1</sup> Die Anteile der Gemeinden aus der leistungsabhängigen Schwerverkehrsabgabe und aus der Verkehrssteuer nach § 83a Absatz 1b und d des Strassengesetzes werden zu drei Vierteln nach ihrer Einwohnerzahl und zu einem Viertel nach ihrer Fläche auf die Gemeinden aufgeteilt.
-
-<sup>2</sup> Als Einwohnerzahl der Gemeinden gilt die mittlere Wohnbevölkerung gemäss kantonaler Statistik. Als Fläche der Gemeinden gilt die Fläche gemäss amtlicher Vermessung.
-
-<sup>3</sup> Die Dienststelle Verkehr und Infrastruktur zahlt den Gemeinden ihre Anteile gestützt auf den von der zentralen Statistikstelle errechneten Teiler bis Ende März jenes Jahres aus, in dem der Bund dem Kanton den ihm zufallenden Anteil aus der leistungsabhängigen Schwerverkehrsabgabe des vorangehenden Rechnungsjahres zuweist.
+### § 8a … <a id="art-8a"></a>
 
 ## 6 Strassengenossenschaften
 
@@ -260,7 +254,7 @@ beschliesst:
 
 ### § 13b Bauliche Massnahmen innerhalb von Projektierungszonen <a id="art-13b"></a>
 
-<sup>1</sup> Für das Verfahren zur Bewilligung von baulichen Massnahmen innerhalb der Projektierungszonen finden die massgebenden kantonalen Vorschriften zur Bewilligung von Bauten und Anlagen im Planungs- und Baugesetz vom 7. März 1989[^art_13b-1], im Strassengesetz, im Weggesetz vom 23. Oktober 1990[^art_13b-2] oder im Wasserbaugesetz vom 30. Januar 1979[^art_13b-3] sinngemäss Anwendung. Gleiches gilt für die weiteren vom Bundesrat gestützt auf Artikel 15 Absatz 1 des Bundesgesetzes über die Nationalstrassen der Bewilligungspflicht unterstellten Verfügungen über das Grundeigentum.
+<sup>1</sup> Für das Verfahren zur Bewilligung von baulichen Massnahmen innerhalb der Projektierungszonen finden die massgebenden kantonalen Vorschriften zur Bewilligung von Bauten und Anlagen im Planungs- und Baugesetz vom 7. März 1989[^art_13b-1], im Strassengesetz, im Weggesetz vom 23. Oktober 1990[^art_13b-2] oder im Wasserbaugesetz vom 17. Juni 2019[^art_13b-3] sinngemäss Anwendung. Gleiches gilt für die weiteren vom Bundesrat gestützt auf Artikel 15 Absatz 1 des Bundesgesetzes über die Nationalstrassen der Bewilligungspflicht unterstellten Verfügungen über das Grundeigentum.
 
 <sup>2</sup> Bei widerrechtlichen baulichen Massnahmen innerhalb der Projektierungszonen sorgt die Behörde, die dafür nach den in Absatz 1 angeführten Erlassen jeweils zuständig ist, nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_13b-4] für die Wiederherstellung des rechtmässigen Zustandes.
 
@@ -370,3 +364,6 @@ K 1996 163 | G 1996 19
 | 20.10.2009 | 01.01.2010 | § 1a Abs. 3 | geändert | G 2009 309 |
 | 29.10.2013 | 01.01.2014 | § 5 Abs. 1, a. | geändert | G 2013 523 |
 | 26.09.2017 | 01.01.2018 | § 1 Abs. 5 | eingefügt | G 2017-097 |
+| 15.10.2019 | 01.01.2020 | Ingress | geändert | G 2019-045 |
+| 15.10.2019 | 01.01.2020 | § 8a | aufgehoben | G 2019-045 |
+| 15.10.2019 | 01.01.2020 | § 13b Abs. 1 | geändert | G 2019-044 |
