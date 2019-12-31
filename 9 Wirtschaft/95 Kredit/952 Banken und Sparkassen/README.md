@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [952.0](952.0%20Bundesgesetz%20%C3%BCber%20die%20Banken%20und%20Sparkassen%20%28Bankengesetz%2C%20BankG%29.md) | Bundesgesetz vom 8. November 1934 über die Banken und Sparkassen (Bankengesetz, BankG) | BankG | 1935-03-01 | 2019-01-01 ([AS 2018 3263](https://fedlex.data.admin.ch/eli/oc/2018/527)) |
+| [952.0](952.0%20Bundesgesetz%20%C3%BCber%20die%20Banken%20und%20Sparkassen%20%28Bankengesetz%2C%20BankG%29.md) | Bundesgesetz vom 8. November 1934 über die Banken und Sparkassen (Bankengesetz, BankG) | BankG | 1935-03-01 | 2020-01-01 ([RU 1971 1960](https://fedlex.data.admin.ch/eli/oc/1971/__1960)) |
 | [952.02](952.02%20Verordnung%20%C3%BCber%20die%20Banken%20und%20Sparkassen%20%28Bankenverordnung%2C%20BankV%29.md) | Verordnung vom 30. April 2014 über die Banken und Sparkassen (Bankenverordnung, BankV) | BankV | 2015-01-01 | 2020-01-01 ([AS 2019 4459](https://fedlex.data.admin.ch/eli/oc/2019/759)) |
 | [952.024.1](952.024.1%20Verordnung%20der%20Eidgen%C3%B6ssischen%20Finanzmarktaufsicht%20%C3%BCber%20die%20Rechnungslegung%E2%80%A6.md) | Verordnung vom 31. Oktober 2019 der Eidgenössischen Finanzmarktaufsicht über die Rechnungslegung (Rechnungslegungsverordnung-FINMA, RelV-FINMA) | RelV-FINMA | 2020-01-01 | 2020-01-01 ([AS 2019 4589](https://fedlex.data.admin.ch/eli/oc/2019/760)) |
 | [952.03](952.03%20Verordnung%20%C3%BCber%20die%20Eigenmittel%20und%20Risikoverteilung%20der%20Banken%E2%80%A6%20%28Eigenmittelverordnung%2C%20ERV%29.md) | Verordnung vom 1. Juni 2012 über die Eigenmittel und Risikoverteilung der Banken und Wertpapierhäuser (Eigenmittelverordnung, ERV) | ERV | 2013-01-01 | 2020-01-01 ([AS 2019 4623](https://fedlex.data.admin.ch/eli/oc/2019/761)) |
