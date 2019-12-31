@@ -4,7 +4,7 @@ nr: "VII E/1/3/1"
 title: "Verordnung über den Vollzug der Verordnung über den Energiefonds"
 short: "Energiefondsvollzugsverordnung, VV Enf"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-E.1.3.1"
-version_date: "2019-01-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "2018-03-06"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Energiefondsvollzugsverordnung, VV Enf)
 
-Vom 06.03.2018 (Stand 01.01.2019)
+Vom 06.03.2018 (Stand 01.01.2020)
 
 Der Regierungsrat,
 
@@ -132,7 +132,10 @@ erlässt:
 
 <sup>3</sup> Im Rahmen der Beratung ist der Gebäudeenergieausweis der Kantone (GEAK plus) zu erstellen.
 
-<sup>4</sup> Für die Impulsberatung Heizungsersatz wird ein Förderbeitrag gewährt.
+<sup>4</sup> Ein Förderbeitrag wird gewährt für:
+
+- a. die Impulsberatung Heizungsersatz;
+- b. die Beratung «makeheatsimple».
 
 ### Art. 18 Energieeffizienz Beleuchtung <a id="art-18"></a>
 
@@ -148,9 +151,9 @@ SBE 2018 04
 
 ## Anhänge
 
-- [Anhang A1: Anhang_A1](https://gesetze.gl.ch/api/annex_document_dictionaries/210)
-- [Anhang A2: Anhang_A2](https://gesetze.gl.ch/api/annex_document_dictionaries/211)
-- [Anhang A3: Anhang_A3](https://gesetze.gl.ch/api/annex_document_dictionaries/212)
+- [Anhang A1: Anhang_A1](https://gesetze.gl.ch/api/annex_document_dictionaries/256)
+- [Anhang A2: Anhang_A2](https://gesetze.gl.ch/api/annex_document_dictionaries/257)
+- [Anhang A3: Anhang_A3](https://gesetze.gl.ch/api/annex_document_dictionaries/258)
 
 ## Änderungstabelle - Nach Beschluss
 
@@ -161,3 +164,8 @@ SBE 2018 04
 | 11.12.2018 | 01.01.2019 | Art. 17 Abs. 4 | eingefügt | SBE 2018 48 |
 | 11.12.2018 | 01.01.2019 | Anhang A1 | Inhalt geändert | SBE 2018 48 |
 | 11.12.2018 | 01.01.2019 | Anhang A3 | Inhalt geändert | SBE 2018 48 |
+| 17.12.2019 | 01.01.2020 | Art. 17 Abs. 4 | geändert | SBE 2019 40 |
+| 17.12.2019 | 01.01.2020 | Art. 17 Abs. 4, a. | eingefügt | SBE 2019 40 |
+| 17.12.2019 | 01.01.2020 | Art. 17 Abs. 4, b. | eingefügt | SBE 2019 40 |
+| 17.12.2019 | 01.01.2020 | Anhang A2 | Inhalt geändert | SBE 2019 40 |
+| 17.12.2019 | 01.01.2020 | Anhang A3 | Inhalt geändert | SBE 2019 40 |
