@@ -4,7 +4,7 @@ nr: "10"
 title: "Stimmrechtsgesetz"
 short: "StRG"
 link: "https://srl.lu.ch/app/de/texts_of_law/10"
-version_date: "2018-01-01"
+version_date: "2020-01-01"
 type: "Gesetz"
 adopted: "1988-10-25"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (StRG)
 
-vom 25.10.1988 (Stand 01.01.2018)
+vom 25.10.1988 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -1758,7 +1758,7 @@ K 1988 1430 | 1765 | G 1988 251
 
 ## Anhänge
 
-- [Anhang 1: Zuteilung der Gemeinden zu den Wahlkreisen (§ 95)](https://srl.lu.ch/api/annex_document_dictionaries/978)
+- [Anhang 1: Zuteilung der Gemeinden zu den Wahlkreisen (§ 95)](https://srl.lu.ch/api/annex_document_dictionaries/2316)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -2018,3 +2018,4 @@ K 1988 1430 | 1765 | G 1988 251
 | 20.06.2016 | 01.01.2018 | § 38 Abs. 2, a. | geändert | G 2016 173 |
 | 20.06.2016 | 01.01.2018 | § 118 Abs. 1 | geändert | G 2016 173 |
 | 12.12.2016 | 01.07.2017 | § 16 Abs. 1, a., 2. | geändert | G 2017-017 |
+| 18.06.2019 | 01.01.2020 | Anhang 1 | Inhalt geändert | K 2019 2018 |
