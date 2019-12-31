@@ -4,7 +4,7 @@ nr: "647"
 title: "Gesetz über die Grundstückgewinnsteuer"
 short: "GGStG"
 link: "https://srl.lu.ch/app/de/texts_of_law/647"
-version_date: "2014-07-01"
+version_date: "2020-01-01"
 type: "Gesetz"
 adopted: "1961-10-31"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GGStG)
 
-vom 31.10.1961 (Stand 01.07.2014)
+vom 31.10.1961 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -437,7 +437,7 @@ beschliesst:
 
 ### § 49 Aufteilung <a id="art-49"></a>
 
-<sup>1</sup> Der Steuerertrag, einschliesslich der Bussen, geht zur einen Hälfte an die Einwohnergemeinde und zur andern an den Kanton.
+<sup>1</sup> Der Steuerertrag, einschliesslich der Bussen, fällt zu 70 Prozent an den Kanton und zu 30 Prozent an die Einwohnergemeinde, in welcher das Grundstück liegt.
 
 <sup>2</sup> Die Einwohnergemeinde, welche die Veranlagung und den Bezug vornimmt, erhält eine vom Regierungsrat festzulegende Veranlagungs- und Inkassoprovision.
 
@@ -589,3 +589,4 @@ G XVI 186
 | 09.03.2009 | 01.01.2010 | § 5 Abs. 1, 3. | eingefügt | G 2009 321 |
 | 09.03.2009 | 01.01.2010 | § 13 Abs. 1, 4. | aufgehoben | G 2009 321 |
 | 17.06.2013 | 01.07.2014 | § 28 Abs. 2 | geändert | G 2014 41 |
+| 18.02.2019 | 01.01.2020 | § 49 Abs. 1 | geändert | G 2019-017 |

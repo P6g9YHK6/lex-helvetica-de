@@ -4,7 +4,7 @@ nr: "755"
 title: "Strassengesetz"
 short: "StrG"
 link: "https://srl.lu.ch/app/de/texts_of_law/755"
-version_date: "2019-01-01"
+version_date: "2020-01-01"
 type: "Gesetz"
 adopted: "1995-03-21"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (StrG)
 
-vom 21.03.1995 (Stand 01.01.2019)
+vom 21.03.1995 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -780,7 +780,7 @@ beschliesst:
   - 3. die Grünpflege,
 - b. bei den Gemeindestrassen die Gemeinde,
 - c. bei den Güterstrassen die Strassengenossenschaft,
-- d. bei Privatstrassen die Grundeigentümer.
+- d. bei Privatstrassen die interessierten Grundeigentümer.
 
 <sup>2</sup> Der Unterhalt der Kantonsstrassen kann durch öffentlich-rechtlichen Vertrag an die Gemeinde übertragen werden. Sie wird für ihre Aufwendungen vom Staat entschädigt, soweit sie nicht unterhaltspflichtig im Sinn des Absatzes 1a ist.
 
@@ -837,14 +837,14 @@ beschliesst:
 <sup>1</sup> Die Gemeinden verwenden für den Bau der Gemeindestrassen und Wege, einschliesslich der strassenbedingten Schutzmassnahmen, unter anderem folgende Mittel:
 
 - a. die werkgebundenen Beiträge des Bundes nach dem Bundesgesetz über die Verwendung der zweckgebundenen Mineralölsteuer,
-- b. 10 Prozent des dem Kanton zufallenden Anteils aus der leistungsabhängigen Schwerverkehrsabgabe nach dem Bundesgesetz über eine leistungsabhängige Schwerverkehrsabgabe,
+- b. …
 - c. die Programmbeiträge des Bundes aus dem Infrastrukturfonds an die Kosten für Massnahmen zur Verbesserung der Verkehrsinfrastruktur in Städten und Agglomerationen nach dem Bundesgesetz über den Infrastrukturfonds für den Agglomerationsverkehr, das Nationalstrassennetz sowie Hauptstrassen in Berggebieten und Randregionen; der Regierungsrat oder, ab 3 Millionen Franken, der Kantonsrat legt den jeweiligen Beitrag fest, der dem Investitionskredit gemäss § 83 Absatz 2 zur Finanzierung der im Agglomerationsprogramm enthaltenen Gemeindestrassenbauvorhaben entnommen wird,
-- d. 10 Prozent der aus den Verkehrssteuern resultierenden Einnahmen nach dem Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes,
+- d. …
 - e. die Leistungen des Kantons, von Nachbargemeinden und Privaten gemäss diesem Gesetz.
 
-<sup>2</sup> Die Aufteilung der Mittel gemäss den Unterabsätzen 1b und d auf die Gemeinden richtet sich nach deren Einwohnerzahl und deren Fläche. Der Regierungsrat regelt das Nähere.
+<sup>2</sup> …
 
-<sup>3</sup> Die Gemeinden verwenden für den Unterhalt der Gemeindestrassen und Wege unter anderem die in Absatz 1b, d und e genannten Mittel.
+<sup>3</sup> Die Gemeinden verwenden für den Unterhalt der Gemeindestrassen und Wege unter anderem die in Absatz 1e genannten Mittel.
 
 ### § 83b … <a id="art-83b"></a>
 
@@ -1229,3 +1229,8 @@ K 1995 949 | G 1995 207
 | 30.10.2017 | 01.02.2018 | § 96 Abs. 2 | geändert | G 2018-005 |
 | 30.10.2017 | 01.02.2018 | § 96 Abs. 3 | aufgehoben | G 2018-005 |
 | 04.12.2017 | 01.01.2019 | § 26 Abs. 1 | geändert | G 2018-055 |
+| 18.02.2019 | 01.01.2020 | § 80 Abs. 1, d. | geändert | G 2019-017 |
+| 18.02.2019 | 01.01.2020 | § 83a Abs. 1, b. | aufgehoben | G 2019-017 |
+| 18.02.2019 | 01.01.2020 | § 83a Abs. 1, d. | aufgehoben | G 2019-017 |
+| 18.02.2019 | 01.01.2020 | § 83a Abs. 2 | aufgehoben | G 2019-017 |
+| 18.02.2019 | 01.01.2020 | § 83a Abs. 3 | geändert | G 2019-017 |

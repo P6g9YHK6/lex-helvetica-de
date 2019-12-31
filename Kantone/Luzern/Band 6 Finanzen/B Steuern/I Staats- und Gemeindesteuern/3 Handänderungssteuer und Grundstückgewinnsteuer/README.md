@@ -8,8 +8,8 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [645](645%20Gesetz%20%C3%BCber%20die%20Hand%C3%A4nderungssteuer%20%28HStG%29.md) | Gesetz über die Handänderungssteuer | HStG | 2005-01-01 | 2018-01-01 ([LU 2017-035](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2147/pdf_file)) |
-| [647](647%20Gesetz%20%C3%BCber%20die%20Grundst%C3%BCckgewinnsteuer%20%28GGStG%29.md) | Gesetz über die Grundstückgewinnsteuer | GGStG | 2005-01-01 | 2014-07-01 ([LU 2014-12](https://srl.lu.ch/api/de/change_documents/file_dictionaries/601/pdf_file)) |
+| [645](645%20Gesetz%20%C3%BCber%20die%20Hand%C3%A4nderungssteuer%20%28HStG%29.md) | Gesetz über die Handänderungssteuer | HStG | 2005-01-01 | 2020-01-01 ([LU 2019-017](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2359/pdf_file)) |
+| [647](647%20Gesetz%20%C3%BCber%20die%20Grundst%C3%BCckgewinnsteuer%20%28GGStG%29.md) | Gesetz über die Grundstückgewinnsteuer | GGStG | 2005-01-01 | 2020-01-01 ([LU 2019-017](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2359/pdf_file)) |
 | [820](820%20Reglement%20%C3%BCber%20die%20Organisation%20des%20Luzerner%20Kantonsspitals%20%28Spitalverordnung%29.md) | Reglement über die Organisation des Luzerner Kantonsspitals | Spitalverordnung | 2006-04-01 | 2012-01-01 |
 | [822](822%20Reglement%20%C3%BCber%20die%20Organisation%20der%20Luzerner%20Psychiatrie.md) | Reglement über die Organisation der Luzerner Psychiatrie |  | 2008-01-01 | 2017-07-01 |
 | [820a](820a%20Personalreglement%20f%C3%BCr%20das%20Luzerner%20Kantonsspital%20%28Personalreglement%20LUKS%29.md) | Personalreglement für das Luzerner Kantonsspital | Personalreglement LUKS | 2005-01-01 | 2017-07-01 |
