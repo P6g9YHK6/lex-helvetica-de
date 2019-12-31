@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [691.11](691.11%20Verordnung%20%C3%BCber%20die%20Weiterbildung%20Basel-Landschaft%20%28WeBiV%20BL%29.md) | Verordnung über die Weiterbildung Basel-Landschaft | WeBiV BL | 2017-11-01 | 2017-11-01 ([BL 2017.069](https://bl.clex.ch/api/de/change_documents/file_dictionaries/400/pdf_file)) |
+| [691.11](691.11%20Verordnung%20%C3%BCber%20die%20Allgemeine%20Weiterbildung%20Basel-Landschaft%20%28AWeBiV%20BL%29.md) | Verordnung über die Allgemeine Weiterbildung Basel-Landschaft | AWeBiV BL | 2017-11-01 | 2020-01-01 ([BL 2020.011](https://bl.clex.ch/api/de/change_documents/file_dictionaries/623/pdf_file)) |
