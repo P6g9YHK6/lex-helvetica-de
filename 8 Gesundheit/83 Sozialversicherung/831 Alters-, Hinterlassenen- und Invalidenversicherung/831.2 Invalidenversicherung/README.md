@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [831.20](831.20%20Bundesgesetz%20%C3%BCber%20die%20Invalidenversicherung%20%28IVG%29.md) | Bundesgesetz vom 19. Juni 1959 über die Invalidenversicherung (IVG) | IVG | 1959-10-15 | 2019-01-01 ([AS 2017 7563](https://fedlex.data.admin.ch/eli/oc/2017/820)) |
+| [831.20](831.20%20Bundesgesetz%20%C3%BCber%20die%20Invalidenversicherung%20%28IVG%29.md) | Bundesgesetz vom 19. Juni 1959 über die Invalidenversicherung (IVG) | IVG | 1959-10-15 | 2020-01-01 ([AS 2019 1749](https://fedlex.data.admin.ch/eli/oc/2019/323)) |
 | [831.201](831.201%20Verordnung%20%C3%BCber%20die%20Invalidenversicherung%20%28IVV%29.md) | Verordnung vom 17. Januar 1961 über die Invalidenversicherung (IVV) | IVV | 1961-01-01 | 2019-01-01 ([AS 2018 3533](https://fedlex.data.admin.ch/eli/oc/2018/576)) |
 | [831.201.26](831.201.26%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Zulassung%20von%20P%C3%A4dakustikern%20und%20P%C3%A4dakustikerinnen.md) | Verordnung des EDI vom 25. Mai 2011 über die Zulassung von Pädakustikern und Pädakustikerinnen |  | 2011-07-01 | 2011-07-01 ([AS 2011 2661](https://fedlex.data.admin.ch/eli/oc/2011/368)) |
 | [831.201.7](831.201.7%20Verordnung%20des%20BSV%20%C3%BCber%20Pilotversuche%20nach%20dem%20Bundesgesetz%20%C3%BCber%20die%20Invalidenversicherung.md) | Verordnung des BSV vom 9. Juni 2008 über Pilotversuche nach dem Bundesgesetz über die Invalidenversicherung |  | 2008-07-01 | 2008-07-01 ([AS 2008 2905](https://fedlex.data.admin.ch/eli/oc/2008/399)) |
