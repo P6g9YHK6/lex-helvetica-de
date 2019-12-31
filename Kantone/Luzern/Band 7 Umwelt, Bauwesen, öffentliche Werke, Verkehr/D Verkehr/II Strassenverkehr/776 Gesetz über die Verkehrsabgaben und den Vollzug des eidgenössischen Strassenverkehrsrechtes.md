@@ -3,7 +3,7 @@ canton: "LU"
 nr: "776"
 title: "Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes"
 link: "https://srl.lu.ch/app/de/texts_of_law/776"
-version_date: "2017-03-01"
+version_date: "2020-01-01"
 type: "Gesetz"
 adopted: "1994-03-15"
 in_force_since: "2002-05-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes
 
-vom 15.03.1994 (Stand 01.03.2017)
+vom 15.03.1994 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -77,7 +77,7 @@ beschliesst:
 
 ### § 9 Verwendung des Steuerertrags <a id="art-9"></a>
 
-<sup>1</sup> Die Einnahmen aus den Verkehrssteuern sind, nach Abzug eines Prozentes für die Aufwendungen des Steuereinzugs durch das Strassenverkehrsamt, zu 75 Prozent für die Strassenaufwendungen des Kantons und der Gemeinden gemäss den §§ 83 und 83a des Strassengesetzes[^art_9-1] und zu 25 Prozent für die kantonalen Aufwendungen für den öffentlichen Personenverkehr und den Schienengüterverkehr gemäss § 26 des Gesetzes über den öffentlichen Verkehr[^art_9-2] zu verwenden.
+<sup>1</sup> Die Einnahmen aus den Verkehrssteuern sind, nach Abzug eines Prozentes für die Aufwendungen des Steuereinzugs durch das Strassenverkehrsamt, zu 65 Prozent für die Strassenaufwendungen des Kantons gemäss § 83 des Strassengesetzes[^art_9-1] und zu 35 Prozent für die kantonalen Aufwendungen für den öffentlichen Personenverkehr und den Schienengüterverkehr gemäss § 26 des Gesetzes über den öffentlichen Verkehr[^art_9-2] zu verwenden.
 
 [^art_9-1]: SRL Nr. [755](https://srl.lu.ch/data/755/de)
 [^art_9-2]: SRL Nr. [775](https://srl.lu.ch/data/775/de)
@@ -391,3 +391,4 @@ K 1994 705 | G 1994 81
 | 12.12.2016 | 01.03.2017 | § 16 Abs. 1, d. | geändert | G 2017-022 |
 | 12.12.2016 | 01.03.2017 | § 17 Abs. 2 | geändert | G 2017-022 |
 | 12.12.2016 | 01.03.2017 | § 18 Abs. 1 | geändert | G 2017-022 |
+| 18.02.2019 | 01.01.2020 | § 9 Abs. 1 | geändert | G 2019-017 |
