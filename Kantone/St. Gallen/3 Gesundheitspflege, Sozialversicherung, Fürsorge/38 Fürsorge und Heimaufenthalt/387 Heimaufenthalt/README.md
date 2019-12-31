@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [387.21](387.21%20Verordnung%20zur%20Interkantonalen%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%20IVSE.md) | Verordnung zur Interkantonalen Vereinbarung für soziale Einrichtungen IVSE |  | 1999-07-01 | 2015-01-01 ([SG 2015-037](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1533/pdf_file)) |
+| [387.21](387.21%20Verordnung%20zur%20Interkantonalen%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%20IVSE.md) | Verordnung zur Interkantonalen Vereinbarung für soziale Einrichtungen IVSE |  | 1999-07-01 | 2020-01-01 ([SG 2019-058](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1901/pdf_file)) |
