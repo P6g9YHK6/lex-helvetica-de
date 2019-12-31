@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -13,7 +13,6 @@
 | [741.011](741.011%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Strassenverkehr%20%28Kantonale%20Strassenverkehrsverordnung%29.md) | Verordnung zum Bundesgesetz über den Strassenverkehr | Kantonale Strassenverkehrsverordnung | 2001-01-01 | 2016-07-01 |
 | [741.012](741.012%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Strassenverkehr.md) | Verordnung über die Gebühren im Strassenverkehr |  | 2006-01-01 | 2015-07-01 |
 | [741.013](741.013%20Vereinbarung%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20Schaffhausen%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Polizeidienste%20auf%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Zürich und Schaffhausen über die Ausübung der Polizeidienste auf der Nationalstrasse 4 (N4), Schaffhausen-Winterthur, Abschnitt Flurlingen |  | 1996-08-15 | 2001-01-01 |
-| [741.031](741.031%20Verordnung%20%C3%BCber%20Ordnungsbussen%20im%20Strassenverkehr.md) | Verordnung über Ordnungsbussen im Strassenverkehr |  | 2001-01-01 | 2001-01-01 |
 | [741.100](741.100%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Strassenverkehr.md) | Einführungsgesetz zum Bundesgesetz über den Strassenverkehr |  | 2004-09-01 | 2004-09-01 |
 | [743.100](743.100%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20des%20%C3%B6ffentlichen%20Verkehrs.md) | Gesetz über die Förderung des öffentlichen Verkehrs |  | 2006-01-01 | 2011-11-01 |
 | [743.101](743.101%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20des%20%C3%B6ffentlichen%20Verkehrs.md) | Verordnung zum Gesetz über die Förderung des öffentlichen Verkehrs |  | 2006-01-01 | 2006-01-01 |
