@@ -4,7 +4,7 @@ nr: "955"
 title: "Gewerbepolizeigesetz"
 short: "GPG"
 link: "https://srl.lu.ch/app/de/texts_of_law/955"
-version_date: "2011-01-01"
+version_date: "2020-01-01"
 type: "Gesetz"
 adopted: "1995-01-23"
 in_force_since: "2005-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GPG)
 
-vom 23.01.1995 (Stand 01.01.2011)
+vom 23.01.1995 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -38,7 +38,8 @@ beschliesst:
 - e. das Betreiben von Geschicklichkeitsspielgeräten[^art_1-1] und
 - f. den Vollzug der bundesrechtlichen Bestimmungen über die Preisbekanntgabe, den Konsumkredit und das Gewerbe der Reisenden,
 - g. das gewerbsmässige Einziehen von Forderungen für Dritte,
-- h. die Abgabe für Kursäle.
+- h. die Abgabe für Kursäle,
+- i. das Sexgewerbe.
 
 [^art_1-1]: Gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33), wurden in den §§ 1, 24, 26 und 27 die Bezeichnungen «Unterhaltungsgerät» beziehungsweise «Spielgerät» durch die Bezeichnung «Geschicklichkeitsspielgerät» ersetzt.
 
@@ -156,6 +157,8 @@ beschliesst:
 
 <sup>1</sup> Die Luzerner Polizei[^art_20-1] vollzieht die bundesrechtlichen Vorschriften über die Bekanntgabe von Preisen.
 
+<sup>2</sup> Sie erhebt bei Widerhandlungen gegen die bundesrechtlichen Vorschriften, die sie bei ihrer Tätigkeit feststellt und auf welche das Ordnungsbussenverfahren angewendet wird, Ordnungsbussen.
+
 [^art_20-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde in den §§ 20, 20a, 20b, 23, 29, 29a, 31 und 33 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 
 ### § 20a Konsumkredit <a id="art-20a"></a>
@@ -170,6 +173,8 @@ beschliesst:
 
 <sup>1</sup> Die Luzerner Polizei ist zuständig für den Vollzug der bundesrechtlichen Vorschriften über das Gewerbe der Reisenden.
 
+<sup>2</sup> Sie erhebt bei Widerhandlungen gegen die bundesrechtlichen Vorschriften, die sie bei ihrer Tätigkeit feststellt und auf welche das Ordnungsbussenverfahren angewendet wird, Ordnungsbussen.
+
 ## 9 Abgaben
 
 ### § 21 Gebühren <a id="art-21"></a>
@@ -179,6 +184,8 @@ beschliesst:
 <sup>2</sup> Die Gebühr bemisst sich nach dem Aufwand und nach dem Interesse.
 
 <sup>3</sup> Sie beträgt mindestens 50 und maximal 6000 Franken.
+
+<sup>4</sup> Die Gebühren für Bewilligungen im Sexgewerbe richten sich nach § 29j.
 
 ### § 22 Sondersteuer <a id="art-22"></a>
 
@@ -268,6 +275,8 @@ beschliesst:
 
 <sup>2</sup> Die Bewilligung kann auch entzogen werden, wenn die Voraussetzungen für den Entzug durch Hilfspersonen oder Angestellte erfüllt werden.
 
+<sup>3</sup> Der Entzug von Bewilligungen im Sexgewerbe richtet sich nach § 29h Absatz 3.
+
 ### § 29 Vollzug <a id="art-29"></a>
 
 <sup>1</sup> Die Luzerner Polizei vollzieht dieses Gesetz.
@@ -286,6 +295,97 @@ beschliesst:
 
 <sup>3</sup> In leichten Fällen kann eine Verwarnung ausgesprochen werden.
 
+## 11a Sexgewerbe
+
+### § 29b Bewilligungspflicht <a id="art-29b"></a>
+
+<sup>1</sup> Wer in Räumlichkeiten Sexarbeit anbietet oder Räumlichkeiten für Sexarbeit zur Verfügung stellt, bedarf einer Bewilligung der zuständigen Behörde. Vorbehalten bleiben die Ausnahmen nach § 29c.
+
+<sup>2</sup> Die Bewilligung wird auf die für die Betriebsführung verantwortliche natürliche Person ausgestellt. Wenn keine solche vorhanden ist, tritt die im Mietvertrag als Mieter oder Mieterin bezeichnete Person an deren Stelle. Sind mehrere Personen im Mietvertrag als Mieterinnen oder Mieter bezeichnet, wird die Bewilligung auf den Vermieter oder die Vermieterin der Räumlichkeiten ausgestellt. Gilt für den Vermieter oder die Vermieterin die Ausnahmeregelung nach § 29c, so benötigt der Eigentümer oder die Eigentümerin der Räumlichkeiten eine Bewilligung, sofern für diese nicht ebenfalls eine Ausnahme nach § 29c besteht.
+
+<sup>3</sup> Die räumliche Veränderung, die Vergrösserung oder Verkleinerung sowie die örtliche Verlegung des Sexbetriebs sind ebenfalls bewilligungspflichtig.
+
+### § 29c Ausnahmen von der Bewilligungspflicht <a id="art-29c"></a>
+
+<sup>1</sup> Keine Bewilligung ist erforderlich, wenn höchstens zwei Sexarbeiterinnen oder -arbeiter in derselben Wohneinheit Sexarbeit anbieten.
+
+<sup>2</sup> Ebenfalls keiner Bewilligung bedarf, wer nur eine Wohneinheit höchstens zwei Sexarbeiterinnen oder -arbeitern für Sexarbeit zur Verfügung stellt.
+
+<sup>3</sup> Ein Wechsel der Sexarbeiterinnen und -arbeiter in solchen Wohneinheiten ist frühestens nach einem Monat zulässig.
+
+### § 29d Inhalt und Umfang der Bewilligung <a id="art-29d"></a>
+
+<sup>1</sup> Die Bewilligung kann an Auflagen und Bedingungen geknüpft werden.
+
+<sup>2</sup> Sie ist nicht übertragbar.
+
+<sup>3</sup> Die Bewilligungen nach dem Gastgewerbegesetz vom 15. September 1997[^art_29d-1] bleiben vorbehalten.
+
+[^art_29d-1]: SRL Nr. [980](https://srl.lu.ch/data/980/de)
+
+### § 29e Bewilligungsvoraussetzungen <a id="art-29e"></a>
+
+<sup>1</sup> Die Bewilligung wird erteilt, wenn die gesuchstellende Person
+
+- a. handlungsfähig ist,
+- b. über eine Aufenthaltsberechtigung mit Berechtigung zur Erwerbstätigkeit verfügt,
+- c. Gewähr für die einwandfreie Führung des Betriebs bietet, namentlich für die Einhaltung der Ausländergesetzgebung, der Steuergesetzgebung und der sozialversicherungsrechtlichen Bestimmungen, und
+- d. in den letzten fünf Jahren vor Bewilligungserteilung nicht wegen Verbrechen oder Vergehen im Zusammenhang mit der Sexarbeit – wie Menschenhandel oder Förderung der Prostitution – bestraft worden ist.
+
+<sup>2</sup> Eine Bewilligung wird nur erteilt, wenn in den Räumen und Einrichtungen die bau- und feuerpolizeilichen Anforderungen, abgestuft nach Betriebsgrösse, sowie die betrieblichen Mindeststandards eingehalten werden. Der Regierungsrat regelt das Nähere.
+
+### § 29f Pflichten der Bewilligungsinhaberinnen und -inhaber <a id="art-29f"></a>
+
+<sup>1</sup> Bewilligungsinhaberinnen und -inhaber sind zur Aufrechterhaltung von Ruhe und Ordnung im Betrieb und in dessen unmittelbarer Umgebung, zur Wahrung der Selbstbestimmungsrechte der Sexarbeiterinnen und -arbeiter, zur Einhaltung der Ausländergesetzgebung, der Steuergesetzgebung und der sozialversicherungsrechtlichen Bestimmungen sowie der betrieblichen Mindeststandards verpflichtet.
+
+<sup>2</sup> Sie haben sicherzustellen, dass nur volljährige Sexarbeiterinnen und -arbeiter, die über eine Aufenthaltsberechtigung mit Berechtigung zur Erwerbstätigkeit verfügen, im Betrieb arbeiten.
+
+<sup>3</sup> Kundinnen und Kunden, die gegen den Willen des Sexarbeiters oder der Sexarbeiterin ungeschützte sexuelle Handlungen mit erhöhten Gesundheitsrisiken verlangen, sind auf Verlangen des Sexarbeiters oder der Sexarbeiterin aus dem Betrieb wegzuweisen.
+
+### § 29g Kontrolle <a id="art-29g"></a>
+
+<sup>1</sup> Die zuständige Behörde kontrolliert, ob die Betriebe vorschriftsgemäss geführt und die Ausländergesetzgebung, die Steuergesetzgebung und die sozialversicherungsrechtlichen Bestimmungen sowie die betrieblichen Mindeststandards eingehalten werden.
+
+<sup>2</sup> Sie ist befugt, die Betriebsräumlichkeiten und die sich darin aufhaltenden Personen zu kontrollieren. Die Kontrollen dürfen weder verhindert noch erschwert werden.
+
+<sup>3</sup> Bei begründetem Verdacht, dass in Räumlichkeiten unbewilligte Sexarbeit angeboten wird, gilt Absatz 2 sinngemäss.
+
+### § 29h Geltungsdauer der Bewilligung <a id="art-29h"></a>
+
+<sup>1</sup> Die Bewilligung gilt fünf Jahre. Sie kann auf Gesuch hin um jeweils fünf weitere Jahre verlängert werden.
+
+<sup>2</sup> Die Bewilligung erlischt von Gesetzes wegen beim Verzicht oder beim Tod des Bewilligungsinhabers oder der Bewilligungsinhaberin und wenn die Betriebsräume nicht mehr für die Sexarbeit benutzt werden.
+
+<sup>3</sup> Die Bewilligung kann entzogen werden, wenn
+
+- a. die Bewilligungsvoraussetzungen nicht mehr erfüllt sind,
+- b. der Bewilligungsinhaber oder die Bewilligungsinhaberin wegen Verbrechen oder Vergehen im Zusammenhang mit der Sexarbeit bestraft worden ist,
+- c. der Bewilligungsinhaber oder die Bewilligungsinhaberin wiederholt gegen die Pflichten gemäss § 29f verstossen hat.
+
+<sup>4</sup> In dringenden Fällen können vorsorgliche Massnahmen angeordnet werden.
+
+### § 29i Datenbearbeitung <a id="art-29i"></a>
+
+<sup>1</sup> Die im Zusammenhang mit dem Vollzug der Bestimmungen über das Sexgewerbe erhobenen Personendaten werden in einer Datensammlung aufbewahrt, die von den übrigen polizeilichen Datensammlungen getrennt ist. Auf die Datensammlung haben einzig die Angehörigen der Fachgruppe Sexualdelikte und die Dienstchefinnen und -chefs der Kriminalpolizei, die Staatsanwaltschaft sowie die mit der Bewilligung betrauten Personen Zugriff.
+
+<sup>2</sup> Die Daten dürfen nur zur Administration von Bewilligungen, zur Strafverfolgung und zur Verhinderung von Schwarzarbeit eingesehen werden.
+
+<sup>3</sup> Die Bewilligungsdaten sind spätestens nach sieben Jahren seit der Bewilligungserteilung zu löschen, soweit sie nicht für ein Strafverfahren beigezogen wurden oder die Bewilligung nicht verlängert wurde.
+
+<sup>4</sup> Im Übrigen kommen die Bestimmungen des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990[^art_29i-1] zur Anwendung.
+
+[^art_29i-1]: SRL Nr. [38](https://srl.lu.ch/data/38/de)
+
+### § 29j Gebühren <a id="art-29j"></a>
+
+<sup>1</sup> Die zuständige Behörde erhebt eine nach Betriebsgrösse abgestufte Gebühr für die Erteilung, die Verweigerung und den Entzug der Bewilligung.
+
+<sup>2</sup> Die Gebühr beträgt mindestens 200 und maximal 4000 Franken. Sie hat kostendeckend zu sein.
+
+<sup>3</sup> Im Übrigen sind für die Gebühren die Bestimmungen des Gebührengesetzes vom 14. September 1993[^art_29j-1] anwendbar.
+
+[^art_29j-1]: SRL Nr. [680](https://srl.lu.ch/data/680/de)
+
 ## 12 Rechtsschutz
 
 ### § 30 Rechtsmittel <a id="art-30"></a>
@@ -298,10 +398,10 @@ beschliesst:
 
 ### § 31 Strafen <a id="art-31"></a>
 
-<sup>1</sup> Mit Busse bis 20'000 Franken wird bestraft, wer vorsätzlich oder fahrlässig
+<sup>1</sup> Mit Busse bis 20 000 Franken wird bestraft, wer vorsätzlich oder fahrlässig
 
 - a. unvollständige, unwahre oder irreführende Angaben macht, um in den Besitz einer Bewilligung zu gelangen,
-- b. ohne Bewilligung eine nach diesem Gesetz bewilligungspflichtige Tätigkeit ausübt (§§ 9, 10, 15, 16, 20a, 23 Abs. 1),
+- b. ohne Bewilligung eine nach diesem Gesetz bewilligungspflichtige Tätigkeit ausübt (§§ 9, 10, 15, 16, 20a, 23 Abs. 1, 29b),
 - c. Bedingungen und Auflagen in Bewilligungen nicht beachtet,
 - d. Jugendschutzbestimmungen des Regierungsrates missachtet (§ 9a),
 - e. die zeitliche Beschränkung missachtet (§ 12),
@@ -309,7 +409,8 @@ beschliesst:
 - g. in einem Spiellokal Alkohol ausschenkt oder konsumiert (§ 13 Abs. 3),
 - h. die Kontrollmarke nicht gut sichtbar am Gerät anbringt (§ 26 Abs. 3) oder
 - i. den Kontrollorganen den Zutritt, die Einsicht in die Bücher und Unterlagen oder die Auskunft verweigert oder unvollständige, unwahre oder irreführende Angaben macht,
-- k. einem rechtskräftigen Tätigkeitsverbot nach § 29a zuwiderhandelt.
+- k. einem rechtskräftigen Tätigkeitsverbot nach § 29a zuwiderhandelt,
+- l. gegen die sexgewerblichen Bewilligungspflichten (§ 29f) verstösst.
 
 <sup>2</sup> In besonders schweren Fällen und bei Rückfall kann auf Busse bis 40'000 Franken erkannt werden.
 
@@ -352,6 +453,8 @@ beschliesst:
 <sup>1</sup> Befristete Bewilligungen, die vor Inkrafttreten dieses Gesetzes erteilt worden sind, gelten bis zu ihrem Ablauf, unbefristete bis ans Ende des Kalenderjahrs, in dem das Gesetz in Kraft tritt.
 
 <sup>2</sup> Die bei Inkrafttreten dieses Gesetzes von der Gewerbepolizei noch nicht entschiedenen Gesuche und die beim Regierungsrat hängigen Verwaltungsbeschwerden sind nach dem neuen Recht, die hängigen Verwaltungsgerichtsbeschwerden nach dem bisherigen Recht zu entscheiden.
+
+<sup>3</sup> Die bei Inkrafttreten der §§ 29b–29j bereits bestehenden Betriebe des Sexgewerbes müssen innerhalb eines Jahres seit dem Inkrafttreten die Voraussetzungen dieser Bestimmungen erfüllen.
 
 ### § 37 Inkrafttreten <a id="art-37"></a>
 
@@ -411,3 +514,24 @@ K 1995 226 | G 1995 81
 | 11.09.2006 | 01.01.2007 | § 31 Abs. 2 | geändert | G 2006 277 |
 | 19.03.2007 | 01.01.2008 | § 26 Abs. 2 | geändert | G 2007 108 |
 | 10.05.2010 | 01.01.2011 | § 29 Abs. 3 | aufgehoben | G 2010 129 |
+| 09.09.2019 | 01.01.2020 | § 1 Abs. 1, h. | geändert | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 1 Abs. 1, i. | eingefügt | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 20 Abs. 2 | eingefügt | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 20b Abs. 2 | eingefügt | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 21 Abs. 4 | eingefügt | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 28 Abs. 3 | eingefügt | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | Titel 11a | eingefügt | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 29b | eingefügt | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 29c | eingefügt | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 29d | eingefügt | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 29e | eingefügt | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 29f | eingefügt | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 29g | eingefügt | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 29h | eingefügt | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 29i | eingefügt | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 29j | eingefügt | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 31 Abs. 1 | geändert | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 31 Abs. 1, b. | geändert | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 31 Abs. 1, k. | geändert | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 31 Abs. 1, l. | eingefügt | G 2019-053 |
+| 09.09.2019 | 01.01.2020 | § 36 Abs. 3 | eingefügt | G 2019-053 |
