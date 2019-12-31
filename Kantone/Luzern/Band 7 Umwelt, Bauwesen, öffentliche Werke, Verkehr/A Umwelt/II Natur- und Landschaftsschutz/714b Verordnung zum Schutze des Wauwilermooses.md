@@ -3,7 +3,7 @@ canton: "LU"
 nr: "714b"
 title: "Verordnung zum Schutze des Wauwilermooses"
 link: "https://srl.lu.ch/app/de/texts_of_law/714b"
-version_date: "2014-01-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "1970-07-10"
 in_force_since: "2004-04-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum Schutze des Wauwilermooses
 
-vom 10.07.1970 (Stand 01.01.2014)
+vom 10.07.1970 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -126,7 +126,11 @@ beschliesst:
 
 <sup>1</sup> Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Busse bis 40 000 Franken.
 
-<sup>2</sup> Wer gegen die Vorschriften in den §§ 4, 5 Absatz 1, 6 Absatz 1, 7, 8 Absätze 1 und 3 sowie 9 verstösst, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis zu 20 000 Franken, in leichten Fällen bis zu 5000 Franken bestraft.
+<sup>2</sup> Wer gegen die Vorschriften in den §§ 4, 5 Absatz 1, 6 Absatz 1, 7, 8 Absätze 1 und 3 sowie 9 verstösst, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis zu 20 000 Franken, in leichten Fällen bis zu 5000 Franken bestraft. Vorbehalten bleibt das Ordnungsbussenverfahren.
+
+<sup>3</sup> Im übrigen bleiben die Strafbestimmungen des eidgenössischen und des kantonalen Jagdrechts, insbesondere hinsichtlich des Schutzgebietes gemäss Verordnung über die Wasser- und Zugvogelreservate von internationaler und nationaler Bedeutung (WZVV) vom 21. Januar 1991[^art_15-1] vorbehalten.
+
+[^art_15-1]: SR [922.32](https://db.clex.ch/link/Bund/922.32/de)
 
 ### § 16 Inkrafttreten <a id="art-16"></a>
 
@@ -153,3 +157,5 @@ V XVII 871
 | 23.03.2004 | 01.04.2004 | § 16 | eingefügt | G 2004 176 |
 | 12.12.2006 | 01.01.2007 | § 15 Abs. 1 | geändert | G 2006 451 |
 | 11.12.2007 | 01.01.2008 | § 2 Abs. 3 | geändert | G 2007 445 |
+| 26.11.2019 | 01.01.2020 | § 15 Abs. 2 | geändert | G 2019-065 |
+| 26.11.2019 | 01.01.2020 | § 15 Abs. 3 | eingefügt | G 2019-065 |
