@@ -4,7 +4,7 @@ nr: "400a"
 title: "Gesetz über die Volksschulbildung"
 short: "VBG"
 link: "https://srl.lu.ch/app/de/texts_of_law/400a"
-version_date: "2018-01-01"
+version_date: "2020-01-01"
 type: "Gesetz"
 adopted: "1999-03-22"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (VBG)
 
-vom 22.03.1999 (Stand 01.01.2018)
+vom 22.03.1999 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -625,7 +625,9 @@ Grafik gemäss Anhang 2
 
 <sup>2</sup> Die Gemeinden führen die Musikschulen selber oder zusammen mit anderen Gemeinden. Sie können das Angebot öffentlich-rechtlichen Dritten oder privatrechtlichen Leistungserbringern übertragen.
 
-<sup>3</sup> Der Kanton leistet jenen Musikschulen, welche seine Qualitätsvorgaben einhalten, einen durchschnittlichen Pro-Kopf-Beitrag von 350 Franken. Der Regierungsrat passt den Beitrag nach Bedarf im Rahmen der verfügbaren Mittel an die Kostenentwicklung an.
+<sup>3</sup> Der Kanton entrichtet jenen Musikschulen, welche seine Qualitätsvorgaben einhalten, Staatsbeiträge an die Betriebskosten. Die Elternbeiträge sind in Abzug zu bringen. Die Staatsbeiträge decken 50 Prozent der gesamten im Kanton entstehenden Betriebskosten.
+
+<sup>3<sup>bis</sup></sup> Der Kanton entrichtet den Gemeinden seinen Anteil in Form von pauschalen Pro-Kopf-Beiträgen.
 
 <sup>4</sup> Die Lehrpersonen an den Musikschulen verfügen über die persönlichen Eigenschaften und in der Regel über eine fachgemässe Ausbildung, welche sie zur Erfüllung ihres Bildungsauftrags befähigen. § 28a über das Verbot der Unterrichtstätigkeit ist auf Lehrpersonen an den Musikschulen anwendbar.
 
@@ -673,11 +675,26 @@ Grafik gemäss Anhang 2
 
 <sup>3</sup> Der Regierungsrat legt die Höhe der Abgeltung fest, sofern sich die Wohnortsgemeinde und die Standortgemeinde oder die Träger der Förderangebote und der schulischen Dienste nicht einigen können.
 
-<sup>4</sup> An die Kosten der Sonderschulung gemäss § 7 entrichten die Gemeinden Beiträge im Umfang von 50 Prozent der Betriebskosten. Die Beiträge werden von der Gesamtheit der Gemeinden nach Massgabe der Einwohnerzahl getragen.
+<sup>4</sup> …
+
+### § 61a Gemeindebeiträge <a id="art-61a"></a>
+
+<sup>1</sup> Die Gemeinden entrichten an die Kosten der Sonderschulung gemäss § 7 Beiträge im Umfang von 50 Prozent der Betriebskosten.
+
+<sup>2</sup> Die Gemeinden entrichten Beiträge im Umfang von 50 Prozent der dem Kanton entstehenden Kosten für
+
+- a. Zusatzbeiträge an Schulen mit einem hohen Anteil fremdsprachiger Lernender,
+- b. das kantonale Weiterbildungsangebot für die Lehrpersonen und für Stellvertretungskosten, welche vom Kanton während der Dauer der Weiterbildung übernommen werden,
+- c. die Dienstleistungen, welche Dritte im Auftrag des Kantons für das kommunale Volksschulbildungsangebot erbringen,
+- d. Schulentwicklungsprojekte.
+
+<sup>3</sup> Die Beiträge gemäss den Absätzen 1 und 2 werden von der Gesamtheit der Gemeinden nach Massgabe der Einwohnerzahl getragen.
+
+<sup>4</sup> Die Gemeinden leisten dem Kanton für Klassen des Kindergartens, der Basisstufe und der Primarschule sowie der Sekundarstufe I, deren Grösse die kantonalen Vorgaben unterschreitet, eine Ausgleichszahlung pro Klasse und Schuljahr von maximal 20 000 Franken. Der Regierungsrat bestimmt die Höhe.
 
 ### § 62 Kantonsbeiträge <a id="art-62"></a>
 
-<sup>1</sup> Der Kanton entrichtet den Gemeinden Staatsbeiträge an die Betriebskosten (gemäss § 59 Abs. 2) für das kommunale Volksschulangebot. Die Staatsbeiträge decken 25 Prozent der gesamten im Kanton entstehenden Betriebskosten.
+<sup>1</sup> Der Kanton entrichtet den Gemeinden Staatsbeiträge an die Betriebskosten (gemäss § 59 Abs. 2) für das kommunale Volksschulangebot. Bei den Betriebskosten der schul- und familienergänzenden Tagesstrukturen sind die Elternbeiträge in Abzug zu bringen. Die Staatsbeiträge decken 50 Prozent der gesamten im Kanton entstehenden Betriebskosten.
 
 <sup>2</sup> Der Kanton entrichtet den Gemeinden seinen Anteil in Form von pauschalen Pro-Kopf-Beiträgen für Lernende des Kindergartens oder der Basisstufe, der Primarschule und der Sekundarschule sowie für Lernende fremder Sprache und Lernende in schul- und familienergänzenden Tagesstrukturen.
 
@@ -759,8 +776,8 @@ K 1999 745 | G 1999 429
 
 ## Anhänge
 
-- [Anhang 1: Grafik § 2](https://srl.lu.ch/api/annex_document_dictionaries/1241)
-- [Anhang 2: Grafik § 6](https://srl.lu.ch/api/annex_document_dictionaries/1242)
+- [Anhang 1: Grafik § 2](https://srl.lu.ch/api/annex_document_dictionaries/1945)
+- [Anhang 2: Grafik § 6](https://srl.lu.ch/api/annex_document_dictionaries/1946)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -888,3 +905,8 @@ K 1999 745 | G 1999 429
 | 20.06.2016 | 01.01.2018 | § 46 Abs. 2, c. | geändert | G 2016 173 |
 | 20.06.2016 | 01.01.2018 | § 46 Abs. 2, e. | geändert | G 2016 173 |
 | 07.11.2016 | 01.02.2017 | § 49b | eingefügt | G 2017-002 |
+| 18.02.2019 | 01.01.2020 | § 56 Abs. 3 | geändert | G 2019-017 |
+| 18.02.2019 | 01.01.2020 | § 56 Abs. 3<sup>bis</sup> | eingefügt | G 2019-017 |
+| 18.02.2019 | 01.01.2020 | § 61 Abs. 4 | aufgehoben | G 2019-017 |
+| 18.02.2019 | 01.01.2020 | § 61a | eingefügt | G 2019-017 |
+| 18.02.2019 | 01.01.2020 | § 62 Abs. 1 | geändert | G 2019-017 |
