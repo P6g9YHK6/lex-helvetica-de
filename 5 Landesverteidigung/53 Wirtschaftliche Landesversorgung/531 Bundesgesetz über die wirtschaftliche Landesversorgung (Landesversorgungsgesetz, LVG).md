@@ -3,51 +3,45 @@ sr: "531"
 title: "Bundesgesetz vom 17. Juni 2016 über die wirtschaftliche Landesversorgung (Landesversorgungsgesetz, LVG)"
 short: "LVG"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/308/20170601/de"
-version_date: "2017-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/308/20200101/de"
+version_date: "2020-01-01"
 type: "Bundesgesetz"
 adopted: "2016-06-17"
 in_force_since: "2017-06-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Bundesgesetz über die wirtschaftliche Landesversorgung 
+# Bundesgesetz über die wirtschaftliche Landesversorgung
 
-## (Landesversorgungsgesetz, LVG)
+(Landesversorgungsgesetz, LVG)
 
-vom 17. Juni 2016 (Stand am 1. Juni 2017)
+vom 17. Juni 2016 (Stand am 1. Januar 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf Artikel 102 der Bundesverfassung[^landesversorgungsgesetz_lvg-1], nach Einsicht in die Botschaft des Bundesrates vom 3. September 2014[^landesversorgungsgesetz_lvg-2],
+gestützt auf Artikel 102 der Bundesverfassung[^preamble-1], <br>nach Einsicht in die Botschaft des Bundesrates vom 3. September 2014[^preamble-2],
 
 beschliesst:
 
-[^landesversorgungsgesetz_lvg-1]: SR 101 
-[^landesversorgungsgesetz_lvg-2]: BBl 2014 7119 
+[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: [BBl **2014** 7119](https://fedlex.data.admin.ch/eli/fga/2014/1571)
 
 ## 1. Kapitel: Allgemeine Bestimmungen
 
-### Art. 1 <a id="art-1"></a>
-
-Gegenstand und Zweck
+### Art. 1 Gegenstand und Zweck <a id="art-1"></a>
 
 Dieses Gesetz regelt Massnahmen zur Sicherstellung der Versorgung des Landes mit lebenswichtigen Gütern und Dienstleistungen in schweren Mangellagen, denen die Wirtschaft nicht selber zu begegnen vermag.
 
-### Art. 2 <a id="art-2"></a>
-
-Begriffe
+### Art. 2 Begriffe <a id="art-2"></a>
 
 In diesem Gesetz bedeuten:
 
-- a. wirtschaftliche Landesversorgung: Versorgung des Landes mit lebenswichtigen Gütern und Dienstleistungen;
-- b. schwere Mangellage: erhebliche Gefährdung der wirtschaftlichen Landesversorgung mit unmittelbar drohenden, grossen volkswirtschaftlichen Schäden oder erhebliche Störung der wirtschaftlichen Landesversorgung;
-- c. Fachbereiche: aus Fachleuten der Wirtschaft, des Bundes, der Kantone und der Gemeinden zusammengesetzte Organisationseinheiten zum Vollzug dieses Gesetzes;
-- d. Inverkehrbringen: das entgeltliche oder unentgeltliche Überlassen von Pflichtlagergütern.
+- a. *wirtschaftliche Landesversorgung:* Versorgung des Landes mit lebenswichtigen Gütern und Dienstleistungen;
+- b. *schwere Mangellage:* erhebliche Gefährdung der wirtschaftlichen Landesversorgung mit unmittelbar drohenden, grossen volkswirtschaftlichen Schäden oder erhebliche Störung der wirtschaftlichen Landesversorgung;
+- c. *Fachbereiche:* aus Fachleuten der Wirtschaft, des Bundes, der Kantone und der Gemeinden zusammengesetzte Organisationseinheiten zum Vollzug dieses Gesetzes;
+- d. *Inverkehrbringen:* das entgeltliche oder unentgeltliche Überlassen von Pflichtlagergütern.
 
-### Art. 3 <a id="art-3"></a>
-
-Grundsätze
+### Art. 3 Grundsätze <a id="art-3"></a>
 
 <sup>1</sup> Die wirtschaftliche Landesversorgung ist Aufgabe der Wirtschaft.
 
@@ -55,9 +49,7 @@ Grundsätze
 
 <sup>3</sup> Wirtschaft und Gemeinwesen arbeiten zusammen. Vor dem Erlass von Ausführungsbestimmungen ist zu prüfen, ob mit freiwilligen Massnahmen der Wirtschaft die wirtschaftliche Landesversorgung sichergestellt werden kann.
 
-### Art. 4 <a id="art-4"></a>
-
-Lebenswichtige Güter und Dienstleistungen
+### Art. 4 Lebenswichtige Güter und Dienstleistungen <a id="art-4"></a>
 
 <sup>1</sup> Lebenswichtig sind Güter und Dienstleistungen, die unmittelbar oder im Rahmen wirtschaftlicher Prozesse zur Überwindung schwerer Mangellagen notwendig sind.
 
@@ -78,11 +70,11 @@ Lebenswichtige Güter und Dienstleistungen
 
 <sup>4</sup> Zu den lebenswichtigen Dienstleistungen gehören auch die dafür benötigten Betriebsmittel und Ressourcen.
 
-## 2. Kapitel: Vorbereitungsmassnahmen 1. Abschnitt: Allgemeine Bestimmungen 
+## 2. Kapitel: Vorbereitungsmassnahmen
 
-### Art. 5 <a id="art-5"></a>
+### 1. Abschnitt: Allgemeine Bestimmungen
 
-Auftrag
+#### Art. 5 Auftrag <a id="art-5"></a>
 
 <sup>1</sup> Der Bundesrat beauftragt die Fachbereiche, Vorbereitungsmassnahmen zu treffen, damit die wirtschaftliche Landesversorgung im Fall einer unmittelbar drohenden oder bereits bestehenden schweren Mangellage sichergestellt werden kann.
 
@@ -94,9 +86,7 @@ Auftrag
 
 <sup>5</sup> Vorbehalten bleiben Tätigkeiten anderer Behörden zur Gewährleistung der Versorgung mit lebenswichtigen Gütern und Dienstleistungen.
 
-### Art. 6 <a id="art-6"></a>
-
-Branchenvereinbarungen
+#### Art. 6 Branchenvereinbarungen <a id="art-6"></a>
 
 Der Bundesrat kann Branchenvereinbarungen, die die Wirtschaft zur Sicherstellung der wirtschaftlichen Landesversorgung im Hinblick auf schwere Mangellagen getroffen hat, für allgemeinverbindlich erklären, sofern:
 
@@ -107,9 +97,7 @@ Der Bundesrat kann Branchenvereinbarungen, die die Wirtschaft zur Sicherstellung
 
 ### 2. Abschnitt: Vorratshaltung
 
-#### Art. 7 <a id="art-7"></a>
-
-Grundsätze
+#### Art. 7 Grundsätze <a id="art-7"></a>
 
 <sup>1</sup> Der Bundesrat kann bestimmte lebenswichtige Güter der Vorratshaltung unterstellen.
 
@@ -117,9 +105,7 @@ Grundsätze
 
 <sup>3</sup> Kommt ein Vertrag innert nützlicher Frist nicht zustande, so verfügt das BWL den Vertragsabschluss. Zudem kann der Bundesrat die Einfuhr von Gütern, die der Vorratshaltung unterstellt sind, der Bewilligungspflicht unterstellen.
 
-#### Art. 8 <a id="art-8"></a>
-
-Pflicht zum Vertragsabschluss
+#### Art. 8 Pflicht zum Vertragsabschluss <a id="art-8"></a>
 
 <sup>1</sup> Zum Abschluss eines Vertrags ist verpflichtet, wer lebenswichtige Güter einführt, herstellt, verarbeitet oder zum ersten Mal in Verkehr bringt.
 
@@ -127,15 +113,11 @@ Pflicht zum Vertragsabschluss
 
 <sup>3</sup> Das BWL kann Unternehmen, die nur einen geringfügigen Beitrag zur Versorgungssicherheit leisten würden, von der Pflicht zum Vertragsabschluss befreien.
 
-#### Art. 9 <a id="art-9"></a>
-
-Bedarfsdeckung, Mengen und Qualität
+#### Art. 9 Bedarfsdeckung, Mengen und Qualität <a id="art-9"></a>
 
 Das WBF legt für jedes lebenswichtige Gut, das der Bundesrat der Vorratshaltung unterstellt hat, jeweils für eine bestimmte Periode die Bedarfsdeckung oder die Menge und die Qualität fest.
 
-#### Art. 10 <a id="art-10"></a>
-
-Pflichtlagervertrag
+#### Art. 10 Pflichtlagervertrag <a id="art-10"></a>
 
 Im Pflichtlagervertrag sind insbesondere zu regeln:
 
@@ -148,9 +130,7 @@ Im Pflichtlagervertrag sind insbesondere zu regeln:
 - g. eine allfällige Verpflichtung zur Beteiligung an der Äufnung des Garantiefonds (Art. 16);
 - h. eine allfällige Konventionalstrafe (Art. 43).
 
-#### Art. 11 <a id="art-11"></a>
-
-Pflichtlager
+#### Art. 11 Pflichtlager <a id="art-11"></a>
 
 <sup>1</sup> Unternehmen, die sich mit Vertrag zur Vorratshaltung verpflichtet haben, müssen ein Lager anlegen.
 
@@ -158,19 +138,15 @@ Pflichtlager
 
 <sup>3</sup> Ist es zur Nutzung bestehender Kapazitäten oder zum Bau von Lagerraum oder von Anlagen für Pflichtlagerwaren notwendig, so erteilt das WBF das Enteignungsrecht. Das Verfahren richtet sich nach dem Enteignungsgesetz vom 20. Juni 1930[^art_11-1].
 
-[^art_11-1]: SR 711 
+[^art_11-1]: [SR **711**](https://fedlex.data.admin.ch/eli/cc/47/689_701_723)
 
-#### Art. 12 <a id="art-12"></a>
-
-Eigentum an Pflichtlagern
+#### Art. 12 Eigentum an Pflichtlagern <a id="art-12"></a>
 
 <sup>1</sup> Pflichtlagerwaren müssen im Eigentum des Pflichtlagerhalters sein.
 
 <sup>2</sup> Waren, an denen Dritte Eigentumsansprüche haben, können nur in Pflichtlager gehalten werden, wenn sich alle Berechtigten gegenüber dem Bund und allenfalls gegenüber dem Darlehensgeber solidarisch verpflichten.
 
-#### Art. 13 <a id="art-13"></a>
-
-Veränderung und Aufhebung von Pflichtlagern
+#### Art. 13 Veränderung und Aufhebung von Pflichtlagern <a id="art-13"></a>
 
 <sup>1</sup> Pflichtlager dürfen nur mit schriftlicher Zustimmung des BWL verändert oder aufgehoben werden; vorbehalten bleibt die Freigabe nach Artikel 31 Absatz 2 Buchstabe f.
 
@@ -178,9 +154,7 @@ Veränderung und Aufhebung von Pflichtlagern
 
 <sup>3</sup> Kann der Pflichtlagerhalter das Darlehen nicht zurückzahlen oder seine Verpflichtungen gegenüber dem Garantiefonds nicht erfüllen, so kann das BWL ersatzweise eine angemessene Sicherstellung verlangen.
 
-#### Art. 14 <a id="art-14"></a>
-
-Ergänzende Pflichtlagerhaltung
+#### Art. 14 Ergänzende Pflichtlagerhaltung <a id="art-14"></a>
 
 <sup>1</sup> Unternehmen können mit dem BWL vereinbaren, dass sie lebenswichtige Güter, die der Bundesrat nicht der Vorratshaltung unterstellt hat, in bestimmten Mengen und bestimmter Qualität an Lager halten.
 
@@ -188,17 +162,13 @@ Ergänzende Pflichtlagerhaltung
 
 <sup>3</sup> Die Unternehmen können im Falle wirtschaftlicher Interventionsmassnahmen mindestens die Hälfte dieser Vorräte für den eigenen Bedarf oder zur Belieferung der Kundschaft verwenden.
 
-#### Art. 15 <a id="art-15"></a>
-
-Lagerhaltung des Bundes
+#### Art. 15 Lagerhaltung des Bundes <a id="art-15"></a>
 
 Sind die Unternehmen nicht oder nur beschränkt in der Lage, Vorräte an lebenswichtigen Gütern anzulegen, so kann der Bund eigene Vorräte anlegen.
 
 ### 3. Abschnitt: Garantiefonds
 
-#### Art. 16 <a id="art-16"></a>
-
-Bildung von Garantiefonds
+#### Art. 16 Bildung von Garantiefonds <a id="art-16"></a>
 
 <sup>1</sup> Bilden Wirtschaftszweige zur Deckung der Lagerkosten und zum Ausgleich von Preisschwankungen auf Pflichtlagerwaren zweckgebundene private Sondervermögen (Garantiefonds), so müssen diese von einer privaten Trägerschaft und getrennt von deren Vermögen verwaltet werden.
 
@@ -210,37 +180,27 @@ Bildung von Garantiefonds
 
 <sup>5</sup> Nicht zulässig ist die Abschöpfung von Garantiefondsbeiträgen auf inländischen Nahrungs- und Futtermitteln sowie Saat- und Pflanzgut.
 
-#### Art. 17 <a id="art-17"></a>
-
-Aufsicht
+#### Art. 17 Aufsicht <a id="art-17"></a>
 
 <sup>1</sup> Das BWL beaufsichtigt die Garantiefonds und ihre Trägerschaften.
 
 <sup>2</sup> Werden Mittel eines Garantiefonds nicht zweckentsprechend verwendet oder besteht ein Missverhältnis zwischen den erhobenen Beiträgen und den benötigten Mitteln, so ordnet das BWL die erforderlichen Anpassungen an.
 
-#### Art. 18 <a id="art-18"></a>
-
-Einhaltung internationaler Verpflichtungen
+#### Art. 18 Einhaltung internationaler Verpflichtungen <a id="art-18"></a>
 
 Der Bundesrat kann zur Einhaltung internationaler Verpflichtungen eine Obergrenze für die bei der Einfuhr anfallenden Beiträge an die Garantiefonds festlegen.
 
-#### Art. 19 <a id="art-19"></a>
-
-Grenzbelastung
+#### Art. 19 Grenzbelastung <a id="art-19"></a>
 
 Wird die Grenzbelastung aufgrund internationaler Abkommen oder aufgrund der geltenden Marktordnungen reduziert, so erfolgt zuerst der Abbau bei den Zöllen und erst danach bei den Garantiefondsbeiträgen.
 
-### 4. Abschnitt: Finanzierung der Vorratshaltung, Abgaben und Sicherheiten 
+### 4. Abschnitt: Finanzierung der Vorratshaltung, Abgaben und Sicherheiten
 
-#### Art. 20 <a id="art-20"></a>
-
-Warenfinanzierung
+#### Art. 20 Warenfinanzierung <a id="art-20"></a>
 
 Der Bund gewährt den darlehensgebenden Banken Garantien für die Finanzierung der Pflichtlagerwaren und der Waren der ergänzenden Pflichtlagerhaltung.
 
-#### Art. 21 <a id="art-21"></a>
-
-Übernahme von Kosten durch den Bund
+#### Art. 21 Übernahme von Kosten durch den Bund <a id="art-21"></a>
 
 <sup>1</sup> Reichen die Mittel der Garantiefonds nicht aus, um die Lagerkosten und Preisverluste auf Pflichtlagerwaren zu finanzieren, so haben die privaten Trägerschaften (Art. 16) die erforderlichen Massnahmen zu treffen. Nicht zulässig ist die Abschöpfung einer Abgabe auf inländischen Nahrungs- und Futtermitteln sowie Saat- und Pflanzgut.
 
@@ -248,9 +208,7 @@ Der Bund gewährt den darlehensgebenden Banken Garantien für die Finanzierung d
 
 <sup>3</sup> Der Bundesrat legt die Kriterien für eine Kostenübernahme fest.
 
-#### Art. 22 <a id="art-22"></a>
-
-Steuern und andere öffentliche Abgaben
+#### Art. 22 Steuern und andere öffentliche Abgaben <a id="art-22"></a>
 
 <sup>1</sup> Bei der Veranlagung der direkten Steuern des Bundes und der Kantone sind bei Gütern, die Gegenstand eines Pflichtlagervertrags sind, folgende steuerwirksame Wertberichtigungen zulässig:
 
@@ -263,36 +221,30 @@ Steuern und andere öffentliche Abgaben
 
 <sup>4</sup> Die Pflichtlagerhaltung unterliegt nicht der Stempelabgabe.
 
-#### Art. 23 <a id="art-23"></a>
-
-Sicherheiten
+#### Art. 23 Sicherheiten <a id="art-23"></a>
 
 <sup>1</sup> Hat der Bund für die Finanzierung eines Pflichtlagers ein Garantieversprechen abgegeben, so dienen ihm das Lager und die Ersatzansprüche als Sicherheiten. Ist die Lagerware nicht im festgelegten Umfang vorhanden, so gelten sämtliche übrigen im Eigentum des Pflichtlagerhalters stehenden Waren derselben Gattung als Pflichtlager.
 
 <sup>2</sup> Zivilrechtliche und öffentlich-rechtliche Ansprüche Dritter aus Gesetz oder Vertrag bleiben unwirksam, soweit dem Bund ein Aussonderungs- oder Pfandrecht zusteht. Ausgenommen bleibt das Retentionsrecht der Besitzer von Lagerräumen für Forderungen nach Artikel 485 des Obligationenrechts[^art_23-1].
 
-[^art_23-1]: SR 220 
+[^art_23-1]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
-#### Art. 24 <a id="art-24"></a>
-
-Aussonderungsrecht
+#### Art. 24 Aussonderungsrecht <a id="art-24"></a>
 
 <sup>1</sup> Übernimmt der Bund oder ein Drittunternehmen die Verpflichtungen des Pflichtlagereigentümers aus dem garantierten Darlehen (Art. 20), so gehen das Eigentum am Pflichtlager und allfällige Ersatzansprüche des Pflichtlagereigentümers unmittelbar auf den Bund beziehungsweise das Drittunternehmen über, wenn:
 
 - a. der Konkurs über den Pflichtlagereigentümer eines Lagers eröffnet wird;
-- b. der Konkurs nach den Artikeln 725a, 764, 820 oder 903 des Obligationenrechts[^art_24-1] oder nach Artikel 84a des Zivilgesetzbuches[^art_24-2] aufgeschoben wird; oder
+- b. der Konkurs nach den Artikeln 725*a*, 764, 820 oder 903 des Obligationenrechts[^art_24-1] oder nach Artikel 84*a* des Zivilgesetzbuches[^art_24-2] aufgeschoben wird; oder
 - c. dem Pflichtlagereigentümer eine Nachlass- oder Notstundung bewilligt worden ist.
 
 <sup>2</sup> Übersteigt der Wert des Pflichtlagers oder der Ersatzansprüche nach Abzug aller Kosten im Zeitpunkt der tatsächlichen Übernahme oder der abgeschlossenen Verwertung die Forderungen des Bundes oder des Drittunternehmens aus den übernommenen Darlehen, so erfüllt der Bund beziehungsweise das Drittunternehmen zunächst die Verpflichtungen des Pflichtlagereigentümers gegenüber dem Garantiefonds. Der Rest ist der Konkursmasse oder, bei Konkursaufschub, Nachlass- und Notstundungsverfahren, dem Schuldner auszuhändigen.
 
 <sup>3</sup> Wird der Bund oder das Drittunternehmen durch die Waren, die er oder es übernommen oder verwertet hat, nach Abzug aller Kosten nicht voll befriedigt, so nimmt er oder es am Konkurs oder am Nachlassvertrag teil. Bei Konkursaufschub und Notstundung erhält er oder es eine verzinsliche und unverjährbare Forderung gegen den Schuldner.
 
-[^art_24-1]: SR 220 
-[^art_24-2]: SR 210 
+[^art_24-1]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_24-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 
-#### Art. 25 <a id="art-25"></a>
-
-Pfandrecht
+#### Art. 25 Pfandrecht <a id="art-25"></a>
 
 <sup>1</sup> Wird gegen den Pflichtlagereigentümer eine Betreibung auf Pfändung oder Pfandverwertung des Pflichtlagers und allfälliger Ersatzansprüche eingeleitet, so hat der Bund für seine gesicherten Forderungen die Stellung eines nicht betreibenden Pfandgläubigers im ersten Rang.
 
@@ -300,13 +252,11 @@ Pfandrecht
 
 <sup>3</sup> Sicherungsansprüche Dritter auf Pflichtlagerwaren oder auf Ersatzforderungen des Schuldners können nur durch Betreibung geltend gemacht werden.
 
-#### Art. 26 <a id="art-26"></a>
-
-Anfechtungsklagen
+#### Art. 26 Anfechtungsklagen <a id="art-26"></a>
 
 Anfechtungsansprüche nach den Artikeln 285–292 des Bundesgesetzes vom 11. April 1889[^art_26-1] über Schuldbetreibung und Konkurs, die sich aus Verfügungen über Waren ergeben, für die dem Bund oder einem Drittunternehmen ein Aussonderungsrecht nach Artikel 24 dieses Gesetzes oder ein Pfandrecht nach Artikel 25 zusteht, können erst an einen Gläubiger abgetreten werden, wenn der Bund oder das Drittunternehmen auf die Geltendmachung der Ansprüche verzichtet hat.
 
-[^art_26-1]: SR 281.1 
+[^art_26-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 
 ### 5. Abschnitt: Transporte und andere Dienstleistungen
 
@@ -316,9 +266,7 @@ Der Bundesrat trifft die erforderlichen Massnahmen, damit im Fall einer schweren
 
 ### 6. Abschnitt: Nutzung einheimischer Ressourcen
 
-#### Art. 28 <a id="art-28"></a>
-
-Forstwirtschaft
+#### Art. 28 Forstwirtschaft <a id="art-28"></a>
 
 <sup>1</sup> Der Bundesrat kann zur Sicherstellung der wirtschaftlichen Landesversorgung eine vermehrte Nutzung der Wälder anordnen.
 
@@ -329,23 +277,17 @@ Forstwirtschaft
 
 <sup>3</sup> Mit den Beiträgen nach Absatz 2 darf nicht die Verwaltung des Fonds finanziert werden.
 
-#### Art. 29 <a id="art-29"></a>
-
-Wasserversorgung
+#### Art. 29 Wasserversorgung <a id="art-29"></a>
 
 Der Bundesrat kann im Hinblick auf schwere Mangellagen Vorschriften über die Sicherstellung der Versorgung mit Trinkwasser erlassen.
 
-#### Art. 30 <a id="art-30"></a>
-
-Landwirtschaftlich geeignete Flächen
+#### Art. 30 Landwirtschaftlich geeignete Flächen <a id="art-30"></a>
 
 Der Bund sorgt, insbesondere durch raumplanerische Massnahmen, für die Erhaltung von genügend geeignetem Kulturland, insbesondere von Fruchtfolgeflächen, damit in Zeiten einer schweren Mangellage die ausreichende Versorgungsbasis des Landes gewährleistet werden kann.
 
-## 3. Kapitel: Wirtschaftliche Interventionsmassnahmen gegen schwere Mangellagen 
+## 3. Kapitel: Wirtschaftliche Interventionsmassnahmen gegen schwere Mangellagen
 
-### Art. 31 <a id="art-31"></a>
-
-Vorschriften über lebenswichtige Güter
+### Art. 31 Vorschriften über lebenswichtige Güter <a id="art-31"></a>
 
 <sup>1</sup> Im Fall einer unmittelbar drohenden oder bereits bestehenden schweren Mangellage kann der Bundesrat zeitlich begrenzte wirtschaftliche Interventionsmassnahmen ergreifen, um die Versorgung mit lebenswichtigen Gütern sicherzustellen.
 
@@ -363,9 +305,7 @@ Vorschriften über lebenswichtige Güter
 
 <sup>3</sup> Er kann, soweit erforderlich, Rechtsgeschäfte auf Kosten des Bundes abschliessen.
 
-### Art. 32 <a id="art-32"></a>
-
-Vorschriften über lebenswichtige Dienstleistungen
+### Art. 32 Vorschriften über lebenswichtige Dienstleistungen <a id="art-32"></a>
 
 <sup>1</sup> Im Fall einer unmittelbar drohenden oder bereits bestehenden schweren Mangellage kann der Bundesrat zeitlich begrenzte wirtschaftliche Interventionsmassnahmen ergreifen, um die Versorgung mit lebenswichtigen Dienstleistungen sicherzustellen.
 
@@ -377,9 +317,7 @@ Vorschriften über lebenswichtige Dienstleistungen
 
 <sup>3</sup> Er kann, soweit erforderlich, Rechtsgeschäfte auf Kosten des Bundes abschliessen.
 
-### Art. 33 <a id="art-33"></a>
-
-Preisüberwachung und Margenvorschriften
+### Art. 33 Preisüberwachung und Margenvorschriften <a id="art-33"></a>
 
 <sup>1</sup> Der Bundesrat kann für die lebenswichtigen Güter und Dienstleistungen, die Gegenstand von wirtschaftlichen Interventionsmassnahmen sind, die Überwachung der Preise anordnen.
 
@@ -387,9 +325,7 @@ Preisüberwachung und Margenvorschriften
 
 <sup>3</sup> Vorbehalten bleibt die Anwendung von Preisregulierungsvorschriften für bestimmte Güter und Dienstleistungen aufgrund anderer Erlasse.
 
-### Art. 34 <a id="art-34"></a>
-
-Vorübergehende Nichtanwendbarkeit von Bestimmungen anderer Erlasse
+### Art. 34 Vorübergehende Nichtanwendbarkeit von Bestimmungen anderer Erlasse <a id="art-34"></a>
 
 <sup>1</sup> Der Bundesrat kann für die Dauer der Geltung von wirtschaftlichen Interventionsmassnahmen Bestimmungen anderer Erlasse vorübergehend für nicht anwendbar erklären. Die Bestimmungen sind im Anhang 1 aufgeführt.
 
@@ -401,9 +337,7 @@ Vorübergehende Nichtanwendbarkeit von Bestimmungen anderer Erlasse
 
 ## 4. Kapitel: Förderung, Abgeltungen und Versicherungen
 
-### Art. 35 <a id="art-35"></a>
-
-Förderung von Massnahmen privatrechtlicher und öffentlich-rechtlicher Unternehmen
+### Art. 35 Förderung von Massnahmen privatrechtlicher und öffentlich‑rechtlicher Unternehmen <a id="art-35"></a>
 
 <sup>1</sup> Der Bund kann im Rahmen der bewilligten Mittel Massnahmen von privatrechtlichen und öffentlich-rechtlichen Unternehmen zur Sicherstellung der wirtschaftlichen Landesversorgung fördern, sofern die Massnahmen:
 
@@ -412,9 +346,7 @@ Förderung von Massnahmen privatrechtlicher und öffentlich-rechtlicher Unterneh
 
 <sup>2</sup> Der Bundesrat bestimmt die Massnahmen, die gefördert werden können, die Höhe der Finanzhilfen und Garantien sowie die Voraussetzungen für die Förderung. Er berücksichtigt dabei die Interessen der Landesversorgung, die Wirksamkeit der einzelnen Massnahmen im Verhältnis zu den Kosten sowie die Eigeninteressen der Unternehmen.
 
-### Art. 36 <a id="art-36"></a>
-
-Garantien für den Erwerb von Transportmitteln
+### Art. 36 Garantien für den Erwerb von Transportmitteln <a id="art-36"></a>
 
 Der Bundesrat kann zur Finanzierung von Transportmitteln schweizerischer Transport- und Logistikbetriebe befristete Garantien gewähren, sofern:
 
@@ -422,9 +354,7 @@ Der Bundesrat kann zur Finanzierung von Transportmitteln schweizerischer Transpo
 - b. die Transportmittel in der Schweiz registriert oder immatrikuliert sind; und
 - c. die Beschaffung der Transportmittel vom Bund nicht bereits aufgrund anderer Erlasse finanziell gefördert wird.
 
-### Art. 37 <a id="art-37"></a>
-
-Sicherheiten an Transportmitteln
+### Art. 37 Sicherheiten an Transportmitteln <a id="art-37"></a>
 
 <sup>1</sup> Das Transportmittel samt den dazugehörigen Betriebsmitteln und -unterlagen (Zugehör) sowie die Ersatzansprüche dienen dem Bund als Sicherheiten, sobald er sein Garantieversprechen abgegeben hat. Der dingliche Sicherungsanspruch des Bundes am Transportmittel ist, soweit ein öffentliches Register besteht, in diesem von Amtes wegen vorzumerken.
 
@@ -436,9 +366,7 @@ Sicherheiten an Transportmitteln
 
 <sup>5</sup> Der Bundesrat regelt die Einzelheiten der Garantiegewährung sowie der technischen Anforderungen an die Transportmittel.
 
-### Art. 38 <a id="art-38"></a>
-
-Abgeltungen
+### Art. 38 Abgeltungen <a id="art-38"></a>
 
 <sup>1</sup> Der Bund kann privatrechtlichen und öffentlich-rechtlichen Unternehmen Abgeltungen für Massnahmen nach den Artikeln 5 Absatz 4 und 31–33 gewähren, sofern:
 
@@ -449,9 +377,7 @@ Abgeltungen
 
 <sup>3</sup> Das BWL setzt im Einzelfall die Höhe der Abgeltung und die Voraussetzungen dafür fest. Es berücksichtigt dabei insbesondere die Eigeninteressen der Unternehmen an den Massnahmen und die ihnen entstehenden Vorteile.
 
-### Art. 39 <a id="art-39"></a>
-
-Versicherung und Rückversicherung
+### Art. 39 Versicherung und Rückversicherung <a id="art-39"></a>
 
 <sup>1</sup> Der Bund kann Versicherungs- und Rückversicherungsdeckung gewähren, falls eine solche Deckung auf dem Versicherungsmarkt nicht oder nicht zu zumutbaren Bedingungen erhältlich ist. Er kann Deckung anbieten für:
 
@@ -475,9 +401,7 @@ Versicherung und Rückversicherung
 
 ## 5. Kapitel: Verwaltungsmassnahmen
 
-### Art. 40 <a id="art-40"></a>
-
-Zwangsmittel
+### Art. 40 Zwangsmittel <a id="art-40"></a>
 
 Werden Bestimmungen dieses Gesetzes, der ausführenden Verordnungen, Verfügungen oder Verträge verletzt, so kann das BWL:
 
@@ -486,9 +410,7 @@ Werden Bestimmungen dieses Gesetzes, der ausführenden Verordnungen, Verfügunge
 - c. Bewilligungen entziehen oder verweigern; und
 - d. Abgabe- und Bezugsbeschränkungen auferlegen sowie Zuteilungen kürzen.
 
-### Art. 41 <a id="art-41"></a>
-
-Rückforderung und Verfall zugunsten des Bundes
+### Art. 41 Rückforderung und Verfall zugunsten des Bundes <a id="art-41"></a>
 
 <sup>1</sup> Finanzhilfen können unabhängig von der Strafbarkeit zurückgefordert werden, wenn sie zu Unrecht gewährt worden sind oder wenn das Unternehmen die ihm auferlegten Pflichten trotz Mahnung nicht erfüllt.
 
@@ -500,19 +422,15 @@ Rückforderung und Verfall zugunsten des Bundes
 
 <sup>5</sup> Rückforderungen und Verfall nach dieser Bestimmung gehen der strafrechtlichen Einziehung nach den Artikeln 70–72 des Strafgesetzbuches[^art_41-1] vor.
 
-[^art_41-1]: SR 311.0 
+[^art_41-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
-### Art. 42 <a id="art-42"></a>
-
-Verfügung von Verwaltungsmassnahmen
+### Art. 42 Verfügung von Verwaltungsmassnahmen <a id="art-42"></a>
 
 <sup>1</sup> Das BWL trifft Massnahmen nach den Artikeln 40 und 41 mittels Verfügung.
 
 <sup>2</sup> Sind dem Bund bei der Rückforderung von Waren oder Vermögensvorteilen Verfahrenskosten entstanden, so haben geschädigte Dritte nach Artikel 41 Absatz 4 die Kosten entsprechend ihrem Anteil an der Rückforderung zu tragen. Das BWL setzt den Betrag durch Verfügung fest.
 
-### Art. 43 <a id="art-43"></a>
-
-Konventionalstrafen
+### Art. 43 Konventionalstrafen <a id="art-43"></a>
 
 <sup>1</sup> Das BWL bestimmt im Einzelfall die Höhe der im vertraglich vereinbarten Rahmen einzufordernden Konventionalstrafe.
 
@@ -520,29 +438,25 @@ Konventionalstrafen
 
 <sup>3</sup> Die Verhängung einer Konventionalstrafe entbindet nicht von der Vertragserfüllung.
 
-### Art. 44 <a id="art-44"></a>
+### Art. 44[^art_44-1] Verjährung <a id="art-44"></a>
 
-Verjährung
+<sup>1</sup> Ansprüche des Bundes nach den Artikeln 41 und 43 verjähren innert drei Jahren, nachdem die zuständigen Behörden des Bundes vom Anspruch Kenntnis erlangt haben, spätestens jedoch zehn Jahre seit dem Entstehen des Anspruchs.
 
-<sup>1</sup> Ansprüche des Bundes nach den Artikeln 41 und 43 verjähren ein Jahr, nachdem die zuständigen Behörden des Bundes vom Rechtsgrund des Anspruchs Kenntnis erlangt haben, spätestens jedoch fünf Jahre nach dem Entstehen des Anspruchs. Entsteht der Anspruch aus einer strafbaren Handlung, für die das Strafrecht eine längere Verjährungsfrist vorsieht, so gilt diese.
+<sup>2</sup> Hat der Pflichtige durch sein Verhalten eine strafbare Handlung begangen, so verjähren die Ansprüche des Bundes frühestens mit Eintritt der strafrechtlichen Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht mehr ein, so verjährt der Anspruch frühestens mit Ablauf von drei Jahren seit Eröffnung des Urteils.
 
-<sup>2</sup> Die Verjährung wird durch jede Einforderungshandlung unterbrochen; sie ruht, solange das betroffene Unternehmen in der Schweiz rechtlich nicht belangt werden kann.
+<sup>3</sup> Die Ansprüche Geschädigter nach Artikel 41 Absatz 4 verjähren innert drei Jahren, nachdem der Geschädigte von der Einziehung der unrechtmässig erlangten Waren oder Vermögensvorteile durch den Bund Kenntnis erhalten hat, spätestens jedoch zehn Jahre nach der Einziehung.
 
-<sup>3</sup> Die Ansprüche geschädigter Dritter nach Artikel 41 Absatz 4 verjähren ein Jahr, nachdem sie von der Einziehung der unrechtmässig erlangten Waren oder Vermögensvorteile durch den Bund Kenntnis erhalten haben, spätestens jedoch fünf Jahre nach der Einziehung.
+[^art_44-1]: Fassung gemäss Anhang Ziff. 8 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 ([AS **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [BBl **2014** 235](https://fedlex.data.admin.ch/eli/fga/2014/65)).
 
 ## 6. Kapitel: Rechtsmittel
 
-### Art. 45 <a id="art-45"></a>
-
-Einsprache
+### Art. 45 Einsprache <a id="art-45"></a>
 
 <sup>1</sup> Verfügungen, die sich auf die Artikel 31–33 oder darauf beruhende Ausführungsbestimmungen stützen, können durch Einsprache angefochten werden.
 
 <sup>2</sup> Die Einsprache ist innerhalb von fünf Tagen nach Eröffnung der Verfügung schriftlich bei der verfügenden Behörde zu erheben. Sie muss einen Antrag enthalten und die der Begründung dienenden Tatsachen angeben.
 
-### Art. 46 <a id="art-46"></a>
-
-Beschwerde
+### Art. 46 Beschwerde <a id="art-46"></a>
 
 <sup>1</sup> Gegen Verfügungen der Organisationen der Wirtschaft (Art. 60) kann beim BWL Beschwerde geführt werden.
 
@@ -552,18 +466,14 @@ Beschwerde
 
 <sup>4</sup> Im Übrigen richtet sich das Beschwerdeverfahren nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
-### Art. 47 <a id="art-47"></a>
-
-Klageverfahren
+### Art. 47 Klageverfahren <a id="art-47"></a>
 
 Das Bundesverwaltungsgericht entscheidet auf Klage Streitigkeiten zwischen:
 
 - a. Parteien von öffentlich-rechtlichen Verträgen nach diesem Gesetz;
 - b. Pflichtlagerhaltern und Pflichtlagerorganisationen.
 
-### Art. 48 <a id="art-48"></a>
-
-Zivilgerichte
+### Art. 48 Zivilgerichte <a id="art-48"></a>
 
 Die Zivilgerichte beurteilen Streitigkeiten über:
 
@@ -572,9 +482,7 @@ Die Zivilgerichte beurteilen Streitigkeiten über:
 
 ## 7. Kapitel: Strafbestimmungen
 
-### Art. 49 <a id="art-49"></a>
-
-Widerhandlungen gegen Massnahmen der wirtschaftlichen Landesversorgung
+### Art. 49 Widerhandlungen gegen Massnahmen der wirtschaftlichen Landesversorgung <a id="art-49"></a>
 
 <sup>1</sup> Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:
 
@@ -584,47 +492,35 @@ Widerhandlungen gegen Massnahmen der wirtschaftlichen Landesversorgung
 
 <sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Geldstrafe bis zu 180 Tagessätzen.
 
-### Art. 50 <a id="art-50"></a>
-
-Verletzung der Auskunftspflicht
+### Art. 50 Verletzung der Auskunftspflicht <a id="art-50"></a>
 
 Wer aufgrund von Artikel 64, einer darauf beruhenden Ausführungsbestimmung, einer Verfügung oder eines Vertrags zur Auskunftserteilung verpflichtet ist und dabei unwahre oder unvollständige Angaben macht, wird mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft.
 
-### Art. 51 <a id="art-51"></a>
-
-Leistungs- und Abgabebetrug
+### Art. 51 Leistungs- und Abgabebetrug <a id="art-51"></a>
 
 Für Leistungs- und Abgabebetrug, Urkundenfälschung, Erschleichen einer falschen Beurkundung und Unterdrückung von Urkunden gelten die Artikel 14–16 des Bundesgesetzes vom 22. März 1974[^art_51-1] über das Verwaltungsstrafrecht. Die Strafe ist jedoch Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe.
 
-[^art_51-1]: SR 313.0 
+[^art_51-1]: [SR **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
 
-### Art. 52 <a id="art-52"></a>
-
-Hehlerei
+### Art. 52 Hehlerei <a id="art-52"></a>
 
 <sup>1</sup> Wer eine Sache, von der er weiss oder annehmen muss, dass sie ein anderer durch eine nach diesem Gesetz strafbare Handlung erlangt hat, erwirbt, sich schenken lässt, zum Pfande nimmt, verheimlicht oder veräussern hilft, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 
 <sup>2</sup> Der Hehler wird nach der Strafdrohung der Vortat bestraft, wenn sie milder ist.
 
-### Art. 53 <a id="art-53"></a>
+### Art. 53 Begünstigung <a id="art-53"></a>
 
-Begünstigung
-
-<sup>1</sup> Wer in einem Strafverfahren aufgrund einer Widerhandlung nach den Artikeln 49–52 jemanden der Strafverfolgung oder dem Strafvollzug entzieht oder dazu beiträgt, einem Täter oder Teilnehmer die Vorteile einer solchen Widerhandlung zu sichern, wird nach der Strafdrohung bestraft, die auf den Täter anwendbar ist.
+<sup>1</sup> Wer in einem Strafverfahren aufgrund einer Widerhandlung nach den Artikeln <br>49–52 jemanden der Strafverfolgung oder dem Strafvollzug entzieht oder dazu beiträgt, einem Täter oder Teilnehmer die Vorteile einer solchen Widerhandlung zu sichern, wird nach der Strafdrohung bestraft, die auf den Täter anwendbar ist.
 
 <sup>2</sup> Wer dazu beiträgt, den Vollzug einer Massnahme nach diesem Gesetz oder darauf beruhenden Ausführungsbestimmungen zu verunmöglichen, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 
 <sup>3</sup> Steht ein Täter in so nahen Beziehungen zum Begünstigten, dass sein Verhalten entschuldbar ist, so kann das Gericht die Strafe mildern oder von einer Strafe absehen.
 
-### Art. 54 <a id="art-54"></a>
-
-Verbreitung von Gerüchten
+### Art. 54 Verbreitung von Gerüchten <a id="art-54"></a>
 
 Wer in Zeiten einer unmittelbar drohenden oder bereits bestehenden schweren Mangellage vorsätzlich und in der Absicht, sich oder einem andern einen unrechtmässigen Vorteil zu verschaffen, unwahre oder entstellende Behauptungen über geltende oder bevorstehende Massnahmen auf dem Gebiet der wirtschaftlichen Landesversorgung äussert oder verbreitet, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
-### Art. 55 <a id="art-55"></a>
-
-Strafverfolgung
+### Art. 55 Strafverfolgung <a id="art-55"></a>
 
 <sup>1</sup> Widerhandlungen gegen dieses Gesetz werden von den Kantonen verfolgt und beurteilt.
 
@@ -632,17 +528,13 @@ Strafverfolgung
 
 <sup>3</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 2 und eine durch die EZV zu verfolgende Widerhandlung dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet. Die EZV kann die Strafe angemessen erhöhen.
 
-### Art. 56 <a id="art-56"></a>
-
-Parteistellung des BWL
+### Art. 56 Parteistellung des BWL <a id="art-56"></a>
 
 Das BWL kann im Verfahren die Rechte einer Privatklägerschaft wahrnehmen und auch gegen einen Strafbefehl Einsprache erheben. Die Staatsanwaltschaft teilt dem BWL die Einleitung eines Vorverfahrens mit.
 
 ## 8. Kapitel: Vollzug
 
-### Art. 57 <a id="art-57"></a>
-
-Grundsatz
+### Art. 57 Grundsatz <a id="art-57"></a>
 
 <sup>1</sup> Der Bundesrat erlässt die Ausführungsbestimmungen und trifft die erforderlichen Massnahmen.
 
@@ -654,17 +546,13 @@ Grundsatz
 
 <sup>5</sup> Er sorgt für eine angemessene Information der Bevölkerung, der Unternehmen und der Behörden über die Versorgungslage und erteilt Empfehlungen zur Erhöhung der Versorgungssicherheit.
 
-### Art. 58 <a id="art-58"></a>
-
-Delegierte oder Delegierter für wirtschaftliche Landesversorgung
+### Art. 58 Delegierte oder Delegierter für wirtschaftliche Landesversorgung <a id="art-58"></a>
 
 <sup>1</sup> Der Bundesrat ernennt eine Delegierte oder einen Delegierten für wirtschaftliche Landesversorgung. Die oder der Delegierte stammt aus der Wirtschaft.
 
 <sup>2</sup> Die oder der Delegierte leitet das BWL und die Fachbereiche im Nebenamt.
 
-### Art. 59 <a id="art-59"></a>
-
-Kantone
+### Art. 59 Kantone <a id="art-59"></a>
 
 <sup>1</sup> Die Kantone erlassen die organisatorischen Vorschriften für den Vollzug der ihnen übertragenen Aufgaben und bestellen die erforderlichen Organe.
 
@@ -672,9 +560,7 @@ Kantone
 
 <sup>3</sup> Der Bundesrat beaufsichtigt den Vollzug durch die Kantone. Er handelt im Einzelfall anstelle eines säumigen Kantons auf dessen Kosten.
 
-### Art. 60 <a id="art-60"></a>
-
-Organisationen der Wirtschaft
+### Art. 60 Organisationen der Wirtschaft <a id="art-60"></a>
 
 <sup>1</sup> Der Bundesrat kann Organisationen der Wirtschaft öffentliche Aufgaben nach diesem Gesetz übertragen, insbesondere:
 
@@ -686,9 +572,7 @@ Organisationen der Wirtschaft
 
 <sup>3</sup> Das BWL beaufsichtigt die mit diesen Aufgaben betrauten Organisationen.
 
-### Art. 61 <a id="art-61"></a>
-
-Internationale Zusammenarbeit
+### Art. 61 Internationale Zusammenarbeit <a id="art-61"></a>
 
 <sup>1</sup> Der Bundesrat kann zur Sicherstellung der wirtschaftlichen Landesversorgung völkerrechtliche Verträge abschliessen über:
 
@@ -698,23 +582,17 @@ Internationale Zusammenarbeit
 
 <sup>2</sup> Er kann zur Erfüllung internationaler Verpflichtungen auch wirtschaftliche Interventionsmassnahmen ergreifen, wenn im Inland keine Mangellage droht oder besteht.
 
-### Art. 62 <a id="art-62"></a>
-
-Beobachtung der Versorgungslage und statistische Erhebungen
+### Art. 62 Beobachtung der Versorgungslage und statistische Erhebungen <a id="art-62"></a>
 
 <sup>1</sup> Der Bundesrat beobachtet dauernd die Versorgungslage und ordnet die für die Sicherstellung der wirtschaftlichen Landesversorgung erforderlichen statistischen Erhebungen an.
 
 <sup>2</sup> Dabei stützt er sich auf Erhebungen anderer Behörden und der Wirtschaft. Er stellt sicher, dass die Erhebung und Bearbeitung der statistischen Daten nicht zu Wettbewerbsverzerrungen führt.
 
-### Art. 63 <a id="art-63"></a>
-
-Geheimhaltungspflicht
+### Art. 63 Geheimhaltungspflicht <a id="art-63"></a>
 
 Wer beim Vollzug des Gesetzes mitwirkt, ist zur Verschwiegenheit verpflichtet.
 
-### Art. 64 <a id="art-64"></a>
-
-Auskunftspflicht
+### Art. 64 Auskunftspflicht <a id="art-64"></a>
 
 <sup>1</sup> Jede Person muss den zuständigen Behörden und den Organisationen der Wirtschaft alle für den Vollzug dieses Gesetzes erforderlichen Auskünfte erteilen, die notwendigen Unterlagen zur Verfügung stellen und den Zugang zu ihren Räumlichkeiten und Grundstücken gestatten.
 
@@ -722,31 +600,39 @@ Auskunftspflicht
 
 <sup>3</sup> Ungeachtet der Geheimhaltungspflicht stellt die EZV dem BWL, den Fachbereichen, den die Garantiefonds verwaltenden Trägerschaften und den Organisationen der Wirtschaft Belege und Daten zur Verfügung, soweit dies für den Vollzug dieses Gesetzes unerlässlich ist.
 
-[^art_64-1]: SR 312.0 
+[^art_64-1]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
 
 ## 9. Kapitel: Schlussbestimmungen
 
-### Art. 65 <a id="art-65"></a>
-
-Aufhebung und Änderung anderer Erlasse
+### Art. 65 Aufhebung und Änderung anderer Erlasse <a id="art-65"></a>
 
 Die Aufhebung und die Änderung anderer Erlasse werden im Anhang 2 geregelt.
 
-### Art. 66 <a id="art-66"></a>
-
-Referendum und Inkrafttreten
+### Art. 66 Referendum und Inkrafttreten <a id="art-66"></a>
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten. Anhang 1 (Art. 34 Abs. 1 und 4)
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-### Vorübergehende Nichtanwendbarkeit von Bestimmungen anderer Erlasse 
+Datum des Inkrafttretens: 1. Juni 2017[^art_66-1]
+
+[^art_66-1]: BRB vom 10. Mai 2017
+
+## Anhang 1
+
+(Art. 34 Abs. 1 und 4)
+
+### Vorübergehende Nichtanwendbarkeit von Bestimmungen anderer Erlasse
 
 Der Bundesrat kann folgende Bestimmungen vorübergehend für nicht anwendbar erklären:
 
-- 1. Artikel 2 Absatz 2 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^vorübergehende_nichtanwendbarkeit_von_be-1]. Anhang 2 (Art. 65)
+- 1. Artikel 2 Absatz 2 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^vorübergehende_nichtanwendbarkeit_von_be-1].
 
-[^vorübergehende_nichtanwendbarkeit_von_be-1]: SR 741.01 
+[^vorübergehende_nichtanwendbarkeit_von_be-1]: [SR **741.01**](https://fedlex.data.admin.ch/eli/cc/1959/679_705_685)
+
+## Anhang 2
+
+(Art. 65)
 
 ### Aufhebung und Änderung anderer Erlasse
 
@@ -754,8 +640,12 @@ I
 
 Das Landesversorgungsgesetz vom 8. Oktober 1982[^aufhebung_und_änderung_anderer_erlasse-1] wird aufgehoben.
 
+[^aufhebung_und_änderung_anderer_erlasse-1]: [[AS **1983** 931](https://fedlex.data.admin.ch/eli/oc/1983/931_931_931), [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)Anhang Ziff. 24, [**1995** 1018](https://fedlex.data.admin.ch/eli/oc/1995/1018_1018_1018)[1794](https://fedlex.data.admin.ch/eli/oc/1995/1794_1794_1794), [**1996** 3371](https://fedlex.data.admin.ch/eli/oc/1996/3371_3371_3371)Anhang 2 Ziff. 1, [**2001** 1439](https://fedlex.data.admin.ch/eli/oc/2001/205), [**2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)Anhang Ziff. 48, [**2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267)Anhang 1 Ziff. II 18, [**2012** 3655](https://fedlex.data.admin.ch/eli/oc/2012/419)Ziff. I 15]
+
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-[^aufhebung_und_änderung_anderer_erlasse-1]: [AS 1983 931, 1992 288 Anhang Ziff. 24, 1995 1018 1794, 1996 3371 Anhang 2 Ziff. 1, 2001 1439, 2006 2197 Anhang Ziff. 48, 2010 1881 Anhang 1 Ziff. II 18, 2012 3655 Ziff. I 15] 
+…[^aufhebung_und_änderung_anderer_erlasse-2]
+
+[^aufhebung_und_änderung_anderer_erlasse-2]: Die Änderung kann unter [AS **2017** 3097](https://fedlex.data.admin.ch/eli/oc/2017/308)konsultiert werden.
