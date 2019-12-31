@@ -4,7 +4,7 @@ nr: "902"
 title: "Kantonales Landwirtschaftsgesetz"
 short: "KLwG"
 link: "https://srl.lu.ch/app/de/texts_of_law/902"
-version_date: "2019-01-01"
+version_date: "2020-01-01"
 type: "Gesetz"
 adopted: "1995-09-12"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (KLwG)
 
-vom 12.09.1995 (Stand 01.01.2019)
+vom 12.09.1995 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -444,9 +444,7 @@ beschliesst:
 
 #### § 63a Öko-Qualitätsbeiträge <a id="art-63a"></a>
 
-<sup>1</sup> Die Standortgemeinden tragen die nach Abzug der Finanzhilfen des Bundes verbleibenden Restkosten für die Öko-Qualitätsbeiträge, die nach der Verordnung über die regionale Förderung der Qualität und der Vernetzung von ökologischen Ausgleichsflächen in der Landwirtschaft vom 4. April 2001[^art_63a-1] an die Bewirtschafterinnen und die Bewirtschafter ausgerichtet werden.
-
-[^art_63a-1]: SR [910.14](https://db.clex.ch/link/Bund/910.14/de)
+<sup>1</sup> …
 
 #### § 64 Förderung der Erhaltung von Erbgut <a id="art-64"></a>
 
@@ -769,3 +767,4 @@ K 1995 2576 | G 1995 421
 | 22.10.2018 | 01.01.2019 | § 58 Abs. 1, a. | eingefügt | G 2018-102 |
 | 22.10.2018 | 01.01.2019 | § 58 Abs. 1, b. | eingefügt | G 2018-102 |
 | 22.10.2018 | 01.01.2019 | § 58 Abs. 1, c. | eingefügt | G 2018-102 |
+| 18.02.2019 | 01.01.2020 | § 63a Abs. 1 | aufgehoben | G 2019-017 |
