@@ -4,7 +4,7 @@ nr: "892b"
 title: "Kantonale Asylverordnung"
 short: "KAsylV"
 link: "https://srl.lu.ch/app/de/texts_of_law/892b"
-version_date: "2017-03-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "2015-11-24"
 in_force_since: "2001-01-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Kantonale Asylverordnung
 
-vom 24.11.2015 (Stand 01.03.2017)
+vom 24.11.2015 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -92,31 +92,31 @@ beschliesst:
 
 | Haushaltgrösse | Betrag pro Person und tatsächlichen Anwesenheitstag |
 |---|---|
-| 1 Person | Fr. 11.-- |
-| 2 Personen | Fr. 10.50 |
-| 3 Personen | Fr. 9.25 |
-| 4 Personen | Fr. 8.15 |
-| 5 Personen | Fr. 7.45 |
-| 6 Personen | Fr. 7.05 |
-| 7 Personen | Fr. 6.70 |
-| 8 Personen | Fr. 6.45 |
-| 9 Personen | Fr. 6.25 |
-| für jede weitere Person | Fr. 4.80 |
+| 1 Person | Fr. 11.10 |
+| 2 Personen | Fr. 10.60 |
+| 3 Personen | Fr. 9.35 |
+| 4 Personen | Fr. 8.25 |
+| 5 Personen | Fr. 7.55 |
+| 6 Personen | Fr. 7.15 |
+| 7 Personen | Fr. 6.75 |
+| 8 Personen | Fr. 6.50 |
+| 9 Personen | Fr. 6.30 |
+| für jede weitere Person | Fr. 4.85 |
 
 <sup>3</sup> Ansätze bei Unterbringung in individuellen Unterkünften:
 
 | Haushaltgrösse | Betrag pro Person und Tag |
 |---|---|
-| 1 Person | Fr. 13.50 |
-| 2 Personen | Fr. 12.55 |
-| 3 Personen | Fr. 11.45 |
-| 4 Personen | Fr. 10.20 |
-| 5 Personen | Fr. 9.45 |
-| 6 Personen | Fr. 8.95 |
-| 7 Personen | Fr. 8.70 |
-| 8 Personen | Fr. 8.40 |
-| 9 Personen | Fr. 8.20 |
-| für jede weitere Person | Fr. 6.55 |
+| 1 Person | Fr. 13.65 |
+| 2 Personen | Fr. 12.70 |
+| 3 Personen | Fr. 11.60 |
+| 4 Personen | Fr. 10.30 |
+| 5 Personen | Fr. 9.55 |
+| 6 Personen | Fr. 9.05 |
+| 7 Personen | Fr. 8.80 |
+| 8 Personen | Fr. 8.50 |
+| 9 Personen | Fr. 8.30 |
+| für jede weitere Person | Fr. 6.60 |
 
 ##### § 8 Wohnkosten <a id="art-8"></a>
 
@@ -348,3 +348,23 @@ G 2015 285
 | 20.12.2016 | 01.03.2017 | § 7 Abs. 3, Tabelle, "8 Personen" / "Betrag pro Person und Tag" | geändert | G 2016-72 |
 | 20.12.2016 | 01.03.2017 | § 7 Abs. 3, Tabelle, "9 Personen" / "Betrag pro Person und Tag" | geändert | G 2016-72 |
 | 20.12.2016 | 01.03.2017 | § 7 Abs. 3, Tabelle, "für jede weitere Person" / "Betrag pro Person und Tag" | geändert | G 2016-72 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 2, Tabelle, "1 Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 2, Tabelle, "2 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 2, Tabelle, "3 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 2, Tabelle, "4 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 2, Tabelle, "5 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 2, Tabelle, "6 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 2, Tabelle, "7 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 2, Tabelle, "8 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 2, Tabelle, "9 Personen" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 2, Tabelle, "für jede weitere Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 3, Tabelle, "1 Person" / "Betrag pro Person und Tag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 3, Tabelle, "2 Personen" / "Betrag pro Person und Tag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 3, Tabelle, "3 Personen" / "Betrag pro Person und Tag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 3, Tabelle, "4 Personen" / "Betrag pro Person und Tag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 3, Tabelle, "5 Personen" / "Betrag pro Person und Tag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 3, Tabelle, "6 Personen" / "Betrag pro Person und Tag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 3, Tabelle, "7 Personen" / "Betrag pro Person und Tag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 3, Tabelle, "8 Personen" / "Betrag pro Person und Tag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 3, Tabelle, "9 Personen" / "Betrag pro Person und Tag" | geändert | G 2019-076 |
+| 10.12.2019 | 01.01.2020 | § 7 Abs. 3, Tabelle, "für jede weitere Person" / "Betrag pro Person und Tag" | geändert | G 2019-076 |
