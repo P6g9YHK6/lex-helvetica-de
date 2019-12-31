@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII B/22/1/2"
 title: "Statuten Abwasserverband Glarnerland"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-B.22.1.2"
-version_date: "2016-01-01"
+version_date: "2020-01-01"
 type: "Interkantonale Vereinbarung"
 adopted: "2021-06-22"
 in_force_since: "2004-01-01"
@@ -12,11 +12,11 @@ source_format: "lexwork"
 
 # Statuten für den Abwasserverband Glarnerland
 
-Vom 12.06.2012 (Stand 01.01.2016)
+Vom 12.06.2012 (Stand 01.01.2020)
 
 Der Abwasserverband Glarnerland,
 
-gestützt auf Artikel 3 Absatz 2 des Einführungsgesetzes zum Bundesgesetz über den Gewässerschutz[^preamble-1] sowie der Vereinbarung über Bau und Betrieb der gemeinsamen zentralen Abwasserreinigungsanlage in Bilten vom 19. Juli 1977 zwischen den Kantonen St. Gallen und Glarus[^preamble-2],
+gestützt auf Artikel 3 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer[^preamble-1] sowie der Vereinbarung über Bau und Betrieb der gemeinsamen zentralen Abwasserreinigungsanlage in Bilten vom 19. Juli 1977 zwischen den Kantonen St. Gallen und Glarus[^preamble-2],
 
 erlässt:
 
@@ -27,7 +27,7 @@ erlässt:
 
 ### Art. 1 Mitgliedgemeinden, Name und Rechtspersönlichkeit <a id="art-1"></a>
 
-<sup>1</sup> Die Gemeinden Glarus Süd, Glarus, Glarus Nord, Amden, Weesen und Schänis bilden unter dem Namen «Abwasserverband Glarnerland (AVG)» (nachfolgend Verband genannt) einen Zweckverband mit eigener Rechtspersönlichkeit gemäss Artikel 3 Absatz 2 des Einführungsgesetzes des Kantons Glarus zum Bundesgesetz über den Gewässerschutz sowie der Vereinbarung vom 19. Juli 1977 zwischen den Kantonen St. Gallen und Glarus.
+<sup>1</sup> Die Gemeinden Glarus Süd, Glarus, Glarus Nord, Amden, Weesen, Schänis und Quarten bilden unter dem Namen «Abwasserverband Glarnerland (AVG)» (nachfolgend Verband genannt) einen Zweckverband mit eigener Rechtspersönlichkeit gemäss Artikel 3 Absatz 1 des Einführungsgesetzes des Kantons Glarus zum Bundesgesetz über den Schutz der Gewässer sowie der Vereinbarung vom 19. Juli 1977 zwischen den Kantonen St. Gallen und Glarus.
 
 ### Art. 2 Sitz <a id="art-2"></a>
 
@@ -60,7 +60,7 @@ erlässt:
 
 #### Art. 6 Zusammensetzung <a id="art-6"></a>
 
-<sup>1</sup> Die Delegiertenversammlung setzt sich aus insgesamt 15 Vertretern der Mitgliedgemeinden zusammen.
+<sup>1</sup> Die Delegiertenversammlung setzt sich aus insgesamt 21 Vertretern der Mitgliedgemeinden zusammen.
 
 <sup>2</sup> Jede Mitgliedgemeinde hat Anrecht auf mindestens einen Delegierten.
 
@@ -81,7 +81,7 @@ erlässt:
 - c. die Wahl der Revisionsstelle;
 - d. die Aufsicht über die Verwaltung des Verbandes sowie über den Bau, Unterhalt und Betrieb der Anlagen;
 - e. die Festsetzung des Voranschlages (Budget);
-- f. die Beschlussfassung über neue einmalige Ausgaben für den gleichen Zweck und für Zusatzkredite bis zum Bruttobetrag von 2 Millionen Franken;
+- f. die Beschlussfassung über neue einmalige Ausgaben für den gleichen Zweck und für Zusatzkredite bis zum Bruttobetrag von 3 Millionen Franken;
 - g. die Beschlussfassung über neue wiederkehrende Ausgaben für den gleichen Zweck bis zum Betrag von 100’000 Franken im Jahr;
 - h. die Genehmigung der Jahresrechnung und den Bericht der Revisionsstelle;
 - i. die Genehmigung des Protokolls der Delegiertenversammlung;
@@ -119,7 +119,7 @@ erlässt:
 
 #### Art. 11 Zusammensetzung <a id="art-11"></a>
 
-<sup>1</sup> Die Vorsteherschaft besteht aus dem Präsidenten und sechs weiteren Mitgliedern. Die Gemeinden Weesen, Amden und Schänis des Kantons St. Gallen haben zusammen Anspruch auf mindestens einen Sitz.
+<sup>1</sup> Die Vorsteherschaft besteht aus dem Präsidenten und sieben weiteren Mitgliedern. Die Gemeinden Weesen, Amden, Schänis und Quarten des Kantons St. Gallen haben zusammen Anspruch auf mindestens zwei Sitze.
 
 <sup>2</sup> Die Vorsteherschaft ist Ausführungs- und Vollzugsorgan.
 
@@ -144,7 +144,7 @@ erlässt:
 - i. das Erteilen von Bewilligungen und Festsetzen der Bedingungen für Anschlüsse gemeindeeigener Zuleitungskanäle, direkter Schmutzwasseranschlüsse Privater (Art. 28 Abs. 2) und dergleichen an die Verbandsanlagen;
 - k. die Erhebung von gerichtlichen Klagen und Erledigung derartiger Prozesse durch Abstand oder Vergleich;
 - l. die Beschlussfassung über Ausgaben ausserhalb des Voranschlages, welche die zwingende Folge von Bestimmungen dieser Statuten, besonderer Beschlüsse der Delegiertenversammlung, gesetzlicher Vorschriften oder richterlicher Urteile sind;
-- m. die Beschlussfassung über neue, einmalige Ausgaben, die im Voranschlag nicht enthalten sind und im Einzelfalle 250’000 Franken nicht übersteigen, ausgenommen Buchstabe l hievor;
+- m. die Beschlussfassung über neue, einmalige Ausgaben, die im Voranschlag nicht enthalten sind und im Einzelfalle 500’000 Franken nicht übersteigen, ausgenommen Buchstabe l hievor;
 - n. die Beschlussfassung über neue, jährlich wiederkehrende Ausgaben bis 50’000 Franken im Einzelfalle, ausgenommen Besoldungen;
 - o. die Anstellung, Entschädigung und Aufsicht des Personals im Rahmen des Mitarbeiterreglements;
 - p. die Verwaltung des Verbandsvermögens;
@@ -333,7 +333,7 @@ erlässt:
 
 ### Art. 43 Inkrafttreten <a id="art-43"></a>
 
-<sup>1</sup> Diese Statuten treten mit der Annahme durch die zuständigen Organe der Mitgliedgemeinden sowie der Genehmigung durch die zuständigen Behörden der Vertragskantone am 1. Januar 2013 in Kraft. Sie ersetzen diejenigen vom 5. Oktober 2010.
+<sup>1</sup> Diese Statuten treten mit der Annahme durch die zuständigen Organe der Mitgliedgemeinden sowie der Genehmigung durch die zuständigen Behörden der Vertragskantone am 1. Januar 2020 in Kraft. Sie ersetzen diejenigen vom 12. Juni 2012.
 
 ### Art. 44 Interkantonale Vereinbarung der Kantone Glarus und St. Gallen <a id="art-44"></a>
 
