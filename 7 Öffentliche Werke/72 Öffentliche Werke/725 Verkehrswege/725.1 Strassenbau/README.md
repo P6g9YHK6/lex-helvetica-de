@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -12,7 +12,6 @@
 | [725.111](725.111%20Nationalstrassenverordnung%20%28NSV%29.md) | Nationalstrassenverordnung vom 7. November 2007 (NSV) | NSV | 2008-01-01 | 2020-01-01 ([AS 2019 3459](https://fedlex.data.admin.ch/eli/oc/2019/632)) |
 | [725.111.31](725.111.31%20Verordnung%20des%20UVEK%20%C3%BCber%20den%20Landerwerb%20bei%20der%20Fertigstellung%20des%20beschlossenen%E2%80%A6.md) | Verordnung des UVEK vom 4. Dezember 2007 über den Landerwerb bei der Fertigstellung des beschlossenen Nationalstrassennetzes |  | 2008-01-01 | 2008-01-01 ([AS 2007 7057](https://fedlex.data.admin.ch/eli/oc/2007/922)) |
 | [725.112.1](725.112.1%20Bundesbeschluss%20%C3%BCber%20den%20Ausbauschritt%202019%20f%C3%BCr%20die%20Nationalstrassen.md) | Bundesbeschluss vom 21. Juni 2019 über den Ausbauschritt 2019 für die Nationalstrassen |  | 2020-01-01 | 2020-01-01 ([AS 2019 4767](https://fedlex.data.admin.ch/eli/oc/2019/784)) |
-| [725.113.11](725.113.11%20Bundesbeschluss%20%C3%BCber%20das%20Nationalstrassennetz.md) | Bundesbeschluss vom 21. Juni 1960 über das Nationalstrassennetz |  | 1960-06-21 | 2002-01-01 ([AS 2001 3090](https://fedlex.data.admin.ch/eli/oc/2001/464)) |
 | [725.116.2](725.116.2%20Bundesgesetz%20%C3%BCber%20die%20Verwendung%20der%20zweckgebundenen%20Mineral%C3%B6lsteuer%20und%20weiterer%E2%80%A6%20%28MinVG%29.md) | Bundesgesetz vom 22. März 1985 über die Verwendung der zweckgebundenen Mineralölsteuer und weiterer für den Strassen- und Luftverkehr zweckgebundener Mittel (MinVG) | MinVG | 1985-01-01 | 2020-01-01 ([AS 1998 2308](https://fedlex.data.admin.ch/eli/oc/1998/2308_2308_2308)) |
 | [725.116.21](725.116.21%20Verordnung%20%C3%BCber%20die%20Verwendung%20der%20zweckgebundenen%20Mineral%C3%B6lsteuer%20und%20weiterer%E2%80%A6%20%28MinVV%29.md) | Verordnung vom 7. November 2007 über die Verwendung der zweckgebundenen Mineralölsteuer und weiterer für den Strassenverkehr zweckgebundener Mittel (MinVV) | MinVV | 2008-01-01 | 2020-01-01 ([AS 2017 6801](https://fedlex.data.admin.ch/eli/oc/2017/760)) |
 | [725.116.214](725.116.214%20Verordnung%20des%20UVEK%20%C3%BCber%20Fristen%20und%20Beitragsberechnung%20f%C3%BCr%20Massnahmen%20im%20Rahmen%20des%20Programms%E2%80%A6%20%28PAvV%29%20%282017%29.md) | Verordnung des UVEK vom 20. Dezember 2017 über Fristen und Beitragsberechnung für Massnahmen im Rahmen des Programms Agglomerationsverkehr (PAvV) | PAvV | 2018-02-01 | 2018-02-01 ([AS 2018 73](https://fedlex.data.admin.ch/eli/oc/2018/23)) |
