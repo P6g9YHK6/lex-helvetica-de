@@ -4,7 +4,7 @@ nr: "III B/7/1"
 title: "Verordnung mit Gebührentarif zum Schweizerischen Zivilgesetzbuch und zum Schweizerischen Obligationenrecht"
 short: "Gebührentarif ZGB, GebT ZGB"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.7.1"
-version_date: "2016-05-24"
+version_date: "2020-01-01"
 type: "Dekret"
 adopted: "2022-02-09"
 in_force_since: "2006-05-07"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verordnung mit Gebührentarif zum Schweizerischen Zivilgesetzbuch und zum Schweizerischen Obligationenrecht
 
-Vom 16.02.1949 (Stand 24.05.2016)
+Vom 16.02.1949 (Stand 01.01.2020)
 
 (Erlassen vom Landrat am 16. Februar 1949)
 
@@ -194,12 +194,12 @@ Vom 16.02.1949 (Stand 24.05.2016)
 <sup>1a</sup> **Eintragungen Grundeigentum[^art_41-1]**
 
 - 0 (Ist kein Erwerbspreis vereinbart oder liegt er deutlich unter dem Steuerwert, ist dieser massgebend.)
-- 1 Übertragung von Grundeigentum: 5 Promille des Erwerbspreises (Ausnahmen: Nrn. 2–5), mindestens 100 Franken
+- 1 Übertragung von Grundeigentum: 3,5 Promille des Erwerbspreises (Ausnahmen: Nrn. 2–5), mindestens 100 Franken
 - 2 Erwerb von Grundeigentum infolge Erbgang 100 Franken
-- 3 Erwerb von Grundeigentum infolge Erbteilung, Vermächtnis, Erbanteilsabtretung: 3 Promille des Steuerwertes, mindestens 100 Franken
-- 4 Fusion 100–500 Franken
+- 3 Erwerb von Grundeigentum infolge Erbteilung, Vermächtnis, Erbanteilsabtretung: 2 Promille des Steuerwertes, mindestens 100 Franken
+- 4 Fusion 100–5000 Franken
   - 4.1. Spaltung und Vermögensübertragung nach Fusionsgesetz: 1 Promille des Erwerbpreises oder des allfälligen höheren Steuerwerts 100–5000 Franken (mindestens bis maximal)
-- 5 Eintragung einer Änderung im Grundeigentum, die nach ehelichem Güterrecht eintritt (Art. 665 Abs. 3 ZGB): 3 Promille des anteiligen Steuerwertes, mindestens aber 100 Franken
+- 5 Eintragung einer Änderung im Grundeigentum, die nach ehelichem Güterrecht eintritt (Art. 665 Abs. 3 ZGB): 2 Promille des anteiligen Steuerwertes, mindestens aber 100 Franken
 - 6 Erwerb von Grundeigentum infolge Sacheinlage/Sachübernahme: 5 Promille des Buchwertes; mindestens aber 100 Franken
 - 7 Erwerb von Grundeigentum infolge Ein- und Austritt von Mitgliedern einer Gemeinschaft zur gesamten Hand: Gebühr gemäss Nr. 1 bezogen auf die anwachsende Anteilsberechtigung, mindestens aber 100 Franken
 - 8 Grenzänderungen, Teilung oder Vereinigung von Grundstücken (bei Eigentumsübertragungen gilt Nr. 1) 100 Franken
@@ -215,13 +215,13 @@ Vom 16.02.1949 (Stand 24.05.2016)
 - 14 Errichtung oder Erhöhung eines Grundpfandrechtes: 3 Promille der Pfandsumme bzw. des Erhöhungsbetrages, mindestens aber 50 Franken
 - 15 Neuausfertigung eines Grundpfandtitels ohne Erhöhung der Pfandsumme 50 Fanken
 - 16 Neuausfertigung eines Grundpfandtitels anstelle eines entkräfteten (Art. 152 Abs. 2 GBV) 50 Franken
-- 17 Umwandlung von Pfandrechten 50 Franken
+- 17 Umwandlung von Pfandrechten 80 Franken
 - 18 Pfandzuschreibung, Pfandvermehrung oder Pfandentlassung, je Pfandrecht 20 Franken
 - 19 Herabsetzung der Pfandsumme, je Pfandrecht je 20 Franken
 - 20 Rang- und/oder Vorgangsänderung, je Pfandrecht 20 Franken
 - 21 Eintragung einer leeren Pfandstelle oder eines vorbehaltenen Vorgangs 20 Franken
 - 22 Änderung der Zins-, Kündigungs- oder Abzahlungsbestimmungen, je Pfandrecht 20 Franken
-- 23 Einschreibung im Gläubigerregister oder Gläubigerwechsel, je Pfandrecht 30 Franken
+- 23 Einschreibung im Gläubigerregister oder Gläubigerwechsel, je Pfandrecht 50 Franken
 - 24 Errichtung von gesetzlichen Pfandrechten, je Pfandrecht 50 Franken
 
 <sup>1c</sup> **Eintragungen Dienstbarkeiten und Grundlasten[^art_41-3]**
@@ -382,3 +382,9 @@ N 13 772
 | 24.05.2016 | 24.05.2016 | Art. 11 | aufgehoben | SBE 2016 11 |
 | 24.05.2016 | 24.05.2016 | Art. 12 | aufgehoben | SBE 2016 11 |
 | 24.05.2016 | 24.05.2016 | Art. 13 | aufgehoben | SBE 2016 11 |
+| 13.02.2019 | 01.01.2020 | Art. 41 Abs. 1a, 1 | geändert | SBE 2019 05 |
+| 13.02.2019 | 01.01.2020 | Art. 41 Abs. 1a, 3 | geändert | SBE 2019 05 |
+| 13.02.2019 | 01.01.2020 | Art. 41 Abs. 1a, 4 | geändert | SBE 2019 05 |
+| 13.02.2019 | 01.01.2020 | Art. 41 Abs. 1a, 5 | geändert | SBE 2019 05 |
+| 13.02.2019 | 01.01.2020 | Art. 41 Abs. 1b, 17 | geändert | SBE 2019 05 |
+| 13.02.2019 | 01.01.2020 | Art. 41 Abs. 1b, 23 | geändert | SBE 2019 05 |
