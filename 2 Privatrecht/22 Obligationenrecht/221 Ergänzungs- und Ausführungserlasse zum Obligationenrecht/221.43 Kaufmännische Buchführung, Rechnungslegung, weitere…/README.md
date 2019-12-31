@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [221.431](221.431%20Verordnung%20%C3%BCber%20die%20F%C3%BChrung%20und%20Aufbewahrung%20der%20Gesch%C3%A4ftsb%C3%BCcher%20%28Gesch%C3%A4ftsb%C3%BCcherverordnung%3B%20GeB%C3%BCV%29.md) | Verordnung vom 24. April 2002 über die Führung und Aufbewahrung der Geschäftsbücher (Geschäftsbücherverordnung; GeBüV) | GeBüV | 2002-06-01 | 2013-01-01 ([AS 2012 6709](https://fedlex.data.admin.ch/eli/oc/2012/812)) |
-| [221.432](221.432%20Verordnung%20%C3%BCber%20die%20anerkannten%20Standards%20zur%20Rechnungslegung%20%28VASR%29.md) | Verordnung vom 21. November 2012 über die anerkannten Standards zur Rechnungslegung (VASR) | VASR | 2013-01-01 | 2015-01-01 ([AS 2014 1269](https://fedlex.data.admin.ch/eli/oc/2014/273)) |
+| [221.432](221.432%20Verordnung%20%C3%BCber%20die%20anerkannten%20Standards%20zur%20Rechnungslegung%20%28VASR%29.md) | Verordnung vom 21. November 2012 über die anerkannten Standards zur Rechnungslegung (VASR) | VASR | 2013-01-01 | 2020-01-01 ([AS 2019 4633](https://fedlex.data.admin.ch/eli/oc/2019/763)) |
