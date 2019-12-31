@@ -3,7 +3,7 @@ canton: "LU"
 nr: "717"
 title: "Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen"
 link: "https://srl.lu.ch/app/de/texts_of_law/717"
-version_date: "2010-01-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "1989-12-19"
 in_force_since: "2004-04-01"
@@ -12,16 +12,15 @@ source_format: "lexwork"
 
 # Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen
 
-vom 19.12.1989 (Stand 01.01.2010)
+vom 19.12.1989 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^preamble-1] und § 10 Absatz 4 des Wasserbaugesetzes vom 30. Januar 1979[^preamble-2], auf Antrag des Justizdepartementes,
+gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^preamble-1],
 
 beschliesst:
 
 [^preamble-1]: SRL Nr. [709a](https://srl.lu.ch/data/709a/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^preamble-2]: SRL Nr. [760](https://srl.lu.ch/data/760/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## 1 Allgemeine Bestimmungen
 
@@ -44,7 +43,7 @@ beschliesst:
 
 ### § 3 Schutz der Hecken, Feldgehölze und Uferbestockungen[^art_2-2] <a id="art-3"></a>
 
-<sup>1</sup> Hecken, Feldgehölze und Uferbestockungen sind geschützt.
+<sup>1</sup> Hecken, Feldgehölze und Uferbestockungen sind geschützt. Als Uferbestockungen gelten Bäume und Sträucher in gruppenweise geschlossenem Bestand sowie Einzelbäume.
 
 <sup>2</sup> Ihre vorübergehende oder dauernde Beseitigung ist untersagt, insbesondere
 
@@ -70,7 +69,13 @@ beschliesst:
 
 <sup>1</sup> Zur Förderung der Vielfalt von Pflanzen und Tieren in Hecken, Feldgehölzen und Uferbestockungen ist die dem Schutzzweck entsprechende Nutzung und Pflege, insbesondere das periodische Auslichten, gestattet.
 
-<sup>2</sup> Bei Uferbestockungen ist überdies § 10 Absatz 2 des Wasserbaugesetzes zu berücksichtigen.
+<sup>2</sup> Bei Uferbestockungen haben die Nutzung und Pflege Rücksicht zu nehmen auf
+
+- a. den ungehinderten Abfluss des Hochwassers,
+- b. die Sicherung der Böschung,
+- c. die Bestockung als Lebensraum für Tiere und Pflanzen,
+- d. den landschaftstypischen Charakter der Bäume und Sträucher,
+- e. die landwirtschaftliche Nutzung des anstossenden Kulturlandes.
 
 <sup>3</sup> Ein Abschnitt einer Hecke, eines Feldgehölzes oder einer Uferbestockung darf höchstens alle drei Jahre auf den Stock gesetzt werden. Der auf den Stock gesetzte Abschnitt darf einen Drittel des Gesamtbestandes nicht überschreiten, bei Uferbestockungen höchstens aber 200 m lang sein.
 
@@ -82,18 +87,19 @@ beschliesst:
 
 ### § 7 Gesuch <a id="art-7"></a>
 
-<sup>1</sup> Das Gesuch um eine Ausnahmebewilligung ist schriftlich und begründet bei der Gemeinde einzureichen. Das Schutzobjekt, auf welches sich das Gesuch bezieht, ist genau zu bezeichnen.
+<sup>1</sup> Das Gesuch um eine Ausnahmebewilligung ist schriftlich und begründet bei der zuständigen Bewilligungsbehörde einzureichen. Das Schutzobjekt, auf welches sich das Gesuch bezieht, ist genau zu bezeichnen.
 
 ### § 8 Bewilligungsbehörde <a id="art-8"></a>
 
 <sup>1</sup> Über das Gesuch entscheidet
 
-- a. die Dienststelle Landwirtschaft und Wald[^art_8-1], wenn sich das geschützte Objekt in einem Gebiet befindet, für das der Regierungsrat eine Schutzverordnung erlassen hat,
+- a. die Dienststelle Landwirtschaft und Wald[^art_8-1], wenn sich das geschützte Objekt an einem Gewässerabschnitt, der gemäss § 10 Absatz 2 des Wasserbaugesetzes[^art_8-2] vom Kanton betrieblich zu unterhalten ist, oder in einem Gebiet, für das der Regierungsrat eine Schutzverordnung erlassen hat, befindet.
 - b. in den übrigen Fällen die Gemeinde.
 
-<sup>2</sup> Ist die Dienststelle Landwirtschaft und Wald zuständig, leitet die Gemeinde das Gesuch mit ihrer Stellungnahme der Dienststelle weiter.
+<sup>2</sup> …
 
 [^art_8-1]: Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in den §§ 8 und 9 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt.
+[^art_8-2]: SRL Nr. [760](https://srl.lu.ch/data/760/de)
 
 ### § 9 Mitteilung der Entscheide <a id="art-9"></a>
 
@@ -162,3 +168,14 @@ G 1990 262
 | 11.12.2007 | 01.01.2008 | § 8 Abs. 1, b. | geändert | G 2007 445 |
 | 11.12.2007 | 01.01.2008 | § 8 Abs. 2 | geändert | G 2007 445 |
 | 11.12.2007 | 01.01.2008 | § 9 Abs. 1 | geändert | G 2007 445 |
+| 15.10.2019 | 01.01.2020 | Ingress | geändert | G 2019-044 |
+| 15.10.2019 | 01.01.2020 | § 3 Abs. 1 | geändert | G 2019-044 |
+| 15.10.2019 | 01.01.2020 | § 5 Abs. 2 | geändert | G 2019-044 |
+| 15.10.2019 | 01.01.2020 | § 5 Abs. 2, a. | eingefügt | G 2019-044 |
+| 15.10.2019 | 01.01.2020 | § 5 Abs. 2, b. | eingefügt | G 2019-044 |
+| 15.10.2019 | 01.01.2020 | § 5 Abs. 2, c. | eingefügt | G 2019-044 |
+| 15.10.2019 | 01.01.2020 | § 5 Abs. 2, d. | eingefügt | G 2019-044 |
+| 15.10.2019 | 01.01.2020 | § 5 Abs. 2, e. | eingefügt | G 2019-044 |
+| 15.10.2019 | 01.01.2020 | § 7 Abs. 1 | geändert | G 2019-044 |
+| 15.10.2019 | 01.01.2020 | § 8 Abs. 1, a. | geändert | G 2019-044 |
+| 15.10.2019 | 01.01.2020 | § 8 Abs. 2 | aufgehoben | G 2019-044 |

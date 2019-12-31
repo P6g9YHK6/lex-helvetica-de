@@ -3,7 +3,7 @@ canton: "LU"
 nr: "739"
 title: "Reklameverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/739"
-version_date: "2016-01-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "1997-06-03"
 in_force_since: "2006-03-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Reklameverordnung
 
-vom 03.06.1997 (Stand 01.01.2016)
+vom 03.06.1997 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -117,7 +117,7 @@ beschliesst:
 
 #### § 11 Entscheid <a id="art-11"></a>
 
-<sup>1</sup> Die Bewilligungsbehörde entscheidet über das Reklamegesuch, sobald die Stellungnahmen der interessierten kantonalen Dienststellen vorliegen oder die dafür gesetzte Frist unbenützt abgelaufen ist. Vorbehalten bleiben die Vorschriften zur Koordination bei Baubewilligungsverfahren nach dem Planungs- und Baugesetz und bei Projektbewilligungsverfahren nach dem Strassengesetz vom 21. März 1995[^art_11-1], nach dem Weggesetz vom 23. Oktober 1990[^art_11-2] und nach dem Wasserbaugesetz vom 30. Januar 1979[^art_11-3] sowie weitere Bewilligungen, insbesondere nach dem Gesetz über den Natur- und Landschaftsschutz vom 18. September 1990 (§ 29)[^art_11-4].
+<sup>1</sup> Die Bewilligungsbehörde entscheidet über das Reklamegesuch, sobald die Stellungnahmen der interessierten kantonalen Dienststellen vorliegen oder die dafür gesetzte Frist unbenützt abgelaufen ist. Vorbehalten bleiben die Vorschriften zur Koordination bei Baubewilligungsverfahren nach dem Planungs- und Baugesetz und bei Projektbewilligungsverfahren nach dem Strassengesetz vom 21. März 1995[^art_11-1], nach dem Weggesetz vom 23. Oktober 1990[^art_11-2] und nach dem Wasserbaugesetz vom 17. Juni 2019[^art_11-3] sowie weitere Bewilligungen, insbesondere nach dem Gesetz über den Natur- und Landschaftsschutz vom 18. September 1990 (§ 29)[^art_11-4].
 
 <sup>2</sup> Soweit die Bewilligungsbehörde in den ausdrücklich vorgesehenen Fällen Ausnahmen von den Vorschriften dieser Verordnung oder von den bundesrechtlichen Vorschriften bewilligen will, hat sie dies in der Bewilligung, nötigenfalls mit Bedingungen und Auflagen, ausdrücklich festzuhalten.
 
@@ -284,3 +284,4 @@ G 1997 149
 | 01.02.2011 | 15.02.2011 | § 6 | geändert | G 2011 74 |
 | 24.11.2015 | 01.01.2016 | § 6 Abs. 1 | geändert | G 2015 346 |
 | 24.11.2015 | 01.01.2016 | § 6 Abs. 2 | eingefügt | G 2015 346 |
+| 15.10.2019 | 01.01.2020 | § 11 Abs. 1 | geändert | G 2019-044 |
