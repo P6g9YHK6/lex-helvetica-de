@@ -4,7 +4,7 @@ nr: "770"
 title: "Wassernutzungs- und Wasserversorgungsgesetz"
 short: "WNVG"
 link: "https://srl.lu.ch/app/de/texts_of_law/770"
-version_date: "2015-06-01"
+version_date: "2020-01-01"
 type: "Gesetz"
 adopted: "2003-01-20"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (WNVG)
 
-vom 20.01.2003 (Stand 01.06.2015)
+vom 20.01.2003 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -50,12 +50,14 @@ beschliesst:
 
 <sup>1</sup> Öffentliche Wasservorkommen sind
 
-- a. die dauernd oder periodisch Wasser führenden, fliessenden oder stehenden Gewässer, an denen nicht private dingliche Rechte nachgewiesen sind,
+- a. die öffentlichen Gewässer im Sinn des Wasserbaugesetzes vom 17. Juni 2019[^art_3-1],
 - b. die Grundwasservorkommen mit einer mittleren Ergiebigkeit von mindestens 200 Minutenliter.
 
 <sup>2</sup> Die Verfügung über öffentliche Wasservorkommen steht dem Kanton zu.
 
 <sup>3</sup> Private Rechte können ganz oder teilweise abgelöst oder eingeschränkt werden, wenn aufgrund der Grösse, Bedeutung oder Funktion des Wasservorkommens ein überwiegendes öffentliches Interesse nachgewiesen wird. Das Enteignungsrecht ist sinngemäss anzuwenden.
+
+[^art_3-1]: SRL Nr. [760](https://srl.lu.ch/data/760/de)
 
 ### § 4 Private Wasservorkommen <a id="art-4"></a>
 
