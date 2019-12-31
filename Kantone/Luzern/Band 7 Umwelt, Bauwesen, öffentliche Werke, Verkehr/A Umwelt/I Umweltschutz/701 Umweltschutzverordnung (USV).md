@@ -4,7 +4,7 @@ nr: "701"
 title: "Umweltschutzverordnung"
 short: "USV"
 link: "https://srl.lu.ch/app/de/texts_of_law/701"
-version_date: "2019-01-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "1998-12-15"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (USV)
 
-vom 15.12.1998 (Stand 01.01.2019)
+vom 15.12.1998 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -491,4 +491,4 @@ G 1998 553
 
 ## Anhänge
 
-- [Anhang 1: Zur Prüfung der Umweltverträglichkeit (UVP) massgebliche Verfahren](https://srl.lu.ch/api/annex_document_dictionaries/1708)
+- [Anhang 1: Zur Prüfung der Umweltverträglichkeit (UVP) massgebliche Verfahren](https://srl.lu.ch/api/annex_document_dictionaries/2186)
