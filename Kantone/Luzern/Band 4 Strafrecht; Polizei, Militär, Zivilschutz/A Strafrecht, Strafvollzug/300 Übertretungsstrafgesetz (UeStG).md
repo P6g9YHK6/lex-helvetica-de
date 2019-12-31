@@ -4,7 +4,7 @@ nr: "300"
 title: "Übertretungsstrafgesetz"
 short: "UeStG"
 link: "https://srl.lu.ch/app/de/texts_of_law/300"
-version_date: "2013-01-01"
+version_date: "2020-01-01"
 type: "Gesetz"
 adopted: "1976-09-14"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (UeStG)
 
-vom 14.09.1976 (Stand 01.01.2013)
+vom 14.09.1976 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -27,9 +27,14 @@ beschliesst:
 
 ## 1 Allgemeine Bestimmungen
 
-### § 1 Verhältnis zum StGB <a id="art-1"></a>
+### § 1 Anwendung von StGB und OBG <a id="art-1"></a>
 
-<sup>1</sup> Die allgemeinen Bestimmungen des StGB finden auf die nach dem kantonalen Strafrecht strafbaren Tatbestände unter Vorbehalt der nachstehenden Vorschriften Anwendung.
+<sup>1</sup> Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^art_1-1] (StGB) finden auf die nach dem kantonalen Strafrecht strafbaren Tatbestände unter Vorbehalt der nachstehenden Vorschriften Anwendung.
+
+<sup>2</sup> Das Ordnungsbussengesetz (OBG) vom 18. März 2016[^art_1-2] gilt auch für Verfahren in Anwendung des kantonalen Ordnungsbussenrechts.
+
+[^art_1-1]: SR [311.0](https://db.clex.ch/link/Bund/311.0/de).
+[^art_1-2]: SR [314.1](https://db.clex.ch/link/Bund/314.1/de) (AS 2017 6559). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ### § 2 Vorsatz und Fahrlässigkeit <a id="art-2"></a>
 
@@ -53,13 +58,11 @@ beschliesst:
 
 ### § 5 Ordnungsbussen <a id="art-5"></a>
 
-<sup>1</sup> Der Regierungsrat bestimmt, bei welchen geringfügigen Übertretungen die Polizeiorgane Ordnungsbussen erheben dürfen, wenn der Fehlbare damit einverstanden ist.
+<sup>1</sup> Die Luzerner Polizei und die in Spezialerlassen bezeichneten Vollzugsbehörden erheben bei Übertretungen gegen kantonales Recht, auf die das Ordnungsbussenverfahren angewendet wird, die Ordnungsbussen.
 
-<sup>2</sup> Er bestimmt, wie hoch die Bussen für die einzelnen Übertretungen sind und welches Verfahren anzuwenden ist. Die Höchstgrenze der Ordnungsbussen entspricht derjenigen des Ordnungsbussengesetzes vom 24. Juni 1970[^art_5-1].
+<sup>2</sup> Der Regierungsrat regelt durch Verordnung, für welche geringfügigen Übertretungen gegen kantonales Recht eine Ordnungsbusse erhoben wird und wie hoch die Bussen für die einzelnen Übertretungen sind.
 
-<sup>3</sup> Die Ordnungsbussen nach dem Ordnungsbussengesetz bleiben vorbehalten.
-
-[^art_5-1]: SR [741.03](https://db.clex.ch/link/Bund/741.03/de)
+<sup>3</sup> Er bestimmt die für die Erhebung von Ordnungsbussen des eidgenössischen Rechts zuständigen Behörden.
 
 ## 2 Die einzelnen Übertretungen
 
@@ -67,12 +70,11 @@ beschliesst:
 
 #### § 6 Vernachlässigung von Aufsicht und Pflege <a id="art-6"></a>
 
-<sup>1</sup> Wer eine ihm anvertraute, hilfsbedürftige Person vernachlässigt, wird mit Busse[^art_6-1] bestraft, wenn die Tat nicht unter die Art. 134 und 219 StGB[^art_6-2] fällt.
+<sup>1</sup> Wer eine ihm anvertraute hilfsbedürftige Person vernachlässigt, wird mit Busse[^art_6-1] bestraft, wenn die Tat nicht unter den Artikel 219 StGB fällt.
 
 <sup>2</sup> Der Richter verständigt die Kindes- und Erwachsenenschutzbehörde.
 
 [^art_6-1]: Gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurde in den §§ 6–13, 15, 17, 18, 20–26, 29 und 31–35 der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
-[^art_6-2]: SR [311.0](https://db.clex.ch/link/Bund/311.0/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 #### § 7 … <a id="art-7"></a>
 
@@ -288,3 +290,10 @@ G 1976 223
 | 28.04.2008 | 08.02.2009 | § 8 Abs. 1 | geändert | G 2009 19 |
 | 28.04.2008 | 08.02.2009 | § 16 | aufgehoben | G 2009 19 |
 | 13.12.2011 | 01.01.2013 | § 6 Abs. 2 | geändert | G 2012 45 |
+| 09.09.2019 | 01.01.2020 | § 1 | Titel geändert | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 1 Abs. 1 | geändert | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 1 Abs. 2 | eingefügt | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 5 Abs. 1 | geändert | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 5 Abs. 2 | geändert | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 5 Abs. 3 | geändert | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 6 Abs. 1 | geändert | G 2019-059 |
