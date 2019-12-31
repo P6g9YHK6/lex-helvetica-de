@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [611.001](611.001%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Rechnungslegung.md) | Standeskommissionsbeschluss über die Rechnungslegung |  | 2015-01-01 | 2016-01-05 |
+| [611.001](611.001%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Rechnungslegung.md) | Standeskommissionsbeschluss über die Rechnungslegung |  | 2015-01-01 | 2020-01-01 |
