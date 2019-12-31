@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV A/21/1"
 title: "Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-A.21.1"
-version_date: "2018-11-15"
+version_date: "2020-01-01"
 type: "Anderes"
 adopted: "1991-01-24"
 in_force_since: "2002-05-30"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus
 
-Vom 24.01.1991 (Stand 15.11.2018)
+Vom 24.01.1991 (Stand 01.01.2020)
 
 (Beschlossen an der ausserordentlichen Synode vom 24. Januar 1991)
 
@@ -1073,6 +1073,10 @@ Vom 24.01.1991 (Stand 15.11.2018)
 
 <sup>2</sup> Eventuelle Leistungen aus Versicherungsansprüchen, deren Prämien die Angestellten nicht selber bezahlt haben, fallen der Kirchgemeinde zu.
 
+##### Art. 160a Berufliche Vorsorge <a id="art-160a"></a>
+
+<sup>1</sup> Die berufliche Vorsorge gemäss Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) der Angestellten der Kirchgemeinden und der Landeskirche regelt die Synode auf dem Verordnungsweg.
+
 #### 1.7.2. Pfarrpersonen
 
 ##### Art. 161 Einrichtung des Pfarramtes <a id="art-161"></a>
@@ -1172,43 +1176,47 @@ Vom 24.01.1991 (Stand 15.11.2018)
 - b. die Spesenentschädigung sowie
 - c. die Anstellungsbedingungen der Pfarrperson. Der kantonale Kirchenrat erstellt einen Musteranstellungsvertrag und ein Pflichtenheft, welche unter Vorbehalt abweichender Vertragsbestimmungen für die Kirchgemeinden verbindlich sind. Der Entwurf des Anstellungsvertrags ist dem kantonalen Kirchenrat zur Stellungnahme zuzustellen.
 
-<sup>3</sup> Grundlage des Vorsorgeschutzes bilden die Statuten und das Reglement der Pensionskasse PERKOS und die ergänzenden Verordnungen der Synode.
+<sup>3</sup> …
 
 <sup>4</sup> Pfarrpersonen sind verpflichtet, in der von der Gemeinde zur Verfügung gestellten Amtswohnung Wohnsitz zu nehmen.
 
 ##### Art. 174 Rücktritt <a id="art-174"></a>
 
-<sup>1</sup> Auf den Eintritt des AHV-Alters sind Pfarrpersonen verpflichtet, vom Pfarramt zurückzutreten.
+<sup>1</sup> Die ordentliche Pensionierung erfolgt auf Ende des Monats, in welchem das ordentliche Rücktrittsalter gemäss Vorsorgereglement der Pensionskasse erreicht wird.
 
 <sup>2</sup> Bei Pfarrermangel oder für Stellvertretungsaufgaben können sie als Pfarrprovisor oder Pfarrprovisorin beauftragt werden.
 
 <sup>3</sup> Beim Tod von im Amt stehenden Pfarrpersonen wird die Barbesoldung noch für den laufenden und die folgenden drei Monate ausgerichtet. Die hinterbliebene Familie ist berechtigt, die Amtswohnung bis zu einem halben Jahr weiter zu benützen.
 
-##### Art. 175 Kurze Weiterbildung <a id="art-175"></a>
+##### Art. 175 Weiterbildung <a id="art-175"></a>
 
-<sup>1</sup> Pfarrpersonen sind verpflichtet, sich regelmässig weiterzubilden. Sie haben Anrecht auf sogenannte kurze Weiterbildung im Umfang von einer Woche bzw. fünf ganzen oder zehn halben Tagen pro Jahr. Vor- oder Nachmittagskurse gelten als halbe Tage.
+<sup>1</sup> Pfarrpersonen sind verpflichtet, sich regelmässig weiterzubilden. Sie haben dem kantonalen Kirchenrat jährlich über ihre absolvierte Weiterbildung Bericht zu erstatten.
 
-<sup>2</sup> In den ersten fünf Amtsjahren sind Amtseinsteigerinnen und Amtseinsteiger zur Weiterbildung gemäss der Ordnung des Konkordats für Weiterbildung in den ersten fünf Amtsjahren (WEA) verpflichtet.
+<sup>2–3</sup> …
 
-<sup>3</sup> Einzelheiten regelt der kantonale Kirchenrat in einem Reglement.
+##### Art. 175a Kurze Weiterbildung <a id="art-175a"></a>
 
-##### Art. 176 Vertiefte Weiterbildung und Langzeitweiterbildung <a id="art-176"></a>
+<sup>1</sup> Pfarrpersonen haben Anrecht auf eine kurze Weiterbildung von fünf ganzen oder zehn halben Tagen pro Jahr.
 
-<sup>1</sup> Für die Berechnung des Anrechts auf vertiefte Weiterbildung oder Langzeitweiterbildung wird die Anstellungszeit von Pfarrpersonen in einen Zehn-Jahres-Zyklus eingeteilt. Der Zyklus beginnt nach einer allfälligen fünfjährigen WEA-Zeit. Ein erneuter Zehn-Jahres-Zyklus beginnt erst nach Beendigung der vertieften Weiterbildung oder der Langzeitweiterbildung.
+<sup>2</sup> In den ersten fünf Amtsjahren sind Amtseinsteigerinnen und Amtseinsteiger zur Weiterbildung gemäss der «Ordnung des Konkordats für die Weiterbildung in den ersten fünf Amtsjahren» (WEA) verpflichtet. In dieser Zeit besteht kein Anrecht auf zusätzliche kurze Weiterbildung.
 
-<sup>2</sup> Ab Beginn des zehnten Jahres im Dienst der Glarner Kirche besteht die einmalige Möglichkeit für eine vertiefte Weiterbildung. Diese umfasst maximal vier Monate oder 17 Wochen.
+<sup>3</sup> Die Einzelheiten regelt der kantonale Kirchenrat in einem Reglement.
 
-<sup>3</sup> Ein Teil oder der ganze Anspruch auf vertiefte Weiterbildung kann mit Beginn des achten Jahres als Langzeitweiterbildung bezogen werden. In einem weiteren Zehn-Jahres-Zyklus besteht nur die Möglichkeit zur Langzeitweiterbildung. Wird eine vertiefte Weiterbildung oder Langzeitweiterbildung bezogen, kann kein Anrecht auf zusätzliche kurze Weiterbildung geltend gemacht werden.
+##### Art. 176 Vertiefte Weiterbildung <a id="art-176"></a>
 
-<sup>4</sup> Anrecht auf eine vertiefte Weiterbildung oder Langzeitweiterbildung hat, wer in den vorangehenden zehn Jahren mindestens fünf Wochen ausgewiesene Weiterbildung belegt hat.
+<sup>1</sup> Ab Beginn des zehnten Jahres im Pfarramt, wovon fünf Jahre in der Glarner Kirche, haben Pfarrpersonen das Anrecht auf eine vertiefte Weiterbildung.
 
-<sup>5</sup> Pfarrpersonen können in einem Zehn-Jahres-Zyklus bei normaler Besoldung insgesamt höchstens 26 Wochen Weiterbildung beziehen.
+<sup>2</sup> Diese hat einen maximalen Umfang von insgesamt 17 Wochen effektiver Ausbildungszeit. Besteht sie aus mehreren Einheiten, so liegen die erste und letzte Einheit höchstens drei Jahre auseinander. Der kantonale Kirchenrat kann in begründeten Ausnahmefällen einen vorzeitigen Beginn, eine längere effektive Ausbildungszeit oder eine verlängerte Spanne von Anfang und Ende bewilligen.
 
-<sup>6</sup> Pfarrpersonen, die als Amtseinsteigerinnen und Amtseinsteiger in eine Glarner Kirchgemeinde gewählt werden, haben erst nach Ablauf der WEA-Jahre Anrecht auf weitere Weiterbildung.
+<sup>3</sup> Der voraussichtliche Abschluss einer vertieften Weiterbildung hat vor der Vollendung des 60. Altersjahres zu erfolgen.
 
-<sup>7</sup> Die obere Altersgrenze für vertiefte Weiterbildung oder Langzeitweiterbildung beträgt 60 Jahre.
+<sup>4</sup> Solange die vertiefte Weiterbildung bezogen wird, besteht kein Anrecht auf zusätzliche kurze Weiterbildung.
 
-<sup>8</sup> Einzelheiten regelt der kantonale Kirchenrat in einem Reglement.
+<sup>5</sup> Eine weitere vertiefte Weiterbildung ist frühestens zehn Jahre nach Abschluss einer vertieften Weiterbildung möglich.
+
+<sup>6</sup> Die Einzelheiten regelt der kantonale Kirchenrat in einem Reglement.
+
+<sup>7–8</sup> …
 
 #### 1.7.3.
 
@@ -1246,9 +1254,9 @@ Vom 24.01.1991 (Stand 15.11.2018)
 
 ##### Art. 184a Weiterbildung <a id="art-184a"></a>
 
-<sup>1</sup> Sozialdiakone und Sozialdiakoninnen sowie Fachlehrpersonen für den kirchlichen Regligionsunterricht sind verpflichtet, sich regelmässig weiterzubilden. Sie haben Anrecht auf sogenannte kurze Weiterbildung. Bei einem 100-Prozent-Pensum beträgt diese eine Woche bzw. fünf ganze oder zehn halbe Tage pro Jahr. Vor- oder Nachmittagskurse gelten als halbe Tage.
+<sup>1</sup> Sozialdiakone und Sozialdiakoninnen sowie Fachlehrpersonen für den kirchlichen Religionsunterricht sind verpflichtet, sich regelmässig weiterzubilden. Sie haben Anrecht auf eine kurze Weiterbildung gemäss Artikel 175a.
 
-<sup>2</sup> Auf Gesuch hin können der Arbeitgeber und der kantonale Kirchenrat über den Besuch vertiefter Weiterbildung oder Langzeitweiterbildung befinden.
+<sup>2</sup> Auf Gesuch hin können der Arbeitgeber und der kantonale Kirchenrat über den Besuch vertiefter Weiterbildung befinden.
 
 <sup>3</sup> Einzelheiten regelt der kantonale Kirchenrat in einem Reglement.
 
@@ -1256,7 +1264,7 @@ Vom 24.01.1991 (Stand 15.11.2018)
 
 <sup>1</sup> Der kantonale Kirchenrat ordnet die Besoldungsfragen in einem besonderen Reglement.
 
-<sup>2</sup> Wenn möglich sollen diese Angestellten der Pensionskasse PERKOS angeschlossen werden.
+<sup>2</sup> …
 
 ##### Art. 186 Nebenbeschäftigung <a id="art-186"></a>
 
@@ -1272,13 +1280,13 @@ Vom 24.01.1991 (Stand 15.11.2018)
 
 <sup>1</sup> Der Kirchenmusiker oder die Kirchenmusikerin ist für die Musik, den Gemeindegesang und die liturgische Gestaltung des Gottesdienstes mitverantwortlich. In Zusammenarbeit mit Pfarramt und Kirchenrat werden die musikalischen Veranstaltungen in der Kirchgemeinde gefördert.
 
-##### Art. 189 Pflichtenheft, Besoldung und Pensionskasse <a id="art-189"></a>
+##### Art. 189 Pflichtenheft, Besoldung und berufliche Vorsorge <a id="art-189"></a>
 
 <sup>1</sup> Die Kirchgemeinde erstellt für die vom Kirchenmusiker gewünschten Dienste ein detailliertes Pflichtenheft. Daraus leiten sich die Stellenprozente und die Besoldung ab.
 
 <sup>2</sup> Die Synode ordnet die Besoldungsfragen in einer besonderen Verordnung.
 
-<sup>3</sup> Wenn möglich sollen diese Angestellten der Pensionskasse PERKOS angeschlossen werden.
+<sup>3</sup> …
 
 ##### Art. 189a Weiterbildung <a id="art-189a"></a>
 
@@ -1294,9 +1302,9 @@ Vom 24.01.1991 (Stand 15.11.2018)
 
 <sup>2</sup> Sie treffen auf Weisung des Pfarramtes die nötigen Vorbereitungen für den Gottesdienst und weitere Veranstaltungen der Gemeinde sowie für den kirchlichen Unterricht.
 
-##### Art. 191 Pflichtenheft <a id="art-191"></a>
+##### Art. 191 Pflichtenheft, Besoldung und berufliche Vorsorge <a id="art-191"></a>
 
-<sup>1</sup> Im Übrigen werden ihre Aufgaben durch ein vom Kirchenrat aufgestelltes Pflichtenheft geregelt.
+<sup>1</sup> Die Aufgaben wie die Besoldung werden vom Kirchenrat in einem Anstellungsvertrag geregelt.
 
 ##### Art. 192 Weiterbildung <a id="art-192"></a>
 
@@ -1505,8 +1513,7 @@ Vom 24.01.1991 (Stand 15.11.2018)
 
 - a. Wahl der Inhaber und Inhaberinnen der regionalen Dienste und der hauptamtlichen Sekretariatsleitung;
 - b. Wahl der Mitglieder in Kommissionen;
-- c.–d. …
-- e. Wahl des Arbeitgebervertreters oder der Arbeitgebervertreterin und eines Stellvertreters oder einer Stellvertreterin in den Stiftungsrat der Pensionskasse PERKOS;
+- c.–e. …
 - f. Wahl der Stiftungsräte, soweit dies in den Stiftungsurkunden vorgesehen ist;
 - g. Wahl der Angestellten auf dem Sekretariat;
 - h. Wahl von Vertrauenspersonen für den Bereich zum Schutz der persönlichen Integrität.
@@ -1573,7 +1580,7 @@ Vom 24.01.1991 (Stand 15.11.2018)
 
 <sup>2</sup> Die Teilnahme am Pfarrkonvent ist für Pfarrpersonen sowie deren Vertreter und Vertreterinnen obligatorisch.
 
-<sup>3</sup> Der Pfarrkonvent wählt den Arbeitnehmervertreter oder die Arbeitnehmervertreterin und einen Stellvertreter oder eine Stellvertreterin in den Stiftungsrat der Pensionskasse Perkos.
+<sup>3</sup> …
 
 <sup>4</sup> Der Pfarrkonvent bestimmt neben dem Dekan oder der Dekanin eine Stellvertretung.
 
