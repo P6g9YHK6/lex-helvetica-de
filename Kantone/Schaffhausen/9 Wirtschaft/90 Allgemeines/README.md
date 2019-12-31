@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [900.200](900.200%20Gesetz%20betreffend%20die%20%C3%B6ffentlichen%20Ruhetage%20und%20den%20Ladenschluss%20%28Ruhetagsgesetz%29.md) | Gesetz betreffend die öffentlichen Ruhetage und den Ladenschluss | Ruhetagsgesetz | 1999-07-01 | 2007-01-01 |
 | [900.300](900.300%20Gesetz%20zur%20F%C3%B6rderung%20der%20Regional-%20und%20Standortentwicklung%20im%20Kanton%20Schaffhausen.md) | Gesetz zur Förderung der Regional- und Standortentwicklung im Kanton Schaffhausen |  | 2008-09-01 | 2018-01-01 |
 | [900.301](900.301%20Verordnung%20zum%20Gesetz%20zur%20F%C3%B6rderung%20der%20Regional-%20und%20Standortentwicklung%20im%20Kanton%20Schaffhausen.md) | Verordnung zum Gesetz zur Förderung der Regional- und Standortentwicklung im Kanton Schaffhausen |  | 2008-09-01 | 2018-01-01 |
+| [900.400](900.400%20Gesetz%20%C3%BCber%20P%C3%A4rke%20von%20nationaler%20Bedeutung%20im%20Kanton%20Schaffhausen%20%28Kantonales%20Parkgesetz%29.md) | Gesetz über Pärke von nationaler Bedeutung im Kanton Schaffhausen | Kantonales Parkgesetz | 2020-01-01 | 2020-01-01 |
