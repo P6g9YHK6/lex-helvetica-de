@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [320.21](320.21%20Kantonsratsbeschluss%20%C3%BCber%20die%20%C3%9Cberf%C3%BChrung%20des%20Spitals%20Flawil%20in%20die%20Spitalregion%20St.Gallen%20Rorschach.md) | Kantonsratsbeschluss über die Überführung des Spitals Flawil in die Spitalregion St.Gallen Rorschach |  | 2006-01-01 | 2006-01-01 |
 | [320.22](320.22%20Gesetz%20%C3%BCber%20das%20Zentrum%20f%C3%BCr%20Labormedizin%20%28GZL%29.md) | Gesetz über das Zentrum für Labormedizin | GZL | 2011-01-01 | 2020-01-01 ([SG 2019-094](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1928/pdf_file)) |
 | [320.220](320.220%20Statut%20des%20Zentrums%20f%C3%BCr%20Labormedizin%20%28SZL%29.md) | Statut des Zentrums für Labormedizin | SZL | 2011-01-01 | 2011-01-01 |
+| [320.221](320.221%20Kantonsratsbeschluss%20%C3%BCber%20die%20%C3%9Cbertragung%20der%20Immobilien%20an%20das%20Zentrum%20f%C3%BCr%20Labormedizin.md) | Kantonsratsbeschluss über die Übertragung der Immobilien an das Zentrum für Labormedizin |  | 2020-01-01 | 2020-01-01 |
 | [320.30](320.30%20Statut%20der%20Spitalverbunde%20des%20Kantons%20St.Gallen%20%28SSV%29.md) | Statut der Spitalverbunde des Kantons St.Gallen | SSV | 2006-01-01 | 2017-10-01 ([SG 2017-061](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1748/pdf_file)) |
 | [320.31](320.31%20Taxordnung%20des%20Kantonsspitals%20St.Gallen.md) | Taxordnung des Kantonsspitals St.Gallen |  | 2017-01-01 | 2017-01-01 |
 | [320.32](320.32%20Taxordnung%20der%20Spitalregion%20Rheintal%20Werdenberg%20Sarganserland%2C%20des%20Spitals%20Linth%E2%80%A6.md) | Taxordnung der Spitalregion Rheintal Werdenberg Sarganserland, des Spitals Linth und der Spitalregion Fürstenland Toggenburg |  | 2017-06-01 | 2017-06-01 |
