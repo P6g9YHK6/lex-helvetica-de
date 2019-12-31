@@ -2,14 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [720.110](720.110%20Gesetz%20%C3%BCber%20den%20Natur-%20und%20Heimatschutz%20und%20die%20Erhaltung%20von%20Altert%C3%BCmern%20und%20Kunstdenkm%C3%A4lern%20%28KNHG%29.md) | Gesetz über den Natur- und Heimatschutz und die Erhaltung von Altertümern und Kunstdenkmälern | KNHG | 1992-09-24 | 2014-01-01 |
-| [721.110](721.110%20Gesetz%20%C3%BCber%20den%20Biotop-%20und%20Artenschutz%20sowie%E2%80%A6%20%28Landschafts-%20und%20Naturschutzgesetz%2C%20LSG%29.md) | Gesetz über den Biotop- und Artenschutz sowie den ökologischen Ausgleich | Landschafts- und Naturschutzgesetz, LSG | 2002-01-01 | 2014-01-01 |
+| [720.100](720.100%20Gesetz%20%C3%BCber%20die%20Denkmalpflege%20und%20Arch%C3%A4ologie%20%28Denkmalschutzgesetz%2C%20DSG%29.md) | Gesetz über die Denkmalpflege und Archäologie | Denkmalschutzgesetz, DSG | 2020-01-01 | 2020-01-01 |
+| [720.111](720.111%20Verordnung%20%C3%BCber%20die%20Denkmalpflege%20und%20Arch%C3%A4ologie%20%28Denkmalschutzverordnung%2C%20DSV%29.md) | Verordnung über die Denkmalpflege und Archäologie | Denkmalschutzverordnung, DSV | 2020-01-01 | 2020-01-01 |
+| [721.110](721.110%20Gesetz%20%C3%BCber%20den%20Landschafts-%20und%20Naturschutz%20%28Landschafts-%20und%20Naturschutzgesetz%2C%20LSG%29.md) | Gesetz über den Landschafts- und Naturschutz | Landschafts- und Naturschutzgesetz, LSG | 2002-01-01 | 2020-01-01 |
 | [721.111](721.111%20Verordnung%20%C3%BCber%20Abgeltungen%20und%20Bewirtschaftungsbeitr%C3%A4ge%20%28Abgeltungsverordnung%29.md) | Verordnung über Abgeltungen und Bewirtschaftungsbeiträge | Abgeltungsverordnung | 2002-01-01 | 2014-06-01 |
 | [722.111](722.111%20Verordnung%20zum%20Schutze%20des%20Frauenwinkels.md) | Verordnung zum Schutze des Frauenwinkels |  | 2002-09-27 | 2008-07-01 |
 | [722.112](722.112%20Verordnung%20zum%20Schutze%20des%20Aahorns.md) | Verordnung zum Schutze des Aahorns |  | 1980-05-16 | 2010-06-04 |
