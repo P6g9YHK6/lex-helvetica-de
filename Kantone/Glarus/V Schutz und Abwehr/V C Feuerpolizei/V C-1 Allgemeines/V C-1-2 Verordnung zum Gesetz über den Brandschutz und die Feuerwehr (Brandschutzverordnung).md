@@ -4,7 +4,7 @@ nr: "V C/1/2"
 title: "Verordnung zum Gesetz über den Brandschutz und die Feuerwehr"
 short: "Brandschutzverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-C.1.2"
-version_date: "2014-01-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "2013-11-05"
 in_force_since: "2004-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Brandschutzverordnung)
 
-Vom 05.11.2013 (Stand 01.01.2014)
+Vom 05.11.2013 (Stand 01.01.2020)
 
 Der Regierungsrat,
 
@@ -164,7 +164,7 @@ verordnet:
 
 <sup>1</sup> Die Feuerwehrersatzabgabe wird aufgrund der Veranlagung für die ordentlichen Kantons- und Gemeindesteuern des laufenden Jahres erhoben.
 
-<sup>2</sup> Verlegt eine ersatzpflichtige Person ihren Wohnsitz innerhalb des Kantons, so ist sie für das ganze Jahr in der bisherigen Wohngemeinde ersatzpflichtig.
+<sup>2</sup> …
 
 <sup>3</sup> Für den Bezug der Feuerwehrersatzabgabe finden die Vorschriften des Steuergesetzes sinngemäss Anwendung.
 
@@ -256,3 +256,4 @@ SBE 2013 42
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 05.11.2013 | 01.01.2014 | Erlass | Erstfassung | SBE 2013 42 |
+| 01.10.2019 | 01.01.2020 | Art. 15 Abs. 2 | aufgehoben | SBE 2019 31 |
