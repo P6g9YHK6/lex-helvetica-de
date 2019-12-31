@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2019-08-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalverordnung, PVO)
 
-vom 24.09.2002 (Stand 01.08.2019)
+vom 24.09.2002 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -863,7 +863,11 @@ beschliesst:
 
 <sup>2</sup> Mehrlektionen sind durch Minderlektionen auszugleichen. § 36 Absatz 3 findet sinngemäss Anwendung.
 
-<sup>3</sup> Sie werden nur bei einem Austritt der Lehrperson aus dem Schuldienst des bisherigen Gemeinwesens vergütet.
+<sup>3</sup> Mehrlektionen, die aus betrieblichen Gründen nicht ausgeglichen werden können, werden vergütet. Vorbehalten bleibt Absatz 4. § 15 Absatz 5 gilt sinngemäss.
+
+<sup>4</sup> Den Schulleitungsmitgliedern der kantonalen Schulen und den Lehrpersonen auf der Tertiärstufe, Funktionsgruppe B gemäss § 2 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste vom 2. Mai 2005[^art_78-1], darf die zuständige Behörde die Vergütung eines positiven Arbeitszeitsaldos nur in den Fällen gemäss § 15 Absatz 4 bewilligen. § 15 Absatz 5 gilt sinngemäss.
+
+[^art_78-1]: SRL Nr. [74](https://srl.lu.ch/data/74/de)
 
 #### § 79 Überstunden <a id="art-79"></a>
 
@@ -966,8 +970,8 @@ G 2002 342
 
 ## Anhänge
 
-- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 3)](https://srl.lu.ch/api/annex_document_dictionaries/2119)
-- [Anhang 2: Entlastungen (§ 80)](https://srl.lu.ch/api/annex_document_dictionaries/2120)
+- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 3)](https://srl.lu.ch/api/annex_document_dictionaries/2174)
+- [Anhang 2: Entlastungen (§ 80)](https://srl.lu.ch/api/annex_document_dictionaries/2175)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -1087,3 +1091,6 @@ G 2002 342
 | 15.01.2019 | 01.08.2019 | Anhang 1 | Inhalt geändert | G 2019-003 |
 | 15.01.2019 | 01.08.2019 | Anhang 2 | Name und Inhalt geändert | G 2019-003 |
 | 11.06.2019 | 01.07.2019 | § 31 Abs. 2, b. | aufgehoben | G 2019-020 |
+| 03.09.2019 | 01.01.2020 | § 78 Abs. 3 | geändert | G 2019-039 |
+| 03.09.2019 | 01.01.2020 | § 78 Abs. 4 | eingefügt | G 2019-039 |
+| 03.09.2019 | 01.01.2020 | Anhang 2 | Inhalt geändert | G 2019-039 |
