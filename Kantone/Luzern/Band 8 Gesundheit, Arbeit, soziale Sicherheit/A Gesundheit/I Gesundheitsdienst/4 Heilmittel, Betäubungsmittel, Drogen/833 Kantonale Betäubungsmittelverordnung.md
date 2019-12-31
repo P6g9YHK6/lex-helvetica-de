@@ -3,7 +3,7 @@ canton: "LU"
 nr: "833"
 title: "Kantonale Betäubungsmittelverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/833"
-version_date: "2015-01-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "2013-12-03"
 in_force_since: "2003-04-30"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Kantonale Betäubungsmittelverordnung
 
-vom 03.12.2013 (Stand 01.01.2015)
+vom 03.12.2013 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -59,6 +59,10 @@ beschliesst:
 <sup>2</sup> Er kann Weisungen über die Durchführung der Betäubungsmittelkontrolle in seinem Zuständigkeitsbereich erlassen.
 
 [^art_4-1]: SR [812.212.27](https://db.clex.ch/link/Bund/812.212.27/de)
+
+### § 4a Luzerner Polizei <a id="art-4a"></a>
+
+<sup>1</sup> Die Luzerner Polizei erhebt bei Widerhandlungen gegen das eidgenössische Betäubungsmittelrecht, die sie bei ihrer Tätigkeit feststellt und auf welche das Ordnungsbussenverfahren angewendet wird, Ordnungsbussen.
 
 ## 3 Betäubungsmittelmissbrauch
 
@@ -163,3 +167,4 @@ G 2013 624
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 03.12.2013 | 01.01.2014 | Erlass | Erstfassung | G 2013 624 |
+| 26.11.2019 | 01.01.2020 | § 4a | eingefügt | G 2019-068 |
