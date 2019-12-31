@@ -3,7 +3,7 @@ canton: "LU"
 nr: "950"
 title: "Verordnung zum Bundesgesetz über das Messwesen"
 link: "https://srl.lu.ch/app/de/texts_of_law/950"
-version_date: "2014-07-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "2001-12-11"
 in_force_since: "2004-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum Bundesgesetz über das Messwesen
 
-vom 11.12.2001 (Stand 01.07.2014)
+vom 11.12.2001 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -140,7 +140,7 @@ beschliesst:
 
 ### § A1-1 Eichkreis LU+1
 
-<sup>1</sup> Gemeinden Alberswil, Altbüron, Altishofen, Buttisholz, Dagmersellen, Ebersecken, Egolzwil, Ettiswil, Fischbach, Gettnau, Grossdietwil, Grosswangen, Hergiswil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Pfaffnau, Reiden, Roggliswil, Ruswil, Schötz, Ufhusen, Wauwil, Wikon, Willisau, Wolhusen und Zell
+<sup>1</sup> Gemeinden Alberswil, Altbüron, Altishofen, Buttisholz, Dagmersellen, Egolzwil, Ettiswil, Fischbach, Gettnau, Grossdietwil, Grosswangen, Hergiswil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Pfaffnau, Reiden, Roggliswil, Ruswil, Schötz, Ufhusen, Wauwil, Wikon, Willisau, Wolhusen und Zell
 
 ### § A1-2 Eichkreis LU+2
 
