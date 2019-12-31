@@ -4,7 +4,7 @@ nr: "848"
 title: "Gesetz über das Halten von Hunden"
 short: "HuG"
 link: "https://srl.lu.ch/app/de/texts_of_law/848"
-version_date: "2013-06-01"
+version_date: "2020-01-01"
 type: "Gesetz"
 adopted: "1973-10-23"
 in_force_since: "1995-01-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Gesetz über das Halten von Hunden
 
-vom 23.10.1973 (Stand 01.06.2013)
+vom 23.10.1973 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -127,7 +127,9 @@ beschliesst:
 
 ### § 13 Strafbestimmungen <a id="art-13"></a>
 
-<sup>1</sup> Widerhandlungen gegen § 12 dieses Gesetzes sowie gegen Vorschriften der gestützt auf dieses Gesetz erlassenen Verordnung werden mit Busse bestraft.
+<sup>1</sup> Widerhandlungen gegen § 12 dieses Gesetzes sowie gegen Vorschriften der gestützt auf dieses Gesetz erlassenen Verordnung werden mit Busse bestraft. Vorbehalten bleibt das Ordnungsbussenverfahren.
+
+<sup>2<sup>bis</sup></sup> Der Regierungsrat bezeichnet durch Verordnung die Aufsichtsorgane, die bei Widerhandlungen gegen Haltungsvorschriften wie die Luzerner Polizei Ordnungsbussen erheben.
 
 <sup>2</sup> Vorbehalten bleiben die Strafbestimmungen des Bundes.
 
