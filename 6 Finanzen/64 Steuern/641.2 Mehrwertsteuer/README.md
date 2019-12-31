@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [641.20](641.20%20Bundesgesetz%20%C3%BCber%20die%20Mehrwertsteuer%20%28Mehrwertsteuergesetz%2C%20MWSTG%29.md) | Bundesgesetz vom 12. Juni 2009 über die Mehrwertsteuer (Mehrwertsteuergesetz, MWSTG) | MWSTG | 2010-01-01 | 2020-01-01 ([AS 2019 4631](https://fedlex.data.admin.ch/eli/oc/2019/762)) |
 | [641.201](641.201%20Mehrwertsteuerverordnung%20%28MWSTV%29.md) | Mehrwertsteuerverordnung vom 27. November 2009 (MWSTV) | MWSTV | 2010-01-01 | 2019-04-01 ([AS 2019 911](https://fedlex.data.admin.ch/eli/oc/2019/162)) |
-| [641.201.511](641.201.511%20Verordnung%20des%20EFD%20%C3%BCber%20elektronische%20Daten%20und%20Informationen%20%28ElDI-V%29.md) | Verordnung des EFD vom 11. Dezember 2009 über elektronische Daten und Informationen (ElDI-V) | ElDI-V | 2010-01-01 | 2018-01-01 ([AS 2017 6327](https://fedlex.data.admin.ch/eli/oc/2017/697)) |
 | [641.202.2](641.202.2%20Verordnung%20des%20EFD%20%C3%BCber%20die%20Steuerbefreiung%20von%20Inlandlieferungen%20von%20Gegenst%C3%A4nden%20zwecks%20Ausfuhr%E2%80%A6.md) | Verordnung des EFD vom 24. März 2011 über die Steuerbefreiung von Inlandlieferungen von Gegenständen zwecks Ausfuhr im Reiseverkehr |  | 2011-05-01 | 2011-05-01 ([AS 2011 1245](https://fedlex.data.admin.ch/eli/oc/2011/186)) |
 | [641.202.62](641.202.62%20Verordnung%20der%20ESTV%20%C3%BCber%20die%20H%C3%B6he%20der%20Saldosteuers%C3%A4tze%20nach%20Branchen%20und%20T%C3%A4tigkeiten.md) | Verordnung der ESTV vom 6. Dezember 2010 über die Höhe der Saldosteuersätze nach Branchen und Tätigkeiten |  | 2011-01-01 | 2018-01-01 ([AS 2017 5587](https://fedlex.data.admin.ch/eli/oc/2017/604)) |
 | [641.203](641.203%20Bundesgesetz%20%C3%BCber%20die%20Anhebung%20der%20Mehrwertsteuers%C3%A4tze%20f%C3%BCr%20die%20AHV.md) | Bundesgesetz vom 20. März 1998 über die Anhebung der Mehrwertsteuersätze für die AHV |  | 1999-01-01 | 2020-01-01 ([AS 2019 2395](https://fedlex.data.admin.ch/eli/oc/2019/447)) |
