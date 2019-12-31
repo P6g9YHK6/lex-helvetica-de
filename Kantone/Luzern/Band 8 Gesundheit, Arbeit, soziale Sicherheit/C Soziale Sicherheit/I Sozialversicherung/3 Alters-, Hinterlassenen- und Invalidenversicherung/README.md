@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -15,5 +15,6 @@
 | [880c](880c%20Personalreglement%20des%20Sozialversicherungszentrums.md) | Personalreglement des Sozialversicherungszentrums |  | 2019-01-01 | 2019-01-01 ([LU 2018-096](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2331/pdf_file)) |
 | [880d](880d%20Reglement%20%C3%BCber%20Organisation%2C%20Aufgaben%2C%20Kompetenzen%20und%20Verantwortlichkeiten%20der%20Kommissionen%E2%80%A6%20%28WAS%29.md) | Reglement über Organisation, Aufgaben, Kompetenzen und Verantwortlichkeiten der Kommissionen des Verwaltungsrates des Sozialversicherungszentrums (WAS) |  | 2019-01-01 | 2019-01-01 ([LU 2019-015](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2357/pdf_file)) |
 | [880e](880e%20Reglement%20%C3%BCber%20die%20parit%C3%A4tische%20Personalkommission%E2%80%A6%20%28Personalkommissionsreglement%29.md) | Reglement über die paritätische Personalkommission des Sozialversicherungszentrums WAS | Personalkommissionsreglement | 2020-01-01 | 2020-01-01 ([LU 2020-003](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2423/pdf_file)) |
+| [880f](880f%20Reglement%20%C3%BCber%20die%20Anlagen%20von%20finanziellen%20Mitteln%20der%20Ausgleichskasse%20Luzern%20%28Anlagereglement%20AK%29.md) | Reglement über die Anlagen von finanziellen Mitteln der Ausgleichskasse Luzern | Anlagereglement AK | 2020-01-01 | 2020-01-01 ([LU 2020-004](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2424/pdf_file)) |
 | [881a](881a%20Verordnung%20%C3%BCber%20die%20Erg%C3%A4nzungsleistungen%20zur%20AHV-IV.md) | Verordnung über die Ergänzungsleistungen zur AHV/IV |  | 2008-01-01 | 2011-01-01 ([LU 2010-77](https://srl.lu.ch/api/de/change_documents/file_dictionaries/468/pdf_file)) |
 | [881b](881b%20Verordnung%20%C3%BCber%20die%20Verg%C3%BCtung%20von%20Krankheits-%20und%20Behinderungskosten%20bei%20den%20Erg%C3%A4nzungsleistungen.md) | Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen |  | 2011-01-01 | 2019-01-01 ([LU 2018-090](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2325/pdf_file)) |
