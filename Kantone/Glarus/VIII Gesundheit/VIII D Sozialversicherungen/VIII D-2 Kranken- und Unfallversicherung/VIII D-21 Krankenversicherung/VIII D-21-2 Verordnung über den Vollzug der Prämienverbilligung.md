@@ -4,7 +4,7 @@ nr: "VIII D/21/2"
 title: "Verordnung über den Vollzug der Prämienverbilligung"
 short: "Prämienverbilligungsvollzugsverordnung; VV PV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.21.2"
-version_date: "2017-01-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "2013-12-23"
 in_force_since: "2002-09-17"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Prämienverbilligungsvollzugsverordnung; VV PV)
 
-Vom 23.12.2013 (Stand 01.01.2017)
+Vom 23.12.2013 (Stand 01.01.2020)
 
 Der Regierungsrat,
 
@@ -62,11 +62,13 @@ erlässt:
 
 <sup>1</sup> Der Antrag ist bis zum 31. Januar des Anspruchsjahres bei der Durchführungsstelle einzureichen.
 
+<sup>1a</sup> Bei Anträgen, die nach dem 31. Januar bei der Durchführungsstelle eingereicht werden, werden nur diejenigen Prämien verbilligt, die ab dem Folgemonat nach der Antragstellung fällig werden.
+
 <sup>2</sup> Die Durchführungsstelle setzt zur Mängelbehebung oder zur Nachreichung fehlender Unterlagen eine angemessene Nachfrist.
 
 <sup>3</sup> Die für die Ausrichtung der wirtschaftlichen Sozialhilfe für Personen aus dem Asylwesen beauftragte Organisation meldet der Durchführungsstelle die erwerbstätigen, nicht unterstützten Asylsuchenden und vorläufig aufgenommenen Personen ohne Flüchtlingseigenschaften bis zum 31. Dezember des dem Anspruchsjahr vorangehenden Jahres zur Berechnung der Prämienverbilligung.
 
-<sup>4</sup> Im Härtefall kann bei den Sozialen Diensten jederzeit ein Antrag auf Prämienverbilligung eingereicht werden. Die Sozialen Dienste leiten diesfalls den Antrag an die Durchführungsstelle weiter. Heisst die Durchführungsstelle den Antrag gut, wird die Prämienverbilligung ab dem Monat der Antragsstellung bei den Sozialen Diensten ausbezahlt.
+<sup>4</sup> …
 
 ### Art. 7 Veränderung der wirtschaftlichen Verhältnisse <a id="art-7"></a>
 
@@ -243,3 +245,5 @@ SBE 2014 01
 | 20.12.2016 | 01.01.2017 | Art. 19 | aufgehoben | SBE 2016 32 |
 | 20.12.2016 | 01.01.2017 | Art. 21 | aufgehoben | SBE 2016 32 |
 | 20.12.2016 | 01.01.2017 | Art. 23 Abs. 1 | geändert | SBE 2016 32 |
+| 26.11.2019 | 01.01.2020 | Art. 6 Abs. 1a | eingefügt | SBE 2019 37 |
+| 26.11.2019 | 01.01.2020 | Art. 6 Abs. 4 | aufgehoben | SBE 2019 37 |
