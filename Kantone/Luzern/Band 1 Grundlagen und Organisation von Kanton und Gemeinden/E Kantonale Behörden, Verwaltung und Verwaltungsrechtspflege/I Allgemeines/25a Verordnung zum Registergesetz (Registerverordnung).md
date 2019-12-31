@@ -4,7 +4,7 @@ nr: "25a"
 title: "Verordnung zum Registergesetz"
 short: "Registerverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/25a"
-version_date: "2019-01-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "2009-11-27"
 in_force_since: "2010-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Registerverordnung)
 
-vom 27.11.2009 (Stand 01.01.2019)
+vom 27.11.2009 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -38,7 +38,7 @@ beschliesst:
 <sup>1</sup> Folgende Stellen übermitteln der zentralen Statistikstelle des Kantons nach deren Weisungen unentgeltlich die erforderlichen Daten gemäss § 10 Absatz 3 des Registergesetzes zur Nachführung des kantonalen Gebäude- und Wohnungsregisters:
 
 - a. die Baubewilligungsbehörden der Gemeinden,
-- b. die für die Geoinformation zuständige kantonale Stelle,
+- b. die Dienststelle Raum und Wirtschaft,
 - c. die Gebäudeversicherung Luzern[^art_2-1].
 
 [^art_2-1]: Gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247), wurde die Bezeichnung «Gebäudeversicherung des Kantons Luzern» durch «Gebäudeversicherung Luzern» ersetzt.
@@ -113,9 +113,9 @@ G 2009 431
 
 ## Anhänge
 
-- [Anhang 1: Zugriffsberechtigungen kantonale Einwohnerplattform (§ 9 Registergesetz; § 4 Registerverordnung)](https://srl.lu.ch/api/annex_document_dictionaries/1866)
-- [Anhang 2: Zugriffsberechtigungen kantonales Gebäude- und Wohnungsregister (§ 10 Registergesetz, § 4 Registerverordnung)](https://srl.lu.ch/api/annex_document_dictionaries/1867)
-- [Anhang 3: Zugriffsberechtigungen kantonales Betriebs- und Unternehmensregister (§ 11 Registergesetz, § 4 Registerverordnung)](https://srl.lu.ch/api/annex_document_dictionaries/1868)
+- [Anhang 1: Zugriffsberechtigungen kantonale Einwohnerplattform (§ 9 Registergesetz; § 4 Registerverordnung)](https://srl.lu.ch/api/annex_document_dictionaries/2217)
+- [Anhang 2: Zugriffsberechtigungen kantonales Gebäude- und Wohnungsregister (§ 10 Registergesetz, § 4 Registerverordnung)](https://srl.lu.ch/api/annex_document_dictionaries/2218)
+- [Anhang 3: Zugriffsberechtigungen kantonales Betriebs- und Unternehmensregister (§ 11 Registergesetz, § 4 Registerverordnung)](https://srl.lu.ch/api/annex_document_dictionaries/2219)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -135,3 +135,7 @@ G 2009 431
 | 11.12.2018 | 01.01.2019 | Anhang 1 | Inhalt geändert | G 2018-101 |
 | 11.12.2018 | 01.01.2019 | Anhang 2 | Inhalt geändert | G 2018-101 |
 | 11.12.2018 | 01.01.2019 | Anhang 3 | Inhalt geändert | G 2018-101 |
+| 10.12.2019 | 01.01.2020 | § 2 Abs. 1, b. | geändert | G 2019-074 |
+| 10.12.2019 | 01.01.2020 | Anhang 1 | Inhalt geändert | G 2019-074 |
+| 10.12.2019 | 01.01.2020 | Anhang 2 | Name und Inhalt geändert | G 2019-074 |
+| 10.12.2019 | 01.01.2020 | Anhang 3 | Inhalt geändert | G 2019-074 |
