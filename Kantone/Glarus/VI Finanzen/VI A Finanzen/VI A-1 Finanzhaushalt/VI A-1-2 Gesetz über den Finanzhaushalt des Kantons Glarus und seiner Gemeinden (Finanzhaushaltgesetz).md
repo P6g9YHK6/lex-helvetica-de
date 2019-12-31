@@ -4,7 +4,7 @@ nr: "VI A/1/2"
 title: "Gesetz über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden"
 short: "Finanzhaushaltgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-A.1.2"
-version_date: "2014-09-01"
+version_date: "2020-01-01"
 type: "Gesetz"
 adopted: "2009-05-03"
 in_force_since: "1994-01-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Gesetz über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden
 
-Vom 03.05.2009 (Stand 01.09.2014)
+Vom 03.05.2009 (Stand 01.01.2020)
 
 (Erlassen von der Landsgemeinde am 3. Mai 2009)
 
@@ -153,7 +153,7 @@ Vom 03.05.2009 (Stand 01.09.2014)
 - g. Vorteilsabgeltung: für besondere wirtschaftliche Vorteile aus öffentlichen Einrichtungen oder Anordnungen sind angemessene, dem Nutzen aus dem Vorteil entsprechende und zumutbare Beträge einzufordern, deren Höhe die Kosten nicht übersteigen darf;
 - h. Wirkungsorientierung: die finanziellen Entscheidungen sind auf ihre Wirkung hin auszurichten; die Wirkung einer Ausgabe kann anhand von Indikatoren bezogen auf die Zielerreichung und das Kosten-Leistungs-Verhältnis gemessen werden;
 - i. Zielorientierung: die Finanzmittel sind auf der Basis der Legislaturziele und den darauf abgestimmten Leitbildern für eine nachhaltige Entwicklung von Kanton und Gemeinden einzusetzen;
-- k. Verbot der Zweckbindung von Hauptsteuern unter Vorbehalt der kantonalen Bausteuer: im Grundsatz dürfen zur Deckung einzelner Ausgaben mittels Spezialfinanzierungen oder zur unmittelbaren Abschreibung bestimmter Ausgaben keine festen Anteile der Hauptsteuern verwendet werden; vorbehalten bleibt die Erhebung der kantonalen Bausteuer gemäss den betreffenden Bestimmungen im Steuergesetz[^art_8-1].
+- k. Verbot der Zweckbindung von Hauptsteuern unter Vorbehalt der Bausteuer: im Grundsatz dürfen zur Deckung einzelner Ausgaben mittels Spezialfinanzierungen oder zur unmittelbaren Abschreibung bestimmter Ausgaben keine festen Anteile der Hauptsteuern verwendet werden; vorbehalten bleibt die Erhebung der Bausteuer gemäss den betreffenden Bestimmungen im Steuergesetz[^art_8-1].
 
 [^art_8-1]: GS [VI C/1/1](https://gesetze.gl.ch/data/VI-C.1.1/de)
 
@@ -1022,3 +1022,4 @@ SBE XI/3 211
 | 04.05.2014 | 01.09.2014 | Art. 53 Abs. 2 | geändert | SBE 2014 37 |
 | 04.05.2014 | 01.09.2014 | Art. 57 Abs. 1 | geändert | SBE 2014 37 |
 | 04.05.2014 | 01.09.2014 | Art. 61 Abs. 2 | geändert | SBE 2014 37 |
+| 05.05.2019 | 01.01.2020 | Art. 8 Abs. 1, k. | geändert | SBE 2019 20 |
