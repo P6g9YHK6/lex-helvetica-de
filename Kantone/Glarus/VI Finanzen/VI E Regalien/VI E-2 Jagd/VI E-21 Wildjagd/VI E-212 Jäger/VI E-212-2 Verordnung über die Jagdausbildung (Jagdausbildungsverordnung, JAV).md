@@ -4,7 +4,7 @@ nr: "VI E/212/2"
 title: "Verordnung über die Jagdausbildung"
 short: "Jagdausbildungsverordnung, JAV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.212.2"
-version_date: "2018-05-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "2013-04-02"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Jagdausbildungsverordnung, JAV)
 
-Vom 02.04.2013 (Stand 01.05.2018)
+Vom 02.04.2013 (Stand 01.01.2020)
 
 Der Regierungsrat,
 
@@ -148,6 +148,8 @@ beschliesst:
 
 <sup>6</sup> Die Teilnahme an den praktischen Ausbildungstagen und am theoretischen Ausbildungsteil wird in einem Leistungsheft testiert.
 
+<sup>7</sup> Die für die Lebensmittelsicherheit und Tiergesundheit verantwortliche Stelle legt den Inhalt des Ausbildungsteils «Wildbrethygiene» nach Absatz 2 Buchstabe g fest.
+
 ### Art. 9 Unterbruch des Jagdlehrgangs <a id="art-9"></a>
 
 <sup>1</sup> Unterbricht ein Jagdlehrgänger den Jagdlehrgang freiwillig oder wird er aufgrund von Versäumnissen (Art. 11 Abs. 2) nicht zu Teilprüfungen zugelassen, so kann er den Jagdlehrgang zu einem späteren Zeitpunkt fortsetzen. Er muss sich gemäss Artikel 7 neu anmelden.
@@ -177,7 +179,9 @@ beschliesst:
 <sup>2</sup> Unter folgenden Voraussetzungen werden Absolventen zu den Teilprüfungen zugelassen:
 
 - a. Praktische Teilprüfung: höchstens ein versäumter Ausbildungsanlass, der im Rahmen des Jagdlehrgangs organisiert wird, gemäss Artikel 8 Absatz 2 Buchstaben a und b;
-- b. Theoretische Teilprüfung: höchstens zwei versäumte Ausbildungsanlässe, die im Rahmen des Jagdlehrganges organisiert werden, gemäss Artikel 8 Absatz 2 Buchstaben f–m und höchstens drei versäumte Kursabende im theoretischen Ausbildungsteil gemäss Artikel 8 Absatz 5 Buchstaben a–e.
+- b. Theoretische Teilprüfung:
+  - 1. höchstens zwei versäumte Ausbildungsanlässe, die im Rahmen des Jagdlehrganges organisiert werden, gemäss Artikel 8 Absatz 2 Buchstaben f, i–m und höchstens drei versäumte Kursabende im theoretischen Ausbildungsteil gemäss Artikel 8 Absatz 5 Buchstaben a–e;
+  - 2. zwingend obligatorisch ist der Besuch des theoretischen und praktischen Ausbildungsteils «Wildbrethygiene» nach Artikel 8 Absatz 2 Buchstabe g. Kann dieser Ausbildungsteil nicht im Rahmen des Jagdlehrgangs besucht werden, so kann ein gleichwertiger Ausbildungsteil in einem anderen Kanton abgelegt werden. Die Teilnahme ist vom Kursanbieter schriftlich zu bestätigen. Die für die Lebensmittelsicherheit und Tiergesundheit verantwortliche Stelle entscheidet über die Gleichwertigkeit des Ausbildungsteils.
 
 <sup>3</sup> Für Wiederholungen von Teilprüfungen ist vorbehältlich von Artikel 9 Absatz 2 eine erneute Anmeldung gemäss Artikel 7 erforderlich.
 
@@ -295,3 +299,7 @@ SBE 2013 12
 | 24.04.2018 | 01.05.2018 | Art. 11 Abs. 2, b. | eingefügt | SBE 2018 08 |
 | 24.04.2018 | 01.05.2018 | Art. 13 Abs. 1 | geändert | SBE 2018 08 |
 | 24.04.2018 | 01.05.2018 | Art. 13 Abs. 4 | eingefügt | SBE 2018 08 |
+| 26.11.2019 | 01.01.2020 | Art. 8 Abs. 7 | eingefügt | SBE 2019 38 |
+| 26.11.2019 | 01.01.2020 | Art. 11 Abs. 2, b. | geändert | SBE 2019 38 |
+| 26.11.2019 | 01.01.2020 | Art. 11 Abs. 2, b., 1. | eingefügt | SBE 2019 38 |
+| 26.11.2019 | 01.01.2020 | Art. 11 Abs. 2, b., 2. | eingefügt | SBE 2019 38 |
