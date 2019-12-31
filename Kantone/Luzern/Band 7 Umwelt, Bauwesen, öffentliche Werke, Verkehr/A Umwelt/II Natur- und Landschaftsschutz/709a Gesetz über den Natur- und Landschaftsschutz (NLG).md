@@ -4,7 +4,7 @@ nr: "709a"
 title: "Gesetz über den Natur- und Landschaftsschutz"
 short: "NLG"
 link: "https://srl.lu.ch/app/de/texts_of_law/709a"
-version_date: "2015-06-01"
+version_date: "2020-01-01"
 type: "Gesetz"
 adopted: "1990-09-18"
 in_force_since: "2004-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (NLG)
 
-vom 18.09.1990 (Stand 01.06.2015)
+vom 18.09.1990 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -223,7 +223,7 @@ beschliesst:
 
 ### § 23 Massnahmen des Kantons <a id="art-23"></a>
 
-<sup>1</sup> Der Regierungsrat erlässt die erforderlichen Verordnungen, und die sonst zuständigen Behörden des Kantons treffen die erforderlichen Massnahmen zum Schutz und Unterhalt der Objekte von nationaler und regionaler Bedeutung, zur Erhaltung von Hecken und Feldgehölzen und zum Schutz bedrohter Tier-, Pflanzen- und Pilzarten.
+<sup>1</sup> Der Regierungsrat erlässt die erforderlichen Verordnungen, und die sonst zuständigen Behörden des Kantons treffen die erforderlichen Massnahmen zum Schutz und Unterhalt der Objekte von nationaler und regionaler Bedeutung, zur Erhaltung von Hecken, Feldgehölzen und Uferbestockungen und zum Schutz bedrohter Tier-, Pflanzen- und Pilzarten.
 
 <sup>2</sup> Die betroffenen Gemeinden sind anzuhören.
 
@@ -472,7 +472,7 @@ beschliesst:
 <sup>2</sup> Mit Busse bis 20 000 Franken, in leichten Fällen bis 5000 Franken, wird bestraft, wer
 
 - a. eine Bedingung oder Auflage nicht erfüllt, die unter Hinweis auf diese Strafbestimmungen an die Gewährung eines kantonalen oder kommunalen Beitrags geknüpft wurde,
-- b. einem Verbot zuwiderhandelt, das in einer gestützt auf dieses Gesetz erlassenen Verordnung oder einer Verfügung unter Hinweis auf diese Strafbestimmung erlassen wurde.
+- b. einem Verbot zuwiderhandelt, das in einer gestützt auf dieses Gesetz erlassenen Verordnung oder einer Verfügung unter Hinweis auf diese Strafbestimmung erlassen wurde; vorbehalten bleibt das Ordnungsbussenverfahren.
 
 ### § 53a Bereinigung von Strafbestimmungen in Bau- und Zonenreglementen <a id="art-53a"></a>
 
@@ -556,3 +556,5 @@ K 1990 1866 | G 1990 572
 | 10.09.2007 | 01.01.2008 | § 49 Abs. 2 | aufgehoben | G 2007 342 |
 | 10.09.2007 | 01.01.2008 | § 55 | geändert | G 2007 342 |
 | 03.11.2014 | 01.06.2015 | § 52 | geändert | G 2015 1 |
+| 17.06.2019 | 01.01.2020 | § 23 Abs. 1 | geändert | G 2019-043 |
+| 09.09.2019 | 01.01.2020 | § 53 Abs. 2, b. | geändert | G 2019-059 |
