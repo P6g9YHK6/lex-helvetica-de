@@ -14,5 +14,5 @@
 | [170.5](170.5%20Publikationsgesetz%20%28PublG%29.md) | Publikationsgesetz | PublG | 1999-01-01 | 2018-01-01 |
 | [170.51](170.51%20Publikationsverordnung%20%28PublV%29.md) | Publikationsverordnung | PublV | 2006-01-01 | 2019-07-01 |
 | [170.6](170.6%20Archivgesetz.md) | Archivgesetz |  | 2014-01-15 | 2014-01-15 |
-| [170.61](170.61%20Archivverordnung.md) | Archivverordnung |  | 2008-10-01 | 2015-07-01 |
-| [170.8](170.8%20Verordnung%20%C3%BCber%20die%20Informationsverwaltung%20und%20-sicherheit%20%28IVSV%29.md) | Verordnung über die Informationsverwaltung und -sicherheit | IVSV | 1998-04-01 | 1998-04-01 |
+| [170.61](170.61%20Archivverordnung.md) | Archivverordnung |  | 2008-10-01 | 2020-01-01 |
+| [170.8](170.8%20Verordnung%20%C3%BCber%20die%20Informationsverwaltung%20und%20-sicherheit%20%28IVSV%29.md) | Verordnung über die Informationsverwaltung und -sicherheit | IVSV | 1998-04-01 | 2020-01-01 |
