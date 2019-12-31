@@ -3,7 +3,7 @@ canton: "LU"
 nr: "204"
 title: "Verordnung über die Aufnahme von Pflegekindern"
 link: "https://srl.lu.ch/app/de/texts_of_law/204"
-version_date: "2018-01-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "2001-09-25"
 in_force_since: "2004-10-01"
@@ -12,11 +12,11 @@ source_format: "lexwork"
 
 # Verordnung über die Aufnahme von Pflegekindern
 
-vom 25.09.2001 (Stand 01.01.2018)
+vom 25.09.2001 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 8 Absatz 3, 33 Absatz 3 und 98 Absatz 2d des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^preamble-1],
+gestützt auf die §§ 33 Absatz 3 und 98 Absatz 2d des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^preamble-1],
 
 auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes,
 
@@ -54,9 +54,9 @@ beschliesst:
 
 <sup>4</sup> Gemeinden und Fachpersonen werden angemessen entschädigt.
 
-### § 3 Gesundheits- und Sozialdepartement <a id="art-3"></a>
+### § 3 Dienststelle Soziales und Gesellschaft <a id="art-3"></a>
 
-<sup>1</sup> Das Gesundheits- und Sozialdepartement ist zuständig für
+<sup>1</sup> Die Dienststelle Soziales und Gesellschaft ist zuständig für
 
 - a. die Erteilung und den Widerruf der Bewilligungen zum Betrieb von Kinder- und Jugendheimen (Art. 13 Abs. 1a und 20 PAVO),
 - b. die Aufsicht über diese Heime (Art. 19 PAVO),
@@ -76,11 +76,9 @@ beschliesst:
 
 <sup>1</sup> Wer mehr als fünf Unmündige zur Erziehung, Betreuung, Ausbildung, Beobachtung oder Behandlung tagsüber und nachts aufnimmt, untersteht den Bestimmungen über die Heimpflege.
 
-<sup>2</sup> Für heil- und sozialpädagogische Pflegefamilien gelten die Vorschriften der entsprechenden Verordnung[^art_5-1].
+<sup>2</sup> …
 
 <sup>3</sup> Nicht als Heime im Sinn dieser Verordnung gelten Internate und andere Schulen mit Übernachtungsmöglichkeiten.
-
-[^art_5-1]: SRL Nr. [895](https://srl.lu.ch/data/895/de)
 
 ## 4 Rechtsverweis
 
@@ -88,7 +86,7 @@ beschliesst:
 
 <sup>1</sup> Im Übrigen gilt für die Aufnahme von Unmündigen ausserhalb des Elternhauses die PAVO.
 
-<sup>2</sup> Für Heime und heimähnliche Institutionen, die Aufgaben des zivilrechtlichen Kindesschutzes, des Strafrechts, der Invalidenversicherung und der Jugendhilfe erfüllen, gelten die Bestimmungen des Heimfinanzierungsgesetzes vom 16. September 1986[^art_6-1] und der besonderen öffentlich-rechtlichen Bestimmungen.
+<sup>2</sup> Für Heime und heimähnliche Institutionen, die Aufgaben des zivilrechtlichen Kindesschutzes, des Strafrechts, der Invalidenversicherung und der Jugendhilfe erfüllen, gelten die Bestimmungen des Gesetzes über soziale Einrichtungen vom 19. März 2007[^art_6-1] und der besonderen öffentlich-rechtlichen Bestimmungen.
 
 [^art_6-1]: SRL Nr. [894](https://srl.lu.ch/data/894/de)
 
@@ -125,3 +123,8 @@ G 2001 448
 | 21.11.2017 | 01.01.2018 | § 2 Abs. 2 | geändert | G 2017-108 |
 | 21.11.2017 | 01.01.2018 | § 2 Abs. 3 | eingefügt | G 2017-108 |
 | 21.11.2017 | 01.01.2018 | § 2 Abs. 4 | eingefügt | G 2017-108 |
+| 07.01.2020 | 01.01.2020 | Ingress | geändert | G 2020-002 |
+| 07.01.2020 | 01.01.2020 | § 3 | Titel geändert | G 2020-002 |
+| 07.01.2020 | 01.01.2020 | § 3 Abs. 1 | geändert | G 2020-002 |
+| 07.01.2020 | 01.01.2020 | § 5 Abs. 2 | aufgehoben | G 2020-002 |
+| 07.01.2020 | 01.01.2020 | § 6 Abs. 2 | geändert | G 2020-002 |
