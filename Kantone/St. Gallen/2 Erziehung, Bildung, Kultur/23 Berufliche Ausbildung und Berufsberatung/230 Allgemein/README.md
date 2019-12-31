@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -15,10 +15,8 @@
 | [230.311](230.311%20Reglement%20der%20EDK%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%20Maturit%C3%A4tsausweisen%20%28MAR%29.md) | Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen | MAR | 2007-08-01 | 2007-08-01 |
 | [230.312](230.312%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Abschl%C3%BCsse%20von%20Fachmittelschulen.md) | Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen |  | 2007-10-26 | 2019-08-01 ([SG 2026-031](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2536/pdf_file)) |
 | [230.313](230.313%20Reglement%20%C3%BCber%20die%20Erg%C3%A4nzungspr%C3%BCfung%20f%C3%BCr%20die%20Zulassung%20von%20Inhaberinnen%20und%20Inhabern%20eines%E2%80%A6.md) | Reglement über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen |  | 2004-04-01 | 2017-01-01 |
-| [230.321](230.321%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Lehrdiplome%20f%C3%BCr%20Maturit%C3%A4tsschulen.md) | Reglement über die Anerkennung der Lehrdiplome für Maturitätsschulen |  | 2008-04-01 | 2008-04-01 |
 | [230.322](230.322%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Diplome%20im%20Bereich%20der%20Sonderp%C3%A4dagogik%20%28Vertiefungsrichtung%E2%80%A6.md) | Reglement über die Anerkennung der Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik) |  | 2008-08-01 | 2008-08-01 |
 | [230.323](230.323%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Hochschuldiplomen%20f%C3%BCr%20Lehrkr%C3%A4fte%20der%20Vorschulstufe%E2%80%A6.md) | Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe |  | 2008-01-01 | 2012-08-01 |
-| [230.324](230.324%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Hochschuldiplomen%20f%C3%BCr%20Lehrkr%C3%A4fte%20der%20Sekundarstufe%20I.md) | Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I |  | 2008-01-01 | 2016-03-17 |
 | [230.325](230.325%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Hochschuldiplome%20in%20Logop%C3%A4die%20und%20der%20Hochschuldiplome%E2%80%A6.md) | Reglement über die Anerkennung der Hochschuldiplome in Logopädie und der Hochschuldiplome in Psychomotoriktherapie |  | 2008-01-01 | 2009-10-29 |
 | [230.326](230.326%20Reglement%20%C3%BCber%20die%20Benennung%20der%20Diplome%20und%20der%20Weiterbildungsmaster%20im%20Bereich%E2%80%A6%20%28Titelreglement%29.md) | Reglement über die Benennung der Diplome und der Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) | Titelreglement | 2007-10-26 | 2007-10-26 |
 | [230.327](230.327%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Abschl%C3%BCsse%20von%20Zusatzausbildungen%20f%C3%BCr%20den%20Lehrberuf.md) | Reglement über die Anerkennung der Abschlüsse von Zusatzausbildungen für den Lehrberuf |  | 2007-03-01 | 2009-10-29 |
