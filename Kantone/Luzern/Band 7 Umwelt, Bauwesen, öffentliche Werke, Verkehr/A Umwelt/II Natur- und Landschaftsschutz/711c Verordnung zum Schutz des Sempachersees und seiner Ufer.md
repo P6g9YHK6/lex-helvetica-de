@@ -3,7 +3,7 @@ canton: "LU"
 nr: "711c"
 title: "Verordnung zum Schutz des Sempachersees und seiner Ufer"
 link: "https://srl.lu.ch/app/de/texts_of_law/711c"
-version_date: "2014-01-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "2003-02-14"
 in_force_since: "2004-04-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum Schutz des Sempachersees und seiner Ufer
 
-vom 14.02.2003 (Stand 01.01.2014)
+vom 14.02.2003 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -67,7 +67,7 @@ beschliesst:
 
 <sup>1</sup> Die Wasserzone umfasst die gesamte Wasserfläche des Sees.
 
-<sup>2</sup> Für die Inanspruchnahme der Wasserzone durch Bauten und Anlagen gilt das Wasserbaugesetz vom 30. Januar 1979[^art_5-1].
+<sup>2</sup> Für die Inanspruchnahme der Wasserzone durch Bauten und Anlagen gilt das Wasserbaugesetz vom 17. Juni 2019[^art_5-1].
 
 <sup>3</sup> Es ist verboten, Gebiete mit Wasservegetation, wie Schilf, Binsen und Seerosen, zu befahren, diese Vegetation zu entfernen oder sonst wie zu zerstören.
 
@@ -281,3 +281,4 @@ G 2003 13
 | 12.12.2006 | 01.01.2007 | § 21 Abs. 1 | geändert | G 2006 451 |
 | 11.12.2007 | 01.01.2008 | § 3 Abs. 2 | geändert | G 2007 445 |
 | 23.02.2010 | 01.03.2010 | § 3 Abs. 1 | geändert | G 2010 37 |
+| 15.10.2019 | 01.01.2020 | § 5 Abs. 2 | geändert | G 2019-044 |
