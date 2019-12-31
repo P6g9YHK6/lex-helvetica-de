@@ -4,7 +4,7 @@ nr: "976"
 title: "Vollzugsverordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition"
 short: "WaVo"
 link: "https://srl.lu.ch/app/de/texts_of_law/976"
-version_date: "2010-01-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "1998-12-15"
 in_force_since: "1999-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (WaVo)
 
-vom 15.12.1998 (Stand 01.01.2010)
+vom 15.12.1998 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -35,6 +35,8 @@ beschliesst:
 <sup>1</sup> Die Luzerner Polizei ist zuständig für den Vollzug des Bundesgesetzes über Waffen, Waffenzubehör und Munition (WG) vom 20. Juni 1997[^art_1-1] und der dazugehörenden Verordnungen.
 
 <sup>2</sup> Sie ist die kantonale Meldestelle nach Artikel 38a[^art_1-2] WG.
+
+<sup>3</sup> Sie erhebt bei Widerhandlungen gegen das eidgenössische Waffenrecht, die sie bei ihrer Tätigkeit feststellt und auf welche das Ordnungsbussenverfahren angewendet wird, Ordnungsbussen.
 
 [^1_zuständigkeit-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde in den §§ 1 und 2 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 [^art_1-1]: SR [514.54](https://db.clex.ch/link/Bund/514.54/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -67,3 +69,4 @@ G 1998 602
 | 15.12.1998 | 01.01.1999 | Erlass | Erstfassung | G 1998 602 |
 | 04.09.2007 | 01.01.2008 | Ingress | geändert | G 2007 291 |
 | 04.09.2007 | 01.01.2008 | § 1 Abs. 2 | eingefügt | G 2007 291 |
+| 26.11.2019 | 01.01.2020 | § 1 Abs. 3 | eingefügt | G 2019-071 |
