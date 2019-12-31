@@ -4,7 +4,7 @@ nr: "777"
 title: "Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes"
 short: "Strassenverkehrsverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/777"
-version_date: "2017-03-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "1986-12-09"
 in_force_since: "2006-05-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Strassenverkehrsverordnung)
 
-vom 09.12.1986 (Stand 01.03.2017)
+vom 09.12.1986 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -37,12 +37,14 @@ beschliesst:
 
 <sup>2</sup> Die Dienststelle Verkehr und Infrastruktur[^art_1-1] vollzieht die Strassensignalisationsverordnung vom 5. September 1979[^art_1-2]. Besondere Regelungen bleiben vorbehalten.
 
-<sup>3</sup> Die Luzerner Polizei[^art_1-3] ist die zuständige Behörde für die Bewilligung von sportlichen Veranstaltungen nach Artikel 52 des eidgenössischen Strassenverkehrsgesetzes vom 19. Dezember 1958[^art_1-4].
+<sup>3</sup> Die Luzerner Polizei
+
+- a. erhebt bei Widerhandlungen gegen eidgenössisches Strassenverkehrsrecht, die sie bei ihrer Tätigkeit feststellt und auf welche das Ordnungsbussenverfahren angewendet wird, Ordnungsbussen,
+- b. ist die zuständige Behörde für die Bewilligung von sportlichen Veranstaltungen nach Artikel 52 des eidgenössischen Strassenverkehrsgesetzes vom 19. Dezember 1958[^art_1-3].
 
 [^art_1-1]: Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde in den §§ 1, 17, 23b, 26a, 26c und 26d die Bezeichnung «Verkehrs- und Tiefbauamt» durch «Dienststelle Verkehr und Infrastruktur» ersetzt.
 [^art_1-2]: SR [741.21](https://db.clex.ch/link/Bund/741.21/de). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^art_1-3]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde in den §§ 1 und 27a die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^art_1-4]: SR [741.01](https://db.clex.ch/link/Bund/741.01/de)
+[^art_1-3]: SR [741.01](https://db.clex.ch/link/Bund/741.01/de)
 
 ### § 2 Aufsicht <a id="art-2"></a>
 
@@ -236,16 +238,13 @@ beschliesst:
 
 #### § 17 Dienststelle Verkehr und Infrastruktur <a id="art-17"></a>
 
-<sup>1</sup> Die Dienststelle Verkehr und Infrastruktur ist auf den öffentlichen Strassen für Verkehrsanordnungen zuständig. Besondere Regelungen bleiben vorbehalten.
+<sup>1</sup> Die Dienststelle Verkehr und Infrastruktur ist auf Kantonsstrassen und Gemeindestrassen 1. Klasse sowie in deren Verknüpfungsbereich mit anderen Strassen für Verkehrsanordnungen zuständig. Besondere Regelungen bleiben vorbehalten.
 
-<sup>2</sup> Die Änderung der allgemeinen Höchstgeschwindigkeiten auf Nationalstrassen ist Sache des Regierungsrates.
+<sup>2</sup> …
 
 #### § 18 Gemeinden <a id="art-18"></a>
 
-<sup>1</sup> Die Gemeinden sind ausser auf Nationalstrassen[^art_18-1] und Kantonsstrassen[^art_18-2] sowie in deren Verknüpfungsbereich mit anderen Strassen für Verkehrsanordnungen zuständig, sofern ihnen der Regierungsrat auf Gesuch hin die Kompetenz dazu erteilt hat.
-
-[^art_18-1]: vgl. Bundesbeschluss über das Nationalstrassennetz vom 21.6.1960, SR [725.113.11](https://db.clex.ch/link/Bund/725.113.11/de).
-[^art_18-2]: vgl. Grossratsbeschluss über die Einreihung der Kantonsstrassen vom 8.9.1998, SRL Nr. [757](https://srl.lu.ch/data/757/de).
+<sup>1</sup> Die Gemeinden sind auf Gemeindestrassen 2. und 3. Klasse sowie öffentlichen Privat- und Güterstrassen für Verkehrsanordnungen zuständig.
 
 #### § 19 Polizei <a id="art-19"></a>
 
@@ -273,9 +272,9 @@ beschliesst:
 
 <sup>2</sup> Die Meldepflicht entfällt für Baustellen, die mit Gefahrensignalen, Abschrankungen oder Drehkellen genügend gesichert werden können.
 
-#### § 23b Meldepflicht <a id="art-23b"></a>
+#### § 23b Stellungnahme <a id="art-23b"></a>
 
-<sup>1</sup> Die Gemeinden melden Verkehrsanordnungen über Fahrverbote, Mass- und Gewichtsbeschränkungen sowie Änderungen von Höchstgeschwindigkeiten mindestens 20 Tage vor deren Veröffentlichung der Dienststelle Verkehr und Infrastruktur und stellen ihr die erforderlichen Unterlagen zu.
+<sup>1</sup> Vor dem Erlass von Verkehrsanordnungen über Fahrverbote, Mass- und Gewichtsbeschränkungen sowie Änderungen von Höchstgeschwindigkeiten holt die Gemeinde die Stellungnahme der Dienststelle Verkehr und Infrastruktur ein und stellt ihr die erforderlichen Unterlagen zu.
 
 #### § 24 Veröffentlichung <a id="art-24"></a>
 
@@ -301,7 +300,7 @@ beschliesst:
 
 #### § 26c Ausführung von Verkehrsanordnungen <a id="art-26c"></a>
 
-<sup>1</sup> Bei National- und Kantonsstrassen führt die Dienststelle Verkehr und Infrastruktur, bei den übrigen Strassen die Gemeinde die Verkehrsanordnungen aus.
+<sup>1</sup> Bei Kantonsstrassen führt die Dienststelle Verkehr und Infrastruktur, bei den übrigen Strassen die Gemeinde die Verkehrsanordnungen aus.
 
 #### § 26d Gebühren <a id="art-26d"></a>
 
@@ -442,3 +441,12 @@ G 1986 262
 | 24.01.2017 | 01.03.2017 | § 4e Abs. 1, b. | geändert | G 2017-011 |
 | 24.01.2017 | 01.03.2017 | § 4e Abs. 1, c. | geändert | G 2017-011 |
 | 23.05.2017 | 01.01.2017 | § 7 Abs. 3 | geändert | G 2017-059 |
+| 15.10.2019 | 01.01.2020 | § 17 Abs. 1 | geändert | G 2019-046 |
+| 15.10.2019 | 01.01.2020 | § 17 Abs. 2 | aufgehoben | G 2019-046 |
+| 15.10.2019 | 01.01.2020 | § 18 Abs. 1 | geändert | G 2019-046 |
+| 15.10.2019 | 01.01.2020 | § 23b | Titel geändert | G 2019-046 |
+| 15.10.2019 | 01.01.2020 | § 23b Abs. 1 | geändert | G 2019-046 |
+| 15.10.2019 | 01.01.2020 | § 26c Abs. 1 | geändert | G 2019-046 |
+| 26.11.2019 | 01.01.2020 | § 1 Abs. 3 | geändert | G 2019-066 |
+| 26.11.2019 | 01.01.2020 | § 1 Abs. 3, a. | eingefügt | G 2019-066 |
+| 26.11.2019 | 01.01.2020 | § 1 Abs. 3, b. | eingefügt | G 2019-066 |
