@@ -4,7 +4,7 @@ nr: "362"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 short: "EG KVG"
 link: "https://bl.clex.ch/app/de/texts_of_law/362"
-version_date: "2018-01-01"
+version_date: "2020-01-01"
 type: "Gesetz"
 adopted: "1996-03-25"
 in_force_since: "2004-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EG KVG)
 
-Vom 25.03.1996 (Stand 01.01.2018)
+Vom 25.03.1996 (Stand 01.01.2020)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -97,7 +97,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>2<sup>bis</sup></sup> Der ausbezahlte Betrag darf die tatsächlich bezahlte Prämie nicht übersteigen.
 
-<sup>3</sup> Für anspruchsberechtigte Kinder sowie anspruchsberechtigten jungen Erwachsenen bis 25 Jahre wird mindestens 50% der entsprechenden kantonalen Jahresrichtprämie ausgerichtet.
+<sup>3</sup> Für anspruchsberechtigte Kinder werden mindestens 80 % und für anspruchsberechtigte junge Erwachsene bis 25 Jahre mindestens 50 % der entsprechenden kantonalen Jahresrichtprämie ausgerichtet.
 
 [^art_8-1]: SR 836.2
 
@@ -314,4 +314,4 @@ GS 32.474
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3726)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6096)
