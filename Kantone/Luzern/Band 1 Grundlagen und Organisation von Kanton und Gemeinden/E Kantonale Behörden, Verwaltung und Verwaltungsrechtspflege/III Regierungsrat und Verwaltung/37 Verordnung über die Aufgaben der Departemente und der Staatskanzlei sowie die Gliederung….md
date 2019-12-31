@@ -3,7 +3,7 @@ canton: "LU"
 nr: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 link: "https://srl.lu.ch/app/de/texts_of_law/37"
-version_date: "2019-01-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "2003-05-06"
 in_force_since: "2006-04-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen
 
-vom 06.05.2003 (Stand 01.01.2019)
+vom 06.05.2003 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -117,6 +117,7 @@ beschliesst:
 
 - a. rechtsetzende Vorarbeiten in den Rechtsgebieten Verfassungsrecht, soweit nicht andere Departemente oder die Staatskanzlei zuständig sind, Organisationsrecht, Datenschutzrecht , Zivilrecht, Zivilprozessrecht, Verwaltungsrechtspflege, Strafrecht und Strafprozessrecht,
 - b. Instruktion der Rechtsmittelentscheide des Regierungsrates, welche Beschwerden oder Entscheide anderer Departemente betreffen,
+- b<sup>bis</sup>. Koordination allgemeine Aussenbeziehungen des Kantons,
 - c. …
 - d. …
 - e. …
@@ -146,7 +147,7 @@ beschliesst:
 
 - a. Sekretariat des Regierungsrates,
 - b. Sekretariat des Kantonsrates[^art_7-1],
-- b<sup>bis</sup>. Koordination allgemeine Aussenbeziehungen des Kantons,
+- b<sup>bis</sup>. …
 - c. Rechtsdienst für den Regierungsrat und den Kantonsrat,
 - d. Informationsdienst für den Regierungsrat und den Kantonsrat,
 - e. Koordination von departementsübergreifenden Geschäften gemäss besonderen Weisungen des Regierungsrates,
