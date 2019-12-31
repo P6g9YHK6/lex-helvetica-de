@@ -4,7 +4,7 @@ nr: "710"
 title: "Natur- und Landschaftsschutzverordnung"
 short: "NLV"
 link: "https://srl.lu.ch/app/de/texts_of_law/710"
-version_date: "2017-01-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "1991-06-04"
 in_force_since: "2004-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (NLV)
 
-vom 04.06.1991 (Stand 01.01.2017)
+vom 04.06.1991 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -38,7 +38,10 @@ beschliesst:
 
 <sup>2</sup> Die Dienststelle Landwirtschaft und Wald nimmt die im Gesetz über den Natur- und Landschaftsschutz der zuständigen Dienstelle übertragenen Aufgaben und Befugnisse wahr.
 
+<sup>3</sup> Die Wildhüterinnen und -hüter gemäss § 47 des Kantonalen Jagdgesetzes vom 4. Dezember 2017[^art_1-2] erheben bei Widerhandlungen gegen eidgenössisches und kantonales Naturschutzrecht, die sie bei ihrer Tätigkeit feststellen und auf welche das Ordnungsbussenverfahren angewendet wird, wie die Luzerner Polizei Ordnungsbussen.
+
 [^art_1-1]: SRL Nr. [709a](https://srl.lu.ch/data/709a/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_1-2]: SRL Nr. [725](https://srl.lu.ch/data/725/de)
 
 ## 2 Ersatzabgaben
 
@@ -221,3 +224,4 @@ K 1991 1409 | G 1991 137
 | 06.12.2013 | 01.01.2014 | § 13 | geändert | G 2013 643 |
 | 06.12.2016 | 01.01.2017 | § 13 Abs. 1, a., 1. | geändert | G 2016-61 |
 | 06.12.2016 | 01.01.2017 | § 13 Abs. 1, a., 2. | geändert | G 2016-61 |
+| 26.11.2019 | 01.01.2020 | § 1 Abs. 3 | eingefügt | G 2019-063 |
