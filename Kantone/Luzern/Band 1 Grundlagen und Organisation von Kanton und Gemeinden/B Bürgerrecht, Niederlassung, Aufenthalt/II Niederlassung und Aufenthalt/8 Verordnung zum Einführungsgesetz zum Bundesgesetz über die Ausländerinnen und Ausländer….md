@@ -3,7 +3,7 @@ canton: "LU"
 nr: "8"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/8"
-version_date: "2015-01-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "2009-11-27"
 in_force_since: "1972-01-04"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz
 
-vom 27.11.2009 (Stand 01.01.2015)
+vom 27.11.2009 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -38,6 +38,8 @@ beschliesst:
 ### § 2 Amt für Migration <a id="art-2"></a>
 
 <sup>1</sup> Das Amt für Migration ist die zuständige kantonale Behörde gemäss AuG und AsylG sowie gemäss deren Ausführungserlassen, soweit nicht ausdrücklich eine andere Behörde als zuständig bezeichnet ist.
+
+<sup>2</sup> Die von der Dienststellenleitung bezeichneten Fachbearbeiterinnen und Fachbearbeiter der zuständigen Abteilung erheben bei Widerhandlungen gegen eidgenössisches Ausländer- und Asylrecht, die sie bei ihrer Tätigkeit feststellen und auf welche das Ordnungsbussenverfahren angewendet wird, wie die Luzerner Polizei Ordnungsbussen.
 
 ### § 2a Ansprechstelle für Integrationsfragen <a id="art-2a"></a>
 
