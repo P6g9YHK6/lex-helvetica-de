@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Erlasse
 
@@ -31,9 +31,7 @@
 | [172.431](172.431%20Spesenreglement.md) | Spesenreglement |  | 2005-08-01 | 2018-05-01 ([VS 2018-019](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/406/pdf_file)) |
 | [172.432](172.432%20Reglement%20welches%20die%20verschiedenen%20Spesen-%20und%20Reiseentsch%C3%A4digungen%20f%C3%BCr%20die%20Arbeiter%E2%80%A6.md) | Reglement welches die verschiedenen Spesen- und Reiseentschädigungen für die Arbeiter und die Strassenwärter der Dienststelle für Mobilität festlegt |  | 2005-01-01 | 2017-07-01 |
 | [172.433](172.433%20Beschluss%20%C3%BCber%20die%20Kommissionsentsch%C3%A4digungen.md) | Beschluss über die Kommissionsentschädigungen |  | 1999-07-01 | 2008-01-01 |
-| [172.5](172.5%20Gesetz%20%C3%BCber%20die%20staatlichen%20Vorsorgeeinrichtungen.md) | Gesetz über die staatlichen Vorsorgeeinrichtungen |  | 2007-01-01 | 2014-01-01 |
 | [172.51](172.51%20Gesetz%20%C3%BCber%20die%20Pensionskasse%20des%20Kantons%20Wallis%20%28PKWAL%2C%20GPKWAL%29.md) | Gesetz über die Pensionskasse des Kantons Wallis (PKWAL) | GPKWAL | 2020-01-01 | 2020-01-01 ([VS 2019-105](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/750/pdf_file)) |
-| [172.510](172.510%20Reglement%20%C3%BCber%20die%20Delegiertenversammlung%20der%20PKWAL.md) | Reglement über die Delegiertenversammlung der PKWAL |  | 2010-01-01 | 2010-01-01 |
 | [172.512](172.512%20Ausf%C3%BChrungsreglement%20betreffend%20das%20Gesetz%20%C3%BCber%20die%20Pensionskasse%20des%20Kantons%20Wallis%20%28PKWAL%2C%20RPKWAL%29.md) | Ausführungsreglement betreffend das Gesetz über die Pensionskasse des Kantons Wallis (PKWAL) | RPKWAL | 2020-01-01 | 2020-01-01 ([VS 2019-107](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/746/pdf_file)) |
 | [172.514](172.514%20Ausf%C3%BChrungsreglement%20betreffend%20die%20Verwendung%20der%20vom%20PKWAL-Fonds%20finanzierten%20R%C3%BCckstellung.md) | Ausführungsreglement betreffend die Verwendung der vom PKWAL-Fonds finanzierten Rückstellung |  | 2020-01-01 | 2020-01-01 ([VS 2019-108](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/748/pdf_file)) |
 | [172.6](172.6%20Gesetz%20%C3%BCber%20das%20Verwaltungsverfahren%20und%20die%20Verwaltungsrechtspflege%20%28VVRG%29.md) | Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege | VVRG | 2001-01-01 | 2018-01-01 |
