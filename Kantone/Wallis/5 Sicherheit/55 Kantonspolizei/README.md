@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [550.1](550.1%20Gesetz%20%C3%BCber%20die%20Kantonspolizei%20%28PolG%29.md) | Gesetz über die Kantonspolizei | PolG | 2005-01-01 | 2018-01-01 ([VS 2020-007](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/772/pdf_file)) |
+| [550.1](550.1%20Gesetz%20%C3%BCber%20die%20Kantonspolizei%20%28PolG%29.md) | Gesetz über die Kantonspolizei | PolG | 2005-01-01 | 2020-01-01 ([VS 2020-008](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/774/pdf_file)) |
 | [550.100](550.100%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Kantonspolizei%20%28PolV%29.md) | Verordnung zum Gesetz über die Kantonspolizei | PolV | 2006-01-01 | 2019-01-01 ([VS 2019-040](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/618/pdf_file)) |
 | [550.101](550.101%20Verordnung%20%C3%BCber%20die%20Anwendung%20von%20Zwangsmitteln%20durch%20die%20Kantonspolizei%20%28kZAV%29.md) | Verordnung über die Anwendung von Zwangsmitteln durch die Kantonspolizei | kZAV | 2018-01-01 | 2018-01-01 |
 | [550.102](550.102%20Verordnung%20%C3%BCber%20Video-%20und%20Audio%C3%BCberwachungsmassnahmen%20durch%20die%20Kantonspolizei%20%28VidPolV%29.md) | Verordnung über Video- und Audioüberwachungsmassnahmen durch die Kantonspolizei | VidPolV | 2018-01-01 | 2018-01-01 |
