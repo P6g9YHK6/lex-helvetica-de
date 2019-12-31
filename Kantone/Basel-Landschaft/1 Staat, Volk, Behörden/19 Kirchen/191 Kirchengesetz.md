@@ -3,7 +3,7 @@ canton: "BL"
 nr: "191"
 title: "Kirchengesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/191"
-version_date: "2015-01-01"
+version_date: "2020-01-01"
 type: "Gesetz"
 adopted: "1950-04-03"
 in_force_since: "2004-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Kirchengesetz
 
-Vom 03.04.1950 (Stand 01.01.2015)
+Vom 03.04.1950 (Stand 01.01.2020)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -90,9 +90,9 @@ beschliesst:[^preamble-2]
 
 ### § 6 <a id="art-6"></a>
 
-<sup>1</sup> In den Verfassungen der Landeskirchen sind die einzelnen Kirchgemeinden zu bezeichnen. Diese haben ebenfalls öffentlich-rechtliche Persönlichkeit.
+<sup>1</sup> Die Landeskirchen legen in ihren Kirchenverfassungen den innerkirchlichen Erlass fest, der ihre Gliederung in Kirchgemeinden regelt.
 
-<sup>2</sup> Zusammenlegung oder Trennung einzelner Kirchgemeinden können nur auf dem Wege von Verfassungsänderungen vorgenommen werden.
+<sup>2</sup> …
 
 <sup>3</sup> Den Landeskirchen ist es freigestellt, Diasporagemeinden innerhalb des Kantonsgebietes in ihren Verband aufzunehmen.
 
@@ -151,6 +151,16 @@ beschliesst:[^preamble-2]
 ### § 8d <a id="art-8d"></a>
 
 <sup>1</sup> Der Kanton kann an die Landeskirchen zusätzliche Beiträge für besondere kirchliche Aufgaben leisten.
+
+### § 8e Anteil der Landeskirchen an der direkten Bundessteuer <a id="art-8e"></a>
+
+<sup>1</sup> Vom Kantonsanteil an der direkten Bundessteuer gemäss Art. 196 Abs. 1 des Bundesgesetzes vom 14. Dezember 1990[^art_8e-1] über die direkte Bundessteuer (Bundessteueranteil) erhalten die 3 kantonalen Landeskirchen 0,6 %.
+
+<sup>2</sup> Der Anteil der einzelnen Landeskirchen richtet sich nach dem Verhältnis ihrer Kirchenglieder zur Anzahl Kirchenglieder aller Landeskirchen des Kantons. Massgebend für die Anzahl Kirchenglieder sind die Zahlen der kantonalen Bevölkerungsstatistik per Ende September des der Auszahlung vorangehenden Jahres.
+
+<sup>3</sup> Die Auszahlung an die Landeskirchen erfolgt jeweils quartalsweise durch die kantonale Steuerverwaltung. Die 1. Auszahlung findet im 2. Quartal 2020, gestützt auf die Abrechnung für den Bundessteueranteil (Generalausweis) des1. Quartals 2020, statt.
+
+[^art_8e-1]: [SR 642.11](https://bl.clex.ch/data/642.11/de)
 
 ### § 9 <a id="art-9"></a>
 
@@ -222,7 +232,7 @@ Fundstelle: GS 20.131
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/5488)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6388)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -261,3 +271,8 @@ Fundstelle: GS 20.131
 | 07.02.2013 | 01.05.2013 | § 19 | eingefügt | GS 38.112 |
 | 13.02.2014 | 01.01.2015 | § 2 Abs. 1 | geändert | GS 2014.067 |
 | 13.02.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.067 |
+| 06.06.2019 | 01.01.2020 | § 8e | eingefügt | GS 2019.075 |
+| 06.06.2019 | 01.01.2020 | Anhang 1 | Inhalt geändert | GS 2019.075 |
+| 12.09.2019 | 01.01.2020 | § 6 Abs. 1 | geändert | GS 2019.069 |
+| 12.09.2019 | 01.01.2020 | § 6 Abs. 2 | aufgehoben | GS 2019.069 |
+| 12.09.2019 | 01.01.2020 | Anhang 1 | Inhalt geändert | GS 2019.069 |
