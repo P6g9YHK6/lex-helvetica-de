@@ -4,7 +4,7 @@ nr: "610"
 title: "Gesetz über den Finanzausgleich"
 short: "FAG"
 link: "https://srl.lu.ch/app/de/texts_of_law/610"
-version_date: "2013-01-01"
+version_date: "2020-01-01"
 type: "Gesetz"
 adopted: "2002-03-05"
 in_force_since: "2002-10-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FAG)
 
-vom 05.03.2002 (Stand 01.01.2013)
+vom 05.03.2002 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -35,7 +35,7 @@ beschliesst:
 - b. eine Stärkung der finanziellen Autonomie der Gemeinden,
 - c. eine Verringerung der Unterschiede bei der Steuerbelastung innerhalb des Kantons.
 
-<sup>2</sup> Der Regierungsrat unterbreitet dem Kantonsrat[^art_1-1] alle vier Jahre einen Bericht über die Wirkungen und die Zielerreichung des Finanzausgleichs und schlägt allenfalls Massnahmen vor.
+<sup>2</sup> Der Regierungsrat unterbreitet dem Kantonsrat[^art_1-1] alle sechs Jahre einen Bericht über die Wirkungen und die Zielerreichung des Finanzausgleichs und schlägt allenfalls Massnahmen vor.
 
 [^art_1-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 1 und 12 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
 
@@ -67,21 +67,21 @@ beschliesst:
 
 - a. die ordentlichen Gemeindesteuern bei mittlerem Steuerfuss, inklusive Nachsteuern und Steuerstrafen,
 - b. der Gemeindeanteil an der Personalsteuer,
-- c. der Gemeindeanteil an der Liegenschaftssteuer,
+- c. …
 - d. der Gemeindeanteil an der Grundstückgewinnsteuer,
 - e. der Gemeindeanteil an der Handänderungssteuer,
 - f. der Gemeindeanteil an der Erbschafts- und Schenkungssteuer ohne Nachkommenserbschaftssteuer,
 - g. der Gemeindeanteil an der Motorfahrzeugsteuer,
-- h. die Erträge aus Regalien und die Konzessionsgebühren,
+- h. die Konzessionsgebühren,
 - i. die positiven Nettovermögenserträge.
 
 <sup>3</sup> Der mittlere Steuerfuss ist das mit der absoluten Steuerkraft der Gemeinden gewogene arithmetische Mittel der Steuerfüsse der Gemeinden, abzüglich allfälliger Steuerrabatte. Die absolute Steuerkraft ist der Ertrag einer Einheit der ordentlichen Gemeindesteuern.
 
 <sup>4</sup> Der Steuerertrag der beschränkt Steuerpflichtigen bei mittlerem Steuerfuss gemäss Absatz 2a wird bei der Berechnung des Ressourcenpotenzials zur Hälfte berücksichtigt.
 
-<sup>5</sup> Die Erträge aus Regalien und die Konzessionsgebühren gemäss Absatz 2h werden bei der Berechnung des Ressourcenpotenzials zur Hälfte berücksichtigt.
+<sup>5</sup> Die Konzessionsgebühren gemäss Absatz 2h werden bei der Berechnung des Ressourcenpotenzials zur Hälfte berücksichtigt.
 
-<sup>6</sup> Die Nettovermögenserträge gemäss Absatz 2i werden ermittelt, indem von den Vermögenserträgen der Aufwand für Liegenschaften des Finanzvermögens und die Passivzinsen abgezogen werden. Als Vermögenserträge gelten Aktivzinsen und andere Erträge aus den Geld- und Kapitalanlagen des Finanz- und Verwaltungsvermögens, inklusive abgelieferter Gewinne der unselbständigen eigenen Anstalten sowie Liegenschaftserträgen des Finanz- und Verwaltungsvermögens. Gewinne aus der Veräusserung von Anlagen des Finanzvermögens werden zur Hälfte berücksichtigt. Diese Zurechnung erfolgt erstmals im Finanzausgleich 2015 mit den Gewinnen aus der Veräusserung von Anlagen des Finanzvermögens aus dem Jahr 2012. Der Regierungsrat regelt die Einzelheiten.
+<sup>6</sup> Die Nettovermögenserträge gemäss Absatz 2i werden ermittelt, indem vom Finanzertrag der Aufwand für Liegenschaften des Finanzvermögens und der Finanzaufwand abgezogen werden. Als Finanzertrag gelten Aktivzinsen und andere Erträge aus den Geld- und Kapitalanlagen des Finanz- und Verwaltungsvermögens, inklusive abgelieferter Gewinne der unselbständigen eigenen Anstalten sowie Liegenschaftserträgen des Finanz- und Verwaltungsvermögens. Gewinne aus der Veräusserung von Anlagen des Finanzvermögens werden zur Hälfte berücksichtigt. Diese Zurechnung erfolgt erstmals im Finanzausgleich 2015 mit den Gewinnen aus der Veräusserung von Anlagen des Finanzvermögens aus dem Jahr 2012. Der Regierungsrat regelt die Einzelheiten.
 
 <sup>7</sup> Der Ressourcenindex ergibt sich aus dem Verhältnis des Ressourcenpotenzials pro Kopf der Bevölkerung einer Gemeinde zum kantonalen Mittel.
 
@@ -97,15 +97,15 @@ beschliesst:
 
 ### § 6 Finanzierung der Mindestausstattung <a id="art-6"></a>
 
-<sup>1</sup> Drei Viertel der Mindestausstattung gemäss § 5 werden durch den Kanton aufgebracht, ein Viertel durch den horizontalen Finanzausgleich unter den Gemeinden.
+<sup>1</sup> 53 Prozent der Mindestausstattung gemäss § 5 werden durch den Kanton aufgebracht, 47 Prozent durch den horizontalen Finanzausgleich unter den Gemeinden.
 
 ### § 7 Horizontaler Finanzausgleich <a id="art-7"></a>
 
-<sup>1</sup> Gemeinden, deren Ressourcenindex mehr als 100 Punkte beträgt, bezahlen Beiträge an den Disparitätenabbau (horizontaler Finanzausgleich).
+<sup>1</sup> Gemeinden, deren Ressourcenindex mehr als 86,4 Punkte beträgt, bezahlen Beiträge an den Disparitätenabbau (horizontaler Finanzausgleich).
 
-<sup>2</sup> Die Beiträge an den Disparitätenabbau werden von dem das kantonale Mittel übersteigenden Ressourcenpotenzial pro Einwohner berechnet. Die Beiträge bemessen sich nach einem Grundbeitrag und einem einheitlichen Korrekturfaktor.
+<sup>2</sup> Die Beiträge an den Disparitätenabbau werden von dem Betrag an berechnet, der 86,4 Prozent des mittleren kantonalen Ressourcenpotenzials pro Einwohner und Einwohnerin übersteigt. Die Beiträge bemessen sich nach einem Grundbeitrag und einem einheitlichen Korrekturfaktor.
 
-<sup>3</sup> Der Grundbeitrag beträgt
+<sup>3</sup> Der Grundbeitrag beträgt für die ersten 400 Franken
 
 - a. für das Hauptzentrum 9 Prozent,
 - b. für Regionalzentren 14 Prozent,
@@ -113,7 +113,7 @@ beschliesst:
 
 <sup>4</sup> Als Hauptzentrum und als Regionalzentren gelten Gemeinden, die im kantonalen Richtplan so bezeichnet sind.
 
-<sup>5</sup> Der Korrekturfaktor stellt sicher, dass die Abschöpfung insgesamt dem in § 6 festgelegten Anteil von einem Viertel entspricht.
+<sup>5</sup> Der Korrekturfaktor stellt sicher, dass die Abschöpfung insgesamt dem in § 6 festgelegten Anteil entspricht.
 
 <sup>6</sup> Der Beitrag, den eine Gemeinde an den Disparitätenabbau zu bezahlen hat, ist im Maximum begrenzt auf 40 Prozent des Ertrags einer Einheit der Gemeindesteuern in den für die Berechnung des Beitrags massgebenden Jahren.
 
@@ -131,7 +131,7 @@ beschliesst:
 
 - a. Fläche der landwirtschaftlichen Erschwerniszonen,
 - b. Länge der Gemeindestrassen 1. Klasse sowie der Güterstrassen 1. und 2. Klasse,
-- c. Länge der Fliessgewässer.
+- c. …
 
 <sup>3</sup> Der Regierungsrat berechnet aufgrund der Faktoren gemäss Absatz 2 für jede Gemeinde den Belastungswert. Er kann die einzelnen Faktoren gewichten und die gemäss § 11 dieses Gesetzes für den topografischen Lastenausgleich zur Verfügung gestellten Mittel auf jene Gemeinden verteilen, deren Wert eine von ihm bestimmte Grenze überschreitet.
 
@@ -158,7 +158,7 @@ beschliesst:
 
 ### § 11 Finanzierung des Lastenausgleichs <a id="art-11"></a>
 
-<sup>1</sup> Die Mittel für den topografischen und den soziodemografischen Lastenausgleich werden durch den Kanton aufgebracht. Sie betragen 70 bis 100 Prozent der Mittel für die Mindestausstattung gemäss § 5. Der Regierungsrat legt jährlich den genauen Betrag fest. Gegenüber dem Vorjahr dürfen diese Mittel real nicht gesenkt werden.
+<sup>1</sup> Die Mittel für den topografischen und den soziodemografischen Lastenausgleich werden durch den Kanton aufgebracht. Sie betragen 50 bis 100 Prozent der Mittel für die Mindestausstattung gemäss § 5. Der Regierungsrat legt jährlich den genauen Betrag fest. Gegenüber dem Vorjahr dürfen diese Mittel real nicht gesenkt werden.
 
 <sup>2</sup> Der Regierungsrat verteilt diese Mittel auf den topografischen Lastenausgleich einerseits und den soziodemografischen Lastenausgleich sowie dessen Bereiche gemäss § 10 Absatz 2 anderseits. Er berücksichtigt dabei insbesondere die Ergebnisse von Kostenrechnungen, die Belastung der Einwohnerinnen und Einwohner der Regionen durch Immissionen oder andere indirekte Kosten und die wirtschaftliche Entwicklung der Regionen.
 
@@ -299,11 +299,21 @@ beschliesst:
 
 <sup>3</sup> Das Inkasso der von den Gemeinden zu leistenden Beiträge an den horizontalen Finanzausgleich erfolgt per 30. April des Bezugsjahres.
 
+### § 17a Nachträgliche Korrektur <a id="art-17a"></a>
+
+<sup>1</sup> Das zuständige Departement korrigiert fehlerhafte Finanzausgleichsleistungen nachträglich, wenn der Fehler
+
+- a. auf einer unrichtigen Erfassung, Übermittlung oder Verarbeitung der Daten beruht,
+- b. Werte der Bemessungsjahre für laufende oder künftige Bezugsjahre betrifft und
+- c. für eine Gemeinde mit erheblichen finanziellen Auswirkungen verbunden ist.
+
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten in der Verordnung.
+
 ## 7 Rechtsmittel
 
 ### § 18 Rechtsmittel <a id="art-18"></a>
 
-<sup>1</sup> Die Verfügungen des zuständigen Departements können mit Verwaltungsbeschwerde angefochten werden. Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen.
+<sup>1</sup> Die Verfügungen und Beschwerdeentscheide des zuständigen Departementes können mit Verwaltungsbeschwerde angefochten werden.
 
 <sup>2</sup> Gegen Entscheide des Regierungsrates über die Zusprechung von Sonderbeiträgen, Zusatzbeiträgen und Beiträgen für die Zusammenarbeit von Gemeinden ist die Verwaltungsgerichtsbeschwerde ausgeschlossen.
 
@@ -345,6 +355,29 @@ beschliesst:
 [^art_20-11]: SRL Nr. 882
 [^art_20-12]: SRL Nr. 892
 [^art_20-13]: SRL Nr. 894
+
+### § 20a Übergangsbestimmung der Änderung vom 28. Januar 2019 <a id="art-20a"></a>
+
+<sup>1</sup> Die Berechnung des Ressourcenpotenzials gemäss den Kontenrahmen nach § 47 des Gesetzes über den Finanzhaushalt der Gemeinden (FHGG) vom 20. Juni 2016[^art_20a-1] erfolgt für die Testgemeinden gemäss § 71 FHGG ab dem Rechnungsjahr 2018, für die übrigen Gemeinden ab dem Rechnungsjahr 2019.
+
+<sup>2</sup> Der nächste Bericht über die Wirkungen und die Zielerreichung des Finanzausgleichs gemäss § 1 Absatz 2 ist zusammen mit dem Wirkungsbericht zur Aufgaben- und Finanzreform 18 zu erstellen. Der Regierungsrat unterbreitet ihn dem Kantonsrat spätestens im Jahr 2024.
+
+[^art_20a-1]: SRL Nr. [160](https://srl.lu.ch/data/160/de)
+
+### § 20b Aussetzung Vorgabe zur Finanzierung des Lastenausgleichs <a id="art-20b"></a>
+
+<sup>1</sup> Das Verbot, die Mittel des Lastenausgleichs gegenüber dem Vorjahr real zu senken, wird für das Bezugsjahr 2020 ausgesetzt.
+
+### § 20c Härteausgleich zur Aufgaben- und Finanzreform 18 <a id="art-20c"></a>
+
+<sup>1</sup> Die Gemeinden gleichen die finanziellen Auswirkungen gemäss der Globalbilanz 3 der Aufgaben- und Finanzreform 18 untereinander während sechs Jahren wie folgt aus:
+
+- a. Gemeinden, die eine Belastung von mehr als 60 Franken pro Einwohner und Einwohnerin ausweisen, wird der darüber hinausgehende Betrag jährlich vergütet (Härteausgleich),
+- b. Gemeinden, die eine Entlastung von mehr als 60 Franken pro Einwohner und Einwohnerin ausweisen, bezahlen jährliche Beiträge an die Finanzierung des Härteausgleichs.
+
+<sup>2</sup> Das Total der Beiträge der Gemeinden an die Finanzierung des Härteausgleichs errechnet sich aus der Summe der Belastungen von mehr als 60 Franken pro Einwohner und Einwohnerin gemäss der Globalbilanz 3. Der Anteil der einzelnen Gemeinde bestimmt sich nach ihrer der Globalbilanz 3 zugrundeliegenden Einwohnerzahl. Die Beiträge bleiben während sechs Jahren unverändert.
+
+<sup>3</sup> Das Inkasso und die Vergütung der Beiträge erfolgen mit der jährlichen Finanzausgleichsleistung, erstmals für das Bezugsjahr 2020.
 
 ### § 21 … <a id="art-21"></a>
 
@@ -437,3 +470,20 @@ K 2002 549 | G 2002 257
 | 18.06.2012 | 01.01.2013 | Titel 6 | geändert | G 2012 307 |
 | 18.06.2012 | 01.01.2013 | Titel 7 | eingefügt | G 2012 307 |
 | 18.06.2012 | 01.01.2013 | § 18 Abs. 2 | eingefügt | G 2012 307 |
+| 28.01.2019 | 01.01.2020 | § 1 Abs. 2 | geändert | G 2019-012 |
+| 28.01.2019 | 01.01.2020 | § 4 Abs. 2, c. | aufgehoben | G 2019-012 |
+| 28.01.2019 | 01.01.2020 | § 4 Abs. 2, h. | geändert | G 2019-012 |
+| 28.01.2019 | 01.01.2020 | § 4 Abs. 5 | geändert | G 2019-012 |
+| 28.01.2019 | 01.01.2020 | § 4 Abs. 6 | geändert | G 2019-012 |
+| 28.01.2019 | 01.01.2020 | § 17a | eingefügt | G 2019-012 |
+| 28.01.2019 | 01.01.2020 | § 18 Abs. 1 | geändert | G 2019-012 |
+| 28.01.2019 | 01.01.2020 | § 20a | eingefügt | G 2019-012 |
+| 18.02.2019 | 01.01.2020 | § 6 Abs. 1 | geändert | G 2019-017 |
+| 18.02.2019 | 01.01.2020 | § 7 Abs. 1 | geändert | G 2019-017 |
+| 18.02.2019 | 01.01.2020 | § 7 Abs. 2 | geändert | G 2019-017 |
+| 18.02.2019 | 01.01.2020 | § 7 Abs. 3 | geändert | G 2019-017 |
+| 18.02.2019 | 01.01.2020 | § 7 Abs. 5 | geändert | G 2019-017 |
+| 18.02.2019 | 01.01.2020 | § 9 Abs. 2, c. | aufgehoben | G 2019-017 |
+| 18.02.2019 | 01.01.2020 | § 11 Abs. 1 | geändert | G 2019-017 |
+| 18.02.2019 | 01.01.2020 | § 20b | eingefügt | G 2019-017 |
+| 18.02.2019 | 01.01.2020 | § 20c | eingefügt | G 2019-017 |
