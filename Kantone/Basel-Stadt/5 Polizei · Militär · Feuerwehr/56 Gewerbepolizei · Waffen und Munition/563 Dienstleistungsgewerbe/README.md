@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [563.100](563.100%20Gesetz%20%C3%BCber%20das%20Gastgewerbe%20%28Gastgewerbegesetz%29.md) | Gesetz über das Gastgewerbe | Gastgewerbegesetz | 2005-06-01 | 2017-08-24 ([BS 2016-111](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/384/pdf_file)) |
+| [563.100](563.100%20Gesetz%20%C3%BCber%20das%20Gastgewerbe%20%28Gastgewerbegesetz%29.md) | Gesetz über das Gastgewerbe | Gastgewerbegesetz | 2005-06-01 | 2020-01-01 ([BS RS-BS40-0000000063](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/763/pdf_file)) |
 | [563.110](563.110%20Verordnung%20zum%20Gastgewerbegesetz.md) | Verordnung zum Gastgewerbegesetz |  | 2005-07-17 | 2012-01-29 |
 | [563.130](563.130%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20gebrannten%20Wasser.md) | Verordnung zum Bundesgesetz über die gebrannten Wasser |  | 2005-07-17 | 2009-01-01 |
 | [563.150](563.150%20Reglement%20%C3%BCber%20den%20F%C3%A4higkeitsausweis%20und%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20Wirtefachpr%C3%BCfung%20%28Pr%C3%BCfungsreglement%29.md) | Reglement über den Fähigkeitsausweis und über die Durchführung der Wirtefachprüfung (Prüfungsreglement) | Prüfungsreglement | 2005-06-01 | 2009-01-01 |
