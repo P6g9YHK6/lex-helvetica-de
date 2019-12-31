@@ -3,53 +3,55 @@ sr: "844"
 title: "Bundesgesetz vom 20. März 1970 über die Verbesserung der Wohnverhältnisse in Berggebieten"
 short: "VWBG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/172_176_176"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1971/172_176_176/20130101/de"
-version_date: "2013-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1971/172_176_176/20200101/de"
+version_date: "2020-01-01"
 type: "Bundesgesetz"
 adopted: "1970-03-20"
 in_force_since: "1971-01-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Bundesgesetz über die Verbesserung der Wohnverhältnisse in Berggebieten 
+# Bundesgesetz über die Verbesserung der Wohnverhältnisse in Berggebieten
 
-vom 20. März 1970 (Stand am 1. Januar 2013)
+vom 20. März 1970 (Stand am 1. Januar 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf Artikel 34<sup>sexies</sup> Absatz 2 Buchstabe b der Bundesverfassung[^preamble-1],[^preamble-2] nach Einsicht in eine Botschaft des Bundesrates vom 7. Mai 1969[^preamble-3],
+gestützt auf Artikel 34<sup>sexies</sup> Absatz 2 Buchstabe b der Bundesverfassung[^preamble-1],[^preamble-2] <br>nach Einsicht in eine Botschaft des Bundesrates vom 7. Mai 1969[^preamble-3],
 
 beschliesst:
 
-[^preamble-1]: [AS 1972 1481]. Der genannten Bestimmung entspricht Art. 108 der BV vom 18. April 1999 (SR 101). 
-[^preamble-2]: Fassung gemäss Ziff. I des BG vom 15. Dez. 2000, in Kraft seit 15. Mai 2001 (AS 2001 1406; BBl 2000 4969). 
-[^preamble-3]: BBl 1969 I 1102 
+[^preamble-1]: [[AS **1972** 1481](https://fedlex.data.admin.ch/eli/oc/1972/1481_1509_1681)]. Der genannten Bestimmung entspricht Art. 108 der BV vom 18. April 1999 ([SR **101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715)).
+[^preamble-2]: Fassung gemäss Ziff. I des BG vom 15. Dez. 2000, in Kraft seit 15. Mai 2001 ([AS **2001** 1406](https://fedlex.data.admin.ch/eli/oc/2001/197); [BBl **2000** 4969](https://fedlex.data.admin.ch/eli/fga/2000/1069)).
+[^preamble-3]: [BBl **1969** I 1102](https://fedlex.data.admin.ch/eli/fga/1969/1_1102_1118_798)
 
 ## I. Allgemeine Bestimmungen
 
-### Art. 1[^art_1-1] <a id="art-1"></a>
+### Grundsatz
 
-Grundsatz [^art_1-2] Der Bund unterstützt die Massnahmen der Kantone zur Verbesserung der Wohnverhältnisse in Berggebieten mit Finanzhilfen im Rahmen der bewilligten Kredite.
+#### Art. 1[^art_1-1] <a id="art-1"></a>
+
+<sup>1</sup> Der Bund unterstützt die Massnahmen der Kantone zur Verbesserung der Wohnverhältnisse in Berggebieten mit Finanzhilfen im Rahmen der bewilligten Kredite.
 
 <sup>2</sup> Die Finanzhilfen werden gewährt für Arbeiten, die der Schaffung gesunder Wohnverhältnisse für Familien und Personen in bescheidenen finanziellen Verhältnissen dienen.
 
 <sup>3</sup> Der Bund gewährt die Finanzhilfen auch dann, wenn eine verbesserte oder eine zusätzliche Wohnung erst bei der Bauabrechnung von einer Familie oder Personen in bescheidenen finanziellen Verhältnissen bewohnt wird.
 
-[^art_1-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 (AS 1991 202; BBl 1989 III 412). 
-[^art_1-2]: [AS 1972 1481]. Der genannten Bestimmung entspricht Art. 108 der BV vom 18. April 1999 (SR 101). 
+[^art_1-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 ([AS **1991** 202](https://fedlex.data.admin.ch/eli/oc/1991/202_202_202); [BBl **1989** III 412](https://fedlex.data.admin.ch/eli/fga/1989/3_412_405_362)).
 
-### Art. 2 <a id="art-2"></a>
+### Abgrenzung der Berggebiete
 
-Abgrenzung [^art_2-1] Für die Abgrenzung der Berggebiete ist der eidgenössische landwirtder Berggebiete schaftliche Produktionskataster wegleitend.
+#### Art. 2 <a id="art-2"></a>
 
-<sup>2</sup> Gemeinden oder Gemeindeteile mit städtischem Charakter gehören nicht zum Berggebiet im Sinne dieses Gesetzes.[^art_2-2]
+<sup>1</sup> Für die Abgrenzung der Berggebiete ist der eidgenössische landwirtschaftliche Produktionskataster wegleitend.
 
-[^art_2-1]: [AS 1972 1481]. Der genannten Bestimmung entspricht Art. 108 der BV vom 18. April 1999 (SR 101). 
-[^art_2-2]: Fassung gemäss Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981 (AS 1981 96; BBl 1980 II 229). 
+<sup>2</sup> Gemeinden oder Gemeindeteile mit städtischem Charakter gehören nicht zum Berggebiet im Sinne dieses Gesetzes.[^art_2-1]
 
-## II. Finanzhilfen[^ii_finanzhilfen6-1]
+[^art_2-1]: Fassung gemäss Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981 ([AS **1981** 96](https://fedlex.data.admin.ch/eli/oc/1981/96_96_96); [BBl **1980** II 229](https://fedlex.data.admin.ch/eli/fga/1980/2_229_225_221)).
 
-[^ii_finanzhilfen6-1]: Ausdruck gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 (AS 1991 202; BBl 1989 III 412). Diese Änd. ist im ganzen Erlass berücksichtigt. 
+## II. Finanzhilfen[^ii_finanzhilfen-1]
+
+[^ii_finanzhilfen-1]: Ausdruck gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 ([AS **1991** 202](https://fedlex.data.admin.ch/eli/oc/1991/202_202_202); [BBl **1989** III 412](https://fedlex.data.admin.ch/eli/fga/1989/3_412_405_362)). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
 ### Beitragsberechtigte Arbeiten
 
@@ -58,7 +60,10 @@ Abgrenzung [^art_2-1] Für die Abgrenzung der Berggebiete ist der eidgenössisch
 <sup>1</sup> Finanzhilfen werden insbesondere gewährt für:[^art_3-1]
 
 - a. die Wiederinstandstellung gesundheits- oder baupolizeilich abgesprochener Wohnungen;
-- b. die Verbesserung der Wohnverhältnisse durch – Zuführung von Wasser und Energie, wobei Beiträge auf Grund anderer Bundeserlasse anzurechnen sind; – Einbau sanitärer Installationen; – Vermehrung der Wohnräume im Verhältnis zur Familiengrösse;
+- b. die Verbesserung der Wohnverhältnisse durch
+  - – Zuführung von Wasser und Energie, wobei Beiträge auf Grund anderer Bundeserlasse anzurechnen sind;
+  - – Einbau sanitärer Installationen;
+  - – Vermehrung der Wohnräume im Verhältnis zur Familiengrösse;
 - c. den Einbau von Wohnungen in unbenützte Gebäude;
 - d. Neubauten, sofern sie als Ersatz für Wohnverhältnisse dienen, deren Verbesserung sich im Hinblick auf Kosten und Erfolg nicht vertreten lässt;
 - e.[^art_3-2] Ergänzungsbauten mit höchstens zwei Wohnungen, wenn die räumlichen Verhältnisse oder Kostengründe eine Erweiterung des bestehenden Wohnraumes nicht zulassen;
@@ -67,26 +72,27 @@ Abgrenzung [^art_2-1] Für die Abgrenzung der Berggebiete ist der eidgenössisch
 <sup>2</sup> Finanzhilfen werden nicht gewährt für:[^art_3-4]
 
 - a. laufende Unterhalts- und Reparaturarbeiten;
-- b. die Verbesserung von Wohnverhältnissen, an die bereits gemäss den bundesrechtlichen Vorschriften über die Unterstützung von Bodenverbesserungen und landwirtschaftlichen Hochbauten Finanzhilfe gewährt wird, im Ausmass dieser Finanzhilfe; ausgenommen sind Investitionskredite gemäss Bundesgesetz vom 23. März 1962[^art_3-5] über Investitionskredite und Betriebshilfe in der Landwirtschaft; c. Neubauten, bei denen die Wohnfläche je Wohnung oder die Ausstattung ein bestimmtes Mass nicht erreicht;
+- b. die Verbesserung von Wohnverhältnissen, an die bereits gemäss den bundesrechtlichen Vorschriften über die Unterstützung von Bodenverbesserungen und landwirtschaftlichen Hochbauten Finanzhilfe gewährt wird, im Ausmass dieser Finanzhilfe; ausgenommen sind Investitionskredite gemäss Bundesgesetz vom 23. März 1962[^art_3-5] über Investitionskredite und Betriebshilfe in der Landwirtschaft;
+- c. Neubauten, bei denen die Wohnfläche je Wohnung oder die Ausstattung ein bestimmtes Mass nicht erreicht;
 - d.[^art_3-6] Vorhaben, bei denen die Eigentümerlasten oder Mietzinse unter Berücksichtigung der vorgesehenen Hilfe nicht in einem angemessenen Verhältnis zum Einkommen und Vermögen der Bewohner stehen;
 - e. Vorhaben, bei deren Finanzierung die vorgesehenen Kapitalverzinsungen das landesübliche Ausmass übersteigen;
 - f.[^art_3-7] Sanierungsvorhaben von Wohnobjekten, statt deren Sanierung bereits ein Neubau subventioniert worden ist (Abs. 1 Bst. d).
 
-[^art_3-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 (AS 1991 202; BBl 1989 III 412). 
-[^art_3-2]: Eingefügt durch Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 (AS 1991 202; BBl 1989 III 412). 
-[^art_3-3]: Eingefügt durch Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 (AS 1991 202; BBl 1989 III 412). 
-[^art_3-4]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 (AS 1991 202; BBl 1989 III 412). 
-[^art_3-5]: [AS 1962 1273, 1972 2699, 1977 2249 Ziff. I 961, 1991 362 Ziff. II 52 857 Anhang Ziff. 27, 1992 288 Anhang Ziff. 47 2104. AS 1998 3033 Anhang Bst. f]. Siehe heute das Landwirtschaftsgesetz vom 29 April 1998 (SR 910.1). 
-[^art_3-6]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 (AS 1991 202; BBl 1989 III 412). 
-[^art_3-7]: Eingefügt durch Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981 (AS 1981 96; BBl 1980 II 229). 
+[^art_3-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 ([AS **1991** 202](https://fedlex.data.admin.ch/eli/oc/1991/202_202_202); [BBl **1989** III 412](https://fedlex.data.admin.ch/eli/fga/1989/3_412_405_362)).
+[^art_3-2]: Eingefügt durch Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 ([AS **1991** 202](https://fedlex.data.admin.ch/eli/oc/1991/202_202_202); [BBl **1989** III 412](https://fedlex.data.admin.ch/eli/fga/1989/3_412_405_362)).
+[^art_3-3]: Eingefügt durch Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 ([AS **1991** 202](https://fedlex.data.admin.ch/eli/oc/1991/202_202_202); [BBl **1989** III 412](https://fedlex.data.admin.ch/eli/fga/1989/3_412_405_362)).
+[^art_3-4]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 ([AS **1991** 202](https://fedlex.data.admin.ch/eli/oc/1991/202_202_202); [BBl **1989** III 412](https://fedlex.data.admin.ch/eli/fga/1989/3_412_405_362)).
+[^art_3-5]: [[AS **1962** 1273](https://fedlex.data.admin.ch/eli/oc/1962/1273_1315_1323); [**1972** 2699](https://fedlex.data.admin.ch/eli/oc/1972/2699_2749_2532); [**1977** 2249](https://fedlex.data.admin.ch/eli/oc/1977/2249_2249_2249)Ziff. I 961; [**1991** 362](https://fedlex.data.admin.ch/eli/oc/1991/362_362_362)Ziff. II 52 [857](https://fedlex.data.admin.ch/eli/oc/1991/857_857_857)Anhang Ziff. 27; [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)Anhang Ziff. 47 [2104](https://fedlex.data.admin.ch/eli/oc/1992/2104_2104_2104); [AS **1998** 3033](https://fedlex.data.admin.ch/eli/oc/1998/3033_3033_3033)Anhang Bst. f]. Siehe heute das Landwirtschaftsgesetz vom 29 April 1998 ([SR **910.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10401)).
+[^art_3-6]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 ([AS **1991** 202](https://fedlex.data.admin.ch/eli/oc/1991/202_202_202); [BBl **1989** III 412](https://fedlex.data.admin.ch/eli/fga/1989/3_412_405_362)).
+[^art_3-7]: Eingefügt durch Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981 ([AS **1981** 96](https://fedlex.data.admin.ch/eli/oc/1981/96_96_96); [BBl **1980** II 229](https://fedlex.data.admin.ch/eli/fga/1980/2_229_225_221)).
 
 ### Zusicherungen
 
-#### Art. 3a[^art_3a-1] <a id="art-3a"></a>
+#### Art. 3*a*[^art_3a-1] <a id="art-3a"></a>
 
 Die Bundesversammlung setzt jeweils mit dem Voranschlag den Höchstbetrag fest, bis zu dem im Vorschlagsjahr Zusicherungen von Beiträgen abgegeben werden dürfen.
 
-[^art_3a-1]: Eingefügt durch Anhang Ziff. 23 des BG vom 5. Okt. 1990 über Finanzhilfen und Abgeltungen (Subventionsgesetz), in Kraft seit 1. April 1991 (AS 1991 857; BBl 1987 I 369). 
+[^art_3a-1]: Eingefügt durch Anhang Ziff. 23 des BG vom 5. Okt. 1990 über Finanzhilfen und Abgeltungen (Subventionsgesetz), in Kraft seit 1. April 1991 ([AS **1991** 857](https://fedlex.data.admin.ch/eli/oc/1991/857_857_857); [BBl **1987** I 369](https://fedlex.data.admin.ch/eli/fga/1987/1_369_369_297)).
 
 ### Bauliche Anforderungen
 
@@ -94,7 +100,7 @@ Die Bundesversammlung setzt jeweils mit dem Voranschlag den Höchstbetrag fest, 
 
 Der Bund gewährt seine Finanzhilfe nur, wenn die Arbeiten die Anforderungen der Raumplanung, des Natur- und Heimatschutzes sowie des Umweltschutzes erfüllen.
 
-[^art_4-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 (AS 1991 202; BBl 1989 III 412). 
+[^art_4-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 ([AS **1991** 202](https://fedlex.data.admin.ch/eli/oc/1991/202_202_202); [BBl **1989** III 412](https://fedlex.data.admin.ch/eli/fga/1989/3_412_405_362)).
 
 ### Bemessung des Bundesbeitrages
 
@@ -106,7 +112,7 @@ Der Bund gewährt seine Finanzhilfe nur, wenn die Arbeiten die Anforderungen der
 
 <sup>3</sup> Die Gewährung der Finanzhilfe kann vom Nachweis abhängig gemacht werden, dass die Finanzierung der durch die Finanzhilfe nicht gedeckten Kosten unter Berücksichtigung der eigenen Leistungen des Bauherrn gesichert ist.
 
-[^art_5-1]: Fassung gemäss Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981 (AS 1981 96; BBl 1980 II 229). 
+[^art_5-1]: Fassung gemäss Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981 ([AS **1981** 96](https://fedlex.data.admin.ch/eli/oc/1981/96_96_96); [BBl **1980** II 229](https://fedlex.data.admin.ch/eli/fga/1980/2_229_225_221)).
 
 ### Erhöhte Finanzhilfe
 
@@ -114,7 +120,7 @@ Der Bund gewährt seine Finanzhilfe nur, wenn die Arbeiten die Anforderungen der
 
 Die Finanzhilfe kann, je nach der Finanzkraft des Kantons, um 5–15 Prozent der anrechenbaren Kosten erhöht werden, wenn die Verbesserung der Wohnverhältnisse trotz der ordentlichen Finanzhilfen von Bund und Kanton zu einer übermässigen Belastung des Gesuchstellers führt.
 
-[^art_6-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 (AS 1991 202; BBl 1989 III 412). 
+[^art_6-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 ([AS **1991** 202](https://fedlex.data.admin.ch/eli/oc/1991/202_202_202); [BBl **1989** III 412](https://fedlex.data.admin.ch/eli/fga/1989/3_412_405_362)).
 
 ### Kantonale Leistung
 
@@ -124,7 +130,7 @@ Die Finanzhilfe kann, je nach der Finanzkraft des Kantons, um 5–15 Prozent der
 
 <sup>2</sup> Die Leistung des Kantons richtet sich im Rahmen dieses Gesetzes nach kantonalem Recht.
 
-[^art_7-1]: Fassung gemäss Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981 (AS 1981 96; BBl 1980 II 229). 
+[^art_7-1]: Fassung gemäss Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981 ([AS **1981** 96](https://fedlex.data.admin.ch/eli/oc/1981/96_96_96); [BBl **1980** II 229](https://fedlex.data.admin.ch/eli/fga/1980/2_229_225_221)).
 
 ### Höhe der Kantonsleistung
 
@@ -136,7 +142,7 @@ Die Finanzhilfe kann, je nach der Finanzkraft des Kantons, um 5–15 Prozent der
 
 <sup>3</sup> Der Kanton kann seine Leistungen von der Übernahme eines Anteils durch die Gemeinde abhängig machen.
 
-[^art_8-1]: Fassung gemäss Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981 (AS 1981 96; BBl 1980 II 229). 
+[^art_8-1]: Fassung gemäss Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981 ([AS **1981** 96](https://fedlex.data.admin.ch/eli/oc/1981/96_96_96); [BBl **1980** II 229](https://fedlex.data.admin.ch/eli/fga/1980/2_229_225_221)).
 
 ### Anrechnung von Leistungen Dritter
 
@@ -146,7 +152,7 @@ Die Finanzhilfe kann, je nach der Finanzkraft des Kantons, um 5–15 Prozent der
 
 <sup>2</sup> Leistungen Dritter gemäss Absatz 1 werden auf die Kantonsleistung nur angerechnet, sofern der Dritte den Kontrollorganen des Bundes und des Kantons jederzeit in ihnen gutscheinender Weise zu prüfen ermöglicht, ob eine Drittleistung tatsächlich erbracht und nicht nachträglich wieder zurückerstattet worden ist.
 
-[^art_9-1]: Fassung gemäss Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981 (AS 1981 96; BBl 1980 II 229). 
+[^art_9-1]: Fassung gemäss Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981 ([AS **1981** 96](https://fedlex.data.admin.ch/eli/oc/1981/96_96_96); [BBl **1980** II 229](https://fedlex.data.admin.ch/eli/fga/1980/2_229_225_221)).
 
 ### Form der kantonalen Leistung
 
@@ -188,25 +194,27 @@ Die Übertragung von auf Grund dieses Gesetzes zugesicherter oder bereits geleis
 
 <sup>6</sup> Bei Streitigkeiten über die Rückerstattung von Bundesbeiträgen erlässt die zuständige Bundesbehörde eine Verfügung. Vorbehalten bleibt die verwaltungsrechtliche Klage nach Artikel 116 Buchstabe a des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_13-4] bei Streitigkeiten über das Verhältnis zwischen Bund und Kantonen.[^art_13-5]
 
-[^art_13-1]: Fassung gemäss Ziff. I des BG vom 9. März 1978, in Kraft seit 1. Febr. 1979 (AS 1979 149; BBl 1977 III 69). 
-[^art_13-2]: Fassung gemäss Ziff. I des BG vom 9. März 1978, in Kraft seit 1. Febr. 1979 (AS 1979 149; BBl 1977 III 69). 
-[^art_13-3]: SR 210 
-[^art_13-4]: [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450, 
-[^art_13-5]: Eingefügt durch Ziff. I des BG vom 9. März 1978 (AS 1979 149; BBl 1977 III 69). Fassung gemäss Anhang Ziff. 23 der V vom 3. Febr. 1993 über Vorinstanzen des Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994 (AS 1993 901). 
+[^art_13-1]: Fassung gemäss Ziff. I des BG vom 9. März 1978, in Kraft seit 1. Febr. 1979 ([AS **1979** 149](https://fedlex.data.admin.ch/eli/oc/1979/149_149_149); [BBl **1977** III 69](https://fedlex.data.admin.ch/eli/fga/1977/3_69_73_73)).
+[^art_13-2]: Fassung gemäss Ziff. I des BG vom 9. März 1978, in Kraft seit 1. Febr. 1979 ([AS **1979** 149](https://fedlex.data.admin.ch/eli/oc/1979/149_149_149); [BBl **1977** III 69](https://fedlex.data.admin.ch/eli/fga/1977/3_69_73_73)).
+[^art_13-3]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
+[^art_13-4]: [BS **3** 531; [AS **1948** 485](https://fedlex.data.admin.ch/eli/oc/1948/485_473_421)Art. 86; [**1955** 871](https://fedlex.data.admin.ch/eli/oc/1955/871_893_899)Art. 118; [**1959** 902](https://fedlex.data.admin.ch/eli/oc/1959/902_931_921); [**1969** 737](https://fedlex.data.admin.ch/eli/oc/1969/737_757_755)Art. 80 Bst. b, [767](https://fedlex.data.admin.ch/eli/oc/1969/767_787_784); [**1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237)Ziff. II 3, [862](https://fedlex.data.admin.ch/eli/oc/1977/862_862_862)Art. 52 Ziff. 2, [1323](https://fedlex.data.admin.ch/eli/oc/1977/1323_1323_1323)Ziff. III; [**1978** 688](https://fedlex.data.admin.ch/eli/oc/1978/688_688_688)Art. 88 Ziff. 3, [1450](https://fedlex.data.admin.ch/eli/oc/1978/1450_1450_1450), [**1979** 42](https://fedlex.data.admin.ch/eli/oc/1979/42_42_42); [**1980** 31](https://fedlex.data.admin.ch/eli/oc/1980/31_31_31)Ziff. IV, [1718](https://fedlex.data.admin.ch/eli/oc/1980/1718_1718_1718)Art. 52 Ziff. 2, [1819](https://fedlex.data.admin.ch/eli/oc/1980/1819_1819_1819)Art. 12 Abs. 1; [**1982** 1676](https://fedlex.data.admin.ch/eli/oc/1982/1676_1676_1676)Anhang Ziff. 13; [**1983** 1886](https://fedlex.data.admin.ch/eli/oc/1983/1886_1886_1886)Art. 36 Ziff. 1; [**1986** 926](https://fedlex.data.admin.ch/eli/oc/1986/926_926_926)Art. 59 Ziff. 1; [**1987** 226](https://fedlex.data.admin.ch/eli/oc/1987/226_226_226)Ziff. II 1, [1665](https://fedlex.data.admin.ch/eli/oc/1987/1665_1665_1665)Ziff. II; [**1988** 1776](https://fedlex.data.admin.ch/eli/oc/1988/1776_1776_1776)Anhang Ziff. II 1; [**1989** 504](https://fedlex.data.admin.ch/eli/oc/1989/504_504_504)Art. 33 Bst. a; [**1990** 938](https://fedlex.data.admin.ch/eli/oc/1990/938_938_938)Ziff. III Abs. 5; [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288); [**1993** 274](https://fedlex.data.admin.ch/eli/oc/1993/274_274_274)Art. 75 Ziff. 1, [1945](https://fedlex.data.admin.ch/eli/oc/1993/1945_1945_1945)Anhang Ziff. 1; [**1995** 1227](https://fedlex.data.admin.ch/eli/oc/1995/1227_1227_1227)Anhang Ziff. 3, [4093](https://fedlex.data.admin.ch/eli/oc/1995/4093_4093_4093)Anhang Ziff. 4; [**1996** 508](https://fedlex.data.admin.ch/eli/oc/1996/508_508_508)Art. 36, [750](https://fedlex.data.admin.ch/eli/oc/1996/750_750_750)Art. 17, [1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445)Anhang Ziff. 2, [1498](https://fedlex.data.admin.ch/eli/oc/1996/1498_1498_1498)Anhang Ziff. 2; [**1997** 1155](https://fedlex.data.admin.ch/eli/oc/1997/1155_1155_1155)Anhang Ziff. 6, [2465](https://fedlex.data.admin.ch/eli/oc/1997/2465_2465_2465)Anhang Ziff. 5; [**1998** 2847](https://fedlex.data.admin.ch/eli/oc/1998/2847_2847_2847)Anhang Ziff. 3, [3033](https://fedlex.data.admin.ch/eli/oc/1998/3033_3033_3033)Anhang Ziff. 2; [**1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149)Anhang Ziff. 1, [3071](https://fedlex.data.admin.ch/eli/oc/1999/472)Ziff. I 2; [**2000** 273](https://fedlex.data.admin.ch/eli/oc/2000/54)Anhang Ziff. 6, [416](https://fedlex.data.admin.ch/eli/oc/2000/92)Ziff. I 2, [505](https://fedlex.data.admin.ch/eli/oc/2000/95)Ziff. I 1, [2355](https://fedlex.data.admin.ch/eli/oc/2000/374)Anhang Ziff. 1 [2719](https://fedlex.data.admin.ch/eli/oc/2000/453); [**2001** 114](https://fedlex.data.admin.ch/eli/oc/2001/21)Ziff. I 4, [894](https://fedlex.data.admin.ch/eli/oc/2001/123)Art. 40 Ziff. 3, [1029](https://fedlex.data.admin.ch/eli/oc/2001/150)Art. 11 Abs. 2; [**2002** 863](https://fedlex.data.admin.ch/eli/oc/2002/153)Art. 35, [1904](https://fedlex.data.admin.ch/eli/oc/2002/283)Art. 36 Ziff. 1, [2767](https://fedlex.data.admin.ch/eli/oc/2002/408)Ziff. II, [3988](https://fedlex.data.admin.ch/eli/oc/2002/639)Anhang Ziff. 1; [**2003** 2133](https://fedlex.data.admin.ch/eli/oc/2003/314)Anhang Ziff. 7, [3543](https://fedlex.data.admin.ch/eli/oc/2003/510)Anhang Ziff. II 4 Bst. a, [4557](https://fedlex.data.admin.ch/eli/oc/2003/674)Anhang Ziff. II 1; [**2004** 1985](https://fedlex.data.admin.ch/eli/oc/2004/221)Anhang Ziff. II 1, [4719](https://fedlex.data.admin.ch/eli/oc/2004/723)Anhang Ziff. II 1; [**2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782)Anhang Ziff. 7; [AS **2006** 1205](https://fedlex.data.admin.ch/eli/oc/2006/218)Art. 131 Abs. 1]. Siehe heute das Bundesgerichtsgesetz vom 17. Juni 2005 ([SR **173.110**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5575)).
+[^art_13-5]: Eingefügt durch Ziff. I des BG vom 9. März 1978 ([AS **1979** 149](https://fedlex.data.admin.ch/eli/oc/1979/149_149_149); [BBl **1977** III 69](https://fedlex.data.admin.ch/eli/fga/1977/3_69_73_73)). Fassung gemäss Anhang Ziff. 23 der V vom 3. Febr. 1993 über Vorinstanzen des Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994 ([AS **1993** 901](https://fedlex.data.admin.ch/eli/oc/1993/901_901_901)).
 
 ### Verjährung
 
-#### Art. 14 <a id="art-14"></a>
+#### Art. 14[^art_14-1] <a id="art-14"></a>
 
-<sup>1</sup> Die Rückerstattungsansprüche gemäss Artikel 13 Absätze 1 und 2 verjähren mit Ablauf eines Jahres, nachdem die zuständige kantonale Amtsstelle vom Anspruch des Bundes Kenntnis erhalten hat, in jedem Falle aber innert Ablauf von zehn Jahren seit der Entstehung des Anspruches. Wird jedoch der Anspruch aus einer strafbaren Handlung hergeleitet, für die das Strafrecht eine längere Verjährungsfrist vorsieht, so gilt diese.
+<sup>1</sup> Die Rückerstattungsansprüche gemäss Artikel 13 Absätze 1 und 2 verjähren mit Ablauf von drei Jahren, nachdem die zuständige kantonale Amtsstelle vom Anspruch des Bundes Kenntnis erhalten hat, in jedem Falle aber innert Ablauf von zehn Jahren seit der Entstehung des Anspruches.
 
-<sup>2</sup> Die Verjährung wird durch jede Einforderungshandlung unterbrochen; sie ruht, solange der Pflichtige in der Schweiz nicht betrieben werden kann.
+<sup>2</sup> Hat der durch die Finanzhilfe Begünstige durch sein Verhalten eine strafbare Handlung begangen, so verjährt der Anspruch auf Rückerstattung frühestens mit Eintritt der strafrechtlichen Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht mehr ein, so verjährt der Anspruch frühestens mit Ablauf von drei Jahren seit Eröffnung des Urteils.
+
+[^art_14-1]: Fassung gemäss Anhang Ziff. 25 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 ([AS **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [BBl **2014** 235](https://fedlex.data.admin.ch/eli/fga/2014/65)).
 
 ### Gesetzliches Forderungspfandrecht der Handwerker
 
-### a. Allgemeines
+#### a. Allgemeines
 
-#### Art. 15 <a id="art-15"></a>
+##### Art. 15 <a id="art-15"></a>
 
 <sup>1</sup> Handwerkern, Unternehmern, Lieferanten und Architekten, die für Verbesserungen oder Neubauten beitragsberechtigte Arbeiten ausgeführt oder Material geliefert haben, steht zur Sicherung ihrer Forderungen gegenüber dem Bauherrn oder einem Unternehmer ein gesetzliches Pfandrecht am Anspruch auf den Barbeitrag zu, der dem Bauherrn von den eidgenössischen Behörden zugesichert worden ist.
 
@@ -218,17 +226,17 @@ Die Übertragung von auf Grund dieses Gesetzes zugesicherter oder bereits geleis
 
 <sup>5</sup> Der Anspruch auf Errichtung eines gesetzlichen Grundpfandes im Sinne des Artikels 837 Ziffer 3 ZGB[^art_15-1] bleibt durch das Pfandrecht gemäss den Absätzen 1–4 hievor unberührt.
 
-[^art_15-1]: SR 210 
+[^art_15-1]: [SR **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
-### b. Rang der Pfandrechte
+#### b. Rang der Pfandrechte
 
-#### Art. 16 <a id="art-16"></a>
+##### Art. 16 <a id="art-16"></a>
 
 Werden innert nützlicher Frist nach Artikel 15 Absätze 1–4 mehrere Pfandrechte geltend gemacht, so haben sie unter sich den gleichen Anspruch auf Befriedigung aus dem Pfandgegenstand, ohne Rücksicht auf den Zeitpunkt des Entstehens der gesicherten Forderung oder der Geltendmachung des Pfandrechtes.
 
-## IV. Auskunftspflicht, Sanktionen Strafbestimmungen und Rechtsschutz[^iv_auskunftspflicht_sanktionen_strafbest-1] 
+## IV. Auskunftspflicht, Sanktionen Strafbestimmungen und Rechtsschutz[^iv_auskunftspflicht_sanktionen_strafbest-1]
 
-[^iv_auskunftspflicht_sanktionen_strafbest-1]: Fassung gemäss Ziff. 42 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994 (AS 1992 288, 1993 877 Art. 2 Abs. 1; BBl 1991 II 465). 
+[^iv_auskunftspflicht_sanktionen_strafbest-1]: Fassung gemäss Ziff. 42 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994 ([AS **1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288); [**1993** 877](https://fedlex.data.admin.ch/eli/oc/1993/877_877_877)Art. 2 Abs. 1; [BBl **1991** II 465](https://fedlex.data.admin.ch/eli/fga/1991/2_465_461_413)).
 
 ### Auskunftspflicht
 
@@ -240,7 +248,7 @@ Werden innert nützlicher Frist nach Artikel 15 Absätze 1–4 mehrere Pfandrech
 
 <sup>3</sup> Artikel 292 des Strafgesetzbuches[^art_17-1] ist vorbehalten.
 
-[^art_17-1]: SR 311.0 
+[^art_17-1]: [SR **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 
 ### Irreführung
 
@@ -250,17 +258,17 @@ Werden innert nützlicher Frist nach Artikel 15 Absätze 1–4 mehrere Pfandrech
 
 <sup>2</sup> Die strafrechtliche Verfolgung bleibt vorbehalten.
 
-[^art_18-1]: Fassung gemäss Anhang Ziff. 23 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit 1. April 1991 (AS 1991 857; BBl 1987 I 369). 
+[^art_18-1]: Fassung gemäss Anhang Ziff. 23 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit 1. April 1991 ([AS **1991** 857](https://fedlex.data.admin.ch/eli/oc/1991/857_857_857); [BBl **1987** I 369](https://fedlex.data.admin.ch/eli/fga/1987/1_369_369_297)).
 
-#### Art. 18a[^art_18a-1] <a id="art-18a"></a>
+#### Art. 18*a*[^art_18a-1] <a id="art-18a"></a>
 
-[^art_18a-1]: Eingefügt durch Anhang Ziff. 42 des BG vom 4. Okt. 1991 (AS 1992 288; BBl 1991 II 465). Aufgehoben durch Anhang Ziff. 118 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202). 
+[^art_18a-1]: Eingefügt durch Anhang Ziff. 42 des BG vom 4. Okt. 1991 ([AS **1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288); [BBl **1991** II 465](https://fedlex.data.admin.ch/eli/fga/1991/2_465_461_413)). Aufgehoben durch Anhang Ziff. 118 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 ([AS **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352), [1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [BBl **2001** 4202](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 ## V. Finanzielle Mittel
 
 ### Art. 19[^art_19-1] <a id="art-19"></a>
 
-[^art_19-1]: Aufgehoben durch Ziff. I des BG vom 10. Okt. 1980 (AS 1981 96; BBl 1980 II 229). 
+[^art_19-1]: Aufgehoben durch Ziff. I des BG vom 10. Okt. 1980 ([AS **1981** 96](https://fedlex.data.admin.ch/eli/oc/1981/96_96_96); [BBl **1980** II 229](https://fedlex.data.admin.ch/eli/fga/1980/2_229_225_221)).
 
 ## VI. Übergangs- und Schlussbestimmungen
 
@@ -276,10 +284,10 @@ Werden innert nützlicher Frist nach Artikel 15 Absätze 1–4 mehrere Pfandrech
 
 #### Art. 21[^art_21-1] <a id="art-21"></a>
 
-Finanzhilfen nach diesem Gesetz können bis zum Inkrafttreten des Bundesbeschlusses vom 3. Oktober 2003[^art_21-2] zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen zugesichert werden.
+Finanzhilfen nach diesem Gesetz können bis zum Inkrafttreten des Bundesbeschlusses vom 3. Oktober 2003[^art_21-2] zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen zugesichert werden*.*
 
-[^art_21-1]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 18. April 2006 (AS 2006 1259; BBl 2005 5277). 
-[^art_21-2]: BBl 2003 6591 
+[^art_21-1]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 18. April 2006 ([AS **2006** 1259](https://fedlex.data.admin.ch/eli/oc/2006/221); [BBl **2005** 5277](https://fedlex.data.admin.ch/eli/fga/2005/808)).
+[^art_21-2]: [BBl **2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089)
 
 ### Vollzug
 
@@ -289,12 +297,18 @@ Finanzhilfen nach diesem Gesetz können bis zum Inkrafttreten des Bundesbeschlus
 
 <sup>2</sup> Die Kantone erlassen im Rahmen des Bundesrechtes die Ausführungsvorschriften für ihren Bereich. Sie bringen sie dem WBF zur Kenntnis.[^art_22-2]
 
-3–5 …[^art_22-3]
+<sup>3–5</sup> …[^art_22-3]
 
-[^art_22-1]: Ausdruck gemäss Ziff. I 25 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt. 
-[^art_22-2]: Fassung des zweiten Satzes gemäss Ziff. II 417 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333). 
-[^art_22-3]: Aufgehoben durch Ziff. I des BG vom 9. März 1978 (AS 1979 149; BBl 1977 III 69). 
+[^art_22-1]: Ausdruck gemäss Ziff. I 25 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 ([AS **2012** 3655](https://fedlex.data.admin.ch/eli/oc/2012/419)). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^art_22-2]: Fassung des zweiten Satzes gemäss Ziff. II 417 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 ([AS **1991** 362](https://fedlex.data.admin.ch/eli/oc/1991/362_362_362); [BBl **1988** II 1333](https://fedlex.data.admin.ch/eli/fga/1988/2_1333_1293_1149)).
+[^art_22-3]: Aufgehoben durch Ziff. I des BG vom 9. März 1978, mit Wirkung seit 1. Febr. 1979 ([AS **1979** 149](https://fedlex.data.admin.ch/eli/oc/1979/149_149_149); [BBl **1977** III 69](https://fedlex.data.admin.ch/eli/fga/1977/3_69_73_73)).
+
+### Inkrafttreten
 
 #### Art. 23 <a id="art-23"></a>
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
+
+Datum des Inkrafttretens: 1. Januar 1971[^art_23-1]
+
+[^art_23-1]: BRB vom 13. Jan. 1971
