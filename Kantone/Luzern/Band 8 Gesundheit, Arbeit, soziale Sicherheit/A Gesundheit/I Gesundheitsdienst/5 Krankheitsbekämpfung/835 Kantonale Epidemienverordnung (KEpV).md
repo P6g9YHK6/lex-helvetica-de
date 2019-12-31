@@ -4,7 +4,7 @@ nr: "835"
 title: "Kantonale Epidemienverordnung"
 short: "KEpV"
 link: "https://srl.lu.ch/app/de/texts_of_law/835"
-version_date: "2017-01-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "2016-11-22"
 in_force_since: "1993-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (KEpV)
 
-vom 22.11.2016 (Stand 01.01.2017)
+vom 22.11.2016 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -91,6 +91,12 @@ beschliesst:
 
 [^art_7-1]: SRL Nr. [840](https://srl.lu.ch/data/840/de)
 
+### § 7a Luzerner Polizei <a id="art-7a"></a>
+
+<sup>1</sup> Die Luzerner Polizei kontrolliert die gemäss § 29b des Gewerbepolizeigesetzes (GPG) vom 23. Januar 1995[^art_7a-1] bewilligungspflichtigen Betriebe im Sexgewerbe auf die Einhaltung der Präventionsmassnahmen nach Artikel 27 EpV.
+
+[^art_7a-1]: SRL Nr. [955](https://srl.lu.ch/data/955/de)
+
 ## 3 Impfungen
 
 ### § 8 Überprüfung des Impfstatus <a id="art-8"></a>
@@ -120,3 +126,4 @@ G 2016-55
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 22.11.2016 | 01.01.2017 | Erlass | Erstfassung | G 2016-55 |
+| 19.11.2019 | 01.01.2020 | § 7a | eingefügt | G 2019-054 |
