@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -28,4 +28,5 @@
 | [642.132](642.132%20Verordnung%20%C3%BCber%20besondere%20Untersuchungsmassnahmen%20der%20Eidgen%C3%B6ssischen%20Steuerverwaltung.md) | Verordnung vom 31. August 1992 über besondere Untersuchungsmassnahmen der Eidgenössischen Steuerverwaltung |  | 1995-01-01 | 1995-01-01 ([AS 1992 1799](https://fedlex.data.admin.ch/eli/oc/1992/1799_1799_1799)) |
 | [642.14](642.14%20Bundesgesetz%20%C3%BCber%20die%20Harmonisierung%20der%20direkten%20Steuern%E2%80%A6%20%28Steuerharmonisierungsgesetz%2C%20StHG%29.md) | Bundesgesetz vom 14. Dezember 1990 über die Harmonisierung der direkten Steuern der Kantone und Gemeinden (Steuerharmonisierungsgesetz, StHG) | StHG | 1993-01-01 | 2020-01-01 ([AS 2019 2413](https://fedlex.data.admin.ch/eli/oc/2019/448)) |
 | [642.141](642.141%20Verordnung%20%C3%BCber%20die%20Anwendung%20des%20Steuerharmonisierungsgesetzes%20im%20interkantonalen%20Verh%C3%A4ltnis.md) | Verordnung vom 9. März 2001 über die Anwendung des Steuerharmonisierungsgesetzes im interkantonalen Verhältnis |  | 2001-01-01 | 2014-01-01 ([AS 2013 2773](https://fedlex.data.admin.ch/eli/oc/2013/569)) |
+| [642.142.1](642.142.1%20Verordnung%20%C3%BCber%20die%20erm%C3%A4ssigte%20Besteuerung%20von%20Gewinnen%20aus%20Patenten%E2%80%A6%20%28Patentbox-Verordnung%29.md) | Verordnung vom 13. November 2019 über die ermässigte Besteuerung von Gewinnen aus Patenten und vergleichbaren Rechten (Patentbox-Verordnung) |  | 2020-01-01 | 2020-01-01 ([AS 2019 3865](https://fedlex.data.admin.ch/eli/oc/2019/699)) |
 | [642.142.2](642.142.2%20Verordnung%20%C3%BCber%20den%20steuerlichen%20Abzug%20auf%20Eigenfinanzierung%20juristischer%20Personen.md) | Verordnung vom 13. November 2019 über den steuerlichen Abzug auf Eigenfinanzierung juristischer Personen |  | 2020-01-01 | 2020-01-01 ([AS 2019 3869](https://fedlex.data.admin.ch/eli/oc/2019/700)) |
