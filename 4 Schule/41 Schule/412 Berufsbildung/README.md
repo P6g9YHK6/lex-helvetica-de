@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 229](https://img.shields.io/badge/Erlasse-229-A3261F)
+![Erlasse: 228](https://img.shields.io/badge/Erlasse-228-A3261F)
 
 ## Erlasse
 
@@ -207,7 +207,6 @@
 | [412.101.222.10](412.101.222.10%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Gipserpraktikerin-Gipserpraktiker%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 22. Juli 2014 über die berufliche Grundbildung Gipserpraktikerin/Gipserpraktiker mit eidgenössischem Berufsattest (EBA) |  | 2015-01-01 | 2018-01-01 ([AS 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.222.12](412.101.222.12%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Unterhaltspraktikerin-Unterhaltspraktiker%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 8. September 2014 über die berufliche Grundbildung Unterhaltspraktikerin/Unterhaltspraktiker mit eidgenössischem Berufsattest (EBA) |  | 2015-01-01 | 2018-01-01 ([AS 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.222.13](412.101.222.13%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Fachfrau-Fachmann%20%C3%B6ffentlicher%20Verkehr%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 10. September 2014 über die berufliche Grundbildung Fachfrau/Fachmann öffentlicher Verkehr mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2015-01-01 | 2018-01-01 ([AS 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
-| [412.101.222.14](412.101.222.14%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20Aufhebung%20des%20Reglements%20%C3%BCber%20die%20Ausbildung%E2%80%A6.md) | Verordnung des SBFI vom 11. November 2014 über die Aufhebung des Reglements über die Ausbildung und die Lehrabschlussprüfung des Etuismachers / der Etuismacherin und des dazugehörigen Lehrplans für den beruflichen Unterricht |  | 2015-01-01 | 2015-01-01 ([AS 2014 4095](https://fedlex.data.admin.ch/eli/oc/2014/687)) |
 | [412.101.222.15](412.101.222.15%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20Aufhebung%20des%20Reglements%20%C3%BCber%20die%20Ausbildung%E2%80%A6.md) | Verordnung des SBFI vom 11. November 2014 über die Aufhebung des Reglements über die Ausbildung und die Lehrabschlussprüfung des Metalldrückers / der Metalldrückerin und des dazugehörigen Lehrplans für den beruflichen Unterricht |  | 2015-01-01 | 2015-01-01 ([AS 2014 4097](https://fedlex.data.admin.ch/eli/oc/2014/688)) |
 | [412.101.222.16](412.101.222.16%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Mikrozeichnerin-Mikrozeichner%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 8. Dezember 2014 über die berufliche Grundbildung Mikrozeichnerin/Mikrozeichner mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2015-02-01 | 2018-01-01 ([AS 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.222.17](412.101.222.17%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Uhrmacherin%20Produktion-Uhrmacher%20Produktion%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 19. Dezember 2014 über die berufliche Grundbildung Uhrmacherin Produktion/Uhrmacher Produktion mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2015-03-01 | 2018-01-01 ([AS 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
