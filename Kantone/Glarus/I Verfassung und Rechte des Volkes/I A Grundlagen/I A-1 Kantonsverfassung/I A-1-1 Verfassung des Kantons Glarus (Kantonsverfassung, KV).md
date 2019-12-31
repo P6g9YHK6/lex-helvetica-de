@@ -4,7 +4,7 @@ nr: "I A/1/1"
 title: "Verfassung des Kantons Glarus"
 short: "Kantonsverfassung, KV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/I-A.1.1"
-version_date: "2018-01-01"
+version_date: "2020-01-01"
 type: "Verfassung"
 adopted: "1988-05-01"
 in_force_since: "2003-07-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verfassung des Kantons Glarus
 
-Vom 01.05.1988 (Stand 01.01.2018)
+Vom 01.05.1988 (Stand 01.01.2020)
 
 Das Volk des Landes Glarus, eingedenk seiner Verantwortung vor Gott, den Menschen und der Schweizerischen Eidgenossenschaft, gibt sich folgende
 
@@ -375,7 +375,7 @@ Verfassung:
 
 #### Art. 52 Finanzhaushalt <a id="art-52"></a>
 
-<sup>1</sup> Der Kanton, die Gemeinden und die andern öffentlich-rechtlichen Körperschaften müssen ihren Haushalt nach den Grundsätzen der Gesetzmässigkeit, des Haushaltsgleichgewichts, der Sparsamkeit, der Dringlichkeit, der Wirtschaftlichkeit, des Verursacherprinzips, der Vorteilsabgeltung, der Wirkungsorientierung, der Zielorientierung und des Verbots der Zweckbindung von Hauptsteuern, unter Vorbehalt der kantonalen Bausteuer, führen.
+<sup>1</sup> Der Kanton, die Gemeinden und die andern öffentlich-rechtlichen Körperschaften müssen ihren Haushalt nach den Grundsätzen der Gesetzmässigkeit, des Haushaltsgleichgewichts, der Sparsamkeit, der Dringlichkeit, der Wirtschaftlichkeit, des Verursacherprinzips, der Vorteilsabgeltung, der Wirkungsorientierung, der Zielorientierung und des Verbots der Zweckbindung von Hauptsteuern, unter Vorbehalt der Bausteuer, führen.
 
 <sup>2</sup> Das Gesetz bestimmt die Einzelheiten der Ausgabenbefugnisse.
 
@@ -1410,3 +1410,4 @@ SBE III/5 372
 | 07.05.2017 | 01.01.2018 | Art. 63 Abs. 4 | aufgehoben | SBE 2017 25 |
 | 07.05.2017 | 01.01.2018 | Art. 76 Abs. 2 | geändert | SBE 2017 25 |
 | 07.05.2017 | 01.01.2018 | Art. 92 Abs. 1, c. | aufgehoben | SBE 2017 25 |
+| 05.05.2019 | 01.01.2020 | Art. 52 Abs. 1 | geändert | SBE 2019 19 |
