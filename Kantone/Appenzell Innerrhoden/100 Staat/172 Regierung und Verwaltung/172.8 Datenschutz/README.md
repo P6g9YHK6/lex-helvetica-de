@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [172.800](172.800%20Datenschutzgesetz%20%28DSchG%29.md) | Datenschutzgesetz | DSchG | 2000-04-30 | 2016-04-24 |
+| [172.800](172.800%20Datenschutz-%2C%20Informations-%20und%20Archivgesetz%20%28DIAG%29.md) | Datenschutz-, Informations- und Archivgesetz | DIAG | 2000-04-30 | 2020-01-01 |
