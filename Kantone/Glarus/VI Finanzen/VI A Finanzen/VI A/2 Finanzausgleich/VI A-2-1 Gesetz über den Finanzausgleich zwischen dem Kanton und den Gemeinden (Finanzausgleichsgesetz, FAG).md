@@ -4,7 +4,7 @@ nr: "VI A/2/1"
 title: "Gesetz über den Finanzausgleich zwischen dem Kanton und den Gemeinden"
 short: "Finanzausgleichsgesetz, FAG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-A.2.1"
-version_date: "2019-01-01"
+version_date: "2020-01-01"
 type: "Gesetz"
 adopted: "2010-05-02"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Finanzausgleichsgesetz, FAG)
 
-Vom 02.05.2010 (Stand 01.01.2019)
+Vom 02.05.2010 (Stand 01.01.2020)
 
 Die Landsgemeinde,
 
@@ -142,6 +142,14 @@ erlässt:
 <sup>4</sup> Der Regierungsrat erstattet dem Landrat nach Vorliegen der Rechnungsabschlüsse 2011 von Kanton und Gemeinden Bericht über die Auswirkungen zur Einführung des Ressourcen- und Lastenausgleichs (Wirksamkeitsbericht). Ergeben sich nachträglich zwingende und dringliche Bedürfnisse zur Berichtigung des Ressourcen- und Lastenausgleichs, kann der Landrat die notwendigen Korrekturen vorläufig vornehmen; solche vorläufigen Anpassungen sind der Landsgemeinde zur definitiven Beschlussfassung vorzulegen.
 
 <sup>5</sup> Diese Regelung gilt bis und mit 2014.
+
+### Art. 13a Übergangsbestimmung zur Änderung vom 5. Mai 2019 <a id="art-13a"></a>
+
+<sup>1</sup> Der Kanton gewährt den ressourcenschwachen Gemeinden in Zusammenhang mit der kantonalen Umsetzung des Bundesgesetzes über die Steuerreform und die AHV-Finanzierung (STAF) in den Jahren 2020–2023 einen jährlichen Ausgleichsbeitrag von 1,2 Millionen Franken. Sind zwei Gemeinden ressourcenschwach, wird der Ausgleichsbeitrag im Verhältnis des Ressourcenausgleichs gemäss Artikel 6 auf die einzelnen Gemeinden verteilt.
+
+<sup>2</sup> In den Jahren 2020–2023 gilt die Begrenzung des Ressourcenausgleichs gemäss Artikel 3 Absatz 2 Satz 2 und Artikel 6 Absätze 1 und 3 nicht. Er reduziert die Differenz des Ressourcenpotenzials pro Einwohner einer Gemeinde zum kantonalen Durchschnitt in Abweichung zu Artikel 6 Absatz 1 um 40 Prozent.
+
+<sup>3</sup> Der Regierungsrat erstattet dem Landrat bis spätestens Dezember 2022 Bericht über die Auswirkungen der Umsetzung des Bundesgesetzes über die Steuerreform und die AHV-Finanzierung (STAF) im Kanton Glarus. Er beantragt allenfalls unbefristete Ausgleichsmassnahmen.
 
 ### Art. 14 Anpassung des Verordnungsrechts <a id="art-14"></a>
 
