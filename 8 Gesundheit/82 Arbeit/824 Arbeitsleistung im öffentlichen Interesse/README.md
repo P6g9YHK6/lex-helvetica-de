@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [824.0](824.0%20Bundesgesetz%20%C3%BCber%20den%20zivilen%20Ersatzdienst%20%28Zivildienstgesetz%2C%20ZDG%29.md) | Bundesgesetz vom 6. Oktober 1995 über den zivilen Ersatzdienst (Zivildienstgesetz, ZDG) | ZDG | 1996-10-01 | 2018-01-01 ([AS 2016 1249](https://fedlex.data.admin.ch/eli/oc/2016/249)) |
+| [824.0](824.0%20Bundesgesetz%20%C3%BCber%20den%20zivilen%20Ersatzdienst%20%28Zivildienstgesetz%2C%20ZDG%29.md) | Bundesgesetz vom 6. Oktober 1995 über den zivilen Ersatzdienst (Zivildienstgesetz, ZDG) | ZDG | 1996-10-01 | 2020-01-01 ([AS 2016 4277](https://fedlex.data.admin.ch/eli/oc/2016/714)) |
 | [824.01](824.01%20Verordnung%20%C3%BCber%20den%20zivilen%20Ersatzdienst%20%28Zivildienstverordnung%2C%20ZDV%29.md) | Verordnung vom 11. September 1996 über den zivilen Ersatzdienst (Zivildienstverordnung, ZDV) | ZDV | 1996-10-01 | 2019-01-01 ([AS 2018 2563](https://fedlex.data.admin.ch/eli/oc/2018/380)) |
 | [824.012.2](824.012.2%20Verordnung%20des%20WBF%20%C3%BCber%20den%20zivilen%20Ersatzdienst%20%28ZDV-WBF%29.md) | Verordnung des WBF vom 15. November 2017 über den zivilen Ersatzdienst (ZDV-WBF) | ZDV-WBF | 2018-01-01 | 2018-01-01 ([AS 2017 6693](https://fedlex.data.admin.ch/eli/oc/2017/745)) |
 | [824.091](824.091%20Verordnung%20betreffend%20die%20%C3%9Cbertragung%20von%20Vollzugsaufgaben%20des%20Zivildienstes%20auf%20Dritte%20%28ZDUeV%29.md) | Verordnung vom 22. Mai 1996 betreffend die Übertragung von Vollzugsaufgaben des Zivildienstes auf Dritte (ZDUeV) | ZDUeV | 1996-06-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
