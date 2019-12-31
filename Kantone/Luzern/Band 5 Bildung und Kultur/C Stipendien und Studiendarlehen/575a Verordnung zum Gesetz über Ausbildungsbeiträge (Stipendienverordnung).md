@@ -4,7 +4,7 @@ nr: "575a"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 short: "Stipendienverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/575a"
-version_date: "2019-01-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "2014-05-20"
 in_force_since: "2003-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Stipendienverordnung)
 
-vom 20.05.2014 (Stand 01.01.2019)
+vom 20.05.2014 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -75,7 +75,7 @@ beschliesst:
 
 #### § 7 Form der Gewährung <a id="art-7"></a>
 
-<sup>1</sup> Für die Erstausbildung auf der Tertiärstufe werden bis zu einem Fehlbetrag von 3000 Franken Stipendien gewährt. Ist der Fehlbetrag höher, werden für den 3000 Franken übersteigenden Teil je zur Hälfte Stipendien und Darlehen gewährt. Absatz 2 und § 28 bleiben vorbehalten.
+<sup>1</sup> Für die Erstausbildung auf der Tertiärstufe werden bis zu einem Fehlbetrag von 5000 Franken Stipendien gewährt. Ist der Fehlbetrag höher, werden für den 5000 Franken übersteigenden Teil je zur Hälfte Stipendien und Darlehen gewährt. Absatz 2 und § 28 bleiben vorbehalten.
 
 <sup>2</sup> Für die Erstausbildung auf der Tertiärstufe beträgt der Stipendienanteil bis zu einem Fehlbetrag von 16 000 Franken mindestens zwei Drittel.
 
@@ -163,9 +163,9 @@ beschliesst:
 
 <sup>1</sup> Vom Differenzbetrag zwischen den finanziellen Mitteln und den anerkannten Ausgaben werden zur Berechnung der zumutbaren Elternleistung ein pauschaler und ein prozentualer Freibetrag abgezogen.
 
-<sup>2</sup> Der pauschale Freibetrag besteht aus einem Grundbetrag von 6600 Franken und einem Zuschlag von 2000 Franken für jedes unterhaltsberechtigte Kind. Werden für die Eltern zwei Familienbudgets erstellt, wird der pauschale Freibetrag je hälftig angerechnet.
+<sup>2</sup> Der pauschale Freibetrag besteht aus einem Grundbetrag von 14 500 Franken und einem Zuschlag von 2000 Franken für jedes unterhaltsberechtigte Kind. Werden für die Eltern zwei Familienbudgets erstellt, wird der pauschale Freibetrag je hälftig angerechnet.
 
-<sup>3</sup> Nach Abzug des pauschalen Freibetrags wird der absolute Betrag des Restbetrags um 25 Prozent reduziert.
+<sup>3</sup> Nach Abzug des pauschalen Freibetrags wird der absolute Betrag des Restbetrags um 35 Prozent reduziert.
 
 ##### § 18 Zumutbare Elternleistung <a id="art-18"></a>
 
@@ -199,12 +199,14 @@ beschliesst:
 
 <sup>2</sup> Bei einer Teilzeitausbildung wird vorausgesetzt, dass die Person in Ausbildung einer angemessenen Erwerbstätigkeit nachgeht. Trifft dies nicht zu, wird ein hypothetisches Einkommen angerechnet, es sei denn, eine Erwerbstätigkeit sei wegen Kinderbetreuung oder aus anderen wichtigen Gründen unzumutbar.
 
+<sup>2<sup>bis</sup></sup> Bei einer berufsbegleitenden Ausbildung auf der Tertiärstufe B wird das während des Ausbildungsjahres erzielte Erwerbseinkommen zu 80 Prozent angerechnet. Im Übrigen gelten die Absätze 1 und 2 sinngemäss.
+
 <sup>3</sup> Der Person in Ausbildung wird in jedem Fall ein jährlicher Mindesterwerb angerechnet:
 
 - a. für die Erstausbildung auf Sekundarstufe II · Fr. 800.–
-- b. für alle übrigen Ausbildungen · Fr. 5000.–
+- b. für alle übrigen Ausbildungen · Fr. 3500.–
 
-<sup>4</sup> Für die Einkommensanrechnung einer Ehegattin oder eines Ehegatten, einer eingetragenen Partnerin oder eines eingetragenen Partners sowie einer Konkubinatspartnerin oder eines Konkubinatspartners bei gemeinsamem Haushalt und gemeinsamen Kindern gelten die Absätze 1 und 2 sinngemäss.
+<sup>4</sup> Das Einkommen einer Ehegattin oder eines Ehegatten, einer eingetragenen Partnerin oder eines eingetragenen Partners sowie einer Konkubinatspartnerin oder eines Konkubinatspartners wird bei gemeinsamem Haushalt und gemeinsamen Kindern zu 80 Prozent angerechnet. Im Übrigen gelten die Absätze 1 und 2 sinngemäss.
 
 ##### § 22 Vermögen <a id="art-22"></a>
 
@@ -262,13 +264,15 @@ beschliesst:
 
 <sup>1</sup> Der jährliche Höchstansatz für Stipendien beträgt auf der Sekundarstufe II und der Tertiärstufe 13 000 Franken.
 
-<sup>2</sup> Der jährliche Höchstansatz gemäss Absatz 1 wird bei Personen in Ausbildung, die gegenüber Kindern unterhaltspflichtig sind, um 4000 Franken pro Kind erhöht.
+<sup>1<sup>bis</sup></sup> Der jährliche Höchstansatz für Stipendien beträgt bei Brückenangeboten 7000 Franken.
 
-<sup>3</sup> Der jährliche Höchstansatz gemäss Absatz 1 kann für Ausbildungen auf der Sekundarstufe II in begründeten Fällen überschritten werden. Ein begründeter Fall liegt vor, wenn ein eigener Haushalt besteht, wenn die Person in Ausbildung eigene Kinder hat oder sie in einem Haushalt mit alleinerziehendem Elternteil lebt.
+<sup>2</sup> Die jährlichen Höchstansätze gemäss den Absätzen 1 und 1<sup>bis</sup> werden bei Personen in Ausbildung, die gegenüber Kindern unterhaltspflichtig sind, um 4000 Franken pro Kind erhöht.
+
+<sup>3</sup> Der jährliche Höchstansatz gemäss Absatz 1 kann für Ausbildungen auf der Sekundarstufe II in begründeten Fällen bis 5000 Franken überschritten werden. Ein begründeter Fall liegt vor, wenn ein eigener Haushalt besteht, wenn die Person in Ausbildung eigene Kinder hat oder sie in einem Haushalt mit alleinerziehendem Elternteil lebt.
 
 <sup>4</sup> Der jährliche Höchstansatz für kantonale Darlehen beträgt 10 000 Franken.
 
-<sup>5</sup> Der jährliche Höchstansatz gemäss Absatz 4 kann in begründeten Fällen überschritten werden. Ein begründeter Fall liegt vor, wenn ein eigener Haushalt besteht, wenn die Person in Ausbildung eigene Kinder hat, in einem Haushalt mit alleinerziehendem Elternteil lebt oder hohe effektive Ausbildungskosten anfallen.
+<sup>5</sup> Der jährliche Höchstansatz gemäss Absatz 4 kann in begründeten Fällen bis 5000 Franken überschritten werden. Ein begründeter Fall liegt vor, wenn ein eigener Haushalt besteht, wenn die Person in Ausbildung eigene Kinder hat, in einem Haushalt mit alleinerziehendem Elternteil lebt oder hohe effektive Ausbildungskosten anfallen.
 
 <sup>6</sup> Ausbildungsbeiträge werden nur gewährt, wenn der zu deckende Fehlbetrag pro Jahr mindestens 500 Franken beträgt.
 
@@ -375,8 +379,8 @@ beschliesst:
 
 <sup>1</sup> Maximal anrechenbarer Fehlbetrag im Budget der Person in Ausbildung (§ 19 Abs. 2):
 
-- a. gemeinsamer Elternhaushalt · Fr. 6 000.– pro Jahr
-- b. Alleinerziehende · Fr. 12 000.– pro Jahr
+- a. gemeinsamer Elternhaushalt · Fr. 5000.– pro Jahr
+- b. Alleinerziehende · Fr. 6000.– pro Jahr
 
 <sup>2</sup> Mehrkosten für auswärtige Verpflegung Fr. 480.– pro Wochentag im Jahr.
 
@@ -429,3 +433,15 @@ G 2014 227
 | 13.11.2018 | 01.01.2019 | § 7 Abs. 3 | geändert | G 2018-069 |
 | 13.11.2018 | 01.01.2019 | § 29 Abs. 2 | geändert | G 2018-069 |
 | 13.11.2018 | 01.01.2019 | § 31 Abs. 1 | geändert | G 2018-069 |
+| 12.11.2019 | 01.01.2020 | § 7 Abs. 1 | geändert | G 2019-051 |
+| 12.11.2019 | 01.01.2020 | § 17 Abs. 2 | geändert | G 2019-051 |
+| 12.11.2019 | 01.01.2020 | § 17 Abs. 3 | geändert | G 2019-051 |
+| 12.11.2019 | 01.01.2020 | § 21 Abs. 2<sup>bis</sup> | eingefügt | G 2019-051 |
+| 12.11.2019 | 01.01.2020 | § 21 Abs. 3, b. | geändert | G 2019-051 |
+| 12.11.2019 | 01.01.2020 | § 21 Abs. 4 | geändert | G 2019-051 |
+| 12.11.2019 | 01.01.2020 | § 28 Abs. 1<sup>bis</sup> | eingefügt | G 2019-051 |
+| 12.11.2019 | 01.01.2020 | § 28 Abs. 2 | geändert | G 2019-051 |
+| 12.11.2019 | 01.01.2020 | § 28 Abs. 3 | geändert | G 2019-051 |
+| 12.11.2019 | 01.01.2020 | § 28 Abs. 5 | geändert | G 2019-051 |
+| 12.11.2019 | 01.01.2020 | § A1-5 Abs. 1, a. | geändert | G 2019-051 |
+| 12.11.2019 | 01.01.2020 | § A1-5 Abs. 1, b. | geändert | G 2019-051 |
