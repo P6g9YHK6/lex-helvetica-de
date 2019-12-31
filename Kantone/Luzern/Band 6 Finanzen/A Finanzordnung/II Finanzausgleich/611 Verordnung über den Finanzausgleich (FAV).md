@@ -4,7 +4,7 @@ nr: "611"
 title: "Verordnung über den Finanzausgleich"
 short: "FAV"
 link: "https://srl.lu.ch/app/de/texts_of_law/611"
-version_date: "2019-01-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "2002-12-03"
 in_force_since: "2006-01-01"
@@ -15,11 +15,11 @@ source_format: "lexwork"
 
 (FAV)
 
-vom 03.12.2002 (Stand 01.01.2019)
+vom 03.12.2002 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1 Absatz 2, 4, 5 Absätze 3 und 4, 9 Absatz 3, 10 Absatz 4, 11 Absatz 1, 12 Absatz 2, 12a, 13, 13f Absatz 2, 16 Absatz 3, 23 Absatz 6 und 27 Absatz 2 des Gesetzes über den Finanzausgleich vom 5. März 2002[^preamble-1],
+gestützt auf die §§ 1 Absatz 2, 4, 5 Absätze 3 und 4, 9 Absatz 3, 10 Absatz 4, 11 Absatz 1, 12 Absatz 2, 12a, 13, 13f Absatz 2, 16 Absatz 3, 17a Absatz 2, 23 Absatz 6 und 27 Absatz 2 des Gesetzes über den Finanzausgleich vom 5. März 2002[^preamble-1],
 
 auf Antrag des Finanzdepartementes,
 
@@ -41,9 +41,9 @@ beschliesst:
 
 ### § 2 Wirkungsbericht <a id="art-2"></a>
 
-<sup>1</sup> Im Jahr 2005 wird dem Grossen Rat in der zweiten Hälfte des Jahres Bericht erstattet. Danach wird alle vier Jahre ein Wirkungsbericht erarbeitet. Der Verband Luzerner Gemeinden ist bei der Erarbeitung miteinzubeziehen.
+<sup>1</sup> Spätestens im Jahr 2024 wird dem Kantonsrat Bericht erstattet. Danach wird alle sechs Jahre ein Wirkungsbericht erarbeitet. Der Verband Luzerner Gemeinden ist bei der Erarbeitung miteinzubeziehen.
 
-<sup>2</sup> Der Wirkungsbericht zeigt, wie sich die einzelnen Instrumente des Finanzausgleichs ausgewirkt haben, und beschreibt die Entwicklung der Gemeinde- und der Kantonsfinanzen in der zu untersuchenden Zweijahres- beziehungsweise Vierjahresperiode.
+<sup>2</sup> Der Wirkungsbericht zeigt, wie sich die einzelnen Instrumente des Finanzausgleichs ausgewirkt haben, und beschreibt die Entwicklung der Gemeinde- und der Kantonsfinanzen in der zu untersuchenden Sechsjahresperiode.
 
 <sup>3</sup> Er gibt Auskunft über die Zielerreichung nach § 1 des Gesetzes und enthält Ausführungen über die Entwicklung der kommunalen und regionalen Disparitäten im Kanton.
 
@@ -53,7 +53,7 @@ beschliesst:
 
 <sup>1</sup> Bei der Berechnung des Ressourcenpotenzials werden die Nettovermögenserträge gemäss den Vorschriften im Anhang 6 erhoben.
 
-<sup>2</sup> Das Finanzdepartement überprüft die richtige Verbuchung der für die Berechnung des Ressourcenpotenzials benötigten Ertragsquellen. Sind Korrekturen nötig, werden diese nach Rücksprache mit der Gemeinde ausgeführt.
+<sup>2</sup> Das Departementssekretariat des Finanzdepartementes überprüft die richtige Verbuchung der für die Berechnung des Ressourcenpotenzials benötigten Ertragsquellen. Sind Korrekturen nötig, werden diese nach Rücksprache mit der Gemeinde ausgeführt.
 
 <sup>3</sup> Das Finanzdepartement erlässt die für die Berechnung des Ressourcenpotenzials notwendigen Weisungen.
 
@@ -71,13 +71,13 @@ beschliesst:
 
 #### § 5 Berechnung und Verteilung <a id="art-5"></a>
 
-<sup>1</sup> Für die Berechnung des topografischen Lastenausgleichs werden die Bevölkerungszahl (mittlere Wohnbevölkerung) gemäss Verordnung über die Bevölkerungsstatistik vom 22. November 2011[^art_5-1], die landwirtschaftlich genutzte Fläche (ohne Sömmerungsgebiet) gemäss dem landwirtschaftlichen Produktionskataster des Bundesamtes für Landwirtschaft, die Länge der Güter- und Gemeindestrassen und die Länge der Fliessgewässer nach den Statistiken der zuständigen kantonalen Dienststellen berücksichtigt.
+<sup>1</sup> Für die Berechnung des topografischen Lastenausgleichs werden die Bevölkerungszahl (mittlere Wohnbevölkerung) gemäss Verordnung über die Bevölkerungsstatistik vom 22. November 2011[^art_5-1], die landwirtschaftlich genutzte Fläche (ohne Sömmerungsgebiet) gemäss dem landwirtschaftlichen Produktionskataster des Bundesamtes für Landwirtschaft und die Länge der Güter- und Gemeindestrassen nach den Statistiken der zuständigen kantonalen Dienststellen berücksichtigt.
 
 <sup>2</sup> Die für den topografischen Lastenausgleich zur Verfügung stehenden Mittel werden ausgerichtet:
 
-- a. zu 50 Prozent für die landwirtschaftlich genutzte Fläche (ohne Sömmerungsgebiet),
-- b. zu 40 Prozent für die Güter- und Gemeindestrassen,
-- c. zu 10 Prozent für die Fliessgewässer ohne Seen.
+- a. zu 55 Prozent für die landwirtschaftlich genutzte Fläche (ohne Sömmerungsgebiet),
+- b. zu 45 Prozent für die Güter- und Gemeindestrassen.
+- c. …
 
 <sup>3</sup> Die landwirtschaftlich genutzte Fläche nach Absatz 2a wird nach den Erschwerniszonen gemäss landwirtschaftlichem Produktionskataster des Bundesamtes für Landwirtschaft wie folgt gewichtet:
 
@@ -97,7 +97,7 @@ beschliesst:
 - e. die Gemeindestrassen 1. Klasse mit 1,
 - f. die übrigen Güter- und Gemeindestrassen mit 0.
 
-<sup>5</sup> Für Fliessgewässer nach Absatz 2c werden Beiträge an Gemeinden ausgerichtet, deren Fliessgewässerlänge pro Einwohner das kantonale Mittel um mehr als 50 Prozent übersteigt. Die Anteile der einzelnen Gemeinden am Gesamtbetrag nach Absatz 2c bemessen sich nach der positiven Differenz zwischen der Fliessgewässerlänge pro Einwohner und 150 Prozent des kantonalen Mittels, multipliziert mit der Bevölkerungszahl.
+<sup>5</sup> …
 
 [^art_5-1]: SRL Nr. [28d](https://srl.lu.ch/data/28d/de). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
@@ -111,9 +111,9 @@ beschliesst:
 
 <sup>3</sup> Der Anteil der einzelnen Gemeinden am Bildungslastenausgleich bemisst sich nach der positiven Differenz zwischen der mit dem Index der Schülerintensität gewichteten und der ungewichteten Bevölkerungszahl.
 
-<sup>4</sup> Anspruchsberechtigt sind Gemeinden, deren Index der Schüler-Intensität 100 Prozent übersteigt und deren Ressourcenindex höchstens 100 Prozent beträgt.
+<sup>4</sup> Anspruchsberechtigt sind Gemeinden, deren Index der Schüler-Intensität 110 Prozent übersteigt.
 
-<sup>5</sup> Den anspruchsberechtigten Gemeinden mit einem Ressourcenindex zwischen 90 und 100 Prozent werden die Beiträge im Bildungslastenausgleich linear um 0 bis 100 Prozent gekürzt.
+<sup>5</sup> …
 
 #### § 7 Lasten aus der Bevölkerungszusammensetzung <a id="art-7"></a>
 
@@ -127,7 +127,7 @@ beschliesst:
 
 #### § 8 Lasten aus der Infrastruktur <a id="art-8"></a>
 
-<sup>1</sup> Der für höhere Lasten aus der Infrastruktur zur Verfügung gestellte Betrag wird an Gemeinden ausgerichtet, die eine hohe Arbeitsplatzdichte oder eine hohe Bebauungsdichte haben. Trifft beides zu, werden der Gemeinde beide Beträge ausgerichtet. Drei Viertel des für den Infrastrukturlastenausgleich zur Verfügung stehenden Betrages werden für den Ausgleichsbeitrag Arbeitsplatzdichte, ein Viertel wird für den Ausgleichsbeitrag Bebauungsdichte verwendet.
+<sup>1</sup> Der für höhere Lasten aus der Infrastruktur zur Verfügung gestellte Betrag wird an Gemeinden ausgerichtet, die eine hohe Arbeitsplatzdichte oder eine hohe Bebauungsdichte haben. Trifft beides zu, werden der Gemeinde beide Beträge ausgerichtet. 30 Prozent des für den Infrastrukturlastenausgleich zur Verfügung stehenden Betrages werden für den Ausgleichsbeitrag Arbeitsplatzdichte, 70 Prozent für den Ausgleichsbeitrag Bebauungsdichte verwendet.
 
 <sup>2</sup> Für die Berechnung der Anteile sind folgende Grundlagen massgebend:
 
@@ -218,6 +218,16 @@ beschliesst:
 
 #### § 17 … <a id="art-17"></a>
 
+## 5b Festsetzung der jährlichen Finanzausgleichsleistungen
+
+### § 17a Nachträgliche Korrektur <a id="art-17a"></a>
+
+<sup>1</sup> Die Finanzausgleichsleistungen werden nachträglich korrigiert, wenn der Fehler bei einer Gemeinde mehr als 5 Franken pro Einwohner oder Einwohnerin und im Total mindestens 10 000 Franken entspricht (Erheblichkeitsgrenze).
+
+<sup>2</sup> Die Finanzausgleichsleistungen werden auf den nächstmöglichen Zeitpunkt korrigiert. Nötigenfalls kann die Korrektur auf mehrere Jahre erstreckt werden.
+
+<sup>3</sup> Die Korrektur erfolgt, indem für jede Gemeinde die Finanzausgleichsleistung mit den korrekten Daten neu berechnet und die Differenz zur verfügten Leistung festgestellt wird. Die Differenz wird mit der nächsten jährlichen Finanzausgleichsleistung verrechnet.
+
 ## 6 Besitzstandwahrung bei Gemeindefusionen
 
 ### § 18 Berechnung <a id="art-18"></a>
@@ -244,12 +254,12 @@ G 2002 558
 
 ## Anhänge
 
-- [Anhang 1: Mindestausstattung (§ 4 Abs. 1)](https://srl.lu.ch/api/annex_document_dictionaries/1848)
-- [Anhang 2: Topografischer Lastenausgleich (§ 5)](https://srl.lu.ch/api/annex_document_dictionaries/1849)
-- [Anhang 3: Bildungslastenausgleich (§ 6)](https://srl.lu.ch/api/annex_document_dictionaries/1850)
-- [Anhang 4: Lasten aus der Bevölkerungszusammensetzung (§ 7)](https://srl.lu.ch/api/annex_document_dictionaries/1851)
-- [Anhang 5: Infrastrukturlastenausgleich (§ 8)](https://srl.lu.ch/api/annex_document_dictionaries/1852)
-- [Anhang 6: Berechnung der Nettovermögenserträge (§ 3 Abs. 1)](https://srl.lu.ch/api/annex_document_dictionaries/1853)
+- [Anhang 1: Mindestausstattung (§ 4 Abs. 1)](https://srl.lu.ch/api/annex_document_dictionaries/2052)
+- [Anhang 2: Topografischer Lastenausgleich (§ 5)](https://srl.lu.ch/api/annex_document_dictionaries/2053)
+- [Anhang 3: Bildungslastenausgleich (§ 6)](https://srl.lu.ch/api/annex_document_dictionaries/2054)
+- [Anhang 4: Lasten aus der Bevölkerungszusammensetzung (§ 7)](https://srl.lu.ch/api/annex_document_dictionaries/2055)
+- [Anhang 5: Infrastrukturlastenausgleich (§ 8)](https://srl.lu.ch/api/annex_document_dictionaries/2056)
+- [Anhang 6: Berechnung der Nettovermögenserträge (§ 3 Abs. 1)](https://srl.lu.ch/api/annex_document_dictionaries/2057)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -314,3 +324,21 @@ G 2002 558
 | 06.11.2018 | 01.12.2018 | Anhang 4 | Inhalt geändert | G 2018-068 |
 | 06.11.2018 | 01.12.2018 | Anhang 5 | Inhalt geändert | G 2018-068 |
 | 27.11.2018 | 01.01.2019 | § 1 Abs. 3 | eingefügt | G 2018-098 |
+| 28.05.2019 | 01.01.2020 | Ingress | geändert | G 2019-019 |
+| 28.05.2019 | 01.01.2020 | § 2 Abs. 1 | geändert | G 2019-019 |
+| 28.05.2019 | 01.01.2020 | § 2 Abs. 2 | geändert | G 2019-019 |
+| 28.05.2019 | 01.01.2020 | § 3 Abs. 2 | geändert | G 2019-019 |
+| 28.05.2019 | 01.01.2020 | § 5 Abs. 1 | geändert | G 2019-019 |
+| 28.05.2019 | 01.01.2020 | § 5 Abs. 2, a. | geändert | G 2019-019 |
+| 28.05.2019 | 01.01.2020 | § 5 Abs. 2, b. | geändert | G 2019-019 |
+| 28.05.2019 | 01.01.2020 | § 5 Abs. 2, c. | aufgehoben | G 2019-019 |
+| 28.05.2019 | 01.01.2020 | § 5 Abs. 5 | aufgehoben | G 2019-019 |
+| 28.05.2019 | 01.01.2020 | § 6 Abs. 4 | geändert | G 2019-019 |
+| 28.05.2019 | 01.01.2020 | § 6 Abs. 5 | aufgehoben | G 2019-019 |
+| 28.05.2019 | 01.01.2020 | § 8 Abs. 1 | geändert | G 2019-019 |
+| 28.05.2019 | 01.01.2020 | Titel 5b | eingefügt | G 2019-019 |
+| 28.05.2019 | 01.01.2020 | § 17a | eingefügt | G 2019-019 |
+| 28.05.2019 | 01.01.2020 | Anhang 2 | Inhalt geändert | G 2019-019 |
+| 28.05.2019 | 01.01.2020 | Anhang 3 | Inhalt geändert | G 2019-019 |
+| 28.05.2019 | 01.01.2020 | Anhang 5 | Inhalt geändert | G 2019-019 |
+| 28.05.2019 | 01.01.2020 | Anhang 6 | Inhalt geändert | G 2019-019 |
