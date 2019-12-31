@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -21,7 +21,6 @@
 | [832.105.1](832.105.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20technischen%20und%20grafischen%20Anforderungen%20an%20die%20Versichertenkarte%E2%80%A6%20%28VVK-EDI%29.md) | Verordnung des EDI vom 20. März 2008 über die technischen und grafischen Anforderungen an die Versichertenkarte für die obligatorische Krankenpflegeversicherung (VVK-EDI) | VVK-EDI | 2008-04-01 | 2008-04-01 ([AS 2008 1555](https://fedlex.data.admin.ch/eli/oc/2008/228)) |
 | [832.106](832.106%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Pr%C3%A4mienregionen.md) | Verordnung des EDI vom 25. November 2015 über die Prämienregionen |  | 2016-01-01 | 2019-01-01 ([AS 2018 3749](https://fedlex.data.admin.ch/eli/oc/2018/596)) |
 | [832.108](832.108%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Festsetzung%20des%20Beitrags%20f%C3%BCr%20die%20allgemeine%20Krankheitsverh%C3%BCtung.md) | Verordnung des EDI vom 1. Juli 2016 über die Festsetzung des Beitrags für die allgemeine Krankheitsverhütung |  | 2018-01-01 | 2018-01-01 ([AS 2016 2697](https://fedlex.data.admin.ch/eli/oc/2016/431)) |
-| [832.112.1](832.112.1%20Verordnung%20%C3%BCber%20den%20Risikoausgleich%20in%20der%20Krankenversicherung%20%28VORA%29.md) | Verordnung vom 12. April 1995 über den Risikoausgleich in der Krankenversicherung (VORA) | VORA | 1996-01-01 | 2019-01-01 ([AS 2018 1845](https://fedlex.data.admin.ch/eli/oc/2018/277)) |
 | [832.112.31](832.112.31%20Verordnung%20des%20EDI%20%C3%BCber%20Leistungen%20in%20der%20obligatorischen%E2%80%A6%20%28Krankenpflege-Leistungsverordnung%2C%20KLV%29.md) | Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) | KLV | 1996-01-01 | 2019-10-01 ([AS 2019 1931](https://fedlex.data.admin.ch/eli/oc/2019/355)) |
 | [832.112.4](832.112.4%20Verordnung%20%C3%BCber%20den%20Bundesbeitrag%20zur%20Pr%C3%A4mienverbilligung%20in%20der%20Krankenversicherung%20%28VPVK%29.md) | Verordnung vom 7. November 2007 über den Bundesbeitrag zur Prämienverbilligung in der Krankenversicherung (VPVK) | VPVK | 2008-01-01 | 2016-01-01 ([AS 2015 5165](https://fedlex.data.admin.ch/eli/oc/2015/840)) |
 | [832.112.5](832.112.5%20Verordnung%20%C3%BCber%20die%20Pr%C3%A4mienverbilligung%20in%20der%20Krankenversicherung%20f%C3%BCr%20Rentner%E2%80%A6%20%28VPVKEG%29.md) | Verordnung über die Prämienverbilligung in der Krankenversicherung für Rentner und Rentnerinnen, die in einem Mitgliedstaat der Europäischen Gemeinschaft, in Island oder Norwegen wohnen (VPVKEG) | VPVKEG | 2002-06-01 | 2012-01-01 ([AS 2011 3527](https://fedlex.data.admin.ch/eli/oc/2011/477)) |
