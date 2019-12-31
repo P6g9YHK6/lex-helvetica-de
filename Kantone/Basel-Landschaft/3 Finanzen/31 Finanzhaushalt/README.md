@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [310](310%20Finanzhaushaltsgesetz%20%28FHG%29.md) | Finanzhaushaltsgesetz | FHG | 2006-01-01 | 2018-01-01 ([BL 2017.063](https://bl.clex.ch/api/de/change_documents/file_dictionaries/395/pdf_file)) |
-| [310.11](310.11%20Finanzhaushaltsverordnung%20%28Vo%20FHG%29.md) | Finanzhaushaltsverordnung | Vo FHG | 1997-01-01 | 2019-01-01 ([BL 2018.084](https://bl.clex.ch/api/de/change_documents/file_dictionaries/506/pdf_file)) |
+| [310.11](310.11%20Finanzhaushaltsverordnung%20%28Vo%20FHG%29.md) | Finanzhaushaltsverordnung | Vo FHG | 1997-01-01 | 2020-01-01 ([BL 2019.071](https://bl.clex.ch/api/de/change_documents/file_dictionaries/598/pdf_file)) |
 | [310.12](310.12%20Verordnung%20%C3%BCber%20die%20Verm%C3%B6gens-%20und%20Schuldenbewirtschaftung.md) | Verordnung über die Vermögens- und Schuldenbewirtschaftung |  | 2016-01-01 | 2016-01-01 ([BL 2015.086](https://bl.clex.ch/api/de/change_documents/file_dictionaries/227/pdf_file)) |
 | [311](311%20Finanzkontrollgesetz%20Basel-Landschaft.md) | Finanzkontrollgesetz Basel-Landschaft |  | 2009-07-01 | 2018-01-01 ([BL 2017.063](https://bl.clex.ch/api/de/change_documents/file_dictionaries/395/pdf_file)) |
 | [311.111](311.111%20Pflichtenheft%20des%20Begleitausschusses%20Finanzkontrolle.md) | Pflichtenheft des Begleitausschusses Finanzkontrolle |  | 2009-08-19 | 2019-09-25 ([BL 2019.083](https://bl.clex.ch/api/de/change_documents/file_dictionaries/608/pdf_file)) |
