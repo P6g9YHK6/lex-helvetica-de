@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [0.631.112.514](0.631.112.514%20Vertrag%20mit%20Liechtenstein%20%C3%BCber%20den%20Anschluss%20des%20F%C3%BCrstentums%E2%80%A6%20%28mit%20Schlussprotokoll%20und%20Anh%C3%A4ngen%29.md) | Vertrag vom 29. März 1923 zwischen der Schweiz und Liechtenstein über den Anschluss des Fürstentums Liechtenstein an das schweizerische Zollgebiet (mit Schlussprotokoll und Anhängen) |  | 1924-01-01 | 2010-12-10 ([AS 2010 6409](https://fedlex.data.admin.ch/eli/oc/2010/903)) |
 | [0.631.112.514.2](0.631.112.514.2%20Zusatzprotokoll%20mit%20Liechtenstein%20zum%20Vertrag%20%C3%BCber%20den%20Anschluss%20des%20F%C3%BCrstentums%20Liechtenstein%E2%80%A6%20%281994%29.md) | Zusatzprotokoll vom 2. November 1994 zwischen der Schweiz und Liechtenstein zum Vertrag vom 29. März 1923 über den Anschluss des Fürstentums Liechtenstein an das schweizerische Zollgebiet, betreffend die Produktehaftpflicht |  | 1995-06-25 | 1995-06-25 ([AS 1995 3813](https://fedlex.data.admin.ch/eli/oc/1995/3813_3813_3813)) |
 | [0.631.112.514.6](0.631.112.514.6%20Vereinbarung%20mit%20Liechtenstein%20zum%20Vertrag%20%C3%BCber%20den%20Anschluss%20des%20F%C3%BCrstentums%20Liechtenstein%E2%80%A6%20%281994%29.md) | Vereinbarung vom 2. November 1994 zwischen der Schweiz und  Liechtenstein zum Vertrag vom 29. März 1923 über den Anschluss des Fürstentums Liechtenstein an das schweizerische Zollgebiet (mit Anhängen) |  | 1995-05-01 | 2007-09-27 ([AS 1995 3813](https://fedlex.data.admin.ch/eli/oc/1995/3813_3813_3813)) |
+| [0.631.112.514.8](0.631.112.514.8%20Vereinbarung%20mit%20Liechtenstein%20zur%20Regelung%20der%20Beteiligung%20Liechtensteins%20an%20den%20Einnahmen%20aus%E2%80%A6%20%282020%29.md) | Vereinbarung vom 28. September 2020 zwischen der Schweiz und Liechtenstein zur Regelung der Beteiligung Liechtensteins an den Einnahmen aus der Versteigerung von Zollkontingenten |  | 2020-01-01 | 2020-01-01 ([AS 2020 4833](https://fedlex.data.admin.ch/eli/oc/2020/870)) |
 | [0.631.121.1](0.631.121.1%20Internationales%20Abkommen%20zur%20Vereinfachung%20der%20Zollf%C3%B6rmlichkeiten%20%28mit%20Prot.%29.md) | Internationales Abkommen vom 3. November 1923 zur Vereinfachung der Zollförmlichkeiten (mit Prot.) |  | 1927-04-03 | 1992-04-27 ([AS 2004 3721](https://fedlex.data.admin.ch/eli/oc/2004/520)) |
 | [0.631.121.2](0.631.121.2%20Konvention%20betreffend%20die%20Gr%C3%BCndung%20eines%20Rates%20f%C3%BCr%20die%20Zusammenarbeit%20auf%20dem%20Gebiete%E2%80%A6%20%281950%29.md) | Konvention vom 15. Dezember 1950 betreffend die Gründung eines Rates für die Zusammenarbeit auf dem Gebiete des Zollwesens (mit Anhang und Prot.) |  | 1952-12-19 | 2015-06-01 ([AS 2015 1839](https://fedlex.data.admin.ch/eli/oc/2015/356)) |
 | [0.631.121.3](0.631.121.3%20Briefwechsel%20mit%20der%20Kommission%20der%20Europ%C3%A4ischen%20Gemeinschaften%20%C3%BCber%20die%20gegenseitige%E2%80%A6%20%281984%29.md) | Briefwechsel vom 8. Juni 1984 zwischen der Schweiz und der Kommission der Europäischen Gemeinschaften über die gegenseitige Verwaltungszusammenarbeit  im Bereiche von nicht-präferenziellen Ursprungszeugnissen |  | 1984-06-08 | 1984-06-08 ([AS 1984 905](https://fedlex.data.admin.ch/eli/oc/1984/905_905_905)) |
