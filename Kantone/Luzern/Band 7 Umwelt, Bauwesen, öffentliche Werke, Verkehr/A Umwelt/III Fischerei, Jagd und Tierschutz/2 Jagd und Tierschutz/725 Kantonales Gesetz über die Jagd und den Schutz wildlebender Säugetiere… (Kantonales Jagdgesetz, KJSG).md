@@ -4,7 +4,7 @@ nr: "725"
 title: "Kantonales Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 short: "Kantonales Jagdgesetz, KJSG"
 link: "https://srl.lu.ch/app/de/texts_of_law/725"
-version_date: "2018-04-01"
+version_date: "2020-01-01"
 type: "Gesetz"
 adopted: "2017-12-04"
 in_force_since: "2004-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonales Jagdgesetz, KJSG)
 
-vom 04.12.2017 (Stand 01.04.2018)
+vom 04.12.2017 (Stand 01.01.2020)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -468,7 +468,7 @@ beschliesst:
 
 <sup>2</sup> Zur Verfolgung von Straftaten des eidgenössischen und des kantonalen Jagdrechts sind die Wildhüterinnen und -hüter im ganzen Kantonsgebiet befugt, wie die Luzerner Polizei Personen anzuhalten, ihre Personalien festzustellen, Räume, Einrichtungen und Fahrzeuge zu durchsuchen sowie Gegenstände zu beschlagnahmen. Widersetzt sich eine Person diesen polizeilichen Zwangsmassnahmen, ziehen die Wildhüterinnen und -hüter die Luzerner Polizei bei.
 
-<sup>3</sup> Bei Widerhandlungen gegen das kantonale Jagdrecht, die sie bei ihrer Tätigkeit feststellen und auf welche das Ordnungsbussenverfahren angewendet wird, erheben sie wie die Luzerner Polizei Ordnungsbussen.
+<sup>3</sup> Bei Widerhandlungen gegen eidgenössisches und kantonales Jagdrecht, welche die Wildhüterinnen und -hüter bei ihrer Tätigkeit feststellen und auf welche das Ordnungsbussenverfahren angewendet wird, erheben sie wie die Luzerner Polizei Ordnungsbussen.
 
 <sup>4</sup> Wildhüterinnen und -hüter sind verpflichtet, Straftaten des eidgenössischen und des kantonalen Jagdrechts der Luzerner Polizei anzuzeigen, soweit sie für die Verfolgung nicht selber zuständig sind.
 
@@ -562,15 +562,13 @@ beschliesst:
 
 ### § 55 Übertretungen <a id="art-55"></a>
 
-<sup>1</sup> Vorsätzliche oder fahrlässige Widerhandlungen gegen die §§ 7 Absatz 4, 17 Absatz 8, 21 Absatz 3, 23 Absatz 1, 24, 25 Absätze 1 und 2, 27 sowie 32 Absatz 1 dieses Gesetzes, gegen seine Ausführungsbestimmungen, welche Strafandrohungen vorsehen, und gegen die gestützt darauf erlassenen Verfügungen werden mit Busse bis 20 000 Franken bestraft.
+<sup>1</sup> Vorsätzliche oder fahrlässige Widerhandlungen gegen die §§ 7 Absatz 4, 17 Absatz 8, 19 Absatz 3, 21 Absatz 3, 23 Absatz 1, 24, 25 Absätze 1 und 2, 27 sowie 32 Absatz 1 dieses Gesetzes, gegen seine Ausführungsbestimmungen, welche Strafandrohungen vorsehen, und gegen die gestützt darauf erlassenen Verfügungen werden mit Busse bis 20 000 Franken bestraft. Vorbehalten bleibt das Ordnungsbussenverfahren.
 
 <sup>2</sup> Versuch und Gehilfenschaft sind strafbar.
 
-<sup>3</sup> Der Regierungsrat regelt, welche Übertretungen im Ordnungsbussenverfahren ohne Strafverfolgung geahndet werden können. Er bestimmt die Höhe der Ordnungsbusse sowie die Zuständigkeit und das Verfahren.
+<sup>3</sup> …
 
-<sup>4</sup> Vorbehalten bleiben Artikel 17 und 18 des Bundesgesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel[^art_55-1].
-
-[^art_55-1]: SR [922.0](https://db.clex.ch/link/Bund/922.0/de)
+<sup>4</sup> Vorbehalten bleiben die Strafbestimmungen des Bundesrechts.
 
 ### § 56 Mitteilungspflicht <a id="art-56"></a>
 
@@ -609,3 +607,7 @@ K 2017 3492 | G 2018-014
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 04.12.2017 | 01.04.2018 | Erlass | Erstfassung | K 2017 3492 \| G 2018-014 |
+| 09.09.2019 | 01.01.2020 | § 47 Abs. 3 | geändert | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 55 Abs. 1 | geändert | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 55 Abs. 3 | aufgehoben | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 55 Abs. 4 | geändert | G 2019-059 |

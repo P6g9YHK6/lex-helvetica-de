@@ -3,7 +3,7 @@ canton: "LU"
 nr: "7"
 title: "Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer"
 link: "https://srl.lu.ch/app/de/texts_of_law/7"
-version_date: "2016-07-01"
+version_date: "2020-01-01"
 type: "Gesetz"
 adopted: "2009-09-14"
 in_force_since: "2005-05-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer
 
-vom 14.09.2009 (Stand 01.07.2016)
+vom 14.09.2009 (Stand 01.01.2020)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -37,6 +37,8 @@ beschliesst:
 ### § 2 Amt für Migration <a id="art-2"></a>
 
 <sup>1</sup> Das Amt für Migration erfüllt als kantonale Ausländer- und Arbeitsmarktbehörde alle Aufgaben im Zusammenhang mit der Ein- und Ausreise, der Aufenthaltsregelung sowie der Erwerbstätigkeit von Ausländerinnen und Ausländern, soweit nicht ausdrücklich eine andere Behörde als zuständig bezeichnet ist.
+
+<sup>2</sup> Bei Widerhandlungen gegen das eidgenössische Ausländerrecht, die das Amt für Migration bei seiner Tätigkeit feststellt und auf welche das Ordnungsbussenverfahren angewendet wird, erhebt es wie die Luzerner Polizei Ordnungsbussen.
 
 ### § 3 Luzerner Polizei[^art_2-1] <a id="art-3"></a>
 
@@ -213,6 +215,8 @@ beschliesst:
 
 <sup>1</sup> Widerhandlungen nach den Artikeln 115 ff. AuG werden durch die Strafbehörde beurteilt.
 
+<sup>2</sup> Vorbehalten bleibt das Ordnungsbussenverfahren.
+
 ## 5 Rechtspflege
 
 ### § 24 Verfahren <a id="art-24"></a>
@@ -261,3 +265,5 @@ K 2009 2545 | G 2009 349
 | 10.05.2010 | 01.01.2011 | § 25 | geändert | G 2010 129 |
 | 14.09.2015 | 01.07.2016 | § 16 Abs. 3<sup>bis</sup> | eingefügt | G 2016 21 |
 | 14.09.2015 | 01.07.2016 | § 16 Abs. 5 | geändert | G 2016 21 |
+| 09.09.2019 | 01.01.2020 | § 2 Abs. 2 | eingefügt | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 23 Abs. 2 | eingefügt | G 2019-059 |
