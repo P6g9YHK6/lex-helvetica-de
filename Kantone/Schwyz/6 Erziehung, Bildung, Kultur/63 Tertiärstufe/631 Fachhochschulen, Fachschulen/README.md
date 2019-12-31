@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -12,10 +12,8 @@
 | [631.110.1](631.110.1%20Interkantonale%20Fachhochschulvereinbarung%20%28IFHV%29%20ab%202005.md) | Interkantonale Fachhochschulvereinbarung (IFHV) ab 2005 | IFHV | 2005-10-01 | 2005-10-01 |
 | [631.120](631.120%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Zentralschweizer%20Fachhochschul-Vereinbarung.md) | Kantonsratsbeschluss über den Beitritt zur Zentralschweizer Fachhochschul-Vereinbarung |  | 2000-01-01 | 2013-01-01 |
 | [631.120.1](631.120.1%20Zentralschweizer%20Fachhochschul-Vereinbarung%20%28FHZ-Konkordat%29.md) | Zentralschweizer Fachhochschul-Vereinbarung | FHZ-Konkordat | 2001-01-01 | 2013-01-01 |
-| [631.130](631.130%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20Rapperswil.md) | Kantonsratsbeschluss über den Beitritt zur Vereinbarung über die Hochschule Rapperswil |  | 2001-10-01 | 2016-10-01 |
-| [631.130.1](631.130.1%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20Rapperswil.md) | Vereinbarung über die Hochschule Rapperswil |  | 2001-10-01 | 2016-10-01 |
-| [631.131](631.131%20Interkantonale%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digungen%20an%20die%20Mitglieder%E2%80%A6%20%28Ingenieurschule%29.md) | Interkantonale Verordnung über die Entschädigungen an die Mitglieder des Technikumsrates und der Rekurskommission des Interkantonalen Technikums Rapperswil (Ingenieurschule) |  | 1974-08-19 | 1974-08-19 |
-| [631.132](631.132%20Verordnung%20%C3%BCber%20Organisation%20und%20Verfahren%20der%20Rekurskommission%20des%20Interkantonalen%E2%80%A6%20%28Ingenieurschule%29.md) | Verordnung über Organisation und Verfahren der Rekurskommission des Interkantonalen Technikums Rapperswil (Ingenieurschule) |  | 1980-06-11 | 1980-06-11 |
+| [631.130](631.130%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20OST%20%E2%80%93%20Ostschweizer%20Fachhochschule.md) | Kantonsratsbeschluss über den Beitritt zur Vereinbarung über die OST – Ostschweizer Fachhochschule |  | 2001-10-01 | 2020-01-01 |
+| [631.130.1](631.130.1%20Vereinbarung%20%C3%BCber%20die%20OST%20%E2%80%93%20Ostschweizer%20Fachhochschule.md) | Vereinbarung über die OST – Ostschweizer Fachhochschule |  | 2001-10-01 | 2020-01-01 |
 | [631.230](631.230%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Hochschule%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-09-01 | 2001-09-01 |
 | [631.230.1](631.230.1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Heilp%C3%A4dagogik%20Z%C3%BCrich.md) | Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-02-07 | 2001-02-07 |
 | [631.311.1](631.311.1%20Interkantonale%20Fachschulvereinbarung%20%28IFVS%29.md) | Interkantonale Fachschulvereinbarung | IFVS | 2000-08-01 | 2000-08-01 |
