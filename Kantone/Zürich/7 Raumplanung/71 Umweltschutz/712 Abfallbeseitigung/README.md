@@ -10,6 +10,6 @@
 |---|---|---|---|---|
 | [712.1](712.1%20Abfallgesetz%20%28AbfG%29.md) | Abfallgesetz | AbfG | 2004-05-01 | 2014-07-01 |
 | [712.11](712.11%20Abfallverordnung%20%28AbfV%29.md) | Abfallverordnung | AbfV | 2001-01-01 | 2018-06-01 |
-| [712.12](712.12%20Verordnung%20%C3%BCber%20die%20Nachsorge%20und%20die%20Sanierung%20von%20Deponien%20%28DeNaV%29.md) | Verordnung über die Nachsorge und die Sanierung von Deponien | DeNaV | 2001-01-01 | 2011-11-01 |
+| [712.12](712.12%20Deponienachsorgeverordnung%20%28DeNaV%29.md) | Deponienachsorgeverordnung | DeNaV | 2001-01-01 | 2020-01-01 |
 | [712.41](712.41%20Sonderabfall-Abgabeverordnung%20%28Sonderabfallabgabeverordnung%29.md) | Sonderabfall-Abgabeverordnung | Sonderabfallabgabeverordnung | 2003-07-01 | 2011-11-01 |
 | [712.61](712.61%20Vertrag%20zwischen%20den%20Regierungen%20der%20Kantone%20Z%C3%BCrich%20und%20St.%20Gallen%20%C3%BCber%20den%20Bau%20und%20Betrieb%E2%80%A6.md) | Vertrag zwischen den Regierungen der Kantone Zürich und St. Gallen über den Bau und Betrieb gemeinsamer Kehrichtverwertungsanlagen im Zürcher Oberland |  | 1962-02-05 | 1962-02-05 |
