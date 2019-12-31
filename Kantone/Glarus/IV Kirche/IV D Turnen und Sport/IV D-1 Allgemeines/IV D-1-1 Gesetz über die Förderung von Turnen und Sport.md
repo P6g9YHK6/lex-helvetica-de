@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV D/1/1"
 title: "Gesetz über die Förderung von Turnen und Sport"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-D.1.1"
-version_date: "2018-05-06"
+version_date: "2020-01-01"
 type: "Gesetz"
 adopted: "1973-05-06"
 in_force_since: "1986-05-04"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Gesetz über die Förderung von Turnen und Sport
 
-Vom 06.05.1973 (Stand 06.05.2018)
+Vom 06.05.1973 (Stand 01.01.2020)
 
 (Erlassen von der Landsgemeinde am 6. Mai 1973)
 
@@ -85,15 +85,7 @@ Vom 06.05.1973 (Stand 06.05.2018)
 
 <sup>2</sup> Die Zuständigkeit für Entscheide über erweiterte Beiträge richtet sich nach der verfassungsmässigen Kompetenzordnung.
 
-### Art. 9e Abschreibung Gemeindeanteil für erweiterte Beiträge gemäss Artikel 9c <a id="art-9e"></a>
-
-<sup>1</sup> Der Anteil der Standortgemeinde an Projekten, die mit erweiterten Kantonsbeiträgen unterstützt werden, kann in Abweichung zu Artikel 61 Absatz 2 des Gesetzes über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden[^art_9e-1] über die Nutzungsdauer linear abgeschrieben werden.
-
-<sup>2</sup> Die Gemeindeversammlung entscheidet mit der Bemessung des Gemeindeanteils über die anzuwendende Abschreibungsmethode.
-
-[^art_9e-1]: GS [VI A/1/2](https://gesetze.gl.ch/data/VI-A.1.2/de)
-
-### Art. 10–11 … <a id="art-10"></a> <a id="art-11"></a>
+### Art. 9e–11 … <a id="art-9e"></a>
 
 ### Art. 12 Rückerstattung von Beiträgen <a id="art-12"></a>
 
@@ -161,3 +153,4 @@ N 37 2757
 | 06.05.2018 | 06.05.2018 | Art. 9d | eingefügt | SBE 2018 25 |
 | 06.05.2018 | 06.05.2018 | Art. 9e | eingefügt | SBE 2018 25 |
 | 06.05.2018 | 06.05.2018 | Art. 10 | aufgehoben | SBE 2018 25 |
+| 05.05.2019 | 01.01.2020 | Art. 9e | aufgehoben | SBE 2019 20 |
