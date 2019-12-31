@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [832.010](832.010%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung%20%28VKVG%29.md) | Verordnung zum Bundesgesetz über die Krankenversicherung | VKVG | 2005-10-31 | 2005-10-31 |
+| [832.011](832.011%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Kontrolle%20der%20Einhaltung%E2%80%A6%20%28StKB%20Versicherungspflicht%29.md) | Standeskommissionsbeschluss über die Kontrolle der Einhaltung der Versicherungspflicht | StKB Versicherungspflicht | 2020-01-01 | 2020-01-01 |
 | [832.500](832.500%20Landsgemeindebeschluss%20%C3%BCber%20die%20Pr%C3%A4mienverbilligung%20zur%20Krankenpflegegrundversicherung.md) | Landsgemeindebeschluss über die Prämienverbilligung zur Krankenpflegegrundversicherung |  | 2005-04-24 | 2011-01-01 |
 | [832.501](832.501%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Pr%C3%A4mienverbilligung%20in%20der%20Krankenversicherung%20%28StKB%20IPV%29.md) | Standeskommissionsbeschluss über die Prämienverbilligung in der Krankenversicherung | StKB IPV | 2006-03-07 | 2019-01-01 |
 | [832.801](832.801%20Standeskommissionsbeschluss%20zum%20Bundesgesetz%20%C3%BCber%20die%20Unfallversicherung.md) | Standeskommissionsbeschluss zum Bundesgesetz über die Unfallversicherung |  | 2005-08-30 | 2014-09-16 |
