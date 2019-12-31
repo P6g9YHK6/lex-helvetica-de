@@ -4,7 +4,7 @@ nr: "800"
 title: "Gesundheitsgesetz"
 short: "GesG"
 link: "https://srl.lu.ch/app/de/texts_of_law/800"
-version_date: "2018-02-01"
+version_date: "2020-01-01"
 type: "Gesetz"
 adopted: "2005-09-13"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GesG)
 
-vom 13.09.2005 (Stand 01.02.2018)
+vom 13.09.2005 (Stand 01.01.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -387,7 +387,11 @@ beschliesst:
 
 ### § 47 Rauchverbot <a id="art-47"></a>
 
-<sup>1</sup> Das Rauchen ist verboten in Innenräumen von Schulen, Verwaltungsgebäuden und Spitälern. Die Betreiber können Ausnahmebewilligungen für speziell bestimmte Zonen oder Räume erteilen.
+<sup>1</sup> Das Rauchen in Innenräumen öffentlicher Einrichtungen ist gemäss den Bestimmungen des Bundesgesetzes zum Schutz vor Passivrauchen vom 3. Oktober 2008[^art_47-1] verboten.
+
+<sup>2</sup> Die Luzerner Polizei erhebt bei Widerhandlungen gegen die bundesrechtlichen Vorschriften, die sie bei ihrer Tätigkeit feststellt und auf welche das Ordnungsbussenverfahren angewendet wird, Ordnungsbussen.
+
+[^art_47-1]: SR [818.31](https://db.clex.ch/link/Bund/818.31/de)
 
 ### § 48 Verkauf von Tabakwaren <a id="art-48"></a>
 
@@ -601,7 +605,7 @@ beschliesst:
 
 ### § 61 Strafbestimmungen <a id="art-61"></a>
 
-<sup>1</sup> Wer vorsätzlich oder fahrlässig die §§ 16, 27 Absatz 1, 31 Absätze 1 und 4, 32 Absätze 1 und 2, 37, 42, 43, 47, 48 oder 58 Absatz 2 dieses Gesetzes oder die entsprechenden Vollzugsbestimmungen übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft.
+<sup>1</sup> Wer vorsätzlich oder fahrlässig die §§ 16, 27 Absatz 1, 31 Absätze 1 und 4, 32 Absätze 1 und 2, 37, 42, 43, 48 oder 58 Absatz 2 dieses Gesetzes oder die entsprechenden Vollzugsbestimmungen übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft.
 
 ### § 62 Aufhebung von Erlassen <a id="art-62"></a>
 
@@ -668,3 +672,6 @@ K 2005 2263 | G 2005 445
 | 07.11.2016 | 01.02.2017 | Titel 4.3 | aufgehoben | G 2017-008 |
 | 07.11.2016 | 01.02.2017 | § 44 | aufgehoben | G 2017-008 |
 | 30.10.2017 | 01.02.2018 | § 27 Abs. 2 | geändert | G 2018-003 |
+| 09.09.2019 | 01.01.2020 | § 47 Abs. 1 | geändert | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 47 Abs. 2 | eingefügt | G 2019-059 |
+| 09.09.2019 | 01.01.2020 | § 61 Abs. 1 | geändert | G 2019-059 |
