@@ -3,22 +3,22 @@ canton: "LU"
 nr: "715"
 title: "Verordnung über den Pflanzenschutz"
 link: "https://srl.lu.ch/app/de/texts_of_law/715"
-version_date: "2010-01-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "2019-11-26"
 in_force_since: "2004-04-01"
 source_format: "lexwork"
 ---
 
-# Verordnung betreffend den Pflanzenschutz
+# Verordnung über den Pflanzenschutz
 
-vom 02.05.1923 (Stand 01.01.2010)
+vom 26.11.2019 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
 gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990[^preamble-1],
 
-auf Bericht und Antrag des Militär- und Polizeidepartementes,
+auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
 
 beschliesst:
 
@@ -26,31 +26,19 @@ beschliesst:
 
 ## § 1 <a id="art-1"></a>
 
-<sup>1</sup> Das Pflücken, Ausgraben, Ausreissen, Feilbieten und Versenden folgender wildwachsender, in ihrem Bestande bedrohten Pflanzen sind unter Vorbehalt der Bestimmungen des § 2 verboten:
+<sup>1</sup> Das unberechtigte Pflücken, Ausgraben, Ausreissen, Wegführen, Anbieten, Verkaufen, Kaufen oder Vernichten folgender wildwachsender, in ihrem Bestande bedrohten Pflanzen sind unter Vorbehalt von § 2 verboten:
 
 - a. Alpenrosen · (Rhododendron ferrugineum et hirsutum)
 - b. Gelber Enzian · (Gentiana lutea)
 - c. Purpurenzian · (Gentiana purpurea)
-- d. Türkenbundlilie · (Lilium martagon)
-- e. Feuerlilie · (Lilium croceum)
-- f. Frauenschuh · (Cypripedium calceolus)
-- g. Bränderli · (Nigritella nigra)
-- h. Weisse Narzisse · (Narcissus angustifolius)
-- i. Fluhblume · (Primula auricula)
-- k. Sumpf-Drachenwurz · (Calla palustris)
-- l. Weisse Seerose · (Nymphaea alba)
-- m. Edelweiss · (Leontopodium alpinum)
-- n. Immergrüner Seidelbast · (Daphne laureola)
-
-<sup>2</sup> …
+- d. Weisse Narzisse · (Narcissus poëticus aggr.)
+- e. Fluhblume · (Primula auricula)
+- f. Edelweiss · (Leontopodium alpinum)
+- g. Immergrüner Seidelbast · (Daphne laureola)
 
 ## § 2 <a id="art-2"></a>
 
-<sup>1</sup> Das Pflücken kleiner Sträusse und das Sammeln einzelner Exemplare dieser Pflanzen für Herbarien sind gestattet.
-
-<sup>2</sup> Weitergehendes Pflücken oder Ausgraben bedarf der Bewilligung der Dienststelle Landwirtschaft und Wald[^art_2-1], die darauf zu achten hat, dass der Bestand der Art nicht gefährdet wird.
-
-[^art_2-1]: Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt.
+<sup>1</sup> Die Dienststelle Landwirtschaft und Wald kann das Pflücken oder Ausgraben von Pflanzen, die nach kantonalem Recht geschützt sind, für wissenschaftliche Zwecke erlauben. Der Bestand der Art darf nicht gefährdet werden.
 
 ## § 3 <a id="art-3"></a>
 
@@ -58,23 +46,16 @@ beschliesst:
 
 ## § 4 <a id="art-4"></a>
 
-<sup>1</sup> Polizeiorgane, Revierförsterinnen und -förster, Jagdaufseherinnen und -aufseher und die Aufsichtspersonen von Natur- und Pflanzenschutzgebieten überwachen die Einhaltung der Verordnung und zeigen Übertretungen an. Bei geringfügigen Übertretungen kann anstelle der Strafanzeige eine Ermahnung ausgesprochen werden.
+<sup>1</sup> Luzerner Polizei, Jagdaufseherinnen und -aufseher, Wildhüterinnen und -hüter, Revierförsterinnen und -förster sowie die Aufsichtspersonen von Natur- und Pflanzenschutzgebieten überwachen die Einhaltung der Verordnung.
 
-<sup>2</sup> Die Polizei- und die Aufsichtsorgane ziehen die widerrechtlich gepflückten Pflanzen an Ort und Stelle ein.
+<sup>2</sup> Die Polizei- und die Aufsichtsorgane ziehen die Pflanzen an Ort und Stelle ein.
 
 ## § 5 <a id="art-5"></a>
 
-<sup>1</sup> Widerhandlungen gegen die §§ 1 Absatz 1 und 2 Absatz 2 werden mit Busse bis 2000 Franken bestraft.
+<sup>1</sup> Widerhandlungen gegen die §§ 1 und 2 werden mit Busse bis 2000 Franken bestraft. Vorbehalten bleibt das Ordnungsbussenverfahren.
 
-## § 6 … <a id="art-6"></a>
+<sup>2</sup> Bei geringfügigen Widerhandlungen gegen § 1 im Umfang von bis zu fünf Stück, welche die Wildhüterinnen und -hüter feststellen, erheben diese wie die Luzerner Polizei Ordnungsbussen.
 
-## § 7 <a id="art-7"></a>
+<sup>3</sup> Die Revierförsterinnen und -förster, die Jagdaufseherinnen und -aufseher sowie die Aufsichtspersonen von Natur- und Pflanzenschutzgebieten zeigen Übertretungen an. Für das Anhalten von Personen und die Feststellung ihrer Personalien ziehen sie die Luzerner Polizei bei.
 
-<sup>1</sup> Diese Verordnung, durch welche diejenige vom 14. März 1908[^art_7-1] betreffend den Pflanzenschutz aufgehoben wird, tritt sofort in Kraft.
-
-<sup>2</sup> Sie ist im Kantonsblatt zu publizieren, in den Trams, Bahnhöfen, Dampfschiffen, an den öffentlichen Anschlagstellen und in den Hotels anzuschlagen, in den Tageszeitungen bekanntzugeben, dem Bildungs- und Kulturdepartemente[^art_7-2] mitzuteilen zwecks alljährlicher Bekanntgabe in den Schulen, jeweilen im Frühling sowie urschriftlich ins Staatsarchiv niederzulegen und in die Sammlung der Verordnungen aufzunehmen.
-
-[^art_7-1]: V VIII 373
-[^art_7-2]: Departementsbezeichnung gemäss Organisationsgesetz vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
-
-V X 4
+G 2019-064
