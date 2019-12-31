@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 230](https://img.shields.io/badge/Erlasse-230-A3261F)
+![Erlasse: 229](https://img.shields.io/badge/Erlasse-229-A3261F)
 
 ## Erlasse
 
@@ -205,7 +205,6 @@
 | [412.101.222.08](412.101.222.08%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Malerpraktikerin-Malerpraktiker%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 22. Juli 2014 über die berufliche Grundbildung Malerpraktikerin/Malerpraktiker mit eidgenössischem Berufsattest (EBA) |  | 2015-01-01 | 2018-01-01 ([AS 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.222.09](412.101.222.09%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Gipserin-Trockenbauerin-Gipser-Trockenbauer%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 22. Juli 2014 über die berufliche Grundbildung Gipserin-Trockenbauerin/Gipser-Trockenbauer mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2015-01-01 | 2018-01-01 ([AS 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.222.10](412.101.222.10%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Gipserpraktikerin-Gipserpraktiker%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 22. Juli 2014 über die berufliche Grundbildung Gipserpraktikerin/Gipserpraktiker mit eidgenössischem Berufsattest (EBA) |  | 2015-01-01 | 2018-01-01 ([AS 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
-| [412.101.222.11](412.101.222.11%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20Aufhebung%20des%20Reglements%20%C3%BCber%20die%20Ausbildung%E2%80%A6.md) | Verordnung des SBFI vom 22. Juli 2014 über die Aufhebung des Reglements über die Ausbildung und die Lehrabschlussprüfung für den Doppelberuf Gipser und Maler |  | 2015-01-01 | 2015-01-01 ([AS 2014 2627](https://fedlex.data.admin.ch/eli/oc/2014/466)) |
 | [412.101.222.12](412.101.222.12%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Unterhaltspraktikerin-Unterhaltspraktiker%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 8. September 2014 über die berufliche Grundbildung Unterhaltspraktikerin/Unterhaltspraktiker mit eidgenössischem Berufsattest (EBA) |  | 2015-01-01 | 2018-01-01 ([AS 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.222.13](412.101.222.13%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Fachfrau-Fachmann%20%C3%B6ffentlicher%20Verkehr%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 10. September 2014 über die berufliche Grundbildung Fachfrau/Fachmann öffentlicher Verkehr mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2015-01-01 | 2018-01-01 ([AS 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.222.14](412.101.222.14%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20Aufhebung%20des%20Reglements%20%C3%BCber%20die%20Ausbildung%E2%80%A6.md) | Verordnung des SBFI vom 11. November 2014 über die Aufhebung des Reglements über die Ausbildung und die Lehrabschlussprüfung des Etuismachers / der Etuismacherin und des dazugehörigen Lehrplans für den beruflichen Unterricht |  | 2015-01-01 | 2015-01-01 ([AS 2014 4095](https://fedlex.data.admin.ch/eli/oc/2014/687)) |
