@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [224](224%20Kantonsratsbeschluss%20%C3%BCber%20die%20Grundbuchkreise.md) | Kantonsratsbeschluss über die Grundbuchkreise |  | 2015-06-01 | 2015-06-01 ([LU 2015-2](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1387/pdf_file)) |
+| [224](224%20Kantonsratsbeschluss%20%C3%BCber%20die%20Grundbuchkreise.md) | Kantonsratsbeschluss über die Grundbuchkreise |  | 2015-06-01 | 2020-01-01 ([LU 2019-026](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2369/pdf_file)) |
 | [226](226%20Verordnung%20%C3%BCber%20die%20Organisation%20des%20Grundbuchwesens%20%28Kantonale%20Grundbuchverordnung%29.md) | Verordnung über die Organisation des Grundbuchwesens | Kantonale Grundbuchverordnung | 2011-01-01 | 2015-06-01 ([LU 2015-52](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1462/pdf_file)) |
 | [228](228%20Verordnung%20%C3%BCber%20die%20Grundbuchgeb%C3%BChren%20%28Grundbuchgeb%C3%BChrentarif%2C%20GBGT%29.md) | Verordnung über die Grundbuchgebühren | Grundbuchgebührentarif, GBGT | 2006-01-01 | 2016-10-01 ([LU 2016-44](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2082/pdf_file)) |
 | [226a](226a%20Verordnung%20%C3%BCber%20die%20F%C3%BChrung%20des%20Grundbuchs%20mittels%20Informatik%20%28IT-Grundbuch-Verordnung%29.md) | Verordnung über die Führung des Grundbuchs mittels Informatik | IT-Grundbuch-Verordnung | 2005-07-01 | 2016-10-01 ([LU 2016-44](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2082/pdf_file)) |
