@@ -4,7 +4,7 @@ nr: "VIII D/21/3"
 title: "Verordnung über die Prämienverbilligung"
 short: "Prämienverbilligungsverordnung; PVV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.21.3"
-version_date: "2017-01-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "2016-12-21"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Prämienverbilligungsverordnung; PVV)
 
-Vom 21.12.2016 (Stand 01.01.2017)
+Vom 21.12.2016 (Stand 01.01.2020)
 
 Der Landrat,
 
@@ -54,9 +54,6 @@ erlässt:
 
 ## Art. 4 Grenzbeträge <a id="art-4"></a>
 
-<sup>1</sup> Die Grenzbeträge im Sinne von Artikel 16 Absatz 3 EG KVG betragen:
-
-- a. für Alleinstehende: · 50 000 Fr.;
-- b. für Ehepaare und Personen in eheähnlicher Gemeinschaft: · 60 000 Fr.
+<sup>1</sup> Der Grenzbetrag im Sinne von Artikel 16 Absatz 3 EG KVG beträgt 85 000 Franken.
 
 SBE 2017 01
