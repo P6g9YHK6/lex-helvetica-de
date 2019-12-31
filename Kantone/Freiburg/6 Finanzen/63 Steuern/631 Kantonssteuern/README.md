@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [631.1](631.1%20Gesetz%20%C3%BCber%20die%20direkten%20Kantonssteuern%20%28DStG%29.md) | Gesetz über die direkten Kantonssteuern | DStG | 2001-01-01 | 2019-01-01 ([FR 2018_099](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5293/pdf_file)) |
+| [631.1](631.1%20Gesetz%20%C3%BCber%20die%20direkten%20Kantonssteuern%20%28DStG%29.md) | Gesetz über die direkten Kantonssteuern | DStG | 2001-01-01 | 2020-01-01 ([FR 2018_124](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5347/pdf_file)) |
 | [631.12](631.12%20Gesetz%20%C3%BCber%20den%20Steuerfuss%20der%20direkten%20Kantonssteuern%20f%C3%BCr%20die%20Steuerperiode%202019.md) | Gesetz über den Steuerfuss der direkten Kantonssteuern für die Steuerperiode 2019 |  | 2006-01-01 | 2019-01-01 ([FR 2018_100](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5295/pdf_file)) |
 | [631.13](631.13%20Beschluss%20%C3%BCber%20die%20F%C3%A4lligkeit%20und%20den%20Bezug%20der%20Steuerforderungen.md) | Beschluss über die Fälligkeit und den Bezug der Steuerforderungen |  | 2001-01-01 | 2016-01-01 ([FR 2015_054](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4239/pdf_file)) |
 | [631.131](631.131%20Verordnung%20FIND%20%C3%BCber%20den%20Bezug%20der%20Steuerforderungen.md) | Verordnung FIND über den Bezug der Steuerforderungen |  | 2006-01-01 | 2019-01-01 ([FR 2018_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5339/pdf_file)) |
