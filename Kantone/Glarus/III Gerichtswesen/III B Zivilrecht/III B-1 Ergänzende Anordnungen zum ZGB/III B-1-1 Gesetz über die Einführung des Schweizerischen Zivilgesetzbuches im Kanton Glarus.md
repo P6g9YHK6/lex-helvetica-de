@@ -4,7 +4,7 @@ nr: "III B/1/1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus"
 short: "Einführungsgesetz zum Zivilgesetzbuch; EG ZGB"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.1.1"
-version_date: "2019-07-01"
+version_date: "2020-01-01"
 type: "Gesetz"
 adopted: "1911-05-07"
 in_force_since: "2002-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Einführungsgesetz zum Zivilgesetzbuch; EG ZGB)
 
-Vom 07.05.1911 (Stand 01.07.2019)
+Vom 07.05.1911 (Stand 01.01.2020)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1911)
 
@@ -518,11 +518,7 @@ Vom 07.05.1911 (Stand 01.07.2019)
 
 ##### 2.3.4.3.
 
-###### Art. 77–82 … <a id="art-77"></a> <a id="art-78"></a> <a id="art-79"></a> <a id="art-80"></a> <a id="art-81"></a> <a id="art-82"></a>
-
-###### Art. 83 ...... <a id="art-83"></a>
-
-###### Art. 84 … <a id="art-84"></a>
+###### Art. 77–84 … <a id="art-77"></a> <a id="art-78"></a> <a id="art-79"></a> <a id="art-80"></a> <a id="art-81"></a> <a id="art-82"></a> <a id="art-83"></a> <a id="art-84"></a>
 
 ###### Art. 85 <a id="art-85"></a>
 
@@ -1379,7 +1375,7 @@ Vom 07.05.1911 (Stand 01.07.2019)
 <sup>1</sup> Ein gesetzliches Grundpfandrecht besteht ohne Eintragung in das Grundbuch (vgl. Art. 836 ZGB):
 
 - 1. zugunsten der kantonalen Gebäude- und Kulturschadenversicherung für die von den Eigentümern geschuldeten zwei letzten zur Zeit der Konkurseröffnung oder des Pfandverwertungsbegehrens verfallenen Prämien und für die Prämie des laufenden Jahres;
-- 2. zugunsten des Kantons und der Gemeinden auf den im Kanton Glarus liegenden Grundstücken für die Staats-, die Grundstückgewinn-, die Erbschafts- und Schenkungssteuer, die kantonale Bausteuer und die Gemeindesteuern, für die Kosten der ersatzweisen Wiederherstellung des gesetzmässigen Zustandes sowie für die Mehrwertabgabe nach dem Raumentwicklungs- und Baugesetz;
+- 2. zugunsten des Kantons und der Gemeinden auf den im Kanton Glarus liegenden Grundstücken für die Staats-, die Grundstückgewinn-, die Erbschafts- und Schenkungssteuer, die Bausteuer und die Gemeindesteuern, für die Kosten der ersatzweisen Wiederherstellung des gesetzmässigen Zustandes sowie für die Mehrwertabgabe nach dem Raumentwicklungs- und Baugesetz;
 - 3. zugunsten des Kantons für die Rückerstattung von Kantonsbeiträgen an bauliche Massnahmen gemäss Artikel 39 des Sozialhilfegesetzes wegen Zweckentfremdung.
 
 <sup>2</sup> Nicht im Grundbuch eingetragene, gesetzliche Grundpfandrechte von über 1000 Franken, die nicht binnen vier Monaten nach der Fälligkeit der zugrunde liegenden Forderung, spätestens jedoch binnen zweier Jahre seit der Entstehung der Forderung in das Grundbuch eingetragen werden, können nach Ablauf der Eintragungsfrist Dritten, die sich in gutem Glauben auf das Grundbuch verlassen, nicht mehr entgegengehalten werden.
@@ -2450,3 +2446,4 @@ LB 4 1
 | 05.05.2019 | 01.07.2019 | Art. 112 Abs. 1 | geändert | SBE 2019 16 |
 | 05.05.2019 | 01.07.2019 | Art. 114 Abs. 1 | geändert | SBE 2019 16 |
 | 05.05.2019 | 01.07.2019 | Art. 118 Abs. 1 | geändert | SBE 2019 16 |
+| 05.05.2019 | 01.01.2020 | Art. 227 Abs. 1, 2. | geändert | SBE 2019 20 |
