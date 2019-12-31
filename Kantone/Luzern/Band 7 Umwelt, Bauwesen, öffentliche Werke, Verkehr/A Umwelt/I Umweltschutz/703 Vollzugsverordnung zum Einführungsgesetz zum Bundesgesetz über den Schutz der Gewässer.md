@@ -4,7 +4,7 @@ nr: "703"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 short: "Kantonale Gewässerschutzverordnung, KGSchV"
 link: "https://srl.lu.ch/app/de/texts_of_law/703"
-version_date: "2019-01-01"
+version_date: "2020-01-01"
 type: "Verordnung"
 adopted: "1997-09-23"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonale Gewässerschutzverordnung, KGSchV)
 
-vom 23.09.1997 (Stand 01.01.2019)
+vom 23.09.1997 (Stand 01.01.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -33,11 +33,9 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat übt die Oberaufsicht über den Vollzug des Gewässerschutzrechtes aus.
 
-<sup>2</sup> Er legt mit seinem Entscheid über Wasserbauprojekte nach § 22b des Wasserbaugesetzes vom 30. Januar 1979[^art_1-1] die notwendigen gewässerschutzrechtlichen Auflagen fest.
+<sup>2</sup> …
 
 <sup>3</sup> Weitere Aufgaben des Regierungsrates sind im Gesetz und in den folgenden Bestimmungen festgehalten.
-
-[^art_1-1]: SRL Nr. [760](https://srl.lu.ch/data/760/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ### § 2 Bau-, Umwelt- und Wirtschaftsdepartement <a id="art-2"></a>
 
@@ -45,7 +43,7 @@ beschliesst:
 
 <sup>2</sup> Es ermittelt nach den Vorgaben der Artikel 41a und 41b der eidgenössischen Gewässerschutzverordnung vom 28. Oktober 1998[^art_2-1] (GSchV) die erforderliche Breite des Gewässerraums. Für die Festlegung des Gewässerraums in der Nutzungsplanung kann es Richtlinien erlassen.
 
-<sup>3</sup> Es legt bei seinem Entscheid über Wasserbauprojekte im vereinfachten Projektbewilligungsverfahren nach § 22c des Wasserbaugesetzes die notwendigen gewässerschutzrechtlichen Auflagen fest.
+<sup>3</sup> …
 
 [^art_2-1]: SR [814.201](https://db.clex.ch/link/Bund/814.201/de). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
@@ -156,15 +154,11 @@ beschliesst:
 
 <sup>1<sup>bis</sup></sup> Als sehr kleine Fliessgewässer gelten Rinnsale im Sinn der amtlichen Vermessung.
 
-<sup>2</sup> Vorbehalten bleiben die Vorschriften des Wasserbaugesetzes über die Gewässerabstände.
+<sup>2</sup> Vorbehalten bleiben die Vorschriften des Wasserbaugesetzes vom 17. Juni 2019[^art_11c-1] über die Abstände von Bauten und Anlagen zum Gewässer.
 
-### § 11d Bauten und Anlagen im Gewässerraum <a id="art-11d"></a>
+[^art_11c-1]: SRL Nr. [760](https://srl.lu.ch/data/760/de)
 
-<sup>1</sup> Die Dienststelle Raum und Wirtschaft[^art_11d-1] ist zuständig für die Erteilung von Ausnahmebewilligungen im Sinn von Artikel 41c Absatz 1 GSchV.
-
-<sup>2</sup> Soweit sie keiner Bewilligung nach den §§ 5 und 6 des Wasserbaugesetzes bedürfen, ist für Bauten und Anlagen nach Artikel 41c Absätze 1 und 2 GSchV die Stellungnahme der Dienststelle Raum und Wirtschaft einzuholen.
-
-[^art_11d-1]: Gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567), wurde die Bezeichnung «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» durch «Dienststelle Raum und Wirtschaft» ersetzt.
+### § 11d … <a id="art-11d"></a>
 
 ### § 11e Bewirtschaftung des Gewässerraums <a id="art-11e"></a>
 
@@ -300,7 +294,7 @@ beschliesst:
 
 <sup>3</sup> Die Behörden, die nach den Absätzen 1 und 2 für die Projektgenehmigung zuständig sind, ordnen bei Bedarf die Sanierung der Anlagen an.
 
-<sup>4</sup> Sofern weder ein Baubewilligungsverfahren noch ein Projektbewilligungsverfahren nach dem Strassen-, dem Weg- oder dem Wasserbaugesetz durchzuführen ist, gilt das Projektgenehmigungsverfahren als Leitverfahren. Die Vorschriften in § 192a Absatz 5 des Planungs- und Baugesetzes vom 7. März 1989[^art_31-1] und § 64 Absatz 3 der Planungs- und Bauverordnung vom 27. November 2001[^art_31-2] finden in diesem Fall sinngemäss Anwendung.
+<sup>4</sup> Sofern weder ein Baubewilligungsverfahren noch ein Projektbewilligungsverfahren nach dem Strassen-, dem Weg- oder dem Wasserbaugesetz durchzuführen ist, gilt das Projektgenehmigungsverfahren als Leitverfahren. Die Vorschriften in § 192a Absatz 4 des Planungs- und Baugesetzes vom 7. März 1989[^art_31-1] und § 60 Absatz 1 der Planungs- und Bauverordnung vom 29. Oktober 2013[^art_31-2] finden in diesem Fall sinngemäss Anwendung.
 
 [^art_31-1]: SRL Nr. [735](https://srl.lu.ch/data/735/de)
 [^art_31-2]: SRL Nr. [736](https://srl.lu.ch/data/736/de)
@@ -526,3 +520,8 @@ G 1997 311
 | 11.12.2018 | 01.01.2019 | § 11b Abs. 2 | geändert | G 2018-100 |
 | 11.12.2018 | 01.01.2019 | § 11b<sup>bis</sup> | eingefügt | G 2018-100 |
 | 11.12.2018 | 01.01.2019 | § 11e | eingefügt | G 2018-100 |
+| 15.10.2019 | 01.01.2020 | § 1 Abs. 2 | aufgehoben | G 2019-044 |
+| 15.10.2019 | 01.01.2020 | § 2 Abs. 3 | aufgehoben | G 2019-044 |
+| 15.10.2019 | 01.01.2020 | § 11c Abs. 2 | geändert | G 2019-044 |
+| 15.10.2019 | 01.01.2020 | § 11d | aufgehoben | G 2019-044 |
+| 15.10.2019 | 01.01.2020 | § 31 Abs. 4 | geändert | G 2019-044 |
