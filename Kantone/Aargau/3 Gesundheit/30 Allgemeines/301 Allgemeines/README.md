@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [301.215](301.215%20Pflegeverordnung%20%28PflV%29.md) | Pflegeverordnung | PflV | 2013-01-01 | 2019-01-01 ([AG 2019/7-04](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1392/pdf_file)) |
 | [301.513](301.513%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Voraussetzungen%20und%20Verfahren%20bei%20Sterilisationen%20%28V%20SterG%29.md) | Einführungsverordnung zum Bundesgesetz über Voraussetzungen und Verfahren bei Sterilisationen | V SterG | 2006-01-01 | 2018-01-01 |
 | [301.515](301.515%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Transplantation%20von%20Organen%E2%80%A6%20%28V%20Transplantationsgesetz%29.md) | Einführungsverordnung zum Bundesgesetz über die Transplantation von Organen, Geweben und Zellen | V Transplantationsgesetz | 2007-07-01 | 2013-01-01 |
+| [301.517](301.517%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Registrierung%20von%20Krebserkrankungen%20%28EV%20KRG%29.md) | Einführungsverordnung zum Bundesgesetz über die Registrierung von Krebserkrankungen | EV KRG | 2020-01-01 | 2020-01-01 ([AG 2019/7-07](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1395/pdf_file)) |
