@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [170.1](170.1%20Haftungsgesetz.md) | Haftungsgesetz |  | 2001-07-01 | 2018-01-01 |
 | [170.4](170.4%20Gesetz%20%C3%BCber%20die%20Information%20und%20den%20Datenschutz%20%28IDG%29.md) | Gesetz über die Information und den Datenschutz | IDG | 2007-06-01 | 2015-01-01 |
-| [170.41](170.41%20Verordnung%20%C3%BCber%20die%20Information%20und%20den%20Datenschutz%20%28IDV%29.md) | Verordnung über die Information und den Datenschutz | IDV | 2008-10-01 | 2018-01-01 |
+| [170.41](170.41%20Verordnung%20%C3%BCber%20die%20Information%20und%20den%20Datenschutz%20%28IDV%29.md) | Verordnung über die Information und den Datenschutz | IDV | 2008-10-01 | 2020-01-24 |
 | [170.5](170.5%20Publikationsgesetz%20%28PublG%29.md) | Publikationsgesetz | PublG | 1999-01-01 | 2018-01-01 |
 | [170.51](170.51%20Publikationsverordnung%20%28PublV%29.md) | Publikationsverordnung | PublV | 2006-01-01 | 2019-07-01 |
 | [170.6](170.6%20Archivgesetz.md) | Archivgesetz |  | 2014-01-15 | 2014-01-15 |
