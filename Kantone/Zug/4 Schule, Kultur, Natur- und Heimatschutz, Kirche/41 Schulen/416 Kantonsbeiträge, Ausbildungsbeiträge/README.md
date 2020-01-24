@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [416.211](416.211%20Verordnung%20zum%20Gesetz%20%C3%BCber%20Ausbildungsbeitr%C3%A4ge.md) | Verordnung zum Gesetz über Ausbildungsbeiträge |  | 2005-08-01 | 2016-01-01 |
 | [416.212](416.212%20Interkantonale%20Vereinbarung%20zur%20Harmonisierung%20von%20Ausbildungsbeitr%C3%A4gen.md) | Interkantonale Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen |  | 2013-03-01 | 2013-03-01 ([ZG 2020/004](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2729/pdf_file)) |
 | [416.311](416.311%20Reglement%20%C3%BCber%20die%20Beitr%C3%A4ge%20f%C3%BCr%20den%20obligatorischen%E2%80%A6%20%28Beitr%C3%A4ge%20Fremdsprachenaufenthalt%29.md) | Reglement über die Beiträge für den obligatorischen Fremdsprachenaufenthalt der kantonalen Mittelschulen | Beiträge Fremdsprachenaufenthalt | 2018-01-01 | 2018-01-01 ([ZG 2017/048](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2527/pdf_file)) |
+| [416.212-A1](416.212-A1%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20zur%20Harmonisierung%E2%80%A6.md) | Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen |  | 2020-01-25 | 2020-01-25 ([ZG 2020/004](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2729/pdf_file)) |
