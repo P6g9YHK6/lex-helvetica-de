@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -16,4 +16,5 @@
 | [850.130](850.130%20Interkantonale%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%20%28IVSE%29.md) | Interkantonale Vereinbarung für soziale Einrichtungen | IVSE | 2008-01-01 | 2008-01-01 |
 | [850.140](850.140%20Beschluss%20betreffend%20den%20Beitritt%20zu%20den%20Bereichen%20A%20und%20D%20der%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28IVSE%29.md) | Beschluss betreffend den Beitritt zu den Bereichen A und D der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom 13. Dezember 2002 |  | 2009-01-01 | 2009-01-01 |
 | [850.141](850.141%20Beitritt%20zu%20den%20Bereichen%20A%20und%20D%20der%20Interkantonalen%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%20%28IVSE%29.md) | Beitritt zu den Bereichen A und D der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom 13. Dezember 2002 |  | 2009-01-01 | 2009-01-01 |
+| [850.150](850.150%20Beschluss%20betreffend%20Genehmigung%20der%20Teilrevision%20der%20Interkantonalen%20Vereinbarung%20f%C3%BCr%20soziale%E2%80%A6.md) | Beschluss betreffend Genehmigung der Teilrevision der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE vom 13. Dezember 2002 |  | 2020-01-30 | 2020-01-30 |
 | [857.501](857.501%20Verordnung%20%C3%BCber%20die%20Schwangerschaftsberatungsstellen.md) | Verordnung über die Schwangerschaftsberatungsstellen |  | 1987-01-01 | 2007-04-01 |
