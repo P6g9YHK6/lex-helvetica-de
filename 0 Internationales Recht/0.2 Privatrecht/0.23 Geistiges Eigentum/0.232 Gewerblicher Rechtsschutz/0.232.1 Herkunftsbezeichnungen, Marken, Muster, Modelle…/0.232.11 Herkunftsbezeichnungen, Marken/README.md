@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -24,7 +24,6 @@
 | [0.232.112.1](0.232.112.1%20Markenrechtsvertrag%20%28mit%20Ausf%C3%BChrungsordnung%29.md) | Markenrechtsvertrag vom 27. Oktober 1994 (mit Ausführungsordnung) |  | 1997-05-01 | 2019-04-04 ([AS 1997 2283](https://fedlex.data.admin.ch/eli/oc/1997/2283_2283_2283)) |
 | [0.232.112.11](0.232.112.11%20Markenrechtsvertrag%20von%20Singapur%20%28mit%20Ausf%C3%BChrungsordnung%29.md) | Markenrechtsvertrag von Singapur vom 27. März 2006 (mit Ausführungsordnung) |  | 2009-03-16 | 2019-04-04 ([AS 2019 1219](https://fedlex.data.admin.ch/eli/oc/2019/229)) |
 | [0.232.112.2](0.232.112.2%20Madrider%20Abkommen%20%C3%BCber%20die%20internationale%20Registrierung%20von%20Fabrik-%20oder%20Handelsmarken%E2%80%A6%20%281957%29.md) | Madrider Abkommen über die internationale Registrierung von Fabrik- oder Handelsmarken, revidiert in Nizza am 15. Juni 1957 |  | 1966-12-15 | 1988-04-01 ([AS 1962 984](https://fedlex.data.admin.ch/eli/oc/1962/984_1018_1019)) |
-| [0.232.112.21](0.232.112.21%20Gemeinsame%20Ausf%C3%BChrungsordnung%20zum%20Madrider%20Abkommen%20%C3%BCber%20die%20internationale%20Registrierung%E2%80%A6%20%281996%29.md) | Gemeinsame Ausführungsordnung vom 18. Januar 1996 zum Madrider Abkommen über die internationale Registrierung von Marken und zum Protokoll zu diesem Abkommen (mit Gebührenverzeichnis und Verwaltungsvorschriften) |  | 1996-04-01 | 2019-02-01 ([AS 2019 829](https://fedlex.data.admin.ch/eli/oc/2019/140)) |
 | [0.232.112.3](0.232.112.3%20Madrider%20Abkommen%20%C3%BCber%20die%20internationale%20Registrierung%20von%20Marken%20revidiert%20in%20Stockholm%20am%2014.%E2%80%A6%20%281967%29.md) | Madrider Abkommen über die internationale Registrierung von Marken revidiert in Stockholm am 14. Juli 1967 |  | 1970-09-19 | 2013-06-29 ([AS 1970 600](https://fedlex.data.admin.ch/eli/oc/1970/600_601_601)) |
 | [0.232.112.4](0.232.112.4%20Protokoll%20zum%20Madrider%20Abkommen%20%C3%BCber%20die%20internationale%20Registrierung%20von%20Marken%20%281989%29.md) | Protokoll vom 27. Juni 1989 zum Madrider Abkommen über die internationale Registrierung von Marken |  | 1997-05-01 | 2018-03-09 ([AS 2018 1191](https://fedlex.data.admin.ch/eli/oc/2018/182)) |
 | [0.232.112.7](0.232.112.7%20Abkommen%20von%20Nizza%20%C3%BCber%20die%20internationale%20Klassifikation%20von%20Waren%20und%20Dienstleistungen%E2%80%A6%20%281957%29.md) | Abkommen von Nizza vom 15. Juni 1957 über die internationale Klassifikation von Waren und Dienstleistungen für Fabrik- oder Handelsmarken |  | 1962-08-20 | 1983-01-01 ([AS 1962 984](https://fedlex.data.admin.ch/eli/oc/1962/984_1018_1019)) |
