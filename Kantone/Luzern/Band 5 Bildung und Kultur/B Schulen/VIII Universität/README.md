@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 65](https://img.shields.io/badge/Erlasse-65-A3261F)
+![Erlasse: 66](https://img.shields.io/badge/Erlasse-66-A3261F)
 
 ## Erlasse
 
@@ -73,3 +73,4 @@
 | [545d](545d%20Reglement%20%C3%BCber%20die%20Weiterbildungsangebote%20%C2%ABMAS%20in%20Effective%20Leadership%C2%BB%20der%20Universit%C3%A4t%20Luzern%E2%80%A6.md) | Reglement über die Weiterbildungsangebote «MAS in Effective Leadership» der Universität Luzern in Kooperation mit der Höheren Kaderausbildung der Armee, «CAS in Decision Making and Leadership», «CAS in Information Management and Leadership», «CAS in Human Factors and Leadership», «CAS in Decisive Leadership» und «CAS in Human Potential and Leadership» |  | 2018-01-01 | 2018-01-01 ([LU 2017-122](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2235/pdf_file)) |
 | [546a](546a%20Reglement%20%C3%BCber%20das%20Weiterbildungsangebot%20CAS%20in%20%C2%ABSpezialisierter%20Palliative%20Care%C2%BB%20der%20Universit%C3%A4t%E2%80%A6.md) | Reglement über das Weiterbildungsangebot CAS in «Spezialisierter Palliative Care» der Universität Luzern und des Luzerner Kantonsspitals |  | 2019-01-01 | 2019-07-01 ([LU 2019-033](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2376/pdf_file)) |
 | [546b](546b%20Studien-%20und%20Pr%C3%BCfungsordnung%20f%C3%BCr%20die%20Bachelor-%20und%20Masterstudieng%C3%A4nge%20in%20Gesundheitswissenschaften%E2%80%A6.md) | Studien- und Prüfungsordnung für die Bachelor- und Masterstudiengänge in Gesundheitswissenschaften an der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern |  | 2019-08-01 | 2019-08-01 ([LU 2019-032](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2375/pdf_file)) |
+| [546c](546c%20Studien-%20und%20Pr%C3%BCfungsordnung%20f%C3%BCr%20den%20Joint%20Degree%20Masterstudiengang%20in%20Humanmedizin%20%C2%ABJoint%20Medical%E2%80%A6.md) | Studien- und Prüfungsordnung für den Joint Degree Masterstudiengang in Humanmedizin «Joint Medical Master» an der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern und an der Medizinischen Fakultät der Universität Zürich |  | 2020-02-01 | 2020-02-01 ([LU 2019-077](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2420/pdf_file)) |
