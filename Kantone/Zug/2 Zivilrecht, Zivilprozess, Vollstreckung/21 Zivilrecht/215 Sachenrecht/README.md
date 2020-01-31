@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [215.56](215.56%20Verordnung%20%C3%BCber%20das%20Pfandleihgewerbe%20%28Pfandleihverordnung%29.md) | Verordnung über das Pfandleihgewerbe | Pfandleihverordnung | 2008-03-01 | 2008-03-01 ([ZG 29/128](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/370/pdf_file)) |
 | [215.71](215.71%20Gesetz%20%C3%BCber%20Geoinformation%20im%20Kanton%20Zug%20%28Geoinformationsgesetz%2C%20GeoIG-ZG%29.md) | Gesetz über Geoinformation im Kanton Zug | Geoinformationsgesetz, GeoIG-ZG | 2013-01-01 | 2019-06-29 ([ZG 2019/037](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2670/pdf_file)) |
 | [215.711](215.711%20Verordnung%20%C3%BCber%20Geoinformation%20im%20Kanton%20Zug%20%28Geoinformationsverordnung%2C%20GeoIV-ZG%29.md) | Verordnung über Geoinformation im Kanton Zug | Geoinformationsverordnung, GeoIV-ZG | 2013-01-01 | 2020-02-01 ([ZG 2020/001](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2727/pdf_file)) |
+| [215.712](215.712%20Verordnung%20%C3%BCber%20den%20Leitungskataster%20%28Leitungskatasterverordnung%2C%20LKV%29.md) | Verordnung über den Leitungskataster | Leitungskatasterverordnung, LKV | 2020-02-01 | 2020-02-01 ([ZG 2020/002](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2726/pdf_file)) |
 | [215.711-A1](215.711-A1%20Verordnung%20%C3%BCber%20Geoinformation%20im%20Kanton%20Zug%20%28Anhang%201%20%E2%80%A6%20%28Geoinformationsverordnung%2C%20GeoIV-ZG%29.md) | Verordnung über Geoinformation im Kanton Zug (Anhang 1: Kantonale Ergänzungen des Katalogs der Geobasisdaten des Bundesrecht, § 9 Abs. 1) | Geoinformationsverordnung, GeoIV-ZG | 2013-01-01 | 2019-05-18 ([ZG 2019/028](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2657/pdf_file)) |
 | [215.711-A2](215.711-A2%20Verordnung%20%C3%BCber%20Geoinformation%20im%20Kanton%20Zug%20%28Anhang%202%20-%20Katalog%E2%80%A6%20%28Geoinformationsverordnung%2C%20GeoIV-ZG%29.md) | Verordnung über Geoinformation im Kanton Zug (Anhang 2: Katalog der Geobasisdaten des kantonalen Rechts, § 9 Abs. 2) | Geoinformationsverordnung, GeoIV-ZG | 2013-01-01 | 2019-05-18 ([ZG 2019/029](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2662/pdf_file)) |
 | [215.711-A3](215.711-A3%20Verordnung%20%C3%BCber%20Geoinformation%20im%20Kanton%20Zug%20%28Anhang%203%20-%20Liste%E2%80%A6%20%28Geoinformationsverordnung%2C%20GeoIV-ZG%29.md) | Verordnung über Geoinformation im Kanton Zug (Anhang 3: Liste der zusätzlichen Anmerkungen des kantonalen Rechts, § 33) | Geoinformationsverordnung, GeoIV-ZG | 2013-01-01 | 2013-01-01 ([ZG 31/183](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2111/pdf_file)) |
