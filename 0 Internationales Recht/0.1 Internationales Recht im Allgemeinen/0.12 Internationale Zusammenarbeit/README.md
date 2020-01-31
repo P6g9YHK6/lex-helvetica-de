@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [0.122](0.122%20Bilaterale%20Vertr%C3%A4ge%20mit%20der%20EU/) | Bilaterale Verträge mit der EU | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.122%20Bilaterale%20Vertr%C3%A4ge%20mit%20der%20EU/0.122.1%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20Weitergeltung%20der%20Abkommen%E2%80%A6%20%282020%29.md">0.122.1</a> Notenaustausch vom 28./30. Januar 2020 zwischen der Schweiz und der Europäischen Union betreffend die Weitergeltung der Abkommen zwischen der Schweiz und der Europäischen Union für das Vereinigte Königreich während des Übergangszeitraums nach dessen Austritt aus der Europäischen Union am 31. Januar 2020</details> |
 
 ## Erlasse
 
