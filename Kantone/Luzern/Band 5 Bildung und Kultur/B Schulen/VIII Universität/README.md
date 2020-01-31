@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 65](https://img.shields.io/badge/Erlasse-65-A3261F)
+![Erlasse: 66](https://img.shields.io/badge/Erlasse-66-A3261F)
 
 ## Erlasse
 
@@ -73,3 +73,4 @@
 | [545d](545d%20Reglement%20%C3%BCber%20das%20Weiterbildungsangebot%20%C2%ABMAS%20in%20Effective%20Leadership%C2%BB%2C%20%C2%ABCAS%20in%20Decision%20Making%E2%80%A6.md) | Reglement über das Weiterbildungsangebot «MAS in Effective Leadership», «CAS in Decision Making and Leadership», «CAS in Human Factors in Leadership» und «CAS in Information Management and Leadership» der Universität Luzern in Kooperation mit der Höheren Kaderausbildung der Armee |  | 2018-01-01 | 2018-01-01 ([LU 2017-122](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2235/pdf_file)) |
 | [546a](546a%20Reglement%20%C3%BCber%20das%20Weiterbildungsangebot%20CAS%20%C2%ABPalliative%20Care%C2%BB%20der%20Universit%C3%A4t%20Luzern%E2%80%A6.md) | Reglement über das Weiterbildungsangebot CAS «Palliative Care» der Universität Luzern und des Luzerner Kantonsspitals |  | 2019-01-01 | 2019-07-01 ([LU 2019-033](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2376/pdf_file)) |
 | [546b](546b%20Studien-%20und%20Pr%C3%BCfungsordnung%20f%C3%BCr%20den%20Masterstudiengang%20%C2%ABMaster%20of%20Science%20in%20Health%20Sciences%C2%BB%E2%80%A6.md) | Studien- und Prüfungsordnung für den Masterstudiengang «Master of Science in Health Sciences» des Departements für Gesundheitswissenschaften und Medizin der Universität Luzern |  | 2019-08-01 | 2019-08-01 ([LU 2019-032](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2375/pdf_file)) |
+| [546c](546c%20Studien-%20und%20Pr%C3%BCfungsordnung%20f%C3%BCr%20den%20Joint%20Degree%20Masterstudiengang%20in%20Humanmedizin%20%C2%ABJoint%20Medical%E2%80%A6.md) | Studien- und Prüfungsordnung für den Joint Degree Masterstudiengang in Humanmedizin «Joint Medical Master» am Departement Gesundheitswissenschaften und Medizin der Universität Luzern und an der Medizinischen Fakultät der Universität Zürich |  | 2020-02-01 | 2020-02-01 ([LU 2019-077](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2420/pdf_file)) |
