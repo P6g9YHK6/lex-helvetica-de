@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [413.201](413.201%20Verordnung%20des%20Erziehungsrates%20%C3%BCber%20Aufnahme%2C%20Promotionen%E2%80%A6%20%28Promotions-%20und%20Maturit%C3%A4tsverordnung%29.md) | Verordnung des Erziehungsrates über Aufnahme, Promotionen und Zeugnisse der Schülerinnen und Schüler der Maturitätsschule sowie über die Maturitätsprüfungen an der Kantonsschule Schaffhausen | Promotions- und Maturitätsverordnung | 2005-08-01 | 2018-08-01 |
+| [413.201](413.201%20Verordnung%20des%20Erziehungsrates%20%C3%BCber%20Aufnahme%2C%20Promotionen%E2%80%A6%20%28Promotions-%20und%20Maturit%C3%A4tsverordnung%29.md) | Verordnung des Erziehungsrates über Aufnahme, Promotionen und Zeugnisse der Schülerinnen und Schüler der Maturitätsschule sowie über die Maturitätsprüfungen an der Kantonsschule Schaffhausen | Promotions- und Maturitätsverordnung | 2005-08-01 | 2020-02-01 |
