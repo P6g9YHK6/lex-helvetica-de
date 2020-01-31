@@ -4,7 +4,7 @@ nr: "VIII A/1/1"
 title: "Gesetz über das Gesundheitswesen"
 short: "Gesundheitsgesetz, GesG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-A.1.1"
-version_date: "2019-07-01"
+version_date: "2020-02-01"
 type: "Gesetz"
 adopted: "2007-05-06"
 in_force_since: "1997-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gesundheitsgesetz, GesG)
 
-Vom 06.05.2007 (Stand 01.07.2019)
+Vom 06.05.2007 (Stand 01.02.2020)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -293,7 +293,7 @@ Vom 06.05.2007 (Stand 01.07.2019)
 
 - a. Spitäler, psychiatrische Kliniken und Rehabilitationskliniken;
 - b. Heime, in denen Menschen regelmässig gepflegt werden;
-- c. Einrichtungen zur ambulanten Gesundheitsversorgung, einschliesslich der spitalexternen Krankenpflege, ab einer durch den Regierungsrat zu bestimmenden Grösse;
+- c. Organisationen der Hilfe und Pflege zu Hause;
 - d. Rettungsdienste;
 - e. medizinische Labors;
 - f. Forschungseinrichtungen.
@@ -301,6 +301,8 @@ Vom 06.05.2007 (Stand 01.07.2019)
 <sup>2</sup> Von der Bewilligung ausgenommen sind eigene Angebote des Kantons sowie vom Kanton beauftragte Einrichtungen.
 
 <sup>3</sup> Die Bewilligung wird erteilt, wenn die medizinische Betreuung sichergestellt ist, die Räumlichkeiten und Einrichtungen zweckmässig sind und eine einwandfreie Betriebsführung gewährleistet ist.
+
+<sup>3a</sup> Der Betrieb bezeichnet pro Fachbereich eine fachverantwortliche Person, welche über eine Bewilligung zur Berufsausübung in eigener fachlicher Verantwortung verfügt. Sie übernimmt die fachliche Verantwortung und Aufsicht für die ihr unterstellten Personen. Die Bestimmungen von Artikel 30a und Artikel 31 gelten sinngemäss.
 
 <sup>4</sup> Mit der Bewilligung kann die Auflage verbunden werden, dass sich die Einrichtung im Rahmen ihrer Möglichkeiten für die beruflichen Aus-, Fort- und Weiterbildungen zur Verfügung stellt.
 
@@ -316,15 +318,20 @@ Vom 06.05.2007 (Stand 01.07.2019)
 
 <sup>2</sup> Der Regierungsrat kann Organisations- und Qualitätsvorschriften für sämtliche bewilligungspflichtigen Einrichtungen erlassen; er kann Vorschriften von Fachorganisationen für verbindlich erklären.
 
+#### Art. 24a Auskündigung <a id="art-24a"></a>
+
+<sup>1</sup> Die Verwendung von Bezeichnungen oder Begriffsteilen wie Spital, Klinik und dergleichen ist den bewilligten Einrichtungen vorbehalten.
+
 ## 5. Berufe im Gesundheitswesen
 
 ### 5.1. Berufsausübungsbewilligung
 
 #### Art. 25 Bewilligungspflicht <a id="art-25"></a>
 
-<sup>1</sup> Einer Bewilligung des Departements bedarf, wer bei privatwirtschaftlicher Berufsausübung in eigener fachlicher Verantwortung (Art. 29 Abs. 1):
+<sup>1</sup> Einer Bewilligung des Departements bedarf, wer in eigener fachlicher Verantwortung (Art. 29 Abs. 1):
 
-- a. den Titel eines medizinischen Berufes gemäss Artikel 26 verwendet;
+- a. …
+- a1. Krankheiten, Verletzungen oder sonstige Störungen der psychischen und physischen Gesundheit feststellt, behandelt oder diesen vorbeugt;
 - b. medizinische Leistungen zu Lasten der Sozialversicherung erbringt;
 - c. Heilmittel abgibt, deren Abgabe nach Bundesrecht bewilligungspflichtig ist;
 - d. Methoden anwendet, die das Einführen von Instrumenten in den Körper bedingen;
@@ -333,13 +340,7 @@ Vom 06.05.2007 (Stand 01.07.2019)
 - g. Geburtshilfe ausübt;
 - h. übertragbare, die Allgemeinheit gefährdende Krankheiten feststellt oder behandelt.
 
-<sup>2</sup> Wer sonst ausserhalb einer Einrichtung gemäss Artikel 23 eine Tätigkeit gemäss Absatz 1 Buchstaben b–h ausübt, bedarf hierfür einer Bewilligung des Departementes, wenn:
-
-- a. die Ausübung des betreffenden Berufes einen Hochschulabschluss auf Lizentiats- oder Masterstufe voraussetzt und
-- b. die Tätigkeit länger als ein Jahr dauert.
-- c. …
-
-<sup>3</sup> Tätigkeiten gemäss Absatz 2 von bis zu einem Jahr sind vorgängig der zuständigen kantonalen Verwaltungsbehörde zu melden.
+<sup>2–3</sup> …
 
 #### Art. 26 Bewilligungspflichtige Gesundheitsberufe <a id="art-26"></a>
 
@@ -351,53 +352,62 @@ Vom 06.05.2007 (Stand 01.07.2019)
 
 [^art_26-1]: GS [VIII A/3/1](https://gesetze.gl.ch/data/VIII-A.3.1/de)
 
-#### Art. 27 Bewilligungsvoraussetzungen im Allgemeinen <a id="art-27"></a>
+#### Art. 27 Erteilung, Einschränkung und Entzug der Bewilligung <a id="art-27"></a>
 
-<sup>1</sup> Die Erteilung einer Berufsausübungsbewilligung setzt nebst der Erfüllung der fachlichen Anforderungen voraus, dass die gesuchstellende Person
+<sup>1</sup> Die Erteilung einer Berufsausübungsbewilligung setzt nebst der Erfüllung der fachlichen Anforderungen voraus, dass die gesuchstellende Person:
 
-- a. handlungsfähig ist;
-- b. einen guten Leumund hat;
-- c. nicht an einer körperlichen oder geistigen Krankheit leidet, die ihr die Berufsausübung verunmöglicht;
-- d. über eine geeignete Infrastruktur und
+- a. …
+- b. vertrauenswürdig ist;
+- c. physisch und psychisch Gewähr für eine einwandfreie Berufsausübung bietet; und
+- d. …
 - e. über ausreichende Kenntnisse der deutschen Sprache verfügt.
 
-<sup>2</sup> Die Bewilligung kann mit Bedingungen und Auflagen verbunden werden. Namentlich kann sie zeitlich, örtlich oder fachlich beschränkt werden.
+<sup>2</sup> Die Bewilligung kann mit Einschränkungen fachlicher, zeitlicher oder räumlicher Art oder mit Auflagen verbunden werden.
 
-<sup>3</sup> Berufsausübungsbewilligungen gemäss dieser Bestimmung und deren Entzüge gemäss Artikel 39 werden im Amtsblatt veröffentlicht.
+<sup>2a</sup> Sie wird entzogen, wenn die Voraussetzungen nach Absatz 1 nicht mehr erfüllt sind oder nachträglich Tatsachen festgestellt werden, aufgrund derer sie hätte verweigert werden müssen.
 
-#### Art. 28 Bewilligungsvoraussetzungen bei universitären Medizinalberufen und beim Psychotherapieberuf <a id="art-28"></a>
+<sup>3</sup> …
 
-<sup>1</sup> Die Bewilligung zur Ausübung eines universitären Medizinalberufes oder des Psychotherapieberufes wird unter den Voraussetzungen des eidgenössischen Medizinalberufegesetzes respektive des eidgenössischen Psychologieberufegesetzes erteilt, sofern die gesuchstellende Person im Besitze des Schweizer Bürgerrechts oder des Niederlassungsrechts in der Schweiz ist.
-
-<sup>2</sup> Ausländern ohne Niederlassungsrecht in der Schweiz kann unter den gleichen fachlichen Voraussetzungen die Berufsausübungsbewilligung erteilt werden, wenn die Gesundheitsversorgung nicht durch Inhaber von Bewilligungen gemäss Absatz 1 sichergestellt werden kann. Vorbehalten bleiben weitergehende Bewilligungsansprüche aufgrund von Bundesrecht oder Staatsvertragsrecht.
-
-<sup>3</sup> Das Departement kann bei Vorliegen besonderer Umstände Ausnahmebewilligungen erteilen.
+#### Art. 28 … <a id="art-28"></a>
 
 ### 5.2. Berufsausübung
 
-#### Art. 29 Privatwirtschaftliche Berufsausübung in eigener fachlicher Verantwortung; Stellvertretung <a id="art-29"></a>
+#### Art. 29 Berufsausübung in eigener fachlicher Verantwortung; Stellvertretung <a id="art-29"></a>
 
-<sup>1</sup> Privatwirtschaftlich in eigener fachlicher Verantwortung übt den Beruf aus, wer einer privaten Erwerbstätigkeit nachgeht, ohne einer weisungsbefugten Aufsicht unterstellt zu sein.
+<sup>1</sup> In eigener fachlicher Verantwortung tätig sind Personen, die keiner fachlichen Aufsicht unterstehen.
 
-<sup>2</sup> Personen gemäss Absatz 1 haben die bewilligte Tätigkeit persönlich und grundsätzlich unmittelbar am Patienten auszuüben. Sie dürfen nur solche Tätigkeiten ausüben, für die sie die Bewilligung erhalten haben und nur jene Verrichtungen übertragen, zu deren Ausführung sie selbst berechtigt sind und die nicht ihre persönliche Berufsausübung erfordern.
+<sup>2</sup> …
 
 <sup>3</sup> Bei Abwesenheit, Krankheit, Unfall oder Tod ist vorübergehend eine Stellvertretung zulässig, sofern der Schutz der Patienten gewährleistet ist. Die Stellvertretung ist vorgängig der zuständigen kantonalen Verwaltungsbehörde zu melden.
 
 #### Art. 30 … <a id="art-30"></a>
 
-#### Art. 31 Pflichten im Allgemeinen <a id="art-31"></a>
+#### Art. 30a Übernahme der fachlichen Verantwortung und Aufsicht <a id="art-30a"></a>
 
-<sup>1</sup> Inhaber einer Berufsausübungsbewilligung sind verpflichtet,
+<sup>1</sup> Wer über eine Bewilligung zur Berufsausübung in eigener fachlicher Verantwortung verfügt, kann die fachliche Verantwortung und Aufsicht für Personen, die in derselben Einrichtung tätig sind und demselben Beruf angehören, übernehmen.
 
-- a. ihren Beruf sorgfältig und den berufsethischen Richtlinien entsprechend auszuüben;
+<sup>2</sup> Der Bewilligungsinhaber hat sicherzustellen, dass die unter Aufsicht tätigen Personen über ihrem Tätigkeitsgebiet entsprechende fachliche Qualifikationen verfügen.
+
+<sup>3</sup> Die Übernahme der fachlichen Verantwortung und Aufsicht hat der Bewilligungsinhaber vorgängig gegenüber der zuständigen kantonalen Verwaltungsbehörde zu bestätigen.
+
+<sup>4</sup> Der Bewilligungsinhaber ist gegenüber der zuständigen kantonalen Verwaltungsbehörde über die Personen, für welche er die fachliche Verantwortung und Aufsicht übernommen hat, auskunftspflichtig.
+
+#### Art. 31 Berufspflichten <a id="art-31"></a>
+
+<sup>1</sup> Bewilligungsinhaber sind verpflichtet:
+
+- a. ihren Beruf sorgfältig sowie gewissenhaft auszuüben und sich an die Grenzen der Kompetenzen, die sie im Rahmen ihrer Aus-, Weiter- und Fortbildung erworben haben, zu halten;
 - b. die Aufzeichnungspflicht gemäss Artikel 32 zu erfüllen;
-- c. die erforderliche Weiter- und Fortbildung zu betreiben;
-- d. nach Massgabe der Artikel 40 ff. die Rechte der Patienten zu achten;
-- e. sich an die Grenzen ihrer Kompetenzen zu halten.
+- c. ihre beruflichen Kenntnisse, Fähigkeiten und Fertigkeiten im Interesse der Qualitätssicherung durch lebenslange Fortbildung zu vertiefen, zu erweitern und zu verbessern;
+- d. die Rechte der Patienten zu achten;
+- e. …
+- f. nur Werbung zu machen, die objektiv ist, dem öffentlichen Bedürfnis entspricht und weder irreführend noch aufdringlich ist;
+- g. über eine ausreichende Berufshaftpflichtversicherung zu verfügen, es sei denn, die Ausübung ihrer Tätigkeit unterliegt dem Staatshaftungsrecht;
+- h. bei der Zusammenarbeit mit Angehörigen anderer Gesundheitsberufe ausschliesslich die Interessen der Patienten zu wahren und unabhängig von finanziellen Vorteilen zu handeln.
 
-#### Art. 31a Berufspflichten gemäss Medizinal- und Psychologieberufegesetz; Anwendung auf die Berufsausübung gemäss Artikel 25 Absatz 2 <a id="art-31a"></a>
+<sup>2</sup> Die Pflichten nach Absatz 1 gelten sinngemäss auch für Personen, die unter fachlicher Verantwortung und Aufsicht eines Bewilligungsinhabers tätig sind. Der Bewilligungsinhaber ist verpflichtet, für die Einhaltung dieser Pflichten durch die unter seiner fachlichen Verantwortung und Aufsicht tätigen Personen zu sorgen.
 
-<sup>1</sup> Die Bestimmungen der eidgenössischen Gesetzgebung über die Berufspflichten bleiben vorbehalten. Sie gelangen sinngemäss auch für jene Personen zur Anwendung, die ihren Beruf gemäss Artikel 25 Absatz 2 ausüben.
+#### Art. 31a … <a id="art-31a"></a>
 
 #### Art. 32 Aufzeichnungspflicht <a id="art-32"></a>
 
@@ -423,7 +433,7 @@ Vom 06.05.2007 (Stand 01.07.2019)
 
 #### Art. 34 Notfalldienst <a id="art-34"></a>
 
-<sup>1</sup> Die im Kanton tätigen Ärztinnen und Ärzte sowie Zahnärztinnen und Zahnärzte gemäss Artikel 25 Absatz 1 sind grundsätzlich zum Notfalldienst verpflichtet. Ausgenommen davon sind Ärztinnen und Ärzte, die in einer Einrichtung gemäss Artikel 23 Absatz 1 Buchstabe a tätig sind.
+<sup>1</sup> Die im Kanton tätigen Ärztinnen und Ärzte sowie Zahnärztinnen und Zahnärzte sind zum Notfalldienst verpflichtet. Ausgenommen davon sind Ärztinnen und Ärzte, die in einer Einrichtung gemäss Artikel 23 Absatz 1 Buchstabe a tätig sind.
 
 <sup>2</sup> Die Pflichtigen sorgen gemeinsam für eine zweckmässige Organisation des Notfalldienstes; sie können Ausnahmen von der Notfalldienstpflicht vorsehen.
 
@@ -478,7 +488,9 @@ Vom 06.05.2007 (Stand 01.07.2019)
 
 <sup>1</sup> Der Regierungsrat kann Vorschriften über die hygienischen Anforderungen an gewerbsmässige Körper- und Schönheitspflege, an die Ausübung nicht bewilligungspflichtiger Berufe des Gesundheitswesens und ähnliche Tätigkeiten erlassen.
 
-### 5.3. Erlöschen der Bewilligung, Bewilligungsentzug und Berufsausübungsverbot
+<sup>2</sup> Personen, die einen Beruf der gewerbsmässigen Körper- und Schönheitspflege oder einen nicht bewilligungspflichten Beruf des Gesundheitswesens ausüben, dürfen keine irreführenden oder unwahren Auskündigungen machen. Insbesondere dürfen sie keine Titel oder Berufsbezeichnungen verwenden, die zu Täuschung über ihre Ausbildung oder ihre Kompetenzen Anlass geben können.
+
+### 5.3. Erlöschen der Bewilligung, Disziplinarmassnahmen und Tätigkeitsverbot
 
 #### Art. 38 Erlöschen der Berufsausübungsbewilligung <a id="art-38"></a>
 
@@ -486,18 +498,25 @@ Vom 06.05.2007 (Stand 01.07.2019)
 
 <sup>2</sup> Stellt ein Bewilligungsinhaber seine Tätigkeit ganz oder vorübergehend ein, hat er dies dem Departement zu melden.
 
-#### Art. 39 Voraussetzungen des Bewilligungsentzugs und des Berufsausübungsverbots <a id="art-39"></a>
+#### Art. 39 … <a id="art-39"></a>
 
-<sup>1</sup> Das Departement kann eine Berufsausübungsbewilligung entziehen oder jemandem eine nicht bewilligungspflichtige Heiltätigkeit untersagen, wenn
+#### Art. 39a Disziplinarmassnahmen <a id="art-39a"></a>
 
-- a. die zur Erteilung einer Berufsausübungsbewilligung notwendigen Voraussetzungen weggefallen sind oder nachträglich Verweigerungsgründe bekannt werden;
-- b. die betreffende Person durch ihre Tätigkeit die öffentliche Gesundheit gefährdet;
-- c. die persönliche Vertrauenswürdigkeit zur Ausübung des betreffenden Berufes fehlt oder verloren gegangen ist;
-- d. schwerwiegende Verstösse gegen dieses Gesetz vorliegen;
-- e. schwerwiegende Verstösse gegen andere Gesetze vorliegen, soweit die Gesundheit der Patienten davon betroffen ist;
-- f. wiederholte missbräuchliche Rechnungsstellung vorliegt.
+<sup>1</sup> Bei Verletzung der Berufspflichten, der Vorschriften dieses Gesetzes oder der Ausführungsbestimmungen zu diesem Gesetz kann das Departement:
 
-<sup>2</sup> Der Regierungsrat regelt die Einzelheiten.
+- a. eine Verwarnung aussprechen;
+- b. einen Verweis erteilen;
+- c. eine Busse bis 20 000 Franken aussprechen;
+- d. die Berufsausübung für längstens sechs Jahre befristet verbieten; oder
+- e. die Berufsausübung definitiv verbieten.
+
+<sup>2</sup> Eine Busse kann zusätzlich zu einem Berufsausübungsverbot angeordnet werden.
+
+<sup>3</sup> Nötigenfalls kann das Departement die Berufsausübung während des Disziplinarverfahrens einschränken, mit Auflagen versehen oder verbieten.
+
+#### Art. 39b Verbot oder Einschränkung von nicht bewilligungspflichtigen Tätigkeiten <a id="art-39b"></a>
+
+<sup>1</sup> Sofern durch die Ausübung von Tätigkeiten nach Artikel 37 Absatz 1 eine allgemeine Gesundheitsgefährdung entsteht, kann das Departement die Ausübung der entsprechenden Tätigkeit verbieten oder einschränken.
 
 ## 6. Rechtsstellung der Patienten
 
@@ -659,13 +678,19 @@ Vom 06.05.2007 (Stand 01.07.2019)
 
 ## 9. Schlussbestimmungen
 
-### Art. 61 Busse <a id="art-61"></a>
+### Art. 61 Strafbestimmungen <a id="art-61"></a>
 
-<sup>1</sup> Wer vorsätzlich oder fahrlässig
+<sup>1</sup> Mit Busse wird bestraft, wer:
 
-- a. eine nach diesem Gesetz bewilligungspflichtige Tätigkeit ohne Bewilligung ausübt, ein Berufsausübungsverbot missachtet oder dabei Hilfe leistet;
-- b. als Inhaber einer nach diesem Gesetz ausgestellten Bewilligung seine Befugnisse überschreitet oder gegen seine beruflichen Pflichten verstösst oder
-- c. sonstwie den gesundheitspolizeilichen Vorschriften dieses Gesetzes oder zugehöriger Ausführungserlasse zuwiderhandelt wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft.
+- a. eine nach diesem Gesetz bewilligungspflichtige Tätigkeit oder einen bewilligungspflichtigen Betrieb ohne Bewilligung oder aufgrund einer durch unwahre Angaben erwirkten Bewilligung ausübt beziehungsweise betreibt;
+- b.–c. …
+- d. für eine nach diesem Gesetz bewilligungspflichtige Tätigkeit oder einen bewilligungspflichtigen Betrieb wirbt, ohne dass die entsprechende Berufsausübungs- beziehungsweise Betriebsbewilligung vorliegt;
+- e. eine nicht bewilligungspflichtige Tätigkeit nach Artikel 37 Absatz 1 in einer Weise bekannt macht, die zu Täuschungen Anlass geben könnte;
+- f. eine Tätigkeit des Gesundheitswesens unter Missachtung eines Verbots oder einer Einschränkung ausübt.
+
+<sup>2</sup> In Fällen, in denen Verfehlungen eines Betriebs keiner natürlichen Person innerhalb des Betriebs zugerechnet werden können, ist subsidiär der Betrieb strafbar.
+
+<sup>3</sup> Versuch und Gehilfenschaft sind strafbar.
 
 ### Art. 62 Gebühren <a id="art-62"></a>
 
@@ -837,3 +862,52 @@ SBE X/4 212
 | 05.05.2019 | 01.07.2019 | Art. 34b Abs. 4 | eingefügt | SBE 2019 17 |
 | 05.05.2019 | 01.07.2019 | Titel 9. | geändert | SBE 2019 17 |
 | 05.05.2019 | 01.07.2019 | Art. 63 Abs. 5 | geändert | SBE 2019 17 |
+| 05.05.2019 | 01.02.2020 | Art. 23 Abs. 1, c. | geändert | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 23 Abs. 3a | eingefügt | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 24a | eingefügt | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 25 Abs. 1 | geändert | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 25 Abs. 1, a. | aufgehoben | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 25 Abs. 1, a1. | eingefügt | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 25 Abs. 2 | aufgehoben | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 25 Abs. 3 | aufgehoben | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 27 | Sachüberschrift geänd. | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 27 Abs. 1 | geändert | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 27 Abs. 1, a. | aufgehoben | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 27 Abs. 1, b. | geändert | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 27 Abs. 1, c. | geändert | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 27 Abs. 1, d. | aufgehoben | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 27 Abs. 2 | geändert | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 27 Abs. 2a | eingefügt | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 27 Abs. 3 | aufgehoben | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 28 | aufgehoben | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 29 | Sachüberschrift geänd. | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 29 Abs. 1 | geändert | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 29 Abs. 2 | aufgehoben | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 30a | eingefügt | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 31 | Sachüberschrift geänd. | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 31 Abs. 1 | geändert | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 31 Abs. 1, a. | geändert | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 31 Abs. 1, c. | geändert | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 31 Abs. 1, d. | geändert | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 31 Abs. 1, e. | aufgehoben | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 31 Abs. 1, f. | eingefügt | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 31 Abs. 1, g. | eingefügt | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 31 Abs. 1, h. | eingefügt | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 31 Abs. 2 | eingefügt | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 31a | aufgehoben | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 34 Abs. 1 | geändert | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 37 Abs. 2 | eingefügt | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Titel 5.3. | geändert | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 39 | aufgehoben | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 39a | eingefügt | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 39b | eingefügt | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 61 | Sachüberschrift geänd. | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 61 Abs. 1 | geändert | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 61 Abs. 1, a. | geändert | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 61 Abs. 1, b. | aufgehoben | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 61 Abs. 1, c. | aufgehoben | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 61 Abs. 1, d. | eingefügt | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 61 Abs. 1, e. | eingefügt | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 61 Abs. 1, f. | eingefügt | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 61 Abs. 2 | eingefügt | SBE 2020 01 |
+| 05.05.2019 | 01.02.2020 | Art. 61 Abs. 3 | eingefügt | SBE 2020 01 |
