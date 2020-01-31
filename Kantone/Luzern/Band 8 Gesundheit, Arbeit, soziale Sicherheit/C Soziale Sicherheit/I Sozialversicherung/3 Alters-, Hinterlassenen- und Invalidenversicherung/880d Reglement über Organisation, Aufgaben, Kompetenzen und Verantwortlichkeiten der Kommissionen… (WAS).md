@@ -3,7 +3,7 @@ canton: "LU"
 nr: "880d"
 title: "Reglement über Organisation, Aufgaben, Kompetenzen und Verantwortlichkeiten der Kommissionen des Verwaltungsrates des Sozialversicherungszentrums (WAS)"
 link: "https://srl.lu.ch/app/de/texts_of_law/880d"
-version_date: "2019-01-01"
+version_date: "2020-02-01"
 type: "Reglement"
 adopted: "2019-03-18"
 in_force_since: "2019-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Reglement über Organisation, Aufgaben, Kompetenzen und Verantwortlichkeiten der Kommissionen des Verwaltungsrates des Sozialversicherungszentrums (WAS)
 
-vom 18.03.2019 (Stand 01.01.2019)
+vom 18.03.2019 (Stand 01.02.2020)
 
 Der Verwaltungsrat des Sozialversicherungszentrums (WAS) des Kantons Luzern,
 
@@ -43,8 +43,8 @@ beschliesst:
 
 <sup>2</sup> Der Verwaltungsrat sieht folgende ständigen Kommissionen vor:
 
-- a. Finanz- und Anlagekommission,
-- b. Riskmanagement.
+- a. Finanzen und Riskmanagement,
+- b. Informatik, Personal und Changemanagement.
 
 <sup>3</sup> Der Verwaltungsrat kann weitere ständige Kommissionen bestellen.
 
@@ -72,7 +72,7 @@ beschliesst:
 
 <sup>2</sup> Sie beraten die Geschäfte vor, machen oder veranlassen die notwendigen Abklärungen, erstatten dem Verwaltungsrat Bericht und geben Empfehlungen ab oder stellen Antrag.
 
-<sup>3</sup> Die Finanzkommission hat insbesondere die Budgets, Jahresrechnungen und Jahresberichte gemäss § 7 Absatz 2 SoVZG vorzuberaten.
+<sup>3</sup> Die Kommission Finanzen und Riskmanagement hat insbesondere die Budgets, Jahresrechnungen und Jahresberichte gemäss § 7 Absatz 2 SoVZG vorzuberaten.
 
 [^art_5-1]: SRL Nr. [880](https://srl.lu.ch/data/880/de)
 
@@ -132,3 +132,6 @@ G 2019-015
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 18.03.2019 | 01.01.2019 | Erlass | Erstfassung | G 2019-015 |
+| 06.02.2020 | 01.02.2020 | § 3 Abs. 2, a. | geändert | G 2020-016 |
+| 06.02.2020 | 01.02.2020 | § 3 Abs. 2, b. | geändert | G 2020-016 |
+| 06.02.2020 | 01.02.2020 | § 5 Abs. 3 | geändert | G 2020-016 |
