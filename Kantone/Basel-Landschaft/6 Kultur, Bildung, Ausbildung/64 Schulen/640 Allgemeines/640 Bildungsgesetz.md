@@ -3,7 +3,7 @@ canton: "BL"
 nr: "640"
 title: "Bildungsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/640"
-version_date: "2019-10-01"
+version_date: "2020-02-01"
 type: "Gesetz"
 adopted: "2002-06-06"
 in_force_since: "2005-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Bildungsgesetz
 
-Vom 06.06.2002 (Stand 01.10.2019)
+Vom 06.06.2002 (Stand 01.02.2020)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -634,6 +634,34 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 - d. Er bildet auf der Grundlage eines Vertrages mit den Kantonen Aargau, Basel-Stadt und Solothurn Lehrerinnen und Lehrer aus.
 
 <sup>2</sup> Der Kanton kann weitere Hochschul- und Fachhochschulverträge abschliessen und selber zusätzliche Fachhochschulen führen.
+
+#### § 53a Akkreditierung sowie Bezeichnungs- und Titelschutz im Hochschulbereich <a id="art-53a"></a>
+
+<sup>1</sup> Institutionen des Hochschulbereichs, die über einen Standort oder einen Sitz im Kanton Basel-Landschaft verfügen, müssen gemäss Bundesgesetzgebung akkreditiert sein.
+
+<sup>2</sup> Als Institutionen des Hochschulbereichs gelten die Bezeichnungen gemäss Art. 62 Abs. 1 des Bundesgesetzes vom 30. September 2011[^art_53a-1] über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich (Hochschulförderungs- und -koordinationsgesetz, HFKG) sowie insbesondere die folgenden, namentlich genannten und davon abgeleiteten Bezeichnungen in einer Landessprache oder in einer anderen Sprache:
+
+- a. Hochschule,
+- b. Akademie,
+- c. Technikum,
+- d. Fakultät.
+
+<sup>3</sup> Die Bezeichnung Akademie wird ohne Akkreditierung zugelassen, wenn aus einer Ergänzung klar hervorgeht, dass es sich bei der so bezeichneten Institution eindeutig nicht um eine Einrichtung handelt, an der akademische Grade erworben werden können.
+
+<sup>4</sup> Die Titel der Absolventinnen und Absolventen von Institutionen des Hochschulbereichs gemäss Abs. 2 sind geschützt.
+
+[^art_53a-1]: [SR 414.20](https://db.clex.ch/link/Bund/414.20/de)
+
+#### § 53b Strafbestimmungen <a id="art-53b"></a>
+
+<sup>1</sup> Wer ohne Akkreditierung gemäss § 53a Abs. 1 als Bildungsanbieter für eine Institution oder eine Aktivität eine Bezeichnung gemäss § 53a Abs. 2 verwendet, wird bestraft:
+
+- a. mit Busse bis zu CHF 200‘000.– bei Vorsatz;
+- b. mit Busse bis zu CHF 100‘000.– bei Fahrlässigkeit.
+
+<sup>2</sup> Wer ohne Akkreditierung gemäss § 53a Abs. 1 als Bildungsanbieter einen Bachelor, einen Master, einen Doktor- oder Professorentitel verleiht, wird mit Busse bis zu CHF 100‘000.– bestraft.
+
+<sup>3</sup> Nicht bestraft gemäss Abs. 1 und 2 wird, wer bis spätestens 1 Jahr nach Inkrafttreten dieses Paragrafen ein Akkreditierungsgesuch gemäss Bundesgesetzgebung gestellt hat und solange dieses nicht rechtskräftig abgelehnt worden ist.
 
 ### 2.11 Erwachsenenbildung
 
@@ -1489,7 +1517,7 @@ Fundstelle: GS 34.0637
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6461)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6508)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1668,3 +1696,6 @@ Fundstelle: GS 34.0637
 | 17.05.2018 | 01.08.2018 | Anhang 1 | Inhalt geändert | GS 2018.055 |
 | 13.12.2018 | 01.10.2019 | § 98 Abs. 3 | geändert | GS 2019.015 |
 | 13.12.2018 | 01.10.2019 | Anhang 1 | Inhalt geändert | GS 2019.015 |
+| 31.10.2019 | 01.02.2020 | § 53a | eingefügt | GS 2020.002 |
+| 31.10.2019 | 01.02.2020 | § 53b | eingefügt | GS 2020.002 |
+| 31.10.2019 | 01.02.2020 | Anhang 1 | Inhalt geändert | GS 2020.002 |
