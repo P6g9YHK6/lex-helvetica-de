@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 66](https://img.shields.io/badge/Erlasse-66-A3261F)
+![Erlasse: 67](https://img.shields.io/badge/Erlasse-67-A3261F)
 
 ## Erlasse
 
@@ -74,3 +74,4 @@
 | [546a](546a%20Reglement%20%C3%BCber%20das%20Weiterbildungsangebot%20CAS%20%C2%ABPalliative%20Care%C2%BB%20der%20Universit%C3%A4t%20Luzern%E2%80%A6.md) | Reglement über das Weiterbildungsangebot CAS «Palliative Care» der Universität Luzern und des Luzerner Kantonsspitals |  | 2019-01-01 | 2019-07-01 ([LU 2019-033](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2376/pdf_file)) |
 | [546b](546b%20Studien-%20und%20Pr%C3%BCfungsordnung%20f%C3%BCr%20den%20Masterstudiengang%20%C2%ABMaster%20of%20Science%20in%20Health%20Sciences%C2%BB%E2%80%A6.md) | Studien- und Prüfungsordnung für den Masterstudiengang «Master of Science in Health Sciences» des Departements für Gesundheitswissenschaften und Medizin der Universität Luzern |  | 2019-08-01 | 2019-08-01 ([LU 2019-032](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2375/pdf_file)) |
 | [546c](546c%20Studien-%20und%20Pr%C3%BCfungsordnung%20f%C3%BCr%20den%20Joint%20Degree%20Masterstudiengang%20in%20Humanmedizin%20%C2%ABJoint%20Medical%E2%80%A6.md) | Studien- und Prüfungsordnung für den Joint Degree Masterstudiengang in Humanmedizin «Joint Medical Master» am Departement Gesundheitswissenschaften und Medizin der Universität Luzern und an der Medizinischen Fakultät der Universität Zürich |  | 2020-02-01 | 2020-02-01 ([LU 2019-077](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2420/pdf_file)) |
+| [546d](546d%20Verordnung%20%C3%BCber%20die%20Zuteilung%20der%20Studienpl%C3%A4tze%20im%20Masterstudiengang%20Joint%20Medical%20Master%E2%80%A6.md) | Verordnung über die Zuteilung der Studienplätze im Masterstudiengang Joint Medical Master der Universitäten Luzern und Zürich |  | 2020-02-01 | 2020-02-01 ([LU 2020-006](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2426/pdf_file)) |
