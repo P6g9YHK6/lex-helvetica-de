@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [706.111](706.111%20Planungsfinanzierungsverordnung%20%28PFV%29.md) | Planungsfinanzierungsverordnung | PFV | 2006-01-01 | 2019-04-01 ([BE 19-012](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3343/pdf_file)) |
+| [706.111](706.111%20Planungsfinanzierungsverordnung%20%28PFV%29.md) | Planungsfinanzierungsverordnung | PFV | 2006-01-01 | 2020-02-01 ([BE 20-005](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3519/pdf_file)) |
