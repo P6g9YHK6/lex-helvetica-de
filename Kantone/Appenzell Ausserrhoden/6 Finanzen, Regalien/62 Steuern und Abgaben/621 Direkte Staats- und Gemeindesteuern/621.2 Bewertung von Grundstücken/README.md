@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [621.21](621.21%20Verordnung%20%C3%BCber%20die%20amtlichen%20Grundst%C3%BCcksch%C3%A4tzungen%20%28GSV%29.md) | Verordnung über die amtlichen Grundstückschätzungen | GSV | 1984-01-03 | 2011-01-01 |
+| [621.21](621.21%20Verordnung%20%C3%BCber%20die%20amtlichen%20Grundst%C3%BCcksch%C3%A4tzungen%20%28GSV%29.md) | Verordnung über die amtlichen Grundstückschätzungen | GSV | 1984-01-03 | 2020-02-14 |
