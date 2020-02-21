@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [521.1](521.1%20Verordnung%20%C3%BCber%20die%20Milit%C3%A4rverwaltung.md) | Verordnung über die Militärverwaltung |  | 2004-01-01 | 2007-01-01 ([ZG 28/205](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/210/pdf_file)) |
+| [521.1](521.1%20Verordnung%20%C3%BCber%20die%20Milit%C3%A4rverwaltung.md) | Verordnung über die Militärverwaltung |  | 2004-01-01 | 2020-02-22 ([ZG 2020/007](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2732/pdf_file)) |
 | [521.4](521.4%20Verordnung%20%C3%BCber%20den%20Wehrpflichtersatz%20%28WPEV-ZG%29.md) | Verordnung über den Wehrpflichtersatz | WPEV-ZG | 2004-01-01 | 2010-01-01 ([ZG 30/92](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/562/pdf_file)) |
 | [521.811](521.811%20Verordnung%20%C3%BCber%20den%20zugerischen%20Winkelriedfonds.md) | Verordnung über den zugerischen Winkelriedfonds |  | 2000-01-01 | 2019-01-01 ([ZG 2018/047](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2609/pdf_file)) |
