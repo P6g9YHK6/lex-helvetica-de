@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII C/11/1/1"
 title: "Verordnung zum Strassengesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-C.11.1.1"
-version_date: "2006-05-07"
+version_date: "2020-03-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum Strassengesetz
 
-Vom 21.03.2006 (Stand 07.05.2006)
+Vom 21.03.2006 (Stand 01.03.2020)
 
 Der Regierungsrat,
 
@@ -38,6 +38,21 @@ verordnet:
 - e. Vollzug der Fried- und Abschrankungspflicht bei Kantonsstrassen (Art. 77 Gesetz);
 - f. Entscheide betreffend Abstände für Bäume und Sträucher und betreffend Beseitigung sowie Ersatzvornahme beim Zurückschneiden (Art. 79 Abs. 2, 3 und 4 Gesetz);
 - g. Bekanntgabe von Massnahmen zum Schutze der Strassen und des Verkehrs und Zustimmung zur Durchführung der Schutzmassnahmen durch die Betroffenen (Art. 81 Abs. 2 Gesetz).
+
+## Art. 2a Strassenverzeichnisse <a id="art-2a"></a>
+
+<sup>1</sup> Die Strassenverzeichnisse von Kanton und Gemeinden haben mindestens folgende Angaben zu enthalten:
+
+- a. Bezeichnung Kategorie;
+- b. Streckenbezeichnung oder Strassenname;
+- c. Länge des Strassenstücks;
+- d. planliche Darstellung.
+
+<sup>2</sup> Kanton und Gemeinden führen ihre Verzeichnisse laufend nach.
+
+<sup>3</sup> Die planliche Darstellung ist in elektronischer Form als Geodienst zu veröffentlichen.
+
+<sup>4</sup> Die für die Strassen mit landwirtschaftlicher Hauptnutzung Verantwortlichen melden der Abteilung Landwirtschaft zusätzlich Breite, Durchschnittssteigung und Belagsart.
 
 ## Art. 3 Inkrafttreten <a id="art-3"></a>
 
