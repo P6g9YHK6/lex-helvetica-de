@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
@@ -18,3 +18,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [812.1](812.1%20Einf%C3%BChrungsgesetz%20zum%20Vollzug%20der%20eidgen%C3%B6ssischen%20Umweltschutzgesetzgebung%20und%20weiterer%E2%80%A6%20%28EG%20USG%29.md) | Einführungsgesetz zum Vollzug der eidgenössischen Umweltschutzgesetzgebung und weiterer Erlasse | EG USG | 2018-01-01 | 2018-01-01 ([SO GS 2017, 34](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1189/pdf_file)) |
+| [812.2](812.2%20Biosicherheitsverordnung%20%28BioSV%29.md) | Biosicherheitsverordnung | BioSV | 2020-03-01 | 2020-03-01 |
