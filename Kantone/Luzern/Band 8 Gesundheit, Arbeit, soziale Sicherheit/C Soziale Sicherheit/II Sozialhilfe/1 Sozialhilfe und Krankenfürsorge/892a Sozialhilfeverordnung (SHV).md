@@ -4,7 +4,7 @@ nr: "892a"
 title: "Sozialhilfeverordnung"
 short: "SHV"
 link: "https://srl.lu.ch/app/de/texts_of_law/892a"
-version_date: "2017-01-01"
+version_date: "2020-03-01"
 type: "Verordnung"
 adopted: "2015-11-24"
 in_force_since: "2005-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (SHV)
 
-vom 24.11.2015 (Stand 01.01.2017)
+vom 24.11.2015 (Stand 01.03.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -286,19 +286,28 @@ beschliesst:
 
 #### § 29 Einkommensgrenze <a id="art-29"></a>
 
-<sup>1</sup> Kein Anspruch auf Bevorschussung besteht, wenn das massgebende Einkommen
+<sup>1</sup> Der Anspruch auf Bevorschussung reduziert sich gemäss § 29a Absatz 1, wenn das massgebende Einkommen
 
 - a. des Elternteils, in dessen Haushalt das unterhaltsberechtigte Kind lebt, 33 000 Franken pro Jahr übersteigt oder
-- b. des eingetragenen Partners oder der eingetragenen Partnerin oder des Stiefelternteils, in dessen Haushalt das unterhaltsberechtigte Kind lebt, 50 000 Franken pro Jahr übersteigt oder
-- c. des Partners oder der Partnerin eines stabilen Konkubinats und des Elternteils, in deren Haushalt das unterhaltsberechtigte Kind lebt, gesamthaft 50 000 Franken pro Jahr übersteigt.
+- b. des eingetragenen Partners oder der eingetragenen Partnerin oder des Stiefelternteils und des Elternteils, in deren Haushalt das unterhaltsberechtigte Kind lebt, 50 000 Franken pro Jahr übersteigt oder
+- c. des Partners oder der Partnerin eines stabilen Konkubinats und des Elternteils, in deren Haushalt das unterhaltsberechtigte Kind lebt, gesamthaft 50 000 Franken pro Jahr übersteigt oder
+- d. des volljährigen Kindes 16 800 Franken pro Jahr übersteigt.
 
-<sup>2</sup> Für jedes Kind, das vom Elternteil, vom eingetragenen Partner oder von der eingetragenen Partnerin, vom Partner oder von der Partnerin eines stabilen Konkubinats oder vom Stiefelternteil unterhalten wird, erhöhen sich die in Absatz 1 festgesetzten Einkommensgrenzen um 10 000 Franken pro Jahr.
+<sup>2</sup> …
 
-<sup>3</sup> Zur Bestimmung des massgebenden Einkommens im Sinn von Absatz 1 ist vom Reineinkommen nach dem Steuergesetz vom 22. November 1999[^art_29-1] auszugehen. Hinzuzuzählen sind 20 Prozent des Reinvermögens nach dem Steuergesetz. Massgebend ist die letzte Steuerveranlagung. Bevorschusste Unterhaltsbeiträge sind abzuziehen.
+<sup>3</sup> Massgebend sind die Steuerwerte der letzten rechtskräftigen Steuerveranlagung gemäss Steuergesetz vom 22. November 1999[^art_29-1].
 
 <sup>4</sup> Weichen die tatsächlichen Verhältnisse bei der Einreichung des Gesuchs oder während der Bevorschussung um mehr als 15 Prozent vom massgebenden Einkommen gemäss der letzten Steuerveranlagung ab, werden die tatsächlichen Verhältnisse berücksichtigt.
 
-[^art_29-1]: SRL Nr. [620](https://srl.lu.ch/data/620/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+<sup>5</sup> Liegt bei volljährigen Kindern ab Beginn der Steuerperiode, in der sie volljährig geworden sind, noch keine rechtskräftige Steuerveranlagung vor, sind die tatsächlichen Verhältnisse zu berücksichtigen.
+
+[^art_29-1]: SRL Nr. [620](https://srl.lu.ch/data/620/de)
+
+#### § 29a Teilbevorschussung <a id="art-29a"></a>
+
+<sup>1</sup> Übersteigt das massgebende Einkommen die Einkommensgrenzen gemäss § 29, reduziert sich die Bevorschussung um mindestens 40 Prozent des massgebenden Einkommens über der anwendbaren Einkommensgrenze. Dieser Prozentsatz steigt für jeden Franken des massgebenden Einkommens über der Einkommensgrenze um 0,0015 Prozentpunkte an.
+
+<sup>2</sup> Liegt der Anspruch auf Bevorschussung unter 100 Franken pro Jahr und pro Kind, wird der Betrag nicht ausbezahlt.
 
 #### § 30 Kinder- und Ausbildungszulagen <a id="art-30"></a>
 
@@ -315,10 +324,10 @@ beschliesst:
 <sup>1</sup> Dem Gesuch sind folgende Unterlagen beizufügen:
 
 - a. ein Rechtstitel gemäss § 28,
-- b. der Schriftenempfangsschein,
-- c. die letzte Steuerveranlagung und das Doppel der letzten Steuererklärung des Elternteils, des Stiefelternteils, des eingetragenen Partners oder der eingetragenen Partnerin oder des Partners oder der Partnerin eines stabilen Konkubinats, in dessen oder deren Haushalt das unterhaltsberechtigte Kind lebt,
-- d. der aktuellste Lohnausweis des Elternteils, des Stiefelternteils, des eingetragenen Partners oder der eingetragenen Partnerin oder des Partners oder der Partnerin eines stabilen Konkubinats, in dessen oder deren Haushalt das unterhaltsberechtigte Kind lebt,
-- e. allfällige Unterlagen über das Einkommen und Vermögen des unterhaltsberechtigten Kindes,
+- b. …
+- c. die letzte Steuerveranlagung und das Doppel der letzten Steuererklärung sämtlicher Personen, deren Einkommen gemäss § 29 Absatz 1 bei der Berechnung des massgebenden Einkommens zu berücksichtigen sind,
+- d. die aktuellsten Lohnabrechnungen sämtlicher Personen, deren Einkommen gemäss § 29 Absatz 1 bei der Berechnung des massgebenden Einkommens zu berücksichtigen sind,
+- e. allfällige Unterlagen über das Einkommen und Vermögen des unterhaltsberechtigten minderjährigen Kindes,
 - f. eine Aufstellung über die nicht geleisteten Unterhaltsbeiträge,
 - g. die in § 33 genannten Unterlagen.
 
@@ -367,3 +376,15 @@ G 2015 273
 |---|---|---|---|---|
 | 24.11.2015 | 01.01.2016 | Erlass | Erstfassung | G 2015 273 |
 | 30.08.2016 | 01.01.2017 | § 3 Abs. 1 | geändert | G 2016-38 |
+| 11.02.2020 | 01.03.2020 | § 29 Abs. 1 | geändert | G 2020-009 |
+| 11.02.2020 | 01.03.2020 | § 29 Abs. 1, b. | geändert | G 2020-009 |
+| 11.02.2020 | 01.03.2020 | § 29 Abs. 1, c. | geändert | G 2020-009 |
+| 11.02.2020 | 01.03.2020 | § 29 Abs. 1, d. | eingefügt | G 2020-009 |
+| 11.02.2020 | 01.03.2020 | § 29 Abs. 2 | aufgehoben | G 2020-009 |
+| 11.02.2020 | 01.03.2020 | § 29 Abs. 3 | geändert | G 2020-009 |
+| 11.02.2020 | 01.03.2020 | § 29 Abs. 5 | eingefügt | G 2020-009 |
+| 11.02.2020 | 01.03.2020 | § 29a | eingefügt | G 2020-009 |
+| 11.02.2020 | 01.03.2020 | § 32 Abs. 1, b. | aufgehoben | G 2020-009 |
+| 11.02.2020 | 01.03.2020 | § 32 Abs. 1, c. | geändert | G 2020-009 |
+| 11.02.2020 | 01.03.2020 | § 32 Abs. 1, d. | geändert | G 2020-009 |
+| 11.02.2020 | 01.03.2020 | § 32 Abs. 1, e. | geändert | G 2020-009 |
