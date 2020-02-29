@@ -4,7 +4,7 @@ nr: "892"
 title: "Sozialhilfegesetz"
 short: "SHG"
 link: "https://srl.lu.ch/app/de/texts_of_law/892"
-version_date: "2016-01-01"
+version_date: "2020-03-01"
 type: "Gesetz"
 adopted: "2015-03-16"
 in_force_since: "2005-02-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (SHG)
 
-vom 16.03.2015 (Stand 01.01.2016)
+vom 16.03.2015 (Stand 01.03.2020)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -381,10 +381,10 @@ beschliesst:
 
 <sup>1</sup> Kein Anspruch auf Bevorschussung besteht, wenn
 
-- a. der Unterhalt des Kindes anderweitig gesichert ist,
+- a. der Unterhalt des Kindes anderweitig gesichert ist, wobei das Erwerbseinkommen des minderjährigen Kindes nicht als anderweitige Sicherung des Unterhalts gilt,
 - b. das Kind sich dauernd im Ausland aufhält,
 - c. die Eltern zusammenwohnen,
-- d. der Elternteil, der Stiefelternteil, der eingetragene Partner oder die eingetragene Partnerin oder der Partner oder die Partnerin eines stabilen Konkubinats, in deren Haushalt das Kind lebt, eine bestimmte Einkommensgrenze zuzüglich eines bestimmten Prozentsatzes des Vermögens überschreitet; der Regierungsrat legt das Nähere, insbesondere die Einkommensgrenze, das massgebende Vermögen und den Prozentsatz, durch Verordnung fest,
+- d. …
 - e. das Kind oder die gesetzliche Vertretung, welche die Bevorschussung geltend macht, die erforderlichen Auskünfte oder Unterlagen vorenthält.
 
 ### § 46 Umfang der Bevorschussung <a id="art-46"></a>
@@ -393,7 +393,22 @@ beschliesst:
 
 <sup>2</sup> Die Bevorschussung darf den Betrag der maximalen Waisenrente gemäss dem Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946[^art_46-1] nicht übersteigen.
 
+<sup>3</sup> Überschreitet das massgebende Einkommen gemäss § 46a eine bestimmte Grenze, reduziert sich die Bevorschussung gemäss den Absätzen 1 und 2 im Verhältnis der Höhe des massgebenden Einkommens zu dieser Grenze (Teilbevorschussung), bis der Anspruch ganz entfällt.
+
+<sup>4</sup> Bei minderjährigen Kindern ist für die Teilbevorschussung gemäss Absatz 3 das Einkommen des Elternteils, des Stiefelternteils, des eingetragenen Partners oder der eingetragenen Partnerin oder des Partners oder der Partnerin eines stabilen Konkubinats, in deren Haushalt das Kind lebt, zu berücksichtigen, bei volljährigen Kindern deren eigenes Einkommen.
+
+<sup>5</sup> Der Regierungsrat regelt das Nähere, insbesondere die Einkommensgrenzen, die Berechnung der Teilbevorschussung sowie den Ausschluss der Auszahlung von geringfügigen Beträgen, durch Verordnung.
+
 [^art_46-1]: SR [831.10](https://db.clex.ch/link/Bund/831.10/de)
+
+### § 46a Massgebendes Einkommen <a id="art-46a"></a>
+
+<sup>1</sup> Das für die Bevorschussung massgebende Einkommen errechnet sich nach den Bestimmungen des Gesetzes über die Verbilligung von Prämien der Krankenversicherung vom 24. Januar 1995[^art_46a-1] sowie der Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung vom 12. Dezember 1995[^art_46a-2]. Dies gilt auch für Personen, die an der Quelle besteuert werden.
+
+<sup>2</sup> Vom massgebenden Einkommen gemäss Absatz 1 sind die bevorschussten Unterhaltsbeiträge abzuziehen.
+
+[^art_46a-1]: SRL Nr. [866](https://srl.lu.ch/data/866/de)
+[^art_46a-2]: SRL Nr. [866a](https://srl.lu.ch/data/866a/de)
 
 ### § 47 Kostenpflicht <a id="art-47"></a>
 
@@ -434,6 +449,16 @@ beschliesst:
 <sup>2</sup> Hat der Gemeinderat die Befugnis zum Entscheid über die Ansprüche auf Alimentenhilfen an den Sozialdienst, an einen Gemeindeverband oder an einen Dritten delegiert, sind diese anzeigeberechtigt.
 
 [^art_52-1]: SR [311.0](https://db.clex.ch/link/Bund/311.0/de)
+
+### § 52a Prüfung und Ergänzung der Anmeldung <a id="art-52a"></a>
+
+<sup>1</sup> Die Einwohnergemeinde prüft das Gesuch um Bevorschussung auf Vollständigkeit. Sie kontrolliert und ergänzt die Personalien und trägt die zur Berechnung des Anspruchs notwendigen Steuerdaten ein. Zu diesem Zweck kann sie die erforderlichen Daten des Elternteils, in dessen Haushalt das minderjährige Kind lebt, oder die erforderlichen Daten des volljährigen Kindes von der kantonalen Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 2009[^art_52a-1] und von der Steuerdatenbank gemäss § 135 des Steuergesetzes vom 22. November 1999[^art_52a-2] beschaffen, sofern die betroffene Person schriftlich in die Datenbeschaffung einwilligt.
+
+<sup>2</sup> Zugriff auf die Einwohnerplattform und die Steuerdatenbank erhalten nur diejenigen Einwohnergemeinden, welche die Beschränkung der Zugriffsrechte in technischer, organisatorischer, personeller und administrativer Hinsicht gemäss § 7 des Gesetzes über den Schutz von Personendaten vom 2. Juli 1990[^art_52a-3] gewährleisten.
+
+[^art_52a-1]: SRL Nr. [25](https://srl.lu.ch/data/25/de)
+[^art_52a-2]: SRL Nr. [620](https://srl.lu.ch/data/620/de)
+[^art_52a-3]: SRL Nr. [38](https://srl.lu.ch/data/38/de)
 
 ## 8 Sozialhilfe für Personen aus dem Asylbereich
 
@@ -526,6 +551,10 @@ beschliesst:
 
 <sup>3</sup> Eine Kostenersatzpflicht der Heimatgemeinde gegenüber dem Kanton oder der Aufenthaltsgemeinde nach bisherigem Recht besteht nur, wenn ihm oder ihr für die bis zum 7. April 2017 entstandenen Kosten vor dem 8. April 2018 Rechnung gestellt wird.
 
+### § 62a Übergangsbestimmungen zur Änderung vom 2. Dezember 2019 <a id="art-62a"></a>
+
+<sup>1</sup> In Fällen, in denen die Änderung vom 2. Dezember 2019 im Zeitpunkt ihres Inkrafttretens zu einer Kürzung des Anspruchs auf Bevorschussung führen würde, wird der Anspruch während einer Übergangsfrist von einem Jahr ab Inkrafttreten dieser Änderung nach dem bisherigen Recht berechnet.
+
 ### § 63 Inkrafttreten <a id="art-63"></a>
 
 <sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^art_63-1]
@@ -542,3 +571,11 @@ K 2015 867 | G 2015 253
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 16.03.2015 | 01.01.2016 | Erlass | Erstfassung | K 2015 867 \| G 2015 253 |
+| 02.12.2019 | 01.03.2020 | § 45 Abs. 1, a. | geändert | G 2020-008 |
+| 02.12.2019 | 01.03.2020 | § 45 Abs. 1, d. | aufgehoben | G 2020-008 |
+| 02.12.2019 | 01.03.2020 | § 46 Abs. 3 | eingefügt | G 2020-008 |
+| 02.12.2019 | 01.03.2020 | § 46 Abs. 4 | eingefügt | G 2020-008 |
+| 02.12.2019 | 01.03.2020 | § 46 Abs. 5 | eingefügt | G 2020-008 |
+| 02.12.2019 | 01.03.2020 | § 46a | eingefügt | G 2020-008 |
+| 02.12.2019 | 01.03.2020 | § 52a | eingefügt | G 2020-008 |
+| 02.12.2019 | 01.03.2020 | § 62a | eingefügt | G 2020-008 |
