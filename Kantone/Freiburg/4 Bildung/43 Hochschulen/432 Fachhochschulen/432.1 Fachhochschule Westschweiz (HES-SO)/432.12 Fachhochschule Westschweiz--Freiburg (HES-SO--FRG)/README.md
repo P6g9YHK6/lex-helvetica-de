@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [432.12.1](432.12.1%20Gesetz%20%C3%BCber%20die%20Fachhochschule%20Westschweiz--Freiburg%20%28HES-SO--FRG%29.md) | Gesetz über die Fachhochschule Westschweiz//Freiburg | HES-SO//FRG | 2015-01-01 | 2015-01-01 ([FR 2014_049](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3989/pdf_file)) |
+| [432.12.10](432.12.10%20Erlasse%20der%20Organe%20der%20Fachhochschule%20Westschweiz%20Freiburg.md) | Erlasse der Organe der Fachhochschule Westschweiz Freiburg |  | 2020-03-01 | 2020-03-01 |
 | [432.12.11](432.12.11%20Reglement%20%C3%BCber%20die%20Organisation%20der%20Fachhochschule%20Westschweiz--Freiburg.md) | Reglement über die Organisation der Fachhochschule Westschweiz//Freiburg |  | 2015-09-01 | 2015-09-01 ([FR 2015_127](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4399/pdf_file)) |
 | [432.12.116](432.12.116%20Reglement%20%C3%BCber%20die%20Finanzverwaltung%20und%20die%20Rechnungslegungsstandards%20der%20Fachhochschule%E2%80%A6.md) | Reglement über die Finanzverwaltung und die Rechnungslegungsstandards der Fachhochschule Westschweiz//Freiburg |  | 2017-01-01 | 2017-01-01 |
 | [432.12.121](432.12.121%20Personalreglement%20der%20Fachhochschule%20Westschweiz--Freiburg.md) | Personalreglement der Fachhochschule Westschweiz//Freiburg |  | 2015-09-01 | 2015-09-01 |
