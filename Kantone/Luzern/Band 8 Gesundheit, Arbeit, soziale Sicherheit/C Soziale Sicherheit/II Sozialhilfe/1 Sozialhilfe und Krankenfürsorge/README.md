@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [892](892%20Sozialhilfegesetz%20%28SHG%29.md) | Sozialhilfegesetz | SHG | 2005-02-01 | 2016-01-01 ([LU 2015-84](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2021/pdf_file)) |
+| [892](892%20Sozialhilfegesetz%20%28SHG%29.md) | Sozialhilfegesetz | SHG | 2005-02-01 | 2020-03-01 ([LU 2020-008](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2428/pdf_file)) |
 | [893](893%20Reglement%20%C3%BCber%20den%20Unterst%C3%BCtzungsfonds%20f%C3%BCr%20Lungen-%20und%20Aidskranke.md) | Reglement über den Unterstützungsfonds für Lungen- und Aidskranke |  | 1997-01-01 | 2007-07-01 ([LU 2007-7](https://srl.lu.ch/api/de/change_documents/file_dictionaries/782/pdf_file)) |
 | [894](894%20Gesetz%20%C3%BCber%20soziale%20Einrichtungen%20%28SEG%29.md) | Gesetz über soziale Einrichtungen | SEG | 2003-01-01 | 2020-01-01 ([LU 2020-001](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2421/pdf_file)) |
 | [896](896%20Interkantonale%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%20%28IVSE%29.md) | Interkantonale Vereinbarung für soziale Einrichtungen | IVSE | 2006-01-01 | 2008-01-01 ([LU 2008-36](https://srl.lu.ch/api/de/change_documents/file_dictionaries/743/pdf_file)) |
