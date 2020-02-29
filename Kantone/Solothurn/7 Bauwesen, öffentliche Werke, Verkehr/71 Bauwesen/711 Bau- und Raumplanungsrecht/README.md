@@ -19,5 +19,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [711.1](711.1%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 1997-07-01 | 2018-07-01 ([SO GS 2018, 3](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1220/pdf_file)) |
-| [711.15](711.15%20Verordnung%20%C3%BCber%20Verfahrenskoordination%20und%20Umweltvertr%C3%A4glichkeitspr%C3%BCfung%20%28VVK%29.md) | Verordnung über Verfahrenskoordination und Umweltverträglichkeitsprüfung | VVK | 1994-01-01 | 2018-01-01 ([SO GS 2017, 45](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1190/pdf_file)) |
+| [711.15](711.15%20Verordnung%20%C3%BCber%20Verfahrenskoordination%20und%20Umweltvertr%C3%A4glichkeitspr%C3%BCfung%20%28VVK%29.md) | Verordnung über Verfahrenskoordination und Umweltverträglichkeitsprüfung | VVK | 1994-01-01 | 2020-03-01 ([SO GS 2019, 47](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1335/pdf_file)) |
 | [711.18](711.18%20Gesetz%20%C3%BCber%20den%20Ausgleich%20raumplanungsbedingter%20Vor-%20und%20Nachteile%20%28Planungsausgleichsgesetz%2C%20PAG%29.md) | Gesetz über den Ausgleich raumplanungsbedingter Vor- und Nachteile | Planungsausgleichsgesetz, PAG | 2018-07-01 | 2018-07-01 ([SO GS 2018, 3](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1220/pdf_file)) |
