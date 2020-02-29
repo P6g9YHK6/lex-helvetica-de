@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [431.51](431.51%20Verordnung%20%C3%BCber%20die%20Ausbildung%20und%20die%20Diplomierung%20in%20Erziehungsberatung-Schulpsychologie%20%28EBAV%29.md) | Verordnung über die Ausbildung und die Diplomierung in Erziehungsberatung-Schulpsychologie | EBAV | 2003-08-01 | 2003-08-01 |
+| [431.51](431.51%20Verordnung%20%C3%BCber%20die%20Ausbildung%20und%20die%20Diplomierung%20in%20Erziehungsberatung-Schulpsychologie%20%28EBAV%29.md) | Verordnung über die Ausbildung und die Diplomierung in Erziehungsberatung-Schulpsychologie | EBAV | 2003-08-01 | 2020-03-01 ([BE 20-015](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3533/pdf_file)) |
 | [431.511](431.511%20Pr%C3%BCfungsreglement%20f%C3%BCr%20den%20Erwerb%20des%20Diploms%20in%20Erziehungsberatung-Schulpsychologie.md) | Prüfungsreglement für den Erwerb des Diploms in Erziehungsberatung-Schulpsychologie |  | 2007-07-01 | 2007-07-01 |
