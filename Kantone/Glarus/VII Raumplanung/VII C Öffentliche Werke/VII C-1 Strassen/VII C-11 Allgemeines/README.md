@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [VII C/11/1](VII%20C-11-1%20Strassengesetz.md) | Strassengesetz |  | 2001-05-06 | 2018-07-01 ([GL SBE 2018 28](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/313/pdf_file)) |
-| [VII C/11/1/1](VII%20C-11-1-1%20Verordnung%20zum%20Strassengesetz.md) | Verordnung zum Strassengesetz |  | 2006-05-07 | 2006-05-07 |
+| [VII C/11/1/1](VII%20C-11-1-1%20Verordnung%20zum%20Strassengesetz.md) | Verordnung zum Strassengesetz |  | 2006-05-07 | 2020-03-01 ([GL SBE 2020 05](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/384/pdf_file)) |
 | [VII C/11/2](VII%20C-11-2%20Strassenverzeichnis%20Kantonsstrassen.md) | Strassenverzeichnis Kantonsstrassen |  | 1972-01-01 | 2019-06-15 ([GL SBE 2019 10](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/347/pdf_file)) |
 | [VII C/11/3](VII%20C-11-3%20Verordnung%20%C3%BCber%20das%20Plakat-%20und%20Reklamewesen%20an%20%C3%B6ffentlichen%20Strassen%20%28Reklameverordnung%29.md) | Verordnung über das Plakat- und Reklamewesen an öffentlichen Strassen | Reklameverordnung | 2003-07-01 | 2014-09-01 ([GL SBE 2014 53](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/133/pdf_file)) |
 | [VII C/11/3/1](VII%20C-11-3-1%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20Reklameverordnung.md) | Verordnung über den Vollzug der Reklameverordnung |  | 2006-05-07 | 2014-09-01 ([GL SBE 2014 27](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/107/pdf_file)) |
