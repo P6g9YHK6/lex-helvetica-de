@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [110.1](110.1%20Gesetz%20%C3%BCber%20die%20kantonale%20Statistik%20%28StatG%29.md) | Gesetz über die kantonale Statistik | StatG | 2006-05-01 | 2011-01-01 ([FR 2010_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/323/pdf_file)) |
+| [110.11](110.11%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20von%20statistischen%20Erhebungen%20des%20Kantons%20%28StatEV%29.md) | Verordnung über die Durchführung von statistischen Erhebungen des Kantons | StatEV | 2020-03-03 | 2020-03-03 ([FR 2020_025](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5937/pdf_file)) |
