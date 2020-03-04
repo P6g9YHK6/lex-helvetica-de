@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [431.1.111](431.1.111%20Reglement%20%C3%BCber%20die%20Zulassung%20an%20die%20Universit%C3%A4t%20Freiburg.md) | Reglement über die Zulassung an die Universität Freiburg |  | 2006-05-23 | 2006-05-23 |
 | [431.1.12](431.1.12%20Verordnung%20%C3%BCber%20Zulassungsbeschr%C3%A4nkungen%202020-21%20f%C3%BCr%20die%20Lehrerinnen-%20und%20Lehrerbildung%E2%80%A6.md) | Verordnung über Zulassungsbeschränkungen 2020/21 für die Lehrerinnen- und Lehrerbildung für die französischsprachige Abteilung der Sekundarstufe II |  | 2011-01-11 | 2020-01-14 ([FR 2020_006](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5849/pdf_file)) |
 | [431.1.13](431.1.13%20Verordnung%20%C3%BCber%20die%20Aufnahmekapazit%C3%A4t%20und%20den%20Eignungstest%20f%C3%BCr%20den%20Bachelor%20of%20Medicine%20%28BMed%29%E2%80%A6.md) | Verordnung über die Aufnahmekapazität und den Eignungstest für den Bachelor of Medicine (BMed) an der Universität Freiburg im akademischen Jahr 2019/20 |  | 2010-03-09 | 2020-03-03 ([FR 2020_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5933/pdf_file)) |
 | [431.1.14](431.1.14%20Verordnung%20%C3%BCber%20die%20Zulassung%20ausl%C3%A4ndischer%20Kandidatinnen%20und%20Kandidaten%20zum%20Medizinstudium%E2%80%A6.md) | Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2027/28 |  | 2010-12-01 | 2020-01-14 ([FR 2020_007](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5851/pdf_file)) |
