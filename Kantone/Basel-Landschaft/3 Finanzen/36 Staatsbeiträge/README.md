@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -32,3 +32,4 @@
 | [369.11](369.11%20Verordnung%20%C3%BCber%20den%20Swisslos%20Sportfonds.md) | Verordnung über den Swisslos Sportfonds |  | 2004-04-01 | 2020-01-01 ([BL 2020.010](https://bl.clex.ch/api/de/change_documents/file_dictionaries/622/pdf_file)) |
 | [369.12](369.12%20Verordnung%20%C3%BCber%20den%20Baselbieter%20Sportpreis%20und%20die%20Anerkennungs%E2%80%A6%20%28Sportpreisverordnung%29.md) | Verordnung über den Baselbieter Sportpreis und die Anerkennungs- und Förderpreise für den Leistungs-, Breiten-, Gesundheits- und Vereinssport | Sportpreisverordnung | 2004-04-01 | 2004-04-01 |
 | [369.14](369.14%20Verordnung%20%C3%BCber%20den%20Preis%20f%C3%BCr%20Baselbieter%20Freiwilligenarbeit%20im%20Sozialbereich.md) | Verordnung über den Preis für Baselbieter Freiwilligenarbeit im Sozialbereich |  | 2013-07-01 | 2014-05-01 ([BL 2014.040](https://bl.clex.ch/api/de/change_documents/file_dictionaries/44/pdf_file)) |
+| [360.11a](360.11a%20Notverordnung%20betreffend%20finanzielle%20Massnahmen%20zur%20Unterst%C3%BCtzung%E2%80%A6%20%28Corona-Notverordnung%20I%29.md) | Notverordnung betreffend finanzielle Massnahmen zur Unterstützung der Baselbieter Unternehmen | Corona-Notverordnung I | 2020-03-15 | 2020-03-15 |
