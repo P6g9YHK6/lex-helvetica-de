@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 49](https://img.shields.io/badge/Erlasse-49-A3261F)
+![Erlasse: 50](https://img.shields.io/badge/Erlasse-50-A3261F)
 
 ## Bereiche
 
@@ -13,4 +13,4 @@
 | [812](812%20Heilmittel/) | Heilmittel | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="812%20Heilmittel/812.1%20Heilmittelverordnung%20%28HMV%29.md">812.1</a> Heilmittelverordnung</details> |
 | [813](813%20Spit%C3%A4ler/) | Spitäler | <details><summary>28 Erlasse, Inhalt anzeigen</summary>📂 <a href="813%20Spit%C3%A4ler/813.1%20Kantonale%20Spit%C3%A4ler/">813.1</a> Kantonale Spitäler (22)<br>📂 <a href="813%20Spit%C3%A4ler/813.2%20Spitalplanung%20und%20-finanzierung/">813.2</a> Spitalplanung und -finanzierung (6)</details> |
 | [817](817%20Lebensmittel%20und%20Gebrauchsgegenst%C3%A4nde/) | Lebensmittel und Gebrauchsgegenstände | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="817%20Lebensmittel%20und%20Gebrauchsgegenst%C3%A4nde/817.1%20Vollzugsverordnung%20zur%20Lebensmittel-%20und%20Gebrauchsgegenst%C3%A4ndegesetzgebung%20%28VVLG%29.md">817.1</a> Vollzugsverordnung zur Lebensmittel- und Gebrauchsgegenständegesetzgebung</details> |
-| [818](818%20Krankheitsbek%C3%A4mpfung%20und%20Gesundheitsf%C3%B6rderung/) | Krankheitsbekämpfung und Gesundheitsförderung | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="818%20Krankheitsbek%C3%A4mpfung%20und%20Gesundheitsf%C3%B6rderung/818.1%20%C3%9Cbertragbare%20Krankheiten/">818.1</a> Übertragbare Krankheiten (1)<br>📂 <a href="818%20Krankheitsbek%C3%A4mpfung%20und%20Gesundheitsf%C3%B6rderung/818.2%20Gesundheitsf%C3%B6rderung%20und%20Pr%C3%A4vention/">818.2</a> Gesundheitsförderung und Prävention (2)<br>📂 <a href="818%20Krankheitsbek%C3%A4mpfung%20und%20Gesundheitsf%C3%B6rderung/818.4%20Krebsregister/">818.4</a> Krebsregister (1)<br>📂 <a href="818%20Krankheitsbek%C3%A4mpfung%20und%20Gesundheitsf%C3%B6rderung/818.6%20Bestattungswesen/">818.6</a> Bestattungswesen (1)</details> |
+| [818](818%20Krankheitsbek%C3%A4mpfung%20und%20Gesundheitsf%C3%B6rderung/) | Krankheitsbekämpfung und Gesundheitsförderung | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="818%20Krankheitsbek%C3%A4mpfung%20und%20Gesundheitsf%C3%B6rderung/818.1%20%C3%9Cbertragbare%20Krankheiten/">818.1</a> Übertragbare Krankheiten (2)<br>📂 <a href="818%20Krankheitsbek%C3%A4mpfung%20und%20Gesundheitsf%C3%B6rderung/818.2%20Gesundheitsf%C3%B6rderung%20und%20Pr%C3%A4vention/">818.2</a> Gesundheitsförderung und Prävention (2)<br>📂 <a href="818%20Krankheitsbek%C3%A4mpfung%20und%20Gesundheitsf%C3%B6rderung/818.4%20Krebsregister/">818.4</a> Krebsregister (1)<br>📂 <a href="818%20Krankheitsbek%C3%A4mpfung%20und%20Gesundheitsf%C3%B6rderung/818.6%20Bestattungswesen/">818.6</a> Bestattungswesen (1)</details> |
