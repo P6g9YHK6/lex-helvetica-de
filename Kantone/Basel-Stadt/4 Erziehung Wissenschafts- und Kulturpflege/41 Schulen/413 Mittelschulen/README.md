@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [413.001](413.001%20Verordnung%20%C3%BCber%20die%20Abschl%C3%BCsse%20an%20den%20weiterf%C3%BChrenden%20Schulen%20w%C3%A4hrend%E2%80%A6%20%28COVID-19-Abschlussverordnung%29.md) | Verordnung über die Abschlüsse an den weiterführenden Schulen während der Corona-Pandemie | COVID-19-Abschlussverordnung | 2020-03-16 | 2020-03-16 |
 | [413.620](413.620%20Verordnung%20%C3%BCber%20die%20Zeugnisse%2C%20die%20Promotionen%20und%20Remotionen%E2%80%A6%20%28Promotionsverordnung%20FMS%29.md) | Verordnung über die Zeugnisse, die Promotionen und Remotionen an der Fachmaturitätsschule Basel-Stadt | Promotionsverordnung FMS | 2005-08-15 | 2009-08-10 |
 | [413.630](413.630%20Verordnung%20%C3%BCber%20die%20Abschl%C3%BCsse%20an%20der%20Fachmaturit%C3%A4tsschule%20Basel-Stadt%20%28Abschlussverordnung%20FMS%29.md) | Verordnung über die Abschlüsse an der Fachmaturitätsschule Basel-Stadt | Abschlussverordnung FMS | 2005-08-15 | 2019-08-12 ([BS RS-BS45-0000000029](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/675/pdf_file)) |
 | [413.715](413.715%20Verordnung%20%C3%BCber%20die%20Zeugnisse%2C%20die%20Promotionen%20und%20Remotionen%E2%80%A6%20%28Promotionsverordnung%20WMS%29.md) | Verordnung über die Zeugnisse, die Promotionen und Remotionen an der Wirtschaftsmittelschule | Promotionsverordnung WMS | 2002-08-12 | 2015-08-17 |
