@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -18,3 +18,4 @@
 | [870.61](870.61%20Kantonsratsbeschluss%20%C3%BCber%20den%20Leistungsvertrag%20mit%20dem%20Hilfsverein%20f%C3%BCr%20Psychischkranke%20des%20Kantons%E2%80%A6.md) | Kantonsratsbeschluss über den Leistungsvertrag mit dem Hilfsverein für Psychischkranke des Kantons Luzern |  | 2002-04-18 | 2002-04-18 ([OW OGS 2002, 010 - ABl 2002, 492](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/410/pdf_file)) |
 | [870.7](870.7%20Gesetz%20%C3%BCber%20die%20familienerg%C3%A4nzende%20Kinderbetreuung.md) | Gesetz über die familienergänzende Kinderbetreuung |  | 2008-01-01 | 2017-01-01 ([OW OGS 2016, 035 - ABl 2016, 954](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4061/pdf_file)) |
 | [870.711](870.711%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Beitr%C3%A4ge%20in%20der%20familienerg%C3%A4nzenden%20Kinderbetreuung.md) | Ausführungsbestimmungen über die Beiträge in der familienergänzenden Kinderbetreuung |  | 2008-01-01 | 2018-01-01 ([OW OGS 2017, 045 - ABl 2017, 1353](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4158/pdf_file)) |
+| [870.714](870.714%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Umsetzung%20der%20Covid-19-Verordnung%20familienerg%C3%A4nzende%E2%80%A6.md) | Ausführungsbestimmungen über die Umsetzung der Covid-19-Verordnung familienergänzende Kinderbetreuung |  | 2020-03-17 | 2020-03-17 |
