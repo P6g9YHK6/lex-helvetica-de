@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Erlasse
 
@@ -38,3 +38,4 @@
 | [442.132.1](442.132.1%20Gesch%C3%A4ftsordnung%20der%20Stiftung%20Pro%20Helvetia%20%282011%29.md) | Geschäftsordnung vom 23. November 2011 der Stiftung Pro Helvetia |  | 2012-01-01 | 2012-01-01 ([AS 2011 5875](https://fedlex.data.admin.ch/eli/oc/2011/814)) |
 | [442.132.2](442.132.2%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20der%20Stiftung%20Pro%20Helvetia%20%282011%29.md) | Verordnung vom 23. November 2011 über Beiträge der Stiftung Pro Helvetia |  | 2012-01-01 | 2012-01-01 ([AS 2011 5883](https://fedlex.data.admin.ch/eli/oc/2011/815)) |
 | [442.132.3](442.132.3%20Verordnung%20des%20Stiftungsrates%20der%20Stiftung%20Pro%20Helvetia%E2%80%A6%20%28Personalverordnung%20Pro%20Helvetia%29.md) | Verordnung vom 27. Oktober 2011 des Stiftungsrates der Stiftung Pro Helvetia für das Personal der Stiftung Pro Helvetia (Personalverordnung Pro Helvetia) |  | 2012-01-01 | 2012-01-01 ([AS 2011 5629](https://fedlex.data.admin.ch/eli/oc/2011/790)) |
+| [442.15](442.15%20Verordnung%20%C3%BCber%20die%20Abfederung%20der%20wirtschaftlichen%20Auswirkungen%E2%80%A6%20%28COVID-Verordnung%20Kultur%29%20%282020-162%29.md) | Verordnung vom 20. März 2020 über die Abfederung der wirtschaftlichen Auswirkungen des Coronavirus (COVID-19) im Kultursektor (COVID-Verordnung Kultur) |  | 2020-03-21 | 2020-03-21 ([AS 2020 855](https://fedlex.data.admin.ch/eli/oc/2020/162)) |
