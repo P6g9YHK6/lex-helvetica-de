@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [161.116](161.116%20Verordnung%20der%20BK%20%C3%BCber%20die%20elektronische%20Stimmabgabe%20%28VEleS%29%20%282013%29.md) | Verordnung der BK vom 13. Dezember 2013 über die elektronische Stimmabgabe (VEleS) | VEleS | 2014-01-15 | 2018-07-01 ([AS 2018 2279](https://fedlex.data.admin.ch/eli/oc/2018/321)) |
 | [161.12](161.12%20Verordnung%20%C3%BCber%20die%20Sitzverteilung%20bei%20der%20Gesamterneuerung%20des%20Nationalrates%20%282017%29.md) | Verordnung vom 30. August 2017 über die Sitzverteilung bei der Gesamterneuerung des Nationalrates |  | 2018-01-01 | 2018-01-01 ([AS 2017 4259](https://fedlex.data.admin.ch/eli/oc/2017/501)) |
 | [161.15](161.15%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20das%20Parteienregister.md) | Verordnung der Bundesversammlung vom 13. Dezember 2002 über das Parteienregister |  | 2003-01-01 | 2003-01-01 ([AS 2002 4143](https://fedlex.data.admin.ch/eli/oc/2002/665)) |
+| [161.16](161.16%20Verordnung%20%C3%BCber%20den%20Fristenstillstand%20bei%20eidgen%C3%B6ssischen%20Volksbegehren.md) | Verordnung vom 20. März 2020 über den Fristenstillstand bei eidgenössischen Volksbegehren |  | 2020-03-21 | 2020-03-21 ([AS 2020 847](https://fedlex.data.admin.ch/eli/oc/2020/159)) |
