@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [821.40.21](821.40.21%20Verordnung%20%C3%BCber%20Massnahmen%20zur%20Bek%C3%A4mpfung%20des%20Coronavirus%20%28COVID-19%29.md) | Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) |  | 2020-03-16 | 2020-03-16 |
 | [821.40.31](821.40.31%20Verordnung%20%C3%BCber%20die%20vor%C3%BCbergehende%20Einstellung%20des%20Pr%C3%A4senzunterrichts%E2%80%A6%20%28COVID-19%29.md) | Verordnung über die vorübergehende Einstellung des Präsenzunterrichts an den Bildungseinrichtungen, die der EKSD, der VWD und der ILFD unterstehen, im Rahmen der Bekämpfung des Coronavirus (COVID-19) |  | 2020-03-16 | 2020-03-16 |
 | [821.40.41](821.40.41%20Verordnung%20%C3%BCber%20verl%C3%A4ngerte%20%C3%96ffnungszeiten%20der%20Lebensmittelgesch%C3%A4fte.md) | Verordnung über verlängerte Öffnungszeiten der Lebensmittelgeschäfte |  | 2020-03-20 | 2020-03-20 |
+| [821.40.51](821.40.51%20Verordnung%20%C3%BCber%20den%20Fristenstillstand%20bei%20den%20politischen%20Rechten.md) | Verordnung über den Fristenstillstand bei den politischen Rechten |  | 2020-03-21 | 2020-03-21 |
 | [821.40.61](821.40.61%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20infolge%20des%20Coronavirus%20%28WMV-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen infolge des Coronavirus | WMV-COVID-19 | 2020-03-13 | 2020-03-13 |
 | [821.40.71](821.40.71%20Verordnung%20zur%20Einschr%C3%A4nkung%20des%20Betriebs%20der%20familienerg%C3%A4nzenden%E2%80%A6%20%28COVID-19%2C%20FBV-COVID-19%29.md) | Verordnung zur Einschränkung des Betriebs der familienergänzenden Tagesbetreuungseinrichtungen im Rahmen der Bekämpfung des Coronavirus (COVID-19) | FBV-COVID-19 | 2020-03-16 | 2020-03-16 |
 | [821.40.82](821.40.82%20Verordnung%20%C3%BCber%20die%20Sistierung%20der%20Verzugszinsen%20auf%20den%20Akontozahlungen%20f%C3%BCr%20die%20Steuerperiode%202020.md) | Verordnung über die Sistierung der Verzugszinsen auf den Akontozahlungen für die Steuerperiode 2020 |  | 2020-01-01 | 2020-01-01 |
