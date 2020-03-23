@@ -3,30 +3,30 @@ sr: "121"
 title: "Bundesgesetz vom 25. September 2015 über den Nachrichtendienst (Nachrichtendienstgesetz, NDG) "
 short: "NDG"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/494"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20180301/de"
-version_date: "2018-03-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20200324/de"
+version_date: "2020-03-24"
 type: "Bundesgesetz"
 adopted: "2015-09-25"
 in_force_since: "2017-09-01"
-source_format: "doc"
+source_format: "xml"
 ---
 
-# Bundesgesetz <br>über den Nachrichtendienst
+# Bundesgesetz über den Nachrichtendienst
 
 (Nachrichtendienstgesetz, NDG)
 
-vom 25. September 2015*(Stand am 1. März 2018)*
+vom 25. September 2015 (Stand am 24. März 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Artikel 54 Absatz 1 und 173 Absatz 2 der Bundesverfassung[^preamble-1], <br>nach Einsicht in die Botschaft des Bundesrates vom 19. Februar 2014[^preamble-2],
+gestützt auf die Artikel 54 Absatz 1 und 173 Absatz 2 der Bundesverfassung[^preamble-1],<br>nach Einsicht in die Botschaft des Bundesrates vom 19. Februar 2014[^preamble-2],
 
 beschliesst:
 
-[^preamble-1]: SR 101
-[^preamble-2]: BBl 2014 2105
+[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: [BBl **2014** 2105](https://fedlex.data.admin.ch/eli/fga/2014/407)
 
-## 1. Kapitel: <br>Allgemeine Bestimmungen und Grundsätze der Informationsbeschaffung
+## 1. Kapitel: Allgemeine Bestimmungen und Grundsätze der Informationsbeschaffung
 
 ### Art. 1 Gegenstand <a id="art-1"></a>
 
@@ -84,18 +84,19 @@ Dieses Gesetz gilt für folgende Behörden und Personen:
 
 ## 2. Kapitel: Aufgaben und Zusammenarbeit des NDB
 
-### 1. Abschnitt: <br>Aufgaben, Schutz- und Sicherheitsmassnahmen sowie Bewaffnung
+### 1. Abschnitt: Aufgaben, Schutz- und Sicherheitsmassnahmen sowie Bewaffnung
 
 #### Art. 6 Aufgaben des NDB <a id="art-6"></a>
 
 <sup>1</sup> Die Informationsbeschaffung und -bearbeitung des NDB dient:
 
-- a. dem frühzeitigen Erkennen und Verhindern von Bedrohungen der inneren oder äusseren Sicherheit, die ausgehen von:
+  dem frühzeitigen Erkennen und Verhindern von Bedrohungen der inneren oder äusseren Sicherheit, die ausgehen von:
   - 1. Terrorismus,
   - 2. verbotenem Nachrichtendienst,
   - 3. der Weiterverbreitung nuklearer, biologischer oder chemischer Waffen, einschliesslich ihrer Trägersysteme, sowie aller zur Herstellung dieser Waffen notwendigen zivil und militärisch verwendbaren Güter und Technologien (NBC-Proliferation) oder dem illegalen Handel mit radioaktiven Substanzen, Kriegsmaterial und anderen Rüstungsgütern,
   - 4. Angriffen auf Informations-, Kommunikations-, Energie-, Transport- und weitere Infrastrukturen, die für das Funktionieren von Gesellschaft, Wirtschaft und Staat unerlässlich sind (kritische Infrastrukturen),
   - 5. gewalttätigem Extremismus;
+- a.
 - b. zur Feststellung, Beobachtung und Beurteilung von sicherheitspolitisch bedeutsamen Vorgängen im Ausland;
 - c. zur Wahrung der Handlungsfähigkeit der Schweiz;
 - d. zur Wahrung weiterer wichtiger Landesinteressen nach Artikel 3, wenn dafür ein konkreter Auftrag des Bundesrates vorliegt.
@@ -116,17 +117,18 @@ Dieses Gesetz gilt für folgende Behörden und Personen:
 
 <sup>1</sup> Der NDB trifft Massnahmen, um den Schutz und die Sicherheit seiner Mitarbeiterinnen und Mitarbeiter, seiner Einrichtungen und der von ihm bearbeiteten Daten zu gewährleisten. Er kann dazu:
 
-- a. in seinen Räumlichkeiten Taschen- und Personenkontrollen durchführen bei:
+  in seinen Räumlichkeiten Taschen- und Personenkontrollen durchführen bei:
   - 1. Mitarbeiterinnen und Mitarbeitern des NDB,
   - 2. befristet für den NDB tätigen Personen,
   - 3. Mitarbeiterinnen und Mitarbeitern von Unternehmen, die Dienstleistungen zugunsten des NDB in seinen Räumlichkeiten erbringen;
+- a.
 - b. Raumkontrollen in den Einrichtungen des NDB durchführen, um zu überprüfen, ob die Vorschriften zum Schutz klassifizierter Informationen eingehalten werden;
 - c. Archiv-, Tresor- und Lagerräume sowie die Zutrittszonen zu den Räumlichkeiten des NDB mit Bildübertragungs- und Bildaufzeichnungsgeräten überwachen;
-- d. in Räumlichkeiten, die von ihm genutzt werden, störende Fernmeldeanlagen nach Artikel 34 Absatz 1ter des Fernmeldegesetzes vom 30. April 1997[^art_7schutz-1] betreiben.
+- d. in Räumlichkeiten, die von ihm genutzt werden, störende Fernmeldeanlagen nach Artikel 34 Absatz 1<sup>ter</sup> des Fernmeldegesetzes vom 30. April 1997[^art_7-1] betreiben.
 
 <sup>2</sup> Der NDB betreibt ein gesichertes Computernetzwerk für seine Informationssysteme, die besonders gegen Zugriffe Unbefugter geschützt werden müssen.
 
-[^art_7schutz-1]: SR 784.10
+[^art_7-1]: [SR **784.10**](https://fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187)
 
 #### Art. 8 Bewaffnung <a id="art-8"></a>
 
@@ -204,7 +206,7 @@ Dieses Gesetz gilt für folgende Behörden und Personen:
 - b. für den NDB Dienstleistungen erbringen, die der Aufgabenerfüllung nach diesem Gesetz dienen;
 - c. den NDB bei der Beschaffung von Informationen unterstützen.
 
-<sup>2</sup> Der NDB kann menschliche Quellen für ihre Tätigkeit angemessen entschädigen. Sofern es für den Quellenschutz oder die weitere Informationsbeschaffung notwendig ist, gelten diese Entschädigungen weder als steuerbares Einkommen noch als Einkommen im Sinne des Bundesgesetzes vom 20. Dezember 1946[^art_15menschliche-1] über die Alters- und Hinterlassenenversicherung.
+<sup>2</sup> Der NDB kann menschliche Quellen für ihre Tätigkeit angemessen entschädigen. Sofern es für den Quellenschutz oder die weitere Informationsbeschaffung notwendig ist, gelten diese Entschädigungen weder als steuerbares Einkommen noch als Einkommen im Sinne des Bundesgesetzes vom 20. Dezember 1946[^art_15-1] über die Alters- und Hinterlassenenversicherung.
 
 <sup>3</sup> Der NDB trifft die notwendigen Massnahmen zum Schutz von Leib und Leben der menschlichen Quellen. Die Massnahmen können auch zugunsten von Personen getroffen werden, die den menschlichen Quellen nahestehen.
 
@@ -212,11 +214,11 @@ Dieses Gesetz gilt für folgende Behörden und Personen:
 
 <sup>5</sup> Die Massnahmen nach den Absätzen 3 und 4 sind auf den Zeitraum der konkreten Gefährdung begrenzt. Ausnahmsweise kann von einer zeitlichen Begrenzung abgesehen oder eine zeitlich begrenzte Massnahme in eine unbegrenzte umgewandelt werden, wenn die Risiken für die Betroffenen besonders gross sind und damit gerechnet werden muss, dass sie fortbestehen.
 
-[^art_15menschliche-1]: SR 831.10
+[^art_15-1]: [SR **831.10**](https://fedlex.data.admin.ch/eli/cc/63/837_843_843)
 
-#### Art. 16 Personen- und Sachfahndungsausschreibungen <a id="art-16"></a>
+#### Art. 16 Personen- undSachfahndungsausschreibungen <a id="art-16"></a>
 
-<sup>1</sup> Der NDB kann im automatisierten Polizeifahndungssystem nach Artikel 15 Absatz 1 des Bundesgesetzes vom 13. Juni 2008[^art_16personen-1] über die polizeilichen Informationssysteme des Bundes (BPI) sowie im nationalen Teil des Schengener Informationssystems nach Artikel 16 Absatz 2 BPI Personen und Fahrzeuge ausschreiben lassen.
+<sup>1</sup> Der NDB kann im automatisierten Polizeifahndungssystem nach Artikel 15 Absatz 1 des Bundesgesetzes vom 13. Juni 2008[^art_16-1] über die polizeilichen Informationssysteme des Bundes (BPI) sowie im nationalen Teil des Schengener Informationssystems nach Artikel 16 Absatz 2 BPI Personen und Fahrzeuge ausschreiben lassen.
 
 <sup>2</sup> Die Ausschreibung einer Person oder eines Fahrzeugs ist nur zulässig, wenn begründete Anhaltspunkte vorliegen, dass:
 
@@ -225,10 +227,10 @@ Dieses Gesetz gilt für folgende Behörden und Personen:
 - c. das Fahrzeug für eine anderweitige konkrete Bedrohung für die innere oder äussere Sicherheit nach Artikel 6 Absatz 1 Buchstabe a benutzt wird;
 - d. das Feststellen des Aufenthalts einer Person oder eines Fahrzeugs notwendig ist, um weitere wichtige Landesinteressen nach Artikel 3 zu wahren.
 
-<sup>3</sup> Die Ausschreibung darf nicht vorgenommen werden, um das Fahrzeug einer Drittperson zu überwachen, die einer der in den Artikeln 171–173 der Strafprozessordnung (StPO)[^art_16personen-2] genannten Berufsgruppen angehört.
+<sup>3</sup> Die Ausschreibung darf nicht vorgenommen werden, um das Fahrzeug einer Drittperson zu überwachen, die einer der in den Artikeln 171–173 der Strafprozessordnung (StPO)[^art_16-2] genannten Berufsgruppen angehört.
 
-[^art_16personen-1]: SR 361
-[^art_16personen-2]: SR 312.0
+[^art_16-1]: [SR **361**](https://fedlex.data.admin.ch/eli/cc/2008/698)
+[^art_16-2]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
 
 ### 2. Abschnitt: Legendierungen und Tarnidentitäten
 
@@ -275,7 +277,7 @@ Dieses Gesetz gilt für folgende Behörden und Personen:
 <sup>2</sup> Eine konkrete Bedrohung der inneren oder äusseren Sicherheit ist gegeben, wenn ein bedeutendes Rechtsgut wie Leib und Leben oder die Freiheit von Personen oder der Bestand und das Funktionieren des Staates betroffen ist und die Bedrohung ausgeht von:
 
 - a. terroristischen Aktivitäten im Sinne von Bestrebungen zur Beeinflussung oder Veränderung der staatlichen Ordnung, die durch Begehung oder Androhung von schweren Straftaten oder mit der Verbreitung von Furcht und Schrecken verwirklicht oder begünstigt werden sollen;
-- b. verbotenem Nachrichtendienst nach den Artikeln 272–274 und 301 des Strafgesetzbuchs (StGB)[^art_19auskunftspflicht-1] sowie den Artikeln 86 und 93 des Militärstrafgesetzes vom 13. Juni 1927[^art_19auskunftspflicht-2];
+- b. verbotenem Nachrichtendienst nach den Artikeln 272–274 und 301 des Strafgesetzbuchs (StGB)[^art_19-1] sowie den Artikeln 86 und 93 des Militärstrafgesetzes vom 13. Juni 1927[^art_19-2];
 - c. NBC-Proliferation oder illegalem Handel mit radioaktiven Substanzen, Kriegsmaterial und anderen Rüstungsgütern;
 - d. einem Angriff auf eine kritische Infrastruktur; oder
 - e. gewalttätig-extremistischen Aktivitäten im Sinne von Bestrebungen von Organisationen, welche die demokratischen und rechtsstaatlichen Grundlagen ablehnen und zum Erreichen ihrer Ziele Gewalttaten verüben, fördern oder befürworten.
@@ -284,11 +286,11 @@ Dieses Gesetz gilt für folgende Behörden und Personen:
 
 <sup>4</sup> Sie können unaufgefordert Meldung erstatten, wenn sie eine konkrete Bedrohung der inneren oder äusseren Sicherheit nach Absatz 2 feststellen.
 
-<sup>5</sup> Der Bundesrat bestimmt in einer Verordnung die Organisationen, die zu Auskünften verpflichtet sind; darunter fallen namentlich Organisationen des öffentlichen und privaten Rechts, die nicht der Bundesverwaltung angehören, soweit sie Erlasse oder erstinstanzliche Verfügungen im Sinne von Artikel 5 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^art_19auskunftspflicht-3] erlassen oder soweit sie ihnen übertragene Vollzugsaufgaben des Bundes erfüllen; ausgenommen sind Kantone.
+<sup>5</sup> Der Bundesrat bestimmt in einer Verordnung die Organisationen, die zu Auskünften verpflichtet sind; darunter fallen namentlich Organisationen des öffentlichen und privaten Rechts, die nicht der Bundesverwaltung angehören, soweit sie Erlasse oder erstinstanzliche Verfügungen im Sinne von Artikel 5 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^art_19-3] erlassen oder soweit sie ihnen übertragene Vollzugsaufgaben des Bundes erfüllen; ausgenommen sind Kantone.
 
-[^art_19auskunftspflicht-1]: SR 311.0
-[^art_19auskunftspflicht-2]: SR 321.0
-[^art_19auskunftspflicht-3]: SR 172.021
+[^art_19-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_19-2]: [SR **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
+[^art_19-3]: [SR **172.021**](https://fedlex.data.admin.ch/eli/cc/1969/737_757_755)
 
 #### Art. 20 Besondere Auskunfts- und Meldepflicht <a id="art-20"></a>
 
@@ -303,15 +305,16 @@ Dieses Gesetz gilt für folgende Behörden und Personen:
 - g. Behörden, die für den diplomatischen und konsularischen Verkehr zuständig sind;
 - h. Behörden, die für die Bewilligung des Verkehrs mit bestimmten Gütern zuständig sind;
 - i. Behörden, die für den Betrieb von Informatiksystemen zuständig sind;
-- j. Behörden, die zuständig sind für die Aufsicht über den Finanzmarkt und die Entgegennahme von Meldungen bei Verdacht auf Geldwäscherei in Fällen von Terrorfinanzierung und Finanzierung von NBC-Proliferationsaktivitäten nach Massgabe des Geldwäschereigesetzes vom 10. Oktober 1997[^art_20besondere-1].
+- j. Behörden, die zuständig sind für die Aufsicht über den Finanzmarkt und die Entgegennahme von Meldungen bei Verdacht auf Geldwäscherei in Fällen von Terrorfinanzierung und Finanzierung von NBC-Proliferationsaktivitäten nach Massgabe des Geldwäschereigesetzes vom 10. Oktober 1997[^art_20-1].
 
 <sup>2</sup> Die Behörden nach Absatz 1 sind verpflichtet, gegenüber Dritten über das Ersuchen und die allfällige Auskunft Stillschweigen zu bewahren. Ausgenommen ist die Information von vorgesetzten Stellen und Aufsichtsorganen.
 
-<sup>3</sup> Die Behörden nach Absatz 1 erstatten unaufgefordert Meldung, wenn sie eine konkrete und schwere Bedrohung der inneren oder äusseren Sicherheit feststellen.
+<sup>3</sup> Die Behörden nach Absatz 1 erstatten unaufgefordert Meldung, wenn sie eine konkrete und schwere Bedrohung der inneren oder äusseren Sicherheit feststellen.[^art_20-2]
 
 <sup>4</sup> Der Bundesrat legt in einer nicht öffentlichen Liste fest, welche Vorgänge und Feststellungen dem NDB unaufgefordert zu melden sind. Er umschreibt den Umfang der Meldepflicht und das Verfahren der Auskunftserteilung.
 
-[^art_20besondere-1]: SR 955.0
+[^art_20-1]: [SR **955.0**](https://fedlex.data.admin.ch/eli/cc/1998/892_892_892)
+[^art_20-2]: Die Berichtigung der RedK der BVers vom 12. März 2020, publiziert am 24. März 2020 betrifft nur den französischen Text ([AS **2020** 1057](https://fedlex.data.admin.ch/eli/oc/2020/187)).
 
 #### Art. 21 Berufsgeheimnis <a id="art-21"></a>
 
@@ -321,9 +324,9 @@ Bei Auskünften nach Artikel 19 oder 20 bleibt das gesetzlich geschützte Berufs
 
 <sup>1</sup> Bei Meinungsverschiedenheiten zwischen dem NDB und einer anderen Einheit der Bundesverwaltung über eine Auskunftspflicht nach Artikel 19 oder 20 entscheidet die jeweils gemeinsame Aufsichtsbehörde endgültig.
 
-<sup>2</sup> Bei Meinungsverschiedenheiten zwischen dem NDB und einer Organisation, einem Organ oder einer Behörde, die oder das nicht der Bundesverwaltung angehört, über eine Auskunftspflicht nach Artikel 19 oder 20 entscheidet das Bundesverwaltungsgericht nach Artikel 36*a* des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^art_22verfahren-1].
+<sup>2</sup> Bei Meinungsverschiedenheiten zwischen dem NDB und einer Organisation, einem Organ oder einer Behörde, die oder das nicht der Bundesverwaltung angehört, über eine Auskunftspflicht nach Artikel 19 oder 20 entscheidet das Bundesverwaltungsgericht nach Artikel 36*a* des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^art_22-1].
 
-[^art_22verfahren-1]: SR 173.32
+[^art_22-1]: [SR **173.32**](https://fedlex.data.admin.ch/eli/cc/2006/352)
 
 #### Art. 23 Meldungen und Auskünfte von Dritten <a id="art-23"></a>
 
@@ -348,10 +351,10 @@ Bei Auskünften nach Artikel 19 oder 20 bleibt das gesetzlich geschützte Berufs
 - a. von einer natürlichen oder juristischen Person, die gewerbsmässig Transporte durchführt oder Transportmittel zur Verfügung stellt oder vermittelt: Auskunft über eine von ihr erbrachte Leistung;
 - b. von privaten Betreiberinnen und Betreibern von Sicherheitsinfrastrukturen, insbesondere von Bildübertragungs- und Bildaufzeichnungsgeräten: die Herausgabe von Aufzeichnungen, einschliesslich Aufzeichnungen von Vorgängen auf öffentlichem Grund.
 
-<sup>2</sup> Der NDB kann ferner Auskünfte nach Artikel 15 des Bundesgesetzes vom 18. März 2016[^art_25besondere-1] betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF) einholen.[^art_25besondere-2]
+<sup>2</sup> Der NDB kann ferner Auskünfte nach Artikel 15 des Bundesgesetzes vom 18. März 2016[^art_25-1] betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF) einholen.[^art_25-2]
 
-[^art_25besondere-1]: SR 780.1
-[^art_25besondere-2]: Fassung gemäss Art. 46 Ziff. 2 des BG vom 18. März 2016 betreffend die Überwachung des Post- und Fernmeldeverkehrs, in Kraft seit 1. März 2018 (AS 2018 117; BBl 2013 2683).
+[^art_25-1]: [SR **780.1**](https://fedlex.data.admin.ch/eli/cc/2018/31)
+[^art_25-2]: Fassung gemäss Art. 46 Ziff. 2 des BG vom 18. März 2016 betreffend die Überwachung des Post- und Fernmeldeverkehrs, in Kraft seit 1. März 2018 ([AS **2018** 117](https://fedlex.data.admin.ch/eli/oc/2018/31); [BBl **2013** 2683](https://fedlex.data.admin.ch/eli/fga/2013/512)).
 
 ### 4. Abschnitt: Genehmigungspflichtige Beschaffungsmassnahmen
 
@@ -359,20 +362,21 @@ Bei Auskünften nach Artikel 19 oder 20 bleibt das gesetzlich geschützte Berufs
 
 <sup>1</sup> Die folgenden Beschaffungsmassnahmen sind genehmigungspflichtig:
 
-- a. [^art_26arten-1] Überwachungen des Postverkehrs und des Fernmeldeverkehrs und Verlangen von Randdaten des Postverkehrs und des Fernmeldeverkehrs gemäss BÜPF[^art_26arten-2];
-- abis. [^art_26arten-3] der Einsatz von besonderen technischen Geräten zur Überwachung des Fernmeldeverkehrs, um Übermittlungen zu erfassen oder eine Person oder Sache zu identifizieren oder deren Standort zu ermitteln, wenn Überwachungen nach Buchstabe a erfolglos geblieben sind, aussichtslos wären oder unverhältnismässig erschwert würden und die fernmelderechtlichen Bewilligungen für die besonderen technischen Geräte vorliegen;
+- a.[^art_26-1] Überwachungen des Postverkehrs und des Fernmeldeverkehrs und Verlangen von Randdaten des Postverkehrs und des Fernmeldeverkehrs gemäss BÜPF[^art_26-2];
+- a<sup>bis</sup>.[^art_26-3] der Einsatz von besonderen technischen Geräten zur Überwachung des Fernmeldeverkehrs, um Übermittlungen zu erfassen oder eine Person oder Sache zu identifizieren oder deren Standort zu ermitteln, wenn Überwachungen nach Buchstabe a erfolglos geblieben sind, aussichtslos wären oder unverhältnismässig erschwert würden und die fernmelderechtlichen Bewilligungen für die besonderen technischen Geräte vorliegen;
 - b. der Einsatz von Ortungsgeräten zur Feststellung des Standorts und der Bewegungen von Personen oder Sachen;
 - c. der Einsatz von Überwachungsgeräten, um das nicht öffentlich gesprochene Wort abzuhören oder aufzuzeichnen oder um Vorgänge an nicht öffentlichen oder nicht allgemein zugänglichen Orten zu beobachten oder aufzuzeichnen;
-- d. das Eindringen in Computersysteme und Computernetzwerke, um:
+  das Eindringen in Computersysteme und Computernetzwerke, um:
   - 1. dort vorhandene oder von dort aus übermittelte Informationen zu beschaffen,
   - 2. den Zugang zu Informationen zu stören, zu verhindern oder zu verlangsamen, falls die Computersysteme und Computernetzwerke für Angriffe auf kritische Infrastrukturen verwendet werden;
+- d.
 - e. das Durchsuchen von Räumlichkeiten, Fahrzeugen oder Behältnissen, um dort vorhandene Gegenstände oder Informationen oder von dort aus übermittelte Informationen zu beschaffen.
 
 <sup>2</sup> Die Massnahmen werden verdeckt durchgeführt; die betroffene Person wird darüber nicht in Kenntnis gesetzt.
 
-[^art_26arten-1]: Fassung gemäss Art. 46 Ziff. 2 des BG vom 18. März 2016 betreffend die Überwachung des Post- und Fernmeldeverkehrs, in Kraft seit 1. März 2018 (AS 2018 117; BBl 2013 2683).
-[^art_26arten-2]: SR 780.1
-[^art_26arten-3]: Eingefügt durch Art. 46 Ziff. 2 des BG vom 18. März 2016 betreffend die Überwachung des Post- und Fernmeldeverkehrs, in Kraft seit 1. März 2018 (AS 2018 117; BBl 2013 2683).
+[^art_26-1]: Fassung gemäss Art. 46 Ziff. 2 des BG vom 18. März 2016 betreffend die Überwachung des Post- und Fernmeldeverkehrs, in Kraft seit 1. März 2018 ([AS **2018** 117](https://fedlex.data.admin.ch/eli/oc/2018/31); [BBl **2013** 2683](https://fedlex.data.admin.ch/eli/fga/2013/512)).
+[^art_26-2]: [SR **780.1**](https://fedlex.data.admin.ch/eli/cc/2018/31)
+[^art_26-3]: Eingefügt durch Art. 46 Ziff. 2 des BG vom 18. März 2016 betreffend die Überwachung des Post- und Fernmeldeverkehrs, in Kraft seit 1. März 2018 ([AS **2018** 117](https://fedlex.data.admin.ch/eli/oc/2018/31); [BBl **2013** 2683](https://fedlex.data.admin.ch/eli/fga/2013/512)).
 
 #### Art. 27 Grundsatz <a id="art-27"></a>
 
@@ -390,9 +394,9 @@ Bei Auskünften nach Artikel 19 oder 20 bleibt das gesetzlich geschützte Berufs
 
 <sup>1</sup> Der NDB kann auch gegenüber einer Drittperson eine genehmigungspflichtige Beschaffungsmassnahme anordnen, wenn begründete Anhaltspunkte vorliegen, dass die Person, über die Informationen beschafft werden sollen, Räumlichkeiten, Fahrzeuge oder Behältnisse der Drittperson oder deren Postadressen, Fernmeldeanschlüsse, Computersysteme oder Computernetzwerke benutzt, um Informationen zu übermitteln, zu empfangen oder aufzubewahren.
 
-<sup>2</sup> Die Massnahme darf nicht angeordnet werden, wenn die Drittperson einer der in den Artikeln 171–173 StPO[^art_28anordnung-1] genannten Berufsgruppen angehört.
+<sup>2</sup> Die Massnahme darf nicht angeordnet werden, wenn die Drittperson einer der in den Artikeln 171–173 StPO[^art_28-1] genannten Berufsgruppen angehört.
 
-[^art_28anordnung-1]: SR 312.0
+[^art_28-1]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
 
 #### Art. 29 Genehmigungsverfahren <a id="art-29"></a>
 
@@ -487,7 +491,7 @@ Bei Auskünften nach Artikel 19 oder 20 bleibt das gesetzlich geschützte Berufs
 
 <sup>4</sup> Im Streitfall entscheidet das Bundesstrafgericht. Im Übrigen gelten die massgebenden Bestimmungen über die Rechtshilfe.
 
-### 6. Abschnitt: <br>Beschaffung von Informationen über Vorgänge im Ausland
+### 6. Abschnitt: Beschaffung von Informationen über Vorgänge im Ausland
 
 #### Art. 36 Allgemeine Bestimmungen <a id="art-36"></a>
 
@@ -501,11 +505,11 @@ Bei Auskünften nach Artikel 19 oder 20 bleibt das gesetzlich geschützte Berufs
 
 <sup>5</sup> Er kann Daten aus Beschaffungen im Ausland, die mit genehmigungspflichtigen Beschaffungsmassnahmen vergleichbar sind, gesondert abspeichern, wenn der Umfang der Daten, die Geheimhaltung oder die Sicherheit dies erfordert.
 
-<sup>6</sup> Die im Ausland eingesetzten Mitarbeiterinnen und Mitarbeiter des NDB sind während ihres Einsatzes nach dem Bundesgesetz vom 19. Juni 1992[^art_36allgemeine-1] über die Militärversicherung gegen Krankheit und Unfall versichert.
+<sup>6</sup> Die im Ausland eingesetzten Mitarbeiterinnen und Mitarbeiter des NDB sind während ihres Einsatzes nach dem Bundesgesetz vom 19. Juni 1992[^art_36-1] über die Militärversicherung gegen Krankheit und Unfall versichert.
 
 <sup>7</sup> Der NDB sorgt für den Schutz seiner im Ausland eingesetzten Mitarbeiterinnen und Mitarbeiter.
 
-[^art_36allgemeine-1]: SR 833.1
+[^art_36-1]: [SR **833.1**](https://fedlex.data.admin.ch/eli/cc/1993/3043_3043_3043)
 
 #### Art. 37 Eindringen in Computersysteme und Computernetzwerke <a id="art-37"></a>
 
@@ -595,7 +599,7 @@ Bei Auskünften nach Artikel 19 oder 20 bleibt das gesetzlich geschützte Berufs
 
 ## 4. Kapitel: Datenbearbeitung und Archivierung
 
-### 1. Abschnitt: <br>Grundsätze, Qualitätssicherung und Datenbearbeitung in den Kantonen
+### 1. Abschnitt: Grundsätze, Qualitätssicherung und Datenbearbeitung in den Kantonen
 
 #### Art. 44 Grundsätze <a id="art-44"></a>
 
@@ -771,7 +775,7 @@ Der NDB weist eingehende Daten wie folgt zu:
 
 <sup>4</sup> Die maximale Aufbewahrungsdauer der Daten beträgt 10 Jahre.
 
-### 3. Abschnitt: <br>Daten aus genehmigungspflichtigen Beschaffungsmassnahmen
+### 3. Abschnitt: Daten aus genehmigungspflichtigen Beschaffungsmassnahmen
 
 #### Art. 58 <a id="art-58"></a>
 
@@ -792,8 +796,8 @@ Der NDB weist eingehende Daten wie folgt zu:
 - c. die Aufbewahrungsdauer der Daten und das Verfahren der Datenvernichtung;
 - d. die Datensicherheit.
 
-[^art_58-1]: SR 312.0
-[^art_58-2]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
+[^art_58-1]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_58-2]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; [SR **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
 
 ### 4. Abschnitt: Besondere Bestimmungen über den Datenschutz
 
@@ -809,16 +813,16 @@ Der NDB stellt vor jeder Bekanntgabe von Personendaten oder Produkten sicher, da
 
 <sup>3</sup> Der NDB gibt Daten aus genehmigungspflichtigen Beschaffungsmassnahmen immer dann einer Strafverfolgungsbehörde bekannt, wenn sie konkrete Anhaltspunkte für eine Straftat enthalten, zu deren Verfolgung die Strafverfolgungsbehörde eine vergleichbare strafprozessuale Massnahme anordnen dürfte.
 
-<sup>4</sup> Der NDB weist die Strafverfolgungsbehörden auf die Herkunft der Daten hin. Das weitere Verfahren richtet sich nach der StPO[^art_60bekanntgabe-1] oder dem Militärstrafprozess vom 23. März 1979[^art_60bekanntgabe-2].
+<sup>4</sup> Der NDB weist die Strafverfolgungsbehörden auf die Herkunft der Daten hin. Das weitere Verfahren richtet sich nach der StPO[^art_60-1] oder dem Militärstrafprozess vom 23. März 1979[^art_60-2].
 
-[^art_60bekanntgabe-1]: SR 312.0
-[^art_60bekanntgabe-2]: SR 322.1
+[^art_60-1]: [SR **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_60-2]: [SR **322.1**](https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059)
 
 #### Art. 61 Bekanntgabe von Personendaten an ausländische Behörden <a id="art-61"></a>
 
 <sup>1</sup> Der NDB kann Personendaten oder Listen von Personendaten ins Ausland bekannt geben. Er prüft vor jeder Bekanntgabe, ob die rechtlichen Voraussetzungen für die Bekanntgabe erfüllt sind.
 
-<sup>2</sup> Gewährleistet die Gesetzgebung des Empfängerstaates keinen angemessenen Datenschutz, so können Personendaten diesem Staat in Abweichung von Artikel 6 Absatz 2 des Bundesgesetzes vom 19. Juni 1992[^art_61bekanntgabe-1] über den Datenschutz (DSG) nur bekannt gegeben werden, wenn die Schweiz mit ihm diplomatische Beziehungen pflegt und eine der folgenden Voraussetzungen erfüllt ist:
+<sup>2</sup> Gewährleistet die Gesetzgebung des Empfängerstaates keinen angemessenen Datenschutz, so können Personendaten diesem Staat in Abweichung von Artikel 6 Absatz 2 des Bundesgesetzes vom 19. Juni 1992[^art_61-1] über den Datenschutz (DSG) nur bekannt gegeben werden, wenn die Schweiz mit ihm diplomatische Beziehungen pflegt und eine der folgenden Voraussetzungen erfüllt ist:
 
 - a. Die Schweiz ist aufgrund eines Gesetzes oder eines völkerrechtlichen Vertrags dazu verpflichtet, ihm die Personendaten bekannt zu geben.
 - b. Dies ist zur Wahrung eines überwiegenden öffentlichen Sicherheitsinteresses der Schweiz oder des Empfängerstaats wie der Verhinderung oder Aufklärung einer auch in der Schweiz strafbaren schweren Straftat notwendig.
@@ -830,12 +834,12 @@ Der NDB stellt vor jeder Bekanntgabe von Personendaten oder Produkten sicher, da
 
 <sup>4</sup> Er kann Personendaten im Abrufverfahren ausländischen Sicherheitsorganen bekannt geben, deren Staaten ein angemessenes Datenschutzniveau gewährleisten und mit denen die Schweiz einen Vertrag nach Artikel 70 Absatz 3 abgeschlossen hat.
 
-<sup>5</sup> Personendaten dürfen einem ausländischen Sicherheitsorgan nicht bekannt gegeben werden, wenn die betroffene Person dadurch der Gefahr einer Doppelbestrafung oder ernsthafter Nachteile für Leib, Leben oder Freiheit im Sinne der Konvention vom 4. November 1950[^art_61bekanntgabe-2] zum Schutze der Menschenrechte und Grundfreiheiten oder anderer, von der Schweiz ratifizierter internationaler Abkommen ausgesetzt wird.
+<sup>5</sup> Personendaten dürfen einem ausländischen Sicherheitsorgan nicht bekannt gegeben werden, wenn die betroffene Person dadurch der Gefahr einer Doppelbestrafung oder ernsthafter Nachteile für Leib, Leben oder Freiheit im Sinne der Konvention vom 4. November 1950[^art_61-2] zum Schutze der Menschenrechte und Grundfreiheiten oder anderer, von der Schweiz ratifizierter internationaler Abkommen ausgesetzt wird.
 
 <sup>6</sup> Werden die Personendaten in einem rechtlichen Verfahren benötigt, so gelten die massgebenden Bestimmungen über die Rechtshilfe.
 
-[^art_61bekanntgabe-1]: SR 235.1
-[^art_61bekanntgabe-2]: SR 0.101
+[^art_61-1]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_61-2]: [SR **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
 
 #### Art. 62 Bekanntgabe von Personendaten an Dritte <a id="art-62"></a>
 
@@ -847,13 +851,14 @@ Die Bekanntgabe von Personendaten an Dritte ist nur zulässig, wenn:
 
 #### Art. 63 Auskunftsrecht <a id="art-63"></a>
 
-<sup>1</sup> Das Auskunftsrecht betreffend die Informationssysteme ELD, OSINT-Portal und Quattro P, betreffend die administrativen Daten in GEVER NDB sowie betreffend die Daten in den Speichersystemen nach den Artikeln 36 Absatz 5 und 58 richtet sich nach dem DSG[^art_63auskunftsrecht-1].
+<sup>1</sup> Das Auskunftsrecht betreffend die Informationssysteme ELD, OSINT-Portal und Quattro P, betreffend die administrativen Daten in GEVER NDB sowie betreffend die Daten in den Speichersystemen nach den Artikeln 36 Absatz 5 und 58 richtet sich nach dem DSG[^art_63-1].
 
 <sup>2</sup> Verlangt eine Person Auskunft darüber, ob der NDB Daten über sie in den Informationssystemen IASA NDB, IASA-GEX NDB, INDEX NDB, ISCO und Restdatenspeicher sowie in den nachrichtendienstlichen Daten von GEVER NDB bearbeitet, so schiebt der NDB diese Auskunft auf:
 
-- a. wenn und soweit betreffend der über sie bearbeiteten Daten überwiegende, in den Akten zu begründende Interessen an einer Geheimhaltung bestehen im Zusammenhang mit:
+  wenn und soweit betreffend der über sie bearbeiteten Daten überwiegende, in den Akten zu begründende Interessen an einer Geheimhaltung bestehen im Zusammenhang mit:
   - 1. der Erfüllung einer Aufgabe nach Artikel 6, oder
   - 2. einer Strafverfolgung oder einem anderen Untersuchungsverfahren;
+- a.
 - b. wenn und soweit es wegen überwiegender Interessen Dritter erforderlich ist; oder
 - c. wenn über die gesuchstellende Person keine Daten bearbeitet werden.
 
@@ -863,13 +868,13 @@ Die Bekanntgabe von Personendaten an Dritte ist nur zulässig, wenn:
 
 <sup>5</sup> Personen, über die keine Daten bearbeitet wurden, informiert der NDB spätestens drei Jahre nach Eingang ihres Gesuches über diese Tatsache.
 
-[^art_63auskunftsrecht-1]: SR 235.1
+[^art_63-1]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 #### Art. 64 Prüfung durch den EDÖB <a id="art-64"></a>
 
 <sup>1</sup> Der EDÖB führt auf Verlangen der gesuchstellenden Person die Prüfung nach Artikel 63 Absatz 3 durch.
 
-<sup>2</sup> Er teilt ihr mit, dass entweder in Bezug auf sie keine Daten unrechtmässig bearbeitet werden oder dass er bei der Datenbearbeitung oder betreffend den Aufschub der Auskunft Fehler festgestellt und eine entsprechende Empfehlung im Sinne von Artikel 27 DSG[^art_64pr-1] zu deren Behebung an den NDB gerichtet hat.
+<sup>2</sup> Er teilt ihr mit, dass entweder in Bezug auf sie keine Daten unrechtmässig bearbeitet werden oder dass er bei der Datenbearbeitung oder betreffend den Aufschub der Auskunft Fehler festgestellt und eine entsprechende Empfehlung im Sinne von Artikel 27 DSG[^art_64-1] zu deren Behebung an den NDB gerichtet hat.
 
 <sup>3</sup> Er weist die gesuchstellende Person darauf hin, dass sie vom Bundesverwaltungsgericht verlangen kann, diese Mitteilung oder den Vollzug der Empfehlung zu überprüfen.
 
@@ -877,7 +882,7 @@ Die Bekanntgabe von Personendaten an Dritte ist nur zulässig, wenn:
 
 <sup>5</sup> Legt die gesuchstellende Person glaubhaft dar, dass ihr bei einem Aufschub der Auskunft ein erheblicher, nicht wiedergutzumachender Schaden erwächst, so kann der EDÖB empfehlen, dass der NDB ausnahmsweise sofort Auskunft erteilt, sofern damit keine Gefährdung der inneren oder äusseren Sicherheit verbunden ist.
 
-[^art_64pr-1]: SR 235.1
+[^art_64-1]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 #### Art. 65 Prüfung durch das Bundesverwaltungsgericht <a id="art-65"></a>
 
@@ -893,15 +898,15 @@ Die Bekanntgabe von Personendaten an Dritte ist nur zulässig, wenn:
 
 #### Art. 67 Ausnahme vom Öffentlichkeitsprinzip <a id="art-67"></a>
 
-Das Öffentlichkeitsgesetz vom 17. Dezember 2004[^art_67ausnahme-1] gilt nicht für den Zugang zu amtlichen Dokumenten betreffend die Informationsbeschaffung nach diesem Gesetz.
+Das Öffentlichkeitsgesetz vom 17. Dezember 2004[^art_67-1] gilt nicht für den Zugang zu amtlichen Dokumenten betreffend die Informationsbeschaffung nach diesem Gesetz.
 
-[^art_67ausnahme-1]: SR 152.3
+[^art_67-1]: [SR **152.3**](https://fedlex.data.admin.ch/eli/cc/2006/355)
 
 ### 5. Abschnitt: Archivierung
 
 #### Art. 68 <a id="art-68"></a>
 
-<sup>1</sup> Der NDB bietet nicht mehr benötigte oder zur Vernichtung bestimmte Daten und Akten dem Bundesarchiv zur Archivierung an. Daten und Akten des NDB archiviert das Bundesarchiv in besonders gesicherten Räumen. Sie unterliegen einer 50jährigen Schutzfrist.
+<sup>1</sup> Der NDB bietet nicht mehr benötigte oder zur Vernichtung bestimmte Daten und Akten dem Bundesarchiv zur Archivierung an. Daten und Akten des NDB archiviert das Bundesarchiv in besonders gesicherten Räumen. Sie unterliegen einer 50‑jährigen Schutzfrist.
 
 <sup>2</sup> Für Archivgut, das von ausländischen Sicherheitsdiensten stammt, kann der Bundesrat gemäss Artikel 12 des Archivierungsgesetzes vom 26. Juni 1998[^art_68-1] die Schutzfrist mehrmals befristet verlängern, wenn der betroffene ausländische Sicherheitsdienst Vorbehalte gegen eine allfällige Einsichtnahme geltend macht.
 
@@ -909,7 +914,7 @@ Das Öffentlichkeitsgesetz vom 17. Dezember 2004[^art_67ausnahme-1] gilt nicht f
 
 <sup>4</sup> Er vernichtet die vom Bundesarchiv als nicht archivwürdig bezeichneten Daten und Akten.
 
-[^art_68-1]: SR 152.1
+[^art_68-1]: [SR **152.1**](https://fedlex.data.admin.ch/eli/cc/1999/354)
 
 ## 5. Kapitel: Dienstleistungen
 
@@ -984,13 +989,13 @@ Das Öffentlichkeitsgesetz vom 17. Dezember 2004[^art_67ausnahme-1] gilt nicht f
 
 <sup>4</sup> Wer sich auf dem Gebiet der Schweiz an einer nach Absatz 1 verbotenen Gruppierung oder Organisation beteiligt, sie personell oder materiell unterstützt, für sie oder ihre Ziele Propagandaaktionen organisiert, für sie anwirbt oder ihre Aktivitäten auf andere Weise fördert, wird, sofern nicht strengere Strafbestimmungen zur Anwendung kommen, mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
-<sup>5</sup> Strafbar ist auch, wer die Tat im Ausland begeht, wenn er in der Schweiz verhaftet und nicht ausgeliefert wird. Artikel 7 Absätze 4 und 5 StGB[^art_74organisationsverbot-1] ist anwendbar.
+<sup>5</sup> Strafbar ist auch, wer die Tat im Ausland begeht, wenn er in der Schweiz verhaftet und nicht ausgeliefert wird. Artikel 7 Absätze 4 und 5 StGB[^art_74-1] ist anwendbar.
 
 <sup>6</sup> Die allgemeinen Bestimmungen des Strafgesetzbuches zur Einziehung von Vermögenswerten, insbesondere die Artikel 70 Absatz 5 und 72, sind anwendbar.
 
 <sup>7</sup> Die zuständigen Behörden teilen sämtliche Urteile, Strafbescheide und Einstellungsbeschlüsse unverzüglich und unentgeltlich in vollständiger Ausfertigung der Bundesanwaltschaft, dem NDB und dem Bundesamt für Polizei mit.
 
-[^art_74organisationsverbot-1]: SR 311.0
+[^art_74-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
 ### 2. Abschnitt: Kontrolle und Aufsicht des NDB
 
@@ -1021,9 +1026,10 @@ Der NDB stellt durch geeignete Qualitätssicherungs- und Kontrollmassnahmen sich
 
 <sup>3</sup> Sie konstituiert sich selbst. Sie regelt ihre Organisation und ihre Arbeitsmethoden in einer Geschäftsordnung.
 
-<sup>4</sup> Das Arbeitsverhältnis der Leiterin oder des Leiters sowie des Personals der unabhängigen Aufsichtsbehörde richtet sich nach dem Bundespersonalgesetz vom 24. März 2000[^art_77stellung-1]. Die Leiterin oder der Leiter untersteht nicht dem Beurteilungssystem nach Artikel 4 Absatz 3 des Bundespersonalgesetzes.
+<sup>4</sup> Das Arbeitsverhältnis der Leiterin oder des Leiters sowie des Personals der unabhängigen Aufsichtsbehörde richtet sich nach dem Bundespersonalgesetz vom 24. März 2000[^art_77-1]. Die Leiterin oder der Leiter untersteht nicht dem Beurteilungssystem nach Artikel 4 Absatz 3 des Bundespersonalgesetzes.[^art_77-2]
 
-[^art_77stellung-1]: SR 172.220.1
+[^art_77-1]: [SR **172.220.1**](https://fedlex.data.admin.ch/eli/cc/2001/123)
+[^art_77-2]: Die Berichtigung der RedK der BVers vom 12. März 2020, publiziert am 24. März 2020 betrifft nur den französischen Text ([AS **2020** 1057](https://fedlex.data.admin.ch/eli/oc/2020/187)).
 
 #### Art. 78 Aufgaben, Informationsrechte und Empfehlungen der Aufsichtsbehörde <a id="art-78"></a>
 
@@ -1068,11 +1074,11 @@ Der NDB stellt durch geeignete Qualitätssicherungs- und Kontrollmassnahmen sich
 
 #### Art. 81 Parlamentarische Oberaufsicht <a id="art-81"></a>
 
-<sup>1</sup> Die parlamentarische Oberaufsicht über die Tätigkeit des NDB und der im Auftrag des Bundes handelnden kantonalen Vollzugsorgane zum Vollzug dieses Gesetzes obliegt in ihren jeweiligen Zuständigkeitsbereichen der GPDel und der Finanzdelegation nach Massgabe des Parlamentsgesetzes vom 13. Dezember 2002[^art_81parlamentarische-1].
+<sup>1</sup> Die parlamentarische Oberaufsicht über die Tätigkeit des NDB und der im Auftrag des Bundes handelnden kantonalen Vollzugsorgane zum Vollzug dieses Gesetzes obliegt in ihren jeweiligen Zuständigkeitsbereichen der GPDel und der Finanzdelegation nach Massgabe des Parlamentsgesetzes vom 13. Dezember 2002[^art_81-1].
 
 <sup>2</sup> Kantonale parlamentarische Aufsichtsorgane können den Vollzug nach Artikel 85 Absatz 1 überprüfen.
 
-[^art_81parlamentarische-1]: SR 171.10
+[^art_81-1]: [SR **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)
 
 #### Art. 82 Kantonale Aufsicht <a id="art-82"></a>
 
@@ -1084,11 +1090,11 @@ Der NDB stellt durch geeignete Qualitätssicherungs- und Kontrollmassnahmen sich
 
 <sup>4</sup> Die kantonale Dienstaufsicht kann Einsicht nehmen in die Daten, die der Kanton im Auftrag des Bundes bearbeitet. Die Einsicht kann verweigert werden, wenn wesentliche Sicherheitsinteressen dies erfordern.
 
-<sup>5</sup> Der Bundesrat regelt das Einsichtsverfahren. Bei Streitigkeiten steht die Klage an das Bundesgericht nach Artikel 120 Absatz 1 Buchstabe b des Bundesgerichtsgesetzes vom 17. Juni 2005[^art_82kantonale-1] offen.
+<sup>5</sup> Der Bundesrat regelt das Einsichtsverfahren. Bei Streitigkeiten steht die Klage an das Bundesgericht nach Artikel 120 Absatz 1 Buchstabe b des Bundesgerichtsgesetzes vom 17. Juni 2005[^art_82-1] offen.
 
 <sup>6</sup> Der Bundesrat regelt die Unterstützung der kantonalen Dienstaufsicht durch Stellen des Bundes.
 
-[^art_82kantonale-1]: SR 173.110
+[^art_82-1]: [SR **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
 
 ### 3. Abschnitt: Rechtsschutz
 
@@ -1102,7 +1108,7 @@ Der NDB stellt durch geeignete Qualitätssicherungs- und Kontrollmassnahmen sich
 
 <sup>4</sup> Gegen Beschwerdeentscheide des Bundesverwaltungsgerichts ist die Beschwerde an das Bundesgericht zulässig. Das Verfahren richtet sich nach dem Bundesgerichtsgesetz vom 17. Juni 2005[^art_83-1].
 
-[^art_83-1]: SR 173.110
+[^art_83-1]: [SR **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
 
 ## 7. Kapitel: Schlussbestimmungen
 
@@ -1132,9 +1138,9 @@ Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt.
 
 ### Art. 87 Koordination mit der Änderung vom 25. September 2015 des Zivildienstgesetzes <a id="art-87"></a>
 
-…[^art_87koordination-1]
+…[^art_87-1]
 
-[^art_87koordination-1]: Die Koordinationsbestimmung kann unter AS 2017 4095 konsultiert werden.
+[^art_87-1]: Die Koordinationsbestimmung kann unter [AS **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494)konsultiert werden.
 
 ### Art. 88 Referendum und Inkrafttreten <a id="art-88"></a>
 
@@ -1142,24 +1148,26 @@ Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. September 2017[^art_88referendum-1]
+Datum des Inkrafttretens: 1. September 2017[^art_88-1]
 
-Anhang
+[^art_88-1]: BRB vom 16. Aug. 2017
+
+## Anhang
 
 (Art. 86)
 
-Aufhebung und Änderung anderer Erlasse
+### Aufhebung und Änderung anderer Erlasse
 
 I
 
-Das Bundesgesetz vom 3. Oktober 2008[^art_88referendum-2] über die Zuständigkeiten im Bereich des zivilen Nachrichtendienstes wird aufgehoben.
+Das Bundesgesetz vom 3. Oktober 2008[^aufhebung_und_änderung_anderer_erlasse-1] über die Zuständigkeiten im Bereich des zivilen Nachrichtendienstes wird aufgehoben.
+
+[^aufhebung_und_änderung_anderer_erlasse-1]: [[AS **2009** 6565](https://fedlex.data.admin.ch/eli/oc/2009/809), [**2012** 3745](https://fedlex.data.admin.ch/eli/oc/2012/428)Anhang Ziff. 1 [5525](https://fedlex.data.admin.ch/eli/oc/2012/637), [**2014** 3223](https://fedlex.data.admin.ch/eli/oc/2014/553)]
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^art_88referendum-3]
+…[^aufhebung_und_änderung_anderer_erlasse-2]
 
-[^art_88referendum-1]: BRB vom 16. Aug. 2017
-[^art_88referendum-2]: [AS 2009 6565, 2012 3745 Anhang Ziff. 1 5525, 2014 3223]
-[^art_88referendum-3]: Die Änderungen können unter AS 2017 4095 konsultiert werden.
+[^aufhebung_und_änderung_anderer_erlasse-2]: Die Änderungen können unter [AS **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494)konsultiert werden.
