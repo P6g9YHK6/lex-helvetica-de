@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Erlasse
 
@@ -33,3 +33,4 @@
 | [336.3](336.3%20Dekret%20zum%20Bundesgesetz%20%C3%BCber%20die%20Verrechnungssteuer.md) | Dekret zum Bundesgesetz über die Verrechnungssteuer vom 13. Oktober 1965 |  | 2002-04-01 | 2011-07-01 |
 | [338.1](338.1%20Konkordat%20zwischen%20den%20Kantonen%20der%20Schweizerischen%20Eidgenossenschaft%20%C3%BCber%20den%20Ausschluss%E2%80%A6.md) | Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen |  | 1949-10-06 | 1949-10-06 |
 | [338.11](338.11%20Gegenrechtsvereinbarungen%20%C3%BCber%20die%20Steuerbefreiung%20f%C3%BCr%20Zuwendungen%20an%20gemeinn%C3%BCtzige%20und%20wohlt%C3%A4tige%E2%80%A6.md) | Gegenrechtsvereinbarungen über die Steuerbefreiung für Zuwendungen an gemeinnützige und wohltätige Einrichtungen |  | 1979-08-28 | 2008-05-26 |
+| [331.11a](331.11a%20Notverordnung%20%C3%BCber%20den%20befristeten%20Verzicht%20auf%20Verzugszinsen%20bei%20den%20Steuern%20%28Corona-Notverordnung%20II%29.md) | Notverordnung über den befristeten Verzicht auf Verzugszinsen bei den Steuern | Corona-Notverordnung II | 2020-03-25 | 2020-03-25 |
