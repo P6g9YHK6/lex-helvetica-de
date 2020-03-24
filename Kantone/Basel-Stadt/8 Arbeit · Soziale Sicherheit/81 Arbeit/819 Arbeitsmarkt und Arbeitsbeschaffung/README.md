@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [819.600](819.600%20Verordnung%20%C3%BCber%20die%20Meldepflicht%20der%20Arbeitgeber%20bei%20bevorstehenden%20Entlassungen.md) | Verordnung über die Meldepflicht der Arbeitgeber bei bevorstehenden Entlassungen |  | 1979-04-01 | 1979-04-01 |
 | [819.800](819.800%20Grossratsbeschluss%20betreffend%20Gew%C3%A4hrung%20von%20B%C3%BCrgschaften%20im%20Interesse%20der%20Schaffung%20oder%20Erhaltung%E2%80%A6.md) | Grossratsbeschluss betreffend Gewährung von Bürgschaften im Interesse der Schaffung oder Erhaltung produktiver, die Wohnlichkeit nicht beeinträchtigender Arbeitsplätze in Basel |  | 1975-11-19 | 1975-11-19 |
 | [819.850](819.850%20Reglement%20betreffend%20Gew%C3%A4hrung%20von%20B%C3%BCrgschaften.md) | Reglement betreffend Gewährung von Bürgschaften |  | 1976-03-02 | 1976-03-02 |
+| [819.870](819.870%20Verordnung%20betreffend%20Gew%C3%A4hrung%20von%20B%C3%BCrgschaften%20im%20Zusammenhang%E2%80%A6%20%28COVID-19%20B%C3%BCrgschaftsverordnung%29.md) | Verordnung betreffend Gewährung von Bürgschaften im Zusammenhang mit dem COVID-19-Virus | COVID-19 Bürgschaftsverordnung | 2020-03-25 | 2020-03-25 ([BS RS-BS45-0000000194](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/844/pdf_file)) |
