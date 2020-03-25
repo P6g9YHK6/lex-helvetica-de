@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -22,3 +22,4 @@
 | [831.435.1](831.435.1%20Verordnung%20%C3%BCber%20die%20Aufsicht%20in%20der%20beruflichen%20Vorsorge%20%28BVV%201%29.md) | Verordnung vom 22. Juni 2011 über die Aufsicht in der beruflichen Vorsorge (BVV 1) | BVV 1 | 2012-01-01 | 2015-01-01 ([AS 2014 2317](https://fedlex.data.admin.ch/eli/oc/2014/393)) |
 | [831.441.1](831.441.1%20Verordnung%20%C3%BCber%20die%20berufliche%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenvorsorge%20%28BVV%202%29.md) | Verordnung vom 18. April 1984 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2) | BVV 2 | 1985-01-01 | 2020-01-01 ([AS 2019 4633](https://fedlex.data.admin.ch/eli/oc/2019/763)) |
 | [831.461.3](831.461.3%20Verordnung%20%C3%BCber%20die%20steuerliche%20Abzugsberechtigung%20f%C3%BCr%20Beitr%C3%A4ge%20an%20anerkannte%20Vorsorgeformen%20%28BVV%203%29.md) | Verordnung vom 13. November 1985 über die steuerliche Abzugsberechtigung für Beiträge an anerkannte Vorsorgeformen (BVV 3) | BVV 3 | 1987-01-01 | 2009-01-01 ([AS 2008 4651](https://fedlex.data.admin.ch/eli/oc/2008/650)) |
+| [831.471](831.471%20Verordnung%20%C3%BCber%20die%20Verwendung%E2%80%A6%20%28COVID-19-Verordnung%20berufliche%20Vorsorge%29.md) | Verordnung vom 25. März 2020 über die Verwendung von Arbeitgeberbeitragsreserven für die Vergütung der Arbeitnehmerbeiträge an die berufliche Vorsorge im Zusammenhang mit dem Coronavirus (COVID-19-Verordnung berufliche Vorsorge) |  | 2020-03-26 | 2020-03-26 ([AS 2020 1073](https://fedlex.data.admin.ch/eli/oc/2020/192)) |
