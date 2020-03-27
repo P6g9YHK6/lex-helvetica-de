@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [704](704%20Vereinbarung%20%C3%BCber%20gemeinsame%20Gew%C3%A4sserschutzvorkehren%20f%C3%BCr%20den%20Vierwaldst%C3%A4ttersee.md) | Vereinbarung über gemeinsame Gewässerschutzvorkehren für den Vierwaldstättersee |  | 1987-02-10 | 1987-02-10 |
 | [705](705%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Bereich%20des%20Umweltschutzes%20und%20des%20Gew%C3%A4sserschutzes.md) | Verordnung über die Gebühren im Bereich des Umweltschutzes und des Gewässerschutzes |  | 2004-01-01 | 2018-02-01 ([LU 2018-006](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2241/pdf_file)) |
 | [733](733%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Beschaffungen%20%28%C3%B6BG%29.md) | Gesetz über die öffentlichen Beschaffungen | öBG | 2005-08-01 | 2013-06-01 |
+| [10a](10a%20Verordnung%20zur%20Regelung%20der%20politischen%20Rechte%20aufgrund%20der%20ausserordentlichen%20Lage%20infolge%E2%80%A6%20%28Covid-19%29.md) | Verordnung zur Regelung der politischen Rechte aufgrund der ausserordentlichen Lage infolge des Coronavirus (Covid-19) |  | 2020-03-28 | 2020-03-28 |
 | [700a](700a%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Gr%C3%BCndung%20einer%20interkantonalen%20Umweltagentur.md) | Interkantonale Vereinbarung über die Gründung einer interkantonalen Umweltagentur |  | 2003-11-27 | 2003-11-27 ([LU 2004-49](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1151/pdf_file)) |
 | [701a](701a%20Smog-Verordnung.md) | Smog-Verordnung |  | 2007-01-01 | 2010-01-01 |
 | [703a](703a%20Verordnung%20%C3%BCber%20die%20Verminderung%20der%20Phosphorbelastung%20der%20Mittellandseen%20durch%20die%20Landwirtschaft.md) | Verordnung über die Verminderung der Phosphorbelastung der Mittellandseen durch die Landwirtschaft |  | 2004-04-01 | 2016-01-01 ([LU 2015-98](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2035/pdf_file)) |
