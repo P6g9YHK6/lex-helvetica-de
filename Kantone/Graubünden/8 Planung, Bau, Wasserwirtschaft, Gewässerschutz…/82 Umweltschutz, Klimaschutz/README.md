@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [820.100](820.100%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Umweltschutz%20%28Kantonales%20Umweltschutzgesetz%2C%20KUSG%29.md) | Einführungsgesetz zum Bundesgesetz über den Umweltschutz | Kantonales Umweltschutzgesetz, KUSG | 2002-09-01 | 2020-01-01 ([GR 2019-029](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3625/pdf_file)) |
+| [820.100](820.100%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Umweltschutz%20%28Kantonales%20Umweltschutzgesetz%2C%20KUSG%29.md) | Einführungsgesetz zum Bundesgesetz über den Umweltschutz | Kantonales Umweltschutzgesetz, KUSG | 2002-09-01 | 2020-04-01 ([GR 2020-007](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36581/pdf_file)) |
 | [820.110](820.110%20Kantonale%20Umweltschutzverordnung%20%28KUSV%29.md) | Kantonale Umweltschutzverordnung | KUSV | 2002-09-01 | 2016-01-01 ([GR 2015-021](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3040/pdf_file)) |
 | [820.150](820.150%20Kantonale%20Verordnung%20%C3%BCber%20die%20Umweltvertr%C3%A4glichkeitspr%C3%BCfung%20%28KVUVP%29.md) | Kantonale Verordnung über die Umweltverträglichkeitsprüfung | KVUVP | 1998-10-27 | 2017-04-10 ([GR 2017-014](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3298/pdf_file)) |
 | [820.200](820.200%20Energiegesetz%20des%20Kantons%20Graub%C3%BCnden%20%28BEG%29.md) | Energiegesetz des Kantons Graubünden | BEG | 2000-09-24 | 2011-01-01 ([GR 2010-019](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2188/pdf_file)) |
