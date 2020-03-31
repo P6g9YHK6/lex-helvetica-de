@@ -4,7 +4,7 @@ nr: "400"
 title: "Raumplanungs- und Baugesetz"
 short: "RBG"
 link: "https://bl.clex.ch/app/de/texts_of_law/400"
-version_date: "2019-04-01"
+version_date: "2020-04-01"
 type: "Gesetz"
 adopted: "1998-01-08"
 in_force_since: "2006-09-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (RBG)
 
-Vom 08.01.1998 (Stand 01.04.2019)
+Vom 08.01.1998 (Stand 01.04.2020)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -39,7 +39,7 @@ beschliesst:[^preamble-2]
 
 ## § 2 Kompetenzen der Gemeinden <a id="art-2"></a>
 
-<sup>1</sup> Die Gemeinden sind befugt, im Rahmen dieses Gesetzes eigene Vorschriften zu erlassen, die der Genehmigung des Regierungsrates bedürfen.
+<sup>1</sup> Die Gemeinden sind befugt, im Rahmen der übergeordneten Raumplanung sowie des übergeordneten Baurechts eigene Vorschriften zu erlassen.
 
 ## 1. Raumplanung
 
@@ -57,9 +57,9 @@ beschliesst:[^preamble-2]
 
 #### § 4 Planungsstufen und Planungsträger <a id="art-4"></a>
 
-<sup>1</sup> Die Raumplanung besteht aus der Kantons- und der Ortsplanung. Die Kantonsplanung obliegt dem Kanton, die Ortsplanung den Gemeinden.
+<sup>1</sup> Die Raumplanung besteht aus der Kantons-, der Regional- und der Ortsplanung. Die Kantonsplanung obliegt dem Kanton, die Regional- und die Ortsplanung den Gemeinden.
 
-<sup>2</sup> Der Kanton lässt den Gemeinden den zur Erfüllung ihrer Aufgaben nötigen Ermessensspielraum.
+<sup>2</sup> Der Kanton gewährt den Gemeinden zur Erfüllung ihrer Aufgaben grösstmögliche Gestaltungsfreiheit.
 
 #### § 5 Planungspflicht <a id="art-5"></a>
 
@@ -67,13 +67,19 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Kommen die Gemeinden ihrer Planungspflicht nicht nach, kann der Kanton Ersatzvornahmen anordnen.
 
-#### § 6 Koordinationspflicht <a id="art-6"></a>
+#### § 6 Einbezug <a id="art-6"></a>
 
-<sup>1</sup> Der Kanton hört bei der Durchführung seiner Planungen die Gemeinden an und lässt sie in angemessener Weise mitwirken. Er nimmt Rücksprache mit den Behörden des Bundes, der Nachbarkantone sowie des benachbarten Auslandes.
+<sup>1</sup> Der Kanton bezieht bei der Erarbeitung seiner Planungen die Gemeinden frühzeitig ein und lässt sie in angemessener Weise mitwirken.
 
-<sup>2</sup> Die Gemeinden können ihre Planungen vor der Beschlussfassung dem Kanton zur Vorprüfung unterbreiten.
+<sup>2</sup> Die Gemeinden können den Kanton bei der Erarbeitung ihrer Planungen einbeziehen.
 
-<sup>3</sup> Kanton und Gemeinden berücksichtigen bereits vorhandene Planungen. Kantonale Nutzungsplanungen sind in enger Zusammenarbeit mit den betroffenen Gemeinden durchzuführen.
+<sup>3</sup> …
+
+#### § 6a Vorprüfung <a id="art-6a"></a>
+
+<sup>1</sup> Die Gemeinden sowie die Regionalverbände gemäss § 13a können ihre Planungen vor der Beschlussfassung dem Kanton zur Vorprüfung unterbreiten.
+
+<sup>2</sup> Der Vorprüfungsbericht umfasst die wesentlichen Aspekte und weist insbesondere auf diejenigen Punkte der Planung hin, die voraussichtlich nicht genehmigungsfähig sind.
 
 #### § 7 Information und Mitwirkung der Bevölkerung <a id="art-7"></a>
 
@@ -102,7 +108,7 @@ beschliesst:[^preamble-2]
 - a. den Stand der Koordination aller wesentlichen raumwirksamen Tätigkeiten von Bund, Kanton und Gemeinden, soweit sie das Kantonsgebiet betreffen;
 - b. die wesentlichen Bestandteile der künftigen räumlichen Ordnung des Kantonsgebietes, die als Vorgaben für die Regelung der Nutzung des Bodens (Nutzungsplanung) festgelegt werden.
 
-<sup>2</sup> Der kantonale Richtplan dient als Grundlage und Rahmen für die kommunale Richtplanung sowie für die Nutzungsplanung von Kanton und Gemeinden.
+<sup>2</sup> Der kantonale Richtplan dient als Grundlage und Rahmen für die Planungen der Gemeinden und der Regionen sowie für die Nutzungsplanung des Kantons.
 
 <sup>3</sup> Der kantonale Richtplan ist für die Behörden verbindlich.
 
@@ -110,7 +116,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Der Kanton kann für das ganze Kantonsgebiet oder Teile davon, soweit notwendig, Spezialrichtpläne erlassen. Sie machen für einen oder mehrere raumwirksame Sachbereiche weitergehende Vorgaben für die Nutzungsplanung als der kantonale Richtplan.
 
-<sup>2</sup> Kantonale Spezialrichtpläne dienen als Grundlage und Rahmen für die kommunale Richtplanung sowie für die Nutzungsplanung von Kanton und Gemeinden.
+<sup>2</sup> Kantonale Spezialrichtpläne dienen als Grundlage und Rahmen für die Planungen der Gemeinden und der Regionen sowie für die Nutzungsplanung des Kantons.
 
 <sup>3</sup> Die kantonalen Spezialrichtpläne sind für die Behörden verbindlich.
 
@@ -180,6 +186,58 @@ beschliesst:[^preamble-2]
 <sup>5</sup> Die Einsprachen sind von der Bau- und Umweltschutzdirektion so weit als möglich auf dem Wege der Verständigung zu erledigen. Über die unerledigten Einsprachen entscheidet der Regierungsrat als Beschwerdebehörde. Das Verfahren ist unter Vorbehalt von § 20 Abs. 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^art_13-1] kostenlos.
 
 [^art_13-1]: [SGS 175](https://bl.clex.ch/data/175/de/art20)
+
+### 1.2a Regionale Planung
+
+#### 1.2a.1 Regionalverbände
+
+##### § 13a Regionalverbände <a id="art-13a"></a>
+
+<sup>1</sup> Die Gemeinden können sich zum Zwecke einer koordinierten räumlichen Entwicklung zu Regionalverbänden zusammenschliessen.
+
+<sup>2</sup> Regionalverbände sind Zweckverbände gemäss Gemeindegesetz.
+
+##### § 13b Kantonale Beiträge <a id="art-13b"></a>
+
+<sup>1</sup> Der Kanton leistet den Regionalverbänden eine einmalige Anschubfinanzierung für die Einführung und den Anfangsbetrieb einer Geschäftsstelle.
+
+<sup>2</sup> Die Anschubfinanzierung beträgt CHF 1.– pro Einwohnerin und Einwohner der Verbandsgemeinden.
+
+<sup>3</sup> Zudem kann der Kanton den Gemeinden und den Regionalverbänden Beiträge für Projekte gewähren, wenn diese von kantonaler Bedeutung sind oder Modellcharakter haben.
+
+##### § 13c Planungskonferenz <a id="art-13c"></a>
+
+<sup>1</sup> Der Kanton führt mit den Regionalverbänden periodisch Planungskonferenzen durch.
+
+#### 1.2a.2 Regionales Entwicklungskonzept
+
+##### § 13d Regionales Entwicklungskonzept <a id="art-13d"></a>
+
+<sup>1</sup> Die Gemeinden können ein regionales Entwicklungskonzept erstellen. Sie können dazu den Kanton beiziehen.
+
+<sup>2</sup> Das regionale Entwicklungskonzept kann Einzelthemen umfassen.
+
+<sup>3</sup> Das regionale Entwicklungskonzept bedarf der Genehmigung der Gemeinderäte aller an der Planung beteiligten Gemeinden.
+
+<sup>4</sup> Das regionale Entwicklungskonzept ist den Gemeindeversammlungen oder Einwohnerräten zur Kenntnis zu bringen.
+
+##### § 13e Wirkung auf die Planungen <a id="art-13e"></a>
+
+<sup>1</sup> Regionale Entwicklungskonzepte sind in den kommunalen Richt- und Nutzungsplanungen, den regionalen Richtplanungen sowie in der kantonalen Richtplanung zu berücksichtigen.
+
+<sup>2</sup> Im Falle der ganzen oder teilweisen Nichtberücksichtigung der regionalen Entwicklungskonzepte sind die Gründe dazu darzulegen.
+
+#### 1.2a.3 Regionaler Richtplan
+
+##### § 13f Regionaler Richtplan <a id="art-13f"></a>
+
+<sup>1</sup> Die Regionalverbände können einen regionalen Richtplan erarbeiten, sofern ein regionales Entwicklungskonzept besteht.
+
+<sup>2</sup> Der regionale Richtplan basiert auf einem regionalen Entwicklungskonzept und umfasst sinngemäss einzelne oder alle Inhalte gemäss den §§ 14–16.
+
+<sup>3</sup> Die Gültigkeit des regionalen Richtplans setzt dessen Erlass durch die Gemeindeversammlungen bzw. der Einwohnerräte aller Gemeinden des Regionalverbands sowie die Genehmigung des Regierungsrats voraus.
+
+<sup>4</sup> Der regionale Richtplan ist für die Gemeinden des Regionalverbands behördenverbindlich und ist vom Kanton zu berücksichtigen.
 
 ### 1.3 Ortsplanung
 
@@ -1618,8 +1676,8 @@ Fundstelle: GS 33.0289
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/17138)
-- [Anhang 2: Skizzen IVHB-RBG](https://bl.clex.ch/api/annex_document_dictionaries/17139)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/17154)
+- [Anhang 2: Skizzen IVHB-RBG](https://bl.clex.ch/api/annex_document_dictionaries/17155)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1686,3 +1744,25 @@ Fundstelle: GS 33.0289
 | 08.11.2018 | 01.04.2019 | § 12a Abs. 5 | eingefügt | GS 2019.006 |
 | 08.11.2018 | 01.04.2019 | Anhang 1 | Inhalt geändert | GS 2019.006 |
 | 08.11.2018 | 01.04.2019 | Anhang 2 | Inhalt geändert | GS 2019.006 |
+| 12.12.2019 | 01.04.2020 | § 2 Abs. 1 | geändert | GS 2020.018 |
+| 12.12.2019 | 01.04.2020 | § 4 Abs. 1 | geändert | GS 2020.018 |
+| 12.12.2019 | 01.04.2020 | § 4 Abs. 2 | geändert | GS 2020.018 |
+| 12.12.2019 | 01.04.2020 | § 6 | Titel geändert | GS 2020.018 |
+| 12.12.2019 | 01.04.2020 | § 6 Abs. 1 | geändert | GS 2020.018 |
+| 12.12.2019 | 01.04.2020 | § 6 Abs. 2 | geändert | GS 2020.018 |
+| 12.12.2019 | 01.04.2020 | § 6 Abs. 3 | aufgehoben | GS 2020.018 |
+| 12.12.2019 | 01.04.2020 | § 6a | eingefügt | GS 2020.018 |
+| 12.12.2019 | 01.04.2020 | § 9 Abs. 2 | geändert | GS 2020.018 |
+| 12.12.2019 | 01.04.2020 | § 10 Abs. 2 | geändert | GS 2020.018 |
+| 12.12.2019 | 01.04.2020 | Titel 1.2a | eingefügt | GS 2020.018 |
+| 12.12.2019 | 01.04.2020 | Titel 1.2a.1 | eingefügt | GS 2020.018 |
+| 12.12.2019 | 01.04.2020 | § 13a | eingefügt | GS 2020.018 |
+| 12.12.2019 | 01.04.2020 | § 13b | eingefügt | GS 2020.018 |
+| 12.12.2019 | 01.04.2020 | § 13c | eingefügt | GS 2020.018 |
+| 12.12.2019 | 01.04.2020 | Titel 1.2a.2 | eingefügt | GS 2020.018 |
+| 12.12.2019 | 01.04.2020 | § 13d | eingefügt | GS 2020.018 |
+| 12.12.2019 | 01.04.2020 | § 13e | eingefügt | GS 2020.018 |
+| 12.12.2019 | 01.04.2020 | Titel 1.2a.3 | eingefügt | GS 2020.018 |
+| 12.12.2019 | 01.04.2020 | § 13f | eingefügt | GS 2020.018 |
+| 12.12.2019 | 01.04.2020 | Anhang 1 | Inhalt geändert | GS 2020.018 |
+| 12.12.2019 | 01.04.2020 | Anhang 2 | Inhalt geändert | GS 2020.018 |
