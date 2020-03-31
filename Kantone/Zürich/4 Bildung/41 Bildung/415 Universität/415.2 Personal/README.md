@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,5 @@
 | [415.215](415.215%20Reglement%20%C3%BCber%20die%20Funktionszulagen%20f%C3%BCr%20Professorinnen%20und%20Professoren%20der%20Universit%C3%A4t.md) | Reglement über die Funktionszulagen für Professorinnen und Professoren der Universität |  | 2004-03-01 | 2014-10-01 |
 | [415.215.3](415.215.3%20Reglement%20%C3%BCber%20die%20leistungsabh%C3%A4ngige%20Entsch%C3%A4digung%20f%C3%BCr%20die%20F%C3%BChrung%20von%20vorwiegend%E2%80%A6.md) | Reglement über die leistungsabhängige Entschädigung für die Führung von vorwiegend dienstleistungserbringenden Organisationseinheiten an der Medizinischen Fakultät der Universität Zürich |  | 2003-01-01 | 2003-01-01 |
 | [415.22](415.22%20Verordnung%20%C3%BCber%20das%20Ruhegehalt%20der%20Professorinnen%20und%20Professoren%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Verordnung über das Ruhegehalt der Professorinnen und Professoren der Universität Zürich |  | 2000-01-01 | 2000-01-01 |
+| [415.23](415.23%20Rahmenverordnung%20%C3%BCber%20die%20Habilitation%20an%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28RVO%20Habil%29.md) | Rahmenverordnung über die Habilitation an der Universität Zürich | RVO Habil | 2020-04-01 | 2020-04-01 |
+| [415.24](415.24%20Rahmenverordnung%20%C3%BCber%20die%20Titularprofessur%20an%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28RVO%20TP%29.md) | Rahmenverordnung über die Titularprofessur an der Universität Zürich | RVO TP | 2020-04-01 | 2020-04-01 |
