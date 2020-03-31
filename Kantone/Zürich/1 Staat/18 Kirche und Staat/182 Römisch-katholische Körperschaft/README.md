@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [182.15](182.15%20Entsch%C3%A4digungsreglement%20der%20R%C3%B6misch-katholischen%20K%C3%B6rperschaft%20des%20Kantons%E2%80%A6%20%28Entsch%C3%A4digungsreglement%2C%20ER%29.md) | Entschädigungsreglement der Römisch-katholischen Körperschaft des Kantons Zürich | Entschädigungsreglement, ER | 2010-01-01 | 2018-07-01 |
 | [182.21](182.21%20Gesch%C3%A4ftsordnung%20des%20Synodalrates%20der%20R%C3%B6misch-katholischen%E2%80%A6%20%28Gesch%C3%A4ftsordnung%20Synodalrat%3B%20GeschO%20SyR%29.md) | Geschäftsordnung des Synodalrates der Römisch-katholischen Körperschaft des Kantons Zürich | Geschäftsordnung Synodalrat; GeschO SyR | 2012-07-01 | 2019-07-01 |
 | [182.22](182.22%20Reglement%20%C3%BCber%20die%20Wahl%20der%20Pfarrer%20und%20Pfarreibeauftragten%20%28RWPP%29.md) | Reglement über die Wahl der Pfarrer und Pfarreibeauftragten | RWPP | 1964-09-09 | 2018-01-01 |
+| [182.23](182.23%20Reglement%20%C3%BCber%20die%20Organisation%2C%20die%20Aufgaben%20und%20Kompetenzen%E2%80%A6%20%28Personalreglement%20des%20Synodalrates%29.md) | Reglement über die Organisation, die Aufgaben und Kompetenzen der Personalkommission sowie die Delegation von Aufgaben und Kompetenzen an einzelne Kaderangestellte der Römisch-katholischen Körperschaft des Kantons Zürich | Personalreglement des Synodalrates | 2020-04-01 | 2020-04-01 |
 | [182.25](182.25%20Finanzordnung%20%C3%BCber%20den%20Finanzhaushalt%20und%20den%20Finanzausgleich%20der%20R%C3%B6misch-katholischen%E2%80%A6%20%28FO%29.md) | Finanzordnung über den Finanzhaushalt und den Finanzausgleich der Römisch-katholischen Körperschaft des Kantons Zürich (FO) |  | 1995-03-09 | 2020-01-01 |
 | [182.26](182.26%20Reglement%20der%20R%C3%B6misch-katholischen%20K%C3%B6rperschaft%20des%20Kantons%20Z%C3%BCrich%E2%80%A6%20%28Baubeitragsreglement%29.md) | Reglement der Römisch-katholischen Körperschaft des Kantons Zürich über Baukostenbeiträge an die römisch-katholischen Kirchgemeinden des Kantons Zürich | Baubeitragsreglement | 2007-01-01 | 2019-01-01 |
 | [182.31](182.31%20Gesch%C3%A4ftsordnung%20der%20Synode%20der%20R%C3%B6misch-katholischen%20K%C3%B6rperschaft%20des%20Kantons%20Z%C3%BCrich%20%28GOS%29.md) | Geschäftsordnung der Synode der Römisch-katholischen Körperschaft des Kantons Zürich | GOS | 2010-01-01 | 2019-06-01 |
