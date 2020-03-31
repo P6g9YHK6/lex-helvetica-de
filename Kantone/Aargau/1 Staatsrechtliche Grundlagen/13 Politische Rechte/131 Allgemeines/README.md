@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [131.100](131.100%20Gesetz%20%C3%BCber%20die%20politischen%20Rechte%20%28GPR%29.md) | Gesetz über die politischen Rechte | GPR | 2003-01-01 | 2019-07-01 ([AG 2020/1-04](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1413/pdf_file)) |
+| [131.100](131.100%20Gesetz%20%C3%BCber%20die%20politischen%20Rechte%20%28GPR%29.md) | Gesetz über die politischen Rechte | GPR | 2003-01-01 | 2020-04-01 ([AG 2020/1-04](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1413/pdf_file)) |
 | [131.111](131.111%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20politischen%20Rechte%20%28VGPR%29.md) | Verordnung zum Gesetz über die politischen Rechte | VGPR | 2005-09-01 | 2020-04-01 |
 | [131.112](131.112%20Verordnung%20%C3%BCber%20den%20Fristenstillstand%20bei%20kantonalen%20Volksinitiativen%20und%20Referenden%20und%20bei%E2%80%A6.md) | Verordnung über den Fristenstillstand bei kantonalen Volksinitiativen und Referenden und bei Volksinitiativen und Referenden in Gemeinden und Gemeindeverbänden |  | 2020-03-25 | 2020-03-25 |
 | [131.131](131.131%20Verordnung%20%C3%BCber%20die%20Wahl%20des%20Nationalrates.md) | Verordnung über die Wahl des Nationalrates |  | 1995-03-01 | 2015-07-01 |
