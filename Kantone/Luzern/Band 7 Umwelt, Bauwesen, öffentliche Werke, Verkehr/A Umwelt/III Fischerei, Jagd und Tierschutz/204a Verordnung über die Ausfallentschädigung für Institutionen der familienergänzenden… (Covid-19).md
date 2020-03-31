@@ -3,7 +3,7 @@ canton: "LU"
 nr: "204a"
 title: "Verordnung über die Ausfallentschädigung für Institutionen der familienergänzenden Kinderbetreuung aufgrund der ausserordentlichen Lage infolge des Coronavirus (Covid-19)"
 link: "https://www.lexfind.ch/fe/de/tol/32589"
-version_date: "2020-03-17"
+version_date: "2020-04-01"
 type: "Verordnung"
 in_force_since: "2020-03-17"
 source_format: "pdf"
@@ -11,15 +11,15 @@ source_format: "pdf"
 
 # Nr. 204a Verordnung über die Ausfallentschädigung für Institutionen der familienergänzenden Kinderbetreuung aufgrund der ausserordentlichen Lage infolge des Coronavirus (Covid-19)
 
-## vom 12. Mai 2020 (Stand 17. März 2020)
+## vom 12. Mai 2020 (Stand 1. April 2020)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 56 Absatz 3 der Kantonsverfassung vom 17. Juni 2007[^vom_12_mai_2020_stand_17_märz_2020-1], auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf § 56 Absatz 3 der Kantonsverfassung vom 17. Juni 2007[^vom_12_mai_2020_stand_1_april_2020-1], auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_12_mai_2020_stand_17_märz_2020-1]: SRL Nr. 1 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. K 2020 1603 | G 2020-035 
+[^vom_12_mai_2020_stand_1_april_2020-1]: SRL Nr. 1 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. K 2020 1603 | G 2020-035 
 
 ### § 1 <a id="art-1"></a>
 
@@ -29,7 +29,7 @@ beschliesst:
 
 #### § 2 <a id="art-2"></a>
 
-<sup>1</sup> Der Kanton kann auf Gesuch hin subsidiär eine Ausfallentschädigung für Institutionen der familienergänzenden Kinderbetreuung mit Standort im Kanton Luzern ausrichten, wenn sie ihren Betrieb vom 17. März bis 17. Juni 2020 während mindestens eines Monats aufrechterhalten. *
+<sup>1</sup> Der Kanton kann auf Gesuch hin subsidiär eine Ausfallentschädigung für Institutionen der familienergänzenden Kinderbetreuung mit Standort im Kanton Luzern ausrichten, wenn sie ihren Betrieb vom 1. April bis zum 30. Juni 2020 während mindestens eines Monats aufrechterhalten.
 
 <sup>2</sup> Es besteht kein Rechtsanspruch auf die Ausfallentschädigung.
 
@@ -39,7 +39,7 @@ beschliesst:
 
 #### § 3 <a id="art-3"></a>
 
-<sup>1</sup> Mit der Ausfallentschädigung werden die den Institutionen wegen der Coronavirus- Krise entgangenen Betreuungsbeiträge der Eltern vom 17. März bis 17. Juni 2020 übernommen. *
+<sup>1</sup> Mit der Ausfallentschädigung werden die den Institutionen wegen der Coronavirus- Krise entgangenen Betreuungsbeiträge der Eltern vom 1. April bis zum 30. Juni 2020 übernommen.
 
 <sup>2</sup> Als entgangene Betreuungsbeiträge gelten die Elternbeiträge gemäss § 1 Absatz 4.
 
@@ -51,7 +51,7 @@ beschliesst:
 
 #### § 4 <a id="art-4"></a>
 
-<sup>1</sup> Gesuche um Ausfallentschädigung sind bei der Dienststelle Soziales und Gesellschaft bis spätestens am 17. Juli 2020 einzureichen. *
+<sup>1</sup> Gesuche um Ausfallentschädigung sind bei der Dienststelle Soziales und Gesellschaft bis spätestens am 1. August 2020 einzureichen.
 
 <sup>2</sup> Diese prüft das Gesuch und entscheidet endgültig über die Ausrichtung der Ausfallentschädigung.
 
@@ -81,64 +81,14 @@ beschliesst:
 
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
-| Erlass | 12.05.2020 | 17.03.2020 | Erstfassung | K 2020 1603 \| G 2020- |
+| Erlass | 12.05.2020 | 01.04.2020 | Erstfassung | K 2020 1603 \| G 2020- |
 
-<sup>035</sup>
-
-| § 1 Abs. 4 | 09.06.2020 | 17.03.2020 | geändert | K 2020 1984 \| G 2020- |
-|---|---|---|---|---|
-
-<sup>044</sup>
-
-| § 2 Abs. 1 | 09.06.2020 | 17.03.2020 | geändert | K 2020 1984 \| G 2020- |
-|---|---|---|---|---|
-
-<sup>044</sup>
-
-| § 3 Abs. 1 | 09.06.2020 | 17.03.2020 | geändert | K 2020 1984 \| G 2020- |
-|---|---|---|---|---|
-
-<sup>044</sup>
-
-| § 4 Abs. 1 | 09.06.2020 | 17.03.2020 | geändert | K 2020 1984 \| G 2020- |
-|---|---|---|---|---|
-
-<sup>044</sup>
-
-| § 8 Abs. 1 | 09.06.2020 | 17.03.2020 | geändert | K 2020 1984 \| G 2020- |
-|---|---|---|---|---|
-
-<sup>044</sup> 5
+<sup>035</sup> 5
 
 Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
-| 12.05.2020 | 17.03.2020 | Erlass | Erstfassung | K 2020 1603 \| G 2020- |
+| 12.05.2020 | 01.04.2020 | Erlass | Erstfassung | K 2020 1603 \| G 2020- |
 
 <sup>035</sup>
-
-| 09.06.2020 | 17.03.2020 | § 1 Abs. 4 | geändert | K 2020 1984 \| G 2020- |
-|---|---|---|---|---|
-
-<sup>044</sup>
-
-| 09.06.2020 | 17.03.2020 | § 2 Abs. 1 | geändert | K 2020 1984 \| G 2020- |
-|---|---|---|---|---|
-
-<sup>044</sup>
-
-| 09.06.2020 | 17.03.2020 | § 3 Abs. 1 | geändert | K 2020 1984 \| G 2020- |
-|---|---|---|---|---|
-
-<sup>044</sup>
-
-| 09.06.2020 | 17.03.2020 | § 4 Abs. 1 | geändert | K 2020 1984 \| G 2020- |
-|---|---|---|---|---|
-
-<sup>044</sup>
-
-| 09.06.2020 | 17.03.2020 | § 8 Abs. 1 | geändert | K 2020 1984 \| G 2020- |
-|---|---|---|---|---|
-
-<sup>044</sup>
