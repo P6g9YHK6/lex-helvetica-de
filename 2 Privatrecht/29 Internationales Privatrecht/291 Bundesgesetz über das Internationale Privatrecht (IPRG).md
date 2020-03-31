@@ -3,8 +3,8 @@ sr: "291"
 title: "Bundesgesetz vom 18. Dezember 1987 über das Internationale Privatrecht (IPRG)"
 short: "IPRG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20190101/de"
-version_date: "2019-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20200401/de"
+version_date: "2020-04-01"
 type: "Bundesgesetz"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (IPRG)
 
-vom 18. Dezember 1987 (Stand am 1. Januar 2019)
+vom 18. Dezember 1987 (Stand am 1. April 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -1157,7 +1157,7 @@ Die Bestimmungen anderer Gesetze über dingliche Rechte an Schiffen, Luftfahrzeu
 
 - a. wenn sie im Staat ergangen sind, in dem der Beklagte seinen Wohnsitz hat; oder
 - b. wenn sie im Staat, in dem die Sache liegt, ergangen sind, sofern der Beklagte dort seinen gewöhnlichen Aufenthalt hatte.
-- c.[^art_108-1] …
+- c.[^art_108-1] ...
 
 [^art_108-1]: Aufgehoben durch Art. 2 des BB vom 3. Okt. 2008 über die Genehmigung und die Umsetzung des Übereinkommens über die auf bestimmte Rechte an intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung, mit Wirkung seit 1. Jan. 2010 (AS 2009 6579; BBl 2006 9315). 
 
@@ -1208,10 +1208,13 @@ Ausländische Entscheidungen über intermediärverwahrte Wertpapiere werden in d
 
 <sup>2</sup> Für Klagen betreffend Verletzung von Immaterialgüterrechten sind die schweizerischen Gerichte am Wohnsitz des Beklagten oder, wenn ein solcher fehlt, diejenigen an seinem gewöhnlichen Aufenthaltsort zuständig. Überdies sind die schweizerischen Gerichte am Handlungs- und Erfolgsort sowie für Klagen aufgrund der Tätigkeit einer Niederlassung in der Schweiz die Gerichte am Ort der Niederlassung zuständig.
 
-<sup>3</sup> …[^art_109-2]
+<sup>2bis</sup> Für Klagen betreffend gesetzliche Vergütungsansprüche für die rechtmässige Nutzung eines Immaterialguts gilt Absatz 2 sinngemäss.[^art_109-2]
+
+<sup>3</sup> …[^art_109-3]
 
 [^art_109-1]: Fassung gemäss Anhang Ziff. 5 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1). 
-[^art_109-2]: Aufgehoben durch Art. 3 Ziff. 3 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), mit Wirkung seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777). 
+[^art_109-2]: Eingefügt durch Anhang Ziff. 2 des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591). 
+[^art_109-3]: Aufgehoben durch Art. 3 Ziff. 3 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), mit Wirkung seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777). 
 
 ### II. Anwendbares Recht
 
@@ -1429,7 +1432,10 @@ Für Klagen aus ungerechtfertigter Bereicherung sind die schweizerischen Gericht
 
 <sup>1</sup> Für Klagen aus unerlaubter Handlung sind die schweizerischen Gerichte am Wohnsitz des Beklagten oder, wenn ein solcher fehlt, diejenigen an seinem gewöhnlichen Aufenthaltsort zuständig. Überdies sind die schweizerischen Gerichte am Handlungs- oder Erfolgsort sowie für Klagen aufgrund der Tätigkeit einer Niederlassung in der Schweiz die Gerichte am Ort der Niederlassung zuständig.
 
+<sup>2</sup> …[^art_129-2]
+
 [^art_129-1]: Fassung gemäss Anhang Ziff. 5 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1). 
+[^art_129-2]: Aufgehoben durch Art. 3 Ziff. 3 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), mit Wirkung seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777). 
 
 ##### 2. Im Besonderen
 
@@ -1454,15 +1460,11 @@ Für Klagen aufgrund eines unmittelbaren Forderungsrechts gegen den Haftpflichtv
 
 #### II. Anwendbares Recht
 
-##### 1. Im Allgemeinen
-
-###### a. Rechtswahl
-
-###### Art. 132 <a id="art-132"></a>
+##### Art. 132 <a id="art-132"></a>
 
 Die Parteien können nach Eintritt des schädigenden Ereignisses stets vereinbaren, dass das Recht am Gerichtsort anzuwenden ist.
 
-###### b. Fehlen einer Rechtswahl
+##### b. Fehlen einer Rechtswahl
 
 ###### Art. 133 <a id="art-133"></a>
 
@@ -1527,7 +1529,7 @@ Ansprüche aus schädigenden Einwirkungen, die von einem Grundstück ausgehen, u
 - b. dem Recht des Staates, in dem der Urheber der Verletzung seine Niederlassung oder seinen gewöhnlichen Aufenthalt hat, oder
 - c. dem Recht des Staates, in dem der Erfolg der verletzenden Handlung eintritt, sofern der Schädiger mit dem Eintritt des Erfolges in diesem Staat rechnen musste.
 
-<sup>2</sup> Das Gegendarstellungsrecht gegenüber periodisch erscheinenden Medien richtet sich ausschliesslich nach dem Recht des Staates, in dem das Druckerzeugnis erschienen ist oder von dem aus die Radio- oder Fernsehsendung verbreitet wurde
+<sup>2</sup> Das Gegendarstellungsrecht gegenüber periodisch erscheinenden Medien richtet sich ausschliesslich nach dem Recht des Staates, in dem das Druckerzeugnis erschienen ist oder von dem aus die Radio- oder Fernsehsendung verbreitet wurde.
 
 <sup>3</sup> Absatz 1 ist auch anwendbar auf Ansprüche aus Verletzung der Persönlichkeit durch das Bearbeiten von Personendaten sowie aus Beeinträchtigung des Rechts auf Auskunft über Personendaten.[^art_139-1]
 
@@ -1607,7 +1609,7 @@ Hat der Gläubiger Ansprüche gegen mehrere Schuldner, so unterstehen die Rechts
 
 <sup>3</sup> In welcher Währung zu zahlen ist, richtet sich nach dem Recht des Staates, in dem die Zahlung zu erfolgen hat.
 
-#### IV. Verjährung und Erlöschen einer Forderung
+#### IV. Verjährung und Erlöschen
 
 ##### Art. 148 <a id="art-148"></a>
 
@@ -1637,9 +1639,9 @@ Hat der Gläubiger Ansprüche gegen mehrere Schuldner, so unterstehen die Rechts
 
 [^art_149-1]: Fassung gemäss Art. 3 Ziff. 3 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777). 
 
-## 9a. Kapitel:[^9a_kapitel_64_trusts-1] Trusts
+## 9a. Kapitel:[^9a_kapitel_65_trusts-1] Trusts
 
-[^9a_kapitel_64_trusts-1]: Eingefügt durch Art. 2 des BB vom 20. Dez. 2006 über die Genehmigung und Umsetzung des Haager Übereink. über das auf Trusts anzuwendende Recht und über ihre Anerkennung, in Kraft seit 1. Juli 2007 (AS 2007 2849; BBl 2006 551). 
+[^9a_kapitel_65_trusts-1]: Eingefügt durch Art. 2 des BB vom 20. Dez. 2006 über die Genehmigung und Umsetzung des Haager Übereink. über das auf Trusts anzuwendende Recht und über ihre Anerkennung, in Kraft seit 1. Juli 2007 (AS 2007 2849; BBl 2006 551). 
 
 ### I. Begriff
 
@@ -1890,7 +1892,7 @@ Werden die Geschäfte einer Gesellschaft, die nach ausländischem Recht gegründ
 
 [^art_163c-1]: Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004 2617; BBl 2000 4337). 
 
-#### 4. Spaltung und Vermögens-
+#### 4. Spaltung und Vermögensübertragung
 
 ##### Art. 163d[^art_163d-1] <a id="art-163d"></a>
 
@@ -2046,7 +2048,7 @@ Sobald die Anerkennung des ausländischen Konkursdekrets beantragt ist, kann das
 
 <sup>3</sup> Ist ein Gläubiger in einem ausländischen Verfahren, das mit dem Konkurs in Zusammenhang steht, teilweise befriedigt worden, so ist dieser Teil nach Abzug der ihm entstandenen Kosten im schweizerischen Verfahren auf die Konkursdividende anzurechnen.
 
-[^art_172-1]: SR 281.1 
+[^art_172-1]: SR 281.1
 [^art_172-2]: Fassung gemäss Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125). 
 [^art_172-3]: Fassung gemäss Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125). 
 
@@ -2378,3 +2380,7 @@ Es werden aufgehoben:
 [^i_aufhebung_des_geltenden_bundesrechts-6]: SR 232.16
 
 #### II. Änderung des geltenden Bundesrechts
+
+…[^ii_änderung_des_geltenden_bundesrechts-1]
+
+[^ii_änderung_des_geltenden_bundesrechts-1]: Die Änderungen können unter AS 1988 1776 konsultiert werden.
