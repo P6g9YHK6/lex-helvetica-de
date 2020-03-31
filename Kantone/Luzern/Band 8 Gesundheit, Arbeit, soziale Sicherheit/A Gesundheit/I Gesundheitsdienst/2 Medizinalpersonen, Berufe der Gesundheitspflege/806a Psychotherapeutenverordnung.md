@@ -3,7 +3,7 @@ canton: "LU"
 nr: "806a"
 title: "Psychotherapeutenverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/806a"
-version_date: "2015-01-01"
+version_date: "2020-04-01"
 type: "Verordnung"
 adopted: "2013-04-16"
 in_force_since: "2009-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Psychotherapeutenverordnung
 
-vom 16.04.2013 (Stand 01.01.2015)
+vom 16.04.2013 (Stand 01.04.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -31,11 +31,11 @@ beschliesst:
 <sup>1</sup> Die Verordnung regelt
 
 - a. die Einzelheiten der Berufsausübungsbewilligung (Bewilligung) für die psychologische Psychotherapie,
-- b. die besonderen Rechte und Pflichten der Personen, welche die psychologische Psychotherapie fachlich selbständig und gewerbsmässig ausüben.
+- b. die besonderen Rechte und Pflichten der Personen, welche die psychologische Psychotherapie fachlich eigenverantwortlich ausüben.
 
 ### § 2 Dienststelle Gesundheit und Sport[^art_1-1] <a id="art-2"></a>
 
-<sup>1</sup> Die Dienststelle Gesundheit und Sport beaufsichtigt Personen, die im Kanton die psychologische Psychotherapie fachlich selbständig ausüben.
+<sup>1</sup> Die Dienststelle Gesundheit und Sport beaufsichtigt Personen, die im Kanton die psychologische Psychotherapie fachlich eigenverantwortlich ausüben.
 
 <sup>2</sup> Sie ist insbesondere zuständig für
 
@@ -52,13 +52,13 @@ beschliesst:
 
 ### § 3 Grundsatz <a id="art-3"></a>
 
-<sup>1</sup> Die fachlich selbständige und gewerbsmässige Ausübung der psychologischen Psychotherapie ist bewilligungspflichtig.
+<sup>1</sup> Die fachlich eigenverantwortliche Ausübung der psychologischen Psychotherapie ist bewilligungspflichtig.
 
-<sup>2</sup> Keine Bewilligung benötigt, wer die psychologische Psychotherapie unter der fachlichen Kontrolle eines Arztes oder einer Ärztin oder eines Psychotherapeuten oder einer Psychotherapeutin mit Berufsausübungsbewilligung ausübt.
+<sup>2</sup> Keine Bewilligung benötigt, wer die psychologische Psychotherapie unter der fachlichen Kontrolle, in den Räumlichkeiten und im Namen und Auftrag eines Arztes oder einer Ärztin oder eines Psychotherapeuten oder einer Psychotherapeutin mit Berufsausübungsbewilligung ausübt (delegierte Psychotherapie).
 
 ### § 4 Bewilligungsvoraussetzungen <a id="art-4"></a>
 
-<sup>1</sup> Eine Bewilligung zur fachlich selbständigen und gewerbsmässigen Ausübung der psychologischen Psychotherapie wird an Gesuchstellende erteilt, welche die Voraussetzungen gemäss Artikel 24 des Bundesgesetzes über die Psychologieberufe (Psychologieberufegesetz, PsyG) vom 18. März 2011[^art_4-1] erfüllen.
+<sup>1</sup> Eine Bewilligung zur fachlich eigenverantwortlichen Ausübung der psychologischen Psychotherapie wird an Gesuchstellende erteilt, welche die Voraussetzungen gemäss Artikel 24 des Bundesgesetzes über die Psychologieberufe (Psychologieberufegesetz, PsyG) vom 18. März 2011[^art_4-1] erfüllen.
 
 [^art_4-1]: SR [935.81](https://db.clex.ch/link/Bund/935.81/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -66,17 +66,17 @@ beschliesst:
 
 <sup>1</sup> Dem Gesuch sind beizufügen
 
-- a. ein eidgenössischer oder ein als gleichwertig anerkannter ausländischer Weiterbildungstitel in Psychotherapie,
-- b. ein Auszug aus dem Zentralstrafregister oder ein gleichwertiges Dokument des Herkunftsstaates,
-- c. Unterlagen über eine genügende Berufshaftpflichtversicherung oder über andere, gleichwertige Sicherheiten.
+- a. der Nachweis eines eidgenössischen oder eines als gleichwertig anerkannten ausländischen Weiterbildungstitels in Psychotherapie,
+- b. ein Auszug aus dem Schweizerischen Strafregister oder ein gleichwertiges Dokument des Herkunftsstaates.
+- c. …
 
 <sup>2</sup> Die Dienststelle Gesundheit und Sport kann weitere Unterlagen verlangen, namentlich Bewilligungen und Unbedenklichkeitsbescheinigungen anderer Kantone.
 
 ### § 6 Dienstleistungserbringerinnen und -erbringer <a id="art-6"></a>
 
-<sup>1</sup> Inhaberinnen und Inhaber einer Bewilligung eines anderen Kantons, welche die psychologische Psychotherapie während längstens 90 Tagen pro Kalenderjahr im Kanton Luzern selbständig ausüben wollen, haben dies bei der Dienststelle Gesundheit und Sport schriftlich zu melden. Mit der Meldung ist die Kopie der Berufsausübungsbewilligung des anderen Kantons und eine Unbedenklichkeitsbescheinigung der Behörde einzureichen, welche diese Bewilligung erteilt hat.
+<sup>1</sup> Inhaberinnen und Inhaber einer Bewilligung eines anderen Kantons, welche die psychologische Psychotherapie während längstens 90 Tagen pro Kalenderjahr im Kanton Luzern in eigener fachlicher Verantwortung ausüben wollen, haben dies bei der Dienststelle Gesundheit und Sport schriftlich zu melden. Mit der Meldung ist die Kopie der Berufsausübungsbewilligung des anderen Kantons und eine Unbedenklichkeitsbescheinigung der Behörde einzureichen, welche diese Bewilligung erteilt hat.
 
-<sup>2</sup> Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen während längstens 90 Tagen pro Kalenderjahr die psychologische Psychotherapie in der Schweiz ohne Bewilligung selbständig ausüben dürfen, müssen sich gemäss dem Verfahren melden, das im Bundesgesetz über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 14. Dezember 2012[^art_6-1] festgelegt ist.
+<sup>2</sup> Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen während längstens 90 Tagen pro Kalenderjahr die psychologische Psychotherapie in der Schweiz ohne Bewilligung in eigener fachlicher Verantwortung ausüben dürfen, müssen sich gemäss dem Verfahren melden, das im Bundesgesetz über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 14. Dezember 2012[^art_6-1] festgelegt ist.
 
 <sup>3</sup> Dienstleistungserbringerinnen und -erbringer nach den Absätzen 1 und 2 dürfen ihren Beruf erst ausüben, wenn die Dienststelle Gesundheit und Sport die Erfüllung der entsprechenden Voraussetzungen bestätigt hat. Die Dienststelle trägt die Meldung in das Register der Psychologieberufe ein.
 
@@ -94,7 +94,7 @@ beschliesst:
 
 ### § 8 Meldepflicht <a id="art-8"></a>
 
-<sup>1</sup> Der Bewilligungsinhaber oder die Bewilligungsinhaberin hat die Eröffnung, die Verlegung oder die Aufgabe der Praxis der Dienststelle Gesundheit und Sport rechtzeitig zu melden.
+<sup>1</sup> Aufnahme, Verlegung und Einstellung der fachlich eigenverantwortlichen Tätigkeit sowie Namenswechsel sind der Dienststelle gemäss § 2 umgehend zu melden.
 
 ### § 9 Aufzeichnungen <a id="art-9"></a>
 
@@ -142,3 +142,14 @@ G 2013 164
 |---|---|---|---|---|
 | 16.04.2013 | 01.04.2013 | Erlass | Erstfassung | G 2013 164 |
 | 29.10.2013 | 01.12.2013 | § 6 | geändert | G 2013 570 |
+| 03.03.2020 | 01.04.2020 | § 1 Abs. 1, b. | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 2 Abs. 1 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 3 Abs. 1 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 3 Abs. 2 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 4 Abs. 1 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 5 Abs. 1, a. | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 5 Abs. 1, b. | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 5 Abs. 1, c. | aufgehoben | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 6 Abs. 1 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 6 Abs. 2 | geändert | G 2020-015 |
+| 03.03.2020 | 01.04.2020 | § 8 Abs. 1 | geändert | G 2020-015 |
