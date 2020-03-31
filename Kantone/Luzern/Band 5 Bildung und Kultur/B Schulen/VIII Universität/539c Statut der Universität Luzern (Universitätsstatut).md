@@ -4,7 +4,7 @@ nr: "539c"
 title: "Statut der Universität Luzern"
 short: "Universitätsstatut"
 link: "https://srl.lu.ch/app/de/texts_of_law/539c"
-version_date: "2019-08-01"
+version_date: "2020-04-01"
 type: "Anderes"
 adopted: "2023-12-13"
 in_force_since: "2005-10-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Statut der Universität Luzern
 
-vom 12.12.2001 (Stand 01.08.2019)
+vom 12.12.2001 (Stand 01.04.2020)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -394,9 +394,13 @@ Es bestehen folgende Zuständigkeiten:
 
 <sup>1</sup> Die Universität unterhält eine Ombudsstelle, die von einer oder mehreren Vertrauenspersonen geführt wird.
 
+<sup>1 <sup>bis</sup></sup> Die Ombudsstelle wird vom Universitätsrat auf Antrag der Präsidentin oder des Präsidenten gewählt. Die Amtsdauer beträgt vier Jahre. Wiederwahl ist möglich.
+
 <sup>2</sup> Mitarbeitende und Studierende der Universität können sich in Konfliktsituationen mit Universitätsangehörigen an die Ombudsstelle wenden und diese um Vermittlung ersuchen.
 
 <sup>3</sup> Die Ombudsstelle berät die an sie gelangenden Mitarbeitenden und Studierenden und strebt eine einvernehmliche Regelung an.
+
+<sup>4</sup> Die Ombudsstelle legt der Präsidentin oder dem Präsidenten des Universitätsrates jährlich einen schriftlichen Tätigkeitsbericht vor.
 
 ### 2.4 Bibliothek
 
@@ -800,3 +804,5 @@ G 2002 65
 | 27.03.2019 | 01.08.2019 | § 24 Abs. 3 | geändert | G 2019-013 |
 | 27.03.2019 | 01.08.2019 | § 25 Abs. 2 | geändert | G 2019-013 |
 | 27.03.2019 | 01.08.2019 | § 25 Abs. 3 | geändert | G 2019-013 |
+| 25.03.2020 | 01.04.2020 | § 25a Abs. 1 <sup>bis</sup> | eingefügt | G 2020-023 |
+| 25.03.2020 | 01.04.2020 | § 25a Abs. 4 | eingefügt | G 2020-023 |
