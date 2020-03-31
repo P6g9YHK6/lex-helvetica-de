@@ -15,4 +15,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [204a](204a%20Verordnung%20%C3%BCber%20die%20Ausfallentsch%C3%A4digung%20f%C3%BCr%20Institutionen%20der%20familienerg%C3%A4nzenden%E2%80%A6%20%28Covid-19%29.md) | Verordnung über die Ausfallentschädigung für Institutionen der familienergänzenden Kinderbetreuung aufgrund der ausserordentlichen Lage infolge des Coronavirus (Covid-19) |  | 2020-03-17 | 2020-03-17 |
+| [204a](204a%20Verordnung%20%C3%BCber%20die%20Ausfallentsch%C3%A4digung%20f%C3%BCr%20Institutionen%20der%20familienerg%C3%A4nzenden%E2%80%A6%20%28Covid-19%29.md) | Verordnung über die Ausfallentschädigung für Institutionen der familienergänzenden Kinderbetreuung aufgrund der ausserordentlichen Lage infolge des Coronavirus (Covid-19) |  | 2020-03-17 | 2020-04-01 |
