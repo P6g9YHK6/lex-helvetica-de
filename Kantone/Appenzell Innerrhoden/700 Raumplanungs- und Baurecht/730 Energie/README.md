@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [730.000](730.000%20Energiegesetz.md) | Energiegesetz | EnerG | 2004-04-25 | 2020-04-01 |
-| [730.010](730.010%20Energieverordnung%20%28EnerV%29.md) | Energieverordnung | EnerV | 2004-10-25 | 2014-03-11 |
+| [730.010](730.010%20Energieverordnung%20%28EnerV%29.md) | Energieverordnung | EnerV | 2004-10-25 | 2020-04-01 |
