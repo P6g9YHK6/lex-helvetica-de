@@ -26,4 +26,4 @@
 | [551.19](551.19%20Gesetz%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%E2%80%A6%20%28EV%20BWIS%29.md) | Gesetz über den Beitritt zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen | EV BWIS | 2007-06-01 | 2014-01-07 |
 | [551.191](551.191%20Verordnung%20zum%20Vollzug%20der%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Verordnung zum Vollzug der Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2013-08-01 |
 | [551.4](551.4%20Gesetz%20f%C3%BCr%20ein%20Polizei-%20und%20Justizzentrum%20Z%C3%BCrich.md) | Gesetz für ein Polizei- und Justizzentrum Zürich |  | 2004-04-01 | 2019-04-01 |
-| [551.5](551.5%20Verordnung%20%C3%BCber%20die%20kantonalen%20Polizeigef%C3%A4ngnisse.md) | Verordnung über die kantonalen Polizeigefängnisse |  | 2006-05-01 | 2013-01-01 |
+| [551.5](551.5%20Verordnung%20%C3%BCber%20die%20kantonalen%20Polizeigef%C3%A4ngnisse.md) | Verordnung über die kantonalen Polizeigefängnisse |  | 2006-05-01 | 2020-04-01 |
