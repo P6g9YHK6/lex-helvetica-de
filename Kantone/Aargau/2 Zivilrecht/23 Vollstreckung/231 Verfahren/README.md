@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [231.200](231.200%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs%20%28EG%20SchKG%29.md) | Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs | EG SchKG | 2006-01-01 | 2018-01-01 ([AG 2020/1-06](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1415/pdf_file)) |
+| [231.200](231.200%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs%20%28EG%20SchKG%29.md) | Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs | EG SchKG | 2006-01-01 | 2020-04-01 ([AG 2020/1-06](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1415/pdf_file)) |
 | [231.211](231.211%20Verordnung%20%C3%BCber%20die%20Pr%C3%BCfung%20zum%20Erwerb%20des%20F%C3%A4higkeitsausweises%20zur%20F%C3%BChrung%20eines%20Betreibungsamtes.md) | Verordnung über die Prüfung zum Erwerb des Fähigkeitsausweises zur Führung eines Betreibungsamtes |  | 2006-01-01 | 2011-01-01 |
