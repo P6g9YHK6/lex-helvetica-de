@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [281](281%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs%20%28EG%20zum%20SchKG%29.md) | Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs | EG zum SchKG | 1999-07-01 | 2019-01-01 |
+| [281](281%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs%20%28EG%20SchKG%29.md) | Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs | EG SchKG | 1999-07-01 | 2020-04-01 |
 | [281.1](281.1%20Verordnung%20%C3%BCber%20die%20Betreibungs-%20und%20Gemeindeammann%C3%A4mter%20%28VBG%29.md) | Verordnung über die Betreibungs- und Gemeindeammannämter | VBG | 1999-01-01 | 2011-01-01 |
 | [281.11](281.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Gemeindeammann%C3%A4mter%20%28GebV%20GA%29.md) | Verordnung über die Gebühren der Gemeindeammannämter | GebV GA | 2019-05-01 | 2019-05-01 |
 | [281.2](281.2%20Verordnung%20des%20Obergerichtes%20%C3%BCber%20die%20Gesch%C3%A4ftsf%C3%BChrung%20der%20Konkurs%C3%A4mter%20%28Kantonale%20Konkursverordnung%29.md) | Verordnung des Obergerichtes über die Geschäftsführung der Konkursämter | Kantonale Konkursverordnung | 2004-07-01 | 2011-01-01 |
