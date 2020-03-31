@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [721.1](721.1%20Bauverordnung.md) | Bauverordnung | BauV | 2006-01-01 | 2020-03-01 ([BE 20-012](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3523/pdf_file)) |
 | [721.2](721.2%20Regierungsratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28IVHB%29.md) | Regierungsratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe und Messweisen (IVHB) |  | 2008-03-12 | 2015-05-01 ([BE 17-021](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3009/pdf_file)) |
 | [721.3](721.3%20Verordnung%20%C3%BCber%20die%20Begriffe%20und%20Messweisen%20im%20Bauwesen%20%28BMBV%29.md) | Verordnung über die Begriffe und Messweisen im Bauwesen | BMBV | 2011-08-01 | 2019-07-01 ([BE 19-031](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3393/pdf_file)) |
+| [721.4](721.4%20Verordnung%20%C3%BCber%20die%20Spezialfinanzierung%20Mehrwertabgabe%20%28SMWAV%29.md) | Verordnung über die Spezialfinanzierung Mehrwertabgabe | SMWAV | 2020-04-01 | 2020-04-01 ([BE 20-018](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3537/pdf_file)) |
 | [723.13](723.13%20Dekret%20%C3%BCber%20das%20Normalbaureglement%20%28NBRD%29.md) | Dekret über das Normalbaureglement | NBRD | 1995-01-01 | 2017-04-01 ([BE 17-009](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2985/pdf_file)) |
 | [724.1](724.1%20Koordinationsgesetz%20%28KoG%29.md) | Koordinationsgesetz | KoG | 1998-01-01 | 2009-09-01 |
 | [725.1](725.1%20Dekret%20%C3%BCber%20das%20Baubewilligungsverfahren%20%28Baubewilligungsdekret%2C%20BewD%29.md) | Dekret über das Baubewilligungsverfahren | Baubewilligungsdekret, BewD | 2005-08-01 | 2017-04-01 ([BE 17-009](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2985/pdf_file)) |
