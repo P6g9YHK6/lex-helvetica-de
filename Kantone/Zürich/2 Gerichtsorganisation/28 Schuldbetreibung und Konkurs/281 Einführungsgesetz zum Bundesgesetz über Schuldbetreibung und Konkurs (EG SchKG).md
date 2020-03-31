@@ -2,9 +2,9 @@
 canton: "ZH"
 nr: "281"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
-short: "EG zum SchKG"
+short: "EG SchKG"
 link: "https://www.lexfind.ch/fe/de/tol/22220"
-version_date: "2019-01-01"
+version_date: "2020-04-01"
 type: "Gesetz"
 in_force_since: "1999-07-01"
 source_format: "pdf"
@@ -83,6 +83,8 @@ Die vom Betreibungsamt erhobenen Gebühren fallen in die Gemeindekasse.
 
 #### Aufsicht des Gemeindevorstands19
 
+#### Zusätzlicher Inhalt des Betreibungsauszugs
+
 ##### § 6.[^art_6-1] <a id="art-6"></a>
 
 <sup>1</sup> Der Gemeindevorstand<sup>19</sup> beaufsichtigt das Betreibungsamt in organisatorischer und personeller Hinsicht, soweit die Aufsicht nicht in die Zuständigkeit der Aufsichtsbehörden nach § 17 fällt.
@@ -91,7 +93,12 @@ Die vom Betreibungsamt erhobenen Gebühren fallen in die Gemeindekasse.
 
 <sup>3</sup> Die Aufsichtsbehörden nach § 17 und der Gemeindevorstand<sup>19</sup> informieren sich gegenseitig über Wahrnehmungen, die für die Aufsichtstätigkeit der anderen Behörde von Bedeutung sein können, namentlich über getroffene Massnahmen.
 
+§ 6 a.<sup>24</sup>    [^art_6-2] Wird ein Betreibungsauszug über eine Person verlangt, klärt das Betreibungsamt, ob die Person im Betreibungskreis gemeldet ist oder während der letzten fünf Jahre gemeldet war.
+
+<sup>2</sup> Das Betreibungsamt vermerkt auf dem Betreibungsauszug das Zuzugs- und das Wegzugsdatum, wenn diese innert der letzten fünf Jahre liegen, oder dass die Person innert dieser Frist nicht im Betreibungskreis gemeldet war.
+
 [^art_6-1]: Inkrafttreten: 1. Juli 2010.
+[^art_6-2]: OS 63, 553.
 
 ### C. Betreibungsbeamtinnen und Betreibungsbeamte
 
@@ -103,9 +110,7 @@ Die vom Betreibungsamt erhobenen Gebühren fallen in die Gemeindekasse.
 
 <sup>2</sup> Umfasst ein Betreibungskreis mehrere Gemeinden, bestimmt sich das Wahlorgan wie folgt:
 
-a. Sehen alle Gemeinden die Wahl oder Ernennung durch den Gemeindevorstand<sup>19</sup> vor, ist der Gemeindevorstand<sup>19</sup> der Sitzgemeinde Wahlorgan. Der Vertrag regelt, ob die Betreibungsbeamtin oder der Betreibungsbeamte gewählt oder ernannt wird.
-
-b. In den übrigen Fällen erfolgt die Wahl durch die Gesamtheit der Stimmberechtigten des Betreibungskreises an der Urne.
+a. Sehen alle Gemeinden die Wahl oder Ernennung durch den Gemeindevorstand<sup>19</sup> vor, ist der Gemeindevorstand<sup>19</sup> der Sitzgemeinde Wahlorgan. Der Vertrag regelt, ob die Betreibungsbeamtin oder der Betreibungsbeamte gewählt oder ernannt wird. b. In den übrigen Fällen erfolgt die Wahl durch die Gesamtheit der Stimmberechtigten des Betreibungskreises an der Urne.
 
 <sup>3</sup> Die Bezeichnung eines anderen Wahlorgans bedarf der Zustimmung der Mehrheit der Stimmenden im Betreibungskreis.
 
@@ -197,7 +202,7 @@ b. für die Durchführung der Prüfung Fr. 1000 bis Fr. 2500.
 
 ##### § 15.[^art_15-1] <a id="art-15"></a>
 
-Gegen Entscheide des Obergerichts im Zusammenhang mit der Erteilung und dem Entzug des Wahlfähigkeitsausweises und gegen Entscheide der Prüfungskommission kann beim Verwaltungsgericht Beschwerde gemäss §§ 41 ff. VRG[^art_15-2] erhoben werden.
+Gegen Entscheide des Obergerichts im Zusammenhang mit der Erteilung und dem Entzug des Wahlfähigkeitsausweises und gegen Entscheide der Prüfungskommission kann beim Verwaltungsgericht Beschwerde gemäss §§ 41ff. VRG[^art_15-2] erhoben werden.
 
 [^art_15-1]: Inkrafttreten: 1. Januar 2009.
 [^art_15-2]: LS 175.2.
@@ -227,11 +232,9 @@ Die Einteilung des Kantons in Konkurskreise und die Organisation der Konkursämt
 
 ### Beschwerdeverfahren nach
 
-### Art. 17 und 18 SchKG <a id="art-17-2"></a>
-
 #### § 18.<sup>15</sup> <a id="art-18"></a>
 
-Soweit das Bundesrecht keine Regelung enthält, richten sich das Beschwerdeverfahren und der Weiterzug nach §§ 83f. GOG[^art_18-1].
+Soweit das Bundesrecht keine Regelung enthält, richten sich das Beschwerdeverfahren und der Weiterzug nach §§ 83 f. GOG[^art_18-1].
 
 [^art_18-1]: LS 211.1.
 
@@ -272,7 +275,7 @@ Verfahren und Weiterzug richten sich nach den Bestimmungen der ZPO[^art_21-1], s
 
 #### § 22.[^art_22-1] <a id="art-22"></a>
 
-<sup>1</sup> Depositenanstalt im Sinne von Art. 24 SchKG[^art_22-2] ist die Zürcher Kantonalbank.
+<sup>1</sup> Depositenanstalt im Sinne von Art. 24 SchKG[^art_22-2] ist die Zürcher Kantonalbank.
 
 <sup>2</sup> Das Obergericht kann in begründeten Fällen eine andere Bank als Depositenanstalt bezeichnen.
 
@@ -366,6 +369,8 @@ Dieses Gesetz tritt nach seiner Genehmigung durch den Bund[^art_28-2] auf den vo
 <sup>22</sup> Die Gemeinden Oberstammheim, Unterstammheim und Waltalingen wurden nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar 2019 aus der Liste entfernt.
 
 <sup>23</sup> Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
+
+<sup>24</sup> Eingefügt durch G vom 9. September 2019 (OS 75, 107; ABl 2017-12-15). In Kraft seit 1. April 2020.
 
 [^art_28-1]: Inkrafttreten: 1. Juli 2010.
 [^art_28-2]: SR 281.1.
