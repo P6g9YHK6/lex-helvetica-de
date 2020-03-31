@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -14,5 +14,6 @@
 | [821.40.42](821.40.42%20Verordnung%20%C3%BCber%20die%20Verh%C3%A4ngung%20von%20Ordnungsbussen%20durch%20die%20Gemeinden%20Corminb%C5%93uf%2C%20Freiburg%E2%80%A6%20%28COVID-19%29.md) | Verordnung über die Verhängung von Ordnungsbussen durch die Gemeinden Corminbœuf, Freiburg, Givisiez, Granges-Paccot, Marly, Matran, Villars-sur-Glâne, Bulle, Murten, Romont, Estavayer und Châtel-Saint-Denis (COVID-19) |  | 2020-03-24 | 2020-03-24 |
 | [821.40.51](821.40.51%20Verordnung%20%C3%BCber%20den%20Fristenstillstand%20bei%20den%20politischen%20Rechten.md) | Verordnung über den Fristenstillstand bei den politischen Rechten |  | 2020-03-21 | 2020-03-21 |
 | [821.40.61](821.40.61%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20infolge%20des%20Coronavirus%20%28WMV-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen infolge des Coronavirus | WMV-COVID-19 | 2020-03-13 | 2020-03-13 |
-| [821.40.71](821.40.71%20Verordnung%20zur%20Einschr%C3%A4nkung%20des%20Betriebs%20der%20familienerg%C3%A4nzenden%E2%80%A6%20%28COVID-19%2C%20FBV-COVID-19%29.md) | Verordnung zur Einschränkung des Betriebs der familienergänzenden Tagesbetreuungseinrichtungen im Rahmen der Bekämpfung des Coronavirus (COVID-19) | FBV-COVID-19 | 2020-03-16 | 2020-03-16 |
+| [821.40.62](821.40.62%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20zur%20Abfederung%20der%20Auswirkungen%E2%80%A6%20%28WMT-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus im Tourismusbereich | WMT-COVID-19 | 2020-04-01 | 2020-04-01 |
+| [821.40.71](821.40.71%20Verordnung%20zur%20Einschr%C3%A4nkung%20des%20Betriebs%20der%20familienerg%C3%A4nzenden%E2%80%A6%20%28COVID-19%2C%20FBV-COVID-19%29.md) | Verordnung zur Einschränkung des Betriebs der familienergänzenden Tagesbetreuungseinrichtungen im Rahmen der Bekämpfung des Coronavirus (COVID-19) | FBV-COVID-19 | 2020-03-16 | 2020-04-01 |
 | [821.40.82](821.40.82%20Verordnung%20%C3%BCber%20die%20Sistierung%20der%20Verzugszinsen%20auf%20den%20Akontozahlungen%20f%C3%BCr%20die%20Steuerperiode%202020.md) | Verordnung über die Sistierung der Verzugszinsen auf den Akontozahlungen für die Steuerperiode 2020 |  | 2020-01-01 | 2020-01-01 |
