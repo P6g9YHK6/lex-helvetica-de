@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -22,4 +22,3 @@
 | [381.4](381.4%20Gesetz%20%C3%BCber%20die%20soziale%20Sicherung%20und%20Integration%20von%20Menschen%20mit%20Behinderung%20%28BehG%29.md) | Gesetz über die soziale Sicherung und Integration von Menschen mit Behinderung | BehG | 2013-01-01 | 2019-04-01 ([SG 2019-024](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1859/pdf_file)) |
 | [381.41](381.41%20Verordnung%20%C3%BCber%20die%20soziale%20Sicherung%20und%20Integration%20von%20Menschen%20mit%20Behinderung%20%28BehV%29.md) | Verordnung über die soziale Sicherung und Integration von Menschen mit Behinderung | BehV | 2013-01-01 | 2013-01-01 |
 | [381.42](381.42%20Regierungsbeschluss%20%C3%BCber%20die%20H%C3%B6chstans%C3%A4tze%20f%C3%BCr%20Leistungen%20in%20anerkannten%20Einrichtungen%E2%80%A6.md) | Regierungsbeschluss über die Höchstansätze für Leistungen in anerkannten Einrichtungen für erwachsene Menschen mit Behinderung |  | 2016-01-01 | 2017-01-01 ([SG 2016-093](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1679/pdf_file)) |
-| [381.928](381.928%20Grossratsbeschluss%20%C3%BCber%20Staatsbeitr%C3%A4ge%20an%20Umbau%20und%20Erneuerung%20des%20B%C3%BCrgerspitals%20St.Gallen.md) | Grossratsbeschluss über Staatsbeiträge an Umbau und Erneuerung des Bürgerspitals St.Gallen |  | 1996-01-11 | 1996-01-11 |
