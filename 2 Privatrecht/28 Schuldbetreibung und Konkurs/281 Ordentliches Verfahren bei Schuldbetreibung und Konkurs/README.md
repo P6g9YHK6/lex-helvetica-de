@@ -2,13 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
-
-## Bereiche
-
-| SR | Bereich | Erlasse |
-|---|---|---|
-| [281.2](281.2%20Vom%20SchKG%20abweichende%20insolvenzrechtliche%20Massnahmen%E2%80%A6/) | Vom SchKG abweichende insolvenzrechtliche Massnahmen zur Bewältigung der Covid-19-Epidemie | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="281.2%20Vom%20SchKG%20abweichende%20insolvenzrechtliche%20Massnahmen%E2%80%A6/281.241%20Verordnung%20%C3%BCber%20den%20Rechtsstillstand%20gem%C3%A4ss%20Artikel%2062%20des%20Bundesgesetzes%20%C3%BCber%20Schuldbetreibung%E2%80%A6.md">281.241</a> Verordnung vom 18. März 2020 über den Rechtsstillstand gemäss Artikel 62 des Bundesgesetzes über Schuldbetreibung und Konkurs</details> |
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
