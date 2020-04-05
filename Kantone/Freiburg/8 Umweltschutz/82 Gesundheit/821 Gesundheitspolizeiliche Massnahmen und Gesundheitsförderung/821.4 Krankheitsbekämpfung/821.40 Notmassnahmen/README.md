@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -16,4 +16,5 @@
 | [821.40.61](821.40.61%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20infolge%20des%20Coronavirus%20%28WMV-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen infolge des Coronavirus | WMV-COVID-19 | 2020-03-13 | 2020-03-13 |
 | [821.40.62](821.40.62%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20zur%20Abfederung%20der%20Auswirkungen%E2%80%A6%20%28WMT-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus im Tourismusbereich | WMT-COVID-19 | 2020-04-01 | 2020-04-01 |
 | [821.40.71](821.40.71%20Verordnung%20zur%20Einschr%C3%A4nkung%20des%20Betriebs%20der%20familienerg%C3%A4nzenden%E2%80%A6%20%28COVID-19%2C%20FBV-COVID-19%29.md) | Verordnung zur Einschränkung des Betriebs der familienergänzenden Tagesbetreuungseinrichtungen im Rahmen der Bekämpfung des Coronavirus (COVID-19) | FBV-COVID-19 | 2020-03-16 | 2020-04-01 |
+| [821.40.81](821.40.81%20Verordnung%20%C3%BCber%20die%20befristeten%20steuerpolitischen%20Sofortmassnahmen%20zur%20Bew%C3%A4ltigung%E2%80%A6.md) | Verordnung über die befristeten steuerpolitischen Sofortmassnahmen zur Bewältigung der Coronaviruskrise |  | 2020-04-06 | 2020-04-06 |
 | [821.40.82](821.40.82%20Verordnung%20%C3%BCber%20die%20Sistierung%20der%20Verzugszinsen%20auf%20den%20Akontozahlungen%20f%C3%BCr%20die%20Steuerperiode%202020.md) | Verordnung über die Sistierung der Verzugszinsen auf den Akontozahlungen für die Steuerperiode 2020 |  | 2020-01-01 | 2020-01-01 |
