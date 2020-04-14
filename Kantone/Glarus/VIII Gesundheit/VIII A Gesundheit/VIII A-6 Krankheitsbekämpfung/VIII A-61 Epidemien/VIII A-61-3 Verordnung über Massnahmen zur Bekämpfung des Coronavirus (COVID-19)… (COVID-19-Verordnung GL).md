@@ -4,7 +4,7 @@ nr: "VIII A/61/3"
 title: "Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und dessen Auswirkungen im Kanton Glarus"
 short: "COVID-19-Verordnung GL"
 link: "https://www.lexfind.ch/fe/de/tol/32379"
-version_date: "2020-04-01"
+version_date: "2020-04-15"
 type: "Verordnung"
 in_force_since: "2020-04-01"
 source_format: "pdf"
@@ -16,7 +16,7 @@ source_format: "pdf"
 
 ## (COVID-19-Verordnung GL)
 
-Vom 31. März 2020 (Stand 1. April 2020)
+Vom 31. März 2020 (Stand 15. April 2020)
 
 Der Regierungsrat,
 
@@ -185,4 +185,20 @@ c. für Dienstfahrten sind nach Möglichkeit private Motorfahrzeuge zu benützen
 
 <sup>1</sup> Die Bestimmungen von Artikel 4, 5, 10 und 11 gelten bis zum 31. Dezember 2020.
 
-<sup>2</sup> Im Übrigen gilt die Verordnung bis am 19. April 2020.
+<sup>2</sup> Im Übrigen gilt die Verordnung bis am 26. April 2020. *
+
+## VIII A/61/3
+
+Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 14.04.2020 | 15.04.2020 | Art. 15 Abs. 2 | geändert | SBE 2020 07 |
+
+## VIII A/61/3
+
+Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Art. 15 Abs. 2 | 14.04.2020 | 15.04.2020 | geändert | SBE 2020 07 |
