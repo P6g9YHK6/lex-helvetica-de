@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 227](https://img.shields.io/badge/Erlasse-227-A3261F)
+![Erlasse: 228](https://img.shields.io/badge/Erlasse-228-A3261F)
 
 ## Erlasse
 
@@ -224,6 +224,7 @@
 | [412.101.222.32](412.101.222.32%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Apparateglasbl%C3%A4serin-Apparateglasbl%C3%A4ser%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 14. Dezember 2018 über die berufliche Grundbildung Apparateglasbläserin/Apparateglasbläser mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2019-03-01 | 2019-03-01 ([AS 2019 653](https://fedlex.data.admin.ch/eli/oc/2019/113)) |
 | [412.101.222.33](412.101.222.33%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Raumausstatterin-Raumausstatter%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 30. August 2019 über die berufliche Grundbildung Raumausstatterin/Raumausstatter mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2020-01-01 | 2020-01-01 ([AS 2019 2899](https://fedlex.data.admin.ch/eli/oc/2019/528)) |
 | [412.101.241](412.101.241%20Verordnung%20des%20SBFI%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Allgemeinbildung%20in%20der%20beruflichen%E2%80%A6.md) | Verordnung des SBFI vom 27. April 2006 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung |  | 2006-05-01 | 2014-03-04 ([AS 2014 557](https://fedlex.data.admin.ch/eli/oc/2014/115)) |
+| [412.101.243](412.101.243%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20Qualifikationsverfahren%20der%20beruflichen%20Grundbildung%202020%E2%80%A6.md) | Verordnung vom 16. April 2020 über die Durchführung der Qualifikationsverfahren der beruflichen Grundbildung 2020 im Zusammenhang mit dem Coronavirus (COVID-19-Verordnung Qualifikationsverfahren berufliche Grundbildung) |  | 2020-04-17 | 2020-04-17 ([AS 2020 1241](https://fedlex.data.admin.ch/eli/oc/2020/236)) |
 | [412.101.61](412.101.61%20Verordnung%20des%20WBF%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Anerkennung%20von%20Bildungsg%C3%A4ngen%E2%80%A6%20%28MiVo-HF%29.md) | Verordnung des WBF über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen (MiVo-HF) | MiVo-HF | 2017-11-01 | 2020-01-01 ([AS 2019 4753](https://fedlex.data.admin.ch/eli/oc/2019/780)) |
 | [412.103.1](412.103.1%20Verordnung%20%C3%BCber%20die%20eidgen%C3%B6ssische%20Berufsmaturit%C3%A4t%20%28Berufsmaturit%C3%A4tsverordnung%2C%20BMV%29.md) | Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) | BMV | 2009-08-01 | 2016-08-23 ([AS 2016 2965](https://fedlex.data.admin.ch/eli/oc/2016/497)) |
 | [412.103.11](412.103.11%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20eidgen%C3%B6ssische%20Berufsmaturit%C3%A4tspr%C3%BCfung%20%28VEBMP%29.md) | Verordnung des SBFI vom 16. November 2016 über die eidgenössische Berufsmaturitätsprüfung | VEBMP | 2017-01-01 | 2017-01-01 ([AS 2016 4529](https://fedlex.data.admin.ch/eli/oc/2016/739)) |
