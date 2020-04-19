@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -18,5 +18,4 @@
 | [173.110.210.3](173.110.210.3%20Reglement%20%C3%BCber%20die%20Parteientsch%C3%A4digung%20und%20die%20Entsch%C3%A4digung%20f%C3%BCr%20die%20amtliche%20Vertretung%E2%80%A6.md) | Reglement vom 31. März 2006 über die Parteientschädigung und die Entschädigung für die amtliche Vertretung im Verfahren vor dem Bundesgericht |  | 2007-01-01 | 2007-01-01 ([AS 2006 5673](https://fedlex.data.admin.ch/eli/oc/2006/839)) |
 | [173.110.29](173.110.29%20Reglement%20des%20Bundesgerichts%20%C3%BCber%20den%20elektronischen%20Rechtsverkehr%20mit%20Parteien%E2%80%A6%20%28ReRBGer%29.md) | Reglement des Bundesgerichts vom 20. Februar 2017 über den elektronischen Rechtsverkehr mit Parteien und Vorinstanzen (ReRBGer) | ReRBGer | 2017-04-01 | 2017-04-01 ([AS 2017 749](https://fedlex.data.admin.ch/eli/oc/2017/144)) |
 | [173.110.3](173.110.3%20Bundesgesetz%20%C3%BCber%20den%20Fristenlauf%20an%20Samstagen.md) | Bundesgesetz vom 21. Juni 1963 über den Fristenlauf an Samstagen |  | 1963-10-03 | 1963-10-03 ([AS 1963 819](https://fedlex.data.admin.ch/eli/oc/1963/819_815_843)) |
-| [173.110.4](173.110.4%20Verordnung%20%C3%BCber%20den%20Stillstand%20der%20Fristen%20in%20Zivil-%20und%20Verwaltungsverfahren%E2%80%A6%20%28COVID-19%29.md) | Verordnung vom 20. März 2020 über den Stillstand der Fristen in Zivil- und Verwaltungsverfahren zur Aufrechterhaltung der Justiz im Zusammenhang mit dem Coronavirus (COVID-19) |  | 2020-03-21 | 2020-03-21 ([AS 2020 849](https://fedlex.data.admin.ch/eli/oc/2020/160)) |
 | [173.110.47](173.110.47%20Verordnung%20%C3%BCber%20die%20Er%C3%B6ffnung%20letztinstanzlicher%20kantonaler%20Entscheide%20in%20%C3%B6ffentlich-rechtlichen%E2%80%A6.md) | Verordnung vom 8. November 2006 über die Eröffnung letztinstanzlicher kantonaler Entscheide in öffentlich-rechtlichen Angelegenheiten |  | 2007-01-01 | 2016-01-01 ([AS 2015 5669](https://fedlex.data.admin.ch/eli/oc/2015/887)) |
