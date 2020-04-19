@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -20,4 +20,3 @@
 | [822b](822b%20Patientenreglement%20f%C3%BCr%20die%20Luzerner%20Psychiatrie.md) | Patientenreglement für die Luzerner Psychiatrie |  | 2008-02-01 | 2017-07-01 |
 | [822c](822c%20Finanzreglement%20der%20Luzerner%20Psychiatrie.md) | Finanzreglement der Luzerner Psychiatrie |  | 2008-02-01 | 2017-07-01 |
 | [822d](822d%20Tarifreglement%20f%C3%BCr%20die%20Luzerner%20Psychiatrie.md) | Tarifreglement für die Luzerner Psychiatrie |  | 2008-02-01 | 2017-07-01 |
-| [855a](855a%20Verordnung%20%C3%BCber%20die%20Schliessungszeiten%20der%20Verkaufsgesch%C3%A4fte%20vor%20Ostern%202020%20aufgrund%E2%80%A6%20%28Covid-19%29.md) | Verordnung über die Schliessungszeiten der Verkaufsgeschäfte vor Ostern 2020 aufgrund der ausserordentlichen Lage infolge des Coronavirus (Covid-19) |  | 2020-04-02 | 2020-04-02 |
