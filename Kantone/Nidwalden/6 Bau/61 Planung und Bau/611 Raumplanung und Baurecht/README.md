@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -14,7 +14,6 @@
 | [611.11](611.11%20Vollzugsverordnung%20zum%20Planungs-%20und%20Baugesetz%20%28Planungs-%20und%20Bauverordnung%2C%20PBV%29.md) | Vollzugsverordnung zum Planungs- und Baugesetz | Planungs- und Bauverordnung, PBV | 2002-01-01 | 2018-10-01 |
 | [611.111](611.111%20Regierungsratsbeschluss%20%C3%BCber%20das%20Inkrafttreten%20der%20Planungs-%20und%20Baugesetzgebung.md) | Regierungsratsbeschluss über das Inkrafttreten der Planungs- und Baugesetzgebung |  | 2015-01-01 | 2018-10-01 |
 | [611.12](611.12%20Verordnung%20%C3%BCber%20die%20Aussen-%20und%20Strassenreklame%20%28Reklameverordnung%2C%20ReklV%29.md) | Verordnung über die Aussen- und Strassenreklame | Reklameverordnung, ReklV | 2006-01-01 | 2018-10-01 |
-| [611.13](611.13%20Verordnung%20%C3%BCber%20den%20Fristenstillstand%E2%80%A6%20%28Notverordnung%20zum%20Fristenstillstand%29.md) | Verordnung über den Fristenstillstand in Nutzungsplanungsverfahren infolge des Coronavirus | Notverordnung zum Fristenstillstand | 2020-04-01 | 2020-04-01 |
 | [611.19](611.19%20Richtplan%20des%20Kantons%20Nidwalden.md) | Richtplan des Kantons Nidwalden |  | 2002-04-17 | 2009-04-01 |
 | [611.190.1](611.190.1%20Entwicklungskonzept%20Nidwalden%20siehe%20811.11.md) | Entwicklungskonzept Nidwalden siehe 811.11 |  | 2016-11-25 | 2016-11-25 |
 | [611.2](611.2%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%20%28IVHB%29.md) | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe | IVHB | 2015-01-01 | 2018-01-01 |
