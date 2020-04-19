@@ -1,0 +1,11 @@
+# 📂 SR 281.2: Vom SchKG abweichende insolvenzrechtliche Massnahmen zur Bewältigung der Covid-19-Epidemie
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [281.242](281.242%20Verordnung%20%C3%BCber%20insolvenzrechtliche%20Massnahmen%20zur%20Bew%C3%A4ltigung%E2%80%A6%20%28Covid-19-Verordnung%20Insolvenzrecht%29.md) | Verordnung vom 16. April 2020 über insolvenzrechtliche Massnahmen zur Bewältigung der Coronakrise (Covid-19-Verordnung Insolvenzrecht) |  | 2020-04-20 | 2020-04-20 ([AS 2020 1233](https://fedlex.data.admin.ch/eli/oc/2020/235)) |
