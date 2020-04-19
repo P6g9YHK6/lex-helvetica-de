@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 60](https://img.shields.io/badge/Erlasse-60-A3261F)
+![Erlasse: 61](https://img.shields.io/badge/Erlasse-61-A3261F)
 
 ## Bereiche
 
@@ -20,6 +20,7 @@
 | [0.974.11](0.974.11%20Satzung%20der%20Organisation%20der%20Vereinten%20Nationen%20f%C3%BCr%20industrielle%20Entwicklung%20%281979%29.md) | Satzung der Organisation der Vereinten Nationen vom 8. April 1979  für industrielle Entwicklung (mit Anhängen) |  | 1985-06-21 | 2019-02-21 ([AS 1985 1286](https://fedlex.data.admin.ch/eli/oc/1985/1286_1286_1286)) |
 | [0.974.12](0.974.12%20%C3%9Cbereinkommen%20von%20Tampere%20%C3%BCber%20die%20Bereitstellung%20von%20Telekommunikationsmitteln%E2%80%A6%20%281998%29.md) | Übereinkommen von Tampere vom 18. Juni 1998 über die Bereitstellung von Telekommunikationsmitteln für Katastrophenschutz und Katastrophenhilfseinsätze |  | 2005-01-08 | 2016-08-18 ([AS 2016 3013](https://fedlex.data.admin.ch/eli/oc/2016/511)) |
 | [0.974.19](0.974.19%20Statuten%20des%20Internationalen%20Sekretariats%20f%C3%BCr%20Freiwilligendienst%20%28ISVS%29.md) | Statuten des Internationalen Sekretariats für Freiwilligendienst (ISVS) vom 19. Februar 1965 |  | 1968-06-01 | 1968-06-01 ([AS 1972 144](https://fedlex.data.admin.ch/eli/oc/1972/144_148_148)) |
+| [0.974.211.4](0.974.211.4%20Rahmenabkommen%20mit%20der%20Regierung%20der%20Islamischen%20Republik%20Afghanistan%20betreffend%20technische%E2%80%A6%20%282018%29.md) | Rahmenabkommen vom 6. März 2018 zwischen dem Schweizerischen Bundesrat und der Regierung der Islamischen Republik Afghanistan betreffend technische und finanzielle Zusammenarbeit und humanitäre Hilfe |  | 2020-04-20 | 2020-04-20 ([AS 2020 3881](https://fedlex.data.admin.ch/eli/oc/2020/722)) |
 | [0.974.211.8](0.974.211.8%20Rahmenabkommen%20zwischen%20dem%20Bundesrat%20der%20Schweizerischen%20Eidgenossenschaft%20und%20der%20Regierung%E2%80%A6%20%282013%29.md) | Rahmenabkommen vom 16. September 2013 zwischen dem Bundesrat der Schweizerischen Eidgenossenschaft und der Regierung der Republik Südafrika über Entwicklungszusammenarbeit |  | 2014-03-18 | 2014-03-18 ([AS 2014 969](https://fedlex.data.admin.ch/eli/oc/2014/217)) |
 | [0.974.212.3](0.974.212.3%20Abkommen%20mit%20dem%20Ministerrat%20der%20Republik%20Albanien%20betreffend%20technische%2C%20finanzielle%E2%80%A6%20%282007%29.md) | Abkommen vom 11. Mai 2007 zwischen dem schweizerischen Bundesrat und dem Ministerrat der Republik Albanien betreffend technische, finanzielle und humanitäre Zusammenarbeit |  | 2007-10-08 | 2007-10-08 ([AS 2008 541](https://fedlex.data.admin.ch/eli/oc/2008/118)) |
 | [0.974.212.3](0.974.212.3%20Abkommen%20mit%20der%20Regierung%20von%20Albanien%20%C3%BCber%20technische%2C%20finanzielle%20und%20humanit%C3%A4re%E2%80%A6%20%28Rahmenabkommen%29%20%282001%29.md) | Abkommen vom 20. Februar 2001 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung von Albanien über technische, finanzielle und humanitäre Zusammenarbeit (Rahmenabkommen) |  | 2001-06-28 | 2001-06-28 ([AS 2003 2661](https://fedlex.data.admin.ch/eli/oc/2003/407)) |
