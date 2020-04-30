@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Erlasse
 
@@ -36,3 +36,4 @@
 | [172.514](172.514%20Ausf%C3%BChrungsreglement%20betreffend%20die%20Verwendung%20der%20vom%20PKWAL-Fonds%20finanzierten%20R%C3%BCckstellung.md) | Ausführungsreglement betreffend die Verwendung der vom PKWAL-Fonds finanzierten Rückstellung |  | 2020-01-01 | 2020-01-01 ([VS 2019-108](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/748/pdf_file)) |
 | [172.6](172.6%20Gesetz%20%C3%BCber%20das%20Verwaltungsverfahren%20und%20die%20Verwaltungsrechtspflege%20%28VVRG%29.md) | Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege | VVRG | 2001-01-01 | 2018-01-01 |
 | [172.61](172.61%20Gesetz%20zur%20Aufhebung%20einer%20verwaltungsinternen%20Beschwerdeinstanz.md) | Gesetz zur Aufhebung einer verwaltungsinternen Beschwerdeinstanz |  | 1996-03-15 | 1996-03-15 |
+| [172.8](172.8%20Gesetz%20%C3%BCber%20die%20Referenzdatenbanken%20und%20die%20Harmonisierung%20des%20Personenregisters%2C%20des%20Betriebs%E2%80%A6%20%28GRDB%29.md) | Gesetz über die Referenzdatenbanken und die Harmonisierung des Personenregisters, des Betriebs- und Unternehmensregisters sowie des Gebäude- und Wohnungsregisters | GRDB | 2020-05-01 | 2020-05-01 ([VS 2020-026](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/810/pdf_file)) |
