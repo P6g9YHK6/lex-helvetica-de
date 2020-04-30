@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 136](https://img.shields.io/badge/Erlasse-136-A3261F)
+![Erlasse: 137](https://img.shields.io/badge/Erlasse-137-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [790](790%20Gesetz%20%C3%BCber%20den%20Natur-%20und%20Landschaftsschutz.md) | Gesetz über den Natur- und Landschaftsschutz |  | 2002-04-01 | 2007-01-01 |
+| [790.001](790.001%20Reglement%20der%20Natur-%20und%20Landschaftsschutzkommission%20%28NLK%29.md) | Reglement der Natur- und Landschaftsschutzkommission (NLK) |  | 2020-05-01 | 2020-05-01 ([BL 2020.046](https://bl.clex.ch/api/de/change_documents/file_dictionaries/656/pdf_file)) |
 | [790.11](790.11%20Verordnung%20%C3%BCber%20den%20Schutz%20der%20einheimischen%20Pflanzen-%20und%20Tierarten%20%28Artenschutzverordnung%29.md) | Verordnung über den Schutz der einheimischen Pflanzen- und Tierarten | Artenschutzverordnung | 1994-03-01 | 2012-01-01 |
 | [790.31](790.31%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Biodiversit%C3%A4t%20und%20Landschaftsqualit%C3%A4t%20im%20Landwirtschaftsgebiet.md) | Verordnung über die Förderung der Biodiversität und Landschaftsqualität im Landwirtschaftsgebiet |  | 2002-01-01 | 2015-03-24 ([BL 2015.021](https://bl.clex.ch/api/de/change_documents/file_dictionaries/162/pdf_file)) |
 | [790.401](790.401%20Regierungsratsverordnung%20%C3%BCber%20die%20Aufnahme%20des%20Feuchtbiotopes%20Hefleten%2C%20Zunzgen%2C%20in%20das%20Inventar%E2%80%A6.md) | Regierungsratsverordnung über die Aufnahme des Feuchtbiotopes Hefleten, Zunzgen, in das Inventar der geschützten Naturdenkmäler |  | 1977-09-20 | 1977-09-20 |
