@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 107](https://img.shields.io/badge/Erlasse-107-A3261F)
+![Erlasse: 108](https://img.shields.io/badge/Erlasse-108-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [71](71%20Raumplanung%20und%20Bauwesen/) | Raumplanung und Bauwesen | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="71%20Raumplanung%20und%20Bauwesen/710%20Allgemeine%20Bestimmungen/">710</a> Allgemeine Bestimmungen (15)<br>📂 <a href="71%20Raumplanung%20und%20Bauwesen/712%20Zweitwohnungen/">712</a> Zweitwohnungen (1)</details> |
-| [72](72%20NATUR-%20und%20Heimatschutz/) | NATUR- und Heimatschutz - Tierschutz | <details><summary>28 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20NATUR-%20und%20Heimatschutz/721%20Natur-%20und%20Heimatschutz/">721</a> Natur- und Heimatschutz (24)<br>📂 <a href="72%20NATUR-%20und%20Heimatschutz/725%20Tierschutz/">725</a> Tierschutz (4)</details> |
+| [72](72%20NATUR-%20und%20Heimatschutz/) | NATUR- und Heimatschutz - Tierschutz | <details><summary>29 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20NATUR-%20und%20Heimatschutz/721%20Natur-%20und%20Heimatschutz/">721</a> Natur- und Heimatschutz (25)<br>📂 <a href="72%20NATUR-%20und%20Heimatschutz/725%20Tierschutz/">725</a> Tierschutz (4)</details> |
 | [73](73%20Schutz%20Gegen%20FEUER-%20und%20Elementarsch%C3%A4den/) | Schutz Gegen FEUER- und Elementarschäden | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="73%20Schutz%20Gegen%20FEUER-%20und%20Elementarsch%C3%A4den/731%20Verh%C3%BCtung%20und%20Bek%C3%A4mpfung/">731</a> Verhütung und Bekämpfung (3)<br>📂 <a href="73%20Schutz%20Gegen%20FEUER-%20und%20Elementarsch%C3%A4den/732%20Versicherungen/">732</a> Versicherungen (4)</details> |
 | [74](74%20%C3%96ffentliche%20Werke/) | Öffentliche Werke | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20%C3%96ffentliche%20Werke/741%20Strassen/">741</a> Strassen (9)<br>📂 <a href="74%20%C3%96ffentliche%20Werke/743%20Wasserbau/">743</a> Wasserbau (3)</details> |
 | [75](75%20%C3%96ffentliche%20Sachen/) | Öffentliche Sachen | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="75%20%C3%96ffentliche%20Sachen/750%20Allgemeine%20Bestimmungen/">750</a> Allgemeine Bestimmungen (3)<br>📂 <a href="75%20%C3%96ffentliche%20Sachen/753%20Seen%20und%20Fl%C3%BCsse/">753</a> Seen und Flüsse (3)</details> |
