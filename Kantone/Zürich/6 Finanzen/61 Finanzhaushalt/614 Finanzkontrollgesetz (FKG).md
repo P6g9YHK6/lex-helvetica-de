@@ -4,7 +4,7 @@ nr: "614"
 title: "Finanzkontrollgesetz"
 short: "FKG"
 link: "https://www.lexfind.ch/fe/de/tol/22023"
-version_date: "2019-01-01"
+version_date: "2020-05-01"
 type: "Gesetz"
 in_force_since: "2001-07-01"
 source_format: "pdf"
@@ -30,9 +30,10 @@ source_format: "pdf"
 
 <sup>2</sup> Sie ist unabhängig und weisungsungebunden. In der Erfüllung ihrer Aufgaben ist sie Verfassung und Gesetz sowie allgemein anerkannten berufsständischen Grundsätzen der Revision und der Aufsicht verpflichtet.
 
-<sup>3</sup> Sie ist administrativ der Geschäftsleitung des Kantonsrates zugeordnet. Gegen Anordnungen der Leiterin oder des Leiters der Finanzkontrolle in personalrechtlichen oder administrativen Belangen kann bei der Verwaltungskommission der Geschäftsleitung des Kantonsrates Rekurs erhoben werden.
+<sup>3</sup> Sie ist administrativ der Geschäftsleitung des Kantonsrates zugeordnet. Gegen Anordnungen der Leiterin oder des Leiters der Finanzkontrolle in personalrechtlichen oder administrativen Belangen kann bei der Verwaltungsdelegation[^art_1-2] der Geschäftsleitung des Kantonsrates Rekurs erhoben werden.
 
 [^art_1-1]: Fassung gemäss G vom 26. Februar 2018 (OS 73, 356; ABl 2017-10-13). In Kraft seit 1. Januar 2019.
+[^art_1-2]: Fassung gemäss Kantonsratsgesetz vom 25. März 2019 (OS 74, 387). In Kraft seit 1. Mai 2020.
 
 ### Aufsichtsbereich
 
