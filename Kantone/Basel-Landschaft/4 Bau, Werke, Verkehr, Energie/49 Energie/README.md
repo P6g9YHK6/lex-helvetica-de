@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [490](490%20Energiegesetz%20%28EnG%20BL%29.md) | Energiegesetz | EnG BL | 2004-03-01 | 2017-01-01 ([BL 2016.045](https://bl.clex.ch/api/de/change_documents/file_dictionaries/288/pdf_file)) |
+| [490](490%20Energiegesetz%20%28EnG%20BL%29.md) | Energiegesetz | EnG BL | 2004-03-01 | 2020-05-01 ([BL 2020.038](https://bl.clex.ch/api/de/change_documents/file_dictionaries/650/pdf_file)) |
 | [490.1](490.1%20Dekret%20zum%20Energiegesetz.md) | Dekret zum Energiegesetz |  | 2017-07-01 | 2017-07-01 ([BL 2017.012](https://bl.clex.ch/api/de/change_documents/file_dictionaries/342/pdf_file)) |
 | [490.10](490.10%20Verordnung%20%C3%BCber%20F%C3%B6rderbeitr%C3%A4ge%20nach%20dem%20Energiegesetz%20%28EnFV%20BL%29.md) | Verordnung über Förderbeiträge nach dem Energiegesetz | EnFV BL | 2002-01-01 | 2017-01-01 ([BL 2017.007](https://bl.clex.ch/api/de/change_documents/file_dictionaries/337/pdf_file)) |
 | [490.11](490.11%20Energieverordnung%20%28EnV%20BL%29.md) | Energieverordnung | EnV BL | 2005-07-01 | 2017-01-01 |
