@@ -4,7 +4,7 @@ nr: "855"
 title: "Ruhetags- und Ladenschlussgesetz"
 short: "RLG"
 link: "https://srl.lu.ch/app/de/texts_of_law/855"
-version_date: "2010-01-01"
+version_date: "2020-05-01"
 type: "Gesetz"
 adopted: "1987-11-23"
 in_force_since: "2005-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (RLG)
 
-vom 23.11.1987 (Stand 01.01.2010)
+vom 23.11.1987 (Stand 01.05.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -172,15 +172,15 @@ beschliesst:
 
 <sup>1</sup> Am Abend sind die Verkaufsgeschäfte spätestens zu schliessen:
 
-- a. von Montag bis Freitag um 18.30 Uhr,
-- b. am Samstag um 16 Uhr,
-- c. am Vorabend eines öffentlichen Ruhetages mit Ausnahme des Sonntags um 17 Uhr.
+- a. von Montag bis Freitag um 19 Uhr,
+- b. am Samstag um 17 Uhr,
+- c. am Vorabend eines öffentlichen Ruhetages um 17 Uhr.
 
 <sup>2</sup> …
 
 ### § 15 Besondere Schliessungszeiten <a id="art-15"></a>
 
-<sup>1</sup> Die Gemeinde kann zwei Abendverkäufe pro Woche bis spätestens 21 Uhr bewilligen, nicht aber am Vorabend eines öffentlichen Ruhetages.
+<sup>1</sup> Die Gemeinde kann einen Abendverkauf pro Woche bis spätestens 21 Uhr bewilligen, nicht aber am Vorabend eines öffentlichen Ruhetages. Sie kann für einzelne Ortsteile unterschiedliche Abendverkaufstage festlegen.
 
 <sup>2</sup> Sie kann speziell auf den Tourismus ausgerichteten Verkaufsgeschäften, wie Geschäften, die Uhren, Bijouterie, Broderie, Bücher, Souvenirs oder Sportartikel anbieten, in Zeiten erheblichen Fremdenverkehrs gestatten, bis 22.30 Uhr offenzuhalten.
 
@@ -259,3 +259,7 @@ K 1987 1863 | K 1987 2077 | G 1988 93
 | 19.03.2007 | 01.01.2008 | § 4a | eingefügt | G 2007 108 |
 | 19.03.2007 | 01.01.2008 | § 9 | geändert | G 2007 108 |
 | 19.03.2007 | 01.01.2008 | § 15 | geändert | G 2007 108 |
+| 27.01.2020 | 01.05.2020 | § 14 Abs. 1, a. | geändert | G 2020-027 |
+| 27.01.2020 | 01.05.2020 | § 14 Abs. 1, b. | geändert | G 2020-027 |
+| 27.01.2020 | 01.05.2020 | § 14 Abs. 1, c. | geändert | G 2020-027 |
+| 27.01.2020 | 01.05.2020 | § 15 Abs. 1 | geändert | G 2020-027 |
