@@ -4,7 +4,7 @@ nr: "490"
 title: "Energiegesetz"
 short: "EnG BL"
 link: "https://bl.clex.ch/app/de/texts_of_law/490"
-version_date: "2017-01-01"
+version_date: "2020-05-01"
 type: "Gesetz"
 adopted: "2016-06-16"
 in_force_since: "2004-03-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EnG BL)
 
-Vom 16.06.2016 (Stand 01.01.2017)
+Vom 16.06.2016 (Stand 01.05.2020)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -236,9 +236,9 @@ beschliesst:[^preamble-2]
 
 <sup>3</sup> Bei der Energiegewinnung aus dem Untergrund und Energiespeicherung wird zwischen oberflächennahem Untergrund (< 600 m) und tiefem Untergrund (> 600 m) unterschieden.
 
-<sup>4</sup> Die Nutzung des oberflächennahen Untergrundes umfasst insbesondere Erdsonden, Energiekörbe, Energiepfähle und Erdregister. Für die Nutzung von Grundwasser gilt das Gesetz vom 3. April 1967[^art_22-1] über die Nutzung und den Schutz des Grundwassers.
+<sup>4</sup> Die Nutzung des oberflächennahen Untergrunds umfasst insbesondere Erdsonden, Energiekörbe, Energiepfähle und Erdregister. Für die Nutzung von Grundwasser gilt das Gesetz über die Nutzung und den Schutz des Grundwassers vom 3. April 1967[^art_22-1].
 
-<sup>5</sup> Die Nutzung des tiefen Untergrundes umfasst Geothermie, Gasspeicherung, Erdgas, Schiefergas, Schieferöl. Der Einsatz von Fracking-Technologien für die Nutzung von Schiefergas und Schieferöl ist nicht zulässig.
+<sup>5</sup> Die Nutzung des tiefen Untergrunds umfasst Geothermie, Gasspeicherung, Erdgas, Schiefergas, Schieferöl. Der Einsatz von Fracking-Technologien für die Nutzung von Schiefergas und Schieferöl ist nicht zulässig.
 
 <sup>6</sup> Der Kanton kann das Nutzungsrecht selbst ausüben, auf Basis einer Bewilligung oder einer Konzession an Dritte übertragen oder öffentlich ausschreiben.
 
@@ -246,15 +246,15 @@ beschliesst:[^preamble-2]
 
 ### § 23 Bewilligungs- und Konzessionspflicht <a id="art-23"></a>
 
-<sup>1</sup> Bewilligungspflichtig ist die Nutzung des oberflächennahen Untergrundes.
+<sup>1</sup> Bewilligungspflichtig ist die Nutzung des oberflächennahen Untergrunds.
 
 <sup>2</sup> Für die oberflächennahe Nutzung beurteilt der Kanton die Risiken und bezeichnet die geeigneten Gebiete für die Nutzung mit Erdsonden.
 
-<sup>3</sup> Der Regierungsrat kann für Erkundungsmassnahmen im tiefen Untergrund eine Bewilligung erteilen. Die Bewilligung setzt voraus, dass die gebietsspezifischen Gegebenheiten und Risiken der Erkundung gutachterlich analysiert und beurteilt worden sind. Es besteht kein Rechtsanspruch auf die Erteilung einer Bewilligung zur Erkundung des Untergrundes.
+<sup>3</sup> Der Regierungsrat kann für Erkundungsmassnahmen im tiefen Untergrund eine Bewilligung erteilen. Die Bewilligung setzt voraus, dass die gebietsspezifischen Gegebenheiten und Risiken der Erkundung gutachterlich analysiert und beurteilt worden sind. Es besteht kein Rechtsanspruch auf die Erteilung einer Bewilligung zur Erkundung des Untergrunds.
 
 <sup>4</sup> Treten bei bewilligten Erkundungsmassnahmen Schäden auf oder drohen solche, so kann der Regierungsrat die Bewilligung jederzeit widerrufen. Einem Rechtsmittel gegen einen solchen Bewilligungsentzug kommt keine aufschiebende Wirkung zu.
 
-<sup>5</sup> Wer Energie aus dem tiefen Untergrund nutzen will, bedarf einer Konzession des Regierungsrates. Eine solche setzt eine vorgängige Richtplanfestsetzung voraus.
+<sup>5</sup> Wer Energie aus dem tiefen Untergrund nutzen will, bedarf einer Konzession des Regierungsrats. Eine solche setzt eine vorgängige Richtplanfestsetzung voraus.
 
 <sup>6</sup> Bewilligungen und Konzessionen nach den Bestimmungen dieses Gesetzes erlöschen durch Zeitablauf, Verzicht, Widerruf, insbesondere wegen Zuwiderhandlungen oder durch Nichtnutzung.
 
@@ -262,11 +262,11 @@ beschliesst:[^preamble-2]
 
 ### § 24 Konzessionsverfahren <a id="art-24"></a>
 
-<sup>1</sup> Der Regierungsrat entscheidet über ein Konzessionsgesuch nach Einholung einer Stellungnahme der betroffenen Gemeinden und Einsicht in ein von der Gesuchstellerin oder dem Gesuchsteller einzureichendes Gutachten, welches sich umfassend mit der Methodik, dem erwarteten Nutzungsumfang, den voraussichtlichen Folgen und den mit der Nutzung des tiefen Untergrundes verbundenen Risiken auseinandersetzt.
+<sup>1</sup> Der Regierungsrat entscheidet über ein Konzessionsgesuch nach Einholung einer Stellungnahme der betroffenen Gemeinden und Einsicht in ein von der Gesuchstellerin oder dem Gesuchsteller einzureichendes Gutachten, welches sich umfassend mit der Methodik, dem erwarteten Nutzungsumfang, den voraussichtlichen Folgen und den mit der Nutzung des tiefen Untergrunds verbundenen Risiken auseinandersetzt.
 
 <sup>2</sup> Eine Konzession wird nur erteilt, wenn das zu nutzende Gebiet vorgängig mit Erkundungsmassnahmen gutachterlich analysiert und beurteilt worden ist. In begründeten Fällen kann für die Prüfung des eingereichten Gutachtens eine Prüfexpertise auf Kosten der Gesuchstellerin oder des Gesuchstellers eingeholt werden. Ein Rechtsanspruch auf eine Konzession besteht nicht.
 
-<sup>3</sup> Konzessionsgesuche sind öffentlich während 30 Tagen aufzulegen, der Regierungsrat entscheidet über allfällige während der Auflage eingehende Einsprachen. Einspracheberechtigt ist, wer durch das Projekt besonders berührt ist und ein schutzwürdiges Interesse an dessen Änderung oder Nichtrealisierung hat, bei Vorhaben mit Umweltverträglichkeitsprüfung zusätzlich die beschwerdeberechtigten Organisationen nach Art. 55 des Bundesgesetzes vom 7. Oktober 1983[^art_24-1] über den Umweltschutz.
+<sup>3</sup> Konzessionsgesuche sind öffentlich während 30 Tagen aufzulegen, der Regierungsrat entscheidet über allfällige während der Auflage eingehende Einsprachen. Einspracheberechtigt ist, wer durch das Projekt besonders berührt ist und ein schutzwürdiges Interesse an dessen Änderung oder Nichtrealisierung hat, bei Vorhaben mit Umweltverträglichkeitsprüfung zusätzlich die beschwerdeberechtigten Organisationen nach Art. 55 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983[^art_24-1].
 
 <sup>4</sup> Für die Konzessionserteilung ist zuzüglich allfälliger externer Expertisenkosten eine einmalige Konzessionsgebühr von CHF 10'000.– geschuldet, zuzüglich einer jährlich in Rechnung zu stellenden Mengenabgabe, welche durch den Regierungsrat fallweise festgelegt wird.
 
@@ -320,7 +320,7 @@ beschliesst:[^preamble-2]
 
 ### § 29 Leistungsaufträge <a id="art-29"></a>
 
-<sup>1</sup> Der Regierungsrat kann im Interesse der Endkunden den Netzbetreibern einen Leistungsauftrag nach Art. 5 Abs. 1 des Bundesgesetzes vom 23. März 2007[^art_29-1] über die Stromversorgung (Stromversorgungsgesetz) erteilen für:
+<sup>1</sup> Der Regierungsrat kann im Interesse der Endkunden den Netzbetreibern einen Leistungsauftrag nach Art. 5 Abs. 1 des Bundesgesetzes über die Stromversorgung (Stromversorgungsgesetz) vom 23. März 2007[^art_29-1] erteilen für:
 
 - a. die Verbesserung der Grundversorgung über das durch Art. 5–7 des Stromversorgungsgesetzes gebotene Mass hinaus;
 - b. die Verbesserung der Versorgungssicherheit über das durch Art. 8 des Stromversorgungsgesetzes gebotene Mass hinaus, insbesondere zur Bewältigung von ausserordentlichen Lagen;
@@ -337,9 +337,9 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Für die Erstellung und Nachführung des Netzgebietskatasters haben die Netzbetreiber dem Regierungsrat die erforderlichen Unterlagen und Pläne einzureichen.
 
-### § 31 Überprüfungsbefugnisse des Regierungsrates <a id="art-31"></a>
+### § 31 Überprüfungsbefugnisse des Regierungsrats <a id="art-31"></a>
 
-<sup>1</sup> Der Regierungsrat kann nach Anhörung der betroffenen Netzbetreiber Massnahmen gemäss Art. 14 Abs. 4 des Bundesgesetzes vom 23. März 2007[^art_31-1] über die Stromversorgung (Stromversorgungsgesetz) zur Angleichung unverhältnismässiger Unterschiede bei den Netznutzungstarifen beschliessen.
+<sup>1</sup> Der Regierungsrat kann nach Anhörung der betroffenen Netzbetreiber Massnahmen gemäss Art. 14 Abs. 4 des Bundesgesetzes über die Stromversorgung (Stromversorgungsgesetz) vom 23. März 2007[^art_31-1] zur Angleichung unverhältnismässiger Unterschiede bei den Netznutzungstarifen beschliessen.
 
 <sup>2</sup> Der Regierungsrat kann diejenigen Kosten, die Abgaben und Leistungen an das Gemeinwesen darstellen, überprüfen.
 
@@ -379,20 +379,23 @@ beschliesst:[^preamble-2]
 
 ### § 35 Energieförderbeiträge <a id="art-35"></a>
 
-<sup>1</sup> Der Regierungsrat legt im Rahmen der im Fonds zur Wohnbauförderung zur Verfügung stehenden Mittel und einer kantonal erhobenen Energieabgabe Förderbeiträge für die rationelle Energienutzung oder für die Nutzung von erneuerbaren Energien und Abwärme fest.
+<sup>1</sup> Der Regierungsrat legt im Rahmen einer Ausgabenbewilligung «Baselbieter Energiepaket» Standardförderbeiträge fest.
+
+<sup>1<sup>bis</sup></sup> Der Regierungsrat berichtet spätestens nach der Hälfte der Laufzeit über die Ausschöpfung der Ausgabenbewilligung und die erreichte CO₂-Reduktion. Er nimmt entsprechende Erhöhungen der Förderbeiträge vor oder beschliesst, respektive beantragt, eine zusätzliche Ausgabenbewilligung für die restliche Laufzeit.
 
 <sup>2</sup> Beiträge können ausgerichtet werden für:
 
 - a. Energieeffizienzmassnahmen bei bestehenden Bauten;
 - b. Wärmeerzeugung und Verteilung aus erneuerbaren Quellen und Nutzung von Abwärme;
 - c. Energieeffizienzmassnahmen in Gewerbe und Industrie;
-- d. Energieeffizienzmassnahmen bei Neubauten, wenn deren Energieverbrauch deutlich kleiner ist als gesetzlich gefordert;
-- e. Anreize zur Bildung von gebundenen Sparrücklagen für das selbstgenutzte Wohneigentum die der Finanzierung von Energiesparmassnahmen an bestehendem Wohneigentum im Kanton dienen;
-- f. für Wohnraumerneuerung gemeinnütziger Wohnbauträger im Energiesparbereich bei Bauten im Kanton.
+- d. Energiemassnahmen bei Neubauten, wenn deren Energieverbrauch deutlich kleiner ist als gesetzlich gefordert;
+- e. …
+- f. …
+- g. Holzfeuerungsanlagen mit einer Feuerungswärmeleistung von mindestens 250 kW und Anschlüsse an damit versorgte Wärmenetze zur Gewährleistung eines wirtschaftlichen Betriebs gemäss den Kriterien von in der Schweiz anerkannten Fachorganisationen. Das verfeuerte Holz muss nachweislich zu mindestens 80 % aus regionaler Produktion oder mindestens aus der Schweiz stammen.
 
 <sup>3</sup> Fördermassnahmen werden regelmässig überprüft, und es werden diejenigen Technologien gefördert, welche mit dem geringsten Förderaufwand eine sichere, wirtschaftliche, ökologische und ausreichende Energieversorgung sicherstellen. Dabei wird der Stand der Technik berücksichtigt, und beinahe wirtschaftliche Massnahmen mit der grössten ökologischen Wirkung werden bevorzugt.
 
-<sup>4</sup> Die Umsetzung des Vollzugs der Energieförderung sowie der notwendigen flankierenden indirekten Massnahmen – ohne Energieberatung gemäss § 7 – werden von dem in Abs. 1 genannten Fonds oder der Energieabgabe finanziert.
+<sup>4</sup> Die Umsetzung des Vollzugs der Energieförderung sowie der notwendigen flankierenden indirekten Massnahmen werden – vorbehältlich der Energieberatung – mit der Ausgabenbewilligung finanziert.
 
 <sup>5</sup> Er kann den Vollzug der Förderung an Dritte übertragen. Die Vergabe dieses Vollzugs ist öffentlich auszuschreiben.
 
@@ -442,10 +445,18 @@ Fundstelle: GS 2016.045
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/7204)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/21039)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 16.06.2016 | 01.01.2017 | Erlass | Erstfassung | GS 2016.045 |
+| 30.01.2020 | 01.05.2020 | § 35 Abs. 1 | geändert | GS 2020.038 |
+| 30.01.2020 | 01.05.2020 | § 35 Abs. 1<sup>bis</sup> | eingefügt | GS 2020.038 |
+| 30.01.2020 | 01.05.2020 | § 35 Abs. 2, Bst. d. | geändert | GS 2020.038 |
+| 30.01.2020 | 01.05.2020 | § 35 Abs. 2, Bst. e. | aufgehoben | GS 2020.038 |
+| 30.01.2020 | 01.05.2020 | § 35 Abs. 2, Bst. f. | aufgehoben | GS 2020.038 |
+| 30.01.2020 | 01.05.2020 | § 35 Abs. 2, Bst. g. | eingefügt | GS 2020.038 |
+| 30.01.2020 | 01.05.2020 | § 35 Abs. 4 | geändert | GS 2020.038 |
+| 30.01.2020 | 01.05.2020 | Anhang 1 | Inhalt geändert | GS 2020.038 |
