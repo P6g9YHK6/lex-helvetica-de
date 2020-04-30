@@ -3,7 +3,7 @@ canton: "BL"
 nr: "640"
 title: "Bildungsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/640"
-version_date: "2020-02-01"
+version_date: "2020-05-01"
 type: "Gesetz"
 adopted: "2002-06-06"
 in_force_since: "2005-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Bildungsgesetz
 
-Vom 06.06.2002 (Stand 01.02.2020)
+Vom 06.06.2002 (Stand 01.05.2020)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -162,6 +162,12 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 <sup>1</sup> Die Stufenlehrpläne der Primarstufe und der Sekundarstufe I enthalten Stoffinhalte, Themen und Kompetenzbeschreibungen.
 
 <sup>2</sup> Für die Sekundarstufe I sind sie nach Jahreszielen und Anforderungsniveaus differenziert und abgestimmt auf die Inhalte und Anforderungen der beruflichen Grundbildung mit oder ohne Berufsmaturität, der Fachmittelschule und des Gymnasiums.
+
+<sup>3</sup> Der Lehrplan für die Sprachenfächer weist eine ausgewogene Förderung der 4 Fertigkeiten Lesen, Schreiben, Hören und Sprechen sowie einen schrittweisen Aufbau von Grammatik, Grundwortschatz und Orthografie auf.
+
+#### § 7c Lehrmittel Volksschule <a id="art-7c"></a>
+
+<sup>1</sup> Obligatorische Lehrmittel sind unterrichtsleitende Lehrmittel. Gleichzeitig können andere empfohlene fakultative Lehrmittel im Unterricht eingesetzt werden.
 
 #### § 8 Ausserkantonaler Schulbesuch <a id="art-8"></a>
 
@@ -927,7 +933,8 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 - a. sind bei der Gestaltung des Unterrichts innerhalb der Lehrpläne und des Schulprogramms frei;
 - b. haben Anspruch auf Achtung ihrer Persönlichkeit, ihrer Privatsphäre und ihrer beruflichen Fähigkeiten;
 - c. werden von der Schulleitung und dem Schulrat in ihrer Arbeit unterstützt und auf ihr Verlangen angehört;
-- d. erhalten über sie persönlich betreffende Vorkommnisse von der Schulleitung direkt Mitteilung.
+- d. erhalten über sie persönlich betreffende Vorkommnisse von der Schulleitung direkt Mitteilung;
+- e. bestimmen unter Einhaltung der finanziellen Vorgaben selbst, welche unterrichtsleitenden bzw. empfohlenen fakultativen Lehrmittel aus der kantonalen Lehrmittelliste sie im Unterricht einsetzen.
 
 <sup>2</sup> Das Nähere regelt die Verordnung.
 
@@ -1517,7 +1524,7 @@ Fundstelle: GS 34.0637
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6508)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6996)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1696,6 +1703,11 @@ Fundstelle: GS 34.0637
 | 17.05.2018 | 01.08.2018 | Anhang 1 | Inhalt geändert | GS 2018.055 |
 | 13.12.2018 | 01.10.2019 | § 98 Abs. 3 | geändert | GS 2019.015 |
 | 13.12.2018 | 01.10.2019 | Anhang 1 | Inhalt geändert | GS 2019.015 |
+| 27.06.2019 | 01.05.2020 | § 7b Abs. 3 | eingefügt | GS 2020.035 |
+| 27.06.2019 | 01.05.2020 | § 7c | eingefügt | GS 2020.035 |
+| 27.06.2019 | 01.05.2020 | § 70 Abs. 1, Bst. d. | geändert | GS 2020.035 |
+| 27.06.2019 | 01.05.2020 | § 70 Abs. 1, Bst. e. | eingefügt | GS 2020.035 |
+| 27.06.2019 | 01.05.2020 | Anhang 1 | Inhalt geändert | GS 2020.035 |
 | 31.10.2019 | 01.02.2020 | § 53a | eingefügt | GS 2020.002 |
 | 31.10.2019 | 01.02.2020 | § 53b | eingefügt | GS 2020.002 |
 | 31.10.2019 | 01.02.2020 | Anhang 1 | Inhalt geändert | GS 2020.002 |
