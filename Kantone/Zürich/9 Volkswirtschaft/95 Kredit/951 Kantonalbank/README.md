@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [951.1](951.1%20Kantonalbankgesetz%20%28ZKBG%29.md) | Kantonalbankgesetz | ZKBG | 2005-10-01 | 2015-01-01 |
+| [951.1](951.1%20Kantonalbankgesetz%20%28ZKBG%29.md) | Kantonalbankgesetz | ZKBG | 2005-10-01 | 2020-05-01 |
 | [951.101](951.101%20Beschluss%20des%20Kantonsrates%20%C3%BCber%20die%20Erh%C3%B6hung%20des%20Dotationskapitalrahmens%20der%20Z%C3%BCrcher%20Kantonalbank%E2%80%A6.md) | Beschluss des Kantonsrates über die Erhöhung des Dotationskapitalrahmens der Zürcher Kantonalbank von 3,0 Mrd. auf 3,425 Mrd. Franken |  | 2014-04-14 | 2014-04-14 |
 | [951.102](951.102%20Reglement%20f%C3%BCr%20den%20Fonds%20zur%20Absicherung%20der%20Staatsgarantie%20f%C3%BCr%20die%20Z%C3%BCrcher%20Kantonalbank.md) | Reglement für den Fonds zur Absicherung der Staatsgarantie für die Zürcher Kantonalbank |  | 2016-09-01 | 2016-09-01 |
 | [951.11](951.11%20Reglement%20%C3%BCber%20die%20Vorbereitung%20der%20Wahl%20neuer%20Mitglieder%20des%20Bankrates%20und%20des%20Bankpr%C3%A4sidiums%E2%80%A6.md) | Reglement über die Vorbereitung der Wahl neuer Mitglieder des Bankrates und des Bankpräsidiums der Zürcher Kantonalbank |  | 2014-04-01 | 2014-04-01 |
