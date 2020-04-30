@@ -4,7 +4,7 @@ nr: "161"
 title: "Gesetz über die politischen Rechte"
 short: "GPR"
 link: "https://www.lexfind.ch/fe/de/tol/22647"
-version_date: "2018-04-01"
+version_date: "2020-05-01"
 type: "Gesetz"
 in_force_since: "2005-04-01"
 source_format: "pdf"
@@ -172,7 +172,7 @@ Bei der Wahl des Kantonsrates unterstützen die Kreiswahlvorsteherschaften die w
 
 <sup>1</sup> In jeder politischen Gemeinde besteht ein Wahlbüro von mindestens fünf Mitgliedern.
 
-<sup>2</sup> Die Gemeindeordnung kann die Mitgliederzahl erhöhen oder dies dem Gemeindevorstand[^n34] übertragen. In Gemeinden mit Gemeindeparlament[^n34] legt dieser die Mitgliederzahl fest.
+<sup>2</sup> Die Gemeindeordnung kann die Mitgliederzahl erhöhen oder dies dem Gemeindevorstand[^n34] übertragen. In Gemeinden mit Gemeindeparlament[^n34] legt dieses die Mitgliederzahl fest.
 
 <sup>3</sup> Die Präsidentin oder der Präsident des Gemeindevorstands steht dem Wahlbüro vor, die Gemeindeschreiberin oder der Gemeindeschreiber führt das Sekretariat. Die Führung des Sekretariats kann nach § 45 Abs. 2 des Gemeindegesetzes vom 20. April 2015[^n6] an eine Gemeindeangestellte oder an einen Gemeindeangestellten übertragen werden.[^n34]
 
@@ -791,7 +791,7 @@ b. welche der beiden Vorlagen in Kraft treten soll, falls beide Vorlagen mehr zu
 
 ###### Beleuchtender Bericht
 
-###### § 64. <a id="art-64"></a>
+###### § 64.[^n45] <a id="art-64"></a>
 
 <sup>1</sup> Zu einer Abstimmungsvorlage wird ein kurzer, sachlich gefasster und gut verständlicher Beleuchtender Bericht verfasst, der folgenden Inhalt aufweist:
 
@@ -813,11 +813,13 @@ c. die Abstimmungsempfehlung der vorberatenden Gemeindeversammlung.
 
 <sup>3</sup> Der Beleuchtende Bericht wird in der Regel von der Exekutive verfasst. Das Parlament kann dies seiner Geschäftsleitung übertragen oder sie mit der Formulierung der Minderheitsmeinung gemäss Abs. 1 lit. b beauftragen.[^n30]
 
-<sup>4</sup> Ehrverletzende, offensichtlich wahrheitswidrige oder zu lange Äusserungen in der Stellungnahme gemäss Abs. 1 lit. c kann die wahlleitende Behörde ändern oder zurückweisen.
+<sup>4</sup> Bei kantonalen Vorlagen kann der Kantonsrat überdies den Beleuchtenden Bericht der Genehmigung durch die Geschäftsleitung des Kantonsrates unterstellen.
+
+<sup>5</sup> Ehrverletzende, offensichtlich wahrheitswidrige oder zu lange Äusserungen in der Stellungnahme gemäss Abs. 1 lit. c kann die wahlleitende Behörde ändern oder zurückweisen.
 
 #### C. Stimmabgabe
 
-##### Ausfüllen des Wahl- und Stimmzettels
+##### Ausfüllen des Wahl- und
 
 ###### § 65. <a id="art-65"></a>
 
@@ -914,9 +916,7 @@ d. wesentliche Teile fehlen.
 
 a. der Stimmrechtsausweis nicht beiliegt oder nicht unterschrieben ist,
 
-b. im Antwortkuvert mehr Stimmzettelkuverts als Stimmrechtsausweise liegen,
-
-c. das Stimmzettelkuvert zur gleichen Sache mehrere Wahl- oder Stimmzettel unterschiedlichen Inhalts enthält. Lauten sie gleich, ist einer von ihnen gültig.
+b. im Antwortkuvert mehr Stimmzettelkuverts als Stimmrechtsausweise liegen, c. das Stimmzettelkuvert zur gleichen Sache mehrere Wahl- oder Stimmzettel unterschiedlichen Inhalts enthält. Lauten sie gleich, ist einer von ihnen gültig.
 
 ##### c. Ungültige Stimmen
 
@@ -1590,7 +1590,7 @@ d. innert 36 Monaten nach Einreichung der Initiative, wenn der Kantonsrat beschl
 
 ###### Gegenstand von Umsetzungsvorlage und Gegenvorschlag Gegenvorschlag
 
-###### Begründung durch das Initia
+###### Begründung durch das Initiativkomitee
 
 ###### Rückzug der Initiative
 
@@ -1624,7 +1624,9 @@ c. eine selbstständige, von der Initiative unabhängige Vorlage bilden.
 
 § 138 c.[^n20]<sup>,</sup><sup>41</sup>    <sup>1</sup> Das Initiativkomitee kann die Initiative zuhanden des Kantonsrates in schriftlicher Form begründen.
 
-<sup>2</sup> Bei der materiellen Behandlung im Kantonsrat hat eine Vertretung des Initiativkomitees das Recht, die Initiative persönlich zu begründen und an den Verhandlungen mit beratender Stimme teilzunehmen, falls ein entsprechendes Gesuch von mindestens einem Viertel der anwesenden Mitglieder des Kantonsrates unterstützt wird.
+<sup>2</sup> Die vorberatende Kommission kann eine Vertretung des Initiativkomitees zur Begründung der Initiative anhören. Sie kann der Vertretung einen allfälligen Gegenvorschlag zur Stellungnahme unterbreiten.[^n44]
+
+<sup>3</sup> Bei der materiellen Behandlung im Kantonsrat hat eine Vertretung des Initiativkomitees das Recht, die Initiative persönlich zu begründen und an den Verhandlungen mit beratender Stimme teilzunehmen, falls ein entsprechendes Gesuch von mindestens einem Viertel der anwesenden Mitglieder des Kantonsrates unterstützt wird.
 
 § 138 d.[^n20]<sup>,</sup><sup>41</sup>    <sup>1</sup> Die Mehrheit der Mitglieder des Initiativkomitees kann die Volksinitiative mit schriftlicher Erklärung an die Direktion zurückziehen.
 
@@ -2097,3 +2099,7 @@ Hat der Kantonsrat vor Inkrafttreten dieser Gesetzesänderung eine Vorlage besch
 [^n42]: Fassung gemäss Kirchengesetz vom 28. August 2017 (OS 73, 117; ABl 2016-09- 23). In Kraft seit 1. April 2018.
 
 [^n43]: Aufgehoben durch Kirchengesetz vom 28. August 2017 (OS 73, 117; ABl 2016- 09-23). In Kraft seit 1. April 2018.
+
+[^n44]: Eingefügt durch Kantonsratsgesetz vom 25. März 2019 (OS 74, 387). In Kraft seit 1. Mai 2020.
+
+[^n45]: Fassung gemäss Kantonsratsgesetz vom 25. März 2019 (OS 74, 387). In Kraft seit 1. Mai 2020.
