@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [433.12](433.12%20Mittelschulgesetz%20%28MiSG%29.md) | Mittelschulgesetz | MiSG | 2008-08-01 | 2017-08-01 ([BE 15-012](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/1139/pdf_file)) |
-| [433.121](433.121%20Mittelschulverordnung%20%28MiSV%29.md) | Mittelschulverordnung | MiSV | 2008-08-01 | 2018-10-01 ([BE 18-059](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3233/pdf_file)) |
+| [433.121](433.121%20Mittelschulverordnung%20%28MiSV%29.md) | Mittelschulverordnung | MiSV | 2008-08-01 | 2020-05-07 ([BE 20-047](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3589/pdf_file)) |
 | [433.121.1](433.121.1%20Mittelschuldirektionsverordnung%20%28MiSDV%29.md) | Mittelschuldirektionsverordnung | MiSDV | 2008-08-01 | 2019-08-01 ([BE 19-045](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3421/pdf_file)) |
 | [433.121.11](433.121.11%20Direktionsverordnung%20%C3%BCber%20Aufnahmen%2C%20Promotionen%20und%20Abschl%C3%BCsse%20in%20Mittelschulen%20w%C3%A4hrend%E2%80%A6.md) | Direktionsverordnung über Aufnahmen, Promotionen und Abschlüsse in Mittelschulen während der Coronavirus-Krise |  | 2020-05-07 | 2020-05-07 |
 | [433.121.2](433.121.2%20Direktionsverordnung%20%C3%BCber%20den%20Lehrplan%2017%20f%C3%BCr%20den%20gymnasialen%20Bildungsgang.md) | Direktionsverordnung über den Lehrplan 17 für den gymnasialen Bildungsgang |  | 2017-08-01 | 2019-08-01 ([BE 19-042](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3415/pdf_file)) |
