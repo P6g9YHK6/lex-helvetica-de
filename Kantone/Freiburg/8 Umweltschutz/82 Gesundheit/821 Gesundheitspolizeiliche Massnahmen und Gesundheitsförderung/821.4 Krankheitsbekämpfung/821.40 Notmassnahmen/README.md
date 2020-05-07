@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -13,8 +13,9 @@
 | [821.40.51](821.40.51%20Verordnung%20%C3%BCber%20den%20Fristenstillstand%20bei%20den%20politischen%20Rechten.md) | Verordnung über den Fristenstillstand bei den politischen Rechten |  | 2020-03-21 | 2020-03-21 |
 | [821.40.61](821.40.61%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20infolge%20des%20Coronavirus%20%28WMV-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen infolge des Coronavirus | WMV-COVID-19 | 2020-03-13 | 2020-03-13 |
 | [821.40.62](821.40.62%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20zur%20Abfederung%20der%20Auswirkungen%E2%80%A6%20%28WMT-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus im Tourismusbereich | WMT-COVID-19 | 2020-04-01 | 2020-04-01 |
-| [821.40.63](821.40.63%20Verordnung%20%C3%BCber%20wirtschaftliche%20Massnahmen%20zur%20Abfederung%20der%20Auswirkungen%E2%80%A6%20%28WMHV-COVID-19%29.md) | Verordnung über wirtschaftliche Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge für Härtefälle | WMHV-COVID-19 | 2020-04-24 | 2020-04-24 |
-| [821.40.64](821.40.64%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20zur%20Abfederung%E2%80%A6%20%28WMV-Unternehmen-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge und Beratung für Unternehmen | WMV-Unternehmen-COVID-19 | 2020-04-24 | 2020-04-24 |
+| [821.40.63](821.40.63%20Verordnung%20%C3%BCber%20wirtschaftliche%20Massnahmen%20zur%20Abfederung%20der%20Auswirkungen%E2%80%A6%20%28WMHV-COVID-19%29.md) | Verordnung über wirtschaftliche Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge für Härtefälle | WMHV-COVID-19 | 2020-04-24 | 2020-05-08 |
+| [821.40.64](821.40.64%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20zur%20Abfederung%E2%80%A6%20%28WMV-Unternehmen-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge und Beratung für Unternehmen | WMV-Unternehmen-COVID-19 | 2020-04-24 | 2020-05-08 |
+| [821.40.65](821.40.65%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20zur%20Abfederung%20der%20Auswirkungen%E2%80%A6%20%28WMME-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus im Bereich der Medien | WMME-COVID-19 | 2020-05-08 | 2020-05-08 |
 | [821.40.71](821.40.71%20Verordnung%20zur%20Einschr%C3%A4nkung%20des%20Betriebs%20der%20familienerg%C3%A4nzenden%E2%80%A6%20%28COVID-19%2C%20FBV-COVID-19%29.md) | Verordnung zur Einschränkung des Betriebs der familienergänzenden Tagesbetreuungseinrichtungen im Rahmen der Bekämpfung des Coronavirus (COVID-19) | FBV-COVID-19 | 2020-03-16 | 2020-05-01 |
 | [821.40.81](821.40.81%20Verordnung%20%C3%BCber%20die%20befristeten%20steuerpolitischen%20Sofortmassnahmen%20zur%20Bew%C3%A4ltigung%E2%80%A6.md) | Verordnung über die befristeten steuerpolitischen Sofortmassnahmen zur Bewältigung der Coronaviruskrise |  | 2020-04-06 | 2020-04-06 |
 | [821.40.82](821.40.82%20Verordnung%20%C3%BCber%20die%20Sistierung%20der%20Verzugszinsen%20auf%20den%20Akontozahlungen%20f%C3%BCr%20die%20Steuerperiode%202020.md) | Verordnung über die Sistierung der Verzugszinsen auf den Akontozahlungen für die Steuerperiode 2020 |  | 2020-01-01 | 2020-01-01 |
