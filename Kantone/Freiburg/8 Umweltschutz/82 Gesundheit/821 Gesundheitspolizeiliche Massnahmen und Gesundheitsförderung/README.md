@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 58](https://img.shields.io/badge/Erlasse-58-A3261F)
+![Erlasse: 59](https://img.shields.io/badge/Erlasse-59-A3261F)
 
 ## Bereiche
 
@@ -12,5 +12,5 @@
 | [821.1](821.1%20Medizinalberufe/) | Medizinalberufe | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="821.1%20Medizinalberufe/821.10%20Allgemeine%20Bestimmungen/">821.10</a> Allgemeine Bestimmungen (3)<br>📂 <a href="821.1%20Medizinalberufe/821.12%20Pflegepersonal/">821.12</a> Pflegepersonal (5)<br>📂 <a href="821.1%20Medizinalberufe/821.17%20Podologen/">821.17</a> Podologen (1)</details> |
 | [821.2](821.2%20Heilmittel/) | Heilmittel | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="821.2%20Heilmittel/821.20%20Allgemeine%20Bestimmungen/">821.20</a> Allgemeine Bestimmungen (2)<br>📂 <a href="821.2%20Heilmittel/821.22%20Bet%C3%A4ubungsmittel/">821.22</a> Betäubungsmittel (1)</details> |
 | [821.3](821.3%20Lebensmittel%20und%20Gebrauchsgegenst%C3%A4nde/) | Lebensmittel und Gebrauchsgegenstände | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="821.3%20Lebensmittel%20und%20Gebrauchsgegenst%C3%A4nde/821.30%20Allgemeine%20Bestimmungen/">821.30</a> Allgemeine Bestimmungen (3)<br>📂 <a href="821.3%20Lebensmittel%20und%20Gebrauchsgegenst%C3%A4nde/821.31%20Fleisch/">821.31</a> Fleisch (2)<br>📂 <a href="821.3%20Lebensmittel%20und%20Gebrauchsgegenst%C3%A4nde/821.32%20Trinkwasser/">821.32</a> Trinkwasser (2)</details> |
-| [821.4](821.4%20Krankheitsbek%C3%A4mpfung/) | Krankheitsbekämpfung | <details><summary>20 Erlasse, Inhalt anzeigen</summary>📂 <a href="821.4%20Krankheitsbek%C3%A4mpfung/821.40%20Notmassnahmen/">821.40</a> Notmassnahmen (10)<br>📂 <a href="821.4%20Krankheitsbek%C3%A4mpfung/821.41%20%C3%9Cbertragbare%20Krankheiten/">821.41</a> Übertragbare Krankheiten (2)<br>📂 <a href="821.4%20Krankheitsbek%C3%A4mpfung/821.44%20Alkoholismus%20und%20andere%20Suchtmittelabh%C3%A4ngigkeiten/">821.44</a> Alkoholismus und andere Suchtmittelabhängigkeiten (6)<br>📂 <a href="821.4%20Krankheitsbek%C3%A4mpfung/821.45%20Impfungen/">821.45</a> Impfungen (2)</details> |
+| [821.4](821.4%20Krankheitsbek%C3%A4mpfung/) | Krankheitsbekämpfung | <details><summary>21 Erlasse, Inhalt anzeigen</summary>📂 <a href="821.4%20Krankheitsbek%C3%A4mpfung/821.40%20Notmassnahmen/">821.40</a> Notmassnahmen (11)<br>📂 <a href="821.4%20Krankheitsbek%C3%A4mpfung/821.41%20%C3%9Cbertragbare%20Krankheiten/">821.41</a> Übertragbare Krankheiten (2)<br>📂 <a href="821.4%20Krankheitsbek%C3%A4mpfung/821.44%20Alkoholismus%20und%20andere%20Suchtmittelabh%C3%A4ngigkeiten/">821.44</a> Alkoholismus und andere Suchtmittelabhängigkeiten (6)<br>📂 <a href="821.4%20Krankheitsbek%C3%A4mpfung/821.45%20Impfungen/">821.45</a> Impfungen (2)</details> |
 | [821.5](821.5%20Bestattungen/) | Bestattungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="821.5%20Bestattungen/821.5.11%20Beschluss%20%C3%BCber%20die%20Bestattungen.md">821.5.11</a> Beschluss über die Bestattungen</details> |
