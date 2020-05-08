@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
+![Erlasse: 41](https://img.shields.io/badge/Erlasse-41-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [414.133](414.133%20Promotionsordnung%20f%C3%BCr%20das%20Kurzzeitgymnasium%20der%20Kantonsschule%20Menzingen%20%28PO%20KZG%20KSM%29.md) | Promotionsordnung für das Kurzzeitgymnasium der Kantonsschule Menzingen | PO KZG KSM | 2015-08-01 | 2018-08-01 ([ZG 2018/016](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2578/pdf_file)) |
 | [414.134](414.134%20Promotionsordnung%20f%C3%BCr%20die%20kantonalen%20Mittelschulen%20des%20Kantons%20Zug%20%28COVID-19-Pandemie%29.md) | Promotionsordnung für die kantonalen Mittelschulen des Kantons Zug (COVID-19-Pandemie) |  | 2020-04-25 | 2020-04-25 |
 | [414.14](414.14%20Reglement%20%C3%BCber%20die%20Maturit%C3%A4tspr%C3%BCfungen%20an%20den%20kantonalen%20und%20an%20den%20anerkannten%20privaten%20Gymnasien.md) | Reglement über die Maturitätsprüfungen an den kantonalen und an den anerkannten privaten Gymnasien |  | 2005-08-01 | 2019-01-01 ([ZG 2019/010](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2638/pdf_file)) |
+| [414.142](414.142%20Reglement%20%C3%BCber%20die%20Maturit%C3%A4tspr%C3%BCfungen%20an%20den%20kantonalen%20und%20an%20den%20anerkannten%E2%80%A6%20%28COVID-19-Pandemie%29.md) | Reglement über die Maturitätsprüfungen an den kantonalen und an den anerkannten privaten Gymnasien (COVID-19-Pandemie) |  | 2020-05-09 | 2020-05-09 |
 | [414.151](414.151%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Wirtschaftsmittelschule%20Zug.md) | Reglement über die Abschlussprüfungen an der Wirtschaftsmittelschule Zug |  | 2005-08-01 | 2011-08-01 ([ZG 31/55](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/756/pdf_file)) |
 | [414.153](414.153%20Promotionsordnung%20f%C3%BCr%20die%20Wirtschaftsmittelschule%20Zug.md) | Promotionsordnung für die Wirtschaftsmittelschule Zug |  | 2006-08-01 | 2011-08-01 |
 | [414.153.1](414.153.1%20Weitergeltung%20bisherigen%20Rechts%20-%20Promotionsordnung%20f%C3%BCr%20die%20Wirtschaftsmittelschule%20Zug.md) | Weitergeltung bisherigen Rechts: Promotionsordnung für die Wirtschaftsmittelschule Zug |  | 2006-08-01 | 2009-01-01 |
