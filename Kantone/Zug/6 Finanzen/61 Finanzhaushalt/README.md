@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [612.14](612.14%20Verordnung%20zur%20%C3%84ufnung%20des%20Lotteriefonds%20und%20des%20Sportfonds%20in%20Folge%20des%20Coronavirus.md) | Verordnung zur Äufnung des Lotteriefonds und des Sportfonds in Folge des Coronavirus | COVID-19-Lotterie- und Sportfondsverordnung | 2020-04-10 | 2020-04-10 ([ZG 2020/015](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2740/pdf_file)) |
 | [612.15](612.15%20Verordnung%20zur%20Umsetzung%20der%20Verordnung%20%C3%BCber%20die%20Abfederung%E2%80%A6%20%28COVID-Verordnung%20Kultur%29.md) | Verordnung zur Umsetzung der Verordnung über die Abfederung der wirtschaftlichen Auswirkungen des Coronavirus (COVID-19) im Kultursektor (COVID-Verordnung Kultur) |  | 2020-04-25 | 2020-04-25 |
 | [612.151](612.151%20Richtlinien%20zur%20Beurteilung%20von%20Gesuchen%20gem%C3%A4ss%20Verordnung%20%C3%BCber%20die%20Abfederung%20der%20wirtschaftlichen%E2%80%A6.md) | Richtlinien zur Beurteilung von Gesuchen gemäss Verordnung über die Abfederung der wirtschaftlichen Auswirkungen des Coronavirus (COVID-19) im Kultursektor |  | 2020-04-16 | 2020-04-16 |
+| [612.16](612.16%20Verordnung%20%C3%BCber%20eine%20Kreditausfallgarantie%20zugunsten%20der%20Zuger%20Kantonalbank%20und%20weiteren%20Banken%E2%80%A6.md) | Verordnung über eine Kreditausfallgarantie zugunsten der Zuger Kantonalbank und weiteren Banken im Kanton Zug in Folge des Coronavirus | COVID-19-Kreditausfallgarantie-Verordnung | 2020-05-09 | 2020-05-09 |
