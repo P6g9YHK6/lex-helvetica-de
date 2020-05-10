@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -19,4 +19,5 @@
 | [0.231.171.1](0.231.171.1%20WIPO-Vertrag%20%C3%BCber%20Darbietungen%20und%20Tontr%C3%A4ger%20%28WPPT%29%20%28mit%20Erkl.%29.md) | WIPO-Vertrag vom 20. Dezember 1996 über Darbietungen und Tonträger (WPPT) (mit Erkl.) | WPPT | 2008-07-01 | 2019-06-27 ([AS 2019 2185](https://fedlex.data.admin.ch/eli/oc/2019/404)) |
 | [0.231.172](0.231.172%20%C3%9Cbereinkommen%20zum%20Schutz%20der%20Hersteller%20von%20Tontr%C3%A4gern%20gegen%20die%20unerlaubte%20Vervielf%C3%A4ltigung%E2%80%A6%20%281971%29.md) | Übereinkommen vom 29. Oktober 1971 zum Schutz der Hersteller von Tonträgern gegen die unerlaubte Vervielfältigung ihrer Tonträger |  | 1993-09-30 | 2020-05-06 ([AS 1993 2634](https://fedlex.data.admin.ch/eli/oc/1993/2634_2634_2634)) |
 | [0.231.173](0.231.173%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Verbreitung%20der%20durch%20Satelliten%20%C3%BCbertragenen%20programmtragenden%20Signale%20%281974%29.md) | Übereinkommen vom 21. Mai 1974 über die Verbreitung der durch Satelliten übertragenen programmtragenden Signale |  | 1993-09-24 | 2017-05-31 ([AS 1993 2634](https://fedlex.data.admin.ch/eli/oc/1993/2634_2634_2634)) |
+| [0.231.174](0.231.174%20Vertrag%20von%20Peking%20%C3%BCber%20den%20Schutz%20von%20audiovisuellen%20Darbietungen%20%28mit%20Erkl.%29.md) | Vertrag von Peking vom 24. Juni 2012 über den Schutz von audiovisuellen Darbietungen (mit Erkl.) |  | 2020-05-11 | 2020-05-11 ([AS 2020 1359](https://fedlex.data.admin.ch/eli/oc/2020/262)) |
 | [0.231.175](0.231.175%20Vertrag%20von%20Marrakesch%20%C3%BCber%20die%20Erleichterung%20des%20Zugangs%E2%80%A6%20%28mit%20vereinbarten%20Erkl%C3%A4rungen%29.md) | Vertrag von Marrakesch vom 27. Juni 2013 über die Erleichterung des Zugangs zu veröffentlichten Werken für blinde, sehbehinderte oder sonst lesebehinderte Menschen (mit vereinbarten Erklärungen) |  | 2020-05-11 | 2020-05-11 ([AS 2020 1013](https://fedlex.data.admin.ch/eli/oc/2020/182)) |
