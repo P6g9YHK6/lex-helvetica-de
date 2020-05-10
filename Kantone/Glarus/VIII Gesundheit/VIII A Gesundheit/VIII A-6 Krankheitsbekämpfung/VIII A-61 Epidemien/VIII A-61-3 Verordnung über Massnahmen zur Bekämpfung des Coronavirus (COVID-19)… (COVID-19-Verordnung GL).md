@@ -4,7 +4,7 @@ nr: "VIII A/61/3"
 title: "Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und dessen Auswirkungen im Kanton Glarus"
 short: "COVID-19-Verordnung GL"
 link: "https://www.lexfind.ch/fe/de/tol/32379"
-version_date: "2020-04-27"
+version_date: "2020-05-11"
 type: "Verordnung"
 in_force_since: "2020-04-01"
 source_format: "pdf"
@@ -16,7 +16,7 @@ source_format: "pdf"
 
 ## (COVID-19-Verordnung GL)
 
-Vom 31. März 2020 (Stand 27. April 2020)
+Vom 31. März 2020 (Stand 11. Mai 2020)
 
 Der Regierungsrat,
 
@@ -55,11 +55,7 @@ erlässt:
 
 #### Art.
 
-3 Betreuungsangebote
-
-<sup>1</sup> Die Gemeinden gewährleisten für die Lernenden der Kindergarten- und der Primarstufe (1. und 2. Kindergarten; 1.–6. Klasse) ein unentgeltliches Betreuungsangebot während der üblichen Schulzeiten. Die Tagesstrukturen sind offen zu halten.
-
-<sup>2</sup> …… *
+3 * ……
 
 #### Art.
 
@@ -81,9 +77,11 @@ erlässt:
 
 #### Art.
 
-5a * Schliessung von Einrichtungen und Verbot von Veranstaltungen
+5a * Überwachung der Schutzkonzepte *
 
 <sup>1</sup> Zuständige kantonale Behörde für die Schliessung von einzelnen Einrichtungen oder das Verbieten von einzelnen Veranstaltungen gemäss Artikel 6a Absatz 5 COVID-19-Verordnung 2 ist das Departement Volkswirtschaft und Inneres.
+
+<sup>2</sup> Zuständige kantonale Behörde für die Überwachung der Umsetzung der Schutzkonzepte gemäss Artikel 5 Absatz 4 und Artikel 5a Absatz 4 COVID- 19-Verordnung 2 ist das Departement Bildung und Kultur. *
 
 ## VIII A/61/3
 
@@ -97,15 +95,15 @@ erlässt:
 
 #### Art.
 
-7 Besuchsverbot
+7 Besuchseinschränkungen *
 
-<sup>1</sup> Der Besuch von Patientinnen und Patienten von Spitälern oder Bewohnerinnen und Bewohnern von Alters- und Pflegeheimen sowie von Einrichtungen für Menschen mit Behinderungen ist verboten.
+<sup>1</sup> Der Besuch von Patientinnen und Patienten von Spitälern oder Bewohnerinnen und Bewohnern von Alters- und Pflegeheimen sowie von Einrichtungen für Menschen mit Behinderungen ist möglich, wenn er: * a. * angemeldet und kontrolliert erfolgt; b. * in einer definierten Begegnungszone stattfindet; und c. * die Präventionsmassnahmen gemäss den Empfehlungen des Bundesamtes für Gesundheit eingehalten werden.
 
-<sup>2</sup> Das Besuchsverbot gilt nicht für: a. Eltern, die ihre Kinder besuchen; b. Partner, die eine gebärende Frau besuchen; c. Angehörige, die eine sterbende Person besuchen.
+<sup>2</sup> Die Leitungen der Einrichtungen können bei folgenden Personen in Abweichung von Absatz 1 Buchstabe b Begegnungen an einem individuell definierten Ort der Einrichtung bewilligen: * a. Eltern, die ihre Kinder besuchen; b. Partner, die eine gebärende Frau besuchen; c. * Angehörige, die eine sterbende Person besuchen; d. * Angehörige von Personen, die sich in einer besonders schwierigen oder belastenden Situation befinden.
 
-<sup>3</sup> Die Leitungen der Einrichtungen können bei Personen, die sich in einer besonders schwierigen oder belastenden Situation befinden, weitere Ausnahmen vom Besuchsverbot bewilligen.
+<sup>3</sup> Das zuständige Departement kann für einzelne Einrichtungen oder Standorte weitergehende Einschränkungen oder ein generelles Besuchsverbot erlassen. *
 
-<sup>4</sup> Die Einrichtungen stellen sicher, dass die Präventionsmassnahmen gemäss den Empfehlungen des Bundesamtes für Gesundheit bei Besuchen eingehalten werden.
+<sup>4</sup> …… *
 
 #### Art.
 
@@ -115,13 +113,13 @@ erlässt:
 
 <sup>2</sup> Die Leitungen der Einrichtungen können in besonderen Fällen Ausnahmen von diesem Verbot vorsehen.
 
-#### Art.
+## VIII A/61/3
+
+### Art.
 
 9 Isolationspflicht
 
 <sup>1</sup> Spitäler, Alters- und Pflegeheime sowie Einrichtungen für Menschen mit Behinderungen sind verpflichtet, Patientinnen und Patienten oder Bewohnerinnen und Bewohner, die Krankheitssymptome aufweisen, gemäss den Empfehlungen des Bundesamtes für Gesundheit zu isolieren.
-
-## VIII A/61/3
 
 ### 4. Wirtschaftliche Massnahmen
 
@@ -133,7 +131,7 @@ erlässt:
 
 <sup>2</sup> Die Frist für die Einreichung der Steuererklärungen 2019 wird bis 30. Juni 2020 verlängert.
 
-<sup>3</sup> Auf Antrag hin können: a. Steuerguthaben ausbezahlt werden; die Zahlungsfristen für die provisorischen Steuerrechnungen 2020 erb. streckt werden; c. die provisorischen Steuerrechnungen angepasst werden.
+<sup>3</sup> Auf Antrag hin können: a. Steuerguthaben ausbezahlt werden; b. die Zahlungsfristen für die provisorischen Steuerrechnungen 2020 erstreckt werden; c. die provisorischen Steuerrechnungen angepasst werden.
 
 #### Art.
 
@@ -147,25 +145,17 @@ erlässt:
 
 [^art-4]: GS VI A/1/2
 
+## VIII A/61/3
+
 ### 5. Massnahmen in der kantonalen Verwaltung
 
 #### Art.
 
 12 Abweichungen von der Personalverordnung
 
-<sup>1</sup> In Abweichung von der Personalverordnung (PV)[^art-5] gelten für die Angestellten des Kantons folgende Bestimmungen: a. die angestellte Person hat pro Fall Anspruch auf bis zu fünf (anstatt drei) Tage bezahlten Urlaub bei Krankheit eigener Kinder oder bei Krankheit pflegebedürftiger Familienmitglieder, wenn die Hilfeleistung nicht von einer anderen Person wahrgenommen werden kann (in Abweichung zu Art. 16 Abs. 2 Bst. e PV);
+<sup>1</sup> In Abweichung von der Personalverordnung (PV)[^art-5] gelten für die Angestellten des Kantons folgende Bestimmungen: a. die angestellte Person hat pro Fall Anspruch auf bis zu fünf (anstatt drei) Tage bezahlten Urlaub bei Krankheit eigener Kinder oder bei Krankheit pflegebedürftiger Familienmitglieder, wenn die Hilfeleistung nicht von einer anderen Person wahrgenommen werden kann (in Abweichung zu Art. 16 Abs. 2 Bst. e PV); b. * …… c. für Dienstfahrten sind nach Möglichkeit private Motorfahrzeuge zu benützen (in Abweichung zu Art. 99 Abs. 1 PV); d. * die Parkgebühren von Angestellten werden als Spesen vergütet.
 
 [^art-5]: GS II A/6/2
-
-## VIII A/61/3
-
-b. die Erreichbarkeit der Organisationseinheiten vor Ort wird wie folgt angepasst (in Abweichung zu Art. 60 PV):
-
-- 1. Organisationseinheiten, bei denen eine persönliche Erreichbarkeit für die Erledigung von Verwaltungsaufgaben nicht notwendig ist, bleiben für die Öffentlichkeit geschlossen;
-- 2. Organisationseinheiten, bei denen eine persönliche Erreichbarkeit für die Erledigung von Verwaltungsaufgaben notwendig ist, sind für die Öffentlichkeit nur nach vorgängiger telefonischer, schriftlicher oder elektronischer Terminvereinbarung geöffnet;
-- 3. die telefonische Erreichbarkeit der Organisationseinheiten ist von 8.00 bis 12.00 Uhr zu gewährleisten. Vorbehalten bleibt die telefonische Erreichbarkeit der Departemente und der Staatskanzlei sowie den von diesen bezeichneten nachgeordneten Organisationseinheiten, die auch am Nachmittag zu den ordentlichen Öffnungszeiten telefonisch erreichbar sein müssen.
-
-c. für Dienstfahrten sind nach Möglichkeit private Motorfahrzeuge zu benützen (in Abweichung zu Art. 99 Abs. 1 PV); d. * die Parkgebühren von Angestellten werden als Spesen vergütet.
 
 ### 6. Strafbestimmungen
 
@@ -189,9 +179,9 @@ c. für Dienstfahrten sind nach Möglichkeit private Motorfahrzeuge zu benützen
 
 15 Geltungsdauer
 
-<sup>1</sup> Die Bestimmungen von Artikel 1, 2, 4, 5, 10 und 11 gelten bis zum 31. Dezember 2020. *
+<sup>1</sup> Die Bestimmungen von Artikel 1, 2, 4, 5, 10, 11 und 12 gelten bis zum 31. Dezember 2020. *
 
-<sup>2</sup> Im Übrigen gilt die Verordnung bis am 10. Mai 2020. *
+<sup>2</sup> Im Übrigen gilt die Verordnung bis am 8. Juni 2020. *
 
 ## VIII A/61/3
 
@@ -205,6 +195,22 @@ c. für Dienstfahrten sind nach Möglichkeit private Motorfahrzeuge zu benützen
 | 21.04.2020 | 27.04.2020 | Art. 12 Abs. 1, d. | geändert | SBE 2020 09 |
 | 21.04.2020 | 27.04.2020 | Art. 15 Abs. 1 | geändert | SBE 2020 09 |
 | 21.04.2020 | 27.04.2020 | Art. 15 Abs. 2 | geändert | SBE 2020 09 |
+| 05.05.2020 | 11.05.2020 | Art. 3 | aufgehoben | SBE 2020 15 |
+| 05.05.2020 | 11.05.2020 | Art. 5a | Sachüberschrift geänd. | SBE 2020 15 |
+| 05.05.2020 | 11.05.2020 | Art. 5a Abs. 2 | eingefügt | SBE 2020 15 |
+| 05.05.2020 | 11.05.2020 | Art. 7 | Sachüberschrift geänd. | SBE 2020 15 |
+| 05.05.2020 | 11.05.2020 | Art. 7 Abs. 1 | geändert | SBE 2020 15 |
+| 05.05.2020 | 11.05.2020 | Art. 7 Abs. 1, a. | eingefügt | SBE 2020 15 |
+| 05.05.2020 | 11.05.2020 | Art. 7 Abs. 1, b. | eingefügt | SBE 2020 15 |
+| 05.05.2020 | 11.05.2020 | Art. 7 Abs. 1, c. | eingefügt | SBE 2020 15 |
+| 05.05.2020 | 11.05.2020 | Art. 7 Abs. 2 | geändert | SBE 2020 15 |
+| 05.05.2020 | 11.05.2020 | Art. 7 Abs. 2, c. | geändert | SBE 2020 15 |
+| 05.05.2020 | 11.05.2020 | Art. 7 Abs. 2, d. | eingefügt | SBE 2020 15 |
+| 05.05.2020 | 11.05.2020 | Art. 7 Abs. 3 | geändert | SBE 2020 15 |
+| 05.05.2020 | 11.05.2020 | Art. 7 Abs. 4 | aufgehoben | SBE 2020 15 |
+| 05.05.2020 | 11.05.2020 | Art. 12 Abs. 1, b. | aufgehoben | SBE 2020 15 |
+| 05.05.2020 | 11.05.2020 | Art. 15 Abs. 1 | geändert | SBE 2020 15 |
+| 05.05.2020 | 11.05.2020 | Art. 15 Abs. 2 | geändert | SBE 2020 15 |
 
 ## VIII A/61/3
 
@@ -212,12 +218,35 @@ c. für Dienstfahrten sind nach Möglichkeit private Motorfahrzeuge zu benützen
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
+
+### Art. 3 <sup>05.05.2020</sup> <sup>11.05.2020</sup> <sup>aufgehoben</sup> <sup>SBE 2020 15</sup> <a id="art-3"></a>
+
 | Art. 3 Abs. 2 | 21.04.2020 | 27.04.2020 | aufgehoben | SBE 2020 09 |
+|---|---|---|---|---|
 
 ### Art. 5a <sup>21.04.2020</sup> <sup>27.04.2020</sup> <sup>eingefügt</sup> <sup>SBE 2020 09</sup> <a id="art-5a"></a>
 
-| Art. 12 Abs. 1, d. | 21.04.2020 | 27.04.2020 | geändert | SBE 2020 09 |
+### Art. 5a <sup>05.05.2020</sup> <sup>11.05.2020</sup> <sup>Sachüberschrift geänd.</sup> <sup>SBE 2020 15</sup> <a id="art-5a-2"></a>
+
+| Art. 5a Abs. 2 | 05.05.2020 | 11.05.2020 | eingefügt | SBE 2020 15 |
 |---|---|---|---|---|
+
+### Art. 7 <sup>05.05.2020</sup> <sup>11.05.2020</sup> <sup>Sachüberschrift geänd.</sup> <sup>SBE 2020 15</sup> <a id="art-7"></a>
+
+| Art. 7 Abs. 1 | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
+|---|---|---|---|---|
+| Art. 7 Abs. 1, a. | 05.05.2020 | 11.05.2020 | eingefügt | SBE 2020 15 |
+| Art. 7 Abs. 1, b. | 05.05.2020 | 11.05.2020 | eingefügt | SBE 2020 15 |
+| Art. 7 Abs. 1, c. | 05.05.2020 | 11.05.2020 | eingefügt | SBE 2020 15 |
+| Art. 7 Abs. 2 | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
+| Art. 7 Abs. 2, c. | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
+| Art. 7 Abs. 2, d. | 05.05.2020 | 11.05.2020 | eingefügt | SBE 2020 15 |
+| Art. 7 Abs. 3 | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
+| Art. 7 Abs. 4 | 05.05.2020 | 11.05.2020 | aufgehoben | SBE 2020 15 |
+| Art. 12 Abs. 1, b. | 05.05.2020 | 11.05.2020 | aufgehoben | SBE 2020 15 |
+| Art. 12 Abs. 1, d. | 21.04.2020 | 27.04.2020 | geändert | SBE 2020 09 |
 | Art. 15 Abs. 1 | 21.04.2020 | 27.04.2020 | geändert | SBE 2020 09 |
+| Art. 15 Abs. 1 | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
 | Art. 15 Abs. 2 | 14.04.2020 | 15.04.2020 | geändert | SBE 2020 07 |
 | Art. 15 Abs. 2 | 21.04.2020 | 27.04.2020 | geändert | SBE 2020 09 |
+| Art. 15 Abs. 2 | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
