@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [414.121](414.121%20Beschluss%20des%20Regierungsrates%20des%20Kantons%20Schaffhausen%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%E2%80%A6.md) | Beschluss des Regierungsrates des Kantons Schaffhausen über den Beitritt zur Interkantonalen Fachhochschulvereinbarung ab 2005 |  | 2003-09-02 | 2003-09-02 |
 | [414.130](414.130%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20schweizerischen%20Hochschulbereich%20%28Hochschulkonkordat%29.md) | Interkantonale Vereinbarung über den schweizerischen Hochschulbereich | Hochschulkonkordat | 2015-01-01 | 2015-01-01 |
 | [414.140](414.140%20Beschluss%20%C3%BCber%20die%20Genehmigung%20des%20Beitritts%20zur%20interkantonalen%20Vereinbarung%E2%80%A6%20%28Hochschulkonkordat%29.md) | Beschluss über die Genehmigung des Beitritts zur interkantonalen Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat) |  | 2014-05-22 | 2014-05-22 |
+| [414.150](414.150%20Beschluss%20betreffend%20Austritt%20aus%20der%20IUV%201997%20und%20Genehmigung%20des%20Beitritts%20zur%20totalrevidierten%E2%80%A6.md) | Beschluss betreffend Austritt aus der IUV 1997 und Genehmigung des Beitritts zur totalrevidierten Interkantonalen Vereinbarung über die Beiträge an Ausbildungskosten von universitären Hochschulen (Interkantonale Universitätsvereinbarung; IUV 2019) |  | 2020-05-12 | 2020-05-12 |
