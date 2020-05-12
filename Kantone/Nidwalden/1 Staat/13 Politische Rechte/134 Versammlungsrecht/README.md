@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [134.11](134.11%20Verordnung%20%C3%BCber%20die%20Sicherstellung%20der%20politischen%20Rechte%E2%80%A6%20%28Notverordnung%20zu%20den%20politischen%20Rechten%29.md) | Verordnung über die Sicherstellung der politischen Rechte trotz Versammlungsverbot infolge des Coronavirus | Notverordnung zu den politischen Rechten | 2020-04-01 | 2020-04-01 |
+| [134.11](134.11%20Verordnung%20%C3%BCber%20die%20Sicherstellung%20der%20politischen%20Rechte%E2%80%A6%20%28Notverordnung%20zu%20den%20politischen%20Rechten%29.md) | Verordnung über die Sicherstellung der politischen Rechte trotz Versammlungsverbot infolge des Coronavirus | Notverordnung zu den politischen Rechten | 2020-04-01 | 2020-05-13 |
