@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -12,4 +12,5 @@
 | [818.101.1](818.101.1%20Verordnung%20%C3%BCber%20die%20Bek%C3%A4mpfung%20%C3%BCbertragbarer%20Krankheiten%20des%20Menschen%20%28Epidemienverordnung%2C%20EpV%29.md) | Verordnung vom 29. April 2015 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemienverordnung, EpV) | EpV | 2016-01-01 | 2019-03-01 ([AS 2018 2857](https://fedlex.data.admin.ch/eli/oc/2018/439)) |
 | [818.101.126](818.101.126%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Meldung%20von%20Beobachtungen%20%C3%BCbertragbarer%20Krankheiten%20des%20Menschen%20%28VM%C3%BCK%29.md) | Verordnung des EDI vom 1. Dezember 2015 über die Meldung von Beobachtungen übertragbarer Krankheiten des Menschen (VMüK) |  | 2016-01-01 | 2020-02-01 ([AS 2020 359](https://fedlex.data.admin.ch/eli/oc/2020/61)) |
 | [818.101.24](818.101.24%20Verordnung%202%20%C3%BCber%20Massnahmen%20zur%20Bek%C3%A4mpfung%20des%20Coronavirus%20%28COVID-19%29%20%28COVID-19-Verordnung%202%29.md) | Verordnung 2 vom 13. März 2020 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) (COVID-19-Verordnung 2) |  | 2020-03-13 | 2020-05-14 ([AS 2020 1585](https://fedlex.data.admin.ch/eli/oc/2020/323)) |
+| [818.101.25](818.101.25%20Verordnung%20%C3%BCber%20den%20Pilotversuch%20mit%20dem%20%C2%ABSwiss%20Proximity-Tracing-System%C2%BB%20zur%20Benachrichtigung%E2%80%A6.md) | Verordnung vom 13. Mai 2020 über den Pilotversuch mit dem «Swiss Proximity-Tracing-System» zur Benachrichtigung von Personen, die potenziell dem Coronavirus (Covid-19) ausgesetzt waren (Covid-19-Verordnung Pilotversuch Proximity-Tracing) |  | 2020-05-14 | 2020-05-14 ([AS 2020 1589](https://fedlex.data.admin.ch/eli/oc/2020/324)) |
 | [818.101.32](818.101.32%20Verordnung%20%C3%BCber%20mikrobiologische%20Laboratorien.md) | Verordnung vom 29. April 2015 über mikrobiologische Laboratorien |  | 2016-01-01 | 2016-01-01 ([AS 2015 1497](https://fedlex.data.admin.ch/eli/oc/2015/299)) |
