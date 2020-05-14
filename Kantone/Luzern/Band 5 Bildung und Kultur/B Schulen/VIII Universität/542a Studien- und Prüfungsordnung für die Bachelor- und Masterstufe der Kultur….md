@@ -3,7 +3,7 @@ canton: "LU"
 nr: "542a"
 title: "Studien- und Prüfungsordnung für die Bachelor- und Masterstufe der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/542a"
-version_date: "2019-08-01"
+version_date: "2020-05-15"
 type: "Anderes"
 adopted: "2016-06-29"
 in_force_since: "2006-10-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Studien- und Prüfungsordnung für die Bachelor- und Masterstufe der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern
 
-vom 29.06.2016 (Stand 01.08.2019)
+vom 29.06.2016 (Stand 15.05.2020)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -88,6 +88,11 @@ beschliesst:
 <sup>2</sup> Er legt die Prüfungsmodalitäten der Aufnahmeprüfung für Personen ohne anerkannte Hochschulzulassung fest.
 
 <sup>3</sup> Der Prüfungsausschuss kann einzelne Aufgaben an die Dekanatsadministration delegieren.
+
+<sup>4</sup> Der Prüfungsausschuss ist zuständig für die Behandlung von schriftlichen Anträgen in studien- und prüfungsrelevanten Angelegenheiten:
+
+- a. Um Härtefälle zu vermeiden oder Nachteile auszugleichen, kann der Prüfungsausschuss ausnahmsweise von einzelnen Bestimmungen dieser Ordnung abweichen.
+- b. Dabei ist zu beachten, dass das definitive Nichtbestehen von Lehrveranstaltungen oder des Studiums als solches keinen Härtefall darstellt.
 
 ## 3 Zulassungs- und Studienvoraussetzungen
 
@@ -515,6 +520,8 @@ beschliesst:
 <sup>4</sup> Die Änderung vom 28. Juni 2017 gilt für Studienbeginn ab 1. August 2017. Zulassungen zum Masterstudiengang Philosophy, Politics and Economics sind ab dem 1. August 2018 möglich.
 
 <sup>4<sup>bis</sup></sup> Die Änderung vom 27. März 2019 gilt für Studienbeginn ab 1. August 2019.
+
+<sup>4<sup>ter</sup></sup> Die Änderung vom 15. Mai 2020 gilt für Studienbeginn ab 1. August 2016 und sinngemäss für die früheren Studien- und Prüfungsordnungen gemäss den Übergangsbestimmungen in § 53 dieses Reglements.
 
 <sup>5</sup> Teilzeitstudierenden können Ausnahmen erlaubt werden.
 
