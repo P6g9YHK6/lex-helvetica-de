@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
@@ -17,3 +17,4 @@
 | [700](700%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 2002-04-01 | 2018-01-01 |
 | [700.1](700.1%20Verordnung%20des%20Regierungsrates%20zum%20Planungs-%20und%20Baugesetz%20und%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28PBV%29.md) | Verordnung des Regierungsrates zum Planungs- und Baugesetz und zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe | PBV | 2002-03-19 | 2018-03-10 |
 | [700.2](700.2%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%20%28IVHB%29.md) | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe | IVHB | 2013-01-01 | 2015-05-01 |
+| [700.3](700.3%20Kleinsiedlungsverordnung%20%28KSV%29.md) | Kleinsiedlungsverordnung | KSV | 2020-05-16 | 2020-05-16 |
