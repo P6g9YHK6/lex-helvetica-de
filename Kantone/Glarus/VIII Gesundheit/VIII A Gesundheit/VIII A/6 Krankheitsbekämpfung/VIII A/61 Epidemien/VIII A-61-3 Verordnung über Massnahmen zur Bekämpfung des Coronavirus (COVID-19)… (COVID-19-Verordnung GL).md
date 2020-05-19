@@ -4,7 +4,7 @@ nr: "VIII A/61/3"
 title: "Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und dessen Auswirkungen im Kanton Glarus"
 short: "COVID-19-Verordnung GL"
 link: "https://www.lexfind.ch/fe/de/tol/32379"
-version_date: "2020-05-11"
+version_date: "2020-05-20"
 type: "Verordnung"
 in_force_since: "2020-04-01"
 source_format: "pdf"
@@ -16,7 +16,7 @@ source_format: "pdf"
 
 ## (COVID-19-Verordnung GL)
 
-Vom 31. März 2020 (Stand 11. Mai 2020)
+Vom 31. März 2020 (Stand 20. Mai 2020)
 
 Der Regierungsrat,
 
@@ -101,6 +101,8 @@ erlässt:
 
 <sup>2</sup> Die Leitungen der Einrichtungen können bei folgenden Personen in Abweichung von Absatz 1 Buchstabe b Begegnungen an einem individuell definierten Ort der Einrichtung bewilligen: * a. Eltern, die ihre Kinder besuchen; b. Partner, die eine gebärende Frau besuchen; c. * Angehörige, die eine sterbende Person besuchen; d. * Angehörige von Personen, die sich in einer besonders schwierigen oder belastenden Situation befinden.
 
+<sup>2a</sup> Keine Besuchseinschränkungen gelten für Einzelwohnungen oder Wohngruppen von Einrichtungen für Menschen mit Behinderung. *
+
 <sup>3</sup> Das zuständige Departement kann für einzelne Einrichtungen oder Standorte weitergehende Einschränkungen oder ein generelles Besuchsverbot erlassen. *
 
 <sup>4</sup> …… *
@@ -109,7 +111,7 @@ erlässt:
 
 8 Ausflugsverbot
 
-<sup>1</sup> Patientinnen und Patienten von Spitälern und Bewohnerinnen und Bewohner von Alters- und Pflegeheimen sowie von Einrichtungen für Menschen mit Behinderungen ist es verboten, Besuche ausserhalb der Einrichtung zu machen oder Ausflüge zu unternehmen.
+<sup>1</sup> Bewohnerinnen und Bewohner von Alters- und Pflegeheimen ist es verboten, Besuche ausserhalb der Einrichtung zu machen oder Ausflüge zu unternehmen. *
 
 <sup>2</sup> Die Leitungen der Einrichtungen können in besonderen Fällen Ausnahmen von diesem Verbot vorsehen.
 
@@ -211,6 +213,8 @@ erlässt:
 | 05.05.2020 | 11.05.2020 | Art. 12 Abs. 1, b. | aufgehoben | SBE 2020 15 |
 | 05.05.2020 | 11.05.2020 | Art. 15 Abs. 1 | geändert | SBE 2020 15 |
 | 05.05.2020 | 11.05.2020 | Art. 15 Abs. 2 | geändert | SBE 2020 15 |
+| 19.05.2020 | 20.05.2020 | Art. 7 Abs. 2a | eingefügt | SBE 2020 17 |
+| 19.05.2020 | 20.05.2020 | Art. 8 Abs. 1 | geändert | SBE 2020 17 |
 
 ## VIII A/61/3
 
@@ -241,8 +245,10 @@ erlässt:
 | Art. 7 Abs. 2 | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
 | Art. 7 Abs. 2, c. | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
 | Art. 7 Abs. 2, d. | 05.05.2020 | 11.05.2020 | eingefügt | SBE 2020 15 |
+| Art. 7 Abs. 2a | 19.05.2020 | 20.05.2020 | eingefügt | SBE 2020 17 |
 | Art. 7 Abs. 3 | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
 | Art. 7 Abs. 4 | 05.05.2020 | 11.05.2020 | aufgehoben | SBE 2020 15 |
+| Art. 8 Abs. 1 | 19.05.2020 | 20.05.2020 | geändert | SBE 2020 17 |
 | Art. 12 Abs. 1, b. | 05.05.2020 | 11.05.2020 | aufgehoben | SBE 2020 15 |
 | Art. 12 Abs. 1, d. | 21.04.2020 | 27.04.2020 | geändert | SBE 2020 09 |
 | Art. 15 Abs. 1 | 21.04.2020 | 27.04.2020 | geändert | SBE 2020 09 |
