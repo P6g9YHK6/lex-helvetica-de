@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [281.2](281.2%20Vom%20SchKG%20abweichende%20insolvenzrechtliche%20Massnahmen%E2%80%A6/) | Vom SchKG abweichende insolvenzrechtliche Massnahmen zur Bewältigung der Covid-19-Epidemie | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="281.2%20Vom%20SchKG%20abweichende%20insolvenzrechtliche%20Massnahmen%E2%80%A6/281.242%20Verordnung%20%C3%BCber%20insolvenzrechtliche%20Massnahmen%20zur%20Bew%C3%A4ltigung%E2%80%A6%20%28Covid-19-Verordnung%20Insolvenzrecht%29.md">281.242</a> Verordnung vom 16. April 2020 über insolvenzrechtliche Massnahmen zur Bewältigung der Coronakrise (Covid-19-Verordnung Insolvenzrecht)</details> |
+| [281.2](281.2%20Vom%20SchKG%20abweichende%20insolvenzrechtliche%20Massnahmen%E2%80%A6/) | Vom SchKG abweichende insolvenzrechtliche Massnahmen zur Bewältigung der Covid-19-Epidemie | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="281.2%20Vom%20SchKG%20abweichende%20insolvenzrechtliche%20Massnahmen%E2%80%A6/281.242%20Verordnung%20%C3%BCber%20insolvenzrechtliche%20Massnahmen%20zur%20Bew%C3%A4ltigung%E2%80%A6%20%28Covid-19-Verordnung%20Insolvenzrecht%29.md">281.242</a> Verordnung vom 16. April 2020 über insolvenzrechtliche Massnahmen zur Bewältigung der Coronakrise (Covid-19-Verordnung Insolvenzrecht)<br>📄 <a href="281.2%20Vom%20SchKG%20abweichende%20insolvenzrechtliche%20Massnahmen%E2%80%A6/281.243%20Verordnung%20%C3%BCber%20den%20Rechtsstillstand%20nach%20Artikel%2062%20des%20Bundesgesetzes%20%C3%BCber%20Schuldbetreibung%E2%80%A6.md">281.243</a> Verordnung über den Rechtsstillstand nach Artikel 62 des Bundesgesetzes über Schuldbetreibung und Konkurs für die Reisebranche</details> |
 
 ## Erlasse
 
