@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 189](https://img.shields.io/badge/Erlasse-189-A3261F)
+![Erlasse: 190](https://img.shields.io/badge/Erlasse-190-A3261F)
 
 ## Erlasse
 
@@ -137,6 +137,7 @@
 | [0.748.127.196.56](0.748.127.196.56%20Abkommen%20mit%20dem%20Staat%20Katar%20%C3%BCber%20den%20Luftlinienverkehr%20%281995%29.md) | Abkommen vom 11. Juli 1995 zwischen der Schweizerischen Eidgenossenschaft und dem Staat Katar über den Luftlinienverkehr (mit Anhang) |  | 2002-05-30 | 2006-11-01 ([AS 2012 4889](https://fedlex.data.admin.ch/eli/oc/2012/581)) |
 | [0.748.127.196.63](0.748.127.196.63%20Abkommen%20mit%20der%20Regierung%20von%20Rum%C3%A4nien%20%C3%BCber%20den%20Luftlinienverkehr%20%282008%29.md) | Abkommen vom 10. November 2008 zwischen dem Schweizerischen Bundesrat und der Regierung von Rumänien über den Luftlinienverkehr (mit Anhang) |  | 2010-01-08 | 2010-01-08 ([AS 2010 423](https://fedlex.data.admin.ch/eli/oc/2010/51)) |
 | [0.748.127.196.65](0.748.127.196.65%20Abkommen%20mit%20der%20Regierung%20der%20Russischen%20F%C3%B6deration%20%C3%BCber%20den%20Luftlinienverkehr%20%281993%29.md) | Abkommen vom 2. September 1993 zwischen dem Schweizerischen Bundesrat und der Regierung der Russischen Föderation über den Luftlinienverkehr (mit Anhang) |  | 1997-07-11 | 1997-07-11 ([AS 2001 1596](https://fedlex.data.admin.ch/eli/oc/2001/235)) |
+| [0.748.127.196.67](0.748.127.196.67%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Ruanda%20%C3%BCber%20den%20Luftlinienverkehr%20%282017%29.md) | Abkommen vom 22. Mai 2017 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Ruanda über den Luftlinienverkehr (mit Anhang) |  | 2020-05-26 | 2020-05-26 ([AS 2020 3525](https://fedlex.data.admin.ch/eli/oc/2020/622)) |
 | [0.748.127.196.81](0.748.127.196.81%20Abkommen%20mit%20der%20Republik%20Senegal%20%C3%BCber%20den%20Luftverkehr%20%281963%29.md) | Abkommen vom 23. Januar 1963 zwischen der Schweiz und der Republik Senegal über den Luftverkehr |  | 1964-09-07 | 1983-10-12 ([AS 1963 1126](https://fedlex.data.admin.ch/eli/oc/1963/1126_1135_1176)) |
 | [0.748.127.196.83](0.748.127.196.83%20Abkommen%20mit%20der%20Republik%20Seychellen%20%C3%BCber%20den%20Luftlinienverkehr%20%281995%29.md) | Abkommen vom 2. November 1995 zwischen der Schweiz und der Republik Seychellen über den Luftlinienverkehr (mit Anhang) |  | 2004-02-02 | 2004-02-02 ([AS 2005 1909](https://fedlex.data.admin.ch/eli/oc/2005/324)) |
 | [0.748.127.196.89](0.748.127.196.89%20Abkommen%20mit%20der%20Republik%20von%20Singapur%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20zwischen%20ihren%E2%80%A6%20%281969%29.md) | Abkommen vom 28. Februar 1969 zwischen der Schweizerischen Eidgenossenschaft und der Republik von Singapur über den regelmässigen Luftverkehr zwischen ihren Gebieten und darüber hinaus |  | 1971-05-14 | 2005-09-15 ([AS 1971 1632](https://fedlex.data.admin.ch/eli/oc/1971/1632_1632_1632)) |
