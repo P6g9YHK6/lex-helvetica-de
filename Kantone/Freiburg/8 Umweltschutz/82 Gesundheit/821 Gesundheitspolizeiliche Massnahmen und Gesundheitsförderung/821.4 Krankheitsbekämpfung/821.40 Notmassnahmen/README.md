@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [821.40.15](821.40.15%20Gesetz%20%C3%BCber%20die%20Teilnahme%20an%20den%20Arbeiten%20des%20Grossen%20Rates%20von%20zuhause%20aus%20w%C3%A4hrend%E2%80%A6.md) | Gesetz über die Teilnahme an den Arbeiten des Grossen Rates von zuhause aus während der COVID-19-Pandemie |  | 2020-05-27 | 2020-05-27 |
 | [821.40.32](821.40.32%20Ausf%C3%BChrungsverordnung%20der%20Bundesverordnung%20%C3%BCber%20die%20Abfederung%20der%20wirtschaftlichen%20Auswirkungen%E2%80%A6.md) | Ausführungsverordnung der Bundesverordnung über die Abfederung der wirtschaftlichen Auswirkungen des Coronavirus (COVID-19) im Kultursektor |  | 2020-04-14 | 2020-04-14 |
 | [821.40.33](821.40.33%20Verordnung%20%C3%BCber%20die%20Wiederaufnahme%20des%20Pr%C3%A4senzunterrichts%20an%20den%20Bildungseinrichtungen%E2%80%A6%20%28COVID-19%29.md) | Verordnung über die Wiederaufnahme des Präsenzunterrichts an den Bildungseinrichtungen, die der EKSD unterstehen, im Rahmen der Bekämpfung des Coronavirus (COVID-19) |  | 2020-05-11 | 2020-05-11 |
 | [821.40.34](821.40.34%20Verordnung%20%C3%BCber%20die%20Unterst%C3%BCtzung%20des%20Schlosses%20Greyerz%20infolge%20des%20Coronavirus%20%28COVID-19%29.md) | Verordnung über die Unterstützung des Schlosses Greyerz infolge des Coronavirus (COVID-19) |  | 2020-05-25 | 2020-05-25 |
