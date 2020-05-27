@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -28,3 +28,4 @@
 | [786.55](786.55%20Regierungsratsbeschluss%20%C3%BCber%20die%20kantonale%20Naturschutzzone%20Hanenried%20und%20die%20kantonale%E2%80%A6.md) | Regierungsratsbeschluss über die kantonale Naturschutzzone Hanenried und die kantonale Gewässerraumzone Kleine Melchaa, Gemeinden Sachseln und Giswil |  | 2011-07-01 | 2011-07-01 ([OW OGS 2011, 038 - ABl 2011, 1187](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/77/pdf_file)) |
 | [786.56](786.56%20Regierungsratsbeschluss%20%C3%BCber%20die%20kantonale%20Schutz-%20und%20die%20Nutzungsplanung%20Moorlandschaft%E2%80%A6.md) | Regierungsratsbeschluss über die kantonale Schutz- und die Nutzungsplanung Moorlandschaft Glaubenberg, Gemeinden Alpnach, Sarnen und Giswil |  | 2012-05-03 | 2012-05-03 ([OW OGS 2012, 033 - ABl 2012, 827](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1254/pdf_file)) |
 | [786.57](786.57%20Regierungsratsbeschluss%20%C3%BCber%20die%20Schutz-%20und%20Nutzungsplanung%20der%20Aue%20Alpenr%C3%B6sli-Herrenr%C3%BCti%2C%20Gemeinde%E2%80%A6.md) | Regierungsratsbeschluss über die Schutz- und Nutzungsplanung der Aue Alpenrösli-Herrenrüti, Gemeinde Engelberg |  | 2017-10-27 | 2017-10-27 ([OW OGS 2017, 054 - ABl 2017, 1741](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4168/pdf_file)) |
+| [786.58](786.58%20Regierungsratsbeschluss%20%C3%BCber%20die%20Schutz-%20und%20Nutzungsplanung%20der%20Aue%20Steinibach%2C%20Gemeinden%20Giswil%E2%80%A6.md) | Regierungsratsbeschluss über die Schutz- und Nutzungsplanung der Aue Steinibach, Gemeinden Giswil und Sarnen |  | 2020-05-28 | 2020-05-28 ([OW OGS 2020, 015 - ABl 2020, 756](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4316/pdf_file)) |
