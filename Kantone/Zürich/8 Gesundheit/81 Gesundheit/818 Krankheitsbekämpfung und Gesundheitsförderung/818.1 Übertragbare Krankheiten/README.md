@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -13,4 +13,3 @@
 | [818.14](818.14%20Reglement%20%C3%BCber%20die%20Zulassung%20zum%20Berufsmaturit%C3%A4tsunterricht%20nach%20der%20beruflichen%20Grundbildung%20%28BM%202%29%E2%80%A6%20%282020%29.md) | Reglement über die Zulassung zum Berufsmaturitätsunterricht nach der beruflichen Grundbildung (BM 2) und die Promotionsbestimmungen der Mittelschulen während der Corona-Pandemie |  | 2020-04-09 | 2020-04-09 |
 | [818.15](818.15%20Verordnung%20%C3%BCber%20die%20Funktionsf%C3%A4higkeit%20der%20Gemeindeorgane%20w%C3%A4hrend%20der%20Corona-Pandemie%20%282020%29.md) | Verordnung über die Funktionsfähigkeit der Gemeindeorgane während der Corona-Pandemie |  | 2020-03-20 | 2020-03-20 |
 | [818.16](818.16%20Verordnung%20%C3%BCber%20den%20Fristenstillstand%20bei%20kantonalen%20und%20kommunalen%20Volksbegehren%20und%20Wahlen%20w%C3%A4hrend%E2%80%A6%20%282020%29.md) | Verordnung über den Fristenstillstand bei kantonalen und kommunalen Volksbegehren und Wahlen während der Corona-Pandemie |  | 2020-03-21 | 2020-03-21 |
-| [818.17](818.17%20Verordnung%20%C3%BCber%20die%20Ausfallentsch%C3%A4digung%20zugunsten%20von%20Kindertagesst%C3%A4tten%E2%80%A6%20%282020%29.md) | Verordnung über die Ausfallentschädigung zugunsten von Kindertagesstätten und Tagesfamilienorganisationen zur Verminderung der wirtschaftlichen Auswirkungen der Corona-Pandemie |  | 2020-03-16 | 2020-03-16 |
