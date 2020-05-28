@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [821.40.34](821.40.34%20Verordnung%20%C3%BCber%20die%20Unterst%C3%BCtzung%20des%20Schlosses%20Greyerz%20infolge%20des%20Coronavirus%20%28COVID-19%29.md) | Verordnung über die Unterstützung des Schlosses Greyerz infolge des Coronavirus (COVID-19) |  | 2020-05-25 | 2020-05-25 |
 | [821.40.42](821.40.42%20Verordnung%20%C3%BCber%20die%20Verh%C3%A4ngung%20von%20Ordnungsbussen%20durch%20die%20Gemeinden%20Corminb%C5%93uf%2C%20Freiburg%E2%80%A6%20%28COVID-19%29.md) | Verordnung über die Verhängung von Ordnungsbussen durch die Gemeinden Corminbœuf, Freiburg, Givisiez, Granges-Paccot, Marly, Matran, Villars-sur-Glâne, Bulle, Murten, Romont, Estavayer und Châtel-Saint-Denis (COVID-19) |  | 2020-03-24 | 2020-03-24 |
 | [821.40.51](821.40.51%20Verordnung%20%C3%BCber%20den%20Fristenstillstand%20bei%20den%20politischen%20Rechten.md) | Verordnung über den Fristenstillstand bei den politischen Rechten |  | 2020-03-21 | 2020-03-21 |
+| [821.40.52](821.40.52%20Verordnung%20%C3%BCber%20eine%20zeitlich%20begrenzte%20%C3%84nderung%20bestimmter%20Fristen%20der%20Gesetzgebung%E2%80%A6.md) | Verordnung über eine zeitlich begrenzte Änderung bestimmter Fristen der Gesetzgebung über die Gemeinden |  | 2020-05-29 | 2020-05-29 |
 | [821.40.61](821.40.61%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20infolge%20des%20Coronavirus%20%28WMV-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen infolge des Coronavirus | WMV-COVID-19 | 2020-03-13 | 2020-03-13 |
 | [821.40.62](821.40.62%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20zur%20Abfederung%20der%20Auswirkungen%E2%80%A6%20%28WMT-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus im Tourismusbereich | WMT-COVID-19 | 2020-04-01 | 2020-04-01 |
 | [821.40.63](821.40.63%20Verordnung%20%C3%BCber%20wirtschaftliche%20Massnahmen%20zur%20Abfederung%20der%20Auswirkungen%E2%80%A6%20%28WMHV-COVID-19%29.md) | Verordnung über wirtschaftliche Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge für Härtefälle | WMHV-COVID-19 | 2020-04-24 | 2020-05-08 |
