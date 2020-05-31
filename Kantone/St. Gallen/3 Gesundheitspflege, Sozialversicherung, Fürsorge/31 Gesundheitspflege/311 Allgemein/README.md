@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [311.1](311.1%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 2006-01-01 | 2019-01-01 ([SG 2019-006](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1841/pdf_file)) |
+| [311.1](311.1%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 2006-01-01 | 2020-06-01 ([SG 2019-045](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1935/pdf_file)) |
 | [311.12](311.12%20Verordnung%20%C3%BCber%20den%20Schutz%20vor%20Passivrauchen%20%28VSP%29.md) | Verordnung über den Schutz vor Passivrauchen | VSP | 2010-07-01 | 2014-01-01 ([SG 2014-012](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1431/pdf_file)) |
 | [311.13](311.13%20Vereinbarung%20%C3%BCber%20die%20Einsetzung%20der%20Ethikkommission%20Ostschweiz%20%28EKOS%29.md) | Vereinbarung über die Einsetzung der Ethikkommission Ostschweiz (EKOS) |  | 2016-06-01 | 2016-06-01 ([SG 2016-045](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1631/pdf_file)) |
 | [311.2](311.2%20Suchtgesetz%20%28SuG%29.md) | Suchtgesetz | SuG | 1999-01-01 | 2015-01-01 ([SG 2014-068](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1487/pdf_file)) |
