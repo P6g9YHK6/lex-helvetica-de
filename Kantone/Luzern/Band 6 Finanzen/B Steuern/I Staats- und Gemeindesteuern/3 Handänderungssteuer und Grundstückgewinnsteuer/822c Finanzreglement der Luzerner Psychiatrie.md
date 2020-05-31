@@ -3,7 +3,7 @@ canton: "LU"
 nr: "822c"
 title: "Finanzreglement der Luzerner Psychiatrie"
 link: "https://www.lexfind.ch/fe/de/tol/11686"
-version_date: "2017-07-01"
+version_date: "2020-06-01"
 type: "Reglement"
 in_force_since: "2008-02-01"
 source_format: "pdf"
@@ -11,15 +11,15 @@ source_format: "pdf"
 
 # Nr. 822c Finanzreglement der Luzerner Psychiatrie
 
-## vom 18. Januar 2008 (Stand 1. Juli 2017)
+## vom 18. Januar 2008 (Stand 1. Juni 2020)
 
 Der Spitalrat der Luzerner Psychiatrie,
 
-gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_18_januar_2008_stand_1_juli_2017-1],
+gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_18_januar_2008_stand_1_juni_2020-1],
 
 beschliesst:
 
-[^vom_18_januar_2008_stand_1_juli_2017-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen. * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 2008 58 
+[^vom_18_januar_2008_stand_1_juni_2020-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen. * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 2008 58 
 
 ## 1 Allgemeine Bestimmungen
 
@@ -69,7 +69,7 @@ beschliesst:
 
 <sup>1</sup> Die Rechte und Pflichten im Zusammenhang mit der Nutzung der Liegenschaften sind in den entsprechenden Vereinbarungen mit dem Kanton Luzern geregelt. *
 
-## 3 Mittelherkunft, Mittelverwendung, finanzielle Kompetenzen
+## 3 Mittelherkunft und -verwendung *
 
 ### §
 
@@ -103,21 +103,55 @@ beschliesst:
 
 <sup>6</sup> Für die Annahme oder Ablehnung, die Aufsicht über die Verwaltung und Verwendung von Fonds, Drittmitteln und finanziellen Zuwendungen ist der Direktor oder die Direktorin zuständig.
 
+## 3a Finanzielle Kompetenzen *
+
 ### §
 
-10 Finanzielle Kompetenzen und Zeichnungsbefugnisse
+10 Zeichnungsbefugnisse im Zahlungsverkehr *
 
-<sup>1</sup> Der Direktor oder die Direktorin kann a. im Rahmen des Budgets gebundene Ausgaben tätigen, b. im Rahmen des Budgets Lieferungen, Dienstleistungen sowie Arbeiten vergeben und sonstige Verpflichtungen eingehen, sofern im Einzelfall der Gesamtbetrag von 500 000 Franken nicht überschritten wird, c. Zivilprozesse führen und Vergleiche abschliessen, sofern der Streitwert 100 000 Franken nicht übersteigt.
+<sup>1</sup> Für den gesamten Zahlungsverkehr in der Luzerner Psychiatrie gilt grundsätzlich die Kollektivunterschrift zu zweien. Dies gilt insbesondere auch für den elektronischen Zahlungsverkehr. Die hierfür notwendigen Zeichnungsbefugnisse innerhalb der Kader regelt der Direktor oder die Direktorin. * a. * … b. * … c. * …
 
-<sup>2</sup> Über die Gewährung, Aufnahme und Rückzahlung von Darlehen sowie über Kapitalanlagen entscheidet der Spitalrat. Ausgenommen sind kurzfristige Festgeldanlagen in Schweizer Franken, über die der Direktor oder die Direktorin im Rahmen des Liquiditätsmanagements beschliesst.
+<sup>2</sup> … *
 
-<sup>3</sup> Der Direktor oder die Direktorin kann ihre Ausgabenkompetenz ganz oder teilweise delegieren. Er oder sie regelt die Zeichnungsbefugnis der Mitarbeiter und Mitarbeiterinnen im Unterschriftenreglement beziehungsweise in den Stellenbeschreibungen.
+<sup>3</sup> … *
 
-<sup>4</sup> Für alle finanziellen Verpflichtungen, die die Kompetenz des Direktors oder der Direktorin übersteigen, ist der Spitalrat zuständig.
+<sup>4</sup> … *
 
-<sup>5</sup> Der Direktor oder die Direktorin regelt die Zeichnungsberechtigungen für den Zahlungsverkehr. Es gilt grundsätzlich die Kollektivunterschrift zu zweien.
+<sup>5</sup> … *
 
 ### 5
+
+#### § 10a * <a id="art-10a"></a>
+
+#### §
+
+10b * Neu- und Ersatzinvestitionen
+
+<sup>1</sup> Neu- und Ersatzinvestitionen über 500 000 Franken sind durch den Spitalrat zu beschliessen.
+
+#### §
+
+10c * Zivilprozesse
+
+<sup>1</sup> Der Direktor oder die Direktorin kann Zivilprozesse führen und Vergleiche abschliessen, sofern der Streitwert 100 000 Franken nicht übersteigt
+
+#### §
+
+10d * Darlehen und Anlagen
+
+<sup>1</sup> Über die Gewährung, Aufnahme und Rückzahlung von Darlehen sowie über Kapitalanlagen entscheidet der Spitalrat. Ausgenommen sind kurzfristige Festgeldanlagen in Schweizer Franken, über die der Direktor oder die Direktorin im Rahmen des Liquidiätsmanagements beschliesst
+
+#### §
+
+10e * Eventualverpflichtungen
+
+<sup>1</sup> Der Direktor kann über Eventualverpflichtungen beschliessen, sofern der Wert im Einzelfall 150 000 Franken und gesamthaft 300 000 Franken pro Jahr nicht übersteigt.
+
+#### §
+
+10f * Projekte
+
+<sup>1</sup> Projekte können durch den Spitalrat sowie durch den Direktor oder die Direktorin in Auftrag gegeben werden. Projektierungskosten über 200 000 Franken bedürfen der Zustimmung des Spitalrates.
 
 #### §
 
@@ -133,11 +167,9 @@ beschliesst:
 
 <sup>1</sup> Die Bereichsleitungen sind für die vollständige, richtige und rechtzeitige Erfassung und Meldung ihrer Leistungen verantwortlich.
 
-### §
+### § 13 <a id="art-13"></a>
 
-13 Fakturierung, Mahn- und Inkassowesen
-
-<sup>1</sup> Der Direktor oder die Direktorin regelt die Fakturierung sowie das Mahn- und Inkassowesen und die Einhaltung der rechtlichen Vorschriften. Das Inkassowesen kann ganz oder teilweise an Dritte delegiert werden.
+6
 
 ## 5 Geschäftsbericht und Revision
 
@@ -161,7 +193,7 @@ beschliesst:
 
 ### § 16 <a id="art-16"></a>
 
-6
+7
 
 Änderungstabelle - nach Paragraf
 
@@ -182,14 +214,42 @@ beschliesst:
 
 | § 6 Abs. 1 | 18.05.2017 | 01.07.2017 | geändert | G 2017-065 |
 |---|---|---|---|---|
+| Titel 3 | 13.05.2020 | 01.06.2020 | geändert | G 2020-038 |
 | § 7 Abs. 1, c. | 18.05.2017 | 01.07.2017 | geändert | G 2017-065 |
 | § 7 Abs. 1, g. | 15.12.2011 | 01.01.2012 | geändert | G 2011 406 |
 | § 7 Abs. 2 | 15.12.2011 | 01.01.2012 | geändert | G 2011 406 |
 | § 7 Abs. 2 | 18.05.2017 | 01.07.2017 | geändert | G 2017-065 |
 | § 8 Abs. 3 | 18.05.2017 | 01.07.2017 | geändert | G 2017-065 |
-| § 15 Abs. 1 | 18.05.2017 | 01.07.2017 | geändert | G 2017-065 |
+| Titel 3a | 13.05.2020 | 01.06.2020 | eingefügt | G 2020-038 |
 
-7
+### § 10 <sup>13.05.2020</sup> <sup>01.06.2020</sup> <sup>Titel geändert</sup> <sup>G 2020-038</sup> <a id="art-10"></a>
+
+| § 10 Abs. 1 | 13.05.2020 | 01.06.2020 | geändert | G 2020-038 |
+|---|---|---|---|---|
+| § 10 Abs. 1, a. | 13.05.2020 | 01.06.2020 | aufgehoben | G 2020-038 |
+| § 10 Abs. 1, b. | 13.05.2020 | 01.06.2020 | aufgehoben | G 2020-038 |
+| § 10 Abs. 1, c. | 13.05.2020 | 01.06.2020 | aufgehoben | G 2020-038 |
+| § 10 Abs. 2 | 13.05.2020 | 01.06.2020 | aufgehoben | G 2020-038 |
+| § 10 Abs. 3 | 13.05.2020 | 01.06.2020 | aufgehoben | G 2020-038 |
+| § 10 Abs. 4 | 13.05.2020 | 01.06.2020 | aufgehoben | G 2020-038 |
+| § 10 Abs. 5 | 13.05.2020 | 01.06.2020 | aufgehoben | G 2020-038 |
+
+### § 10a <sup>13.05.2020</sup> <sup>01.06.2020</sup> <sup>eingefügt</sup> <sup>G 2020-038</sup> <a id="art-10a"></a>
+
+### § 10b <sup>13.05.2020</sup> <sup>01.06.2020</sup> <sup>eingefügt</sup> <sup>G 2020-038</sup> <a id="art-10b"></a>
+
+### § 10c <sup>13.05.2020</sup> <sup>01.06.2020</sup> <sup>eingefügt</sup> <sup>G 2020-038</sup> <a id="art-10c"></a>
+
+### § 10d <sup>13.05.2020</sup> <sup>01.06.2020</sup> <sup>eingefügt</sup> <sup>G 2020-038</sup> <a id="art-10d"></a>
+
+### § 10e <sup>13.05.2020</sup> <sup>01.06.2020</sup> <sup>eingefügt</sup> <sup>G 2020-038</sup> <a id="art-10e"></a>
+
+### § 10f <sup>13.05.2020</sup> <sup>01.06.2020</sup> <sup>eingefügt</sup> <sup>G 2020-038</sup> <a id="art-10f"></a>
+
+| § 15 Abs. 1 | 18.05.2017 | 01.07.2017 | geändert | G 2017-065 |
+|---|---|---|---|---|
+
+8
 
 Änderungstabelle - nach Beschlussdatum
 
@@ -213,3 +273,20 @@ beschliesst:
 | 18.05.2017 | 01.07.2017 | § 7 Abs. 2 | geändert | G 2017-065 |
 | 18.05.2017 | 01.07.2017 | § 8 Abs. 3 | geändert | G 2017-065 |
 | 18.05.2017 | 01.07.2017 | § 15 Abs. 1 | geändert | G 2017-065 |
+| 13.05.2020 | 01.06.2020 | Titel 3 | geändert | G 2020-038 |
+| 13.05.2020 | 01.06.2020 | Titel 3a | eingefügt | G 2020-038 |
+| 13.05.2020 | 01.06.2020 | § 10 | Titel geändert | G 2020-038 |
+| 13.05.2020 | 01.06.2020 | § 10 Abs. 1 | geändert | G 2020-038 |
+| 13.05.2020 | 01.06.2020 | § 10 Abs. 1, a. | aufgehoben | G 2020-038 |
+| 13.05.2020 | 01.06.2020 | § 10 Abs. 1, b. | aufgehoben | G 2020-038 |
+| 13.05.2020 | 01.06.2020 | § 10 Abs. 1, c. | aufgehoben | G 2020-038 |
+| 13.05.2020 | 01.06.2020 | § 10 Abs. 2 | aufgehoben | G 2020-038 |
+| 13.05.2020 | 01.06.2020 | § 10 Abs. 3 | aufgehoben | G 2020-038 |
+| 13.05.2020 | 01.06.2020 | § 10 Abs. 4 | aufgehoben | G 2020-038 |
+| 13.05.2020 | 01.06.2020 | § 10 Abs. 5 | aufgehoben | G 2020-038 |
+| 13.05.2020 | 01.06.2020 | § 10a | eingefügt | G 2020-038 |
+| 13.05.2020 | 01.06.2020 | § 10b | eingefügt | G 2020-038 |
+| 13.05.2020 | 01.06.2020 | § 10c | eingefügt | G 2020-038 |
+| 13.05.2020 | 01.06.2020 | § 10d | eingefügt | G 2020-038 |
+| 13.05.2020 | 01.06.2020 | § 10e | eingefügt | G 2020-038 |
+| 13.05.2020 | 01.06.2020 | § 10f | eingefügt | G 2020-038 |

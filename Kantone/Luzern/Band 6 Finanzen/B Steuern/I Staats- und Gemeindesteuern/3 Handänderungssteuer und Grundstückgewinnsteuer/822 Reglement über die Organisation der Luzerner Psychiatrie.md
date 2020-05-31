@@ -3,7 +3,7 @@ canton: "LU"
 nr: "822"
 title: "Reglement über die Organisation der Luzerner Psychiatrie"
 link: "https://www.lexfind.ch/fe/de/tol/11659"
-version_date: "2017-07-01"
+version_date: "2020-06-01"
 type: "Reglement"
 in_force_since: "2008-01-01"
 source_format: "pdf"
@@ -11,15 +11,15 @@ source_format: "pdf"
 
 # Nr. 822 Reglement über die Organisation der Luzerner Psychiatrie
 
-## vom 23. Oktober 2007 (Stand 1. Juli 2017)
+## vom 23. Oktober 2007 (Stand 1. Juni 2020)
 
 Der Spitalrat der Luzerner Psychiatrie,
 
-gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_23_oktober_2007_stand_1_juli_2017-1],
+gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_23_oktober_2007_stand_1_juni_2020-1],
 
 beschliesst:
 
-[^vom_23_oktober_2007_stand_1_juli_2017-1]: SRL Nr. 800a * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 2007 612 
+[^vom_23_oktober_2007_stand_1_juni_2020-1]: SRL Nr. 800a * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 2007 612 
 
 ## 1 Allgemeine Bestimmungen
 
@@ -45,13 +45,11 @@ beschliesst:
 
 4 Zusammensetzung
 
-<sup>1</sup> Der Spitalrat konstituiert sich im Rahmen der Verordnung über die Spitalräte vom 29. Juni 2007[^x-1] selber.
+<sup>1</sup> Der Spitalrat konstituiert sich im Rahmen der Verordnung über die Spitalräte vom 29. Juni 2007<sup>2</sup> selber.
 
 <sup>2</sup> Er wählt einen Vizepräsidenten oder eine Vizepräsidentin. Zudem bezeichnet er einen Sekretär oder eine Sekretärin, der oder die nicht Mitglied des Spitalrates sein muss. Sofern nichts anderes bestimmt ist, nimmt die Leitung Stab Direktion diese Funktion wahr. *
 
 <sup>3</sup> Das Nähere, insbesondere die Einzelheiten der Wahl und die Abberufung, sind in der Verordnung über die Spitalräte geregelt.
-
-[^x-1]: Die Mitglieder der Geschäftsleitung wahren bei ihrer Tätigkeit die Gesamtinteressen des Betriebs.
 
 ### §
 
@@ -117,11 +115,11 @@ m. * erstellt den Geschäftsbericht der Luzerner Psychiatrie (inkl. Jahresrechnu
 
 #### § 10 <a id="art-10"></a>
 
-<sup>1</sup> Für den Spitalrat zeichnet der Präsident oder die Präsidentin mit einem vom Spitalrat bezeichneten weiteren Mitglied. Ist der Präsident oder die Präsidentin verhindert, zeichnet der Vizepräsident oder die Vizepräsidentin. Vorbehalten bleiben die Absätze 2 und 3.
+<sup>1</sup> Für den Abschluss von Rechtsgeschäften gilt grundsätzlich Kollektivunterschrift zu zweien. Der Präsident oder die Präsidentin des Spitalrates zeichnet mit einem Mitglied des Spitalrates oder dem Direktor oder der Direktorin. *
 
 <sup>2</sup> Bei protokollierten Beschlüssen, Entscheiden über Verwaltungsbeschwerden und Rechtskraftbescheinigungen betreffend Verfügungen des Direktors oder der Direktorin zeichnet der Präsident oder die Präsidentin einzeln. Im Verhinderungsfall zeichnet der Vizepräsident oder die Vizepräsidentin einzeln.
 
-<sup>3</sup> Die Zeichnungsberechtigung im Zahlungsverkehr und die finanziellen Kompetenzen sind im Finanzreglement geregelt.
+<sup>3</sup> Die finanziellen Kompetenzen sowie die Zeichnungsbefugnisse im Zahlungsverkehr sind im Finanzreglement geregelt. *
 
 ## 3 Direktion
 
@@ -147,9 +145,11 @@ i. * schliesst Tarifverträge nach Rücksprache mit dem Gesundheits- und Soziald
 
 #### §
 
-14 Zeichnungsbefugnisse
+14 Zeichnungsberechtigung *
 
-<sup>1</sup> Für Entscheide, Weisungen, Korrespondenz und Ähnliches im Zusammenhang mit der Führung und Organisation der Unternehmung besitzt der Direktor oder die Direktorin im Rahmen der Kompetenzen die Einzelzeichnungsbefugnis.
+<sup>1</sup> Für den Abschluss von Rechtsgeschäften gilt grundsätzlich Kollektivunterschrift zu zweien. Der Direktor oder die Direktorin zeichnet mit einem Mitglied des Spitalrates oder der Geschäftsleitung. *
+
+<sup>1bis</sup> Für Entscheide, Weisungen, Korrespondenz und Ähnliches im Zusammenhang mit der Führung und Organisation der Unternehmung besitzt der Direktor oder die Direktorin im Rahmen der Kompetenzen die Einzelzeichnungsbefugnis. *
 
 <sup>2</sup> Die Zeichnungsbefugnisse der Kader im operativen Geschäft werden vom Direktor oder der Direktorin festgelegt.
 
@@ -160,6 +160,8 @@ i. * schliesst Tarifverträge nach Rücksprache mit dem Gesundheits- und Soziald
 ### 7
 
 #### § 15 <a id="art-15"></a>
+
+<sup>2</sup> Die Mitglieder der Geschäftsleitung wahren bei ihrer Tätigkeit die Gesamtinteressen des Betriebs.
 
 #### §
 
@@ -236,10 +238,18 @@ i. * schliesst Tarifverträge nach Rücksprache mit dem Gesundheits- und Soziald
 | § 6 Abs. 3 | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
 | § 7 Abs. 6 | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
 | § 9 Abs. 1, d. | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
+| § 10 Abs. 1 | 13.05.2020 | 01.06.2020 | geändert | G 2020-038 |
+| § 10 Abs. 3 | 13.05.2020 | 01.06.2020 | geändert | G 2020-038 |
 | § 13 Abs. 1, c. | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
 | § 13 Abs. 1, d. | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
 | § 13 Abs. 1, f. | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
 | § 13 Abs. 1, i. | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
+
+### § 14 <sup>13.05.2020</sup> <sup>01.06.2020</sup> <sup>Titel geändert</sup> <sup>G 2020-038</sup> <a id="art-14"></a>
+
+| § 14 Abs. 1 | 13.05.2020 | 01.06.2020 | geändert | G 2020-038 |
+|---|---|---|---|---|
+| § 14 Abs. 1bis | 13.05.2020 | 01.06.2020 | eingefügt | G 2020-038 |
 | § 16 Abs. 1 | 13.12.2012 | 01.01.2013 | geändert | G 2012 398 |
 | § 16 Abs. 1 | 18.05.2017 | 01.07.2017 | geändert | G 2017-062 |
 | Titel 5 | 13.12.2012 | 01.01.2013 | eingefügt | G 2012 398 |
@@ -276,3 +286,8 @@ i. * schliesst Tarifverträge nach Rücksprache mit dem Gesundheits- und Soziald
 | 18.05.2017 | 01.07.2017 | § 13 Abs. 1, f. | geändert | G 2017-062 |
 | 18.05.2017 | 01.07.2017 | § 13 Abs. 1, i. | geändert | G 2017-062 |
 | 18.05.2017 | 01.07.2017 | § 16 Abs. 1 | geändert | G 2017-062 |
+| 13.05.2020 | 01.06.2020 | § 10 Abs. 1 | geändert | G 2020-038 |
+| 13.05.2020 | 01.06.2020 | § 10 Abs. 3 | geändert | G 2020-038 |
+| 13.05.2020 | 01.06.2020 | § 14 | Titel geändert | G 2020-038 |
+| 13.05.2020 | 01.06.2020 | § 14 Abs. 1 | geändert | G 2020-038 |
+| 13.05.2020 | 01.06.2020 | § 14 Abs. 1bis | eingefügt | G 2020-038 |
