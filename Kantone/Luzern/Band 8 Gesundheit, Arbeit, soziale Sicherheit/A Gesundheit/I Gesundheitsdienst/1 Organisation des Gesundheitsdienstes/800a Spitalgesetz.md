@@ -3,7 +3,7 @@ canton: "LU"
 nr: "800a"
 title: "Spitalgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/800a"
-version_date: "2019-07-01"
+version_date: "2020-06-01"
 type: "Gesetz"
 adopted: "2006-09-11"
 in_force_since: "2007-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Spitalgesetz
 
-vom 11.09.2006 (Stand 01.07.2019)
+vom 11.09.2006 (Stand 01.06.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -29,7 +29,7 @@ beschliesst:
 <sup>1</sup> Dieses Gesetz bezweckt,
 
 - a. die Gewährleistung einer wirksamen, zweckmässigen und wirtschaftlichen Spitalversorgung für die Kantonseinwohnerinnen und -einwohner,
-- b. die Verselbständigung der kantonalen Spitäler.
+- b. die Umwandlung der kantonalen Spitäler in Aktiengesellschaften.
 
 ### § 2 Spitalversorgung <a id="art-2"></a>
 
@@ -190,49 +190,60 @@ beschliesst:
 
 ### 3.1 Allgemeines
 
-#### § 7 Rechtsform, Leistungsangebot und Betriebsstandorte <a id="art-7"></a>
+#### § 7 Umwandlung <a id="art-7"></a>
 
-<sup>1</sup> Die kantonalen Spitäler werden unter der Bezeichnung «Luzerner Kantonsspital» und «Luzerner Psychiatrie» in zwei öffentlich-rechtlichen Anstalten mit eigener Rechtspersönlichkeit (im Folgenden Unternehmen genannt) zusammengefasst.
+<sup>1</sup> Die selbständigen öffentlich-rechtlichen Anstalten «Luzerner Kantonsspital» und «Luzerner Psychiatrie» werden gemäss den Artikeln 99 ff. des Fusionsgesetzes vom 3. Oktober 2003[^art_7-1] in je eine gemeinnützige Aktiengesellschaft gemäss den Artikeln 620 ff. des Schweizerischen Obligationenrechts (OR) vom 30. März 1911[^art_7-2] unter der Firma «Luzerner Kantonsspital AG» mit Sitz in Luzern und unter der Firma «Luzerner Psychiatrie AG» mit Sitz in Pfaffnau (im Folgenden Unternehmen genannt) umgewandelt.
 
-<sup>2</sup> Das «Luzerner Kantonsspital» mit Sitz in Luzern bietet Leistungen der Akut- und Rehabilitationsmedizin an. Die «Luzerner Psychiatrie» mit Sitz in St. Urban (Gemeinde Pfaffnau) bietet Leistungen der Psychiatrie an.
+<sup>2</sup> Auf den Zeitpunkt der Umwandlung gehen die Rechte und Pflichten der Anstalten, insbesondere die bestehenden Arbeitsverhältnisse, auf die jeweilige Aktiengesellschaft über. Das im Umwandlungszeitpunkt ausgewiesene Dotationskapital der Anstalten wird in voll liberiertes Aktienkapital umgewandelt.
 
-<sup>3</sup> Der Kantonsrat[^art_7-1] beschliesst die Errichtung neuer und die Aufhebung bestehender Spitalbetriebe durch Dekret.
+<sup>3</sup> Der Regierungsrat trifft die notwendigen Vorkehrungen für die Umwandlung. Insbesondere wählt er den Präsidenten oder die Präsidentin und die übrigen Mitglieder des ersten Verwaltungsrates, bestimmt die erste Revisionsstelle und beschliesst die ersten Statuten. Diese bedürfen der Genehmigung durch den Kantonsrat.
 
-<sup>4</sup> Die Unternehmen können ambulante Leistungen ausserhalb der Spitalbetriebe anbieten.
+<sup>4</sup> …
 
-[^art_7-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 7, 12, 13, 21, 24 und 28 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
+[^art_7-1]: SR [221.301](https://db.clex.ch/link/Bund/221.301/de)
+[^art_7-2]: SR [220](https://db.clex.ch/link/Bund/220/de)
 
-#### § 8 Grundauftrag <a id="art-8"></a>
+#### § 8 Zweck <a id="art-8"></a>
 
-<sup>1</sup> Die Unternehmen stellen im Rahmen der Leistungsaufträge und -vereinbarungen für die Kantonseinwohnerinnen und -einwohner die Spitalversorgung gemäss § 2 wirksam, zweckmässig und wirtschaftlich sicher. Vorbehalten bleibt die Sicherstellung der Spitalversorgung durch andere Spitäler gestützt auf § 4a Absatz 1.
+<sup>1</sup> Die Unternehmen stellen im Rahmen der Leistungsaufträge und -vereinbarungen des Kantons Luzern für alle Kantonseinwohnerinnen und -einwohner die Spitalversorgung gemäss § 2 wirksam, zweckmässig und wirtschaftlich sicher.
+
+<sup>2</sup> Die Luzerner Kantonsspital AG bietet Leistungen der Akut- und der Rehabilitationsmedizin mit Spitalbetrieben in Luzern, Montana, Sursee und Wolhusen an, die Luzerner Psychiatrie AG Leistungen der Psychiatrie mit Spitalbetrieben in Luzern, Kriens und St. Urban (Gemeinde Pfaffnau).
+
+<sup>3</sup> Sie können
+
+- a. alle Tätigkeiten ausüben, die geeignet sind, ihren Zweck zu fördern, oder die mit diesem Zweck zusammenhängen; insbesondere können sie ambulante Leistungen ausserhalb der Spitalbetriebe anbieten,
+- b. im Rahmen des Gesellschaftszwecks Zweigniederlassungen und Tochtergesellschaften errichten und betreiben und sich an anderen Unternehmen beteiligen,
+- c. im Rahmen des Gesellschaftszwecks Mittel am Kredit- und Kapitalmarkt aufnehmen sowie Grundstücke erwerben, belasten und veräussern.
+
+#### § 8a Aktionärsrechte des Kantons <a id="art-8a"></a>
+
+<sup>1</sup> Der Kanton Luzern ist alleiniger Aktionär der Unternehmen.
+
+<sup>2</sup> Der Regierungsrat übt die Aktionärsrechte des Kantons aus. Ein Mitglied des Regierungsrates kann den Verwaltungsräten der Unternehmen angehören, jedoch nicht als Präsident oder Präsidentin.
+
+<sup>3</sup> Beschlüsse über die Änderung der Statuten bedürfen vor ihrer Verabschiedung in der Generalversammlung der Zustimmung des Kantonsrates. Vorbehalten bleiben Änderungen, die einer Änderung dieses Gesetzes bedürfen.
+
+<sup>4</sup> Der Regierungsrat sorgt dafür, dass die Unternehmen an Spitalbetrieben gemäss § 8 Absatz 2, die in selbständige Tochtergesellschaften ausgelagert werden, eine Beteiligung von 100 Prozent halten. Ausnahmen für einzelne Bereiche dieser Spitalbetriebe kann der Regierungsrat zulassen, sofern dies der Versorgungssicherheit dient oder zu einer höheren Qualität oder besseren Wirtschaftlichkeit der Versorgung beiträgt. Er konsultiert dazu vorgängig die zuständige Kommission.
 
 #### § 9 … <a id="art-9"></a>
 
 #### § 10 … <a id="art-10"></a>
 
-#### § 11 Unternehmerische Tätigkeit <a id="art-11"></a>
+#### § 11 … <a id="art-11"></a>
 
-<sup>1</sup> Die Unternehmen sind in ihrer unternehmerischen Tätigkeit frei, soweit damit die Bestimmungen dieses Gesetzes sowie die Erfüllung der Leistungsaufträge und ‑vereinbarungen nach den §§ 5 und 5a nicht beeinträchtigt werden.
+### 3.2 Kantonale Behörden
 
-<sup>2</sup> Sie können im Spitalbereich gewerbliche Leistungen an Dritte erbringen, mit Dritten zusammenarbeiten und gemeinsame Dienstleistungsbetriebe führen, einzelne Betriebsbereiche in rechtlich eigenständige Einheiten überführen sowie sich an anderen Unternehmen beteiligen.
-
-<sup>3</sup> Die Überführung einzelner Betriebsbereiche in rechtlich eigenständige Einheiten und die Beteiligung an anderen Unternehmen bedürfen der Genehmigung des Regierungsrates.
-
-### 3.2 Organisation
-
-#### 3.2.1 Kantonale Behörden
+#### 3.2.1
 
 ##### § 12 Kantonsrat <a id="art-12"></a>
 
 <sup>1</sup> Der Kantonsrat
 
-- a. setzt durch Kantonsratsbeschluss[^art_12-1] das Dotationskapital der Unternehmen fest,
+- a. genehmigt die ersten Statuten der Unternehmen sowie Statutenänderungen,
 - b. …
 - c. genehmigt die Eigentumsübertragung der Spitalbauten an die Unternehmen,
 - d. nimmt die Geschäftsberichte der Unternehmen zur Kenntnis,
 - e. nimmt von den Finanz- und Entwicklungsplänen und von der rollenden Investitionsplanung der Unternehmen Kenntnis.
-
-[^art_12-1]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grossratsbeschluss» durch «Kantonsratsbeschluss» ersetzt.
 
 ##### § 13 Regierungsrat <a id="art-13"></a>
 
@@ -240,15 +251,15 @@ beschliesst:
 
 - a. …
 - b. …
-- c. stellt dem Kantonsrat Antrag zur Festsetzung des Dotationskapitals,
+- c. übt die Aktionärsrechte des Kantons aus,
 - d. schliesst mit den Unternehmen die Verträge zur Eigentumsübertragung der Spitalbauten ab,
-- e. genehmigt die Überführung einzelner Betriebsbereiche in rechtlich eigenständige Einheiten und die Beteiligung an anderen Unternehmen,
-- f. genehmigt die Jahresrechnung der Unternehmen und beschliesst über die Verteilung von Gewinnen und die Tragung von Verlusten der Unternehmen,
-- g. wählt den Präsidenten oder die Präsidentin sowie die weiteren Mitglieder der Spitalräte und legt deren Entschädigung fest,
-- h. spricht die Entlastung der Spitalräte aus,
-- i. wählt die Revisionsstelle,
+- e. …
+- f. …
+- g. …
+- h. …
+- i. …
 - j. …
-- k. unterbreitet dem Kantonsrat jährlich die Finanz- und Entwicklungspläne und die rollende Investitionsplanung der Unternehmen zur Kenntnisnahme.
+- k. unterbreitet dem Kantonsrat jährlich die Geschäftsberichte, die Finanz- und Entwicklungspläne und die rollende Investitionsplanung der Unternehmen zur Kenntnisnahme.
 
 ##### § 14 Gesundheits- und Sozialdepartement <a id="art-14"></a>
 
@@ -256,120 +267,45 @@ beschliesst:
 
 <sup>2</sup> Es erfüllt alle Aufgaben im Zusammenhang mit den Leistungen, die der Kanton bei den Unternehmen einkauft, soweit die Gesetzgebung nicht ausdrücklich etwas anderes bestimmt.
 
-##### § 15 Revisionsstelle <a id="art-15"></a>
+<sup>3</sup> Eine Vertretung des Gesundheits- und Sozialdepartementes nimmt in der Regel an den Sitzungen der Verwaltungsräte der Unternehmen mit beratender Stimme teil. Das Recht, Anträge zu stellen, steht ihr nicht zu.
 
-<sup>1</sup> Die Revisionsstelle kann aus einer oder mehreren Personen bestehen. Es kann eine externe Revisionsstelle oder die Finanzkontrolle gewählt werden.
+##### § 15 … <a id="art-15"></a>
 
-<sup>2</sup> Die Revisionsstelle prüft, ob die Buchführung und die Jahresrechnungen den gesetzlichen Anforderungen entsprechen. Die Spitalräte übergeben der Revisionsstelle alle erforderlichen Unterlagen und erteilen die benötigten Auskünfte, auf Verlangen auch schriftlich.
+#### 3.2.2
 
-<sup>3</sup> Die Revisionsstelle erstattet dem Regierungsrat Bericht über die Prüfung der Jahresrechnungen und die Einhaltung der gesetzlichen Vorschriften. Sie empfiehlt Abnahme mit oder ohne Einschränkungen oder Rückweisung der Jahresrechnungen.
+##### 3.2.2.1
 
-#### 3.2.2 Organe
+###### § 16 … <a id="art-16"></a>
 
-##### 3.2.2.1 Spitalrat
+###### § 17 … <a id="art-17"></a>
 
-###### § 16 Funktion und Aufgaben <a id="art-16"></a>
+##### 3.2.2.2
 
-<sup>1</sup> Jedes Unternehmen verfügt über einen Spitalrat.
+###### § 18 … <a id="art-18"></a>
 
-<sup>2</sup> Der Spitalrat ist das oberste Organ des Unternehmens und verantwortlich für die strategische Unternehmensführung. Der Spitalrat
+### 3.3 Controlling
 
-- a. wird zum Leistungsauftrag angehört,
-- b. schliesst mit dem Gesundheits- und Sozialdepartement die Leistungsvereinbarungen ab,
-- c. bringt dem Gesundheits- und Sozialdepartement das Jahresbudget zur Kenntnis,
-- d. unterbreitet dem Gesundheits- und Sozialdepartement den Finanz- und Entwicklungsplan zur Abstimmung mit dem Aufgaben- und Finanzplan des Kantons sowie die rollende Investitionsplanung,
-- e. stellt dem Regierungsrat Antrag zur Höhe und zum Bezug des Dotationskapitals,
-- f. erstellt den Geschäftsbericht,
-- g. erlässt die notwendigen Reglemente, wie das Spitalreglement, das Patientenreglement, das Personalreglement, das Finanzreglement und das Tarifreglement,
-- h. wählt den Direktor oder die Direktorin und übt die Aufsicht über diese aus,
-- i. wählt die Chefärztinnen und -ärzte auf Antrag des Direktors oder der Direktorin,
-- j. entscheidet über Beschwerden gegen Entscheide des Direktors oder der Direktorin,
-- k. regelt die erstinstanzlichen Entscheidbefugnisse der Organe und Organisationseinheiten des Unternehmens,
-- l. erstattet dem Gesundheits- und Sozialdepartement im Rahmen des Controllings Bericht,
-- m. stellt dem Regierungsrat Antrag zur Verteilung der Gewinne und zur Tragung der Verluste.
-
-<sup>3</sup> Der Spitalrat kann die Vorbereitung und die Ausführung seiner Beschlüsse und die Überwachung von Geschäften Ausschüssen oder einzelnen Mitgliedern zuweisen. Er sorgt für eine angemessene Berichterstattung an seine Mitglieder.
-
-<sup>4</sup> Die Reglemente des Spitalrates sind in der Gesetzessammlung des Kantons Luzern zu veröffentlichen.
-
-###### § 17 Zusammensetzung <a id="art-17"></a>
-
-<sup>1</sup> Der Spitalrat besteht aus fünf bis neun Mitgliedern. Wählbar sind Persönlichkeiten mit Erfahrung im Gesundheitswesen, in der Wirtschaft und in der Politik. Ein Mitglied kann dem Regierungsrat angehören.
-
-<sup>2</sup> Die Amtsdauer beträgt zwei Jahre. Die Wiederwahl ist möglich.
-
-<sup>3</sup> Der Direktor oder die Direktorin und eine Vertretung des Gesundheits- und Sozialdepartementes nehmen in der Regel an den Sitzungen des Spitalrates mit beratender Stimme teil. Sie haben das Recht, Anträge zu stellen.
-
-<sup>4</sup> Der Regierungsrat regelt das Nähere, insbesondere die Einzelheiten der Wahl und die Abberufung, durch Verordnung.
-
-##### 3.2.2.2 Direktor oder Direktorin
-
-###### § 18 Funktion und Aufgaben <a id="art-18"></a>
-
-<sup>1</sup> Jedes Unternehmen verfügt über einen Direktor oder eine Direktorin.
-
-<sup>2</sup> Der Direktor oder die Direktorin übernimmt die operative und betriebliche Leitung und vertritt das Unternehmen nach aussen. Der Direktor oder die Direktorin
-
-- a. stellt die Betriebsführung nach anerkannten betriebswirtschaftlichen Grundsätzen sicher,
-- b. schliesst nach Rücksprache mit dem Gesundheits- und Sozialdepartement Tarifverträge ab,
-- c. wählt die Co-Chefärztinnen und Co-Chefärzte sowie die Leitenden Ärztinnen und Ärzte,
-- d. führt alle weiteren Geschäfte, die keinem anderen Organ übertragen sind.
-
-<sup>3</sup> Im Übrigen richtet sich die Geschäftsführung nach den Reglementen des Spitalrates.
-
-### 3.3 Betriebsführung und -organisation, Controlling
-
-#### § 19 Betriebsführung und -organisation <a id="art-19"></a>
-
-<sup>1</sup> Die Unternehmen sind im Rahmen dieses Gesetzes in ihrer Betriebsführung und ‑organisation frei.
-
-<sup>2</sup> Sie sind nach anerkannten betriebswirtschaftlichen Grundsätzen zu führen.
+#### § 19 … <a id="art-19"></a>
 
 #### § 20 Beteiligungscontrolling <a id="art-20"></a>
 
 <sup>1</sup> Die Unternehmen sind verpflichtet, dem Gesundheits- und Sozialdepartement alle für das Beteiligungscontrolling erforderlichen Unterlagen bereitzustellen. Die Einzelheiten sind im Leistungsauftrag oder in der Leistungsvereinbarung zu regeln.
 
-### 3.4 Finanzierung
+### 3.4
 
-#### § 21 Dotationskapital <a id="art-21"></a>
+#### § 21 … <a id="art-21"></a>
 
-<sup>1</sup> Der Kanton stellt jedem Unternehmen ein Dotationskapital zur Verfügung. Dieses kann aus Bar- und Sacheinlagen bestehen. Der Regierungsrat kann im Leistungsauftrag eine Verzinsung des Dotationskapitals vorsehen.
+#### § 22 … <a id="art-22"></a>
 
-<sup>2</sup> Der Kantonsrat legt fest, wie viel Dotationskapital jedem Unternehmen auf den Zeitpunkt der Verselbständigung in bar zur Verfügung gestellt wird. Bei ausgewiesenem Bedarf kann der Kantonsrat später weiteres Dotationskapital in bar zur Verfügung stellen. Vorbehalten bleibt § 28 Absatz 3.
+#### § 23 … <a id="art-23"></a>
 
-<sup>3</sup> Die Unternehmen können die Bareinlage ganz oder teilweise beziehen.
+#### § 24 … <a id="art-24"></a>
 
-#### § 22 Finanzierung der Leistungen <a id="art-22"></a>
+#### § 24a … <a id="art-24a"></a>
 
-<sup>1</sup> Die Unternehmen finanzieren ihre Leistungen namentlich mit
+### 3.5 Finanz- und Entwicklungsplan
 
-- a. den Vergütungen der Patientinnen und Patienten, der Versicherer sowie anderer Kantone,
-- b. den Einnahmen aus Dienstleistungen für Dritte,
-- c. Eigenleistungen,
-- d. Fremdmitteln,
-- e. den Abgeltungen des Kantons für stationäre und für gemeinwirtschaftliche Leistungen gemäss den §§ 6c und 6d.
-
-#### § 23 Tarife <a id="art-23"></a>
-
-<sup>1</sup> Die Leistungen der Unternehmen an Patientinnen und Patienten sowie an Dritte sind kostenpflichtig.
-
-<sup>2</sup> Vorbehalten bleiben die Bestimmungen des Sozialversicherungsrechts.
-
-#### § 24 Pflichtreserven <a id="art-24"></a>
-
-<sup>1</sup> Die Unternehmen weisen mindestens einen Fünftel des Betriebsgewinns der Pflichtreserve zu, bis diese einen Fünftel des Dotationskapitals erreicht.
-
-<sup>2</sup> Die Pflichtreserve dient der Deckung von Verlusten und für Massnahmen, die geeignet sind, die Folgen schlechten Geschäftsganges zu mildern.
-
-#### § 24a Gewinnverteilung und Verlusttragung <a id="art-24a"></a>
-
-<sup>1</sup> Der Regierungsrat beschliesst mit der Genehmigung der Jahresrechnungen über die Verteilung der Gewinne und die Tragung der Verluste der Unternehmen.
-
-### 3.5 Finanzhaushalt und Rechnungsführung
-
-#### § 25 Finanzhaushalt <a id="art-25"></a>
-
-<sup>1</sup> Der Finanzhaushalt ist nach anerkannten Grundsätzen zu führen. Die Einzelheiten sind im Finanzreglement zu regeln.
+#### § 25 … <a id="art-25"></a>
 
 #### § 26 Finanz- und Entwicklungsplan <a id="art-26"></a>
 
@@ -377,35 +313,21 @@ beschliesst:
 
 <sup>2</sup> Die Unternehmen bringen dem Gesundheits- und Sozialdepartement ihre Finanz- und Entwicklungspläne rechtzeitig zur Kenntnis. Diese dienen als Grundlage für den Aufgaben- und Finanzplan des Kantons.
 
-#### § 27 Geschäftsbericht <a id="art-27"></a>
-
-<sup>1</sup> Die Unternehmen erstellen für jedes Jahr einen Geschäftsbericht mit Jahresrechnung und Jahresbericht.
-
-<sup>2</sup> Die Jahresrechnung umfasst
-
-- a. die Bilanz,
-- b. die Erfolgsrechnung,
-- c. die Mittelflussrechnung,
-- d. einen Bericht über den Geschäftsverlauf,
-- e. einen Anhang, bestehend aus den Rechnungslegungsgrundsätzen und zusätzlichen Erläuterungen.
+#### § 27 … <a id="art-27"></a>
 
 ### 3.6 Spitalbauten und Betriebseinrichtungen
 
 #### § 28 Spitalbauten <a id="art-28"></a>
 
-<sup>1</sup> Der Kanton bleibt Eigentümer der Spitalbauten. Er stellt sie den Unternehmen gegen Bezahlung eines angemessenen Mietzinses zur Verfügung.
+<sup>1</sup> …
 
 <sup>2</sup> …
 
-<sup>3</sup> Der Regierungsrat kann den Unternehmen die Spitalbauten als Sacheinlage im Sinn von § 21 Absatz 1 zu Eigentum übertragen. Die Übertragung bedarf der Genehmigung des Kantonsrates. In diesem Fall sind Neu-, Um- und Erweiterungsbauten sowie die notwendigen Unterhaltsarbeiten Sache der Unternehmen.
+<sup>3</sup> Der Regierungsrat kann den Unternehmen mit Genehmigung des Kantonsrates das Eigentum an den Spitalbauten als Sacheinlage übertragen. Die Bewertung erfolgt nach anerkannten Bewertungsgrundsätzen. Bei den übertragenen Spitalbauten sind Neu-, Um- und Erweiterungsbauten sowie die notwendigen Unterhaltsarbeiten Sache der Unternehmen.
 
-<sup>4</sup> Für nicht zu Eigentum übertragene Spitalbauten erstellt der Kanton im Rahmen der verfügbaren Kredite und unter Berücksichtigung der verfassungsmässigen Finanzkompetenzen Neu-, Um- und Erweiterungsbauten und führt die notwendigen Unterhaltsarbeiten durch. Die Unternehmen haben ein Antragsrecht.
+<sup>4</sup> Nicht zu Eigentum übertragene Spitalbauten stellt der Kanton den Unternehmen gegen Bezahlung eines angemessenen Mietzinses zur Verfügung. Er erstellt im Rahmen der verfügbaren Kredite und unter Berücksichtigung der verfassungsmässigen Finanzkompetenzen Neu-, Um- und Erweiterungsbauten und führt die notwendigen Unterhaltsarbeiten durch. Die Unternehmen haben ein Antragsrecht.
 
-#### § 29 Betriebseinrichtungen <a id="art-29"></a>
-
-<sup>1</sup> Die Betriebseinrichtungen der heutigen Spitäler gehen mit dem Inkrafttreten dieses Gesetzes als Sacheinlage im Sinn von § 21 Absatz 1 in das Eigentum der Unternehmen über.
-
-<sup>2</sup> Ersatz- und Neuinvestitionen sowie der Unterhalt der Betriebseinrichtungen sind Sache der Unternehmen.
+#### § 29 … <a id="art-29"></a>
 
 #### § 29a Investitionsplanung <a id="art-29a"></a>
 
@@ -419,26 +341,25 @@ beschliesst:
 
 #### § 30 <a id="art-30"></a>
 
-<sup>1</sup> Für das Personal der Unternehmen gilt das Gesetz über das öffentlich-rechtliche Arbeitsverhältnis (Personalgesetz) vom 26. Juni 2001[^art_30-1] mit Ausnahme der §§ 3, 42, 43 und 69. Die §§ 31–36 und 60 sind sinngemäss anwendbar.
+<sup>1</sup> Das Arbeitsverhältnis des Personals ist privatrechtlicher Natur.
 
-<sup>2</sup> Soweit das Personalgesetz[^art_30-2] gilt, kann der Spitalrat in einem Personalreglement aus betrieblichen Gründen hinsichtlich des Besoldungsanspruchs, der Arbeitszeit, der Ferien, der beruflichen Vorsorge sowie der Beendigung des Arbeitsverhältnisses davon abweichen. Er kann in besonderen Fällen die Begründung des Arbeitsverhältnisses mit zivilrechtlichem Vertrag vorsehen.
+<sup>2</sup> Die Unternehmen versichern ihr Personal und jenes von in selbständige Tochtergesellschaften ausgegliederten Betriebsbereichen bei der Luzerner Pensionskasse im Sinn des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982[^art_30-1] gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod. Sie können das Personal von eingegliederten Organisationen, an denen sie beteiligt sind, sowie in besonderen Fällen klar umschriebene Gruppen von Angestellten bei einer anderen Vorsorgeeinrichtung versichern.
 
-<sup>3</sup> Das zuständige Organ kann den Kaderärztinnen und -ärzten bewilligen, in angemessenem Umfang im Namen und auf Rechnung des Unternehmens privatärztlich tätig zu sein.
+<sup>3</sup> …
 
-[^art_30-1]: SRL Nr. [51](https://srl.lu.ch/data/51/de)
-[^art_30-2]: SRL Nr. [51](https://srl.lu.ch/data/51/de)
+[^art_30-1]: SR [831.40](https://db.clex.ch/link/Bund/831.40/de)
 
-### 3.8 Rechtsbeziehungen, Haftung und Rechtsschutz
+### 3.8 Rechtsbeziehungen und Haftung
 
 #### § 31 Allgemeines <a id="art-31"></a>
 
-<sup>1</sup> Die Rechtsbeziehungen zwischen den Unternehmen und Dritten richten sich nach der Gesundheits- und Spitalgesetzgebung.
+<sup>1</sup> Die Rechtsbeziehungen zwischen den Unternehmen und Dritten richten sich nach den Bestimmungen des Privatrechts.
 
-<sup>2</sup> Kann der Gesundheits- und Spitalgesetzgebung keine Regelung entnommen werden, sind die Bestimmungen des Privatrechts anzuwenden.
+<sup>2</sup> …
 
 #### § 32 Rechtsstellung der Patientinnen und Patienten <a id="art-32"></a>
 
-<sup>1</sup> Das Rechtsverhältnis zwischen den Patientinnen und Patienten und den Unternehmen ist öffentlich-rechtlich.
+<sup>1</sup> Das Rechtsverhältnis zwischen den Patientinnen und Patienten und den Unternehmen ist privatrechtlicher Natur.
 
 <sup>2</sup> Die Unternehmen sorgen für einen hinreichenden Schutz der Patientenrechte. Namentlich sind die Aufklärungspflicht, das Selbstbestimmungsrecht und das Einsichtsrecht in die eigene Krankengeschichte zu beachten. Die Unternehmen regeln die Rechte und Pflichten ihrer Patientinnen und Patienten in ihren Patientenreglementen.
 
@@ -465,39 +386,28 @@ beschliesst:
 
 #### § 33 Haftung <a id="art-33"></a>
 
-<sup>1</sup> Die Haftung der Unternehmen und ihres Personals richtet sich nach dem Haftungsgesetz vom 13. September 1988[^art_33-1]. Dabei sind Forderungen nach Schadenersatz und Rückgriff aus rechtswidriger Schädigung von Patientinnen und Patienten innert fünf Jahren geltend zu machen.
+<sup>1</sup> Die Haftung der Unternehmen, ihrer Organe und ihres Personals richtet sich nach den Bestimmungen des Privatrechts.
 
-<sup>2</sup> Die Unternehmen haften für ihre Verbindlichkeiten ausschliesslich mit dem eigenen Vermögen. Sie schliessen entsprechend der Art und des Umfangs der Risiken eine Haftpflichtversicherung ab.
+<sup>2</sup> …
 
-<sup>3</sup> Die Mitglieder des Spitalrates haften dem Unternehmen für den Schaden, den sie durch absichtliche oder fahrlässige Verletzung ihrer Pflichten verursachen. Ansprüche sind vom Regierungsrat im Klageverfahren gemäss dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_33-2] geltend zu machen.
+<sup>3</sup> …
 
-[^art_33-1]: SRL Nr. [23](https://srl.lu.ch/data/23/de)
-[^art_33-2]: SRL Nr. [40](https://srl.lu.ch/data/40/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-#### § 34 Rechtsschutz <a id="art-34"></a>
-
-<sup>1</sup> Entscheide des Direktors oder der Direktorin können beim Spitalrat mit Verwaltungsbeschwerde angefochten werden.
-
-<sup>2</sup> Entscheide des Spitalrates können beim Kantonsgericht[^art_34-1] mit Verwaltungsgerichtsbeschwerde angefochten werden.
-
-<sup>3</sup> Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege.
-
-[^art_34-1]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+#### § 34 … <a id="art-34"></a>
 
 ## 4 Schlussbestimmungen
 
 ### § 35 … <a id="art-35"></a>
 
-### § 36 Übergangsregelungen <a id="art-36"></a>
+### § 36 Übergangsbestimmung zur Änderung vom 27. Januar 2020 <a id="art-36"></a>
 
-<sup>1</sup> Mit Inkrafttreten dieses Gesetzes
+<sup>1</sup> Die Sozialpartner unterbreiten dem Personal der Unternehmen innert zwei Jahren seit Inkrafttreten der Änderung vom 27. Januar 2020 den Entwurf eines Gesamtarbeitsvertrages zur Urabstimmung, der mindestens den bisherigen Anstellungsbedingungen entspricht.
 
-- a. führen die Unternehmen die Betriebe weiter,
-- b. gehen die Rechte und Pflichten des Kantons in Bezug auf die kantonalen Spitäler auf die jeweiligen Unternehmen über; vorbehalten bleibt das Eigentum an den Spitalbauten gemäss § 28 Absatz 1.
+- a. …
+- b. …
 
-<sup>2</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes legt der Regierungsrat für jedes Unternehmen eine Eröffnungsbilanz fest und wählt die Spitalräte.
+<sup>2</sup> …
 
-<sup>3</sup> Über Verwaltungsbeschwerden, die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängig sind, entscheidet der jeweils zuständige Spitalrat.
+<sup>3</sup> …
 
 ### § 37 Aufhebung von Bestimmungen <a id="art-37"></a>
 
@@ -518,7 +428,7 @@ beschliesst:
 
 ### § 39 Weitergeltendes Recht <a id="art-39"></a>
 
-<sup>1</sup> Bis zum Erlass neuer Regelungen gelten die bisherigen Verordnungen und Reglemente, soweit sie diesem Gesetz nicht widersprechen.
+<sup>1</sup> Bis zum Zeitpunkt der Umwandlung der selbständigen öffentlich-rechtlichen Anstalten «Luzerner Kantonsspital» und «Luzerner Psychiatrie» in Aktiengesellschaften gelten jeweils die bisherigen Regelungen weiter.
 
 ### § 40 Inkrafttreten <a id="art-40"></a>
 
@@ -590,3 +500,66 @@ K 2006 2129 | G 2007 95
 | 12.09.2011 | 01.01.2012 | § 35 | aufgehoben | G 2011 290 |
 | 12.12.2016 | 01.01.2018 | § 6d Abs. 2 | eingefügt | G 2017-024 |
 | 03.12.2018 | 01.07.2019 | § 32a | eingefügt | G 2019-004 |
+| 27.01.2020 | 01.06.2020 | § 1 Abs. 1, b. | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 7 | Titel geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 7 Abs. 1 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 7 Abs. 2 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 7 Abs. 3 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 7 Abs. 4 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 8 | Titel geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 8 Abs. 1 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 8 Abs. 2 | eingefügt | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 8 Abs. 3 | eingefügt | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 8a | eingefügt | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 11 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | Titel 3.2 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | Titel 3.2.1 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 12 Abs. 1, a. | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 13 Abs. 1, c. | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 13 Abs. 1, e. | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 13 Abs. 1, f. | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 13 Abs. 1, g. | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 13 Abs. 1, h. | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 13 Abs. 1, i. | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 13 Abs. 1, k. | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 14 Abs. 3 | eingefügt | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 15 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | Titel 3.2.2 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | Titel 3.2.2.1 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 16 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 17 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | Titel 3.2.2.2 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 18 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | Titel 3.3 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 19 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | Titel 3.4 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 21 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 22 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 23 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 24 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 24a | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | Titel 3.5 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 25 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 27 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 28 Abs. 1 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 28 Abs. 3 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 28 Abs. 4 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 29 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 30 Abs. 1 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 30 Abs. 2 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 30 Abs. 3 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | Titel 3.8 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 31 Abs. 1 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 31 Abs. 2 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 32 Abs. 1 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 33 Abs. 1 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 33 Abs. 2 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 33 Abs. 3 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 34 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 36 | Titel geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 36 Abs. 1 | geändert | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 36 Abs. 1, a. | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 36 Abs. 1, b. | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 36 Abs. 2 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 36 Abs. 3 | aufgehoben | G 2020-032 |
+| 27.01.2020 | 01.06.2020 | § 39 Abs. 1 | geändert | G 2020-032 |
