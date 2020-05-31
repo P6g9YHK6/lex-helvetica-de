@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [611.114](611.114%20Verordnung%20%C3%BCber%20die%20Verwendung%20der%20Mittel%E2%80%A6%20%28Swisslos-Sportfonds-Verordnung%2C%20SLSFV%29.md) | Verordnung über die Verwendung der Mittel des Swisslos-Sportfonds | Swisslos-Sportfonds-Verordnung, SLSFV | 2015-08-01 | 2020-04-20 |
+| [611.114](611.114%20Verordnung%20%C3%BCber%20die%20Verwendung%20der%20Mittel%E2%80%A6%20%28Swisslos-Sportfonds-Verordnung%2C%20SLSFV%29.md) | Verordnung über die Verwendung der Mittel des Swisslos-Sportfonds | Swisslos-Sportfonds-Verordnung, SLSFV | 2015-08-01 | 2020-06-01 |
 | [611.115](611.115%20Verordnung%20%C3%BCber%20die%20Verwendung%20der%20Mittel%20des%20Swisslos-Fonds%20%28Swisslos-Fonds-Verordnung%2C%20SLFV%29.md) | Verordnung über die Verwendung der Mittel des Swisslos-Fonds | Swisslos-Fonds-Verordnung, SLFV | 2006-01-01 | 2020-04-20 ([AG 2020/15-24](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1491/pdf_file)) |
