@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -14,4 +14,3 @@
 | [221.213.151](221.213.151%20Verordnung%20%C3%BCber%20Rahmenmietvertr%C3%A4ge%20und%20deren%20Allgemeinverbindlicherkl%C3%A4rung%20%28VRA%29.md) | Verordnung vom 31. Januar 1996 über Rahmenmietverträge und deren Allgemeinverbindlicherklärung (VRA) | VRA | 1996-03-01 | 1996-03-01 ([AS 1996 756](https://fedlex.data.admin.ch/eli/oc/1996/756_756_756)) |
 | [221.213.2](221.213.2%20Bundesgesetz%20%C3%BCber%20die%20landwirtschaftliche%20Pacht%20%28LPG%29.md) | Bundesgesetz vom 4. Oktober 1985 über die landwirtschaftliche Pacht (LPG) | LPG | 1986-10-20 | 2014-01-01 ([AS 2013 3463](https://fedlex.data.admin.ch/eli/oc/2013/646)) |
 | [221.213.221](221.213.221%20Verordnung%20%C3%BCber%20die%20Bemessung%20des%20landwirtschaftlichen%20Pachtzinses%20%28Pachtzinsverordnung%2C%20PZV%29.md) | Verordnung vom 11. Februar 1987 über die Bemessung des landwirtschaftlichen Pachtzinses (Pachtzinsverordnung, PZV) |  | 1987-02-25 | 2018-04-01 ([AS 2018 1003](https://fedlex.data.admin.ch/eli/oc/2018/150)) |
-| [221.213.4](221.213.4%20Verordnung%20%C3%BCber%20die%20Abfederung%20der%20Auswirkungen%20des%20Coronavirus%E2%80%A6%20%28COVID-19-Verordnung%20Miete%20und%20Pacht%29.md) | Verordnung vom 27. März 2020 über die Abfederung der Auswirkungen des Coronavirus im Miet- und Pachtwesen (COVID-19-Verordnung Miete und Pacht) |  | 2020-03-28 | 2020-03-28 ([AS 2020 1099](https://fedlex.data.admin.ch/eli/oc/2020/195)) |
