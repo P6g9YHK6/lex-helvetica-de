@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [834.0.4](834.0.4%20Interkantonale%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%20%28IVSE%29.md) | Interkantonale Vereinbarung für soziale Einrichtungen | IVSE | 2006-01-01 | 2011-01-01 ([FR 2010_152](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1153/pdf_file)) |
+| [834.0.4](834.0.4%20Interkantonale%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%20%28IVSE%29.md) | Interkantonale Vereinbarung für soziale Einrichtungen | IVSE | 2006-01-01 | 2020-06-01 ([FR 2020_121](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6197/pdf_file)) |
