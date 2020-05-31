@@ -4,7 +4,7 @@ nr: "331"
 title: "Straf- und Justizvollzugsgesetz"
 short: "StJVG"
 link: "https://www.lexfind.ch/fe/de/tol/22445"
-version_date: "2018-01-01"
+version_date: "2020-06-01"
 type: "Gesetz"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -195,9 +195,24 @@ Das Gericht, das eine Massnahme im Sinne von Art. 68–73 StGB<sup>6</sup> verh
 
 ##### Fachkommission
 
+##### Datenschutzberatung
+
 ###### § 18. <a id="art-18"></a>
 
 Der Regierungsrat ist für die Wahl der Kommission im Sinne von Art. 62 d und 64 b StGB<sup>6</sup> zuständig. Er regelt die Einzelheiten in einer Verordnung.
+
+§ 18 a.<sup>22</sup>    [^art_18-1] Die für den Vollzug zuständige Amtsstelle bezeichnet eine für die Datenschutzberatung zuständige Person.
+
+<sup>2</sup> Diese hat folgende Aufgaben:
+
+a. Sie berät und unterstützt die Strafvollzugsbehörden bei der Bearbeitung von Personendaten.
+
+b. Sie nimmt Datenschutz-Folgenabschätzungen gemäss § 10 Abs. 1 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007[^art_18-2] vor.
+
+c. Sie ist Ansprechperson der oder des Beauftragten für den Datenschutz und arbeitet mit dieser oder diesem zusammen.
+
+[^art_18-1]: OS 61, 391. Inkrafttreten: 1. Januar 2007 (OS 61, 420).
+[^art_18-2]: LS 170.4.
 
 ##### Justizvollzugskommission
 
@@ -292,15 +307,15 @@ a. Personen in der Vollzugseinrichtung tätlich angreift, bedroht oder beschimpf
 
 b. Einrichtungen und andere Gegenstände in der Vollzugseinrichtung vorsätzlich oder grobfahrlässig beschädigt und dabei einen erheblichen Schaden verursacht,
 
-c. die Ordnung oder Sicherheit der Vollzugseinrichtung stört oder gefährdet,
-
-d. aus der Vollzugseinrichtung ausbricht oder entweicht,
+c. die Ordnung oder Sicherheit der Vollzugseinrichtung stört oder gefährdet, d. aus der Vollzugseinrichtung ausbricht oder entweicht,
 
 e. von einer externen Beschäftigung, vom Urlaub oder vom Ausgang nicht, verspätet, alkoholisiert oder unter Drogeneinfluss zurückkehrt,
 
 f. Waffen, waffenähnliche, zur Verwendung als Waffe taugliche oder andere gefährliche Gegenstände in die Vollzugseinrichtung einführt, sie von einer Besucherin oder einem Besucher entgegennimmt, sie herstellt, besitzt oder weitergibt,
 
-g. Drogen, Alkohol oder ihr oder ihm nicht zustehende Medikamente in die Vollzugseinrichtung einführt, sie von einer Besucherin oder einem Besucher entgegennimmt, sie herstellt, besitzt, konsumiert, weitergibt oder damit handelt, h. unerlaubte Kommunikationsmittel, Texte, Bilder oder Datenträger in die Vollzugseinrichtung einführt, sie von einer Besucherin oder einem Besucher entgegennimmt, sie in der Vollzugseinrichtung herstellt, benutzt, besitzt, weitergibt oder damit handelt,
+g. Drogen, Alkohol oder ihr oder ihm nicht zustehende Medikamente in die Vollzugseinrichtung einführt, sie von einer Besucherin oder einem Besucher entgegennimmt, sie herstellt, besitzt, konsumiert, weitergibt oder damit handelt,
+
+h. unerlaubte Kommunikationsmittel, Texte, Bilder oder Datenträger in die Vollzugseinrichtung einführt, sie von einer Besucherin oder einem Besucher entgegennimmt, sie in der Vollzugseinrichtung herstellt, benutzt, besitzt, weitergibt oder damit handelt,
 
 i. unerlaubte Geldbeträge in die Vollzugseinrichtung einführt, sie von einer Besucherin oder einem Besucher entgegennimmt, sie in der Vollzugseinrichtung besitzt oder weitergibt,
 
@@ -324,9 +339,7 @@ d. die Einschränkung oder das Verbot des Gebrauchs von Print- oder elektronisch
 
 e. die Einschränkung oder der Entzug von Aussenkontakten bis zu drei Monaten,
 
-f. die Ausgangs- und Urlaubssperre bis zu sechs Monaten,
-
-g. Busse bis zu Fr. 200,
+f. die Ausgangs- und Urlaubssperre bis zu sechs Monaten, g. Busse bis zu Fr. 200,
 
 h. Zellen- oder Zimmereinschluss bis zu 14 Tagen,
 
@@ -393,7 +406,7 @@ b. rechtskräftig oder vor Eintritt der Rechtskraft vollziehbar sind.
 
 #### a. Zugriffsberechtigte
 
-#### b. Voraussetzungen und Umfang
+#### b. Voraussetzungen und Umfang des Zugriffs
 
 ##### § 26.<sup>15</sup> <a id="art-26"></a>
 
@@ -411,9 +424,7 @@ b. rechtskräftig oder vor Eintritt der Rechtskraft vollziehbar sind.
 
 § 27 a.<sup>14</sup>    [^art_26-1] Die für den Vollzug zuständige Amtsstelle bewahrt ihre Akten nach Abschluss des Vollzugsverfahrens während 15 Jahren auf.
 
-<sup>2</sup> Der Regierungsrat beschränkt durch Verordnung die Zugriffsrechte für die Zeit nach Ablauf von zehn Jahren.
-
-§ 27 b.<sup>14</sup>    Die für den Vollzug zuständige Amtsstelle gewährt folgenden Stellen direkten elektronischen Zugriff auf die Vollzugsdaten, einschliesslich Personendaten und besonderer Personendaten, von hängigen und abgeschlossenen Verfahren:
+<sup>2</sup> Der Regierungsrat beschränkt durch Verordnung die Zugriffsrechte für die Zeit nach Ablauf von zehn Jahren. § 27 b.<sup>14</sup>    Die für den Vollzug zuständige Amtsstelle gewährt folgenden Stellen direkten elektronischen Zugriff auf die Vollzugsdaten, einschliesslich Personendaten und besonderer Personendaten, von hängigen und abgeschlossenen Verfahren:
 
 a. den Strafverfolgungsbehörden gemäss § 86 Abs. 1 lit. b und c GOG[^art_26-2],
 
@@ -515,9 +526,9 @@ f. über die Fachkommission gemäss § 18.
 
 ##### § 35.<sup>12</sup> <a id="art-35"></a>
 
-Entscheide, die nicht gemäss Art. 43 JStPO<sup>9</sup> anfechtbar sind, können gemäss dem Verwaltungsrechtspflegegesetz[^art_35-1] angefochten werden.
+Entscheide, die nicht gemäss Art. 43 JStPO<sup>9</sup> anfechtbar sind, können gemäss dem Verwaltungsrechtspflegegesetz[^art_35-1] angefochten werden. § 35 a.<sup>11</sup>    Entziehen sich Jugendliche dem Vollzug der Schutzmassnahme oder Strafe durch Flucht oder widersetzen sie sich ihm beharrlich, kann die Jugendanwältin oder der Jugendanwalt sie vorübergehend in Haft setzen.
 
-§ 35 a.<sup>11</sup>    Entziehen sich Jugendliche dem Vollzug der Schutzmassnahme oder Strafe durch Flucht oder widersetzen sie sich ihm beharrlich, kann die Jugendanwältin oder der Jugendanwalt sie vorübergehend in Haft setzen. § 35 b.<sup>11</sup>    [^art_35-2] Jugendliche, die nach Jugendstrafrecht in Vollzugseinrichtungen oder in öffentliche oder private Jugendheime eingewiesen sind, werden von der Leitung der Vollzugseinrichtung bzw. des Jugendheims mit Disziplinarmassnahmen belegt, wenn sie verstossen gegen
+§ 35 b.<sup>11</sup>    [^art_35-2] Jugendliche, die nach Jugendstrafrecht in Vollzugseinrichtungen oder in öffentliche oder private Jugendheime eingewiesen sind, werden von der Leitung der Vollzugseinrichtung bzw. des Jugendheims mit Disziplinarmassnahmen belegt, wenn sie verstossen gegen
 
 a. Hausordnungen, Reglemente oder andere Vollzugsvorschriften,
 
@@ -559,13 +570,11 @@ i. Zellen- oder Zimmereinschluss sowie Arrest bis zu sieben Tagen.
 [^art_35-2]: OS 61, 391. Inkrafttreten: 1. Januar 2007 (OS 61, 420).
 [^art_35-3]: OS 61, 391. Inkrafttreten: 1. Januar 2007 (OS 61, 420).
 
-##### Strafvollzugskosten
+##### Strafvollzugskosten Massnahmevollzugskosten
 
 ###### § 36. <a id="art-36"></a>
 
 Die Direktion entscheidet auf Antrag der Jugendanwaltschaft über den Beitrag von Verurteilten an die Strafvollzugskosten.
-
-##### Massnahmevollzugskosten
 
 ###### § 37. <a id="art-37"></a>
 
@@ -646,3 +655,5 @@ Mit Inkrafttreten dieses Gesetzes wird das Gesetz über das kantonale Strafrecht
 <sup>20</sup> Eingefügt durch Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013- 04-19). In Kraft seit 1. Januar 2018.
 
 <sup>21</sup> Fassung gemäss Berichtigung vom 24. Februar 2020 (OS 75, 31). In Kraft seit 24. Februar 2020.
+
+<sup>22</sup> Eingefügt durch G über die Information und den Datenschutz vom 25. November 2019 (OS 75, 263; ABl 2018-07-13). In Kraft seit 1. Juni 2020.
