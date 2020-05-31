@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [IV B/4/1](IV%20B-4-1%20Reglement%20%C3%BCber%20die%20Organisation%20der%20Kantonsschule.md) | Reglement über die Organisation der Kantonsschule | Organisationsreglement Kantonsschule, KOR | 2020-06-01 | 2020-06-01 ([GL SBE 2020 18](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/397/pdf_file)) |
 | [IV B/4/10](IV%20B-4-10%20Verordnung%20%C3%BCber%20die%20Promotion%20am%20Gymnasium%20der%20Kantonsschule.md) | Verordnung über die Promotion am Gymnasium der Kantonsschule |  | 2002-08-01 | 2019-08-01 |
 | [IV B/4/11](IV%20B-4-11%20Reglement%20f%C3%BCr%20die%20Abschlusspr%C3%BCfung%20an%20der%20Fachmittelschule%20Glarus.md) | Reglement für die Abschlussprüfung an der Fachmittelschule Glarus |  | 2004-08-01 | 2016-08-01 |
 | [IV B/4/2](IV%20B-4-2%20Schulordnung%20der%20Kantonsschule%20%28Reglement%20Gymnasium%2C%20RGym%29.md) | Schulordnung der Kantonsschule | Reglement Gymnasium, RGym | 2006-04-01 | 2006-04-01 ([GL SBE 2019 26](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/363/pdf_file)) |
