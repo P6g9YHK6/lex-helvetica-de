@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [869.100](869.100%20Interkantonale%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%20%28IVSE%29.md) | Interkantonale Vereinbarung für soziale Einrichtungen | IVSE | 1997-02-11 | 2009-03-01 |
+| [869.100](869.100%20Interkantonale%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%20%28IVSE%29.md) | Interkantonale Vereinbarung für soziale Einrichtungen | IVSE | 1997-02-11 | 2020-06-01 ([BS RS-BS45-0000000062](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/693/pdf_file)) |
 | [869.204](869.204%20Grossratsbeschluss%20betreffend%20Gew%C3%A4hrung%20eines%20Staatsbeitrages%20und%20einer%20I.%20Hypothek%E2%80%A6.md) | Grossratsbeschluss betreffend Gewährung eines Staatsbeitrages und einer I. Hypothek an die Erstellungskosten einer Alterssiedlung des Gemeinnützigen Vereins für Alterswohnungen an der Gundeldingerstrasse |  | 1962-10-11 | 1962-10-11 |
 | [869.205](869.205%20Grossratsbeschluss%20betreffend%20Gew%C3%A4hrung%20eines%20Staatsbeitrages%20an%20die%20Erstellungskosten%20einer%E2%80%A6.md) | Grossratsbeschluss betreffend Gewährung eines Staatsbeitrages an die Erstellungskosten einer Alterssiedlung der Christoph Merian Stiftung auf dem Sesselacker |  | 1963-04-18 | 1963-04-18 |
 | [869.209](869.209%20Grossratsbeschluss%20betreffend%20Gew%C3%A4hrung%20eines%20Staatsbeitrages%20an%20die%20Erstellungskosten%E2%80%A6.md) | Grossratsbeschluss betreffend Gewährung eines Staatsbeitrages an die Erstellungskosten von Alterswohnungen des Vereins für Kranken- und Hauspflege St. Matthäus am Bläsiring 98 |  | 1964-10-08 | 1964-10-08 |
