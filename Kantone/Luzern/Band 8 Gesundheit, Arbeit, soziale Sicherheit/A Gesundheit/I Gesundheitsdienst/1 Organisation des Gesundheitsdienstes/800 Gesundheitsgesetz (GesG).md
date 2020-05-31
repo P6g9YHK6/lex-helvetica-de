@@ -4,7 +4,7 @@ nr: "800"
 title: "Gesundheitsgesetz"
 short: "GesG"
 link: "https://srl.lu.ch/app/de/texts_of_law/800"
-version_date: "2020-01-01"
+version_date: "2020-06-01"
 type: "Gesetz"
 adopted: "2005-09-13"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GesG)
 
-vom 13.09.2005 (Stand 01.01.2020)
+vom 13.09.2005 (Stand 01.06.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -51,7 +51,7 @@ beschliesst:
 
 <sup>2</sup> Er wählt die kantonalen Organe gemäss den §§ 5–12 dieses Gesetzes. Er kann die Aufgaben der in den §§ 6–12 dieses Gesetzes genannten kantonalen Organe ganz oder teilweise Dritten übertragen.
 
-<sup>3</sup> Er erstellt mindestens alle acht Jahre einen Planungsbericht über die ambulante und die stationäre Gesundheitsversorgung im Kanton und legt diesen dem Kantonsrat zur Stellungnahme im Sinn von § 79 des Kantonsratsgesetzes vom 28. Juni 1976[^art_3-1] vor.
+<sup>3</sup> Er erstellt mindestens alle sechs Jahre einen Planungsbericht über die Gesundheitsversorgung im Kanton und legt diesen dem Kantonsrat zur Stellungnahme im Sinn von § 79 des Kantonsratsgesetzes vom 28. Juni 1976[^art_3-1] vor. Der Bericht enthält die strategischen Ziele und Grundsätze des Kantons im Gesundheitswesen und zeigt den Bedarf für die ambulante und die stationäre Gesundheitsversorgung der Bevölkerung und die Mittel für deren Sicherstellung auf. Bei der Erarbeitung sind die Leistungserbringer in angemessener Weise miteinzubeziehen.
 
 [^art_3-1]: SRL Nr. [30](https://srl.lu.ch/data/30/de)
 
@@ -675,3 +675,4 @@ K 2005 2263 | G 2005 445
 | 09.09.2019 | 01.01.2020 | § 47 Abs. 1 | geändert | G 2019-059 |
 | 09.09.2019 | 01.01.2020 | § 47 Abs. 2 | eingefügt | G 2019-059 |
 | 09.09.2019 | 01.01.2020 | § 61 Abs. 1 | geändert | G 2019-059 |
+| 27.01.2020 | 01.06.2020 | § 3 Abs. 3 | geändert | G 2020-032 |
