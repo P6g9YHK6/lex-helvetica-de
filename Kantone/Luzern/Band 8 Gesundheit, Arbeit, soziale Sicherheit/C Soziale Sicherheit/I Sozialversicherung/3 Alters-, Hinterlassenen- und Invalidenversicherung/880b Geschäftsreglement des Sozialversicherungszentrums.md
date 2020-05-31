@@ -3,7 +3,7 @@ canton: "LU"
 nr: "880b"
 title: "Geschäftsreglement des Sozialversicherungszentrums"
 link: "https://srl.lu.ch/app/de/texts_of_law/880b"
-version_date: "2019-01-01"
+version_date: "2020-06-01"
 type: "Reglement"
 adopted: "2018-11-21"
 in_force_since: "2019-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Geschäftsreglement des Sozialversicherungszentrums
 
-vom 21.11.2018 (Stand 01.01.2019)
+vom 21.11.2018 (Stand 01.06.2020)
 
 Der Verwaltungsrat des Sozialversicherungszentrums des Kantons Luzern,
 
@@ -39,7 +39,7 @@ beschliesst:
 - c. das Geschäftsfeld Wirtschaft und Arbeit,
 - d. das Geschäftsfeld Personal und Dienste.
 
-<sup>2</sup> Im Übrigen gilt das vom Verwaltugsrat genehmigte Organigramm des Sozialversicherungszentrums.
+<sup>2</sup> Im Übrigen gilt das vom Verwaltungsrat genehmigte Organigramm des Sozialversicherungszentrums.
 
 ### § 3 Zuweisung von Aufgaben <a id="art-3"></a>
 
@@ -49,7 +49,7 @@ beschliesst:
 
 <sup>1</sup> Die Leiterinnen und Leiter der Ausgleichskasse, der IV-Stelle und der Geschäftsfelder Wirtschaft und Arbeit sowie Personal und Dienste regeln die Zeichnungsbefugnis in ihrem Geschäftsfeld. Über die Unterschriftsberechtigung ist auf Anfrage hin Auskunft zu geben.
 
-<sup>2</sup> Im Übrigen gelten die §§ 10 Absatz 1 und 18 Absatz 1.
+<sup>2</sup> Im Übrigen gelten die §§ 11 Absatz 1 und 19 Absatz 1.
 
 ## 3 Verwaltungsrat
 
@@ -85,7 +85,7 @@ beschliesst:
 
 ### § 7 Sitzungen, Einberufung und Traktandierung <a id="art-7"></a>
 
-<sup>1</sup> Der Verwaltungsrat tagt, sooft es die Geschäfte erfordern, mindestens aber viermal jährlich.
+<sup>1</sup> Der Verwaltungsrat tagt, sooft es die Geschäfte erfordern, in der Regel dreimal jährlich.
 
 <sup>2</sup> Die Einberufung zur Sitzung erfolgt durch den Präsidenten oder die Präsidentin, im Verhinderungsfall durch den Vizepräsidenten oder die Vizepräsidentin. Jedes Mitglied sowie der oder die Vorsitzende der Geschäftsleitung kann unter Angabe der Gründe die Einberufung einer Sitzung verlangen.
 
@@ -208,3 +208,6 @@ G 2018-095
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 21.11.2018 | 01.01.2019 | Erlass | Erstfassung | G 2018-095 |
+| 04.05.2020 | 01.06.2020 | § 2 Abs. 2 | geändert | G 2022-015 |
+| 04.05.2020 | 01.06.2020 | § 4 Abs. 2 | geändert | G 2022-015 |
+| 04.05.2020 | 01.06.2020 | § 7 Abs. 1 | geändert | G 2022-015 |
