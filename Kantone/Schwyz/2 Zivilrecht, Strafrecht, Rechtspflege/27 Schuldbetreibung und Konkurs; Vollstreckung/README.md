@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [270.110](270.110%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs%20%28EGzSchKG%29.md) | Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs | EGzSchKG | 2000-01-01 | 2019-01-01 |
+| [270.110](270.110%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs%20%28EGzSchKG%29.md) | Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs | EGzSchKG | 2000-01-01 | 2020-06-01 |
