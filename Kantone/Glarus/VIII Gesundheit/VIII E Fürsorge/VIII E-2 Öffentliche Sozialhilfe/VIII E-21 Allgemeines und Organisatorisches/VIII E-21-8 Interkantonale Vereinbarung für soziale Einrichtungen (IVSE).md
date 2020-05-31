@@ -4,7 +4,7 @@ nr: "VIII E/21/8"
 title: "Interkantonale Vereinbarung für soziale Einrichtungen"
 short: "IVSE"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.21.8"
-version_date: "2008-01-01"
+version_date: "2020-06-01"
 type: "Interkantonale Vereinbarung"
 adopted: "2002-09-20"
 in_force_since: "1987-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (IVSE)
 
-Vom 20.09.2002 (Stand 01.01.2008)
+Vom 20.09.2002 (Stand 01.06.2020)
 
 (Erlassen von der Schweizerischen Konferenz der kantonalen Sozialdirektoren am 20. September 2002)
 
@@ -31,7 +31,7 @@ In Anbetracht dessen,
 
 \- dass eine enge interkantonale Zusammenarbeit im Bereiche der sozialen Einrichtungen anzustreben ist,
 
-beschliessen die Kantone, gestützt auf den Vorschlag der Konferenz der kantonalen Sozialdirektoren (SODK) im Einvernehmen mit der Schweizerischen Konferenz der kantonalen Justiz- und Polizeidirektoren (KKJPD) und der Schweizerischen Konferenz der kantonalen Sanitätsdirektoren (SDK) folgende Vereinbarung:
+beschliessen die Kantone, gestützt auf den Vorschlag der Konferenz der kantonalen Sozialdirektoren (SODK), im Einvernehmen mit der Konferenz der kantonalen Justiz- und Polizeidirektorinnen und ‑direktoren (KKJPD) und der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und ‑direktoren (GDK) folgende Vereinbarung:
 
 ## 1. Grundlagen
 
@@ -49,7 +49,7 @@ beschliessen die Kantone, gestützt auf den Vorschlag der Konferenz der kantonal
 
 <sup>1</sup> Die IVSE bezieht sich auf Einrichtungen der folgenden Bereiche:
 
-- 1. A. Stationäre Einrichtungen, die gestützt auf eidgenössisches oder kantonales Recht Personen bis zum vollendeten 20. Altersjahr, längstens jedoch bis nach Abschluss der Erstausbildung beherbergen, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten oder dort untergebracht worden sind. Im Fall von Massnahmen gemäss dem Bundesgesetz über das Jugendstrafrecht liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 22. Altersjahr.
+- 1. A. Stationäre Einrichtungen, die gestützt auf eidgenössisches oder kantonales Recht Personen bis zum vollendeten 20. Altersjahr, längstens jedoch bis nach Abschluss der Erstausbildung beherbergen, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten oder dort untergebracht worden sind. Im Fall von Massnahmen gemäss dem Bundesgesetz über das Jugendstrafrecht liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 25. Altersjahr.
 - 2. B. Einrichtungen für erwachsene, invalide Personen oder Einheiten solcher Einrichtungen gemäss dem Bundesgesetz über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG); (Einheiten von Einrichtungen, welche die gleichen Leistungen wie die Einrichtungen gemäss den Buchstaben a–c erfüllen, sind gleichgestellt.):
   - a. Werkstätten, die dauernd intern oder an dezentral ausgelagerten Arbeitsplätzen invalide Personen beschäftigen, die unter üblichen Bedingungen keine Erwerbstätigkeit ausüben können;
   - b. Wohnheime und andere betreute kollektive Wohnformen für invalide Personen;
@@ -60,7 +60,7 @@ beschliessen die Kantone, gestützt auf den Vorschlag der Konferenz der kantonal
   - b. Früherziehungsdienste für Kinder mit Behinderungen und von Behinderung bedrohte Kinder;
   - c. Pädagogisch-therapeutische Dienste für Logopädie oder Psychomotoriktherapie, sofern diese Leistungen nicht innerhalb des Regelschulangebotes erbracht werden.
 
-<sup>2</sup> Die Vereinbarungskonferenz kann die Vereinbarung unter Vorbehalt der Artikel 6 und 8 der IVSE auf weitere Bereiche sozialer Einrichtungen ausdehnen.
+<sup>2</sup> Die Vereinbarungskonferenz (VK) kann die Vereinbarung unter Vorbehalt der Artikel 6 und 8 der IVSE auf weitere Bereiche sozialer Einrichtungen ausdehnen.
 
 <sup>3</sup> Die Kantone können einzelnen, mehreren oder allen Bereichen beitreten.[^art_2-1]
 
@@ -96,6 +96,8 @@ beschliessen die Kantone, gestützt auf den Vorschlag der Konferenz der kantonal
 
 <sup>1</sup> Der Aufenthalt in einer Einrichtung gemäss Artikel 2 Absatz 1 Bereich B Buchstabe b bewirkt keine Änderung der bisherigen Zuständigkeit für das Leisten der Kostenübernahmegarantie.
 
+<sup>1a</sup> Begründet eine Person mit dem Aufenthalt oder während des Aufenthaltes in einer Einrichtung gemäss Artikel 2 Absatz 1 Bereich A ihren zivilrechtlichen Wohnsitz am Standort der Einrichtung, ist der Kanton des letzten von den Eltern oder eines Elternteils abgeleiteten zivilrechtlichen Wohnsitzes für das Leisten der Kostenübernahmegarantie zuständig.
+
 <sup>2</sup> Für Vergütungen von Leistungen der externen Sonderschulung hat derjenige Kanton die Kostenübernahmegarantie zu leisten, in dem sich der Schüler oder die Schülerin aufhält.
 
 ## 2. Organisation
@@ -104,17 +106,17 @@ beschliessen die Kantone, gestützt auf den Vorschlag der Konferenz der kantonal
 
 #### Art. 6 Vollzug <a id="art-6"></a>
 
-<sup>1</sup> Die SODK ist solange federführende Konferenz bis die Organe geschaffen sind.
+<sup>1</sup> Die SODK ist so lange die federführende Konferenz, bis die Organe geschaffen sind.
 
 <sup>2</sup> Die VK gewährleistet den Vollzug der IVSE.
 
 <sup>3</sup> Sie arbeitet dabei mit den weiteren im Bereich der sozialen Einrichtungen zuständigen Fachdirektorenkonferenzen und der Schweizerischen Konferenz der kantonalen Finanzdirektoren zusammen. Zu den weiteren zuständigen Fachdirektorenkonferenzen gehören:
 
 - a. die Schweizerische Konferenz der kantonalen Erziehungsdirektoren (EDK),
-- b. die Schweizerische Konferenz der kantonalen Justiz- und Polizeidirektoren (KKJPD),
-- c. die Schweizerische Konferenz der kantonalen Sanitätsdirektoren (SDK).
+- b. die Konferenz der kantonalen Justiz- und Polizeidirektorinnen und -direktoren (KKJPD),
+- c. die Schweizerische Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK).
 
-<sup>4</sup> Die VK konsultiert die EDK, die KKJPD und die SDK in Bezug auf die von ihr gestützt auf die Artikel 8 Buchstabe a und 9 Buchstaben g und h der IVSE zu fällenden Entscheide.
+<sup>4</sup> Die VK konsultiert die EDK, die KKJPD und die GDK in Bezug auf die von ihr gestützt auf die Artikel 8 Buchstabe a und 9 Buchstaben g und h der IVSE zu fällenden Entscheide.
 
 #### Art. 7 Organe <a id="art-7"></a>
 
@@ -421,13 +423,21 @@ beschliessen die Kantone, gestützt auf den Vorschlag der Konferenz der kantonal
 
 ### 6.3. Inkrafttreten der IVSE
 
-#### Art. 39 <a id="art-39"></a>
+#### Art. 39 Inkrafttreten der IVSE vom 13. Dezember 2002 <a id="art-39"></a>
 
 <sup>1</sup> Sobald in drei Regionen mindestens je zwei Kantone mindestens zwei Bereichen beigetreten sind, bestellt die SODK die Organe. Der Vorstand VK legt anschliessend den Zeitpunkt für das Inkrafttreten fest und orientiert die Kantone und das Fürstentum Liechtenstein.
 
 <sup>2</sup> Das Inkraftsetzen hat spätestens zwölf Monate nach Erreichen des Quorums zu erfolgen.[^art_39-1]
 
 [^art_39-1]: Vereinbarung in Kraft ab 1. Januar 2006
+
+#### Art. 39a Inkrafttreten der Teilrevision vom 23. November 2018 <a id="art-39a"></a>
+
+<sup>1</sup> Die Teilrevision vom 23. November 2018 ist ab ihrem Inkrafttreten auf alle bestehenden und neuen Platzierungen anwendbar.
+
+<sup>2</sup> Sie tritt spätestens nach 12 Monaten in Kraft, nachdem ihr mindestens 18 Kantone beigetreten sind.
+
+<sup>3</sup> Der Vorstand VK legt das Datum des Inkrafttretens fest.
 
 ### 6.4. Aufhebung der IVSE
 
@@ -492,3 +502,12 @@ SBE IX/3 137
 | 14.09.2007 | 01.01.2008 | Art. 35b | eingefügt | SBE X/7 442 |
 | 14.09.2007 | 01.01.2008 | Art. 40 Abs. 3 | eingefügt | SBE X/7 442 |
 | 14.09.2007 | 01.01.2008 | Art. 42 Abs. 2 | eingefügt | SBE X/7 442 |
+| 28.08.2019 | 01.06.2020 | Art. 2 Abs. 1, 1. | geändert | SBE 2020 12 |
+| 28.08.2019 | 01.06.2020 | Art. 2 Abs. 2 | geändert | SBE 2020 12 |
+| 28.08.2019 | 01.06.2020 | Art. 5 Abs. 1a | eingefügt | SBE 2020 12 |
+| 28.08.2019 | 01.06.2020 | Art. 6 Abs. 1 | geändert | SBE 2020 12 |
+| 28.08.2019 | 01.06.2020 | Art. 6 Abs. 3, b. | geändert | SBE 2020 12 |
+| 28.08.2019 | 01.06.2020 | Art. 6 Abs. 3, c. | geändert | SBE 2020 12 |
+| 28.08.2019 | 01.06.2020 | Art. 6 Abs. 4 | geändert | SBE 2020 12 |
+| 28.08.2019 | 01.06.2020 | Art. 39 | Sachüberschrift geänd. | SBE 2020 12 |
+| 28.08.2019 | 01.06.2020 | Art. 39a | eingefügt | SBE 2020 12 |
