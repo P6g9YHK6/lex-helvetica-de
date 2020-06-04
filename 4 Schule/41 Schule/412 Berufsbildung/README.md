@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 229](https://img.shields.io/badge/Erlasse-229-A3261F)
+![Erlasse: 230](https://img.shields.io/badge/Erlasse-230-A3261F)
 
 ## Erlasse
 
@@ -228,6 +228,7 @@
 | [412.101.61](412.101.61%20Verordnung%20des%20WBF%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Anerkennung%20von%20Bildungsg%C3%A4ngen%E2%80%A6%20%28MiVo-HF%29.md) | Verordnung des WBF über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen (MiVo-HF) | MiVo-HF | 2017-11-01 | 2020-01-01 ([AS 2019 4753](https://fedlex.data.admin.ch/eli/oc/2019/780)) |
 | [412.103.1](412.103.1%20Verordnung%20%C3%BCber%20die%20eidgen%C3%B6ssische%20Berufsmaturit%C3%A4t%20%28Berufsmaturit%C3%A4tsverordnung%2C%20BMV%29.md) | Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) | BMV | 2009-08-01 | 2016-08-23 ([AS 2016 2965](https://fedlex.data.admin.ch/eli/oc/2016/497)) |
 | [412.103.11](412.103.11%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20eidgen%C3%B6ssische%20Berufsmaturit%C3%A4tspr%C3%BCfung%20%28VEBMP%29.md) | Verordnung des SBFI vom 16. November 2016 über die eidgenössische Berufsmaturitätsprüfung | VEBMP | 2017-01-01 | 2017-01-01 ([AS 2016 4529](https://fedlex.data.admin.ch/eli/oc/2016/739)) |
+| [412.103.12](412.103.12%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20eidgen%C3%B6ssischen%20Berufsmaturit%C3%A4tspr%C3%BCfung%202020%E2%80%A6.md) | Verordnung des SBFI vom 3. Juni 2020 über die Durchführung der eidgenössischen Berufsmaturitätsprüfung 2020 angesichts der Pandemie des Coronavirus (Covid-19-Verordnung eidgenössische Berufsmaturitätsprüfung) |  | 2020-06-05 | 2020-06-05 ([AS 2020 1885](https://fedlex.data.admin.ch/eli/oc/2020/391)) |
 | [412.103.2](412.103.2%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20kantonalen%20Pr%C3%BCfungen%202020%20der%20eidgen%C3%B6ssischen%20Berufsmaturit%C3%A4t%E2%80%A6.md) | Verordnung vom 29. April 2020 über die Durchführung der kantonalen Prüfungen 2020 der eidgenössischen Berufsmaturität und die Promotion angesichts der Pandemie des Coronavirus (COVID-19-Verordnung kantonale Berufsmaturitätsprüfungen) |  | 2020-04-30 | 2020-04-30 ([AS 2020 1395](https://fedlex.data.admin.ch/eli/oc/2020/273)) |
 | [412.105.1](412.105.1%20Verordnung%20%C3%BCber%20den%20nationalen%20Qualifikationsrahmen%20f%C3%BCr%20Abschl%C3%BCsse%20der%20Berufsbildung%20%28V-NQR-BB%29.md) | Verordnung vom 27. August 2014 über den nationalen Qualifikationsrahmen für Abschlüsse der Berufsbildung (V-NQR-BB) | V-NQR-BB | 2014-10-01 | 2014-10-01 ([AS 2014 2819](https://fedlex.data.admin.ch/eli/oc/2014/488)) |
 | [412.105.12](412.105.12%20Verordnung%20des%20SBFI%20%C3%BCber%20das%20Verzeichnis%20der%20gem%C3%A4ss%20dem%20nationalen%20Qualifikationsrahmen%E2%80%A6.md) | Verordnung des SBFI vom 11. Mai 2015 über das Verzeichnis der gemäss dem nationalen Qualifikationsrahmen für Abschlüsse der Berufsbildung eingestuften Berufsbildungsabschlüsse |  | 2015-06-01 | 2020-01-01 ([AS 2019 4111](https://fedlex.data.admin.ch/eli/oc/2019/721)) |
