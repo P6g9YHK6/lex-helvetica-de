@@ -4,7 +4,7 @@ nr: "VIII A/61/3"
 title: "Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und dessen Auswirkungen im Kanton Glarus"
 short: "COVID-19-Verordnung GL"
 link: "https://www.lexfind.ch/fe/de/tol/32379"
-version_date: "2020-06-06"
+version_date: "2020-06-10"
 type: "Verordnung"
 in_force_since: "2020-04-01"
 source_format: "pdf"
@@ -16,7 +16,7 @@ source_format: "pdf"
 
 ## (COVID-19-Verordnung GL)
 
-Vom 31. März 2020 (Stand 6. Juni 2020)
+Vom 31. März 2020 (Stand 10. Juni 2020)
 
 Der Regierungsrat,
 
@@ -97,15 +97,19 @@ erlässt:
 
 7 Besuchseinschränkungen *
 
-<sup>1</sup> Der Besuch von Patientinnen und Patienten von Spitälern oder Bewohnerinnen und Bewohnern von Alters- und Pflegeheimen sowie von Einrichtungen für Menschen mit Behinderungen ist möglich, wenn er: * a. * angemeldet und kontrolliert erfolgt; b. * in einer definierten Begegnungszone stattfindet; und c. * die Präventionsmassnahmen gemäss den Empfehlungen des Bundesamtes für Gesundheit eingehalten werden.
+<sup>1</sup> Der Besuch von Patientinnen und Patienten von Spitälern oder Bewohnerinnen und Bewohnern von Alters- und Pflegeheimen sowie von Einrichtungen für Menschen mit Behinderungen ist möglich, wenn er: * a. * angemeldet und kontrolliert erfolgt; und b. * …… c. * die Präventionsmassnahmen gemäss den Empfehlungen des Bundesamtes für Gesundheit eingehalten werden.
 
-<sup>2</sup> Die Leitungen der Einrichtungen können bei folgenden Personen in Abweichung von Absatz 1 Buchstabe b Begegnungen an einem individuell definierten Ort der Einrichtung bewilligen: * a. Eltern, die ihre Kinder besuchen; b. Partner, die eine gebärende Frau besuchen; c. * Angehörige, die eine sterbende Person besuchen; d. * Angehörige von Personen, die sich in einer besonders schwierigen oder belastenden Situation befinden.
+<sup>1a</sup> Die Leitungen der Einrichtungen können weitergehende Besuchseinschränkungen erlassen. Sie können insbesondere: * a. die Besuche auf definierte Begegnungszonen begrenzen; b. die Besuchsdauer beschränken; c. die Anzahl Besucher in einzelnen Räumen oder der Einrichtung insgesamt begrenzen; oder d. das Tragen von Schutzmaterialien vorschreiben.
+
+<sup>2</sup> Die Leitungen der Einrichtungen berücksichtigen insbesondere bei folgenden Personen die persönliche Situation angemessen: * a. Eltern, die ihre Kinder besuchen; b. Partner, die eine gebärende Frau besuchen; c. * Angehörige, die eine sterbende Person besuchen; d. * Angehörige von Personen, die sich in einer besonders schwierigen oder belastenden Situation befinden.
 
 <sup>2a</sup> Keine Besuchseinschränkungen gelten für Einzelwohnungen oder Wohngruppen von Einrichtungen für Menschen mit Behinderung. *
 
 <sup>3</sup> Das zuständige Departement kann für einzelne Einrichtungen oder Standorte weitergehende Einschränkungen oder ein generelles Besuchsverbot erlassen. *
 
 <sup>4</sup> …… *
+
+## VIII A/61/3
 
 ### Art.
 
@@ -114,8 +118,6 @@ erlässt:
 <sup>1</sup> Bewohnerinnen und Bewohner von Alters- und Pflegeheimen ist es verboten, Besuche ausserhalb der Einrichtung zu machen oder Ausflüge zu unternehmen. *
 
 <sup>2</sup> Die Leitungen der Einrichtungen können in besonderen Fällen Ausnahmen von diesem Verbot vorsehen.
-
-## VIII A/61/3
 
 ### Art.
 
@@ -147,6 +149,8 @@ erlässt:
 
 [^art-4]: GS VI A/1/2
 
+## VIII A/61/3
+
 ### Art.
 
 11a * Ausfallentschädigungen für Institutionen der familienergänzenden Kinderbetreuung
@@ -154,8 +158,6 @@ erlässt:
 <sup>1</sup> Über Gesuche um Ausfallentschädigungen gestützt auf die Verordnung des Bundesrates über die Abfederung der wirtschaftlichen Auswirkungen der Massnahmen zur Bekämpfung des Coronavirus auf die institutionelle familienergänzende Kinderbetreuung (Covid-19-Verordnung familienergänzende Kinderbetreuung)[^art-5] entscheidet das Departement Bildung und Kultur.
 
 [^art-5]: SR 862.1
-
-## VIII A/61/3
 
 ## 5. Massnahmen in der kantonalen Verwaltung
 
@@ -226,6 +228,10 @@ erlässt:
 | 02.06.2020 | 06.06.2020 | Art. 12 | aufgehoben | SBE 2020 19 |
 | 02.06.2020 | 06.06.2020 | Art. 15 Abs. 1 | geändert | SBE 2020 19 |
 | 02.06.2020 | 06.06.2020 | Art. 15 Abs. 2 | geändert | SBE 2020 19 |
+| 09.06.2020 | 10.06.2020 | Art. 7 Abs. 1, a. | geändert | SBE 2020 21 |
+| 09.06.2020 | 10.06.2020 | Art. 7 Abs. 1, b. | aufgehoben | SBE 2020 21 |
+| 09.06.2020 | 10.06.2020 | Art. 7 Abs. 1a | eingefügt | SBE 2020 21 |
+| 09.06.2020 | 10.06.2020 | Art. 7 Abs. 2 | geändert | SBE 2020 21 |
 
 ## VIII A/61/3
 
@@ -256,9 +262,13 @@ erlässt:
 | Art. 7 Abs. 1 | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
 |---|---|---|---|---|
 | Art. 7 Abs. 1, a. | 05.05.2020 | 11.05.2020 | eingefügt | SBE 2020 15 |
+| Art. 7 Abs. 1, a. | 09.06.2020 | 10.06.2020 | geändert | SBE 2020 21 |
 | Art. 7 Abs. 1, b. | 05.05.2020 | 11.05.2020 | eingefügt | SBE 2020 15 |
+| Art. 7 Abs. 1, b. | 09.06.2020 | 10.06.2020 | aufgehoben | SBE 2020 21 |
 | Art. 7 Abs. 1, c. | 05.05.2020 | 11.05.2020 | eingefügt | SBE 2020 15 |
+| Art. 7 Abs. 1a | 09.06.2020 | 10.06.2020 | eingefügt | SBE 2020 21 |
 | Art. 7 Abs. 2 | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
+| Art. 7 Abs. 2 | 09.06.2020 | 10.06.2020 | geändert | SBE 2020 21 |
 | Art. 7 Abs. 2, c. | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
 | Art. 7 Abs. 2, d. | 05.05.2020 | 11.05.2020 | eingefügt | SBE 2020 15 |
 | Art. 7 Abs. 2a | 19.05.2020 | 20.05.2020 | eingefügt | SBE 2020 17 |
@@ -280,3 +290,5 @@ erlässt:
 | Art. 15 Abs. 2 | 21.04.2020 | 27.04.2020 | geändert | SBE 2020 09 |
 | Art. 15 Abs. 2 | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
 | Art. 15 Abs. 2 | 02.06.2020 | 06.06.2020 | geändert | SBE 2020 19 |
+
+## VIII A/61/3
