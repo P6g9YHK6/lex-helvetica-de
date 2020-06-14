@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 105](https://img.shields.io/badge/Erlasse-105-A3261F)
+![Erlasse: 106](https://img.shields.io/badge/Erlasse-106-A3261F)
 
 ## Erlasse
 
@@ -106,6 +106,7 @@
 | [731.150.223](731.150.223%20Bebauungsplan%20223%20-%20Basel%20Holeestrasse%20123%20-%20117%20%28Generationenhaus%20Neubad%2C%20BP%20223%29.md) | Bebauungsplan 223: Basel Holeestrasse 123 - 117 (Generationenhaus Neubad) | BP 223 | 2017-11-16 | 2017-11-16 |
 | [731.150.225](731.150.225%20Bebauungsplan%20225%20-%20Basel%20Bereich%20Aeschenvorstadt%2072%20%28BP%20225%29.md) | Bebauungsplan 225: Basel Bereich Aeschenvorstadt 72 | BP 225 | 2018-09-06 | 2018-09-06 |
 | [731.150.229](731.150.229%20Bebauungsplan%20229%20-%20Basel%20Neubau%20Naturhistorisches%20Museum%20Basel%E2%80%A6%20%28Areal%20Entenweidstrasse%2C%20BP%20229%29.md) | Bebauungsplan 229: Basel Neubau Naturhistorisches Museum Basel und Staatsarchiv Basel-Stadt (Areal Entenweidstrasse) | BP 229 | 2020-06-11 | 2020-06-11 ([BS RS-BS40-0000000003](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/877/pdf_file)) |
+| [731.150.230](731.150.230%20Bebauungsplan%20230%20-%20Basel%20Bereich%20Marignanostrasse%E2%80%A6%20%28Areal%20Studio%20Basel%20Bruderholz%2C%20BP%20230%29.md) | Bebauungsplan 230: Basel Bereich Marignanostrasse, Novarastrasse und Schäublinstrasse (Areal Studio Basel Bruderholz) | BP 230 | 2020-06-15 | 2020-06-15 ([BS RS-BS40-0000000162](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/931/pdf_file)) |
 | [731.150.232](731.150.232%20Bebauungsplan%20232%20-%20Basel%20Areal%20Eisenbahnweg%20%28BP%20232%29.md) | Bebauungsplan 232: Basel Areal Eisenbahnweg | BP 232 | 2019-11-14 | 2019-11-14 ([BS RS-BS40-0000000062](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/764/pdf_file)) |
 | [731.150.097.a](731.150.097.a%20Bebauungsplan%2097a%20-%20Basel%20Wittlingerstrasse-Rankstrasse-Allmendstrasse-Bahndamm%E2%80%A6%20%28BP%2097a%29.md) | Bebauungsplan 97a: Basel Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse / Hersbergerweg / Zeglingerweg / Ormalingerstrasse / Hirzbrunnen-Promenade | BP 97a | 1990-08-30 | 1990-08-30 |
 | [731.150.098.a](731.150.098.a%20Bebauungsplan%2098a%20-%20Basel%20Stadttheater%20Basel-Theaterstrasse%20%28BP%2098a%29.md) | Bebauungsplan 98a: Basel Stadttheater Basel / Theaterstrasse | BP 98a | 1990-08-30 | 1990-08-30 |
