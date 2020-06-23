@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -23,6 +23,7 @@
 | [946.231.149.82](946.231.149.82%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Libyen.md) | Verordnung vom 30. März 2011 über Massnahmen gegenüber Libyen |  | 2011-03-31 | 2019-08-22 ([AS 2019 2629](https://fedlex.data.admin.ch/eli/oc/2019/489)) |
 | [946.231.154.1](946.231.154.1%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20Republik%20Mali.md) | Verordnung vom 22. November 2017 über Massnahmen gegenüber der Republik Mali |  | 2017-11-22 | 2017-11-22 ([AS 2017 6161](https://fedlex.data.admin.ch/eli/oc/2017/683)) |
 | [946.231.157.5](946.231.157.5%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Myanmar.md) | Verordnung vom 17. Oktober 2018 über Massnahmen gegenüber Myanmar |  | 2018-10-17 | 2020-05-07 ([AS 2020 1497](https://fedlex.data.admin.ch/eli/oc/2020/297)) |
+| [946.231.158.5](946.231.158.5%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Nicaragua.md) | Verordnung vom 24. Juni 2020 über Massnahmen gegenüber Nicaragua |  | 2020-06-24 | 2020-06-24 ([AS 2020 2563](https://fedlex.data.admin.ch/eli/oc/2020/470)) |
 | [946.231.169.4](946.231.169.4%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Somalia.md) | Verordnung vom 13. Mai 2009 über Massnahmen gegenüber Somalia |  | 2009-05-25 | 2016-03-04 ([AS 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
 | [946.231.169.9](946.231.169.9%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20Republik%20S%C3%BCdsudan.md) | Verordnung vom 12. August 2015 über Massnahmen gegenüber der Republik Südsudan |  | 2015-08-12 | 2018-12-14 ([AS 2018 4557](https://fedlex.data.admin.ch/eli/oc/2018/710)) |
 | [946.231.172.7](946.231.172.7%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Syrien.md) | Verordnung vom 8. Juni 2012 über Massnahmen gegenüber Syrien |  | 2012-06-09 | 2020-02-27 ([AS 2020 571](https://fedlex.data.admin.ch/eli/oc/2020/106)) |
