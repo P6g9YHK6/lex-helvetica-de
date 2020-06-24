@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [400.562](400.562%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6%20%28Berufsfachschulvereinbarung%2C%20BFSV%29.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung | Berufsfachschulvereinbarung, BFSV | 2007-08-13 | 2019-08-01 ([AG 2020/9-02](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1440/pdf_file)) |
 | [400.700](400.700%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1995-01-01 | 2017-01-01 ([AG 2007 Seiten 255-261](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1291/pdf_file)) |
 | [400.710](400.710%20Reglement%20der%20EDK%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%20Maturit%C3%A4tsausweisen%20%28MAR%29.md) | Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen | MAR | 1995-08-01 | 2018-08-01 |
+| [400.720](400.720%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Abschl%C3%BCsse%20von%20Fachmittelschulen.md) | Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen |  | 2020-06-25 | 2020-06-25 |
