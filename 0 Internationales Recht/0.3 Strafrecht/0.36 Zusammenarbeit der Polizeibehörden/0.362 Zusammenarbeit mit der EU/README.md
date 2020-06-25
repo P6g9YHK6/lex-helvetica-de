@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 78](https://img.shields.io/badge/Erlasse-78-A3261F)
+![Erlasse: 79](https://img.shields.io/badge/Erlasse-79-A3261F)
 
 ## Erlasse
 
@@ -86,3 +86,4 @@
 | [0.362.380.087](0.362.380.087%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%202017-2225%E2%80%A6%20%282018%29.md) | Notenaustausch vom 14. Februar 2018 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) 2017/2225 zur Änderung der Verordnung (EU) 2016/399 in Bezug auf die Nutzung des Einreise-/Ausreisesystems (EES) (Weiterentwicklung des Schengen-Besitzstands) |  | 2019-11-07 | 2019-11-07 ([AS 2020 1377](https://fedlex.data.admin.ch/eli/oc/2020/265)) |
 | [0.362.380.088](0.362.380.088%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%202017-2226%E2%80%A6%20%282018%29.md) | Notenaustausch vom 14. Februar 2018 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) 2017/2226 über ein Einreise-/Ausreisesystem (EES) und zur Änderung des Schengener Durchführungsübereinkommens sowie der Verordnungen (EG) Nr. 767/2008 und (EU) Nr. 1077/2011 (Weiterentwicklung des Schengen-Besitzstands) |  | 2019-11-07 | 2019-11-07 ([AS 2020 1379](https://fedlex.data.admin.ch/eli/oc/2020/266)) |
 | [0.362.380.089](0.362.380.089%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20delegierten%20Verordnung%E2%80%A6%20%282020%29.md) | Notenaustausch vom 23. Juni 2020 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der delegierten Verordnung (EU) 2020/446 zur Änderung von Anhang II der Verordnung (EU) Nr. 515/2014 zur Schaffung eines Instruments für die finanzielle Unterstützung für Aussengrenzen und Visa im Rahmen des Fonds für die innere Sicherheit (Weiterentwicklung des Schengen-Besitzstands) |  | 2020-06-23 | 2020-06-23 ([AS 2020 2879](https://fedlex.data.admin.ch/eli/oc/2020/526)) |
+| [0.362.380.090](0.362.380.090%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Durchf%C3%BChrungsverordnung%E2%80%A6%20%282020%29.md) | Notenaustausch vom 26. Juni 2020 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Durchführungsverordnung (EU) 2015/2403 zur Festlegung gemeinsamer Leitlinien über Deaktivierungsstandards und -techniken (Weiterentwicklung des Schengen-Besitzstands) |  | 2020-06-26 | 2020-06-26 ([AS 2020 2881](https://fedlex.data.admin.ch/eli/oc/2020/527)) |
