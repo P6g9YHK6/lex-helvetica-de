@@ -4,7 +4,7 @@ nr: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 short: "EG ZGB"
 link: "https://www.lexfind.ch/fe/de/tol/22160"
-version_date: "2019-03-26"
+version_date: "2020-07-01"
 type: "Gesetz"
 in_force_since: "2005-06-01"
 source_format: "pdf"
@@ -136,7 +136,7 @@ Der Bezirksrat ist zuständig für das Begehren um Vollziehung einer vom Schenkg
 
 § 42 a.<sup>61</sup>    [^v_polizei61-1] Die Polizei ist die zuständige Stelle im Sinne von Art. 28 b Abs. 4 ZGB<sup>20</sup>.
 
-<sup>2</sup> Liegt ein Fall häuslicher Gewalt im Sinne von § 2 des Gewaltschutzgesetzes vom 19. Juni 2006 (GSG)<sup>8</sup> vor, richtet sich das Verfahren nach diesem Gesetz.
+<sup>2</sup> Liegt ein Fall von häuslicher Gewalt oder Stalking im Sinne von § 2 des Gewaltschutzgesetzes vom 19. Juni 2006 (GSG)<sup>8</sup> vor, richtet sich das Verfahren nach diesem Gesetz.<sup>80</sup>
 
 <sup>3</sup> In den übrigen Fällen sind die §§ 3 Abs. 3, 4, 5 und 7 Abs. 1 GSG<sup>8</sup> sinngemäss anwendbar.
 
@@ -810,7 +810,9 @@ Durch Beschluss des Kantonsrates kann angeordnet werden, dass an Stelle der Bele
 
 <sup>1</sup> Schuldbrief und Gült werden durch den Grundbuchverwalter unterzeichnet (Art. 857 ZGB<sup>20</sup>).
 
-<sup>2</sup> Das Obergericht erlässt die näheren Vorschriften über die Art der Ausstellung, Prüfung und Unterzeichnung der Pfandtitel<sup>6</sup>. Es kann für die Kontrolle weitere Bestimmungen aufstellen.
+<sup>2</sup> Das Obergericht erlässt die näheren Vorschriften über die Art der Ausstellung, Prüfung und Unterzeichnung der Pfandtitel[^art_220-1]. Es kann für die Kontrolle weitere Bestimmungen aufstellen.
+
+[^art_220-1]: LS 252.
 
 ##### § 221.<sup>40</sup> <a id="art-221"></a>
 
@@ -941,7 +943,9 @@ Die schriftliche Form genügt für den Vertrag, der zwischen dem Enteigner und d
 
 ##### § 245. <a id="art-245"></a>
 
-Das Obergericht erlässt durch Verordnung<sup>5</sup> nähere Bestimmungen über das Beurkundungsverfahren, insbesondere bei Parteien, die nicht unterzeichnen können, sowie über die Form der Beurkundung und die Aufbewahrung der Urkunden. Es kann für bestimmte Beurkundungsgeschäfte abweichende Vorschriften aufstellen.
+Das Obergericht erlässt durch Verordnung[^art_245-1] nähere Bestimmungen über das Beurkundungsverfahren, insbesondere bei Parteien, die nicht unterzeichnen können, sowie über die Form der Beurkundung und die Aufbewahrung der Urkunden. Es kann für bestimmte Beurkundungsgeschäfte abweichende Vorschriften aufstellen.
+
+[^art_245-1]: LS 242.2.
 
 #### B. Beglaubigungen
 
@@ -1077,7 +1081,9 @@ Ist die Anlegung des Grundbuches für einen Grundbuchkreis vollendet, so wird di
 
 #### § 273. <a id="art-273"></a>
 
-Die nähern Vorschriften über die Einführung des Grundbuches, insbesondere auch über die Eintragung der Flurwege, werden, soweit deren Erlass Sache des Kantons ist, durch eine Verordnung des Obergerichts<sup>6</sup> festgestellt.
+Die nähern Vorschriften über die Einführung des Grundbuches, insbesondere auch über die Eintragung der Flurwege, werden, soweit deren Erlass Sache des Kantons ist, durch eine Verordnung des Obergerichts[^art_273-1] festgestellt.
+
+[^art_273-1]: LS 252.
 
 #### § 274. <a id="art-274"></a>
 
@@ -1124,10 +1130,6 @@ Dieses Gesetz tritt gleichzeitig mit dem Schweizerischen Zivilgesetzbuch<sup>20<
 (OS 67, 443, 466)
 
 Sind in der Schirmlade einer Vormundschaftsbehörde Wertpapiere hinterlegt, die der Sicherstellung des Vermögens einer Ehefrau gestützt auf Art. 205 Abs. 2 ZGB in der Fassung vom 10. Dezember 1907 dienen, fordert die KESB die Ehefrau unter Fristansetzung auf, eine Stelle zu bezeichnen, bei der die Wertpapiere hinterlegt werden können. Unterlässt die Ehefrau die Bezeichnung einer Hinterlegungsstelle, übergibt die KESB die Wertpapiere einer Filiale der Zürcher Kantonalbank zur Aufbewahrung auf Kosten der Ehefrau.
-
-<sup>5</sup> LS 242.2.
-
-<sup>6</sup> LS 252.
 
 <sup>7</sup> LS 252.1.
 
@@ -1280,3 +1282,5 @@ Sind in der Schirmlade einer Vormundschaftsbehörde Wertpapiere hinterlegt, die 
 <sup>78</sup> Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013- 04-19). In Kraft seit 1. Januar 2018.
 
 <sup>79</sup> Fassung gemäss Berichtigung vom 26. März 2019 (OS 74, 149). In Kraft seit 26. März 2019.
+
+<sup>80</sup> Fassung gemäss Gewaltschutzgesetz vom 13. Januar 2020 (OS 75, 301; ABl 2019- 03-22). In Kraft seit 1. Juli 2020.
