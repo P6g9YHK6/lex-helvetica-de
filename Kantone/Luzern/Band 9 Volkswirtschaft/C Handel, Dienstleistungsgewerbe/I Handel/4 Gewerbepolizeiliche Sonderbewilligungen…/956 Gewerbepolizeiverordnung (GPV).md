@@ -4,7 +4,7 @@ nr: "956"
 title: "Gewerbepolizeiverordnung"
 short: "GPV"
 link: "https://srl.lu.ch/app/de/texts_of_law/956"
-version_date: "2020-01-01"
+version_date: "2020-07-01"
 type: "Verordnung"
 adopted: "1995-04-04"
 in_force_since: "2005-04-01"
@@ -15,11 +15,11 @@ source_format: "lexwork"
 
 (GPV)
 
-vom 04.04.1995 (Stand 01.01.2020)
+vom 04.04.1995 (Stand 01.07.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 9a, 10 Absatz 3, 15 Absatz 2, 17 Absatz 2, 20a Absatz 3, 22 Absatz 2 und 29e Absatz 2 des Gewerbepolizeigesetzes vom 23. Januar 1995[^preamble-1],
+gestützt auf die §§ 9a und 20a Absatz 3 des Gewerbepolizeigesetzes vom 23. Januar 1995[^preamble-1],
 
 auf Antrag des Polizei- und Umweltschutzdepartementes,
 
@@ -93,129 +93,43 @@ beschliesst:
 
 <sup>2</sup> Im Rahmen der Filmerziehung kann das Bildungs- und Kulturdepartement für begleitete Schulklassen und Jugendgruppen Filme auch dann freigeben, wenn die Teilnehmerinnen und Teilnehmer das Zutrittsalter noch nicht erreicht haben.
 
-### 5 Spiellokale
+### 5
 
-#### § 4 Bewilligungsgesuch <a id="art-4"></a>
+#### § 4 … <a id="art-4"></a>
 
-<sup>1</sup> Das Bewilligungsgesuch muss enthalten
+#### § 5 … <a id="art-5"></a>
 
-- a. den Namen, das Geburtsdatum, die Adresse und den Heimatort der gesuchstellenden Person,
-- b. bei Kollektiv- und Kommanditgesellschaften sowie juristischen Personen die Namen, die Geburtsdaten, die Adressen und die Heimatorte der zur Vertretung befugten Personen,
-- c. Angaben über die Lage des Lokals,
-- d. Angaben über die Zahl und die Art der Geschicklichkeitsspielgeräte[^art_4-1] und
-- e. Angaben über die Organisation des Betriebs.
+#### § 6 … <a id="art-6"></a>
 
-<sup>2</sup> Dem Gesuch sind Pläne über die räumliche und technische Einrichtung beizulegen.
+#### § 7 … <a id="art-7"></a>
 
-[^art_4-1]: Gemäss Änderung vom 22. Februar 2005, in Kraft seit dem 1. April 2005 (G 2005 38), wurde in den §§ 4, 9 und 11 die Bezeichnung «Unterhaltungsgerät» durch «Geschicklichkeitsspielgerät» ersetzt.
+#### § 8 … <a id="art-8"></a>
 
-#### § 5 Lage und Zugang <a id="art-5"></a>
+#### § 9 … <a id="art-9"></a>
 
-<sup>1</sup> Spiellokale müssen
+#### § 10 … <a id="art-10"></a>
 
-- a. einen ungehinderten, direkten Zugang von aussen haben,
-- b. von anderen Räumen vollständig getrennt sein und
-- c. in der Regel im Erdgeschoss liegen.
+## 6
 
-#### § 6 Raummasse <a id="art-6"></a>
+### § 11 … <a id="art-11"></a>
 
-<sup>1</sup> Spiellokale müssen mindestens aufweisen
+### § 11a … <a id="art-11a"></a>
 
-- a. eine Grundfläche von 30 m² und
-- b. eine Raumhöhe von 2,40 m.
+### § 12 … <a id="art-12"></a>
 
-#### § 7 Belichtung und Lüftung <a id="art-7"></a>
+### § 13 … <a id="art-13"></a>
 
-<sup>1</sup> Die Fensterfläche von Spiellokalen muss mindestens 20 Prozent der Bodenfläche betragen.
+### 7
 
-<sup>2</sup> Die Fensterfläche für die natürliche Belüftung muss mindestens 5 Prozent der Bodenfläche betragen.
+#### § 14 … <a id="art-14"></a>
 
-<sup>3</sup> Zusätzlich zur natürlichen Belüftung sind mechanische Ventilationsanlagen für geführte Zu- und Abluft einzubauen, die den branchenüblichen Anforderungen entsprechen.
+#### § 15 … <a id="art-15"></a>
 
-#### § 8 Toiletten <a id="art-8"></a>
+#### § 16 … <a id="art-16"></a>
 
-<sup>1</sup> Jedes Spiellokal muss über eigene, leicht zugängliche Toilettenanlagen verfügen.
+#### § 17 … <a id="art-17"></a>
 
-<sup>2</sup> Für Männer und Frauen sind getrennte Toiletten einzurichten.
-
-#### § 9 Anordnung der Geschicklichkeitsspielgeräte <a id="art-9"></a>
-
-<sup>1</sup> Die Geschicklichkeitsspielgeräte sind so anzuordnen, dass sich die Spielenden nicht gegenseitig behindern oder belästigen.
-
-<sup>2</sup> Der Eingang zum Spiellokal, der Zugang zu den Toiletten, die Belichtung und die Lüftung dürfen nicht beeinträchtigt werden.
-
-#### § 10 Ausnahme <a id="art-10"></a>
-
-<sup>1</sup> Die Luzerner Polizei kann im Einzelfall Abweichungen von den §§ 5–9 zulassen, wenn besondere Umstände vorliegen.
-
-## 6 Geschicklichkeitsspielgeräte
-
-### § 11 Bewilligungsgesuch <a id="art-11"></a>
-
-<sup>1</sup> Das Bewilligungsgesuch muss enthalten
-
-- a. den Namen, das Geburtsdatum, die Adresse und den Heimatort der gesuchstellenden Person,
-- b. bei Kollektiv- und Kommanditgesellschaften sowie juristischen Personen die Namen, die Geburtsdaten, die Adressen und die Heimatorte der zur Vertretung befugten Personen,
-- c. Angaben über den Standort des Geschicklichkeitsspielgeräts,
-- d. den Namen und die Adresse der über den Standort verfügungsberechtigten Person und
-- e. Angaben über die Art des Geschicklichkeitsspielgeräts.
-
-### § 11a Ausnahmen von der Bewilligungs- und der Steuerpflicht <a id="art-11a"></a>
-
-<sup>1</sup> Von der Bewilligungs- und der Steuerpflicht nach dem Gewerbepolizeigesetz vom 23. Januar 1995[^art_11a-1] sind befreit:
-
-- a. Tischfussballgeräte,
-- b. Billardtische,
-- c. Wurfspielgeräte,
-- d. Kegel- und Bowlingbahnen und
-- e. Kinderspielgeräte.
-
-[^art_11a-1]: SRL Nr. [955](https://srl.lu.ch/data/955/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-### § 12 Betrieb von Geldspielgeräten <a id="art-12"></a>
-
-<sup>1</sup> In Betrieben mit einer Wirtschaftsbewilligung gemäss § 6 Absatz 1a–c des Gastgewerbegesetzes vom 15. September 1997[^art_12-1] ist ein Geldspielgerät, in Spiellokalen sind höchstens fünf Geldspielgeräte gestattet.
-
-<sup>2</sup> Der Einsatz pro Spiel darf zwei Franken und der Gewinn das 25fache des Einsatzes nicht übersteigen.
-
-<sup>3</sup> Die Vernetzung von mehreren Geldspielgeräten ist verboten.
-
-[^art_12-1]: SRL Nr. [980](https://srl.lu.ch/data/980/de)
-
-### § 13 Erneuerung der Bewilligung <a id="art-13"></a>
-
-<sup>1</sup> Die Bewilligung für ein neues Kalenderjahr wird durch Zustellen der neuen Kontrollmarke erteilt.
-
-### 7 Sondersteuern
-
-#### § 14 Steueransätze <a id="art-14"></a>
-
-<sup>1</sup> Die Sondersteuern nach § 22 Absatz 2 des Gewerbepolizeigesetzes werden wie folgt festgesetzt:
-
-- a. für das Betreiben eines Spiellokals mit Geschicklichkeitsspielgeräten:
-  - 1. bei einer Nettobetriebsfläche von 30–50 m²: pro Jahr Fr. 2000.–
-  - 2. bei einer Nettobetriebsfläche von mehr als 50–80 m²: pro Jahr Fr. 2500.–
-  - 3. bei einer Nettobetriebsfläche von mehr als 80 m²: pro Jahr Fr. 3000.–
-- b. für das Betreiben eines Geldspielgerätes in Betrieben mit einer Wirtschaftsbewilligung gemäss § 6 Absatz 1a–c Gastgewerbegesetz und in Spiellokalen: pro Jahr Fr. 1000.–
-- c. für das Betreiben eines Unterhaltungsspielgerätes: pro Jahr Fr. 500.–
-
-#### § 15 Steuerperiode <a id="art-15"></a>
-
-<sup>1</sup> Die Steuern werden für das Kalenderjahr erhoben.
-
-<sup>2</sup> Wird ein Spiellokal oder ein Gerät während des Kalenderjahrs in oder ausser Betrieb genommen, werden die Steuern anteilmässig erhoben, wobei ein angebrochener Monat voll berechnet wird.
-
-#### § 16 Rechnungsstellung <a id="art-16"></a>
-
-<sup>1</sup> Die Rechnung wird zu Beginn der Steuerperiode gestellt.
-
-#### § 17 Fälligkeit <a id="art-17"></a>
-
-<sup>1</sup> Rechnungen sind innert 30 Tagen zu bezahlen.
-
-#### § 18 Rückerstattung <a id="art-18"></a>
-
-<sup>1</sup> Erlischt eine Bewilligung während einer Steuerperiode, wird die Steuer für die restlichen vollen Monate gutgeschrieben oder auf Gesuch zurückerstattet.
+#### § 18 … <a id="art-18"></a>
 
 ## 7a Sexgewerbe
 
@@ -332,3 +246,23 @@ G 1995 94
 | 19.11.2019 | 01.01.2020 | § 18e | eingefügt | G 2019-054 |
 | 19.11.2019 | 01.01.2020 | § 18f | eingefügt | G 2019-054 |
 | 19.11.2019 | 01.01.2020 | § 18g | eingefügt | G 2019-054 |
+| 19.05.2020 | 01.07.2020 | Ingress | geändert | G 2020-041 |
+| 19.05.2020 | 01.07.2020 | Titel 5 | aufgehoben | G 2020-041 |
+| 19.05.2020 | 01.07.2020 | § 4 | aufgehoben | G 2020-041 |
+| 19.05.2020 | 01.07.2020 | § 5 | aufgehoben | G 2020-041 |
+| 19.05.2020 | 01.07.2020 | § 6 | aufgehoben | G 2020-041 |
+| 19.05.2020 | 01.07.2020 | § 7 | aufgehoben | G 2020-041 |
+| 19.05.2020 | 01.07.2020 | § 8 | aufgehoben | G 2020-041 |
+| 19.05.2020 | 01.07.2020 | § 9 | aufgehoben | G 2020-041 |
+| 19.05.2020 | 01.07.2020 | § 10 | aufgehoben | G 2020-041 |
+| 19.05.2020 | 01.07.2020 | Titel 6 | aufgehoben | G 2020-041 |
+| 19.05.2020 | 01.07.2020 | § 11 | aufgehoben | G 2020-041 |
+| 19.05.2020 | 01.07.2020 | § 11a | aufgehoben | G 2020-041 |
+| 19.05.2020 | 01.07.2020 | § 12 | aufgehoben | G 2020-041 |
+| 19.05.2020 | 01.07.2020 | § 13 | aufgehoben | G 2020-041 |
+| 19.05.2020 | 01.07.2020 | Titel 7 | aufgehoben | G 2020-041 |
+| 19.05.2020 | 01.07.2020 | § 14 | aufgehoben | G 2020-041 |
+| 19.05.2020 | 01.07.2020 | § 15 | aufgehoben | G 2020-041 |
+| 19.05.2020 | 01.07.2020 | § 16 | aufgehoben | G 2020-041 |
+| 19.05.2020 | 01.07.2020 | § 17 | aufgehoben | G 2020-041 |
+| 19.05.2020 | 01.07.2020 | § 18 | aufgehoben | G 2020-041 |
