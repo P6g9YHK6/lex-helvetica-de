@@ -4,7 +4,7 @@ nr: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 short: "EG ZGB"
 link: "https://www.lexfind.ch/fe/de/tol/22160"
-version_date: "2019-03-26"
+version_date: "2020-07-01"
 type: "Gesetz"
 in_force_since: "2005-06-01"
 source_format: "pdf"
@@ -136,7 +136,7 @@ Der Bezirksrat ist zuständig für das Begehren um Vollziehung einer vom Schenkg
 
 <sup>1</sup> Die Polizei ist die zuständige Stelle im Sinne von Art. 28 b Abs. 4 ZGB[^n20].
 
-<sup>2</sup> Liegt ein Fall häuslicher Gewalt im Sinne von § 2 des Gewaltschutzgesetzes vom 19. Juni 2006 (GSG)[^n8] vor, richtet sich das Verfahren nach diesem Gesetz.
+<sup>2</sup> Liegt ein Fall von häuslicher Gewalt oder Stalking im Sinne von § 2 des Gewaltschutzgesetzes vom 19. Juni 2006 (GSG)[^n8] vor, richtet sich das Verfahren nach diesem Gesetz.[^n80]
 
 <sup>3</sup> In den übrigen Fällen sind die §§ 3 Abs. 3, 4, 5 und 7 Abs. 1 GSG[^n8] sinngemäss anwendbar.
 
@@ -1117,9 +1117,7 @@ Sind in der Schirmlade einer Vormundschaftsbehörde Wertpapiere hinterlegt, die 
 [^n2]: LS 211.1.
 [^n3]: LS 232.3.
 [^n4]: LS 242.
-
 [^n5]: LS 242.2.
-
 [^n6]: LS 252.
 
 [^n7]: LS 252.1.
@@ -1267,3 +1265,5 @@ Sind in der Schirmlade einer Vormundschaftsbehörde Wertpapiere hinterlegt, die 
 [^n78]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013- 04-19). In Kraft seit 1. Januar 2018.
 
 [^n79]: Fassung gemäss Berichtigung vom 26. März 2019 (OS 74, 149). In Kraft seit 26. März 2019.
+
+[^n80]: Fassung gemäss Gewaltschutzgesetz vom 13. Januar 2020 (OS 75, 301; ABl 2019- 03-22). In Kraft seit 1. Juli 2020.
