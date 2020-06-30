@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -17,7 +17,6 @@
 | [140.14](140.14%20Verordnung%20betreffend%20Pflichtenheft%20des%20Planungs-%20und%20Strategieausschusses.md) | Verordnung betreffend Pflichtenheft des Planungs- und Strategieausschusses |  | 2011-01-01 | 2018-01-01 ([BL 2017.086](https://bl.clex.ch/api/de/change_documents/file_dictionaries/422/pdf_file)) |
 | [140.15](140.15%20Verordnung%20zum%20Projekt-%20und%20Projektportfolio-Management%20%28VPPM%29.md) | Verordnung zum Projekt- und Projektportfolio-Management | VPPM | 2012-11-01 | 2019-11-01 ([BL 2019.057](https://bl.clex.ch/api/de/change_documents/file_dictionaries/583/pdf_file)) |
 | [140.16](140.16%20Verordnung%20%C3%BCber%20das%20Risikomanagement.md) | Verordnung über das Risikomanagement |  | 2014-02-01 | 2018-01-01 ([BL 2017.086](https://bl.clex.ch/api/de/change_documents/file_dictionaries/422/pdf_file)) |
-| [140.17](140.17%20Verordnung%20betreffend%20Pflichtenheft%20des%20Controller%20Forums.md) | Verordnung betreffend Pflichtenheft des Controller Forums |  | 2016-12-01 | 2016-12-01 |
 | [140.21](140.21%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeitsordnung%20f%C3%BCr%20die%20Unterzeichnung%20von%20Anweisungen.md) | Verordnung über die Zuständigkeitsordnung für die Unterzeichnung von Anweisungen |  | 1997-01-01 | 2018-01-01 ([BL 2017.086](https://bl.clex.ch/api/de/change_documents/file_dictionaries/422/pdf_file)) |
 | [140.25](140.25%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20f%C3%BCr%20die%20Genehmigung%20von%20Gemeindenormen.md) | Verordnung über die Zuständigkeit für die Genehmigung von Gemeindenormen |  | 2003-10-15 | 2018-01-01 ([BL 2017.055](https://bl.clex.ch/api/de/change_documents/file_dictionaries/394/pdf_file)) |
 | [140.31](140.31%20Verordnung%20%C3%BCber%20das%20Mitberichtsverfahren%20und%20das%20Vernehmlassungsverfahren.md) | Verordnung über das Mitberichtsverfahren und das Vernehmlassungsverfahren |  | 2006-07-01 | 2019-01-01 ([BL 2018.084](https://bl.clex.ch/api/de/change_documents/file_dictionaries/506/pdf_file)) |
