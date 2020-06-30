@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [742.100](742.100%20Bundesgesetz%20betreffend%20das%20Konzept%20BAHN%202000.md) | Bundesgesetz vom 19. Dezember 1986 betreffend das Konzept BAHN 2000 |  | 1987-12-06 | 2009-09-01 ([AS 2009 4219](https://fedlex.data.admin.ch/eli/oc/2009/513)) |
-| [742.101](742.101%20Eisenbahngesetz%20%28EBG%29.md) | Eisenbahngesetz vom 20. Dezember 1957 (EBG) | EBG | 1958-07-01 | 2018-01-01 ([AS 2017 5205](https://fedlex.data.admin.ch/eli/oc/2017/573)) |
+| [742.101](742.101%20Eisenbahngesetz%20%28EBG%29.md) | Eisenbahngesetz vom 20. Dezember 1957 (EBG) | EBG | 1958-07-01 | 2020-07-01 ([AS 2020 1889](https://fedlex.data.admin.ch/eli/oc/2020/393)) |
 | [742.101.4](742.101.4%20Gesch%C3%A4ftsreglement%20der%20Schiedskommission%20im%20Eisenbahnverkehr.md) | Geschäftsreglement vom 14. Juni 2013 der Schiedskommission im Eisenbahnverkehr |  | 2013-07-01 | 2013-07-01 ([AS 2013 1911](https://fedlex.data.admin.ch/eli/oc/2013/411)) |
 | [742.102](742.102%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20und%20Abgaben%20des%20Bundesamtes%20f%C3%BCr%20Verkehr%20%28Geb%C3%BChrenverordnung%20BAV%2C%20GebV-BAV%29.md) | Verordnung über die Gebühren und Abgaben des Bundesamtes für Verkehr (Gebührenverordnung BAV, GebV-BAV) | GebV-BAV | 1999-01-01 | 2018-01-01 ([AS 2017 5197](https://fedlex.data.admin.ch/eli/oc/2017/571)) |
 | [742.104](742.104%20Bundesgesetz%20%C3%BCber%20den%20Bau%20der%20schweizerischen%20Eisenbahn-Alpentransversale%20%28Alpentransit-Gesetz%2C%20AtraG%29.md) | Bundesgesetz vom 4. Oktober 1991 über den Bau der schweizerischen Eisenbahn-Alpentransversale (Alpentransit-Gesetz, AtraG) | AtraG | 1992-12-01 | 2019-12-01 ([AS 2019 2341](https://fedlex.data.admin.ch/eli/oc/2019/439)) |
