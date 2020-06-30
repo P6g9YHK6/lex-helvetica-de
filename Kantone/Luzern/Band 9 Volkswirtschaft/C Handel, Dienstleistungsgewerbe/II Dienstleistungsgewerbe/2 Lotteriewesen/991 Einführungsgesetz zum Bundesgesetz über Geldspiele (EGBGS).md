@@ -4,222 +4,146 @@ nr: "991"
 title: "Einführungsgesetz zum Bundesgesetz über Geldspiele"
 short: "EGBGS"
 link: "https://srl.lu.ch/app/de/texts_of_law/991"
-version_date: "2014-07-01"
+version_date: "2020-07-01"
 type: "Gesetz"
 adopted: "2019-12-02"
 in_force_since: "1986-10-01"
 source_format: "lexwork"
 ---
 
-# Gesetz über die Lotterien, die gewerbsmässigen Wetten und den gewerbsmässigen Handel mit Prämienlosen
+# Einführungsgesetz zum Bundesgesetz über Geldspiele
 
-(Lotteriegesetz)
+(EGBGS)
 
-vom 12.05.1986 (Stand 01.07.2014)
+vom 02.12.2019 (Stand 01.07.2020)
 
-Der Grosse Rat des Kantons Luzern,
+Der Kantonsrat des Kantons Luzern,
 
-gestützt auf die Art. 2 Abs. 2 und 5, 15, 16, 28 Abs. 1 und 34 des Bundesgesetzes betreffend die Lotterien und die gewerbsmässigen Wetten vom 8. Juni 1923[^preamble-1],
+gestützt auf die Artikel 28, 41 Absatz 1, 122 Absatz 1 und 127 des Bundesgesetzes über Geldspiele (Geldspielgesetz, BGS) vom 29. September 2017[^preamble-1],
 
-nach Einsicht in die Botschaft des Regierungsrates vom 11. Juni 1985[^preamble-2],
+nach Einsicht in die Botschaft des Regierungsrates vom 14. Juni 2019[^preamble-2],
 
 beschliesst:
 
 [^preamble-1]: SR [935.51](https://db.clex.ch/link/Bund/935.51/de)
-[^preamble-2]: GR 1985 595
+[^preamble-2]: B 174-2019
 
-## 1 Lotterien nach kantonalem Recht
+## 1 Allgemeine Bestimmungen
 
-### § 1 Begriff <a id="art-1"></a>
+### § 1 Zweck <a id="art-1"></a>
 
-<sup>1</sup> Lotterien nach kantonalem Recht sind Tombolas, Lottos, Preisraten und Glücksbriefe. Sie werden bei einem Unterhaltungsanlass veranstaltet. Die Ausgabe der Lose, Karten oder Glücksbriefe, die Losziehung und die Ausrichtung der Gewinne erfolgen in unmittelbarem Zusammenhang mit dem Unterhaltungsanlass. Die Gewinne bestehen nicht in Geld.
+<sup>1</sup> Das Gesetz stellt den Vollzug des Bundesgesetzes über Geldspiele (Geldspielgesetz, BGS) vom 29. September 2017[^art_1-1] sicher. Es regelt die Zulässigkeit von Gross- und Kleinspielen, die Bewilligung von Kleinspielen, die Aufsicht über die Kleinspiele, die zu entrichtenden Abgaben sowie die Verwendung der Reingewinne von Grossspielen.
 
-### § 2 Bewilligungspflicht <a id="art-2"></a>
+[^art_1-1]: SR [935.51](https://db.clex.ch/link/Bund/935.51/de)
 
-<sup>1</sup> Lottos dürfen nur mit einer Bewilligung der zuständigen Behörde durchgeführt werden.
+### § 2 Zuständigkeiten <a id="art-2"></a>
 
-<sup>2</sup> Tombolas, Preisraten und Glücksbriefe sind bewilligungsfrei.
+<sup>1</sup> Der Regierungsrat bezeichnet die zuständigen Behörden für
 
-### § 3 Voraussetzungen der Bewilligung <a id="art-3"></a>
+- a. die Bewilligung von Kleinspielen,
+- b. die Aufsicht über die Kleinspiele,
+- c. die Gewährung von Beiträgen aus den Reingewinnen von Grossspielen,
+- d. die Erhebung von Abgaben,
+- e. Massnahmen zur Prävention von exzessivem Geldspiel,
+- f. Beratungs- und Behandlungsangebote für spielsuchtgefährdete und spielsüchtige Personen.
 
-<sup>1</sup> Die Bewilligung für die Durchführung eines Lottos setzt voraus, dass
+## 2 Bewilligungen
 
-- a. der Veranstalter ein Verein, eine Genossenschaft, eine Stiftung des privaten Rechts oder eine öffentlich-rechtliche Körperschaft oder Anstalt ist,
-- b. der Ertrag für einen wohltätigen oder gemeinnützigen Zweck bestimmt ist,
-- c. die Gewinnsumme mindestens 40% der Plansumme beträgt.
+### § 3 Zulässigkeit von Spielen <a id="art-3"></a>
 
-### § 4 Festsetzung der Plansumme und der Kaufpreise <a id="art-4"></a>
+<sup>1</sup> Im Kanton Luzern sind alle im Geldspielgesetz vorgesehenen Gross- und Kleinspiele zulässig.
 
-<sup>1</sup> Die Plansumme (Gesamtbetrag der Kaufpreise aller Karten) und die Kaufpreise der einzelnen Karten werden von der zuständigen Behörde festgesetzt.
+<sup>2</sup> Der Regierungsrat kann die Zahl der maximal zulässigen Geschicklichkeitsspielautomaten in Spiellokalen über die Vorgaben des Bundesrechts hinaus beschränken.
 
-### § 5 Abgabe <a id="art-5"></a>
+### § 4 Kleinlotterien an einem Unterhaltungsanlass <a id="art-4"></a>
 
-<sup>1</sup> Vom Veranstalter wird eine Abgabe erhoben. Sie beträgt 5 bis 10% der Lottoeinsätze. Innerhalb dieses Rahmens werden die Abgaben vom Regierungsrat nach Massgabe der Lottoeinsätze in der Verordnung festgelegt.
+<sup>1</sup> Kleinlotterien an einem Unterhaltungsanlass sind bewilligungspflichtig.
 
-## 2 Lotterien nach eidgenössischem Recht
+<sup>2</sup> Der Regierungsrat regelt das Verfahren und legt die Bewilligungsvoraussetzungen fest. Er kann bestimmte Spielarten von der Bewilligungspflicht ausnehmen.
 
-### 2.1 Bewilligungen
+## 3 Verwendung der Reingewinne von Grossspielen
 
-#### § 6 Bewilligungspflicht <a id="art-6"></a>
+### § 5 Verwendungszweck <a id="art-5"></a>
 
-<sup>1</sup> Lotterien nach eidgenössischem Recht dürfen nur mit einer Bewilligung der zuständigen Behörde durchgeführt werden.
-
-#### § 7 Voraussetzungen der Bewilligung <a id="art-7"></a>
-
-<sup>1</sup> Die Bewilligung zur Ausgabe einer Lotterie nach Art. 5 Abs. 1 des Bundesgesetzes betreffend die Lotterien und die gewerbsmässigen Wetten vom 8. Juni 1923[^art_7-1] setzt voraus, dass
-
-- a. der Veranstalter ein Verein, eine Genossenschaft, eine Stiftung des privaten Rechts oder eine öffentlich-rechtliche Körperschaft oder Anstalt ist,
-- b. die Gewinnsumme mindestens 50% der Plansumme beträgt.
-
-[^art_7-1]: SR [935.51](https://db.clex.ch/link/Bund/935.51/de); Art. 5 Abs. 1 des Bundesgesetzes lautet: «Lotterien, die einem gemeinnützigen oder wohltätigen Zwecke dienen, können für das Gebiet des Ausgabekantons von der zuständigen kantonalen Behörde bewilligt werden.»
-
-#### § 8 … <a id="art-8"></a>
-
-### 2.2 Verwendung der Lotteriegelder
-
-#### § 8a Allgemeines <a id="art-8a"></a>
-
-<sup>1</sup> Lotteriegelder setzen sich zusammen aus den Reinertragsanteilen der Lotterien, der Wetten und des Schweizer Zahlenlottos.
-
-<sup>2</sup> Es besteht kein Rechtsanspruch auf die Ausrichtung von Beiträgen aus Lotteriegeldern.
-
-#### § 8b Verwendungszweck <a id="art-8b"></a>
-
-<sup>1</sup> Die Verwendung von Lotteriegeldern zur Erfüllung öffentlich-rechtlicher gesetzlicher Verpflichtungen von Gemeinwesen oder von Privaten ist ausgeschlossen.
-
-<sup>2</sup> Die Verwendung von Lotteriegeldern für Vorhaben, die nach der Gesetzgebung aus ordentlichen Mitteln eines Gemeinwesens unterstützt werden können, ist zulässig, soweit das Gesetz das Gemeinwesen nicht zur Übernahme der Kosten verpflichtet.
-
-<sup>3</sup> Lotteriegelder müssen für Vorhaben, die im öffentlichen Interesse liegen und nicht kommerziellen Zwecken dienen, eingesetzt werden.
-
-<sup>4</sup> Beiträge können insbesondere gesprochen werden für
+<sup>1</sup> Reingewinne aus Grossspielen sind für gemeinnützige Zwecke zu verwenden, insbesondere für:
 
 - a. kulturelle Belange,
 - b. sportliche Belange,
-- c. Projekte der ausserschulischen Jugendförderung und der Elternbildung,
+- c. Belange der ausserschulischen Kinder- und Jugendförderung und der Elternbildung,
 - d. Projekte der Denkmalpflege,
 - e. den Natur- und Landschaftsschutz sowie den Umweltschutz,
 - f. wissenschaftliche, gemeinnützige und soziale Projekte und Institutionen von allgemeinem Interesse,
 - g. Katastrophenhilfe, humanitäre Hilfe und Projekte der Entwicklungszusammenarbeit,
 - h. Projekte der Berglandwirtschaft und der Förderung von Randregionen.
 
-<sup>5</sup> Die Mittel aus der interkantonal vereinbarten Spielsuchtabgabe werden vollumfänglich für Präventions- und Spielsuchtbekämpfungsmassnahmen eingesetzt.
+<sup>2</sup> Die Verwendung der Reingewinne zur Erfüllung öffentlich-rechtlicher gesetzlicher Verpflichtungen ist ausgeschlossen.
 
-<sup>6</sup> Der Regierungsrat regelt das Nähere. Für Beiträge für sportliche Belange gilt das Gesetz über die Förderung von Sport und Bewegung (Kantonales Sportförderungsgesetz) vom 9. Dezember 2013[^art_8b-1].
+<sup>3</sup> Die Verwendung der Reingewinne für Vorhaben, die nach der Gesetzgebung aus ordentlichen Mitteln eines Gemeinwesens unterstützt werden können, ist zulässig, soweit das Gesetz das Gemeinwesen nicht zur Übernahme der Kosten verpflichtet.
 
-[^art_8b-1]: SRL Nr. [804a](https://srl.lu.ch/data/804a/de)
+### § 6 Grundsätze für die Gewährung von Beiträgen <a id="art-6"></a>
 
-#### § 8c Grundsätze für die Ausrichtung von Beiträgen <a id="art-8c"></a>
+<sup>1</sup> Beiträge werden in der Regel gewährt für:
 
-<sup>1</sup> Beiträge aus den Lotteriegeldern werden in der Regel nur ausgerichtet
+- a. Vorhaben im Kanton Luzern oder mit einem Bezug zum Kanton Luzern,
+- b. Vorhaben, die für den Kanton Luzern, für die Region Zentralschweiz oder die ganze Schweiz von erheblicher Bedeutung sind,
+- c. Personen, die ihren Wohnsitz im Kanton Luzern haben oder sinngemäss die Kriterien gemäss Unterabsatz a oder b erfüllen.
 
-- a. an Vorhaben im Kanton Luzern oder mit einem Bezug zum Kanton Luzern,
-- b. an Vorhaben, die für den Kanton Luzern, die Region Zentralschweiz oder gesamtschweizerisch von erheblicher Bedeutung sind.
+<sup>2</sup> Die Ausrichtung eines Beitrages wird in der Regel von einer möglichst breit abgestützten Finanzierung und angemessenen Eigenleistungen abhängig gemacht.
 
-<sup>2</sup> Die Ausrichtung eines Beitrags wird in der Regel von einer möglichst breit abgestützten Finanzierung und angemessenen Eigenleistungen abhängig gemacht.
+<sup>3</sup> In Einzelfällen können auch Darlehen gewährt werden.
 
-<sup>3</sup> Werden die Beiträge an bestimmte Personen ausgerichtet, müssen diese in der Regel ihren Wohnsitz im Kanton Luzern haben.
+<sup>4</sup> Es besteht kein Rechtsanspruch auf die Ausrichtung von Beiträgen.
 
-<sup>4</sup> In Einzelfällen können auch Darlehen gewährt werden.
+### § 7 Verfahren <a id="art-7"></a>
 
-#### § 8d Verteilung <a id="art-8d"></a>
+<sup>1</sup> Der Regierungsrat regelt das Verfahren und legt die weiteren Kriterien für die Gewährung der Beiträge fest.
 
-<sup>1</sup> Der Regierungsrat bestimmt die zuständige Behörde und regelt das Verfahren zur Behandlung der Beitragsgesuche.
+<sup>2</sup> Für Beiträge für sportliche Belange gilt zudem das Gesetz über die Förderung von Sport und Bewegung (Kantonales Sportförderungsgesetz) vom 9. Dezember 2013[^art_7-1], für Beiträge für Kultur das Kulturförderungsgesetz vom 13. September 1994[^art_7-2].
 
-<sup>2</sup> Die zuständige Behörde entscheidet über die Verteilung der Lotteriegelder.
+[^art_7-1]: SRL Nr. [804a](https://srl.lu.ch/data/804a/de)
+[^art_7-2]: SRL Nr. [402](https://srl.lu.ch/data/402/de)
 
-#### § 8e Kürzung, Verweigerung oder Rückforderung von Beiträgen <a id="art-8e"></a>
+### § 8 Kürzung, Verweigerung oder Rückforderung von Beiträgen <a id="art-8"></a>
 
-<sup>1</sup> Werden Vorschriften dieses Gesetzes oder der dazugehörigen Verordnungen missachtet, Beiträge zu Unrecht beansprucht oder unterstützte Projekte zweckentfremdet oder zerstört, können Beitragsleistungen gekürzt, verweigert oder zurückverlangt werden.
+<sup>1</sup> Werden Vorschriften dieses Gesetzes oder der Verordnungen missachtet, Beiträge zu Unrecht beansprucht oder unterstützte Projekte zweckentfremdet oder zerstört, können Beitragsleistungen gekürzt, verweigert oder zurückverlangt werden.
 
 <sup>2</sup> Die strafrechtliche Ahndung bleibt vorbehalten.
 
-#### § 8f Information der Öffentlichkeit <a id="art-8f"></a>
+### § 9 Aufsicht über die Gewährung von Beiträgen <a id="art-9"></a>
 
-<sup>1</sup> Die für die Verteilung zuständigen Behörden veröffentlichen jährlich einen Bericht mit folgenden Angaben:
+<sup>1</sup> Die Finanzkontrolle prüft die Einhaltung der rechtlichen Vorgaben betreffend die Verteilung und Verwendung der Beiträge.
 
-- a. den Namen der aus den Fonds Begünstigten,
-- b. der Art der unterstützten Projekte,
-- c. der Rechnung der Fonds.
+## 4 Abgaben
 
-## 3 Gewerbsmässige Wetten
+### § 10 Sondersteuer auf Geschicklichkeitsspielautomaten <a id="art-10"></a>
 
-### § 9 Begriff <a id="art-9"></a>
+<sup>1</sup> Für den Betrieb bewilligungspflichtiger Geschicklichkeitsspielautomaten ist eine Sondersteuer zu entrichten.
 
-<sup>1</sup> Gewerbsmässige Wetten nach kantonalem Recht sind die gewerbsmässige Vermittlung und Eingehung von Wetten am Totalisator bei Pferderennen, Fussballspielen und ähnlichen Veranstaltungen.
+<sup>2</sup> Der Regierungsrat legt die Steuer innerhalb folgender Grenzen fest, wobei er insbesondere die Art des Automaten sowie den jeweiligen mutmasslichen Umsatz berücksichtigt:
 
-### § 10 Bewilligungspflicht <a id="art-10"></a>
+- a. 500 bis 2000 Franken pro Jahr für das Betreiben eines Automaten mit Geldgewinn,
+- b. 200 bis 1000 Franken pro Jahr für das Betreiben eines Automaten mit geringem Einsatz und Sachgewinn.
 
-<sup>1</sup> Gewerbsmässige Wetten nach kantonalem Recht, die im Kanton Luzern abgeschlossen werden, bedürfen einer Bewilligung der zuständigen Behörde.
+<sup>3</sup> Die Veranlagung erfolgt gestützt auf die Angaben der interkantonalen Aufsichts- und Vollzugsbehörde. Die Veranstalterinnen und Veranstalter haben der kantonalen Behörde die für die Veranlagung notwendigen Auskünfte zu erteilen.
 
-### § 11 Voraussetzung der Bewilligung <a id="art-11"></a>
+### § 11 Spielbankenabgabe <a id="art-11"></a>
 
-<sup>1</sup> Die Bewilligung zur Vermittlung und Eingehung von Wetten setzt voraus, dass die Summe der Gewinne mindestens 65% des Gesamtbetrages der Wetteinsätze beträgt.
+<sup>1</sup> Für Spielbanken mit Konzession B wird eine Abgabe in der Höhe von 40 Prozent des Gesamttotals der eidgenössischen Spielbankenabgabe erhoben, welche dem Bund auf dem Bruttospielertrag zusteht und auch allfällige Nach- und Strafsteuern umfasst.
 
-### § 12 Festsetzung der Kaufpreise <a id="art-12"></a>
+<sup>2</sup> Der Regierungsrat regelt das Verfahren für die Veranlagung und den Bezug der Abgabe.
 
-<sup>1</sup> Die Kaufpreise der Wettscheine werden durch die zuständige Behörde festgesetzt.
+<sup>3</sup> Er kann die Veranlagung und den Bezug der Abgabe der eidgenössischen Spielbankenkommission übertragen.
 
-### § 13 Abgabe <a id="art-13"></a>
+### § 12 Gebühren <a id="art-12"></a>
 
-<sup>1</sup> Vom Veranstalter wird eine Abgabe von 4% des Gesamtbetrages der Wetteinsätze erhoben.
+<sup>1</sup> Die Gebühren für Entscheide nach diesem Gesetz richten sich nach dem Gebührengesetz (GebG) vom 14. September 1993[^art_12-1].
 
-## 4 Gewerbsmässiger Handel mit Prämienlosen
+[^art_12-1]: SRL Nr. [680](https://srl.lu.ch/data/680/de)
 
-### § 14 Bewilligungspflicht <a id="art-14"></a>
+## 5 Übergangsbestimmungen
 
-<sup>1</sup> Der gewerbsmässige Handel mit Prämienlosen darf nur mit Bewilligung der zuständigen Behörde ausgeführt werden.
+### § 13 <a id="art-13"></a>
 
-### § 15 Voraussetzungen der Bewilligung <a id="art-15"></a>
+<sup>1</sup> Hängige Gesuche um Bewilligung von Kleinspielen und um Gewährung von Beiträgen werden nach Inkrafttreten dieses Gesetzes nach neuem Recht beurteilt.
 
-<sup>1</sup> Die Bewilligung zum gewerbsmässigen Handel mit Prämienlosen wird an die Voraussetzungen des Art. 28 Abs. 2 des Bundesgesetzes betreffend die Lotterien und die gewerbsmässigen Wetten vom 8. Juni 1923[^art_15-1] geknüpft. Es ist zudem eine angemessene Sicherheit zu leisten.
-
-[^art_15-1]: SR [935.51](https://db.clex.ch/link/Bund/935.51/de); Art. 28 Abs. 2 des Bundesgesetzes lautet: «Die Bewilligung hat auf eine bestimmte Person oder Firma zu lauten, die im Kanton niedergelassen und im Handelsregister eingetragen sein muss. Die Kantone können die Erteilung der Bewilligung an bestimmte Bedingungen knüpfen, namentlich an die Leistung einer angemessenen Kaution und an die Bezahlung einer jährlichen Konzessionsgebühr.»
-
-### § 16 Abgabe <a id="art-16"></a>
-
-<sup>1</sup> Die Prämienloshändler haben eine jährliche Abgabe von 3% des Umsatzes zu entrichten.
-
-### § 17 Veröffentlichung <a id="art-17"></a>
-
-<sup>1</sup> Die Bewilligungen sind im Kantonsblatt zu veröffentlichen.
-
-## 5 Strafen und Massnahmen
-
-### § 18 Strafen und Massnahmen <a id="art-18"></a>
-
-<sup>1</sup> Wer ohne Bewilligung ein Lotto durchführt oder gewerbsmässige Wetten nach kantonalem Recht vermittelt oder eingeht, wird mit Busse bestraft.
-
-<sup>2</sup> Ausserdem kann die zuständige Behörde dem Veranstalter die Bewilligung für Lottos oder gewerbsmässige Wetten nach kantonalem Recht während 1 bis 5 Jahren verweigern.
-
-### § 19 Juristische Personen und Personengesellschaften <a id="art-19"></a>
-
-<sup>1</sup> Werden Widerhandlungen im Geschäftsbetrieb einer juristischen Person oder einer Personengesellschaft begangen, sind die handelnden Organe oder Gesellschafter strafbar.
-
-## 6 Schlussbestimmungen
-
-### § 20 Verordnung <a id="art-20"></a>
-
-<sup>1</sup> Der Regierungsrat erlässt zum Vollzug der eidgenössischen Erlasse und dieses Gesetzes eine Verordnung.
-
-### § 21 Vorbehalt interkantonaler Vereinbarungen <a id="art-21"></a>
-
-<sup>1</sup> Interkantonale Vereinbarungen über die gemeinsame Durchführung von Lotterien werden vorbehalten. Für ihren Abschluss ist der Regierungsrat zuständig.
-
-### § 22 Aufhebung von Erlassen <a id="art-22"></a>
-
-<sup>1</sup> Mit Inkrafttreten dieses Gesetzes werden § 28 des Übertretungsstrafgesetzes vom 14. September 1976[^art_22-1] sowie § 35 des Gesetzes betreffend das Wirtschaftsgewerbe und den Handel mit geistigen Getränken vom 16. Februar 1910[^art_22-2] aufgehoben.
-
-[^art_22-1]: SRL Nr. 300
-[^art_22-2]: G IX 77
-
-### § 23 Übergangsbestimmungen <a id="art-23"></a>
-
-<sup>1</sup> Soweit beim Inkrafttreten dieses Gesetzes für Lotterien, gewerbsmässige Wetten und den gewerbsmässigen Handel mit Prämienlosen noch keine Bewilligungen erteilt worden sind, gelten die Vorschriften dieses Gesetzes.
-
-### § 24 Inkrafttreten <a id="art-24"></a>
-
-<sup>1</sup> Dieses Gesetz tritt am 1. Oktober 1986 in Kraft. Es unterliegt dem fakultativen Referendum[^art_24-1].
-
-[^art_24-1]: Dieses Gesetz wurde am 17. Mai 1986 im Kantonsblatt veröffentlicht (K 1986 674). Die Referendumsfrist lief am 16. Juli 1986 unbenützt ab.
-
-G 1986 107
+G 2020-010
