@@ -3,7 +3,7 @@ canton: "LU"
 nr: "276"
 title: "Kantonsratsbeschluss über die Zahl und den Beschäftigungsgrad der Staatsanwältinnen und -anwälte und der Jugendanwältinnen und -anwälte"
 link: "https://srl.lu.ch/app/de/texts_of_law/276"
-version_date: "2016-04-01"
+version_date: "2020-07-01"
 type: "Anderes"
 adopted: "2010-05-10"
 in_force_since: "2011-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Kantonsratsbeschluss über die Zahl und den Beschäftigungsgrad der Staatsanwältinnen und -anwälte und der Jugendanwältinnen und -anwälte
 
-vom 10.05.2010 (Stand 01.04.2016)
+vom 10.05.2010 (Stand 01.07.2020)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -26,8 +26,8 @@ beschliesst:
 
 <sup>1</sup> Die Zahl und der Beschäftigungsgrad der Staatsanwältinnen und -anwälte werden wie folgt festgelegt:
 
-- a. 33 vollamtliche Staatsanwältinnen oder -anwälte,
-- b. 2 hauptamtliche Staatsanwältinnen oder -anwälte mit einem Beschäftigungsgrad von 80 beziehungsweise 50 Prozent.
+- a. 35 vollamtliche Staatsanwältinnen oder -anwälte,
+- b. 4 hauptamtliche Staatsanwältinnen oder -anwälte mit einem Beschäftigungsgrad von 80 Prozent (1 Stelle) beziehungsweise 50 Prozent (3 Stellen).
 
 ## § 2 Jugendanwältinnen und -anwälte <a id="art-2"></a>
 
@@ -60,3 +60,5 @@ K 2010 1471 | G 2010 186
 | 14.09.2015 | 01.04.2016 | Ingress | geändert | G 2015 231 |
 | 14.09.2015 | 01.04.2016 | § 1 Abs. 1 | geändert | G 2015 231 |
 | 14.09.2015 | 01.04.2016 | § 1 Abs. 1, a. | geändert | G 2015 231 |
+| 18.05.2020 | 01.07.2020 | § 1 Abs. 1, a. | geändert | G 2020-042 |
+| 18.05.2020 | 01.07.2020 | § 1 Abs. 1, b. | geändert | G 2020-042 |
