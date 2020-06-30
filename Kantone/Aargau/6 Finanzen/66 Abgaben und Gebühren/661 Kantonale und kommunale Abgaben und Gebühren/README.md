@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [661.110](661.110%20Dekret%20%C3%BCber%20die%20durch%20den%20Staat%20zu%20beziehenden%20Geb%C3%BChren.md) | Dekret über die durch den Staat zu beziehenden Gebühren |  | 1999-01-01 | 2015-01-01 |
 | [661.113](661.113%20Verordnung%20%C3%BCber%20die%20Kanzleigeb%C3%BChren.md) | Verordnung über die Kanzleigebühren |  | 1996-07-01 | 1996-07-01 |
-| [661.131](661.131%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Personenstandswesen.md) | Verordnung über die Gebühren im Personenstandswesen |  | 2006-01-01 | 2012-06-30 |
+| [661.131](661.131%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Personenstandswesen.md) | Verordnung über die Gebühren im Personenstandswesen |  | 2006-01-01 | 2020-07-01 |
 | [661.133](661.133%20Verordnung%20%C3%BCber%20die%20kantonalen%20Beglaubigungen.md) | Verordnung über die kantonalen Beglaubigungen |  | 1999-01-01 | 1999-01-01 |
 | [661.135](661.135%20Verordnung%20%C3%BCber%20die%20von%20der%20Kantonspolizei%20zu%20beziehenden%20Geb%C3%BChren.md) | Verordnung über die von der Kantonspolizei zu beziehenden Gebühren |  | 2006-01-01 | 2018-11-01 |
 | [661.139](661.139%20Verordnung%20%C3%BCber%20die%20beim%20Vollzug%20des%20Umweltschutz-%20und%20Gew%C3%A4sserschutzrechtes%20zu%20erhebenden%20Geb%C3%BChren.md) | Verordnung über die beim Vollzug des Umweltschutz- und Gewässerschutzrechtes zu erhebenden Gebühren |  | 2005-01-01 | 2019-06-30 |
