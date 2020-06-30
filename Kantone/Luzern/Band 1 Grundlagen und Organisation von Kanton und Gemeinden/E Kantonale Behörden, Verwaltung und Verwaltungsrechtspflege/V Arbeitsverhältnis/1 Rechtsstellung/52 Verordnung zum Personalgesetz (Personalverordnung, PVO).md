@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2020-01-01"
+version_date: "2020-07-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalverordnung, PVO)
 
-vom 24.09.2002 (Stand 01.01.2020)
+vom 24.09.2002 (Stand 01.07.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -132,7 +132,7 @@ beschliesst:
 
 ### § 11 Grundsatz <a id="art-11"></a>
 
-<sup>1</sup> Die allgemeine wöchentliche Arbeitszeit der Angestellten im Vollamt beträgt im Jahresdurchschnitt 43,25 Stunden, die allgemeine tägliche Arbeitszeit 8,65 Stunden. Die Dienststelle Personal errechnet unter Berücksichtigung der allgemeinen wöchentlichen Arbeitszeit und der arbeitsfreien Tage die jährliche Soll-Arbeitszeit.
+<sup>1</sup> Die allgemeine wöchentliche Arbeitszeit der Angestellten im Vollamt beträgt im Jahresdurchschnitt 42 Stunden, die allgemeine tägliche Arbeitszeit 8,4 Stunden. Die Dienststelle Personal errechnet unter Berücksichtigung der allgemeinen wöchentlichen Arbeitszeit und der arbeitsfreien Tage die jährliche Soll-Arbeitszeit.
 
 <sup>2</sup> Die Angestellten können im Rahmen der Bestimmungen dieser Verordnung ihre Arbeitszeit flexibel gestalten. Sie haben dabei die Erfüllung des Leistungsauftrags und die Kundenbedürfnisse zu berücksichtigen. Vorbehalten bleiben die Bestimmungen gemäss § 11c sowie Weisungen der vorgesetzten Person zur Gewährleistung des Dienstbetriebs, insbesondere hinsichtlich der Erreichbarkeit und der Betriebszeiten.
 
@@ -450,19 +450,19 @@ beschliesst:
 
 <sup>1</sup> Besteht kein Rechtsanspruch, kann die zuständige Behörde der oder dem Angestellten zur Erfüllung unaufschiebbarer privater Verpflichtungen einen Kurzurlaub bis zu drei Tagen bewilligen.
 
-<sup>2</sup> Die Erteilung eines längeren Urlaubs, insbesondere zum Zweck der Aus- und Weiterbildung, liegt im Ermessen der zuständigen Behörde. Diese gewährt den Urlaub, wenn der geordnete Dienstbetrieb gewährleistet bleibt und keine überwiegenden öffentlichen Interessen entgegenstehen.
+<sup>2</sup> Die Erteilung eines längeren Urlaubs, insbesondere zum Zweck der Aus- und Weiterbildung, liegt im Ermessen der zuständigen Behörde. Vorbehalten bleibt § 43 Absatz 5. Die zuständige Behörde gewährt den Urlaub, wenn der geordnete Dienstbetrieb gewährleistet bleibt und keine überwiegenden öffentlichen Interessen entgegenstehen.
 
 ### § 43 Besoldung während des Urlaubs ohne Rechtsanspruch <a id="art-43"></a>
 
 <sup>1</sup> Ein Kurzurlaub gemäss § 42 Absatz 1 wird besoldet.
 
-<sup>2</sup> Ein längerer Urlaub wird besoldet, wenn der Grund für die Freistellung der oder des Angestellten im überwiegenden öffentlichen Interesse liegt. Die Besoldung wird in der Regel höchstens für drei Monate ausgerichtet.
+<sup>2</sup> Ein längerer Urlaub wird besoldet, wenn der Grund für die Freistellung der oder des Angestellten im überwiegenden öffentlichen Interesse liegt. Die Besoldung wird in der Regel höchstens für zwölf Wochen ausgerichtet.
 
 <sup>3</sup> Ein teilweise besoldeter Urlaub wird erteilt, wenn der Grund für die Freistellung der oder des Angestellten sowohl im öffentlichen Interesse als auch im Interesse der oder des Angestellten liegt.
 
 <sup>4</sup> Ein unbesoldeter Urlaub wird erteilt, wenn der Grund für die Freistellung überwiegend im Interesse der oder des Angestellten liegt.
 
-<sup>5</sup> Die zuständige Behörde kann Angestellten in einem unbefristeten Arbeitsverhältnis nach Erfüllung von mindestens fünf Dienstjahren beim gleichen Gemeinwesen einen teilweise besoldeten, in Ausnahmefällen einen ganz besoldeten Urlaub für insgesamt maximal sechs Monate bewilligen, sofern der Urlaubszweck im Interesse des Gemeinwesens liegt.
+<sup>5</sup> Das zuständige Departement, die Staatskanzlei und das oberste Gericht können Angestellten in einem unbefristeten Arbeitsverhältnis nach Erfüllung von mindestens zehn Dienstjahren beim gleichen Gemeinwesen einen teilweise besoldeten Urlaub bewilligen, sofern der Urlaubszweck im Interesse des Gemeinwesens liegt (Sabbatical). Der besoldete Teil des Urlaubs dauert mindestens zwei und maximal sechs Wochen, der unbesoldete Teil mindestens zwei Wochen. Die Dienststelle Personal erlässt Weisungen dazu.
 
 ## 7 Elternschaft
 
@@ -851,11 +851,9 @@ beschliesst:
 
 <sup>3</sup> Die Jahresarbeitszeit einer Lehrperson im Vollamt entspricht der von der Dienststelle Personal errechneten jährlichen Soll-Arbeitszeit.
 
-<sup>4</sup> Im Anhang 1 zu dieser Verordnung wird der Rahmen der ordentlichen wöchentlichen Zahl der Unterrichtslektionen, die innerhalb der ordentlichen Arbeitszeit zu leisten sind, pro Lehrpersonenkategorie festgelegt. Auf der Sekundarstufe II und der Tertiärstufe kann die zuständige Behörde andere Arbeitszeitmodelle (z.B. Jahresarbeitszeit mit Stellenbeschrieb und umfassender Tätigkeitserfassung) bewilligen, die auf diesen Vorgaben basieren.[^art_77-1]
+<sup>4</sup> Im Anhang 1 zu dieser Verordnung wird der Rahmen der ordentlichen wöchentlichen Zahl der Unterrichtslektionen, die innerhalb der ordentlichen Arbeitszeit zu leisten sind, pro Lehrpersonenkategorie festgelegt. Auf der Sekundarstufe II und der Tertiärstufe kann die zuständige Behörde andere Arbeitszeitmodelle (z.B. Jahresarbeitszeit mit Stellenbeschrieb und umfassender Tätigkeitserfassung) bewilligen.
 
 <sup>5</sup> Für die Aufteilung der Arbeitszeit der Lehrpersonen der Volksschulen und der kantonalen Schulen der Sekundarstufen I und II in die einzelnen Aufgabenbereiche des Berufsauftrags werden vom Bildungs- und Kulturdepartement Richtwerte festgelegt.
-
-[^art_77-1]: Die Änderung tritt für die Lehrpersonen der Höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2006 in Kraft.
 
 #### § 78 Mehrlektionen <a id="art-78"></a>
 
@@ -970,8 +968,8 @@ G 2002 342
 
 ## Anhänge
 
-- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 3)](https://srl.lu.ch/api/annex_document_dictionaries/2174)
-- [Anhang 2: Entlastungen (§ 80)](https://srl.lu.ch/api/annex_document_dictionaries/2175)
+- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 3)](https://srl.lu.ch/api/annex_document_dictionaries/2578)
+- [Anhang 2: Entlastungen (§ 80)](https://srl.lu.ch/api/annex_document_dictionaries/2579)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -1094,3 +1092,8 @@ G 2002 342
 | 03.09.2019 | 01.01.2020 | § 78 Abs. 3 | geändert | G 2019-039 |
 | 03.09.2019 | 01.01.2020 | § 78 Abs. 4 | eingefügt | G 2019-039 |
 | 03.09.2019 | 01.01.2020 | Anhang 2 | Inhalt geändert | G 2019-039 |
+| 04.02.2020 | 01.07.2020 | § 11 Abs. 1 | geändert | G 2020-011 |
+| 04.02.2020 | 01.07.2020 | § 77 Abs. 4 | geändert | G 2020-011 |
+| 07.04.2020 | 01.07.2020 | § 42 Abs. 2 | geändert | G 2020-031 |
+| 07.04.2020 | 01.07.2020 | § 43 Abs. 2 | geändert | G 2020-031 |
+| 07.04.2020 | 01.07.2020 | § 43 Abs. 5 | geändert | G 2020-031 |
