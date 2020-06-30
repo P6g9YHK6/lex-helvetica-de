@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [414.41](414.41%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20%28PHG%29.md) | Gesetz über die Pädagogische Hochschule | PHG | 2003-07-01 | 2020-04-01 |
-| [414.410](414.410%20Hochschulordnung%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Hochschulordnung der Pädagogischen Hochschule Zürich |  | 2008-07-01 | 2018-01-01 |
+| [414.410](414.410%20Hochschulordnung%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Hochschulordnung der Pädagogischen Hochschule Zürich |  | 2008-07-01 | 2020-07-01 |
 | [414.410.1](414.410.1%20Weisung%20zu%20den%20Professorenstellen%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Weisung zu den Professorenstellen an der Pädagogischen Hochschule Zürich |  | 2011-12-01 | 2019-05-08 |
 | [414.410.2](414.410.2%20Weisung%20zum%20Umgang%20mit%20geistigem%20Eigentum%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Weisung zum Umgang mit geistigem Eigentum an der Pädagogischen Hochschule Zürich |  | 2008-06-01 | 2018-04-01 |
 | [414.410.3](414.410.3%20Weisung%20zur%20Benutzung%20der%20Bibliotheken%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Weisung zur Benutzung der Bibliotheken der Pädagogischen Hochschule Zürich |  | 2013-01-01 | 2019-09-01 |
