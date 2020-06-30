@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [122.200](122.200%20Gesetz%20%C3%BCber%20Niederlassung%20und%20Aufenthalt%20%28NAG%29.md) | Gesetz über Niederlassung und Aufenthalt | NAG | 1998-11-01 | 2017-07-01 ([BS 2017-008](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/352/pdf_file)) |
+| [122.200](122.200%20Gesetz%20%C3%BCber%20Niederlassung%20und%20Aufenthalt%20%28NAG%29.md) | Gesetz über Niederlassung und Aufenthalt | NAG | 1998-11-01 | 2020-07-01 ([BS RS-BS40-0000000016](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/845/pdf_file)) |
 | [122.210](122.210%20Verordnung%20%C3%BCber%20Niederlassung%20und%20Aufenthalt.md) | Verordnung über Niederlassung und Aufenthalt | Niederlassungs- und Aufenthaltsverordnung, NAV | 2017-07-01 | 2017-07-01 ([BS 2017-084](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/364/pdf_file)) |
 | [122.300](122.300%20Gesetz%20%C3%BCber%20den%20Vollzug%20der%20Zwangsmassnahmen%20im%20Ausl%C3%A4nderrecht.md) | Gesetz über den Vollzug der Zwangsmassnahmen im Ausländerrecht |  | 1997-02-01 | 2010-05-02 |
 | [122.500](122.500%20Gesetz%20%C3%BCber%20die%20Integration%20der%20Migrationsbev%C3%B6lkerung%20%28Integrationsgesetz%29.md) | Gesetz über die Integration der Migrationsbevölkerung | Integrationsgesetz | 2008-01-01 | 2014-12-01 |
