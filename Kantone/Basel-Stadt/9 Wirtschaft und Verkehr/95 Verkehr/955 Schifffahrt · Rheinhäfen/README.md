@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [955.100](955.100%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Binnenschifffahrt%20%28Kleinschifffahrtsverordnung%29.md) | Vollziehungsverordnung zum Bundesgesetz über die Binnenschifffahrt | Kleinschifffahrtsverordnung | 1998-07-12 | 2019-06-20 ([BS RS-BS45-0000000065](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/698/pdf_file)) |
+| [955.100](955.100%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Binnenschifffahrt%20%28Kleinschifffahrtsverordnung%29.md) | Vollziehungsverordnung zum Bundesgesetz über die Binnenschifffahrt | Kleinschifffahrtsverordnung | 1998-07-12 | 2020-07-01 ([BS RS-BS45-0000000218](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/865/pdf_file)) |
 | [955.200](955.200%20Gesetz%20%C3%BCber%20die%20Rheinschiffahrtsgerichte.md) | Gesetz über die Rheinschiffahrtsgerichte |  | 1984-02-26 | 2016-07-01 ([BS 2015-054](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/138/pdf_file)) |
 | [955.400](955.400%20Staatsvertrag%20%C3%BCber%20die%20Zusammenlegung%20der%20Rheinschifffahrtsdirektion%20Basel%E2%80%A6%20%28Rheinhafen-Vertrag%29.md) | Staatsvertrag über die Zusammenlegung der Rheinschifffahrtsdirektion Basel und der Rheinhäfen des Kantons Basel-Landschaft zu einer Anstalt öffentlichen Rechts mit eigener Rechtspersönlichkeit unter dem Namen «Schweizer Rheinhäfen» («Ports Rhénans Suisses», «Swiss Rhine Ports») | Rheinhafen-Vertrag | 1936-03-12 | 2008-01-01 |
 | [955.460](955.460%20Hafenordnung%20f%C3%BCr%20die%20Rheinh%C3%A4fen%20beider%20Basel.md) | Hafenordnung für die Rheinhäfen beider Basel |  | 2001-01-01 | 2011-01-01 |
