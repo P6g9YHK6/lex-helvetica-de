@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [112.10](112.10%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Ausl%C3%A4nderinnen%20und%20Ausl%C3%A4nder.md) | Verordnung zum Bundesgesetz über die Ausländerinnen und Ausländer |  | 2003-06-01 | 2019-01-01 ([BL 2018.040](https://bl.clex.ch/api/de/change_documents/file_dictionaries/469/pdf_file)) |
 | [112.11](112.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Ausl%C3%A4nderrecht.md) | Verordnung über die Gebühren im Ausländerrecht |  | 2003-09-01 | 2019-01-01 ([BL 2018.040](https://bl.clex.ch/api/de/change_documents/file_dictionaries/469/pdf_file)) |
 | [113.11](113.11%20Verordnung%20%C3%BCber%20das%20Ausstellen%20von%20Ausweisen%20f%C3%BCr%20Schweizer%20Staatsangeh%C3%B6rige.md) | Verordnung über das Ausstellen von Ausweisen für Schweizer Staatsangehörige |  | 2003-02-01 | 2013-06-01 |
+| [113.112](113.112%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20der%20Kantone%20Basel-Stadt%E2%80%A6%20%28Vereinbarung%20Biometrisierung%20BS%E2%80%93BL%29.md) | Vereinbarung über die Zusammenarbeit der Kantone Basel-Stadt und Basel-Landschaft bei der Erfassung von biometrischen Daten für Schweizerpässe | Vereinbarung Biometrisierung BS–BL | 2020-07-01 | 2020-07-01 ([BL 2020.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/659/pdf_file)) |
 | [113.12](113.12%20Verordnung%20betreffend%20die%20Regelung%20des%20Kleingrenzverkehrs%20zwischen%20Frankreich%20und%20dem%20Kanton%E2%80%A6.md) | Verordnung betreffend die Regelung des Kleingrenzverkehrs zwischen Frankreich und dem Kanton Basel-Landschaft |  | 2003-06-01 | 2015-01-01 ([BL 2014.107](https://bl.clex.ch/api/de/change_documents/file_dictionaries/114/pdf_file)) |
 | [113.13](113.13%20Verordnung%20betreffend%20die%20Regelung%20des%20Kleingrenzverkehrs%20zwischen%20der%20Bundesrepublik%20Deutschland%E2%80%A6.md) | Verordnung betreffend die Regelung des Kleingrenzverkehrs zwischen der Bundesrepublik Deutschland und dem Kanton Basel-Landschaft |  | 2003-06-01 | 2019-01-01 ([BL 2018.040](https://bl.clex.ch/api/de/change_documents/file_dictionaries/469/pdf_file)) |
 | [113.14](113.14%20Verordnung%20%C3%BCber%20den%20Heimatschein.md) | Verordnung über den Heimatschein |  | 2000-01-01 | 2013-03-01 |
