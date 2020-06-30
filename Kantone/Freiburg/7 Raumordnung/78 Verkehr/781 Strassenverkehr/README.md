@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [781.1](781.1%20Gesetz%20zur%20Ausf%C3%BChrung%20der%20Bundesgesetzgebung%20%C3%BCber%20den%20Strassenverkehr%20%28AGSVG%29.md) | Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr | AGSVG | 1982-09-01 | 2014-01-01 ([FR 2013_070](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3757/pdf_file)) |
+| [781.1](781.1%20Gesetz%20zur%20Ausf%C3%BChrung%20der%20Bundesgesetzgebung%20%C3%BCber%20den%20Strassenverkehr%20%28AGSVG%29.md) | Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr | AGSVG | 1982-09-01 | 2020-07-01 ([FR 2019_082](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5725/pdf_file)) |
 | [781.11](781.11%20Ausf%C3%BChrungsbeschluss%20zum%20Gesetz%20zur%20Ausf%C3%BChrung%20der%20Bundesgesetzgebung%20%C3%BCber%20den%20Strassenverkehr.md) | Ausführungsbeschluss zum Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr |  | 1999-09-01 | 2006-03-01 ([FR 2006_025](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1379/pdf_file)) |
 | [781.12](781.12%20Reglement%20betreffend%20die%20Kommission%20f%C3%BCr%20Administrativmassnahmen%20im%20Strassenverkehr.md) | Reglement betreffend die Kommission für Administrativmassnahmen im Strassenverkehr |  | 2003-01-01 | 2016-01-01 |
 | [781.16](781.16%20Beschluss%20%C3%BCber%20die%20Strassenverkehrsgeb%C3%BChren.md) | Beschluss über die Strassenverkehrsgebühren |  | 1991-10-01 | 2018-01-01 ([FR 2017_069](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4963/pdf_file)) |
