@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [325.921](325.921%20Kantonsratsbeschluss%20%C3%BCber%20die%20Gew%C3%A4hrung%20eines%20Darlehens%20an%20die%20Stiftung%20Ostschweizer%20Kinderspital%E2%80%A6.md) | Kantonsratsbeschluss über die Gewährung eines Darlehens an die Stiftung Ostschweizer Kinderspital für den Neubau des Kinderspitals auf dem Areal des Kantonsspitals St.Gallen |  | 2015-01-01 | 2015-01-01 ([SG 2015-032](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1528/pdf_file)) |
 | [325.921.0](325.921.0%20Kantonsratsbeschluss%20%C3%BCber%20die%20Gew%C3%A4hrung%20eines%20zus%C3%A4tzlichen%20Darlehens%20an%20die%20Stiftung%20Ostschweizer%E2%80%A6.md) | Kantonsratsbeschluss über die Gewährung eines zusätzlichen Darlehens an die Stiftung Ostschweizer Kinderspital für den Neubau des Kinderspitals auf dem Areal des Kantonsspitals St.Gallen |  | 2018-06-26 | 2018-06-26 ([SG 2018-054](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1810/pdf_file)) |
 | [325.922](325.922%20Kantonsratsbeschluss%20%C3%BCber%20den%20Kantonsbeitrag%20und%20die%20Gew%C3%A4hrung%20eines%20Darlehens%20an%20die%20Sanierung%E2%80%A6.md) | Kantonsratsbeschluss über den Kantonsbeitrag und die Gewährung eines Darlehens an die Sanierung und Erweiterung der Geriatrischen Klinik St.Gallen |  | 2016-01-01 | 2016-01-01 ([SG 2016-006](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1592/pdf_file)) |
+| [325.924](325.924%20Kantonsratsbeschluss%20%C3%BCber%20Beitr%C3%A4ge%20zur%20Sicherstellung%20der%20kinder-%20und%20jugendpsychiatrischen%E2%80%A6.md) | Kantonsratsbeschluss über Beiträge zur Sicherstellung der kinder- und jugendpsychiatrischen Notfallversorgung im Kanton St.Gallen |  | 2020-07-01 | 2020-07-01 ([SG 2020-064](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2005/pdf_file)) |
