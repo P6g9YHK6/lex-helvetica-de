@@ -4,7 +4,7 @@ nr: "866"
 title: "Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 short: "Prämienverbilligungsgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/866"
-version_date: "2020-01-01"
+version_date: "2020-07-01"
 type: "Gesetz"
 adopted: "1995-01-24"
 in_force_since: "2003-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Prämienverbilligungsgesetz)
 
-vom 24.01.1995 (Stand 01.01.2020)
+vom 24.01.1995 (Stand 01.07.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -90,21 +90,30 @@ beschliesst:
 
 ### § 6 Anrechenbare Prämien <a id="art-6"></a>
 
-<sup>1</sup> Für die Berechnung des Anspruchs auf Prämienverbilligung sind die Richtprämien massgebend, die der Regierungsrat pro Kalenderjahr festsetzt. Dabei orientiert sich der Regierungsrat an den Prämien der Krankenpflege-Grundversicherung.
+<sup>1</sup> Für die Berechnung des Anspruchs auf Prämienverbilligung sind die Richtprämien massgebend, die der Regierungsrat pro Kalenderjahr festsetzt. Sie betragen mindestens 84 Prozent der Durchschnittsprämien gemäss dem Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober 2016[^art_6-1].
+
+[^art_6-1]: SR [831.30](https://db.clex.ch/link/Bund/831.30/de)
 
 ### § 7 Anspruch auf Prämienverbilligung im Allgemeinen <a id="art-7"></a>
 
-<sup>1</sup> Anspruch auf Prämienverbilligung besteht unter Vorbehalt von Absatz 6, soweit die Richtprämien einen bestimmten Prozentsatz des massgebenden Einkommens übersteigen. Die Prämien für Kinder und junge Erwachsene können unabhängig von den Einkommensverhältnissen verbilligt werden. Bei unteren und mittleren Einkommen sind die Prämien für Kinder und junge Erwachsene in Ausbildung um mindestens 50 Prozent zu verbilligen.
+<sup>1</sup> Anspruch auf Prämienverbilligung besteht unter Vorbehalt von Absatz 6, soweit die anrechenbaren Prämien einen bestimmten Prozentsatz des massgebenden Einkommens übersteigen. Dieser Prozentsatz darf höchstens 10 Prozent zuzüglich höchstens 0,00015 Prozentpunkten für jeden Franken des massgebenden Einkommens betragen. Die Prämien für Kinder und junge Erwachsene können unabhängig von den Einkommensverhältnissen verbilligt werden.
 
-<sup>2</sup> Zur Bestimmung des massgebenden Einkommens im Sinn von Absatz 1 ist vom Nettoeinkommen gemäss der Steuerveranlagung auszugehen. Als Nettoeinkommen gelten die um die Aufwendungen nach den §§ 33–39 sowie 40 Absatz 1a–g des Steuergesetzes vom 22. November 1999[^art_7-1] verminderten steuerbaren Einkünfte. Hinzuzuzählen sind
+<sup>1<sup>bis</sup></sup> Eltern oder Elternteile, unter deren Obhut Kinder bis zum vollendeten 18. Altersjahr leben, haben Anspruch auf die Verbilligung der anrechenbaren Prämien für Kinder um mindestens 80 Prozent, sofern ihr massgebendes Einkommen im Sinn der Absätze 2–6 eine bestimmte Einkommensgrenze nicht überschreitet. Bei Eltern entspricht die Einkommensgrenze mindestens dem Median des Reineinkommens Verheirateter mit einem Kind gemäss der kantonalen Steuerstatistik abzüglich des geltenden Pauschalbetrages für ein Kind gemäss Absatz 2. Bei einem Elternteil beträgt die Einkommensgrenze mindestens 80 Prozent dieses Medians abzüglich des geltenden Pauschalbetrages für ein Kind.
+
+<sup>1<sup>ter</sup></sup> Bei jungen Erwachsenen in Ausbildung, die bei ihren unterhaltspflichtigen Eltern oder einem unterhaltspflichtigen Elternteil wohnen, besteht ein Anspruch auf die Verbilligung der anrechenbaren Prämien für junge Erwachsene um mindestens 50 Prozent, wenn das gemeinsame massgebende Einkommen im Sinn der Absätze 2–6 eine bestimmte Einkommensgrenze nicht überschreitet. Bei Eltern entspricht die Einkommensgrenze mindestens dem Median des Reineinkommens Verheirateter mit einem Kind gemäss der kantonalen Steuerstatistik abzüglich des geltenden Pauschalbetrages für einen jungen Erwachsenen in Ausbildung gemäss Absatz 2. Bei einem Elternteil beträgt die Einkommensgrenze mindestens 80 Prozent dieses Medians abzüglich des geltenden Pauschalbetrages für einen jungen Erwachsenen in Ausbildung.
+
+<sup>2</sup> Zur Bestimmung des massgebenden Einkommens im Sinn der Absätze 1–1<sup>ter</sup> ist vom Nettoeinkommen gemäss der Steuerveranlagung auszugehen. Als Nettoeinkommen gelten die um die Aufwendungen nach den §§ 33–39 sowie 40 Absatz 1a–g des Steuergesetzes vom 22. November 1999[^art_7-1] verminderten steuerbaren Einkünfte. Hinzuzuzählen sind
 
 - a. die Einkäufe in die berufliche Vorsorge und die Arbeitnehmeranteile der Beiträge von Selbständigerwerbenden an die berufliche Vorsorge im Sinn von § 40 Absatz 1d des Steuergesetzes, soweit sie einen durch Verordnung festzusetzenden Pauschalbetrag übersteigen,
 - b. Beiträge an anerkannte Formen der Selbstvorsorge gemäss § 40 Absatz 1e des Steuergesetzes,
 - c. verrechenbare Geschäftsverluste aus Vorjahren gemäss § 38 des Steuergesetzes,
 - d. die im vereinfachten Abrechnungsverfahren versteuerten Einkünfte gemäss § 59a des Steuergesetzes,
-- e. 10 Prozent des Reinvermögens; als Reinvermögen gilt das Vermögen vor Abzug der steuerfreien Beträge gemäss § 52 des Steuergesetzes.
+- d.<sup>bis</sup> Abzüge für die Unterhalts- und Verwaltungskosten von Liegenschaften im Privatvermögen, soweit sie 20 Prozent des Bruttomietertrages oder des steuerbaren Mietwerts von Gebäuden übersteigen (§ 39 Abs. 2 und 3 Steuergesetz),
+- e. 10 Prozent des Reinvermögens; als Reinvermögen gilt das Vermögen vor Abzug der steuerfreien Beträge gemäss § 52 des Steuergesetzes; vorbehalten bleibt Absatz 2<sup>ter</sup>.
 
-<sup>3</sup> Der Regierungsrat regelt das Nähere durch Verordnung, insbesondere den Prozentsatz des massgebenden Einkommens, den Pauschalabzug für Kinder und junge Erwachsene in Ausbildung, den Pauschalbetrag gemäss Absatz 2a und die Einzelheiten der Verbilligung von Prämien für Kinder und junge Erwachsene. Er kann den Prozentsatz des massgebenden Einkommens je nach Einkommenshöhe linear oder progressiv ausgestalten. Der Regierungsrat legt die Berechnung der Prämienverbilligung jährlich nach Massgabe der verfügbaren Mittel fest. Er hört die Gemeinden vorher in geeigneter Weise an.
+<sup>2<sup>ter</sup></sup> Übersteigt das Reinvermögen bei Verheirateten 200 000 Franken und bei Alleinstehenden 100 000 Franken, besteht kein Anspruch auf Prämienverbilligung. Wohnen Kinder oder junge Erwachsene in Ausbildung bei den Eltern oder einem Elternteil, erhöht sich diese Vermögensgrenze um 50 000 Franken pro Kind und jungen Erwachsenen in Ausbildung.
+
+<sup>3</sup> Der Regierungsrat regelt das Nähere durch Verordnung, insbesondere den Prozentsatz des massgebenden Einkommens, den Pauschalbetrag gemäss Absatz 2a und die Einzelheiten der Verbilligung von Prämien für Kinder und junge Erwachsene in Ausbildung. Er legt die Berechnung der Prämienverbilligung jährlich im Rahmen des Bundesrechts und des kantonalen Rechts sowie nach Massgabe der verfügbaren Mittel fest. Er hört die Gemeinden vorher in geeigneter Weise an.
 
 <sup>4</sup> Massgebend sind die Steuerwerte der letzten rechtskräftigen Steuerveranlagung gemäss Steuergesetz. Liegt die Steuerveranlagung mehr als vier Jahre zurück, sistiert die Ausgleichskasse in der Regel das Verfahren. Liegen genügend zuverlässige Grundlagen vor, kann die Ausgleichskasse gestützt darauf die Prämienverbilligung ohne rechtskräftige Steuerveranlagung definitiv festlegen. Bei Personen, die aus dem Ausland zuziehen, ist die erste rechtsgültige Steuerveranlagung oder die Festsetzung des Quellensteuereinkommens des Zuzugsjahres abzuwarten.
 
@@ -147,9 +156,13 @@ beschliesst:
 
 <sup>1</sup> Die aus der Durchführung des Gesetzes entstehenden Kosten werden durch die Beiträge des Bundes, des Kantons und der Gemeinden finanziert. Die Beiträge an Bezügerinnen und Bezüger von wirtschaftlicher Sozialhilfe gemäss § 8 Absatz 3 tragen vollumfänglich die Gemeinden. Die Beiträge an die übrigen Anspruchsberechtigten werden nach Abzug des Beitrages des Bundes je hälftig vom Kanton und den Gemeinden getragen.
 
+<sup>1<sup>bis</sup></sup> Die Beiträge des Kantons und der Gemeinden haben jeweils mindestens den Beiträgen des Vorjahres zu entsprechen.
+
 <sup>2</sup> Das Gesundheits- und Sozialdepartement[^art_10-1] macht die Bundesbeiträge geltend.
 
 <sup>3</sup> Der Finanzierungsanteil der einzelnen Gemeinden berechnet sich nach der ständigen Wohnbevölkerung des Vorjahres gemäss den Erhebungen der Lustat Statistik Luzern.
+
+<sup>3<sup>bis</sup></sup> Die Prämienverbilligung ist auch auszurichten, wenn der Kantonsrat am 1. Januar des Jahres, für das Prämienverbilligung beansprucht wird, noch keinen Voranschlag festgesetzt hat.
 
 [^art_10-1]: Gemäss § 70 des Organisationsgesetzes vom 13. März 1995 (G 1995 263), in Kraft seit dem 1. Juli 1995 (K 1995 1895), wurde die Bezeichnung «Gesundheitsdepartement» durch «Gesundheits- und Sozialdepartement» ersetzt.
 
@@ -277,6 +290,12 @@ beschliesst:
 
 <sup>3</sup> Verfahren, die im Zeitpunkt des Inkrafttretens der Änderung vom 28. Januar 2013 beim Kantonsgericht hängig sind, sind nach bisherigem Verfahrensrecht zu erledigen.
 
+### § 25b Übergangsbestimmung der Änderung vom 21. Oktober 2019 <a id="art-25b"></a>
+
+<sup>1</sup> Die Prämienverbilligung für das Jahr 2020 wird nach bisherigem Recht durchgeführt.
+
+<sup>2</sup> Die Beiträge des Kantons und der Gemeinden gemäss § 10 Absatz 1<sup>bis</sup> für das Jahr 2021 haben mindestens den Beiträgen für das Jahr 2020 zu entsprechen.
+
 ### § 26 Inkrafttreten <a id="art-26"></a>
 
 <sup>1</sup> Das Gesetz tritt unter Vorbehalt der Genehmigung des Bundes am 1. April 1995 in Kraft[^art_26-1]. Es unterliegt dem fakultativen Referendum[^art_26-2].
@@ -349,3 +368,15 @@ K 1995 217 | G 1995 72
 | 10.09.2018 | 01.01.2019 | § 21 Abs. 1 | geändert | G 2018-066 |
 | 10.09.2018 | 01.01.2019 | § 21 Abs. 2 | geändert | G 2018-066 |
 | 18.02.2019 | 01.01.2020 | § 10 Abs. 1 | geändert | G 2019-017 |
+| 21.10.2019 | 01.07.2020 | § 6 Abs. 1 | geändert | G 2020-007 |
+| 21.10.2019 | 01.07.2020 | § 7 Abs. 1 | geändert | G 2020-007 |
+| 21.10.2019 | 01.07.2020 | § 7 Abs. 1<sup>bis</sup> | eingefügt | G 2020-007 |
+| 21.10.2019 | 01.07.2020 | § 7 Abs. 1<sup>ter</sup> | eingefügt | G 2020-007 |
+| 21.10.2019 | 01.07.2020 | § 7 Abs. 2 | geändert | G 2020-007 |
+| 21.10.2019 | 01.07.2020 | § 7 Abs. 2, d.<sup>bis</sup> | eingefügt | G 2020-007 |
+| 21.10.2019 | 01.07.2020 | § 7 Abs. 2, e. | geändert | G 2020-007 |
+| 21.10.2019 | 01.07.2020 | § 7 Abs. 2<sup>ter</sup> | eingefügt | G 2020-007 |
+| 21.10.2019 | 01.07.2020 | § 7 Abs. 3 | geändert | G 2020-007 |
+| 21.10.2019 | 01.07.2020 | § 10 Abs. 1<sup>bis</sup> | eingefügt | G 2020-007 |
+| 21.10.2019 | 01.07.2020 | § 10 Abs. 3<sup>bis</sup> | eingefügt | G 2020-007 |
+| 21.10.2019 | 01.07.2020 | § 25b | eingefügt | G 2020-007 |
