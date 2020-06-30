@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [772.100](772.100%20Energiegesetz%20%28EnG%29.md) | Energiegesetz | EnG | 2004-02-22 | 2017-10-01 ([BS 2016-103](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/400/pdf_file)) |
+| [772.100](772.100%20Energiegesetz%20%28EnG%29.md) | Energiegesetz | EnG | 2004-02-22 | 2020-07-01 ([BS RS-BS40-0000000016](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/845/pdf_file)) |
 | [772.110](772.110%20Verordnung%20zum%20Energiegesetz%20%28Energieverordnung%2C%20EnV%29.md) | Verordnung zum Energiegesetz | Energieverordnung, EnV | 2001-01-01 | 2018-06-01 ([BS 2018-066](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/547/pdf_file)) |
 | [772.140](772.140%20Verordnung%20zur%20Lenkungsabgabe%20und%20zum%20Strompreis-Bonus.md) | Verordnung zur Lenkungsabgabe und zum Strompreis-Bonus |  | 2004-02-22 | 2017-10-01 ([BS 2017-112](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/394/pdf_file)) |
 | [772.150](772.150%20Beschluss%20des%20Regierungsrates%20betreffend%20Erhebung%20einer%20F%C3%B6rderabgabe%20zur%20Finanzierung%20der%20sich%20aus%E2%80%A6.md) | Beschluss des Regierungsrates betreffend Erhebung einer Förderabgabe zur Finanzierung der sich aus dem Energiegesetz ergebenden finanziellen Verpflichtungen |  | 2004-02-22 | 2012-07-01 |
