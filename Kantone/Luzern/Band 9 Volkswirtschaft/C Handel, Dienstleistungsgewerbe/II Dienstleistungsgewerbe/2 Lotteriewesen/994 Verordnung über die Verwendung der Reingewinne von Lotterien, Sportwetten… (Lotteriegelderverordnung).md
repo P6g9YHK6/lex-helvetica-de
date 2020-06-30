@@ -1,25 +1,25 @@
 ---
 canton: "LU"
 nr: "994"
-title: "Verordnung über die Verwendung der Lotteriegelder"
+title: "Verordnung über die Verwendung der Reingewinne von Lotterien, Sportwetten und Geschicklichkeitsspielen"
 short: "Lotteriegelderverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/994"
-version_date: "2014-07-01"
+version_date: "2020-07-01"
 type: "Verordnung"
 adopted: "2006-11-28"
 in_force_since: "2007-01-01"
 source_format: "lexwork"
 ---
 
-# Verordnung über die Verwendung der Lotteriegelder
+# Verordnung über die Verwendung der Reingewinne von Lotterien, Sportwetten und Geschicklichkeitsspielen
 
 (Lotteriegelderverordnung)
 
-vom 28.11.2006 (Stand 01.07.2014)
+vom 28.11.2006 (Stand 01.07.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 8b Absatz 6 des Lotteriegesetzes vom 12. Mai 1986[^preamble-1],
+gestützt auf § 7 des Einführungsgesetzes zum Bundesgesetz über Geldspiele (EGBGS) vom 2. Dezember 2019[^preamble-1],
 
 auf Antrag des Justiz- und Sicherheitsdepartementes,
 
@@ -66,7 +66,7 @@ beschliesst:
 
 #### § 7 … <a id="art-7"></a>
 
-### 1.3 Beiträge für Projekte der ausserschulischen Jugendförderung und der Elternbildung
+### 1.3 Beiträge für Belange der ausserschulischen Kinder- und Jugendförderung und der Elternbildung
 
 #### § 8 Grundsatz <a id="art-8"></a>
 
@@ -147,6 +147,12 @@ beschliesst:
 
 <sup>1</sup> Es können Beiträge geleistet werden für nicht rein kommerzielle Auftritte des Kantons oder seiner Regionen an Veranstaltungen, welche bezwecken, die Eigenheiten des Kantons, insbesondere dessen Kultur, in der Öffentlichkeit bekannt zu machen und das Interesse daran zu fördern (z.B. Auftritte als Gastkanton an Messen und Veranstaltungen).
 
+<sup>2</sup> Diese Beiträge sind nur zulässig, wenn:
+
+- a. damit ausschliesslich gemeinnützigen Zwecken dienende Ausgabenposten solcher Auftritte unterstützt werden,
+- b. die Veranstaltung öffentlich ist,
+- c. vom Anlass eine breite Publikumswirkung im Einzugsgebiet der Landeslotterie ausgeht.
+
 ## 2 Verfahren
 
 ### § 17 Beitragsgesuche <a id="art-17"></a>
@@ -191,6 +197,16 @@ beschliesst:
 
 <sup>3</sup> Vorbehalten bleiben die Vorschriften über die Finanzkontrolle.
 
+### § 22a Information der Öffentlichkeit <a id="art-22a"></a>
+
+<sup>1</sup> Die für die Verteilung der Beiträge zuständigen Behörden veröffentlichen jährlich einen Bericht mit folgenden Angaben:
+
+- a. den Namen der aus den Fonds Begünstigten,
+- b. der Art der unterstützten Projekte,
+- c. der Rechnung der Fonds.
+
+<sup>2</sup> Die Gewährung eines Beitrages kann mit der Auflage verbunden werden, die Öffentlichkeit in angemessener Weise über die Unterstützung aus dem Fonds zu informieren.
+
 ### § 23 Rückforderung von Beiträgen <a id="art-23"></a>
 
 <sup>1</sup> Die Rückforderung von Beiträgen richtet sich nach den Bestimmungen des Staatsbeitragsgesetzes vom 17. September 1996[^art_23-1].
@@ -223,3 +239,8 @@ G 2006 365
 | 03.06.2014 | 01.07.2014 | § 5 | aufgehoben | G 2014 273 |
 | 03.06.2014 | 01.07.2014 | § 6 | aufgehoben | G 2014 273 |
 | 03.06.2014 | 01.07.2014 | § 7 | aufgehoben | G 2014 273 |
+| 19.05.2020 | 01.07.2020 | Erlasstitel | geändert | G 2020-040 |
+| 19.05.2020 | 01.07.2020 | Ingress | geändert | G 2020-040 |
+| 19.05.2020 | 01.07.2020 | Titel 1.3 | geändert | G 2020-040 |
+| 19.05.2020 | 01.07.2020 | § 16a Abs. 2 | eingefügt | G 2020-040 |
+| 19.05.2020 | 01.07.2020 | § 22a | eingefügt | G 2020-040 |
