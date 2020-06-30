@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [735.200](735.200%20Verordnung%20%C3%BCber%20den%20Brandschutz.md) | Verordnung über den Brandschutz |  | 2005-01-01 | 2009-01-01 |
+| [735.200](735.200%20Verordnung%20%C3%BCber%20den%20Brandschutz.md) | Verordnung über den Brandschutz |  | 2005-01-01 | 2020-07-01 ([BS RS-BS45-0000000218](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/865/pdf_file)) |
 | [735.250](735.250%20Reglement%20betreffend%20Reinigungsintervalle%20f%C3%BCr%20Feuerungsanlagen.md) | Reglement betreffend Reinigungsintervalle für Feuerungsanlagen |  | 2002-02-17 | 2002-02-17 |
 | [735.400](735.400%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Feuerpolizei.md) | Verordnung über die Gebühren der Feuerpolizei |  | 2004-01-01 | 2016-07-01 ([BS 2016-062](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/212/pdf_file)) |
