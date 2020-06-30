@@ -4,24 +4,22 @@ nr: "993"
 title: "Kantonale Geldspielverordnung"
 short: "KGSV"
 link: "https://srl.lu.ch/app/de/texts_of_law/993"
-version_date: "2013-03-01"
+version_date: "2020-07-01"
 type: "Verordnung"
 adopted: "2020-05-19"
 in_force_since: "2004-07-01"
 source_format: "lexwork"
 ---
 
-# Verordnung zum Lotteriegesetz
+# Kantonale Geldspielverordnung
 
-(Lotterieverordnung)
+(KGSV)
 
-vom 02.09.1986 (Stand 01.03.2013)
+vom 19.05.2020 (Stand 01.07.2020)
 
-Der Regierungsrat des Kantons Luzern,
+Der Regierungsrat des Kantons Luzern
 
-gestützt auf § 20 des Gesetzes über die Lotterien, die gewerbsmässigen Wetten und den gewerbsmässigen Handel mit Prämienlosen (Lotteriegesetz)[^preamble-1],
-
-auf Antrag des Polizeidepartementes,
+gestützt auf die §§ 2, 3 Absatz 2, 4 Absatz 2, 7 Absatz 1, 10, 11 Absatz 2 und 12 Absatz 2 des Einführungsgesetzes zum Bundesgesetz über Geldspiele (EGBGS) vom 2. Dezember 2019[^preamble-1],
 
 beschliesst:
 
@@ -31,197 +29,153 @@ beschliesst:
 
 ### § 1 Regierungsrat <a id="art-1"></a>
 
-<sup>1</sup> Der Regierungsrat erteilt die Bewilligungen für die Lotterien nach eidgenössischem Recht und den gewerbsmässigen Handel mit Prämienlosen.
+<sup>1</sup> Der Regierungsrat beschliesst periodisch über die Zuteilung der Reingewinne von Grossspielen an die Departemente und den Anteil zu seiner eigenen Verfügung.
 
-<sup>2</sup> Er beschliesst periodisch über die Zuteilung der Lotteriegelder an die Departemente und den Anteil zu seiner eigenen Verfügung.
+<sup>2</sup> Er sichert Beiträge ab 500 000 Franken, in Einzelfällen aber auch tiefere Beiträge endgültig zu.
 
-<sup>3</sup> Er sichert Beiträge ab 500 000 Franken, in Einzelfällen aber auch tiefere Beiträge endgültig zu.
-
-### § 1a Departemente <a id="art-1a"></a>
+### § 2 Departemente <a id="art-2"></a>
 
 <sup>1</sup> Die fachlich zuständigen Departemente behandeln die Gesuche und sichern Beiträge unter 500 000 Franken endgültig zu.
 
-<sup>2</sup> Sie sind verantwortlich für die Berichterstattung über die Verteilung der Lotteriegelder in ihrem Bereich gemäss Artikel 28 der Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten vom 7. Januar 2005[^art_1a-1].
+<sup>2</sup> Sie sind verantwortlich für die Berichterstattung über die Verteilung der Lotteriegelder in ihrem Bereich.
 
-<sup>3</sup> Die Berichte über die Auszahlungen des Departementes sind in den Departementskanzleien aufzulegen. Zusätzlich können sie in geeigneter Form veröffentlicht werden.
+### § 3 Justiz- und Sicherheitsdepartement <a id="art-3"></a>
 
-[^art_1a-1]: SRL Nr. [992a](https://srl.lu.ch/data/992a/de)
+<sup>1</sup> Das Justiz- und Sicherheitsdepartement ist für den Vollzug des Geldspielgesetzes zuständig, vorbehältlich der Aufgaben, die anderen Departementen zugewiesen sind.
 
-### § 2 Justiz- und Sicherheitsdepartement[^art_1a-2] <a id="art-2"></a>
+<sup>2</sup> Es erteilt die Bewilligung zur Durchführung von Kleinlotterien, soweit nicht die Luzerner Polizei zuständig ist. Es kann die Bewilligungen mit Auflagen versehen und zur Prävention und Spielsuchtbekämpfung angemessene Massnahmen anordnen.
 
-<sup>1</sup> Das Justiz- und Sicherheitsdepartement ist für die Verrichtungen nach dem Lotteriegesetz und nach dieser Verordnung zuständig, soweit keine anderen Regelungen getroffen sind. Es erteilt insbesondere die Bewilligungen zur Durchführung von Lotterien nach eidgenössischem Recht, deren Ausgabe in einem anderen Kanton bewilligt worden ist.
+### § 4 Gesundheits- und Sozialdepartment <a id="art-4"></a>
 
-[^art_1a-2]: Departementsbezeichnung in den §§ 2, 3, 12 und 14 gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
+<sup>1</sup> Die Dienststelle Gesundheit und Sport ist zuständig für den Vollzug der zusätzlichen Massnahmen nach Artikel 76 ff. des Bundesgesetzes über Geldspiele (Geldspielgesetz, BGS) vom 29. September 2017[^art_4-1].
 
-### § 2a Gesundheits- und Sozialdepartement <a id="art-2a"></a>
+[^art_4-1]: SR [935.51](https://db.clex.ch/link/Bund/935.51/de)
 
-<sup>1</sup> Das Gesundheits- und Sozialdepartement legt fest, welche Stellen im Kanton Luzern für die Prävention und die Bekämpfung der Spielsucht zuständig sind. Eine Zusammenarbeit mit anderen Kantonen ist möglich.
+### § 5 Finanzdepartement <a id="art-5"></a>
 
-<sup>2</sup> Es verteilt nach Rücksprache mit dem Justiz- und Sicherheitsdepartement die Gelder aus der Spielsuchtabgabe.
+<sup>1</sup> Das Finanzdepartement ist zuständig für die Erhebung der Spielbankenabgabe.
 
-### § 3 Luzerner Polizei[^art_2a-1] <a id="art-3"></a>
+### § 6 Luzerner Polizei <a id="art-6"></a>
 
-<sup>1</sup> Die Luzerner Polizei erteilt die Bewilligungen für die Lottos und gewerbsmässigen Wetten nach kantonalem Recht.
+<sup>1</sup> Die Luzerner Polizei erteilt die Bewilligungen für die Durchführung von lokalen Sportwetten, kleinen Pokerturnieren sowie Kleinlotterien nach Artikel 41 des Geldspielgesetzes[^art_6-1]. Sie kann die Bewilligungen mit Auflagen versehen und zur Prävention und Spielsuchtbekämpfung angemessene Massnahmen anordnen.
 
-<sup>2</sup> Sie überwacht die vom Regierungsrat, vom Justiz- und Sicherheitsdepartement und von ihr bewilligten Veranstaltungen und ist insbesondere befugt, jederzeit Kontrollen durchzuführen.
+<sup>2</sup> Sie ist zuständig für die Erhebung der Sondersteuer auf Geschicklichkeitsspielautomaten.
 
-<sup>3</sup> Sie stellt Spielregeln auf und legt Inhalt und Gestaltung der amtlichen Formulare fest.
+<sup>3</sup> Sie überwacht die Durchführung von Kleinspielen und ist befugt, Kontrollen durchzuführen und Unterlagen einzufordern. Vorbehalten bleiben die Befugnisse der Polizeiorgane im Rahmen der Gefahrenabwehr und der Strafverfolgung.
 
-[^art_2a-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde in den §§ 3, 4, 9, 10, 15, 16 und 19 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+<sup>4</sup> Sie kann Spielregeln aufstellen und legt Inhalt und Gestaltung der amtlichen Formulare fest.
 
-## 2 Lotterien nach kantonalem Recht
+[^art_6-1]: SR [935.51](https://db.clex.ch/link/Bund/935.51/de)
 
-### § 4 Bewilligungsgesuch <a id="art-4"></a>
+## 2 Geldspiele
 
-<sup>1</sup> Das Gesuch um die Bewilligung eines Lottos ist auf einem amtlichen Formular 20 Tage vor der Durchführung der Luzerner Polizei einzureichen. Diese kann zur Prüfung der Bewilligungsvoraussetzungen zusätzliche Unterlagen einverlangen.
+### § 7 Begriffe <a id="art-7"></a>
 
-### § 5 Bewilligung <a id="art-5"></a>
+<sup>1</sup> Kleinspiele sind Lotterien, Sportwetten und Pokerturniere, die weder automatisiert noch interkantonal noch online durchgeführt werden (Kleinlotterien, lokale Sportwetten, kleine Pokerturniere).
 
-<sup>1</sup> Pro Jahr und Veranstalter wird nur eine Bewilligung für eine Veranstaltung mit höchstens zwei Spieltagen erteilt.
+<sup>2</sup> Tombolas sind Kleinlotterien,
 
-<sup>2</sup> Die Übertragung der Bewilligung an Dritte ist nicht gestattet.
+- a. die bei einem Unterhaltungsanlass durchgeführt werden,
+- b. deren Gewinne ausschliesslich aus Sachpreisen bestehen,
+- c. bei denen die Ausgabe der Lose, die Losziehung und die Ausrichtung der Gewinne im unmittelbaren Zusammenhang mit dem Unterhaltungsanlass erfolgen und
+- d. bei denen die maximale Summe aller Einsätze nicht über 50 000 Franken liegt.
 
-### § 6 Kartenverkauf und -abgabe <a id="art-6"></a>
+<sup>3</sup> Lottos sind Kleinlotterien im Sinne von Absatz 2, bei welchen zur Ermittlung eines Gewinnes mehrere einfache Zufallsziehungen notwendig sind. Es wird eine bestimmte Anzahl mit mehreren Zahlen beschriebener Karten verkauft. Der Veranstalter oder die Veranstalterin zieht Nummern, und die Teilnehmerinnen und Teilnehmer verdecken auf ihrer Karte diejenigen Nummern, die den gezogenen entsprechen. Die Gewinne fallen denjenigen zu, die zuerst eine Reihe verdeckter Nummern oder eine vollständig verdeckte Karte vorweisen können.
 
-<sup>1</sup> Lottokarten und Kartenbons dürfen nur am Anlass selbst verkauft oder abgegeben werden. Jeder Vorverkauf ist untersagt.
+### § 8 Bewilligungspflicht <a id="art-8"></a>
 
-<sup>2</sup> Mit Ausnahme von Einzelkarten für den ersten Gang pro Spieltag dürfen keine Gratiskarten abgegeben werden. Preisnachlässe und Mengenrabatte sind nicht zulässig.
+<sup>1</sup> Kleinlotterien, lokale Sportwetten, kleine Pokerturniere sowie Lottos sind bewilligungspflichtig. Die Bewilligung ist nicht übertragbar.
 
-### § 7 Kaufpreise der Lottokarten <a id="art-7"></a>
+<sup>2</sup> Von der Bewilligungspflicht ausgenommen sind Tombolas, bei denen zur Ermittlung eines Gewinns eine einzige einfache Zufallsziehung oder eine ähnliche Prozedur notwendig ist (z. B. Losverkauf, Glücksrad). Die maximale Plansumme von 50 000 Franken pro Veranstaltung darf nicht überschritten werden.
 
-<sup>1</sup> Der Kaufpreis für eine Einzelkarte darf höchstens zwei Franken betragen.
+<sup>3</sup> Sämtliche Kleinspiele dürfen nur von einer juristischen Person nach schweizerischem Recht, die sich keiner wirtschaftlichen Aufgabe widmet, durchgeführt werden. Werden Dritte mit der Organisation oder Durchführung von Kleinspielen beauftragt, so gelten für diese dieselben Voraussetzungen.
 
-<sup>2</sup> Der Kaufpreis für eine Dauerkarte richtet sich nach der vorgesehenen Geltungsdauer, darf aber höchstens 40 Franken betragen. Kaufpreis und Geltungsdauer dieser Karten sind bei Spielbeginn festzulegen und dürfen nicht verändert werden.
+### § 9 Lottos <a id="art-9"></a>
 
-### § 8 … <a id="art-8"></a>
+<sup>1</sup> Pro Jahr und Veranstalter und Veranstalterin werden höchstens zwei Lottoveranstaltungen von je einem Spieltag bewilligt.
 
-### § 9 Gewinne <a id="art-9"></a>
+<sup>2</sup> Gesuche für Lottos sind mit dem amtlichen Formular 60 Tage vor deren Durchführung einzureichen. Im Bewilligungsgesuch ist die für die Durchführung der Veranstaltung verantwortliche Person zu bezeichnen.
 
-<sup>1</sup> Als Gewinne sind ausschliesslich Waren und Gutscheine für nach Art und Wert genau bezeichnete Waren und Dienstleistungen zugelassen. Goldvreneli sowie Gold- und Silberbarren gelten als Waren.
+<sup>3</sup> Die verkauften Karten, die Zusammensetzung und der Wert der Gewinne sowie der Stand der Gesamtrechnung sind auf dem amtlichen Formular laufend zu verbuchen. Die vollständige Abrechnung ist der Bewilligungsbehörde innert 10 Tagen nach der Veranstaltung einzureichen.
 
-<sup>2</sup> Auf den Gewinnen muss der Preis angegeben sein, der ihrem Handelswert entspricht. Gewinnen, die sich aus verschiedenen Gegenständen zusammensetzen, ist ein Verzeichnis der einzelnen Preise beizulegen.
+<sup>4</sup> Lottos mit einer Plansumme von über 50 000 und höchstens 80 000 Franken können als Kleinlotterie im Sinne von Artikel 34 Absatz 3 des Geldspielgesetzes bewilligt werden. Es gelten die Voraussetzungen gemäss Artikel 32 ff. des Geldspielgesetzes[^art_9-1]. Die Spielregeln gemäss § 7 Absatz 3 und die Pflichten des Veranstalters und der Veranstalterin gemäss § 10 Absatz 1c und d gelten auch für diese Spielkategorie.
 
-<sup>3</sup> Die Luzerner Polizei kann eine amtliche Schätzung der Gewinne auf Kosten des Veranstalters vornehmen lassen.
+[^art_9-1]: SR [935.51](https://db.clex.ch/link/Bund/935.51/de)
 
-<sup>4</sup> Für Gewinne, die Fleischwaren enthalten, gelten die gesundheitspolizeilichen Vorschriften.
+### § 10 Pflichten des Veranstalters und der Veranstalterin <a id="art-10"></a>
 
-### § 10 Pflichten des Veranstalters <a id="art-10"></a>
+<sup>1</sup> Für die Durchführung von Lottos sind folgend Vorgaben einzuhalten:
 
-<sup>1</sup> Der Veranstalter hat
+- a. die Plansumme beträgt höchstens 50 000 Franken,
+- b. es dürfen nur Sachpreise abgegeben werden, und der Wert der Gewinne muss mindestens 40 Prozent der maximalen Summe aller Einsätze betragen,
+- c. Lottokarten und Kartenbons dürfen nur am Anlass selbst verkauft oder abgegeben werden; jeder Vorverkauf ist untersagt,
+- d. mit Ausnahme von Einzelkarten für den ersten Gang pro Spieltag dürfen keine Gratiskarten abgegeben werden; Preisnachlässe und Mengenrabatte sind nicht zulässig,
+- e. der Kaufpreis für eine Einzelkarte darf höchstens zwei Franken betragen; der Kaufpreis für eine Dauerkarte richtet sich nach der vorgesehenen Geltungsdauer, darf aber höchstens 40 Franken betragen; Kaufpreis und Geltungsdauer dieser Karten sind bei Spielbeginn festzulegen und dürfen nicht verändert werden.
 
-- a. im Bewilligungsgesuch die Personen zu bezeichnen, die für die korrekte Durchführung des Lottos verantwortlich sind;
-- b. die durch die Luzerner Polizei aufgestellten Spielregeln an der Veranstaltung aufzulegen;
-- c. die verkauften Karten, die Zusammensetzung und den Wert der Gewinne sowie den Stand der Gesamtrechnung während der Veranstaltung auf amtlichem Formular laufend zu verbuchen;
-- d. die vollständige Abrechnung innert 10 Tagen seit Schluss der Veranstaltung der Luzerner Polizei einzureichen.
+### § 11 Lokale Sportwetten <a id="art-11"></a>
 
-### § 11 Abgabe <a id="art-11"></a>
+<sup>1</sup> Gesuche für lokale Sportwetten sind 30 Tage vor deren Durchführung mit dem amtlichen Formular einzureichen. Im Bewilligungsgesuch ist die für die Durchführung der Veranstaltung verantwortliche Person zu bezeichnen.
 
-<sup>1</sup> Der durch den Veranstalter zu entrichtende Abgabesatz beträgt auf den ersten 10 000 Franken des Lottoeinsatzes fünf Prozent und auf dem darüber hinausgehenden Betrag zehn Prozent.
+<sup>2</sup> Mit dem Gesuch ist ein Spielkonzept einzureichen.
 
-## 3 Lotterien nach eidgenössischem Recht
+### § 12 Pokerspiele <a id="art-12"></a>
 
-### § 12 Bewilligungsgesuch <a id="art-12"></a>
+<sup>1</sup> Die Bewilligungsbehörde kann die Anzahl Turniere pro Tag und Veranstaltungsort beschränken.
 
-<sup>1</sup> Das Gesuch um die Bewilligung einer Lotterie nach eidgenössischem Recht ist dem Justiz- und Sicherheitsdepartement einzureichen.
+<sup>2</sup> Das Mindestalter für die Teilnahme beträgt 18 Jahre.
 
-<sup>2</sup> Es muss enthalten:
+<sup>3</sup> Gesuche für Pokerspiele sind 60 Tage vor deren Durchführung mit dem amtlichen Formular einzureichen. Im Bewilligungsgesuch ist die für die Durchführung der Veranstaltung verantwortliche Person zu bezeichnen.
 
-- a. die erforderlichen Angaben über den Veranstalter der Lotterie (Name, Sitz, Zweck, leitende Organe und deren Zusammensetzung);
-- b. die Bezeichnung des Zweckes, für welchen der Ertrag der Lotterie verwendet werden soll;
-- c. einen Lotterieplan unter Angabe der Zahl der Lose, der Lospreise, der Zahl, Art und Höhe der Gewinne sowie der vorgesehenen Ziehungsfristen und Publikationsorgane;
-- d. bei Warenlotterien ein Verzeichnis der zu verlosenden Gegenstände mit einer zuverlässigen Schätzung derselben;
-- e. Angaben über Art und Weise der Durchführung der Lotterie und des Ziehungsverfahrens und darüber, ob die Durchführung durch den Veranstalter selbst oder ob und unter welchen Bedingungen sie einem Lotterieunternehmer übertragen wird;
-- f. die Bezeichnung der Personen, die die Verantwortung für die richtige Durchführung übernehmen.
+<sup>4</sup> Mit dem Gesuch ist ein Spielkonzept einzureichen. Dieses hat auch aufzuzeigen, welche Massnahmen zur Spielsuchtprävention getroffen werden.
 
-<sup>3</sup> Das Justiz- und Sicherheitsdepartement kann zur Prüfung des Gesuches zusätzliche Unterlagen einverlangen.
+### § 13 Kleinlotterien <a id="art-13"></a>
 
-### § 13 Bewilligung <a id="art-13"></a>
+<sup>1</sup> Kleinlotterien werden nur zum Verkauf von gedruckten vorgezogenen Losen zur Unterstützung von lokalen Anlässen mit regionaler oder überregionaler Bedeutung bewilligt. Vorbehalten bleiben Kleinlotterien gemäss § 9 Absatz 4.
 
-<sup>1</sup> Die Bewilligung setzt voraus, dass der Erfolg einer bereits bewilligten Lotterie nicht gefährdet wird.
+<sup>2</sup> Das Gesuch für Kleinlotterien ist spätestens bis 31. August des Vorjahres des gewünschten Durchführungsjahres einzureichen. Im Bewilligungsgesuch ist die für die Durchführung der Veranstaltung verantwortliche Person zu bezeichnen.
 
-<sup>2</sup> Wird die Lotterie durch einen Lotterieunternehmer durchgeführt, muss dieser Gewähr für die richtige Durchführung bieten.
+<sup>3</sup> Mit dem Gesuch ist ein Durchführungskonzept einzureichen. Dieses muss mindestens folgende Angaben enthalten:
 
-### § 14 Ziehungsplan und Lose <a id="art-14"></a>
+- a. Organisation des Verkaufs der Lose,
+- b. Festlegung von Trefferplan und Lospreisen,
+- c. Organisation der Gewinneinlösung,
+- d. Massnahmen zur Missbrauchsverhinderung.
 
-<sup>1</sup> Der Ziehungsplan und die Lose dürfen nur in einer vom Justiz- und Sicherheitsdepartement bewilligten Form herausgegeben werden. Sie haben folgende Angaben zu enthalten:
+<sup>4</sup> Für die Durchführung der Kleinlotterie sind folgende Vorgaben einzuhalten:
 
-- a. den Lotteriezweck;
-- b. die Zahl und den Gesamtbetrag der Lose;
-- c. die Zahl und den Gesamtbetrag der Gewinne;
-- d. den Lospreis;
-- e. die Auszahlungsorte;
-- f. die Frist, innerhalb welcher die nicht bezogenen Gewinne zugunsten des Lotteriezweckes verfallen;
-- g. den Vermerk «Vom Regierungsrat des Kantons Luzern am (Datum) bewilligte Lotterie».
+- a. die Verkaufsdauer beträgt höchstens 6 Monate,
+- b. die Gewinneinlösung hat spätestens 3 Monate nach Verkaufsschluss zu erfolgen,
+- c. der Bewilligungsbehörde ist spätestens 3 Monate nach Ablauf der Frist für die Gewinneinlösung Bericht zu erstatten.
 
-### § 15 Ziehung <a id="art-15"></a>
+<sup>5</sup> Es besteht kein Rechtsanspruch auf Bewilligung einer Kleinlotterie.
 
-<sup>1</sup> Die Ziehung ist unter Aufsicht der Luzerner Polizei vorzunehmen. Diese hat das Ergebnis in einem Protokoll festzuhalten.
+### § 14 Geschicklichkeitsspielautomaten <a id="art-14"></a>
 
-## 4 Gewerbsmässige Wetten
+<sup>1</sup> Der Betrieb und das Aufstellen von Geschicklichkeitsspielautomaten werden von der interkantonalen Geldspielaufsicht bewilligt.
 
-### § 16 Bewilligungsgesuch <a id="art-16"></a>
+<sup>2</sup> In Spiellokalen dürfen höchstens zehn Geschicklichkeitsspielautomaten aufgestellt werden.
 
-<sup>1</sup> Das Gesuch für die Bewilligung einer gewerbsmässigen Wette nach kantonalem Recht ist 20 Tage vor der Durchführung der Luzerner Polizei einzureichen.
+## 3 Prävention und Spielsuchtbekämpfung
 
-<sup>2</sup> Das Gesuch hat Angaben zu enthalten über Zweck, Zeit und Ort der Veranstaltung, den Veranstalter, die verantwortlichen Personen und den Wettplan.
+### § 15 Fachstellen <a id="art-15"></a>
 
-### § 17 Bewilligung <a id="art-17"></a>
+<sup>1</sup> Die Dienststelle Gesundheit und Sport legt fest, welche Stellen im Kanton Luzern für die Prävention sowie für die Beratungs- und Behandlungsangebote im Bereich Spielsucht zuständig sind. Es kann die Massnahmen mit den Spielbanken und den Veranstaltern von Grossspielen koordinieren. Eine Zusammenarbeit mit anderen Kantonen ist möglich.
 
-<sup>1</sup> Die Bewilligung setzt voraus, dass der einwandfreie Wettbetrieb gewährleistet ist und der Reinertrag nur für den Zweck der Veranstaltung verwendet wird.
+<sup>2</sup> Es bezeichnet die kantonal anerkannten Fachpersonen oder die Fachstellen zur Beurteilung von Anträgen zur Aufhebung von Spielsperren.
 
-<sup>2</sup> Die Vermittlung und Eingehung der Wetten ist nur an den in der Bewilligung bezeichneten Tagen und auf den bezeichneten Plätzen zulässig.
+### § 16 Spielsuchtabgabe <a id="art-16"></a>
 
-### § 18 Kaufpreis der Wettscheine <a id="art-18"></a>
+<sup>1</sup> Das Gesundheits- und Sozialdepartment verteilt nach Rücksprache mit dem Justiz- und Sicherheitsdepartement die Gelder aus der Spielsuchtabgabe.
 
-<sup>1</sup> Der Kaufpreis der einzelnen Wettscheine darf höchstens Fr. 5.– betragen.
+## 4 Abgaben
 
-### § 19 Abrechnungspflicht <a id="art-19"></a>
+### § 17 Sondersteuer auf Geschicklichkeitsspielautmaten <a id="art-17"></a>
 
-<sup>1</sup> Der Veranstalter hat der Luzerner Polizei innert 10 Tagen seit der Veranstaltung über den Umsatz sowie den Ertrag und dessen Verwendung Bericht zu erstatten.
+<sup>1</sup> Die Sondersteuern für Geschicklichkeitsspielautomaten werden wie folgt festgesetzt:
 
-## 5 Strafen und Massnahmen
+- a. für das Betreiben eines Geschicklichkeitsspielautomaten mit Geldgewinn: pro Jahr 1000 Franken,
+- b. für das Betreiben eines Geschicklichkeitsspielautomaten mit Sachpreisen von geringem Wert: pro Jahr 500 Franken.
 
-### § 20 Strafen und Massnahmen <a id="art-20"></a>
+<sup>2</sup> Die Steuern werden gestützt auf die Angaben der Bewilligungsbehörde für das Kalenderjahr erhoben. Ein angebrochener Monat wird voll berechnet.
 
-<sup>1</sup> Mit Busse[^art_20-1] wird bestraft,
-
-- a. wer beim Lotto
-  - 1. die Bewilligung an Dritte überträgt;
-  - 2. die Höchstpreise für Karten nicht einhält oder die Plansumme überschreitet;
-  - 3. Gewinne in Form von Geld oder Wertpapieren abgibt und die Gewinne nicht vorschriftsgemäss mit den Preisen bezeichnet;
-  - 4. die Kartenverkäufe, die Art und den Wert der Gewinne sowie den Stand der Gesamtrechnung während der Veranstaltung nicht laufend und vollständig auf amtlichem Formular verbucht oder die Abrechnung nicht vorschriftsgemäss einreicht;
-- b. wer bei Lotterien nach eidgenössischem Recht
-  - 1. die Ziehung nicht ordnungsgemäss vornimmt;
-  - 2. einen Ziehungsplan oder Lose in vorschriftswidriger Form herausgibt;
-- c. wer bei gewerbsmässigen Wetten nach kantonalem Recht
-  - 1. diese an nicht bewilligten Tagen und auf nicht bewilligten Plätzen durchführt;
-  - 2. die in der Bewilligung festgelegten Kaufpreise für Wettscheine nicht einhält;
-  - 3. der Behörde unzureichende oder unrichtige Angaben über den Umsatz sowie den Ertrag und dessen Verwendung macht.
-
-<sup>2</sup> Ausserdem kann die Bewilligungsbehörde dem Veranstalter die Bewilligung für Lottos, für Lotterien nach eidgenössischem oder gewerbsmässige Wetten nach kantonalem Recht während 1–5 Jahren verweigern.
-
-[^art_20-1]: Gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
-
-### § 21 Juristische Personen und Personengesellschaften <a id="art-21"></a>
-
-<sup>1</sup> Werden Widerhandlungen im Geschäftsbetrieb einer juristischen Person oder einer Personengesellschaft begangen, sind die handelnden Organe oder Gesellschafter strafbar.
-
-## 6 Schlussbestimmungen
-
-### § 22 Aufhebung bisherigen Rechts <a id="art-22"></a>
-
-<sup>1</sup> Folgende Erlasse werden aufgehoben:
-
-- a. Vollzugsverordnung zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten vom 18. Januar 1926[^art_22-1];
-- b. Beschluss des Regierungsrates über die Bewilligung von Lotto-Spielveranstaltungen im Kanton Luzern vom 27. Juli 1959[^art_22-2];
-- c. Verordnung über das Preisjassen und Preiskegeln vom 16. März 1961[^art_22-3].
-
-[^art_22-1]: V X 238
-[^art_22-2]: V XV 876
-[^art_22-3]: V XVI 158
-
-### § 23 Inkrafttreten <a id="art-23"></a>
-
-<sup>1</sup> Diese Verordnung tritt am 1. Oktober 1986 in Kraft. Sie ist zu veröffentlichen.
-
-G 1986 147
+G 2020-039
