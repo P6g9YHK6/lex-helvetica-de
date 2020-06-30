@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [151.1](151.1%20Bundesgesetz%20%C3%BCber%20die%20Gleichstellung%20von%20Frau%20und%20Mann%20%28Gleichstellungsgesetz%2C%20GlG%29.md) | Bundesgesetz vom 24. März 1995 über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GlG) | GlG | 1996-07-01 | 2020-07-01 ([AS 2019 2815](https://fedlex.data.admin.ch/eli/oc/2019/515)) |
+| [151.14](151.14%20Verordnung%20%C3%BCber%20die%20%C3%9Cberpr%C3%BCfung%20der%20Lohngleichheitsanalyse.md) | Verordnung vom 21. August 2019 über die Überprüfung der Lohngleichheitsanalyse |  | 2020-07-01 | 2020-07-01 ([AS 2019 2819](https://fedlex.data.admin.ch/eli/oc/2019/516)) |
 | [151.15](151.15%20Verordnung%20%C3%BCber%20Finanzhilfen%20nach%20dem%20Gleichstellungsgesetz.md) | Verordnung vom 22. Mai 1996 über Finanzhilfen nach dem Gleichstellungsgesetz |  | 1996-07-01 | 1999-01-01 ([AS 1998 2715](https://fedlex.data.admin.ch/eli/oc/1998/2715_2715_2715)) |
 | [151.21](151.21%20Verordnung%20%C3%BCber%20Menschenrechts-%20und%20Antirassismusprojekte.md) | Verordnung vom 14. Oktober 2009 über Menschenrechts- und Antirassismusprojekte |  | 2010-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [151.3](151.3%20Bundesgesetz%20%C3%BCber%20die%20Beseitigung%20von%20Benachteiligungen%E2%80%A6%20%28Behindertengleichstellungsgesetz%2C%20BehiG%29.md) | Bundesgesetz vom 13. Dezember 2002 über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen (Behindertengleichstellungsgesetz, BehiG) | BehiG | 2004-01-01 | 2020-01-01 ([AS 2019 1749](https://fedlex.data.admin.ch/eli/oc/2019/323)) |
