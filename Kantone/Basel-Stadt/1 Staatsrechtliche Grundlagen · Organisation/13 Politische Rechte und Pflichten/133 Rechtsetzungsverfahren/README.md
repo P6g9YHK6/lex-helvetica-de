@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [133.300](133.300%20Verordnung%20%C3%BCber%20das%20Vernehmlassungsverfahren%20%28Vernehmlassungsverordnung%29.md) | Verordnung über das Vernehmlassungsverfahren | Vernehmlassungsverordnung | 2007-02-18 | 2007-02-18 |
+| [133.300](133.300%20Verordnung%20%C3%BCber%20das%20Vernehmlassungsverfahren%20%28Vernehmlassungsverordnung%29.md) | Verordnung über das Vernehmlassungsverfahren | Vernehmlassungsverordnung | 2007-02-18 | 2020-07-02 ([BS RS-BS45-0000000241](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/881/pdf_file)) |
