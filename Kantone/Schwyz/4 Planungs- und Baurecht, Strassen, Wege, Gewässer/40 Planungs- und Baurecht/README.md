@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [400.311](400.311%20Regierungsratsbeschluss%20betreffend%20vorl%C3%A4ufige%20Baugebietsabgrenzung%20f%C3%BCr%20Gemeinden%20ohne%20Zonenplan.md) | Regierungsratsbeschluss betreffend vorläufige Baugebietsabgrenzung für Gemeinden ohne Zonenplan |  | 1998-04-07 | 2008-07-01 |
 | [400.312](400.312%20Verordnung%20zur%20Kantonalen%20Erschliessungszone%20L%C3%A4ntigen.md) | Verordnung zur Kantonalen Erschliessungszone Läntigen |  | 2003-08-15 | 2003-08-15 |
 | [400.313](400.313%20Verordnung%20zur%20kantonalen%20Nutzungsplanung%20Entwicklungsachse%20Urmiberg-Teil%20Brunnen%20Nord.md) | Verordnung zur kantonalen Nutzungsplanung Entwicklungsachse Urmiberg / Teil Brunnen Nord |  | 2016-06-03 | 2016-06-03 |
+| [400.314](400.314%20Verordnung%20zum%20kantonalen%20Nutzungsplan%20Anschluss%20Steinerstrasse%2C%20Schwyz.md) | Verordnung zum kantonalen Nutzungsplan Anschluss Steinerstrasse, Schwyz |  | 2020-07-03 | 2020-07-03 |
