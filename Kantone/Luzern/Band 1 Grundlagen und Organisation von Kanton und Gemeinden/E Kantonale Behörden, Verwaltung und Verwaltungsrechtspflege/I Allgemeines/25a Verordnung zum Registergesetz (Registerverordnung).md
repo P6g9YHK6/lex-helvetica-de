@@ -4,7 +4,7 @@ nr: "25a"
 title: "Verordnung zum Registergesetz"
 short: "Registerverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/25a"
-version_date: "2020-01-01"
+version_date: "2020-07-27"
 type: "Verordnung"
 adopted: "2009-11-27"
 in_force_since: "2010-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Registerverordnung)
 
-vom 27.11.2009 (Stand 01.01.2020)
+vom 27.11.2009 (Stand 27.07.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -113,9 +113,9 @@ G 2009 431
 
 ## Anhänge
 
-- [Anhang 1: Zugriffsberechtigungen kantonale Einwohnerplattform (§ 9 Registergesetz; § 4 Registerverordnung)](https://srl.lu.ch/api/annex_document_dictionaries/2217)
-- [Anhang 2: Zugriffsberechtigungen kantonales Gebäude- und Wohnungsregister (§ 10 Registergesetz, § 4 Registerverordnung)](https://srl.lu.ch/api/annex_document_dictionaries/2218)
-- [Anhang 3: Zugriffsberechtigungen kantonales Betriebs- und Unternehmensregister (§ 11 Registergesetz, § 4 Registerverordnung)](https://srl.lu.ch/api/annex_document_dictionaries/2219)
+- [Anhang 1: Zugriffsberechtigungen kantonale Einwohnerplattform (§ 9 Registergesetz; § 4 Registerverordnung)](https://srl.lu.ch/api/annex_document_dictionaries/2724)
+- [Anhang 2: Zugriffsberechtigungen kantonales Gebäude- und Wohnungsregister (§ 10 Registergesetz, § 4 Registerverordnung)](https://srl.lu.ch/api/annex_document_dictionaries/2725)
+- [Anhang 3: Zugriffsberechtigungen kantonales Betriebs- und Unternehmensregister (§ 11 Registergesetz, § 4 Registerverordnung)](https://srl.lu.ch/api/annex_document_dictionaries/2726)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -139,3 +139,4 @@ G 2009 431
 | 10.12.2019 | 01.01.2020 | Anhang 1 | Inhalt geändert | G 2019-074 |
 | 10.12.2019 | 01.01.2020 | Anhang 2 | Name und Inhalt geändert | G 2019-074 |
 | 10.12.2019 | 01.01.2020 | Anhang 3 | Inhalt geändert | G 2019-074 |
+| 21.07.2020 | 27.07.2020 | Anhang 1 | Inhalt geändert | G 2020-067 |
