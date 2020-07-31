@@ -4,7 +4,7 @@ nr: "51"
 title: "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis"
 short: "Personalgesetz, PG"
 link: "https://srl.lu.ch/app/de/texts_of_law/51"
-version_date: "2019-01-01"
+version_date: "2020-08-01"
 type: "Gesetz"
 adopted: "2001-06-26"
 in_force_since: "2003-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalgesetz, PG)
 
-vom 26.06.2001 (Stand 01.01.2019)
+vom 26.06.2001 (Stand 01.08.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -42,7 +42,7 @@ beschliesst:
 
 <sup>3</sup> Der Regierungsrat kann durch Verordnung die Dienstverhältnisse für besondere Funktionen, insbesondere für Mitglieder von Kommissionen, für Angestellte im Nebenamt und für Arbeitsverhältnisse mit Ausbildungscharakter, abweichend von diesem Gesetz regeln.
 
-<sup>4</sup> Die übrigen Gemeinwesen gemäss § 2 Unterabsatz c können die Arbeitsverhältnisse ihrer Angestellten durch rechtsetzende Erlasse selbständig regeln. Diese Regel gilt nicht für die Lehrpersonen und die Fachpersonen der schulischen Dienste; sie gilt jedoch für die an den Musikschulen tätigen Angestellten unter Vorbehalt der anstellungsrechtlichen Minimalbestimmungen zur Lohneinreihung und zur Arbeitszeit. Die §§ 65, 68 und 70 ff. (Rechtsschutz) sind für die Gemeinden und die Gemeindeverbände zwingend, soweit die öffentlich-rechtlichen Arbeitsverhältnisse nicht durch öffentlich-rechtlichen Vertrag geregelt werden.
+<sup>4</sup> Die übrigen Gemeinwesen gemäss § 2 Unterabsatz c können die Arbeitsverhältnisse ihrer Angestellten durch rechtsetzende Erlasse selbständig regeln. Diese Regel gilt nicht für die Lehrpersonen der Volksschulen und der Musikschulen sowie für die Fachpersonen der schulischen Dienste. Die §§ 65, 68 und 70 ff. (Rechtsschutz) sind für die Gemeinden und die Gemeindeverbände zwingend, soweit die öffentlich-rechtlichen Arbeitsverhältnisse nicht durch öffentlich-rechtlichen Vertrag geregelt werden.
 
 <sup>5</sup> Soweit die übrigen Gemeinwesen keine selbständigen Regelungen treffen, gelten die Vorschriften dieses Gesetzes mit Ausnahme der §§ 3, 30a, 36, 42, 43, 59, 62, 63 und 69. Die §§ 31–35 und 60 sind sinngemäss anzuwenden. § 22 gilt nicht für die Mitglieder der obersten Verwaltungsbehörden der übrigen Gemeinwesen und der ihnen gleichgestellten Behörden und Kommissionen.
 
@@ -864,3 +864,4 @@ K 2001 1707 | G 2002 305
 | 10.09.2018 | 01.01.2019 | § 25 Abs. 3, d. | geändert | G 2018-060 |
 | 10.09.2018 | 01.01.2019 | § 25 Abs. 4 | geändert | G 2018-060 |
 | 10.09.2018 | 01.01.2019 | § 25 Abs. 6 | eingefügt | G 2018-060 |
+| 18.02.2019 | 01.08.2020 | § 1 Abs. 4 | geändert | G 2019-017 |
