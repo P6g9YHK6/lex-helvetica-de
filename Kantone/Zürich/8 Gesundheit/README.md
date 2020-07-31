@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 117](https://img.shields.io/badge/Erlasse-117-A3261F)
+![Erlasse: 118](https://img.shields.io/badge/Erlasse-118-A3261F)
 
 ## Bereiche
 
@@ -12,5 +12,5 @@
 | [82](82%20Arbeit/) | Arbeit | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="82%20Arbeit/821%20Arbeitsvertrag/">821</a> Arbeitsvertrag. Arbeitsrechtliche Streitigkeiten (4)<br>📂 <a href="82%20Arbeit/822%20Arbeitnehmerschutz/">822</a> Arbeitnehmerschutz (3)<br>📂 <a href="82%20Arbeit/823%20Arbeitsmarkt%20und%20Arbeitsbeschaffung/">823</a> Arbeitsmarkt und Arbeitsbeschaffung (2)</details> |
 | [83](83%20Sozialversicherung/) | Sozialversicherung | <details><summary>18 Erlasse, Inhalt anzeigen</summary>📂 <a href="83%20Sozialversicherung/831%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/">831</a> Alters-, Hinterlassenen- und Invalidenversicherung (4)<br>📂 <a href="83%20Sozialversicherung/832%20Kranken-%20und%20Unfallversicherung/">832</a> Kranken- und Unfallversicherung (4)<br>📂 <a href="83%20Sozialversicherung/833%20BVG-%20und%20Stiftungsaufsicht/">833</a> BVG- und Stiftungsaufsicht (5)<br>📂 <a href="83%20Sozialversicherung/836%20Familienzulagen/">836</a> Familienzulagen (2)<br>📂 <a href="83%20Sozialversicherung/837%20Arbeitslosenversicherung/">837</a> Arbeitslosenversicherung (3)</details> |
 | [84](84%20Wohnverh%C3%A4ltnisse/) | Wohnverhältnisse | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="84%20Wohnverh%C3%A4ltnisse/841%20Gesetz%20%C3%BCber%20die%20Wohnbau-%20und%20Wohneigentumsf%C3%B6rderung%20%28WBFG%29.md">841</a> Gesetz über die Wohnbau- und Wohneigentumsförderung<br>📄 <a href="84%20Wohnverh%C3%A4ltnisse/841.1%20Wohnbauf%C3%B6rderungsverordnung%20%28WBFV%29.md">841.1</a> Wohnbauförderungsverordnung</details> |
-| [85](85%20F%C3%BCrsorge/) | Fürsorge | <details><summary>22 Erlasse, Inhalt anzeigen</summary>📂 <a href="85%20F%C3%BCrsorge/851%20Sozialhilfe/">851</a> Sozialhilfe (5)<br>📂 <a href="85%20F%C3%BCrsorge/852%20Kinder-%20und%20Jugendhilfe/">852</a> Kinder- und Jugendhilfe (10)<br>📂 <a href="85%20F%C3%BCrsorge/855%20Pflege/">855</a> Pflege (7)</details> |
+| [85](85%20F%C3%BCrsorge/) | Fürsorge | <details><summary>23 Erlasse, Inhalt anzeigen</summary>📂 <a href="85%20F%C3%BCrsorge/851%20Sozialhilfe/">851</a> Sozialhilfe (5)<br>📂 <a href="85%20F%C3%BCrsorge/852%20Kinder-%20und%20Jugendhilfe/">852</a> Kinder- und Jugendhilfe (11)<br>📂 <a href="85%20F%C3%BCrsorge/855%20Pflege/">855</a> Pflege (7)</details> |
 | [86](86%20Feuerpolizei%20und%20Feuerwehrwesen/) | Feuerpolizei und Feuerwehrwesen. Gebäudeversicherung | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="86%20Feuerpolizei%20und%20Feuerwehrwesen/861%20Feuerpolizei%20und%20Feuerwehrwesen/">861</a> Feuerpolizei und Feuerwehrwesen (10)<br>📂 <a href="86%20Feuerpolizei%20und%20Feuerwehrwesen/862%20Geb%C3%A4udeversicherung/">862</a> Gebäudeversicherung (3)</details> |
