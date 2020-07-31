@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [405](405%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Volksschulbildung%20%28Volksschulbildungsverordnung%2C%20VBV%29.md) | Verordnung zum Gesetz über die Volksschulbildung | Volksschulbildungsverordnung, VBV | 2005-08-01 | 2020-01-01 ([LU 2019-041](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2384/pdf_file)) |
+| [405](405%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Volksschulbildung%20%28Volksschulbildungsverordnung%2C%20VBV%29.md) | Verordnung zum Gesetz über die Volksschulbildung | Volksschulbildungsverordnung, VBV | 2005-08-01 | 2020-08-01 ([LU 2020-029](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2449/pdf_file)) |
 | [406](406%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderangebote%20der%20Volksschule.md) | Verordnung über die Förderangebote der Volksschule |  | 2005-08-01 | 2015-08-01 ([LU 2015-13](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1398/pdf_file)) |
 | [408](408%20Verordnung%20%C3%BCber%20die%20Schuldienste.md) | Verordnung über die Schuldienste |  | 2003-01-01 | 2018-04-01 ([LU 2018-016](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2251/pdf_file)) |
 | [409](409%20Verordnung%20%C3%BCber%20die%20Sonderschulung.md) | Verordnung über die Sonderschulung |  | 2005-08-01 | 2020-01-01 ([LU 2020-002](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2422/pdf_file)) |
