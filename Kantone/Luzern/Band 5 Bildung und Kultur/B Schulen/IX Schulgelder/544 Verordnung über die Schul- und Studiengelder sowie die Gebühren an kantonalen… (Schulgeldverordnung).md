@@ -4,7 +4,7 @@ nr: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 short: "Schulgeldverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/544"
-version_date: "2018-08-01"
+version_date: "2020-08-01"
 type: "Verordnung"
 adopted: "2015-03-03"
 in_force_since: "2006-10-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Schulgeldverordnung)
 
-vom 03.03.2015 (Stand 01.08.2018)
+vom 03.03.2015 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -103,15 +103,15 @@ beschliesst:
 - b. Schulgelder pro Schuljahr:
   - 1. Lernende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton, nach erfülltem 9. Schuljahr · Fr. 465.–
   - 2. Den übrigen Lernenden wird nebst dem allgemeinen Schulgeld eine Gebühr auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
-  - 3. Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete):
-  - 3.1. obligatorisches Instrument oder Gesang (nach Erfüllen der obligatorischen Schulzeit) · Fr. 1030.–
-  - 3.2. erstes freiwilliges Instrument oder Gesang · Fr. 1030.–
-  - 3.3. zweites freiwilliges Instrument oder Gesang · Fr. 2100.–
-  - 4. Instrumental- oder Gesangsunterricht für Lernende mit Schwerpunktfach Musik, Lernende von Musikklassen (exkl. allfällige Instrumentenmiete):
-  - 4.1. obligatorisches Instrument oder Gesang pro Lektion von 60 Minuten (nach Erfüllen der obligatorischen Schulzeit) · Fr. 1030.–
-  - 4.2. freiwilliger Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete) für erstes freiwilliges Instrument oder Gesang · Fr. 1030.–
-  - 4.3. freiwilliger Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete) für zweites freiwilliges Instrument oder Gesang · Fr. 2100.–
-  - 5. Für Lernende von Musikklassen bleiben für den Besuch von weiteren Musikfächern an der Musikhochschule Luzern besondere Anordnungen vorbehalten.
+  - 3. …
+  - 3.1. …
+  - 3.2. …
+  - 3.3. …
+  - 4. …
+  - 4.1. …
+  - 4.2. …
+  - 4.3. …
+  - 5. …
   - 6. Mahlzeitenbeiträge (hauswirtschaftlicher Unterricht), pro Jahreskurs · Fr. 140.–
 
 <sup>2</sup> Es werden an der Maturitätsschule für Erwachsene folgende Gebühren und Schulgelder erhoben:
@@ -139,14 +139,8 @@ beschliesst:
 
 - a. Lernende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton · Fr. 465.–
 - b. Den übrigen Lernenden wird nebst dem allgemeinen Schulgeld eine Gebühr auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
-- c. Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete):
-  - 1. obligatorisches Instrument oder Gesang · Fr. 1030.–
-  - 2. erstes freiwilliges Instrument oder Gesang · Fr. 1030.–
-  - 3. zweites freiwilliges Instrument oder Gesang · Fr. 2100.–
-- d. Instrumental- oder Gesangsunterricht für Lernende von Fachmittelschulen mit Profil Musik (exkl. allfällige Instrumentenmiete):
-  - 1. obligatorisches Instrument oder Gesang, pro Lektion von 60 Minuten · Fr. 1030.–
-  - 2. freiwilliger Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete) beim ersten freiwilligen Instrument oder Gesang · Fr. 1030.–
-  - 3. freiwilliger Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete) beim zweiten freiwilligen Instrument oder Gesang · Fr. 2100.–
+- c. …
+- d. …
 - e. Vorbereitungskurs auf die Aufnahmeprüfung Berufsmaturität Fachklasse Grafik · Fr. 150.–
 - f. Grundlagenkurs Grafik · Fr. 580.–
 
@@ -239,6 +233,7 @@ beschliesst:
   - 1. Zertifikat · Fr. 230.–
   - 2. Bachelor-Diplomprüfungen, pro Semester (insgesamt maximal Fr. 420.–) · Fr. 70.–
   - 3. Master-Diplomprüfungen, pro Semester (insgesamt maximal Fr. 210.–) · Fr. 70.–
+  - 3.<sup>bis</sup> Master-Diplomprüfungen im Masterstudiengang Joint Medical Master der Universitäten Luzern und Zürich, pro Studienjahr · Fr. 160.–
   - 4. Doktorat · Fr. 120.–
   - 5. Diplomprüfung Religionspädagogisches Institut · Fr. 230.–
   - 6. Zertifikat Religionspädagogisches Institut · Fr. 120.–
@@ -287,9 +282,7 @@ beschliesst:
 
 <sup>1</sup> Für Spezialangebote (Freikurse, Freifächer, Stützkurse, Förderkurse, Deutsch als Zweitsprache) können die Schulleitungen ein Kursgeld oder eine Einschreibegebühr von höchstens 270 Franken erheben.
 
-### § 14a Geschwisterrabatt Instrumental- oder Gesangsunterricht <a id="art-14a"></a>
-
-<sup>1</sup> Die Gymnasien, Fachmittelschulen, Wirtschaftsmittelschulen, die Gesundheitsmittelschule, die Informatikmittelschule und die Fachklasse Grafik gewähren einen Geschwisterrabatt für den obligatorischen oder den ersten freiwilligen Instrumental- oder Gesangsunterricht von je Fr. 100.– pro Lernenden oder Lernende.
+### § 14a … <a id="art-14a"></a>
 
 ### § 15 Benützungsgebühren und Beiträge zur Schadendeckung <a id="art-15"></a>
 
@@ -309,11 +302,11 @@ beschliesst:
 
 ### § 19 Aufnahmebestätigung und Abmeldung <a id="art-19"></a>
 
-<sup>1</sup> Die Schul- und Studiengelder, einschliesslich jener für den Instrumentalunterricht, werden auch geschuldet, wenn eine Abmeldung nicht innert 30 Tagen seit Erhalt der schriftlichen Aufnahmebestätigung der Schule erfolgt.
+<sup>1</sup> Die Schul- und Studiengelder werden auch geschuldet, wenn eine Abmeldung nicht innert 30 Tagen seit Erhalt der schriftlichen Aufnahmebestätigung der Schule erfolgt.
 
 ### § 20 Erlass und Teilzahlung <a id="art-20"></a>
 
-<sup>1</sup> In Härtefällen können die Rektorate der Universität Luzern und der Pädagogischen Hochschule Luzern Zahlungspflichtigen das Schul- und Studiengeld ganz oder teilweise erlassen oder Teilzahlungen bewilligen. Bei den übrigen Schulen liegt diese Kompetenz bei Zahlungspflichtigen mit Wohnsitz im Kanton Luzern bei den Schulleitungen, bei ausserkantonalen Zahlungspflichtigen beim Bildungs- und Kulturdepartement. Beim freiwilligen Instrumental- und Gesangsunterricht können die Schulleitungen das Schulgeld anteilsmässig erlassen, wenn besondere Gründe (Relegation, Schulaustritt, Arztzeugnis usw.) vorliegen. Werden Sozialhilfe, Stipendien oder Studiendarlehen bezogen, ist ein Erlass ausgeschlossen. Gebühren für Aufnahmeverfahren können nicht erlassen werden.
+<sup>1</sup> In Härtefällen können die Rektorate der Universität Luzern und der Pädagogischen Hochschule Luzern Zahlungspflichtigen das Schul- und Studiengeld ganz oder teilweise erlassen oder Teilzahlungen bewilligen. Bei den übrigen Schulen liegt diese Kompetenz bei Zahlungspflichtigen mit Wohnsitz im Kanton Luzern bei den Schulleitungen, bei ausserkantonalen Zahlungspflichtigen beim Bildungs- und Kulturdepartement. Werden Sozialhilfe, Stipendien oder Studiendarlehen bezogen, ist ein Erlass ausgeschlossen. Gebühren für Aufnahmeverfahren können nicht erlassen werden.
 
 ### § 21 Gaststudierende <a id="art-21"></a>
 
@@ -401,3 +394,18 @@ G 2015 94
 | 13.03.2018 | 01.08.2018 | § 11 Abs. 1, b. | geändert | G 2018-021 |
 | 13.03.2018 | 01.08.2018 | § 15 Abs. 1 | geändert | G 2018-021 |
 | 13.03.2018 | 01.08.2018 | § 20 Abs. 1 | geändert | G 2018-021 |
+| 10.03.2020 | 01.08.2020 | § 3 Abs. 1, b., 3. | aufgehoben | G 2020-017 |
+| 10.03.2020 | 01.08.2020 | § 3 Abs. 1, b., 3.1. | aufgehoben | G 2020-017 |
+| 10.03.2020 | 01.08.2020 | § 3 Abs. 1, b., 3.2. | aufgehoben | G 2020-017 |
+| 10.03.2020 | 01.08.2020 | § 3 Abs. 1, b., 3.3. | aufgehoben | G 2020-017 |
+| 10.03.2020 | 01.08.2020 | § 3 Abs. 1, b., 4. | aufgehoben | G 2020-017 |
+| 10.03.2020 | 01.08.2020 | § 3 Abs. 1, b., 4.1. | aufgehoben | G 2020-017 |
+| 10.03.2020 | 01.08.2020 | § 3 Abs. 1, b., 4.2. | aufgehoben | G 2020-017 |
+| 10.03.2020 | 01.08.2020 | § 3 Abs. 1, b., 4.3. | aufgehoben | G 2020-017 |
+| 10.03.2020 | 01.08.2020 | § 3 Abs. 1, b., 5. | aufgehoben | G 2020-017 |
+| 10.03.2020 | 01.08.2020 | § 4 Abs. 2, c. | aufgehoben | G 2020-017 |
+| 10.03.2020 | 01.08.2020 | § 4 Abs. 2, d. | aufgehoben | G 2020-017 |
+| 10.03.2020 | 01.08.2020 | § 14a | aufgehoben | G 2020-017 |
+| 10.03.2020 | 01.08.2020 | § 19 Abs. 1 | geändert | G 2020-017 |
+| 10.03.2020 | 01.08.2020 | § 20 Abs. 1 | geändert | G 2020-017 |
+| 07.04.2020 | 01.08.2020 | § 10 Abs. 1, a., 3.<sup>bis</sup> | eingefügt | G 2020-030 |
