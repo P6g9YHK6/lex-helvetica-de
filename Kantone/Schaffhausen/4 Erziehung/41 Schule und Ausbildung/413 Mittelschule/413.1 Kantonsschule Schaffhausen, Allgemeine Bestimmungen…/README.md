@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [413.101](413.101%20Verordnung%20des%20Erziehungsrates%20betreffend%20die%20Schulordnung%20der%20Kantonsschule%20Schaffhausen.md) | Verordnung des Erziehungsrates betreffend die Schulordnung der Kantonsschule Schaffhausen |  | 2001-01-01 | 2007-08-01 |
+| [413.101](413.101%20Verordnung%20des%20Erziehungsrates%20betreffend%20die%20Schulordnung%20der%20Kantonsschule%20Schaffhausen.md) | Verordnung des Erziehungsrates betreffend die Schulordnung der Kantonsschule Schaffhausen |  | 2001-01-01 | 2020-08-01 |
 | [413.102](413.102%20Verordnung%20des%20Erziehungsrates%20betreffend%20die%20Aufsichtskommission%20der%20Kantonsschule.md) | Verordnung des Erziehungsrates betreffend die Aufsichtskommission der Kantonsschule |  | 1984-04-24 | 2007-08-01 |
 | [413.103](413.103%20Verordnung%20betreffend%20die%20Schulleitung%20der%20Kantonsschule.md) | Verordnung betreffend die Schulleitung der Kantonsschule |  | 2002-01-01 | 2012-08-01 |
 | [413.105](413.105%20Verordnung%20des%20Erziehungsrates%20betreffend%20die%20Lehrerkonferenzen%E2%80%A6%20%28Konferenzreglement%20der%20Kantonsschule%29.md) | Verordnung des Erziehungsrates betreffend die Lehrerkonferenzen der Kantonsschule | Konferenzreglement der Kantonsschule | 2002-01-01 | 2007-08-01 |
