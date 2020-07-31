@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [414.11](414.11%20Gesetz%20%C3%BCber%20die%20kantonalen%20Schulen.md) | Gesetz über die kantonalen Schulen |  | 2005-02-26 | 2018-01-01 ([ZG 2017/075](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2555/pdf_file)) |
+| [414.11](414.11%20Gesetz%20%C3%BCber%20die%20kantonalen%20Schulen.md) | Gesetz über die kantonalen Schulen |  | 2005-02-26 | 2020-08-01 ([ZG 2020/033](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2759/pdf_file)) |
 | [414.111](414.111%20Verordnung%20%C3%BCber%20die%20Kantonsschule.md) | Verordnung über die Kantonsschule |  | 2005-05-28 | 2018-08-01 |
 | [414.112](414.112%20Verordnung%20%C3%BCber%20die%20Kantonsschule%20Menzingen.md) | Verordnung über die Kantonsschule Menzingen |  | 2005-05-28 | 2018-08-01 |
 | [414.121](414.121%20Reglement%20f%C3%BCr%20den%20Eintritt%20in%20die%20und%20den%20Wechsel%20zwischen%20den%20kantonalen%20Mittelschulen.md) | Reglement für den Eintritt in die und den Wechsel zwischen den kantonalen Mittelschulen |  | 2018-08-01 | 2018-08-01 ([ZG 2018/027](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2589/pdf_file)) |
