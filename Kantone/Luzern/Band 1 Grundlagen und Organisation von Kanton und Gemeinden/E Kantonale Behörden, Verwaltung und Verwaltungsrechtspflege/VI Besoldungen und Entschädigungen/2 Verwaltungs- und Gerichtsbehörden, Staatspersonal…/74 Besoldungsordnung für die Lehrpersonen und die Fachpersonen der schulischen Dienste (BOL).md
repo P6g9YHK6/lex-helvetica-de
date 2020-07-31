@@ -4,7 +4,7 @@ nr: "74"
 title: "Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 short: "BOL"
 link: "https://srl.lu.ch/app/de/texts_of_law/74"
-version_date: "2012-01-01"
+version_date: "2020-08-01"
 type: "Anderes"
 adopted: "2005-05-02"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (BOL)
 
-vom 02.05.2005 (Stand 01.01.2012)
+vom 02.05.2005 (Stand 01.08.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -86,6 +86,7 @@ beschliesst:
 | B | Tertiärstufe | 26–31 |
 | C | Sekundarstufe II | 21–26 |
 | D | obligatorische Schulzeit | 8–24 |
+| E | Musikschullehrpersonen kommunale Musikschulen | 18–20 |
 
 <sup>2</sup> An der Universität sind der Rektor oder die Rektorin, die Dekaninnen und Dekane, die Professorinnen und Professoren und die weiteren Dozierenden den Lohnklassen 26–35 zugeordnet. Der Regierungsrat regelt auf Antrag des Universitätsrates das Nähere.
 
@@ -123,3 +124,4 @@ K 2005 1122 | G 2005 117
 | 12.09.2011 | 01.01.2012 | § 1 | geändert | G 2011 287 |
 | 12.09.2011 | 01.01.2012 | § 2 | geändert | G 2011 287 |
 | 12.09.2011 | 01.01.2012 | § 3 | aufgehoben | G 2011 287 |
+| 18.02.2019 | 01.08.2020 | § 2 Abs. 1, Tabelle, "E" | eingefügt | G 2019-018 |
