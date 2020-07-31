@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
+![Erlasse: 41](https://img.shields.io/badge/Erlasse-41-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [IV B](IV%20B/) | Erlasse ohne SR-Nummer | <details><summary>40 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20B/1%20Allgemeines/">IV B/1</a> Allgemeines (12)<br>📂 <a href="IV%20B/3%20Volksschule/">IV B/3</a> Volksschule (5)<br>📂 <a href="IV%20B/4%20Kantonsschule/">IV B/4</a> Kantonsschule (7)<br>📂 <a href="IV%20B/5%20Berufsvorbereitung/">IV B/5</a> Berufsvorbereitung – Berufsbildung –Weiterbildungs- und Berufsschulen (9)<br>📂 <a href="IV%20B/6%20Musikunterricht/">IV B/6</a> Musikunterricht (2)<br>📂 <a href="IV%20B/7%20Hochschule/">IV B/7</a> Hochschule (5)</details> |
+| [IV B](IV%20B/) | Erlasse ohne SR-Nummer | <details><summary>41 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20B/1%20Allgemeines/">IV B/1</a> Allgemeines (12)<br>📂 <a href="IV%20B/3%20Volksschule/">IV B/3</a> Volksschule (5)<br>📂 <a href="IV%20B/4%20Kantonsschule/">IV B/4</a> Kantonsschule (8)<br>📂 <a href="IV%20B/5%20Berufsvorbereitung/">IV B/5</a> Berufsvorbereitung – Berufsbildung –Weiterbildungs- und Berufsschulen (9)<br>📂 <a href="IV%20B/6%20Musikunterricht/">IV B/6</a> Musikunterricht (2)<br>📂 <a href="IV%20B/7%20Hochschule/">IV B/7</a> Hochschule (5)</details> |
