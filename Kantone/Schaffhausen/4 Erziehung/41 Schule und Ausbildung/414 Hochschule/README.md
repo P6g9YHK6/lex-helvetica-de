@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,8 @@
 | [414.130](414.130%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20schweizerischen%20Hochschulbereich%20%28Hochschulkonkordat%29.md) | Interkantonale Vereinbarung über den schweizerischen Hochschulbereich | Hochschulkonkordat | 2015-01-01 | 2015-01-01 |
 | [414.140](414.140%20Beschluss%20%C3%BCber%20die%20Genehmigung%20des%20Beitritts%20zur%20interkantonalen%20Vereinbarung%E2%80%A6%20%28Hochschulkonkordat%29.md) | Beschluss über die Genehmigung des Beitritts zur interkantonalen Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat) |  | 2014-05-22 | 2014-05-22 |
 | [414.150](414.150%20Beschluss%20betreffend%20Austritt%20aus%20der%20IUV%201997%20und%20Genehmigung%20des%20Beitritts%20zur%20totalrevidierten%E2%80%A6.md) | Beschluss betreffend Austritt aus der IUV 1997 und Genehmigung des Beitritts zur totalrevidierten Interkantonalen Vereinbarung über die Beiträge an Ausbildungskosten von universitären Hochschulen (Interkantonale Universitätsvereinbarung; IUV 2019) |  | 2020-05-12 | 2020-05-12 |
+| [414.201](414.201%20Verordnung%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20Schaffhausen.md) | Verordnung über die Pädagogische Hochschule Schaffhausen |  | 2020-08-01 | 2020-08-01 |
+| [414.203](414.203%20Verordnung%20des%20Hochschulrates%20betreffend%20die%20Hochschul-%20und%20Disziplinarordnung%20f%C3%BCr%20Studierende%E2%80%A6.md) | Verordnung des Hochschulrates betreffend die Hochschul- und Disziplinarordnung für Studierende der Pädagogischen Hochschule Schaffhausen | Hochschul- und Disziplinarordnung | 2020-08-01 | 2020-08-01 |
+| [414.204](414.204%20Verordnung%20des%20Hochschulrates%20betreffend%20die%20Studieng%C3%A4nge%20im%20Leistungsbereich%E2%80%A6%20%28Studiengangverordnung%29.md) | Verordnung des Hochschulrates betreffend die Studiengänge im Leistungsbereich Ausbildung der Pädagogischen Hochschule Schaffhausen | Studiengangverordnung | 2020-08-01 | 2020-08-01 |
+| [414.205](414.205%20Verordnung%20des%20Hochschulrates%20%C3%BCber%20die%20Zulassung%20und%20die%20Anmeldung%20zum%20Studium%E2%80%A6%20%28Zulassungsverordnung%29.md) | Verordnung des Hochschulrates über die Zulassung und die Anmeldung zum Studium im Leistungsbereich Ausbildung an der Pädagogischen Hochschule Schaffhausen | Zulassungsverordnung | 2020-08-01 | 2020-08-01 |
+| [414.206](414.206%20Verordnung%20des%20Hochschulrates%20betreffend%20Leistungsnachweise%2C%20Pr%C3%BCfungen%E2%80%A6%20%28Pr%C3%BCfungsverordnung%29.md) | Verordnung des Hochschulrates betreffend Leistungsnachweise, Prüfungen und Eignungsabklärung im Leistungsbereich Ausbildung an der Pädagogischen Hochschule Schaffhausen | Prüfungsverordnung | 2020-08-01 | 2020-08-01 |
