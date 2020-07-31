@@ -3,7 +3,7 @@ canton: "LU"
 nr: "438"
 title: "Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/438"
-version_date: "2020-01-01"
+version_date: "2020-08-01"
 type: "Reglement"
 adopted: "2004-12-14"
 in_force_since: "2006-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern
 
-vom 14.12.2004 (Stand 01.01.2020)
+vom 14.12.2004 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -77,7 +77,7 @@ beschliesst:
 
 <sup>2</sup> Die berufsfeldbezogenen Fächer richten sich nach dem Lehrplan im gewählten Berufsfeld.
 
-<sup>3</sup> Für Lernende mit Berufsfeld Pädagogik oder Musik ist Instrumental- oder Sologesangsunterricht obligatorisch. Die Lernenden können von der Schulleitung verpflichtet werden, in einem Ensemble der Schule mitzuwirken.
+<sup>3</sup> Für Lernende mit Berufsfeld Pädagogik oder Musik ist Instrumental- oder Sologesangsunterricht obligatorisch. Die Lernenden können von der Schulleitung verpflichtet werden, in einem Ensemble der Schule mitzuwirken. Der Unterricht wird in der Regel an der kommunalen Musikschule am Standort der Schule belegt. Die Lektionen im Einzelunterricht dauern in der Regel 40 Minuten. Das Schulgeld beträgt 1030 Franken pro Schuljahr.
 
 <sup>4</sup> …
 
