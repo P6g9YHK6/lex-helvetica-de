@@ -3,7 +3,7 @@ canton: "LU"
 nr: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 link: "https://srl.lu.ch/app/de/texts_of_law/432"
-version_date: "2018-10-01"
+version_date: "2020-08-01"
 type: "Verordnung"
 adopted: "2006-06-06"
 in_force_since: "2006-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung
 
-vom 06.06.2006 (Stand 01.10.2018)
+vom 06.06.2006 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -784,7 +784,9 @@ beschliesst:
 - b. an die Entwicklungs- und Initialisierungskosten von besonders innovativen Angeboten (Anschubfinanzierung),
 - c. für Angebote, deren Absolvierung gesetzlich vorgeschrieben ist.
 
-<sup>3</sup> Bei der allgemeinen Weiterbildung decken die Beiträge an Angebote gemäss § 47 des Gesetzes höchstens 50 Prozent der Kosten.
+<sup>3</sup> Bei der allgemeinen Weiterbildung decken die Beiträge an Angebote gemäss § 47 des Gesetzes höchstens 50 Prozent der Kosten. Für Angebote zum Erwerb und zum Erhalt von Grundkompetenzen Erwachsener gemäss dem Bundesgesetz über die Weiterbildung vom 20. Juni 2014[^art_83-1] können höhere Beiträge gewährt werden.
+
+[^art_83-1]: SR [419.1](https://db.clex.ch/link/Bund/419.1/de)
 
 #### § 84 Qualifikationsverfahren <a id="art-84"></a>
 
