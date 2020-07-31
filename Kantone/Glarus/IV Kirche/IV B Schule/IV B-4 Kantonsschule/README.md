@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [IV B/4/4](IV%20B-4-4%20Verordnung%20%C3%BCber%20die%20Aufnahme%20in%20die%20Kantonsschule.md) | Verordnung über die Aufnahme in die Kantonsschule |  | 2005-01-01 | 2019-08-01 |
 | [IV B/4/5](IV%20B-4-5%20Reglement%20f%C3%BCr%20die%20Maturit%C3%A4tspr%C3%BCfungen%20an%20der%20Kantonsschule%20Glarus%20%28Maturit%C3%A4tspr%C3%BCfungsreglement%29.md) | Reglement für die Maturitätsprüfungen an der Kantonsschule Glarus | Maturitätsprüfungsreglement | 1996-08-01 | 2016-02-01 |
 | [IV B/4/5/1](IV%20B-4-5-1%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%E2%80%A6%20%28Maturit%C3%A4ts-Anerkennungsreglement%3B%20MAR%29.md) | Reglement über die Anerkennung von gymnasialen Maturitätsausweisen | Maturitäts-Anerkennungsreglement; MAR | 1995-08-01 | 1995-08-01 |
+| [IV B/4/6](IV%20B-4-6%20Reglement%20%C3%BCber%20den%20Bildungsgang%20Sportschule%20der%20Kantonsschule%20Glarus%20%28Sportschulreglement%2C%20RSpSch%29.md) | Reglement über den Bildungsgang Sportschule der Kantonsschule Glarus | Sportschulreglement, RSpSch | 2020-08-01 | 2020-08-01 ([GL SBE 2020 28](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/407/pdf_file)) |
