@@ -4,7 +4,7 @@ nr: "502"
 title: "Verordnung zum Gesetz über die Gymnasialbildung"
 short: "GymBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/502"
-version_date: "2019-08-01"
+version_date: "2020-08-01"
 type: "Verordnung"
 adopted: "2001-06-19"
 in_force_since: "2005-10-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GymBV)
 
-vom 19.06.2001 (Stand 01.08.2019)
+vom 19.06.2001 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -102,9 +102,9 @@ beschliesst:
 
 <sup>2</sup> Die Schulleitung kann Studierende auf begründetes Gesuch hin vom Instrumental- oder vom Gesangsunterricht dispensieren.
 
-<sup>3</sup> Der Instrumental- oder der Gesangsunterricht kann an den Gymnasien des Kantons Luzern, an den kommunalen Musikschulen oder an der Hochschule Luzern – Musik belegt werden.
+<sup>3</sup> Der Instrumental- oder der Sologesangsunterricht wird in der Regel an der kommunalen Musikschule am Standort des Gymnasiums belegt.
 
-<sup>4</sup> Die Lektionen im Einzelunterricht dauern in der Regel 40 Minuten.
+<sup>4</sup> Die Lektionen im Einzelunterricht dauern in der Regel 40 Minuten. Das Schulgeld beträgt nach Erfüllen der obligatorischen Schulzeit 1030 Franken pro Schuljahr.
 
 ### § 9 Klassenbestände <a id="art-9"></a>
 
@@ -577,6 +577,18 @@ beschliesst:
 
 [^art_56-1]: SRL Nr. [408](https://srl.lu.ch/data/408/de)
 
+## 10a Finanzielles
+
+### § 56a Gemeindebeiträge <a id="art-56a"></a>
+
+<sup>1</sup> Die Gemeindebeiträge decken 50 Prozent der gesamten Betriebskosten der Kantonsschulen für die Lernenden während der obligatorischen Schulzeit. Sie werden dem Kanton von der Wohnortgemeinde des oder der Lernenden in Form eines Pro-Kopf-Beitrages ausgerichtet.
+
+<sup>2</sup> Der Beitrag pro Lernenden und Lernende und Schuljahr wird von der Dienststelle Gymnasialbildung gestützt auf die Betriebskosten des vorletzten Jahres jährlich neu berechnet.
+
+<sup>3</sup> Für die Berechnung des Gemeindebeitrages ist die Anzahl Lernender in der obligatorischen Schulzeit am 1. September des laufenden Schuljahres massgebend.
+
+<sup>4</sup> Gemeindebeiträge an private Gymnasien entsprechen den Beiträgen an die Kantonsschulen und stehen unter dem Vorbehalt gemäss § 51 Absatz 4.
+
 ## 11 Schlussbestimmungen
 
 ### § 57 Rechtsmittel <a id="art-57"></a>
@@ -669,3 +681,7 @@ G 2001 170
 | 16.01.2018 | 01.02.2018 | § 33a Abs. 4 | geändert | G 2018-008 |
 | 11.06.2019 | 01.08.2019 | § 4 Abs. 2 | geändert | G 2019-022 |
 | 11.06.2019 | 01.08.2019 | § 34 Abs. 2 | geändert | G 2019-022 |
+| 10.03.2020 | 01.08.2020 | § 8 Abs. 3 | geändert | G 2020-017 |
+| 10.03.2020 | 01.08.2020 | § 8 Abs. 4 | geändert | G 2020-017 |
+| 24.03.2020 | 01.08.2020 | Titel 10a | eingefügt | G 2020-022 |
+| 24.03.2020 | 01.08.2020 | § 56a | eingefügt | G 2020-022 |
