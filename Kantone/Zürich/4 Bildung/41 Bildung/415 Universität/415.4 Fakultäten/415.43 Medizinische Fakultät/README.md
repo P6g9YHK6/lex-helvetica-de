@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -12,7 +12,9 @@
 | [415.432](415.432%20Verordnung%20%C3%BCber%20die%20Zulassungsbeschr%C3%A4nkungen%20zu%20den%20medizinischen%20Studieng%C3%A4ngen%20der%20Universit%C3%A4t%E2%80%A6%20%28VZMS%29.md) | Verordnung über die Zulassungsbeschränkungen zu den medizinischen Studiengängen der Universität Zürich | VZMS | 2000-01-01 | 2020-05-15 |
 | [415.433.1](415.433.1%20Verordnung%20%C3%BCber%20die%20Promotion%20zur%20Doktorin%20oder%20zum%20Doktor%20der%20Medizin%2C%20der%20Zahnmedizin%E2%80%A6.md) | Verordnung über die Promotion zur Doktorin oder zum Doktor der Medizin, der Zahnmedizin und der Chiropraktischen Medizin an der Medizinischen Fakultät der Universität Zürich | Promotionsverordnung Dr. med. / Dr. med. dent. / Dr. med. chiro. | 2001-10-01 | 2015-08-01 |
 | [415.433.3](415.433.3%20Verordnung%20%C3%BCber%20die%20Promotion%20zum%20Doctor%20scientiarum%20medicarum%20%28Dr.%20sc.%20med.%29%E2%80%A6%20%28Promotionsverordnung%29.md) | Verordnung über die Promotion zum Doctor scientiarum medicarum (Dr. sc. med.) an der Medizinischen Fakultät der Universität Zürich | Promotionsverordnung | 2009-04-01 | 2009-04-01 |
-| [415.433.5](415.433.5%20Rahmenverordnung%20f%C3%BCr%20das%20Studium%20in%20den%20Bachelor-%20und%20Masterstudieng%C3%A4ngen%E2%80%A6%20%28RVO%20MeF%29.md) | Rahmenverordnung für das Studium in den Bachelor- und Masterstudiengängen an der Medizinischen Fakultät der Universität Zürich | RVO MeF | 2007-09-01 | 2015-01-01 |
+| [415.433.5](415.433.5%20Rahmenverordnung%20%C3%BCber%20die%20Bachelor-%20und%20Masterstudieng%C3%A4nge%20an%20der%20Medizinischen%20Fakult%C3%A4t%E2%80%A6%20%28RVO%20MeF%29.md) | Rahmenverordnung über die Bachelor- und Masterstudiengänge an der Medizinischen Fakultät der Universität Zürich | RVO MeF | 2007-09-01 | 2020-08-01 |
+| [415.433.91](415.433.91%20Rahmenverordnung%20%C3%BCber%20den%20Joint%20Degree%20Masterstudiengang%20in%20Humanmedizin%20%C2%ABJoint%E2%80%A6%20%28RVO%20JMM-HSG-UZH%29.md) | Rahmenverordnung über den Joint Degree Masterstudiengang in Humanmedizin «Joint Medical Master» an der School of Medicine der Universität St. Gallen HSG und an der Medizinischen Fakultät der Universität Zürich | RVO JMM-HSG/UZH | 2020-08-01 | 2020-08-01 |
+| [415.433.92](415.433.92%20Rahmenverordnung%20%C3%BCber%20den%20Joint%20Degree%20Masterstudiengang%20in%20Humanmedizin%20%C2%ABJoint%E2%80%A6%20%28RVO%20JMM-UniLU-UZH%29.md) | Rahmenverordnung über den Joint Degree Masterstudiengang in Humanmedizin «Joint Medical Master» am Departement Gesundheitswissenschaften und Medizin der Universität Luzern und an der Medizinischen Fakultät der Universität Zürich | RVO JMM-UniLU/UZH | 2020-08-01 | 2020-08-01 |
 | [415.435](415.435%20Verordnung%20%C3%BCber%20das%20Zentrum%20f%C3%BCr%20Klinische%20Forschung%20an%20der%20Medizinischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%E2%80%A6.md) | Verordnung über das Zentrum für Klinische Forschung an der Medizinischen Fakultät der Universität Zürich |  | 2000-12-01 | 2000-12-01 |
 | [415.437](415.437%20Verordnung%20%C3%BCber%20das%20Zentrum%20f%C3%BCr%20Zahnmedizin%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28V-ZZM%29.md) | Verordnung über das Zentrum für Zahnmedizin der Universität Zürich | V-ZZM | 2002-12-01 | 2019-02-01 |
 | [415.438](415.438%20Habilitationsordnung%20der%20Medizinischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28HabilO%20MeF%29.md) | Habilitationsordnung der Medizinischen Fakultät der Universität Zürich | HabilO MeF | 2004-09-01 | 2008-10-01 |
