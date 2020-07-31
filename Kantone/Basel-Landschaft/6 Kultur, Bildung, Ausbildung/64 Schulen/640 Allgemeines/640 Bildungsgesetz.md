@@ -3,7 +3,7 @@ canton: "BL"
 nr: "640"
 title: "Bildungsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/640"
-version_date: "2020-05-01"
+version_date: "2020-08-01"
 type: "Gesetz"
 adopted: "2002-06-06"
 in_force_since: "2005-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Bildungsgesetz
 
-Vom 06.06.2002 (Stand 01.05.2020)
+Vom 06.06.2002 (Stand 01.08.2020)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -62,7 +62,9 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 - c. Die Universität, die Fachhochschule, die Höhere Fachschule und die anderen Angebote der höheren Berufsbildung bilden zusammen die Tertiärstufe.
 - d. Die Erwachsenenbildung wird als Quartärstufe bezeichnet.
 
-<sup>3<sup>bis</sup></sup> Brückenangebote sind schulische und duale Angebote, die im Anschluss an die Sekundarstufe I den Übertritt in die berufliche Grundbildung erleichtern, namentlich für den Dienstleistungssektor, den kaufmännischen Bereich, das Gewerbe, die Industrie und die Hauswirtschaft.
+<sup>3<sup>bis</sup></sup> Brückenangebote sind schulische und duale Angebote, die im Anschluss an die Sekundarstufe I den Übertritt in die berufliche Grundbildung erleichtern.
+
+<sup>3<sup>ter</sup></sup> Die Berufsintegration umfasst Angebote, die eine nachhaltige Integration in eine berufliche Erstausbildung unterstützen, wenn eine solche nicht erreicht wird oder wurde oder ernsthaft gefährdet ist.
 
 <sup>4</sup> Lehrbetriebe sind Betriebe, in denen Berufslernende parallel zur Ausbildung an der Berufsfachschule und in den Überbetrieblichen Kursen eine berufliche Grundbildung absolvieren.
 
@@ -128,10 +130,11 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 - b. die Primarschule;
 - c. die Sekundarschule;
 - c.<sup>bis</sup> die Brückenangebote;
+- c<sup>ter</sup>. die Berufsintegration;
 - d. die berufliche Grundbildung in Berufsfachschulen, Lehrbetrieben und Überbetrieblichen Kursen;
-- e. die Berufsvorbereitende Schule BVS 2 und die Fachmittelschule;
+- e. die Fachmittelschule;
 - f. das Gymnasium;
-- g. die Spezielle Förderung bis zur Beendigung der Sekundarstufe II;
+- g. die Spezielle Förderung bis zur Beendigung der Sekundarstufe I;
 - h. die Sonderschulung;
 - i. die Musikschule;
 - j. die Tertiärstufe;
@@ -177,15 +180,15 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 #### § 9 Unentgeltlichkeit <a id="art-9"></a>
 
-<sup>1</sup> Für die im Kanton wohnenden Schülerinnen und Schüler sind an den öffentlichen Schulen des Kantons und der Einwohnergemeinden unentgeltlich:
+<sup>1</sup> Für die im Kanton wohnhaften Schülerinnen und Schüler sind an den öffentlichen Schulen des Kantons und der Einwohnergemeinden unentgeltlich:
 
-- a. der Unterricht und die Spezielle Förderung an der Volksschule und der Sekundarstufe II;
+- a. der Unterricht und die Spezielle Förderung an der Volksschule;
 - b. die Sonderschulung;
 - c. die Lehrmittel, Schulmaterialien und Unterrichtshilfen an der Volksschule.
 
-<sup>2</sup> Für die im Kanton wohnenden Schülerinnen und Schüler bzw. Erwachsenen sind folgende Schuldienste unentgeltlich:
+<sup>2</sup> Für die im Kanton wohnhaften Schülerinnen und Schüler bzw. Erwachsenen sind folgende Schuldienste unentgeltlich:
 
-- a. die schulpsychologischen und kinder- und jugendpsychiatrischen Abklärungen und Beratungen während der obligatorischen Schulzeit;
+- a. die schulpsychologischen und kinder- und jugendpsychiatrischen Abklärungen und Beratungen bis zur Beendigung der Sekundarstufe II;
 - b. die Berufs- und Studienberatung;
 - c. der Schulsozialdienst;
 - d. die Beratung von Schülerinnen und Schülern mit einer Behinderung und ihren Erziehungsberechtigten.
@@ -216,7 +219,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
   - 2. Anforderungsniveau E und P: Richtzahl 22, Höchstzahl 24;
 - d. Kleinklassen / Einführungsklassen: Richtzahl 10, Höchstzahl 13;
 - e. Berufsfachschule: Richtzahl 22;
-- f. Gymnasium, Berufsvorbereitende Schule BVS 2 und Fachmittelschule: Richtzahl 24.
+- f. Gymnasium und Fachmittelschule: Richtzahl 24.
 
 <sup>2</sup> Im Kindergarten sowie in der Primar- und Sekundarschule wird ab dem 6. fremdsprachigen Kind in einer Klasse dieses und jedes weitere fremdsprachige Kind doppelt gezählt.
 
@@ -254,9 +257,11 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 <sup>1</sup> Der Kanton ist Träger:
 
 - a. der Sekundarschule und ihrer Speziellen Förderung (einschliesslich Werkjahr);
-- b. der Berufsfachschule und ihrer Speziellen Förderung;
-- c. der Berufsvorbereitenden Schule BVS 2 und der Fachmittelschule und ihrer jeweiligen Speziellen Förderung;
-- d. des Gymnasiums und seiner Speziellen Förderung;
+- a<sup>bis</sup>. der Brückenangebote;
+- a<sup>ter</sup>. der Berufsintegration;
+- b. der Berufsfachschule;
+- c. der Fachmittelschule;
+- d. des Gymnasiums;
 - e. der Sonderschulung;
 - f. der Erwachsenenbildung, sofern der Kanton Aufgaben des Bundes ausführt oder selber Ausbildungen anbietet;
 - g. der kantonalen Schuldienste.
@@ -412,6 +417,48 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>2</sup> Die Bildungs-, Kultur- und Sportdirektion kann einzelnen Schülerinnen und Schülern den Schulbesuch in einem anderen Schulkreis bewilligen oder einzelne Schülerinnen und Schüler einem benachbarten Schulkreis zuweisen.
 
+### 2.3a Brückenangebote
+
+#### § 30a Ziel <a id="art-30a"></a>
+
+<sup>1</sup> Die Brückenangebote unterstützen Schülerinnen und Schüler im Anschluss an die Sekundarstufe I beim Übertritt in die berufliche Grundbildung, wenn diese trotz allen Bemühungen keine Berufsausbildung beginnen oder in eine weiterführende Schule übertreten können.
+
+#### § 30b Angebot und Dauer <a id="art-30b"></a>
+
+<sup>1</sup> Die Brückenangebote umfassen schulische und duale Angebote für den Dienstleistungssektor, den kaufmännischen Bereich, das Gewerbe, die Industrie, den Gesundheitsbereich und die Hauswirtschaft.
+
+<sup>2</sup> Ein Brückenangebot dauert in der Regel 1 Jahr. Angebote für fremdsprachige Lernende können bis zu 2 Jahren dauern.
+
+<sup>3</sup> Es kann in der Regel nur 1 Brückenangebot besucht werden. In begründeten Fällen kann ein 2. Brückenangebot bewilligt werden.
+
+<sup>4</sup> Über die Aufnahme und die Verlängerung entscheidet die Bildungs-, Kultur- und Sportdirektion gegebenenfalls unter Beizug einer kantonalen Fachstelle.
+
+<sup>5</sup> Das Nähere regelt die Verordnung.
+
+### 2.3b Berufsintegration
+
+#### § 30c Ziel <a id="art-30c"></a>
+
+<sup>1</sup> Die Berufsintegration unterstützt Jugendliche und junge Erwachsene im Anschluss an die Sekundarstufe I bis maximal zur Vollendung des 25. Altersjahrs, die:
+
+- a. keine Anschlusslösung in eine berufliche Grundbildung gefunden haben;
+- b. aus einem Bildungsangebot der Sekundarstufe II ausgeschieden sind;
+- c. eine berufliche Grundbildung absolvieren, deren Fortbestand aufgrund von Mehrfachproblematiken gefährdet ist.
+
+#### § 30d Angebot und Dauer <a id="art-30d"></a>
+
+<sup>1</sup> Die Angebote der Berufsintegration umfassen Anlauf- und Aufnahmestelle, Abklärung, berufsintegrative Beratung und Begleitung, Mentoring, Case Management Berufsbildung und Schulung.
+
+<sup>2</sup> Die Angebote der Berufsintegration sind unterjährig zugänglich und dauern entsprechend dem individuellen Bedarf, jedoch bis maximal zur Vollendung des 25. Altersjahrs.
+
+<sup>3</sup> Die Angebote der Berufsintegration sind subsidiär zu den Leistungen der Invalidenversicherung.
+
+<sup>4</sup> Der Zugang zur Anlauf- und Aufnahmestelle ist jederzeit möglich.
+
+<sup>5</sup> Über die Aufnahme und Dauer bei den weiteren Angeboten entscheidet die Bildungs-, Kultur- und Sportdirektion gegebenenfalls unter Beizug einer kantonalen Fachstelle.
+
+<sup>6</sup> Das Nähere regelt die Verordnung.
+
 ### 2.4 Berufliche Grundbildung
 
 #### § 31 Ziel <a id="art-31"></a>
@@ -479,13 +526,13 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>1</sup> Die Überbetrieblichen Kurse vermitteln den Berufslernenden in Ergänzung zur Ausbildung im Lehrbetrieb und in der Berufsfachschule die für die Ausübung eines Berufes notwendigen praktischen Basisfertigkeiten und -kenntnisse und unterstützen sie beim Erreichen ihrer Ausbildungsziele.
 
-### 2.5 Fachmittelschule und Berufsvorbereitende Schule BVS 2
+### 2.5 Fachmittelschule
 
 #### § 37 Ziel <a id="art-37"></a>
 
 <sup>1</sup> Die Fachmittelschule vermittelt ihren Schülerinnen und Schülern eine vertiefte Allgemeinbildung und bereitet sie mit berufsfeldorientiertem Unterricht für Ausbildungen an Höheren Fachschulen und für Studien an Fachhochschulen vor. Sie fördert durch besonders geeignete Unterrichtsformen die Kreativität sowie die Sozial- und Methodenkompetenz ihrer Schülerinnen und Schüler.
 
-<sup>2</sup> Die Berufsvorbereitende Schule BVS 2 vermittelt eine vertiefte Allgemeinbildung und bereitet auf eine anspruchsvolle berufliche Grundbildung vor.
+<sup>2</sup> …
 
 #### § 38 Angebot und Dauer <a id="art-38"></a>
 
@@ -494,13 +541,13 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 - a. dem Fachmittelschulausweis nach 3 Jahresstufen;
 - b. dem Fachmaturitätsausweis in der 4. Jahresstufe.
 
-<sup>2</sup> Die Berufsvorbereitende Schule BVS 2 umfasst 2 Jahresstufen.
+<sup>2</sup> …
 
 <sup>3</sup> Für Schülerinnen und Schüler mit einer besonderen musischen oder sportlichen Leistungsfähigkeit kann die Ausbildungszeit an der Fachmittelschule verlängert werden.
 
 #### § 39 Schulort <a id="art-39"></a>
 
-<sup>1</sup> Der Landrat legt die Schulorte fest. Die Berufsvorbereitende Schule BVS 2 und die Fachmittelschule können zusammen mit einer anderen Schule der Sekundarstufe II geführt werden.
+<sup>1</sup> Der Landrat legt die Schulorte fest. Die Fachmittelschule kann zusammen mit einer anderen Schule der Sekundarstufe II geführt werden.
 
 <sup>2</sup> Der Regierungsrat legt auf Antrag des Bildungsrats fest, welche Ausbildungsprofile an den einzelnen Fachmittelschulen geführt werden.
 
@@ -726,7 +773,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 <sup>2</sup> Das Schulprogramm gibt insbesondere Auskunft über:
 
 - a. das pädagogische und organisatorische Konzept der Schule;
-- b. die Massnahmen zur Umsetzung der Speziellen Förderung;
+- b. die Massnahmen zur Umsetzung der Förderung bei besonderem Bildungsbedarf;
 - c. die interne Evaluation;
 - d. den Einsatz der im Rahmen des Budgets zugesprochenen Mittel;
 - e. die Form der Mitsprache der Schülerinnen und Schüler;
@@ -1150,7 +1197,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 - b. Er beschliesst, ob vom Regierungsrat veranlasste Schulversuche in eine definitive Regelung überführt werden.
 - c. Er nimmt aufgrund eines diesbezüglichen Berichts des Regierungsrats alle 4 Jahre zur Qualität der öffentlichen Schulen im Kanton Stellung.
 - d. Er legt die Schulkreise und die Schulstandorte der Sekundarschule fest.[^art_89-1]
-- e. Er legt die Schulorte der vom Kanton geführten Schulen der Sekundarstufe II fest und beschliesst über deren Angebote der Speziellen Förderung.
+- e. Er legt die Schulorte der vom Kanton geführten Schulen der Sekundarstufe II fest.
 
 [^art_89-1]: GS 37.0174, [SGS 642.1](https://bl.clex.ch/data/642.1/de)
 
@@ -1524,7 +1571,7 @@ Fundstelle: GS 34.0637
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6996)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/7689)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1703,6 +1750,35 @@ Fundstelle: GS 34.0637
 | 17.05.2018 | 01.08.2018 | Anhang 1 | Inhalt geändert | GS 2018.055 |
 | 13.12.2018 | 01.10.2019 | § 98 Abs. 3 | geändert | GS 2019.015 |
 | 13.12.2018 | 01.10.2019 | Anhang 1 | Inhalt geändert | GS 2019.015 |
+| 31.01.2019 | 01.08.2020 | § 3 Abs. 3<sup>ter</sup> | eingefügt | GS 2019.032 |
+| 31.01.2019 | 01.08.2020 | § 6 Abs. 1, Bst. c<sup>ter</sup>. | eingefügt | GS 2019.032 |
+| 31.01.2019 | 01.08.2020 | § 14 Abs. 1, Bst. a<sup>ter</sup>. | eingefügt | GS 2019.032 |
+| 31.01.2019 | 01.08.2020 | Titel 2.3b | eingefügt | GS 2019.032 |
+| 31.01.2019 | 01.08.2020 | § 30c | eingefügt | GS 2019.032 |
+| 31.01.2019 | 01.08.2020 | § 30d | eingefügt | GS 2019.032 |
+| 31.01.2019 | 01.08.2020 | Anhang 1 | Inhalt geändert | GS 2019.032 |
+| 21.03.2019 | 01.08.2020 | § 3 Abs. 3<sup>bis</sup> | geändert | GS 2019.034 |
+| 21.03.2019 | 01.08.2020 | § 6 Abs. 1, Bst. e. | geändert | GS 2019.034 |
+| 21.03.2019 | 01.08.2020 | § 6 Abs. 1, Bst. g. | geändert | GS 2019.034 |
+| 21.03.2019 | 01.08.2020 | § 9 Abs. 1 | geändert | GS 2019.034 |
+| 21.03.2019 | 01.08.2020 | § 9 Abs. 1, Bst. a. | geändert | GS 2019.034 |
+| 21.03.2019 | 01.08.2020 | § 9 Abs. 2 | geändert | GS 2019.034 |
+| 21.03.2019 | 01.08.2020 | § 9 Abs. 2, Bst. a. | geändert | GS 2019.034 |
+| 21.03.2019 | 01.08.2020 | § 11 Abs. 1, Bst. f. | geändert | GS 2019.034 |
+| 21.03.2019 | 01.08.2020 | § 14 Abs. 1, Bst. a<sup>bis</sup>. | eingefügt | GS 2019.034 |
+| 21.03.2019 | 01.08.2020 | § 14 Abs. 1, Bst. b. | geändert | GS 2019.034 |
+| 21.03.2019 | 01.08.2020 | § 14 Abs. 1, Bst. c. | geändert | GS 2019.034 |
+| 21.03.2019 | 01.08.2020 | § 14 Abs. 1, Bst. d. | geändert | GS 2019.034 |
+| 21.03.2019 | 01.08.2020 | Titel 2.3a | eingefügt | GS 2019.034 |
+| 21.03.2019 | 01.08.2020 | § 30a | eingefügt | GS 2019.034 |
+| 21.03.2019 | 01.08.2020 | § 30b | eingefügt | GS 2019.034 |
+| 21.03.2019 | 01.08.2020 | Titel 2.5 | geändert | GS 2019.034 |
+| 21.03.2019 | 01.08.2020 | § 37 Abs. 2 | aufgehoben | GS 2019.034 |
+| 21.03.2019 | 01.08.2020 | § 38 Abs. 2 | aufgehoben | GS 2019.034 |
+| 21.03.2019 | 01.08.2020 | § 39 Abs. 1 | geändert | GS 2019.034 |
+| 21.03.2019 | 01.08.2020 | § 59 Abs. 2, Bst. b. | geändert | GS 2019.034 |
+| 21.03.2019 | 01.08.2020 | § 89 Abs. 1, Bst. e. | geändert | GS 2019.034 |
+| 21.03.2019 | 01.08.2020 | Anhang 1 | Inhalt geändert | GS 2019.034 |
 | 27.06.2019 | 01.05.2020 | § 7b Abs. 3 | eingefügt | GS 2020.035 |
 | 27.06.2019 | 01.05.2020 | § 7c | eingefügt | GS 2020.035 |
 | 27.06.2019 | 01.05.2020 | § 70 Abs. 1, Bst. d. | geändert | GS 2020.035 |
