@@ -3,7 +3,7 @@ canton: "LU"
 nr: "822d"
 title: "Tarifreglement für die Luzerner Psychiatrie"
 link: "https://www.lexfind.ch/fe/de/tol/11690"
-version_date: "2017-07-01"
+version_date: "2020-08-01"
 type: "Reglement"
 in_force_since: "2008-02-01"
 source_format: "pdf"
@@ -11,15 +11,15 @@ source_format: "pdf"
 
 # Nr. 822d Tarifreglement für die Luzerner Psychiatrie
 
-## vom 18. Januar 2008 (Stand 1. Juli 2017)
+## vom 18. Januar 2008 (Stand 1. August 2020)
 
 Der Spitalrat der Luzerner Psychiatrie,
 
-gestützt auf die §§ 16 Absatz 2g und 23 Absatz 1 des Spitalgesetzes vom 11. September 2006[^vom_18_januar_2008_stand_1_juli_2017-1], *
+gestützt auf die §§ 16 Absatz 2g und 23 Absatz 1 des Spitalgesetzes vom 11. September 2006[^vom_18_januar_2008_stand_1_august_2020-1], *
 
 beschliesst:
 
-[^vom_18_januar_2008_stand_1_juli_2017-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen. * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 2008 64 
+[^vom_18_januar_2008_stand_1_august_2020-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen. * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 2008 64 
 
 ### 1 Allgemeine Bestimmungen
 
@@ -76,15 +76,15 @@ Die anderen Patientinnen und Patienten gelten als ambulante Patientinnen und Pat
 
 <sup>2</sup> Die Depotleistung beträgt a. für die allgemeine Abteilung
 
-| 1. | Patientinnen und Patienten mit Wohnsitz in der Schweiz: | Fr. 6 000.– |
+| 1. * | Patientinnen und Patienten mit Wohnsitz in der Schweiz: | Fr. 12 000.– |
 |---|---|---|
-| 2. | ausländische Patientinnen und Patienten: | Fr. 10 000.– |
+| 2. * | ausländische Patientinnen und Patienten: | Fr. 15 000.– |
 | b. | für die Privat- und Halbprivatabteilung |
-| 1. | Patientinnen und Patienten mit Wohnsitz in der Schweiz halbprivat: |
+| 1. * | Patientinnen und Patienten mit Wohnsitz in der Schweiz halbprivat: |
 
-Fr. 10 000.–
+Fr. 13 000.–
 
-- 2. Patientinnen und Patienten mit Wohnsitz in der Schweiz privat: Fr. 12 000.–
+- 2. * Patientinnen und Patienten mit Wohnsitz in der Schweiz privat: Fr. 17 000.–
 
 | 3. | ausländische Patientinnen und Patienten halbprivat: | Fr. 18 000.– |
 |---|---|---|
@@ -93,9 +93,9 @@ Fr. 10 000.–
 
 gemeine Abteilung
 
-- 1. Patientinnen und Patienten mit Wohnsitz in der Schweiz halbprivat: Fr. 5 000.–
+- 1. * Patientinnen und Patienten mit Wohnsitz in der Schweiz halbprivat: Fr. 6 000.–
 
-| 2. | Patientinnen und Patienten mit Wohnsitz in der Schweiz privat: | Fr. 6 000.– |
+| 2. * | Patientinnen und Patienten mit Wohnsitz in der Schweiz privat: | Fr. 7 000.– |
 |---|---|---|
 | 3. | ausländische Patientinnen und Patienten halbprivat: | Fr. 18 000.– |
 | 4. | ausländische Patientinnen und Patienten privat: | Fr. 25 000.– |
@@ -114,7 +114,7 @@ gemeine Abteilung
 
 7 Urlaub
 
-<sup>1</sup> Für den Tag, an dem der Patient oder die Patientin seinen oder ihren Urlaub antritt oder beendet, wird eine Tagespauschale verrechnet.
+<sup>1</sup> … *
 
 <sup>2</sup> Nimmt der Patient oder die Patientin während des Klinikaufenthalts Urlaub, ohne dies zuvor mit der zuständigen Stelle abgeklärt zu haben, kann eine Pauschale in Rechnung gestellt werden.
 
@@ -142,7 +142,9 @@ gemeine Abteilung
 
 <sup>1</sup> Die Verwaltung stellt nach Austritt des Patienten oder der Patientin Rechnung.
 
-<sup>2</sup> Für Aufenthalte, die länger als 30 Tage dauern, kann eine Zwischenrechnung gestellt werden.
+<sup>1bis</sup> Es gelten jeweils die Abrechnungsregeln und Preise des Kalenderjahres, in dem der Austritt erfolgt ist. *
+
+<sup>2</sup> Für Aufenthalte, die länger als 30 Tage dauern und nicht unter die Tarpsy-Abrechnungsregeln fallen, kann eine Zwischenrechnung gestellt werden. *
 
 <sup>3</sup> Rechnungen sind innert 30 Tagen zu beanstanden.
 
@@ -174,22 +176,22 @@ gemeine Abteilung
 
 14 Tagespauschalen
 
-<sup>1</sup> Für Selbstzahler und Selbstzahlerinnen der allgemeinen Abteilung gelten folgende Tagespauschalen: * a. * Wohnsitz in der Schweiz
+<sup>1</sup> Für Selbstzahler und Selbstzahlerinnen der allgemeinen Abteilung gelten folgende Tagespauschalen (Baserate gemäss Abrechnungsmodell Tarpsy): * a. * Wohnsitz in der Schweiz
 
-| 1. | Akutpsychiatrie | Fr. 680.– |
+| 1. * | Akutpsychiatrie | Fr. 705.– |
 |---|---|---|
-| 2. | spezialisierte psychiatrische Langzeitbehandlung | Fr. 510.– |
-| 3. | Übergangsheim Berghof | Fr. 290.– |
-| 4. | Kinder- und Jugendpsychiatrie (ohne Schulgeld) | Fr. 900.– |
+| 2. * | … |
+| 3. * | … |
+| 4. * | Kinder- und Jugendpsychiatrie (ohne Schulgeld) | Fr. 705.– |
 | b. | Wohnsitz im Ausland |
-| 1. | Akutpsychiatrie | Fr. 880.– |
-| 2. | spezialisierte psychiatrische Langzeitbehandlung | Fr. 590.– |
-| 3. | Übergangsheim Berghof | Fr. 380.– |
-| 4. | Kinder- und Jugendpsychiatrie (ohne Schulgeld) | Fr. 1090.– |
+| 1. * | Akutpsychiatrie | Fr. 905.– |
+| 2. * | … |
+| 3. * | … |
+| 4. * | Kinder- und Jugendpsychiatrie (ohne Schulgeld) | Fr. 905.– |
 
 <sup>2</sup> Mit den Tagespauschalen gemäss Absatz 1 sind die Kosten für Verpflegung und Unterkunft, Krankenpflege, ärztliche Behandlung sowie diagnostische und therapeutische Leistungen abgegolten.
 
-<sup>3</sup> Bei einer spezialisierten psychiatrischen Langzeitbehandlung wird dem Patienten oder der Patientin der Tarif gemäss Absatz 1 abzüglich der von den Versicherern und der vom zuständigen Kanton bezahlten Beiträge in Rechnung gestellt. *
+<sup>3</sup> … *
 
 <sup>4</sup> Für Begleitpersonen werden die Gebühren von der Verwaltung im Einzelfall festgesetzt.
 
@@ -197,11 +199,9 @@ gemeine Abteilung
 
 15 Zusätzliche Kosten
 
-<sup>1</sup> Zu den Tagespauschalen gemäss § 14 Absatz 1 sind zusätzlich zu bezahlen a. die Kosten für Gutachten, Patiententransporte, Medikamente, die bei der Entlassung oder in den Urlaub mitgegeben werden, medizinisches Material, Verbandsmaterial, persönliche Bedürfnisse, Leistungen im Zusammenhang mit Sterbefällen sowie die Mahngebühr und der Verzugszins, b. die Kosten für spezielle Untersuchungen, Laborarbeiten, Behandlungen durch eine andere ärztlich geleitete Klinik, Behandlungen durch einen frei praktizierenden Arzt oder eine frei praktizierende Ärztin, soweit sie in der Luzerner Psychiatrie nicht selbst durchgeführt werden können und der Behandlung von interkurrenten Krankheiten dienen, sowie Mehrkosten bei Ferienaufenthalten der Patientinnen und Patienten und Zuschläge bei ausserordentlicher Pflegebedürftigkeit, c. Kosten für Sachbeschädigungen, 6
+<sup>1</sup> Zu den Tagespauschalen gemäss § 14 Absatz 1 sind zusätzlich zu bezahlen a. die Kosten für Gutachten, Patiententransporte, Medikamente, die bei der Entlassung oder in den Urlaub mitgegeben werden, medizinisches Material, Verbandsmaterial, persönliche Bedürfnisse, Leistungen im Zusammenhang mit Sterbefällen sowie die Mahngebühr und der Verzugszins, b. die Kosten für spezielle Untersuchungen, Laborarbeiten, Behandlungen durch eine andere ärztlich geleitete Klinik, Behandlungen durch einen frei praktizierenden Arzt oder eine frei praktizierende Ärztin, soweit sie in der Luzerner Psychiatrie nicht selbst durchgeführt werden können und der Behandlung von interkurrenten Krankheiten dienen, sowie Mehrkosten bei Ferienaufenthalten der Patientinnen und Patienten und Zuschläge bei ausserordentlicher Pflegebedürftigkeit, c. Kosten für Sachbeschädigungen, d. Schulkosten.
 
-d. Schulkosten.
-
-<sup>2</sup> Die zusätzlichen Kosten werden von der Direktion im Einzelfall festgelegt.
+<sup>2</sup> Die zusätzlichen Kosten werden von der Direktion im Einzelfall festgelegt. 6
 
 <sup>3</sup> Die Direktion kann zudem für bestimmte Leistungen, die nicht Pflichtleistungen im Sinn des KVG sind, Pauschalen festlegen. Bei der Festlegung sind insbesondere die aufgewendete Zeit und der Schwierigkeitsgrad der Leistung zu berücksichtigen.
 
@@ -224,6 +224,8 @@ d. Schulkosten.
 <sup>3</sup> Muss ein haftpflichtiger Dritter oder dessen Versicherung die Kosten ganz oder teilweise übernehmen, gelten die §§ 14 und 15.
 
 <sup>4</sup> Wird der grundversicherte Patient oder die grundversicherte Patientin auf eigenes Begehren auf der Privatabteilung behandelt, werden die Tarife und Preise für Privatpatientinnen und -patienten in Rechnung gestellt.
+
+<sup>5</sup> Bei Wegfall der Spitalbedürftigkeit ist eine Verlegung in eine Pflegeeinrichtung vorzunehmen. Die Differenz zwischen der entsprechenden Taxe gemäss Tarifreglement und den von den Versicherern übernommenen Leistungen gehen zu Lasten der Patientinnen und Patienten, sofern nicht eine andere Finanzierung zur Anwendung kommt. *
 
 #### 2.3 Für UV-, MV- und IV-Patientinnen und Patienten
 
@@ -251,11 +253,11 @@ d. Schulkosten.
 
 20 Tagespauschalen
 
-<sup>1</sup> Für Patientinnen und Patienten der Halbprivat- und Privatabteilung gelten folgende Tagespauschalen: * a. Wohnsitz in der Schweiz 1. stationäre Patientinnen und Patienten: Fr. 810.– Halbprivatabteilung, Fr. 935.– Privatabteilung
+<sup>1</sup> Für Patientinnen und Patienten der Halbprivat- und Privatabteilung werden zu den nach den Tarpsy-Abrechnungsregeln berechneten Tagespauschalen folgende Zuschläge pro Aufenthaltstag verrechnet: * a. * Wohnsitz in der Schweiz: Fr. 130.– Halbprivatabteilung, Fr. 250.– Privatabteilung 1. * …
 
-- 2. Tages- und Nachtpatientinnen und -patienten: Fr. 490.– Halbprivatabteilung, Fr. 560.– Privatabteilung
+- 2. * …
 
-b. Wohnsitz im Ausland: Fr. 1010.– Halbprivatabteilung, Fr. 1135.– Privatabteilung
+b. * Wohnsitz im Ausland: Fr. 200.– Halbprivatabteilung, Fr. 320.– Privatabteilung
 
 <sup>2</sup> Die ärztlichen Leistungen sind in den Tagespauschalen gemäss Absatz 1 enthalten.
 
@@ -265,9 +267,9 @@ b. Wohnsitz im Ausland: Fr. 1010.– Halbprivatabteilung, Fr. 1135.– Privatabt
 
 21 Zusätzliche Kosten
 
-<sup>1</sup> Zu den Tagespauschalen gemäss § 20 Absatz 1 sind zusätzlich zu bezahlen a. die Kosten für Gutachten, Patiententransporte, Medikamente, die bei der Entlassung oder in den Urlaub mitgegeben werden, medizinisches Material, Verbandsmaterial, persönliche Bedürfnisse, Leistungen im Zusammenhang mit Sterbefällen sowie die Mahngebühr und der Verzugszins, 8
+<sup>1</sup> Zu den Tagespauschalen gemäss § 20 Absatz 1 sind zusätzlich zu bezahlen a. die Kosten für Gutachten, Patiententransporte, Medikamente, die bei der Entlassung oder in den Urlaub mitgegeben werden, medizinisches Material, Verbandsmaterial, persönliche Bedürfnisse, Leistungen im Zusammenhang mit Sterbefällen sowie die Mahngebühr und der Verzugszins, b. die Kosten für spezielle Untersuchungen, Laborarbeiten, Behandlungen durch eine andere ärztlich geleitete Klinik, Behandlungen durch einen frei praktizierenden Arzt oder eine frei praktizierende Ärztin, soweit sie in der Luzerner Psychiatrie nicht selbst durchgeführt werden können und der Behandlung von interkurrenten Krankheiten dienen, sowie Mehrkosten bei Ferienaufenthalten der Patientinnen und Patienten und Zuschläge bei ausserordentlicher Pflegebedürftigkeit, 8
 
-b. die Kosten für spezielle Untersuchungen, Laborarbeiten, Behandlungen durch eine andere ärztlich geleitete Klinik, Behandlungen durch einen frei praktizierenden Arzt oder eine frei praktizierende Ärztin, soweit sie in der Luzerner Psychiatrie nicht selbst durchgeführt werden können und der Behandlung von interkurrenten Krankheiten dienen, sowie Mehrkosten bei Ferienaufenthalten der Patientinnen und Patienten und Zuschläge bei ausserordentlicher Pflegebedürftigkeit, c. Kosten für Sachbeschädigungen.
+c. Kosten für Sachbeschädigungen.
 
 <sup>2</sup> Die zusätzlichen Kosten werden nach den §§ 23 bis 25 festgelegt.
 
@@ -295,16 +297,14 @@ b. die Kosten für spezielle Untersuchungen, Laborarbeiten, Behandlungen durch e
 
 <sup>1</sup> Sind die Kosten für eine Leistung nach Taxpunkten zu berechnen, gelten folgende Taxpunktwerte:
 
-| a. * | Tarmed: | Fr. 1.70 |
+| a. * | Tarmed: | Fr. 1.60 |
 |---|---|---|
 | b. | Eidgenössische Analysenliste: | Fr. 1.– |
 | c. | Physiotherapeutentarif: | Fr. 1.05 |
 | d. | Ergotherapeutentarif: | Fr. 1.05 |
 | e. | Tarif für die Leistungen der Neuropsychologie: | Fr. 1.– |
 
-9
-
-<sup>2</sup> Vorbehalten bleiben besondere Vereinbarungen mit Versicherern und Dritten. Der Direktor oder die Direktorin kann insbesondere für Privatpatientinnen und Privatpatienten anstelle der Einzelberechnung Fallpreispauschalen vereinbaren.
+<sup>2</sup> Vorbehalten bleiben besondere Vereinbarungen mit Versicherern und Dritten. Der Direktor oder die Direktorin kann insbesondere für Privatpatientinnen und Privatpatienten anstelle der Einzelberechnung Fallpreispauschalen vereinbaren. 9
 
 ##### §
 
@@ -328,7 +328,7 @@ b. die Kosten für spezielle Untersuchungen, Laborarbeiten, Behandlungen durch e
 
 27 * Leistungen der Tageskliniken
 
-<sup>1</sup> Für Leistungen der Tageskliniken im Kanton Luzern gilt eine Tagespauschale von Fr. 385.–. *
+<sup>1</sup> Für Leistungen der Tageskliniken gelten folgende Tagespauschalen: * a. * Erwachsenenpsychiatrie: Fr. 385.– b. * Kinder- und Jugendpsychiatrie: Fr. 682.–
 
 ##### §
 
@@ -350,17 +350,43 @@ b. die Kosten für spezielle Untersuchungen, Laborarbeiten, Behandlungen durch e
 |---|---|---|---|---|
 | Erlass | 18.01.2008 | 01.02.2008 | Erstfassung | G 2008 64 |
 | Ingress | 15.12.2011 | 01.01.2012 | geändert | G 2011 408 |
+| § 5 Abs. 2, a., 1. | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
+| § 5 Abs. 2, a., 2. | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
+| § 5 Abs. 2, b., 1. | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
+| § 5 Abs. 2, b., 2. | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
+| § 5 Abs. 2, c., 1. | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
+| § 5 Abs. 2, c., 2. | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
+| § 7 Abs. 1 | 25.06.2020 | 01.08.2020 | aufgehoben | G 2020-049 |
+| § 11 Abs. 1bis | 25.06.2020 | 01.08.2020 | eingefügt | G 2020-049 |
+| § 11 Abs. 2 | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
 | § 14 Abs. 1 | 13.12.2012 | 01.01.2013 | geändert | G 2012 404 |
+| § 14 Abs. 1 | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
 | § 14 Abs. 1, a. | 21.11.2013 | 01.01.2014 | geändert | G 2014 595 |
+| § 14 Abs. 1, a., 1. | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
+| § 14 Abs. 1, a., 2. | 25.06.2020 | 01.08.2020 | aufgehoben | G 2020-049 |
+| § 14 Abs. 1, a., 3. | 25.06.2020 | 01.08.2020 | aufgehoben | G 2020-049 |
+| § 14 Abs. 1, a., 4. | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
+| § 14 Abs. 1, b., 1. | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
+| § 14 Abs. 1, b., 2. | 25.06.2020 | 01.08.2020 | aufgehoben | G 2020-049 |
+| § 14 Abs. 1, b., 3. | 25.06.2020 | 01.08.2020 | aufgehoben | G 2020-049 |
+| § 14 Abs. 1, b., 4. | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
 | § 14 Abs. 3 | 13.12.2012 | 01.01.2013 | eingefügt | G 2012 404 |
+| § 14 Abs. 3 | 25.06.2020 | 01.08.2020 | aufgehoben | G 2020-049 |
 | § 17 Abs. 1 | 15.12.2011 | 01.01.2012 | geändert | G 2011 408 |
 | § 17 Abs. 2 | 18.05.2017 | 01.07.2017 | geändert | G 2017-066 |
+| § 17 Abs. 5 | 25.06.2020 | 01.08.2020 | eingefügt | G 2020-049 |
 | § 20 Abs. 1 | 13.12.2012 | 01.01.2013 | geändert | G 2012 404 |
+| § 20 Abs. 1 | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
+| § 20 Abs. 1, a. | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
+| § 20 Abs. 1, a., 1. | 25.06.2020 | 01.08.2020 | aufgehoben | G 2020-049 |
+| § 20 Abs. 1, a., 2. | 25.06.2020 | 01.08.2020 | aufgehoben | G 2020-049 |
+| § 20 Abs. 1, b. | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
 
 #### § 24 <sup>15.12.2011</sup> <sup>01.01.2012</sup> <sup>geändert</sup> <sup>G 2011 408</sup> <a id="art-24"></a>
 
 | § 24 Abs. 1, a. | 17.12.2015 | 01.01.2016 | geändert | G 2015 376 |
 |---|---|---|---|---|
+| § 24 Abs. 1, a. | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
 
 #### § 26 <sup>15.12.2011</sup> <sup>01.01.2012</sup> <sup>geändert</sup> <sup>G 2011 408 | G 2012 12</sup> <a id="art-26"></a>
 
@@ -373,6 +399,9 @@ b. die Kosten für spezielle Untersuchungen, Laborarbeiten, Behandlungen durch e
 
 | § 27 Abs. 1 | 18.05.2017 | 01.07.2017 | geändert | G 2017-066 |
 |---|---|---|---|---|
+| § 27 Abs. 1 | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
+| § 27 Abs. 1, a. | 25.06.2020 | 01.08.2020 | eingefügt | G 2020-049 |
+| § 27 Abs. 1, b. | 25.06.2020 | 01.08.2020 | eingefügt | G 2020-049 |
 
 #### § 27a <sup>13.12.2012</sup> <sup>01.01.2013</sup> <sup>eingefügt</sup> <sup>G 2012 404</sup> <a id="art-27a"></a>
 
@@ -399,3 +428,32 @@ b. die Kosten für spezielle Untersuchungen, Laborarbeiten, Behandlungen durch e
 | 18.05.2017 | 01.07.2017 | § 26 Abs. 1 | geändert | G 2017-066 |
 | 18.05.2017 | 01.07.2017 | § 26 Abs. 2 | geändert | G 2017-066 |
 | 18.05.2017 | 01.07.2017 | § 27 Abs. 1 | geändert | G 2017-066 |
+| 25.06.2020 | 01.08.2020 | § 5 Abs. 2, a., 1. | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 5 Abs. 2, a., 2. | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 5 Abs. 2, b., 1. | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 5 Abs. 2, b., 2. | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 5 Abs. 2, c., 1. | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 5 Abs. 2, c., 2. | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 7 Abs. 1 | aufgehoben | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 11 Abs. 1bis | eingefügt | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 11 Abs. 2 | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 14 Abs. 1 | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 14 Abs. 1, a., 1. | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 14 Abs. 1, a., 2. | aufgehoben | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 14 Abs. 1, a., 3. | aufgehoben | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 14 Abs. 1, a., 4. | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 14 Abs. 1, b., 1. | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 14 Abs. 1, b., 2. | aufgehoben | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 14 Abs. 1, b., 3. | aufgehoben | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 14 Abs. 1, b., 4. | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 14 Abs. 3 | aufgehoben | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 17 Abs. 5 | eingefügt | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 20 Abs. 1 | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 20 Abs. 1, a. | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 20 Abs. 1, a., 1. | aufgehoben | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 20 Abs. 1, a., 2. | aufgehoben | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 20 Abs. 1, b. | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 24 Abs. 1, a. | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 27 Abs. 1 | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 27 Abs. 1, a. | eingefügt | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 27 Abs. 1, b. | eingefügt | G 2020-049 |
