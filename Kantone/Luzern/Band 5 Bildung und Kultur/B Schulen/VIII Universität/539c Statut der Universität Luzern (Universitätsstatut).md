@@ -4,7 +4,7 @@ nr: "539c"
 title: "Statut der Universität Luzern"
 short: "Universitätsstatut"
 link: "https://srl.lu.ch/app/de/texts_of_law/539c"
-version_date: "2020-04-01"
+version_date: "2020-08-01"
 type: "Anderes"
 adopted: "2023-12-13"
 in_force_since: "2005-10-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Statut der Universität Luzern
 
-vom 12.12.2001 (Stand 01.04.2020)
+vom 12.12.2001 (Stand 01.08.2020)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -99,7 +99,7 @@ beschliesst:
 
 <sup>1</sup> Die Universität Luzern pflegt eine umfassende Kommunikation nach innen und aussen.
 
-<sup>2</sup> Die Verantwortung für die Festlegung eines gesamtuniversitären Kommunikationskonzepts liegt bei der Rektorin oder dem Rektor.
+<sup>2</sup> Die Verantwortung für die Festlegung eines gesamtuniversitären Kommunikationskonzepts und die Universitätskommunikation liegt bei der Rektorin oder dem Rektor.
 
 ## 2 Organisation der Universität
 
@@ -204,7 +204,7 @@ Es bestehen folgende Zuständigkeiten:
 
 <sup>2</sup> Die Verwaltungsdirektorin oder der Verwaltungsdirektor ist der Rektorin oder dem Rektor unterstellt und unterstützt sie oder ihn in der betrieblichen Leitung der Universität Luzern.
 
-<sup>3</sup> Sie oder er trägt die Verantwortung für das Finanz- und Rechnungswesen, das Personalmanagement, die Öffentlichkeitsarbeit, das Marketing, die Infrastruktur und das Beschaffungswesen der Universität Luzern. Insbesondere
+<sup>3</sup> Sie oder er trägt die Verantwortung für das Finanz- und Rechnungswesen, das Personalmanagement, die Infrastruktur und das Beschaffungswesen der Universität Luzern. Insbesondere
 
 - a. erbringt sie oder er im Auftrag der Rektorin oder des Rektors zentrale Dienstleistungen für die Gesamtuniversität sowie für die Fakultäten und weitere Organisationseinheiten der Universität Luzern,
 - b. stellt sie oder er den Führungsinstanzen der Universität Luzern Informationen, Instrumente und Dienstleistungen, die für die Führung und Entwicklung der Universität erforderlich sind, stufengerecht zur Verfügung,
