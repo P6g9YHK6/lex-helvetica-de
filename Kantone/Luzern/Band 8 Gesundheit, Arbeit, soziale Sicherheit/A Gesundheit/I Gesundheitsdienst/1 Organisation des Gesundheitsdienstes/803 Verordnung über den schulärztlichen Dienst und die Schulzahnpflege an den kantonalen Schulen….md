@@ -3,7 +3,7 @@ canton: "LU"
 nr: "803"
 title: "Verordnung über den schulärztlichen Dienst und die Schulzahnpflege an den kantonalen Schulen und an den Privatschulen"
 link: "https://srl.lu.ch/app/de/texts_of_law/803"
-version_date: "2018-12-01"
+version_date: "2020-08-01"
 type: "Verordnung"
 adopted: "2008-06-10"
 in_force_since: "2008-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über den schulärztlichen Dienst und die Schulzahnpflege an den kantonalen Schulen und an den Privatschulen
 
-vom 10.06.2008 (Stand 01.12.2018)
+vom 10.06.2008 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -176,7 +176,7 @@ beschliesst:
 
 <sup>3</sup> Die Vor- und Nachbereitungszeit, die Beurteilung von Gesuchen um Befreiung vom Sportunterricht gemäss § 10 Absatz 2h und die Berichterstattung nach § 10 Absatz 2i werden nicht gesondert vergütet. Leistungen gemäss § 10 Absatz 2b, 2d, 2f und 2g werden nach Aufwand entschädigt und sind dem Auftraggeber direkt in Rechnung zu stellen. Die Entschädigung für Massnahmen gemäss § 10 Absatz 2e wird im Einzelfall durch die anordnende Behörde geregelt.
 
-<sup>4</sup> Die Abrechnung für die erbrachten Leistungen gemäss § 10 Absatz 2a und 2c ist zusammen mit dem offiziellen Erhebungsformular der Dienststelle Gesundheit und Sport einzureichen. Diese leitet die Rechnung zur Bezahlung an die Schule weiter.
+<sup>4</sup> Die Abrechnung für die erbrachten Leistungen gemäss § 10 Absatz 2a und 2c ist der zuständigen Schule einzureichen.
 
 ### § 19 Kostentragung <a id="art-19"></a>
 
@@ -184,9 +184,14 @@ beschliesst:
 
 <sup>2</sup> Die den Kantonsschulen und den kantonalen Sonderschulen und Sonderschulheimen sowie den Privatschulen gemäss § 18 Absatz 4 entstehenden Kosten sind durch die Wohnortgemeinden der Lernenden zurückzuerstatten.
 
+<sup>2a</sup> Die Rückerstattung der Kosten gemäss Absatz 2 erfolgt bei den Kantonsschulen über die Gemeindebeiträge gemäss § 36 des Gesetzes über die Gymnasialbildung (GymBG) vom 12. Februar 2001[^art_19-1], bei den kantonalen Sonderschulen und Sonderschulheimen über die Beiträge gemäss § 61a des Gesetzes über die Volksschulbildung (VBG) vom 22. März 1999[^art_19-2].
+
 <sup>3</sup> Die Kosten für angeordnete Massnahmen sind durch die Erziehungsberechtigten der Lernenden zu tragen. Vorbehalten bleiben besondere Vereinbarungen.
 
 <sup>4</sup> Die übrigen Kosten sind durch die jeweiligen Auftraggeber zu tragen.
+
+[^art_19-1]: SRL Nr. [501](https://srl.lu.ch/data/501/de)
+[^art_19-2]: SRL Nr. [400a](https://srl.lu.ch/data/400a/de)
 
 ## 4 Schulzahnärztlicher Untersuch und Prophylaxe
 
@@ -212,17 +217,22 @@ beschliesst:
 
 <sup>4</sup> Die Schulzahnpflegeinstruktorinnen und -instruktoren werden pro Lektion pauschal mit Fr. 68.10 Franken entschädigt (inkl. Vorbereitung der Lektion, Wegentschädigung und ähnliche Spesen).
 
-<sup>5</sup> Die Abrechnung für die erbrachten Leistungen gemäss den §§ 11 Absatz 2a, 12 Absatz 2 und 21 ist der zuständigen Schule einzureichen. Diese stellen die Leistungen der jeweiligen Wohnsitzgemeinde der Lernenden in Rechnung. Die Kosten für die Behandlung sind den Erziehungsberechtigten direkt in Rechnung zu stellen.
+<sup>5</sup> Die Abrechnung für die erbrachten Leistungen gemäss den §§ 11 Absatz 2a, 12 Absatz 2 und 21 ist der zuständigen Schule einzureichen. Die Kosten für die Behandlung sind den Erziehungsberechtigten direkt in Rechnung zu stellen.
 
 ### § 23 Kostentragung <a id="art-23"></a>
 
 <sup>1</sup> Die Behandlungskosten sind durch die Erziehungsberechtigten zu tragen.
 
-<sup>2</sup> Bei den Kantonsschulen, den kantonalen Sonderschulen und Sonderschulheimen sowie den Privatschulen sind die Kosten für die erbrachten Leistungen gemäss den §§ 11 Absatz 2a und 21 durch die Wohnortgemeinde der Lernenden zu tragen.
+<sup>2</sup> Bei den Kantonsschulen, den kantonalen Sonderschulen und Sonderschulheimen sowie den Privatschulen sind die Kosten für die erbrachten Leistungen gemäss den §§ 11 Absatz 2a und 21 durch die Wohnortgemeinde der Lernenden zurückzuerstatten.
+
+<sup>2a</sup> Die Rückerstattung der Kosten gemäss Absatz 2 erfolgt bei den Kantonsschulen über die Gemeindebeiträge gemäss § 36 des Gesetzes über die Gymnasialbildung[^art_23-1], bei den kantonalen Sonderschulen und Sonderschulheimen über die Beiträge gemäss § 61a des Gesetzes über die Volksschulbildung[^art_23-2].
 
 <sup>3</sup> Die Kosten für Leistungen nach § 11 Absatz 2c sind durch die Schule zu tragen.
 
 <sup>4</sup> Die Kosten gemäss § 21 werden anteilmässig auf die Lernenden verteilt.
+
+[^art_23-1]: SRL Nr. [501](https://srl.lu.ch/data/501/de)
+[^art_23-2]: SRL Nr. [400a](https://srl.lu.ch/data/400a/de)
 
 ## 5 Schlussbestimmungen
 
@@ -257,3 +267,8 @@ G 2008 235
 | 06.11.2018 | 01.12.2018 | § 22 Abs. 1 | geändert | G 2018-064 |
 | 06.11.2018 | 01.12.2018 | § 22 Abs. 3 | geändert | G 2018-064 |
 | 06.11.2018 | 01.12.2018 | § 22 Abs. 4 | geändert | G 2018-064 |
+| 24.03.2020 | 01.08.2020 | § 18 Abs. 4 | geändert | G 2020-022 |
+| 24.03.2020 | 01.08.2020 | § 19 Abs. 2a | eingefügt | G 2020-022 |
+| 24.03.2020 | 01.08.2020 | § 22 Abs. 5 | geändert | G 2020-022 |
+| 24.03.2020 | 01.08.2020 | § 23 Abs. 2 | geändert | G 2020-022 |
+| 24.03.2020 | 01.08.2020 | § 23 Abs. 2a | eingefügt | G 2020-022 |
