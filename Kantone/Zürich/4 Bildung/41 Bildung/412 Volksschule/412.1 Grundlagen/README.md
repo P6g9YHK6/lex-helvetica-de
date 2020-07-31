@@ -14,7 +14,7 @@
 | [412.101.21](412.101.21%20Reglement%20%C3%BCber%20die%20Zugriffsrechte%20und%20die%20Datensicherheit%20der%20Daten%20der%20schulpsychologischen%20Dienste.md) | Reglement über die Zugriffsrechte und die Datensicherheit der Daten der schulpsychologischen Dienste |  | 2017-01-01 | 2017-01-01 |
 | [412.101.3](412.101.3%20Reglement%20%C3%BCber%20die%20Aufnahme%20von%20Sch%C3%BClerinnen%20und%20Sch%C3%BClern%20in%20fremdsprachige%20Schulen.md) | Reglement über die Aufnahme von Schülerinnen und Schülern in fremdsprachige Schulen |  | 2014-08-18 | 2014-08-18 |
 | [412.101.6](412.101.6%20Reglement%20%C3%BCber%20die%20Aufsicht%20%C3%BCber%20den%20Privatunterricht.md) | Reglement über die Aufsicht über den Privatunterricht |  | 2009-08-17 | 2009-08-17 |
-| [412.103](412.103%20Verordnung%20%C3%BCber%20die%20sonderp%C3%A4dagogischen%20Massnahmen%20%28VSM%29.md) | Verordnung über die sonderpädagogischen Massnahmen | VSM | 2008-08-18 | 2019-08-01 |
+| [412.103](412.103%20Verordnung%20%C3%BCber%20die%20sonderp%C3%A4dagogischen%20Massnahmen%20%28VSM%29.md) | Verordnung über die sonderpädagogischen Massnahmen | VSM | 2008-08-18 | 2020-08-01 |
 | [412.104](412.104%20Verordnung%20%C3%BCber%20Schulversuche%20an%20der%20Volksschule.md) | Verordnung über Schulversuche an der Volksschule |  | 2007-09-01 | 2012-08-01 |
 | [412.105](412.105%20Finanzverordnung%20zum%20Volksschulgesetz.md) | Finanzverordnung zum Volksschulgesetz |  | 2008-01-01 | 2019-08-01 |
 | [412.106](412.106%20Verordnung%20%C3%BCber%20die%20Finanzierung%20der%20Sonderschulung%20%28VFiSo%29.md) | Verordnung über die Finanzierung der Sonderschulung | VFiSo | 2008-01-01 | 2016-01-01 |
