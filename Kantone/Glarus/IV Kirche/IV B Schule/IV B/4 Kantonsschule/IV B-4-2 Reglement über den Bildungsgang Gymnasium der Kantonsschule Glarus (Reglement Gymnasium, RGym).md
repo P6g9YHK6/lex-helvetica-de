@@ -4,240 +4,217 @@ nr: "IV B/4/2"
 title: "Reglement über den Bildungsgang Gymnasium der Kantonsschule Glarus"
 short: "Reglement Gymnasium, RGym"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.4.2"
-version_date: "2006-04-01"
+version_date: "2020-08-01"
 type: "Reglement"
 adopted: "2020-06-12"
 in_force_since: "2006-04-01"
 source_format: "lexwork"
 ---
 
-# Schulordnung der Kantonsschule
+# Reglement über den Bildungsgang Gymnasium der Kantonsschule Glarus
 
-Vom 26.06.1996 (Stand 01.04.2006)
+(Reglement Gymnasium, RGym)
 
-Der Landrat,
+Vom 12.06.2020 (Stand 01.08.2020)
 
-gestützt auf Artikel 32 Absatz 2 des Gesetzes vom 6. Mai 2001 über Schule und Bildung (Bildungsgesetz)[^preamble-1],
+Der Kantonsschulrat,
 
-verordnet:
+gestützt auf Artikel 8 der Schulorganisationsverordnung (SOV)[^preamble-1],
 
-[^preamble-1]: GS [IV B/1/3](https://gesetze.gl.ch/data/IV-B.1.3/de)
+erlässt:
 
-## 1. Unterricht und Organisation
+[^preamble-1]: GS [IV B/1/4](https://gesetze.gl.ch/data/IV-B.1.4/de)
 
-### Art. 1 Unterricht <a id="art-1"></a>
+## 1. Allgemeines
 
-<sup>1</sup> Zur Vermittlung einer umfassenden Allgemeinbildung führt der Kanton eine Kantonsschule. Diese ist unterteilt in ein Gymnasium und eine Fachmittelschule.
+### Art. 1 Geltungsbereich <a id="art-1"></a>
 
-<sup>2</sup> Der Unterricht am Gymnasium richtet sich nach den Bestimmungen der Verordnung des Bundesrates bzw. des Reglementes der Schweizerischen Konferenz der Kantonalen Erziehungsdirektoren (EDK) über die Anerkennung von gymnasialen Maturitätsausweisen; derjenige an der Fachmittelschule genügt dem Reglement der EDK über die Anerkennung der Abschlüsse von Fachmittelschulen.
+<sup>1</sup> Die folgenden Bestimmungen gelten für die Lernenden des Gymnasiums an der Kantonsschule.
 
-<sup>3</sup> Der Unterricht am Gymnasium umfasst einen zweijährigen Kurs der Unterstufe (7. und 8. Schuljahr) und einen vierjährigen Kurs der Mittelstufe (9. und 10. Schuljahr) und der Oberstufe (11. und 12. Schuljahr), derjenige an der Fachmittelschule einen dreijährigen Kurs (10. bis 12. Schuljahr).
+### Art. 2 Aufnahmeberechtigung <a id="art-2"></a>
 
-<sup>4</sup> Der Unterricht setzt sich aus Pflicht-, Wahl- und Freifächern zusammen. Die Bewilligung zur Führung von Freifächern erteilt der Kantonsschulrat.
+<sup>1</sup> Anspruch auf Aufnahme ins Gymnasium haben Lernende mit Wohnsitz im Kanton Glarus, welche die Aufnahmebedingungen gemäss Artikel 3 und 4 erfüllen.
 
-### Art. 2 Lehrpläne und Lektionsdauer <a id="art-2"></a>
+<sup>2</sup> Lernende, welche ausserhalb des Kantons wohnen, können aufgenommen werden, soweit dies die Klassengrössen erlauben.
 
-<sup>1</sup> Die vom Regierungsrat erlassenen Lehrpläne bestimmen die Unterrichtsfächer sowie deren Umfang, Inhalt und Verteilung auf die verschiedenen Klassen.
+<sup>3</sup> Vorbehalten bleiben anderslautende interkantonale Vereinbarungen.
 
-<sup>2</sup> Die Lektionen dauern 45 Minuten.
+## 2. Aufnahme
 
-<sup>3</sup> Der Kantonsschulrat kann ausnahmsweise Abweichungen bewilligen.
+### Art. 3 Vorbildung <a id="art-3"></a>
 
-### Art. 3 Klassengrösse <a id="art-3"></a>
+<sup>1</sup> Der Eintritt in die erste Klasse erfolgt aus der sechsten Klasse der Primarschule.
 
-<sup>1</sup> Eine Klasse darf dauernd nicht mehr als 22 Lernende zählen.
+<sup>2</sup> Der Eintritt in die dritte Klasse erfolgt aus der zweiten respektive dritten Klasse der Sekundarschule.
 
-### Art. 4 Schulhygienischer Dienst <a id="art-4"></a>
+### Art. 4 Ordentliche Aufnahme <a id="art-4"></a>
 
-<sup>1</sup> Der schulärztliche Dienst erstreckt sich auf alle Klassen, der schulzahnärztliche nur auf die drei ersten Klassen des Gymnasiums.
+<sup>1</sup> Für die Aufnahme ist eine Aufnahmeprüfung zu bestehen.
 
-### Art. 5 Rechnungsführung <a id="art-5"></a>
+<sup>2</sup> Für das Bestehen der Aufnahmeprüfung sind die Prüfungsnoten in Deutsch, Mathematik und dem Prüfungsgespräch sowie die Beurteilung der Fachleistung durch die abgebende Schule ausschlaggebend.
 
-<sup>1</sup> Die Staatskasse führt die Rechnung der Kantonsschule.
+<sup>3</sup> Die Aufnahme erfolgt nach bestandener Aufnahmeprüfung definitiv.
 
-## 2. Lernende
+<sup>4</sup> Die Schulleitung erlässt eine Weisung zur Aufnahmeprüfung, in welcher sie insbesondere Anmeldung, Durchführung und Bestehen der Prüfung regelt.
 
-### Art. 6 Aufnahme <a id="art-6"></a>
+<sup>5</sup> Bei Lernenden von ausserkantonalen Schulen zählt die Beurteilung der Fachleistung durch die abgebende Schule bei der Aufnahmeprüfung nicht.
 
-<sup>1</sup> Die ordentliche Aufnahme neuer Lernender erfolgt zu Beginn des Schuljahres.
+<sup>6</sup> Für ausserkantonale Lernende wird eine Prüfungsgebühr erhoben.
 
-<sup>2</sup> Zu einem andern Zeitpunkt ist der Eintritt nur bei Vorliegen besonderer Gründe wie Wohnortswechsel oder Krankheit möglich.
+### Art. 5 Ausserordentliche Aufnahme <a id="art-5"></a>
 
-### Art. 7 Eintritt <a id="art-7"></a>
+<sup>1</sup> Lernende aus ausserkantonalen, staatlich anerkannten Mittelschulen werden gemäss ihrem Promotionsstand in die Kantonsschule aufgenommen.
 
-<sup>1</sup> In der Regel erfolgt der Eintritt in die erste Klasse des Gymnasiums nach dem bestandenen sechsten Schuljahr, derjenige in die dritte Klasse des Gymnasiums nach dem bestandenen achten Schuljahr und derjenige in die Fachmittelschule nach dem bestandenen neunten Schuljahr.
+<sup>2</sup> Die Schulleitung kann einer Aufnahme auch zustimmen, wenn eine gleichwertige Vorbildung nachgewiesen ist.
 
-<sup>2</sup> Lernende, die mehr als zwei Jahre älter sind als die Klassenkameradinnen und Klassenkameraden, dürfen nur mit Bewilligung des Kantonsschulrates aufgenommen werden.
+<sup>3</sup> Ein Übertritt aus der Fachmittelschule ans Gymnasium ist auf Gesuch hin möglich.
 
-### Art. 8 Aufnahmeprüfungen und Promotionen <a id="art-8"></a>
+<sup>4</sup> Eine Aufnahme nach Beginn des letzten Schuljahres ist nicht möglich.
 
-<sup>1</sup> Für die ordentliche Aufnahme in die Kantonsschule ist eine Aufnahmeprüfung zu bestehen.
+<sup>5</sup> Sind die Umstände einer ausserordentlichen Aufnahme nur teilweise klar oder ist die Prognose der schulischen Leistungen schwierig, kann die Schulleitung auch eine provisorische Aufnahme beschliessen.
 
-<sup>2</sup> Der Regierungsrat erlässt ein Aufnahme- und Promotionsreglement[^art_8-1].
+## 3. Disziplinarrecht
 
-[^art_8-1]: GS [IV B/4/4](https://gesetze.gl.ch/data/IV-B.4.4/de); GS [IV B/4/10](https://gesetze.gl.ch/data/IV-B.4.10/de)
+### Art. 6 Disziplinarmassnahmen <a id="art-6"></a>
 
-### Art. 9 Hospitierende <a id="art-9"></a>
+<sup>1</sup> Verstösse gegen Vorschriften der Schule können insbesondere durch folgende Massnahmen geahndet werden:
 
-<sup>1</sup> Lernende, welche die regulären Aufnahme- oder Promotionsbedingungen nicht erfüllen, können mit Bewilligung der Schulleitung auf eine begrenzte Zeit die Schule besuchen.
+- a. Arbeit im Dienste der Schule;
+- b. Nachsitzen;
+- c. Ermahnung oder Verweis durch die Klassenlehrperson oder die Schulleitung;
+- d. Vorübergehender Ausschluss vom Unterricht;
+- e. Wegweisung von einer Prüfung.
 
-### Art. 10 Maturitäts- und Abschlussprüfungen <a id="art-10"></a>
+### Art. 7 Ausschluss <a id="art-7"></a>
 
-<sup>1</sup> Als Grundlage der Maturitätsprüfungen gilt die Verordnung des Bundesrates bzw. das Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen.
+<sup>1</sup> Die Schulleitung kann Lernende, welche den Schulbetrieb durch Interesselosigkeit erschweren oder durch schlechte Disziplin stören, nach erfolgter schriftlicher Verwarnung von der Schule ausschliessen.
 
-<sup>2</sup> Als Grundlage der Fachmittelschul-Abschlussprüfungen gilt das Reglement der EDK über die Anerkennung der Abschlüsse von Fachmittelschulen.
+<sup>2</sup> Bei schweren Verfehlungen können Lernende ohne vorgängige Verwarnung ausgeschlossen werden.
 
-<sup>3</sup> Der Regierungsrat bestellt die Maturitätsprüfungskommission; er kann auch Personen wählen, die im Kanton nicht stimmberechtigt sind. Die Mitglieder der Maturitätsprüfungskommission wirken an den Maturitäts- und den Abschlussprüfungen mit; zudem entscheidet die Maturitätsprüfungskommission über die Erteilung der Maturitätszeugnisse.
+### Art. 8 Absenzenwesen <a id="art-8"></a>
 
-<sup>4</sup> Der Kantonsschulrat erlässt die Reglemente über die Maturitäts- und die Abschlussprüfungen[^art_10-1].
+<sup>1</sup> Das Absenzenwesen richtet sich nach den Weisungen der Schulleitung.
 
-[^art_10-1]: GS [IV B/4/5](https://gesetze.gl.ch/data/IV-B.4.5/de); GS [IV B/4/11](https://gesetze.gl.ch/data/IV-B.4.11/de)
+## 4. Promotion
 
-### Art. 11 Austritt <a id="art-11"></a>
+### Art. 9 Zeugnisse und Zwischenberichte <a id="art-9"></a>
 
-<sup>1</sup> Austritte sind der Schulleitung schriftlich zu melden.
+<sup>1</sup> Die Lernenden der ersten bis dritten Klassen erhalten auf Ende des Semesters ein Zeugnis, welches über die Leistungen im abgelaufenen Semester Aufschluss gibt.
 
-### Art. 12 Ausschluss <a id="art-12"></a>
+<sup>2</sup> Die Lernenden der vierten bis sechsten Klassen erhalten auf Ende des ersten Semesters schriftliche Zwischenberichte (Noten) und auf Ende des Schuljahres ein Jahreszeugnis, welches über die Leistungen im abgelaufenen Schuljahr Aufschluss gibt.
 
-<sup>1</sup> Der Kantonsschulrat kann Lernende, welche den Schulbetrieb durch Interesselosigkeit erschweren oder durch schlechte Disziplin stören, nach Gewährung des rechtlichen Gehörs und nach erfolgloser schriftlicher Verwarnung von der Schule ausschliessen. Bei schweren Verfehlungen können Lernende sofort ausgeschlossen werden.
+<sup>3</sup> In besonderen Fällen, wie längere Abwesenheit infolge Krankheit oder Urlaub, kann von der Abgabe eines Zeugnisses oder Zwischenberichtes abgesehen werden.
 
-### Art. 13 Schulpflicht <a id="art-13"></a>
+### Art. 10 Notengebung <a id="art-10"></a>
 
-<sup>1</sup> Wer das Gymnasium vor Abschluss der Schulpflicht verlässt, hat diese gemäss Artikel 44 des Bildungsgesetzes dennoch zu erfüllen.
+<sup>1</sup> Die Leistungen werden in ganzen oder halben Noten mit folgender Bedeutung bewertet:
 
-### Art. 14 Organisation der Schülerschaft <a id="art-14"></a>
+- a. Note 6: sehr gut;
+- b. Note 5: gut;
+- c. Note 4: genügend;
+- d. Note 3: ungenügend;
+- e. Note 2: schwach;
+- f. Note 1: sehr schwach.
 
-<sup>1</sup> Die Lernenden der Kantonsschule können sich als Verein in einer Organisation der Schülerschaft zusammenschliessen.
+<sup>2</sup> In den Fächern, die nicht für die Promotion zählen, kann an Stelle der Note im Zeugnis «besucht» eingetragen werden.
 
-<sup>2</sup> Vier von der Organisation der Schülerschaft bestimmte Vertreterinnen oder Vertreter können am Gesamtkonvent teilnehmen, soweit nicht Fragen der Lehrpersonen oder persönliche Belange einzelner Lernender behandelt werden.
+### Art. 11 Massgebende Fächer <a id="art-11"></a>
 
-### Art. 15 Studienberatung <a id="art-15"></a>
+<sup>1</sup> Für die Promotionen sind die folgenden Fächer massgebend, soweit sie gemäss Stundentafel besucht werden mussten:
 
-<sup>1</sup> Die Kantonsschule bietet den Lernenden Gelegenheit, sich im Hinblick auf ihre Studienwahl beraten zu lassen.
+- a. Deutsch;
+- b. Französisch;
+- c. Englisch oder Latein;
+- d. Mathematik;
+- e. Physik;
+- f. Informatik;
+- g. Biologie;
+- h. Chemie;
+- i. Geschichte und Staatskunde;
+- j. Geografie;
+- k. Wirtschaft und Recht;
+- l. Musik;
+- m. Bildnerisches Gestalten;
+- n. Schwerpunktfach;
+- o. Ergänzungsfach;
+- p. Kultur und Sprache der Antike;
+- q. Naturwissenschaftlicher Projektunterricht.
 
-### Art. 16 Finanzielle Erleichterungen <a id="art-16"></a>
+### Art. 12 Promotionsbedingungen <a id="art-12"></a>
 
-<sup>1</sup> Die Gewährung von Stipendien und Studiendarlehen richtet sich nach der vom Landrat erlassenen Stipendienverordnung[^art_16-1].
+<sup>1</sup> Voraussetzung für die Promotion ist das Erfüllen der Lernziele im Rahmen einer ganzheitlichen Beurteilung.
 
-[^art_16-1]: GS [IV E/2](https://gesetze.gl.ch/data/IV-E.2/de)
+<sup>2</sup> Für die Promotion sind alle massgebenden Fächer wirksam, die in der entsprechenden Periode unterrichtet wurden, wobei:
 
-## 3. Erziehungsberechtigte
+- a. die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser sein darf als die Summe aller Notenabweichungen von 4 nach oben;
+- b. nicht mehr als vier Noten unter 4 erteilt worden sein dürfen.
 
-### Art. 17 <a id="art-17"></a>
+### Art. 13 Promotionsrhythmus <a id="art-13"></a>
 
-<sup>1</sup> Erziehungsberechtigte können sich in einer Vereinigung zusammenschliessen, welche zur beratenden Mitwirkung bei den Aufgaben der Schule herangezogen werden kann. Sie ist befugt, Anträge an den Kantonsschulrat und die Schulleitung zu stellen.
+<sup>1</sup> Die Promotionstermine fallen für die ersten bis dritten Klassen auf die Zeugnistermine (Semesterende); für die vierten und fünften Klassen auf das Ende des Schuljahres.
 
-## 4. Lehrpersonen
+<sup>2</sup> Lernende der ersten bis dritten Klassen, welche die Promotionsbedingungen nicht erfüllen, werden ins Provisorium versetzt.
 
-### Art. 18 Zusammensetzung des Lehrkörpers <a id="art-18"></a>
+<sup>3</sup> Erfüllen provisorisch promovierte Lernende am Ende der nächsten Zeugnisperiode die Promotionsbedingungen nicht, so werden sie nicht promoviert.
 
-<sup>1</sup> Der Lehrkörper setzt sich aus der Schulleitung und der erforderlichen Anzahl von Lehrpersonen im Hauptamt zusammen. Er wird ergänzt durch Lehrbeauftragte und stellvertretende Lehrpersonen.
+<sup>4</sup> Wenn die Promotionsbedingungen am Ende der zweiten bis fünften Klassen nicht erfüllt sind, erfolgt eine direkte Nichtpromotion.
 
-### Art. 19 Lehrpersonen im Hauptamt <a id="art-19"></a>
+### Art. 14 Repetition <a id="art-14"></a>
 
-<sup>1</sup> Lehrpersonen im Hauptamt werden auf Antrag der Schulleitung vom Kantonsschulrat angestellt. Die Anstellung ist öffentlich-rechtlich und unbefristet.
+<sup>1</sup> Nicht promovierte Lernende können die vorhergehende Klasse wiederholen und werden dort definitiv aufgenommen.
 
-<sup>2</sup> Neu zu besetzende Stellen für Lehrpersonen im Hauptamt sind in jedem Fall auszuschreiben. Voraussetzung für die Anstellung sind das Diplom für das höhere Lehramt oder ein gleichwertiges Diplom sowie mindestens ein Jahr Lehrerfahrung an einer Maturitätsschule.
+<sup>2</sup> Auf der Unterstufe bzw. von der dritten bis sechsten Klasse darf höchstens je einmal repetiert werden.
 
-<sup>3</sup> Eine vom Kantonsschulrat bestimmte Kommission trifft die Vorbereitungen für die Anstellungen. Dieser gehören ein Mitglied der Schulleitung sowie in der Regel eine Vertretung der betroffenen Fachschaft an.
+<sup>3</sup> Provisorisch promovierte Lernende der ersten Klasse, die am Ende des Schuljahres die Promotionsbedingungen nicht erfüllen, dürfen die erste Klasse nicht wiederholen.
 
-<sup>4</sup> Das Anstellungsverhältnis kann gemäss Artikel 66 des Bildungsgesetzes beidseitig gekündigt oder gemäss Artikel 68 des Bildungsgesetzes aus wichtigen Gründen vorzeitig aufgelöst werden.
+<sup>4</sup> Lernende, die aus der dritten Sekundarschule oder einer entsprechenden Stufe in die dritte Klasse übertreten, können dieses Schuljahr nicht wiederholen.
 
-### Art. 20 Lehrbeauftragte und stellvertretende Lehrpersonen <a id="art-20"></a>
+<sup>5</sup> Eine Wiederholung im Anschluss an eine nicht bestandene Maturitätsprüfung zählt nicht als Repetition im Sinne von Absatz 2.
 
-<sup>1</sup> Lehrbeauftragte und stellvertretende Lehrpersonen werden von der Schulleitung für eine Dauer von höchstens zwei Schuljahren angestellt. Das Ausmass der Lehrverpflichtung ist den Bedürfnissen der Kantonsschule anzupassen und vertraglich zu vereinbaren.
+<sup>6</sup> Wird bei der Repetition einer Klasse der Mittel- oder Oberstufe das bisherige Wahlangebot nicht durchgeführt, so muss ein neues Fach gewählt und nachgearbeitet werden.
 
-<sup>2</sup> Das Anstellungsverhältnis kann gemäss Artikel 66 des Bildungsgesetzes beidseitig gekündigt oder gemäss Artikel 68 des Bildungsgesetzes aus wichtigen Gründen vorzeitig aufgelöst werden.
+<sup>7</sup> Die Schulleitung kann auf Antrag eine freiwillige Repetition bewilligen und die dafür geltenden Bedingungen festlegen.
 
-### Art. 21 Besoldungen <a id="art-21"></a>
+### Art. 15 Entscheidungsinstanz <a id="art-15"></a>
 
-<sup>1</sup> Die Besoldungen der Lehrpersonen im Hauptamt legt der Landrat fest, die Ansätze für die Lehrbeauftragten und stellvertretenden Lehrpersonen der Regierungsrat; ebenso setzt der Regierungsrat die zusätzlichen Entschädigungen für die Mitglieder der Schulleitung fest.
+<sup>1</sup> Der Klassenkonvent nimmt die Gesamtbeurteilung vor und stellt der Schulleitung Antrag über Promotion respektive Nichtpromotion.
 
-### Art. 22 Lehrverpflichtung der Lehrpersonen im Hauptamt <a id="art-22"></a>
+<sup>2</sup> Aufgrund der Gesamtbeurteilung oder bei Vorliegen besonderer Umstände kann die Schulleitung von den Vorschriften in Artikel 12 abweichen.
 
-<sup>1</sup> Die Lehrverpflichtung der Lehrpersonen im Hauptamt beträgt im Jahresdurchschnitt 23 Unterrichtslektionen. Es können auch Teilpensen geschaffen werden, im Minimum ein halbes Pensum.
+## 5. Wahlangebot
 
-<sup>2</sup> Der Kantonsschulrat reduziert die Lehrverpflichtung der Schulleitung entsprechend ihrer anderweitigen Belastung; ebenso kann er das Pensum von Lehrpersonen, welche besondere Aufträge zu erfüllen haben, reduzieren.
+### Art. 16 Grundlagenfach <a id="art-16"></a>
 
-### Art. 23 Altersentlastung <a id="art-23"></a>
+<sup>1</sup> Ein Wechsel des Grundlagenfachs Latein zu Englisch kann während der dritten und vierten Klasse auf schriftliches Gesuch hin durch die Schulleitung jeweils auf Anfang einer Promotionsperiode bewilligt werden.
 
-<sup>1</sup> Lehrpersonen mit einem Vollpensum haben bei gleicher Besoldung nach erfülltem 60. Altersjahr Anspruch auf zwei Lektionen Entlastung je Woche. Die Entlastung für Lehrpersonen mit einem Teilpensum wird durch den Regierungsrat festgelegt.
+### Art. 17 Schwerpunktfach <a id="art-17"></a>
 
-### Art. 24 Zusatzstunden <a id="art-24"></a>
+<sup>1</sup> Am Ende des ersten Semesters der vierten Klasse kann ein Wechsel des Schwerpunktfaches auf schriftliches Gesuch hin durch die Schulleitung bewilligt werden.
 
-<sup>1</sup> Bis zum erfüllten 55. Altersjahr können alle Lehrpersonen zu höchstens drei weiteren Lektionen verpflichtet werden. Die Zusatzstunden werden in der Regel gemäss Stundenverpflichtung der einzelnen Lehrperson kompensiert.
+<sup>2</sup> Nach der vierten Klasse erfolgt ein Wechsel eines Schwerpunktfaches nur noch, wenn sich dieser aufgrund einer Repetition oder einem Klassenwechsel zwingend ergibt.
 
-<sup>2</sup> Ausnahmsweise können die Zusatzstunden vergütet werden.
+### Art. 18 Ergänzungs- und Integrationsfach <a id="art-18"></a>
 
-## 5. Leitung
+<sup>1</sup> Ergänzungs- und Integrationsfach können nur infolge eines Klassenwechsels neu gewählt werden, sofern in der neuen Klasse das entsprechende Fach nicht angeboten wird.
 
-### Art. 25 Zusammensetzung der Schulleitung <a id="art-25"></a>
+## 6. Matura
 
-<sup>1</sup> Die Schulleitung besteht aus dem Rektor oder der Rektorin und zwei Prorektoren oder Prorektorinnen.
+### Art. 19 Zeitpunkt <a id="art-19"></a>
 
-### Art. 26 Wahl der Schulleitung <a id="art-26"></a>
+<sup>1</sup> Die Maturitätsprüfungen finden in der Regel im letzten Quartal der sechsten Klasse statt.
 
-<sup>1</sup> Die Wahl des Rektors oder der Rektorin sowie der Prorektoren oder der Prorektorinnen erfolgt auf Antrag des Kantonsschulrates durch den Regierungsrat. Der Konvent der Lehrpersonen im Hauptamt hat ein Vorschlagsrecht zuhanden des Kantonsschulrates. Dieser Vorschlag ist in den Antrag an den Regierungsrat aufzunehmen.
+<sup>2</sup> Die Durchführung und Bewertung der Maturaprüfungen und der Maturaarbeit richten sich nach den Weisungen der Schulleitung.
 
-### Art. 27 Konvent <a id="art-27"></a>
+### Art. 20 Zulassung <a id="art-20"></a>
 
-<sup>1</sup> Der Gesamtkonvent besteht aus allen Lehrpersonen und der Vertretung der Organisation der Schülerschaft. Er behandelt unter dem Vorsitz des Rektors bzw. der Rektorin Schulangelegenheiten und berät Anträge an den Kantonsschulrat.
+<sup>1</sup> Zur Maturitätsprüfung werden Lernende zugelassen, welche den Unterricht an der Kantonsschule mindestens während des vollen letzten Jahres regelmässig besucht haben.
 
-<sup>2</sup> Alle Lehrpersonen, die in einer bestimmten Klasse unterrichten, bilden den Klassenkonvent. Dieser befasst sich unter der Leitung der Klassenlehrperson mit Angelegenheiten, welche nur diese Klasse oder einzelne Lernende dieser Klasse betreffen.
+<sup>2</sup> Werden Lernende aus andern Schultypen in den gymnasialen Lehrgang aufgenommen, so haben sie den Unterricht der beiden letzten Jahre vor der Maturität zu besuchen.
 
-### Art. 28 Rechte und Pflichten <a id="art-28"></a>
+<sup>3</sup> Über Ausnahmen bezüglich der Zulassung entscheidet die Schulleitung.
 
-<sup>1</sup> Rechte und Pflichten der Schulleitung, der Konvente und der Lehrpersonen werden in einem vom Kantonsschulrat erlassenen Reglement festgelegt.
+### Art. 21 Ausführungsbestimmungen <a id="art-21"></a>
 
-## 6. Aufsicht
+<sup>1</sup> Die Schulleitung der Kantonsschule erlässt die zum Vollzug dieses Reglements notwendigen Vorschriften.
 
-### Art. 29 Kantonsschulrat <a id="art-29"></a>
-
-<sup>1</sup> Die Aufsicht über die Kantonsschule übt der Kantonsschulrat aus. Dieser setzt sich zusammen aus dem Vorsteher des Departements für Bildung und Kultur (Departement) als Präsidenten oder der Vorsteherin des Departements als Präsidentin und sechs vom Landrat gewählten Mitgliedern. Ferner gehören ihm mit beratender Stimme von Amtes wegen die Schulleitung und der Präsident oder die Präsidentin der Maturitätsprüfungskommission sowie die Vertretung der Lehrpersonen an.
-
-<sup>2</sup> Vertretung der Lehrpersonen ist eine vom Gesamtkonvent gewählte Lehrperson im Hauptamt. In besonderen Fällen können auch weitere Lehrpersonen beigezogen werden. Für die Vertretung der Lehrpersonen gilt sinngemäss Artikel 77 des Bildungsgesetzes.
-
-<sup>3</sup> Für bestimmte Aufgaben kann der Kantonsschulrat Kommissionen bilden, die sich in der Regel aus Mitgliedern des Kantonsschulrates zusammensetzen und diesem über ihre Tätigkeit Bericht zu erstatten haben.
-
-<sup>4</sup> Das Protokoll wird durch das Sekretariat der Kantonsschule geführt.
-
-### Art. 30 Obliegenheiten <a id="art-30"></a>
-
-<sup>1</sup> Der Kantonsschulrat übt alle Rechte und Pflichten aus, die sich aus der Aufsicht über die Kantonsschule ergeben, soweit sie nicht der Schulleitung übertragen oder dem Regierungsrat vorbehalten sind. Insbesondere obliegen ihm:
-
-- a. Anstellung der Lehrpersonen im Hauptamt;
-- b. Antragsrecht für die Wahl des Rektors oder der Rektorin sowie der Prorektoren oder der Prorektorinnen;
-- c. Übertragung besonderer Aufgaben an einzelne Lehrpersonen;
-- d. Festsetzung der Entschädigungen oder der Pensenentlastung für besondere Aufgaben, soweit er sie nicht als Pauschale in die Kompetenz der Schulleitung legt;
-- e. Schulbesuche;
-- f. Behandlung von Beschwerden;
-- g. Behandlung schwerwiegender Disziplinarfälle;
-- h. Erlass von Bestimmungen betreffend besonderer Unterrichtsformen, Aufnahme und Promotionen;
-- i. Erlass eines Reglementes über die Lernenden, eines Reglementes über die Rechte und Pflichten der Schulleitung, der Konvente und der Lehrpersonen sowie je eines Reglementes über die Diplom- und die Maturitätsprüfungen;
-- k. Festsetzung von Gebühren für die Benützung besonderer Räumlichkeiten, Einrichtungen und Materialien sowie der Mediotheks - und Laboratoriumsgebühren.
-
-<sup>2</sup> Der Kantonsschulrat überwacht die Mindestzahl der Lernenden an der Fachmittelschule. Wenn die Zahl von 16 Lernenden, wovon mindestens zwölf den Wohnsitz im Kanton Glarus haben müssen, während zweier aufeinander folgender Jahre unterschritten wird, so meldet er dies dem Departement. Dieses stellt dem Landrat sodann Antrag betreffend der Weiterführung der Fachmittelschule.
-
-### Art. 31 Inspektion <a id="art-31"></a>
-
-<sup>1</sup> Die Inspektion des Unterrichts ist Sache der kantonalen Maturitätsprüfungskommission.
-
-### Art. 32 Beschwerderecht <a id="art-32"></a>
-
-<sup>1</sup> Gegen Verfügungen der Konvente, der Schulleitung oder der Maturitätsprüfungskommission kann binnen 30 Tagen beim Kantonsschulrat und gegen dessen Entscheide beim Regierungsrat Beschwerde geführt werden.
-
-<sup>2</sup> Der Weiterzug der Entscheide des Regierungsrates an das Verwaltungsgericht richtet sich nach Artikel 114 des Bildungsgesetzes sowie nach dem Verwaltungsrechtspflegegesetz[^art_32-1].
-
-<sup>3</sup> In Promotions- und Prüfungsangelegenheiten beträgt die Beschwerdefrist zehn Tage.
-
-[^art_32-1]: GS [III G/1](https://gesetze.gl.ch/data/III-G.1/de)
-
-## 7. Schlussbestimmung
-
-### Art. 33 <a id="art-33"></a>
-
-<sup>1</sup> Diese Schulordnung ersetzt diejenige vom 21. Januar 1987 und tritt zu Beginn des Schuljahres 1996/97 in Kraft.
-
-<sup>2</sup> …
-
-SBE VI/3 274
+SBE 2020 26
