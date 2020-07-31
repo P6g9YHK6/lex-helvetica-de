@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2020-07-01"
+version_date: "2020-08-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalverordnung, PVO)
 
-vom 24.09.2002 (Stand 01.07.2020)
+vom 24.09.2002 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -923,7 +923,7 @@ beschliesst:
 
 #### § 83b Berechnung des Pensums der Schulleitung <a id="art-83b"></a>
 
-<sup>1</sup> Das Pensum der Schulleitung einer Volksschule berechnet sich gemäss Anhang 2 dieser Verordnung.
+<sup>1</sup> Das Pensum der Schulleitung einer Volksschule und einer Musikschule berechnet sich gemäss Anhang 2 dieser Verordnung.
 
 ### 16.2 Sonderbestimmungen für die Angestellten in landwirtschaftlichen Betrieben und Haushalten
 
@@ -968,8 +968,8 @@ G 2002 342
 
 ## Anhänge
 
-- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 3)](https://srl.lu.ch/api/annex_document_dictionaries/2578)
-- [Anhang 2: Entlastungen (§ 80)](https://srl.lu.ch/api/annex_document_dictionaries/2579)
+- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 4)](https://srl.lu.ch/api/annex_document_dictionaries/2635)
+- [Anhang 2: Entlastungen und Berechnung Schulleitungspensen](https://srl.lu.ch/api/annex_document_dictionaries/2636)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -1094,6 +1094,10 @@ G 2002 342
 | 03.09.2019 | 01.01.2020 | Anhang 2 | Inhalt geändert | G 2019-039 |
 | 04.02.2020 | 01.07.2020 | § 11 Abs. 1 | geändert | G 2020-011 |
 | 04.02.2020 | 01.07.2020 | § 77 Abs. 4 | geändert | G 2020-011 |
+| 04.02.2020 | 01.08.2020 | Anhang 1 | Name und Inhalt geändert | G 2020-011 |
+| 04.02.2020 | 01.08.2020 | Anhang 2 | Inhalt geändert | G 2020-011 |
+| 10.03.2020 | 01.08.2020 | § 83b Abs. 1 | geändert | G 2020-017 |
+| 10.03.2020 | 01.08.2020 | Anhang 2 | Name und Inhalt geändert | G 2020-017 |
 | 07.04.2020 | 01.07.2020 | § 42 Abs. 2 | geändert | G 2020-031 |
 | 07.04.2020 | 01.07.2020 | § 43 Abs. 2 | geändert | G 2020-031 |
 | 07.04.2020 | 01.07.2020 | § 43 Abs. 5 | geändert | G 2020-031 |
