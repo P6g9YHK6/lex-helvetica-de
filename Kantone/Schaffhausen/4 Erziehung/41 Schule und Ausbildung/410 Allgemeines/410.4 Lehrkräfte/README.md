@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [410.401](410.401%20Verordnung%20%C3%BCber%20die%20Arbeitsverh%C3%A4ltnisse%20der%20Lehrpersonen%20an%20den%20%C3%B6ffentlichen%20Schulen%20%28Lehrerverordnung%29.md) | Verordnung über die Arbeitsverhältnisse der Lehrpersonen an den öffentlichen Schulen | Lehrerverordnung | 2005-11-01 | 2017-08-01 |
+| [410.401](410.401%20Verordnung%20%C3%BCber%20die%20Arbeitsverh%C3%A4ltnisse%20der%20Lehrpersonen%20an%20den%20%C3%B6ffentlichen%20Schulen%20%28Lehrerverordnung%29.md) | Verordnung über die Arbeitsverhältnisse der Lehrpersonen an den öffentlichen Schulen | Lehrerverordnung | 2005-11-01 | 2020-08-01 |
 | [410.403](410.403%20Verordnung%20des%20Erziehungsrates%20%C3%BCber%20die%20Berufseinf%C3%BChrung%20der%20Lehrpersonen%E2%80%A6%20%28Berufseinf%C3%BChrungsverordnung%29.md) | Verordnung des Erziehungsrates über die Berufseinführung der Lehrpersonen der Volksschule und die Einführung der Wiedereinsteigerinnen und Wiedereinsteiger | Berufseinführungsverordnung | 2004-02-01 | 2004-02-01 |
 | [410.404](410.404%20Verordnung%20des%20Erziehungsrates%20%C3%BCber%20die%20Zusatzausbildung%20von%20Primar-%20zu%20Reallehrpersonen%E2%80%A6.md) | Verordnung des Erziehungsrates über die Zusatzausbildung von Primar- zu Reallehrpersonen und den Erwerb des entsprechenden Ausweises |  | 2005-11-11 | 2017-08-01 |
 | [410.405](410.405%20Verordnung%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20die%20Zusatzausbildung%20von%20Primar-%20zu%20Reallehrpersonen.md) | Verordnung über die Beiträge an die Zusatzausbildung von Primar- zu Reallehrpersonen |  | 2005-11-01 | 2005-11-01 |
