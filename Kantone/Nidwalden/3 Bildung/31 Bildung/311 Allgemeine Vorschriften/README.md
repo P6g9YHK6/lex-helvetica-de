@@ -13,7 +13,7 @@
 | [311.12](311.12%20Vollzugsverordnung%20zu%20den%20Zeugnissen%20im%202.%20Semester%20des%20Schuljahres%E2%80%A6%20%28Corona-Zeugnisverordnung%2C%20CZeugV%29.md) | Vollzugsverordnung zu den Zeugnissen im 2. Semester des Schuljahres 2019/2020 | Corona-Zeugnisverordnung, CZeugV | 2020-05-11 | 2020-05-11 |
 | [311.2](311.2%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1971-05-11 | 1971-06-01 |
 | [311.21](311.21%20Statut%20der%20Bildungsdirektoren-Konferenz%20Zentralschweiz%20%28BKZ-Statut%29.md) | Statut der Bildungsdirektoren-Konferenz Zentralschweiz | BKZ-Statut | 2007-01-01 | 2019-01-01 |
-| [311.311](311.311%20Regionales%20Schulabkommen%20Zentralschweiz%20%28RSZ%29.md) | Regionales Schulabkommen Zentralschweiz | RSZ | 2003-08-01 | 2017-08-01 |
+| [311.311](311.311%20Regionales%20Schulabkommen%20Zentralschweiz%20%28RSZ%29.md) | Regionales Schulabkommen Zentralschweiz | RSZ | 2003-08-01 | 2020-08-01 |
 | [311.312](311.312%20Interkantonale%20Vereinbarung%20f%C3%BCr%20Schulen%20mit%20spezifisch-strukturierten%20Angeboten%20f%C3%BCr%20Hochbegabte.md) | Interkantonale Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte |  | 2004-12-01 | 2004-12-01 |
 | [311.4](311.4%20Gesetz%20%C3%BCber%20die%20Ausbildungsbeitr%C3%A4ge%20%28Stipendiengesetz%2C%20StipG%29.md) | Gesetz über die Ausbildungsbeiträge | Stipendiengesetz, StipG | 1995-04-30 | 2020-01-01 |
 | [311.41](311.41%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Ausbildungsbeitr%C3%A4ge%20%28Stipendienverordnung%2C%20StipV%29.md) | Vollzugsverordnung zum Gesetz über die Ausbildungsbeiträge | Stipendienverordnung, StipV | 2001-01-01 | 2020-01-01 |
