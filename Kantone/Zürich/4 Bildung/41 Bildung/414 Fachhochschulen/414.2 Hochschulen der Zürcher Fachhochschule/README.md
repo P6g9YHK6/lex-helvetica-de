@@ -15,5 +15,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [414.20](414.20%20Verordnung%20%C3%BCber%20die%20Studiengeb%C3%BChren%20an%20der%20Z%C3%BCrcher%20Fachhochschule%20%28GVF%29.md) | Verordnung über die Studiengebühren an der Zürcher Fachhochschule | GVF | 2005-01-01 | 2017-06-01 |
+| [414.20](414.20%20Verordnung%20%C3%BCber%20die%20Studiengeb%C3%BChren%20an%20der%20Z%C3%BCrcher%20Fachhochschule%20%28GVF%29.md) | Verordnung über die Studiengebühren an der Zürcher Fachhochschule | GVF | 2005-01-01 | 2020-08-01 |
 | [414.221](414.221%20Rahmenstudienordnung%20f%C3%BCr%20Weiterbildungs-Masterstudieng%C3%A4nge%20der%20Z%C3%BCrcher%20Fachhochschule.md) | Rahmenstudienordnung für Weiterbildungs-Masterstudiengänge der Zürcher Fachhochschule |  | 2016-05-01 | 2016-05-01 |
