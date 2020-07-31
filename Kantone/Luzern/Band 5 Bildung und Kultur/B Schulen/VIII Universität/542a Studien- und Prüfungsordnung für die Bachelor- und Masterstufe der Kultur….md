@@ -3,7 +3,7 @@ canton: "LU"
 nr: "542a"
 title: "Studien- und Prüfungsordnung für die Bachelor- und Masterstufe der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/542a"
-version_date: "2020-05-15"
+version_date: "2020-08-01"
 type: "Anderes"
 adopted: "2016-06-29"
 in_force_since: "2006-10-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Studien- und Prüfungsordnung für die Bachelor- und Masterstufe der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern
 
-vom 29.06.2016 (Stand 15.05.2020)
+vom 29.06.2016 (Stand 01.08.2020)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -146,7 +146,7 @@ beschliesst:
 
 <sup>1</sup> Im Rahmen integrierter Studiengänge können fächerübergreifend organisierte Studienprogramme belegt werden.
 
-<sup>2</sup> Die spezifischen Studien-, Sprach- und Prüfungsanforderungen sind in Wegleitungen geregelt.
+<sup>2</sup> Die spezifischen Studien-, Sprach- und Prüfungsanforderungen sind in Wegleitungen geregelt. Bei integrierten Studiengängen gelten in der Regel die Regelungen derjenigen Fakultät, welche die Lehrveranstaltung anbietet.
 
 ### § 19 Sozialkompetenz und Informationskompetenz <a id="art-19"></a>
 
@@ -176,7 +176,7 @@ beschliesst:
 
 <sup>1</sup> Im Rahmen integrierter Masterstudiengänge können fächerübergreifend organisierte Studienprogramme belegt werden.
 
-<sup>2</sup> Die spezifischen Studien-, Sprach- und Prüfungsanforderungen sind in Wegleitungen geregelt.
+<sup>2</sup> Die spezifischen Studien-, Sprach- und Prüfungsanforderungen sind in Wegleitungen geregelt. Bei integrierten Studiengängen gelten in der Regel die Regelungen derjenigen Fakultät, welche die Lehrveranstaltung anbietet.
 
 ### § 24 Spezialisierte Studiengänge <a id="art-24"></a>
 
@@ -290,11 +290,15 @@ beschliesst:
 
 <sup>3</sup> Eine Wiederholung einer nicht bestandenen Seminarveranstaltung ist möglich, sofern diese zu einem späteren Zeitpunkt noch einmal angeboten wird. Falls sie nicht angeboten wird, kann sie durch eine äquivalente Seminarveranstaltung, d. h. im Sinne der jeweiligen Wegleitungen, ersetzt werden.
 
+<sup>4</sup> Bei integrierten Studiengängen gelten in der Regel die Regelungen derjenigen Fakultät, welche die Lehrveranstaltung anbietet.
+
 ### § 35 Studienausschluss <a id="art-35"></a>
 
 <sup>1</sup> Die Anzahl der Credits für Studienleistungen, die im Wiederholungsversuch nicht bestanden wurden oder aufgrund von Handlungen, die unter § 38 fallen, als nicht bestanden gewertet wurden, darf die Summe von 7 nicht übersteigen. Andernfalls erfolgt der endgültige Ausschluss aus der betreffenden Studienrichtung bzw. dem betreffenden Studiengang.
 
 <sup>2</sup> Weitere Gründe für einen Studienausschluss sind in den §§ 38 und 42 geregelt.
+
+<sup>3</sup> Bei interfakultären Studiengängen können abweichende Ausschlussregelungen in Wegleitungen festgelegt werden.
 
 ### § 36 Unkorrektheiten bei Prüfungen <a id="art-36"></a>
 
@@ -440,11 +444,21 @@ beschliesst:
   - 3. eine benotete Masterseminararbeit aus dem sozialwissenschaftlichen Schwerpunktmodul, zweifach gewichtet: 2/20
   - 4. Masterarbeit, zehnfach gewichtet: 10/20
   - 5. mündliche Masterprüfung, vierfach gewichtet: 4/20
-- d<sup>bis</sup>. Beim integrierten Studiengang Philosophy, Politics and Economics errechnet sich die Gesamtnote wie folgt:
-  - 1. eine benotete Masterseminararbeit im Modul Philosophie, zweifach gewichtet: 2/12
-  - 2. eine benotete Masterseminararbeit im Modul Politikwissenschaft, zweifach gewichtet: 2/12
-  - 3. zwei benotete Vorlesungsprüfungen im Modul Ökonomie, jeweils einfach gewichtet: 2/12
-  - 4. Masterarbeit sechsfach gewichtet: 6/12
+- d<sup>bis</sup>. Beim integrierten Studiengang Philosophy, Politics and Economics errechnet sich die Gesamtnote, je nach Wahl der Fächerkombination im Vertiefungsmodul und des gesetzten Schwerpunktes, wie folgt:
+  - 1. Philosophie und Politikwissenschaft (Variante 1 gemäss Wegleitung KSF)
+  - 1.1. zwei benotete Masterseminararbeiten, jeweils dreifach gewichtet: 6/12
+  - 1.2. Masterarbeit, fünffach gewichtet: 5/12
+  - 1.3. Verteidigung der Masterarbeit, einfach gewichtet: 1/12
+  - 2. Philosophie oder Politikwissenschaft als Schwerpunktfach und Ökonomie (Varianten 2 und 3 gemäss Wegleitung KSF)
+  - 2.1. zwei benotete Masterseminararbeiten, jeweils einfach gewichtet: 2/12
+  - 2.2. alle an der Wirtschaftswissenschaftlichen Fakultät erbrachten benoteten Studienleistungen, nach Credits gewichteter Durchschnitt, vierfach gewichtet: 4/12
+  - 2.3. Masterarbeit, fünffach gewichtet: 5/12
+  - 2.4. Verteidigung der Masterarbeit, einfach gewichtet: 1/12
+  - 3. Ökonomie als Schwerpunktfach und Philosophie oder Politikwissenschaft (gemäss Wegleitung WF)
+  - 3.1. zwei benotete Masterseminararbeiten, jeweils einfach gewichtet: 2/12
+  - 3.2. alle an der Wirtschaftswissenschaftlichen Fakultät erbrachten benoteten Studienleistungen, nach Credits gewichteter Durchschnitt, sechsfach gewichtet: 6/12
+  - 3.3. schriftliche Masterarbeit, vierfach gewichtet: 4/12
+  - 4. …
 - d<sup>ter</sup>. Beim integrierten Studiengang Lucerne Master in Computational Social Sciences (LUMACSS) errechnet sich die Gesamtnote wie folgt:
   - 1. zwei benotete Masterseminararbeiten, jeweils dreifach gewichtet: 6/20
   - 2. Masterarbeit, zehnfach gewichtet: 10/20
@@ -569,3 +583,22 @@ G 2016 127
 | 27.03.2019 | 01.08.2019 | § 53 Abs. 4<sup>bis</sup> | eingefügt | G 2019-014 |
 | 11.05.2020 | 15.05.2020 | § 10 Abs. 4 | eingefügt | G 2020-036 |
 | 11.05.2020 | 15.05.2020 | § 53 Abs. 4<sup>ter</sup> | eingefügt | G 2020-036 |
+| 06.07.2020 | 01.08.2020 | § 18 Abs. 2 | geändert | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 23 Abs. 2 | geändert | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 34 Abs. 4 | eingefügt | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 35 Abs. 3 | eingefügt | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>. | geändert | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>., 1. | geändert | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>., 1.1. | eingefügt | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>., 1.2. | eingefügt | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>., 1.3. | eingefügt | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>., 2. | geändert | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>., 2.1. | eingefügt | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>., 2.2. | eingefügt | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>., 2.3. | eingefügt | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>., 2.4. | eingefügt | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>., 3. | geändert | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>., 3.1. | eingefügt | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>., 3.2. | eingefügt | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>., 3.3. | eingefügt | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>., 4. | aufgehoben | G 2020-064 |
