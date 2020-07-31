@@ -4,7 +4,7 @@ nr: "400a"
 title: "Gesetz über die Volksschulbildung"
 short: "VBG"
 link: "https://srl.lu.ch/app/de/texts_of_law/400a"
-version_date: "2020-01-01"
+version_date: "2020-08-01"
 type: "Gesetz"
 adopted: "1999-03-22"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (VBG)
 
-vom 22.03.1999 (Stand 01.01.2020)
+vom 22.03.1999 (Stand 01.08.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -35,7 +35,7 @@ beschliesst:
 
 <sup>1</sup> Die Volksschulbildung ist wie folgt in das Bildungswesen eingebettet:
 
-Grafik gemäss Anhang 1
+![](../../../../assets/9582183e0c808b78b88b674b2c8dffa8387ac0540ebe7eed504c194338329dd0.png)
 
 ### § 3 Grundsatz <a id="art-3"></a>
 
@@ -72,7 +72,7 @@ Grafik gemäss Anhang 1
 
 <sup>1</sup> Die Volksschule gliedert sich wie folgt:
 
-Grafik gemäss Anhang 2
+![](../../../../assets/038809865049781eeab5270edfeb806bdb8518fa8864c42eb2c1f6393667a4ea.png)
 
 <sup>2</sup> Der zweijährige Kindergarten und die ersten zwei Jahre der Primarschule können auch als vierjährige Basisstufe geführt werden.
 
@@ -621,7 +621,7 @@ Grafik gemäss Anhang 2
 
 ### § 56 Musikschulen <a id="art-56"></a>
 
-<sup>1</sup> Die Gemeinden bieten den Lernenden während der obligatorischen Schulzeit Zugang zu einer Musikschule.
+<sup>1</sup> Die Gemeinden bieten den Lernenden der Volksschule, der Kantons- und der Fachmittelschulen Zugang zu einer Musikschule.
 
 <sup>2</sup> Die Gemeinden führen die Musikschulen selber oder zusammen mit anderen Gemeinden. Sie können das Angebot öffentlich-rechtlichen Dritten oder privatrechtlichen Leistungserbringern übertragen.
 
@@ -776,8 +776,8 @@ K 1999 745 | G 1999 429
 
 ## Anhänge
 
-- [Anhang 1: Grafik § 2](https://srl.lu.ch/api/annex_document_dictionaries/1945)
-- [Anhang 2: Grafik § 6](https://srl.lu.ch/api/annex_document_dictionaries/1946)
+- [Anhang 1: Ausser Kraft](#)
+- [Anhang 2: Ausser Kraft](#)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -905,6 +905,7 @@ K 1999 745 | G 1999 429
 | 20.06.2016 | 01.01.2018 | § 46 Abs. 2, c. | geändert | G 2016 173 |
 | 20.06.2016 | 01.01.2018 | § 46 Abs. 2, e. | geändert | G 2016 173 |
 | 07.11.2016 | 01.02.2017 | § 49b | eingefügt | G 2017-002 |
+| 18.02.2019 | 01.08.2020 | § 56 Abs. 1 | geändert | G 2019-017 |
 | 18.02.2019 | 01.01.2020 | § 56 Abs. 3 | geändert | G 2019-017 |
 | 18.02.2019 | 01.01.2020 | § 56 Abs. 3<sup>bis</sup> | eingefügt | G 2019-017 |
 | 18.02.2019 | 01.01.2020 | § 61 Abs. 4 | aufgehoben | G 2019-017 |
