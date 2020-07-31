@@ -3,7 +3,7 @@ canton: "LU"
 nr: "539a"
 title: "Personalverordnung der Universität Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/539a"
-version_date: "2013-12-01"
+version_date: "2020-08-01"
 type: "Verordnung"
 adopted: "2005-10-25"
 in_force_since: "2006-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Personalverordnung der Universität Luzern
 
-vom 25.10.2005 (Stand 01.12.2013)
+vom 25.10.2005 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -152,7 +152,10 @@ beschliesst:
 
 <sup>1</sup> Diese Bestimmungen gelten für Nebentätigkeiten der in Lehre und Forschung tätigen vollamtlichen und hauptamtlichen Professorinnen und Professoren. Sie gelten für nebenamtliche Professorinnen und Professoren sinngemäss.
 
-<sup>2</sup> Als Nebentätigkeiten im Sinn dieser Bestimmungen gelten Leistungen von Professorinnen und Professoren, welche diese ausserhalb ihrer universitären Aufgaben in eigenem Namen für Dritte erbringen und welche für ihre Tätigkeit an der Universität förderlich sind.
+<sup>2</sup> Als Nebentätigkeiten im Sinn dieser Bestimmungen gelten:
+
+- a. Leistungen von Professorinnen und Professoren, welche diese ausserhalb ihrer universitären Aufgaben in eigenem Namen für Dritte erbringen und welche für ihre Tätigkeit an der Universität förderlich sind,
+- b. Tätigkeiten von Professorinnen und Professoren in Angeboten der Weiterbildung der Universität Luzern.
 
 #### § 14 Grundsätze <a id="art-14"></a>
 
@@ -172,6 +175,8 @@ beschliesst:
 - b. die Universität durch solche Tätigkeiten unmittelbar konkurrenziert wird,
 - c. die Aufgaben an der Universität nicht zufriedenstellend erfüllt werden.
 
+<sup>3<sup>bis</sup></sup> Professorinnen und Professoren informieren die Rektorin oder den Rektor über die Höhe der Entschädigungen, die sie für ihre bewilligten Nebentätigkeiten erhalten.
+
 <sup>4</sup> Die Rektorin oder der Rektor berichtet dem Universitätsrat jährlich über Zahl und Art der Nebentätigkeiten der Professorinnen und Professoren.
 
 <sup>5</sup> Der Universitätsrat überwacht die Entwicklung.
@@ -184,13 +189,9 @@ beschliesst:
 
 <sup>1</sup> Die Professorinnen und Professoren deklarieren der Rektorin oder dem Rektor die ausgeübten Nebentätigkeiten, deren Umfang und die damit verbundene Beanspruchung der Infrastruktur der Universität.
 
-### 3.7 Entschädigung für selbst erbrachte Dienstleistungen
+### 3.7
 
-#### § 17a <a id="art-17a"></a>
-
-<sup>1</sup> Die Mitglieder der Institutsleitungen sowie der Geschäftsleitungen können an einem allfälligen Gewinn der Institute für selbst erbrachte Dienstleistungen beteiligt werden.
-
-<sup>2</sup> Eine Beteiligung kann bis zur Höhe von 25 Prozent des Lohns gewährt werden. Die weiteren Rahmenbedingungen werden vom Universitätsrat festgelegt.
+#### § 17a … <a id="art-17a"></a>
 
 ## 4 Schlussbestimmungen
 
@@ -212,7 +213,7 @@ G 2005 368
 
 ## Anhänge
 
-- [Anhang 1: Umschreibung der Funktionen](https://srl.lu.ch/api/annex_document_dictionaries/652)
+- [Anhang 1: Umschreibung der Funktionen](https://srl.lu.ch/api/annex_document_dictionaries/2506)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -231,3 +232,9 @@ G 2005 368
 | 22.11.2011 | 01.08.2012 | Anhang 1 | eingefügt | G 2011 334 |
 | 12.11.2013 | 01.12.2013 | § 11 Abs. 2 | geändert | G 2013 589 |
 | 12.11.2013 | 01.12.2013 | § 11 Abs. 3 | eingefügt | G 2013 589 |
+| 16.06.2020 | 01.08.2020 | § 13 Abs. 2 | geändert | G 2020-046 |
+| 16.06.2020 | 01.08.2020 | § 13 Abs. 2, a. | eingefügt | G 2020-046 |
+| 16.06.2020 | 01.08.2020 | § 13 Abs. 2, b. | eingefügt | G 2020-046 |
+| 16.06.2020 | 01.08.2020 | § 15 Abs. 3<sup>bis</sup> | eingefügt | G 2020-046 |
+| 16.06.2020 | 01.08.2020 | Titel 3.7 | aufgehoben | G 2020-046 |
+| 16.06.2020 | 01.08.2020 | § 17a | aufgehoben | G 2020-046 |
