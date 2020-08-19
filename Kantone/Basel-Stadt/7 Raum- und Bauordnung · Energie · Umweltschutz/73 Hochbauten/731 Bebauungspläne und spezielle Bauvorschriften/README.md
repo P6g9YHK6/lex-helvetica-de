@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 107](https://img.shields.io/badge/Erlasse-107-A3261F)
+![Erlasse: 108](https://img.shields.io/badge/Erlasse-108-A3261F)
 
 ## Erlasse
 
@@ -69,6 +69,7 @@
 | [731.150.177](731.150.177%20Bebauungsplan%20177%20-%20Basel%20Aeschenvorstadt-Henric%20Petri-Strasse-Elisabethenstrasse-Sternengasse%20%28BP%20177%29.md) | Bebauungsplan 177: Basel Aeschenvorstadt / Henric Petri-Strasse / Elisabethenstrasse / Sternengasse | BP 177 | 2006-12-10 | 2006-12-10 |
 | [731.150.178](731.150.178%20Bebauungsplan%20178%20-%20Basel%20Zwingerstrasse%2025%20%28BP%20178%29.md) | Bebauungsplan 178: Basel Zwingerstrasse 25 | BP 178 | 2007-03-04 | 2007-03-04 |
 | [731.150.180](731.150.180%20Bebauungsplan%20180%20-%20Basel%20Sevogelstrasse%20104-Sevogelpark%20%28Areal%2C%20BP%20180%29.md) | Bebauungsplan 180: Basel Sevogelstrasse 104 / Sevogelpark (Areal) | BP 180 | 2007-08-12 | 2007-08-12 |
+| [731.150.182](731.150.182%20Bebauungsplan%20182%20-%20Basel%20Areal%20Messe%E2%80%A6%20%28BP%20182%29.md) | Bebauungsplan 182: Basel Areal Messe Basel / Messeplatz / Riehenring / Riehenstrasse / Mattenstrasse / Bleichestrasse / Isteinerstrasse / Erlenstrasse / Feldbergstrasse / Sperrstrasse / Rosentalstrasse / Rosentalanlage | BP 182 | 2020-08-20 | 2020-08-20 ([BS RS-BS40-0000000198](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/915/pdf_file)) |
 | [731.150.183](731.150.183%20Bebauungsplan%20183%20-%20Basel%20Alterssiedlung%E2%80%A6%20%28BP%20183%29.md) | Bebauungsplan 183: Basel Alterssiedlung Rheinfelderstrasse / Wettsteinallee / Rheinfelderstrasse / Chrischonaweglein | BP 183 | 2008-06-29 | 2008-06-29 |
 | [731.150.185](731.150.185%20Bebauungsplan%20185%20-%20Basel%E2%80%A6%20%28Areal%20Wildensteinerstrasse%2C%20BP%20185%29.md) | Bebauungsplan 185: Basel Wildensteinerstrasse / Baldeggerstrasse / Bechburgerstrasse (Areal Wildensteinerstrasse) | BP 185 | 2008-07-20 | 2008-07-20 |
 | [731.150.186](731.150.186%20Bebauungsplan%20186%20-%20Basel%20Lautengartenstrasse-Malzgasse-Beim%20Goldenen%E2%80%A6%20%28Areal%20Lautengarten%2C%20BP%20186%29.md) | Bebauungsplan 186: Basel Lautengartenstrasse / Malzgasse / Beim Goldenen Löwen (Areal Lautengarten) | BP 186 | 2008-09-07 | 2008-09-07 |
