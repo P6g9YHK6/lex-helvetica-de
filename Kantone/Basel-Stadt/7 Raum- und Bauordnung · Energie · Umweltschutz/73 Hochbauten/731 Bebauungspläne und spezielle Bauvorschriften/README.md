@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 106](https://img.shields.io/badge/Erlasse-106-A3261F)
+![Erlasse: 107](https://img.shields.io/badge/Erlasse-107-A3261F)
 
 ## Erlasse
 
@@ -110,6 +110,7 @@
 | [731.150.232](731.150.232%20Bebauungsplan%20232%20-%20Basel%20Areal%20Eisenbahnweg%20%28BP%20232%29.md) | Bebauungsplan 232: Basel Areal Eisenbahnweg | BP 232 | 2019-11-14 | 2019-11-14 ([BS RS-BS40-0000000062](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/764/pdf_file)) |
 | [731.150.097.a](731.150.097.a%20Bebauungsplan%2097a%20-%20Basel%20Wittlingerstrasse-Rankstrasse-Allmendstrasse-Bahndamm%E2%80%A6%20%28BP%2097a%29.md) | Bebauungsplan 97a: Basel Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse / Hersbergerweg / Zeglingerweg / Ormalingerstrasse / Hirzbrunnen-Promenade | BP 97a | 1990-08-30 | 1990-08-30 |
 | [731.150.098.a](731.150.098.a%20Bebauungsplan%2098a%20-%20Basel%20Stadttheater%20Basel-Theaterstrasse%20%28BP%2098a%29.md) | Bebauungsplan 98a: Basel Stadttheater Basel / Theaterstrasse | BP 98a | 1990-08-30 | 1990-08-30 |
+| [731.150.207.2A](731.150.207.2A%20Bebauungsplan%20207.2A%20-%20Stadtrandentwicklung%20Am%E2%80%A6%20%28Gebiet%20M%C3%BCnchensteinerstrasse%2C%20Walkeweg%2C%20BP%20207.2A%29.md) | Bebauungsplan 207.2A: Stadtrandentwicklung Am Walkeweg (Gebiet Münchensteinerstrasse, Walkeweg) | BP 207.2A | 2020-08-20 | 2020-08-20 ([BS RS-BS40-0000000197](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/914/pdf_file)) |
 | [731.150.214.A](731.150.214.A%20Bebauungsplan%20214.A%20-%20Basel%20Nauenstrasse-Gartenstrasse-Heumattstrasse%20%28Areal%20BIZ%2C%20BP%20214.A%29.md) | Bebauungsplan 214.A: Basel Nauenstrasse / Gartenstrasse / Heumattstrasse (Areal BIZ) | BP 214.A | 2015-04-26 | 2015-04-26 |
 | [731.150.221.A](731.150.221.A%20Bebauungsplan%20221.A%20-%20Basel%20Areal%20Felix%E2%80%A6%20%28BP%20221.A%29.md) | Bebauungsplan 221.A: Basel Areal Felix Platter / Luzernerring / Burgfelderstrasse / Ensisheimerstrasse / Hegenheimerstrasse | BP 221.A | 2016-12-08 | 2016-12-08 |
 | [731.150.221.B](731.150.221.B%20Bebauungsplan%20221.B%20-%20Basel%20Bereich%E2%80%A6%20%28BP%20221.B%29.md) | Bebauungsplan 221.B: Basel Bereich Luzernerring / Burgfelderstrasse / Ensisheimerstrasse / Hegenheimerstrasse (Areal Westfeld, ehemaliges Areal Felix Platter) | BP 221.B | 2018-11-29 | 2018-11-29 |
