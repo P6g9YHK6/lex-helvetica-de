@@ -4,7 +4,7 @@ nr: "520c"
 title: "Personalverordnung der Hochschule Luzern, FH Zentralschweiz"
 short: "PVo-HSLU"
 link: "https://srl.lu.ch/app/de/texts_of_law/520c"
-version_date: "2016-09-01"
+version_date: "2020-09-01"
 type: "Interkantonale Vereinbarung"
 adopted: "2023-07-05"
 in_force_since: "2002-05-01"
@@ -13,15 +13,15 @@ source_format: "pdf"
 
 # Nr. 520c Personalverordnung der Hochschule Luzern, FH Zentralschweiz 
 
-## vom 6. Juli 2016* (Stand 1. September 2016)
+## vom 6. Juli 2016* (Stand 1. September 2020)
 
 Der Konkordatsrat der Fachhochschule Zentralschweiz,
 
-gestützt auf Artikel 13 Absatz 2 der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 2011[^vom_6_juli_2016_stand_1_september_2016-1],
+gestützt auf Artikel 13 Absatz 2 der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 2011[^vom_6_juli_2016_stand_1_september_2020-1],
 
 beschliesst:
 
-[^vom_6_juli_2016_stand_1_september_2016-1]: SRL Nr. 520
+[^vom_6_juli_2016_stand_1_september_2020-1]: SRL Nr. 520
 
 ## I. Allgemeine Bestimmungen
 
@@ -29,17 +29,19 @@ beschliesst:
 
 <sup>1</sup> Dieser Personalverordnung unterstehen die Dozierenden sowie die Assistierenden und wissenschaftlichen Mitarbeitenden der Hochschule Luzern.
 
-<sup>2</sup> Die Artikel 2–7, 12 Absatz 2, 13–14, 17–19, 21 und 23 gelten zusätzlich für die technischen und administrativen Mitarbeitenden.
+<sup>2</sup> Die Artikel 2–7, 12–14, 17–19, 21 und 23 gelten zusätzlich für die technischen und administrativen Mitarbeitenden.[^art_1-1]
+
+[^art_1-1]: Fassung gemäss Änderung vom 8. Mai 2020, in Kraft seit dem 1. September 2020 (G 2020-043).
 
 ### Art. 2 <a id="art-2"></a>
 
-Verhältnis zum kantonalen Personalrecht Soweit diese Verordnung keine abweichenden Vorschriften enthält, ist das Personalrecht des Kantons Luzern anwendbar.
+Verhältnis zum kantonalen Personalrecht Soweit diese Verordnung keine abweichenden Vorschriften enthält, ist das Personalrecht des Kantons Luzern anwendbar. 2
 
 ## II. Zuständigkeiten
 
 ### Art. 3 <a id="art-3"></a>
 
-Personalpolitische Grundsätze Der Fachhochschulrat legt die Grundsätze der Personalpolitik fest. 2
+Personalpolitische Grundsätze Der Fachhochschulrat legt die Grundsätze der Personalpolitik fest.
 
 ### Art. 4 <a id="art-4"></a>
 
@@ -63,11 +65,11 @@ Ausführungsbestimmungen Die Fachhochschulleitung erlässt Ausführungsbestimmun
 
 #### Art. 7 Begründung des Arbeitsverhältnisses <a id="art-7"></a>
 
-<sup>1</sup> Das Arbeitsverhältnis wird mit einem öffentlich-rechtlichen Vertrag begründet.
+<sup>1</sup> Das Arbeitsverhältnis wird mit einem öffentlich-rechtlichen Vertrag begründet. 3
 
 <sup>2</sup> Es gelten die gleichen Bedingungen wie für ein Anstellungsverhältnis, das durch einen Wahlakt begründet wird. Vorbehalten bleibt Absatz 3.
 
-<sup>3</sup> Eine Abweichung von den Anstellungsbedingungen gemäss § 8 des Personalgesetzes des Kantons Luzern vom 26. Juni 2001[^art_7-1] ist im Rahmen von § 4 der Personalverordnung des Kantons Luzern vom 24. September 2002[^art_7-2] möglich. 3
+<sup>3</sup> Eine Abweichung von den Anstellungsbedingungen gemäss § 8 des Personalgesetzes des Kantons Luzern vom 26. Juni 2001[^art_7-1] ist im Rahmen von § 4 der Personalverordnung des Kantons Luzern vom 24. September 2002[^art_7-2] möglich.
 
 [^art_7-1]: SRL Nr. 51
 [^art_7-2]: SRL Nr. 52
@@ -90,9 +92,9 @@ Assistierende und wissenschaftliche Mitarbeitende Assistierende und wissenschaft
 
 <sup>1</sup> Aus schulorganisatorischen Gründen können Dozierende mit einem variablen Pensum angestellt werden (Bandbreitenvertrag). Die Bandbreite beträgt im Normalfall maximal 20 Prozent des Pensums. In begründeten Fällen kann auch bei kleineren Pensen eine Bandbreite von maximal 20 Stellenprozenten vereinbart werden.
 
-<sup>2</sup> Eine Anpassung innerhalb dieser Bandbreite kann ohne Einhaltung von gesetzlichen Fristen (auch Sperrfristen) erfolgen, ist aber nur auf Semesterbeginn möglich und mindestens 30 Tage im Voraus schriftlich mitzuteilen.
+<sup>2</sup> Eine Anpassung innerhalb dieser Bandbreite kann ohne Einhaltung von gesetzlichen Fristen (auch Sperrfristen) erfolgen, ist aber nur auf Semesterbeginn möglich und mindestens 30 Tage im Voraus schriftlich mitzuteilen. 4
 
-<sup>3</sup> Auf Verlangen der oder des Mitarbeitenden erfolgt die Lohnanpassung erst auf Ende des dritten Monats nach Mitteilung. Die bezahlten, aber nicht geleisteten Arbeitsstunden werden als Minusstunden erfasst und können durch zusätzliche Aufträge oder in der Pensenplanung des folgenden Studienjahres wieder ausgeglichen werden. 4
+<sup>3</sup> Auf Verlangen der oder des Mitarbeitenden erfolgt die Lohnanpassung erst auf Ende des dritten Monats nach Mitteilung. Die bezahlten, aber nicht geleisteten Arbeitsstunden werden als Minusstunden erfasst und können durch zusätzliche Aufträge oder in der Pensenplanung des folgenden Studienjahres wieder ausgeglichen werden.
 
 ### 4. Dozierende Nicht-Fachhochschulbereich
 
@@ -104,11 +106,17 @@ Die Lehrpensen sowie die Lohneinreihung der Dozierenden im Nicht-Fachhochschulbe
 
 ### 5. Beendigung
 
-#### Art. 12 Beendigung aus Altersgründen <a id="art-12"></a>
+#### Art. 12[^art_12-1] Beendigung aus Altersgründen <a id="art-12"></a>
 
-<sup>1</sup> Das Arbeitsverhältnis der Dozierenden endet mit dem Semester, in dem sie das 65. Altersjahr erfüllen.
+<sup>1</sup> Das Arbeitsverhältnis endet spätestens am Monatsende nach der Erfüllung des 65. Altersjahres. Für Dozierende endet es mit dem Semester, in dem sie das 65. Altersjahr erfüllen.
 
-<sup>2</sup> Die Direktorin oder der Direktor eines Departementes der Hochschule Luzern kann unter Vorbehalt der Genehmigung der Rektorin oder des Rektors Mitarbeitende nach dem 65. Altersjahr mit einem Arbeitspensum von höchstens 50 Prozent anstellen.
+<sup>2</sup> Aus wichtigen betrieblichen Gründen können Mitarbeitende nach dem Zeitpunkt der ordentlichen Beendigung des Arbeitsverhältnisses aus Altersgründen befristet in einem beiderseits auflösbaren Arbeitsverhältnis von bis zu fünf Jahren angestellt werden. Dieses Arbeitsverhältnis endet spätestens am Monatsende beziehungsweise Semesterende nach der Erfüllung des 70. Altersjahres.
+
+<sup>3</sup> In Ausnahmefällen können Mitarbeitende auch nach der Erfüllung des 70. Altersjahres beschäftigt werden. In diesem Fall ist eine erneute befristete Anstellung möglich.
+
+<sup>4</sup> Die Anstellungen gemäss den Absätzen 2 und 3 müssen von der Rektorin oder vom Rektor bewilligt werden. 5
+
+[^art_12-1]: Fassung gemäss Änderung vom 8. Mai 2020, in Kraft seit dem 1. September 2020 (G 2020-043).
 
 ## IV. Arbeitszeit
 
@@ -120,7 +128,7 @@ Die Lehrpensen sowie die Lohneinreihung der Dozierenden im Nicht-Fachhochschulbe
 
 <sup>2</sup> Mitarbeitende bis und mit Lohnklasse 13 können von einem Kalenderjahr auf das nächste einen positiven Arbeitszeitsaldo von maximal 75 Stunden übertragen. In begründeten Fällen können Ausnahmen bewilligt werden.
 
-<sup>3</sup> Mitarbeitende ab Lohnklasse 14 können von einem Kalenderjahr auf das nächste bei einem Vollzeitpensum einen positiven Arbeitszeitsaldo von maximal 350 Stunden übertragen. Ein darüber hinausgehender positiver Arbeitszeitsaldo ist weder auf das nächste Kalenderjahr übertragbar noch wird er ausbezahlt. 5
+<sup>3</sup> Mitarbeitende ab Lohnklasse 14 können von einem Kalenderjahr auf das nächste bei einem Vollzeitpensum einen positiven Arbeitszeitsaldo von maximal 350 Stunden übertragen. Ein darüber hinausgehender positiver Arbeitszeitsaldo ist weder auf das nächste Kalenderjahr übertragbar noch wird er ausbezahlt.
 
 <sup>4</sup> Der negative Arbeitszeitsaldo darf bei einem Vollzeitpensum Ende Kalenderjahr 30 Stunden nicht überschreiten.
 
@@ -134,7 +142,7 @@ Die Lehrpensen sowie die Lohneinreihung der Dozierenden im Nicht-Fachhochschulbe
 
 <sup>4</sup> Mitarbeitenden ab Lohnklasse 14 kann vom maximal übertragbaren positiven Arbeitszeitsaldo gemäss Artikel 13 Absatz 3 bei einem Vollzeitpensum eine Auszahlung von maximal 150 Stunden pro Kalenderjahr bewilligt werden, wenn eine zeitliche Kompensation nicht möglich ist. Bei der Beendigung des Arbeitsverhältnisses kann von dieser Regelung abgewichen werden. Die Auszahlung muss von der zuständigen Direktorin oder dem zuständigen Direktor bzw. von der Rektorin oder dem Rektor bewilligt werden.
 
-<sup>5</sup> Die Mitglieder der Fachhochschulleitung haben keinen Anspruch auf Vergütung des positiven Arbeitszeitsaldos.
+<sup>5</sup> Die Mitglieder der Fachhochschulleitung haben keinen Anspruch auf Vergütung des positiven Arbeitszeitsaldos. 6
 
 <sup>6</sup> Ein negativer Arbeitszeitsaldo führt spätestens im Zeitpunkt der Beendigung des Arbeitsverhältnisses zu einer Besoldungsrückforderung. In begründeten Fällen können Ausnahmen bewilligt werden.
 
@@ -146,7 +154,7 @@ Die Lehrpensen sowie die Lohneinreihung der Dozierenden im Nicht-Fachhochschulbe
 
 <sup>2</sup> Dozierende können von einem Studienjahr auf das nächste bei einem Vollzeitpensum einen positiven Arbeitszeitsaldo von maximal 350 Stunden übertragen. Ein darüber hinausgehender positiver Arbeitszeitsaldo ist weder auf das nächste Studienjahr übertragbar noch wird er ausbezahlt.
 
-<sup>3</sup> Der negative Arbeitszeitsaldo darf bei einem Vollzeitpensum Ende Studienjahr 200 Stunden nicht überschreiten. 6
+<sup>3</sup> Der negative Arbeitszeitsaldo darf bei einem Vollzeitpensum Ende Studienjahr 200 Stunden nicht überschreiten.
 
 #### Art. 16 Ausgleich des Arbeitszeitsaldos <a id="art-16"></a>
 
@@ -158,7 +166,7 @@ Die Lehrpensen sowie die Lohneinreihung der Dozierenden im Nicht-Fachhochschulbe
 
 <sup>4</sup> Die Mitglieder der Fachhochschulleitung haben keinen Anspruch auf Vergütung des positiven Arbeitszeitsaldos.
 
-<sup>5</sup> Ein negativer Arbeitszeitsaldo führt spätestens im Zeitpunkt der Beendigung des Arbeitsverhältnisses zu einer Besoldungsrückforderung. In begründeten Fällen können Ausnahmen bewilligt werden.
+<sup>5</sup> Ein negativer Arbeitszeitsaldo führt spätestens im Zeitpunkt der Beendigung des Arbeitsverhältnisses zu einer Besoldungsrückforderung. In begründeten Fällen können Ausnahmen bewilligt werden. 7
 
 ## V. Verschiedene Bestimmungen
 
@@ -168,13 +176,15 @@ Die Lehrpensen sowie die Lohneinreihung der Dozierenden im Nicht-Fachhochschulbe
 
 <sup>2</sup> Die Fachhochschulleitung entscheidet über die Verwendung der Sozialversicherungsprämien, die zufolge Leistungen der Krankentaggeldversicherung den Sozialversicherungen nicht geschuldet sind.
 
-### Art. 18 <a id="art-18"></a>
+### Art. 18[^art_18-1] Mitarbeitende nach Erfüllung des 65. Altersjahres <a id="art-18"></a>
 
-Angestellte nach Erfüllung des 65. Altersjahres Die Fortzahlung der Besoldung bei Arbeitsunfähigkeit dauert für Angestellte nach Erfüllung des 65. Altersjahres während einer allfälligen Probezeit einen Monat und danach maximal 120 Kalendertage.
+Die Fortzahlung der Besoldung bei Arbeitsunfähigkeit dauert für Mitarbeitende nach Erfüllung des 65. Altersjahres während einer allfälligen Probezeit einen Monat und danach maximal 120 Kalendertage.
+
+[^art_18-1]: Fassung gemäss Änderung vom 8. Mai 2020, in Kraft seit dem 1. September 2020 (G 2020-043).
 
 ### Art. 19 <a id="art-19"></a>
 
-Vaterschaftsurlaub Der Mitarbeiter hat bei der Geburt eines eigenen Kindes Anspruch auf einen besoldeten Vaterschaftsurlaub von zwei Wochen, welcher innert acht Wochen nach der Geburt bezogen werden muss. 7
+Vaterschaftsurlaub Der Mitarbeiter hat bei der Geburt eines eigenen Kindes Anspruch auf einen besoldeten Vaterschaftsurlaub von zwei Wochen, welcher innert acht Wochen nach der Geburt bezogen werden muss.
 
 ### Art. 20 Professorentitel <a id="art-20"></a>
 
@@ -186,7 +196,9 @@ Vaterschaftsurlaub Der Mitarbeiter hat bei der Geburt eines eigenen Kindes Anspr
 
 <sup>1</sup> Erfindungen, welche die Mitarbeitenden im Zusammenhang mit der Ausübung ihrer dienstlichen Tätigkeit machen, gehören der Hochschule Luzern. Handelt es sich um Gelegenheits- oder Zufallserfindungen oder wurden diese nur teilweise im Rahmen der dienstlichen Tätigkeit geschaffen, spricht die Hochschule Luzern den Mitarbeitenden eine angemessene Vergütung zu oder überträgt ihnen die Erfindung zum Eigentum.
 
-<sup>2</sup> Für urheberrechtlich geschützte Werke, welche die Mitarbeitenden während der Ausübung der dienstlichen Tätigkeit schaffen, steht ihnen das Urheberrecht zu. Der Hochschule Luzern steht daran ein zeitlich unbeschränktes, unentgeltliches und umfassendes Verwendungsrecht zu. Dasselbe gilt für Werke, welche die Mitarbeitenden nur teilweise im Zusammenhang mit der Ausübung ihrer dienstlichen Tätigkeit geschaffen haben. Die Verwendungsaktivitäten sind im Sinne der Interessen der Hochschule Luzern und der Treuepflichten mit der oder dem Vorgesetzten zu vereinbaren.
+<sup>2</sup> Für urheberrechtlich geschützte Werke, welche die Mitarbeitenden während der Ausübung der dienstlichen Tätigkeit schaffen, steht ihnen das Urheberrecht zu. Der Hochschule Luzern steht daran ein zeitlich unbeschränktes, unentgeltliches und umfassendes 8
+
+Verwendungsrecht zu. Dasselbe gilt für Werke, welche die Mitarbeitenden nur teilweise im Zusammenhang mit der Ausübung ihrer dienstlichen Tätigkeit geschaffen haben. Die Verwendungsaktivitäten sind im Sinne der Interessen der Hochschule Luzern und der Treuepflichten mit der oder dem Vorgesetzten zu vereinbaren.
 
 <sup>3</sup> Die Mitarbeitenden sind verpflichtet, auf geistiges Eigentum Dritter, welches sie im Rahmen ihrer Tätigkeit verwenden, hinzuweisen.
 
@@ -198,7 +210,7 @@ Vaterschaftsurlaub Der Mitarbeiter hat bei der Geburt eines eigenen Kindes Anspr
 
 ### Art. 23 <a id="art-23"></a>
 
-Übergangsbestimmung zur Arbeitszeit Ist im Zeitpunkt des Inkrafttretens der Artikel 13 und 15 die Höchstgrenze des übertragbaren positiven Arbeitszeitsaldos überschritten, muss der Abbau oder Ausgleich auf das zulässige Maximum für Assistierende, wissenschaftliche, technische und administrative Mitarbeitende bis spätestens 31. Dezember 2017 und für Dozierende bis spätestens 31. August 2018 erfolgen. 8
+Übergangsbestimmung zur Arbeitszeit Ist im Zeitpunkt des Inkrafttretens der Artikel 13 und 15 die Höchstgrenze des übertragbaren positiven Arbeitszeitsaldos überschritten, muss der Abbau oder Ausgleich auf das zulässige Maximum für Assistierende, wissenschaftliche, technische und administrative Mitarbeitende bis spätestens 31. Dezember 2017 und für Dozierende bis spätestens 31. August 2018 erfolgen.
 
 ### Art. 24 <a id="art-24"></a>
 
