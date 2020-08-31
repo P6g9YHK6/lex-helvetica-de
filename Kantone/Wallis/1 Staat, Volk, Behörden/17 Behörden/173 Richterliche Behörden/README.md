@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -17,4 +17,5 @@
 | [173.12](173.12%20Gesetz%20betreffend%20die%20Geh%C3%A4lter%20der%20Gerichtsbeh%C3%B6rden%20und%20der%20Vertreter%20der%20Staatsanwaltschaft.md) | Gesetz betreffend die Gehälter der Gerichtsbehörden und der Vertreter der Staatsanwaltschaft |  | 1996-01-01 | 2013-01-01 |
 | [173.122](173.122%20Reglement%20%C3%BCber%20die%20Revision%20der%20Besoldungskonzeption%20der%20Gerichtsschreiber.md) | Reglement über die Revision der Besoldungskonzeption der Gerichtsschreiber |  | 1996-01-01 | 1996-01-01 |
 | [173.400](173.400%20Verfahrensreglement%20des%20kantonalen%20Versicherungsgerichtes.md) | Verfahrensreglement des kantonalen Versicherungsgerichtes |  | 2002-02-01 | 2002-02-01 |
+| [173.7](173.7%20Gesetz%20%C3%BCber%20den%20Justizrat%20%28GJR%29.md) | Gesetz über den Justizrat | GJR | 2020-09-01 | 2020-09-01 ([VS 2020-054](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/870/pdf_file)) |
 | [173.8](173.8%20Gesetz%20betreffend%20den%20Tarif%20der%20Kosten%20und%20Entsch%C3%A4digungen%20vor%20Gerichts%E2%80%A6%20%28GTar%29.md) | Gesetz betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden | GTar | 1999-01-01 | 2018-01-01 |
