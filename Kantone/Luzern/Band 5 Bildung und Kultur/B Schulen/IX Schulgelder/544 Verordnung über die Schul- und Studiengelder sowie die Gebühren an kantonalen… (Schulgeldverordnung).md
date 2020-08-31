@@ -4,7 +4,7 @@ nr: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 short: "Schulgeldverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/544"
-version_date: "2020-08-01"
+version_date: "2020-09-01"
 type: "Verordnung"
 adopted: "2015-03-03"
 in_force_since: "2006-10-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Schulgeldverordnung)
 
-vom 03.03.2015 (Stand 01.08.2020)
+vom 03.03.2015 (Stand 01.09.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -214,6 +214,8 @@ beschliesst:
 ### § 8 Höhere Berufsbildung und Weiterbildung <a id="art-8"></a>
 
 <sup>1</sup> Weiterbildungszentrum Kanton Luzern: Die Gebühren für die Weiterbildung und die übrigen Angebote der höheren Berufsbildung werden je nach Dauer und Umfang von der Schulleitung im Rahmen von 300 bis 45 000 Franken festgelegt, wobei weitgehende Kostendeckung zu erreichen ist.
+
+<sup>2</sup> Bei Angeboten zum Erwerb und zum Erhalt von Grundkompetenzen Erwachsener kann die Schulleitung zugunsten der Lernenden von der Mindestgebühr gemäss Absatz 1 abweichen.
 
 ### § 9 Brückenangebote <a id="art-9"></a>
 
