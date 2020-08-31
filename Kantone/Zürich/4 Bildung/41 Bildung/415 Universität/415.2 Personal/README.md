@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [415.22](415.22%20Verordnung%20%C3%BCber%20das%20Ruhegehalt%20der%20Professorinnen%20und%20Professoren%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Verordnung über das Ruhegehalt der Professorinnen und Professoren der Universität Zürich |  | 2000-01-01 | 2000-01-01 |
 | [415.23](415.23%20Rahmenverordnung%20%C3%BCber%20die%20Habilitation%20an%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28RVO%20Habil%29.md) | Rahmenverordnung über die Habilitation an der Universität Zürich | RVO Habil | 2020-04-01 | 2020-04-01 |
 | [415.24](415.24%20Rahmenverordnung%20%C3%BCber%20die%20Titularprofessur%20an%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28RVO%20TP%29.md) | Rahmenverordnung über die Titularprofessur an der Universität Zürich | RVO TP | 2020-04-01 | 2020-04-01 |
+| [415.27](415.27%20Verordnung%20%C3%BCber%20den%20Umgang%20mit%20wissenschaftlichem%20Fehlverhalten%E2%80%A6%20%28Integrit%C3%A4tsverordnung%29.md) | Verordnung über den Umgang mit wissenschaftlichem Fehlverhalten an der Universität Zürich | Integritätsverordnung | 2020-09-01 | 2020-09-01 |
