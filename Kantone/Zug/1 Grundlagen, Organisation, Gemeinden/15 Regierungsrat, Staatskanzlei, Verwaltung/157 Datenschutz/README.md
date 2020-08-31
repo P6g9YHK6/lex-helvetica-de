@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [157.1](157.1%20Datenschutzgesetz%20%28DSG%29.md) | Datenschutzgesetz | DSG | 2006-04-08 | 2014-05-03 ([ZG 2014/015](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2283/pdf_file)) |
+| [157.1](157.1%20Datenschutzgesetz%20%28DSG%29.md) | Datenschutzgesetz | DSG | 2006-04-08 | 2020-09-01 ([ZG 2020/046](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2771/pdf_file)) |
 | [157.12](157.12%20Datensicherheitsverordnung%20%28DSV%29.md) | Datensicherheitsverordnung | DSV | 2007-01-27 | 2007-01-27 ([ZG 29/3](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/245/pdf_file)) |
 | [157.22](157.22%20Verordnung%20%C3%BCber%20das%20Bewilligungsverfahren%20f%C3%BCr%20den%20elektronischen%20Datenaustausch%20%28Online-Verordnung%29.md) | Verordnung über das Bewilligungsverfahren für den elektronischen Datenaustausch | Online-Verordnung | 2008-06-28 | 2008-06-28 ([ZG 29/167](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/409/pdf_file)) |
