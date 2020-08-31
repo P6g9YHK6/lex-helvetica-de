@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [710.1](710.1%20Baugesetz%20%28PBG%29.md) | Baugesetz | PBG | 2004-01-01 | 2019-05-01 ([OW OGS 2018, 003 - ABl 2018, 461](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4186/pdf_file)) |
+| [710.1](710.1%20Baugesetz.md) | Baugesetz | BauG | 2004-01-01 | 2020-09-01 ([OW OGS 2019, 048 - ABl 2019, 1516](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4291/pdf_file)) |
 | [710.11](710.11%20Verordnung%20zum%20Baugesetz%20%28BauV%29.md) | Verordnung zum Baugesetz | BauV | 1994-09-01 | 2017-06-01 |
 | [710.111](710.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Verfahrenskoordination%20im%20Baurecht%20%28AB%20VK%29.md) | Ausführungsbestimmungen über die Verfahrenskoordination im Baurecht | AB VK | 1995-01-01 | 2016-02-01 ([OW OGS 2015, 064 - ABl 2015, 2064](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4021/pdf_file)) |
 | [710.112](710.112%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Energieverwendung%20im%20Geb%C3%A4udebereich.md) | Ausführungsbestimmungen über die Energieverwendung im Gebäudebereich |  | 2011-06-01 | 2020-07-01 ([OW OGS 2020, 006 - ABl 2020, 414](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4307/pdf_file)) |
