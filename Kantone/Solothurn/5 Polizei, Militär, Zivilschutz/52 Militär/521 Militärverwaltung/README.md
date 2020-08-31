@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
@@ -15,4 +15,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [521.1](521.1%20Einf%C3%BChrungsgesetz%20%C3%BCber%20die%20Milit%C3%A4rgesetzgebung%20und%20die%20Wehrpflichtersatzabgabe%20%28EG%20MW%29.md) | Einführungsgesetz über die Militärgesetzgebung und die Wehrpflichtersatzabgabe | EG MW | 2020-09-01 | 2020-09-01 ([SO GS 2020, 3](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1344/pdf_file)) |
 | [521.15](521.15%20Verordnung%20%C3%BCber%20das%20milit%C3%A4rische%20Disziplinarstrafwesen.md) | Verordnung über das militärische Disziplinarstrafwesen |  | 2001-01-01 | 2007-01-01 |
