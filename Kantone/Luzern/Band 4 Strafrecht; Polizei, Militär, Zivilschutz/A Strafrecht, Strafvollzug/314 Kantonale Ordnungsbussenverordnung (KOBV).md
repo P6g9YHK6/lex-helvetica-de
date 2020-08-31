@@ -4,7 +4,7 @@ nr: "314"
 title: "Kantonale Ordnungsbussenverordnung"
 short: "KOBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/314"
-version_date: "2020-01-01"
+version_date: "2020-09-01"
 type: "Verordnung"
 adopted: "2019-11-26"
 in_force_since: "2004-05-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (KOBV)
 
-vom 26.11.2019 (Stand 01.01.2020)
+vom 26.11.2019 (Stand 01.09.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -49,7 +49,18 @@ beschliesst:
 
 <sup>1</sup> Bei den Quittungs- und Bedenkfristformularen, die für die Erhebung der Ordnungsbussen verwendet werden, sind die bundesrechtlichen Vorgaben einzuhalten.
 
-<sup>2</sup> Eine Kopie des Quittungs- oder des Bedenkfristformulares dient als Beleg für die Ordnungsbussenabrechnung.
+<sup>2</sup> Die Quittungs- und Bedenkfristformulare dienen auch als Belege für die Ordnungsbussenabwicklung.
+
+<sup>3</sup> Im elektronischen Verfahren wird ein Formular mit einem QR-Code und der Internetadresse ausgehändigt oder hinterlegt, mit dem die betroffene Person Zugang zur Internetplattform der Luzerner Polizei erhält.
+
+<sup>4</sup> Auf der Internetplattform kann die betroffene Person insbesondere
+
+- a. das Bedenkfristformular einsehen,
+- b. die Bezahlung der Ordnungsbusse abwickeln,
+- c. das Ordnungsbussenverfahren ablehnen,
+- d. andere Einwendungen vorbringen, insbesondere zum Namen und zur Adresse der Person, welche die Widerhandlung als Fahrzeugführer oder -führerin begangen hat (Art. 7 Abs. 4 Ordnungsbussengesetz vom 18. März 2016[^art_4-1]).
+
+[^art_4-1]: SR [314.1](https://srl.lu.ch/data/314.1/de)
 
 ## § 5 Kontrolle <a id="art-5"></a>
 
@@ -147,3 +158,6 @@ G 2019-061
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 26.11.2019 | 01.01.2020 | Erlass | Erstfassung | G 2019-061 |
+| 17.08.2020 | 01.09.2020 | § 4 Abs. 2 | geändert | G 2020-068 |
+| 17.08.2020 | 01.09.2020 | § 4 Abs. 3 | eingefügt | G 2020-068 |
+| 17.08.2020 | 01.09.2020 | § 4 Abs. 4 | eingefügt | G 2020-068 |
