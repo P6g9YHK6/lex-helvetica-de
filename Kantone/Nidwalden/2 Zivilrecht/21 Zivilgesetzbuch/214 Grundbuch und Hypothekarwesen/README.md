@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -15,5 +15,3 @@
 | [214.22](214.22%20Geb%C3%BChrentarif%20f%C3%BCr%20die%20Nutzung%20des%20Geoinformationssystems%20%28GIS-Geb%C3%BChrentarif%29.md) | Gebührentarif für die Nutzung des Geoinformationssystems | GIS-Gebührentarif | 2012-11-01 | 2012-11-01 |
 | [214.222](214.222%20Reglement%20%C3%BCber%20das%20Meldewesen%20der%20amtlichen%20Vermessung.md) | Reglement über das Meldewesen der amtlichen Vermessung |  | 1996-11-25 | 2020-01-01 |
 | [214.3](214.3%20Hypothekar-Gesetz.md) | Hypothekar-Gesetz |  | 1900-04-29 | 1987-01-01 |
-| [214.21_Anhang_1](214.21_Anhang_1%20Vollzugsverordnung%20zum%20kantonalen%20Geoinformationsgesetz%20%28Anhang%201%20-%20Geobasisdatenkatalog%20gem%C3%A4ss%E2%80%A6.md) | Vollzugsverordnung zum kantonalen Geoinformationsgesetz (Anhang 1: Geobasisdatenkatalog gemäss Bundesrecht in der Zuständigkeit von Kanton und Gemeinden (Klassen II und III)) | Kantonale Geoinformationsverordnung, kGeoIV | 2012-12-01 | 2012-12-01 |
-| [214.21_Anhang_2](214.21_Anhang_2%20Vollzugsverordnung%20zum%20kantonalen%20Geoinformationsgesetz%20%28Anhang%202%20-%20Geobasisdatenkatalog%20gem%C3%A4ss%E2%80%A6.md) | Vollzugsverordnung zum kantonalen Geoinformationsgesetz (Anhang 2: Geobasisdatenkatalog gemäss kantonalem Recht in der Zuständigkeit von Kanton und Gemeinden (Klassen IV und V)) | Kantonale Geoinformationsverordnung, kGeoIV | 2012-12-01 | 2012-12-01 |
