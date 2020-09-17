@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 55](https://img.shields.io/badge/Erlasse-55-A3261F)
+![Erlasse: 56](https://img.shields.io/badge/Erlasse-56-A3261F)
 
 ## Erlasse
 
@@ -59,6 +59,7 @@
 | [451.351](451.351%20Entscheid%20betreffend%20den%20Schutz%20der%20Ersatzbiotope%20Cleuson-Dixence%20auf%20Territorium%20der%20Gemeinden%E2%80%A6.md) | Entscheid betreffend den Schutz der Ersatzbiotope Cleuson-Dixence auf Territorium der Gemeinden Hérémence und Nendaz, zweite Serie |  | 2014-04-11 | 2014-04-11 |
 | [451.352](451.352%20Entscheid%20betreffend%20den%20Schutz%20der%20Moorlandschaft%20val%20de%20R%C3%A9chy%20und%20des%20Flachmoors%20Ar%20du%20Tsan%E2%80%A6.md) | Entscheid betreffend den Schutz der Moorlandschaft "val de Réchy" und des Flachmoors "Ar du Tsan", Gemeinde Mont-Noble |  | 2015-12-18 | 2015-12-18 |
 | [451.353](451.353%20Entscheid%20betreffend%20den%20Schutz%20des%20Auengebietes%20von%20nationaler%20Bedeutung%20Feegletscher%20Nord%E2%80%A6.md) | Entscheid betreffend den Schutz des Auengebietes von nationaler Bedeutung "Feegletscher Nord", Gemeinde Saas-Fee |  | 2018-08-31 | 2020-09-11 ([VS 2020-064](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/892/pdf_file)) |
+| [451.354](451.354%20Entscheid%20betreffend%20den%20Schutz%20des%20Amphibienlaichgebietes%20von%20nationaler%20Bedeutung%20Lac%20Noir%2C%20auf%E2%80%A6.md) | Entscheid betreffend den Schutz des Amphibienlaichgebietes von nationaler Bedeutung Lac Noir, auf Gebiet der Gemeinden Nendaz und Isérables |  | 2020-09-18 | 2020-09-18 ([VS 2020-068](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/900/pdf_file)) |
 | [452.100](452.100%20Entscheid%20womit%20der%20Fang%20von%20Schmetterlingen%20im%20Laggintal%20verboten%20wird.md) | Entscheid womit der Fang von Schmetterlingen im Laggintal verboten wird |  | 1985-07-03 | 1985-07-03 |
 | [452.102](452.102%20Verordnung%20betreffend%20das%20Sammeln%20von%20Schnecken.md) | Verordnung betreffend das Sammeln von Schnecken |  | 1985-04-10 | 1985-04-10 |
 | [455.1](455.1%20Ausf%C3%BChrungsgesetz%20zum%20eidgen%C3%B6ssischen%20Tierschutzgesetz%20%28AGTSchG%29.md) | Ausführungsgesetz zum eidgenössischen Tierschutzgesetz | AGTSchG | 2004-01-01 | 2020-01-01 ([VS 2020-016](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/784/pdf_file)) |
