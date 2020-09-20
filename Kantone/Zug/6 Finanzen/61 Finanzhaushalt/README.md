@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -17,7 +17,5 @@
 | [612.14](612.14%20Verordnung%20zur%20%C3%84ufnung%20des%20Lotteriefonds%20und%20des%20Sportfonds%20in%20Folge%20des%20Coronavirus.md) | Verordnung zur Äufnung des Lotteriefonds und des Sportfonds in Folge des Coronavirus | COVID-19-Lotterie- und Sportfondsverordnung | 2020-04-10 | 2020-06-20 ([ZG 2020/028](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2753/pdf_file)) |
 | [612.141](612.141%20Reglement%20zur%20Beurteilung%20von%20Gesuchen%20zu%20Unterst%C3%BCtzungsmassnahmen%20im%20Bereich%20Sport%20gem%C3%A4ss%E2%80%A6.md) | Reglement zur Beurteilung von Gesuchen zu Unterstützungsmassnahmen im Bereich Sport gemäss Verordnung zur Äufnung des Lotteriefonds und des Sportfonds in Folge des Coronavirus (COVID-19-Lotterie- und Sportfondsverordnung) |  | 2020-05-19 | 2020-05-19 ([ZG 2020/026](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2751/pdf_file)) |
 | [612.142](612.142%20Richtlinien%20zur%20Beurteilung%20von%20Gesuchen%20im%20Kultur-%2C%20Sozial-%20und%20Bildungsbereich%20sowie%E2%80%A6%20%28BGS%20612.14%29.md) | Richtlinien zur Beurteilung von Gesuchen im Kultur-, Sozial- und Bildungsbereich sowie in weiteren Bereichen gemäss der Verordnung zur Äufnung des Lotteriefonds und des Sportfonds in Folge des Coronavirus (COVID-19-Lotterie- und Sportfondsverordnung) vom 7. April 2020 (BGS 612.14) |  | 2020-07-25 | 2020-07-25 ([ZG 2020/045](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2770/pdf_file)) |
-| [612.15](612.15%20Verordnung%20zur%20Umsetzung%20der%20Verordnung%20%C3%BCber%20die%20Abfederung%E2%80%A6%20%28COVID-Verordnung%20Kultur%29.md) | Verordnung zur Umsetzung der Verordnung über die Abfederung der wirtschaftlichen Auswirkungen des Coronavirus (COVID-19) im Kultursektor (COVID-Verordnung Kultur) |  | 2020-04-25 | 2020-04-25 |
-| [612.151](612.151%20Richtlinien%20zur%20Beurteilung%20von%20Gesuchen%20gem%C3%A4ss%20Verordnung%20%C3%BCber%20die%20Abfederung%20der%20wirtschaftlichen%E2%80%A6.md) | Richtlinien zur Beurteilung von Gesuchen gemäss Verordnung über die Abfederung der wirtschaftlichen Auswirkungen des Coronavirus (COVID-19) im Kultursektor |  | 2020-04-16 | 2020-04-16 |
 | [612.16](612.16%20Verordnung%20%C3%BCber%20eine%20Kreditausfallgarantie%20zugunsten%20der%20Zuger%20Kantonalbank%20und%20weiteren%20Banken%E2%80%A6.md) | Verordnung über eine Kreditausfallgarantie zugunsten der Zuger Kantonalbank und weiteren Banken im Kanton Zug in Folge des Coronavirus | COVID-19-Kreditausfallgarantie-Verordnung | 2020-05-09 | 2020-05-09 |
 | [613.11](613.11%20Kantonsratsbeschluss%20betreffend%20Nachtragskredit%20Nr.%201%20zum%20Budget%202020%20im%20Zusammenhang%20mit%20COVID-19%E2%80%A6.md) | Kantonsratsbeschluss betreffend Nachtragskredit Nr. 1 zum Budget 2020 im Zusammenhang mit COVID-19 (Stützungsfonds; Kredit für die kantonale Verwaltung und die Gerichte) |  | 2020-07-04 | 2020-07-04 ([ZG 2020/031](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2757/pdf_file)) |
