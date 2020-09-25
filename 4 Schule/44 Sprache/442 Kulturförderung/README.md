@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -23,3 +23,4 @@
 | [442.132.1](442.132.1%20Gesch%C3%A4ftsordnung%20der%20Stiftung%20Pro%20Helvetia.md) | Geschäftsordnung vom 23. November 2011 der Stiftung Pro Helvetia |  | 2012-01-01 | 2012-01-01 ([AS 2011 5875](https://fedlex.data.admin.ch/eli/oc/2011/814)) |
 | [442.132.2](442.132.2%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20der%20Stiftung%20Pro%20Helvetia.md) | Verordnung vom 23. November 2011 über Beiträge der Stiftung Pro Helvetia |  | 2012-01-01 | 2012-01-01 ([AS 2011 5883](https://fedlex.data.admin.ch/eli/oc/2011/815)) |
 | [442.132.3](442.132.3%20Verordnung%20%C3%BCber%20das%20Personal%20der%20Stiftung%20Pro%20Helvetia.md) | Verordnung über das Personal der Stiftung Pro Helvetia |  | 2012-01-01 | 2012-01-01 ([AS 2011 5629](https://fedlex.data.admin.ch/eli/oc/2011/790)) |
+| [442.15](442.15%20Verordnung%20%C3%BCber%20die%20Massnahmen%20im%20Kulturbereich%20gem%C3%A4ss%20Covid-19-Gesetz%20%28Covid-19-Kulturverordnung%29.md) | Verordnung vom 14. Oktober 2020 über die Massnahmen im Kulturbereich gemäss Covid-19-Gesetz (Covid-19-Kulturverordnung) |  | 2020-09-26 | 2020-09-26 ([AS 2020 4147](https://fedlex.data.admin.ch/eli/oc/2020/759)) |
