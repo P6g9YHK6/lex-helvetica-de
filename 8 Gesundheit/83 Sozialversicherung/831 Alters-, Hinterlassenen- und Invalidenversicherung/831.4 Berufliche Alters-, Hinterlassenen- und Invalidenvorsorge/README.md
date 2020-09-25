@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [831.40](831.40%20Bundesgesetz%20%C3%BCber%20die%20berufliche%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenvorsorge%20%28BVG%29.md) | Bundesgesetz vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) | BVG | 1985-01-01 | 2020-01-01 ([AS 2018 5343](https://fedlex.data.admin.ch/eli/oc/2018/807)) |
+| [831.40](831.40%20Bundesgesetz%20%C3%BCber%20die%20berufliche%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenvorsorge%20%28BVG%29.md) | Bundesgesetz vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) | BVG | 1985-01-01 | 2020-09-26 ([AS 2020 3835](https://fedlex.data.admin.ch/eli/oc/2020/711)) |
 | [831.403.2](831.403.2%20Verordnung%20%C3%BCber%20die%20Anlagestiftungen%20%28ASV%29.md) | Verordnung vom 22. Juni 2011 über die Anlagestiftungen (ASV) | ASV | 2012-01-01 | 2019-08-01 ([AS 2019 2221](https://fedlex.data.admin.ch/eli/oc/2019/414)) |
 | [831.403.210](831.403.210%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Voraussetzungen%20f%C3%BCr%20die%20%C3%9Cberschreitung%20der%20Schuldner%E2%80%A6.md) | Verordnung des EDI vom 28. Juni 2019 über die Voraussetzungen für die Überschreitung der Schuldner- und Gesellschaftsbegrenzung von Anlagestiftungen |  | 2019-08-01 | 2019-08-01 ([AS 2019 2227](https://fedlex.data.admin.ch/eli/oc/2019/415)) |
 | [831.403.42](831.403.42%20Organisations-%20und%20Gesch%C3%A4ftsreglement%20der%20Oberaufsichtskommission%20f%C3%BCr%20berufliche%20Vorsorge.md) | Organisations- und Geschäftsreglement der Oberaufsichtskommission für berufliche Vorsorge vom 21. August 2012 |  | 2012-11-01 | 2012-11-01 ([AS 2012 5563](https://fedlex.data.admin.ch/eli/oc/2012/646)) |
