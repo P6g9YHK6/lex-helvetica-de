@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [867.1](867.1%20Gesetz%20%C3%BCber%20die%20Nidwaldner%20Sachversicherung%20%28Sachversicherungsgesetz%2C%20NSVG%29.md) | Gesetz über die Nidwaldner Sachversicherung | Sachversicherungsgesetz, NSVG | 2004-07-01 | 2018-07-01 |
+| [867.1](867.1%20Gesetz%20%C3%BCber%20die%20Nidwaldner%20Sachversicherung%20%28Sachversicherungsgesetz%2C%20NSVG%29.md) | Gesetz über die Nidwaldner Sachversicherung | Sachversicherungsgesetz, NSVG | 2004-07-01 | 2020-10-01 |
 | [867.11](867.11%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Nidwaldner%20Sachversicherung%20%28Sachversicherungsverordnung%2C%20NSVV%29.md) | Vollzugsverordnung zum Gesetz über die Nidwaldner Sachversicherung | Sachversicherungsverordnung, NSVV | 2004-07-01 | 2020-01-01 |
 | [867.111](867.111%20Reglement%20%C3%BCber%20die%20Pr%C3%A4mien%20und%20Abgaben%20sowie%20den%20Selbstbehalt%20in%20der%20obligatorischen%E2%80%A6%20%28Pr%C3%A4mienreglement%29.md) | Reglement über die Prämien und Abgaben sowie den Selbstbehalt in der obligatorischen Versicherung | Prämienreglement | 2019-01-01 | 2019-01-01 |
 | [867.112](867.112%20Reglement%20%C3%BCber%20die%20freiwillige%20Versicherung.md) | Reglement über die freiwillige Versicherung |  | 2019-01-01 | 2019-01-01 |
