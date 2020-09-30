@@ -15,5 +15,5 @@
 | [181.405](181.405%20Richtlinien%20zur%20Freiwilligenarbeit.md) | Richtlinien zur Freiwilligenarbeit |  | 2014-04-01 | 2018-01-01 |
 | [181.41](181.41%20Konkordat%20betreffend%20die%20gemeinsame%20Ausbildung%20der%20evangelisch-reformierten%20Pfarrerinnen%20und%20Pfarrer%E2%80%A6.md) | Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst |  | 2004-01-01 | 2019-01-01 |
 | [181.415](181.415%20Gesch%C3%A4ftsordnung%20%28GO%29.md) | Geschäftsordnung | GO | 2019-01-01 | 2019-01-01 |
-| [181.43](181.43%20Verordnung%20%C3%BCber%20die%20Aufsicht%20und%20die%20Visitation%20in%20den%20Kirchgemeinden.md) | Verordnung über die Aufsicht und die Visitation in den Kirchgemeinden |  | 1993-08-01 | 2018-01-01 |
+| [181.43](181.43%20Verordnung%20%C3%BCber%20die%20Aufsicht%20und%20die%20Visitation%20in%20den%20Kirchgemeinden.md) | Verordnung über die Aufsicht und die Visitation in den Kirchgemeinden |  | 1993-08-01 | 2020-10-01 |
 | [181.44](181.44%20Verordnung%20%C3%BCber%20das%20Kirchgemeindearchiv%2C%20das%20Pfarrarchiv%E2%80%A6%20%28Archiv-%20und%20Registerverordnung%2C%20ARVO%29.md) | Verordnung über das Kirchgemeindearchiv, das Pfarrarchiv und die kirchlichen Register | Archiv- und Registerverordnung, ARVO | 1973-10-01 | 2016-09-01 |
