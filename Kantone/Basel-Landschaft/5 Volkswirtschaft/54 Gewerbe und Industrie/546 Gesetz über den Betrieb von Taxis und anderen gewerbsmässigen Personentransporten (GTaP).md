@@ -1,21 +1,21 @@
 ---
 canton: "BL"
 nr: "546"
-title: "Gesetz über den Betrieb von Taxis"
-short: "Taxigesetz"
+title: "Gesetz über den Betrieb von Taxis und anderen gewerbsmässigen Personentransporten"
+short: "GTaP"
 link: "https://bl.clex.ch/app/de/texts_of_law/546"
-version_date: "2013-01-01"
+version_date: "2020-10-01"
 type: "Gesetz"
 adopted: "2012-09-20"
 in_force_since: "2013-01-01"
 source_format: "lexwork"
 ---
 
-# Gesetz über den Betrieb von Taxis
+# Gesetz über den Betrieb von Taxis und anderen gewerbsmässigen Personentransporten
 
-(Taxigesetz)
+(GTaP)
 
-Vom 20.09.2012 (Stand 01.01.2013)
+Vom 20.09.2012 (Stand 01.10.2020)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -30,19 +30,39 @@ beschliesst:[^preamble-2]
 
 ### § 1 Grundsatz, Zweck <a id="art-1"></a>
 
-<sup>1</sup> Dieses Gesetz regelt das Taxigewerbe und dient dem Schutz der Fahrgäste sowie der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit.
+<sup>1</sup> Dieses Gesetz regelt das Taxigewerbe sowie andere Formen von gewerbsmässigen Personentransporten. Es dient dem Schutz der Fahrgäste sowie der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit.
 
-## 2 Taxigewerbe
+## 2 Taxigewerbe und andere Formen von gewerbsmässigen Personentransporten
 
 ## 2.1 Bewilligungsverfahren
 
-### § 2 Bewilligungspflicht <a id="art-2"></a>
+### § 2 Taxihalterinnen- resp. Taxihalterbewilligung <a id="art-2"></a>
 
-<sup>1</sup> Der gewerbsmässige Transport von Personen und/oder Gepäck gegen Entgelt ohne festen Fahrplan oder feste Linienführung durch Motorwagen zum Personentransport mit nicht mehr als 16 Sitzplätzen ausser dem Führersitz ist bewilligungspflichtig.
+<sup>1</sup> Der gewerbsmässige Transport von Personen und/oder Gepäck ist bewilligungspflichtig, wenn diese aufgenommen werden:
+
+- a. gegen Entgelt,
+- b. ohne festen Fahrplan oder feste Linienführung,
+- c. von Motorwagen zum Personentransport mit nicht mehr als 16 Sitzplätzen ausser dem Führersitz und
+- d. ohne vorangegangene Bestellung, insbesondere an öffentlich zugänglichen Stellen (Strassen, Plätze, Standplätze).
+
+<sup>2</sup> Keine Bewilligungspflicht besteht, wenn:
+
+- a. die Transporte ausschliesslich auf eine dem direkten Kontakt vorangehende Bestellung erfolgen und
+- b. die Kundschaft sich vorgängig ausreichend über die Unternehmung, die Fahrerin oder den Fahrer, das verwendete Fahrzeug und die Konditionen der Fahrt informieren kann.
+
+<sup>3</sup> Die Fahrzeuge von Unternehmungen ohne Taxihalterinnen- oder Taxihalterbewilligung dürfen nicht als Taxi gekennzeichnet werden.
+
+<sup>4</sup> Unternehmungen ohne Taxihalterinnen- oder Taxihalterbewilligung dürfen nicht als Taxidienstleisterin in der Öffentlichkeit auftreten.
+
+<sup>5</sup> Auf gewerbsmässige Personentransporte, für welche keine Bewilligungspflicht besteht, sind die Bestimmungen von § 5 bis § 10 dieses Gesetzes nicht anwendbar.
+
+### § 2<sup>bis</sup> Ausserkantonale Bewilligungen <a id="art-2bis"></a>
+
+<sup>1</sup> Keine Bewilligungspflicht besteht, wenn eine gleichwertige Bewilligung aus einem anderen Kanton vorliegt.
 
 ### § 3 Bewilligungsinhalt <a id="art-3"></a>
 
-<sup>1</sup> Die Bewilligung lautet auf einen bestimmten Betrieb und eine bestimmte natürliche und handlungsfähige Person, welche für die Führung verantwortlich ist. Sie ist persönlich und nicht auf Dritte übertragbar. Die Bewilligung bezeichnet die Anzahl Fahrzeuge.
+<sup>1</sup> Die Bewilligung lautet auf eine bestimmte Unternehmung und eine bestimmte natürliche und handlungsfähige Person, welche für die Führung verantwortlich ist. Sie ist persönlich und nicht auf Dritte übertragbar. Die Bewilligung bezeichnet die Anzahl Fahrzeuge.
 
 <sup>2</sup> Die Bewilligung wird in der Regel auf unbeschränkte Zeit erteilt. Sie kann mit Auflagen versehen werden.
 
@@ -50,14 +70,14 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Die Bewilligung wird erteilt, wenn:
 
-- a. die verantwortliche Person Gewähr für eine einwandfreie und gesetzmässige Führung des Betriebes bietet,
-- b. die Firma über einen Geschäftssitz im Kanton Basel-Landschaft oder über eine Taxihalterbewilligung in einem anderen Kanton verfügt,
-- c. ein auf die Firma lautender Telefonanschluss vorhanden ist,
-- d. der erforderliche Raum oder private Abstellplatz für die Unterbringung oder das Abstellen der Fahrzeuge vorhanden ist.
+- a. die verantwortliche Person Gewähr für eine einwandfreie und gesetzmässige Führung der Unternehmung bietet,
+- b. …
+- c. ein auf die Unternehmung lautender Telefonanschluss vorhanden ist,
+- d. …
 
 <sup>2</sup> Die Gewähr nach Abs. 1 Bst. a ist in der Regel insbesondere dann nicht gegeben, wenn die verantwortliche Person
 
-- a. persönlich oder mit einer durch sie geführten Firma im Taxigewerbe aus betrieblichen Gründen in Konkurs geraten ist oder gerät oder Verlustscheine vorliegen, oder
+- a. persönlich oder mit einer durch sie geführten Unternehmung im Taxigewerbe aus betrieblichen Gründen in Konkurs geraten ist oder gerät oder Verlustscheine vorliegen, oder
 - b. Verstösse gegen straf- oder verwaltungsrechtliche Bestimmungen begangen hat, welche für die Tätigkeit im Taxigewerbe relevant sind, oder
 - c. Taxichauffeurinnen oder Taxichauffeure beschäftigt, bei welchen Verstösse gemäss Abs. 2 Bst. b vorliegen.
 
@@ -65,15 +85,15 @@ beschliesst:[^preamble-2]
 
 ### § 5 Verantwortliche Person <a id="art-5"></a>
 
-<sup>1</sup> Die verantwortliche Person nach § 4 gewährleistet gegenüber den Behörden, Kunden und Dritten, dass der Taxibetrieb jederzeit den gesetzlichen Bestimmungen entsprechend geführt wird.
+<sup>1</sup> Die verantwortliche Person nach § 4 gewährleistet gegenüber den Behörden, Kunden und Dritten, dass die Taxiunternehmung jederzeit den gesetzlichen Bestimmungen entsprechend geführt wird.
 
-<sup>2</sup> Neben der verantwortlichen Person sorgen insbesondere die Taxichauffeurinnen und Taxichauffeure, aber auch sämtliche übrigen im Betrieb arbeitenden Personen nach Massgabe ihres Aufgabenbereichs für die Einhaltung der Vorschriften.
+<sup>2</sup> Neben der verantwortlichen Person sorgen insbesondere die Taxichauffeurinnen und Taxichauffeure, aber auch sämtliche übrigen in der Unternehmung arbeitenden Personen nach Massgabe ihres Aufgabenbereichs für die Einhaltung der Vorschriften.
 
 ### § 6 Ausrüstung der Fahrzeuge <a id="art-6"></a>
 
 <sup>1</sup> Die als Taxi bewilligten Fahrzeuge müssen im Kanton Basel-Landschaft immatrikuliert sein.
 
-<sup>2</sup> Die Fahrzeuge sind deutlich als Taxis zu kennzeichnen. Der Firmenname des Taxibetriebes sowie die Konzessionsnummer sind gut sichtbar am Fahrzeug anzubringen. Im Fahrzeug müssen Name, Adresse und Telefonnummer der Firma sowie die Tarife für die Fahrgäste deutlich sichtbar angebracht sein.
+<sup>2</sup> Die Fahrzeuge sind deutlich als Taxis zu kennzeichnen. Der Name der Taxiunternehmung sowie die Konzessionsnummer sind gut sichtbar am Fahrzeug anzubringen. Im Fahrzeug müssen Name, Adresse und Telefonnummer der Unternehmung sowie die Tarife für die Fahrgäste deutlich sichtbar angebracht sein.
 
 <sup>3</sup> Jedes Taxi muss mit einer Taxameteruhr ausgerüstet sein. Diese hat den Fahrpreis sowie die Taxen für Wartezeiten und weitere Zuschläge gemäss Tarifordnung anzuzeigen. Die Taxameteruhr ist gut sichtbar im Fahrzeug anzubringen und zu beleuchten.
 
@@ -95,7 +115,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Das Aufstellen von Taxis zur Kundenaufnahme ist nur auf entsprechend gekennzeichneten Standplätzen gestattet.
 
-<sup>2</sup> Es besteht kein Anspruch auf öffentliche Standplätze. Standplätze sind von den Betrieben bereitzustellen und nach den geltenden Richtlinien zu kennzeichnen. Erforderlich ist die schriftliche Einwilligung der Polizei Basel-Landschaft sowie der Gemeinde und:
+<sup>2</sup> Es besteht kein Anspruch auf öffentliche Standplätze. Standplätze sind von den Taxiunternehmungen bereitzustellen und nach den geltenden Richtlinien zu kennzeichnen. Erforderlich ist die schriftliche Einwilligung der Polizei Basel-Landschaft sowie der Gemeinde und:
 
 - a. bei Standplätzen auf öffentlichem Areal eine Bewilligung gemäss Strassengesetz[^art_8-1] oder
 - b. bei Standplätzen auf privatem Areal die schriftliche Einwilligung der Grundeigentümerin oder des Grundeigentümers.
@@ -121,11 +141,11 @@ beschliesst:[^preamble-2]
 
 ### § 11 Fahrtenkontrolle <a id="art-11"></a>
 
-<sup>1</sup> Über sämtliche Taxifahrten ist eine Kontrolle zu führen. Der Regierungsrat und die für den Vollzug zuständigen Behörden regeln die Einzelheiten und insbesondere, welche Angaben diese Fahrtenkontrolle zu enthalten hat.
+<sup>1</sup> Über sämtliche Fahrten ist eine Kontrolle zu führen. Der Regierungsrat und die für den Vollzug zuständigen Behörden regeln die Einzelheiten und insbesondere, welche Angaben diese Fahrtenkontrolle zu enthalten hat.
 
-<sup>2</sup> Die Fahrtenkontrollen sind täglich der verantwortlichen Person (§ 5) zu übergeben und von dieser nach Massgabe der gesetzlichen Fristen aufzubewahren. Sie sind den zuständigen kantonalen Stellen auf Verlangen vorzuweisen oder auszuhändigen.
+<sup>2</sup> Die Fahrtenkontrollen sind von der Unternehmung nach Massgabe der gesetzlichen Fristen aufzubewahren. Sie sind den zuständigen kantonalen Stellen auf Verlangen vorzuweisen oder auszuhändigen.
 
-<sup>3</sup> Die Betriebe sind verpflichtet, Ein- und Austritte von Taxichauffeurinnen und Taxichauffeuren innert 14 Tagen der zuständigen kantonalen Stelle zu melden.
+<sup>3</sup> Die Unternehmungen sind verpflichtet, Ein- und Austritte von Taxichauffeurinnen und Taxichauffeuren innert 14 Tagen der zuständigen kantonalen Stelle zu melden.
 
 <sup>4</sup> Die Bewilligungs- und Kontrollbehörden können besondere Weisungen erlassen.
 
@@ -151,11 +171,11 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Der Regierungsrat bezeichnet die für den Vollzug dieses Gesetzes zuständigen Stellen.
 
-<sup>2</sup> Kontrollen können jederzeit und ohne Vorankündigung erfolgen. Die Bewilligungsinhaberinnen bzw. Bewilligungsinhaber sind verpflichtet, den zuständigen Behörden jederzeit Einblick in alle relevanten Unterlagen des Betriebes zu gewähren.
+<sup>2</sup> Kontrollen können jederzeit und ohne Vorankündigung erfolgen. Die Unternehmung ist verpflichtet, den zuständigen Behörden jederzeit Einblick in alle relevanten Unterlagen zu gewähren.
 
 ### § 15 Information <a id="art-15"></a>
 
-<sup>1</sup> Die Gerichte melden der Bewilligungsbehörde alle betreffend Taxibetriebe oder Taxichauffeurinnen und Taxichauffeure gefällten Entscheide und Urteile, welche bewilligungsrelevant sein können. Auf Verlangen stellen sie ihr die Verfahrensakten zur Einsicht zur Verfügung.
+<sup>1</sup> Die Gerichte melden der Bewilligungsbehörde alle Entscheide und Urteile, welche eine Taxiunternehmung oder Taxichauffeurinnen oder Taxichauffeure betreffen und bewilligungsrelevant sein können. Auf Verlangen stellen sie ihr die Verfahrensakten zur Einsicht zur Verfügung.
 
 <sup>2</sup> Die Direktionen informieren sich gegenseitig über alle ihre Entscheide, soweit sie bewilligungsrelevante Aspekte betreffen.
 
@@ -165,7 +185,7 @@ beschliesst:[^preamble-2]
 
 ### § 16 Verwaltungsmassnahmen <a id="art-16"></a>
 
-<sup>1</sup> Wenn die Voraussetzungen gemäss § 4 nicht mehr erfüllt sind, Vorfälle nach § 17 festgestellt werden oder in anderer Weise keine Gewähr für eine einwandfreie Betriebsführung gegeben ist, kann die Bewilligungsbehörde jederzeit und unabhängig vom Ausgang eines allfälligen Strafverfahrens Verwaltungsmassnahmen treffen, namentlich:
+<sup>1</sup> Wenn die Voraussetzungen gemäss § 4 nicht mehr erfüllt sind, Vorfälle nach § 17 festgestellt werden oder in anderer Weise keine Gewähr für eine einwandfreie Unternehmungsführung gegeben ist, kann die Bewilligungsbehörde jederzeit und unabhängig vom Ausgang eines allfälligen Strafverfahrens Verwaltungsmassnahmen treffen, namentlich:
 
 - a. persönliche oder betriebliche Auflagen,
 - b. Einschränkung oder Entzug der Bewilligung.
@@ -210,10 +230,41 @@ Fundstelle: GS 37.1156
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/5142)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6243)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 20.09.2012 | 01.01.2013 | Erlass | Erstfassung | GS 37.1156 |
+| 30.01.2020 | 01.10.2020 | Erlasstitel | geändert | GS 2020.056 |
+| 30.01.2020 | 01.10.2020 | § 1 Abs. 1 | geändert | GS 2020.056 |
+| 30.01.2020 | 01.10.2020 | Titel 2 | geändert | GS 2020.056 |
+| 30.01.2020 | 01.10.2020 | § 2 | Titel geändert | GS 2020.056 |
+| 30.01.2020 | 01.10.2020 | § 2 Abs. 1 | geändert | GS 2020.056 |
+| 30.01.2020 | 01.10.2020 | § 2 Abs. 1, Bst. a. | eingefügt | GS 2020.056 |
+| 30.01.2020 | 01.10.2020 | § 2 Abs. 1, Bst. b. | eingefügt | GS 2020.056 |
+| 30.01.2020 | 01.10.2020 | § 2 Abs. 1, Bst. c. | eingefügt | GS 2020.056 |
+| 30.01.2020 | 01.10.2020 | § 2 Abs. 1, Bst. d. | eingefügt | GS 2020.056 |
+| 30.01.2020 | 01.10.2020 | § 2 Abs. 2 | eingefügt | GS 2020.056 |
+| 30.01.2020 | 01.10.2020 | § 2 Abs. 3 | eingefügt | GS 2020.056 |
+| 30.01.2020 | 01.10.2020 | § 2 Abs. 4 | eingefügt | GS 2020.056 |
+| 30.01.2020 | 01.10.2020 | § 2 Abs. 5 | eingefügt | GS 2020.056 |
+| 30.01.2020 | 01.10.2020 | § 2<sup>bis</sup> | eingefügt | GS 2020.056 |
+| 30.01.2020 | 01.10.2020 | § 3 Abs. 1 | geändert | GS 2020.056 |
+| 30.01.2020 | 01.10.2020 | § 4 Abs. 1, Bst. a. | geändert | GS 2020.056 |
+| 30.01.2020 | 01.10.2020 | § 4 Abs. 1, Bst. b. | aufgehoben | GS 2020.056 |
+| 30.01.2020 | 01.10.2020 | § 4 Abs. 1, Bst. c. | geändert | GS 2020.056 |
+| 30.01.2020 | 01.10.2020 | § 4 Abs. 1, Bst. d. | aufgehoben | GS 2020.056 |
+| 30.01.2020 | 01.10.2020 | § 4 Abs. 2, Bst. a. | geändert | GS 2020.056 |
+| 30.01.2020 | 01.10.2020 | § 5 Abs. 1 | geändert | GS 2020.056 |
+| 30.01.2020 | 01.10.2020 | § 5 Abs. 2 | geändert | GS 2020.056 |
+| 30.01.2020 | 01.10.2020 | § 6 Abs. 2 | geändert | GS 2020.056 |
+| 30.01.2020 | 01.10.2020 | § 8 Abs. 2 | geändert | GS 2020.056 |
+| 30.01.2020 | 01.10.2020 | § 11 Abs. 1 | geändert | GS 2020.056 |
+| 30.01.2020 | 01.10.2020 | § 11 Abs. 2 | geändert | GS 2020.056 |
+| 30.01.2020 | 01.10.2020 | § 11 Abs. 3 | geändert | GS 2020.056 |
+| 30.01.2020 | 01.10.2020 | § 14 Abs. 2 | geändert | GS 2020.056 |
+| 30.01.2020 | 01.10.2020 | § 15 Abs. 1 | geändert | GS 2020.056 |
+| 30.01.2020 | 01.10.2020 | § 16 Abs. 1 | geändert | GS 2020.056 |
+| 30.01.2020 | 01.10.2020 | Anhang 1 | Name und Inhalt geändert | GS 2020.056 |
