@@ -3,7 +3,7 @@ canton: "GL"
 nr: "III B/6/4"
 title: "Verordnung über die Führung des Grundbuchs mit elektronischer Datenverarbeitung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.6.4"
-version_date: "2006-05-07"
+version_date: "2020-10-01"
 type: "Verordnung"
 adopted: "2000-10-31"
 in_force_since: "2001-02-20"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Führung des Grundbuchs mit elektronischer Datenverarbeitung
 
-Vom 31.10.2000 (Stand 07.05.2006)
+Vom 31.10.2000 (Stand 01.10.2020)
 
 Der Regierungsrat,
 
@@ -41,9 +41,21 @@ beschliesst:
 - c. Dienstbarkeiten mit Stichwort, ohne berechtigte Personen;
 - d. Anmerkungen, ohne Wertangaben.
 
+<sup>1a</sup> Die kantonale Steuerverwaltung erhält zur Erhebung der Grundstückgewinnsteuer sowie zur steuerlichen Bewertung von Grundstücken einen direkten Zugriff auf folgende Daten in Bezug auf Eigentümer und sämtliche Voreigentümer:
+
+- a. Angaben gemäss Absatz 1;
+- b. Grundbuchdatum, Beleg-, Grundstücks- und Versicherungsnummer sowie Flächenangaben;
+- c. Erwerbsart, -preis und -datum;
+- d. Abfrage nach allen Grundstücken einer Person;
+- e. Bezeichnung der Wohn- und Nutzniessungsberechtigten.
+
 <sup>2</sup> Die kantonalen Verwaltungsstellen, die Gemeinden sowie die Körperschaften und selbstständigen Anstalten des öffentlichen Rechts können auf Daten des Hauptbuchs, die sie zur Erfüllung ihrer Aufgaben benötigen, höchstens jedoch auf die Daten gemäss Absatz 1 Buchstaben a–d, einen mittelbaren oder direkten Zugriff erhalten, wobei ein entsprechender Bedürfnisnachweis zu erbringen ist. Über die Art der Zugriffsberechtigung entscheidet das Departement.
 
-<sup>3</sup> Bei Missbrauch der vom Grundbuchamt bezogenen Daten kann das Departement das Zugriffsrecht entziehen.
+<sup>2a</sup> Die Datenzugriffe nach diesem Artikel werden protokolliert. Die Abteilung Informatik kontrolliert stichprobenweise die erfolgten Zugriffe auf die Einhaltung dieser Verordnung.
+
+<sup>3</sup> Das Departement regelt die Modalitäten des Zugriffs im Abrufverfahren nach Artikel 29 der Grundbuchverordnung (GBV)[^art_3-1], insbesondere den Schutz vor unbefugtem Zugriff auf die Daten sowie Einschränkungen hinsichtlich der Weitergabe von Daten an Dritte, im Einzelfall. Bei Missbrauch der vom Grundbuchamt bezogenen Daten oder missbräuchlicher Bearbeitung derselben kann es das Zugriffsrecht entziehen.
+
+[^art_3-1]: SR 211.432.1
 
 ## Art. 4 Personendaten <a id="art-4"></a>
 
@@ -75,3 +87,6 @@ SBE VII/8 355
 |---|---|---|---|---|
 | 31.10.2000 | 20.02.2001 | Erlass | Erstfassung | SBE VII/8 355 |
 | 21.03.2006 | 07.05.2006 | Art. 3 | totalrevidiert | SBE IX/7 342 |
+| 08.09.2020 | 01.10.2020 | Art. 3 Abs. 1a | eingefügt | SBE 2020 34 |
+| 08.09.2020 | 01.10.2020 | Art. 3 Abs. 2a | eingefügt | SBE 2020 34 |
+| 08.09.2020 | 01.10.2020 | Art. 3 Abs. 3 | geändert | SBE 2020 34 |
