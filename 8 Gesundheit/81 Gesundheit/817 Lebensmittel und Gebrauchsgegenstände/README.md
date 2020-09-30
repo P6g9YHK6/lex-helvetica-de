@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
+![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
 
 ## Erlasse
 
@@ -37,6 +37,7 @@
 | [817.026.1](817.026.1%20Verordnung%20des%20BLV%20%C3%BCber%20die%20Einfuhr%20von%20Guarkernmehl%20mit%20Ursprung%20oder%20Herkunft%20Indien.md) | Verordnung des BLV vom 14. September 2015 über die Einfuhr von Guarkernmehl mit Ursprung oder Herkunft Indien |  | 2015-10-01 | 2015-10-01 ([AS 2015 3621](https://fedlex.data.admin.ch/eli/oc/2015/605)) |
 | [817.026.2](817.026.2%20Verordnung%20des%20BLV%20%C3%BCber%20die%20Einfuhr%20von%20Lebensmitteln%20mit%20Ursprung%20oder%20Herkunft%20Japan.md) | Verordnung des BLV vom 28. Januar 2016 über die Einfuhr von Lebensmitteln mit Ursprung oder Herkunft Japan |  | 2016-01-30 | 2019-11-14 ([AS 2019 3529](https://fedlex.data.admin.ch/eli/oc/2019/649)) |
 | [817.032](817.032%20Verordnung%20%C3%BCber%20den%20mehrj%C3%A4hrigen%20nationalen%20Kontrollplan%20f%C3%BCr%20die%20Lebensmittelkette%E2%80%A6%20%28MNKPV%29.md) | Verordnung vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände (MNKPV) | MNKPV | 2020-07-01 | 2020-07-01 ([AS 2020 2441](https://fedlex.data.admin.ch/eli/oc/2020/459)) |
+| [817.041](817.041%20Verordnung%20des%20BLV%20%C3%BCber%20Einfuhrbeschr%C3%A4nkungen%20f%C3%BCr%20bestimmte%2C%20nicht%20sichere%20Lebensmittel.md) | Verordnung des BLV vom 25. August 2020 über Einfuhrbeschränkungen für bestimmte, nicht sichere Lebensmittel |  | 2020-10-01 | 2020-10-01 ([AS 2020 3677](https://fedlex.data.admin.ch/eli/oc/2020/667)) |
 | [817.041.1](817.041.1%20Verordnung%20des%20EDI%20%C3%BCber%20ein%20Verbot%20der%20Einfuhr%20und%20des%20Inverkehrbringens%20bestimmter%20Sprossen%2C%20Samen%E2%80%A6.md) | Verordnung des EDI vom 13. Juli 2011 über ein Verbot der Einfuhr und des Inverkehrbringens bestimmter Sprossen, Samen und Bohnen aus Ägypten |  | 2011-07-14 | 2012-01-30 ([AS 2012 457](https://fedlex.data.admin.ch/eli/oc/2012/60)) |
 | [817.042](817.042%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20Lebensmittelgesetzgebung%20%28LMVV%29.md) | Verordnung vom 27. Mai 2020 über den Vollzug der Lebensmittelgesetzgebung (LMVV) | LMVV | 2020-07-01 | 2020-07-14 ([AS 2020 2907](https://fedlex.data.admin.ch/eli/oc/2020/539)) |
 | [817.06](817.06%20Verordnung%20%C3%BCber%20Tabakerzeugnisse%20und%20Raucherwaren%20mit%20Tabakersatzstoffen%20%28Tabakverordnung%2C%20TabV%29.md) | Verordnung vom 27. Oktober 2004 über Tabakerzeugnisse und Raucherwaren mit Tabakersatzstoffen (Tabakverordnung, TabV) | TabV | 2004-11-01 | 2019-09-15 ([AS 2019 2827](https://fedlex.data.admin.ch/eli/oc/2019/518)) |
