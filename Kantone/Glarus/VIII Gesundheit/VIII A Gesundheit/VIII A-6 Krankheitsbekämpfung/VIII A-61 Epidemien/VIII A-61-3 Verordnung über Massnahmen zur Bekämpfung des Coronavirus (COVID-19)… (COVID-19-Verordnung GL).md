@@ -4,7 +4,7 @@ nr: "VIII A/61/3"
 title: "Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und dessen Auswirkungen im Kanton Glarus"
 short: "COVID-19-Verordnung GL"
 link: "https://www.lexfind.ch/fe/de/tol/32379"
-version_date: "2020-07-06"
+version_date: "2020-10-01"
 type: "Verordnung"
 in_force_since: "2020-04-01"
 source_format: "pdf"
@@ -16,7 +16,7 @@ source_format: "pdf"
 
 ## (COVID-19-Verordnung GL)
 
-## Vom 31. März 2020 (Stand 6. Juli 2020)
+## Vom 31. März 2020 (Stand 1. Oktober 2020)
 
 ## Der Regierungsrat, gestützt auf Artikel 99 Absatz 1 Buchstabe d der Verfassung des Kantons Glarus1) und Artikel 17 Absatz 1 des Bevölkerungsschutzgesetzes2), erlässt:
 
@@ -68,7 +68,13 @@ source_format: "pdf"
 
 ## VIII A/61/3
 
-### Art. 6 Erleichterungen * <a id="art-6"></a>
+### Art. 5b * Bewilligung von Grossveranstaltungen <a id="art-5b"></a>
+
+### 1 Zuständige kantonale Behörde für die Bewilligung von Veranstaltungen mit mehr als 1000 Besucherinnen und Besucher beziehungsweise mehr als 1000 Mitwirkenden (Grossveranstaltungen) gemäss Artikel 6a COVID-19-Verordnung besondere Lage ist: a. der Regierungsrat für politische Veranstaltungen; b. das Departement Volkswirtschaft und Inneres für alle übrigen Veranstaltungen.
+
+### 2 Gesuche für die Bewilligung einer Grossveranstaltung sind mindestens 30 Tage vor Durchführung der Veranstaltung schriftlich und unter Beilage der notwendigen Unterlagen im Sinne von Artikel 6a COVID-19-Verordnung besondere Lage und deren Anhang bei der zuständigen kantonalen Behörde einzureichen.
+
+#### Art. 6 Erleichterungen * <a id="art-6"></a>
 
 ### 1 Die zuständige kantonale Behörde für die Bewilligung von Erleichterungen gemäss Artikel 7 COVID-19-Verordnung besondere Lage bestimmt sich nach Artikel 5a. * a. * …… b. * ……
 
@@ -90,17 +96,17 @@ source_format: "pdf"
 
 ### 2020 verlängert.
 
-### 3 Auf Antrag hin können: a. Steuerguthaben ausbezahlt werden; b. die Zahlungsfristen für die provisorischen Steuerrechnungen 2020 erstreckt werden; c. die provisorischen Steuerrechnungen angepasst werden.
+### 3 Auf Antrag hin können: a. Steuerguthaben ausbezahlt werden;
 
-#### Art. 11 Zahlungsfristen der öffentlichen Hand <a id="art-11"></a>
+## VIII A/61/3
+
+## b. die Zahlungsfristen für die provisorischen Steuerrechnungen 2020 erstreckt werden; c. die provisorischen Steuerrechnungen angepasst werden.
+
+### Art. 11 Zahlungsfristen der öffentlichen Hand <a id="art-11"></a>
 
 ### 1 Kanton, Gemeinden und die dem Finanzhaushaltgesetz1) unterstellten juristischen Personen des öffentlichen Rechts begleichen Rechnungen (Kreditoren) möglichst umgehend, in der Regel innert 10 Tagen.
 
 ### 2 Die Zahlungsfrist für Rechnungen von Kanton, Gemeinden und dem Finanzhaushaltgesetz unterstellten juristischen Personen des öffentlichen Rechts (Debitoren) beträgt 120 Tage. Vorbehalten bleiben die Zahlungsfristen für Bussen.
-
-## GS VI A/1/2
-
-## VIII A/61/3
 
 ### 3 Bei Ratenzahlungen oder der Stundung von Forderungen gemäss Artikel 10 Finanzhaushaltgesetz wird bis am 31. Dezember 2020 kein Zins erhoben.
 
@@ -124,13 +130,17 @@ source_format: "pdf"
 
 ### 17. März 2020 wird aufgehoben.
 
-#### Art. 15 Geltungsdauer <a id="art-15"></a>
+1\) GS VI A/1/2
+
+## SR 862.1
+
+## VIII A/61/3
+
+### Art. 15 Geltungsdauer <a id="art-15"></a>
 
 ### 1 Diese Verordnung gilt bis am 31. Dezember 2020. *
 
 ### 2 …… *
-
-## SR 862.1
 
 ## VIII A/61/3
 
@@ -197,6 +207,7 @@ source_format: "pdf"
 | 02.07.2020 | 06.07.2020 | Art. 13 | aufgehoben | SBE 2020 22 |
 | 02.07.2020 | 06.07.2020 | Art. 15 Abs. 1 | geändert | SBE 2020 22 |
 | 02.07.2020 | 06.07.2020 | Art. 15 Abs. 2 | aufgehoben | SBE 2020 22 |
+| 15.09.2020 | 01.10.2020 | Art. 5b | eingefügt | SBE 2020 29 |
 
 ## VIII A/61/3
 
@@ -231,6 +242,11 @@ source_format: "pdf"
 | Art. 5a Abs. 2 | 05.05.2020 | 11.05.2020 | eingefügt | SBE 2020 15 |
 | Art. 5a Abs. 2 | 02.06.2020 | 06.06.2020 | geändert | SBE 2020 19 |
 | Art. 5a Abs. 2 | 02.07.2020 | 06.07.2020 | aufgehoben | SBE 2020 22 |
+
+### Art. 5b <a id="art-5b-2"></a>
+
+| 15.09.2020 | 01.10.2020 | eingefügt | SBE 2020 29 |
+|---|---|---|---|
 
 ### Art. 6 <a id="art-6-2"></a>
 
@@ -267,13 +283,15 @@ source_format: "pdf"
 
 ### Art. 8 <a id="art-8-2"></a>
 
-| 02.07.2020 | 06.07.2020 | aufgehoben | SBE 2020 22 | |
-|---|---|---|---|---|
-| Art. 8 Abs. 1 | 19.05.2020 | 20.05.2020 | geändert | SBE 2020 17 |
+| 02.07.2020 | 06.07.2020 | aufgehoben | SBE 2020 22 |
+|---|---|---|---|
 
 ## VIII A/61/3
 
 ## Element Beschluss Inkrafttreten Änderung SBE Fundstelle
+
+| Art. 8 Abs. 1 | 19.05.2020 | 20.05.2020 | geändert | SBE 2020 17 |
+|---|---|---|---|---|
 
 ### Art. 9 <a id="art-9-2"></a>
 
