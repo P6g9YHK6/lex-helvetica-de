@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [430](430%20Strassengesetz.md) | Strassengesetz |  | 2003-05-19 | 2017-02-01 ([BL 2017.001](https://bl.clex.ch/api/de/change_documents/file_dictionaries/333/pdf_file)) |
+| [430](430%20Strassengesetz.md) | Strassengesetz |  | 2003-05-19 | 2020-10-01 ([BL 2020.104](https://bl.clex.ch/api/de/change_documents/file_dictionaries/716/pdf_file)) |
 | [430.11](430.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20zum%20Strassengesetz.md) | Verordnung über die Gebühren zum Strassengesetz |  | 1997-07-22 | 2010-01-01 |
 | [430.111](430.111%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Landschaft%20und%20Basel-Stadt%20%C3%BCber%20die%20gemeinsame%20Ausgabe%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die gemeinsame Ausgabe von Gewerbeparkkarten |  | 2015-01-01 | 2015-01-01 ([BL 2014.118](https://bl.clex.ch/api/de/change_documents/file_dictionaries/128/pdf_file)) |
 | [435](435%20Verordnung%20%C3%BCber%20die%20Offenhaltung%20der%20Versorgungsrouten%20f%C3%BCr%20Ausnahmetransporte.md) | Verordnung über die Offenhaltung der Versorgungsrouten für Ausnahmetransporte |  | 1997-03-01 | 2008-01-01 |
