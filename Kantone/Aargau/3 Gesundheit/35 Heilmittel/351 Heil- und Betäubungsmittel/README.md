@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [351.115](351.115%20Heilmittel-%20und%20Bet%C3%A4ubungsmittelverordnung%20%28HBV%29.md) | Heilmittel- und Betäubungsmittelverordnung | HBV | 2010-01-01 | 2018-01-01 ([AG 2020/14-06](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1467/pdf_file)) |
+| [351.115](351.115%20Heilmittel-%20und%20Bet%C3%A4ubungsmittelverordnung%20%28HBV%29.md) | Heilmittel- und Betäubungsmittelverordnung | HBV | 2010-01-01 | 2020-10-01 ([AG 2021/02-06](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1505/pdf_file)) |
