@@ -3,7 +3,7 @@ canton: "BL"
 nr: "217"
 title: "Notariatsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/217"
-version_date: "2012-11-01"
+version_date: "2020-10-01"
 type: "Gesetz"
 adopted: "2012-03-22"
 in_force_since: "2002-04-01"
@@ -12,16 +12,16 @@ source_format: "lexwork"
 
 # Notariatsgesetz
 
-Vom 22.03.2012 (Stand 01.11.2012)
+Vom 22.03.2012 (Stand 01.10.2020)
 
 Der Landrat des Kantons Basel-Landschaft,
 
-gestützt auf Art. 55 Schlusstitel des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^preamble-1] und § 63 Abs. 1 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^preamble-2],
+gestützt auf Art. 55 und 55a Schlusstitel des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^preamble-1] und § 63 Abs. 1 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^preamble-2],
 
 beschliesst:[^preamble-3]
 
-[^preamble-1]: SR [210](https://db.clex.ch/link/Bund/210/de)
-[^preamble-2]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de/art63)
+[^preamble-1]: [SR 210](https://db.clex.ch/link/Bund/210/de)
+[^preamble-2]: [SGS 100](https://bl.clex.ch/data/100/de/art63)
 [^preamble-3]: In der Volksabstimmung vom 17. Juni 2012 angenommen. Vom Regierungsrat erwahrt am 16. Oktober 2012.
 
 ## 1 Geltungsbereich, Notariatsbewilligung
@@ -265,6 +265,8 @@ beschliesst:[^preamble-3]
 
 <sup>1</sup> Werden von einer Urkunde mehrere beurkundete Originalexemplare ausgefertigt, so ist in allen Exemplaren deren Anzahl anzugeben.
 
+<sup>2</sup> Die Notarin oder der Notar kann nach den Vorgaben des Bundesrechts elektronische öffentliche Urkunden erstellen.
+
 ## 6 Beglaubigungen
 
 ### § 31 Voraussetzung der Beglaubigung <a id="art-31"></a>
@@ -284,6 +286,8 @@ beschliesst:[^preamble-3]
 <sup>3</sup> Die Beglaubigung kann in jeder Sprache abgefasst werden, derer die Notarin oder der Notar selber mächtig ist.
 
 <sup>4</sup> Für Unterschrifts- und Dokumentenbeglaubigungen kann ein Stempel oder ein nicht ablösbarer Aufkleber mit dem Beglaubigungstext verwendet werden.
+
+<sup>4<sup>bis</sup></sup> Die Notarin oder der Notar kann nach den Vorgaben des Bundesrechts elektronische Beglaubigungen erstellen.
 
 <sup>5</sup> Im Übrigen gelten die Bestimmungen über die öffentliche Beurkundung sinngemäss für die Beglaubigung.
 
@@ -558,10 +562,14 @@ Fundstelle: GS 37.1057
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/5253)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/7972)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 22.03.2012 | 01.11.2012 | Erlass | Erstfassung | GS 37.1057 |
+| 11.06.2020 | 01.10.2020 | Ingress | geändert | GS 2020.067 |
+| 11.06.2020 | 01.10.2020 | § 30 Abs. 2 | eingefügt | GS 2020.067 |
+| 11.06.2020 | 01.10.2020 | § 33 Abs. 4<sup>bis</sup> | eingefügt | GS 2020.067 |
+| 11.06.2020 | 01.10.2020 | Anhang 1 | Name und Inhalt geändert | GS 2020.067 |
