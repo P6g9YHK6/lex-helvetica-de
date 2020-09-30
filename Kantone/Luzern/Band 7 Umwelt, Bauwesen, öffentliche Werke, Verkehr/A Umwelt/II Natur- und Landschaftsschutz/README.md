@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [710](710%20Natur-%20und%20Landschaftsschutzverordnung%20%28NLV%29.md) | Natur- und Landschaftsschutzverordnung | NLV | 2004-04-01 | 2020-01-01 ([LU 2019-063](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2406/pdf_file)) |
+| [710](710%20Natur-%20und%20Landschaftsschutzverordnung%20%28NLV%29.md) | Natur- und Landschaftsschutzverordnung | NLV | 2004-04-01 | 2020-10-01 ([LU 2020-071](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2492/pdf_file)) |
 | [711](711%20Verordnung%20zum%20Schutz%20des%20Baldegger-%20und%20des%20Hallwilersees%20und%20ihrer%20Ufer.md) | Verordnung zum Schutz des Baldegger- und des Hallwilersees und ihrer Ufer |  | 2005-05-23 | 2014-01-01 |
 | [712](712%20Verordnung%20zum%20Schutz%20des%20Steinibachriedes%20in%20der%20Gemeinde%20Horw.md) | Verordnung zum Schutz des Steinibachriedes in der Gemeinde Horw |  | 2002-01-01 | 2014-01-01 |
 | [713](713%20Verordnung%20zum%20Schutz%20der%20Weiherlandschaft%20Ostergau.md) | Verordnung zum Schutz der Weiherlandschaft Ostergau |  | 2004-04-01 | 2014-01-01 |
