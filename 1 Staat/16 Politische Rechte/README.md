@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [161.116](161.116%20Verordnung%20der%20BK%20%C3%BCber%20die%20elektronische%20Stimmabgabe%20%28VEleS%29.md) | Verordnung der BK vom 13. Dezember 2013 über die elektronische Stimmabgabe (VEleS) | VEleS | 2014-01-15 | 2018-07-01 ([AS 2018 2279](https://fedlex.data.admin.ch/eli/oc/2018/321)) |
 | [161.12](161.12%20Verordnung%20%C3%BCber%20die%20Sitzverteilung%20bei%20der%20Gesamterneuerung%20des%20Nationalrates.md) | Verordnung vom 30. August 2017 über die Sitzverteilung bei der Gesamterneuerung des Nationalrates |  | 2018-01-01 | 2018-01-01 ([AS 2017 4259](https://fedlex.data.admin.ch/eli/oc/2017/501)) |
 | [161.15](161.15%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20das%20Parteienregister.md) | Verordnung der Bundesversammlung vom 13. Dezember 2002 über das Parteienregister |  | 2003-01-01 | 2003-01-01 ([AS 2002 4143](https://fedlex.data.admin.ch/eli/oc/2002/665)) |
+| [161.17](161.17%20Verordnung%20%C3%BCber%20die%20Stimmrechtsbescheinigung%20bei%20eidgen%C3%B6ssischen%20Volksreferenden%20in%20Zeiten%E2%80%A6.md) | Verordnung vom 7. Oktober 2020 über die Stimmrechtsbescheinigung bei eidgenössischen Volksreferenden in Zeiten der Covid-19-Epidemie (Covid-19-Verordnung Stimmrechtsbescheinigung) |  | 2020-10-08 | 2020-10-08 ([AS 2020 3975](https://fedlex.data.admin.ch/eli/oc/2020/738)) |
