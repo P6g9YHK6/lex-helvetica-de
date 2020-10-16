@@ -1,0 +1,133 @@
+---
+canton: "LU"
+nr: "835a"
+title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
+short: "VCov19"
+link: "https://www.lexfind.ch/fe/de/tol/33004"
+version_date: "2020-10-17"
+type: "Verordnung"
+in_force_since: "2020-10-17"
+source_format: "pdf"
+---
+
+# Nr. 835a Verordnung über Massnahmen zur Bekämpfung der Covid-19- Epidemie (VCov19)
+
+## vom 13. Oktober 2020 (Stand 17. Oktober 2020)
+
+Der Regierungsrat des Kantons Luzern,
+
+gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012[^vom_13_oktober_2020_stand_17_oktober_202-1], Artikel 8 der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^vom_13_oktober_2020_stand_17_oktober_202-2] und § 54 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^vom_13_oktober_2020_stand_17_oktober_202-3], auf Antrag des Gesundheits- und Sozialdepartementes,
+
+beschliesst:
+
+[^vom_13_oktober_2020_stand_17_oktober_202-1]: SR 818.101
+[^vom_13_oktober_2020_stand_17_oktober_202-2]: SR 818.101.26
+[^vom_13_oktober_2020_stand_17_oktober_202-3]: SRL Nr. 800 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. K 2020 3305 | G 2020-074 
+
+## 1 Gegenstand und Zweck
+
+### § 1 <a id="art-1"></a>
+
+2
+
+## 2 Beschränkung der Gäste- und Teilnehmerzahl in Restaurationsbetrieben und an Veranstaltungen
+
+### §
+
+2 Gästezahl in Restaurationsbetrieben
+
+<sup>1</sup> In Restaurationsbetrieben, einschliesslich Bar- und Clubbetrieben, Diskotheken und Tanzlokalen, wird die maximale Anzahl der Gäste auf gleichzeitig 100 Personen beschränkt, wenn a. die Konsumation nicht ausschliesslich an einem festen Sitzplatz erfolgt oder b. aufgrund der Art der Aktivität, wegen örtlicher Gegebenheiten oder aus betrieblichen oder wirtschaftlichen Gründen weder der erforderliche Abstand eingehalten noch andere geeignete Schutzmassnahmen, wie das Tragen einer Gesichtsmaske oder zweckmässige Abschrankungen, ergriffen werden können.
+
+<sup>2</sup> Betriebe können mehrere räumlich getrennte Gästesektoren mit maximal 100 Personen betreiben. Sie müssen die Kontaktdaten gemäss Artikel 5 der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^x-1] unabhängig von der Anzahl Sektoren für jeden Sektor einzeln erheben und der Dienststelle Gesundheit und Sport melden.
+
+<sup>3</sup> Ausserhalb der Gästesektoren muss entweder der Mindestabstand eingehalten oder eine Gesichtsmaske getragen werden, wenn die Möglichkeit einer Durchmischung besteht.
+
+[^x-1]: SR 818.101.26
+
+### 3
+
+#### § 3 <a id="art-3"></a>
+
+<sup>3</sup> Die Betriebe sind bei der Erhebung der Kontaktdaten verpflichtet, die Gäste vor deren Einlass zweifelsfrei anhand eines amtlichen Ausweises zu identifizieren. Sie müssen die Telefonnummer mindestens stichprobeweise bei 20 Prozent der Gäste auf ihre Richtigkeit überprüfen und die von ihnen geprüften Nummern bei den Kontaktangaben markieren. Die erhobenen Kontaktdaten pro Tag sind so zu verwalten, dass sie auf Verlangen der Dienststelle Gesundheit und Sport innert zwei Stunden elektronisch in gegliederter Form übermittelt werden können.
+
+<sup>4</sup> Die Betriebe dürfen die erhobenen Kontaktdaten zu keinem andern Zweck verwenden. Sie stellen sicher, dass die Daten vierzehn Tage nach der Erhebung vernichtet werden.
+
+<sup>5</sup> Die Absätze 2–4 gelten sinngemäss auch für das Personal der Betriebe.
+
+#### §
+
+4 Teilnehmerzahl an Veranstaltungen
+
+<sup>1</sup> An öffentlichen und privaten Veranstaltungen mit über 100 Besucherinnen und Besuchern, an welchen aufgrund der Art der Aktivität, wegen örtlicher Gegebenheiten oder aus betrieblichen oder wirtschaftlichen Gründen weder der erforderliche Abstand eingehalten noch andere geeignete Schutzmassnahmen, wie das Tragen einer Gesichtsmaske oder zweckmässige Abschrankungen, ergriffen werden können, muss eine Unterteilung in Sektoren mit maximal 100 Personen vorgenommen werden. Unabhängig von der Anzahl Sektoren sind die Kontaktdaten gemäss Artikel 5 der Covid-19-Verordnung besondere Lage[^x-2] pro Sektor zu erheben und der Dienststelle Gesundheit und Sport zu melden.
+
+<sup>2</sup> Ausserhalb dieser Sektoren muss, wenn die Möglichkeit der Durchmischung besteht, entweder der Mindestabstand eingehalten oder eine Gesichtsmaske getragen werden.
+
+[^x-2]: SR 818.101.26
+
+## 3 Maskenpflicht
+
+### § 5 <a id="art-5"></a>
+
+4
+
+d. Theater und Konzerthäuser, e. Verwaltungsgebäude, f. Gotteshäuser und religiöse Gemeinschaftsräume, g. Kinos, h. Bahnhöfe, i. Bibliotheken.
+
+<sup>3</sup> Keine Maskenpflicht besteht in Trainingsbereichen von Sport- und Fitnesseinrichtungen, sofern der erforderliche Abstand eingehalten werden kann oder geeignete Schutzmassnahmen, wie zweckmässige Abschrankungen, ergriffen wurden.
+
+<sup>4</sup> Betreiberinnen und Betreiber von öffentlich zugänglichen Einrichtungen, in welchen die Maskenpflicht gilt, haben die Kundinnen und Kunden beziehungsweise die Besucherinnen und Besucher durch gut sichtbare Hinweisschilder bei den Eingängen auf die Maskenpflicht hinzuweisen. Sie sind verpflichtet, die Maskenpflicht in ihrer Einrichtung durchzusetzen. Personen, die keine Gesichtsmaske tragen, sind auf die Maskenpflicht aufmerksam zu machen. Bei unberechtigter Weigerung, der Maskenpflicht nachzukommen, ist ihnen der Zutritt zu verweigern beziehungsweise sind sie aus der Einrichtung zu verweisen.
+
+### §
+
+6 Schulen und andere Bildungseinrichtungen
+
+<sup>1</sup> In Schulen und anderen Bildungseinrichtungen richtet sich die Maskenpflicht für Lernende, Studierende und Mitarbeitende nach dem von der Schule oder der Bildungseinrichtung erlassenen Schutzkonzept gemäss Artikel 4 der Covid-19-Verordnung besondere Lage<sup>7</sup>.
+
+<sup>2</sup> Für Dritte gilt die Maskenpflicht gemäss § 5 Absatz 1.
+
+### 5
+
+#### §
+
+7 Restaurationsbetriebe und Dienstleistungen
+
+<sup>1</sup> In Restaurationsbetrieben und bei Dienstleistungen müssen eine Gesichtsmaske tragen: a. Mitarbeitende im Gästebereich von Restaurationsbetrieben, einschliesslich Bar- und Clubbetrieben, Diskotheken und Tanzlokalen, b. alle Personen während Dienstleistungen, bei denen es zu Körperkontakt kommt oder der erforderliche Abstand fortgesetzt nicht eingehalten wird.
+
+<sup>2</sup> Von der Maskenpflicht sind ausgenommen: a. Patientinnen und Patienten beziehungsweise Kundinnen und Kunden von medizinischen oder kosmetischen Dienstleistungen an Zähnen und Gesicht, b. Mitarbeitende und Personen, die aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können; das Vorliegen medizinischer Gründe ist mit einem ärztlichen Attest zu belegen, c. Mitarbeitende und Personen, die durch andere geeignete Schutzmassnahmen, wie zweckmässige Abschrankungen, geschützt sind.
+
+<sup>7</sup> <sup>SR</sup><sup>818.101.26</sup>
+
+#### §
+
+8 Wochen-, Monats- und Jahrmärkte
+
+<sup>1</sup> An Wochen-, Monats- und Jahrmärkten gilt eine Maskenpflicht.
+
+<sup>2</sup> Von der Maskenpflicht sind ausgenommen: a. Kinder vor ihrem zwölften Geburtstag, b. Personen, die aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können; das Vorliegen medizinischer Gründe ist mit einem ärztlichen Attest zu belegen, c. das Verkaufspersonal sowie Schaustellerinnen und Schausteller, die durch andere geeignete Schutzmassnahmen, wie zweckmässige Abschrankungen, geschützt sind.
+
+## 4 Schlussbestimmungen
+
+### §
+
+9 Strafbarkeit
+
+<sup>1</sup> Die Strafbarkeit richtet sich nach dem Epidemienrecht des Bundes.
+
+### § 10 <a id="art-10"></a>
+
+6
+
+Änderungstabelle - nach Paragraf
+
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 13.10.2020 | 17.10.2020 | Erstfassung | K 2020 3305 \| G 2020- |
+
+<sup>074</sup> 7
+
+Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 13.10.2020 | 17.10.2020 | Erlass | Erstfassung | K 2020 3305 \| G 2020- |
+
+<sup>074</sup>
