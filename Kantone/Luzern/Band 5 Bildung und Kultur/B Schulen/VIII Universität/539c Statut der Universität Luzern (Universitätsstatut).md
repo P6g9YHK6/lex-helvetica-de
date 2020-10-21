@@ -4,7 +4,7 @@ nr: "539c"
 title: "Statut der Universität Luzern"
 short: "Universitätsstatut"
 link: "https://srl.lu.ch/app/de/texts_of_law/539c"
-version_date: "2020-08-01"
+version_date: "2020-10-22"
 type: "Anderes"
 adopted: "2023-12-13"
 in_force_since: "2005-10-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Statut der Universität Luzern
 
-vom 12.12.2001 (Stand 01.08.2020)
+vom 12.12.2001 (Stand 22.10.2020)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -146,8 +146,9 @@ beschliesst:
 Es bestehen folgende Zuständigkeiten:
 
 - a. Prorektorat Forschung: Forschungskommissionen, Forschungsförderung, Graduiertenakademie, Forschungsschwerpunkte,
-- b. Prorektorat Lehre und Internationale Beziehungen: Lehrkommission, Zentrum Lehre, Studiendienste, International Relations Office,
-- c. Prorektorat Universitätsentwicklung: Gleichstellungskommission und Chancengleichheit, Fundraising, Universitätsverein, Alumni-Organisationen.
+- b. Prorektorat Lehre und Internationale Beziehungen: Lehrkommission, Zentrum Lehre, Studiendienste, International Relations Office, Weiterbildungsakademie,
+- c. Prorektorat Universitätsentwicklung: Universitätsverein, Alumni-Organisation, Forschungsinformationssystem, Qualitätsmanagement, Universitätsarchiv,
+- d. Prorektorat Personal und Professuren: Personaldienst, Chancengleichheit, Gleichstellungskommission.
 
 <sup>6</sup> Die Rektorin oder der Rektor regelt ihre beziehungsweise seine Stellvertretung.
 
@@ -808,3 +809,6 @@ G 2002 65
 | 25.03.2020 | 01.04.2020 | § 25a Abs. 4 | eingefügt | G 2020-023 |
 | 06.07.2020 | 01.08.2020 | § 10 Abs. 2 | geändert | G 2020-062 |
 | 06.07.2020 | 01.08.2020 | § 14 Abs. 3 | geändert | G 2020-062 |
+| 22.10.2020 | 22.10.2020 | § 12 Abs. 5, b. | geändert | G 2020-081 |
+| 22.10.2020 | 22.10.2020 | § 12 Abs. 5, c. | geändert | G 2020-081 |
+| 22.10.2020 | 22.10.2020 | § 12 Abs. 5, d. | eingefügt | G 2020-081 |
