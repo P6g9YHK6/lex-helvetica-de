@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,5 +19,4 @@
 | [410.500](410.500%20Ordnung%20f%C3%BCr%20den%20Religionsunterricht.md) | Ordnung für den Religionsunterricht |  | 2003-08-11 | 2012-08-13 |
 | [410.600](410.600%20Verordnung%20betreffend%20Verwaltung%20und%20Verwendung%20des%20Schulfonds%20der%20Primarschule%20Kleinbasel.md) | Verordnung betreffend Verwaltung und Verwendung des Schulfonds der Primarschule Kleinbasel |  | 2001-09-09 | 2011-08-15 |
 | [410.700](410.700%20Verordnung%20%C3%BCber%20die%20Beurteilung%20und%20die%20Schullaufbahnentscheide%E2%80%A6%20%28Schullaufbahnverordnung%2C%20SLV%29.md) | Verordnung über die Beurteilung und die Schullaufbahnentscheide der Schülerinnen und Schüler der Volksschule und der weiterführenden Schulen | Schullaufbahnverordnung, SLV | 2013-08-12 | 2019-08-12 ([BS RS-BS45-0000000067](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/706/pdf_file)) |
-| [410.701](410.701%20Verordnung%20%C3%BCber%20die%20Beurteilung%20und%20die%20Schullaufbahnentscheide%E2%80%A6%20%28COVID-19-Schullaufbahnverordnung%29.md) | Verordnung über die Beurteilung und die Schullaufbahnentscheide der Schülerinnen und Schüler der Volksschule und der weiterführenden Schulen während der Corona-Pandemie | COVID-19-Schullaufbahnverordnung | 2020-03-16 | 2020-03-16 |
 | [410.910](410.910%20Verordnung%20%C3%BCber%20die%20ausw%C3%A4rtigen%20Schulanl%C3%A4sse%20der%20Schulen%E2%80%A6%20%28Verordnung%20ausw%C3%A4rtige%20Schulanl%C3%A4sse%29.md) | Verordnung über die auswärtigen Schulanlässe der Schulen des Kantons Basel-Stadt | Verordnung auswärtige Schulanlässe | 2014-08-18 | 2014-08-18 |
