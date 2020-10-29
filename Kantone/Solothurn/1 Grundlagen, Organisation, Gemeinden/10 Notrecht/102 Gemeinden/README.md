@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [102.1](102.1%20Verordnung%20zur%20Sicherstellung%20der%20Handlungsf%C3%A4higkeit%20der%20Gemeinden%20aufgrund%E2%80%A6%20%28COVID-19%2C%20CorGeV%29.md) | Verordnung zur Sicherstellung der Handlungsfähigkeit der Gemeinden aufgrund der Massnahmen zur Bekämpfung des Coronavirus (COVID-19) | CorGeV | 2020-03-24 | 2020-07-01 |
+| [102.2](102.2%20Verordnung%202%20zur%20Sicherstellung%20der%20Handlungsf%C3%A4higkeit%20der%20Gemeinden%20aufgrund%20der%20Massnahmen%E2%80%A6%20%28CorGeV%202%29.md) | Verordnung 2 zur Sicherstellung der Handlungsfähigkeit der Gemeinden aufgrund der Massnahmen zur Bekämpfung des Coronavirus | CorGeV 2 | 2020-10-30 | 2020-10-30 |
