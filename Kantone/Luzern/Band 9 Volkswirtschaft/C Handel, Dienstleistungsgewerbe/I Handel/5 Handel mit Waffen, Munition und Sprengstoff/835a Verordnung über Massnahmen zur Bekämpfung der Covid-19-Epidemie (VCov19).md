@@ -4,7 +4,7 @@ nr: "835a"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 short: "VCov19"
 link: "https://www.lexfind.ch/fe/de/tol/33004"
-version_date: "2020-10-24"
+version_date: "2020-10-31"
 type: "Verordnung"
 in_force_since: "2020-10-17"
 source_format: "pdf"
@@ -12,17 +12,17 @@ source_format: "pdf"
 
 # Nr. 835a Verordnung über Massnahmen zur Bekämpfung der Covid-19- Epidemie (VCov19)
 
-## vom 13. Oktober 2020 (Stand 24. Oktober 2020)
+## vom 13. Oktober 2020 (Stand 31. Oktober 2020)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012[^vom_13_oktober_2020_stand_24_oktober_202-1], Artikel 8 der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^vom_13_oktober_2020_stand_24_oktober_202-2] und § 54 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^vom_13_oktober_2020_stand_24_oktober_202-3], auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012[^vom_13_oktober_2020_stand_31_oktober_202-1], Artikel 8 der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^vom_13_oktober_2020_stand_31_oktober_202-2] und § 54 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^vom_13_oktober_2020_stand_31_oktober_202-3], auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_13_oktober_2020_stand_24_oktober_202-1]: SR 818.101
-[^vom_13_oktober_2020_stand_24_oktober_202-2]: SR 818.101.26
-[^vom_13_oktober_2020_stand_24_oktober_202-3]: SRL Nr. 800 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. K 2020 3305 | G 2020-074 
+[^vom_13_oktober_2020_stand_31_oktober_202-1]: SR 818.101
+[^vom_13_oktober_2020_stand_31_oktober_202-2]: SR 818.101.26
+[^vom_13_oktober_2020_stand_31_oktober_202-3]: SRL Nr. 800 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. K 2020 3305 | G 2020-074 
 
 ## 1 Gegenstand und Zweck
 
@@ -40,23 +40,19 @@ beschliesst:
 
 <sup>1</sup> Erotik- und Sexbetriebe sind für das Publikum geschlossen.
 
-### §
-
-2b * Restaurationsbetriebe
-
-<sup>1</sup> Restaurationsbetriebe, einschliesslich Bar- und Clubbetriebe, Diskotheken und Tanzlokale, sind zwischen 23 Uhr und 6 Uhr für das Publikum zu schliessen.
+### § 2b * … <a id="art-2b"></a>
 
 ### 3
 
 #### § 3 <a id="art-3"></a>
 
-<sup>5</sup> Die Absätze 2–4 gelten sinngemäss auch für das Personal der Betriebe.
-
 #### §
 
-3a * Spitäler und Alters- und Pflegeheime
+3a * Spitäler, Alters- und Pflegeheime und Kurhäuser *
 
-<sup>1</sup> In Spitälern und Alters- und Pflegeheimen, einschliesslich Kurhäusern, gilt ein Besuchsverbot. Die Leitung der Einrichtung entscheidet über Ausnahmen in Härtefällen, insbesondere um den Besuch bei Personen am Ende ihres Lebens zu ermöglichen.
+<sup>1</sup> In Spitälern, Alters- und Pflegeheimen und Kurhäusern ist pro Tag und Patient und Patientin, Bewohner und Bewohnerin oder Gast der Besuch von maximal zwei engsten Verwandten oder engsten Bezugspersonen zulässig. Die Leitung der Einrichtung kann weiter gehende Einschränkungen des Besuchsrechts vorsehen, wenn es die Lage erfordert, oder in Ausnahmefällen zusätzliche Besucherinnen und Besucher bewilligen, insbesondere bei einer Verschlechterung des gesundheitlichen Zustandes, bei psychischen Krisen und bei palliativen Situationen. *
+
+<sup>2</sup> Die Leitung der Einrichtung regelt die Einzelheiten unter Berücksichtigung des massgebenden Schutzkonzeptes. *
 
 #### § 4 * … <a id="art-4"></a>
 
@@ -76,31 +72,17 @@ beschliesst:
 
 [^x-1]: SR 818.101.26
 
-### § 5a * <a id="art-5a"></a>
+### § 5a * … <a id="art-5a"></a>
+
+### § 5b * <a id="art-5b"></a>
 
 4
-
-d. die aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können; das Vorliegen medizinischer Gründe ist mit einem ärztlichen Attest zu belegen.
-
-<sup>3</sup> Die Pflicht zum Tragen einer Gesichtsmaske nach Absatz 1 ändert nichts an den übrigen Massnahmen, die in den Schutzkonzepten der Betreiberinnen und Betreiber der Einrichtungen und Betriebe vorgesehen sind. Namentlich ist der erforderliche Abstand auch beim Tragen einer Maske nach Möglichkeit einzuhalten.
-
-### §
-
-5b * Personentransporte im Individualverkehr
-
-<sup>1</sup> In geschlossenen Privat- und Transportfahrzeugen gilt eine Maskenpflicht, wenn Personen transportiert werden, die nicht im gleichen Haushalt leben.
 
 ### § 6 * … <a id="art-6"></a>
 
 ### § 7 * … <a id="art-7"></a>
 
-### §
-
-8 Wochen-, Monats- und Jahrmärkte
-
-<sup>1</sup> An Wochen-, Monats- und Jahrmärkten gilt eine Maskenpflicht.
-
-<sup>2</sup> Von der Maskenpflicht sind ausgenommen: a. Kinder vor ihrem zwölften Geburtstag, b. Personen, die aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können; das Vorliegen medizinischer Gründe ist mit einem ärztlichen Attest zu belegen, c. das Verkaufspersonal sowie Schaustellerinnen und Schausteller, die durch andere geeignete Schutzmassnahmen, wie zweckmässige Abschrankungen, geschützt sind.
+### § 8 * … <a id="art-8"></a>
 
 ## 4 Schlussbestimmungen
 
@@ -132,10 +114,21 @@ d. die aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske 
 
 ### § 2b <sup>23.10.2020</sup> <sup>24.10.2020</sup> <sup>eingefügt</sup> <sup>G 2020-076</sup> <a id="art-2b"></a>
 
+### § 2b <sup>29.10.2020</sup> <sup>31.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-080</sup> <a id="art-2b"></a>
+
+### § 3 <sup>29.10.2020</sup> <sup>31.10.2020</sup> <sup>Titel geändert</sup> <sup>G 2020-080</sup> <a id="art-3"></a>
+
 | § 3 Abs. 1 | 20.10.2020 | 21.10.2020 | geändert | G 2020-075 |
 |---|---|---|---|---|
+| § 3 Abs. 1 | 29.10.2020 | 31.10.2020 | geändert | G 2020-080 |
 
 ### § 3a <sup>23.10.2020</sup> <sup>24.10.2020</sup> <sup>eingefügt</sup> <sup>G 2020-076</sup> <a id="art-3a"></a>
+
+### § 3a <sup>29.10.2020</sup> <sup>31.10.2020</sup> <sup>Titel geändert</sup> <sup>G 2020-080</sup> <a id="art-3a"></a>
+
+| § 3a Abs. 1 | 29.10.2020 | 31.10.2020 | geändert | G 2020-080 |
+|---|---|---|---|---|
+| § 3a Abs. 2 | 29.10.2020 | 31.10.2020 | eingefügt | G 2020-080 |
 
 ### § 4 <sup>20.10.2020</sup> <sup>21.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-075</sup> <a id="art-4"></a>
 
@@ -149,14 +142,19 @@ d. die aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske 
 
 ### § 5a <sup>23.10.2020</sup> <sup>24.10.2020</sup> <sup>eingefügt</sup> <sup>G 2020-076</sup> <a id="art-5a"></a>
 
+### § 5a <sup>29.10.2020</sup> <sup>31.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-080</sup> <a id="art-5a"></a>
+
 ### § 5b <sup>23.10.2020</sup> <sup>24.10.2020</sup> <sup>eingefügt</sup> <sup>G 2020-076</sup> <a id="art-5b"></a>
 
 ### § 6 <sup>20.10.2020</sup> <sup>21.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-075</sup> <a id="art-6"></a>
 
 ### § 7 <sup>20.10.2020</sup> <sup>21.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-075</sup> <a id="art-7"></a>
 
+### § 8 <sup>29.10.2020</sup> <sup>31.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-080</sup> <a id="art-8"></a>
+
 | § 10 Abs. 2 | 23.10.2020 | 24.10.2020 | eingefügt | G 2020-076 |
 |---|---|---|---|---|
+| § 10 Abs. 2 | 29.10.2020 | 31.10.2020 | aufgehoben | G 2020-080 |
 
 6
 
@@ -187,3 +185,12 @@ d. die aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske 
 | 23.10.2020 | 24.10.2020 | § 5a | eingefügt | G 2020-076 |
 | 23.10.2020 | 24.10.2020 | § 5b | eingefügt | G 2020-076 |
 | 23.10.2020 | 24.10.2020 | § 10 Abs. 2 | eingefügt | G 2020-076 |
+| 29.10.2020 | 31.10.2020 | § 2b | aufgehoben | G 2020-080 |
+| 29.10.2020 | 31.10.2020 | § 3 | Titel geändert | G 2020-080 |
+| 29.10.2020 | 31.10.2020 | § 3 Abs. 1 | geändert | G 2020-080 |
+| 29.10.2020 | 31.10.2020 | § 3a | Titel geändert | G 2020-080 |
+| 29.10.2020 | 31.10.2020 | § 3a Abs. 1 | geändert | G 2020-080 |
+| 29.10.2020 | 31.10.2020 | § 3a Abs. 2 | eingefügt | G 2020-080 |
+| 29.10.2020 | 31.10.2020 | § 5a | aufgehoben | G 2020-080 |
+| 29.10.2020 | 31.10.2020 | § 8 | aufgehoben | G 2020-080 |
+| 29.10.2020 | 31.10.2020 | § 10 Abs. 2 | aufgehoben | G 2020-080 |
