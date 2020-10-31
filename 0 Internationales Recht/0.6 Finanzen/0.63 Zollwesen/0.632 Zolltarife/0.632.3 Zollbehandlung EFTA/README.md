@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 58](https://img.shields.io/badge/Erlasse-58-A3261F)
+![Erlasse: 59](https://img.shields.io/badge/Erlasse-59-A3261F)
 
 ## Erlasse
 
@@ -28,6 +28,7 @@
 | [0.632.312.851](0.632.312.851%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20den%20zentralamerikanischen%20Staaten%20%282013%29.md) | Freihandelsabkommen vom 24. Juni 2013 zwischen den EFTA-Staaten und den zentralamerikanischen Staaten (mit Anhängen) |  | 2014-08-29 | 2014-08-29 ([AS 2014 2533](https://fedlex.data.admin.ch/eli/oc/2014/451)) |
 | [0.632.313.211](0.632.313.211%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20der%20Arabischen%20Republik%20%C3%84gypten%20%282007%29.md) | Freihandelsabkommen vom 27. Januar 2007 zwischen den EFTA-Staaten und der Arabischen Republik Ägypten (mit Anhängen und Prot.) |  | 2007-08-01 | 2014-08-01 ([AS 2008 5255](https://fedlex.data.admin.ch/eli/oc/2008/737)) |
 | [0.632.313.211.1](0.632.313.211.1%20Vereinbarung%20mit%20%C3%84gypten%20%C3%BCber%20den%20Handel%20mit%20landwirtschaftlichen%20Erzeugnissen%20%282007%29.md) | Vereinbarung vom 27. Januar 2007 zwischen der Schweiz und Ägypten über den Handel mit landwirtschaftlichen Erzeugnissen (mit Anhängen) |  | 2007-08-01 | 2007-08-01 ([AS 2007 4579](https://fedlex.data.admin.ch/eli/oc/2007/645)) |
+| [0.632.313.271](0.632.313.271%20Umfassendes%20Wirtschaftspartnerschaftsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20Ecuador%20%282018%29.md) | Umfassendes Wirtschaftspartnerschaftsabkommen vom 25. Juni 2018 zwischen den EFTA-Staaten und Ecuador (mit Anhängen) |  | 2020-11-01 | 2020-11-01 ([AS 2020 4395](https://fedlex.data.admin.ch/eli/oc/2020/783)) |
 | [0.632.313.601](0.632.313.601%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20Georgien%20%282016%29.md) | Freihandelsabkommen vom 27. Juni 2016 zwischen den EFTA-Staaten und Georgien (mit Anhängen) |  | 2018-05-01 | 2018-05-01 ([AS 2018 1587](https://fedlex.data.admin.ch/eli/oc/2018/239)) |
 | [0.632.314.161](0.632.314.161%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20Hongkong%2C%20China%20%282011%29.md) | Freihandelsabkommen vom 21. Juni 2011 zwischen den EFTA-Staaten und Hongkong, China (mit Anhängen) |  | 2012-10-01 | 2017-10-31 ([AS 2021 448](https://fedlex.data.admin.ch/eli/oc/2021/448)) |
 | [0.632.314.161.1](0.632.314.161.1%20Landwirtschaftsabkommen%20mit%20Hongkong%2C%20China%20%282011%29.md) | Landwirtschaftsabkommen vom 21. Juni 2011 zwischen der Schweizerischen Eidgenossenschaft und Hongkong, China (mit Anhängen) |  | 2012-10-01 | 2012-10-01 ([AS 2012 5189](https://fedlex.data.admin.ch/eli/oc/2012/596)) |
