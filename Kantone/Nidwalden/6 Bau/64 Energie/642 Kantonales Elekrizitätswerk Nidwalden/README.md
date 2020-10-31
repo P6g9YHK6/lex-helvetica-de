@@ -15,7 +15,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [642.1](642.1%20Gesetz%20%C3%BCber%20das%20Kantonale%20Elektrizit%C3%A4tswerk%20Nidwalden%20%28Elektrizit%C3%A4tswerkgesetz%2C%20EWNG%29.md) | Gesetz über das Kantonale Elektrizitätswerk Nidwalden | Elektrizitätswerkgesetz, EWNG | 2004-07-01 | 2014-01-01 |
+| [642.1](642.1%20Gesetz%20%C3%BCber%20das%20Kantonale%20Elektrizit%C3%A4tswerk%20Nidwalden%20%28Elektrizit%C3%A4tswerkgesetz%2C%20EWNG%29.md) | Gesetz über das Kantonale Elektrizitätswerk Nidwalden | Elektrizitätswerkgesetz, EWNG | 2004-07-01 | 2020-11-01 |
 | [642.12](642.12%20Reglement%20%C3%BCber%20die%20allgemeinen%20Bedingungen%20f%C3%BCr%20die%20Netznutzung%20und%20die%20Lieferung%20elektrischer%E2%80%A6.md) | Reglement über die allgemeinen Bedingungen für die Netznutzung und die Lieferung elektrischer Energie |  | 1986-04-01 | 2015-01-01 |
 | [642.121](642.121%20Reglement%20f%C3%BCr%20Anschl%C3%BCsse%20an%20das%20Verteilnetz%20des%20EWN.md) | Reglement für Anschlüsse an das Verteilnetz des EWN |  | 1995-01-01 | 2015-01-01 |
 | [642.123](642.123%20Bestimmungen%20f%C3%BCr%20den%20Anschluss%20von%20elektrischen%20Raumheizungen%20im%20Versorgungsgebiet%20des%20EWN.md) | Bestimmungen für den Anschluss von elektrischen Raumheizungen im Versorgungsgebiet des EWN |  | 1999-01-01 | 1999-01-01 |
