@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [224.11](224.11%20Dekret%20%C3%BCber%20die%20Organisation%20des%20Handelsregisters.md) | Dekret über die Organisation des Handelsregisters |  | 1997-01-01 | 2007-09-01 |
+| [224.11](224.11%20Dekret%20%C3%BCber%20die%20Organisation%20des%20Handelsregisters.md) | Dekret über die Organisation des Handelsregisters |  | 1997-01-01 | 2020-11-01 ([BE 20-088](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3685/pdf_file)) |
