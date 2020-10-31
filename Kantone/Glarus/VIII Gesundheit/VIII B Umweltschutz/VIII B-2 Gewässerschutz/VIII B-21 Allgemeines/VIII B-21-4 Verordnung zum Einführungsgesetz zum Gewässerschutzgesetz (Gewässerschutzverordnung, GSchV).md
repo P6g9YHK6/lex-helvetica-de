@@ -4,7 +4,7 @@ nr: "VIII B/21/4"
 title: "Verordnung zum Einführungsgesetz zum Gewässerschutzgesetz"
 short: "Gewässerschutzverordnung, GSchV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-B.21.4"
-version_date: "2016-07-01"
+version_date: "2020-11-01"
 type: "Verordnung"
 adopted: "1995-12-20"
 in_force_since: "2003-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gewässerschutzverordnung, GSchV)
 
-Vom 20.12.1995 (Stand 01.07.2016)
+Vom 20.12.1995 (Stand 01.11.2020)
 
 Der Landrat,
 
@@ -31,11 +31,11 @@ verordnet:
 
 <sup>1</sup> Die Gemeinden sind verantwortlich für den Bau, den Betrieb und den Unterhalt der öffentlichen Abwasseranlagen.
 
-<sup>2</sup> Die zuständige kantonale Verwaltungsbehörde hat die Aufsicht über die öffentlichen Abwasserreinigungsanlagen und kontrolliert die Funktionstüchtigkeit privater Abwasserreinigungs- und -vorbehandlungsanlagen.
+<sup>2</sup> Die zuständige kantonale Verwaltungsbehörde hat die Aufsicht über die öffentlichen Abwasserreinigungsanlagen gemäss Artikel 7 Absatz 1 des Gesetzes und kontrolliert ihre Funktionstüchtigkeit.
 
-<sup>3</sup> Nach der Erstellung von Abwasseranlagen muss durch die zuständige kantonale Verwaltungsbehörde, in Koordination mit der Bauherrschaft, eine technische Abnahme durchgeführt werden.
+<sup>3</sup> Die zuständige Bewilligungsbehörde nimmt die Abwasseranlage nach ihrer Erstellung technisch ab.
 
-<sup>4</sup> Für spezielle technische Untersuchungen der Abwasseranlagen kann die zuständige kantonale Verwaltungsbehörde Fachleute beiziehen.
+<sup>4</sup> Für Aufsicht und Kontrollen können die zuständigen Behörden externe Fachleute beiziehen.
 
 ### Art. 2 Information und Beratung <a id="art-2"></a>
 
@@ -45,11 +45,9 @@ verordnet:
 
 ### Art. 3 Vorschriften und Richtlinien <a id="art-3"></a>
 
-<sup>1</sup> Der Regierungsrat erlässt die für den Bau, die Änderung, die Revision und die Sanierung von Tankanlagen und Umschlagplätzen notwendigen Vorschriften.
+<sup>1–2</sup> …
 
-<sup>2</sup> Das zuständige Departement erlässt Richtlinien über die Versickerung von nicht verschmutztem Abwasser, die Erstellung von generellen Entwässerungsplänen (GEP) und die Entsorgung von häuslichem Abwasser in Landwirtschaftsbetrieben.
-
-<sup>3</sup> Es kann als Vollzugshilfe zu weiteren Sachbereichen Richtlinien erarbeiten.
+<sup>3</sup> Das zuständige Departement kann neben den gesetzlich genannten Richtlinien weitere Richtlinien als Vollzugshilfen erarbeiten.
 
 ## 2. Reinhaltung der Gewässer
 
@@ -57,9 +55,21 @@ verordnet:
 
 <sup>1</sup> Liegenschaften, für die ein Anschluss an die Kanalisation zweckmässig und zumutbar ist, müssen spätestens bis zwei Jahre nach der Inbetriebnahme der Kanalisation bzw. der Abwasserreinigungsanlage angeschlossen werden. In begründeten Fällen können die Gemeinden mit Bewilligung der zuständigen kantonalen Verwaltungsbehörde die Frist zum Anschliessen verlängern.
 
+<sup>1a</sup> In der Anschlussbewilligung legt die Gemeinde die Anschlussstelle, die Leitungsführung und deren minimale Dimensionierung fest.
+
 <sup>2</sup> Die Gemeinden führen ein Verzeichnis der nicht an die zentralen Abwasserreinigungsanlagen angeschlossenen Liegenschaften.
 
 <sup>3</sup> Im Kataster- und Übersichtsplan nach Artikel 6 Absatz 4 des Gesetzes müssen alle Versickerungsanlagen von Industrie- und Gewerbebauten sowie die zentralen Versickerungsanlagen der übrigen Bauten enthalten sein.
+
+<sup>4</sup> Die Gemeinden prüfen die Einhaltung von Schutzmassnahmen und Nutzungsbeschränkungen in Grundwasserschutzzonen.
+
+<sup>5</sup> Die Gemeinden kontrollieren periodisch ihre Abwasseranlagen. Sie können auch private Abwasserleitungen kontrollieren. Werden Mängel festgestellt, ordnen die Gemeinden deren Behebung an.
+
+### Art. 4a Massnahmen des Kantons <a id="art-4a"></a>
+
+<sup>1</sup> Die zuständige Verwaltungsbehörde schreibt die notwendige Kapazität von Lagereinrichtungen für Hofdünger vor und kontrolliert diese.
+
+<sup>2</sup> Die zuständige Verwaltungsbehörde bewilligt die Erstellung und Änderung kommunaler Kläranlagen inklusive Nebenanlagen wie Regenbecken.
 
 ### Art. 5 Verfahrenskoordination <a id="art-5"></a>
 
@@ -103,23 +113,7 @@ verordnet:
 - b. der verbrauchten Frischwassermenge;
 - c. der frachtmässigen Belastung.
 
-### Art. 10 Kantonsbeiträge <a id="art-10"></a>
-
-<sup>1</sup> …
-
-<sup>2</sup> Als subventionsberechtigte Anlagen im Sinne von Artikel 18 Absatz 2 des Gesetzes gelten öffentliche Kanalisationsleitungen. Eine deutliche Verbesserung bezüglich des Gewässerschutzes ist namentlich zu erwarten, wenn die Qualität im Vorfluter bzw. im Grundwasser deutlich verbessert wird. Ein spezielles öffentliches Interesse besteht, wenn an der Anlage das Abwasser von mindestens 30 Einwohnergleichwerten angeschlossen ist.
-
-<sup>3</sup> Die nach dem Finanzhaushaltgesetz[^art_10-1] zuständige Behörde legt im Einzelfall den Beitragssatz fest. Sie berücksichtigt dabei die finanzielle Leistungsfähigkeit der betroffenen Gemeinden und die Verbesserung bezüglich des Gewässerschutzes.
-
-[^art_10-1]: GS [VI A/1/2](https://gesetze.gl.ch/data/VI-A.1.2/de)
-
-### Art. 11 Beitragsgesuche, Abrechnung <a id="art-11"></a>
-
-<sup>1</sup> Gesuche um Zusicherung von Kantonsbeiträgen für Anlagen gemäss Artikel 10 sind mit allen notwendigen Unterlagen, wie Ausführungsprojekt, Kostenvoranschlag usw., beim zuständigen Departement einzureichen. Bevor eine Zusicherung vorliegt, dürfen keine Aufträge erteilt werden.
-
-<sup>2</sup> Die Auszahlung der Kantonsbeiträge erfolgt im Rahmen des Voranschlages aufgrund der durch das zuständige Departement genehmigten Abrechnung und nach erfolgter technischer Abnahme gemäss Artikel 1 Absatz 3.
-
-### Art. 12–13 … <a id="art-12"></a> <a id="art-13"></a>
+### Art. 10–13 … <a id="art-10"></a> <a id="art-11"></a> <a id="art-12"></a> <a id="art-13"></a>
 
 ## 4. Wasserentnahmen
 
@@ -127,21 +121,31 @@ verordnet:
 
 <sup>1</sup> Wenn eine Wasserentnahme aus einem Oberflächengewässer gemäss Artikel 13 des Gesetzes dem Gemeingebrauch dient, bedarf es dazu keiner Bewilligung.
 
+<sup>2</sup> Die Entnahme von Wasser aus einem Oberflächengewässer durch die Feuerwehren richtet sich nach einer Richtlinie des zuständigen Departements. Sie bedarf keiner Bewilligung.
+
 ### Art. 15 Gebühren für die Bewilligung von Wasserentnahmen und Erdsonden <a id="art-15"></a>
 
-<sup>1</sup> Für Wasserentnahmen gemäss Artikel 13 Absatz 1 des Gesetzes zur Gewinnung von elektrischer Energie aus Oberflächengewässern ist dem Kanton eine einmalige Gebühr von 20 Franken pro Brutto-kW zu entrichten.
+<sup>1</sup> Für Wasserentnahmen zur Gewinnung von elektrischer Energie aus Oberflächengewässern gemäss Artikel 13 Absatz 1 des Gesetzes richtet sich die Gebührenpflicht nach der Energiegesetzgebung.
 
-<sup>2</sup> Für die Bewilligung von Erdsonden gemäss Artikel 14 Absatz 1 des Gesetzes ist dem Kanton eine einmalige Gebühr von 50 Franken pro kW-Leistung am Verdampfer zu entrichten.
+<sup>2</sup> Für die Bewilligung von Erdsonden gemäss Artikel 14 Absatz 1 des Gesetzes ist dem Kanton eine einmalige Gebühr von 50 Franken pro Kilowatt-Leistung am Verdampfer zu entrichten.
 
-<sup>3</sup> Für andere Wasserentnahmen gemäss Artikel 13 Absatz 1 des Gesetzes ist dem Kanton eine einmalige Gebühr von 15 Franken pro Minutenliter zu entrichten.
+<sup>3</sup> Für andere Wasserentnahmen gemäss Artikel 13 Absätze 1 und 3 des Gesetzes ist dem Kanton für jede Bewilligungsperiode eine Gebühr von 15 Franken pro Minutenliter zu entrichten.
 
-<sup>4</sup> Für Anlagen zur Gewinnung von Energie mit einer elektrischen Leistung von mehr als 200 kW oder einer thermischen Leistung von mehr als 1000 kW richten sich die Gebühren nach der Energiegesetzgebung.
+<sup>4</sup> …
 
 ## 5. Schlussbestimmungen
 
-### Art. 16 Vollzug der Verordnung über die Sicherstellung der Wasserversorgung in Notzeiten <a id="art-16"></a>
+### Art. 16 Vollzug der Verordnung über die Sicherstellung der Trinkwasserversorgung in schweren Mangellagen[^5_schlussbestimmungen-1] <a id="art-16"></a>
 
-<sup>1</sup> Für den Vollzug der eidgenössischen Verordnung über die Sicherstellung der Wasserversorgung in Notzeiten ist das zuständige Departement verantwortlich.
+<sup>1</sup> Die zuständige Verwaltungsbehörde:
+
+- a. genehmigt die Konzepte für die Massnahmen zur Sicherstellung der Trinkwasserversorgung in Notlagen;
+- b. legt die Fristen für den Vollzug der Massnahmen fest;
+- c. regelt die Zusammenarbeit der Betreiber von Wasserversorgungsanlagen eines Versorgungsgebiets.
+
+<sup>2</sup> Die für die Lebensmittelkontrolle zuständige Behörde sorgt dafür, dass in Mangellagen die Untersuchungen der Trinkwasserqualität kurzfristig intensiviert werden.
+
+[^5_schlussbestimmungen-1]: SR 531.32
 
 ### Art. 17 Aufhebung bisherigen Rechts <a id="art-17"></a>
 
@@ -189,3 +193,26 @@ SBE VI/2 197
 | 29.06.2016 | 01.07.2016 | Erlasstitel | geändert | SBE 2016 19 |
 | 29.06.2016 | 01.07.2016 | Art. 15 Abs. 2 | geändert | SBE 2016 19 |
 | 29.06.2016 | 01.07.2016 | Art. 15 Abs. 3 | geändert | SBE 2016 19 |
+| 21.10.2020 | 01.11.2020 | Art. 1 Abs. 2 | geändert | SBE 2020 32 |
+| 21.10.2020 | 01.11.2020 | Art. 1 Abs. 3 | geändert | SBE 2020 32 |
+| 21.10.2020 | 01.11.2020 | Art. 1 Abs. 4 | geändert | SBE 2020 32 |
+| 21.10.2020 | 01.11.2020 | Art. 3 Abs. 1 | aufgehoben | SBE 2020 32 |
+| 21.10.2020 | 01.11.2020 | Art. 3 Abs. 2 | aufgehoben | SBE 2020 32 |
+| 21.10.2020 | 01.11.2020 | Art. 3 Abs. 3 | geändert | SBE 2020 32 |
+| 21.10.2020 | 01.11.2020 | Art. 4 Abs. 1a | eingefügt | SBE 2020 32 |
+| 21.10.2020 | 01.11.2020 | Art. 4 Abs. 4 | eingefügt | SBE 2020 32 |
+| 21.10.2020 | 01.11.2020 | Art. 4 Abs. 5 | eingefügt | SBE 2020 32 |
+| 21.10.2020 | 01.11.2020 | Art. 4a | eingefügt | SBE 2020 32 |
+| 21.10.2020 | 01.11.2020 | Art. 10 | aufgehoben | SBE 2020 32 |
+| 21.10.2020 | 01.11.2020 | Art. 11 | aufgehoben | SBE 2020 32 |
+| 21.10.2020 | 01.11.2020 | Art. 14 Abs. 2 | eingefügt | SBE 2020 32 |
+| 21.10.2020 | 01.11.2020 | Art. 15 Abs. 1 | geändert | SBE 2020 32 |
+| 21.10.2020 | 01.11.2020 | Art. 15 Abs. 2 | geändert | SBE 2020 32 |
+| 21.10.2020 | 01.11.2020 | Art. 15 Abs. 3 | geändert | SBE 2020 32 |
+| 21.10.2020 | 01.11.2020 | Art. 15 Abs. 4 | aufgehoben | SBE 2020 32 |
+| 21.10.2020 | 01.11.2020 | Art. 16 | Sachüberschrift geänd. | SBE 2020 32 |
+| 21.10.2020 | 01.11.2020 | Art. 16 Abs. 1 | geändert | SBE 2020 32 |
+| 21.10.2020 | 01.11.2020 | Art. 16 Abs. 1, a. | eingefügt | SBE 2020 32 |
+| 21.10.2020 | 01.11.2020 | Art. 16 Abs. 1, b. | eingefügt | SBE 2020 32 |
+| 21.10.2020 | 01.11.2020 | Art. 16 Abs. 1, c. | eingefügt | SBE 2020 32 |
+| 21.10.2020 | 01.11.2020 | Art. 16 Abs. 2 | eingefügt | SBE 2020 32 |
