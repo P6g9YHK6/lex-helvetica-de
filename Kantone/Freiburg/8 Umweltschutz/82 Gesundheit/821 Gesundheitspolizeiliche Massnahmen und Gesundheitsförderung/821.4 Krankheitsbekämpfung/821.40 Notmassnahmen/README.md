@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [821.40.22](821.40.22%20Verordnung%20%C3%BCber%20die%20Erkl%C3%A4rung%20der%20ausserordentlichen%20Lage%20auf%20kantonaler%20Ebene.md) | Verordnung über die Erklärung der ausserordentlichen Lage auf kantonaler Ebene |  | 2020-10-30 | 2020-10-30 |
 | [821.40.32](821.40.32%20Ausf%C3%BChrungsverordnung%20der%20Bundesverordnung%20%C3%BCber%20die%20Abfederung%20der%20wirtschaftlichen%20Auswirkungen%E2%80%A6.md) | Ausführungsverordnung der Bundesverordnung über die Abfederung der wirtschaftlichen Auswirkungen des Coronavirus (COVID-19) im Kultursektor |  | 2020-04-14 | 2020-09-11 |
 | [821.40.34](821.40.34%20Verordnung%20%C3%BCber%20die%20Unterst%C3%BCtzung%20des%20Schlosses%20Greyerz%20infolge%20des%20Coronavirus%20%28COVID-19%29.md) | Verordnung über die Unterstützung des Schlosses Greyerz infolge des Coronavirus (COVID-19) |  | 2020-05-25 | 2020-05-25 |
+| [821.40.35](821.40.35%20Verordnung%20%C3%BCber%20die%20Massnahmen%20des%20Wiederankurbelungsplans%20zur%20Bew%C3%A4ltigung%20der%20Auswirkungen%E2%80%A6.md) | Verordnung über die Massnahmen des Wiederankurbelungsplans zur Bewältigung der Auswirkungen der COVID-19-Epidemie im Zuständigkeitsbereich der Direktion für Bildung und kulturelle Angelegenheiten und der Sicherheits-, Justiz- und Sportdirektion |  | 2020-11-01 | 2020-11-01 |
 | [821.40.52](821.40.52%20Verordnung%20%C3%BCber%20eine%20zeitlich%20begrenzte%20%C3%84nderung%20bestimmter%20Fristen%20der%20Gesetzgebung%E2%80%A6.md) | Verordnung über eine zeitlich begrenzte Änderung bestimmter Fristen der Gesetzgebung über die Gemeinden |  | 2020-05-29 | 2020-09-11 |
 | [821.40.53](821.40.53%20Verordnung%20zur%20Unterst%C3%BCtzung%20der%20Wiederankurbelung%20des%20lokalen%20Handels.md) | Verordnung zur Unterstützung der Wiederankurbelung des lokalen Handels |  | 2020-06-03 | 2020-09-11 |
 | [821.40.61](821.40.61%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20infolge%20des%20Coronavirus%20%28WMV-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen infolge des Coronavirus | WMV-COVID-19 | 2020-03-13 | 2020-09-11 |
