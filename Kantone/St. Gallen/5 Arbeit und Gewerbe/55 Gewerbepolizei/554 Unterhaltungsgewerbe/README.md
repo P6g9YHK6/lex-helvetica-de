@@ -2,13 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [554.1](554.1%20Kinogesetz.md) | Kinogesetz |  | 2004-07-01 | 2008-03-01 |
-| [554.3](554.3%20Gesetz%20%C3%BCber%20Spielger%C3%A4te%20und%20Spiellokale%20%28GSS%29.md) | Gesetz über Spielgeräte und Spiellokale | GSS | 2004-07-01 | 2004-07-01 |
-| [554.30](554.30%20Verordnung%20%C3%BCber%20das%20Verbot%20von%20Geschicklichkeitsspielen.md) | Verordnung über das Verbot von Geschicklichkeitsspielen |  | 2019-01-01 | 2019-01-01 |
-| [554.31](554.31%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20Spielger%C3%A4te%20und%20Spiellokale.md) | Vollzugsverordnung zum Gesetz über Spielgeräte und Spiellokale |  | 2002-01-01 | 2002-01-01 |
