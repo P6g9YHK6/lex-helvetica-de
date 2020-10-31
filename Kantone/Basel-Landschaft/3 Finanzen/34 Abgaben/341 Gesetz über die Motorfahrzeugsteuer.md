@@ -3,7 +3,7 @@ canton: "BL"
 nr: "341"
 title: "Gesetz über die Motorfahrzeugsteuer"
 link: "https://bl.clex.ch/app/de/texts_of_law/341"
-version_date: "2014-01-01"
+version_date: "2020-11-01"
 type: "Gesetz"
 adopted: "2013-10-17"
 in_force_since: "1992-09-28"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Gesetz über die Motorfahrzeugsteuer
 
-Vom 17.10.2013 (Stand 01.01.2014)
+Vom 17.10.2013 (Stand 01.11.2020)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -193,13 +193,7 @@ beschliesst:[^preamble-2]
 - c. die Festsetzung der Gebühren für Motorfahrräder und Motorhandwagen;
 - d. die Festsetzung der Gebühren für den Vollzug der bundesrechtlichen Bestimmungen über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern.
 
-## § 19 Zeitlich befristete Anhebung der Motorfahrzeugsteuer zur Finanzierung der H2 zwischen Pratteln und Liestal <a id="art-19"></a>
-
-<sup>1</sup> Die Sätze der Motorfahrzeugsteuer gemäss den §§ 7, 8 und 13 dieses Gesetzes können zur Äufnung des Fonds zur Finanzierung des Baus der H2 Pratteln-Liestal gemäss § 1 des Gesetzes vom 18. Mai 2006[^art_19-1] über den unverzüglichen Bau der H2 zwischen Pratteln und Liestal bis Ende 2016 um 25 % angehoben werden.
-
-<sup>2</sup> Von der Anhebung der Motorfahrzeugsteuersätze gemäss Abs. 1 ausgenommen sind alle Motorfahrzeuge, die der leistungsabhängigen Schwerverkehrsabgabe des Bundes unterliegen.
-
-[^art_19-1]: [SGS 439](https://bl.clex.ch/data/439/de/art1)
+## § 19 … <a id="art-19"></a>
 
 ## § 20 Übergangsbestimmungen <a id="art-20"></a>
 
@@ -240,10 +234,12 @@ Fundstelle: GS 2014.003
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/7008)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/7015)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 17.10.2013 | 01.01.2014 | Erlass | Erstfassung | GS 2014.003 |
+| 11.06.2020 | 01.11.2020 | § 19 | aufgehoben | GS 2020.077 |
+| 11.06.2020 | 01.11.2020 | Anhang 1 | Name und Inhalt geändert | GS 2020.077 |
