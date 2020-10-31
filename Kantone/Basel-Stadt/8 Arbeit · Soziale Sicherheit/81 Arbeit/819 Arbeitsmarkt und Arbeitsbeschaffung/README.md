@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [819.850](819.850%20Reglement%20betreffend%20Gew%C3%A4hrung%20von%20B%C3%BCrgschaften.md) | Reglement betreffend Gewährung von Bürgschaften |  | 1976-03-02 | 1976-03-02 |
 | [819.870](819.870%20Verordnung%20betreffend%20Gew%C3%A4hrung%20von%20B%C3%BCrgschaften%20im%20Zusammenhang%E2%80%A6%20%28COVID-19%20B%C3%BCrgschaftsverordnung%29.md) | Verordnung betreffend Gewährung von Bürgschaften im Zusammenhang mit dem COVID-19-Virus | COVID-19 Bürgschaftsverordnung | 2020-03-25 | 2020-03-25 ([BS RS-BS45-0000000194](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/844/pdf_file)) |
 | [819.876](819.876%20Dringlicher%20Grossratsbeschluss%20zur%20Ausrichtung%20von%20kantonalen%20Beitr%C3%A4gen%20an%20Gesch%C3%A4ftsunkosten%E2%80%A6.md) | Dringlicher Grossratsbeschluss zur Ausrichtung von kantonalen Beiträgen an Geschäftsunkosten für Härtefälle zur Unterstützung für baselstädtische Unternehmen im Zusammenhang mit dem Coronavirus | COVID-19-GRB-Geschäftsunkosten-Härtefallunterstützung | 2020-06-28 | 2020-06-28 |
+| [819.879](819.879%20Verordnung%20betreffend%20Unterst%C3%BCtzungsprogramm%20insbesondere%20f%C3%BCr%20Hotellerie%20und%20Gastronomie.md) | Verordnung betreffend Unterstützungsprogramm insbesondere für Hotellerie und Gastronomie | COVID-19-Verordnung Unterstützung Hotellerie Gastronomie | 2020-11-01 | 2020-11-01 ([BS RS-BS45-0000000310](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/953/pdf_file)) |
