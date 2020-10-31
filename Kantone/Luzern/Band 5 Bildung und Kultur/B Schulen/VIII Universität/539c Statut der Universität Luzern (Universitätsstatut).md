@@ -4,7 +4,7 @@ nr: "539c"
 title: "Statut der Universität Luzern"
 short: "Universitätsstatut"
 link: "https://srl.lu.ch/app/de/texts_of_law/539c"
-version_date: "2020-10-22"
+version_date: "2020-11-01"
 type: "Anderes"
 adopted: "2023-12-13"
 in_force_since: "2005-10-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Statut der Universität Luzern
 
-vom 12.12.2001 (Stand 22.10.2020)
+vom 12.12.2001 (Stand 01.11.2020)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -340,6 +340,26 @@ Es bestehen folgende Zuständigkeiten:
 - d. die Erstellung des Budgets des Instituts zuhanden der Dekanin oder des Dekans.
 
 <sup>3</sup> …
+
+##### § 21a Extern getragene Institute an der Universität Luzern (An-Institute) <a id="art-21a"></a>
+
+<sup>1</sup> Der Universitätsrat kann auf Antrag des Senats ein im Wissenschaftsbereich tätiges Institut einer universitätsexternen Trägerschaft als «Institut an der Universität Luzern» anerkennen.
+
+<sup>2</sup> In einer Kooperationsvereinbarung regeln die Universität und die Trägerschaft insbesondere
+
+- a. die Fakultät, der das Institut zugeordnet ist,
+- b. die mit der Anerkennung verbundenen Rechte und Pflichten,
+- c. die Leistungen in Forschung und Lehre, die dem Institut übertragen werden,
+- d. das Reglement des Instituts,
+- e. die Zusammenarbeit,
+- f. den Auftritt des Instituts,
+- g. die Abgeltung von Infrastrukturleistungen,
+- h. die Qualitätssicherung,
+- i. die Auflösung der Zusammenarbeit.
+
+<sup>3</sup> Die Leitung des Instituts obliegt einer ordentlichen Professorin oder einem ordentlichen Professor der Universität (Vorsitz) und in der Regel zwei weiteren Mitgliedern des Instituts. Sie werden auf Vorschlag der Rektorin oder des Rektors von der Trägerschaft gewählt. Die Trägerschaft regelt im Übrigen die Anstellung ihrer Mitarbeiterinnen und Mitarbeiter selbst.
+
+<sup>4</sup> Die Fakultät kann am Institut tätigen Mitarbeiterinnen und Mitarbeitern einen Forschungsauftrag gemäss § 29 Absatz 2 erteilen.
 
 ### 2.3 Kommissionen auf Universitätsebene
 
@@ -812,3 +832,4 @@ G 2002 65
 | 22.10.2020 | 22.10.2020 | § 12 Abs. 5, b. | geändert | G 2020-081 |
 | 22.10.2020 | 22.10.2020 | § 12 Abs. 5, c. | geändert | G 2020-081 |
 | 22.10.2020 | 22.10.2020 | § 12 Abs. 5, d. | eingefügt | G 2020-081 |
+| 22.10.2020 | 01.11.2020 | § 21a | eingefügt | G 2020-081 |
