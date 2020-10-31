@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [455.1](455.1%20Gesetz%20%C3%BCber%20die%20Lotterien%20und%20die%20gewerbsm%C3%A4ssigen%20Wetten%20%28EG-BGS%29.md) | Gesetz über die Lotterien und die gewerbsmässigen Wetten | EG-BGS | 1995-11-09 | 1995-11-09 |
+| [455.1](455.1%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20Geldspiele%20%28EG-BGS%29.md) | Einführungsgesetz zur Bundesgesetzgebung über Geldspiele | EG-BGS | 1995-11-09 | 2020-11-01 ([SG 2020-066](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2009/pdf_file)) |
 | [455.11](455.11%20Vollzugsverordnung%20zur%20Gesetzgebung%20%C3%BCber%20die%20Lotterien%20und%20die%20gewerbsm%C3%A4ssigen%20Wetten.md) | Vollzugsverordnung zur Gesetzgebung über die Lotterien und die gewerbsmässigen Wetten |  | 2000-12-05 | 2017-04-01 ([SG 2017-023](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1710/pdf_file)) |
 | [455.15](455.15%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Lotterien.md) | Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien |  | 1984-01-01 | 1984-02-03 |
 | [455.2](455.2%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Regierungsbeschlusses%20%C3%BCber%20den%20Beitritt%E2%80%A6%20%28IKV%202020%29.md) | Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zur Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen (IKV 2020) |  | 2020-04-21 | 2020-04-21 |
