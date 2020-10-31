@@ -4,22 +4,24 @@ nr: "VIII B/1/4"
 title: "Verordnung zum Kantonalen Umweltschutzgesetz"
 short: "Umweltschutzverordnung, USV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-B.1.4"
-version_date: "2015-07-01"
+version_date: "2020-11-01"
 type: "Verordnung"
 adopted: "1991-06-26"
 in_force_since: "1999-01-01"
 source_format: "lexwork"
 ---
 
-# Verordnung zum kantonalen Umweltschutzgesetz
+# Verordnung zum Kantonalen Umweltschutzgesetz
 
-Vom 26.06.1991 (Stand 01.07.2015)
+(Umweltschutzverordnung, USV)
+
+Vom 26.06.1991 (Stand 01.11.2020)
 
 Der Landrat,
 
-gestützt auf Artikel 2 Absatz 2 des Einführungsgesetzes vom 7. Mai 1989 zum Bundesgesetz über den Umweltschutz (kantonales Umweltschutzgesetz)[^preamble-1],
+gestützt auf das Kantonale Umweltschutzgesetz[^preamble-1],
 
-verordnet:
+erlässt:
 
 [^preamble-1]: GS [VIII B/1/3](https://gesetze.gl.ch/data/VIII-B.1.3/de)
 
@@ -29,17 +31,20 @@ verordnet:
 
 ### Art. 2 Umweltschutz im öffentlichen Dienst <a id="art-2"></a>
 
-<sup>1</sup> Bei der Vergabe von Aufträgen durch die öffentliche Hand ist die Umweltverträglichkeit der angebotenen Verfahren, Ausrüstungen und Materialien als wichtiges Kriterium des Zuschlages zu berücksichtigen. Die kantonale Umweltschutzfachstelle orientiert regelmässig über den Stand der Technik von umweltschonenden Verfahren und Produkten.
+<sup>1</sup> Bei der Vergabe von Aufträgen durch die öffentliche Hand ist die Umweltverträglichkeit der angebotenen Verfahren, Ausrüstungen und Materialien als wichtiges Kriterium des Zuschlages zu berücksichtigen.
 
 ### Art. 3 Ausbildung von Behördenmitgliedern und Angestellten <a id="art-3"></a>
 
 <sup>1</sup> Die kantonale Umweltschutzfachstelle informiert die Departemente und die Gemeinden über Möglichkeiten zur Ausbildung der Behördenmitglieder und Angestellten im Umweltschutzbereich.
 
-## 2. Schutz vor Luftverunreinigungen
+## 2. Schutz vor Luftverunreinigungen und Lichtemissionen
 
 ### Art. 4 Zuständigkeiten von Kanton und Gemeinden bei der Kontrolle von Anlagen <a id="art-4"></a>
 
-<sup>1</sup> Die Gemeinden sind zuständig für die Kontrolle von Öl- und Gasfeuerungen unter 350 kW Feuerungswärmeleistung und Feststofffeuerungen unter 70 kW Feuerungswärmeleistung.
+<sup>1</sup> Die Gemeinden sind zuständig für die Kontrolle von:
+
+- a. Öl- und Gasfeuerungen unter 350 Kilowatt Feuerungswärmeleistung;
+- b. Feststofffeuerungen unter 70 Kilowatt Feuerungswärmeleistung.
 
 <sup>2</sup> Der Kanton ist zuständig für die Kontrolle aller übrigen Anlagen, die der Luftreinhalteverordnung unterstellt sind.
 
@@ -60,60 +65,72 @@ verordnet:
 
 ### Art. 5a Holzfeuerungskontrolle <a id="art-5a"></a>
 
-<sup>1</sup> Holzfeuerungen mit einer Leistung von weniger als 70 kW müssen alle zwei Jahre kontrolliert werden, wenig benutzte Feuerungen spätestens alle fünf Jahre. Die Kontrolle erfolgt im Auftrag des Anlagenbetreibers durch den beauftragten Kaminfeger oder durch den von der Gemeinde bestimmten Kontrolleur.
+<sup>1</sup> Holzfeuerungen mit einer Leistung von weniger als 70 Kilowatt müssen gemäss den Vorgaben der Luftreinhalteverordnung kontrolliert beziehungsweise gemessen werden. Die Kontrolle beziehungsweise Messung erfolgt im Auftrag des Anlagenbetreibers durch den beauftragten Kaminfeger, durch den von der Gemeinde bestimmten Kontrolleur oder im Rahmen eines Serviceabonnements.
 
 ### Art. 6 Aufgabenerfüllung durch den Kanton <a id="art-6"></a>
 
 <sup>1</sup> Der zuständigen kantonalen Verwaltungsbehörde obliegen:
 
-- a. die Zulassung von Kontrolleuren mit eidgenössischer Berufsprüfung für alle der Luftreinhalteverordnung unterstellten Anlagen;
+- a. die Zulassung von Kontrolleuren für die Kontrolle von Öl- und Gasfeuerungen mit einer Leistung von weniger als 350 Kilowatt und von Feststofffeuerungen mit einer Leistung von weniger als 70 Kilowatt;
 - b. die Anleitung und Überwachung der durch die Gemeinden und Fachfirmen beauftragten Feuerungskontrolleure und die Koordination ihrer Tätigkeiten;
-- c. die Ausarbeitung eines Pflichtenheftes für die Feuerungskontrolle;
-- d. die Ausarbeitung von Durchführungsbestimmungen für die Feuerungskontrolle, im Besonderen von Bedingungen für die Verträge zwischen Gemeinden und Fachfirmen in Form eines verbindlichen Mustervertrages;
+- c. die Ausarbeitung eines Pflichtenheftes für die Kontrolle von Öl- und Gasfeuerungen mit einer Leistung von weniger als 350 Kilowatt und von Feststofffeuerungen mit einer Leistung von weniger als 70 Kilowatt;
+- d. die Ausarbeitung von Durchführungsbestimmungen für die Feuerungskontrolle;
 - e. die Kontrolle der dem Kanton übertragenen Anlagen; die kantonale Verwaltungsbehörde kann diese Kontrollen auch Privaten übertragen;
 - f. die Anordnung der notwendigen Massnahmen bei Sanierungen im Zuständigkeitsbereich des Kantons;
 - g. der Entscheid über die Gewährung von Erleichterungen bei Sanierungen.
 
-<sup>2</sup> Die Glarnersach kontrolliert im Rahmen der brandschutztechnischen Beurteilung von Feuerungsanlagen, dass nur typengeprüfte bzw. zugelassene Brenner und Kessel eingebaut werden.
+<sup>2</sup> …
+
+### Art. 6a Vermeidung und Verminderung von Lichtemissionen <a id="art-6a"></a>
+
+<sup>1</sup> Die zuständigen Behörden treffen im Rahmen der Nutzungsplanung und bei der Erteilung von Bewilligungen die notwendigen Massnahmen zur Verhinderung von übermässigen oder unnötigen Lichtemissionen durch Bauten und Anlagen.
 
 ## 3. Schutz vor Lärm
 
 ### Art. 7 Aufgaben der Gemeinden <a id="art-7"></a>
 
-<sup>1</sup> Der Gemeinderat vollzieht unter Vorbehalt von Artikel 8 die bundesrechtlichen Vorschriften über:
+<sup>1</sup> Die Gemeinde vollzieht unter Vorbehalt von Artikel 8 die bundesrechtlichen Vorschriften über:
 
-- a. die Durchführung von Schallschutzmassnahmen an bestehenden Gebäuden, soweit dies im Zusammenhang mit der Errichtung, der wesentlichen Änderung sowie der Sanierung öffentlicher oder konzessionierter ortsfester Anlagen erforderlich ist (Art. 10, 15 und 18 Lärmschutzverordnung, LSV);
-- b. die Schall- und Laserverordnung.
+- a. die Durchführung von Schallschutzmassnahmen an bestehenden Gebäuden, soweit dies im Zusammenhang mit der Errichtung, der wesentlichen Änderung sowie der Sanierung öffentlicher oder konzessionierter ortsfester Anlagen erforderlich ist (Art. 10, 15 und 18 Lärmschutz-Verordnung, LSV)[^art_7-1];
+- b. Veranstaltungen mit Schall gemäss der Verordnung zum Bundesgesetz über den Schutz vor Gefährdungen durch nichtionisierende Strahlung und Schall[^art_7-2].
 
-<sup>2</sup> Der Gemeinderat erbringt zuhanden der zuständigen kantonalen Verwaltungsbehörde bei Neueinzonungen von Bauzonen den Nachweis, dass die Grenzwerte der Lärmschutzverordnung (Art. 29 LSV) eingehalten werden können.
+<sup>2</sup> Die Gemeinde erbringt zuhanden der zuständigen kantonalen Verwaltungsbehörde bei Neueinzonungen von Bauzonen den Nachweis, dass die Grenzwerte der Lärmschutz-Verordnung (Art. 29 LSV) eingehalten werden können.
 
-<sup>3</sup> Der Gemeinderat ist verantwortlich für die Erstellung und Durchführung von Lärmsanierungsprogrammen entlang von Gemeinde- und Gemeindeverbindungsstrassen.
+<sup>3</sup> Die Gemeinde ist verantwortlich für die Erstellung und Durchführung von Lärmsanierungsprogrammen entlang von Gemeindestrassen.
+
+[^art_7-1]: SR 814.41
+[^art_7-2]: SR 814.711
 
 ### Art. 8 Aufgaben des Kantons <a id="art-8"></a>
 
-<sup>1</sup> Für die Lärmsanierung von Strassen beschliesst der Regierungsrat die Mehrjahrespläne zuhanden des Bundes.
+<sup>1</sup> …
 
 <sup>2</sup> Der zuständigen kantonalen Verwaltungsbehörde obliegen ausser den im Gesetz genannten Aufgaben:
 
 - a. das Führen von Verzeichnissen über die Lärmbelastung bei bestehenden lärmigen Anlagen, soweit nicht der Bund hierfür zuständig ist, insbesondere die Ausarbeitung von Lärmkatastern entlang von Strassen;
 - b. der Vollzug der Lärmschutzverordnung bei Eisenbahnen und Flugfeldern, soweit nicht der Bund oder eine andere Behörde dafür zuständig ist;
-- c. die lärmtechnische Kontrolle von typengeprüften beweglichen Geräten und Maschinen;
+- c. …
 - d. die Gewährung von Erleichterungen, wenn die Forderungen des Mindestschallschutzes nicht eingehalten werden können (Art. 32 Abs. 3 LSV);
 - e. die Prüfung der von den zuständigen Strassenbaubehörden (Art. 83 Strassengesetz) ausgearbeiteten Lärmsanierungsprogramme bei Strassen;
-- f. bis zur Zuordnung der Empfindlichkeitsstufen durch die Gemeinden im Rahmen der Nutzungsplanung ordnet sie im Einzelfall die Empfindlichkeitsstufen zu (Art. 44 Abs. 3 LSV).
+- f. …
 
-<sup>3</sup> Eine mit dem Strassenbau befasste kantonale Verwaltungsbehörde sorgt für:
+<sup>3</sup> Die mit dem Strassenbau befasste kantonale Verwaltungsbehörde sorgt für:
 
-- a. die Erstellung von Lärmsanierungsprogrammen und Mehrjahresplänen bei National- und Kantonsstrassen;
-- b. die Abstimmung des Vorgehens mit den Gemeinden bei allen Lärm- und Schallschutzmassnahmen an Strassen im Rahmen von Lärmsanierungsprogrammen. In Streitfällen entscheidet der Regierungsrat.
+- a. die Erstellung von Lärmsanierungsprogrammen bei Kantonsstrassen;
+- b. die Abstimmung des Vorgehens mit den Gemeinden bei allen Lärm- und Schallschutzmassnahmen an Kantonsstrassen im Rahmen von Lärmsanierungsprogrammen. In Streitfällen entscheidet der Regierungsrat.
 
 ### Art. 9 … <a id="art-9"></a>
 
 ## 4. Umweltgefährdende Chemikalien
 
-### Art. 10 Fachbewilligungen <a id="art-10"></a>
+### Art. 10 Bewilligungen <a id="art-10"></a>
 
-<sup>1</sup> Die zuständige kantonale Verwaltungsbehörde vollzieht die Aufgaben gemäss Artikel 11 der eidgenössischen Chemikalien-Risikoreduktions-Verordnung.
+<sup>1</sup> Die zuständige kantonale Verwaltungsbehörde vollzieht die Aufgaben gemäss Artikel 11 der Chemikalien-Risikoreduktions-Verordnung[^art_10-1].
+
+<sup>2</sup> Für Anwendungen von Pflanzenschutzmittel an geschlagenem Holz ausserhalb des Waldes ist eine Bewilligung nach Artikel 14 des Einführungsgesetzes zum Bundesgesetz über den Wald[^art_10-2] notwendig.
+
+[^art_10-1]: SR 814.81
+[^art_10-2]: GS [IX E/1/1](https://gesetze.gl.ch/data/IX-E.1.1/de)
 
 ### Art. 10a Weitere Zuständigkeiten kantonaler Vollzugsorgane <a id="art-10a"></a>
 
@@ -123,9 +140,25 @@ verordnet:
 
 ## 5. Bodenschutz
 
-### Art. 13 <a id="art-13"></a>
+### Art. 13 Kostenteilung <a id="art-13"></a>
 
 <sup>1</sup> Fallen bei einer Sanierung aufgrund von Artikel 25 Absatz 3 des Gesetzes Kosten für die öffentliche Hand an, so entscheidet das zuständige Departement über die Aufteilung der Kosten zwischen Kanton und Gemeinden. Es berücksichtigt dabei die Verantwortlichkeiten sowie die Kostenhöhe.
+
+<sup>2</sup> Die Finanzierung des Kantonsanteils erfolgt aus dem Altlastenfonds.
+
+### Art. 13a Verwertung von Ober- und Unterboden <a id="art-13a"></a>
+
+<sup>1</sup> Die zuständige Baubewilligungsbehörde entscheidet über die Verwertung von abzutragendem Ober- und Unterboden gemäss den Vorgaben von Artikel 18 der Abfallverordnung[^art_13a-1].
+
+<sup>2</sup> Der Boden soll, wenn immer möglich, zur Verbesserung der landwirtschaftlichen Böden im Kanton verwendet werden.
+
+[^art_13a-1]: SR 814.600
+
+### Art. 14a Koordination mit der Richt- und Nutzungsplanung <a id="art-14a"></a>
+
+<sup>1</sup> Die zuständige Verwaltungsbehörde ist Vollzugsbehörde im Sinne von Artikel 11a Absatz 2 und 3 der Störfallverordnung[^art_14a-1].
+
+[^art_14a-1]: SR 814.012
 
 ## 6. Katastrophen- und Strahlenschutz
 
@@ -141,15 +174,17 @@ verordnet:
 
 ### Art. 15a Entsorgung von Bau- und Sonderabfällen <a id="art-15a"></a>
 
-<sup>1</sup> Der Gemeinderat kann bei der Erstellung, Änderung oder dem Abbruch von Bauten und Anlagen Angaben über die Entsorgung der anfallenden Bauabfälle verlangen.
+<sup>1</sup> Die Gemeinde kann bei der Erstellung, Änderung oder dem Abbruch von Bauten und Anlagen Angaben über die Entsorgung der anfallenden Bauabfälle verlangen.
+
+<sup>1a</sup> Sofern bei Bauvorhaben ein Entsorgungskonzept gemäss Artikel 16 der Abfallverordnung zu erstellen ist, kann die Gemeinde nach Abschluss der Bauarbeiten einen Nachweis verlangen, dass die angefallenen Abfälle entsprechend den Vorgaben der Behörde entsorgt worden sind.
 
 <sup>2</sup> Sonderabfälle aus Industrie und Gewerbe werden vom Kanton verwertet, unschädlich gemacht oder beseitigt, wenn weder der Abgeber noch der Empfänger ermittelt werden kann oder wenn die Entsorgungspflicht wegen Zahlungsunfähigkeit der Pflichtigen nicht erfolgen kann.
 
 ### Art. 16 Sammlung von Sonderabfällen <a id="art-16"></a>
 
-<sup>1</sup> Die zuständige kantonale Verwaltungsbehörde sorgt zusammen mit den betroffenen Produzenten oder Händlern für die Einrichtung von Sammelstellen für Sonderabfälle. Die Sammelstellen sollen wenn immer möglich bei den Verkaufsstellen liegen.
+<sup>1</sup> …
 
-<sup>2</sup> Ausnahmsweise können die Kosten für die Entsorgung von Kleinmengen aus Haushaltungen von weniger als 10 kg pro Haushalt und Jahr von der öffentlichen Hand übernommen werden. Dabei können die Gemeinden die Entsorgung spezieller Sonderabfälle (z. B. Altöl und Batterien) und der Kanton die Entsorgung der übrigen Sonderabfälle finanzieren. Bei regelmässigen Entsorgungsaktionen in den Gemeinden werden die Kosten zwischen Kanton und Gemeinde halbiert.
+<sup>2</sup> Die Kosten für die Entsorgung von Kleinmengen aus Haushaltungen von weniger als zehn Kilogramm pro Haushalt und Jahr werden von der Gemeinde übernommen.
 
 <sup>3</sup> …
 
@@ -157,11 +192,19 @@ verordnet:
 
 <sup>1</sup> Fallen bei der Sanierung aufgrund von Artikel 34 Absatz 3 des Gesetzes Kosten für die öffentliche Hand an, so entscheidet das zuständige Departement über die Aufteilung der Kosten zwischen Kanton und Gemeinde. Es berücksichtigt dabei die Verantwortlichkeiten sowie die Kostenhöhe.
 
+<sup>2</sup> Der Kanton und die zuständige Gemeinde tragen je die Hälfte der Ausfallkosten für die Sanierung von Schiessanlagen für Armee- und Sportwaffen, die nach Abzug eines allfälligen Bundesbeitrags verbleiben.
+
+<sup>3</sup> Bei der Sanierung von Jagdschiessanlagen, auf denen der Treffsicherheitsnachweis für Jagdberechtigte erbracht wird, werden die Ausfallkosten nach Abzug eines allfälligen Bundesbeitrages zu 95 Prozent vom Kanton getragen.
+
 ### Art. 18 Bauvorhaben auf mit Abfällen belasteten Standorten <a id="art-18"></a>
 
 <sup>1</sup> Wenn Bauten und Anlagen, die sich auf einen mit Abfällen belasteten Standort auswirken, erstellt oder geändert werden, so sorgt die Baubewilligungsbehörde dafür, dass der Bauherr vor Bewilligungserteilung Art, Umfang und Lage der Belastungen abklärt und Massnahmen zur Behebung oder Verminderung der Belastung erarbeitet und sie im Rahmen der Bauausführung durchführt.
 
 <sup>2</sup> Die zuständige kantonale Verwaltungsbehörde berät die Baubewilligungsbehörde beim Vollzug der Vorschriften über die Erstellung und Änderung von Bauten und Anlagen auf einem mit Abfällen belasteten Standort.
+
+<sup>3</sup> Die zuständige Bewilligungsbehörde ist für den Vollzug von Artikel 3 der Altlasten-Verordnung[^art_18-1] zuständig.
+
+[^art_18-1]: SR 814.680
 
 ### Art. 19 Finanzierung von Entsorgungsanlagen für Sonderabfälle <a id="art-19"></a>
 
@@ -173,11 +216,46 @@ verordnet:
 
 ### Art. 20 … <a id="art-20"></a>
 
+## 7a. Schutz vor invasiven gebietsfremden Organismen
+
+### Art. 20a Koordination <a id="art-20a"></a>
+
+<sup>1</sup> Die Koordination des Schutzes vor invasiven gebietsfremden Organismen obliegt der zuständigen kantonalen Verwaltungsbehörde.
+
+<sup>2</sup> Die Gemeinde bezeichnet eine für den Schutz vor invasiven gebietsfremden Organismen zuständige Stelle.
+
+<sup>3</sup> Sie überprüft die auf ihrem Gemeindegebiet gemeldeten beziehungsweise bekämpften Vorkommen von invasiven gebietsfremden Organismen. Sie kann dafür Dritte beauftragen.
+
+<sup>4</sup> Für die Meldung, die Überprüfung und die Publikation von Vorkommen invasiver Organismen stellt der Kanton geeignete elektronische Hilfsmittel zur Verfügung.
+
+### Art. 20b Melde- und Bekämpfungspflicht <a id="art-20b"></a>
+
+<sup>1</sup> Als Grundlage für die Festlegung der Melde- und Bekämpfungspflicht durch den Regierungsrat dient Anhang 2 der Freisetzungsverordnung[^art_20b-1] und Anhang 3 der Verordnung zum Bundesgesetz über die Fischerei[^art_20b-2]. Zusätzlich dazu kann der Regierungsrat für weitere Organismen eine Melde- und Bekämpfungspflicht anordnen.
+
+<sup>2</sup> Der Regierungsrat legt den zeitlichen und örtlichen Umfang der Melde-, Unterhalts- und Bekämpfungspflicht fest. Er legt fest, unter welchen Voraussetzungen der Unterhalt oder die Bekämpfung von invasiven gebietsfremden Organismen durch Dritte zu dulden ist.
+
+[^art_20b-1]: SR 814.911
+[^art_20b-2]: SR 923.01
+
+### Art. 20c Bekämpfung <a id="art-20c"></a>
+
+<sup>1</sup> Der Regierungsrat definiert zudem die Voraussetzungen für die Durchführung von Pilotversuchen zur Bekämpfung von invasiven gebietsfremden Organismen.
+
+<sup>2</sup> Soweit chemische Hilfsmittel für die Bekämpfung erforderlich sind, sind entsprechende Fachleute beizuziehen. Bei der Bekämpfung von gesundheitsgefährdenden Arten sind geeignete Schutzvorkehrungen zu treffen.
+
+<sup>3</sup> Weitergehende Bestimmungen des Bundes bleiben vorbehalten.
+
+### Art. 20d Finanzierung <a id="art-20d"></a>
+
+<sup>1</sup> Der Kanton übernimmt maximal 50 Prozent der Kosten für die Bekämpfung der Arten nach Artikel 20b Absatz 2.
+
+<sup>2</sup> Der Regierungsrat legt die Beiträge und die Abrechnungsmodalitäten fest.
+
+<sup>3</sup> Für die Abrechnung stellt der Kanton ein geeignetes elektronisches Hilfsmittel zur Verfügung.
+
 ## 8. Schlussbestimmungen
 
-### Art. 21 Übergangsbestimmung zum Lärmschutz <a id="art-21"></a>
-
-<sup>1</sup> Sofern die Gemeinden die Lärmempfindlichkeitsstufen gemäss Lärmschutzverordnung bis zum 1. April 1997 nicht ausdrücklich zugeordnet haben, gelten die Zuordnungen gemäss Artikel 43 Absatz 1 der Lärmschutzverordnung.
+### Art. 21 … <a id="art-21"></a>
 
 ### Art. 22 Inkrafttreten <a id="art-22"></a>
 
