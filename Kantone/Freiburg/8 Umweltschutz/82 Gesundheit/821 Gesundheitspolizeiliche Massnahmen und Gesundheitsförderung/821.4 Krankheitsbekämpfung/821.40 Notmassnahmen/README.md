@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [821.40.12](821.40.12%20Gesetz%20zur%20Erg%C3%A4nzung%20der%20wirtschaftlichen%20Massnahmen%20zur%20Abfederung%20der%20Auswirkungen%E2%80%A6%20%28MUSG-COVID-19%29.md) | Gesetz zur Ergänzung der wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus auf Unternehmerinnen und Unternehmer sowie Selbstständigerwerbende | MUSG-COVID-19 | 2020-11-06 | 2020-11-06 |
 | [821.40.15](821.40.15%20Gesetz%20%C3%BCber%20die%20Teilnahme%20an%20den%20Arbeiten%20des%20Grossen%20Rates%20von%20zuhause%20aus%20w%C3%A4hrend%E2%80%A6.md) | Gesetz über die Teilnahme an den Arbeiten des Grossen Rates von zuhause aus während der COVID-19-Pandemie |  | 2020-05-27 | 2020-05-27 |
 | [821.40.22](821.40.22%20Verordnung%20%C3%BCber%20die%20Erkl%C3%A4rung%20der%20ausserordentlichen%20Lage%20auf%20kantonaler%20Ebene.md) | Verordnung über die Erklärung der ausserordentlichen Lage auf kantonaler Ebene |  | 2020-10-30 | 2020-10-30 |
 | [821.40.32](821.40.32%20Ausf%C3%BChrungsverordnung%20der%20Bundesverordnung%20%C3%BCber%20die%20Abfederung%20der%20wirtschaftlichen%20Auswirkungen%E2%80%A6.md) | Ausführungsverordnung der Bundesverordnung über die Abfederung der wirtschaftlichen Auswirkungen des Coronavirus (COVID-19) im Kultursektor |  | 2020-04-14 | 2020-09-11 |
@@ -22,6 +23,7 @@
 | [821.40.65](821.40.65%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20zur%20Abfederung%20der%20Auswirkungen%E2%80%A6%20%28WMME-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus im Bereich der Medien | WMME-COVID-19 | 2020-05-08 | 2020-09-11 |
 | [821.40.66](821.40.66%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20zur%20Abfederung%20der%20Auswirkungen%E2%80%A6%20%28WMV-Bildung-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch die Unterstützung der Berufsberatung und der Berufsbildung | WMV-Bildung-COVID-19 | 2020-06-03 | 2020-09-11 |
 | [821.40.67](821.40.67%20Verordnung%20%C3%BCber%20die%20provisorische%20Erg%C3%A4nzung%20des%20Reglements%E2%80%A6%20%28Provisorische%20BTS-Verordnung%29.md) | Verordnung über die provisorische Ergänzung des Reglements über die Ausbildung an der BTS | Provisorische BTS-Verordnung | 2020-06-03 | 2020-06-03 |
+| [821.40.68](821.40.68%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20zur%20Abfederung%20der%20Auswirkungen%E2%80%A6%20%28MUSV-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus auf Unternehmerinnen und Unternehmer sowie Selbstständigerwerbende | MUSV-COVID-19 | 2020-11-06 | 2020-11-06 |
 | [821.40.72](821.40.72%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20zur%20Abfederung%20der%20Auswirkungen%E2%80%A6%20%28WMPA-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Unterstützung von Personen, die erstmals von Prekarität betroffen und armutsgefährdet sind | WMPA-COVID-19 | 2020-06-01 | 2020-09-11 |
 | [821.40.73](821.40.73%20Verordnung%20%C3%BCber%20kantonale%20Massnahmen%20zur%20Eind%C3%A4mmung%20der%20Ausbreitung%20des%20Coronavirus.md) | Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus |  | 2020-07-20 | 2020-10-17 |
 | [821.40.74](821.40.74%20Verordnung%20%C3%BCber%20die%20Massnahmen%20f%C3%BCr%20die%20Wahrung%20der%20Kapazit%C3%A4ten%20im%20Gesundheitsbereich%20im%20Rahmen%E2%80%A6%20%28VMWKG%29.md) | Verordnung über die Massnahmen für die Wahrung der Kapazitäten im Gesundheitsbereich im Rahmen der Bekämpfung des Coronavirus | VMWKG | 2020-10-29 | 2020-10-29 |
