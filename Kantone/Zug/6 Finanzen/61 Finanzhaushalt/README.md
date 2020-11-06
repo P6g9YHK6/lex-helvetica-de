@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [612.142](612.142%20Richtlinien%20zur%20Beurteilung%20von%20Gesuchen%20im%20Kultur-%2C%20Sozial-%20und%20Bildungsbereich%20sowie%E2%80%A6%20%28BGS%20612.14%29.md) | Richtlinien zur Beurteilung von Gesuchen im Kultur-, Sozial- und Bildungsbereich sowie in weiteren Bereichen gemäss der Verordnung zur Äufnung des Lotteriefonds und des Sportfonds in Folge des Coronavirus (COVID-19-Lotterie- und Sportfondsverordnung) vom 7. April 2020 (BGS 612.14) |  | 2020-07-25 | 2020-07-25 ([ZG 2020/045](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2770/pdf_file)) |
 | [612.17](612.17%20Verordnung%20zur%20Umsetzung%20der%20Covid-19-Kulturverordnung.md) | Verordnung zur Umsetzung der Covid-19-Kulturverordnung |  | 2020-09-26 | 2020-09-26 ([ZG 2020/077](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2803/pdf_file)) |
 | [613.11](613.11%20Kantonsratsbeschluss%20betreffend%20Nachtragskredit%20Nr.%201%20zum%20Budget%202020%20im%20Zusammenhang%20mit%20COVID-19%E2%80%A6.md) | Kantonsratsbeschluss betreffend Nachtragskredit Nr. 1 zum Budget 2020 im Zusammenhang mit COVID-19 (Stützungsfonds; Kredit für die kantonale Verwaltung und die Gerichte) |  | 2020-07-04 | 2020-07-04 ([ZG 2020/031](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2757/pdf_file)) |
+| [613.12](613.12%20Kantonsratsbeschluss%20betreffend%20Genehmigung%20vorgezogener%20Budgetkredite%202021%E2%80%932023%E2%80%A6%20%28COVID-19%29.md) | Kantonsratsbeschluss betreffend Genehmigung vorgezogener Budgetkredite 2021–2023 für die individuelle Prämienverbilligung in der Krankenpflegeversicherung (COVID-19) |  | 2020-11-07 | 2020-11-07 ([ZG 2020/062](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2787/pdf_file)) |
