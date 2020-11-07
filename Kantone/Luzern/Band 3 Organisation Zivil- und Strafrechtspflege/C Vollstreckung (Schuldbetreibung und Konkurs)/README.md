@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [294](294%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Vitznau%20und%20Weggis-Greppen%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Vitznau und Weggis-Greppen zu einem Betreibungskreis |  | 2015-04-12 | 2015-04-12 ([LU 2015-38](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1423/pdf_file)) |
 | [296](296%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20Betreibungskreise%20Adligenswil%20und%20Ebikon-Dierikon%E2%80%A6.md) | Grossratsbeschluss über die Vereinigung der Betreibungskreise Adligenswil und Ebikon/Dierikon zu einem Betreibungskreis |  | 1993-01-01 | 1993-01-01 |
 | [297](297%20Beschluss%20%C3%BCber%20die%20Vereinigung%20der%20Betreibungskreise%20Udligenswil%20und%20Meierskappel%20zu%20einem%E2%80%A6.md) | Beschluss über die Vereinigung der Betreibungskreise Udligenswil und Meierskappel zu einem Betreibungskreis |  | 1997-04-20 | 1997-04-20 |
+| [299](299%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Doppleschwand%2C%20Entlebuch%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Doppleschwand, Entlebuch, Escholzmatt-Marbach, Flühli, Hasle, Romoos und Schüpfheim zu einem Betreibungskreis |  | 2020-11-08 | 2020-11-08 ([LU 2020-078](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2499/pdf_file)) |
 | [290a](290a%20Vollzugsverordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs.md) | Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs |  | 2003-01-01 | 2013-06-01 ([LU 2025-021](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2952/pdf_file)) |
 | [292a](292a%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Berom%C3%BCnster%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Beromünster und Gunzwil-Neudorf-Pfeffikon-Rickenbach zu einem Betreibungskreis |  | 2005-06-17 | 2005-07-17 ([LU 2005-61](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1035/pdf_file)) |
 | [292c](292c%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Neuenkirch%2C%20Sempach%2C%20Eich%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Neuenkirch, Sempach, Eich und Hildisrieden zu einem Betreibungskreis |  | 2003-05-18 | 2003-05-18 ([LU 2003-41](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1287/pdf_file)) |
