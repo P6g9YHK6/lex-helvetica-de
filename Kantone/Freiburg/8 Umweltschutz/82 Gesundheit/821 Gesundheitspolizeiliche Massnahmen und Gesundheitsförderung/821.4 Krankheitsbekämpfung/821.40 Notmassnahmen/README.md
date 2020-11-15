@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -19,7 +19,7 @@
 | [821.40.53](821.40.53%20Verordnung%20zur%20Unterst%C3%BCtzung%20der%20Wiederankurbelung%20des%20lokalen%20Handels.md) | Verordnung zur Unterstützung der Wiederankurbelung des lokalen Handels |  | 2020-06-03 | 2020-09-11 |
 | [821.40.61](821.40.61%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20infolge%20des%20Coronavirus%20%28WMV-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen infolge des Coronavirus | WMV-COVID-19 | 2020-03-13 | 2020-09-11 |
 | [821.40.62](821.40.62%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20zur%20Abfederung%20der%20Auswirkungen%E2%80%A6%20%28WMT-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus im Tourismusbereich | WMT-COVID-19 | 2020-04-01 | 2020-09-11 |
-| [821.40.63](821.40.63%20Verordnung%20%C3%BCber%20wirtschaftliche%20Massnahmen%20zur%20Abfederung%20der%20Auswirkungen%E2%80%A6%20%28WMHV-COVID-19%29.md) | Verordnung über wirtschaftliche Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge für Härtefälle | WMHV-COVID-19 | 2020-04-24 | 2020-09-11 |
+| [821.40.63](821.40.63%20Verordnung%20%C3%BCber%20wirtschaftliche%20Massnahmen%20zur%20Abfederung%20der%20Auswirkungen%E2%80%A6%20%28WMHV-COVID-19%29.md) | Verordnung über wirtschaftliche Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge für Härtefälle | WMHV-COVID-19 | 2020-04-24 | 2020-11-16 |
 | [821.40.64](821.40.64%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20zur%20Abfederung%E2%80%A6%20%28WMV-Unternehmen-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge und Beratung für Unternehmen | WMV-Unternehmen-COVID-19 | 2020-04-24 | 2020-09-11 |
 | [821.40.65](821.40.65%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20zur%20Abfederung%20der%20Auswirkungen%E2%80%A6%20%28WMME-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus im Bereich der Medien | WMME-COVID-19 | 2020-05-08 | 2020-09-11 |
 | [821.40.66](821.40.66%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20zur%20Abfederung%20der%20Auswirkungen%E2%80%A6%20%28WMV-Bildung-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch die Unterstützung der Berufsberatung und der Berufsbildung | WMV-Bildung-COVID-19 | 2020-06-03 | 2020-09-11 |
@@ -30,3 +30,5 @@
 | [821.40.74](821.40.74%20Verordnung%20%C3%BCber%20die%20Massnahmen%20f%C3%BCr%20die%20Wahrung%20der%20Kapazit%C3%A4ten%20im%20Gesundheitsbereich%20im%20Rahmen%E2%80%A6%20%28VMWKG%29.md) | Verordnung über die Massnahmen für die Wahrung der Kapazitäten im Gesundheitsbereich im Rahmen der Bekämpfung des Coronavirus | VMWKG | 2020-10-29 | 2020-10-29 |
 | [821.40.81](821.40.81%20Verordnung%20%C3%BCber%20die%20befristeten%20steuerpolitischen%20Sofortmassnahmen%20zur%20Bew%C3%A4ltigung%E2%80%A6.md) | Verordnung über die befristeten steuerpolitischen Sofortmassnahmen zur Bewältigung der Coronaviruskrise |  | 2020-04-06 | 2020-04-06 |
 | [821.40.82](821.40.82%20Verordnung%20%C3%BCber%20die%20Sistierung%20der%20Verzugszinsen%20auf%20den%20Akontozahlungen%20f%C3%BCr%20die%20Steuerperiode%202020.md) | Verordnung über die Sistierung der Verzugszinsen auf den Akontozahlungen für die Steuerperiode 2020 |  | 2020-01-01 | 2020-01-01 |
+| [821.40.91](821.40.91%20Verordnung%20%C3%BCber%20die%20Begleitmassnahmen%20f%C3%BCr%20Einrichtungen%2C%20deren%20Schliessung%20infolge%E2%80%A6%20%28BMSV-COVID-19%29.md) | Verordnung über die Begleitmassnahmen für Einrichtungen, deren Schliessung infolge der zweiten Coronavirus-Welle angeordnet wurde | BMSV-COVID-19 | 2020-11-16 | 2020-11-16 |
+| [821.40.92](821.40.92%20Verordnung%20%C3%BCber%20die%20Begleitmassnahmen%20f%C3%BCr%20Angestellte%20der%20Einrichtungen%2C%20deren%E2%80%A6%20%28BMAV-COVID-19%29.md) | Verordnung über die Begleitmassnahmen für Angestellte der Einrichtungen, deren Schliessung infolge der zweiten Coronavirus-Welle angeordnet wurde | BMAV-COVID-19 | 2020-11-16 | 2020-11-16 |
