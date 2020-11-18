@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 82](https://img.shields.io/badge/Erlasse-82-A3261F)
+![Erlasse: 83](https://img.shields.io/badge/Erlasse-83-A3261F)
 
 ## Erlasse
 
@@ -90,3 +90,4 @@
 | [0.362.380.091](0.362.380.091%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Durchf%C3%BChrungsrichtlinie%E2%80%A6%20%282020%29.md) | Notenaustausch vom 26. Juni 2020 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Durchführungsrichtlinie (EU) 2019/68 zur Festlegung technischer Spezifikationen für die Kennzeichnung von Feuerwaffen und deren wesentlichen Bestandteilen (Weiterentwicklung des Schengen-Besitzstands) |  | 2020-06-26 | 2020-06-26 ([AS 2020 2883](https://fedlex.data.admin.ch/eli/oc/2020/528)) |
 | [0.362.380.092](0.362.380.092%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Durchf%C3%BChrungsverordnung%E2%80%A6%20%282020%29.md) | Notenaustausch vom 26. Juni 2020 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Durchführungsverordnung (EU) 2018/337 zur Änderung der Durchführungsverordnung (EU) 2015/2403 zur Festlegung gemeinsamer Leitlinien über Deaktivierungsstandards und -techniken (Weiterentwicklung des Schengen-Besitzstands) |  | 2020-06-26 | 2020-06-26 ([AS 2020 2885](https://fedlex.data.admin.ch/eli/oc/2020/529)) |
 | [0.362.380.093](0.362.380.093%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Durchf%C3%BChrungsrichtlinie%E2%80%A6%20%282020%29.md) | Notenaustausch vom 26. Juni 2020 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Durchführungsrichtlinie (EU) 2019/69 zur Festlegung technischer Spezifikationen für Schreckschuss- und Signalwaffen (Weiterentwicklung des Schengen-Besitzstands) |  | 2020-06-26 | 2020-06-26 ([AS 2020 2887](https://fedlex.data.admin.ch/eli/oc/2020/530)) |
+| [0.362.380.094](0.362.380.094%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%202020-1543%E2%80%A6%20%282020%29.md) | Notenaustausch vom 19. November 2020 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) 2020/1543 zur Änderung der Verordnung (EU) Nr. 514/2014 in Bezug auf das Verfahren zur Aufhebung von Mittelbindungen (Weiterentwicklung des Schengen-Besitzstands) |  | 2020-11-19 | 2020-11-19 ([AS 2020 5177](https://fedlex.data.admin.ch/eli/oc/2020/898)) |
