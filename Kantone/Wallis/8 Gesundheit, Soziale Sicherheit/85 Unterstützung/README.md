@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -25,6 +25,5 @@
 | [850.601](850.601%20Beschluss%20betreffend%20die%20Beitr%C3%A4ge%20f%C3%BCr%20die%20Beseitigung%20von%20bautechnischen%20Hindernissen%20an%20bestehenden%E2%80%A6.md) | Beschluss betreffend die Beiträge für die Beseitigung von bautechnischen Hindernissen an bestehenden Gebäuden und Anlagen |  | 1994-01-01 | 1994-01-01 |
 | [850.610](850.610%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20den%20Betrieb%20von%20La%20Castalie.md) | Verordnung über die Organisation und den Betrieb von La Castalie |  | 2012-01-01 | 2013-02-15 |
 | [850.9](850.9%20Interkantonale%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%20%28IVSE%29.md) | Interkantonale Vereinbarung für soziale Einrichtungen | IVSE | 2006-01-01 | 2020-07-01 ([VS 2020-105](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/984/pdf_file)) |
-| [850.910](850.910%20Gesetz%20%C3%BCber%20den%20Beitritt%20zur%20%C3%84nderung%20der%20interkantonalen%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%20%28IVSE%29.md) | Gesetz über den Beitritt zur Änderung vom 23. November 2018 der interkantonalen Vereinbarung für soziale Einrichtungen | IVSE | 2020-07-01 | 2020-07-01 |
 | [857.1](857.1%20Gesetz%20%C3%BCber%20die%20Vollziehung%20des%20Bundesgesetzes%20%C3%BCber%20die%20Schwangerschaftsberatungsstellen.md) | Gesetz über die Vollziehung des Bundesgesetzes über die Schwangerschaftsberatungsstellen |  | 1996-05-01 | 1996-05-01 |
 | [857.100](857.100%20Reglement%20%C3%BCber%20den%20Vollzug%20der%20eidgen%C3%B6ssischen%20und%20kantonalen%20Gesetzgebung%E2%80%A6.md) | Reglement über den Vollzug der eidgenössischen und kantonalen Gesetzgebung über die Schwangerschaftsberatungsstellen |  | 2001-10-01 | 2001-10-01 |
