@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -25,6 +25,7 @@
 | [413.171](413.171%20Reglement%20%C3%BCber%20die%20H%C3%B6here%20Berufsbildung%20B%C3%A4uerin.md) | Reglement über die Höhere Berufsbildung Bäuerin |  | 2014-08-01 | 2018-01-01 ([ZG 2017/076](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2557/pdf_file)) |
 | [413.18](413.18%20Kantonsratsbeschluss%20betreffend%20Beteiligung%20des%20Kantons%20am%20Weiterbildungsinstitut%20f%C3%BCr%20Energie%E2%80%A6%20%28WERZ%29.md) | Kantonsratsbeschluss betreffend Beteiligung des Kantons am Weiterbildungsinstitut für Energie- und Rohstoff-Rückgewinnung Zug (WERZ) |  | 2010-02-06 | 2010-02-06 ([ZG 30/97](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/567/pdf_file)) |
 | [413.19](413.19%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Bildungsg%C3%A4nge%20der%20h%C3%B6heren%20Fachschulen%20%28HFSV%29.md) | Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen | HFSV | 2013-06-01 | 2013-06-01 ([ZG 2013/021](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2207/pdf_file)) |
+| [413.20](413.20%20Reglement%20%C3%BCber%20die%20H%C3%B6here%20Fachschule%20f%C3%BCr%20Informatik%20und%20Elektrotechnik%20%28HFIE%2C%20Reglement%20HFIE%29.md) | Reglement über die Höhere Fachschule für Informatik und Elektrotechnik (HFIE) | Reglement HFIE | 2020-11-28 | 2020-11-28 ([ZG 2020/075](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2801/pdf_file)) |
 | [413.30](413.30%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6%20%28Berufsfachschulvereinbarung%2C%20BSFV%29.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BSFV) | Berufsfachschulvereinbarung, BSFV | 2007-08-01 | 2007-08-01 ([ZG 2026/039](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3273/pdf_file)) |
 | [413.41](413.41%20Vereinbarung%20%C3%BCber%20den%20Ausbau%20und%20Betrieb%20der%20Interkantonalen%20F%C3%B6rsterschule%20Maienfeld.md) | Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld |  | 1992-01-30 | 1992-02-07 |
 | [413.42](413.42%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20K%C3%BCndigung%20der%20Vereinbarung%20%C3%BCber%20den%20Ausbau%20und%20Betrieb%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Kündigung der Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld vom 30. Januar 1992 durch den Kanton Zug |  | 2018-09-15 | 2018-09-15 |
