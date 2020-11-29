@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [501.01](501.01%20Verordnung%20zur%20Regelung%20der%20%C3%BCberdirektionalen%20Zusammenarbeit%20im%20Bereich%20der%20Standortf%C3%B6rderung.md) | Verordnung zur Regelung der überdirektionalen Zusammenarbeit im Bereich der Standortförderung |  | 2016-06-01 | 2016-06-01 ([BL 2016.013](https://bl.clex.ch/api/de/change_documents/file_dictionaries/250/pdf_file)) |
 | [502.11](502.11%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20Holzschnitzel-%20und%20St%C3%BCckholzfeuerungen.md) | Verordnung über Beiträge an Holzschnitzel- und Stückholzfeuerungen |  | 1993-05-01 | 1993-05-01 |
 | [503](503%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20des%20Tourismus%20%28Tourismusgesetz%29.md) | Gesetz über die Förderung des Tourismus | Tourismusgesetz | 2003-12-01 | 2003-12-01 |
+| [504](504%20Gesetz%20%C3%BCber%20die%20Ausrichtung%20von%20Mietzinsbeitr%C3%A4gen%20an%20die%20Mieterinnen%20und%20Mieter%E2%80%A6%20%28Covid-19%29.md) | Gesetz über die Ausrichtung von Mietzinsbeiträgen an die Mieterinnen und Mieter von Geschäftsräumlichkeiten im Zusammenhang mit dem Coronavirus (Covid-19) |  | 2020-11-30 | 2020-11-30 ([BL 2020.099](https://bl.clex.ch/api/de/change_documents/file_dictionaries/706/pdf_file)) |
