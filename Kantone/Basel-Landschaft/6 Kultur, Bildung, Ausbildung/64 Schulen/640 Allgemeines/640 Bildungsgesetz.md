@@ -3,7 +3,7 @@ canton: "BL"
 nr: "640"
 title: "Bildungsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/640"
-version_date: "2020-08-01"
+version_date: "2020-12-01"
 type: "Gesetz"
 adopted: "2002-06-06"
 in_force_since: "2005-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Bildungsgesetz
 
-Vom 06.06.2002 (Stand 01.08.2020)
+Vom 06.06.2002 (Stand 01.12.2020)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -1265,6 +1265,10 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>3</sup> Der Kanton kann ausserordentliche Beiträge an Schulversuche leisten, welche in Schulen von Einwohnergemeinden durchgeführt werden.
 
+#### § 97a Beiträge zur Erfüllung des Bildungsauftrags <a id="art-97a"></a>
+
+<sup>1</sup> Der Kanton und die Gemeinden können Beiträge an Dritte zur Erfüllung und Vertiefung einzelner Aspekte des Bildungsauftrags leisten.
+
 #### § 98 Beiträge an die Berufsbildung <a id="art-98"></a>
 
 <sup>1</sup> Der Kanton leistet Beiträge:
@@ -1571,7 +1575,7 @@ Fundstelle: GS 34.0637
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/7689)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/8567)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1787,3 +1791,5 @@ Fundstelle: GS 34.0637
 | 31.10.2019 | 01.02.2020 | § 53a | eingefügt | GS 2020.002 |
 | 31.10.2019 | 01.02.2020 | § 53b | eingefügt | GS 2020.002 |
 | 31.10.2019 | 01.02.2020 | Anhang 1 | Inhalt geändert | GS 2020.002 |
+| 11.06.2020 | 01.12.2020 | § 97a | eingefügt | GS 2020.086 |
+| 11.06.2020 | 01.12.2020 | Anhang 1 | Inhalt geändert | GS 2020.086 |
