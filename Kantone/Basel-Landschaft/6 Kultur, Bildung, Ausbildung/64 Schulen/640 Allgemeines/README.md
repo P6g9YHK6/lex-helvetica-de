@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [640](640%20Bildungsgesetz.md) | Bildungsgesetz |  | 2005-01-01 | 2020-08-01 ([BL 2019.032](https://bl.clex.ch/api/de/change_documents/file_dictionaries/555/pdf_file)) |
+| [640](640%20Bildungsgesetz.md) | Bildungsgesetz |  | 2005-01-01 | 2020-12-01 ([BL 2020.086](https://bl.clex.ch/api/de/change_documents/file_dictionaries/696/pdf_file)) |
 | [640.111](640.111%20Lehrpl%C3%A4ne%20der%20Schulen%20des%20Kantons%20Basel-Landschaft.md) | Lehrpläne der Schulen des Kantons Basel-Landschaft |  | 2002-09-18 | 2002-09-18 |
 | [640.21](640.21%20Verordnung%20%C3%BCber%20die%20schulische%20Laufbahn%20%28Laufbahnverordnung%29.md) | Verordnung über die schulische Laufbahn | Laufbahnverordnung | 2005-08-01 | 2020-08-01 ([BL 2020.071](https://bl.clex.ch/api/de/change_documents/file_dictionaries/683/pdf_file)) |
 | [640.212](640.212%20Reglement%20%C3%BCber%20Aufnahmen%20und%20%C3%9Cbertritte%20an%20die%20Berufsmaturit%C3%A4tsschule%20%28BM%29%E2%80%A6%20%28WMS%29.md) | Reglement über Aufnahmen und Übertritte an die Berufsmaturitätsschule (BM) und an die Wirtschaftsmittelschule (WMS) |  | 2007-08-01 | 2020-03-20 |
