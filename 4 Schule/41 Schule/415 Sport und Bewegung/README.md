@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -15,5 +15,6 @@
 | [415.012](415.012%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Eidgen%C3%B6ssische%20Hochschule%20f%C3%BCr%20Sport%20Magglingen%20%28EHSM-Verordnung%2C%20EHSM-V%29.md) | Verordnung des VBS vom 3. August 2012 über die Eidgenössische Hochschule für Sport Magglingen (EHSM-Verordnung, EHSM-V) | EHSM-V | 2012-10-01 | 2018-04-01 ([AS 2018 1007](https://fedlex.data.admin.ch/eli/oc/2018/151)) |
 | [415.013](415.013%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Bundesamts%20f%C3%BCr%20Sport%20%28GebV-BASPO%29.md) | Verordnung vom 15. November 2017 über die Gebühren des Bundesamts für Sport (GebV-BASPO) | GebV-BASPO | 2018-01-01 | 2018-01-01 ([AS 2017 6601](https://fedlex.data.admin.ch/eli/oc/2017/732)) |
 | [415.014](415.014%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Gew%C3%A4hrung%20von%20Beitr%C3%A4gen%20an%20Projekte%20der%20sportwissenschaftlichen%E2%80%A6.md) | Verordnung des VBS vom 2. Dezember 2013 über die Gewährung von Beiträgen an Projekte der sportwissenschaftlichen Forschung |  | 2014-01-01 | 2015-08-01 ([AS 2015 2253](https://fedlex.data.admin.ch/eli/oc/2015/419)) |
+| [415.022](415.022%20Verordnung%20%C3%BCber%20Massnahmen%20im%20Bereich%20des%20professionellen%E2%80%A6%20%28Covid-19-Verordnung%20Mannschaftssport%29.md) | Verordnung vom 4. November 2020 über Massnahmen im Bereich des professionellen und semiprofessionellen Mannschaftssports zur Abfederung der Folgen der Covid-19-Epidemie (Covid-19-Verordnung Mannschaftssport) |  | 2020-12-01 | 2020-12-01 ([AS 2020 4581](https://fedlex.data.admin.ch/eli/oc/2020/814)) |
 | [415.1](415.1%20Bundesgesetz%20%C3%BCber%20die%20Informationssysteme%20des%20Bundes%20im%20Bereich%20Sport%20%28IBSG%29.md) | Bundesgesetz vom 19. Juni 2015 über die Informationssysteme des Bundes im Bereich Sport (IBSG) | IBSG | 2016-11-01 | 2016-11-01 ([AS 2016 3541](https://fedlex.data.admin.ch/eli/oc/2016/596)) |
 | [415.11](415.11%20Verordnung%20%C3%BCber%20die%20Informationssysteme%20des%20Bundes%20im%20Bereich%20Sport%20%28IBSV%29.md) | Verordnung vom 12. Oktober 2016 über die Informationssysteme des Bundes im Bereich Sport (IBSV) | IBSV | 2016-11-01 | 2020-07-01 ([AS 2020 1545](https://fedlex.data.admin.ch/eli/oc/2020/306)) |
