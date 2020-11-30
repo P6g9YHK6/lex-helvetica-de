@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -14,5 +14,6 @@
 | [819.600](819.600%20Verordnung%20%C3%BCber%20die%20Meldepflicht%20der%20Arbeitgeber%20bei%20bevorstehenden%20Entlassungen.md) | Verordnung über die Meldepflicht der Arbeitgeber bei bevorstehenden Entlassungen |  | 1979-04-01 | 1979-04-01 |
 | [819.850](819.850%20Reglement%20betreffend%20Gew%C3%A4hrung%20von%20B%C3%BCrgschaften.md) | Reglement betreffend Gewährung von Bürgschaften |  | 1976-03-02 | 1976-03-02 |
 | [819.870](819.870%20Verordnung%20betreffend%20Gew%C3%A4hrung%20von%20B%C3%BCrgschaften%20im%20Zusammenhang%E2%80%A6%20%28COVID-19%20B%C3%BCrgschaftsverordnung%29.md) | Verordnung betreffend Gewährung von Bürgschaften im Zusammenhang mit dem COVID-19-Virus | COVID-19 Bürgschaftsverordnung | 2020-03-25 | 2020-03-25 ([BS RS-BS45-0000000194](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/844/pdf_file)) |
+| [819.872](819.872%20Verordnung%202%20betreffend%20Gew%C3%A4hrung%20von%20kantonalen%20Start-up-B%C3%BCrgschaften%20infolge%20COVID-19-Pandemie.md) | Verordnung 2 betreffend Gewährung von kantonalen Start-up-Bürgschaften infolge COVID-19-Pandemie | COVID-19 Start-up-Bürgschaftsverordnung 2 | 2020-12-01 | 2020-12-01 ([BS RS-BS45-0000000330](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/977/pdf_file)) |
 | [819.876](819.876%20Dringlicher%20Grossratsbeschluss%20zur%20Ausrichtung%20von%20kantonalen%20Beitr%C3%A4gen%20an%20Gesch%C3%A4ftsunkosten%E2%80%A6.md) | Dringlicher Grossratsbeschluss zur Ausrichtung von kantonalen Beiträgen an Geschäftsunkosten für Härtefälle zur Unterstützung für baselstädtische Unternehmen im Zusammenhang mit dem Coronavirus | COVID-19-GRB-Geschäftsunkosten-Härtefallunterstützung | 2020-06-28 | 2020-06-28 |
 | [819.879](819.879%20Verordnung%20betreffend%20Unterst%C3%BCtzungsprogramm%20insbesondere%20f%C3%BCr%20Hotellerie%20und%20Gastronomie.md) | Verordnung betreffend Unterstützungsprogramm insbesondere für Hotellerie und Gastronomie | COVID-19-Verordnung Unterstützung Hotellerie Gastronomie | 2020-11-01 | 2020-11-01 ([BS RS-BS45-0000000310](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/953/pdf_file)) |
