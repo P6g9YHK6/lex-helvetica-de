@@ -2,16 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [415.60](415.60%20Reglement%20%C3%BCber%20die%20Weiterbildung%20%28Lebenslanges%20Lernen%29%20an%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28RVO%20WB%29.md) | Reglement über die Weiterbildung (Lebenslanges Lernen) an der Universität Zürich | RVO WB | 2006-12-01 | 2006-12-01 |
+| [415.60](415.60%20Rahmenverordnung%20%C3%BCber%20die%20Weiterbildung%20an%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28RVO%20WB%29.md) | Rahmenverordnung über die Weiterbildung an der Universität Zürich | RVO WB | 2006-12-01 | 2020-12-01 |
 | [415.611](415.611%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Applied%20Ethics%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Applied Ethics an der Philosophischen, der Theologischen und der Medizinischen Fakultät der Universität Zürich |  | 2005-01-01 | 2017-02-01 |
 | [415.613](415.613%20Verordnung%20%C3%BCber%20den%20Weiterbildungsstudiengang%20MAS%20in%20Kognitiver%20Verhaltenstherapie%E2%80%A6.md) | Verordnung über den Weiterbildungsstudiengang MAS in Kognitiver Verhaltenstherapie und Verhaltensmedizin an der Philosophischen Fakultät der Universität Zürich |  | 2004-04-01 | 2013-12-01 |
-| [415.615](415.615%20Verordnung%20%C3%BCber%20die%20Studieng%C3%A4nge%20%C2%ABMaster%20of%20Advanced%20Studies%E2%80%A6%20%28CAS%20International%20Organisations%29.md) | Verordnung über die Studiengänge «Master of Advanced Studies in International Organisations of the University of Zurich» (MAS International Organisations) sowie «Certificate of Advanced Studies in International Organisations of the University of Zurich» (CAS International Organisations) |  | 2007-02-01 | 2007-02-01 |
 | [415.618](415.618%20Verordnung%20%C3%BCber%20den%20Weiterbildungsstudiengang%20DAS%20in%20Psychotraumatologie%20an%20der%20Medizinischen%E2%80%A6.md) | Verordnung über den Weiterbildungsstudiengang DAS in Psychotraumatologie an der Medizinischen Fakultät der Universität Zürich |  | 2007-09-15 | 2014-06-01 |
 | [415.619](415.619%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20DAS%20und%20MAS%20in%20Neuropsychologie%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge DAS und MAS in Neuropsychologie an der Philosophischen Fakultät der Universität Zürich |  | 2007-11-01 | 2018-10-01 |
 | [415.621](415.621%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20Executive%20Master%20in%20Arts%20Administration%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und Executive Master in Arts Administration an der Philosophischen und der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich |  | 2010-02-01 | 2017-12-01 |
