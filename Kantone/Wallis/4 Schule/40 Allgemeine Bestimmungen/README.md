@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [400.101](400.101%20Reglement%20betreffend%20die%20%C3%9Cbernahme%20von%20Kosten%20f%C3%BCr%20Schulmaterial%20und%20kulturelle%20und%20sportliche%E2%80%A6.md) | Reglement betreffend die Übernahme von Kosten für Schulmaterial und kulturelle und sportliche Aktivitäten in Zusammenhang mit der obligatorischen Schule |  | 2019-08-01 | 2020-08-01 ([VS 2020-069](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/902/pdf_file)) |
 | [400.102](400.102%20Reglement%20%C3%BCber%20Turnen%20und%20Sport%20in%20der%20Schule.md) | Reglement über Turnen und Sport in der Schule |  | 1977-04-27 | 2015-08-01 |
 | [400.103](400.103%20Beschluss%20betreffend%20den%20Verkehrsunterricht%20in%20der%20Schule.md) | Beschluss betreffend den Verkehrsunterricht in der Schule |  | 2000-07-07 | 2015-08-01 |
+| [400.104](400.104%20Reglement%20%C3%BCber%20die%20Anwendungsmodalit%C3%A4ten%20der%20Aktion%20Schneesports%20%28RASS%29.md) | Reglement über die Anwendungsmodalitäten der Aktion Schneesports | RASS | 2020-12-01 | 2020-12-01 ([VS 2020-119](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1010/pdf_file)) |
 | [400.105](400.105%20Reglement%20%C3%BCber%20die%20amtliche%20Unterzeichnung%20und%20die%20Verwendung%20von%20staatlichen%20Stempeln%20bei%20Diplomen%E2%80%A6.md) | Reglement über die amtliche Unterzeichnung und die Verwendung von staatlichen Stempeln bei Diplomen oder ähnlichen Dokumenten privater Anstalten |  | 1999-01-01 | 1999-01-01 |
 | [400.106](400.106%20Reglement%20%C3%BCber%20die%20Anerkennung%20einer%20privaten%20Sekundar-%20oder%20Mittelschule.md) | Reglement über die Anerkennung einer privaten Sekundar- oder Mittelschule |  | 1965-11-01 | 1965-11-01 |
 | [400.107](400.107%20Reglement%20%C3%BCber%20das%20Schulinspektorat%20der%20obligatorischen%20Schulzeit%20und%20des%20Unterrichts%E2%80%A6.md) | Reglement über das Schulinspektorat der obligatorischen Schulzeit und des Unterrichts der Sekundarstufe II |  | 2005-01-01 | 2015-08-01 |
