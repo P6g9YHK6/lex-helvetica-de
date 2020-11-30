@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [0.742.140.25](0.742.140.25%20%C3%9Cbereinkommen%20zwischen%20der%20Verwaltung%20der%20Italienischen%20Staatsbahnen%20und%20der%20Verwaltung%E2%80%A6%20%281906%29.md) | Übereinkommen vom 19. Februar 1906 zwischen der Verwaltung der Italienischen Staatsbahnen und der Verwaltung der Schweizerischen Bundesbahnen betreffend den Betrieb des internationalen Bahnhofes Domodossola und den Austausch des Rollmaterials |  | 1906-06-01 | 1906-06-01 ([AS 22 246](https://fedlex.data.admin.ch/eli/oc/22/246_232_224)) |
 | [0.742.140.26](0.742.140.26%20%C3%9Cbereinkommen%20mit%20Italien%20zur%20Regelung%20des%20Polizeidienstes%20in%20dem%20internationalen%20Bahnhof%E2%80%A6%20%281906%29.md) | Übereinkommen vom 18. Januar 1906 zwischen der Schweiz und Italien zur Regelung des Polizeidienstes in dem internationalen Bahnhof Domodossola |  | 1906-05-25 | 1906-05-25 ([AS 22 203](https://fedlex.data.admin.ch/eli/oc/22/203_217_209)) |
 | [0.742.140.27](0.742.140.27%20Vereinbarung%20mit%20Italien%20betreffend%20milit%C3%A4rische%20Arbeiten%20im%20Simplontunnel%20%281908%29.md) | Vereinbarung mit Italien vom 17. November/26. Dezember 1908 betreffend militärische Arbeiten im Simplontunnel |  | 1908-12-26 | 1908-12-26 ([AS 25 1](https://fedlex.data.admin.ch/eli/oc/25/1_1_1)) |
+| [0.742.140.28](0.742.140.28%20Abkommen%20mit%20der%20Regierung%20der%20Italienischen%20Republik%20%C3%BCber%20die%20Entwicklung%20der%20Bahninfrastruktur%E2%80%A6%20%282020%29.md) | Abkommen vom 3. September 2020 zwischen dem Schweizerischen Bundesrat und der Regierung der Italienischen Republik über die Entwicklung der Bahninfrastruktur auf den Strecken zwischen der Schweiz und Italien auf der Lötschberg-Simplon-Achse |  | 2020-12-01 | 2020-12-01 ([AS 2020 6357](https://fedlex.data.admin.ch/eli/oc/2020/1041)) |
