@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -23,4 +23,5 @@
 | [613.12](613.12%20Kantonsratsbeschluss%20betreffend%20Genehmigung%20vorgezogener%20Budgetkredite%202021%E2%80%932023%E2%80%A6%20%28COVID-19%29.md) | Kantonsratsbeschluss betreffend Genehmigung vorgezogener Budgetkredite 2021–2023 für die individuelle Prämienverbilligung in der Krankenpflegeversicherung (COVID-19) |  | 2020-11-07 | 2020-11-07 ([ZG 2020/062](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2787/pdf_file)) |
 | [613.13](613.13%20Kantonsratsbeschluss%20betreffend%20Kreditausfallgarantie%20zugunsten%E2%80%A6%20%28COVID-19-Kreditausfallgarantie%29.md) | Kantonsratsbeschluss betreffend Kreditausfallgarantie zugunsten der Zuger Kantonalbank und weiterer Banken im Kanton Zug infolge des Coronavirus (COVID-19-Kreditausfallgarantie) | COVID-19-Kreditausfallgarantie | 2020-11-07 | 2020-11-07 ([ZG 2020/063](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2788/pdf_file)) |
 | [613.14](613.14%20Kantonsratsbeschluss%20betreffend%20B%C3%BCrgschaft%20zur%20Sicherung%20von%20Bankkrediten%E2%80%A6%20%28COVID-19-Startup-B%C3%BCrgschaft%29.md) | Kantonsratsbeschluss betreffend Bürgschaft zur Sicherung von Bankkrediten an qualifizierte Startup-Unternehmen (COVID-19-Startup-Bürgschaft) | COVID-19-Startup-Bürgschaft | 2020-11-07 | 2020-11-07 |
+| [613.15](613.15%20Kantonsratsbeschluss%20betreffend%20Nachtragskredit%20Nr.%203%20zum%20Budget%202020%20und%20Nachtragskredit%20Nr.%201%E2%80%A6.md) | Kantonsratsbeschluss betreffend Nachtragskredit Nr. 3 zum Budget 2020 und Nachtragskredit Nr. 1 zum Budget 2021 im Zusammenhang mit Covid-19 (Kredit für die kantonale Verwaltung und die Gerichte) |  | 2020-12-05 | 2020-12-05 ([ZG 2020/080](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2811/pdf_file)) |
 | [613.16](613.16%20Kantonsratsbeschluss%20betreffend%20H%C3%A4rtefallmassnahmen%20f%C3%BCr%20Unternehmen%E2%80%A6%20%28Covid-19-H%C3%A4rtef%C3%A4lle%29.md) | Kantonsratsbeschluss betreffend Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie | Covid-19-Härtefälle | 2020-12-01 | 2020-12-01 |
