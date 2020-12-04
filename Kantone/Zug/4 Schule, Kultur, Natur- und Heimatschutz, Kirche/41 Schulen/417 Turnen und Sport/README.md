@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [417.1](417.1%20Sportgesetz.md) | Sportgesetz |  | 2003-01-01 | 2019-01-01 |
+| [417.1](417.1%20Sportgesetz.md) | Sportgesetz |  | 2003-01-01 | 2020-12-05 ([ZG 2020/082](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2806/pdf_file)) |
 | [417.16](417.16%20Verordnung%20%C3%BCber%20den%20Sportfonds.md) | Verordnung über den Sportfonds |  | 2006-01-01 | 2020-12-05 ([ZG 2020/081](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2805/pdf_file)) |
 | [417.2](417.2%20Kantonsratsbeschluss%20betreffend%20Beitrag%20des%20Kantons%20Zug%20an%20die%20Aufbaukosten%20des%20OYM-Colleges.md) | Kantonsratsbeschluss betreffend Beitrag des Kantons Zug an die Aufbaukosten des OYM-Colleges |  | 2019-10-01 | 2019-10-01 ([ZG 2019/056](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2689/pdf_file)) |
