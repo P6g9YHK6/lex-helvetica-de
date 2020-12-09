@@ -4,7 +4,7 @@ nr: "VIII A/61/3"
 title: "Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und dessen Auswirkungen im Kanton Glarus"
 short: "COVID-19-Verordnung GL"
 link: "https://www.lexfind.ch/fe/de/tol/32379"
-version_date: "2020-10-01"
+version_date: "2020-12-10"
 type: "Verordnung"
 in_force_since: "2020-04-01"
 source_format: "pdf"
@@ -16,7 +16,7 @@ source_format: "pdf"
 
 ## (COVID-19-Verordnung GL)
 
-Vom 31. März 2020 (Stand 1. Oktober 2020)
+Vom 31. März 2020 (Stand 10. Dezember 2020)
 
 Der Regierungsrat,
 
@@ -83,15 +83,31 @@ erlässt:
 
 <sup>2</sup> …… *
 
+#### Art. 5b * …… <a id="art-5b"></a>
+
 ## VIII A/61/3
 
 ### Art.
 
-5b * Bewilligung von Grossveranstaltungen
+5c * Skigebiete
 
-<sup>1</sup> Zuständige kantonale Behörde für die Bewilligung von Veranstaltungen mit mehr als 1000 Besucherinnen und Besucher beziehungsweise mehr als 1000 Mitwirkenden (Grossveranstaltungen) gemäss Artikel 6a COVID-19-Verordnung besondere Lage ist: a. der Regierungsrat für politische Veranstaltungen; b. das Departement Volkswirtschaft und Inneres für alle übrigen Veranstaltungen.
+<sup>1</sup> Zuständige kantonale Behörde für die Bewilligung von Skigebieten gemäss Artikel 5c COVID-19-Verordnung besondere Lage ist das Departement Volkswirtschaft und Inneres.
 
-<sup>2</sup> Gesuche für die Bewilligung einer Grossveranstaltung sind mindestens 30 Tage vor Durchführung der Veranstaltung schriftlich und unter Beilage der notwendigen Unterlagen im Sinne von Artikel 6a COVID-19-Verordnung besondere Lage und deren Anhang bei der zuständigen kantonalen Behörde einzureichen.
+### Art.
+
+5d * Zusätzliche Massnahmen für Veranstaltungen
+
+<sup>1</sup> In Abweichung von Artikel 6 Absatz 1 COVID-19-Verordnung besondere Lage ist die Durchführung von Veranstaltungen mit über 10 Personen verboten.
+
+<sup>2</sup> Nicht mitzuzählen sind dabei Personen, die im Rahmen ihrer beruflichen Tätigkeit an der Veranstaltung mitwirken oder helfen, die Veranstaltung durchzuführen.
+
+<sup>3</sup> Vom Verbot nach Absatz 1 nicht erfasst sind Veranstaltungen gemäss den Artikeln 6c–6f COVID-19-Verordnung besondere Lage sowie religiöse Veranstaltungen und Beerdigungen. Für diese Veranstaltungen gelten die Vorgaben des Bundes.
+
+### Art.
+
+5e * Zusätzliche Massnahmen im öffentlichen Raum
+
+<sup>1</sup> In Abweichung von Artikel 3c Absatz 1 COVID-19-Verordnung besondere Lage sind Menschenansammlungen von mehr als 10 Personen im öffentlichen Raum verboten.
 
 ### Art.
 
@@ -113,6 +129,8 @@ erlässt:
 
 9 * ……
 
+## VIII A/61/3
+
 ### 4. Wirtschaftliche Massnahmen
 
 #### Art.
@@ -123,13 +141,9 @@ erlässt:
 
 <sup>2</sup> Die Frist für die Einreichung der Steuererklärungen 2019 wird bis 30. Juni 2020 verlängert.
 
-<sup>3</sup> Auf Antrag hin können: a. Steuerguthaben ausbezahlt werden;
+<sup>3</sup> Auf Antrag hin können: a. Steuerguthaben ausbezahlt werden; die Zahlungsfristen für die provisorischen Steuerrechnungen 2020 erb. streckt werden; c. die provisorischen Steuerrechnungen angepasst werden.
 
-## VIII A/61/3
-
-b. die Zahlungsfristen für die provisorischen Steuerrechnungen 2020 erstreckt werden; c. die provisorischen Steuerrechnungen angepasst werden.
-
-### Art.
+#### Art.
 
 11 Zahlungsfristen der öffentlichen Hand
 
@@ -141,7 +155,7 @@ b. die Zahlungsfristen für die provisorischen Steuerrechnungen 2020 erstreckt w
 
 [^art-4]: GS VI A/1/2
 
-### Art.
+#### Art.
 
 11a * Ausfallentschädigungen für Institutionen der familienergänzenden Kinderbetreuung
 
@@ -154,6 +168,8 @@ b. die Zahlungsfristen für die provisorischen Steuerrechnungen 2020 erstreckt w
 #### Art.
 
 ### 12 * ……
+
+## VIII A/61/3
 
 ### 6. Strafbestimmungen
 
@@ -169,15 +185,15 @@ b. die Zahlungsfristen für die provisorischen Steuerrechnungen 2020 erstreckt w
 
 <sup>1</sup> Die Allgemeinverfügung bezüglich Massnahmen zur Bekämpfung des Coronavirus (COVID-19) des Departements Finanzen und Gesundheit vom 17. März 2020 wird aufgehoben.
 
-## VIII A/61/3
-
-### Art.
+#### Art.
 
 15 Geltungsdauer
 
 <sup>1</sup> Diese Verordnung gilt bis am 31. Dezember 2020. *
 
 <sup>2</sup> …… *
+
+<sup>3</sup> Die Bestimmungen der Artikel 5d und 5e gelten bis am 23. Dezember 2020. *
 
 ## VIII A/61/3
 
@@ -243,6 +259,11 @@ b. die Zahlungsfristen für die provisorischen Steuerrechnungen 2020 erstreckt w
 | 02.07.2020 | 06.07.2020 | Art. 15 Abs. 1 | geändert | SBE 2020 22 |
 | 02.07.2020 | 06.07.2020 | Art. 15 Abs. 2 | aufgehoben | SBE 2020 22 |
 | 15.09.2020 | 01.10.2020 | Art. 5b | eingefügt | SBE 2020 29 |
+| 08.12.2020 | 10.12.2020 | Art. 5b | aufgehoben | SBE 2020 36 |
+| 08.12.2020 | 10.12.2020 | Art. 5c | eingefügt | SBE 2020 36 |
+| 08.12.2020 | 10.12.2020 | Art. 5d | eingefügt | SBE 2020 36 |
+| 08.12.2020 | 10.12.2020 | Art. 5e | eingefügt | SBE 2020 36 |
+| 08.12.2020 | 10.12.2020 | Art. 15 Abs. 3 | eingefügt | SBE 2020 36 |
 
 ## VIII A/61/3
 
@@ -272,7 +293,15 @@ b. die Zahlungsfristen für die provisorischen Steuerrechnungen 2020 erstreckt w
 | Art. 5a Abs. 2 | 02.06.2020 | 06.06.2020 | geändert | SBE 2020 19 |
 | Art. 5a Abs. 2 | 02.07.2020 | 06.07.2020 | aufgehoben | SBE 2020 22 |
 
-### Art. 5b <sup>15.09.2020</sup> <sup>01.10.2020</sup> <sup>eingefügt</sup> <sup>SBE 2020 29</sup> <a id="art-5b"></a>
+### Art. 5b <sup>15.09.2020</sup> <sup>01.10.2020</sup> <sup>eingefügt</sup> <sup>SBE 2020 29</sup> <a id="art-5b-2"></a>
+
+### Art. 5b <sup>08.12.2020</sup> <sup>10.12.2020</sup> <sup>aufgehoben</sup> <sup>SBE 2020 36</sup> <a id="art-5b-3"></a>
+
+### Art. 5c <sup>08.12.2020</sup> <sup>10.12.2020</sup> <sup>eingefügt</sup> <sup>SBE 2020 36</sup> <a id="art-5c"></a>
+
+### Art. 5d <sup>08.12.2020</sup> <sup>10.12.2020</sup> <sup>eingefügt</sup> <sup>SBE 2020 36</sup> <a id="art-5d"></a>
+
+### Art. 5e <sup>08.12.2020</sup> <sup>10.12.2020</sup> <sup>eingefügt</sup> <sup>SBE 2020 36</sup> <a id="art-5e"></a>
 
 ### Art. 6 <sup>02.07.2020</sup> <sup>06.07.2020</sup> <sup>Sachüberschrift geänd.</sup> <sup>SBE 2020 22</sup> <a id="art-6"></a>
 
@@ -298,17 +327,19 @@ b. die Zahlungsfristen für die provisorischen Steuerrechnungen 2020 erstreckt w
 | Art. 7 Abs. 2 | 09.06.2020 | 10.06.2020 | geändert | SBE 2020 21 |
 | Art. 7 Abs. 2, c. | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
 | Art. 7 Abs. 2, d. | 05.05.2020 | 11.05.2020 | eingefügt | SBE 2020 15 |
+
+## VIII A/61/3
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
 | Art. 7 Abs. 2a | 19.05.2020 | 20.05.2020 | eingefügt | SBE 2020 17 |
 | Art. 7 Abs. 3 | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
 | Art. 7 Abs. 4 | 05.05.2020 | 11.05.2020 | aufgehoben | SBE 2020 15 |
 
 ### Art. 8 <sup>02.07.2020</sup> <sup>06.07.2020</sup> <sup>aufgehoben</sup> <sup>SBE 2020 22</sup> <a id="art-8"></a>
 
-## VIII A/61/3
-
-| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
-|---|---|---|---|---|
 | Art. 8 Abs. 1 | 19.05.2020 | 20.05.2020 | geändert | SBE 2020 17 |
+|---|---|---|---|---|
 
 ### Art. 9 <sup>02.07.2020</sup> <sup>06.07.2020</sup> <sup>aufgehoben</sup> <sup>SBE 2020 22</sup> <a id="art-9"></a>
 
@@ -332,3 +363,4 @@ b. die Zahlungsfristen für die provisorischen Steuerrechnungen 2020 erstreckt w
 | Art. 15 Abs. 2 | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
 | Art. 15 Abs. 2 | 02.06.2020 | 06.06.2020 | geändert | SBE 2020 19 |
 | Art. 15 Abs. 2 | 02.07.2020 | 06.07.2020 | aufgehoben | SBE 2020 22 |
+| Art. 15 Abs. 3 | 08.12.2020 | 10.12.2020 | eingefügt | SBE 2020 36 |
