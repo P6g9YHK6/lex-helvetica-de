@@ -4,7 +4,7 @@ nr: "VIII A/61/3"
 title: "Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und dessen Auswirkungen im Kanton Glarus"
 short: "COVID-19-Verordnung GL"
 link: "https://www.lexfind.ch/fe/de/tol/32379"
-version_date: "2020-10-01"
+version_date: "2020-12-10"
 type: "Verordnung"
 in_force_since: "2020-04-01"
 source_format: "pdf"
@@ -16,7 +16,7 @@ source_format: "pdf"
 
 ## (COVID-19-Verordnung GL)
 
-## Vom 31. März 2020 (Stand 1. Oktober 2020)
+## Vom 31. März 2020 (Stand 10. Dezember 2020)
 
 ## Der Regierungsrat, gestützt auf Artikel 99 Absatz 1 Buchstabe d der Verfassung des Kantons Glarus1) und Artikel 17 Absatz 1 des Bevölkerungsschutzgesetzes2), erlässt:
 
@@ -62,17 +62,29 @@ source_format: "pdf"
 
 ### 2 …… *
 
+#### Art. 5b * …… <a id="art-5b"></a>
+
 1\) GS II E/2
 
 ## GS VI E/211/2
 
 ## VIII A/61/3
 
-### Art. 5b * Bewilligung von Grossveranstaltungen <a id="art-5b"></a>
+### Art. 5c * Skigebiete <a id="art-5c"></a>
 
-### 1 Zuständige kantonale Behörde für die Bewilligung von Veranstaltungen mit mehr als 1000 Besucherinnen und Besucher beziehungsweise mehr als 1000 Mitwirkenden (Grossveranstaltungen) gemäss Artikel 6a COVID-19-Verordnung besondere Lage ist: a. der Regierungsrat für politische Veranstaltungen; b. das Departement Volkswirtschaft und Inneres für alle übrigen Veranstaltungen.
+### 1 Zuständige kantonale Behörde für die Bewilligung von Skigebieten gemäss Artikel 5c COVID-19-Verordnung besondere Lage ist das Departement Volkswirtschaft und Inneres.
 
-### 2 Gesuche für die Bewilligung einer Grossveranstaltung sind mindestens 30 Tage vor Durchführung der Veranstaltung schriftlich und unter Beilage der notwendigen Unterlagen im Sinne von Artikel 6a COVID-19-Verordnung besondere Lage und deren Anhang bei der zuständigen kantonalen Behörde einzureichen.
+#### Art. 5d * Zusätzliche Massnahmen für Veranstaltungen <a id="art-5d"></a>
+
+### 1 In Abweichung von Artikel 6 Absatz 1 COVID-19-Verordnung besondere Lage ist die Durchführung von Veranstaltungen mit über 10 Personen verboten.
+
+### 2 Nicht mitzuzählen sind dabei Personen, die im Rahmen ihrer beruflichen Tätigkeit an der Veranstaltung mitwirken oder helfen, die Veranstaltung durchzuführen.
+
+### 3 Vom Verbot nach Absatz 1 nicht erfasst sind Veranstaltungen gemäss den Artikeln 6c–6f COVID-19-Verordnung besondere Lage sowie religiöse Veranstaltungen und Beerdigungen. Für diese Veranstaltungen gelten die Vorgaben des Bundes.
+
+#### Art. 5e * Zusätzliche Massnahmen im öffentlichen Raum <a id="art-5e"></a>
+
+### 1 In Abweichung von Artikel 3c Absatz 1 COVID-19-Verordnung besondere Lage sind Menschenansammlungen von mehr als 10 Personen im öffentlichen Raum verboten.
 
 #### Art. 6 Erleichterungen * <a id="art-6"></a>
 
@@ -86,6 +98,8 @@ source_format: "pdf"
 
 #### Art. 9 * …… <a id="art-9"></a>
 
+## VIII A/61/3
+
 ### 4. Wirtschaftliche Massnahmen
 
 #### Art. 10 Kantons- und Gemeindesteuern <a id="art-10"></a>
@@ -96,13 +110,9 @@ source_format: "pdf"
 
 ### 2020 verlängert.
 
-### 3 Auf Antrag hin können: a. Steuerguthaben ausbezahlt werden;
+### 3 Auf Antrag hin können: a. Steuerguthaben ausbezahlt werden; die Zahlungsfristen für die provisorischen Steuerrechnungen 2020 erb. streckt werden; c. die provisorischen Steuerrechnungen angepasst werden.
 
-## VIII A/61/3
-
-## b. die Zahlungsfristen für die provisorischen Steuerrechnungen 2020 erstreckt werden; c. die provisorischen Steuerrechnungen angepasst werden.
-
-### Art. 11 Zahlungsfristen der öffentlichen Hand <a id="art-11"></a>
+#### Art. 11 Zahlungsfristen der öffentlichen Hand <a id="art-11"></a>
 
 ### 1 Kanton, Gemeinden und die dem Finanzhaushaltgesetz1) unterstellten juristischen Personen des öffentlichen Rechts begleichen Rechnungen (Kreditoren) möglichst umgehend, in der Regel innert 10 Tagen.
 
@@ -118,6 +128,12 @@ source_format: "pdf"
 
 #### Art. 12 * …… <a id="art-12"></a>
 
+1\) GS VI A/1/2
+
+## SR 862.1
+
+## VIII A/61/3
+
 ### 6. Strafbestimmungen
 
 #### Art. 13 * …… <a id="art-13"></a>
@@ -130,17 +146,15 @@ source_format: "pdf"
 
 ### 17. März 2020 wird aufgehoben.
 
-1\) GS VI A/1/2
-
-## SR 862.1
-
-## VIII A/61/3
-
-### Art. 15 Geltungsdauer <a id="art-15"></a>
+#### Art. 15 Geltungsdauer <a id="art-15"></a>
 
 ### 1 Diese Verordnung gilt bis am 31. Dezember 2020. *
 
 ### 2 …… *
+
+### 3 Die Bestimmungen der Artikel 5d und 5e gelten bis am 23. Dezember
+
+### 2020. *
 
 ## VIII A/61/3
 
@@ -208,6 +222,11 @@ source_format: "pdf"
 | 02.07.2020 | 06.07.2020 | Art. 15 Abs. 1 | geändert | SBE 2020 22 |
 | 02.07.2020 | 06.07.2020 | Art. 15 Abs. 2 | aufgehoben | SBE 2020 22 |
 | 15.09.2020 | 01.10.2020 | Art. 5b | eingefügt | SBE 2020 29 |
+| 08.12.2020 | 10.12.2020 | Art. 5b | aufgehoben | SBE 2020 36 |
+| 08.12.2020 | 10.12.2020 | Art. 5c | eingefügt | SBE 2020 36 |
+| 08.12.2020 | 10.12.2020 | Art. 5d | eingefügt | SBE 2020 36 |
+| 08.12.2020 | 10.12.2020 | Art. 5e | eingefügt | SBE 2020 36 |
+| 08.12.2020 | 10.12.2020 | Art. 15 Abs. 3 | eingefügt | SBE 2020 36 |
 
 ## VIII A/61/3
 
@@ -248,6 +267,26 @@ source_format: "pdf"
 | 15.09.2020 | 01.10.2020 | eingefügt | SBE 2020 29 |
 |---|---|---|---|
 
+### Art. 5b <a id="art-5b-3"></a>
+
+| 08.12.2020 | 10.12.2020 | aufgehoben | SBE 2020 36 |
+|---|---|---|---|
+
+### Art. 5c <a id="art-5c-2"></a>
+
+| 08.12.2020 | 10.12.2020 | eingefügt | SBE 2020 36 |
+|---|---|---|---|
+
+### Art. 5d <a id="art-5d-2"></a>
+
+| 08.12.2020 | 10.12.2020 | eingefügt | SBE 2020 36 |
+|---|---|---|---|
+
+### Art. 5e <a id="art-5e-2"></a>
+
+| 08.12.2020 | 10.12.2020 | eingefügt | SBE 2020 36 |
+|---|---|---|---|
+
 ### Art. 6 <a id="art-6-2"></a>
 
 | 02.07.2020 | 06.07.2020 | Sachüberschrift geänd. | SBE 2020 22 | |
@@ -277,21 +316,21 @@ source_format: "pdf"
 | Art. 7 Abs. 2 | 09.06.2020 | 10.06.2020 | geändert | SBE 2020 21 |
 | Art. 7 Abs. 2, c. | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
 | Art. 7 Abs. 2, d. | 05.05.2020 | 11.05.2020 | eingefügt | SBE 2020 15 |
-| Art. 7 Abs. 2a | 19.05.2020 | 20.05.2020 | eingefügt | SBE 2020 17 |
-| Art. 7 Abs. 3 | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
-| Art. 7 Abs. 4 | 05.05.2020 | 11.05.2020 | aufgehoben | SBE 2020 15 |
-
-### Art. 8 <a id="art-8-2"></a>
-
-| 02.07.2020 | 06.07.2020 | aufgehoben | SBE 2020 22 |
-|---|---|---|---|
 
 ## VIII A/61/3
 
 ## Element Beschluss Inkrafttreten Änderung SBE Fundstelle
 
-| Art. 8 Abs. 1 | 19.05.2020 | 20.05.2020 | geändert | SBE 2020 17 |
+| Art. 7 Abs. 2a | 19.05.2020 | 20.05.2020 | eingefügt | SBE 2020 17 |
 |---|---|---|---|---|
+| Art. 7 Abs. 3 | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
+| Art. 7 Abs. 4 | 05.05.2020 | 11.05.2020 | aufgehoben | SBE 2020 15 |
+
+### Art. 8 <a id="art-8-2"></a>
+
+| 02.07.2020 | 06.07.2020 | aufgehoben | SBE 2020 22 | |
+|---|---|---|---|---|
+| Art. 8 Abs. 1 | 19.05.2020 | 20.05.2020 | geändert | SBE 2020 17 |
 
 ### Art. 9 <a id="art-9-2"></a>
 
@@ -323,3 +362,4 @@ source_format: "pdf"
 | Art. 15 Abs. 2 | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
 | Art. 15 Abs. 2 | 02.06.2020 | 06.06.2020 | geändert | SBE 2020 19 |
 | Art. 15 Abs. 2 | 02.07.2020 | 06.07.2020 | aufgehoben | SBE 2020 22 |
+| Art. 15 Abs. 3 | 08.12.2020 | 10.12.2020 | eingefügt | SBE 2020 36 |
