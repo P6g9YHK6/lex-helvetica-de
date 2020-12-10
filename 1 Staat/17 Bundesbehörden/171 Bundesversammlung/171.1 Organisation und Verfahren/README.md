@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [171.10](171.10%20Bundesgesetz%20%C3%BCber%20die%20Bundesversammlung%20%28Parlamentsgesetz%2C%20ParlG%29.md) | Bundesgesetz vom 13. Dezember 2002 über die Bundesversammlung (Parlamentsgesetz, ParlG) | ParlG | 2003-12-01 | 2019-12-02 ([AS 2018 3461](https://fedlex.data.admin.ch/eli/oc/2018/562)) |
+| [171.10](171.10%20Bundesgesetz%20%C3%BCber%20die%20Bundesversammlung%20%28Parlamentsgesetz%2C%20ParlG%29.md) | Bundesgesetz vom 13. Dezember 2002 über die Bundesversammlung (Parlamentsgesetz, ParlG) | ParlG | 2003-12-01 | 2020-12-11 ([AS 2020 5375](https://fedlex.data.admin.ch/eli/oc/2020/930)) |
 | [171.105](171.105%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20die%20Redaktionskommission.md) | Verordnung der Bundesversammlung vom 3. Oktober 2003 über die Redaktionskommission |  | 2003-12-01 | 2003-12-01 ([AS 2003 3601](https://fedlex.data.admin.ch/eli/oc/2003/511)) |
 | [171.115](171.115%20Verordnung%20der%20Bundesversammlung%20zum%20Parlamentsgesetz%E2%80%A6%20%28Parlamentsverwaltungsverordnung%2C%20ParlVV%29.md) | Verordnung der Bundesversammlung vom 3. Oktober 2003 zum Parlamentsgesetz und über die Parlamentsverwaltung (Parlamentsverwaltungsverordnung, ParlVV) | ParlVV | 2003-12-01 | 2019-12-02 ([AS 2018 3467](https://fedlex.data.admin.ch/eli/oc/2018/563)) |
 | [171.117](171.117%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20die%20Pflege%20der%20internationalen%20Beziehungen%20des%20Parlamentes%20%28VPiB%29.md) | Verordnung der Bundesversammlung vom 28. September 2012 über die Pflege der internationalen Beziehungen des Parlamentes (VPiB) | VPiB | 2012-10-01 | 2019-12-02 ([AS 2018 3467](https://fedlex.data.admin.ch/eli/oc/2018/563)) |
