@@ -4,7 +4,7 @@ nr: "835a"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 short: "VCov19"
 link: "https://www.lexfind.ch/fe/de/tol/33004"
-version_date: "2020-10-31"
+version_date: "2020-12-12"
 type: "Verordnung"
 in_force_since: "2020-10-17"
 source_format: "pdf"
@@ -12,17 +12,17 @@ source_format: "pdf"
 
 # Nr. 835a Verordnung über Massnahmen zur Bekämpfung der Covid-19- Epidemie (VCov19)
 
-## vom 13. Oktober 2020 (Stand 31. Oktober 2020)
+## vom 13. Oktober 2020 (Stand 12. Dezember 2020)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012[^vom_13_oktober_2020_stand_31_oktober_202-1], Artikel 8 der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^vom_13_oktober_2020_stand_31_oktober_202-2] und § 54 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^vom_13_oktober_2020_stand_31_oktober_202-3], auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012[^vom_13_oktober_2020_stand_12_dezember_20-1], Artikel 8 der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^vom_13_oktober_2020_stand_12_dezember_20-2] und § 54 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^vom_13_oktober_2020_stand_12_dezember_20-3], auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_13_oktober_2020_stand_31_oktober_202-1]: SR 818.101
-[^vom_13_oktober_2020_stand_31_oktober_202-2]: SR 818.101.26
-[^vom_13_oktober_2020_stand_31_oktober_202-3]: SRL Nr. 800 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. K 2020 3305 | G 2020-074 
+[^vom_13_oktober_2020_stand_12_dezember_20-1]: SR 818.101
+[^vom_13_oktober_2020_stand_12_dezember_20-2]: SR 818.101.26
+[^vom_13_oktober_2020_stand_12_dezember_20-3]: SRL Nr. 800 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. K 2020 3305 | G 2020-074 
 
 ## 1 Gegenstand und Zweck
 
@@ -38,13 +38,25 @@ beschliesst:
 
 2a * Für das Publikum geschlossene Einrichtungen und Betriebe
 
-<sup>1</sup> Erotik- und Sexbetriebe sind für das Publikum geschlossen.
+<sup>1</sup> Für das Publikum geschlossen sind: * a. * Unterhaltungs- und Freizeiteinrichtungen, namentlich Museen, Galerien, Kinos, Casinos, Spielsalons, Bowling- und Billardzentren, b. * Indoor-Sportanlagen, wie Turnhallen, Tennishallen, Eissporthallen und Kletterhallen, sowie Hallenbäder, Wellnesszentren, Fitnesszentren und Tanzstudios, c. * Bibliotheken, Mediatheken und Archive, ausgenommen für die Ausleihe, d. * Jugendtreffs, e. * Erotik- und Sexbetriebe; Angebote von Sexarbeit, einschliesslich solcher in privaten Räumlichkeiten und auf der Strasse, sind verboten.
+
+<sup>2</sup> Von der Schliessung ausgenommen sind: * a. Sportanlagen für die Nutzung durch die obligatorischen Schulen, Leistungssportlerinnen und -sportler, die Angehörige eines nationalen Kaders eines nationalen Sportverbandes sind, und Teams, die einer Liga mit überwiegend professionellem Spielbetrieb angehören; vorbehalten bleiben allfällige Vorgaben des Bundes zu den Öffnungszeiten und zum Betrieb. b. Hallenbäder, Fitness- und Wellnesseinrichtungen in Hotels für Hotelgäste.
+
+<sup>3</sup> Für den Betrieb von Skigebieten gilt die Bewilligungspflicht gemäss Bundesrecht. *
 
 ### § 2b * … <a id="art-2b"></a>
 
 ### 3
 
 #### § 3 <a id="art-3"></a>
+
+<sup>2</sup> Sie erheben folgende Kontaktdaten der Gäste vor deren Einlass: a. Name, Vorname und Postleitzahl des Wohnortes, b. Telefonnummer, c. E-Mail-Adresse, d. Zeit des Eintritts und des Austritts aus dem Betrieb.
+
+<sup>3</sup> Die Betriebe sind bei der Erhebung der Kontaktdaten verpflichtet, die Gäste vor deren Einlass zweifelsfrei anhand eines amtlichen Ausweises zu identifizieren. Sie müssen die Telefonnummer mindestens stichprobeweise bei 20 Prozent der Gäste auf ihre Richtigkeit überprüfen und die von ihnen geprüften Nummern bei den Kontaktangaben markieren. Die erhobenen Kontaktdaten pro Tag sind so zu verwalten, dass sie auf Verlangen der Dienststelle Gesundheit und Sport innert zwei Stunden elektronisch in gegliederter Form übermittelt werden können.
+
+<sup>4</sup> Die Betriebe dürfen die erhobenen Kontaktdaten zu keinem andern Zweck verwenden. Sie stellen sicher, dass die Daten vierzehn Tage nach der Erhebung vernichtet werden.
+
+<sup>5</sup> Die Absätze 2–4 gelten sinngemäss auch für das Personal der Betriebe.
 
 #### §
 
@@ -56,33 +68,45 @@ beschliesst:
 
 #### § 4 * … <a id="art-4"></a>
 
-## 3 Maskenpflicht
+#### §
 
-### §
+4a * Öffentlicher Verkehr
 
-5 Pflichten der Betreiberinnen und Betreiber von Einrichtungen und Betrieben mit Maskenpflicht *
+<sup>1</sup> Das eigenfinanzierte Nachtnetz-Angebot der Transportunternehmen auf den Linien des öffentlichen Personenverkehrs ist einzustellen.
 
-<sup>1</sup> … *
+## 3 Massnahmen gegenüber Personen *
+
+### § 5 <a id="art-5"></a>
+
+4
 
 <sup>2</sup> … *
 
 <sup>3</sup> … *
 
-<sup>4</sup> Betreiberinnen und Betreiber von Einrichtungen und Betrieben, in deren öffentlich zugänglichen Innenräumen die Maskenpflicht gemäss Artikel 3b Absatz 1 der Covid-19- Verordnung besondere Lage[^x-1] gilt, haben die Kundinnen und Kunden beziehungsweise die Besucherinnen und Besucher durch gut sichtbare Hinweisschilder bei den Eingängen auf die Maskenpflicht hinzuweisen. Sie sind verpflichtet, die Maskenpflicht in ihrer Einrichtung oder Betrieb durchzusetzen. Personen, die keine Gesichtsmaske tragen, sind auf die Maskenpflicht aufmerksam zu machen. Bei unberechtigter Weigerung, der Maskenpflicht nachzukommen, ist ihnen der Zutritt zu verweigern beziehungsweise sind sie aus der Einrichtung oder dem Betrieb zu verweisen. *
+<sup>4</sup> Betreiberinnen und Betreiber von Einrichtungen und Betrieben, in deren öffentlich zugänglichen Innenräumen die Maskenpflicht gemäss Artikel 3b Absatz 1 der Covid-19- Verordnung besondere Lage[^art_5-1] gilt, haben die Kundinnen und Kunden beziehungsweise die Besucherinnen und Besucher durch gut sichtbare Hinweisschilder bei den Eingängen auf die Maskenpflicht hinzuweisen. Sie sind verpflichtet, die Maskenpflicht in ihrer Einrichtung oder Betrieb durchzusetzen. Personen, die keine Gesichtsmaske tragen, sind auf die Maskenpflicht aufmerksam zu machen. Bei unberechtigter Weigerung, der Maskenpflicht nachzukommen, ist ihnen der Zutritt zu verweigern beziehungsweise sind sie aus der Einrichtung oder dem Betrieb zu verweisen. *
 
-[^x-1]: SR 818.101.26
+[^art_5-1]: SR 818.101.26
 
 ### § 5a * … <a id="art-5a"></a>
 
-### § 5b * <a id="art-5b"></a>
+### §
 
-4
+5b * Personentransporte im Individualverkehr
+
+<sup>1</sup> In geschlossenen Privat- und Transportfahrzeugen gilt eine Maskenpflicht, wenn Personen transportiert werden, die nicht im gleichen Haushalt leben.
 
 ### § 6 * … <a id="art-6"></a>
 
 ### § 7 * … <a id="art-7"></a>
 
 ### § 8 * … <a id="art-8"></a>
+
+## 3a Massnahmen zum Schutz von Arbeitnehmerinnen und Arbeitnehmern *
+
+### 5
+
+#### § 8a * <a id="art-8a"></a>
 
 ## 4 Schlussbestimmungen
 
@@ -94,7 +118,7 @@ beschliesst:
 
 ### § 10 <a id="art-10"></a>
 
-5
+6
 
 Änderungstabelle - nach Paragraf
 
@@ -111,6 +135,16 @@ beschliesst:
 ### § 2 <sup>20.10.2020</sup> <sup>21.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-075</sup> <a id="art-2"></a>
 
 ### § 2a <sup>23.10.2020</sup> <sup>24.10.2020</sup> <sup>eingefügt</sup> <sup>G 2020-076</sup> <a id="art-2a"></a>
+
+| § 2a Abs. 1 | 11.12.2020 | 12.12.2020 | geändert | G 2020-098 |
+|---|---|---|---|---|
+| § 2a Abs. 1, a. | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
+| § 2a Abs. 1, b. | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
+| § 2a Abs. 1, c. | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
+| § 2a Abs. 1, d. | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
+| § 2a Abs. 1, e. | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
+| § 2a Abs. 2 | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
+| § 2a Abs. 3 | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
 
 ### § 2b <sup>23.10.2020</sup> <sup>24.10.2020</sup> <sup>eingefügt</sup> <sup>G 2020-076</sup> <a id="art-2b"></a>
 
@@ -132,6 +166,11 @@ beschliesst:
 
 ### § 4 <sup>20.10.2020</sup> <sup>21.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-075</sup> <a id="art-4"></a>
 
+### § 4a <sup>11.12.2020</sup> <sup>12.12.2020</sup> <sup>eingefügt</sup> <sup>G 2020-098</sup> <a id="art-4a"></a>
+
+| Titel 3 | 11.12.2020 | 12.12.2020 | geändert | G 2020-098 |
+|---|---|---|---|---|
+
 ### § 5 <sup>20.10.2020</sup> <sup>21.10.2020</sup> <sup>Titel geändert</sup> <sup>G 2020-075</sup> <a id="art-5"></a>
 
 | § 5 Abs. 1 | 20.10.2020 | 21.10.2020 | aufgehoben | G 2020-075 |
@@ -152,11 +191,18 @@ beschliesst:
 
 ### § 8 <sup>29.10.2020</sup> <sup>31.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-080</sup> <a id="art-8"></a>
 
-| § 10 Abs. 2 | 23.10.2020 | 24.10.2020 | eingefügt | G 2020-076 |
+| Titel 3a | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
 |---|---|---|---|---|
-| § 10 Abs. 2 | 29.10.2020 | 31.10.2020 | aufgehoben | G 2020-080 |
 
-6
+### § 8a <sup>11.12.2020</sup> <sup>12.12.2020</sup> <sup>eingefügt</sup> <sup>G 2020-098</sup> <a id="art-8a"></a>
+
+| § 10 Abs. 1 | 11.12.2020 | 12.12.2020 | geändert | G 2020-098 |
+|---|---|---|---|---|
+| § 10 Abs. 2 | 23.10.2020 | 24.10.2020 | eingefügt | G 2020-076 |
+| § 10 Abs. 2 | 29.10.2020 | 31.10.2020 | aufgehoben | G 2020-080 |
+| § 10 Abs. 2bis | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
+
+7
 
 Änderungstabelle - nach Beschlussdatum
 
@@ -194,3 +240,17 @@ beschliesst:
 | 29.10.2020 | 31.10.2020 | § 5a | aufgehoben | G 2020-080 |
 | 29.10.2020 | 31.10.2020 | § 8 | aufgehoben | G 2020-080 |
 | 29.10.2020 | 31.10.2020 | § 10 Abs. 2 | aufgehoben | G 2020-080 |
+| 11.12.2020 | 12.12.2020 | § 2a Abs. 1 | geändert | G 2020-098 |
+| 11.12.2020 | 12.12.2020 | § 2a Abs. 1, a. | eingefügt | G 2020-098 |
+| 11.12.2020 | 12.12.2020 | § 2a Abs. 1, b. | eingefügt | G 2020-098 |
+| 11.12.2020 | 12.12.2020 | § 2a Abs. 1, c. | eingefügt | G 2020-098 |
+| 11.12.2020 | 12.12.2020 | § 2a Abs. 1, d. | eingefügt | G 2020-098 |
+| 11.12.2020 | 12.12.2020 | § 2a Abs. 1, e. | eingefügt | G 2020-098 |
+| 11.12.2020 | 12.12.2020 | § 2a Abs. 2 | eingefügt | G 2020-098 |
+| 11.12.2020 | 12.12.2020 | § 2a Abs. 3 | eingefügt | G 2020-098 |
+| 11.12.2020 | 12.12.2020 | § 4a | eingefügt | G 2020-098 |
+| 11.12.2020 | 12.12.2020 | Titel 3 | geändert | G 2020-098 |
+| 11.12.2020 | 12.12.2020 | Titel 3a | eingefügt | G 2020-098 |
+| 11.12.2020 | 12.12.2020 | § 8a | eingefügt | G 2020-098 |
+| 11.12.2020 | 12.12.2020 | § 10 Abs. 1 | geändert | G 2020-098 |
+| 11.12.2020 | 12.12.2020 | § 10 Abs. 2bis | eingefügt | G 2020-098 |
