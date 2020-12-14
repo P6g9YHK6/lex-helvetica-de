@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 138](https://img.shields.io/badge/Erlasse-138-A3261F)
+![Erlasse: 139](https://img.shields.io/badge/Erlasse-139-A3261F)
 
 ## Erlasse
 
@@ -145,4 +145,5 @@
 | [790.531](790.531%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABHolzmatt%C2%BB%2C%20Biel-Benken.md) | Verordnung über das Naturschutzgebiet «Holzmatt», Biel-Benken |  | 2018-08-01 | 2018-08-01 ([BL 2018.042](https://bl.clex.ch/api/de/change_documents/file_dictionaries/471/pdf_file)) |
 | [790.532](790.532%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABHolznacht%C2%BB%2C%20Waldenburg%20und%20Langenbruck.md) | Verordnung über das Naturschutzgebiet «Holznacht», Waldenburg und Langenbruck |  | 2018-10-01 | 2018-10-01 ([BL 2018.059](https://bl.clex.ch/api/de/change_documents/file_dictionaries/490/pdf_file)) |
 | [790.533](790.533%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABHag%C2%BB%2C%20Dittingen.md) | Verordnung über das Naturschutzgebiet «Hag», Dittingen |  | 2020-12-15 | 2020-12-15 ([BL 2020.117](https://bl.clex.ch/api/de/change_documents/file_dictionaries/734/pdf_file)) |
+| [790.534](790.534%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSchellenberg%C2%BB%2C%20Langenbruck.md) | Verordnung über das Naturschutzgebiet «Schellenberg», Langenbruck |  | 2020-12-15 | 2020-12-15 ([BL 2020.118](https://bl.clex.ch/api/de/change_documents/file_dictionaries/735/pdf_file)) |
 | [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 1995-11-01 ([BL 2025.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1221/pdf_file)) |
