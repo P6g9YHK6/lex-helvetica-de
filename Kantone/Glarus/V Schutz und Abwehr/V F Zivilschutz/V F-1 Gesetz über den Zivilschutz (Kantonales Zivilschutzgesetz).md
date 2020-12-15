@@ -4,7 +4,7 @@ nr: "V F/1"
 title: "Gesetz über den Zivilschutz"
 short: "Kantonales Zivilschutzgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-F.1"
-version_date: "2014-09-01"
+version_date: "2020-12-16"
 type: "Gesetz"
 adopted: "2013-05-05"
 in_force_since: "2005-01-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Gesetz über den Zivilschutz
 
-Vom 05.05.2013 (Stand 01.09.2014)
+Vom 05.05.2013 (Stand 16.12.2020)
 
 (Erlassen von der Landsgemeinde am 5. Mai 2013)
 
@@ -163,5 +163,13 @@ Vom 05.05.2013 (Stand 01.09.2014)
 <sup>1</sup> Die Strafbarkeit von Widerhandlungen gegen die gesetzlichen Bestimmungen im Bereich des Zivilschutzes richtet sich nach den Artikeln 68 ff. BZG.
 
 ### Art. 22 … <a id="art-22"></a>
+
+## 7. Übergangsbestimmung
+
+### Art. 23 Befristete Verlängerung der Schutzdienstpflicht <a id="art-23"></a>
+
+<sup>1</sup> Die Schutzdienstpflicht für Schutzdienstpflichtige, die bei Inkrafttreten des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz bereits zwölf Jahre schutzdienstpflichtig waren oder 245 Diensttage geleistet haben, wird bis zum Ende des Jahres, in dem diese 40 Jahre alt werden, verlängert.
+
+<sup>2</sup> Die Verlängerung der Schutzdienstpflicht gilt bis zum 31. Dezember 2025.
 
 SBE 2013 23
