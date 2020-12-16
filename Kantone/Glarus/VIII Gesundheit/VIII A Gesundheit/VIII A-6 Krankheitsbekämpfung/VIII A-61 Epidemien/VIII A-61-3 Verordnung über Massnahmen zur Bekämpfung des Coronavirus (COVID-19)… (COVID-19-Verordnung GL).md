@@ -4,7 +4,7 @@ nr: "VIII A/61/3"
 title: "Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und dessen Auswirkungen im Kanton Glarus"
 short: "COVID-19-Verordnung GL"
 link: "https://www.lexfind.ch/fe/de/tol/32379"
-version_date: "2020-12-10"
+version_date: "2020-12-17"
 type: "Verordnung"
 in_force_since: "2020-04-01"
 source_format: "pdf"
@@ -16,7 +16,7 @@ source_format: "pdf"
 
 ## (COVID-19-Verordnung GL)
 
-## Vom 31. März 2020 (Stand 10. Dezember 2020)
+## Vom 31. März 2020 (Stand 17. Dezember 2020)
 
 ## Der Regierungsrat, gestützt auf Artikel 99 Absatz 1 Buchstabe d der Verfassung des Kantons Glarus<sup>1)</sup> und Artikel 17 Absatz 1 des Bevölkerungsschutzgesetzes<sup>2)</sup>, erlässt:
 
@@ -92,6 +92,12 @@ source_format: "pdf"
 
 ### 1 In Abweichung von Artikel 3c Absatz 1 COVID-19-Verordnung besondere Lage sind Menschenansammlungen von mehr als 10 Personen im öffentlichen Raum verboten.
 
+#### Art. 5f * Zusätzliche Massnahmen für die Schule <a id="art-5f"></a>
+
+### 1 In Abweichung zum publizierten Ferienplan beginnen für die Volksschulen und die Kantonsschule die Weihnachtsferien bereits am 19. Dezember 2020.
+
+### 2 Die Gemeinden sorgen für ein kostenloses Betreuungsangebot für Lernende der Primarschule vom 21. bis zum 23. Dezember 2020.
+
 #### Art. 6 Erleichterungen * <a id="art-6"></a>
 
 ### 1 Die zuständige kantonale Behörde für die Bewilligung von Erleichterungen gemäss Artikel 7 COVID-19-Verordnung besondere Lage bestimmt sich nach Artikel 5a. * a. * …… b. * ……
@@ -102,9 +108,9 @@ source_format: "pdf"
 
 #### Art. 8 * …… <a id="art-8"></a>
 
-#### Art. 9 * …… <a id="art-9"></a>
-
 ## VIII A/61/3
+
+### Art. 9 * …… <a id="art-9"></a>
 
 ### 4. Wirtschaftliche Massnahmen
 
@@ -233,6 +239,7 @@ source_format: "pdf"
 | 08.12.2020 | 10.12.2020 | Art. 5d | eingefügt | SBE 2020 36 |
 | 08.12.2020 | 10.12.2020 | Art. 5e | eingefügt | SBE 2020 36 |
 | 08.12.2020 | 10.12.2020 | Art. 15 Abs. 3 | eingefügt | SBE 2020 36 |
+| 17.12.2020 | 17.12.2020 | Art. 5f | eingefügt | SBE 2020 37 |
 
 ## VIII A/61/3
 
@@ -293,6 +300,11 @@ source_format: "pdf"
 | 08.12.2020 | 10.12.2020 | eingefügt | SBE 2020 36 |
 |---|---|---|---|
 
+### Art. 5f <a id="art-5f-2"></a>
+
+| 17.12.2020 | 17.12.2020 | eingefügt | SBE 2020 37 |
+|---|---|---|---|
+
 ### Art. 6 <a id="art-6-2"></a>
 
 | 02.07.2020 | 06.07.2020 | Sachüberschrift geänd. | SBE 2020 22 | |
@@ -321,14 +333,14 @@ source_format: "pdf"
 | Art. 7 Abs. 2 | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
 | Art. 7 Abs. 2 | 09.06.2020 | 10.06.2020 | geändert | SBE 2020 21 |
 | Art. 7 Abs. 2, c. | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
-| Art. 7 Abs. 2, d. | 05.05.2020 | 11.05.2020 | eingefügt | SBE 2020 15 |
 
 ## VIII A/61/3
 
 ## Element Beschluss Inkrafttreten Änderung SBE Fundstelle
 
-| Art. 7 Abs. 2a | 19.05.2020 | 20.05.2020 | eingefügt | SBE 2020 17 |
+| Art. 7 Abs. 2, d. | 05.05.2020 | 11.05.2020 | eingefügt | SBE 2020 15 |
 |---|---|---|---|---|
+| Art. 7 Abs. 2a | 19.05.2020 | 20.05.2020 | eingefügt | SBE 2020 17 |
 | Art. 7 Abs. 3 | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
 | Art. 7 Abs. 4 | 05.05.2020 | 11.05.2020 | aufgehoben | SBE 2020 15 |
 
