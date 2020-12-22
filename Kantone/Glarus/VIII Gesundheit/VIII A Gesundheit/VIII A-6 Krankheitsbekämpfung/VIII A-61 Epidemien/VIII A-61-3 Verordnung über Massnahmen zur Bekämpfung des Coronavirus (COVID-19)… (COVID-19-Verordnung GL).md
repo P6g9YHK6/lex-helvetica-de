@@ -4,7 +4,7 @@ nr: "VIII A/61/3"
 title: "Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und dessen Auswirkungen im Kanton Glarus"
 short: "COVID-19-Verordnung GL"
 link: "https://www.lexfind.ch/fe/de/tol/32379"
-version_date: "2020-12-17"
+version_date: "2020-12-23"
 type: "Verordnung"
 in_force_since: "2020-04-01"
 source_format: "pdf"
@@ -16,7 +16,7 @@ source_format: "pdf"
 
 ## (COVID-19-Verordnung GL)
 
-## Vom 31. März 2020 (Stand 17. Dezember 2020)
+## Vom 31. März 2020 (Stand 23. Dezember 2020)
 
 ## Der Regierungsrat, gestützt auf Artikel 99 Absatz 1 Buchstabe d der Verfassung des Kantons Glarus<sup>1)</sup> und Artikel 17 Absatz 1 des Bevölkerungsschutzgesetzes<sup>2)</sup>, erlässt:
 
@@ -80,13 +80,7 @@ source_format: "pdf"
 
 ### 1 Zuständige kantonale Behörde für die Bewilligung von Skigebieten gemäss Artikel 5c COVID-19-Verordnung besondere Lage ist das Departement Volkswirtschaft und Inneres.
 
-#### Art. 5d * Zusätzliche Massnahmen für Veranstaltungen <a id="art-5d"></a>
-
-### 1 In Abweichung von Artikel 6 Absatz 1 COVID-19-Verordnung besondere Lage ist die Durchführung von Veranstaltungen mit über 10 Personen verboten.
-
-### 2 Nicht mitzuzählen sind dabei Personen, die im Rahmen ihrer beruflichen Tätigkeit an der Veranstaltung mitwirken oder helfen, die Veranstaltung durchzuführen.
-
-### 3 Vom Verbot nach Absatz 1 nicht erfasst sind Veranstaltungen gemäss den Artikeln 6c–6f COVID-19-Verordnung besondere Lage sowie religiöse Veranstaltungen und Beerdigungen. Für diese Veranstaltungen gelten die Vorgaben des Bundes.
+#### Art. 5d * …… <a id="art-5d"></a>
 
 #### Art. 5e * Zusätzliche Massnahmen im öffentlichen Raum <a id="art-5e"></a>
 
@@ -102,15 +96,19 @@ source_format: "pdf"
 
 ### 1 Die zuständige kantonale Behörde für die Bewilligung von Erleichterungen gemäss Artikel 7 COVID-19-Verordnung besondere Lage bestimmt sich nach Artikel 5a. * a. * …… b. * ……
 
+#### Art. 6a * Zustimmungsvorbehalt <a id="art-6a"></a>
+
+### 1 Wesentliche Entscheide gemäss den Artikeln 5c und 6 bedürfen der vorgängigen Zustimmung des Regierungsrates.
+
 ### 3. Massnahmen gegenüber Einrichtungen der Gesundheitsversorgung
 
 #### Art. 7 * …… * <a id="art-7"></a>
 
 #### Art. 8 * …… <a id="art-8"></a>
 
-## VIII A/61/3
+#### Art. 9 * …… <a id="art-9"></a>
 
-### Art. 9 * …… <a id="art-9"></a>
+## VIII A/61/3
 
 ### 4. Wirtschaftliche Massnahmen
 
@@ -164,9 +162,7 @@ source_format: "pdf"
 
 ### 2 …… *
 
-### 3 Die Bestimmungen der Artikel 5d und 5e gelten bis am 23. Dezember
-
-### 2020. *
+### 3 …… *
 
 ## VIII A/61/3
 
@@ -240,6 +236,9 @@ source_format: "pdf"
 | 08.12.2020 | 10.12.2020 | Art. 5e | eingefügt | SBE 2020 36 |
 | 08.12.2020 | 10.12.2020 | Art. 15 Abs. 3 | eingefügt | SBE 2020 36 |
 | 17.12.2020 | 17.12.2020 | Art. 5f | eingefügt | SBE 2020 37 |
+| 22.12.2020 | 23.12.2020 | Art. 5d | aufgehoben | SBE 2020 50 |
+| 22.12.2020 | 23.12.2020 | Art. 6a | eingefügt | SBE 2020 50 |
+| 22.12.2020 | 23.12.2020 | Art. 15 Abs. 3 | aufgehoben | SBE 2020 50 |
 
 ## VIII A/61/3
 
@@ -295,6 +294,11 @@ source_format: "pdf"
 | 08.12.2020 | 10.12.2020 | eingefügt | SBE 2020 36 |
 |---|---|---|---|
 
+### Art. 5d <a id="art-5d-3"></a>
+
+| 22.12.2020 | 23.12.2020 | aufgehoben | SBE 2020 50 |
+|---|---|---|---|
+
 ### Art. 5e <a id="art-5e-2"></a>
 
 | 08.12.2020 | 10.12.2020 | eingefügt | SBE 2020 36 |
@@ -314,6 +318,11 @@ source_format: "pdf"
 | Art. 6 Abs. 1, a. | 02.06.2020 | 06.06.2020 | aufgehoben | SBE 2020 19 |
 | Art. 6 Abs. 1, b. | 02.06.2020 | 06.06.2020 | aufgehoben | SBE 2020 19 |
 
+### Art. 6a <a id="art-6a-2"></a>
+
+| 22.12.2020 | 23.12.2020 | eingefügt | SBE 2020 50 |
+|---|---|---|---|
+
 ### Art. 7 <a id="art-7-2"></a>
 
 | 05.05.2020 | 11.05.2020 | Sachüberschrift geänd. | SBE 2020 15 |
@@ -331,15 +340,15 @@ source_format: "pdf"
 | Art. 7 Abs. 1, c. | 05.05.2020 | 11.05.2020 | eingefügt | SBE 2020 15 |
 | Art. 7 Abs. 1a | 09.06.2020 | 10.06.2020 | eingefügt | SBE 2020 21 |
 | Art. 7 Abs. 2 | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
-| Art. 7 Abs. 2 | 09.06.2020 | 10.06.2020 | geändert | SBE 2020 21 |
-| Art. 7 Abs. 2, c. | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
 
 ## VIII A/61/3
 
 ## Element Beschluss Inkrafttreten Änderung SBE Fundstelle
 
-| Art. 7 Abs. 2, d. | 05.05.2020 | 11.05.2020 | eingefügt | SBE 2020 15 |
+| Art. 7 Abs. 2 | 09.06.2020 | 10.06.2020 | geändert | SBE 2020 21 |
 |---|---|---|---|---|
+| Art. 7 Abs. 2, c. | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
+| Art. 7 Abs. 2, d. | 05.05.2020 | 11.05.2020 | eingefügt | SBE 2020 15 |
 | Art. 7 Abs. 2a | 19.05.2020 | 20.05.2020 | eingefügt | SBE 2020 17 |
 | Art. 7 Abs. 3 | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
 | Art. 7 Abs. 4 | 05.05.2020 | 11.05.2020 | aufgehoben | SBE 2020 15 |
@@ -381,3 +390,4 @@ source_format: "pdf"
 | Art. 15 Abs. 2 | 02.06.2020 | 06.06.2020 | geändert | SBE 2020 19 |
 | Art. 15 Abs. 2 | 02.07.2020 | 06.07.2020 | aufgehoben | SBE 2020 22 |
 | Art. 15 Abs. 3 | 08.12.2020 | 10.12.2020 | eingefügt | SBE 2020 36 |
+| Art. 15 Abs. 3 | 22.12.2020 | 23.12.2020 | aufgehoben | SBE 2020 50 |
