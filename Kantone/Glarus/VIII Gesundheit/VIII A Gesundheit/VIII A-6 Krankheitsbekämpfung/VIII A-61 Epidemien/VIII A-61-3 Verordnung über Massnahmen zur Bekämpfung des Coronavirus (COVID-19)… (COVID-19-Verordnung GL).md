@@ -4,7 +4,7 @@ nr: "VIII A/61/3"
 title: "Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und dessen Auswirkungen im Kanton Glarus"
 short: "COVID-19-Verordnung GL"
 link: "https://www.lexfind.ch/fe/de/tol/32379"
-version_date: "2020-12-17"
+version_date: "2020-12-23"
 type: "Verordnung"
 in_force_since: "2020-04-01"
 source_format: "pdf"
@@ -16,7 +16,7 @@ source_format: "pdf"
 
 ## (COVID-19-Verordnung GL)
 
-Vom 31. März 2020 (Stand 17. Dezember 2020)
+Vom 31. März 2020 (Stand 23. Dezember 2020)
 
 Der Regierungsrat,
 
@@ -93,15 +93,7 @@ erlässt:
 
 <sup>1</sup> Zuständige kantonale Behörde für die Bewilligung von Skigebieten gemäss Artikel 5c COVID-19-Verordnung besondere Lage ist das Departement Volkswirtschaft und Inneres.
 
-### Art.
-
-5d * Zusätzliche Massnahmen für Veranstaltungen
-
-<sup>1</sup> In Abweichung von Artikel 6 Absatz 1 COVID-19-Verordnung besondere Lage ist die Durchführung von Veranstaltungen mit über 10 Personen verboten.
-
-<sup>2</sup> Nicht mitzuzählen sind dabei Personen, die im Rahmen ihrer beruflichen Tätigkeit an der Veranstaltung mitwirken oder helfen, die Veranstaltung durchzuführen.
-
-<sup>3</sup> Vom Verbot nach Absatz 1 nicht erfasst sind Veranstaltungen gemäss den Artikeln 6c–6f COVID-19-Verordnung besondere Lage sowie religiöse Veranstaltungen und Beerdigungen. Für diese Veranstaltungen gelten die Vorgaben des Bundes.
+### Art. 5d * …… <a id="art-5d"></a>
 
 ### Art.
 
@@ -123,6 +115,12 @@ erlässt:
 
 <sup>1</sup> Die zuständige kantonale Behörde für die Bewilligung von Erleichterungen gemäss Artikel 7 COVID-19-Verordnung besondere Lage bestimmt sich nach Artikel 5a. * a. * …… b. * ……
 
+### Art.
+
+6a * Zustimmungsvorbehalt
+
+<sup>1</sup> Wesentliche Entscheide gemäss den Artikeln 5c und 6 bedürfen der vorgängigen Zustimmung des Regierungsrates.
+
 ### 3. Massnahmen gegenüber Einrichtungen der Gesundheitsversorgung
 
 #### Art.
@@ -133,11 +131,11 @@ erlässt:
 
 8 * ……
 
-## VIII A/61/3
-
-### Art.
+#### Art.
 
 9 * ……
+
+## VIII A/61/3
 
 ### 4. Wirtschaftliche Massnahmen
 
@@ -149,7 +147,7 @@ erlässt:
 
 <sup>2</sup> Die Frist für die Einreichung der Steuererklärungen 2019 wird bis 30. Juni 2020 verlängert.
 
-<sup>3</sup> Auf Antrag hin können: a. Steuerguthaben ausbezahlt werden; b. die Zahlungsfristen für die provisorischen Steuerrechnungen 2020 erstreckt werden; c. die provisorischen Steuerrechnungen angepasst werden.
+<sup>3</sup> Auf Antrag hin können: a. Steuerguthaben ausbezahlt werden; die Zahlungsfristen für die provisorischen Steuerrechnungen 2020 erb. streckt werden; c. die provisorischen Steuerrechnungen angepasst werden.
 
 #### Art.
 
@@ -201,7 +199,7 @@ erlässt:
 
 <sup>2</sup> …… *
 
-<sup>3</sup> Die Bestimmungen der Artikel 5d und 5e gelten bis am 23. Dezember 2020. *
+<sup>3</sup> …… *
 
 ## VIII A/61/3
 
@@ -273,6 +271,9 @@ erlässt:
 | 08.12.2020 | 10.12.2020 | Art. 5e | eingefügt | SBE 2020 36 |
 | 08.12.2020 | 10.12.2020 | Art. 15 Abs. 3 | eingefügt | SBE 2020 36 |
 | 17.12.2020 | 17.12.2020 | Art. 5f | eingefügt | SBE 2020 37 |
+| 22.12.2020 | 23.12.2020 | Art. 5d | aufgehoben | SBE 2020 50 |
+| 22.12.2020 | 23.12.2020 | Art. 6a | eingefügt | SBE 2020 50 |
+| 22.12.2020 | 23.12.2020 | Art. 15 Abs. 3 | aufgehoben | SBE 2020 50 |
 
 ## VIII A/61/3
 
@@ -308,7 +309,9 @@ erlässt:
 
 ### Art. 5c <sup>08.12.2020</sup> <sup>10.12.2020</sup> <sup>eingefügt</sup> <sup>SBE 2020 36</sup> <a id="art-5c"></a>
 
-### Art. 5d <sup>08.12.2020</sup> <sup>10.12.2020</sup> <sup>eingefügt</sup> <sup>SBE 2020 36</sup> <a id="art-5d"></a>
+### Art. 5d <sup>08.12.2020</sup> <sup>10.12.2020</sup> <sup>eingefügt</sup> <sup>SBE 2020 36</sup> <a id="art-5d-2"></a>
+
+### Art. 5d <sup>22.12.2020</sup> <sup>23.12.2020</sup> <sup>aufgehoben</sup> <sup>SBE 2020 50</sup> <a id="art-5d-3"></a>
 
 ### Art. 5e <sup>08.12.2020</sup> <sup>10.12.2020</sup> <sup>eingefügt</sup> <sup>SBE 2020 36</sup> <a id="art-5e"></a>
 
@@ -321,6 +324,8 @@ erlässt:
 | Art. 6 Abs. 1 | 02.07.2020 | 06.07.2020 | geändert | SBE 2020 22 |
 | Art. 6 Abs. 1, a. | 02.06.2020 | 06.06.2020 | aufgehoben | SBE 2020 19 |
 | Art. 6 Abs. 1, b. | 02.06.2020 | 06.06.2020 | aufgehoben | SBE 2020 19 |
+
+### Art. 6a <sup>22.12.2020</sup> <sup>23.12.2020</sup> <sup>eingefügt</sup> <sup>SBE 2020 50</sup> <a id="art-6a"></a>
 
 ### Art. 7 <sup>05.05.2020</sup> <sup>11.05.2020</sup> <sup>Sachüberschrift geänd.</sup> <sup>SBE 2020 15</sup> <a id="art-7"></a>
 
@@ -335,13 +340,13 @@ erlässt:
 | Art. 7 Abs. 1, c. | 05.05.2020 | 11.05.2020 | eingefügt | SBE 2020 15 |
 | Art. 7 Abs. 1a | 09.06.2020 | 10.06.2020 | eingefügt | SBE 2020 21 |
 | Art. 7 Abs. 2 | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
-| Art. 7 Abs. 2 | 09.06.2020 | 10.06.2020 | geändert | SBE 2020 21 |
-| Art. 7 Abs. 2, c. | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
 
 ## VIII A/61/3
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
+| Art. 7 Abs. 2 | 09.06.2020 | 10.06.2020 | geändert | SBE 2020 21 |
+| Art. 7 Abs. 2, c. | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
 | Art. 7 Abs. 2, d. | 05.05.2020 | 11.05.2020 | eingefügt | SBE 2020 15 |
 | Art. 7 Abs. 2a | 19.05.2020 | 20.05.2020 | eingefügt | SBE 2020 17 |
 | Art. 7 Abs. 3 | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
@@ -375,3 +380,4 @@ erlässt:
 | Art. 15 Abs. 2 | 02.06.2020 | 06.06.2020 | geändert | SBE 2020 19 |
 | Art. 15 Abs. 2 | 02.07.2020 | 06.07.2020 | aufgehoben | SBE 2020 22 |
 | Art. 15 Abs. 3 | 08.12.2020 | 10.12.2020 | eingefügt | SBE 2020 36 |
+| Art. 15 Abs. 3 | 22.12.2020 | 23.12.2020 | aufgehoben | SBE 2020 50 |
