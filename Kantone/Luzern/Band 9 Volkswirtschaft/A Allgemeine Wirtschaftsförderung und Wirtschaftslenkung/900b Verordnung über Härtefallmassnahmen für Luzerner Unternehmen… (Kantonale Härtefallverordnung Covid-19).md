@@ -4,7 +4,7 @@ nr: "900b"
 title: "Verordnung über Härtefallmassnahmen für Luzerner Unternehmen im Zusammenhang mit der Covid-19-Epidemie"
 short: "Kantonale Härtefallverordnung Covid-19"
 link: "https://srl.lu.ch/app/de/texts_of_law/900b"
-version_date: "2020-12-01"
+version_date: "2020-12-24"
 type: "Verordnung"
 adopted: "2022-03-29"
 in_force_since: "2020-12-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verordnung über Härtefallmassnahmen für Luzerner Unternehmen im Zusammenhang mit der Covid-19-Epidemie
 
-vom 09.12.2020 (Stand 01.12.2020)
+vom 09.12.2020 (Stand 24.12.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -84,7 +84,7 @@ beschliesst:
 - a. eine Beteiligung des Bundes, von Kantonen oder Gemeinden mit mehr als 12 000 Einwohnerinnen und Einwohnern am Kapital des Unternehmens von insgesamt mehr als 10 Prozent,
 - b. keine Ausübung von Geschäftstätigkeiten und keine Beschäftigung von Personal im Kanton Luzern (Domizilgesellschaft),
 - c. laufendes Konkurs- oder Liquidationsverfahren,
-- d. Anspruch auf andere Covid-19-Finanzhilfen des Bundes,
+- d. …
 - e. durchschnittlicher Jahresumsatz 2018 und 2019 unter dem durch das Bundesrecht festgesetzten Betrag,
 - f. laufendes Betreibungsverfahren für Sozialversicherungsbeiträge,
 - g. Umsatzreduktion von weniger als 40 Prozent gemäss Selbstdeklaration.
@@ -199,3 +199,4 @@ G 2020-097
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 09.12.2020 | 01.12.2020 | Erlass | Erstfassung | G 2020-097 |
+| 23.12.2020 | 24.12.2020 | § 7 Abs. 3, d. | aufgehoben | G 2021-002 |
