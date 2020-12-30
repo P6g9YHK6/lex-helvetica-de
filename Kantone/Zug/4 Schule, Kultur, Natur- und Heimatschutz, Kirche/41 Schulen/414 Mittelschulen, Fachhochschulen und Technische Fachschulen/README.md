@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
+![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
 
 ## Erlasse
 
@@ -15,9 +15,7 @@
 | [414.131](414.131%20Promotionsordnung%20f%C3%BCr%20das%20Langzeitgymnasium%20der%20Kantonsschule%20Zug%20%28PO%20LZG%20KSZ%29.md) | Promotionsordnung für das Langzeitgymnasium der Kantonsschule Zug | PO LZG KSZ | 2004-08-01 | 2020-08-01 ([ZG 2020/036](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2762/pdf_file)) |
 | [414.132](414.132%20Promotionsordnung%20f%C3%BCr%20das%20Langzeitgymnasium%20der%20Kantonsschule%20Menzingen%20%28PO%20LZG%20KSM%29.md) | Promotionsordnung für das Langzeitgymnasium der Kantonsschule Menzingen | PO LZG KSM | 2015-08-01 | 2020-08-01 ([ZG 2020/037](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2763/pdf_file)) |
 | [414.133](414.133%20Promotionsordnung%20f%C3%BCr%20das%20Kurzzeitgymnasium%20der%20Kantonsschule%20Menzingen%20%28PO%20KZG%20KSM%29.md) | Promotionsordnung für das Kurzzeitgymnasium der Kantonsschule Menzingen | PO KZG KSM | 2015-08-01 | 2020-08-01 ([ZG 2020/038](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2764/pdf_file)) |
-| [414.134](414.134%20Promotionsordnung%20f%C3%BCr%20die%20kantonalen%20Mittelschulen%20des%20Kantons%20Zug%20%28COVID-19-Pandemie%29.md) | Promotionsordnung für die kantonalen Mittelschulen des Kantons Zug (COVID-19-Pandemie) |  | 2020-04-25 | 2020-04-25 |
 | [414.14](414.14%20Reglement%20%C3%BCber%20die%20Maturit%C3%A4tspr%C3%BCfungen%20an%20den%20kantonalen%20und%20an%20den%20anerkannten%20privaten%20Gymnasien.md) | Reglement über die Maturitätsprüfungen an den kantonalen und an den anerkannten privaten Gymnasien |  | 2005-08-01 | 2019-01-01 ([ZG 2019/010](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2638/pdf_file)) |
-| [414.142](414.142%20Reglement%20%C3%BCber%20die%20Maturit%C3%A4tspr%C3%BCfungen%20an%20den%20kantonalen%20und%20an%20den%20anerkannten%E2%80%A6%20%28COVID-19-Pandemie%29.md) | Reglement über die Maturitätsprüfungen an den kantonalen und an den anerkannten privaten Gymnasien (COVID-19-Pandemie) |  | 2020-05-09 | 2020-05-09 |
 | [414.151](414.151%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Wirtschaftsmittelschule%20Zug.md) | Reglement über die Abschlussprüfungen an der Wirtschaftsmittelschule Zug |  | 2005-08-01 | 2011-08-01 ([ZG 31/55](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/756/pdf_file)) |
 | [414.154](414.154%20Promotionsordnung%20f%C3%BCr%20die%20Wirtschaftsmittelschule%20Zug%20%28PO%20WMS%29.md) | Promotionsordnung für die Wirtschaftsmittelschule Zug | PO WMS | 2015-08-01 | 2015-08-01 ([ZG 2015/035](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2379/pdf_file)) |
 | [414.164](414.164%20Absenzenordnung%20f%C3%BCr%20die%20kantonalen%20Gymnasien%2C%20die%20Fachmittelschule%20und%20die%20Wirtschaftsmittelschule%20%28AO%29.md) | Absenzenordnung für die kantonalen Gymnasien, die Fachmittelschule und die Wirtschaftsmittelschule | AO | 2015-08-01 | 2015-08-01 ([ZG 2015/028](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2373/pdf_file)) |
@@ -26,7 +24,6 @@
 | [414.19](414.19%20Verordnung%20%C3%BCber%20die%20Fachmittelschule.md) | Verordnung über die Fachmittelschule |  | 2005-08-01 | 2018-08-01 |
 | [414.191](414.191%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Fachmittelschule.md) | Reglement über die Abschlussprüfungen an der Fachmittelschule |  | 2004-06-01 | 2020-08-01 ([ZG 2020/044](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2769/pdf_file)) |
 | [414.192](414.192%20Promotionsordnung%20f%C3%BCr%20die%20Fachmittelschule.md) | Promotionsordnung für die Fachmittelschule |  | 2005-08-01 | 2020-08-01 ([ZG 2020/039](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2765/pdf_file)) |
-| [414.193](414.193%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Fachmittelschule%20%28COVID-19-Pandemie%29.md) | Reglement über die Abschlussprüfungen an der Fachmittelschule (COVID-19-Pandemie) |  | 2020-05-16 | 2020-05-16 |
 | [414.22](414.22%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Abschl%C3%BCsse%20von%20Fachmittelschulen.md) | Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen |  | 2004-08-01 | 2019-08-01 ([ZG 2021/075](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2899/pdf_file)) |
 | [414.301](414.301%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Fachhochschulvereinbarung.md) | Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Fachhochschulvereinbarung |  | 2006-02-04 | 2006-02-04 ([ZG 28/163](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/168/pdf_file)) |
 | [414.302](414.302%20Interkantonale%20Fachhochschulvereinbarung%20%28FHV%29%20ab%202005.md) | Interkantonale Fachhochschulvereinbarung (FHV) ab 2005 | FHV | 2005-08-01 | 2005-08-01 ([ZG 28/164](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/169/pdf_file)) |
