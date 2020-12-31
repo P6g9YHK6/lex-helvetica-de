@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -10,8 +10,6 @@
 |---|---|---|---|---|
 | [419.1](419.1%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20Wallis%20%28GPH%29.md) | Gesetz über die Pädagogische Hochschule Wallis | GPH | 2001-01-01 | 2021-01-01 ([VS 2020-091](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/958/pdf_file)) |
 | [419.101](419.101%20Verordnung%20%C3%BCber%20Aufnahme%20und%20Grundausbildung%20an%20der%20P%C3%A4dagogischen%20Hochschule%20%28VOPH%29.md) | Verordnung über Aufnahme und Grundausbildung an der Pädagogischen Hochschule | VOPH | 2003-09-01 | 2019-09-01 ([VS 2019-084](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/698/pdf_file)) |
-| [419.102](419.102%20Verordnung%20betreffend%20das%20Statut%20des%20Personals%20der%20P%C3%A4dagogischen%20Hochschule%20Wallis.md) | Verordnung betreffend das Statut des Personals der Pädagogischen Hochschule Wallis |  | 2001-03-01 | 2017-01-01 |
-| [419.103](419.103%20Reglement%20betreffend%20das%20Anstellungsverh%C3%A4ltnis%20des%20Personals%20der%20P%C3%A4dagogischen%20Hochschule%20Wallis.md) | Reglement betreffend das Anstellungsverhältnis des Personals der Pädagogischen Hochschule Wallis |  | 2005-09-01 | 2011-09-01 |
 | [419.104](419.104%20Reglement%20betreffend%20Geb%C3%BChren%20und%20finanzielle%20Beitr%C3%A4ge%20an%20der%20P%C3%A4dagogischen%20Hochschule%E2%80%A6%20%28RGeb-PHVS%29.md) | Reglement betreffend Gebühren und finanzielle Beiträge an der Pädagogischen Hochschule Wallis | RGeb-PHVS | 2020-08-01 | 2020-08-01 ([VS 2020-053](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/868/pdf_file)) |
 | [419.105](419.105%20Reglement%20%C3%BCber%20das%20Rahmenausbildungsprogramm%20f%C3%BCr%20die%20Grundausbildung%20der%20P%C3%A4dagogischen%20Hochschule%E2%80%A6%20%28PH%29.md) | Reglement über das Rahmenausbildungsprogramm für die Grundausbildung der Pädagogischen Hochschule Wallis | PH | 2001-08-01 | 2013-09-01 |
 | [419.106](419.106%20Allgemeines%20Reglement%20%C3%BCber%20die%20Zusatzausbildungen.md) | Allgemeines Reglement über die Zusatzausbildungen |  | 2004-08-02 | 2004-08-02 |
