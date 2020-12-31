@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV D/1/1"
 title: "Gesetz über die Förderung von Turnen und Sport"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-D.1.1"
-version_date: "2020-01-01"
+version_date: "2021-01-01"
 type: "Gesetz"
 adopted: "1973-05-06"
 in_force_since: "1986-05-04"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Gesetz über die Förderung von Turnen und Sport
 
-Vom 06.05.1973 (Stand 01.01.2020)
+Vom 06.05.1973 (Stand 01.01.2021)
 
 (Erlassen von der Landsgemeinde am 6. Mai 1973)
 
@@ -44,7 +44,7 @@ Vom 06.05.1973 (Stand 01.01.2020)
 
 <sup>1</sup> Die Kommission steht dem zuständigen Departement für die Beratung grundsätzlicher Fragen des Sports zur Verfügung.
 
-<sup>2</sup> Sie stellt dem Regierungsrat Antrag über die Verwendung der Gelder des Lotteriefonds.
+<sup>2</sup> …
 
 ### Art. 8 Fachstelle <a id="art-8"></a>
 
