@@ -8,8 +8,8 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [520.110](520.110%20Polizeigesetz%20%28PolG%29.md) | Polizeigesetz | PolG | 2003-01-01 | 2016-12-28 |
-| [520.111](520.111%20Dienstreglement%20der%20Kantonspolizei%20%28DR%29.md) | Dienstreglement der Kantonspolizei | DR | 2004-09-01 | 2014-01-01 |
+| [520.110](520.110%20Polizeigesetz%20%28PolG%29.md) | Polizeigesetz | PolG | 2003-01-01 | 2021-01-01 |
+| [520.111](520.111%20Dienstreglement%20der%20Kantonspolizei%20%28DR%29.md) | Dienstreglement der Kantonspolizei | DR | 2004-09-01 | 2021-01-01 |
 | [520.112](520.112%20Verordnung%20%C3%BCber%20die%20Gesamtleitung%20bei%20gemeinsamen%20Eins%C3%A4tzen%20der%20Blaulichtorganisationen%20%28GELV%29.md) | Verordnung über die Gesamtleitung bei gemeinsamen Einsätzen der Blaulichtorganisationen | GELV | 2014-11-01 | 2014-11-01 |
 | [520.220](520.220%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20Errichtung%20und%20Betrieb%20einer%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zum Konkordat über Errichtung und Betrieb einer Interkantonalen Polizeischule Hitzkirch |  | 2005-01-13 | 2005-01-13 |
 | [520.220.1](520.220.1%20Konkordat%20%C3%BCber%20Errichtung%20und%20Betrieb%20einer%20Interkantonalen%20Polizeischule%20Hitzkirch%20%28IPHV%29.md) | Konkordat über Errichtung und Betrieb einer Interkantonalen Polizeischule Hitzkirch | IPHV | 2005-01-13 | 2005-01-13 |

@@ -9,13 +9,13 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [172.200](172.200%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2006-03-01 | 2020-01-01 |
-| [172.211](172.211%20Vollzugsverordnung%20zum%20Steuergesetz%20%28VVStG%29.md) | Vollzugsverordnung zum Steuergesetz | VVStG | 2005-01-01 | 2020-01-01 |
-| [172.212](172.212%20Steuerbezugsverordnung%20%28BezV%29.md) | Steuerbezugsverordnung | BezV | 2005-01-01 | 2020-01-01 |
+| [172.211](172.211%20Vollzugsverordnung%20zum%20Steuergesetz%20%28VVStG%29.md) | Vollzugsverordnung zum Steuergesetz | VVStG | 2005-01-01 | 2021-01-01 |
+| [172.212](172.212%20Steuerbezugsverordnung%20%28BezV%29.md) | Steuerbezugsverordnung | BezV | 2005-01-01 | 2021-01-01 |
 | [172.213](172.213%20Grundst%C3%BCckgewinnsteuerverordnung%20%28GGStV%29.md) | Grundstückgewinnsteuerverordnung | GGStV | 2001-01-01 | 2018-01-01 |
 | [172.214](172.214%20Verordnung%20%C3%BCber%20die%20vorl%C3%A4ufige%20Anpassung%20des%20kantonalen%20Steuerrechts%E2%80%A6%20%28%C3%9CVStHG%29.md) | Verordnung über die vorläufige Anpassung des kantonalen Steuerrechts an das Steuerharmonisierungsgesetz | ÜVStHG | 2013-01-01 | 2020-01-01 |
-| [172.220](172.220%20Gesetz%20%C3%BCber%20die%20steueramtliche%20Sch%C3%A4tzung%20landwirtschaftlicher%20Grundst%C3%BCcke%20und%20Gewerbe%20%28LSch%C3%A4tzG%29.md) | Gesetz über die steueramtliche Schätzung landwirtschaftlicher Grundstücke und Gewerbe | LSchätzG | 2004-07-01 | 2014-01-01 |
+| [172.220](172.220%20Gesetz%20%C3%BCber%20die%20steueramtliche%20Sch%C3%A4tzung%20landwirtschaftlicher%20Grundst%C3%BCcke%20und%20Gewerbe%20%28LSch%C3%A4tzG%29.md) | Gesetz über die steueramtliche Schätzung landwirtschaftlicher Grundstücke und Gewerbe | LSchätzG | 2004-07-01 | 2021-01-01 |
 | [172.230](172.230%20Gesetz%20%C3%BCber%20die%20steueramtliche%20Sch%C3%A4tzung%20nichtlandwirtschaftlicher%20Grundst%C3%BCcke.md) | Gesetz über die steueramtliche Schätzung nichtlandwirtschaftlicher Grundstücke |  | 2014-01-01 | 2014-01-01 |
-| [172.311](172.311%20Quellensteuerverordnung%20%28KQStV%29.md) | Quellensteuerverordnung | KQStV | 2002-06-01 | 2020-01-01 |
+| [172.311](172.311%20Quellensteuerverordnung%20%28KQStV%29.md) | Quellensteuerverordnung | KQStV | 2002-06-01 | 2021-01-01 |
 | [172.410](172.410%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Schwyz%20zum%20Konkordat%20%C3%BCber%20den%20Ausschluss%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt des Kantons Schwyz zum Konkordat über den Ausschluss von Steuerabkommen |  | 1949-01-20 | 1949-01-20 |
 | [172.410.1](172.410.1%20Konkordat%20zwischen%20den%20Kantonen%20der%20Schweizerischen%20Eidgenossenschaft%20%C3%BCber%20den%20Ausschluss%E2%80%A6.md) | Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen |  | 1949-09-26 | 1949-09-26 |
 | [172.411](172.411%20Regierungsratsbeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Schwyz%20zum%20Konkordat%20%C3%BCber%20den%20Ausschluss%E2%80%A6.md) | Regierungsratsbeschluss über den Beitritt des Kantons Schwyz zum Konkordat über den Ausschluss von Steuerabkommen |  | 1963-05-08 | 1963-05-08 |
