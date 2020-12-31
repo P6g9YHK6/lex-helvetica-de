@@ -14,5 +14,5 @@
 | [3.2115](3.2115%20Reglement%20%C3%BCber%20das%20Rechnungswesen%20der%20Einwohnergemeinden.md) | Reglement über das Rechnungswesen der Einwohnergemeinden |  | 2012-01-01 | 2021-01-01 |
 | [3.2117](3.2117%20Reglement%20%C3%BCber%20den%20Fonds%20Integrationsagenda.md) | Reglement über den Fonds Integrationsagenda |  | 2019-10-15 | 2019-10-15 |
 | [3.2119](3.2119%20Reglement%20%C3%BCber%20den%20Solidarit%C3%A4tsfonds%20im%20Zusammenhang%20mit%20der%20Zusammenarbeitsvereinbarung%E2%80%A6.md) | Reglement über den Solidaritätsfonds im Zusammenhang mit der Zusammenarbeitsvereinbarung zwischen dem Kanton, den Gemeinden und dem SRK |  | 2020-01-01 | 2020-01-01 |
-| [3.2131](3.2131%20Gesetz%20%C3%BCber%20den%20Finanz-%20und%20Lastenausgleich%20zwischen%20dem%20Kanton%20und%20den%20Gemeinden%20%28FiLaG%29.md) | Gesetz über den Finanz- und Lastenausgleich zwischen dem Kanton und den Gemeinden | FiLaG | 1996-01-01 | 2015-01-01 |
+| [3.2131](3.2131%20Gesetz%20%C3%BCber%20den%20Finanz-%20und%20Lastenausgleich%20zwischen%20dem%20Kanton%20und%20den%20Gemeinden%20%28FiLaG%29.md) | Gesetz über den Finanz- und Lastenausgleich zwischen dem Kanton und den Gemeinden | FiLaG | 1996-01-01 | 2021-01-01 |
 | [3.2141](3.2141%20Reglement%20%C3%BCber%20die%20Zentrumsleistungen%20%28ZLR%29.md) | Reglement über die Zentrumsleistungen | ZLR | 2008-01-01 | 2008-01-01 |
