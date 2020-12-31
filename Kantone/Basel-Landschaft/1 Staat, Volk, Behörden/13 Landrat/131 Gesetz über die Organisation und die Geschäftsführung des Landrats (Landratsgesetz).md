@@ -4,7 +4,7 @@ nr: "131"
 title: "Gesetz über die Organisation und die Geschäftsführung des Landrats"
 short: "Landratsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/131"
-version_date: "2018-01-01"
+version_date: "2021-01-01"
 type: "Gesetz"
 adopted: "1994-11-21"
 in_force_since: "2002-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Landratsgesetz)
 
-Vom 21.11.1994 (Stand 01.01.2018)
+Vom 21.11.1994 (Stand 01.01.2021)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -290,7 +290,7 @@ beschliesst[^preamble-2]:
 
 <sup>1</sup> Die Fraktionen werden im Verhältnis zu ihrer Stärke berücksichtigt:
 
-- a. bei der Wahl der Geschäftsleitungsmitglieder;
+- a. …
 - b. bei der Wahl der Präsidien, des Vizepräsidiums sowie der übrigen Mitglieder der Kommissionen.
 
 <sup>2</sup> Fraktionen, die aufgrund ihrer Mitgliederzahl keinen proportionalen Anspruch auf eine Vertretung in den einzelnen Kommissionen gemäss § 27 Abs. 1 hätten, erhalten insgesamt mindestens so viele Sitze in diesen Kommissionen, wie dies ihrem proportionalen Anspruch an der Summe aller Sitze dieser Kommissionen entspricht.
@@ -789,7 +789,7 @@ Fundstelle: GS 32.58
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/8356)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/8923)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -939,3 +939,5 @@ Fundstelle: GS 32.58
 | 28.09.2017 | 01.01.2018 | § 17 Abs. 5, Bst. f. | geändert | GS 2017.083 |
 | 28.09.2017 | 01.01.2018 | § 17 Abs. 5, Bst. g. | eingefügt | GS 2017.083 |
 | 28.09.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.083 |
+| 22.10.2020 | 01.01.2021 | § 27 Abs. 1, Bst. a. | aufgehoben | GS 2021.001 |
+| 22.10.2020 | 01.01.2021 | Anhang 1 | Inhalt geändert | GS 2021.001 |
