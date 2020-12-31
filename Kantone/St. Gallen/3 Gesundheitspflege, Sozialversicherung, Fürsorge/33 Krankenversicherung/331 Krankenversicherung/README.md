@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [331.11](331.11%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Krankenversicherung%20%28EG-KVG%29.md) | Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung | EG-KVG | 1996-01-01 | 2020-01-01 ([SG 2019-092](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1927/pdf_file)) |
+| [331.11](331.11%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Krankenversicherung%20%28EG-KVG%29.md) | Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung | EG-KVG | 1996-01-01 | 2021-01-01 ([SG 2020-073](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2039/pdf_file)) |
 | [331.111](331.111%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Krankenversicherung.md) | Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung |  | 2006-01-01 | 2019-01-01 ([SG 2019-007](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1842/pdf_file)) |
 | [331.2](331.2%20Gesetz%20%C3%BCber%20die%20Pflegefinanzierung%20%28PFG%29.md) | Gesetz über die Pflegefinanzierung | PFG | 2011-01-01 | 2014-01-01 ([SG 2014-028](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1447/pdf_file)) |
 | [331.200](331.200%20Verordnung%20%C3%BCber%20den%20Vollzug%20des%20Gesetzes%20%C3%BCber%20die%20Pflegefinanzierung.md) | Verordnung über den Vollzug des Gesetzes über die Pflegefinanzierung |  | 2011-01-01 | 2011-01-01 |
