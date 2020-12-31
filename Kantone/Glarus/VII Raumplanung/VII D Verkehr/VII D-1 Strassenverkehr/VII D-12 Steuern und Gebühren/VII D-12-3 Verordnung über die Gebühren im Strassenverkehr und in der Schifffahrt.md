@@ -4,7 +4,7 @@ nr: "VII D/12/3"
 title: "Verordnung über die Gebühren im Strassenverkehr und in der Schifffahrt"
 short: "Strassen- und Schifffahrtsgebührenverordnung, StrGebV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-D.12.3"
-version_date: "2017-01-01"
+version_date: "2021-01-01"
 type: "Verordnung"
 adopted: "2015-11-17"
 in_force_since: "2004-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Strassen- und Schifffahrtsgebührenverordnung, StrGebV)
 
-Vom 17.11.2015 (Stand 01.01.2017)
+Vom 17.11.2015 (Stand 01.01.2021)
 
 Der Regierungsrat,
 
@@ -293,17 +293,19 @@ verordnet:
 
 ## 4. Administrativmassnahmen
 
-### Art. 22 <a id="art-22"></a>
+### Art. 22 Anordnung, Änderung und Aufhebung <a id="art-22"></a>
 
-<sup>1</sup> Für das Anordnen von Administrativmassnahmen im Strassenverkehr und der Schifffahrt werden folgende Gebühren erhoben:
+<sup>1</sup> Für die Anordnung, Änderung und Aufhebung von Administrativmassnahmen im Strassenverkehr werden folgende Gebühren erhoben:
 
-- a. Verweigerung, Entzug oder Aberkennung von Ausweisen sowie Fahrverbot: · 200 Fr.
-- b. Verwarnung: · 100 Fr.
-- c. Änderung Massnahme: · 100 bis 200 Fr.
-- d. Überprüfung Fahrtauglichkeit, Anordnung Auflage: · 100 Fr.
-- e. Verkehrsunterricht zur Nachschulung: · 180 bis 300 Fr.
-- f. Anordnung medizinisches oder verkehrspsychologisches Gutachten: · 60 Fr.
-- g. Kanzlei und Ausfertigung: · nach Aufwand
+- a. Verweigerung, Entzug oder Aberkennung von Ausweisen sowie Fahrverbot: · 160 bis 400 Fr.
+- b. Verwarnung: · 160 bis 200 Fr.
+- c. Änderung einer Massnahme: · 160 bis 400 Fr.
+- d. Überprüfung der Fahrtauglichkeit, Anordnung eines medizinischen oder verkehrspsychologischen Gutachtens: · 160 bis 400 Fr.
+- e. Wiedererteilung des Führerausweises, Anordnung von Auflagen: · 160 bis 400 Fr.
+- f. Verkehrsunterricht zur Nachschulung: · 190 bis 400 Fr.
+- g. …
+
+<sup>2</sup> Bei aussergewöhnlichem Umfang, besonderer Schwierigkeit oder Dringlichkeit kann der Gebührenrahmen um 50 Prozent überschritten werden.
 
 SBE 2015 52
 
@@ -313,3 +315,13 @@ SBE 2015 52
 |---|---|---|---|---|
 | 17.11.2015 | 01.01.2016 | Erlass | Erstfassung | SBE 2015 52 |
 | 07.02.2017 | 01.01.2017 | Art. 19 Abs. 1, f., 3. | geändert | SBE 2017 03 |
+| 22.12.2020 | 01.01.2021 | Art. 22 | Sachüberschrift geänd. | SBE 2020 48 |
+| 22.12.2020 | 01.01.2021 | Art. 22 Abs. 1 | geändert | SBE 2020 48 |
+| 22.12.2020 | 01.01.2021 | Art. 22 Abs. 1, a. | geändert | SBE 2020 48 |
+| 22.12.2020 | 01.01.2021 | Art. 22 Abs. 1, b. | geändert | SBE 2020 48 |
+| 22.12.2020 | 01.01.2021 | Art. 22 Abs. 1, c. | geändert | SBE 2020 48 |
+| 22.12.2020 | 01.01.2021 | Art. 22 Abs. 1, d. | geändert | SBE 2020 48 |
+| 22.12.2020 | 01.01.2021 | Art. 22 Abs. 1, e. | geändert | SBE 2020 48 |
+| 22.12.2020 | 01.01.2021 | Art. 22 Abs. 1, f. | geändert | SBE 2020 48 |
+| 22.12.2020 | 01.01.2021 | Art. 22 Abs. 1, g. | aufgehoben | SBE 2020 48 |
+| 22.12.2020 | 01.01.2021 | Art. 22 Abs. 2 | eingefügt | SBE 2020 48 |
