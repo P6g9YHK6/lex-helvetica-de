@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [IX B/22/1](IX%20B-22-1%20Gesetz%20%C3%BCber%20das%20Gastgewerbe%20und%20den%20Kleinhandel%20mit%20gebrannten%20Wassern%20%28Gastgewerbegesetz%29.md) | Gesetz über das Gastgewerbe und den Kleinhandel mit gebrannten Wassern | Gastgewerbegesetz | 1999-01-01 | 2014-09-01 ([GL SBE 2014 41](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/121/pdf_file)) |
+| [IX B/22/1](IX%20B-22-1%20Gesetz%20%C3%BCber%20das%20Gastgewerbe%20und%20den%20Kleinhandel%20mit%20gebrannten%20Wassern%20%28Gastgewerbegesetz%29.md) | Gesetz über das Gastgewerbe und den Kleinhandel mit gebrannten Wassern | Gastgewerbegesetz | 1999-01-01 | 2021-01-01 ([GL SBE 2020 43](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/422/pdf_file)) |
 | [IX B/22/8](IX%20B-22-8%20Geb%C3%BChrentarif%20f%C3%BCr%20Geldspiel-%20und%20Unterhaltungsautomaten%20sowie%20Spielsalons.md) | Gebührentarif für Geldspiel- und Unterhaltungsautomaten sowie Spielsalons |  | 2003-01-01 | 2018-01-01 ([GL SBE 2018 09](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/294/pdf_file)) |
