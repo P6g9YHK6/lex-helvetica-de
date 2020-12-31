@@ -4,7 +4,7 @@ nr: "331"
 title: "Gesetz über die Staats- und Gemeindesteuern"
 short: "Steuergesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/331"
-version_date: "2020-01-01"
+version_date: "2021-01-01"
 type: "Gesetz"
 adopted: "1974-02-07"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Steuergesetz)
 
-Vom 07.02.1974 (Stand 01.01.2020)
+Vom 07.02.1974 (Stand 01.01.2021)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:[^preamble-1]
 
@@ -325,7 +325,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:[^preamble-1]
 - e.<sup>ter</sup> Einkünfte aus Anteilen an kollektiven Kapitalanlagen sind steuerbar, soweit die Gesamterträge die Erträge aus direktem Grundbesitz übersteigen;
 - e.<sup>quater</sup> Erträge aus rückkaufsfähigen Kapitalversicherungen mit Einmalprämie, die nach dem 31.12.1998 abgeschlossen wurden, im Erlebensfall oder beim Rückkauf, ausser wenn diese Versicherungen der Vorsorge dienen. Als der Vorsorge dienend gilt die Auszahlung der Versicherungsleistung ab dem vollendeten 60. Altersjahr des Versicherten auf Grund eines mindestens fünfjährigen Vertragsverhältnisses, das vor Vollendung des 66. Altersjahres begründet wurde. In diesem Fall ist die Leistung steuerfrei;
 - f. Unterhaltsbeiträge, die der geschiedene oder getrennt lebende Ehegatte für sich und die unter seiner elterlichen Sorge stehenden Kinder erhält;
-- g. die einzelnen Gewinne von über CHF 1'000 aus einer Lotterie oder einer lotterieähnlichen Veranstaltung;
+- g. …
 - h. jeder andere Anfall von Vermögen, der nach basellandschaftlichem Recht nicht der für Erbschaften, Schenkungen und dergleichen vorgesehenen Sonderbesteuerung unterliegt;
 - i. ein bei der Rückgabe von Beteiligungsrechten im Sinne von Art. 4a des Bundesgesetzes vom 13. Oktober 1965 über die Verrechnungssteuer an die Kapitalgesellschaft oder Genossenschaft erzielter Vermögensertrag gilt in dem Jahr als realisiert, in welchem die Verrechnungssteuerforderung entsteht.
 
@@ -486,8 +486,12 @@ Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:[^preamble-1]
 - i. der Erlös aus Bezugsrechten, sofern die Vermögensrechte zum Privatvermögen gehören;
 - k. die Ergänzungsleistungen, Hilflosenentschädigungen und kantonale Beihilfen zur Alters-, Hinterlassenen- und Invalidenversicherung, sowie die Hilflosenrenten der Schweizerischen Unfallversicherungsanstalt;
 - l. die Zahlung von Genugtuungssummen;
-- m. die bei Glücksspielen in Spielbanken gemäss Bundesgesetz vom 18. Dezember 1998 über Glücksspiele und Spielbanken erzielten Gewinne;
-- n. die einzelnen Gewinne bis zu einem Betrag von CHF 1'000 aus einer Lotterie oder einer lotterieähnlichen Veranstaltung.
+- m. die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt werden, die nach dem Bundesgesetz vom 29. September 2017[^art_28-1] über Geldspiele (Geldspielgesetz, BGS) zugelassen sind, sofern diese Gewinne nicht aus selbstständiger Erwerbstätigkeit stammen;
+- n. die einzelnen Gewinne bis zum Betrag von CHF 1 Mio. aus der Teilnahme an Grossspielen, die nach dem BGS zugelassen sind, und aus der Online-Teilnahme an Spielbankenspielen, die nach dem BGS zugelassen sind;
+- o. die Gewinne aus Kleinspielen, die nach dem BGS zugelassen sind;
+- p. die einzelnen Gewinne aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung, die nach Art. 1 Abs. 2 Bst. d und e BGS diesem nicht unterstehen, sofern die Grenze von CHF 1‘000.– nicht überschritten wird.
+
+[^art_28-1]: [SR 935.51](https://db.clex.ch/link/Bund/935.51/de)
 
 ##### § 29 III. Ermittlung des Reineinkommens – 1. Abzüge <a id="art-29"></a>
 
@@ -515,7 +519,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:[^preamble-1]
 - l<sup>bis</sup>. die Mitgliederbeiträge und Zuwendungen bis zum Gesamtbetrag von CHF 10'000 an politische Parteien, die im Parteienregister nach Art. 76a des Bundesgesetzes vom 17. Dezember 1976[^art_29-2] über die politischen Rechte eingetragen sind, im Landrat vertreten sind oder bei den letzten Wahlen des Landrates mindestens 3% der Stimmen erreicht haben;
 - m. die behinderungsbedingten Kosten des Steuerpflichtigen und der von ihm unterhaltenen Personen mit Behinderungen im Sinne des Behindertengleichstellungsgesetzes vom 13. Dezember 2002[^art_29-3], soweit der Steuerpflichtige die Kosten selber trägt;
 - n. die Krankheits- und Unfallkosten des Steuerpflichtigen und der von ihm unterhaltenen Personen, soweit der Steuerpflichtige die Kosten selber trägt;
-- o. die Einsatzkosten im Umfang von 5% der einzelnen Gewinne aus einer Lotterie oder einer lotterieähnlichen Veranstaltung, jedoch höchstens CHF 5'000.
+- o. als Einsatzkosten 5 %, jedoch höchstens CHF 5‘000.– von den einzelnen Gewinnen aus der Teilnahme an Geldspielen, welche nicht nach § 28 Bst. n–p steuerfrei sind; von den einzelnen Gewinnen aus der Online-Teilnahme an Spielbankenspielen nach § 28 Bst. n werden die vom Online-Spielerkonto abgebuchten Spieleinsätze im Steuerjahr, jedoch höchstens CHF 25‘000.– abgezogen.
 
 <sup>2</sup> Bei Liegenschaften im Privatvermögen können die Unterhaltskosten, die Kosten der Instandstellung von neu erworbenen Liegenschaften, die Versicherungsprämien und die Kosten der Verwaltung durch Dritte abgezogen werden. Der Steuerpflichtige kann für solche Liegenschaften für jede Steuerperiode anstelle der tatsächlichen Kosten und Prämien einen Pauschalabzug geltend machen. Der Pauschalabzug beträgt bei über 10-jährigen Gebäuden 25 % und bei bis zu 10-jährigen Gebäuden 20 % des Eigenmietwertes für selbst genutzte Liegenschaften oder des Bruttomietertrages. Das Nähere regelt der Regierungsrat.
 
@@ -998,9 +1002,15 @@ Je nach Höhe des satzbestimmenden Einkommens wird der Steuerbetrag für das Ste
 
 <sup>1</sup> Die Steuer wird von den Bruttoeinkünften berechnet.
 
-<sup>2</sup> Steuerbar sind alle Einkünfte aus Arbeitsverhältnissen, eingeschlossen Nebeneinkünfte wie Entschädigungen für Sonderleistungen, Provisionen, Zulagen, Dienstalters- und Jubiläumsgeschenke, Gratifikationen, Trinkgelder, geldwerte Vorteile aus Mitarbeiterbeteiligungen und Naturalleistungen sowie die Ersatzeinkünfte wie Taggelder aus Kranken-, Unfall- und Arbeitslosenversicherung.
+<sup>2</sup> Steuerbar sind:
+
+- a. die Einkommen aus unselbstständiger Erwerbstätigkeit nach § 68a Abs. 1, die Nebeneinkünfte wie geldwerte Vorteile aus Mitarbeiterbeteiligungen sowie Naturalleistungen, nicht jedoch die vom Arbeitgeber getragenen Kosten der berufsorientierten Aus- und Weiterbildung nach § 24 Abs. 1 Bst. a;
+- b. die Ersatzeinkünfte wie Taggelder aus Kranken-, Unfall- und Arbeitslosenversicherung; und
+- c. die Leistungen nach Art. 18 Abs. 3 des Bundesgesetzes vom 20. Dezember 1946[^art_68b-1] über die Alters- und Hinterlassenenversicherung (AHVG).
 
 <sup>3</sup> Naturalleistungen und Trinkgelder werden in der Regel nach den für die eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
+
+[^art_68b-1]: [SR 831.10](https://db.clex.ch/link/Bund/831.10/de)
 
 ##### § 68c 3. Ausgestaltung des Steuertarifes <a id="art-68c"></a>
 
@@ -1016,7 +1026,7 @@ Je nach Höhe des satzbestimmenden Einkommens wird der Steuerbetrag für das Ste
 
 ##### § 68e 5. Abgegoltene Steuer <a id="art-68e"></a>
 
-<sup>1</sup> Der Steuerabzug tritt an die Stelle der im ordentlichen Verfahren vom Erwerbseinkommen zu veranlagenden Staats- und Gemeindesteuer. Im Fall von § 68h bleibt die ordentliche Veranlagung vorbehalten.
+<sup>1</sup> Der Steuerabzug tritt an die Stelle der im ordentlichen Verfahren vom Erwerbseinkommen zu veranlagenden Staats- und Gemeindesteuer. Nachträglich werden keine zusätzlichen Abzüge gewährt; in den Fällen von § 68h und § 68h<sup>bis</sup> bleibt die ordentliche Veranlagung vorbehalten.
 
 ##### § 68f 6. Mitwirkung des Schuldners der steuerbaren Leistung <a id="art-68f"></a>
 
@@ -1025,7 +1035,7 @@ Je nach Höhe des satzbestimmenden Einkommens wird der Steuerbetrag für das Ste
 - a. bei Fälligkeit von Geldleistungen die geschuldete Steuer zurückzubehalten und bei anderen Leistungen (insbesondere Naturalleistungen und Trinkgeldern) die geschuldete Steuer vom Arbeitnehmer einzufordern;
 - b. dem Steuerpflichtigen eine Aufstellung oder eine Bestätigung über den Steuerabzug auszustellen;
 - c. die Steuern periodisch der kantonalen Steuerverwaltung abzuliefern, mit ihr hierüber abzurechnen und ihr zur Kontrolle der Steuererhebung Einblick in alle Unterlagen zu gewähren;
-- d. im Falle von § 68h Absatz 2 die entsprechenden Steuerpflichtigen der kantonalen Steuerverwaltung zu melden.
+- d. im Falle von § 68h Abs. 1 Bst. a die entsprechenden Steuerpflichtigen der kantonalen Steuerverwaltung zu melden.
 
 <sup>2</sup> Der Schuldner der steuerbaren Leistung haftet für die Entrichtung der Quellensteuer. Der Steuerabzug an der Quelle ist auch dann vorzunehmen, wenn der Steuerpflichtige in einem anderen Kanton steuerpflichtig ist.
 
@@ -1037,11 +1047,34 @@ Je nach Höhe des satzbestimmenden Einkommens wird der Steuerbetrag für das Ste
 
 <sup>2</sup> Der von der kantonalen Steuerverwaltung eingezogene Kirchensteueranteil wird im Verhältnis der im Kanton wohnhaften Glaubensangehörigen auf die 3 Landeskirchen aufgeteilt.
 
-##### § 68h 8. Vorbehalt der ordentlichen Veranlagung <a id="art-68h"></a>
+##### § 68h 8. Obligatorische nachträgliche ordentliche Veranlagung <a id="art-68h"></a>
 
-<sup>1</sup> Personen, die der Quellensteuer unterliegen, werden für Einkommen, das dem Steuerabzug an der Quelle nicht unterworfen ist, im ordentlichen Verfahren veranlagt. Für den Steuersatz gilt § 18 sinngemäss.
+<sup>1</sup> Personen, die nach § 68a Abs. 1 der Quellensteuer unterliegen, werden nachträglich im ordentlichen Verfahren veranlagt, wenn:
 
-<sup>2</sup> Sind die dem Steuerabzug an der Quelle unterworfenen Bruttoeinkünfte des Steuerpflichtigen oder seiner in ungetrennter Ehe lebenden Ehefrau in einem Kalenderjahr höher als ein durch den Regierungsrat festgelegter Betrag, so wird eine nachträgliche Veranlagung durchgeführt. Die an der Quelle abgezogene Steuer wird angerechnet.
+- a. ihr Bruttoeinkommen in einem Steuerjahr einen bestimmten Betrag erreicht oder übersteigt; oder
+- b. sie über Vermögen und Einkünfte verfügen, die nicht der Quellensteuer unterliegen.
+
+<sup>2</sup> Das Eidgenössische Finanzdepartement legt den Betrag nach Abs. 1 Bst. a fest.
+
+<sup>3</sup> Der nachträglichen ordentlichen Veranlagung unterliegt auch, wer mit einer Person nach Abs. 1 in rechtlich und tatsächlich ungetrennter Ehe lebt.
+
+<sup>4</sup> Personen mit Vermögen und Einkünften nach Abs. 1 Bst. b müssen das Formular für die Steuererklärung bis am 31. März des auf das Steuerjahr folgenden Jahres bei der kantonalen Steuerverwaltung verlangen.
+
+<sup>5</sup> Die nachträgliche ordentliche Veranlagung gilt bis zum Ende der Quellensteuerpflicht.
+
+<sup>6</sup> Die an der Quelle abgezogene Steuer wird zinslos angerechnet.
+
+##### § 68h<sup>bis</sup> 9. Nachträgliche ordentliche Veranlagung auf Antrag <a id="art-68hbis"></a>
+
+<sup>1</sup> Personen, die nach § 68a Abs. 1 der Quellensteuer unterliegen und keine der Voraussetzungen nach § 68h Abs. 1 erfüllen, werden auf Antrag hin nachträglich im ordentlichen Verfahren veranlagt.
+
+<sup>2</sup> Der Antrag erstreckt sich auch auf den Ehegatten, der mit dem Antragsteller in rechtlich und tatsächlich ungetrennter Ehe lebt.
+
+<sup>3</sup> Der Antrag muss bis am 31. März des auf das Steuerjahr folgenden Jahres eingereicht werden. Für Personen, welche die Schweiz verlassen, endet die Frist für die Einreichung des Antrags im Zeitpunkt der Abmeldung.
+
+<sup>4</sup> Erfolgt keine nachträgliche ordentliche Veranlagung auf Antrag, so tritt die Quellensteuer an die Stelle der im ordentlichen Verfahren zu veranlagenden Steuern auf dem Erwerbseinkommen. Nachträglich werden keine zusätzlichen Abzüge gewährt.
+
+<sup>5</sup> § 68h Abs. 5 und 6 sind anwendbar.
 
 ##### § 68i II. Natürliche und juristische Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz – 1. Begriffsbestimmung <a id="art-68i"></a>
 
@@ -1049,15 +1082,23 @@ Je nach Höhe des satzbestimmenden Einkommens wird der Steuerbetrag für das Ste
 
 ##### § 68k 2. Arbeitnehmer <a id="art-68k"></a>
 
-<sup>1</sup> Wer ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz für kurze Dauer oder als Grenzgänger oder Wochenaufenthalter in unselbständiger Stellung im Kanton erwerbstätig ist, entrichtet für sein Erwerbseinkommen die Quellensteuer nach den §§ 68a-68h.
+<sup>1</sup> Wer ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz für kurze Dauer oder als Grenzgänger oder Wochenaufenthalter in unselbstständiger Stellung im Kanton erwerbstätig ist, entrichtet für sein Erwerbseinkommen die Quellensteuer nach den §§ 68a–68g.
 
-<sup>2</sup> Personen, die im Zeitpunkt des Zuflusses von geldwerten Vorteilen aus Mitarbeiterbeteiligungen gemäss § 24b Absatz 3 im Ausland wohnhaft sind, entrichten für diese geldwerten Vorteile die Quellensteuer nach den §§ 68a-68h anteilsmässig gemäss § 24d.
+<sup>2</sup> Personen, die im Zeitpunkt des Zuflusses von geldwerten Vorteilen aus Mitarbeiterbeteiligungen nach § 24b Abs. 3 im Ausland wohnhaft sind, entrichten für diese geldwerten Vorteile die Quellensteuer anteilsmässig nach § 24d. Die Steuer auf den geldwerten Vorteilen beträgt:
+
+- a. 14 % für die Staatssteuer;
+- b. 7 % für die Gemeindesteuer.
+
+<sup>3</sup> Davon ausgenommen sind Einkommen, die der Besteuerung im vereinfachten Abrechnungsverfahren nach § 36<sup>ter</sup> unterstehen.
 
 ##### § 68l 3. Künstler, Sportler und Referenten <a id="art-68l"></a>
 
 <sup>1</sup> Im Ausland wohnhafte Künstler, wie Bühnen-, Film-, Rundfunk- oder Fernsehkünstler, Musiker und Artisten, sowie Sportler und Referenten sind für Einkünfte aus ihrer im Kanton ausgeübten persönlichen Tätigkeit und damit verbundene Entschädigungen steuerpflichtig. Dies gilt auch für Einkünfte und Entschädigungen, die nicht ihm selber, sondern einem Dritten zufliessen, der seine Tätigkeit organisiert hat.
 
-<sup>2</sup> Der Regierungsrat setzt für die Staatssteuer den Steuertarif von den Bruttoeinkünften unter Berücksichtigung der Gewinnungskosten fest.
+<sup>2</sup> Der Regierungsrat setzt für die Staatsteuer den Steuertarif von den Bruttoeinkünften nach Abzug der Gewinnungskosten fest. Die Gewinnungskosten betragen:
+
+- a. 50 % der Bruttoeinkünfte bei Künstlern;
+- b. 20 % der Bruttoeinkünfte bei Sportlern sowie Referenten.
 
 <sup>3</sup> Die kantonale Steuerverwaltung ermittelt im Sinne von § 68d den für die Staats-, Gemeinde- und direkte Bundessteuer geltenden Gesamttarif.
 
@@ -1104,13 +1145,19 @@ Je nach Höhe des satzbestimmenden Einkommens wird der Steuerbetrag für das Ste
 - b. für über CHF 400'000 liegende Beträge · 9,5%;
 - c. insgesamt aber nicht mehr als · 7,1%.
 
+##### § 68o<sup>ter</sup> <a id="art-68oter"></a>
+
+<sup>1</sup> Im Ausland wohnhafte Empfänger, die Leistungen nach Art. 18 Abs. 3 AHVG[^art_68oter-1] erhalten, werden für diese Leistungen an der Quelle besteuert. Der Regierungsrat setzt den Steuertarif fest.
+
+[^art_68oter-1]: [SR 831.10](https://db.clex.ch/link/Bund/831.10/de)
+
 ##### § 68p 7. Arbeitnehmer bei internationalen Transporten <a id="art-68p"></a>
 
-<sup>1</sup> Im Ausland wohnhafte Arbeitnehmer, die für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeuges oder bei einem Transport auf der Strasse Lohn oder andere Vergütungen von einem Arbeitgeber mit Sitz oder Betriebsstätte im Kanton erhalten, werden hiefür nach den §§ 68a-68h besteuert.
+<sup>1</sup> Im Ausland wohnhafte Arbeitnehmer, die für Arbeit im internationalen Verkehr an Bord eines Schiffs oder eines Luftfahrzeugs oder bei einem Transport auf der Strasse für diese Leistungen Lohn oder andere Vergütungen von einem Arbeitgeber mit Sitz oder Betriebsstätte im Kanton erhalten, werden für diese Einkünfte nach den §§ 68a–68g besteuert; davon ausgenommen bleibt die Besteuerung der Seeleute für Arbeit an Bord eines Hochseeschiffs.
 
 ##### § 68q 8. Abgegoltene Steuer <a id="art-68q"></a>
 
-<sup>1</sup> Der Steuerabzug tritt an die Stelle der im ordentlichen Verfahren zu veranlagenden Staats- und Gemeindesteuer.
+<sup>1</sup> Die Quellensteuer tritt an die Stelle der im ordentlichen Verfahren zu veranlagenden Staats- und Gemeindesteuern auf dem Erwerbseinkommen. Nachträglich werden keine zusätzlichen Abzüge gewährt.
 
 ##### § 68r 9. Mitwirkung des Schuldners der steuerbaren Leistung <a id="art-68r"></a>
 
@@ -1130,6 +1177,24 @@ Je nach Höhe des satzbestimmenden Einkommens wird der Steuerbetrag für das Ste
 <sup>1</sup> Die kantonale Steuerverwaltung rechnet vierteljährlich mit Bund und Gemeinden über die an der Quelle erhobenen Steuern ab.
 
 <sup>2</sup> Einen prozentualen Anteil des Staats an den Quellensteuern gemäss § 68l erhält diejenige Gemeinde, in deren Gebiet die betreffenden Auftritte stattgefunden haben. Der Landrat legt den Prozentsatz des Anteils fest.
+
+##### § 68t 11. Nachträgliche ordentliche Veranlagung auf Antrag <a id="art-68t"></a>
+
+<sup>1</sup> Personen, die nach § 68k oder § 68p der Quellensteuer unterliegen, können für jede Steuerperiode bis am 31. März des auf das Steuerjahr folgenden Jahres eine nachträgliche ordentliche Veranlagung beantragen, wenn:
+
+- a. der überwiegende Teil ihrer weltweiten Einkünfte, einschliesslich der Einkünfte des Ehegatten, in der Schweiz steuerbar ist;
+- b. ihre Situation mit derjenigen einer in der Schweiz wohnhaften steuerpflichtigen Person vergleichbar ist; oder
+- c. eine solche Veranlagung erforderlich ist, um Abzüge geltend zu machen, die in einem Doppelbesteuerungsabkommen vorgesehen sind.
+
+<sup>2</sup> Die an der Quelle abgezogene Steuer wird zinslos angerechnet.
+
+<sup>3</sup> Die Voraussetzungen nach Abs. 1 und das Verfahren regelt das Eidgenössische Finanzdepartement.
+
+##### § 68u 12. Nachträgliche ordentliche Veranlagung von Amtes wegen <a id="art-68u"></a>
+
+<sup>1</sup> Bei stossenden Verhältnissen, insbesondere betreffend die im Quellensteuersatz einberechneten Pauschalabzüge, kann die kantonale Steuerverwaltung von Amtes wegen eine nachträgliche ordentliche Veranlagung zugunsten oder zuungunsten der steuerpflichtigen Person verlangen.
+
+<sup>2</sup> Die Voraussetzungen dazu regelt das Eidgenössische Finanzdepartement.
 
 ### 1.3 Immobiliensteuern
 
@@ -1422,7 +1487,7 @@ Je nach Höhe des satzbestimmenden Einkommens wird der Steuerbetrag für das Ste
 
 <sup>2</sup> Die Einreichungsfrist kann auf Gesuch hin verlängert werden.
 
-<sup>3</sup> Die vom Steuerpflichtigen oder von dessen gesetzlichem Vertreter unterschriebene Steuererklärung ist der Gemeindekanzlei des Wohnsitzes einzureichen.
+<sup>3</sup> Die vom Steuerpflichtigen oder von dessen gesetzlichem Vertreter unterschriebene Steuererklärung ist dem aufgedruckten Einreichungsort einzureichen. Bei elektronisch eingereichten Steuererklärungen wird nach Abs. 6 vorgegangen.
 
 <sup>4</sup> Juristische Personen sowie Inhaber und Teilhaber der im Handelsregister eingetragenen Geschäftsunternehmungen haben ihre Steuererklärung der kantonalen Steuerverwaltung einzureichen.
 
@@ -1464,7 +1529,7 @@ Je nach Höhe des satzbestimmenden Einkommens wird der Steuerbetrag für das Ste
 
 ##### § 107 III. Mitwirkung der Gemeinden bei der Steuerveranlagung <a id="art-107"></a>
 
-<sup>1</sup> Die Gemeinden überprüfen die gemäss § 102 Absatz 3 bei ihnen einzureichenden Steuererklärungen auf Vollständigkeit. Sie verfahren gemäss § 105.
+<sup>1</sup> Die Gemeinden überprüfen die nach § 102 Abs. 3 ihnen zugewiesenen Steuererklärungen auf Vollständigkeit. Sie verfahren nach § 105.
 
 <sup>2</sup> Sie berichtigen und ergänzen die Steuerakten mit allen ihnen bekannten Tatsachen, die einer vollständigen Erfassung des steuerbaren Einkommens und Vermögens des Steuerpflichtigen dienlich sind.
 
@@ -1612,7 +1677,7 @@ Je nach Höhe des satzbestimmenden Einkommens wird der Steuerbetrag für das Ste
 
 ##### § 121b 2. Verfügung <a id="art-121b"></a>
 
-<sup>1</sup> Ist der Steuerpflichtige oder der Schuldner der steuerbaren Leistung mit dem Steuerabzug nicht einverstanden, so kann er bis Ende März des auf die Fälligkeit der Steuer folgenden Kalenderjahres von der kantonalen Steuerverwaltung eine Verfügung über Bestand und Umfang der Steuerpflicht verlangen.
+<sup>1</sup> Ist der Steuerpflichtige oder der Schuldner der steuerbaren Leistung mit dem Steuerabzug nicht einverstanden, oder hat der Steuerpflichtige von seinem Arbeitgeber keine Bescheinigung über den Steuerabzug erhalten, so kann er bis Ende März des auf die Fälligkeit der Steuer folgenden Steuerjahres von der kantonalen Steuerverwaltung eine Verfügung über Bestand und Umfang der Steuerpflicht verlangen.
 
 <sup>2</sup> Der Schuldner der steuerbaren Leistung bleibt bis zum rechtskräftigen Entscheid zum Steuerabzug verpflichtet.
 
@@ -2401,7 +2466,7 @@ Fundstelle: GS 25.427
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6422)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/7048)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -2988,3 +3053,42 @@ Fundstelle: GS 25.427
 | 06.06.2019 | 01.01.2020 | § 208 | eingefügt | GS 2019.075 |
 | 06.06.2019 | 01.01.2019 | Anhang 1 | Inhalt geändert | GS 2019.075 |
 | 06.06.2019 | 01.01.2020 | Anhang 1 | Inhalt geändert | GS 2019.075 |
+| 11.06.2020 | 01.01.2021 | § 24 Abs. 1, Bst. g. | aufgehoben | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 28 Abs. 1, Bst. m. | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 28 Abs. 1, Bst. n. | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 28 Abs. 1, Bst. o. | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 28 Abs. 1, Bst. p. | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 29 Abs. 1, Bst. o. | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68b Abs. 2 | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68b Abs. 2, Bst. a. | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68b Abs. 2, Bst. b. | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68b Abs. 2, Bst. c. | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68e Abs. 1 | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68f Abs. 1, Bst. d. | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68h | Titel geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68h Abs. 1 | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68h Abs. 1, Bst. a. | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68h Abs. 1, Bst. b. | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68h Abs. 2 | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68h Abs. 3 | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68h Abs. 4 | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68h Abs. 5 | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68h Abs. 6 | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68h<sup>bis</sup> | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68k Abs. 1 | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68k Abs. 2 | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68k Abs. 2, Bst. a. | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68k Abs. 2, Bst. b. | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68k Abs. 3 | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68l Abs. 2 | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68l Abs. 2, Bst. a. | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68l Abs. 2, Bst. b. | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68o<sup>ter</sup> | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68p Abs. 1 | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68q Abs. 1 | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68t | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 68u | eingefügt | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 102 Abs. 3 | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 107 Abs. 1 | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | § 121b Abs. 1 | geändert | GS 2020.066 |
+| 11.06.2020 | 01.01.2021 | Anhang 1 | Inhalt geändert | GS 2020.066 |
