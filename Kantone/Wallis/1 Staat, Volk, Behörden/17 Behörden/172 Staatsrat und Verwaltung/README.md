@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Erlasse
 
@@ -38,3 +38,4 @@
 | [172.61](172.61%20Gesetz%20zur%20Aufhebung%20einer%20verwaltungsinternen%20Beschwerdeinstanz.md) | Gesetz zur Aufhebung einer verwaltungsinternen Beschwerdeinstanz |  | 1996-03-15 | 1996-03-15 |
 | [172.8](172.8%20Gesetz%20%C3%BCber%20die%20Referenzdatenbanken%20und%20die%20Harmonisierung%20des%20Personenregisters%2C%20des%20Betriebs%E2%80%A6%20%28GRDB%29.md) | Gesetz über die Referenzdatenbanken und die Harmonisierung des Personenregisters, des Betriebs- und Unternehmensregisters sowie des Gebäude- und Wohnungsregisters | GRDB | 2020-05-01 | 2020-05-01 ([VS 2020-026](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/810/pdf_file)) |
 | [172.810](172.810%20Allgemeine%20Ausf%C3%BChrungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Referenzdatenbanken%E2%80%A6%20%28AVGRDB%29.md) | Allgemeine Ausführungsverordnung zum Gesetz über die Referenzdatenbanken und die Harmonisierung der Register | AVGRDB | 2021-01-01 | 2021-01-01 ([VS 2021-012](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1070/pdf_file)) |
+| [172.820](172.820%20Verordnung%20%C3%BCber%20die%20Referenzdatenbank%20der%20nat%C3%BCrlichen%20Personen%20%28VRDB-NP%29.md) | Verordnung über die Referenzdatenbank der natürlichen Personen | VRDB-NP | 2021-01-01 | 2021-01-01 ([VS 2021-013](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1074/pdf_file)) |
