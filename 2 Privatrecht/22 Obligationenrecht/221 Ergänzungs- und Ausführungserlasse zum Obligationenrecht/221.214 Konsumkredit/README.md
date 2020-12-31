@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [221.214.111](221.214.111%20Verordnung%20des%20EJPD%20%C3%BCber%20den%20H%C3%B6chstzinssatz%20f%C3%BCr%20Konsumkredite%20%282017-79%29.md) | Verordnung des EJPD vom 22. Dezember 2016 über den Höchstzinssatz für Konsumkredite |  | 2017-01-01 | 2017-01-01 ([AS 2017 477](https://fedlex.data.admin.ch/eli/oc/2017/79)) |
 | [221.214.111](221.214.111%20Verordnung%20des%20EJPD%20%C3%BCber%20den%20H%C3%B6chstzinssatz%20f%C3%BCr%20Konsumkredite%20%282018%29.md) | Verordnung des EJPD vom 7. November 2018 über den Höchstzinssatz für Konsumkredite |  | 2019-01-01 | 2019-01-01 ([AS 2018 4581](https://fedlex.data.admin.ch/eli/oc/2018/720)) |
 | [221.214.111](221.214.111%20Verordnung%20des%20EJPD%20%C3%BCber%20den%20H%C3%B6chstzinssatz%20f%C3%BCr%20Konsumkredite%20%282019%29.md) | Verordnung des EJPD vom 10. November 2019 über den Höchstzinssatz für Konsumkredite |  | 2020-01-01 | 2020-01-01 ([AS 2019 3697](https://fedlex.data.admin.ch/eli/oc/2019/671)) |
+| [221.214.111](221.214.111%20Verordnung%20des%20EJPD%20%C3%BCber%20den%20H%C3%B6chstzinssatz%20f%C3%BCr%20Konsumkredite%20%282020%29.md) | Verordnung des EJPD vom 3. November 2020 über den Höchstzinssatz für Konsumkredite |  | 2021-01-01 | 2021-01-01 ([AS 2020 5409](https://fedlex.data.admin.ch/eli/oc/2020/940)) |
