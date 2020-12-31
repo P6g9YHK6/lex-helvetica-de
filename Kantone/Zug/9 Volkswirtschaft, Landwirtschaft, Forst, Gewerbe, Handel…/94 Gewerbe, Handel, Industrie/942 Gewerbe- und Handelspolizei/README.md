@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -16,7 +16,9 @@
 | [942.415](942.415%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Lotterien.md) | Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien |  | 1978-09-08 | 1978-09-08 |
 | [942.42](942.42%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Aufsicht%20sowie%20die%20Bewilligung%20und%20Ertragsverwendung%E2%80%A6.md) | Interkantonale Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten |  | 2006-07-01 | 2006-07-01 |
 | [942.43](942.43%20Gesamtschweizerisches%20Geldspielkonkordat%20%28GSK%29.md) | Gesamtschweizerisches Geldspielkonkordat | GSK | 2021-01-01 | 2021-01-01 ([ZG 2020/087](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2816/pdf_file)) |
+| [942.45](942.45%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Geldspielen%20%28IKV%202020%29.md) | Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen | IKV 2020 | 2021-01-01 | 2021-01-01 ([ZG 2020/094](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2819/pdf_file)) |
 | [942.48](942.48%20Gesetz%20%C3%BCber%20Spielautomaten%20und%20Spiellokale.md) | Gesetz über Spielautomaten und Spiellokale |  | 1999-01-01 | 2013-10-01 |
 | [942.51](942.51%20Kantonale%20Sprengstoffverordnung%20%28KSprstV%29.md) | Kantonale Sprengstoffverordnung | KSprstV | 1999-01-01 | 2018-03-03 ([ZG 2018/008](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2570/pdf_file)) |
 | [942.22-A1](942.22-A1%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20zum%20Abbau%20technischer%E2%80%A6%20%28IVTH%29.md) | Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung zum Abbau technischer Handelshemmnisse (IVTH) |  | 2001-04-07 | 2001-04-07 ([ZG 27/13](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1055/pdf_file)) |
 | [942.43-A1](942.43-A1%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zum%20Gesamtschweizerischen%20Geldspielkonkordat%20%28GSK%29.md) | Kantonsratsbeschluss betreffend Beitritt zum Gesamtschweizerischen Geldspielkonkordat (GSK) vom 20. Mai 2019 |  | 2021-01-01 | 2021-01-01 ([ZG 2020/087](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2816/pdf_file)) |
+| [942.45-A1](942.45-A1%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20betreffend%E2%80%A6%20%28IKV%202020%29.md) | Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen (IKV 2020) vom 20. Mai 2019 |  | 2021-01-01 | 2021-01-01 ([ZG 2020/094](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2819/pdf_file)) |
