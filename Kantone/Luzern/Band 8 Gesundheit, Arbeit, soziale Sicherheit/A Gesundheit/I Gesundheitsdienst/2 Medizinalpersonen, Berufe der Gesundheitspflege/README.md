@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [805](805%20Verordnung%20%C3%BCber%20die%20universit%C3%A4ren%20Medizinalberufe%20%28MbV%29.md) | Verordnung über die universitären Medizinalberufe | MbV | 1995-07-01 | 2020-04-01 ([LU 2020-015](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2435/pdf_file)) |
-| [806](806%20Verordnung%20%C3%BCber%20die%20anderen%20bewilligungspflichtigen%20Berufe%20im%20Gesundheitswesen%E2%80%A6%20%28GbV%29.md) | Verordnung über die anderen bewilligungspflichtigen Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten | GbV | 2005-01-01 | 2020-04-01 ([LU 2020-015](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2435/pdf_file)) |
+| [805](805%20Medizinalberufeverordnung%20%28MbV%29.md) | Medizinalberufeverordnung | MbV | 1995-07-01 | 2021-01-01 ([LU 2021-005](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2530/pdf_file)) |
+| [806](806%20Gesundheitsberufeverordnung%20%28GbV%29.md) | Gesundheitsberufeverordnung | GbV | 2005-01-01 | 2021-01-01 ([LU 2021-005](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2530/pdf_file)) |
 | [806a](806a%20Psychotherapeutenverordnung.md) | Psychotherapeutenverordnung |  | 2009-01-01 | 2020-04-01 ([LU 2020-015](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2435/pdf_file)) |
-| [806b](806b%20Verordnung%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Akupunktur%20und%20anderer%20Methoden%20der%20Komplement%C3%A4rmedizin%20%28NBTV%29.md) | Verordnung über die Ausübung der Akupunktur und anderer Methoden der Komplementärmedizin | NBTV | 2009-01-01 | 2015-01-01 ([LU 2014-67](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1369/pdf_file)) |
+| [806b](806b%20Verordnung%20%C3%BCber%20nicht%20bewilligungspflichtige%20T%C3%A4tigkeiten%20im%20Gesundheitswesen%20%28NBTV%29.md) | Verordnung über nicht bewilligungspflichtige Tätigkeiten im Gesundheitswesen | NBTV | 2009-01-01 | 2021-01-01 ([LU 2021-005](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2530/pdf_file)) |
