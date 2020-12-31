@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -22,14 +22,10 @@
 | [935.3](935.3%20Gesetz%20%C3%BCber%20die%20Beherbergung%2C%20die%20Bewirtung%20und%20den%20Kleinhandel%20mit%20alkoholischen%20Getr%C3%A4nken%20%28GBB%29.md) | Gesetz über die Beherbergung, die Bewirtung und den Kleinhandel mit alkoholischen Getränken | GBB | 2005-01-01 | 2018-01-01 |
 | [935.300](935.300%20Verordnung%20betreffend%20das%20Gesetz%20%C3%BCber%20die%20Beherbergung%2C%20die%20Bewirtung%20und%20den%20Kleinhandel%E2%80%A6%20%28VBB%29.md) | Verordnung betreffend das Gesetz über die Beherbergung, die Bewirtung und den Kleinhandel mit alkoholischen Getränken | VBB | 2005-01-01 | 2005-01-01 |
 | [935.304](935.304%20Beschluss%20betreffend%20die%20Kosten%20der%20freiwilligen%20Vorbereitungskurse%20und%20der%20obligatorischen%20Pr%C3%BCfung%E2%80%A6.md) | Beschluss betreffend die Kosten der freiwilligen Vorbereitungskurse und der obligatorischen Prüfung im Bereich der Beherbergung und der Bewirtung |  | 2005-01-01 | 2017-01-01 |
-| [935.5](935.5%20Gesetz%20zur%20Vollziehung%20des%20Bundesgesetzes%20betreffend%20die%20Lotterien%20und%20die%20gewerbsm%C3%A4ssigen%20Wetten.md) | Gesetz zur Vollziehung des Bundesgesetzes betreffend die Lotterien und die gewerbsmässigen Wetten |  | 2001-07-01 | 2001-07-01 |
-| [935.500](935.500%20Vollziehungsreglement%20zum%20Gesetz%20zur%20Vollziehung%20des%20Bundesgesetzes%20betreffend%20die%20Lotterien%E2%80%A6.md) | Vollziehungsreglement zum Gesetz zur Vollziehung des Bundesgesetzes betreffend die Lotterien und die gewerbsmässigen Wetten |  | 1990-08-22 | 1990-08-22 |
 | [935.501](935.501%20Beschluss%20betreffend%20Organisation%20und%20Betrieb%20der%20Lotterien.md) | Beschluss betreffend Organisation und Betrieb der Lotterien |  | 1937-10-01 | 1937-10-01 |
 | [935.505](935.505%20Verordnung%20betreffend%20der%20Verteilung%20der%20Gewinne%20aus%20Lotterien%20%28VGL%29.md) | Verordnung betreffend der Verteilung der Gewinne aus Lotterien | VGL | 2001-07-01 | 2001-07-01 |
 | [935.506](935.506%20Reglement%20betreffend%20die%20j%C3%A4hrliche%20Verteilung%20der%20dem%20Hilfsfonds%20des%20Staatsrates%20zugeteilten%20Gewinne%E2%80%A6.md) | Reglement betreffend die jährliche Verteilung der dem Hilfsfonds des Staatsrates zugeteilten Gewinne der Loterie Romande |  | 2010-07-01 | 2012-10-01 |
-| [935.51](935.51%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Aufsicht%20sowie%20die%20Bewilligung%20und%20die%20Ertragsverwendung%E2%80%A6.md) | Interkantonale Vereinbarung über die Aufsicht sowie die Bewilligung und die Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten |  | 2006-07-01 | 2006-07-01 |
 | [935.510](935.510%20Beitrittsdekret%20zur%20Zusatzvereinbarung%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Aufsicht%20sowie%E2%80%A6.md) | Beitrittsdekret zur Zusatzvereinbarung zur Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten |  | 2018-12-11 | 2018-12-11 ([VS 2019-045](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/628/pdf_file)) |
-| [935.52](935.52%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Gl%C3%BCcksspiele%20und%20Spielbanken%20%28AGSBG%29.md) | Ausführungsgesetz zum Bundesgesetz über Glücksspiele und Spielbanken | AGSBG | 2001-04-01 | 2001-04-01 |
 | [935.520](935.520%20Verordnung%20betreffend%20die%20Verteilung%20des%20Anteils%20der%20Spielertr%C3%A4ge%20aus%20dem%20Betrieb%20von%20Spielbanken.md) | Verordnung betreffend die Verteilung des Anteils der Spielerträge aus dem Betrieb von Spielbanken |  | 2003-05-01 | 2003-05-01 |
 | [935.55](935.55%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Geldspiele%20%28AGBGS%29.md) | Ausführungsgesetz zum Bundesgesetz über Geldspiele | AGBGS | 2021-01-01 | 2021-01-01 ([VS 2020-111](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/998/pdf_file)) |
 | [935.700](935.700%20Reglement%20%C3%BCber%20den%20Sportfonds%20%28RSF%29.md) | Reglement über den Sportfonds | RSF | 1998-06-10 | 2018-12-01 ([VS 2018-073](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/526/pdf_file)) |
