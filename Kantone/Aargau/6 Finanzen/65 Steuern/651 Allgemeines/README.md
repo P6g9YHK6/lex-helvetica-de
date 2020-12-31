@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [651.100](651.100%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2005-08-01 | 2020-09-16 ([AG 2019/7-06](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1394/pdf_file)) |
+| [651.100](651.100%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2005-08-01 | 2021-01-01 ([AG 2020/15-05](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1474/pdf_file)) |
 | [651.110](651.110%20Dekret%20%C3%BCber%20die%20M%C3%B6glichkeit%20von%20Steuererleichterungen.md) | Dekret über die Möglichkeit von Steuererleichterungen |  | 2001-01-01 | 2009-01-01 |
 | [651.111](651.111%20Verordnung%20zum%20Steuergesetz%20%28StGV%29.md) | Verordnung zum Steuergesetz | StGV | 2005-09-01 | 2020-01-01 ([AG 2021/12-24](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1564/pdf_file)) |
 | [651.131](651.131%20Verordnung%20%C3%BCber%20die%20Anpassung%20des%20Steuergesetzes%20an%20die%20Teuerung%20%28Progressionsverordnung%202019%29.md) | Verordnung über die Anpassung des Steuergesetzes an die Teuerung | Progressionsverordnung 2019 | 2019-01-01 | 2019-01-01 ([AG 2018/7-20](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1218/pdf_file)) |
