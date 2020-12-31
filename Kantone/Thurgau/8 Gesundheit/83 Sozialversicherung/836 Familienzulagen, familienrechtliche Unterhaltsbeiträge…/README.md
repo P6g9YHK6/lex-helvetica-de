@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [836.1](836.1%20Gesetz%20%C3%BCber%20die%20Familienzulagen%20%28TG%20FamZG%29.md) | Gesetz über die Familienzulagen | TG FamZG | 2004-01-01 | 2019-01-01 |
+| [836.1](836.1%20Gesetz%20%C3%BCber%20die%20Familienzulagen%20%28Familienzulagengesetz%2C%20TG%20FamZG%29.md) | Gesetz über die Familienzulagen | Familienzulagengesetz, TG FamZG | 2004-01-01 | 2021-01-01 |
 | [836.11](836.11%20Verordnung%20des%20Regierungsrates%20zum%20Gesetz%20%C3%BCber%20die%20Familienzulagen%20%28TG%20FamZV%29.md) | Verordnung des Regierungsrates zum Gesetz über die Familienzulagen | TG FamZV | 2004-01-01 | 2019-01-01 |
 | [836.21](836.21%20Reglement%20der%20Familienausgleichskasse%20des%20Kantons%20Thurgau.md) | Reglement der Familienausgleichskasse des Kantons Thurgau |  | 2004-06-01 | 2014-06-01 |
 | [836.3](836.3%20Vereinbarung%20zwischen%20den%20Kantonen%20St.%20Gallen%20und%20Thurgau%20%C3%BCber%20den%20Anschluss%20von%20Filialen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen St. Gallen und Thurgau über den Anschluss von Filialen und Betriebsstätten an die Familienausgleichskasse einer im anderen Kanton gelegenen Hauptniederlassung |  | 1964-04-01 | 1964-04-01 |
