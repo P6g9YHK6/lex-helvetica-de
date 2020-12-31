@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [814.01](814.01%20Bundesgesetz%20%C3%BCber%20den%20Umweltschutz%20%28Umweltschutzgesetz%2C%20USG%29.md) | Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz (Umweltschutzgesetz, USG) | USG | 1985-01-01 | 2020-07-01 ([AS 2016 2661](https://fedlex.data.admin.ch/eli/oc/2016/425)) |
+| [814.01](814.01%20Bundesgesetz%20%C3%BCber%20den%20Umweltschutz%20%28Umweltschutzgesetz%2C%20USG%29.md) | Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz (Umweltschutzgesetz, USG) | USG | 1985-01-01 | 2021-01-01 ([AS 2020 4085](https://fedlex.data.admin.ch/eli/oc/2020/748)) |
 | [814.011](814.011%20Verordnung%20%C3%BCber%20die%20Umweltvertr%C3%A4glichkeitspr%C3%BCfung%20%28UVPV%29.md) | Verordnung vom 19. Oktober 1988 über die Umweltverträglichkeitsprüfung (UVPV) | UVPV | 1989-01-01 | 2016-10-01 ([AS 2016 3215](https://fedlex.data.admin.ch/eli/oc/2016/539)) |
 | [814.012](814.012%20Verordnung%20%C3%BCber%20den%20Schutz%20vor%20St%C3%B6rf%C3%A4llen%20%28St%C3%B6rfallverordnung%2C%20StFV%29.md) | Verordnung vom 27. Februar 1991 über den Schutz vor Störfällen (Störfallverordnung, StFV) | StFV | 1991-04-01 | 2019-08-01 ([AS 2019 2205](https://fedlex.data.admin.ch/eli/oc/2019/413)) |
 | [814.014](814.014%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Bundesamtes%20f%C3%BCr%20Umwelt%20%28Geb%C3%BChrenverordnung%20BAFU%2C%20GebV-BAFU%29.md) | Verordnung vom 3. Juni 2005 über die Gebühren des Bundesamtes für Umwelt (Gebührenverordnung BAFU, GebV-BAFU) | GebV-BAFU | 2005-08-01 | 2020-01-01 ([AS 2019 1615](https://fedlex.data.admin.ch/eli/oc/2019/312)) |
