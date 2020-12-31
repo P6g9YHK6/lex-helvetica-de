@@ -4,7 +4,7 @@ nr: "351"
 title: "Verordnung über die Luzerner Polizei"
 short: "PolV"
 link: "https://srl.lu.ch/app/de/texts_of_law/351"
-version_date: "2020-01-01"
+version_date: "2021-01-01"
 type: "Verordnung"
 adopted: "2004-04-06"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PolV)
 
-vom 06.04.2004 (Stand 01.01.2020)
+vom 06.04.2004 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -138,9 +138,9 @@ beschliesst:
 
 - a. Polizeiregion Stadt Luzern
 - b. Polizeiregion Ebikon mit folgenden Postenkreisen und zugeteilten Gemeinden:
-  - 1. Adligenswil: Adligenswil, Meierskappel, Udligenswil
+  - 1. …
   - 2. Ebikon: Ebikon, Buchrain, Dierikon
-  - 3. Meggen: Meggen
+  - 3. Meggen: Meggen, Adligenswil, Meierskappel, Udligenswil
   - 4. Root: Root, Gisikon, Honau
   - 5. Weggis: Weggis, Greppen, Vitznau
 - c. Polizeiregion Emmen mit folgenden Postenkreisen und zugeteilten Gemeinden und Gemeindeteilen:
@@ -154,7 +154,7 @@ beschliesst:
 - e. Polizeiregion Hochdorf mit folgenden Postenkreisen und zugeteilten Gemeinden:
   - 1. Hochdorf: Hochdorf, Ballwil, Hohenrain, Römerswil
   - 2. Eschenbach: Eschenbach, Inwil, Rain
-  - 3. Hitzkirch: Hitzkirch, Aesch, Altwis, Ermensee, Schongau
+  - 3. Hitzkirch: Hitzkirch, Aesch, Ermensee, Schongau
 - f. Polizeiregion Sursee mit folgenden Postenkreisen und zugeteilten Gemeinden:
   - 1. Sursee: Sursee, Geuensee, Knutwil, Mauensee, Nottwil, Oberkirch, Schenkon
   - 2. Beromünster: Beromünster, Rickenbach
@@ -163,7 +163,7 @@ beschliesst:
   - 5. Dagmersellen: Dagmersellen, Altishofen
   - 6. Reiden: Reiden, Wikon
 - g. Polizeiregion Willisau mit folgenden Postenkreisen und zugeteilten Gemeinden:
-  - 1. Willisau: Willisau, Gettnau, Hergiswil, Menznau
+  - 1. Willisau: Willisau, Hergiswil, Menznau
   - 2. Pfaffnau: Pfaffnau, Roggliswil
   - 3. Schötz: Schötz, Alberswil, Egolzwil, Ettiswil, Nebikon, Wauwil
   - 4. Zell: Zell, Altbüron, Fischbach, Grossdietwil, Luthern, Ufhusen
@@ -318,3 +318,7 @@ G 2004 293
 | 27.11.2018 | 01.01.2019 | § 8a | Titel geändert | G 2018-097 |
 | 27.11.2018 | 01.01.2019 | § 8a Abs. 1 | geändert | G 2018-097 |
 | 20.08.2019 | 01.01.2020 | § 9 Abs. 1, g., 3. | geändert | G 2019-036 |
+| 10.11.2020 | 01.01.2021 | § 9 Abs. 1, b., 1. | aufgehoben | G 2020-085 |
+| 10.11.2020 | 01.01.2021 | § 9 Abs. 1, b., 3. | geändert | G 2020-085 |
+| 09.12.2020 | 01.01.2021 | § 9 Abs. 1, e., 3. | geändert | G 2020-099 |
+| 09.12.2020 | 01.01.2021 | § 9 Abs. 1, g., 1. | geändert | G 2020-099 |
