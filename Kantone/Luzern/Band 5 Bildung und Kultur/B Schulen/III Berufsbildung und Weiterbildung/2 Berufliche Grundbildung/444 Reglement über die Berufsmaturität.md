@@ -3,7 +3,7 @@ canton: "LU"
 nr: "444"
 title: "Reglement über die Berufsmaturität"
 link: "https://srl.lu.ch/app/de/texts_of_law/444"
-version_date: "2020-01-01"
+version_date: "2021-01-01"
 type: "Reglement"
 adopted: "2013-07-02"
 in_force_since: "2006-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Reglement über die Berufsmaturität
 
-vom 02.07.2013 (Stand 01.01.2020)
+vom 02.07.2013 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -48,7 +48,7 @@ beschliesst:
 
 <sup>2</sup> Schulisch organisierte Berufsmaturitätsangebote vermitteln die erweiterte Allgemeinbildung und die berufliche Grundbildung.
 
-<sup>3</sup> Lehrbegleitende Berufsmaturitätsangebote vermitteln die erweiterte Allgemeinbildung in der Regel zeitlich parallel, aber organisatorisch getrennt von der beruflichen Grundbildung.
+<sup>3</sup> Lehrbegleitende Berufsmaturitätsangebote vermitteln die erweiterte Allgemeinbildung in der Regel zeitlich parallel, aber organisatorisch getrennt von der beruflichen Grundbildung. Beim lehrbegleitenden Angebot mit vorgezogenem Berufsmaturitätsunterricht werden einzelne Fächer der erweiterten Allgemeinbildung schon während der 3. Sekundarklasse besucht.
 
 <sup>4</sup> Berufsmaturitätsangebote nach Abschluss der beruflichen Grundbildung vermitteln Inhaberinnen und Inhabern eines eidgenössischen Fähigkeitszeugnisses die erweiterte Allgemeinbildung. Sie sind als Voll- oder Teilzeitangebote ausgestaltet.
 
@@ -138,6 +138,8 @@ beschliesst:
 <sup>4<sup>bis</sup></sup> Die Aufnahme in die Informatikmittelschule setzt ein bestandenes Aufnahmeverfahren sowie den Nachweis über praktische Erfahrung in einem Informatikbetrieb oder über eine gleichwertige Vorbildung voraus. Das erste Semester nach der Aufnahme gilt als Probezeit. Lernende werden definitiv aufgenommen, wenn am Ende des ersten Semesters die Voraussetzungen von § 17a erfüllt sind.
 
 <sup>5</sup> Die ausserordentliche Aufnahme ist probeweise möglich. Die Schulleitung entscheidet über ausserordentliche Aufnahmen. Sie entscheidet auch über die erste Promotion nach einer probeweisen Aufnahme. Im Übrigen gelten die Voraussetzungen und das Verfahren für die ordentliche Aufnahme sinngemäss.
+
+<sup>6</sup> Die Aufnahme in das lehrbegleitende Angebot mit vorgezogenem Berufsmaturitätsunterricht setzt das Erfüllen der Richtwerte für den Übertritt in ein Kurzzeitgymnasium im ersten Semester der 2. Klasse einer öffentlichen Sekundarschule im laufenden Schuljahr voraus.
 
 ### § 13 Aufnahme in Angebote nach Abschluss der beruflichen Grundbildung <a id="art-13"></a>
 
@@ -335,3 +337,5 @@ G 2013 296
 | 12.11.2019 | 01.01.2020 | § 13 Abs. 2 | geändert | G 2019-050 |
 | 12.11.2019 | 01.01.2020 | § 18 Abs. 3 | geändert | G 2019-050 |
 | 12.11.2019 | 01.01.2020 | § 22a | eingefügt | G 2019-050 |
+| 25.08.2020 | 01.01.2021 | § 2 Abs. 3 | geändert | G 2020-070 |
+| 25.08.2020 | 01.01.2021 | § 12 Abs. 6 | eingefügt | G 2020-070 |
