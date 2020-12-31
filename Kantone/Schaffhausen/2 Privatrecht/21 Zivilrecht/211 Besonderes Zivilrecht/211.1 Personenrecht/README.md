@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [211.111](211.111%20Kantonale%20Zivilstandsverordnung.md) | Kantonale Zivilstandsverordnung |  | 2005-07-01 | 2020-07-01 |
+| [211.111](211.111%20Kantonale%20Zivilstandsverordnung.md) | Kantonale Zivilstandsverordnung |  | 2005-07-01 | 2021-01-01 |
 | [211.114](211.114%20Vertrag%20zwischen%20dem%20Kanton%20Schaffhausen%20und%20der%20Einwohnergemeinde%20Schaffhausen%20betreffend%E2%80%A6.md) | Vertrag zwischen dem Kanton Schaffhausen und der Einwohnergemeinde Schaffhausen betreffend die Führung des Zivilstandsamtes für den Kanton Schaffhausen |  | 2003-08-19 | 2003-08-19 |
 | [211.121](211.121%20Verordnung%20betreffend%20die%20Aufsicht%20%C3%BCber%20die%20Stiftungen.md) | Verordnung betreffend die Aufsicht über die Stiftungen |  | 2006-01-01 | 2012-01-01 |
