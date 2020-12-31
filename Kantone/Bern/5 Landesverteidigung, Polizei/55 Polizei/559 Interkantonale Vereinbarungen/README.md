@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -20,3 +20,4 @@
 | [559.14-1](559.14-1%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2014-03-12 | 2014-03-12 |
 | [559.15-1](559.15-1%20Interkantonale%20Vereinbarung%20%28bzw.%20Konkordat%29%20%C3%BCber%20die%20computergest%C3%BCtzte%E2%80%A6%20%28ViCLAS-Konkordat%29.md) | Interkantonale Vereinbarung (bzw. Konkordat) über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten | ViCLAS-Konkordat | 2010-05-01 | 2010-05-01 |
 | [559.16-1](559.16-1%20Interkantonale%20bzw.%20interbeh%C3%B6rdliche%20Vereinbarung%20%C3%BCber%20den%20Datenaustausch%20zum%20Betrieb%20von%20Lage%E2%80%A6.md) | Interkantonale bzw. interbehördliche Vereinbarung über den Datenaustausch zum Betrieb von Lage- und Analysesystemen im Bereich der seriellen Kriminalität |  | 2020-09-01 | 2020-09-01 ([BE 20-083](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3675/pdf_file)) |
+| [559.17-1](559.17-1%20Vereinbarung%20zwischen%20dem%20Bund%20und%20den%20Kantonen%20%C3%BCber%20die%20Harmonisierung%20und%20die%20gemeinsame%E2%80%A6%20%28VPTI%29.md) | Vereinbarung zwischen dem Bund und den Kantonen über die Harmonisierung und die gemeinsame Bereitstellung der Polizeitechnik und -informatik in der Schweiz | VPTI | 2021-01-01 | 2021-01-01 ([BE 21-037](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3871/pdf_file)) |
