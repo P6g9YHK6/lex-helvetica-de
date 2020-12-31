@@ -4,7 +4,7 @@ nr: "351"
 title: "Verordnung über die Luzerner Polizei"
 short: "PolV"
 link: "https://srl.lu.ch/app/de/texts_of_law/351"
-version_date: "2020-01-01"
+version_date: "2021-01-01"
 type: "Verordnung"
 adopted: "2004-04-06"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PolV)
 
-vom 06.04.2004 (Stand 01.01.2020)
+vom 06.04.2004 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -138,9 +138,9 @@ beschliesst:
 
 - a. Polizeiregion Stadt Luzern
 - b. Polizeiregion Ebikon mit folgenden Postenkreisen und zugeteilten Gemeinden:
-  - 1. Adligenswil: Adligenswil, Meierskappel, Udligenswil
+  - 1. …
   - 2. Ebikon: Ebikon, Buchrain, Dierikon
-  - 3. Meggen: Meggen
+  - 3. Meggen: Meggen, Adligenswil, Meierskappel, Udligenswil
   - 4. Root: Root, Gisikon, Honau
   - 5. Weggis: Weggis, Greppen, Vitznau
 - c. Polizeiregion Emmen mit folgenden Postenkreisen und zugeteilten Gemeinden und Gemeindeteilen:
@@ -154,7 +154,7 @@ beschliesst:
 - e. Polizeiregion Hochdorf mit folgenden Postenkreisen und zugeteilten Gemeinden:
   - 1. Hochdorf: Hochdorf, Ballwil, Hohenrain, Römerswil
   - 2. Eschenbach: Eschenbach, Inwil, Rain
-  - 3. Hitzkirch: Hitzkirch, Aesch, Altwis, Ermensee, Schongau
+  - 3. Hitzkirch: Hitzkirch, Aesch, Ermensee, Schongau
 - f. Polizeiregion Sursee mit folgenden Postenkreisen und zugeteilten Gemeinden:
   - 1. Sursee: Sursee, Geuensee, Knutwil, Mauensee, Nottwil, Oberkirch, Schenkon
   - 2. Beromünster: Beromünster, Rickenbach
@@ -163,7 +163,7 @@ beschliesst:
   - 5. Dagmersellen: Dagmersellen, Altishofen
   - 6. Reiden: Reiden, Wikon
 - g. Polizeiregion Willisau mit folgenden Postenkreisen und zugeteilten Gemeinden:
-  - 1. Willisau: Willisau, Gettnau, Hergiswil, Menznau
+  - 1. Willisau: Willisau, Hergiswil, Menznau
   - 2. Pfaffnau: Pfaffnau, Roggliswil
   - 3. Schötz: Schötz, Alberswil, Egolzwil, Ettiswil, Nebikon, Wauwil
   - 4. Zell: Zell, Altbüron, Fischbach, Grossdietwil, Luthern, Ufhusen
