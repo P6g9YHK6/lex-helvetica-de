@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [935.400](935.400%20Filmverordnung.md) | Filmverordnung |  | 2000-06-01 | 2000-06-01 |
 | [935.500](935.500%20Geldspielgesetz%20des%20Kantons%20Graub%C3%BCnden%20%28KGS%29.md) | Geldspielgesetz des Kantons Graubünden | KGS | 2021-01-01 | 2021-01-01 ([GR 2020-062](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36749/pdf_file)) |
 | [935.510](935.510%20Verordnung%20zum%20Geldspielgesetz%20des%20Kantons%20Graub%C3%BCnden%20%28Geldspielverordnung%3B%20VKGS%29.md) | Verordnung zum Geldspielgesetz des Kantons Graubünden | Geldspielverordnung; VKGS | 2021-01-01 | 2021-01-01 ([GR 2020-063](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36752/pdf_file)) |
+| [935.700](935.700%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zum%20Gesamtschweizerischen%20Geldspielkonkordat.md) | Beitritt des Kantons Graubünden zum Gesamtschweizerischen Geldspielkonkordat vom 20. Mai 2019 |  | 2021-01-01 | 2021-01-01 |
