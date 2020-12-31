@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [331](331%20Gesetz%20%C3%BCber%20die%20Staats-%20und%20Gemeindesteuern%20%28Steuergesetz%29.md) | Gesetz über die Staats- und Gemeindesteuern | Steuergesetz | 2006-01-01 | 2021-01-01 ([BL 2020.066](https://bl.clex.ch/api/de/change_documents/file_dictionaries/678/pdf_file)) |
 | [331.1](331.1%20Dekret%20zum%20Steuergesetz.md) | Dekret zum Steuergesetz |  | 2002-04-01 | 2011-04-01 |
-| [331.11](331.11%20Verordnung%20zum%20Steuergesetz.md) | Verordnung zum Steuergesetz |  | 2006-01-01 | 2020-01-01 ([BL 2019.070](https://bl.clex.ch/api/de/change_documents/file_dictionaries/597/pdf_file)) |
+| [331.11](331.11%20Verordnung%20zum%20Steuergesetz.md) | Verordnung zum Steuergesetz |  | 2006-01-01 | 2021-01-01 ([BL 2020.095](https://bl.clex.ch/api/de/change_documents/file_dictionaries/708/pdf_file)) |
 | [331.12](331.12%20Regierungsratsbeschluss%20%C3%BCber%20die%20Bewertung%20der%20Aktien%20f%C3%BCr%20die%20Verm%C3%B6gensbesteuerung.md) | Regierungsratsbeschluss über die Bewertung der Aktien für die Vermögensbesteuerung |  | 1975-01-01 | 2015-01-01 |
 | [331.13](331.13%20Regierungsratsverordnung%20%C3%BCber%20das%20Verfahren%20f%C3%BCr%20die%20Katasterneusch%C3%A4tzung%201983.md) | Regierungsratsverordnung über das Verfahren für die Katasterneuschätzung 1983 |  | 1982-02-01 | 1982-02-01 |
 | [331.14](331.14%20Verordnung%20%C3%BCber%20die%20Nachbesteuerung%20von%20Bausparkapital.md) | Verordnung über die Nachbesteuerung von Bausparkapital |  | 2013-01-01 | 2013-01-01 |
