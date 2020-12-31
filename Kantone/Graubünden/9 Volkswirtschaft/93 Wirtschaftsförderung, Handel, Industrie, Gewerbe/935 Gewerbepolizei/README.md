@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [935.510](935.510%20Verordnung%20zum%20Geldspielgesetz%20des%20Kantons%20Graub%C3%BCnden%20%28Geldspielverordnung%3B%20VKGS%29.md) | Verordnung zum Geldspielgesetz des Kantons Graubünden | Geldspielverordnung; VKGS | 2021-01-01 | 2021-01-01 ([GR 2020-063](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36752/pdf_file)) |
 | [935.700](935.700%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zum%20Gesamtschweizerischen%20Geldspielkonkordat.md) | Beitritt des Kantons Graubünden zum Gesamtschweizerischen Geldspielkonkordat vom 20. Mai 2019 |  | 2021-01-01 | 2021-01-01 |
 | [935.710](935.710%20Gesamtschweizerisches%20Geldspielkonkordat%20%28GSK%29.md) | Gesamtschweizerisches Geldspielkonkordat | GSK | 2021-01-01 | 2021-01-01 |
+| [935.800](935.800%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zur%20Interkantonalen%20Vereinbarung%20betreffend%20die%20gemeinsame%E2%80%A6.md) | Beitritt des Kantons Graubünden zur Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen |  | 2021-01-01 | 2021-01-01 |
