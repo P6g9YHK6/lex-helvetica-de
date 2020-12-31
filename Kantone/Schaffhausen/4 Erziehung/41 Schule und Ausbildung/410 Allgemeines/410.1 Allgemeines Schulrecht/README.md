@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [410.100](410.100%20Schulgesetz.md) | Schulgesetz |  | 2005-01-01 | 2020-08-01 |
+| [410.100](410.100%20Schulgesetz.md) | Schulgesetz |  | 2005-01-01 | 2021-01-01 |
 | [410.101](410.101%20Beschluss%20des%20Regierungsrates%20betreffend%20die%20Inkraftsetzung%20und%20Promulgation%20des%20Schulgesetzes.md) | Beschluss des Regierungsrates betreffend die Inkraftsetzung und Promulgation des Schulgesetzes vom 27. April 1981 |  | 1982-04-19 | 1982-04-19 |
 | [410.102](410.102%20Verordnung%20betreffend%20die%20Ausrichtung%20von%20Kantonsbeitr%C3%A4gen%20an%20schulerg%C3%A4nzende%E2%80%A6%20%28Tagesstrukturverordnung%29.md) | Verordnung betreffend die Ausrichtung von Kantonsbeiträgen an schulergänzende Tagesstrukturen | Tagesstrukturverordnung | 2019-02-01 | 2019-02-01 |
 | [410.110](410.110%20Schuldekret.md) | Schuldekret |  | 2005-01-01 | 2020-08-01 |
