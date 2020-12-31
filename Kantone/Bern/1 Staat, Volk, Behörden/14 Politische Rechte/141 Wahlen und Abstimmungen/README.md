@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [141.1](141.1%20Gesetz%20%C3%BCber%20die%20politischen%20Rechte%20%28PRG%29.md) | Gesetz über die politischen Rechte | PRG | 2006-01-01 | 2020-01-01 ([BE 19-067](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3463/pdf_file)) |
+| [141.1](141.1%20Gesetz%20%C3%BCber%20die%20politischen%20Rechte%20%28PRG%29.md) | Gesetz über die politischen Rechte | PRG | 2006-01-01 | 2021-01-01 ([BE 20-140](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3789/pdf_file)) |
 | [141.111](141.111%20Verordnung%20%C3%BCber%20die%20Stimmkreise%20%28SKV%29.md) | Verordnung über die Stimmkreise | SKV | 2006-01-01 | 2021-01-01 ([BE 20-104](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3723/pdf_file)) |
 | [141.112](141.112%20Verordnung%20%C3%BCber%20die%20politischen%20Rechte%20%28PRV%29.md) | Verordnung über die politischen Rechte | PRV | 2006-01-01 | 2019-07-01 ([BE 19-029](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3389/pdf_file)) |
 | [141.113](141.113%20Verordnung%20%C3%BCber%20das%20Stimmregister.md) | Verordnung über das Stimmregister |  | 2003-01-01 | 2016-05-01 ([BE 16-026](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2833/pdf_file)) |
