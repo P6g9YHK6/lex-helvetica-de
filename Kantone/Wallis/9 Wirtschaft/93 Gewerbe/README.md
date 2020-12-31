@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Erlasse
 
@@ -28,6 +28,7 @@
 | [935.510](935.510%20Beitrittsdekret%20zur%20Zusatzvereinbarung%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Aufsicht%20sowie%E2%80%A6.md) | Beitrittsdekret zur Zusatzvereinbarung zur Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten |  | 2018-12-11 | 2018-12-11 ([VS 2019-045](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/628/pdf_file)) |
 | [935.520](935.520%20Verordnung%20betreffend%20die%20Verteilung%20des%20Anteils%20der%20Spielertr%C3%A4ge%20aus%20dem%20Betrieb%20von%20Spielbanken.md) | Verordnung betreffend die Verteilung des Anteils der Spielerträge aus dem Betrieb von Spielbanken |  | 2003-05-01 | 2003-05-01 |
 | [935.53](935.53%20Gesamtschweizerisches%20Geldspielkonkordat%20%28GSK%29.md) | Gesamtschweizerisches Geldspielkonkordat | GSK | 2021-01-01 | 2021-01-01 ([VS 2020-109](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/994/pdf_file)) |
+| [935.54](935.54%20Westschweizer%20Vereinbarung%20%C3%BCber%20Geldspiele.md) | Westschweizer Vereinbarung über Geldspiele | Convention romande sur les jeux d’argent, CORJA | 2021-01-01 | 2021-01-01 ([VS 2020-110](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/996/pdf_file)) |
 | [935.55](935.55%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Geldspiele%20%28AGBGS%29.md) | Ausführungsgesetz zum Bundesgesetz über Geldspiele | AGBGS | 2021-01-01 | 2021-01-01 ([VS 2020-111](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/998/pdf_file)) |
 | [935.700](935.700%20Reglement%20%C3%BCber%20den%20Sportfonds%20%28RSF%29.md) | Reglement über den Sportfonds | RSF | 1998-06-10 | 2018-12-01 ([VS 2018-073](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/526/pdf_file)) |
 | [935.701](935.701%20Reglement%20betreffend%20die%20Verwendung%20des%20von%20der%20Loterie%20de%20la%20Suisse%20romande%20zur%20Verf%C3%BCgung%E2%80%A6%20%28RFnvS%29.md) | Reglement betreffend die Verwendung des von der Loterie de la Suisse romande zur Verfügung gestellten Fonds, um den Betroffenen von nicht versicherbaren Schäden, hervorgerufen durch die Naturgewalten, eine Hilfe zu gewähren | RFnvS | 2006-04-28 | 2020-04-03 ([VS 2020-034](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/826/pdf_file)) |
