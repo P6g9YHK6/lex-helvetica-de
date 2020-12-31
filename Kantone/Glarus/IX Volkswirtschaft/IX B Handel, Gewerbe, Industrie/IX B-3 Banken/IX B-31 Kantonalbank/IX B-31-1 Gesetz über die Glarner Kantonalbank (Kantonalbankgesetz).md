@@ -4,7 +4,7 @@ nr: "IX B/31/1"
 title: "Gesetz über die Glarner Kantonalbank"
 short: "Kantonalbankgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-B.31.1"
-version_date: "2016-01-01"
+version_date: "2021-01-01"
 type: "Gesetz"
 adopted: "2003-05-04"
 in_force_since: "2004-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonalbankgesetz)
 
-Vom 04.05.2003 (Stand 01.01.2016)
+Vom 04.05.2003 (Stand 01.01.2021)
 
 (Erlassen von der Landsgemeinde am 4. Mai 2003)
 
@@ -294,9 +294,7 @@ Vom 04.05.2003 (Stand 01.01.2016)
 
 <sup>1</sup> Alle Personen, die aufgrund ihrer Tätigkeit von geschäftlichen Belangen der Bank Kenntnis erhalten haben, sind an das Bank-, Berufs- und Geschäftsgeheimnis gebunden. Die Schweigepflicht ist zeitlich unbegrenzt.
 
-### Art. 30 Publikationsorgan <a id="art-30"></a>
-
-<sup>1</sup> Soweit die Bundesgesetzgebung oder dieses Gesetz keine anderslautenden Publikationsvorschriften enthalten, ist das Amtsblatt des Kantons Glarus offizielles Publikationsorgan der Bank.
+### Art. 30 … <a id="art-30"></a>
 
 ## 7. Schluss- und Übergangsbestimmungen
 
@@ -417,3 +415,4 @@ SBE VIII/8 429
 | 03.05.2015 | 01.01.2016 | Art. 25 Abs. 1, d. | aufgehoben | SBE 2015 22 |
 | 03.05.2015 | 01.01.2016 | Art. 25 Abs. 2 | eingefügt | SBE 2015 22 |
 | 03.05.2015 | 01.01.2016 | Art. 28 Abs. 2 | geändert | SBE 2015 22 |
+| 05.05.2019 | 01.01.2021 | Art. 30 | aufgehoben | SBE 2020 40 |
