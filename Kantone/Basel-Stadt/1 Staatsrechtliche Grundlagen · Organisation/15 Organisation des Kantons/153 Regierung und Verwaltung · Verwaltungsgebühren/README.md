@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [153.100](153.100%20Gesetz%20betreffend%20die%20Organisation%20des%20Regierungsrates%20und%20der%20Verwaltung%E2%80%A6%20%28Organisationsgesetz%2C%20OG%29.md) | Gesetz betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt | Organisationsgesetz, OG | 2005-07-01 | 2013-04-28 |
+| [153.100](153.100%20Gesetz%20betreffend%20die%20Organisation%20des%20Regierungsrates%20und%20der%20Verwaltung%E2%80%A6%20%28Organisationsgesetz%2C%20OG%29.md) | Gesetz betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt | Organisationsgesetz, OG | 2005-07-01 | 2021-01-01 ([BS RS-BS10-0000000026](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/800/pdf_file)) |
 | [153.110](153.110%20Verordnung%20betreffend%20die%20Zust%C3%A4ndigkeiten.md) | Verordnung betreffend die Zuständigkeiten |  | 2009-01-01 | 2020-07-01 ([BS RS-BS45-0000000218](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/865/pdf_file)) |
 | [153.115](153.115%20Weisung%20betreffend%20Ausrichtung%20von%20Sitzungsgeldern%20%28VEKo%29.md) | Weisung betreffend Ausrichtung von Sitzungsgeldern | VEKo | 2004-07-11 | 2004-07-11 |
 | [153.150](153.150%20Verordnung%20betreffend%20Organisation%20und%20Kompetenzen%20der%20Departemente%20und%20%C3%BCbrigen%20Verwaltungseinheiten.md) | Verordnung betreffend Organisation und Kompetenzen der Departemente und übrigen Verwaltungseinheiten |  | 1977-07-01 | 1977-07-01 |
