@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [935.700](935.700%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zum%20Gesamtschweizerischen%20Geldspielkonkordat.md) | Beitritt des Kantons Graubünden zum Gesamtschweizerischen Geldspielkonkordat vom 20. Mai 2019 |  | 2021-01-01 | 2021-01-01 |
 | [935.710](935.710%20Gesamtschweizerisches%20Geldspielkonkordat%20%28GSK%29.md) | Gesamtschweizerisches Geldspielkonkordat | GSK | 2021-01-01 | 2021-01-01 |
 | [935.800](935.800%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zur%20Interkantonalen%20Vereinbarung%20betreffend%20die%20gemeinsame%E2%80%A6.md) | Beitritt des Kantons Graubünden zur Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen |  | 2021-01-01 | 2021-01-01 |
+| [935.810](935.810%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Geldspielen%20%28IKV%202020%29.md) | Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen | IKV 2020 | 2021-01-01 | 2021-01-01 |
