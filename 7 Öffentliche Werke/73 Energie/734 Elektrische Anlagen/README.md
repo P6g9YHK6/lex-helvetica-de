@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [734.0](734.0%20Bundesgesetz%20betreffend%20die%20elektrischen%20Schwach-%20und%20Starkstromanlagen%20%28Elektrizit%C3%A4tsgesetz%2C%20EleG%29.md) | Bundesgesetz vom 24. Juni 1902 betreffend die elektrischen Schwach- und Starkstromanlagen (Elektrizitätsgesetz, EleG) | EleG | 1903-02-01 | 2020-06-01 ([AS 2019 1349](https://fedlex.data.admin.ch/eli/oc/2019/264)) |
+| [734.0](734.0%20Bundesgesetz%20betreffend%20die%20elektrischen%20Schwach-%20und%20Starkstromanlagen%20%28Elektrizit%C3%A4tsgesetz%2C%20EleG%29.md) | Bundesgesetz vom 24. Juni 1902 betreffend die elektrischen Schwach- und Starkstromanlagen (Elektrizitätsgesetz, EleG) | EleG | 1903-02-01 | 2021-01-01 ([AS 2007 3425](https://fedlex.data.admin.ch/eli/oc/2007/418)) |
 | [734.1](734.1%20Verordnung%20%C3%BCber%20elektrische%20Schwachstromanlagen%20%28Schwachstromverordnung%29.md) | Verordnung vom 30. März 1994 über elektrische Schwachstromanlagen (Schwachstromverordnung) |  | 1994-06-01 | 2016-04-20 ([AS 2016 119](https://fedlex.data.admin.ch/eli/oc/2016/18)) |
 | [734.2](734.2%20Verordnung%20%C3%BCber%20elektrische%20Starkstromanlagen%20%28Starkstromverordnung%29.md) | Verordnung vom 30. März 1994 über elektrische Starkstromanlagen (Starkstromverordnung) |  | 1994-06-01 | 2019-06-01 ([AS 2019 1363](https://fedlex.data.admin.ch/eli/oc/2019/265)) |
 | [734.24](734.24%20Verordnung%20%C3%BCber%20das%20Eidgen%C3%B6ssische%20Starkstrominspektorat%20%28ESTI-Verordnung%29.md) | Verordnung vom 7. Dezember 1992 über das Eidgenössische Starkstrominspektorat (ESTI-Verordnung) |  | 1993-01-01 | 2019-06-01 ([AS 2019 1365](https://fedlex.data.admin.ch/eli/oc/2019/266)) |
