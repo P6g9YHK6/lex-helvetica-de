@@ -3,7 +3,7 @@ canton: "BL"
 nr: "833"
 title: "Ergänzungsleistungsgesetz zur AHV und IV"
 link: "https://bl.clex.ch/app/de/texts_of_law/833"
-version_date: "2018-01-01"
+version_date: "2021-01-01"
 type: "Gesetz"
 adopted: "1973-02-15"
 in_force_since: "2003-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Ergänzungsleistungsgesetz zur AHV und IV
 
-Vom 15.02.1973 (Stand 01.01.2018)
+Vom 15.02.1973 (Stand 01.01.2021)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -27,7 +27,7 @@ beschliesst:[^preamble-2]
 
 ### § 1 Zweck <a id="art-1"></a>
 
-<sup>1</sup> Dieses Gesetz regelt die Ausrichtung von Leistungen nach der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung.
+<sup>1</sup> Dieses Gesetz regelt den Vollzug der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie die über den Rahmen dieses Gesetzes hinausgehenden Leistungen.
 
 ### § 1a Heime (Art. 25a Abs. 1 ELV[^art_1-1]) <a id="art-1a"></a>
 
@@ -47,23 +47,23 @@ beschliesst:[^preamble-2]
 
 ### § 2a Anrechenbare Kosten in Alters- und Pflegeheimen und in Spitälern <a id="art-2a"></a>
 
-<sup>1</sup> Der Regierungsrat begrenzt für Personen, die in Alters- und Pflegeheimen oder in Spitälern leben, die anrechenbaren Heim- und Spitalkosten (Obergrenze).
+<sup>1</sup> Der Regierungsrat begrenzt für AHV-Beziehende, die in Alters- und Pflegeheimen oder in Spitälern leben und die vor Erreichen des AHV-Alters keine Ergänzungsleistungen bezogen haben, die anrechenbaren Heim- und Spitalkosten (Obergrenze).
 
 <sup>2</sup> Er orientiert sich dabei an den Taxen der Alters- und Pflegeheime gemäss Pflegeheimliste des Kantons Basel-Landschaft sowie der kantonalen Spitäler für Unterbringung und Betreuung sowie am Kostenanteil der versicherten Person für Pflegeleistungen.
 
 ### § 2a<sup>bis</sup> Zusatzbeiträge <a id="art-2abis"></a>
 
-<sup>1</sup> An Personen, die Ergänzungsleistungen erhalten und in Alters- und Pflegeheimen oder in Spitälern leben, deren Taxen über der Obergrenze liegen, werden auf Gesuch hin Zusatzbeiträge im Umfang der Differenz zwischen der Obergrenze und der Taxe ausgerichtet.
+<sup>1</sup> An Personen, die in Alters- und Pflegeheimen oder in Spitälern leben und deren Taxen über der Obergrenze liegen, werden auf Gesuch hin Zusatzbeiträge im Umfang der durch die Obergrenze entstandenen Finanzierungslücke ausgerichtet. Vorbehalten bleibt § 2a<sup>quater</sup>.
 
-<sup>2</sup> An Personen, die in Alters- und Pflegeheimen oder in Spitälern leben und die aufgrund der Obergrenze keine Ergänzungsleistungen erhalten, werden auf Gesuch hin Zusatzbeiträge im Umfang derjenigen Ergänzungsleistung ausgerichtet, die die Personen bei Nichtbestehen einer Obergrenze erhalten würden.
+<sup>2</sup> …
 
-### § 2a<sup>ter</sup> Zuständigkeiten <a id="art-2ater"></a>
+### § 2a<sup>ter</sup> Zuständigkeit <a id="art-2ater"></a>
 
-<sup>1</sup> Die Gemeinden sind zuständig für die Finanzierung und Ausrichtung derjenigen Zusatzbeiträge, die an die Personen gemäss § 13 Abs. 1 Bst. a auszurichten sind.
+<sup>1</sup> …
 
-<sup>2</sup> Zuständig ist diejenige Einwohnergemeinde, in welcher die Person vor dem Heim- oder Spitaleintritt ihre Niederlassung hatte.
+<sup>2</sup> Zuständig für die Finanzierung und Ausrichtung der Zusatzbeiträge ist diejenige Einwohnergemeinde, in welcher die Person vor dem Heim- oder Spitaleintritt ihren Wohnsitz hatte. Vorbehalten bleibt § 32 des Altersbetreuungs- und Pflegegesetzes.
 
-<sup>3</sup> Der Kanton ist zuständig für die Finanzierung derjenigen Zusatzbeiträge, die an die Personen gemäss § 13 Abs. 1 Bst. b auszurichten sind.
+<sup>3</sup> …
 
 ### § 2a<sup>quater</sup> Begrenzung <a id="art-2aquater"></a>
 
@@ -80,7 +80,7 @@ beschliesst:[^preamble-2]
 - a. die Zusatzbeiträge als rückzahlbar erklären und die entsprechenden Details regeln;
 - b. Übergangsregelungen zu § 2a<sup>quater</sup> Abs. 1 sowie zu Bst. a für Personen vorsehen, die vor dem Inkrafttreten der Änderung vom 15. Juni 2017 in ein Alters- und Pflegeheim oder in ein Spital eingetreten sind.
 
-<sup>2</sup> Die jeweiligen Reglementsbestimmungen gemäss § 2a<sup>quater</sup> Abs. 1 sowie gemäss Abs. 1 gelten auch für die Personen, deren Zusatzbeiträge der Kanton finanziert.
+<sup>2</sup> …
 
 ### § 2b Anrechenbare Kosten in Heimen für Kinder, Jugendliche und Erwachsene <a id="art-2b"></a>
 
@@ -123,6 +123,8 @@ beschliesst:[^preamble-2]
 
 <sup>3</sup> Die mit der Durchführung dieses Gesetzes betrauten Organe haben über ihre Wahrnehmungen Dritten gegenüber Verschwiegenheit zu bewahren.
 
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten des standardisierten Übermittlungsverfahrens.
+
 ### § 8 Pflicht zur Meldung von Änderungen <a id="art-8"></a>
 
 <sup>1</sup> Der Anspruchsberechtigte, sein gesetzlicher Vertreter oder die Person bzw. Behörde, welcher die Ergänzungsleistung ausbezahlt wird, hat der Gemeindezweigstelle zuhanden der kantonalen Ausgleichskasse oder dieser direkt von jeder Änderung der persönlichen und von jeder wesentlichen Änderung der wirtschaftlichen Verhältnisse des Anspruchsberechtigten unverzüglich Mitteilung zu machen.
@@ -151,7 +153,7 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Der auf den Kanton entfallende Anteil an den Aufwendungen für die Ergänzungsleistungen wird wie folgt getragen:
 
-- a. die Einwohnergemeinden tragen die jährlichen Ergänzungsleistungen für AHV-Beziehende, die in Heimen leben und die vor Erreichen des AHV-Alters keine Ergänzungsleistungen bezogen haben, im Umfang desjenigen Anteils, der die jährlichen Ergänzungsleistungen für zu Hause lebende Personen übersteigt;
+- a. Die Einwohnergemeinden tragen die jährlichen Ergänzungsleistungen für AHV-Beziehende, die in Heimen leben und die vor Erreichen des AHV-Alters keine Ergänzungsleistungen bezogen haben, im Umfang desjenigen Anteils, der die jährlichen Ergänzungsleistungen für zu Hause lebende Personen übersteigt, abzüglich Rückerstattungen für entsprechende Leistungen;
 - b. der Kanton trägt die übrigen Ergänzungsleistungen.
 
 <sup>2</sup> Der einzelne Gemeindeanteil richtet sich nach der Einwohnerzahl.
@@ -179,7 +181,7 @@ Fundstelle: GS 25.130
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/8853)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/8864)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -221,3 +223,15 @@ Fundstelle: GS 25.130
 | 15.06.2017 | 01.01.2018 | § 6 Abs. 1 | geändert | GS 2017.046 |
 | 15.06.2017 | 01.01.2018 | § 6 Abs. 3 | eingefügt | GS 2017.046 |
 | 15.06.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.046 |
+| 03.12.2020 | 01.01.2021 | § 1 Abs. 1 | geändert | GS 2021.011 |
+| 03.12.2020 | 01.01.2021 | § 2a Abs. 1 | geändert | GS 2021.011 |
+| 03.12.2020 | 01.01.2021 | § 2a<sup>bis</sup> Abs. 1 | geändert | GS 2021.011 |
+| 03.12.2020 | 01.01.2021 | § 2a<sup>bis</sup> Abs. 2 | aufgehoben | GS 2021.011 |
+| 03.12.2020 | 01.01.2021 | § 2a<sup>ter</sup> | Titel geändert | GS 2021.011 |
+| 03.12.2020 | 01.01.2021 | § 2a<sup>ter</sup> Abs. 1 | aufgehoben | GS 2021.011 |
+| 03.12.2020 | 01.01.2021 | § 2a<sup>ter</sup> Abs. 2 | geändert | GS 2021.011 |
+| 03.12.2020 | 01.01.2021 | § 2a<sup>ter</sup> Abs. 3 | aufgehoben | GS 2021.011 |
+| 03.12.2020 | 01.01.2021 | § 2a<sup>quinquies</sup> Abs. 2 | aufgehoben | GS 2021.011 |
+| 03.12.2020 | 01.01.2021 | § 7 Abs. 4 | eingefügt | GS 2021.011 |
+| 03.12.2020 | 01.01.2021 | § 13 Abs. 1, Bst. a. | geändert | GS 2021.011 |
+| 03.12.2020 | 01.01.2021 | Anhang 1 | Inhalt geändert | GS 2021.011 |
