@@ -3,7 +3,7 @@ canton: "GL"
 nr: "III F/1/1"
 title: "Kantonale Ordnungsbussenverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-F.1.1"
-version_date: "2020-01-01"
+version_date: "2021-01-01"
 type: "Verordnung"
 adopted: "2013-09-17"
 in_force_since: "2014-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Kantonale Ordnungsbussenverordnung
 
-Vom 17.09.2013 (Stand 01.01.2020)
+Vom 17.09.2013 (Stand 01.01.2021)
 
 Der Regierungsrat,
 
@@ -130,27 +130,28 @@ verordnet:
 - 15. Ausübung verbotener Tätigkeiten an öffentlichen Ruhetagen (Art. 3 Ruhetagsgesetz)[^art_12-3] · 300.–
 - 16. Ausübung verbotener Tätigkeiten an hohen Feiertagen (Art. 4 Ruhetagsgesetz) · 300.–
 - 17. Missachtung der Bewilligungspflicht für die Ausübung einer gastgewerblichen Tätigkeit (Art. 6 Gastgewerbegesetz)[^art_12-4] · 300.–
-- 18. Eröffnung und Betrieb von Spielsalons und ähnlichen Lokalitäten ohne Bewilligung (Art. 18 Abs. 3 Gastgewerbegesetz) · 300.–
-- 19. Aufstellen von Spielautomaten ohne Bewilligung (Art. 18 Abs. 3 Gastgewerbegesetz) · 200.–
-- 20. Missachtung der Schliessungs- und Öffnungszeiten (Art. 12 ff. Gastgewerbegesetz; Art. 13 Verordnung über Spiel- und Musikautomaten, Spielsalons und Diskotheken[^art_12-5]) · 300.–
+- 18.–19. …
+- 20. Missachtung der Schliessungs- und Öffnungszeiten (Art. 12 ff. Gastgewerbegesetz) · 300.–
 - 21. Belästigung der Nachbarschaft durch übermässige Einwirkungen (Art. 15 Abs. 2 Bst. a Gastgewerbegesetz) · 200.–
 - 22. Missachtung des Verbots der Abgabe von alkoholischen Getränken (Art. 16 Gastgewerbegesetz) · 300.–
 - 23. Missachtung des Verbots der Abgabe von gebrannten Wassern (Art. 21 Gastgewerbegesetz) · 300.–
-- 24. Aufhalten in einem Betrieb nach Ablauf der Karenzzeit (Art. 24 Abs. 2 Gastgewerbegesetz; Art. 13 Abs. 2 Verordnung über Spiel- und Musikautomaten, Spielsalons und Diskotheken) · 20.–
-- 25. Missachtung des Konsumationsverbots (Art. 16 Verordnung über Spiel- und Musikautomaten, Spielsalons und Diskotheken) · 150.–
-- 26. Missachtung der Kontrollpflicht (Art. 19 Verordnung über Spiel- und Musikautomaten, Spielsalons und Diskotheken) · 150.–
+- 24. Aufhalten in einem Betrieb nach Ablauf der Karenzzeit (Art. 24 Abs. 2 Gastgewerbegesetz) · 20.–
+- 25. Missachtung des Konsumationsverbots in Spiellokalen (Art. 28 Abs. 1 Bst. e Verordnung zum Kantonalen Geldspielgesetz [VKGG])[^art_12-5] · 50.–
+- 26. …
 - 27. Verbotene Benützung von Fussgängerwegen durch Fahrzeuge (Art. 23 Strassengesetz)[^art_12-6] · 200.–
 - 28. Verbotene Beförderung von Gegenständen (Art. 27 Bst. a Strassengesetz) · 100.–
 - 29. Verbotene Einleitung von Flüssigkeiten in die Strassenentwässerungsanlagen (Art. 27 Bst. b Strassengesetz) · 200.–
 - 30. Anpflanzungen, Hecken, Einfriedungen, Abschrankungen, Materialablagerungen, Verkaufsstände und dergleichen, welche die Sicherheit oder die Flüssigkeit des Verkehrs beeinträchtigen können (Art. 76 Abs. 1 Strassengesetz) · 100.–
 - 31. Einzäunung mit scharfen Spitzen (Stacheldraht) an öffentlichen Strassen (Art. 76 Abs. 2 Strassengesetz) · 100.–
 - 32. Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege (Art. 1 Gesetz über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege)[^art_12-7] · 200.–
+- 33. Missachtung der Öffnungszeiten in Spiellokalen (Art. 28 Abs. 1 Bst. c VKGG) · 300.–
+- 34. Missachtung der Aufforderung zum Verlassen des Spiellokals (Art. 28 Abs. 1 Bst. d VKGG) · 100.–
 
 [^art_12-1]: GS [III E/1](https://gesetze.gl.ch/data/III-E.1/de)
 [^art_12-2]: GS [VII C/11/3](https://gesetze.gl.ch/data/VII-C.11.3/de)
 [^art_12-3]: GS [IX B/21/1](https://gesetze.gl.ch/data/IX-B.21.1/de)
 [^art_12-4]: GS [IX B/22/1](https://gesetze.gl.ch/data/IX-B.22.1/de)
-[^art_12-5]: GS [IX B/22/7](https://gesetze.gl.ch/data/IX-B.22.7/de)
+[^art_12-5]: GS [IX B/24/2](https://gesetze.gl.ch/data/IX-B.24.2/de)
 [^art_12-6]: GS [VII C/11/1](https://gesetze.gl.ch/data/VII-C.11.1/de)
 [^art_12-7]: GS [VII D/11/3](https://gesetze.gl.ch/data/VII-D.11.3/de)
 
@@ -271,3 +272,11 @@ SBE 2013 36
 | 18.02.2020 | 01.01.2020 | Art. 16 Abs. 1, 4. | aufgehoben | SBE 2020 04 |
 | 18.02.2020 | 01.01.2020 | Art. 16 Abs. 1, 10. | aufgehoben | SBE 2020 04 |
 | 18.02.2020 | 01.01.2020 | Art. 16 Abs. 1, 13. | eingefügt | SBE 2020 04 |
+| 26.01.2021 | 01.01.2021 | Art. 12 Abs. 1, 18. | aufgehoben | SBE 2021 03 |
+| 26.01.2021 | 01.01.2021 | Art. 12 Abs. 1, 19. | aufgehoben | SBE 2021 03 |
+| 26.01.2021 | 01.01.2021 | Art. 12 Abs. 1, 20. | geändert | SBE 2021 03 |
+| 26.01.2021 | 01.01.2021 | Art. 12 Abs. 1, 24. | geändert | SBE 2021 03 |
+| 26.01.2021 | 01.01.2021 | Art. 12 Abs. 1, 25. | geändert | SBE 2021 03 |
+| 26.01.2021 | 01.01.2021 | Art. 12 Abs. 1, 26. | aufgehoben | SBE 2021 03 |
+| 26.01.2021 | 01.01.2021 | Art. 12 Abs. 1, 33. | eingefügt | SBE 2021 03 |
+| 26.01.2021 | 01.01.2021 | Art. 12 Abs. 1, 34. | eingefügt | SBE 2021 03 |
