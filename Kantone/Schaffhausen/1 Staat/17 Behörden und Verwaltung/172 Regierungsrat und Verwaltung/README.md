@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [172.100](172.100%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20Regierungs-%20und%20Verwaltungst%C3%A4tigkeit%20%28Organisationsgesetz%29.md) | Gesetz über die Organisation der Regierungs- und Verwaltungstätigkeit | Organisationsgesetz | 2004-09-01 | 2004-09-01 |
-| [172.101](172.101%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20kantonalen%20Verwaltung%20%28Organisationsverordnung%29.md) | Verordnung über die Organisation der kantonalen Verwaltung | Organisationsverordnung | 2006-02-01 | 2020-08-01 |
+| [172.101](172.101%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20kantonalen%20Verwaltung%20%28Organisationsverordnung%29.md) | Verordnung über die Organisation der kantonalen Verwaltung | Organisationsverordnung | 2006-02-01 | 2021-01-01 |
 | [172.102](172.102%20Gesch%C3%A4ftsordnung%20f%C3%BCr%20den%20Regierungsrat%20des%20Kantons%20Schaffhausen.md) | Geschäftsordnung für den Regierungsrat des Kantons Schaffhausen |  | 1987-05-01 | 2004-09-01 |
 | [172.103](172.103%20Verordnung%20%C3%BCber%20Sofortmassnahmen%20zur%20Bew%C3%A4ltigung%20der%20Coronavirus-Krise.md) | Verordnung über Sofortmassnahmen zur Bewältigung der Coronavirus-Krise |  | 2020-04-17 | 2020-04-17 |
 | [172.105](172.105%20Verordnung%20%C3%BCber%20die%20%C2%ABWirkungsorientierte%20Verwaltungsf%C3%BChrung%C2%BB%20%28WoV-Verordnung%29.md) | Verordnung über die «Wirkungsorientierte Verwaltungsführung» | WoV-Verordnung | 2005-01-01 | 2009-01-01 |
