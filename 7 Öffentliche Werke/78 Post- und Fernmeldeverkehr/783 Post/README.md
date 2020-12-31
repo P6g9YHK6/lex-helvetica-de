@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [783.0](783.0%20Postgesetz%20%28PG%29.md) | Postgesetz vom 17. Dezember 2010 (PG) | PG | 2012-10-01 | 2012-10-01 ([AS 2012 4993](https://fedlex.data.admin.ch/eli/oc/2012/585)) |
-| [783.01](783.01%20Postverordnung%20%28VPG%29.md) | Postverordnung vom 29. August 2012 (VPG) | VPG | 2012-10-01 | 2019-01-01 ([AS 2018 4675](https://fedlex.data.admin.ch/eli/oc/2018/736)) |
+| [783.01](783.01%20Postverordnung%20%28VPG%29.md) | Postverordnung vom 29. August 2012 (VPG) | VPG | 2012-10-01 | 2021-01-01 ([AS 2020 4125](https://fedlex.data.admin.ch/eli/oc/2020/752)) |
 | [783.016.2](783.016.2%20Verordnung%20der%20Postkommission%20%C3%BCber%20die%20Mindeststandards%20f%C3%BCr%20die%20Arbeitsbedingungen%20im%20Bereich%E2%80%A6%20%28VMAP%29.md) | Verordnung der Postkommission vom 30. August 2018 über die Mindeststandards für die Arbeitsbedingungen im Bereich der Postdienste (VMAP) | VMAP | 2019-01-01 | 2019-01-01 ([AS 2018 3883](https://fedlex.data.admin.ch/eli/oc/2018/614)) |
 | [783.018](783.018%20Geb%C3%BChrenreglement%20der%20Postkommission.md) | Gebührenreglement vom 26. August 2013 der Postkommission |  | 2013-10-15 | 2013-10-15 ([AS 2013 3261](https://fedlex.data.admin.ch/eli/oc/2013/624)) |
 | [783.024](783.024%20Gesch%C3%A4ftsreglement%20der%20Postkommission.md) | Geschäftsreglement der Postkommission vom 11. Oktober 2012 |  | 2013-01-15 | 2013-01-15 ([AS 2012 7275](https://fedlex.data.admin.ch/eli/oc/2012/889)) |
