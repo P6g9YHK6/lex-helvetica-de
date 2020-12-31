@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [833.1](833.1%20Bundesgesetz%20%C3%BCber%20die%20Milit%C3%A4rversicherung%20%28MVG%29.md) | Bundesgesetz vom 19. Juni 1992 über die Militärversicherung (MVG) | MVG | 1994-01-01 | 2018-01-01 ([AS 2017 2297](https://fedlex.data.admin.ch/eli/oc/2017/215)) |
+| [833.1](833.1%20Bundesgesetz%20%C3%BCber%20die%20Milit%C3%A4rversicherung%20%28MVG%29.md) | Bundesgesetz vom 19. Juni 1992 über die Militärversicherung (MVG) | MVG | 1994-01-01 | 2021-01-01 ([AS 2016 1163](https://fedlex.data.admin.ch/eli/oc/2016/217)) |
 | [833.11](833.11%20Verordnung%20%C3%BCber%20die%20Milit%C3%A4rversicherung%20%28MVV%29.md) | Verordnung vom 10. November 1993 über die Militärversicherung (MVV) | MVV | 1994-01-01 | 2020-01-01 ([AS 2019 3419](https://fedlex.data.admin.ch/eli/oc/2019/619)) |
 | [833.12](833.12%20Verordnung%20%C3%BCber%20die%20Anpassung%20der%20Leistungen%20der%20Milit%C3%A4rversicherung%E2%80%A6%20%28MV-Anpassungsverordnung%29.md) | Verordnung vom 31. Oktober 2018 über die Anpassung der Leistungen der Militärversicherung an die Lohn- und Preisentwicklung (MV-Anpassungsverordnung) |  | 2019-01-01 | 2019-01-01 ([AS 2018 4147](https://fedlex.data.admin.ch/eli/oc/2018/670)) |
