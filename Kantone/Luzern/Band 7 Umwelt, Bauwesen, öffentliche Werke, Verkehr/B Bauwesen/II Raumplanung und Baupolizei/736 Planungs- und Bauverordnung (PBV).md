@@ -4,7 +4,7 @@ nr: "736"
 title: "Planungs- und Bauverordnung"
 short: "PBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/736"
-version_date: "2019-07-01"
+version_date: "2021-01-01"
 type: "Verordnung"
 adopted: "2013-10-29"
 in_force_since: "2004-07-01"
@@ -15,11 +15,11 @@ source_format: "lexwork"
 
 (PBV)
 
-vom 29.10.2013 (Stand 01.07.2019)
+vom 29.10.2013 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 52 Absatz 3 des Rohrleitungsgesetzes vom 4. Oktober 1963[^preamble-1], Artikel 28 Absatz 1 der Rohrleitungsverordnung vom 2. Februar 2000[^preamble-2] sowie die §§ 3 Absatz 2, 10a, 29, 35 Absatz 2, 54 Absatz 4, 61 Absatz 2, 65 Absatz 5, 77 Absatz 4, 100, 105h Absatz 1, 112a Absatz 3, 117b Absatz 3, 133 Absatz 4, 136 Absätze 3 und 4, 139 Absätze 2 und 4, 145 Absätze 1 und 6, 146 Absatz 3, 149, 157 Absatz 5, 174 Absatz 3, 182 Absatz 1, 184 Absatz 3, 188 Absätze 1 und 3, 192a Absatz 4, 193 Absatz 1, 198, 198a und 212 Absatz 3 des Planungs- und Baugesetzes vom 7. März 1989[^preamble-3],
+gestützt auf Artikel 52 Absatz 3 des Rohrleitungsgesetzes vom 4. Oktober 1963[^preamble-1], Artikel 28 Absatz 1 der Rohrleitungsverordnung vom 2. Februar 2000[^preamble-2] sowie die §§ 3 Absatz 2, 10a, 29, 35 Absatz 2, 38 Absatz 6, 54 Absatz 4, 61 Absatz 2, 65 Absatz 5, 77 Absatz 4, 100, 105h Absatz 1, 112a Absatz 3, 117b Absatz 3, 133 Absatz 4, 136 Absätze 3 und 4, 139 Absätze 2 und 4, 145 Absätze 1 und 6, 146 Absatz 3, 149, 157 Absatz 5, 174 Absatz 3, 182 Absatz 1, 184 Absatz 3, 188 Absätze 1 und 3, 192a Absatz 4, 193 Absatz 1, 198, 198a und 212 Absatz 3 des Planungs- und Baugesetzes vom 7. März 1989[^preamble-3],
 
 auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
 
@@ -101,6 +101,20 @@ beschliesst:
 <sup>1</sup> Den betroffenen Grundeigentümerinnen und -eigentümern und den Haushaltungen sind der Zonenplan und das Bau- und Zonenreglement mit den erforderlichen Erläuterungen und mit dem Hinweis auf die Einsprachemöglichkeit während der Auflagefrist zuzustellen.
 
 <sup>2</sup> Die Gemeinde kann auf die Zustellung verzichten, wenn sie die Unterlagen gemäss Absatz 1 im Internet zur Einsicht bereitstellt. Die betroffenen Grundeigentümerinnen und -eigentümer und Haushaltungen sind darüber mit dem Hinweis auf die Einsprachemöglichkeit während der Auflagefrist zu orientieren. Die Gemeinde ist verpflichtet, diesen auf Verlangen ein Exemplar der Unterlagen zuzustellen.
+
+#### § 6a Kaufrecht der Gemeinde <a id="art-6a"></a>
+
+<sup>1</sup> Das Kaufrecht der Gemeinde gemäss § 38 Absatz 3 PBG ist von der Gemeinde in ihrem Entscheid betreffend bestimmungsgemässe Nutzung der Bauzone auf zehn Jahre ab Entscheiddatum zu befristen und zusammen mit der Frist zur Überbauung im Grundbuch anzumerken.
+
+<sup>2</sup> Die Gemeinde legt im Entscheid die Modalitäten der Einhaltung der Frist zur Überbauung des Baulandes fest. Der Fristenlauf beginnt mit der Rechtskraft des Entscheids. Die Dauer des Baubewilligungs- und eines allfälligen Beschwerdeverfahrens oder eines Zivilverfahrens ist nicht mitzurechnen.
+
+<sup>3</sup> Die Gemeinde kann das Kaufrecht nach unbenütztem Ablauf der Frist zur Überbauung des Baulandes mit Entscheid ausüben. Vorgängig versucht sie mit dem Grundeigentümer oder der Grundeigentümerin eine vertragliche Einigung zu erzielen. Kommt keine gütliche Einigung über den Verkehrswert des Baulandes zustande, leitet die Gemeinde das Schätzungsverfahren bei der Schätzungskommission ein.
+
+<sup>4</sup> Im Verfahren vor der Schätzungskommission kommen die Bestimmungen des Enteignungsgesetzes vom 29. Juni 1970[^art_6a-1] sinngemäss zur Anwendung. Die Gemeinde ist sofort nach der Zahlung des ermittelten Kaufpreises und der allenfalls nötigen Vermessung des Grundstücks zur Anmeldung des Rechtserwerbes beim Grundbuchamt ermächtigt.
+
+<sup>5</sup> Die Gemeinde lässt im Grundbuch die Anmerkung der Frist zur Überbauung und ihres befristeten Kaufrechts löschen, wenn die Voraussetzungen dahingefallen sind.
+
+[^art_6a-1]: SRL Nr. [730](https://srl.lu.ch/data/730/de)
 
 ### 1.2 Sondernutzungspläne
 
@@ -322,6 +336,8 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
 
 <sup>1</sup> Mit schriftlicher Zustimmung der Eigentümerinnen und Eigentümer kann gemeinschaftliches Eigentum geteilt oder in Form von Miteigentum oder Stockwerkeigentum neu gebildet werden, wenn es dem Zweck der Landumlegung dient.
 
+<sup>2</sup> Absatz 1 gilt nicht für Flächen von Verkehrsanlagen, Spielplätzen und Freizeitanlagen sowie für weitere den gemeinsamen Bedürfnissen des Landumlegungsgebietes dienende Anlagen im Sinn von § 92 PBG.
+
 ### § 29 Landumlegungsplan <a id="art-29"></a>
 
 <sup>1</sup> Der Landumlegungsplan hat neben der grafischen Darstellung der Neuzuteilung, der Gemeinschaftsanlagen usw. die notwendigen textlichen Ergänzungen über die Eigentümerinnen und Eigentümer der neuen Grundstücke, die Begründung, Änderung oder Löschung beschränkter dinglicher und persönlicher Rechte, die Neuordnung der Grundpfandverhältnisse, die Entschädigungen usw. zu enthalten.
@@ -358,11 +374,11 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
 
 <sup>3</sup> Bei Stockwerkeigentum gilt der Verkauf eines Miteigentumsanteils mit Sonderrecht nicht als Verkauf des Grundstücks im Sinn von § 105c Absatz 2b PBG.
 
-### § 31b Rückerstattung von Entschädigungen <a id="art-31b"></a>
+### § 31b Rückerstattung von Entschädigungen und Verfahrenskosten <a id="art-31b"></a>
 
 <sup>1</sup> Die Gemeinde zeigt dem Bau-, Umwelt- und Wirtschaftsdepartement die Einleitung eines Schätzungsverfahrens an.
 
-<sup>2</sup> Sie reicht dem Bau-, Umwelt- und Wirtschaftsdepartement nach rechtskräftiger Erledigung des Schätzungsverfahrens mit dem Gesuch um Rückerstattung der Entschädigung den Entscheid der Schätzungskommission oder das Gerichtsurteil ein. In klaren Fällen bedarf es ausnahmsweise keines Entscheids.
+<sup>2</sup> Sie reicht dem Bau-, Umwelt- und Wirtschaftsdepartement nach rechtskräftiger Erledigung des Schätzungsverfahrens mit dem Gesuch um Rückerstattung der Entschädigung und der Verfahrenskosten den Entscheid der Schätzungskommission oder das Gerichtsurteil ein. In klaren Fällen bedarf es ausnahmsweise keines Entscheids.
 
 <sup>3</sup> Die Rückerstattung an die Gemeinde erfolgt im Rahmen der verfügbaren Fondsmittel. Der Regierungsrat erlässt einen entsprechenden Entscheid.
 
@@ -431,6 +447,8 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
 #### § 34 Gesamthöhe[^4_2_höhenmasse-1] <a id="art-34"></a>
 
 <sup>1</sup> Die Oberkante der Dachfläche darf höchstens 50 cm über den für die Gesamthöhe massgebenden höchsten Punkten der Dachkonstruktion liegen. Bei Flachdächern kommt diese Regelung nicht zur Anwendung.
+
+<sup>2</sup> Die Oberkante der Dachkonstruktion darf eine um die Gesamthöhe angehobene Abbildung des massgebenden Terrains nicht überschreiten.
 
 [^4_2_höhenmasse-1]: Bestimmung wird mit Beschluss des Regierungsrates gemeindeweise in Kraft gesetzt (vgl. § 69 und SRL Nr. [736a](https://srl.lu.ch/data/736a/de)).
 
@@ -1037,3 +1055,9 @@ G 2013 523
 | 14.06.2019 | 01.07.2019 | § 31g<sup>bis</sup> Abs. 2 | geändert | G 2019-023 |
 | 14.06.2019 | 01.07.2019 | § 31g<sup>bis</sup> Abs. 3 | geändert | G 2019-023 |
 | 14.06.2019 | 01.07.2019 | § 34 Abs. 1 | geändert | G 2019-023 |
+| 13.10.2020 | 01.01.2021 | Ingress | geändert | G 2020-073 |
+| 13.10.2020 | 01.01.2021 | § 6a | eingefügt | G 2020-073 |
+| 13.10.2020 | 01.01.2021 | § 28 Abs. 2 | eingefügt | G 2020-073 |
+| 13.10.2020 | 01.01.2021 | § 31b | Titel geändert | G 2020-073 |
+| 13.10.2020 | 01.01.2021 | § 31b Abs. 2 | geändert | G 2020-073 |
+| 13.10.2020 | 01.01.2021 | § 34 Abs. 2 | eingefügt | G 2020-073 |
