@@ -14,5 +14,5 @@
 | [170.3](170.3%20Gesetz%20%C3%BCber%20die%20Verantwortlichkeit%20%28Verantwortlichkeitsgesetz%29.md) | Gesetz über die Verantwortlichkeit | Verantwortlichkeitsgesetz | 2004-06-01 | 2004-06-01 |
 | [170.5](170.5%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Bekanntmachungen.md) | Gesetz über die öffentlichen Bekanntmachungen |  | 1991-01-01 | 1991-01-01 |
 | [170.51](170.51%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20Abgabe%20und%20Bezug%20des%20Thurgauer%20Rechtsbuches%20und%20des%20Amtsblattes%E2%80%A6.md) | Verordnung des Regierungsrates über Abgabe und Bezug des Thurgauer Rechtsbuches und des Amtsblattes des Kantons Thurgau |  | 1992-01-01 | 1992-01-01 |
-| [170.7](170.7%20Gesetz%20%C3%BCber%20den%20Datenschutz%20%28TG%20DSG%29.md) | Gesetz über den Datenschutz | TG DSG | 1989-01-01 | 2012-07-01 |
+| [170.7](170.7%20Gesetz%20%C3%BCber%20den%20Datenschutz%20%28TG%20DSG%29.md) | Gesetz über den Datenschutz | TG DSG | 1989-01-01 | 2021-01-01 |
 | [170.71](170.71%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20den%20Datenschutz%20%28Datenschutzverordnung%2C%20TG%20DSV%29.md) | Verordnung des Regierungsrates über den Datenschutz | Datenschutzverordnung, TG DSV | 1989-01-01 | 2013-03-01 |
