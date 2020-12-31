@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [822.1](822.1%20Kantonales%20Arbeitsgesetz%20%28kArG%29.md) | Kantonales Arbeitsgesetz | kArG | 1999-01-01 | 2016-10-01 |
+| [822.1](822.1%20Kantonales%20Arbeitsgesetz%20%28kArG%29.md) | Kantonales Arbeitsgesetz | kArG | 1999-01-01 | 2021-01-01 ([VS 2020-074](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/914/pdf_file)) |
 | [822.100](822.100%20Verordnung%20zum%20kantonalen%20Arbeitsgesetz%20%28VEkArG%29.md) | Verordnung zum kantonalen Arbeitsgesetz | VEkArG | 2005-09-09 | 2016-10-01 |
 | [822.103](822.103%20Beschluss%20betreffend%20die%20Entsch%C3%A4digungen%20an%20die%20Mitglieder%20des%20Arbeitsgerichtes%20und%20der%20Kantonalen%E2%80%A6.md) | Beschluss betreffend die Entschädigungen an die Mitglieder des Arbeitsgerichtes und der Kantonalen Schlichtungskommission für Streitigkeiten nach dem Bundesgesetz über die Gleichstellung |  | 1997-01-01 | 2019-12-01 ([VS 2020-001](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/756/pdf_file)) |
 | [822.106](822.106%20Reglement%20%C3%BCber%20die%20Verleihung%20des%20Berufsausweises%20f%C3%BCr%20Baumaschinenf%C3%BChrer%20%28RBB%29.md) | Reglement über die Verleihung des Berufsausweises für Baumaschinenführer | RBB | 2001-10-01 | 2015-04-01 |
