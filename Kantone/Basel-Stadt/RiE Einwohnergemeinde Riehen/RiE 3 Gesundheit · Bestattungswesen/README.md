@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [RiE 328.600](RiE%20328.600%20Ordnung%20betreffend%20die%20Zahnpflege%20bei%20Kindern%20%28Zahpflegeordnung%29.md) | Ordnung betreffend die Zahnpflege bei Kindern | Zahpflegeordnung | 2002-01-01 | 2013-06-01 |
 | [RiE 328.610](RiE%20328.610%20Reglement%20betreffend%20die%20Zahnpflege%20bei%20Kindern%20%28Zahnpflegereglement%29.md) | Reglement betreffend die Zahnpflege bei Kindern | Zahnpflegereglement | 2002-01-01 | 2013-10-31 |
-| [RiE 329.320](RiE%20329.320%20Reglement%20betreffend%20die%20Beitr%C3%A4ge%20an%20die%20Pflege%20zu%20Hause%20%28Pflegebeitragsreglement%29.md) | Reglement betreffend die Beiträge an die Pflege zu Hause | Pflegebeitragsreglement | 2001-01-01 | 2001-01-01 |
 | [RiE 329.400](RiE%20329.400%20Vertrag%20zwischen%20dem%20Kanton%20Basel-Stadt%20und%20der%20Einwohnergemeinde%20Riehen%20sowie%20der%20Einwohnergemeinde%E2%80%A6.md) | Vertrag zwischen dem Kanton Basel-Stadt und der Einwohnergemeinde Riehen sowie der Einwohnergemeinde Bettingen betreffend Planung des Angebots an Pflegeheimplätzen und Pflegeberatung |  | 2002-07-01 | 2002-07-01 |
 | [RiE 332.400](RiE%20332.400%20Ordnung%20f%C3%BCr%20das%20Gesundheitszentrum%20Riehen.md) | Ordnung für das Gesundheitszentrum Riehen |  | 2010-01-01 | 2010-01-01 |
 | [RiE 350.100](RiE%20350.100%20Reglement%20betreffend%20die%20Vergabe%20von%20Beitr%C3%A4gen%20im%20Bereich%20Gesundheit%20und%20Soziales.md) | Reglement betreffend die Vergabe von Beiträgen im Bereich Gesundheit und Soziales |  | 2013-01-01 | 2013-01-01 |
