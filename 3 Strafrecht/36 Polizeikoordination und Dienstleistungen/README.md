@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -27,3 +27,4 @@
 | [364](364%20Bundesgesetz%20%C3%BCber%20die%20Anwendung%20polizeilichen%20Zwangs%20und%20polizeilicher%E2%80%A6%20%28Zwangsanwendungsgesetz%2C%20ZAG%29.md) | Bundesgesetz vom 20. März 2008 über die Anwendung polizeilichen Zwangs und polizeilicher Massnahmen im Zuständigkeitsbereich des Bundes (Zwangsanwendungsgesetz, ZAG) | ZAG | 2009-01-01 | 2018-01-01 ([AS 2017 2297](https://fedlex.data.admin.ch/eli/oc/2017/215)) |
 | [364.3](364.3%20Verordnung%20%C3%BCber%20die%20Anwendung%20polizeilichen%20Zwangs%20und%20polizeilicher%E2%80%A6%20%28Zwangsanwendungsverordnung%2C%20ZAV%29.md) | Verordnung vom 12. November 2008 über die Anwendung polizeilichen Zwangs und polizeilicher Massnahmen im Zuständigkeitsbereich des Bundes (Zwangsanwendungsverordnung, ZAV) | ZAV | 2009-01-01 | 2017-03-01 ([AS 2017 563](https://fedlex.data.admin.ch/eli/oc/2017/100)) |
 | [366.1](366.1%20Verordnung%20%C3%BCber%20das%20Nationale%20Zentralb%C3%BCro%20Interpol%20Bern%20%28Interpol-Verordnung%29.md) | Verordnung vom 21. Juni 2013 über das Nationale Zentralbüro Interpol Bern (Interpol-Verordnung) |  | 2013-08-01 | 2019-01-01 |
+| [367.1](367.1%20Vereinbarung%20zwischen%20dem%20Bund%20und%20den%20Kantonen%20%C3%BCber%20die%20Harmonisierung%E2%80%A6%20%28PTI-Vereinbarung%29.md) | Vereinbarung vom 2. September 2020 zwischen dem Bund und den Kantonen über die Harmonisierung und die gemeinsame Bereitstellung der Polizeitechnik und -informatik in der Schweiz (PTI-Vereinbarung) |  | 2021-01-01 | 2021-01-01 ([AS 2020 6417](https://fedlex.data.admin.ch/eli/oc/2020/1053)) |
