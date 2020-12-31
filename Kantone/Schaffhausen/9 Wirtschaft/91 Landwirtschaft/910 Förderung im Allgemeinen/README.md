@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [910.100](910.100%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Landwirtschaft%20%28kantonales%20Landwirtschaftsgesetz%29.md) | Gesetz über die Förderung der Landwirtschaft | kantonales Landwirtschaftsgesetz | 2004-09-01 | 2011-01-01 |
-| [910.101](910.101%20Landwirtschaftsverordnung.md) | Landwirtschaftsverordnung |  | 2005-03-01 | 2014-10-01 |
+| [910.101](910.101%20Landwirtschaftsverordnung.md) | Landwirtschaftsverordnung |  | 2005-03-01 | 2021-01-01 |
