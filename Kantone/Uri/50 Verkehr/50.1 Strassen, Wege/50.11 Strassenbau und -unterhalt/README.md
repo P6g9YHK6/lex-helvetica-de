@@ -15,5 +15,5 @@
 | [50.1135](50.1135%20Reglement%20%C3%BCber%20das%20Amt%20f%C3%BCr%20Betrieb%20Nationalstrassen.md) | Reglement über das Amt für Betrieb Nationalstrassen |  | 2008-01-01 | 2020-01-01 |
 | [50.1138](50.1138%20Reglement%20%C3%BCber%20den%20Betrieb%20des%20Schwerverkehrszentrums%20%28RBS%29.md) | Reglement über den Betrieb des Schwerverkehrszentrums | RBS | 2008-01-01 | 2008-01-01 |
 | [50.1151](50.1151%20Landratsbeschluss%20%C3%BCber%20die%20Klasseneinteilung%20der%20Strassen.md) | Landratsbeschluss über die Klasseneinteilung der Strassen |  | 1983-11-25 | 2010-04-01 |
-| [50.1161](50.1161%20Gesetz%20%C3%BCber%20Fuss-%20und%20Wanderwege.md) | Gesetz über Fuss- und Wanderwege | Kantonales Fuss- und Wanderweggesetz; KFWG | 1999-05-01 | 1999-05-01 |
+| [50.1161](50.1161%20Gesetz%20%C3%BCber%20Fuss-%20und%20Wanderwege.md) | Gesetz über Fuss- und Wanderwege | Kantonales Fuss- und Wanderweggesetz; KFWG | 1999-05-01 | 2021-01-01 |
 | [50.1165](50.1165%20Reglement%20%C3%BCber%20den%20Fonds%20%C2%ABWeg%20der%20Schweiz%C2%BB.md) | Reglement über den Fonds «Weg der Schweiz» |  | 2020-01-01 | 2020-01-01 |
