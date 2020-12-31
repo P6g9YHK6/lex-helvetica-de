@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -20,7 +20,8 @@
 | [442.129](442.129%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%20zur%20Verlagsf%C3%B6rderung.md) | Verordnung des EDI vom 13. März 2020 über das Förderungskonzept zur Verlagsförderung |  | 2020-04-15 | 2020-04-15 ([AS 2020 1171](https://fedlex.data.admin.ch/eli/oc/2020/215)) |
 | [442.130](442.130%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%202016%E2%80%932020%20zur%20St%C3%A4rkung%20der%20kulturellen%20Teilhabe%20%282015%29.md) | Verordnung des EDI vom 25. November 2015 über das Förderungskonzept 20162020 zur Stärkung der kulturellen Teilhabe |  | 2016-01-01 | - |
 | [442.130](442.130%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%20zur%20St%C3%A4rkung%20der%20kulturellen%20Teilhabe.md) | Verordnung des EDI vom 29. Oktober 2020 über das Förderungskonzept zur Stärkung der kulturellen Teilhabe |  | 2021-01-01 | 2021-01-01 ([AS 2020 5937](https://fedlex.data.admin.ch/eli/oc/2020/998)) |
-| [442.131](442.131%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%202016%E2%80%932020%20zum%20Programm%20%C2%ABjugend%2Bmusik%C2%BB.md) | Verordnung des EDI vom 25. November 2015 über das Förderungskonzept 20162020 zum Programm «jugend+musik» |  | 2016-01-01 | 2016-01-01 ([AS 2015 5631](https://fedlex.data.admin.ch/eli/oc/2015/881)) |
+| [442.131](442.131%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%202016%E2%80%932020%20zum%20Programm%20%C2%ABjugend%2Bmusik%C2%BB%20%282015%29.md) | Verordnung des EDI vom 25. November 2015 über das Förderungskonzept 20162020 zum Programm «jugend+musik» |  | 2016-01-01 | - |
+| [442.131](442.131%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%20zum%20Programm%20%C2%ABJugend%20und%20Musik%C2%BB.md) | Verordnung des EDI vom 29. Oktober 2020 über das Förderungskonzept zum Programm «Jugend und Musik» |  | 2021-01-01 | 2021-01-01 ([AS 2020 5943](https://fedlex.data.admin.ch/eli/oc/2020/999)) |
 | [442.132.1](442.132.1%20Gesch%C3%A4ftsordnung%20der%20Stiftung%20Pro%20Helvetia.md) | Geschäftsordnung vom 22. Oktober 2020 der Stiftung Pro Helvetia |  | 2020-12-01 | 2020-12-01 ([AS 2020 4751](https://fedlex.data.admin.ch/eli/oc/2020/858)) |
 | [442.132.2](442.132.2%20Verordnung%20des%20Stiftungsrates%20der%20Stiftung%20Pro%20Helvetia%20%C3%BCber%20deren%E2%80%A6%20%28Beitragsverordnung%20Pro%20Helvetia%29.md) | Verordnung des Stiftungsrates der Stiftung Pro Helvetia vom 22. Oktober 2020 über deren Beiträge (Beitragsverordnung Pro Helvetia) |  | 2020-12-01 | 2020-12-01 ([AS 2020 4759](https://fedlex.data.admin.ch/eli/oc/2020/859)) |
 | [442.132.3](442.132.3%20Verordnung%20des%20Stiftungsrates%20der%20Stiftung%20Pro%20Helvetia%E2%80%A6%20%28Personalverordnung%20Pro%20Helvetia%29.md) | Verordnung vom 27. Oktober 2011 des Stiftungsrates der Stiftung Pro Helvetia für das Personal der Stiftung Pro Helvetia (Personalverordnung Pro Helvetia) |  | 2012-01-01 | 2020-12-01 ([AS 2020 4585](https://fedlex.data.admin.ch/eli/oc/2020/815)) |
