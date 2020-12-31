@@ -4,13 +4,13 @@ nr: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 short: "CRG"
 link: "https://www.lexfind.ch/fe/de/tol/22892"
-version_date: "2018-03-01"
+version_date: "2021-01-01"
 type: "Gesetz"
 in_force_since: "2001-07-01"
 source_format: "pdf"
 ---
 
-# Gesetz über Controlling und Rechnungslegung (CRG) 
+# Gesetz über Controlling und Rechnungslegung (CRG)
 
 (vom 9. Januar 2006)[^n1]
 
@@ -726,31 +726,9 @@ d. die Erstellung der Staatsfinanzstatistik.
 
 <sup>2</sup> Die Grundstücke des Strassenfonds werden von der für diesen verantwortlichen Direktion verwaltet, die übrigen Grundstücke des Finanzvermögens durch die für die Grundstücke des Verwaltungsvermögens zuständige Direktion.[^n13]
 
-## F. Lotteriefonds und Sportfonds[^n18]
+§§ 61 und 62.[^n27]
 
-### Lotteriefonds
-
-#### § 61.[^n18] <a id="art-61"></a>
-
-<sup>1</sup> Der Kanton führt einen Lotteriefonds.
-
-<sup>2</sup> Der Fonds wird aus Erträgen der Genossenschaft Interkantonale Landeslotterie gespiesen.
-
-<sup>3</sup> Der Regierungsrat entscheidet über Ausgaben bis 500000 Franken pro Vorhaben und insgesamt bis 20 Millionen Franken pro Jahr.
-
-<sup>4</sup> Der Kantonsrat entscheidet über Ausgaben von mehr als 500000 Franken pro Vorhaben abschliessend.
-
-### Sportfonds
-
-#### § 62.[^n12] <a id="art-62"></a>
-
-<sup>1</sup> Der Kanton führt einen Sportfonds.
-
-<sup>2</sup> Der Fonds wird aus Gewinnanteilen der Sport-Toto-Gesellschaft sowie 30 Prozent des Ertragsanteils der Genossenschaft Interkantonale Landeslotterie gespiesen.[^n19]
-
-<sup>3</sup> Die Mittel werden vom Regierungsrat für die Förderung des Jugend-, Breiten- und Amateursports verwendet.
-
-## G. Schlussbestimmungen[^n17]
+## F.[^n26] Schlussbestimmungen[^n17]
 
 ### Aufhebung bisherigen Rechts
 
@@ -776,7 +754,9 @@ f.[^n12] Das Finanzkontrollgesetz vom 30. Oktober 2000[^n9]: . . .[^n11]
 
 vom 12. März 2008 (OS 63, 134)
 
-Das bisherige Finanzhaushaltsrecht des Kantons gilt für den Haushaltsvollzug 2008 (einschliesslich Kreditbewilligungen) bis Ende 2008, für die Rechnungslegung 2008 bis zur Genehmigung der Rechnung 2008 durch den Kantonsrat weiter. Die mit dem CRG, der Rechnungslegungsverordnung vom 29.August 2007 und der Finanzcontrollingverordnung vom 5. März 2008 aufgehobenen Erlasse werden am 1. Juli 2009 aus der Loseblattsammlung entfernt.
+Das bisherige Finanzhaushaltsrecht des Kantons gilt für den Haushaltsvollzug 2008 (einschliesslich Kreditbewilligungen) bis Ende 2008, für die Rechnungslegung 2008 bis zur Genehmigung der Rechnung 2008 durch den Kantonsrat weiter.
+
+Die mit dem CRG, der Rechnungslegungsverordnung vom 29.August 2007 und der Finanzcontrollingverordnung vom 5. März 2008 aufgehobenen Erlasse werden am 1. Juli 2009 aus der Loseblattsammlung entfernt.
 
 ## Übergangsbestimmung zur Änderung vom 24. November 2008
 
@@ -800,23 +780,14 @@ Entscheidet der Kantonsrat über ein Gesuch vor dem Inkrafttreten der Änderung 
 [^n10]: § 34 und vorstehender Gliederungstitel in Kraft seit 1. Oktober 2007 (OS 62, 376). § 49 e in Kraft seit 1. November 2007 (OS 62, 420). Vollständig in Kraft gesetzt auf 1. April 2008 (OS 63, 134).
 [^n11]: Text siehe OS 62, 354.
 [^n12]: Inkrafttreten: 1. April 2008 (OS 63, 134).
-
 [^n13]: Eingefügt durch G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In Kraft seit 1. April 2009.
-
 [^n14]: Fassung gemäss G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In Kraft seit 1. April 2009.
-
 [^n15]: Fassung gemäss G vom 31. Oktober 2011 (OS 67, 136; ABl 2010, 2079). In Kraft seit 1. Mai 2012.
-
 [^n16]: Eingefügt durch Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In Kraft seit 6. Mai 2013.
-
 [^n17]: Eingefügt durch G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit 1. November 2014.
-
 [^n18]: Fassung gemäss G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit 1. November 2014.
-
 [^n19]: Fassung gemäss G vom 9. März 2015 (OS 70, 271; ABl 2014-07-18). In Kraft seit 1. Januar 2016.
-
 [^n20]: Eingefügt durch G vom 6. Juli 2015 (OS 70, 418; ABl 2014-02-07). In Kraft seit 1. Januar 2016.
-
 [^n21]: Eingefügt durch G vom 6. Juli 2015 (OS 71, 406; ABl 2014-06-20). In Kraft seit 1. Januar 2017.
 
 [^n22]: Fassung gemäss G vom 6. Juli 2015 (OS 71, 406; ABl 2014-06-20). In Kraft seit 1. Januar 2017.
@@ -826,3 +797,7 @@ Entscheidet der Kantonsrat über ein Gesuch vor dem Inkrafttreten der Änderung 
 [^n24]: Aufgehoben durch Kantonsratsgesetz vom 12. September 2016 (OS 72, 95; ABl 2016-01-22). In Kraft seit 1. April 2017.
 
 [^n25]: Fassung gemäss G vom 4. September 2017 (OS 73, 73; ABl 2016-06-24). In Kraft seit 1. März 2018.
+
+[^n26]: Fassung gemäss Lotteriefondsgesetz vom 2. November 2020 (OS 75, 663; ABl 2019-02-15). In Kraft seit 1. Januar 2021.
+
+[^n27]: Aufgehoben durch Lotteriefondsgesetz vom 2. November 2020 (OS 75, 663; ABl 2019-02-15). In Kraft seit 1. Januar 2021.

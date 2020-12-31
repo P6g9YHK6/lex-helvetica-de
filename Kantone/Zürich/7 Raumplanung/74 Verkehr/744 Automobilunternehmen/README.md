@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [744.11](744.11%20Kantonale%20Personenbef%C3%B6rderungsverordnung%20%28KPBV%29.md) | Kantonale Personenbeförderungsverordnung | KPBV | 2000-01-01 | 2010-07-01 |
+| [744.11](744.11%20Kantonale%20Personenbef%C3%B6rderungsverordnung%20%28KPBV%29.md) | Kantonale Personenbeförderungsverordnung | KPBV | 2000-01-01 | 2021-01-01 |
