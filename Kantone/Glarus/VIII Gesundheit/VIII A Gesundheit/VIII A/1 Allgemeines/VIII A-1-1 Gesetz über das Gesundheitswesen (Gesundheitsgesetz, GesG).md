@@ -4,7 +4,7 @@ nr: "VIII A/1/1"
 title: "Gesetz über das Gesundheitswesen"
 short: "Gesundheitsgesetz, GesG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-A.1.1"
-version_date: "2020-02-01"
+version_date: "2021-01-01"
 type: "Gesetz"
 adopted: "2007-05-06"
 in_force_since: "1997-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gesundheitsgesetz, GesG)
 
-Vom 06.05.2007 (Stand 01.02.2020)
+Vom 06.05.2007 (Stand 01.01.2021)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
