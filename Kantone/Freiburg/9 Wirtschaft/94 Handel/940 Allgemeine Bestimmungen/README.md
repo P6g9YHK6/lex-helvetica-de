@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [940.1](940.1%20Gesetz%20%C3%BCber%20die%20Aus%C3%BCbung%20des%20Handels%20%28HAG%29.md) | Gesetz über die Ausübung des Handels | HAG | 1999-01-01 | 2014-01-01 ([FR 2013_088](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3793/pdf_file)) |
+| [940.1](940.1%20Gesetz%20%C3%BCber%20die%20Aus%C3%BCbung%20des%20Handels%20%28HAG%29.md) | Gesetz über die Ausübung des Handels | HAG | 1999-01-01 | 2021-01-01 ([FR 2020_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6195/pdf_file)) |
 | [940.11](940.11%20Reglement%20%C3%BCber%20die%20Aus%C3%BCbung%20des%20Handels%20%28HAR%29.md) | Reglement über die Ausübung des Handels | HAR | 1999-01-01 | 2018-10-01 ([FR 2018_072](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5235/pdf_file)) |
 | [940.15](940.15%20Verordnung%20%C3%BCber%20die%20M%C3%B6glichkeit%20gewisser%20Gesch%C3%A4fte%2C%20an%20zwei%20Sonn-%20oder%20Feiertagen%20pro%20Jahr%E2%80%A6.md) | Verordnung über die Möglichkeit gewisser Geschäfte, an zwei Sonn- oder Feiertagen pro Jahr bewilligungsfrei Arbeitnehmende zu beschäftigen |  | 2012-10-01 | 2012-10-01 ([FR 2012_091](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3525/pdf_file)) |
 | [940.2](940.2%20Gesetz%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Prostitution.md) | Gesetz über die Ausübung der Prostitution |  | 2011-01-01 | 2015-07-01 ([FR 2014_103](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4101/pdf_file)) |
