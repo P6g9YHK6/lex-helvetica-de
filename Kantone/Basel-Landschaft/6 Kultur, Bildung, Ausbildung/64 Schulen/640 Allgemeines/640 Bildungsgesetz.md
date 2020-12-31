@@ -3,7 +3,7 @@ canton: "BL"
 nr: "640"
 title: "Bildungsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/640"
-version_date: "2020-12-01"
+version_date: "2021-01-01"
 type: "Gesetz"
 adopted: "2002-06-06"
 in_force_since: "2005-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Bildungsgesetz
 
-Vom 06.06.2002 (Stand 01.12.2020)
+Vom 06.06.2002 (Stand 01.01.2021)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -398,6 +398,8 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 - c. das Anforderungsniveau P, welches den Eintritt in das Gymnasium ermöglicht.
 
 <sup>1<sup>bis</sup></sup> Vorbehalten bleiben vertragliche Regelungen mit anderen Kantonen über die Führung einzelner Anforderungsniveaus der Sekundarschule.
+
+<sup>1<sup>ter</sup></sup> Der Unterricht in den Anforderungsniveaus A, E und P erfolgt in den Promotionsfächern grundsätzlich in getrennten Leistungszügen. Davon ausgenommen ist das Promotionsfach Sport. Weitere Ausnahmen sind bei der Bildung der Wahlpflichtkurse möglich, wenn der Unterricht gemäss den niveaudifferenzierten Anforderungen des Stufenlehrplans gewährleistet ist.
 
 <sup>2</sup> Die Schülerinnen und Schüler erhalten am Ende der Sekundarschule ein Abschlusszertifikat, welches über die erreichten Leistungen in den einzelnen Anforderungsniveaus Auskunft gibt. Das Nähere regelt die Verordnung.
 
@@ -1575,7 +1577,7 @@ Fundstelle: GS 34.0637
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/8567)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/8602)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1761,6 +1763,8 @@ Fundstelle: GS 34.0637
 | 31.01.2019 | 01.08.2020 | § 30c | eingefügt | GS 2019.032 |
 | 31.01.2019 | 01.08.2020 | § 30d | eingefügt | GS 2019.032 |
 | 31.01.2019 | 01.08.2020 | Anhang 1 | Inhalt geändert | GS 2019.032 |
+| 28.02.2019 | 01.01.2021 | § 28 Abs. 1<sup>ter</sup> | eingefügt | GS 2020.114 |
+| 28.02.2019 | 01.01.2021 | Anhang 1 | Inhalt geändert | GS 2020.114 |
 | 21.03.2019 | 01.08.2020 | § 3 Abs. 3<sup>bis</sup> | geändert | GS 2019.034 |
 | 21.03.2019 | 01.08.2020 | § 6 Abs. 1, Bst. e. | geändert | GS 2019.034 |
 | 21.03.2019 | 01.08.2020 | § 6 Abs. 1, Bst. g. | geändert | GS 2019.034 |
