@@ -4,7 +4,7 @@ nr: "275"
 title: "Verordnung über die Staatsanwaltschaft"
 short: "AGG"
 link: "https://srl.lu.ch/app/de/texts_of_law/275"
-version_date: "2020-01-01"
+version_date: "2021-01-01"
 type: "Verordnung"
 adopted: "2010-12-14"
 in_force_since: "2008-08-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verordnung über die Staatsanwaltschaft
 
-vom 14.12.2010 (Stand 01.01.2020)
+vom 14.12.2010 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -238,10 +238,10 @@ beschliesst:
 
 ### § A1-2 Abteilung 2 (Sitz Emmen)
 
-<sup>1</sup> Adligenswil, Aesch, Altwis, Ballwil, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gisikon, Greppen, Hitzkirch, Hochdorf, Hohenrain, Honau, Horw, Inwil, Kriens, Malters, Meggen, Meierskappel, Rain, Römerswil, Root, Rothenburg, Schongau, Schwarzenberg, Udligenswil, Vitznau, Weggis.
+<sup>1</sup> Adligenswil, Aesch, Ballwil, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gisikon, Greppen, Hitzkirch, Hochdorf, Hohenrain, Honau, Horw, Inwil, Kriens, Malters, Meggen, Meierskappel, Rain, Römerswil, Root, Rothenburg, Schongau, Schwarzenberg, Udligenswil, Vitznau, Weggis.
 
 ### § A1-3 Abteilung 3 (Sitz Sursee)
 
-<sup>1</sup> Alberswil, Altbüron, Altishofen, Beromünster, Büron, Buttisholz, Dagmersellen, Doppleschwand, Egolzwil, Eich, Entlebuch, Escholzmatt-Marbach, Ettiswil, Fischbach, Flühli, Gettnau, Geuensee, Grossdietwil, Grosswangen, Hasle, Hergiswil, Hildisrieden, Knutwil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden, Rickenbach, Roggliswil, Romoos, Ruswil, Schenkon, Schlierbach, Schötz, Schüpfheim, Sempach, Sursee, Triengen, Ufhusen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen, Zell.
+<sup>1</sup> Alberswil, Altbüron, Altishofen, Beromünster, Büron, Buttisholz, Dagmersellen, Doppleschwand, Egolzwil, Eich, Entlebuch, Escholzmatt-Marbach, Ettiswil, Fischbach, Flühli, Geuensee, Grossdietwil, Grosswangen, Hasle, Hergiswil, Hildisrieden, Knutwil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden, Rickenbach, Roggliswil, Romoos, Ruswil, Schenkon, Schlierbach, Schötz, Schüpfheim, Sempach, Sursee, Triengen, Ufhusen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen, Zell.
 
 G 2010 350
