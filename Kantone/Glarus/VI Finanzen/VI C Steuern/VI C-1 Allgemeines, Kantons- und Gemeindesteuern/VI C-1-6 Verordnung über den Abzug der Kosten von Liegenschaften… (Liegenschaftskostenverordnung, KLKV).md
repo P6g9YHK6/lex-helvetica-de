@@ -4,7 +4,7 @@ nr: "VI C/1/6"
 title: "Verordnung über den Abzug der Kosten von Liegenschaften des Privatvermögens"
 short: "Liegenschaftskostenverordnung, KLKV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-C.1.6"
-version_date: "2010-01-01"
+version_date: "2021-01-01"
 type: "Verordnung"
 adopted: "2001-01-23"
 in_force_since: "2002-01-01"
@@ -13,7 +13,9 @@ source_format: "lexwork"
 
 # Verordnung über den Abzug der Kosten von Liegenschaften des Privatvermögens
 
-Vom 23.01.2001 (Stand 01.01.2010)
+(Liegenschaftskostenverordnung, KLKV)
+
+Vom 23.01.2001 (Stand 01.01.2021)
 
 Der Regierungsrat,
 
@@ -35,8 +37,8 @@ beschliesst:
 
 <sup>2</sup> Dieser Pauschalabzug beträgt:
 
-- 1. wenn das Gebäude am Ende der Steuerperiode bis zehn Jahre alt ist, 10 Prozent vom Brutto-Mietertrag bzw. -Mietwert;
-- 2. wenn das Gebäude am Ende der Steuerperiode älter ist als zehn Jahre, 20 Prozent vom Brutto-Mietertrag bzw. -Mietwert.
+- 1. wenn das Gebäude zu Beginn der Steuerperiode bis zehn Jahre alt ist, 10 Prozent vom Brutto-Mietertrag bzw. -Mietwert;
+- 2. wenn das Gebäude zu Beginn der Steuerperiode älter ist als zehn Jahre, 20 Prozent vom Brutto-Mietertrag bzw. -Mietwert.
 
 ## Art. 3 Wahlmöglichkeit des Steuerpflichtigen <a id="art-3"></a>
 
@@ -60,3 +62,6 @@ SBE VII/9 400
 | 15.01.2002 | 01.01.2002 | Art. 1 Abs. 1 | geändert | SBE VIII/4 173 |
 | 15.01.2002 | 01.01.2002 | Art. 2 Abs. 2 | geändert | SBE VIII/4 173 |
 | 29.09.2009 | 01.01.2010 | Art. 1 Abs. 1 | geändert | SBE XI/4 272 |
+| 12.05.2020 | 01.01.2021 | Erlasstitel | geändert | SBE 2020 16 |
+| 12.05.2020 | 01.01.2021 | Art. 2 Abs. 2, 1. | geändert | SBE 2020 16 |
+| 12.05.2020 | 01.01.2021 | Art. 2 Abs. 2, 2. | geändert | SBE 2020 16 |
