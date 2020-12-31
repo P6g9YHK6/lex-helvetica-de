@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [10.1](10.1%20Verfassung%20des%20Kantons%20Freiburg%20%28KV%29.md) | Verfassung des Kantons Freiburg | KV | 2005-01-01 | 2009-01-01 ([FR 2008_073](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/901/pdf_file)) |
+| [10.1](10.1%20Verfassung%20des%20Kantons%20Freiburg%20%28KV%29.md) | Verfassung des Kantons Freiburg | KV | 2005-01-01 | 2021-01-01 ([FR 2017_011](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4825/pdf_file)) |
 | [10.2](10.2%20Gesetz%20%C3%BCber%20den%20Tag%20der%20Zweisprachigkeit%20%28ASFZG%29.md) | Gesetz über den Tag der Zweisprachigkeit | ASFZG | 2015-07-01 | 2015-07-01 ([FR 2015_014](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4153/pdf_file)) |
 | [10.22](10.22%20Verordnung%20%C3%BCber%20die%20Unterst%C3%BCtzung%20von%20Initiativen%20zur%20F%C3%B6rderung%20der%20Zweisprachigkeit.md) | Verordnung über die Unterstützung von Initiativen zur Förderung der Zweisprachigkeit |  | 2018-07-01 | 2018-07-01 ([FR 2018_039](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5165/pdf_file)) |
 | [10.3](10.3%20Gesetz%20%C3%BCber%20die%20Seniorinnen%20und%20Senioren%20%28SenG%29.md) | Gesetz über die Seniorinnen und Senioren | SenG | 2016-07-01 | 2016-07-01 ([FR 2016_073](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4605/pdf_file)) |
