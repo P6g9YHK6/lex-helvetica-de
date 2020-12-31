@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -28,5 +28,6 @@
 | [813.165.1](813.165.1%20Vollzugsverordnung%20zur%20Taxordnung%20des%20Kantonsspitals%20Winterthur%20KSW%20%28VVO%20TO%20KSW%29.md) | Vollzugsverordnung zur Taxordnung des Kantonsspitals Winterthur KSW | VVO TO KSW | 2008-07-01 | 2014-01-01 |
 | [813.17](813.17%20Gesetz%20%C3%BCber%20die%20Psychiatrische%20Universit%C3%A4tsklinik%20Z%C3%BCrich%20%28PUKG%29.md) | Gesetz über die Psychiatrische Universitätsklinik Zürich | PUKG | 2018-01-01 | 2018-01-01 |
 | [813.171](813.171%20Statut%20der%20Psychiatrischen%20Universit%C3%A4tsklinik%20Z%C3%BCrich%20%28PUK-Statut%29.md) | Statut der Psychiatrischen Universitätsklinik Zürich | PUK-Statut | 2019-01-01 | 2019-01-01 |
+| [813.175](813.175%20Taxordnung%20der%20Psychiatrischen%20Universit%C3%A4tsklinik%20Z%C3%BCrich%20%28TO%20PUK%29.md) | Taxordnung der Psychiatrischen Universitätsklinik Zürich | TO PUK | 2021-01-01 | 2021-01-01 |
 | [813.18](813.18%20Gesetz%20%C3%BCber%20die%20Integrierte%20Psychiatrie%20Winterthur%20%E2%80%93%20Z%C3%BCrcher%20Unterland%20%28ipwG%29.md) | Gesetz über die Integrierte Psychiatrie Winterthur – Zürcher Unterland | ipwG | 2019-01-01 | 2019-01-01 |
 | [813.181](813.181%20Statut%20der%20Integrierten%20Psychiatrie%20Winterthur%20%E2%80%93%20Z%C3%BCrcher%20Unterland.md) | Statut der Integrierten Psychiatrie Winterthur – Zürcher Unterland |  | 2020-01-01 | 2020-01-01 |
