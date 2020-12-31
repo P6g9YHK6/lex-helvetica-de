@@ -25,6 +25,7 @@
 | [331.5](331.5%20Dekret%20%C3%BCber%20den%20Steuerfuss%202018.md) | Dekret über den Steuerfuss 2018 |  | 2018-01-01 | 2018-01-01 |
 | [331.6](331.6%20Dekret%20%C3%BCber%20den%20Steuerfuss%202019.md) | Dekret über den Steuerfuss 2019 |  | 2019-01-01 | 2019-01-01 |
 | [331.7](331.7%20Dekret%20%C3%BCber%20den%20Steuerfuss%202020.md) | Dekret über den Steuerfuss 2020 |  | 2020-01-01 | 2020-01-01 |
+| [331.8](331.8%20Dekret%20%C3%BCber%20den%20Steuerfuss%202021.md) | Dekret über den Steuerfuss 2021 |  | 2021-01-01 | 2021-01-01 |
 | [332](332%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20eines%20zweistufigen%20Instanzenzugs%E2%80%A6%20%28Staats-%20und%20direkte%20Bundessteuer%29.md) | Gesetz über die Einführung eines zweistufigen Instanzenzugs in Steuersachen (Staats- und direkte Bundessteuer) |  | 2006-03-01 | 2006-03-01 |
 | [334](334%20Gesetz%20%C3%BCber%20die%20Erbschafts-%20und%20die%20Schenkungssteuer.md) | Gesetz über die Erbschafts- und die Schenkungssteuer |  | 2003-08-01 | 2013-01-01 |
 | [334.11](334.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Erbschafts-%20und%20die%20Schenkungssteuer.md) | Verordnung zum Gesetz über die Erbschafts- und die Schenkungssteuer |  | 1994-04-12 | 2014-05-01 |
@@ -33,4 +34,3 @@
 | [336.3](336.3%20Dekret%20zum%20Bundesgesetz%20%C3%BCber%20die%20Verrechnungssteuer.md) | Dekret zum Bundesgesetz über die Verrechnungssteuer vom 13. Oktober 1965 |  | 2002-04-01 | 2011-07-01 |
 | [338.1](338.1%20Konkordat%20zwischen%20den%20Kantonen%20der%20Schweizerischen%20Eidgenossenschaft%20%C3%BCber%20den%20Ausschluss%E2%80%A6.md) | Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen |  | 1949-10-06 | 1949-10-06 |
 | [338.11](338.11%20Gegenrechtsvereinbarungen%20%C3%BCber%20die%20Steuerbefreiung%20f%C3%BCr%20Zuwendungen%20an%20gemeinn%C3%BCtzige%20und%20wohlt%C3%A4tige%E2%80%A6.md) | Gegenrechtsvereinbarungen über die Steuerbefreiung für Zuwendungen an gemeinnützige und wohltätige Einrichtungen |  | 1979-08-28 | 2008-05-26 |
-| [331.11a](331.11a%20Notverordnung%20%C3%BCber%20den%20befristeten%20Verzicht%20auf%20Verzugszinsen%20bei%20den%20Steuern%20%28Corona-Notverordnung%20II%29.md) | Notverordnung über den befristeten Verzicht auf Verzugszinsen bei den Steuern | Corona-Notverordnung II | 2020-03-25 | 2020-03-25 |
