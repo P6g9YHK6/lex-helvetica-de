@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [813.1](813.1%20Finanzausgleichsgesetz%20%28FAG%29.md) | Finanzausgleichsgesetz | FAG | 2001-01-01 | 2019-01-01 ([SG 2017-064](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1751/pdf_file)) |
+| [813.1](813.1%20Finanzausgleichsgesetz%20%28FAG%29.md) | Finanzausgleichsgesetz | FAG | 2001-01-01 | 2021-01-01 ([SG 2021-020](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2081/pdf_file)) |
 | [813.11](813.11%20Vollzugsverordnung%20zum%20Finanzausgleichsgesetz.md) | Vollzugsverordnung zum Finanzausgleichsgesetz |  | 2004-01-01 | 2018-05-01 ([SG 2018-034](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1790/pdf_file)) |
 | [813.3](813.3%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Regierungsbeschlusses%20%C3%BCber%20den%20Beitritt%20des%20Kantons%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt des Kantons St.Gallen zur Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich |  | 2007-01-30 | 2007-01-30 |
 | [813.30](813.30%20Regierungsbeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20St.Gallen%20zur%20Rahmenvereinbarung%E2%80%A6.md) | Regierungsbeschluss über den Beitritt des Kantons St.Gallen zur Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich |  | 2006-06-07 | 2006-06-07 |
