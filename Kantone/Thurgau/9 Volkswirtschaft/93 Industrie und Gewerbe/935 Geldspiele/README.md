@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [935.1](935.1%20Gesetz%20%C3%BCber%20den%20Lotterie-%20und%20Sportfonds%20%28LSG%29.md) | Gesetz über den Lotterie- und Sportfonds | LSG | 2021-01-01 | 2021-01-01 |
 | [935.2](935.2%20Kleinspielgesetz%20%28KSG%29.md) | Kleinspielgesetz | KSG | 2021-01-01 | 2021-01-01 |
+| [935.21](935.21%20Kleinspielverordnung%20%28KSpV%29.md) | Kleinspielverordnung | KSpV | 2021-01-01 | 2021-01-01 |
 | [935.523](935.523%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20Verwendung%20der%20Mittel%20aus%20dem%20Lotteriefonds%20%28LFV%29.md) | Verordnung des Regierungsrates über die Verwendung der Mittel aus dem Lotteriefonds | LFV | 2006-01-01 | 2017-01-01 |
