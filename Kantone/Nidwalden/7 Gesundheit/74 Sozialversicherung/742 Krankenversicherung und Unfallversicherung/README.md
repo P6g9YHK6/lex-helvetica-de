@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [742.1](742.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung%20%28Krankenversicherungsgesetz%2C%20kKVG%29.md) | Einführungsgesetz zum Bundesgesetz über die Krankenversicherung | Krankenversicherungsgesetz, kKVG | 1996-01-01 | 2021-01-01 |
 | [742.111](742.111%20Verordnung%20zur%20Pr%C3%A4mienverbilligung%20f%C3%BCr%20das%20Jahr%202021.md) | Verordnung zur Prämienverbilligung für das Jahr 2021 |  | 2006-01-31 | 2021-01-01 |
-| [742.112](742.112%20Verordnung%20zur%20Pflegefinanzierung%20%28Pflegefinanzierungsverordnung%2C%20PFV%29.md) | Verordnung zur Pflegefinanzierung | Pflegefinanzierungsverordnung, PFV | 2011-01-01 | 2019-01-01 |
+| [742.112](742.112%20Verordnung%20zur%20Pflegefinanzierung%20%28Pflegefinanzierungsverordnung%2C%20PFV%29.md) | Verordnung zur Pflegefinanzierung | Pflegefinanzierungsverordnung, PFV | 2011-01-01 | 2021-01-01 |
 | [742.113](742.113%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20hochspezialisierte%20Medizin%20%28IVHSM%29.md) | Interkantonale Vereinbarung über die hochspezialisierte Medizin | IVHSM | 2009-01-01 | 2009-01-01 |
 | [742.114](742.114%20Regierungsratsbeschluss%20betreffend%20die%20Spitalliste.md) | Regierungsratsbeschluss betreffend die Spitalliste | Spitalliste | 1998-01-01 | 2017-12-01 |
 | [742.115](742.115%20Regierungsratsbeschluss%20betreffend%20die%20Liste%20der%20Heime%20f%C3%BCr%20die%20Pflege%E2%80%A6%20%28Pflegeheimliste%29.md) | Regierungsratsbeschluss betreffend die Liste der Heime für die Pflege von Langzeitpatientinnen und -patienten | Pflegeheimliste | 1996-01-01 | 2016-05-01 |
