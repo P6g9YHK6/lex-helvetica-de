@@ -4,13 +4,13 @@ nr: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 short: "CRG"
 link: "https://www.lexfind.ch/fe/de/tol/22892"
-version_date: "2018-03-01"
+version_date: "2021-01-01"
 type: "Gesetz"
 in_force_since: "2001-07-01"
 source_format: "pdf"
 ---
 
-# Gesetz über Controlling und Rechnungslegung (CRG) 
+# Gesetz über Controlling und Rechnungslegung (CRG)
 
 (vom 9. Januar 2006)[^preamble-1]
 
@@ -37,9 +37,10 @@ b. die Ausgaben und ihre Bewilligung,
 
 c. die Rechnungslegung.
 
-<sup>2</sup> Es gilt für den Regierungsrat, die kantonale Verwaltung und, soweit dies andere Gesetze vorsehen, andere Behörden und Organisationen des kantonalen öffentlichen Rechts.<sup>14</sup>
+<sup>2</sup> Es gilt für den Regierungsrat, die kantonale Verwaltung und, soweit dies andere Gesetze vorsehen, andere Behörden und Organisationen des kantonalen öffentlichen Rechts.[^art_1-2]
 
 [^art_1-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
+[^art_1-2]: Fassung gemäss G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In Kraft seit 1. April 2009.
 
 ### Allgemeine Grundsätze
 
@@ -279,11 +280,13 @@ Bei Nachträgen für Investitionsausgaben gilt Abs. 2 sinngemäss.
 
 <sup>2</sup> Liegt am 1. Januar kein Budget vor, ist der Regierungsrat ermächtigt, die für die ordentliche und wirtschaftliche Verwaltungstätigkeit unerlässlichen Ausgaben zu tätigen.
 
-<sup>3</sup> Weist der Kantonsrat den Budgetentwurf zurück, so hat der Regierungsrat dem Kantonsrat einen überarbeiteten Budgetentwurf innert sieben Kalenderwochen zu unterbreiten.<sup>16</sup>
+<sup>3</sup> Weist der Kantonsrat den Budgetentwurf zurück, so hat der Regierungsrat dem Kantonsrat einen überarbeiteten Budgetentwurf innert sieben Kalenderwochen zu unterbreiten.[^art_19-2]
 
-<sup>4</sup> Lehnt der Kantonsrat das Budget in der Schlussabstimmung ab, so hat der Regierungsrat dem Kantonsrat einen neuen Budgetentwurf innert sieben Kalenderwochen zu unterbreiten.<sup>16</sup>
+<sup>4</sup> Lehnt der Kantonsrat das Budget in der Schlussabstimmung ab, so hat der Regierungsrat dem Kantonsrat einen neuen Budgetentwurf innert sieben Kalenderwochen zu unterbreiten.[^art_19-3]
 
 [^art_19-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
+[^art_19-2]: Eingefügt durch Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In Kraft seit 6. Mai 2013.
+[^art_19-3]: Eingefügt durch Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In Kraft seit 6. Mai 2013.
 
 ## 3. Nachtragskredite und Kreditüberschreitungen
 
@@ -525,9 +528,10 @@ a. sie zur Erfüllung von gesetzlich vorgeschriebenen Verwaltungsaufgaben zwinge
 
 b. sie zur Erhaltung und zeitgemässen Ausstattung der vorhandenen Bausubstanz nötig ist,
 
-c.<sup>15</sup> sie für Mietverträge erforderlich ist, die zwecks Erfüllung staatlicher Aufgaben abgeschlossen werden; vorbehalten bleiben Finanzierungsleasinggeschäfte, d.<sup>25</sup> sie die Planungs- und Projektierungskosten zur Vorbereitung eines Vorhabens sowie bei Hochbauvorhaben Kosten für die vorgezogene Ausführungsplanung bis 3 Millionen Franken betrifft.
+c.[^art_37-2] sie für Mietverträge erforderlich ist, die zwecks Erfüllung staatlicher Aufgaben abgeschlossen werden; vorbehalten bleiben Finanzierungsleasinggeschäfte, d.<sup>25</sup> sie die Planungs- und Projektierungskosten zur Vorbereitung eines Vorhabens sowie bei Hochbauvorhaben Kosten für die vorgezogene Ausführungsplanung bis 3 Millionen Franken betrifft.
 
 [^art_37-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
+[^art_37-2]: Fassung gemäss G vom 31. Oktober 2011 (OS 67, 136; ABl 2010, 2079). In Kraft seit 1. Mai 2012.
 
 ### Verpflichtungskredit
 
@@ -599,11 +603,12 @@ b. der Regierungsrat in den übrigen Fällen.
 
 <sup>3</sup> Der Kantonsrat genehmigt die Abrechnung.
 
-§ 43 a.<sup>20</sup>    [^art_43-1] Rechnungen für Leistungen werden innerhalb von 30 Tagen nach Eingang bezahlt, sofern keine kürzere Zahlungsfrist vereinbart wird. Erfordert die Rechnung für eine Bauleistung eine externe Vorprüfung, beträgt die Zahlungsfrist längstens 45 Tage.
+§ 43 a.[^art_43-1]    [^art_43-2] Rechnungen für Leistungen werden innerhalb von 30 Tagen nach Eingang bezahlt, sofern keine kürzere Zahlungsfrist vereinbart wird. Erfordert die Rechnung für eine Bauleistung eine externe Vorprüfung, beträgt die Zahlungsfrist längstens 45 Tage.
 
 <sup>2</sup> In Bezug auf Leistungen und Verbindlichkeiten des Kantons gegenüber den Gemeinden gilt Abs. 1 sinngemäss.
 
-[^art_43-1]: OS 62, 354.
+[^art_43-1]: Eingefügt durch G vom 6. Juli 2015 (OS 70, 418; ABl 2014-02-07). In Kraft seit 1. Januar 2016.
+[^art_43-2]: OS 62, 354.
 
 ## D. Rechnungslegung
 
@@ -727,9 +732,10 @@ c. bezeichnet die von der Jahresrechnung erfassten Organisationseinheiten,
 
 d. enthält zusätzliche Angaben, die für die Beurteilung der Vermögens-, Finanz- und Ertragslage von Bedeutung sind.
 
-<sup>2</sup> Auf einen Anhang kann verzichtet werden, soweit die Angaben im Anhang zur konsolidierten Rechnung enthalten sind.<sup>21</sup>
+<sup>2</sup> Auf einen Anhang kann verzichtet werden, soweit die Angaben im Anhang zur konsolidierten Rechnung enthalten sind.[^art_53-2]
 
 [^art_53-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
+[^art_53-2]: Eingefügt durch G vom 6. Juli 2015 (OS 71, 406; ABl 2014-06-20). In Kraft seit 1. Januar 2017.
 
 ## III. Konsolidierte Rechnung
 
@@ -837,45 +843,26 @@ c. die sichere und zinsgünstige Anlage sowie die Verwaltung des Finanzvermögen
 
 d. die Erstellung der Staatsfinanzstatistik.
 
-<sup>2</sup> Die Grundstücke des Strassenfonds werden von der für diesen verantwortlichen Direktion verwaltet, die übrigen Grundstücke des Finanzvermögens durch die für die Grundstücke des Verwaltungsvermögens zuständige Direktion.<sup>13</sup>
+<sup>2</sup> Die Grundstücke des Strassenfonds werden von der für diesen verantwortlichen Direktion verwaltet, die übrigen Grundstücke des Finanzvermögens durch die für die Grundstücke des Verwaltungsvermögens zuständige Direktion.[^art_60-2]
+
+§§ 61 und 62.<sup>27</sup>
 
 [^art_60-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
+[^art_60-2]: Eingefügt durch G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In Kraft seit 1. April 2009.
 
-## F. Lotteriefonds und Sportfonds<sup>18</sup>
+## F.<sup>26</sup> Schlussbestimmungen[^f_26_schlussbestimmungen17-1]
 
-### Lotteriefonds
+[^f_26_schlussbestimmungen17-1]: Eingefügt durch G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit 1. November 2014.
 
-#### § 61.<sup>18</sup> <a id="art-61"></a>
-
-<sup>1</sup> Der Kanton führt einen Lotteriefonds.
-
-<sup>2</sup> Der Fonds wird aus Erträgen der Genossenschaft Interkantonale Landeslotterie gespiesen.
-
-<sup>3</sup> Der Regierungsrat entscheidet über Ausgaben bis 500000 Franken pro Vorhaben und insgesamt bis 20 Millionen Franken pro Jahr.
-
-<sup>4</sup> Der Kantonsrat entscheidet über Ausgaben von mehr als 500000 Franken pro Vorhaben abschliessend.
-
-### Sportfonds
-
-#### § 62.[^art_62-1] <a id="art-62"></a>
-
-<sup>1</sup> Der Kanton führt einen Sportfonds.
-
-<sup>2</sup> Der Fonds wird aus Gewinnanteilen der Sport-Toto-Gesellschaft sowie 30 Prozent des Ertragsanteils der Genossenschaft Interkantonale Landeslotterie gespiesen.<sup>19</sup>
-
-<sup>3</sup> Die Mittel werden vom Regierungsrat für die Förderung des Jugend-, Breiten- und Amateursports verwendet.
-
-[^art_62-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
-
-## G. Schlussbestimmungen<sup>17</sup>
-
-### Aufhebung bisherigen Rechts Änderung bisherigen Rechts
+### Aufhebung bisherigen Rechts
 
 #### § 63.[^art_63-1] <a id="art-63"></a>
 
 Das Finanzhaushaltsgesetz vom 2. September 1979 wird aufgehoben.
 
 [^art_63-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
+
+### Änderung bisherigen Rechts
 
 #### § 64. <a id="art-64"></a>
 
@@ -912,7 +899,9 @@ f.[^anhang-16] Das Finanzkontrollgesetz vom 30. Oktober 2000[^anhang-17]: . .�
 
 vom 12. März 2008 (OS 63, 134)
 
-Das bisherige Finanzhaushaltsrecht des Kantons gilt für den Haushaltsvollzug 2008 (einschliesslich Kreditbewilligungen) bis Ende 2008, für die Rechnungslegung 2008 bis zur Genehmigung der Rechnung 2008 durch den Kantonsrat weiter. Die mit dem CRG, der Rechnungslegungsverordnung vom 29.August 2007 und der Finanzcontrollingverordnung vom 5. März 2008 aufgehobenen Erlasse werden am 1. Juli 2009 aus der Loseblattsammlung entfernt.
+Das bisherige Finanzhaushaltsrecht des Kantons gilt für den Haushaltsvollzug 2008 (einschliesslich Kreditbewilligungen) bis Ende 2008, für die Rechnungslegung 2008 bis zur Genehmigung der Rechnung 2008 durch den Kantonsrat weiter.
+
+Die mit dem CRG, der Rechnungslegungsverordnung vom 29.August 2007 und der Finanzcontrollingverordnung vom 5. März 2008 aufgehobenen Erlasse werden am 1. Juli 2009 aus der Loseblattsammlung entfernt.
 
 ## Übergangsbestimmung zur Änderung vom 24. November 2008
 
@@ -924,24 +913,6 @@ Bis zur Verselbstständigung der Versicherungskasse für das Staatspersonal (BVK
 
 Entscheidet der Kantonsrat über ein Gesuch vor dem Inkrafttreten der Änderung vom 5. Mai 2014, gilt die bisherige Zuständigkeitsordnung.
 
-<sup>13</sup> Eingefügt durch G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In Kraft seit 1. April 2009.
-
-<sup>14</sup> Fassung gemäss G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In Kraft seit 1. April 2009.
-
-<sup>15</sup> Fassung gemäss G vom 31. Oktober 2011 (OS 67, 136; ABl 2010, 2079). In Kraft seit 1. Mai 2012.
-
-<sup>16</sup> Eingefügt durch Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In Kraft seit 6. Mai 2013.
-
-<sup>17</sup> Eingefügt durch G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit 1. November 2014.
-
-<sup>18</sup> Fassung gemäss G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit 1. November 2014.
-
-<sup>19</sup> Fassung gemäss G vom 9. März 2015 (OS 70, 271; ABl 2014-07-18). In Kraft seit 1. Januar 2016.
-
-<sup>20</sup> Eingefügt durch G vom 6. Juli 2015 (OS 70, 418; ABl 2014-02-07). In Kraft seit 1. Januar 2016.
-
-<sup>21</sup> Eingefügt durch G vom 6. Juli 2015 (OS 71, 406; ABl 2014-06-20). In Kraft seit 1. Januar 2017.
-
 <sup>22</sup> Fassung gemäss G vom 6. Juli 2015 (OS 71, 406; ABl 2014-06-20). In Kraft seit 1. Januar 2017.
 
 <sup>23</sup> Fassung gemäss Kantonsratsgesetz vom 12. September 2016 (OS 72, 95; ABl 2016-01-22). In Kraft seit 1. April 2017.
@@ -949,3 +920,7 @@ Entscheidet der Kantonsrat über ein Gesuch vor dem Inkrafttreten der Änderung 
 <sup>24</sup> Aufgehoben durch Kantonsratsgesetz vom 12. September 2016 (OS 72, 95; ABl 2016-01-22). In Kraft seit 1. April 2017.
 
 <sup>25</sup> Fassung gemäss G vom 4. September 2017 (OS 73, 73; ABl 2016-06-24). In Kraft seit 1. März 2018.
+
+<sup>26</sup> Fassung gemäss Lotteriefondsgesetz vom 2. November 2020 (OS 75, 663; ABl 2019-02-15). In Kraft seit 1. Januar 2021.
+
+<sup>27</sup> Aufgehoben durch Lotteriefondsgesetz vom 2. November 2020 (OS 75, 663; ABl 2019-02-15). In Kraft seit 1. Januar 2021.
