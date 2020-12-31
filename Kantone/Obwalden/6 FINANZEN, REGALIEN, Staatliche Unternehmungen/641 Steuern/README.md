@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -13,7 +13,6 @@
 | [641.311](641.311%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20pauschale%20Steueranrechnung.md) | Ausführungsbestimmungen über die pauschale Steueranrechnung |  | 2004-01-01 | 2004-01-01 ([OW OGS 2003, 055 - ABl 2003, 1488](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/639/pdf_file)) |
 | [641.4](641.4%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2006-01-01 | 2021-01-01 ([OW OGS 2020, 051 - ABl 2020, 1779](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4352/pdf_file)) |
 | [641.41](641.41%20Vollziehungsverordnung%20zum%20Steuergesetz%20%28StV%29.md) | Vollziehungsverordnung zum Steuergesetz | StV | 2006-01-01 | 2021-01-01 |
-| [641.411](641.411%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20Quellensteuertarif%20f%C3%BCr%20nat%C3%BCrliche%20Personen%20mit%20steuerlichem%E2%80%A6.md) | Ausführungsbestimmungen über den Quellensteuertarif für natürliche Personen mit steuerlichem Wohnsitz oder Aufenthalt im Kanton |  | 2006-01-01 | 2009-01-01 |
 | [641.412](641.412%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20steuerlichen%20Abzug%20von%20Berufskosten%20bei%20unselbstst%C3%A4ndiger%E2%80%A6.md) | Ausführungsbestimmungen über den steuerlichen Abzug von Berufskosten bei unselbstständiger Erwerbstätigkeit |  | 2002-01-01 | 2020-01-01 ([OW OGS 2019, 052 - ABl 2019, 1576](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4295/pdf_file)) |
 | [641.413](641.413%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20steuerlichen%20Abzug%20der%20Kosten%20von%20Liegenschaften%E2%80%A6.md) | Ausführungsbestimmungen über den steuerlichen Abzug der Kosten von Liegenschaften des Privatvermögens |  | 2001-01-01 | 2011-01-01 ([OW OGS 2011, 055 - ABl 2011, 1805](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/94/pdf_file)) |
 | [641.414](641.414%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Quellensteuern%20von%20nat%C3%BCrlichen%20und%20juristischen%20Personen.md) | Ausführungsbestimmungen über die Quellensteuern von natürlichen und juristischen Personen |  | 2005-03-01 | 2021-01-01 ([OW OGS 2020, 056 - ABl 2020, 1822](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4357/pdf_file)) |
@@ -24,7 +23,6 @@
 | [641.420](641.420%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Steuerveranlagung.md) | Ausführungsbestimmungen über die Steuerveranlagung |  | 2006-01-01 | 2021-01-01 ([OW OGS 2020, 048 - ABl 2020, 1668](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4349/pdf_file)) |
 | [641.421](641.421%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Digitalisierung%20von%20Steuerakten.md) | Ausführungsbestimmungen über die Digitalisierung von Steuerakten |  | 2016-01-01 | 2016-01-01 ([OW OGS 2015, 068 - ABl 2015, 2154](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4025/pdf_file)) |
 | [641.422](641.422%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20Steuerstrategieausgleich%202012%20bis%202015.md) | Ausführungsbestimmungen über den Steuerstrategieausgleich 2012 bis 2015 |  | 2003-01-01 | 2012-01-01 ([OW OGS 2011, 069 - ABl 2011, 2023](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/108/pdf_file)) |
-| [641.425](641.425%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20R%C3%BCcklagen%20f%C3%BCr%20Forschung%20und%20Entwicklung%2C%20Betriebsumstellungen%E2%80%A6.md) | Ausführungsbestimmungen über die Rücklagen für Forschung und Entwicklung, Betriebsumstellungen und Betriebsumstrukturierungen |  | 2016-01-01 | 2016-01-01 |
 | [641.426](641.426%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20elektronische%20Einreichung%20der%20Steuererkl%C3%A4rung.md) | Ausführungsbestimmungen über die elektronische Einreichung der Steuererklärung |  | 2018-01-01 | 2018-01-01 |
 | [641.427](641.427%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20erm%C3%A4ssigte%20Besteuerung%20von%20Gewinnen%20aus%20Patenten%20und%20vergleichbaren%E2%80%A6.md) | Ausführungsbestimmungen über die ermässigte Besteuerung von Gewinnen aus Patenten und vergleichbaren Rechten |  | 2020-01-01 | 2020-01-01 |
 | [641.51](641.51%20Konkordat%20%C3%BCber%20den%20Ausschluss%20von%20Steuerabkommen.md) | Konkordat über den Ausschluss von Steuerabkommen |  | 1959-06-22 | 1959-06-22 ([OW OGS 1962, 015 - LB X, 079](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/2876/pdf_file)) |
