@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [743.1](743.1%20Konkordat%20%C3%BCber%20die%20nicht%20eidgen%C3%B6ssisch%20konzessionierten%20Seilbahnen%20und%20Skilifte.md) | Konkordat über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte |  | 1951-10-15 | 1951-10-15 |
-| [743.2](743.2%20Einf%C3%BChrungsverordnung%20zur%20Seilbahnverordnung%20%28ESebV%29.md) | Einführungsverordnung zur Seilbahnverordnung | ESebV | 1977-11-23 | 2010-07-01 |
+| [743.2](743.2%20Einf%C3%BChrungsverordnung%20zur%20Seilbahnverordnung%20%28ESebV%29.md) | Einführungsverordnung zur Seilbahnverordnung | ESebV | 1977-11-23 | 2021-01-01 |
