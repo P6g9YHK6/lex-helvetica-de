@@ -3,7 +3,7 @@ canton: "GL"
 nr: "I C/21/3"
 title: "Verordnung zum Betrieb einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/I-C.21.3"
-version_date: "2019-11-01"
+version_date: "2021-01-01"
 type: "Verordnung"
 adopted: "2014-08-12"
 in_force_since: "2014-09-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum Betrieb einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz
 
-Vom 12.08.2014 (Stand 01.11.2019)
+Vom 12.08.2014 (Stand 01.01.2021)
 
 Der Regierungsrat,
 
@@ -76,7 +76,7 @@ SBE 2014 42
 
 ## Anhänge
 
-- [Anhang Anhang 1: Verordnung zum Betrieb einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz](https://gesetze.gl.ch/api/annex_document_dictionaries/251)
+- [Anhang Anhang 1: Verordnung zum Betrieb einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz](https://gesetze.gl.ch/api/annex_document_dictionaries/296)
 
 ## Änderungstabelle - Nach Beschluss
 
@@ -86,3 +86,4 @@ SBE 2014 42
 | 22.09.2015 | 01.10.2015 | Anhang Anhang 1 | Inhalt geändert | SBE 2015 40 |
 | 14.08.2018 | 01.09.2018 | Anhang Anhang 1 | Inhalt geändert | SBE 2018 31 |
 | 01.10.2019 | 01.11.2019 | Anhang Anhang 1 | Inhalt geändert | SBE 2019 29 |
+| 08.12.2020 | 01.01.2021 | Anhang Anhang 1 | Inhalt geändert | SBE 2020 39 |
