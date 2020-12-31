@@ -4,7 +4,7 @@ nr: "721"
 title: "Fischereiverordnung"
 short: "FiV"
 link: "https://srl.lu.ch/app/de/texts_of_law/721"
-version_date: "2015-01-01"
+version_date: "2021-01-01"
 type: "Verordnung"
 adopted: "1997-11-21"
 in_force_since: "2004-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FiV)
 
-vom 21.11.1997 (Stand 01.01.2015)
+vom 21.11.1997 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -36,7 +36,7 @@ beschliesst:
 <sup>2</sup> Vorbehalten bleiben die ergänzenden und abweichenden Bestimmungen in den interkantonalen Vereinbarungen über die Fischerei im Vierwaldstättersee, im Zugersee und im Hallwilersee[^art_1-2].
 
 [^art_1-1]: SRL Nr. [720](https://srl.lu.ch/data/720/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^art_1-2]: SRL Nrn. [722](https://srl.lu.ch/data/722/de), [723](https://srl.lu.ch/data/723/de), [724](https://srl.lu.ch/data/724/de) und [724a](https://srl.lu.ch/data/724a/de)
+[^art_1-2]: SRL Nrn. [722a](https://srl.lu.ch/data/722a/de), [723](https://srl.lu.ch/data/723/de), [724](https://srl.lu.ch/data/724/de) und [724a](https://srl.lu.ch/data/724a/de)
 
 ### § 1a Zuständige Behörden <a id="art-1a"></a>
 
@@ -138,13 +138,13 @@ beschliesst:
 - c. Ausweis für die Patentstrecke der Kleinen Emme: Patent für die Fliegenfischerei:
   - 1. Jahrespatent: · Fr. 180.–
   - 2. Inhaberkarte: · Fr. 180.–
-  - 3. Monatspatent: · Fr. 60.–
-  - 4. Tagespatent: · Fr. 25.–
+  - 3. Monatspatent (1. Januar bis 30. September): · Fr. 60.–
+  - 4. Tagespatent (1. Januar bis 30. September): · Fr. 25.–
 - d. Ausweis für die Patentstrecke Untere Reuss: Patent für die Flug-, Spinn-, Grundangel- und Fliegenfischerei:
   - 1. Jahrespatent: · Fr. 250.–
   - 2. Inhaberkarte: · Fr. 250.–
-  - 3. Monatspatent: · Fr. 80.–
-  - 4. Tagespatent: · Fr. 25.–
+  - 3. Monatspatent (1. Januar bis 30. September): · Fr. 80.–
+  - 4. Tagespatent (1. Januar bis 30. September): · Fr. 25.–
 
 <sup>3</sup> Für die Ausstellung von Jahrespatenten, Inhaberkarten oder Monatspatenten wird eine Bearbeitungsgebühr von 15 Franken erhoben.
 
@@ -162,7 +162,7 @@ beschliesst:
   - 1. in Fliessgewässern und in Stauhaltungen · 1. Oktober bis 31. Januar
   - 2. in stehenden Gewässern · 1. Oktober bis 25. Dezember
 - b. Seesaiblinge · 1. Oktober bis 25. Dezember
-- c. Aeschen · 1. Januar bis 31. Mai
+- c. Aeschen · 1. Januar bis 30. September
 - d. Felchenarten · 15. November bis 25. Dezember
 - e. Hechte in stehenden Gewässern · 15. März bis 30. April
 - f. Zander · 1. April bis 31. Mai
@@ -197,6 +197,10 @@ beschliesst:
 #### § 13a Fang von Krebsen <a id="art-13a"></a>
 
 <sup>1</sup> Der Fang von Krebsen bedarf einer Bewilligung der Dienststelle Landwirtschaft und Wald. Diese legt die Auflagen und Bedingungen fest.
+
+#### § 13b Fang von Aeschen <a id="art-13b"></a>
+
+<sup>1</sup> Sportfischerinnen und -fischer dürfen höchstens 2 Aeschen pro Tag und höchstens 12 Aeschen pro Jahr entnehmen.
 
 #### § 14 Zeitliche Einschränkungen der Fischerei <a id="art-14"></a>
 
@@ -257,7 +261,7 @@ beschliesst:
 
 <sup>2</sup> In der Horwerbucht des Vierwaldstättersees ist die Schleppfischerei verboten.
 
-[^art_21-1]: SRL Nrn. [722](https://srl.lu.ch/data/722/de), [723](https://srl.lu.ch/data/723/de), [724](https://srl.lu.ch/data/724/de) und [724a](https://srl.lu.ch/data/724a/de)
+[^art_21-1]: SRL Nrn. [722a](https://srl.lu.ch/data/722a/de), [723](https://srl.lu.ch/data/723/de), [724](https://srl.lu.ch/data/724/de) und [724a](https://srl.lu.ch/data/724a/de)
 
 #### § 22 Kontrolle der Fanggeräte <a id="art-22"></a>
 
@@ -287,7 +291,7 @@ beschliesst:
 
 #### § 26 Zurückversetzen geschonter Fische <a id="art-26"></a>
 
-<sup>1</sup> Generell geschützte und während der Schonzeit gefangene Fische sowie Fische, die das Fangmindestmass nicht erreichen, sind mit aller Sorgfalt an Ort und Stelle in das Gewässer zurückzuversetzen, wenn sie als überlebensfähig beurteilt werden.
+<sup>1</sup> Generell geschützte und während der Schonzeit gefangene Fische sowie Fische, die das Fangmindestmass nicht erreichen, sind mit aller Sorgfalt an Ort und Stelle in das Gewässer zurückzuversetzen, wenn sie als überlebensfähig beurteilt werden. Angeln mit der Absicht, Fische wieder zurückzusetzen, ist verboten.
 
 ## 5 Grundlagenbeschaffung
 
@@ -353,7 +357,7 @@ beschliesst:
 
 ### § 35 Übertretungen <a id="art-35"></a>
 
-<sup>1</sup> Vorsätzliche und fahrlässige Widerhandlungen gegen die §§ 12 Absatz 1, 13 Absatz 1, 14, 15 Absatz 1, 16, 20, 21 Absatz 2, 23, 24, 25 und 26 dieser Verordnung werden mit Busse bestraft.
+<sup>1</sup> Vorsätzliche und fahrlässige Widerhandlungen gegen die §§ 12 Absatz 1, 13 Absatz 1, 13b, 14, 15 Absatz 1, 16, 20, 21 Absatz 2, 23, 24, 25 und 26 dieser Verordnung werden mit Busse bestraft.
 
 ## 10 Schlussbestimmungen
 
@@ -419,3 +423,11 @@ G 1997 423
 | 27.11.2012 | 01.01.2013 | § 27 | geändert | G 2012 323 |
 | 18.11.2014 | 01.01.2015 | § 14 Abs. 3 | geändert | G 2014 387 |
 | 18.11.2014 | 01.01.2014 | § 18 | geändert | G 2014 387 |
+| 24.11.2020 | 01.01.2021 | § 10 Abs. 2, c., 3. | geändert | G 2020-092 |
+| 24.11.2020 | 01.01.2021 | § 10 Abs. 2, c., 4. | geändert | G 2020-092 |
+| 24.11.2020 | 01.01.2021 | § 10 Abs. 2, d., 3. | geändert | G 2020-092 |
+| 24.11.2020 | 01.01.2021 | § 10 Abs. 2, d., 4. | geändert | G 2020-092 |
+| 24.11.2020 | 01.01.2021 | § 12 Abs. 1, c. | geändert | G 2020-092 |
+| 24.11.2020 | 01.01.2021 | § 13b | eingefügt | G 2020-092 |
+| 24.11.2020 | 01.01.2021 | § 26 Abs. 1 | geändert | G 2020-092 |
+| 24.11.2020 | 01.01.2021 | § 35 Abs. 1 | geändert | G 2020-092 |
