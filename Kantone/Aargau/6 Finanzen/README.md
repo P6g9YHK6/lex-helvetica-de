@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 81](https://img.shields.io/badge/Erlasse-81-A3261F)
+![Erlasse: 82](https://img.shields.io/badge/Erlasse-82-A3261F)
 
 ## Bereiche
 
@@ -14,4 +14,4 @@
 | [65](65%20Steuern/) | Steuern | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="65%20Steuern/651%20Allgemeines/">651</a> Allgemeines (11)</details> |
 | [66](66%20Abgaben%20und%20Geb%C3%BChren/) | Abgaben und Gebühren | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="66%20Abgaben%20und%20Geb%C3%BChren/661%20Kantonale%20und%20kommunale%20Abgaben%20und%20Geb%C3%BChren/">661</a> Kantonale und kommunale Abgaben und Gebühren (8)</details> |
 | [67](67%20Staatliche%20Monopole/) | Staatliche Monopole | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="67%20Staatliche%20Monopole/671%20Bodensch%C3%A4tze/">671</a> Bodenschätze (3)<br>📂 <a href="67%20Staatliche%20Monopole/673%20Geb%C3%A4udeversicherung/">673</a> Gebäudeversicherung (13)</details> |
-| [68](68%20Kantonalbank/) | Kantonalbank | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="68%20Kantonalbank/681%20Allgemeines/">681</a> Allgemeines – Organisation – Reglemente (4)</details> |
+| [68](68%20Kantonalbank/) | Kantonalbank | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="68%20Kantonalbank/681%20Allgemeines/">681</a> Allgemeines – Organisation – Reglemente (5)</details> |
