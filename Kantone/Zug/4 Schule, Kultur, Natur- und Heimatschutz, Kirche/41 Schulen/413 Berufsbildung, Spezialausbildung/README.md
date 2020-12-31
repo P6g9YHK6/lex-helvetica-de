@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -28,7 +28,6 @@
 | [413.20](413.20%20Reglement%20%C3%BCber%20die%20H%C3%B6here%20Fachschule%20f%C3%BCr%20Informatik%20und%20Elektrotechnik%20%28HFIE%2C%20Reglement%20HFIE%29.md) | Reglement über die Höhere Fachschule für Informatik und Elektrotechnik (HFIE) | Reglement HFIE | 2020-11-28 | 2020-11-28 ([ZG 2020/075](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2801/pdf_file)) |
 | [413.30](413.30%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6%20%28Berufsfachschulvereinbarung%2C%20BSFV%29.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BSFV) | Berufsfachschulvereinbarung, BSFV | 2007-08-01 | 2007-08-01 ([ZG 2026/039](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/3273/pdf_file)) |
 | [413.41](413.41%20Vereinbarung%20%C3%BCber%20den%20Ausbau%20und%20Betrieb%20der%20Interkantonalen%20F%C3%B6rsterschule%20Maienfeld.md) | Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld |  | 1992-01-30 | 1992-02-07 |
-| [413.42](413.42%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20K%C3%BCndigung%20der%20Vereinbarung%20%C3%BCber%20den%20Ausbau%20und%20Betrieb%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Kündigung der Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld vom 30. Januar 1992 durch den Kanton Zug |  | 2018-09-15 | 2018-09-15 |
 | [413.116-A1](413.116-A1%20Verordnung%20%C3%BCber%20die%20Erhebung%20von%20Geb%C3%BChren%20im%20Amt%20f%C3%BCr%20Berufsberatung%20%28Anhang%201%20-%20Tarifliste%29.md) | Verordnung über die Erhebung von Gebühren im Amt für Berufsberatung (Anhang 1: Tarifliste) |  | 2018-01-01 | 2018-09-15 |
 | [413.19-A1](413.19-A1%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%E2%80%A6%20%28HFSV%29.md) | Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen | HFSV | 2013-06-01 | 2013-06-01 ([ZG 2013/021](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2207/pdf_file)) |
 | [413.41-A1](413.41-A1%20Vereinbarung%20%C3%BCber%20den%20Ausbau%20und%20Betrieb%20der%20Interkantonalen%20F%C3%B6rsterschule%20Maienfeld%20%28Anhang%201%20%E2%80%A6.md) | Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld (Anhang 1: Beiträge der Stiftungsmitglieder an die Baukosten) |  | 1992-02-07 | 1992-02-07 |
