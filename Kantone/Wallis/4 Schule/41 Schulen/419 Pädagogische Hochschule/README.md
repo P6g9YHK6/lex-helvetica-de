@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -20,3 +20,4 @@
 | [419.109](419.109%20Reglement%20%C3%BCber%20die%20Besoldung%20der%20externen%20Auftragnehmer%20durch%20die%20P%C3%A4dagogische%20Hochschule%20Wallis.md) | Reglement über die Besoldung der externen Auftragnehmer durch die Pädagogische Hochschule Wallis |  | 2014-02-17 | 2014-02-17 |
 | [419.20](419.20%20Gesetz%20zur%20Schaffung%20der%20Fachhochschule%20Wallis%20f%C3%BCr%20Gesundheit%20und%20Soziale%20Arbeit%20%28FHW-GS%29.md) | Gesetz zur Schaffung der Fachhochschule Wallis für Gesundheit und Soziale Arbeit (FHW-GS) |  | 2002-10-01 | 2015-01-01 |
 | [419.200](419.200%20Verordnung%20betreffend%20das%20Statut%20des%20Personals%20der%20P%C3%A4dagogischen%20Hochschule%20Wallis%20%28VSP-PH-VS%29.md) | Verordnung betreffend das Statut des Personals der Pädagogischen Hochschule Wallis | VSP-PH-VS | 2021-01-01 | 2021-01-01 ([VS 2020-095](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/966/pdf_file)) |
+| [419.202](419.202%20Verordnung%20betreffend%20die%20Besoldung%20des%20Personals%20der%20P%C3%A4dagogischen%20Hochschule%20Wallis%20%28VBP-PH-VS%29.md) | Verordnung betreffend die Besoldung des Personals der Pädagogischen Hochschule Wallis | VBP-PH-VS | 2021-01-01 | 2021-01-01 ([VS 2020-096](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/968/pdf_file)) |
