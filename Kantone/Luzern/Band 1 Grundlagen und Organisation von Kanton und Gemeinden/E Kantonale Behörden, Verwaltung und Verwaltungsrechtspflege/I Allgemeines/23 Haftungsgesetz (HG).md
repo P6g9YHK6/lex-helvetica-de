@@ -4,7 +4,7 @@ nr: "23"
 title: "Haftungsgesetz"
 short: "HG"
 link: "https://srl.lu.ch/app/de/texts_of_law/23"
-version_date: "2013-06-01"
+version_date: "2021-01-01"
 type: "Gesetz"
 adopted: "1988-09-13"
 in_force_since: "2003-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (HG)
 
-vom 13.09.1988 (Stand 01.06.2013)
+vom 13.09.1988 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -91,9 +91,11 @@ beschliesst:
 
 ### § 8 Verjährung <a id="art-8"></a>
 
-<sup>1</sup> Die Schadenersatzforderung gegen das Gemeinwesen verjährt innert zwei Jahren seit Kenntnis des Schadens und des haftpflichtigen Gemeinwesens, spätestens aber zehn Jahre nach der schädigenden Handlung.
+<sup>1</sup> Die Schadenersatzforderung gegen das Gemeinwesen verjährt nach den Bestimmungen des Schweizerischen Obligationenrechts[^art_8-1] über die unerlaubten Handlungen.
 
-<sup>2</sup> Stellt die schädigende Handlung ein Verhalten dar, für welches das Strafrecht eine längere Verjährungsfrist vorsieht, gilt sie auch für die Verjährung der Schadenersatzforderung gegen das Gemeinwesen.
+<sup>2</sup> …
+
+[^art_8-1]: SR [220](https://db.clex.ch/link/Bund/220/de)
 
 ### § 9 Rückgriff auf beteiligte Gemeinwesen <a id="art-9"></a>
 
@@ -135,7 +137,7 @@ beschliesst:
 
 ### § 16 Verwirkung <a id="art-16"></a>
 
-<sup>1</sup> Die Schadenersatzforderung erlischt, wenn die Klage nicht innert zwei Jahren seit Kenntnis des Schadens und des Haftpflichtigen, spätestens aber fünf Jahre nach dem Eintritt des Schadens, eingereicht wird.
+<sup>1</sup> Die Schadenersatzforderung erlischt, wenn die Klage nicht innert drei Jahren seit Kenntnis des Schadens und des Haftpflichtigen, spätestens aber fünf Jahre nach dem Eintritt des Schadens, eingereicht wird.
 
 <sup>2</sup> Die Rückgriffsforderung erlischt, wenn die Klage nicht innert Jahresfrist seit der Anerkennung des Schadenersatzanspruchs des Dritten durch das Gemeinwesen oder seit der rechtskräftigen Feststellung des Schadenersatzanspruchs eingereicht wird.
 
@@ -146,6 +148,12 @@ beschliesst:
 ### § 17 Übergangsbestimmung zur Änderung vom 2. November 2009 <a id="art-17"></a>
 
 <sup>1</sup> Private, die vor Inkrafttreten dieser Änderung mit amtlichen Verrichtungen betraut worden sind, haben sich nachträglich gegen Haftungsfolgen aus dieser Tätigkeit entsprechend der Art und des Umfangs der Risiken zu versichern, soweit noch keine Versicherung besteht. Die Gemeinwesen passen Leistungsaufträge mit Privaten auf den nächstmöglichen Zeitpunkt an, spätestens aber innert fünf Jahren seit Inkrafttreten dieser Änderung.
+
+### § 17a Übergangsbestimmung zur Änderung vom 26. Oktober 2020 <a id="art-17a"></a>
+
+<sup>1</sup> Sind die Verjährung oder Verwirkung nach bisherigem Recht noch nicht eingetreten, so gilt das neue Recht.
+
+<sup>2</sup> Das Inkrafttreten des neuen Rechts lässt den Beginn einer laufenden Verjährungs- oder Verwirkungsfrist unberührt.
 
 ### § 18 Hängige Verfahren <a id="art-18"></a>
 
@@ -172,3 +180,7 @@ K 1988 1251 | G 1988 157
 | 02.11.2009 | 01.07.2010 | § 13 | geändert | G 2010 1 |
 | 02.11.2009 | 01.07.2010 | § 16 Abs. 3 | geändert | G 2010 1 |
 | 02.11.2009 | 01.07.2010 | § 17 | geändert | G 2010 1 |
+| 26.10.2020 | 01.01.2021 | § 8 Abs. 1 | geändert | G 2021-007 |
+| 26.10.2020 | 01.01.2021 | § 8 Abs. 2 | aufgehoben | G 2021-007 |
+| 26.10.2020 | 01.01.2021 | § 16 Abs. 1 | geändert | G 2021-007 |
+| 26.10.2020 | 01.01.2021 | § 17a | eingefügt | G 2021-007 |
