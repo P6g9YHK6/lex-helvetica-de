@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [800.15](800.15%20Verordnung%20%C3%BCber%20die%20Lohn-%20und%20die%20Sozialbedingungen%20sowie%E2%80%A6%20%28kantonale%20Krankenanstalten%29.md) | Verordnung über die Lohn- und die Sozialbedingungen sowie über die berufliche Vorsorge des Personals der psychiatrischen Institutionen des französischsprachigen Wallis und des Walliser Zentrums für Pneumologie (kantonale Krankenanstalten) |  | 2007-02-01 | 2007-02-01 |
 | [800.16](800.16%20Verordnung%20zur%20%C3%9Cbertragung%20der%20Infrastrukturen%20der%20Spit%C3%A4ler.md) | Verordnung zur Übertragung der Infrastrukturen der Spitäler |  | 2004-01-01 | 2007-02-01 |
 | [800.300](800.300%20Verordnung%20%C3%BCber%20die%20Versorgungsqualit%C3%A4t%20und%20Patientensicherheit%20%28VVQPS%29.md) | Verordnung über die Versorgungsqualität und Patientensicherheit | VVQPS | 2009-07-01 | 2014-09-26 |
+| [800.400](800.400%20Verordnung%20%C3%BCber%20die%20Regulierung%20der%20medizinisch-technischen%20Grossger%C3%A4te.md) | Verordnung über die Regulierung der medizinisch-technischen Grossgeräte |  | 2021-01-01 | 2021-01-01 ([VS 2021-077](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1470/pdf_file)) |
 | [800.9](800.9%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20hochspezialisierte%20Medizin%20%28IVHSM%29.md) | Interkantonale Vereinbarung über die hochspezialisierte Medizin | IVHSM | 2009-01-01 | 2009-01-01 |
 | [801.100](801.100%20Verordnung%20%C3%BCber%20die%20Gesundheitsf%C3%B6rderung%20und%20die%20Verh%C3%BCtung%20von%20Krankheiten%20und%20Unf%C3%A4llen%20%28VVGF%29.md) | Verordnung über die Gesundheitsförderung und die Verhütung von Krankheiten und Unfällen | VVGF | 2009-07-01 | 2012-01-01 |
 | [801.110](801.110%20Beschluss%20zur%20Festlegung%20des%20Spezialgeb%C3%BChrentarifs%20f%C3%BCr%20die%20Gesundheitsf%C3%B6rderung%20und%20die%20Verh%C3%BCtung%E2%80%A6.md) | Beschluss zur Festlegung des Spezialgebührentarifs für die Gesundheitsförderung und die Verhütung von Krankheiten |  | 2010-01-01 | 2017-01-01 |
