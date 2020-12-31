@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [170.010](170.010%20Beh%C3%B6rdenverordnung%20%28BehV%29.md) | Behördenverordnung | BehV | 2005-01-01 | 2020-01-01 |
+| [170.010](170.010%20Beh%C3%B6rdenverordnung%20%28BehV%29.md) | Behördenverordnung | BehV | 2005-01-01 | 2021-01-01 |
 | [170.011](170.011%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Entsch%C3%A4digung%20von%20Beh%C3%B6rdenmitgliedern.md) | Standeskommissionsbeschluss über die Entschädigung von Behördenmitgliedern |  | 2004-08-16 | 2020-10-01 |
