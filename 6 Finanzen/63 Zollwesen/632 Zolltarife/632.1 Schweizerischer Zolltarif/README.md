@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [632.10](632.10%20Zolltarifgesetz%20%28ZTG%29.md) | Zolltarifgesetz  vom 9. Oktober 1986 (ZTG) | ZTG | 1988-01-01 | 2017-01-01 ([AS 2016 2445](https://fedlex.data.admin.ch/eli/oc/2016/393)) |
+| [632.10](632.10%20Zolltarifgesetz%20%28ZTG%29.md) | Zolltarifgesetz  vom 9. Oktober 1986 (ZTG) | ZTG | 1988-01-01 | 2021-01-01 ([AS 2013 3463](https://fedlex.data.admin.ch/eli/oc/2013/646)) |
 | [632.102.1](632.102.1%20Verordnung%20%C3%BCber%20die%20vor%C3%BCbergehende%20Aussetzung%20von%20Zollans%C3%A4tzen%20f%C3%BCr%20textile%20Vor%E2%80%A6.md) | Verordnung vom 1. Mai 2019 über die vorübergehende Aussetzung von Zollansätzen für textile Vor- und Zwischenmaterialien |  | 2019-07-01 | 2019-07-01 ([AS 2019 1611](https://fedlex.data.admin.ch/eli/oc/2019/311)) |
 | [632.104](632.104%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20der%20im%20Rahmen%20der%20WTO%20vereinbarten%20Zollans%C3%A4tze%20des%20Generaltarifs.md) | Verordnung vom 7. Dezember 1998 über die Inkraftsetzung der im Rahmen der WTO vereinbarten Zollansätze des Generaltarifs |  | 1999-01-01 | 2002-01-01 ([AS 2001 2409](https://fedlex.data.admin.ch/eli/oc/2001/347)) |
 | [632.111.72](632.111.72%20Bundesgesetz%20%C3%BCber%20die%20Einfuhr%20von%20Erzeugnissen%20aus%20Landwirtschaftsprodukten.md) | Bundesgesetz vom 15. Dezember 2017 über die Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten |  | 2019-01-01 | 2019-01-01 ([AS 2018 3933](https://fedlex.data.admin.ch/eli/oc/2018/629)) |
