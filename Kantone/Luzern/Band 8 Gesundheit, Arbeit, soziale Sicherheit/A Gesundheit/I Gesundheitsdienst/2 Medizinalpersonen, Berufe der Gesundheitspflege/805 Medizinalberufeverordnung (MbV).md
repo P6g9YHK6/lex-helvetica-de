@@ -1,19 +1,21 @@
 ---
 canton: "LU"
 nr: "805"
-title: "Verordnung über die universitären Medizinalberufe"
+title: "Medizinalberufeverordnung"
 short: "MbV"
 link: "https://srl.lu.ch/app/de/texts_of_law/805"
-version_date: "2020-04-01"
+version_date: "2021-01-01"
 type: "Verordnung"
 adopted: "2009-04-28"
 in_force_since: "1995-07-01"
 source_format: "lexwork"
 ---
 
-# Verordnung über die universitären Medizinalberufe
+# Medizinalberufeverordnung
 
-vom 28.04.2009 (Stand 01.04.2020)
+(MbV)
+
+vom 28.04.2009 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -31,7 +33,7 @@ beschliesst:
 
 <sup>1</sup> Die Verordnung regelt
 
-- a. die Einzelheiten der Berufsausübungsbewilligung (Bewilligung) bei den universitären Medizinalberufen,
+- a. die Einzelheiten der Berufsausübungsbewilligung und der Betriebsbewilligung bei den universitären Medizinalberufen,
 - b. die besonderen Rechte und Pflichten der Personen, die einen universitären Medizinalberuf fachlich eigenverantwortlich ausüben,
 - c. die Stellvertretung und die Assistenz,
 - d. die Obduktion und die Organentnahme.
@@ -46,7 +48,7 @@ beschliesst:
 
 ### § 3 Zuständigkeiten <a id="art-3"></a>
 
-<sup>1</sup> Für Entscheide im Zusammenhang mit der Berufsausübungs-, der Stellvertreter- und der Assistentenbewilligung sowie der Führung einer Zweigpraxis sind zuständig
+<sup>1</sup> Für Entscheide im Zusammenhang mit der Berufsausübungs-, der Stellvertreter-, der Assistenten- und einer allfälligen Betriebsbewilligung sind zuständig
 
 - a. die Dienststelle Gesundheit und Sport[^art_3-1] bei Ärztinnen und Ärzten, Apothekerinnen und Apothekern, Zahnärztinnen und -ärzten sowie Chiropraktorinnen und Chiropraktoren,
 - b. der Veterinärdienst[^art_3-2] bei Tierärztinnen und ‑ärzten.
@@ -73,15 +75,13 @@ beschliesst:
 - b. ein Auszug aus dem Schweizerischen Strafregister oder ein gleichwertiges Dokument des Herkunftsstaates.
 - c. …
 
-<sup>3</sup> Bei ausländischen Diplomen oder ausländischen Weiterbildungstiteln ist zusätzlich die Anerkennung der Medizinalberufekommission gemäss dem Bundesgesetz über die universitären Medizinalberufe (Medizinalberufegesetz) vom 23. Juni 2006[^art_4-1] einzureichen.
+<sup>3</sup> Gesuchstellerinnen und Gesuchsteller, die nicht deutscher Muttersprache sind, haben den Nachweis über gute Kenntnisse der deutschen Sprache zu erbringen, in der Regel in Form eines international anerkannten Sprachdiploms mit Sprachniveau mindestens B2 gemäss dem Gemeinsamen Europäischen Referenzrahmen für Sprachen.
 
-<sup>4</sup> Die zuständige Dienststelle gemäss Absatz 1 kann weitere Unterlagen verlangen.
-
-[^art_4-1]: SR [811.11](https://db.clex.ch/link/Bund/811.11/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+<sup>4</sup> Die zuständige Dienststelle gemäss Absatz 1 kann weitere zur Prüfung der persönlichen und fachlichen Bewilligungsvoraussetzungen erforderliche Unterlagen einverlangen. Diese sind auf Verlangen auf Deutsch zu übersetzen und amtlich zu beglaubigen.
 
 ### § 5 Kantonale Aufsichtsbehörden <a id="art-5"></a>
 
-<sup>1</sup> Die zuständige Dienststelle[^art_5-1] gemäss § 3 Absatz 1 beaufsichtigt Personen, die im Kanton einen universitären Medizinalberuf fachlich eigenverantwortlich ausüben.
+<sup>1</sup> Die zuständige Dienststelle[^art_5-1] gemäss § 3 Absatz 1 beaufsichtigt Personen, die im Kanton einen universitären Medizinalberuf fachlich eigenverantwortlich ausüben, sowie bewilligungspflichtige Einrichtungen mit solchen Berufsleuten.
 
 [^art_5-1]: Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde in den §§ 5 und 7 die Bezeichnung «zuständige Behörde» durch «zuständige Dienststelle» ersetzt.
 
@@ -93,7 +93,7 @@ beschliesst:
 
 <sup>3</sup> Hinweise auf besondere Fachkenntnisse setzen den Nachweis überdurchschnittlicher theoretischer Kenntnisse und praktischer Fähigkeiten in diesem Fachbereich voraus.
 
-<sup>4</sup> Bei Bekanntmachungen, insbesondere auf dem Praxisschild und im Internet, sind die universitären Medizinalpersonen mit Berufsausübungsbewilligung namentlich zu nennen. Bei Betrieben, die nicht der oder den fachlich eigenverantwortlichen Medizinalpersonen selber gehören, ist zusätzlich auch der Inhaber oder die Inhaberin der Praxis anzuführen. Vorbehalten bleiben die Bestimmungen der Heilmittelverordnung vom 28. April 2009[^art_6-2] über die Bezeichnung von öffentlichen Apotheken.
+<sup>4</sup> Bei Bekanntmachungen, insbesondere auf dem Praxisschild und im Internet, sind die universitären Medizinalpersonen mit Berufsausübungsbewilligung namentlich zu nennen. Bei bewilligungspflichtigen Einrichtungen ist zusätzlich auch der Inhaber oder die Inhaberin anzuführen. Vorbehalten bleiben die Bestimmungen der Heilmittelverordnung vom 28. April 2009[^art_6-2] über die Bezeichnung von öffentlichen Apotheken.
 
 [^art_6-1]: SR [811.112.0](https://db.clex.ch/link/Bund/811.112.0/de). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 [^art_6-2]: SRL Nr. [830](https://srl.lu.ch/data/830/de). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
@@ -116,11 +116,11 @@ beschliesst:
 
 ### § 8 Aufzeichnungspflicht <a id="art-8"></a>
 
-<sup>1</sup> Inhaberinnen und Inhaber einer Bewilligung haben über ihre berufliche Tätigkeit Aufzeichnungen zu machen. Diese müssen Angaben zur Person oder zum Tier und die Diagnose sowie den Zeitpunkt und die Art der Behandlung enthalten. Die Aufzeichnungen sind in deutscher Sprache zu verfassen.
+<sup>1</sup> Inhaberinnen und Inhaber einer Bewilligung haben über ihre berufliche Tätigkeit Aufzeichnungen zu machen. Diese müssen Angaben zur Person oder zum Tier und die Diagnose sowie den Zeitpunkt und die Art der Behandlung enthalten. Die Aufzeichnungen sind in deutscher Sprache zu verfassen und mindestens zwanzig Jahre aufzubewahren.
 
 <sup>1<sup>bis</sup></sup> Die Dokumentation kann in schriftlicher oder elektronischer Form geführt werden. Die Aufzeichnungen müssen nachvollziehbar, datiert und jederzeit einsehbar sein; Änderungen müssen rückverfolgbar sein.
 
-<sup>1<sup>ter</sup></sup> Inhaberinnen und Inhaber einer Bewilligung sorgen dafür, dass die Dokumentationen auch im Falle der Aufgabe der Tätigkeit für die Patientinnen und Patienten und die Tierhalterinnen und -halter zugänglich bleiben. Dies gilt sinngemäss auch für den Fall ihres Todes. Das Berufsgeheimnis ist zu wahren.
+<sup>1<sup>ter</sup></sup> …
 
 <sup>2</sup> Für die Aufzeichnungen über die abgegebenen und die hergestellten Arzneimittel gelten die Bestimmungen der eidgenössischen und der kantonalen Heilmittelgesetzgebung.
 
@@ -236,6 +236,41 @@ beschliesst:
 
 <sup>2</sup> Der Bewilligungsinhaber oder die Bewilligungsinhaberin sorgt für eine den Fähigkeiten des Praktikanten oder der Praktikantin angemessene fachliche Kontrolle. Er oder sie hat anwesend zu sein.
 
+### 3a Ambulante ärztliche, zahnärztliche und chiropraktische Einrichtungen
+
+#### § 17b Bewilligungspflichtige Einrichtungen <a id="art-17b"></a>
+
+<sup>1</sup> Eine Betriebsbewilligung der Dienststelle Gesundheit und Sport benötigen ambulante ärztliche, zahnärztliche und chiropraktische Praxen,
+
+- a. in denen mehrere fachlich eigenverantwortlich tätige universitäre Medizinalpersonen eine wirtschaftliche Abrechnungseinheit bilden (Gruppen- und Gemeinschaftspraxen) oder
+- b. die wirtschaftlich nicht den für sie fachlich eigenverantwortlich tätigen universitären Medizinalpersonen persönlich gehören.
+
+<sup>2</sup> Nicht bewilligungspflichtig sind
+
+- a. Zusammenschlüsse von mehreren fachlich eigenverantwortlich tätigen Ärztinnen und Ärzten, Zahnärztinnen und -ärzten sowie Chiropraktorinnen und -praktoren in gemeinsamen Praxisräumlichkeiten mit gemeinsamem Personal, die keine wirtschaftliche Abrechnungseinheit bilden (Praxisgemeinschaften),
+- b. ambulante ärztliche, zahnärztliche und chiropraktische Angebote von Spitälern auf deren Betriebsgelände.
+
+<sup>3</sup> Die in einer bewilligungspflichtigen Einrichtung fachlich eigenverantwortlich tätigen universitären Medizinalpersonen benötigen eine entsprechende Berufsausübungsbewilligung.
+
+#### § 17c Bewilligungsgesuch <a id="art-17c"></a>
+
+<sup>1</sup> Die Gesuchstellerinnen und Gesuchsteller haben in ihrem Gesuch eine verantwortliche Fachperson zu bezeichnen, die über die Bewilligung zur fachlich eigenverantwortlichen Ausübung desjenigen universitären Medizinalberufes im Kanton Luzern verfügt, in welchem die Einrichtung Leistungen erbringt.
+
+<sup>2</sup> Dem Gesuch beizufügen sind:
+
+- a. ein Betriebskonzept, das Auskunft gibt über Angebot, Personal und Einrichtung sowie über Qualitätssicherungs- und Hygienemassnahmen,
+- b. ein Betreibungsregisterauszug des Gesuchstellers oder der Gesuchstellerin,
+- c. eine Erklärung des Gesuchstellers oder der Gesuchstellerin, dass die therapeutische Unabhängigkeit der für die Einrichtung fachlich eigenverantwortlich tätigen universitären Medizinalpersonen gewährleistet ist.
+
+<sup>3</sup> Die Dienststelle Gesundheit und Sport kann zur Prüfung der betrieblichen Bewilligungsvoraussetzungen
+
+- a. weitere erforderliche Unterlagen einverlangen; diese sind auf Verlangen auf Deutsch zu übersetzen und amtlich zu beglaubigen,
+- b. eine Inspektion der Einrichtung vornehmen.
+
+#### § 17d Rechtsverweis <a id="art-17d"></a>
+
+<sup>1</sup> Die §§ 3 Absatz 2, 6 Absatz 4, 7 Absatz 1, und 8 gelten für bewilligungspflichtige Einrichtungen sinngemäss.
+
 ## 4 Obduktion und Organentnahme
 
 ### § 18 Obduktion <a id="art-18"></a>
@@ -254,17 +289,17 @@ beschliesst:
 
 ### § 19 Organentnahme <a id="art-19"></a>
 
-<sup>1</sup> Die Entnahme von Organen, Geweben oder Zellen menschlichen oder tierischen Ursprungs sowie der Umgang mit daraus hergestellten Produkten (Transplantationsprodukte), die zur Transplantation auf den Menschen bestimmt sind, richten sich nach den Bestimmungen des Bundesgesetzes über die Transplantation von Organen, Geweben oder Zellen (Transplantationsgesetz) vom 8. Oktober 2004[^art_19-1].
+<sup>1</sup> …
 
-<sup>2</sup> Unabhängige Instanz im Sinn von Artikel 13 Absatz 2i des Transplantationsgesetzes für die Zustimmung zur Entnahme von Gewebe oder Zellen bei urteilsunfähigen oder minderjährigen Personen ist die zuständige Kindes- und Erwachsenenschutzbehörde.
+<sup>2</sup> Unabhängige Instanz im Sinn von Artikel 13 Absatz 2i des Bundesgesetzes über die Transplantation von Organen, Geweben oder Zellen (Transplantationsgesetz) vom 8. Oktober 2004[^art_19-1] für die Zustimmung zur Entnahme von Gewebe oder Zellen bei urteilsunfähigen oder minderjährigen Personen ist die zuständige Kindes- und Erwachsenenschutzbehörde.
 
-[^art_19-1]: SR [810.21](https://db.clex.ch/link/Bund/810.21/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_19-1]: SR [810.21](https://db.clex.ch/link/Bund/810.21/de)
 
 ## 5 Schlussbestimmungen
 
 ### § 20 Strafbestimmungen <a id="art-20"></a>
 
-<sup>1</sup> Wer vorsätzlich oder fahrlässig die Bestimmungen der §§ 6, 7, 8, 9 und 11–17a übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft.
+<sup>1</sup> Wer vorsätzlich oder fahrlässig die Bestimmungen der §§ 6, 7, 8, 9, 11–17a und 17b Absätze 1 und 3 übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft.
 
 ### § 21 Bisherige Bewilligungen <a id="art-21"></a>
 
@@ -347,3 +382,20 @@ G 2009 89
 | 03.03.2020 | 01.04.2020 | § 7 Abs. 2 | geändert | G 2020-015 |
 | 03.03.2020 | 01.04.2020 | § 7 Abs. 3 | geändert | G 2020-015 |
 | 03.03.2020 | 01.04.2020 | § 16 Abs. 1 | geändert | G 2020-015 |
+| 05.01.2021 | 01.01.2021 | Erlasstitel | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 1 Abs. 1, a. | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 3 Abs. 1 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 4 Abs. 2 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 4 Abs. 3 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 4 Abs. 4 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 5 Abs. 1 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 6 Abs. 4 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 8 Abs. 1 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 8 Abs. 1<sup>ter</sup> | aufgehoben | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | Titel 3a | eingefügt | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 17b | eingefügt | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 17c | eingefügt | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 17d | eingefügt | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 19 Abs. 1 | aufgehoben | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 19 Abs. 2 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 20 Abs. 1 | geändert | G 2021-005 |
