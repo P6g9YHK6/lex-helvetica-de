@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -25,4 +25,5 @@
 | [721.3.26](721.3.26%20Verordnung%20%C3%BCber%20das%20Waldreservat%20Seisefl%C3%BCe%20in%20den%20Gemeinden%20Ueberstorf%2C%20Heitenried%20und%20St.%20Antoni.md) | Verordnung über das Waldreservat Seiseflüe in den Gemeinden Ueberstorf, Heitenried und St. Antoni |  | 2019-05-01 | 2019-05-01 ([FR 2019_044](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5501/pdf_file)) |
 | [721.3.27](721.3.27%20Verordnung%20%C3%BCber%20das%20Waldreservat%20Naturwaud%20Seisefl%C3%BCe%202%20in%20den%20Gemeinden%20Alterswil%20und%20St.%20Antoni.md) | Verordnung über das Waldreservat Naturwaud Seiseflüe 2 in den Gemeinden Alterswil und St. Antoni |  | 2020-05-01 | 2020-05-01 ([FR 2020_055](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6025/pdf_file)) |
 | [721.3.28](721.3.28%20Verordnung%20%C3%BCber%20das%20Waldreservat%20Le%20Pralet%20in%20der%20Gemeinde%20Val-de-Charmey.md) | Verordnung über das Waldreservat Le Pralet in der Gemeinde Val-de-Charmey |  | 2020-05-01 | 2020-05-01 ([FR 2020_056](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6027/pdf_file)) |
+| [721.3.29](721.3.29%20Verordnung%20%C3%BCber%20das%20Sonderwaldreservat%20Joux%20de%20Laisse%20in%20der%20Gemeinde%20Val-de-Charmey.md) | Verordnung über das Sonderwaldreservat Joux de Laisse in der Gemeinde Val-de-Charmey |  | 2021-01-01 | 2021-01-01 ([FR 2021_166](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7093/pdf_file)) |
 | [721.3.30](721.3.30%20Verordnung%20%C3%BCber%20das%20Waldreservat%20Paccot-Caquerette%20in%20der%20Gemeinde%20Ch%C3%A2tel-Saint-Denis.md) | Verordnung über das Waldreservat Paccot-Caquerette in der Gemeinde Châtel-Saint-Denis |  | 2021-01-01 | 2021-01-01 ([FR 2021_165](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7091/pdf_file)) |
