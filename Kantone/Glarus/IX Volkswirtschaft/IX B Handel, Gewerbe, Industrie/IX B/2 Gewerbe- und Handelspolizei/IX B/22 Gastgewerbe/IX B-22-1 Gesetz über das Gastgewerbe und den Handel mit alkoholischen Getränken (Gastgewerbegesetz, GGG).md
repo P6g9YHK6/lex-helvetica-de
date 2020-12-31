@@ -4,7 +4,7 @@ nr: "IX B/22/1"
 title: "Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken"
 short: "Gastgewerbegesetz, GGG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-B.22.1"
-version_date: "2014-09-01"
+version_date: "2021-01-01"
 type: "Gesetz"
 adopted: "2022-05-01"
 in_force_since: "1999-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gastgewerbegesetz)
 
-Vom 03.05.1998 (Stand 01.09.2014)
+Vom 03.05.1998 (Stand 01.01.2021)
 
 (Erlassen von der Landsgemeinde am 3. Mai 1998)
 
@@ -160,18 +160,7 @@ Vom 03.05.1998 (Stand 01.09.2014)
 
 <sup>1</sup> Wer gegen Entgelt Gäste beherbergt, hat von jedem Gast bei dessen Ankunft gemäss den einschlägigen Vorschriften einen Meldeschein ausfüllen zu lassen und denselben der Kantonspolizei und den weiteren berechtigten Behörden zur Verfügung zu stellen.
 
-#### Art. 18 Spiel und Wette <a id="art-18"></a>
-
-<sup>1</sup> Glücksspielunternehmungen richten sich nach den Bestimmungen der eidgenössischen Lotteriegesetzgebung.
-
-<sup>2</sup> Der Regierungsrat erlässt für das Aufstellen von Spielautomaten sowie für die Eröffnung und den Betrieb von Spielsalons und ähnlichen Lokalen besondere Bestimmungen[^art_18-1], insbesondere zum Schutze der Jugend und zur Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit.
-
-<sup>3</sup> Das Aufstellen von Spielautomaten sowie die Eröffnung und der Betrieb von Spielsalons und ähnlichen Lokalen werden durch das Departement nach Anhören des Gemeinderates bewilligt.
-
-<sup>4</sup> Für den Betrieb ist eine jährliche Gebühr zu entrichten, deren Höhe das Departement festsetzt.[^art_18-2]
-
-[^art_18-1]: GS [IX B/22/7](https://gesetze.gl.ch/data/IX-B.22.7/de)
-[^art_18-2]: GS [IX B/22/8](https://gesetze.gl.ch/data/IX-B.22.8/de)
+#### Art. 18 … <a id="art-18"></a>
 
 ## 3. Kleinhandel mit gebrannten Wassern
 
