@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [141.11](141.11%20Gesch%C3%A4ftsordnung%20des%20Regierungsrates.md) | Geschäftsordnung des Regierungsrates |  | 1993-01-01 | 2018-01-01 ([BL 2017.064](https://bl.clex.ch/api/de/change_documents/file_dictionaries/408/pdf_file)) |
-| [141.20](141.20%20Verordnung%20f%C3%BCr%20die%20Bewertungskommission.md) | Verordnung für die Bewertungskommission |  | 2009-07-01 | 2010-10-01 |
+| [141.20](141.20%20Verordnung%20f%C3%BCr%20die%20Bewertungskommission.md) | Verordnung für die Bewertungskommission |  | 2009-07-01 | 2021-01-01 ([BL 2020.087](https://bl.clex.ch/api/de/change_documents/file_dictionaries/698/pdf_file)) |
