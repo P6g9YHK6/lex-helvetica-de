@@ -3,7 +3,7 @@ canton: "LU"
 nr: "830"
 title: "Heilmittelverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/830"
-version_date: "2016-04-01"
+version_date: "2021-01-01"
 type: "Verordnung"
 adopted: "2009-04-28"
 in_force_since: "1986-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Heilmittelverordnung
 
-vom 28.04.2009 (Stand 01.04.2016)
+vom 28.04.2009 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -92,13 +92,12 @@ beschliesst:
 
 <sup>1</sup> Die Anwendung von Arzneimitteln durch
 
-- a. Chiropraktorinnen und Chiropraktoren richtet sich nach der Verordnung über die universitären Medizinalberufe vom 28. April 2009[^art_9-1],
-- b. Dentalhygienikerinnen und -hygieniker, Hebammen und Entbindungshelfer sowie durch Rettungssanitäterinnen und -sanitäter richtet sich nach der Verordnung über die anderen bewilligungspflichtigen Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten vom 28. April 2009[^art_9-2],
-- c. Therapeutinnen und Therapeuten der Komplementärmedizin richtet sich nach der Verordnung über die Ausübung der Akupunktur und anderer Methoden der Komplementärmedizin vom 16. Dezember 2008[^art_9-3].
+- a. Chiropraktorinnen und Chiropraktoren richtet sich nach der Medizinalberufeverordnung vom 28. April 2009[^art_9-1],
+- b. Dentalhygienikerinnen und -hygieniker, Hebammen, Rettungssanitäterinnen und -sanitäter sowie durch Naturheilpraktikerinnen und -praktiker richtet sich nach der Gesundheitsberufeverordnung vom 28. April 2009[^art_9-2].
+- c. …
 
-[^art_9-1]: SRL Nr. [805](https://srl.lu.ch/data/805/de) (G 2009 89). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^art_9-2]: SRL Nr. [806](https://srl.lu.ch/data/806/de) (G 2009 97). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^art_9-3]: SRL Nr. [806b](https://srl.lu.ch/data/806b/de). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^art_9-1]: SRL Nr. [805](https://srl.lu.ch/data/805/de)
+[^art_9-2]: SRL Nr. [806](https://srl.lu.ch/data/806/de)
 
 #### § 10 Beschriftung <a id="art-10"></a>
 
@@ -222,13 +221,17 @@ beschliesst:
 
 <sup>1</sup> Der verantwortliche Leiter oder die verantwortliche Leiterin einer öffentlichen Apotheke muss in der Regel während der Öffnungszeiten des Betriebs anwesend sein.
 
-<sup>2</sup> Bei Abwesenheit muss er oder sie sich durch eine qualifizierte Stellvertretung gemäss § 16 der Verordnung über die universitären Medizinalberufe vertreten lassen.
+<sup>2</sup> Bei Abwesenheit muss er oder sie sich durch eine qualifizierte Stellvertretung gemäss § 16 der Medizinalberufeverordnung[^art_25-1] vertreten lassen.
 
 <sup>3</sup> Das Gesundheits- und Sozialdepartement kann darüber Weisungen erlassen.
 
+[^art_25-1]: SRL Nr. [805](https://srl.lu.ch/data/805/de)
+
 #### § 26 Tätigkeitsbereich <a id="art-26"></a>
 
-<sup>1</sup> Der Tätigkeitsbereich der Apothekerinnen und Apotheker, die eine öffentliche Apotheke oder eine Spitalapotheke leiten, richtet sich nach § 14 der Verordnung über die universitären Medizinalberufe.
+<sup>1</sup> Der Tätigkeitsbereich der Apothekerinnen und Apotheker, die eine öffentliche Apotheke oder eine Spitalapotheke leiten, richtet sich nach § 14 der Medizinalberufeverordnung[^art_26-1].
+
+[^art_26-1]: SRL Nr. [805](https://srl.lu.ch/data/805/de)
 
 #### § 27 Versandhandel <a id="art-27"></a>
 
@@ -236,7 +239,7 @@ beschliesst:
 
 <sup>2</sup> Die Bewilligungsvoraussetzungen richten sich nach der Heilmittelgesetzgebung des Bundes.
 
-### 3.3 Privatapotheken
+### 3.3 Privatapotheken von universitären Medizinalpersonen
 
 #### § 28 Betriebsbewilligung <a id="art-28"></a>
 
@@ -272,11 +275,18 @@ beschliesst:
 
 <sup>3</sup> Es ist verboten, das Behandlungsverhältnis zu beenden, wenn der Patient oder die Patientin beziehungsweise der Tierhalter oder die Tierhalterin die Arzneimittel in einer öffentlichen Apotheke oder in einem anderen Detailhandelsgeschäft beziehen will.
 
-### 3.4 Privatapotheken von Therapeutinnen und Therapeuten der Komplementärmedizin
+### 3.4 Privatapotheken von Naturheilpraktikerinnen und -praktikern
 
 #### § 32 <a id="art-32"></a>
 
-<sup>1</sup> Die Einzelheiten für Privatapotheken von Therapeutinnen und Therapeuten der Komplementärmedizin richten sich nach der Verordnung über die Ausübung der Akupunktur und anderer Methoden der Komplementärmedizin.
+<sup>1</sup> Die Dienststelle Gesundheit und Sport beziehungsweise der Veterinärdienst erteilt Naturheilpraktikerinnen und -praktikern die Betriebsbewilligung für eine Privatapotheke, wenn
+
+- a. der Gesuchsteller oder die Gesuchstellerin über die kantonale Berufsausübungsbewilligung als Naturheilpraktiker oder -praktikerin für eine Fachrichtung besitzt, welche die Abgabe komplementärmedizinischer Arzneimittel beinhaltet, und
+- b. die fachgerechte Lagerung, Überwachung und Abgabe der komplementärmedizinischen Arzneimittel gewährleistet ist.
+
+<sup>2</sup> Die Bewilligung berechtigt dazu, die durch die Swissmedic bezeichneten nicht verschreibungspflichtigen komplementärmedizinischen Arzneimittel selbständig abzugeben.
+
+<sup>3</sup> Den Bewilligungsinhaberinnen und ‑inhabern ist die Abgabe lediglich für den eigenen Praxisbedarf gestattet. Die Abgabe hat unter der Aufsicht des Bewilligungsinhabers oder der Bewilligungsinhaberin zu erfolgen. Der Handverkauf und die Belieferung von Wiederverkäuferinnen und ‑verkäufern sind verboten. Die Abgabe verschreibungspflichtiger Arzneimittel (Abgabekategorien A und B) ist verboten.
 
 ### 3.5 Spitalapotheken und Apotheken in Heimen und anderen Institutionen
 
@@ -326,13 +336,17 @@ beschliesst:
 
 <sup>1</sup> Der verantwortliche Leiter oder die verantwortliche Leiterin einer Drogerie muss in der Regel während der Öffnungszeiten des Betriebs anwesend sein.
 
-<sup>2</sup> Bei Abwesenheit muss er oder sie sich durch eine qualifizierte Stellvertretung gemäss § 20 der Verordnung über die anderen bewilligungspflichtigen Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten vertreten lassen.
+<sup>2</sup> Bei Abwesenheit muss er oder sie sich durch eine qualifizierte Stellvertretung gemäss § 20 der Gesundheitsberufeverordnung[^art_38-1] vertreten lassen.
 
 <sup>3</sup> Das Gesundheits- und Sozialdepartement kann darüber Weisungen erlassen.
 
+[^art_38-1]: SRL Nr. [806](https://srl.lu.ch/data/806/de)
+
 #### § 39 Tätigkeitsbereich <a id="art-39"></a>
 
-<sup>1</sup> Der Tätigkeitsbereich der Drogistinnen und Drogisten, die eine Drogerie leiten, richtet sich nach § 19 der Verordnung über die anderen bewilligungspflichtige Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten.
+<sup>1</sup> Der Tätigkeitsbereich der Drogistinnen und Drogisten, die eine Drogerie leiten, richtet sich nach § 19 der Gesundheitsberufeverordnung[^art_39-1].
+
+[^art_39-1]: SRL Nr. [806](https://srl.lu.ch/data/806/de)
 
 #### § 40 Abgabe aller nicht verschreibungspflichtigen Arzneimittel <a id="art-40"></a>
 
@@ -368,3 +382,17 @@ G 2009 113
 | 18.01.2011 | 01.02.2011 | § 2 Abs. 1 | geändert | G 2011 34 |
 | 22.10.2013 | 28.10.2013 | § 4 Abs. 4 | eingefügt | G 2013 566 |
 | 23.02.2016 | 01.04.2016 | § 12 Abs. 1 | geändert | G 2016 12 |
+| 05.01.2021 | 01.01.2021 | § 9 Abs. 1, a. | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 9 Abs. 1, b. | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 9 Abs. 1, c. | aufgehoben | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 25 Abs. 2 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 26 Abs. 1 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | Titel 3.3 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | Titel 3.4 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 32 Abs. 1 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 32 Abs. 1, a. | eingefügt | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 32 Abs. 1, b. | eingefügt | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 32 Abs. 2 | eingefügt | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 32 Abs. 3 | eingefügt | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 38 Abs. 2 | geändert | G 2021-005 |
+| 05.01.2021 | 01.01.2021 | § 39 Abs. 1 | geändert | G 2021-005 |
