@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 122](https://img.shields.io/badge/Erlasse-122-A3261F)
+![Erlasse: 123](https://img.shields.io/badge/Erlasse-123-A3261F)
 
 ## Erlasse
 
@@ -59,6 +59,7 @@
 | [0.946.293.492](0.946.293.492%20Handelsabkommen%20mit%20der%20Franz%C3%B6sischen%20Republik%20%281967%29.md) | Handelsabkommen vom 28. November 1967 zwischen der Schweizerischen Eidgenossenschaft und der Französischen Republik |  | 1968-01-01 | 1968-01-01 ([AS 1967 1665](https://fedlex.data.admin.ch/eli/oc/1967/1665_1713_1707)) |
 | [0.946.293.492.1](0.946.293.492.1%20Franz%C3%B6sisch-schweizerisches%20Protokoll%20betreffend%20die%20Verwaltung%20des%20f%C3%BCr%20die%20Belieferung%E2%80%A6%20%281965%29.md) | Französisch-schweizerisches Protokoll vom 11. Juni 1965 betreffend die Verwaltung des für die Belieferung der schweizerischen Privatkundschaft mit französischen Weinen bestimmten Kontingentes |  | 1965-10-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [0.946.293.601](0.946.293.601%20Abkommen%20%C3%BCber%20Handel%20und%20wirtschaftliche%20Zusammenarbeit%20mit%20Georgien%20%281999%29.md) | Abkommen vom 11. März 1999 über Handel und wirtschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und Georgien |  | 2001-01-01 | 2001-01-01 ([AS 2005 2681](https://fedlex.data.admin.ch/eli/oc/2005/461)) |
+| [0.946.293.671.1](0.946.293.671.1%20Zusatzabkommen%20zwischen%20der%20Schweizerischen%20Eidgenossenschaft%2C%20dem%20Vereinigten%20K%C3%B6nigreich%E2%80%A6%20%282019%29.md) | Zusatzabkommen vom 11. Februar 2019 zwischen der Schweizerischen Eidgenossenschaft, dem Vereinigten Königreich von Grossbritannien und Nordirland und dem Fürstentum Liechtenstein über die Einbeziehung des Fürstentums Liechtenstein in gewisse Bestimmungen des Handelsabkommens zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland (mit Anhang) |  | 2021-01-01 | 2021-01-01 ([AS 2020 6603](https://fedlex.data.admin.ch/eli/oc/2020/1070)) |
 | [0.946.293.721](0.946.293.721%20Provisorische%20Handels%C3%BCbereinkunft%20mit%20Griechenland%20%28mit%20Zusatzprotokoll%29.md) | Provisorische Handelsübereinkunft vom 29. November 1926 zwischen der Schweiz und Griechenland (mit Zusatzprotokoll) |  | 1926-11-30 | 1960-01-01 ([AS 1961 15](https://fedlex.data.admin.ch/eli/oc/1961/15_15_15)) |
 | [0.946.293.721.1](0.946.293.721.1%20Notenwechsel%20mit%20Griechenland%20zur%20Provisorischen%20Handels%C3%BCbereinkunft%20%281947%29.md) | Notenwechsel vom 1. April 1947 zwischen der Schweiz und Griechenland zur Provisorischen Handelsübereinkunft vom 29. November 1926 |  | 1947-04-01 | 1947-04-01 ([AS 63 367](https://fedlex.data.admin.ch/eli/oc/63/367_371_374)) |
 | [0.946.293.761](0.946.293.761%20Handelsabkommen%20mit%20der%20Republik%20Guatemala%20%281955%29.md) | Handelsabkommen vom 1. April 1955 zwischen der Schweizerischen Eidgenossenschaft und der Republik Guatemala |  | 1955-04-11 | 1955-04-11 ([AS 1955 393](https://fedlex.data.admin.ch/eli/oc/1955/393_407_415)) |
