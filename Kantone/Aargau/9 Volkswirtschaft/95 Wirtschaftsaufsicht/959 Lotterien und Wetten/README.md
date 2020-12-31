@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [959.021](959.021%20Zusatzvereinbarung%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Aufsicht%20sowie%20die%20Bewilligung%E2%80%A6%20%28IVLW%29.md) | Zusatzvereinbarung zur Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal und gesamtschweizerisch durchgeführten Lotterien und Wetten vom 7.1.2005 | IVLW | 2019-02-01 | 2019-02-01 |
 | [959.100](959.100%20Gesetz%20%C3%BCber%20Lotterien%20und%20Gl%C3%BCcksspiele.md) | Gesetz über Lotterien und Glücksspiele |  | 2002-07-01 | 2018-01-01 |
 | [959.111](959.111%20Verordnung%20%C3%BCber%20Lotterien%20und%20gewerbsm%C3%A4ssige%20Wetten%20%28Lotterieverordnung%29.md) | Verordnung über Lotterien und gewerbsmässige Wetten | Lotterieverordnung | 2005-09-01 | 2018-01-01 |
+| [959.300](959.300%20Geldspielgesetz%20des%20Kantons%20Aargau%20%28GSG%29.md) | Geldspielgesetz des Kantons Aargau | GSG | 2021-01-01 | 2021-01-01 ([AG 2020/15-07](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1476/pdf_file)) |
