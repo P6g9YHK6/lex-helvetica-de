@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV F/1"
 title: "Gesetz über die Förderung des kulturellen Lebens"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-F.1"
-version_date: "2009-01-01"
+version_date: "2021-01-01"
 type: "Gesetz"
 adopted: "1972-05-07"
 in_force_since: "1973-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Gesetz über die Förderung des kulturellen Lebens
 
-Vom 07.05.1972 (Stand 01.01.2009)
+Vom 07.05.1972 (Stand 01.01.2021)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1972)
 
@@ -28,9 +28,7 @@ Vom 07.05.1972 (Stand 01.01.2009)
 - b. die dem Kanton zustehenden Erträge von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten nach Massgabe des betreffenden Verteilschlüssels;
 - c. freiwillige Beiträge, Schenkungen und Vermächtnisse.
 
-## Art. 3 <a id="art-3"></a>
-
-<sup>1</sup> Mittel, die in einem Jahr nicht verwendet werden, sind in einen eigenen Fonds zu legen.
+## Art. 3 … <a id="art-3"></a>
 
 ## Art. 4 <a id="art-4"></a>
 
@@ -46,21 +44,13 @@ Vom 07.05.1972 (Stand 01.01.2009)
 - h. Beiträge an bedeutende kulturelle Veranstaltungen;
 - i. Beiträge an Bestrebungen zur Pflege von Mundart und Brauchtum.
 
-## Art. 5 <a id="art-5"></a>
+## Art. 5–6 … <a id="art-5"></a> <a id="art-6"></a>
 
-<sup>1</sup> Wenn Bund, Kanton oder Gemeinden gesetzlich verpflichtet sind, eine kulturelle Aufgabe zu erfüllen, werden aufgrund dieses Gesetzes in der Regel keine Beiträge entrichtet.
+## Art. 6a <a id="art-6a"></a>
 
-## Art. 6 <a id="art-6"></a>
+<sup>1</sup> Der Regierungsrat ernennt eine Kulturkommission.
 
-<sup>1</sup> Über die Zuwendung dieser Mittel entscheidet unter Vorbehalt von Absatz 4 der Regierungsrat aufgrund von Anträgen einer aus Kreisen des kulturellen Lebens zusammengesetzten mindestens fünfgliedrigen Kommission; diese wird auf Vorschlag des zuständigen Departements vom Regierungsrat gewählt.
-
-<sup>2</sup> Die Kommission prüft die eingegangenen Gesuche und kann auch weitere Unterlagen einfordern. Ebenso kann sie von sich aus Anträge im Sinne von Artikel 4 stellen.
-
-<sup>3</sup> Die Kommission soll sich auch um eine freiwillige Koordination in den kulturellen Bestrebungen und Veranstaltungen bemühen.
-
-<sup>4</sup> Der Regierungsrat kann seine Entscheidkompetenzen ganz oder teilweise an die Kommission delegieren. Gegen entsprechende Kommissionsentscheide kann binnen 30 Tagen beim Regierungsrat Beschwerde erhoben werden.
-
-<sup>5</sup> Die Entscheide des Regierungsrates gemäss den Absätzen 1 und 4 sind endgültig; vorbehalten bleiben Entscheide betreffend die Rückforderung gewährter Zuwendungen.
+<sup>2</sup> Sie besteht aus mindestens fünf Mitgliedern aus dem Kreis des kulturellen Lebens.
 
 ## Art. 7 <a id="art-7"></a>
 
@@ -83,3 +73,7 @@ N 36 2674
 | 07.05.2006 | 07.05.2006 | Art. 2 Abs. 1, b. | geändert | SBE X/1 41 |
 | 07.05.2006 | 07.05.2006 | Art. 6 | totalrevidiert | SBE X/1 41 |
 | 04.05.2008 | 01.01.2009 | Art. 6 Abs. 5 | eingefügt | SBE X/7 516 |
+| 23.09.2020 | 01.01.2021 | Art. 3 | aufgehoben | SBE 2020 43 |
+| 23.09.2020 | 01.01.2021 | Art. 5 | aufgehoben | SBE 2020 43 |
+| 23.09.2020 | 01.01.2021 | Art. 6 | aufgehoben | SBE 2020 43 |
+| 23.09.2020 | 01.01.2021 | Art. 6a | eingefügt | SBE 2020 43 |
