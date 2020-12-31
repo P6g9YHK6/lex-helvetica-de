@@ -14,4 +14,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [220](220%20Bundesgesetz%20betreffend%20die%20Erg%C3%A4nzung%20des%20Schweizerischen%E2%80%A6%20%28F%C3%BCnfter%20Teil%20-%20Obligationenrecht%2C%20OR%29.md) | Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) | OR | 1912-01-01 | 2020-04-01 ([AS 2020 957](https://fedlex.data.admin.ch/eli/oc/2020/178)) |
+| [220](220%20Bundesgesetz%20betreffend%20die%20Erg%C3%A4nzung%20des%20Schweizerischen%E2%80%A6%20%28F%C3%BCnfter%20Teil%20-%20Obligationenrecht%2C%20OR%29.md) | Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) | OR | 1912-01-01 | 2021-01-01 ([AS 2020 957](https://fedlex.data.admin.ch/eli/oc/2020/178)) |
