@@ -3,7 +3,7 @@ canton: "BL"
 nr: "640"
 title: "Bildungsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/640"
-version_date: "2020-12-01"
+version_date: "2021-01-01"
 type: "Gesetz"
 adopted: "2002-06-06"
 in_force_since: "2005-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Bildungsgesetz
 
-Vom 06.06.2002 (Stand 01.12.2020)
+Vom 06.06.2002 (Stand 01.01.2021)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -398,6 +398,8 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 - c. das Anforderungsniveau P, welches den Eintritt in das Gymnasium ermöglicht.
 
 <sup>1<sup>bis</sup></sup> Vorbehalten bleiben vertragliche Regelungen mit anderen Kantonen über die Führung einzelner Anforderungsniveaus der Sekundarschule.
+
+<sup>1<sup>ter</sup></sup> Der Unterricht in den Anforderungsniveaus A, E und P erfolgt in den Promotionsfächern grundsätzlich in getrennten Leistungszügen. Davon ausgenommen ist das Promotionsfach Sport. Weitere Ausnahmen sind bei der Bildung der Wahlpflichtkurse möglich, wenn der Unterricht gemäss den niveaudifferenzierten Anforderungen des Stufenlehrplans gewährleistet ist.
 
 <sup>2</sup> Die Schülerinnen und Schüler erhalten am Ende der Sekundarschule ein Abschlusszertifikat, welches über die erreichten Leistungen in den einzelnen Anforderungsniveaus Auskunft gibt. Das Nähere regelt die Verordnung.
 
@@ -1575,4 +1577,4 @@ GS 34.0637
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/8567)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/8602)
