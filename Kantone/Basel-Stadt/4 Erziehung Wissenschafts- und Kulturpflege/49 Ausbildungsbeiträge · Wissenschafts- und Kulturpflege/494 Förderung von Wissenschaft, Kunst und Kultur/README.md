@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [494.100](494.100%20Vertrag%20zwischen%20den%20Kantonen%20Basel-Landschaft%20und%20Basel-Stadt%20%C3%BCber%20die%20Abgeltung%E2%80%A6%20%28Kulturvertrag%29.md) | Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die Abgeltung kultureller Zentrumsleistungen | Kulturvertrag | 1997-01-01 | 1997-01-01 |
-| [494.300](494.300%20Kulturf%C3%B6rdergesetz.md) | Kulturfördergesetz |  | 2010-01-01 | 2014-01-26 |
+| [494.300](494.300%20Kulturf%C3%B6rdergesetz.md) | Kulturfördergesetz |  | 2010-01-01 | 2021-01-01 ([BS RS-BS10-0000000026](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/800/pdf_file)) |
 | [494.350](494.350%20Verordnung%20f%C3%BCr%20die%20Verleihung%20des%20Kulturpreises%20des%20Kantons%20Basel-Stadt.md) | Verordnung für die Verleihung des Kulturpreises des Kantons Basel-Stadt |  | 2010-07-01 | 2018-04-19 ([BS 2018-038](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/518/pdf_file)) |
 | [494.400](494.400%20Ordnung%20f%C3%BCr%20den%20Preis%20der%20Universit%C3%A4t%20Basel%20%5B1%5D%20%28Amerbach-Preis%29.md) | Ordnung für den Preis der Universität Basel [1] | Amerbach-Preis | 1961-04-01 | 1961-04-01 |
 | [494.500](494.500%20Ordnung%20f%C3%BCr%20die%20Verleihung%20des%20Wissenschaftspreises%20der%20Stadt%20Basel.md) | Ordnung für die Verleihung des Wissenschaftspreises der Stadt Basel |  | 1998-09-20 | 2007-05-27 |
