@@ -4,7 +4,7 @@ nr: "VII A/2/3"
 title: "Verordnung zum Einführungsgesetz zum Geoinformationsgesetz"
 short: "Kantonale Geoinformationsverordnung, kGeoIV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-A.2.3"
-version_date: "2018-06-01"
+version_date: "2021-01-01"
 type: "Verordnung"
 adopted: "2012-08-21"
 in_force_since: "2012-09-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonale Geoinformationsverordnung, kGeoIV)
 
-Vom 21.08.2012 (Stand 01.06.2018)
+Vom 21.08.2012 (Stand 01.01.2021)
 
 Der Regierungsrat,
 
@@ -425,7 +425,7 @@ SBE XII/5
 
 ## Anhänge
 
-- [Anhang 1: Geobasisdaten des Bundesrechts in Zuständigkeit des Kantons](https://gesetze.gl.ch/api/annex_document_dictionaries/159)
-- [Anhang 2: Geobasisdaten des kantonalen Rechts und andere Geodaten des Kantons](https://gesetze.gl.ch/api/annex_document_dictionaries/160)
-- [Anhang 3: Geobasisdaten des kommunalen Rechts und andere Geodaten der Gemeinden](https://gesetze.gl.ch/api/annex_document_dictionaries/161)
-- [Anhang 4: Massgebende Entscheide für den Eintrag im ÖREB-Kataster](https://gesetze.gl.ch/api/annex_document_dictionaries/185)
+- [Anhang 1: Geobasisdaten des Bundesrechts in Zuständigkeit des Kantons](https://gesetze.gl.ch/api/annex_document_dictionaries/284)
+- [Anhang 2: Geobasisdaten des kantonalen Rechts und andere Geodaten des Kantons](https://gesetze.gl.ch/api/annex_document_dictionaries/285)
+- [Anhang 3: Geobasisdaten des kommunalen Rechts und andere Geodaten der Gemeinden](https://gesetze.gl.ch/api/annex_document_dictionaries/286)
+- [Anhang 4: Massgebende Entscheide für den Eintrag im ÖREB-Kataster](https://gesetze.gl.ch/api/annex_document_dictionaries/287)
