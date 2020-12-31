@@ -4,7 +4,7 @@ nr: "892a"
 title: "Sozialhilfeverordnung"
 short: "SHV"
 link: "https://srl.lu.ch/app/de/texts_of_law/892a"
-version_date: "2020-03-01"
+version_date: "2021-01-01"
 type: "Verordnung"
 adopted: "2015-11-24"
 in_force_since: "2005-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (SHV)
 
-vom 24.11.2015 (Stand 01.03.2020)
+vom 24.11.2015 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -156,7 +156,7 @@ beschliesst:
 
 <sup>1</sup> In Abweichung von den Skos-Richtlinien kann bei einer Verletzung von gesetzlichen Pflichten oder bei Nichtbefolgen von Auflagen und Weisungen der Grundbedarf für den Lebensunterhalt sanktionsweise um 5 bis höchstens 35 Prozent gekürzt werden. Kürzungen von 20 Prozent und mehr sind auf maximal 9 Monate zu befristen. Zusätzlich können der Einkommensfreibetrag und die Integrationszulage gekürzt oder gestrichen werden. Die Situation von mitbetroffenen Personen in einer Unterstützungseinheit ist angemessen zu berücksichtigen.
 
-<sup>2</sup> Der Sozialdienst hat vor Ablauf der festgesetzten Frist gemäss Absatz 1 zu prüfen, ob die Voraussetzungen für eine Kürzung oder Streichung weiterhin gegeben sind. Trifft dies zu, kann erneut eine Massnahme nach Absatz 1 getroffen werden.
+<sup>2</sup> Der Sozialdienst hat vor Ablauf der festgesetzten Frist gemäss Absatz 1 zu prüfen, ob die Voraussetzungen für eine Kürzung oder Streichung weiterhin gegeben sind. Trifft dies zu, kann erneut eine Massnahme nach Absatz 1 getroffen werden. Werden die Auflagen und Weisungen inzwischen befolgt, werden die Kürzungen und Streichungen aufgehoben, abweichend von den Skos-Richtlinien jedoch erst nach Ablauf der festgesetzten Frist gemäss Absatz 1. Vorbehalten bleibt § 5 des Sozialhilfegesetzes.
 
 <sup>3</sup> Die ganze oder teilweise Einstellung der wirtschaftlichen Sozialhilfe ist insbesondere möglich, wenn sich eine hilfebedürftige Person weigert, eine zumutbare und konkret zur Verfügung stehende Arbeit anzunehmen oder einen ihr zustehenden, bezifferbaren und durchsetzbaren Rechtsanspruch auf Ersatzeinkommen geltend zu machen. Die wirtschaftliche Sozialhilfe kann eingestellt werden, wenn die Hilfebedürftigkeit nicht mehr nachgewiesen ist.
 
@@ -388,3 +388,4 @@ G 2015 273
 | 11.02.2020 | 01.03.2020 | § 32 Abs. 1, c. | geändert | G 2020-009 |
 | 11.02.2020 | 01.03.2020 | § 32 Abs. 1, d. | geändert | G 2020-009 |
 | 11.02.2020 | 01.03.2020 | § 32 Abs. 1, e. | geändert | G 2020-009 |
+| 24.11.2020 | 01.01.2021 | § 14 Abs. 2 | geändert | G 2020-091 |
