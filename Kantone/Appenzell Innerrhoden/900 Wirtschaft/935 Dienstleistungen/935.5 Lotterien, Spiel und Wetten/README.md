@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [935.540](935.540%20Gesamtschweizerisches%20Geldspielkonkordat%20%28GSK%29.md) | Gesamtschweizerisches Geldspielkonkordat | GSK | 2021-01-01 | 2021-01-01 |
 | [935.541](935.541%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Gesamtschweizerischen%20Geldspielkonkordat%20%28GSK%29.md) | Grossratsbeschluss über den Beitritt zum Gesamtschweizerischen Geldspielkonkordat vom 20. Mai 2019 | GSK | 2021-01-01 | 2021-01-01 |
 | [935.545](935.545%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Geldspielen%20%28IKV%202020%29.md) | Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen | IKV 2020 | 2021-01-01 | 2021-01-01 |
+| [935.546](935.546%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20betreffend%20die%20gemeinsame%E2%80%A6.md) | Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen vom 20. Mai 2019 |  | 2021-01-01 | 2021-01-01 |
