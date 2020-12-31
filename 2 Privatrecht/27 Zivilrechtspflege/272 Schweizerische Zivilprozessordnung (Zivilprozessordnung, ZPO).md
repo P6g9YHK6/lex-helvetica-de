@@ -3,28 +3,28 @@ sr: "272"
 title: "Schweizerische Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)"
 short: "ZPO"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20200701/de"
-version_date: "2020-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20210101/de"
+version_date: "2021-01-01"
 type: "Bundesgesetz"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
 # Schweizerische Zivilprozessordnung
 
-## (Zivilprozessordnung, ZPO)
+(Zivilprozessordnung, ZPO)
 
-vom 19. Dezember 2008 (Stand am 1. Juli 2020)
+vom 19. Dezember 2008 (Stand am 1. Januar 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf Artikel 122 Absatz 1 der Bundesverfassung[^zivilprozessordnung_zpo-1], nach Einsicht in die Botschaft des Bundesrates vom 28. Juni 2006[^zivilprozessordnung_zpo-2],
+gestützt auf Artikel 122 Absatz 1 der Bundesverfassung[^preamble-1], nach Einsicht in die Botschaft des Bundesrates vom 28. Juni 2006[^preamble-2],
 
 beschliesst:
 
-[^zivilprozessordnung_zpo-1]: SR 101 
-[^zivilprozessordnung_zpo-2]: BBl 2006 7221 
+[^preamble-1]: [SR **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)
 
 ## 1. Teil: Allgemeine Bestimmungen
 
@@ -43,7 +43,7 @@ Dieses Gesetz regelt das Verfahren vor den kantonalen Instanzen für:
 
 Bestimmungen des Staatsvertragsrechts und die Bestimmungen des Bundesgesetzes vom 18. Dezember 1987[^art_2-1] über das Internationale Privatrecht (IPRG) bleiben vorbehalten.
 
-[^art_2-1]: SR 291 
+[^art_2-1]: [SR **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)
 
 #### Art. 3 Organisation der Gerichte und der Schlichtungsbehörden <a id="art-3"></a>
 
@@ -69,23 +69,23 @@ Die Organisation der Gerichte und der Schlichtungsbehörden ist Sache der Kanton
 - d. Streitigkeiten nach dem Bundesgesetz vom 19. Dezember 1986[^art_5-1] gegen den unlauteren Wettbewerb, sofern der Streitwert mehr als 30 000 Franken beträgt oder sofern der Bund sein Klagerecht ausübt;
 - e. Streitigkeiten nach dem Kernenergiehaftpflichtgesetz vom 18. März 1983[^art_5-2];
 - f. Klagen gegen den Bund;
-- g. die Einsetzung eines Sonderprüfers nach Artikel 697b des Obligationenrechts (OR)[^art_5-3];
+- g. die Einsetzung eines Sonderprüfers nach Artikel 697*b* des Obligationenrechts (OR)[^art_5-3];
 - h.[^art_5-4] Streitigkeiten nach dem Kollektivanlagengesetz vom 23. Juni 2006[^art_5-5], nach dem Finanzmarktinfrastrukturgesetz vom 19. Juni 2015[^art_5-6] und nach dem Finanzinstitutsgesetz vom 15. Juni 2018[^art_5-7];
 - i.[^art_5-8] Streitigkeiten nach dem Wappenschutzgesetz vom 21. Juni 2013[^art_5-9], dem Bundesgesetz vom 25. März 1954[^art_5-10] betreffend den Schutz des Zeichens und des Namens des Roten Kreuzes und dem Bundesgesetz vom 15. Dezember 1961[^art_5-11] zum Schutz von Namen und Zeichen der Organisation der Vereinten Nationen und anderer zwischenstaatlicher Organisationen.
 
 <sup>2</sup> Diese Instanz ist auch für die Anordnung vorsorglicher Massnahmen vor Eintritt der Rechtshängigkeit einer Klage zuständig.
 
-[^art_5-1]: SR 241 
-[^art_5-2]: SR 732.44 
-[^art_5-3]: SR 220 
-[^art_5-4]: Fassung gemäss Anhang Ziff. II 4 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901). 
-[^art_5-5]: SR 951.31 
-[^art_5-6]: SR 958.1 
-[^art_5-7]: SR 954.1 
-[^art_5-8]: Eingefügt durch Anhang 3 Ziff. II 3 des Wappenschutzgesetzes vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3679; BBl 2009 8533). 
-[^art_5-9]: SR 232.21 
-[^art_5-10]: SR 232.22 
-[^art_5-11]: SR 232.23 
+[^art_5-1]: [SR **241**](https://fedlex.data.admin.ch/eli/cc/1988/223_223_223)
+[^art_5-2]: [SR **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43)
+[^art_5-3]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_5-4]: Fassung gemäss Anhang Ziff. II 4 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 ([AS **2018** 5247](https://fedlex.data.admin.ch/eli/oc/2018/801), [**2019** 4631](https://fedlex.data.admin.ch/eli/oc/2019/762); [BBl **2015** 8901](https://fedlex.data.admin.ch/eli/fga/2015/2141)).
+[^art_5-5]: [SR **951.31**](https://fedlex.data.admin.ch/eli/cc/2006/822)
+[^art_5-6]: [SR **958.1**](https://fedlex.data.admin.ch/eli/cc/2015/853)
+[^art_5-7]: [SR **954.1**](https://fedlex.data.admin.ch/eli/cc/2018/801)
+[^art_5-8]: Eingefügt durch Anhang 3 Ziff. II 3 des Wappenschutzgesetzes vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 ([AS **2015** 3679](https://fedlex.data.admin.ch/eli/oc/2015/613); [BBl **2009** 8533](https://fedlex.data.admin.ch/eli/fga/2009/1471)).
+[^art_5-9]: [SR **232.21**](https://fedlex.data.admin.ch/eli/cc/2015/613)
+[^art_5-10]: [SR **232.22**](https://fedlex.data.admin.ch/eli/cc/1954/1297_1327_1355)
+[^art_5-11]: [SR **232.23**](https://fedlex.data.admin.ch/eli/cc/1962/455_461_475)
 
 ##### Art. 6 Handelsgericht <a id="art-6"></a>
 
@@ -106,13 +106,11 @@ Die Organisation der Gerichte und der Schlichtungsbehörden ist Sache der Kanton
 
 <sup>5</sup> Das Handelsgericht ist auch für die Anordnung vorsorglicher Massnahmen vor Eintritt der Rechtshängigkeit einer Klage zuständig.
 
-##### Art. 7 <a id="art-7"></a>
-
-Gericht bei Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung
+##### Art. 7 Gericht bei Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung <a id="art-7"></a>
 
 Die Kantone können ein Gericht bezeichnen, welches als einzige kantonale Instanz für Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz vom 18. März 1994[^art_7-1] über die Krankenversicherung zuständig ist.
 
-[^art_7-1]: SR 832.10 
+[^art_7-1]: [SR **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
 
 ##### Art. 8 Direkte Klage beim oberen Gericht <a id="art-8"></a>
 
@@ -141,7 +139,7 @@ Die Kantone können ein Gericht bezeichnen, welches als einzige kantonale Instan
 
 <sup>2</sup> Der Wohnsitz bestimmt sich nach dem Zivilgesetzbuch (ZGB)[^art_10-1]. Artikel 24 ZGB ist nicht anwendbar.
 
-[^art_10-1]: SR 210 
+[^art_10-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 
 ###### Art. 11 Aufenthaltsort <a id="art-11"></a>
 
@@ -157,8 +155,9 @@ Für Klagen aus dem Betrieb einer geschäftlichen oder beruflichen Niederlassung
 
 ###### Art. 13 Vorsorgliche Massnahmen <a id="art-13"></a>
 
-Soweit das Gesetz nichts anderes bestimmt, ist für die Anordnung vorsorglicher Massnahmen zwingend zuständig das Gericht am Ort, an dem: a. die Zuständigkeit für die Hauptsache gegeben ist; oder
+Soweit das Gesetz nichts anderes bestimmt, ist für die Anordnung vorsorglicher Massnahmen zwingend zuständig das Gericht am Ort, an dem:
 
+- a. die Zuständigkeit für die Hauptsache gegeben ist; oder
 - b. die Massnahme vollstreckt werden soll.
 
 ###### Art. 14 Widerklage <a id="art-14"></a>
@@ -202,13 +201,13 @@ Für die folgenden Klagen und Begehren ist das Gericht am Wohnsitz oder Sitz ein
 - c. Klagen auf Namensschutz und auf Anfechtung einer Namensänderung;
 - d. Klagen und Begehren nach Artikel 15 des Bundesgesetzes vom 19. Juni 1992[^art_20-1] über den Datenschutz.
 
-[^art_20-1]: SR 235.1 
+[^art_20-1]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 ###### Art. 21 Todes- und Verschollenerklärung <a id="art-21"></a>
 
-Für Gesuche, die eine Todes- oder eine Verschollenerklärung betreffen (Art. 34–38 ZGB[^art_21-1], ist das Gericht am letzten bekannten Wohnsitz der verschwundenen Person zwingend zuständig.
+Für Gesuche, die eine Todes- oder eine Verschollenerklärung betreffen (Art. 34–38 ZGB[^art_21-1]), ist das Gericht am letzten bekannten Wohnsitz der verschwundenen Person zwingend zuständig.
 
-[^art_21-1]: SR 210 
+[^art_21-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 
 ###### Art. 22 Bereinigung des Zivilstandsregisters <a id="art-22"></a>
 
@@ -295,7 +294,7 @@ Für Klagen aus Miete und Pacht unbeweglicher Sachen ist das Gericht am Ort der 
 
 <sup>2</sup> Für Klagen einer stellensuchenden Person sowie einer Arbeitnehmerin oder eines Arbeitnehmers, die sich auf das Arbeitsvermittlungsgesetz vom 6. Oktober 1989[^art_34-1] stützen, ist zusätzlich das Gericht am Ort der Geschäftsniederlassung der vermittelnden oder verleihenden Person, mit welcher der Vertrag abgeschlossen wurde, zuständig.
 
-[^art_34-1]: SR 823.11 
+[^art_34-1]: [SR **823.11**](https://fedlex.data.admin.ch/eli/cc/1991/392_392_392)
 
 ###### Art. 35 Verzicht auf die gesetzlichen Gerichtsstände <a id="art-35"></a>
 
@@ -324,7 +323,7 @@ Für Schadenersatzklagen wegen ungerechtfertigter vorsorglicher Massnahmen ist d
 
 <sup>2</sup> Für Klagen gegen das nationale Versicherungsbüro (Art. 74 des Strassenverkehrsgesetzes vom 19. Dez. 1958[^art_38-1]; SVG) oder gegen den nationalen Garantiefonds (Art. 76 SVG) ist zusätzlich das Gericht am Ort einer Zweigniederlassung dieser Einrichtungen zuständig.
 
-[^art_38-1]: SR 741.01 
+[^art_38-1]: [SR **741.01**](https://fedlex.data.admin.ch/eli/cc/1959/679_705_685)
 
 ###### Art. 39 Adhäsionsklage <a id="art-39"></a>
 
@@ -332,23 +331,26 @@ Für die Beurteilung adhäsionsweise geltend gemachter Zivilansprüche bleibt di
 
 ##### 8. Abschnitt: Handelsrecht
 
-###### Art. 40 Gesellschaftsrecht <a id="art-40"></a>
+###### Art. 40 Gesellschaftsrecht und Handelsregister[^art_40-1] <a id="art-40"></a>
 
-Für Klagen aus gesellschaftsrechtlicher Verantwortlichkeit ist das Gericht am Wohnsitz oder Sitz der beklagten Partei oder am Sitz der Gesellschaft zuständig.
+<sup>1</sup> Für Klagen aus gesellschaftsrechtlicher Verantwortlichkeit ist das Gericht am Wohnsitz oder Sitz der beklagten Partei oder am Sitz der Gesellschaft zuständig.
+
+<sup>2</sup> Für die Wiedereintragung einer gelöschten Rechtseinheit ins Handelsregister ist das Gericht am letzten eingetragenen Sitz der gelöschten Rechtseinheit zwingend zuständig.[^art_40-2]
+
+[^art_40-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 17. März 2017 (Handelsregisterrecht), in Kraft seit 1. Jan. 2021 ([AS **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2015** 3617](https://fedlex.data.admin.ch/eli/fga/2015/956)).
+[^art_40-2]: Eingefügt durch Anhang Ziff. 2 des BG vom 17. März 2017 (Handelsregisterrecht), in Kraft seit 1. Jan. 2021 ([AS **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2015** 3617](https://fedlex.data.admin.ch/eli/fga/2015/956)).
 
 ###### Art. 41[^art_41-1] <a id="art-41"></a>
 
-[^art_41-1]: Aufgehoben durch Ziff. II 1 des BG vom 28. Sept. 2012, mit Wirkung seit 1. Mai 2013 (AS 2013 1103; BBl 2011 6873). 
+[^art_41-1]: Aufgehoben durch Ziff. II 1 des BG vom 28. Sept. 2012, mit Wirkung seit 1. Mai 2013 ([AS **2013** 1103](https://fedlex.data.admin.ch/eli/oc/2013/250); [BBl **2011** 6873](https://fedlex.data.admin.ch/eli/fga/2011/1111)).
 
 ###### Art. 42 Fusionen, Spaltungen, Umwandlungen und Vermögensübertragungen <a id="art-42"></a>
 
 Für Klagen, die sich auf das Fusionsgesetz vom 3. Oktober 2003[^art_42-1] stützen, ist das Gericht am Sitz eines beteiligten Rechtsträgers zuständig.
 
-[^art_42-1]: SR 221.301 
+[^art_42-1]: [SR **221.301**](https://fedlex.data.admin.ch/eli/cc/2004/320)
 
-###### Art. 43 <a id="art-43"></a>
-
-Kraftloserklärung von Wertpapieren und Versicherungspolicen; Zahlungsverbot
+###### Art. 43 Kraftloserklärung von Wertpapieren und Versicherungspolicen; Zahlungsverbot <a id="art-43"></a>
 
 <sup>1</sup> Für die Kraftloserklärung von Beteiligungspapieren ist das Gericht am Sitz der Gesellschaft zwingend zuständig.
 
@@ -362,7 +364,7 @@ Kraftloserklärung von Wertpapieren und Versicherungspolicen; Zahlungsverbot
 
 Die örtliche Zuständigkeit für die Ermächtigung zur Einberufung der Gläubigerversammlung richtet sich nach Artikel 1165 OR[^art_44-1].
 
-[^art_44-1]: SR 220 
+[^art_44-1]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
 ###### Art. 45 Kollektivanlagen <a id="art-45"></a>
 
@@ -374,7 +376,7 @@ Für Klagen der Anlegerinnen und Anleger sowie der Vertretung der Anlegergemeins
 
 Für Klagen nach dem Bundesgesetz vom 11. April 1889[^art_46-1] über Schuldbetreibung und Konkurs (SchKG) bestimmt sich die örtliche Zuständigkeit nach diesem Kapitel, soweit das SchKG keinen Gerichtsstand vorsieht.
 
-[^art_46-1]: SR 281.1 
+[^art_46-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 
 #### 3. Kapitel: Ausstand
 
@@ -397,7 +399,7 @@ Für Klagen nach dem Bundesgesetz vom 11. April 1889[^art_46-1] über Schuldbetr
 - d. bei der Anordnung vorsorglicher Massnahmen;
 - e. beim Eheschutzverfahren.
 
-[^art_47-1]: SR 281.1 
+[^art_47-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 
 ##### Art. 48 Mitteilungspflicht <a id="art-48"></a>
 
@@ -502,9 +504,7 @@ Haben die Parteien über eine schiedsfähige Streitsache eine Schiedsvereinbarun
 
 <sup>2</sup> Der Eingang dieser Eingaben wird den Parteien bestätigt.
 
-#### Art. 63 <a id="art-63"></a>
-
-Rechtshängigkeit bei fehlender Zuständigkeit und falscher Verfahrensart
+#### Art. 63 Rechtshängigkeit bei fehlender Zuständigkeit und falscher Verfahrensart <a id="art-63"></a>
 
 <sup>1</sup> Wird eine Eingabe, die mangels Zuständigkeit zurückgezogen oder auf die nicht eingetreten wurde, innert eines Monates seit dem Rückzug oder dem Nichteintretensentscheid bei der zuständigen Schlichtungsbehörde oder beim zuständigen Gericht neu eingereicht, so gilt als Zeitpunkt der Rechtshängigkeit das Datum der ersten Einreichung.
 
@@ -512,12 +512,13 @@ Rechtshängigkeit bei fehlender Zuständigkeit und falscher Verfahrensart
 
 <sup>3</sup> Vorbehalten bleiben die besonderen gesetzlichen Klagefristen nach dem SchKG[^art_63-1].
 
-[^art_63-1]: SR 281.1 
+[^art_63-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 
 #### Art. 64 Wirkungen der Rechtshängigkeit <a id="art-64"></a>
 
-<sup>1</sup> Die Rechtshängigkeit hat insbesondere folgende Wirkungen: a. der Streitgegenstand kann zwischen den gleichen Parteien nicht anderweitig rechtshängig gemacht werden;
+<sup>1</sup> Die Rechtshängigkeit hat insbesondere folgende Wirkungen:
 
+- a. der Streitgegenstand kann zwischen den gleichen Parteien nicht anderweitig rechtshängig gemacht werden;
 - b. die örtliche Zuständigkeit bleibt erhalten.
 
 <sup>2</sup> Für die Wahrung einer gesetzlichen Frist des Privatrechts, die auf den Zeitpunkt der Klage, der Klageanhebung oder auf einen anderen verfahrenseinleitenden Schritt abstellt, ist die Rechtshängigkeit nach diesem Gesetz massgebend.
@@ -562,8 +563,8 @@ Parteifähig ist, wer rechtsfähig ist oder von Bundesrechts wegen als Partei au
 
 <sup>4</sup> Das Gericht kann das persönliche Erscheinen einer vertretenen Partei anordnen.
 
-[^art_68-1]: SR 935.61 
-[^art_68-2]: SR 281.1 
+[^art_68-1]: [SR **935.61**](https://fedlex.data.admin.ch/eli/cc/2002/153)
+[^art_68-2]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 
 ##### Art. 69 Unvermögen der Partei <a id="art-69"></a>
 
@@ -571,7 +572,7 @@ Parteifähig ist, wer rechtsfähig ist oder von Bundesrechts wegen als Partei au
 
 <sup>2</sup> Das Gericht benachrichtigt die Erwachsenen- und Kindesschutzbehörde, wenn es Schutzmassnahmen für geboten hält.[^art_69-1]
 
-[^art_69-1]: Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001). 
+[^art_69-1]: Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 #### 3. Kapitel: Streitgenossenschaft
 
@@ -844,7 +845,7 @@ Entscheide über die Leistung von Vorschüssen und Sicherheiten sind mit Beschwe
 
 <sup>3</sup> Über die Prozesskosten vorsorglicher Massnahmen kann zusammen mit der Hauptsache entschieden werden.
 
-<sup>4</sup> In einem Rückweisungsentscheid kann die obere Instanz die Verteilung der Pro-zesskosten des Rechtsmittelverfahrens der Vorinstanz überlassen.
+<sup>4</sup> In einem Rückweisungsentscheid kann die obere Instanz die Verteilung der Prozesskosten des Rechtsmittelverfahrens der Vorinstanz überlassen.
 
 ##### Art. 105 Festsetzung und Verteilung der Prozesskosten <a id="art-105"></a>
 
@@ -871,7 +872,11 @@ Entscheide über die Leistung von Vorschüssen und Sicherheiten sind mit Beschwe
 - e. wenn das Verfahren als gegenstandslos abgeschrieben wird und das Gesetz nichts anderes vorsieht;
 - f. wenn andere besondere Umstände vorliegen, die eine Verteilung nach dem Ausgang des Verfahrens als unbillig erscheinen lassen.
 
+<sup>1bis</sup> Das Gericht kann die Prozesskosten bei Abweisung gesellschaftsrechtlicher Klagen, die auf Leistung an die Gesellschaft lauten, nach Ermessen auf die Gesellschaft und die klagende Partei aufteilen.[^art_107-1]
+
 <sup>2</sup> Das Gericht kann Gerichtskosten, die weder eine Partei noch Dritte veranlasst haben, aus Billigkeitsgründen dem Kanton auferlegen.
+
+[^art_107-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 17. März 2017 (Handelsregisterrecht), in Kraft seit 1. Jan. 2021 ([AS **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2015** 3617](https://fedlex.data.admin.ch/eli/fga/2015/956)).
 
 ##### Art. 108 Unnötige Prozesskosten <a id="art-108"></a>
 
@@ -921,11 +926,11 @@ Der Kostenentscheid ist selbstständig nur mit Beschwerde anfechtbar.
 - e. nach dem Mitwirkungsgesetz vom 17. Dezember 1993[^art_113-4];
 - f. aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz vom 18. März 1994[^art_113-5] über die Krankenversicherung.
 
-[^art_113-1]: SR 151.1 
-[^art_113-2]: SR 151.3 
-[^art_113-3]: SR 823.11 
-[^art_113-4]: SR 822.14 
-[^art_113-5]: SR 832.10 
+[^art_113-1]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
+[^art_113-2]: [SR **151.3**](https://fedlex.data.admin.ch/eli/cc/2003/667)
+[^art_113-3]: [SR **823.11**](https://fedlex.data.admin.ch/eli/cc/1991/392_392_392)
+[^art_113-4]: [SR **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
+[^art_113-5]: [SR **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
 
 ##### Art. 114 Entscheidverfahren <a id="art-114"></a>
 
@@ -936,24 +941,24 @@ Im Entscheidverfahren werden keine Gerichtskosten gesprochen bei Streitigkeiten:
 - c. aus dem Arbeitsverhältnis sowie nach dem Arbeitsvermittlungsgesetz vom 6. Oktober 1989[^art_114-3] bis zu einem Streitwert von 30 000 Franken;
 - d. nach dem Mitwirkungsgesetz vom 17. Dezember 1993[^art_114-4];
 - e. aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz vom 18. März 1994[^art_114-5] über die Krankenversicherung;
-- f.[^art_114-6] wegen Gewalt, Drohungen oder Nachstellungen nach Artikel 28b ZGB[^art_114-7] oder betreffend die elektronische Überwachung nach Artikel 28c ZGB.
+- f.[^art_114-6] wegen Gewalt, Drohungen oder Nachstellungen nach Artikel 28*b* ZGB[^art_114-7] oder betreffend die elektronische Überwachung nach Artikel 28*c* ZGB.
 
-[^art_114-1]: SR 151.1 
-[^art_114-2]: SR 151.3 
-[^art_114-3]: SR 823.11 
-[^art_114-4]: SR 822.14 
-[^art_114-5]: SR 832.10 
-[^art_114-6]: Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 (AS 2019 2273; BBl 2017 7307). 
-[^art_114-7]: SR 210 
+[^art_114-1]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
+[^art_114-2]: [SR **151.3**](https://fedlex.data.admin.ch/eli/cc/2003/667)
+[^art_114-3]: [SR **823.11**](https://fedlex.data.admin.ch/eli/cc/1991/392_392_392)
+[^art_114-4]: [SR **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
+[^art_114-5]: [SR **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
+[^art_114-6]: Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
+[^art_114-7]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 
 ##### Art. 115 Kostentragungspflicht <a id="art-115"></a>
 
 <sup>1</sup> Bei bös- oder mutwilliger Prozessführung können die Gerichtskosten auch in den unentgeltlichen Verfahren einer Partei auferlegt werden.
 
-<sup>2</sup> Bei Streitigkeiten nach Artikel 114 Buchstabe f können die Gerichtskosten der unterliegenden Partei auferlegt werden, wenn gegen sie ein Verbot nach Artikel 28b ZGB[^art_115-1] oder eine elektronische Überwachung nach Artikel 28c ZGB angeordnet wird.[^art_115-2]
+<sup>2</sup> Bei Streitigkeiten nach Artikel 114 Buchstabe f können die Gerichtskosten der unterliegenden Partei auferlegt werden, wenn gegen sie ein Verbot nach Artikel 28*b* ZGB[^art_115-1] oder eine elektronische Überwachung nach Artikel 28*c* ZGB angeordnet wird.[^art_115-2]
 
-[^art_115-1]: SR 210 
-[^art_115-2]: Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 (AS 2019 2273; BBl 2017 7307). 
+[^art_115-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_115-2]: Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 
 ##### Art. 116 Kostenbefreiung nach kantonalem Recht <a id="art-116"></a>
 
@@ -974,7 +979,8 @@ Eine Person hat Anspruch auf unentgeltliche Rechtspflege, wenn:
 
 <sup>1</sup> Die unentgeltliche Rechtspflege umfasst:
 
-- a. die Befreiung von Vorschuss- und Sicherheitsleistungen; b. die Befreiung von den Gerichtskosten;
+- a. die Befreiung von Vorschuss- und Sicherheitsleistungen;
+- b. die Befreiung von den Gerichtskosten;
 - c. die gerichtliche Bestellung einer Rechtsbeiständin oder eines Rechtsbeistandes, wenn dies zur Wahrung der Rechte notwendig ist, insbesondere wenn die Gegenpartei anwaltlich vertreten ist; die Rechtsbeiständin oder der Rechtsbeistand kann bereits zur Vorbereitung des Prozesses bestellt werden.
 
 <sup>2</sup> Sie kann ganz oder teilweise gewährt werden.
@@ -1073,9 +1079,7 @@ Das Verfahren wird in der Amtssprache des zuständigen Kantons geführt. Bei meh
 
 ##### 2. Abschnitt: Eingaben der Parteien
 
-###### Art. 130[^art_130-1] <a id="art-130"></a>
-
-Form
+###### Art. 130[^art_130-1] Form <a id="art-130"></a>
 
 <sup>1</sup> Eingaben sind dem Gericht in Papierform oder elektronisch einzureichen. Sie sind zu unterzeichnen.
 
@@ -1085,8 +1089,8 @@ Form
 - b. die Art und Weise der Übermittlung;
 - c. die Voraussetzungen, unter denen bei technischen Problemen die Nachreichung von Dokumenten auf Papier verlangt werden kann.
 
-[^art_130-1]: Fassung gemäss Anhang Ziff. II 5 des BG vom 18. März 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4651; BBl 2014 1001). 
-[^art_130-2]: SR 943.03 
+[^art_130-1]: Fassung gemäss Anhang Ziff. II 5 des BG vom 18. März 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 ([AS **2016** 4651](https://fedlex.data.admin.ch/eli/oc/2016/752); [BBl **2014** 1001](https://fedlex.data.admin.ch/eli/fga/2014/171)).
+[^art_130-2]: [SR **943.03**](https://fedlex.data.admin.ch/eli/cc/2016/752)
 
 ###### Art. 131 Anzahl <a id="art-131"></a>
 
@@ -1152,9 +1156,7 @@ Ist eine Partei vertreten, so erfolgt die Zustellung an die Vertretung.
 
 <sup>4</sup> Andere Sendungen kann das Gericht durch gewöhnliche Post zustellen.
 
-###### Art. 139[^art_139-1] <a id="art-139"></a>
-
-Elektronische Zustellung
+###### Art. 139[^art_139-1] Elektronische Zustellung <a id="art-139"></a>
 
 <sup>1</sup> Mit dem Einverständnis der betroffenen Person können Vorladungen, Verfügungen und Entscheide elektronisch zugestellt werden. Sie sind mit einer elektronischen Signatur gemäss Bundesgesetz vom 18. März 2016[^art_139-2] über die elektronische Signatur zu versehen.
 
@@ -1165,8 +1167,8 @@ Elektronische Zustellung
 - c. die Art und Weise der Übermittlung;
 - d. den Zeitpunkt, zu dem die Vorladung, die Verfügung oder der Entscheid als zugestellt gilt.
 
-[^art_139-1]: Fassung gemäss Anhang Ziff. II 5 des BG vom 18. März 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4651; BBl 2014 1001). 
-[^art_139-2]: SR 943.03 
+[^art_139-1]: Fassung gemäss Anhang Ziff. II 5 des BG vom 18. März 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 ([AS **2016** 4651](https://fedlex.data.admin.ch/eli/oc/2016/752); [BBl **2014** 1001](https://fedlex.data.admin.ch/eli/fga/2014/171)).
+[^art_139-2]: [SR **943.03**](https://fedlex.data.admin.ch/eli/cc/2016/752)
 
 ###### Art. 140 Zustellungsdomizil <a id="art-140"></a>
 
@@ -1202,7 +1204,7 @@ Das Gericht kann Parteien mit Wohnsitz oder Sitz im Ausland anweisen, ein Zustel
 
 <sup>3</sup> Die Frist für eine Zahlung an das Gericht ist eingehalten, wenn der Betrag spätestens am letzten Tag der Frist zugunsten des Gerichts der Schweizerischen Post übergeben oder einem Post- oder Bankkonto in der Schweiz belastet worden ist.
 
-[^art_143-1]: Fassung gemäss Anhang Ziff. II 5 des BG vom 18. März 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4651; BBl 2014 1001). 
+[^art_143-1]: Fassung gemäss Anhang Ziff. II 5 des BG vom 18. März 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 ([AS **2016** 4651](https://fedlex.data.admin.ch/eli/oc/2016/752); [BBl **2014** 1001](https://fedlex.data.admin.ch/eli/fga/2014/171)).
 
 ###### Art. 144 Erstreckung <a id="art-144"></a>
 
@@ -1227,7 +1229,7 @@ Das Gericht kann Parteien mit Wohnsitz oder Sitz im Ausland anweisen, ein Zustel
 
 <sup>4</sup> Vorbehalten bleiben die Bestimmungen des SchKG[^art_145-1] über die Betreibungsferien und den Rechtsstillstand.
 
-[^art_145-1]: SR 281.1 
+[^art_145-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 
 ###### Art. 146 Wirkungen des Stillstandes <a id="art-146"></a>
 
@@ -1332,9 +1334,9 @@ Ist eine juristische Person Partei, so werden ihre Organe im Beweisverfahren wie
 
 <sup>3</sup> Dritte, die zur Mitwirkung verpflichtet sind, haben Anspruch auf eine angemessene Entschädigung.
 
-[^art_160-1]: Fassung gemäss Ziff. I 4 des BG vom 28. Sept. 2012 über die Anpassung von verfahrensrechtlichen Bestimmungen zum anwaltlichen Berufsgeheimnis, in Kraft seit 1. Mai 2013 (AS 2013 847; BBl 2011 8181). 
-[^art_160-2]: SR 935.62 
-[^art_160-3]: Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001). 
+[^art_160-1]: Fassung gemäss Ziff. I 4 des BG vom 28. Sept. 2012 über die Anpassung von verfahrensrechtlichen Bestimmungen zum anwaltlichen Berufsgeheimnis, in Kraft seit 1. Mai 2013 ([AS **2013** 847](https://fedlex.data.admin.ch/eli/oc/2013/177); [BBl **2011** 8181](https://fedlex.data.admin.ch/eli/fga/2011/1435)).
+[^art_160-2]: [SR **935.62**](https://fedlex.data.admin.ch/eli/cc/2011/312)
+[^art_160-3]: Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### Art. 161 Aufklärung <a id="art-161"></a>
 
@@ -1357,7 +1359,7 @@ Verweigert eine Partei oder eine dritte Person die Mitwirkung berechtigterweise,
 
 <sup>2</sup> Die Trägerinnen und Träger anderer gesetzlich geschützter Geheimnisse können die Mitwirkung verweigern, wenn sie glaubhaft machen, dass das Geheimhaltungsinteresse das Interesse an der Wahrheitsfindung überwiegt.
 
-[^art_163-1]: SR 311.0 
+[^art_163-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
 ###### Art. 164 Unberechtigte Verweigerung <a id="art-164"></a>
 
@@ -1379,7 +1381,7 @@ Verweigert eine Partei die Mitwirkung unberechtigterweise, so berücksichtigt di
 
 <sup>3</sup> Die Stiefgeschwister sind den Geschwistern gleichgestellt.
 
-[^art_165-1]: Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001). 
+[^art_165-1]: Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ###### Art. 166 Beschränktes Verweigerungsrecht <a id="art-166"></a>
 
@@ -1395,9 +1397,9 @@ Verweigert eine Partei die Mitwirkung unberechtigterweise, so berücksichtigt di
 
 <sup>3</sup> Vorbehalten bleiben die besonderen Bestimmungen des Sozialversicherungsrechts über die Datenbekanntgabe.
 
-[^art_166-1]: SR 311.0 
-[^art_166-2]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG ‒ SR 171.10). 
-[^art_166-3]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^art_166-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_166-2]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG ‒ [SR **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
+[^art_166-3]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
 ###### Art. 167 Unberechtigte Verweigerung <a id="art-167"></a>
 
@@ -1412,7 +1414,7 @@ Verweigert eine Partei die Mitwirkung unberechtigterweise, so berücksichtigt di
 
 <sup>3</sup> Die dritte Person kann die gerichtliche Anordnung mit Beschwerde anfechten.
 
-[^art_167-1]: SR 311.0 
+[^art_167-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
 #### 3. Kapitel: Beweismittel
 
@@ -1447,7 +1449,7 @@ Wer nicht Partei ist, kann über Tatsachen Zeugnis ablegen, die er oder sie unmi
 
 ###### Art. 171 Form der Einvernahme <a id="art-171"></a>
 
-<sup>1</sup> Die Zeugin oder der Zeuge wird vor der Einvernahme zur Wahrheit ermahnt; nach Vollendung des 14. Altersjahres wird die Zeugin oder der Zeuge zudem auf die strafrechtlichen Folgen des falschen Zeugnisses (Art. 307 StGB[^art_171-1] hingewiesen.
+<sup>1</sup> Die Zeugin oder der Zeuge wird vor der Einvernahme zur Wahrheit ermahnt; nach Vollendung des 14. Altersjahres wird die Zeugin oder der Zeuge zudem auf die strafrechtlichen Folgen des falschen Zeugnisses (Art. 307 StGB[^art_171-1]) hingewiesen.
 
 <sup>2</sup> Das Gericht befragt jede Zeugin und jeden Zeugen einzeln und in Abwesenheit der andern; vorbehalten bleibt die Konfrontation.
 
@@ -1455,7 +1457,7 @@ Wer nicht Partei ist, kann über Tatsachen Zeugnis ablegen, die er oder sie unmi
 
 <sup>4</sup> Das Gericht schliesst Zeuginnen und Zeugen von der übrigen Verhandlung aus, solange sie nicht aus dem Zeugenstand entlassen sind.
 
-[^art_171-1]: SR 311.0 
+[^art_171-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
 ###### Art. 172 Inhalt der Einvernahme <a id="art-172"></a>
 
@@ -1485,8 +1487,8 @@ Das Gericht kann einer sachverständigen Zeugin oder einem sachverständigen Zeu
 
 <sup>3</sup> Werden die Aussagen während einer Verhandlung mit technischen Hilfsmitteln nach Absatz 2 aufgezeichnet, so kann das Gericht oder das einvernehmende Gerichtsmitglied darauf verzichten, der Zeugin oder dem Zeugen das Protokoll vorzulesen oder zum Lesen vorzulegen und von der Zeugin oder dem Zeugen unterzeichnen zu lassen. Die Aufzeichnungen werden zu den Akten genommen und zusammen mit dem Protokoll aufbewahrt.[^art_176-2]
 
-[^art_176-1]: Fassung gemäss Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719). 
-[^art_176-2]: Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719). 
+[^art_176-1]: Fassung gemäss Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in Kraft seit 1. Mai 2013 ([AS **2013** 851](https://fedlex.data.admin.ch/eli/oc/2013/178); [BBl **2012** 5707](https://fedlex.data.admin.ch/eli/fga/2012/860)[5719](https://fedlex.data.admin.ch/eli/fga/2012/862)).
+[^art_176-2]: Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in Kraft seit 1. Mai 2013 ([AS **2013** 851](https://fedlex.data.admin.ch/eli/oc/2013/178); [BBl **2012** 5707](https://fedlex.data.admin.ch/eli/fga/2012/860)[5719](https://fedlex.data.admin.ch/eli/fga/2012/862)).
 
 ##### 3. Abschnitt: Urkunde
 
@@ -1540,7 +1542,7 @@ Die Partei, die sich auf eine Urkunde beruft, hat deren Echtheit zu beweisen, so
 
 <sup>3</sup> Die sachverständige Person hat Anspruch auf Entschädigung. Der gerichtliche Entscheid über die Entschädigung ist mit Beschwerde anfechtbar.
 
-[^art_184-1]: SR 311.0 
+[^art_184-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
 ###### Art. 185 Auftrag <a id="art-185"></a>
 
@@ -1604,9 +1606,9 @@ Die Partei, die sich auf eine Urkunde beruft, hat deren Echtheit zu beweisen, so
 
 <sup>1</sup> Das Gericht kann eine oder beide Parteien von Amtes wegen zur Beweisaussage unter Strafdrohung verpflichten.
 
-<sup>2</sup> Die Parteien werden vor der Beweisaussage zur Wahrheit ermahnt und auf die Straffolgen einer Falschaussage hingewiesen (Art. 306 StGB[^art_192-1].
+<sup>2</sup> Die Parteien werden vor der Beweisaussage zur Wahrheit ermahnt und auf die Straffolgen einer Falschaussage hingewiesen (Art. 306 StGB[^art_192-1]).
 
-[^art_192-1]: SR 311.0 
+[^art_192-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
 ###### Art. 193 Protokoll <a id="art-193"></a>
 
@@ -1620,7 +1622,7 @@ Für das Protokoll der Parteibefragung und der Beweisaussage gilt Artikel 176 si
 
 <sup>2</sup> Sie verkehren direkt miteinander[^art_194-1].
 
-[^art_194-1]: Die örtlich zuständige schweizerische Justizbehörde für Rechtshilfeersuchen kann über folgende Internetseite ermittelt werden: www.elorge.admin.ch 
+[^art_194-1]: Die örtlich zuständige schweizerische Justizbehörde für Rechtshilfeersuchen kann über folgende Internetseite ermittelt werden: www.elorge.admin.ch
 
 #### Art. 195 Direkte Prozesshandlungen in einem andern Kanton <a id="art-195"></a>
 
@@ -1649,33 +1651,31 @@ Dem Entscheidverfahren geht ein Schlichtungsversuch vor einer Schlichtungsbehör
 Das Schlichtungsverfahren entfällt:
 
 - a. im summarischen Verfahren;
-
-a<sup>bis</sup>.[^art_198-1] bei Klagen wegen Gewalt, Drohungen oder Nachstellungen nach Artikel 28b ZGB[^art_198-2] oder betreffend eine elektronische Überwachung nach Artikel 28c ZGB;
-
+- a<sup>bis</sup>.[^art_198-1] bei Klagen wegen Gewalt, Drohungen oder Nachstellungen nach Artikel 28*b* ZGB[^art_198-2] oder betreffend eine elektronische Überwachung nach Artikel 28*c* ZGB;
 - b. bei Klagen über den Personenstand;
-
-b<sup>bis</sup>.[^art_198-3] bei Klagen über den Unterhalt des Kindes und weitere Kinderbelange, wenn vor der Klage ein Elternteil die Kindesschutzbehörde angerufen hat (Art. 298b und 298d ZGB[^art_198-4];
-
+- b<sup>bis</sup>.[^art_198-3] bei Klagen über den Unterhalt des Kindes und weitere Kinderbelange, wenn vor der Klage ein Elternteil die Kindesschutzbehörde angerufen hat (Art. 298*b* und 298*d* ZGB[^art_198-4]);
 - c. im Scheidungsverfahren;
 - d.[^art_198-5] im Verfahren zur Auflösung und zur Ungültigerklärung der eingetragenen Partnerschaft;
-- e. bei folgenden Klagen aus dem SchKG[^art_198-6]: 1. Aberkennungsklage (Art. 83 Abs. 2 SchKG),
-- 2. Feststellungsklage (Art. 85a SchKG),
-- 3. Widerspruchsklage (Art. 106–109 SchKG),
-- 4. Anschlussklage (Art. 111 SchKG),
-- 5. Aussonderungs- und Admassierungsklage (Art. 242 SchKG),
-- 6. Kollokationsklage (Art. 148 und 250 SchKG),
-- 7. Klage auf Feststellung neuen Vermögens (Art. 265a SchKG),
-- 8. Klage auf Rückschaffung von Retentionsgegenständen (Art. 284 SchKG);
+  bei folgenden Klagen aus dem SchKG[^art_198-6]:
+  - 1. Aberkennungsklage (Art. 83 Abs. 2 SchKG),
+  - 2. Feststellungsklage (Art. 85*a* SchKG),
+  - 3. Widerspruchsklage (Art. 106–109 SchKG),
+  - 4. Anschlussklage (Art. 111 SchKG),
+  - 5. Aussonderungs- und Admassierungsklage (Art. 242 SchKG),
+  - 6. Kollokationsklage (Art. 148 und 250 SchKG),
+  - 7. Klage auf Feststellung neuen Vermögens (Art. 265*a* SchKG),
+  - 8. Klage auf Rückschaffung von Retentionsgegenständen (Art. 284 SchKG);
+- e.
 - f. bei Streitigkeiten, für die nach den Artikeln 5 und 6 dieses Gesetzes eine einzige kantonale Instanz zuständig ist;
 - g. bei der Hauptintervention, der Widerklage und der Streitverkündungsklage;
 - h. wenn das Gericht Frist für eine Klage gesetzt hat.
 
-[^art_198-1]: Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 (AS 2019 2273; BBl 2017 7307). 
-[^art_198-2]: SR 210 
-[^art_198-3]: Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529). 
-[^art_198-4]: SR 210 
-[^art_198-5]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 (AS 2016 3643; BBl 2014 8669). 
-[^art_198-6]: SR 281.1 
+[^art_198-1]: Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
+[^art_198-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_198-3]: Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
+[^art_198-4]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_198-5]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
+[^art_198-6]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 
 ##### Art. 199 Verzicht auf das Schlichtungsverfahren <a id="art-199"></a>
 
@@ -1687,7 +1687,7 @@ b<sup>bis</sup>.[^art_198-3] bei Klagen über den Unterhalt des Kindes und weite
 - b. der Aufenthaltsort der beklagten Partei unbekannt ist;
 - c. in Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 1995[^art_199-1].
 
-[^art_199-1]: SR 151.1 
+[^art_199-1]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
 
 ##### Art. 200 Paritätische Schlichtungsbehörden <a id="art-200"></a>
 
@@ -1695,7 +1695,7 @@ b<sup>bis</sup>.[^art_198-3] bei Klagen über den Unterhalt des Kindes und weite
 
 <sup>2</sup> Bei Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 1995[^art_200-1] besteht die Schlichtungsbehörde aus einer vorsitzenden Person und einer paritätischen Vertretung der Arbeitgeber- und Arbeitnehmerseite und des öffentlichen und privaten Bereichs; die Geschlechter müssen paritätisch vertreten sein.
 
-[^art_200-1]: SR 151.1 
+[^art_200-1]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
 
 ##### Art. 201 Aufgaben der Schlichtungsbehörde <a id="art-201"></a>
 
@@ -1780,7 +1780,8 @@ b<sup>bis</sup>.[^art_198-3] bei Klagen über den Unterhalt des Kindes und weite
 
 <sup>2</sup> Die Klagebewilligung enthält:
 
-- a. die Namen und Adressen der Parteien und allfälliger Vertretungen; b. das Rechtsbegehren der klagenden Partei mit Streitgegenstand und eine allfällige Widerklage;
+- a. die Namen und Adressen der Parteien und allfälliger Vertretungen;
+- b. das Rechtsbegehren der klagenden Partei mit Streitgegenstand und eine allfällige Widerklage;
 - c. das Datum der Einleitung des Schlichtungsverfahrens;
 - d. die Verfügung über die Kosten des Schlichtungsverfahrens;
 - e. das Datum der Klagebewilligung;
@@ -1802,7 +1803,7 @@ b<sup>bis</sup>.[^art_198-3] bei Klagen über den Unterhalt des Kindes und weite
 
 <sup>2</sup> Der Urteilsvorschlag kann eine kurze Begründung enthalten; im Übrigen gilt Artikel 238 sinngemäss.
 
-[^art_210-1]: SR 151.1 
+[^art_210-1]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
 
 ##### Art. 211 Wirkungen <a id="art-211"></a>
 
@@ -1866,7 +1867,7 @@ Die Parteien können gemeinsam die Genehmigung der in der Mediation erzielten Ve
 
 <sup>3</sup> Das kantonale Recht kann weitere Kostenerleichterungen vorsehen.
 
-[^art_218-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^art_218-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
 ### 3. Titel: Ordentliches Verfahren
 
@@ -1942,7 +1943,8 @@ Erfordern es die Verhältnisse, so kann das Gericht einen zweiten Schriftenwechs
 
 <sup>1</sup> Eine Klageänderung ist zulässig, wenn der geänderte oder neue Anspruch nach der gleichen Verfahrensart zu beurteilen ist und:
 
-- a. mit dem bisherigen Anspruch in einem sachlichen Zusammenhang steht; oder
+- a. mit dem bisherigen Anspruch in einem sachlichen Zusammenhang steht; 
+  oder
 - b. die Gegenpartei zustimmt.
 
 <sup>2</sup> Übersteigt der Streitwert der geänderten Klage die sachliche Zuständigkeit des Gerichts, so hat dieses den Prozess an das Gericht mit der höheren sachlichen Zuständigkeit zu überweisen.
@@ -1968,7 +1970,7 @@ Erfordern es die Verhältnisse, so kann das Gericht einen zweiten Schriftenwechs
 
 <sup>3</sup> Hat das Gericht den Sachverhalt von Amtes wegen abzuklären, so berücksichtigt es neue Tatsachen und Beweismittel bis zur Urteilsberatung.
 
-[^art_229-1]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 (AS 2016 3643; BBl 2014 8669). 
+[^art_229-1]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
 
 ##### Art. 230 Klageänderung <a id="art-230"></a>
 
@@ -1979,7 +1981,7 @@ Erfordern es die Verhältnisse, so kann das Gericht einen zweiten Schriftenwechs
 
 <sup>2</sup> Artikel 227 Absätze 2 und 3 ist anwendbar.
 
-[^art_230-1]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 (AS 2016 3643; BBl 2014 8669). 
+[^art_230-1]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
 
 ##### Art. 231 Beweisabnahme <a id="art-231"></a>
 
@@ -2058,7 +2060,7 @@ Ein Entscheid enthält:
 
 <sup>3</sup> Vorbehalten bleiben die Bestimmungen des Bundesgerichtsgesetzes vom 17. Juni 2005[^art_239-1] über die Eröffnung von Entscheiden, die an das Bundesgericht weitergezogen werden können.
 
-[^art_239-1]: SR 173.110 
+[^art_239-1]: [SR **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
 
 ##### Art. 240 Mitteilung und Veröffentlichung des Entscheides <a id="art-240"></a>
 
@@ -2087,7 +2089,7 @@ Endet das Verfahren aus anderen Gründen ohne Entscheid, so wird es abgeschriebe
 <sup>2</sup> Es gilt ohne Rücksicht auf den Streitwert bei Streitigkeiten:[^art_243-1]
 
 - a. nach dem Gleichstellungsgesetz vom 24. März 1995[^art_243-2];
-- b.[^art_243-3] wegen Gewalt, Drohungen oder Nachstellungen nach Artikel 28b ZGB[^art_243-4] oder betreffend eine elektronische Überwachung nach Artikel 28c ZGB;
+- b.[^art_243-3] wegen Gewalt, Drohungen oder Nachstellungen nach Artikel 28*b* ZGB[^art_243-4] oder betreffend eine elektronische Überwachung nach Artikel 28*c* ZGB;
 - c. aus Miete und Pacht von Wohn- und Geschäftsräumen sowie aus landwirtschaftlicher Pacht, sofern die Hinterlegung von Miet- und Pachtzinsen, der Schutz vor missbräuchlichen Miet- und Pachtzinsen, der Kündigungsschutz oder die Erstreckung des Miet- oder Pachtverhältnisses betroffen ist;
 - d. zur Durchsetzung des Auskunftsrechts nach dem Bundesgesetz vom 19. Juni 1992[^art_243-5] über den Datenschutz;
 - e. nach dem Mitwirkungsgesetz vom 17. Dezember 1993[^art_243-6];
@@ -2095,13 +2097,13 @@ Endet das Verfahren aus anderen Gründen ohne Entscheid, so wird es abgeschriebe
 
 <sup>3</sup> Es findet keine Anwendung in Streitigkeiten vor der einzigen kantonalen Instanz nach den Artikeln 5 und 8 und vor dem Handelsgericht nach Artikel 6.
 
-[^art_243-1]: Fassung gemäss Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 (AS 2019 2273; BBl 2017 7307). 
-[^art_243-2]: SR 151.1 
-[^art_243-3]: Fassung gemäss Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 (AS 2019 2273; BBl 2017 7307). 
-[^art_243-4]: SR 210 
-[^art_243-5]: SR 235.1 
-[^art_243-6]: SR 822.14 
-[^art_243-7]: SR 832.10 
+[^art_243-1]: Fassung gemäss Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
+[^art_243-2]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
+[^art_243-3]: Fassung gemäss Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
+[^art_243-4]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_243-5]: [SR **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_243-6]: [SR **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
+[^art_243-7]: [SR **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
 
 #### Art. 244 Vereinfachte Klage <a id="art-244"></a>
 
@@ -2140,8 +2142,10 @@ Endet das Verfahren aus anderen Gründen ohne Entscheid, so wird es abgeschriebe
 <sup>2</sup> Das Gericht stellt den Sachverhalt von Amtes wegen fest:
 
 - a. in den Angelegenheiten nach Artikel 243 Absatz 2;
-- b. bis zu einem Streitwert von 30 000 Franken: 1. in den übrigen Streitigkeiten aus Miete und Pacht von Wohn- und Geschäftsräumen sowie aus landwirtschaftlicher Pacht,
-- 2. in den übrigen arbeitsrechtlichen Streitigkeiten.
+  bis zu einem Streitwert von 30 000 Franken:
+  - 1. in den übrigen Streitigkeiten aus Miete und Pacht von Wohn- und Geschäftsräumen sowie aus landwirtschaftlicher Pacht,
+  - 2. in den übrigen arbeitsrechtlichen Streitigkeiten.
+- b.
 
 ### 5. Titel: Summarisches Verfahren
 
@@ -2161,92 +2165,118 @@ Das summarische Verfahren ist anwendbar:
 
 Das summarische Verfahren gilt insbesondere für folgende Angelegenheiten:
 
-- a.[^art_249-1] Personenrecht: 1. Fristansetzung zur Genehmigung von Rechtsgeschäften einer minderjährigen Person oder einer Person unter umfassender Beistandschaft (Art. 19a ZGB[^art_249-2],
-- 2. Anspruch auf Gegendarstellung (Art. 28l ZGB),
-- 3. Verschollenerklärung (Art. 35–38 ZGB),
-- 4. Bereinigung einer Eintragung im Zivilstandsregister (Art. 42 ZGB);
-- b.[^art_249-3] …
-- c. Erbrecht: 1. Entgegennahme eines mündlichen Testamentes (Art. 507 ZGB),
-- 2. Sicherstellung bei Beerbung einer verschollenen Person (Art. 546 ZGB),
-- 3. Verschiebung der Erbteilung und Sicherung der Ansprüche der Miterbinnen und Miterben gegenüber zahlungsunfähigen Erben (Art. 604 Abs. 2 und 3 ZGB);
-- d. Sachenrecht: 1. Massnahmen zur Erhaltung des Wertes und der Gebrauchsfähigkeit der Sache bei Miteigentum (Art. 647 Abs. 2 Ziff. 1 ZGB),
-- 2. Eintragung dinglicher Rechte an Grundstücken bei ausserordentlicher Ersitzung (Art. 662 ZGB),
-- 3. Aufhebung der Einsprache gegen die Verfügungen über ein Stockwerk (Art. 712c Abs. 3 ZGB),
-- 4. Ernennung und Abberufung des Verwalters bei Stockwerkeigentum (Art. 712q und 712r ZGB),
-- 5. vorläufige Eintragung gesetzlicher Grundpfandrechte (Art. 712i, 779d, 779k und 837–839 ZGB),
-- 6. Fristansetzung zur Sicherstellung bei Nutzniessung und Entzug des Besitzes (Art. 760 und 762 ZGB),
-- 7. Anordnung der Schuldenliquidation des Nutzniessungsvermögens (Art. 766 ZGB),
-- 8. Massnahmen zu Gunsten des Pfandgläubigers zur Sicherung des Grundpfands (Art. 808 Abs. 1 und 2 sowie Art. 809–811 ZGB),
-- 9.[^art_249-4] Anordnung über die Stellvertretung bei Schuldbrief (Art. 850 Abs. 3 ZGB),
-- 10.[^art_249-5] Kraftloserklärung von Schuldbrief (Art. 856 und 865 ZGB),
-- 11. Vormerkung von Verfügungsbeschränkungen und vorläufigen Eintragungen im Streitfall (Art. 960 Abs. 1 Ziff. 1, 961 Abs. 1 Ziff. 1 und 966 Abs. 2 ZGB).
+  Personenrecht:
+  - 1. Fristansetzung zur Genehmigung von Rechtsgeschäften einer minderjährigen Person oder einer Person unter umfassender Beistandschaft (Art. 19*a* ZGB[^art_249-2]),
+  - 2. Anspruch auf Gegendarstellung (Art. 28*l* ZGB),
+  - 3. Verschollenerklärung (Art. 35–38 ZGB),
+  - 4. Bereinigung einer Eintragung im Zivilstandsregister (Art. 42 ZGB);
+- a.[^art_249-1]
+- b.[^art_249-3] ...
+  Erbrecht:
+  - 1. Entgegennahme eines mündlichen Testamentes (Art. 507 ZGB),
+  - 2. Sicherstellung bei Beerbung einer verschollenen Person (Art. 546 ZGB),
+  - 3. Verschiebung der Erbteilung und Sicherung der Ansprüche der Miterbinnen und Miterben gegenüber zahlungsunfähigen Erben (Art. 604 Abs. 2 und 3 ZGB);
+- c.
+  Sachenrecht:
+  - 1. Massnahmen zur Erhaltung des Wertes und der Gebrauchsfähigkeit der Sache bei Miteigentum (Art. 647 Abs. 2 Ziff. 1 ZGB),
+  - 2. Eintragung dinglicher Rechte an Grundstücken bei ausserordentlicher Ersitzung (Art. 662 ZGB),
+  - 3. Aufhebung der Einsprache gegen die Verfügungen über ein Stockwerk (Art. 712*c* Abs. 3 ZGB),
+  - 4. Ernennung und Abberufung des Verwalters bei Stockwerkeigentum (Art. 712*q* und 712*r* ZGB),
+  - 5. vorläufige Eintragung gesetzlicher Grundpfandrechte (Art. 712*i*, 779*d*, 779*k* und 837–839 ZGB),
+  - 6. Fristansetzung zur Sicherstellung bei Nutzniessung und Entzug des Besitzes (Art. 760 und 762 ZGB),
+  - 7. Anordnung der Schuldenliquidation des Nutzniessungsvermögens (Art. 766 ZGB),
+  - 8. Massnahmen zu Gunsten des Pfandgläubigers zur Sicherung des Grundpfands (Art. 808 Abs. 1 und 2 sowie Art. 809–811 ZGB),
+  - 9.[^art_249-4] Anordnung über die Stellvertretung bei Schuldbrief (Art. 850 Abs. 3 ZGB),
+  - 10.[^art_249-5] Kraftloserklärung von Schuldbrief (Art. 856 und 865 ZGB),
+  - 11. Vormerkung von Verfügungsbeschränkungen und vorläufigen Eintragungen im Streitfall (Art. 960 Abs. 1 Ziff. 1, 961 Abs. 1 Ziff. 1 und 966 Abs. 2 ZGB).
+- d.
 
-[^art_249-1]: Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001). 
-[^art_249-2]: SR 210 
-[^art_249-3]: Aufgehoben durch Anhang 2 Ziff. 3, mit Wirkung seit 1. Jan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001). 
-[^art_249-4]: Fassung gemäss Ziff. II 3 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283). 
-[^art_249-5]: Fassung gemäss Ziff. II 3 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283). 
+[^art_249-1]: Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
+[^art_249-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_249-3]: Aufgehoben durch Anhang 2 Ziff. 3, mit Wirkung seit 1. Jan. 2013 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
+[^art_249-4]: Fassung gemäss Ziff. II 3 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 ([AS **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [BBl **2007** 5283](https://fedlex.data.admin.ch/eli/fga/2007/756)).
+[^art_249-5]: Fassung gemäss Ziff. II 3 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 ([AS **2011** 4637](https://fedlex.data.admin.ch/eli/oc/2011/666); [BBl **2007** 5283](https://fedlex.data.admin.ch/eli/fga/2007/756)).
 
 ##### Art. 250 Obligationenrecht <a id="art-250"></a>
 
 Das summarische Verfahren gilt insbesondere für folgende Angelegenheiten:
 
-- a. Allgemeiner Teil: 1. gerichtliche Hinterlegung einer erloschenen Vollmacht (Art. 36 Abs. 1 OR[^art_250-1],
-- 2. Ansetzung einer angemessenen Frist zur Sicherstellung (Art. 83 Abs. 2 OR),
-- 3. Hinterlegung und Verkauf der geschuldeten Sache bei Gläubigerverzug (Art. 92 Abs. 2 und 93 Abs. 2 OR),
-- 4. Ermächtigung zur Ersatzvornahme (Art. 98 OR),
-- 5. Ansetzung einer Frist zur Vertragserfüllung (Art. 107 Abs. 1[^art_250-2] OR),
-- 6. Hinterlegung eines streitigen Betrages (Art. 168 Abs. 1 OR);
-- b. Einzelne Vertragsverhältnisse: 1. Bezeichnung einer sachverständigen Person zur Nachprüfung des Geschäftsergebnisses oder der Provisionsabrechnung (Art. 322a Abs. 2 und 322c Abs. 2 OR),
-- 2. Ansetzung einer Frist zur Sicherheitsleistung bei Lohngefährdung (Art. 337a OR),
-- 3. Ansetzung einer Frist bei vertragswidriger Ausführung eines Werkes (Art. 366 Abs. 2 OR),
-- 4. Bezeichnung einer sachverständigen Person zur Prüfung eines Werkes (Art. 367 OR),
-- 5. Ansetzung einer Frist zur Herstellung der neuen Auflage eines literarischen oder künstlerischen Werkes (Art. 383 Abs. 3 OR),
-- 6. Herausgabe der beim Sequester hinterlegten Sache (Art. 480 OR),
-- 7. Beurteilung der Pfanddeckung bei Solidarbürgschaft (Art. 496 Abs. 2 OR),
-- 8. Einstellung der Betreibung gegen den Bürgen bei Leistung von Realsicherheit (Art. 501 Abs. 2 OR), 9. Sicherstellung durch den Hauptschuldner und Befreiung von der Bürgschaft (Art. 506 OR);
+  Allgemeiner Teil:
+  - 1. gerichtliche Hinterlegung einer erloschenen Vollmacht (Art. 36 Abs. 1 OR[^art_250-1]),
+  - 2. Ansetzung einer angemessenen Frist zur Sicherstellung (Art. 83 Abs. 2 OR),
+  - 3. Hinterlegung und Verkauf der geschuldeten Sache bei Gläubigerverzug (Art. 92 Abs. 2 und 93 Abs. 2 OR),
+  - 4. Ermächtigung zur Ersatzvornahme (Art. 98 OR),
+  - 5. Ansetzung einer Frist zur Vertragserfüllung (Art. 107 Abs. 1[^art_250-2] OR),
+  - 6. Hinterlegung eines streitigen Betrages (Art. 168 Abs. 1 OR);
+- a.
+  Einzelne Vertragsverhältnisse:
+  - 1. Bezeichnung einer sachverständigen Person zur Nachprüfung des Geschäftsergebnisses oder der Provisionsabrechnung (Art. 322*a* Abs. 2 und 322*c* Abs. 2 OR),
+  - 2. Ansetzung einer Frist zur Sicherheitsleistung bei Lohngefährdung (Art. 337*a* OR),
+  - 3. Ansetzung einer Frist bei vertragswidriger Ausführung eines Werkes (Art. 366 Abs. 2 OR),
+  - 4. Bezeichnung einer sachverständigen Person zur Prüfung eines Werkes (Art. 367 OR),
+  - 5. Ansetzung einer Frist zur Herstellung der neuen Auflage eines literarischen oder künstlerischen Werkes (Art. 383 Abs. 3 OR),
+  - 6. Herausgabe der beim Sequester hinterlegten Sache (Art. 480 OR),
+  - 7. Beurteilung der Pfanddeckung bei Solidarbürgschaft (Art. 496 Abs. 2 OR),
+  - 8. Einstellung der Betreibung gegen den Bürgen bei Leistung von Realsicherheit (Art. 501 Abs. 2 OR),
+  - 9. Sicherstellung durch den Hauptschuldner und Befreiung von der Bürgschaft (Art. 506 OR);
+- b.
+  Gesellschaftsrecht und Handelsregister:[^art_250-3]
+  - 1. vorläufiger Entzug der Vertretungsbefugnis (Art. 565 Abs. 2, 603 und 767 Abs. 1 OR),
+  - 2. Bezeichnung der gemeinsamen Vertretung (Art. 690 Abs. 1, 764 Abs. 2, 792 Ziff. 1 und 847 Abs. 4 OR),
+  - 3. Bestimmung, Abberufung und Ersetzung von Liquidatoren (Art. 583 Abs. 2, 619, 740, 741, 770, 826 Abs. 2 und 913 OR),
+  - 4. Verkauf zu einem Gesamtübernahmepreis und Art der Veräusserung von Grundstücken (Art. 585 Abs. 3 und 619 OR),
+  - 5. Bezeichnung der sachverständigen Person zur Prüfung der Gewinn- und Verlustrechnung und der Bilanz der Kommanditgesellschaft (Art. 600 Abs. 3 OR),
+  - 6.[^art_250-4] Ansetzung einer Frist bei ungenügender Anzahl von Mitgliedern oder bei Fehlen von notwendigen Organen (Art. 731*b*, 819, 908 und 941*a* OR),
+  - 7.[^art_250-5] Anordnung der Auskunftserteilung an Aktionäre und Gläubiger einer Aktiengesellschaft, an Mitglieder einer Gesellschaft mit beschränkter Haftung und an Genossenschafter (Art. 697 Abs. 4, 802 Abs. 4, 857 Abs. 3 und 958*e* OR),
+  - 8. Sonderprüfung bei der Aktiengesellschaft (Art. 697*a*–697*g* OR),
+  - 9. Einberufung der Generalversammlung einer Aktiengesellschaft oder einer Genossenschaft, Traktandierung eines Verhandlungsgegenstandes und Einberufung der Gesellschafterversammlung einer Gesellschaft mit beschränkter Haftung (Art. 699 Abs. 4, 805 Abs. 5 Ziff. 2 und 881 Abs. 3 OR),
+  - 10. Bezeichnung einer Vertretung der Gesellschaft oder der Genossenschaft bei Anfechtung von Generalversammlungsbeschlüssen durch die Verwaltung (Art. 706*a* Abs. 2, 808*c* und 891 Abs. 1 OR),
+  - 11. Ernennung und Abberufung der Revisionsstelle (Art. 731*b* OR),
+  - 12. Hinterlegung von Forderungsbeiträgen bei der Liquidation (Art. 744, 770, 826 Abs. 2 und 913 OR),
+  - 13.[^art_250-6] Abberufung der Verwaltung und der Revisionsstelle der Genossenschaft (Art. 890 Abs. 2 OR),
+  - 14.[^art_250-7] Wiedereintragung einer gelöschten Rechtseinheit ins Handelsregister (Art. 935 OR);
+- c.
+  Wertpapierrecht:
+  - 1. Kraftloserklärung von Wertpapieren (Art. 981 OR),
+  - 2. Verbot der Bezahlung eines Wechsels und Hinterlegung des Wechselbetrages (Art. 1072 OR),
+  - 3. Erlöschen einer Vollmacht, welche die Gläubigerversammlung bei Anleihensobligationen einer Vertretung erteilt hat (Art. 1162 Abs. 4 OR),
+  - 4. Einberufung einer Gläubigerversammlung auf Gesuch der Anleihensgläubiger (Art. 1165 Abs. 3 und 4 OR).
+- d.
 
-c. Gesellschaftsrecht: 1. vorläufiger Entzug der Vertretungsbefugnis (Art. 565 Abs. 2, 603 und 767 Abs. 1 OR),
-
-- 2. Bezeichnung der gemeinsamen Vertretung (Art. 690 Abs. 1, 764 Abs. 2, 792 Ziff. 1 und 847 Abs. 4 OR),
-- 3. Bestimmung, Abberufung und Ersetzung von Liquidatoren (Art. 583 Abs. 2, 619, 740, 741, 770, 826 Abs. 2 und 913 OR),
-- 4. Verkauf zu einem Gesamtübernahmepreis und Art der Veräusserung von Grundstücken (Art. 585 Abs. 3 und 619 OR),
-- 5. Bezeichnung der sachverständigen Person zur Prüfung der Gewinn- und Verlustrechnung und der Bilanz der Kommanditgesellschaft (Art. 600 Abs. 3 OR),
-- 6.[^art_250-3] Ansetzung einer Frist bei ungenügender Anzahl von Mitgliedern oder bei Fehlen von notwendigen Organen (Art. 731b, 819, 908 und 941a OR),
-- 7.[^art_250-4] Anordnung der Auskunftserteilung an Aktionäre und Gläubiger einer Aktiengesellschaft, an Mitglieder einer Gesellschaft mit beschränkter Haftung und an Genossenschafter (Art. 697 Abs. 4, 802 Abs. 4, 857 Abs. 3 und 958e OR),
-- 8. Sonderprüfung bei der Aktiengesellschaft (Art. 697a–697g OR),
-- 9. Einberufung der Generalversammlung einer Aktiengesellschaft oder einer Genossenschaft, Traktandierung eines Verhandlungsgegenstandes und Einberufung der Gesellschafterversammlung einer Gesellschaft mit beschränkter Haftung (Art. 699 Abs. 4, 805 Abs. 5 Ziff. 2 und 881 Abs. 3 OR),
-- 10. Bezeichnung einer Vertretung der Gesellschaft oder der Genossenschaft bei Anfechtung von Generalversammlungsbeschlüssen durch die Verwaltung (Art. 706a Abs. 2, 808c und 891 Abs. 1 OR),
-- 11. Ernennung und Abberufung der Revisionsstelle (Art. 731b OR),
-- 12. Hinterlegung von Forderungsbeiträgen bei der Liquidation (Art. 744, 770, 826 Abs. 2 und 913 OR),
-- 13.[^art_250-5] Abberufung der Verwaltung und der Revisionsstelle der Genossenschaft (Art. 890 Abs. 2 OR);
-- d. Wertpapierrecht: 1. Kraftloserklärung von Wertpapieren (Art. 981 OR),
-- 2. Verbot der Bezahlung eines Wechsels und Hinterlegung des Wechselbetrages (Art. 1072 OR),
-- 3. Erlöschen einer Vollmacht, welche die Gläubigerversammlung bei Anleihensobligationen einer Vertretung erteilt hat (Art. 1162 Abs. 4 OR),
-- 4. Einberufung einer Gläubigerversammlung auf Gesuch der Anleihensgläubiger (Art. 1165 Abs. 3 und 4 OR).
-
-[^art_250-1]: SR 220 
-[^art_250-2]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10). 
-[^art_250-3]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 (AS 2016 3643; BBl 2014 8669). 
-[^art_250-4]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 (AS 2016 3643; BBl 2014 8669). 
-[^art_250-5]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 (AS 2016 3643; BBl 2014 8669). 
+[^art_250-1]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_250-2]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – [SR **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
+[^art_250-3]: Fassung gemäss Anhang Ziff. 2 des BG vom 17. März 2017 (Handelsregisterrecht), in Kraft seit 1. Jan. 2021 ([AS **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2015** 3617](https://fedlex.data.admin.ch/eli/fga/2015/956)).
+[^art_250-4]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
+[^art_250-5]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
+[^art_250-6]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
+[^art_250-7]: Eingefügt durch Anhang Ziff. 2 des BG vom 17. März 2017 (Handelsregisterrecht), in Kraft seit 1. Jan. 2021 ([AS **2020** 957](https://fedlex.data.admin.ch/eli/oc/2020/178); [BBl **2015** 3617](https://fedlex.data.admin.ch/eli/fga/2015/956)).
 
 ##### Art. 251 Bundesgesetz vom 11. April 1889 über Schuldbetreibung und Konkurs <a id="art-251"></a>
 
 Das summarische Verfahren gilt insbesondere für folgende Angelegenheiten:
 
 - a. Entscheide, die vom Rechtsöffnungs-, Konkurs-, Arrest- und Nachlassgericht getroffen werden;
-
-| b. | Bewilligung | des | nachträglichen | Rechtsvorschlages | (Art. 77 | Abs. 3 |
-|---|---|---|---|---|---|---|
-
-SchKG[^art_251-1] und des Rechtsvorschlages in der Wechselbetreibung (Art. 181 SchKG);
-
+- b. Bewilligung des nachträglichen Rechtsvorschlages (Art. 77 Abs. 3 SchKG[^art_251-1]) und des Rechtsvorschlages in der Wechselbetreibung (Art. 181 SchKG);
 - c. Aufhebung oder Einstellung der Betreibung (Art. 85 SchKG);
-- d. Entscheid über das Vorliegen neuen Vermögens (Art. 265a Abs. 1–3 SchKG);
-- e. Anordnung der Gütertrennung (Art. 68b SchKG).
+- d. Entscheid über das Vorliegen neuen Vermögens (Art. 265*a* Abs. 1–3 SchKG);
+- e. Anordnung der Gütertrennung (Art. 68*b* SchKG).
 
-[^art_251-1]: SR 281.1 
+[^art_251-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+
+##### Art. 251*a*[^art_251a-1] Bundesgesetz vom 18. Dezember 1987 über das Internationale Privatrecht <a id="art-251a"></a>
+
+Das summarische Verfahren gilt insbesondere für folgende Angelegenheiten:
+
+- a. Ernennung und Ersetzung von Mitgliedern des Schiedsgerichts (Art. 179 Abs. 2–5 IPRG[^art_251a-2]);
+- b. Ablehnung und Abberufung eines Mitglieds des Schiedsgerichts (Art. 180*a* Abs. 2 und Art. 180*b* Abs. 2 IPRG);
+- c. Mitwirkung des staatlichen Gerichts bei der Umsetzung vorsorglicher Massnahmen (Art. 183 Abs. 2 IPRG) und bei der Beweisabnahme (Art. 184 Abs. 2 IPRG);
+- d. sonstige Mitwirkung des staatlichen Gerichts im Schiedsverfahren (Art. 185 IPRG);
+- e. Mitwirkung des staatlichen Gerichts bei ausländischen Schiedsverfahren (Art. 185*a* IPRG);
+- f. Hinterlegung des Schiedsentscheids und Ausstellung einer Vollstreckbarkeitsbescheinigung (Art. 193 IPRG);
+- g. Anerkennung und Vollstreckung ausländischer Schiedsentscheide (Art. 194 IPRG).
+
+[^art_251a-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_251a-2]: [SR **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)
 
 #### 2. Kapitel: Verfahren und Entscheid
 
@@ -2264,8 +2294,9 @@ Erscheint das Gesuch nicht offensichtlich unzulässig oder offensichtlich unbegr
 
 <sup>1</sup> Beweis ist durch Urkunden zu erbringen.
 
-<sup>2</sup> Andere Beweismittel sind nur zulässig, wenn: a. sie das Verfahren nicht wesentlich verzögern;
+<sup>2</sup> Andere Beweismittel sind nur zulässig, wenn:
 
+- a. sie das Verfahren nicht wesentlich verzögern;
 - b. es der Verfahrenszweck erfordert; oder
 - c. das Gericht den Sachverhalt von Amtes wegen festzustellen hat.
 
@@ -2382,9 +2413,9 @@ Vorbehalten bleiben die Bestimmungen:
 - b. des ZGB[^art_269-2] über die erbrechtlichen Sicherungsmassregeln;
 - c. des Patentgesetzes vom 25. Juni 1954[^art_269-3] über die Klage auf Lizenzerteilung.
 
-[^art_269-1]: SR 281.1 
-[^art_269-2]: SR 210 
-[^art_269-3]: SR 232.14 
+[^art_269-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_269-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_269-3]: [SR **232.14**](https://fedlex.data.admin.ch/eli/cc/1955/871_893_899)
 
 ##### 2. Abschnitt: Schutzschrift
 
@@ -2396,8 +2427,8 @@ Vorbehalten bleiben die Bestimmungen:
 
 <sup>3</sup> Die Schutzschrift ist sechs Monate nach Einreichung nicht mehr zu beachten.
 
-[^art_270-1]: SR 281.1 
-[^art_270-2]: Fassung gemäss Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777). 
+[^art_270-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_270-2]: Fassung gemäss Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 ([AS **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [BBl **2009** 1777](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
 ### 6. Titel: Besondere eherechtliche Verfahren
 
@@ -2410,13 +2441,14 @@ Das summarische Verfahren ist unter Vorbehalt der Artikel 272 und 273 anwendbar 
 - a. die Massnahmen nach den Artikeln 172–179 ZGB[^art_271-1];
 - b. die Ausdehnung der Vertretungsbefugnis eines Ehegatten für die eheliche Gemeinschaft (Art. 166 Abs. 2 Ziff. 1 ZGB);
 - c. die Ermächtigung eines Ehegatten zur Verfügung über die Wohnung der Familie (Art. 169 Abs. 2 ZGB);
-- d. die Auskunftspflicht der Ehegatten über Einkommen, Vermögen und Schulden (Art. 170 Abs. 2 ZGB); e. die Anordnung der Gütertrennung und Wiederherstellung des früheren Güterstands (Art. 185, 187 Abs. 2, 189 und 191 ZGB);
-- f. die Verpflichtung eines Ehegatten zur Mitwirkung bei der Aufnahme eines Inventars (Art. 195a ZGB);
+- d. die Auskunftspflicht der Ehegatten über Einkommen, Vermögen und Schulden (Art. 170 Abs. 2 ZGB);
+- e. die Anordnung der Gütertrennung und Wiederherstellung des früheren Güterstands (Art. 185, 187 Abs. 2, 189 und 191 ZGB);
+- f. die Verpflichtung eines Ehegatten zur Mitwirkung bei der Aufnahme eines Inventars (Art. 195*a* ZGB);
 - g. die Festsetzung von Zahlungsfristen und Sicherheitsleistungen zwischen Ehegatten ausserhalb eines Prozesses über die güterrechtliche Auseinandersetzung (Art. 203 Abs. 2, 218, 235 Abs. 2 und 250 Abs. 2 ZGB);
 - h. die Zustimmung eines Ehegatten zur Ausschlagung oder zur Annahme einer Erbschaft (Art. 230 Abs. 2 ZGB);
 - i. die Anweisung an die Schuldner und die Sicherstellung nachehelichen Unterhalts ausserhalb eines Prozesses über den nachehelichen Unterhalt (Art. 132 ZGB).
 
-[^art_271-1]: SR 210
+[^art_271-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 
 ##### Art. 272 Untersuchungsgrundsatz <a id="art-272"></a>
 
@@ -2473,20 +2505,21 @@ Die Parteien müssen persönlich zu den Verhandlungen erscheinen, sofern das Ger
 <sup>1</sup> Das Gericht genehmigt eine Vereinbarung über den Ausgleich der Ansprüche aus der beruflichen Vorsorge, wenn:[^art_280-1]
 
 - a.[^art_280-2] die Ehegatten sich über den Ausgleich und dessen Durchführung geeinigt haben;
-- b.[^art_280-3] die Ehegatten eine Bestätigung der beteiligten Einrichtungen der beruflichen Vorsorge über die Durchführbarkeit der getroffenen Regelung und die Höhe der Guthaben oder der Renten vorlegen; und c. das Gericht sich davon überzeugt hat, dass die Vereinbarung dem Gesetz entspricht.
+- b.[^art_280-3] die Ehegatten eine Bestätigung der beteiligten Einrichtungen der beruflichen Vorsorge über die Durchführbarkeit der getroffenen Regelung und die Höhe der Guthaben oder der Renten vorlegen; und
+- c. das Gericht sich davon überzeugt hat, dass die Vereinbarung dem Gesetz entspricht.
 
 <sup>2</sup> Das Gericht teilt den beteiligten Einrichtungen den rechtskräftigen Entscheid bezüglich der sie betreffenden Punkte unter Einschluss der nötigen Angaben für die Überweisung des vereinbarten Betrages mit. Der Entscheid ist für die Einrichtungen verbindlich.
 
 <sup>3</sup> Weichen die Ehegatten in einer Vereinbarung von der hälftigen Teilung ab oder verzichten sie darin auf den Vorsorgeausgleich, so prüft das Gericht von Amtes wegen, ob eine angemessene Alters- und Invalidenvorsorge gewährleistet bleibt.[^art_280-4]
 
-[^art_280-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
-[^art_280-2]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
-[^art_280-3]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
-[^art_280-4]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
+[^art_280-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_280-2]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_280-3]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_280-4]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
 ###### Art. 281 Fehlende Einigung über den Vorsorgeausgleich[^art_281-1] <a id="art-281"></a>
 
-<sup>1</sup> Kommt keine Vereinbarung zustande, stehen jedoch die massgeblichen Guthaben und Renten fest, so entscheidet das Gericht nach den Vorschriften des ZGB[^art_281-2] und des Freizügigkeitsgesetzes vom 17. Dezember 1993[^art_281-3] (FZG) über das Teilungsverhältnis (Art. 122–124e ZGB in Verbindung mit den Art. 22–22f FZG), legt den zu überweisenden Betrag fest und holt bei den beteiligten Einrichtungen der beruflichen Vorsorge unter Ansetzung einer Frist die Bestätigung über die Durchführbarkeit der in Aussicht genommenen Regelung ein.[^art_281-4]
+<sup>1</sup> Kommt keine Vereinbarung zustande, stehen jedoch die massgeblichen Guthaben und Renten fest, so entscheidet das Gericht nach den Vorschriften des ZGB[^art_281-2] und des Freizügigkeitsgesetzes vom 17. Dezember 1993[^art_281-3] (FZG) über das Teilungsverhältnis (Art. 122–124*e* ZGB in Verbindung mit den Art. 22–22*f* FZG), legt den zu überweisenden Betrag fest und holt bei den beteiligten Einrichtungen der beruflichen Vorsorge unter Ansetzung einer Frist die Bestätigung über die Durchführbarkeit der in Aussicht genommenen Regelung ein.[^art_281-4]
 
 <sup>2</sup> Artikel 280 Absatz 2 gilt sinngemäss.
 
@@ -2497,13 +2530,13 @@ Die Parteien müssen persönlich zu den Verhandlungen erscheinen, sofern das Ger
 - c.[^art_281-6] die Einrichtungen der beruflichen Vorsorge, bei denen den Ehegatten voraussichtlich Guthaben zustehen, und die Höhe dieser Guthaben;
 - d.[^art_281-7] die Einrichtungen der beruflichen Vorsorge, die den Ehegatten Renten ausrichten, die Höhe dieser Renten und die zugesprochenen Rentenanteile.
 
-[^art_281-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
-[^art_281-2]: SR 210
-[^art_281-3]: SR 831.42
-[^art_281-4]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
-[^art_281-5]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
-[^art_281-6]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
-[^art_281-7]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
+[^art_281-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_281-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_281-3]: [SR **831.42**](https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386)
+[^art_281-4]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_281-5]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_281-6]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_281-7]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
 ###### Art. 282 Unterhaltsbeiträge <a id="art-282"></a>
 
@@ -2524,18 +2557,18 @@ Die Parteien müssen persönlich zu den Verhandlungen erscheinen, sofern das Ger
 
 <sup>3</sup> Der Ausgleich von Ansprüchen aus der beruflichen Vorsorge kann gesamthaft in ein separates Verfahren verwiesen werden, wenn Vorsorgeansprüche im Ausland betroffen sind und über deren Ausgleich eine Entscheidung im betreffenden Staat erwirkt werden kann. Das Gericht kann das separate Verfahren aussetzen, bis die ausländische Entscheidung vorliegt; es kann bereits das Teilungsverhältnis festlegen.[^art_283-1]
 
-[^art_283-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
+[^art_283-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
 ###### Art. 284 Änderung rechtskräftig entschiedener Scheidungsfolgen <a id="art-284"></a>
 
-<sup>1</sup> Die Voraussetzungen und die sachliche Zuständigkeit für eine Änderung des Entscheids richten sich nach den Artikeln 124e Absatz 2, 129 und 134 ZGB[^art_284-1].[^art_284-2]
+<sup>1</sup> Die Voraussetzungen und die sachliche Zuständigkeit für eine Änderung des Entscheids richten sich nach den Artikeln 124*e* Absatz 2, 129 und 134 ZGB[^art_284-1].[^art_284-2]
 
 <sup>2</sup> Nicht streitige Änderungen können die Parteien in einfacher Schriftlichkeit vereinbaren; vorbehalten bleiben die Bestimmungen des ZGB betreffend Kinderbelange (Art. 134 Abs. 3 ZGB).
 
 <sup>3</sup> Für streitige Änderungsverfahren gelten die Vorschriften über die Scheidungsklage sinngemäss.
 
-[^art_284-1]: SR 210
-[^art_284-2]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
+[^art_284-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_284-2]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
 ##### 2. Abschnitt: Scheidung auf gemeinsames Begehren
 
@@ -2558,14 +2591,12 @@ Die gemeinsame Eingabe der Ehegatten enthält:
 
 <sup>3</sup> Im Übrigen gilt Artikel 285 sinngemäss.
 
-###### Art. 287[^art_287-1] <a id="art-287"></a>
-
-Anhörung der Parteien
+###### Art. 287[^art_287-1] Anhörung der Parteien <a id="art-287"></a>
 
 Ist die Eingabe vollständig, so lädt das Gericht die Parteien zur Anhörung vor. Diese richtet sich nach den Bestimmungen des ZGB[^art_287-2].
 
-[^art_287-1]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2009 (Bedenkzeit im Scheidungsverfahren auf gemeinsames Begehren), in Kraft seit 1. Jan. 2011 (AS 2010 281 1861; BBl 2008 1959 1975). 
-[^art_287-2]: SR 210
+[^art_287-1]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2009 (Bedenkzeit im Scheidungsverfahren auf gemeinsames Begehren), in Kraft seit 1. Jan. 2011 ([AS **2010** 281](https://fedlex.data.admin.ch/eli/oc/2010/37)[1861](https://fedlex.data.admin.ch/eli/oc/2010/263); [BBl **2008** 1959](https://fedlex.data.admin.ch/eli/fga/2008/445)[1975](https://fedlex.data.admin.ch/eli/fga/2008/447)).
+[^art_287-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 
 ###### Art. 288 Fortsetzung des Verfahrens und Entscheid <a id="art-288"></a>
 
@@ -2575,8 +2606,8 @@ Ist die Eingabe vollständig, so lädt das Gericht die Parteien zur Anhörung vo
 
 <sup>3</sup> Sind die Voraussetzungen für eine Scheidung auf gemeinsames Begehren nicht erfüllt, so weist das Gericht das gemeinsame Scheidungsbegehren ab und setzt gleichzeitig jedem Ehegatten eine Frist zur Einreichung einer Scheidungsklage.[^art_288-2] Das Verfahren bleibt während dieser Frist rechtshängig und allfällige vorsorgliche Massnahmen gelten weiter.
 
-[^art_288-1]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2009 (Bedenkzeit im Scheidungsverfahren auf gemeinsames Begehren), in Kraft seit 1. Jan. 2011 (AS 2010 281 1861; BBl 2008 1959 1975). 
-[^art_288-2]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2009 (Bedenkzeit im Scheidungsverfahren auf gemeinsames Begehren), in Kraft seit 1. Jan. 2011 (AS 2010 281 1861; BBl 2008 1959 1975). 
+[^art_288-1]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2009 (Bedenkzeit im Scheidungsverfahren auf gemeinsames Begehren), in Kraft seit 1. Jan. 2011 ([AS **2010** 281](https://fedlex.data.admin.ch/eli/oc/2010/37)[1861](https://fedlex.data.admin.ch/eli/oc/2010/263); [BBl **2008** 1959](https://fedlex.data.admin.ch/eli/fga/2008/445)[1975](https://fedlex.data.admin.ch/eli/fga/2008/447)).
+[^art_288-2]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2009 (Bedenkzeit im Scheidungsverfahren auf gemeinsames Begehren), in Kraft seit 1. Jan. 2011 ([AS **2010** 281](https://fedlex.data.admin.ch/eli/oc/2010/37)[1861](https://fedlex.data.admin.ch/eli/oc/2010/263); [BBl **2008** 1959](https://fedlex.data.admin.ch/eli/fga/2008/445)[1975](https://fedlex.data.admin.ch/eli/fga/2008/447)).
 
 ###### Art. 289 Rechtsmittel <a id="art-289"></a>
 
@@ -2589,13 +2620,13 @@ Die Scheidung der Ehe kann nur wegen Willensmängeln mit Berufung angefochten we
 Die Scheidungsklage kann ohne schriftliche Begründung eingereicht werden. Sie enthält:
 
 - a. Namen und Adressen der Ehegatten sowie die Bezeichnung allfälliger Vertreterinnen und Vertreter;
-- b. das Rechtsbegehren, die Ehe sei zu scheiden sowie die Bezeichnung des Scheidungsgrunds (Art. 114 oder 115 ZGB[^art_290-1];
+- b. das Rechtsbegehren, die Ehe sei zu scheiden sowie die Bezeichnung des Scheidungsgrunds (Art. 114 oder 115 ZGB[^art_290-1]);
 - c. die Rechtsbegehren hinsichtlich der vermögensrechtlichen Scheidungsfolgen;
 - d. die Rechtsbegehren hinsichtlich der Kinder;
 - e. die erforderlichen Belege;
 - f. das Datum und die Unterschriften.
 
-[^art_290-1]: SR 210
+[^art_290-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 
 ###### Art. 291 Einigungsverhandlung <a id="art-291"></a>
 
@@ -2662,26 +2693,27 @@ Für selbstständige Klagen gilt das vereinfachte Verfahren.
 
 <sup>2</sup> Es prüft die Anordnung der Vertretung insbesondere, wenn:
 
-- a.[^art_299-1] die Eltern unterschiedliche Anträge stellen bezüglich: 1. der Zuteilung der elterlichen Sorge,
-- 2. der Zuteilung der Obhut,
-- 3. wichtiger Fragen des persönlichen Verkehrs,
-- 4. der Aufteilung der Betreuung,
-- 5. des Unterhaltsbeitrages;
+  die Eltern unterschiedliche Anträge stellen bezüglich:
+  - 1. der Zuteilung der elterlichen Sorge,
+  - 2. der Zuteilung der Obhut,
+  - 3. wichtiger Fragen des persönlichen Verkehrs,
+  - 4. der Aufteilung der Betreuung,
+  - 5. des Unterhaltsbeitrages;
+- a.[^art_299-1]
 - b.[^art_299-2] die Kindesschutzbehörde oder ein Elternteil eine Vertretung beantragen;
-- c. es aufgrund der Anhörung der Eltern oder des Kindes oder aus anderen Gründen:[^art_299-3]
-- 1.[^art_299-4] erhebliche Zweifel an der Angemessenheit der gemeinsamen Anträge der Eltern bezüglich der Fragen nach Buchstabe a hat, oder
-- 2. den Erlass von Kindesschutzmassnahmen erwägt.
+  es aufgrund der Anhörung der Eltern oder des Kindes oder aus anderen Gründen:[^art_299-3]
+  - 1.[^art_299-4] erhebliche Zweifel an der Angemessenheit der gemeinsamen Anträge der Eltern bezüglich der Fragen nach Buchstabe a hat, oder
+  - 2. den Erlass von Kindesschutzmassnahmen erwägt.
+- c.
 
 <sup>3</sup> Stellt das urteilsfähige Kind Antrag auf eine Vertretung, so ist diese anzuordnen. Das Kind kann die Nichtanordnung mit Beschwerde anfechten.
 
-[^art_299-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529). 
-[^art_299-2]: Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001). 
-[^art_299-3]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529). 
-[^art_299-4]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^art_299-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
+[^art_299-2]: Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
+[^art_299-3]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
+[^art_299-4]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
-##### Art. 300[^art_300-1] <a id="art-300"></a>
-
-Kompetenzen der Vertretung
+##### Art. 300[^art_300-1] Kompetenzen der Vertretung <a id="art-300"></a>
 
 Die Vertretung des Kindes kann Anträge stellen und Rechtsmittel einlegen, soweit es um folgende Angelegenheiten geht:
 
@@ -2692,7 +2724,7 @@ Die Vertretung des Kindes kann Anträge stellen und Rechtsmittel einlegen, sowei
 - e. den Unterhaltsbeitrag;
 - f. die Kindesschutzmassnahmen.
 
-[^art_300-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^art_300-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
 ##### Art. 301 Eröffnung des Entscheides <a id="art-301"></a>
 
@@ -2700,19 +2732,18 @@ Ein Entscheid wird eröffnet:
 
 - a. den Eltern;
 - b. dem Kind, welches das 14. Altersjahr vollendet hat;
-- c.[^art_301-1] gegebenenfalls der Beiständin oder dem Beistand, soweit es um eine der folgenden Fragen geht:
-- 1. die Zuteilung der elterlichen Sorge,
-- 2. die Zuteilung der Obhut,
-- 3. wichtige Fragen des persönlichen Verkehrs,
-- 4. die Aufteilung der Betreuung,
-- 5. den Unterhaltsbeitrag,
-- 6. die Kindesschutzmassnahmen.
+  gegebenenfalls der Beiständin oder dem Beistand, soweit es um eine der folgenden Fragen geht:
+  - 1. die Zuteilung der elterlichen Sorge,
+  - 2. die Zuteilung der Obhut,
+  - 3. wichtige Fragen des persönlichen Verkehrs,
+  - 4. die Aufteilung der Betreuung,
+  - 5. den Unterhaltsbeitrag,
+  - 6. die Kindesschutzmassnahmen.
+- c.[^art_301-1]
 
-[^art_301-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^art_301-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
-##### Art. 301a[^art_301a-1] <a id="art-301a"></a>
-
-Unterhaltsbeiträge
+##### Art. 301*a*[^art_301a-1] Unterhaltsbeiträge <a id="art-301a"></a>
 
 Werden im Unterhaltsvertrag oder im Entscheid Unterhaltsbeiträge festgelegt, so ist darin anzugeben:
 
@@ -2721,33 +2752,31 @@ Werden im Unterhaltsvertrag oder im Entscheid Unterhaltsbeiträge festgelegt, so
 - c. welcher Betrag zur Deckung des gebührenden Unterhalts jedes Kindes fehlt;
 - d. ob und in welchem Ausmass die Unterhaltsbeiträge den Veränderungen der Lebenskosten angepasst werden.
 
-[^art_301a-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^art_301a-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
-#### 2. Kapitel: Summarisches Verfahren: Geltungsbereich[^2_kapitel_summarisches_verfahren_geltung-1]
+#### 2. Kapitel: Summarisches Verfahren: Geltungsbereich**[^2_kapitel_summarisches_verfahren_geltung-1]**
 
-[^2_kapitel_summarisches_verfahren_geltung-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^2_kapitel_summarisches_verfahren_geltung-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
-##### Art. 302 <a id="art-302"></a>
-
-…[^art_302-1]
+##### Art. 302 ...[^art_302-1] <a id="art-302"></a>
 
 <sup>1</sup> Das summarische Verfahren ist insbesondere anwendbar für:
 
 - a. Entscheide nach dem Haager Übereinkommen vom 25. Oktober 1980[^art_302-2] über die zivilrechtlichen Aspekte internationaler Kindesentführung und nach dem Europäischen Übereinkommen vom 20. Mai 1980[^art_302-3] über die Anerkennung und Vollstreckung von Entscheidungen über das Sorgerecht für Kinder und die Wiederherstellung des Sorgerechts;
-- b. die Leistung eines besonderen Beitrags bei nicht vorgesehenen ausserordentlichen Bedürfnissen des Kindes (Art. 286 Abs. 3 ZGB[^art_302-4];
+- b. die Leistung eines besonderen Beitrags bei nicht vorgesehenen ausserordentlichen Bedürfnissen des Kindes (Art. 286 Abs. 3 ZGB[^art_302-4]);
 - c. die Anweisung an die Schuldner und die Sicherstellung des Kinderunterhalts ausserhalb eines Prozesses über die Unterhaltspflicht der Eltern (Art. 291 und 292 ZGB).
 
 <sup>2</sup> Die Bestimmungen des Bundesgesetzes vom 21. Dezember 2007[^art_302-5] über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen sind vorbehalten.
 
-[^art_302-1]: Aufgehoben durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), mit Wirkung seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529). 
-[^art_302-2]: SR 0.211.230.02
-[^art_302-3]: SR 0.211.230.01
-[^art_302-4]: SR 210
-[^art_302-5]: SR 211.222.32
+[^art_302-1]: Aufgehoben durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), mit Wirkung seit 1. Jan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
+[^art_302-2]: [SR **0.211.230.02**](https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694)
+[^art_302-3]: [SR **0.211.230.01**](https://fedlex.data.admin.ch/eli/cc/1983/1681_1681_1681)
+[^art_302-4]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_302-5]: [SR **211.222.32**](https://fedlex.data.admin.ch/eli/cc/2009/379)
 
-#### 3. Kapitel: Unterhalts- und Vaterschaftsklage[^3_kapitel_unterhalts_und_vaterschaftskla-1]
+#### 3. Kapitel: Unterhalts- und Vaterschaftsklage**[^3_kapitel_unterhalts_und_vaterschaftskla-1]**
 
-[^3_kapitel_unterhalts_und_vaterschaftskla-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^3_kapitel_unterhalts_und_vaterschaftskla-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
 ##### Art. 303 Vorsorgliche Massnahmen <a id="art-303"></a>
 
@@ -2755,7 +2784,8 @@ Werden im Unterhaltsvertrag oder im Entscheid Unterhaltsbeiträge festgelegt, so
 
 <sup>2</sup> Ist die Unterhaltsklage zusammen mit der Vaterschaftsklage eingereicht worden, so hat der Beklagte auf Gesuch der klagenden Partei:
 
-- a. die Entbindungskosten und angemessene Beiträge an den Unterhalt von Mutter und Kind zu hinterlegen, wenn die Vaterschaft glaubhaft gemacht ist; b. angemessene Beiträge an den Unterhalt des Kindes zu zahlen, wenn die Vaterschaft zu vermuten ist und die Vermutung durch die sofort verfügbaren Beweismittel nicht umgestossen wird.
+- a. die Entbindungskosten und angemessene Beiträge an den Unterhalt von Mutter und Kind zu hinterlegen, wenn die Vaterschaft glaubhaft gemacht ist;
+- b. angemessene Beiträge an den Unterhalt des Kindes zu zahlen, wenn die Vaterschaft zu vermuten ist und die Vermutung durch die sofort verfügbaren Beweismittel nicht umgestossen wird.
 
 ##### Art. 304 Zuständigkeit <a id="art-304"></a>
 
@@ -2763,7 +2793,7 @@ Werden im Unterhaltsvertrag oder im Entscheid Unterhaltsbeiträge festgelegt, so
 
 <sup>2</sup> Im Fall einer Unterhaltsklage entscheidet das Gericht auch über die elterliche Sorge sowie die weiteren Kinderbelange.[^art_304-1]
 
-[^art_304-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^art_304-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
 ### 8. Titel: Verfahren bei eingetragener Partnerschaft
 
@@ -2782,26 +2812,24 @@ Das summarische Verfahren ist insbesondere anwendbar für:[^art_305-1]
 - g. die Beschränkung der Verfügungsbefugnis einer Partnerin oder eines Partners über bestimmte Vermögenswerte (Art. 22 Abs. 1 PartG);
 - h. die Einräumung von Fristen zur Begleichung von Schulden zwischen den Partnerinnen oder Partnern (Art. 23 Abs. 1 PartG).
 
-[^art_305-1]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 (AS 2016 3643; BBl 2014 8669). 
-[^art_305-2]: SR 211.231
+[^art_305-1]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
+[^art_305-2]: [SR **211.231**](https://fedlex.data.admin.ch/eli/cc/2005/782)
 
 ##### Art. 306 Verfahren <a id="art-306"></a>
 
 Für das Verfahren gelten die Artikel 272 und 273 sinngemäss.
 
-#### 2. Kapitel: Auflösung und Ungültigkeit der eingetragenen Partnerschaft 
+#### 2. Kapitel: Auflösung und Ungültigkeit der eingetragenen Partnerschaft
 
 ##### Art. 307 <a id="art-307"></a>
 
 Für das Verfahren zur Auflösung und zur Ungültigerklärung der eingetragenen Partnerschaft gelten die Bestimmungen über das Scheidungsverfahren sinngemäss.
 
-#### 3. Kapitel:[^3_kapitel_138-1]
+#### 3. Kapitel:**[^3_kapitel_kinderbelange_in_verfahren_bei-1]** Kinderbelange in Verfahren bei eingetragener Partnerschaft
 
-[^3_kapitel_138-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877). 
+[^3_kapitel_kinderbelange_in_verfahren_bei-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 ([AS **2017** 3699](https://fedlex.data.admin.ch/eli/oc/2017/425); [BBl **2015** 877](https://fedlex.data.admin.ch/eli/fga/2015/94)).
 
-##### Kinderbelange in Verfahren bei eingetragener Partnerschaft
-
-###### Art. 307a <a id="art-307a"></a>
+##### Art. 307*a* <a id="art-307a"></a>
 
 Hat eine Person das minderjährige Kind ihrer eingetragenen Partnerin oder ihres eingetragenen Partners adoptiert, so gelten die Artikel 295–302 sinngemäss.
 
@@ -2825,16 +2853,19 @@ Hat eine Person das minderjährige Kind ihrer eingetragenen Partnerin oder ihres
 Die Berufung ist unzulässig:
 
 - a. gegen Entscheide des Vollstreckungsgerichts;
-- b. in den folgenden Angelegenheiten des SchKG[^art_309-1]: 1. Aufhebung des Rechtsstillstandes (Art. 57d SchKG), 2. Bewilligung des nachträglichen Rechtsvorschlages (Art. 77 SchKG),
-- 3. Rechtsöffnung (Art. 80–84 SchKG),
-- 4. Aufhebung oder Einstellung der Betreibung (Art. 85 SchKG),
-- 5. Bewilligung des Rechtsvorschlages in der Wechselbetreibung (Art. 185 SchKG),
-- 6.[^art_309-2] Arrest (Art. 272 und 278 SchKG),
-- 7.[^art_309-3] Entscheide, die nach SchKG in die Zuständigkeit des Konkurs- oder des Nachlassgerichts fallen.
+  in den folgenden Angelegenheiten des SchKG[^art_309-1]:
+  - 1. Aufhebung des Rechtsstillstandes (Art. 57*d* SchKG),
+  - 2. Bewilligung des nachträglichen Rechtsvorschlages (Art. 77 SchKG),
+  - 3. Rechtsöffnung (Art. 80–84 SchKG),
+  - 4. Aufhebung oder Einstellung der Betreibung (Art. 85 SchKG),
+  - 5. Bewilligung des Rechtsvorschlages in der Wechselbetreibung (Art. 185 SchKG),
+  - 6.[^art_309-2] Arrest (Art. 272 und 278 SchKG),
+  - 7.[^art_309-3] Entscheide, die nach SchKG in die Zuständigkeit des Konkurs- oder des Nachlassgerichts fallen.
+- b.
 
-[^art_309-1]: SR 281.1
-[^art_309-2]: Fassung gemäss Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777). 
-[^art_309-3]: Eingefügt durch Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777). 
+[^art_309-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_309-2]: Fassung gemäss Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 ([AS **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [BBl **2009** 1777](https://fedlex.data.admin.ch/eli/fga/2009/402)).
+[^art_309-3]: Eingefügt durch Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 ([AS **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [BBl **2009** 1777](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
 ###### Art. 310 Berufungsgründe <a id="art-310"></a>
 
@@ -2907,9 +2938,10 @@ Mit Berufung kann geltend gemacht werden:
 
 <sup>2</sup> Eine Klageänderung ist nur noch zulässig, wenn:
 
-- a. die Voraussetzungen nach Artikel 227 Absatz 1 gegeben sind; und b.[^art_317-1] sie auf neuen Tatsachen oder Beweismitteln beruht.
+- a. die Voraussetzungen nach Artikel 227 Absatz 1 gegeben sind; und
+- b.[^art_317-1] sie auf neuen Tatsachen oder Beweismitteln beruht.
 
-[^art_317-1]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 (AS 2016 3643; BBl 2014 8669). 
+[^art_317-1]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 ([AS **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [BBl **2014** 8669](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
 
 ###### Art. 318 Entscheid <a id="art-318"></a>
 
@@ -2917,8 +2949,10 @@ Mit Berufung kann geltend gemacht werden:
 
 - a. den angefochtenen Entscheid bestätigen;
 - b. neu entscheiden; oder
-- c. die Sache an die erste Instanz zurückweisen, wenn: 1. ein wesentlicher Teil der Klage nicht beurteilt wurde, oder
-- 2. der Sachverhalt in wesentlichen Teilen zu vervollständigen ist.
+  die Sache an die erste Instanz zurückweisen, wenn:
+  - 1. ein wesentlicher Teil der Klage nicht beurteilt wurde, oder
+  - 2. der Sachverhalt in wesentlichen Teilen zu vervollständigen ist.
+- c.
 
 <sup>2</sup> Die Rechtsmittelinstanz eröffnet ihren Entscheid mit einer schriftlichen Begründung.
 
@@ -2931,8 +2965,10 @@ Mit Berufung kann geltend gemacht werden:
 Mit Beschwerde sind anfechtbar:
 
 - a. nicht berufungsfähige erstinstanzliche Endentscheide, Zwischenentscheide und Entscheide über vorsorgliche Massnahmen;
-- b. andere erstinstanzliche Entscheide und prozessleitende Verfügungen: 1. in den vom Gesetz bestimmten Fällen,
-- 2. wenn durch sie ein nicht leicht wiedergutzumachender Nachteil droht;
+  andere erstinstanzliche Entscheide und prozessleitende Verfügungen:
+  - 1. in den vom Gesetz bestimmten Fällen,
+  - 2. wenn durch sie ein nicht leicht wiedergutzumachender Nachteil droht;
+- b.
 - c. Fälle von Rechtsverzögerung.
 
 ##### Art. 320 Beschwerdegründe <a id="art-320"></a>
@@ -2993,9 +3029,7 @@ Die Rechtsmittelinstanz kann die Vorinstanz um eine Stellungnahme ersuchen.
 
 <sup>5</sup> Die Rechtsmittelinstanz eröffnet ihren Entscheid mit einer schriftlichen Begründung.
 
-##### Art. 327a[^art_327a-1] <a id="art-327a"></a>
-
-Vollstreckbarerklärung nach Lugano-Übereinkommen
+##### Art. 327*a*[^art_327a-1] Vollstreckbarerklärung nach Lugano-Übereinkommen <a id="art-327a"></a>
 
 <sup>1</sup> Richtet sich die Beschwerde gegen einen Entscheid des Vollstreckungsgerichts nach den Artikeln 38–52 des Übereinkommens vom 30. Oktober 2007[^art_327a-2] über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen (Lugano-Übereinkommen), so prüft die Rechtsmittelinstanz die im Lugano-Übereinkommen vorgesehenen Verweigerungsgründe mit voller Kognition.
 
@@ -3003,9 +3037,9 @@ Vollstreckbarerklärung nach Lugano-Übereinkommen
 
 <sup>3</sup> Die Frist für die Beschwerde gegen die Vollstreckbarerklärung richtet sich nach Artikel 43 Absatz 5 des Lugano-Übereinkommens.
 
-[^art_327a-1]: Eingefügt durch Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777). 
-[^art_327a-2]: SR 0.275.12
-[^art_327a-3]: SR 281.1
+[^art_327a-1]: Eingefügt durch Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 ([AS **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [BBl **2009** 1777](https://fedlex.data.admin.ch/eli/fga/2009/402)).
+[^art_327a-2]: [SR **0.275.12**](https://fedlex.data.admin.ch/eli/cc/2010/801)
+[^art_327a-3]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 
 #### 3. Kapitel: Revision
 
@@ -3023,7 +3057,7 @@ Vollstreckbarerklärung nach Lugano-Übereinkommen
 - b. eine Entschädigung nicht geeignet ist, die Folgen der Verletzung auszugleichen; und
 - c. die Revision notwendig ist, um die Verletzung zu beseitigen.
 
-[^art_328-1]: SR 0.101
+[^art_328-1]: [SR **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
 
 ##### Art. 329 Revisionsgesuch und Revisionsfristen <a id="art-329"></a>
 
@@ -3077,8 +3111,8 @@ Der Entscheid über das Revisionsgesuch ist mit Beschwerde anfechtbar.
 
 <sup>3</sup> Die Anerkennung, Vollstreckbarerklärung und Vollstreckung ausländischer Entscheide richten sich nach diesem Kapitel, soweit weder ein Staatsvertrag noch das IPRG[^art_335-2] etwas anderes bestimmen.
 
-[^art_335-1]: SR 281.1
-[^art_335-2]: SR 291
+[^art_335-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_335-2]: [SR **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)
 
 ##### Art. 336 Vollstreckbarkeit <a id="art-336"></a>
 
@@ -3111,17 +3145,13 @@ Der Entscheid über das Revisionsgesuch ist mit Beschwerde anfechtbar.
 
 <sup>2</sup> Das Gericht entscheidet im summarischen Verfahren.
 
-##### Art. 340[^art_340-1] <a id="art-340"></a>
-
-Sichernde Massnahmen
+##### Art. 340[^art_340-1] Sichernde Massnahmen <a id="art-340"></a>
 
 Das Vollstreckungsgericht kann sichernde Massnahmen anordnen, nötigenfalls ohne vorherige Anhörung der Gegenpartei.
 
-[^art_340-1]: Fassung gemäss Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777). 
+[^art_340-1]: Fassung gemäss Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 ([AS **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [BBl **2009** 1777](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
-##### Art. 341 <a id="art-341"></a>
-
-Prüfung der Vollstreckbarkeit und Stellungnahme der unterlegenen Partei
+##### Art. 341 Prüfung der Vollstreckbarkeit und Stellungnahme der unterlegenen Partei <a id="art-341"></a>
 
 <sup>1</sup> Das Vollstreckungsgericht prüft die Vollstreckbarkeit von Amtes wegen.
 
@@ -3129,9 +3159,7 @@ Prüfung der Vollstreckbarkeit und Stellungnahme der unterlegenen Partei
 
 <sup>3</sup> Materiell kann die unterlegene Partei einwenden, dass seit Eröffnung des Entscheids Tatsachen eingetreten sind, welche der Vollstreckung entgegenstehen, wie insbesondere Tilgung, Stundung, Verjährung oder Verwirkung der geschuldeten Leistung. Tilgung und Stundung sind mit Urkunden zu beweisen.
 
-##### Art. 342 <a id="art-342"></a>
-
-Vollstreckung einer bedingten oder von einer Gegenleistung abhängigen Leistung
+##### Art. 342 Vollstreckung einer bedingten oder von einer Gegenleistung abhängigen Leistung <a id="art-342"></a>
 
 Der Entscheid über eine bedingte oder eine von einer Gegenleistung abhängige Leistung kann erst vollstreckt werden, wenn das Vollstreckungsgericht festgestellt hat, dass die Bedingung eingetreten ist oder die Gegenleistung gehörig angeboten, erbracht oder sichergestellt worden ist.
 
@@ -3140,7 +3168,8 @@ Der Entscheid über eine bedingte oder eine von einer Gegenleistung abhängige L
 <sup>1</sup> Lautet der Entscheid auf eine Verpflichtung zu einem Tun, Unterlassen oder Dulden, so kann das Vollstreckungsgericht anordnen:
 
 - a. eine Strafdrohung nach Artikel 292 StGB[^art_343-1];
-- b. eine Ordnungsbusse bis zu 5000 Franken; c. eine Ordnungsbusse bis zu 1000 Franken für jeden Tag der Nichterfüllung;
+- b. eine Ordnungsbusse bis zu 5000 Franken;
+- c. eine Ordnungsbusse bis zu 1000 Franken für jeden Tag der Nichterfüllung;
 - d. eine Zwangsmassnahme wie Wegnahme einer beweglichen Sache oder Räumung eines Grundstückes; oder
 - e. eine Ersatzvornahme.
 
@@ -3148,7 +3177,7 @@ Der Entscheid über eine bedingte oder eine von einer Gegenleistung abhängige L
 
 <sup>3</sup> Die mit der Vollstreckung betraute Person kann die Hilfe der zuständigen Behörde in Anspruch nehmen.
 
-[^art_343-1]: SR 311.0
+[^art_343-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
 ##### Art. 344 Abgabe einer Willenserklärung <a id="art-344"></a>
 
@@ -3177,9 +3206,11 @@ Dritte, die von einem Vollstreckungsentscheid in ihren Rechten betroffen sind, k
 
 - a. die verpflichtete Partei in der Urkunde ausdrücklich erklärt hat, dass sie die direkte Vollstreckung anerkennt;
 - b. der Rechtsgrund der geschuldeten Leistung in der Urkunde erwähnt ist; und
-- c. die geschuldete Leistung: 1. in der Urkunde genügend bestimmt ist,
-- 2. in der Urkunde von der verpflichteten Partei anerkannt ist, und
-- 3. fällig ist.
+  die geschuldete Leistung:
+  - 1. in der Urkunde genügend bestimmt ist,
+  - 2. in der Urkunde von der verpflichteten Partei anerkannt ist, und
+  - 3. fällig ist.
+- c.
 
 ##### Art. 348 Ausnahmen <a id="art-348"></a>
 
@@ -3191,15 +3222,15 @@ Nicht direkt vollstreckbar sind Urkunden über Leistungen:
 - d. aus dem Arbeitsverhältnis und nach dem Arbeitsvermittlungsgesetz vom 6. Oktober 1989[^art_348-3];
 - e. aus Konsumentenverträgen (Art. 32).
 
-[^art_348-1]: SR 151.1
-[^art_348-2]: SR 822.14
-[^art_348-3]: SR 823.11
+[^art_348-1]: [SR **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
+[^art_348-2]: [SR **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
+[^art_348-3]: [SR **823.11**](https://fedlex.data.admin.ch/eli/cc/1991/392_392_392)
 
 ##### Art. 349 Urkunde über eine Geldleistung <a id="art-349"></a>
 
 Die vollstreckbare Urkunde über eine Geldleistung gilt als definitiver Rechtsöffnungstitel nach den Artikeln 80 und 81 SchKG[^art_349-1].
 
-[^art_349-1]: SR 281.1
+[^art_349-1]: [SR **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 
 ##### Art. 350 Urkunde über eine andere Leistung <a id="art-350"></a>
 
@@ -3225,9 +3256,10 @@ Die gerichtliche Beurteilung der geschuldeten Leistung bleibt in jedem Fall vorb
 
 <sup>1</sup> Die Bestimmungen dieses Teils gelten für Verfahren vor Schiedsgerichten mit Sitz in der Schweiz, sofern nicht die Bestimmungen des zwölften Kapitels des IPRG[^art_353-1] anwendbar sind.
 
-<sup>2</sup> Die Parteien können die Geltung dieses Teils durch eine ausdrückliche Erklärung in der Schiedsvereinbarung oder in einer späteren Übereinkunft ausschliessen und die Anwendung der Bestimmungen des zwölften Kapitels des IPRG vereinbaren. Die Erklärung bedarf der Form gemäss Artikel 358.
+<sup>2</sup> Die Parteien können die Geltung dieses Teils durch eine Erklärung in der Schiedsvereinbarung oder in einer späteren Übereinkunft ausschliessen und die Anwendung der Bestimmungen des zwölften Kapitels des IPRG vereinbaren. Die Erklärung bedarf der Form gemäss Artikel 358.[^art_353-2]
 
-[^art_353-1]: SR 291
+[^art_353-1]: [SR **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)
+[^art_353-2]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 #### Art. 354 Schiedsfähigkeit <a id="art-354"></a>
 
@@ -3256,7 +3288,13 @@ Gegenstand eines Schiedsverfahrens kann jeder Anspruch sein, über den die Parte
 - b. die Verlängerung der Amtsdauer des Schiedsgerichts;
 - c. die Unterstützung des Schiedsgerichts bei den Verfahrenshandlungen.
 
-### 2. Titel: Schiedsvereinbarung
+<sup>3</sup> Mit Ausnahme von Absatz 1 Buchstabe a entscheidet das zuständige staatliche Gericht im summarischen Verfahren.[^art_356-1]
+
+[^art_356-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+
+### 2. Titel: Schiedsvereinbarung und Schiedsklausel**[^2_titel_schiedsvereinbarung_und_schiedsk-1]**
+
+[^2_titel_schiedsvereinbarung_und_schiedsk-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 #### Art. 357 Schiedsvereinbarung <a id="art-357"></a>
 
@@ -3266,7 +3304,11 @@ Gegenstand eines Schiedsverfahrens kann jeder Anspruch sein, über den die Parte
 
 #### Art. 358 Form <a id="art-358"></a>
 
-Die Schiedsvereinbarung hat schriftlich oder in einer anderen Form zu erfolgen, die den Nachweis durch Text ermöglicht.
+<sup>1</sup> Die Schiedsvereinbarung hat schriftlich oder in einer anderen Form zu erfolgen, die den Nachweis durch Text ermöglicht.
+
+<sup>2</sup> Für Schiedsklauseln, die in einseitigen Rechtsgeschäften oder in Statuten vorgesehen sind, gelten die Bestimmungen dieses Teils sinngemäss.[^art_358-1]
+
+[^art_358-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 #### Art. 359 Bestreitung der Zuständigkeit des Schiedsgerichts <a id="art-359"></a>
 
@@ -3331,7 +3373,7 @@ Die Schiedsvereinbarung hat schriftlich oder in einer anderen Form zu erfolgen, 
 - a. durch Vereinbarung der Parteien;
 - b. auf Antrag einer Partei oder des Schiedsgerichts durch Entscheid des nach Artikel 356 Absatz 2 zuständigen staatlichen Gerichts.
 
-### 4. Titel: Ablehnung, Abberufung und Ersetzung der Mitglieder des Schiedsgerichts 
+### 4. Titel: Ablehnung, Abberufung und Ersetzung der Mitglieder des Schiedsgerichts
 
 #### Art. 367 Ablehnung eines Mitgliedes <a id="art-367"></a>
 
@@ -3341,7 +3383,9 @@ Die Schiedsvereinbarung hat schriftlich oder in einer anderen Form zu erfolgen, 
 - b. ein Ablehnungsgrund vorliegt, der in der von den Parteien vereinbarten Verfahrensordnung vorgesehen ist; oder
 - c. berechtigte Zweifel an seiner Unabhängigkeit oder Unparteilichkeit bestehen.
 
-<sup>2</sup> Eine Partei kann ein Mitglied, das sie ernannt hat oder an dessen Ernennung sie mitgewirkt hat, nur aus Gründen ablehnen, von denen sie erst nach der Ernennung Kenntnis erhalten hat. Der Ablehnungsgrund ist dem Schiedsgericht und der anderen Partei unverzüglich mitzuteilen.
+<sup>2</sup> Eine Partei kann ein Mitglied, das sie ernannt hat oder an dessen Ernennung sie mitgewirkt hat, nur aus Gründen ablehnen, von denen sie trotz gehöriger Aufmerksamkeit erst nach der Ernennung Kenntnis erhalten hat.[^art_367-1] Der Ablehnungsgrund ist dem Schiedsgericht und der anderen Partei unverzüglich mitzuteilen.
+
+[^art_367-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 #### Art. 368 Ablehnung des Schiedsgerichts <a id="art-368"></a>
 
@@ -3355,21 +3399,26 @@ Die Schiedsvereinbarung hat schriftlich oder in einer anderen Form zu erfolgen, 
 
 <sup>1</sup> Die Parteien können das Ablehnungsverfahren frei vereinbaren.
 
-<sup>2</sup> Haben sie nichts vereinbart, so ist das Ablehnungsgesuch schriftlich und begründet innert 30 Tagen seit Kenntnis des Ablehnungsgrundes an das abgelehnte Mitglied zu richten und den übrigen Mitgliedern mitzuteilen.
+<sup>2</sup> Haben sie nichts vereinbart und ist das Schiedsverfahren noch nicht abgeschlossen, so ist das Ablehnungsgesuch schriftlich und begründet innert 30 Tagen, seit die gesuchstellende Partei Kenntnis vom Ablehnungsgrund hat oder bei gehöriger Aufmerksamkeit haben konnte, an das abgelehnte Mitglied zu richten und den übrigen Mitgliedern mitzuteilen.[^art_369-1]
 
-<sup>3</sup> Bestreitet das abgelehnte Mitglied die Ablehnung, so kann die gesuchstellende Partei innert 30 Tagen einen Entscheid von der von den Parteien bezeichneten Stelle oder, wenn keine solche bezeichnet wurde, von dem nach Artikel 356 Absatz 2 zuständigen staatlichen Gericht verlangen.
+<sup>3</sup> Die gesuchstellende Partei kann innert 30 Tagen seit Einreichung des Ablehnungsgesuchs einen Entscheid von der von den Parteien bezeichneten Stelle oder, wenn keine solche bezeichnet wurde, von dem nach Artikel 356 Absatz 2 zuständigen staatlichen Gericht verlangen.[^art_369-2]
 
 <sup>4</sup> Haben die Parteien nichts anderes vereinbart, so kann das Schiedsgericht während des Ablehnungsverfahrens das Verfahren ohne Ausschluss der abgelehnten Personen bis und mit Schiedsspruch weiterführen.
 
 <sup>5</sup> Der Entscheid über die Ablehnung kann nur zusammen mit dem ersten Schiedsspruch angefochten werden.
 
+[^art_369-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_369-2]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+
 #### Art. 370 Abberufung <a id="art-370"></a>
 
 <sup>1</sup> Jedes Mitglied des Schiedsgerichts kann durch schriftliche Vereinbarung der Parteien abberufen werden.
 
-<sup>2</sup> Ist ein Mitglied des Schiedsgerichts ausser Stande, seine Aufgabe innert nützlicher Frist oder mit der gehörigen Sorgfalt zu erfüllen, so kann auf Antrag einer Partei die von den Parteien bezeichnete Stelle oder, wenn keine solche bezeichnet wurde, das nach Artikel 356 Absatz 2 zuständige staatliche Gericht dieses Mitglied absetzen.
+<sup>2</sup> Ist ein Mitglied des Schiedsgerichts ausser Stande, seine Aufgaben innert nützlicher Frist oder mit gehöriger Sorgfalt zu erfüllen und haben die Parteien nichts anderes vereinbart, so kann auf Antrag einer Partei die von den Parteien bezeichnete Stelle oder, wenn keine solche bezeichnet wurde, das nach Artikel 356 Absatz 2 zuständige staatliche Gericht dieses Mitglied absetzen.[^art_370-1]
 
 <sup>3</sup> Für die Anfechtung eines solchen Entscheides gilt Artikel 369 Absatz 5.
+
+[^art_370-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 #### Art. 371 Ersetzung eines Mitglieds des Schiedsgerichts <a id="art-371"></a>
 
@@ -3408,7 +3457,9 @@ Die Schiedsvereinbarung hat schriftlich oder in einer anderen Form zu erfolgen, 
 
 <sup>5</sup> Jede Partei kann sich vertreten lassen.
 
-<sup>6</sup> Verstösse gegen die Verfahrensregeln sind sofort zu rügen, andernfalls können sie später nicht mehr geltend gemacht werden.
+<sup>6</sup> Verstösse gegen die Verfahrensregeln sind sofort zu rügen, nachdem sie erkannt wurden oder bei gehöriger Aufmerksamkeit erkennbar waren; andernfalls können sie später nicht mehr geltend gemacht werden.[^art_373-1]
+
+[^art_373-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 #### Art. 374 Vorsorgliche Massnahmen, Sicherheit und Schadenersatz <a id="art-374"></a>
 
@@ -3492,7 +3543,8 @@ Haben die Parteien nichts anderes vereinbart, so kann das Schiedsgericht das Ver
 
 - a. die Zusammensetzung des Schiedsgerichts;
 - b. die Angabe des Sitzes des Schiedsgerichts;
-- c. die Bezeichnung der Parteien und ihrer Vertretung; d. die Rechtsbegehren der Parteien oder, bei Fehlen von Anträgen, eine Umschreibung der Streitfrage;
+- c. die Bezeichnung der Parteien und ihrer Vertretung;
+- d. die Rechtsbegehren der Parteien oder, bei Fehlen von Anträgen, eine Umschreibung der Streitfrage;
 - e. sofern die Parteien nicht darauf verzichtet haben: die Darstellung des Sachverhaltes, die rechtlichen Entscheidungsgründe und gegebenenfalls die Billigkeitserwägungen;
 - f. das Dispositiv in der Sache sowie die Höhe und die Verteilung der Verfahrenskosten und der Parteientschädigung;
 - g. das Datum des Schiedsspruches.
@@ -3525,7 +3577,9 @@ Mit der Eröffnung hat der Schiedsspruch die Wirkung eines rechtskräftigen und 
 
 <sup>2</sup> Der Antrag ist innert 30 Tagen seit Entdecken des Fehlers oder der erläuterungs- und ergänzungsbedürftigen Teile des Schiedsspruches zu stellen, spätestens aber innert eines Jahres seit Zustellung des Schiedsspruches.
 
-<sup>3</sup> Der Antrag hemmt die Rechtsmittelfristen nicht. Wird eine Partei durch den Ausgang dieses Verfahrens beschwert, so läuft für sie bezüglich dieses Punktes die Rechtsmittelfrist von neuem.
+<sup>3</sup> Der Antrag hemmt die Rechtsmittelfristen nicht. Bezüglich des berichtigten, erläuterten oder ergänzten Teils des Schiedsspruchs läuft die Rechtsmittelfrist von Neuem.[^art_388-1]
+
+[^art_388-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 ### 7. Titel: Rechtsmittel
 
@@ -3537,7 +3591,7 @@ Mit der Eröffnung hat der Schiedsspruch die Wirkung eines rechtskräftigen und 
 
 <sup>2</sup> Für das Verfahren gelten die Bestimmungen des Bundesgerichtsgesetzes vom 17. Juni 2005[^art_389-1], soweit dieses Kapitel nichts anderes bestimmt.
 
-[^art_389-1]: SR 173.110
+[^art_389-1]: [SR **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
 
 ##### Art. 390 Beschwerde an das kantonale Gericht <a id="art-390"></a>
 
@@ -3563,7 +3617,8 @@ Ein Schiedsspruch kann nur angefochten werden, wenn:
 - a. die Einzelschiedsrichterin oder der Einzelschiedsrichter vorschriftswidrig ernannt oder das Schiedsgericht vorschriftswidrig zusammengesetzt worden ist;
 - b. sich das Schiedsgericht zu Unrecht für zuständig oder für unzuständig erklärt hat;
 - c. das Schiedsgericht über Streitpunkte entschieden hat, die ihm nicht unterbreitet wurden, oder wenn es Rechtsbegehren unbeurteilt gelassen hat;
-- d. der Grundsatz der Gleichbehandlung der Parteien oder der Grundsatz des rechtlichen Gehörs verletzt wurde; e. er im Ergebnis willkürlich ist, weil er auf offensichtlich aktenwidrigen tatsächlichen Feststellungen oder auf einer offensichtlichen Verletzung des Rechts oder der Billigkeit beruht;
+- d. der Grundsatz der Gleichbehandlung der Parteien oder der Grundsatz des rechtlichen Gehörs verletzt wurde;
+- e. er im Ergebnis willkürlich ist, weil er auf offensichtlich aktenwidrigen tatsächlichen Feststellungen oder auf einer offensichtlichen Verletzung des Rechts oder der Billigkeit beruht;
 - f. die vom Schiedsgericht festgesetzten Entschädigungen und Auslagen der Mitglieder des Schiedsgerichts offensichtlich zu hoch sind.
 
 ##### Art. 394 Rückweisung zur Berichtigung oder Ergänzung <a id="art-394"></a>
@@ -3574,11 +3629,13 @@ Die Rechtsmittelinstanz kann den Schiedsspruch nach Anhörung der Parteien an da
 
 <sup>1</sup> Wird der Schiedsspruch nicht an das Schiedsgericht zurückgewiesen oder von diesem nicht fristgerecht berichtigt oder ergänzt, so entscheidet die Rechtsmittelinstanz über die Beschwerde und hebt bei deren Gutheissung den Schiedsspruch auf.
 
-<sup>2</sup> Wird der Schiedsspruch aufgehoben, so entscheidet das Schiedsgericht nach Massgabe der Erwägungen im Rückweisungsentscheid neu.
+<sup>2</sup> Wird der Schiedsspruch aufgehoben, so entscheidet das Schiedsgericht nach Massgabe der Erwägungen im Rückweisungsentscheid neu. Ist es nicht mehr vollständig, so ist Artikel 371 anwendbar.[^art_395-1]
 
 <sup>3</sup> Die Aufhebung kann auf einzelne Teile des Schiedsspruches beschränkt werden, sofern die andern nicht davon abhängen.
 
 <sup>4</sup> Wird der Schiedsspruch wegen offensichtlich zu hoher Entschädigungen und Auslagen angefochten, so kann die Rechtsmittelinstanz über diese selber entscheiden.
+
+[^art_395-1]: Zweiter Satz eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 #### 2. Kapitel: Revision
 
@@ -3588,15 +3645,17 @@ Die Rechtsmittelinstanz kann den Schiedsspruch nach Anhörung der Parteien an da
 
 - a. sie nachträglich erhebliche Tatsachen erfährt oder entscheidende Beweismittel findet, die sie im früheren Verfahren nicht beibringen konnte; ausgeschlossen sind Tatsachen und Beweismittel, die erst nach dem Schiedsspruch entstanden sind;
 - b. wenn ein Strafverfahren ergeben hat, dass durch ein Verbrechen oder ein Vergehen zum Nachteil der betreffenden Partei auf den Schiedsspruch eingewirkt wurde; eine Verurteilung durch das Strafgericht ist nicht erforderlich; ist das Strafverfahren nicht durchführbar, so kann der Beweis auf andere Weise erbracht werden;
-- c. geltend gemacht wird, dass die Klageanerkennung, der Klagerückzug oder der schiedsgerichtliche Vergleich unwirksam ist.
+- c. geltend gemacht wird, dass die Klageanerkennung, der Klagerückzug oder der schiedsgerichtliche Vergleich unwirksam ist;
+- d.[^art_396-1] ein Ablehnungsgrund gemäss Artikel 367 Absatz 1 Buchstabe c trotz gehöriger Aufmerksamkeit erst nach Abschluss des Schiedsverfahrens entdeckt wurde und kein anderes Rechtsmittel zur Verfügung steht.
 
-<sup>2</sup> Die Revision wegen Verletzung der EMRK[^art_396-1] kann verlangt werden, wenn:
+<sup>2</sup> Die Revision wegen Verletzung der EMRK[^art_396-2] kann verlangt werden, wenn:
 
 - a. der Europäische Gerichtshof für Menschenrechte in einem endgültigen Urteil festgestellt hat, dass die EMRK oder die Protokolle dazu verletzt worden sind;
 - b. eine Entschädigung nicht geeignet ist, die Folgen der Verletzung auszugleichen; und
 - c. die Revision notwendig ist, um die Verletzung zu beseitigen.
 
-[^art_396-1]: SR 0.101
+[^art_396-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_396-2]: [SR **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
 
 ##### Art. 397 Fristen <a id="art-397"></a>
 
@@ -3644,9 +3703,9 @@ Die Koordination von Bestimmungen anderer Erlasse mit diesem Gesetz wird in Anha
 
 ### 3. Titel: Übergangsbestimmungen
 
-#### 1. Kapitel: Übergangsbestimmungen vom 19. Dezember 2008[^1_kapitel_übergangsbestimmungen_vom_19_d-1]
+#### 1. Kapitel: Übergangsbestimmungen vom 19. Dezember 2008**[^1_kapitel_übergangsbestimmungen_vom_19_d-1]**
 
-[^1_kapitel_übergangsbestimmungen_vom_19_d-1]: Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719). 
+[^1_kapitel_übergangsbestimmungen_vom_19_d-1]: Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in Kraft seit 1. Mai 2013 ([AS **2013** 851](https://fedlex.data.admin.ch/eli/oc/2013/178); [BBl **2012** 5707](https://fedlex.data.admin.ch/eli/fga/2012/860)[5719](https://fedlex.data.admin.ch/eli/fga/2012/862)).
 
 ##### Art. 404 Weitergelten des bisherigen Rechts <a id="art-404"></a>
 
@@ -3674,43 +3733,39 @@ Die Gültigkeit einer Gerichtsstandsvereinbarung bestimmt sich nach dem Recht, d
 
 <sup>4</sup> Für Verfahren vor den nach Artikel 356 zuständigen staatlichen Gerichten, die bei Inkrafttreten dieses Gesetzes rechtshängig sind, gilt das bisherige Recht.
 
-#### 2. Kapitel:[^2_kapitel_159-1]
+#### 2. Kapitel:**[^2_kapitel_übergangsbestimmung_zur_änderu-1]** Übergangsbestimmung zur Änderung vom 28. September 2012
 
-[^2_kapitel_159-1]: Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719). 
+[^2_kapitel_übergangsbestimmung_zur_änderu-1]: Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in Kraft seit 1. Mai 2013 ([AS **2013** 851](https://fedlex.data.admin.ch/eli/oc/2013/178); [BBl **2012** 5707](https://fedlex.data.admin.ch/eli/fga/2012/860)[5719](https://fedlex.data.admin.ch/eli/fga/2012/862)).
 
-##### Übergangsbestimmung zur Änderung vom 28. September 2012
-
-###### Art. 407a <a id="art-407a"></a>
+##### Art. 407*a* <a id="art-407a"></a>
 
 In Verfahren, die bei Inkrafttreten der Änderung vom 28. September 2012 dieses Gesetzes rechtshängig sind, gilt für Verfahrenshandlungen ab dem Zeitpunkt des Inkrafttretens das neue Recht.
 
-#### 3. Kapitel:[^3_kapitel_160_übergangsbestimmung_zur_än-1] Übergangsbestimmung zur Änderung vom 20. März 2015
+#### 3. Kapitel:**[^3_kapitel_übergangsbestimmung_zur_änderu-1]** Übergangsbestimmung zur Änderung vom 20. März 2015
 
-[^3_kapitel_160_übergangsbestimmung_zur_än-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529). 
+[^3_kapitel_übergangsbestimmung_zur_änderu-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
-##### Art. 407b <a id="art-407b"></a>
+##### Art. 407*b* <a id="art-407b"></a>
 
 <sup>1</sup> Für Verfahren, die bei Inkrafttreten der Änderung vom 20. März 2015 rechtshängig sind, gilt das neue Recht.
 
 <sup>2</sup> Neue Rechtsbegehren, die durch den Wechsel des anwendbaren Rechts veranlasst werden, sind zulässig; nicht angefochtene Teile eines Entscheids bleiben verbindlich, sofern sie sachlich nicht derart eng mit noch zu beurteilenden Rechtsbegehren zusammenhängen, dass sinnvollerweise eine Gesamtbeurteilung stattfinden muss.
 
-#### 4. Kapitel:[^4_kapitel_161_übergangsbestimmung_zur_än-1] Übergangsbestimmung zur Änderung vom 19. Juni 2015
+#### 4. Kapitel:**[^4_kapitel_übergangsbestimmung_zur_änderu-1]** Übergangsbestimmung zur Änderung vom 19. Juni 2015
 
-[^4_kapitel_161_übergangsbestimmung_zur_än-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887). 
+[^4_kapitel_übergangsbestimmung_zur_änderu-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 ([AS **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [BBl **2013** 4887](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
-##### Art. 407c <a id="art-407c"></a>
+##### Art. 407*c* <a id="art-407c"></a>
 
 <sup>1</sup> In Scheidungsverfahren, die beim Inkrafttreten der Änderung vom 19. Juni 2015 rechtshängig sind, gilt das neue Recht.
 
 <sup>2</sup> Neue Rechtsbegehren, die durch den Wandel des anwendbaren Rechts veranlasst werden, sind zulässig; nicht angefochtene Teile des Urteils bleiben verbindlich, sofern sie sachlich nicht derart eng mit noch zu beurteilenden Rechtsbegehren zusammenhängen, dass sinnvollerweise eine Gesamtbeurteilung stattfinden muss.
 
-#### 5. Kapitel:[^5_kapitel_162-1]
+#### 5. Kapitel:**[^5_kapitel_übergangsbestimmung_zur_änderu-1]** Übergangsbestimmung zur Änderung vom 14. Dezember 2018
 
-[^5_kapitel_162-1]: Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 (AS 2019 2273; BBl 2017 7307). 
+[^5_kapitel_übergangsbestimmung_zur_änderu-1]: Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 
-##### Übergangsbestimmung zur Änderung vom 14. Dezember 2018
-
-###### Art. 407d <a id="art-407d"></a>
+##### Art. 407*d* <a id="art-407d"></a>
 
 Für Verfahren, die bei Inkrafttreten der Änderung vom 14. Dezember 2018 rechtshängig sind, gilt das neue Recht.
 
@@ -3720,1137 +3775,64 @@ Für Verfahren, die bei Inkrafttreten der Änderung vom 14. Dezember 2018 rechts
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten. Anhang 1 (Art. 402)
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-#### Aufhebung und Änderung bisherigen Rechts
+Datum des Inkrafttreten: 1. Januar 2011[^art_408-1]
+
+[^art_408-1]: BRB vom 31. März 2010
+
+## Anhang 1
+
+(Art. 402)
+
+### Aufhebung und Änderung bisherigen Rechts
 
 #### I. Aufhebung bisherigen Rechts
 
 Das Gerichtsstandsgesetz vom 24. März 2000[^i_aufhebung_bisherigen_rechts-1] wird aufgehoben.
 
-[^i_aufhebung_bisherigen_rechts-1]: [AS 2000 2355, 2004 2617 Anhang Ziff. 3, 2005 5685 Anhang Ziff. 14, 2006 5379 Anhang Ziff. II 2] 
+[^i_aufhebung_bisherigen_rechts-1]: [[AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374), [**2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320)Anhang Ziff. 3, [**2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782)Anhang Ziff. 14, [**2006** 5379](https://fedlex.data.admin.ch/eli/oc/2006/822)Anhang Ziff. II 2]
 
 #### II. Änderung bisherigen Rechts
 
-Die nachstehenden Bundesgesetze werden wie folgt geändert: Anhang 2 (Art. 403)
+Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-#### Koordinationsbestimmungen
+…[^ii_änderung_bisherigen_rechts-1]
 
-##### 1. Koordination der Zivilprozessordnung mit dem neuen Kernenergiehaftpflichtgesetz 
+[^ii_änderung_bisherigen_rechts-1]: Die Änderungen können unter [AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262)konsultiert werden.
 
-Unabhängig davon, ob das Kernenergiehaftpflichtgesetz vom 13. Juni 2008[^1_koordination_der_zivilprozessordnung_m-1] (neues KHG) oder die Zivilprozessordnung vom 19. Dezember 2008 (ZPO) zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten die ZPO wie folgt geändert:
+## Anhang 2
 
-Art. 5 Abs. 1 Bst. e
+(Art. 403)
 
-<sup>1</sup> Das kantonale Recht bezeichnet das Gericht, welches als einzige kantonale Instanz zuständig ist für:
+### Koordinationsbestimmungen
 
-- e. Streitigkeiten nach dem Kernenergiehaftpflichtgesetz vom 13. Juni 2008[^1_koordination_der_zivilprozessordnung_m-2];
+#### 1. Koordination der Zivilprozessordnung mit dem neuen Kernenergiehaftpflichtgesetz
 
-[^1_koordination_der_zivilprozessordnung_m-1]: SR 732.44; BBl 2008 5339
-[^1_koordination_der_zivilprozessordnung_m-2]: SR 732.44; BBl 2008 5339
+*Unabhängig davon, ob das Kernenergiehaftpflichtgesetz vom 13. Juni 2008*[^1_koordination_der_zivilprozessordnung_m-1] *(ne**u**es KHG) oder die Zivilprozessordnung vom 19. Dezember 2008 (ZPO) zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeit**i**gem Inkrafttreten die ZPO wie folgt geändert:*
 
-###### Art. 38a Nuklearschäden <a id="art-38a"></a>
+[^1_koordination_der_zivilprozessordnung_m-1]: [SR **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43); [BBl **2008** 5339](https://fedlex.data.admin.ch/eli/fga/2008/954)
 
-<sup>1</sup> Für Klagen aus nuklearen Ereignissen ist zwingend das Gericht des Kantons zuständig, auf dessen Gebiet das Ereignis eingetreten ist.
+Art. 5 Abs. 1 Bst. e1 Das kantonale Recht bezeichnet das Gericht, welches als einzige kantonale Instanz zuständig ist für: - e. Streitigkeiten nach dem Kernenergiehaftpflichtgesetz vom 13. Juni 2008[^1_koordination_der_zivilprozessordnung_m-2];
 
-<sup>2</sup> Kann dieser Kanton nicht mit Sicherheit bestimmt werden, so ist zwingend das Gericht des Kantons zuständig, in welchem die Kernanlage des haftpflichtigen Inhabers gelegen ist.
+[^1_koordination_der_zivilprozessordnung_m-2]: [SR **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43); [BBl **2008** 5339](https://fedlex.data.admin.ch/eli/fga/2008/954)
 
-<sup>3</sup> Bestehen nach diesen Regeln mehrere Gerichtsstände, so ist zwingend das Gericht des Kantons zuständig, der die engste Verbindung zum Ereignis aufweist und am meisten von seinen Auswirkungen betroffen ist.
+*Art. 38a* Nuklearschäden1 Für Klagen aus nuklearen Ereignissen ist zwingend das Gericht des Kantons zuständig, auf dessen Gebiet das Ereignis eingetreten ist. 2 Kann dieser Kanton nicht mit Sicherheit bestimmt werden, so ist zwingend das Gericht des Kantons zuständig, in welchem die Kernanlage des haftpflichtigen Inhabers gelegen ist. 3 Bestehen nach diesen Regeln mehrere Gerichtsstände, so ist zwingend das Gericht des Kantons zuständig, der die engste Verbindung zum Ereignis aufweist und am meisten von seinen Auswirkungen betroffen ist.
 
-##### 2. Koordination von Ziffer 19 des Anhangs 1 mit dem neuen KHG
+#### 2. Koordination von Ziffer 19 des Anhangs 1 mit dem neuen KHG
 
-Unabhängig davon, ob das neue KHG[^2_koordination_von_ziffer_19_des_anhangs-1] oder die ZPO zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten Ziffer 19 des Anhangs 1 der ZPO gegenstandslos und das neue KHG wird gemäss Ziffer 20 des Anhangs 1 der ZPO geändert.
+*Unabhängig davon, ob das neue KHG*[^2_koordination_von_ziffer_19_des_anhangs-1] *oder die ZPO zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkraf**t**treten Ziffer 19 des Anhangs 1 der ZPO gegenstandslos und das neue KHG wird gemäss Ziffer 20 des Anhangs 1 der ZPO geändert.*
 
-[^2_koordination_von_ziffer_19_des_anhangs-1]: SR 732.44; BBl 2008 5339
+[^2_koordination_von_ziffer_19_des_anhangs-1]: [SR **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43); [BBl **2008** 5339](https://fedlex.data.admin.ch/eli/fga/2008/954)
 
-##### 3. Koordination mit der Änderung vom 19. Dezember 2008 des ZGB (Erwachsenenschutz, Personenrecht und Kindesrecht) 
+#### 3. Koordination mit der Änderung vom 19. Dezember 2008 des ZGB (Erwachsenenschutz, Personenrecht und Kindesrecht)
 
-Unabhängig davon, ob die Änderung vom 19. Dezember 2008[^3_koordination_mit_der_änderung_vom_19_d-1] des ZGB (Erwachsenenschutz, Personenrecht und Kindesrecht) oder die ZPO zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten die ZPO wie folgt geändert:
+*Unabhängig davon, ob die Änderung vom 19. Dezember 2008*[^3_koordination_mit_der_änderung_vom_19_d-1] *des ZGB (Erwac**h**se**nenschutz, Persone**n**recht und Kindesrecht) oder die ZPO zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleich**zei**t**i**gem Inkrafttreten die ZPO wie folgt geändert:*
 
-[^3_koordination_mit_der_änderung_vom_19_d-1]: SR 210
+[^3_koordination_mit_der_änderung_vom_19_d-1]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 
-#### Inhaltsverzeichnis
+…[^3_koordination_mit_der_änderung_vom_19_d-2]
 
-## 1. Teil: Allgemeine Bestimmungen
+[^3_koordination_mit_der_änderung_vom_19_d-2]: Die Änderungen können unter [AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262)konsultiert werden.
 
-### 1. Titel: Gegenstand und Geltungsbereich
-
-Gegenstand ..................................................................................... Art. 1
-
-Internationale Verhältnisse ............................................................. Art. 2
-
-Organisation der Gerichte und der Schlichtungsbehörden ............. Art. 3
-
-### 2. Titel: Zuständigkeit der Gerichte und Ausstand
-
-#### 1. Kapitel: Sachliche und funktionelle Zuständigkeit
-
-Grundsätze ...................................................................................... Art. 4
-
-Einzige kantonale Instanz ............................................................... Art. 5
-
-Handelsgericht ................................................................................ Art. 6
-
-Gericht bei Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung ........................................................ Art. 7
-
-Direkte Klage beim oberen Gericht ................................................ Art. 8
-
-#### 2. Kapitel: Örtliche Zuständigkeit
-
-##### 1. Abschnitt: Allgemeine Bestimmungen
-
-Zwingende Zuständigkeit ............................................................... Art. 9
-
-Wohnsitz und Sitz ......................................................................... Art. 10
-
-Aufenthaltsort ............................................................................... Art. 11
-
-Niederlassung ............................................................................... Art. 12
-
-Vorsorgliche Massnahmen ........................................................... Art. 13
-
-Widerklage ................................................................................... Art. 14
-
-Streitgenossenschaft und Klagenhäufung ..................................... Art. 15
-
-Streitverkündungsklage ................................................................ Art. 16
-
-Gerichtsstandsvereinbarung ......................................................... Art. 17
-
-Einlassung ..................................................................................... Art. 18
-
-Freiwillige Gerichtsbarkeit ........................................................... Art. 19
-
-##### 2. Abschnitt: Personenrecht
-
-Persönlichkeits- und Datenschutz ................................................. Art. 20
-
-Todes- und Verschollenerklärung ................................................ Art. 21
-
-Bereinigung des Zivilstandsregisters ............................................ Art. 22
-
-##### 3. Abschnitt: Familienrecht
-
-Eherechtliche Gesuche und Klagen .............................................. Art. 23
-
-Gesuche und Klagen bei eingetragener Partnerschaft .................. Art. 24
-
-Feststellung und Anfechtung des Kindesverhältnisses ................. Art. 25
-
-Unterhalts- und Unterstützungsklagen ......................................... Art. 26 Ansprüche der unverheirateten Mutter ........................................ Art. 27
-
-##### 4. Abschnitt: Erbrecht
-
-..................................................................................................... Art. 28
-
-##### 5. Abschnitt: Sachenrecht
-
-Grundstücke ................................................................................. Art. 29
-
-Bewegliche Sachen ...................................................................... Art. 30
-
-##### 6. Abschnitt: Klagen aus Vertrag
-
-Grundsatz ..................................................................................... Art. 31
-
-Konsumentenvertrag .................................................................... Art. 32
-
-Miete und Pacht unbeweglicher Sachen ...................................... Art. 33
-
-Arbeitsrecht .................................................................................. Art. 34
-
-Verzicht auf die gesetzlichen Gerichtsstände .............................. Art. 35
-
-##### 7. Abschnitt: Klagen aus unerlaubter Handlung
-
-Grundsatz ..................................................................................... Art. 36
-
-Schadenersatz bei ungerechtfertigten vorsorglichen Massnahmen ................................................................................ Art. 37
-
-Motorfahrzeug- und Fahrradunfälle ............................................ Art. 38
-
-Adhäsionsklage ............................................................................ Art. 39
-
-##### 8. Abschnitt: Handelsrecht
-
-Gesellschaftsrecht ........................................................................ Art. 40
-
-Aufgehoben .................................................................................. Art. 41
-
-Fusionen, Spaltungen, Umwandlungen und Vermögensübertragungen ............................................................ Art. 42
-
-Kraftloserklärung von Wertpapieren und Versicherungspolicen; Zahlungsverbot ....................................... Art. 43
-
-Anleihensobligationen ................................................................. Art. 44
-
-Kollektivanlagen .......................................................................... Art. 45
-
-##### 9. Abschnitt: Schuldbetreibungs- und Konkursrecht
-
-..................................................................................................... Art. 46
-
-#### 3. Kapitel: Ausstand
-
-Ausstandsgründe .......................................................................... Art. 47
-
-Mitteilungspflicht ........................................................................ Art. 48
-
-Ausstandsgesuch .......................................................................... Art. 49
-
-Entscheid ...................................................................................... Art. 50
-
-Folgen der Verletzung der Ausstandsvorschriften ...................... Art. 51
-
-### 3. Titel: Verfahrensgrundsätze und Prozessvoraussetzungen 
-
-#### 1. Kapitel: Verfahrensgrundsätze
-
-Handeln nach Treu und Glauben .................................................. Art. 52
-
-Rechtliches Gehör ........................................................................ Art. 53
-
-Öffentlichkeit des Verfahrens ....................................................... Art. 54
-
-Verhandlungs- und Untersuchungsgrundsatz ............................... Art. 55
-
-Gerichtliche Fragepflicht .............................................................. Art. 56
-
-Rechtsanwendung von Amtes wegen ........................................... Art. 57
-
-Dispositions- und Offizialgrundsatz ............................................. Art. 58
-
-#### 2. Kapitel: Prozessvoraussetzungen
-
-Grundsatz ...................................................................................... Art. 59
-
-Prüfung der Prozessvoraussetzungen ........................................... Art. 60
-
-Schiedsvereinbarung ..................................................................... Art. 61
-
-### 4. Titel: Rechtshängigkeit und Folgen des Klagerückzugs 
-
-Beginn der Rechtshängigkeit ........................................................ Art. 62
-
-Rechtshängigkeit bei fehlender Zuständigkeit und falscher Verfahrensart ................................................................................ Art. 63
-
-Wirkungen der Rechtshängigkeit ................................................. Art. 64
-
-Folgen des Klagerückzugs ............................................................ Art. 65
-
-### 5. Titel: Die Parteien und die Beteiligung Dritter
-
-#### 1. Kapitel: Partei- und Prozessfähigkeit
-
-Parteifähigkeit ............................................................................... Art. 66
-
-Prozessfähigkeit ............................................................................ Art. 67
-
-#### 2. Kapitel: Parteivertretung
-
-Vertragliche Vertretung ................................................................ Art. 68
-
-Unvermögen der Partei ................................................................. Art. 69
-
-#### 3. Kapitel: Streitgenossenschaft
-
-Notwendige Streitgenossenschaft ................................................. Art. 70
-
-Einfache Streitgenossenschaft ...................................................... Art. 71
-
-Gemeinsame Vertretung ............................................................... Art. 72
-
-#### 4. Kapitel: Intervention
-
-##### 1. Abschnitt: Hauptintervention
-
-...................................................................................................... Art. 73
-
-##### 2. Abschnitt: Nebenintervention
-
-Grundsatz ..................................................................................... Art. 74
-
-Gesuch ......................................................................................... Art. 75
-
-Rechte der intervenierenden Person ............................................ Art. 76
-
-Wirkungen der Intervention ......................................................... Art. 77
-
-#### 5. Kapitel: Streitverkündung
-
-##### 1. Abschnitt: Einfache Streitverkündung
-
-Grundsätze ................................................................................... Art. 78
-
-Stellung der streitberufenen Person ............................................. Art. 79
-
-Wirkungen der Streitverkündung ................................................ Art. 80
-
-##### 2. Abschnitt: Streitverkündungsklage
-
-Grundsätze ................................................................................... Art. 81
-
-Verfahren ..................................................................................... Art. 82
-
-#### 6. Kapitel: Parteiwechsel
-
-..................................................................................................... Art. 83
-
-### 6. Titel: Klagen
-
-Leistungsklage ............................................................................. Art. 84
-
-Unbezifferte Forderungsklage ..................................................... Art. 85
-
-Teilklage ...................................................................................... Art. 86
-
-Gestaltungsklage .......................................................................... Art. 87
-
-Feststellungsklage ........................................................................ Art. 88
-
-Verbandsklage ............................................................................. Art. 89
-
-Klagenhäufung ............................................................................. Art. 90
-
-### 7. Titel: Streitwert
-
-Grundsatz ..................................................................................... Art. 91
-
-Wiederkehrende Nutzungen und Leistungen ............................... Art. 92
-
-Streitgenossenschaft und Klagenhäufung .................................... Art. 93
-
-Widerklage ................................................................................... Art. 94
-
-### 8. Titel: Prozesskosten und unentgeltliche Rechtspflege 
-
-#### 1. Kapitel: Prozesskosten
-
-Begriffe ........................................................................................ Art. 95
-
-Tarife ............................................................................................ Art. 96
-
-Aufklärung über die Prozesskosten ............................................. Art. 97
-
-Kostenvorschuss .......................................................................... Art. 98 Sicherheit für die Parteientschädigung ......................................... Art. 99
-
-Art und Höhe der Sicherheit ....................................................... Art. 100
-
-Leistung des Vorschusses und der Sicherheit ............................ Art. 101
-
-Vorschuss für Beweiserhebungen .............................................. Art. 102
-
-Rechtsmittel ................................................................................ Art. 103
-
-#### 2. Kapitel: Verteilung und Liquidation der Prozesskosten
-
-Entscheid über die Prozesskosten ............................................... Art. 104
-
-Festsetzung und Verteilung der Prozesskosten .......................... Art. 105
-
-Verteilungsgrundsätze ................................................................ Art. 106
-
-Verteilung nach Ermessen .......................................................... Art. 107
-
-Unnötige Prozesskosten .............................................................. Art. 108
-
-Verteilung bei Vergleich ............................................................ Art. 109
-
-Rechtsmittel ................................................................................ Art. 110
-
-Liquidation der Prozesskosten .................................................... Art. 111
-
-Stundung, Erlass, Verjährung und Verzinsung der Gerichtskosten ............................................................................ Art. 112
-
-#### 3. Kapitel: Besondere Kostenregelungen
-
-Schlichtungsverfahren ................................................................ Art. 113
-
-Entscheidverfahren ..................................................................... Art. 114
-
-Kostentragungspflicht ................................................................. Art. 115
-
-Kostenbefreiung nach kantonalem Recht ................................... Art. 116
-
-#### 4. Kapitel: Unentgeltliche Rechtspflege
-
-Anspruch ..................................................................................... Art. 117
-
-Umfang ....................................................................................... Art. 118
-
-Gesuch und Verfahren ................................................................ Art. 119
-
-Entzug der unentgeltlichen Rechtspflege ................................... Art. 120
-
-Rechtsmittel ................................................................................ Art. 121
-
-Liquidation der Prozesskosten .................................................... Art. 122
-
-Nachzahlung ............................................................................... Art. 123
-
-### 9. Titel: Prozessleitung, prozessuales Handeln und Fristen 
-
-#### 1. Kapitel: Prozessleitung
-
-Grundsätze .................................................................................. Art. 124
-
-Vereinfachung des Prozesses ..................................................... Art. 125
-
-Sistierung des Verfahrens ........................................................... Art. 126
-
-Überweisung bei zusammenhängenden Verfahren .................... Art. 127
-
-Verfahrensdisziplin und mutwillige Prozessführung ................. Art. 128
-
-#### 2. Kapitel: Formen des prozessualen Handelns
-
-##### 1. Abschnitt: Verfahrenssprache
-
-................................................................................................... Art. 129
-
-##### 2. Abschnitt: Eingaben der Parteien
-
-Form ........................................................................................... Art. 130
-
-Anzahl ........................................................................................ Art. 131
-
-Mangelhafte, querulatorische und rechtsmissbräuchliche Eingaben .................................................................................... Art. 132
-
-##### 3. Abschnitt: Gerichtliche Vorladung
-
-Inhalt .......................................................................................... Art. 133
-
-Zeitpunkt .................................................................................... Art. 134
-
-Verschiebung des Erscheinungstermins .................................... Art. 135
-
-##### 4. Abschnitt: Gerichtliche Zustellung
-
-Zuzustellende Urkunden ............................................................ Art. 136
-
-Bei Vertretung ........................................................................... Art. 137
-
-Form ........................................................................................... Art. 138
-
-Elektronische Zustellung ........................................................... Art. 139
-
-Zustellungsdomizil .................................................................... Art. 140
-
-Öffentliche Bekanntmachung .................................................... Art. 141
-
-#### 3. Kapitel: Fristen, Säumnis und Wiederherstellung
-
-##### 1. Abschnitt: Fristen
-
-Beginn und Berechnung ............................................................ Art. 142
-
-Einhaltung .................................................................................. Art. 143
-
-Erstreckung ................................................................................ Art. 144
-
-Stillstand der Fristen .................................................................. Art. 145
-
-Wirkungen des Stillstandes ........................................................ Art. 146
-
-##### 2. Abschnitt: Säumnis und Wiederherstellung
-
-Säumnis und Säumnisfolgen ...................................................... Art. 147
-
-Wiederherstellung ...................................................................... Art. 148
-
-Verfahren der Wiederherstellung .............................................. Art. 149
-
-### 10. Titel: Beweis
-
-#### 1. Kapitel: Allgemeine Bestimmungen
-
-Beweisgegenstand ...................................................................... Art. 150
-
-Bekannte Tatsachen ................................................................... Art. 151
-
-Recht auf Beweis ....................................................................... Art. 152
-
-Beweiserhebung von Amtes wegen ........................................... Art. 153 Beweisverfügung ........................................................................ Art. 154
-
-Beweisabnahme .......................................................................... Art. 155
-
-Wahrung schutzwürdiger Interessen .......................................... Art. 156
-
-Freie Beweiswürdigung .............................................................. Art. 157
-
-Vorsorgliche Beweisführung ...................................................... Art. 158
-
-Organe einer juristischen Person ................................................ Art. 159
-
-#### 2. Kapitel: Mitwirkungspflicht und Verweigerungsrecht
-
-##### 1. Abschnitt: Allgemeine Bestimmungen
-
-Mitwirkungspflicht ..................................................................... Art. 160
-
-Aufklärung .................................................................................. Art. 161
-
-Berechtigte Verweigerung der Mitwirkung ................................ Art. 162
-
-##### 2. Abschnitt: Verweigerungsrecht der Parteien
-
-Verweigerungsrecht .................................................................... Art. 163
-
-Unberechtigte Verweigerung ...................................................... Art. 164
-
-##### 3. Abschnitt: Verweigerungsrecht Dritter
-
-Umfassendes Verweigerungsrecht ............................................. Art. 165
-
-Beschränktes Verweigerungsrecht ............................................. Art. 166
-
-Unberechtigte Verweigerung ...................................................... Art. 167
-
-#### 3. Kapitel: Beweismittel
-
-##### 1. Abschnitt: Zulässige Beweismittel
-
-.................................................................................................... Art. 168
-
-##### 2. Abschnitt: Zeugnis
-
-Gegenstand ................................................................................. Art. 169
-
-Vorladung ................................................................................... Art. 170
-
-Form der Einvernahme ............................................................... Art. 171
-
-Inhalt der Einvernahme .............................................................. Art. 172
-
-Ergänzungsfragen ....................................................................... Art. 173
-
-Konfrontation ............................................................................. Art. 174
-
-Zeugnis einer sachverständigen Person ...................................... Art. 175
-
-Protokoll ..................................................................................... Art. 176
-
-##### 3. Abschnitt: Urkunde
-
-Begriff ......................................................................................... Art. 177
-
-Echtheit ....................................................................................... Art. 178
-
-Beweiskraft öffentlicher Register und Urkunden ....................... Art. 179
-
-Einreichung ................................................................................. Art. 180
-
-##### 4. Abschnitt: Augenschein
-
-Durchführung ............................................................................. Art. 181
-
-Protokoll .................................................................................... Art. 182
-
-##### 5. Abschnitt: Gutachten
-
-Grundsätze ................................................................................. Art. 183
-
-Rechte und Pflichten der sachverständigen Person ................... Art. 184
-
-Auftrag ....................................................................................... Art. 185
-
-Abklärungen der sachverständigen Person ................................ Art. 186
-
-Erstattung des Gutachtens .......................................................... Art. 187
-
-Säumnis und Mängel ................................................................. Art. 188
-
-Schiedsgutachten ....................................................................... Art. 189
-
-##### 6. Abschnitt: Schriftliche Auskunft
-
-................................................................................................... Art. 190
-
-##### 7. Abschnitt: Parteibefragung und Beweisaussage
-
-Parteibefragung .......................................................................... Art. 191
-
-Beweisaussage ........................................................................... Art. 192
-
-Protokoll .................................................................................... Art. 193
-
-### 11. Titel: Rechtshilfe zwischen schweizerischen Gerichten 
-
-Grundsatz ................................................................................... Art. 194
-
-Direkte Prozesshandlungen in einem andern Kanton ................ Art. 195
-
-Rechtshilfe ................................................................................. Art. 196
-
-## 2. Teil: Besondere Bestimmungen
-
-### 1. Titel: Schlichtungsversuch
-
-#### 1. Kapitel: Geltungsbereich und Schlichtungsbehörde
-
-Grundsatz ................................................................................... Art. 197
-
-Ausnahmen ................................................................................ Art. 198
-
-Verzicht auf das Schlichtungsverfahren .................................... Art. 199
-
-Paritätische Schlichtungsbehörden ............................................ Art. 200
-
-Aufgaben der Schlichtungsbehörde ........................................... Art. 201
-
-#### 2. Kapitel: Schlichtungsverfahren
-
-Einleitung ................................................................................... Art. 202
-
-Verhandlung .............................................................................. Art. 203
-
-Persönliches Erscheinen ............................................................ Art. 204
-
-Vertraulichkeit des Verfahrens .................................................. Art. 205 Säumnis ...................................................................................... Art. 206
-
-Kosten des Schlichtungsverfahrens ............................................ Art. 207
-
-#### 3. Kapitel: Einigung und Klagebewilligung
-
-Einigung der Parteien ................................................................. Art. 208
-
-Klagebewilligung ....................................................................... Art. 209
-
-#### 4. Kapitel: Urteilsvorschlag und Entscheid
-
-Urteilsvorschlag .......................................................................... Art. 210
-
-Wirkungen .................................................................................. Art. 211
-
-Entscheid .................................................................................... Art. 212
-
-### 2. Titel: Mediation
-
-Mediation statt Schlichtungsverfahren ....................................... Art. 213
-
-Mediation im Entscheidverfahren .............................................. Art. 214
-
-Organisation und Durchführung der Mediation ......................... Art. 215
-
-Verhältnis zum gerichtlichen Verfahren .................................... Art. 216
-
-Genehmigung einer Vereinbarung ............................................. Art. 217
-
-Kosten der Mediation ................................................................. Art. 218
-
-### 3. Titel: Ordentliches Verfahren
-
-#### 1. Kapitel: Geltungsbereich
-
-.................................................................................................... Art. 219
-
-#### 2. Kapitel: Schriftenwechsel und Vorbereitung der Hauptverhandlung 
-
-Einleitung ................................................................................... Art. 220
-
-Klage ........................................................................................... Art. 221
-
-Klageantwort .............................................................................. Art. 222
-
-Versäumte Klageantwort ............................................................ Art. 223
-
-Widerklage ................................................................................. Art. 224
-
-Zweiter Schriftenwechsel ........................................................... Art. 225
-
-Instruktionsverhandlung ............................................................. Art. 226
-
-Klageänderung ............................................................................ Art. 227
-
-#### 3. Kapitel: Hauptverhandlung
-
-Erste Parteivorträge .................................................................... Art. 228
-
-Neue Tatsachen und Beweismittel ............................................. Art. 229
-
-Klageänderung ............................................................................ Art. 230
-
-Beweisabnahme .......................................................................... Art. 231
-
-Schlussvorträge ........................................................................... Art. 232
-
-Verzicht auf die Hauptverhandlung ............................................ Art. 233 Säumnis an der Hauptverhandlung ............................................ Art. 234
-
-#### 4. Kapitel: Protokoll
-
-................................................................................................... Art. 235
-
-#### 5. Kapitel: Entscheid
-
-Endentscheid .............................................................................. Art. 236
-
-Zwischenentscheid ..................................................................... Art. 237
-
-Inhalt .......................................................................................... Art. 238
-
-Eröffnung und Begründung ....................................................... Art. 239
-
-Mitteilung und Veröffentlichung des Entscheides .................... Art. 240
-
-#### 6. Kapitel: Beendigung des Verfahrens ohne Entscheid
-
-Vergleich, Klageanerkennung, Klagerückzug ........................... Art. 241
-
-Gegenstandslosigkeit aus anderen Gründen .............................. Art. 242
-
-### 4. Titel: Vereinfachtes Verfahren
-
-Geltungsbereich ......................................................................... Art. 243
-
-Vereinfachte Klage .................................................................... Art. 244
-
-Vorladung zur Verhandlung und Stellungnahme ...................... Art. 245
-
-Prozessleitende Verfügungen .................................................... Art. 246
-
-Feststellung des Sachverhaltes .................................................. Art. 247
-
-### 5. Titel: Summarisches Verfahren
-
-#### 1. Kapitel: Geltungsbereich
-
-Grundsatz ................................................................................... Art. 248
-
-Zivilgesetzbuch .......................................................................... Art. 249
-
-Obligationenrecht ...................................................................... Art. 250
-
-Bundesgesetz vom 11. April 1889 über Schuldbetreibung und Konkurs ............................................................................... Art. 251
-
-#### 2. Kapitel: Verfahren und Entscheid
-
-Gesuch ....................................................................................... Art. 252
-
-Stellungnahme ........................................................................... Art. 253
-
-Beweismittel .............................................................................. Art. 254
-
-Untersuchungsgrundsatz ............................................................ Art. 255
-
-Entscheid .................................................................................... Art. 256
-
-#### 3. Kapitel: Rechtsschutz in klaren Fällen
-
-................................................................................................... Art. 257
-
-#### 4. Kapitel: Gerichtliches Verbot
-
-Grundsatz ................................................................................... Art. 258 Bekanntmachung ........................................................................ Art. 259
-
-Einsprache .................................................................................. Art. 260
-
-#### 5. Kapitel: Vorsorgliche Massnahmen und Schutzschrift
-
-##### 1. Abschnitt: Vorsorgliche Massnahmen
-
-Grundsatz .................................................................................... Art. 261
-
-Inhalt ........................................................................................... Art. 262
-
-Massnahmen vor Rechtshängigkeit ............................................ Art. 263
-
-Sicherheitsleistung und Schadenersatz ....................................... Art. 264
-
-Superprovisorische Massnahmen ............................................... Art. 265
-
-Massnahmen gegen Medien ....................................................... Art. 266
-
-Vollstreckung ............................................................................. Art. 267
-
-Änderung und Aufhebung .......................................................... Art. 268
-
-Vorbehalt .................................................................................... Art. 269
-
-##### 2. Abschnitt: Schutzschrift
-
-.................................................................................................... Art. 270
-
-### 6. Titel: Besondere eherechtliche Verfahren
-
-#### 1. Kapitel: Angelegenheiten des summarischen Verfahrens 
-
-Geltungsbereich .......................................................................... Art. 271
-
-Untersuchungsgrundsatz ............................................................. Art. 272
-
-Verfahren .................................................................................... Art. 273
-
-#### 2. Kapitel: Scheidungsverfahren
-
-##### 1. Abschnitt: Allgemeine Bestimmungen
-
-Einleitung ................................................................................... Art. 274
-
-Aufhebung des gemeinsamen Haushalts .................................... Art. 275
-
-Vorsorgliche Massnahmen ......................................................... Art. 276
-
-Feststellung des Sachverhalts ..................................................... Art. 277
-
-Persönliches Erscheinen ............................................................. Art. 278
-
-Genehmigung der Vereinbarung ................................................ Art. 279
-
-Vereinbarung über die berufliche Vorsorge ............................... Art. 280
-
-Fehlende Einigung über den Vorsorgeausgleich ........................ Art. 281
-
-Unterhaltsbeiträge ....................................................................... Art. 282
-
-Einheit des Entscheids ................................................................ Art. 283
-
-Änderung rechtskräftig entschiedener Scheidungsfolgen .......... Art. 284
-
-##### 2. Abschnitt: Scheidung auf gemeinsames Begehren
-
-Eingabe bei umfassender Einigung ............................................ Art. 285 Eingabe bei Teileinigung ........................................................... Art. 286
-
-Anhörung der Parteien ............................................................... Art. 287
-
-Fortsetzung des Verfahrens und Entscheid ................................ Art. 288
-
-Rechtsmittel ............................................................................... Art. 289
-
-##### 3. Abschnitt: Scheidungsklage
-
-Einreichung der Klage ............................................................... Art. 290
-
-Einigungsverhandlung ............................................................... Art. 291
-
-Wechsel zur Scheidung auf gemeinsames Begehren ................. Art. 292
-
-Klageänderung ........................................................................... Art. 293
-
-##### 4. Abschnitt: Eheungültigkeits- und Ehetrennungsklagen 
-
-................................................................................................... Art. 294
-
-### 7. Titel: Kinderbelange in familienrechtlichen Angelegenheiten 
-
-#### 1. Kapitel: Allgemeine Bestimmungen
-
-Grundsatz ................................................................................... Art. 295
-
-Untersuchungs- und Offizialgrundsatz ...................................... Art. 296
-
-Anhörung der Eltern und Mediation .......................................... Art. 297
-
-Anhörung des Kindes ................................................................ Art. 298
-
-Anordnung einer Vertretung des Kindes ................................... Art. 299
-
-Kompetenzen der Vertretung ..................................................... Art. 300
-
-Eröffnung des Entscheides ........................................................ Art. 301
-
-Unterhaltsbeiträge .................................................................... Art. 301a
-
-#### 2. Kapitel: Summarisches Verfahren: Geltungsbereich
-
-................................................................................................... Art. 302
-
-#### 3. Kapitel: Unterhalts- und Vaterschaftsklage
-
-Vorsorgliche Massnahmen ........................................................ Art. 303
-
-Zuständigkeit ............................................................................. Art. 304
-
-### 8. Titel: Verfahren bei eingetragener Partnerschaft
-
-#### 1. Kapitel: Angelegenheiten des summarischen Verfahrens 
-
-Geltungsbereich ......................................................................... Art. 305
-
-Verfahren ................................................................................... Art. 306
-
-#### 2. Kapitel: Auflösung und Ungültigkeit der eingetragenen Partnerschaft 
-
-.................................................................................................... Art. 307
-
-#### 3. Kapitel: Kinderbelange in Verfahren bei eingetragener Partnerschaft 
-
-.................................................................................................. Art. 307a
-
-### 9. Titel: Rechtsmittel
-
-#### 1. Kapitel: Berufung
-
-##### 1. Abschnitt: Anfechtbare Entscheide und Berufungsgründe 
-
-Anfechtbare Entscheide .............................................................. Art. 308
-
-Ausnahmen ................................................................................. Art. 309
-
-Berufungsgründe ........................................................................ Art. 310
-
-##### 2. Abschnitt: Berufung, Berufungsantwort und Anschlussberufung 
-
-Einreichen der Berufung ............................................................. Art. 311
-
-Berufungsantwort ....................................................................... Art. 312
-
-Anschlussberufung ..................................................................... Art. 313
-
-Summarisches Verfahren ............................................................ Art. 314
-
-##### 3. Abschnitt: Wirkungen und Verfahren der Berufung
-
-Aufschiebende Wirkung ............................................................. Art. 315
-
-Verfahren vor der Rechtsmittelinstanz ....................................... Art. 316
-
-Neue Tatsachen, neue Beweismittel und Klageänderung .......... Art. 317
-
-Entscheid .................................................................................... Art. 318
-
-#### 2. Kapitel: Beschwerde
-
-Anfechtungsobjekt ...................................................................... Art. 319
-
-Beschwerdegründe ..................................................................... Art. 320
-
-Einreichen der Beschwerde ........................................................ Art. 321
-
-Beschwerdeantwort .................................................................... Art. 322
-
-Anschlussbeschwerde ................................................................. Art. 323
-
-Stellungnahme der Vorinstanz ................................................... Art. 324
-
-Aufschiebende Wirkung ............................................................. Art. 325
-
-Neue Anträge, neue Tatsachen und neue Beweismittel ............. Art. 326
-
-Verfahren und Entscheid ............................................................ Art. 327
-
-Vollstreckbarerklärung nach Lugano-Übereinkommen ........... Art. 327a
-
-#### 3. Kapitel: Revision
-
-Revisionsgründe ........................................................................ Art. 328
-
-Revisionsgesuch und Revisionsfristen ...................................... Art. 329
-
-Stellungnahme der Gegenpartei ................................................. Art. 330
-
-Aufschiebende Wirkung ............................................................ Art. 331
-
-Entscheid über das Revisionsgesuch ......................................... Art. 332
-
-Neuer Entscheid in der Sache .................................................... Art. 333
-
-#### 4. Kapitel: Erläuterung und Berichtigung
-
-................................................................................................... Art. 334
-
-### 10. Titel: Vollstreckung
-
-#### 1. Kapitel: Vollstreckung von Entscheiden
-
-Geltungsbereich ......................................................................... Art. 335
-
-Vollstreckbarkeit ........................................................................ Art. 336
-
-Direkte Vollstreckung ................................................................ Art. 337
-
-Vollstreckungsgesuch ................................................................ Art. 338
-
-Zuständigkeit und Verfahren ..................................................... Art. 339
-
-Sichernde Massnahmen ............................................................. Art. 340
-
-Prüfung der Vollstreckbarkeit und Stellungnahme der unterlegenen Partei .................................................................... Art. 341
-
-Vollstreckung einer bedingten oder von einer Gegenleistung abhängigen Leistung .......................................... Art. 342
-
-Verpflichtung zu einem Tun, Unterlassen oder Dulden ............ Art. 343
-
-Abgabe einer Willenserklärung ................................................. Art. 344
-
-Schadenersatz und Umwandlung in Geld .................................. Art. 345
-
-Rechtsmittel Dritter ................................................................... Art. 346
-
-#### 2. Kapitel: Vollstreckung öffentlicher Urkunden
-
-Vollstreckbarkeit ........................................................................ Art. 347
-
-Ausnahmen ................................................................................ Art. 348
-
-Urkunde über eine Geldleistung ................................................ Art. 349
-
-Urkunde über eine andere Leistung ........................................... Art. 350
-
-Verfahren vor dem Vollstreckungsgericht ................................. Art. 351
-
-Gerichtliche Beurteilung ............................................................ Art. 352
-
-## 3. Teil: Schiedsgerichtsbarkeit
-
-### 1. Titel: Allgemeine Bestimmungen
-
-Geltungsbereich ......................................................................... Art. 353
-
-Schiedsfähigkeit ......................................................................... Art. 354 Sitz des Schiedsgerichtes ............................................................ Art. 355
-
-Zuständige staatliche Gerichte ................................................... Art. 356
-
-### 2. Titel: Schiedsvereinbarung
-
-Schiedsvereinbarung ................................................................... Art. 357
-
-Form ........................................................................................... Art. 358
-
-Bestreitung der Zuständigkeit des Schiedsgerichts .................... Art. 359
-
-### 3. Titel: Bestellung des Schiedsgerichts
-
-Anzahl der Mitglieder ................................................................. Art. 360
-
-Ernennung durch die Parteien .................................................... Art. 361
-
-Ernennung durch das staatliche Gericht ..................................... Art. 362
-
-Offenlegungspflicht .................................................................... Art. 363
-
-Annahme des Amtes ................................................................... Art. 364
-
-Sekretariat ................................................................................... Art. 365
-
-Amtsdauer ................................................................................... Art. 366
-
-### 4. Titel: Ablehnung, Abberufung und Ersetzung der Mitglieder des Schiedsgerichts 
-
-Ablehnung eines Mitgliedes ....................................................... Art. 367
-
-Ablehnung des Schiedsgerichts .................................................. Art. 368
-
-Ablehnungsverfahren ................................................................. Art. 369
-
-Abberufung ................................................................................. Art. 370
-
-Ersetzung eines Mitglieds des Schiedsgerichts .......................... Art. 371
-
-### 5. Titel: Das Schiedsverfahren
-
-Rechtshängigkeit ........................................................................ Art. 372
-
-Allgemeine Verfahrensregeln ..................................................... Art. 373
-
-Vorsorgliche Massnahmen, Sicherheit und Schadenersatz ........ Art. 374
-
-Beweisabnahme und Mitwirkung des staatlichen Gerichts ........ Art. 375
-
-Streitgenossenschaft, Klagenhäufung und Beteiligung Dritter ......................................................................................... Art. 376
-
-Verrechnung und Widerklage ..................................................... Art. 377
-
-Kostenvorschuss ......................................................................... Art. 378
-
-Sicherstellung der Parteientschädigung ...................................... Art. 379
-
-Unentgeltliche Rechtspflege ....................................................... Art. 380
-
-### 6. Titel: Schiedsspruch
-
-Anwendbares Recht .................................................................... Art. 381
-
-Beratung und Abstimmung ......................................................... Art. 382
-
-Zwischen- und Teilschiedssprüche ............................................. Art. 383 Inhalt des Schiedsspruches ........................................................ Art. 384
-
-Einigung der Parteien ................................................................ Art. 385
-
-Zustellung und Hinterlegung ..................................................... Art. 386
-
-Wirkungen des Schiedsspruches ................................................ Art. 387
-
-Berichtigung, Erläuterung und Ergänzung des Schiedsspruchs ........................................................................... Art. 388
-
-### 7. Titel: Rechtsmittel
-
-#### 1. Kapitel: Beschwerde
-
-Beschwerde an das Bundesgericht ............................................. Art. 389
-
-Beschwerde an das kantonale Gericht ....................................... Art. 390
-
-Subsidiarität ............................................................................... Art. 391
-
-Anfechtbare Schiedssprüche ...................................................... Art. 392
-
-Beschwerdegründe ..................................................................... Art. 393
-
-Rückweisung zur Berichtigung oder Ergänzung ....................... Art. 394
-
-Entscheid .................................................................................... Art. 395
-
-#### 2. Kapitel: Revision
-
-Revisionsgründe ........................................................................ Art. 396
-
-Fristen ........................................................................................ Art. 397
-
-Verfahren ................................................................................... Art. 398
-
-Rückweisung an das Schiedsgericht .......................................... Art. 399
-
-## 4. Teil: Schlussbestimmungen
-
-### 1. Titel: Vollzug
-
-Grundsätze ................................................................................. Art. 400
-
-Pilotprojekte ............................................................................... Art. 401
-
-### 2. Titel: Anpassung von Gesetzen
-
-Aufhebung und Änderung bisherigen Rechts ............................ Art. 402
-
-Koordinationsbestimmungen ..................................................... Art. 403
-
-### 3. Titel: Übergangsbestimmungen
-
-#### 1. Kapitel: Übergangsbestimmungen vom
-
-##### 19. Dezember 2008
-
-Weitergelten des bisherigen Rechts ........................................... Art. 404
-
-Rechtsmittel ............................................................................... Art. 405
-
-Gerichtsstandsvereinbarung ....................................................... Art. 406
-
-Schiedsgerichtsbarkeit ............................................................... Art. 407
-
-#### 2. Kapitel: Übergangsbestimmung zur Änderung vom
-
-##### 28. September 2012
-
-.................................................................................................. Art. 407a
-
-#### 3. Kapitel: Übergangsbestimmung zur Änderung vom
-
-##### 20. März 2015
-
-.................................................................................................. Art. 407b
-
-#### 4. Kapitel: Übergangsbestimmung zur Änderung vom
-
-##### 19. Juni 2015
-
-.................................................................................................. Art. 407c
-
-#### 5. Kapitel: Übergangsbestimmung zur Änderung vom
-
-##### 14. Dezember 2018
-
-.................................................................................................. Art. 407d
-
-### 4. Titel: Referendum und Inkrafttreten
-
-.................................................................................................... Art. 408
+Inhaltsverzeichnis
