@@ -4,7 +4,7 @@ nr: "151"
 title: "Verordnung über die Gemeinden im Kanton Luzern"
 short: "GV"
 link: "https://srl.lu.ch/app/de/texts_of_law/151"
-version_date: "2020-01-01"
+version_date: "2021-01-01"
 type: "Verordnung"
 adopted: "2009-02-13"
 in_force_since: "2009-03-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GV)
 
-vom 13.02.2009 (Stand 01.01.2020)
+vom 13.02.2009 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 ## § 1 <a id="art-1"></a>
 
-<sup>1</sup> Im Kanton Luzern bestehen folgende Gemeinden: Adligenswil, Alberswil, Aesch, Altbüron, Altishofen, Altwis, Ballwil, Beromünster, Buchrain, Büron, Buttisholz, Dagmersellen, Dierikon, Doppleschwand, Ebikon, Egolzwil, Eich, Emmen, Entlebuch, Ermensee, Eschenbach, Escholzmatt-Marbach, Ettiswil, Fischbach, Flühli, Gettnau, Geuensee, Gisikon, Greppen, Grossdietwil, Grosswangen, Hasle, Hergiswil, Hildisrieden, Hitzkirch, Hochdorf, Hohenrain, Honau, Horw, Inwil, Knutwil, Kriens, Luthern, Luzern, Malters, Mauensee, Meggen, Meierskappel, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Rain, Reiden, Rickenbach, Roggliswil, Römerswil, Romoos, Root, Rothenburg, Ruswil, Schenkon, Schlierbach, Schongau, Schötz, Schüpfheim, Schwarzenberg, Sempach, Sursee, Triengen, Udligenswil, Ufhusen, Vitznau, Wauwil, Weggis, Werthenstein, Wikon, Willisau, Wolhusen, Zell.
+<sup>1</sup> Im Kanton Luzern bestehen folgende Gemeinden: Adligenswil, Alberswil, Aesch, Altbüron, Altishofen, Ballwil, Beromünster, Buchrain, Büron, Buttisholz, Dagmersellen, Dierikon, Doppleschwand, Ebikon, Egolzwil, Eich, Emmen, Entlebuch, Ermensee, Eschenbach, Escholzmatt-Marbach, Ettiswil, Fischbach, Flühli, Geuensee, Gisikon, Greppen, Grossdietwil, Grosswangen, Hasle, Hergiswil, Hildisrieden, Hitzkirch, Hochdorf, Hohenrain, Honau, Horw, Inwil, Knutwil, Kriens, Luthern, Luzern, Malters, Mauensee, Meggen, Meierskappel, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Rain, Reiden, Rickenbach, Roggliswil, Römerswil, Romoos, Root, Rothenburg, Ruswil, Schenkon, Schlierbach, Schongau, Schötz, Schüpfheim, Schwarzenberg, Sempach, Sursee, Triengen, Udligenswil, Ufhusen, Vitznau, Wauwil, Weggis, Werthenstein, Wikon, Willisau, Wolhusen, Zell.
 
 ## § 2 <a id="art-2"></a>
 
@@ -44,3 +44,4 @@ G 2009 53
 | 13.02.2009 | 01.03.2009 | Erlass | Erstfassung | G 2009 53 |
 | 04.12.2012 | 01.01.2013 | § 1 | geändert | G 2012 349 |
 | 20.08.2019 | 01.01.2020 | § 1 Abs. 1 | geändert | G 2019-036 |
+| 09.12.2020 | 01.01.2021 | § 1 Abs. 1 | geändert | G 2020-099 |
