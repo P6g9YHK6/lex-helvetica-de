@@ -3,7 +3,7 @@ canton: "LU"
 nr: "950"
 title: "Verordnung zum Bundesgesetz über das Messwesen"
 link: "https://srl.lu.ch/app/de/texts_of_law/950"
-version_date: "2020-01-01"
+version_date: "2021-01-01"
 type: "Verordnung"
 adopted: "2001-12-11"
 in_force_since: "2004-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum Bundesgesetz über das Messwesen
 
-vom 11.12.2001 (Stand 01.01.2020)
+vom 11.12.2001 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -140,7 +140,7 @@ beschliesst:
 
 ### § A1-1 Eichkreis LU+1
 
-<sup>1</sup> Gemeinden Alberswil, Altbüron, Altishofen, Buttisholz, Dagmersellen, Egolzwil, Ettiswil, Fischbach, Gettnau, Grossdietwil, Grosswangen, Hergiswil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Pfaffnau, Reiden, Roggliswil, Ruswil, Schötz, Ufhusen, Wauwil, Wikon, Willisau, Wolhusen und Zell
+<sup>1</sup> Gemeinden Alberswil, Altbüron, Altishofen, Buttisholz, Dagmersellen, Egolzwil, Ettiswil, Fischbach, Grossdietwil, Grosswangen, Hergiswil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Pfaffnau, Reiden, Roggliswil, Ruswil, Schötz, Ufhusen, Wauwil, Wikon, Willisau, Wolhusen und Zell
 
 ### § A1-2 Eichkreis LU+2
 
@@ -154,7 +154,7 @@ beschliesst:
 
 ### § A1-4 Eichkreis LU+4
 
-<sup>1</sup> Gemeinden Adligenswil, Aesch, Altwis, Ballwil, Buchrain, Dierikon, Ebikon, Ermensee, Eschenbach, Gisikon, Greppen, Hitzkirch, Hochdorf, Hohenrain, Honau, Inwil, Luzern (ohne Ortsteil Littau), Meggen, Meierskappel, Rain, Römerswil, Root, Rothenburg, Schongau, Udligenswil, Vitznau und Weggis
+<sup>1</sup> Gemeinden Adligenswil, Aesch, Ballwil, Buchrain, Dierikon, Ebikon, Ermensee, Eschenbach, Gisikon, Greppen, Hitzkirch, Hochdorf, Hohenrain, Honau, Inwil, Luzern (ohne Ortsteil Littau), Meggen, Meierskappel, Rain, Römerswil, Root, Rothenburg, Schongau, Udligenswil, Vitznau und Weggis
 
 <sup>2</sup> Eichung der Messanlagen für Mineralöle auf Tankfahrzeugen im ganzen Kanton
 
@@ -180,3 +180,5 @@ G 2001 481
 | 18.03.2014 | 01.07.2014 | § A1-3 | geändert | G 2014 179 |
 | 18.03.2014 | 01.07.2014 | § A1-4 | geändert | G 2014 179 |
 | 20.08.2019 | 01.01.2020 | § A1-1 Abs. 1 | geändert | G 2019-036 |
+| 09.12.2020 | 01.01.2021 | § A1-1 Abs. 1 | geändert | G 2020-099 |
+| 09.12.2020 | 01.01.2021 | § A1-4 Abs. 1 | geändert | G 2020-099 |
