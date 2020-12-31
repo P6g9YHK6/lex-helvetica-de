@@ -4,7 +4,7 @@ nr: "VIII D/13/2"
 title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 short: "Ergänzungsleistungsverordnung, ELV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.13.2"
-version_date: "2020-08-01"
+version_date: "2021-01-01"
 type: "Verordnung"
 adopted: "2007-11-27"
 in_force_since: "1990-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Ergänzungsleistungsverordnung, ELV)
 
-Vom 27.11.2007 (Stand 01.08.2020)
+Vom 27.11.2007 (Stand 01.01.2021)
 
 Der Regierungsrat,
 
@@ -37,7 +37,7 @@ verordnet:
 
 ### Art. 2 Persönliche Auslagen für Heimbewohner <a id="art-2"></a>
 
-<sup>1</sup> Bei Aufenthalt in einem Alters-, Pflege- oder Invalidenheim werden als Beiträge pro Jahr für persönliche Auslagen 5448 Franken anerkannt.
+<sup>1</sup> Bei Aufenthalt in einem Alters- und Pflegeheim oder in einer Einrichtung für Menschen mit Behinderung werden als Beiträge pro Jahr für persönliche Auslagen 5448 Franken anerkannt.
 
 <sup>2</sup> Für Kinder und Jugendliche werden die persönlichen Auslagen gemäss Anhang 1 bis maximal 5448 Franken pro Jahr bedarfsgerecht festgesetzt (Nebenkostenbudget).
 
@@ -126,7 +126,7 @@ verordnet:
 
 <sup>2</sup> Die Begrenzung der Heimtaxen gemäss Artikel 1 dieser Verordnung gilt sinngemäss auch für Erholungskuren und bei Aufenthalt in einem Heilbad.
 
-<sup>3</sup> Die Kostenbeteiligungen für die Versicherten gemäss Absatz 1 richten sich grundsätzlich nach den Naturallohnansätzen bei der AHV (WEL 2067).
+<sup>3</sup> Die Kostenbeteiligungen für die versicherten Personen gemäss Absatz 1 richten sich in der Regel nach den Naturallohnansätzen bei der AHV (WEL 2067).
 
 <sup>4</sup> Es werden ausschliesslich in der Schweiz entstandene Kosten für Erholungs- und Badekuren übernommen, wobei der Aufenthalt auf maximal drei Wochen pro Kalenderjahr begrenzt wird.
 
@@ -145,7 +145,7 @@ verordnet:
 
 <sup>5</sup> Bei einer Vergütung nach Absatz 4 werden Kosten bis 25 Franken pro Stunde berücksichtigt.
 
-<sup>6</sup> Ein Anspruch auf einen Assistenzbeitrag der IV geht den Ansprüchen gemäss den Absätzen 1–5 vor.
+<sup>6</sup> Ein Anspruch auf einen Assistenzbeitrag der IV geht diesen Ansprüchen vor.
 
 #### Art. 14 Kosten für direkt angestelltes Pflegepersonal und von Leistungen Familienangehöriger <a id="art-14"></a>
 
@@ -160,25 +160,25 @@ verordnet:
 
 <sup>2a</sup> Die Kosten werden höchstens im Umfang des Erwerbsausfalls vergütet.
 
-<sup>3</sup> Ein Anspruch auf einen Assistenzbeitrag der IV geht den Ansprüchen gemäss diesem Artikel vor.
+<sup>3</sup> Ein Anspruch auf einen Assistenzbeitrag der IV geht diesen Ansprüchen vor.
 
 #### Art. 15 … <a id="art-15"></a>
 
 #### Art. 16 Kosten für Hilfe, Pflege und Betreuung von behinderten Personen in Tagesstrukturen <a id="art-16"></a>
 
-<sup>1</sup> Kosten für Hilfe, Pflege und Betreuung von behinderten Personen in Tagesheimen, Beschäftigungsstätten und ähnlichen Tagesstrukturen werden vergütet, wenn:
+<sup>1</sup> Kosten für Hilfe, Pflege und Betreuung von Personen mit Behinderung in Tagesheimen, Beschäftigungsstätten und ähnlichen Tagesstrukturen werden vergütet, wenn:
 
-- a. sich die behinderte Person mehr als fünf Stunden pro Tag dort aufhält; und
+- a. sich die Person mit Behinderung mehr als fünf Stunden pro Tag dort aufhält; und
 - b. die Tagesstruktur von einem öffentlichen oder gemeinnützigen privaten Träger betrieben wird.
 
-<sup>2</sup> Angerechnet werden Kosten bis höchstens 45 Franken pro Tag, an dem sich die behinderte Person in der Tagesstruktur aufgehalten hat.
+<sup>2</sup> Angerechnet werden Kosten bis höchstens 45 Franken pro Tag, an dem sich die Person mit Behinderung in der Tagesstruktur aufgehalten hat.
 
 <sup>3</sup> Keine Kosten werden vergütet:
 
 - a. bei Beschäftigung mit einer Entlöhnung in Geld von über 50 Franken pro Monat;
 - b. bei Heimaufenthalt mit EL-Berechnung nach Artikel 10 Absatz 2 ELG.
 
-<sup>4</sup> Ein Anspruch auf einen Assistenzbeitrag oder auf eine Hilflosenentschädigung der IV geht den Ansprüchen gemäss den Absätzen 1–3 vor.
+<sup>4</sup> Ein Anspruch auf einen Assistenzbeitrag oder auf eine Hilflosenentschädigung der IV geht diesen Ansprüchen vor.
 
 #### Art. 17 Transportkosten <a id="art-17"></a>
 
@@ -194,7 +194,7 @@ verordnet:
 
 #### Art. 18 Anspruch <a id="art-18"></a>
 
-<sup>1</sup> Bezügerinnen und Bezüger von Ergänzungsleistungen haben im Rahmen von Artikel 14 Absatz 1 Buchstabe f ELG Anspruch auf die Vergütung der Anschaffungskosten oder auf die leihweise Abgabe der im Anhang 2 aufgeführten Hilfsmittel oder Hilfsgeräte (Pflegehilfsgeräte und Behandlungsgeräte). Die im Anhang 2 mit * bezeichneten Hilfsmittel und Hilfsgeräte werden nur leihweise abgegeben. Die Liste über die Hilfsmittel im Anhang 2 ist abschliessend.
+<sup>1</sup> Bezügerinnen und Bezüger von Ergänzungsleistungen haben im Rahmen von Artikel 14 Absatz 1 Buchstabe f ELG Anspruch auf die Vergütung der Anschaffungskosten oder auf die leihweise Abgabe der im Anhang 2 abschliessend aufgeführten Hilfsmittel oder Hilfsgeräte (Pflegehilfsgeräte und Behandlungsgeräte).
 
 <sup>2</sup> Bezügerinnen und Bezüger von Ergänzungsleistungen haben zudem Anspruch auf eine Vergütung in Höhe eines Drittels des Kostenbeitrages der AHV bei Hilfsmitteln:
 
@@ -211,7 +211,7 @@ verordnet:
 
 <sup>1</sup> Wo es zweifelhaft erscheint, ob ein Hilfsmittel oder Hilfsgerät notwendig oder dessen Ausführung einfach und zweckmässig ist, hat die versicherte Person die Bescheinigung einer Ärztin oder eines Arztes, einer Spezialstelle für Invalidenhilfe oder einer Beschäftigungstherapiestelle beizubringen.
 
-<sup>2</sup> Bei Hörapparaten muss die Notwendigkeit und Zweckmässigkeit des Gerätes durch von der Invalidenversicherung für die Begutachtung von Hörmitteln anerkannten Expertinnen oder Experten bescheinigt sein.
+<sup>2</sup> Bei Hörapparaten muss die Notwendigkeit und Zweckmässigkeit des Gerätes durch von der Invalidenversicherung für die Begutachtung von Hörmitteln anerkannte Expertinnen oder Experten bescheinigt sein.
 
 <sup>3</sup> Die Kosten für die Abklärungen gelten als Kosten im Sinne von Artikel 14 Absatz 1 Buchstabe f ELG.
 
@@ -249,19 +249,19 @@ verordnet:
 
 <sup>1</sup> Die maximalen täglichen EL-Beiträge sind:
 
-- a. Pension · 96.70 Franken;
-- b. Betreuung, nicht kassenpflichtige Leistungen (N-KLV) · 32.15 Franken;
+- a. Pension · 121.60 Franken;
+- b. Betreuung, nicht kassenpflichtige Leistungen (N-KLV) · 29.00 Franken;
 - c. KLV (Pflege)
-  - 1. Stufe 1 · 1.40 Franken;
-  - 2. Stufe 2 · 13.80 Franken;
+  - 1. Stufe 1 · 8.35 Franken;
+  - 2. Stufe 2 · 15.30 Franken;
   - 3. ab Stufe 3 · 23.04 Franken.
   - 4. …
 
 <sup>2</sup> Dabei gilt:
 
-- 1. Bei der Berechnung der EL werden grundsätzlich diejenigen plausibilisierten Pensionstaxen übernommen, die im jeweiligen Heim im Jahr 2005 Gültigkeit hatten, jedoch höchstens bis zum Maximalbetrag (92.85 Fr.). Spätere Taxerhöhungen bis zum Maximalbeitrag sind nur massgebend, soweit sie vom Departement als begründet erachtet wurden.
+- 1. Bei der Berechnung der EL werden grundsätzlich diejenigen plausibilisierten Pensionstaxen übernommen, die im jeweiligen Heim im Jahr 2005 Gültigkeit hatten, jedoch höchstens bis zum Maximalbetrag. Spätere Taxerhöhungen bis zum Maximalbeitrag sind nur massgebend, soweit sie vom Departement als begründet erachtet wurden.
 - 2. Die Beiträge für die Pension und die Betreuungs- und N-KLV werden anhand des Landesindexes der Konsumentenpreise indexiert (100 Punkte, Basis Dezember 2010). Eine Anpassung erfolgt bei einer Veränderung um mehr als fünf Punkte des Standes per Ende Oktober jeweils auf den 1. Januar des Folgejahres.
-- 3. Beiträge an die berechtigten Pflegekosten (Ø Pflegeminuten pro Stufe x 1.10 Franken) werden nur ausgerichtet, soweit die Sozialversicherungsbeiträge (9.60 Franken pro Stufe) diese nicht decken und höchstens bis zur Höhe der maximalen Pflegekostenbeteiligung der Versicherten (Art. 25a Abs. 5 KVG; 23.04 Franken).
+- 3. Beiträge an die berechtigten Pflegekosten werden nur ausgerichtet, soweit die Sozialversicherungsbeiträge diese nicht decken und höchstens bis zur Höhe der maximalen Pflegekostenbeteiligung der Versicherten (Art. 25a Abs. 5 KVG).
 
 ### Art. A1-1a Stationäre Betreuung im Hospiz
 
@@ -270,11 +270,11 @@ verordnet:
 - a. Pension · 130 Franken;
 - b. Betreuung, nicht kassenpflichtige Leistungen (N-KLV) · 60 Franken;
 - c. KLV (Pflege)
-  - 1. Stufe 1 · 1.40 Franken;
-  - 2. Stufe 2 · 13.80 Franken;
+  - 1. Stufe 1 · 8.35 Franken;
+  - 2. Stufe 2 · 15.30 Franken;
   - 3. ab Stufe 3 · 23.04 Franken.
 
-<sup>2</sup> Beiträge an die berechtigten Pflegekosten (Ø Pflegeminuten pro Stufe x 1.10 Franken) werden nur ausgerichtet, soweit die Sozialversicherungsbeiträge (9.60 Franken pro Stufe) diese nicht decken und höchstens bis zur Höhe der maximalen Pflegekostenbeteiligung der Versicherten (Art. 25a Abs. 5 KVG; 23.04 Franken).
+<sup>2</sup> Beiträge an die berechtigten Pflegekosten gemäss Artikel A1-1 Absatz 2 Ziffer 3 werden nur ausgerichtet, soweit die Sozialversicherungsbeiträge diese nicht decken und höchstens bis zur Höhe der maximalen Pflegekostenbeteiligung der Versicherten (Art. 25a Abs. 5 KVG).
 
 ### Art. A1-2 Betreuung von Kindern und Jugendlichen
 
@@ -296,36 +296,37 @@ verordnet:
 
 <sup>4</sup> Die Wochenpflege wird pro Tag vergütet. Bei regelmässigem Aufenthalt an fünf Tagen pro Woche erfolgt die Vergütung für 20 Tage. Bei Dauerpflege werden pauschal 30 Tage vergütet.
 
-## A2. Anhang 2: Liste der Hilfsmittel, Pflegehilfs- und Behandlungsgeräte (Art. 20 Abs. 1)
+## A2. Anhang 2: Liste der Hilfsmittel, Pflegehilfs- und Behandlungsgeräte
 
 ### Art. A2-1 Abschnitt I: Hilfsmittel
 
-<sup>1</sup> (** = leihweise Abgabe)
+<sup>1</sup> Die mit ** gekennzeichneten Hilfsmittel und Hilfsgeräte werden nur leihweise abgegeben.
 
 - 2 Orthesen
   - 2.03 Rumpforthesen sofern eine funktionelle Insuffizienz der Wirbelsäule mit erheblichen Rückenbeschwerden sowie klinisch und radiologisch nachweisbare Veränderungen der Wirbelsäule vorliegen, die durch medizinische Massnahmen nicht oder nur ungenügend zu beeinflussen sind.
 - 4 Schuhwerk
-  - 4.02 Kostspielige orthopädische Änderungen / Schuhzurichtungen an Konfektionsschuhen
+  - 4.02 Orthopädische Änderungen/Schuhzurichtungen an Konfektionsschuhen oder orthopädischen Spezialschuhen
 - 7 Starbrillen oder Kontaktlinsen nach Staroperationen: Für provisorische Starbrillen direkt nach der Operation wird nur eine Leihgebühr von höchstens 60 Franken vergütet.
 - 11 Hilfsmittel für blinde und hochgradig sehschwache Personen
-  - 11.01 Blindenlangstöcke**
-  - 11.02 Blindenführhunde** sofern die Eignung des Versicherten als Führhundehalter erwiesen ist und er sich dank dieser Hilfe ausserhalb des Hauses selbstständig fortbewegen kann. Die Versicherung übernimmt die Mietkosten.
-  - 11.03 Punktschriftschreibmaschinen**
-  - 11.04 Tonbandgeräte** für Blinde und hochgradig Sehschwache zum Abspielen von auf Tonband gesprochener Literatur.
-- 16 Hilfsmittel für den Kontakt mit der Umwelt
-  - 16.01 Elektrische Schreibmaschinen** sofern ein Versicherter wegen Lähmung oder anderer Gebrechen der oberen Gliedmassen weder von Hand schreiben noch eine gewöhnliche Schreibmaschine bedienen kann.
-  - 16.02 Automatische Schreibgeräte** sofern ein Versicherter wegen Lähmung sprech- und schreibunfähig ist und nur mit Hilfe eines solchen Gerätes mit der Umwelt in Kontakt treten kann.
-  - 16.03 Tonbandgeräte** sofern ein gelähmter Versicherter, der nicht in der Lage ist, selbstständig Bücher zu lesen, zum Abspielen von auf Tonband gesprochener Literatur auf einen solchen Behelf angewiesen ist.
-  - 16.04 Seitenwendegeräte** sofern ein Versicherter, der die Voraussetzungen für ein Tonbandgerät erfüllt, dieses Gerät anstelle eines Tonbandes benötigt.
-  - 16.05 Steuergeräte zur selbstständigen Bedienung des Telefons** sofern ein schwerstgelähmter Versicherter, der nicht in einem Spital oder einer spezialisierten Institution für Chronischkranke untergebracht ist, nur durch diese Vorrichtung mit der Umwelt in Kontakt treten kann.
+  - 11.01 Weisse Stöcke und Navigationsgeräte für Fussgänger**
+  - 11.02 Blindenführhunde**, sofern die Eignung der versicherten Person als Führhundehalterin erwiesen ist und sie sich dank dieser Hilfe ausserhalb des Hauses selbständig fortbewegen kann. Die Versicherung übernimmt die Kosten gemäss Tarifvertrag mit den Führhundeschulen. Der monatliche Beitrag an die Futterkosten beträgt 80 Franken und an die Tierarztkosten 30 Franken. Übersteigen die Tierarztkosten 360 Franken pro Jahr, werden die Mehrkosten nur gegen Vorlage der entsprechenden Belege zurückerstattet.
+  - 11.03 …
+  - 11.04 Abspielgeräte für Tonträger** zum Abspielen von auf Tonträger gesprochener Literatur.
+- 15 Hilfsmittel für den Kontakt mit der Umwelt
+  - 15.01 Schreibmaschinen**, sofern eine versicherte Person wegen Lähmung oder anderer Gebrechen der oberen Gliedmassen nicht von Hand schreiben kann.
+  - 15.02 Elektrische und elektronische Kommunikationsgeräte**, sofern eine versicherte Person zur Pflege des täglichen Kontakts mit der Umwelt auf ein solches Gerät angewiesen ist und über die notwendigen intellektuellen und motorischen Fähigkeiten zur Bedienung eines solchen Geräts verfügt.
+  - 15.04 Seitenwendegeräte**, sofern eine versicherte Person, die die Voraussetzungen für ein Tonbandgerät erfüllt, dieses Gerät anstelle eines Tonbandes benötigt.
+  - 15.05 Umweltkontrollgeräte**, sofern eine schwerstgelähmte versicherte Person, die nicht in einem Spital oder einer spezialisierten Institution für Chronischkranke untergebracht ist, nur durch diese Vorrichtung mit der Umwelt in Kontakt treten kann.
+  - 15.11 Hygienemasken, sofern im Kalenderjahr durchgehend oder teilweise infolge behördlicher Anordnungen eine Maskenpflicht besteht. Die Vergütung beträgt je betroffenes Kalenderjahr pauschal 30 Franken und wird auf besonderes Gesuch hin ausgerichtet.
+- 16 …
 
 ### Art. A2-2 Abschnitt II: Pflegehilfsgeräte und Behandlungsgeräte
 
-<sup>1</sup> (** = leihweise Abgabe)
+<sup>1</sup> Die mit ** bezeichneten Hilfsmittel und Hilfsgeräte werden nur leihweise abgegeben.
 
 - 20 Atmungsapparate** bei Ateminsuffizienz
 - 21 Inhalationsapparate**
-- 22 Automatische Zusätze zu Sanitäreinrichtungen sofern ein Versicherter ohne diesen Behelf allein nicht zur betreffenden Körperhygiene fähig ist.
+- 22 Automatische Zusätze zu Sanitäreinrichtungen, sofern eine versicherte Person ohne diesen Behelf allein nicht zur betreffenden Körperhygiene fähig ist.
 - 23 Krankenheber** sofern ärztlich bescheinigt ist, dass ein Krankenheber für die Hauspflege notwendig ist.
 - 24 Elektrobetten** sofern ärztlich bescheinigt ist, dass ein Elektrobett für die Hauspflege eine absolute Notwendigkeit darstellt.
 - 25 Nachtstühle
@@ -412,3 +413,34 @@ SBE X/6 414
 | 01.10.2019 | 01.01.2020 | Art. A1-1 Abs. 1, c., 4. | aufgehoben | SBE 2019 30 |
 | 01.10.2019 | 01.01.2020 | Art. A1-1 Abs. 2, 3. | geändert | SBE 2019 30 |
 | 02.07.2020 | 01.08.2020 | Art. A1-1a | eingefügt | SBE 2020 24 |
+| 15.12.2020 | 01.01.2021 | Art. 2 Abs. 1 | geändert | SBE 2020 42 |
+| 15.12.2020 | 01.01.2021 | Art. 11 Abs. 1 | geändert | SBE 2020 42 |
+| 15.12.2020 | 01.01.2021 | Art. 12 Abs. 3 | geändert | SBE 2020 42 |
+| 15.12.2020 | 01.01.2021 | Art. 13 Abs. 6 | geändert | SBE 2020 42 |
+| 15.12.2020 | 01.01.2021 | Art. 14 Abs. 3 | geändert | SBE 2020 42 |
+| 15.12.2020 | 01.01.2021 | Art. 16 Abs. 1 | geändert | SBE 2020 42 |
+| 15.12.2020 | 01.01.2021 | Art. 16 Abs. 1, a. | geändert | SBE 2020 42 |
+| 15.12.2020 | 01.01.2021 | Art. 16 Abs. 2 | geändert | SBE 2020 42 |
+| 15.12.2020 | 01.01.2021 | Art. 16 Abs. 4 | geändert | SBE 2020 42 |
+| 15.12.2020 | 01.01.2021 | Art. 18 Abs. 1 | geändert | SBE 2020 42 |
+| 15.12.2020 | 01.01.2021 | Art. 19 Abs. 2 | geändert | SBE 2020 42 |
+| 15.12.2020 | 01.01.2021 | Art. A1-1 Abs. 1, a. | geändert | SBE 2020 42 |
+| 15.12.2020 | 01.01.2021 | Art. A1-1 Abs. 1, b. | geändert | SBE 2020 42 |
+| 15.12.2020 | 01.01.2021 | Art. A1-1 Abs. 1, c., 1. | geändert | SBE 2020 42 |
+| 15.12.2020 | 01.01.2021 | Art. A1-1 Abs. 1, c., 2. | geändert | SBE 2020 42 |
+| 15.12.2020 | 01.01.2021 | Art. A1-1 Abs. 2, 1. | geändert | SBE 2020 42 |
+| 15.12.2020 | 01.01.2021 | Art. A1-1 Abs. 2, 3. | geändert | SBE 2020 42 |
+| 15.12.2020 | 01.01.2021 | Art. A1-1a Abs. 1, c., 1. | geändert | SBE 2020 42 |
+| 15.12.2020 | 01.01.2021 | Art. A1-1a Abs. 1, c., 2. | geändert | SBE 2020 42 |
+| 15.12.2020 | 01.01.2021 | Art. A1-1a Abs. 2 | geändert | SBE 2020 42 |
+| 15.12.2020 | 01.01.2021 | Titel A2. | geändert | SBE 2020 42 |
+| 15.12.2020 | 01.01.2021 | Art. A2-1 Abs. 1 | geändert | SBE 2020 42 |
+| 15.12.2020 | 01.01.2021 | Art. A2-1 Abs. 1, 4, 4.02 | geändert | SBE 2020 42 |
+| 15.12.2020 | 01.01.2021 | Art. A2-1 Abs. 1, 11, 11.01 | geändert | SBE 2020 42 |
+| 15.12.2020 | 01.01.2021 | Art. A2-1 Abs. 1, 11, 11.02 | geändert | SBE 2020 42 |
+| 15.12.2020 | 01.01.2021 | Art. A2-1 Abs. 1, 11, 11.03 | aufgehoben | SBE 2020 42 |
+| 15.12.2020 | 01.01.2021 | Art. A2-1 Abs. 1, 11, 11.04 | geändert | SBE 2020 42 |
+| 15.12.2020 | 01.01.2021 | Art. A2-1 Abs. 1, 15 | eingefügt | SBE 2020 42 |
+| 15.12.2020 | 01.01.2021 | Art. A2-1 Abs. 1, 16 | aufgehoben | SBE 2020 42 |
+| 15.12.2020 | 01.01.2021 | Art. A2-2 Abs. 1 | geändert | SBE 2020 42 |
+| 15.12.2020 | 01.01.2021 | Art. A2-2 Abs. 1, 22 | geändert | SBE 2020 42 |
