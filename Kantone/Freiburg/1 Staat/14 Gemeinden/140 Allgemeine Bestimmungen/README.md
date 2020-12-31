@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -12,5 +12,6 @@
 | [140.11](140.11%20Ausf%C3%BChrungsreglement%20zum%20Gesetz%20%C3%BCber%20die%20Gemeinden%20%28ARGG%29.md) | Ausführungsreglement zum Gesetz über die Gemeinden | ARGG | 1982-03-01 | 2021-01-01 ([FR 2019_080](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5717/pdf_file)) |
 | [140.13](140.13%20Beschluss%20%C3%BCber%20die%20stellvertretenden%20Oberamtspersonen%2C%20die%20mit%20der%20Aufsicht%E2%80%A6.md) | Beschluss über die stellvertretenden Oberamtspersonen, die mit der Aufsicht über die Gemeindeverbände beauftragt sind |  | 2012-11-01 | 2018-01-01 ([FR 2017_121](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5075/pdf_file)) |
 | [140.2](140.2%20Gesetz%20%C3%BCber%20die%20Agglomerationen%20%28AggG%29.md) | Gesetz über die Agglomerationen | AggG | 1997-01-01 | 2021-01-01 ([FR 2020_098](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6141/pdf_file)) |
+| [140.21](140.21%20Verordnung%20zur%20Koordinierung%20des%20%C3%9Cbergangs%20vom%20alten%20zum%20neuen%20Gesetz%20%C3%BCber%20die%20Agglomerationen.md) | Verordnung zur Koordinierung des Übergangs vom alten zum neuen Gesetz über die Agglomerationen |  | 2021-01-01 | 2021-01-01 ([FR 2020_175](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6337/pdf_file)) |
 | [140.6](140.6%20Gesetz%20%C3%BCber%20den%20Finanzhaushalt%20der%20Gemeinden%20%28GFHG%29.md) | Gesetz über den Finanzhaushalt der Gemeinden | GFHG | 2021-01-01 | 2021-01-01 ([FR 2018_021](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5127/pdf_file)) |
 | [140.61](140.61%20Verordnung%20%C3%BCber%20den%20Finanzhaushalt%20der%20Gemeinden%20%28GFHV%29.md) | Verordnung über den Finanzhaushalt der Gemeinden | GFHV | 2021-01-01 | 2021-01-01 ([FR 2019_080](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5717/pdf_file)) |
