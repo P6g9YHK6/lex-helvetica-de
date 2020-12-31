@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [300.100](300.100%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 1976-04-22 | 2020-07-01 ([BS RS-BS40-0000000016](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/845/pdf_file)) |
+| [300.100](300.100%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 1976-04-22 | 2021-01-01 ([BS RS-BS10-0000000026](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/800/pdf_file)) |
 | [300.310](300.310%20Verordnung%20%C3%BCber%20den%20eHealth-Modellversuch%20Basel%20%28eHealth%20Verordnung%29.md) | Verordnung über den eHealth-Modellversuch Basel | eHealth Verordnung | 2016-06-01 | 2016-06-01 |
 | [300.315](300.315%20Vereinbarung%20zwischen%20dem%20Kanton%20Basel-Stadt%20und%20dem%20Kanton%E2%80%A6%20%28Krebsregistervereinbarung%29.md) | Vereinbarung zwischen dem Kanton Basel-Stadt und dem Kanton Basel-Landschaft über das Krebsregister beider Basel | Krebsregistervereinbarung | 2019-01-01 | 2019-01-01 ([BS RS-BS45-0000000084](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1734/pdf_file)) |
 | [300.400](300.400%20Vereinbarung%20%C3%BCber%20die%20Einsetzung%20einer%20gemeinsamen%20Ethikkommission%20Nordwest-%20und%20Zentralschweiz.md) | Vereinbarung über die Einsetzung einer gemeinsamen Ethikkommission Nordwest- und Zentralschweiz | Vereinbarung Ethikkommission Nordwest- und Zentralschweiz, EKNZ | 2004-10-01 | 2014-01-01 |
