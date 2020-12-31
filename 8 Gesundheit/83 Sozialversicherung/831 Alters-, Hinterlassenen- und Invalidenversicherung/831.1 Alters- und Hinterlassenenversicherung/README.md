@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -11,7 +11,6 @@
 | [831.10](831.10%20Bundesgesetz%20%C3%BCber%20die%20Alters-%20und%20Hinterlassenenversicherung%20%28AHVG%29.md) | Bundesgesetz vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung (AHVG) | AHVG | 1948-01-01 | 2020-01-01 ([AS 2018 2005](https://fedlex.data.admin.ch/eli/oc/2018/289)) |
 | [831.101](831.101%20Verordnung%20%C3%BCber%20die%20Alters-%20und%20Hinterlassenenversicherung%20%28AHVV%29.md) | Verordnung vom 31. Oktober 1947 über die Alters- und Hinterlassenenversicherung (AHVV) | AHVV | 1947-11-01 | 2020-09-21 ([AS 2020 875](https://fedlex.data.admin.ch/eli/oc/2020/168)) |
 | [831.101.4](831.101.4%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Mindeststandards%20der%20technischen%20und%20organisatorischen%20Massnahmen%20bei%E2%80%A6.md) | Verordnung des EDI vom 7. November 2007 über die Mindeststandards der technischen und organisatorischen Massnahmen bei der systematischen Verwendung der AHV-Versichertennummer ausserhalb der AHV |  | 2007-12-01 | 2009-01-01 ([AS 2007 5281](https://fedlex.data.admin.ch/eli/oc/2007/749)) |
-| [831.108](831.108%20Verordnung%2020%20%C3%BCber%20Anpassungen%20an%20die%20Lohn-%20und%20Preisentwicklung%20bei%20der%20AHV-IV-EO%20%282019%29.md) | Verordnung 20 vom 13. November 2019 über Anpassungen an die Lohn- und Preisentwicklung bei der AHV/IV/EO |  | 2020-01-01 | 2020-01-01 ([AS 2019 3753](https://fedlex.data.admin.ch/eli/oc/2019/677)) |
 | [831.111](831.111%20Verordnung%20%C3%BCber%20die%20freiwillige%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung%20%28VFV%29.md) | Verordnung vom 26. Mai 1961 über die freiwillige Alters-, Hinterlassenen- und Invalidenversicherung (VFV) | VFV | 1961-06-01 | 2021-01-01 ([AS 1996 686](https://fedlex.data.admin.ch/eli/oc/1996/686_686_686)) |
 | [831.131.11](831.131.11%20Bundesbeschluss%20%C3%BCber%20die%20Rechtsstellung%20der%20Fl%C3%BCchtlinge%20und%20Staatenlosen%20in%20der%20Alters%E2%80%A6.md) | Bundesbeschluss vom 4. Oktober 1962 über die Rechtsstellung der Flüchtlinge und Staatenlosen in der Alters-, Hinterlassenen- und Invalidenversicherung |  | 1963-01-01 | 1997-01-01 ([AS 1996 2466](https://fedlex.data.admin.ch/eli/oc/1996/2466_2466_2466)) |
 | [831.131.12](831.131.12%20Verordnung%20%C3%BCber%20die%20R%C3%BCckverg%C3%BCtung%20der%20von%20Ausl%C3%A4ndern%20an%20die%20Alters%E2%80%A6%20%28RV-AHV%29.md) | Verordnung vom 29. November 1995 über die Rückvergütung der von Ausländern an die Alters- und Hinterlassenenversicherung bezahlten Beiträge (RV-AHV) | RV-AHV | 1997-01-01 | 2003-01-01 ([AS 2002 3344](https://fedlex.data.admin.ch/eli/oc/2002/503)) |
