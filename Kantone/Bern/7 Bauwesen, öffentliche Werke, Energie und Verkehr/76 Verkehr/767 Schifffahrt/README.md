@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [767.22](767.22%20Schiffsliegeplatzverordnung%20%28SLPV%29.md) | Schiffsliegeplatzverordnung | SLPV | 1998-05-01 | 2013-09-01 |
 | [767.25](767.25%20Verordnung%20%C3%BCber%20die%20Erhebung%20von%20Abgaben%20bei%20gesteigertem%20Gemeingebrauch%20oder%20Sondernutzung%E2%80%A6%20%28AGSGV%29.md) | Verordnung über die Erhebung von Abgaben bei gesteigertem Gemeingebrauch oder Sondernutzung von öffentlichen Gewässern | AGSGV | 2005-01-01 | 2020-08-01 ([BE 20-065](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3639/pdf_file)) |
 | [767.31](767.31%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20von%20Beitr%C3%A4gen%20in%20der%20Schifffahrt%20%28VBS%29.md) | Verordnung über die Ausrichtung von Beiträgen in der Schifffahrt | VBS | 1993-01-01 | 1993-01-01 |
+| [767.32](767.32%20Seerettungsdienstverordnung%20%28SRDV%29.md) | Seerettungsdienstverordnung | SRDV | 2021-01-01 | 2021-01-01 ([BE 20-072](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3653/pdf_file)) |
