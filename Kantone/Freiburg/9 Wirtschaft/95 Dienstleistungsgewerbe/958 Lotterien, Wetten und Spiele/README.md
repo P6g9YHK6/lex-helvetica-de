@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [958.1](958.1%20Lotteriegesetz%20%28EGBGS%29.md) | Lotteriegesetz | EGBGS | 2001-07-01 | 2011-01-01 ([FR 2010_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/323/pdf_file)) |
+| [958.1](958.1%20Geldspielgesetz%20%28EGBGS%29.md) | Geldspielgesetz | EGBGS | 2001-07-01 | 2021-01-01 ([FR 2020_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6195/pdf_file)) |
 | [958.11](958.11%20Ausf%C3%BChrungsreglement%20zum%20Lotteriegesetz%20%28EVBGS%29.md) | Ausführungsreglement zum Lotteriegesetz | EVBGS | 2001-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [958.15](958.15%20Verordnung%20%C3%BCber%20den%20Fonds%20der%20Lotterieabgaben.md) | Verordnung über den Fonds der Lotterieabgaben |  | 2003-11-01 | 2012-01-01 |
 | [958.31](958.31%20Reglement%20%C3%BCber%20die%20Verteilung%20des%20Anteils%20des%20Kantons%20Freiburg%20am%20Nettogewinn%20der%20Gesellschaft%E2%80%A6.md) | Reglement über die Verteilung des Anteils des Kantons Freiburg am Nettogewinn der Gesellschaft der Loterie Romande |  | 1996-07-01 | 2016-01-01 ([FR 2015_131](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4407/pdf_file)) |
