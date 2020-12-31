@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2020-08-01"
+version_date: "2021-01-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalverordnung, PVO)
 
-vom 24.09.2002 (Stand 01.08.2020)
+vom 24.09.2002 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -441,7 +441,7 @@ beschliesst:
 - b. Tod von nahen Verwandten · 1 Arbeitstag
 - c. Tod von nahe stehenden Berufskolleginnen und –kollegen sowie von befreundeten Personen · ½ Arbeitstag
 - d. gerichtliche Vorladung als Partei oder Zeugin oder Zeuge · Teilnahme
-- e. Betreuung eines erkrankten Kindes oder der Lebenspartnerin oder des Lebenspartners, bis Betreuung durch Drittpersonen sichergestellt ist · 1 Arbeitstag
+- e. Betreuung eines erkrankten Familienmitglieds oder der Lebenspartnerin oder des Lebenspartners, bis Betreuung durch Drittpersonen sichergestellt ist · 3 Arbeitstage pro Ereignis, maximal 10 Arbeitstage pro Kalenderjahr
 - f. Mitarbeit in Personalorganisationen: bei offiziellen Anlässen und Sitzungen · Teilnahme
 
 <sup>3</sup> Der Anspruch gemäss Absatz 1 berechnet sich nach dem jeweiligen Beschäftigungsgrad.
@@ -482,15 +482,15 @@ beschliesst:
 
 <sup>7</sup> Soweit nichts Abweichendes geregelt ist, gilt für die Anrechnung und Abtretung der Mutterschaftsentschädigung gemäss Erwerbsersatzgesetz § 33 dieser Verordnung.
 
-<sup>8</sup> Die Angestellte hat Anspruch auf 6 Monate unbesoldeten Urlaub unmittelbar anschliessend an den besoldeten Mutterschaftsurlaub gemäss Absatz 1.
+<sup>8</sup> Die Angestellte hat Anspruch auf sechs Monate unbesoldeten Urlaub unmittelbar anschliessend an den besoldeten Mutterschaftsurlaub gemäss Absatz 1. Der Bezug ist spätestens acht Wochen im Voraus anzukündigen. Bei verspäteter Ankündigung kann die zuständige Behörde den Urlaub aus betrieblichen Gründen kürzen oder verweigern.
 
 [^art_44-1]: SR [834.1](https://db.clex.ch/link/Bund/834.1/de) (AS 2005 1429)
 
 ### § 45 Vaterschaftsurlaub <a id="art-45"></a>
 
-<sup>1</sup> Der Angestellte hat bei der Geburt eines eigenen Kindes Anspruch auf einen besoldeten Vaterschaftsurlaub von einer Woche, welcher innert acht Wochen nach der Geburt bezogen werden muss.
+<sup>1</sup> Der Angestellte hat bei der Geburt eines eigenen Kindes Anspruch auf einen besoldeten Vaterschaftsurlaub von zehn Arbeitstagen, welcher innert sechs Monaten nach der Geburt tageweise oder am Stück zu beziehen ist.
 
-<sup>2</sup> Im ersten Lebensjahr des Kindes hat der Angestellte Anspruch auf 4 Wochen unbesoldeten Vaterschaftsurlaub.
+<sup>2</sup> Im ersten Lebensjahr des Kindes hat der Angestellte Anspruch auf vier Wochen unbesoldeten Vaterschaftsurlaub.
 
 <sup>3</sup> Der Zeitpunkt des Bezugs ist mit der zuständigen Behörde frühzeitig festzulegen.
 
@@ -913,7 +913,7 @@ beschliesst:
 
 <sup>1</sup> Die Bestimmungen dieser Verordnung sind, unter Vorbehalt der Ausnahmen gemäss den Absätzen 3–5, für die Schulleitungen, die Fachpersonen der schulischen Dienste sowie die weiteren Angestellten der kommunalen und kantonalen Volksschulen anzuwenden.
 
-<sup>2</sup> Als weitere Angestellte der Volksschulen gelten die Fachpersonen der Tagesstrukturen, Sozialpädagoginnen und Sozialpädagogen, Klassenassistentinnen und Klassenassistenten sowie die Angestellten der kantonalen Fachstelle für Früherziehung und Sinnesbehinderungen.
+<sup>2</sup> Als weitere Angestellte der Volksschulen gelten die Fachpersonen der Tagesstrukturen, Sozialpädagoginnen und Sozialpädagogen sowie Klassenassistentinnen und Klassenassistenten.
 
 <sup>3</sup> Die Bestimmungen zum Beurteilungs- und Fördergespräch gemäss den §§ 62–65 finden sinngemäss Anwendung, wobei die Beurteilung nicht lohnwirksam ist.
 
@@ -968,8 +968,8 @@ G 2002 342
 
 ## Anhänge
 
-- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 4)](https://srl.lu.ch/api/annex_document_dictionaries/2635)
-- [Anhang 2: Entlastungen und Berechnung Schulleitungspensen](https://srl.lu.ch/api/annex_document_dictionaries/2636)
+- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 4)](https://srl.lu.ch/api/annex_document_dictionaries/2937)
+- [Anhang 2: Entlastungen und Berechnung Schulleitungspensen](https://srl.lu.ch/api/annex_document_dictionaries/2938)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -1101,3 +1101,8 @@ G 2002 342
 | 07.04.2020 | 01.07.2020 | § 42 Abs. 2 | geändert | G 2020-031 |
 | 07.04.2020 | 01.07.2020 | § 43 Abs. 2 | geändert | G 2020-031 |
 | 07.04.2020 | 01.07.2020 | § 43 Abs. 5 | geändert | G 2020-031 |
+| 20.10.2020 | 01.01.2021 | § 83a Abs. 2 | geändert | G 2020-077 |
+| 24.11.2020 | 01.01.2021 | § 41 Abs. 2, e. | geändert | G 2020-093 |
+| 24.11.2020 | 01.01.2021 | § 44 Abs. 8 | geändert | G 2020-093 |
+| 24.11.2020 | 01.01.2021 | § 45 Abs. 1 | geändert | G 2020-093 |
+| 24.11.2020 | 01.01.2021 | § 45 Abs. 2 | geändert | G 2020-093 |
