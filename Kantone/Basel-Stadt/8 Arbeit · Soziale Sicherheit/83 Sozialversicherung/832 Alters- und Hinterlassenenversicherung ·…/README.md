@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [832.710](832.710%20Verordnung%20betreffend%20Erg%C3%A4nzungsleistungen%20und%20kantonale%20Beihilfen%20zur%20Alters-%2C%20Hinterlassenen%E2%80%A6%20%28VELG%29.md) | Verordnung betreffend Ergänzungsleistungen und kantonale Beihilfen zur Alters-, Hinterlassenen- und Invalidenversicherung | VELG | 2005-01-01 | 2019-01-01 ([BS 2018-132](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/602/pdf_file)) |
 | [832.720](832.720%20Verordnung%20%C3%BCber%20die%20Verg%C3%BCtung%20von%20Krankheits-%20und%20Behinderungskosten%20bei%20den%20Erg%C3%A4nzungsleistungen%20%28KBV%29.md) | Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen | KBV | 2008-01-01 | 2017-07-01 ([BS 2017-116](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/398/pdf_file)) |
 | [832.750](832.750%20Vertrag%20zwischen%20dem%20Kanton%20Basel-Stadt%20und%20der%20Einwohnergemeinde%20Riehen%20betreffend%20den%20Vollzug%E2%80%A6.md) | Vertrag zwischen dem Kanton Basel-Stadt und der Einwohnergemeinde Riehen betreffend den Vollzug im Bereich Ergänzungsleistungen und Beihilfen bei Personen mit Wohnsitz in Riehen |  | 2013-01-01 | 2021-01-01 ([BS RS-BS45-0000000377](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1016/pdf_file)) |
+| [832.755](832.755%20Vertrag%20zwischen%20dem%20Kanton%20Basel-Stadt%20und%20der%20Einwohnergemeinde%20Bettingen%20betreffend%20den%20Vollzug%E2%80%A6.md) | Vertrag zwischen dem Kanton Basel-Stadt und der Einwohnergemeinde Bettingen betreffend den Vollzug im Bereich Ergänzungsleistungen und Beihilfen bei Personen mit Wohnsitz in Bettingen |  | 2021-01-01 | 2021-01-01 ([BS RS-BS45-0000000378](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1015/pdf_file)) |
