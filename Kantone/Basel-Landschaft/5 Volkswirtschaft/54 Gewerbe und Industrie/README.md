@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -20,6 +20,7 @@
 | [543.3](543.3%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Geldspielen%20%28IKV%202020%29.md) | Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen | IKV 2020 | 1984-05-10 | 2021-01-01 ([BL 2020.130](https://bl.clex.ch/api/de/change_documents/file_dictionaries/736/pdf_file)) |
 | [543.4](543.4%20Gesamtschweizerisches%20Geldspielkonkordat%20%28GSK%29.md) | Gesamtschweizerisches Geldspielkonkordat | GSK | 2006-07-01 | 2021-01-01 ([BL 2020.113](https://bl.clex.ch/api/de/change_documents/file_dictionaries/724/pdf_file)) |
 | [543.41](543.41%20Zusatzvereinbarung%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Aufsicht%20sowie%20die%20Bewilligung%E2%80%A6%20%28IVLW%29.md) | Zusatzvereinbarung zur Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten vom 7.1.2005 (IVLW) |  | 2019-02-01 | 2019-02-01 ([BL 2020.042](https://bl.clex.ch/api/de/change_documents/file_dictionaries/651/pdf_file)) |
+| [543.42](543.42%20Verordnung%20%C3%BCber%20den%20Swisslos-Spielsucht-Fonds.md) | Verordnung über den Swisslos-Spielsucht-Fonds |  | 2021-01-01 | 2021-01-01 ([BL 2021.002](https://bl.clex.ch/api/de/change_documents/file_dictionaries/738/pdf_file)) |
 | [545](545%20Gesetz%20betreffend%20%C3%B6ffentliche%20Filmvorf%C3%BChrungen%20und%20Abgabe%20von%20elektronischen%20Tr%C3%A4germedien.md) | Gesetz betreffend öffentliche Filmvorführungen und Abgabe von elektronischen Trägermedien |  | 1980-07-01 | 2013-01-01 |
 | [545.11](545.11%20Verordnung%20zum%20Gesetz%20betreffend%20%C3%B6ffentliche%20Filmvorf%C3%BChrungen%20und%20Abgabe%20von%20elektronischen%E2%80%A6.md) | Verordnung zum Gesetz betreffend öffentliche Filmvorführungen und Abgabe von elektronischen Trägermedien |  | 1980-09-01 | 2013-01-01 |
 | [546](546%20Gesetz%20%C3%BCber%20den%20Betrieb%20von%20Taxis%20und%20anderen%20gewerbsm%C3%A4ssigen%20Personentransporten%20%28GTaP%29.md) | Gesetz über den Betrieb von Taxis und anderen gewerbsmässigen Personentransporten | GTaP | 2013-01-01 | 2020-10-01 ([BL 2020.056](https://bl.clex.ch/api/de/change_documents/file_dictionaries/666/pdf_file)) |
