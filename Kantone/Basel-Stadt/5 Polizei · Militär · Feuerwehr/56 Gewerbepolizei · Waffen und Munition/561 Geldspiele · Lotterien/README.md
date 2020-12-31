@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [561.100](561.100%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20betreffend%20die%20Lotterien%20und%20die%20gewerbsm%C3%A4ssigen%20Wetten%20%28EG%20BGS%29.md) | Einführungsgesetz zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten vom 8. Juni 1923 | EG BGS | 1976-04-22 | 1977-07-01 |
+| [561.100](561.100%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Geldspiele%20%28EG%20BGS%29.md) | Einführungsgesetz zum Bundesgesetz über Geldspiele | EG BGS | 1976-04-22 | 2021-01-01 ([BS RS-BS40-0000000190](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/919/pdf_file)) |
 | [561.110](561.110%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Lotterien%20%28IKV%202020%29.md) | Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien | IKV 2020 | 1937-06-12 | 1937-06-12 |
 | [561.111](561.111%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Aufsicht%20sowie%20die%20Bewilligung%20und%20Ertragsverwendung%E2%80%A6%20%28GSK%29.md) | Interkantonale Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten | GSK | 2006-07-01 | 2006-07-01 |
 | [561.112](561.112%20Zusatzvereinbarung%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Aufsicht%20sowie%20die%20Bewilligung%E2%80%A6%20%28IVLW%29.md) | Zusatzvereinbarung zur Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten vom 7. 1. 2005 (IVLW) |  | 2019-02-01 | 2019-02-01 |
