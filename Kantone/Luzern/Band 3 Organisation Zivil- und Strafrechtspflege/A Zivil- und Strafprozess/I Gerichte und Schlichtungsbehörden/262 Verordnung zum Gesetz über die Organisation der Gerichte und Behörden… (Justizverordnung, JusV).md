@@ -4,7 +4,7 @@ nr: "262"
 title: "Verordnung zum Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 short: "Justizverordnung, JusV"
 link: "https://srl.lu.ch/app/de/texts_of_law/262"
-version_date: "2019-01-01"
+version_date: "2021-01-01"
 type: "Verordnung"
 adopted: "2013-03-26"
 in_force_since: "2004-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Justizverordnung, JusV)
 
-vom 26.03.2013 (Stand 01.01.2019)
+vom 26.03.2013 (Stand 01.01.2021)
 
 Das Kantonsgericht des Kantons Luzern,
 
@@ -815,11 +815,11 @@ beschliesst:
 
 ###### § 81 Frei einsetzbare Richterinnen und Richter <a id="art-81"></a>
 
-<sup>1</sup> Die Gruppe erstinstanzliche Gerichte verfügt über 5–8 frei einsetzbare Richterinnen und Richter.
+<sup>1</sup> Die Gruppe erstinstanzliche Gerichte verfügt über 5–11 frei einsetzbare Richterinnen und Richter.
 
 <sup>2</sup> Zwei Richterstellen dürfen nicht als Teilzeitstellen ausgestaltet werden.
 
-<sup>3</sup> Die Summe der Stellenprozente beträgt 430.
+<sup>3</sup> Die Summe der Stellenprozente beträgt 630.
 
 ###### § 82 Geschäftsordnung <a id="art-82"></a>
 
@@ -1351,3 +1351,5 @@ G 2013 65
 | 06.12.2017 | 01.01.2019 | § 81 Abs. 3 | geändert | G 2018-027 |
 | 06.12.2017 | 01.01.2019 | § 84 Abs. 1, a. | geändert | G 2018-024 |
 | 06.12.2017 | 01.01.2019 | § 84 Abs. 1, d. | geändert | G 2018-024 |
+| 11.02.2020 | 01.01.2021 | § 81 Abs. 1 | geändert | G 2020-013 |
+| 11.02.2020 | 01.01.2021 | § 81 Abs. 3 | geändert | G 2020-013 |
