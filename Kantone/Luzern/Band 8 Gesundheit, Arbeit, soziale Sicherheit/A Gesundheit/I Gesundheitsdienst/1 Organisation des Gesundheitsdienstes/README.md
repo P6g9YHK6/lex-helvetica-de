@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [800](800%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 2006-01-01 | 2020-06-01 ([LU 2020-032](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2452/pdf_file)) |
+| [800](800%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 2006-01-01 | 2021-01-01 ([LU 2021-004](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2529/pdf_file)) |
 | [803](803%20Verordnung%20%C3%BCber%20den%20schul%C3%A4rztlichen%20Dienst%20und%20die%20Schulzahnpflege%20an%20den%20kantonalen%20Schulen%E2%80%A6.md) | Verordnung über den schulärztlichen Dienst und die Schulzahnpflege an den kantonalen Schulen und an den Privatschulen |  | 2008-08-01 | 2020-08-01 ([LU 2020-022](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2442/pdf_file)) |
 | [804](804%20Beschluss%20%C3%BCber%20den%20Betreiber%20des%20kantonalen%20Krebsregisters.md) | Beschluss über den Betreiber des kantonalen Krebsregisters |  | 2010-06-01 | 2010-06-01 ([LU 2010-31](https://srl.lu.ch/api/de/change_documents/file_dictionaries/422/pdf_file)) |
 | [800a](800a%20Spitalgesetz.md) | Spitalgesetz |  | 2007-07-01 | 2020-06-01 ([LU 2020-032](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2452/pdf_file)) |
