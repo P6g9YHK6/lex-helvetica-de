@@ -11,5 +11,5 @@
 | [860.1](860.1%20Sozialhilfegesetz%20%28SHG%29.md) | Sozialhilfegesetz | SHG | 2006-01-01 | 2021-01-01 ([BE 20-115](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3737/pdf_file)) |
 | [860.111](860.111%20Sozialhilfeverordnung%20%28SHV%29.md) | Sozialhilfeverordnung | SHV | 2006-01-01 | 2020-07-01 ([BE 20-052](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3631/pdf_file)) |
 | [860.111.1](860.111.1%20Direktionsverordnung%20%C3%BCber%20bestimmte%20situationsbedingte%20Leistungen%20%28SILDV%29.md) | Direktionsverordnung über bestimmte situationsbedingte Leistungen | SILDV | 2015-10-01 | 2016-05-01 ([BE 16-032](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2845/pdf_file)) |
-| [860.113](860.113%20Verordnung%20%C3%BCber%20die%20Angebote%20zur%20sozialen%20Integration%20%28ASIV%29.md) | Verordnung über die Angebote zur sozialen Integration | ASIV | 2005-08-01 | 2020-08-01 |
+| [860.113](860.113%20Verordnung%20%C3%BCber%20die%20Angebote%20zur%20sozialen%20Integration%20%28ASIV%29.md) | Verordnung über die Angebote zur sozialen Integration | ASIV | 2005-08-01 | 2021-01-01 |
 | [860.113.1](860.113.1%20Direktionsverordnung%20%C3%BCber%20das%20Betreuungsgutscheinsystem%20%28BGSDV%29.md) | Direktionsverordnung über das Betreuungsgutscheinsystem | BGSDV | 2019-04-01 | 2019-04-01 |
