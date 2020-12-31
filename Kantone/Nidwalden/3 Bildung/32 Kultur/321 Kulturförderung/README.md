@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [321.1](321.1%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20des%20kulturellen%20Lebens%20%28Kulturf%C3%B6rderungsgesetz%2C%20KFG%29.md) | Gesetz über die Förderung des kulturellen Lebens | Kulturförderungsgesetz, KFG | 2004-07-01 | 2017-01-01 |
+| [321.1](321.1%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20des%20kulturellen%20Lebens%20%28Kulturf%C3%B6rderungsgesetz%2C%20KFG%29.md) | Gesetz über die Förderung des kulturellen Lebens | Kulturförderungsgesetz, KFG | 2004-07-01 | 2021-01-01 |
 | [321.11](321.11%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20des%20kulturellen%20Lebens%20%28Kulturf%C3%B6rderungsverordnung%29.md) | Vollzugsverordnung zum Gesetz über die Förderung des kulturellen Lebens | Kulturförderungsverordnung | 2004-07-01 | 2004-07-01 |
 | [321.111](321.111%20Reglement%20%C3%BCber%20die%20Benutzung%20der%20Kantonsbibliothek%20%28Bibliotheksreglement%29.md) | Reglement über die Benutzung der Kantonsbibliothek | Bibliotheksreglement | 1996-08-01 | 1996-08-01 |
 | [321.13](321.13%20Verordnung%20zu%20Massnahmen%20im%20Kulturbereich%20gem%C3%A4ss%20Covid-19-Gesetz%20%28kantonale%20Covid-19-Kulturverordnung%29.md) | Verordnung zu Massnahmen im Kulturbereich gemäss Covid-19-Gesetz | kantonale Covid-19-Kulturverordnung | 2021-01-01 | 2021-01-01 |
