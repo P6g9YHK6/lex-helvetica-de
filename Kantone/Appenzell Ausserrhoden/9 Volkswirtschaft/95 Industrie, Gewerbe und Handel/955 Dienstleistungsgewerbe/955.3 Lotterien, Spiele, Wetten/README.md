@@ -17,4 +17,4 @@
 | [955.331.2](955.331.2%20Kursaalverordnung.md) | Kursaalverordnung |  | 1996-10-22 | 1996-10-22 |
 | [955.34](955.34%20Gesetz%20%C3%BCber%20die%20Spielautomaten%20und%20Spielbetriebe.md) | Gesetz über die Spielautomaten und Spielbetriebe |  | 2001-01-01 | 2007-01-01 |
 | [955.34.1](955.34.1%20Vorl%C3%A4ufige%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Spielautomaten%20und%20Spielbetriebe.md) | Vorläufige Verordnung zum Gesetz über die Spielautomaten und Spielbetriebe |  | 2004-01-01 | 2005-11-01 |
-| [955.35](955.35%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Aufsicht%20sowie%20die%20Bewilligung%20und%20Ertragsverwendung%E2%80%A6%20%28GSK%29.md) | Interkantonale Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten | GSK | 2006-07-01 | 2006-07-01 |
+| [955.35](955.35%20Gesamtschweizerisches%20Geldspielkonkordat%20%28GSK%29.md) | Gesamtschweizerisches Geldspielkonkordat | GSK | 2006-07-01 | 2021-01-01 |
