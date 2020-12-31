@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [20](20%20Gesetz%20%C3%BCber%20die%20Organisation%20von%20Regierung%20und%20Verwaltung%20%28Organisationsgesetz%2C%20OG%29.md) | Gesetz über die Organisation von Regierung und Verwaltung | Organisationsgesetz, OG | 2003-07-01 | 2018-02-01 ([LU 2018-001](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2236/pdf_file)) |
 | [21](21%20Gesetz%20%C3%BCber%20Konflikte%20zwischen%20den%20administrativen%20und%20richterlichen%20Beh%C3%B6rden.md) | Gesetz über Konflikte zwischen den administrativen und richterlichen Behörden |  | 1842-07-06 | 2013-06-01 |
-| [23](23%20Haftungsgesetz%20%28HG%29.md) | Haftungsgesetz | HG | 2003-01-01 | 2013-06-01 |
+| [23](23%20Haftungsgesetz%20%28HG%29.md) | Haftungsgesetz | HG | 2003-01-01 | 2021-01-01 ([LU 2021-007](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2532/pdf_file)) |
 | [24](24%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Gleichstellung%20von%20Frau%20und%20Mann.md) | Gesetz über die Förderung der Gleichstellung von Frau und Mann |  | 1995-01-01 | 2007-07-01 |
 | [25](25%20Gesetz%20%C3%BCber%20die%20Harmonisierung%20amtlicher%20Register%20%28Registergesetz%29.md) | Gesetz über die Harmonisierung amtlicher Register | Registergesetz | 2009-08-01 | 2013-01-01 |
 | [26](26%20Informatikgesetz.md) | Informatikgesetz |  | 2005-07-01 | 2013-08-01 ([LU 2013-20](https://srl.lu.ch/api/de/change_documents/file_dictionaries/110/pdf_file)) |
