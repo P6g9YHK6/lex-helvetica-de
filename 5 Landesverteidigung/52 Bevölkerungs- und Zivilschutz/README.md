@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,8 @@
 |---|---|---|---|---|
 | [520.1](520.1%20Bundesgesetz%20%C3%BCber%20den%20Bev%C3%B6lkerungsschutz%20und%20den%20Zivilschutz%20%28Bev%C3%B6lkerungs-%20und%20Zivilschutzgesetz%2C%20BZG%29.md) | Bundesgesetz vom 20. Dezember 2019 über den Bevölkerungsschutz und den Zivilschutz (Bevölkerungs- und Zivilschutzgesetz, BZG) | BZG | 2021-01-01 | 2021-01-01 ([AS 2020 4995](https://fedlex.data.admin.ch/eli/oc/2020/887)) |
 | [520.11](520.11%20Verordnung%20%C3%BCber%20den%20Zivilschutz%20%28Zivilschutzverordnung%2C%20ZSV%29.md) | Verordnung vom 11. November 2020 über den Zivilschutz (Zivilschutzverordnung, ZSV) | ZSV | 2021-01-01 | 2021-01-01 ([AS 2020 5031](https://fedlex.data.admin.ch/eli/oc/2020/888)) |
-| [520.12](520.12%20Verordnung%20%C3%BCber%20die%20Warnung%2C%20Alarmierung%20und%20das%20Sicherheitsfunknetz%20der%20Schweiz%20%28Alarmierungs%E2%80%A6.md) | Verordnung vom 18. August 2010 über die Warnung, Alarmierung und das Sicherheitsfunknetz der Schweiz (Alarmierungs- und Sicherheitsfunkverordnung, VWAS) | VWAS | 2011-01-01 | 2019-01-01 |
+| [520.12](520.12%20Verordnung%20%C3%BCber%20den%20Bev%C3%B6lkerungsschutz%20%28Bev%C3%B6lkerungsschutzverordnung%2C%20BevSV%29.md) | Verordnung vom 11. November 2020 über den Bevölkerungsschutz (Bevölkerungsschutzverordnung, BevSV) | BevSV | 2021-01-01 | 2021-01-01 ([AS 2020 5087](https://fedlex.data.admin.ch/eli/oc/2020/889)) |
+| [520.12](520.12%20Verordnung%20%C3%BCber%20die%20Warnung%2C%20Alarmierung%20und%20das%20Sicherheitsfunknetz%20der%20Schweiz%20%28Alarmierungs%E2%80%A6%20%282010%29.md) | Verordnung vom 18. August 2010 über die Warnung, Alarmierung und das Sicherheitsfunknetz der Schweiz (Alarmierungs- und Sicherheitsfunkverordnung, VWAS) | VWAS | 2011-01-01 | - |
 | [520.126](520.126%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Durchf%C3%BChrung%20von%20Tests%20der%20Systeme%20zur%20Alarmierung%20der%20Bev%C3%B6lkerung%20%28VTSA%29.md) | Verordnung des VBS vom 27. Januar 2017 über die Durchführung von Tests der Systeme zur Alarmierung der Bevölkerung (VTSA) | VTSA | 2017-03-01 | 2017-03-01 ([AS 2017 609](https://fedlex.data.admin.ch/eli/oc/2017/104)) |
 | [520.13](520.13%20Verordnung%20%C3%BCber%20die%20Koordination%20des%20Wetterdienstes.md) | Verordnung vom 21. August 2013 über die Koordination des Wetterdienstes |  | 2013-10-01 | 2013-10-01 ([AS 2013 3167](https://fedlex.data.admin.ch/eli/oc/2013/603)) |
 | [520.16](520.16%20Verordnung%20%C3%BCber%20die%20Koordination%20des%20Verkehrswesens%20im%20Hinblick%20auf%20Ereignisf%C3%A4lle%20%28VKOVE%29.md) | Verordnung vom 18. Mai 2016 über die Koordination des Verkehrswesens im Hinblick auf Ereignisfälle (VKOVE) | VKOVE | 2016-07-01 | 2016-07-01 ([AS 2016 1667](https://fedlex.data.admin.ch/eli/oc/2016/305)) |
