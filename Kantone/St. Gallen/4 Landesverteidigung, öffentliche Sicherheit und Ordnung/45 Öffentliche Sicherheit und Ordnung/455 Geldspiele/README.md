@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [455.11](455.11%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20Geldspiele.md) | Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über Geldspiele |  | 2000-12-05 | 2020-11-01 ([SG 2020-067](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2011/pdf_file)) |
 | [455.2](455.2%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Regierungsbeschlusses%20%C3%BCber%20den%20Beitritt%E2%80%A6%20%28IKV%202020%29.md) | Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zur Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen (IKV 2020) |  | 2020-04-21 | 2020-04-21 |
 | [455.20](455.20%20Regierungsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20betreffend%E2%80%A6%20%28IKV%202020%29.md) | Regierungsbeschluss über den Beitritt zur Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen (IKV 2020) |  | 2020-04-21 | 2020-04-21 ([SG 2020-115](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2065/pdf_file)) |
+| [455.21](455.21%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Geldspielen%20%28IKV%202020%29.md) | Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen (IKV 2020) | IKV 2020 | 2021-01-01 | 2021-01-01 ([SG 2020-116](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2066/pdf_file)) |
 | [455.3](455.3%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Regierungsbeschlusses%20%C3%BCber%20den%20Beitritt%E2%80%A6%20%28GSK%29.md) | Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zum Gesamtschweizerischen Geldspielkonkordat (GSK) |  | 2006-01-24 | 2020-04-21 |
 | [455.30](455.30%20Regierungsbeschlusses%20%C3%BCber%20den%20Beitritt%20zum%20Gesamtschweizerischen%20Geldspielkonkordat%20%28GSK%29.md) | Regierungsbeschlusses über den Beitritt zum Gesamtschweizerischen Geldspielkonkordat (GSK) |  | 2005-05-24 | 2020-04-21 ([SG 2020-112](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2062/pdf_file)) |
 | [455.31](455.31%20Gesamtschweizerisches%20Geldspielkonkordat%20%28GSK%29.md) | Gesamtschweizerisches Geldspielkonkordat (GSK) | GSK | 2006-07-01 | 2021-01-01 ([SG 2020-113](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2063/pdf_file)) |
