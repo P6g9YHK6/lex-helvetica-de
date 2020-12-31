@@ -3,7 +3,7 @@ canton: "LU"
 nr: "625"
 title: "Mietwertverordnung"
 link: "https://www.lexfind.ch/fe/de/tol/9789"
-version_date: "2020-01-01"
+version_date: "2021-01-01"
 type: "Verordnung"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -11,15 +11,15 @@ source_format: "pdf"
 
 # Nr. 625 Mietwertverordnung
 
-## vom 31. Oktober 2000 (Stand 1. Januar 2020)
+## vom 31. Oktober 2000 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 28 Absätze 1b sowie 2–4 des Steuergesetzes vom 22. November 1999[^vom_31_oktober_2000_stand_1_januar_2020-1], auf Antrag des Finanzdepartementes,
+gestützt auf § 28 Absätze 1b sowie 2–4 des Steuergesetzes vom 22. November 1999[^vom_31_oktober_2000_stand_1_januar_2021-1], auf Antrag des Finanzdepartementes,
 
 beschliesst:
 
-[^vom_31_oktober_2000_stand_1_januar_2020-1]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_31_oktober_2000_stand_1_januar_2021-1]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ### 1 Berechnung des Mietwertes
 
@@ -59,31 +59,17 @@ beschliesst:
 
 #### Gruppe
 
-#### 2008 oder später
+#### aktueller Mietwert in % des amtlich geschätzten Wertes
 
 #### aktueller Mietwert in % des amtlich geschätzten Wertes
 
-#### 2008 oder später
+#### aktueller Mietwert in % des amtlich geschätzten Wertes
 
 #### aktueller Mietwert in % des amtlich geschätzten Wertes
 
-#### 2008 oder später
-
 #### aktueller Mietwert in % des amtlich geschätzten Wertes
 
-#### 2008 oder später
-
 #### aktueller Mietwert in % des amtlich geschätzten Wertes
-
-#### 2008 oder später
-
-#### aktueller Mietwert in % des amtlich geschätzten Wertes
-
-#### 2008 oder später
-
-#### aktueller Mietwert in % des amtlich geschätzten Wertes
-
-#### 2008 oder später
 
 #### aktueller Mietwert in % des amtlich geschätzten Wertes
 
@@ -105,9 +91,11 @@ beschliesst:
 | Anhang 1 | 04.07.2017 | 01.01.2018 | Inhalt geändert | G 2017-081 |
 | Anhang 1 | 04.09.2018 | 01.01.2019 | Inhalt geändert | G 2018-052 |
 | Anhang 1 | 03.09.2019 | 01.01.2020 | Inhalt geändert | G 2019-038 |
+| Anhang 1 | 09.12.2020 | 01.01.2021 | Inhalt geändert | G 2020-099 |
 | Anhang 2 | 20.11.2012 | 01.01.2013 | Name und Inhalt geändert | G 2012 281 |
 | Anhang 2 | 20.10.2015 | 01.01.2016 | Name und Inhalt geändert | G 2015 301 |
 | Anhang 2 | 03.09.2019 | 01.01.2020 | Inhalt geändert | G 2019-038 |
+| Anhang 2 | 09.12.2020 | 01.01.2021 | Inhalt geändert | G 2020-099 |
 
 Änderungstabelle - nach Beschlussdatum
 
@@ -126,10 +114,12 @@ beschliesst:
 | 04.09.2018 | 01.01.2019 | Anhang 1 | Inhalt geändert | G 2018-052 |
 | 03.09.2019 | 01.01.2020 | Anhang 1 | Inhalt geändert | G 2019-038 |
 | 03.09.2019 | 01.01.2020 | Anhang 2 | Inhalt geändert | G 2019-038 |
+| 09.12.2020 | 01.01.2021 | Anhang 1 | Inhalt geändert | G 2020-099 |
+| 09.12.2020 | 01.01.2021 | Anhang 2 | Inhalt geändert | G 2020-099 |
 
 Anhang 1
 
-(Stand 01.01.2020)
+(Stand 01.01.2021)
 
 Zuordnung der Gemeinden zu den Gemeindegruppen 1 bis 11
 
@@ -141,40 +131,39 @@ Gruppe <sup>Gruppe</sup>
 | Alberswil | 8 | Hergiswil | 9 | Ruswil | 8 |
 | Altbüron | 8 | Hildisrieden | 8 | Schenkon | 6 |
 | Altishofen | 8 | Hitzkirch | 8 | Schlierbach | 8 |
-| Altwis | 8 | Hochdorf | 7 | Schongau | 9 |
-| Ballwil | 7 | Hohenrain | 8 | Schötz | 8 |
-| Beromünster | 8 | Honau | 5 | Schüpfheim | 8 |
-| Buchrain | 3 | Horw | 2 | Schwarzenberg | 8 |
-| Büron | 8 | Inwil | 7 | Sempach | 6 |
-| Buttisholz | 8 | Knutwil | 8 | Sursee | 1 |
-| Dagmersellen | 8 | Kriens | 2 | Triengen | 8 |
-| Dierikon | 3 | Luthern | 9 | Udligenswil | 4 |
-| Doppleschwand | 8 | Luzern | 1 | Ufhusen | 9 |
-| Ebikon | 2 | Malters | 8 | Vitznau | 10 |
-| Egolzwil | 8 | Mauensee | 8 | Wauwil | 8 |
-| Eich | 6 | Meggen | 11 | Weggis | 10 |
-| Emmen | 3 | Meierskappel | 6 | Werthenstein | 8 |
-| Entlebuch | 8 | Menznau | 8 | Wikon | 8 |
-| Ermensee | 8 | Nebikon | 8 | Willisau | 8 |
-| Eschenbach | 7 | Neuenkirch | 7 | Wolhusen | 8 |
-| Escholzmatt- |  | Nottwil | 7 | Zell | 8 |
-| Marbach | 8 | Oberkirch | 6 |  |  |
-| Ettiswil | 8 | Pfaffnau | 8 |  |  |
-| Fischbach | 8 | Rain | 8 |  |  |
-| Flühli | 8 | Reiden | 8 |  |  |
-| Gettnau | 8 | Rickenbach | 8 |  |  |
-| Geuensee | 8 | Roggliswil | 8 |  |  |
-| Gisikon | 5 | Römerswil | 8 |  |  |
-| Greppen | 6 | Romoos | 9 |  |  |
-| Grossdietwil | 8 |  |  |  |  |
+| Ballwil | 7 | Hochdorf | 7 | Schongau | 9 |
+| Beromünster | 8 | Hohenrain | 8 | Schötz | 8 |
+| Buchrain | 3 | Honau | 5 | Schüpfheim | 8 |
+| Büron | 8 | Horw | 2 | Schwarzenberg | 8 |
+| Buttisholz | 8 | Inwil | 7 | Sempach | 6 |
+| Dagmersellen | 8 | Knutwil | 8 | Sursee | 1 |
+| Dierikon | 3 | Kriens | 2 | Triengen | 8 |
+| Doppleschwand | 8 | Luthern | 9 | Udligenswil | 4 |
+| Ebikon | 2 | Luzern | 1 | Ufhusen | 9 |
+| Egolzwil | 8 | Malters | 8 | Vitznau | 10 |
+| Eich | 6 | Mauensee | 8 | Wauwil | 8 |
+| Emmen | 3 | Meggen | 11 | Weggis | 10 |
+| Entlebuch | 8 | Meierskappel | 6 | Werthenstein | 8 |
+| Ermensee | 8 | Menznau | 8 | Wikon | 8 |
+| Eschenbach | 7 | Nebikon | 8 | Willisau | 8 |
+| Escholzmatt- | 8 | Neuenkirch | 7 | Wolhusen | 8 |
+| Marbach |  | Nottwil | 7 | Zell | 8 |
+| Ettiswil | 8 | Oberkirch | 6 |  |  |
+| Fischbach | 8 | Pfaffnau | 8 |  |  |
+| Flühli | 8 | Rain | 8 |  |  |
+| Geuensee | 8 | Reiden | 8 |  |  |
+| Gisikon | 5 | Rickenbach | 8 |  |  |
+| Greppen | 6 | Roggliswil | 8 |  |  |
+| Grossdietwil | 8 | Römerswil Romoos | 8 9 |  |  |
 
 Mietwertansätze Einfamilienhäuser und Eigentumswohnungen ab 2020 (§ 1 Absatz 1)
 
 Gemeinden Gruppe 1: Luzern, Sursee
 
-| Gebäude erstellt: | 1991 oder früher | zwischen 1992 und 2007 |  |
-|---|---|---|---|
+Gebäude erstellt:  <sup>1991 oder früher</sup> <sup>zwischen 1992 und 2007 2008 oder später</sup>
+
 | von Grund auf neu geschätzt: | aktueller Mietwert in % des amtlich geschätzten Wertes | aktueller Mietwert in % des amtlich geschätzten Wertes |  |
+|---|---|---|---|
 | 1997/1998 | 132,3 | 123,8 | - |
 | 1999/2000 | 128,8 | 120,9 | - |
 | 2001 | 124,7 | 117,6 | - |
@@ -196,9 +185,10 @@ Gemeinden Gruppe 1: Luzern, Sursee
 
 Gemeinden Gruppe 2: Ebikon, Horw, Kriens
 
-| Gebäude erstellt: | 1991 oder früher | zwischen 1992 und 2007 |  |
-|---|---|---|---|
+Gebäude erstellt:  <sup>1991 oder früher</sup> <sup>zwischen 1992 und 2007 2008 oder später</sup>
+
 | von Grund auf neu geschätzt: | aktueller Mietwert in % des amtlich geschätzten Wertes | aktueller Mietwert in % des amtlich geschätzten Wertes |  |
+|---|---|---|---|
 | 1997/1998 | 131,1 | 122,3 | - |
 | 1999/2000 | 127,3 | 119,4 | - |
 | 2001 | 123,4 | 115,9 | - |
@@ -220,9 +210,10 @@ Gemeinden Gruppe 2: Ebikon, Horw, Kriens
 
 Gemeinden Gruppe 3: Buchrain, Dierikon, Emmen, Root, Rothenburg
 
-| Gebäude erstellt: | 1991 oder früher | zwischen 1992 und 2007 |  |
-|---|---|---|---|
+Gebäude erstellt:  <sup>1991 oder früher</sup> <sup>zwischen 1992 und 2007 2008 oder später</sup>
+
 | von Grund auf neu geschätzt: | aktueller Mietwert in % des amtlich geschätzten Wertes | aktueller Mietwert in % des amtlich geschätzten Wertes |  |
+|---|---|---|---|
 | 1997/1998 | 132,8 | 123,9 | - |
 | 1999/2000 | 129,0 | 120,9 | - |
 | 2001 | 124,9 | 117,4 | - |
@@ -246,9 +237,10 @@ Gemeinden Gruppe 3: Buchrain, Dierikon, Emmen, Root, Rothenburg
 
 Gemeinden Gruppe 4: Adligenswil, Udligenswil
 
-| Gebäude erstellt: | 1991 oder früher | zwischen 1992 und 2007 | 2008 oder später |
-|---|---|---|---|
+Gebäude erstellt:  <sup>1991 oder früher</sup> <sup>zwischen 1992 und 2007 2008 oder später</sup>
+
 | von Grund auf neu geschätzt: | aktueller Mietwert in % des amtlich geschätzten Wertes | aktueller Mietwert in % des amtlich geschätzten Wertes | aktueller Mietwert in % des amtlich geschätzten Wertes |
+|---|---|---|---|
 | 1997/1998 | 133,1 | 120,8 | - |
 | 1999/2000 | 129,4 | 117,8 | - |
 | 2001 | 125,4 | 114,3 | - |
@@ -272,9 +264,10 @@ Gemeinden Gruppe 4: Adligenswil, Udligenswil
 
 Gemeinden Gruppe 5: Gisikon, Honau
 
-| Gebäude erstellt: | 1991 oder früher | zwischen 1992 und 2007 |  |
-|---|---|---|---|
+Gebäude erstellt:  <sup>1991 oder früher</sup> <sup>zwischen 1992 und 2007 2008 oder später</sup>
+
 | von Grund auf neu geschätzt: | aktueller Mietwert in % des amtlich geschätzten Wertes | aktueller Mietwert in % des amtlich geschätzten Wertes |  |
+|---|---|---|---|
 | 1997/1998 | 134,8 | 122,4 | - |
 | 1999/2000 | 131,1 | 119,3 | - |
 | 2001 | 127,1 | 115,8 | - |
@@ -298,9 +291,10 @@ Gemeinden Gruppe 5: Gisikon, Honau
 
 Gemeinden Gruppe 6: Eich, Greppen, Meierskappel, Oberkirch, Schenkon, Sempach
 
-| Gebäude erstellt: | 1991 oder früher | zwischen 1992 und 2007 | 2008 oder später |
-|---|---|---|---|
+Gebäude erstellt:  <sup>1991 oder früher</sup> <sup>zwischen 1992 und 2007 2008 oder später</sup>
+
 | von Grund auf neu geschätzt: | aktueller Mietwert in % des amtlich geschätzten Wertes | aktueller Mietwert in % des amtlich geschätzten Wertes | aktueller Mietwert in % des amtlich geschätzten Wertes |
+|---|---|---|---|
 | 1997/1998 | 132,1 | 123,4 | - |
 | 1999/2000 | 128,4 | 120,2 | - |
 | 2001 | 124,5 | 116,6 | - |
@@ -324,9 +318,10 @@ Gemeinden Gruppe 6: Eich, Greppen, Meierskappel, Oberkirch, Schenkon, Sempach
 
 Gemeinden Gruppe 7: Ballwil, Eschenbach, Hochdorf, Inwil, Neuenkirch, Nottwil
 
-| Gebäude erstellt: | 1991 oder früher | zwischen 1992 und 2007 |  |
-|---|---|---|---|
+Gebäude erstellt:  <sup>1991 oder früher</sup> <sup>zwischen 1992 und 2007 2008 oder später</sup>
+
 | von Grund auf neu geschätzt: | aktueller Mietwert in % des amtlich geschätzten Wertes | aktueller Mietwert in % des amtlich geschätzten Wertes |  |
+|---|---|---|---|
 | 1997/1998 | 134,7 | 125,2 | - |
 | 1999/2000 | 130,6 | 122,0 | - |
 | 2001 | 125,9 | 118,6 | - |
@@ -348,11 +343,12 @@ Gemeinden Gruppe 7: Ballwil, Eschenbach, Hochdorf, Inwil, Neuenkirch, Nottwil
 
 9
 
-Gemeinden Gruppe 8: Aesch, Alberswil, Altbüron, Altishofen, Altwis, Beromünster, Büron, Buttisholz, Dagmersellen, Doppleschwand, Egolzwil, Entlebuch, Ermensee, Escholzmatt-Marbach, Ettiswil, Fischbach, Flühli, Gettnau, Geuensee, Grossdietwil, Grosswangen, Hasle, Hildisrieden, Hitzkirch, Hohenrain, Knutwil, Malters, Mauensee, Menznau, Nebikon, Pfaffnau, Rain, Reiden, Rickenbach, Roggliswil, Römerswil, Ruswil, Schlierbach, Schötz, Schüpfheim, Schwarzenberg, Triengen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen, Zell
+Gemeinden Gruppe 8: Aesch, Alberswil, Altbüron, Altishofen, Beromünster, Büron, Buttisholz, Dagmersellen, Doppleschwand, Egolzwil, Entlebuch, Ermensee, Escholzmatt-Marbach, Ettiswil, Fischbach, Flühli, Geuensee, Grossdietwil, Grosswangen, Hasle, Hildisrieden, Hitzkirch, Hohenrain, Knutwil, Malters, Mauensee, Menznau, Nebikon, Pfaffnau, Rain, Reiden, Rickenbach, Roggliswil, Römerswil, Ruswil, Schlierbach, Schötz, Schüpfheim, Schwarzenberg, Triengen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen, Zell
 
-| Gebäude erstellt: | 1991 oder früher | zwischen 1992 und 2007 | 2008 oder später |
-|---|---|---|---|
+Gebäude erstellt:  <sup>1991 oder früher</sup> <sup>zwischen 1992 und 2007 2008 oder später</sup>
+
 | von Grund auf neu geschätzt: | aktueller Mietwert in % des amtlich geschätzten Wertes | aktueller Mietwert in % des amtlich geschätzten Wertes | aktueller Mietwert in % des amtlich geschätzten Wertes |
+|---|---|---|---|
 | 1997/1998 | 133,4 | 123,9 | - |
 | 1999/2000 | 129,3 | 120,8 | - |
 | 2001 | 124,7 | 117,4 | - |
@@ -376,9 +372,10 @@ Gemeinden Gruppe 8: Aesch, Alberswil, Altbüron, Altishofen, Altwis, Beromünste
 
 Gemeinden Gruppe 9: Hergiswil, Luthern, Romoos, Schongau, Ufhusen
 
-| Gebäude erstellt: | 1991 oder früher | zwischen 1992 und 2007 |  |
-|---|---|---|---|
+Gebäude erstellt:  <sup>1991 oder früher</sup> <sup>zwischen 1992 und 2007 2008 oder später</sup>
+
 | von Grund auf neu geschätzt: | aktueller Mietwert in % des amtlich geschätzten Wertes | aktueller Mietwert in % des amtlich geschätzten Wertes |  |
+|---|---|---|---|
 | 1997/1998 | 131,8 | 125,5 | - |
 | 1999/2000 | 127,3 | 122,2 | - |
 | 2001 | 122,4 | 118,6 | - |
@@ -402,9 +399,10 @@ Gemeinden Gruppe 9: Hergiswil, Luthern, Romoos, Schongau, Ufhusen
 
 Gemeinden Gruppe 10: Vitznau, Weggis
 
-| Gebäude erstellt: | 1991 oder früher | zwischen 1992 und 2007 | 2008 oder später |
-|---|---|---|---|
+Gebäude erstellt:  <sup>1991 oder früher</sup> <sup>zwischen 1992 und 2007 2008 oder später</sup>
+
 | von Grund auf neu geschätzt: | aktueller Mietwert in % des amtlich geschätzten Wertes | aktueller Mietwert in % des amtlich geschätzten Wertes | aktueller Mietwert in % des amtlich geschätzten Wertes |
+|---|---|---|---|
 | 1997/1998 | 131,4 | 125,9 | - |
 | 1999/2000 | 128,0 | 122,6 | - |
 | 2001 | 124,1 | 118,8 | - |
@@ -428,9 +426,10 @@ Gemeinden Gruppe 10: Vitznau, Weggis
 
 Gemeinden Gruppe 11: Meggen
 
-| Gebäude erstellt: | 1991 oder früher | zwischen 1992 und 2007 |  |
-|---|---|---|---|
+Gebäude erstellt:  <sup>1991 oder früher</sup> <sup>zwischen 1992 und 2007 2008 oder später</sup>
+
 | von Grund auf neu geschätzt: | aktueller Mietwert in % des amtlich geschätzten Wertes | aktueller Mietwert in % des amtlich geschätzten Wertes |  |
+|---|---|---|---|
 | 1997/1998 | 131,2 | 124,9 | - |
 | 1999/2000 | 127,6 | 121,7 | - |
 | 2001 | 123,8 | 118,2 | - |
@@ -452,7 +451,7 @@ Gemeinden Gruppe 11: Meggen
 
 Anhang 2
 
-(Stand 01.01.2020)
+(Stand 01.01.2021)
 
 Mietwertansätze selbstgenutzter landwirtschaftlicher Betriebswohnungen ab 2020 (§ 1 Absatz 2)
 
@@ -473,7 +472,7 @@ Von den nichtlandwirtschaftlichen Mietwerten sind 70 Prozent steuerbar. Wohnrech
 
 Gemeinden Gruppe 1 Altishofen (Gemeindeteil Ebersecken), Beromünster (Gemeindeteil Gunzwil), Doppleschwand, Entlebuch, Escholzmatt-Marbach (Gemeindeteil Escholzmatt), Hitzkirch (Gemeindeteil Hämikon), Hasle, Luthern, Romoos, Schlierbach, Schötz (Gemeindeteil Ohmstal), Ufhusen
 
-Gemeinden Gruppe 2 Aesch, Alberswil, Altbüron, Altishofen (ohne Gemeindeteil Ebersecken), Altwis, Ballwil, Beromünster (ohne Gemeindeteil Gunzwil), Buchrain, Büron, Buttisholz, Dagmersellen, Dierikon, Egolzwil, Emmen, Ermensee, Escholzmatt-Marbach (Gemeindeteil Marbach), Ettiswil, Fischbach, Flühli, Gettnau, Geuensee, Grossdietwil, Grosswangen, Hergiswil, Hitzkirch (ohne Gemeindeteile Hämikon, Mosen und Retschwil), Hohenrain, Honau, Inwil, Knutwil, Luzern (Gemeindeteil Littau), Mauensee, Meierskappel, Menznau, Nebikon, Pfaffnau, Reiden, Rickenbach, Roggliswil, Römerswil, Ruswil, Schenkon, Schötz (ohne Gemeindeteil Ohmstal), Schüpfheim, Sursee, Triengen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen, Zell
+Gemeinden Gruppe 2 Aesch, Alberswil, Altbüron, Altishofen (ohne Gemeindeteil Ebersecken), Ballwil, Beromünster (ohne Gemeindeteil Gunzwil), Buchrain, Büron, Buttisholz, Dagmersellen, Dierikon, Egolzwil, Emmen, Ermensee, Escholzmatt-Marbach (Gemeindeteil Marbach), Ettiswil, Fischbach, Flühli, Geuensee, Grossdietwil, Grosswangen, Hergiswil, Hitzkirch (ohne Gemeindeteile Hämikon, Mosen und Retschwil), Hohenrain, Honau, Inwil, Knutwil, Luzern (Gemeindeteil Littau), Mauensee, Meierskappel, Menznau, Nebikon, Pfaffnau, Reiden, Rickenbach, Roggliswil, Römerswil, Ruswil, Schenkon, Schötz (ohne Gemeindeteil Ohmstal), Schüpfheim, Sursee, Triengen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen, Zell
 
 Gemeinden Gruppe 3 Adligenswil, Ebikon, Eich, Eschenbach, Gisikon, Hildisrieden, Hitzkirch (Gemeindeteile Mosen und Retschwil), Hochdorf, Horw, Kriens, Luzern (ohne Gemeindeteil Littau), Malters, Neuenkirch, Nottwil, Oberkirch, Rain, Root, Rothenburg, Schongau, Schwarzenberg, Sempach, Vitznau
 
