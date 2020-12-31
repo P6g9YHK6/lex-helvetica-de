@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -16,5 +16,6 @@
 | [935.460](935.460%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Aufsicht%2C%20die%20Bewilligung%E2%80%A6.md) | Beitritt des Kantons Graubünden zur Interkantonalen Vereinbarung über die Aufsicht, die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten |  | 2006-08-22 | 2006-08-22 |
 | [935.470](935.470%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Aufsicht%20sowie%20die%20Bewilligung%20und%20Ertragsverwendung%E2%80%A6.md) | Interkantonale Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten |  | 2006-08-22 | 2006-08-22 |
 | [935.480](935.480%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Lotterien.md) | Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien |  | 1937-07-01 | 1937-07-01 |
+| [935.500](935.500%20Geldspielgesetz%20des%20Kantons%20Graub%C3%BCnden%20%28KGS%29.md) | Geldspielgesetz des Kantons Graubünden | KGS | 2021-01-01 | 2021-01-01 ([GR 2020-062](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36749/pdf_file)) |
 | [935.600](935.600%20Gesetz%20%C3%BCber%20die%20Spielautomaten%20und%20Spielbetriebe.md) | Gesetz über die Spielautomaten und Spielbetriebe |  | 2001-01-01 | 2007-01-01 |
 | [935.610](935.610%20Ausf%C3%BChrungsbestimmungen%20zum%20Gesetz%20%C3%BCber%20die%20Spielautomaten%20und%20Spielbetriebe.md) | Ausführungsbestimmungen zum Gesetz über die Spielautomaten und Spielbetriebe |  | 2005-01-01 | 2012-11-01 |
