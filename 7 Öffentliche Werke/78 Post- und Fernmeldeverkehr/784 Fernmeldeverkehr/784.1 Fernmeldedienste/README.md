@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [784.103.1](784.103.1%20Verordnung%20des%20BAKOM%20%C3%BCber%20Dienste%20der%20elektronischen%20Zertifizierung.md) | Verordnung des BAKOM vom 15. August 2001 über Dienste der elektronischen Zertifizierung |  | 2001-09-01 | 2001-09-01 ([AS 2001 2148](https://fedlex.data.admin.ch/eli/oc/2001/314)) |
 | [784.104](784.104%20Verordnung%20%C3%BCber%20die%20Adressierungselemente%20im%20Fernmeldebereich%20%28AEFV%29.md) | Verordnung vom 6. Oktober 1997 über die Adressierungselemente im Fernmeldebereich (AEFV) | AEFV | 1998-01-01 | 2021-01-01 ([AS 2020 6243](https://fedlex.data.admin.ch/eli/oc/2020/1025)) |
 | [784.104.2](784.104.2%20Verordnung%20%C3%BCber%20Internet-Domains%20%28VID%29.md) | Verordnung vom 5. November 2014 über Internet-Domains (VID) | VID | 2015-01-01 | 2021-01-01 ([AS 2020 6251](https://fedlex.data.admin.ch/eli/oc/2020/1026)) |
+| [784.105.11](784.105.11%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Delegation%20der%20Strafbefugnisse%20bei%20Widerhandlungen%20gegen%E2%80%A6.md) | Verordnung des UVEK vom 18. November 2020 über die Delegation der Strafbefugnisse bei Widerhandlungen gegen das Fernmeldegesetz |  | 2021-01-01 | 2021-01-01 ([AS 2020 6261](https://fedlex.data.admin.ch/eli/oc/2020/1027)) |
 | [784.106](784.106%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Fernmeldebereich%20%28Fernmeldegeb%C3%BChrenverordnung%2C%20GebV-FMG%29%20%282007%29.md) | Verordnung vom 7. Dezember 2007 über die Gebühren im Fernmeldebereich (Fernmeldegebührenverordnung, GebV-FMG) | GebV-FMG | 2008-01-01 | 2018-01-01 ([AS 2017 6333](https://fedlex.data.admin.ch/eli/oc/2017/700)) |
 | [784.106.12](784.106.12%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Verwaltungsgeb%C3%BChrenans%C3%A4tze%E2%80%A6%20%28Fernmeldegeb%C3%BChrenverordnung%20UVEK%29.md) | Verordnung des UVEK vom 7. Dezember 2007 über die Verwaltungsgebührenansätze im Fernmeldebereich (Fernmeldegebührenverordnung UVEK) |  | 2008-01-01 | 2018-01-01 ([AS 2017 6335](https://fedlex.data.admin.ch/eli/oc/2017/701)) |
 | [784.11](784.11%20Bundesgesetz%20%C3%BCber%20die%20Organisation%20der%20Telekommunikationsunternehmung%20des%20Bundes%E2%80%A6.md) | Bundesgesetz vom 30. April 1997 über die Organisation der Telekommunikationsunternehmung des Bundes (Telekommunikationsunternehmungsgesetz, TUG) | TUG | 1998-01-01 | 2021-01-01 ([AS 2020 6159](https://fedlex.data.admin.ch/eli/oc/2020/1019)) |
