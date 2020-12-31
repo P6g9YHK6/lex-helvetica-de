@@ -10,4 +10,4 @@
 |---|---|---|---|---|
 | [157.22](157.22%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digungen%20f%C3%BCr%20Verpflegungen%20in%20den%20staatlichen%20Anstalten%20und%20Betrieben.md) | Verordnung über die Entschädigungen für Verpflegungen in den staatlichen Anstalten und Betrieben |  | 1997-01-01 | 1997-01-01 |
 | [157.24](157.24%20Verordnung%20%C3%BCber%20die%20Verwendung%20von%20Dienstfahrzeugen%20der%20kantonalen%20Verwaltung.md) | Verordnung über die Verwendung von Dienstfahrzeugen der kantonalen Verwaltung |  | 2004-04-01 | 2004-04-01 |
-| [157.31](157.31%20Weisung%20zur%20Gleichstellung%20von%20Frau%20und%20Mann%20in%20der%20kantonalen%20Verwaltung.md) | Weisung zur Gleichstellung von Frau und Mann in der kantonalen Verwaltung |  | 1994-01-01 | 1994-01-01 |
+| [157.31](157.31%20Weisung%20zur%20Gleichstellung%20von%20Frau%20und%20Mann%20in%20der%20kantonalen%20Verwaltung.md) | Weisung zur Gleichstellung von Frau und Mann in der kantonalen Verwaltung |  | 1994-01-01 | 2021-01-01 ([BL 2020.087](https://bl.clex.ch/api/de/change_documents/file_dictionaries/698/pdf_file)) |
