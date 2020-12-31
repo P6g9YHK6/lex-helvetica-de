@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [331.200](331.200%20Spitalgesetz%20%28SpiG%29.md) | Spitalgesetz | SpiG | 2005-08-01 | 2021-01-01 ([AG 2020/15-05](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1474/pdf_file)) |
 | [331.212](331.212%20Spitalverordnung%20%28SpiV%29.md) | Spitalverordnung | SpiV | 2012-01-01 | 2018-12-05 |
 | [331.215](331.215%20Verordnung%20%C3%BCber%20die%20Spitalliste%20%28SpiliV%29.md) | Verordnung über die Spitalliste | SpiliV | 2013-05-01 | 2020-08-01 |
+| [331.217](331.217%20Verordnung%20%C3%BCber%20die%20gemeinwirtschaftlichen%20Leistungen%20%28GWLV%29.md) | Verordnung über die gemeinwirtschaftlichen Leistungen | GWLV | 2021-01-01 | 2021-01-01 ([AG 2020/15-20](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1487/pdf_file)) |
