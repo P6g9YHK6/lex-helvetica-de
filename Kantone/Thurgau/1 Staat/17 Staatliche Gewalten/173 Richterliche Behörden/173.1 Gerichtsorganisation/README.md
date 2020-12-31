@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [173.12](173.12%20Verordnung%20des%20Obergerichts%20%C3%BCber%20die%20personelle%20Organisation%20der%20Bezirksgerichte.md) | Verordnung des Obergerichts über die personelle Organisation der Bezirksgerichte |  | 2011-01-01 | 2013-01-01 |
+| [173.12](173.12%20Verordnung%20des%20Obergerichts%20%C3%BCber%20die%20personelle%20Organisation%20der%20Bezirksgerichte.md) | Verordnung des Obergerichts über die personelle Organisation der Bezirksgerichte |  | 2011-01-01 | 2021-01-01 |
