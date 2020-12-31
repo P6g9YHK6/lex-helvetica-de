@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
+![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
 
 ## Bereiche
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [81](81%20Gesundheit/) | Gesundheit | <details><summary>22 Erlasse, Inhalt anzeigen</summary>📂 <a href="81%20Gesundheit/811%20Sanit%C3%A4tswesen/">811</a> Sanitätswesen (7)<br>📂 <a href="81%20Gesundheit/812%20Umweltschutz/">812</a> Umweltschutz (8)<br>📂 <a href="81%20Gesundheit/813%20Heilmittel%2C%20Bet%C3%A4ubungsmittel%2C%20Gifte/">813</a> Heilmittel, Betäubungsmittel, Gifte (3)<br>📂 <a href="81%20Gesundheit/817%20Spitalwesen/">817</a> Spitalwesen (4)</details> |
 | [82](82%20Arbeit/) | Arbeit | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="82%20Arbeit/821%20%C3%84mter%2C%20Gesamt-%20und%20Normalarbeitsvertr%C3%A4ge%E2%80%A6/">821</a> Ämter, Gesamt- und Normalarbeitsverträge, Arbeitsstreitigkeiten (3)</details> |
-| [83](83%20Sozialrecht/) | Sozialrecht | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="83%20Sozialrecht/831%20Soziale%20Sicherheit/">831</a> Soziale Sicherheit (3)<br>📂 <a href="83%20Sozialrecht/832%20Kranken-%20und%20Unfallversicherung/">832</a> Kranken- und Unfallversicherung (4)<br>📂 <a href="83%20Sozialrecht/835%20Ausgleichskasse/">835</a> Ausgleichskasse (1)<br>📂 <a href="83%20Sozialrecht/836%20Wohnungsbau%2C%20Hypothekar-Hilfe/">836</a> Wohnungsbau, Hypothekar-Hilfe (1)<br>📂 <a href="83%20Sozialrecht/837.3%20Interkantonale%20Vereinbarungen/">837.3</a> Interkantonale Vereinbarungen (2)<br>📂 <a href="83%20Sozialrecht/837.5%20Stiftungen%20unter%20staatlicher%20Verwaltung/">837.5</a> Stiftungen unter staatlicher Verwaltung (6)</details> |
+| [83](83%20Sozialrecht/) | Sozialrecht | <details><summary>18 Erlasse, Inhalt anzeigen</summary>📂 <a href="83%20Sozialrecht/831%20Soziale%20Sicherheit/">831</a> Soziale Sicherheit (3)<br>📂 <a href="83%20Sozialrecht/832%20Kranken-%20und%20Unfallversicherung/">832</a> Kranken- und Unfallversicherung (4)<br>📂 <a href="83%20Sozialrecht/835%20Ausgleichskasse/">835</a> Ausgleichskasse (1)<br>📂 <a href="83%20Sozialrecht/836%20Wohnungsbau%2C%20Hypothekar-Hilfe/">836</a> Wohnungsbau, Hypothekar-Hilfe (1)<br>📂 <a href="83%20Sozialrecht/837.3%20Interkantonale%20Vereinbarungen/">837.3</a> Interkantonale Vereinbarungen (2)<br>📂 <a href="83%20Sozialrecht/837.5%20Stiftungen%20unter%20staatlicher%20Verwaltung/">837.5</a> Stiftungen unter staatlicher Verwaltung (7)</details> |
