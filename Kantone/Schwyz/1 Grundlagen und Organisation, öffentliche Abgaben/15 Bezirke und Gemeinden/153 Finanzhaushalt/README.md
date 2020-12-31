@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [153.100](153.100%20Finanzhaushaltsgesetz%20f%C3%BCr%20die%20Bezirke%20und%20Gemeinden%20%28FHG-BG%29.md) | Finanzhaushaltsgesetz für die Bezirke und Gemeinden | FHG-BG | 2001-01-01 | 2014-01-01 |
-| [153.111](153.111%20Finanzhaushaltsverordnung%20f%C3%BCr%20die%20Bezirke%20und%20Gemeinden%20%28FHV-BG%29.md) | Finanzhaushaltsverordnung für die Bezirke und Gemeinden | FHV-BG | 1996-01-01 | 2018-12-01 |
+| [153.100](153.100%20Finanzhaushaltsgesetz%20f%C3%BCr%20die%20Bezirke%20und%20Gemeinden%20%28FHG-BG%29.md) | Finanzhaushaltsgesetz für die Bezirke und Gemeinden | FHG-BG | 2001-01-01 | 2021-01-01 |
+| [153.111](153.111%20Finanzhaushaltsverordnung%20f%C3%BCr%20die%20Bezirke%20und%20Gemeinden%20%28FHV-BG%29.md) | Finanzhaushaltsverordnung für die Bezirke und Gemeinden | FHV-BG | 1996-01-01 | 2021-01-01 |
