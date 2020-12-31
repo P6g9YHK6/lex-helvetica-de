@@ -4,7 +4,7 @@ nr: "VI C/1/2"
 title: "Verordnung zum Steuergesetz"
 short: "Steuerverordnung; StV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-C.1.2"
-version_date: "2018-07-01"
+version_date: "2021-01-01"
 type: "Dekret"
 adopted: "2001-02-28"
 in_force_since: "2001-01-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verordnung zum Steuergesetz
 
-Vom 28.02.2001 (Stand 01.07.2018)
+Vom 28.02.2001 (Stand 01.01.2021)
 
 Der Landrat,
 
@@ -89,7 +89,7 @@ beschliesst:
 - 5. von 25'001 bis 70'000 Fr. · 2'001 bis 3'000 Fr.
 - 6. von 70'001 bis 140'000 Fr. · 3'001 bis 4'600 Fr.
 - 7. von 140'001 bis 350'000 Fr. · 4'601 bis 8'000 Fr.
-- 8. von 350'001 bis 1'20'000 Fr. · 8'001 bis 11'500 Fr.
+- 8. von 350'001 bis 1'200'000 Fr. · 8'001 bis 11'500 Fr.
 - 9. von über 1'200'000 Fr. · 11'501 bis 35'000 Fr.
 
 <sup>2</sup> In Fällen, die besonders umfangreich oder aufwändig sind, kann der Höchstansatz bis auf das Doppelte erhöht werden. Anderseits können bei wenig aufwändigen Verfahren die Kosten auf die Hälfte reduziert werden.
@@ -293,13 +293,13 @@ beschliesst:
 
 #### Art. 41 Informationspflicht; Sicherstellung <a id="art-41"></a>
 
-<sup>1</sup> Die Urkundspersonen und das Grundbuchamt machen die Parteien ausdrücklich auf das Bestehen und die Tragweite des gesetzlichen Grundpfandrechts für die Grundstückgewinnsteuern aufmerksam; insbesondere erwähnen sie, dass das Grundstück des Erwerbers allenfalls für sämtliche noch nicht veranlagten Grundstückgewinnsteuern aus früheren zivilrechtlichen und wirtschaftlichen Handänderungen haftet. Sie machen den Erwerber ferner darauf aufmerksam, dass er mit amtlichem Formular bei der kantonalen Steuerverwaltung Auskunft über die noch nicht veranlagten und noch nicht bezahlten Grundstückgewinnsteuern verlangen kann.
+<sup>1</sup> Die Urkundspersonen machen die Parteien ausdrücklich auf das Bestehen und die Tragweite des gesetzlichen Grundpfandrechts für die Grundstückgewinnsteuern aufmerksam; insbesondere erwähnen sie, dass das Grundstück des Erwerbers allenfalls für sämtliche noch nicht veranlagten Grundstückgewinnsteuern aus früheren zivilrechtlichen und wirtschaftlichen Handänderungen haftet. Sie machen den Erwerber ferner darauf aufmerksam, dass er mit amtlichem Formular bei der kantonalen Steuerverwaltung Auskunft über die noch nicht veranlagten und noch nicht bezahlten Grundstückgewinnsteuern verlangen kann.
 
 <sup>2</sup> Die Tatsache, dass die Hinweise erfolgt sind, muss in der Urkunde festgehalten werden.
 
-<sup>3</sup> Die Urkundspersonen und das Grundbuchamt übergeben dem Erwerber auf dessen Verlangen das amtliche Formular für Auskünfte. Die kantonale Steuerverwaltung ist dem Erwerber zur Auskunft verpflichtet.
+<sup>3</sup> Die Urkundspersonen übergeben dem Erwerber auf dessen Verlangen das amtliche Formular für Auskünfte. Die kantonale Steuerverwaltung ist dem Erwerber zur Auskunft verpflichtet.
 
-<sup>4</sup> Der Erwerber ist berechtigt, vom Veräusserer für den mutmasslichen Betrag der Grundstückgewinnsteuer Sicherstellung zu verlangen; die Urkundspersonen und das Grundbuchamt sind verpflichtet, eine Sicherstellung auf Verlangen entgegenzunehmen.
+<sup>4</sup> Der Erwerber ist berechtigt, vom Veräusserer für den mutmasslichen Betrag der Grundstückgewinnsteuer Sicherstellung zu verlangen; die Urkundspersonen sind verpflichtet, eine Sicherstellung auf Verlangen entgegenzunehmen.
 
 ## 2. Gemeindesteuern
 
@@ -379,3 +379,6 @@ SBE VII/9 417
 | 30.09.2015 | 01.01.2016 | Art. 32 Abs. 2 | aufgehoben | SBE 2015 42 |
 | 30.09.2015 | 01.01.2016 | Art. 32 Abs. 3 | geändert | SBE 2015 42 |
 | 28.06.2017 | 01.07.2018 | Art. 32 Abs. 1 | geändert | SBE 2018 14 |
+| 16.12.2020 | 01.01.2021 | Art. 41 Abs. 1 | geändert | SBE 2020 47 |
+| 16.12.2020 | 01.01.2021 | Art. 41 Abs. 3 | geändert | SBE 2020 47 |
+| 16.12.2020 | 01.01.2021 | Art. 41 Abs. 4 | geändert | SBE 2020 47 |
