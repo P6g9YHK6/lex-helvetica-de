@@ -12,4 +12,4 @@
 | [935.2](935.2%20Kleinspielgesetz%20%28KSG%29.md) | Kleinspielgesetz | KSG | 2021-01-01 | 2021-01-01 |
 | [935.21](935.21%20Kleinspielverordnung%20%28KSpV%29.md) | Kleinspielverordnung | KSpV | 2021-01-01 | 2021-01-01 |
 | [935.5](935.5%20Gesamtschweizerisches%20Geldspielkonkordat%20%28GSK%29.md) | Gesamtschweizerisches Geldspielkonkordat | GSK | 2021-01-01 | 2021-01-01 |
-| [935.523](935.523%20Lotteriefondsverordnung%20%28LFV%29.md) | Lotteriefondsverordnung | LFV | 2006-01-01 | 2017-01-01 |
+| [935.523](935.523%20Lotteriefondsverordnung%20%28LFV%29.md) | Lotteriefondsverordnung | LFV | 2006-01-01 | 2021-01-01 |
