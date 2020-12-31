@@ -4,7 +4,7 @@ nr: "600a"
 title: "Verordnung zum Gesetz über die Steuerung der Finanzen und Leistungen"
 short: "FLV"
 link: "https://srl.lu.ch/app/de/texts_of_law/600a"
-version_date: "2017-12-30"
+version_date: "2021-01-01"
 type: "Verordnung"
 adopted: "2010-12-17"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FLV)
 
-vom 17.12.2010 (Stand 30.12.2017)
+vom 17.12.2010 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -111,8 +111,8 @@ beschliesst:
 - e. 4 Gesundheit
 - f. 5 Soziale Sicherheit
 - g. 6 Verkehr
-- h. 7 Umweltschutz und Raumordnung
-- i. 8 Volkswirtschaft
+- h. 7 Umwelt und Naturgefahren
+- i. 8 Volkswirtschaft und Raumordnung
 - k. 9 Finanzen und Steuern
 
 #### § 9 Aufgabenbereiche <a id="art-9"></a>
@@ -678,8 +678,8 @@ G 2010 371
 
 ## Anhänge
 
-- [Anhang 1: Liste der massgeblichen Rechnungslegungsnormen und der Abweichungen davon (§ 37 Abs. 3)](https://srl.lu.ch/api/annex_document_dictionaries/1261)
-- [Anhang 2: Bestimmungen gemäss § 32 Absatz 1c](https://srl.lu.ch/api/annex_document_dictionaries/1262)
+- [Anhang 1: Liste der massgeblichen Rechnungslegungsnormen und der Abweichungen davon (§ 37 Abs. 3)](https://srl.lu.ch/api/annex_document_dictionaries/2436)
+- [Anhang 2: Bestimmungen gemäss § 32 Absatz 1c](https://srl.lu.ch/api/annex_document_dictionaries/2437)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -728,3 +728,5 @@ G 2010 371
 | 19.12.2017 | 30.12.2017 | § 14 Abs. 5 | geändert | G 2017-119 |
 | 19.12.2017 | 30.12.2017 | § 55 Abs. 1, f. | aufgehoben | G 2017-119 |
 | 19.12.2017 | 30.12.2017 | Anhang 1 | Inhalt geändert | G 2017-119 |
+| 24.03.2020 | 01.01.2021 | § 8 Abs. 1, h. | geändert | G 2020-021 |
+| 24.03.2020 | 01.01.2021 | § 8 Abs. 1, i. | geändert | G 2020-021 |
