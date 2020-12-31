@@ -3,7 +3,7 @@ canton: "LU"
 nr: "822b"
 title: "Patientenreglement für die Luzerner Psychiatrie"
 link: "https://www.lexfind.ch/fe/de/tol/11683"
-version_date: "2017-07-01"
+version_date: "2021-01-01"
 type: "Reglement"
 in_force_since: "2008-02-01"
 source_format: "pdf"
@@ -11,15 +11,15 @@ source_format: "pdf"
 
 # Nr. 822b Patientenreglement für die Luzerner Psychiatrie
 
-## vom 18. Januar 2008 (Stand 1. Juli 2017)
+## vom 18. Januar 2008 (Stand 1. Januar 2021)
 
 Der Spitalrat der Luzerner Psychiatrie,
 
-gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_18_januar_2008_stand_1_juli_2017-1],
+gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006[^vom_18_januar_2008_stand_1_januar_2021-1],
 
 beschliesst:
 
-[^vom_18_januar_2008_stand_1_juli_2017-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^vom_18_januar_2008_stand_1_januar_2021-1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ### 1 Allgemeines
 
@@ -327,9 +327,9 @@ b. die mit dem Patienten oder der Patientin in fester Partnerschaft lebende Pers
 
 <sup>1</sup> Die Behandlungsdokumentation muss durch angemessene Massnahmen gegen unbefugte Einsicht, unbefugtes Bearbeiten und gegen Verlust geschützt werden.
 
-<sup>2</sup> Sie ist während 10 Jahren nach Abschluss der letzten Behandlung aufzubewahren.
+<sup>2</sup> Sie ist während mindestens 20 Jahren nach Abschluss der letzten Behandlung aufzubewahren. *
 
-<sup>3</sup> Behandlungsdokumentationen von Kindern und Jugendlichen bis 18 Jahren sowie Unterlagen, die den Geburtsverlauf betreffen, sind bis zum 20. Altersjahr der betroffenen Person aufzubewahren.
+<sup>3</sup> … *
 
 <sup>4</sup> Behandlungsunterlagen von besonderem medizinischem oder historischem Interesse, sowie Unterlagen, die über Behandlungen erstellt wurden, deren Risiken sich nach dem gewöhnlichen Lauf der Dinge erst später verwirklichen, können länger aufbewahrt werden.
 
@@ -579,6 +579,8 @@ b. die mit dem Patienten oder der Patientin in fester Partnerschaft lebende Pers
 
 | § 31 Abs. 3 | 13.12.2012 | 01.01.2013 | geändert | G 2012 400 |
 |---|---|---|---|---|
+| § 34 Abs. 2 | 16.12.2020 | 01.01.2021 | geändert | G 2021-003 |
+| § 34 Abs. 3 | 16.12.2020 | 01.01.2021 | aufgehoben | G 2021-003 |
 | § 39 Abs. 5 | 13.12.2012 | 01.01.2013 | geändert | G 2012 400 |
 
 #### § 40 <sup>10.04.2014</sup> <sup>01.07.2014</sup> <sup>geändert</sup> <sup>G 2014 198</sup> <a id="art-40"></a>
@@ -645,3 +647,5 @@ b. die mit dem Patienten oder der Patientin in fester Partnerschaft lebende Pers
 | 10.04.2014 | 01.07.2014 | § 55 | aufgehoben | G 2014 198 |
 | 18.05.2017 | 01.07.2017 | § 6 Abs. 1, a. | geändert | G 2017-064 |
 | 18.05.2017 | 01.07.2017 | § 12 Abs. 2 | geändert | G 2017-064 |
+| 16.12.2020 | 01.01.2021 | § 34 Abs. 2 | geändert | G 2021-003 |
+| 16.12.2020 | 01.01.2021 | § 34 Abs. 3 | aufgehoben | G 2021-003 |
