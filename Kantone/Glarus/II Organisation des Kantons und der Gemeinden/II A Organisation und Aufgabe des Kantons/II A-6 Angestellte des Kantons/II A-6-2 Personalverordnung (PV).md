@@ -4,7 +4,7 @@ nr: "II A/6/2"
 title: "Personalverordnung"
 short: "PV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.6.2"
-version_date: "2020-01-01"
+version_date: "2021-01-01"
 type: "Verordnung"
 adopted: "2017-07-06"
 in_force_since: "2007-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PV)
 
-Vom 06.07.2017 (Stand 01.01.2020)
+Vom 06.07.2017 (Stand 01.01.2021)
 
 Der Regierungsrat,
 
@@ -949,7 +949,7 @@ erlässt:
 
 ##### Art. 90 Erfassung und Ausrichtung <a id="art-90"></a>
 
-<sup>1</sup> Die Auszahlung der Inkonvenienzentschädigung erfolgt in der Regel vierteljährlich.
+<sup>1</sup> Die Auszahlung der Inkonvenienzentschädigung erfolgt in der Regel monatlich.
 
 <sup>2</sup> Sie sind gemäss den Weisungen des Personaldienstes zu erfassen und ihm rechtzeitig für die Auszahlung zu melden.
 
@@ -1002,7 +1002,7 @@ erlässt:
 
 <sup>1</sup> Die Angestellten der kantonalen Verwaltung haben die Auslagen nach den Vorgaben des Personaldienstes zu erfassen und ihm zusammen mit den Belegen einzureichen.
 
-<sup>2</sup> Die Auszahlung erfolgt in der Regel vierteljährlich.
+<sup>2</sup> Die Auszahlung erfolgt in der Regel monatlich.
 
 ##### Art. 96 Kontrolle <a id="art-96"></a>
 
@@ -1333,3 +1333,5 @@ SBE 2017 12
 |---|---|---|---|---|
 | 06.07.2017 | 01.08.2017 | Erlass | Erstfassung | SBE 2017 12 |
 | 10.12.2019 | 01.01.2020 | Art. A1-1 Abs. 1, a., 3. | eingefügt | SBE 2019 39 |
+| 09.06.2020 | 01.01.2021 | Art. 90 Abs. 1 | geändert | SBE 2020 23 |
+| 09.06.2020 | 01.01.2021 | Art. 95 Abs. 2 | geändert | SBE 2020 23 |
