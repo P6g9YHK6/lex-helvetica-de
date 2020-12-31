@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [541](541%20Gesetz%20%C3%BCber%20die%20Reduktion%20der%20Regelungsdichte%20und%20den%20Abbau%E2%80%A6%20%28KMU%2C%20KMU-Entlastungsgesetz%29.md) | Gesetz über die Reduktion der Regelungsdichte und den Abbau der administrativen Belastung für die kleinen und mittleren Unternehmen (KMU) | KMU-Entlastungsgesetz | 2005-06-06 | 2005-06-06 |
 | [541.11](541.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Reduktion%20der%20Regelungsdichte%20und%20den%20Abbau%20der%20administrativen%E2%80%A6%20%28KMU%29.md) | Verordnung zum Gesetz über die Reduktion der Regelungsdichte und den Abbau der administrativen Belastung für die kleinen und mittleren Unternehmen (KMU) |  | 2006-10-01 | 2006-10-01 |
 | [542.31](542.31%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20das%20Gewerbe%20der%20Reisenden.md) | Verordnung zum Bundesgesetz über das Gewerbe der Reisenden |  | 2003-01-01 | 2003-01-01 |
+| [543](543%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Geldspiele%20%28EG%20BGS%29.md) | Einführungsgesetz zum Bundesgesetz über Geldspiele | EG BGS | 2021-01-01 | 2021-01-01 ([BL 2020.100](https://bl.clex.ch/api/de/change_documents/file_dictionaries/712/pdf_file)) |
 | [543.1](543.1%20Dekret%20zum%20Bundesgesetz%20betreffend%20die%20Lotterien%20und%20die%20gewerbsm%C3%A4ssigen%20Wetten.md) | Dekret zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten |  | 1995-08-01 | 2015-01-01 |
 | [543.11](543.11%20Verordnung%20%C3%BCber%20Verlosungen%2C%20Gl%C3%BCcks-%20und%20Unterhaltungsspiele%20sowie%20gewerbsm%C3%A4ssige%20Wetten%20%28Vo%20EG%20BGS%29.md) | Verordnung über Verlosungen, Glücks- und Unterhaltungsspiele sowie gewerbsmässige Wetten | Vo EG BGS | 2004-04-01 | 2013-01-01 |
 | [543.12](543.12%20Verordnung%20%C3%BCber%20den%20Swisslos-Fonds.md) | Verordnung über den Swisslos-Fonds |  | 2005-01-01 | 2019-01-01 ([BL 2018.093](https://bl.clex.ch/api/de/change_documents/file_dictionaries/549/pdf_file)) |
