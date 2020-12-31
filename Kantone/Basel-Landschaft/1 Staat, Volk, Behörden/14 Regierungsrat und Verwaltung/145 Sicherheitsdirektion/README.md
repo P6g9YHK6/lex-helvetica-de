@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [145.11](145.11%20Dienstordnung%20der%20Sicherheitsdirektion%20%28Do%20SID%29.md) | Dienstordnung der Sicherheitsdirektion | Do SID | 2003-01-01 | 2020-07-01 ([BL 2020.052](https://bl.clex.ch/api/de/change_documents/file_dictionaries/662/pdf_file)) |
+| [145.11](145.11%20Dienstordnung%20der%20Sicherheitsdirektion%20%28Do%20SID%29.md) | Dienstordnung der Sicherheitsdirektion | Do SID | 2003-01-01 | 2021-01-01 ([BL 2020.014](https://bl.clex.ch/api/de/change_documents/file_dictionaries/626/pdf_file)) |
 | [145.111](145.111%20Reglement%20%C3%BCber%20die%20Zust%C3%A4ndigkeiten%20f%C3%BCr%20Ausgabenbewilligungen%20in%20der%20Sicherheitsdirektion.md) | Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Sicherheitsdirektion |  | 2018-01-01 | 2021-01-01 ([BL 2020.094](https://bl.clex.ch/api/de/change_documents/file_dictionaries/710/pdf_file)) |
 | [145.35](145.35%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Polizei%20Basel-Landschaft.md) | Verordnung über die Gebühren der Polizei Basel-Landschaft |  | 2005-03-01 | 2015-12-01 ([BL 2015.063](https://bl.clex.ch/api/de/change_documents/file_dictionaries/204/pdf_file)) |
 | [145.36](145.36%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20und%20besonderen%20Abgaben%20der%20Motorfahrzeugkontrolle.md) | Verordnung über die Gebühren und besonderen Abgaben der Motorfahrzeugkontrolle |  | 2006-04-01 | 2020-08-01 ([BL 2020.055](https://bl.clex.ch/api/de/change_documents/file_dictionaries/665/pdf_file)) |
