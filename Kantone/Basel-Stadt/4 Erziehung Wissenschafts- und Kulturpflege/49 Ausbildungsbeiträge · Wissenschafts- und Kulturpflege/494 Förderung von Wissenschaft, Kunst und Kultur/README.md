@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [494.100](494.100%20Vertrag%20zwischen%20den%20Kantonen%20Basel-Landschaft%20und%20Basel-Stadt%E2%80%A6%20%28Kulturvertrag%29.md) | Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die partnerschaftliche Finanzierung von im Kanton Basel-Stadt domizilierten Kulturinstitutionen mit regionalem Angebot | Kulturvertrag | 1997-01-01 | 1997-01-01 |
 | [494.300](494.300%20Kulturf%C3%B6rdergesetz.md) | Kulturfördergesetz |  | 2010-01-01 | 2021-01-01 ([BS RS-BS10-0000000026](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/800/pdf_file)) |
+| [494.330](494.330%20Verordnung%20zur%20F%C3%B6rderung%20der%20Kulturvermittlung%20im%20Kanton%20Basel-Stadt%20%28Verordnung%20Kulturvermittlung%29.md) | Verordnung zur Förderung der Kulturvermittlung im Kanton Basel-Stadt | Verordnung Kulturvermittlung | 2021-01-01 | 2021-01-01 ([BS RS-BS45-0000000305](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/954/pdf_file)) |
 | [494.350](494.350%20Verordnung%20f%C3%BCr%20die%20Verleihung%20des%20Kulturpreises%20des%20Kantons%20Basel-Stadt.md) | Verordnung für die Verleihung des Kulturpreises des Kantons Basel-Stadt |  | 2010-07-01 | 2018-04-19 ([BS 2018-038](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/518/pdf_file)) |
 | [494.400](494.400%20Ordnung%20f%C3%BCr%20den%20Preis%20der%20Universit%C3%A4t%20Basel%20%28Amerbach-Preis%29.md) | Ordnung für den Preis der Universität Basel | Amerbach-Preis | 1961-04-01 | 1961-04-01 |
 | [494.500](494.500%20Ordnung%20f%C3%BCr%20die%20Verleihung%20des%20Wissenschaftspreises%20der%20Stadt%20Basel.md) | Ordnung für die Verleihung des Wissenschaftspreises der Stadt Basel |  | 1998-09-20 | 2007-05-27 |
