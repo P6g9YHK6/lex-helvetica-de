@@ -4,7 +4,7 @@ nr: "900b"
 title: "Verordnung über Härtefallmassnahmen für Luzerner Unternehmen im Zusammenhang mit der Covid-19-Epidemie"
 short: "Kantonale Härtefallverordnung Covid-19"
 link: "https://srl.lu.ch/app/de/texts_of_law/900b"
-version_date: "2020-12-24"
+version_date: "2021-01-20"
 type: "Verordnung"
 adopted: "2022-03-29"
 in_force_since: "2020-12-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verordnung über Härtefallmassnahmen für Luzerner Unternehmen im Zusammenhang mit der Covid-19-Epidemie
 
-vom 09.12.2020 (Stand 24.12.2020)
+vom 09.12.2020 (Stand 20.01.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -41,9 +41,11 @@ beschliesst:
 
 ### § 3 Form und Umfang der Unterstützungen <a id="art-3"></a>
 
-<sup>1</sup> Der Kanton unterstützt Unternehmen im Kanton Luzern im Rahmen der vom Kantonsrat oder von den Stimmberechtigten bewilligten Kredite mit Härtefallmassnahmen in der Form von Garantien und nicht rückzahlbaren Beiträgen.
+<sup>1</sup> Der Kanton unterstützt Unternehmen im Kanton Luzern im Rahmen der vom Kantonsrat oder vom Regierungsrat bewilligten Mittel mit Härtefallmassnahmen in der Form von Garantien und nicht rückzahlbaren Beiträgen.
 
 <sup>2</sup> In Abweichung von Artikel 8 Absätze 1 und 3 der Covid-19-Härtefallverordnung beläuft sich die Unterstützung des Kantons Luzern pro Unternehmen auf höchstens 2 Millionen Franken. Im Übrigen richten sich die Höchstgrenzen für die Unterstützung eines Unternehmens nach Artikel 8 der Covid-19-Härtefallverordnung.
+
+<sup>2<sup>bis</sup></sup> Das Finanzdepartement kann für einzelne Branchen, innerhalb der Höchstgrenzen von Absatz 2, zur Höhe der nicht rückzahlbaren Beiträge weitere Einzelheiten festlegen.
 
 <sup>3</sup> Härtefallmassnahmen, die mit dem Sonderkredit vom 30. November 2020 finanziert werden, sind auf den festgestellten Unterstützungsbedarf der Unternehmen für maximal vier Monate auszurichten.
 
@@ -57,7 +59,7 @@ beschliesst:
 
 ### § 5 Umsatzrückgang <a id="art-5"></a>
 
-<sup>1</sup> Bei der Berechnung des Jahresumsatzes 2020 des Unternehmens werden Kurzarbeitsentschädigungen, Entschädigungen des Erwerbsausfalls, Mietzinserlasse oder -reduktionen, Erträge aus der Luzerner Härtefallhilfe, Covid-19-Versicherungsleistungen und weitere Erträge aus Entschädigungen hinzugerechnet.
+<sup>1</sup> Bei der Berechnung des massgebenden Umsatzes des Unternehmens werden Kurzarbeitsentschädigungen, Entschädigungen des Erwerbsausfalls, Mietzinserlasse oder -reduktionen, Erträge aus der Luzerner Härtefallhilfe, Covid-19-Versicherungsleistungen und weitere Erträge aus Entschädigungen hinzugerechnet.
 
 ## 3 Verfahren
 
@@ -68,6 +70,8 @@ beschliesst:
 <sup>2</sup> Im Gesuchsformular weist das Unternehmen die relevanten Umsatzzahlen und den Finanzbedarf aus und macht Angaben zur Unternehmenspositionierung.
 
 <sup>3</sup> Mit dem Gesuch sind eine Kopie der Identitätskarte oder des Passes, der letzte Kontoabschluss der Auszahlungskonti, ein aktueller Betreibungsregisterauszug, ein aktueller Handelsregisterauszug, die neuste Steuererklärung, die im Gesuchsformular verlangten Jahresabschlüsse und ein Finanzplan oder vergleichbare Dokumente einzureichen.
+
+<sup>3<sup>bis</sup></sup> Unternehmen, die auf Anordnung des Bundes oder des Kantons ihren Betrieb zwischen dem 1. November 2020 und dem 30. Juni 2021 für mindestens 40 Tage schliessen müssen, weisen in Abweichung von Absatz 2 lediglich die relevanten Umsatzzahlen nach. In Abweichung von Absatz 3 sind mit dem Gesuch eine Kopie der Identitätskarte oder des Passes, ein aktueller Betreibungsregisterauszug, ein aktueller Handelsregisterauszug, die im Gesuchsformular verlangten Jahresabschlüsse und die Mehrwertsteuerabrechnungen der Jahre 2018 und 2019 einzureichen.
 
 <sup>4</sup> Ein Unternehmen kann so viele Härtefallgesuche einreichen, bis die Höchstgrenze gemäss § 3 Absatz 2 erreicht ist.
 
@@ -86,18 +90,23 @@ beschliesst:
 - c. laufendes Konkurs- oder Liquidationsverfahren,
 - d. …
 - e. durchschnittlicher Jahresumsatz 2018 und 2019 unter dem durch das Bundesrecht festgesetzten Betrag,
-- f. laufendes Betreibungsverfahren für Sozialversicherungsbeiträge,
-- g. Umsatzreduktion von weniger als 40 Prozent gemäss Selbstdeklaration.
+- f. laufendes Betreibungsverfahren für Sozialversicherungsbeiträge, es sei denn, zum Zeitpunkt der Einreichung des Gesuchs liegt eine vereinbarte Zahlungsplanung vor oder das Verfahren ist durch Zahlung abgeschlossen,
+- g. Umsatzreduktion von weniger als 40 Prozent gemäss Selbstdeklaration,
+- h. ausstehende Staatssteuern der Steuerjahre 2018 oder früher oder laufendes Betreibungsverfahren für Staatssteuern der Steuerjahre 2019 und 2020, es sei denn, zum Zeitpunkt der Einreichung des Gesuchs liegt eine vereinbarte Zahlungsplanung vor oder das Verfahren ist durch Zahlung abgeschlossen.
 
 <sup>4</sup> Die Unternehmen bestätigen im Gesuch, dass sie keines der Ausschlusskriterien erfüllen, andernfalls wird das Gesuch nicht weiterbearbeitet. Ausgeschlossene Unternehmen werden durch das Finanzdepartement informiert.
 
-### § 8 Fachliche und detaillierte Prüfung <a id="art-8"></a>
+<sup>5</sup> Für Unternehmen, die auf Anordnung des Bundes oder des Kantons ihren Betrieb zwischen dem 1. November 2020 und dem 30. Juni 2021 für mindestens 40 Tage schliessen müssen, gilt das Ausschlusskriterium gemäss Absatz 3g nicht.
+
+### § 8 Fachliche und detaillierte Prüfung; Plausibilitätsprüfung <a id="art-8"></a>
 
 <sup>1</sup> Die Luzerner Kantonalbank übermittelt die vollständigen Gesuchsunterlagen einem externen Wirtschaftsprüfungsunternehmen zur fachlichen und zur detaillierten Prüfung.
 
 <sup>2</sup> Bei der fachlichen Prüfung werden die eingereichten Unterlagen insbesondere hinsichtlich der Bundesvorgaben plausibilisiert, die Ausschöpfung der Selbsthilfemassnahmen, die Kostenstruktur und die Verschuldungskapazität geprüft sowie der Unterstützungsbedarf ermittelt.
 
 <sup>3</sup> Aus der detaillierten Prüfung resultiert eine qualitative und datenbasierte Einschätzung insbesondere bezüglich Liquiditätsbedarf, Verschuldungsfaktor, Kredithöhe und Ausfallrisiko.
+
+<sup>3<sup>bis</sup></sup> Die Gesuche von Unternehmen, die auf Anordnung des Bundes oder des Kantons ihren Betrieb zwischen dem 1. November 2020 und dem 30. Juni 2021 für mindestens 40 Tage schliessen müssen, werden einer Plausibilitätsprüfung unterzogen.
 
 <sup>4</sup> Das externe Wirtschaftsprüfungsunternehmen übermittelt die geprüften Härtefallgesuche der Expertengruppe mit einem Antrag zum Entscheid.
 
@@ -113,7 +122,7 @@ beschliesst:
 
 <sup>5</sup> Die Entscheide der Expertengruppe werden durch das Finanzdepartement eröffnet.
 
-<sup>6</sup> Die Garantien und nicht rückzahlbaren Beiträge werden zwischen dem 4. Februar 2021 und dem 31. Dezember 2021 definitiv zugesichert oder ausbezahlt.
+<sup>6</sup> Die Garantien und nicht rückzahlbaren Beiträge werden zwischen dem 25. Januar 2021 (behördlich geschlossene Unternehmen) beziehungsweise dem 4. Februar 2021 (übrige Unternehmen) und dem 31. Dezember 2021 definitiv zugesichert oder ausbezahlt.
 
 ### § 10 Kredit <a id="art-10"></a>
 
@@ -143,7 +152,7 @@ beschliesst:
 
 ### § 13 Missbrauchsbekämpfung <a id="art-13"></a>
 
-<sup>1</sup> Stellt sich im Nachhinein heraus, dass ein unterstütztes Unternehmen gegen das Verwendungsverbot gemäss Artikel 6 der Covid-19-Härtefallverordnung verstösst, kann der Kreditvertrag von der Luzerner Kantonalbank gekündigt oder die Rückzahlung des gewährten Beitrages verlangt werden.
+<sup>1</sup> Stellt sich im Nachhinein heraus, dass ein unterstütztes Unternehmen gegen das Verwendungsverbot gemäss Artikel 6 der Covid-19-Härtefallverordnung verstösst oder im Gesuch falsche Angaben gemacht hat, kann der Kreditvertrag von der Luzerner Kantonalbank gekündigt oder die Rückzahlung des gewährten Beitrages verlangt werden.
 
 <sup>2</sup> Zur Überprüfung der im Gesuch gemachten Angaben können das externe Wirtschaftsprüfungsunternehmen, die Luzerner Kantonalbank und die zuständigen kantonalen Stellen bei den Unternehmen Stichprobenkontrollen durchführen. Dieses Recht ist in die entsprechenden Verträge aufzunehmen.
 
@@ -200,3 +209,15 @@ G 2020-097
 |---|---|---|---|---|
 | 09.12.2020 | 01.12.2020 | Erlass | Erstfassung | G 2020-097 |
 | 23.12.2020 | 24.12.2020 | § 7 Abs. 3, d. | aufgehoben | G 2021-002 |
+| 19.01.2021 | 20.01.2021 | § 3 Abs. 1 | geändert | G 2021-008 |
+| 19.01.2021 | 20.01.2021 | § 3 Abs. 2<sup>bis</sup> | eingefügt | G 2021-008 |
+| 19.01.2021 | 20.01.2021 | § 5 Abs. 1 | geändert | G 2021-008 |
+| 19.01.2021 | 20.01.2021 | § 6 Abs. 3<sup>bis</sup> | eingefügt | G 2021-008 |
+| 19.01.2021 | 20.01.2021 | § 7 Abs. 3, f. | geändert | G 2021-008 |
+| 19.01.2021 | 20.01.2021 | § 7 Abs. 3, g. | geändert | G 2021-008 |
+| 19.01.2021 | 20.01.2021 | § 7 Abs. 3, h. | eingefügt | G 2021-008 |
+| 19.01.2021 | 20.01.2021 | § 7 Abs. 5 | eingefügt | G 2021-008 |
+| 19.01.2021 | 20.01.2021 | § 8 | Titel geändert | G 2021-008 |
+| 19.01.2021 | 20.01.2021 | § 8 Abs. 3<sup>bis</sup> | eingefügt | G 2021-008 |
+| 19.01.2021 | 20.01.2021 | § 9 Abs. 6 | geändert | G 2021-008 |
+| 19.01.2021 | 20.01.2021 | § 13 Abs. 1 | geändert | G 2021-008 |
