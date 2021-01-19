@@ -4,7 +4,7 @@ nr: "VIII A/61/4"
 title: "Vollzugsverordnung zur eidgenössischen Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie"
 short: "VV Covid-19-Verordnung besondere Lage"
 link: "https://www.lexfind.ch/fe/de/tol/33134"
-version_date: "2021-01-01"
+version_date: "2021-01-20"
 type: "Verordnung"
 in_force_since: "2021-01-01"
 source_format: "pdf"
@@ -16,7 +16,7 @@ source_format: "pdf"
 
 ## (VV Covid-19-Verordnung besondere Lage)
 
-Vom 22. Dezember 2020 (Stand 1. Januar 2021)
+Vom 22. Dezember 2020 (Stand 20. Januar 2021)
 
 Der Regierungsrat,
 
@@ -82,44 +82,41 @@ erlässt:
 
 <sup>1</sup> Wesentliche Entscheide gemäss den Artikeln 4, 5 und 6 Absätze 2 und 3 bedürfen der vorgängigen Zustimmung des Regierungsrates.
 
-### 3. Zusätzliche kantonale Massnahmen
+### 3. …… *
+
+#### Art. 8–9 * …… <a id="art-8"></a> <a id="art-9"></a>
+
+### 4. …… *
 
 #### Art.
 
-8 Massnahmen im öffentlichen Raum
-
-<sup>1</sup> In Abweichung von Artikel 3c Absatz 1 Covid-19-Verordnung besondere Lage sind Menschenansammlungen von mehr als 10 Personen im öffentlichen Raum verboten.
-
-#### Art.
-
-9 Massnahmen zum Schutz von besonders gefährdeten Arbeitnehmerinnen und Arbeitnehmern
-
-<sup>1</sup> Der Arbeitgeber ermöglicht seinen besonders gefährdeten Arbeitnehmerinnen und Arbeitnehmern, ihre Arbeitsverpflichtungen von zu Hause aus zu erfüllen. Er trifft zu diesem Zweck die geeigneten organisatorischen und technischen Massnahmen.
+### 10 * ……
 
 ## VIII A/61/4
 
-<sup>2</sup> Ist es nicht möglich, die angestammte Arbeitsverpflichtung von zu Hause aus zu erfüllen, so weist der Arbeitgeber der betroffenen Arbeitnehmerin oder dem betroffenen Arbeitnehmer in Abweichung vom Arbeitsvertrag bei gleicher Entlöhnung eine gleichwertige Ersatzarbeit zu, die von zu Hause aus erledigt werden kann. Er trifft zu diesem Zweck die geeigneten organisatorischen und technischen Massnahmen.
+Änderungstabelle - Nach Beschluss
 
-<sup>3</sup> Ist aus betrieblichen Gründen die Präsenz besonders gefährdeter Arbeitnehmerinnen und Arbeitnehmer vor Ort ganz oder teilweise unabdingbar, so dürfen diese in ihrer angestammten Tätigkeit vor Ort beschäftigt werden, wenn die folgenden Voraussetzungen erfüllt sind: a. Der Arbeitsplatz ist so ausgestaltet, dass jeder enge Kontakt mit anderen Personen ausgeschlossen ist, namentlich indem ein Einzelraum oder ein klar abgegrenzter Arbeitsbereich zur Verfügung gestellt wird. b. In Fällen, in denen ein enger Kontakt nicht jederzeit vermieden werden kann, werden angemessene Schutzmassnahmen nach dem STOP-Prinzip ergriffen (Substitution, technische Massnahmen, organisatorische Massnahmen, persönliche Schutzausrüstung).
-
-<sup>4</sup> Ist es nicht möglich, die betroffenen Arbeitnehmerinnen und Arbeitnehmer nach den Absätzen 1–3 zu beschäftigen, so weist ihnen der Arbeitgeber in Abweichung vom Arbeitsvertrag bei gleicher Entlöhnung eine gleichwertige Ersatzarbeit vor Ort zu, bei der die Vorgaben nach Absatz 3 Buchstaben a und b erfüllt sind.
-
-<sup>5</sup> Bevor der Arbeitgeber die vorgesehenen Massnahmen trifft, hört er die betroffenen Arbeitnehmerinnen und Arbeitnehmer an.
-
-<sup>6</sup> Die betroffene Arbeitnehmerin oder der betroffene Arbeitnehmer kann die Übernahme einer ihr oder ihm zugewiesenen Arbeit ablehnen, wenn der Arbeitgeber die Voraussetzungen nach den Absätzen 1–4 nicht erfüllt oder wenn die Arbeitnehmerin oder der Arbeitnehmer die Gefahr einer Ansteckung mit dem Coronavirus trotz der vom Arbeitgeber getroffenen Massnahmen nach den Absätzen 3 und 4 aus besonderen Gründen als zu hoch für sich erachtet. Der Arbeitgeber kann ein ärztliches Attest verlangen.
-
-<sup>7</sup> Ist es nicht möglich, die betroffenen Arbeitnehmerinnen und Arbeitnehmer nach den Absätzen 1–4 zu beschäftigen, oder lehnen diese die zugewiesene Arbeit im Sinne von Absatz 6 ab, so stellt der Arbeitgeber sie unter Lohnfortzahlung frei.
-
-<sup>8</sup> Arbeitnehmerinnen und Arbeitnehmer machen ihre besondere Gefährdung durch eine persönliche Erklärung geltend. Der Arbeitgeber kann ein ärztliches Attest verlangen.
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 19.01.2021 | 20.01.2021 | Titel 3. | aufgehoben | SBE 2021 01 |
+| 19.01.2021 | 20.01.2021 | Art. 8 | aufgehoben | SBE 2021 01 |
+| 19.01.2021 | 20.01.2021 | Art. 9 | aufgehoben | SBE 2021 01 |
+| 19.01.2021 | 20.01.2021 | Titel 4. | aufgehoben | SBE 2021 01 |
+| 19.01.2021 | 20.01.2021 | Art. 10 | aufgehoben | SBE 2021 01 |
 
 ## VIII A/61/4
 
-<sup>9</sup> Als besonders gefährdete Personen gelten Personen ab 65 Jahren und Personen, die insbesondere folgende Erkrankungen aufweisen: Bluthochdruck, Diabetes, Herz-Kreislauf-Erkrankungen, chronische Atemwegserkrankungen, Erkrankungen und Therapien, die das Immunsystem schwächen, Krebs. Massgebend ist die Liste «Kategorien besonders gefährdeter Personen» des Bundesamts für Gesundheit. Eine klinische Beurteilung im Einzelfall bleibt vorbehalten.
+Änderungstabelle - Nach Artikel
 
-### 4. Schlussbestimmungen
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Titel 3. | 19.01.2021 | 20.01.2021 | aufgehoben | SBE 2021 01 |
 
-#### Art.
+### Art. 8 <sup>19.01.2021</sup> <sup>20.01.2021</sup> <sup>aufgehoben</sup> <sup>SBE 2021 01</sup> <a id="art-8-2"></a>
 
-10 Geltungsdauer
+### Art. 9 <sup>19.01.2021</sup> <sup>20.01.2021</sup> <sup>aufgehoben</sup> <sup>SBE 2021 01</sup> <a id="art-9-2"></a>
 
-<sup>1</sup> Die Massnahmen gemäss den Artikeln 8 und 9 gelten bis am 22. Januar 2021.
+| Titel 4. | 19.01.2021 | 20.01.2021 | aufgehoben | SBE 2021 01 |
+|---|---|---|---|---|
+
+### Art. 10 <sup>19.01.2021</sup> <sup>20.01.2021</sup> <sup>aufgehoben</sup> <sup>SBE 2021 01</sup> <a id="art-10"></a>
