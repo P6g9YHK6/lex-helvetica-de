@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [151.2](151.2%20Gemeindegesetz%20%28GG%29.md) | Gemeindegesetz | GG | 2006-01-24 | 2019-06-01 ([SG 2019-028](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1863/pdf_file)) |
+| [151.201](151.201%20Verordnung%20%C3%BCber%20die%20Beschlussfassung%20%C3%BCber%20Gesch%C3%A4fte%20der%20B%C3%BCrgerversammlung%20w%C3%A4hrend%E2%80%A6.md) | Verordnung über die Beschlussfassung über Geschäfte der Bürgerversammlung während der Covid-19-Epidemie |  | 2021-01-20 | 2021-01-20 |
 | [151.3](151.3%20Gemeindevereinigungsgesetz%20%28GvG%29.md) | Gemeindevereinigungsgesetz | GvG | 2007-07-01 | 2019-01-01 ([SG 2018-099](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1835/pdf_file)) |
 | [151.301](151.301%20Kantonsratsbeschluss%20%C3%BCber%20die%20F%C3%B6rderbeitr%C3%A4ge%20an%20die%20Vereinigung%20der%20Gemeinden%20Brunnadern%E2%80%A6.md) | Kantonsratsbeschluss über die Förderbeiträge an die Vereinigung der Gemeinden Brunnadern, St.Peterzell und Mogelsberg zur Gemeinde Neckertal |  | 2009-01-01 | 2009-01-01 |
 | [151.302](151.302%20Kantonsratsbeschluss%20%C3%BCber%20die%20F%C3%B6rderbeitr%C3%A4ge%20an%20die%20Vereinigung%20der%20Gemeinden%20Wildhaus%20und%20Alt%E2%80%A6.md) | Kantonsratsbeschluss über die Förderbeiträge an die Vereinigung der Gemeinden Wildhaus und Alt St.Johann |  | 2009-02-11 | 2009-02-11 |
