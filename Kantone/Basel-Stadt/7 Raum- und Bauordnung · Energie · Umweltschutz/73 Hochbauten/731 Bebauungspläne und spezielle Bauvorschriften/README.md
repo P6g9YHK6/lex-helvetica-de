@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 113](https://img.shields.io/badge/Erlasse-113-A3261F)
+![Erlasse: 114](https://img.shields.io/badge/Erlasse-114-A3261F)
 
 ## Erlasse
 
@@ -113,6 +113,7 @@
 | [731.150.234](731.150.234%20Bebauungsplan%20234%20-%20Basel%20N%C3%B6rdliches%20Gellert%20%28BP%20234%29.md) | Bebauungsplan 234: Basel Nördliches Gellert | BP 234 | 2020-08-27 | 2020-08-27 ([BS RS-BS40-0000000224](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1063/pdf_file)) |
 | [731.150.235](731.150.235%20Bebauungsplan%20235%20-%20Basel%20Gebiet%20Riehenstrasse-Peter%20Rot-Strasse%20%28BP%20235%29.md) | Bebauungsplan 235: Basel Gebiet Riehenstrasse / Peter Rot-Strasse | BP 235 | 2020-08-27 | 2020-08-27 ([BS RS-BS40-0000000228](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1071/pdf_file)) |
 | [731.150.236](731.150.236%20Bebauungsplan%20236%20-%20Basel%20Bereich%20K%C3%BCchengasse-Elisabethenanlage%20%28BP%20236%29.md) | Bebauungsplan 236: Basel Bereich Küchengasse / Elisabethenanlage | BP 236 | 2020-08-27 | 2020-08-27 ([BS RS-BS40-0000000234](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1065/pdf_file)) |
+| [731.150.237](731.150.237%20Bebauungsplan%20237%20-%20Basel%20Kohlenberggasse%20%28Blindenheim%2C%20BP%20237%29.md) | Bebauungsplan 237: Basel Kohlenberggasse (Blindenheim) | BP 237 | 2021-01-21 | 2021-01-21 ([BS RS-BS45-0000000381](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1028/pdf_file)) |
 | [731.150.097.a](731.150.097.a%20Bebauungsplan%2097a%20-%20Basel%20Wittlingerstrasse-Rankstrasse-Allmendstrasse-Bahndamm%E2%80%A6%20%28BP%2097a%29.md) | Bebauungsplan 97a: Basel Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse / Hersbergerweg / Zeglingerweg / Ormalingerstrasse / Hirzbrunnen-Promenade | BP 97a | 1990-08-30 | 1990-08-30 |
 | [731.150.098.a](731.150.098.a%20Bebauungsplan%2098a%20-%20Basel%20Stadttheater%20Basel-Theaterstrasse%20%28BP%2098a%29.md) | Bebauungsplan 98a: Basel Stadttheater Basel / Theaterstrasse | BP 98a | 1990-08-30 | 1990-08-30 |
 | [731.150.207.2A](731.150.207.2A%20Bebauungsplan%20207.2A%20-%20Stadtrandentwicklung%20Am%E2%80%A6%20%28Gebiet%20M%C3%BCnchensteinerstrasse%2C%20Walkeweg%2C%20BP%20207.2A%29.md) | Bebauungsplan 207.2A: Stadtrandentwicklung Am Walkeweg (Gebiet Münchensteinerstrasse, Walkeweg) | BP 207.2A | 2020-08-20 | 2020-08-20 ([BS RS-BS40-0000000197](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/914/pdf_file)) |
