@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [0.814.011](0.814.011%20Protokoll%20von%20Kyoto%20zum%20Rahmen%C3%BCbereinkommen%20der%20Vereinten%20Nationen%20%C3%BCber%20Klima%C3%A4nderungen%20%281997%29.md) | Protokoll von Kyoto vom 11. Dezember 1997 zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen (mit Anhängen) |  | 2005-02-16 | 2020-12-31 ([AS 2004 5203](https://fedlex.data.admin.ch/eli/oc/2004/801)) |
 | [0.814.011.268](0.814.011.268%20Abkommen%20mit%20der%20Europ%C3%A4ischen%20Union%20zur%20Verkn%C3%BCpfung%20ihrer%20jeweiligen%20Systeme%20f%C3%BCr%20den%20Handel%E2%80%A6%20%282017%29.md) | Abkommen vom 23. November 2017 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Union zur Verknüpfung ihrer jeweiligen Systeme für den Handel mit Treibhausgasemissionen (mit Anhängen) |  | 2017-11-23 | 2020-11-05 ([AS 2020 6365](https://fedlex.data.admin.ch/eli/oc/2020/1043)) |
 | [0.814.012](0.814.012%20%C3%9Cbereinkommen%20von%20Paris%20%28Klima%C3%BCbereinkommen%29.md) | Übereinkommen von Paris vom 12. Dezember 2015 (Klimaübereinkommen) |  | 2017-11-05 | 2020-12-08 ([AS 2020 5373](https://fedlex.data.admin.ch/eli/oc/2020/929)) |
+| [0.814.012.136.3](0.814.012.136.3%20Kooperationsabkommen%20mit%20der%20Republik%20Ghana%20zur%20Umsetzung%20des%20Klima%C3%BCbereinkommens%20von%20Paris%20%282020%29.md) | Kooperationsabkommen vom 23. November 2020 zwischen der schweizerischen Eidgenossenschaft und der Republik Ghana zur Umsetzung des Klimaübereinkommens von Paris |  | 2021-01-22 | 2021-01-22 ([AS 2020 6589](https://fedlex.data.admin.ch/eli/oc/2020/1068)) |
 | [0.814.02](0.814.02%20Wiener%20%C3%9Cbereinkommen%20zum%20Schutz%20der%20Ozonschicht%20%281985%29.md) | Wiener Übereinkommen vom 22. März 1985 zum Schutz der Ozonschicht (mit Anlagen) |  | 1988-09-22 | 2019-12-18 ([AS 1988 1751](https://fedlex.data.admin.ch/eli/oc/1988/1751_1751_1751)) |
 | [0.814.021](0.814.021%20Montrealer%20Protokoll%20%C3%BCber%20Stoffe%2C%20die%20zu%20einem%20Abbau%20der%20Ozonschicht%20f%C3%BChren%20%281987%29.md) | Montrealer Protokoll vom 16. September 1987 über Stoffe, die zu einem Abbau der Ozonschicht führen (mit Anlage) |  | 1989-01-01 | 2020-05-27 ([AS 1989 476](https://fedlex.data.admin.ch/eli/oc/1989/476_476_476)) |
 | [0.814.021.1](0.814.021.1%20%C3%84nderung%20des%20Montrealer%20Protokolls%20%C3%BCber%20Stoffe%2C%20die%20zu%20einem%20Abbau%20der%20Ozonschicht%20f%C3%BChren%20%281990%29.md) | Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 29. Juni 1990 |  | 1992-12-15 | 2016-06-07 ([AS 1992 2227](https://fedlex.data.admin.ch/eli/oc/1992/2227_2227_2227)) |
