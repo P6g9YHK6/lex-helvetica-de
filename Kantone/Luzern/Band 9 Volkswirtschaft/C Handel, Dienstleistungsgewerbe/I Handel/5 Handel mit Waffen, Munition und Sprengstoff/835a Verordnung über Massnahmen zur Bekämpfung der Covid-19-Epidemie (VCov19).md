@@ -4,7 +4,7 @@ nr: "835a"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 short: "VCov19"
 link: "https://www.lexfind.ch/fe/de/tol/33004"
-version_date: "2020-12-22"
+version_date: "2021-01-23"
 type: "Verordnung"
 in_force_since: "2020-10-17"
 source_format: "pdf"
@@ -12,17 +12,17 @@ source_format: "pdf"
 
 # Nr. 835a Verordnung über Massnahmen zur Bekämpfung der Covid-19- Epidemie (VCov19)
 
-## vom 13. Oktober 2020 (Stand 22. Dezember 2020)
+## vom 13. Oktober 2020 (Stand 23. Januar 2021)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012[^vom_13_oktober_2020_stand_22_dezember_20-1], Artikel 8 der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^vom_13_oktober_2020_stand_22_dezember_20-2] und § 54 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^vom_13_oktober_2020_stand_22_dezember_20-3], auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012[^vom_13_oktober_2020_stand_23_januar_2021-1], Artikel 8 der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^vom_13_oktober_2020_stand_23_januar_2021-2] und § 54 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^vom_13_oktober_2020_stand_23_januar_2021-3], auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_13_oktober_2020_stand_22_dezember_20-1]: SR 818.101
-[^vom_13_oktober_2020_stand_22_dezember_20-2]: SR 818.101.26
-[^vom_13_oktober_2020_stand_22_dezember_20-3]: SRL Nr. 800 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. K 2020 3305 | G 2020-074 
+[^vom_13_oktober_2020_stand_23_januar_2021-1]: SR 818.101
+[^vom_13_oktober_2020_stand_23_januar_2021-2]: SR 818.101.26
+[^vom_13_oktober_2020_stand_23_januar_2021-3]: SRL Nr. 800 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. K 2020 3305 | G 2020-074 
 
 ## 1 Gegenstand und Zweck
 
@@ -98,27 +98,23 @@ beschliesst:
 
 ## 3a Massnahmen zum Schutz von Arbeitnehmerinnen und Arbeitnehmern *
 
-### §
-
-8a * Homeoffice
-
-<sup>1</sup> Die Arbeitgeberinnen und Arbeitgeber sorgen dafür, dass die Arbeitnehmerinnen und Arbeitnehmer ihre Arbeitsverpflichtungen so weit als möglich von zu Hause aus erfüllen.
+### § 8a * … <a id="art-8a"></a>
 
 ## 4 Schlussbestimmungen
 
-### § 9 <a id="art-9"></a>
+### §
+
+9 Strafbarkeit
+
+<sup>1</sup> Die Strafbarkeit richtet sich nach dem Epidemienrecht des Bundes.
+
+### § 10 <a id="art-10"></a>
 
 5
 
-### §
-
-10 Inkrafttreten und Geltungsdauer
-
-<sup>1</sup> Die Verordnung tritt am 17. Oktober 2020 in Kraft. *
-
 <sup>2</sup> … *
 
-<sup>2bis</sup> Die §§ 2a, 3, 3a. 4a, 5, 5b und 8a gelten bis 22. Januar 2021. * 6
+<sup>2bis</sup> Die §§ 2a, 3a, 4a, 5 und 5b gelten bis 28. Februar 2021. * 6
 
 Änderungstabelle - nach Paragraf
 
@@ -202,11 +198,14 @@ beschliesst:
 
 ### § 8a <sup>11.12.2020</sup> <sup>12.12.2020</sup> <sup>eingefügt</sup> <sup>G 2020-098</sup> <a id="art-8a"></a>
 
+### § 8a <sup>19.01.2021</sup> <sup>23.01.2021</sup> <sup>aufgehoben</sup> <sup>G 2021-009</sup> <a id="art-8a"></a>
+
 | § 10 Abs. 1 | 11.12.2020 | 12.12.2020 | geändert | G 2020-098 |
 |---|---|---|---|---|
 | § 10 Abs. 2 | 23.10.2020 | 24.10.2020 | eingefügt | G 2020-076 |
 | § 10 Abs. 2 | 29.10.2020 | 31.10.2020 | aufgehoben | G 2020-080 |
 | § 10 Abs. 2bis | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
+| § 10 Abs. 2bis | 19.01.2021 | 23.01.2021 | geändert | G 2021-009 |
 
 7
 
@@ -266,3 +265,5 @@ beschliesst:
 | 21.12.2020 | 22.12.2020 | § 2a Abs. 1, d. | aufgehoben | G 2021-001 |
 | 21.12.2020 | 22.12.2020 | § 2a Abs. 2 | aufgehoben | G 2021-001 |
 | 21.12.2020 | 22.12.2020 | § 2a Abs. 3 | aufgehoben | G 2021-001 |
+| 19.01.2021 | 23.01.2021 | § 8a | aufgehoben | G 2021-009 |
+| 19.01.2021 | 23.01.2021 | § 10 Abs. 2bis | geändert | G 2021-009 |
