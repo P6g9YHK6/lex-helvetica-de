@@ -4,7 +4,7 @@ nr: "835a"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 short: "VCov19"
 link: "https://www.lexfind.ch/fe/de/tol/33004"
-version_date: "2020-12-22"
+version_date: "2021-01-23"
 type: "Verordnung"
 in_force_since: "2020-10-17"
 source_format: "pdf"
@@ -12,17 +12,17 @@ source_format: "pdf"
 
 # Nr. 835a Verordnung über Massnahmen zur Bekämpfung der Covid-19- Epidemie (VCov19)
 
-## vom 13. Oktober 2020 (Stand 22. Dezember 2020)
+## vom 13. Oktober 2020 (Stand 23. Januar 2021)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012[^vom_13_oktober_2020_stand_22_dezember_20-1], Artikel 8 der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^vom_13_oktober_2020_stand_22_dezember_20-2] und § 54 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^vom_13_oktober_2020_stand_22_dezember_20-3], auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012[^vom_13_oktober_2020_stand_23_januar_2021-1], Artikel 8 der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^vom_13_oktober_2020_stand_23_januar_2021-2] und § 54 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^vom_13_oktober_2020_stand_23_januar_2021-3], auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_13_oktober_2020_stand_22_dezember_20-1]: SR 818.101
-[^vom_13_oktober_2020_stand_22_dezember_20-2]: SR 818.101.26
-[^vom_13_oktober_2020_stand_22_dezember_20-3]: SRL Nr. 800 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. K 2020 3305 | G 2020-074 
+[^vom_13_oktober_2020_stand_23_januar_2021-1]: SR 818.101
+[^vom_13_oktober_2020_stand_23_januar_2021-2]: SR 818.101.26
+[^vom_13_oktober_2020_stand_23_januar_2021-3]: SRL Nr. 800 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. K 2020 3305 | G 2020-074 
 
 ### 1 Gegenstand und Zweck
 
@@ -122,19 +122,25 @@ beschliesst:
 
 ## 3a Massnahmen zum Schutz von Arbeitnehmerinnen und Arbeitnehmern *
 
-### §
+### § 8a * … <a id="art-8a"></a>
 
-8a * Homeoffice 5
+### 4 Schlussbestimmungen
 
-### §
+#### §
+
+9 Strafbarkeit
+
+<sup>1</sup> Die Strafbarkeit richtet sich nach dem Epidemienrecht des Bundes.
+
+#### §
 
 10 Inkrafttreten und Geltungsdauer
 
-<sup>1</sup> Die Verordnung tritt am 17. Oktober 2020 in Kraft. *
+<sup>1</sup> Die Verordnung tritt am 17. Oktober 2020 in Kraft. * 5
 
 <sup>2</sup> … *
 
-<sup>2bis</sup> Die §§ 2a, 3, 3a. 4a, 5, 5b und 8a gelten bis 22. Januar 2021. * 6
+<sup>2bis</sup> Die §§ 2a, 3a, 4a, 5 und 5b gelten bis 28. Februar 2021. * 6
 
 Änderungstabelle - nach Paragraf
 
@@ -148,9 +154,9 @@ beschliesst:
 |---|---|---|---|---|
 | Titel 2 | 23.10.2020 | 24.10.2020 | geändert | G 2020-076 |
 
-### § 2 <sup>20.10.2020</sup> <sup>21.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-075</sup> <a id="art-2"></a>
+#### § 2 <sup>20.10.2020</sup> <sup>21.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-075</sup> <a id="art-2"></a>
 
-### § 2a <sup>23.10.2020</sup> <sup>24.10.2020</sup> <sup>eingefügt</sup> <sup>G 2020-076</sup> <a id="art-2a"></a>
+#### § 2a <sup>23.10.2020</sup> <sup>24.10.2020</sup> <sup>eingefügt</sup> <sup>G 2020-076</sup> <a id="art-2a"></a>
 
 | § 2a Abs. 1 | 11.12.2020 | 12.12.2020 | geändert | G 2020-098 |
 |---|---|---|---|---|
@@ -168,32 +174,32 @@ beschliesst:
 | § 2a Abs. 3 | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
 | § 2a Abs. 3 | 21.12.2020 | 22.12.2020 | aufgehoben | G 2021-001 |
 
-### § 2b <sup>23.10.2020</sup> <sup>24.10.2020</sup> <sup>eingefügt</sup> <sup>G 2020-076</sup> <a id="art-2b-2"></a>
+#### § 2b <sup>23.10.2020</sup> <sup>24.10.2020</sup> <sup>eingefügt</sup> <sup>G 2020-076</sup> <a id="art-2b-2"></a>
 
-### § 2b <sup>29.10.2020</sup> <sup>31.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-080</sup> <a id="art-2b-3"></a>
+#### § 2b <sup>29.10.2020</sup> <sup>31.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-080</sup> <a id="art-2b-3"></a>
 
-### § 3 <sup>29.10.2020</sup> <sup>31.10.2020</sup> <sup>Titel geändert</sup> <sup>G 2020-080</sup> <a id="art-3"></a>
+#### § 3 <sup>29.10.2020</sup> <sup>31.10.2020</sup> <sup>Titel geändert</sup> <sup>G 2020-080</sup> <a id="art-3"></a>
 
 | § 3 Abs. 1 | 20.10.2020 | 21.10.2020 | geändert | G 2020-075 |
 |---|---|---|---|---|
 | § 3 Abs. 1 | 29.10.2020 | 31.10.2020 | geändert | G 2020-080 |
 
-### § 3a <sup>23.10.2020</sup> <sup>24.10.2020</sup> <sup>eingefügt</sup> <sup>G 2020-076</sup> <a id="art-3a"></a>
+#### § 3a <sup>23.10.2020</sup> <sup>24.10.2020</sup> <sup>eingefügt</sup> <sup>G 2020-076</sup> <a id="art-3a"></a>
 
-### § 3a <sup>29.10.2020</sup> <sup>31.10.2020</sup> <sup>Titel geändert</sup> <sup>G 2020-080</sup> <a id="art-3a-2"></a>
+#### § 3a <sup>29.10.2020</sup> <sup>31.10.2020</sup> <sup>Titel geändert</sup> <sup>G 2020-080</sup> <a id="art-3a-2"></a>
 
 | § 3a Abs. 1 | 29.10.2020 | 31.10.2020 | geändert | G 2020-080 |
 |---|---|---|---|---|
 | § 3a Abs. 2 | 29.10.2020 | 31.10.2020 | eingefügt | G 2020-080 |
 
-### § 4 <sup>20.10.2020</sup> <sup>21.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-075</sup> <a id="art-4"></a>
+#### § 4 <sup>20.10.2020</sup> <sup>21.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-075</sup> <a id="art-4"></a>
 
-### § 4a <sup>11.12.2020</sup> <sup>12.12.2020</sup> <sup>eingefügt</sup> <sup>G 2020-098</sup> <a id="art-4a"></a>
+#### § 4a <sup>11.12.2020</sup> <sup>12.12.2020</sup> <sup>eingefügt</sup> <sup>G 2020-098</sup> <a id="art-4a"></a>
 
 | Titel 3 | 11.12.2020 | 12.12.2020 | geändert | G 2020-098 |
 |---|---|---|---|---|
 
-### § 5 <sup>20.10.2020</sup> <sup>21.10.2020</sup> <sup>Titel geändert</sup> <sup>G 2020-075</sup> <a id="art-5"></a>
+#### § 5 <sup>20.10.2020</sup> <sup>21.10.2020</sup> <sup>Titel geändert</sup> <sup>G 2020-075</sup> <a id="art-5"></a>
 
 | § 5 Abs. 1 | 20.10.2020 | 21.10.2020 | aufgehoben | G 2020-075 |
 |---|---|---|---|---|
@@ -201,28 +207,31 @@ beschliesst:
 | § 5 Abs. 3 | 20.10.2020 | 21.10.2020 | aufgehoben | G 2020-075 |
 | § 5 Abs. 4 | 20.10.2020 | 21.10.2020 | geändert | G 2020-075 |
 
-### § 5a <sup>23.10.2020</sup> <sup>24.10.2020</sup> <sup>eingefügt</sup> <sup>G 2020-076</sup> <a id="art-5a-2"></a>
+#### § 5a <sup>23.10.2020</sup> <sup>24.10.2020</sup> <sup>eingefügt</sup> <sup>G 2020-076</sup> <a id="art-5a-2"></a>
 
-### § 5a <sup>29.10.2020</sup> <sup>31.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-080</sup> <a id="art-5a-3"></a>
+#### § 5a <sup>29.10.2020</sup> <sup>31.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-080</sup> <a id="art-5a-3"></a>
 
-### § 5b <sup>23.10.2020</sup> <sup>24.10.2020</sup> <sup>eingefügt</sup> <sup>G 2020-076</sup> <a id="art-5b"></a>
+#### § 5b <sup>23.10.2020</sup> <sup>24.10.2020</sup> <sup>eingefügt</sup> <sup>G 2020-076</sup> <a id="art-5b"></a>
 
-### § 6 <sup>20.10.2020</sup> <sup>21.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-075</sup> <a id="art-6"></a>
+#### § 6 <sup>20.10.2020</sup> <sup>21.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-075</sup> <a id="art-6"></a>
 
-### § 7 <sup>20.10.2020</sup> <sup>21.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-075</sup> <a id="art-7"></a>
+#### § 7 <sup>20.10.2020</sup> <sup>21.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-075</sup> <a id="art-7"></a>
 
-### § 8 <sup>29.10.2020</sup> <sup>31.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-080</sup> <a id="art-8"></a>
+#### § 8 <sup>29.10.2020</sup> <sup>31.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-080</sup> <a id="art-8"></a>
 
 | Titel 3a | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
 |---|---|---|---|---|
 
-### § 8a <sup>11.12.2020</sup> <sup>12.12.2020</sup> <sup>eingefügt</sup> <sup>G 2020-098</sup> <a id="art-8a"></a>
+#### § 8a <sup>11.12.2020</sup> <sup>12.12.2020</sup> <sup>eingefügt</sup> <sup>G 2020-098</sup> <a id="art-8a-2"></a>
+
+#### § 8a <sup>19.01.2021</sup> <sup>23.01.2021</sup> <sup>aufgehoben</sup> <sup>G 2021-009</sup> <a id="art-8a-3"></a>
 
 | § 10 Abs. 1 | 11.12.2020 | 12.12.2020 | geändert | G 2020-098 |
 |---|---|---|---|---|
 | § 10 Abs. 2 | 23.10.2020 | 24.10.2020 | eingefügt | G 2020-076 |
 | § 10 Abs. 2 | 29.10.2020 | 31.10.2020 | aufgehoben | G 2020-080 |
 | § 10 Abs. 2bis | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
+| § 10 Abs. 2bis | 19.01.2021 | 23.01.2021 | geändert | G 2021-009 |
 
 7
 
@@ -282,3 +291,5 @@ beschliesst:
 | 21.12.2020 | 22.12.2020 | § 2a Abs. 1, d. | aufgehoben | G 2021-001 |
 | 21.12.2020 | 22.12.2020 | § 2a Abs. 2 | aufgehoben | G 2021-001 |
 | 21.12.2020 | 22.12.2020 | § 2a Abs. 3 | aufgehoben | G 2021-001 |
+| 19.01.2021 | 23.01.2021 | § 8a | aufgehoben | G 2021-009 |
+| 19.01.2021 | 23.01.2021 | § 10 Abs. 2bis | geändert | G 2021-009 |
