@@ -4,7 +4,7 @@ nr: "835a"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 short: "VCov19"
 link: "https://www.lexfind.ch/fe/de/tol/33004"
-version_date: "2020-12-22"
+version_date: "2021-01-23"
 type: "Verordnung"
 in_force_since: "2020-10-17"
 source_format: "pdf"
@@ -12,150 +12,146 @@ source_format: "pdf"
 
 # Nr. 835a Verordnung über Massnahmen zur Bekämpfung der Covid-19- Epidemie (VCov19)
 
-## vom 13. Oktober 2020 (Stand 22. Dezember 2020)
+## vom 13. Oktober 2020 (Stand 23. Januar 2021)
 
-Der Regierungsrat des Kantons Luzern,
-
-gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012[^vom_13_oktober_2020_stand_22_dezember_20-1], Artikel 8 der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^vom_13_oktober_2020_stand_22_dezember_20-2] und § 54 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^vom_13_oktober_2020_stand_22_dezember_20-3], auf Antrag des Gesundheits- und Sozialdepartementes,
-
-beschliesst:
-
-[^vom_13_oktober_2020_stand_22_dezember_20-1]: SR 818.101
-[^vom_13_oktober_2020_stand_22_dezember_20-2]: SR 818.101.26
-[^vom_13_oktober_2020_stand_22_dezember_20-3]: SRL Nr. 800 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. K 2020 3305 | G 2020-074 
+## Der Regierungsrat des Kantons Luzern, gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 20121, Artikel 8 der Covid-19-Verordnung besondere Lage vom 19. Juni 20202 und § 54 Absatz 1 des Gesundheitsgesetzes vom 13. September 20053, auf Antrag des Gesundheits- und Sozialdepartementes, beschliesst:
 
 ### 1 Gegenstand und Zweck
 
 #### § 1 <a id="art-1"></a>
 
-<sup>1</sup> Mit dieser Verordnung werden zusätzliche Massnahmen des Kantons zur Bekämpfung der Covid-19-Epidemie angeordnet.
+### 1 Mit dieser Verordnung werden zusätzliche Massnahmen des Kantons zur Bekämpfung der Covid-19-Epidemie angeordnet.
 
-<sup>2</sup> Die Massnahmen dienen dazu, die Verbreitung des Coronavirus (Covid-19) zu verhindern und Übertragungsketten zu unterbrechen. 2
+### 2 Die Massnahmen dienen dazu, die Verbreitung des Coronavirus (Covid-19) zu verhindern und Übertragungsketten zu unterbrechen.
+
+<sup>1</sup> SR 818.101
+
+<sup>2</sup> SR 818.101.26
+
+<sup>3</sup> SRL Nr. 800
+
+## * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+
+## K 2020 3305 | G 2020-074
+
+### 2 Nr. 835a
 
 ### 2 Massnahmen betreffend öffentlich zugängliche Einrichtungen und Betriebe *
 
-#### § 2 * <a id="art-2"></a>
+#### § 2 * … <a id="art-2"></a>
 
-…
+#### § 2a * Für das Publikum geschlossene Einrichtungen und Betriebe <a id="art-2a"></a>
 
-#### § 2a * <a id="art-2a"></a>
+### 1 Für das Publikum geschlossen sind: * a. * … b. * … c. * … d. * … e. * Erotik- und Sexbetriebe; Angebote von Sexarbeit, einschliesslich solcher in privaten Räumlichkeiten und auf der Strasse, sind verboten.
 
-Für das Publikum geschlossene Einrichtungen und Betriebe
+### 2 … *
 
-<sup>1</sup> Für das Publikum geschlossen sind: * a. * … b. * … c. * … d. * … e. * Erotik- und Sexbetriebe; Angebote von Sexarbeit, einschliesslich solcher in privaten Räumlichkeiten und auf der Strasse, sind verboten.
+### 3 … *
 
-<sup>2</sup> … *
+#### § 2b * … <a id="art-2b"></a>
 
-<sup>3</sup> … *
+#### § 3 Erhebung und Meldung von Kontaktdaten in Restaurations-, Bar- und  <a id="art-3"></a>
 
-#### § 2b * <a id="art-2b"></a>
+## Clubbetrieben *
 
-…
+### 1 Restaurations-, Bar- und Clubbetriebe, welche die Kontaktdaten gemäss Artikel 5 der Covid-19-Verordnung besondere Lage vom 19. Juni 20204 erheben, geben der Dienststelle Gesundheit und Sport folgende Angaben bekannt: * a. Name oder Bezeichnung sowie Adresse des Betriebes, b. Name, Vorname, Adresse, Mobiltelefonnummer und E-Mail-Adresse der für den Betrieb verantwortlichen Person, c. E-Mail-Adresse und Mobiltelefonnummer von maximal drei Personen, welche der Dienststelle Gesundheit und Sport auf einmaliges Ersuchen die Besucherliste eines jeden Tages oder Abends innert zwei Stunden übermitteln können; mindestens eine dieser Kontaktpersonen muss täglich zwischen 7.00 Uhr und 22.00 Uhr erreichbar sein.
 
-#### § 3 <a id="art-3"></a>
+### 2 Sie erheben folgende Kontaktdaten der Gäste vor deren Einlass: a. Name, Vorname und Postleitzahl des Wohnortes, b. Telefonnummer, c. E-Mail-Adresse, d. Zeit des Eintritts und des Austritts aus dem Betrieb.
 
-Erhebung und Meldung von Kontaktdaten in Restaurations-, Bar- und Clubbetrieben *
+<sup>4</sup> SR 818.101.26
 
-<sup>1</sup> Restaurations-, Bar- und Clubbetriebe, welche die Kontaktdaten gemäss Artikel 5 der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^art_3-1] erheben, geben der Dienststelle Gesundheit und Sport folgende Angaben bekannt: * a. Name oder Bezeichnung sowie Adresse des Betriebes, b. Name, Vorname, Adresse, Mobiltelefonnummer und E-Mail-Adresse der für den Betrieb verantwortlichen Person, c. E-Mail-Adresse und Mobiltelefonnummer von maximal drei Personen, welche der Dienststelle Gesundheit und Sport auf einmaliges Ersuchen die Besucherliste eines jeden Tages oder Abends innert zwei Stunden übermitteln können; mindestens eine dieser Kontaktpersonen muss täglich zwischen 7.00 Uhr und 22.00 Uhr erreichbar sein.
+## Nr. 835a 3
 
-<sup>2</sup> Sie erheben folgende Kontaktdaten der Gäste vor deren Einlass: a. Name, Vorname und Postleitzahl des Wohnortes, b. Telefonnummer, c. E-Mail-Adresse, d. Zeit des Eintritts und des Austritts aus dem Betrieb. 3
+### 3 Die Betriebe sind bei der Erhebung der Kontaktdaten verpflichtet, die Gäste vor deren Einlass zweifelsfrei anhand eines amtlichen Ausweises zu identifizieren. Sie müssen die Telefonnummer mindestens stichprobeweise bei 20 Prozent der Gäste auf ihre Richtigkeit überprüfen und die von ihnen geprüften Nummern bei den Kontaktangaben markieren. Die erhobenen Kontaktdaten pro Tag sind so zu verwalten, dass sie auf Verlangen der Dienststelle Gesundheit und Sport innert zwei Stunden elektronisch in gegliederter Form übermittelt werden können.
 
-<sup>3</sup> Die Betriebe sind bei der Erhebung der Kontaktdaten verpflichtet, die Gäste vor deren Einlass zweifelsfrei anhand eines amtlichen Ausweises zu identifizieren. Sie müssen die Telefonnummer mindestens stichprobeweise bei 20 Prozent der Gäste auf ihre Richtigkeit überprüfen und die von ihnen geprüften Nummern bei den Kontaktangaben markieren. Die erhobenen Kontaktdaten pro Tag sind so zu verwalten, dass sie auf Verlangen der Dienststelle Gesundheit und Sport innert zwei Stunden elektronisch in gegliederter Form übermittelt werden können.
+### 4 Die Betriebe dürfen die erhobenen Kontaktdaten zu keinem andern Zweck verwenden. Sie stellen sicher, dass die Daten vierzehn Tage nach der Erhebung vernichtet werden.
 
-<sup>4</sup> Die Betriebe dürfen die erhobenen Kontaktdaten zu keinem andern Zweck verwenden. Sie stellen sicher, dass die Daten vierzehn Tage nach der Erhebung vernichtet werden.
+### 5 Die Absätze 2–4 gelten sinngemäss auch für das Personal der Betriebe.
 
-<sup>5</sup> Die Absätze 2–4 gelten sinngemäss auch für das Personal der Betriebe.
+#### § 3a * Spitäler, Alters- und Pflegeheime und Kurhäuser * <a id="art-3a"></a>
 
-[^art_3-1]: SR 818.101.26
+### 1 In Spitälern, Alters- und Pflegeheimen und Kurhäusern ist pro Tag und Patient und Patientin, Bewohner und Bewohnerin oder Gast der Besuch von maximal zwei engsten Verwandten oder engsten Bezugspersonen zulässig. Die Leitung der Einrichtung kann weiter gehende Einschränkungen des Besuchsrechts vorsehen, wenn es die Lage erfordert, oder in Ausnahmefällen zusätzliche Besucherinnen und Besucher bewilligen, insbesondere bei einer Verschlechterung des gesundheitlichen Zustandes, bei psychischen Krisen und bei palliativen Situationen. *
 
-#### § 3a * <a id="art-3a"></a>
+### 2 Die Leitung der Einrichtung regelt die Einzelheiten unter Berücksichtigung des massgebenden Schutzkonzeptes. *
 
-Spitäler, Alters- und Pflegeheime und Kurhäuser *
+#### § 4 * … <a id="art-4"></a>
 
-<sup>1</sup> In Spitälern, Alters- und Pflegeheimen und Kurhäusern ist pro Tag und Patient und Patientin, Bewohner und Bewohnerin oder Gast der Besuch von maximal zwei engsten Verwandten oder engsten Bezugspersonen zulässig. Die Leitung der Einrichtung kann weiter gehende Einschränkungen des Besuchsrechts vorsehen, wenn es die Lage erfordert, oder in Ausnahmefällen zusätzliche Besucherinnen und Besucher bewilligen, insbesondere bei einer Verschlechterung des gesundheitlichen Zustandes, bei psychischen Krisen und bei palliativen Situationen. *
+#### § 4a * Öffentlicher Verkehr <a id="art-4a"></a>
 
-<sup>2</sup> Die Leitung der Einrichtung regelt die Einzelheiten unter Berücksichtigung des massgebenden Schutzkonzeptes. *
-
-#### § 4 * <a id="art-4"></a>
-
-…
-
-#### § 4a * <a id="art-4a"></a>
-
-Öffentlicher Verkehr
-
-<sup>1</sup> Das eigenfinanzierte Nachtnetz-Angebot der Transportunternehmen auf den Linien des öffentlichen Personenverkehrs ist einzustellen.
+### 1 Das eigenfinanzierte Nachtnetz-Angebot der Transportunternehmen auf den Linien des öffentlichen Personenverkehrs ist einzustellen.
 
 ### 3 Massnahmen gegenüber Personen *
 
-#### § 5 <a id="art-5"></a>
+#### § 5 Pflichten der Betreiberinnen und Betreiber von Einrichtungen und  <a id="art-5"></a>
 
-Pflichten der Betreiberinnen und Betreiber von Einrichtungen und Betrieben mit Maskenpflicht *
+## Betrieben mit Maskenpflicht *
 
-<sup>1</sup> … *
+### 1 … *
 
-<sup>2</sup> … *
+### 2 … *
 
-<sup>3</sup> … * 4
+### 3 … *
 
-<sup>4</sup> Betreiberinnen und Betreiber von Einrichtungen und Betrieben, in deren öffentlich zugänglichen Innenräumen die Maskenpflicht gemäss Artikel 3b Absatz 1 der Covid-19- Verordnung besondere Lage[^art_5-1] gilt, haben die Kundinnen und Kunden beziehungsweise die Besucherinnen und Besucher durch gut sichtbare Hinweisschilder bei den Eingängen auf die Maskenpflicht hinzuweisen. Sie sind verpflichtet, die Maskenpflicht in ihrer Einrichtung oder Betrieb durchzusetzen. Personen, die keine Gesichtsmaske tragen, sind auf die Maskenpflicht aufmerksam zu machen. Bei unberechtigter Weigerung, der Maskenpflicht nachzukommen, ist ihnen der Zutritt zu verweigern beziehungsweise sind sie aus der Einrichtung oder dem Betrieb zu verweisen. *
+### 4 Nr. 835a
 
-[^art_5-1]: SR 818.101.26
+### 4 Betreiberinnen und Betreiber von Einrichtungen und Betrieben, in deren öffentlich zugänglichen Innenräumen die Maskenpflicht gemäss Artikel 3b Absatz 1 der Covid-19- Verordnung besondere Lage5 gilt, haben die Kundinnen und Kunden beziehungsweise die Besucherinnen und Besucher durch gut sichtbare Hinweisschilder bei den Eingängen auf die Maskenpflicht hinzuweisen. Sie sind verpflichtet, die Maskenpflicht in ihrer Einrichtung oder Betrieb durchzusetzen. Personen, die keine Gesichtsmaske tragen, sind auf die Maskenpflicht aufmerksam zu machen. Bei unberechtigter Weigerung, der Maskenpflicht nachzukommen, ist ihnen der Zutritt zu verweigern beziehungsweise sind sie aus der Einrichtung oder dem Betrieb zu verweisen. *
 
-#### § 5a * <a id="art-5a"></a>
+#### § 5a * … <a id="art-5a"></a>
 
-…
+#### § 5b * Personentransporte im Individualverkehr <a id="art-5b"></a>
 
-#### § 5b * <a id="art-5b"></a>
+### 1 In geschlossenen Privat- und Transportfahrzeugen gilt eine Maskenpflicht, wenn Personen transportiert werden, die nicht im gleichen Haushalt leben.
 
-Personentransporte im Individualverkehr
+#### § 6 * … <a id="art-6"></a>
 
-<sup>1</sup> In geschlossenen Privat- und Transportfahrzeugen gilt eine Maskenpflicht, wenn Personen transportiert werden, die nicht im gleichen Haushalt leben.
+#### § 7 * … <a id="art-7"></a>
 
-#### § 6 * <a id="art-6"></a>
-
-…
-
-#### § 7 * <a id="art-7"></a>
-
-…
-
-#### § 8 * <a id="art-8"></a>
-
-…
+#### § 8 * … <a id="art-8"></a>
 
 ## 3a Massnahmen zum Schutz von Arbeitnehmerinnen und Arbeitnehmern *
 
-### § 8a * <a id="art-8a"></a>
+### § 8a * … <a id="art-8a"></a>
 
-Homeoffice 5
+### 4 Schlussbestimmungen
 
-### § 10 Inkrafttreten und Geltungsdauer <a id="art-10"></a>
+#### § 9 Strafbarkeit <a id="art-9"></a>
 
-<sup>1</sup> Die Verordnung tritt am 17. Oktober 2020 in Kraft. *
+### 1 Die Strafbarkeit richtet sich nach dem Epidemienrecht des Bundes.
 
-<sup>2</sup> … *
+#### § 10 Inkrafttreten und Geltungsdauer <a id="art-10"></a>
 
-<sup>2bis</sup> Die §§ 2a, 3, 3a. 4a, 5, 5b und 8a gelten bis 22. Januar 2021. * 6
+### 1 Die Verordnung tritt am 17. Oktober 2020 in Kraft. *
 
-Änderungstabelle - nach Paragraf
+<sup>5</sup> SR 818.101.26
+
+## Nr. 835a 5
+
+### 2 … * 2bis Die §§ 2a, 3a, 4a, 5 und 5b gelten bis 28. Februar 2021. *
+
+### 6 Nr. 835a
+
+## Änderungstabelle - nach Paragraf
 
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 13.10.2020 | 17.10.2020 | Erstfassung | K 2020 3305 \| G 2020- |
 
-<sup>074</sup>
+074
 
 | Titel 2 | 20.10.2020 | 21.10.2020 | geändert | G 2020-075 |
 |---|---|---|---|---|
-| Titel 2 | 23.10.2020 | 24.10.2020 | geändert | G 2020-076 |
+| 23.10.2020 | 24.10.2020 | geändert | G 2020-076 |
 
-### § 2 <sup>20.10.2020</sup> <sup>21.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-075</sup> <a id="art-2-2"></a>
+### § 2 Titel 2 <a id="art-2-2"></a>
 
-### § 2a <sup>23.10.2020</sup> <sup>24.10.2020</sup> <sup>eingefügt</sup> <sup>G 2020-076</sup> <a id="art-2a-2"></a>
+| 20.10.2020 | 21.10.2020 | aufgehoben | G 2020-075 |
+|---|---|---|---|
 
-| § 2a Abs. 1 | 11.12.2020 | 12.12.2020 | geändert | G 2020-098 |
+### § 2a <a id="art-2a-2"></a>
+
+| 23.10.2020 | 24.10.2020 | eingefügt | G 2020-076 | |
 |---|---|---|---|---|
+| § 2a Abs. 1 | 11.12.2020 | 12.12.2020 | geändert | G 2020-098 |
 | § 2a Abs. 1, a. | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
 | § 2a Abs. 1, a. | 21.12.2020 | 22.12.2020 | aufgehoben | G 2021-001 |
 | § 2a Abs. 1, b. | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
@@ -170,71 +166,110 @@ Homeoffice 5
 | § 2a Abs. 3 | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
 | § 2a Abs. 3 | 21.12.2020 | 22.12.2020 | aufgehoben | G 2021-001 |
 
-### § 2b <sup>23.10.2020</sup> <sup>24.10.2020</sup> <sup>eingefügt</sup> <sup>G 2020-076</sup> <a id="art-2b-2"></a>
+### § 2b <a id="art-2b-2"></a>
 
-### § 2b <sup>29.10.2020</sup> <sup>31.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-080</sup> <a id="art-2b-3"></a>
+| 23.10.2020 | 24.10.2020 | eingefügt | G 2020-076 |
+|---|---|---|---|
 
-### § 3 <sup>29.10.2020</sup> <sup>31.10.2020</sup> <sup>Titel geändert</sup> <sup>G 2020-080</sup> <a id="art-3-2"></a>
+### § 2b <a id="art-2b-3"></a>
 
-| § 3 Abs. 1 | 20.10.2020 | 21.10.2020 | geändert | G 2020-075 |
+| 29.10.2020 | 31.10.2020 | aufgehoben | G 2020-080 |
+|---|---|---|---|
+
+### § 3 <a id="art-3-2"></a>
+
+| 29.10.2020 | 31.10.2020 | Titel geändert | G 2020-080 | |
 |---|---|---|---|---|
+| § 3 Abs. 1 | 20.10.2020 | 21.10.2020 | geändert | G 2020-075 |
 | § 3 Abs. 1 | 29.10.2020 | 31.10.2020 | geändert | G 2020-080 |
 
-### § 3a <sup>23.10.2020</sup> <sup>24.10.2020</sup> <sup>eingefügt</sup> <sup>G 2020-076</sup> <a id="art-3a-2"></a>
+### § 3a <a id="art-3a-2"></a>
 
-### § 3a <sup>29.10.2020</sup> <sup>31.10.2020</sup> <sup>Titel geändert</sup> <sup>G 2020-080</sup> <a id="art-3a-3"></a>
+| 23.10.2020 | 24.10.2020 | eingefügt | G 2020-076 |
+|---|---|---|---|
 
-| § 3a Abs. 1 | 29.10.2020 | 31.10.2020 | geändert | G 2020-080 |
+### § 3a <a id="art-3a-3"></a>
+
+| 29.10.2020 | 31.10.2020 | Titel geändert | G 2020-080 | |
 |---|---|---|---|---|
+| § 3a Abs. 1 | 29.10.2020 | 31.10.2020 | geändert | G 2020-080 |
 | § 3a Abs. 2 | 29.10.2020 | 31.10.2020 | eingefügt | G 2020-080 |
 
-### § 4 <sup>20.10.2020</sup> <sup>21.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-075</sup> <a id="art-4-2"></a>
+### § 4 <a id="art-4-2"></a>
 
-### § 4a <sup>11.12.2020</sup> <sup>12.12.2020</sup> <sup>eingefügt</sup> <sup>G 2020-098</sup> <a id="art-4a-2"></a>
+| 20.10.2020 | 21.10.2020 | aufgehoben | G 2020-075 |
+|---|---|---|---|
 
-| Titel 3 | 11.12.2020 | 12.12.2020 | geändert | G 2020-098 |
+### § 4a <a id="art-4a-2"></a>
+
+| 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
+|---|---|---|---|
+| 11.12.2020 | 12.12.2020 | geändert | G 2020-098 |
+
+### § 5 Titel 3 <a id="art-5-2"></a>
+
+| 20.10.2020 | 21.10.2020 | Titel geändert | G 2020-075 | |
 |---|---|---|---|---|
-
-### § 5 <sup>20.10.2020</sup> <sup>21.10.2020</sup> <sup>Titel geändert</sup> <sup>G 2020-075</sup> <a id="art-5-2"></a>
-
 | § 5 Abs. 1 | 20.10.2020 | 21.10.2020 | aufgehoben | G 2020-075 |
-|---|---|---|---|---|
 | § 5 Abs. 2 | 20.10.2020 | 21.10.2020 | aufgehoben | G 2020-075 |
 | § 5 Abs. 3 | 20.10.2020 | 21.10.2020 | aufgehoben | G 2020-075 |
 | § 5 Abs. 4 | 20.10.2020 | 21.10.2020 | geändert | G 2020-075 |
 
-### § 5a <sup>23.10.2020</sup> <sup>24.10.2020</sup> <sup>eingefügt</sup> <sup>G 2020-076</sup> <a id="art-5a-2"></a>
+### § 5a <a id="art-5a-2"></a>
 
-### § 5a <sup>29.10.2020</sup> <sup>31.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-080</sup> <a id="art-5a-3"></a>
+| 23.10.2020 | 24.10.2020 | eingefügt | G 2020-076 |
+|---|---|---|---|
 
-### § 5b <sup>23.10.2020</sup> <sup>24.10.2020</sup> <sup>eingefügt</sup> <sup>G 2020-076</sup> <a id="art-5b-2"></a>
+### § 5a <a id="art-5a-3"></a>
 
-### § 6 <sup>20.10.2020</sup> <sup>21.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-075</sup> <a id="art-6-2"></a>
+| 29.10.2020 | 31.10.2020 | aufgehoben | G 2020-080 |
+|---|---|---|---|
 
-### § 7 <sup>20.10.2020</sup> <sup>21.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-075</sup> <a id="art-7-2"></a>
+### § 5b <a id="art-5b-2"></a>
 
-### § 8 <sup>29.10.2020</sup> <sup>31.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-080</sup> <a id="art-8-2"></a>
+| 23.10.2020 | 24.10.2020 | eingefügt | G 2020-076 |
+|---|---|---|---|
 
-| Titel 3a | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
+### § 6 <a id="art-6-2"></a>
+
+| 20.10.2020 | 21.10.2020 | aufgehoben | G 2020-075 |
+|---|---|---|---|
+
+### § 7 <a id="art-7-2"></a>
+
+| 20.10.2020 | 21.10.2020 | aufgehoben | G 2020-075 |
+|---|---|---|---|
+
+### § 8 <a id="art-8-2"></a>
+
+| 29.10.2020 | 31.10.2020 | aufgehoben | G 2020-080 |
+|---|---|---|---|
+| 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
+
+### § 8a Titel 3a <a id="art-8a-2"></a>
+
+| 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
+|---|---|---|---|
+
+### § 8a <a id="art-8a-3"></a>
+
+| 19.01.2021 | 23.01.2021 | aufgehoben | G 2021-009 | |
 |---|---|---|---|---|
-
-### § 8a <sup>11.12.2020</sup> <sup>12.12.2020</sup> <sup>eingefügt</sup> <sup>G 2020-098</sup> <a id="art-8a-2"></a>
-
 | § 10 Abs. 1 | 11.12.2020 | 12.12.2020 | geändert | G 2020-098 |
-|---|---|---|---|---|
 | § 10 Abs. 2 | 23.10.2020 | 24.10.2020 | eingefügt | G 2020-076 |
 | § 10 Abs. 2 | 29.10.2020 | 31.10.2020 | aufgehoben | G 2020-080 |
 | § 10 Abs. 2bis | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
+| § 10 Abs. 2bis | 19.01.2021 | 23.01.2021 | geändert | G 2021-009 |
 
-7
+## Nr. 835a 7
 
-Änderungstabelle - nach Beschlussdatum
+## Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 13.10.2020 | 17.10.2020 | Erlass | Erstfassung | K 2020 3305 \| G 2020- |
 
-<sup>074</sup>
+074
 
 | 20.10.2020 | 21.10.2020 | Titel 2 | geändert | G 2020-075 |
 |---|---|---|---|---|
@@ -284,5 +319,5 @@ Homeoffice 5
 | 21.12.2020 | 22.12.2020 | § 2a Abs. 1, d. | aufgehoben | G 2021-001 |
 | 21.12.2020 | 22.12.2020 | § 2a Abs. 2 | aufgehoben | G 2021-001 |
 | 21.12.2020 | 22.12.2020 | § 2a Abs. 3 | aufgehoben | G 2021-001 |
-
-<sup>1</sup> Die Strafbarkeit richtet sich nach dem Epidemienrecht des Bundes.
+| 19.01.2021 | 23.01.2021 | § 8a | aufgehoben | G 2021-009 |
+| 19.01.2021 | 23.01.2021 | § 10 Abs. 2bis | geändert | G 2021-009 |
