@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -20,3 +20,4 @@
 | [411.2-A2](411.2-A2%20Kantonsratsbeschlussbetreffend%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Kantonsratsbeschlussbetreffend Beitritt zur Interkantonalen Vereinbarungüber die Anerkennung von Ausbildungsabschlüssen |  | 1995-01-01 | 1995-01-01 ([ZG 29/15](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/257/pdf_file)) |
 | [411.2-A3](411.2-A3%20Kantonsratsbeschluss%20betreffend%20Anpassung%20der%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Kantonsratsbeschluss betreffend Anpassung der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 2017-01-01 | 2017-01-01 ([ZG 2017/025](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2504/pdf_file)) |
 | [411.5-A1](411.5-A1%20Kantonsratsbeschlussbetreffend%20Beitritt%20zur%20Interkantonalen%20Universit%C3%A4tsvereinbarung.md) | Kantonsratsbeschlussbetreffend Beitritt zur Interkantonalen Universitätsvereinbarung |  | 1999-01-01 | 1999-01-01 ([ZG 26/22](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1253/pdf_file)) |
+| [411.6-A1](411.6-A1%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6.md) | Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen | Interkantonale Universitätsvereinbarung, IUV | 2021-02-01 | 2021-02-01 ([ZG 2021/007](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2831/pdf_file)) |
