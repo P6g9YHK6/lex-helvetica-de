@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Erlasse
 
@@ -31,7 +31,6 @@
 | [821.40.73](821.40.73%20Verordnung%20%C3%BCber%20kantonale%20Massnahmen%20zur%20Eind%C3%A4mmung%20der%20Ausbreitung%20des%20Coronavirus.md) | Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus |  | 2020-07-20 | 2021-01-19 |
 | [821.40.74](821.40.74%20Verordnung%20%C3%BCber%20die%20Massnahmen%20f%C3%BCr%20die%20Wahrung%20der%20Kapazit%C3%A4ten%20im%20Gesundheitsbereich%20im%20Rahmen%E2%80%A6%20%28VMWKG%29.md) | Verordnung über die Massnahmen für die Wahrung der Kapazitäten im Gesundheitsbereich im Rahmen der Bekämpfung des Coronavirus | VMWKG | 2020-10-29 | 2021-01-19 |
 | [821.40.75](821.40.75%20Verordnung%20zu%20den%20Konsumgutscheinen%20f%C3%BCr%20Beg%C3%BCnstigte%20von%20Verbilligungen%20der%20Krankenkassenpr%C3%A4mien%E2%80%A6.md) | Verordnung zu den Konsumgutscheinen für Begünstigte von Verbilligungen der Krankenkassenprämien des kantonalen Wiederankurbelungsplans zur Bewältigung der Coronaviruskrise |  | 2020-12-01 | 2020-12-01 |
-| [821.40.91](821.40.91%20Verordnung%20%C3%BCber%20die%20Begleitmassnahmen%20f%C3%BCr%20Einrichtungen%2C%20deren%20Schliessung%20infolge%E2%80%A6%20%28BMSV-COVID-19%29.md) | Verordnung über die Begleitmassnahmen für Einrichtungen, deren Schliessung infolge der zweiten Coronavirus-Welle angeordnet wurde | BMSV-COVID-19 | 2020-11-16 | 2021-01-13 |
 | [821.40.92](821.40.92%20Verordnung%20%C3%BCber%20die%20Begleitmassnahmen%20f%C3%BCr%20Angestellte%20der%20Einrichtungen%2C%20deren%E2%80%A6%20%28BMAV-COVID-19%29.md) | Verordnung über die Begleitmassnahmen für Angestellte der Einrichtungen, deren Schliessung infolge der zweiten Coronavirus-Welle angeordnet wurde | BMAV-COVID-19 | 2020-11-16 | 2020-12-01 |
 | [821.40.93](821.40.93%20Verordnung%20%C3%BCber%20die%20vor%C3%BCbergehende%20Anhebung%20der%20F%C3%B6rderbeitr%C3%A4ge%20f%C3%BCr%20Massnahmen%20im%20Energiebereich.md) | Verordnung über die vorübergehende Anhebung der Förderbeiträge für Massnahmen im Energiebereich |  | 2020-12-01 | 2020-12-01 |
 | [821.40.94](821.40.94%20Ausf%C3%BChrungsverordnung%20zum%20kantonalen%E2%80%A6%20%28%C2%ABBars%2C%20Discos%20und%20Restaurants%C2%BB%2C%20KWPV-Gastro-COVID-19%29.md) | Ausführungsverordnung zum kantonalen Wiederankurbelungsplan zur Bewältigung der Gesundheits- und Wirtschaftskrise infolge des Coronavirus («Bars, Discos und Restaurants») | KWPV-Gastro-COVID-19 | 2020-11-24 | 2021-01-13 |
