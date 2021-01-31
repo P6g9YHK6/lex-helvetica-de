@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -15,7 +15,6 @@
 | [701.201](701.201%20Reglement%20zur%20Festlegung%20des%20Tarifs%20der%20kantonalen%20Leistungen%20in%20Sachen%20Baulandumlegungen.md) | Reglement zur Festlegung des Tarifs der kantonalen Leistungen in Sachen Baulandumlegungen |  | 2009-01-01 | 2009-01-01 |
 | [701.6](701.6%20Gesetz%20%C3%BCber%20die%20Erhebung%20von%20Grundeigent%C3%BCmerbeitr%C3%A4gen%E2%80%A6%20%28Grundeigent%C3%BCmerbeitragsgesetz%29.md) | Gesetz über die Erhebung von Grundeigentümerbeiträgen an die Erschliessungskosten und an weitere öffentliche Werke | Grundeigentümerbeitragsgesetz | 1989-01-01 | 2019-05-01 ([VS 2019-038](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/614/pdf_file)) |
 | [702.1](702.1%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Zweitwohnungen%20%28AGZWG%29.md) | Ausführungsgesetz zum Bundesgesetz über Zweitwohnungen | AGZWG | 2021-02-01 | 2021-02-01 ([VS 2021-007](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1060/pdf_file)) |
-| [702.101](702.101%20Ausf%C3%BChrungsdekret%20zum%20Bundesgesetz%20%C3%BCber%20Zweitwohnungen.md) | Ausführungsdekret zum Bundesgesetz über Zweitwohnungen |  | 2016-01-01 | 2016-01-01 |
 | [704.1](704.1%20Gesetz%20%C3%BCber%20die%20Wege%20des%20Freizeitverkehrs%20%28GWFV%29.md) | Gesetz über die Wege des Freizeitverkehrs | GWFV | 2006-05-01 | 2012-01-01 |
 | [704.100](704.100%20Reglement%20%C3%BCber%20die%20Wege%20des%20Freizeitverkehrs%20%28RWFV%29.md) | Reglement über die Wege des Freizeitverkehrs | RWFV | 2006-05-01 | 2017-01-01 |
 | [705.1](705.1%20Baugesetz.md) | Baugesetz | BauG | 2004-07-01 | 2018-01-01 |
