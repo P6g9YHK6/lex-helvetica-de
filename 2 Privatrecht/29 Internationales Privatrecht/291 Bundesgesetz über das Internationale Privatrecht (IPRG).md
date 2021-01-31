@@ -3,8 +3,8 @@ sr: "291"
 title: "Bundesgesetz vom 18. Dezember 1987 über das Internationale Privatrecht (IPRG)"
 short: "IPRG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20210101/de"
-version_date: "2021-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20210201/de"
+version_date: "2021-02-01"
 type: "Bundesgesetz"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (IPRG)
 
-vom 18. Dezember 1987 (Stand am 1. Januar 2021)
+vom 18. Dezember 1987 (Stand am 1. Februar 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -1138,19 +1138,23 @@ Der Eigentumsvorbehalt an einer zur Ausfuhr bestimmten beweglichen Sache unterst
 
 <sup>1</sup> Die Verpfändung von Forderungen, Wertpapieren und anderen Rechten untersteht dem von den Parteien gewählten Recht. Die Rechtswahl kann Dritten nicht entgegengehalten werden.
 
-<sup>2</sup> Fehlt eine Rechtswahl, so untersteht die Verpfändung von Forderungen und Wertpapieren dem Recht am gewöhnlichen Aufenthalt des Pfandgläubigers; die Verpfändung anderer Rechte untersteht dem auf diese anwendbaren Recht.
+<sup>2</sup> Fehlt eine Rechtswahl, so untersteht die Verpfändung von Forderungen dem Recht am gewöhnlichen Aufenthalt des Pfandgläubigers. Für die Verpfändung anderer Rechte gilt dasselbe, sofern diese durch ein Wertrecht, ein Wertpapier oder einen gleichwertigen Titel vertreten werden; andernfalls untersteht ihre Verpfändung dem auf sie anwendbaren Recht.[^art_105-1]
 
 <sup>3</sup> Dem Schuldner kann nur das Recht entgegengehalten werden, dem das verpfändete Recht untersteht.
 
-##### b. Warenpapiere
+[^art_105-1]: Fassung gemäss Ziff. I 3 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 ([AS **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [BBl **2020** 233](https://fedlex.data.admin.ch/eli/fga/2020/16)).
 
-###### Art. 106 <a id="art-106"></a>
+##### b. Warenpapiere und gleichwertige Titel
 
-<sup>1</sup> Das in einem Warenpapier bezeichnete Recht bestimmt, ob das Papier die Ware vertritt. Ist im Papier kein Recht bezeichnet, so gilt das Recht des Staates, in dem der Aussteller seine Niederlassung hat.
+###### Art. 106[^art_106-1] <a id="art-106"></a>
 
-<sup>2</sup> Vertritt ein Papier die Ware, so unterstehen die dinglichen Rechte am Papier und an der Ware dem Recht, das auf das Warenpapier als bewegliche Sache anwendbar ist.
+<sup>1</sup> Das in Artikel 145*a* Absatz 1 bezeichnete Recht bestimmt, ob ein Titel Waren vertritt.
 
-<sup>3</sup> Machen verschiedene Parteien dingliche Rechte an der Ware geltend, die einen unmittelbar, die anderen aufgrund eines Warenpapiers, so entscheidet über den Vorrang das auf die Ware selbst anwendbare Recht.
+<sup>2</sup> Vertritt ein physischer Titel die Ware, so unterstehen die dinglichen Rechte am Titel und an der Ware dem Recht, das auf den Titel als bewegliche Sache anwendbar ist.
+
+<sup>3</sup> Machen verschiedene Parteien dingliche Rechte an der Ware geltend, die einen unmittelbar, die anderen aufgrund eines Titels, so entscheidet über den Vorrang das auf die Ware selbst anwendbare Recht.
+
+[^art_106-1]: Fassung gemäss Ziff. I 3 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 ([AS **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [BBl **2020** 233](https://fedlex.data.admin.ch/eli/fga/2020/16)).
 
 ##### c. Transportmittel
 
@@ -1178,11 +1182,12 @@ Die Bestimmungen anderer Gesetze über dingliche Rechte an Schiffen, Luftfahrzeu
 
 ### I. Begriff
 
-#### Art. 108*a* <a id="art-108a"></a>
+#### Art. 108*a*[^art_108a-1] <a id="art-108a"></a>
 
-Unter intermediärverwahrten Wertpapieren sind Wertpapiere zu verstehen, die bei einem Intermediär im Sinne des Haager Übereinkommens vom 5. Juli 2006[^art_108a-1] über die auf bestimmte Rechte an intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung verwahrt werden.
+Der Begriff der intermediärverwahrten Wertpapiere ist im Sinne des Haager Übereinkommens vom 5. Juli 2006[^art_108a-2] über die auf bestimmte Rechte an intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung zu verstehen.
 
-[^art_108a-1]: [SR **0.221.556.1**](https://fedlex.data.admin.ch/eli/cc/2017/185)
+[^art_108a-1]: Fassung gemäss Ziff. I 3 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 ([AS **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [BBl **2020** 233](https://fedlex.data.admin.ch/eli/fga/2020/16)).
+[^art_108a-2]: [SR **0.221.556.1**](https://fedlex.data.admin.ch/eli/cc/2017/185)
 
 ### II. Zuständigkeit
 
@@ -1607,6 +1612,16 @@ Hat der Gläubiger Ansprüche gegen mehrere Schuldner, so unterstehen die Rechts
 <sup>3</sup> Die Form der Abtretung untersteht ausschliesslich dem auf den Abtretungsvertrag anwendbaren Recht.
 
 <sup>4</sup> Fragen, die nur das Verhältnis zwischen den Parteien des Abtretungsvertrages betreffen, unterstehen dem Recht, welches auf das der Abtretung zugrundeliegende Rechtsverhältnis anwendbar ist.
+
+##### 1*a*. Übertragung mittels eines Titels
+
+###### Art. 145*a*[^art_145a-1] <a id="art-145a"></a>
+
+<sup>1</sup> Ob eine Forderung durch einen Titel in Papier- oder gleichwertiger Form vertreten und mittels dieses Titels übertragen wird, bestimmt das darin bezeichnete Recht. Ist im Titel kein Recht bezeichnet, so gilt das Recht des Staates, in dem der Aussteller seinen Sitz oder, wenn ein solcher fehlt, seinen gewöhnlichen Aufenthalt hat.
+
+<sup>2</sup> Betreffend dingliche Rechte an einem physischen Titel bleiben die Bestimmungen des siebten Kapitels vorbehalten.
+
+[^art_145a-1]: Eingefügt durch Ziff. I 3 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 ([AS **2021** 33](https://fedlex.data.admin.ch/eli/oc/2021/33); [BBl **2020** 233](https://fedlex.data.admin.ch/eli/fga/2020/16)).
 
 ##### 2. Übergang kraft Gesetzes
 
