@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [810.140](810.140%20Verordnung%20%C3%BCber%20die%20vom%20Amt%20f%C3%BCr%20Wirtschaft%20und%20Arbeit%20zu%20erhebenden%20Geb%C3%BChren%20%28Geb%C3%BChrenverordnung%20AWA%29.md) | Verordnung über die vom Amt für Wirtschaft und Arbeit zu erhebenden Gebühren | Gebührenverordnung AWA | 2003-11-01 | 2004-01-01 |
+| [810.140](810.140%20Verordnung%20%C3%BCber%20die%20vom%20Amt%20f%C3%BCr%20Wirtschaft%20und%20Arbeit%20zu%20erhebenden%20Geb%C3%BChren%20%28Geb%C3%BChrenverordnung%20AWA%29.md) | Verordnung über die vom Amt für Wirtschaft und Arbeit zu erhebenden Gebühren | Gebührenverordnung AWA | 2003-11-01 | 2021-02-01 ([BS RS-BS45-0000000385](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1017/pdf_file)) |
