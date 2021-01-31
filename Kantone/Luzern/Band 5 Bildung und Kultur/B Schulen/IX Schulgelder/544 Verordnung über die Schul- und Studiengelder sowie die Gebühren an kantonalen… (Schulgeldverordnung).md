@@ -4,7 +4,7 @@ nr: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 short: "Schulgeldverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/544"
-version_date: "2020-09-01"
+version_date: "2021-02-01"
 type: "Verordnung"
 adopted: "2015-03-03"
 in_force_since: "2006-10-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Schulgeldverordnung)
 
-vom 03.03.2015 (Stand 01.09.2020)
+vom 03.03.2015 (Stand 01.02.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -88,6 +88,8 @@ beschliesst:
   - 2. Den übrigen Studierenden der Primar- oder der Sekundarstufe wird nebst der allgemeinen Studiengebühr eine Gebühr auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
 
 <sup>3<sup>bis</sup></sup> Bei Abbruch des Studiums oder des Vorbereitungskurses bis vier Wochen nach Semesterbeginn wird maximal die Hälfte der regulären Schul- und Studiengelder erhoben.
+
+<sup>3<sup>ter</sup></sup> Die Gebühren für Angebote zur Kompensation des obligatorischen Sprachaufenthaltes betragen maximal 450 Franken pro Woche und werden von der Prorektorin oder vom Prorektor Ausbildung festgelegt.
 
 <sup>4</sup> Von den Hörerinnen und Hörern wird pro Semesterwochenstunde eine Gebühr von 150 Franken erhoben.
 
@@ -412,3 +414,4 @@ G 2015 94
 | 10.03.2020 | 01.08.2020 | § 20 Abs. 1 | geändert | G 2020-017 |
 | 07.04.2020 | 01.08.2020 | § 10 Abs. 1, a., 3.<sup>bis</sup> | eingefügt | G 2020-030 |
 | 25.08.2020 | 01.09.2020 | § 8 Abs. 2 | eingefügt | G 2020-069 |
+| 22.01.2021 | 01.02.2021 | § 2 Abs. 3<sup>ter</sup> | eingefügt | G 2021-011 |
