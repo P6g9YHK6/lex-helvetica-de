@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [BeE 153.220](BeE%20153.220%20Reglement%20f%C3%BCr%20die%20Verwalterin%20oder%20den%20Verwalter%20der%20Einwohnergemeinde%20Bettingen.md) | Reglement für die Verwalterin oder den Verwalter der Einwohnergemeinde Bettingen |  | 2011-07-01 | 2011-07-01 |
 | [BeE 153.240](BeE%20153.240%20Reglement%20%C3%BCber%20die%20Kompetenzen%20der%20Beh%C3%B6rdenmitglieder%20und%20der%20Verwaltung.md) | Reglement über die Kompetenzen der Behördenmitglieder und der Verwaltung |  | 2004-02-08 | 2004-02-08 |
 | [BeE 153.500](BeE%20153.500%20Reglement%20%C3%BCber%20die%20Mitwirkung%20von%20Jugendlichen%20%28Mitwirkungsreglement%29.md) | Reglement über die Mitwirkung von Jugendlichen | Mitwirkungsreglement | 2012-01-26 | 2018-11-01 ([BS 2018-119](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/591/pdf_file)) |
 | [BeE 153.840](BeE%20153.840%20Reglement%20betreffend%20die%20Erhebung%20von%20Verwaltungsgeb%C3%BChren%20%28Verwaltungsgeb%C3%BChrenreglement%29.md) | Reglement betreffend die Erhebung von Verwaltungsgebühren | Verwaltungsgebührenreglement | 2010-10-10 | 2020-07-01 ([BS RS-BS60-0000000014](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/878/pdf_file)) |
