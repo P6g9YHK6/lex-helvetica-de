@@ -3,7 +3,7 @@ canton: "SZ"
 nr: "Abkürzungen"
 title: "Abkürzungsverzeichnis"
 link: "https://www.lexfind.ch/fe/de/tol/32679"
-version_date: "2020-02-01"
+version_date: "2021-02-01"
 type: "Anderes"
 in_force_since: "2020-02-01"
 source_format: "pdf"
@@ -40,12 +40,13 @@ source_format: "pdf"
 | BFSV |  | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundausbildung (Berufsfachschulvereinbarung) |
 | DSG |  | Denkmalschutzgesetz |
 | DSV |  | Denkmalschutzverordnung |
+| EGzBGS |  | Einführungsgesetz zum Bundesgesetz über die Geldspiele |
 | EGzBSG |  | Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt |
 | EGzGSchG |  | Einführungsgesetz zum Gewässerschutzgesetz |
 | EGzNSG |  | Einführungsgesetz zum Nationalstrassengesetz |
 | EGzOR |  | Einführungsgesetz zum Schweizerischen Obligationenrecht |
 | EGzRLG |  | Einführungsgesetz zum Rohrleitungsgesetz |
-| EGzSchKG |  | Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs |
+| EGzSchKG |  | Einführungsgesetz zum Bundesgesetz über Schuld betreibung und Konkurs |
 | EGzStromVG |  | Einführungsgesetz zum Stromversorgungsgesetz |
 | EGzSVG |  | Einführungsgesetz zum Strassenverkehrsgesetz |
 | EGzUSG |  | Einführungsgesetz zum Umweltschutzgesetz |
@@ -72,8 +73,10 @@ source_format: "pdf"
 | GGG |  | Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken (Gastgewerbegesetz) |
 | GGStV |  | Grundstückgewinnsteuerverordnung |
 | GOG |  | Gesetz über die Organisation der Gemeinden und Bezirke (Gemeindeorganisationsgesetz) |
-| GO-KR |  | Geschäftsordnung für den Kantonsrat |
+| GOKR |  | Geschäftsordnung des Kantonsrates |
 | GöV |  | Gesetz über die Förderung des öffentlichen Verkehrs |
+| GSK |  | Gesamtschweizerisches Geldspielkonkordat |
+| GSV |  | Geldspielverordnung |
 | HSG |  | Hochschulgesetz |
 | HSMV |  | Haft-, Straf- und Massnahmenvollzugsverordnung |
 | HuG |  | Gesetz über das Halten von Hunden |
@@ -95,7 +98,7 @@ source_format: "pdf"
 | KAnwG |  | Kantonales Anwaltsgesetz |
 | KAV |  | Kantonale Ausweisverordnung |
 | KBüG |  | Bürgerrechtsgesetz |
-| KBüGV |  | Bürgerrechtsverordnung |
+| KBüV |  | Bürgerrechtsverordnung |
 | KFG |  | Kantonales Fischereigesetz |
 | KFWG |  | Kantonales Fuss- und Wanderweggesetz |
 | KGeoiG |  | Kantonales Geoinformationsgesetz |
@@ -104,7 +107,7 @@ source_format: "pdf"
 | KLMG |  | Kantonales Lebensmittelgesetz |
 | KOBG |  | Kantonales Ordnungsbussengesetz |
 | KOBV |  | Vollzugsverordnung zum kantonalen Ordnungsbussengesetz |
-| KÖREBKV |  | Verordnung über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen |
+| KÖREBKV |  | Verordnung über den Kataster der öffentlichrechtlichen Eigentumsbeschränkungen |
 | KQStV |  | Quellensteuerverordnung |
 | KRV-USA |  | Verordnung über die Rückerstattung des zusätzlichen Steuerrückbehalts der Vereinigten Staaten von Amerika |
 | KRWG |  | Kantonsratswahlgesetz |
@@ -154,13 +157,13 @@ source_format: "pdf"
 | VetV |  | Veterinärverordnung |
 | ViCLAS-Konkordat |  | Interkantonale Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten |
 | VMJV |  | Verordnung über die Mediation im Jugendstrafverfahren |
+| VOSta |  | Verordnung über die Organisation der Staatsanwaltschaft |
 | VRP |  | Verwaltungsrechtspflegegesetz |
 | VSG |  | Volksschulgesetz |
 | VSV |  | Volksschulverordnung |
 | VVAG |  | Vollzugsverordnung über die Aufgaben und die Gliederung der Departemente und der Staatskanzlei |
 | VVDBG |  | Kantonale Vollzugsverordnung zum Bundesgesetz über die direkte Bundessteuer |
 | VVStG |  | Vollzugsverordnung zum Steuergesetz |
-| VVzGSchG |  | Vollzugsverordnung zum Einführungsgesetz zum Gewässerschutzgesetz |
 | VVzKWaG |  | Vollzugsverordnung zum kantonalen Waldgesetz |
 | VVzWPEG |  | Vollzugsverordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe |
 | VVzUSG |  | Vollzugsverordnung zum Einführungsgesetz zum Umweltschutzgesetz |
