@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [577.30](577.30%20Regierungsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20das%20Forschungs-%20und%20Innovationszentrum%E2%80%A6.md) | Regierungsbeschluss über den Beitritt zur Vereinbarung über das Forschungs- und Innovationszentrum Rheintal |  | 2012-05-15 | 2012-05-15 |
 | [577.31](577.31%20Vereinbarung%20%C3%BCber%20das%20Forschungs-%20und%20Innovationszentrum%20Rheintal.md) | Vereinbarung über das Forschungs- und Innovationszentrum Rheintal |  | 2013-04-01 | 2013-04-01 |
 | [577.311](577.311%20Gesch%C3%A4ftsreglement%20%C2%ABRhySearch%C2%BB.md) | Geschäftsreglement «RhySearch» |  | 2016-03-22 | 2016-03-22 |
+| [577.4](577.4%20Kantonsratsbeschluss%20%C3%BCber%20den%20Sonderkredit%20zur%20Beteiligung%20an%20der%20Innovationspark%20AG%E2%80%A6.md) | Kantonsratsbeschluss über den Sonderkredit zur Beteiligung an der Innovationspark AG und zur Gewährung von Betriebsbeiträgen |  | 2021-02-02 | 2021-02-02 ([SG 2021-016](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2084/pdf_file)) |
