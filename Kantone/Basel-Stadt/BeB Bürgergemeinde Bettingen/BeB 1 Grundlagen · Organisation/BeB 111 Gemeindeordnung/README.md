@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [BeB 111.100](BeB%20111.100%20Gemeindeordnung%20der%20B%C3%BCrgergemeinde%20Bettingen.md) | Gemeindeordnung der Bürgergemeinde Bettingen |  | 1993-01-01 | 2015-01-01 ([BS 2015-004](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/18/pdf_file)) |
+| [BeB 111.100](BeB%20111.100%20Gemeindeordnung%20der%20B%C3%BCrgergemeinde%20Bettingen.md) | Gemeindeordnung der Bürgergemeinde Bettingen |  | 1993-01-01 | 2021-02-25 ([BS KO-BS10-0000000006](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1043/pdf_file)) |
