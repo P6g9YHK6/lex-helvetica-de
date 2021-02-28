@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
+![Erlasse: 39](https://img.shields.io/badge/Erlasse-39-A3261F)
 
 ## Erlasse
 
@@ -40,8 +40,7 @@
 | [748.217.1](748.217.1%20Bundesgesetz%20%C3%BCber%20das%20Luftfahrzeugbuch%20%28LBG%29.md) | Bundesgesetz vom 7. Oktober 1959 über das Luftfahrzeugbuch | LBG | 1961-01-01 | 2017-06-01 ([AS 2017 3097](https://fedlex.data.admin.ch/eli/oc/2017/308)) |
 | [748.217.11](748.217.11%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20das%20Luftfahrzeugbuch.md) | Vollziehungsverordnung vom 2. September 1960 zum Bundesgesetz über das Luftfahrzeugbuch |  | 1961-01-01 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [748.222.0](748.222.0%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20europaweit%20geregelten%20Ausweise%20und%20Berechtigungen%20f%C3%BCr%20Flugpersonal%20%28VEAF%29.md) | Verordnung des UVEK vom 18. Dezember 2020 über die europaweit geregelten Ausweise und Berechtigungen für Flugpersonal (VEAF) | VEAF | 2021-02-01 | 2021-02-01 ([AS 2021 23](https://fedlex.data.admin.ch/eli/oc/2021/23)) |
-| [748.222.1](748.222.1%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20nicht%20europaweit%20geregelten%20oder%20vereinheitlichten%20Ausweise%E2%80%A6.md) | Verordnung des UVEK vom 25. März 1975 über die nicht europaweit geregelten oder vereinheitlichten Ausweise des Flugpersonals |  | 1975-05-01 | 2012-05-15 ([AS 2005 2523](https://fedlex.data.admin.ch/eli/oc/2005/432)) |
-| [748.222.2](748.222.2%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20JAR-FCL-Lizenzen%20zum%20F%C3%BChren%20von%20Flugzeugen%20und%20Hubschraubern%20%28VJAR-FCL%29.md) | Verordnung des UVEK vom 14. April 1999 über die JAR-FCL-Lizenzen zum Führen von Flugzeugen und Hubschraubern (VJAR-FCL) | VJAR-FCL | 1999-05-01 | 2012-05-15 ([AS 2012 2397](https://fedlex.data.admin.ch/eli/oc/2012/291)) |
+| [748.222.1](748.222.1%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20nicht%20europaweit%20geregelten%20Ausweise%20und%20Berechtigungen%E2%80%A6%20%28VABFP%29.md) | Verordnung des UVEK vom 14. Januar 2021 über die nicht europaweit geregelten Ausweise und Berechtigungen des Flugpersonals (VABFP) | VABFP | 2021-03-01 | 2021-03-01 ([AS 2021 63](https://fedlex.data.admin.ch/eli/oc/2021/63)) |
 | [748.222.3](748.222.3%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Ausweise%20f%C3%BCr%20bestimmte%20Personalkategorien%20der%20Flugsicherungsdienste%20%28VAPF%29.md) | Verordnung des UVEK vom 2. November 2016 über die Ausweise für bestimmte Personalkategorien der Flugsicherungsdienste (VAPF) | VAPF | 2017-01-01 | 2017-01-01 ([AS 2016 4171](https://fedlex.data.admin.ch/eli/oc/2016/696)) |
 | [748.222.4](748.222.4%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Zertifizierung%20von%20nicht%20durch%20die%20Verordnung%20%28EU%29%20Nr.%E2%80%A6%20%28VJAR-FSTD%29.md) | Verordnung des UVEK vom 30. April 2003 über die Zertifizierung von nicht durch die Verordnung (EU) Nr. 1178/2011 geregelten Flugsimulatoren (VJAR-FSTD) | VJAR-FSTD | 2003-05-15 | 2012-05-15 ([AS 2012 2397](https://fedlex.data.admin.ch/eli/oc/2012/291)) |
 | [748.222.5](748.222.5%20Verordnung%20des%20UVEK%20%C3%BCber%20den%20flieger%C3%A4rztlichen%20Dienst%20der%20Zivilluftfahrt%20%28VFD%29.md) | Verordnung des UVEK vom 18. Dezember 1975 über den fliegerärztlichen Dienst der Zivilluftfahrt (VFD) | VFD | 1976-02-01 | 2012-05-15 ([AS 2012 2397](https://fedlex.data.admin.ch/eli/oc/2012/291)) |
