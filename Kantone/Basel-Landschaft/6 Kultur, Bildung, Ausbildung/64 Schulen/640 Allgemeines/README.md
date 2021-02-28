@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -11,10 +11,9 @@
 | [640](640%20Bildungsgesetz.md) | Bildungsgesetz |  | 2005-01-01 | 2021-01-01 ([BL 2020.114](https://bl.clex.ch/api/de/change_documents/file_dictionaries/725/pdf_file)) |
 | [640.111](640.111%20Lehrpl%C3%A4ne%20der%20Schulen%20des%20Kantons%20Basel-Landschaft.md) | Lehrpläne der Schulen des Kantons Basel-Landschaft |  | 2002-09-18 | 2002-09-18 |
 | [640.21](640.21%20Verordnung%20%C3%BCber%20die%20schulische%20Laufbahn%20%28Laufbahnverordnung%29.md) | Verordnung über die schulische Laufbahn | Laufbahnverordnung | 2005-08-01 | 2021-01-01 ([BL 2020.120](https://bl.clex.ch/api/de/change_documents/file_dictionaries/729/pdf_file)) |
-| [640.212](640.212%20Reglement%20%C3%BCber%20Aufnahmen%20und%20%C3%9Cbertritte%20an%20die%20Berufsmaturit%C3%A4tsschule%20%28BM%29%E2%80%A6%20%28WMS%29.md) | Reglement über Aufnahmen und Übertritte an die Berufsmaturitätsschule (BM) und an die Wirtschaftsmittelschule (WMS) |  | 2007-08-01 | 2020-03-20 |
 | [640.213](640.213%20Reglement%20%C3%BCber%20die%20Notengebung%20an%20den%20basellandschaftlichen%20Gymnasien.md) | Reglement über die Notengebung an den basellandschaftlichen Gymnasien |  | 2005-08-15 | 2014-08-01 ([BL 2014.083](https://bl.clex.ch/api/de/change_documents/file_dictionaries/87/pdf_file)) |
 | [640.214](640.214%20Reglement%20%C3%BCber%20die%20Notengebung%20an%20den%20berufsbildenden%20Schulen%20des%20Kantons%20Basel-Landschaft.md) | Reglement über die Notengebung an den berufsbildenden Schulen des Kantons Basel-Landschaft |  | 2007-08-01 | 2007-08-01 |
-| [640.22](640.22%20Reglement%20%C3%BCber%20Aufnahmen%20und%20%C3%9Cbertritte.md) | Reglement über Aufnahmen und Übertritte |  | 2005-08-15 | 2014-08-01 |
+| [640.22](640.22%20Reglement%20%C3%BCber%20Aufnahmen%20und%20%C3%9Cbertritte.md) | Reglement über Aufnahmen und Übertritte |  | 2005-08-15 | 2021-03-01 |
 | [640.221](640.221%20Reglement%20%C3%BCber%20Aufnahmen%20und%20%C3%9Cbertritte.md) | Reglement über Aufnahmen und Übertritte |  | 2014-08-01 | 2014-08-01 |
 | [640.31](640.31%20Verordnung%20%C3%BCber%20den%20Erwerb%20und%20die%20Entflechtung%20der%20Eigentumsverh%C3%A4ltnisse%20von%20Schulbauten.md) | Verordnung über den Erwerb und die Entflechtung der Eigentumsverhältnisse von Schulbauten |  | 2011-08-01 | 2011-08-01 |
 | [640.32](640.32%20Verordnung%20%C3%BCber%20die%20Miete%20von%20Schulanlagen.md) | Verordnung über die Miete von Schulanlagen |  | 2011-08-01 | 2011-08-01 |
