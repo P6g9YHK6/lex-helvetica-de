@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [17.1](17.1%20Gesetz%20%C3%BCber%20den%20Datenschutz%20%28DSchG%29.md) | Gesetz über den Datenschutz | DSchG | 1995-07-01 | 2017-01-01 ([FR 2016_125](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4713/pdf_file)) |
+| [17.1](17.1%20Gesetz%20%C3%BCber%20den%20Datenschutz%20%28DSchG%29.md) | Gesetz über den Datenschutz | DSchG | 1995-07-01 | 2021-03-01 ([FR 2020_195](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6383/pdf_file)) |
 | [17.15](17.15%20Reglement%20%C3%BCber%20die%20Sicherheit%20der%20Personendaten%20%28DSR%29.md) | Reglement über die Sicherheit der Personendaten | DSR | 2000-01-01 | 2019-07-01 ([FR 2019_043](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5497/pdf_file)) |
 | [17.3](17.3%20Gesetz%20%C3%BCber%20die%20Video%C3%BCberwachung%20%28VidG%29.md) | Gesetz über die Videoüberwachung | VidG | 2012-01-01 | 2012-01-01 ([FR 2010_149](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1147/pdf_file)) |
 | [17.31](17.31%20Verordnung%20%C3%BCber%20die%20Video%C3%BCberwachung%20%28VidV%29.md) | Verordnung über die Videoüberwachung | VidV | 2012-01-01 | 2012-01-01 ([FR 2011_072](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3155/pdf_file)) |
