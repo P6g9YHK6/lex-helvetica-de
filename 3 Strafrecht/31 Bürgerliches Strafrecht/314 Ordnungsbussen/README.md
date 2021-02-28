@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [314.1](314.1%20Ordnungsbussengesetz%20%28OBG%29.md) | Ordnungsbussengesetz vom 18. März 2016 (OBG) | OBG | 2018-01-01 | 2020-12-19 ([AS 2020 5821](https://fedlex.data.admin.ch/eli/oc/2020/980)) |
-| [314.11](314.11%20Ordnungsbussenverordnung%20%28OBV%29.md) | Ordnungsbussenverordnung vom 16. Januar 2019 (OBV) | OBV | 2020-01-01 | 2021-02-08 ([AS 2021 61](https://fedlex.data.admin.ch/eli/oc/2021/61)) |
+| [314.11](314.11%20Ordnungsbussenverordnung%20%28OBV%29.md) | Ordnungsbussenverordnung vom 16. Januar 2019 (OBV) | OBV | 2020-01-01 | 2021-03-01 ([AS 2021 110](https://fedlex.data.admin.ch/eli/oc/2021/110)) |
