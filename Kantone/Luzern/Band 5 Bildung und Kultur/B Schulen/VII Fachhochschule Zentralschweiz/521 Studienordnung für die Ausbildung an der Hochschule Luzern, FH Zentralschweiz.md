@@ -3,7 +3,7 @@ canton: "LU"
 nr: "521"
 title: "Studienordnung für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz"
 link: "https://srl.lu.ch/app/de/texts_of_law/521"
-version_date: "2020-09-01"
+version_date: "2021-03-01"
 type: "Anderes"
 adopted: "2014-06-13"
 in_force_since: "2005-10-01"
@@ -12,15 +12,15 @@ source_format: "pdf"
 
 # Nr. 521 Studienordnung für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz 
 
-## vom 13. Juni 2014* (Stand 1. September 2020)
+## vom 13. Juni 2014* (Stand 1. März 2021)
 
 Der Fachhochschulrat der Hochschule Luzern,
 
-gestützt auf die Artikel 14 Absatz 1 und 22 Unterabsatz k der Zentralschweizer Fachhochschul-Vereinbarung (FHZ-Vereinbarung) vom 15. September 2011[^vom_13_juni_2014_stand_1_september_2020-1],
+gestützt auf die Artikel 14 Absatz 1 und 22 Unterabsatz k der Zentralschweizer Fachhochschul-Vereinbarung (FHZ-Vereinbarung) vom 15. September 2011[^vom_13_juni_2014_stand_1_märz_2021-1],
 
 beschliesst:
 
-[^vom_13_juni_2014_stand_1_september_2020-1]: SRL Nr. 520
+[^vom_13_juni_2014_stand_1_märz_2021-1]: SRL Nr. 520
 
 ## I. Allgemeines
 
@@ -472,10 +472,6 @@ Aufhebung bisherigen Rechts Die Studienordnung für die Ausbildung an der Hochsc
 
 ### 19 Anhang 1
 
-### Anhang 2[^anhang_2-1]
-
-[^anhang_2-1]: Fassung gemäss Änderung vom 18. Juni 2020, in Kraft seit dem 1. September 2020 (G 2020-048).
-
 ### Anhang 2a[^anhang_2a-1]
 
 [^anhang_2a-1]: Eingefügt durch Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016 (G 2016 239). 
@@ -492,17 +488,24 @@ Aufhebung bisherigen Rechts Die Studienordnung für die Ausbildung an der Hochsc
 
 20
 
-## Voraussetzungen für die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Wirtschaft 
+Anhang 2<sup>25</sup>
 
-21
+## Voraussetzungen für die Zulassung zur Bachelor- Ausbildung an der Hochschule Luzern – Wirtschaft 
 
-i.  ein ausländisches Reifezeugnis, dessen Gleichwertigkeit mit einem der unter a–e erwähnten Abschlüsse nicht zweifelsfrei feststeht, und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf sowie eine bestandene Aufnahmeprüfung der Hochschule Luzern – Wirtschaft
+Als Zulassungsvoraussetzungen zu den Bachelor-Studiengängen gelten: a.  aa.  für den Bachelor of Science in Business Administration: eine eidgenössisch anerkannte Berufsmaturität mit Ausrichtung Wirtschaft und Dienstleistungen in Verbindung mit einer kaufmännischen Grundbildung,
+
+- bb. für den Bachelor of Science in Business Psychology: eine eidgenössisch anerkannte Berufsmaturität in Verbindung mit einer beruflichen Grundbildung,
+- cc. für den Bachelor of Science in Mobility, Data Science and Economics: eine eidgenössisch anerkannte Berufsmaturität mit Ausrichtung Technik, Architektur und Life Sciences oder Wirtschaft und Dienstleistungen in Verbindung mit einer technischen oder kaufmännischen Grundbildung, b.  eine eidgenössisch anerkannte Berufsmaturität ohne Grundbildung im jeweiligen Fachbereich und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf, c.  eine anerkannte gymnasiale Maturität und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf, d.  eine eidgenössisch anerkannte Fachmaturität und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf, e.  ein bereichsspezifisches Diplom einer anerkannten höheren Fachschule und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf, f.  eine andere gleichwertige Ausbildung auf Sekundarstufe II und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf, g.  ein ausländisches Reifezeugnis, dessen Gleichwertigkeit mit einem der unter a–e erwähnten Abschlüsse gegeben ist, und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf, h.  ein eidgenössisches Diplom oder ein eidgenössischer Fachausweis und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf sowie eine bestandene Aufnahmeprüfung der Hochschule Luzern – Wirtschaft oder i.  ein ausländisches Reifezeugnis, dessen Gleichwertigkeit mit einem der unter a–e erwähnten Abschlüsse nicht zweifelsfrei feststeht, und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf sowie eine bestandene Aufnahmeprüfung der Hochschule Luzern – Wirtschaft
+
+<sup>25</sup> <sup>Fassung gemäss Änderung vom 29. März 2020, rückwirkend in Kraft seit dem 1. März 2021</sup> (G 2021-020). 21
 
 sowie in jedem Fall
 
 j.  dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache.
 
-Das Departement regelt das Nähere zu den Aufnahmeprüfungen. 22
+Ergänzend wird für die Zulassung zur Bachelor-Ausbildung in Business Psychology das Bestehen einer psychologischen Eignungsabklärung an der Hochschule Luzern – Wirtschaft vorausgesetzt.
+
+Das Departement regelt das Nähere zu den Aufnahmeprüfungen und zur Eignungsabklärung. 22
 
 ## Voraussetzungen für die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Informatik 
 
