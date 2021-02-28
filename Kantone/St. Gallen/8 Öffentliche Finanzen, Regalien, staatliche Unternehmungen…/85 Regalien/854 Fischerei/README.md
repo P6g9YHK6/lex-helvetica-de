@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -13,7 +13,6 @@
 | [854.2](854.2%20Taxtarif%20f%C3%BCr%20die%20Fischerei.md) | Taxtarif für die Fischerei |  | 2004-01-01 | 2018-01-01 ([SG 2018-015](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1758/pdf_file)) |
 | [854.311](854.311%20Interkantonale%20Vereinbarung%20zwischen%20den%20Kantonen%20Thurgau%20und%20St.Gallen%20%C3%BCber%20die%20Fischerei%E2%80%A6.md) | Interkantonale Vereinbarung zwischen den Kantonen Thurgau und St.Gallen über die Fischerei in den Grenzgewässern |  | 1995-09-26 | 1995-09-26 |
 | [854.312](854.312%20Verordnung%20%C3%BCber%20die%20Fischerei%20im%20Bodensee-Obersee.md) | Verordnung über die Fischerei im Bodensee-Obersee |  | 2003-09-01 | 2018-01-01 ([SG 2018-016](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1772/pdf_file)) |
-| [854.332](854.332%20%C3%9Cbereinkommen%20zwischen%20den%20Kantonen%20Graub%C3%BCnden%20und%20St.Gallen%20betreffend%20Aus%C3%BCbung%20der%20Fischerei%20auf%E2%80%A6.md) | Übereinkommen zwischen den Kantonen Graubünden und St.Gallen betreffend Ausübung der Fischerei auf der Grenzstrecke im Rhein |  | 1937-01-01 | 1937-01-01 |
 | [854.350](854.350%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20%C3%9Cbereinkunft%20%C3%BCber%20die%20Fischerei%20im%20Z%C3%BCrichsee%2C%20Linthkanal%E2%80%A6.md) | Grossratsbeschluss über den Beitritt zur Übereinkunft über die Fischerei im Zürichsee, Linthkanal und Walensee |  | 1994-01-01 | 1994-01-01 |
 | [854.351](854.351%20%C3%9Cbereinkunft%20zwischen%20den%20Kantonen%20Z%C3%BCrich%2C%20Schwyz%2C%20Glarus%20und%20St.Gallen%20%C3%BCber%20die%20Fischerei%E2%80%A6.md) | Übereinkunft zwischen den Kantonen Zürich, Schwyz, Glarus und St.Gallen über die Fischerei im Zürichsee, Linthkanal und Walensee |  | 1994-01-01 | 2007-07-13 |
 | [854.351.0](854.351.0%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Regierungsbeschlusses%20%C3%BCber%20den%20Beitritt%20des%20Kantons%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt des Kantons St.Gallen zum Nachtrag zur Übereinkunft zwischen den Kantonen Zürich, Schwyz, Glarus und St.Gallen über die Fischerei im Zürichsee, Linthkanal und Walensee |  | 2008-01-01 | 2008-01-01 |
