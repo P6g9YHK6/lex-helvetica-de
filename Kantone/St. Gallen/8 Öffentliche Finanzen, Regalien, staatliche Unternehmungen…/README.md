@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 101](https://img.shields.io/badge/Erlasse-101-A3261F)
+![Erlasse: 100](https://img.shields.io/badge/Erlasse-100-A3261F)
 
 ## Bereiche
 
@@ -12,6 +12,6 @@
 | [82](82%20Geb%C3%BChren/) | Gebühren | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="82%20Geb%C3%BChren/821%20Geb%C3%BChren/">821</a> Gebühren (2)</details> |
 | [83](83%20Finanzhaushalt%20des%20Staates/) | Finanzhaushalt des Staates | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="83%20Finanzhaushalt%20des%20Staates/831%20Finanzhaushalt%20des%20Staates/">831</a> Finanzhaushalt des Staates (3)</details> |
 | [84](84%20%C3%96ffentliches%20Beschaffungswesen/) | Öffentliches Beschaffungswesen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="84%20%C3%96ffentliches%20Beschaffungswesen/841%20%C3%96ffentliches%20Beschaffungswesen/">841</a> Öffentliches Beschaffungswesen (4)</details> |
-| [85](85%20Regalien/) | Regalien | <details><summary>41 Erlasse, Inhalt anzeigen</summary>📂 <a href="85%20Regalien/851%20Salzhandel/">851</a> Salzhandel (3)<br>📂 <a href="85%20Regalien/852%20Bergbau/">852</a> Bergbau (1)<br>📂 <a href="85%20Regalien/853%20Jagd/">853</a> Jagd (19)<br>📂 <a href="85%20Regalien/854%20Fischerei/">854</a> Fischerei (18)</details> |
+| [85](85%20Regalien/) | Regalien | <details><summary>40 Erlasse, Inhalt anzeigen</summary>📂 <a href="85%20Regalien/851%20Salzhandel/">851</a> Salzhandel (3)<br>📂 <a href="85%20Regalien/852%20Bergbau/">852</a> Bergbau (1)<br>📂 <a href="85%20Regalien/853%20Jagd/">853</a> Jagd (19)<br>📂 <a href="85%20Regalien/854%20Fischerei/">854</a> Fischerei (17)</details> |
 | [86](86%20Staatliche%20Unternehmungen/) | Staatliche Unternehmungen | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="86%20Staatliche%20Unternehmungen/861%20Kantonalbank/">861</a> Kantonalbank (1)<br>📂 <a href="86%20Staatliche%20Unternehmungen/862%20St.Gallisch-Appenzellische%20Kraftwerke/">862</a> St.Gallisch-Appenzellische Kraftwerke (2)<br>📂 <a href="86%20Staatliche%20Unternehmungen/863%20Informatikunternehmungen/">863</a> Informatikunternehmungen (1)<br>📂 <a href="86%20Staatliche%20Unternehmungen/864%20Pensionskasse/">864</a> Pensionskasse (2)</details> |
 | [87](87%20Feuerschutz/) | Feuerschutz | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="87%20Feuerschutz/871%20Feuerpolizei/">871</a> Feuerpolizei (5)<br>📂 <a href="87%20Feuerschutz/872%20Feuerwehr/">872</a> Feuerwehr (1)<br>📂 <a href="87%20Feuerschutz/873%20Geb%C3%A4udeversicherung/">873</a> Gebäudeversicherung (5)</details> |
