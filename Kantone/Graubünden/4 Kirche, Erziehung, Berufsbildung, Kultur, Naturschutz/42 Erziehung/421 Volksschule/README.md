@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [421.000](421.000%20Gesetz%20f%C3%BCr%20die%20Volksschulen%20des%20Kantons%20Graub%C3%BCnden%20%28Schulgesetz%29.md) | Gesetz für die Volksschulen des Kantons Graubünden | Schulgesetz | 2006-01-01 | 2016-01-01 ([GR 2014-031](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2938/pdf_file)) |
+| [421.000](421.000%20Gesetz%20f%C3%BCr%20die%20Volksschulen%20des%20Kantons%20Graub%C3%BCnden%20%28Schulgesetz%29.md) | Gesetz für die Volksschulen des Kantons Graubünden | Schulgesetz | 2006-01-01 | 2021-03-01 ([GR 2021-005](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36809/pdf_file)) |
 | [421.010](421.010%20Verordnung%20zum%20Schulgesetz%20%28Schulverordnung%29.md) | Verordnung zum Schulgesetz | Schulverordnung | 2002-08-01 | 2018-08-01 ([GR 2018-007](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3430/pdf_file)) |
 | [421.030](421.030%20Verordnung%20%C3%BCber%20weiter%20gehende%20Tagesstrukturen%20%28Tagesstrukturverordnung%29.md) | Verordnung über weiter gehende Tagesstrukturen | Tagesstrukturverordnung | 2013-08-01 | 2019-09-01 ([GR 2019-017](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3568/pdf_file)) |
 | [421.040](421.040%20Verordnung%20%C3%BCber%20das%20Aufnahmeverfahren%20betreffend%20Talentklassen%20%28AVOT%29.md) | Verordnung über das Aufnahmeverfahren betreffend Talentklassen | AVOT | 2015-01-01 | 2016-09-01 ([GR 2016-018](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3205/pdf_file)) |
