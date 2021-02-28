@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [144.12](144.12%20Dienstordnung%20der%20Bau-%20und%20Umweltschutzdirektion.md) | Dienstordnung der Bau- und Umweltschutzdirektion |  | 2005-01-01 | 2020-04-01 ([BL 2020.017](https://bl.clex.ch/api/de/change_documents/file_dictionaries/628/pdf_file)) |
+| [144.12](144.12%20Dienstordnung%20der%20Bau-%20und%20Umweltschutzdirektion.md) | Dienstordnung der Bau- und Umweltschutzdirektion |  | 2005-01-01 | 2021-03-01 ([BL 2021.005](https://bl.clex.ch/api/de/change_documents/file_dictionaries/749/pdf_file)) |
 | [144.121](144.121%20Reglement%20%C3%BCber%20die%20Zust%C3%A4ndigkeiten%20f%C3%BCr%20Ausgabenbewilligungen%20in%20der%20Bau-%20und%20Umweltschutzdirektion.md) | Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Bau- und Umweltschutzdirektion |  | 2018-01-01 | 2018-01-01 ([BL 2018.016](https://bl.clex.ch/api/de/change_documents/file_dictionaries/443/pdf_file)) |
 | [144.211](144.211%20Pflichtenheft%20f%C3%BCr%20die%20Aufgaben%20des%20Amtes%20f%C3%BCr%20Orts-%20und%20Regionalplanung%20im%20Rahmen%20der%20Schulplanung.md) | Pflichtenheft für die Aufgaben des Amtes für Orts- und Regionalplanung im Rahmen der Schulplanung |  | 2004-08-01 | 2004-08-01 |
 | [144.221](144.221%20Weisung%20%C3%BCber%20die%20Energiesparmassnahmen%20in%20der%20kantonalen%20Verwaltung.md) | Weisung über die Energiesparmassnahmen in der kantonalen Verwaltung |  | 1978-01-01 | 1978-01-01 |
