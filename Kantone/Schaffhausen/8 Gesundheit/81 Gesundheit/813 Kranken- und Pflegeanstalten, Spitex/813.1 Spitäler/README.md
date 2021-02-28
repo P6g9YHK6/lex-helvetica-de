@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [813.100](813.100%20Spitalgesetz.md) | Spitalgesetz |  | 2006-01-01 | 2016-07-01 |
+| [813.100](813.100%20Spitalgesetz.md) | Spitalgesetz |  | 2006-01-01 | 2021-03-01 |
 | [813.101](813.101%20Verordnung%20zum%20Spitalgesetz%20%28Spitalverordnung%29.md) | Verordnung zum Spitalgesetz | Spitalverordnung | 2013-04-01 | 2018-01-01 |
 | [813.110](813.110%20Ostschweizer%20Spitalvereinbarung.md) | Ostschweizer Spitalvereinbarung |  | 2012-01-01 | 2012-01-01 |
 | [813.120](813.120%20Beschluss%20des%20Kantonsrates%20betreffend%20die%20%C3%9Cbertragung%20des%20Areals%20Kantonsspital%20an%20die%20Spit%C3%A4ler%E2%80%A6.md) | Beschluss des Kantonsrates betreffend die Übertragung des Areals Kantonsspital an die Spitäler Schaffhausen im Baurecht |  | 2016-01-01 | 2016-01-01 |
