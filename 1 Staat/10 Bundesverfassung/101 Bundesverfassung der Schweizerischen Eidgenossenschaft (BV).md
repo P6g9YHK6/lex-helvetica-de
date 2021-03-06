@@ -3,8 +3,8 @@ sr: "101"
 title: "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999"
 short: "BV"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20210101/de"
-version_date: "2021-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20210307/de"
+version_date: "2021-03-07"
 type: "Bundesbeschluss der dem obligatorschen Referendum untersteht"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Bundesverfassung der Schweizerischen Eidgenossenschaft
 
-vom 18. April 1999 (Stand am 1. Januar 2021)
+vom 18. April 1999 (Stand am 7. März 2021)
 
 **Präambel**
 
@@ -108,6 +108,17 @@ Jede Person hat Anspruch darauf, von den staatlichen Organen ohne Willkür und n
 <sup>2</sup> Jeder Mensch hat das Recht auf persönliche Freiheit, insbesondere auf körperliche und geistige Unversehrtheit und auf Bewegungsfreiheit.
 
 <sup>3</sup> Folter und jede andere Art grausamer, unmenschlicher oder erniedrigender Behandlung oder Bestrafung sind verboten.
+
+#### Art. 10*a*[^art_10a-1] Verbot der Verhüllung des eigenen Gesichts[^art_10a-2]* <a id="art-10a"></a>
+
+<sup>1</sup> Niemand darf sein Gesicht im öffentlichen Raum und an Orten verhüllen, die öffentlich zugänglich sind oder an denen grundsätzlich von jedermann beanspruchbare Dienstleistungen angeboten werden; das Verbot gilt nicht für Sakralstätten.
+
+<sup>2</sup> Niemand darf eine Person zwingen, ihr Gesicht aufgrund ihres Geschlechts zu verhüllen.
+
+<sup>3</sup> Das Gesetz sieht Ausnahmen vor. Diese umfassen ausschliesslich Gründe der Gesundheit, der Sicherheit, der klimatischen Bedingungen und des einheimischen Brauchtums.
+
+[^art_10a-1]: Angenommen in der [Volksabstimmung vom 7. März 2021](http://www.admin.ch/ch/d/pore/va/20210307/index.html), in Kraft seit 7. März 2021 (BB vom 19. Juni 2020, BRB vom 31. Mai 2021 – [AS **2021** 310](https://fedlex.data.admin.ch/eli/oc/2021/310); [BBl **2017** 6447](https://fedlex.data.admin.ch/eli/fga/2017/1844); [**2019** 2913](https://fedlex.data.admin.ch/eli/fga/2019/868); [**2020** 5507](https://fedlex.data.admin.ch/eli/fga/2020/1295); [**2021** 1185](https://fedlex.data.admin.ch/eli/fga/2021/1185)).
+[^art_10a-2]: <sup>*</sup> Mit Übergangsbestimmung.
 
 #### Art. 11 Schutz der Kinder und Jugendlichen <a id="art-11"></a>
 
@@ -1518,7 +1529,7 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 - a. von höchstens 11,5 Prozent auf dem Einkommen der natürlichen Personen;
 - b.[^art_128-2] von höchstens 8,5 Prozent auf dem Reinertrag der juristischen Personen;
-- c.[^art_128-3] …
+- c.[^art_128-3] ...
 
 <sup>2</sup> Der Bund nimmt bei der Festsetzung der Tarife auf die Belastung durch die direkten Steuern der Kantone und Gemeinden Rücksicht.
 
@@ -1676,7 +1687,7 @@ Die politischen Parteien wirken an der Meinungs- und Willensbildung des Volkes m
 <sup>2</sup> Dem Volk werden zur Abstimmung unterbreitet:
 
 - a. die Volksinitiativen auf Totalrevision der Bundesverfassung;
-- a<sup>bis</sup>.[^art_140-1] …
+- a<sup>bis</sup>.[^art_140-1] ...
 - b.[^art_140-2] die Volksinitiativen auf Teilrevision der Bundesverfassung in der Form der allgemeinen Anregung, die von der Bundesversammlung abgelehnt worden sind;
 - c. die Frage, ob eine Totalrevision der Bundesverfassung durchzuführen ist, bei Uneinigkeit der beiden Räte.
 
@@ -2257,7 +2268,7 @@ Bis zum Erlass einer Bundesgesetzgebung sind die Kantone zur gegenseitigen Anerk
 
 Die Kantone können während längstens zehn Jahren ab Inkrafttreten der Verfassung bestehende Regelungen beibehalten, welche zur Sicherung der Existenz bedeutender Teile eines bestimmten Zweigs des Gastgewerbes die Eröffnung von Betrieben vom Bedürfnis abhängig machen.
 
-#### 8.*[^8-1]* …
+#### 8.*[^8-1]* ...
 
 [^8-1]: Art. 106 hat seit dem 11. März 2012 eine neue Fassung.
 
@@ -2267,7 +2278,7 @@ Die Kantone können während längstens zehn Jahren ab Inkrafttreten der Verfass
 
 <sup>2</sup> Der Bundesfeiertag wird der Zahl der Feiertage nach Artikel 18 Absatz 2 des Arbeitsgesetzes vom 13. März 1964[^übergangsbestimmung_zu_art_110_abs_3_bun-1] nicht angerechnet.
 
-#### 10.*[^10-1]* …
+#### 10.*[^10-1]* ...
 
 [^übergangsbestimmung_zu_art_110_abs_3_bun-1]: [SR **822.11**](https://fedlex.data.admin.ch/eli/cc/1966/57_57_57)
 [^10-1]: Aufgehoben in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
@@ -2276,7 +2287,7 @@ Die Kantone können während längstens zehn Jahren ab Inkrafttreten der Verfass
 
 Versicherte, die zur Eintrittsgeneration gehören und deswegen nicht über die volle Beitragszeit verfügen, sollen je nach Höhe ihres Einkommens innert 10 bis 20 Jahren nach Inkrafttreten des Gesetzes den gesetzlich vorgeschriebenen Mindestschutz erhalten.
 
-#### 12.*[^12-1]* …
+#### 12.*[^12-1]* ...
 
 [^12-1]: Art. 126 hat seit dem 2. Dez. 2001 eine neue Fassung.
 
@@ -2293,7 +2304,7 @@ Die Befugnis zur Erhebung der direkten Bundessteuer ist bis Ende 2035 befristet.
 
 <sup>1</sup> Die Befugnis zur Erhebung der Mehrwertsteuer ist bis Ende 2035 befristet.[^14_übergangsbestimmung_zu_art_130_mehrwe-3]
 
-<sup>2</sup> Zur Sicherung der Finanzierung der Invalidenversicherung hebt der Bundesrat die Mehrwertsteuersätze vom 1. Januar 2011 bis 31. Dezember 2017 wie folgt an: …
+<sup>2</sup> Zur Sicherung der Finanzierung der Invalidenversicherung hebt der Bundesrat die Mehrwertsteuersätze vom 1. Januar 2011 bis 31. Dezember 2017 wie folgt an: ...
 
 <sup>3</sup> Der Ertrag aus der Anhebung nach Absatz 2 wird vollumfänglich dem Ausgleichsfonds der Invalidenversicherung zugewiesen.[^14_übergangsbestimmung_zu_art_130_mehrwe-4]
 
@@ -2301,7 +2312,7 @@ Die Befugnis zur Erhebung der direkten Bundessteuer ist bis Ende 2035 befristet.
 
 <sup>5</sup> Der Ertrag aus der Anhebung nach Absatz 4 wird vollumfänglich dem Fonds nach Artikel 87*a* zugewiesen.[^14_übergangsbestimmung_zu_art_130_mehrwe-7]
 
-#### 15.*[^15-1]* …
+#### 15.*[^15-1]* ...
 
 [^14_übergangsbestimmung_zu_art_130_mehrwe-3]: Angenommen in der [Volksabstimmung vom 4. März 2018](http://www.admin.ch/ch/d/pore/va/20180304/index.html), in Kraft seit 1. Jan. 2021 (BB vom 16. Juni 2017, BRB vom 13. Febr. 2019 – [AS **2019** 769](https://fedlex.data.admin.ch/eli/oc/2019/137); [BBl **2016** 6221](https://fedlex.data.admin.ch/eli/fga/2016/1193), [**2017** 4205](https://fedlex.data.admin.ch/eli/fga/2017/1059), [**2018** 2761](https://fedlex.data.admin.ch/eli/fga/2018/1088)).
 [^14_übergangsbestimmung_zu_art_130_mehrwe-4]: Angenommen in der [Volksabstimmung vom 27. Sept. 2009](http://www.admin.ch/ch/d/pore/va/20090927/index.html), in Kraft seit 1. Jan. 2011 (BB vom 13. Juni 2008 und vom 12. Juni 2009, BRB vom 7. Sept. 2010 – [AS **2010** 3821](https://fedlex.data.admin.ch/eli/oc/2010/542); [BBl **2005** 4623](https://fedlex.data.admin.ch/eli/fga/2005/721), [**2008** 5241](https://fedlex.data.admin.ch/eli/fga/2008/933), [**2009** 4371](https://fedlex.data.admin.ch/eli/fga/2009/772)[4377](https://fedlex.data.admin.ch/eli/fga/2009/774)[4379](https://fedlex.data.admin.ch/eli/fga/2009/775)[8719](https://fedlex.data.admin.ch/eli/fga/2009/1477)).
@@ -2310,7 +2321,7 @@ Die Befugnis zur Erhebung der direkten Bundessteuer ist bis Ende 2035 befristet.
 [^14_übergangsbestimmung_zu_art_130_mehrwe-7]: Angenommen in der [Volksabstimmung vom 9. Febr. 2014](http://www.admin.ch/ch/d/pore/va/20140209/index.html), in Kraft seit 1. Jan. 2016 (BB vom 20. Juni 2013, BRB vom 13. Mai 2014, BRB vom 2. Juni 2014, BRB vom 6. Juni 2014 – [AS **2015** 645](https://fedlex.data.admin.ch/eli/oc/2015/104); [BBl **2010** 6637](https://fedlex.data.admin.ch/eli/fga/2010/1168), [**2012** 1577](https://fedlex.data.admin.ch/eli/fga/2012/305), [**2013** 4725](https://fedlex.data.admin.ch/eli/fga/2013/897)[6518](https://fedlex.data.admin.ch/eli/fga/2013/1136), [**2014** 4113](https://fedlex.data.admin.ch/eli/fga/2014/970)[4117](https://fedlex.data.admin.ch/eli/fga/2014/972)).
 [^15-1]: Aufgehoben in der [Volksabstimmung vom 4. März 2018](http://www.admin.ch/ch/d/pore/va/20180304/index.html), mit Wirkung seit 1. Jan. 2021 (BB vom 16. Juni 2017, BRB vom 13. Febr. 2019 – [AS **2019** 769](https://fedlex.data.admin.ch/eli/oc/2019/137); [BBl **2016** 6221](https://fedlex.data.admin.ch/eli/fga/2016/1193), [**2017** 4205](https://fedlex.data.admin.ch/eli/fga/2017/1059), [**2018** 2761](https://fedlex.data.admin.ch/eli/fga/2018/1088)).
 
-#### 16.*[^16-1]* …
+#### 16.*[^16-1]* ...
 
 [^16-1]: Aufgehoben in der [Volksabstimmung vom 28. Nov. 2004](http://www.admin.ch/ch/d/pore/va/20041128/index.html), mit Wirkung seit 1. Jan. 2008 (BB vom 3. Okt. 2003, BRB vom 26. Jan. 2005, BRB vom 7. Nov. 2007 – [AS **2007** 5765](https://fedlex.data.admin.ch/eli/oc/2007/785); [BBl **2002** 2291](https://fedlex.data.admin.ch/eli/fga/2002/316), [**2003** 6591](https://fedlex.data.admin.ch/eli/fga/2003/1089), [**2005** 951](https://fedlex.data.admin.ch/eli/fga/2005/116)).
 
@@ -2392,9 +2403,15 @@ Bis zum Inkrafttreten der gesetzlichen Bestimmungen erlässt der Bundesrat inner
 
 <sup>2</sup> Ist die Ausführungsgesetzgebung zu Artikel 121*a* drei Jahre nach dessen Annahme durch Volk und Stände noch nicht in Kraft getreten, so erlässt der Bundesrat auf diesen Zeitpunkt hin die Ausführungsbestimmungen vorübergehend auf dem Verordnungsweg.
 
-Datum des Inkrafttretens: 1. Januar 2000[^11_übergangsbestimmung_zu_art_121a_steue-2]
+#### 12.*[^12_übergangsbestimmung_zu_art_10a_verbot-1]* Übergangsbestimmung zu Art. 10a (Verbot der Verhüllung des eigenen Gesichts)
 
-[^11_übergangsbestimmung_zu_art_121a_steue-2]: BB vom 28. Sept. 1999 ([AS **1999** 2555](https://fedlex.data.admin.ch/eli/oc/1999/403); [BBl **1999** 7922](https://fedlex.data.admin.ch/eli/fga/1999/1_7922_7145_6784))
+[^12_übergangsbestimmung_zu_art_10a_verbot-1]: Angenommen in der [Volksabstimmung vom 7. März 2021](http://www.admin.ch/ch/d/pore/va/20210307/index.html), in Kraft seit 7. März 2021 (BB vom 19. Juni 2020, BRB vom 31. Mai 2021 – [AS **2021** 310](https://fedlex.data.admin.ch/eli/oc/2021/310); [BBl **2017** 6447](https://fedlex.data.admin.ch/eli/fga/2017/1844); [**2019** 2913](https://fedlex.data.admin.ch/eli/fga/2019/868); [**2020** 5507](https://fedlex.data.admin.ch/eli/fga/2020/1295); [**2021** 1185](https://fedlex.data.admin.ch/eli/fga/2021/1185)).
+
+Die Ausführungsgesetzgebung zu Artikel 10*a* ist innert zweier Jahre nach dessen Annahme durch Volk und Stände zu erarbeiten.
+
+Datum des Inkrafttretens: 1. Januar 2000[^12_übergangsbestimmung_zu_art_10a_verbot-2]
+
+[^12_übergangsbestimmung_zu_art_10a_verbot-2]: BB vom 28. Sept. 1999 ([AS **1999** 2555](https://fedlex.data.admin.ch/eli/oc/1999/403); [BBl **1999** 7922](https://fedlex.data.admin.ch/eli/fga/1999/1_7922_7145_6784))
 
 ## Schlussbestimmungen des Bundesbeschlusses vom 18. Dezember 1998
 
@@ -2410,11 +2427,11 @@ Das Hausieren mit geistigen Getränken sowie ihr Verkauf im Umherziehen sind unt
 
 b. Art. 36<sup>quinquies</sup> Abs. 1 erster Satz, 2 zweiter–letzter Satz und 4 zweiter Satz*[^schlussbestimmungen_des_bundesbeschlusse-3]*
 
-<sup>1</sup> Der Bund erhebt für die Benützung der Nationalstrassen erster und zweiter Klasse auf in- und ausländischen Motorfahrzeugen und Anhängern bis zu einem Gesamtgewicht von je 3,5 Tonnen eine jährliche Abgabe von 40 Franken. …
+<sup>1</sup> Der Bund erhebt für die Benützung der Nationalstrassen erster und zweiter Klasse auf in- und ausländischen Motorfahrzeugen und Anhängern bis zu einem Gesamtgewicht von je 3,5 Tonnen eine jährliche Abgabe von 40 Franken. ...
 
-<sup>2</sup> … Der Bundesrat kann bestimmte Fahrzeuge von der Abgabe befreien und Sonderregelungen treffen, insbesondere für Fahrten im Grenzbereich. Dadurch dürfen im Ausland immatrikulierte Fahrzeuge nicht besser gestellt werden als schweizerische. Der Bundesrat kann für Übertretungen Bussen vorsehen. Die Kantone ziehen die Abgabe für die im Inland immatrikulierten Fahrzeuge ein und überwachen die Einhaltung der Vorschriften bei allen Fahrzeugen.
+<sup>2</sup> ... Der Bundesrat kann bestimmte Fahrzeuge von der Abgabe befreien und Sonderregelungen treffen, insbesondere für Fahrten im Grenzbereich. Dadurch dürfen im Ausland immatrikulierte Fahrzeuge nicht besser gestellt werden als schweizerische. Der Bundesrat kann für Übertretungen Bussen vorsehen. Die Kantone ziehen die Abgabe für die im Inland immatrikulierten Fahrzeuge ein und überwachen die Einhaltung der Vorschriften bei allen Fahrzeugen.
 
-<sup>4</sup> … Das Gesetz kann die Abgabe auf weitere Fahrzeugkategorien, die nicht der Schwerverkehrsabgabe unterstehen, ausdehnen.
+<sup>4</sup> ... Das Gesetz kann die Abgabe auf weitere Fahrzeugkategorien, die nicht der Schwerverkehrsabgabe unterstehen, ausdehnen.
 
 c. Art. 121<sup>bis</sup> Abs. 1, 2 und Abs. 3 erster und zweiter Satz*[^schlussbestimmungen_des_bundesbeschlusse-4]*
 
@@ -2426,7 +2443,7 @@ c. Art. 121<sup>bis</sup> Abs. 1, 2 und Abs. 3 erster und zweiter Satz*[^schluss
 
 <sup>2</sup> Das absolute Mehr wird für jede Frage getrennt ermittelt. Unbeantwortete Fragen fallen ausser Betracht.
 
-<sup>3</sup> Werden sowohl das Volksbegehren als auch der Gegenentwurf angenommen, so entscheidet das Ergebnis der dritten Frage. In Kraft tritt die Vorlage, die bei dieser Frage mehr Volks- und mehr Standesstimmen erzielt. …
+<sup>3</sup> Werden sowohl das Volksbegehren als auch der Gegenentwurf angenommen, so entscheidet das Ergebnis der dritten Frage. In Kraft tritt die Vorlage, die bei dieser Frage mehr Volks- und mehr Standesstimmen erzielt. ...
 
 III
 
@@ -3377,6 +3394,8 @@ Gesetze
 - – Inhalt 164
 - – Rechtsgleichheit 8
 - – Vollzug 182
+
+**Gesichtsverhüllung**, Verbot 10*a*
 
 **Gestaltungsfreiheit** der Kantone 46
 
@@ -4708,6 +4727,8 @@ Verhandlungen
 - – internationale 55
 - – der Räte 156, 157
 - – Verhandlungsfähigkeit der Räte 159
+
+**Verhüllung** des Gesichts 10*a*
 
 **Verkauf** gebrannter Wasser 105
 
