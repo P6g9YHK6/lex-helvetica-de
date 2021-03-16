@@ -3,7 +3,7 @@ canton: "GL"
 nr: "V D/1/2"
 title: "Vollzugsreglement zum Sachversicherungsgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-D.1.2"
-version_date: "2011-01-01"
+version_date: "2021-03-17"
 type: "Reglement"
 adopted: "2011-02-17"
 in_force_since: "1995-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Vollzugsreglement zum Sachversicherungsgesetz
 
-Vom 17.02.2011 (Stand 01.01.2011)
+Vom 17.02.2011 (Stand 17.03.2021)
 
 Der Verwaltungsrat der Glarnersach,
 
@@ -30,11 +30,13 @@ erlässt:
 
 ### Art. 2 Rechnungsführung <a id="art-2"></a>
 
-<sup>1</sup> Die Rechnungsführung erfolgt nach den anerkannten Standards und Regeln.
+<sup>1</sup> Die Rechnungsführung erfolgt nach den anerkannten Standards von Swiss GAAP FER[^art_2-1], insbesondere dem Standard Swiss GAAP FER 41 für Gebäudeversicherungen.
 
 <sup>2</sup> Für die Gebäudeversicherung im Monopol, die Versicherung im Wettbewerb, den Kulturschadenfonds sowie für die Prävention (Brandschutz) und das Feuerwehrinspektorat werden getrennte Rechnungen geführt.
 
 <sup>3</sup> Eine Quersubventionierung der Versicherung im Wettbewerb ist untersagt. Der Verwaltungsrat bestimmt die weiteren Einzelheiten, insbesondere die verursachergerechte Verlegung der nicht direkt zuweisbaren Kosten.
+
+[^art_2-1]: https://www.fer.ch/standards/
 
 ## 2. Gebäudeversicherung im Monopol
 
@@ -204,3 +206,4 @@ SBE XII
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 17.02.2011 | 01.01.2011 | Erlass | Erstfassung | SBE XII |
+| 17.03.2021 | 17.03.2021 | Art. 2 Abs. 1 | geändert | SBE 2023 05 |
