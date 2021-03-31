@@ -9,6 +9,6 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [313.1](313.1%20Vollzugsverordnung%20zur%20eidgen%C3%B6ssischen%20Gesetzgebung%20%C3%BCber%20%C3%BCbertragbare%20Krankheiten%20%28VEpG%29.md) | Vollzugsverordnung zur eidgenössischen Gesetzgebung über übertragbare Krankheiten | VEpG | 2005-12-06 | 2005-12-06 |
-| [313.2](313.2%20Vollzugsverordnung%20zur%20eidgen%C3%B6ssischen%20Covid-19-Verordnung%20internationaler%20Personenverkehr.md) | Vollzugsverordnung zur eidgenössischen Covid-19-Verordnung internationaler Personenverkehr |  | 2020-03-19 | 2021-01-18 ([SG 2021-007](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2069/pdf_file)) |
+| [313.2](313.2%20Vollzugsverordnung%20zur%20eidgen%C3%B6ssischen%20Covid-19-Verordnung%20internationaler%20Personenverkehr.md) | Vollzugsverordnung zur eidgenössischen Covid-19-Verordnung internationaler Personenverkehr |  | 2020-03-19 | 2021-04-01 ([SG 2021-030](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2087/pdf_file)) |
 | [313.5](313.5%20Vollzugsverordnung%20zur%20eidgen%C3%B6ssischen%20Verordnung%20%C3%BCber%20den%20Strahlenschutz%20%28VSs%29.md) | Vollzugsverordnung zur eidgenössischen Verordnung über den Strahlenschutz | VSs | 1996-01-15 | 1996-01-15 |
 | [313.75](313.75%20Naturb%C3%A4derverordnung.md) | Naturbäderverordnung |  | 2001-01-01 | 2011-06-21 |
