@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [648.11](648.11%20Verordnung%20%C3%BCber%20das%20Raumprogramm%20f%C3%BCr%20Sekundarschulanlagen.md) | Verordnung über das Raumprogramm für Sekundarschulanlagen |  | 1997-08-11 | 2013-07-01 |
+| [648.11](648.11%20Verordnung%20%C3%BCber%20das%20Raumprogramm%20f%C3%BCr%20Sekundarschulanlagen.md) | Verordnung über das Raumprogramm für Sekundarschulanlagen |  | 1997-08-11 | 2021-04-01 ([BL 2021.032](https://bl.clex.ch/api/de/change_documents/file_dictionaries/775/pdf_file)) |
