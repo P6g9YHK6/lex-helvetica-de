@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [437.71](437.71%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20des%20Freizeitsportes.md) | Verordnung über die Förderung des Freizeitsportes |  | 2004-01-01 | 2004-01-01 |
+| [437.71](437.71%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20des%20Freizeitsportes.md) | Verordnung über die Förderung des Freizeitsportes |  | 2004-01-01 | 2021-04-01 |
