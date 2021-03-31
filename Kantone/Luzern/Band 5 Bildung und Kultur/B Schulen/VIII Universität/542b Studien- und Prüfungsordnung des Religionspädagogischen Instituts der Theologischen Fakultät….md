@@ -3,17 +3,23 @@ canton: "LU"
 nr: "542b"
 title: "Studien- und Prüfungsordnung des Religionspädagogischen Instituts der Theologischen Fakultät der Universität Luzern"
 link: "https://www.lexfind.ch/fe/de/tol/9872"
-version_date: "2013-08-01"
+version_date: "2021-04-01"
 type: "Anderes"
 in_force_since: "2003-10-01"
 source_format: "pdf"
 ---
 
-# Nr. 542b Studien- und Prüfungsordnung des Religionspädagogischen Instituts Luzern der Fakultät I für Römisch-katholische Theologie der Universität Luzern
+# Nr. 542b Studien- und Prüfungsordnung des Religionspädagogischen Instituts der Theologischen Fakultät der Universität Luzern *
 
-## vom 29. April 2009 (Stand 1. August 2013)
+## vom 29. April 2009 (Stand 1. April 2021)
 
-2
+Der Universitätsrat der Universität Luzern,
+
+gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000[^vom_29_april_2009_stand_1_april_2021-1], auf Antrag des Senats,
+
+beschliesst:
+
+[^vom_29_april_2009_stand_1_april_2021-1]: SRL Nr. 539
 
 ## 1 Allgemeine Bestimmungen
 
@@ -21,107 +27,71 @@ source_format: "pdf"
 
 1 Ausbildungsziel
 
-<sup>1</sup> Das Religionspädagogische Institut Luzern (im folgenden Text RPI genannt) bildet Religionspädagoginnen und Religionspädagogen für den schulischen Religionsunterricht, die Gemeindekatechese und die kirchliche Jugendarbeit aus. Es vermittelt die dazu notwendigen theologischen und pädagogischen Fachkenntnisse, die sozialwissenschaftlichen Grundlagen und die didaktisch-methodischen Fähigkeiten.
+<sup>1</sup> Das Religionspädagogische Institut (im folgenden Text RPI genannt) bildet Religionspädagoginnen und Religionspädagogen für den Religionsunterricht, die Katechese und die Kirchliche Jugendarbeit aus. Es vermittelt die dazu notwendigen theologischen und pädagogischen Fachkenntnisse, die sozialwissenschaftlichen Grundlagen und die didaktisch-methodischen Fähigkeiten. *
 
-### §
+### Angebote zur religionspädagogischen Weiterbildung.
 
-2 * Studienangebote
+#### § 2 * <a id="art-2"></a>
 
-<sup>1</sup> Das Studienangebot des RPI umfasst: a. das Bachelorstudium in Religionspädagogik, welches sich an der Studien- und Prüfungsordnung BA Religionspädagogik vom 29. Juni 2011[^x-1] orientiert, b. das Diplomstudium in Religionspädagogik, c. das Zertifikatsstudium für den schulischen Religionsunterricht, d. das Zertifikatsstudium für Gemeindekatechese, e. das Zertifikatsstudium für Kirchliche Jugendarbeit, f. Angebote zur religionspädagogischen Weiterbildung.
+2
 
-[^x-1]: SRL Nr. 541h
+f.
 
-### §
+### Studienorganisation der Einführungswoche, dem Grundstudium, dem Aufbaustudium, den obligatorischen Intensivwochen und Intensivtagen.
 
-3 Studienorganisation
+#### § 3 <a id="art-3"></a>
 
-<sup>1</sup> Das Diplomstudium und die Zertifikatsstudien in Religionspädagogik bestehen aus a. dem Vorkurs, b. dem Grundstudium, c. dem Aufbaustudium, d. den obligatorischen Intensivwochen und Intensivtagen.
+<sup>1</sup> Das Diplomstudium und die Zertifikatsstudien in Religionspädagogik bestehen aus a. * b. c. d.
 
 <sup>2</sup> Das Aufbaustudium ist modular und kompetenzorientiert organisiert. Ziele und Struktur der modularisierten Ausbildung sind im Ausbildungskonzept festgehalten.
 
-<sup>3</sup> Für das Aufbaustudium ist eine parallele religionspädagogische Anstellung (Praxisstelle) erforderlich. Die Tätigkeit muss alle Kompetenzbereiche der angestrebten beruflichen Qualifikation beinhalten. Die Praxisstelle wird durch die Institutsleitung zugewiesen.
+<sup>3</sup> Für das Aufbaustudium ist eine parallele religionspädagogische Anstellung (Praxisstelle) erforderlich. Die Tätigkeit muss alle Kompetenzbereiche der angestrebten beruflichen Qualifikation beinhalten. Die Praxisstelle wird durch die Studienleitung zugewiesen. *
 
 <sup>4</sup> Im Aufbaustudium gewährt das RPI Praxisbegleitung und Ausbildungssupervision.
 
-### 3
+### Studiendauer
 
 #### § 4 <a id="art-4"></a>
 
-### Verliehene Abschlüsse
+<sup>1</sup> Für das Diplomstudium in Religionspädagogik beträgt die Normalstudiendauer vier Jahre.
+
+<sup>2</sup> Für die Zertifikatsstudien beträgt die Normalstudiendauer vier Jahre.
+
+<sup>3</sup> Abweichungen von der Normalstudiendauer sind möglich.
+
+<sup>4</sup> Das Diplom- bzw. Zertifikatsstudium in Religionspädagogik kann jeweils im Herbstsemester begonnen werden. *
+
+### Verliehene Abschlüsse Diplom-Religionspädagogin bzw. Diplom-Religionspädagoge, Zertifikat Religionsunterricht, Zertifikat Katechese, Zertifikat Kirchliche Jugendarbeit.
 
 #### § 5 <a id="art-5"></a>
 
-<sup>1</sup> Das RPI verleiht die Abschlüsse a. Diplom-Religionspädagogin bzw. Diplom-Religionspädagoge, b. Zertifikat Schulischer Religionsunterricht, c. Zertifikat Gemeindekatechese, d. Zertifikat Kirchliche Jugendarbeit.
+<sup>1</sup> Das RPI verleiht die Abschlüsse a. b. * c. * d.
 
-### Mobilitäts- und Gaststudien
+### 3
 
 #### § 6 <a id="art-6"></a>
 
-<sup>1</sup> Mobilitäts- und Gaststudierenden steht das Lehrangebot des RPI offen. Ausgeschlossen davon sind praktische Studien, Praxisreflexion und Supervision.
+## 2 … *
 
-<sup>2</sup> Im Übrigen gelten die Bestimmungen der Fakultät I für Römisch-katholische Theologie der Universität Luzern (Studien- und Prüfungsordnung vom 4. Dezember 2002[^art_6-1], §§ 20 und 32).
+### § 7 * … <a id="art-7"></a>
 
-[^art_6-1]: SRL Nr. 541a
+### § 8 * … <a id="art-8"></a>
 
-## 2 Organe
+### § 9 * … <a id="art-9"></a>
 
-### Institutsleitung
+### § 10 * … <a id="art-10"></a>
 
-#### § 7 <a id="art-7"></a>
+### § 11 * … <a id="art-11"></a>
 
-<sup>1</sup> Die Leitung des RPI wird in der Regel durch die Professorin bzw. den Professor für Religionspädagogik der Fakultät I für Römisch-katholische Theologie der Universität Luzern wahrgenommen.
+### § 12 * … <a id="art-12"></a>
 
-<sup>2</sup> Die Leiterin bzw. der Leiter des RPI a. ist für den Studienbetrieb verantwortlich, b. entscheidet auf Antrag der Studienleitung über die Aufnahmen ans RPI.
-
-### Studienleitung
-
-#### § 8 <a id="art-8"></a>
-
-<sup>1</sup> Die Studienleiterin bzw. der Studienleiter a. ist für die Organisation des Studienbetriebs verantwortlich, b. unterbreitet der Leiterin bzw. dem Leiter des RPI die Anträge für die Aufnahmen zum Studium, c. entscheidet im Regelungsbereich der vorliegenden Studienordnung und des Ausbildungskonzepts über Anträge der Studierenden.
-
-<sup>2</sup> Sie oder er vertritt die Institutsleiterin oder den Institutsleiter des RPI.
-
-#### § 9 <a id="art-9"></a>
-
-4
-
-b. * … c. behandelt Geschäfte auf Antrag ihrer Mitglieder.
-
-#### §
-
-10 Dozierendenkonferenz
-
-<sup>1</sup> Die Dozierendenkonferenz besteht aus der Institutsleitung, der Studienleitung, den Dozentinnen und Dozenten und den Lehrbeauftragten des Instituts.
-
-<sup>2</sup> Die Dozierendenkonferenz a. nimmt die von den Dozierenden vorgelegten Semesternoten zur Kenntnis. b. entscheidet über die Aufnahme ins Aufbaustudium, c. entscheidet bei Problemfällen gemäss § 22 über Weiterführung oder Abbruch des Studiums, d. * … e. * … f. legt aufgrund der Einzelnoten die Diplomnote fest.
-
-<sup>3</sup> Das rechtliche Gehör wird bei den in Absatz 2b und 2c beschriebenen Fällen den betroffenen Studierenden gewährleistet.
-
-#### §
-
-11 Dozierende und Lehrbeauftragte
-
-<sup>1</sup> Die Dozierenden und Lehrbeauftragten beurteilen die Studienleistungen, die im Rahmen ihres Lehrangebotes erbracht werden.
-
-#### §
-
-12 Praxisbetreuerinnen und Praxisbetreuer
-
-<sup>1</sup> Praxisbetreuerinnen und Praxisbetreuer beurteilen die Praxisleistung der Studierenden.
-
-#### §
-
-13 Beisitzerinnen und Beisitzer
-
-<sup>1</sup> Benotete mündliche Prüfungen finden im Beisein einer Beisitzerin oder eines Beisitzers statt.
+### § 13 * … <a id="art-13"></a>
 
 ## 3 Zulassungs- und Studienvoraussetzungen
 
-### 5
+### § 14 <a id="art-14"></a>
 
-#### § 14 <a id="art-14"></a>
-
-<sup>2</sup> Voraussetzungen für die Zulassung zum Aufbaustudium sind: a. ein abgeschlossenes Grundstudium am RPI Luzern oder b. äquivalente Leistungen an anderen Institutionen, c. genügende Selbst- und Sozialkompetenz sowie die berufliche Eignung.
+4
 
 ## 4 Leistungsnachweise und Prüfungen
 
@@ -135,55 +105,65 @@ b. * … c. behandelt Geschäfte auf Antrag ihrer Mitglieder.
 
 <sup>3</sup> Für die Vergabe von ECTS-Punkten gelten die Bemessungen des Ausbildungskonzeptes. *
 
-### § 16 <a id="art-16"></a>
+### §
 
-6
+16 Bewertungen
 
-### Verzicht auf Prüfungsantritt und Prüfungsabbruch
+<sup>1</sup> Benotete Leistungen werden in Noten von 6 bis 1 in ganzen, halben oder Viertel-Noten bewertet:
+
+Note <sup>Bewertung</sup> 6 sehr gut 5 gut 4 genügend 3 ungenügend 2 schwach 1 sehr schwach
+
+<sup>2</sup> Unbenotete Leistungen werden mit den Prädikaten «erfüllt» oder «nicht erfüllt» bewertet.
+
+<sup>3</sup> Leistungen in der Praxis werden in den einzelnen Bereichen gemäss der Beherrschung der Kompetenzen mit den folgenden Prädikaten beurteilt: a. Anforderung auf hohem Niveau erfüllt, b. Anforderung auf mittlerem Niveau erfüllt, c. Grundanforderung erfüllt, d. Grundanforderung nicht erfüllt.
+
+<sup>4</sup> Für die Anerkennung einer Praxisleistung ist mindestens das Prädikat «Grundanforderung erfüllt» erforderlich.
+
+### 5
 
 #### § 17 <a id="art-17"></a>
 
-<sup>1</sup> Tritt die Kandidatin oder der Kandidat die Prüfung nicht an oder bricht er oder sie die Prüfung ohne nachgewiesenen triftigen Grund ab, gilt die Prüfung als nicht bestanden.
+#### §
 
-### Unkorrektheiten bei Prüfungen und schriftlichen Arbeiten andere als die zugelassenen Hilfsmittel zu verwenden, mit anderen Personen Informationen auszutauschen, die Ruhe im Raum zu stören.
+18 Unkorrektheiten bei Prüfungen und schriftlichen Arbeiten
 
-#### § 18 <a id="art-18"></a>
-
-<sup>1</sup> Es ist unzulässig, während einer Prüfung a. b. c.
+<sup>1</sup> Es ist unzulässig, während einer Prüfung a. andere als die zugelassenen Hilfsmittel zu verwenden, b. mit anderen Personen Informationen auszutauschen, c. die Ruhe im Raum zu stören.
 
 <sup>2</sup> Unkorrektheiten haben das Nichtbestehen der betreffenden Prüfung zur Folge.
 
 <sup>3</sup> Wird eine schriftliche Arbeit nicht in allen Teilen selbständig von der oder dem Studierenden verfasst, wird sie endgültig abgelehnt. Wird die Täuschung erst nach der Beendigung des Studiums entdeckt, wird das Diplom des Instituts entzogen.
 
-### Bestehen, Nichtbestehen, Wiederholen von Prüfungen und schriftlichen Arbeiten
+#### §
 
-#### § 19 <a id="art-19"></a>
+19 Bestehen, Nichtbestehen, Wiederholen von Leistungsnachweisen, Prüfungen und schriftlichen Arbeiten *
 
 <sup>1</sup> Zum Bestehen einer benoteten Prüfung oder einer schriftlichen Arbeit muss mindestens die Note 4 erreicht werden.
 
-<sup>2</sup> Bei Nichtbestehen kann eine Prüfung oder schriftliche Arbeit einmal wiederholt werden. Bei erneutem Nichtbestehen ist die Prüfung oder die schriftliche Arbeit endgültig nicht bestanden.
+<sup>2</sup> Bei Nichtbestehen kann jede einzelne Prüfung, jeder Leistungsnachweis bzw. jede schriftliche Arbeit einmal wiederholt werden. Bei erneutem Nichtbestehen ist die Prüfung oder die schriftliche Arbeit endgültig nicht bestanden. *
 
-<sup>3</sup> Bei endgültigem Nichtbestehen einer Prüfung oder einer schriftlichen Arbeit kann das entsprechende Fach oder Modul einmal wiederholt werden. Die Prüfung oder die schriftliche Arbeit kann bei erneutem Misserfolg nicht mehr wiederholt werden.
+<sup>3</sup> Bei endgültigem Nichtbestehen einer Prüfung oder einer schriftlichen Arbeit kann das entsprechende Fach oder Modul einmal wiederholt werden. *
 
-### Beurteilung des Lern-, Arbeits- und Sozialverhaltens
+#### §
 
-#### § 20 <a id="art-20"></a>
+20 Beurteilung der Überfachlichen Kompetenzen *
 
-<sup>1</sup> Verschlechtert sich während des Semesters das Lern-, das Arbeits- oder das Sozialverhalten erheblich, sind die Dozierenden verpflichtet, den betreffenden Studierenden entsprechende Rückmeldungen zu geben.
+<sup>1</sup> Verschlechtert sich während des Semesters eine Studentin bzw. ein Student im Bereich der Überfachlichen Kompetenzen erheblich, sind die Dozierenden verpflichtet, den betreffenden Studierenden entsprechende Rückmeldungen zu geben. *
 
-<sup>2</sup> Die Dozierendenkonferenz beurteilt das Lern-, das Arbeits- und das Sozialverhalten der Studierenden. Hat sie Bedenken bezüglich der Eignung für den künftigen Beruf, ist dies den betreffenden Studierenden rechtzeitig mitzuteilen.
+<sup>2</sup> Die Dozierendenkonferenz beurteilt die Überfachlichen Kompetenzen der Studierenden. Hat sie Bedenken bezüglich der Eignung für den künftigen Beruf, ist dies den betreffenden Studierenden rechtzeitig mitzuteilen. *
 
-### 7
+#### §
 
-#### § 21 <a id="art-21"></a>
+21 Leistungsausweise
+
+<sup>1</sup> Am Ende jedes Semesters werden die Studierenden schriftlich über ihre Leistungen informiert.
 
 ## 5 Ausschluss vom weiteren Studium
 
-### §
+### § 22 <a id="art-22"></a>
 
-22 Gründe für den Ausschluss vom weiteren Studium
+6
 
-<sup>1</sup> Von der Weiterführung des Studiums wird ausgeschlossen: a. wer das Grundstudium nicht bestanden hat, b. wer im Lern-, im Arbeits- oder im Sozialverhalten als ungenügend und nicht genügend entwicklungsfähig beurteilt wird, c. wessen berufspraktische Eignung aufgrund der Praxisberichte als ungenügend eingestuft wird.
+b. * wer im Bereich der Überfachlichen Kompetenzen als ungenügend und nicht genügend entwicklungsfähig beurteilt wird, c. wessen berufspraktische Eignung aufgrund der Praxisberichte als ungenügend eingestuft wird.
 
 ## 6 Diplomierung
 
@@ -201,23 +181,23 @@ b. * … c. behandelt Geschäfte auf Antrag ihrer Mitglieder.
 
 <sup>5</sup> Eine nicht bestandene Diplomprüfung kann einmal wiederholt werden. Wenn nur die Einzelprüfung ungenügend war, muss nur diese wiederholt werden. Für die Wiederholung kann die Form angepasst werden. Wird auch die wiederholte Prüfung nicht bestanden, kann die ganze Diplomprüfung frühestens nach einem Jahr, spätestens aber fünf Jahre nach Abschluss des Grundstudiums ein letztes Mal wiederholt werden.
 
-### § 24 <a id="art-24"></a>
-
-8
-
 ### §
 
-25 Diplomierung
+24 Diplomnote
 
-<sup>1</sup> Voraussetzung für die Diplomierung ist, dass im Aufbaustudium mindestens zu zwei Kompetenzbereichen sämtliche Module und schriftlichen Arbeiten abgeschlossen sind.
+<sup>1</sup> Die Diplomnote ergibt sich aus dem Durchschnitt a. der drei Noten des Grundstudiums in den Fächern Dogmatik, Ethik und Altes oder Neues Testament, b. der Note der Seminararbeit im Fach Altes oder Neues Testament des Grundstudiums, c. der Durchschnittsnote der anderen Benotungen des Grundstudiums, d. * der Noten der zwei umfangreichen schriftlichen Arbeiten des Aufbaustudiums und e. * der doppelt gezählten Note der Diplomprüfung.
 
-<sup>2</sup> Die Dozierendenkonferenz entscheidet über die Diplomierung aufgrund a. der benoteten Fächer und Arbeiten des Grundstudiums und des Aufbaustudiums, b. der Praxisbeurteilungen aus den gewählten Kompetenzbereichen (Schulischer Religionsunterricht, Gemeindekatechese, Kirchliche Jugendarbeit), c. * der Diplomprüfung.
+### 7
 
-### §
+#### § 25 <a id="art-25"></a>
+
+b. * der Praxisbeurteilungen aus den gewählten Kompetenzbereichen (Religionsunterricht, Katechese, Kirchliche Jugendarbeit), c. * der Diplomprüfung.
+
+#### §
 
 26 Diplomzeugnis
 
-<sup>1</sup> Das Diplomzeugnis bestätigt die Diplomierung. Es wird von der Dekanin oder dem Dekan der Fakultät I sowie von der Leiterin oder dem Leiter des Instituts mitunterzeichnet.
+<sup>1</sup> Das Diplomzeugnis bestätigt die Diplomierung. Es wird von der Dekanin oder dem Dekan der Theologischen Fakultät sowie von der Leiterin oder dem Leiter des Instituts mitunterzeichnet. *
 
 <sup>2</sup> Das Diplomzeugnis enthält a. die Bezeichnung des Studienganges, b. den Ausweis über die erworbenen Kompetenzen in den gewählten Kompetenzbereichen, c. die Diplomnote nach § 24, d. die Praxisbeurteilung nach § 16.
 
@@ -227,21 +207,21 @@ b. * … c. behandelt Geschäfte auf Antrag ihrer Mitglieder.
 
 ## 7 Zertifizierte Ausbildungsgänge
 
-### 9
+### §
 
-#### § 27 <a id="art-27"></a>
+27 Voraussetzungen zum Erwerb von Zertifikaten
 
-#### §
+<sup>1</sup> Für den Erwerb eines Zertifikats gelten die Aufnahmebedingungen gemäss § 14 der vorliegenden Studien- und Prüfungsordnung.
 
-28 Zertifikat und Zeugnis
+<sup>2</sup> Wer ein Zertifikat erwerben will, belegt die Fächer des Grundstudiums und die Module des Aufbaustudiums, die für den betreffenden Kompetenzbereich gemäss dem Ausbildungskonzept erforderlich sind.
 
-<sup>1</sup> Zertifikate werden erteilt, wenn die Grundanforderungen erfüllt sind. Sie enthalten keine Noten.
+<sup>3</sup> Entsprechend dem angestrebten Kompetenzbereich ist eine das Studium begleitende Praxis zu absolvieren.
 
-<sup>2</sup> Die erbrachten Leistungen werden im Supplement aufgeführt.
+### § 28 <a id="art-28"></a>
 
-<sup>3</sup> Zertifikate werden vom Institut ausgestellt und von dessen Leiterin oder Leiter unterzeichnet.
+8
 
-#### §
+### §
 
 29 Anerkennung der Zertifikate für das Diplomstudium
 
@@ -253,55 +233,108 @@ b. * … c. behandelt Geschäfte auf Antrag ihrer Mitglieder.
 
 30 Gebühren
 
-<sup>1</sup> Das Schulgeld und die Abschlussgebühren richten sich nach der Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern (Schulgeldverordnung[^x-2]).
+<sup>1</sup> Das Schulgeld und die Abschlussgebühren richten sich nach der Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern (Schulgeldverordnung[^x-1]).
 
-[^x-2]: SRL Nr. 544
+[^x-1]: SRL Nr. 544
 
 ### §
 
 31 Rechtsmittel
 
-<sup>1</sup> Gegen Entscheide im Zusammenhang mit dieser Studien- und Prüfungsordnung kann nach den Bestimmungen des Universitätsgesetzes[^x-3] und des Gesetzes über die Verwaltungsrechtspflege[^x-4] beim zuständigen Departement Verwaltungsbeschwerde geführt werden.
+<sup>1</sup> Gegen Entscheide im Zusammenhang mit dieser Studien- und Prüfungsordnung kann nach den Bestimmungen des Universitätsgesetzes[^x-2] und des Gesetzes über die Verwaltungsrechtspflege[^x-3] beim zuständigen Departement Verwaltungsbeschwerde geführt werden.
 
 <sup>2</sup> Beschwerden sind schriftlich einzureichen. Sie müssen einen bestimmten Antrag und dessen Begründung enthalten. Die Beschwerdefrist beträgt 30 Tage.
 
-[^x-3]: SRL Nr. 539
-[^x-4]: SRL Nr. 40
-
-### § 32 <a id="art-32"></a>
-
-10
+[^x-2]: SRL Nr. 539
+[^x-3]: SRL Nr. 40
 
 ### §
 
-33 Inkrafttreten
+32 Aufhebung eines Erlasses
 
-<sup>1</sup> Die Studien- und Prüfungsordnung tritt am 1. September 2009 in Kraft. Sie ist zu veröffentlichen. 11
+<sup>1</sup> Die Studien- und Prüfungsordnung des Religionspädagogischen Instituts Luzern der Fakultät I für Römisch-katholische Theologie der Universität Luzern vom 3. Dezember 2003[^x-4] wird aufgehoben.
+
+[^x-4]: G 2004 1 (SRL Nr. 542b)
+
+### § 33 <a id="art-33"></a>
+
+9
 
 Änderungstabelle - nach Paragraf
 
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 29.04.2009 | 01.09.2009 | Erstfassung | G 2009 220 |
+| Erlasstitel | 24.03.2021 | 01.04.2021 | geändert | G 2021-026 |
+| § 1 Abs. 1 | 24.03.2021 | 01.04.2021 | geändert | G 2021-026 |
 
 ### § 2 <sup>26.06.2013</sup> <sup>01.08.2013</sup> <sup>geändert</sup> <sup>G 2013 334 und G 2014</sup> <a id="art-2"></a>
 
 <sup>268</sup>
 
+| § 2 Abs. 1, c. | 24.03.2021 | 01.04.2021 | geändert | G 2021-026 |
+|---|---|---|---|---|
+| § 2 Abs. 1, d. | 24.03.2021 | 01.04.2021 | geändert | G 2021-026 |
+| § 3 Abs. 1, a. | 24.03.2021 | 01.04.2021 | geändert | G 2021-026 |
+| § 3 Abs. 3 | 24.03.2021 | 01.04.2021 | geändert | G 2021-026 |
+| § 4 Abs. 4 | 24.03.2021 | 01.04.2021 | eingefügt | G 2021-026 |
+| § 5 Abs. 1, b. | 24.03.2021 | 01.04.2021 | geändert | G 2021-026 |
+| § 5 Abs. 1, c. | 24.03.2021 | 01.04.2021 | geändert | G 2021-026 |
+| § 6 Abs. 2 | 24.03.2021 | 01.04.2021 | geändert | G 2021-026 |
+| Titel 2 | 24.03.2021 | 01.04.2021 | aufgehoben | G 2021-026 |
+
+### § 7 <sup>24.03.2021</sup> <sup>01.04.2021</sup> <sup>aufgehoben</sup> <sup>G 2021-026</sup> <a id="art-7"></a>
+
+### § 8 <sup>24.03.2021</sup> <sup>01.04.2021</sup> <sup>aufgehoben</sup> <sup>G 2021-026</sup> <a id="art-8"></a>
+
+### § 9 <sup>24.03.2021</sup> <sup>01.04.2021</sup> <sup>aufgehoben</sup> <sup>G 2021-026</sup> <a id="art-9"></a>
+
 | § 9 Abs. 1, b. | 26.06.2013 | 01.08.2013 | aufgehoben | G 2013 334 |
 |---|---|---|---|---|
+
+### § 10 <sup>24.03.2021</sup> <sup>01.04.2021</sup> <sup>aufgehoben</sup> <sup>G 2021-026</sup> <a id="art-10"></a>
+
 | § 10 Abs. 2, d. | 26.06.2013 | 01.08.2013 | aufgehoben | G 2013 334 |
+|---|---|---|---|---|
 | § 10 Abs. 2, e. | 26.06.2013 | 01.08.2013 | aufgehoben | G 2013 334 |
+
+### § 11 <sup>24.03.2021</sup> <sup>01.04.2021</sup> <sup>aufgehoben</sup> <sup>G 2021-026</sup> <a id="art-11"></a>
+
+### § 12 <sup>24.03.2021</sup> <sup>01.04.2021</sup> <sup>aufgehoben</sup> <sup>G 2021-026</sup> <a id="art-12"></a>
+
+### § 13 <sup>24.03.2021</sup> <sup>01.04.2021</sup> <sup>aufgehoben</sup> <sup>G 2021-026</sup> <a id="art-13"></a>
+
+| § 14 Abs. 1, b. | 24.03.2021 | 01.04.2021 | geändert | G 2021-026 |
+|---|---|---|---|---|
+| § 14 Abs. 1, c. | 24.03.2021 | 01.04.2021 | geändert | G 2021-026 |
+| § 14 Abs. 2, a. | 24.03.2021 | 01.04.2021 | geändert | G 2021-026 |
+| § 14 Abs. 2, b. | 24.03.2021 | 01.04.2021 | geändert | G 2021-026 |
+| § 14 Abs. 2, c. | 24.03.2021 | 01.04.2021 | geändert | G 2021-026 |
 | § 15 Abs. 3 | 26.06.2013 | 01.08.2013 | geändert | G 2013 334 |
+
+### § 19 <sup>24.03.2021</sup> <sup>01.04.2021</sup> <sup>Titel geändert</sup> <sup>G 2021-026</sup> <a id="art-19"></a>
+
+| § 19 Abs. 2 | 24.03.2021 | 01.04.2021 | geändert | G 2021-026 |
+|---|---|---|---|---|
+| § 19 Abs. 3 | 24.03.2021 | 01.04.2021 | geändert | G 2021-026 |
+
+### § 20 <sup>24.03.2021</sup> <sup>01.04.2021</sup> <sup>Titel geändert</sup> <sup>G 2021-026</sup> <a id="art-20"></a>
+
+| § 20 Abs. 1 | 24.03.2021 | 01.04.2021 | geändert | G 2021-026 |
+|---|---|---|---|---|
+| § 20 Abs. 2 | 24.03.2021 | 01.04.2021 | geändert | G 2021-026 |
+| § 22 Abs. 1, b. | 24.03.2021 | 01.04.2021 | geändert | G 2021-026 |
 
 ### § 23 <sup>26.06.2013</sup> <sup>01.08.2013</sup> <sup>geändert</sup> <sup>G 2013 334</sup> <a id="art-23"></a>
 
 | § 24 Abs. 1, d. | 26.06.2013 | 01.08.2013 | geändert | G 2013 334 |
 |---|---|---|---|---|
 | § 24 Abs. 1, e. | 26.06.2013 | 01.08.2013 | geändert | G 2013 334 |
+| § 25 Abs. 2, b. | 24.03.2021 | 01.04.2021 | geändert | G 2021-026 |
 | § 25 Abs. 2, c. | 26.06.2013 | 01.08.2013 | geändert | G 2013 334 |
+| § 26 Abs. 1 | 24.03.2021 | 01.04.2021 | geändert | G 2021-026 |
 
-12
+10
 
 Änderungstabelle - nach Beschlussdatum
 
@@ -321,3 +354,35 @@ b. * … c. behandelt Geschäfte auf Antrag ihrer Mitglieder.
 | 26.06.2013 | 01.08.2013 | § 24 Abs. 1, d. | geändert | G 2013 334 |
 | 26.06.2013 | 01.08.2013 | § 24 Abs. 1, e. | geändert | G 2013 334 |
 | 26.06.2013 | 01.08.2013 | § 25 Abs. 2, c. | geändert | G 2013 334 |
+| 24.03.2021 | 01.04.2021 | Erlasstitel | geändert | G 2021-026 |
+| 24.03.2021 | 01.04.2021 | § 1 Abs. 1 | geändert | G 2021-026 |
+| 24.03.2021 | 01.04.2021 | § 2 Abs. 1, c. | geändert | G 2021-026 |
+| 24.03.2021 | 01.04.2021 | § 2 Abs. 1, d. | geändert | G 2021-026 |
+| 24.03.2021 | 01.04.2021 | § 3 Abs. 1, a. | geändert | G 2021-026 |
+| 24.03.2021 | 01.04.2021 | § 3 Abs. 3 | geändert | G 2021-026 |
+| 24.03.2021 | 01.04.2021 | § 4 Abs. 4 | eingefügt | G 2021-026 |
+| 24.03.2021 | 01.04.2021 | § 5 Abs. 1, b. | geändert | G 2021-026 |
+| 24.03.2021 | 01.04.2021 | § 5 Abs. 1, c. | geändert | G 2021-026 |
+| 24.03.2021 | 01.04.2021 | § 6 Abs. 2 | geändert | G 2021-026 |
+| 24.03.2021 | 01.04.2021 | Titel 2 | aufgehoben | G 2021-026 |
+| 24.03.2021 | 01.04.2021 | § 7 | aufgehoben | G 2021-026 |
+| 24.03.2021 | 01.04.2021 | § 8 | aufgehoben | G 2021-026 |
+| 24.03.2021 | 01.04.2021 | § 9 | aufgehoben | G 2021-026 |
+| 24.03.2021 | 01.04.2021 | § 10 | aufgehoben | G 2021-026 |
+| 24.03.2021 | 01.04.2021 | § 11 | aufgehoben | G 2021-026 |
+| 24.03.2021 | 01.04.2021 | § 12 | aufgehoben | G 2021-026 |
+| 24.03.2021 | 01.04.2021 | § 13 | aufgehoben | G 2021-026 |
+| 24.03.2021 | 01.04.2021 | § 14 Abs. 1, b. | geändert | G 2021-026 |
+| 24.03.2021 | 01.04.2021 | § 14 Abs. 1, c. | geändert | G 2021-026 |
+| 24.03.2021 | 01.04.2021 | § 14 Abs. 2, a. | geändert | G 2021-026 |
+| 24.03.2021 | 01.04.2021 | § 14 Abs. 2, b. | geändert | G 2021-026 |
+| 24.03.2021 | 01.04.2021 | § 14 Abs. 2, c. | geändert | G 2021-026 |
+| 24.03.2021 | 01.04.2021 | § 19 | Titel geändert | G 2021-026 |
+| 24.03.2021 | 01.04.2021 | § 19 Abs. 2 | geändert | G 2021-026 |
+| 24.03.2021 | 01.04.2021 | § 19 Abs. 3 | geändert | G 2021-026 |
+| 24.03.2021 | 01.04.2021 | § 20 | Titel geändert | G 2021-026 |
+| 24.03.2021 | 01.04.2021 | § 20 Abs. 1 | geändert | G 2021-026 |
+| 24.03.2021 | 01.04.2021 | § 20 Abs. 2 | geändert | G 2021-026 |
+| 24.03.2021 | 01.04.2021 | § 22 Abs. 1, b. | geändert | G 2021-026 |
+| 24.03.2021 | 01.04.2021 | § 25 Abs. 2, b. | geändert | G 2021-026 |
+| 24.03.2021 | 01.04.2021 | § 26 Abs. 1 | geändert | G 2021-026 |
