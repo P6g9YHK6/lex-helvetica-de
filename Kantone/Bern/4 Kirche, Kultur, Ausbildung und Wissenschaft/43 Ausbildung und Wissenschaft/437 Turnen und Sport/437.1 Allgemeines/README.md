@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [437.11](437.11%20Kantonales%20Sportf%C3%B6rderungsgesetz%20%28KSpoF%C3%B6G%29.md) | Kantonales Sportförderungsgesetz | KSpoFöG | 2004-01-01 | 2004-01-01 |
+| [437.11](437.11%20Kantonales%20Sportf%C3%B6rderungsgesetz%20%28KSpoF%C3%B6G%29.md) | Kantonales Sportförderungsgesetz | KSpoFöG | 2004-01-01 | 2021-04-01 ([BE 21-020](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3835/pdf_file)) |
 | [437.121](437.121%20Verordnung%20%C3%BCber%20die%20Fachkommission%20f%C3%BCr%20Sport%20%28FAKOV%29.md) | Verordnung über die Fachkommission für Sport | FAKOV | 2004-01-01 | 2004-01-01 |
