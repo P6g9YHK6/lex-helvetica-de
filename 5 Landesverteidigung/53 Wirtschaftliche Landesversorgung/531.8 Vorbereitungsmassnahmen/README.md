@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [531.215.32](531.215.32%20Verordnung%20%C3%BCber%20die%20Meldestelle%20f%C3%BCr%20lebenswichtige%20Humanarzneimittel.md) | Verordnung vom 12. August 2015 über die Meldestelle für lebenswichtige Humanarzneimittel |  | 2015-10-01 | 2020-01-15 ([AS 2019 4763](https://fedlex.data.admin.ch/eli/oc/2019/783)) |
+| [531.215.32](531.215.32%20Verordnung%20%C3%BCber%20die%20Meldestelle%20f%C3%BCr%20lebenswichtige%20Humanarzneimittel.md) | Verordnung vom 12. August 2015 über die Meldestelle für lebenswichtige Humanarzneimittel |  | 2015-10-01 | 2021-04-01 ([AS 2021 132](https://fedlex.data.admin.ch/eli/oc/2021/132)) |

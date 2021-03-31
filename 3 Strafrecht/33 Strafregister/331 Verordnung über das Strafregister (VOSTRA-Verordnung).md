@@ -2,8 +2,8 @@
 sr: "331"
 title: "Verordnung vom 29. September 2006 über das Strafregister (VOSTRA-Verordnung)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/694"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2006/694/20210101/de"
-version_date: "2021-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2006/694/20210401/de"
+version_date: "2021-04-01"
 type: "Verordnung des Bundesrates"
 adopted: "2006-09-29"
 in_force_since: "2007-01-01"
@@ -14,7 +14,7 @@ source_format: "xml"
 
 (VOSTRA-Verordnung)
 
-vom 29. September 2006 (Stand am 1. Januar 2021)
+vom 29. September 2006 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -626,15 +626,16 @@ Zur Übernahme der Daten über die Landesverweisung in das Zentrale Migrationsin
 
 <sup>1</sup> Für die Gewährleistung der Datensicherheit gelten namentlich:
 
-- a. die Bundesinformatikverordnung vom 26. September 2003[^art_27-1];
-- b. die Verordnung vom 14. Juni 1993[^art_27-2] zum Bundesgesetz über den Datenschutz.
+- a.[^art_27-1] die Cyberrisikenverordnung vom 27. Mai 2020[^art_27-2];
+- b. die Verordnung vom 14. Juni 1993[^art_27-3] zum Bundesgesetz über den Datenschutz.
 
 <sup>2</sup> Die angeschlossenen Behörden treffen in ihrem Bereich die daraus resultierenden organisatorischen und technischen Massnahmen.
 
 <sup>3</sup> Das BJ sorgt dafür, dass die Einhaltung der Informatiksicherheitsmassnahmen bei den angeschlossenen Behörden kontrolliert wird.
 
-[^art_27-1]: [[AS **2003** 3687](https://fedlex.data.admin.ch/eli/oc/2003/525), [**2007** 3401](https://fedlex.data.admin.ch/eli/oc/2007/414)Art. 22 Abs. 2, [**2010** 635](https://fedlex.data.admin.ch/eli/oc/2010/98)Anhang Ziff. 2, [**2011** 4491](https://fedlex.data.admin.ch/eli/oc/2011/621). [AS **2011** 6093](https://fedlex.data.admin.ch/eli/oc/2011/844)Art. 29 Abs. 1]. Siehe heute: die Bundesinformatikverordnung vom 9. Dez. 2011 ([SR **172.010.58**](https://fedlex.data.admin.ch/eli/cc/2020/988)).
-[^art_27-2]: [SR **235.11**](https://fedlex.data.admin.ch/eli/cc/2022/568)
+[^art_27-1]: Fassung gemäss Anhang Ziff. 15 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 ([AS **2021** 132](https://fedlex.data.admin.ch/eli/oc/2021/132)).
+[^art_27-2]: [SR **120.73**](https://fedlex.data.admin.ch/eli/cc/2020/416)
+[^art_27-3]: [SR **235.11**](https://fedlex.data.admin.ch/eli/cc/2022/568)
 
 ### Art. 28 Protokollierung <a id="art-28"></a>
 
