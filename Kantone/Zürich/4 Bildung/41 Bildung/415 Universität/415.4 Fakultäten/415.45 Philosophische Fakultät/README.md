@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -22,4 +22,5 @@
 | [415.456.1](415.456.1%20Rahmenverordnung%20%C3%BCber%20das%20%C2%ABLehrdiplom%20f%C3%BCr%20Maturit%C3%A4tsschulen%C2%BB%20an%20der%20Philosophischen%20Fakult%C3%A4t%E2%80%A6%20%28RVO%20LfM%29.md) | Rahmenverordnung über das «Lehrdiplom für Maturitätsschulen» an der Philosophischen Fakultät der Universität Zürich | RVO LfM | 2010-02-01 | 2019-09-01 |
 | [415.456.2](415.456.2%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20Zusammenarbeit%20in%20der%20Lehrerinnen%E2%80%A6%20%28Organisationsverordnung%20LLBM%29.md) | Verordnung über die Organisation der Zusammenarbeit in der Lehrerinnen- und Lehrerbildung für Maturitätsschulen an der Universität Zürich | Organisationsverordnung LLBM | 2016-08-01 | 2016-08-01 |
 | [415.456.21](415.456.21%20Reglement%20%C3%BCber%20die%20Entsch%C3%A4digung%20von%20Leistungen%20im%20Rahmen%E2%80%A6%20%28Entsch%C3%A4digungsreglement%20LLBM%29.md) | Reglement über die Entschädigung von Leistungen im Rahmen der Lehrerinnen- und Lehrerbildung für Maturitätsschulen | Entschädigungsreglement LLBM | 2016-08-01 | 2016-08-01 |
-| [415.458](415.458%20Habilitationsordnung%20der%20Philosophischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28HabilO%20PhF%29.md) | Habilitationsordnung der Philosophischen Fakultät der Universität Zürich | HabilO PhF | 2003-01-01 | 2003-01-01 |
+| [415.458](415.458%20Habilitationsordnung%20der%20Philosophischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28HabilO%20PhF%29.md) | Habilitationsordnung der Philosophischen Fakultät der Universität Zürich | HabilO PhF | 2003-01-01 | 2021-04-01 |
+| [415.459](415.459%20Verordnung%20%C3%BCber%20die%20Titularprofessur%20an%20der%20Philosophischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28TPV%20PhF%29.md) | Verordnung über die Titularprofessur an der Philosophischen Fakultät der Universität Zürich | TPV PhF | 2021-04-01 | 2021-04-01 |
