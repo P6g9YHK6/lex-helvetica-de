@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [916.812](916.812%20Verordnung%20%C3%BCber%20den%20Tierschutz%20und%20die%20Hunde%20%28THV%29.md) | Verordnung über den Tierschutz und die Hunde | THV | 1997-01-01 | 2019-01-01 ([BE 18-077](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3269/pdf_file)) |
+| [916.812](916.812%20Verordnung%20%C3%BCber%20den%20Tierschutz%20und%20die%20Hunde%20%28THV%29.md) | Verordnung über den Tierschutz und die Hunde | THV | 1997-01-01 | 2021-04-01 ([BE 21-017](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3829/pdf_file)) |
