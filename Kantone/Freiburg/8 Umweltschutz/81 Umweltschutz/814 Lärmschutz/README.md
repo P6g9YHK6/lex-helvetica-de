@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [814.11](814.11%20Ausf%C3%BChrungsverordnung%20zur%20L%C3%A4rmschutz-Verordnung%20des%20Bundes%20%28AVLSV%29.md) | Ausführungsverordnung zur Lärmschutz-Verordnung des Bundes | AVLSV | 2003-01-01 | 2009-01-01 ([FR 2009_030](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/209/pdf_file)) |
+| [814.11](814.11%20L%C3%A4rmschutz-%20und%20Schallverordnung%20%28LSSV%29.md) | Lärmschutz- und Schallverordnung | LSSV | 2003-01-01 | 2021-04-01 ([FR 2021_027](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6463/pdf_file)) |
