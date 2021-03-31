@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [320.20](320.20%20Grossratsbeschluss%20%C3%BCber%20die%20Schaffung%20von%20Spitalverbunden.md) | Grossratsbeschluss über die Schaffung von Spitalverbunden |  | 2003-01-01 | 2004-01-08 |
 | [320.201](320.201%20Kantonsratsbeschluss%20%C3%BCber%20die%20%C3%9Cbertragung%20der%20Spitalimmobilien.md) | Kantonsratsbeschluss über die Übertragung der Spitalimmobilien |  | 2017-01-01 | 2021-04-01 ([SG 2021-027](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2090/pdf_file)) |
 | [320.202](320.202%20Kantonsratsbeschluss%20%C3%BCber%20die%20Festlegung%20der%20Spitalstandorte.md) | Kantonsratsbeschluss über die Festlegung der Spitalstandorte |  | 2021-04-01 | 2021-04-01 |
+| [320.204](320.204%20Kantonsratsbeschluss%20%C3%BCber%20den%20Ausgleich%20von%20Ertragsausf%C3%A4llen%20der%20Spit%C3%A4ler%20und%20Kliniken%20aufgrund%E2%80%A6.md) | Kantonsratsbeschluss über den Ausgleich von Ertragsausfällen der Spitäler und Kliniken aufgrund der COVID-19-Pandemie |  | 2021-04-01 | 2021-04-01 ([SG 2021-029](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2092/pdf_file)) |
 | [320.21](320.21%20Kantonsratsbeschluss%20%C3%BCber%20die%20%C3%9Cberf%C3%BChrung%20des%20Spitals%20Flawil%20in%20die%20Spitalregion%20St.Gallen%20Rorschach.md) | Kantonsratsbeschluss über die Überführung des Spitals Flawil in die Spitalregion St.Gallen Rorschach |  | 2006-01-01 | 2006-01-01 |
 | [320.22](320.22%20Gesetz%20%C3%BCber%20das%20Zentrum%20f%C3%BCr%20Labormedizin%20%28GZL%29.md) | Gesetz über das Zentrum für Labormedizin | GZL | 2011-01-01 | 2020-01-01 ([SG 2019-094](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1928/pdf_file)) |
 | [320.220](320.220%20Statut%20des%20Zentrums%20f%C3%BCr%20Labormedizin%20%28SZL%29.md) | Statut des Zentrums für Labormedizin | SZL | 2011-01-01 | 2011-01-01 |
