@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [521.1](521.1%20Kantonales%20Bev%C3%B6lkerungsschutzgesetz%20%28KBSG%29.md) | Kantonales Bevölkerungsschutzgesetz | KBSG | 2005-01-01 | 2015-01-01 |
+| [521.1](521.1%20Kantonales%20Bev%C3%B6lkerungsschutzgesetz%20%28KBSG%29.md) | Kantonales Bevölkerungsschutzgesetz | KBSG | 2005-01-01 | 2021-04-01 ([BE 21-020](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3835/pdf_file)) |
 | [521.10](521.10%20Kantonale%20Bev%C3%B6lkerungsschutzverordnung%20%28KBSV%29.md) | Kantonale Bevölkerungsschutzverordnung | KBSV | 2006-01-01 | 2021-01-01 ([BE 20-129](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3771/pdf_file)) |
 | [521.11](521.11%20Kantonale%20Zivilschutzverordnung%20%28KZSV%29.md) | Kantonale Zivilschutzverordnung | KZSV | 2005-01-01 | 2021-01-01 |
 | [521.111](521.111%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Bev%C3%B6lkerungsschutz%20und%20den%20Zivilschutz%20%28EV%20BZG%29.md) | Einführungsverordnung zum Bundesgesetz über den Bevölkerungsschutz und den Zivilschutz | EV BZG | 2021-01-01 | 2021-01-01 |
