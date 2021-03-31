@@ -3,7 +3,7 @@ canton: "LU"
 nr: "950"
 title: "Verordnung zum Bundesgesetz über das Messwesen"
 link: "https://srl.lu.ch/app/de/texts_of_law/950"
-version_date: "2021-01-01"
+version_date: "2021-04-01"
 type: "Verordnung"
 adopted: "2001-12-11"
 in_force_since: "2004-07-01"
@@ -12,25 +12,25 @@ source_format: "lexwork"
 
 # Verordnung zum Bundesgesetz über das Messwesen
 
-vom 11.12.2001 (Stand 01.01.2021)
+vom 11.12.2001 (Stand 01.04.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die Artikel 13 und 14 des Bundesgesetzes über das Messwesen vom 9. Juni 1977[^preamble-1], auf die Artikel 4 und 9 der Verordnung über die Aufgaben und Befugnisse der Kantone im Messwesen vom 15. Februar 2006[^preamble-2] und auf Artikel 6 Absatz 3 der Eichgebührenverordnung vom 23. November 2005[^preamble-3],
+gestützt auf Artikel 17 Absätze 1 und 2 des Bundesgesetzes über das Messwesen vom 17. Juni 2011[^preamble-1], auf Artikel 2 Absätze 1 und 2 der Verordnung über die Zuständigkeiten im Messwesen vom 7. Dezember 2012[^preamble-2] und auf Artikel 6 Absatz 3 der Eichgebührenverordnung vom 23. November 2005[^preamble-3],
 
 auf Antrag des Sicherheitsdepartementes,
 
 beschliesst:
 
 [^preamble-1]: SR [941.20](https://db.clex.ch/link/Bund/941.20/de)
-[^preamble-2]: SR [941.292](https://db.clex.ch/link/Bund/941.292/de)
+[^preamble-2]: SR [941.206](https://db.clex.ch/link/Bund/941.206/de)
 [^preamble-3]: SR [941.298.1](https://db.clex.ch/link/Bund/941.298.1/de)
 
 ## 1 Organisation
 
 ### § 1 Eichkreise <a id="art-1"></a>
 
-<sup>1</sup> Das Kantonsgebiet wird in die vier Eichkreise LU+1, LU+2, LU+3 und LU+4 aufgeteilt.
+<sup>1</sup> Das Kantonsgebiet wird in die drei Eichkreise LU+1, LU+2 und LU+3 aufgeteilt.
 
 <sup>2</sup> Die Gebietsaufteilung ist im Anhang 1 dieser Verordnung festgelegt.
 
@@ -44,9 +44,11 @@ beschliesst:
 
 [^art_2-1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde in den §§ 2 und 3 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 
-### § 3 Aufsicht <a id="art-3"></a>
+### § 3 Aufsicht und Eichamt <a id="art-3"></a>
 
 <sup>1</sup> Die Luzerner Polizei übt die Aufsicht und die Kontrolle über das Messwesen aus.
+
+<sup>2</sup> Das Eichamt ist der Luzerner Polizei angegliedert.
 
 ## 2
 
@@ -140,23 +142,21 @@ beschliesst:
 
 ### § A1-1 Eichkreis LU+1
 
-<sup>1</sup> Gemeinden Alberswil, Altbüron, Altishofen, Buttisholz, Dagmersellen, Egolzwil, Ettiswil, Fischbach, Grossdietwil, Grosswangen, Hergiswil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Pfaffnau, Reiden, Roggliswil, Ruswil, Schötz, Ufhusen, Wauwil, Wikon, Willisau, Wolhusen und Zell
-
-### § A1-2 Eichkreis LU+2
-
-<sup>1</sup> Gemeinden Beromünster, Büron, Eich, Geuensee, Hildisrieden, Knutwil, Oberkirch, Rickenbach, Schenkon, Schlierbach, Sempach, Sursee und Triengen
+<sup>1</sup> Gemeinden Alberswil, Altbüron, Altishofen, Buttisholz, Dagmersellen, Egolzwil, Ettiswil, Fischbach, Grossdietwil, Grosswangen, Hergiswil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden, Roggliswil, Ruswil, Schötz, Sursee, Ufhusen, Wauwil, Wikon, Willisau, Wolhusen und Zell
 
 <sup>2</sup> Eichung der Durchlaufzähler für Lebensmittel im ganzen Kanton
 
-### § A1-3 Eichkreis LU+3
+### § A1-2 Eichkreis LU+2
 
-<sup>1</sup> Gemeinden Doppleschwand, Emmen, Entlebuch, Escholzmatt-Marbach, Flühli, Hasle, Horw, Kriens, Malters, Romoos, Schüpfheim, Schwarzenberg, Werthenstein und Ortsteil Littau der Gemeinde Luzern
-
-### § A1-4 Eichkreis LU+4
-
-<sup>1</sup> Gemeinden Adligenswil, Aesch, Ballwil, Buchrain, Dierikon, Ebikon, Ermensee, Eschenbach, Gisikon, Greppen, Hitzkirch, Hochdorf, Hohenrain, Honau, Inwil, Luzern (ohne Ortsteil Littau), Meggen, Meierskappel, Rain, Römerswil, Root, Rothenburg, Schongau, Udligenswil, Vitznau und Weggis
+<sup>1</sup> Gemeinden Adligenswil, Aesch, Ballwil, Beromünster, Buchrain, Büron, Dierikon, Ebikon, Ermensee, Eschenbach, Geuensee, Gisikon, Greppen, Hitzkirch, Hochdorf, Hohenrain, Honau, Inwil, Knutwil, Luzern (ohne Ortsteil Littau), Meggen, Meierskappel, Rain, Rickenbach, Römerswil, Root, Rothenburg, Schlierbach, Schongau, Triengen, Udligenswil, Vitznau und Weggis
 
 <sup>2</sup> Eichung der Messanlagen für Mineralöle auf Tankfahrzeugen im ganzen Kanton
+
+### § A1-3 Eichkreis LU+3
+
+<sup>1</sup> Gemeinden Doppleschwand, Eich, Emmen, Entlebuch, Escholzmatt-Marbach, Flühli, Hasle, Hildisrieden, Horw, Kriens, Malters, Romoos, Schenkon, Schüpfheim, Schwarzenberg, Sempach, Werthenstein und Ortsteil Littau der Gemeinde Luzern
+
+### § A1-4 …
 
 G 2001 481
 
@@ -182,3 +182,13 @@ G 2001 481
 | 20.08.2019 | 01.01.2020 | § A1-1 Abs. 1 | geändert | G 2019-036 |
 | 09.12.2020 | 01.01.2021 | § A1-1 Abs. 1 | geändert | G 2020-099 |
 | 09.12.2020 | 01.01.2021 | § A1-4 Abs. 1 | geändert | G 2020-099 |
+| 09.03.2021 | 01.04.2021 | Ingress | geändert | G 2021-014 |
+| 09.03.2021 | 01.04.2021 | § 1 Abs. 1 | geändert | G 2021-014 |
+| 09.03.2021 | 01.04.2021 | § 3 | Titel geändert | G 2021-014 |
+| 09.03.2021 | 01.04.2021 | § 3 Abs. 2 | eingefügt | G 2021-014 |
+| 09.03.2021 | 01.04.2021 | § A1-1 Abs. 1 | geändert | G 2021-014 |
+| 09.03.2021 | 01.04.2021 | § A1-1 Abs. 2 | eingefügt | G 2021-014 |
+| 09.03.2021 | 01.04.2021 | § A1-2 Abs. 1 | geändert | G 2021-014 |
+| 09.03.2021 | 01.04.2021 | § A1-2 Abs. 2 | geändert | G 2021-014 |
+| 09.03.2021 | 01.04.2021 | § A1-3 Abs. 1 | geändert | G 2021-014 |
+| 09.03.2021 | 01.04.2021 | § A1-4 | aufgehoben | G 2021-014 |
