@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
+![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [916.40](916.40%20Tierseuchengesetz%20%28TSG%29.md) | Tierseuchengesetz vom 1. Juli 1966 (TSG) | TSG | 1967-01-01 | 2021-01-01 ([AS 1966 1582](https://fedlex.data.admin.ch/eli/oc/1966/1582_1638_1621)) |
 | [916.401](916.401%20Tierseuchenverordnung%20%28TSV%29.md) | Tierseuchenverordnung vom 27. Juni 1995 (TSV) | TSV | 1995-09-01 | 2021-01-01 ([AS 2007 1847](https://fedlex.data.admin.ch/eli/oc/2007/269)) |
 | [916.401.327.1](916.401.327.1%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Avi%C3%A4ren%20Influenza%E2%80%A6.md) | Verordnung des BLV vom 22. Januar 2021 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza in die schweizerische Hausgeflügelpopulation |  | 2021-01-25 | 2021-01-29 ([AS 2021 58](https://fedlex.data.admin.ch/eli/oc/2021/58)) |
+| [916.401.347](916.401.347%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Avi%C3%A4ren%20Influenza%E2%80%A6.md) | Verordnung des BLV vom 15. April 2021 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza in die schweizerische Hausgeflügelpopulation am Genfersee |  | 2021-04-16 | 2021-04-16 ([AS 2021 214](https://fedlex.data.admin.ch/eli/oc/2021/214)) |
 | [916.401.348.2](916.401.348.2%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Ausbreitung%20der%20Blauzungenkrankheit%20%282017%29.md) | Verordnung des BLV vom 10. November 2017 über Massnahmen zur Verhinderung der Ausbreitung der Blauzungenkrankheit |  | 2017-11-11 | 2017-11-11 ([AS 2017 5881](https://fedlex.data.admin.ch/eli/oc/2017/640)) |
 | [916.401.348.2](916.401.348.2%20Verordnung%20des%20BVET%20%C3%BCber%20Impfungen%20gegen%20die%20Blauzungenkrankheit%20im%20Jahr%202009.md) | Verordnung des BVET vom 14. Januar 2009 über Impfungen gegen die Blauzungenkrankheit im Jahr 2009 |  | 2009-02-01 | 2009-02-01 ([AS 2009 3543](https://fedlex.data.admin.ch/eli/oc/2009/440)) |
 | [916.401.348.2](916.401.348.2%20Verordnung%20des%20BVET%20%C3%BCber%20Impfungen%20gegen%20die%20Blauzungenkrankheit%20im%20Jahr%202010.md) | Verordnung des BVET vom 13. Januar 2010 über Impfungen gegen die Blauzungenkrankheit im Jahr 2010 |  | 2010-02-01 | 2010-02-01 ([AS 2010 397](https://fedlex.data.admin.ch/eli/oc/2010/46)) |
