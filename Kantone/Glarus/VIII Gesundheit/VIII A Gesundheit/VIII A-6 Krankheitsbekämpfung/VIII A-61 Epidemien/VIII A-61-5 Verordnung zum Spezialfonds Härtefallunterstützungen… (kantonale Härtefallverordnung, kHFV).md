@@ -4,7 +4,7 @@ nr: "VIII A/61/5"
 title: "Verordnung zum Spezialfonds Härtefallunterstützungen für Unternehmen im Zusammenhang mit der Covid-19-Pandemie"
 short: "kantonale Härtefallverordnung, kHFV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-A.61.5"
-version_date: "2021-03-09"
+version_date: "2021-04-27"
 type: "Verordnung"
 adopted: "2022-03-15"
 in_force_since: "2021-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (kantonale Härtefallverordnung, kHFV)
 
-Vom 22.12.2020 (Stand 09.03.2021)
+Vom 22.12.2020 (Stand 27.04.2021)
 
 Der Regierungsrat,
 
@@ -33,40 +33,29 @@ erlässt:
 
 <sup>1</sup> Es können Unternehmen unterstützt werden, wenn sie:
 
-- a. die Voraussetzungen gemäss dem zweiten Abschnitt der Covid-19-Härtefallverordnung erfüllen;
-- b. spätestens seit dem 1. Oktober 2020 ihren Sitz im Kanton Glarus haben;
-- c. …
-- d. keine substantiellen Betreibungen aufweisen;
-- e. einer solchen Unterstützung zur Fortsetzung ihrer unternehmerischen oder betrieblichen Tätigkeit bedürfen; und
-- f. entweder im Sinne von Artikel 5b Covid-19-Härtefallverordnung als geschlossen gelten oder aber von einem Umsatzrückgang nach Artikel 5 Covid-19-Härtefallverordnung betroffen sind und einer der folgenden Branchen angehören:
-  - 1. Eventbereich;
-  - 2. Gastronomie und Hotellerie;
-  - 3. Kultur- und Freizeiteinrichtungen;
-  - 4. Läden des nicht-täglichen Bedarfs;
-  - 5. Reiseanbieter und -vermittler;
-  - 6. Schausteller;
-  - 7. Sportanlagen inkl. Fitnesscenter;
-  - 8. touristische Betriebe.
+- a. die Anforderungen der Covid-19-Härtefallverordnung erfüllen;
+- b.–c. …
+- d. keine substantiellen Betreibungen aufweisen; und
+- e. einer solchen Unterstützung zur Fortsetzung ihrer unternehmerischen oder betrieblichen Tätigkeit bedürfen und die Unterstützung dafür bestimmt ist.
+- f. …
 
-<sup>2</sup> Anderen Unternehmen als nach Absatz 1 Buchstabe f Ziffern 1–8 können Härtefallmassnahmen gewährt werden, wenn sie einen Umsatzrückgang nach Artikel 5 Covid-19-Härtefallverordnung erlitten haben und nachweisen, dass dieser zu mehr als 75 Prozent auf ausgebliebene Geschäftstätigkeiten mit Unternehmen nach Absatz 1 Buchstabe f Ziffern 1–8 zurückzuführen ist.
+<sup>2</sup> …
 
-## Art. 3 Unterstützungsbeiträge <a id="art-3"></a>
+## Art. 3 Unterstützungsbeiträge für Unternehmen mit einem Jahresumsatz bis fünf Millionen Franken <a id="art-3"></a>
 
-<sup>1</sup> Die Unterstützungsbeiträge sollen die ungedeckten Fixkosten abgelten und werden in Form nicht rückzahlbarer Beiträge im Rahmen der bei Eintritt der Rechtskraft der jeweiligen Entscheide verfügbaren Mittel gewährt.
+<sup>1</sup> Die Unterstützungsbeiträge sollen die ungedeckten Fixkosten abgelten, werden im Grundsatz durch die Fixkosten maximiert und ausschliesslich in Form nicht rückzahlbarer Beiträge im Rahmen der bei Eintritt der Rechtskraft der jeweiligen Entscheide verfügbaren Mittel gewährt.
 
 <sup>2</sup> Die Berechnung des individuellen Härtefallbeitrags (H) richtet sich nach folgender Formel (in Franken), wobei höchstens der jeweils tiefste Betrag zur Auszahlung gelangt:
 
-H = 0.5 (A1 + A2) - B - C - D - E ≤ 0.1 (A1 + A2) ≤ 750 000 ≤ 80 000 pro VZÄ
+H = 0.5 (A1 + A2) - B - C - D - E ≤ 0.1 (A1 + A2) ≤ 1 000 000 ≤ 80 000 pro VZÄ
 
-<sup>2a</sup> Für Unternehmen nach Artikel 5b Covid-19-Härtefallverordnung gilt folgende Formel (in Franken), wobei höchstens der jeweils tiefste Betrag zur Auszahlung gelangt:
+<sup>2a</sup> Für Unternehmen nach Artikel 5b Absatz 1 Buchstabe a Covid-19-Härtefallverordnung gilt folgende Formel (in Franken), wobei höchstens der jeweils tiefste Betrag zur Auszahlung gelangt:
 
-H = 0.025 (A1 + A2) ≤ 750 000 ≤ 40 000 pro VZÄ
+H = 0.025 (A1 + A2) ≤ 1 000 000 ≤ 40 000 pro VZÄ
 
-<sup>2b</sup> Unter den Voraussetzungen nach Artikel 8 Absatz 2<sup>bis</sup> Covid-19-Härtefallverordnung gilt folgende Formel (in Franken), wobei höchstens der jeweils tiefste Betrag zur Auszahlung gelangt:
+<sup>2b</sup> …
 
-H = 0.5 (A1 + A2) - B - C - D - E - F ≤ 0.1 (A1 + A2) ≤ 1 500 000 ≤ 80 000 pro VZÄ
-
-<sup>3</sup> Für die Formeln in den Absätzen 2–2b gilt:
+<sup>3</sup> Für die Formeln in den Absätzen 2 und 2a gilt:
 
 - A1: Jahresumsatz 2018;
 - A2: Jahresumsatz 2019;
@@ -74,7 +63,7 @@ H = 0.5 (A1 + A2) - B - C - D - E - F ≤ 0.1 (A1 + A2) ≤ 1 500 000 ≤ 80 000
 - C: Kurzarbeitsentschädigungen im 2020;
 - D: Erwerbsersatz im 2020;
 - E: Beiträge aus dem kantonalen Fonds zur vorübergehenden Unterstützung von Selbstständigerwerbenden;
-- F: Umsatz über 12 konsekutive Monate 2020/21;
+- F: …
 - VZÄ: Vollzeitäquivalent.
 
 <sup>4</sup> …
@@ -82,6 +71,14 @@ H = 0.5 (A1 + A2) - B - C - D - E - F ≤ 0.1 (A1 + A2) ≤ 1 500 000 ≤ 80 000
 <sup>4a</sup> Für Unternehmen, welche bereits vor dem 18. Januar 2021 von einer behördlichen Schliessung betroffen wurden und diese Massnahme besonders hart trifft, kann abweichend von Absatz 2a der Wert pro VZÄ bis höchstens 80 000 und der Beitragssatz bis zwanzig Prozent erhöht werden.
 
 <sup>5</sup> Es besteht weder Anspruch auf Unterstützung noch auf vollständige Ausschöpfung des sich nach diesem Artikel ergebenden Beitrags.
+
+## Art. 3a Unterstützungsbeiträge für Unternehmen mit einem Jahresumsatz über fünf Millionen Franken <a id="art-3a"></a>
+
+<sup>1</sup> Für Unternehmen mit einem durchschnittlichen Jahresumsatz von mehr als fünf Millionen Franken bestimmen sich die Anspruchsvoraussetzungen, die Berechnung der Härtefallbeiträge, deren Höchstgrenzen und die einzureichenden Gesuchunterlagen abweichend von den Artikeln 2 und 4 Absatz 3 nach den Artikeln 5b Absatz 1 Buchstabe b sowie 8b–8f Covid-19-Härtefallverordnung. In Ergänzung dazu gilt für die Berechnung der Härtefallbeiträge was folgt:
+
+- a. der Umsatzrückgang nach Artikel 5 Covid-19-Härtefallverordnung wird mit dem tatsächlichen Fixkostenanteil multipliziert;
+- b. fällt der damit errechnete Beitrag tiefer aus als der errechnete Beitrag gemäss Artikel 3 Absatz 2, gelangt letztere Berechnung (mit Ausnahme des Maximalbeitrags) zur Anwendung;
+- c. in jedem Fall erhält ein Unternehmen maximal den bundesrechtlich festgelegten Beitrag gemäss Artikel 8b–8d Covid-19-Härtefallverordnung.
 
 ## Art. 4 Beitragsgesuche <a id="art-4"></a>
 
@@ -165,3 +162,17 @@ SBE 2020 51
 | 09.03.2021 | 09.03.2021 | Art. 3 Abs. 4a | geändert | SBE 2021 07 |
 | 09.03.2021 | 09.03.2021 | Art. 6 Abs. 1 | geändert | SBE 2021 07 |
 | 09.03.2021 | 09.03.2021 | Art. 6 Abs. 2 | geändert | SBE 2021 07 |
+| 27.04.2021 | 27.04.2021 | Art. 2 Abs. 1, a. | geändert | SBE 2021 11 |
+| 27.04.2021 | 27.04.2021 | Art. 2 Abs. 1, b. | aufgehoben | SBE 2021 11 |
+| 27.04.2021 | 27.04.2021 | Art. 2 Abs. 1, d. | geändert | SBE 2021 11 |
+| 27.04.2021 | 27.04.2021 | Art. 2 Abs. 1, e. | geändert | SBE 2021 11 |
+| 27.04.2021 | 27.04.2021 | Art. 2 Abs. 1, f. | aufgehoben | SBE 2021 11 |
+| 27.04.2021 | 27.04.2021 | Art. 2 Abs. 2 | aufgehoben | SBE 2021 11 |
+| 27.04.2021 | 27.04.2021 | Art. 3 | Sachüberschrift geänd. | SBE 2021 11 |
+| 27.04.2021 | 27.04.2021 | Art. 3 Abs. 1 | geändert | SBE 2021 11 |
+| 27.04.2021 | 27.04.2021 | Art. 3 Abs. 2 | geändert | SBE 2021 11 |
+| 27.04.2021 | 27.04.2021 | Art. 3 Abs. 2a | geändert | SBE 2021 11 |
+| 27.04.2021 | 27.04.2021 | Art. 3 Abs. 2b | aufgehoben | SBE 2021 11 |
+| 27.04.2021 | 27.04.2021 | Art. 3 Abs. 3 | geändert | SBE 2021 11 |
+| 27.04.2021 | 27.04.2021 | Art. 3 Abs. 3, F: | aufgehoben | SBE 2021 11 |
+| 27.04.2021 | 27.04.2021 | Art. 3a | eingefügt | SBE 2021 11 |
