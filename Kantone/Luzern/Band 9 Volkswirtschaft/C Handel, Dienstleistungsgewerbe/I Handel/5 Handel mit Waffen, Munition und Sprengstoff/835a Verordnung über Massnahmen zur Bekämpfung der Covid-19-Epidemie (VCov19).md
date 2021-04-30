@@ -4,7 +4,7 @@ nr: "835a"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 short: "VCov19"
 link: "https://www.lexfind.ch/fe/de/tol/33004"
-version_date: "2021-04-21"
+version_date: "2021-05-01"
 type: "Verordnung"
 in_force_since: "2020-10-17"
 source_format: "pdf"
@@ -12,17 +12,17 @@ source_format: "pdf"
 
 # Nr. 835a Verordnung über Massnahmen zur Bekämpfung der Covid-19- Epidemie (VCov19)
 
-## vom 13. Oktober 2020 (Stand 21. April 2021)
+## vom 13. Oktober 2020 (Stand 1. Mai 2021)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012[^vom_13_oktober_2020_stand_21_april_2021-1], Artikel 8 der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^vom_13_oktober_2020_stand_21_april_2021-2] und § 54 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^vom_13_oktober_2020_stand_21_april_2021-3], auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012[^vom_13_oktober_2020_stand_1_mai_2021-1], Artikel 8 der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^vom_13_oktober_2020_stand_1_mai_2021-2] und § 54 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^vom_13_oktober_2020_stand_1_mai_2021-3], auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_13_oktober_2020_stand_21_april_2021-1]: SR 818.101
-[^vom_13_oktober_2020_stand_21_april_2021-2]: SR 818.101.26
-[^vom_13_oktober_2020_stand_21_april_2021-3]: SRL Nr. 800 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. K 2020 3305 | G 2020-074 
+[^vom_13_oktober_2020_stand_1_mai_2021-1]: SR 818.101
+[^vom_13_oktober_2020_stand_1_mai_2021-2]: SR 818.101.26
+[^vom_13_oktober_2020_stand_1_mai_2021-3]: SRL Nr. 800 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. K 2020 3305 | G 2020-074 
 
 ## 1 Gegenstand und Zweck
 
@@ -42,39 +42,55 @@ beschliesst:
 
 #### § 3 <a id="art-3"></a>
 
-#### §
+### Betriebskantinen für Berufstätige im Ausseneinsatz
 
-3<sup>bis</sup> * Betriebskantinen für Berufstätige im Ausseneinsatz
+#### § 3<sup>bis</sup> * <a id="art-3bis"></a>
 
 <sup>1</sup> Restaurationsbetriebe, die in Innenbereichen Berufschauffeurinnen und -chauffeuren, Berufsleuten, die im Freien arbeiten müssen, namentlich in der Landwirtschaft und im Bausektor, sowie Handwerkerinnen und Handwerkern und Berufstätigen auf Montage offenstehen, melden ihr diesbezügliches Angebot vorgängig der Luzerner Polizei (Abteilung Gastgewerbe und Gewerbepolizei).
 
 <sup>2</sup> Die Betriebe verwalten die von ihnen pro Tag erhobenen Kontaktdaten so, dass sie der Dienststelle Gesundheit und Sport auf Verlangen innert zwei Stunden elektronisch in gegliederter Form übermittelt werden können. Die Kontaktdaten dürfen zu keinem andern Zweck verwendet werden. Die Betriebe stellen sicher, dass die Daten vierzehn Tage nach der Erhebung vernichtet werden.
 
-#### §
+### Spitäler, Alters- und Pflegeheime und Kurhäuser *
 
-3a * Spitäler, Alters- und Pflegeheime und Kurhäuser *
+#### § 3a * <a id="art-3a"></a>
 
 <sup>1</sup> In Spitälern, Alters- und Pflegeheimen und Kurhäusern ist pro Tag und Patient und Patientin, Bewohner und Bewohnerin oder Gast der Besuch von maximal zwei engsten Verwandten oder engsten Bezugspersonen zulässig. Die Leitung der Einrichtung kann weiter gehende Einschränkungen des Besuchsrechts vorsehen, wenn es die Lage erfordert, oder in Ausnahmefällen zusätzliche Besucherinnen und Besucher bewilligen, insbesondere bei einer Verschlechterung des gesundheitlichen Zustandes, bei psychischen Krisen und bei palliativen Situationen. *
 
 <sup>2</sup> Die Leitung der Einrichtung regelt die Einzelheiten unter Berücksichtigung des massgebenden Schutzkonzeptes. *
 
-#### § 4 * … <a id="art-4"></a>
+### Bildungseinrichtungen
 
-#### §
+#### § 3b * <a id="art-3b"></a>
 
-4a * Öffentlicher Verkehr
+<sup>1</sup> Die kommunalen Sekundarschulen, die kantonalen Gymnasien und Fachmittelschulen sowie das Fach- und Wirtschaftsmittelschulzentrum Luzern sind verpflichtet, für Lernende und Lehrpersonen mindestens einmal pro Woche einen Test auf SARS-CoV-2 durchzuführen.
 
-<sup>1</sup> Das eigenfinanzierte Nachtnetz-Angebot der Transportunternehmen auf den Linien des öffentlichen Personenverkehrs ist einzustellen.
+<sup>2</sup> Die Teilnahme an den Tests ist für die Lernenden und die Lehrpersonen freiwillig.
 
-## 3 Massnahmen gegenüber Personen *
+<sup>3</sup> Das Bildungs- und Kulturdepartement kann organisatorische Vorschriften erlassen.
 
-### § 5 <a id="art-5"></a>
+### …
+
+#### § 4 * <a id="art-4"></a>
+
+#### § 4a * <a id="art-4a"></a>
 
 4
 
-<sup>4</sup> Betreiberinnen und Betreiber von Einrichtungen und Betrieben, in deren öffentlich zugänglichen Innenräumen die Maskenpflicht gemäss Artikel 3b Absatz 1 der Covid-19- Verordnung besondere Lage[^art_5-1] gilt, haben die Kundinnen und Kunden beziehungsweise die Besucherinnen und Besucher durch gut sichtbare Hinweisschilder bei den Eingängen auf die Maskenpflicht hinzuweisen. Sie sind verpflichtet, die Maskenpflicht in ihrer Einrichtung oder Betrieb durchzusetzen. Personen, die keine Gesichtsmaske tragen, sind auf die Maskenpflicht aufmerksam zu machen. Bei unberechtigter Weigerung, der Maskenpflicht nachzukommen, ist ihnen der Zutritt zu verweigern beziehungsweise sind sie aus der Einrichtung oder dem Betrieb zu verweisen. *
+## 3 Massnahmen gegenüber Personen *
 
-[^art_5-1]: SR 818.101.26
+### §
+
+5 Pflichten der Betreiberinnen und Betreiber von Einrichtungen und Betrieben mit Maskenpflicht *
+
+<sup>1</sup> … *
+
+<sup>2</sup> … *
+
+<sup>3</sup> … *
+
+<sup>4</sup> Betreiberinnen und Betreiber von Einrichtungen und Betrieben, in deren öffentlich zugänglichen Innenräumen die Maskenpflicht gemäss Artikel 3b Absatz 1 der Covid-19- Verordnung besondere Lage[^x-1] gilt, haben die Kundinnen und Kunden beziehungsweise die Besucherinnen und Besucher durch gut sichtbare Hinweisschilder bei den Eingängen auf die Maskenpflicht hinzuweisen. Sie sind verpflichtet, die Maskenpflicht in ihrer Einrichtung oder Betrieb durchzusetzen. Personen, die keine Gesichtsmaske tragen, sind auf die Maskenpflicht aufmerksam zu machen. Bei unberechtigter Weigerung, der Maskenpflicht nachzukommen, ist ihnen der Zutritt zu verweigern beziehungsweise sind sie aus der Einrichtung oder dem Betrieb zu verweisen. *
+
+[^x-1]: SR 818.101.26
 
 ### § 5a * … <a id="art-5a"></a>
 
@@ -92,7 +108,9 @@ beschliesst:
 
 ## 3a Massnahmen zum Schutz von Arbeitnehmerinnen und Arbeitnehmern *
 
-### § 8a * … <a id="art-8a"></a>
+### 5
+
+#### § 8a * <a id="art-8a"></a>
 
 ## 4 Schlussbestimmungen
 
@@ -104,11 +122,7 @@ beschliesst:
 
 ### § 10 <a id="art-10"></a>
 
-5
-
-<sup>2</sup> … *
-
-<sup>2bis</sup> Die §§ 3<sup>bis</sup>, 3a, 4a, 5 und 5b gelten bis 31. Mai 2021. * 6
+6
 
 Änderungstabelle - nach Paragraf
 
@@ -164,6 +178,8 @@ beschliesst:
 |---|---|---|---|---|
 | § 3a Abs. 2 | 29.10.2020 | 31.10.2020 | eingefügt | G 2020-080 |
 
+### § 3b <sup>15.04.2021</sup> <sup>01.05.2021</sup> <sup>eingefügt</sup> <sup>G 2021-030</sup> <a id="art-3b"></a>
+
 ### § 4 <sup>20.10.2020</sup> <sup>21.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-075</sup> <a id="art-4"></a>
 
 ### § 4a <sup>11.12.2020</sup> <sup>12.12.2020</sup> <sup>eingefügt</sup> <sup>G 2020-098</sup> <a id="art-4a"></a>
@@ -207,6 +223,7 @@ beschliesst:
 | § 10 Abs. 2bis | 25.02.2021 | 01.03.2021 | geändert | G 2021-012 |
 | § 10 Abs. 2bis | 30.03.2021 | 01.04.2021 | geändert | G 2021-019 |
 | § 10 Abs. 2bis | 20.04.2021 | 21.04.2021 | geändert | G 2021-032 |
+| § 10 Abs. 2ter | 15.04.2021 | 01.05.2021 | eingefügt | G 2021-030 |
 
 7
 
@@ -270,6 +287,8 @@ beschliesst:
 | 19.01.2021 | 23.01.2021 | § 10 Abs. 2bis | geändert | G 2021-009 |
 | 25.02.2021 | 01.03.2021 | § 10 Abs. 2bis | geändert | G 2021-012 |
 | 30.03.2021 | 01.04.2021 | § 10 Abs. 2bis | geändert | G 2021-019 |
+| 15.04.2021 | 01.05.2021 | § 3b | eingefügt | G 2021-030 |
+| 15.04.2021 | 01.05.2021 | § 10 Abs. 2ter | eingefügt | G 2021-030 |
 | 20.04.2021 | 21.04.2021 | § 2a | aufgehoben | G 2021-032 |
 | 20.04.2021 | 21.04.2021 | § 3bis | eingefügt | G 2021-032 |
 | 20.04.2021 | 21.04.2021 | § 10 Abs. 2bis | geändert | G 2021-032 |
