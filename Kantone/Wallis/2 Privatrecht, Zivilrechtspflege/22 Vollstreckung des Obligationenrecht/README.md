@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [221.210](221.210%20Verordnung%20betreffend%20die%20Gew%C3%A4hrung%20und%20Vermittlung%20von%20Konsumkrediten.md) | Verordnung betreffend die Gewährung und Vermittlung von Konsumkrediten |  | 2004-07-01 | 2004-07-01 |
 | [221.214](221.214%20Beschluss%20%C3%BCber%20die%20Entsch%C3%A4digung%20an%20die%20Mitglieder%20der%20kantonalen%20Schlichtungskommission%E2%80%A6.md) | Beschluss über die Entschädigung an die Mitglieder der kantonalen Schlichtungskommission für Mietverhältnisse |  | 1998-01-01 | 2012-01-01 |
 | [221.400](221.400%20Beschluss%20%C3%BCber%20die%20Organisation%20der%20Handelsregister%C3%A4mter%2C%20das%20Statut%20und%20die%20Entl%C3%B6hnung%E2%80%A6.md) | Beschluss über die Organisation der Handelsregisterämter, das Statut und die Entlöhnung des Personals |  | 2001-01-01 | 2001-01-01 |
+| [221.600](221.600%20Beschluss%20betreffend%20den%20Erlass%20eines%20Normalarbeitsvertrags%20mit%20zwingenden%20Mindestl%C3%B6hnen%E2%80%A6.md) | Beschluss betreffend den Erlass eines Normalarbeitsvertrags mit zwingenden Mindestlöhnen für Arbeitnehmer des Sektors der industriellen Wartung und Reinigung |  | 2021-05-01 | 2021-05-01 ([VS 2021-040](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1128/pdf_file)) |
