@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Erlasse
 
@@ -17,9 +17,10 @@
 | [821.40.35](821.40.35%20Verordnung%20%C3%BCber%20die%20Massnahmen%20des%20Wiederankurbelungsplans%20zur%20Bew%C3%A4ltigung%20der%20Auswirkungen%E2%80%A6.md) | Verordnung über die Massnahmen des Wiederankurbelungsplans zur Bewältigung der Auswirkungen der COVID-19-Epidemie im Zuständigkeitsbereich der Direktion für Bildung und kulturelle Angelegenheiten und der Sicherheits-, Justiz- und Sportdirektion |  | 2020-11-01 | 2021-01-26 |
 | [821.40.42](821.40.42%20Verordnung%20%C3%BCber%20die%20Verh%C3%A4ngung%20von%20Ordnungsbussen%20durch%20die%20Gemeinden%20Corminb%C5%93uf%2C%20Freiburg%E2%80%A6%20%28COVID-19%29.md) | Verordnung über die Verhängung von Ordnungsbussen durch die Gemeinden Corminbœuf, Freiburg, Givisiez, Granges-Paccot, Marly, Matran, Villars-sur-Glâne, Bulle, Murten, Romont, Estavayer und Châtel-Saint-Denis (COVID-19) |  | 2021-03-09 | 2021-03-09 |
 | [821.40.52](821.40.52%20Verordnung%20%C3%BCber%20eine%20zeitlich%20begrenzte%20%C3%84nderung%20bestimmter%20Fristen%20der%20Gesetzgebung%E2%80%A6.md) | Verordnung über eine zeitlich begrenzte Änderung bestimmter Fristen der Gesetzgebung über die Gemeinden |  | 2020-05-29 | 2020-09-11 |
-| [821.40.53](821.40.53%20Verordnung%20zur%20Unterst%C3%BCtzung%20der%20Wiederankurbelung%20des%20lokalen%20Handels.md) | Verordnung zur Unterstützung der Wiederankurbelung des lokalen Handels |  | 2020-06-03 | 2020-11-24 |
+| [821.40.53](821.40.53%20Verordnung%20zur%20Unterst%C3%BCtzung%20der%20Wiederankurbelung%20des%20lokalen%20Handels.md) | Verordnung zur Unterstützung der Wiederankurbelung des lokalen Handels |  | 2020-06-03 | 2021-05-01 |
 | [821.40.54](821.40.54%20Verordnung%20%C3%BCber%20die%20Gew%C3%A4hrung%20einer%20Pr%C3%A4mie%20f%C3%BCr%20die%20Verwendung%20von%20Holz%20aus%20dem%20Kanton%E2%80%A6%20%28Pr%C3%A4mHolzV%29.md) | Verordnung über die Gewährung einer Prämie für die Verwendung von Holz aus dem Kanton Freiburg auf dem Bau | PrämHolzV | 2021-01-01 | 2021-01-01 |
 | [821.40.55](821.40.55%20Verordnung%20zur%20Unterst%C3%BCtzung%20digitaler%20Technologien%20in%20der%20Milchwirtschaft.md) | Verordnung zur Unterstützung digitaler Technologien in der Milchwirtschaft |  | 2021-01-01 | 2021-01-01 |
+| [821.40.56](821.40.56%20Verordnung%20zur%20Unterst%C3%BCtzung%20von%20Anlagen%20zur%20Abw%C3%A4rmenutzung%20in%20der%20Landwirtschaft.md) | Verordnung zur Unterstützung von Anlagen zur Abwärmenutzung in der Landwirtschaft |  | 2021-05-01 | 2021-05-01 |
 | [821.40.61](821.40.61%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20infolge%20des%20Coronavirus%20%28WMV-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen infolge des Coronavirus | WMV-COVID-19 | 2020-03-13 | 2020-09-11 |
 | [821.40.62](821.40.62%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20zur%20Abfederung%20der%20Auswirkungen%E2%80%A6%20%28WMT-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus im Tourismusbereich | WMT-COVID-19 | 2020-04-01 | 2020-09-11 |
 | [821.40.63](821.40.63%20Verordnung%20%C3%BCber%20wirtschaftliche%20Massnahmen%20zur%20Abfederung%20der%20Auswirkungen%E2%80%A6%20%28WMHV-COVID-19%29.md) | Verordnung über wirtschaftliche Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge für Härtefälle | WMHV-COVID-19 | 2020-04-24 | 2021-03-05 |
