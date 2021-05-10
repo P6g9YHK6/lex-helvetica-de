@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 83](https://img.shields.io/badge/Erlasse-83-A3261F)
+![Erlasse: 84](https://img.shields.io/badge/Erlasse-84-A3261F)
 
 ## Erlasse
 
@@ -91,3 +91,4 @@
 | [0.362.380.094](0.362.380.094%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%202020-1543%E2%80%A6%20%282020%29.md) | Notenaustausch vom 19. November 2020 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) 2020/1543 zur Änderung der Verordnung (EU) Nr. 514/2014 in Bezug auf das Verfahren zur Aufhebung von Mittelbindungen (Weiterentwicklung des Schengen-Besitzstands) |  | 2020-11-19 | 2020-11-19 ([AS 2020 5177](https://fedlex.data.admin.ch/eli/oc/2020/898)) |
 | [0.362.380.095](0.362.380.095%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Richtlinie%20%28EU%29%202021-555%E2%80%A6%20%282021%29.md) | Notenaustausch vom 15. April 2021 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Richtlinie (EU) 2021/555 über die Kontrolle des Erwerbs und des Besitzes von Waffen (kodifizierter Text) (Weiterentwicklung des Schengen-Besitzstands) |  | 2021-04-15 | 2021-04-15 ([AS 2021 257](https://fedlex.data.admin.ch/eli/oc/2021/257)) |
 | [0.362.380.096](0.362.380.096%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%202018-1240%E2%80%A6%20%282018%29.md) | Notenaustausch vom 11. Oktober 2018 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) 2018/1240 über die Einrichtung eines Europäischen Reiseinformations- und -genehmigungssystems (ETIAS) und zur Änderung der Verordnungen (EU) Nr. 1077/2011, (EU) Nr. 515/2014, (EU) 2016/399, (EU) 2016/1624 und (EU) 2017/2226 (Weiterentwicklung des Schengen-Besitzstands) |  | 2021-01-15 | 2021-01-15 ([AS 2023 497](https://fedlex.data.admin.ch/eli/oc/2023/497)) |
+| [0.362.380.097](0.362.380.097%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%202018-1860%E2%80%A6%20%282018%29.md) | Notenaustausch vom 20. Dezember 2018 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) 2018/1860 über die Nutzung des Schengener Informationssystems für die Rückkehr illegal aufhältiger Drittstaatsangehöriger (Weiterentwicklung des Schengen-Besitzstands) |  | 2021-05-11 | 2021-05-11 ([AS 2021 366](https://fedlex.data.admin.ch/eli/oc/2021/366)) |
