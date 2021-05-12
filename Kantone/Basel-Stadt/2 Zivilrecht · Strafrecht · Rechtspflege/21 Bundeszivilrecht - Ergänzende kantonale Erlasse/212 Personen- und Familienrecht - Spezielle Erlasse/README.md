@@ -2,14 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [212.100](212.100%20Kantonale%20Zivilstandsverordnung.md) | Kantonale Zivilstandsverordnung |  | 2005-05-19 | 2018-01-01 ([BS 2017-168](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/494/pdf_file)) |
-| [212.150](212.150%20Gesetz%20betreffend%20Einf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20das%20Internationale%20Privatrecht.md) | Gesetz betreffend Einführung des Bundesgesetzes über das Internationale Privatrecht |  | 1988-01-01 | 1988-01-01 |
 | [212.200](212.200%20Verordnung%20%C3%BCber%20das%20Inkasso%20und%20die%20Bevorschussung%E2%80%A6%20%28Alimentenbevorschussungsverordnung%2C%20ABVV%29.md) | Verordnung über das Inkasso und die Bevorschussung von Unterhaltsbeiträgen | Alimentenbevorschussungsverordnung, ABVV | 2002-09-01 | 2013-01-01 |
 | [212.250](212.250%20Verordnung%20%C3%BCber%20die%20Aufnahme%2C%20Betreuung%20und%20F%C3%B6rderung%E2%80%A6%20%28Kinder-%20und%20Jugendheimverordnung%2C%20KJHVO%29.md) | Verordnung über die Aufnahme, Betreuung und Förderung von Kindern und Jugendlichen in Heimen | Kinder- und Jugendheimverordnung, KJHVO | 2004-01-01 | 2017-01-01 ([BS 2016-114](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/265/pdf_file)) |
 | [212.260](212.260%20Verordnung%20%C3%BCber%20die%20Aufnahme%2C%20Betreuung%20und%20F%C3%B6rderung%20von%20Kindern%E2%80%A6%20%28Pflegefamilienverordnung%2C%20PFVO%29.md) | Verordnung über die Aufnahme, Betreuung und Förderung von Kindern und Jugendlichen in Familienpflege | Pflegefamilienverordnung, PFVO | 2017-01-01 | 2017-01-01 ([BS 2016-116](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/266/pdf_file)) |
