@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -17,7 +17,6 @@
 | [812.212.24](812.212.24%20Verordnung%20des%20Schweizerischen%20Heilmittelinstituts%20%C3%BCber%20die%20vereinfachte%20Zulassung%E2%80%A6.md) | Verordnung vom 7. September 2018 des Schweizerischen Heilmittelinstituts über die vereinfachte Zulassung und das Meldeverfahren von Komplementär- und Phytoarzneimitteln (Komplementär- und Phytoarzneimittelverordnung, KPAV) | KPAV | 2019-01-01 | 2019-01-01 ([AS 2018 3675](https://fedlex.data.admin.ch/eli/oc/2018/591)) |
 | [812.212.27](812.212.27%20Verordnung%20%C3%BCber%20die%20Tierarzneimittel%20%28Tierarzneimittelverordnung%2C%20TAMV%29.md) | Verordnung vom 18. August 2004 über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV) | TAMV | 2004-09-01 | 2020-07-01 ([AS 2020 2441](https://fedlex.data.admin.ch/eli/oc/2020/459)) |
 | [812.212.5](812.212.5%20Verordnung%20%C3%BCber%20die%20Arzneimittelwerbung%20%28Arzneimittel-Werbeverordnung%2C%20AWV%29.md) | Verordnung vom 17. Oktober 2001 über die Arzneimittelwerbung (Arzneimittel-Werbeverordnung, AWV) | AWV | 2002-01-01 | 2020-01-01 ([AS 2019 1395](https://fedlex.data.admin.ch/eli/oc/2019/273)) |
-| [812.213](812.213%20Medizinprodukteverordnung%20%28MepV%29%20%282001%29.md) | Medizinprodukteverordnung vom 17. Oktober 2001 (MepV) | MepV | 2002-01-01 | - |
 | [812.213](812.213%20Medizinprodukteverordnung%20%28MepV%29.md) | Medizinprodukteverordnung vom 1. Juli 2020 (MepV) | MepV | 2021-05-26 | 2021-05-26 ([AS 2021 260](https://fedlex.data.admin.ch/eli/oc/2021/260)) |
 | [812.213.6](812.213.6%20Verordnung%20betreffend%20die%20Liste%20der%20verschreibungspflichtigen%20Medizinprodukte%20%28VLvM%29.md) | Verordnung vom 22. Juni 2006 betreffend die Liste der verschreibungspflichtigen Medizinprodukte (VLvM) | VLvM | 2006-10-01 | 2006-10-01 ([AS 2006 3679](https://fedlex.data.admin.ch/eli/oc/2006/560)) |
 | [812.214.11](812.214.11%20Verordnung%20des%20Schweizerischen%20Heilmittelinstituts%20%C3%BCber%20den%20Erlass%20der%20Pharmakop%C3%B6e%E2%80%A6.md) | Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern |  | 2002-01-01 | 2021-04-01 ([AS 2020 6447](https://fedlex.data.admin.ch/eli/oc/2020/1057)) |
