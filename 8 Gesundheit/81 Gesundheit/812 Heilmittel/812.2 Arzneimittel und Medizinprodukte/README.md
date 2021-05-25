@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [812.212.24](812.212.24%20Verordnung%20des%20Schweizerischen%20Heilmittelinstituts%20%C3%BCber%20die%20vereinfachte%20Zulassung%E2%80%A6.md) | Verordnung vom 7. September 2018 des Schweizerischen Heilmittelinstituts über die vereinfachte Zulassung und das Meldeverfahren von Komplementär- und Phytoarzneimitteln (Komplementär- und Phytoarzneimittelverordnung, KPAV) | KPAV | 2019-01-01 | 2019-01-01 ([AS 2018 3675](https://fedlex.data.admin.ch/eli/oc/2018/591)) |
 | [812.212.27](812.212.27%20Verordnung%20%C3%BCber%20die%20Tierarzneimittel%20%28Tierarzneimittelverordnung%2C%20TAMV%29.md) | Verordnung vom 18. August 2004 über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV) | TAMV | 2004-09-01 | 2020-07-01 ([AS 2020 2441](https://fedlex.data.admin.ch/eli/oc/2020/459)) |
 | [812.212.5](812.212.5%20Verordnung%20%C3%BCber%20die%20Arzneimittelwerbung%20%28Arzneimittel-Werbeverordnung%2C%20AWV%29.md) | Verordnung vom 17. Oktober 2001 über die Arzneimittelwerbung (Arzneimittel-Werbeverordnung, AWV) | AWV | 2002-01-01 | 2020-01-01 ([AS 2019 1395](https://fedlex.data.admin.ch/eli/oc/2019/273)) |
+| [812.213](812.213%20Medizinprodukteverordnung%20%28MepV%29.md) | Medizinprodukteverordnung vom 1. Juli 2020 (MepV) | MepV | 2021-05-26 | 2021-05-26 ([AS 2020 2977](https://fedlex.data.admin.ch/eli/oc/2020/552)) |
 | [812.214.11](812.214.11%20Verordnung%20des%20Schweizerischen%20Heilmittelinstituts%20%C3%BCber%20den%20Erlass%20der%20Pharmakop%C3%B6e%E2%80%A6.md) | Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern |  | 2002-01-01 | 2021-04-01 ([AS 2020 6447](https://fedlex.data.admin.ch/eli/oc/2020/1057)) |
 | [812.214.31](812.214.31%20Verordnung%20%C3%BCber%20die%20Integrit%C3%A4t%20und%20Transparenz%20im%20Heilmittelbereich%20%28VITH%29.md) | Verordnung vom 10. April 2019 über die Integrität und Transparenz im Heilmittelbereich (VITH) | VITH | 2020-01-01 | 2020-01-01 ([AS 2019 1395](https://fedlex.data.admin.ch/eli/oc/2019/273)) |
 | [812.214.4](812.214.4%20Verordnung%20%C3%BCber%20das%20Informationssystem%20Antibiotika%20in%20der%20Veterin%C3%A4rmedizin%20%28ISABV-V%29.md) | Verordnung vom 31. Oktober 2018 über das Informationssystem Antibiotika in der Veterinärmedizin (ISABV-V) | ISABV-V | 2019-01-01 | 2019-10-01 ([AS 2018 4353](https://fedlex.data.admin.ch/eli/oc/2018/702)) |
