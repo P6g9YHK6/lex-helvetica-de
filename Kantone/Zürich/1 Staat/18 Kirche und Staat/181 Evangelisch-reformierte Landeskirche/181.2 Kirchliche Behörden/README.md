@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [181.20](181.20%20Verordnung%20%C3%BCber%20die%20Wahl%20der%20Kirchensynode%20%28Synodalwahlverordnung%29.md) | Verordnung über die Wahl der Kirchensynode | Synodalwahlverordnung | 2010-07-01 | 2013-10-01 |
-| [181.21](181.21%20Gesch%C3%A4ftsordnung%20der%20Evangelisch-reformierten%20Kirchensynode%20des%20Kantons%20Z%C3%BCrich.md) | Geschäftsordnung der Evangelisch-reformierten Kirchensynode des Kantons Zürich |  | 2006-03-01 | 2020-12-01 |
+| [181.21](181.21%20Gesch%C3%A4ftsordnung%20der%20Evangelisch-reformierten%20Kirchensynode%20des%20Kantons%20Z%C3%BCrich.md) | Geschäftsordnung der Evangelisch-reformierten Kirchensynode des Kantons Zürich |  | 2006-03-01 | 2021-06-01 |
 | [181.22](181.22%20Gesch%C3%A4ftsordnung%20des%20Kirchenrates%20%28GO%20KR%29.md) | Geschäftsordnung des Kirchenrates | GO KR | 1983-09-21 | 2020-11-01 |
 | [181.23](181.23%20Gesch%C3%A4ftsordnung%20der%20Rekurskommission%20der%20Evangelisch-reformierten%20Landeskirche%20des%20Kantons%20Z%C3%BCrich.md) | Geschäftsordnung der Rekurskommission der Evangelisch-reformierten Landeskirche des Kantons Zürich |  | 2011-07-01 | 2019-01-01 |
 | [181.25](181.25%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digungen%20an%20Mitglieder%20landeskirchlicher%E2%80%A6%20%28Entsch%C3%A4digungsverordnung%29.md) | Verordnung über die Entschädigungen an Mitglieder landeskirchlicher Behörden, Organe und Kommissionen | Entschädigungsverordnung | 1992-01-01 | 2015-01-01 |
