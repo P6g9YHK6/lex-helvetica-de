@@ -4,7 +4,7 @@ nr: "835a"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 short: "VCov19"
 link: "https://www.lexfind.ch/fe/de/tol/33004"
-version_date: "2021-05-01"
+version_date: "2021-06-01"
 type: "Verordnung"
 in_force_since: "2020-10-17"
 source_format: "pdf"
@@ -12,17 +12,17 @@ source_format: "pdf"
 
 # Nr. 835a Verordnung über Massnahmen zur Bekämpfung der Covid-19- Epidemie (VCov19)
 
-## vom 13. Oktober 2020 (Stand 1. Mai 2021)
+## vom 13. Oktober 2020 (Stand 1. Juni 2021)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012[^vom_13_oktober_2020_stand_1_mai_2021-1], Artikel 8 der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^vom_13_oktober_2020_stand_1_mai_2021-2] und § 54 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^vom_13_oktober_2020_stand_1_mai_2021-3], auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012[^vom_13_oktober_2020_stand_1_juni_2021-1], Artikel 8 der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^vom_13_oktober_2020_stand_1_juni_2021-2] und § 54 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^vom_13_oktober_2020_stand_1_juni_2021-3], auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_13_oktober_2020_stand_1_mai_2021-1]: SR 818.101
-[^vom_13_oktober_2020_stand_1_mai_2021-2]: SR 818.101.26
-[^vom_13_oktober_2020_stand_1_mai_2021-3]: SRL Nr. 800 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. K 2020 3305 | G 2020-074 
+[^vom_13_oktober_2020_stand_1_juni_2021-1]: SR 818.101
+[^vom_13_oktober_2020_stand_1_juni_2021-2]: SR 818.101.26
+[^vom_13_oktober_2020_stand_1_juni_2021-3]: SRL Nr. 800 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. K 2020 3305 | G 2020-074 
 
 ### 1 Gegenstand und Zweck
 
@@ -44,35 +44,11 @@ beschliesst:
 
 #### §
 
-3 Erhebung und Meldung von Kontaktdaten in Restaurations-, Bar- und Clubbetrieben *
+### 3 * … *
 
-<sup>1</sup> Restaurations-, Bar- und Clubbetriebe, welche die Kontaktdaten gemäss Artikel 5 der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^x-1] erheben, geben der Dienststelle Gesundheit und Sport folgende Angaben bekannt: * a. Name oder Bezeichnung sowie Adresse des Betriebes, b. Name, Vorname, Adresse, Mobiltelefonnummer und E-Mail-Adresse der für den Betrieb verantwortlichen Person, c. E-Mail-Adresse und Mobiltelefonnummer von maximal drei Personen, welche der Dienststelle Gesundheit und Sport auf einmaliges Ersuchen die Besucherliste eines jeden Tages oder Abends innert zwei Stunden übermitteln können; mindestens eine dieser Kontaktpersonen muss täglich zwischen 7.00 Uhr und 22.00 Uhr erreichbar sein.
+#### § 3<sup>bis</sup> * … <a id="art-3bis"></a>
 
-<sup>2</sup> Sie erheben folgende Kontaktdaten der Gäste vor deren Einlass: a. Name, Vorname und Postleitzahl des Wohnortes, b. Telefonnummer, c. E-Mail-Adresse, d. Zeit des Eintritts und des Austritts aus dem Betrieb.
-
-<sup>3</sup> Die Betriebe sind bei der Erhebung der Kontaktdaten verpflichtet, die Gäste vor deren Einlass zweifelsfrei anhand eines amtlichen Ausweises zu identifizieren. Sie müssen die Telefonnummer mindestens stichprobeweise bei 20 Prozent der Gäste auf ihre Richtigkeit überprüfen und die von ihnen geprüften Nummern bei den Kontaktangaben markieren. Die erhobenen Kontaktdaten pro Tag sind so zu verwalten, dass sie auf Verlangen der Dienststelle Gesundheit und Sport innert zwei Stunden elektronisch in gegliederter Form übermittelt werden können.
-
-<sup>4</sup> Die Betriebe dürfen die erhobenen Kontaktdaten zu keinem andern Zweck verwenden. Sie stellen sicher, dass die Daten vierzehn Tage nach der Erhebung vernichtet werden.
-
-<sup>5</sup> Die Absätze 2–4 gelten sinngemäss auch für das Personal der Betriebe. 3
-
-[^x-1]: SR 818.101.26
-
-#### §
-
-3<sup>bis</sup> * Betriebskantinen für Berufstätige im Ausseneinsatz
-
-<sup>1</sup> Restaurationsbetriebe, die in Innenbereichen Berufschauffeurinnen und -chauffeuren, Berufsleuten, die im Freien arbeiten müssen, namentlich in der Landwirtschaft und im Bausektor, sowie Handwerkerinnen und Handwerkern und Berufstätigen auf Montage offenstehen, melden ihr diesbezügliches Angebot vorgängig der Luzerner Polizei (Abteilung Gastgewerbe und Gewerbepolizei).
-
-<sup>2</sup> Die Betriebe verwalten die von ihnen pro Tag erhobenen Kontaktdaten so, dass sie der Dienststelle Gesundheit und Sport auf Verlangen innert zwei Stunden elektronisch in gegliederter Form übermittelt werden können. Die Kontaktdaten dürfen zu keinem andern Zweck verwendet werden. Die Betriebe stellen sicher, dass die Daten vierzehn Tage nach der Erhebung vernichtet werden.
-
-#### §
-
-3a * Spitäler, Alters- und Pflegeheime und Kurhäuser *
-
-<sup>1</sup> In Spitälern, Alters- und Pflegeheimen und Kurhäusern ist pro Tag und Patient und Patientin, Bewohner und Bewohnerin oder Gast der Besuch von maximal zwei engsten Verwandten oder engsten Bezugspersonen zulässig. Die Leitung der Einrichtung kann weiter gehende Einschränkungen des Besuchsrechts vorsehen, wenn es die Lage erfordert, oder in Ausnahmefällen zusätzliche Besucherinnen und Besucher bewilligen, insbesondere bei einer Verschlechterung des gesundheitlichen Zustandes, bei psychischen Krisen und bei palliativen Situationen. *
-
-<sup>2</sup> Die Leitung der Einrichtung regelt die Einzelheiten unter Berücksichtigung des massgebenden Schutzkonzeptes. *
+#### § 3a * … * <a id="art-3a"></a>
 
 #### §
 
@@ -92,7 +68,7 @@ beschliesst:
 
 4a * Öffentlicher Verkehr
 
-<sup>1</sup> Das eigenfinanzierte Nachtnetz-Angebot der Transportunternehmen auf den Linien des öffentlichen Personenverkehrs ist einzustellen. 4
+<sup>1</sup> Das eigenfinanzierte Nachtnetz-Angebot der Transportunternehmen auf den Linien des öffentlichen Personenverkehrs ist einzustellen.
 
 ### 3 Massnahmen gegenüber Personen *
 
@@ -102,21 +78,17 @@ beschliesst:
 
 <sup>1</sup> … *
 
-<sup>2</sup> … *
+<sup>2</sup> … * 3
 
 <sup>3</sup> … *
 
-<sup>4</sup> Betreiberinnen und Betreiber von Einrichtungen und Betrieben, in deren öffentlich zugänglichen Innenräumen die Maskenpflicht gemäss Artikel 3b Absatz 1 der Covid-19- Verordnung besondere Lage[^x-2] gilt, haben die Kundinnen und Kunden beziehungsweise die Besucherinnen und Besucher durch gut sichtbare Hinweisschilder bei den Eingängen auf die Maskenpflicht hinzuweisen. Sie sind verpflichtet, die Maskenpflicht in ihrer Einrichtung oder Betrieb durchzusetzen. Personen, die keine Gesichtsmaske tragen, sind auf die Maskenpflicht aufmerksam zu machen. Bei unberechtigter Weigerung, der Maskenpflicht nachzukommen, ist ihnen der Zutritt zu verweigern beziehungsweise sind sie aus der Einrichtung oder dem Betrieb zu verweisen. *
+<sup>4</sup> Betreiberinnen und Betreiber von Einrichtungen und Betrieben, in deren öffentlich zugänglichen Innenräumen die Maskenpflicht gemäss Artikel 3b Absatz 1 der Covid-19- Verordnung besondere Lage[^x-1] gilt, haben die Kundinnen und Kunden beziehungsweise die Besucherinnen und Besucher durch gut sichtbare Hinweisschilder bei den Eingängen auf die Maskenpflicht hinzuweisen. Sie sind verpflichtet, die Maskenpflicht in ihrer Einrichtung oder Betrieb durchzusetzen. Personen, die keine Gesichtsmaske tragen, sind auf die Maskenpflicht aufmerksam zu machen. Bei unberechtigter Weigerung, der Maskenpflicht nachzukommen, ist ihnen der Zutritt zu verweigern beziehungsweise sind sie aus der Einrichtung oder dem Betrieb zu verweisen. *
 
-[^x-2]: SR 818.101.26
+[^x-1]: SR 818.101.26
 
 #### § 5a * … <a id="art-5a"></a>
 
-#### §
-
-5b * Personentransporte im Individualverkehr
-
-<sup>1</sup> In geschlossenen Privat- und Transportfahrzeugen gilt eine Maskenpflicht, wenn Personen transportiert werden, die nicht im gleichen Haushalt leben.
+#### § 5b * … <a id="art-5b"></a>
 
 #### §
 
@@ -134,8 +106,6 @@ beschliesst:
 
 ### § 8a * … <a id="art-8a"></a>
 
-5
-
 ### 4 Schlussbestimmungen
 
 #### §
@@ -150,11 +120,11 @@ beschliesst:
 
 <sup>1</sup> Die Verordnung tritt am 17. Oktober 2020 in Kraft. *
 
-<sup>2</sup> … *
+<sup>2</sup> … * 4
 
-<sup>2bis</sup> Die §§ 3<sup>bis</sup>, 3a, 4a, 5 und 5b gelten bis 31. Mai 2021. *
+<sup>2bis</sup> Die §§ 4a und 5 gelten bis 30. Juni 2021. *
 
-<sup>2ter</sup> Der § 3b gilt bis 10. Juli 2021. * 6
+<sup>2ter</sup> Der § 3b gilt bis 10. Juli 2021. * 5
 
 Änderungstabelle - nach Paragraf
 
@@ -196,15 +166,21 @@ beschliesst:
 
 #### § 3 <sup>29.10.2020</sup> <sup>31.10.2020</sup> <sup>Titel geändert</sup> <sup>G 2020-080</sup> <a id="art-3"></a>
 
+#### § 3 <sup>28.05.2021</sup> <sup>01.06.2021</sup> <sup>aufgehoben</sup> <sup>G 2021-038</sup> <a id="art-3-2"></a>
+
 | § 3 Abs. 1 | 20.10.2020 | 21.10.2020 | geändert | G 2020-075 |
 |---|---|---|---|---|
 | § 3 Abs. 1 | 29.10.2020 | 31.10.2020 | geändert | G 2020-080 |
 
-#### § 3<sup>bis</sup> <sup>20.04.2021</sup> <sup>21.04.2021</sup> <sup>eingefügt</sup> <sup>G 2021-032</sup> <a id="art-3bis"></a>
+#### § 3<sup>bis</sup> <sup>20.04.2021</sup> <sup>21.04.2021</sup> <sup>eingefügt</sup> <sup>G 2021-032</sup> <a id="art-3bis-2"></a>
 
-#### § 3a <sup>23.10.2020</sup> <sup>24.10.2020</sup> <sup>eingefügt</sup> <sup>G 2020-076</sup> <a id="art-3a"></a>
+#### § 3<sup>bis</sup> <sup>28.05.2021</sup> <sup>01.06.2021</sup> <sup>aufgehoben</sup> <sup>G 2021-038</sup> <a id="art-3bis-3"></a>
 
-#### § 3a <sup>29.10.2020</sup> <sup>31.10.2020</sup> <sup>Titel geändert</sup> <sup>G 2020-080</sup> <a id="art-3a-2"></a>
+#### § 3a <sup>23.10.2020</sup> <sup>24.10.2020</sup> <sup>eingefügt</sup> <sup>G 2020-076</sup> <a id="art-3a-2"></a>
+
+#### § 3a <sup>29.10.2020</sup> <sup>31.10.2020</sup> <sup>Titel geändert</sup> <sup>G 2020-080</sup> <a id="art-3a-3"></a>
+
+#### § 3a <sup>28.05.2021</sup> <sup>01.06.2021</sup> <sup>aufgehoben</sup> <sup>G 2021-038</sup> <a id="art-3a-4"></a>
 
 | § 3a Abs. 1 | 29.10.2020 | 31.10.2020 | geändert | G 2020-080 |
 |---|---|---|---|---|
@@ -231,7 +207,9 @@ beschliesst:
 
 #### § 5a <sup>29.10.2020</sup> <sup>31.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-080</sup> <a id="art-5a-3"></a>
 
-#### § 5b <sup>23.10.2020</sup> <sup>24.10.2020</sup> <sup>eingefügt</sup> <sup>G 2020-076</sup> <a id="art-5b"></a>
+#### § 5b <sup>23.10.2020</sup> <sup>24.10.2020</sup> <sup>eingefügt</sup> <sup>G 2020-076</sup> <a id="art-5b-2"></a>
+
+#### § 5b <sup>28.05.2021</sup> <sup>01.06.2021</sup> <sup>aufgehoben</sup> <sup>G 2021-038</sup> <a id="art-5b-3"></a>
 
 #### § 6 <sup>20.10.2020</sup> <sup>21.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-075</sup> <a id="art-6"></a>
 
@@ -254,7 +232,13 @@ beschliesst:
 | § 10 Abs. 2bis | 19.01.2021 | 23.01.2021 | geändert | G 2021-009 |
 | § 10 Abs. 2bis | 25.02.2021 | 01.03.2021 | geändert | G 2021-012 |
 | § 10 Abs. 2bis | 30.03.2021 | 01.04.2021 | geändert | G 2021-019 |
+
+6
+
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
 | § 10 Abs. 2bis | 20.04.2021 | 21.04.2021 | geändert | G 2021-032 |
+| § 10 Abs. 2bis | 28.05.2021 | 01.06.2021 | geändert | G 2021-038 |
 | § 10 Abs. 2ter | 15.04.2021 | 01.05.2021 | eingefügt | G 2021-030 |
 
 7
@@ -324,3 +308,13 @@ beschliesst:
 | 20.04.2021 | 21.04.2021 | § 2a | aufgehoben | G 2021-032 |
 | 20.04.2021 | 21.04.2021 | § 3bis | eingefügt | G 2021-032 |
 | 20.04.2021 | 21.04.2021 | § 10 Abs. 2bis | geändert | G 2021-032 |
+| 28.05.2021 | 01.06.2021 | § 3 | aufgehoben | G 2021-038 |
+| 28.05.2021 | 01.06.2021 | § 3bis | aufgehoben | G 2021-038 |
+
+8
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 28.05.2021 | 01.06.2021 | § 3a | aufgehoben | G 2021-038 |
+| 28.05.2021 | 01.06.2021 | § 5b | aufgehoben | G 2021-038 |
+| 28.05.2021 | 01.06.2021 | § 10 Abs. 2bis | geändert | G 2021-038 |
