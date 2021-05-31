@@ -4,7 +4,7 @@ nr: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 short: "Regierungs- und Verwaltungsorganisationsverordnung; RVOV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.3.3"
-version_date: "2019-08-01"
+version_date: "2021-06-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.08.2019)
+Vom 21.03.2006 (Stand 01.06.2021)
 
 Der Regierungsrat,
 
@@ -644,9 +644,10 @@ verordnet:
   - 2. Abteilung Regionalpolizei
   - 3. Abteilung Kriminalpolizei
 - c. Hauptabteilung Militär und Zivilschutz
-  - 0.1. Militärverwaltung und Kreiskommando
-  - 0.2. Zivilschutz
-  - 1. Abteilung Militärbetriebe
+  - 0.1.–0.2. …
+  - 1. Abteilung Militär
+  - 2. Abteilung Zivilschutz
+  - 2.1. Schutzbauten
 - d. Hauptabteilung Justiz
   - 1. Abteilung Verwaltungspolizei
   - 1.1. Gewerbepolizei
@@ -743,3 +744,8 @@ SBE IX/6 318
 | 18.06.2019 | 01.08.2019 | Art. A2-3 Abs. 1, c., 4. | geändert | SBE 2019 27 |
 | 18.06.2019 | 01.08.2019 | Art. A2-3 Abs. 1, c., 5. | aufgehoben | SBE 2019 27 |
 | 25.06.2019 | 01.07.2019 | Art. A2-6 Abs. 1, d., 1.4. | eingefügt | SBE 2019 13 |
+| 04.05.2021 | 01.06.2021 | Art. A2-6 Abs. 1, c., 0.1. | aufgehoben | SBE 2021 13 |
+| 04.05.2021 | 01.06.2021 | Art. A2-6 Abs. 1, c., 0.2. | aufgehoben | SBE 2021 13 |
+| 04.05.2021 | 01.06.2021 | Art. A2-6 Abs. 1, c., 1. | geändert | SBE 2021 13 |
+| 04.05.2021 | 01.06.2021 | Art. A2-6 Abs. 1, c., 2. | eingefügt | SBE 2021 13 |
+| 04.05.2021 | 01.06.2021 | Art. A2-6 Abs. 1, c., 2.1. | eingefügt | SBE 2021 13 |
