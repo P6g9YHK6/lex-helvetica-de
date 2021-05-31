@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [2.3229](2.3229%20Reglement%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20der%20Landgerichtspr%C3%A4sidien%20I%20und%20II%20Uri.md) | Reglement über die Zuständigkeit der Landgerichtspräsidien I und II Uri |  | 2020-01-01 | 2020-01-01 |
 | [2.3231](2.3231%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20und%20Entsch%C3%A4digungen%20vor%20Gerichtsbeh%C3%B6rden%20%28Gerichtsgeb%C3%BChrenverordnung%29.md) | Verordnung über die Gebühren und Entschädigungen vor Gerichtsbehörden | Gerichtsgebührenverordnung | 1995-06-01 | 2020-01-01 |
 | [2.3232](2.3232%20Reglement%20%C3%BCber%20die%20Geb%C3%BChren%20und%20Entsch%C3%A4digungen%20vor%20Gerichtsbeh%C3%B6rden%20%28Gerichtsgeb%C3%BChrenreglement%29.md) | Reglement über die Gebühren und Entschädigungen vor Gerichtsbehörden | Gerichtsgebührenreglement | 2001-01-01 | 2011-01-01 |
+| [2.3243](2.3243%20Reglement%20%C3%BCber%20die%20Akkreditierung%20von%20Medienschaffenden%20an%20den%20Urner%20Gerichten.md) | Reglement über die Akkreditierung von Medienschaffenden an den Urner Gerichten |  | 2021-06-01 | 2021-06-01 |
