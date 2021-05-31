@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [169.81](169.81%20Verordnung%20%C3%BCber%20die%20Notariatsgeb%C3%BChren%20%28GebVN%29.md) | Verordnung über die Notariatsgebühren | GebVN | 2006-07-01 | 2006-07-01 |
+| [169.81](169.81%20Verordnung%20%C3%BCber%20die%20Notariatsgeb%C3%BChren%20%28GebVN%29.md) | Verordnung über die Notariatsgebühren | GebVN | 2006-07-01 | 2021-06-01 ([BE 21-039](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3875/pdf_file)) |
