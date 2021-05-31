@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [772.301](772.301%20Verordnung%20zur%20Einf%C3%BChrung%20des%20neuen%20IWB-Gesetzes.md) | Verordnung zur Einführung des neuen IWB-Gesetzes |  | 2010-01-01 | 2010-01-01 |
 | [772.310](772.310%20Verordnung%20betreffend%20Organisation%20der%20Energie-%20und%20Trinkwasserversorgung.md) | Verordnung betreffend Organisation der Energie- und Trinkwasserversorgung |  | 1996-03-21 | 2010-01-01 |
 | [772.350](772.350%20Verordnung%20betreffend%20die%20von%20den%20IWB%20Industrielle%20Werke%20Basel%20zu%20entrichtende%20Konzessionsgeb%C3%BChr.md) | Verordnung betreffend die von den IWB Industrielle Werke Basel zu entrichtende Konzessionsgebühr |  | 2010-12-30 | 2018-03-01 ([BS 2018-014](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/493/pdf_file)) |
+| [772.380](772.380%20Ausf%C3%BChrungsbestimmungen%20von%20IWB%20Industrielle%20Werke%20Basel%20zur%20Datenbearbeitung%E2%80%A6%20%28AB%20IWB%20Datenbearbeitung%29.md) | Ausführungsbestimmungen von IWB Industrielle Werke Basel zur Datenbearbeitung mittels intelligenter Messsysteme | AB IWB Datenbearbeitung | 2021-06-01 | 2021-06-01 ([BS RS-BS75-0000000099](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1106/pdf_file)) |
 | [772.400](772.400%20Ausf%C3%BChrungsbestimmungen%20von%20IWB%20Industrielle%20Werke%20Basel%20f%C3%BCr%20Leistungen%20im%20Bereich%20Elektrizit%C3%A4t.md) | Ausführungsbestimmungen von IWB Industrielle Werke Basel für Leistungen im Bereich Elektrizität |  | 2001-11-01 | 2020-07-01 ([BS RS-BS75-0000000078](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/894/pdf_file)) |
 | [772.420](772.420%20Geb%C3%BChrentarif%20der%20IWB%20Industrielle%20Werke%20Basel%20betreffend%20den%20Anschluss%20und%20die%20Nutzung%20des%20Netzes%E2%80%A6.md) | Gebührentarif der IWB Industrielle Werke Basel betreffend den Anschluss und die Nutzung des Netzes für elektrische Energie |  | 2007-01-01 | 2020-07-01 ([BS RS-BS75-0000000075](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/893/pdf_file)) |
 | [772.430](772.430%20Geb%C3%BChrentarif%20der%20IWB%20Industrielle%20Werke%20Basel%20f%C3%BCr%20die%20elektrische%20Energie.md) | Gebührentarif der IWB Industrielle Werke Basel für die elektrische Energie |  | 2004-02-22 | 2019-01-01 ([BS 2018-088](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/574/pdf_file)) |
