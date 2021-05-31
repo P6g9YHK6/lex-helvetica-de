@@ -2,16 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [351.1](351.1%20Bundesgesetz%20%C3%BCber%20internationale%20Rechtshilfe%20in%20Strafsachen%20%28Rechtshilfegesetz%2C%20IRSG%29.md) | Bundesgesetz vom 20. März 1981 über internationale Rechtshilfe in Strafsachen (Rechtshilfegesetz, IRSG) | IRSG | 1983-01-01 | 2019-03-01 ([AS 2002 1493](https://fedlex.data.admin.ch/eli/oc/2002/237)) |
+| [351.1](351.1%20Bundesgesetz%20%C3%BCber%20internationale%20Rechtshilfe%20in%20Strafsachen%20%28Rechtshilfegesetz%2C%20IRSG%29.md) | Bundesgesetz vom 20. März 1981 über internationale Rechtshilfe in Strafsachen (Rechtshilfegesetz, IRSG) | IRSG | 1983-01-01 | 2021-06-01 ([AS 2021 233](https://fedlex.data.admin.ch/eli/oc/2021/233)) |
 | [351.11](351.11%20Verordnung%20%C3%BCber%20internationale%20Rechtshilfe%20in%20Strafsachen%20%28Rechtshilfeverordnung%2C%20IRSV%29.md) | Verordnung vom 24. Februar 1982 über internationale Rechtshilfe in Strafsachen (Rechtshilfeverordnung, IRSV) | IRSV | 1983-01-01 | 2020-11-01 ([AS 2003 3669](https://fedlex.data.admin.ch/eli/oc/2003/518)) |
 | [351.12](351.12%20Verordnung%20%C3%BCber%20das%20elektronische%20Personen-%2C%20Akten-%20und%20Gesch%C3%A4ftsverwaltungssystem%E2%80%A6%20%28ELPAG-Verordnung%29.md) | Verordnung vom 23. September 2016 über das elektronische Personen-, Akten- und Geschäftsverwaltungssystem des Bundesamtes für Justiz (ELPAG-Verordnung) |  | 2016-11-01 | 2021-04-01 ([AS 2021 132](https://fedlex.data.admin.ch/eli/oc/2021/132)) |
-| [351.20](351.20%20Bundesgesetz%20%C3%BCber%20die%20Zusammenarbeit%20mit%20den%20internationalen%20Gerichten%20zur%20Verfolgung%E2%80%A6.md) | Bundesgesetz vom 21. Dezember 1995 über die Zusammenarbeit mit den internationalen Gerichten zur Verfolgung schwerwiegender Verletzungen des humanitären Völkerrechts |  | 1995-12-22 | 2014-01-01 ([AS 2002 1493](https://fedlex.data.admin.ch/eli/oc/2002/237)) |
 | [351.201.11](351.201.11%20Verordnung%20%C3%BCber%20die%20Ausdehnung%20des%20Geltungsbereichs%20des%20Bundesbeschlusses%20%C3%BCber%20die%20Zusammenarbeit%E2%80%A6.md) | Verordnung vom 12. Februar 2003 über die Ausdehnung des Geltungsbereichs des Bundesbeschlusses über die Zusammenarbeit mit den Internationalen Gerichten zur Verfolgung von schwerwiegenden Verletzungen des humanitären Völkerrechts auf den Spezialgerichtshof für Sierra Leone |  | 2003-03-01 | 2003-03-01 ([AS 2003 361](https://fedlex.data.admin.ch/eli/oc/2003/70)) |
 | [351.201.12](351.201.12%20Verordnung%20%C3%BCber%20die%20Ausdehnung%20des%20Geltungsbereichs%20des%20Bundesgesetzes%20%C3%BCber%20die%20Zusammenarbeit%E2%80%A6.md) | Verordnung vom 8. Juni 2012 über die Ausdehnung des Geltungsbereichs des Bundesgesetzes über die Zusammenarbeit mit den Internationalen Gerichten zur Verfolgung schwerwiegender Verletzungen des humanitären Völkerrechts auf den Internationalen Residualmechanismus für die Ad-hoc-Strafgerichte |  | 2012-07-01 | 2012-07-01 ([AS 2012 3413](https://fedlex.data.admin.ch/eli/oc/2012/382)) |
 | [351.6](351.6%20Bundesgesetz%20%C3%BCber%20die%20Zusammenarbeit%20mit%20dem%20Internationalen%20Strafgerichtshof%20%28ZISG%29.md) | Bundesgesetz vom 22. Juni 2001 über die Zusammenarbeit mit dem Internationalen Strafgerichtshof (ZISG) | ZISG | 2002-07-01 | 2019-03-01 ([AS 2003 2133](https://fedlex.data.admin.ch/eli/oc/2003/314)) |
