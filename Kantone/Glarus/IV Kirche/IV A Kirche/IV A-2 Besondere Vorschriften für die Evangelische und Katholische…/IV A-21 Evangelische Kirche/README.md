@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [IV A/21/1](IV%20A-21-1%20Kirchenordnung%20f%C3%BCr%20die%20Evangelisch-Reformierte%20Landeskirche%20des%20Kantons%20Glarus.md) | Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus |  | 2002-05-30 | 2020-01-01 ([GL SBE 2020 08](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/387/pdf_file)) |
+| [IV A/21/1](IV%20A-21-1%20Kirchenordnung%20f%C3%BCr%20die%20Evangelisch-Reformierte%20Landeskirche%20des%20Kantons%20Glarus.md) | Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus |  | 2002-05-30 | 2021-06-03 ([GL SBE 2021 23](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/453/pdf_file)) |
 | [IV A/21/2](IV%20A-21-2%20Gesch%C3%A4ftsreglement%20der%20Synode.md) | Geschäftsreglement der Synode |  | 1996-01-01 | 2021-06-03 |
