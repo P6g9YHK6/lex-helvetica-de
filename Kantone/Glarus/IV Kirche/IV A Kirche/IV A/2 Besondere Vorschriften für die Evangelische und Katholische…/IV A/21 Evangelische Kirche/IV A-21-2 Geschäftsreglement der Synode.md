@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV A/21/2"
 title: "Geschäftsreglement der Synode"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-A.21.2"
-version_date: "2015-05-28"
+version_date: "2021-06-03"
 type: "Reglement"
 adopted: "1995-11-09"
 in_force_since: "1996-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Geschäftsreglement der Synode
 
-Vom 09.11.1995 (Stand 28.05.2015)
+Vom 09.11.1995 (Stand 03.06.2021)
 
 (Beschlossen an der Synode vom 9. November 1995)
 
@@ -61,6 +61,10 @@ Dient einander als gute Verwalter der vielfältigen Gnade Gottes, jedes mit der 
 <sup>1</sup> Die Verhandlungen der Synode sind in der Regel öffentlich.
 
 <sup>2</sup> Aus wichtigen Gründen kann die Synode geheime Verhandlungen beschliessen. Der Entscheid darüber hat unter Ausschluss der Oeffentlichkeit zu erfolgen.
+
+### Art. 6a Ausserordentliche Situationen <a id="art-6a"></a>
+
+<sup>1</sup> In ausserordentlichen Situationen entscheidet das Büro der Synode, wie diese durchgeführt wird. Es kann insbesondere briefliche Abstimmungen oder Wahlen anordnen sowie beschliessen, die Synode ganz oder teilweise auf elektronischem Weg durchzuführen.
 
 ## 2. Organisation
 
