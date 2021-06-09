@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [730.100](730.100%20Bau-%20und%20Planungsgesetz%20%28BPG%29.md) | Bau- und Planungsgesetz | BPG | 2005-03-09 | 2021-01-01 ([BS RS-BS40-0000000262](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/984/pdf_file)) |
-| [730.110](730.110%20Bau-%20und%20Planungsverordnung%20%28BPV%29.md) | Bau- und Planungsverordnung | BPV | 2005-07-01 | 2020-12-10 ([BS RS-BS45-0000000327](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/974/pdf_file)) |
+| [730.110](730.110%20Bau-%20und%20Planungsverordnung%20%28BPV%29.md) | Bau- und Planungsverordnung | BPV | 2005-07-01 | 2021-06-10 ([BS RS-BS45-0000000463](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1124/pdf_file)) |
 | [730.115](730.115%20Ausf%C3%BChrungsbestimmungen%20zur%20Bau-%20und%20Planungsverordnung%20%28ABPV%29.md) | Ausführungsbestimmungen zur Bau- und Planungsverordnung | ABPV | 2004-01-01 | 2021-01-11 ([BS RS-BS50-0000000031](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1014/pdf_file)) |
 | [730.120](730.120%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Baubewilligungsbeh%C3%B6rden%20%28Baugeb%C3%BChrenverordnung%3B%20BauGebV%29.md) | Verordnung über die Gebühren der Baubewilligungsbehörden | Baugebührenverordnung; BauGebV | 2003-01-01 | 2016-07-01 ([BS 2016-062](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/212/pdf_file)) |
 | [730.150](730.150%20Spezielle%20Bauvorschriften-Bebauungspl%C3%A4ne.md) | Spezielle Bauvorschriften / Bebauungspläne |  | 2005-06-26 | 2021-05-13 |
