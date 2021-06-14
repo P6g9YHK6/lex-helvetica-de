@@ -3,7 +3,7 @@ canton: "LU"
 nr: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 link: "https://srl.lu.ch/app/de/texts_of_law/736a"
-version_date: "2020-03-24"
+version_date: "2021-06-15"
 type: "Anderes"
 adopted: "2017-07-04"
 in_force_since: "2017-07-04"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht
 
-vom 04.07.2017 (Stand 24.03.2020)
+vom 04.07.2017 (Stand 15.06.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -40,6 +40,7 @@ beschliesst:
 | Sursee | 19. März 2019 | 26. November 2019 |
 | Escholzmatt-Marbach | 27. August 2019 | 11. Februar 2020 |
 | Inwil | 27. Mai 2019 | 24. März 2020 |
+| Hochdorf | 29. November 2020 | 15. Juni 2021 |
 
 [^ziff_1-1]: SRL Nr. [735](https://srl.lu.ch/data/735/de)
 [^ziff_1-2]: SRL Nr. [736](https://srl.lu.ch/data/736/de)
