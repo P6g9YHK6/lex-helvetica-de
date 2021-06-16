@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -21,7 +21,3 @@
 | [311.51](311.51%20Reglemente%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Erziehungsdirektoren%20%28EDK%29%E2%80%A6.md) | Reglemente der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung von Diplomen |  | 1900-01-01 | 1900-01-01 |
 | [311.52](311.52%20Verordnung%20zum%20Register%20%C3%BCber%20die%20Gesundheitsfachpersonen%20NAREG%20%28NAREG-VO%29.md) | Verordnung zum Register über die Gesundheitsfachpersonen NAREG | NAREG-VO | 2017-01-01 | 2018-06-28 |
 | [311.561.3](311.561.3%20Reglement%20der%20GDK%20f%C3%BCr%20die%20interkantonale%20Pr%C3%BCfung%20von%20Osteopathinnen%20und%20Osteopathen%20in%20der%20Schweiz.md) | Reglement der GDK für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz |  | 2006-11-23 | 2018-05-25 |
-| [311.112_Anhang](311.112_Anhang%20Vereinbarung%20%C3%BCber%20die%20Entl%C3%B6hnung%20der%20Lehrpersonen%E2%80%A6%20%28Anhang%20-%20Einreihung%2C%20Entl%C3%B6hnungsvereinbarung%29.md) | Vereinbarung über die Entlöhnung der Lehrpersonen der Gemeindeschulen (Anhang: Einreihung) | Entlöhnungsvereinbarung | 2009-08-01 | 2018-08-01 |
-| [311.2_Anhang](311.2_Anhang%20Konkordat%20%C3%BCber%20die%20Schulkoordination%20%28Anhang%29.md) | Konkordat über die Schulkoordination (Anhang) |  | 1971-05-11 | 1971-05-11 |
-| [311.311_Anhang](311.311_Anhang%20Regionales%20Schulabkommen%20Zentralschweiz%20%28Anhang%20-%20H%C3%B6he%20der%20Beitr%C3%A4ge%20und%20Regelung%20des%20Wohnsitzes%29%20%28RSZ%29.md) | Regionales Schulabkommen Zentralschweiz (Anhang: Höhe der Beiträge und Regelung des Wohnsitzes) | RSZ | 2012-08-01 | 2017-08-01 |
-| [311.5_Anhang](311.5_Anhang%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%E2%80%A6%20%28Anhang%20-%20Anhang%20gem%C3%A4ss%20Art.%2012ter%20Abs.%201%29.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen (Anhang: Anhang gemäss Art. 12ter Abs. 1) |  | 1995-01-01 | 2015-11-01 |
