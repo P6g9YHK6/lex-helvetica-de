@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -25,4 +25,3 @@
 | [742.144](742.144%20Regierungsratsbeschluss%20%C3%BCber%20die%20Festlegung%20der%20Referenztarife%20f%C3%BCr%20das%20Jahr%202021%20f%C3%BCr%20station%C3%A4re%E2%80%A6.md) | Regierungsratsbeschluss über die Festlegung der Referenztarife für das Jahr 2021 für stationäre Behandlungen im Rahmen der obligatorischen Krankenpflegeversicherung |  | 2012-01-01 | 2021-01-01 |
 | [742.15](742.15%20Vollzugsverordnung%20%C3%BCber%20den%20Datenaustausch%20f%C3%BCr%20die%20Pr%C3%A4mienverbilligung.md) | Vollzugsverordnung über den Datenaustausch für die Prämienverbilligung |  | 2014-01-01 | 2014-01-01 |
 | [742.2](742.2%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Unfallversicherung%20%28EV%20UVG%29.md) | Einführungsverordnung zum Bundesgesetz über die Unfallversicherung | EV UVG | 2002-04-01 | 2017-01-01 |
-| [742.119_Anhang](742.119_Anhang%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung%20betreffend%20Einschr%C3%A4nkung%E2%80%A6.md) | Einführungsverordnung zum Bundesgesetz über die Krankenversicherung betreffend Einschränkung der Kostenübernahme bei bestimmten elektiven Eingriffen (Anhang: Liste der grundsätzlich ambulant durchzuführenden elektiven Eingriffe) |  | 2019-01-01 | 2020-01-01 |
