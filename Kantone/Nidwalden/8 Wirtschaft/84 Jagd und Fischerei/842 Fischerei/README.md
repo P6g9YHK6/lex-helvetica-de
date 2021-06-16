@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -14,4 +14,3 @@
 | [842.112](842.112%20Regierungsratsbeschluss%20%C3%BCber%20die%20Beschr%C3%A4nkung%20der%20Zahl%20der%20Berufsfischerpatente%20im%20Patentkreis%E2%80%A6.md) | Regierungsratsbeschluss über die Beschränkung der Zahl der Berufsfischerpatente im Patentkreis des Inneren Sees |  | 1969-03-10 | 1969-03-10 |
 | [842.2](842.2%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md) | Interkantonale Vereinbarung über die Fischerei im Vierwaldstättersee |  | 1979-12-12 | 1979-12-12 |
 | [842.21](842.21%20Ausf%C3%BChrungsbestimmungen%20zur%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md) | Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee |  | 2003-08-01 | 2017-06-01 |
-| [842.21_Anhang](842.21_Anhang%20Ausf%C3%BChrungsbestimmungen%20zur%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee%20%28Anhang%20%E2%80%A6.md) | Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee (Anhang: Gerätschaften für die Berufsfischerei im Vierwaldstättersee) |  | 1995-01-01 | 2017-06-01 |
