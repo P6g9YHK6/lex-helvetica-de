@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -20,9 +20,3 @@
 | [165.12](165.12%20Landratsbeschluss%20%C3%BCber%20die%20Festlegung%20der%20Anstellungsinstanz%20im%20Sinne%20der%20Personalgesetzgebung.md) | Landratsbeschluss über die Festlegung der Anstellungsinstanz im Sinne der Personalgesetzgebung |  | 2002-07-01 | 2013-03-01 |
 | [165.2](165.2%20Gesetz%20%C3%BCber%20die%20kantonale%20Pensionskasse%20%28Pensionskassengesetz%2C%20PKG%29.md) | Gesetz über die kantonale Pensionskasse | Pensionskassengesetz, PKG | 2005-01-01 | 2019-01-01 |
 | [165.211](165.211%20Landratsbeschluss%20%C3%BCber%20die%20Teuerungszulage%20an%20Rentenbez%C3%BCgerinnen%20und%20Rentenbez%C3%BCger%20der%20kantonalen%E2%80%A6.md) | Landratsbeschluss über die Teuerungszulage an Rentenbezügerinnen und Rentenbezüger der kantonalen Pensionskasse |  | 2004-01-01 | 2007-01-01 |
-| [165.113_Anhang_1](165.113_Anhang_1%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%20das%20Lohnsystem%E2%80%A6%20%28Entl%C3%B6hnungsverordnung%2C%20EntlV%29.md) | Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Anhang 1: Elemente und Merkmale für die Funktionsbewertung) | Entlöhnungsverordnung, EntlV | 1999-01-01 | 2021-01-01 |
-| [165.113_Anhang_2](165.113_Anhang_2%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%E2%80%A6%20%28Anhang%202%20-%20Lohnb%C3%A4nder%2C%20Entl%C3%B6hnungsverordnung%2C%20EntlV%29.md) | Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Anhang 2: Lohnbänder) | Entlöhnungsverordnung, EntlV | 2006-01-01 | 2021-01-01 |
-| [165.113_Anhang_4](165.113_Anhang_4%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%20das%20Lohnsystem%E2%80%A6%20%28Entl%C3%B6hnungsverordnung%2C%20EntlV%29.md) | Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Anhang 4: Erklärungen zu den Leistungslohnbändern, zur Lohnentwicklungsmatrix und zur Lohnabrechnung) | Entlöhnungsverordnung, EntlV | 2004-01-01 | 2021-01-01 |
-| [165.113_Anhang_5](165.113_Anhang_5%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%20das%20Lohnsystem%E2%80%A6%20%28Entl%C3%B6hnungsverordnung%2C%20EntlV%29.md) | Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Anhang 5: Bezugsformen für Anerkennungsprämien) | Entlöhnungsverordnung, EntlV | 2002-01-01 | 2002-01-01 |
-| [165.113_Anhang_6](165.113_Anhang_6%20Vollzugsverordnung%20zum%20Personalgesetz%E2%80%A6%20%28Anhang%206%20-%20Inkonvenienzzulagen%2C%20Entl%C3%B6hnungsverordnung%2C%20EntlV%29.md) | Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Anhang 6: Inkonvenienzzulagen) | Entlöhnungsverordnung, EntlV | 2004-01-01 | 2014-11-01 |
-| [165.113_Anhang_7](165.113_Anhang_7%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%20das%20Lohnsystem%E2%80%A6%20%28Entl%C3%B6hnungsverordnung%2C%20EntlV%29.md) | Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Anhang 7: Einreihung von Schulleitungen an Gemeindeschulen in Lohnbänder) | Entlöhnungsverordnung, EntlV | 2009-01-01 | 2009-01-01 |
