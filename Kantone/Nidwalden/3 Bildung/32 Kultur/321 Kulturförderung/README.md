@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -14,4 +14,3 @@
 | [321.13](321.13%20Verordnung%20zu%20Massnahmen%20im%20Kulturbereich%20gem%C3%A4ss%20Covid-19-Gesetz%20%28kantonale%20Covid-19-Kulturverordnung%29.md) | Verordnung zu Massnahmen im Kulturbereich gemäss Covid-19-Gesetz | kantonale Covid-19-Kulturverordnung | 2021-01-01 | 2021-03-05 |
 | [321.2](321.2%20Statut%20der%20Innerschweizerischen%20Kulturstiftung.md) | Statut der Innerschweizerischen Kulturstiftung |  | 1970-07-22 | 1970-07-22 |
 | [321.3](321.3%20Statuten%20der%20Stiftung%20%C2%ABWeg%20der%20Schweiz%C2%BB%2C%20statuts%20de%20la%20fondation%20%C2%ABVoie%20Suisse%C2%BB%2C%20statuti%E2%80%A6.md) | Statuten der Stiftung «Weg der Schweiz», statuts de la fondation «Voie Suisse», statuti della fondazione «Via Svizzera», statüts de la fundaziun «Via Svizra» |  | 1988-04-08 | 1988-04-08 |
-| [321.111_Anhang](321.111_Anhang%20Reglement%20%C3%BCber%20die%20Benutzung%20der%20Kantonsbibliothek%20%28Anhang%20-%20Geb%C3%BChrenordnung%29.md) | Reglement über die Benutzung der Kantonsbibliothek (Anhang: Gebührenordnung) |  | 1996-08-01 | 1996-08-01 |
