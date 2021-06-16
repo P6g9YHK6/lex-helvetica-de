@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -17,4 +17,3 @@
 | [741.41](741.41%20Konkordat%20%C3%BCber%20die%20Zentralschweizer%20BVG-%20und%20Stiftungsaufsicht.md) | Konkordat über die Zentralschweizer BVG- und Stiftungsaufsicht |  | 2006-01-01 | 2006-01-01 |
 | [741.411](741.411%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20berufliche%20Vorsorge.md) | Ausführungsbestimmungen über die berufliche Vorsorge |  | 2006-01-01 | 2019-09-01 |
 | [741.412](741.412%20Ausf%C3%BChrungsbestimmungen%20betreffend%20die%20Aufsicht%20%C3%BCber%20die%20Stiftungen.md) | Ausführungsbestimmungen betreffend die Aufsicht über die Stiftungen |  | 2006-01-01 | 2019-09-01 |
-| [741.31_Anhang](741.31_Anhang%20Vollzugsverordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Erg%C3%A4nzungsleistungen%20zur%20Alters%E2%80%A6.md) | Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (Anhang: Hilfsmittel, Pflegehilfs- und Behandlungsgeräte (§ 18 Abs. 1)) | Kantonale Ergänzungsleistungsverordnung, kELV | 2011-01-01 | 2011-01-01 |
