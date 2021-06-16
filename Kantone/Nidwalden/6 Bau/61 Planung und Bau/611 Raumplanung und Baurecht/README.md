@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -19,8 +19,3 @@
 | [611.2](611.2%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%20%28IVHB%29.md) | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe | IVHB | 2015-01-01 | 2018-01-01 |
 | [611.3](611.3%20Einf%C3%BChrungsgesetz%20zum%20Raumplanungsgesetz%20betreffend%20Mehrwertabgabe%20%28Mehrwertabgabegesetz%2C%20MWAG%29.md) | Einführungsgesetz zum Raumplanungsgesetz betreffend Mehrwertabgabe | Mehrwertabgabegesetz, MWAG | 2017-08-01 | 2017-08-01 |
 | [611.4](611.4%20Einf%C3%BChrungsverordnung%20zur%20Bundesgesetzgebung%E2%80%A6%20%28Kantonale%20Zweitwohnungsverordnung%2C%20kZWV%29.md) | Einführungsverordnung zur Bundesgesetzgebung über Zweitwohnungen | Kantonale Zweitwohnungsverordnung, kZWV | 2016-01-01 | 2016-01-01 |
-| [611.011_Anhang](611.011_Anhang%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Raumplanung%20und%20das%20%C3%B6ffentliche%E2%80%A6%20%28Anhang%2C%20Bauverordnung%29.md) | Vollziehungsverordnung zum Gesetz über die Raumplanung und das öffentliche Baurecht (Anhang) | Bauverordnung | 2015-01-01 | 2015-01-01 |
-| [611.11_Anhang](611.11_Anhang%20Vollzugsverordnung%20zum%20Planungs-%20und%20Baugesetz%20%28Anhang%2C%20Planungs-%20und%20Bauverordnung%2C%20PBV%29.md) | Vollzugsverordnung zum Planungs- und Baugesetz (Anhang) | Planungs- und Bauverordnung, PBV | 1996-10-01 | 2018-10-01 |
-| [611.12_Anhang](611.12_Anhang%20Verordnung%20%C3%BCber%20die%20Aussen%E2%80%A6%20%28Anhang%20-%20Geb%C3%BChrentarif%20f%C3%BCr%20Gemeinden%2C%20Reklameverordnung%2C%20ReklV%29.md) | Verordnung über die Aussen- und Strassenreklame (Anhang: Gebührentarif für Gemeinden) | Reklameverordnung, ReklV | 1989-07-27 | 1989-07-27 |
-| [611.2_Anhang_1](611.2_Anhang_1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%E2%80%A6%20%28Anhang%201%20-%20Begriffe%20und%20Messweisen%2C%20IVHB%29.md) | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe (Anhang 1: Begriffe und Messweisen) | IVHB | 2015-01-01 | 2015-01-01 |
-| [611.2_Anhang_2](611.2_Anhang_2%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Harmonisierung%20der%20Baubegriffe%20%28Anhang%202%20-%20Skizzen%2C%20IVHB%29.md) | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe (Anhang 2: Skizzen) | IVHB | 2015-01-01 | 2015-01-01 |

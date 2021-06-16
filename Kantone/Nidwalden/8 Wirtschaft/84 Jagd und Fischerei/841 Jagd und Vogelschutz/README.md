@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -19,7 +19,3 @@
 | [841.14](841.14%20Vollzugsverordnung%20%C3%BCber%20die%20Regulierung%20von%20Steinwildbest%C3%A4nden%20%28Kantonale%20Steinwildverordnung%2C%20kStWV%29.md) | Vollzugsverordnung über die Regulierung von Steinwildbeständen | Kantonale Steinwildverordnung, kStWV | 2008-06-15 | 2016-05-01 |
 | [841.15](841.15%20Verordnung%20%C3%BCber%20die%20Wildruhegebiete.md) | Verordnung über die Wildruhegebiete |  | 2009-07-07 | 2020-01-01 |
 | [841.16](841.16%20Verordnung%20%C3%BCber%20die%20zeitlich%20befristeten%20Wildschutzgebiete%20%28WSGV%29.md) | Verordnung über die zeitlich befristeten Wildschutzgebiete | WSGV | 2013-06-01 | 2013-06-01 |
-| [841.11_Anhang_1](841.11_Anhang_1%20Vollzugsverordnung%E2%80%A6%20%28Anhang%201%20-%20Ordnungsbussen%20und%20Wertersatz%2C%20Kantonale%20Jagdverordnung%2C%20kJSV%29.md) | Vollzugsverordnung zum kantonalen Jagdgesetz (Anhang 1: Ordnungsbussen und Wertersatz) | Kantonale Jagdverordnung, kJSV | 2008-06-15 | 2020-01-01 |
-| [841.11_Anhang_2](841.11_Anhang_2%20Vollzugsverordnung%20zum%20kantonalen%20Jagdgesetz%20%28Anhang%202%20-%20Wertersatz%2C%20Kantonale%20Jagdverordnung%2C%20kJSV%29.md) | Vollzugsverordnung zum kantonalen Jagdgesetz (Anhang 2: Wertersatz) | Kantonale Jagdverordnung, kJSV | 2008-06-15 | 2008-06-15 |
-| [841.15_Anhang](841.15_Anhang%20Verordnung%20%C3%BCber%20die%20Wildruhegebiete%20%28Anhang%29.md) | Verordnung über die Wildruhegebiete (Anhang) |  | 2009-07-07 | 2015-11-01 |
-| [841.16_Anhang](841.16_Anhang%20Verordnung%20%C3%BCber%20die%20zeitlich%20befristeten%20Wildschutzgebiete%20%28Anhang%2C%20WSGV%29.md) | Verordnung über die zeitlich befristeten Wildschutzgebiete (Anhang) | WSGV | 2013-06-01 | 2013-06-01 |
