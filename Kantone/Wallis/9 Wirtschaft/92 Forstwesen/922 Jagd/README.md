@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [922.1](922.1%20Gesetz%20%C3%BCber%20die%20Jagd%20und%20den%20Schutz%20wildlebender%20S%C3%A4ugetiere%20und%20V%C3%B6gel%20%28Jagdgesetz%2C%20kJSG%29.md) | Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel | Jagdgesetz, kJSG | 1996-05-01 | 2018-07-13 |
-| [922.100](922.100%20Ausf%C3%BChrungsreglement%20zum%20Jagdgesetz%20%28ReKJSG%29.md) | Ausführungsreglement zum Jagdgesetz | ReKJSG | 2002-07-15 | 2018-07-06 ([VS 2018-046](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/476/pdf_file)) |
+| [922.100](922.100%20Ausf%C3%BChrungsreglement%20zum%20Jagdgesetz%20%28ReKJSG%29.md) | Ausführungsreglement zum Jagdgesetz | ReKJSG | 2002-07-15 | 2021-06-25 ([VS 2021-075](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1464/pdf_file)) |
 | [922.150](922.150%20Reglement%20%C3%BCber%20die%20Verwaltung%20und%20Verwendung%20des%20kantonalen%20Wildschadenfonds.md) | Reglement über die Verwaltung und Verwendung des kantonalen Wildschadenfonds |  | 2012-10-01 | 2012-10-01 |
