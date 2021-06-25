@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -14,7 +14,6 @@
 | [818.101.24](818.101.24%20Verordnung%203%20%C3%BCber%20Massnahmen%20zur%20Bek%C3%A4mpfung%20des%20Coronavirus%20%28Covid-19%29%20%28Covid-19-Verordnung%203%29.md) | Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3) |  | 2020-06-22 | 2021-06-26 ([AS 2021 378](https://fedlex.data.admin.ch/eli/oc/2021/378)) |
 | [818.101.25](818.101.25%20Verordnung%20%C3%BCber%20das%20Proximity-Tracing-System%20f%C3%BCr%20das%20Coronavirus%20Sars-CoV-2%20%28VPTS%29.md) | Verordnung vom 24. Juni 2020 über das Proximity-Tracing-System für das Coronavirus Sars-CoV-2 (VPTS) |  | 2020-06-25 | 2021-03-18 ([AS 2020 4733](https://fedlex.data.admin.ch/eli/oc/2020/852)) |
 | [818.101.26](818.101.26%20Verordnung%20%C3%BCber%20Massnahmen%20in%20der%20besonderen%20Lage%20zur%20Bek%C3%A4mpfung%E2%80%A6%20%28Covid-19-Verordnung%20besondere%20Lage%29.md) | Verordnung vom 23. Juni 2021 über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage) |  | 2021-06-26 | 2021-06-26 ([AS 2021 379](https://fedlex.data.admin.ch/eli/oc/2021/379)) |
-| [818.101.27](818.101.27%20Verordnung%20%C3%BCber%20Massnahmen%20zur%20Bek%C3%A4mpfung%20des%20Coronavirus%20%28Covid-19%29%20im%20Bereich%20des%20internationalen%E2%80%A6%20%282021-61%29.md) | Verordnung vom 27. Januar 2021 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs) |  | 2021-02-08 | - |
 | [818.101.27](818.101.27%20Verordnung%20%C3%BCber%20Massnahmen%20zur%20Bek%C3%A4mpfung%20des%20Coronavirus%20%28Covid-19%29%20im%20Bereich%20des%20internationalen%E2%80%A6.md) | Verordnung über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs) |  | 2021-06-26 | 2021-06-26 ([AS 2021 380](https://fedlex.data.admin.ch/eli/oc/2021/380)) |
 | [818.101.28](818.101.28%20Verordnung%20%C3%BCber%20Massnahmen%20f%C3%BCr%20Publikumsanl%C3%A4sse%E2%80%A6%20%28Covid-19-Verordnung%20Publikumsanl%C3%A4sse%29.md) | Verordnung vom 26. Mai 2021 über Massnahmen für Publikumsanlässe von überkantonaler Bedeutung im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Verordnung Publikumsanlässe) |  | 2021-05-27 | 2021-06-26 ([AS 2021 379](https://fedlex.data.admin.ch/eli/oc/2021/379)) |
 | [818.101.32](818.101.32%20Verordnung%20%C3%BCber%20mikrobiologische%20Laboratorien.md) | Verordnung vom 29. April 2015 über mikrobiologische Laboratorien |  | 2016-01-01 | 2016-01-01 ([AS 2015 1497](https://fedlex.data.admin.ch/eli/oc/2015/299)) |
