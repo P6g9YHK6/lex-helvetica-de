@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -16,4 +16,5 @@
 | [819.870](819.870%20Verordnung%20betreffend%20Gew%C3%A4hrung%20von%20B%C3%BCrgschaften%20im%20Zusammenhang%E2%80%A6%20%28COVID-19%20B%C3%BCrgschaftsverordnung%29.md) | Verordnung betreffend Gewährung von Bürgschaften im Zusammenhang mit dem COVID-19-Virus | COVID-19 Bürgschaftsverordnung | 2020-03-25 | 2020-12-16 ([BS RS-BS45-0000000359](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1000/pdf_file)) |
 | [819.872](819.872%20Verordnung%202%20betreffend%20Gew%C3%A4hrung%20von%20kantonalen%20Start-up-B%C3%BCrgschaften%20infolge%20COVID-19-Pandemie.md) | Verordnung 2 betreffend Gewährung von kantonalen Start-up-Bürgschaften infolge COVID-19-Pandemie | COVID-19 Start-up-Bürgschaftsverordnung 2 | 2020-12-01 | 2020-12-01 ([BS RS-BS45-0000000330](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/977/pdf_file)) |
 | [819.876](819.876%20Dringlicher%20Grossratsbeschluss%20zur%20Ausrichtung%20von%20kantonalen%20Beitr%C3%A4gen%20an%20Gesch%C3%A4ftsunkosten%E2%80%A6.md) | Dringlicher Grossratsbeschluss zur Ausrichtung von kantonalen Beiträgen an Geschäftsunkosten für Härtefälle zur Unterstützung für baselstädtische Unternehmen im Zusammenhang mit dem Coronavirus | COVID-19-GRB-Geschäftsunkosten-Härtefallunterstützung | 2020-06-28 | 2020-06-28 |
+| [819.878](819.878%20Dringlicher%20Grossratsbeschluss%20%C3%BCber%20Massnahmen%20f%C3%BCr%20Publikumsanl%C3%A4sse%E2%80%A6%20%28Covid-19-GRB-Publikumsanl%C3%A4sse%29.md) | Dringlicher Grossratsbeschluss über Massnahmen für Publikumsanlässe von überkantonaler Bedeutung im Zusammenhang mit der Covid-19-Epidemie | Covid-19-GRB-Publikumsanlässe | 2021-06-27 | 2021-06-27 ([BS RS-BS40-0000000365](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1140/pdf_file)) |
 | [819.879](819.879%20Verordnung%20betreffend%20H%C3%A4rtefallprogramm%20f%C3%BCr%20Unternehmen%E2%80%A6%20%28Covid-19-Verordnung%20H%C3%A4rtefallprogramm%29.md) | Verordnung betreffend Härtefallprogramm für Unternehmen im Zusammenhang mit der Covid-19-Pandemie | Covid-19-Verordnung Härtefallprogramm | 2020-11-01 | 2021-04-21 ([BS RS-BS45-0000000440](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1091/pdf_file)) |
