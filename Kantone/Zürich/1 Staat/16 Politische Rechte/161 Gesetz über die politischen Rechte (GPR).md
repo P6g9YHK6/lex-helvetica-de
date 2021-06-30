@@ -4,7 +4,7 @@ nr: "161"
 title: "Gesetz über die politischen Rechte"
 short: "GPR"
 link: "https://www.lexfind.ch/fe/de/tol/22647"
-version_date: "2020-05-01"
+version_date: "2021-07-01"
 type: "Gesetz"
 in_force_since: "2005-04-01"
 source_format: "pdf"
@@ -304,7 +304,7 @@ Gibt das Mitglied eines Organs der Gemeinde oder des Bezirks den erforderlichen 
 
 <sup>1</sup> Die Mitglieder des Regierungsrates, die Staatsschreiberin oder der Staatsschreiber dürfen nicht gleichzeitig ein weiteres Amt im Kanton, in einem Bezirk oder in einer Gemeinde besetzen. Die Unvereinbarkeit mit Ämtern des Bundes richtet sich nach der Kantonsverfassung.
 
-<sup>2</sup> Innerhalb der folgenden Gruppen sind unvereinbar: a.[^n25] Mitglied des Kantonsrates, der Oberstaatsanwaltschaft oder der Oberjugendanwaltschaft, voll- oder teilamtliches Mitglied eines obersten Gerichts, b.[^n16] Mitglied des Bezirksgerichts, der Staatsanwaltschaft, der Jugendanwaltschaft, des Bezirksrates beziehungsweise Statthalterin oder Statthalter innerhalb des gleichen Bezirks, ausgenommen Mitglied der Staatsanwaltschaft und Statthalterin oder Statthalter,
+<sup>2</sup> Innerhalb der folgenden Gruppen sind unvereinbar: a.[^n46] Mitglied des Kantonsrates, der Oberstaatsanwaltschaft oder der Oberjugendanwaltschaft, voll- oder teilamtliches Mitglied eines obersten Gerichts, Mitglied einer Behörde, die vom Kantonsrat gewählt oder deren Wahl von diesem genehmigt wird, Mitglied eines Organs, das vom Kantonsrat gewählt oder dessen Wahl von diesem genehmigt wird, b.[^n16] Mitglied des Bezirksgerichts, der Staatsanwaltschaft, der Jugendanwaltschaft, des Bezirksrates beziehungsweise Statthalterin oder Statthalter innerhalb des gleichen Bezirks, ausgenommen Mitglied der Staatsanwaltschaft und Statthalterin oder Statthalter,
 
 c. Mitglied des Gemeindeparlaments[^n34] und des Gemeindevorstands[^n34],
 
@@ -324,9 +324,7 @@ a. die Mitglieder eines Parlamentes gegenüber den Exekutivorganen des betreffen
 
 b. die Mitglieder der Rechnungsprüfungskommission gegenüber jedem andern Amt oder jeder andern Anstellung in der Gemeinde, mit Ausnahme der Mitgliedschaft im Wahlbüro,
 
-c. die kantonale Ombudsperson und die Datenschutzbeauftragte oder den Datenschutzbeauftragten gegenüber jedem anderen Amt und jeder anderen Anstellung auf der Ebene des Kantons, eines Bezirks oder einer Gemeinde,
-
-d. die Leiterin oder den Leiter der Finanzkontrolle gegenüber jedem Amt und jeder andern Anstellung auf der Ebene des Kantons oder eines Bezirks.
+c. die kantonale Ombudsperson und die Datenschutzbeauftragte oder den Datenschutzbeauftragten gegenüber jedem anderen Amt und jeder anderen Anstellung auf der Ebene des Kantons, eines Bezirks oder einer Gemeinde, d. die Leiterin oder den Leiter der Finanzkontrolle gegenüber jedem Amt und jeder andern Anstellung auf der Ebene des Kantons oder eines Bezirks.
 
 <sup>3</sup> Für Ersatzleute und Stellvertretungen gilt dieser Unvereinbarkeitsgrund nicht, ausgenommen für die Stellvertreterin oder den Stellvertreter der Ombudsperson.
 
@@ -507,9 +505,10 @@ a. an der Urne:
 - 1. Gemeindeparlament (Mitglieder),
 - 2. Gemeindevorstand (Mitglieder und Präsidentin oder Präsident),
 - 3. Schulpflege (Mitglieder und gegebenenfalls Präsidentin oder Präsident),
-- 4. Rechnungsprüfungskommission in Versammlungsgemeinden (Mitglieder und Präsidentin oder Präsident),
-- 5. Friedensrichterin oder Friedensrichter,
-- 6. Bürgerrechtskommission (Mitglieder), b. durch die Gemeindeversammlung oder das Gemeindeparlament, sofern die Gemeindeordnung keine Wahl durch den Gemeindevorstand vorsieht: die Mitglieder des Wahlbüros,
+- 4. Rechnungsprüfungskommission in Versammlungsgemeinden (Mitglieder und Präsidentin oder Präsident), 5. Friedensrichterin oder Friedensrichter,
+- 6. Bürgerrechtskommission (Mitglieder),
+
+b. durch die Gemeindeversammlung oder das Gemeindeparlament, sofern die Gemeindeordnung keine Wahl durch den Gemeindevorstand vorsieht: die Mitglieder des Wahlbüros,
 
 c. durch den Gemeindevorstand, sofern die Gemeindeordnung weder eine Urnenwahl noch die Wahl durch das Gemeindeparlament vorsieht:
 
@@ -819,7 +818,7 @@ c. die Abstimmungsempfehlung der vorberatenden Gemeindeversammlung.
 
 #### C. Stimmabgabe
 
-##### Ausfüllen des Wahl- und
+##### Ausfüllen des Wahl- und Stimmzettels
 
 ###### § 65. <a id="art-65"></a>
 
@@ -906,9 +905,7 @@ e. unter den massgebenden Stimmen bei Wahlen: die Zahl der Stimmen, die jede kan
 
 a. sie nicht amtlich sind,
 
-b. sie nicht abgestempelt sind, sofern bei einer Wahl mehrere Stimmzettel zur Verfügung stehen,
-
-c. sie ehrverletzende Äusserungen enthalten,
+b. sie nicht abgestempelt sind, sofern bei einer Wahl mehrere Stimmzettel zur Verfügung stehen, c. sie ehrverletzende Äusserungen enthalten,
 
 d. wesentliche Teile fehlen.
 
@@ -916,7 +913,9 @@ d. wesentliche Teile fehlen.
 
 a. der Stimmrechtsausweis nicht beiliegt oder nicht unterschrieben ist,
 
-b. im Antwortkuvert mehr Stimmzettelkuverts als Stimmrechtsausweise liegen, c. das Stimmzettelkuvert zur gleichen Sache mehrere Wahl- oder Stimmzettel unterschiedlichen Inhalts enthält. Lauten sie gleich, ist einer von ihnen gültig.
+b. im Antwortkuvert mehr Stimmzettelkuverts als Stimmrechtsausweise liegen,
+
+c. das Stimmzettelkuvert zur gleichen Sache mehrere Wahl- oder Stimmzettel unterschiedlichen Inhalts enthält. Lauten sie gleich, ist einer von ihnen gültig.
 
 ##### c. Ungültige Stimmen
 
@@ -1246,9 +1245,7 @@ Neben den in § 71 lit. a und b genannten Werten ermittelt das Wahlbüro zusät
 
 a. unter den massgebenden Wahlzetteln: die Zahl der ungültigen und, als Rest, der massgebenden Stimmen,
 
-b. unter den massgebenden Stimmen: die Zahl der Stimmen, die jede kandidierende Person erhalten hat (Kandidatenstimmen), und die Zahl der Zusatzstimmen jeder Liste,
-
-c. die Summe der Kandidaten- und Zusatzstimmen jeder Liste (Parteistimmen).
+b. unter den massgebenden Stimmen: die Zahl der Stimmen, die jede kandidierende Person erhalten hat (Kandidatenstimmen), und die Zahl der Zusatzstimmen jeder Liste, c. die Summe der Kandidaten- und Zusatzstimmen jeder Liste (Parteistimmen).
 
 ##### Sitzverteilung
 
@@ -1270,7 +1267,11 @@ c. die Summe der Kandidaten- und Zusatzstimmen jeder Liste (Parteistimmen).
 
 <sup>2</sup> Besteht eine Liste nur in einem Wahlkreis, bildet sie ebenfalls eine Listengruppe.
 
-<sup>3</sup> Eine Listengruppe nimmt an der Sitzverteilung nur teil, wenn wenigstens eine ihrer Listen mindestens 5% aller Parteistimmen des betreffenden Wahlkreises erhalten hat.[^n34]
+<sup>3</sup> Eine Listengruppe nimmt an der Sitzverteilung nur teil, wenn entweder[^n47]
+
+a. wenigstens eine ihrer Listen mindestens 5% aller Parteistimmen des betreffenden Wahlkreises erhalten hat oder
+
+b. ihre Listen zusammen mindestens 3% aller Parteistimmen im ganzen Kanton erhalten haben.
 
 #### c. Oberzuteilung auf die Listengruppen
 
@@ -1358,7 +1359,7 @@ Auf die konstituierende Sitzung des Kantonsrates hin stellt der Regierungsrat Be
 
 <sup>3</sup> Bildet das Gemeindegebiet einen einzigen Wahlkreis, kommt § 104 nicht zur Anwendung.[^n33]
 
-<sup>4</sup> Ist das Gemeindegebiet in mehrere Wahlkreise eingeteilt, kann die Gemeindeordnung vom Quorum gemäss § 102 Abs. 3 abweichen.[^n33]
+<sup>4</sup> Ist das Gemeindegebiet in mehrere Wahlkreise eingeteilt, kann die Gemeindeordnung von den Quoren gemäss § 102 Abs. 3 abweichen.[^n47]
 
 § 112.[^n26]
 
@@ -2026,18 +2027,32 @@ Hat der Kantonsrat vor Inkrafttreten dieser Gesetzesänderung eine Vorlage besch
 
 <sup>2</sup> In den übrigen Fällen entscheidet der Regierungsrat über den Zeitpunkt des Inkrafttretens.
 
+### Übergangsbestimmung zur Änderung vom 30. November 2020
+
+(OS 76, 191)
+
+Im Zeitpunkt des Inkrafttretens der Änderung vom 30. November 2020 gewählte Mitglieder von Behörden oder Organen können wiedergewählt werden, auch wenn eine Unvereinbarkeit gemäss § 25 Abs. 2 lit. a vorliegt.
+
 [^n1]: OS 58, 289.
 [^n2]: In Kraft seit 1. Januar 2005 (OS 59, 194). Vom Bund genehmigt am 5. Dezember 2003.
 [^n3]: ABl 2002, 1507.
 [^n4]: ABl 2003, 517.
 [^n5]: LS 101.
+
 [^n6]: LS 131.1.
+
 [^n7]: LS 175.2.
+
 [^n8]: LS 182.1.
+
 [^n9]: SR 101.
+
 [^n10]: SR 161.1.
+
 [^n11]: SR 195.1.
+
 [^n12]: SR 311.0.
+
 [^n13]: Text siehe OS 58, 289.
 
 [^n14]: Eingefügt durch G vom 17. November 2003 (OS 59, 69). In Kraft seit 1. Januar 2005 (OS 59, 194).
@@ -2103,3 +2118,7 @@ Hat der Kantonsrat vor Inkrafttreten dieser Gesetzesänderung eine Vorlage besch
 [^n44]: Eingefügt durch Kantonsratsgesetz vom 25. März 2019 (OS 74, 387). In Kraft seit 1. Mai 2020.
 
 [^n45]: Fassung gemäss Kantonsratsgesetz vom 25. März 2019 (OS 74, 387). In Kraft seit 1. Mai 2020.
+
+[^n46]: Fassung gemäss G vom 30. November 2020 (OS 76, 191; ABl 2018-06-29). In Kraft seit 1. Juli 2021.
+
+[^n47]: Fassung gemäss G vom 30. November 2020 (OS 76, 193; ABl 2018-07-13). In Kraft seit 1. Juli 2021.
