@@ -2,11 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [533.100](533.100%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2014-01-07 |
-| [533.111](533.111%20Verordnung%20zum%20Vollzug%20der%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Verordnung zum Vollzug der Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2013-07-01 | 2013-07-01 |
