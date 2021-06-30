@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [416.1](416.1%20Gesetz%20%C3%BCber%20Stipendien%20und%20Studiendarlehen%20%28GSSD%29.md) | Gesetz über Stipendien und Studiendarlehen | GSSD | 1996-05-01 | 2021-07-01 ([VS 2021-089](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1488/pdf_file)) |
 | [416.100](416.100%20Verordnung%20%C3%BCber%20Stipendien%20und%20Studiendarlehen%20%28VSSD%29.md) | Verordnung über Stipendien und Studiendarlehen | VSSD | 2005-09-01 | 2021-07-01 |
+| [416.2](416.2%20Interkantonale%20Vereinbarung%20zur%20Harmonisierung%20von%20Ausbildungsbeitr%C3%A4gen.md) | Interkantonale Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen |  | 2021-07-01 | 2021-07-01 |
