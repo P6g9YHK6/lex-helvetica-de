@@ -4,7 +4,7 @@ nr: "481"
 title: "Strassenverkehrsgesetz Basel-Landschaft"
 short: "SVG BL"
 link: "https://bl.clex.ch/app/de/texts_of_law/481"
-version_date: "2012-09-01"
+version_date: "2021-07-01"
 type: "Gesetz"
 adopted: "2012-05-03"
 in_force_since: "2012-09-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (SVG BL)
 
-Vom 03.05.2012 (Stand 01.09.2012)
+Vom 03.05.2012 (Stand 01.07.2021)
 
 Der Landrat des Kantons Basel-Landschaft, gestützt auf Artikel 106 Absätze 2 und 3 des Bundesgesetzes vom 19. Dezember 1958[^preamble-1] über den Strassenverkehr und § 63 Absatz 1 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^preamble-2], beschliesst:[^preamble-3]
 
@@ -58,6 +58,15 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf Artikel 106 Absätze 2 u
 - b. Überholverboten,
 - c. Fussgängerstreifen,
 - d. Markierungen für den fahrenden Verkehr (Mittelmarkierungen).
+
+## 1<sup>bis</sup> Einspracheverfahren Administrativmassnahmen
+
+### § 4a Rechtsmittel Administrativmassnahmen <a id="art-4a"></a>
+
+<sup>1</sup> Gegen strassenverkehrsrechtliche Verwarnungen gemäss Strassenverkehrsgesetz[^art_4a-1] kann im Sinne des Verwaltungsverfahrensgesetzes[^art_4a-2] Einsprache erhoben werden.
+
+[^art_4a-1]: SVG; [SR 741.01](https://db.clex.ch/link/Bund/741.01/de)
+[^art_4a-2]: [SGS 175](https://bl.clex.ch/data/175/de)
 
 ## 2 Strassenverkehrsvorschriften
 
@@ -185,10 +194,13 @@ Fundstelle: GS 37.1009
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/133)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/9025)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 03.05.2012 | 01.09.2012 | Erlass | Erstfassung | GS 37.1009 |
+| 28.01.2021 | 01.07.2021 | Titel 1<sup>bis</sup> | eingefügt | GS 2021.043 |
+| 28.01.2021 | 01.07.2021 | § 4a | eingefügt | GS 2021.043 |
+| 28.01.2021 | 01.07.2021 | Anhang 1 | Name und Inhalt geändert | GS 2021.043 |
