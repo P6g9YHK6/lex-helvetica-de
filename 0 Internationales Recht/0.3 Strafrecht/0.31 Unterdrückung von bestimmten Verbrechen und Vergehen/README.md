@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Erlasse
 
@@ -31,6 +31,7 @@
 | [0.311.55](0.311.55%20Strafrechts%C3%BCbereinkommen%20%C3%BCber%20Korruption%20%281999%29.md) | Strafrechtsübereinkommen vom 27. Januar 1999 über Korruption |  | 2006-07-01 | 2018-07-04 ([AS 2018 2699](https://fedlex.data.admin.ch/eli/oc/2018/396)) |
 | [0.311.551](0.311.551%20Zusatzprotokoll%20zu%20dem%20Strafrechts%C3%BCbereinkommen%20%C3%BCber%20Korruption%20%282003%29.md) | Zusatzprotokoll vom 15. Mai 2003 zu dem Strafrechtsübereinkommen über Korruption |  | 2006-07-01 | 2020-07-06 ([AS 2020 3385](https://fedlex.data.admin.ch/eli/oc/2020/579)) |
 | [0.311.56](0.311.56%20%C3%9Cbereinkommen%20der%20Vereinten%20Nationen%20gegen%20Korruption%20%282003%29.md) | Übereinkommen vom 31. Oktober 2003 der Vereinten Nationen gegen Korruption |  | 2009-10-24 | 2018-08-03 ([AS 2009 5465](https://fedlex.data.admin.ch/eli/oc/2009/665)) |
+| [0.311.61](0.311.61%20%C3%9Cbereinkommen%20des%20Europarats%20zur%20Verh%C3%BCtung%20des%20Terrorismus%20%282005%29.md) | Übereinkommen des Europarats vom 16. Mai 2005 zur Verhütung des Terrorismus |  | 2021-07-01 | 2021-07-01 ([AS 2021 360](https://fedlex.data.admin.ch/eli/oc/2021/360)) |
 | [0.312.1](0.312.1%20R%C3%B6mer%20Statut%20des%20Internationalen%20Strafgerichtshofs%20%281998%29.md) | Römer Statut des Internationalen Strafgerichtshofs vom 17. Juli 1998 |  | 2002-07-01 | 2018-08-02 ([AS 2002 3741](https://fedlex.data.admin.ch/eli/oc/2002/585)) |
 | [0.312.11](0.312.11%20%C3%84nderungen%20des%20R%C3%B6mer%20Statuts%20des%20Internationalen%20Strafgerichtshofs%20betreffend%20das%20Verbrechen%E2%80%A6%20%282010%29.md) | Änderungen des Römer Statuts vom 11. Juni 2010 des Internationalen Strafgerichtshofs betreffend das Verbrechen der Aggression |  | 2016-09-10 | 2020-04-14 ([AS 2015 3823](https://fedlex.data.admin.ch/eli/oc/2015/643)) |
 | [0.312.12](0.312.12%20%C3%84nderungen%20des%20R%C3%B6mer%20Statuts%20des%20Internationalen%20Strafgerichtshofs%20betreffend%E2%80%A6%20%282010%29.md) | Änderungen des Römer Statuts vom 10. Juni 2010 des Internationalen Strafgerichtshofs betreffend die Kriegsverbrechen |  | 2016-09-10 | 2020-06-30 ([AS 2015 3823](https://fedlex.data.admin.ch/eli/oc/2015/643)) |
