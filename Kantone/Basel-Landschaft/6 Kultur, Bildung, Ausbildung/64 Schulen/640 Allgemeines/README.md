@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [640.221](640.221%20Reglement%20%C3%BCber%20Aufnahmen%20und%20%C3%9Cbertritte.md) | Reglement über Aufnahmen und Übertritte |  | 2014-08-01 | 2021-03-01 ([BL 2021.020](https://bl.clex.ch/api/de/change_documents/file_dictionaries/768/pdf_file)) |
 | [640.31](640.31%20Verordnung%20%C3%BCber%20den%20Erwerb%20und%20die%20Entflechtung%20der%20Eigentumsverh%C3%A4ltnisse%20von%20Schulbauten.md) | Verordnung über den Erwerb und die Entflechtung der Eigentumsverhältnisse von Schulbauten |  | 2011-08-01 | 2011-08-01 |
 | [640.32](640.32%20Verordnung%20%C3%BCber%20die%20Miete%20von%20Schulanlagen.md) | Verordnung über die Miete von Schulanlagen |  | 2011-08-01 | 2011-08-01 |
+| [640.33](640.33%20Verordnung%20%C3%BCber%20den%20Betrieb%20der%20Schuladministrationsl%C3%B6sung%20SAL%20%28Vo%20SAL%29.md) | Verordnung über den Betrieb der Schuladministrationslösung SAL | Vo SAL | 2021-07-01 | 2021-07-01 ([BL 2021.049](https://bl.clex.ch/api/de/change_documents/file_dictionaries/792/pdf_file)) |
 | [640.41](640.41%20Verordnung%20f%C3%BCr%20die%20Musikschule.md) | Verordnung für die Musikschule |  | 2006-08-01 | 2016-08-01 ([BL 2016.036](https://bl.clex.ch/api/de/change_documents/file_dictionaries/279/pdf_file)) |
 | [640.43](640.43%20Verordnung%20%C3%BCber%20die%20Privatschulen%20und%20die%20private%20Schulung.md) | Verordnung über die Privatschulen und die private Schulung |  | 2018-08-01 | 2019-03-01 ([BL 2019.009](https://bl.clex.ch/api/de/change_documents/file_dictionaries/528/pdf_file)) |
 | [640.45](640.45%20Verordnung%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20die%20Kosten%20des%20Privatschulbesuchs.md) | Verordnung über die Beiträge an die Kosten des Privatschulbesuchs |  | 2017-08-01 | 2017-08-01 ([BL 2017.056](https://bl.clex.ch/api/de/change_documents/file_dictionaries/398/pdf_file)) |
