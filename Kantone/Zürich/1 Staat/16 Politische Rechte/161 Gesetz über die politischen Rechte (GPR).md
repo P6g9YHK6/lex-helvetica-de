@@ -4,7 +4,7 @@ nr: "161"
 title: "Gesetz über die politischen Rechte"
 short: "GPR"
 link: "https://www.lexfind.ch/fe/de/tol/22647"
-version_date: "2020-05-01"
+version_date: "2021-07-01"
 type: "Gesetz"
 in_force_since: "2005-04-01"
 source_format: "pdf"
@@ -33,11 +33,9 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz regelt den Inhalt der politischen Rechte und Pflichten auf der Ebene des Kantons, der Bezirke und der Gemeinden sowie die Voraussetzungen und das Verfahren ihrer Ausübung.
 
-<sup>2</sup> Vorbehalten bleiben die Bestimmungen des Gemeindegesetzes[^art_1-1] über die politischen Rechte und Pflichten in der Gemeinde.
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen des Gemeindegesetzes<sup>6</sup> über die politischen Rechte und Pflichten in der Gemeinde.
 
 <sup>3</sup> Für die politischen Rechte des Bundes gilt dieses Gesetz, soweit das Bundesrecht keine Bestimmungen enthält.
-
-[^art_1-1]: LS 131.1.
 
 ### Politische Rechte und Pflichten
 
@@ -69,11 +67,9 @@ c. im betreffenden Gemeinwesen politischen Wohnsitz hat,
 
 d. von der Ausübung der politischen Rechte auf Bundesebene nicht ausgeschlossen ist.
 
-<sup>2</sup> Der politische Wohnsitz bestimmt sich nach den Bestimmungen des Bundesgesetzes über die politischen Rechte[^art_3-1].
+<sup>2</sup> Der politische Wohnsitz bestimmt sich nach den Bestimmungen des Bundesgesetzes über die politischen Rechte<sup>10</sup>.
 
 <sup>3</sup> Abweichende Bestimmungen über die Wählbarkeit bleiben vorbehalten.
-
-[^art_3-1]: SR 161.1.
 
 ### c. Arten der Ausübung
 
@@ -137,12 +133,9 @@ Bei Urnenwahlen und Urnenabstimmungen sowie bei geheimen Wahlen und Abstimmungen
 
 ##### § 11. <a id="art-11"></a>
 
-<sup>1</sup> Die Bestimmungen des Verwaltungsrechtspflegegesetzes[^art_11-1] über das Verwaltungsverfahren kommen zur Anwendung, soweit dieses Gesetz keine abweichenden Regelungen enthält.
+<sup>1</sup> Die Bestimmungen des Verwaltungsrechtspflegegesetzes<sup>7</sup> über das Verwaltungsverfahren kommen zur Anwendung, soweit dieses Gesetz keine abweichenden Regelungen enthält.
 
-<sup>2</sup> Die Ausstandsvorschriften des Verwaltungsrechtspflegegesetzes[^art_11-2] gelten nur im Rechtsmittelverfahren.
-
-[^art_11-1]: LS 175.2.
-[^art_11-2]: LS 175.2.
+<sup>2</sup> Die Ausstandsvorschriften des Verwaltungsrechtspflegegesetzes<sup>7</sup> gelten nur im Rechtsmittelverfahren.
 
 ## II. Teil: Wahlen und Abstimmungen
 
@@ -184,9 +177,7 @@ Bei der Wahl des Kantonsrates unterstützen die Kreiswahlvorsteherschaften die w
 
 <sup>2</sup> Die Gemeindeordnung kann die Mitgliederzahl erhöhen oder dies dem Gemeindevorstand<sup>34</sup> übertragen. In Gemeinden mit Gemeindeparlament<sup>34</sup> legt dieses die Mitgliederzahl fest.
 
-<sup>3</sup> Die Präsidentin oder der Präsident des Gemeindevorstands steht dem Wahlbüro vor, die Gemeindeschreiberin oder der Gemeindeschreiber führt das Sekretariat. Die Führung des Sekretariats kann nach § 45 Abs. 2 des Gemeindegesetzes vom 20. April 2015[^art_14-1] an eine Gemeindeangestellte oder an einen Gemeindeangestellten übertragen werden.<sup>34</sup>
-
-[^art_14-1]: LS 131.1.
+<sup>3</sup> Die Präsidentin oder der Präsident des Gemeindevorstands steht dem Wahlbüro vor, die Gemeindeschreiberin oder der Gemeindeschreiber führt das Sekretariat. Die Führung des Sekretariats kann nach § 45 Abs. 2 des Gemeindegesetzes vom 20. April 2015<sup>6</sup> an eine Gemeindeangestellte oder an einen Gemeindeangestellten übertragen werden.<sup>34</sup>
 
 ##### b. Urnendienst
 
@@ -284,9 +275,7 @@ b. in der Regel an fünf weiteren Daten pro Jahr, welche die Direktion festlegt.
 
 <sup>1</sup> Veröffentlichungen im Zusammenhang mit Wahlen und Abstimmungen des Kantons erfolgen im Amtsblatt, solche des Bezirks zusätzlich in den amtlichen Publikationsorganen des Bezirks. Abweichende Bestimmungen bleiben vorbehalten.
 
-<sup>2</sup> Veröffentlichungen im Zusammenhang mit kommunalen Wahlen und Abstimmungen richten sich nach dem Gemeindegesetz[^art_22-1].
-
-[^art_22-1]: LS 131.1.
+<sup>2</sup> Veröffentlichungen im Zusammenhang mit kommunalen Wahlen und Abstimmungen richten sich nach dem Gemeindegesetz<sup>6</sup>.
 
 ### 2. Abschnitt: Wählbarkeit, Amtszwang und Amtsdauer
 
@@ -318,7 +307,7 @@ Gibt das Mitglied eines Organs der Gemeinde oder des Bezirks den erforderlichen 
 
 <sup>1</sup> Die Mitglieder des Regierungsrates, die Staatsschreiberin oder der Staatsschreiber dürfen nicht gleichzeitig ein weiteres Amt im Kanton, in einem Bezirk oder in einer Gemeinde besetzen. Die Unvereinbarkeit mit Ämtern des Bundes richtet sich nach der Kantonsverfassung.
 
-<sup>2</sup> Innerhalb der folgenden Gruppen sind unvereinbar: a.<sup>25</sup> Mitglied des Kantonsrates, der Oberstaatsanwaltschaft oder der Oberjugendanwaltschaft, voll- oder teilamtliches Mitglied eines obersten Gerichts, b.<sup>16</sup> Mitglied des Bezirksgerichts, der Staatsanwaltschaft, der Jugendanwaltschaft, des Bezirksrates beziehungsweise Statthalterin oder Statthalter innerhalb des gleichen Bezirks, ausgenommen Mitglied der Staatsanwaltschaft und Statthalterin oder Statthalter,
+<sup>2</sup> Innerhalb der folgenden Gruppen sind unvereinbar: a.<sup>46</sup> Mitglied des Kantonsrates, der Oberstaatsanwaltschaft oder der Oberjugendanwaltschaft, voll- oder teilamtliches Mitglied eines obersten Gerichts, Mitglied einer Behörde, die vom Kantonsrat gewählt oder deren Wahl von diesem genehmigt wird, Mitglied eines Organs, das vom Kantonsrat gewählt oder dessen Wahl von diesem genehmigt wird, b.<sup>16</sup> Mitglied des Bezirksgerichts, der Staatsanwaltschaft, der Jugendanwaltschaft, des Bezirksrates beziehungsweise Statthalterin oder Statthalter innerhalb des gleichen Bezirks, ausgenommen Mitglied der Staatsanwaltschaft und Statthalterin oder Statthalter,
 
 c. Mitglied des Gemeindeparlaments<sup>34</sup> und des Gemeindevorstands<sup>34</sup>,
 
@@ -338,9 +327,7 @@ a. die Mitglieder eines Parlamentes gegenüber den Exekutivorganen des betreffen
 
 b. die Mitglieder der Rechnungsprüfungskommission gegenüber jedem andern Amt oder jeder andern Anstellung in der Gemeinde, mit Ausnahme der Mitgliedschaft im Wahlbüro,
 
-c. die kantonale Ombudsperson und die Datenschutzbeauftragte oder den Datenschutzbeauftragten gegenüber jedem anderen Amt und jeder anderen Anstellung auf der Ebene des Kantons, eines Bezirks oder einer Gemeinde,
-
-d. die Leiterin oder den Leiter der Finanzkontrolle gegenüber jedem Amt und jeder andern Anstellung auf der Ebene des Kantons oder eines Bezirks.
+c. die kantonale Ombudsperson und die Datenschutzbeauftragte oder den Datenschutzbeauftragten gegenüber jedem anderen Amt und jeder anderen Anstellung auf der Ebene des Kantons, eines Bezirks oder einer Gemeinde, d. die Leiterin oder den Leiter der Finanzkontrolle gegenüber jedem Amt und jeder andern Anstellung auf der Ebene des Kantons oder eines Bezirks.
 
 <sup>3</sup> Für Ersatzleute und Stellvertretungen gilt dieser Unvereinbarkeitsgrund nicht, ausgenommen für die Stellvertreterin oder den Stellvertreter der Ombudsperson.
 
@@ -521,9 +508,10 @@ a. an der Urne:
 - 1. Gemeindeparlament (Mitglieder),
 - 2. Gemeindevorstand (Mitglieder und Präsidentin oder Präsident),
 - 3. Schulpflege (Mitglieder und gegebenenfalls Präsidentin oder Präsident),
-- 4. Rechnungsprüfungskommission in Versammlungsgemeinden (Mitglieder und Präsidentin oder Präsident),
-- 5. Friedensrichterin oder Friedensrichter,
-- 6. Bürgerrechtskommission (Mitglieder), b. durch die Gemeindeversammlung oder das Gemeindeparlament, sofern die Gemeindeordnung keine Wahl durch den Gemeindevorstand vorsieht: die Mitglieder des Wahlbüros,
+- 4. Rechnungsprüfungskommission in Versammlungsgemeinden (Mitglieder und Präsidentin oder Präsident), 5. Friedensrichterin oder Friedensrichter,
+- 6. Bürgerrechtskommission (Mitglieder),
+
+b. durch die Gemeindeversammlung oder das Gemeindeparlament, sofern die Gemeindeordnung keine Wahl durch den Gemeindevorstand vorsieht: die Mitglieder des Wahlbüros,
 
 c. durch den Gemeindevorstand, sofern die Gemeindeordnung weder eine Urnenwahl noch die Wahl durch das Gemeindeparlament vorsieht:
 
@@ -837,7 +825,7 @@ c. die Abstimmungsempfehlung der vorberatenden Gemeindeversammlung.
 
 #### C. Stimmabgabe
 
-##### Ausfüllen des Wahl- und
+##### Ausfüllen des Wahl- und Stimmzettels
 
 ###### § 65. <a id="art-65"></a>
 
@@ -924,9 +912,7 @@ e. unter den massgebenden Stimmen bei Wahlen: die Zahl der Stimmen, die jede kan
 
 a. sie nicht amtlich sind,
 
-b. sie nicht abgestempelt sind, sofern bei einer Wahl mehrere Stimmzettel zur Verfügung stehen,
-
-c. sie ehrverletzende Äusserungen enthalten,
+b. sie nicht abgestempelt sind, sofern bei einer Wahl mehrere Stimmzettel zur Verfügung stehen, c. sie ehrverletzende Äusserungen enthalten,
 
 d. wesentliche Teile fehlen.
 
@@ -934,7 +920,9 @@ d. wesentliche Teile fehlen.
 
 a. der Stimmrechtsausweis nicht beiliegt oder nicht unterschrieben ist,
 
-b. im Antwortkuvert mehr Stimmzettelkuverts als Stimmrechtsausweise liegen, c. das Stimmzettelkuvert zur gleichen Sache mehrere Wahl- oder Stimmzettel unterschiedlichen Inhalts enthält. Lauten sie gleich, ist einer von ihnen gültig.
+b. im Antwortkuvert mehr Stimmzettelkuverts als Stimmrechtsausweise liegen,
+
+c. das Stimmzettelkuvert zur gleichen Sache mehrere Wahl- oder Stimmzettel unterschiedlichen Inhalts enthält. Lauten sie gleich, ist einer von ihnen gültig.
 
 ##### c. Ungültige Stimmen
 
@@ -1205,15 +1193,13 @@ d. in den übrigen Wahlkreisen das Wahlbüro des Bezirkshauptortes.
 
 Listenverbindungen sind ausgeschlossen.
 
-#### c. Veröffentlichung
+#### c. Veröffentlichung Wahlunterlagen
 
 ##### § 94.<sup>21</sup> <a id="art-94"></a>
 
 Die Direktion veröffentlicht die Listen im Amtsblatt unter Angabe der Listennummern.
 
-##### Wahlunterlagen
-
-###### § 95.<sup>21</sup> <a id="art-95"></a>
+##### § 95.<sup>21</sup> <a id="art-95"></a>
 
 Die Kreiswahlvorsteherschaft lässt die Listen unter Beachtung der Vorgaben der Direktion als Wahlzettel drucken. Sie stellt sie den Gemeinden zusammen mit der von der Direktion verfassten Wahlanleitung rechtzeitig zur Verfügung.
 
@@ -1265,9 +1251,7 @@ Neben den in § 71 lit. a und b genannten Werten ermittelt das Wahlbüro zusät
 
 a. unter den massgebenden Wahlzetteln: die Zahl der ungültigen und, als Rest, der massgebenden Stimmen,
 
-b. unter den massgebenden Stimmen: die Zahl der Stimmen, die jede kandidierende Person erhalten hat (Kandidatenstimmen), und die Zahl der Zusatzstimmen jeder Liste,
-
-c. die Summe der Kandidaten- und Zusatzstimmen jeder Liste (Parteistimmen).
+b. unter den massgebenden Stimmen: die Zahl der Stimmen, die jede kandidierende Person erhalten hat (Kandidatenstimmen), und die Zahl der Zusatzstimmen jeder Liste, c. die Summe der Kandidaten- und Zusatzstimmen jeder Liste (Parteistimmen).
 
 ##### Sitzverteilung
 
@@ -1289,7 +1273,11 @@ c. die Summe der Kandidaten- und Zusatzstimmen jeder Liste (Parteistimmen).
 
 <sup>2</sup> Besteht eine Liste nur in einem Wahlkreis, bildet sie ebenfalls eine Listengruppe.
 
-<sup>3</sup> Eine Listengruppe nimmt an der Sitzverteilung nur teil, wenn wenigstens eine ihrer Listen mindestens 5% aller Parteistimmen des betreffenden Wahlkreises erhalten hat.<sup>34</sup>
+<sup>3</sup> Eine Listengruppe nimmt an der Sitzverteilung nur teil, wenn entweder<sup>47</sup>
+
+a. wenigstens eine ihrer Listen mindestens 5% aller Parteistimmen des betreffenden Wahlkreises erhalten hat oder
+
+b. ihre Listen zusammen mindestens 3% aller Parteistimmen im ganzen Kanton erhalten haben.
 
 #### c. Oberzuteilung auf die Listengruppen
 
@@ -1351,13 +1339,11 @@ Auf die konstituierende Sitzung des Kantonsrates hin stellt der Regierungsrat Be
 
 ##### § 109. <a id="art-109"></a>
 
-<sup>1</sup> Auslandschweizerinnen und Auslandschweizer sind bei den Ständeratswahlen stimmberechtigt und wählbar, soweit sie nach dem Auslandschweizergesetz vom 26. September 2014[^art_109-1] an eidgenössischen Wahlen und Abstimmungen teilnehmen können.<sup>38</sup>
+<sup>1</sup> Auslandschweizerinnen und Auslandschweizer sind bei den Ständeratswahlen stimmberechtigt und wählbar, soweit sie nach dem Auslandschweizergesetz vom 26. September 2014<sup>11</sup> an eidgenössischen Wahlen und Abstimmungen teilnehmen können.<sup>38</sup>
 
 <sup>2</sup> Nach Erneuerungswahlen nehmen neu Gewählte erst dann Einsitz im Ständerat, wenn beide Mitglieder rechtskräftig gewählt sind.
 
 <sup>3</sup> Für die Mitglieder des Ständerates beginnt die Amtsdauer mit ihrer Vereidigung.
-
-[^art_109-1]: SR 195.1.
 
 #### Nationalrat
 
@@ -1379,7 +1365,7 @@ Auf die konstituierende Sitzung des Kantonsrates hin stellt der Regierungsrat Be
 
 <sup>3</sup> Bildet das Gemeindegebiet einen einzigen Wahlkreis, kommt § 104 nicht zur Anwendung.<sup>33</sup>
 
-<sup>4</sup> Ist das Gemeindegebiet in mehrere Wahlkreise eingeteilt, kann die Gemeindeordnung vom Quorum gemäss § 102 Abs. 3 abweichen.<sup>33</sup>
+<sup>4</sup> Ist das Gemeindegebiet in mehrere Wahlkreise eingeteilt, kann die Gemeindeordnung von den Quoren gemäss § 102 Abs. 3 abweichen.<sup>47</sup>
 
 § 112.<sup>26</sup>
 
@@ -1448,11 +1434,9 @@ d. eine vorbehaltlose Rückzugsklausel,
 
 e. die Namen und Adressen der Mitglieder des Initiativkomitees,
 
-f. den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung fälscht oder sich bei der Unterschriftensammlung bestechen lässt (Art. 281 und 282 StGB[^art_123-1]).
+f. den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung fälscht oder sich bei der Unterschriftensammlung bestechen lässt (Art. 281 und 282 StGB<sup>12</sup>).
 
 <sup>2</sup> Der Titel und die Begründung der Initiative dürfen nicht irreführend, ehrverletzend oder übermässig lang sein, keine kommerzielle oder persönliche Werbung enthalten und zu keinen Verwechslungen Anlass geben.
-
-[^art_123-1]: SR 311.0.
 
 ##### b. Vorprüfung
 
@@ -1743,15 +1727,13 @@ a. die Gemeinde, in der die unterzeichnenden Personen ihren politischen Wohnsitz
 
 b. die Bezeichnung und das Datum des Beschlusses, über den die Volksabstimmung verlangt wird,
 
-c. den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung fälscht oder sich bei der Unterschriftensammlung bestechen lässt (Art. 281 und 282 StGB[^art_142-1]).
+c. den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung fälscht oder sich bei der Unterschriftensammlung bestechen lässt (Art. 281 und 282 StGB<sup>12</sup>).
 
 <sup>2</sup> Die Unterzeichnung der Unterschriftenliste richtet sich nach den entsprechenden Bestimmungen über die Volksinitiative.
 
 <sup>3</sup> Die Unterschriftenlisten sind der Direktion gesamthaft und nach Gemeinden sortiert einzureichen.
 
 <sup>4</sup> Das Referendumskomitee bezeichnet eine Vertreterin oder einen Vertreter.
-
-[^art_142-1]: SR 311.0.
 
 ### b. Zustandekommen
 
@@ -1982,11 +1964,9 @@ c. An die Stelle eines Kantonsratsbeschlusses tritt ein Beschluss der Delegierte
 
 #### § 161.<sup>36</sup> <a id="art-161"></a>
 
-<sup>1</sup> Der Schutz der politischen Rechte des kantonalen und kommunalen Rechts richtet sich nach dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^art_161-1].<sup>23</sup>
+<sup>1</sup> Der Schutz der politischen Rechte des kantonalen und kommunalen Rechts richtet sich nach dem Verwaltungsrechtspflegegesetz vom 24. Mai 1959<sup>7</sup>.<sup>23</sup>
 
 <sup>2</sup> Der Schutz der politischen Rechte des Bundes richtet sich nach Bundesrecht.
-
-[^art_161-1]: LS 175.2.
 
 ### Strafbestimmungen
 
@@ -2044,30 +2024,21 @@ Mit Inkrafttreten dieses Gesetzes werden das Wahlgesetz vom 4. September 1983 un
 
 Die nachfolgenden Erlasse werden wie folgt geändert:
 
-a. Das Gemeindegesetz vom 6. Juni 1926: . . .[^art_166-1]
+a. Das Gemeindegesetz vom 6. Juni 1926: . . .<sup>13</sup>
 
-b. Das Kantonsratsgesetz vom 5. April 1981: . . .[^art_166-2]
-
-[^art_166-1]: Text siehe OS 58, 289.
-[^art_166-2]: Text siehe OS 58, 289.
+b. Das Kantonsratsgesetz vom 5. April 1981: . . .<sup>13</sup>
 
 ### c. Das Gesetz betreffend die Organisation und Geschäftsordnung des
 
-Regierungsrates und seiner Direktionen vom 26. Februar 1899: . . .[^c_das_gesetz_betreffend_die_organisation-1]
+Regierungsrates und seiner Direktionen vom 26. Februar 1899: . . .<sup>13</sup>
 
-d. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^c_das_gesetz_betreffend_die_organisation-2]
+d. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .<sup>13</sup>
 
-e. Das Gesetz über das katholische Kirchenwesen vom 7. Juli 1963: . . .[^c_das_gesetz_betreffend_die_organisation-3]
+e. Das Gesetz über das katholische Kirchenwesen vom 7. Juli 1963: . . .<sup>13</sup>
 
-f. Das Gerichtsverfassungsgesetz vom 13. Juni 1976: . . .[^c_das_gesetz_betreffend_die_organisation-4]
+f. Das Gerichtsverfassungsgesetz vom 13. Juni 1976: . . .<sup>13</sup>
 
-g. Das Landwirtschaftsgesetz vom 2. September 1979: . . .[^c_das_gesetz_betreffend_die_organisation-5]
-
-[^c_das_gesetz_betreffend_die_organisation-1]: Text siehe OS 58, 289.
-[^c_das_gesetz_betreffend_die_organisation-2]: Text siehe OS 58, 289.
-[^c_das_gesetz_betreffend_die_organisation-3]: Text siehe OS 58, 289.
-[^c_das_gesetz_betreffend_die_organisation-4]: Text siehe OS 58, 289.
-[^c_das_gesetz_betreffend_die_organisation-5]: Text siehe OS 58, 289.
+g. Das Landwirtschaftsgesetz vom 2. September 1979: . . .<sup>13</sup>
 
 ### Übergangsbestimmung zur Änderung vom 9. Juli 2007 (OS 62, 429)
 
@@ -2084,6 +2055,28 @@ Hat der Kantonsrat vor Inkrafttreten dieser Gesetzesänderung eine Vorlage besch
 <sup>1</sup> Bei unbenütztem Ablauf der Referendumsfrist vor dem 8. November 2017 tritt die Gesetzesänderung am 1. Januar 2018 in Kraft.
 
 <sup>2</sup> In den übrigen Fällen entscheidet der Regierungsrat über den Zeitpunkt des Inkrafttretens.
+
+### Übergangsbestimmung zur Änderung vom 30. November 2020
+
+(OS 76, 191)
+
+Im Zeitpunkt des Inkrafttretens der Änderung vom 30. November 2020 gewählte Mitglieder von Behörden oder Organen können wiedergewählt werden, auch wenn eine Unvereinbarkeit gemäss § 25 Abs. 2 lit. a vorliegt.
+
+<sup>6</sup> LS 131.1.
+
+<sup>7</sup> LS 175.2.
+
+<sup>8</sup> LS 182.1.
+
+<sup>9</sup> SR 101.
+
+<sup>10</sup> SR 161.1.
+
+<sup>11</sup> SR 195.1.
+
+<sup>12</sup> SR 311.0.
+
+<sup>13</sup> Text siehe OS 58, 289.
 
 <sup>14</sup> Eingefügt durch G vom 17. November 2003 (OS 59, 69). In Kraft seit 1. Januar 2005 (OS 59, 194).
 
@@ -2152,3 +2145,7 @@ Hat der Kantonsrat vor Inkrafttreten dieser Gesetzesänderung eine Vorlage besch
 <sup>44</sup> Eingefügt durch Kantonsratsgesetz vom 25. März 2019 (OS 74, 387). In Kraft seit 1. Mai 2020.
 
 <sup>45</sup> Fassung gemäss Kantonsratsgesetz vom 25. März 2019 (OS 74, 387). In Kraft seit 1. Mai 2020.
+
+<sup>46</sup> Fassung gemäss G vom 30. November 2020 (OS 76, 191; ABl 2018-06-29). In Kraft seit 1. Juli 2021.
+
+<sup>47</sup> Fassung gemäss G vom 30. November 2020 (OS 76, 193; ABl 2018-07-13). In Kraft seit 1. Juli 2021.
