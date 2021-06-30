@@ -4,7 +4,7 @@ nr: "806b"
 title: "Verordnung über nicht bewilligungspflichtige Tätigkeiten im Gesundheitswesen"
 short: "NBTV"
 link: "https://srl.lu.ch/app/de/texts_of_law/806b"
-version_date: "2021-01-01"
+version_date: "2021-07-01"
 type: "Verordnung"
 adopted: "2008-12-16"
 in_force_since: "2009-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (NBTV)
 
-vom 16.12.2008 (Stand 01.01.2021)
+vom 16.12.2008 (Stand 01.07.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -113,7 +113,7 @@ beschliesst:
 
 ### § 13 Berufsverbot <a id="art-13"></a>
 
-<sup>1</sup> Die Dienststelle Gesundheit und Sport beziehungsweise der Veterinärdienst verbietet die Ausübung von nicht bewilligungspflichtigen Tätigkeiten, wenn diese Leib und Leben von Mensch oder Tier gefährden.
+<sup>1</sup> Die Dienststelle Gesundheit und Sport beziehungsweise der Veterinärdienst kann Personen die Ausübung einer nicht bewilligungspflichtigen Tätigkeit verbieten, wenn diese Leib und Leben von Mensch oder Tier gefährden.
 
 ## 4 Schlussbestimmungen
 
@@ -176,3 +176,4 @@ G 2008 491
 | 05.01.2021 | 01.01.2021 | § 11 | aufgehoben | G 2021-005 |
 | 05.01.2021 | 01.01.2021 | § 12 Abs. 1 | geändert | G 2021-005 |
 | 05.01.2021 | 01.01.2021 | § 13a | eingefügt | G 2021-005 |
+| 15.06.2021 | 01.07.2021 | § 13 Abs. 1 | geändert | G 2021-040 |
