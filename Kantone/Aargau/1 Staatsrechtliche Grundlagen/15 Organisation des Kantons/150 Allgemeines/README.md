@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -19,4 +19,5 @@
 | [150.717](150.717%20Interkantonale%20bzw.%20interbeh%C3%B6rdliche%20Vereinbarung%20%C3%BCber%20den%20Datenaustausch%20zum%20Betrieb%20von%20Lage%E2%80%A6.md) | Interkantonale bzw. interbehördliche Vereinbarung über den Datenaustausch zum Betrieb von Lage- und Analysesystemen im Bereich der seriellen Kriminalität |  | 2019-12-11 | 2019-12-11 |
 | [150.721](150.721%20Verwaltungsvereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20von%20Schweizer%20Kantonen%E2%80%A6%20%28Archivverbund%20DIMAG%20Schweiz%29.md) | Verwaltungsvereinbarung über die Zusammenarbeit von Schweizer Kantonen bezüglich Errichtung und Betrieb eines Verbundes für die Archivierung elektronischer Unterlagen | Archivverbund DIMAG Schweiz | 2019-12-03 | 2019-12-03 |
 | [150.910](150.910%20Submissionsdekret%20%28SubmD%29.md) | Submissionsdekret | SubmD | 2006-01-01 | 2011-01-01 |
+| [150.920](150.920%20Dekret%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28D%C3%B6B%29.md) | Dekret über das öffentliche Beschaffungswesen | DöB | 2021-07-01 | 2021-07-01 ([AG 2021/07-04](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1520/pdf_file)) |
 | [150.950](150.950%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28IV%C3%B6B%29.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen | IVöB | 2006-01-01 | 2010-07-01 |
