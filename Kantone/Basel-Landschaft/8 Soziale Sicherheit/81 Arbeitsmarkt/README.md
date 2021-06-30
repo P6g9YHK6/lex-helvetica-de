@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [813](813%20Gesetz%20%C3%BCber%20die%20steuerbeg%C3%BCnstigten%20Arbeitsbeschaffungsreserven.md) | Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven |  | 1989-01-01 | 2010-01-01 |
-| [814](814%20Gesetz%20%C3%BCber%20die%20Bek%C3%A4mpfung%20der%20Schwarzarbeit%20%28GSA%29.md) | Gesetz über die Bekämpfung der Schwarzarbeit | GSA | 2008-01-01 | 2014-02-14 ([BL 2014.015](https://bl.clex.ch/api/de/change_documents/file_dictionaries/19/pdf_file)) |
+| [814](814%20Gesetz%20%C3%BCber%20die%20Bek%C3%A4mpfung%20der%20Schwarzarbeit%20%28GSA%29.md) | Gesetz über die Bekämpfung der Schwarzarbeit | GSA | 2008-01-01 | 2021-07-01 ([BL 2021.027](https://bl.clex.ch/api/de/change_documents/file_dictionaries/770/pdf_file)) |
 | [814.1](814.1%20Verordnung%20%C3%BCber%20die%20Bek%C3%A4mpfung%20der%20Schwarzarbeit%20%28VSA%29.md) | Verordnung über die Bekämpfung der Schwarzarbeit | VSA | 2015-01-01 | 2015-01-01 |
 | [814.11](814.11%20Verordnung%20%C3%BCber%20die%20Bek%C3%A4mpfung%20der%20Schwarzarbeit%20%28VSA%29.md) | Verordnung über die Bekämpfung der Schwarzarbeit | VSA | 2004-02-01 | 2014-02-14 ([BL 2014.025](https://bl.clex.ch/api/de/change_documents/file_dictionaries/29/pdf_file)) |
 | [815](815%20Gesetz%20%C3%BCber%20die%20flankierenden%20Massnahmen%20im%20Arbeitsmarkt%20%28FLAMAG%29.md) | Gesetz über die flankierenden Massnahmen im Arbeitsmarkt | FLAMAG | 2014-02-14 | 2014-02-14 ([BL 2014.016](https://bl.clex.ch/api/de/change_documents/file_dictionaries/20/pdf_file)) |
