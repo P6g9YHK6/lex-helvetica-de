@@ -4,7 +4,7 @@ nr: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 short: "Regierungs- und Verwaltungsorganisationsverordnung; RVOV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.3.3"
-version_date: "2021-06-01"
+version_date: "2021-07-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.06.2021)
+Vom 21.03.2006 (Stand 01.07.2021)
 
 Der Regierungsrat,
 
@@ -660,9 +660,10 @@ verordnet:
   - 5. Zivilstands- und Bürgerrechtsdienst
   - 5.1. Zivilstandsamt
 - e. Hauptabteilung Staats- und Jugendanwaltschaft (gemäss Art. 25 Abs. 1 RVOG administrativ zugewiesen)
-  - 1. Abteilung Allgemeines
-  - 2. Abteilung Verkehr und Übertretungen
-  - 3. Abteilung Jugend
+  - 1. Abteilung Staats- und Jugendanwaltschaft
+  - 2.–3. …
+  - 0.1. Kanzlei
+  - 0.2. Fachstelle Administrativmassnahmen
 - f. Kantonale Sachversicherung (gemäss Art. 25 Abs. 3 RVOG administrativ zugewiesen)
   - 0.1. Gebäudeversicherung im Monopol
   - 0.2. Kulturschadenfonds
@@ -749,3 +750,8 @@ SBE IX/6 318
 | 04.05.2021 | 01.06.2021 | Art. A2-6 Abs. 1, c., 1. | geändert | SBE 2021 13 |
 | 04.05.2021 | 01.06.2021 | Art. A2-6 Abs. 1, c., 2. | eingefügt | SBE 2021 13 |
 | 04.05.2021 | 01.06.2021 | Art. A2-6 Abs. 1, c., 2.1. | eingefügt | SBE 2021 13 |
+| 11.05.2021 | 01.07.2021 | Art. A2-6 Abs. 1, e., 1. | geändert | SBE 2021 14 |
+| 11.05.2021 | 01.07.2021 | Art. A2-6 Abs. 1, e., 2. | aufgehoben | SBE 2021 14 |
+| 11.05.2021 | 01.07.2021 | Art. A2-6 Abs. 1, e., 3. | aufgehoben | SBE 2021 14 |
+| 11.05.2021 | 01.07.2021 | Art. A2-6 Abs. 1, e., 0.1. | eingefügt | SBE 2021 14 |
+| 11.05.2021 | 01.07.2021 | Art. A2-6 Abs. 1, e., 0.2. | eingefügt | SBE 2021 14 |
