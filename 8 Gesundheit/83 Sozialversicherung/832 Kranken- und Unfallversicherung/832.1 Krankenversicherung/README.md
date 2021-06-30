@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -15,7 +15,6 @@
 | [832.102.2](832.102.2%20Verordnung%20des%20EDI%20%C3%BCber%20den%20Datenaustausch%20f%C3%BCr%20die%20Pr%C3%A4mienverbilligung%20%28VDPV-EDI%29.md) | Verordnung des EDI vom 13. November 2012 über den Datenaustausch für die Prämienverbilligung (VDPV-EDI) | VDPV-EDI | 2013-01-01 | 2020-07-01 ([AS 2020 2537](https://fedlex.data.admin.ch/eli/oc/2020/463)) |
 | [832.102.4](832.102.4%20Verordnung%20%C3%BCber%20die%20Qualit%C3%A4tssicherung%20bei%20Programmen%20zur%20Fr%C3%BCherkennung%20von%20Brustkrebs%20durch%E2%80%A6.md) | Verordnung vom 23. Juni 1999 über die Qualitätssicherung bei Programmen zur Früherkennung von Brustkrebs durch Mammographie |  | 1999-07-01 | 1999-07-01 ([AS 1999 2168](https://fedlex.data.admin.ch/eli/oc/1999/341)) |
 | [832.102.5](832.102.5%20Verordnung%20%C3%BCber%20die%20Festlegung%20und%20die%20Anpassung%20von%20Tarifstrukturen%20in%20der%20Krankenversicherung.md) | Verordnung vom 20. Juni 2014 über die Festlegung und die Anpassung von Tarifstrukturen in der Krankenversicherung |  | 2014-10-01 | 2018-05-08 ([AS 2018 1783](https://fedlex.data.admin.ch/eli/oc/2018/266)) |
-| [832.103](832.103%20Verordnung%20%C3%BCber%20die%20Einschr%C3%A4nkung%20der%20Zulassung%20von%20Leistungserbringern%20zur%20T%C3%A4tigkeit%20zulasten%E2%80%A6%20%28VEZL%29.md) | Verordnung vom 3. Juli 2013 über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung (VEZL) | VEZL | 2013-07-05 | 2019-07-01 ([AS 2019 1623](https://fedlex.data.admin.ch/eli/oc/2019/313)) |
 | [832.104](832.104%20Verordnung%20%C3%BCber%20die%20Kostenermittlung%20und%20die%20Leistungserfassung%20durch%20Spit%C3%A4ler%2C%20Geburtsh%C3%A4user%E2%80%A6%20%28VKL%29.md) | Verordnung vom 3. Juli 2002 über die Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung (VKL) | VKL | 2003-01-01 | 2009-01-01 ([AS 2008 5105](https://fedlex.data.admin.ch/eli/oc/2008/709)) |
 | [832.105](832.105%20Verordnung%20%C3%BCber%20die%20Versichertenkarte%20f%C3%BCr%20die%20obligatorische%20Krankenpflegeversicherung%20%28VVK%29.md) | Verordnung vom 14. Februar 2007 über die Versichertenkarte für die obligatorische Krankenpflegeversicherung (VVK) | VVK | 2007-03-01 | 2009-01-01 ([AS 2007 497](https://fedlex.data.admin.ch/eli/oc/2007/101)) |
 | [832.105.1](832.105.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20technischen%20und%20grafischen%20Anforderungen%20an%20die%20Versichertenkarte%E2%80%A6%20%28VVK-EDI%29.md) | Verordnung des EDI vom 20. März 2008 über die technischen und grafischen Anforderungen an die Versichertenkarte für die obligatorische Krankenpflegeversicherung (VVK-EDI) | VVK-EDI | 2008-04-01 | 2008-04-01 ([AS 2008 1555](https://fedlex.data.admin.ch/eli/oc/2008/228)) |
