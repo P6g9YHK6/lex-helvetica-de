@@ -4,7 +4,7 @@ nr: "180"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 short: "Gemeindegesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/180"
-version_date: "2018-01-01"
+version_date: "2021-07-01"
 type: "Gesetz"
 adopted: "1970-05-28"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gemeindegesetz)
 
-Vom 28.05.1970 (Stand 01.01.2018)
+Vom 28.05.1970 (Stand 01.07.2021)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -597,18 +597,20 @@ beschliesst:[^preamble-2]
 - 5. …
 - 6. …
 
-<sup>2</sup> Die Gemeinden können nach Massgabe des Polizeigesetzes[^art_42-1] Übertretungen von Strassenverkehrsvorschriften im Ordnungsbussenverfahren ahnden.
+<sup>2</sup> Die Gemeinden können nach Massgabe des Polizeigesetzes[^art_42-1] Übertretungen von Vorschriften im Ordnungsbussenverfahren ahnden.
 
 <sup>3</sup> Die Gemeinden können nach Massgabe des Polizeigesetzes eine Gemeindepolizei führen.
 
-[^art_42-1]: GS 32.778, SGS [700](https://bl.clex.ch/data/700/de)
+[^art_42-1]: [SGS 700](https://bl.clex.ch/data/700/de)
 
 #### § 43 … <a id="art-43"></a>
 
 #### § 44 Öffentliche Ordnung <a id="art-44"></a>
 
-<sup>1</sup> Die Gemeinde schützt die Einwohnerinnen und Einwohner vor Personen, die unangemessen lärmen, sich anstössig benehmen, Unfug treiben, streiten oder in anderer Weise die öffentliche Ordnung stören.
+<sup>1</sup> Die Gemeinde:
 
+- a. schützt die Einwohnerinnen und Einwohner vor Personen, die unangemessen lärmen, sich anstössig benehmen, Unfug treiben, streiten oder in anderer Weise die öffentliche Ordnung stören;
+- b. sorgt für die Beseitigung von toten und entlaufenen Tieren auf Strassen (ohne Hochleistungsstrassen).
 - 1. …
 - 2. …
 - 3. …
@@ -2287,7 +2289,7 @@ Fundstelle: GS 24.293
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3925)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/9024)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -2861,3 +2863,8 @@ Fundstelle: GS 24.293
 | 28.09.2017 | 01.01.2018 | § 2 Abs. 2 | eingefügt | GS 2017.083 |
 | 28.09.2017 | 01.01.2018 | § 168 Abs. 2 | eingefügt | GS 2017.083 |
 | 28.09.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.083 |
+| 28.01.2021 | 01.07.2021 | § 42 Abs. 2 | geändert | GS 2021.043 |
+| 28.01.2021 | 01.07.2021 | § 44 Abs. 1 | geändert | GS 2021.043 |
+| 28.01.2021 | 01.07.2021 | § 44 Abs. 1, Bst. a. | eingefügt | GS 2021.043 |
+| 28.01.2021 | 01.07.2021 | § 44 Abs. 1, Bst. b. | eingefügt | GS 2021.043 |
+| 28.01.2021 | 01.07.2021 | Anhang 1 | Inhalt geändert | GS 2021.043 |
