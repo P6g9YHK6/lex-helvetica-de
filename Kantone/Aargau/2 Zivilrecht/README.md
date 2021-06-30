@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 39](https://img.shields.io/badge/Erlasse-39-A3261F)
+![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
 
 ## Bereiche
 
@@ -11,6 +11,6 @@
 | [21](21%20Bundeszivilrecht%20-%20Erg%C3%A4nzende%20kantonale%20Erlasse/) | Bundeszivilrecht: Ergänzende kantonale Erlasse | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="21%20Bundeszivilrecht%20-%20Erg%C3%A4nzende%20kantonale%20Erlasse/210%20Zivilgesetzbuch/">210</a> Zivilgesetzbuch – Zivilstand – Obligationenrecht (14)</details> |
 | [22](22%20Zivilprozessrecht%20und%20verwandte%20Gebiete/) | Zivilprozessrecht und verwandte Gebiete | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="22%20Zivilprozessrecht%20und%20verwandte%20Gebiete/221%20Zivilprozess/">221</a> Zivilprozess – Verfahrenskosten – Gleichstellung von Frau und Mann (3)</details> |
 | [23](23%20Vollstreckung/) | Vollstreckung – Schuldbetreibung und Konkurs | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="23%20Vollstreckung/231%20Verfahren/">231</a> Verfahren (2)</details> |
-| [25](25%20Strafrecht/) | Strafrecht – Strafrechtspflege – Opferhilfe | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="25%20Strafrecht/251%20Strafprozess/">251</a> Strafprozess (3)<br>📂 <a href="25%20Strafrecht/253%20Strafvollzug/">253</a> Strafvollzug (6)<br>📂 <a href="25%20Strafrecht/255%20Opferhilfe/">255</a> Opferhilfe (1)</details> |
+| [25](25%20Strafrecht/) | Strafrecht – Strafrechtspflege – Opferhilfe | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="25%20Strafrecht/251%20Strafprozess/">251</a> Strafprozess (4)<br>📂 <a href="25%20Strafrecht/253%20Strafvollzug/">253</a> Strafvollzug (6)<br>📂 <a href="25%20Strafrecht/255%20Opferhilfe/">255</a> Opferhilfe (1)</details> |
 | [27](27%20Verwaltungsrechtspflege/) | Verwaltungsrechtspflege | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="27%20Verwaltungsrechtspflege/271%20Verwaltungsrechtspflege/">271</a> Verwaltungsrechtspflege (4)</details> |
 | [29](29%20Advokatur/) | Advokatur – Notariat | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="29%20Advokatur/290%20Anw%C3%A4ltinnen%20und%20Anw%C3%A4lte/">290</a> Anwältinnen und Anwälte – Allgemeines (2)<br>📂 <a href="29%20Advokatur/291%20Anw%C3%A4ltinnen%20und%20Anw%C3%A4lte/">291</a> Anwältinnen und Anwälte – Entschädigung und weitere Bestimmungen (1)<br>📂 <a href="29%20Advokatur/295%20Notariat/">295</a> Notariat (3)</details> |
