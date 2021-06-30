@@ -3,7 +3,7 @@ canton: "LU"
 nr: "800b"
 title: "Verordnung zum Spitalgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/800b"
-version_date: "2019-01-01"
+version_date: "2021-07-01"
 type: "Verordnung"
 adopted: "2011-11-22"
 in_force_since: "2007-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum Spitalgesetz
 
-vom 22.11.2011 (Stand 01.01.2019)
+vom 22.11.2011 (Stand 01.07.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -124,11 +124,11 @@ beschliesst:
 
 ## 3 Kantonale Spitäler
 
-### 3.1 Spitalräte
+### 3.1 Spitalrat der Luzerner Psychiatrie
 
 #### § 13 Wahl und Abberufung <a id="art-13"></a>
 
-<sup>1</sup> Der Regierungsrat wählt für die beiden Unternehmen «Luzerner Kantonsspital» und «Luzerner Psychiatrie» je einen Spitalrat und aus deren Mitte den Präsidenten oder die Präsidentin. Im Übrigen konstituieren sich die Spitalräte selbst.
+<sup>1</sup> Der Regierungsrat wählt für die Luzerner Psychiatrie einen Spitalrat und aus dessen Mitte den Präsidenten oder die Präsidentin. Im Übrigen konstituiert sich der Spitalrat selbst.
 
 <sup>2</sup> Aus wichtigen Gründen kann der Regierungsrat einzelne Mitglieder oder den ganzen Spitalrat vorzeitig abberufen.
 
@@ -143,8 +143,8 @@ beschliesst:
 <sup>1</sup> Die jährliche Grundentschädigung beträgt:
 
 - a. für Mitglieder 8500 bis 20 000 Franken;
-- b. für den Präsidenten oder die Präsidentin 20 000 bis 50 000 Franken zuzüglich einer pauschalen Entschädigung für Reisespesen bis maximal 3000 Franken;
-- c. für den Vizepräsidenten oder die Vizepräsidentin des Spitalrates des Luzerner Kantonsspitals 22 000 Franken.
+- b. für den Präsidenten oder die Präsidentin 20 000 bis 50 000 Franken zuzüglich einer pauschalen Entschädigung für Reisespesen bis maximal 3000 Franken.
+- c. …
 
 <sup>2</sup> Den Mitgliedern des Spitalrates werden zusätzlich ausgerichtet:
 
@@ -202,3 +202,7 @@ G 2011 340
 | 09.01.2018 | 01.01.2018 | Titel 2.3 | eingefügt | G 2018-007 |
 | 09.01.2018 | 01.01.2018 | § 12a | eingefügt | G 2018-007 |
 | 06.11.2018 | 01.01.2019 | § 12a Abs. 2 | geändert | G 2018-065 |
+| 15.06.2021 | 01.07.2021 | Titel 3.1 | geändert | G 2021-041 |
+| 15.06.2021 | 01.07.2021 | § 13 Abs. 1 | geändert | G 2021-041 |
+| 15.06.2021 | 01.07.2021 | § 15 Abs. 1, b. | geändert | G 2021-041 |
+| 15.06.2021 | 01.07.2021 | § 15 Abs. 1, c. | aufgehoben | G 2021-041 |
