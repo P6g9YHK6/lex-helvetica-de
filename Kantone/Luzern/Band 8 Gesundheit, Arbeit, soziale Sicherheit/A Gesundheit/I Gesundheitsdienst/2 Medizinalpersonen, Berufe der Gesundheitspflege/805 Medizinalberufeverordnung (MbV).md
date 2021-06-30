@@ -4,7 +4,7 @@ nr: "805"
 title: "Medizinalberufeverordnung"
 short: "MbV"
 link: "https://srl.lu.ch/app/de/texts_of_law/805"
-version_date: "2021-02-01"
+version_date: "2021-07-01"
 type: "Verordnung"
 adopted: "2009-04-28"
 in_force_since: "1995-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (MbV)
 
-vom 28.04.2009 (Stand 01.02.2021)
+vom 28.04.2009 (Stand 01.07.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -206,6 +206,8 @@ beschliesst:
 
 <sup>3</sup> Erfolgt die Stellvertretung durch eine universitäre Medizinalperson, die im Kanton Luzern bereits eine entsprechende Berufsausübungsbewilligung besitzt, genügt eine Meldung mit den Angaben über die Personalien, den Umfang und die Zeitdauer der Stellvertretung.
 
+<sup>4</sup> Die zuständige Dienststelle kann einen Stellvertreter oder eine Stellvertreterin, der oder die die Praxis einer verstorbenen fachlich eigenverantwortlich tätigen universitären Medizinalperson vorübergehend fortführt, bewilligen.
+
 ### § 17 Assistenz <a id="art-17"></a>
 
 <sup>1</sup> Als Assistentinnen und Assistenten gelten Personen, die unter fachlicher Kontrolle einer universitären Medizinalperson mit Berufsausübungsbewilligung in einem Medizinalberuf tätig sind.
@@ -218,7 +220,8 @@ beschliesst:
 <sup>3</sup> Die Bewilligung ist befristet:
 
 - a. bei Ärztinnen und Ärzten, Apothekerinnen und Apothekern sowie Chiropraktorinnen und Chiropraktoren längstens bis zum Erwerb des Weiterbildungstitels,
-- b. bei Zahnärztinnen und Zahnärzten für die nach Artikel 42 der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^art_17-1] erforderliche zweijährige praktische Weiterbildung nach Erwerb des Diploms oder für die praktische Weiterbildung im Hinblick auf den Erwerb eines eidgenössischen Weiterbildungstitels als Fachzahnarzt oder Fachzahnärztin.
+- b. bei Zahnärztinnen und Zahnärzten für die nach Artikel 42 der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^art_17-1] erforderliche zweijährige praktische Weiterbildung nach Erwerb des Diploms oder für die praktische Weiterbildung im Hinblick auf den Erwerb eines eidgenössischen Weiterbildungstitels als Fachzahnarzt oder Fachzahnärztin,
+- c. bei Tierärztinnen und Tierärzten für eine praktische Weiterbildung nach Erwerb des Diploms von maximal zwei Jahren.
 
 <sup>4</sup> Die Bewilligung ist für jeden Assistenten und für jede Assistentin einzeln zu beantragen. Bei einem Vollzeitpensum des Bewilligungsinhabers oder der -inhaberin werden Assistentinnen und Assistenten im Umfang von gesamthaft höchstens 200 Stellenprozenten bewilligt. Die zuständige Dienststelle gemäss § 3 Absatz 1 kann in begründeten Fällen Ausnahmen bewilligen.
 
@@ -243,7 +246,7 @@ beschliesst:
 <sup>1</sup> Eine Betriebsbewilligung der Dienststelle Gesundheit und Sport benötigen ambulante ärztliche, zahnärztliche und chiropraktische Praxen,
 
 - a. in denen mehrere fachlich eigenverantwortlich tätige universitäre Medizinalpersonen eine wirtschaftliche Abrechnungseinheit bilden (Gruppen- und Gemeinschaftspraxen) oder
-- b. die wirtschaftlich nicht den für sie fachlich eigenverantwortlich tätigen universitären Medizinalpersonen persönlich gehören.
+- b. die wirtschaftlich nicht der Medizinalperson oder den Medizinalpersonen persönlich gehören, die für die Praxis fachlich eigenverantwortlich tätig sind.
 
 <sup>2</sup> Nicht bewilligungspflichtig sind
 
@@ -400,3 +403,7 @@ G 2009 89
 | 05.01.2021 | 01.01.2021 | § 19 Abs. 2 | geändert | G 2021-005 |
 | 05.01.2021 | 01.01.2021 | § 20 Abs. 1 | geändert | G 2021-005 |
 | 19.01.2021 | 01.02.2021 | § 14 Abs. 1<sup>bis</sup> | geändert | G 2021-010 |
+| 15.06.2021 | 01.07.2021 | § 16 Abs. 4 | eingefügt | G 2021-040 |
+| 15.06.2021 | 01.07.2021 | § 17 Abs. 3, b. | geändert | G 2021-040 |
+| 15.06.2021 | 01.07.2021 | § 17 Abs. 3, c. | eingefügt | G 2021-040 |
+| 15.06.2021 | 01.07.2021 | § 17b Abs. 1, b. | geändert | G 2021-040 |
