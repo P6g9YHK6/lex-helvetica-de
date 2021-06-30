@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [741.1](741.1%20Energiegesetz%20%28EnG%29.md) | Energiegesetz | EnG | 2005-01-01 | 2021-07-01 ([SG 2020-091](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2067/pdf_file)) |
-| [741.11](741.11%20Energieverordnung%20%28EnV%29.md) | Energieverordnung | EnV | 2006-01-01 | 2017-10-01 ([SG 2017-050](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1737/pdf_file)) |
+| [741.11](741.11%20Energieverordnung%20%28EnV%29.md) | Energieverordnung | EnV | 2006-01-01 | 2021-07-01 ([SG 2021-035](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2100/pdf_file)) |
 | [741.115](741.115%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Privaten%20Kontrolle%20im%20Energiebereich.md) | Interkantonale Vereinbarung über den Vollzug der Privaten Kontrolle im Energiebereich |  | 2006-01-01 | 2006-01-01 |
 | [741.115.1](741.115.1%20Zusatzvereinbarung%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Privaten%20Kontrolle%E2%80%A6.md) | Zusatzvereinbarung zur Interkantonalen Vereinbarung über den Vollzug der Privaten Kontrolle im Energiebereich |  | 2013-01-01 | 2013-01-01 |
 | [741.12](741.12%20Verordnung%20%C3%BCber%20F%C3%B6rderungsbeitr%C3%A4ge%20nach%20dem%20Energiegesetz%20%28EnF%C3%B6V%29.md) | Verordnung über Förderungsbeiträge nach dem Energiegesetz | EnFöV | 2001-01-01 | 2017-07-01 ([SG 2017-043](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1730/pdf_file)) |
