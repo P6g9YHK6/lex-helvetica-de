@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -20,3 +20,4 @@
 | [837.12](837.12%20Verordnung%20%C3%BCber%20die%20Verwaltungskostenentsch%C3%A4digung%20der%20Arbeitslosenkassen.md) | Verordnung vom 12. Februar 1986 über die Verwaltungskostenentschädigung der Arbeitslosenkassen |  | 1986-04-01 | 2008-01-01 ([AS 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [837.141](837.141%20Verordnung%20%C3%BCber%20die%20Finanzierung%20der%20Arbeitslosenversicherung%20%28AVFV%29.md) | Verordnung vom 19. November 2003 über die Finanzierung der Arbeitslosenversicherung (AVFV) | AVFV | 2003-07-01 | 2008-01-01 ([AS 2007 5823](https://fedlex.data.admin.ch/eli/oc/2007/789)) |
 | [837.174](837.174%20Verordnung%20%C3%BCber%20die%20obligatorische%20berufliche%20Vorsorge%20von%20arbeitslosen%20Personen.md) | Verordnung vom 3. März 1997 über die obligatorische berufliche Vorsorge von arbeitslosen Personen |  | 1997-07-01 | 2021-01-01 ([AS 2002 202](https://fedlex.data.admin.ch/eli/oc/2002/36)) |
+| [837.2](837.2%20Bundesgesetz%20%C3%BCber%20%C3%9Cberbr%C3%BCckungsleistungen%20f%C3%BCr%20%C3%A4ltere%20Arbeitslose%20%28%C3%9CLG%29.md) | Bundesgesetz vom 19. Juni 2020 über Überbrückungsleistungen für ältere Arbeitslose (ÜLG) | ÜLG | 2021-07-01 | 2021-07-01 ([AS 2021 373](https://fedlex.data.admin.ch/eli/oc/2021/373)) |
