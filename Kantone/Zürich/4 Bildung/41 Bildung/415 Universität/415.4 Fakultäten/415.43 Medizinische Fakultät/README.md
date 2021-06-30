@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [415.433.5](415.433.5%20Rahmenverordnung%20%C3%BCber%20die%20Bachelor-%20und%20Masterstudieng%C3%A4nge%20an%20der%20Medizinischen%20Fakult%C3%A4t%E2%80%A6%20%28RVO%20MeF%29.md) | Rahmenverordnung über die Bachelor- und Masterstudiengänge an der Medizinischen Fakultät der Universität Zürich | RVO MeF | 2007-09-01 | 2020-08-01 |
 | [415.433.91](415.433.91%20Rahmenverordnung%20%C3%BCber%20den%20Joint%20Degree%20Masterstudiengang%20in%20Humanmedizin%20%C2%ABJoint%E2%80%A6%20%28RVO%20JMM-HSG-UZH%29.md) | Rahmenverordnung über den Joint Degree Masterstudiengang in Humanmedizin «Joint Medical Master» an der School of Medicine der Universität St. Gallen HSG und an der Medizinischen Fakultät der Universität Zürich | RVO JMM-HSG/UZH | 2020-08-01 | 2020-08-01 |
 | [415.433.92](415.433.92%20Rahmenverordnung%20%C3%BCber%20den%20Joint%20Degree%20Masterstudiengang%20in%20Humanmedizin%20%C2%ABJoint%E2%80%A6%20%28RVO%20JMM-UniLU-UZH%29.md) | Rahmenverordnung über den Joint Degree Masterstudiengang in Humanmedizin «Joint Medical Master» am Departement Gesundheitswissenschaften und Medizin der Universität Luzern und an der Medizinischen Fakultät der Universität Zürich | RVO JMM-UniLU/UZH | 2020-08-01 | 2020-08-01 |
+| [415.434](415.434%20Verordnung%20%C3%BCber%20die%20Titularprofessur%20an%20der%20Medizinischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28TPV%20MeF%29.md) | Verordnung über die Titularprofessur an der Medizinischen Fakultät der Universität Zürich | TPV MeF | 2021-07-01 | 2021-07-01 |
 | [415.435](415.435%20Verordnung%20%C3%BCber%20das%20Zentrum%20f%C3%BCr%20Klinische%20Forschung%20an%20der%20Medizinischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%E2%80%A6.md) | Verordnung über das Zentrum für Klinische Forschung an der Medizinischen Fakultät der Universität Zürich |  | 2000-12-01 | 2000-12-01 |
 | [415.437](415.437%20Verordnung%20%C3%BCber%20das%20Zentrum%20f%C3%BCr%20Zahnmedizin%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28V-ZZM%29.md) | Verordnung über das Zentrum für Zahnmedizin der Universität Zürich | V-ZZM | 2002-12-01 | 2021-04-01 |
 | [415.438](415.438%20Habilitationsordnung%20der%20Medizinischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28HabilO%20MeF%29.md) | Habilitationsordnung der Medizinischen Fakultät der Universität Zürich | HabilO MeF | 2004-09-01 | 2020-12-01 |
