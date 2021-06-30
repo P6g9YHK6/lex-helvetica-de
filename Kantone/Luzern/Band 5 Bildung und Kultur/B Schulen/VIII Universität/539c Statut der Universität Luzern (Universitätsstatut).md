@@ -4,7 +4,7 @@ nr: "539c"
 title: "Statut der Universität Luzern"
 short: "Universitätsstatut"
 link: "https://srl.lu.ch/app/de/texts_of_law/539c"
-version_date: "2021-05-01"
+version_date: "2021-07-01"
 type: "Anderes"
 adopted: "2023-12-13"
 in_force_since: "2005-10-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Statut der Universität Luzern
 
-vom 12.12.2001 (Stand 01.05.2021)
+vom 12.12.2001 (Stand 01.07.2021)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -370,17 +370,7 @@ Es bestehen folgende Zuständigkeiten:
 
 <sup>3</sup> Der Senat wählt die Mitglieder der Forschungskommission auf Vorschlag der Fakultäten, der Departemente und der Rektorin oder des Rektors beziehungsweise der einzelnen Gruppierungen für eine Amtsdauer von zwei Jahren. Wiederwahl ist möglich. Die gesamte Amtszeit eines Mitgliedes der Forschungskommission darf die Dauer von zwölf Jahren nicht überschreiten.
 
-#### § 23a Forschungskommission SNF <a id="art-23a"></a>
-
-<sup>1</sup> Die Forschungskommission des Schweizerischen Nationalfonds an der Universität Luzern (Forschungskommission SNF) ist für die Zusprache von Forschungsstipendien an angehende Forscherinnen und Forscher der Universität Luzern zuständig.
-
-<sup>2</sup> Sie nimmt Stellung zu den aus der Universität Luzern beim Schweizerischen Nationalfonds eingereichten Gesuchen für Forschungsstipendien an fortgeschrittene Forscherinnen und Forscher.
-
-<sup>3</sup> Die Forschungskommission SNF besteht aus mindestens zwölf Mitgliedern, wobei die Fakultäten angemessen vertreten sind. Sie setzt sich ausschliesslich aus Vertreterinnen und Vertretern des professoralen Lehrkörpers zusammen.
-
-<sup>4</sup> Der Senat wählt die Mitglieder der Forschungskommission SNF auf Vorschlag der Fakultäten für eine Amtsdauer von zwei Jahren. Wiederwahl ist möglich. Die gesamte Amtszeit eines Mitgliedes der Forschungskommission SNF darf die Dauer von acht Jahren nicht überschreiten.
-
-<sup>5</sup> Die zuständige Prorektorin oder der zuständige Prorektor leitet die Forschungskommission SNF. Vorbehalten bleibt die Bestätigung durch den Nationalen Forschungsrat des Schweizerischen Nationalfonds.
+#### § 23a … <a id="art-23a"></a>
 
 #### § 24 Lehrkommission <a id="art-24"></a>
 
@@ -868,3 +858,4 @@ G 2002 65
 | 22.10.2020 | 01.05.2021 | § 59a | eingefügt | G 2020-081 |
 | 24.03.2021 | 01.05.2021 | Titel 2.3a | geändert | G 2021-029 |
 | 24.03.2021 | 01.05.2021 | § 25b | eingefügt | G 2021-029 |
+| 23.06.2021 | 01.07.2021 | § 23a | aufgehoben | G 2021-045 |
