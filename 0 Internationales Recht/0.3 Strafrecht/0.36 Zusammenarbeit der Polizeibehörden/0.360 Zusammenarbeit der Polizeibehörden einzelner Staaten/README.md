@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.360.123.1](0.360.123.1%20Abkommen%20mit%20dem%20Ministerrat%20der%20Republik%20Albanien%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20bei%E2%80%A6%20%282005%29.md) | Abkommen vom 21. September 2005 zwischen dem Schweizerischen Bundesrat und dem Ministerrat der Republik Albanien über die polizeiliche Zusammenarbeit bei der Bekämpfung der Kriminalität |  | 2007-07-18 | 2007-07-18 ([AS 2007 3911](https://fedlex.data.admin.ch/eli/oc/2007/518)) |
 | [0.360.136.1](0.360.136.1%20Vertrag%20mit%20der%20Bundesrepublik%20Deutschland%E2%80%A6%20%28Schweizerisch-deutscher%20Polizeivertrag%29.md) | Vertrag vom 27. April 1999 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die grenzüberschreitende polizeiliche und justitielle Zusammenarbeit (Schweizerisch-deutscher Polizeivertrag) |  | 2002-03-01 | 2002-03-01 ([AS 2002 2730](https://fedlex.data.admin.ch/eli/oc/2002/400)) |
+| [0.360.136.11](0.360.136.11%20Befristete%20Durchf%C3%BChrungsvereinbarung%20auf%20der%20Grundlage%20sowie%20im%20Rahmen%E2%80%A6%20%282021%29.md) | Befristete Durchführungsvereinbarung vom 21. Mai 2021 auf der Grundlage sowie im Rahmen des schweizerisch-deutschen Polizeivertrages von 1999 betreffend Zuwiderhandlungen gegen die Vorschriften des Strassenverkehrs |  | 2021-07-01 | 2021-07-01 ([AS 2021 388](https://fedlex.data.admin.ch/eli/oc/2021/388)) |
 | [0.360.163.1](0.360.163.1%20Vertrag%20zwischen%20der%20Schweizerischen%20Eidgenossenschaft%2C%20der%20Republik%20%C3%96sterreich%E2%80%A6%20%282012%29.md) | Vertrag vom 4. Juni 2012 zwischen der Schweizerischen Eidgenossenschaft, der Republik Österreich und dem Fürstentum Liechtenstein über die grenzüberschreitende polizeiliche Zusammenarbeit |  | 2017-07-01 | 2017-07-01 ([AS 2014 2297](https://fedlex.data.admin.ch/eli/oc/2014/386)) |
 | [0.360.163.11](0.360.163.11%20Vereinbarung%20zwischen%20dem%20Schweizerischen%20Bundesrat%2C%20der%20Regierung%20des%20F%C3%BCrstentums%20Liechtenstein%E2%80%A6%20%282008%29.md) | Vereinbarung vom 21. April 2008 zwischen dem Schweizerischen Bundesrat, der Regierung des Fürstentums Liechtenstein und der Österreichischen Bundesregierung über die Zusammenarbeit im gemeinsamen grenzpolizeilichen Verbindungsbüro in Mauren an der Grenzübergangsstelle Schaanwald - Feldkirch-Tisis |  | 2008-07-01 | 2008-07-01 ([AS 2008 3233](https://fedlex.data.admin.ch/eli/oc/2008/437)) |
 | [0.360.163.12](0.360.163.12%20Vereinbarung%20zwischen%20der%20Regierung%20der%20Schweizerischen%20Eidgenossenschaft%E2%80%A6%20%28Durchf%C3%BChrungsvereinbarung%29.md) | Vereinbarung vom 10. September 2015 zwischen der Regierung der Schweizerischen Eidgenossenschaft, der Regierung der Republik Österreich sowie der Regierung des Fürstentums Liechtenstein über die Durchführung von Artikel 13 Absatz 1 Buchstabe c und Kapitel VI des Vertrages zwischen der Schweizerischen Eidgenossenschaft, der Republik Österreich und dem Fürstentum Liechtenstein über die grenzüberschreitende polizeiliche Zusammenarbeit (Durchführungsvereinbarung) (mit Anlage) |  | 2017-08-01 | 2017-08-01 ([AS 2017 3785](https://fedlex.data.admin.ch/eli/oc/2017/443)) |
