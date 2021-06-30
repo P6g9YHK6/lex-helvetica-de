@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -11,7 +11,6 @@
 | [325.11](325.11%20Verordnung%20%C3%BCber%20den%20Betrieb%20privater%20Einrichtungen%20der%20Gesundheitspflege%20%28VEG%29.md) | Verordnung über den Betrieb privater Einrichtungen der Gesundheitspflege | VEG | 2000-01-01 | 2013-01-01 |
 | [325.21](325.21%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20das%20Rehabilitationszentrum%E2%80%A6%20%28Drogenheim%29.md) | Grossratsbeschluss über den Beitritt zur Vereinbarung über das Rehabilitationszentrum für Drogenabhängige Lutzenberg (Drogenheim) |  | 1982-04-02 | 1982-04-02 |
 | [325.211](325.211%20Vereinbarung%20%C3%BCber%20das%20Rehabilitationszentrum%20f%C3%BCr%20Drogenabh%C3%A4ngige%20Lutzenberg%20%28Drogenheim%29.md) | Vereinbarung über das Rehabilitationszentrum für Drogenabhängige Lutzenberg (Drogenheim) |  | 1982-07-01 | 1982-07-01 |
-| [325.211.1](325.211.1%20Ausf%C3%BChrungsbestimmungen%20zur%20Vereinbarung%20%C3%BCber%20das%20Rehabilitationszentrum%E2%80%A6%20%28Drogenheim%29.md) | Ausführungsbestimmungen zur Vereinbarung über das Rehabilitationszentrum für Drogenabhängige Lutzenberg (Drogenheim) |  | 1983-05-01 | 1983-05-01 |
 | [325.31](325.31%20Verordnung%20%C3%BCber%20den%20Friedrich-Bartholme-Fonds.md) | Verordnung über den Friedrich-Bartholme-Fonds |  | 1976-01-01 | 2012-06-01 |
 | [325.41](325.41%20Grossratsbeschluss%20%C3%BCber%20die%20Tagesklinik%20f%C3%BCr%20psychisch%20kranke%20Erwachsene.md) | Grossratsbeschluss über die Tagesklinik für psychisch kranke Erwachsene |  | 1996-01-01 | 1996-01-01 |
 | [325.51](325.51%20Vollzugsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Schwangerschaftsberatungsstellen.md) | Vollzugsverordnung zur Bundesgesetzgebung über die Schwangerschaftsberatungsstellen |  | 2003-11-18 | 2003-11-18 |
