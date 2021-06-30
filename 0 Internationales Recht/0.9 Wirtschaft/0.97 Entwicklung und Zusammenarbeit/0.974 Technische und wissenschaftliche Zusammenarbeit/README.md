@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 61](https://img.shields.io/badge/Erlasse-61-A3261F)
+![Erlasse: 62](https://img.shields.io/badge/Erlasse-62-A3261F)
 
 ## Bereiche
 
@@ -33,6 +33,7 @@
 | [0.974.219.8](0.974.219.8%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20F%C3%B6derativen%20Republik%E2%80%A6%20%281968%29.md) | Abkommen vom 26. April 1968 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Föderativen Republik Brasilien |  | 1969-08-26 | 1969-08-26 ([AS 1969 1077](https://fedlex.data.admin.ch/eli/oc/1969/1077_1101_1099)) |
 | [0.974.221.61](0.974.221.61%20Abkommen%20%C3%BCber%20technische%20Zusammenarbeit%20mit%20der%20Republik%20Obervolta%20%281978%29.md) | Abkommen vom 20. Juni/22. September 1978 über technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Obervolta |  | 1981-02-25 | 1981-02-25 ([AS 1981 440](https://fedlex.data.admin.ch/eli/oc/1981/440_440_440)) |
 | [0.974.221.8](0.974.221.8%20Rahmenabkommen%20mit%20der%20Regierung%20der%20Republik%20Burundi%20%C3%BCber%20Entwicklungszusammenarbeit%E2%80%A6%20%282012%29.md) | Rahmenabkommen vom 20. April 2012 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Republik Burundi über Entwicklungszusammenarbeit und humanitäre Hilfe |  | 2013-01-17 | 2013-01-17 ([AS 2013 417](https://fedlex.data.admin.ch/eli/oc/2013/79)) |
+| [0.974.222.3](0.974.222.3%20Rahmenabkommen%20mit%20der%20K%C3%B6niglichen%20Regierung%20Kambodschas%20%C3%BCber%20technische%2C%20finanzielle%E2%80%A6%20%282016%29.md) | Rahmenabkommen vom 15. März 2016 zwischen dem Schweizerischen Bundesrat und der Königlichen Regierung Kambodschas über technische, finanzielle und wirtschaftliche Zusammenarbeit sowie humanitäre Hilfe |  | 2021-07-01 | 2021-07-01 ([AS 2021 450](https://fedlex.data.admin.ch/eli/oc/2021/450)) |
 | [0.974.223.4](0.974.223.4%20Abkommen%20%C3%BCber%20die%20technische%20Zusammenarbeit%20mit%20der%20Republik%20Kapverden%20%281987%29.md) | Abkommen vom 24. Februar 1987 über die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Kapverden |  | 1987-02-24 | 1987-02-24 ([AS 1988 786](https://fedlex.data.admin.ch/eli/oc/1988/786_786_786)) |
 | [0.974.224.5](0.974.224.5%20Rahmenabkommen%20%C3%BCber%20die%20wissenschaftliche%20und%20technische%20Zusammenarbeit%20mit%20der%20Republik%20Chile%20%281968%29.md) | Rahmenabkommen vom 5. Dezember 1968 über die wissenschaftliche und technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Chile |  | 1969-10-02 | 1969-10-02 ([AS 1969 1087](https://fedlex.data.admin.ch/eli/oc/1969/1087_1111_1109)) |
 | [0.974.224.9](0.974.224.9%20Abkommen%20mit%20der%20Volksrepublik%20China%20%C3%BCber%20wissenschaftlich-technische%20Zusammenarbeit%20%281989%29.md) | Abkommen vom 24. Februar 1989 zwischen der Schweizerischen Eidgenossenschaft und der Volksrepublik China über wissenschaftlich-technische Zusammenarbeit |  | 1989-02-24 | 1989-02-24 ([AS 1989 637](https://fedlex.data.admin.ch/eli/oc/1989/637_637_637)) |
