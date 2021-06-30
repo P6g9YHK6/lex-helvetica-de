@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -18,8 +18,7 @@
 | [837.033](837.033%20Verordnung%20%C3%BCber%20Massnahmen%20im%20Bereich%20der%20Arbeitslosenversicherung%20im%20Zusammenhang%E2%80%A6.md) | Verordnung vom 20. März 2020 über Massnahmen im Bereich der Arbeitslosenversicherung im Zusammenhang mit dem Coronavirus (Covid-19) (Covid-19-Verordnung Arbeitslosenversicherung) |  | 2020-03-17 | 2021-04-01 ([AS 2021 169](https://fedlex.data.admin.ch/eli/oc/2021/169)) |
 | [837.051](837.051%20Verordnung%20%C3%BCber%20die%20Beitragss%C3%A4tze%20f%C3%BCr%20die%20Arbeitslosenversicherung.md) | Verordnung vom 20. Oktober 2010 über die Beitragssätze für die Arbeitslosenversicherung |  | 2011-01-01 | 2011-01-01 ([AS 2010 5247](https://fedlex.data.admin.ch/eli/oc/2010/752)) |
 | [837.056.2](837.056.2%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Ans%C3%A4tze%20der%20Arbeitslosenversicherung%20beim%20Ersatz%20der%20Auslagen%E2%80%A6.md) | Verordnung des WBF vom 18. Juni 2003 über die Ansätze der Arbeitslosenversicherung beim Ersatz der Auslagen für Kursbesuch |  | 2003-07-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
-| [837.063.1](837.063.1%20Verordnung%20%C3%BCber%20das%20Informationssystem%20f%C3%BCr%20die%20Auszahlung%20von%20Leistungen%E2%80%A6%20%28ASAL-Verordnung%29%20%282016%29.md) | Verordnung vom 26. Oktober 2016 über das Informationssystem für die Auszahlung von Leistungen der Arbeitslosenversicherung (ASAL-Verordnung) |  | 2017-01-01 | 2017-01-01 ([AS 2016 4073](https://fedlex.data.admin.ch/eli/oc/2016/675)) |
-| [837.063.2](837.063.2%20Verordnung%20%C3%BCber%20das%20Informationssystem%20f%C3%BCr%20die%20Analyse%20von%20Arbeitsmarktdaten%20%28LAMDA-Verordnung%29.md) | Verordnung vom 25. Oktober 2017 über das Informationssystem für die Analyse von Arbeitsmarktdaten (LAMDA-Verordnung) |  | 2018-01-01 | 2018-01-01 ([AS 2017 5853](https://fedlex.data.admin.ch/eli/oc/2017/634)) |
+| [837.063.1](837.063.1%20Verordnung%20f%C3%BCr%20die%20von%20der%20Ausgleichsstelle%20der%20Arbeitslosenversicherung%20betriebenen%E2%80%A6.md) | Verordnung vom 26. Mai 2021 für die von der Ausgleichsstelle der Arbeitslosenversicherung betriebenen Informationssysteme (ALV-Informationssystemeverordnung, ALV-IsV) | ALV-IsV | 2021-07-01 | 2021-07-01 ([AS 2021 337](https://fedlex.data.admin.ch/eli/oc/2021/337)) |
 | [837.12](837.12%20Verordnung%20%C3%BCber%20die%20Verwaltungskostenentsch%C3%A4digung%20der%20Arbeitslosenkassen.md) | Verordnung vom 12. Februar 1986 über die Verwaltungskostenentschädigung der Arbeitslosenkassen |  | 1986-04-01 | 2008-01-01 ([AS 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [837.141](837.141%20Verordnung%20%C3%BCber%20die%20Finanzierung%20der%20Arbeitslosenversicherung%20%28AVFV%29.md) | Verordnung vom 19. November 2003 über die Finanzierung der Arbeitslosenversicherung (AVFV) | AVFV | 2003-07-01 | 2008-01-01 ([AS 2007 5823](https://fedlex.data.admin.ch/eli/oc/2007/789)) |
 | [837.174](837.174%20Verordnung%20%C3%BCber%20die%20obligatorische%20berufliche%20Vorsorge%20von%20arbeitslosen%20Personen.md) | Verordnung vom 3. März 1997 über die obligatorische berufliche Vorsorge von arbeitslosen Personen |  | 1997-07-01 | 2021-01-01 ([AS 2002 202](https://fedlex.data.admin.ch/eli/oc/2002/36)) |
