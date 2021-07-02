@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [1021.009](1021.009%20Kantonsratsbeschluss%20betreffend%20Objektkredit%20f%C3%BCr%20die%20Planung%20der%20Instandsetzung%20und%20eines%20Neubaus%E2%80%A6.md) | Kantonsratsbeschluss betreffend Objektkredit für die Planung der Instandsetzung und eines Neubaus an der Hofstrasse 15, Zug |  | 2020-09-12 | 2020-09-12 ([ZG 2020/052](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2777/pdf_file)) |
 | [1021.010](1021.010%20Kantonsratsbeschluss%20betreffend%20Objektkredit%20f%C3%BCr%20die%20Planung%20der%20Gesamtinstandsetzung%20mit%20Neubau%E2%80%A6.md) | Kantonsratsbeschluss betreffend Objektkredit für die Planung der Gesamtinstandsetzung mit Neubau der Justizvollzugsanstalt Bostadel, Menzingen |  | 2021-06-05 | 2021-06-05 ([ZG 2021/028](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2852/pdf_file)) |
 | [1021.011](1021.011%20Kantonsratsbeschluss%20betreffend%20Freigabe%20eines%20Objektkredits%20f%C3%BCr%20das%20Projekt%20%C2%ABKS%204%E2%80%A6.md) | Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «KS 4, Chamer-/Zugerstrasse, Alpenblick–Kollermühle, Gemeinden Zug und Cham» |  | 2021-07-03 | 2021-07-03 ([ZG 2021/037](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2863/pdf_file)) |
+| [1021.012](1021.012%20Kantonsratsbeschluss%20betreffend%20Freigabe%20eines%20Objektkredits%20f%C3%BCr%20das%20Projekt%20%C2%ABKS%20368%E2%80%A6.md) | Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «KS 368, Drälikerstrasse, Chamerstrasse–Kanalstrasse, Gemeinde Hünenberg» |  | 2021-07-03 | 2021-07-03 ([ZG 2021/038](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2864/pdf_file)) |
