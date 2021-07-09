@@ -4,7 +4,7 @@ nr: "835a"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 short: "VCov19"
 link: "https://www.lexfind.ch/fe/de/tol/33004"
-version_date: "2021-06-01"
+version_date: "2021-07-10"
 type: "Verordnung"
 in_force_since: "2020-10-17"
 source_format: "pdf"
@@ -12,17 +12,17 @@ source_format: "pdf"
 
 # Nr. 835a Verordnung über Massnahmen zur Bekämpfung der Covid-19- Epidemie (VCov19)
 
-## vom 13. Oktober 2020 (Stand 1. Juni 2021)
+## vom 13. Oktober 2020 (Stand 10. Juli 2021)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012[^vom_13_oktober_2020_stand_1_juni_2021-1], Artikel 8 der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^vom_13_oktober_2020_stand_1_juni_2021-2] und § 54 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^vom_13_oktober_2020_stand_1_juni_2021-3], auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012[^vom_13_oktober_2020_stand_10_juli_2021-1], Artikel 23 Absatz 1 der Covid-19-Verordnung besondere Lage vom 23. Juni 2021[^vom_13_oktober_2020_stand_10_juli_2021-2] und § 54 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^vom_13_oktober_2020_stand_10_juli_2021-3], auf Antrag des Gesundheits- und Sozialdepartementes,  *
 
 beschliesst:
 
-[^vom_13_oktober_2020_stand_1_juni_2021-1]: SR 818.101
-[^vom_13_oktober_2020_stand_1_juni_2021-2]: SR 818.101.26
-[^vom_13_oktober_2020_stand_1_juni_2021-3]: SRL Nr. 800 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. K 2020 3305 | G 2020-074 
+[^vom_13_oktober_2020_stand_10_juli_2021-1]: SR 818.101
+[^vom_13_oktober_2020_stand_10_juli_2021-2]: SR 818.101.26
+[^vom_13_oktober_2020_stand_10_juli_2021-3]: SRL Nr. 800 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. K 2020 3305 | G 2020-074 
 
 ## 1 Gegenstand und Zweck
 
@@ -56,29 +56,19 @@ beschliesst:
 
 ### § 4 * … <a id="art-4"></a>
 
-### §
-
-4a * Öffentlicher Verkehr
-
-<sup>1</sup> Das eigenfinanzierte Nachtnetz-Angebot der Transportunternehmen auf den Linien des öffentlichen Personenverkehrs ist einzustellen.
+### § 4a * … <a id="art-4a"></a>
 
 ## 3 Massnahmen gegenüber Personen *
 
+### § 5 * … * <a id="art-5"></a>
+
+### § 5a * … <a id="art-5a"></a>
+
+### § 5b * … <a id="art-5b"></a>
+
 ### 3
 
-#### § 5 <a id="art-5"></a>
-
-<sup>3</sup> … *
-
-<sup>4</sup> Betreiberinnen und Betreiber von Einrichtungen und Betrieben, in deren öffentlich zugänglichen Innenräumen die Maskenpflicht gemäss Artikel 3b Absatz 1 der Covid-19- Verordnung besondere Lage[^art_5-1] gilt, haben die Kundinnen und Kunden beziehungsweise die Besucherinnen und Besucher durch gut sichtbare Hinweisschilder bei den Eingängen auf die Maskenpflicht hinzuweisen. Sie sind verpflichtet, die Maskenpflicht in ihrer Einrichtung oder Betrieb durchzusetzen. Personen, die keine Gesichtsmaske tragen, sind auf die Maskenpflicht aufmerksam zu machen. Bei unberechtigter Weigerung, der Maskenpflicht nachzukommen, ist ihnen der Zutritt zu verweigern beziehungsweise sind sie aus der Einrichtung oder dem Betrieb zu verweisen. *
-
-[^art_5-1]: SR 818.101.26
-
-#### § 5a * … <a id="art-5a"></a>
-
-#### § 5b * … <a id="art-5b"></a>
-
-#### § 6 * … <a id="art-6"></a>
+#### § 6 * <a id="art-6"></a>
 
 #### § 7 * … <a id="art-7"></a>
 
@@ -100,10 +90,6 @@ beschliesst:
 
 4
 
-<sup>2bis</sup> Die §§ 4a und 5 gelten bis 30. Juni 2021. *
-
-<sup>2ter</sup> Der § 3b gilt bis 10. Juli 2021. * 5
-
 Änderungstabelle - nach Paragraf
 
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
@@ -112,8 +98,9 @@ beschliesst:
 
 <sup>074</sup>
 
-| Titel 2 | 20.10.2020 | 21.10.2020 | geändert | G 2020-075 |
+| Ingress | 06.07.2021 | 10.07.2021 | geändert | G 2021-052 |
 |---|---|---|---|---|
+| Titel 2 | 20.10.2020 | 21.10.2020 | geändert | G 2020-075 |
 | Titel 2 | 23.10.2020 | 24.10.2020 | geändert | G 2020-076 |
 
 ### § 2 <sup>20.10.2020</sup> <sup>21.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-075</sup> <a id="art-2"></a>
@@ -170,10 +157,14 @@ beschliesst:
 
 ### § 4a <sup>11.12.2020</sup> <sup>12.12.2020</sup> <sup>eingefügt</sup> <sup>G 2020-098</sup> <a id="art-4a"></a>
 
+### § 4a <sup>06.07.2021</sup> <sup>10.07.2021</sup> <sup>aufgehoben</sup> <sup>G 2021-052</sup> <a id="art-4a"></a>
+
 | Titel 3 | 11.12.2020 | 12.12.2020 | geändert | G 2020-098 |
 |---|---|---|---|---|
 
 ### § 5 <sup>20.10.2020</sup> <sup>21.10.2020</sup> <sup>Titel geändert</sup> <sup>G 2020-075</sup> <a id="art-5"></a>
+
+### § 5 <sup>06.07.2021</sup> <sup>10.07.2021</sup> <sup>aufgehoben</sup> <sup>G 2021-052</sup> <a id="art-5"></a>
 
 | § 5 Abs. 1 | 20.10.2020 | 21.10.2020 | aufgehoben | G 2020-075 |
 |---|---|---|---|---|
@@ -207,19 +198,21 @@ beschliesst:
 | § 10 Abs. 2 | 23.10.2020 | 24.10.2020 | eingefügt | G 2020-076 |
 | § 10 Abs. 2 | 29.10.2020 | 31.10.2020 | aufgehoben | G 2020-080 |
 | § 10 Abs. 2bis | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
-| § 10 Abs. 2bis | 19.01.2021 | 23.01.2021 | geändert | G 2021-009 |
-| § 10 Abs. 2bis | 25.02.2021 | 01.03.2021 | geändert | G 2021-012 |
-| § 10 Abs. 2bis | 30.03.2021 | 01.04.2021 | geändert | G 2021-019 |
 
-6
+5
 
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
+| § 10 Abs. 2bis | 19.01.2021 | 23.01.2021 | geändert | G 2021-009 |
+| § 10 Abs. 2bis | 25.02.2021 | 01.03.2021 | geändert | G 2021-012 |
+| § 10 Abs. 2bis | 30.03.2021 | 01.04.2021 | geändert | G 2021-019 |
 | § 10 Abs. 2bis | 20.04.2021 | 21.04.2021 | geändert | G 2021-032 |
 | § 10 Abs. 2bis | 28.05.2021 | 01.06.2021 | geändert | G 2021-038 |
+| § 10 Abs. 2bis | 06.07.2021 | 10.07.2021 | aufgehoben | G 2021-052 |
 | § 10 Abs. 2ter | 15.04.2021 | 01.05.2021 | eingefügt | G 2021-030 |
+| § 10 Abs. 2ter | 06.07.2021 | 10.07.2021 | geändert | G 2021-052 |
 
-7
+6
 
 Änderungstabelle - nach Beschlussdatum
 
@@ -289,10 +282,15 @@ beschliesst:
 | 28.05.2021 | 01.06.2021 | § 3 | aufgehoben | G 2021-038 |
 | 28.05.2021 | 01.06.2021 | § 3bis | aufgehoben | G 2021-038 |
 
-8
+7
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 28.05.2021 | 01.06.2021 | § 3a | aufgehoben | G 2021-038 |
 | 28.05.2021 | 01.06.2021 | § 5b | aufgehoben | G 2021-038 |
 | 28.05.2021 | 01.06.2021 | § 10 Abs. 2bis | geändert | G 2021-038 |
+| 06.07.2021 | 10.07.2021 | Ingress | geändert | G 2021-052 |
+| 06.07.2021 | 10.07.2021 | § 4a | aufgehoben | G 2021-052 |
+| 06.07.2021 | 10.07.2021 | § 5 | aufgehoben | G 2021-052 |
+| 06.07.2021 | 10.07.2021 | § 10 Abs. 2bis | aufgehoben | G 2021-052 |
+| 06.07.2021 | 10.07.2021 | § 10 Abs. 2ter | geändert | G 2021-052 |
