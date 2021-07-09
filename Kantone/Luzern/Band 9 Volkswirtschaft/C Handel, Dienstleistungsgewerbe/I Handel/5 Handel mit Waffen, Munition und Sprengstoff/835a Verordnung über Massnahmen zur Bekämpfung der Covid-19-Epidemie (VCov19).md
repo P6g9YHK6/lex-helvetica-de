@@ -4,7 +4,7 @@ nr: "835a"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 short: "VCov19"
 link: "https://www.lexfind.ch/fe/de/tol/33004"
-version_date: "2021-06-01"
+version_date: "2021-07-10"
 type: "Verordnung"
 in_force_since: "2020-10-17"
 source_format: "pdf"
@@ -12,9 +12,9 @@ source_format: "pdf"
 
 # Nr. 835a Verordnung über Massnahmen zur Bekämpfung der Covid-19- Epidemie (VCov19)
 
-## vom 13. Oktober 2020 (Stand 1. Juni 2021)
+## vom 13. Oktober 2020 (Stand 10. Juli 2021)
 
-## Der Regierungsrat des Kantons Luzern, gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 20121, Artikel 8 der Covid-19-Verordnung besondere Lage vom 19. Juni 20202 und § 54 Absatz 1 des Gesundheitsgesetzes vom 13. September 20053, auf Antrag des Gesundheits- und Sozialdepartementes, beschliesst:
+## Der Regierungsrat des Kantons Luzern, gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 20121, Artikel 23 Absatz 1 der Covid-19-Verordnung besondere Lage vom 23. Juni 20212 und § 54 Absatz 1 des Gesundheitsgesetzes vom 13. September 20053, auf Antrag des Gesundheits- und Sozialdepartementes, * beschliesst:
 
 ### 1 Gegenstand und Zweck
 
@@ -60,25 +60,11 @@ source_format: "pdf"
 
 #### § 4 * … <a id="art-4"></a>
 
-#### § 4a * Öffentlicher Verkehr <a id="art-4a"></a>
-
-### 1 Das eigenfinanzierte Nachtnetz-Angebot der Transportunternehmen auf den Linien des öffentlichen Personenverkehrs ist einzustellen.
+#### § 4a * … <a id="art-4a"></a>
 
 ### 3 Massnahmen gegenüber Personen *
 
-#### § 5 Pflichten der Betreiberinnen und Betreiber von Einrichtungen und  <a id="art-5"></a>
-
-## Betrieben mit Maskenpflicht *
-
-### 1 … *
-
-### 2 … *
-
-## Nr. 835a 3
-
-### 3 … *
-
-### 4 Betreiberinnen und Betreiber von Einrichtungen und Betrieben, in deren öffentlich zugänglichen Innenräumen die Maskenpflicht gemäss Artikel 3b Absatz 1 der Covid-19- Verordnung besondere Lage4 gilt, haben die Kundinnen und Kunden beziehungsweise die Besucherinnen und Besucher durch gut sichtbare Hinweisschilder bei den Eingängen auf die Maskenpflicht hinzuweisen. Sie sind verpflichtet, die Maskenpflicht in ihrer Einrichtung oder Betrieb durchzusetzen. Personen, die keine Gesichtsmaske tragen, sind auf die Maskenpflicht aufmerksam zu machen. Bei unberechtigter Weigerung, der Maskenpflicht nachzukommen, ist ihnen der Zutritt zu verweigern beziehungsweise sind sie aus der Einrichtung oder dem Betrieb zu verweisen. *
+#### § 5 * … * <a id="art-5"></a>
 
 #### § 5a * … <a id="art-5a"></a>
 
@@ -86,9 +72,11 @@ source_format: "pdf"
 
 #### § 6 * … <a id="art-6"></a>
 
-#### § 7 * … <a id="art-7"></a>
+## Nr. 835a 3
 
-#### § 8 * … <a id="art-8"></a>
+### § 7 * … <a id="art-7"></a>
+
+### § 8 * … <a id="art-8"></a>
 
 ## 3a Massnahmen zum Schutz von Arbeitnehmerinnen und Arbeitnehmern *
 
@@ -106,13 +94,11 @@ source_format: "pdf"
 
 ### 2 … *
 
-<sup>4</sup> SR 818.101.26
+2bis … *
+
+## 2ter Der § 3b gilt bis 1. Oktober 2021. *
 
 ### 4 Nr. 835a
-
-## 2bis Die §§ 4a und 5 gelten bis 30. Juni 2021. * 2ter Der § 3b gilt bis 10. Juli 2021. *
-
-## Nr. 835a 5
 
 ## Änderungstabelle - nach Paragraf
 
@@ -122,8 +108,9 @@ source_format: "pdf"
 
 074
 
-| Titel 2 | 20.10.2020 | 21.10.2020 | geändert | G 2020-075 |
+| Ingress | 06.07.2021 | 10.07.2021 | geändert | G 2021-052 |
 |---|---|---|---|---|
+| Titel 2 | 20.10.2020 | 21.10.2020 | geändert | G 2020-075 |
 | 23.10.2020 | 24.10.2020 | geändert | G 2020-076 |
 
 ### § 2 Titel 2 <a id="art-2-2"></a>
@@ -218,11 +205,21 @@ source_format: "pdf"
 
 | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
 |---|---|---|---|
+
+### § 4a <a id="art-4a-3"></a>
+
+| 06.07.2021 | 10.07.2021 | aufgehoben | G 2021-052 |
+|---|---|---|---|
 | 11.12.2020 | 12.12.2020 | geändert | G 2020-098 |
 
 ### § 5 Titel 3 <a id="art-5-2"></a>
 
-| 20.10.2020 | 21.10.2020 | Titel geändert | G 2020-075 | |
+| 20.10.2020 | 21.10.2020 | Titel geändert | G 2020-075 |
+|---|---|---|---|
+
+### § 5 <a id="art-5-3"></a>
+
+| 06.07.2021 | 10.07.2021 | aufgehoben | G 2021-052 | |
 |---|---|---|---|---|
 | § 5 Abs. 1 | 20.10.2020 | 21.10.2020 | aufgehoben | G 2020-075 |
 | § 5 Abs. 2 | 20.10.2020 | 21.10.2020 | aufgehoben | G 2020-075 |
@@ -278,19 +275,21 @@ source_format: "pdf"
 | § 10 Abs. 2 | 23.10.2020 | 24.10.2020 | eingefügt | G 2020-076 |
 | § 10 Abs. 2 | 29.10.2020 | 31.10.2020 | aufgehoben | G 2020-080 |
 | § 10 Abs. 2bis | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
-| § 10 Abs. 2bis | 19.01.2021 | 23.01.2021 | geändert | G 2021-009 |
-| § 10 Abs. 2bis | 25.02.2021 | 01.03.2021 | geändert | G 2021-012 |
-| § 10 Abs. 2bis | 30.03.2021 | 01.04.2021 | geändert | G 2021-019 |
 
-### 6 Nr. 835a
+## Nr. 835a 5
 
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
+| § 10 Abs. 2bis | 19.01.2021 | 23.01.2021 | geändert | G 2021-009 |
+| § 10 Abs. 2bis | 25.02.2021 | 01.03.2021 | geändert | G 2021-012 |
+| § 10 Abs. 2bis | 30.03.2021 | 01.04.2021 | geändert | G 2021-019 |
 | § 10 Abs. 2bis | 20.04.2021 | 21.04.2021 | geändert | G 2021-032 |
 | § 10 Abs. 2bis | 28.05.2021 | 01.06.2021 | geändert | G 2021-038 |
+| § 10 Abs. 2bis | 06.07.2021 | 10.07.2021 | aufgehoben | G 2021-052 |
 | § 10 Abs. 2ter | 15.04.2021 | 01.05.2021 | eingefügt | G 2021-030 |
+| § 10 Abs. 2ter | 06.07.2021 | 10.07.2021 | geändert | G 2021-052 |
 
-## Nr. 835a 7
+### 6 Nr. 835a
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -360,10 +359,15 @@ source_format: "pdf"
 | 28.05.2021 | 01.06.2021 | § 3 | aufgehoben | G 2021-038 |
 | 28.05.2021 | 01.06.2021 | § 3bis | aufgehoben | G 2021-038 |
 
-### 8 Nr. 835a
+## Nr. 835a 7
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 28.05.2021 | 01.06.2021 | § 3a | aufgehoben | G 2021-038 |
 | 28.05.2021 | 01.06.2021 | § 5b | aufgehoben | G 2021-038 |
 | 28.05.2021 | 01.06.2021 | § 10 Abs. 2bis | geändert | G 2021-038 |
+| 06.07.2021 | 10.07.2021 | Ingress | geändert | G 2021-052 |
+| 06.07.2021 | 10.07.2021 | § 4a | aufgehoben | G 2021-052 |
+| 06.07.2021 | 10.07.2021 | § 5 | aufgehoben | G 2021-052 |
+| 06.07.2021 | 10.07.2021 | § 10 Abs. 2bis | aufgehoben | G 2021-052 |
+| 06.07.2021 | 10.07.2021 | § 10 Abs. 2ter | geändert | G 2021-052 |
