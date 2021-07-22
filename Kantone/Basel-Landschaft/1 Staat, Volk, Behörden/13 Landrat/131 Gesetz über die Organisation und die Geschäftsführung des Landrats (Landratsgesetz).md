@@ -4,7 +4,7 @@ nr: "131"
 title: "Gesetz über die Organisation und die Geschäftsführung des Landrats"
 short: "Landratsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/131"
-version_date: "2021-01-01"
+version_date: "2021-07-23"
 type: "Gesetz"
 adopted: "1994-11-21"
 in_force_since: "2002-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Landratsgesetz)
 
-Vom 21.11.1994 (Stand 01.01.2021)
+Vom 21.11.1994 (Stand 23.07.2021)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -504,6 +504,8 @@ beschliesst[^preamble-2]:
 
 <sup>1</sup> Damit der Landrat gültig beraten und beschliessen kann, muss die Mehrheit der Ratsmitglieder anwesend sein.
 
+<sup>2</sup> Als anwesend gilt auch, wer gemäss § 57a dieses Gesetzes bei Krisensituationen an Abstimmungen in Abwesenheit teilnimmt.
+
 ### 5.2 Sitzungsordnung
 
 #### § 51 Sanktionen gegenüber Ratsmitgliedern <a id="art-51"></a>
@@ -570,6 +572,24 @@ beschliesst[^preamble-2]:
 <sup>1</sup> Der Landrat stimmt offen ab. Mindestens 12 Ratsmitglieder können schriftlich eine namentliche Abstimmung verlangen.
 
 <sup>2</sup> Sofern vom Gesetz nicht anders bestimmt, ist für die Berechnung des Mehrs das absolute Mehr der Stimmenden massgebend.
+
+#### § 57a Abstimmungen in Abwesenheit bei Krisensituationen <a id="art-57a"></a>
+
+<sup>1</sup> Die Geschäftsleitung kann für Landratssitzungen beschliessen, dass Ratsmitglieder in Abwesenheit abstimmen dürfen, sofern:
+
+- a. eine Krisensituation vorliegt,
+- b. das Risiko von vermehrten unverschuldeten Abwesenheiten von Ratsmitgliedern besteht und
+- c. das Stärkenverhältnis der Fraktionen bei Abstimmungen oder die Repräsentation eines Wahlkreises deutlich gefährdet sind.
+
+<sup>2</sup> Der Beschluss bedingt die Zustimmung einer 2/3-Mehrheit der teilnehmenden Mitglieder der Geschäftsleitung. Können das Landratspräsidium oder die Vizepräsidien aufgrund der Krisensituation an der Beschlussfassung nicht teilnehmen, kann die entsprechende Fraktion, analog zu den Fraktionspräsidien gemäss § 16a Abs. 2, eine Stellvertretung benennen.
+
+<sup>3</sup> Die Geschäftsleitung begründet ihren Beschluss und legt die Kriterien fest, gemäss welchen eine Abwesenheit als unverschuldet gilt, welche zur Teilnahme der Ratsmitglieder an Abstimmungen in Abwesenheit berechtigt.
+
+<sup>4</sup> Die Geschäftsleitung kann Abstimmungen in Abwesenheit jeweils für maximal 3 aufeinander folgende Landratssitzungen beschliessen.
+
+<sup>5</sup> Der Beschluss der Geschäftsleitung ist sofort anwendbar, muss jedoch durch den Landrat an seiner nächsten Sitzung bestätigt werden.
+
+<sup>6</sup> Eine unverschuldete Abwesenheit kann ein Ratsmitglied einzig zur Teilnahme an Abstimmungen in Abwesenheit berechtigen; weitere Rechte der Ratsmitglieder an Landratssitzungen setzen die persönliche Anwesenheit voraus.
 
 #### § 58 Wahlen <a id="art-58"></a>
 
@@ -789,7 +809,7 @@ Fundstelle: GS 32.58
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/8923)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/9698)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -941,3 +961,6 @@ Fundstelle: GS 32.58
 | 28.09.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.083 |
 | 22.10.2020 | 01.01.2021 | § 27 Abs. 1, Bst. a. | aufgehoben | GS 2021.001 |
 | 22.10.2020 | 01.01.2021 | Anhang 1 | Inhalt geändert | GS 2021.001 |
+| 20.05.2021 | 23.07.2021 | § 50 Abs. 2 | eingefügt | GS 2021.067 |
+| 20.05.2021 | 23.07.2021 | § 57a | eingefügt | GS 2021.067 |
+| 20.05.2021 | 23.07.2021 | Anhang 1 | Inhalt geändert | GS 2021.067 |
