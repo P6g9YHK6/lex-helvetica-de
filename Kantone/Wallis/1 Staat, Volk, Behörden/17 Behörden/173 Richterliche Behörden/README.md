@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -19,4 +19,5 @@
 | [173.400](173.400%20Verfahrensreglement%20des%20kantonalen%20Versicherungsgerichtes.md) | Verfahrensreglement des kantonalen Versicherungsgerichtes |  | 2002-02-01 | 2002-02-01 |
 | [173.7](173.7%20Gesetz%20%C3%BCber%20den%20Justizrat%20%28GJR%29.md) | Gesetz über den Justizrat | GJR | 2020-09-01 | 2020-09-01 ([VS 2020-054](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/870/pdf_file)) |
 | [173.700](173.700%20Reglement%20des%20Justizrates%20%28RJR%29.md) | Reglement des Justizrates | RJR | 2021-01-01 | 2021-01-01 |
+| [173.710](173.710%20Reglement%20der%20Rekurskommission%20des%20Justizrates%20%28ReReKoJ%29.md) | Reglement der Rekurskommission des Justizrates | ReReKoJ | 2021-07-30 | 2021-07-30 |
 | [173.8](173.8%20Gesetz%20betreffend%20den%20Tarif%20der%20Kosten%20und%20Entsch%C3%A4digungen%20vor%20Gerichts%E2%80%A6%20%28GTar%29.md) | Gesetz betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden | GTar | 1999-01-01 | 2018-01-01 |
