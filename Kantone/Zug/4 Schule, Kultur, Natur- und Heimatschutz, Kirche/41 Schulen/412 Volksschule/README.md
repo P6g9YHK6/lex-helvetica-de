@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -13,7 +13,6 @@
 | [412.112](412.112%20Reglement%20zum%20Schulgesetz%20%28Schulreglement%3B%20SchulR%29.md) | Reglement zum Schulgesetz | Schulreglement; SchulR | 2002-08-01 | 2021-08-01 ([ZG 2021/041](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2865/pdf_file)) |
 | [412.113](412.113%20Reglement%20%C3%BCber%20die%20Promotion%20an%20den%20%C3%B6ffentlichen%20Schulen%20%28Promotionsreglement%2C%20PromR%29.md) | Reglement über die Promotion an den öffentlichen Schulen | Promotionsreglement, PromR | 2005-08-01 | 2019-08-01 ([ZG 2019/041](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2674/pdf_file)) |
 | [412.114](412.114%20Reglement%20betreffend%20das%20%C3%9Cbertrittsverfahren.md) | Reglement betreffend das Übertrittsverfahren |  | 2003-03-01 | 2019-08-01 ([ZG 2019/041](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2674/pdf_file)) |
-| [412.115](412.115%20Reglement%20%C3%BCber%20die%20Beurteilung%2C%20die%20Promotion%20und%20den%20%C3%9Cbertritt%E2%80%A6%20%28COVID-19-Pandemie%29.md) | Reglement über die Beurteilung, die Promotion und den Übertritt an den gemeindlichen Schulen (COVID-19-Pandemie) |  | 2020-05-16 | 2020-05-16 |
 | [412.116](412.116%20Reglement%20%C3%BCber%20die%20Handelsdiplompr%C3%BCfungen%20an%20den%20privaten%20Wirtschaftsmittelschulen%20im%20Kanton%20Zug.md) | Reglement über die Handelsdiplomprüfungen an den privaten Wirtschaftsmittelschulen im Kanton Zug |  | 1999-01-01 | 2009-01-01 ([ZG 29/224](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/466/pdf_file)) |
 | [412.118](412.118%20Kantonsratsbeschluss%20betreffend%20Integrationsklassen%20auf%20der%20Primarstufe%20f%C3%BCr%20Kinder%20aus%20dem%20Asyl%E2%80%A6.md) | Kantonsratsbeschluss betreffend Integrationsklassen auf der Primarstufe für Kinder aus dem Asyl und Flüchtlingsbereich |  | 2016-08-01 | 2019-08-01 |
 | [412.12](412.12%20Regionales%20Schulabkommen%20Zentralschweiz%20%28RSZ%29.md) | Regionales Schulabkommen Zentralschweiz | RSZ | 2012-08-01 | 2012-08-01 ([ZG 31/122](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/679/pdf_file)) |
