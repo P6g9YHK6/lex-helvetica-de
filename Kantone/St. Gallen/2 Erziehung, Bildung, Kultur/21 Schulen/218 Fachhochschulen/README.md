@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [218.20](218.20%20Regierungsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20Ost%20%E2%80%93%20Ostschweizer%20Fachhochschule.md) | Regierungsbeschluss über den Beitritt zur Vereinbarung über die Ost – Ostschweizer Fachhochschule |  | 2019-11-17 | 2019-11-17 ([SG 2019-074](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1919/pdf_file)) |
 | [218.21](218.21%20Vereinbarung%20%C3%BCber%20die%20Ost%20%E2%80%93%20Ostschweizer%20Fachhochschule.md) | Vereinbarung über die Ost – Ostschweizer Fachhochschule |  | 2020-01-01 | 2020-01-01 ([SG 2019-075](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1906/pdf_file)) |
 | [218.22](218.22%20Vereinbarung%20%C3%BCber%20die%20Beteiligung%20des%20Landes%20Vorarlberg%20an%20der%20Ost%20%E2%80%93%20Ostschweizer%20Fachhochschule.md) | Vereinbarung über die Beteiligung des Landes Vorarlberg an der Ost – Ostschweizer Fachhochschule |  | 2020-09-01 | 2020-09-01 |
+| [218.311](218.311%20Hochschulstatut.md) | Hochschulstatut |  | 2021-08-01 | 2021-08-01 ([SG 2021-065](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2125/pdf_file)) |
