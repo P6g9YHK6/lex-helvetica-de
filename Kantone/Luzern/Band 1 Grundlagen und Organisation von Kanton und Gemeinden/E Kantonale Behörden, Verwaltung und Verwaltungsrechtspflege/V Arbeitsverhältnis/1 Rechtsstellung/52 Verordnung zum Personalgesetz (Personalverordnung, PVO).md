@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2021-07-01"
+version_date: "2021-08-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalverordnung, PVO)
 
-vom 24.09.2002 (Stand 01.07.2021)
+vom 24.09.2002 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -990,8 +990,8 @@ G 2002 342
 
 ## Anhänge
 
-- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 4)](https://srl.lu.ch/api/annex_document_dictionaries/3102)
-- [Anhang 2: Entlastungen und Berechnung Schulleitungspensen](https://srl.lu.ch/api/annex_document_dictionaries/3103)
+- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 4)](https://srl.lu.ch/api/annex_document_dictionaries/3124)
+- [Anhang 2: Entlastungen und Berechnung Schulleitungspensen](https://srl.lu.ch/api/annex_document_dictionaries/3125)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -1123,6 +1123,7 @@ G 2002 342
 | 07.04.2020 | 01.07.2020 | § 42 Abs. 2 | geändert | G 2020-031 |
 | 07.04.2020 | 01.07.2020 | § 43 Abs. 2 | geändert | G 2020-031 |
 | 07.04.2020 | 01.07.2020 | § 43 Abs. 5 | geändert | G 2020-031 |
+| 30.06.2020 | 01.08.2021 | Anhang 1 | Inhalt geändert | G 2020-051 \| G 2020-051k |
 | 20.10.2020 | 01.01.2021 | § 83a Abs. 2 | geändert | G 2020-077 |
 | 24.11.2020 | 01.01.2021 | § 41 Abs. 2, e. | geändert | G 2020-093 |
 | 24.11.2020 | 01.01.2021 | § 44 Abs. 8 | geändert | G 2020-093 |
