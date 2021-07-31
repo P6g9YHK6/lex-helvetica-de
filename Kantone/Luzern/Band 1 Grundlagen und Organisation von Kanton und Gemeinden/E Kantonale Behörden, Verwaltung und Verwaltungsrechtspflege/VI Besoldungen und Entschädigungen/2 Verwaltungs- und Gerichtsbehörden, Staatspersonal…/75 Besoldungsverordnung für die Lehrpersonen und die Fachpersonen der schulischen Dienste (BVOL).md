@@ -4,7 +4,7 @@ nr: "75"
 title: "Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 short: "BVOL"
 link: "https://srl.lu.ch/app/de/texts_of_law/75"
-version_date: "2021-01-01"
+version_date: "2021-08-01"
 type: "Verordnung"
 adopted: "2005-06-17"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (BVOL)
 
-vom 17.06.2005 (Stand 01.01.2021)
+vom 17.06.2005 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -212,8 +212,8 @@ G 2005 153
 
 ## Anhänge
 
-- [Anhang 1: Umschreibung der Funktionen](https://srl.lu.ch/api/annex_document_dictionaries/2917)
-- [Anhang 2: Funktionszulagen und besondere Entschädigungen](https://srl.lu.ch/api/annex_document_dictionaries/2918)
+- [Anhang 1: Umschreibung der Funktionen](https://srl.lu.ch/api/annex_document_dictionaries/2989)
+- [Anhang 2: Funktionszulagen und besondere Entschädigungen](https://srl.lu.ch/api/annex_document_dictionaries/2990)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -261,4 +261,5 @@ G 2005 153
 | 15.01.2019 | 01.08.2019 | Anhang 1 | Inhalt geändert | G 2019-003 |
 | 10.03.2020 | 01.08.2020 | Anhang 1 | Inhalt geändert | G 2020-017 |
 | 10.03.2020 | 01.08.2020 | Anhang 2 | Inhalt geändert | G 2020-017 |
+| 30.06.2020 | 01.08.2021 | Anhang 1 | Inhalt geändert | G 2020-051 \| G 2020-051k |
 | 20.10.2020 | 01.01.2021 | Anhang 1 | Inhalt geändert | G 2020-077 |
