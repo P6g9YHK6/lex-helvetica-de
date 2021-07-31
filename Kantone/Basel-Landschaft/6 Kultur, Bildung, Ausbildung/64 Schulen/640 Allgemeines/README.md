@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [640](640%20Bildungsgesetz.md) | Bildungsgesetz |  | 2005-01-01 | 2021-01-01 ([BL 2020.114](https://bl.clex.ch/api/de/change_documents/file_dictionaries/725/pdf_file)) |
+| [640](640%20Bildungsgesetz.md) | Bildungsgesetz |  | 2005-01-01 | 2021-08-01 ([BL 2021.057](https://bl.clex.ch/api/de/change_documents/file_dictionaries/801/pdf_file)) |
 | [640.111](640.111%20Lehrpl%C3%A4ne%20der%20Schulen%20des%20Kantons%20Basel-Landschaft.md) | Lehrpläne der Schulen des Kantons Basel-Landschaft |  | 2002-09-18 | 2002-09-18 |
 | [640.21](640.21%20Verordnung%20%C3%BCber%20die%20schulische%20Laufbahn%20%28Laufbahnverordnung%29.md) | Verordnung über die schulische Laufbahn | Laufbahnverordnung | 2005-08-01 | 2021-01-01 ([BL 2020.120](https://bl.clex.ch/api/de/change_documents/file_dictionaries/729/pdf_file)) |
 | [640.213](640.213%20Reglement%20%C3%BCber%20die%20Notengebung%20an%20den%20basellandschaftlichen%20Gymnasien.md) | Reglement über die Notengebung an den basellandschaftlichen Gymnasien |  | 2005-08-15 | 2021-03-01 ([BL 2021.018](https://bl.clex.ch/api/de/change_documents/file_dictionaries/761/pdf_file)) |
