@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [951.11](951.11%20Bundesgesetz%20%C3%BCber%20die%20Schweizerische%20Nationalbank%20%28Nationalbankgesetz%2C%20NBG%29.md) | Bundesgesetz vom 3. Oktober 2003 über die Schweizerische Nationalbank (Nationalbankgesetz, NBG) | NBG | 2004-05-01 | 2020-12-19 ([AS 2018 5247](https://fedlex.data.admin.ch/eli/oc/2018/801)) |
+| [951.11](951.11%20Bundesgesetz%20%C3%BCber%20die%20Schweizerische%20Nationalbank%20%28Nationalbankgesetz%2C%20NBG%29.md) | Bundesgesetz vom 3. Oktober 2003 über die Schweizerische Nationalbank (Nationalbankgesetz, NBG) | NBG | 2004-05-01 | 2021-08-01 ([AS 2021 33](https://fedlex.data.admin.ch/eli/oc/2021/33)) |
 | [951.131](951.131%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Schweizerische%20Nationalbank%20%28Nationalbankverordnung%2C%20NBV%29.md) | Verordnung vom 18. März 2004 zum Bundesgesetz über die Schweizerische Nationalbank (Nationalbankverordnung, NBV) | NBV | 2004-05-01 | 2021-01-01 ([AS 2020 4627](https://fedlex.data.admin.ch/eli/oc/2020/827)) |
 | [951.153](951.153%20Organisationsreglement%20der%20Schweizerischen%20Nationalbank.md) | Organisationsreglement der Schweizerischen Nationalbank vom 14. Mai 2004 |  | 2004-05-01 | 2016-07-15 ([AS 2016 2367](https://fedlex.data.admin.ch/eli/oc/2016/383)) |
 | [951.181](951.181%20Verordnung%20%C3%BCber%20die%20Verteilung%20des%20den%20Kantonen%20zufallenden%20Anteils%20am%20Bilanzgewinn%E2%80%A6.md) | Verordnung vom 7. November 2007 über die Verteilung des den Kantonen zufallenden Anteils am Bilanzgewinn der Schweizerischen Nationalbank |  | 2008-01-01 | 2008-01-01 ([AS 2007 6079](https://fedlex.data.admin.ch/eli/oc/2007/807)) |
