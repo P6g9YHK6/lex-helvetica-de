@@ -19,4 +19,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [531](531%20Bundesgesetz%20%C3%BCber%20die%20wirtschaftliche%20Landesversorgung%20%28Landesversorgungsgesetz%2C%20LVG%29.md) | Bundesgesetz vom 17. Juni 2016 über die wirtschaftliche Landesversorgung (Landesversorgungsgesetz, LVG) | LVG | 2017-06-01 | 2020-01-01 ([AS 2018 5343](https://fedlex.data.admin.ch/eli/oc/2018/807)) |
-| [531.711](531.711%20Verordnung%20%C3%BCber%20die%20Bundeskriegstransportversicherung%20%28VBKV%29.md) | Verordnung vom 7. Mai 1986 über die Bundeskriegstransportversicherung (VBKV) | VBKV | 1986-06-01 | 2017-06-01 ([AS 2017 3179](https://fedlex.data.admin.ch/eli/oc/2017/313)) |
+| [531.711](531.711%20Verordnung%20%C3%BCber%20die%20Bundeskriegstransportversicherung%20%28VBKV%29.md) | Verordnung vom 7. Mai 1986 über die Bundeskriegstransportversicherung (VBKV) | VBKV | 1986-06-01 | 2021-08-01 ([AS 2021 349](https://fedlex.data.admin.ch/eli/oc/2021/349)) |
