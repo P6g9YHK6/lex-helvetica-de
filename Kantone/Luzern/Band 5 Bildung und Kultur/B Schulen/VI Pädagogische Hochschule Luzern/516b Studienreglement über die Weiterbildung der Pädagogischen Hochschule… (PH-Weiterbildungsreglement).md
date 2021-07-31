@@ -4,7 +4,7 @@ nr: "516b"
 title: "Studienreglement über die Weiterbildung der Pädagogischen Hochschule Luzern"
 short: "PH-Weiterbildungsreglement"
 link: "https://srl.lu.ch/app/de/texts_of_law/516b"
-version_date: "2013-08-01"
+version_date: "2021-08-01"
 type: "Reglement"
 adopted: "2013-09-20"
 in_force_since: "2013-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PH-Weiterbildungsreglement)
 
-vom 20.09.2013 (Stand 01.08.2013)
+vom 20.09.2013 (Stand 01.08.2021)
 
 Der Rektor der Pädagogischen Hochschule Luzern,
 
@@ -250,9 +250,9 @@ beschliesst:
 
 ### Art. 28 Disziplinarkompetenz <a id="art-28"></a>
 
-<sup>1</sup> Die Programmleitung und die Studiengangsleiterin oder der Studiengangsleiter sind befugt, eine mündliche Verwarnung oder einen schriftlichen Verweis zu erteilen.
+<sup>1</sup> Die Programmleitung und die Studiengangsleiterin oder der Studiengangsleiter sind befugt, die Disziplinarmassnahmen gemäss Artikel 27 Absatz 1a bis d zu erteilen.
 
-<sup>2</sup> Der Rektorin oder dem Rektor stehen alle Disziplinarkompetenzen zu.
+<sup>2</sup> Der Prorektorin oder dem Prorektor Weiterbildung stehen alle Disziplinarkompetenzen zu.
 
 ## 6 Schlussbestimmungen
 
@@ -301,3 +301,5 @@ G 2013 468
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 20.09.2013 | 01.08.2013 | Erlass | Erstfassung | G 2013 468 |
+| 01.06.2021 | 01.08.2021 | Art. 28 Abs. 1 | geändert | G 2021-050 |
+| 01.06.2021 | 01.08.2021 | Art. 28 Abs. 2 | geändert | G 2021-050 |
