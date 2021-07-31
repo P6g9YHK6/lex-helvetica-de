@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -12,11 +12,9 @@
 | [146.111](146.111%20Reglement%20%C3%BCber%20die%20Zust%C3%A4ndigkeiten%20f%C3%BCr%20Ausgabenbewilligungen%20in%20der%20Bildungs-%2C%20Kultur%E2%80%A6.md) | Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Bildungs-, Kultur- und Sportdirektion |  | 2018-01-01 | 2019-03-01 ([BL 2019.011](https://bl.clex.ch/api/de/change_documents/file_dictionaries/533/pdf_file)) |
 | [146.12](146.12%20Dienstordnung%20des%20Generalsekretariates%20der%20Bildungs-%2C%20Kultur%20und%20Sportdirektion%20BL.md) | Dienstordnung des Generalsekretariates der Bildungs-, Kultur und Sportdirektion BL |  | 2003-08-01 | 2021-01-01 |
 | [146.13](146.13%20Dienstordnung%20des%20Sportamtes.md) | Dienstordnung des Sportamtes |  | 2004-04-01 | 2016-10-01 |
-| [146.41](146.41%20Dienstordnung%20des%20Amtes%20f%C3%BCr%20Volksschulen.md) | Dienstordnung des Amtes für Volksschulen |  | 2003-08-01 | 2014-08-01 |
+| [146.41](146.41%20Dienstordnung%20des%20Amtes%20f%C3%BCr%20Volksschulen.md) | Dienstordnung des Amtes für Volksschulen |  | 2003-08-01 | 2021-08-01 |
 | [146.55](146.55%20Dienstordnung%20der%20Dienststelle%20Berufsbildung%2C%20Mittelschulen%20und%20Hochschulen%20%28BMH%29.md) | Dienstordnung der Dienststelle Berufsbildung, Mittelschulen und Hochschulen (BMH) |  | 2018-07-01 | 2020-01-01 |
 | [146.551](146.551%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Hauptabteilung%20Berufsbildung%E2%80%A6%20%28BMH%2C%20Geb%C3%BChrenverordnung%20BMH%29.md) | Verordnung über die Gebühren der Hauptabteilung Berufsbildung und Berufsberatung der Dienststelle Berufsbildung, Mittelschulen und Hochschulen (BMH) | Gebührenverordnung BMH | 2003-01-01 | 2020-07-01 ([BL 2020.059](https://bl.clex.ch/api/de/change_documents/file_dictionaries/669/pdf_file)) |
 | [146.61](146.61%20Dienstordnung%20des%20Amtes%20f%C3%BCr%20Kind%2C%20Jugend%20und%20Behindertenangebote.md) | Dienstordnung des Amtes für Kind, Jugend und Behindertenangebote |  | 2006-01-01 | 2018-08-01 |
 | [146.71](146.71%20Dienstordnung%20des%20Amts%20f%C3%BCr%20Kultur%20%28Do%20AfK%29.md) | Dienstordnung des Amts für Kultur | Do AfK | 2004-01-01 | 2021-01-01 |
-| [146.94](146.94%20Dienstordnung%20der%20Fachstelle%20Erwachsenenbildung.md) | Dienstordnung der Fachstelle Erwachsenenbildung |  | 2003-08-01 | 2020-01-01 |
-| [146.95](146.95%20Dienstordnung%20des%20Schulpsychologischen%20Dienstes.md) | Dienstordnung des Schulpsychologischen Dienstes |  | 2003-08-01 | 2015-08-01 |
 | [146.96](146.96%20Verordnung%20%C3%BCber%20den%20Jugendrat%20Baselland.md) | Verordnung über den Jugendrat Baselland |  | 1998-04-01 | 1998-04-01 |
