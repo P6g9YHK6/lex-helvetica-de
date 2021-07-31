@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 60](https://img.shields.io/badge/Erlasse-60-A3261F)
+![Erlasse: 59](https://img.shields.io/badge/Erlasse-59-A3261F)
 
 ## Erlasse
 
@@ -37,7 +37,6 @@
 | [0.632.314.452](0.632.314.452%20Abkommen%20mit%20Island%20%C3%BCber%20den%20Handel%20mit%20Agrarerzeugnissen%2C%20Fischen%20und%20anderen%20Meeresprodukten%20%281981%29.md) | Abkommen vom 26. November 1981 zwischen der Schweiz und Island über den Handel mit Agrarerzeugnissen, Fischen und anderen Meeresprodukten |  | 1982-07-21 | 1982-07-21 ([AS 1982 1490](https://fedlex.data.admin.ch/eli/oc/1982/1490_1490_1490)) |
 | [0.632.314.491](0.632.314.491%20Abkommen%20zwischen%20den%20EFTA-Staaten%20und%20Israel%20%28mit%20Verst%C3%A4ndigungsprotokoll%2C%20Erkl.%20und%20Anh%C3%A4ngen%29%20%281992%29.md) | Abkommen vom 17. September 1992 zwischen den EFTA-Staaten und Israel (mit Verständigungsprotokoll, Erkl. und Anhängen) |  | 1993-07-01 | 2021-08-01 ([AS 2021 434](https://fedlex.data.admin.ch/eli/oc/2021/434)) |
 | [0.632.314.491.1](0.632.314.491.1%20Landwirtschaftsabkommen%20mit%20Israel%20%282018%29.md) | Landwirtschaftsabkommen vom 22. November 2018 zwischen der Schweiz und Israel |  | 2021-08-01 | 2021-08-01 ([AS 2021 434](https://fedlex.data.admin.ch/eli/oc/2021/434)) |
-| [0.632.314.491.1](0.632.314.491.1%20Vereinbarung%20in%20Form%20eines%20Briefwechsels%20mit%20Israel%20%C3%BCber%20den%20Handel%20mit%20landwirtschaftlichen%E2%80%A6%20%281992%29.md) | Vereinbarung in Form eines Briefwechsels vom 17. September 1992 zwischen der Schweiz und Israel über den Handel mit landwirtschaftlichen Erzeugnissen (mit Anhängen) |  | 1993-07-01 | 1993-07-01 ([AS 1993 2476](https://fedlex.data.admin.ch/eli/oc/1993/2476_2476_2476)) |
 | [0.632.314.671](0.632.314.671%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20dem%20Haschemitischen%20K%C3%B6nigreich%20Jordanien%E2%80%A6%20%282001%29.md) | Freihandelsabkommen vom 21. Juni 2001 zwischen den EFTA-Staaten und dem Haschemitischen Königreich Jordanien (mit Verständigungsprotokoll, Prot. und Anhängen) |  | 2002-09-01 | 2013-10-01 ([AS 2003 3891](https://fedlex.data.admin.ch/eli/oc/2003/568)) |
 | [0.632.314.671.1](0.632.314.671.1%20Vereinbarung%20in%20Form%20eines%20Briefwechsels%20mit%20dem%20Haschemitischen%20K%C3%B6nigreich%20Jordanien%E2%80%A6%20%282001%29.md) | Vereinbarung vom 21. Juni 2001 in Form eines Briefwechsels zwischen der Schweizerischen Eidgenossenschaft und dem Haschemitischen Königreich Jordanien über den Handel mit Agrarprodukten (mit Anhängen) |  | 2002-09-01 | 2002-09-01 ([AS 2003 3891](https://fedlex.data.admin.ch/eli/oc/2003/568)) |
 | [0.632.314.891](0.632.314.891%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20der%20Republik%20Libanon%20%282004%29.md) | Freihandelsabkommen vom 24. Juni 2004 zwischen den EFTA-Staaten und der Republik Libanon (mit Anhängen und Prot.) |  | 2007-01-01 | 2013-05-01 ([AS 2007 1193](https://fedlex.data.admin.ch/eli/oc/2007/198)) |
