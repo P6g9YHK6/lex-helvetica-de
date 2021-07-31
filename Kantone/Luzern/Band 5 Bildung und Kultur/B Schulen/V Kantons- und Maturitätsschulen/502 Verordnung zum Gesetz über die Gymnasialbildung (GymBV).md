@@ -4,7 +4,7 @@ nr: "502"
 title: "Verordnung zum Gesetz über die Gymnasialbildung"
 short: "GymBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/502"
-version_date: "2020-08-01"
+version_date: "2021-08-01"
 type: "Verordnung"
 adopted: "2001-06-19"
 in_force_since: "2005-10-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GymBV)
 
-vom 19.06.2001 (Stand 01.08.2020)
+vom 19.06.2001 (Stand 01.08.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -68,7 +68,7 @@ beschliesst:
 
 <sup>1</sup> Grundlagenfächer sind Deutsch, Französisch oder Italienisch, Englisch oder Latein oder Griechisch, Mathematik, Biologie, Physik, Chemie, Geschichte, Geografie, Philosophie, Bildnerisches Gestalten und/oder Musik.
 
-<sup>2</sup> Zusatzfächer sind Wirtschaft und Recht, Informatik und ICT, Sport, Religionskunde und Ethik, Naturwissenschaften und Technik, Technisches Gestalten, Hauswirtschaft, die Klassenstunde sowie weitere schulinterne Fächer, die im Rahmen der Wochenstundentafel genehmigt worden sind.
+<sup>2</sup> Zusatzfächer sind Wirtschaft und Recht, Informatik und ICT, Informatik, Sport, Religionskunde und Ethik, Naturwissenschaften und Technik, Technisches Gestalten, Hauswirtschaft, die Klassenstunde sowie weitere schulinterne Fächer, die im Rahmen der Wochenstundentafel genehmigt worden sind.
 
 ### § 5 Schwerpunkt- und Ergänzungsfächer <a id="art-5"></a>
 
