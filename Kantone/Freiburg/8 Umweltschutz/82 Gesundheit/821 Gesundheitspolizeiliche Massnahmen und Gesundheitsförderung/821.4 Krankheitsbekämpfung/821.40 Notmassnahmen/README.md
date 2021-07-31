@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Erlasse
 
@@ -26,7 +26,6 @@
 | [821.40.64](821.40.64%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20zur%20Abfederung%E2%80%A6%20%28WMV-Unternehmen-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge und Beratung für Unternehmen | WMV-Unternehmen-COVID-19 | 2020-04-24 | 2020-09-11 |
 | [821.40.65](821.40.65%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20zur%20Abfederung%20der%20Auswirkungen%E2%80%A6%20%28WMME-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus im Bereich der Medien | WMME-COVID-19 | 2020-05-08 | 2021-03-09 |
 | [821.40.66](821.40.66%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20zur%20Abfederung%20der%20Auswirkungen%E2%80%A6%20%28WMV-Bildung-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch die Unterstützung der Berufsberatung und der Berufsbildung | WMV-Bildung-COVID-19 | 2020-06-03 | 2020-09-11 |
-| [821.40.67](821.40.67%20Verordnung%20%C3%BCber%20die%20provisorische%20Erg%C3%A4nzung%20des%20Reglements%E2%80%A6%20%28Provisorische%20BTS-Verordnung%29.md) | Verordnung über die provisorische Ergänzung des Reglements über die Ausbildung an der BTS | Provisorische BTS-Verordnung | 2020-06-03 | 2020-06-03 |
 | [821.40.68](821.40.68%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20zur%20Abfederung%20der%20Auswirkungen%E2%80%A6%20%28MUSV-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus auf Unternehmerinnen und Unternehmer sowie Selbstständigerwerbende | MUSV-COVID-19 | 2020-11-06 | 2020-11-06 |
 | [821.40.72](821.40.72%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20zur%20Abfederung%20der%20Auswirkungen%E2%80%A6%20%28WMPA-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Unterstützung von Personen, die erstmals von Prekarität betroffen und armutsgefährdet sind | WMPA-COVID-19 | 2020-06-01 | 2020-12-14 |
 | [821.40.73](821.40.73%20Verordnung%20%C3%BCber%20kantonale%20Massnahmen%20zur%20Eind%C3%A4mmung%20der%20Ausbreitung%20des%20Coronavirus.md) | Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus |  | 2020-07-20 | 2021-06-01 |
