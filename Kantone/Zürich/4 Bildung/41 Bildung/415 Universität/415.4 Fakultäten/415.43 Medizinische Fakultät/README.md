@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [415.431](415.431%20Organisationsreglement%20der%20Medizinischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28OrgR-MeF%29.md) | Organisationsreglement der Medizinischen Fakultät der Universität Zürich | OrgR-MeF | 2005-01-26 | 2019-02-01 |
+| [415.431](415.431%20Organisationsreglement%20der%20Medizinischen%20Fakult%C3%A4tt%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28OrgR%20MeF%29.md) | Organisationsreglement der Medizinischen Fakultätt der Universität Zürich | OrgR MeF | 2005-01-26 | 2021-08-01 |
 | [415.432](415.432%20Verordnung%20%C3%BCber%20die%20Zulassungsbeschr%C3%A4nkungen%20zu%20den%20medizinischen%20Studieng%C3%A4ngen%20der%20Universit%C3%A4t%E2%80%A6%20%28VZMS%29.md) | Verordnung über die Zulassungsbeschränkungen zu den medizinischen Studiengängen der Universität Zürich | VZMS | 2000-01-01 | 2021-02-01 |
 | [415.433.1](415.433.1%20Verordnung%20%C3%BCber%20die%20Promotion%20zur%20Doktorin%20oder%20zum%20Doktor%20der%20Medizin%2C%20der%20Zahnmedizin%E2%80%A6.md) | Verordnung über die Promotion zur Doktorin oder zum Doktor der Medizin, der Zahnmedizin und der Chiropraktischen Medizin an der Medizinischen Fakultät der Universität Zürich | Promotionsverordnung Dr. med. / Dr. med. dent. / Dr. med. chiro. | 2001-10-01 | 2020-09-01 |
 | [415.433.3](415.433.3%20Verordnung%20%C3%BCber%20die%20Promotion%20zum%20Doctor%20scientiarum%20medicarum%20%28Dr.%20sc.%20med.%29%E2%80%A6%20%28Promotionsverordnung%29.md) | Verordnung über die Promotion zum Doctor scientiarum medicarum (Dr. sc. med.) an der Medizinischen Fakultät der Universität Zürich | Promotionsverordnung | 2009-04-01 | 2009-04-01 |
