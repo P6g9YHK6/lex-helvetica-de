@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 251](https://img.shields.io/badge/Erlasse-251-A3261F)
+![Erlasse: 252](https://img.shields.io/badge/Erlasse-252-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [412.10](412.10%20Bundesgesetz%20%C3%BCber%20die%20Berufsbildung%20%28Berufsbildungsgesetz%2C%20BBG%29.md) | Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG) | BBG | 2004-01-01 | 2019-01-01 ([AS 2018 3171](https://fedlex.data.admin.ch/eli/oc/2018/509)) |
+| [412.10](412.10%20Bundesgesetz%20%C3%BCber%20die%20Berufsbildung%20%28Berufsbildungsgesetz%2C%20BBG%29.md) | Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG) | BBG | 2004-01-01 | 2021-08-01 ([AS 2021 414](https://fedlex.data.admin.ch/eli/oc/2021/414)) |
 | [412.101](412.101%20Verordnung%20%C3%BCber%20die%20Berufsbildung%20%28Berufsbildungsverordnung%2C%20BBV%29.md) | Verordnung vom 19. November 2003 über die Berufsbildung (Berufsbildungsverordnung, BBV) | BBV | 2004-01-01 | 2021-02-08 ([AS 2021 74](https://fedlex.data.admin.ch/eli/oc/2021/74)) |
 | [412.101.220.01](412.101.220.01%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Fotofachfrau-Fotofachmann%20%282004%29.md) | Verordnung des SBFI vom 8. Dezember 2004 über die berufliche Grundbildung Fotofachfrau/Fotofachmann |  | 2005-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.02](412.101.220.02%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Detailhandelsassistentin-Detailhandelsassistent%20%282004%29.md) | Verordnung des SBFI vom 8. Dezember 2004 über die berufliche Grundbildung Detailhandelsassistentin/Detailhandelsassistent |  | 2005-01-01 | 2018-01-01 ([AS 2017 4821](https://fedlex.data.admin.ch/eli/oc/2017/516)) |
@@ -251,6 +251,7 @@
 | [412.103.2](412.103.2%20Verordnung%20%C3%BCber%20die%20kantonalen%20Pr%C3%BCfungen%202021%20der%20eidgen%C3%B6ssischen%20Berufsmaturit%C3%A4t%E2%80%A6.md) | Verordnung vom 12. März 2021 über die kantonalen Prüfungen 2021 der eidgenössischen Berufsmaturität und über die Promotion im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Verordnung kantonale Berufsmaturitätsprüfungen 2021) |  | 2021-04-01 | 2021-04-01 ([AS 2021 162](https://fedlex.data.admin.ch/eli/oc/2021/162)) |
 | [412.105.1](412.105.1%20Verordnung%20%C3%BCber%20den%20nationalen%20Qualifikationsrahmen%20f%C3%BCr%20Abschl%C3%BCsse%20der%20Berufsbildung%20%28V-NQR-BB%29.md) | Verordnung vom 27. August 2014 über den nationalen Qualifikationsrahmen für Abschlüsse der Berufsbildung (V-NQR-BB) | V-NQR-BB | 2014-10-01 | 2014-10-01 ([AS 2014 2819](https://fedlex.data.admin.ch/eli/oc/2014/488)) |
 | [412.105.12](412.105.12%20Verordnung%20des%20SBFI%20%C3%BCber%20das%20Verzeichnis%20der%20gem%C3%A4ss%20dem%20nationalen%20Qualifikationsrahmen%E2%80%A6.md) | Verordnung des SBFI vom 11. Mai 2015 über das Verzeichnis der gemäss dem nationalen Qualifikationsrahmen für Abschlüsse der Berufsbildung eingestuften Berufsbildungsabschlüsse |  | 2015-06-01 | 2021-07-01 ([AS 2021 332](https://fedlex.data.admin.ch/eli/oc/2021/332)) |
+| [412.106](412.106%20Bundesgesetz%20%C3%BCber%20die%20Eidgen%C3%B6ssische%20Hochschule%20f%C3%BCr%20Berufsbildung%20%28EHB-Gesetz%29.md) | Bundesgesetz vom 25. September 2020 über die Eidgenössische Hochschule für Berufsbildung (EHB-Gesetz) |  | 2021-08-01 | 2021-08-01 ([AS 2021 414](https://fedlex.data.admin.ch/eli/oc/2021/414)) |
 | [412.106.1](412.106.1%20Verordnung%20%C3%BCber%20die%20Eidgen%C3%B6ssische%20Hochschule%20f%C3%BCr%20Berufsbildung%20%28EHB-Verordnung%29.md) | Verordnung vom 18. Juni 2021 über die Eidgenössische Hochschule für Berufsbildung (EHB-Verordnung) |  | 2021-08-01 | 2021-08-01 ([AS 2021 405](https://fedlex.data.admin.ch/eli/oc/2021/405)) |
 | [412.106.12](412.106.12%20Verordnung%20des%20EHB-Rates%20%C3%BCber%20die%20Bildungsangebote%20und%20Abschl%C3%BCsse%20an%20der%20EHB%E2%80%A6%20%28EHB-Studienverordnung%29.md) | Verordnung des EHB-Rates vom 22. Juni 2010 über die Bildungsangebote und Abschlüsse an der EHB und über die Zulassung zu den Bildungsangeboten (EHB-Studienverordnung) |  | 2010-08-01 | 2019-08-01 ([AS 2019 2059](https://fedlex.data.admin.ch/eli/oc/2019/377)) |
 | [412.106.141](412.106.141%20Verordnung%20des%20EHB-Rates%20%C3%BCber%20das%20Personal%20des%20Eidgen%C3%B6ssischen%E2%80%A6%20%28EHB-Personalverordnung%29%20%282015%29.md) | Verordnung des EHB-Rates vom 10. November 2015 über das Personal des Eidgenössischen Hochschulinstituts für Berufsbildung (EHB-Personalverordnung) |  | 2016-03-01 | 2016-03-01 ([AS 2016 587](https://fedlex.data.admin.ch/eli/oc/2016/109)) |
