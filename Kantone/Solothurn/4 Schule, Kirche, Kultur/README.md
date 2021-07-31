@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 130](https://img.shields.io/badge/Erlasse-130-A3261F)
+![Erlasse: 128](https://img.shields.io/badge/Erlasse-128-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [41](41%20Schule/) | Schule | <details><summary>78 Erlasse, Inhalt anzeigen</summary>📂 <a href="41%20Schule/411%20Allgemeines/">411</a> Allgemeines (21)<br>📂 <a href="41%20Schule/413%20Volksschule/">413</a> Volksschule (11)<br>📂 <a href="41%20Schule/414%20Mittelschulen/">414</a> Mittelschulen (24)<br>📂 <a href="41%20Schule/415%20Hochschulen/">415</a> Hochschulen (3)<br>📂 <a href="41%20Schule/416%20Berufsbildung/">416</a> Berufsbildung (17)<br>📂 <a href="41%20Schule/419%20Ausbildungsbeitr%C3%A4ge/">419</a> Ausbildungsbeiträge (2)</details> |
+| [41](41%20Schule/) | Schule | <details><summary>76 Erlasse, Inhalt anzeigen</summary>📂 <a href="41%20Schule/411%20Allgemeines/">411</a> Allgemeines (19)<br>📂 <a href="41%20Schule/413%20Volksschule/">413</a> Volksschule (11)<br>📂 <a href="41%20Schule/414%20Mittelschulen/">414</a> Mittelschulen (24)<br>📂 <a href="41%20Schule/415%20Hochschulen/">415</a> Hochschulen (3)<br>📂 <a href="41%20Schule/416%20Berufsbildung/">416</a> Berufsbildung (17)<br>📂 <a href="41%20Schule/419%20Ausbildungsbeitr%C3%A4ge/">419</a> Ausbildungsbeiträge (2)</details> |
 | [42](42%20Kirche/) | Kirche | <details><summary>29 Erlasse, Inhalt anzeigen</summary>📂 <a href="42%20Kirche/423%20R%C3%B6misch-katholische%20Kirche/">423</a> Römisch-katholische Kirche (23)<br>📂 <a href="42%20Kirche/424%20Christkatholische%20Kirche%20der%20Schweiz/">424</a> Christkatholische Kirche der Schweiz (3)<br>📂 <a href="42%20Kirche/425%20Evangelisch-Reformierte%20Kirche/">425</a> Evangelisch-Reformierte Kirche (3)</details> |
 | [43](43%20Kultur/) | Kultur | <details><summary>23 Erlasse, Inhalt anzeigen</summary>📂 <a href="43%20Kultur/431%20Kulturf%C3%B6rderung/">431</a> Kulturförderung (4)<br>📂 <a href="43%20Kultur/434.3%20Bibliotheken/">434.3</a> Bibliotheken (2)<br>📂 <a href="43%20Kultur/435%20Natur-%20und%20Heimatschutz/">435</a> Natur- und Heimatschutz (4)<br>📂 <a href="43%20Kultur/436%20Altert%C3%BCmerschutz/">436</a> Altertümerschutz (13)</details> |
