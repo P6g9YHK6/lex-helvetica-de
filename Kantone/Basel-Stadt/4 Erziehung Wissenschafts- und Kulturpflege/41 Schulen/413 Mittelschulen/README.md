@@ -2,16 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [413.620](413.620%20Verordnung%20%C3%BCber%20die%20Zeugnisse%2C%20die%20Promotionen%20und%20Remotionen%E2%80%A6%20%28Promotionsverordnung%20FMS%29.md) | Verordnung über die Zeugnisse, die Promotionen und Remotionen an der Fachmaturitätsschule Basel-Stadt | Promotionsverordnung FMS | 2005-08-15 | 2009-08-10 |
 | [413.630](413.630%20Verordnung%20%C3%BCber%20die%20Abschl%C3%BCsse%20an%20der%20Fachmaturit%C3%A4tsschule%20Basel-Stadt%20%28Abschlussverordnung%20FMS%29.md) | Verordnung über die Abschlüsse an der Fachmaturitätsschule Basel-Stadt | Abschlussverordnung FMS | 2005-08-15 | 2019-08-12 ([BS RS-BS45-0000000029](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/675/pdf_file)) |
-| [413.715](413.715%20Verordnung%20%C3%BCber%20die%20Zeugnisse%2C%20die%20Promotionen%20und%20Remotionen%E2%80%A6%20%28Promotionsverordnung%20WMS%29.md) | Verordnung über die Zeugnisse, die Promotionen und Remotionen an der Wirtschaftsmittelschule | Promotionsverordnung WMS | 2002-08-12 | 2015-08-17 |
-| [413.740](413.740%20Verordnung%20%C3%BCber%20die%20Zeugnisse%2C%20die%20Promotionen%20und%20Remotionen%E2%80%A6%20%28Promotionsverordnung%20IMS%29.md) | Verordnung über die Zeugnisse, die Promotionen und Remotionen an der Informatikmittelschule | Promotionsverordnung IMS | 2002-08-12 | 2015-08-17 |
-| [413.810](413.810%20Verordnung%20%C3%BCber%20die%20Zeugnisse%2C%20die%20Promotionen%20und%20Remotionen%E2%80%A6%20%28Lernbeurteilungsverordnung%20Gymnasien%29.md) | Verordnung über die Zeugnisse, die Promotionen und Remotionen sowie die Lernberichte an den Gymnasien Basel-Stadt | Lernbeurteilungsverordnung Gymnasien | 2002-10-31 | 2013-08-12 |
 | [413.820](413.820%20Verordnung%20betreffend%20die%20Maturit%C3%A4tspr%C3%BCfungen%20im%20Kanton%20Basel-Stadt%20%28Maturit%C3%A4tspr%C3%BCfungsverordnung%2C%20MPV%29.md) | Verordnung betreffend die Maturitätsprüfungen im Kanton Basel-Stadt | Maturitätsprüfungsverordnung, MPV | 2004-12-05 | 2017-12-21 ([BS 2017-180](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/451/pdf_file)) |
 | [413.825](413.825%20Reglement%20f%C3%BCr%20die%20Maturaarbeit%20an%20den%20Gymnasien%20im%20Kanton%20Basel-Stadt.md) | Reglement für die Maturaarbeit an den Gymnasien im Kanton Basel-Stadt | Reglement für die Maturaarbeit | 2001-02-08 | 2017-12-25 ([BS 2017-190](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/457/pdf_file)) |
