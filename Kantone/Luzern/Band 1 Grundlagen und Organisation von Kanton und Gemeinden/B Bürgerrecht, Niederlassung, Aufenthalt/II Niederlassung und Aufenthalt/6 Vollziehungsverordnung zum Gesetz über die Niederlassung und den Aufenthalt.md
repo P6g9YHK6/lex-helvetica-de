@@ -3,7 +3,7 @@ canton: "LU"
 nr: "6"
 title: "Vollziehungsverordnung zum Gesetz über die Niederlassung und den Aufenthalt"
 link: "https://srl.lu.ch/app/de/texts_of_law/6"
-version_date: "2013-01-01"
+version_date: "2021-09-01"
 type: "Verordnung"
 adopted: "1954-12-23"
 in_force_since: "2003-10-01"
@@ -12,11 +12,11 @@ source_format: "lexwork"
 
 # Vollziehungsverordnung zum Gesetz über die Niederlassung und den Aufenthalt
 
-vom 23.12.1954 (Stand 01.01.2013)
+vom 23.12.1954 (Stand 01.09.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 9, 13 und 17 des Gesetzes über die Niederlassung und den Aufenthalt vom 1. Dezember 1948[^preamble-1] und auf § 9 des Datenschutzgesetzes vom 2. Juli 1990[^preamble-2],
+gestützt auf die §§ 9, 13 und 17 des Gesetzes über die Niederlassung und den Aufenthalt vom 1. Dezember 1948[^preamble-1] und auf § 9 des Kantonalen Datenschutzgesetzes vom 2. Juli 1990[^preamble-2],
 
 beschliesst:
 
