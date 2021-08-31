@@ -4,7 +4,7 @@ nr: "902"
 title: "Kantonales Landwirtschaftsgesetz"
 short: "KLwG"
 link: "https://srl.lu.ch/app/de/texts_of_law/902"
-version_date: "2020-01-01"
+version_date: "2021-09-01"
 type: "Gesetz"
 adopted: "1995-09-12"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (KLwG)
 
-vom 12.09.1995 (Stand 01.01.2020)
+vom 12.09.1995 (Stand 01.09.2021)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -63,7 +63,7 @@ beschliesst:
 
 <sup>2</sup> Die Gemeinden bezeichnen eine verantwortliche Person. Diese kann auch für Kontrollaufgaben (Erstkontrollen) beigezogen werden.
 
-<sup>3</sup> Die Betriebsdaten sind entsprechend den Bestimmungen des Datenschutzgesetzes[^art_6-1] den vom Regierungsrat in der Verordnung angeführten Stellen und Organisationen vollständig oder in Teilen zugänglich.
+<sup>3</sup> Die Betriebsdaten sind den vom Regierungsrat in der Verordnung angeführten Stellen und Organisationen vollständig oder in Teilen zugänglich. Vorbehalten bleiben die Bestimmungen des Kantonalen Gesetzes über den Schutz von Personendaten (Kantonales Datenschutzgesetz) vom 2. Juli 1990[^art_6-1].
 
 <sup>4</sup> Der Regierungsrat kann im Interesse einer effizienten Verwaltung auch Dritten, die mit dem Vollzug der Landwirtschaftsgesetzgebung gemäss § 7 betraut sind, Einsicht in die Daten gewähren.
 
@@ -768,3 +768,4 @@ K 1995 2576 | G 1995 421
 | 22.10.2018 | 01.01.2019 | § 58 Abs. 1, b. | eingefügt | G 2018-102 |
 | 22.10.2018 | 01.01.2019 | § 58 Abs. 1, c. | eingefügt | G 2018-102 |
 | 18.02.2019 | 01.01.2020 | § 63a Abs. 1 | aufgehoben | G 2019-017 |
+| 10.05.2021 | 01.09.2021 | § 6 Abs. 3 | geändert | G 2021-054 |

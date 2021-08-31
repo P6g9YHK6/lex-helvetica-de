@@ -4,7 +4,7 @@ nr: "800"
 title: "Gesundheitsgesetz"
 short: "GesG"
 link: "https://srl.lu.ch/app/de/texts_of_law/800"
-version_date: "2021-01-01"
+version_date: "2021-09-01"
 type: "Gesetz"
 adopted: "2005-09-13"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GesG)
 
-vom 13.09.2005 (Stand 01.01.2021)
+vom 13.09.2005 (Stand 01.09.2021)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -549,7 +549,7 @@ beschliesst:
 - e. regelt er die Zugriffsrechte auf Personendaten,
 - f. stellt er die Evaluation des Modellversuchs sicher.
 
-<sup>4</sup> Die Bestimmungen des Datenschutzgesetzes vom 2. Juli 1990[^art_53h-1] sind einzuhalten.
+<sup>4</sup> Die Bestimmungen des Kantonalen Datenschutzgesetzes vom 2. Juli 1990[^art_53h-1] sind einzuhalten.
 
 [^art_53h-1]: SRL Nr. [38](https://srl.lu.ch/data/38/de)
 
@@ -793,3 +793,4 @@ K 2005 2263 | G 2005 445
 | 26.10.2020 | 01.01.2021 | § 61 Abs. 1 | geändert | G 2021-004 |
 | 26.10.2020 | 01.01.2021 | § 61a | eingefügt | G 2021-004 |
 | 26.10.2020 | 01.01.2021 | § 64a | eingefügt | G 2021-004 |
+| 10.05.2021 | 01.09.2021 | § 53h Abs. 4 | geändert | G 2021-054 |
