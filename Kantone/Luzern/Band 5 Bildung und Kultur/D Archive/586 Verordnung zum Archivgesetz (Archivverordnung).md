@@ -4,7 +4,7 @@ nr: "586"
 title: "Verordnung zum Archivgesetz"
 short: "Archivverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/586"
-version_date: "2017-04-01"
+version_date: "2021-09-01"
 type: "Verordnung"
 adopted: "2003-12-09"
 in_force_since: "2004-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Archivverordnung)
 
-vom 09.12.2003 (Stand 01.04.2017)
+vom 09.12.2003 (Stand 01.09.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -63,15 +63,15 @@ beschliesst:
 
 ### § 3 Aktenführung <a id="art-3"></a>
 
-<sup>1</sup> Die öffentlichen Organe sorgen für eine ordnungsgemässe Aktenführung und eine systematische Ablage.
+<sup>1</sup> Die öffentlichen Organe sorgen für eine systematische und ordnungsgemässe Aktenführung.
 
-<sup>2</sup> Die Unterlagen sind regelmässig und vollständig in die Ablage überzuführen.
+<sup>2</sup> …
 
 ### § 4 Aufbewahrung <a id="art-4"></a>
 
 <sup>1</sup> Die öffentlichen Organe bewahren ihre Unterlagen sachgerecht und sicher auf und bewahren sie vor Missbrauch, Beschädigung und Verlust.
 
-<sup>2</sup> Sie sind für die Unterlagen bis zur Ablieferung an das Staatsarchiv verantwortlich im Sinn des Datenschutzgesetzes vom 2. Juli 1990[^art_4-1].
+<sup>2</sup> Sie sind für die Unterlagen bis zur Ablieferung an das Staatsarchiv verantwortlich im Sinn des Kantonalen Datenschutzgesetzes vom 2. Juli 1990[^art_4-1].
 
 [^art_4-1]: SRL Nr. [38](https://srl.lu.ch/data/38/de)
 
@@ -94,6 +94,10 @@ beschliesst:
 - a. den Umfang einer Ablieferung (Anzahl Bände, Schachteln usw.),
 - b. den Inhalt der Lieferung,
 - c. den Zeitraum, den die Unterlagen abdecken (Datum der ältesten und der jüngsten Aufzeichnung).
+
+### § 6a Vereinbarung über Unterlagensicherung <a id="art-6a"></a>
+
+<sup>1</sup> Das Staatsarchiv kann mit den öffentlichen Organen das Nähere zur Sicherung der Unterlagen nach den §§ 3-6 in den elektronischen Informations-, Geschäftsverwaltungs- und Dokumentationssystemen durch Vereinbarung regeln.
 
 ### § 7 Vernichtung <a id="art-7"></a>
 
@@ -162,3 +166,7 @@ G 2003 393
 | 25.06.2013 | 01.01.2014 | § 1 | Titel geändert | G 2013 286 |
 | 25.06.2013 | 01.01.2014 | § 1a | eingefügt | G 2013 286 |
 | 14.03.2017 | 01.04.2017 | § 1a Abs. 1 | geändert | G 2017-049 |
+| 23.08.2021 | 01.09.2021 | § 3 Abs. 1 | geändert | G 2021-055 |
+| 23.08.2021 | 01.09.2021 | § 3 Abs. 2 | aufgehoben | G 2021-055 |
+| 23.08.2021 | 01.09.2021 | § 4 Abs. 2 | geändert | G 2021-055 |
+| 23.08.2021 | 01.09.2021 | § 6a | eingefügt | G 2021-055 |
