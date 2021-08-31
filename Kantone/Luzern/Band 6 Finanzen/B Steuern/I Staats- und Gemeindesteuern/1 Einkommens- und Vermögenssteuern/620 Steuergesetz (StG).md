@@ -4,7 +4,7 @@ nr: "620"
 title: "Steuergesetz"
 short: "StG"
 link: "https://srl.lu.ch/app/de/texts_of_law/620"
-version_date: "2021-01-01"
+version_date: "2021-09-01"
 type: "Gesetz"
 adopted: "1999-11-22"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (StG)
 
-vom 22.11.1999 (Stand 01.01.2021)
+vom 22.11.1999 (Stand 01.09.2021)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -1612,7 +1612,7 @@ beschliesst:
 
 <sup>4</sup> Die Auskunftspflicht umfasst alle Daten, die zur Feststellung der Steuerpflicht und zur Festsetzung des Einkommens und Vermögens dienen können. Dazu gehören namentlich die Personalien, Angaben über den Zivilstand, den Wohn- und Aufenthaltsort, das Arbeitsverhältnis, die Erwerbstätigkeit, Rechtsgeschäfte, Subventionen und andere Leistungen aus öffentlichen Kassen.
 
-<sup>5</sup> Die Daten dürfen den mit dem Vollzug dieses Gesetzes betrauten Behörden auch auf Listen oder elektronischen Datenträgern weitergegeben oder mittels eines Abrufverfahrens zugänglich gemacht werden. Die Personendaten und die zu deren Bearbeitung verwendeten Datenträger, EDV-Programme und Programmdokumentationen sind vor unbefugtem Bearbeiten, Verändern, Zerstören sowie vor Entwendung zu schützen.
+<sup>5</sup> Die Daten dürfen den mit dem Vollzug dieses Gesetzes betrauten Behörden auch auf Listen oder elektronischen Datenträgern weitergegeben oder mittels eines Abrufverfahrens zugänglich gemacht werden. Die Daten und die zu deren Bearbeitung verwendeten Datenträger, EDV-Programme und Programmdokumentationen sind vor unbefugtem Bearbeiten, Verändern, Zerstören sowie vor Entwendung zu schützen.
 
 <sup>6</sup> Verweigert die andere Behörde die Amtshilfe, kann die Steuerbehörde innert 30 Tagen Beschwerde beim Kantonsgericht erheben.
 
@@ -3147,3 +3147,4 @@ K 1999 3078 | G 2000 1
 | 17.06.2019 | 01.01.2020 | § 259b | eingefügt | G 2019-042 |
 | 17.06.2019 | 01.01.2020 | Titel 4.3.10 | eingefügt | G 2019-042 |
 | 17.06.2019 | 01.01.2020 | § 259c | eingefügt | G 2019-042 |
+| 10.05.2021 | 01.09.2021 | § 137 Abs. 5 | geändert | G 2021-054 |

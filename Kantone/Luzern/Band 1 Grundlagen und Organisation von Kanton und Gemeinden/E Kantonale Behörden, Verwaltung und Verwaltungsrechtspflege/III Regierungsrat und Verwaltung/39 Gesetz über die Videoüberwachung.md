@@ -3,7 +3,7 @@ canton: "LU"
 nr: "39"
 title: "Gesetz über die Videoüberwachung"
 link: "https://srl.lu.ch/app/de/texts_of_law/39"
-version_date: "2018-02-01"
+version_date: "2021-09-01"
 type: "Gesetz"
 adopted: "2011-06-20"
 in_force_since: "2012-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Gesetz über die Videoüberwachung
 
-vom 20.06.2011 (Stand 01.02.2018)
+vom 20.06.2011 (Stand 01.09.2021)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -76,7 +76,7 @@ beschliesst:
 
 ### § 6 Rechtsverweis <a id="art-6"></a>
 
-<sup>1</sup> Soweit das Gesetz nichts anderes vorschreibt, kommen die Bestimmungen des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990[^art_6-1] zur Anwendung.
+<sup>1</sup> Soweit das Gesetz nichts anderes vorschreibt, kommen die Bestimmungen des Kantonalen Gesetzes über den Schutz von Personendaten (Kantonales Datenschutzgesetz) vom 2. Juli 1990[^art_6-1] zur Anwendung.
 
 [^art_6-1]: SRL Nr. [38](https://srl.lu.ch/data/38/de)
 
@@ -104,3 +104,4 @@ K 2011 1745, 1804 | G 2011 229
 |---|---|---|---|---|
 | 20.06.2011 | 01.01.2012 | Erlass | Erstfassung | K 2011 1745, 1804 \| G 2011 229 |
 | 30.10.2017 | 01.02.2018 | § 2 Abs. 2, b<sup>bis</sup>. | eingefügt | G 2018-003 |
+| 10.05.2021 | 01.09.2021 | § 6 Abs. 1 | geändert | G 2021-054 |

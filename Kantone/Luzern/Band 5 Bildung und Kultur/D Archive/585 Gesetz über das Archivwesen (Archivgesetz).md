@@ -4,7 +4,7 @@ nr: "585"
 title: "Gesetz über das Archivwesen"
 short: "Archivgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/585"
-version_date: "2019-07-01"
+version_date: "2021-09-01"
 type: "Gesetz"
 adopted: "2003-06-16"
 in_force_since: "2004-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Archivgesetz)
 
-vom 16.06.2003 (Stand 01.07.2019)
+vom 16.06.2003 (Stand 01.09.2021)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -58,7 +58,7 @@ beschliesst:
 
 <sup>4</sup> Archivgut sind Unterlagen, die das Staatsarchiv zwecks dauernder Aufbewahrung übernommen und für die amtliche und die private Nutzung aufbereitet hat.
 
-<sup>5</sup> Für die Begriffe «besonders schützenswerte Personendaten» und «betroffene Person» gelten die Definitionen des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990[^art_3-1].
+<sup>5</sup> Für die Begriffe «Personendaten», «besonders schützenswerte Personendaten» und «betroffene Person» gelten die Definitionen des Gesetzes über den Schutz von Personendaten (Kantonales Datenschutzgesetz) vom 2. Juli 1990[^art_3-1]. Sie umfassen in diesem Gesetz auch Angaben über bestimmte oder bestimmbare juristische Personen oder Personengesellschaften des Handelsrechts.
 
 <sup>6</sup> Deposita sind nichtstaatliche Unterlagen, die das Staatsarchiv zur Aufbewahrung und Nutzung entgegennimmt.
 
@@ -93,6 +93,8 @@ beschliesst:
 ### § 6 Anbietepflicht <a id="art-6"></a>
 
 <sup>1</sup> Die öffentlichen Organe bieten alle Unterlagen, die sie zur Erfüllung ihrer Aufgaben nicht mehr benötigen oder deren Aufbewahrungsfrist abgelaufen ist, dem Staatsarchiv zur Übernahme an.
+
+<sup>2</sup> Sie können dem Staatsarchiv die für die Vorbereitung der Übernahme erforderlichen Zugriffsrechte zu den elektronischen Informations-, Geschäftsverwaltungs- und Dokumentationssystemen einräumen. Die öffentlichen Organe sind für die Zugriffsverwaltung verantwortlich.
 
 ### § 7 Ablieferung und Übernahme von Unterlagen <a id="art-7"></a>
 
@@ -232,3 +234,5 @@ K 2003 1636 | G 2003 275
 | 03.12.2018 | 01.07.2019 | § 11 Abs. 2<sup>bis</sup> | eingefügt | G 2019-004 |
 | 03.12.2018 | 01.07.2019 | § 15 Abs. 4 | eingefügt | G 2019-004 |
 | 03.12.2018 | 01.07.2019 | § 16a | eingefügt | G 2019-004 |
+| 10.05.2021 | 01.09.2021 | § 3 Abs. 5 | geändert | G 2021-054 |
+| 10.05.2021 | 01.09.2021 | § 6 Abs. 2 | eingefügt | G 2021-054 |
