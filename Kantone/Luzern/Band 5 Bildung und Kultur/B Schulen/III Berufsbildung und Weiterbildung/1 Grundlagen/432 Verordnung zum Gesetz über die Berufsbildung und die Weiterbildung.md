@@ -3,7 +3,7 @@ canton: "LU"
 nr: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 link: "https://srl.lu.ch/app/de/texts_of_law/432"
-version_date: "2021-08-01"
+version_date: "2021-09-01"
 type: "Verordnung"
 adopted: "2006-06-06"
 in_force_since: "2006-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung
 
-vom 06.06.2006 (Stand 01.08.2021)
+vom 06.06.2006 (Stand 01.09.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -681,7 +681,7 @@ beschliesst:
 
 <sup>1</sup> Die Fachpersonen für Information und Beratung arbeiten mit den Bildungspartnern und den kantonalen Stellen zusammen.
 
-<sup>2</sup> Sie dürfen ohne ausdrückliche Zustimmung der Ratsuchenden keine Beratungs- und Abklärungsergebnisse an Dritte weitergeben. Für die Bearbeitung von Personendaten gelten die Bestimmungen des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990[^art_72-1].
+<sup>2</sup> Sie dürfen ohne ausdrückliche Zustimmung der Ratsuchenden keine Beratungs- und Abklärungsergebnisse an Dritte weitergeben. Für die Bearbeitung von Personendaten gelten die Bestimmungen des Gesetzes über den Schutz von Personendaten (Kantonales Datenschutzgesetz) vom 2. Juli 1990[^art_72-1].
 
 [^art_72-1]: SRL Nr. [38](https://srl.lu.ch/data/38/de)
 
@@ -946,3 +946,4 @@ G 2006 116
 | 18.05.2021 | 01.08.2021 | § 68 Abs. 3 | geändert | G 2021-036 |
 | 18.05.2021 | 01.08.2021 | § 69 Abs. 3 | geändert | G 2021-036 |
 | 18.05.2021 | 01.08.2021 | § 87a | aufgehoben | G 2021-036 |
+| 23.08.2021 | 01.09.2021 | § 72 Abs. 2 | geändert | G 2021-055 |
