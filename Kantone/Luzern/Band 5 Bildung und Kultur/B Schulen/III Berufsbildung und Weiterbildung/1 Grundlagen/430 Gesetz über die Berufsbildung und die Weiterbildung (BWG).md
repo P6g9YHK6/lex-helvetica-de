@@ -4,7 +4,7 @@ nr: "430"
 title: "Gesetz über die Berufsbildung und die Weiterbildung"
 short: "BWG"
 link: "https://srl.lu.ch/app/de/texts_of_law/430"
-version_date: "2016-08-01"
+version_date: "2021-09-01"
 type: "Gesetz"
 adopted: "2005-09-12"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (BWG)
 
-vom 12.09.2005 (Stand 01.08.2016)
+vom 12.09.2005 (Stand 01.09.2021)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -39,7 +39,7 @@ beschliesst:
 
 <sup>1</sup> Die Berufsbildung und die Weiterbildung sind wie folgt in das Bildungswesen eingebettet:
 
-Grafik gemäss Anhang 1
+![](../../../../../../assets/1d8ce8b4dd9739e6074f26a1cf2c203c0a1ea8c674f7b2dcf203c55f14e241e9.png)
 
 ## 2 Bildungsziele
 
@@ -76,7 +76,7 @@ Grafik gemäss Anhang 1
 
 <sup>1</sup> Die Berufsbildung und die Weiterbildung gliedern sich wie folgt:
 
-Grafik gemäss Anhang 2
+![](../../../../../../assets/1a678c99e458c7147c2c6ee8cf380c0817a8be5850ff8869c260c9a8582d529a.png)
 
 <sup>2</sup> Die Inhalte der Brückenangebote, der Berufslehren, der eidgenössischen Berufs- und der höheren Fachprüfungen, der höheren Fachschulen und der berufsorientierten Weiterbildung richten sich nach dem Bundesrecht.
 
@@ -537,8 +537,8 @@ K 2005 2243 | G 2006 97
 
 ## Anhänge
 
-- [Anhang 1: Grafik § 2](https://srl.lu.ch/api/annex_document_dictionaries/310)
-- [Anhang 2: Grafik § 7](https://srl.lu.ch/api/annex_document_dictionaries/311)
+- [Anhang 1: Ausser Kraft](#)
+- [Anhang 2: Ausser Kraft](#)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -565,3 +565,9 @@ K 2005 2243 | G 2006 97
 | 11.03.2013 | 01.08.2013 | § 48 Abs. 2 | geändert | G 2013 225 |
 | 11.03.2013 | 01.08.2013 | § 48 Abs. 4 | geändert | G 2013 225 |
 | 14.03.2016 | 01.08.2016 | § 24a | eingefügt | G 2016 73 |
+| 10.05.2021 | 01.09.2021 | § 2 Abs. 1 | geändert | G 2021-054 |
+| 10.05.2021 | 01.09.2021 | § 2 Abs. 1, Bild | eingefügt | G 2021-054 |
+| 10.05.2021 | 01.09.2021 | § 7 Abs. 1 | geändert | G 2021-054 |
+| 10.05.2021 | 01.09.2021 | § 7 Abs. 1, Bild | eingefügt | G 2021-054 |
+| 10.05.2021 | 01.09.2021 | Anhang 1 | aufgehoben | G 2021-054 |
+| 10.05.2021 | 01.09.2021 | Anhang 2 | aufgehoben | G 2021-054 |
