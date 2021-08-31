@@ -4,7 +4,7 @@ nr: "305"
 title: "Gesetz über den Justizvollzug"
 short: "JVG"
 link: "https://srl.lu.ch/app/de/texts_of_law/305"
-version_date: "2016-07-01"
+version_date: "2021-09-01"
 type: "Gesetz"
 adopted: "2015-09-14"
 in_force_since: "2006-09-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (JVG)
 
-vom 14.09.2015 (Stand 01.07.2016)
+vom 14.09.2015 (Stand 01.09.2021)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -226,7 +226,7 @@ beschliesst:
 
 #### § 22 Dateneinsicht für Fachpersonen <a id="art-22"></a>
 
-<sup>1</sup> Psychiaterinnen und Psychiater, Ärztinnen und Ärzte, Psychologinnen und Psychologen und andere Fachpersonen, die mit einer Begutachtung oder Behandlung betraut sind, dürfen in die Vollzugsakten, einschliesslich besonders schützenswerter Personendaten und Persönlichkeitsprofile, Einsicht nehmen, soweit die Aktenkenntnis für ihre Aufgabenerfüllung erforderlich ist.
+<sup>1</sup> Psychiaterinnen und Psychiater, Ärztinnen und Ärzte, Psychologinnen und Psychologen und andere Fachpersonen, die mit einer Begutachtung oder Behandlung betraut sind, dürfen in die Vollzugsakten, einschliesslich besonders schützenswerter Personendaten, Persönlichkeitsprofile und Ergebnisse von Profilings, Einsicht nehmen, soweit die Aktenkenntnis für ihre Aufgabenerfüllung erforderlich ist.
 
 #### § 23 Datenbekanntgabe an Dritte und Anzeigepflicht <a id="art-23"></a>
 
@@ -605,3 +605,4 @@ K 2015 2840 | G 2016 21
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 14.09.2015 | 01.07.2016 | Erlass | Erstfassung | K 2015 2840 \| G 2016 21 |
+| 10.05.2021 | 01.09.2021 | § 22 Abs. 1 | geändert | G 2021-054 |
