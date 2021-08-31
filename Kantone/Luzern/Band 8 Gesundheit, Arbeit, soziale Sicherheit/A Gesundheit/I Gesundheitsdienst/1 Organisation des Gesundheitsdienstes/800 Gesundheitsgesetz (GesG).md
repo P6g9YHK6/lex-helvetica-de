@@ -4,7 +4,7 @@ nr: "800"
 title: "Gesundheitsgesetz"
 short: "GesG"
 link: "https://srl.lu.ch/app/de/texts_of_law/800"
-version_date: "2021-01-01"
+version_date: "2021-09-01"
 type: "Gesetz"
 adopted: "2005-09-13"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GesG)
 
-vom 13.09.2005 (Stand 01.01.2021)
+vom 13.09.2005 (Stand 01.09.2021)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -549,7 +549,7 @@ beschliesst:
 - e. regelt er die Zugriffsrechte auf Personendaten,
 - f. stellt er die Evaluation des Modellversuchs sicher.
 
-<sup>4</sup> Die Bestimmungen des Datenschutzgesetzes vom 2. Juli 1990[^art_53h-1] sind einzuhalten.
+<sup>4</sup> Die Bestimmungen des Kantonalen Datenschutzgesetzes vom 2. Juli 1990[^art_53h-1] sind einzuhalten.
 
 [^art_53h-1]: SRL Nr. [38](https://srl.lu.ch/data/38/de)
 
