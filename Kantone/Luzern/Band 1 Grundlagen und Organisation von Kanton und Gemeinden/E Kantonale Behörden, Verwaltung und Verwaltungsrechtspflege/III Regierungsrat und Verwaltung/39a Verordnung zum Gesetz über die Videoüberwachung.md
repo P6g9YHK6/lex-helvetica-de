@@ -3,7 +3,7 @@ canton: "LU"
 nr: "39a"
 title: "Verordnung zum Gesetz über die Videoüberwachung"
 link: "https://srl.lu.ch/app/de/texts_of_law/39a"
-version_date: "2013-08-01"
+version_date: "2021-09-01"
 type: "Verordnung"
 adopted: "2011-09-27"
 in_force_since: "2012-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum Gesetz über die Videoüberwachung
 
-vom 27.09.2011 (Stand 01.08.2013)
+vom 27.09.2011 (Stand 01.09.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -39,7 +39,7 @@ beschliesst:
 
 ### § 2 Einsatz <a id="art-2"></a>
 
-<sup>1</sup> Beim Einsatz von Bildübermittlungs- und Bildaufzeichnungsgeräten müssen die Grundsätze der Verhältnismässigkeit gemäss § 5 der Verordnung zum Datenschutzgesetz vom 26. Februar 1991[^art_2-1] beachtet werden.
+<sup>1</sup> Beim Einsatz von Bildübermittlungs- und Bildaufzeichnungsgeräten müssen die Grundsätze der Verhältnismässigkeit gemäss § 5 der Kantonalen Datenschutzverordnung vom 26. Februar 1991[^art_2-1] beachtet werden.
 
 [^art_2-1]: SRL Nr. [38b](https://srl.lu.ch/data/38b/de). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
@@ -67,7 +67,7 @@ beschliesst:
 
 ### § 5 Datensicherung <a id="art-5"></a>
 
-<sup>1</sup> Die aufgezeichneten Personendaten sind gemäss § 6 der Verordnung zum Datenschutzgesetz zu sichern. Das verantwortliche Organ im Sinn von § 4 Absatz 3 des Gesetzes über die Videoüberwachung instruiert diejenigen Personen entsprechend, die Zugang zu den Daten haben.
+<sup>1</sup> Die aufgezeichneten Personendaten sind gemäss § 6 der Kantonalen Datenschutzverordnung zu sichern. Das verantwortliche Organ im Sinn von § 4 Absatz 3 des Gesetzes über die Videoüberwachung instruiert diejenigen Personen entsprechend, die Zugang zu den Daten haben.
 
 ### § 6 Vernichtung der Aufzeichnungen <a id="art-6"></a>
 
@@ -91,3 +91,5 @@ G 2011 276
 |---|---|---|---|---|
 | 27.09.2011 | 01.01.2012 | Erlass | Erstfassung | G 2011 276 |
 | 21.05.2013 | 01.08.2013 | § 1 Abs. 2 | geändert | G 2013 266 |
+| 23.08.2021 | 01.09.2021 | § 2 Abs. 1 | geändert | G 2021-055 |
+| 23.08.2021 | 01.09.2021 | § 5 Abs. 1 | geändert | G 2021-055 |
