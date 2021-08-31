@@ -4,7 +4,7 @@ nr: "20"
 title: "Gesetz über die Organisation von Regierung und Verwaltung"
 short: "Organisationsgesetz, OG"
 link: "https://srl.lu.ch/app/de/texts_of_law/20"
-version_date: "2018-02-01"
+version_date: "2021-09-01"
 type: "Gesetz"
 adopted: "1995-03-13"
 in_force_since: "2003-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Organisationsgesetz, OG)
 
-vom 13.03.1995 (Stand 01.02.2018)
+vom 13.03.1995 (Stand 01.09.2021)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -224,6 +224,14 @@ beschliesst:
 
 [^art_21a-1]: SRL Nr. [600](https://srl.lu.ch/data/600/de)
 [^art_21a-2]: SRL Nr. [51](https://srl.lu.ch/data/51/de)
+
+#### § 21b Informations-, Geschäftsverwaltungs- und Dokumentationssysteme, Datenbearbeitung <a id="art-21b"></a>
+
+<sup>1</sup> Die Verwaltung führt zur Erfüllung ihrer gesetzlichen Aufgaben elektronische Informations-, Geschäftsverwaltungs- und Dokumentationssysteme.
+
+<sup>2</sup> Sie bearbeitet Personendaten und Angaben über juristische Personen und Personengesellschaften des Handelsrechts sowie Sachdaten im Rahmen ihrer Aufgabenerfüllung. Vorbehalten bleiben die Bestimmungen der Datenschutz-, der Informatik- und der Archivgesetzgebung.
+
+<sup>3</sup> Der Regierungsrat kann weitere Vorschriften erlassen.
 
 ### 2.2 Verwaltungsorganisation
 
@@ -701,3 +709,4 @@ K 1995 739 | G 1995 263
 | 15.05.2017 | 01.09.2017 | § 73a | aufgehoben | G 2017-085 |
 | 30.10.2017 | 01.02.2018 | § 54 Abs. 2 | eingefügt | G 2018-001 |
 | 30.10.2017 | 01.02.2018 | § 54 Abs. 3 | eingefügt | G 2018-001 |
+| 10.05.2021 | 01.09.2021 | § 21b | eingefügt | G 2021-054 |

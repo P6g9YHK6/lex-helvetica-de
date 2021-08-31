@@ -4,7 +4,7 @@ nr: "350"
 title: "Gesetz über die Luzerner Polizei"
 short: "PolG"
 link: "https://srl.lu.ch/app/de/texts_of_law/350"
-version_date: "2020-01-01"
+version_date: "2021-09-01"
 type: "Gesetz"
 adopted: "1998-01-27"
 in_force_since: "2005-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PolG)
 
-vom 27.01.1998 (Stand 01.01.2020)
+vom 27.01.1998 (Stand 01.09.2021)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -72,31 +72,31 @@ beschliesst:
 <sup>1</sup> Die Luzerner Polizei kann zur recht- und zweckmässigen Erfüllung ihrer Aufgaben
 
 - a. Personendaten bearbeiten,
-- b. geeignete Datenbearbeitungssysteme sowie Datensammlungen führen,
-- c. besonders schützenswerte Personendaten bearbeiten, soweit dies zur Erfüllung ihrer Aufgaben unentbehrlich ist.
+- b. geeignete Datenbearbeitungssysteme führen,
+- c. besonders schützenswerte Personendaten bearbeiten, soweit dies zur Erfüllung ihrer Aufgaben unentbehrlich ist,
+- d. Profilings vornehmen, insbesondere für kriminalpolizeiliche Zwecke.
 
 <sup>2</sup> Sie kann zur recht- und zweckmässigen Erfüllung ihrer Aufgaben auch nicht verifizierte Personendaten bearbeiten. Die Daten sind auf ihre Richtigkeit zu überprüfen. Stellen sich die Daten als unrichtig heraus, sind sie zu vernichten oder als unrichtig zu kennzeichnen.
 
-<sup>3</sup> Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990[^art_4-1].
+<sup>3</sup> Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Kantonalen Gesetzes über den Schutz von Personendaten (Kantonales Datenschutzgesetz) vom 2. Juli 1990[^art_4-1].
 
 <sup>4</sup> Für die Überwachung von öffentlich zugänglichen Orten durch Bildübermittlungs- und Bildaufzeichnungsgeräte gelten die Bestimmungen des Gesetzes über die Videoüberwachung vom 20. Juni 2011[^art_4-2].
 
-[^art_4-1]: SRL Nr. [38](https://srl.lu.ch/data/38/de)
+[^art_4-1]: SRL Nr. [38](https://srl.lu.ch/data/38/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_4-2]: SRL Nr. [39](https://srl.lu.ch/data/39/de)
 
 ### § 4<sup>bis</sup> Datenbekanntgabe <a id="art-4bis"></a>
 
-<sup>1</sup> Die Luzerner Polizei kann anderen Behörden und Dritten Personendaten unter den Voraussetzungen des Datenschutzgesetzes[^art_4bis-1] bekannt geben.
+<sup>1</sup> Die Luzerner Polizei kann anderen Behörden und Dritten Personendaten unter den Voraussetzungen des Kantonalen Datenschutzgesetzes bekannt geben.
 
 <sup>2</sup> Die Behörden des Kantons und der Gemeinden geben der Luzerner Polizei im Rahmen ihrer Verpflichtungen zur Leistung von Amts- und Rechtshilfe sowie unter der Voraussetzung von § 9 des Datenschutzgesetzes Personendaten bekannt.
 
 <sup>3</sup> Die Datenbekanntgabe im Abrufverfahren mittels Drittsystems ist den kantonalen Migrations-, Strafverfolgungs- und Strassenverkehrsbehörden erlaubt, sofern
 
-- a. das Drittsystem die Regeln des Datenschutzgesetzes und des Informatikgesetzes vom 7. März 2005[^art_4bis-2] gewährleistet und
+- a. das Drittsystem die Regeln des Datenschutzgesetzes und des Informatikgesetzes vom 7. März 2005[^art_4bis-1] gewährleistet und
 - b. die Datenbekanntgabe protokolliert wird.
 
-[^art_4bis-1]: SRL Nr. [38](https://srl.lu.ch/data/38/de)
-[^art_4bis-2]: SRL Nr. [26](https://srl.lu.ch/data/26/de)
+[^art_4bis-1]: SRL Nr. [26](https://srl.lu.ch/data/26/de)
 
 ### § 4<sup>ter</sup> Datenvernichtung <a id="art-4ter"></a>
 
@@ -683,3 +683,8 @@ K 1998 262 | G 1998 233
 | 30.10.2017 | 01.02.2018 | § 32b Abs. 4a | eingefügt | G 2018-003 |
 | 09.09.2019 | 01.01.2020 | § 1a | Titel geändert | G 2019-059 |
 | 09.09.2019 | 01.01.2020 | § 1a Abs. 1 | geändert | G 2019-059 |
+| 10.05.2021 | 01.09.2021 | § 4 Abs. 1, b. | geändert | G 2021-054 |
+| 10.05.2021 | 01.09.2021 | § 4 Abs. 1, c. | geändert | G 2021-054 |
+| 10.05.2021 | 01.09.2021 | § 4 Abs. 1, d. | eingefügt | G 2021-054 |
+| 10.05.2021 | 01.09.2021 | § 4 Abs. 3 | geändert | G 2021-054 |
+| 10.05.2021 | 01.09.2021 | § 4<sup>bis</sup> Abs. 1 | geändert | G 2021-054 |

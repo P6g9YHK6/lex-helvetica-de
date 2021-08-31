@@ -4,7 +4,7 @@ nr: "865"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 short: "EGKVG"
 link: "https://srl.lu.ch/app/de/texts_of_law/865"
-version_date: "2019-01-01"
+version_date: "2021-09-01"
 type: "Gesetz"
 adopted: "1998-03-23"
 in_force_since: "1998-08-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Einführungsgesetz zum Bundesgesetz über die Krankenversicherung
 
-vom 23.03.1998 (Stand 01.01.2019)
+vom 23.03.1998 (Stand 01.09.2021)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -115,7 +115,7 @@ beschliesst:
 
 <sup>7</sup> Der Regierungsrat regelt das Nähere zur Liste, insbesondere das Zugriffsrecht, durch Verordnung. Er kann das Einsichtsrecht nach Absatz 5 einschränken und die Einsicht in die Liste für kostenpflichtig erklären.
 
-<sup>8</sup> Im Übrigen gelten die §§ 15 und 17–20 des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990[^art_5a-2].
+<sup>8</sup> Im Übrigen gelten die §§ 15 und 17–20 des Kantonalen Gesetzes über den Schutz von Personendaten (Kantonales Datenschutzgesetz) vom 2. Juli 1990[^art_5a-2].
 
 <sup>9</sup> Für die Kosten, die aus der Führung der Liste entstehen, gilt sinngemäss der Kostenteiler gemäss § 5 Absatz 4.
 
@@ -203,3 +203,4 @@ K 1998 799 | G 1998 125
 | 07.11.2016 | 01.02.2017 | § 1 Abs. 5 | geändert | G 2017-008 |
 | 07.11.2016 | 01.02.2017 | § 8 Abs. 1 | geändert | G 2017-008 |
 | 10.09.2018 | 01.01.2019 | § 5 Abs. 1 | geändert | G 2018-066 |
+| 10.05.2021 | 01.09.2021 | § 5a Abs. 8 | geändert | G 2021-054 |
