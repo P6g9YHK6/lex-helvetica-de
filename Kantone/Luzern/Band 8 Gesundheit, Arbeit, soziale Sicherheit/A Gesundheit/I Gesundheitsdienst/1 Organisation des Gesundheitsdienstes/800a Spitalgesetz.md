@@ -3,7 +3,7 @@ canton: "LU"
 nr: "800a"
 title: "Spitalgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/800a"
-version_date: "2020-06-01"
+version_date: "2021-09-01"
 type: "Gesetz"
 adopted: "2006-09-11"
 in_force_since: "2007-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Spitalgesetz
 
-vom 11.09.2006 (Stand 01.06.2020)
+vom 11.09.2006 (Stand 01.09.2021)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -148,7 +148,7 @@ beschliesst:
 
 #### § 6g Datenschutz <a id="art-6g"></a>
 
-<sup>1</sup> Soweit dieses Gesetz keine besonderen Bestimmungen über den Datenschutz enthält, kommen bei der Bearbeitung von Personendaten die Bestimmungen des Datenschutzgesetzes vom 2. Juli 1990[^art_6g-1] zur Anwendung.
+<sup>1</sup> Soweit dieses Gesetz keine besonderen Bestimmungen über den Datenschutz enthält, kommen bei der Bearbeitung von Personendaten die Bestimmungen des Kantonalen Gesetzes über den Schutz von Personendaten (Kantonales Datenschutzgesetz) vom 2. Juli 1990[^art_6g-1] zur Anwendung.
 
 <sup>2</sup> Das medizinische Personal der Listenspitäler ist in Bezug auf die Datenbekanntgabe nach diesem Gesetz vom Berufsgeheimnis nach Artikel 321 des Schweizerischen Strafgesetzbuches[^art_6g-2] befreit, soweit es diesem untersteht.
 
