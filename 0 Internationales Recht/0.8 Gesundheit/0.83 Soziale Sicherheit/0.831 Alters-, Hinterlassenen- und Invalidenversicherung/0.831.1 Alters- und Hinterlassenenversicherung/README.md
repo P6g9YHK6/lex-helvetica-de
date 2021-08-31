@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 114](https://img.shields.io/badge/Erlasse-114-A3261F)
+![Erlasse: 112](https://img.shields.io/badge/Erlasse-112-A3261F)
 
 ## Erlasse
 
@@ -120,5 +120,3 @@
 | [0.831.109.763.11](0.831.109.763.11%20Verwaltungsvereinbarung%20%C3%BCber%20die%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20der%20Republik%20T%C3%BCrkei%20%C3%BCber%20Soziale%E2%80%A6%20%281970%29.md) | Verwaltungsvereinbarung vom 14. Januar 1970 über die Durchführung des Abkommens zwischen der Schweiz und der Republik Türkei über Soziale Sicherheit vom 1. Mai 1969 (mit Anlagen) |  | 1972-01-01 | 1972-01-01 ([AS 1976 590](https://fedlex.data.admin.ch/eli/oc/1976/590_591_591)) |
 | [0.831.109.776.1](0.831.109.776.1%20Abkommen%20mit%20der%20Republik%20%C3%96stlich%20des%20Uruguay%20%C3%BCber%20soziale%20Sicherheit%20%282013%29.md) | Abkommen vom 11. April 2013 zwischen der Schweizerischen Eidgenossenschaft und der Republik Östlich des Uruguay über soziale Sicherheit |  | 2015-04-01 | 2015-04-01 ([AS 2015 943](https://fedlex.data.admin.ch/eli/oc/2015/173)) |
 | [0.831.109.776.11](0.831.109.776.11%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20der%20Republik%20%C3%96stlich%20des%20Uruguay%E2%80%A6%20%282015%29.md) | Verwaltungsvereinbarung vom 19. Februar 2015 zur Durchführung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Republik Östlich des Uruguay über soziale Sicherheit |  | 2015-04-01 | 2015-04-01 ([AS 2015 961](https://fedlex.data.admin.ch/eli/oc/2015/175)) |
-| [0.831.109.818.1](0.831.109.818.1%20Abkommen%20mit%20der%20F%C3%B6derativen%20Volksrepublik%20Jugoslawien%20%C3%BCber%20Sozialversicherung%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 8. Juni 1962 zwischen der Schweizerischen Eidgenossenschaft und der Föderativen Volksrepublik Jugoslawien über Sozialversicherung (mit Schlussprotokoll) |  | 1964-03-01 | 2019-01-01 ([AS 1964 160](https://fedlex.data.admin.ch/eli/oc/1964/160_156_156)) |
-| [0.831.109.818.12](0.831.109.818.12%20Verwaltungsvereinbarung%20betreffend%20die%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20der%20F%C3%B6derativen%E2%80%A6%20%281963%29.md) | Verwaltungsvereinbarung vom 5. Juli 1963 betreffend die Durchführung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Föderativen Volksrepublik Jugoslawien über Sozialversicherung (mit Anhang) |  | 1964-03-01 | 2019-01-01 ([AS 1998 2157](https://fedlex.data.admin.ch/eli/oc/1998/2157_2157_2157)) |
