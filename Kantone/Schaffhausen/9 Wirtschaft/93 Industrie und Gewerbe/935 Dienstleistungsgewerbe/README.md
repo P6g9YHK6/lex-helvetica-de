@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [935.100](935.100%20Gesetz%20%C3%BCber%20das%20Gastgewerbe%20und%20den%20Kleinhandel%20mit%20alkoholhaltigen%20Getr%C3%A4nken%20%28Gastgewerbegesetz%29.md) | Gesetz über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken | Gastgewerbegesetz | 2006-01-01 | 2013-01-01 |
+| [935.100](935.100%20Gesetz%20%C3%BCber%20das%20Gastgewerbe%20und%20den%20Kleinhandel%20mit%20alkoholhaltigen%20Getr%C3%A4nken%20%28Gastgewerbegesetz%29.md) | Gesetz über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken | Gastgewerbegesetz | 2006-01-01 | 2021-09-01 |
 | [935.101](935.101%20Verordnung%20%C3%BCber%20das%20Gastgewerbe%20und%20den%20Kleinhandel%20mit%20alkoholhaltigen%E2%80%A6%20%28Gastgewerbeverordnung%29.md) | Verordnung über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken | Gastgewerbeverordnung | 2006-01-01 | 2016-04-01 |
 | [935.200](935.200%20Tourismusf%C3%B6rderungsgesetz.md) | Tourismusförderungsgesetz |  | 2018-01-01 | 2018-01-01 |
 | [935.500](935.500%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Geldspiele%20%28EG%20BGS%29.md) | Einführungsgesetz zum Bundesgesetz über Geldspiele | EG BGS | 2002-08-01 | 2021-07-01 |
