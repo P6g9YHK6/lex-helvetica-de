@@ -4,7 +4,7 @@ nr: "29"
 title: "Gesetz über die Geoinformation und die amtliche Vermessung"
 short: "Geoinformationsgesetz, GIG"
 link: "https://srl.lu.ch/app/de/texts_of_law/29"
-version_date: "2015-06-01"
+version_date: "2021-09-01"
 type: "Gesetz"
 adopted: "2003-09-08"
 in_force_since: "2006-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Geoinformationsgesetz, GIG)
 
-vom 08.09.2003 (Stand 01.06.2015)
+vom 08.09.2003 (Stand 01.09.2021)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -59,7 +59,7 @@ beschliesst:
 - e. Datenbanken sind nach bestimmten Kriterien geordnete Sammlungen von Datensätzen.
 - f. Geografische Informationssysteme (GIS) sind digitale Systeme, mit denen raumbezogene Daten erfasst, analysiert, geordnet, verknüpft, modelliert und gespeichert werden.
 - g. Als amtliche Vermessungen gelten die zur Anlage und Führung des Grundbuchs vom Bund anerkannten Vermessungen.
-- h. Inhaber oder Inhaberin einer Datensammlung ist jenes Organ, das über den Zweck und den Inhalt einer Datensammlung entscheidet.
+- h. Verantwortliches Organ ist das Organ, das, allein oder zusammen mit anderen Organen, über den Zweck und die Mittel der Bearbeitung von Daten entscheidet.
 
 ### § 4 Regierungsrat <a id="art-4"></a>
 
@@ -112,7 +112,7 @@ beschliesst:
 
 ### § 9 Datenschutz <a id="art-9"></a>
 
-<sup>1</sup> Werden Personendaten bearbeitet, gelten die Vorschriften des Bundes und des Kantons über den Datenschutz. Der Inhaber oder die Inhaberin einer Datensammlung hat dafür Gewähr zu leisten, dass er oder sie die datenschutzrechtlichen Bestimmungen einhält.
+<sup>1</sup> Werden Personendaten bearbeitet, gelten die Vorschriften des Bundes und des Kantons über den Datenschutz. Das verantwortliche Organ hat dafür Gewähr zu leisten, dass die datenschutzrechtlichen Bestimmungen eingehalten werden.
 
 <sup>2</sup> Lässt es der Zweck der Datenbearbeitung zu, sind Personendaten so zu anonymisieren, dass die betroffenen Personen nicht bestimmbar sind. Auf die Erfassung von Personendaten, die nicht erforderlich sind, ist zu verzichten. Insbesondere dürfen keine Persönlichkeitsprofile im Sinn der Datenschutzgesetzgebung entstehen.
 
@@ -203,7 +203,7 @@ beschliesst:
 
 ### § 20 Schutzrechte an GIS-Datenbanken <a id="art-20"></a>
 
-<sup>1</sup> Schutzrechte, die bei der Bearbeitung und Nachführung von GIS-Datenbanken entstehen, gehen an das Gemeinwesen über, welches Inhaber einer Datensammlung ist.
+<sup>1</sup> Schutzrechte, die bei der Bearbeitung und Nachführung von GIS-Datenbanken entstehen, gehen an das Gemeinwesen über, zu dem das verantwortliche Organ gehört.
 
 <sup>2</sup> Das jeweilige Gemeinwesen kann die Verwendung und Verwertung seiner eigenen GIS-Datenbanken und -Grundlagen zu gewerblichen Zwecken und für Veröffentlichungen bewilligen.
 
@@ -398,3 +398,6 @@ K 2003 2289 | G 2003 321
 | 19.03.2007 | 01.01.2008 | § 26 Abs. 2 | geändert | G 2007 108 |
 | 19.03.2007 | 01.01.2008 | § 26 Abs. 3 | geändert | G 2007 108 |
 | 03.11.2014 | 01.06.2015 | § 13 Abs. 3 | eingefügt | G 2015 1 |
+| 10.05.2021 | 01.09.2021 | § 3 Abs. 1, h. | geändert | G 2021-054 |
+| 10.05.2021 | 01.09.2021 | § 9 Abs. 1 | geändert | G 2021-054 |
+| 10.05.2021 | 01.09.2021 | § 20 Abs. 1 | geändert | G 2021-054 |

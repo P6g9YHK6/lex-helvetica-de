@@ -4,7 +4,7 @@ nr: "51"
 title: "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis"
 short: "Personalgesetz, PG"
 link: "https://srl.lu.ch/app/de/texts_of_law/51"
-version_date: "2020-08-01"
+version_date: "2021-09-01"
 type: "Gesetz"
 adopted: "2001-06-26"
 in_force_since: "2003-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalgesetz, PG)
 
-vom 26.06.2001 (Stand 01.08.2020)
+vom 26.06.2001 (Stand 01.09.2021)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -677,7 +677,7 @@ Es gelten folgende Abweichungen:
 
 <sup>2</sup> Wurde die oder der Angestellte durch den Regierungsrat gewählt, ist die Vorsteherin oder der Vorsteher des Departementes, dessen Dienstaufsicht die oder der Angestellte untersteht, für die übrigen personalrechtlichen Entscheide zuständig. Personalrechtliche Entscheide im Sinn von § 70 Absatz 1 erlässt der Regierungsrat.
 
-<sup>3</sup> Wurde die oder der Angestellte von einem gesetzgebenden Organ gewählt, ist die oberste Dienstaufsichtsbehörde für die übrigen personalrechtlichen Entscheide zuständig. Ist der Regierungsrat oberste Dienstaufsichtsbehörde, gilt Absatz 2. Für die dem Kantonsgericht unterstellten Gerichte und Organisationseinheiten gilt die Verordnung des Kantonsgerichtes.
+<sup>3</sup> Wurde die oder der Angestellte von einem gesetzgebenden Organ gewählt, ist die oberste Dienstaufsichtsbehörde für die übrigen personalrechtlichen Entscheide zuständig. Ist der Regierungsrat oberste Dienstaufsichtsbehörde, gilt Absatz 2. Für die der Staatskanzlei administrativ zugeordneten Funktionen ist der Staatsschreiber oder die Staatsschreiberin zuständig. Für die dem Kantonsgericht unterstellten Gerichte und Organisationseinheiten gilt die Verordnung des Kantonsgerichtes.
 
 ### 9.3 Rechtsschutz
 
@@ -865,3 +865,4 @@ K 2001 1707 | G 2002 305
 | 10.09.2018 | 01.01.2019 | § 25 Abs. 4 | geändert | G 2018-060 |
 | 10.09.2018 | 01.01.2019 | § 25 Abs. 6 | eingefügt | G 2018-060 |
 | 18.02.2019 | 01.08.2020 | § 1 Abs. 4 | geändert | G 2019-017 |
+| 10.05.2021 | 01.09.2021 | § 67 Abs. 3 | geändert | G 2021-054 |
