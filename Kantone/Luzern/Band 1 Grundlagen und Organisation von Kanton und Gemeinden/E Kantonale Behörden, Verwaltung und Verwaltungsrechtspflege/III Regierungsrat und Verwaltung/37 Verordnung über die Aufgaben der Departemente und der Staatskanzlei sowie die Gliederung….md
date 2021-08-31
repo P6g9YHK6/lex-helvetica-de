@@ -3,7 +3,7 @@ canton: "LU"
 nr: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 link: "https://srl.lu.ch/app/de/texts_of_law/37"
-version_date: "2020-01-01"
+version_date: "2021-09-01"
 type: "Verordnung"
 adopted: "2003-05-06"
 in_force_since: "2006-04-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen
 
-vom 06.05.2003 (Stand 01.01.2020)
+vom 06.05.2003 (Stand 01.09.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -210,7 +210,7 @@ beschliesst:
   - 14. …
   - 15. Dienstaufsicht: Staatsanwaltschaft
 - f. Staatskanzlei
-  - 1. administrativ zugeordnet: Finanzkontrolle, kantonaler Datenschutzbeauftragter oder kantonale Datenschutzbeauftragte
+  - 1. administrativ zugeordnet: Finanzkontrolle, Beauftragter oder Beauftragte für den Datenschutz
 
 ## 4 Schlussbestimmungen
 
