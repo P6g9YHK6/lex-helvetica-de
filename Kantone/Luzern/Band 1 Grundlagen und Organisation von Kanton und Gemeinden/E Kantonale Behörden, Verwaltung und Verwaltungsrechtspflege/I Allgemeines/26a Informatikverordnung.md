@@ -3,7 +3,7 @@ canton: "LU"
 nr: "26a"
 title: "Informatikverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/26a"
-version_date: "2019-01-01"
+version_date: "2021-09-01"
 type: "Verordnung"
 adopted: "2016-06-17"
 in_force_since: "2008-08-01"
@@ -12,11 +12,11 @@ source_format: "lexwork"
 
 # Informatikverordnung
 
-vom 17.06.2016 (Stand 01.01.2019)
+vom 17.06.2016 (Stand 01.09.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 2 Absatz 2, 17 Absatz 2 und 21 Absatz 1 des Informatikgesetzes vom 7. März 2005[^preamble-1] sowie § 7 Absatz 2 des Datenschutzgesetzes vom 2. Juli 1990[^preamble-2],
+gestützt auf die §§ 2 Absatz 2, 17 Absatz 2 und 21 Absatz 1 des Informatikgesetzes vom 7. März 2005[^preamble-1] sowie § 7 Absatz 2 des Kantonalen Datenschutzgesetzes vom 2. Juli 1990[^preamble-2],
 
 auf Antrag des Finanzdepartementes,
 
@@ -321,3 +321,4 @@ G 2016 101
 | 17.06.2016 | 01.07.2016 | Erlass | Erstfassung | G 2016 101 |
 | 20.11.2018 | 01.01.2019 | § 1 Abs. 1 | geändert | G 2018-071 |
 | 20.11.2018 | 01.01.2019 | § 2 Abs. 2 | geändert | G 2018-071 |
+| 23.08.2021 | 01.09.2021 | Ingress | geändert | G 2021-055 |
