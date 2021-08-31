@@ -4,7 +4,7 @@ nr: "5"
 title: "Gesetz über die Niederlassung und den Aufenthalt"
 short: "NG"
 link: "https://srl.lu.ch/app/de/texts_of_law/5"
-version_date: "2010-01-01"
+version_date: "2021-09-01"
 type: "Gesetz"
 adopted: "1948-12-01"
 in_force_since: "2005-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (NG)
 
-vom 01.12.1948 (Stand 01.01.2010)
+vom 01.12.1948 (Stand 01.09.2021)
 
 Der Grosse Rat des Kantons Luzern beschliesst:
 
@@ -109,7 +109,7 @@ Der Grosse Rat des Kantons Luzern beschliesst:
 
 <sup>1</sup> Die Gemeinden verwahren die Schriften und führen über deren Ein- und Ausgang und über die ausgestellten Schriftenempfangsscheine genaue chronologische und alphabetische Kontrolle nach einheitlichen, vom Regierungsrat festgelegten Formularen.
 
-<sup>2</sup> Das Recht, Auskunft über die Personendaten der Einwohnerkontrolle zu verlangen und in sie Einsicht zu nehmen, richtet sich nach dem Gesetz über den Schutz von Personendaten vom 2. Juli 1990[^art_12-1].
+<sup>2</sup> Das Recht, Auskunft über die Personendaten der Einwohnerkontrolle zu verlangen und in sie Einsicht zu nehmen, richtet sich nach dem Kantonalen Datenschutzgesetz vom 2. Juli 1990[^art_12-1].
 
 <sup>3</sup> …
 
@@ -117,7 +117,7 @@ Der Grosse Rat des Kantons Luzern beschliesst:
 
 ### § 13 Einwohnerregister <a id="art-13"></a>
 
-<sup>1</sup> Die Gemeinden führen gemäss den Vorgaben des Bundesgesetzes über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz) vom 23. Juni 2006 ein Einwohnerregister in elektronischer Form.
+<sup>1</sup> Die Gemeinden führen gemäss den Vorgaben des Bundesgesetzes über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz) vom 23. Juni 2006[^art_13-1] ein Einwohnerregister in elektronischer Form.
 
 <sup>2</sup> Im Einwohnerregister sind folgende Merkmale zu führen:
 
@@ -136,7 +136,9 @@ Der Grosse Rat des Kantons Luzern beschliesst:
 
 <sup>5</sup> Die Gemeinden tauschen beim Wegzug und Zuzug von Personen die Daten der Einwohnerregister laufend untereinander aus.
 
-### § 14 Rückgabe der Ausweisschriften und Pass- oder Schriftensperre[^art_13-1] <a id="art-14"></a>
+[^art_13-1]: SR [431.02](https://db.clex.ch/link/Bund/431.02/de)
+
+### § 14 Rückgabe der Ausweisschriften und Pass- oder Schriftensperre[^art_13-2] <a id="art-14"></a>
 
 <sup>1</sup> Beim Wegzug aus der Gemeinde sind die Ausweisschriften dem Eigentümer gegen Rückgabe des Empfangsscheines sofort kostenlos auszuhändigen.
 
@@ -144,7 +146,7 @@ Der Grosse Rat des Kantons Luzern beschliesst:
 
 <sup>3</sup> Das Justiz- und Sicherheitsdepartement[^art_14-1] und die zuständigen Strafbehörden können gegenüber strafrechtlich Angeschuldigten oder Verdächtigen die Pass- oder Schriftensperre verfügen.
 
-[^art_13-1]: Die aus einem Randtitel hervorgegangene Sachüberschrift «Sperre» vor Absatz 3 wurde 2009 aus publikationstechnischen Gründen mit der Sachüberschrift des Paragrafen zusammengeführt.
+[^art_13-2]: Die aus einem Randtitel hervorgegangene Sachüberschrift «Sperre» vor Absatz 3 wurde 2009 aus publikationstechnischen Gründen mit der Sachüberschrift des Paragrafen zusammengeführt.
 [^art_14-1]: Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 14, 20 und 30 die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
 
 ### § 15 Gebühren <a id="art-15"></a>
@@ -304,3 +306,4 @@ G XIV 115
 | 14.09.2009 | 01.01.2010 | § 35 | aufgehoben | G 2009 349 |
 | 14.09.2009 | 01.01.2010 | § 36 | aufgehoben | G 2009 349 |
 | 14.09.2009 | 01.01.2010 | § 37 | aufgehoben | G 2009 349 |
+| 10.05.2021 | 01.09.2021 | § 12 Abs. 2 | geändert | G 2021-054 |

@@ -4,7 +4,7 @@ nr: "892"
 title: "Sozialhilfegesetz"
 short: "SHG"
 link: "https://srl.lu.ch/app/de/texts_of_law/892"
-version_date: "2020-03-01"
+version_date: "2021-09-01"
 type: "Gesetz"
 adopted: "2015-03-16"
 in_force_since: "2005-02-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (SHG)
 
-vom 16.03.2015 (Stand 01.03.2020)
+vom 16.03.2015 (Stand 01.09.2021)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -454,7 +454,7 @@ beschliesst:
 
 <sup>1</sup> Die Einwohnergemeinde prüft das Gesuch um Bevorschussung auf Vollständigkeit. Sie kontrolliert und ergänzt die Personalien und trägt die zur Berechnung des Anspruchs notwendigen Steuerdaten ein. Zu diesem Zweck kann sie die erforderlichen Daten des Elternteils, in dessen Haushalt das minderjährige Kind lebt, oder die erforderlichen Daten des volljährigen Kindes von der kantonalen Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 2009[^art_52a-1] und von der Steuerdatenbank gemäss § 135 des Steuergesetzes vom 22. November 1999[^art_52a-2] beschaffen, sofern die betroffene Person schriftlich in die Datenbeschaffung einwilligt.
 
-<sup>2</sup> Zugriff auf die Einwohnerplattform und die Steuerdatenbank erhalten nur diejenigen Einwohnergemeinden, welche die Beschränkung der Zugriffsrechte in technischer, organisatorischer, personeller und administrativer Hinsicht gemäss § 7 des Gesetzes über den Schutz von Personendaten vom 2. Juli 1990[^art_52a-3] gewährleisten.
+<sup>2</sup> Zugriff auf die Einwohnerplattform und die Steuerdatenbank erhalten nur diejenigen Einwohnergemeinden, welche die Beschränkung der Zugriffsrechte in technischer, organisatorischer, personeller und administrativer Hinsicht gemäss § 6 Absatz 1<sup>bis</sup> des Kantonalen Datenschutzgesetzes vom 2. Juli 1990[^art_52a-3] gewährleisten.
 
 [^art_52a-1]: SRL Nr. [25](https://srl.lu.ch/data/25/de)
 [^art_52a-2]: SRL Nr. [620](https://srl.lu.ch/data/620/de)
@@ -579,3 +579,4 @@ K 2015 867 | G 2015 253
 | 02.12.2019 | 01.03.2020 | § 46a | eingefügt | G 2020-008 |
 | 02.12.2019 | 01.03.2020 | § 52a | eingefügt | G 2020-008 |
 | 02.12.2019 | 01.03.2020 | § 62a | eingefügt | G 2020-008 |
+| 10.05.2021 | 01.09.2021 | § 52a Abs. 2 | geändert | G 2021-054 |
