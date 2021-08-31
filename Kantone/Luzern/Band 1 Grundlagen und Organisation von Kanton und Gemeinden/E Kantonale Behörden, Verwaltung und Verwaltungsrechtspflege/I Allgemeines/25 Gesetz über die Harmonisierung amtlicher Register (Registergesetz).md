@@ -4,7 +4,7 @@ nr: "25"
 title: "Gesetz über die Harmonisierung amtlicher Register"
 short: "Registergesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/25"
-version_date: "2013-01-01"
+version_date: "2021-09-01"
 type: "Gesetz"
 adopted: "2009-05-25"
 in_force_since: "2009-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Registergesetz)
 
-vom 25.05.2009 (Stand 01.01.2013)
+vom 25.05.2009 (Stand 01.09.2021)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -182,15 +182,13 @@ beschliesst:
 
 ### § 18 Auskunfts- und Einsichtsrecht <a id="art-18"></a>
 
-<sup>1</sup> Das Recht, Auskunft über die Personendaten der Register gemäss den §§ 8–11 zu verlangen und in sie Einsicht zu nehmen, richtet sich nach dem Datenschutzgesetz vom
-
-2\. Juli 1990[^art_18-1].
+<sup>1</sup> Das Recht, Auskunft über die Personendaten der Register gemäss den §§ 8–11 zu verlangen und in sie Einsicht zu nehmen, richtet sich nach dem Kantonalen Gesetz über den Schutz von Personendaten (Kantonales Datenschutzgesetz) vom 2. Juli 1990[^art_18-1].
 
 [^art_18-1]: SRL Nr. [38](https://srl.lu.ch/data/38/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ### § 19 Sperrvermerke <a id="art-19"></a>
 
-<sup>1</sup> Sperrvermerke im Einwohnerregister der Gemeinde gemäss § 11 Absatz 4 des Datenschutzgesetzes werden auch in die kantonale Einwohnerplattform übernommen.
+<sup>1</sup> Sperrvermerke im Einwohnerregister der Gemeinde gemäss § 11 Absatz 4 des Kantonalen Datenschutzgesetzes werden auch in die kantonale Einwohnerplattform übernommen.
 
 ### § 20 Zugriff auf die kantonalen Register <a id="art-20"></a>
 
@@ -262,3 +260,5 @@ K 2009 1459 | G 2009 253
 | 25.05.2009 | 01.08.2009 | Erlass | Erstfassung | K 2009 1459 \| G 2009 253 |
 | 14.09.2009 | 01.01.2010 | § 8 Abs. 1 | geändert | G 2009 349 |
 | 14.09.2009 | 01.01.2010 | § 9 Abs. 2 | geändert | G 2009 349 |
+| 10.05.2021 | 01.09.2021 | § 18 Abs. 1 | geändert | G 2021-054 |
+| 10.05.2021 | 01.09.2021 | § 19 Abs. 1 | geändert | G 2021-054 |
