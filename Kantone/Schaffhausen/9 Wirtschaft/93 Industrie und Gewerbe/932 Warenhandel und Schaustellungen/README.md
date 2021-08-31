@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [932.100](932.100%20Gesetz%20%C3%BCber%20Warenhandel%20und%20Schaustellungen.md) | Gesetz über Warenhandel und Schaustellungen |  | 2004-12-01 | 2004-12-01 |
+| [932.100](932.100%20Gesetz%20%C3%BCber%20Warenhandel%20und%20Schaustellungen.md) | Gesetz über Warenhandel und Schaustellungen |  | 2004-12-01 | 2021-09-01 |
