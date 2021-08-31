@@ -4,7 +4,7 @@ nr: "II A/2/3"
 title: "Landratsverordnung"
 short: "LRV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.2.3"
-version_date: "2018-07-01"
+version_date: "2021-09-01"
 type: "Dekret"
 adopted: "1994-04-13"
 in_force_since: "2001-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (LRV)
 
-Vom 13.04.1994 (Stand 01.07.2018)
+Vom 13.04.1994 (Stand 01.09.2021)
 
 Der Landrat des Kantons Glarus,
 
@@ -141,6 +141,18 @@ beschliesst:
 <sup>1</sup> Der Präsident mahnt das Publikum nötigenfalls zur Ruhe und sorgt für Disziplin. Wer die Verhandlungen stört, wird nach erfolgloser Mahnung weggewiesen.
 
 <sup>2</sup> Bei fortgesetzter Störung und Kundgebungen wird die Tribüne geräumt und wenn erforderlich die Sitzung unterbrochen.
+
+#### Art. 15a Aufzeichnung und Übertragung der Beratungen <a id="art-15a"></a>
+
+<sup>1</sup> Die Beratungen des Landrates werden in Bild und Ton aufgezeichnet.
+
+<sup>2</sup> Die Aufzeichnungen öffentlicher Beratungen werden in Echtzeit über das Internet übertragen.
+
+<sup>3</sup> …[^art_15a-1]
+
+<sup>4</sup> Das Büro regelt die Einzelheiten.
+
+[^art_15a-1]: Tritt zu einem späteren Zeitpunkt in Kraft.
 
 #### Art. 16 Medien <a id="art-16"></a>
 
@@ -981,7 +993,7 @@ beschliesst:
 
 #### Art. 94 Wortmeldung <a id="art-94"></a>
 
-<sup>1</sup> Wer zu einem in Beratung stehenden Geschäft sprechen will, meldet sich durch Handaufheben beim Präsidenten. Niemand darf sprechen, ohne das Wort erhalten zu haben.
+<sup>1</sup> Wer zu einem in Beratung stehenden Geschäft sprechen will, meldet sich beim Präsidenten. Niemand darf sprechen, ohne das Wort erhalten zu haben.
 
 <sup>2</sup> Kein Ratsmitglied soll mehr als zweimal zum selben Gegenstand sprechen; davon ausgenommen sind die Berichterstatter von Kommissionen.
 
@@ -1276,13 +1288,17 @@ beschliesst:
 - g. die Ordnungsrufe;
 - h. bei elektronischen Abstimmungen das Abstimmungsverhalten der Stimmenden.
 
-<sup>2</sup> Werden die Verhandlungen auf Tonträger aufgenommen, dienen die Aufnahmen ausschliesslich als Hilfsmittel der Protokollführung.
+<sup>2</sup> …
 
 <sup>3</sup> Das Protokoll ist innerhalb einer Amtsdauer fortlaufend zu nummerieren.
 
-### Art. 128 Aufnahme im vollen Wortlaut <a id="art-128"></a>
+<sup>4</sup> Das schriftliche, vom Büro genehmigte Protokoll ist massgebend.
 
-<sup>1</sup> Der Rat kann die Aufnahme der Verhandlungen über besonders wichtige Beratungsgegenstände im vollen Wortlaut beschliessen. Das Ratssekretariat trifft dazu die notwendigen Vorkehrungen.
+### Art. 127a Hilfsmittel <a id="art-127a"></a>
+
+<sup>1</sup> Zur Erstellung des Protokolls können technische Hilfsmittel verwendet werden.
+
+### Art. 128 … <a id="art-128"></a>
 
 ### Art. 129 Beilagen <a id="art-129"></a>
 
@@ -1547,3 +1563,9 @@ SBE V/7 367
 | 29.08.2018 | 01.07.2018 | Art. 127 Abs. 1, h. | eingefügt | SBE 2018 32 |
 | 29.08.2018 | 01.07.2018 | Art. 128 Abs. 1 | geändert | SBE 2018 32 |
 | 29.08.2018 | 01.07.2018 | Art. 130 Abs. 1a | eingefügt | SBE 2018 32 |
+| 04.12.2019 | 01.09.2021 | Art. 15a | eingefügt | SBE 2021 19 |
+| 04.12.2019 | 01.09.2021 | Art. 94 Abs. 1 | geändert | SBE 2021 19 |
+| 04.12.2019 | 01.09.2021 | Art. 127 Abs. 2 | aufgehoben | SBE 2021 19 |
+| 04.12.2019 | 01.09.2021 | Art. 127 Abs. 4 | eingefügt | SBE 2021 19 |
+| 04.12.2019 | 01.09.2021 | Art. 127a | eingefügt | SBE 2021 19 |
+| 04.12.2019 | 01.09.2021 | Art. 128 | aufgehoben | SBE 2021 19 |
