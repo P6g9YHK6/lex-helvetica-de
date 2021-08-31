@@ -4,7 +4,7 @@ nr: "900b"
 title: "Verordnung über Härtefallmassnahmen für Luzerner Unternehmen im Zusammenhang mit der Covid-19-Epidemie"
 short: "Kantonale Härtefallverordnung Covid-19"
 link: "https://srl.lu.ch/app/de/texts_of_law/900b"
-version_date: "2021-06-19"
+version_date: "2021-09-01"
 type: "Verordnung"
 adopted: "2022-03-29"
 in_force_since: "2020-12-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonale Härtefallverordnung Covid-19)
 
-vom 09.12.2020 (Stand 19.06.2021)
+vom 09.12.2020 (Stand 01.09.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -139,7 +139,7 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat setzt für den Entscheid über die Gesuche eine Expertengruppe ein.
 
-<sup>2</sup> Die Expertengruppe besteht aus je einem unabhängigen Vertreter oder einer unabhängigen Vertreterin aus der Wirtschaft und aus der Treuhandbranche, einem Vertreter oder einer Vertreterin einer gemeinnützigen Organisation, einem unabhängigen externen Juristen oder einer unabhängigen externen Juristin, Vertreterinnen und Vertretern der Dienststellen Raum und Wirtschaft sowie Steuern, der Wirtschaftsförderung, des Sozialversicherungszentrums und des Finanzdepartementes. Das externe Wirtschaftsprüfungsunternehmen hat als Beisitzerin beratende Funktion.
+<sup>2</sup> Die Expertengruppe besteht aus einem unabhängigen Vertreter oder einer unabhängigen Vertreterin aus der Wirtschaft oder aus der Treuhandbranche, einem Vertreter oder einer Vertreterin einer gemeinnützigen Organisation, Vertreterinnen und Vertretern der Dienststellen Raum und Wirtschaft sowie Steuern, der Wirtschaftsförderung, des Sozialversicherungszentrums und des Finanzdepartementes. Das externe Wirtschaftsprüfungsunternehmen und der Rechtsdienst des Finanzdepartementes haben als Beisitzende beratende Funktion.
 
 <sup>3</sup> Die Expertengruppe entscheidet gestützt auf den Antrag des externen Wirtschaftsprüfungsunternehmens frei.
 
@@ -302,3 +302,4 @@ G 2020-097
 | 18.06.2021 | 19.06.2021 | § 3a Abs. 1<sup>bis</sup> | eingefügt | G 2021-044 |
 | 18.06.2021 | 19.06.2021 | § 3b Abs. 1 | geändert | G 2021-044 |
 | 18.06.2021 | 19.06.2021 | § 18c | eingefügt | G 2021-044 |
+| 31.08.2021 | 01.09.2021 | § 9 Abs. 2 | geändert | G 2021-057 |
