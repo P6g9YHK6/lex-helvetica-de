@@ -10,4 +10,4 @@
 |---|---|---|---|---|
 | [137.1](137.1%20Gesetz%20%C3%BCber%20den%20Anwaltsberuf%20%28AnwG%29.md) | Gesetz über den Anwaltsberuf | AnwG | 2003-07-01 | 2015-07-01 ([FR 2014_103](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4101/pdf_file)) |
 | [137.11](137.11%20Verordnung%20%C3%BCber%20den%20Anwaltsberuf%20%28AnwV%29.md) | Verordnung über den Anwaltsberuf | AnwV | 2003-07-01 | 2015-07-01 ([FR 2015_057](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4245/pdf_file)) |
-| [137.12](137.12%20Reglement%20%C3%BCber%20das%20Notariatspraktikum%20und%20die%20Notariatspr%C3%BCfungen.md) | Reglement über das Notariatspraktikum und die Notariatsprüfungen |  | 1978-01-01 | 2017-07-01 ([FR 2017_059](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4941/pdf_file)) |
+| [137.12](137.12%20Reglement%20%C3%BCber%20das%20Notariatspraktikum%20und%20die%20Notariatspr%C3%BCfungen.md) | Reglement über das Notariatspraktikum und die Notariatsprüfungen |  | 1978-01-01 | 2021-09-01 ([FR 2021_082](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6643/pdf_file)) |
