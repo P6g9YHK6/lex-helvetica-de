@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [784.10](784.10%20Fernmeldegesetz%20%28FMG%29.md) | Fernmeldegesetz vom 30. April 1997 (FMG) | FMG | 1997-10-20 | 2021-07-01 ([AS 2020 6159](https://fedlex.data.admin.ch/eli/oc/2020/1019)) |
-| [784.101.1](784.101.1%20Verordnung%20%C3%BCber%20Fernmeldedienste%20%28FDV%29.md) | Verordnung vom 9. März 2007 über Fernmeldedienste (FDV) | FDV | 2007-04-01 | 2021-07-01 ([AS 2020 6183](https://fedlex.data.admin.ch/eli/oc/2020/1020)) |
+| [784.101.1](784.101.1%20Verordnung%20%C3%BCber%20Fernmeldedienste%20%28FDV%29.md) | Verordnung vom 9. März 2007 über Fernmeldedienste (FDV) | FDV | 2007-04-01 | 2021-09-01 ([AS 2020 6183](https://fedlex.data.admin.ch/eli/oc/2020/1020)) |
 | [784.101.112](784.101.112%20Verordnung%20der%20ComCom%20betreffend%20das%20Fernmeldegesetz.md) | Verordnung der ComCom vom 23. Oktober 2020 betreffend das Fernmeldegesetz |  | 2021-01-01 | 2021-01-01 ([AS 2020 6205](https://fedlex.data.admin.ch/eli/oc/2020/1021)) |
 | [784.101.113](784.101.113%20Verordnung%20des%20BAKOM%20%C3%BCber%20Fernmeldedienste%20und%20Adressierungselemente.md) | Verordnung des BAKOM vom 9. Dezember 1997 über Fernmeldedienste und Adressierungselemente |  | 1998-01-01 | 2021-01-01 ([AS 2005 2327](https://fedlex.data.admin.ch/eli/oc/2005/394)) |
 | [784.101.115](784.101.115%20Gesch%C3%A4ftsreglement%20der%20ComCom.md) | Geschäftsreglement der ComCom vom 6. November 1997 |  | 1997-12-15 | 2021-01-01 ([AS 2020 6209](https://fedlex.data.admin.ch/eli/oc/2020/1022)) |
