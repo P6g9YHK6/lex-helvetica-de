@@ -4,7 +4,7 @@ nr: "40"
 title: "Gesetz über die Verwaltungsrechtspflege"
 short: "VRG"
 link: "https://srl.lu.ch/app/de/texts_of_law/40"
-version_date: "2019-01-01"
+version_date: "2021-09-01"
 type: "Gesetz"
 adopted: "1972-07-03"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (VRG)
 
-vom 03.07.1972 (Stand 01.01.2019)
+vom 03.07.1972 (Stand 01.09.2021)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -1168,6 +1168,10 @@ beschliesst:
 
 <sup>1</sup> Die Behörde legt für jedes Rechtsmittelverfahren ein Aktenheft an, in das alle Rechtsschriften, Protokolle, Beweisurkunden und andere Akten zu legen sind.
 
+#### § 141a 15. Veröffentlichung und Zugang zu Rechtsmittelentscheiden <a id="art-141a"></a>
+
+<sup>1</sup> Bei der Veröffentlichung von Rechtsmittelentscheiden und der Gewährung des Zugangs zu Rechtsmittelentscheiden ist dem Persönlichkeits- und Datenschutz insbesondere durch Unkenntlichmachen der Namen der Parteien Rechnung zu tragen.
+
 ### 3.2 Verwaltungsbeschwerde
 
 #### § 142 1. Anfechtbare Entscheide, Beschwerdeinstanzen <a id="art-142"></a>
@@ -1872,3 +1876,4 @@ G XVIII 193
 | 10.09.2018 | 01.01.2019 | § 204 Abs. 3 | geändert | G 2018-063 |
 | 10.09.2018 | 01.01.2019 | § 204 Abs. 4 | eingefügt | G 2018-063 |
 | 10.09.2018 | 01.01.2019 | § 204 Abs. 5 | eingefügt | G 2018-063 |
+| 10.05.2021 | 01.09.2021 | § 141a | eingefügt | G 2021-054 |
