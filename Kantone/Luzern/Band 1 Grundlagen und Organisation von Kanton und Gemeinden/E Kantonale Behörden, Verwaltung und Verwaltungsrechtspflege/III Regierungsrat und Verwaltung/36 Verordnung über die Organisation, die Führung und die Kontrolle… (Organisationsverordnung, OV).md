@@ -4,7 +4,7 @@ nr: "36"
 title: "Verordnung über die Organisation, die Führung und die Kontrolle der kantonalen Verwaltung"
 short: "Organisationsverordnung, OV"
 link: "https://srl.lu.ch/app/de/texts_of_law/36"
-version_date: "2017-09-01"
+version_date: "2021-09-01"
 type: "Verordnung"
 adopted: "2017-07-04"
 in_force_since: "2005-06-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Organisationsverordnung, OV)
 
-vom 04.07.2017 (Stand 01.09.2017)
+vom 04.07.2017 (Stand 01.09.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -120,13 +120,46 @@ beschliesst:
 
 <sup>2</sup> Fällt ein Geschäft in den Bereich mehrerer Departemente, sorgt das federführende Departement für den rechtzeitigen Einbezug der übrigen Organisationseinheiten bei der Vorbereitung des Geschäfts. Höchstens zwei Departemente können dem Regierungsrat gemeinsam Antrag stellen.
 
-#### § 13 Informations- und Dokumentationssysteme <a id="art-13"></a>
+#### § 13 Informations-, Geschäftsverwaltungs- und Dokumentationssysteme <a id="art-13"></a>
 
-<sup>1</sup> Die kantonale Verwaltung führt die zur Nachvollziehbarkeit ihrer Tätigkeit und zur Führung der Geschäftsprozesse notwendigen elektronischen Informations- und Dokumentationssysteme.
+<sup>1</sup> Die Verwaltung führt die zur Nachvollziehbarkeit ihrer Tätigkeit geeigneten elektronischen Informations-, Geschäftsverwaltungs- und Dokumentationssysteme.
 
-<sup>2</sup> Die Dienststellen sorgen für die systematische und ordnungsgemässe Aktenführung und Geschäftskontrolle. Insbesondere stellen sie die Erfassung der geschäftsrelevanten Informationen und den sorgfältigen Umgang damit sicher.
+<sup>2</sup> Die Departemente und die Dienststellen sorgen für die systematische und ordnungsgemässe Führung der Geschäfte sowie die Erfassung der geschäftsrelevanten Informationen in den elektronischen Systemen und stellen die laufende Geschäftskontrolle sicher.
 
-<sup>3</sup> Im Übrigen gelten die Bestimmungen der Datenschutz-, der Informatik- und der Archivgesetzgebung.
+<sup>3</sup> Sie stellen den sorgfältigen Umgang mit den in den elektronischen Systemen erfassten Informationen sicher und tragen dabei insbesondere der Informations- und Datensicherheit sowie den Anforderungen der Archivierung Rechnung.
+
+#### § 13a Übertragung von Einsendungen in ein elektronisches Format <a id="art-13a"></a>
+
+<sup>1</sup> Die von der Staatskanzlei bezeichneten Mitarbeiterinnen und Mitarbeiter des Postdienstes sind berechtigt, die bei der Verwaltung auf dem Postweg eintreffenden Einsendungen zu öffnen. Soweit sich die darin enthaltenen Dokumente dafür eignen, werden sie in ein elektronisches Dateiformat übertragen und umgehend in das Geschäftsverwaltungssystem der Verwaltungseinheit übermittelt.
+
+<sup>2</sup> Vom Öffnen ausgenommen sind die als persönlich oder vertraulich bezeichneten Einsendungen sowie Einsendungen mit besonderen Vermerken.
+
+<sup>3</sup> Bei der Übertragung in das elektronische Dateiformat ist nach dem Stand der Technik sicherzustellen, dass das elektronische Dokument mit dem Papierdokument übereinstimmt und dass es nicht verändert werden kann, ohne dass sich dies feststellen lässt. Die bei der Übertragung erfassten Absenderdaten und die elektronischen Dokumente sind von der Staatskanzlei spätestens nach sechs Monaten zu löschen.
+
+<sup>4</sup> Die Staatskanzlei hält die Papierdokumente, die in das elektronische Format übertragen und übermittelt worden sind, während mindestens 20 Arbeitstagen seit dem Posteingang für die Dienststellen zur Verfügung.
+
+<sup>5</sup> Sie regelt das Nähere zur vollständigen Übertragung in das elektronische Format sowie zur vorübergehenden Aufbewahrung und zur Vernichtung der auf dem elektronischen Weg weitergeleiteten Postsendungen durch Weisung.
+
+<sup>6</sup> Die Staatskanzlei kann mit den Dienststellen besondere Vereinbarungen treffen.
+
+#### § 13b Physische Aufbewahrung von Geschäftsdokumenten <a id="art-13b"></a>
+
+<sup>1</sup> Die Dienststellen beurteilen bei der Erfassung von Dokumenten in der elektronischen Geschäftsverwaltung, ob diese zusätzlich physisch aufzubewahren sind. Sie haben insbesondere Dokumente physisch aufzubewahren,
+
+- a. bei denen dies rechtlich vorgeschrieben ist,
+- b. die benötigt werden, um einen rechtserheblichen Sachverhalt zu beweisen, insbesondere wegen handschriftlicher Unterschriften,
+- c. deren weitere Verwendung in Verfahren nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_13b-1] erforderlich ist,
+- d. die dem Absender oder der Absenderin der Postsendung zurückzugeben oder einem Dritten auszuhändigen sind, insbesondere Urkunden und ähnliche Nachweise.
+
+[^art_13b-1]: SRL Nr. [40](https://srl.lu.ch/data/40/de)
+
+#### § 13c Datenschutz <a id="art-13c"></a>
+
+<sup>1</sup> Die Bearbeitung von Personendaten und insbesondere die Auskunft über Personendaten richten sich nach dem Kantonalen Datenschutzgesetz vom 2. Juli 1990[^art_13c-1].
+
+<sup>2</sup> Das berechtigte Organ der juristischen Person und der Personengesellschaft des Handelsrechts kann Auskunft darüber verlangen, ob Angaben über die eigene juristische Person oder Personengesellschaft in der Verwaltung vorhanden sind. § 15 des Kantonalen Datenschutzgesetzes gilt sinngemäss.
+
+[^art_13c-1]: SRL Nr. [38](https://srl.lu.ch/data/38/de) in der geänderten Fassung vom 10. Mai 2021 (G 2021-054).
 
 ### 5.2 Führung des Departementes
 
@@ -250,3 +283,10 @@ G 2017-086
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 04.07.2017 | 01.09.2017 | Erlass | Erstfassung | G 2017-086 |
+| 23.08.2021 | 01.09.2021 | § 13 | Titel geändert | G 2021-056 |
+| 23.08.2021 | 01.09.2021 | § 13 Abs. 1 | geändert | G 2021-056 |
+| 23.08.2021 | 01.09.2021 | § 13 Abs. 2 | geändert | G 2021-056 |
+| 23.08.2021 | 01.09.2021 | § 13 Abs. 3 | geändert | G 2021-056 |
+| 23.08.2021 | 01.09.2021 | § 13a | eingefügt | G 2021-056 |
+| 23.08.2021 | 01.09.2021 | § 13b | eingefügt | G 2021-056 |
+| 23.08.2021 | 01.09.2021 | § 13c | eingefügt | G 2021-056 |
