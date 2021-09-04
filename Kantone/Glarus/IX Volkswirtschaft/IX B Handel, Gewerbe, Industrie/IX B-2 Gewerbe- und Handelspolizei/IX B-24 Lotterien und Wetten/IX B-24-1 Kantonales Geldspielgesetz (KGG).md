@@ -4,7 +4,7 @@ nr: "IX B/24/1"
 title: "Kantonales Geldspielgesetz"
 short: "KGG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-B.24.1"
-version_date: "2021-01-01"
+version_date: "2021-09-05"
 type: "Gesetz"
 adopted: "2021-09-05"
 in_force_since: "1971-07-01"
@@ -15,11 +15,11 @@ source_format: "lexwork"
 
 (KGG)
 
-Vom 23.09.2020 (Stand 01.01.2021)
+Vom 05.09.2021 (Stand 05.09.2021)
 
-Der Landrat,
+Die Landsgemeinde,
 
-gestützt auf Artikel 89 Absatz 1 Buchstabe f in Verbindung mit Artikel 69 Absatz 1 der Verfassung des Kantons Glarus[^preamble-1], Artikel 28, 32 Absatz 1, 41 Absatz 1, 85, 107 Absatz 2, 122 Absatz 1 und 125 ff. des Bundesgesetzes über Geldspiele (BGS)[^preamble-2],
+gestützt auf Artikel 69 Absatz 1 der Verfassung des Kantons Glarus[^preamble-1], Artikel 28, 32 Absatz 1, 41 Absatz 1, 85, 107 Absatz 2, 122 Absatz 1 und 125 ff. des Bundesgesetzes über Geldspiele (BGS)[^preamble-2],
 
 erlässt:
 
@@ -179,7 +179,7 @@ erlässt:
 
 ## 7. Rechtsschutz
 
-### Art. 20 Entscheide über die Verwendung der Reingewinne von Gross- spielen <a id="art-20"></a>
+### Art. 20 Entscheide über die Verwendung der Reingewinne von Grossspielen <a id="art-20"></a>
 
 <sup>1</sup> Der Rechtsschutz richtet sich vorbehältlich Absatz 2 nach dem Gesetz über die Verwaltungsrechtspflege[^art_20-1].
 
@@ -195,10 +195,10 @@ erlässt:
 
 <sup>2</sup> Die Rückerstattung von Mitteln aus den Fonds richtet sich nach neuem Recht.
 
-SBE 2020 43
+SBE 2021 20
 
 ## Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
-| 23.09.2020 | 01.01.2021 | Erlass | Erstfassung | SBE 2020 43 |
+| 05.09.2021 | 05.09.2021 | Erlass | Erstfassung | SBE 2021 20 |
