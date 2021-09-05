@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [151.41](151.41%20Grossratsbeschluss%20betreffend%20Abschluss%20einer%20Vereinbarung%20%C3%BCber%20die%20Interparlamentarische%20Konferenz%E2%80%A6.md) | Grossratsbeschluss betreffend Abschluss einer Vereinbarung über die Interparlamentarische Konferenz der Nordwestschweiz vom 11. Mai 1978 |  | 1979-01-01 | 1979-01-01 |
+| [151.41](151.41%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20Interparlamentarische%20Konferenz%E2%80%A6.md) | Grossratsbeschluss betreffend den Beitritt zur Vereinbarung über die Interparlamentarische Konferenz der Nordwestschweiz |  | 1979-01-01 | 2021-09-06 ([BE 21-092](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3985/pdf_file)) |
 | [151.41-1](151.41-1%20Vereinbarung%20%C3%BCber%20die%20Interparlamentarische%20Konferenz%20der%20Nordwestschweiz.md) | Vereinbarung über die Interparlamentarische Konferenz der Nordwestschweiz |  | 1979-01-01 | 1979-01-01 |
 | [151.42-1](151.42-1%20Vereinbarung%20%C3%BCber%20die%20Nordwestschweizer%20Regierungskonferenz.md) | Vereinbarung über die Nordwestschweizer Regierungskonferenz |  | 2012-07-01 | 2012-07-01 |
 | [151.43-1](151.43-1%20Leitbild%20der%20Westschweizer%20Regierungskonferenz.md) | Leitbild der Westschweizer Regierungskonferenz |  | 2005-06-09 | 2005-06-09 ([BE 16-014](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2805/pdf_file)) |
