@@ -4,7 +4,7 @@ nr: "835a"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 short: "VCov19"
 link: "https://www.lexfind.ch/fe/de/tol/33004"
-version_date: "2021-07-10"
+version_date: "2021-09-06"
 type: "Verordnung"
 in_force_since: "2020-10-17"
 source_format: "pdf"
@@ -12,17 +12,17 @@ source_format: "pdf"
 
 # Nr. 835a Verordnung über Massnahmen zur Bekämpfung der Covid-19- Epidemie (VCov19)
 
-## vom 13. Oktober 2020 (Stand 10. Juli 2021)
+## vom 13. Oktober 2020 (Stand 6. September 2021)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012[^vom_13_oktober_2020_stand_10_juli_2021-1], Artikel 23 Absatz 1 der Covid-19-Verordnung besondere Lage vom 23. Juni 2021[^vom_13_oktober_2020_stand_10_juli_2021-2] und § 54 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^vom_13_oktober_2020_stand_10_juli_2021-3], auf Antrag des Gesundheits- und Sozialdepartementes,  *
+gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012[^vom_13_oktober_2020_stand_6_september_20-1], Artikel 23 Absatz 1 der Covid-19-Verordnung besondere Lage vom 23. Juni 2021[^vom_13_oktober_2020_stand_6_september_20-2] und § 54 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^vom_13_oktober_2020_stand_6_september_20-3], auf Antrag des Gesundheits- und Sozialdepartementes,  *
 
 beschliesst:
 
-[^vom_13_oktober_2020_stand_10_juli_2021-1]: SR 818.101
-[^vom_13_oktober_2020_stand_10_juli_2021-2]: SR 818.101.26
-[^vom_13_oktober_2020_stand_10_juli_2021-3]: SRL Nr. 800 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. K 2020 3305 | G 2020-074 
+[^vom_13_oktober_2020_stand_6_september_20-1]: SR 818.101
+[^vom_13_oktober_2020_stand_6_september_20-2]: SR 818.101.26
+[^vom_13_oktober_2020_stand_6_september_20-3]: SRL Nr. 800 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. K 2020 3305 | G 2020-074 
 
 ## 1 Gegenstand und Zweck
 
@@ -30,23 +30,31 @@ beschliesst:
 
 2
 
-## 2 Massnahmen betreffend öffentlich zugängliche Einrichtungen und Betriebe *
+## 2 Massnahmen betreffend öffentlich zugängliche Einrichtungen und Betriebe *
 
-### § 2 * … <a id="art-2"></a>
+### § 2 * … <a id="art-2"></a>
 
-### § 2a * … <a id="art-2a"></a>
+### § 2a * … <a id="art-2a"></a>
 
-### § 2b * … <a id="art-2b"></a>
+### § 2b * … <a id="art-2b"></a>
 
-### § 3 * … * <a id="art-3"></a>
+### § 3 * … * <a id="art-3"></a>
 
-### § 3<sup>bis</sup> * … <a id="art-3bis"></a>
+### § 3<sup>bis</sup> * … <a id="art-3bis"></a>
 
-### § 3a * … * <a id="art-3a"></a>
+### § 3a * … * <a id="art-3a"></a>
 
 ### §
 
-3b * Bildungseinrichtungen
+3a<sup>bis</sup> * Schutzkonzept in Bildungseinrichtungen
+
+<sup>1</sup> Die Bildungseinrichtungen der obligatorischen Schule und der Sekundarstufe II müssen ein Schutzkonzept gemäss Artikel 10 der Covid-19-Verordnung besondere Lage vom 23. Juni 2021[^x-1] erarbeiten und umsetzen. Für die öffentlichen Schulen regelt das Bildungs- und Kulturdepartement das Nähere in einer Weisung.
+
+[^x-1]: SR 818.101.26
+
+### §
+
+3b * Testen in Bildungseinrichtungen *
 
 <sup>1</sup> Die kommunalen Sekundarschulen, die kantonalen Gymnasien und Fachmittelschulen sowie das Fach- und Wirtschaftsmittelschulzentrum Luzern sind verpflichtet, für Lernende und Lehrpersonen mindestens einmal pro Woche einen Test auf SARS-CoV-2 durchzuführen.
 
@@ -54,41 +62,53 @@ beschliesst:
 
 <sup>3</sup> Das Bildungs- und Kulturdepartement kann organisatorische Vorschriften erlassen.
 
-### § 4 * … <a id="art-4"></a>
-
-### § 4a * … <a id="art-4a"></a>
-
-## 3 Massnahmen gegenüber Personen *
-
-### § 5 * … * <a id="art-5"></a>
-
-### § 5a * … <a id="art-5a"></a>
-
-### § 5b * … <a id="art-5b"></a>
-
 ### 3
 
-#### § 6 * <a id="art-6"></a>
+#### § 3c * <a id="art-3c"></a>
 
-#### § 7 * … <a id="art-7"></a>
+<sup>2</sup> Von der Pflicht zum Tragen einer Gesichtsmaske ausgenommen sind Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können; für den Nachweis medizinischer Gründe gilt Artikel 5 Absatz 1b Covid-19-Verordnung besondere Lage[^art_3c-1].
 
-#### § 8 * … <a id="art-8"></a>
+[^art_3c-1]: SR 818.101.26
 
-## 3a Massnahmen zum Schutz von Arbeitnehmerinnen und Arbeitnehmern *
+#### § 4 * … <a id="art-4"></a>
 
-### § 8a * … <a id="art-8a"></a>
+#### § 4a * … <a id="art-4a"></a>
+
+## 3 Massnahmen gegenüber Personen *
+
+### § 5 * … * <a id="art-5"></a>
+
+### § 5a * … <a id="art-5a"></a>
+
+### § 5b * … <a id="art-5b"></a>
+
+### § 6 * … <a id="art-6"></a>
+
+### § 7 * … <a id="art-7"></a>
+
+### § 8 * … <a id="art-8"></a>
+
+## 3a Massnahmen zum Schutz von Arbeitnehmerinnen und Arbeitnehmern *
+
+### § 8a * … <a id="art-8a"></a>
 
 ## 4 Schlussbestimmungen
 
-### §
-
-9 Strafbarkeit
-
-<sup>1</sup> Die Strafbarkeit richtet sich nach dem Epidemienrecht des Bundes.
-
-### § 10 <a id="art-10"></a>
+### § 9 <a id="art-9"></a>
 
 4
+
+### §
+
+10 Inkrafttreten und Geltungsdauer
+
+<sup>1</sup> Die Verordnung tritt am 17. Oktober 2020 in Kraft. *
+
+<sup>2</sup> … *
+
+<sup>2bis</sup> … *
+
+<sup>2ter</sup> Der § 3b gilt bis 1. Oktober 2021. * 5
 
 Änderungstabelle - nach Paragraf
 
@@ -151,7 +171,13 @@ beschliesst:
 |---|---|---|---|---|
 | § 3a Abs. 2 | 29.10.2020 | 31.10.2020 | eingefügt | G 2020-080 |
 
+### § 3a<sup>bis</sup> <sup>02.09.2021</sup> <sup>06.09.2021</sup> <sup>eingefügt</sup> <sup>G 2021-059</sup> <a id="art-3abis"></a>
+
 ### § 3b <sup>15.04.2021</sup> <sup>01.05.2021</sup> <sup>eingefügt</sup> <sup>G 2021-030</sup> <a id="art-3b"></a>
+
+### § 3b <sup>02.09.2021</sup> <sup>06.09.2021</sup> <sup>Titel geändert</sup> <sup>G 2021-059</sup> <a id="art-3b"></a>
+
+### § 3c <sup>02.09.2021</sup> <sup>06.09.2021</sup> <sup>eingefügt</sup> <sup>G 2021-059</sup> <a id="art-3c"></a>
 
 ### § 4 <sup>20.10.2020</sup> <sup>21.10.2020</sup> <sup>aufgehoben</sup> <sup>G 2020-075</sup> <a id="art-4"></a>
 
@@ -195,14 +221,14 @@ beschliesst:
 
 | § 10 Abs. 1 | 11.12.2020 | 12.12.2020 | geändert | G 2020-098 |
 |---|---|---|---|---|
-| § 10 Abs. 2 | 23.10.2020 | 24.10.2020 | eingefügt | G 2020-076 |
-| § 10 Abs. 2 | 29.10.2020 | 31.10.2020 | aufgehoben | G 2020-080 |
-| § 10 Abs. 2bis | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
 
-5
+6
 
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
+| § 10 Abs. 2 | 23.10.2020 | 24.10.2020 | eingefügt | G 2020-076 |
+| § 10 Abs. 2 | 29.10.2020 | 31.10.2020 | aufgehoben | G 2020-080 |
+| § 10 Abs. 2bis | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
 | § 10 Abs. 2bis | 19.01.2021 | 23.01.2021 | geändert | G 2021-009 |
 | § 10 Abs. 2bis | 25.02.2021 | 01.03.2021 | geändert | G 2021-012 |
 | § 10 Abs. 2bis | 30.03.2021 | 01.04.2021 | geändert | G 2021-019 |
@@ -212,7 +238,7 @@ beschliesst:
 | § 10 Abs. 2ter | 15.04.2021 | 01.05.2021 | eingefügt | G 2021-030 |
 | § 10 Abs. 2ter | 06.07.2021 | 10.07.2021 | geändert | G 2021-052 |
 
-6
+7
 
 Änderungstabelle - nach Beschlussdatum
 
@@ -282,7 +308,7 @@ beschliesst:
 | 28.05.2021 | 01.06.2021 | § 3 | aufgehoben | G 2021-038 |
 | 28.05.2021 | 01.06.2021 | § 3bis | aufgehoben | G 2021-038 |
 
-7
+8
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
@@ -294,3 +320,6 @@ beschliesst:
 | 06.07.2021 | 10.07.2021 | § 5 | aufgehoben | G 2021-052 |
 | 06.07.2021 | 10.07.2021 | § 10 Abs. 2bis | aufgehoben | G 2021-052 |
 | 06.07.2021 | 10.07.2021 | § 10 Abs. 2ter | geändert | G 2021-052 |
+| 02.09.2021 | 06.09.2021 | § 3abis | eingefügt | G 2021-059 |
+| 02.09.2021 | 06.09.2021 | § 3b | Titel geändert | G 2021-059 |
+| 02.09.2021 | 06.09.2021 | § 3c | eingefügt | G 2021-059 |
