@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Bereiche
 
@@ -38,6 +38,7 @@
 | [0.351.941.6](0.351.941.6%20Abkommen%20mit%20der%20Regierung%20der%20Besonderen%20Verwaltungsregion%20Hongkong%20der%20Volksrepublik%20China%E2%80%A6%20%281999%29.md) | Abkommen vom 15. März 1999 zwischen dem Schweizerischen Bundesrat und der Regierung der Besonderen Verwaltungsregion Hongkong der Volksrepublik China über Rechtshilfe in Strafsachen |  | 2002-10-16 | 2002-10-16 ([AS 2003 649](https://fedlex.data.admin.ch/eli/oc/2003/130)) |
 | [0.351.941.8](0.351.941.8%20Auslieferungsvertrag%20mit%20%C3%96sterreich-Ungarn%20%28mit%20Schlussprotokoll%29.md) | Auslieferungsvertrag vom 10. März 1896 zwischen der Schweiz und Österreich-Ungarn (mit Schlussprotokoll) |  | 1897-02-28 | 1995-06-12 ([AS 1970 340](https://fedlex.data.admin.ch/eli/oc/1970/340_344_344)) |
 | [0.351.942.3](0.351.942.3%20Briefwechsel%20mit%20Indien%20%C3%BCber%20die%20Rechtshilfe%20in%20Strafsachen%20%281989%29.md) | Briefwechsel vom 20. Februar 1989 zwischen der Schweiz und Indien über die Rechtshilfe in Strafsachen |  | 1989-02-20 | 1989-02-20 ([AS 1989 777](https://fedlex.data.admin.ch/eli/oc/1989/777_777_777)) |
+| [0.351.942.7](0.351.942.7%20Vertrag%20mit%20der%20Republik%20Indonesien%20%C3%BCber%20Rechtshilfe%20in%20Strafsachen%20%282019%29.md) | Vertrag vom 4. Februar 2019 zwischen der Schweizerischen Eidgenossenschaft und der Republik Indonesien über Rechtshilfe in Strafsachen |  | 2021-09-14 | 2021-09-14 ([AS 2021 489](https://fedlex.data.admin.ch/eli/oc/2021/489)) |
 | [0.351.945.41](0.351.945.41%20Vertrag%20mit%20Italien%20zur%20Erg%C3%A4nzung%20des%20Europ%C3%A4ischen%20%C3%9Cbereinkommens%20%C3%BCber%20die%20Rechtshilfe%E2%80%A6%20%281998%29.md) | Vertrag vom 10. September 1998 zwischen der Schweiz und Italien zur Ergänzung des Europäischen Übereinkommens über die Rechtshilfe in Strafsachen vom 20. April 1959 und zur Erleichterung seiner Anwendung |  | 2003-06-01 | 2003-06-01 ([AS 2001 1524](https://fedlex.data.admin.ch/eli/oc/2001/224)) |
 | [0.351.946.3](0.351.946.3%20Gegenrechtserkl%C3%A4rung%20mit%20Japan%20%C3%BCber%20die%20Rechtshilfe%20in%20Strafsachen%20%281937%29.md) | Gegenrechtserklärung vom 16. April/12. Mai 1937 zwischen der Schweiz und Japan über die Rechtshilfe in Strafsachen |  | 1937-05-12 | 1937-05-12 ([AS 53 639](https://fedlex.data.admin.ch/eli/oc/53/639_635_651)) |
 | [0.351.956.3](0.351.956.3%20Vertrag%20mit%20den%20Vereinigten%20Mexikanischen%20Staaten%20%C3%BCber%20Rechtshilfe%20in%20Strafsachen%20%282005%29.md) | Vertrag vom 11. November 2005 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Mexikanischen Staaten über Rechtshilfe in Strafsachen |  | 2008-09-15 | 2008-09-15 ([AS 2008 4103](https://fedlex.data.admin.ch/eli/oc/2008/575)) |
