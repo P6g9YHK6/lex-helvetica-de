@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [101.1](101.1%20Verfassung%20des%20Kantons%20Bern%20%28KV%29.md) | Verfassung des Kantons Bern | KV | 2006-06-01 | 2013-12-11 |
+| [101.1](101.1%20Verfassung%20des%20Kantons%20Bern%20%28KV%29.md) | Verfassung des Kantons Bern | KV | 2006-06-01 | 2021-09-26 ([BE 21-095](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4001/pdf_file)) |
