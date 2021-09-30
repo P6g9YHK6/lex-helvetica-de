@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,5 +14,4 @@
 | [822.0.3](822.0.3%20Gesetz%20%C3%BCber%20die%20Finanzierung%20der%20Spit%C3%A4ler%20und%20Geburtsh%C3%A4user%20%28SFiG%29.md) | Gesetz über die Finanzierung der Spitäler und Geburtshäuser | SFiG | 2012-01-01 | 2012-01-01 ([FR 2011_122](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3255/pdf_file)) |
 | [822.0.37](822.0.37%20Verordnung%20%C3%BCber%20die%20Referenztarife%20der%20Spit%C3%A4ler%20und%20Geburtsh%C3%A4user.md) | Verordnung über die Referenztarife der Spitäler und Geburtshäuser |  | 2012-01-01 | 2021-01-01 ([FR 2020_176](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6339/pdf_file)) |
 | [822.0.38](822.0.38%20Verordnung%20zur%20Festlegung%20einer%20provisorischen%20Pauschale%20f%C3%BCr%20die%20Nutzung%20der%20Infrastruktur%20bei%E2%80%A6.md) | Verordnung zur Festlegung einer provisorischen Pauschale für die Nutzung der Infrastruktur bei ambulanten Geburten in Geburtshäusern |  | 2012-01-01 | 2012-01-01 ([FR 2012_041](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3411/pdf_file)) |
-| [822.0.42](822.0.42%20Beschluss%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20der%20Assistenz%C3%A4rztinnen%20und%20-%C3%A4rzte%20der%20kantonalen%20Spit%C3%A4ler%E2%80%A6.md) | Beschluss über das Dienstverhältnis der Assistenzärztinnen und -ärzte der kantonalen Spitäler und Dienste |  | 2003-01-01 | 2007-01-01 |
 | [822.0.7](822.0.7%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20Interkantonale%20Spital%20der%20Broye%20%28HIB%29%20Waadt%20-%20Freiburg.md) | Interkantonale Vereinbarung über das Interkantonale Spital der Broye (HIB) Waadt - Freiburg |  | 1999-04-01 | 2014-01-01 ([FR 2013_093](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3803/pdf_file)) |
