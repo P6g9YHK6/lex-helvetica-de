@@ -9,6 +9,6 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [651.1](651.1%20Einf%C3%BChrungsgesetz%20zur%20eidgen%C3%B6ssischen%20Waldgesetzgebung.md) | Einführungsgesetz zur eidgenössischen Waldgesetzgebung |  | 2000-01-01 | 2016-04-01 ([SG 2015-063](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1559/pdf_file)) |
-| [651.11](651.11%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zur%20eidgen%C3%B6ssischen%20Waldgesetzgebung.md) | Verordnung zum Einführungsgesetz zur eidgenössischen Waldgesetzgebung |  | 2000-01-01 | 2020-06-01 ([SG 2020-032](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1980/pdf_file)) |
+| [651.11](651.11%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zur%20eidgen%C3%B6ssischen%20Waldgesetzgebung.md) | Verordnung zum Einführungsgesetz zur eidgenössischen Waldgesetzgebung |  | 2000-01-01 | 2021-10-01 ([SG 2021-066](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2129/pdf_file)) |
 | [651.3](651.3%20Vereinbarung%20%C3%BCber%20den%20Ausbau%20und%20Betrieb%20der%20Interkantonalen%20F%C3%B6rsterschule%20Maienfeld%20%28IFM%29.md) | Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld | IFM | 1993-01-01 | 1993-01-01 |
 | [651.7](651.7%20Reglement%20%C3%BCber%20die%20Bewirtschaftung%20der%20Staatswaldungen.md) | Reglement über die Bewirtschaftung der Staatswaldungen |  | 1955-12-24 | 1955-12-24 |
