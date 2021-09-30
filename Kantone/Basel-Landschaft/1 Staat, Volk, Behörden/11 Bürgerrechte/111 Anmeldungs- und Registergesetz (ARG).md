@@ -4,7 +4,7 @@ nr: "111"
 title: "Anmeldungs- und Registergesetz"
 short: "ARG"
 link: "https://bl.clex.ch/app/de/texts_of_law/111"
-version_date: "2016-07-01"
+version_date: "2021-10-01"
 type: "Gesetz"
 adopted: "2008-06-19"
 in_force_since: "1972-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (ARG)
 
-Vom 19.06.2008 (Stand 01.07.2016)
+Vom 19.06.2008 (Stand 01.10.2021)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -34,7 +34,8 @@ beschliesst:[^preamble-2]
 
 - a. den Vollzug des Bundesgesetzes vom 23. Juni 2006[^art_1-1] über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz, RHG) sowie der darauf beruhenden Bundeserlasse;
 - b. die An-, Um- und Abmeldungspflicht natürlicher Personen bei Niederlassung oder Aufenthalt in der Einwohnergemeinde;
-- c. die Führung eines kantonalen Personenregisters.
+- c. die Führung eines kantonalen Personenregisters;
+- d. die Führung eines kantonalen Gebäude- und Wohnungsregisters.
 
 [^art_1-1]: [SR 431.02](https://db.clex.ch/link/Bund/431.02/de)
 
@@ -220,6 +221,64 @@ beschliesst:[^preamble-2]
 
 <sup>3</sup> Die Abfrage von Daten des kantonalen Personenregisters ist unentgeltlich.
 
+## 3a Kantonales Gebäude- und Wohnungsregister
+
+### § 17a Register, Zweck <a id="art-17a"></a>
+
+<sup>1</sup> Der Kanton führt ein kantonales Gebäude- und Wohnungsregister («kGWR») gemäss den Bedingungen von Art. 6 Abs. 1 der Verordnung vom 9. Juni 2017[^art_17a-1] über das eidgenössische Gebäude- und Wohnungsregister (VGWR).
+
+<sup>2</sup> Im kGWR sind alle Gebäude und Wohnungen im Kantonsgebiet erfasst.
+
+<sup>3</sup> Es hat zum Zweck:
+
+- a. kantonalen Stellen, kantonalen öffentlich-rechtlichen Institutionen, Einwohnergemeinden und Dritten aktuelle Gebäude- und Wohnungsdaten bereitzustellen;
+- b. der zuständigen eidgenössischen Stelle die vom Bund verlangten Gebäude- und Wohnungsdaten zu liefern.
+
+[^art_17a-1]: [SR 431.841](https://db.clex.ch/link/Bund/431.841/de)
+
+### § 17b Inhalt <a id="art-17b"></a>
+
+<sup>1</sup> Das kGWR enthält die vom Bund verlangten Informationen mit den zugehörigen Merkmalen zu den Gebäuden und Wohnungen sowie zusätzlich kantonale Informationen mit den zugehörigen Merkmalen zu den Gebäuden und Wohnungen.
+
+<sup>2</sup> Der Regierungsrat legt in der Verordnung die kantonalen Informationen mit den zugehörigen Merkmalen zu den Gebäuden und Wohnungen fest.
+
+### § 17c Zuständige Stellen <a id="art-17c"></a>
+
+<sup>1</sup> Das Amt für Daten und Statistik ist für den Vollzug der Gesetzgebung über das kGWR zuständig.
+
+<sup>2</sup> Es wird vom Amt für Geoinformation unterstützt.
+
+<sup>3</sup> Der Leiter oder die Leiterin des Amts für Daten und Statistik regelt die betriebstechnisch bedingten Zugriffsrechte auf das kGWR.
+
+### § 17d Datenmeldungen an das kGWR <a id="art-17d"></a>
+
+<sup>1</sup> Kantonale Stellen, kantonale öffentlich-rechtliche Institutionen sowie Einwohnergemeinden, die Gebäude- und Wohnungsdaten gemäss diesem Gesetz erheben, melden diese elektronisch und unentgeltlich an das kGWR.
+
+<sup>2</sup> Der Regierungsrat legt in der Verordnung insbesondere fest:
+
+- a. die meldepflichtigen Institutionen gemäss Abs. 1;
+- b. die Periodizität der Datenmeldungen;
+- c. die Anforderungen an die elektronischen Datenmeldungen.
+
+### § 17e Datenmeldungen des kGWR <a id="art-17e"></a>
+
+<sup>1</sup> Der Kanton meldet der eidgenössischen Stelle die vom Bund verlangten Daten aus dem kGWR.
+
+### § 17f Datenabfragen aus dem kGWR <a id="art-17f"></a>
+
+<sup>1</sup> Die öffentlich zugängliche Datenabfrage ist gewährleistet und unentgeltlich.
+
+<sup>2</sup> Kantonale Stellen, kantonale öffentlich-rechtliche Institutionen, Einwohnergemeinden sowie Dritte, welchen die Erfüllung einer öffentlichen Aufgabe übertragen ist, können unentgeltlich aus dem kGWR Daten abfragen oder sich Daten systematisch melden lassen, sofern sie diese für die Erfüllung ihres gesetzlichen Auftrags benötigen.
+
+<sup>3</sup> Die Stellen und Dritten gemäss Art. 15 Abs. 1 der Verordnung über das eidgenössische Gebäude- und Wohnungsregister (VGWR)[^art_17f-1] sowie Dritte für Forschungs- und Planungszwecke können auf Gesuch hin Daten aus dem kGWR abfragen.
+
+<sup>4</sup> Der Regierungsrat legt in der Verordnung insbesondere fest:
+
+- a. die Details der Datenabfragen;
+- b. die Gebühren für Abfragen gemäss Abs. 3.
+
+[^art_17f-1]: [SR 431.841](https://db.clex.ch/link/Bund/431.841/de)
+
 ## 4 Schlussbestimmungen
 
 ### § 18 Strafbestimmung <a id="art-18"></a>
@@ -273,7 +332,7 @@ Fundstelle: GS 36.0752
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6829)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/16766)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -319,3 +378,13 @@ Fundstelle: GS 36.0752
 | 03.12.2015 | 01.07.2016 | § 15 Abs. 1 | geändert | GS 2016.005 |
 | 03.12.2015 | 01.07.2016 | § 15 Abs. 2 | eingefügt | GS 2016.005 |
 | 03.12.2015 | 01.07.2016 | Anhang 1 | Name und Inhalt geändert | GS 2016.005 |
+| 20.05.2021 | 01.10.2021 | § 1 Abs. 1, Bst. c. | geändert | GS 2021.069 |
+| 20.05.2021 | 01.10.2021 | § 1 Abs. 1, Bst. d. | eingefügt | GS 2021.069 |
+| 20.05.2021 | 01.10.2021 | Titel 3a | eingefügt | GS 2021.069 |
+| 20.05.2021 | 01.10.2021 | § 17a | eingefügt | GS 2021.069 |
+| 20.05.2021 | 01.10.2021 | § 17b | eingefügt | GS 2021.069 |
+| 20.05.2021 | 01.10.2021 | § 17c | eingefügt | GS 2021.069 |
+| 20.05.2021 | 01.10.2021 | § 17d | eingefügt | GS 2021.069 |
+| 20.05.2021 | 01.10.2021 | § 17e | eingefügt | GS 2021.069 |
+| 20.05.2021 | 01.10.2021 | § 17f | eingefügt | GS 2021.069 |
+| 20.05.2021 | 01.10.2021 | Anhang 1 | Inhalt geändert | GS 2021.069 |
