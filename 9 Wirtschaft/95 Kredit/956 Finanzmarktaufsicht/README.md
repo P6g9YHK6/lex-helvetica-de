@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -13,5 +13,6 @@
 | [956.121](956.121%20Verordnung%20der%20FINMA%20%C3%BCber%20ihr%20Personal%20%28FINMA-Personalverordnung%29.md) | Verordnung der FINMA vom 11. August 2008 über ihr Personal (FINMA-Personalverordnung) |  | 2009-01-01 | 2015-07-01 ([AS 2015 2035](https://fedlex.data.admin.ch/eli/oc/2015/376)) |
 | [956.122](956.122%20Verordnung%20%C3%BCber%20die%20Erhebung%20von%20Geb%C3%BChren%20und%20Abgaben%20durch%20die%20Eidgen%C3%B6ssische%20Finanzmarktaufsicht%E2%80%A6.md) | Verordnung vom 15. Oktober 2008 über die Erhebung von Gebühren und Abgaben durch die Eidgenössische Finanzmarktaufsicht (FINMA-Gebühren- und Abgabenverordnung, FINMA-GebV) | FINMA-GebV | 2009-01-01 | 2021-08-01 ([AS 2021 400](https://fedlex.data.admin.ch/eli/oc/2021/400)) |
 | [956.124](956.124%20Verordnung%20der%20Eidgen%C3%B6ssischen%20Finanzmarktaufsicht%20%C3%BCber%20die%20Datenbearbeitung%20%28Datenverordnung-FINMA%29.md) | Verordnung der Eidgenössischen Finanzmarktaufsicht vom 8. September 2011 über die Datenbearbeitung (Datenverordnung-FINMA) |  | 2011-10-01 | 2019-12-01 ([AS 2019 3511](https://fedlex.data.admin.ch/eli/oc/2019/640)) |
+| [956.126](956.126%20Verordnung%20der%20FINMA%20%C3%BCber%20den%20Schutz%20von%20Personendaten%20ihres%20Personals%20%28Personaldatenverordnung%20FINMA%29.md) | Verordnung der FINMA vom 25. August 2021 über den Schutz von Personendaten ihres Personals (Personaldatenverordnung FINMA) |  | 2021-10-01 | 2021-10-01 ([AS 2021 552](https://fedlex.data.admin.ch/eli/oc/2021/552)) |
 | [956.134](956.134%20Verordnung%20%C3%BCber%20die%20Aufsichtsorganisationen%E2%80%A6%20%28Aufsichtsorganisationenverordnung%2C%20AOV%29.md) | Verordnung vom 6. November 2019 über die Aufsichtsorganisationen in der Finanzmarktaufsicht (Aufsichtsorganisationenverordnung, AOV) | AOV | 2020-01-01 | 2020-01-01 ([AS 2019 4715](https://fedlex.data.admin.ch/eli/oc/2019/765)) |
 | [956.161](956.161%20Finanzmarktpr%C3%BCfverordnung%20%28FINMA-PV%29.md) | Finanzmarktprüfverordnung vom 5. November 2014 (FINMA-PV) | FINMA-PV | 2015-01-01 | 2015-01-01 ([AS 2014 4295](https://fedlex.data.admin.ch/eli/oc/2014/708)) |
