@@ -4,7 +4,7 @@ nr: "161"
 title: "Gesetz über die politischen Rechte"
 short: "GPR"
 link: "https://www.lexfind.ch/fe/de/tol/22647"
-version_date: "2021-07-01"
+version_date: "2021-10-01"
 type: "Gesetz"
 in_force_since: "2005-04-01"
 source_format: "pdf"
@@ -1281,9 +1281,9 @@ b. ihre Listen zusammen mindestens 3% aller Parteistimmen im ganzen Kanton erhal
 
 #### c. Oberzuteilung auf die Listengruppen
 
-##### § 103.<sup>15</sup> <a id="art-103"></a>
+##### § 103. <a id="art-103"></a>
 
-<sup>1</sup> Die Parteistimmenzahl einer Liste wird durch die Zahl der im betreffenden Wahlkreis zu vergebenden Sitze geteilt und zur nächstgelegenen ganzen Zahl gerundet. Das Ergebnis heisst Wählerzahl der Liste.
+<sup>1</sup> Die Parteistimmenzahl einer Liste wird durch die Zahl der im betreffenden Wahlkreis zu vergebenden Sitze geteilt. Das ungerundete Ergebnis heisst Wählerzahl der Liste.<sup>48</sup>
 
 <sup>2</sup> In jeder Listengruppe werden die Wählerzahlen der Listen zusammengezählt. Die Summe wird durch den Kantons-Wahlschlüssel geteilt und zur nächstgelegenen ganzen Zahl gerundet. Das Ergebnis bezeichnet die Zahl der Sitze der betreffenden Listengruppe.
 
@@ -2149,3 +2149,5 @@ Im Zeitpunkt des Inkrafttretens der Änderung vom 30. November 2020 gewählte Mi
 <sup>46</sup> Fassung gemäss G vom 30. November 2020 (OS 76, 191; ABl 2018-06-29). In Kraft seit 1. Juli 2021.
 
 <sup>47</sup> Fassung gemäss G vom 30. November 2020 (OS 76, 193; ABl 2018-07-13). In Kraft seit 1. Juli 2021.
+
+<sup>48</sup> Fassung gemäss G vom 22. März 2021 (OS 76, 281; ABl 2020-02-21). In Kraft seit 1. Oktober 2021.
