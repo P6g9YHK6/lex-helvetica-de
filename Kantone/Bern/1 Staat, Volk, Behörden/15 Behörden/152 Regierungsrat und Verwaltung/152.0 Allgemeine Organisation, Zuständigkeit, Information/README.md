@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [152.05](152.05%20Gesetz%20%C3%BCber%20die%20zentralen%20Personendatensammlungen%20%28Personendatensammlungsgesetz%2C%20PDSG%29.md) | Gesetz über die zentralen Personendatensammlungen | Personendatensammlungsgesetz, PDSG | 2007-07-01 | 2021-03-01 ([BE 21-005](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3811/pdf_file)) |
 | [152.051](152.051%20Verordnung%20%C3%BCber%20die%20Gemeinderegistersysteme-Plattform%20%28GERES%20V%29.md) | Verordnung über die Gemeinderegistersysteme-Plattform | GERES V | 2008-06-01 | 2021-03-01 ([BE 21-006](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3813/pdf_file)) |
 | [152.052](152.052%20Verordnung%20%C3%BCber%20die%20Zentrale%20Personenverwaltung%20%28ZPV%20V%29.md) | Verordnung über die Zentrale Personenverwaltung | ZPV V | 2021-03-01 | 2021-03-01 ([BE 21-007](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3815/pdf_file)) |
+| [152.053.1](152.053.1%20Direktionsverordnung%20%C3%BCber%20die%20Berechtigungen%20der%20Finanzdirektion%20f%C3%BCr%20die%20zentralen%E2%80%A6%20%28PDS%20DV%20FIN%29.md) | Direktionsverordnung über die Berechtigungen der Finanzdirektion für die zentralen Personendatensammlungen | PDS DV FIN | 2021-10-01 | 2021-10-01 ([BE 21-065](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3937/pdf_file)) |
 | [152.061](152.061%20Verordnung%20%C3%BCber%20den%20Repr%C3%A4sentationskredit%20des%20Regierungsrates.md) | Verordnung über den Repräsentationskredit des Regierungsrates |  | 1998-01-01 | 2021-01-01 ([BE 20-133](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3777/pdf_file)) |
 | [152.072](152.072%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Gleichstellung%20von%20Frau%20und%20Mann%20%28EG%20GlG%29.md) | Einführungsgesetz zum Bundesgesetz über die Gleichstellung von Frau und Mann | EG GlG | 2005-07-01 | 2013-06-01 |
 | [152.081](152.081%20Versuchsverordnung%20zur%20Datenbewirtschaftung%20im%20ERP-Projekt%20Etappe%201%20%28ERP%20Daten%20VV%29.md) | Versuchsverordnung zur Datenbewirtschaftung im ERP-Projekt Etappe 1 | ERP Daten VV | 2020-08-01 | 2021-08-01 |
