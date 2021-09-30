@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 60](https://img.shields.io/badge/Erlasse-60-A3261F)
+![Erlasse: 61](https://img.shields.io/badge/Erlasse-61-A3261F)
 
 ## Erlasse
 
@@ -65,6 +65,7 @@
 | [0.632.317.581.1](0.632.317.581.1%20Vereinbarung%20in%20Form%20eines%20Briefwechsels%20mit%20der%20Tunesischen%20Republik%20%C3%BCber%20den%20Handel%E2%80%A6%20%282004%29.md) | Vereinbarung in Form eines Briefwechsels vom 17. Dezember 2004 zwischen der Schweizerischen Eidgenossenschaft und der Tunesischen Republik über den Handel mit Agrarprodukten (mit Anhängen) |  | 2005-06-01 | 2005-06-01 ([AS 2005 5387](https://fedlex.data.admin.ch/eli/oc/2005/737)) |
 | [0.632.317.631](0.632.317.631%20Abkommen%20zwischen%20den%20EFTA-L%C3%A4ndern%20und%20der%20T%C3%BCrkei%20%28mit%20Verst%C3%A4ndigungsprotokoll%2C%20Prot.%E2%80%A6%20%281991%29.md) | Abkommen vom 10. Dezember 1991 zwischen den EFTA-Ländern und der Türkei (mit Verständigungsprotokoll, Prot. und Anhängen) |  | 1992-04-01 | 2019-12-01 ([AS 1993 154](https://fedlex.data.admin.ch/eli/oc/1993/154_154_154)) |
 | [0.632.317.631](0.632.317.631%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20der%20T%C3%BCrkei%20%282018%29.md) | Freihandelsabkommen vom 25. Juni 2018 zwischen den EFTA-Staaten und der Türkei |  | 2021-10-01 | 2021-10-01 ([AS 2021 558](https://fedlex.data.admin.ch/eli/oc/2021/558)) |
+| [0.632.317.631.1](0.632.317.631.1%20Landwirtschaftsabkommen%20mit%20der%20T%C3%BCrkei%20%282018%29.md) | Landwirtschaftsabkommen vom 25. Juni 2018 zwischen der Schweiz und der Türkei |  | 2021-10-01 | 2021-10-01 ([AS 2021 558](https://fedlex.data.admin.ch/eli/oc/2021/558)) |
 | [0.632.317.631.1](0.632.317.631.1%20Vereinbarung%20in%20Form%20eines%20Briefwechsels%20mit%20der%20T%C3%BCrkei%20%C3%BCber%20Abmachungen%20im%20Agrarbereich%20%281991%29.md) | Vereinbarung in Form eines Briefwechsels vom 10. Dezember 1991 zwischen der Schweiz und der Türkei über Abmachungen im Agrarbereich (mit Anhängen) |  | 1992-04-01 | 2020-02-28 ([AS 1993 154](https://fedlex.data.admin.ch/eli/oc/1993/154_154_154)) |
 | [0.632.317.671](0.632.317.671%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20der%20Ukraine%20tsordnung%29%20%282010%29.md) | Freihandelsabkommen vom 24. Juni 2010 zwischen den EFTA-Staaten und der Ukraine (mit Anhängen und Geschäftsordnung) |  | 2012-06-01 | 2013-05-29 ([AS 2012 3007](https://fedlex.data.admin.ch/eli/oc/2012/353)) |
 | [0.632.317.671.1](0.632.317.671.1%20Landwirtschaftsabkommen%20mit%20der%20Ukraine%20%282010%29.md) | Landwirtschaftsabkommen vom 24. Juni 2010 zwischen der Schweizerischen Eidgenossenschaft und der Ukraine (mit Anhängen) |  | 2012-06-01 | 2012-06-01 ([AS 2012 3007](https://fedlex.data.admin.ch/eli/oc/2012/353)) |
