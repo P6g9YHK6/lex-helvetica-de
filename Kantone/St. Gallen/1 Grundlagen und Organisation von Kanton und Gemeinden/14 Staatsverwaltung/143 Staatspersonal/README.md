@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [143.1](143.1%20Personalgesetz%20%28PersG%29.md) | Personalgesetz | PersG | 2012-01-01 | 2019-01-01 ([SG 2019-003](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1838/pdf_file)) |
-| [143.11](143.11%20Personalverordnung%20%28PersV%29.md) | Personalverordnung | PersV | 2013-01-01 | 2021-08-01 ([SG 2021-064](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2123/pdf_file)) |
+| [143.11](143.11%20Personalverordnung%20%28PersV%29.md) | Personalverordnung | PersV | 2013-01-01 | 2021-10-01 ([SG 2021-066](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2129/pdf_file)) |
 | [143.21](143.21%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Besoldungsverordnung%20f%C3%BCr%20Magistratspersonen.md) | Kantonsratsbeschluss über die Genehmigung der Besoldungsverordnung für Magistratspersonen |  | 1989-01-01 | 2014-01-01 ([SG 2014-001](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1420/pdf_file)) |
 | [143.210](143.210%20Besoldungsverordnung%20f%C3%BCr%20Magistratspersonen%20%28BesVMP%29.md) | Besoldungsverordnung für Magistratspersonen | BesVMP | 2014-01-01 | 2014-01-01 ([SG 2014-002](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1421/pdf_file)) |
 | [143.211](143.211%20Verordnung%20%C3%BCber%20die%20Lohnfortzahlung%20f%C3%BCr%20Magistratspersonen%20%28LFVMP%29.md) | Verordnung über die Lohnfortzahlung für Magistratspersonen | LFVMP | 2014-01-01 | 2014-01-01 ([SG 2015-004](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/1497/pdf_file)) |
