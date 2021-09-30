@@ -4,7 +4,7 @@ nr: "835a"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 short: "VCov19"
 link: "https://www.lexfind.ch/fe/de/tol/33004"
-version_date: "2021-09-06"
+version_date: "2021-10-01"
 type: "Verordnung"
 in_force_since: "2020-10-17"
 source_format: "pdf"
@@ -12,7 +12,7 @@ source_format: "pdf"
 
 # Nr. 835a Verordnung über Massnahmen zur Bekämpfung der Covid-19- Epidemie (VCov19)
 
-## vom 13. Oktober 2020 (Stand 6. September 2021)
+## vom 13. Oktober 2020 (Stand 1. Oktober 2021)
 
 ## Der Regierungsrat des Kantons Luzern, gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 20121, Artikel 23 Absatz 1 der Covid-19-Verordnung besondere Lage vom 23. Juni 20212 und § 54 Absatz 1 des Gesundheitsgesetzes vom 13. September 20053, auf Antrag des Gesundheits- und Sozialdepartementes, * beschliesst:
 
@@ -111,10 +111,6 @@ source_format: "pdf"
 ### 1 Die Verordnung tritt am 17. Oktober 2020 in Kraft. *
 
 ### 2 … *
-
-2bis … *
-
-## 2ter Der § 3b gilt bis 1. Oktober 2021. *
 
 ## Nr. 835a 5
 
@@ -321,6 +317,7 @@ source_format: "pdf"
 | § 10 Abs. 2bis | 06.07.2021 | 10.07.2021 | aufgehoben | G 2021-052 |
 | § 10 Abs. 2ter | 15.04.2021 | 01.05.2021 | eingefügt | G 2021-030 |
 | § 10 Abs. 2ter | 06.07.2021 | 10.07.2021 | geändert | G 2021-052 |
+| § 10 Abs. 2ter | 28.09.2021 | 01.10.2021 | aufgehoben | G 2021-063 |
 
 ## Nr. 835a 7
 
@@ -407,3 +404,4 @@ source_format: "pdf"
 | 02.09.2021 | 06.09.2021 | § 3abis | eingefügt | G 2021-059 |
 | 02.09.2021 | 06.09.2021 | § 3b | Titel geändert | G 2021-059 |
 | 02.09.2021 | 06.09.2021 | § 3c | eingefügt | G 2021-059 |
+| 28.09.2021 | 01.10.2021 | § 10 Abs. 2ter | aufgehoben | G 2021-063 |
