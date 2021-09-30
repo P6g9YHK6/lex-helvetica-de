@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [170.050](170.050%20Gesetz%20%C3%BCber%20die%20Staatshaftung%20%28SHG%29.md) | Gesetz über die Staatshaftung | SHG | 2005-05-01 | 2017-01-01 ([GR 2016-001](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3151/pdf_file)) |
-| [170.100](170.100%20Gesetz%20%C3%BCber%20den%20Grossen%20Rat%20%28Grossratsgesetz%3B%20GRG%29.md) | Gesetz über den Grossen Rat (Grossratsgesetz; GRG) | Grossratsgesetz; GRG | 2006-06-01 | 2021-04-01 ([GR 2021-013](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36833/pdf_file)) |
+| [170.100](170.100%20Gesetz%20%C3%BCber%20den%20Grossen%20Rat%20%28Grossratsgesetz%3B%20GRG%29.md) | Gesetz über den Grossen Rat (Grossratsgesetz; GRG) | Grossratsgesetz; GRG | 2006-06-01 | 2021-10-01 ([GR 2021-032](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36893/pdf_file)) |
 | [170.140](170.140%20Gesch%C3%A4ftsordnung%20des%20Grossen%20Rates%20%28GGO%29.md) | Geschäftsordnung des Grossen Rates | GGO | 2006-06-01 | 2019-08-01 ([GR 2019-020](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3577/pdf_file)) |
 | [170.300](170.300%20Regierungs-%20und%20Verwaltungsorganisationsgesetz%20%28RVOG%29.md) | Regierungs- und Verwaltungsorganisationsgesetz | RVOG | 2007-01-01 | 2017-01-01 ([GR 2016-001](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3151/pdf_file)) |
 | [170.310](170.310%20Regierungs-%20und%20Verwaltungsorganisationsverordnung%20%28RVOV%29.md) | Regierungs- und Verwaltungsorganisationsverordnung | RVOV | 2007-01-01 | 2020-04-01 ([GR 2020-001](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/27602/pdf_file)) |
