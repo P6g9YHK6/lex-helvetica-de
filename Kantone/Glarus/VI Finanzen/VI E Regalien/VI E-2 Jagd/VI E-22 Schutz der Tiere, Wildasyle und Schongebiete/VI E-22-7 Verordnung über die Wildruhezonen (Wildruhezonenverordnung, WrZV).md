@@ -4,7 +4,7 @@ nr: "VI E/22/7"
 title: "Verordnung über die Wildruhezonen"
 short: "Wildruhezonenverordnung, WrZV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.22.7"
-version_date: "2017-07-01"
+version_date: "2021-10-01"
 type: "Verordnung"
 adopted: "2016-10-25"
 in_force_since: "2017-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Wildruhezonenverordnung, WrZV)
 
-Vom 25.10.2016 (Stand 01.07.2017)
+Vom 25.10.2016 (Stand 01.10.2021)
 
 Der Regierungsrat,
 
@@ -45,6 +45,10 @@ erlässt:
 
 <sup>2</sup> Die Pläne sind integrierender Bestandteil dieser Verordnung.
 
+### Art. 3a Geringfügige Anpassungen der Wildruhezonen <a id="art-3a"></a>
+
+<sup>1</sup> Geringfügige Anpassungen der Wildruhezonengrenze oder erlaubter Wege und Routen infolge strassen- und wegebaulicher Massnahmen, erhöhter kartografischer Genauigkeit oder aufgrund routenspezifischen sicherheitstechnischer Überlegungen können durch die Abteilung Jagd und Fischerei vorgenommen werden.
+
 ## 2. Schutzbestimmungen
 
 ### Art. 4 Ruhezeiten <a id="art-4"></a>
@@ -68,6 +72,8 @@ erlässt:
 <sup>3</sup> In den eidgenössischen Jagdbanngebieten sind Skifahren, Snowboarden, Skiwandern, Langlauf, Schneeschuhlaufen, Schlitteln und Ähnliches ausserhalb von markierten Pisten, Routen und Loipen verboten.
 
 <sup>4</sup> Abweichende zeitliche Begehungseinschränkungen aufgrund besonderer Umstände sind in den Plänen und im Gelände speziell markiert.
+
+<sup>5</sup> Wege und Routen, welche Grenzen von Wildruhezonen sind, dürfen vorbehältlich von Absatz 3 jederzeit begangen werden.
 
 ### Art. 6 Weitere Einschränkungen <a id="art-6"></a>
 
@@ -124,10 +130,13 @@ SBE 2016 31/SBE 2017 09
 
 ## Anhänge
 
-- [Anhang 1: Wildruhezonenpläne VI E/22/7](https://gesetze.gl.ch/api/annex_document_dictionaries/146)
+- [Anhang 1: Wildruhezonenpläne VI E/22/7](https://gesetze.gl.ch/api/annex_document_dictionaries/277)
 
 ## Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 25.10.2016 | 01.07.2017 | Erlass | Erstfassung | SBE 2016 31/SBE 2017 09 |
+| 27.04.2021 | 01.10.2021 | Art. 3a | eingefügt | SBE 2021 12 |
+| 27.04.2021 | 01.10.2021 | Art. 5 Abs. 5 | eingefügt | SBE 2021 12 |
+| 27.04.2021 | 01.10.2021 | Anhang 1 | Inhalt geändert | SBE 2021 12 |
