@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [415.012](415.012%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Studieng%C3%A4nge%20an%20der%20Eidgen%C3%B6ssischen%20Hochschule%E2%80%A6%20%28EHSM-Verordnung%2C%20EHSM-V%29.md) | Verordnung des VBS vom 12. August 2021 über die Studiengänge an der Eidgenössischen Hochschule für Sport Magglingen (EHSM-Verordnung, EHSM-V) | EHSM-V | 2021-10-01 | 2021-10-01 ([AS 2021 499](https://fedlex.data.admin.ch/eli/oc/2021/499)) |
 | [415.013](415.013%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Bundesamts%20f%C3%BCr%20Sport%20%28GebV-BASPO%29.md) | Verordnung vom 15. November 2017 über die Gebühren des Bundesamts für Sport (GebV-BASPO) | GebV-BASPO | 2018-01-01 | 2021-10-01 ([AS 2021 498](https://fedlex.data.admin.ch/eli/oc/2021/498)) |
 | [415.014](415.014%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Gew%C3%A4hrung%20von%20Beitr%C3%A4gen%20an%20Projekte%20der%20sportwissenschaftlichen%E2%80%A6.md) | Verordnung des VBS vom 2. Dezember 2013 über die Gewährung von Beiträgen an Projekte der sportwissenschaftlichen Forschung |  | 2014-01-01 | 2015-08-01 ([AS 2015 2253](https://fedlex.data.admin.ch/eli/oc/2015/419)) |
+| [415.015](415.015%20Organisationsreglement%20der%20Eidgen%C3%B6ssischen%20Hochschule%20f%C3%BCr%20Sport%20Magglingen.md) | Organisationsreglement vom 12. August 2021 der Eidgenössischen Hochschule für Sport Magglingen |  | 2021-10-01 | 2021-10-01 ([AS 2021 500](https://fedlex.data.admin.ch/eli/oc/2021/500)) |
 | [415.021](415.021%20Verordnung%20%C3%BCber%20Begleitmassnahmen%20im%20Sportbereich%20zur%20Abfederung%20der%20Folgen%E2%80%A6%20%28COVID-19-Verordnung%20Sport%29.md) | Verordnung vom 20. März 2020 über Begleitmassnahmen im Sportbereich zur Abfederung der Folgen von Massnahmen des Bundes zur Bekämpfung des Coronavirus (COVID-19-Verordnung Sport) |  | 2020-03-21 | 2020-06-01 ([AS 2020 1561](https://fedlex.data.admin.ch/eli/oc/2020/311)) |
 | [415.022](415.022%20Verordnung%20%C3%BCber%20die%20Gew%C3%A4hrung%20von%20A-Fonds-perdu-Beitr%C3%A4gen%E2%80%A6%20%28Covid-19-Verordnung%20Mannschaftssport%29.md) | Verordnung vom 18. Dezember 2020 über die Gewährung von A-Fonds-perdu-Beiträgen und Darlehen an Klubs des professionellen und semiprofessionellen Mannschaftssports zur Abfederung der Folgen der Covid-19-Epidemie (Covid-19-Verordnung Mannschaftssport) |  | 2020-12-19 | 2021-01-01 ([AS 2021 181](https://fedlex.data.admin.ch/eli/oc/2021/181)) |
 | [415.1](415.1%20Bundesgesetz%20%C3%BCber%20die%20Informationssysteme%20des%20Bundes%20im%20Bereich%20Sport%20%28IBSG%29.md) | Bundesgesetz vom 19. Juni 2015 über die Informationssysteme des Bundes im Bereich Sport (IBSG) | IBSG | 2016-11-01 | 2016-11-01 ([AS 2016 3541](https://fedlex.data.admin.ch/eli/oc/2016/596)) |
