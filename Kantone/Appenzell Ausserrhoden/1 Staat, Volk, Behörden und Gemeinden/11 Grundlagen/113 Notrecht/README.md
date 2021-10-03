@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [113.2](113.2%20Verordnung%20%C3%BCber%20die%20Erleichterung%20von%20Zirkularbeschl%C3%BCssen%20der%20Gerichte%20w%C3%A4hrend%20Covid-19-Massnahmen.md) | Verordnung über die Erleichterung von Zirkularbeschlüssen der Gerichte während Covid-19-Massnahmen |  | 2020-03-17 | 2021-03-17 |
 | [113.3](113.3%20Verordnung%20%C3%BCber%20COVID-19-Massnahmen%20-%20Tourismus.md) | Verordnung über COVID-19-Massnahmen: Tourismus |  | 2020-06-09 | 2020-06-09 |
+| [113.5](113.5%20Covid-19-Verordnung%20%C3%BCber%20Kontrollbefugnisse%20und%20Ordnungsbussen%20des%20Arbeitsinspektorats.md) | Covid-19-Verordnung über Kontrollbefugnisse und Ordnungsbussen des Arbeitsinspektorats |  | 2021-10-04 | 2021-10-04 |
