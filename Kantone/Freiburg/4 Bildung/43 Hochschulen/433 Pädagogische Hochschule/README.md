@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [433.1](433.1%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20Freiburg%20%28PHFG%29.md) | Gesetz über die Pädagogische Hochschule Freiburg | PHFG | 2008-01-01 | 2016-01-01 |
-| [433.11](433.11%20Reglement%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20Freiburg%20%28PHFR%29.md) | Reglement über die Pädagogische Hochschule Freiburg | PHFR | 2020-01-01 | 2020-01-01 |
+| [433.11](433.11%20Reglement%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20Freiburg%20%28PHFR%29.md) | Reglement über die Pädagogische Hochschule Freiburg | PHFR | 2020-01-01 | 2021-10-12 |
 | [433.12](433.12%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20und%20Beitr%C3%A4ge%20von%20Studierenden%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Freiburg.md) | Verordnung über die Gebühren und Beiträge von Studierenden an der Pädagogischen Hochschule Freiburg |  | 2014-01-01 | 2020-01-01 |
 | [433.14](433.14%20Verordnung%20%C3%BCber%20die%20Zulassungsbeschr%C3%A4nkung%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Freiburg%E2%80%A6.md) | Verordnung über die Zulassungsbeschränkung an der Pädagogischen Hochschule Freiburg für das Studienjahr 2020/21 |  | 2015-01-01 | 2020-06-29 |
 | [433.15](433.15%20Personalreglement%20der%20P%C3%A4dagogischen%20Hochschule%20Freiburg%20%28PHFPR%29.md) | Personalreglement der Pädagogischen Hochschule Freiburg | PHFPR | 2020-01-01 | 2020-01-01 |
