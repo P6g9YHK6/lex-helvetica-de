@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [152.100](152.100%20Gesetz%20%C3%BCber%20die%20Gesch%C3%A4ftsordnung%20des%20Grossen%20Rates%20%28GO%29.md) | Gesetz über die Geschäftsordnung des Grossen Rates | GO | 2005-07-01 | 2021-07-29 ([BS RS-BS40-0000000353](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1158/pdf_file)) |
+| [152.100](152.100%20Gesetz%20%C3%BCber%20die%20Gesch%C3%A4ftsordnung%20des%20Grossen%20Rates%20%28GO%29.md) | Gesetz über die Geschäftsordnung des Grossen Rates | GO | 2005-07-01 | 2021-10-24 ([BS RS-BS10-0000000053](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1225/pdf_file)) |
 | [152.110](152.110%20Ausf%C3%BChrungsbestimmungen%20zum%20Gesetz%20%C3%BCber%20die%20Gesch%C3%A4ftsordnung%20des%20Grossen%20Rates%20%28AB%29.md) | Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rates | AB | 2005-05-01 | 2016-07-03 ([BS 2016-058](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/210/pdf_file)) |
 | [152.400](152.400%20Reglement%20%C3%BCber%20Organisation%20und%20Aufgaben%20des%20Parlamentsdienstes.md) | Reglement über Organisation und Aufgaben des Parlamentsdienstes |  | 2004-07-01 | 2004-07-01 |
 | [152.500](152.500%20Reglement%20betreffend%20Akkreditierung%20der%20Medienschaffenden%20und%20Zutritt%20zum%20Grossen%20Rat.md) | Reglement betreffend Akkreditierung der Medienschaffenden und Zutritt zum Grossen Rat |  | 1993-04-29 | 2021-09-01 ([BS RS-BS90-0000000102](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1172/pdf_file)) |
