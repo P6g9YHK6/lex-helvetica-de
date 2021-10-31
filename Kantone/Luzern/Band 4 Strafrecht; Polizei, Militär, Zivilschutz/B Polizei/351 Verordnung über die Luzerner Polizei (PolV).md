@@ -4,7 +4,7 @@ nr: "351"
 title: "Verordnung über die Luzerner Polizei"
 short: "PolV"
 link: "https://srl.lu.ch/app/de/texts_of_law/351"
-version_date: "2021-01-01"
+version_date: "2021-11-01"
 type: "Verordnung"
 adopted: "2004-04-06"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PolV)
 
-vom 06.04.2004 (Stand 01.01.2021)
+vom 06.04.2004 (Stand 01.11.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -96,7 +96,7 @@ beschliesst:
 <sup>1</sup> Für die polizeiliche Grundausbildung an der Interkantonalen Polizeischule Hitzkirch kann angemeldet werden, wer
 
 - a. das Schweizer Bürgerrecht besitzt,
-- b. zwischen 22 und 35 Jahre alt ist,
+- b. mindestens 21 Jahre alt ist,
 - c. eine abgeschlossene Berufslehre oder eine gleichwertige Ausbildung vorweisen kann,
 - d. nach Möglichkeit militärdiensttauglich ist und
 - e. die erforderlichen charakterlichen, geistigen und körperlichen Voraussetzungen mitbringt.
@@ -322,3 +322,4 @@ G 2004 293
 | 10.11.2020 | 01.01.2021 | § 9 Abs. 1, b., 3. | geändert | G 2020-085 |
 | 09.12.2020 | 01.01.2021 | § 9 Abs. 1, e., 3. | geändert | G 2020-099 |
 | 09.12.2020 | 01.01.2021 | § 9 Abs. 1, g., 1. | geändert | G 2020-099 |
+| 28.09.2021 | 01.11.2021 | § 5 Abs. 1, b. | geändert | G 2021-067 |
