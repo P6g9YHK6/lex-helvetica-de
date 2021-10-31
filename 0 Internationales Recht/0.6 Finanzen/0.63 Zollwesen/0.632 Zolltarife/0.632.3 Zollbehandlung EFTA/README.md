@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 60](https://img.shields.io/badge/Erlasse-60-A3261F)
+![Erlasse: 61](https://img.shields.io/badge/Erlasse-61-A3261F)
 
 ## Erlasse
 
@@ -34,6 +34,7 @@
 | [0.632.314.161.1](0.632.314.161.1%20Landwirtschaftsabkommen%20mit%20Hongkong%2C%20China%20%282011%29.md) | Landwirtschaftsabkommen vom 21. Juni 2011 zwischen der Schweizerischen Eidgenossenschaft und Hongkong, China (mit Anhängen) |  | 2012-10-01 | 2012-10-01 ([AS 2012 5189](https://fedlex.data.admin.ch/eli/oc/2012/596)) |
 | [0.632.314.161.2](0.632.314.161.2%20Abkommen%20%C3%BCber%20Arbeitsstandards%20zwischen%20den%20EFTA-Staaten%20und%20Hongkong%2C%20China%20%282011%29.md) | Abkommen vom 21. Juni 2011 über Arbeitsstandards zwischen den EFTA-Staaten und Hongkong, China |  | 2012-10-01 | 2012-10-01 ([AS 2012 5189](https://fedlex.data.admin.ch/eli/oc/2012/596)) |
 | [0.632.314.271](0.632.314.271%20Umfassendes%20Wirtschaftspartnerschaftsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20Indonesien%20%282018%29.md) | Umfassendes Wirtschaftspartnerschaftsabkommen vom 16. Dezember 2018 zwischen den EFTA-Staaten und Indonesien |  | 2021-11-01 | 2021-11-01 ([AS 2021 714](https://fedlex.data.admin.ch/eli/oc/2021/714)) |
+| [0.632.314.271.3](0.632.314.271.3%20Memorandum%20of%20Understanding%20zur%20wirtschaftlichen%20Zusammenarbeit%20und%20zum%20Kapazit%C3%A4tsaufbau%E2%80%A6%20%282018%29.md) | Memorandum of Understanding vom 16. Dezember 2018 zur wirtschaftlichen Zusammenarbeit und zum Kapazitätsaufbau zwischen den EFTA-Staaten und Indonesien |  | 2021-11-01 | 2021-11-01 ([AS 2021 714](https://fedlex.data.admin.ch/eli/oc/2021/714)) |
 | [0.632.314.451](0.632.314.451%20Beitritt%20Islands%20zum%20%C3%9Cbereinkommen%20zur%20Errichtung%20der%20Europ%C3%A4ischen%20Freihandels-Assoziation%20%281969%29.md) | Beitritt Islands vom 4. Dezember 1969 zum Übereinkommen zur Errichtung der Europäischen Freihandels-Assoziation |  | 1970-03-01 | 1970-03-01 ([AS 1970 243](https://fedlex.data.admin.ch/eli/oc/1970/243_247_251)) |
 | [0.632.314.452](0.632.314.452%20Abkommen%20mit%20Island%20%C3%BCber%20den%20Handel%20mit%20Agrarerzeugnissen%2C%20Fischen%20und%20anderen%20Meeresprodukten%20%281981%29.md) | Abkommen vom 26. November 1981 zwischen der Schweiz und Island über den Handel mit Agrarerzeugnissen, Fischen und anderen Meeresprodukten |  | 1982-07-21 | 1982-07-21 ([AS 1982 1490](https://fedlex.data.admin.ch/eli/oc/1982/1490_1490_1490)) |
 | [0.632.314.491](0.632.314.491%20Abkommen%20zwischen%20den%20EFTA-Staaten%20und%20Israel%20%28mit%20Verst%C3%A4ndigungsprotokoll%2C%20Erkl.%20und%20Anh%C3%A4ngen%29%20%281992%29.md) | Abkommen vom 17. September 1992 zwischen den EFTA-Staaten und Israel (mit Verständigungsprotokoll, Erkl. und Anhängen) |  | 1993-07-01 | 2021-08-01 ([AS 2021 434](https://fedlex.data.admin.ch/eli/oc/2021/434)) |
