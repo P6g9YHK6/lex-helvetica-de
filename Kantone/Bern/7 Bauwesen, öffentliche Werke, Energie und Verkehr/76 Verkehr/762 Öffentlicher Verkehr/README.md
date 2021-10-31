@@ -9,6 +9,6 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [762.4](762.4%20Gesetz%20%C3%BCber%20den%20%C3%B6ffentlichen%20Verkehr.md) | Gesetz über den öffentlichen Verkehr |  | 2002-01-01 | 2020-08-01 ([BE 20-065](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3639/pdf_file)) |
-| [762.412](762.412%20Verordnung%20%C3%BCber%20das%20Angebot%20im%20%C3%B6ffentlichen%20Verkehr%20%28Angebotsverordnung%3B%20AGV%29.md) | Verordnung über das Angebot im öffentlichen Verkehr | Angebotsverordnung; AGV | 1997-11-01 | 2015-01-01 |
+| [762.412](762.412%20Verordnung%20%C3%BCber%20das%20Angebot%20im%20%C3%B6ffentlichen%20Verkehr%20%28Angebotsverordnung%3B%20AGV%29.md) | Verordnung über das Angebot im öffentlichen Verkehr | Angebotsverordnung; AGV | 1997-11-01 | 2021-11-01 ([BE 21-078](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3971/pdf_file)) |
 | [762.413](762.413%20Verordnung%20%C3%BCber%20die%20regionalen%20Verkehrskonferenzen%20%28RVKV%29.md) | Verordnung über die regionalen Verkehrskonferenzen | RVKV | 2008-01-01 | 2021-01-01 ([BE 20-104](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3723/pdf_file)) |
 | [762.415](762.415%20Verordnung%20%C3%BCber%20die%20Beitr%C3%A4ge%20der%20Gemeinden%20an%20die%20Kosten%20des%20%C3%B6ffentlichen%20Verkehrs%20%28KBV%29.md) | Verordnung über die Beiträge der Gemeinden an die Kosten des öffentlichen Verkehrs | KBV | 2002-01-01 | 2015-01-01 |
