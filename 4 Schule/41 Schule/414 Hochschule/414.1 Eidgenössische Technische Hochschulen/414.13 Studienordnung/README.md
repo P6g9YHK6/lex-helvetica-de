@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -20,4 +20,5 @@
 | [414.134.2](414.134.2%20Verordnung%20der%20Schulleitung%20der%20ETHL%20%C3%BCber%20die%20Weiterbildung%E2%80%A6%20%28Weiterbildungsverordnung%20ETHL%29%20%282005%29.md) | Verordnung der Schulleitung der ETHL vom 27. Juni 2005 über die Weiterbildung und die Fortbildung an der Eidgenössischen Technischen Hochschule Lausanne (Weiterbildungsverordnung ETHL) |  | 2005-09-01 | 2017-03-01 ([AS 2017 483](https://fedlex.data.admin.ch/eli/oc/2017/81)) |
 | [414.135.1](414.135.1%20Verordnung%20der%20ETH%20Z%C3%BCrich%20%C3%BCber%20Lerneinheiten%E2%80%A6%20%28Leistungskontrollenverordnung%20ETH%20Z%C3%BCrich%29.md) | Verordnung der ETH Zürich vom 22. Mai 2012 über Lerneinheiten und Leistungskontrollen an der ETH Zürich (Leistungskontrollenverordnung ETH Zürich) |  | 2012-08-01 | 2012-08-01 ([AS 2012 3821](https://fedlex.data.admin.ch/eli/oc/2012/446)) |
 | [414.138.1](414.138.1%20Disziplinarordnung%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschule%20Z%C3%BCrich%20%28Disziplinarordnung%20ETH%20Z%C3%BCrich%29%20%282004%29.md) | Disziplinarordnung vom 2. November 2004 der Eidgenössischen Technischen Hochschule Zürich (Disziplinarordnung ETH Zürich) |  | 2005-01-01 | 2005-01-01 ([AS 2004 5287](https://fedlex.data.admin.ch/eli/oc/2004/813)) |
+| [414.138.1](414.138.1%20Verordnung%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschule%20Z%C3%BCrich%E2%80%A6%20%28Disziplinarverordnung%20ETH%20Z%C3%BCrich%29.md) | Verordnung der Eidgenössischen Technischen Hochschule Zürich über vom 10. November 2020 das Disziplinarwesen (Disziplinarverordnung ETH Zürich) |  | 2021-11-01 | 2021-11-01 ([AS 2020 5217](https://fedlex.data.admin.ch/eli/oc/2020/906)) |
 | [414.138.2](414.138.2%20Disziplinarordnung%20betreffend%20die%20Studierenden%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschule%20Lausanne%20%282008%29.md) | Disziplinarordnung vom 15. Dezember 2008 betreffend die Studierenden der Eidgenössischen Technischen Hochschule Lausanne |  | 2009-01-01 | 2009-01-01 ([AS 2009 825](https://fedlex.data.admin.ch/eli/oc/2009/136)) |
