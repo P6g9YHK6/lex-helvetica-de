@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [172.1](172.1%20Gesetz%20%C3%BCber%20die%20Organisation%20des%20Regierungsrates%20und%20der%20kantonalen%20Verwaltung%20%28OG%20RR%29.md) | Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung | OG RR | 2005-01-01 | 2018-01-01 |
-| [172.11](172.11%20Verordnung%20%C3%BCber%20die%20Organisation%20des%20Regierungsrates%20und%20der%20kantonalen%20Verwaltung%20%28VOG%20RR%29.md) | Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung | VOG RR | 2006-05-01 | 2021-01-01 |
+| [172.11](172.11%20Verordnung%20%C3%BCber%20die%20Organisation%20des%20Regierungsrates%20und%20der%20kantonalen%20Verwaltung%20%28VOG%20RR%29.md) | Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung | VOG RR | 2006-05-01 | 2021-11-01 |
 | [172.110.1](172.110.1%20Organisationsverordnung%20der%20Direktion%20der%20Justiz%20und%20des%20Innern%20%28JIOV%29.md) | Organisationsverordnung der Direktion der Justiz und des Innern | JIOV | 2009-11-01 | 2018-04-01 |
 | [172.110.11](172.110.11%20Verordnung%20%C3%BCber%20die%20Datenbearbeitung%20der%20Direktion%20der%20Justiz%20und%20des%20Innern.md) | Verordnung über die Datenbearbeitung der Direktion der Justiz und des Innern |  | 2016-07-01 | 2020-04-01 |
 | [172.110.2](172.110.2%20Organisationsverordnung%20der%20Sicherheitsdirektion%20%28OV%20DS%29.md) | Organisationsverordnung der Sicherheitsdirektion | OV DS | 2013-01-01 | 2018-01-01 |
