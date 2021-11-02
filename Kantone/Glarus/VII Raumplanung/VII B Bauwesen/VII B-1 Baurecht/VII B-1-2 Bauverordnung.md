@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII B/1/2"
 title: "Bauverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-B.1.2"
-version_date: "2018-07-01"
+version_date: "2021-11-03"
 type: "Dekret"
 adopted: "2011-02-23"
 in_force_since: "2000-09-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Bauverordnung
 
-Vom 23.02.2011 (Stand 01.07.2018)
+Vom 23.02.2011 (Stand 03.11.2021)
 
 Der Landrat,
 
@@ -257,7 +257,7 @@ beschliesst:
 
 #### Art. 30a Abgabebefreiung <a id="art-30a"></a>
 
-<sup>1</sup> Beträgt der Mehrwert weniger als 50 000 Franken, wird keine Abgabe erhoben.
+<sup>1</sup> Beträgt der Mehrwert weniger als 30 000 Franken, wird keine Abgabe erhoben.
 
 ### 2.5. Förderung der Überbauung
 
@@ -708,7 +708,7 @@ SBE XII/1 31
 
 ## Anhänge
 
-- [Anhang 1: Anhang: Erläuterungen und Skizzen zu den Begriffsbestimmungen (Art. 31–63)](https://gesetze.gl.ch/api/annex_document_dictionaries/180)
+- [Anhang 1: Anhang: Erläuterungen und Skizzen zu den Begriffsbestimmungen (Art. 31–63)](https://gesetze.gl.ch/api/annex_document_dictionaries/304)
 
 ## Änderungstabelle - Nach Beschluss
 
@@ -762,3 +762,4 @@ SBE XII/1 31
 | 28.02.2018 | 01.07.2018 | Art. 75 Abs. 2, b. | aufgehoben | SBE 2018 06 |
 | 28.02.2018 | 01.07.2018 | Art. 75 Abs. 2, d. | geändert | SBE 2018 06 |
 | 28.02.2018 | 01.07.2018 | Art. 75 Abs. 4 | eingefügt | SBE 2018 06 |
+| 03.11.2021 | 03.11.2021 | Art. 30a Abs. 1 | geändert | SBE 2021 25 |
