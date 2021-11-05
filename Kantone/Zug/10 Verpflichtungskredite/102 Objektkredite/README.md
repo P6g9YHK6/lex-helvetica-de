@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -21,3 +21,4 @@
 | [1021.011](1021.011%20Kantonsratsbeschluss%20betreffend%20Freigabe%20eines%20Objektkredits%20f%C3%BCr%20das%20Projekt%20%C2%ABKS%204%E2%80%A6.md) | Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «KS 4, Chamer-/Zugerstrasse, Alpenblick–Kollermühle, Gemeinden Zug und Cham» |  | 2021-07-03 | 2021-07-03 ([ZG 2021/037](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2863/pdf_file)) |
 | [1021.012](1021.012%20Kantonsratsbeschluss%20betreffend%20Freigabe%20eines%20Objektkredits%20f%C3%BCr%20das%20Projekt%20%C2%ABKS%20368%E2%80%A6.md) | Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «KS 368, Drälikerstrasse, Chamerstrasse–Kanalstrasse, Gemeinde Hünenberg» |  | 2021-07-03 | 2021-07-03 ([ZG 2021/038](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2864/pdf_file)) |
 | [1021.013](1021.013%20Kantonsratsbeschluss%20betreffend%20Objektkredit%20%C3%96koplus%20f%C3%BCr%20die%20Planung%20und%20Installation%20von%20PV-Anlagen%E2%80%A6.md) | Kantonsratsbeschluss betreffend Objektkredit Ökoplus für die Planung und Installation von PV-Anlagen und Ladestationen |  | 2021-08-21 | 2021-08-21 ([ZG 2021/042](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2866/pdf_file)) |
+| [1021.014](1021.014%20Kantonsratsbeschluss%20betreffend%20Freigabe%20eines%20Objektkredits%20f%C3%BCr%20das%20Projekt%20%C2%ABKS%2025-368%2C%20Knoten%E2%80%A6.md) | Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «KS 25/368, Knoten Zollhus, Gemeinde Hünenberg» |  | 2021-11-06 | 2021-11-06 ([ZG 2021/053](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2877/pdf_file)) |
