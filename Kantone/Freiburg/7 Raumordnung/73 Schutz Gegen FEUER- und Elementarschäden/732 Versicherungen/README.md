@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [732.1](732.1%20Geb%C3%A4udeversicherung/) | Gebäudeversicherung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="732.1%20Geb%C3%A4udeversicherung/732.1.1%20Gesetz%20%C3%BCber%20die%20Geb%C3%A4udeversicherung%2C%20die%20Pr%C3%A4vention%20und%20die%20Hilfeleistungen%20bei%20Brand%E2%80%A6%20%28KGVG%29.md">732.1.1</a> Gesetz über die Gebäudeversicherung, die Prävention und die Hilfeleistungen bei Brand und Elementarschäden<br>📄 <a href="732.1%20Geb%C3%A4udeversicherung/732.1.11%20Reglement%20%C3%BCber%20die%20Geb%C3%A4udeversicherung%2C%20die%20Pr%C3%A4vention%20und%20die%20Hilfeleistungen%20bei%20Brand%E2%80%A6%20%28KGVR%29.md">732.1.11</a> Reglement über die Gebäudeversicherung, die Prävention und die Hilfeleistungen bei Brand und Elementarschäden</details> |
+| [732.1](732.1%20Geb%C3%A4udeversicherung/) | Gebäudeversicherung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="732.1%20Geb%C3%A4udeversicherung/732.1.1%20Gesetz%20%C3%BCber%20die%20Geb%C3%A4udeversicherung%2C%20die%20Pr%C3%A4vention%20und%20die%20Hilfeleistungen%20bei%20Brand%E2%80%A6%20%28KGVG%29.md">732.1.1</a> Gesetz über die Gebäudeversicherung, die Prävention und die Hilfeleistungen bei Brand und Elementarschäden<br>📄 <a href="732.1%20Geb%C3%A4udeversicherung/732.1.10%20Erlasse%20der%20Kantonalen%20Geb%C3%A4udeversicherung.md">732.1.10</a> Erlasse der Kantonalen Gebäudeversicherung<br>📄 <a href="732.1%20Geb%C3%A4udeversicherung/732.1.11%20Reglement%20%C3%BCber%20die%20Geb%C3%A4udeversicherung%2C%20die%20Pr%C3%A4vention%20und%20die%20Hilfeleistungen%20bei%20Brand%E2%80%A6%20%28KGVR%29.md">732.1.11</a> Reglement über die Gebäudeversicherung, die Prävention und die Hilfeleistungen bei Brand und Elementarschäden</details> |
 | [732.2](732.2%20Mobiliarversicherung/) | Mobiliarversicherung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="732.2%20Mobiliarversicherung/732.2.1%20Gesetz%20%C3%BCber%20die%20obligatorische%20Versicherung%20der%20Fahrhabe%20gegen%20Feuersch%C3%A4den.md">732.2.1</a> Gesetz über die obligatorische Versicherung der Fahrhabe gegen Feuerschäden<br>📄 <a href="732.2%20Mobiliarversicherung/732.2.11%20Ausf%C3%BChrungsreglement%20zum%20Gesetz%20%C3%BCber%20die%20obligatorische%20Versicherung%20der%20Fahrhabe%20gegen%20Feuersch%C3%A4den.md">732.2.11</a> Ausführungsreglement zum Gesetz vom 3. Februar 1966 über die obligatorische Versicherung der Fahrhabe gegen Feuerschäden</details> |
