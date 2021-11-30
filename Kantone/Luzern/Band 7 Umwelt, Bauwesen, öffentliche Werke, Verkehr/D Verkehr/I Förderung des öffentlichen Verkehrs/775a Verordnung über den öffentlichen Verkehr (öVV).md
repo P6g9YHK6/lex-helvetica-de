@@ -4,7 +4,7 @@ nr: "775a"
 title: "Verordnung über den öffentlichen Verkehr"
 short: "öVV"
 link: "https://srl.lu.ch/app/de/texts_of_law/775a"
-version_date: "2013-06-01"
+version_date: "2021-12-01"
 type: "Verordnung"
 adopted: "2009-10-20"
 in_force_since: "2004-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (öVV)
 
-vom 20.10.2009 (Stand 01.06.2013)
+vom 20.10.2009 (Stand 01.12.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -72,7 +72,8 @@ beschliesst:
 - a. Angebotsstufe 1: Grundversorgung in dünn besiedelten Gebieten mit geringer Nachfrage; Mindestangebot: vier Kurspaare pro Tag,
 - b. Angebotsstufe 2: Ausrichtung des Angebots auf das Verkehrsaufkommen, gute Marktstellung des öffentlichen Verkehrs; Mindestangebot: tagsüber durchgehender Stundentakt mit 18 Kurspaaren pro Tag,
 - c. Angebotsstufe 3: sehr gutes Angebot, starke Marktstellung des öffentlichen Verkehrs; Mindestangebot: tagsüber in der Regel durchgehender Halbstundentakt mit Verdichtungsleistungen zu den Hauptverkehrszeiten,
-- d. Angebotsstufe 4: flächendeckendes Angebot aufgrund starker Nachfrage in grossen und dicht besiedelten Gebieten, Entlastung des motorisierten Individualverkehrs, Sicherstellung der Anschlussbeziehungen zu allen Verkehrsträgern; Mindestangebot: tagsüber in der Regel durchgehender Viertelstundentakt auf den Hauptverkehrslinien.
+- d. Angebotsstufe 4: flächendeckendes Angebot aufgrund starker Nachfrage in grossen und dicht besiedelten Gebieten, Entlastung des motorisierten Individualverkehrs, Sicherstellung der Anschlussbeziehungen zu allen Verkehrsträgern; Mindestangebot: tagsüber in der Regel durchgehender Viertelstundentakt auf den Hauptverkehrslinien,
+- e. Angebotsstufe N (Nachtangebot): nächtliche Grunderschliessung der potenzialstarken Gebiete in der Nacht; Mindestangebot: 1 Kurspaar pro Wochenendnacht.
 
 <sup>2</sup> Massgebend sind die Fahrten nach Fahrplan auf den Linien des öffentlichen Personenverkehrs.
 
@@ -90,19 +91,19 @@ beschliesst:
 
 <sup>1</sup> Die minimalen Kostendeckungsgrade werden wie folgt festgesetzt:
 
-| Verkehrsmittel | Angebotsstufe 1 | Angebotsstufe 2 | Angebotsstufe 3 | Angebotsstufe 4 |
-|---|---|---|---|---|
-| Bahn (Eisenbahn, Seilbahn, Zahnradbahn) | 20% | 20% | 25% | 30% |
-| Bus (Autobus, Trolleybus) | 20% | 25% | 30% | 35% |
-| Schiff | 50% | 50% | 50% | 50% |
+| Verkehrsmittel | Angebotsstufe 1 | Angebotsstufe 2 | Angebotsstufe 3 | Angebotsstufe 4 | Angebotsstufe N |
+|---|---|---|---|---|---|
+| Bahn (Eisenbahn, Seilbahn, Zahnradbahn) | 20% | 20% | 25% | 30% | 20% |
+| Bus (Autobus, Trolleybus) | 20% | 25% | 30% | 35% | 20% |
+| Schiff | 50% | 50% | 50% | 50% |  |
 
 ### § 9 Ausnahmen <a id="art-9"></a>
 
 <sup>1</sup> Für Linien des öffentlichen Personenverkehrs, die ganzjährig von mehr als 100 Personen bewohnte und ausschliesslich mit dem öffentlichen Verkehr erreichbare Siedlungen erschliessen, gelten die minimalen Kostendeckungsgrade gemäss § 8 nicht.
 
-<sup>2</sup> Die minimalen Kostendeckungsgrade gemäss § 8 dürfen während höchstens vier Jahren unterschritten werden,
+<sup>2</sup> Die minimalen Kostendeckungsgrade gemäss § 8 dürfen unterschritten werden,
 
-- a. wenn auf Linien des öffentlichen Personenverkehrs ein Angebot neu eingeführt oder erheblich verändert wird,
+- a. wenn auf Linien des öffentlichen Personenverkehrs ein Angebot neu eingeführt oder erheblich verändert wird während höchstens vier Jahren,
 - b. wenn der Verbundrat dies für andere Linien des öffentlichen Personenverkehrs so beschliesst.
 
 ## 4 Ausschreibung
@@ -175,6 +176,8 @@ beschliesst:
 <sup>1</sup> Die Gewichtung der Haltestellenabfahrten gemäss § 27 Absatz 2a öVG wird aus einem Verkehrsmittelgewicht und einem Siedlungsgewicht errechnet.
 
 <sup>2</sup> Die Zahl der Haltestellenabfahrten wird jährlich nachgeführt.
+
+<sup>3</sup> Bei Nachtlinien werden als Haltestellenabfahrten auch Halte nur zum Aussteigen berücksichtigt.
 
 ### § 18 Verkehrsmittelgewicht <a id="art-18"></a>
 
@@ -250,3 +253,9 @@ G 2009 309
 |---|---|---|---|---|
 | 20.10.2009 | 01.01.2010 | Erlass | Erstfassung | G 2009 309 |
 | 30.04.2013 | 01.06.2013 | § 16 | geändert | G 2013 187 |
+| 19.10.2021 | 01.12.2021 | § 5 Abs. 1, d. | geändert | G 2021-071 |
+| 19.10.2021 | 01.12.2021 | § 5 Abs. 1, e. | eingefügt | G 2021-071 |
+| 19.10.2021 | 01.12.2021 | § 8 Abs. 1, Tabelle, "Angebotsstufe N" | eingefügt | G 2021-071 |
+| 19.10.2021 | 01.12.2021 | § 9 Abs. 2 | geändert | G 2021-071 |
+| 19.10.2021 | 01.12.2021 | § 9 Abs. 2, a. | geändert | G 2021-071 |
+| 19.10.2021 | 01.12.2021 | § 17 Abs. 3 | eingefügt | G 2021-071 |
