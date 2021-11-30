@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 139](https://img.shields.io/badge/Erlasse-139-A3261F)
+![Erlasse: 140](https://img.shields.io/badge/Erlasse-140-A3261F)
 
 ## Erlasse
 
@@ -146,4 +146,5 @@
 | [790.532](790.532%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABHolznacht%C2%BB%2C%20Waldenburg%20und%20Langenbruck.md) | Verordnung über das Naturschutzgebiet «Holznacht», Waldenburg und Langenbruck |  | 2018-10-01 | 2018-10-01 ([BL 2018.059](https://bl.clex.ch/api/de/change_documents/file_dictionaries/490/pdf_file)) |
 | [790.533](790.533%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABHag%C2%BB%2C%20Dittingen.md) | Verordnung über das Naturschutzgebiet «Hag», Dittingen |  | 2020-12-15 | 2020-12-15 ([BL 2020.117](https://bl.clex.ch/api/de/change_documents/file_dictionaries/734/pdf_file)) |
 | [790.534](790.534%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSchellenberg%C2%BB%2C%20Langenbruck.md) | Verordnung über das Naturschutzgebiet «Schellenberg», Langenbruck |  | 2020-12-15 | 2020-12-15 ([BL 2020.118](https://bl.clex.ch/api/de/change_documents/file_dictionaries/735/pdf_file)) |
+| [790.535](790.535%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABH%C3%BCmpeli%C2%BB%2C%20F%C3%BCllinsdorf.md) | Verordnung über das Naturschutzgebiet «Hümpeli», Füllinsdorf |  | 2021-12-01 | 2021-12-01 ([BL 2021.090](https://bl.clex.ch/api/de/change_documents/file_dictionaries/832/pdf_file)) |
 | [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 1995-11-01 ([BL 2025.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1221/pdf_file)) |
