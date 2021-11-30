@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [0.232.111.12](0.232.111.12%20Madrider%20%C3%9Cbereinkunft%20betreffend%20das%20Verbot%20falscher%20Herkunftsbezeichnungen%20auf%20Waren%2C%20revidiert%E2%80%A6%20%281934%29.md) | Madrider Übereinkunft betreffend das Verbot falscher Herkunftsbezeichnungen auf Waren, revidiert in London am 2. Juni 1934 |  | 1939-11-24 | 2006-06-07 ([AS 2006 3329](https://fedlex.data.admin.ch/eli/oc/2006/519)) |
 | [0.232.111.13](0.232.111.13%20Madrider%20Abkommen%20%C3%BCber%20die%20Unterdr%C3%BCckung%20falscher%20oder%20irref%C3%BChrender%20Herkunftsangaben%2C%20revidiert%E2%80%A6%20%281958%29.md) | Madrider Abkommen über die Unterdrückung falscher oder irreführender Herkunftsangaben, revidiert in Lissabon am 31. Oktober 1958 |  | 1963-02-17 | 2013-05-03 ([AS 1963 121](https://fedlex.data.admin.ch/eli/oc/1963/121_117_125)) |
 | [0.232.111.131](0.232.111.131%20Stockholmer%20Zusatzvereinbarung%20zum%20Madrider%20Abkommen%20%C3%BCber%20die%20Unterdr%C3%BCckung%20falscher%E2%80%A6%20%281967%29.md) | Stockholmer Zusatzvereinbarung vom 14. Juli 1967 zum Madrider Abkommen über die Unterdrückung falscher oder irreführender Herkunftsangaben auf Waren |  | 1970-04-26 | 2016-03-01 ([AS 1970 600](https://fedlex.data.admin.ch/eli/oc/1970/600_601_601)) |
+| [0.232.111.14](0.232.111.14%20Genfer%20Akte%20des%20Lissabonner%20Abkommens%20%C3%BCber%20Ursprungsbezeichnungen%20und%20geografische%20Angaben%20%282015%29.md) | Genfer Akte des Lissabonner Abkommens vom 20. Mai 2015 über Ursprungsbezeichnungen und geografische Angaben |  | 2021-12-01 | 2021-12-01 ([AS 2021 742](https://fedlex.data.admin.ch/eli/oc/2021/742)) |
 | [0.232.111.191.36](0.232.111.191.36%20Vertrag%20mit%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20den%20Schutz%E2%80%A6%20%28mit%20Prot.%2C%20Anlagen%20und%20Briefwechsel%29.md) | Vertrag vom 7. März 1967 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über den Schutz von Herkunftsangaben und anderen geographischen Bezeichnungen (mit Prot., Anlagen und Briefwechsel) |  | 1969-08-30 | 1969-08-30 ([AS 1969 530](https://fedlex.data.admin.ch/eli/oc/1969/530_538_536)) |
 | [0.232.111.193.32](0.232.111.193.32%20Vertrag%20mit%20dem%20Spanischen%20Staat%20%C3%BCber%20den%20Schutz%20von%20Herkunftsangaben%E2%80%A6%20%28mit%20Prot.%20und%20Anlagen%29.md) | Vertrag vom 9. April 1974 zwischen der Schweizerischen Eidgenossenschaft und dem Spanischen Staat über den Schutz von Herkunftsangaben, Ursprungsbezeichnungen und ähnlichen Bezeichnungen (mit Prot. und Anlagen) |  | 1976-03-10 | 1976-03-10 ([AS 1975 1657](https://fedlex.data.admin.ch/eli/oc/1975/1657_1657_1657)) |
 | [0.232.111.193.49](0.232.111.193.49%20Vertrag%20mit%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20den%20Schutz%E2%80%A6%20%28mit%20Prot.%2C%20Anlagen%20und%20Briefwechsel%29.md) | Vertrag vom 14. Mai 1974 zwischen der Schweizerischen Eidgenossenschaft und der Französischen Republik über den Schutz von Herkunftsangaben, Ursprungsbezeichnungen und anderen geographischen Bezeichnungen (mit  Prot., Anlagen und Briefwechsel) |  | 1975-10-10 | 1975-10-10 ([AS 1975 1657](https://fedlex.data.admin.ch/eli/oc/1975/1657_1657_1657)) |
