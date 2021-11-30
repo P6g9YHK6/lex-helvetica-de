@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -27,3 +27,4 @@
 | [721.3.28](721.3.28%20Verordnung%20%C3%BCber%20das%20Waldreservat%20Le%20Pralet%20in%20der%20Gemeinde%20Val-de-Charmey.md) | Verordnung über das Waldreservat Le Pralet in der Gemeinde Val-de-Charmey |  | 2020-05-01 | 2020-05-01 ([FR 2020_056](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6027/pdf_file)) |
 | [721.3.29](721.3.29%20Verordnung%20%C3%BCber%20das%20Sonderwaldreservat%20Joux%20de%20Laisse%20in%20der%20Gemeinde%20Val-de-Charmey.md) | Verordnung über das Sonderwaldreservat Joux de Laisse in der Gemeinde Val-de-Charmey |  | 2021-01-01 | 2021-01-01 ([FR 2021_166](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7093/pdf_file)) |
 | [721.3.30](721.3.30%20Verordnung%20%C3%BCber%20das%20Waldreservat%20Paccot-Caquerette%20in%20der%20Gemeinde%20Ch%C3%A2tel-Saint-Denis.md) | Verordnung über das Waldreservat Paccot-Caquerette in der Gemeinde Châtel-Saint-Denis |  | 2021-01-01 | 2021-01-01 ([FR 2021_165](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7091/pdf_file)) |
+| [721.3.31](721.3.31%20Verordnung%20%C3%BCber%20das%20Sonderwaldreservat%20St.%20Ursenvorschis%20in%20der%20Gemeinde%20Plaffeien.md) | Verordnung über das Sonderwaldreservat St. Ursenvorschis in der Gemeinde Plaffeien |  | 2021-12-01 | 2021-12-01 ([FR 2022_004](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7189/pdf_file)) |
