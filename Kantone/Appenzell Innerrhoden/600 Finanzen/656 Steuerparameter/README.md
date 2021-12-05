@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [656.010](656.010%20Grossratsbeschluss%20zur%20Festsetzung%20der%20Steuerparameter%20f%C3%BCr%20das%20Jahr%202021.md) | Grossratsbeschluss zur Festsetzung der Steuerparameter für das Jahr 2021 |  | 2005-11-21 | 2021-01-01 |
+| [656.010](656.010%20Grossratsbeschluss%20zur%20Festsetzung%20der%20Steuerparameter%20f%C3%BCr%20das%20Jahr%202022.md) | Grossratsbeschluss zur Festsetzung der Steuerparameter für das Jahr 2022 |  | 2005-11-21 | 2021-12-06 |
