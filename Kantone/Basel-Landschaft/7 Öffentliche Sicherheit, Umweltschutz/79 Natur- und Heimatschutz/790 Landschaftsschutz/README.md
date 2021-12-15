@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 142](https://img.shields.io/badge/Erlasse-142-A3261F)
+![Erlasse: 143](https://img.shields.io/badge/Erlasse-143-A3261F)
 
 ## Erlasse
 
@@ -149,4 +149,5 @@
 | [790.535](790.535%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABH%C3%BCmpeli%C2%BB%2C%20F%C3%BCllinsdorf.md) | Verordnung über das Naturschutzgebiet «Hümpeli», Füllinsdorf |  | 2021-12-01 | 2021-12-01 ([BL 2021.090](https://bl.clex.ch/api/de/change_documents/file_dictionaries/832/pdf_file)) |
 | [790.536](790.536%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABRamschberg-Zettel%C2%BB%2C%20Arisdorf%20und%20F%C3%BCllinsdorf.md) | Verordnung über das Naturschutzgebiet «Ramschberg-Zettel», Arisdorf und Füllinsdorf |  | 2021-12-01 | 2021-12-01 ([BL 2021.091](https://bl.clex.ch/api/de/change_documents/file_dictionaries/833/pdf_file)) |
 | [790.537](790.537%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABEileten-Dumberg%C2%BB%2C%20Arisdorf.md) | Verordnung über das Naturschutzgebiet «Eileten-Dumberg», Arisdorf |  | 2021-12-16 | 2021-12-16 ([BL 2021.096](https://bl.clex.ch/api/de/change_documents/file_dictionaries/854/pdf_file)) |
+| [790.538](790.538%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABB%C3%A4renfels%C2%BB%2C%20Arisdorf.md) | Verordnung über das Naturschutzgebiet «Bärenfels», Arisdorf |  | 2021-12-16 | 2021-12-16 ([BL 2021.112](https://bl.clex.ch/api/de/change_documents/file_dictionaries/855/pdf_file)) |
 | [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 1995-11-01 ([BL 2025.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1221/pdf_file)) |
