@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 145](https://img.shields.io/badge/Erlasse-145-A3261F)
+![Erlasse: 146](https://img.shields.io/badge/Erlasse-146-A3261F)
 
 ## Erlasse
 
@@ -152,4 +152,5 @@
 | [790.538](790.538%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABB%C3%A4renfels%C2%BB%2C%20Arisdorf.md) | Verordnung über das Naturschutzgebiet «Bärenfels», Arisdorf |  | 2021-12-16 | 2021-12-16 ([BL 2021.112](https://bl.clex.ch/api/de/change_documents/file_dictionaries/855/pdf_file)) |
 | [790.539](790.539%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABAlbachhollen%C2%BB%2C%20Liesberg.md) | Verordnung über das Naturschutzgebiet «Albachhollen», Liesberg |  | 2021-12-18 | 2021-12-18 ([BL 2022.002](https://bl.clex.ch/api/de/change_documents/file_dictionaries/865/pdf_file)) |
 | [790.540](790.540%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABChestel%C2%BB%2C%20Liesberg.md) | Verordnung über das Naturschutzgebiet «Chestel», Liesberg |  | 2021-12-18 | 2021-12-18 ([BL 2022.003](https://bl.clex.ch/api/de/change_documents/file_dictionaries/866/pdf_file)) |
+| [790.541](790.541%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABErhollen-Chlummen%C2%BB%2C%20Liesberg.md) | Verordnung über das Naturschutzgebiet «Erhollen-Chlummen», Liesberg |  | 2021-12-18 | 2021-12-18 ([BL 2022.004](https://bl.clex.ch/api/de/change_documents/file_dictionaries/867/pdf_file)) |
 | [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 1995-11-01 ([BL 2025.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1221/pdf_file)) |
