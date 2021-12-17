@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 148](https://img.shields.io/badge/Erlasse-148-A3261F)
+![Erlasse: 149](https://img.shields.io/badge/Erlasse-149-A3261F)
 
 ## Erlasse
 
@@ -155,4 +155,5 @@
 | [790.541](790.541%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABErhollen-Chlummen%C2%BB%2C%20Liesberg.md) | Verordnung über das Naturschutzgebiet «Erhollen-Chlummen», Liesberg |  | 2021-12-18 | 2021-12-18 ([BL 2022.004](https://bl.clex.ch/api/de/change_documents/file_dictionaries/867/pdf_file)) |
 | [790.542](790.542%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABHell%C2%BB%2C%20Liesberg.md) | Verordnung über das Naturschutzgebiet «Hell», Liesberg |  | 2021-12-18 | 2021-12-18 ([BL 2022.005](https://bl.clex.ch/api/de/change_documents/file_dictionaries/868/pdf_file)) |
 | [790.543](790.543%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABLiesbergweid-Tannig%C2%BB%2C%20Liesberg.md) | Verordnung über das Naturschutzgebiet «Liesbergweid-Tannig», Liesberg |  | 2021-12-18 | 2021-12-18 ([BL 2022.006](https://bl.clex.ch/api/de/change_documents/file_dictionaries/869/pdf_file)) |
+| [790.544](790.544%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABR%C3%B6serental%C2%BB%2C%20Liestal.md) | Verordnung über das Naturschutzgebiet «Röserental», Liestal |  | 2021-12-18 | 2021-12-18 ([BL 2022.008](https://bl.clex.ch/api/de/change_documents/file_dictionaries/871/pdf_file)) |
 | [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 1995-11-01 ([BL 2025.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1221/pdf_file)) |
