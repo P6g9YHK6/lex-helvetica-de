@@ -4,7 +4,7 @@ nr: "VIII A/61/5"
 title: "Verordnung zum Spezialfonds Härtefallunterstützungen für Unternehmen im Zusammenhang mit der Covid-19-Pandemie"
 short: "Kantonale Härtefallmassnahmenverordnung, KHFMV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-A.61.5"
-version_date: "2021-07-01"
+version_date: "2021-12-21"
 type: "Verordnung"
 adopted: "2022-03-15"
 in_force_since: "2021-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (kantonale Härtefallverordnung, kHFV)
 
-Vom 22.12.2020 (Stand 01.07.2021)
+Vom 22.12.2020 (Stand 21.12.2021)
 
 Der Regierungsrat,
 
@@ -99,6 +99,8 @@ H = 0.5 (A1 + A2) - B - C - D - E ≤ 0.15 (A1 + A2) ≤ 1 500 000 ≤ 120 000 p
 ## Art. 4 Beitragsgesuche <a id="art-4"></a>
 
 <sup>1</sup> Beitragsgesuche sind bis spätestens am 30. September 2021 bei der Kontaktstelle für Wirtschaft einzureichen.
+
+<sup>1a</sup> Gesuche um eine ergänzende Unterstützung nach Artikel 3b sind bis spätestens am 31. März 2022 einzureichen.
 
 <sup>2</sup> Die Gesuche sind digital einzureichen. Es werden keine Einzelberatungen angeboten.
 
