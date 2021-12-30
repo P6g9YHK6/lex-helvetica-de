@@ -2,12 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [671.120](671.120%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20interkantonale%20Zusammenarbeit%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur Vereinbarung über die interkantonale Zusammenarbeit im Bereich überregionaler Kultureinrichtungen |  | 2010-01-01 | 2010-01-01 |
-| [671.120.1](671.120.1%20Vereinbarung%20%C3%BCber%20die%20interkantonale%20Zusammenarbeit%20im%20Bereich%20%C3%BCberregionaler%20Kultureinrichtungen.md) | Vereinbarung über die interkantonale Zusammenarbeit im Bereich überregionaler Kultureinrichtungen |  | 2010-01-01 | 2015-04-21 |
 | [672.110](672.110%20Gesetz%20%C3%BCber%20die%20Bibliotheken.md) | Gesetz über die Bibliotheken |  | 2002-01-01 | 2014-01-01 |
