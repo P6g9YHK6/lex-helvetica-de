@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -13,7 +13,6 @@
 | [430.150](430.150%20Verordnung%20%C3%BCber%20die%20Subventionierung%20von%20Bauten%20in%20der%20Berufsbildung%E2%80%A6%20%28Bauverordnung%20BwBG%29.md) | Verordnung über die Subventionierung von Bauten in der Berufsbildung, in weiterführenden Bildungsangeboten und an Hochschulen | Bauverordnung BwBG | 2012-08-01 | 2016-01-01 ([GR 2015-021](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3040/pdf_file)) |
 | [430.180](430.180%20Geb%C3%BChrenverordnung%20f%C3%BCr%20das%20Amt%20f%C3%BCr%20Berufsbildung%20%28GebVAFB%29.md) | Gebührenverordnung für das Amt für Berufsbildung | GebVAFB | 2008-01-01 | 2008-01-01 ([GR 2008-010](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1753/pdf_file)) |
 | [430.200](430.200%20Verordnung%20%C3%BCber%20die%20Br%C3%BCckenangebote.md) | Verordnung über die Brückenangebote |  | 2009-01-01 | 2009-01-01 ([GR 2008-045](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1843/pdf_file)) |
-| [430.250](430.250%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20der%20Hotel-%20und%20Gastrofachfrau%20und%20des%20Hotel%E2%80%A6.md) | Verordnung über die berufliche Grundbildung der Hotel- und Gastrofachfrau und des Hotel- und Gastrofachmannes |  | 2008-08-01 | 2008-08-01 |
 | [430.300](430.300%20Verordnung%20%C3%BCber%20die%20Defizitfinanzierung%20der%20Institutionen%20der%20Berufsbildung%E2%80%A6%20%28Defizitverordnung%29.md) | Verordnung über die Defizitfinanzierung der Institutionen der Berufsbildung und weiterführender Bildungsangebote | Defizitverordnung | 2008-01-01 | 2016-01-01 ([GR 2015-021](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3040/pdf_file)) |
 | [430.350](430.350%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20Leistungserbringende%20ohne%20Defizitfinanzierung%E2%80%A6%20%28Beitragsverordnung%29.md) | Verordnung über Beiträge an Leistungserbringende ohne Defizitfinanzierung in der Berufsbildung und weiterführenden Bildungsangeboten | Beitragsverordnung | 2008-01-01 | 2008-01-01 ([GR 2008-012](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1759/pdf_file)) |
 | [430.400](430.400%20Kantonale%20Berufsmaturit%C3%A4tsverordnung%20%28kBMV%29.md) | Kantonale Berufsmaturitätsverordnung | kBMV | 2015-03-01 | 2015-03-01 ([GR 2015-011](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3010/pdf_file)) |
