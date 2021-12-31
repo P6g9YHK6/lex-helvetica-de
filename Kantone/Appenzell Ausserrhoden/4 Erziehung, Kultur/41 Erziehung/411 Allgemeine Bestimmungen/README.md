@@ -18,6 +18,6 @@
 | [411.14](411.14%20Weisungen%20zur%20Organisation%20der%20Sekundarstufe%20I.md) | Weisungen zur Organisation der Sekundarstufe I |  | 2012-08-01 | 2016-01-01 |
 | [411.2](411.2%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1971-12-06 | 1971-12-10 |
 | [411.3](411.3%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 2005-06-16 | 2015-07-01 |
-| [411.5](411.5%20Interkantonale%20Universit%C3%A4tsvereinbarung%20%28IUV%29.md) | Interkantonale Universitätsvereinbarung | IUV | 1999-01-01 | 1999-01-01 |
+| [411.5](411.5%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20die%20Ausbildungskosten%20von%20universit%C3%A4ren%20Hochschulen.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen | Interkantonale Universitätsvereinbarung, IUV | 1999-01-01 | 2022-01-01 |
 | [411.7](411.7%20Vereinbarung%20%C3%BCber%20die%20Leistung%20von%20Schulbeitr%C3%A4gen%20f%C3%BCr%20Auszubildende%E2%80%A6%20%28Regionales%20Schulabkommen%29.md) | Vereinbarung über die Leistung von Schulbeiträgen für Auszubildende an Schulen der Sekundarstufe II | Regionales Schulabkommen | 2001-08-01 | 2001-08-01 |
 | [411.9](411.9%20Interkantonale%20Fachhochschulvereinbarung%20%28FHV%29%20ab%202005.md) | Interkantonale Fachhochschulvereinbarung (FHV) ab 2005 | FHV | 2005-08-01 | 2005-08-01 |
