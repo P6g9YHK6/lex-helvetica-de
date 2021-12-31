@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [122.70.1](122.70.1%20Gesetz%20%C3%BCber%20das%20Staatspersonal%20%28StPG%29.md) | Gesetz über das Staatspersonal | StPG | 2003-01-01 | 2019-07-01 |
+| [122.70.1](122.70.1%20Gesetz%20%C3%BCber%20das%20Staatspersonal%20%28StPG%29.md) | Gesetz über das Staatspersonal | StPG | 2003-01-01 | 2022-01-01 ([FR 2021_078](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6635/pdf_file)) |
 | [122.70.11](122.70.11%20Reglement%20%C3%BCber%20das%20Staatspersonal%20%28StPR%29.md) | Reglement über das Staatspersonal | StPR | 2003-01-01 | 2019-07-01 ([FR 2019_049](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5511/pdf_file)) |
 | [122.70.12](122.70.12%20Reglement%20%C3%BCber%20die%20Arbeitszeit%20des%20Staatspersonals.md) | Reglement über die Arbeitszeit des Staatspersonals |  | 2003-01-01 | 2010-01-01 ([FR 2009_069](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/425/pdf_file)) |
 | [122.70.13](122.70.13%20Verordnung%20%C3%BCber%20die%20Weiterbildung%20des%20Staatspersonals%20%28AWBV%29.md) | Verordnung über die Weiterbildung des Staatspersonals | AWBV | 2013-01-01 | 2015-06-01 ([FR 2015_076](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4285/pdf_file)) |
