@@ -4,7 +4,7 @@ nr: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 short: "Regierungs- und Verwaltungsorganisationsverordnung; RVOV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.3.3"
-version_date: "2021-07-01"
+version_date: "2022-01-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.07.2021)
+Vom 21.03.2006 (Stand 01.01.2022)
 
 Der Regierungsrat,
 
@@ -558,13 +558,16 @@ verordnet:
 - a. Departementssekretariat
   - 0.1. Beschwerdewesen
   - 0.2. Submissionswesen
-- b. Hauptabteilung Tiefbau
-  - 0.1. Tiefbauten
-  - 0.2. Wasserbau
-  - 0.3. …
-  - 0.4. Öffentlicher Verkehr
-  - 0.5. Wanderwege
-  - 1. Abteilung Strassenunterhaltsdienst
+- b. Hauptabteilung Mobilität und Tiefbau
+  - 0.1.–0.5. …
+  - 1. Abteilung Mobilität
+  - 1.1. Öffentlicher Verkehr
+  - 1.2. Wanderwege
+  - 1.3. Radroute
+  - 2. Abteilung Tiefbau
+  - 2.1. Tiefbauten
+  - 2.2. Wasserbau
+  - 3. Abteilung Strassenunterhaltsdienst
 - c. Hauptabteilung Hochbau
   - 1. Abteilung Hochbau
   - 1.1. Hochbauten
@@ -755,3 +758,16 @@ SBE IX/6 318
 | 11.05.2021 | 01.07.2021 | Art. A2-6 Abs. 1, e., 3. | aufgehoben | SBE 2021 14 |
 | 11.05.2021 | 01.07.2021 | Art. A2-6 Abs. 1, e., 0.1. | eingefügt | SBE 2021 14 |
 | 11.05.2021 | 01.07.2021 | Art. A2-6 Abs. 1, e., 0.2. | eingefügt | SBE 2021 14 |
+| 07.12.2021 | 01.01.2022 | Art. A2-4 Abs. 1, b. | geändert | SBE 2021 33 |
+| 07.12.2021 | 01.01.2022 | Art. A2-4 Abs. 1, b., 0.1. | aufgehoben | SBE 2021 33 |
+| 07.12.2021 | 01.01.2022 | Art. A2-4 Abs. 1, b., 0.2. | aufgehoben | SBE 2021 33 |
+| 07.12.2021 | 01.01.2022 | Art. A2-4 Abs. 1, b., 0.4. | aufgehoben | SBE 2021 33 |
+| 07.12.2021 | 01.01.2022 | Art. A2-4 Abs. 1, b., 0.5. | aufgehoben | SBE 2021 33 |
+| 07.12.2021 | 01.01.2022 | Art. A2-4 Abs. 1, b., 1. | geändert | SBE 2021 33 |
+| 07.12.2021 | 01.01.2022 | Art. A2-4 Abs. 1, b., 1.1. | eingefügt | SBE 2021 33 |
+| 07.12.2021 | 01.01.2022 | Art. A2-4 Abs. 1, b., 1.2. | eingefügt | SBE 2021 33 |
+| 07.12.2021 | 01.01.2022 | Art. A2-4 Abs. 1, b., 1.3. | eingefügt | SBE 2021 33 |
+| 07.12.2021 | 01.01.2022 | Art. A2-4 Abs. 1, b., 2. | eingefügt | SBE 2021 33 |
+| 07.12.2021 | 01.01.2022 | Art. A2-4 Abs. 1, b., 2.1. | eingefügt | SBE 2021 33 |
+| 07.12.2021 | 01.01.2022 | Art. A2-4 Abs. 1, b., 2.2. | eingefügt | SBE 2021 33 |
+| 07.12.2021 | 01.01.2022 | Art. A2-4 Abs. 1, b., 3. | eingefügt | SBE 2021 33 |
