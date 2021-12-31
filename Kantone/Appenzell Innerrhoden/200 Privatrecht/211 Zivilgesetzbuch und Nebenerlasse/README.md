@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -21,6 +21,7 @@
 | [211.600](211.600%20Geodatengesetz%20%28GeoDG%29.md) | Geodatengesetz | GeoDG | 2003-03-27 | 2020-01-01 |
 | [211.601](211.601%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20Geodaten%20und%20Geodienste.md) | Standeskommissionsbeschluss über die Gebühren für Geodaten und Geodienste |  | 2011-07-01 | 2019-09-01 |
 | [211.620](211.620%20Verordnung%20%C3%BCber%20das%20Grundbuch%20%28VGB%29.md) | Verordnung über das Grundbuch | VGB | 2005-10-31 | 2021-11-01 |
+| [211.621](211.621%20Standeskommissionsbeschluss%20%C3%BCber%20den%20Zugriff%20auf%20Grundbuchdaten%20%28StKB%20Grundbuchdaten%29.md) | Standeskommissionsbeschluss über den Zugriff auf Grundbuchdaten | StKB Grundbuchdaten | 2022-01-01 | 2022-01-01 |
 | [211.640](211.640%20Verordnung%20%C3%BCber%20das%20Alpregister%20im%20Grundbuch.md) | Verordnung über das Alpregister im Grundbuch |  | 2004-11-22 | 2021-11-01 |
 | [211.701](211.701%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Stiftungsaufsicht%20%28StKB%20Stiftungsaufsicht%29.md) | Standeskommissionsbeschluss über die Stiftungsaufsicht | StKB Stiftungsaufsicht | 2003-07-01 | 2021-09-01 |
 | [211.910](211.910%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Ostschweizer%20BVG-%20und%20Stiftungsaufsicht%20%28IVBSA%29.md) | Interkantonale Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht | IVBSA | 2007-02-26 | 2007-02-26 |
