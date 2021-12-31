@@ -4,7 +4,7 @@ nr: "VIII D/13/2"
 title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 short: "Ergänzungsleistungsverordnung, ELV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.13.2"
-version_date: "2021-01-01"
+version_date: "2022-01-01"
 type: "Verordnung"
 adopted: "2007-11-27"
 in_force_since: "1990-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Ergänzungsleistungsverordnung, ELV)
 
-Vom 27.11.2007 (Stand 01.01.2021)
+Vom 27.11.2007 (Stand 01.01.2022)
 
 Der Regierungsrat,
 
@@ -253,7 +253,7 @@ verordnet:
 - b. Betreuung, nicht kassenpflichtige Leistungen (N-KLV) · 29.00 Franken;
 - c. KLV (Pflege)
   - 1. Stufe 1 · 8.35 Franken;
-  - 2. Stufe 2 · 15.30 Franken;
+  - 2. Stufe 2 · 15.15 Franken;
   - 3. ab Stufe 3 · 23.04 Franken.
   - 4. …
 
@@ -271,7 +271,7 @@ verordnet:
 - b. Betreuung, nicht kassenpflichtige Leistungen (N-KLV) · 60 Franken;
 - c. KLV (Pflege)
   - 1. Stufe 1 · 8.35 Franken;
-  - 2. Stufe 2 · 15.30 Franken;
+  - 2. Stufe 2 · 15.15 Franken;
   - 3. ab Stufe 3 · 23.04 Franken.
 
 <sup>2</sup> Beiträge an die berechtigten Pflegekosten gemäss Artikel A1-1 Absatz 2 Ziffer 3 werden nur ausgerichtet, soweit die Sozialversicherungsbeiträge diese nicht decken und höchstens bis zur Höhe der maximalen Pflegekostenbeteiligung der Versicherten (Art. 25a Abs. 5 KVG).
@@ -444,3 +444,5 @@ SBE X/6 414
 | 15.12.2020 | 01.01.2021 | Art. A2-1 Abs. 1, 16 | aufgehoben | SBE 2020 42 |
 | 15.12.2020 | 01.01.2021 | Art. A2-2 Abs. 1 | geändert | SBE 2020 42 |
 | 15.12.2020 | 01.01.2021 | Art. A2-2 Abs. 1, 22 | geändert | SBE 2020 42 |
+| 09.11.2021 | 01.01.2022 | Art. A1-1 Abs. 1, c., 2. | geändert | SBE 2021 26 |
+| 09.11.2021 | 01.01.2022 | Art. A1-1a Abs. 1, c., 2. | geändert | SBE 2021 26 |
