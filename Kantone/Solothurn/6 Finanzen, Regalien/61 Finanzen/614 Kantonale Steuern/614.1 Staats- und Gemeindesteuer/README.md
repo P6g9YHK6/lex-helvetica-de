@@ -15,7 +15,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [614.11](614.11%20Gesetz%20%C3%BCber%20die%20Staats-%20und%20Gemeindesteuern%20%28Steuergesetz%29.md) | Gesetz über die Staats- und Gemeindesteuern | Steuergesetz | 2004-01-01 | 2021-01-01 ([SO GS 2020, 46](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1376/pdf_file)) |
+| [614.11](614.11%20Gesetz%20%C3%BCber%20die%20Staats-%20und%20Gemeindesteuern%20%28Steuergesetz%29.md) | Gesetz über die Staats- und Gemeindesteuern | Steuergesetz | 2004-01-01 | 2022-01-01 ([SO GS 2022, 2](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1493/pdf_file)) |
 | [614.12](614.12%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Staats-%20und%20Gemeindesteuern.md) | Vollzugsverordnung zum Gesetz über die Staats- und Gemeindesteuern |  | 2004-01-01 | 2021-01-01 ([SO GS 2020, 64](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1392/pdf_file)) |
 | [614.136](614.136%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Staatssteuerregisterf%C3%BChrer%20und%20Staatssteuerregisterf%C3%BChrerinnen.md) | Verordnung über die Entschädigung der Staatssteuerregisterführer und Staatssteuerregisterführerinnen |  | 1996-01-01 | 2008-01-01 ([SO GS 102, 233](https://bgs.so.ch/api/de/change_documents/file_dictionaries/526/pdf_file)) |
 | [614.14](614.14%20Verordnung%20%C3%BCber%20das%20Abrechnungsverfahren%20beim%20Einheitsbezug%20von%20Staats-%20und%20Gemeindesteuern.md) | Verordnung über das Abrechnungsverfahren beim Einheitsbezug von Staats- und Gemeindesteuern |  | 1996-10-01 | 2020-01-01 ([SO GS 2019, 40](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1294/pdf_file)) |
