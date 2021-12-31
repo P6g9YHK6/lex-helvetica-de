@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [414.100](414.100%20Gesetz%20%C3%BCber%20die%20Ausrichtung%20von%20Beitr%C3%A4gen%20an%20kantonale%20Hochschulen.md) | Gesetz über die Ausrichtung von Beiträgen an kantonale Hochschulen |  | 1993-01-01 | 1993-01-01 |
-| [414.110](414.110%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung | Interkantonale Universitätsvereinbarung, IUV | 1999-01-01 | 2005-02-15 |
+| [414.110](414.110%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20die%20Ausbildungskosten%20von%20universit%C3%A4ren%20Hochschulen.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen | Interkantonale Universitätsvereinbarung, IUV | 1999-01-01 | 2022-01-01 |
 | [414.111](414.111%20Beschluss%20betreffend%20Austritt%20aus%20der%20IUV%201997%20und%20Beitritt%20zur%20totalrevidierten%20Interkantonalen%E2%80%A6.md) | Beschluss betreffend Austritt aus der IUV 1997 und Beitritt zur totalrevidierten Interkantonalen Vereinbarung über die Beiträge an Ausbildungskosten von universitären Hochschulen (Interkantonale Universitätsvereinbarung; IUV 2019) |  | 2022-01-01 | 2022-01-01 |
 | [414.120](414.120%20Interkantonale%20Fachhochschulvereinbarung%20%28FHV%29.md) | Interkantonale Fachhochschulvereinbarung | FHV | 2005-09-01 | 2005-09-01 |
 | [414.121](414.121%20Beschluss%20des%20Regierungsrates%20des%20Kantons%20Schaffhausen%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%E2%80%A6.md) | Beschluss des Regierungsrates des Kantons Schaffhausen über den Beitritt zur Interkantonalen Fachhochschulvereinbarung ab 2005 |  | 2003-09-02 | 2003-09-02 |
