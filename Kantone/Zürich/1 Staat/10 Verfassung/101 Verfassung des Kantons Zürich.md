@@ -3,18 +3,15 @@ canton: "ZH"
 nr: "101"
 title: "Verfassung des Kantons Zürich"
 link: "https://www.lexfind.ch/fe/de/tol/21736"
-version_date: "2018-02-01"
+version_date: "2022-01-01"
 type: "Verfassung"
 in_force_since: "2006-01-01"
 source_format: "pdf"
 ---
 
-# Verfassung des Kantons Zürich 
+# Verfassung des Kantons Zürich
 
-(vom 27. Februar 2005)[^preamble-1][^preamble-2]
-
-[^preamble-1]: OS 60, 185.
-[^preamble-2]: Vom Bund gewährleistet durch Bundesbeschluss vom 15. Dezember 2005 (BBl 2006, 341; OS 61, 11).
+(vom 27. Februar 2005)[^n1][^n2]
 
 ## Präambel
 
@@ -106,12 +103,9 @@ Die Würde des Menschen ist unantastbar.
 
 #### Art. 10 <a id="art-10"></a>
 
-<sup>1</sup> Die Menschenrechte und Grundrechte sind gemäss der Bundesverfassung[^art_10-1], den für die Schweiz verbindlichen internationalen Abkommen und der Kantonsverfassung gewährleistet.
+<sup>1</sup> Die Menschenrechte und Grundrechte sind gemäss der Bundesverfassung[^n4], den für die Schweiz verbindlichen internationalen Abkommen und der Kantonsverfassung gewährleistet.
 
-<sup>2</sup> Die Bestimmungen der Bundesverfassung[^art_10-2] über die Verwirklichung und die Einschränkung der Grundrechte gelten auch für die Grundrechte des kantonalen Rechts.
-
-[^art_10-1]: SR 101.
-[^art_10-2]: SR 101.
+<sup>2</sup> Die Bestimmungen der Bundesverfassung[^n4] über die Verwirklichung und die Einschränkung der Grundrechte gelten auch für die Grundrechte des kantonalen Rechts.
 
 ### Rechtsgleichheit
 
@@ -179,7 +173,7 @@ Jede Person hat das Recht auf Zugang zu amtlichen Dokumenten, soweit nicht über
 
 #### Art. 19 <a id="art-19"></a>
 
-<sup>1</sup> Die Sozialziele der Bundesverfassung[^art_19-1] sind auch Sozialziele des Kantons und der Gemeinden.
+<sup>1</sup> Die Sozialziele der Bundesverfassung[^n4] sind auch Sozialziele des Kantons und der Gemeinden.
 
 <sup>2</sup> Kanton und Gemeinden setzen sich im Weiteren dafür ein, dass
 
@@ -192,8 +186,6 @@ c. ältere Menschen ihr Leben nach ihren Kräften selbstbestimmt gestalten und a
 <sup>3</sup> Kanton und Gemeinden streben die Verwirklichung der Sozialziele im Rahmen ihrer Zuständigkeiten und ihrer verfügbaren Mittel an.
 
 <sup>4</sup> Aus den Sozialzielen können keine unmittelbaren Ansprüche auf staatliche Leistungen abgeleitet werden.
-
-[^art_19-1]: SR 101.
 
 ## 4. Kapitel: Bürgerrecht
 
@@ -359,10 +351,9 @@ b. interkantonale und internationale Verträge, deren Inhalt Gesetzesrang hat;
 
 c. Beschlüsse des Kantonsrates, die durch Gesetz dem Referendum unterstellt sind;
 
-d. Beschlüsse des Kantonsrates über:
+d. Beschlüsse des Kantonsrates über: 1.[^n8] neue einmalige Ausgaben von mehr als 4 Millionen Franken,
 
-- 1. neue einmalige Ausgaben von mehr als 6 Millionen Franken,
-- 2. neue wiederkehrende Ausgaben von jährlich mehr als 600 000 Franken;
+- 2.[^n8] neue wiederkehrende Ausgaben von jährlich mehr als 400 000 Franken;
 
 e. Beschlüsse des Kantonsrates von grundlegender Bedeutung, die langfristige Auswirkungen auf die allgemeinen Lebensgrundlagen haben;
 
@@ -392,7 +383,7 @@ b. zusätzlich zur ganzen Vorlage auch über einzelne Bestimmungen abstimmen zu 
 
 <sup>2</sup> Findet keine Volksabstimmung statt, so gilt die vom Kantonsrat verabschiedete Hauptvorlage.
 
-##### Art. 35<sup>6</sup> <a id="art-35"></a>
+##### Art. 35[^n6] <a id="art-35"></a>
 
 #### Konkurrierende Vorlagen
 
@@ -592,7 +583,7 @@ c. interkantonale und internationale Verträge, soweit nicht der Regierungsrat z
 
 #### Finanzbefugnisse
 
-##### Art. 56 <a id="art-56"></a>
+##### Art. 56[^n8] <a id="art-56"></a>
 
 <sup>1</sup> Der Kantonsrat beschliesst mit einfachem Mehr über:
 
@@ -602,13 +593,13 @@ b. den Steuerfuss für die Staatssteuer;
 
 c. die Genehmigung der Staatsrechnung;
 
-d. die Veräusserung von Vermögenswerten über 3 Millionen Franken, die öffentlichen Zwecken dienen.
+d. die Veräusserung von Vermögenswerten über 4 Millionen Franken, die öffentlichen Zwecken dienen.
 
 <sup>2</sup> Der Zustimmung der Mehrheit aller Mitglieder bedürfen:
 
-a. neue einmalige Ausgaben von mehr als 3 Millionen Franken;
+a. neue einmalige Ausgaben von mehr als 4 Millionen Franken;
 
-b. neue wiederkehrende Ausgaben von jährlich mehr als 300 000 Franken;
+b. neue wiederkehrende Ausgaben von jährlich mehr als 400 000 Franken;
 
 c. Beschlüsse im Rahmen der Budgetberatung, die zu einer höheren Belastung des Kantons gegenüber dem Entwurf des Regierungsrates führen;
 
@@ -724,19 +715,19 @@ Die Mitglieder des Regierungsrates haben in den Verhandlungen des Kantonsrates u
 
 #### Finanzbefugnisse
 
-##### Art. 68 <a id="art-68"></a>
+##### Art. 68[^n8] <a id="art-68"></a>
 
 <sup>1</sup> Der Regierungsrat erarbeitet den Budgetentwurf und die Staatsrechnung.
 
 <sup>2</sup> Er beschliesst im Rahmen des Budgets über:
 
-a. neue einmalige Ausgaben bis 3 Millionen Franken;
+a. neue einmalige Ausgaben bis 4 Millionen Franken;
 
-b. neue wiederkehrende Ausgaben bis jährlich 300 000 Franken;
+b. neue wiederkehrende Ausgaben bis jährlich 400 000 Franken;
 
 c. gebundene Ausgaben.
 
-<sup>3</sup> Er beschliesst über die Veräusserung von Vermögenswerten bis 3 Millionen Franken, die öffentlichen Zwecken dienen.
+<sup>3</sup> Er beschliesst über die Veräusserung von Vermögenswerten bis 4 Millionen Franken, die öffentlichen Zwecken dienen.
 
 #### Interkantonale und internationale Zusammenarbeit
 
@@ -800,13 +791,11 @@ g. äussert sich zu Vernehmlassungsvorlagen und im Hinblick auf aussenpolitische
 
 #### Grundsätze der Gerichtsorganisation
 
-##### Art. 74[^art_74-1] <a id="art-74"></a>
+##### Art. 74[^n5] <a id="art-74"></a>
 
 <sup>1</sup> Die Gerichtsorganisation und das Verfahren gewährleisten eine verlässliche und rasche Rechtsprechung.
 
 <sup>2</sup> Die obersten kantonalen Gerichte sind das Obergericht, das Verwaltungsgericht und das Sozialversicherungsgericht.
-
-[^art_74-1]: Fassung gemäss Änderung vom 10. Mai 2010 (OS 65, 696; ABl 2009, 1489). In Kraft seit 1. Januar 2011. Vom Bund gewährleistet durch Bundesbeschluss vom 29. September 2011 (BBl 2011, 7619).
 
 #### Wahl
 
@@ -818,15 +807,13 @@ g. äussert sich zu Vernehmlassungsvorlagen und im Hinblick auf aussenpolitische
 
 #### Zivil- und Strafrechtspflege
 
-##### Art. 76[^art_76-1] <a id="art-76"></a>
+##### Art. 76[^n5] <a id="art-76"></a>
 
 <sup>1</sup> Für Zivil- und Strafverfahren sieht das Gesetz zwei gerichtliche Instanzen vor. Das Gesetz sieht in begründeten Fällen Ausnahmen vor, wenn das Bundesrecht die Beurteilung durch eine einzige kantonale Instanz zulässt.
 
 <sup>2</sup> Die zweite Instanz prüft umfassend, ob die Vorinstanz das Recht richtig angewandt hat. Sie muss bezüglich der Feststellung des Sachverhaltes mindestens offensichtliche Fehler richtig stellen können.
 
 <sup>3</sup> . . .
-
-[^art_76-1]: Fassung gemäss Änderung vom 10. Mai 2010 (OS 65, 696; ABl 2009, 1489). In Kraft seit 1. Januar 2011. Vom Bund gewährleistet durch Bundesbeschluss vom 29. September 2011 (BBl 2011, 7619).
 
 #### Verwaltungsrechtspflege
 
@@ -1128,7 +1115,7 @@ Kanton und Gemeinden sorgen für eine geordnete Besiedlung, die zweckmässige un
 
 <sup>2</sup> Der Kanton übt die Hoheit über die Staatsstrassen aus.
 
-<sup>2bis</sup> Der Kanton sorgt für ein leistungsfähiges Staatsstrassennetz für den motorisierten Privatverkehr. Eine Verminderung der Leistungsfähigkeit einzelner Abschnitte ist im umliegenden Strassennetz mindestens auszugleichen.<sup>7</sup>
+<sup>2bis</sup> Der Kanton sorgt für ein leistungsfähiges Staatsstrassennetz für den motorisierten Privatverkehr. Eine Verminderung der Leistungsfähigkeit einzelner Abschnitte ist im umliegenden Strassennetz mindestens auszugleichen.[^n7]
 
 <sup>3</sup> Kanton und Gemeinden fördern den öffentlichen Personenverkehr im ganzen Kantonsgebiet.
 
@@ -1528,14 +1515,20 @@ Die Zweckverbände regeln innert vier Jahren nach Inkrafttreten dieser Verfassun
 
 <sup>2</sup> Bis zur Neuregelung des kirchlichen Stimm- und Wahlrechts gelten die Bestimmungen des kantonalen Rechts.
 
-<sup>3</sup> Bis zur Neuregelung der Zuständigkeiten für die Neubildung, den Zusammenschluss und die Auflösung von Kirchgemeinden gelten die Bestimmungen des Gemeindegesetzes[^art_145-1].
-
-[^art_145-1]: LS 131.1.
+<sup>3</sup> Bis zur Neuregelung der Zuständigkeiten für die Neubildung, den Zusammenschluss und die Auflösung von Kirchgemeinden gelten die Bestimmungen des Gemeindegesetzes[^n3].
 
 ### Übergangsbestimmung zur Änderung vom 23. April 2012 (OS 68, 131)
 
 Hat der Kantonsrat vor Inkraftsetzung dieser Verfassungsänderung eine Vorlage beschlossen, so gilt für das Referendum das bisherige Recht.
 
-<sup>6</sup> Aufgehoben durch Änderung vom 23. April 2012 (OS 68, 131; ABl 2011, 3157). In Kraft seit 1. Mai 2013. Vom Bund gewährleistet durch Bundesbeschluss vom 24. September 2014 (BBl 2014, 7859).
+[^n1]: OS 60, 185.
+[^n2]: Vom Bund gewährleistet durch Bundesbeschluss vom 15. Dezember 2005 (BBl 2006, 341; OS 61, 11).
+[^n3]: LS 131.1.
+[^n4]: SR 101.
+[^n5]: Fassung gemäss Änderung vom 10. Mai 2010 (OS 65, 696; ABl 2009, 1489). In Kraft seit 1. Januar 2011. Vom Bund gewährleistet durch Bundesbeschluss vom 29. September 2011 (BBl 2011, 7619).
 
-<sup>7</sup> Eingefügt durch Änderung vom 13. März 2017 (OS 73, 5; ABl 2016-02-05). In Kraft seit 1. Februar 2018. Vom Bund gewährleistet durch Bundesbeschluss vom 17. September 2018 (BBl 2018, 6287).
+[^n6]: Aufgehoben durch Änderung vom 23. April 2012 (OS 68, 131; ABl 2011, 3157). In Kraft seit 1. Mai 2013. Vom Bund gewährleistet durch Bundesbeschluss vom 24. September 2014 (BBl 2014, 7859).
+
+[^n7]: Eingefügt durch Änderung vom 13. März 2017 (OS 73, 5; ABl 2016-02-05). In Kraft seit 1. Februar 2018. Vom Bund gewährleistet durch Bundesbeschluss vom 17. September 2018 (BBl 2018, 6287).
+
+[^n8]: Fassung gemäss Änderung vom 17. August 2020 (OS 76, 371; ABl 2019-05-03). In Kraft seit 1. Januar 2022. Vom Bund gewährleistet durch Bundesbeschluss vom 16. März 2022 (BBl 2022, 780).
