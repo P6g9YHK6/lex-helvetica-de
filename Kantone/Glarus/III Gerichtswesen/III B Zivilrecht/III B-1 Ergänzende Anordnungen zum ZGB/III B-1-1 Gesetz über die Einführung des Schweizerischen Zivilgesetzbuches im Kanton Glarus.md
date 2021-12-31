@@ -4,7 +4,7 @@ nr: "III B/1/1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus"
 short: "Einführungsgesetz zum Zivilgesetzbuch; EG ZGB"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.1.1"
-version_date: "2020-01-01"
+version_date: "2022-01-01"
 type: "Gesetz"
 adopted: "1911-05-07"
 in_force_since: "2002-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Einführungsgesetz zum Zivilgesetzbuch; EG ZGB)
 
-Vom 07.05.1911 (Stand 01.01.2020)
+Vom 07.05.1911 (Stand 01.01.2022)
 
 (Erlassen von der Landsgemeinde am 7. Mai 1911)
 
@@ -136,6 +136,14 @@ Vom 07.05.1911 (Stand 01.01.2020)
 <sup>5</sup> Die in den Absätzen 1 und 3 genannten Funktionen und Tätigkeiten können vom Landrat im Rahmen einer interkantonalen Vereinbarung auch einer Aufsichtsbehörde eines anderen Kantons oder einer gemeinsamen Einrichtung des öffentlichen Rechts übertragen werden.
 
 [^art_15c-1]: GS [III B/4/2/1](https://gesetze.gl.ch/data/III-B.4.2.1/de)
+
+#### Art. 15d <a id="art-15d"></a>
+
+<sup>1</sup> Der Regierungsrat regelt den Vollzug der gerichtlich angeordneten elektronischen Überwachung zum Schutz gewaltbetroffener Personen (Art. 28c Abs. 1 ZGB und Art. 343 Abs. 1<sup>bis</sup> ZPO) in einer Verordnung.
+
+<sup>2</sup> Das zuständige Departement kann die technische Umsetzung beziehungsweise den Vollzug der elektronischen Überwachung einer Stelle ausserhalb der Verwaltung übertragen.
+
+<sup>3</sup> Das Gericht, das die elektronische Überwachung anordnet, auferlegt die Kosten des Vollzugs der überwachten Person unter Berücksichtigung ihrer finanziellen Verhältnisse.
 
 #### Art. 16 … <a id="art-16"></a>
 
@@ -2447,3 +2455,4 @@ LB 4 1
 | 05.05.2019 | 01.07.2019 | Art. 114 Abs. 1 | geändert | SBE 2019 16 |
 | 05.05.2019 | 01.07.2019 | Art. 118 Abs. 1 | geändert | SBE 2019 16 |
 | 05.05.2019 | 01.01.2020 | Art. 227 Abs. 1, 2. | geändert | SBE 2019 20 |
+| 26.01.2022 | 01.01.2022 | Art. 15d | eingefügt | SBE 2022 03 |
