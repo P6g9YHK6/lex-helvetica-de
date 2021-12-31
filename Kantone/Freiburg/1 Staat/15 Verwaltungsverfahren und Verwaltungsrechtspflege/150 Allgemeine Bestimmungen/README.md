@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [150.1](150.1%20Gesetz%20%C3%BCber%20die%20Verwaltungsrechtspflege%20%28VRG%29.md) | Gesetz über die Verwaltungsrechtspflege | VRG | 1992-01-01 | 2021-01-01 ([FR 2020_139](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6247/pdf_file)) |
+| [150.1](150.1%20Gesetz%20%C3%BCber%20die%20Verwaltungsrechtspflege%20%28VRG%29.md) | Gesetz über die Verwaltungsrechtspflege | VRG | 1992-01-01 | 2022-01-01 ([FR 2021_111](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6841/pdf_file)) |
 | [150.12](150.12%20Tarif%20der%20Verfahrenskosten%20und%20Entsch%C3%A4digungen%20in%20der%20Verwaltungsjustiz%20%28Tarif%20VJ%29.md) | Tarif der Verfahrenskosten und Entschädigungen in der Verwaltungsjustiz | Tarif VJ | 1996-07-01 | 2015-07-01 ([FR 2015_057](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4245/pdf_file)) |
 | [150.13](150.13%20Verordnung%20%C3%BCber%20die%20elektronischen%20Verwaltungsverfahren%20%28EVerwVV%29.md) | Verordnung über die elektronischen Verwaltungsverfahren | EVerwVV | 2017-06-01 | 2017-06-01 ([FR 2017_042](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4905/pdf_file)) |
 | [150.14](150.14%20Reglement%20des%20Kantonsgerichts%20%C3%BCber%20den%20elektronischen%20Rechtsverkehr%20im%20verwaltungsrechtlichen%E2%80%A6.md) | Reglement des Kantonsgerichts über den elektronischen Rechtsverkehr im verwaltungsrechtlichen Verfahren |  | 2018-01-01 | 2018-01-01 ([FR 2018_002](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5087/pdf_file)) |
