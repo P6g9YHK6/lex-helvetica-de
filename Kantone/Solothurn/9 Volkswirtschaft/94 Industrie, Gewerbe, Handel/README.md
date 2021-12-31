@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
@@ -16,6 +16,7 @@
 |---|---|---|---|---|
 | [940.11](940.11%20Wirtschafts-%20und%20Arbeitsgesetz%20%28WAG%29.md) | Wirtschafts- und Arbeitsgesetz | WAG | 2016-01-01 | 2021-01-01 |
 | [940.12](940.12%20Verordnung%20zum%20Wirtschafts-%20und%20Arbeitsgesetz%20%28VWAG%29.md) | Verordnung zum Wirtschafts- und Arbeitsgesetz | VWAG | 2016-01-01 | 2021-03-01 |
+| [940.20](940.20%20Gesetz%20%C3%BCber%20H%C3%A4rtefallmassnahmen%20f%C3%BCr%20Unternehmen%20im%20Zusammenhang%20mit%20Covid-19%20%28Covid-19-H%C3%A4rtefallgesetz%29.md) | Gesetz über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Covid-19 | Covid-19-Härtefallgesetz | 2022-01-01 | 2022-01-01 ([SO GS 2022, 1](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1487/pdf_file)) |
 | [941.21](941.21%20Energiegesetz.md) | Energiegesetz |  | 1992-07-01 | 2015-01-01 ([SO GS 2014, 69](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1005/pdf_file)) |
 | [941.22](941.22%20Verordnung%20zum%20Energiegesetz%20%28EnVSO%29.md) | Verordnung zum Energiegesetz | EnVSO | 1994-08-01 | 2011-01-01 |
 | [941.24](941.24%20Verordnung%20zum%20Energiegesetz%20%C3%BCber%20Staatsbeitr%C3%A4ge%20%28EnGVB%29.md) | Verordnung zum Energiegesetz über Staatsbeiträge | EnGVB | 1993-07-01 | 2021-01-01 ([SO GS 2020, 54](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1362/pdf_file)) |
