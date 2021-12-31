@@ -4,7 +4,7 @@ nr: "V A/11/1"
 title: "Polizeigesetz"
 short: "PolG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-A.11.1"
-version_date: "2017-01-01"
+version_date: "2022-01-01"
 type: "Gesetz"
 adopted: "2007-05-06"
 in_force_since: "1988-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PolG)
 
-Vom 06.05.2007 (Stand 01.01.2017)
+Vom 06.05.2007 (Stand 01.01.2022)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -438,9 +438,19 @@ Vom 06.05.2007 (Stand 01.01.2017)
 
 <sup>4</sup> Ergibt die Prüfung, dass es bei der gemeldeten Person an hinreichenden Anzeichen für eine erhöhte Gewaltbereitschaft gegen Dritte fehlt, werden die über sie erhobenen Personendaten gelöscht.
 
+### Art. 32c Datenschutzberatung <a id="art-32c"></a>
+
+<sup>1</sup> Die Kantonspolizei bezeichnet eine für die Datenschutzberatung zuständige Person.
+
+<sup>2</sup> Diese hat folgende Aufgaben:
+
+- a. sie berät und unterstützt die Mitarbeitenden der Kantonspolizei bei der Bearbeitung von Personendaten;
+- b. sie nimmt Datenschutz-Folgenabschätzungen gemäss dem kantonalen Datenschutzrecht vor;
+- c. sie ist Ansprechperson der oder des Beauftragten für Datenschutz und arbeitet mit dieser oder diesem zusammen.
+
 ### Art. 33 Weitere Bestimmungen <a id="art-33"></a>
 
-<sup>1</sup> Der Regierungsrat erlässt nähere ausführende Bestimmungen, insbesondere zum Zweck und Inhalt der Datenbearbeitung, zur Zugriffsberechtigung, zum Datenaustausch mit anderen Behörden und zur Aufbewahrungsdauer und Löschung von Daten und Aufzeichnungen.
+<sup>1</sup> Der Regierungsrat erlässt nähere ausführende Bestimmungen, insbesondere zum Zweck und Inhalt der Datenbearbeitung, zur Zugriffsberechtigung, zum Datenaustausch mit anderen Behörden und zur Aufbewahrungsdauer und Löschung von Daten und Aufzeichnungen. Die Kantonspolizei führt ein Register über ihre Datenbearbeitungstätigkeiten.
 
 <sup>2</sup> …
 
@@ -649,3 +659,5 @@ SBE X/5 279
 | 01.05.2016 | 01.01.2017 | Art. 33 Abs. 1 | geändert | SBE 2016 14 |
 | 01.05.2016 | 01.01.2017 | Art. 33 Abs. 2 | aufgehoben | SBE 2016 14 |
 | 01.05.2016 | 01.01.2017 | Art. 34a | eingefügt | SBE 2016 14 |
+| 05.09.2021 | 01.01.2022 | Art. 32c | eingefügt | SBE 2021 31 |
+| 05.09.2021 | 01.01.2022 | Art. 33 Abs. 1 | geändert | SBE 2021 31 |
