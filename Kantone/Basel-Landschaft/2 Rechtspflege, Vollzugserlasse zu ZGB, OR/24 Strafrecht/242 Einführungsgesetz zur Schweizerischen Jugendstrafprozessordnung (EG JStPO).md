@@ -4,7 +4,7 @@ nr: "242"
 title: "Einführungsgesetz zur Schweizerischen Jugendstrafprozessordnung"
 short: "EG JStPO"
 link: "https://www.lexfind.ch/fe/de/tol/2821"
-version_date: "2011-01-01"
+version_date: "2022-01-01"
 type: "Gesetz"
 in_force_since: "2006-01-01"
 source_format: "pdf"
@@ -14,7 +14,7 @@ source_format: "pdf"
 
 # Einführungsgesetz zur Schweizerischen Jugendstrafprozessordnung (EG JStPO)
 
-Vom 23. September 2010 (Stand 1. Januar 2011)
+Vom 23. September 2010 (Stand 1. Januar 2022)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:<sup>1)</sup>
 
@@ -32,7 +32,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:<sup>1)</sup>
 
 ### § 3 Verhältnis zum Einführungsgesetz zur Schweizerischen Strafprozessordnung (EG StPO) <a id="art-3"></a>
 
-<sup>1</sup> Die Bestimmungen des EG StPO gelten auch für Verfahren betreffend Jugendliche, sofern keine besonderen Bestimmungen bestehen. Sie sind im Lichte der Grundsätze von Art. 4 JStPO auszulegen.
+<sup>1</sup> Die Bestimmungen des EG StPO gelten auch für Verfahren betreffend Jugendliche, sofern keine besonderen Bestimmungen bestehen. Sie sind im Lichte der Grundsätze von Art. 4 JStPO auszulegen.
 
 ### § 4 Bezugsperson <a id="art-4"></a>
 
@@ -46,7 +46,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:<sup>1)</sup>
 
 1\) Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 25. November 2010. 2) <sup>SR 312.1</sup>
 
-GS 37.0266 * Änderungstabellen am Schluss des Erlasses
+GS 37.0266 * Änderungstabellen am Schluss des Erlasses 2
 
 <sup>2</sup> Die Mitarbeiterinnen und Mitarbeiter des Jugenddienstes der Polizei unterstehen in ihrer Tätigkeit gegenüber jugendlichen Angeschuldigten der Weisungsbefugnis der Jugendanwaltschaft und den Bestimmungen über das Strafverfahren gegen Jugendliche.
 
@@ -54,7 +54,7 @@ GS 37.0266 * Änderungstabellen am Schluss des Erlasses
 
 ### § 6 Jugendanwaltschaft (Artikel 6 JStPO) <a id="art-6"></a>
 
-<sup>1</sup> Untersuchungsbehörde nach Art. 6 JStPO ist die Jugendanwaltschaft.
+<sup>1</sup> Untersuchungsbehörde nach Art. 6 JStPO ist die Jugendanwaltschaft.
 
 <sup>2</sup> Die Jugendanwaltschaft trägt im Rahmen ihres Auftrags und im Verbund mit anderen Behörden und Fachstellen zur Prävention von Jugendgewalt und Jugendkriminalität bei.
 
@@ -70,13 +70,13 @@ GS 37.0266 * Änderungstabellen am Schluss des Erlasses
 
 ### § 9 Aufsicht (§ 5 EG StPO) <a id="art-9"></a>
 
-<sup>1</sup> Der Regierungsrat übt die Aufsicht über die Jugendanwaltschaft aus. Im Bereich der Strafverfolgung zieht sie dafür die Fachkommission gemäss § 5 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung<sup>1)</sup> bei.
+<sup>1</sup> Der Regierungsrat übt die Aufsicht über die Jugendanwaltschaft aus. Im Bereich der Strafverfolgung zieht sie dafür die Fachkommission gemäss § 5 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung<sup>3)</sup> bei.
 
 ### § 10 Gebühren (Artikel 416 ff. StPO; § 6 EG StPO) <a id="art-10"></a>
 
-<sup>1</sup> Die Jugendanwaltschaft kann für ihre Verrichtungen Gebühren bis 20'000 Franken, ausnahmsweise bis 100'000 Franken erheben.
+<sup>1</sup> Die Jugendanwaltschaft kann für ihre Verrichtungen Gebühren bis 20'000 Franken, ausnahmsweise bis 100'000 Franken erheben.
 
-1\) <sup>SR 312.0</sup>
+3\) <sup>SR 312.0</sup>
 
 GS 37.0266 * Änderungstabellen am Schluss des Erlasses 3
 
@@ -102,6 +102,16 @@ GS 37.0266 * Änderungstabellen am Schluss des Erlasses 3
 
 <sup>1</sup> Der Regierungsrat erlässt die Dienstordnung der Jugendanwaltschaft.
 
+### § 14a <sup>*</sup> Datenschutzberatung <a id="art-14a"></a>
+
+<sup>1</sup> Die Jugendanwaltschaft bezeichnet eine Datenschutzberaterin oder einen Datenschutzberater.
+
+<sup>2</sup> Sie oder er: a. berät und unterstützt bei der Bearbeitung von Personendaten, b. nimmt Datenschutz-Folgenabschätzungen vor (§ 11a Informations- und Datenschutzgesetz, IDG<sup>4)</sup>) und c. arbeitet mit der Aufsichtsstelle Datenschutz (§ 35 IDG) zusammen.
+
+4\) <sup>SGS</sup>
+
+GS 37.0266 * Änderungstabellen am Schluss des Erlasses 4
+
 ## 3 Gerichte
 
 ### § 15 Präsidium des Jugendgerichts (Artikel 34 Absatz 3 JStPO) <a id="art-15"></a>
@@ -114,8 +124,6 @@ GS 37.0266 * Änderungstabellen am Schluss des Erlasses 3
 
 <sup>2</sup> Die Dreierkammer des Kantonsgerichts, Abteilung Strafrecht, behandelt Verfahren in Jugendstrafsachen vordringlich.
 
-GS 37.0266 * Änderungstabellen am Schluss des Erlasses 4
-
 ## 4 Einzelne Bestimmungen
 
 ### § 17 Mitteilungen an andere Behörden (Artikel 75 StPO, § 29 EG StPO) <a id="art-17"></a>
@@ -124,7 +132,7 @@ GS 37.0266 * Änderungstabellen am Schluss des Erlasses 4
 
 <sup>2</sup> Mitteilungen an Behörden und ausserkantonale Amtsstellen sind zulässig, wenn die Informationen zur Erfüllung einer gesetzlichen Aufgabe benötigt werden.
 
-<sup>3</sup> Erfolgen Mitteilungen nach Absatz 1, sind die empfangenden Behörden und Amtsstellen ihrerseits zur Geheimhaltung zu verpflichten.
+<sup>3</sup> Erfolgen Mitteilungen nach Absatz 1, sind die empfangenden Behörden und Amtsstellen ihrerseits zur Geheimhaltung zu verpflichten.
 
 ### § 18 Benachrichtigung bei vorläufiger Festnahme oder Verhaftung (Artikel 27f. JStPO) <a id="art-18"></a>
 
@@ -136,77 +144,97 @@ GS 37.0266 * Änderungstabellen am Schluss des Erlasses 4
 
 <sup>1</sup> Der Vollzug der Untersuchungs- und Sicherheitshaft kann auch mittels Einweisung in ein Heim, eine Heilanstalt oder eine geeignete Familie erfolgen.
 
+GS 37.0266 * Änderungstabellen am Schluss des Erlasses 5
+
 ### § 20 Durchführung der Mediation (Artikel 17 JStPO) <a id="art-20"></a>
 
-<sup>1</sup> Die von der Jugendanwaltschaft mit dem Mediationsverfahren nach Artikel 17 JStPO Beauftragten klären mit den beschuldigten Jugendlichen, deren gesetzlichen Vertretung und den geschädigten Personen ab, ob ein Mediationsverfahren durchführbar ist.
+<sup>1</sup> Die von der Jugendanwaltschaft mit dem Mediationsverfahren nach Artikel 17 JStPO Beauftragten klären mit den beschuldigten Jugendlichen, deren gesetzlichen Vertretung und den geschädigten Personen ab, ob ein Mediationsverfahren durchführbar ist.
 
 <sup>2</sup> Am Mediationsverfahren nehmen die beschuldigten Jugendlichen und die geschädigten Personen teil. Deren Vertretungen können zum Mediationsverfahren zugelassen werden, wenn es für das Mediationsverfahren nützlich erscheint.
 
 <sup>3</sup> Kommt im Mediationsverfahren eine Einigung zustande, wird die getroffene Vereinbarung schriftlich festgehalten und von den beschuldigten Jugendlichen, deren gesetzlichen Vertretung und den geschädigten Personen unterzeichnet. Die beschuldigten Jugendlichen, deren gesetzlichen Vertretung, die geschädigten Personen und die Jugendanwaltschaft erhalten je ein Exemplar der unterzeichneten Vereinbarung.
 
-GS 37.0266 * Änderungstabellen am Schluss des Erlasses 5
-
 ### § 21 Arbeitsleistungen (Artikel 42 Abs. 2 JStPO) <a id="art-21"></a>
 
-<sup>1</sup> Der Vollzug von Arbeitsleistungen bei Jugendlichen bis zum vollendeten 15. Altersjahr kann durch die Vormundschaftsbehörde der Wohnsitzgemeinde übernommen werden.
+<sup>1</sup> Der Vollzug von Arbeitsleistungen bei Jugendlichen bis zum vollendeten 15. Altersjahr kann durch die Vormundschaftsbehörde der Wohnsitzgemeinde übernommen werden.
 
 ## 5 Änderung und Aufhebung bisherigen Rechts
 
 ### § 22 Änderung bisherigen Rechts <a id="art-22"></a>
 
-<sup>1</sup> Das Gesetz vom 22. Februar 2001<sup>1)</sup> über die Organisation der Gerichte und der Strafverfolgungsbehörden (Gerichtsorganisationsgesetz, GOG) wird wie folgt geändert: ...<sup>2)</sup>
+<sup>1</sup> Das Gesetz vom 22. Februar 2001<sup>5)</sup> über die Organisation der Gerichte und der Strafverfolgungsbehörden (Gerichtsorganisationsgesetz, GOG) wird wie folgt geändert: ...<sup>6)</sup>
 
-<sup>2</sup> Das Gesetz vom 28. Mai 1970<sup>3)</sup> über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...<sup>4)</sup>
+<sup>2</sup> Das Gesetz vom 28. Mai 1970<sup>7)</sup> über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...<sup>8)</sup>
 
 ### § 23 Aufhebung bisherigen Rechts <a id="art-23"></a>
 
-<sup>1</sup> Das Gesetz vom 13. Dezember 2006<sup>5)</sup> über das Jugendstrafverfahren (JStVG) wird aufgehoben.
+<sup>1</sup> Das Gesetz vom 13. Dezember 2006<sup>9)</sup> über das Jugendstrafverfahren (JStVG) wird aufgehoben.
+
+| 5) | GS 34.161, SGS 170 |
+|---|---|
+| 6) | GS 37.270 |
+| 7) | GS 24.293, SGS 180 |
+| 8) | GS 37.270 |
+| 9) | GS 36.35, SGS 242 GS 37.0266 |
+| * Änderungstabellen am Schluss des Erlasses |  |
+
+6
 
 ## 6 Schlussbestimmung
 
 ### § 24 Inkrafttreten <a id="art-24"></a>
 
-<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes<sup>6)</sup>.
+<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes<sup>10)</sup>.
 
-| 1) | GS 34.161, SGS 170 |
-|---|---|
-| 2) | GS 37.270 |
-| 3) | GS 24.293, SGS 180 |
-| 4) | GS 37.270 |
-| 5) | GS 36.35, SGS 242 |
-| 6) | Vom Regierungsrat am 30. November 2010 auf den 1. Januar 2011 in Kraft gesetzt. GS 37.0266 |
-| * Änderungstabellen am Schluss des Erlasses |  |
-
-6
-
-Änderungstabelle - Nach Beschluss
-
-| Beschluss | Inkraft seit | Element | Wirkung | Publiziert mit |
-|---|---|---|---|---|
-| 23.09.2010 | 01.01.2011 | Erlass | Erstfassung | GS 37.0266 |
+10\) Vom Regierungsrat am 30. November 2010 auf den 1. Januar 2011 in Kraft gesetzt.
 
 GS 37.0266 * Änderungstabellen am Schluss des Erlasses 7
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Beschlussdatum
 
-| Element | Beschluss | Inkraft seit | Wirkung | Publiziert mit |
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 23.09.2010 | 01.01.2011 | Erlass | Erstfassung | GS 37.0266 |
+| 14.01.2021 | 01.01.2022 | § 14a | eingefügt | GS 2021.106 |
+| 14.01.2021 | 01.01.2022 | Anhang 1 | Name und Inhalt geändert | GS 2021.106 |
+
+GS 37.0266 * Änderungstabellen am Schluss des Erlasses 8
+
+Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 23.09.2010 | 01.01.2011 | Erstfassung | GS 37.0266 |
 
-GS 37.0266 * Änderungstabellen am Schluss des Erlasses Erlasstitel: Einführungsgesetz
+### § 14a <sup>14.01.2021</sup> <sup>01.01.2022</sup> eingefügt <sup>GS 2021.106</sup> <a id="art-14a-2"></a>
 
-zur Schweizerischen Jugendstrafprozessordnung Mit diesem Gesetz aufgehoben wurde:
+| Anhang 1 | 14.01.2021 | 01.01.2022 | Name und Inhalt geändert | GS 2021.106 |
+|---|---|---|---|---|
 
-|  | (EG JStPO) |  |
-|---|---|---|
-| SGS-Nr. | 242 Erlasstitel | Gesetz über das Jugendstrafverfahren |
-| GS-Nr. | 37.0266 SGS-Nr. | 242 |
-| Erlassdatum | 23. September 2010 (LRV 2010-159) GS-Nr. | 36.35 |
-| In Kraft seit | 1. Januar 2011 Erlassdatum | 13. Dezember 2006 |
+GS 37.0266 * Änderungstabellen am Schluss des Erlasses Vademecum SGS 242
 
-\> Übersicht Systematische Gesetzessammlung des Kantons BL Dauer In Kraft ab 1. März 2007; www.bl.ch aufgehoben mit Wirkung ab 1. Januar 2011 Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+| Erlasstitel: | Einführungsgesetz zur Schweizerischen Jugendstrafprozessordnung (EG JStPO) |
+|---|---|
+| SGS-Nr. | 242 |
+| GS-Nr. | 37.0266 |
+| Erlassdatum | 23.09.2010 (2010/159, EG JStPO) |
+| In Kraft seit | 01.01.2011 |
+
+\> Übersicht Gesetzessammlung des Kantons BL www.bl.ch Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
 
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 
-| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
-|---|---|---|---|
+| Datum | GS-Nr. | In Kraft seit Bemerkungen |
+|---|---|---|
+
+14.01.2020 2021.106 01.01.2022 2020/477, Anpassung an europ. Datenschutzrecht
+
+## Mit diesem Gesetz aufgehoben wurde: Erlasstitel Gesetz über das Jugendstrafverfahren 
+
+GS-Nr. 242
+
+GS-Nr. 36.35
+
+Erlassdatum 13.12.2006 (2006/196, Revision Gesetz Jugendstrafrechtspflege)
+
+Dauer 01.03.2007-31.12.2010
