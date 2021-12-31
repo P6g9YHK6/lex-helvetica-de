@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [RiE 132.100](RiE%20132.100%20Ordnung%20der%20politischen%20Rechte%20in%20der%20Einwohnergemeinde%20Riehen%20%28Ordnung%20politische%20Rechte%2C%20OPR%29.md) | Ordnung der politischen Rechte in der Einwohnergemeinde Riehen | Ordnung politische Rechte, OPR | 2003-10-31 | 2017-11-16 ([BS 2017-194](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/459/pdf_file)) |
+| [RiE 132.100](RiE%20132.100%20Ordnung%20der%20politischen%20Rechte%20in%20der%20Einwohnergemeinde%20Riehen%20%28Ordnung%20politische%20Rechte%2C%20OPR%29.md) | Ordnung der politischen Rechte in der Einwohnergemeinde Riehen | Ordnung politische Rechte, OPR | 2003-10-31 | 2022-01-01 ([BS RS-BS10-0000000050](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1215/pdf_file)) |
 | [RiE 132.110](RiE%20132.110%20Reglement%20der%20politischen%20Rechte%20in%20der%20Einwohnergemeinde%20Riehen%20%28Reglement%20politische%20Rechte%2C%20RPR%29.md) | Reglement der politischen Rechte in der Einwohnergemeinde Riehen | Reglement politische Rechte, RPR | 2011-01-01 | 2015-06-11 |
