@@ -4,7 +4,7 @@ nr: "265"
 title: "Verordnung über die Kosten in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 short: "Justiz-Kostenverordnung, JusKV"
 link: "https://srl.lu.ch/app/de/texts_of_law/265"
-version_date: "2017-07-01"
+version_date: "2022-01-01"
 type: "Verordnung"
 adopted: "2013-03-26"
 in_force_since: "2004-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Justiz-Kostenverordnung, JusKV)
 
-vom 26.03.2013 (Stand 01.07.2017)
+vom 26.03.2013 (Stand 01.01.2022)
 
 Das Kantonsgericht des Kantons Luzern,
 
@@ -340,8 +340,13 @@ beschliesst:
 <sup>1</sup> Es werden folgende Gebühren verrechnet:
 
 - a. nachträgliche Akteneinsicht · Fr. 20.– bis Fr. 100.–
-- b. Abgabe eines anonymisierten Urteils/Entscheids · Fr. 5.– pro Seite
-- c. Abgabe eines nicht anonymisierten Urteils/Entscheids · Fr. 1.– pro Seite
+- b. Abgabe eines anonymisierten Urteils/Entscheids
+  - 1. Seite 1–5 · Fr. 5.– pro Seite
+  - 2. Seite 6–50 · Fr. 1.– pro Seite
+  - 3. ab Seite 51 · Fr. 0.50 pro Seite
+- c. Abgabe eines nicht anonymisierten Urteils/Entscheids
+  - 1. Seite 1–50 · Fr. 1.– pro Seite
+  - 2. ab Seite 51 · Fr. 0.50 pro Seite
 - d. Rechtskrafts- bzw. Vollstreckbarkeitsbescheinigungen (mehr als 3 Monate nach Zustellung Urteil/Entscheid) · Fr. 20.– bis Fr. 50.–
 - e. Kopieren von Schriftstücken
   - 1. A4-Kopie schwarz-weiss · Fr. –.50 pro Kopie
@@ -393,3 +398,10 @@ G 2013 116
 | 12.06.2017 | 01.07.2017 | § 23 | Titel geändert | G 2017-069 |
 | 12.06.2017 | 01.07.2017 | § 23 Abs. 5 | eingefügt | G 2017-069 |
 | 12.06.2017 | 01.07.2017 | § 32 Abs. 4 | eingefügt | G 2017-069 |
+| 23.11.2021 | 01.01.2022 | § 36 Abs. 1, b. | geändert | G 2021-081 |
+| 23.11.2021 | 01.01.2022 | § 36 Abs. 1, b., 1. | eingefügt | G 2021-081 |
+| 23.11.2021 | 01.01.2022 | § 36 Abs. 1, b., 2. | eingefügt | G 2021-081 |
+| 23.11.2021 | 01.01.2022 | § 36 Abs. 1, b., 3. | eingefügt | G 2021-081 |
+| 23.11.2021 | 01.01.2022 | § 36 Abs. 1, c. | geändert | G 2021-081 |
+| 23.11.2021 | 01.01.2022 | § 36 Abs. 1, c., 1. | eingefügt | G 2021-081 |
+| 23.11.2021 | 01.01.2022 | § 36 Abs. 1, c., 2. | eingefügt | G 2021-081 |
