@@ -3,7 +3,7 @@ canton: "LU"
 nr: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 link: "https://srl.lu.ch/app/de/texts_of_law/432"
-version_date: "2021-09-01"
+version_date: "2022-01-01"
 type: "Verordnung"
 adopted: "2006-06-06"
 in_force_since: "2006-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung
 
-vom 06.06.2006 (Stand 01.09.2021)
+vom 06.06.2006 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -687,11 +687,9 @@ beschliesst:
 
 #### § 73 Kosten <a id="art-73"></a>
 
-<sup>1</sup> Die Information und Beratung für Jugendliche und Erwachsene bis zum vollendeten 25. Altersjahr sowie die Information an Bildungseinrichtungen sind kostenlos.
+<sup>1</sup> Die Information und Beratung für Jugendliche und Erwachsene sowie die Information an Bildungseinrichtungen sind kostenlos.
 
-<sup>2</sup> Erwachsene ab dem vollendeten 25. Altersjahr haben für Angebote die vom Regierungsrat festgelegten Gebühren[^art_73-1] zu entrichten.
-
-[^art_73-1]: Beschluss des Regierungsrates über die Gebühren für die Angebote der Berufs-, Studien- und Laufbahnberatung vom 4. September 2018, SRL Nr. [426](https://srl.lu.ch/data/426/de).
+<sup>2</sup> …
 
 ### 7.2 Schulberatung (schulpsychologische Dienste)
 
