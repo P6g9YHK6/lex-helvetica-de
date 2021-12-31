@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [331.1](331.1%20Verordnung%20%C3%BCber%20das%20automatisierte%20Strafregister.md) | Verordnung über das automatisierte Strafregister |  | 2000-05-09 | 2016-01-01 |
+| [331.1](331.1%20Verordnung%20%C3%BCber%20das%20Strafregister.md) | Verordnung über das Strafregister |  | 2000-05-09 | 2022-01-01 |
