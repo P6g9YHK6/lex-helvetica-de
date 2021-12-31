@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [813.500](813.500%20Altersbetreuungs-%20und%20Pflegegesetz%20%28AbPG%29.md) | Altersbetreuungs- und Pflegegesetz | AbPG | 2006-01-01 | 2013-01-01 |
-| [813.501](813.501%20Verordnung%20zum%20Altersbetreuungs-%20und%20Pflegegesetz%20%28AbPV%29.md) | Verordnung zum Altersbetreuungs- und Pflegegesetz | AbPV | 2000-04-01 | 2021-01-01 |
+| [813.501](813.501%20Verordnung%20zum%20Altersbetreuungs-%20und%20Pflegegesetz%20%28AbPV%29.md) | Verordnung zum Altersbetreuungs- und Pflegegesetz | AbPV | 2000-04-01 | 2022-01-01 |
