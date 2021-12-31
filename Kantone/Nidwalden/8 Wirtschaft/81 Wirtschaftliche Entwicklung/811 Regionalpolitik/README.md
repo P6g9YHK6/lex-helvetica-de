@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -11,4 +11,3 @@
 | [811.1](811.1%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Wirtschaft%20%28Wirtschaftsf%C3%B6rderungsgesetz%2C%20WFG%29.md) | Gesetz über die Förderung der Wirtschaft | Wirtschaftsförderungsgesetz, WFG | 2002-01-01 | 2016-01-01 |
 | [811.2](811.2%20Landratsbeschluss%20%C3%BCber%20den%20Rahmenkredit%20zur%20Finanzierung%E2%80%A6%20%28Kantonales%20Covid-19-H%C3%A4rtefallgesetz%29.md) | Landratsbeschluss über den Rahmenkredit zur Finanzierung von Härtefallmassnahmen für Unternehmen | Kantonales Covid-19-Härtefallgesetz | 2021-02-23 | 2021-02-23 |
 | [811.21](811.21%20Vollzugsverordnung%20zum%20Landratsbeschluss%20%C3%BCber%20den%20Rahmenkredit%E2%80%A6%20%28Kantonale%20Covid-19-H%C3%A4rtefallverordnung%29.md) | Vollzugsverordnung zum Landratsbeschluss über den Rahmenkredit zur Finanzierung von Härtefallmassnahmen für Unternehmen | Kantonale Covid-19-Härtefallverordnung | 2021-01-01 | 2021-10-01 |
-| [811.4](811.4%20Notverordnung%20zur%20Zusatzfinanzierung%20von%20H%C3%A4rtefallmassnahmen%20f%C3%BCr%20Unternehmen.md) | Notverordnung zur Zusatzfinanzierung von Härtefallmassnahmen für Unternehmen | Covid-19-Zusatzfinanzierungsnotverordnung | 2021-02-24 | 2021-04-06 |
