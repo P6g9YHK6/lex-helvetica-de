@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [411.000](411.000%20Schulgesetz%20%28SchG%29.md) | Schulgesetz | SchG | 2005-02-08 | 2017-10-23 |
-| [411.010](411.010%20Schulverordnung%20%28SchV%29.md) | Schulverordnung | SchV | 2005-02-08 | 2017-10-23 |
+| [411.010](411.010%20Schulverordnung%20%28SchV%29.md) | Schulverordnung | SchV | 2005-02-08 | 2022-01-01 |
 | [411.011](411.011%20Standeskommissionsbeschluss%20zum%20Schulgesetz%20%28StKB%20SchG%29.md) | Standeskommissionsbeschluss zum Schulgesetz | StKB SchG | 2005-08-01 | 2021-08-01 |
 | [411.012](411.012%20Landesschulkommissionsbeschluss%20zum%20Schulgesetz%20%28LSKB%20SchG%29.md) | Landesschulkommissionsbeschluss zum Schulgesetz | LSKB SchG | 2005-12-07 | 2020-08-01 |
 | [411.013](411.013%20Landesschulkommissionsbeschluss%20zum%20Schulbetrieb%20der%20Volksschule%20w%C3%A4hrend%E2%80%A6%20%28LSKB%20COVID-19%20Volksschule%29.md) | Landesschulkommissionsbeschluss zum Schulbetrieb der Volksschule während der Corona-Pandemie | LSKB COVID-19 Volksschule | 2020-05-04 | 2020-05-04 |
