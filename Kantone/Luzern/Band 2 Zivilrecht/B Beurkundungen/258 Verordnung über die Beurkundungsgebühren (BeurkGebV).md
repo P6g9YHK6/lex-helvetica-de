@@ -4,7 +4,7 @@ nr: "258"
 title: "Verordnung über die Beurkundungsgebühren"
 short: "BeurkGebV"
 link: "https://srl.lu.ch/app/de/texts_of_law/258"
-version_date: "2012-07-01"
+version_date: "2022-01-01"
 type: "Verordnung"
 adopted: "1973-11-24"
 in_force_since: "2005-07-01"
@@ -15,11 +15,11 @@ source_format: "lexwork"
 
 (BeurkGebV)
 
-vom 24.11.1973 (Stand 01.07.2012)
+vom 24.11.1973 (Stand 01.01.2022)
 
-Das Obergericht des Kantons Luzern,
+Das Kantonsgericht des Kantons Luzern,
 
-in Vollziehung der §§ 52 Absatz 2 und 63 Absatz 1 des Gesetzes über die öffentlichen Beurkundungen vom 18. September 1973[^preamble-1],
+in Vollziehung der §§ 52a Absatz 2, 52b Absatz 6, 53 Absatz 3 und 63 Absatz 1 des Gesetzes über die öffentlichen Beurkundungen vom 18. September 1973[^preamble-1],
 
 beschliesst:
 
@@ -33,11 +33,15 @@ beschliesst:
 
 ### § 2 Bemessung <a id="art-2"></a>
 
-<sup>1</sup> Die Gebühr bemisst sich nach festen Ansätzen, nach dem Wert oder nach einem Gebührenrahmen.
+<sup>1</sup> …
 
-<sup>2</sup> Ist der Wert massgebend, so richtet sich die Gebühr nach den in Abschnitt B festgesetzten Bruchteilen.
+<sup>2</sup> …
 
-<sup>3</sup> Wo die Verordnung einen Gebührenrahmen aufstellt, sind für die Berechnung der Gebühr die Bedeutung und die Schwierigkeit der Sache, der Arbeitsaufwand und die Zeitdauer der Inanspruchnahme massgebend.
+<sup>3</sup> Legt diese Verordnung einen Gebührenrahmen fest, bemisst sich die Gebühr nach dem gebotenen Zeitaufwand.
+
+<sup>4</sup> Der Stundenansatz der Urkundsperson beträgt Fr. 180.– bis Fr. 300.–. Für die Bemessung ist insbesondere die Bedeutung und Schwierigkeit der Sache sowie die übernommene Verantwortung massgebend.
+
+<sup>5</sup> Die Sekretariatsarbeiten sind im Grundansatz inbegriffen. Der Stundenansatz für die Tätigkeit von Notariatsangestellten (Sachbearbeiter, juristischer Mitarbeiter) beträgt Fr. 70.– bis Fr. 160.–.
 
 ### § 3 Gegenstand der Gebühr <a id="art-3"></a>
 
@@ -47,6 +51,8 @@ beschliesst:
 
 - a. das Entgelt für weitere Vorbereitungsarbeiten, wie Parzellierungen (einschliesslich Bereinigung von Dienstbarkeiten), Pfandentlassungen, Baulandumlegungen durch privatrechtliche Vereinbarung, Verfassen von Nutzungs- und Verwaltungsordnungen für Stockwerk- oder Miteigentümergemeinschaften, Gesellschaftsstatuten, Sacheinlage- und Fusionsverträgen;
 - b. das Entgelt für Folgearbeiten, wie Ermitteln der vorkaufsberechtigten Personen und Mitteilung des Vorkaufsfalles, Einreichen einer Verfügung von Todes wegen zur amtlichen Aufbewahrung, Abklärungen im Hinblick auf Wertgrenzen und die Zustimmungsbedürftigkeit eines Rechtsgeschäftes, Einholen von Zustimmungserklärungen, Gesuche um Genehmigung eines Rechtsgeschäftes oder um Feststellung einer Behörde im Hinblick auf die Genehmigungsbedürftigkeit eines Rechtsgeschäftes, Gesuch um Schatzungsverteilung, Treuhandfunktionen beim Vollzug beurkundeter Geschäfte.
+
+<sup>2<sup>bis</sup></sup> Die nicht in der Gebühr inbegriffenen Arbeiten nach Absatz 2 werden nach dem gebotenen Zeitaufwand entschädigt.
 
 <sup>3</sup> Die Beurkundung aufgrund einer dem Notar in Reinschrift vorgelegten Urkunde hat keine Ermässigung der Gebühr zur Folge.
 
@@ -64,13 +70,15 @@ beschliesst:
 - a. wenn die öffentliche Beurkundung nicht zum Abschluss gelangt;
 - b. wenn ein Notar im gleichen Sachzusammenhang zahlreiche gleichartige Rechtsgeschäfte zu beurkunden hat.
 
+<sup>2</sup> Bei Gebühren, die sich nach einem Gebührenrahmen richten, kann in Ausnahmefällen, insbesondere in Fällen gemäss Absatz 1b, die Mindestgebühr unterschritten werden.
+
 ### § 6 Vorvertrag <a id="art-6"></a>
 
 <sup>1</sup> Die Gebühr für die Beurkundung eines Vorvertrags richtet sich nach derjenigen für den Hauptvertrag. Wird dieser vom gleichen Notar beurkundet, so beträgt die Gebühr für den Hauptvertrag die Hälfte.
 
 ### § 7 Verlängerung eines zeitlich befristeten Vertrags <a id="art-7"></a>
 
-<sup>1</sup> Die Gebühr für die Verlängerung eines zeitlich befristeten Vertrags beträgt einen Drittel derjenigen des ursprünglichen Vertrags.
+<sup>1</sup> Bei der Verlängerung eines zeitlich befristeten Vertrags beträgt die Gebühr Fr. 100.– bis Fr. 1000.–.
 
 ### § 8 Mehrere Rechtsgeschäfte <a id="art-8"></a>
 
@@ -94,25 +102,27 @@ beschliesst:
 
 #### § 11 Unterschrift, Handzeichen <a id="art-11"></a>
 
-<sup>1</sup> Bei der Beglaubigung einer Unterschrift beträgt die Gebühr Fr. 30.– bis Fr. 50.–.
+<sup>1</sup> Bei der Beglaubigung einer Unterschrift beträgt die Gebühr Fr. 30.–.
 
 <sup>2</sup> Bei gleichzeitiger Beglaubigung mehrerer Unterschriften auf demselben Schriftstück beträgt die Gebühr für die zweite und jede weitere Unterschrift Fr. 10.–.
 
 <sup>3</sup> Dasselbe gilt bei der Beglaubigung von Handzeichen.
 
-#### § 12 Von Dritten hergestellte Kopien und Auszüge <a id="art-12"></a>
+#### § 12 Von Dritten hergestellte Kopien und dergleichen <a id="art-12"></a>
 
-<sup>1</sup> Bei der Beglaubigung von Kopien (Abschriften, Fotokopien, Durchschlagskopien usw.) oder Auszügen (Buch-, Protokollauszügen usw.), welche der Urkundsperson vorgelegt werden, beträgt die Gebühr Fr. 20.– für die erste und Fr. 5.– für jede weitere Seite.
+<sup>1</sup> Bei der Beglaubigung von Kopien, Abschriften, Auszügen und dergleichen, welche der Urkundsperson vorgelegt werden, beträgt die Gebühr Fr. 20.– für die erste und Fr. 5.– für jede weitere Seite.
 
-#### § 13 Von der Urkundsperson hergestellte Kopien und Auszüge <a id="art-13"></a>
+#### § 13 Von der Urkundsperson hergestellte Kopien und dergleichen <a id="art-13"></a>
 
-<sup>1</sup> Bei der Beglaubigung von Kopien und Auszügen, welche die Urkundsperson selbst hergestellt hat, beträgt die Gebühr Fr. 10.– für die erste und Fr. 2.– für jede weitere Seite.
+<sup>1</sup> Bei der Beglaubigung von Kopien, Abschriften, Auszügen und dergleichen, welche die Urkundsperson selbst hergestellt hat, beträgt die Gebühr Fr. 10.– für die erste und Fr. 2.– für jede weitere Seite.
 
-<sup>2</sup> Das Erstellen der Kopien und Auszüge ist in dieser Gebühr nicht enthalten.
+<sup>2</sup> Das Erstellen der Kopien und dergleichen ist in dieser Gebühr nicht enthalten.
 
 #### § 14 Übersetzung <a id="art-14"></a>
 
 <sup>1</sup> Bei der Beglaubigung einer Übersetzung beträgt die Gebühr Fr. 30.– für die erste und Fr. 15.– für jede weitere Seite.
+
+<sup>1<sup>bis</sup></sup> Bei der Beglaubigung einer Übersetzung, für deren Richtigkeit ein Übersetzer mit seiner Unterschrift bürgt, beträgt die Gebühr Fr. 30.–.
 
 <sup>2</sup> Stammt die Übersetzung von der Urkundsperson selber, so kann hiefür ein Zuschlag nach Zeitaufwand und Schwierigkeit berechnet werden.
 
@@ -125,6 +135,8 @@ beschliesst:
 ##### § 15 Stiftungen <a id="art-15"></a>
 
 <sup>1</sup> Bei der Errichtung einer Stiftung unter Lebenden (Art. 81 ZGB) beträgt die Gebühr Fr. 500.– bis Fr. 3000.–.
+
+<sup>2</sup> Bei der Abänderung einer Stiftungsurkunde beträgt die Gebühr Fr. 100.– bis Fr. 1000.– .
 
 ##### § 16 Ehevertrag, Vermögensvertrag <a id="art-16"></a>
 
@@ -141,7 +153,7 @@ beschliesst:
 - a. 2 ‰ vom Inventarwert bis Fr. 200 000.–
 - b. plus 1,5 ‰ vom Mehrbetrag über Fr. 200 000.– bis Fr. 500 000.–
 - c. plus 1 ‰ vom Mehrbetrag über Fr. 500 000.– bis Fr. 1 500 000.–
-- d. plus 0,2 ‰ vom Mehrbetrag über Fr. 1 500 000.–
+- d. von dem 1,5 Mio. Fr. überschreitenden Inventarwert wird keine Gebühr erhoben
 
 ##### § 18 Gemeinderschaftsvertrag <a id="art-18"></a>
 
@@ -151,15 +163,19 @@ beschliesst:
 - b. für die Abänderung auf Fr. 150.– bis 450.–;
 - c. für die Aufhebung auf Fr. 100.– bis Fr. 200.–.
 
+##### § 18a Vorsorgeauftrag <a id="art-18a"></a>
+
+<sup>1</sup> Bei der Errichtung und der Abänderung eines Vorsorgeauftrages (Art. 361 ZGB) beträgt die Gebühr Fr. 100.– bis Fr. 3000.–.
+
 ##### § 19 Letztwillige Verfügung, Erbvertrag <a id="art-19"></a>
 
-<sup>1</sup> Bei der Errichtung einer öffentlichen letztwilligen Verfügung (Art. 499 ZGB) oder eines Erbvertrages (Art. 512 ZGB) beträgt die Gebühr
+<sup>1</sup> Bei der Errichtung einer öffentlichen letztwilligen Verfügung (Art. 499 ZGB) oder eines Erbvertrages (Art. 512 ZGB) beträgt die Gebühr Fr. 500.– bis Fr. 5000.–.
 
-- a. 2 ‰ vom Verfügungswert bis Fr. 500 000.–
-- b. plus 1,5 ‰ vom Mehrbetrag über Fr. 500 000.– bis Fr. 1 000 000.–
-- c. plus 1 ‰ vom Mehrbetrag über Fr. 1 000 000.– bis Fr. 5 000 000.–
-- d. plus 0,3 ‰ vom Mehrbetrag über Fr. 5 000 000.– bis Fr. 10 000 000.–
-- e. plus 0,2 ‰ vom Mehrbetrag über Fr. 10 000 000.–
+- a. …
+- b. …
+- c. …
+- d. …
+- e. …
 
 <sup>2</sup> Bei der Abänderung beträgt die Gebühr Fr. 150.– bis Fr. 2000.–.
 
@@ -177,7 +193,7 @@ beschliesst:
 - b. plus 2,5 ‰ vom Mehrbetrag über Fr. 500 000.– bis Fr. 1 000 000.–
 - c. plus 2 ‰ vom Mehrbetrag über Fr. 1 000 000.– bis Fr. 5 000 000.–
 - d. plus 1 ‰ vom Mehrbetrag über Fr. 5 000 000.– bis Fr. 10 000 000.–
-- e. plus 0,2 ‰ vom Mehrbetrag über Fr. 10 000 000.–
+- e. von der 10 Mio. Fr. übersteigenden Vertragssumme wird keine Gebühr erhoben
 
 <sup>2</sup> Die Gebühr berechnet sich nach dem Katasterwert, bei landwirtschaftlichen Grundstücken zuzüglich 300 % und bei vor 1994 geschätzten nichtlandwirtschaftlichen Grundstücken zuzüglich 200 %, sofern im Vertrag keine oder eine niedrigere Vertragssumme angegeben ist.
 
@@ -201,7 +217,9 @@ beschliesst:
 - b. plus 2,5 ‰ vom Mehrbetrag über Fr. 500 000.– bis Fr. 1 000 000.–
 - c. plus 2 ‰ vom Mehrbetrag über Fr. 1 000 000.– bis Fr. 5 000 000.–
 - d. plus 1 ‰ vom Mehrbetrag über Fr. 5 000 000.– bis Fr. 10 000 000.–
-- e. plus 0,2 ‰ vom Mehrbetrag über Fr. 10 000 000.–
+- e. vom Bodenwert und von den Baukosten, die 10 Mio. Fr. übersteigen, wird keine Gebühr erhoben
+
+<sup>2</sup> Bei der Änderung und der Aufhebung von Stockwerkeigentum beträgt die Gebühr Fr. 200.– bis Fr. 5000.–.
 
 ##### § 25 … <a id="art-25"></a>
 
@@ -215,7 +233,7 @@ beschliesst:
 
 <sup>2</sup> Als Vertragssumme gilt die Leistung des Bauberechtigten. Ist der Bauberechtigte zu periodischen Leistungen während bestimmter Zeit verpflichtet, höchstens aber 20 Jahre lang, so ist die Summe der Leistungen massgebend. Ist der Bauberechtigte zu periodischen Leistungen während unbestimmter Zeit oder länger als 20 Jahre verpflichtet, so ist der zwanzigfache Betrag der einzelnen Leistung massgebend.
 
-<sup>3</sup> …
+<sup>3</sup> Bei der Änderung eines selbständigen und dauernden Baurechts beträgt die Gebühr Fr. 200.– bis Fr. 5000.–.
 
 ##### § 28 Grundlast <a id="art-28"></a>
 
@@ -228,7 +246,8 @@ beschliesst:
 - a. 2 ‰ der Pfandsumme bis Fr. 500 000.–
 - b. plus 1,25 ‰ vom Mehrbetrag über Fr. 500 000.– bis Fr. 1 000 000.–
 - c. plus 0,75 ‰ vom Mehrbetrag über Fr. 1 000 000.– bis Fr. 5 000 000.–
-- d. plus 0,5 ‰ vom Mehrbetrag über Fr. 5 000 000.–
+- d. plus 0,5 ‰ vom Mehrbetrag über Fr. 5 000 000.– bis Fr. 10 000 000.–
+- e. von der 10 Mio. Fr. übersteigenden Pfandsumme wird keine Gebühr erhoben
 
 <sup>2</sup> Werden in der gleichen öffentlichen Urkunde mehrere Pfandrechte errichtet, so berechnet sich die Gebühr vom Gesamtbetrag der Pfandsummen.
 
@@ -285,7 +304,7 @@ beschliesst:
 - c. plus 2 ‰ vom Mehrbetrag über Fr. 1 000 000.– bis Fr. 2 000 000.–
 - d. plus 1,5 ‰ vom Mehrbetrag über Fr. 2 000 000.– bis Fr. 5 000 000.–
 - e. plus 0,5 ‰ vom Mehrbetrag über Fr. 5 000 000.– bis Fr. 10 000 000.–
-- f. plus 0,2 ‰ vom Mehrbetrag über Fr. 10 000 000.–
+- f. von dem 10 Mio. Fr. übersteigenden Grundkapital wird keine Gebühr erhoben
 
 ##### § 38 b. Kapitalerhöhung <a id="art-38b"></a>
 
@@ -315,7 +334,8 @@ beschliesst:
 - b. plus 1,5 ‰ vom Mehrbetrag über Fr. 200 000.– bis Fr. 500 000.–
 - c. plus 1 ‰ vom Mehrbetrag über Fr. 500 000.– bis Fr. 2 500 000.–
 - d. plus 0,3 ‰ vom Mehrbetrag über Fr. 2 500 000.– bis Fr. 5 000 000.–
-- e. plus 0,2 ‰ vom Mehrbetrag über Fr. 5 000 000.–
+- e. plus 0,2 ‰ vom Mehrbetrag über Fr. 5 000 000.– bis Fr. 10 000 000.–
+- f. von der 10 Mio. Fr. übersteigenden Vertragssumme wird keine Gebühr erhoben
 
 <sup>4</sup> Bei der Umwandlung einer Aktiengesellschaft in eine Gesellschaft mit beschränkter Haftung berechnet sich die Gebühr vom neuen Kapital nach den Ansätzen von § 37.
 
@@ -340,7 +360,7 @@ beschliesst:
 
 [^art_45-1]: SR [221.522.1](https://db.clex.ch/link/Bund/221.522.1/de)
 
-#### 2.2.3 Nach Fusionsgesetz,[^art_45-2]
+#### 2.2.3 Nach Fusionsgesetz[^art_45-2]
 
 [^art_45-2]: SR [221.301](https://db.clex.ch/link/Bund/221.301/de)
 
@@ -364,6 +384,14 @@ beschliesst:
 
 <sup>4</sup> Bei der Beurkundung mehrerer beurkundungsbedürftiger Rechtsgeschäfte in der gleichen öffentlichen Urkunde berechnet sich die Gebühr nach den Ansätzen von Absatz 1, 2 oder 3, wobei die höchste Gebühr massgebend ist.
 
+##### § 45c Sonstige Beurkundungen nach Fusionsrecht <a id="art-45c"></a>
+
+<sup>1</sup> Bei der Beurkundung eines Übertragungsvertrages gemäss Artikel 70 Absatz 2 des Fusionsgesetzes berechnet sich die Gebühr nach den Ansätzen von § 21.
+
+<sup>2</sup> Bei der Beurkundung eines Fusionsvertrages bei Familienstiftungen und kirchlichen Stiftungen gemäss Artikel 79 Absatz 3 des Fusionsgesetzes beträgt die Gebühr Fr. 500.– bis Fr. 2000.–.
+
+<sup>3</sup> Die Gebühr für eine öffentliche Urkunde über die Feststellung betreffend eine Grundstücksübertragung gemäss Artikel 104 Absatz 3 des Fusionsgesetzes beträgt Fr. 500.– bis Fr. 2000.–.
+
 #### 2.2.4 Sonstige Beurkundungen
 
 ##### § 46 Ziehungen <a id="art-46"></a>
@@ -372,7 +400,7 @@ beschliesst:
 
 ##### § 47 Eidesabnahme, Erklärung an Eidesstatt <a id="art-47"></a>
 
-<sup>1</sup> Die Gebühr für die Beurkundung der Eidesabnahme oder der Erklärung an Eidesstatt beträgt Fr. 50.– bis Fr. 300.–.
+<sup>1</sup> Die Gebühr für die Beurkundung der Eidesabnahme oder der Erklärung an Eidesstatt beträgt Fr. 100.– bis Fr. 1000.–.
 
 ##### § 48 Sachbeurkundungen des kantonalen Rechts <a id="art-48"></a>
 
@@ -392,7 +420,7 @@ beschliesst:
 - b. plus 1,5 ‰ vom Mehrbetrag über Fr. 200 000.– bis Fr. 500 000.–
 - c. plus 1 ‰ vom Mehrbetrag über Fr. 500 000.– bis Fr. 2 500 000.–
 - d. plus 0,3 ‰ vom Mehrbetrag über Fr. 2 500 000.– bis Fr. 5 000 000.–
-- e. plus 0,2 ‰ vom Mehrbetrag über Fr. 5 000 000.–
+- e. von der Vertragssumme oder beim Fehlen einer solchen vom mutmasslichen Interessenwert wird für die 5 Mio. Fr. übersteigende Vertragssumme oder für den 5 Mio. Fr. übersteigenden Interessenwert keine Gebühr erhoben
 
 <sup>2</sup> Besteht kein mutmasslicher Interessenwert, sind für die Berechnung der Gebühr die Bedeutung und Schwierigkeit der Sache, der Arbeitsaufwand und die Zeitdauer der Inanspruchnahme massgebend.
 
@@ -479,3 +507,48 @@ V XVIII 766
 | 18.06.2012 | 01.07.2012 | § 42 Abs. 1 | geändert | G 2012 150 |
 | 18.06.2012 | 01.07.2012 | § 42 Abs. 3 | geändert | G 2012 150 |
 | 18.06.2012 | 01.07.2012 | § 43 | geändert | G 2012 150 |
+| 23.11.2021 | 01.01.2022 | Ingress | geändert | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 2 Abs. 1 | aufgehoben | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 2 Abs. 2 | aufgehoben | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 2 Abs. 3 | geändert | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 2 Abs. 4 | eingefügt | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 2 Abs. 5 | eingefügt | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 3 Abs. 2<sup>bis</sup> | eingefügt | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 5 Abs. 2 | eingefügt | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 7 Abs. 1 | geändert | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 11 Abs. 1 | geändert | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 12 | Titel geändert | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 12 Abs. 1 | geändert | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 13 | Titel geändert | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 13 Abs. 1 | geändert | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 13 Abs. 2 | geändert | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 14 Abs. 1<sup>bis</sup> | eingefügt | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 15 Abs. 2 | eingefügt | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 17 Abs. 1 | geändert | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 17 Abs. 1, d. | geändert | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 18a | eingefügt | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 19 Abs. 1 | geändert | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 19 Abs. 1, a. | aufgehoben | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 19 Abs. 1, b. | aufgehoben | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 19 Abs. 1, c. | aufgehoben | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 19 Abs. 1, d. | aufgehoben | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 19 Abs. 1, e. | aufgehoben | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 21 Abs. 1 | geändert | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 21 Abs. 1, e. | geändert | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 24 Abs. 1 | geändert | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 24 Abs. 1, e. | geändert | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 24 Abs. 2 | eingefügt | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 27 Abs. 3 | geändert | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 29 Abs. 1 | geändert | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 29 Abs. 1, d. | geändert | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 29 Abs. 1, e. | eingefügt | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 37 Abs. 1 | geändert | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 37 Abs. 1, f. | geändert | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 42 Abs. 3 | geändert | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 42 Abs. 3, e. | geändert | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 42 Abs. 3, f. | eingefügt | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | Titel 2.2.3 | geändert | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 45c | eingefügt | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 47 Abs. 1 | geändert | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 50 Abs. 1 | geändert | G 2021-082 |
+| 23.11.2021 | 01.01.2022 | § 50 Abs. 1, e. | geändert | G 2021-082 |
