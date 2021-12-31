@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [654.1](654.1%20Bundesgesetz%20%C3%BCber%20den%20internationalen%20automatischen%20Austausch%20l%C3%A4nderbezogener%20Berichte%E2%80%A6%20%28ALBAG%29.md) | Bundesgesetz vom 16. Juni 2017 über den internationalen automatischen Austausch länderbezogener Berichte multinationaler Konzerne (ALBAG) | ALBAG | 2017-12-01 | 2017-12-01 ([AS 2017 5907](https://fedlex.data.admin.ch/eli/oc/2017/645)) |
+| [654.1](654.1%20Bundesgesetz%20%C3%BCber%20den%20internationalen%20automatischen%20Austausch%20l%C3%A4nderbezogener%20Berichte%E2%80%A6%20%28ALBAG%29.md) | Bundesgesetz vom 16. Juni 2017 über den internationalen automatischen Austausch länderbezogener Berichte multinationaler Konzerne (ALBAG) | ALBAG | 2017-12-01 | 2022-01-01 ([AS 2021 673](https://fedlex.data.admin.ch/eli/oc/2021/673)) |
 | [654.11](654.11%20Verordnung%20%C3%BCber%20den%20internationalen%20automatischen%20Austausch%20l%C3%A4nderbezogener%20Berichte%E2%80%A6%20%28ALBAV%29.md) | Verordnung vom 29. September 2017 über den internationalen automatischen Austausch länderbezogener Berichte multinationaler Konzerne (ALBAV) | ALBAV | 2017-12-01 | 2020-12-01 ([AS 2020 4809](https://fedlex.data.admin.ch/eli/oc/2020/863)) |
