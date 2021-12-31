@@ -4,7 +4,7 @@ nr: "242"
 title: "Einführungsgesetz zur Schweizerischen Jugendstrafprozessordnung"
 short: "EG JStPO"
 link: "https://bl.clex.ch/app/de/texts_of_law/242"
-version_date: "2011-01-01"
+version_date: "2022-01-01"
 type: "Gesetz"
 adopted: "2010-09-23"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EG JStPO)
 
-Vom 23.09.2010 (Stand 01.01.2011)
+Vom 23.09.2010 (Stand 01.01.2022)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -101,6 +101,18 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
 <sup>1</sup> Der Regierungsrat erlässt die Dienstordnung der Jugendanwaltschaft.
 
+### § 14a Datenschutzberatung <a id="art-14a"></a>
+
+<sup>1</sup> Die Jugendanwaltschaft bezeichnet eine Datenschutzberaterin oder einen Datenschutzberater.
+
+<sup>2</sup> Sie oder er:
+
+- a. berät und unterstützt bei der Bearbeitung von Personendaten,
+- b. nimmt Datenschutz-Folgenabschätzungen vor (§ 11a Informations- und Datenschutzgesetz, IDG[^art_14a-1]) und
+- c. arbeitet mit der Aufsichtsstelle Datenschutz (§ 35 IDG) zusammen.
+
+[^art_14a-1]: [SGS 162](https://bl.clex.ch/data/162/de/art11a)
+
 ## 3 Gerichte
 
 ### § 15 Präsidium des Jugendgerichts (Artikel 34 Absatz 3 JStPO) <a id="art-15"></a>
@@ -176,10 +188,12 @@ Fundstelle: GS 37.0266
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/76)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/8987)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 23.09.2010 | 01.01.2011 | Erlass | Erstfassung | GS 37.0266 |
+| 14.01.2021 | 01.01.2022 | § 14a | eingefügt | GS 2021.106 |
+| 14.01.2021 | 01.01.2022 | Anhang 1 | Name und Inhalt geändert | GS 2021.106 |
