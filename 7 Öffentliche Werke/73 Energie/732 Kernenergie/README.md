@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -26,7 +26,6 @@
 | [732.221](732.221%20Personalreglement%20des%20Eidgen%C3%B6ssischen%20Nuklearsicherheitsinspektorats%20%28ENSI-Personalreglement%29.md) | Personalreglement vom 17. Oktober 2008 des Eidgenössischen Nuklearsicherheitsinspektorats (ENSI-Personalreglement) |  | 2009-01-01 | 2016-01-01 ([AS 2015 5079](https://fedlex.data.admin.ch/eli/oc/2015/832)) |
 | [732.222](732.222%20Geb%C3%BChrenverordnung%20des%20Eidgen%C3%B6ssischen%20Nuklearsicherheitsinspektorats%20%28Geb%C3%BChrenverordnung%20ENSI%29.md) | Gebührenverordnung vom 9. September 2008 des Eidgenössischen Nuklearsicherheitsinspektorats (Gebührenverordnung ENSI) |  | 2009-01-01 | 2009-01-01 ([AS 2008 5797](https://fedlex.data.admin.ch/eli/oc/2008/796)) |
 | [732.33](732.33%20Verordnung%20%C3%BCber%20den%20Notfallschutz%20in%20der%20Umgebung%20von%20Kernanlagen%20%28Notfallschutzverordnung%2C%20NFSV%29.md) | Verordnung vom 14. November 2018 über den Notfallschutz in der Umgebung von Kernanlagen (Notfallschutzverordnung, NFSV) | NFSV | 2019-01-01 | 2022-01-01 ([AS 2021 723](https://fedlex.data.admin.ch/eli/oc/2021/723)) |
-| [732.44](732.44%20Kernenergiehaftpflichtgesetz%20%28KHG%29%20%281983%29.md) | Kernenergiehaftpflichtgesetz vom 18. März 1983 (KHG) | KHG | 1984-01-01 | 2011-01-01 ([AS 2004 4719](https://fedlex.data.admin.ch/eli/oc/2004/723)) |
 | [732.44](732.44%20Kernenergiehaftpflichtgesetz%20%28KHG%29.md) | Kernenergiehaftpflichtgesetz vom 13. Juni 2008 (KHG) | KHG | 2022-01-01 | 2022-01-01 ([AS 2010 1739](https://fedlex.data.admin.ch/eli/oc/2010/262)) |
 | [732.441](732.441%20Kernenergiehaftpflichtverordnung%20%28KHV%29.md) | Kernenergiehaftpflichtverordnung vom 25. März 2015 (KHV) | KHV | 2022-01-01 | 2022-01-01 ([AS 2021 860](https://fedlex.data.admin.ch/eli/oc/2021/860)) |
 | [732.91](732.91%20Verordnung%20%C3%BCber%20zus%C3%A4tzliche%20Vereinbarungen%20zum%20Sperrvertrags-Kontrollabkommen.md) | Verordnung vom 23. August 1978 über zusätzliche Vereinbarungen zum Sperrvertrags-Kontrollabkommen |  | 1978-10-01 | 1978-10-01 ([AS 1978 1698](https://fedlex.data.admin.ch/eli/oc/1978/1698_1698_1698)) |
