@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [323.1](323.1%20Kantonale%20Ordnungsbussenverordnung%20%28kOBV%29.md) | Kantonale Ordnungsbussenverordnung | kOBV | 2005-05-01 | 2016-01-15 |
+| [323.1](323.1%20Kantonale%20Ordnungsbussenverordnung%20%28kOBV%29.md) | Kantonale Ordnungsbussenverordnung | kOBV | 2005-05-01 | 2022-01-01 |
