@@ -8,9 +8,9 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [641.100](641.100%20Gesetz%20%C3%BCber%20die%20direkten%20Steuern.md) | Gesetz über die direkten Steuern |  | 2006-01-01 | 2021-01-01 |
+| [641.100](641.100%20Gesetz%20%C3%BCber%20die%20direkten%20Steuern.md) | Gesetz über die direkten Steuern |  | 2006-01-01 | 2022-01-01 |
 | [641.110](641.110%20Dekret%20betreffend%20die%20Organisation%20des%20Steuerwesens.md) | Dekret betreffend die Organisation des Steuerwesens |  | 2001-01-01 | 2001-01-01 |
-| [641.111](641.111%20Verordnung%20%C3%BCber%20die%20direkten%20Steuern.md) | Verordnung über die direkten Steuern |  | 2006-01-01 | 2021-01-01 |
+| [641.111](641.111%20Verordnung%20%C3%BCber%20die%20direkten%20Steuern.md) | Verordnung über die direkten Steuern |  | 2006-01-01 | 2022-01-01 |
 | [641.112](641.112%20Verf%C3%BCgung%20des%20Finanzdepartementes%20des%20Kantons%20Schaffhausen%20%C3%BCber%20Ausgleichs-%2C%20Verzugs%E2%80%A6.md) | Verfügung des Finanzdepartementes des Kantons Schaffhausen über Ausgleichs-, Verzugs- und Vergütungszinsen für Kantons- und Gemeindesteuern |  | 2006-01-01 | 2017-01-01 |
 | [641.113](641.113%20Verf%C3%BCgung%20betreffend%20den%20zeitlich%20befristeten%20Verzicht%20auf%20die%20Erhebung%20eines%20Verzugszinses%20bei%E2%80%A6.md) | Verfügung betreffend den zeitlich befristeten Verzicht auf die Erhebung eines Verzugszinses bei den Kantons-, Gemeinde- und Kirchensteuern |  | 2020-03-27 | 2020-03-27 |
 | [641.120](641.120%20Dekret%20%C3%BCber%20die%20Festsetzung%20des%20Eigenmietwertes.md) | Dekret über die Festsetzung des Eigenmietwertes |  | 1999-01-01 | 2004-09-01 |
