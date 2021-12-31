@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [VI C/1/6](VI%20C-1-6%20Verordnung%20%C3%BCber%20den%20Abzug%20der%20Kosten%20von%20Liegenschaften%E2%80%A6%20%28Liegenschaftskostenverordnung%2C%20KLKV%29.md) | Verordnung über den Abzug der Kosten von Liegenschaften des Privatvermögens | Liegenschaftskostenverordnung, KLKV | 2002-01-01 | 2021-01-01 ([GL SBE 2020 16](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/395/pdf_file)) |
 | [VI C/1/7](VI%20C-1-7%20Verordnung%20%C3%BCber%20den%20Steuerbezug%20%28Steuerbezugsverordnung%2C%20StBV%29.md) | Verordnung über den Steuerbezug | Steuerbezugsverordnung, StBV | 2001-01-01 | 2019-01-01 ([GL SBE 2019 04](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/341/pdf_file)) |
 | [VI C/1/7/1](VI%20C-1-7-1%20Verordnung%20%C3%BCber%20Zinsen%2C%20Skonti%20und%20Bezugslimiten%20f%C3%BCr%20die%20Kantons-%20und%20Gemeindesteuern.md) | Verordnung über Zinsen, Skonti und Bezugslimiten für die Kantons- und Gemeindesteuern |  | 2015-01-01 | 2022-01-01 ([GL SBE 2021 09](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/439/pdf_file)) |
+| [VI C/1/8](VI%20C-1-8%20Verordnung%20%C3%BCber%20die%20elektronische%20Einreichung%20der%20Steuererkl%C3%A4rung%20%28ETax-Verordnung%3B%20ETaxV%29.md) | Verordnung über die elektronische Einreichung der Steuererklärung | ETax-Verordnung; ETaxV | 2022-01-01 | 2022-01-01 ([GL SBE 2021 39](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/469/pdf_file)) |
