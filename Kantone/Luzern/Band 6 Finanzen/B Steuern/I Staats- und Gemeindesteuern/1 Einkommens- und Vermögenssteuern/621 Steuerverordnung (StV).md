@@ -4,7 +4,7 @@ nr: "621"
 title: "Steuerverordnung"
 short: "StV"
 link: "https://srl.lu.ch/app/de/texts_of_law/621"
-version_date: "2019-01-01"
+version_date: "2022-01-01"
 type: "Verordnung"
 adopted: "2000-12-12"
 in_force_since: "2005-01-01"
@@ -15,11 +15,11 @@ source_format: "lexwork"
 
 (StV)
 
-vom 12.12.2000 (Stand 01.01.2019)
+vom 12.12.2000 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 6 Unterabsatz e, 21 Absatz 4, 39 Absatz 4, 40 Absatz 1h, 125 Absatz 2, 145 Absatz 4, 160 Absatz 3, 192 Absätze 3 und 4, 193 Absatz 2, 194 Absatz 3, 201 Absatz 3, 239 Absatz 1 und 247 des Steuergesetzes (StG) vom 22. November 1999[^preamble-1], § 21 Absatz 3 des Gesetzes über die Handänderungssteuer vom 28. Juni 1983[^preamble-2] und § 31a Absatz 3 des Gesetzes über die Grundstückgewinnsteuer vom 31. Oktober 1961[^preamble-3],
+gestützt auf die §§ 6 Absatz 1e, 28 Absatz 4, 39 Absatz 4, 40 Absatz 1h, 125 Absatz 2, 145 Absatz 4, 192 Absätze 3 und 4, 193 Absatz 2, 194 Absatz 3, 201 Absatz 3, 239 Absatz 1 und 247 des Steuergesetzes (StG) vom 22. November 1999[^preamble-1], § 21 Absatz 3 des Gesetzes über die Handänderungssteuer vom 28. Juni 1983[^preamble-2] und § 31a Absatz 3 des Gesetzes über die Grundstückgewinnsteuer vom 31. Oktober 1961[^preamble-3],
 
 auf Antrag des Finanzdepartementes,
 
@@ -35,9 +35,9 @@ beschliesst:
 
 #### § 1 Handänderung <a id="art-1"></a>
 
-<sup>1</sup> Massgebend für die Zurechnung eines Grundstücks bei einer Handänderung ist der Zeitpunkt des tatsächlichen Übergangs von Nutzen und Schaden, sofern der Kaufvertrag vor diesem Datum abgeschlossen worden ist.
+<sup>1</sup> Massgebend für die Zurechnung eines Grundstücks bei einer Handänderung ist der Zeitpunkt des tatsächlichen Übergangs von Nutzen und Schaden, sofern der Eintrag ins Grundbuch (Tagebuch) vor diesem Datum liegt.
 
-<sup>2</sup> Ist der Übergang von Nutzen und Schaden auf einen vor dem Vertragsabschluss liegenden Zeitpunkt vereinbart, ist für die Zurechnung der Zeitpunkt des Kaufvertragsabschlusses massgebend.
+<sup>2</sup> Ist der Übergang von Nutzen und Schaden auf einen vor dem Grundbucheintrag (Tagebuch) liegenden Zeitpunkt vereinbart, ist für die Zurechnung der Zeitpunkt des Grundbucheintrags (Tagebuch) massgebend.
 
 <sup>3</sup> Für die Zurechnung von Grundstücken bei Handänderungen im Rahmen von Umstrukturierungen (§§ 26 und 75 StG) gelten die Vollzugsbestimmungen der direkten Bundessteuer sinngemäss.
 
@@ -89,18 +89,17 @@ beschliesst:
 
 <sup>1</sup> Leistungen, die der Arbeitgeber oder die Arbeitgeberin einer unselbständigerwerbenden Person nach deren Tod noch erbringt (Gehalt usw.), sind bei der Person, die diese Leistungen erhält, als steuerpflichtiges Einkommen zu erfassen.
 
-##### § 8a Geldspielgewinne <a id="art-8a"></a>
+##### § 8a … <a id="art-8a"></a>
 
-<sup>1</sup> Steuerfrei sind nur
+##### § 8b Herabsetzung des Mietwertes <a id="art-8b"></a>
 
-- a. die Gewinne, die in Spielbanken mit Spielbankenspielen erzielt werden, die nach dem Geldspielgesetz vom 29. September 2017[^art_8a-1] (BGS) zugelassen sind, sofern diese Gewinne nicht aus selbständiger Erwerbstätigkeit stammen,
-- b. die einzelnen Gewinne bis zum Betrag von 1 Million Franken aus der Teilnahme an Grossspielen, die nach dem BGS zugelassen sind, und aus der Online-Teilnahme an Spielbankenspielen, die nach dem BGS zugelassen sind,
-- c. die Gewinne aus Kleinspielen, die nach dem BGS zugelassen sind,
-- d. die einzelnen Gewinne aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung, die nach Artikel 1 Absatz 2d und e BGS diesem nicht unterstehen, sofern die Grenze von 1000 Franken nicht überschritten wird.
+<sup>1</sup> Der steuerbare Mietwert einer Liegenschaft, die eine steuerpflichtige Person an ihrem Wohnsitz dauernd selbst bewohnt, wird auf Antrag herabgesetzt, soweit er 25 Prozent der Bruttoeinkünfte (Einkünfte vor Abzügen gemäss Steuerveranlagung) ohne den Mietwert übersteigt und bei Alleinstehenden unter 19 400 Franken (27 700 Fr. Marktmiete) sowie bei Personen, denen der Tarif gemäss § 57 Absatz 2 StG zusteht, unter 27 200 Franken (38 900 Fr. Marktmiete) liegt. Der steuerbare Mietwert beträgt mindestens 60 Prozent der mittleren Marktmiete.
 
-<sup>2</sup> Von den einzelnen Gewinnen aus der Teilnahme an Geldspielen, welche nicht nach Absatz 1b–d steuerfrei sind, werden fünf Prozent, jedoch höchstens 5000 Franken, als Einsatzkosten abgezogen. Von den einzelnen Gewinnen aus der Online-Teilnahme an Spielbankenspielen nach Absatz 1b werden die vom Online-Spielerkonto abgebuchten Spieleinsätze im Steuerjahr, jedoch höchstens 25 000 Franken, abgezogen.
+<sup>2</sup> Die Herabsetzung des Mietwertes entfällt, sofern das steuerbare Vermögen bei Alleinstehenden 55 000 Franken und bei Personen, denen der Tarif gemäss § 57 Absatz 2 StG zusteht, 110 000 Franken übersteigt
 
-[^art_8a-1]: SR [935.51](https://db.clex.ch/link/Bund/935.51/de); BBl 2017 6245
+<sup>3</sup> Die Herabsetzung des Mietwertes wird jedoch auch gewährt, wenn das steuerbare Vermögen die in Absatz 2 genannten Beträge übersteigt, sofern der Steuerwert des am Wohnsitz dauernd selbstgenutzten Wohneigentums 75 Prozent des Steuerwertes aller Vermögenswerte (Aktiven vor Abzug der Schulden) gemäss Steuerveranlagung übersteigt.
+
+<sup>4</sup> Die Pauschale der Liegenschaftsunterhaltskosten wird vom herabgesetzten steuerbaren Mietwert berechnet.
 
 ##### § 9 Unterhaltsbeiträge <a id="art-9"></a>
 
@@ -219,9 +218,9 @@ beschliesst:
 
 <sup>1</sup> Ein Anspruch auf Steuerbefreiung besteht nur unter der Voraussetzung, dass Gewinn und Kapital, das den in § 70 Absatz 1e–i StG umschriebenen Zwecken gewidmet ist, auch tatsächlich bereitgestellt und bestimmungsgemäss verwendet wird.
 
-#### § 22 Beteiligungs- und Holdinggesellschaften <a id="art-22"></a>
+#### § 22 Beteiligungsgesellschaften <a id="art-22"></a>
 
-<sup>1</sup> Für die Bewertung der Beteiligungen nach § 82 Absatz 1 und § 85 Absatz 1 StG gilt § 47 StG sinngemäss.
+<sup>1</sup> Für die Bewertung der Beteiligungen nach § 82 Absatz 1 StG gilt § 47 StG sinngemäss.
 
 <sup>2</sup> …
 
@@ -564,3 +563,10 @@ G 2000 430
 | 18.12.2018 | 01.01.2019 | § 14a | aufgehoben | G 2018-103 |
 | 18.12.2018 | 01.01.2019 | § 36a Abs. 1 | geändert | G 2018-103 |
 | 18.12.2018 | 01.01.2019 | § 42 Abs. 1 | geändert | G 2018-103 |
+| 28.09.2021 | 01.01.2022 | Ingress | geändert | G 2021-065 |
+| 28.09.2021 | 01.01.2022 | § 1 Abs. 1 | geändert | G 2021-065 |
+| 28.09.2021 | 01.01.2022 | § 1 Abs. 2 | geändert | G 2021-065 |
+| 28.09.2021 | 01.01.2022 | § 8a | aufgehoben | G 2021-065 |
+| 28.09.2021 | 01.01.2022 | § 8b | eingefügt | G 2021-065 |
+| 28.09.2021 | 01.01.2022 | § 22 | Titel geändert | G 2021-065 |
+| 28.09.2021 | 01.01.2022 | § 22 Abs. 1 | geändert | G 2021-065 |
