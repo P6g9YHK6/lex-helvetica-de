@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [175.210](175.210%20Verordnung%20%C3%BCber%20die%20Grenzen%20der%20Bezirke%2C%20der%20Schul-%20und%20Kirchgemeinden%20sowie%20der%20Feuerschaugemeinde%E2%80%A6.md) | Verordnung über die Grenzen der Bezirke, der Schul- und Kirchgemeinden sowie der Feuerschaugemeinde Appenzell |  | 2007-10-22 | 2007-10-22 |
+| [175.210](175.210%20Verordnung%20%C3%BCber%20die%20Grenzen%20der%20Bezirke%2C%20der%20Schul-%20und%20Kirchgemeinden%20sowie%20der%20Feuerschaugemeinde%E2%80%A6.md) | Verordnung über die Grenzen der Bezirke, der Schul- und Kirchgemeinden sowie der Feuerschaugemeinde Appenzell |  | 2007-10-22 | 2022-01-01 |
 | [175.220](175.220%20Grossratsbeschluss%20%C3%BCber%20die%20Grenzbeschriebe%20der%20Bezirke%20des%20inneren%20Landesteiles%20des%20Kantons%E2%80%A6.md) | Grossratsbeschluss über die Grenzbeschriebe der Bezirke des inneren Landesteiles des Kantons Appenzell I. Rh. |  | 1975-06-09 | 2014-12-01 |
 | [175.230](175.230%20Grossratsbeschluss%20%C3%BCber%20Grenzbeschriebe%20der%20Schulgemeinden%20des%20Kantons%20Appenzell%20I.%20Rh.md) | Grossratsbeschluss über Grenzbeschriebe der Schulgemeinden des Kantons Appenzell I. Rh. |  | 2003-01-01 | 2018-03-26 |
 | [175.240](175.240%20Grossratsbeschluss%20%C3%BCber%20Grenzbeschriebe%20der%20Kirchgemeinden%20des%20Kantons%20Appenzell%20I.%20Rh.md) | Grossratsbeschluss über Grenzbeschriebe der Kirchgemeinden des Kantons Appenzell I. Rh. |  | 1970-06-01 | 2015-06-23 |
