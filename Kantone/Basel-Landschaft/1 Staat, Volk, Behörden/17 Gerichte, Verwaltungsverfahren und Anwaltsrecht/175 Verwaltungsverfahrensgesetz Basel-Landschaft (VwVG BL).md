@@ -4,7 +4,7 @@ nr: "175"
 title: "Verwaltungsverfahrensgesetz Basel-Landschaft"
 short: "VwVG BL"
 link: "https://bl.clex.ch/app/de/texts_of_law/175"
-version_date: "2012-01-01"
+version_date: "2022-01-01"
 type: "Gesetz"
 adopted: "1988-06-13"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (VwVG BL)
 
-Vom 13.06.1988 (Stand 01.01.2012)
+Vom 13.06.1988 (Stand 01.01.2022)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -87,6 +87,8 @@ beschliesst:[^preamble-2]
 <sup>4</sup> Gelangt eine Partei rechtzeitig an eine unzuständige Behörde, so gilt die Frist als gewahrt.
 
 <sup>5</sup> Ist eine Partei unverschuldet verhindert gewesen, fristgemäss zu handeln, kann sie innert 10 Tagen seit Wegfall des Hindernisses die Wiederherstellung der Frist verlangen.
+
+<sup>6</sup> Bei elektronischer Einreichung einer Eingabe sowie bei elektronischer Eröffnung einer Verfügung ist für die Wahrung einer Frist der Zeitpunkt massgebend, in dem die Online-Service-Plattform oder eine vom Kanton anerkannte Zustellplattform den Empfang bestätigt.
 
 [^art_5-1]: [SGS 170](https://bl.clex.ch/data/170/de)
 
@@ -179,7 +181,21 @@ zu schaffen oder zu erhalten.
 
 <sup>1</sup> Eingaben der Parteien mit rechtlichen Begehren sind schriftlich einzureichen und müssen ein klar umschriebenes Begehren, die Angabe der Tatsachen und Beweismittel, eine Begründung sowie die Unterschrift der Parteien oder ihres Vertreters enthalten.
 
+<sup>1<sup>bis</sup></sup> Solche Eingaben können elektronisch eingereicht werden, wenn die Behörde dies im betreffenden Verfahren anbietet.
+
 <sup>2</sup> Die Behörde weist unklare oder unvollständige Eingaben zur Verbesserung zurück. Sie setzt eine kurze Nachfrist und verbindet diese mit der Androhung, nach unbenütztem Fristablauf aufgrund der Akten zu entscheiden oder, falls Begehren, Begründung, Unterschrift oder Vollmacht fehlen, auf die Eingabe nicht einzutreten.
+
+#### § 15a Modalitäten der elektronischen Eingabe <a id="art-15a"></a>
+
+<sup>1</sup> Elektronische Eingaben im Sinn von § 15 Absatz 1<sup>bis</sup> können unter Verwendung einer elektronischen Signatur über eine vom Kanton anerkannte Zustellplattform eingereicht werden.
+
+<sup>2</sup> Die Behörde kann verlangen, dass die elektronisch eingereichte Eingabe samt zugehörigen Dokumenten vollumfänglich oder teilweise in Papierform nachgereicht wird.
+
+<sup>3</sup> Der Regierungsrat regelt die Anforderungen an die elektronische Eingabe, insbesondere:
+
+- a die elektronische Signatur;
+- b die zulässigen Dokumententypen und Kommunikationskanäle;
+- c die Voraussetzungen, unter denen die Behörde ausnahmsweise verlangen kann, dass eine elektronisch eingereichte Eingabe in Papierform nachzureichen ist.
 
 #### § 16 Mitwirkung der Parteien <a id="art-16"></a>
 
@@ -205,9 +221,13 @@ zu schaffen oder zu erhalten.
 
 <sup>1</sup> Verfügungen werden den Parteien bzw. deren Vertretungen und der Vorinstanz schriftlich eröffnet.
 
+<sup>1<sup>bis</sup></sup> Die Eröffnung von Verfügungen kann auf elektronischem Weg erfolgen, wenn die Partei damit einverstanden ist. Der Regierungsrat regelt die Anforderungen an die elektronische Eröffnung von Verfügungen.
+
 <sup>2</sup> Verfügungen werden durch Publikation im kantonalen Amtsblatt eröffnet, wenn eine Partei nicht erreichbar ist oder wenn es sich um eine Verfügung handelt, die sich an eine grosse Zahl von Parteien richtet.
 
 <sup>3</sup> Bei beschwerdeberechtigten Dritten, die der Behörde nicht bekannt sind, wird die Entdeckung des durch die Verfügung geregelten Sachverhalts der Eröffnung der Verfügung gleichgestellt.
+
+<sup>4</sup> Parteien mit Wohnsitz oder Sitz im Ausland haben auf Verlangen der Behörde ein Zustellungsdomizil oder eine Vertretung in der Schweiz zu bezeichnen. Kommt eine Partei der Aufforderung nicht nach, kann die Zustellung durch Publikation im kantonalen Amtsblatt ersetzt werden.
 
 ### 2.5 Kosten
 
@@ -769,7 +789,7 @@ Fundstelle: GS 29.677
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/10222)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/11529)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -824,3 +844,9 @@ Fundstelle: GS 29.677
 | 26.11.2009 | 01.07.2010 | § 20a Abs. 5, Bst. a. | geändert | GS 37.64 |
 | 11.02.2010 | 01.08.2010 | § 46b | eingefügt | GS 37.172 |
 | 22.09.2011 | 01.01.2012 | § 2 Abs. 3, Bst. f. | geändert | GS 37.758 |
+| 10.09.2020 | 01.01.2022 | § 5 Abs. 6 | eingefügt | GS 2021.115 |
+| 10.09.2020 | 01.01.2022 | § 15 Abs. 1<sup>bis</sup> | eingefügt | GS 2021.115 |
+| 10.09.2020 | 01.01.2022 | § 15a | eingefügt | GS 2021.115 |
+| 10.09.2020 | 01.01.2022 | § 19 Abs. 1<sup>bis</sup> | eingefügt | GS 2021.115 |
+| 10.09.2020 | 01.01.2022 | § 19 Abs. 4 | eingefügt | GS 2021.115 |
+| 10.09.2020 | 01.01.2022 | Anhang 1 | Name und Inhalt geändert | GS 2021.115 |
