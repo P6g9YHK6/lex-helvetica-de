@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [634.2.11](634.2.11%20Ausf%C3%BChrungsbeschluss%20zum%20Bundesgesetz%20%C3%BCber%20die%20Verrechnungssteuer.md) | Ausführungsbeschluss zum Bundesgesetz über die Verrechnungssteuer |  | 2001-04-25 | 2009-01-01 ([FR 2008_123](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1275/pdf_file)) |
+| [634.2.11](634.2.11%20Ausf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Verrechnungssteuer.md) | Ausführungsverordnung zum Bundesgesetz über die Verrechnungssteuer |  | 2001-04-25 | 2022-01-01 ([FR 2021_105](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6827/pdf_file)) |
