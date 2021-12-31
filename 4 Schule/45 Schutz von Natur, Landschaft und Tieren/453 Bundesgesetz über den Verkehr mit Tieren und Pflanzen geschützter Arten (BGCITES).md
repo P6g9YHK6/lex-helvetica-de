@@ -3,8 +3,8 @@ sr: "453"
 title: "Bundesgesetz vom 16. März 2012 über den Verkehr mit Tieren und Pflanzen geschützter Arten (BGCITES)"
 short: "BGCITES"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/600"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2013/600/20170501/de"
-version_date: "2017-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2013/600/20220101/de"
+version_date: "2022-01-01"
 type: "Bundesgesetz"
 adopted: "2012-03-16"
 in_force_since: "2013-10-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (BGCITES)
 
-vom 16. März 2012 (Stand am 1. Mai 2017)
+vom 16. März 2012 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -283,22 +283,23 @@ Das BLV und die weiteren Kontrollorgane geben einander die Daten weiter, die fü
 
 ### Art. 27 Strafverfolgung <a id="art-27"></a>
 
-<sup>1</sup> Das BLV verfolgt und beurteilt Widerhandlungen nach Artikel 26. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005[^art_27-1] oder das Mehrwertsteuergesetz vom 12. Juni 2009[^art_27-2] vor, so verfolgt und beurteilt die Eidgenössische Zollverwaltung die Widerhandlungen. Das Verfahren richtet sich nach dem Bundesgesetz vom 22. März 1974[^art_27-3] über das Verwaltungsstrafrecht.
+<sup>1</sup> Das BLV verfolgt und beurteilt Widerhandlungen nach Artikel 26. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005[^art_27-1] oder das Mehrwertsteuergesetz vom 12. Juni 2009[^art_27-2] vor, so verfolgt und beurteilt das Bundesamt für Zoll und Grenzsicherheit die Widerhandlungen. Das Verfahren richtet sich nach dem Bundesgesetz vom 22. März 1974[^art_27-3] über das Verwaltungsstrafrecht.[^art_27-4]
 
-<sup>2</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 1 sowie eine durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Tierschutzgesetz vom 16. Dezember 2005[^art_27-4], das Zollgesetz vom 18. März 2005, das Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom 20. Juni 2014[^art_27-5], das Landwirtschaftsgesetz vom 29. April 1998[^art_27-6], das Tierseuchengesetz vom 1. Juli 1966[^art_27-7], das Jagdgesetz vom 20. Juni 1986[^art_27-8] oder das Bundesgesetz vom 21. Juni 1991[^art_27-9] über die Fischerei dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet; diese kann angemessen erhöht werden.[^art_27-10]
+<sup>2</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 1 sowie eine durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Tierschutzgesetz vom 16. Dezember 2005[^art_27-5], das Zollgesetz vom 18. März 2005, das Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom 20. Juni 2014[^art_27-6], das Landwirtschaftsgesetz vom 29. April 1998[^art_27-7], das Tierseuchengesetz vom 1. Juli 1966[^art_27-8], das Jagdgesetz vom 20. Juni 1986[^art_27-9] oder das Bundesgesetz vom 21. Juni 1991[^art_27-10] über die Fischerei dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet; diese kann angemessen erhöht werden.[^art_27-11]
 
 <sup>3</sup> Die Strafverfolgung von Übertretungen verjährt in fünf Jahren, die Strafe für eine Übertretung in vier Jahren.
 
 [^art_27-1]: [SR **631.0**](https://fedlex.data.admin.ch/eli/cc/2007/249)
 [^art_27-2]: [SR **641.20**](https://fedlex.data.admin.ch/eli/cc/2009/615)
 [^art_27-3]: [SR **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
-[^art_27-4]: [SR **455**](https://fedlex.data.admin.ch/eli/cc/2008/414)
-[^art_27-5]: [SR **817.0**](https://fedlex.data.admin.ch/eli/cc/2017/62)
-[^art_27-6]: [SR **910.1**](https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033)
-[^art_27-7]: [SR **916.40**](https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604)
-[^art_27-8]: [SR **922.0**](https://fedlex.data.admin.ch/eli/cc/1988/506_506_506)
-[^art_27-9]: [SR **923.0**](https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259)
-[^art_27-10]: Fassung gemäss Anhang Ziff. II 1 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft seit 1. Mai 2017 ([AS **2017** 249](https://fedlex.data.admin.ch/eli/oc/2017/62); [BBl **2011** 5571](https://fedlex.data.admin.ch/eli/fga/2011/853)).
+[^art_27-4]: Fassung gemäss Ziff. I 10 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 ([AS **2020** 2743](https://fedlex.data.admin.ch/eli/oc/2020/498)).
+[^art_27-5]: [SR **455**](https://fedlex.data.admin.ch/eli/cc/2008/414)
+[^art_27-6]: [SR **817.0**](https://fedlex.data.admin.ch/eli/cc/2017/62)
+[^art_27-7]: [SR **910.1**](https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033)
+[^art_27-8]: [SR **916.40**](https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604)
+[^art_27-9]: [SR **922.0**](https://fedlex.data.admin.ch/eli/cc/1988/506_506_506)
+[^art_27-10]: [SR **923.0**](https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259)
+[^art_27-11]: Fassung gemäss Anhang Ziff. II 1 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft seit 1. Mai 2017 ([AS **2017** 249](https://fedlex.data.admin.ch/eli/oc/2017/62); [BBl **2011** 5571](https://fedlex.data.admin.ch/eli/fga/2011/853)).
 
 ## 8. Abschnitt: Schlussbestimmungen
 
