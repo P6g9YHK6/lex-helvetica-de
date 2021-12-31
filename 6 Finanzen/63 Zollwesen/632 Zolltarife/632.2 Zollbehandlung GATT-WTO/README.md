@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [632.231](632.231%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20des%20GATT-%C3%9Cbereinkommens%20%C3%BCber%20den%20Handel%20mit%20Zivilluftfahrzeugen.md) | Verordnung vom 3. Dezember 1984 über die Durchführung des GATT-Übereinkommens über den Handel mit Zivilluftfahrzeugen |  | 1985-01-01 | 2017-01-01 ([AS 1987 2321](https://fedlex.data.admin.ch/eli/oc/1987/2321_2321_2321)) |
+| [632.231](632.231%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20des%20GATT-%C3%9Cbereinkommens%20%C3%BCber%20den%20Handel%20mit%20Zivilluftfahrzeugen.md) | Verordnung vom 3. Dezember 1984 über die Durchführung des GATT-Übereinkommens über den Handel mit Zivilluftfahrzeugen |  | 1985-01-01 | 2022-01-01 ([AS 2021 445](https://fedlex.data.admin.ch/eli/oc/2021/445)) |
