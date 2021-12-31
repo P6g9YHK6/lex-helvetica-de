@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [912.5.112](912.5.112%20Verordnung%20ILFD%20%C3%BCber%20die%20Bek%C3%A4mpfung%20des%20Feuerbrands.md) | Verordnung ILFD über die Bekämpfung des Feuerbrands |  | 2007-04-01 | 2019-04-01 ([FR 2019_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5439/pdf_file)) |
-| [912.5.113](912.5.113%20Verordnung%20ILFD%20%C3%BCber%20die%20Bek%C3%A4mpfung%20der%20Ackerkratzdistel.md) | Verordnung ILFD über die Bekämpfung der Ackerkratzdistel |  | 2007-04-01 | 2011-01-01 ([FR 2010_100](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/391/pdf_file)) |
+| [912.5.112](912.5.112%20Verordnung%20ILFD%20%C3%BCber%20die%20Bek%C3%A4mpfung%20des%20Feuerbrands.md) | Verordnung ILFD über die Bekämpfung des Feuerbrands |  | 2007-04-01 | 2022-01-01 ([FR 2021_161](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7081/pdf_file)) |
+| [912.5.113](912.5.113%20Verordnung%20ILFD%20%C3%BCber%20die%20Bek%C3%A4mpfung%20der%20Ackerkratzdistel.md) | Verordnung ILFD über die Bekämpfung der Ackerkratzdistel |  | 2007-04-01 | 2022-01-01 ([FR 2021_161](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7081/pdf_file)) |
 | [912.5.114](912.5.114%20Verordnung%20ILFD%20%C3%BCber%20die%20Bek%C3%A4mpfung%20des%20Asiatischen%20Laubholzbockk%C3%A4fers.md) | Verordnung ILFD über die Bekämpfung des Asiatischen Laubholzbockkäfers |  | 2015-02-01 | 2019-04-01 ([FR 2019_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5439/pdf_file)) |
