@@ -4,7 +4,7 @@ nr: "806"
 title: "Gesundheitsberufeverordnung"
 short: "GbV"
 link: "https://srl.lu.ch/app/de/texts_of_law/806"
-version_date: "2021-07-01"
+version_date: "2022-01-01"
 type: "Verordnung"
 adopted: "2009-04-28"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GbV)
 
-vom 28.04.2009 (Stand 01.07.2021)
+vom 28.04.2009 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -42,11 +42,15 @@ beschliesst:
 
 <sup>4</sup> Die Einzelheiten über die Betriebsbewilligungen für öffentliche Apotheken, Versandapotheken, Privatapotheken, Spitalapotheken und Apotheken von Heimen und anderen Institutionen sowie für Drogerien und Betriebe, die Blut und Blutprodukte nur lagern, sind in der Heilmittelverordnung vom 28. April 2009[^art_1-5] geregelt.
 
+<sup>5</sup> Die Zulassung von Berufsleuten und Betrieben nach dieser Verordnung zur Leistungserbringung zulasten der obligatorischen Krankenpflegeversicherung nach dem Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994[^art_1-6] richtet sich nach der Kantonalen Zulassungsverordnung vom 30. November 2021[^art_1-7].
+
 [^art_1-1]: SRL Nr. [800](https://srl.lu.ch/data/800/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_1-2]: SR [812.21](https://db.clex.ch/link/Bund/812.21/de)
 [^art_1-3]: SRL Nr. [806b](https://srl.lu.ch/data/806b/de)
 [^art_1-4]: SRL Nr. [806a](https://srl.lu.ch/data/806a/de)
 [^art_1-5]: SRL Nr. [830](https://srl.lu.ch/data/830/de) (G 2009 113)
+[^art_1-6]: SR [832.10](https://db.clex.ch/link/Bund/832.10/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_1-7]: SRL Nr. [865c](https://srl.lu.ch/data/865c/de)
 
 ### § 2 Tätigkeitsbereich <a id="art-2"></a>
 
@@ -335,7 +339,7 @@ beschliesst:
 
 #### § 30 Bewilligungsvoraussetzungen <a id="art-30"></a>
 
-<sup>1</sup> Eine Bewilligung als Logopäde oder Logopädin erhält, wer die Voraussetzungen von Artikel 50 der eidgenössischen Verordnung über die Krankenversicherung erfüllt.
+<sup>1</sup> Eine Bewilligung als Logopäde oder Logopädin erhält, wer die Voraussetzungen von Artikel 50 Unterabsatz b der eidgenössischen Verordnung über die Krankenversicherung erfüllt.
 
 #### § 31 Tätigkeitsbereich <a id="art-31"></a>
 
@@ -543,11 +547,15 @@ beschliesst:
 - c. Organisationen der Hebammen,
 - d. Organisationen der Logopädie,
 - e. Organisationen der Physiotherapie,
-- f. Transport und Rettungsunternehmen.
+- f. Transport und Rettungsunternehmen,
+- g. Organisationen der Neuropsychologie,
+- h. Organisationen der Podologie.
 
-<sup>2</sup> Organisationen der Krankenpflege und der Hilfe zu Hause (Spitex) benötigen eine Betriebsbewilligung der Gemeinde, in der sie ihren Sitz haben. Spitex-Organisationen die ihren Sitz nicht im Kanton Luzern haben, müssen für eine Tätigkeit im Kanton Luzern nach dem Recht ihres Sitzkantons zum Betrieb zugelassen sein.
+<sup>2</sup> Organisationen der Krankenpflege und der Hilfe zu Hause (Spitex) benötigen eine Betriebsbewilligung der Gemeinde, in der sie ihren Sitz haben. Spitex-Organisationen, die ihren Sitz nicht im Kanton Luzern haben, müssen für eine Tätigkeit im Kanton Luzern nach dem Recht ihres Sitzkantons zum Betrieb zugelassen sein. Die Gemeinden melden der Dienststelle Gesundheit und Sport die Erteilung und das Erlöschen der Bewilligungen.
 
 <sup>3</sup> Die in einem bewilligungspflichtigen Betrieb fachlich eigenverantwortlich tätigen Gesundheitsfachpersonen benötigen eine Berufsausübungsbewilligung.
+
+<sup>4</sup> Abgabestellen für Mittel und Gegenstände, die der Untersuchung oder Behandlung dienen, dürfen ohne Betriebsbewilligung tätig sein.
 
 #### § 45f Bewilligungsgesuch <a id="art-45f"></a>
 
@@ -788,3 +796,10 @@ G 2009 97
 | 15.06.2021 | 01.07.2021 | § 35 Abs. 2 | eingefügt | G 2021-040 |
 | 15.06.2021 | 01.07.2021 | § 40 Abs. 1, b. | geändert | G 2021-040 |
 | 15.06.2021 | 01.07.2021 | § 41 Abs. 4 | geändert | G 2021-040 |
+| 30.11.2021 | 01.01.2022 | § 1 Abs. 5 | eingefügt | G 2021-084 |
+| 30.11.2021 | 01.01.2022 | § 30 Abs. 1 | geändert | G 2021-084 |
+| 30.11.2021 | 01.01.2022 | § 45e Abs. 1, f. | geändert | G 2021-084 |
+| 30.11.2021 | 01.01.2022 | § 45e Abs. 1, g. | eingefügt | G 2021-084 |
+| 30.11.2021 | 01.01.2022 | § 45e Abs. 1, h. | eingefügt | G 2021-084 |
+| 30.11.2021 | 01.01.2022 | § 45e Abs. 2 | geändert | G 2021-084 |
+| 30.11.2021 | 01.01.2022 | § 45e Abs. 4 | eingefügt | G 2021-084 |
