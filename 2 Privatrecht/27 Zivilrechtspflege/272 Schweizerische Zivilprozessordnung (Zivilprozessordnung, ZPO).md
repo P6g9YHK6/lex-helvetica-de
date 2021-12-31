@@ -3,8 +3,8 @@ sr: "272"
 title: "Schweizerische Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)"
 short: "ZPO"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20210101/de"
-version_date: "2021-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20220101/de"
+version_date: "2022-01-01"
 type: "Bundesgesetz"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Zivilprozessordnung, ZPO)
 
-vom 19. Dezember 2008 (Stand am 1. Januar 2021)
+vom 19. Dezember 2008 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -67,25 +67,26 @@ Die Organisation der Gerichte und der Schlichtungsbehörden ist Sache der Kanton
 - b. kartellrechtliche Streitigkeiten;
 - c. Streitigkeiten über den Gebrauch einer Firma;
 - d. Streitigkeiten nach dem Bundesgesetz vom 19. Dezember 1986[^art_5-1] gegen den unlauteren Wettbewerb, sofern der Streitwert mehr als 30 000 Franken beträgt oder sofern der Bund sein Klagerecht ausübt;
-- e. Streitigkeiten nach dem Kernenergiehaftpflichtgesetz vom 18. März 1983[^art_5-2];
+- e.[^art_5-2] Streitigkeiten nach dem Kernenergiehaftpflichtgesetz vom 13. Juni 2008[^art_5-3];
 - f. Klagen gegen den Bund;
-- g. die Einsetzung eines Sonderprüfers nach Artikel 697*b* des Obligationenrechts (OR)[^art_5-3];
-- h.[^art_5-4] Streitigkeiten nach dem Kollektivanlagengesetz vom 23. Juni 2006[^art_5-5], nach dem Finanzmarktinfrastrukturgesetz vom 19. Juni 2015[^art_5-6] und nach dem Finanzinstitutsgesetz vom 15. Juni 2018[^art_5-7];
-- i.[^art_5-8] Streitigkeiten nach dem Wappenschutzgesetz vom 21. Juni 2013[^art_5-9], dem Bundesgesetz vom 25. März 1954[^art_5-10] betreffend den Schutz des Zeichens und des Namens des Roten Kreuzes und dem Bundesgesetz vom 15. Dezember 1961[^art_5-11] zum Schutz von Namen und Zeichen der Organisation der Vereinten Nationen und anderer zwischenstaatlicher Organisationen.
+- g. die Einsetzung eines Sonderprüfers nach Artikel 697*b* des Obligationenrechts (OR)[^art_5-4];
+- h.[^art_5-5] Streitigkeiten nach dem Kollektivanlagengesetz vom 23. Juni 2006[^art_5-6], nach dem Finanzmarktinfrastrukturgesetz vom 19. Juni 2015[^art_5-7] und nach dem Finanzinstitutsgesetz vom 15. Juni 2018[^art_5-8];
+- i.[^art_5-9] Streitigkeiten nach dem Wappenschutzgesetz vom 21. Juni 2013[^art_5-10], dem Bundesgesetz vom 25. März 1954[^art_5-11] betreffend den Schutz des Zeichens und des Namens des Roten Kreuzes und dem Bundesgesetz vom 15. Dezember 1961[^art_5-12] zum Schutz von Namen und Zeichen der Organisation der Vereinten Nationen und anderer zwischenstaatlicher Organisationen.
 
 <sup>2</sup> Diese Instanz ist auch für die Anordnung vorsorglicher Massnahmen vor Eintritt der Rechtshängigkeit einer Klage zuständig.
 
 [^art_5-1]: [SR **241**](https://fedlex.data.admin.ch/eli/cc/1988/223_223_223)
-[^art_5-2]: [SR **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43)
-[^art_5-3]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
-[^art_5-4]: Fassung gemäss Anhang Ziff. II 4 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 ([AS **2018** 5247](https://fedlex.data.admin.ch/eli/oc/2018/801), [**2019** 4631](https://fedlex.data.admin.ch/eli/oc/2019/762); [BBl **2015** 8901](https://fedlex.data.admin.ch/eli/fga/2015/2141)).
-[^art_5-5]: [SR **951.31**](https://fedlex.data.admin.ch/eli/cc/2006/822)
-[^art_5-6]: [SR **958.1**](https://fedlex.data.admin.ch/eli/cc/2015/853)
-[^art_5-7]: [SR **954.1**](https://fedlex.data.admin.ch/eli/cc/2018/801)
-[^art_5-8]: Eingefügt durch Anhang 3 Ziff. II 3 des Wappenschutzgesetzes vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 ([AS **2015** 3679](https://fedlex.data.admin.ch/eli/oc/2015/613); [BBl **2009** 8533](https://fedlex.data.admin.ch/eli/fga/2009/1471)).
-[^art_5-9]: [SR **232.21**](https://fedlex.data.admin.ch/eli/cc/2015/613)
-[^art_5-10]: [SR **232.22**](https://fedlex.data.admin.ch/eli/cc/1954/1297_1327_1355)
-[^art_5-11]: [SR **232.23**](https://fedlex.data.admin.ch/eli/cc/1962/455_461_475)
+[^art_5-2]: Fassung gemäss Anhang 2 Ziff. 1, in Kraft seit 1. Jan. 2022 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43); [BBl **2007** 5397](https://fedlex.data.admin.ch/eli/fga/2007/761)).
+[^art_5-3]: [SR **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43)
+[^art_5-4]: [SR **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_5-5]: Fassung gemäss Anhang Ziff. II 4 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 ([AS **2018** 5247](https://fedlex.data.admin.ch/eli/oc/2018/801), [**2019** 4631](https://fedlex.data.admin.ch/eli/oc/2019/762); [BBl **2015** 8901](https://fedlex.data.admin.ch/eli/fga/2015/2141)).
+[^art_5-6]: [SR **951.31**](https://fedlex.data.admin.ch/eli/cc/2006/822)
+[^art_5-7]: [SR **958.1**](https://fedlex.data.admin.ch/eli/cc/2015/853)
+[^art_5-8]: [SR **954.1**](https://fedlex.data.admin.ch/eli/cc/2018/801)
+[^art_5-9]: Eingefügt durch Anhang 3 Ziff. II 3 des Wappenschutzgesetzes vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 ([AS **2015** 3679](https://fedlex.data.admin.ch/eli/oc/2015/613); [BBl **2009** 8533](https://fedlex.data.admin.ch/eli/fga/2009/1471)).
+[^art_5-10]: [SR **232.21**](https://fedlex.data.admin.ch/eli/cc/2015/613)
+[^art_5-11]: [SR **232.22**](https://fedlex.data.admin.ch/eli/cc/1954/1297_1327_1355)
+[^art_5-12]: [SR **232.23**](https://fedlex.data.admin.ch/eli/cc/1962/455_461_475)
 
 ##### Art. 6 Handelsgericht <a id="art-6"></a>
 
@@ -324,6 +325,16 @@ Für Schadenersatzklagen wegen ungerechtfertigter vorsorglicher Massnahmen ist d
 <sup>2</sup> Für Klagen gegen das nationale Versicherungsbüro (Art. 74 des Strassenverkehrsgesetzes vom 19. Dez. 1958[^art_38-1]; SVG) oder gegen den nationalen Garantiefonds (Art. 76 SVG) ist zusätzlich das Gericht am Ort einer Zweigniederlassung dieser Einrichtungen zuständig.
 
 [^art_38-1]: [SR **741.01**](https://fedlex.data.admin.ch/eli/cc/1959/679_705_685)
+
+###### Art. 38*a*[^art_38a-1] Nuklearschäden <a id="art-38a"></a>
+
+<sup>1</sup> Für Klagen aus nuklearen Ereignissen ist zwingend das Gericht des Kantons zuständig, auf dessen Gebiet das Ereignis eingetreten ist.
+
+<sup>2</sup> Kann dieser Kanton nicht mit Sicherheit bestimmt werden, so ist zwingend das Gericht des Kantons zuständig, in welchem die Kernanlage des haftpflichtigen Inhabers gelegen ist.
+
+<sup>3</sup> Bestehen nach diesen Regeln mehrere Gerichtsstände, so ist zwingend das Gericht des Kantons zuständig, der die engste Verbindung zum Ereignis aufweist und am meisten von seinen Auswirkungen betroffen ist.
+
+[^art_38a-1]: Eingefügt durch Anhang 2 Ziff. 1, in Kraft seit 1. Jan. 2022 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914); [AS **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43); [BBl **2007** 5397](https://fedlex.data.admin.ch/eli/fga/2007/761)).
 
 ###### Art. 39 Adhäsionsklage <a id="art-39"></a>
 
@@ -2171,7 +2182,7 @@ Das summarische Verfahren gilt insbesondere für folgende Angelegenheiten:
   - 3. Verschollenerklärung (Art. 35–38 ZGB),
   - 4. Bereinigung einer Eintragung im Zivilstandsregister (Art. 42 ZGB);
 - a.[^art_249-1]
-- b.[^art_249-3] ...
+- b.[^art_249-3] …
   Erbrecht:
   - 1. Entgegennahme eines mündlichen Testamentes (Art. 507 ZGB),
   - 2. Sicherstellung bei Beerbung einer verschollenen Person (Art. 546 ZGB),
@@ -2758,7 +2769,7 @@ Werden im Unterhaltsvertrag oder im Entscheid Unterhaltsbeiträge festgelegt, so
 
 [^2_kapitel_summarisches_verfahren_geltung-1]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 ([AS **2015** 4299](https://fedlex.data.admin.ch/eli/oc/2015/728); [BBl **2014** 529](https://fedlex.data.admin.ch/eli/fga/2014/98)).
 
-##### Art. 302 ...[^art_302-1] <a id="art-302"></a>
+##### Art. 302 …[^art_302-1] <a id="art-302"></a>
 
 <sup>1</sup> Das summarische Verfahren ist insbesondere anwendbar für:
 
@@ -3173,11 +3184,15 @@ Der Entscheid über eine bedingte oder eine von einer Gegenleistung abhängige L
 - d. eine Zwangsmassnahme wie Wegnahme einer beweglichen Sache oder Räumung eines Grundstückes; oder
 - e. eine Ersatzvornahme.
 
+<sup>1bis</sup> Enthält der Entscheid ein Verbot nach Artikel 28*b* ZGB[^art_343-2], so kann das Vollstreckungsgericht auf Antrag der gesuchstellenden Person eine elektronische Überwachung nach Artikel 28*c* ZGB anordnen.[^art_343-3]
+
 <sup>2</sup> Die unterlegene Partei und Dritte haben die erforderlichen Auskünfte zu erteilen und die notwendigen Durchsuchungen zu dulden.
 
 <sup>3</sup> Die mit der Vollstreckung betraute Person kann die Hilfe der zuständigen Behörde in Anspruch nehmen.
 
 [^art_343-1]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_343-2]: [SR **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_343-3]: Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Jan. 2022 ([AS **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [BBl **2017** 7307](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 
 ##### Art. 344 Abgabe einer Willenserklärung <a id="art-344"></a>
 
@@ -3811,19 +3826,17 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
 *Unabhängig davon, ob das Kernenergiehaftpflichtgesetz vom 13. Juni 2008*[^1_koordination_der_zivilprozessordnung_m-1] *(ne**u**es KHG) oder die Zivilprozessordnung vom 19. Dezember 2008 (ZPO) zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeit**i**gem Inkrafttreten die ZPO wie folgt geändert:*
 
-[^1_koordination_der_zivilprozessordnung_m-1]: [SR **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43); [BBl **2008** 5339](https://fedlex.data.admin.ch/eli/fga/2008/954)
+[^1_koordination_der_zivilprozessordnung_m-1]: [SR **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43); in Kraft seit 1. Jan. 2022, publiziert am 27. Jan. 2022 ([AS **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43)).
 
-Art. 5 Abs. 1 Bst. e1 Das kantonale Recht bezeichnet das Gericht, welches als einzige kantonale Instanz zuständig ist für: - e. Streitigkeiten nach dem Kernenergiehaftpflichtgesetz vom 13. Juni 2008[^1_koordination_der_zivilprozessordnung_m-2];
+…[^1_koordination_der_zivilprozessordnung_m-2]
 
-[^1_koordination_der_zivilprozessordnung_m-2]: [SR **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43); [BBl **2008** 5339](https://fedlex.data.admin.ch/eli/fga/2008/954)
-
-*Art. 38a* Nuklearschäden1 Für Klagen aus nuklearen Ereignissen ist zwingend das Gericht des Kantons zuständig, auf dessen Gebiet das Ereignis eingetreten ist. 2 Kann dieser Kanton nicht mit Sicherheit bestimmt werden, so ist zwingend das Gericht des Kantons zuständig, in welchem die Kernanlage des haftpflichtigen Inhabers gelegen ist. 3 Bestehen nach diesen Regeln mehrere Gerichtsstände, so ist zwingend das Gericht des Kantons zuständig, der die engste Verbindung zum Ereignis aufweist und am meisten von seinen Auswirkungen betroffen ist.
+[^1_koordination_der_zivilprozessordnung_m-2]: Die Änderungen können unter [AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262)konsultiert werden.
 
 #### 2. Koordination von Ziffer 19 des Anhangs 1 mit dem neuen KHG
 
 *Unabhängig davon, ob das neue KHG*[^2_koordination_von_ziffer_19_des_anhangs-1] *oder die ZPO zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkraf**t**treten Ziffer 19 des Anhangs 1 der ZPO gegenstandslos und das neue KHG wird gemäss Ziffer 20 des Anhangs 1 der ZPO geändert.*
 
-[^2_koordination_von_ziffer_19_des_anhangs-1]: [SR **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43); [BBl **2008** 5339](https://fedlex.data.admin.ch/eli/fga/2008/954)
+[^2_koordination_von_ziffer_19_des_anhangs-1]: [SR **732.44**](https://fedlex.data.admin.ch/eli/cc/2022/43); in Kraft seit 1. Jan. 2022, publiziert am 27. Jan. 2022 ([AS **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43)).
 
 #### 3. Koordination mit der Änderung vom 19. Dezember 2008 des ZGB (Erwachsenenschutz, Personenrecht und Kindesrecht)
 
@@ -3834,5 +3847,3 @@ Art. 5 Abs. 1 Bst. e1 Das kantonale Recht bezeichnet das Gericht, welches als ei
 …[^3_koordination_mit_der_änderung_vom_19_d-2]
 
 [^3_koordination_mit_der_änderung_vom_19_d-2]: Die Änderungen können unter [AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262)konsultiert werden.
-
-Inhaltsverzeichnis
