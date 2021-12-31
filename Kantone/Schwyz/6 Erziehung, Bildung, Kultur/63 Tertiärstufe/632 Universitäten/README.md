@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [632.110](632.110%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Universit%C3%A4tsvereinbarung.md) | Kantonsratsbeschluss über den Beitritt zur Interkantonalen Universitätsvereinbarung |  | 1999-01-01 | 1999-01-01 |
-| [632.110.1](632.110.1%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung | Interkantonale Universitätsvereinbarung, IUV | 1999-01-01 | 1999-01-01 |
+| [632.110](632.110%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen (Interkantonale Universitätsvereinbarung, IUV) und über den Austritt aus der bisherigen Vereinbarung |  | 1999-01-01 | 2022-01-01 |
+| [632.110.1](632.110.1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20die%20Ausbildungskosten%20von%20universit%C3%A4ren%20Hochschulen.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen | Interkantonale Universitätsvereinbarung, IUV | 1999-01-01 | 2022-01-01 |
