@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [390.200](390.200%20Einf%C3%BChrungsgesetz%20zum%20Tierseuchengesetz%20%28EG%20TSG%29.md) | Einführungsgesetz zum Tierseuchengesetz | EG TSG | 2009-01-01 | 2022-01-01 |
-| [390.211](390.211%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Tierseuchengesetz%20%28V%20EG%20TSG%29.md) | Verordnung zum Einführungsgesetz zum Tierseuchengesetz | V EG TSG | 2009-01-01 | 2019-05-01 ([AG 2021/18-12](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1587/pdf_file)) |
+| [390.211](390.211%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Tierseuchengesetz%20%28V%20EG%20TSG%29.md) | Verordnung zum Einführungsgesetz zum Tierseuchengesetz | V EG TSG | 2009-01-01 | 2022-01-01 ([AG 2024/08-04](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1799/pdf_file)) |
