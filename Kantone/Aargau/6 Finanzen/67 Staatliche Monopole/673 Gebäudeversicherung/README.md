@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [673.100](673.100%20Gesetz%20%C3%BCber%20die%20Geb%C3%A4udeversicherung%20%28Geb%C3%A4udeversicherungsgesetz%2C%20GebVG%29.md) | Gesetz über die Gebäudeversicherung | Gebäudeversicherungsgesetz, GebVG | 2001-04-01 | 2021-09-01 ([AG 2021/09-01](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1533/pdf_file)) |
+| [673.100](673.100%20Gesetz%20%C3%BCber%20die%20Geb%C3%A4udeversicherung%20%28Geb%C3%A4udeversicherungsgesetz%2C%20GebVG%29.md) | Gesetz über die Gebäudeversicherung | Gebäudeversicherungsgesetz, GebVG | 2001-04-01 | 2022-01-01 |
 | [673.111](673.111%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Geb%C3%A4udeversicherung%20%28GebVV%29.md) | Verordnung zum Gesetz über die Gebäudeversicherung | GebVV | 2004-07-01 | 2012-07-01 |
 | [673.131](673.131%20Verordnung%20%C3%BCber%20die%20Abgrenzung%20zwischen%20Geb%C3%A4ude-%20und%20Fahrhabeversicherung.md) | Verordnung über die Abgrenzung zwischen Gebäude- und Fahrhabeversicherung |  | 1998-01-01 | 2008-01-01 ([AG 2007 Seiten 182-184](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1275/pdf_file)) |
 | [673.156](673.156%20Verordnung%20%C3%BCber%20die%20Beitragsleistung%20aus%20dem%20Fonds%20zur%20Verh%C3%BCtung%E2%80%A6%20%28Pr%C3%A4ventionsfondsverordnung%2C%20PFV%29.md) | Verordnung über die Beitragsleistung aus dem Fonds zur Verhütung von Feuer- und Elementarschäden | Präventionsfondsverordnung, PFV | 2022-01-01 | 2022-01-01 ([AG 2021/12-30](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1570/pdf_file)) |
