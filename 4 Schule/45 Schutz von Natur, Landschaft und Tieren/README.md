@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [451](451%20Bundesgesetz%20%C3%BCber%20den%20Natur-%20und%20Heimatschutz%20%28NHG%29.md) | Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz (NHG) | NHG | 1967-01-01 | 2020-04-01 ([AS 2020 1217](https://fedlex.data.admin.ch/eli/oc/2020/229)) |
+| [451](451%20Bundesgesetz%20%C3%BCber%20den%20Natur-%20und%20Heimatschutz%20%28NHG%29.md) | Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz (NHG) | NHG | 1967-01-01 | 2022-01-01 ([AS 2021 662](https://fedlex.data.admin.ch/eli/oc/2021/662)) |
 | [451.1](451.1%20Verordnung%20%C3%BCber%20den%20Natur-%20und%20Heimatschutz%20%28NHV%29.md) | Verordnung vom 16. Januar 1991 über den Natur- und Heimatschutz (NHV) | NHV | 1991-02-01 | 2017-06-01 ([AS 2017 2815](https://fedlex.data.admin.ch/eli/oc/2017/290)) |
 | [451.11](451.11%20Verordnung%20%C3%BCber%20das%20Bundesinventar%20der%20Landschaften%20und%20Naturdenkm%C3%A4ler%20%28VBLN%29.md) | Verordnung vom 29. März 2017 über das Bundesinventar der Landschaften und Naturdenkmäler (VBLN) | VBLN | 2017-06-01 | 2017-06-01 ([AS 2017 2815](https://fedlex.data.admin.ch/eli/oc/2017/290)) |
 | [451.12](451.12%20Verordnung%20%C3%BCber%20das%20Bundesinventar%20der%20sch%C3%BCtzenswerten%20Ortsbilder%20der%20Schweiz%20%28VISOS%29.md) | Verordnung vom 13. November 2019 über das Bundesinventar der schützenswerten Ortsbilder der Schweiz (VISOS) | VISOS | 2020-01-01 | 2021-05-01 ([AS 2021 195](https://fedlex.data.admin.ch/eli/oc/2021/195)) |
