@@ -4,7 +4,7 @@ nr: "454"
 title: "Gesetz über die Nutzung und den Schutz des Grundwassers"
 short: "Grundwassergesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/454"
-version_date: "2015-01-01"
+version_date: "2022-01-01"
 type: "Gesetz"
 adopted: "1967-04-03"
 in_force_since: "1995-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Grundwassergesetz)
 
-Vom 03.04.1967 (Stand 01.01.2015)
+Vom 03.04.1967 (Stand 01.01.2022)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:
 
@@ -179,9 +179,26 @@ Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:
 
 ## 5 Schutz des Grundwassers
 
-### § 29 Schutzzonen <a id="art-29"></a>
+### § 28a Wasserversorgungsplanung <a id="art-28a"></a>
 
-<sup>1</sup> Die Gemeinden scheiden in ihren Zonenplänen Schutzzonen für die im öffentlichen Interesse liegenden Grundwasserfassungen (inkl. Quellen) und Grundwasseranreicherungsanlagen aus.
+<sup>1</sup> Der Kanton setzt die für die Wasserversorgung im Kanton regional bedeutenden Grundwasserfassungen im Kantonalen Richtplan fest.
+
+<sup>2</sup> Die Bau- und Umweltschutzdirektion kann die Gemeinden dazu auffordern, die Grundwasserschutzzonen der Grundwasserfassungen gemäss Abs. 1 zu überprüfen und, soweit erforderlich, anzupassen.
+
+<sup>3</sup> Kommen die Gemeinden einer Aufforderung gemäss Abs. 2 innerhalb von 2 Jahren nicht nach oder dauert der Prozess bis zur Ausscheidung mehr als 5 Jahre, kann der Kanton die Überprüfung und bei Bedarf die Anpassung der Grundwasserschutzzonen in der Form kantonaler Nutzungspläne vornehmen.
+
+<sup>4</sup> Die Kosten für die Überprüfung und Anpassung der Grundwasserschutzzonen verbleiben bei den Gemeinden, auch wenn der Kanton die Arbeiten gemäss Abs. 3 vornimmt.
+
+### § 29 Grundwasserschutzzonen <a id="art-29"></a>
+
+<sup>1</sup> Die Gemeinden:
+
+- a. setzen in ihren Zonenplänen Grundwasserschutzzonen für die im öffentlichen Interesse liegenden Grundwasserfassungen (inkl. Quellen) und Grundwasseranreicherungsanlagen fest;
+- b. überprüfen die Grundwasserschutzzonen gemäss den kantonalen und eidgenössischen Vorgaben und passen sie bei Bedarf den hydrogeologischen Verhältnissen an.
+
+### § 29a Entschädigung <a id="art-29a"></a>
+
+<sup>1</sup> Entschädigungen für Nutzungseinschränkungen infolge von angepassten oder ausgeschiedenen Grundwasserschutzzonen sind von den Inhaberinnen oder Inhabern der Grundwasserfassungen zu bezahlen, zu deren Schutz die Grundwasserschutzzonen festgesetzt wurden.
 
 ### § 30 Erhaltung des Grundwassers <a id="art-30"></a>
 
@@ -271,7 +288,7 @@ Fundstelle: GS 23.439
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6735)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/10646)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -293,3 +310,10 @@ Fundstelle: GS 23.439
 | 13.02.2014 | 01.01.2015 | § 37 Abs. 3 | geändert | GS 2014.067 |
 | 13.02.2014 | 01.01.2015 | § 39 Abs. 1 | geändert | GS 2014.067 |
 | 13.02.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.067 |
+| 16.09.2021 | 01.01.2022 | § 28a | eingefügt | GS 2021.114 |
+| 16.09.2021 | 01.01.2022 | § 29 | Titel geändert | GS 2021.114 |
+| 16.09.2021 | 01.01.2022 | § 29 Abs. 1 | geändert | GS 2021.114 |
+| 16.09.2021 | 01.01.2022 | § 29 Abs. 1, Bst. a. | eingefügt | GS 2021.114 |
+| 16.09.2021 | 01.01.2022 | § 29 Abs. 1, Bst. b. | eingefügt | GS 2021.114 |
+| 16.09.2021 | 01.01.2022 | § 29a | eingefügt | GS 2021.114 |
+| 16.09.2021 | 01.01.2022 | Anhang 1 | Inhalt geändert | GS 2021.114 |
