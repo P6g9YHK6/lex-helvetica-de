@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [821.0.1](821.0.1%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 2001-01-01 | 2020-07-01 ([FR 2019_082](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5725/pdf_file)) |
-| [821.0.11](821.0.11%20Reglement%20%C3%BCber%20Gesundheitsf%C3%B6rderung%20und%20Pr%C3%A4vention%20%28GPR%29.md) | Reglement über Gesundheitsförderung und Prävention | GPR | 2004-06-01 | 2019-07-01 ([FR 2018_025](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5137/pdf_file)) |
+| [821.0.11](821.0.11%20Reglement%20%C3%BCber%20Gesundheitsf%C3%B6rderung%20und%20Pr%C3%A4vention%20%28GPV%29.md) | Reglement über Gesundheitsförderung und Prävention | GPV | 2004-06-01 | 2022-01-01 ([FR 2022_050](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7781/pdf_file)) |
 | [821.0.12](821.0.12%20Verordnung%20%C3%BCber%20die%20Pflegeleistungserbringer%20%28PLV%29.md) | Verordnung über die Pflegeleistungserbringer | PLV | 2004-01-01 | 2010-04-01 ([FR 2010_036](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/149/pdf_file)) |
 | [821.0.13](821.0.13%20Verordnung%20%C3%BCber%20den%20Gesundheitsrat.md) | Verordnung über den Gesundheitsrat |  | 2001-01-01 | 2012-01-01 ([FR 2011_136](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3283/pdf_file)) |
 | [821.0.14](821.0.14%20Verordnung%20%C3%BCber%20das%20Verfahren%20bei%20straflosem%20Schwangerschaftsabbruch.md) | Verordnung über das Verfahren bei straflosem Schwangerschaftsabbruch |  | 2002-10-01 | 2022-01-01 ([FR 2022_010](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7205/pdf_file)) |
