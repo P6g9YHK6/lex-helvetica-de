@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IX B/31/2"
 title: "Verordnung über die Entschädigung der Staatsgarantie für die Kantonalbank"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-B.31.2"
-version_date: "2013-01-01"
+version_date: "2022-01-01"
 type: "Verordnung"
 adopted: "2010-10-05"
 in_force_since: "2010-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Entschädigung der Staatsgarantie für die Kantonalbank
 
-Vom 05.10.2010 (Stand 01.01.2013)
+Vom 05.10.2010 (Stand 01.01.2022)
 
 Der Regierungsrat,
 
@@ -45,7 +45,7 @@ verordnet:
 
 ### Art. 3 Durchschnittlicher Schweizer Franken Swap Zinssatz über zwei Jahre <a id="art-3"></a>
 
-<sup>1</sup> Der durchschnittliche Schweizer Franken Swap Zinssatz über zwei Jahre entspricht dem Durchschnitt aller jeweils am letzten Handelstag jeden Monats des letzten Geschäftsjahres von der ISDA (International Swaps and Derivatives Association) fixierten Zinssätze für einen Schweizer Franken Swap über zwei Jahre.
+<sup>1</sup> Der durchschnittliche Schweizer Franken Swap Zinssatz über zwei Jahre entspricht dem Durchschnitt aller jeweils am letzten Handelstag jeden Monats des letzten Geschäftsjahres berechneten Schweizer Franken Swap über zwei Jahre.
 
 ### Art. 4 Durchschnittliche Rendite für Schweizer Franken Bundesanleihen über zwei Jahre <a id="art-4"></a>
 
@@ -105,3 +105,4 @@ SBE XI/7 476
 | 18.09.2012 | 01.01.2013 | Art. 7 Abs. 3 | geändert | SBE XII/5 |
 | 18.09.2012 | 01.01.2013 | Art. 7 Abs. 4 | geändert | SBE XII/5 |
 | 18.09.2012 | 01.01.2013 | Art. 7 Abs. 5 | eingefügt | SBE XII/5 |
+| 04.10.2022 | 01.01.2022 | Art. 3 Abs. 1 | geändert | SBE 2022 44 |
