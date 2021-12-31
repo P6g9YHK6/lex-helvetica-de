@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [923.1](923.1%20Gesetz%20%C3%BCber%20die%20Fischerei%20%28FischG%29.md) | Gesetz über die Fischerei | FischG | 1979-11-01 | 2020-01-01 ([FR 2020_087](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6115/pdf_file)) |
+| [923.1](923.1%20Gesetz%20%C3%BCber%20die%20Fischerei%20%28FischG%29.md) | Gesetz über die Fischerei | FischG | 1979-11-01 | 2022-01-01 ([FR 2021_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6889/pdf_file)) |
 | [923.12](923.12%20Verordnung%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Patentfischerei%20in%20den%20Jahren%202025%2C%202026%20und%202027%20%28FischV%29.md) | Verordnung über die Ausübung der Patentfischerei in den Jahren 2025, 2026 und 2027 | FischV | 2004-01-01 | 2019-04-01 ([FR 2019_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5439/pdf_file)) |
 | [923.13](923.13%20Verordnung%20%C3%BCber%20die%20dringende%20Finanzhilfe%20f%C3%BCr%20Berufsfischer%20f%C3%BCr%20die%20Jahre%202020%2C%202021%20und%202022.md) | Verordnung über die dringende Finanzhilfe für Berufsfischer für die Jahre 2020, 2021 und 2022 |  | 2020-01-01 | 2020-01-01 ([FR 2020_045](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5999/pdf_file)) |
 | [923.15](923.15%20Verordnung%20%C3%BCber%20die%20Versteigerung%20und%20die%20Verpachtung%20der%20Fischereilose%20f%C3%BCr%20die%20Jahre%E2%80%A6%20%28PachtV%29.md) | Verordnung über die Versteigerung und die Verpachtung der Fischereilose für die Jahre 2022–2027 | PachtV | 2004-01-01 | 2019-04-01 ([FR 2019_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5439/pdf_file)) |
