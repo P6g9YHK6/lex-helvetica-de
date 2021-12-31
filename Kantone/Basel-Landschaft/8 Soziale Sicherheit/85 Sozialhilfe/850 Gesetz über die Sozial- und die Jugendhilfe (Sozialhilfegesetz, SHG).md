@@ -4,7 +4,7 @@ nr: "850"
 title: "Gesetz über die Sozial- und die Jugendhilfe"
 short: "Sozialhilfegesetz, SHG"
 link: "https://bl.clex.ch/app/de/texts_of_law/850"
-version_date: "2021-01-01"
+version_date: "2022-01-01"
 type: "Gesetz"
 adopted: "2001-06-21"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Sozialhilfegesetz, SHG)
 
-Vom 21.06.2001 (Stand 01.01.2021)
+Vom 21.06.2001 (Stand 01.01.2022)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -43,7 +43,7 @@ beschliesst:
 
 <sup>1</sup> Die Sozialhilfe hat zur Aufgabe, persönlicher Hilfsbedürftigkeit vorzubeugen, deren Folgen zu lindern oder zu beheben sowie die Selbständigkeit und die Selbsthilfe zu erhalten und zu fördern.
 
-<sup>2</sup> Die Jugendhilfe hat zur Aufgabe, die Unterbringung von Kindern und Jugendlichen, die nicht in ihren Familien leben können, zu gewährleisten.
+<sup>2</sup> Die Jugendhilfe hat zur Aufgabe, Kinder, Jugendliche und Familien bei Bedarf mit ambulanten erzieherischen Hilfen zu unterstützen sowie die Unterbringung von Kindern und Jugendlichen zu gewährleisten, die nicht in ihren Familien leben können.
 
 <sup>3</sup> …
 
@@ -343,9 +343,9 @@ beschliesst:
 
 ## 7 Jugendhilfe
 
-### 7.1 Heime, Pflegefamilien und Einrichtungen
+### 7.1 Angebote
 
-#### § 27 Kinder und Jugendliche <a id="art-27"></a>
+#### § 27 Heime, Pflegefamilien und Einrichtungen <a id="art-27"></a>
 
 <sup>1</sup> Der Kanton sorgt dafür, dass die nötigen Wohnheime für Kinder und Jugendliche zur Verfügung stehen.
 
@@ -355,6 +355,10 @@ beschliesst:
 
 <sup>3</sup> Der Regierungsrat ist zum endgültigen Abschluss von Staatsverträgen über Wohnheime für Kinder und Jugendliche sowie über das Pflegekinderwesen ermächtigt.
 
+#### § 27a Ambulante erzieherische Hilfen <a id="art-27a"></a>
+
+<sup>1</sup> Der Kanton sorgt für ein Angebot ambulanter erzieherischer Hilfen für Kinder, Jugendliche und Familien.
+
 ### 7.2 Beiträge
 
 #### § 28 Jugendhilfe <a id="art-28"></a>
@@ -362,11 +366,12 @@ beschliesst:
 <sup>1</sup> Der Kanton gewährt Beiträge:
 
 - a. an die Aufenthalts- und Betreuungskosten sowie an die Nachbetreuungskosten von Kindern und Jugendlichen in anerkannten, inländischen oder benachbarten ausländischen Wohnheimen;
-- b. an die Aufenthalts- und Betreuungskosten von Kindern und Jugendlichen in anerkannten, inländischen Pflegefamilien.
+- b. an die Aufenthalts- und Betreuungskosten von Kindern und Jugendlichen in anerkannten, inländischen Pflegefamilien;
+- c. an die Kosten für Leistungen der ambulanten erzieherischen Hilfen von anerkannten Anbietern.
 
-<sup>2</sup> Beiträge werden gewährt, wenn die Unterbringung fachlich indiziert oder jugendstrafrechtlich oder im Rahmen des Kindesschutzrechts angeordnet ist und das Kind oder der Jugendliche zivilrechtlichen Wohnsitz im Kanton hat.
+<sup>2</sup> Beiträge werden gewährt, wenn die Leistung fachlich indiziert oder jugendstrafrechtlich oder im Rahmen des Kindesschutzrechts angeordnet ist und das Kind bzw. die oder der Jugendliche zivilrechtlichen Wohnsitz im Kanton hat.
 
-<sup>3</sup> Beiträge werden bis zur Erreichung der Volljährigkeit gewährt. Bei wichtigen Gründen können sie darüber hinaus gewährt werden, sofern der Aufenthalt während der Minderjährigkeit begonnen hat.
+<sup>3</sup> Beiträge werden bis zur Erreichung der Volljährigkeit gewährt. Bei wichtigen Gründen können sie darüber hinaus gewährt werden, sofern eine Leistung während der Minderjährigkeit begonnen hat.
 
 #### § 28a Kostenbeteiligung <a id="art-28a"></a>
 
@@ -387,6 +392,8 @@ beschliesst:
 <sup>1</sup> Die Anerkennung eines Wohnheimes für Kinder und Jugendliche richtet sich nach dem Bedarf gemäss kantonaler und interkantonaler Bedarfsplanungen sowie nach der Fachlichkeit, dem Betrieb, dem Bau und der Wirtschaftlichkeit.
 
 <sup>2</sup> Die Anerkennung einer Pflegefamilie richtet sich nach einer abgestuften Fachlichkeit. Die Abstufungen sind massgebend für die Beitragshöhe.
+
+<sup>3</sup> Die Anerkennung eines Angebots der ambulanten erzieherischen Hilfen richtet sich nach dem Bedarf gemäss kantonaler und interkantonaler Bedarfsplanungen sowie nach der Fachlichkeit, dem Betrieb und der Wirtschaftlichkeit.
 
 #### § 30a … <a id="art-30a"></a>
 
@@ -446,7 +453,7 @@ beschliesst:
 
 ### § 36 Im Bereich der Jugendhilfe <a id="art-36"></a>
 
-<sup>1</sup> Der Kanton vollzieht die Bestimmungen über die Jugendhilfe und trägt die damit zusammenhängenden Kosten.
+<sup>1</sup> Der Kanton vollzieht die Bestimmungen über die Jugendhilfe.
 
 <sup>2</sup> …
 
@@ -659,7 +666,7 @@ Fundstelle: GS 34.0143
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/9062)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/10600)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -816,3 +823,14 @@ Fundstelle: GS 34.0143
 | 19.11.2020 | 01.01.2021 | § 21 Abs. 3 | eingefügt | GS 2021.007 |
 | 19.11.2020 | 01.01.2021 | § 35 Abs. 2 | geändert | GS 2021.007 |
 | 19.11.2020 | 01.01.2021 | Anhang 1 | Inhalt geändert | GS 2021.007 |
+| 16.12.2020 | 01.01.2022 | § 2 Abs. 2 | geändert | GS 2021.077 |
+| 16.12.2020 | 01.01.2022 | Titel 7.1 | geändert | GS 2021.077 |
+| 16.12.2020 | 01.01.2022 | § 27 | Titel geändert | GS 2021.077 |
+| 16.12.2020 | 01.01.2022 | § 27a | eingefügt | GS 2021.077 |
+| 16.12.2020 | 01.01.2022 | § 28 Abs. 1, Bst. b. | geändert | GS 2021.077 |
+| 16.12.2020 | 01.01.2022 | § 28 Abs. 1, Bst. c. | eingefügt | GS 2021.077 |
+| 16.12.2020 | 01.01.2022 | § 28 Abs. 2 | geändert | GS 2021.077 |
+| 16.12.2020 | 01.01.2022 | § 28 Abs. 3 | geändert | GS 2021.077 |
+| 16.12.2020 | 01.01.2022 | § 30 Abs. 3 | eingefügt | GS 2021.077 |
+| 16.12.2020 | 01.01.2022 | § 36 Abs. 1 | geändert | GS 2021.077 |
+| 16.12.2020 | 01.01.2022 | Anhang 1 | Inhalt geändert | GS 2021.077 |
