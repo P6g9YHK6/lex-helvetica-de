@@ -4,7 +4,7 @@ nr: "520"
 title: "Bevölkerungsschutzgesetz"
 short: "BSG"
 link: "https://www.lexfind.ch/fe/de/tol/23565"
-version_date: "2008-07-01"
+version_date: "2022-01-01"
 type: "Gesetz"
 in_force_since: "2008-07-01"
 source_format: "pdf"
@@ -39,7 +39,7 @@ c. die Handlungsfähigkeit der Behörden und der öffentlichen Verwaltung sicher
 
 #### § 2. <a id="art-2"></a>
 
-Eine ausserordentliche Lage liegt vor, wenn auf Grund einer Notlage oder Katastrophe die ordentlichen Abläufe und Mittel zur Bewältigung der anstehenden Aufgaben der betroffenen Gemeinschaft nicht genügen und
+Eine ausserordentliche Lage liegt vor, wenn aufgrund einer Notlage oder Katastrophe die ordentlichen Abläufe und Mittel zur Bewältigung der anstehenden Aufgaben der betroffenen Gemeinschaft nicht genügen und
 
 a. Menschen oder Tiere stark gefährdet sind,
 
@@ -51,9 +51,7 @@ c. natürliche Lebensgrundlagen, Kulturgüter oder Sachwerte stark gefährdet si
 
 #### § 3. <a id="art-3"></a>
 
-Partnerorganisationen im Sinne dieses Gesetzes sind:
-
-a. Polizei: die Kantonspolizei und die kommunalen Polizeien,
+Partnerorganisationen im Sinne dieses Gesetzes sind: a.[^art_3-1] Polizeibehörden: die Kantonspolizei und die kommunalen Polizeien sowie das Forensische Institut Zürich,
 
 b. Feuerwehr: die Orts-, Stützpunkt-, Betriebs- und Berufsfeuerwehren sowie die Gebäudeversicherungsanstalt (Kantonale Feuerwehr),
 
@@ -62,6 +60,8 @@ c. Gesundheitswesen: die Spitäler, die Polikliniken der öffentlichen Hand, die
 d. technische Betriebe: die Betreiber von Einrichtungen der Energie- und Wasserversorgung, der Entsorgung, der Telematik und von Verkehrsverbindungen,
 
 e. Zivilschutz: die kantonale Zivilschutzorganisation sowie die regionalen und gemeindeeigenen Zivilschutzorganisationen.
+
+[^art_3-1]: Fassung gemäss G vom 12. April 2021 (OS 76, 387; ABl 2020-05-15). In Kraft seit 1. Januar 2022.
 
 ### Unterstützungspflicht
 
@@ -183,11 +183,15 @@ b. die Mittel der örtlich zuständigen öffentlichen Dienste für eine rechtzei
 
 Die Polizeien der Städte Zürich und Winterthur leiten in der Regel die Einsätze in ihren Städten.
 
-### d. Feuerwehr
+### d. Feuerwehr und Forensisches Institut Zürich
 
 #### § 15. <a id="art-15"></a>
 
-Die Feuerwehr ist zuständig für die Rettung von Menschen und Tieren und leistet Hilfe bei A-, B- und C-Ereignissen.
+<sup>1</sup> Die Feuerwehr ist zuständig für die Rettung von Menschen und Tieren und leistet Hilfe bei A-, B- und C-Ereignissen.
+
+<sup>2</sup> Das Forensische Institut Zürich unterstützt die Einsatzkräfte bei Bedarf, insbesondere bei A-Ereignissen im Rahmen seiner Aufgaben im Bereich der nuklearen Forensik und bei C-Ereignissen.[^art_15-1]
+
+[^art_15-1]: Eingefügt durch G vom 12. April 2021 (OS 76, 387; ABl 2020-05-15). In Kraft seit 1. Januar 2022.
 
 ### e. Gesundheitswesen
 
@@ -321,15 +325,14 @@ In diesen Lagen gelten folgende Bestimmungen sinngemäss: §§ 3–9, 11 Abs. 1
 
 <sup>1</sup> Wurden bei der Bewältigung einer ausserordentlichen Lage Leistungen, Eigentum oder andere Rechte von natürlichen und juristischen Personen des Privatrechts beansprucht, richtet ihnen der Kanton eine angemessene Entschädigung aus.
 
-<sup>2</sup> Für den Gebrauch, die Wertverminderung oder den Verlust von requirierten Mitteln richtet sich die Höhe der Entschädigung nach den Vorschriften des Bundes über die Requisition[^art_26-1].
+<sup>2</sup> Für den Gebrauch, die Wertverminderung oder den Verlust von requirierten Mitteln richtet sich die Höhe der Entschädigung nach den Vorschriften des Bundes über die Requisition.
 
-<sup>3</sup> Besteht keine Versicherungsdeckung, haftet der Kanton gemäss §§ 8–10 des Haftungsgesetzes vom 14. September 1969[^art_26-2] für Schäden, die einer Person während der Tätigkeit für eine Partnerorganisation anlässlich einer ausserordentlichen Lage entstanden sind.
+<sup>3</sup> Besteht keine Versicherungsdeckung, haftet der Kanton gemäss §§ 8–10 des Haftungsgesetzes vom 14. September 1969[^art_26-1] für Schäden, die einer Person während der Tätigkeit für eine Partnerorganisation anlässlich einer ausserordentlichen Lage entstanden sind.
 
-<sup>4</sup> Das Verfahren richtet sich nach dem Haftungsgesetz[^art_26-3].
+<sup>4</sup> Das Verfahren richtet sich nach dem Haftungsgesetz[^art_26-2].
 
-[^art_26-1]: SR 519.7.
+[^art_26-1]: LS 170.1.
 [^art_26-2]: LS 170.1.
-[^art_26-3]: LS 170.1.
 
 ### Haftung der Verursacher
 
