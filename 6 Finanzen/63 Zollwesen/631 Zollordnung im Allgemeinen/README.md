@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -15,7 +15,6 @@
 | [631.013](631.013%20Zollverordnung%20des%20BAZG%20%28ZV-BAZG%29.md) | Zollverordnung des BAZG vom 4. April 2007 (ZV-BAZG) | ZV-BAZG | 2007-05-01 | 2022-01-01 ([AS 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [631.014](631.014%20Verordnung%20des%20EFD%20%C3%BCber%20die%20Verzugs-%20und%20die%20Verg%C3%BCtungszinss%C3%A4tze%20auf%20Abgaben%E2%80%A6%20%28Zinssatzverordnung%20EFD%29.md) | Verordnung des EFD vom 25. Juni 2021 über die Verzugs- und die Vergütungszinssätze auf Abgaben und Steuern (Zinssatzverordnung EFD) |  | 2022-01-01 | 2022-01-01 ([AS 2021 432](https://fedlex.data.admin.ch/eli/oc/2021/432)) |
 | [631.016](631.016%20Verordnung%20des%20EFD%20%C3%BCber%20den%20Veredelungsverkehr.md) | Verordnung des EFD vom 4. April 2007 über den Veredelungsverkehr |  | 2007-05-01 | 2022-01-01 ([AS 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
-| [631.031](631.031%20Verordnung%20%C3%BCber%20den%20Ausschluss%20der%20Haftung%20f%C3%BCr%20Zollschuldner%20im%20Zusammenhang%20mit%20dem%20Coronavirus.md) | Verordnung vom 26. Mai 2021 über den Ausschluss der Haftung für Zollschuldner im Zusammenhang mit dem Coronavirus |  | 2021-07-01 | 2021-07-01 ([AS 2021 317](https://fedlex.data.admin.ch/eli/oc/2021/317)) |
 | [631.035](631.035%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Bundesamts%20f%C3%BCr%20Zoll%20und%20Grenzsicherheit.md) | Verordnung vom 4. April 2007 über die Gebühren des Bundesamts für Zoll und Grenzsicherheit |  | 2007-05-01 | 2022-01-01 ([AS 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [631.051](631.051%20Verordnung%20%C3%BCber%20die%20Wohlfahrtskasse%20des%20Zollpersonals.md) | Verordnung vom 18. Oktober 2006 über die Wohlfahrtskasse des Zollpersonals |  | 2007-05-01 | 2022-01-01 ([AS 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [631.052](631.052%20Verordnung%20%C3%BCber%20die%20Kontrolle%20des%20grenz%C3%BCberschreitenden%20Barmittelverkehrs.md) | Verordnung vom 11. Februar 2009 über die Kontrolle des grenzüberschreitenden Barmittelverkehrs |  | 2009-03-01 | 2022-01-01 ([AS 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
