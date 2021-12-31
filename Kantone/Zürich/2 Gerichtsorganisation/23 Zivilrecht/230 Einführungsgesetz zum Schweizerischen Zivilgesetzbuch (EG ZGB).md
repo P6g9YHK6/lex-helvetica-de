@@ -4,7 +4,7 @@ nr: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 short: "EG ZGB"
 link: "https://www.lexfind.ch/fe/de/tol/22160"
-version_date: "2021-01-01"
+version_date: "2022-01-01"
 type: "Gesetz"
 in_force_since: "2005-06-01"
 source_format: "pdf"
@@ -194,33 +194,45 @@ Entscheide der zuständigen Direktion betreffend Namensänderung (§ 44 Ziff. 
 
 ### Erster Abschnitt: Personenrecht
 
-§ 48.
+#### A. Elektronische Überwachung zum Schutz gewaltbetroffener Personen[^n82]
 
-#### § 49. <a id="art-49"></a>
+##### § 48.[^n82] <a id="art-48"></a>
+
+<sup>1</sup> Die für den Justizvollzug zuständige Direktion vollzieht die gerichtlich angeordnete elektronische Überwachung zum Schutz gewaltbetroffener Personen (Art. 28 c Abs. 1 ZGB[^n21] und Art. 343 Abs. 1<sup>bis</sup> Schweizerische Zivilprozessordnung vom 19. Dezember 2008[^n26].
+
+<sup>2</sup> Das Gericht, das die elektronische Überwachung anordnet, auferlegt die Kosten des Vollzugs der gefährdenden Person unter Berücksichtigung ihrer finanziellen Verhältnisse.
+
+<sup>3</sup> Zuständiges Gericht für die Verlängerung der elektronischen Überwachung ist das Einzelgericht gemäss § 24 lit. e GOG[^n2].
+
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten in einer Verordnung.
+
+#### B. Weitere Bestimmungen zum Personenrecht[^n82]
+
+##### § 49. <a id="art-49"></a>
 
 <sup>1</sup> Wald-, Flur-, Viehbesitzer-, Brunnen-, Meliorationsgenossenschaften und Genossenschaften zu ähnlichen Zwecken erhalten das Recht der Persönlichkeit nach Massgabe der besonderen Gesetze und, soweit diese nichts bestimmen, sobald der Wille, als Körperschaft zu bestehen, aus den Statuten ersichtlich ist.
 
 <sup>2</sup> Die Art. 53–58 und 64–79 ZGB[^n21] finden entsprechende Anwendung, soweit sich nicht aus dem Bestehen von Teilrechten (Gerechtsamen) der Genossenschafter oder aus den besonderen Gesetzen oder den folgenden Bestimmungen Abweichungen ergeben.
 
-#### § 50. <a id="art-50"></a>
+##### § 50. <a id="art-50"></a>
 
 <sup>1</sup> In den Versammlungen von Korporationen mit Teilrechten der Mitglieder ist nicht nach Personen, sondern nach Teilrechten zu stimmen.
 
 <sup>2</sup> Bei Wahlen und Beschlüssen entscheidet die Mehrheit der in der Versammlung vertretenen Teilrechte.
 
-#### § 51. <a id="art-51"></a>
+##### § 51. <a id="art-51"></a>
 
 Vertretung in der Versammlung ist zulässig. Der Vertreter muss handlungsfähig sein. Nicht erforderlich ist, dass er Mitglied der Korporation sei.
 
-#### § 52. <a id="art-52"></a>
+##### § 52. <a id="art-52"></a>
 
 Jedem vollen Teilrecht steht eine ganze Stimme zu. Bruchteile eines Teilrechtes haben ein ihrem Bruchteil entsprechendes Stimmrecht.
 
-#### § 53. <a id="art-53"></a>
+##### § 53. <a id="art-53"></a>
 
 Niemand darf bei einer Abstimmung in der Versammlung der Mitglieder mehr als einen Drittel sämtlicher Teilrechte vertreten.
 
-#### § 54. <a id="art-54"></a>
+##### § 54. <a id="art-54"></a>
 
 <sup>1</sup> Mitgliedschaften mit Teilrechten sind vererblich und veräusserlich.
 
@@ -230,13 +242,13 @@ Niemand darf bei einer Abstimmung in der Versammlung der Mitglieder mehr als ein
 
 <sup>4</sup> Die Gebühren für den Verkehr mit Teilrechten richten sich nach dem Notariatsgesetz[^n4].[^n40]
 
-#### § 55. <a id="art-55"></a>
+##### § 55. <a id="art-55"></a>
 
 Sofern nichts anderes bestimmt ist, richtet sich die Beitragspflicht nach Zahl und Grösse der Teilrechte, welche dem einzelnen Mitglied zustehen.
 
-#### Amtliche Meldepflichten
+##### Amtliche Meldepflichten
 
-##### § 56. <a id="art-56"></a>
+###### § 56. <a id="art-56"></a>
 
 Bei der Auflösung wird das Vermögen der Korporation an die Mitglieder verteilt nach Massgabe ihrer Teilrechte.
 
@@ -272,7 +284,9 @@ Bei der Auflösung wird das Vermögen der Korporation an die Mitglieder verteilt
 
 § 70.[^n74]
 
-§ 71.[^n53] § 72.[^n53]
+§ 71.[^n53]
+
+§ 72.[^n53]
 
 §§ 73–75.[^n74]
 
@@ -314,7 +328,9 @@ Der Staat bezahlt der Gemeinde, welche vier Jahre lang ein Findelkind versorgt h
 
 ##### § 120.[^n39] <a id="art-120"></a>
 
-Wird ein Ehegatte, der in Gütergemeinschaft lebt, für eine Eigenschuld betrieben und ist sein Anteil am Gesamtgut gepfändet worden, teilt dies der Betreibungsbeamte der unteren Aufsichtsbehörde in Betreibungssachen mit. § 121.[^n38]
+Wird ein Ehegatte, der in Gütergemeinschaft lebt, für eine Eigenschuld betrieben und ist sein Anteil am Gesamtgut gepfändet worden, teilt dies der Betreibungsbeamte der unteren Aufsichtsbehörde in Betreibungssachen mit.
+
+§ 121.[^n38]
 
 ##### § 122.[^n73] <a id="art-122"></a>
 
@@ -445,9 +461,7 @@ Zugehör von Liegenschaften sind unter den Voraussetzungen des Art. 644 ZGB[^n21
 
 die zu einem Gebäude oder eine Einfriedigung gehörenden Schlüssel,
 
-Vorfenster, Fensterladen,
-
-bewegliche Öfen und Herde, soweit nicht in den Boden eingebaute oder mit einer Feuermauer in feste Verbindung gebrachte Öfen und Herde vorhanden sind,
+Vorfenster, Fensterladen, bewegliche Öfen und Herde, soweit nicht in den Boden eingebaute oder mit einer Feuermauer in feste Verbindung gebrachte Öfen und Herde vorhanden sind,
 
 Badeeinrichtungen, Badewannen, Waschherde und Waschtröge,
 
@@ -531,7 +545,9 @@ Besteht das angrenzende Land aus Waldboden, so dürfen Sträucher und Bäume jed
 
 Die Klage auf Beseitigung von Bäumen und Sträuchern, welche näher an der Grenze stehen, als nach den vorstehenden Bestimmungen gestattet ist, steht nur dem Eigentümer des benachbarten Landes zu; sie verjährt
 
-a. nach fünf Jahren seit der Pflanzung des näher stehenden Baumes oder bei Nachzucht von Wald nach dem Abtrieb des alten Bestandes, b. bei Umwandlung von Kulturland in Wald, wenn die für die Waldbeurteilung massgebenden Waldbäume und -sträucher 20 Jahre alt sind.
+a. nach fünf Jahren seit der Pflanzung des näher stehenden Baumes oder bei Nachzucht von Wald nach dem Abtrieb des alten Bestandes,
+
+b. bei Umwandlung von Kulturland in Wald, wenn die für die Waldbeurteilung massgebenden Waldbäume und -sträucher 20 Jahre alt sind.
 
 ##### § 174. <a id="art-174"></a>
 
@@ -571,9 +587,7 @@ Für das Zuschneiden der Grünhecken und die Reparatur von Grenzmauern darf der 
 
 ##### § 180. <a id="art-180"></a>
 
-Es bleiben vorbehalten die Bestimmungen über die Flur- und Feldwege, das Planungs- und Baugesetz[^n10], das Strassengesetz[^n12], das Wassergesetz[^n13], das Forstgesetz[^n19] und die Bestimmungen zur Förderung der Landwirtschaft[^n18].
-
-§ 181.[^n37]
+Es bleiben vorbehalten die Bestimmungen über die Flur- und Feldwege, das Planungs- und Baugesetz[^n10], das Strassengesetz[^n12], das Wassergesetz[^n13], das Forstgesetz[^n19] und die Bestimmungen zur Förderung der Landwirtschaft[^n18]. § 181.[^n37]
 
 § 182.
 
@@ -605,7 +619,7 @@ Es bleiben vorbehalten die Bestimmungen über die Flur- und Feldwege, das Planun
 
 <sup>3</sup> Das Gemeinwesen hat die Pflicht zur Rückerstattung der Entschädigung im Grundbuch anmerken zu lassen.
 
-<sup>4</sup> Bei Streitigkeiten über die Rückerstattung oder die Herabsetzung finden ebenfalls die §§ 32ff. des Gesetzes über die Abtretung von Privatrechten[^n15] Anwendung.
+<sup>4</sup> Bei Streitigkeiten über die Rückerstattung oder die Herabsetzung finden ebenfalls die §§ 32 ff. des Gesetzes über die Abtretung von Privatrechten[^n15] Anwendung.
 
 #### D. Inhalt der einzelnen Dienstbarkeiten
 
@@ -657,15 +671,15 @@ Bei solchen Auseinandersetzungen ist der Wert des Eigentums, abgesehen von den d
 
 Von Gesetzes wegen bestehen folgende Pfandrechte:
 
-a. zugunsten der Gebäudeversicherungsanstalt für die Versicherungsprämien (§ 46 Abs. 3 des Gesetzes über die Gebäudeversicherung[^n17],
-
-b. für Forderungen der Gemeinde aus den im Interesse der Feuerpolizei getroffenen baulichen Massnahmen gemäss § 4 Abs. 2 des genannten Gesetzes,
+a. zugunsten der Gebäudeversicherungsanstalt für die Versicherungsprämien (§ 46 Abs. 3 des Gesetzes über die Gebäudeversicherung[^n17], b. für Forderungen der Gemeinde aus den im Interesse der Feuerpolizei getroffenen baulichen Massnahmen gemäss § 4 Abs. 2 des genannten Gesetzes,
 
 c.[^n42] zugunsten des Staates oder der Gemeinden für Forderungen, die ihnen aus Hochwasserschutzmassnahmen und Konzessionen gegen einzelne Grundeigentümer erwachsen (Wasserwirtschaftsgesetz[^n13],
 
 d. e.[^n47] zugunsten der Gemeinden für die Grundsteuern (§ 208 Steuergesetz[^n9],
 
-f.[^n42] zugunsten des Staates, der Gemeinden und der Werkträger für Beiträge und Anschlussgebühren für öffentliche Unternehmungen und Erschliessungsanlagen, für Beiträge an die Kosten der Erstellung von Privatstrassen, für Ersatzabgaben aus der Befreiung von der Pflicht zur Erstellung von Fahrzeugabstellplätzen (§ 246 Planungs- und Baugesetz[^n10] und für Ersatzabgaben für Grundwasseranreicherungsanlagen (§ 71 Wasserwirtschaftsgesetz[^n13], g. zugunsten der öffentlichrechtlichen Genossenschaften und der vertraglich zusammengeschlossenen Grundeigentümer, welche gemeinschaftlich eine Verbesserungsmassnahme im Sinne der §§ 45 bis 140 des Landwirtschaftsgesetzes[^n18] durchführen oder ein geschaffenes Werk unterhalten oder betreiben, für die Ansprüche gegen die Beteiligten, h.[^n81] zugunsten des Kantons und der Gemeinden für den Mehrwertausgleich (§§ 9 und 24 Mehrwertausgleichsgesetz[^n11].
+f.[^n42] zugunsten des Staates, der Gemeinden und der Werkträger für Beiträge und Anschlussgebühren für öffentliche Unternehmungen und Erschliessungsanlagen, für Beiträge an die Kosten der Erstellung von Privatstrassen, für Ersatzabgaben aus der Befreiung von der Pflicht zur Erstellung von Fahrzeugabstellplätzen (§ 246 Planungs- und Baugesetz[^n10] und für Ersatzabgaben für Grundwasseranreicherungsanlagen (§ 71 Wasserwirtschaftsgesetz[^n13],
+
+g. zugunsten der öffentlichrechtlichen Genossenschaften und der vertraglich zusammengeschlossenen Grundeigentümer, welche gemeinschaftlich eine Verbesserungsmassnahme im Sinne der §§ 45 bis 140 des Landwirtschaftsgesetzes[^n18] durchführen oder ein geschaffenes Werk unterhalten oder betreiben, für die Ansprüche gegen die Beteiligten, h.[^n81] zugunsten des Kantons und der Gemeinden für den Mehrwertausgleich (§§ 9 und 24 Mehrwertausgleichsgesetz[^n11].
 
 ##### § 195.[^n47] <a id="art-195"></a>
 
@@ -967,11 +981,7 @@ Das Obergericht erlässt durch Verordnung[^n5] nähere Bestimmungen über das Be
 
 ##### § 250. <a id="art-250"></a>
 
-Die Sicherung des Datums einer Privaturkunde erfolgt durch eine vom Beamten auf die Urkunde zu setzende Bescheinigung, wann und durch wen die Urkunde vorgelegt wurde.
-
-##### § 250 a.[^n77] <a id="art-250a"></a>
-
-Wer zur Vornahme von Beglaubigungen ermächtigt ist, darf die Übereinstimmung einer von ihm erstellten elektronischen Abschrift mit dem Originaldokument auf Papier sowie die Echtheit von Unterschriften elektronisch beglaubigen.
+Die Sicherung des Datums einer Privaturkunde erfolgt durch eine vom Beamten auf die Urkunde zu setzende Bescheinigung, wann und durch wen die Urkunde vorgelegt wurde. § 250 a.[^n77]    Wer zur Vornahme von Beglaubigungen ermächtigt ist, darf die Übereinstimmung einer von ihm erstellten elektronischen Abschrift mit dem Originaldokument auf Papier sowie die Echtheit von Unterschriften elektronisch beglaubigen.
 
 ## Dritter Titel: Übergangs- und Schlussbestimmungen
 
@@ -1095,9 +1105,7 @@ b. vom Gesetz betreffend die Einführung des Bundesgesetzes über Schuldbetreibu
 
 c. das Gesetz betreffend die Gewerbe der Pfandleiher, Feilträger und Gelddarleiher vom 21. Mai 1882,
 
-d. § 5 des Gesetzes betreffend die Streitigkeiten im Verwaltungsfach vom 23. Juni 1831,
-
-e. die Verordnung betreffend die Rekurs- und Appellationsfristen im Verwaltungsfach vom 29. Juni 1844,
+d. § 5 des Gesetzes betreffend die Streitigkeiten im Verwaltungsfach vom 23. Juni 1831, e. die Verordnung betreffend die Rekurs- und Appellationsfristen im Verwaltungsfach vom 29. Juni 1844,
 
 f. die Verordnung betreffend die Sicherstellung von Verlassenschaften vom 8. April 1903.
 
@@ -1119,19 +1127,12 @@ Sind in der Schirmlade einer Vormundschaftsbehörde Wertpapiere hinterlegt, die 
 [^n4]: LS 242.
 [^n5]: LS 242.2.
 [^n6]: LS 252.
-
 [^n7]: LS 252.1.
-
 [^n8]: LS 351.
-
 [^n9]: LS 631.1.
-
 [^n10]: LS 700.1.
-
 [^n11]: LS 700.9.
-
 [^n12]: LS 722.1.
-
 [^n13]: LS 724.11.
 
 [^n14]: LS 781.
@@ -1158,7 +1159,7 @@ Sind in der Schirmlade einer Vormundschaftsbehörde Wertpapiere hinterlegt, die 
 
 [^n25]: SR 221.214.1.
 
-[^n26]: SR 831.40.
+[^n26]: SR 312.0.
 
 [^n27]: SR 921.0; 921.01.
 
@@ -1269,3 +1270,5 @@ Sind in der Schirmlade einer Vormundschaftsbehörde Wertpapiere hinterlegt, die 
 [^n80]: Fassung gemäss Gewaltschutzgesetz vom 13. Januar 2020 (OS 75, 301; ABl 2019- 03-22). In Kraft seit 1. Juli 2020.
 
 [^n81]: Eingefügt durch Mehrwertausgleichsgesetz vom 28. Oktober 2019 (OS 75, 626; ABl 2018-02-16). In Kraft seit 1. Januar 2021.
+
+[^n82]: Eingefügt durch G vom 4. Oktober 2021 (OS 76, 663; ABl 2021-01-29). In Kraft seit 1. Januar 2022.
