@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [510.81](510.81%20Verordnung%20%C3%BCber%20die%20Zoll-%20und%20Steuerbefreiung%20der%20Truppen%20im%20Rahmen%20des%20PfP-Truppenstatuts%20%282003%29.md) | Verordnung vom 26. März 2003 über die Zoll- und Steuerbefreiung der Truppen im Rahmen des PfP-Truppenstatuts |  | 2003-05-09 | 2007-05-01 ([AS 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
+| [510.81](510.81%20Verordnung%20%C3%BCber%20die%20Zoll-%20und%20Steuerbefreiung%20der%20Truppen%20im%20Rahmen%20des%20PfP-Truppenstatuts%20%282003%29.md) | Verordnung vom 26. März 2003 über die Zoll- und Steuerbefreiung der Truppen im Rahmen des PfP-Truppenstatuts |  | 2003-05-09 | 2022-01-01 ([AS 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
