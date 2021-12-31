@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [170.1](170.1%20Gesetz%20%C3%BCber%20die%20Verwaltungsrechtspflege%20%28VRG%29.md) | Gesetz über die Verwaltungsrechtspflege | VRG | 2005-01-01 | 2018-01-01 |
+| [170.1](170.1%20Gesetz%20%C3%BCber%20die%20Verwaltungsrechtspflege%20%28VRG%29.md) | Gesetz über die Verwaltungsrechtspflege | VRG | 2005-01-01 | 2022-01-01 |
 | [170.15](170.15%20Verordnung%20des%20Regierungsrates%20betreffend%20die%20elektronische%20%C3%9Cbermittlung%E2%80%A6%20%28%C3%9Cbermittlungsverordnung%2C%20Ve%C3%9C%29.md) | Verordnung des Regierungsrates betreffend die elektronische Übermittlung im Rahmen von Verwaltungs-, Zivil-, Straf- sowie Schuldbetreibungs- und Konkursverfahren | Übermittlungsverordnung, VeÜ | 2015-07-01 | 2015-07-01 |
 | [170.21](170.21%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20das%20Vernehmlassungsverfahren%20%28TG%20VlV%29.md) | Verordnung des Regierungsrates über das Vernehmlassungsverfahren | TG VlV | 2017-04-01 | 2017-04-01 |
 | [170.3](170.3%20Gesetz%20%C3%BCber%20die%20Verantwortlichkeit%20%28Verantwortlichkeitsgesetz%29.md) | Gesetz über die Verantwortlichkeit | Verantwortlichkeitsgesetz | 2004-06-01 | 2004-06-01 |
