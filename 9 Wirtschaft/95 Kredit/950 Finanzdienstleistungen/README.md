@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [950.1](950.1%20Bundesgesetz%20%C3%BCber%20die%20Finanzdienstleistungen%20%28Finanzdienstleistungsgesetz%2C%20FIDLEG%29.md) | Bundesgesetz vom 15. Juni 2018 über die Finanzdienstleistungen (Finanzdienstleistungsgesetz, FIDLEG) | FIDLEG | 2020-01-01 | 2021-08-01 ([AS 2021 33](https://fedlex.data.admin.ch/eli/oc/2021/33)) |
-| [950.11](950.11%20Verordnung%20%C3%BCber%20die%20Finanzdienstleistungen%20%28Finanzdienstleistungsverordnung%2C%20FIDLEV%29.md) | Verordnung vom 6. November 2019 über die Finanzdienstleistungen (Finanzdienstleistungsverordnung, FIDLEV) | FIDLEV | 2020-01-01 | 2021-08-01 ([AS 2021 400](https://fedlex.data.admin.ch/eli/oc/2021/400)) |
+| [950.11](950.11%20Verordnung%20%C3%BCber%20die%20Finanzdienstleistungen%20%28Finanzdienstleistungsverordnung%2C%20FIDLEV%29.md) | Verordnung vom 6. November 2019 über die Finanzdienstleistungen (Finanzdienstleistungsverordnung, FIDLEV) | FIDLEV | 2020-01-01 | 2022-01-01 ([AS 2021 835](https://fedlex.data.admin.ch/eli/oc/2021/835)) |
