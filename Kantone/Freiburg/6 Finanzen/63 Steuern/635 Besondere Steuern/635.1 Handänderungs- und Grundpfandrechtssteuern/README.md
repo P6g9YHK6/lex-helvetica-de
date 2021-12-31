@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [635.1.1](635.1.1%20Gesetz%20%C3%BCber%20die%20Hand%C3%A4nderungs-%20und%20Grundpfandrechtssteuern%20%28HGStG%29.md) | Gesetz über die Handänderungs- und Grundpfandrechtssteuern | HGStG | 1997-01-01 | 2021-01-01 ([FR 2020_141](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6251/pdf_file)) |
+| [635.1.1](635.1.1%20Gesetz%20%C3%BCber%20die%20Hand%C3%A4nderungs-%20und%20Grundpfandrechtssteuern%20%28HGStG%29.md) | Gesetz über die Handänderungs- und Grundpfandrechtssteuern | HGStG | 1997-01-01 | 2022-01-01 ([FR 2021_144](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7039/pdf_file)) |
 | [635.1.11](635.1.11%20Beschluss%20%C3%BCber%20die%20Hand%C3%A4nderungs-%20und%20Grundpfandrechtssteuern%20%28HGStB%29.md) | Beschluss über die Handänderungs- und Grundpfandrechtssteuern | HGStB | 1997-01-01 | 1997-01-01 ([FR BL/AGS 1996 f 804 / d 815](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9937/pdf_file)) |
