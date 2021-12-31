@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [414.1](414.1%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung | Interkantonale Universitätsvereinbarung, IUV | 1998-10-27 | 2011-12-01 |
+| [414.1](414.1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20die%20Ausbildungskosten%20von%20universit%C3%A4ren%20Hochschulen.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen | Interkantonale Universitätsvereinbarung, IUV | 1998-10-27 | 2022-01-01 |
 | [414.2](414.2%20Gesetz%20%C3%BCber%20die%20terti%C3%A4re%20Bildung%20%28Terti%C3%A4rbildungsgesetz%29.md) | Gesetz über die tertiäre Bildung | Tertiärbildungsgesetz | 2002-03-01 | 2015-05-01 |
 | [414.21](414.21%20Reglement%20%C3%BCber%20die%20Studieng%C3%A4nge%20Primarstufe%20Schuljahre%201%20bis%205%20und%20Primarstufe%20Schuljahre%203%20bis%208%E2%80%A6.md) | Reglement über die Studiengänge Primarstufe Schuljahre 1 bis 5 und Primarstufe Schuljahre 3 bis 8 der Pädagogischen Hochschule Thurgau |  | 2003-08-23 | 2021-09-01 |
 | [414.22](414.22%20Reglement%20%C3%BCber%20den%20Masterstudiengang%20Fr%C3%BChe%20Kindheit%20der%20P%C3%A4dagogischen%20Hochschule%20Thurgau%E2%80%A6.md) | Reglement über den Masterstudiengang Frühe Kindheit der Pädagogischen Hochschule Thurgau und der Universität Konstanz |  | 2011-10-08 | 2013-06-29 |
