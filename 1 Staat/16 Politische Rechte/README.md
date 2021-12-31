@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -12,5 +12,6 @@
 | [161.11](161.11%20Verordnung%20%C3%BCber%20die%20politischen%20Rechte%20%28VPR%29.md) | Verordnung vom 24. Mai 1978 über die politischen Rechte (VPR) | VPR | 1978-07-01 | 2019-07-01 ([AS 2013 5365](https://fedlex.data.admin.ch/eli/oc/2013/858)) |
 | [161.116](161.116%20Verordnung%20der%20BK%20%C3%BCber%20die%20elektronische%20Stimmabgabe%20%28VEleS%29.md) | Verordnung der BK vom 13. Dezember 2013 über die elektronische Stimmabgabe (VEleS) | VEleS | 2014-01-15 | 2018-07-01 ([AS 2018 2279](https://fedlex.data.admin.ch/eli/oc/2018/321)) |
 | [161.12](161.12%20Verordnung%20%C3%BCber%20die%20Sitzverteilung%20bei%20der%20Gesamterneuerung%20des%20Nationalrates.md) | Verordnung vom 30. August 2017 über die Sitzverteilung bei der Gesamterneuerung des Nationalrates |  | 2018-01-01 | 2018-01-01 ([AS 2017 4259](https://fedlex.data.admin.ch/eli/oc/2017/501)) |
+| [161.13](161.13%20Verordnung%20%C3%BCber%20die%20Sitzverteilung%20bei%20der%20Gesamterneuerung%20des%20Nationalrates.md) | Verordnung vom 1. September 2021 über die Sitzverteilung bei der Gesamterneuerung des Nationalrates |  | 2022-01-01 | 2022-01-01 ([AS 2021 533](https://fedlex.data.admin.ch/eli/oc/2021/533)) |
 | [161.15](161.15%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20das%20Parteienregister.md) | Verordnung der Bundesversammlung vom 13. Dezember 2002 über das Parteienregister |  | 2003-01-01 | 2003-01-01 ([AS 2002 4143](https://fedlex.data.admin.ch/eli/oc/2002/665)) |
 | [161.17](161.17%20Verordnung%20%C3%BCber%20die%20Stimmrechtsbescheinigung%20bei%20eidgen%C3%B6ssischen%20Volksreferenden%E2%80%A6.md) | Verordnung vom 12. Mai 2021 über die Stimmrechtsbescheinigung bei eidgenössischen Volksreferenden und Volksinitiativen in Zeiten der Covid-19-Epidemie (Covid-19-Verordnung Stimmrechtsbescheinigung) |  | 2021-05-13 | 2021-12-18 ([AS 2021 879](https://fedlex.data.admin.ch/eli/oc/2021/879)) |
