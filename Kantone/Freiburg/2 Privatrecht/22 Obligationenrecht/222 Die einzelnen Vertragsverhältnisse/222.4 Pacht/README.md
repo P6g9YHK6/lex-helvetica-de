@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [222.4.3](222.4.3%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20landwirtschaftliche%20Pacht%20%28AGLPG%29.md) | Ausführungsgesetz zum Bundesgesetz über die landwirtschaftliche Pacht | AGLPG | 1987-07-01 | 2011-01-01 ([FR 2010_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/323/pdf_file)) |
+| [222.4.3](222.4.3%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20landwirtschaftliche%20Pacht%20%28AGLPG%29.md) | Ausführungsgesetz zum Bundesgesetz über die landwirtschaftliche Pacht | AGLPG | 1987-07-01 | 2022-01-01 ([FR 2021_144](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7039/pdf_file)) |
