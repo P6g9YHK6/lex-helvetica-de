@@ -3,13 +3,13 @@ canton: "ZH"
 nr: "101"
 title: "Verfassung des Kantons Zürich"
 link: "https://www.lexfind.ch/fe/de/tol/21736"
-version_date: "2018-02-01"
+version_date: "2022-01-01"
 type: "Verfassung"
 in_force_since: "2006-01-01"
 source_format: "pdf"
 ---
 
-# Verfassung des Kantons Zürich 
+# Verfassung des Kantons Zürich
 
 (vom 27. Februar 2005)[^preamble-1][^preamble-2]
 
@@ -353,10 +353,9 @@ b. interkantonale und internationale Verträge, deren Inhalt Gesetzesrang hat;
 
 c. Beschlüsse des Kantonsrates, die durch Gesetz dem Referendum unterstellt sind;
 
-d. Beschlüsse des Kantonsrates über:
+d. Beschlüsse des Kantonsrates über: 1.<sup>8</sup> neue einmalige Ausgaben von mehr als 4 Millionen Franken,
 
-- 1. neue einmalige Ausgaben von mehr als 6 Millionen Franken,
-- 2. neue wiederkehrende Ausgaben von jährlich mehr als 600 000 Franken;
+- 2.<sup>8</sup> neue wiederkehrende Ausgaben von jährlich mehr als 400 000 Franken;
 
 e. Beschlüsse des Kantonsrates von grundlegender Bedeutung, die langfristige Auswirkungen auf die allgemeinen Lebensgrundlagen haben;
 
@@ -582,7 +581,7 @@ c. interkantonale und internationale Verträge, soweit nicht der Regierungsrat z
 
 #### Finanzbefugnisse
 
-##### Art. 56 <a id="art-56"></a>
+##### Art. 56<sup>8</sup> <a id="art-568"></a>
 
 <sup>1</sup> Der Kantonsrat beschliesst mit einfachem Mehr über:
 
@@ -592,13 +591,13 @@ b. den Steuerfuss für die Staatssteuer;
 
 c. die Genehmigung der Staatsrechnung;
 
-d. die Veräusserung von Vermögenswerten über 3 Millionen Franken, die öffentlichen Zwecken dienen.
+d. die Veräusserung von Vermögenswerten über 4 Millionen Franken, die öffentlichen Zwecken dienen.
 
 <sup>2</sup> Der Zustimmung der Mehrheit aller Mitglieder bedürfen:
 
-a. neue einmalige Ausgaben von mehr als 3 Millionen Franken;
+a. neue einmalige Ausgaben von mehr als 4 Millionen Franken;
 
-b. neue wiederkehrende Ausgaben von jährlich mehr als 300 000 Franken;
+b. neue wiederkehrende Ausgaben von jährlich mehr als 400 000 Franken;
 
 c. Beschlüsse im Rahmen der Budgetberatung, die zu einer höheren Belastung des Kantons gegenüber dem Entwurf des Regierungsrates führen;
 
@@ -714,19 +713,19 @@ Die Mitglieder des Regierungsrates haben in den Verhandlungen des Kantonsrates u
 
 #### Finanzbefugnisse
 
-##### Art. 68 <a id="art-68"></a>
+##### Art. 68<sup>8</sup> <a id="art-688"></a>
 
 <sup>1</sup> Der Regierungsrat erarbeitet den Budgetentwurf und die Staatsrechnung.
 
 <sup>2</sup> Er beschliesst im Rahmen des Budgets über:
 
-a. neue einmalige Ausgaben bis 3 Millionen Franken;
+a. neue einmalige Ausgaben bis 4 Millionen Franken;
 
-b. neue wiederkehrende Ausgaben bis jährlich 300 000 Franken;
+b. neue wiederkehrende Ausgaben bis jährlich 400 000 Franken;
 
 c. gebundene Ausgaben.
 
-<sup>3</sup> Er beschliesst über die Veräusserung von Vermögenswerten bis 3 Millionen Franken, die öffentlichen Zwecken dienen.
+<sup>3</sup> Er beschliesst über die Veräusserung von Vermögenswerten bis 4 Millionen Franken, die öffentlichen Zwecken dienen.
 
 #### Interkantonale und internationale Zusammenarbeit
 
@@ -796,7 +795,7 @@ g. äussert sich zu Vernehmlassungsvorlagen und im Hinblick auf aussenpolitische
 
 <sup>2</sup> Die obersten kantonalen Gerichte sind das Obergericht, das Verwaltungsgericht und das Sozialversicherungsgericht.
 
-[^art_74-1]: Fassung gemäss Änderung vom 10. Mai 2010 (OS 65, 696; ABl 2009, 1489). In Kraft seit 1. Januar 2011. Vom Bund gewährleistet durch Bundesbeschluss vom 29. September 2011 (BBl 2011, 7619).
+[^art_74-1]: Fassung gemäss Änderung vom 10. Mai 2010 (OS 65, 696; ABl 2009, 1489). In Kraft seit 1. Januar 2011. Vom Bund gewährleistet durch Bundesbeschluss vom 29. September 2011 (BBl 2011, 7619).
 
 #### Wahl
 
@@ -816,7 +815,7 @@ g. äussert sich zu Vernehmlassungsvorlagen und im Hinblick auf aussenpolitische
 
 <sup>3</sup> . . .
 
-[^art_76-1]: Fassung gemäss Änderung vom 10. Mai 2010 (OS 65, 696; ABl 2009, 1489). In Kraft seit 1. Januar 2011. Vom Bund gewährleistet durch Bundesbeschluss vom 29. September 2011 (BBl 2011, 7619).
+[^art_76-1]: Fassung gemäss Änderung vom 10. Mai 2010 (OS 65, 696; ABl 2009, 1489). In Kraft seit 1. Januar 2011. Vom Bund gewährleistet durch Bundesbeschluss vom 29. September 2011 (BBl 2011, 7619).
 
 #### Verwaltungsrechtspflege
 
@@ -1520,6 +1519,8 @@ Die Zweckverbände regeln innert vier Jahren nach Inkrafttreten dieser Verfassun
 
 Hat der Kantonsrat vor Inkraftsetzung dieser Verfassungsänderung eine Vorlage beschlossen, so gilt für das Referendum das bisherige Recht.
 
-<sup>6</sup> Aufgehoben durch Änderung vom 23. April 2012 (OS 68, 131; ABl 2011, 3157). In Kraft seit 1. Mai 2013. Vom Bund gewährleistet durch Bundesbeschluss vom 24. September 2014 (BBl 2014, 7859).
+<sup>6</sup> Aufgehoben durch Änderung vom 23. April 2012 (OS 68, 131; ABl 2011, 3157). In Kraft seit 1. Mai 2013. Vom Bund gewährleistet durch Bundesbeschluss vom 24. September 2014 (BBl 2014, 7859).
 
 <sup>7</sup> Eingefügt durch Änderung vom 13. März 2017 (OS 73, 5; ABl 2016-02-05). In Kraft seit 1. Februar 2018. Vom Bund gewährleistet durch Bundesbeschluss vom 17. September 2018 (BBl 2018, 6287).
+
+<sup>8</sup> Fassung gemäss Änderung vom 17. August 2020 (OS 76, 371; ABl 2019-05-03). In Kraft seit 1. Januar 2022. Vom Bund gewährleistet durch Bundesbeschluss vom 16. März 2022 (BBl 2022, 780).

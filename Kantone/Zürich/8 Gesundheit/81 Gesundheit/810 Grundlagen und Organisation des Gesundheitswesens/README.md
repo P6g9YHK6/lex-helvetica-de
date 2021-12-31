@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [810.1](810.1%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 2005-01-01 | 2021-03-01 |
 | [810.11](810.11%20Verordnung%20%C3%BCber%20die%20Bezirks%C3%A4rztinnen%20und%20Bezirks%C3%A4rzte%20%28VB%C3%84%29.md) | Verordnung über die Bezirksärztinnen und Bezirksärzte | VBÄ | 2005-01-01 | 2011-01-01 |
 | [810.5](810.5%20Gesetz%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Z%C3%BCrich%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28Ratifikation%20IVHSM%29.md) | Gesetz über den Beitritt des Kantons Zürich zur Interkantonalen Vereinbarung über die hochspezialisierte Medizin vom 14. März 2008 (Ratifikation IVHSM) |  | 2009-01-01 | 2009-01-01 |
+| [810.6](810.6%20Gesetz%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Z%C3%BCrich%E2%80%A6%20%28Weiterbildungsfinanzierungsvereinbarung%2C%20WFV%29.md) | Gesetz über den Beitritt des Kantons Zürich zur Interkantonalen Vereinbarung über die kantonalen Beiträge an die Spitäler zur Finanzierung der ärztlichen Weiterbildung und deren Ausgleich unter den Kantonen | Weiterbildungsfinanzierungsvereinbarung, WFV | 2022-01-01 | 2022-01-01 |

@@ -4,7 +4,7 @@ nr: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 short: "CRG"
 link: "https://www.lexfind.ch/fe/de/tol/22892"
-version_date: "2021-01-01"
+version_date: "2022-01-01"
 type: "Gesetz"
 in_force_since: "2001-07-01"
 source_format: "pdf"
@@ -508,9 +508,7 @@ c. referendumsfähigen Kantonsratsbeschluss oder einem Entscheid der Stimmberech
 
 #### § 36.[^art_36-1] <a id="art-36"></a>
 
-Die Ausgabenbewilligung erfolgt
-
-a. bei neuen einmaligen Ausgaben für einen bestimmten Zweck über 3 Millionen Franken und für neue wiederkehrende Ausgaben über 300 000 Franken durch Verpflichtungskredit des Kantonsrates,
+Die Ausgabenbewilligung erfolgt a.<sup>28</sup> bei neuen einmaligen Ausgaben für einen bestimmten Zweck über 4 Millionen Franken und für neue wiederkehrende Ausgaben über 400 000 Franken durch Verpflichtungskredit des Kantonsrates,
 
 b. in den übrigen Bereichen durch Beschluss des Regierungsrates.
 
@@ -528,7 +526,7 @@ a. sie zur Erfüllung von gesetzlich vorgeschriebenen Verwaltungsaufgaben zwinge
 
 b. sie zur Erhaltung und zeitgemässen Ausstattung der vorhandenen Bausubstanz nötig ist,
 
-c.[^art_37-2] sie für Mietverträge erforderlich ist, die zwecks Erfüllung staatlicher Aufgaben abgeschlossen werden; vorbehalten bleiben Finanzierungsleasinggeschäfte, d.<sup>25</sup> sie die Planungs- und Projektierungskosten zur Vorbereitung eines Vorhabens sowie bei Hochbauvorhaben Kosten für die vorgezogene Ausführungsplanung bis 3 Millionen Franken betrifft.
+c.[^art_37-2] sie für Mietverträge erforderlich ist, die zwecks Erfüllung staatlicher Aufgaben abgeschlossen werden; vorbehalten bleiben Finanzierungsleasinggeschäfte, d.<sup>28</sup> sie die Planungs- und Projektierungskosten zur Vorbereitung eines Vorhabens sowie bei Hochbauvorhaben Kosten für die vorgezogene Ausführungsplanung bis 4 Millionen Franken betrifft.
 
 [^art_37-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 [^art_37-2]: Fassung gemäss G vom 31. Oktober 2011 (OS 67, 136; ABl 2010, 2079). In Kraft seit 1. Mai 2012.
@@ -917,10 +915,12 @@ Entscheidet der Kantonsrat über ein Gesuch vor dem Inkrafttreten der Änderung 
 
 <sup>23</sup> Fassung gemäss Kantonsratsgesetz vom 12. September 2016 (OS 72, 95; ABl 2016-01-22). In Kraft seit 1. April 2017.
 
-<sup>24</sup> Aufgehoben durch Kantonsratsgesetz vom 12. September 2016 (OS 72, 95; ABl 2016-01-22). In Kraft seit 1. April 2017.
+<sup>24</sup> Aufgehoben durch Kantonsratsgesetz vom 12. September 2016 (OS 72, 95; ABl 2016-01-22). In Kraft seit 1. April 2017.
 
 <sup>25</sup> Fassung gemäss G vom 4. September 2017 (OS 73, 73; ABl 2016-06-24). In Kraft seit 1. März 2018.
 
 <sup>26</sup> Fassung gemäss Lotteriefondsgesetz vom 2. November 2020 (OS 75, 663; ABl 2019-02-15). In Kraft seit 1. Januar 2021.
 
 <sup>27</sup> Aufgehoben durch Lotteriefondsgesetz vom 2. November 2020 (OS 75, 663; ABl 2019-02-15). In Kraft seit 1. Januar 2021.
+
+<sup>28</sup> Fassung gemäss G vom 17. August 2020 (OS 76, 373; ABl 2019-05-03). In Kraft seit 1. Januar 2022.
