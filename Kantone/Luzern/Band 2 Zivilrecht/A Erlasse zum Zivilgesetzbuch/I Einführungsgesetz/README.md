@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [200](200%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch%20%28EGZGB%29.md) | Einführungsgesetz zum Schweizerischen Zivilgesetzbuch | EGZGB | 2006-01-01 | 2020-09-27 ([LU 2020-072](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2493/pdf_file)) |
+| [200](200%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch%20%28EGZGB%29.md) | Einführungsgesetz zum Schweizerischen Zivilgesetzbuch | EGZGB | 2006-01-01 | 2022-01-01 ([LU 2021-064](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2590/pdf_file)) |
