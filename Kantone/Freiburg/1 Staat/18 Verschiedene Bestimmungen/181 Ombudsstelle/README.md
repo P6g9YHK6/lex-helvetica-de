@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [181.1](181.1%20Ombudsgesetz%20%28OmbG%29.md) | Ombudsgesetz | OmbG | 2017-01-01 | 2017-01-01 ([FR 2015_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4263/pdf_file)) |
+| [181.1](181.1%20Gesetz%20%C3%BCber%20die%20Mediation%20f%C3%BCr%20Verwaltungsangelegenheiten%20%28MedG%29.md) | Gesetz über die Mediation für Verwaltungsangelegenheiten | MedG | 2017-01-01 | 2022-01-01 ([FR 2021_121](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6891/pdf_file)) |
