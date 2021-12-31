@@ -2,12 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [814.211](814.211%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Arzneimittel%20und%20die%20Medizinprodukte.md) | Ausführungsbestimmungen über die Arzneimittel und die Medizinprodukte |  | 2016-02-01 | 2019-05-01 ([OW OGS 2019, 022 - ABl 2019, 425](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4265/pdf_file)) |
-| [814.31](814.31%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Bet%C3%A4ubungsmittel%20und%20die%20psychotropen%E2%80%A6%20%28Bet%C3%A4ubungsmittelverordnung%29.md) | Verordnung zum Bundesgesetz über die Betäubungsmittel und die psychotropen Stoffe | Betäubungsmittelverordnung | 2005-07-01 | 2011-01-01 |
 | [814.411](814.411%20Ausf%C3%BChrungsbestimmungen%20zur%20Chemikaliengesetzgebung.md) | Ausführungsbestimmungen zur Chemikaliengesetzgebung |  | 1973-11-19 | 2017-02-01 ([OW OGS 2017, 001 - ABl 2017, 2](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4114/pdf_file)) |
