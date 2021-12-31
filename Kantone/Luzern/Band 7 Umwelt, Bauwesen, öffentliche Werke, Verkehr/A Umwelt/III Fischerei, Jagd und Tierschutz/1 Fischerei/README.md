@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [723](723%20Konkordat%20%C3%BCber%20die%20Fischerei%20im%20Zugersee.md) | Konkordat über die Fischerei im Zugersee |  | 1970-04-01 | 1970-04-01 |
 | [724](724%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md) | Interkantonale Vereinbarung über die Fischerei im Vierwaldstättersee |  | 1979-12-12 | 1979-12-12 |
 | [628a](628a%20Verordnung%20%C3%BCber%20das%20Verfahren%20zur%20allgemeinen%20Anpassung%20der%20Katasterwerte.md) | Verordnung über das Verfahren zur allgemeinen Anpassung der Katasterwerte |  | 1976-10-15 | 2013-06-01 |
+| [722a](722a%20%C3%9Cbereinkunft%20%C3%BCber%20den%20Fischfang%20im%20Hallwilersee.md) | Übereinkunft über den Fischfang im Hallwilersee |  | 2022-01-01 | 2022-01-01 ([LU 2021-090](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2616/pdf_file)) |
 | [723a](723a%20Ausf%C3%BChrungsbestimmungen%20zum%20Konkordat%20%C3%BCber%20die%20Fischerei%20im%20Zugersee.md) | Ausführungsbestimmungen zum Konkordat über die Fischerei im Zugersee |  | 1996-06-01 | 2015-06-13 |
 | [724a](724a%20Vereinbarung%20%28gerichtlicher%20Vergleich%29%20zwischen%20dem%20Kanton%20Luzern%20und%20dem%20Kanton%20Nidwalden%E2%80%A6.md) | Vereinbarung (gerichtlicher Vergleich) zwischen dem Kanton Luzern und dem Kanton Nidwalden über die Hoheits- und Fischereigrenzen im Vierwaldstättersee |  | 1968-01-01 | 1968-01-01 |
 | [724b](724b%20Ausf%C3%BChrungsbestimmungen%20zur%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md) | Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee |  | 2009-01-01 | 2017-06-01 |
