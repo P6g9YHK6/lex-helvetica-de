@@ -4,7 +4,7 @@ nr: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 short: "Regierungs- und Verwaltungsorganisationsverordnung; RVOV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.3.3"
-version_date: "2021-07-01"
+version_date: "2022-01-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.07.2021)
+Vom 21.03.2006 (Stand 01.01.2022)
 
 Der Regierungsrat,
 
@@ -558,13 +558,16 @@ verordnet:
 - a. Departementssekretariat
   - 0.1. Beschwerdewesen
   - 0.2. Submissionswesen
-- b. Hauptabteilung Tiefbau
-  - 0.1. Tiefbauten
-  - 0.2. Wasserbau
-  - 0.3. …
-  - 0.4. Öffentlicher Verkehr
-  - 0.5. Wanderwege
-  - 1. Abteilung Strassenunterhaltsdienst
+- b. Hauptabteilung Mobilität und Tiefbau
+  - 0.1.–0.5. …
+  - 1. Abteilung Mobilität
+  - 1.1. Öffentlicher Verkehr
+  - 1.2. Wanderwege
+  - 1.3. Radroute
+  - 2. Abteilung Tiefbau
+  - 2.1. Tiefbauten
+  - 2.2. Wasserbau
+  - 3. Abteilung Strassenunterhaltsdienst
 - c. Hauptabteilung Hochbau
   - 1. Abteilung Hochbau
   - 1.1. Hochbauten
