@@ -4,7 +4,7 @@ nr: "200"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 short: "EGZGB"
 link: "https://srl.lu.ch/app/de/texts_of_law/200"
-version_date: "2020-09-27"
+version_date: "2022-01-01"
 type: "Gesetz"
 adopted: "2000-11-20"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EGZGB)
 
-vom 20.11.2000 (Stand 27.09.2020)
+vom 20.11.2000 (Stand 01.01.2022)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -783,9 +783,10 @@ beschliesst:
 
 #### § 81 <a id="art-81"></a>
 
-<sup>1</sup> Die in Artikel 618 ZGB und in den Artikeln 17, 18 und 21 BGBB vorgesehenen Schatzungen werden nach den Vorschriften des kantonalen Schatzungsgesetzes vom 27. Juni 1961[^art_81-1] durchgeführt.
+<sup>1</sup> Die in Artikel 618 ZGB und in den Artikeln 17, 18 und 21 BGBB[^art_81-1] vorgesehenen Schatzungen werden nach den Vorschriften des Steuergesetzes vom 22. November 1999[^art_81-2] durchgeführt.
 
-[^art_81-1]: SRL Nr. [626](https://srl.lu.ch/data/626/de)
+[^art_81-1]: SR [211.412.11](https://db.clex.ch/link/Bund/211.412.11/de)
+[^art_81-2]: SRL Nr. [620](https://srl.lu.ch/data/620/de)
 
 ### 6.7 Aufsicht
 
@@ -1342,6 +1343,7 @@ K 2000 2916 | G 2001 1
 | 30.10.2017 | 01.02.2018 | § 25 Abs. 1 | geändert | G 2018-005 |
 | 10.09.2018 | 01.01.2019 | § 53 Abs. 2 | eingefügt | G 2018-063 |
 | 10.09.2018 | 01.01.2019 | § 93k Abs. 2 | geändert | G 2018-063 |
+| 09.09.2019 | 01.01.2022 | § 81 Abs. 1 | geändert | G 2021-064 |
 | 27.09.2020 | 27.09.2020 | § 94 Abs. 1 | geändert | G 2020-072 |
 | 27.09.2020 | 27.09.2020 | § 94 Abs. 2 | eingefügt | G 2020-072 |
 | 27.09.2020 | 27.09.2020 | § 94 Abs. 3 | eingefügt | G 2020-072 |
