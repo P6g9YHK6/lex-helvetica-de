@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -16,9 +16,7 @@
 | [188.216](188.216%20Verordnung%20der%20Katholischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20die%20Anderssprachigenseelsorge%20%28FSS%29.md) | Verordnung der Katholischen Synode des Kantons Thurgau über die Anderssprachigenseelsorge | FSS | 2004-01-01 | 2013-01-01 |
 | [188.217](188.217%20Reglement%20des%20Katholischen%20Kirchenrates%20betreffend%20Bau-%20und%20Strukturhilfefonds.md) | Reglement des Katholischen Kirchenrates betreffend Bau- und Strukturhilfefonds |  | 1991-04-27 | 1991-04-27 |
 | [188.22](188.22%20Gesetz%20der%20Katholischen%20Synode%20%C3%BCber%20die%20Katholische%20Landeskirche%20des%20Kantons%20Thurgau%20%28LKG%29%20%281970%29.md) | Gesetz der Katholischen Synode über die Katholische Landeskirche des Kantons Thurgau | LKG | 1970-03-07 | 2022-01-01 |
-| [188.22](188.22%20Weisung%20des%20Katholischen%20Kirchenrates%20zur%20Neuordnung%20der%20katholischen%20Feiertage.md) | Weisung des Katholischen Kirchenrates zur Neuordnung der katholischen Feiertage |  | 1970-03-07 | 1970-03-14 |
 | [188.23](188.23%20Weisung%20des%20Katholischen%20Kirchenrates%20an%20die%20Katholischen%20Kirchenvorsteherschaften%20betreffend%E2%80%A6%20%28KGG%29%20%281997%29.md) | Weisung des Katholischen Kirchenrates an die Katholischen Kirchenvorsteherschaften betreffend die Ausübung des Stimm- und Wahlrechtes | KGG | 1997-01-23 | 1997-03-01 |
-| [188.23](188.23%20Weisung%20des%20Katholischen%20Kirchenrates%20an%20die%20Katholischen%20Kirchenvorsteherschaften%20betreffend%E2%80%A6.md) | Weisung des Katholischen Kirchenrates an die Katholischen Kirchenvorsteherschaften betreffend die Ausübung des Stimm- und Wahlrechtes |  | 1997-01-23 | 1997-03-01 |
 | [188.24](188.24%20Reglement%20f%C3%BCr%20die%20Katholische%20Synode%20%28Synodalreglement%29.md) | Reglement für die Katholische Synode | Synodalreglement | 1997-01-01 | 2010-06-28 |
 | [188.251](188.251%20Verordnung%20des%20Katholischen%20Kirchenrates%20%C3%BCber%20das%20Rechnungswesen%20der%20katholischen%20Kirchgemeinden%20%28RWV%29.md) | Verordnung des Katholischen Kirchenrates über das Rechnungswesen der katholischen Kirchgemeinden | RWV | 2005-01-01 | 2005-01-01 |
 | [188.252](188.252%20Verordnung%20der%20Katholischen%20Synode%20%C3%BCber%20die%20Zentralsteuer%20und%20den%20Finanzausgleich%20der%20Katholischen%E2%80%A6%20%282002%29.md) | Verordnung der Katholischen Synode über die Zentralsteuer und den Finanzausgleich der Katholischen Synode |  | 2002-12-12 | 2013-01-01 |
