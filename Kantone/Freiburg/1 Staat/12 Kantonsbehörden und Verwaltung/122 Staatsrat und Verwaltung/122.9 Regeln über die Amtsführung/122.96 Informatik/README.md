@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [122.96.11](122.96.11%20Verordnung%20%C3%BCber%20die%20Governance%20der%20Digitalisierung%20und%20der%20Informationssysteme%20des%20Staates%20%28GDISV%29.md) | Verordnung über die Governance der Digitalisierung und der Informationssysteme des Staates | GDISV | 1988-01-01 | 2021-07-01 ([FR 2021_087](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6653/pdf_file)) |
+| [122.96.11](122.96.11%20Verordnung%20%C3%BCber%20die%20Governance%20der%20Digitalisierung%20und%20der%20Informationssysteme%20des%20Staates%20%28GDISV%29.md) | Verordnung über die Governance der Digitalisierung und der Informationssysteme des Staates | GDISV | 1988-01-01 | 2022-01-01 ([FR 2021_186](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7135/pdf_file)) |
