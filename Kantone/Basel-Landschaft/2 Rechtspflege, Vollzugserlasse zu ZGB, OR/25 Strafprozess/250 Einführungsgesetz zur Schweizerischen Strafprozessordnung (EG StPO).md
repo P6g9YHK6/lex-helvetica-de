@@ -4,7 +4,7 @@ nr: "250"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 short: "EG StPO"
 link: "https://bl.clex.ch/app/de/texts_of_law/250"
-version_date: "2019-11-01"
+version_date: "2022-01-01"
 type: "Gesetz"
 adopted: "2009-03-12"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EG StPO)
 
-Vom 12.03.2009 (Stand 01.11.2019)
+Vom 12.03.2009 (Stand 01.01.2022)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 
@@ -149,6 +149,18 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^preamble-1]
 ### § 13 Dienstordnung <a id="art-13"></a>
 
 <sup>1</sup> Der Regierungsrat erlässt die Dienstordnung der Staatsanwaltschaft.
+
+### § 13a Datenschutzberatung <a id="art-13a"></a>
+
+<sup>1</sup> Die Staatsanwaltschaft bezeichnet eine Datenschutzberaterin oder einen Datenschutzberater.
+
+<sup>2</sup> Sie oder er:
+
+- a. berät und unterstützt bei der Bearbeitung von Personendaten,
+- b. nimmt Datenschutz-Folgenabschätzungen vor (§ 11a Informations- und Datenschutzgesetz, IDG[^art_13a-1]) und
+- c. arbeitet mit der Aufsichtsstelle Datenschutz (§ 35 IDG) zusammen.
+
+[^art_13a-1]: [SGS 162](https://bl.clex.ch/data/162/de/art11a)
 
 ## 3 Gerichte in Strafsachen: sachliche Zuständigkeit
 
@@ -525,8 +537,8 @@ Fundstelle: GS 37.0085
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/5919)
-- [Anhang 2: Alte StPO](https://bl.clex.ch/api/annex_document_dictionaries/5920)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/8988)
+- [Anhang 2: Alte StPO](https://bl.clex.ch/api/annex_document_dictionaries/8989)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -559,3 +571,5 @@ Fundstelle: GS 37.0085
 | 06.06.2019 | 01.11.2019 | § 14 Abs. 1, Bst. a., 2. | aufgehoben | GS 2019.055 |
 | 06.06.2019 | 01.11.2019 | § 14 Abs. 1, Bst. a., 5. | geändert | GS 2019.055 |
 | 06.06.2019 | 01.11.2019 | Anhang 1 | Inhalt geändert | GS 2019.055 |
+| 14.01.2021 | 01.01.2022 | § 13a | eingefügt | GS 2021.106 |
+| 14.01.2021 | 01.01.2022 | Anhang 1 | Inhalt geändert | GS 2021.106 |

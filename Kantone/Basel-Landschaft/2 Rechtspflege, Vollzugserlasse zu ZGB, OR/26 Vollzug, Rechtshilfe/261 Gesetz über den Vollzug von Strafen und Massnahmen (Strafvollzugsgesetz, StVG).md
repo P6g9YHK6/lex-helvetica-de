@@ -4,7 +4,7 @@ nr: "261"
 title: "Gesetz über den Vollzug von Strafen und Massnahmen"
 short: "Strafvollzugsgesetz, StVG"
 link: "https://bl.clex.ch/app/de/texts_of_law/261"
-version_date: "2019-11-01"
+version_date: "2022-01-01"
 type: "Gesetz"
 adopted: "2005-04-21"
 in_force_since: "2007-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Strafvollzugsgesetz, StVG)
 
-Vom 21.04.2005 (Stand 01.11.2019)
+Vom 21.04.2005 (Stand 01.01.2022)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -39,9 +39,21 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat erlässt ergänzende Bestimmungen über Zuständigkeiten, Verfahren und Vollzugsmodalitäten in Strafvollzugssachen.
 
-## 2 Ausführung der Bestimmungen des Schweizerischen Strafgesetzbuches (StGB)[^art_2-1]
+### § 2a Datenschutzberatung <a id="art-2a"></a>
 
-[^art_2-1]: Die Reihenfolge der nachfolgenden Bestimmungen richtet sich nach der Systematik des StGB (SR [311.0](https://db.clex.ch/link/Bund/311.0/de)).
+<sup>1</sup> Das Amt für Justizvollzug bezeichnet eine Datenschutzberaterin oder einen Datenschutzberater.
+
+<sup>2</sup> Sie oder er:
+
+- a. berät und unterstützt bei der Bearbeitung von Personendaten,
+- b. nimmt Datenschutz-Folgenabschätzungen vor (§ 11a Informations- und Datenschutzgesetz, IDG[^art_2a-1]) und
+- c. arbeitet mit der Aufsichtsstelle Datenschutz (§ 35 IDG) zusammen.
+
+[^art_2a-1]: [SGS 162](https://bl.clex.ch/data/162/de/art11a)
+
+## 2 Ausführung der Bestimmungen des Schweizerischen Strafgesetzbuches (StGB)[^art_2a-2]
+
+[^art_2a-2]: Die Reihenfolge der nachfolgenden Bestimmungen richtet sich nach der Systematik des StGB (SR [311.0](https://db.clex.ch/link/Bund/311.0/de)).
 
 ### § 3 Vollzug von Geldstrafen und Bussen (Art. 35–36 und 103 ff. StGB) <a id="art-3"></a>
 
@@ -305,7 +317,7 @@ Fundstelle: GS 35.1092
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/5923)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/8990)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -353,3 +365,5 @@ Fundstelle: GS 35.1092
 | 06.06.2019 | 01.11.2019 | § 10 Abs. 1<sup>bis</sup> | eingefügt | GS 2019.055 |
 | 06.06.2019 | 01.11.2019 | § 11 Abs. 2<sup>bis</sup> | eingefügt | GS 2019.055 |
 | 06.06.2019 | 01.11.2019 | Anhang 1 | Inhalt geändert | GS 2019.055 |
+| 14.01.2021 | 01.01.2022 | § 2a | eingefügt | GS 2021.106 |
+| 14.01.2021 | 01.01.2022 | Anhang 1 | Inhalt geändert | GS 2021.106 |
