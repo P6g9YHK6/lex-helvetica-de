@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 252](https://img.shields.io/badge/Erlasse-252-A3261F)
+![Erlasse: 253](https://img.shields.io/badge/Erlasse-253-A3261F)
 
 ## Erlasse
 
@@ -238,6 +238,7 @@
 | [412.101.222.31](412.101.222.31%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Chemie-%20und%20Pharmapraktikerin-Chemie%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 27. April 2018 über die berufliche Grundbildung Chemie- und Pharmapraktikerin/Chemie- und Pharmapraktiker mit eidgenössischem Berufsattest (EBA) |  | 2018-06-01 | 2020-01-01 ([AS 2018 1799](https://fedlex.data.admin.ch/eli/oc/2018/270)) |
 | [412.101.222.32](412.101.222.32%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Apparateglasbl%C3%A4serin-Apparateglasbl%C3%A4ser%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 14. Dezember 2018 über die berufliche Grundbildung Apparateglasbläserin/Apparateglasbläser mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2019-03-01 | 2019-03-01 ([AS 2019 653](https://fedlex.data.admin.ch/eli/oc/2019/113)) |
 | [412.101.222.33](412.101.222.33%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Raumausstatterin-Raumausstatter%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 30. August 2019 über die berufliche Grundbildung Raumausstatterin/Raumausstatter mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2020-01-01 | 2020-01-01 ([AS 2019 2899](https://fedlex.data.admin.ch/eli/oc/2019/528)) |
+| [412.101.222.34](412.101.222.34%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 22. März 2021 über die berufliche Grundbildung Carrosseriereparateurin/Carrosseriereparateur mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2022-01-01 | 2022-01-01 ([AS 2021 215](https://fedlex.data.admin.ch/eli/oc/2021/215)) |
 | [412.101.222.35](412.101.222.35%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Betriebsinformatikerin-Betriebsinformatiker%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 14. Mai 2021 über die berufliche Grundbildung Betriebsinformatikerin/Betriebsinformatiker mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2021-07-01 | 2021-07-01 ([AS 2021 302](https://fedlex.data.admin.ch/eli/oc/2021/302)) |
 | [412.101.241](412.101.241%20Verordnung%20des%20SBFI%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Allgemeinbildung%20in%20der%20beruflichen%E2%80%A6%20%282006%29.md) | Verordnung des SBFI vom 27. April 2006 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung |  | 2006-05-01 | 2014-03-04 ([AS 2014 557](https://fedlex.data.admin.ch/eli/oc/2014/115)) |
 | [412.101.243](412.101.243%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20Qualifikationsverfahren%20der%20beruflichen%20Grundbildung%202020%E2%80%A6.md) | Verordnung vom 16. April 2020 über die Durchführung der Qualifikationsverfahren der beruflichen Grundbildung 2020 im Zusammenhang mit dem Coronavirus (COVID-19-Verordnung Qualifikationsverfahren berufliche Grundbildung) |  | 2020-04-17 | 2020-04-17 ([AS 2020 1241](https://fedlex.data.admin.ch/eli/oc/2020/236)) |
