@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [350.400](350.400%20Konkordat%20der%20ostschweizerischen%20Kantone%20%C3%BCber%20den%20Vollzug%20von%20Strafen%20und%20Massnahmen.md) | Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen vom 29. Oktober 2004 |  | 1989-01-01 | 2007-01-01 ([GR 2006-072](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1399/pdf_file)) |
 | [350.500](350.500%20Gesetz%20%C3%BCber%20den%20Justizvollzug%20im%20Kanton%20Graub%C3%BCnden%20%28Justizvollzugsgesetz%2C%20JVG%29.md) | Gesetz über den Justizvollzug im Kanton Graubünden | Justizvollzugsgesetz, JVG | 2010-01-01 | 2022-01-01 ([GR 2021-049](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36944/pdf_file)) |
 | [350.510](350.510%20Verordnung%20%C3%BCber%20den%20Justizvollzug%20im%20Kanton%20Graub%C3%BCnden%20%28Justizvollzugsverordnung%2C%20JVV%29.md) | Verordnung über den Justizvollzug im Kanton Graubünden | Justizvollzugsverordnung, JVV | 2010-01-01 | 2022-01-01 ([GR 2021-050](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36947/pdf_file)) |
+| [350.520](350.520%20Verordnung%20%C3%BCber%20die%20Vollzugseinrichtungen%20im%20Kanton%20Graub%C3%BCnden%20%28VEV%29.md) | Verordnung über die Vollzugseinrichtungen im Kanton Graubünden | VEV | 2022-01-01 | 2022-01-01 ([GR 2021-051](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36950/pdf_file)) |
