@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [414.3](414.3%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung |  | 1999-03-01 | 2011-12-01 |
 | [414.300](414.300%20Studienreglement%20f%C3%BCr%20die%20HF-Studieng%C3%A4nge%20%28H%C3%B6here%20Fachschule%29%20f%C3%BCr%20Soziales%E2%80%A6%20%28Reglement%20HF%20Soziales%29.md) | Studienreglement für die HF-Studiengänge (Höhere Fachschule) für Soziales Wallis | Reglement HF Soziales | 2013-09-01 | 2013-09-01 |
 | [414.305](414.305%20Studienreglement%20betreffend%20den%20Bildungsgang%20Pflege%20HF%20%28h%C3%B6here%20Fachschule%29.md) | Studienreglement betreffend den Bildungsgang Pflege HF (höhere Fachschule) |  | 2018-09-01 | 2020-09-01 |
+| [414.31](414.31%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20die%20Ausbildungskosten%20von%20universit%C3%A4ren%20Hochschulen.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen | Interkantonale Universitätsvereinbarung, IUV | 2022-01-01 | 2022-01-01 ([VS 2021-136](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1608/pdf_file)) |
 | [414.310](414.310%20Beschluss%20betreffend%20die%20Studiengeb%C3%BChren%2C%20die%20von%20den%20Studierenden%20der%20HF-Studieng%C3%A4nge%20%28H%C3%B6here%E2%80%A6.md) | Beschluss betreffend die Studiengebühren, die von den Studierenden der HF-Studiengänge (Höhere Fachschule) für Soziales im Wallis erhoben werden |  | 2013-09-01 | 2013-09-01 |
 | [414.7](414.7%20Interkantonale%20Vereinbarung%20der%20Fachhochschule%20der%20Westschweiz%20%28HES-SO%29.md) | Interkantonale Vereinbarung der Fachhochschule der Westschweiz | HES-SO | 2013-01-01 | 2013-01-01 |
 | [414.70](414.70%20Gesetz%20%C3%BCber%20die%20Fachhochschule%20Westschweiz%20Valais-Wallis.md) | Gesetz über die Fachhochschule Westschweiz Valais/Wallis |  | 2015-01-01 | 2015-01-01 |
