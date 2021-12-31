@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [520](520%20Gesetz%20%C3%BCber%20die%20Jagd%20und%20den%20Schutz%20wildlebender%20S%C3%A4ugetiere%20und%20V%C3%B6gel%20%28Jagdgesetz%29.md) | Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel | Jagdgesetz | 2005-01-31 | 2013-04-01 |
+| [520](520%20Gesetz%20%C3%BCber%20den%20Schutz%20der%20wildlebenden%20S%C3%A4ugetiere%20und%20V%C3%B6gel%20sowie%E2%80%A6%20%28Wildtier-%20und%20Jagdgesetz%2C%20WJG%29.md) | Gesetz über den Schutz der wildlebenden Säugetiere und Vögel sowie deren Lebensräume und die Jagd | Wildtier- und Jagdgesetz, WJG | 2005-01-31 | 2022-01-01 ([BL 2021.097](https://bl.clex.ch/api/de/change_documents/file_dictionaries/834/pdf_file)) |
 | [520.11](520.11%20Verordnung%20%C3%BCber%20die%20Jagd%20und%20den%20Schutz%20wildlebender%20S%C3%A4ugetiere%20und%20V%C3%B6gel%20%28Jagdverordnung%29.md) | Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel | Jagdverordnung | 2002-09-01 | 2017-01-01 ([BL 2016.069](https://bl.clex.ch/api/de/change_documents/file_dictionaries/315/pdf_file)) |
 | [521.11](521.11%20Verordnung%20%C3%BCber%20die%20Jagdpr%C3%BCfung.md) | Verordnung über die Jagdprüfung |  | 2005-07-01 | 2020-04-01 ([BL 2020.023](https://bl.clex.ch/api/de/change_documents/file_dictionaries/634/pdf_file)) |
 | [523.12](523.12%20Regierungsratsbeschluss%20betreffend%20die%20Reservationsgebiete%20in%20der%20Gemeinde%20Augst%2C%20Zone%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Reservationsgebiete in der Gemeinde Augst, Zone Kraftwerk-Stausee und Ergolz |  | 1960-01-12 | 1960-01-12 |
