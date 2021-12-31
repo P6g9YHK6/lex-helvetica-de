@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [647.12](647.12%20Verordnung%20f%C3%BCr%20die%20Schulleitung%20und%20die%20Schulsekretariate.md) | Verordnung für die Schulleitung und die Schulsekretariate |  | 2005-08-01 | 2021-08-01 ([BL 2020.062](https://bl.clex.ch/api/de/change_documents/file_dictionaries/673/pdf_file)) |
+| [647.12](647.12%20Verordnung%20f%C3%BCr%20die%20Schulleitung%20und%20die%20Schulsekretariate.md) | Verordnung für die Schulleitung und die Schulsekretariate |  | 2005-08-01 | 2022-01-01 ([BL 2021.081](https://bl.clex.ch/api/de/change_documents/file_dictionaries/825/pdf_file)) |
