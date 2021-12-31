@@ -4,7 +4,7 @@ nr: "805"
 title: "Medizinalberufeverordnung"
 short: "MbV"
 link: "https://srl.lu.ch/app/de/texts_of_law/805"
-version_date: "2021-07-01"
+version_date: "2022-01-01"
 type: "Verordnung"
 adopted: "2009-04-28"
 in_force_since: "1995-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (MbV)
 
-vom 28.04.2009 (Stand 01.07.2021)
+vom 28.04.2009 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -40,7 +40,11 @@ beschliesst:
 
 <sup>2</sup> Die Einzelheiten der Betriebsbewilligung für öffentliche Apotheken, den Versandhandel mit Arzneimitteln, Privatapotheken, Spitalapotheken und Apotheken in Heimen, für Drogerien sowie für Betriebe, die Blut und Blutprodukte nur lagern, sind in der Heilmittelverordnung vom 28. April 2009[^art_1-1] geregelt.
 
+<sup>3</sup> Die Zulassung von Berufsleuten und Betrieben nach dieser Verordnung zur Leistungserbringung zulasten der obligatorischen Krankenpflegeversicherung nach dem Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994[^art_1-2] richtet sich nach der Kantonalen Zulassungsverordnung vom 30. November 2021[^art_1-3].
+
 [^art_1-1]: SRL Nr. [830](https://srl.lu.ch/data/830/de) (G 2009 113)
+[^art_1-2]: SR [832.10](https://db.clex.ch/link/Bund/832.10/de)
+[^art_1-3]: SRL Nr. [865c](https://srl.lu.ch/data/865c/de)
 
 ### § 2 Universitäre Medizinalberufe <a id="art-2"></a>
 
@@ -57,10 +61,13 @@ beschliesst:
 
 <sup>3</sup> Für die Befreiung von Ärztinnen und Ärzten, Apothekerinnen und Apothekern, Zahnärztinnen und -ärzten sowie von Chiropraktorinnen und Chiropraktoren vom Berufsgeheimnis im Sinn von Artikel 321 Ziffer 2 des Schweizerischen Strafgesetzbuches[^art_3-4] ist die Dienststelle Gesundheit und Sport zuständig.
 
+<sup>4</sup> Die Dienststelle Gesundheit und Sport ist kantonale Bewilligungsbehörde im Sinn des Fortpflanzungsmedizingesetzes vom 18. Dezember 1998[^art_3-5].
+
 [^art_3-1]: Gemäss Änderung der SRL Nr. [37](https://srl.lu.ch/data/37/de) vom 28. Oktober 2014, in Kraft seit dem 1. Januar 2015 (G 2014 369), wurde in den §§ 3, 4 und 13 die Bezeichnung «Dienststelle Gesundheit» durch «Dienststelle Gesundheit und Sport» ersetzt.
 [^art_3-2]: Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in den §§ 3 und 4 die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Veterinärdienst» ersetzt.
 [^art_3-3]: SRL Nr. [800](https://srl.lu.ch/data/800/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^art_3-4]: SR [311.0](https://db.clex.ch/link/Bund/311.0/de)
+[^art_3-5]: SR [810.11](https://db.clex.ch/link/Bund/810.11/de)
 
 ### § 4 Bewilligungsgesuch <a id="art-4"></a>
 
@@ -220,7 +227,7 @@ beschliesst:
 <sup>3</sup> Die Bewilligung ist befristet:
 
 - a. bei Ärztinnen und Ärzten, Apothekerinnen und Apothekern sowie Chiropraktorinnen und Chiropraktoren längstens bis zum Erwerb des Weiterbildungstitels,
-- b. bei Zahnärztinnen und Zahnärzten für die nach Artikel 42 der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^art_17-1] erforderliche zweijährige praktische Weiterbildung nach Erwerb des Diploms oder für die praktische Weiterbildung im Hinblick auf den Erwerb eines eidgenössischen Weiterbildungstitels als Fachzahnarzt oder Fachzahnärztin,
+- b. bei Zahnärztinnen und Zahnärzten für die nach Artikel 42 Unterabsatz b der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^art_17-1] erforderliche dreijährige praktische Weiterbildung nach Erwerb des Diploms oder für die praktische Weiterbildung im Hinblick auf den Erwerb eines eidgenössischen Weiterbildungstitels als Fachzahnarzt oder Fachzahnärztin,
 - c. bei Tierärztinnen und Tierärzten für eine praktische Weiterbildung nach Erwerb des Diploms von maximal zwei Jahren.
 
 <sup>4</sup> Die Bewilligung ist für jeden Assistenten und für jede Assistentin einzeln zu beantragen. Bei einem Vollzeitpensum des Bewilligungsinhabers oder der -inhaberin werden Assistentinnen und Assistenten im Umfang von gesamthaft höchstens 200 Stellenprozenten bewilligt. Die zuständige Dienststelle gemäss § 3 Absatz 1 kann in begründeten Fällen Ausnahmen bewilligen.
@@ -245,7 +252,7 @@ beschliesst:
 
 <sup>1</sup> Eine Betriebsbewilligung der Dienststelle Gesundheit und Sport benötigen ambulante ärztliche, zahnärztliche und chiropraktische Praxen,
 
-- a. in denen mehrere fachlich eigenverantwortlich tätige universitäre Medizinalpersonen eine wirtschaftliche Abrechnungseinheit bilden (Gruppen- und Gemeinschaftspraxen) oder
+- a. in denen mehrere fachlich eigenverantwortlich tätige universitäre Medizinalpersonen eine wirtschaftliche Abrechnungseinheit bilden (Gruppen- und Gemeinschaftspraxen), insbesondere solche, die nach dem Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994[^art_17b-1] für eine Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung eine Zulassung als Organisation benötigen, oder
 - b. die wirtschaftlich nicht der Medizinalperson oder den Medizinalpersonen persönlich gehören, die für die Praxis fachlich eigenverantwortlich tätig sind.
 
 <sup>2</sup> Nicht bewilligungspflichtig sind
@@ -254,6 +261,8 @@ beschliesst:
 - b. ambulante ärztliche, zahnärztliche und chiropraktische Angebote von Spitälern auf deren Betriebsgelände.
 
 <sup>3</sup> Die in einer bewilligungspflichtigen Einrichtung fachlich eigenverantwortlich tätigen universitären Medizinalpersonen benötigen eine entsprechende Berufsausübungsbewilligung.
+
+[^art_17b-1]: SR [832.10](https://db.clex.ch/link/Bund/832.10/de)
 
 #### § 17c Bewilligungsgesuch <a id="art-17c"></a>
 
@@ -407,3 +416,8 @@ G 2009 89
 | 15.06.2021 | 01.07.2021 | § 17 Abs. 3, b. | geändert | G 2021-040 |
 | 15.06.2021 | 01.07.2021 | § 17 Abs. 3, c. | eingefügt | G 2021-040 |
 | 15.06.2021 | 01.07.2021 | § 17b Abs. 1, b. | geändert | G 2021-040 |
+| 30.11.2021 | 01.01.2022 | § 1 Abs. 3 | eingefügt | G 2021-084 |
+| 30.11.2021 | 01.01.2022 | § 3 Abs. 4 | eingefügt | G 2021-084 |
+| 30.11.2021 | 01.01.2022 | § 17 Abs. 3, b. | geändert | G 2021-084 |
+| 30.11.2021 | 01.01.2022 | § 17a Abs. 1 | geändert | G 2021-084 |
+| 30.11.2021 | 01.01.2022 | § 17b Abs. 1, a. | geändert | G 2021-084 |
