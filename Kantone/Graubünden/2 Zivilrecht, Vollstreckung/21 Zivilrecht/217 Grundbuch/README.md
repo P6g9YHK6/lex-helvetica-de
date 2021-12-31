@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [217.100](217.100%20Verordnung%20%C3%BCber%20das%20Grundbuch%20im%20Kanton%20Graub%C3%BCnden%20%28KGBV%29.md) | Verordnung über das Grundbuch im Kanton Graubünden | KGBV | 2000-03-29 | 2015-01-01 ([GR 2014-021](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/2908/pdf_file)) |
+| [217.100](217.100%20Verordnung%20%C3%BCber%20das%20Grundbuch%20im%20Kanton%20Graub%C3%BCnden%20%28KGBV%29.md) | Verordnung über das Grundbuch im Kanton Graubünden | KGBV | 2000-03-29 | 2022-01-01 ([GR 2021-043](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36926/pdf_file)) |
 | [217.200](217.200%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Grundbuch%C3%A4mter.md) | Verordnung über die Gebühren der Grundbuchämter |  | 2001-01-01 | 2018-01-01 ([GR 2017-035](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3361/pdf_file)) |
 | [217.300](217.300%20Kantonales%20Geoinformationsgesetz%20%28KGeoIG%29.md) | Kantonales Geoinformationsgesetz | KGeoIG | 2012-01-01 | 2016-06-01 ([GR 2016-007](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3172/pdf_file)) |
 | [217.310](217.310%20Kantonale%20Geoinformationsverordnung%20%28KGeoIV%29.md) | Kantonale Geoinformationsverordnung | KGeoIV | 2012-02-15 | 2016-06-01 ([GR 2016-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3175/pdf_file)) |
