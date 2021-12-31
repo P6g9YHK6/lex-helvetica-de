@@ -4,7 +4,7 @@ nr: "140"
 title: "Gesetz über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft"
 short: "Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL"
 link: "https://bl.clex.ch/app/de/texts_of_law/140"
-version_date: "2018-01-01"
+version_date: "2022-01-01"
 type: "Gesetz"
 adopted: "2017-09-28"
 in_force_since: "2002-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL)
 
-Vom 28.09.2017 (Stand 01.01.2018)
+Vom 28.09.2017 (Stand 01.01.2022)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -204,7 +204,7 @@ beschliesst:[^preamble-2]
 
 #### § 19 Führung von Informations- und Dokumentationssystemen <a id="art-19"></a>
 
-<sup>1</sup> Zur Registrierung, Verwaltung, Indexierung und Überwachung ihres Geschäftsverkehrs und ihrer Geschäfte sowie zu deren Kommunikation darf jede Behörde der kantonalen Verwaltung nach Massgabe der kantonalen Gesetzgebung ein Informations- und Dokumentationssystem führen.
+<sup>1</sup> Zur Registrierung, Verwaltung, Indexierung und Überwachung ihres Geschäftsverkehrs und ihrer Geschäfte sowie zu deren Kommunikation führt jede Behörde der kantonalen Verwaltung nach Massgabe der kantonalen Gesetzgebung ein Informations- und Dokumentationssystem.
 
 <sup>2</sup> Dieses System darf besonders schützenswerte Daten und Persönlichkeitsprofile enthalten, soweit sich diese aus dem Geschäftsverkehr oder aus der Art des Geschäfts ergeben.
 
@@ -279,10 +279,12 @@ Fundstelle: GS 2017.083
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/10364)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/11519)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 28.09.2017 | 01.01.2018 | Erlass | Erstfassung | GS 2017.083 |
+| 10.09.2020 | 01.01.2022 | § 19 Abs. 1 | geändert | GS 2021.115 |
+| 10.09.2020 | 01.01.2022 | Anhang 1 | Inhalt geändert | GS 2021.115 |
