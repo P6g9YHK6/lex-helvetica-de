@@ -3,7 +3,7 @@ canton: "LU"
 nr: "834"
 title: "Vollzugsverordnung zur eidgenössischen Chemikaliengesetzgebung"
 link: "https://srl.lu.ch/app/de/texts_of_law/834"
-version_date: "2019-01-01"
+version_date: "2022-01-01"
 type: "Verordnung"
 adopted: "2009-04-28"
 in_force_since: "2005-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Vollzugsverordnung zur eidgenössischen Chemikaliengesetzgebung
 
-vom 28.04.2009 (Stand 01.01.2019)
+vom 28.04.2009 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -72,6 +72,16 @@ beschliesst:
 <sup>2</sup> Die Höhe der Gebühren richtet sich nach dem Gebührentarif und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^art_6-1].
 
 [^art_6-1]: SRL Nr. [681](https://srl.lu.ch/data/681/de)
+
+## 3a Rechtsschutz
+
+### § 6a <a id="art-6a"></a>
+
+<sup>1</sup> Gegen Verfügungen der Dienststelle Lebensmittelkontrolle und Verbraucherschutz kann innert 10 Tagen schriftlich und begründet Einsprache erhoben werden.
+
+<sup>2</sup> Im Übrigen gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_6a-1], soweit das eidgenössische Recht nichts anderes vorsieht.
+
+[^art_6a-1]: SRL Nr. [40](https://srl.lu.ch/data/40/de)
 
 ## 4 Schlussbestimmungen
 
