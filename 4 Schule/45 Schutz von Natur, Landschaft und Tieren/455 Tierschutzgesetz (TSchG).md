@@ -3,8 +3,8 @@ sr: "455"
 title: "Tierschutzgesetz vom 16. Dezember 2005 (TSchG)"
 short: "TSchG"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20170501/de"
-version_date: "2017-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20220101/de"
+version_date: "2022-01-01"
 type: "Bundesgesetz"
 adopted: "2005-12-16"
 in_force_since: "2008-09-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (TSchG)
 
-vom 16. Dezember 2005 (Stand am 1. Mai 2017)
+vom 16. Dezember 2005 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -423,21 +423,23 @@ Artikel 6 des Bundesgesetzes vom 22. März 1974[^art_30-1] über das Verwaltungs
 
 <sup>1</sup> Verfolgung und Beurteilung strafbarer Handlungen sind Sache der Kantone.
 
-<sup>2</sup> Das BLV verfolgt und beurteilt Widerhandlungen nach Artikel 27 Absatz 2, die bei der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten an den zugelassenen Grenzkontrollstellen festgestellt werden. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005[^art_31-2] oder das Mehrwertsteuergesetz vom 12. Juni 2009[^art_31-3] vor, so verfolgt und beurteilt die Eidgenössische Zollverwaltung die Widerhandlungen.
+<sup>2</sup> Das BLV verfolgt und beurteilt Widerhandlungen nach Artikel 27 Absatz 2, die bei der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten an den zugelassenen Grenzkontrollstellen festgestellt werden. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005[^art_31-2] oder das Mehrwertsteuergesetz vom 12. Juni 2009[^art_31-3] vor, so verfolgt und beurteilt das Bundesamt für Zoll und Grenzsicherheit (BAZG) die Widerhandlungen.[^art_31-4]
 
-<sup>3</sup> Liegt bei der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten ausserhalb der zugelassenen Grenzkontrollstellen gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005 oder das Mehrwertsteuergesetz vom 12. Juni 2009 vor, so verfolgt und beurteilt die Eidgenössische Zollverwaltung die Widerhandlungen.
+<sup>3</sup> Liegt bei der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten ausserhalb der zugelassenen Grenzkontrollstellen gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005 oder das Mehrwertsteuergesetz vom 12. Juni 2009 vor, so verfolgt und beurteilt das BAZG die Widerhandlungen.[^art_31-5]
 
-<sup>4</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 1, 2 oder 3 sowie eine durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Bundesgesetz vom 16. März 2012[^art_31-4] über den Verkehr mit Tieren und Pflanzen geschützter Arten, das Zollgesetz vom 18. März 2005, das Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom 20. Juni 2014[^art_31-5], das Tierseuchengesetz vom 1. Juli 1966[^art_31-6], das Jagdgesetz vom 20. Juni 1986[^art_31-7] oder das Bundesgesetz vom 21. Juni 1991[^art_31-8] über die Fischerei dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet; diese kann angemessen erhöht werden.[^art_31-9]
+<sup>4</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 1, 2 oder 3 sowie eine durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Bundesgesetz vom 16. März 2012[^art_31-6] über den Verkehr mit Tieren und Pflanzen geschützter Arten, das Zollgesetz vom 18. März 2005, das Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom 20. Juni 2014[^art_31-7], das Tierseuchengesetz vom 1. Juli 1966[^art_31-8], das Jagdgesetz vom 20. Juni 1986[^art_31-9] oder das Bundesgesetz vom 21. Juni 1991[^art_31-10] über die Fischerei dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet; diese kann angemessen erhöht werden.[^art_31-11]
 
 [^art_31-1]: Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Okt. 2013 ([AS **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [BBl **2011** 7055](https://fedlex.data.admin.ch/eli/fga/2011/1123)). Siehe auch Art. 45*a* hiernach.
 [^art_31-2]: [SR **631.0**](https://fedlex.data.admin.ch/eli/cc/2007/249)
 [^art_31-3]: [SR **641.20**](https://fedlex.data.admin.ch/eli/cc/2009/615)
-[^art_31-4]: [SR **453**](https://fedlex.data.admin.ch/eli/cc/2013/600)
-[^art_31-5]: [SR **817.0**](https://fedlex.data.admin.ch/eli/cc/2017/62)
-[^art_31-6]: [SR **916.40**](https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604)
-[^art_31-7]: [SR **922.0**](https://fedlex.data.admin.ch/eli/cc/1988/506_506_506)
-[^art_31-8]: [SR **923.0**](https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259)
-[^art_31-9]: Fassung gemäss Anhang Ziff. II 2 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft seit 1. Mai 2017 ([AS **2017** 249](https://fedlex.data.admin.ch/eli/oc/2017/62); [BBl **2011** 5571](https://fedlex.data.admin.ch/eli/fga/2011/853)).
+[^art_31-4]: Fassung gemäss Ziff. I 11 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 ([AS **2020** 2743](https://fedlex.data.admin.ch/eli/oc/2020/498)).
+[^art_31-5]: Fassung gemäss Ziff. I 11 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 ([AS **2020** 2743](https://fedlex.data.admin.ch/eli/oc/2020/498)).
+[^art_31-6]: [SR **453**](https://fedlex.data.admin.ch/eli/cc/2013/600)
+[^art_31-7]: [SR **817.0**](https://fedlex.data.admin.ch/eli/cc/2017/62)
+[^art_31-8]: [SR **916.40**](https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604)
+[^art_31-9]: [SR **922.0**](https://fedlex.data.admin.ch/eli/cc/1988/506_506_506)
+[^art_31-10]: [SR **923.0**](https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259)
+[^art_31-11]: Fassung gemäss Anhang Ziff. II 2 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft seit 1. Mai 2017 ([AS **2017** 249](https://fedlex.data.admin.ch/eli/oc/2017/62); [BBl **2011** 5571](https://fedlex.data.admin.ch/eli/fga/2011/853)).
 
 ## 6. Kapitel: Schlussbestimmungen
 
@@ -574,7 +576,7 @@ Bis zum Inkrafttreten des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^art_45-
 
 Unabhängig davon, ob das Bundesgesetz vom 16. März 2012[^art_45a-2] über den Verkehr mit Tieren und Pflanzen geschützter Arten (BGCITES) oder die Änderung vom 15. Juni 2012 des TSchG zuerst in Kraft tritt, werden die Artikel 27 Absatz 1, 31 sowie 32 Absatz 5 TSchG mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten wie folgt geändert:
 
-…*[^art_45a-3]*
+...*[^art_45a-3]*
 
 [^art_45a-1]: Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013 ([AS **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [BBl **2011** 7055](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
 [^art_45a-2]: [BBl **2012** 3465](https://fedlex.data.admin.ch/eli/fga/2012/458)
