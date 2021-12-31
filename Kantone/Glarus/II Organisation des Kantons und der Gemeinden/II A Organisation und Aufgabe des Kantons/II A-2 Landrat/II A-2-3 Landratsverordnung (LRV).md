@@ -4,7 +4,7 @@ nr: "II A/2/3"
 title: "Landratsverordnung"
 short: "LRV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.2.3"
-version_date: "2021-09-01"
+version_date: "2022-01-01"
 type: "Dekret"
 adopted: "1994-04-13"
 in_force_since: "2001-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (LRV)
 
-Vom 13.04.1994 (Stand 01.09.2021)
+Vom 13.04.1994 (Stand 01.01.2022)
 
 Der Landrat des Kantons Glarus,
 
@@ -148,11 +148,9 @@ beschliesst:
 
 <sup>2</sup> Die Aufzeichnungen öffentlicher Beratungen werden in Echtzeit über das Internet übertragen.
 
-<sup>3</sup> …[^art_15a-1]
+<sup>3</sup> Die Aufzeichnungen öffentlicher Beratungen bleiben in geeigneter Form im Internet zugänglich.
 
 <sup>4</sup> Das Büro regelt die Einzelheiten.
-
-[^art_15a-1]: Tritt zu einem späteren Zeitpunkt in Kraft.
 
 #### Art. 16 Medien <a id="art-16"></a>
 
@@ -1569,3 +1567,4 @@ SBE V/7 367
 | 04.12.2019 | 01.09.2021 | Art. 127 Abs. 4 | eingefügt | SBE 2021 19 |
 | 04.12.2019 | 01.09.2021 | Art. 127a | eingefügt | SBE 2021 19 |
 | 04.12.2019 | 01.09.2021 | Art. 128 | aufgehoben | SBE 2021 19 |
+| 04.12.2019 | 01.01.2022 | Art. 15a Abs. 3 | geändert | SBE 2021 34 |
