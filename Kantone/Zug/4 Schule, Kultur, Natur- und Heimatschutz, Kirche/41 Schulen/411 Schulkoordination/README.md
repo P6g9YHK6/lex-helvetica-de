@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [411.218](411.218%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Diplome%20im%20Bereich%20der%20Sonderp%C3%A4dagogik%20%28Vertiefungsrichtung%E2%80%A6.md) | Reglement über die Anerkennung der Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik) |  | 1999-01-01 | 2008-08-01 ([ZG 29/176](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/418/pdf_file)) |
 | [411.3](411.3%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%E2%80%A6%20%28Maturit%C3%A4ts-Anerkennungsreglement%20MAR%29.md) | Reglement über die Anerkennung von gymnasialen Maturitätsausweisen | Maturitäts-Anerkennungsreglement MAR | 1995-08-01 | 2007-08-01 ([ZG 30/69](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/539/pdf_file)) |
 | [411.6](411.6%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20die%20Ausbildungskosten%20von%20universit%C3%A4ren%20Hochschulen.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen | Interkantonale Universitätsvereinbarung, IUV | 2022-01-01 | 2022-01-01 ([ZG 2021/048](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2872/pdf_file)) |
+| [411.61](411.61%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20die%20Ausbildungskosten%20von%20universit%C3%A4ren%E2%80%A6%20%28Anhang%29.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen (Interkantonale Universitätsvereinbarung, IUV) | Anhang | 2022-01-01 | 2022-01-01 ([ZG 2021/049](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2873/pdf_file)) |
 | [411.7](411.7%20Verordnung%20%C3%BCber%20das%20Schulgeld%20f%C3%BCr%20ausw%C3%A4rtige%20Sch%C3%BClerinnen%20und%20Sch%C3%BCler%20an%20der%20Kantonsschule%E2%80%A6.md) | Verordnung über das Schulgeld für auswärtige Schülerinnen und Schüler an der Kantonsschule, an der Diplommittelschule und an der Berufsvorbereitungsschule |  | 2003-10-25 | 2003-10-25 ([ZG 27/207](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/861/pdf_file)) |
 | [411.1-A1](411.1-A1%20Kantonsratsbeschluss%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Kantonsratsbeschlussüber den Beitritt zum Konkordat über die Schulkoordination |  | 1971-04-29 | 1971-07-09 |
 | [411.2-A1](411.2-A1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen%20%28Anhang%29.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen (Anhang) |  | 1995-01-01 | 2015-11-01 ([ZG 2016/033](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2455/pdf_file)) |
