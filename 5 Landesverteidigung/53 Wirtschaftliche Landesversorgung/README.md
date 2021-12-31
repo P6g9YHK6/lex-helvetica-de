@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Bereiche
 
@@ -19,4 +19,3 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [531](531%20Bundesgesetz%20%C3%BCber%20die%20wirtschaftliche%20Landesversorgung%20%28Landesversorgungsgesetz%2C%20LVG%29.md) | Bundesgesetz vom 17. Juni 2016 über die wirtschaftliche Landesversorgung (Landesversorgungsgesetz, LVG) | LVG | 2017-06-01 | 2022-01-01 ([AS 2020 2743](https://fedlex.data.admin.ch/eli/oc/2020/498)) |
-| [531.711](531.711%20Verordnung%20%C3%BCber%20die%20Bundeskriegstransportversicherung%20%28VBKV%29.md) | Verordnung vom 7. Mai 1986 über die Bundeskriegstransportversicherung (VBKV) | VBKV | 1986-06-01 | 2021-08-01 ([AS 2021 349](https://fedlex.data.admin.ch/eli/oc/2021/349)) |
