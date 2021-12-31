@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [221.214.1](221.214.1%20Bundesgesetz%20%C3%BCber%20den%20Konsumkredit%20%28KKG%29.md) | Bundesgesetz vom 23. März 2001 über den Konsumkredit (KKG) | KKG | 2003-01-01 | 2019-04-01 ([AS 2017 7317](https://fedlex.data.admin.ch/eli/oc/2017/796)) |
 | [221.214.11](221.214.11%20Verordnung%20zum%20Konsumkreditgesetz%20%28VKKG%29.md) | Verordnung vom 6. November 2002 zum Konsumkreditgesetz (VKKG) | VKKG | 2003-01-01 | 2021-07-01 ([AS 2021 319](https://fedlex.data.admin.ch/eli/oc/2021/319)) |
-| [221.214.111](221.214.111%20Verordnung%20des%20EJPD%20%C3%BCber%20den%20H%C3%B6chstzinssatz%20f%C3%BCr%20Konsumkredite.md) | Verordnung des EJPD vom 3. November 2020 über den Höchstzinssatz für Konsumkredite |  | 2021-01-01 | 2021-01-01 ([AS 2020 5409](https://fedlex.data.admin.ch/eli/oc/2020/940)) |
+| [221.214.111](221.214.111%20Verordnung%20des%20EJPD%20%C3%BCber%20den%20H%C3%B6chstzinssatz%20f%C3%BCr%20Konsumkredite%20%282020%29.md) | Verordnung des EJPD vom 3. November 2020 über den Höchstzinssatz für Konsumkredite |  | 2021-01-01 | - |
+| [221.214.111](221.214.111%20Verordnung%20des%20EJPD%20%C3%BCber%20den%20H%C3%B6chstzinssatz%20f%C3%BCr%20Konsumkredite.md) | Verordnung des EJPD vom 22. November 2021 über den Höchstzinssatz für Konsumkredite |  | 2022-01-01 | 2022-01-01 ([AS 2021 791](https://fedlex.data.admin.ch/eli/oc/2021/791)) |
