@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,5 +11,4 @@
 | [921.1](921.1%20Waldgesetz%20%28TG%20WaldG%29.md) | Waldgesetz | TG WaldG | 1996-04-01 | 2014-04-01 |
 | [921.11](921.11%20Verordnung%20des%20Regierungsrates%20zum%20Waldgesetz%20%28TG%20WaldV%29.md) | Verordnung des Regierungsrates zum Waldgesetz | TG WaldV | 2004-10-30 | 2014-04-01 |
 | [921.13](921.13%20Verordnung%20des%20Regierungsrates%20betreffend%20die%20rechtliche%20Stellung%20und%20die%20Aufgaben%E2%80%A6.md) | Verordnung des Regierungsrates betreffend die rechtliche Stellung und die Aufgaben der Revierförsterinnen und Revierförster |  | 2013-11-02 | 2020-06-01 |
-| [921.131](921.131%20Reglement%20des%20Departementes%20f%C3%BCr%20Bau%20und%20Umwelt%20%C3%BCber%20die%20Aus-%20und%20Fortbildung%20von%20Waldarbeitern%E2%80%A6.md) | Reglement des Departementes für Bau und Umwelt über die Aus- und Fortbildung von Waldarbeitern und Waldarbeiterinnen |  | 2000-01-01 | 2000-01-01 |
 | [921.141](921.141%20Forstliche%20Planungsvorschriften%20des%20Departementes%20f%C3%BCr%20Bau%20und%20Umwelt.md) | Forstliche Planungsvorschriften des Departementes für Bau und Umwelt |  | 2005-02-26 | 2018-04-07 |
