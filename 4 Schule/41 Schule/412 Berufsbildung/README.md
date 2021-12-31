@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 233](https://img.shields.io/badge/Erlasse-233-A3261F)
+![Erlasse: 232](https://img.shields.io/badge/Erlasse-232-A3261F)
 
 ## Erlasse
 
@@ -142,7 +142,6 @@
 | [412.101.221.43](412.101.221.43%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Plattenlegerin-Plattenleger%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 28. September 2010 über die berufliche Grundbildung Plattenlegerin/Plattenleger mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2018-01-01 ([AS 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.221.44](412.101.221.44%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 1. Oktober 2010 über die berufliche Grundbildung Orthopädieschuhmacherin/Orthopädieschuhmacher mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2018-10-15 ([AS 2018 3319](https://fedlex.data.admin.ch/eli/oc/2018/537)) |
 | [412.101.221.45](412.101.221.45%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Schuhmacherin-Schuhmacher%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 1. Oktober 2010 über die berufliche Grundbildung Schuhmacherin/Schuhmacher mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2018-10-15 ([AS 2018 3323](https://fedlex.data.admin.ch/eli/oc/2018/538)) |
-| [412.101.221.46](412.101.221.46%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Schuhreparateurin-Schuhreparateur%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 1. Oktober 2010 über die berufliche Grundbildung Schuhreparateurin/Schuhreparateur mit eidgenössischem Berufsattest (EBA) |  | 2011-01-01 | 2018-01-01 ([AS 2017 4875](https://fedlex.data.admin.ch/eli/oc/2017/531)) |
 | [412.101.221.47](412.101.221.47%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 27. Oktober 2010 über die berufliche Grundbildung Bäckerin-Konditorin-Confiseurin/Bäcker-Konditor-Confiseur mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2011-01-01 | 2018-01-01 ([AS 2017 6569](https://fedlex.data.admin.ch/eli/oc/2017/726)) |
 | [412.101.221.48](412.101.221.48%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Recyclistin-Recyclist%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 23. Juli 2018 über die berufliche Grundbildung Recyclistin/Recyclist mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2019-01-01 | 2019-01-01 ([AS 2018 3219](https://fedlex.data.admin.ch/eli/oc/2018/518)) |
 | [412.101.221.49](412.101.221.49%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Industriekeramikerin-Industriekeramiker%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 19. Oktober 2021 über die berufliche Grundbildung Industriekeramikerin / Industriekeramiker mit eidgenössischem Fähigkeitszeugnis (EFZ) | EFZ | 2022-01-01 | 2022-01-01 ([AS 2021 641](https://fedlex.data.admin.ch/eli/oc/2021/641)) |
