@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 52](https://img.shields.io/badge/Erlasse-52-A3261F)
+![Erlasse: 53](https://img.shields.io/badge/Erlasse-53-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [3.1](3.1%20Amtliche%20Ver%C3%B6ffentlichungen/) | Amtliche Veröffentlichungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="3.1%20Amtliche%20Ver%C3%B6ffentlichungen/3.1311%20Reglement%20%C3%BCber%20das%20Amtsblatt%20und%20das%20Rechtsbuch%20%28Publikationsreglement%2C%20PuR%29.md">3.1311</a> Reglement über das Amtsblatt und das Rechtsbuch</details> |
+| [3.1](3.1%20Amtliche%20Ver%C3%B6ffentlichungen/) | Amtliche Veröffentlichungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="3.1%20Amtliche%20Ver%C3%B6ffentlichungen/3.1310%20Gesetz%20%C3%BCber%20die%20amtliche%20Publikation%20%28Publikationsgesetz%2C%20PuG%29.md">3.1310</a> Gesetz über die amtliche Publikation<br>📄 <a href="3.1%20Amtliche%20Ver%C3%B6ffentlichungen/3.1311%20Reglement%20%C3%BCber%20das%20Amtsblatt%20und%20das%20Rechtsbuch%20%28Publikationsreglement%2C%20PuR%29.md">3.1311</a> Reglement über das Amtsblatt und das Rechtsbuch</details> |
 | [3.2](3.2%20Finanzen/) | Finanzen | <details><summary>23 Erlasse, Inhalt anzeigen</summary>📂 <a href="3.2%20Finanzen/3.21%20Finanzhaushalt%2C%20Finanz-%20und%20Lastenausgleich/">3.21</a> Finanzhaushalt, Finanz- und Lastenausgleich (8)<br>📂 <a href="3.2%20Finanzen/3.22%20Kantons-%20und%20Gemeindesteuern/">3.22</a> Kantons- und Gemeindesteuern (9)<br>📂 <a href="3.2%20Finanzen/3.24%20Bundessteuern/">3.24</a> Bundessteuern (3)<br>📂 <a href="3.2%20Finanzen/3.25%20Geb%C3%BChren/">3.25</a> Gebühren (2)<br>📂 <a href="3.2%20Finanzen/3.26%20Regalien%2C%20%C3%B6ffentliche%20Sachen/">3.26</a> Regalien, öffentliche Sachen (1)</details> |
 | [3.3](3.3%20%C3%96ffentliche%20Unternehmung/) | Öffentliche Unternehmung | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="3.3%20%C3%96ffentliche%20Unternehmung/3.31%20Submission/">3.31</a> Submission (3)<br>📂 <a href="3.3%20%C3%96ffentliche%20Unternehmung/3.32%20Enteignung/">3.32</a> Enteignung (2)</details> |
 | [3.6](3.6%20Landesverteidigung/) | Landesverteidigung | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="3.6%20Landesverteidigung/3.61%20Milit%C3%A4r/">3.61</a> Militär (2)<br>📂 <a href="3.6%20Landesverteidigung/3.62%20Zivil-%20und%20Bev%C3%B6lkerungsschutz%2C%20Notorganisation/">3.62</a> Zivil- und Bevölkerungsschutz, Notorganisation (3)<br>📂 <a href="3.6%20Landesverteidigung/3.63%20Wirtschaftliche%20Landesversorgung/">3.63</a> Wirtschaftliche Landesversorgung (1)</details> |
