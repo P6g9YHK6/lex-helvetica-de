@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [860.113.1](860.113.1%20Direktionsverordnung%20%C3%BCber%20das%20Betreuungsgutscheinsystem%20%28BGSDV%29.md) | Direktionsverordnung über das Betreuungsgutscheinsystem | BGSDV | 2019-04-01 | 2019-04-01 |
 | [860.2](860.2%20Gesetz%20%C3%BCber%20die%20sozialen%20Leistungsangebote%20%28SLG%29.md) | Gesetz über die sozialen Leistungsangebote | SLG | 2022-01-01 | 2022-01-01 ([BE 21-121](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4053/pdf_file)) |
 | [860.21](860.21%20Verordnung%20%C3%BCber%20die%20sozialen%20Leistungsangebote%20%28SLV%29.md) | Verordnung über die sozialen Leistungsangebote | SLV | 2022-01-01 | 2022-01-01 ([BE 21-122](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4071/pdf_file)) |
+| [860.211](860.211%20Direktionsverordnung%20%C3%BCber%20die%20sozialen%20Leistungsangebote%20%28SLDV%29.md) | Direktionsverordnung über die sozialen Leistungsangebote | SLDV | 2022-01-01 | 2022-01-01 ([BE 21-124](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4057/pdf_file)) |
