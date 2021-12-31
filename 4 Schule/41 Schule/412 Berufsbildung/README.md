@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 232](https://img.shields.io/badge/Erlasse-232-A3261F)
+![Erlasse: 233](https://img.shields.io/badge/Erlasse-233-A3261F)
 
 ## Erlasse
 
@@ -224,6 +224,7 @@
 | [412.101.222.34](412.101.222.34%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 22. März 2021 über die berufliche Grundbildung Carrosseriereparateurin/Carrosseriereparateur mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2022-01-01 | 2022-01-01 ([AS 2021 215](https://fedlex.data.admin.ch/eli/oc/2021/215)) |
 | [412.101.222.35](412.101.222.35%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Betriebsinformatikerin-Betriebsinformatiker%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 14. Mai 2021 über die berufliche Grundbildung Betriebsinformatikerin/Betriebsinformatiker mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2021-07-01 | 2021-07-01 ([AS 2021 302](https://fedlex.data.admin.ch/eli/oc/2021/302)) |
 | [412.101.222.36](412.101.222.36%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Druckausr%C3%BCsterin-Druckausr%C3%BCster%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 14. Juli 2021 über die berufliche Grundbildung Druckausrüsterin/Druckausrüster mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2022-01-01 | 2022-01-01 ([AS 2021 456](https://fedlex.data.admin.ch/eli/oc/2021/456)) |
+| [412.101.222.37](412.101.222.37%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Bindetechnologin-Bindetechnologe%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 14. Juli 2021 über die berufliche Grundbildung Bindetechnologin/Bindetechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2022-01-01 | 2022-01-01 ([AS 2021 457](https://fedlex.data.admin.ch/eli/oc/2021/457)) |
 | [412.101.241](412.101.241%20Verordnung%20des%20SBFI%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Allgemeinbildung%20in%20der%20beruflichen%E2%80%A6.md) | Verordnung des SBFI vom 27. April 2006 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung |  | 2006-05-01 | 2014-03-04 ([AS 2014 557](https://fedlex.data.admin.ch/eli/oc/2014/115)) |
 | [412.101.243](412.101.243%20Verordnung%20%C3%BCber%20die%20Qualifikationsverfahren%202021%20in%20den%20beruflichen%20Grundbildungen%20im%20Zusammenhang%E2%80%A6.md) | Verordnung vom 12. März 2021 über die Qualifikationsverfahren 2021 in den beruflichen Grundbildungen im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Verordnung Qualifikationsverfahren berufliche Grundbildung 2021) |  | 2021-04-01 | 2021-04-19 ([AS 2021 221](https://fedlex.data.admin.ch/eli/oc/2021/221)) |
 | [412.101.61](412.101.61%20Verordnung%20des%20WBF%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Anerkennung%20von%20Bildungsg%C3%A4ngen%E2%80%A6%20%28MiVo-HF%29.md) | Verordnung des WBF über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen (MiVo-HF) | MiVo-HF | 2017-11-01 | 2021-12-01 ([AS 2021 678](https://fedlex.data.admin.ch/eli/oc/2021/678)) |
