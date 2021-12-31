@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [412.21](412.21%20Verordnung%20%C3%BCber%20die%20Anstellung%20der%20Lehrenden%20an%20den%20Volksschulen%20%28Anstellungsverordnung%20Volksschule%29.md) | Verordnung über die Anstellung der Lehrenden an den Volksschulen | Anstellungsverordnung Volksschule | 2001-08-01 | 2020-01-01 |
+| [412.21](412.21%20Verordnung%20%C3%BCber%20die%20Anstellung%20der%20Lehrenden%20an%20den%20Volksschulen%20%28Anstellungsverordnung%20Volksschule%29.md) | Verordnung über die Anstellung der Lehrenden an den Volksschulen | Anstellungsverordnung Volksschule | 2001-08-01 | 2022-01-01 |
