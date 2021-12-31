@@ -4,7 +4,7 @@ nr: "185"
 title: "Finanzausgleichsgesetz"
 short: "FAG"
 link: "https://bl.clex.ch/app/de/texts_of_law/185"
-version_date: "2019-01-01"
+version_date: "2022-01-01"
 type: "Gesetz"
 adopted: "2009-06-25"
 in_force_since: "2003-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FAG)
 
-Vom 25.06.2009 (Stand 01.01.2019)
+Vom 25.06.2009 (Stand 01.01.2022)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -174,7 +174,7 @@ beschliesst:[^preamble-2]
 
 ### § 15a Leistung der Einwohnergemeinden <a id="art-15a"></a>
 
-<sup>1</sup> Zur Kompensation der Aufgabenverschiebungen «Realschulbautenübernahme» und «Kindes- und Erwachsenenschutzbehörde» leisten die Einwohnergemeinden dem Kanton jährlich CHF 7'550'000.–.
+<sup>1</sup> Zur Kompensation der Aufgabenverschiebungen «Realschulbautenübernahme», «Kindes- und Erwachsenenschutzbehörde» und «Ambulante Kinder- und Jugendhilfe» leisten die Einwohnergemeinden dem Kanton jährlich CHF 8'550'000.–.
 
 - a. …
 - b. …
@@ -255,7 +255,7 @@ Fundstelle: GS 36.1176
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/8551)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/10581)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -318,3 +318,5 @@ Fundstelle: GS 36.1176
 | 27.09.2018 | 01.01.2019 | § 9a | eingefügt | GS 2019.014 |
 | 27.09.2018 | 01.01.2019 | § 22 | eingefügt | GS 2019.014 |
 | 27.09.2018 | 01.01.2019 | Anhang 1 | Inhalt geändert | GS 2019.014 |
+| 16.12.2020 | 01.01.2022 | § 15a Abs. 1 | geändert | GS 2021.077 |
+| 16.12.2020 | 01.01.2022 | Anhang 1 | Inhalt geändert | GS 2021.077 |
