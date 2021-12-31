@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 121](https://img.shields.io/badge/Erlasse-121-A3261F)
+![Erlasse: 119](https://img.shields.io/badge/Erlasse-119-A3261F)
 
 ## Bereiche
 
@@ -14,4 +14,4 @@
 | [14](14%20B%C3%BCrgerrecht/) | Bürgerrecht. Niederlassung. Aufenthalt | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="14%20B%C3%BCrgerrecht/141%20B%C3%BCrgerrecht/">141</a> Bürgerrecht (2)<br>📂 <a href="14%20B%C3%BCrgerrecht/142%20Niederlassung%20und%20Aufenthalt/">142</a> Niederlassung und Aufenthalt. Fremdenpolizei. Grenzverkehr (5)<br>📂 <a href="14%20B%C3%BCrgerrecht/143%20Ausweisschriften/">143</a> Ausweisschriften (1)</details> |
 | [16](16%20Politische%20Rechte/) | Politische Rechte | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="16%20Politische%20Rechte/161.1%20Gesetz%20%C3%BCber%20das%20Stimm-%20und%20Wahlrecht%20%28StWG%29.md">161.1</a> Gesetz über das Stimm- und Wahlrecht<br>📄 <a href="16%20Politische%20Rechte/161.11%20Verordnung%20des%20Regierungsrates%20zum%20Gesetz%20%C3%BCber%20das%20Stimm-%20und%20Wahlrecht%20%28StWV%29.md">161.11</a> Verordnung des Regierungsrates zum Gesetz über das Stimm- und Wahlrecht<br>📄 <a href="16%20Politische%20Rechte/162%20Gesetz%20%C3%BCber%20die%20Aus%C3%BCbung%20des%20Petitionsrechtes.md">162</a> Gesetz über die Ausübung des Petitionsrechtes</details> |
 | [17](17%20Staatliche%20Gewalten/) | Staatliche Gewalten. Behörden | <details><summary>30 Erlasse, Inhalt anzeigen</summary>📂 <a href="17%20Staatliche%20Gewalten/170%20Allgemein/">170</a> Allgemein (9)<br>📂 <a href="17%20Staatliche%20Gewalten/171%20Grosser%20Rat/">171</a> Grosser Rat (4)<br>📂 <a href="17%20Staatliche%20Gewalten/172%20Regierungsrat/">172</a> Regierungsrat. Verwaltung (4)<br>📂 <a href="17%20Staatliche%20Gewalten/173%20Richterliche%20Beh%C3%B6rden/">173</a> Richterliche Behörden (3)<br>📂 <a href="17%20Staatliche%20Gewalten/176%20Anwaltswesen/">176</a> Anwaltswesen (4)<br>📂 <a href="17%20Staatliche%20Gewalten/177%20Staatspersonal/">177</a> Staatspersonal (6)</details> |
-| [18](18%20Staat%20und%20Kirche/) | Staat und Kirche | <details><summary>73 Erlasse, Inhalt anzeigen</summary>📂 <a href="18%20Staat%20und%20Kirche/186%20Allgemein/">186</a> Allgemein (2)<br>📂 <a href="18%20Staat%20und%20Kirche/187%20Evangelische%20Landeskirche/">187</a> Evangelische Landeskirche (43)<br>📂 <a href="18%20Staat%20und%20Kirche/188%20Katholische%20Landeskirche/">188</a> Katholische Landeskirche (28)</details> |
+| [18](18%20Staat%20und%20Kirche/) | Staat und Kirche | <details><summary>71 Erlasse, Inhalt anzeigen</summary>📂 <a href="18%20Staat%20und%20Kirche/186%20Allgemein/">186</a> Allgemein (2)<br>📂 <a href="18%20Staat%20und%20Kirche/187%20Evangelische%20Landeskirche/">187</a> Evangelische Landeskirche (43)<br>📂 <a href="18%20Staat%20und%20Kirche/188%20Katholische%20Landeskirche/">188</a> Katholische Landeskirche (26)</details> |
