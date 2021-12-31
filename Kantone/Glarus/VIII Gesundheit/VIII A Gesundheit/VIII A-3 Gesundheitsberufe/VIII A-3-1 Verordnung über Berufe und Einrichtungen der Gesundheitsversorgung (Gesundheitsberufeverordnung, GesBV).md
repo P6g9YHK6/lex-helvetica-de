@@ -4,7 +4,7 @@ nr: "VIII A/3/1"
 title: "Verordnung über Berufe und Einrichtungen der Gesundheitsversorgung"
 short: "Gesundheitsberufeverordnung, GesBV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-A.3.1"
-version_date: "2021-04-01"
+version_date: "2022-01-01"
 type: "Verordnung"
 adopted: "2008-08-12"
 in_force_since: "2008-09-01"
@@ -15,11 +15,11 @@ source_format: "lexwork"
 
 (Gesundheitsberufeverordnung, GesBV)
 
-Vom 12.08.2008 (Stand 01.04.2021)
+Vom 12.08.2008 (Stand 01.01.2022)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^preamble-1], Artikel 23, 24, 26, 30a und 36 des Gesundheitsgesetzes[^preamble-2], Artikel 35 des Kantonalen Tierschutz- und Tierseuchengesetzes[^preamble-3], die Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen (Interkantonale Vereinbarung)[^preamble-4], das Medizinalberufegesetz[^preamble-5], das Psychologieberufegesetz[^preamble-6] sowie das Gesundheitsberufegesetz[^preamble-7],
+gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^preamble-1], Artikel 23, 24, 26, 30a und 36 des Gesundheitsgesetzes[^preamble-2], Artikel 35 des Kantonalen Tierschutz- und Tierseuchengesetzes[^preamble-3], die Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen (Interkantonale Vereinbarung)[^preamble-4], das Medizinalberufegesetz[^preamble-5], das Psychologieberufegesetz[^preamble-6], das Gesundheitsberufegesetz[^preamble-7] sowie das Bundesgesetz über die Krankenversicherung[^preamble-8],
 
 erlässt:
 
@@ -27,9 +27,10 @@ erlässt:
 [^preamble-2]: GS [VIII A/1/1](https://gesetze.gl.ch/data/VIII-A.1.1/de)
 [^preamble-3]: GS [IV G/3/2](https://gesetze.gl.ch/data/IV-G.3.2/de)
 [^preamble-4]: GS [IV B/1/12/2](https://gesetze.gl.ch/data/IV-B.1.12.2/de)
-[^preamble-5]: SR [811.11](https://db.clex.ch/link/Bund/811.11/de)
-[^preamble-6]: SR [935.81](https://db.clex.ch/link/Bund/935.81/de)
+[^preamble-5]: SR 811.11
+[^preamble-6]: SR 935.81
 [^preamble-7]: SR 811.21
+[^preamble-8]: SR 832.10
 
 ## 1. Allgemeine Bestimmungen
 
@@ -41,25 +42,26 @@ erlässt:
 - b. die berufsspezifischen Bewilligungsvoraussetzungen;
 - c. …
 - d. die Rechte und Pflichten des Bewilligungsinhabers oder der Bewilligungsinhaberin;
-- e. die bewilligungspflichtigen Einrichtungen.
+- e. die bewilligungspflichtigen Einrichtungen;
+- f. das Verfahren zur Zulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung (Zulassung).
 
 <sup>2</sup> Das Verzeichnis der bewilligungspflichtigen Gesundheitsberufe samt den zugehörigen Regelungen im Anhang ist integrierender Bestandteil dieser Verordnung.
 
 ### Art. 1a Vollzugsbehörden <a id="art-1a"></a>
 
-<sup>1</sup> Zuständiges Departement ist das Departement Finanzen und Gesundheit (Departement). Es ist die kantonale Aufsichtsbehörde im Sinne von Artikel 41 des Medizinalberufegesetzes, Artikel 28 des Psychologieberufegesetzes, Artikel 17 des Gesundheitsberufegesetzes sowie Artikel 12b der Interkantonalen Vereinbarung.
+<sup>1</sup> Zuständiges Departement ist das Departement Finanzen und Gesundheit (Departement). Es ist die kantonale Aufsichtsbehörde im Sinne von Artikel 41 des Medizinalberufegesetzes, Artikel 28 des Psychologieberufegesetzes, Artikel 17 des Gesundheitsberufegesetzes, Artikel 12b der Interkantonalen Vereinbarung sowie Artikel 38 des Bundesgesetzes über die Krankenversicherung.
 
 <sup>2</sup> Zuständige kantonale Verwaltungsbehörde ist die Hauptabteilung Gesundheit (Hauptabteilung). Sie ist insbesondere zuständig für:
 
-- a. die Überwachung des Bewilligungswesens;
-- b. die Erteilung von Bewilligungen sowie die Führung des diesbezüglichen Schriftenverkehrs;
+- a. die Überwachung des Bewilligungs- und Zulassungswesens;
+- b. die Erteilung von Bewilligungen und Zulassungen sowie die Führung des diesbezüglichen Schriftenverkehrs;
 - c. das Ausstellen von Bescheinigungen;
 - d. die Aktualisierung der bundes- und kantonalen Beruferegister;
 - e. die Entgegennahme von Meldungen.
 
 ### Art. 2 Meldepflicht <a id="art-2"></a>
 
-<sup>1</sup> Der Bewilligungsinhaber oder die Bewilligungsinhaberin meldet der Hauptabteilung jede Tatsache, die für die Bewilligung von Belang ist. Dazu gehören namentlich:
+<sup>1</sup> Der Inhaber oder die Inhaberin einer Bewilligung oder einer Zulassung meldet der Hauptabteilung jede Tatsache, die für die Bewilligung und die Zulassung von Belang ist. Dazu gehören namentlich:
 
 - a. die Aufnahme und Verlegung der Tätigkeit unter Angabe des Standortes;
 - b. die Ausübung der Tätigkeit an mehr als einem Standort;
@@ -194,6 +196,8 @@ erlässt:
 - c. …
 - d. für die erstmalige Betriebsbewilligung: · 1000 Fr.;
 - e. für die Erneuerung der Betriebsbewilligung: · 300 Fr.;
+- e1. für die Zulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung: · 400 Fr.;
+- e2. für die Bestätigung, dass die persönlichen Anforderungen für die Tätigkeit in einer Organisation zulasten der obligatorischen Krankenpflegeversicherung erfüllt sind: · 200 Fr.;
 - f. für die Ausstellung von Bescheinigungen: · 100 Fr.;
 - g. für das Vornehmen von Mutationen (je nach Aufwand): · 100–300 Fr.
 
@@ -409,3 +413,12 @@ SBE XI/1 9
 | 21.01.2020 | 01.02.2020 | Art. A1-1 Abs. 1, r. | geändert | SBE 2020 02 |
 | 21.01.2020 | 01.02.2020 | Art. A1-1 Abs. 1, s. | geändert | SBE 2020 02 |
 | 16.03.2021 | 01.04.2021 | Art. A1-1 Abs. 1, a. | geändert | SBE 2021 08 |
+| 21.12.2021 | 01.01.2022 | Ingress | geändert | SBE 2021 42 |
+| 21.12.2021 | 01.01.2022 | Art. 1 Abs. 1, e. | geändert | SBE 2021 42 |
+| 21.12.2021 | 01.01.2022 | Art. 1 Abs. 1, f. | eingefügt | SBE 2021 42 |
+| 21.12.2021 | 01.01.2022 | Art. 1a Abs. 1 | geändert | SBE 2021 42 |
+| 21.12.2021 | 01.01.2022 | Art. 1a Abs. 2, a. | geändert | SBE 2021 42 |
+| 21.12.2021 | 01.01.2022 | Art. 1a Abs. 2, b. | geändert | SBE 2021 42 |
+| 21.12.2021 | 01.01.2022 | Art. 2 Abs. 1 | geändert | SBE 2021 42 |
+| 21.12.2021 | 01.01.2022 | Art. 13a Abs. 1, e1. | eingefügt | SBE 2021 42 |
+| 21.12.2021 | 01.01.2022 | Art. 13a Abs. 1, e2. | eingefügt | SBE 2021 42 |
