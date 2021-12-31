@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [162.11](162.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Information%20und%20den%20Datenschutz.md) | Verordnung zum Gesetz über die Information und den Datenschutz | Informations- und Datenschutzverordnung, IDV | 1995-10-01 | 2022-01-01 ([BL 2021.107](https://bl.clex.ch/api/de/change_documents/file_dictionaries/849/pdf_file)) |
 | [162.51](162.51%20Verordnung%20%C3%BCber%20die%20Informationssicherheit%20%28VIS%29.md) | Verordnung über die Informationssicherheit | VIS | 2008-06-30 | 2013-01-01 |
 | [163](163%20Gesetz%20%C3%BCber%20die%20Archivierung%20%28Archivierungsgesetz%29.md) | Gesetz über die Archivierung | Archivierungsgesetz | 2006-10-01 | 2013-01-01 |
+| [164](164%20Gesetz%20%C3%BCber%20die%20elektronische%20Gesch%C3%A4ftsabwicklung%20und%20Kommunikation%20%28E-Government-Gesetz%2C%20E-GovG%29.md) | Gesetz über die elektronische Geschäftsabwicklung und Kommunikation | E-Government-Gesetz, E-GovG | 2022-01-01 | 2022-01-01 ([BL 2021.115](https://bl.clex.ch/api/de/change_documents/file_dictionaries/858/pdf_file)) |
