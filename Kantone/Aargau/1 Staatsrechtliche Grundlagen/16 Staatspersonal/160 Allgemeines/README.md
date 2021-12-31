@@ -2,13 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [160.120](160.120%20Dekret%20%C3%BCber%20die%20Form%20der%20Inpflichtnahmen.md) | Dekret über die Form der Inpflichtnahmen |  | 2003-01-01 | 2003-01-01 |
-| [160.510](160.510%20Dekret%20%C3%BCber%20die%20Kantonale%20Unfallversicherung%20%28Unfallversicherungsdekret%2C%20UVD%29.md) | Dekret über die Kantonale Unfallversicherung | Unfallversicherungsdekret, UVD | 1928-04-01 | 2008-01-01 |
-| [160.511](160.511%20Verordnung%20%C3%BCber%20die%20Allgemeinen%20Versicherungsbedingungen%E2%80%A6%20%28V%20AVB%20Schulunfallversicherung%29.md) | Verordnung über die Allgemeinen Versicherungsbedingungen der Schulunfallversicherung | V AVB Schulunfallversicherung | 1997-11-28 | 2008-01-01 |
 | [160.621](160.621%20Verordnung%20%C3%BCber%20die%20Weiterbildung%20des%20Personals%20%28Weiterbildungsverordnung%29.md) | Verordnung über die Weiterbildung des Personals | Weiterbildungsverordnung | 2005-01-01 | 2020-01-01 |
