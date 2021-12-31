@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -23,3 +23,4 @@
 | [705.102](705.102%20Beschluss%20betreffend%20die%20Entsch%C3%A4digungen%20an%20die%20Mitglieder%20der%20kantonalen%20Baukommission.md) | Beschluss betreffend die Entschädigungen an die Mitglieder der kantonalen Baukommission |  | 2003-01-01 | 2013-01-01 |
 | [705.104](705.104%20Beschluss%20welcher%20die%20Geb%C3%BChren%20betreffend%20die%20vom%20kantonalen%20Bausekretariat%20behandelten%20Baugesuche%E2%80%A6.md) | Beschluss welcher die Gebühren betreffend die vom kantonalen Bausekretariat behandelten Baugesuche festsetzt |  | 2004-08-02 | 2004-08-02 |
 | [705.105](705.105%20Beschluss%20welcher%20die%20Kosten%20und%20Geb%C3%BChren%20betreffend%20die%20von%20der%20kantonalen%20Baukommission%20erteilten%E2%80%A6.md) | Beschluss welcher die Kosten und Gebühren betreffend die von der kantonalen Baukommission erteilten Baubewilligungen festsetzt |  | 2004-08-02 | 2004-08-02 |
+| [705.106](705.106%20Reglement%20betreffend%20Zugang%20und%20Benutzung%20der%20kantonalen%20Plattform%E2%80%A6%20%28Reglement%20eConstruction%2C%20ReC%29.md) | Reglement betreffend Zugang und Benutzung der kantonalen Plattform eConstruction | Reglement eConstruction, ReC | 2022-01-01 | 2022-01-01 ([VS 2021-178](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1694/pdf_file)) |
