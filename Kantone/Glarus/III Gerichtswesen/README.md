@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
+![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [III A](III%20A%20Gerichtsorganisation/) | Gerichtsorganisation | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="III%20A%20Gerichtsorganisation/III%20A-2%20Gerichtsorganisationsgesetz%20%28GOG%29.md">III A/2</a> Gerichtsorganisationsgesetz<br>📄 <a href="III%20A%20Gerichtsorganisation/III%20A-3%20Reglement%20%C3%BCber%20die%20Gerichtsverwaltung%20des%20Kantons%20Glarus%20%28Gerichtsverwaltungsreglement%29.md">III A/3</a> Reglement über die Gerichtsverwaltung des Kantons Glarus<br>📄 <a href="III%20A%20Gerichtsorganisation/III%20A-5%20Verordnung%20zu%20den%20Kosten%20im%20Zivil-%20und%20Strafprozess%20%28Zivil-%20und%20Strafprozesskostenverordnung%29.md">III A/5</a> Verordnung zu den Kosten im Zivil- und Strafprozess<br>📄 <a href="III%20A%20Gerichtsorganisation/III%20A-6%20Zeugentarif%20des%20Kantons%20Glarus.md">III A/6</a> Zeugentarif des Kantons Glarus</details> |
-| [III B](III%20B%20Zivilrecht/) | Zivilrecht | <details><summary>18 Erlasse, Inhalt anzeigen</summary>📂 <a href="III%20B%20Zivilrecht/III%20B/">III B</a>  (18)</details> |
+| [III B](III%20B%20Zivilrecht/) | Zivilrecht | <details><summary>19 Erlasse, Inhalt anzeigen</summary>📂 <a href="III%20B%20Zivilrecht/III%20B/">III B</a>  (19)</details> |
 | [III C](III%20C%20Zivilprozessrecht/) | Zivilprozessrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="III%20C%20Zivilprozessrecht/III%20C-1%20Einf%C3%BChrungsgesetz%20zur%20Schweizerischen%20Zivilprozessordnung%20%28EG%20ZPO%29.md">III C/1</a> Einführungsgesetz zur Schweizerischen Zivilprozessordnung</details> |
 | [III D](III%20D%20Schuldbetreibung%20und%20Konkurs/) | Schuldbetreibung und Konkurs | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="III%20D%20Schuldbetreibung%20und%20Konkurs/III%20D-1%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs%20%28EG%20SchKG%29.md">III D/1</a> Gesetz über die Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs<br>📄 <a href="III%20D%20Schuldbetreibung%20und%20Konkurs/III%20D-1-1%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs.md">III D/1/1</a> Verordnung zum Gesetz über die Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs</details> |
 | [III E](III%20E%20Strafrecht/) | Strafrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="III%20E%20Strafrecht/III%20E-1%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%E2%80%A6%20%28Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Strafgesetzbuch%3B%20EG%20StGB%29.md">III E/1</a> Gesetz über die Einführung des Schweizerischen Strafgesetzbuches im Kanton Glarus</details> |
