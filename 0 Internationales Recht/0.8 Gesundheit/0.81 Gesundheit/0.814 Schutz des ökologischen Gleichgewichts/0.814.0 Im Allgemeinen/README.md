@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [0.814.011](0.814.011%20Protokoll%20von%20Kyoto%20zum%20Rahmen%C3%BCbereinkommen%20der%20Vereinten%20Nationen%20%C3%BCber%20Klima%C3%A4nderungen%20%281997%29.md) | Protokoll von Kyoto vom 11. Dezember 1997 zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen (mit Anhängen) |  | 2005-02-16 | 2020-12-31 ([AS 2004 5203](https://fedlex.data.admin.ch/eli/oc/2004/801)) |
 | [0.814.011.268](0.814.011.268%20Abkommen%20mit%20der%20Europ%C3%A4ischen%20Union%20zur%20Verkn%C3%BCpfung%20ihrer%20jeweiligen%20Systeme%20f%C3%BCr%20den%20Handel%E2%80%A6%20%282017%29.md) | Abkommen vom 23. November 2017 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Union zur Verknüpfung ihrer jeweiligen Systeme für den Handel mit Treibhausgasemissionen (mit Anhängen) |  | 2017-11-23 | 2021-12-15 ([AS 2021 863](https://fedlex.data.admin.ch/eli/oc/2021/863)) |
 | [0.814.012](0.814.012%20%C3%9Cbereinkommen%20von%20Paris%20%28Klima%C3%BCbereinkommen%29.md) | Übereinkommen von Paris vom 12. Dezember 2015 (Klimaübereinkommen) |  | 2017-11-05 | 2021-02-23 ([AS 2021 119](https://fedlex.data.admin.ch/eli/oc/2021/119)) |
+| [0.814.012.131.9](0.814.012.131.9%20Durchf%C3%BChrungsabkommen%20zum%20%C3%9Cbereinkommen%20von%20Paris%20mit%20dem%20Commonwealth%20Dominica%20%282021%29.md) | Durchführungsabkommen vom 11. November 2021 zum Übereinkommen von Paris zwischen der Schweizerischen Eidgenossenschaft und dem Commonwealth Dominica |  | 2022-01-10 | 2022-01-10 ([AS 2022 3](https://fedlex.data.admin.ch/eli/oc/2022/3)) |
 | [0.814.012.136.0](0.814.012.136.0%20Durchf%C3%BChrungsabkommen%20zum%20%C3%9Cbereinkommen%20von%20Paris%20mit%20Georgien%20%282021%29.md) | Durchführungsabkommen vom 18. Oktober 2021 zum Übereinkommen von Paris zwischen der Schweizerischen Eidgenossenschaft und Georgien |  | 2021-12-17 | 2021-12-17 ([AS 2021 755](https://fedlex.data.admin.ch/eli/oc/2021/755)) |
 | [0.814.012.136.3](0.814.012.136.3%20Kooperationsabkommen%20mit%20der%20Republik%20Ghana%20zur%20Umsetzung%20des%20Klima%C3%BCbereinkommens%20von%20Paris%20%282020%29.md) | Kooperationsabkommen vom 23. November 2020 zwischen der schweizerischen Eidgenossenschaft und der Republik Ghana zur Umsetzung des Klimaübereinkommens von Paris |  | 2021-01-22 | 2021-01-22 ([AS 2020 6589](https://fedlex.data.admin.ch/eli/oc/2020/1068)) |
 | [0.814.012.164.1](0.814.012.164.1%20Durchf%C3%BChrungsabkommen%20zum%20Klima%C3%BCbereinkommen%20von%20Paris%20mit%20der%20Republik%20Peru%20%282020%29.md) | Durchführungsabkommen vom 20. Oktober 2020 zum Klimaübereinkommen von Paris zwischen der Schweizerischen Eidgenossenschaft und der Republik Peru |  | 2021-08-01 | 2021-08-01 ([AS 2021 389](https://fedlex.data.admin.ch/eli/oc/2021/389)) |
