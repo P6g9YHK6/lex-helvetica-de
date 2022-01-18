@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [0.425.42](0.425.42%20Protokoll%2C%20ge%C3%A4ndert%20in%20Paris%20am%2024.%20Oktober%201980%2C%20%C3%BCber%20die%20Nutzung%20eines%20voroperationellen%E2%80%A6%20%281975%29.md) | Protokoll vom 17. Dezember 1975, geändert in Paris am 24. Oktober 1980, über die Nutzung eines voroperationellen Wettersatelliten (mit Anlagen A, B) |  | 1982-03-16 | 1985-11-01 ([AS 1982 643](https://fedlex.data.admin.ch/eli/oc/1982/643_643_643)) |
 | [0.425.43](0.425.43%20%C3%9Cbereinkommen%20zur%20Gr%C3%BCndung%20einer%20europ%C3%A4ischen%20Organisation%20f%C3%BCr%20die%20Nutzung%E2%80%A6%20%28Eumetsat%29.md) | Übereinkommen vom 24. Mai 1983 zur Gründung einer europäischen Organisation für die Nutzung von meteorologischen Satelliten (Eumetsat) (mit Anhängen) |  | 1986-06-19 | 2016-04-13 ([AS 1986 1371](https://fedlex.data.admin.ch/eli/oc/1986/1371_1371_1371)) |
 | [0.425.44](0.425.44%20Abkommen%20%C3%BCber%20die%20Errichtung%20der%20wirtschaftlichen%20Interessenvereinigung%20EUMETNET%20%282009%29.md) | Abkommen vom 9. April 2010 über die Errichtung der wirtschaftlichen Interessenvereinigung EUMETNET (mit Anhang) |  | 2010-04-09 | 2018-11-21 ([AS 2023 170](https://fedlex.data.admin.ch/eli/oc/2023/170)) |
+| [0.425.51](0.425.51%20Abkommen%20zur%20Gr%C3%BCndung%20des%20Square%20Kilometre%20Array%20Observatory%20%282019%29.md) | Abkommen vom 12. März 2019 zur Gründung des Square Kilometre Array Observatory |  | 2022-01-19 | 2022-01-19 ([AS 2022 54](https://fedlex.data.admin.ch/eli/oc/2022/54)) |
 | [0.425.511](0.425.511%20Vereinbarung%20mit%20dem%20Square%20Kilometre%20Array%20Observatory%20%C3%BCber%20den%20Beitritt%20der%20Schweiz%20zum%20Square%E2%80%A6%20%282021%29.md) | Vereinbarung vom 17. Dezember 2021 zwischen der Schweiz und dem Square Kilometre Array Observatory über den Beitritt der Schweiz zum Square Kilometre Array Observatory |  | 2022-01-19 | 2022-01-19 ([AS 2022 50](https://fedlex.data.admin.ch/eli/oc/2022/50)) |
 | [0.425.71](0.425.71%20Vereinbarung%20zwischen%20bestimmten%20Mitgliedstaaten%20der%20Europ%C3%A4ischen%20Weltraumforschungsorganisation%E2%80%A6%20%281973%29.md) | Vereinbarung vom 12. April 1973 zwischen bestimmten Mitgliedstaaten der Europäischen Weltraumforschungsorganisation und der Europäischen Weltraumforschungsorganisation über die Durchführung eines Fernmeldesatelliten-Programms (mit Anlagen A, B) |  | 1975-04-29 | 1980-10-15 ([AS 1975 2078](https://fedlex.data.admin.ch/eli/oc/1975/2078_2077_2077)) |
 | [0.425.81](0.425.81%20Vereinbarung%20zwischen%20bestimmten%20Mitgliedstaaten%20der%20Europ%C3%A4ischen%20Weltraumforschungsorganisation%E2%80%A6%20%281973%29.md) | Vereinbarung vom 15. Februar 1973 zwischen bestimmten Mitgliedstaaten der Europäischen Weltraumforschungsorganisation und der Europäischen Weltraumforschungsorganisation über die Durchführung eines Spacelab-Programms (mit Anlagen A, B) |  | 1975-04-29 | 1980-10-15 ([AS 1975 2095](https://fedlex.data.admin.ch/eli/oc/1975/2095_2095_2095)) |
