@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 116](https://img.shields.io/badge/Erlasse-116-A3261F)
+![Erlasse: 117](https://img.shields.io/badge/Erlasse-117-A3261F)
 
 ## Erlasse
 
@@ -124,3 +124,4 @@
 | [731.150.221.A](731.150.221.A%20Bebauungsplan%20221.A%20-%20Basel%20Areal%20Felix%E2%80%A6%20%28BP%20221.A%29.md) | Bebauungsplan 221.A: Basel Areal Felix Platter / Luzernerring / Burgfelderstrasse / Ensisheimerstrasse / Hegenheimerstrasse | BP 221.A | 2016-12-08 | 2016-12-08 |
 | [731.150.221.B](731.150.221.B%20Bebauungsplan%20221.B%20-%20Basel%20Bereich%E2%80%A6%20%28BP%20221.B%29.md) | Bebauungsplan 221.B: Basel Bereich Luzernerring / Burgfelderstrasse / Ensisheimerstrasse / Hegenheimerstrasse (Areal Westfeld, ehemaliges Areal Felix Platter) | BP 221.B | 2018-11-29 | 2018-11-29 |
 | [731.150.226.A](731.150.226.A%20Bebauungsplan%20226.A%20-%20Basel%20Bereich%20Lysb%C3%BCchelstrasse%2C%20Els%C3%A4sserstrasse%20%28Areal%20VoltaNord%2C%20BP%20226.A%29.md) | Bebauungsplan 226.A: Basel Bereich Lysbüchelstrasse, Elsässerstrasse (Areal VoltaNord) | BP 226.A | 2018-12-03 | 2018-12-03 ([BS 2018-059](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/607/pdf_file)) |
+| [731.150.226.B](731.150.226.B%20Bebauungsplan%20226.B%20-%20Basel%20Lysb%C3%BCchelstrasse-Els%C3%A4sserstrasse-Gleisanlage%20%28Areal%20VoltaNord%2C%20BP%20226.B%29.md) | Bebauungsplan 226.B: Basel Lysbüchelstrasse / Elsässerstrasse / Gleisanlage (Areal VoltaNord) | BP 226.B | 2022-01-20 | 2022-01-20 ([BS RS-BS45-0000000574](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1265/pdf_file)) |
