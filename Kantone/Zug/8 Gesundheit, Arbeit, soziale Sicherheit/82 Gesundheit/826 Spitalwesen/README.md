@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -21,4 +21,5 @@
 | [826.251](826.251%20Verordnung%20%C3%BCber%20die%20Anpassung%20der%20Mutterschaftsbeitr%C3%A4ge%20an%20die%20Preisentwicklung.md) | Verordnung über die Anpassung der Mutterschaftsbeiträge an die Preisentwicklung |  | 2019-01-01 | 2021-01-01 ([ZG 2021/004](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2828/pdf_file)) |
 | [826.14-A1](826.14-A1%20Kantonsratsbeschluss%20betreffend%20%C3%9Cbernahme%20des%20B%C3%BCrgerspitals%20und%20der%20Schwesternschule%20am%20B%C3%BCrgerspital%E2%80%A6.md) | Kantonsratsbeschluss betreffend Übernahme des Bürgerspitals und der Schwesternschule am Bürgerspital Zug (Anhang: Vertrag betreffend Abtretung des Bürgerspitals und der Schwesternschule am Bürgerspital Zug) |  | 1981-01-01 | 1981-01-01 ([ZG 22/4](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2187/pdf_file)) |
 | [826.153-A1](826.153-A1%20Vereinbarung%20der%20Innerschweizer%20Kantone%20%C3%BCber%20Ausbildungen%20f%C3%BCr%20Berufe%20des%20Gesundheitswesens%20%28Anhang%29.md) | Vereinbarung der Innerschweizer Kantone über Ausbildungen für Berufe des Gesundheitswesens (Anhang) |  | 2005-04-29 | 2005-04-29 |
+| [826.154-A1](826.154-A1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20kantonalen%20Beitr%C3%A4ge%20an%20die%20Spit%C3%A4ler%20zur%20Finanzierung%E2%80%A6.md) | Interkantonale Vereinbarung über die kantonalen Beiträge an die Spitäler zur Finanzierung der ärztlichen Weiterbildung und deren Ausgleich unter den Kantonen | Weiterbildungsfinanzierungsvereinbarung, WFV | 2022-01-25 | 2022-01-25 ([ZG 2022/031](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2931/pdf_file)) |
 | [826.162-A2](826.162-A2%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zum%20totalrevidierten%20Psychiatriekonkordat.md) | Kantonsratsbeschluss betreffend Beitritt zum totalrevidierten Psychiatriekonkordat |  | 2017-07-01 | 2017-07-01 |
