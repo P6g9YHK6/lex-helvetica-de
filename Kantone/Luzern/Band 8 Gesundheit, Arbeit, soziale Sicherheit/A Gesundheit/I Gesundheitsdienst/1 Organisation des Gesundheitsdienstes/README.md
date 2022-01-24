@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [800a](800a%20Spitalgesetz.md) | Spitalgesetz |  | 2007-07-01 | 2021-09-01 ([LU 2021-054](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2579/pdf_file)) |
 | [800b](800b%20Verordnung%20zum%20Spitalgesetz.md) | Verordnung zum Spitalgesetz |  | 2007-07-01 | 2021-07-01 ([LU 2021-041](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2566/pdf_file)) |
 | [800g](800g%20Beschluss%20%C3%BCber%20den%20kantonalen%20Anteil%20an%20der%20Abgeltung%20der%20station%C3%A4ren%20Leistungen%20von%20Spit%C3%A4lern%E2%80%A6.md) | Beschluss über den kantonalen Anteil an der Abgeltung der stationären Leistungen von Spitälern und Geburtshäusern ab dem Jahr 2019 |  | 2019-01-01 | 2019-01-01 ([LU 2018-025](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2260/pdf_file)) |
+| [800h](800h%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20kantonalen%20Beitr%C3%A4ge%20an%20die%20Spit%C3%A4ler%20zur%20Finanzierung%E2%80%A6.md) | Interkantonale Vereinbarung über die kantonalen Beiträge an die Spitäler zur Finanzierung der ärztlichen Weiterbildung und deren Ausgleich unter den Kantonen | Weiterbildungsfinanzierungsvereinbarung, WFV | 2022-01-25 | 2022-01-25 ([LU 2022-047](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2664/pdf_file)) |
 | [801a](801a%20Vollzugsverordnung%20zur%20Durchf%C3%BChrung%20des%20straflosen%20Schwangerschaftsabbruchs.md) | Vollzugsverordnung zur Durchführung des straflosen Schwangerschaftsabbruchs |  | 2002-10-01 | 2015-01-01 ([LU 2014-67](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1369/pdf_file)) |
 | [804a](804a%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20von%20Sport%20und%20Bewegung%20%28Kantonales%20Sportf%C3%B6rderungsgesetz%29.md) | Gesetz über die Förderung von Sport und Bewegung | Kantonales Sportförderungsgesetz | 2014-07-01 | 2014-07-01 ([LU 2014-7](https://srl.lu.ch/api/de/change_documents/file_dictionaries/596/pdf_file)) |
 | [804b](804b%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20von%20Sport%20und%20Bewegung%20%28Kantonale%20Sportf%C3%B6rderungsverordnung%29.md) | Verordnung zum Gesetz über die Förderung von Sport und Bewegung | Kantonale Sportförderungsverordnung | 2014-07-01 | 2015-01-01 ([LU 2014-67](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1369/pdf_file)) |
