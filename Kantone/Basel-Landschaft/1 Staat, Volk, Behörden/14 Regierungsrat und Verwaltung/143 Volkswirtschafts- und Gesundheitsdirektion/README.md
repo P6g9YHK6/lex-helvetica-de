@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,5 +14,4 @@
 | [143.49](143.49%20Verordnung%20%C3%BCber%20das%20Forum%20Gesundheitsf%C3%B6rderung%20Basel-Landschaft.md) | Verordnung über das Forum Gesundheitsförderung Basel-Landschaft |  | 1990-09-01 | 1990-09-01 |
 | [143.51](143.51%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Volkswirtschafts-%20und%20Gesundheitsdirektion%20im%20Gesundheitsbereich.md) | Verordnung über die Gebühren der Volkswirtschafts- und Gesundheitsdirektion im Gesundheitsbereich |  | 1998-01-01 | 2019-10-01 ([BL 2019.049](https://bl.clex.ch/api/de/change_documents/file_dictionaries/573/pdf_file)) |
 | [143.61](143.61%20Verordnung%20%C3%BCber%20die%20Kommission%20Naturgefahren.md) | Verordnung über die Kommission Naturgefahren |  | 2012-01-01 | 2012-01-01 |
-| [143.77](143.77%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Inanspruchnahme%20des%20Fotoatlasses.md) | Verordnung über die Gebühren für die Inanspruchnahme des Fotoatlasses |  | 1992-06-01 | 1992-06-01 |
 | [143.81](143.81%20Verordnung%20%C3%BCber%20Arbeitssicherheit%20und%20Gesundheitsschutz.md) | Verordnung über Arbeitssicherheit und Gesundheitsschutz |  | 2003-01-01 | 2003-01-01 |
