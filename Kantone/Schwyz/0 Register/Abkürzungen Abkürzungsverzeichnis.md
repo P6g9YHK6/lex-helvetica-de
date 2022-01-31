@@ -3,7 +3,7 @@ canton: "SZ"
 nr: "Abkürzungen"
 title: "Abkürzungsverzeichnis"
 link: "https://www.lexfind.ch/fe/de/tol/32679"
-version_date: "2021-02-01"
+version_date: "2022-02-01"
 type: "Anderes"
 in_force_since: "2020-02-01"
 source_format: "pdf"
@@ -15,7 +15,6 @@ source_format: "pdf"
 |---|---|---|
 | AS |  | Amtliche Sammlung des Bundesrechts |
 | BG |  | Bundesgesetz |
-| DR |  | Dienstreglement der Kantonspolizei |
 | EG |  | Einführungsgesetz |
 | GS |  | Gesetzsammlung des Kantons Schwyz, neue Folge seit 1892 |
 | KRB |  | Kantonsratsbeschluss |
@@ -23,7 +22,7 @@ source_format: "pdf"
 | RGS |  | Amtliche Sammlung aller noch geltenden Gesetze und Verordnungen des Kantons Schwyz bis 1889. Neue revidierte, nach Materien geordnete Ausgabe in zwei Bänden, 1892 |
 | RRB |  | Regierungsratsbeschluss |
 | SR |  | Systematische Sammlung des Bundesrechts |
-| SRSZ |  | Systematische Gesetzsammlung des Kantons Schwyz |
+| SRSZ |  | Systematische Gesetzsammlung des Kanton Schwyz |
 | VO |  | Verordnung |
 | VV |  | Vollzugsverordnung |
 
@@ -46,7 +45,7 @@ source_format: "pdf"
 | EGzNSG |  | Einführungsgesetz zum Nationalstrassengesetz |
 | EGzOR |  | Einführungsgesetz zum Schweizerischen Obligationenrecht |
 | EGzRLG |  | Einführungsgesetz zum Rohrleitungsgesetz |
-| EGzSchKG |  | Einführungsgesetz zum Bundesgesetz über Schuld betreibung und Konkurs |
+| EGzSchKG |  | Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs |
 | EGzStromVG |  | Einführungsgesetz zum Stromversorgungsgesetz |
 | EGzSVG |  | Einführungsgesetz zum Strassenverkehrsgesetz |
 | EGzUSG |  | Einführungsgesetz zum Umweltschutzgesetz |
@@ -87,6 +86,7 @@ source_format: "pdf"
 | IKTV |  | Verordnung über die Informations- und Kommunikations-Technologie |
 | IPHV |  | Konkordat über Errichtung und Betrieb einer inter-kantonalen Polizeischule Hitzkirch |
 | IRV |  | Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich (Rahmenvereinbarung) |
+| IUV |  | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen (Interkantonale Universitätsvereinbarung) |
 | IVHSM |  | Interkantonale Vereinbarung über die hochspezialisierte Medizin |
 | IVöB |  | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen |
 | IVRV |  | Interkantonale Vereinbarung über die Regulierung des Abflusses des Vierwaldstättersees |
@@ -114,7 +114,7 @@ source_format: "pdf"
 | KTG |  | Kurtaxengesetz |
 | KV |  | Kantonsverfassung |
 | KVAV |  | Verordnung über die amtliche Vermessung |
-| KVPStA |  | Kantonale Verordnung über die pauschale Steueranrechnung |
+| KVStA |  | Kantonale Verordnung über die Anrechnung ausländischer Quellensteuern |
 | KVStV |  | Kantonale Vollzugsverordnung zum Bundesgesetz über die Verrechnungssteuer |
 | KWaG |  | Kantonales Waldgesetz |
 | KWRG |  | Wasserrechtsgesetz |
@@ -136,6 +136,7 @@ source_format: "pdf"
 | PGL |  | Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule |
 | PKG |  | Gesetz über die Pensionskasse des Kantons Schwyz (Pensionskassengesetz) |
 | PolG |  | Polizeigesetz |
+| PolV |  | Polizeiverordnung |
 | PReglN |  | Prüfungsreglement für Notare |
 | PV |  | Personal- und Besoldungsverordnung (Personalverordnung) |
 | PVL |  | Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule |
