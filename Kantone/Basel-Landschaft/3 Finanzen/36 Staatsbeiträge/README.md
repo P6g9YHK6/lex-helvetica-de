@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [360](360%20Staatsbeitragsgesetz%20%28SBG%29.md) | Staatsbeitragsgesetz | SBG | 2020-01-01 | 2020-01-01 ([BL 2019.079](https://bl.clex.ch/api/de/change_documents/file_dictionaries/605/pdf_file)) |
-| [360.11](360.11%20Staatsbeitragsverordnung%20%28SBV%29.md) | Staatsbeitragsverordnung | SBV | 2020-01-01 | 2020-01-01 ([BL 2019.082](https://bl.clex.ch/api/de/change_documents/file_dictionaries/607/pdf_file)) |
+| [360.11](360.11%20Staatsbeitragsverordnung%20%28SBV%29.md) | Staatsbeitragsverordnung | SBV | 2020-01-01 | 2022-02-01 ([BL 2022.016](https://bl.clex.ch/api/de/change_documents/file_dictionaries/878/pdf_file)) |
 | [361.12](361.12%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20das%20Ausbildungszentrum%20f%C3%BCr%20das%20Strafvollzugspersonal.md) | Vereinbarung über Beiträge an das Ausbildungszentrum für das Strafvollzugspersonal |  | 1980-12-18 | 1980-12-18 |
 | [362](362%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung%20%28EG%20KVG%29.md) | Einführungsgesetz zum Bundesgesetz über die Krankenversicherung | EG KVG | 2004-01-01 | 2020-01-01 ([BL 2020.001](https://bl.clex.ch/api/de/change_documents/file_dictionaries/611/pdf_file)) |
 | [362.1](362.1%20Dekret%20%C3%BCber%20die%20Einkommensobergrenzen%20und%20den%20Prozentanteil%20in%20der%20Pr%C3%A4mienverbilligung.md) | Dekret über die Einkommensobergrenzen und den Prozentanteil in der Prämienverbilligung |  | 2003-01-01 | 2014-01-01 ([BL 2014.002](https://bl.clex.ch/api/de/change_documents/file_dictionaries/5/pdf_file)) |
