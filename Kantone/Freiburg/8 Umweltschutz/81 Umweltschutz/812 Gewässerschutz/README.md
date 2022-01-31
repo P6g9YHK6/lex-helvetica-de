@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [812.1](812.1%20Gew%C3%A4ssergesetz%20%28GewG%29.md) | Gewässergesetz | GewG | 2005-01-01 | 2020-03-01 ([FR 2020_015](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5907/pdf_file)) |
-| [812.11](812.11%20Gew%C3%A4sserreglement%20%28GewR%29.md) | Gewässerreglement | GewR | 2003-01-01 | 2022-01-01 ([FR 2021_186](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7135/pdf_file)) |
+| [812.11](812.11%20Gew%C3%A4sserreglement%20%28GewR%29.md) | Gewässerreglement | GewR | 2003-01-01 | 2022-02-01 ([FR 2022_045](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7419/pdf_file)) |
