@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [426.11](426.11%20Reglement%20des%20Interprofessionellen%20Weiterbildungszentrums%20%28IWZR%29.md) | Reglement des Interprofessionellen Weiterbildungszentrums | IWZR | 2004-08-01 | 2010-01-01 ([FR 2010_043](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/277/pdf_file)) |
+| [426.11](426.11%20Reglement%20des%20Interprofessionellen%20Weiterbildungszentrums%20%28IWZR%29.md) | Reglement des Interprofessionellen Weiterbildungszentrums | IWZR | 2004-08-01 | 2022-02-01 ([FR 2022_026](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7307/pdf_file)) |
