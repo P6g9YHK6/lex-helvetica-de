@@ -3,7 +3,7 @@ canton: "LU"
 nr: "546a"
 title: "Reglement über das Weiterbildungsangebot CAS «Palliative Care» der Universität Luzern und des Luzerner Kantonsspitals"
 link: "https://srl.lu.ch/app/de/texts_of_law/546a"
-version_date: "2020-04-01"
+version_date: "2022-02-01"
 type: "Reglement"
 adopted: "2018-12-19"
 in_force_since: "2019-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Reglement über das Weiterbildungsangebot CAS «Palliative Care» der Universität Luzern und des Luzerner Kantonsspitals
 
-vom 19.12.2018 (Stand 01.04.2020)
+vom 19.12.2018 (Stand 01.02.2022)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -97,7 +97,7 @@ beschliesst:
 
 ### § 6 Lehrkörper <a id="art-6"></a>
 
-<sup>1</sup> Der Lehrkörper besteht sowohl aus Dozierenden der Universität Luzern und des LUKS sowie aus beigezogenen Referentinnen und Referenten anderer Universitäten und weiteren Fachpersonen aus dem Bereich Palliative Care und affinen Bereichen. Die Studienleitung ist für die Auswahl des Lehrkörpers verantwortlich, die nach wissenschaftlichen und didaktischen Kriterien erfolgt.
+<sup>1</sup> Der Lehrkörper besteht sowohl aus Dozierenden der Universität Luzern und des LUKS sowie aus beigezogenen Referentinnen und Referenten anderer Universitäten und weiteren Fachpersonen aus dem Bereich Palliative Care und affinen Bereichen. Der Vorstand ist für die Auswahl des Lehrkörpers verantwortlich, die nach wissenschaftlichen und didaktischen Kriterien erfolgt.
 
 <sup>2</sup> Für Dozentinnen und Dozenten der Universität Luzern besteht keine Verpflichtung und kein Anspruch zur Mitwirkung am Zertifikatslehrgang.
 
@@ -113,7 +113,7 @@ beschliesst:
 
 ### § 8 Zulassung <a id="art-8"></a>
 
-<sup>1</sup> Zum Zertifikatslehrgang kann zugelassen werden, wer einen Abschluss an einer anerkannten Hochschule erworben hat und mindestens drei Jahre qualifizierte Berufserfahrung im Bereich Palliative Care oder in einem affinen Bereich nachweisen kann. Die Studienleitung kann darüber hinaus Personen «sur dossier» zulassen, wenn sie über vergleichbare Kompetenzen verfügen und Erfahrungen nachweisen können.
+<sup>1</sup> Zum Zertifikatslehrgang kann zugelassen werden, wer einen Abschluss an einer anerkannten Hochschule erworben hat und mindestens drei Jahre qualifizierte Berufserfahrung im Bereich Palliative Care oder in einem affinen Bereich nachweisen kann. Die Studienleitung kann darüber hinaus Personen «sur dossier» zulassen, wenn sie über vergleichbare Kompetenzen verfügen und Erfahrungen nachweisen können. Personen, die sich «sur dossier» anmelden, sollen einen Motivationsbrief sowie eine Referenz mit den Anmeldungsunterlagen einreichen.
 
 <sup>2</sup> Mit der Zulassung wird entschieden, ob gewisse Vorleistungen von maximal 2 ECTS angerechnet werden. Es können keine ECTS angerechnet werden, die bereits Teil eines abgeschlossenen Studiums sind.
 
@@ -123,7 +123,7 @@ beschliesst:
 
 <sup>5</sup> Einzelne Module oder Teile des ganzen Zertifikatslehrgangs können für weitere interessierte Fachpersonen geöffnet werden. Der Besuch einzelner Module führt nicht zu einem Abschluss.
 
-<sup>6</sup> Pro Kurs werden in der Regel 15 bis 25 Teilnehmende zugelassen. Bei weniger als 15 zugelassenen Teilnehmerinnen und Teilnehmern entscheidet die Studienleitung über die Durchführung des Kurses.
+<sup>6</sup> Pro Kurs werden in der Regel 15 bis 25 Teilnehmende zugelassen. Bei weniger als 15 zugelassenen Teilnehmerinnen und Teilnehmern entscheidet der Vorstand über die Durchführung des Kurses.
 
 ### § 9 Leistungsnachweise und ECTS-Credits <a id="art-9"></a>
 
@@ -155,7 +155,7 @@ beschliesst:
 
 ### § 11 Abschlüsse <a id="art-11"></a>
 
-<sup>1</sup> Die Abschlüsse werden im Namen des Departements für Gesundheitswissenschaften und Medizin der Universität Luzern ausgestellt und von der Rektorin oder vom Rektor der Universität Luzern, von der Departementsleiterin oder vom Departementsleiter und von der Vizepräsidentin oder vom Vizepräsidenten des Vorstands, welche das LUKS vertreten, unterschrieben.
+<sup>1</sup> Die Abschlüsse werden im Namen des Departements für Gesundheitswissenschaften und Medizin der Universität Luzern ausgestellt und von der Vorstandspräsidentin oder vom Vorstandspräsidenten im Namen der Universität Luzern sowie von der Vizepräsidentin oder vom Vizepräsidenten des Vorstands, welche das LUKS vertritt, unterschrieben.
 
 ### § 12 Certificate of Advanced Studies (CAS) <a id="art-12"></a>
 
@@ -196,3 +196,7 @@ G 2018-107
 | 25.03.2020 | 01.04.2020 | § 3 Abs. 1 | geändert | G 2020-026 |
 | 25.03.2020 | 01.04.2020 | § 4 Abs. 4, j. | geändert | G 2020-026 |
 | 25.03.2020 | 01.04.2020 | § 8 Abs. 1 | geändert | G 2020-026 |
+| 17.12.2021 | 01.02.2022 | § 6 Abs. 1 | geändert | G 2022-007 |
+| 17.12.2021 | 01.02.2022 | § 8 Abs. 1 | geändert | G 2022-007 |
+| 17.12.2021 | 01.02.2022 | § 8 Abs. 6 | geändert | G 2022-007 |
+| 17.12.2021 | 01.02.2022 | § 11 Abs. 1 | geändert | G 2022-007 |
