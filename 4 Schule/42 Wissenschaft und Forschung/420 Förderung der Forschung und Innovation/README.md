@@ -2,15 +2,16 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [420.1](420.1%20Bundesgesetz%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Forschung%20und%20der%20Innovation%20%28FIFG%29.md) | Bundesgesetz vom 14. Dezember 2012 über die Förderung der Forschung und der Innovation (FIFG) | FIFG | 2014-01-01 | 2021-04-15 ([AS 2021 186](https://fedlex.data.admin.ch/eli/oc/2021/186)) |
-| [420.11](420.11%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Forschung%20und%20der%20Innovation%20%28Forschungs%E2%80%A6.md) | Verordnung vom 29. November 2013 zum Bundesgesetz über die Förderung der Forschung und der Innovation (Forschungs- und Innovationsförderungsverordnung, V-FIFG) | V-FIFG | 2014-01-01 | 2021-04-15 ([AS 2021 187](https://fedlex.data.admin.ch/eli/oc/2021/187)) |
+| [420.11](420.11%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Forschung%20und%20der%20Innovation%20%28Forschungs%E2%80%A6.md) | Verordnung vom 29. November 2013 zum Bundesgesetz über die Förderung der Forschung und der Innovation (Forschungs- und Innovationsförderungsverordnung, V-FIFG) | V-FIFG | 2014-01-01 | 2022-02-01 ([AS 2021 929](https://fedlex.data.admin.ch/eli/oc/2021/929)) |
 | [420.111](420.111%20Verordnung%20des%20WBF%20zur%20Forschungs-%20und%20Innovationsf%C3%B6rderungsverordnung%20%28V-FIFG-WBF%29.md) | Verordnung des WBF vom 9. Dezember 2013 zur Forschungs- und Innovationsförderungsverordnung (V-FIFG-WBF) | V-FIFG-WBF | 2014-01-01 | 2018-08-01 ([AS 2018 2561](https://fedlex.data.admin.ch/eli/oc/2018/379)) |
+| [420.125](420.125%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20von%20nationalen%20Aktivit%C3%A4ten%20im%20Bereich%20der%20Raumfahrt%20%28NARV%29.md) | Verordnung vom 17. Dezember 2021 über die Förderung von nationalen Aktivitäten im Bereich der Raumfahrt (NARV) | NARV | 2022-02-01 | 2022-02-01 ([AS 2021 929](https://fedlex.data.admin.ch/eli/oc/2021/929)) |
 | [420.126](420.126%20Verordnung%20%C3%BCber%20die%20Massnahmen%20f%C3%BCr%20die%20Beteiligung%20der%20Schweiz%20an%20den%20Programmen%E2%80%A6%20%28FIPBV%29.md) | Verordnung vom 20. Januar 2021 über die Massnahmen für die Beteiligung der Schweiz an den Programmen der Europäischen Union im Bereich Forschung und Innovation (FIPBV) | FIPBV | 2021-03-01 | 2021-03-01 ([AS 2021 72](https://fedlex.data.admin.ch/eli/oc/2021/72)) |
 | [420.130](420.130%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20%C3%9Cbereinkommens%20%C3%BCber%20wissenschaftlich-technische%E2%80%A6%20%282002%C2%962006%29.md) | Bundesbeschluss vom 18. Juni 2004 über die Genehmigung des Übereinkommens über wissenschaftlich-technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und den Europäischen Gemeinschaften im Hinblick auf die Beteiligung der Schweiz an den sechsten EU-Rahmenprogrammen (20022006) |  | 2004-01-01 | 2004-01-01 ([AS 2005 5055](https://fedlex.data.admin.ch/eli/oc/2005/705)) |
 | [420.142](420.142%20Reglement%20des%20Schweizerischen%20Nationalfonds%20%C3%BCber%20die%20Gew%C3%A4hrung%20von%20Beitr%C3%A4gen.md) | Reglement des Schweizerischen Nationalfonds vom 27. März 2015 über die Gewährung von Beiträgen |  | 2016-01-01 | 2016-01-01 ([AS 2023 535](https://fedlex.data.admin.ch/eli/oc/2023/535)) |
