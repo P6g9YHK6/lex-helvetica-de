@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [622.1](622.1%20Kantonales%20Finanzkontrollgesetz%20%28KFKG%29.md) | Kantonales Finanzkontrollgesetz | KFKG | 2004-09-01 | 2021-07-01 ([BE 21-033](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3859/pdf_file)) |
+| [622.1](622.1%20Kantonales%20Finanzkontrollgesetz%20%28KFKG%29.md) | Kantonales Finanzkontrollgesetz | KFKG | 2004-09-01 | 2022-02-01 ([BE 21-109](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4045/pdf_file)) |
