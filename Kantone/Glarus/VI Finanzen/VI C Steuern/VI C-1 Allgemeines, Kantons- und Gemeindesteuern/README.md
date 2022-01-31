@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [VI C/1/1](VI%20C-1-1%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2005-01-01 | 2022-01-01 ([GL SBE 2021 38](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/468/pdf_file)) |
+| [VI C/1/1](VI%20C-1-1%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2005-01-01 | 2022-02-01 ([GL SBE 2021 29](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/459/pdf_file)) |
 | [VI C/1/10](VI%20C-1-10%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20pauschalen%20Steueranrechnung.md) | Verordnung über die Durchführung der pauschalen Steueranrechnung |  | 1976-01-01 | 1976-01-01 |
 | [VI C/1/2](VI%20C-1-2%20Verordnung%20zum%20Steuergesetz%20%28Steuerverordnung%3B%20StV%29.md) | Verordnung zum Steuergesetz | Steuerverordnung; StV | 2001-01-01 | 2021-01-01 ([GL SBE 2020 47](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/426/pdf_file)) |
 | [VI C/1/3](VI%20C-1-3%20Verordnung%20%C3%BCber%20die%20Pauschalierung%20von%20Berufsauslagen%20bei%E2%80%A6%20%28Berufskostenverordnung%2C%20BKV%29.md) | Verordnung über die Pauschalierung von Berufsauslagen bei unselbstständiger Erwerbstätigkeit und Gewinnungskosten bei Nebenerwerbstätigkeit | Berufskostenverordnung, BKV | 2001-01-01 | 2016-09-01 ([GL SBE 2016 24](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/239/pdf_file)) |
