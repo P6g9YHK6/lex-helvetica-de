@@ -4,7 +4,7 @@ nr: "III G/1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 short: "Verwaltungsrechtspflegegesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-G.1"
-version_date: "2018-01-01"
+version_date: "2022-02-01"
 type: "Gesetz"
 adopted: "1986-05-04"
 in_force_since: "2004-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Verwaltungsrechtspflegegesetz)
 
-Vom 04.05.1986 (Stand 01.01.2018)
+Vom 04.05.1986 (Stand 01.02.2022)
 
 Die Landsgemeinde,
 
@@ -312,7 +312,7 @@ beschliesst:
 
 <sup>1</sup> Gesetzliche Fristen können nicht erstreckt werden.
 
-<sup>2</sup> Behördlich angesetzte Fristen können ein erstes Mal erstreckt werden, wenn die Partei vor Ablauf der Frist darum ersucht. Eine weitere Erstreckung ist nur möglich, wenn die Partei unvorhergesehene und von ihr nicht verschuldete Gründe geltend machen kann oder wenn die Gegenpartei zustimmt.
+<sup>2</sup> Behördlich angesetzte Fristen können einmal erstreckt werden, wenn die Partei vor Ablauf der Frist darum ersucht.
 
 ##### Art. 34 Einhaltung der Frist <a id="art-34"></a>
 
@@ -803,7 +803,7 @@ beschliesst:
 
 #### Art. 90 Stillstand der Fristen <a id="art-90"></a>
 
-<sup>1</sup> Im Beschwerdeverfahren vor dem Regierungsrat und vor den Departementen sowie in den Verfahren vor Verwaltungsgericht und den verwaltungsunabhängigen Rekurskommissionen stehen die durch Gesetz bestimmten oder durch die Behörden angesetzten Fristen still:
+<sup>1</sup> Im Beschwerdeverfahren vor dem Regierungsrat und vor den Departementen sowie in den Verfahren vor Verwaltungsgericht und den verwaltungsunabhängigen Rekurskommissionen stehen die durch Gesetz bestimmten Fristen still:
 
 - a. vom siebten Tag vor Ostern bis und mit dem siebten Tag nach Ostern;
 - b. vom 15. Juli bis und mit 15. August;
@@ -1298,6 +1298,10 @@ beschliesst:
 <sup>1</sup> Dieses Gesetz ist nicht anwendbar auf Verfahren, die im Zeitpunkt seines Inkrafttretens hängig sind; in allen diesen Fällen gilt das bisherige Recht einschliesslich der früheren Zuständigkeiten.
 
 <sup>2</sup> Die Bestimmungen über die Zuständigkeit und den Ausstand (Art. 10-14) und über die Revision und Erläuterung (Art. 117-122) sind mit Inkrafttreten auf alle Verfahren anwendbar.
+
+### Art. 140a Übergangsbestimmung zur Änderung vom 5. September 2021 <a id="art-140a"></a>
+
+<sup>1</sup> Für Verfahren, welche beim Inkrafttreten dieser Änderungen rechtshängig sind, findet das bisherige Recht bis zum Abschluss des Verfahrens vor der betroffenen Instanz Anwendung.
 
 ### Art. 141 Änderungen des bisherigen Rechts <a id="art-141"></a>
 
