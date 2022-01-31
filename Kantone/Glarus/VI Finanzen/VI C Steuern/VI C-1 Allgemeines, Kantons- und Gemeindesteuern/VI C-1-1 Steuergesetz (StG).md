@@ -4,7 +4,7 @@ nr: "VI C/1/1"
 title: "Steuergesetz"
 short: "StG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-C.1.1"
-version_date: "2022-01-01"
+version_date: "2022-02-01"
 type: "Gesetz"
 adopted: "2000-05-07"
 in_force_since: "2005-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (StG)
 
-Vom 07.05.2000 (Stand 01.01.2022)
+Vom 07.05.2000 (Stand 01.02.2022)
 
 (Erlassen von der Landsgemeinde am 7. Mai 2000)
 
@@ -1908,7 +1908,7 @@ Vom 07.05.2000 (Stand 01.01.2022)
 
 ##### Art. 165a <a id="art-165a"></a>
 
-<sup>1</sup> Der Steuerpflichtige kann gegen den Einspracheentscheid innert 30 Tagen nach Zustellung bei einer von der Steuerbehörde unabhängigen Steuerrekurskommission schriftlich Beschwerde erheben.
+<sup>1</sup> Der Steuerpflichtige kann gegen den Einspracheentscheid innert 30 Tagen nach Zustellung bei einer von der Steuerbehörde unabhängigen Steuerrekurskommission schriftlich Beschwerde erheben. Die Vorschriften von Artikel 90 des Gesetzes über die Verwaltungsrechtspflege finden dabei keine Anwendung.
 
 <sup>2</sup> Die Beschwerde ist zu begründen. Es können alle Mängel des angefochtenen Entscheides und des vorangegangenen Verfahrens gerügt werden.
 
@@ -1920,7 +1920,7 @@ Vom 07.05.2000 (Stand 01.01.2022)
 
 ##### Art. 166 Beschwerdefrist und Klagebefugnis <a id="art-166"></a>
 
-<sup>1</sup> Gegen den Beschwerdeentscheid der Steuerrekurskommission können der Steuerpflichtige und die Veranlagungsbehörde innert 30 Tagen nach Zustellung Verwaltungsgerichtsbeschwerde im Sinne von Artikel 105 des Gesetzes über die Verwaltungsrechtspflege erheben.
+<sup>1</sup> Gegen den Beschwerdeentscheid der Steuerrekurskommission können der Steuerpflichtige und die Veranlagungsbehörde innert 30 Tagen nach Zustellung Verwaltungsgerichtsbeschwerde im Sinne von Artikel 105 des Gesetzes über die Verwaltungsrechtspflege erheben. Die Vorschriften von Artikel 90 des Gesetzes über die Verwaltungsrechtspflege finden dabei keine Anwendung.
 
 <sup>2</sup> Im Verfahren bei Erhebung der Quellensteuer steht das Beschwerderecht auch dem Schuldner der steuerbaren Leistung zu.
 
@@ -2187,7 +2187,7 @@ Vom 07.05.2000 (Stand 01.01.2022)
 
 ##### Art. 199 Beschwerde <a id="art-199"></a>
 
-<sup>1</sup> Gegen den Entscheid der kantonalen Steuerverwaltung kann der Steuerpflichtige innert 30 Tagen nach Zustellung unmittelbar Beschwerde beim Verwaltungsgericht erheben.
+<sup>1</sup> Gegen den Entscheid der kantonalen Steuerverwaltung kann der Steuerpflichtige innert 30 Tagen nach Zustellung unmittelbar Beschwerde beim Verwaltungsgericht erheben. Die Vorschriften von Artikel 90 des Gesetzes über die Verwaltungsrechtspflege finden dabei keine Anwendung.
 
 <sup>2</sup> …
 
@@ -3009,6 +3009,9 @@ SBE VII/6 197
 | 05.05.2019 | 01.01.2020 | Art. 201 Abs. 1, 2. | geändert | SBE 2019 22 |
 | 05.05.2019 | 01.01.2020 | Art. 207 Abs. 1 | geändert | SBE 2019 22 |
 | 05.05.2019 | 01.01.2020 | Art. 260b | eingefügt | SBE 2019 22 |
+| 05.09.2021 | 01.02.2022 | Art. 165a Abs. 1 | geändert | SBE 2021 29 |
+| 05.09.2021 | 01.02.2022 | Art. 166 Abs. 1 | geändert | SBE 2021 29 |
+| 05.09.2021 | 01.02.2022 | Art. 199 Abs. 1 | geändert | SBE 2021 29 |
 | 05.09.2021 | 01.01.2022 | Art. 86 | Sachüberschrift geänd. | SBE 2021 38 |
 | 05.09.2021 | 01.01.2022 | Art. 86 Abs. 1 | geändert | SBE 2021 38 |
 | 05.09.2021 | 01.01.2022 | Art. 86 Abs. 2 | geändert | SBE 2021 38 |
