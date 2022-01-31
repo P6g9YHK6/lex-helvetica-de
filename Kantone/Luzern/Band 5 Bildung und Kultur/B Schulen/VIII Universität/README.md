@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 79](https://img.shields.io/badge/Erlasse-79-A3261F)
+![Erlasse: 80](https://img.shields.io/badge/Erlasse-80-A3261F)
 
 ## Erlasse
 
@@ -87,3 +87,4 @@
 | [546d](546d%20Verordnung%20%C3%BCber%20die%20Zuteilung%20der%20Studienpl%C3%A4tze%20im%20Masterstudiengang%20Joint%20Medical%20Master%E2%80%A6.md) | Verordnung über die Zuteilung der Studienplätze im Masterstudiengang Joint Medical Master der Universitäten Luzern und Zürich |  | 2020-02-01 | 2020-02-01 ([LU 2020-006](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2426/pdf_file)) |
 | [546e](546e%20Studien-%20und%20Pr%C3%BCfungsordnung%20f%C3%BCr%20den%20Bachelor%20in%20Gesundheitswissenschaften%20des%20Departements%E2%80%A6.md) | Studien- und Prüfungsordnung für den Bachelor in Gesundheitswissenschaften des Departements Gesundheitswissenschaften und Medizin der Universität Luzern |  | 2021-08-01 | 2021-08-01 |
 | [546f](546f%20Promotionsordnung%20des%20Departements%20Gesundheitswissenschaften%20und%20Medizin%20der%20Universit%C3%A4t%20Luzern.md) | Promotionsordnung des Departements Gesundheitswissenschaften und Medizin der Universität Luzern |  | 2020-08-01 | 2020-08-01 ([LU 2020-066](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2486/pdf_file)) |
+| [546g](546g%20Promotionsordnung%20des%20Departements%20Gesundheitswissenschaften%20und%20Medizin%20der%20Universit%C3%A4t%E2%80%A6%20%28Dr.%20med.%29.md) | Promotionsordnung des Departements Gesundheitswissenschaften und Medizin der Universität Luzern für das Doktorat der Medizin (Dr. med.) |  | 2022-02-01 | 2022-02-01 ([LU 2022-008](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2625/pdf_file)) |
