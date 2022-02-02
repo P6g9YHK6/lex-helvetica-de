@@ -4,7 +4,7 @@ nr: "835a"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 short: "VCov19"
 link: "https://www.lexfind.ch/fe/de/tol/33004"
-version_date: "2021-12-06"
+version_date: "2022-02-03"
 type: "Verordnung"
 in_force_since: "2020-10-17"
 source_format: "pdf"
@@ -12,17 +12,17 @@ source_format: "pdf"
 
 # Nr. 835a Verordnung über Massnahmen zur Bekämpfung der Covid-19- Epidemie (VCov19)
 
-## vom 3. Dezember 2021 (Stand 6. Dezember 2021)
+## vom 3. Dezember 2021 (Stand 3. Februar 2022)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012[^vom_3_dezember_2021_stand_6_dezember_202-1], Artikel 2 und 23 Absatz 1 der Covid-19-Verordnung besondere Lage vom 23. Juni 2021[^vom_3_dezember_2021_stand_6_dezember_202-2] und § 54 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^vom_3_dezember_2021_stand_6_dezember_202-3], auf Antrag des Gesundheits- und Sozialdepartementes,
+gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012[^vom_3_dezember_2021_stand_3_februar_2022-1], Artikel 2 und 23 Absatz 1 der Covid-19-Verordnung besondere Lage vom 23. Juni 2021[^vom_3_dezember_2021_stand_3_februar_2022-2] und § 54 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^vom_3_dezember_2021_stand_3_februar_2022-3], auf Antrag des Gesundheits- und Sozialdepartementes,
 
 beschliesst:
 
-[^vom_3_dezember_2021_stand_6_dezember_202-1]: SR 818.101
-[^vom_3_dezember_2021_stand_6_dezember_202-2]: SR 818.101.26
-[^vom_3_dezember_2021_stand_6_dezember_202-3]: SRL Nr. 800 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 2021-087 
+[^vom_3_dezember_2021_stand_3_februar_2022-1]: SR 818.101
+[^vom_3_dezember_2021_stand_3_februar_2022-2]: SR 818.101.26
+[^vom_3_dezember_2021_stand_3_februar_2022-3]: SRL Nr. 800 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 2021-087 
 
 ## 1 Gegenstand und Zweck
 
@@ -100,6 +100,7 @@ beschliesst:
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 03.12.2021 | 06.12.2021 | Erstfassung | G 2021-087 |
+| § 4 Abs. 1 | 02.02.2022 | 03.02.2022 | geändert | G 2022-009 |
 
 6
 
@@ -108,3 +109,4 @@ beschliesst:
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 03.12.2021 | 06.12.2021 | Erlass | Erstfassung | G 2021-087 |
+| 02.02.2022 | 03.02.2022 | § 4 Abs. 1 | geändert | G 2022-009 |
