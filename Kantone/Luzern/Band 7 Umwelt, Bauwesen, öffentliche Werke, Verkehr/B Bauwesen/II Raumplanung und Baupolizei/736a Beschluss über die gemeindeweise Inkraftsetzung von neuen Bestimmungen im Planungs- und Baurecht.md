@@ -3,7 +3,7 @@ canton: "LU"
 nr: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 link: "https://srl.lu.ch/app/de/texts_of_law/736a"
-version_date: "2021-12-14"
+version_date: "2022-02-08"
 type: "Anderes"
 adopted: "2017-07-04"
 in_force_since: "2017-07-04"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht
 
-vom 04.07.2017 (Stand 14.12.2021)
+vom 04.07.2017 (Stand 08.02.2022)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -44,6 +44,7 @@ beschliesst:
 | Nebikon | 24. August 2020 | 10. September 2021 |
 | Buchrain | 13. Juni 2021 | 14. Dezember 2021 |
 | Römerswil | 13. Juni 2021 | 14. Dezember 2021 |
+| Ettiswil | 12. Oktober 2021 | 8. Februar 2022 |
 
 [^ziff_1-1]: SRL Nr. [735](https://srl.lu.ch/data/735/de)
 [^ziff_1-2]: SRL Nr. [736](https://srl.lu.ch/data/736/de)
@@ -71,3 +72,4 @@ K 2017 1947 | G 2017-084
 | 10.09.2021 | 10.09.2021 | Ziff. 1 Abs. 1, Tabelle, "Nebikon" | eingefügt | G 2021-060 |
 | 14.12.2021 | 14.12.2021 | Ziff. 1 Abs. 1, Tabelle, "Buchrain" | eingefügt | G 2021-091 |
 | 14.12.2021 | 14.12.2021 | Ziff. 1 Abs. 1, Tabelle, "Römerswil" | eingefügt | G 2021-091 |
+| 08.02.2022 | 08.02.2022 | Ziff. 1 Abs. 1, Tabelle, "Ettiswil" | eingefügt | G 2022-010 |
