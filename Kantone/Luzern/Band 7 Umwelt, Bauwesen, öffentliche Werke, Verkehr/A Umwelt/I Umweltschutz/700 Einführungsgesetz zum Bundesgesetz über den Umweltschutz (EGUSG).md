@@ -4,7 +4,7 @@ nr: "700"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 short: "EGUSG"
 link: "https://srl.lu.ch/app/de/texts_of_law/700"
-version_date: "2018-02-01"
+version_date: "2022-03-01"
 type: "Gesetz"
 adopted: "1998-03-30"
 in_force_since: "2002-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EGUSG)
 
-vom 30.03.1998 (Stand 01.02.2018)
+vom 30.03.1998 (Stand 01.03.2022)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -306,7 +306,7 @@ beschliesst:
 
 <sup>1</sup> Können die Verursacherinnen und Verursacher nicht ermittelt werden oder sind sie zahlungsunfähig, tragen die Gemeinden deren Anteil an den anrechenbaren Sanierungskosten (Ausfallkosten).
 
-<sup>2</sup> Für die Finanzierung der Ausfallkosten sowie der Kosten, welche die Gemeinden als Verursacherinnen zu tragen haben, erheben die Gemeinden eine Sonderabgabe pro steuerpflichtige Person (natürliche und juristische Personen). Die Höhe der Sonderabgabe richtet sich nach den Ausfallkosten im ganzen Kanton. Die Erhebung der Sonderabgabe wird auf fünf Jahre befristet.
+<sup>2</sup> Für die Finanzierung der Ausfallkosten sowie der Kosten, welche die Gemeinden als Verursacherinnen zu tragen haben, erheben die Gemeinden eine Sonderabgabe pro steuerpflichtige Person (natürliche und juristische Personen). Die Höhe der Sonderabgabe richtet sich nach den Ausfallkosten im ganzen Kanton. Die Erhebung der Sonderabgabe wird bis Ende Dezember 2026 befristet.
 
 <sup>3</sup> Der Regierungsrat regelt das Nähere in der Verordnung.
 
@@ -505,3 +505,4 @@ K 1998 894 | G 1998 521
 | 30.10.2017 | 01.02.2018 | § 38 Abs. 1 | geändert | G 2018-005 |
 | 30.10.2017 | 01.02.2018 | § 39 Abs. 1 | geändert | G 2018-005 |
 | 30.10.2017 | 01.02.2018 | § 39 Abs. 3 | geändert | G 2018-005 |
+| 06.12.2021 | 01.03.2022 | § 32a Abs. 2 | geändert | G 2022-011 |
