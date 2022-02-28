@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 254](https://img.shields.io/badge/Erlasse-254-A3261F)
+![Erlasse: 255](https://img.shields.io/badge/Erlasse-255-A3261F)
 
 ## Erlasse
 
@@ -258,6 +258,7 @@
 | [412.106.12](412.106.12%20Verordnung%20des%20EHB-Rates%20%C3%BCber%20die%20Bildungsangebote%20und%20Abschl%C3%BCsse%20an%20der%20EHB%E2%80%A6%20%28EHB-Studienverordnung%29.md) | Verordnung des EHB-Rates vom 22. Juni 2010 über die Bildungsangebote und Abschlüsse an der EHB und über die Zulassung zu den Bildungsangeboten (EHB-Studienverordnung) |  | 2010-08-01 | 2022-03-01 ([AS 2022 82](https://fedlex.data.admin.ch/eli/oc/2022/82)) |
 | [412.106.141](412.106.141%20Verordnung%20des%20EHB-Rats%20%C3%BCber%20das%20Personal%20der%20Eidgen%C3%B6ssischen%20Hochschule%E2%80%A6%20%28EHB-Personalverordnung%29.md) | Verordnung des EHB-Rats vom 29. April 2021 über das Personal der Eidgenössischen Hochschule für Berufsbildung (EHB-Personalverordnung) |  | 2022-01-01 | 2022-01-01 ([AS 2021 561](https://fedlex.data.admin.ch/eli/oc/2021/561)) |
 | [412.106.16](412.106.16%20Verordnung%20des%20EHB-Rates%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Eidgen%C3%B6ssischen%20Hochschule%E2%80%A6%20%28EHB-Geb%C3%BChrenverordnung%29.md) | Verordnung des EHB-Rates vom 17. Februar 2011 über die Gebühren der Eidgenössischen Hochschule für Berufsbildung (EHB-Gebührenverordnung) |  | 2011-08-01 | 2021-08-01 ([AS 2021 406](https://fedlex.data.admin.ch/eli/oc/2021/406)) |
+| [412.106.81](412.106.81%20Verordnung%20des%20EHB-Rates%20%C3%BCber%20das%20Disziplinarwesen%20an%20der%20EHB%20%28EHB-Disziplinarverordnung%29.md) | Verordnung des EHB-Rates vom 18. November 2021 über das Disziplinarwesen an der EHB (EHB-Disziplinarverordnung) |  | 2022-03-01 | 2022-03-01 ([AS 2022 83](https://fedlex.data.admin.ch/eli/oc/2022/83)) |
 | [412.108.1](412.108.1%20Verordnung%20%C3%BCber%20die%20Informationssysteme%20im%20Berufsbildungs-%20und%20im%20Hochschulbereich%20%28IBH-V%29.md) | Verordnung vom 15. September 2017 über die Informationssysteme im Berufsbildungs- und im Hochschulbereich (IBH-V) | IBH-V | 2018-01-01 | 2021-04-01 ([AS 2021 132](https://fedlex.data.admin.ch/eli/oc/2021/132)) |
 | [412.109.3](412.109.3%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Aufgabenbereich%E2%80%A6%20%28Geb%C3%BChrenverordnung%20SBFI%2C%20GebV-SBFI%29.md) | Verordnung vom 16. Juni 2006 über die Gebühren im Aufgabenbereich des Staatssekretariates für Bildung, Forschung und Innovation (Gebührenverordnung SBFI, GebV-SBFI) | GebV-SBFI | 2006-08-01 | 2017-01-01 ([AS 2016 4569](https://fedlex.data.admin.ch/eli/oc/2016/741)) |
 | [412.11](412.11%20Bundesgesetz%20%C3%BCber%20die%20Unterst%C3%BCtzung%20von%20Dachverb%C3%A4nden%20der%20Weiterbildung%20%282012-195%29.md) | Bundesgesetz vom 16. März 2012 über die Unterstützung von Dachverbänden der Weiterbildung |  | 2012-03-17 | 2012-03-17 ([AS 2012 1469](https://fedlex.data.admin.ch/eli/oc/2012/195)) |
