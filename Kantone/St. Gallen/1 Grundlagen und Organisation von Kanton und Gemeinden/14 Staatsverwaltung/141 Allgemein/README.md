@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [141.1](141.1%20Gesetz%20%C3%BCber%20die%20Unvereinbarkeit%20des%20Amtes%20eines%20Regierungsrates%20mit%20der%20Mitgliedschaft%E2%80%A6.md) | Gesetz über die Unvereinbarkeit des Amtes eines Regierungsrates mit der Mitgliedschaft in der Bundesversammlung |  | 1940-12-23 | 1940-12-23 |
-| [141.2](141.2%20Gesch%C3%A4ftsordnung%20der%20Regierung%20%28GeschO%29.md) | Geschäftsordnung der Regierung | GeschO | 1997-07-01 | 2021-02-01 |
+| [141.2](141.2%20Gesch%C3%A4ftsordnung%20der%20Regierung%20%28GeschO%29.md) | Geschäftsordnung der Regierung | GeschO | 1997-07-01 | 2022-03-01 ([SG 2022-011](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2180/pdf_file)) |
 | [141.3](141.3%20Gesch%C3%A4ftsreglement%20der%20Regierung%20und%20der%20Staatskanzlei%20%28GeschR%29.md) | Geschäftsreglement der Regierung und der Staatskanzlei | GeschR | 2005-06-01 | 2021-10-01 |
 | [141.31](141.31%20Regierungsratsbeschluss%20%C3%BCber%20die%20%C3%9Cbertragung%20von%20Befugnissen%20des%20Regierungsrates%20auf%E2%80%A6.md) | Regierungsratsbeschluss über die Übertragung von Befugnissen des Regierungsrates auf die Departemente |  | 2000-05-02 | 2021-10-01 ([SG 2021-066](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2129/pdf_file)) |
 | [141.41](141.41%20Erm%C3%A4chtigungsverordnung%20%28ErmV%29.md) | Ermächtigungsverordnung | ErmV | 2006-02-14 | 2022-01-20 ([SG 2022-005](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2167/pdf_file)) |
