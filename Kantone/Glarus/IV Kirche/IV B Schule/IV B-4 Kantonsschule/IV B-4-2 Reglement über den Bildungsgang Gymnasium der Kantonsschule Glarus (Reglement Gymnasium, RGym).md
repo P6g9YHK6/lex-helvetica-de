@@ -4,7 +4,7 @@ nr: "IV B/4/2"
 title: "Reglement über den Bildungsgang Gymnasium der Kantonsschule Glarus"
 short: "Reglement Gymnasium, RGym"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.4.2"
-version_date: "2020-08-01"
+version_date: "2022-03-01"
 type: "Reglement"
 adopted: "2020-06-12"
 in_force_since: "2006-04-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Reglement Gymnasium, RGym)
 
-Vom 12.06.2020 (Stand 01.08.2020)
+Vom 12.06.2020 (Stand 01.03.2022)
 
 Der Kantonsschulrat,
 
@@ -181,7 +181,7 @@ erlässt:
 
 <sup>2</sup> Aufgrund der Gesamtbeurteilung oder bei Vorliegen besonderer Umstände kann die Schulleitung von den Vorschriften in Artikel 12 abweichen.
 
-## 5. Wahlangebot
+## 5. Unterricht
 
 ### Art. 16 Grundlagenfach <a id="art-16"></a>
 
@@ -196,6 +196,12 @@ erlässt:
 ### Art. 18 Ergänzungs- und Integrationsfach <a id="art-18"></a>
 
 <sup>1</sup> Ergänzungs- und Integrationsfach können nur infolge eines Klassenwechsels neu gewählt werden, sofern in der neuen Klasse das entsprechende Fach nicht angeboten wird.
+
+### Art. 18a Aufenthalt im französischen Sprachraum <a id="art-18a"></a>
+
+<sup>1</sup> Während der dritten oder vierten Klasse absolvieren die Lernenden einen zweiwöchigen Aufenthalt im französischen Sprachraum; in der Regel in der Schweiz.
+
+<sup>2</sup> Wird eine französischsprachige Mittelschule besucht, kann der Aufenthalt während des Semesters absolviert werden. Andernfalls findet er in den Ferien statt. Die Organisation liegt bei den Erziehungsberechtigten.
 
 ## 6. Matura
 
@@ -224,3 +230,5 @@ SBE 2020 26
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 12.06.2020 | 01.08.2020 | Erlass | Erstfassung | SBE 2020 26 |
+| 15.02.2022 | 01.03.2022 | Titel 5. | geändert | SBE 2022 08 |
+| 15.02.2022 | 01.03.2022 | Art. 18a | eingefügt | SBE 2022 08 |
