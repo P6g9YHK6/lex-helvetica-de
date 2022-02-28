@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -27,6 +27,7 @@
 | [152.053.3](152.053.3%20Direktionsverordnung%20%C3%BCber%20die%20Berechtigungen%20der%20Sicherheitsdirektion%20f%C3%BCr%20die%20zentralen%E2%80%A6%20%28PDS%20DV%20SID%29.md) | Direktionsverordnung über die Berechtigungen der Sicherheitsdirektion für die zentralen Personendatensammlungen | PDS DV SID | 2022-03-01 | 2022-03-01 ([BE 22-006](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4091/pdf_file)) |
 | [152.053.4](152.053.4%20Direktionsverordnung%20%C3%BCber%20die%20Berechtigungen%20der%20Gesundheits-%2C%20Sozial%E2%80%A6%20%28PDS%20DV%20GSI%29.md) | Direktionsverordnung über die Berechtigungen der Gesundheits-, Sozial- und Integrationsdirektion für die zentralen Personendatensammlungen | PDS DV GSI | 2022-03-01 | 2022-03-01 ([BE 22-007](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4089/pdf_file)) |
 | [152.053.5](152.053.5%20Direktionsverordnung%20%C3%BCber%20die%20Berechtigungen%20der%20Bildungs-%20und%20Kulturdirektion%E2%80%A6%20%28PDS%20DV%20BKD%29.md) | Direktionsverordnung über die Berechtigungen der Bildungs- und Kulturdirektion für die zentralen Personendatensammlungen | PDS DV BKD | 2022-03-01 | 2022-03-01 ([BE 22-020](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4121/pdf_file)) |
+| [152.053.6](152.053.6%20Reglement%20%C3%BCber%20die%20Berechtigungen%20der%20Gerichtsbeh%C3%B6rden%20und%20der%20Staatsanwaltschaft%E2%80%A6%20%28PDS%20R%20JUS%29.md) | Reglement über die Berechtigungen der Gerichtsbehörden und der Staatsanwaltschaft für die zentralen Personendatensammlungen | PDS R JUS | 2022-03-01 | 2022-03-01 ([BE 22-023](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4105/pdf_file)) |
 | [152.061](152.061%20Verordnung%20%C3%BCber%20den%20Repr%C3%A4sentationskredit%20des%20Regierungsrates.md) | Verordnung über den Repräsentationskredit des Regierungsrates |  | 1998-01-01 | 2021-01-01 ([BE 20-133](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3777/pdf_file)) |
 | [152.072](152.072%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Gleichstellung%20von%20Frau%20und%20Mann%20%28EG%20GlG%29.md) | Einführungsgesetz zum Bundesgesetz über die Gleichstellung von Frau und Mann | EG GlG | 2005-07-01 | 2013-06-01 |
 | [152.081](152.081%20Versuchsverordnung%20zur%20Datenbewirtschaftung%20im%20ERP-Projekt%20Etappe%201%20%28ERP%20Daten%20VV%29.md) | Versuchsverordnung zur Datenbewirtschaftung im ERP-Projekt Etappe 1 | ERP Daten VV | 2020-08-01 | 2021-08-01 |
