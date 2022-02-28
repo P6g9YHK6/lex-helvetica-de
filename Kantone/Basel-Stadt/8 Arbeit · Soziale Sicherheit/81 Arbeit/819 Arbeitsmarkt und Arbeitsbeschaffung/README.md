@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [819.179](819.179%20Verordnung%20betreffend%20H%C3%A4rtefallprogramm%20f%C3%BCr%20Unternehmen%20im%20Zusammenhang%20mit%20der%20Covid-19-Pandemie%E2%80%A6.md) | Verordnung betreffend Härtefallprogramm für Unternehmen im Zusammenhang mit der Covid-19-Pandemie im Jahr 2022 | Covid-19-Verordnung Härtefallprogramm 2022 | 2022-03-01 | 2022-03-01 ([BS RS-BS45-0000000599](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1284/pdf_file)) |
 | [819.400](819.400%20Gesetz%20betreffend%20die%20Gew%C3%A4hrung%20von%20Steuerverg%C3%BCtungen%20auf%E2%80%A6%20%28Arbeitsbeschaffungsreservengesetz%29.md) | Gesetz betreffend die Gewährung von Steuervergütungen auf Arbeitsbeschaffungsreserven | Arbeitsbeschaffungsreservengesetz | 2001-01-01 | 2009-01-01 |
 | [819.410](819.410%20Gesetz%20%C3%BCber%20die%20steuerbeg%C3%BCnstigten%20Arbeitsbeschaffungsreserven.md) | Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven |  | 1989-01-01 | 2009-12-29 |
 | [819.510](819.510%20Verordnung%20%C3%BCber%20die%20Arbeitsvermittlung%20und%20den%20Personalverleih.md) | Verordnung über die Arbeitsvermittlung und den Personalverleih |  | 2000-07-01 | 2012-07-09 |
