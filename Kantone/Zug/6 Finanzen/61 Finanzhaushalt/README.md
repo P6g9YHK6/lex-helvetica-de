@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [612.142](612.142%20Richtlinien%20zur%20Beurteilung%20von%20Gesuchen%20im%20Kultur-%2C%20Sozial-%20und%20Bildungsbereich%20sowie%E2%80%A6%20%28BGS%20612.14%29.md) | Richtlinien zur Beurteilung von Gesuchen im Kultur-, Sozial- und Bildungsbereich sowie in weiteren Bereichen gemäss der Verordnung zur Äufnung des Lotteriefonds und des Sportfonds in Folge des Coronavirus (COVID-19-Lotterie- und Sportfondsverordnung) vom 7. April 2020 (BGS 612.14) |  | 2020-07-25 | 2021-01-30 ([ZG 2021/006](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2830/pdf_file)) |
 | [612.17](612.17%20Verordnung%20zur%20Umsetzung%20der%20Covid-19-Kulturverordnung.md) | Verordnung zur Umsetzung der Covid-19-Kulturverordnung |  | 2020-09-26 | 2020-12-19 ([ZG 2021/011](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2835/pdf_file)) |
 | [612.18](612.18%20Verordnung%20%C3%BCber%20H%C3%A4rtefallmassnahmen%20f%C3%BCr%20Unternehmen%20in%20Zusammenhang%E2%80%A6%20%28COVID-19-H%C3%A4rtefallverordnung%29.md) | Verordnung über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der COVID-19-Epidemie | COVID-19-Härtefallverordnung | 2020-12-01 | 2021-04-01 ([ZG 2021/018](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2842/pdf_file)) |
+| [612.19](612.19%20Verordnung%20%C3%BCber%20H%C3%A4rtefallmassnahmen%20f%C3%BCr%20Unternehmen%20im%20Zusammenhang%E2%80%A6%20%28COVID-19-H%C3%A4rtefallverordnung%202022%29.md) | Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der COVID-19-Epidemie im Jahr 2022 | COVID-19-Härtefallverordnung 2022 | 2022-03-02 | 2022-03-02 ([ZG 2022/013](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2914/pdf_file)) |
 | [613.11](613.11%20Kantonsratsbeschluss%20betreffend%20Nachtragskredit%20Nr.%201%20zum%20Budget%202020%20im%20Zusammenhang%20mit%20COVID-19%E2%80%A6.md) | Kantonsratsbeschluss betreffend Nachtragskredit Nr. 1 zum Budget 2020 im Zusammenhang mit COVID-19 (Stützungsfonds; Kredit für die kantonale Verwaltung und die Gerichte) |  | 2020-07-04 | 2020-07-04 ([ZG 2020/031](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2757/pdf_file)) |
 | [613.12](613.12%20Kantonsratsbeschluss%20betreffend%20Genehmigung%20vorgezogener%20Budgetkredite%202021%E2%80%932023%E2%80%A6%20%28COVID-19%29.md) | Kantonsratsbeschluss betreffend Genehmigung vorgezogener Budgetkredite 2021–2023 für die individuelle Prämienverbilligung in der Krankenpflegeversicherung (COVID-19) |  | 2020-11-07 | 2020-11-07 ([ZG 2020/062](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2787/pdf_file)) |
 | [613.13](613.13%20Kantonsratsbeschluss%20betreffend%20Kreditausfallgarantie%20zugunsten%E2%80%A6%20%28COVID-19-Kreditausfallgarantie%29.md) | Kantonsratsbeschluss betreffend Kreditausfallgarantie zugunsten der Zuger Kantonalbank und weiterer Banken im Kanton Zug infolge des Coronavirus (COVID-19-Kreditausfallgarantie) | COVID-19-Kreditausfallgarantie | 2020-11-07 | 2020-11-07 ([ZG 2020/063](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2788/pdf_file)) |
