@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -28,7 +28,6 @@
 | [946.231.169.4](946.231.169.4%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Somalia.md) | Verordnung vom 13. Mai 2009 über Massnahmen gegenüber Somalia |  | 2009-05-25 | 2022-01-01 ([AS 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [946.231.169.9](946.231.169.9%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20Republik%20S%C3%BCdsudan.md) | Verordnung vom 12. August 2015 über Massnahmen gegenüber der Republik Südsudan |  | 2015-08-12 | 2022-01-01 ([AS 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [946.231.172.7](946.231.172.7%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Syrien.md) | Verordnung vom 8. Juni 2012 über Massnahmen gegenüber Syrien |  | 2012-06-09 | 2022-01-14 ([AS 2022 7](https://fedlex.data.admin.ch/eli/oc/2022/7)) |
-| [946.231.176.72](946.231.176.72%20Verordnung%20%C3%BCber%20Massnahmen%20im%20Zusammenhang%20mit%20der%20Situation%20in%20der%20Ukraine%20%282014-486%29.md) | Verordnung vom 27. August 2014 über Massnahmen im Zusammenhang mit der Situation in der Ukraine |  | 2014-08-27 | 2022-02-28 ([AS 2022 143](https://fedlex.data.admin.ch/eli/oc/2022/143)) |
 | [946.231.176.72](946.231.176.72%20Verordnung%20%C3%BCber%20Massnahmen%20im%20Zusammenhang%20mit%20der%20Situation%20in%20der%20Ukraine.md) | Verordnung vom 4. März 2022 über Massnahmen im Zusammenhang mit der Situation in der Ukraine |  | 2022-03-04 | 2022-03-04 ([AS 2022 151](https://fedlex.data.admin.ch/eli/oc/2022/151)) |
 | [946.231.178.5](946.231.178.5%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Venezuela.md) | Verordnung vom 28. März 2018 über Massnahmen gegenüber Venezuela |  | 2018-03-28 | 2022-01-01 ([AS 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [946.231.179.8](946.231.179.8%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Jemen.md) | Verordnung vom 5. Dezember 2014 über Massnahmen gegenüber Jemen |  | 2014-12-05 | 2022-01-01 ([AS 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
