@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 245](https://img.shields.io/badge/Erlasse-245-A3261F)
+![Erlasse: 246](https://img.shields.io/badge/Erlasse-246-A3261F)
 
 ## Bereiche
 
@@ -142,6 +142,7 @@
 | [0.142.114.232](0.142.114.232%20Abkommen%20mit%20der%20Regierung%20von%20Indien%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%E2%80%A6%20%282016%29.md) | Abkommen vom 6. Oktober 2016 zwischen dem Schweizerischen Bundesrat und der Regierung von Indien über die gegenseitige Aufhebung der Visumpflicht für Inhaberinnen und Inhaber eines Diplomatenpasses |  | 2016-12-07 | 2016-12-07 ([AS 2016 4185](https://fedlex.data.admin.ch/eli/oc/2016/700)) |
 | [0.142.114.239](0.142.114.239%20Technische%20Vereinbarung%20zwischen%20dem%20Eidgen%C3%B6ssischen%20Justiz-%20und%20Polizeidepartement%20der%20Schweiz%E2%80%A6%20%282016%29.md) | Technische Vereinbarung vom 6. Oktober 2016 zwischen dem Eidgenössischen Justiz- und Polizeidepartement der Schweiz und dem Aussenministerium von Indien über die Identifikation und Rückkehr von Staatsangehörigen von Indien und der Schweiz (mit Anhängen) |  | 2016-10-06 | 2016-10-06 ([AS 2016 4093](https://fedlex.data.admin.ch/eli/oc/2016/678)) |
 | [0.142.114.272](0.142.114.272%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Indonesien%20%C3%BCber%20die%20gegenseitige%20Aufhebung%E2%80%A6%20%282010%29.md) | Abkommen vom 7. Juli 2010 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Indonesien über die gegenseitige Aufhebung der Visumpflicht für Inhaberinnen und Inhaber eines Diplomaten- oder Dienstpasses |  | 2011-04-22 | 2011-04-22 ([AS 2011 1329](https://fedlex.data.admin.ch/eli/oc/2011/204)) |
+| [0.142.114.277](0.142.114.277%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Indonesien%20%C3%BCber%20den%20Austausch%20von%20jungen%20Berufsleuten%20%282021%29.md) | Abkommen vom 30. November 2021 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Indonesien über den Austausch von jungen Berufsleuten |  | 2022-03-05 | 2022-03-05 ([AS 2022 94](https://fedlex.data.admin.ch/eli/oc/2022/94)) |
 | [0.142.114.361](0.142.114.361%20Freundschaftsvertrag%20mit%20dem%20Kaiserreich%20Persien%20%28mit%20Schlussprotokoll%29.md) | Freundschaftsvertrag vom 25. April 1934 zwischen der Schweizerischen Eidgenossenschaft und dem Kaiserreich Persien (mit Schlussprotokoll) |  | 1935-06-01 | 1935-06-01 ([AS 51 410](https://fedlex.data.admin.ch/eli/oc/51/410_422_506)) |
 | [0.142.114.362](0.142.114.362%20Niederlassungsabkommen%20mit%20dem%20Kaiserreich%20Persien%20%28mit%20Beilage%29.md) | Niederlassungsabkommen vom 25. April 1934 zwischen der Schweizerischen Eidgenossenschaft und dem Kaiserreich Persien (mit Beilage) |  | 1935-07-02 | 1935-07-02 ([AS 51 415](https://fedlex.data.admin.ch/eli/oc/51/415_427_511)) |
 | [0.142.114.417](0.142.114.417%20Vereinbarung%20mit%20Irland%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281949%29.md) | Vereinbarung vom 14. März 1949 zwischen der Schweiz und Irland über den Austausch von Stagiaires |  | 1949-03-14 | 1949-03-14 ([AS 1985 1242](https://fedlex.data.admin.ch/eli/oc/1985/1242_1242_1242)) |
