@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Bereiche
 
@@ -17,3 +17,4 @@
 | [531.211.31](531.211.31%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Pflichtlagerfreigabe%20von%20Antiinfektiva.md) | Verordnung des WBF vom 7. Oktober 2019 über die Pflichtlagerfreigabe von Antiinfektiva |  | 2019-11-01 | 2020-11-15 ([AS 2020 4543](https://fedlex.data.admin.ch/eli/oc/2020/800)) |
 | [531.211.32](531.211.32%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Pflichtlagerfreigabe%20von%20D%C3%BCnger.md) | Verordnung des WBF vom 20. Dezember 2021 über die Pflichtlagerfreigabe von Dünger |  | 2022-01-15 | 2022-01-15 ([AS 2021 920](https://fedlex.data.admin.ch/eli/oc/2021/920)) |
 | [531.211.36](531.211.36%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Pflichtlagerfreigabe%20von%20Tollwut-Impfstoffen.md) | Verordnung des WBF vom 3. September 2019 über die Pflichtlagerfreigabe von Tollwut-Impfstoffen |  | 2019-09-25 | 2019-09-25 ([AS 2019 2913](https://fedlex.data.admin.ch/eli/oc/2019/529)) |
+| [531.211.37](531.211.37%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Pflichtlagerfreigabe%20von%20Opioiden.md) | Verordnung des WBF vom 14. Februar 2022 über die Pflichtlagerfreigabe von Opioiden |  | 2022-03-15 | 2022-03-15 ([AS 2022 146](https://fedlex.data.admin.ch/eli/oc/2022/146)) |
