@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
+![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
 
 ## Erlasse
 
@@ -42,5 +42,6 @@
 | [916.443.113](916.443.113%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Chronisch%20auszehrenden%E2%80%A6.md) | Verordnung des BLV vom 4. November 2016 über Massnahmen zur Verhinderung der Einschleppung der Chronisch auszehrenden Krankheit (Chronic wasting disease) aus Norwegen, Schweden und Finnland |  | 2016-11-05 | 2017-12-02 ([AS 2017 6519](https://fedlex.data.admin.ch/eli/oc/2017/717)) |
 | [916.443.114](916.443.114%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Afrikanischen%20Schweinepest%E2%80%A6.md) | Verordnung des BLV vom 8. August 2017 über Massnahmen zur Verhinderung der Einschleppung der Afrikanischen Schweinepest aus Rumänien |  | 2017-08-10 | 2017-08-10 ([AS 2017 3971](https://fedlex.data.admin.ch/eli/oc/2017/471)) |
 | [916.443.116](916.443.116%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Weiterverbreitung%20der%20Avi%C3%A4ren%20Influenza%20%282021-804%29.md) | Verordnung des BLV vom 3. Dezember 2021 über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza |  | 2021-12-04 | 2022-03-16 ([AS 2022 170](https://fedlex.data.admin.ch/eli/oc/2022/170)) |
+| [916.443.117](916.443.117%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Weiterverbreitung%20der%20Newcastle-Krankheit.md) | Verordnung des BLV vom 16. März 2022 über Massnahmen zur Verhinderung der Weiterverbreitung der Newcastle-Krankheit |  | 2022-03-18 | 2022-03-18 ([AS 2022 177](https://fedlex.data.admin.ch/eli/oc/2022/177)) |
 | [916.443.14](916.443.14%20Verordnung%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Heimtieren%20%28EDAV-Ht%29.md) | Verordnung vom 28. November 2014 über die Ein-, Durch- und Ausfuhr von Heimtieren (EDAV-Ht) | EDAV-Ht | 2014-12-29 | 2022-01-01 ([AS 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [916.472](916.472%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Bundesamtes%20f%C3%BCr%20Lebensmittelsicherheit%E2%80%A6%20%28Geb%C3%BChrenverordnung%20BLV%29.md) | Verordnung vom 30. Oktober 1985 über die Gebühren des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (Gebührenverordnung BLV) |  | 1986-01-01 | 2022-02-01 ([AS 2021 926](https://fedlex.data.admin.ch/eli/oc/2021/926)) |
