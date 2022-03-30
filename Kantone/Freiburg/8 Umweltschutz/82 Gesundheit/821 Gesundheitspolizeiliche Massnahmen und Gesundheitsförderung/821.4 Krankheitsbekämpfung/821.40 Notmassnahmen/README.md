@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
@@ -11,7 +11,6 @@
 | [821.40.11](821.40.11%20Gesetz%20zur%20Genehmigung%20der%20Sofortmassnahmen%20des%20Staatsrats%20zur%20Bew%C3%A4ltigung%20der%20COVID-19-Epidemie.md) | Gesetz zur Genehmigung der Sofortmassnahmen des Staatsrats zur Bewältigung der COVID-19-Epidemie |  | 2020-11-06 | 2021-04-01 ([FR 2021_038](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6489/pdf_file)) |
 | [821.40.13](821.40.13%20Dekret%20zum%20kantonalen%20Wiederankurbelungsplan%20zur%20Bew%C3%A4ltigung%20der%20Gesundheits-%20und%20Wirtschaftskrise%E2%80%A6.md) | Dekret zum kantonalen Wiederankurbelungsplan zur Bewältigung der Gesundheits- und Wirtschaftskrise infolge des Coronavirus im Kanton Freiburg |  | 2020-11-24 | 2020-11-24 |
 | [821.40.15](821.40.15%20Gesetz%20%C3%BCber%20die%20Teilnahme%20an%20den%20Arbeiten%20des%20Grossen%20Rates%20von%20zuhause%20aus%20w%C3%A4hrend%E2%80%A6.md) | Gesetz über die Teilnahme an den Arbeiten des Grossen Rates von zuhause aus während der COVID-19-Pandemie |  | 2020-05-27 | 2020-11-17 |
-| [821.40.31](821.40.31%20Verordnung%20%C3%BCber%20Massnahmen%20zur%20Eind%C3%A4mmung%20der%20Ausbreitung%20des%20Coronavirus%20an%20den%20Schulen.md) | Verordnung über Massnahmen zur Eindämmung der Ausbreitung des Coronavirus an den Schulen |  | 2021-08-17 | 2022-01-01 |
 | [821.40.32](821.40.32%20Ausf%C3%BChrungsverordnung%20der%20Bundesverordnung%20%C3%BCber%20die%20Abfederung%20der%20wirtschaftlichen%20Auswirkungen%E2%80%A6.md) | Ausführungsverordnung der Bundesverordnung über die Abfederung der wirtschaftlichen Auswirkungen des Coronavirus (COVID-19) im Kultursektor |  | 2020-04-14 | 2022-02-01 |
 | [821.40.35](821.40.35%20Verordnung%20%C3%BCber%20die%20Massnahmen%20des%20Wiederankurbelungsplans%20zur%20Bew%C3%A4ltigung%20der%20Auswirkungen%E2%80%A6.md) | Verordnung über die Massnahmen des Wiederankurbelungsplans zur Bewältigung der Auswirkungen der COVID-19-Epidemie im Zuständigkeitsbereich der Direktion für Bildung und kulturelle Angelegenheiten und der Sicherheits-, Justiz- und Sportdirektion |  | 2020-11-01 | 2022-01-01 |
 | [821.40.42](821.40.42%20Verordnung%20%C3%BCber%20die%20Verh%C3%A4ngung%20von%20Ordnungsbussen%20durch%20die%20Gemeinden%20Corminb%C5%93uf%2C%20Freiburg%E2%80%A6%20%28COVID-19%29.md) | Verordnung über die Verhängung von Ordnungsbussen durch die Gemeinden Corminbœuf, Freiburg, Givisiez, Granges-Paccot, Marly, Matran, Villars-sur-Glâne, Bulle, Murten, Romont, Estavayer und Châtel-Saint-Denis (COVID-19) |  | 2021-03-09 | 2022-02-01 |
