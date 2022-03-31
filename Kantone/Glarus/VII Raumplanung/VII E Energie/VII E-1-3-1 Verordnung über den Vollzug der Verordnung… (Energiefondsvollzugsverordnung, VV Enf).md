@@ -4,7 +4,7 @@ nr: "VII E/1/3/1"
 title: "Verordnung über den Vollzug der Verordnung über den Energiefonds"
 short: "Energiefondsvollzugsverordnung, VV Enf"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-E.1.3.1"
-version_date: "2022-02-01"
+version_date: "2022-04-01"
 type: "Verordnung"
 adopted: "2018-03-06"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Energiefondsvollzugsverordnung, VV Enf)
 
-Vom 06.03.2018 (Stand 01.02.2022)
+Vom 06.03.2018 (Stand 01.04.2022)
 
 Der Regierungsrat,
 
@@ -149,9 +149,9 @@ SBE 2018 04
 
 ## Anhänge
 
-- [Anhang A1: Anhang_A1](https://gesetze.gl.ch/api/annex_document_dictionaries/327)
-- [Anhang A2: Anhang_A2](https://gesetze.gl.ch/api/annex_document_dictionaries/328)
-- [Anhang A3: Anhang_A3](https://gesetze.gl.ch/api/annex_document_dictionaries/329)
+- [Anhang A1: Anhang_A1](https://gesetze.gl.ch/api/annex_document_dictionaries/348)
+- [Anhang A2: Anhang_A2](https://gesetze.gl.ch/api/annex_document_dictionaries/349)
+- [Anhang A3: Anhang_A3](https://gesetze.gl.ch/api/annex_document_dictionaries/350)
 
 ## Änderungstabelle - Nach Beschluss
 
@@ -170,3 +170,4 @@ SBE 2018 04
 | 18.01.2022 | 01.02.2022 | Art. 7 | aufgehoben | SBE 2022 02 |
 | 18.01.2022 | 01.02.2022 | Anhang A1 | Inhalt geändert | SBE 2022 02 |
 | 18.01.2022 | 01.02.2022 | Anhang A3 | Inhalt geändert | SBE 2022 02 |
+| 22.03.2022 | 01.04.2022 | Anhang A2 | Inhalt geändert | SBE 2022 14 |
