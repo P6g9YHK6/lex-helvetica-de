@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [551.1](551.1%20Polizeiorganisationsgesetz%20%28POG%29.md) | Polizeiorganisationsgesetz | POG | 2006-01-01 | 2022-01-01 |
+| [551.1](551.1%20Polizeiorganisationsgesetz%20%28POG%29.md) | Polizeiorganisationsgesetz | POG | 2006-01-01 | 2022-04-01 |
 | [551.101](551.101%20Verordnung%20%C3%BCber%20die%20kriminalpolizeiliche%20Aufgabenteilung.md) | Verordnung über die kriminalpolizeiliche Aufgabenteilung |  | 2006-01-01 | 2006-01-01 |
 | [551.102](551.102%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20f%C3%BCr%20gemeindepolizeiliche%20Aufgaben%20%28VEGPA%29.md) | Verordnung über die Entschädigung für gemeindepolizeiliche Aufgaben | VEGPA | 2006-01-01 | 2018-01-01 |
 | [551.103](551.103%20Verordnung%20%C3%BCber%20das%20Polizei-Informationssystem%20POLIS%20%28POLIS-Verordnung%29.md) | Verordnung über das Polizei-Informationssystem POLIS | POLIS-Verordnung | 2006-05-01 | 2022-01-01 |
@@ -26,7 +26,6 @@
 | [551.19](551.19%20Gesetz%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%E2%80%A6.md) | Gesetz über den Beitritt zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2007-06-01 | 2014-01-07 |
 | [551.191](551.191%20Verordnung%20zum%20Vollzug%20der%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Verordnung zum Vollzug der Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2013-08-01 |
 | [551.4](551.4%20Gesetz%20f%C3%BCr%20ein%20Polizei-%20und%20Justizzentrum%20Z%C3%BCrich.md) | Gesetz für ein Polizei- und Justizzentrum Zürich |  | 2004-04-01 | 2019-04-01 |
-| [551.5](551.5%20Verordnung%20%C3%BCber%20die%20kantonalen%20Polizeigef%C3%A4ngnisse.md) | Verordnung über die kantonalen Polizeigefängnisse |  | 2006-05-01 | 2020-04-01 |
 | [551.60](551.60%20Beschluss%20des%20Kantonsrates%20%C3%BCber%20die%20Genehmigung%20der%20Vereinbarung%20zwischen%20dem%20Kanton%20Z%C3%BCrich%E2%80%A6.md) | Beschluss des Kantonsrates über die Genehmigung der Vereinbarung zwischen dem Kanton Zürich und der Stadt Zürich über Errichtung und Betrieb des Forensischen Instituts Zürich |  | 2022-01-01 | 2022-01-01 |
 | [551.61](551.61%20Organisationsreglement%20des%20Forensischen%20Instituts%20Z%C3%BCrich.md) | Organisationsreglement des Forensischen Instituts Zürich |  | 2022-01-01 | 2022-01-01 |
 | [551.62](551.62%20Gesch%C3%A4ftsordnung%20des%20Forensischen%20Instituts%20Z%C3%BCrich.md) | Geschäftsordnung des Forensischen Instituts Zürich |  | 2022-01-01 | 2022-01-01 |
