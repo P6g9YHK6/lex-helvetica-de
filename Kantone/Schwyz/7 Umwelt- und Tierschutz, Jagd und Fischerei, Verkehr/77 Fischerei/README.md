@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [771.100](771.100%20Gesetz%20%C3%BCber%20die%20Fischerei.md) | Gesetz über die Fischerei |  | 1994-06-30 | 2014-01-01 |
-| [771.110](771.110%20Kantonales%20Fischereigesetz%20%28KFG%29.md) | Kantonales Fischereigesetz | KFG | 2001-01-01 | 2018-05-01 |
+| [771.110](771.110%20Kantonales%20Fischereigesetz%20%28KFG%29.md) | Kantonales Fischereigesetz | KFG | 2001-01-01 | 2022-04-01 |
 | [772.111.1](772.111.1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md) | Interkantonale Vereinbarung über die Fischerei im Vierwaldstättersee |  | 1979-12-12 | 1979-12-12 |
 | [772.112](772.112%20Ausf%C3%BChrungsbestimmungen%20zur%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md) | Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee |  | 2003-08-01 | 2017-06-01 |
 | [772.310](772.310%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Fischerei%20im%20Zugersee.md) | Kantonsratsbeschluss über den Beitritt zum Konkordat über die Fischerei im Zugersee |  | 1969-07-02 | 1969-07-02 |
