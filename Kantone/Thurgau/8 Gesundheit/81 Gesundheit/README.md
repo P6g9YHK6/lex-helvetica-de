@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
 
 ## Bereiche
 
@@ -14,3 +14,4 @@
 | [814](814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/) | Schutz des ökologischen Gleichgewichts | <details><summary>21 Erlasse, Inhalt anzeigen</summary>📂 <a href="814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/814.0%20Allgemein/">814.0</a> Allgemein (5)<br>📂 <a href="814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/814.2%20Gew%C3%A4sserschutz/">814.2</a> Gewässerschutz (2)<br>📂 <a href="814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/814.3%20Gew%C3%A4sserschutz-%20und%20Abfallbeseitigungsanlagen/">814.3</a> Gewässerschutz- und Abfallbeseitigungsanlagen (13)<br>📂 <a href="814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/814.8%20Chemikalien/">814.8</a> Chemikalien (1)</details> |
 | [817](817%20Lebensmittelpolizei%20und%20Gebrauchsgegenst%C3%A4nde/) | Lebensmittelpolizei und Gebrauchsgegenstände | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="817%20Lebensmittelpolizei%20und%20Gebrauchsgegenst%C3%A4nde/817.21%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20den%20Vollzug%20der%20Bundesgesetzgebung%20%C3%BCber%20Lebensmittel%E2%80%A6.md">817.21</a> Verordnung des Regierungsrates über den Vollzug der Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände</details> |
 | [818](818%20Krankheitsbek%C3%A4mpfung/) | Krankheitsbekämpfung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="818%20Krankheitsbek%C3%A4mpfung/818.12%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20den%20Vollzug%20des%20Bundesgesetzes%20%C3%BCber%20die%20Bek%C3%A4mpfung%20%C3%BCbertragbarer%E2%80%A6.md">818.12</a> Verordnung des Regierungsrates über den Vollzug des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen</details> |
+| [819](819%20Veterin%C3%A4rwesen/) | Veterinärwesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="819%20Veterin%C3%A4rwesen/819.1%20Gesetz%20%C3%BCber%20das%20Veterin%C3%A4rwesen%20%28VetG%29.md">819.1</a> Gesetz über das Veterinärwesen</details> |
