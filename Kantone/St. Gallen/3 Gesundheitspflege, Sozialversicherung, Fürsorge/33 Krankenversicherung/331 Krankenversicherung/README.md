@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [331.11](331.11%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Krankenversicherung%20%28EG-KVG%29.md) | Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung | EG-KVG | 1996-01-01 | 2021-12-01 ([SG 2021-081](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2142/pdf_file)) |
 | [331.111](331.111%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Krankenversicherung.md) | Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung |  | 2006-01-01 | 2022-03-01 ([SG 2022-026](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2189/pdf_file)) |
+| [331.112](331.112%20Verordnung%20%C3%BCber%20die%20Einschr%C3%A4nkung%20der%20Kosten%C3%BCbernahme%20des%20Kantons%20bei%20bestimmten%20elektiven%E2%80%A6.md) | Verordnung über die Einschränkung der Kostenübernahme des Kantons bei bestimmten elektiven Eingriffen |  | 2022-04-01 | 2022-04-01 ([SG 2022-018](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2185/pdf_file)) |
 | [331.2](331.2%20Gesetz%20%C3%BCber%20die%20Pflegefinanzierung%20%28PFG%29.md) | Gesetz über die Pflegefinanzierung | PFG | 2011-01-01 | 2021-04-01 |
 | [331.200](331.200%20Verordnung%20%C3%BCber%20den%20Vollzug%20des%20Gesetzes%20%C3%BCber%20die%20Pflegefinanzierung.md) | Verordnung über den Vollzug des Gesetzes über die Pflegefinanzierung |  | 2011-01-01 | 2011-01-01 |
 | [331.21](331.21%20Verordnung%20%C3%BCber%20die%20Pflegefinanzierung.md) | Verordnung über die Pflegefinanzierung |  | 2011-01-01 | 2022-01-01 ([SG 2021-078](https://www.gesetzessammlung.sg.ch/api/de/change_documents/file_dictionaries/2133/pdf_file)) |
