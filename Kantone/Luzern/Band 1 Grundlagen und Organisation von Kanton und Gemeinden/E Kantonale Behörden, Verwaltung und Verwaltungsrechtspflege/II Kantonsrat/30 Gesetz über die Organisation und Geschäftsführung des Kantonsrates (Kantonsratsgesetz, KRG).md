@@ -4,7 +4,7 @@ nr: "30"
 title: "Gesetz über die Organisation und Geschäftsführung des Kantonsrates"
 short: "Kantonsratsgesetz, KRG"
 link: "https://srl.lu.ch/app/de/texts_of_law/30"
-version_date: "2015-06-01"
+version_date: "2022-04-01"
 type: "Gesetz"
 adopted: "1976-06-28"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonsratsgesetz, KRG)
 
-vom 28.06.1976 (Stand 01.06.2015)
+vom 28.06.1976 (Stand 01.04.2022)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -528,6 +528,16 @@ beschliesst:
 <sup>3</sup> Werden die Verhandlungen von der Tribüne aus gestört, kann der Präsident oder die Präsidentin nach erfolgloser Mahnung, nötigenfalls durch die Polizei, die Fehlbaren wegweisen oder die Tribüne räumen lassen. Bis die Ordnung wieder hergestellt ist, wird die Sitzung unterbrochen.
 
 <sup>4</sup> Der Zugang zum Ratssaal, insbesondere für Medien, bedarf der Bewilligung des Präsidenten oder der Präsidentin.
+
+#### § 40a Covid-19-Zertifikatspflicht auf der Tribüne und im Ratssaal <a id="art-40a"></a>
+
+<sup>1</sup> Während einer Session wird der Zutritt zum Ratssaal und zur Tribüne des Ratssaales nur mit einem gültigen Covid-19-Zertifikat gemäss Artikel 6a des Covid-19-Gesetzes vom 25. September 2020[^art_40a-1] gewährt. Die Geschäftsleitung des Kantonsrates kann die Massnahme aussetzen, wenn es die epidemiologische Lage zulässt.
+
+<sup>2</sup> Den Mitgliedern des Kantonsrates und des Regierungsrates, dem Präsidenten oder der Präsidentin des Kantonsgerichtes und dem Staatsschreiber oder der Staatsschreiberin sowie allen weiteren Personen, die zwingend während einer Session Zutritt zum Ratssaal oder zur Tribüne benötigen, werden die Kosten für notwendige Tests zur Ausstellung des Zertifikats vergütet.
+
+<sup>3</sup> Die Geschäftsleitung regelt die Einzelheiten zum Vollzug der Zertifikatspflicht. Insbesondere regelt sie die Kontrolle der Zertifikate und bestimmt die weiteren Personen, die Anspruch auf Vergütung der Tests haben.
+
+[^art_40a-1]: SR [818.102](https://db.clex.ch/link/Bund/818.102/de)
 
 #### § 41 Live-Übertragung und Aufzeichnung der Verhandlungen <a id="art-41"></a>
 
@@ -1369,3 +1379,4 @@ G 1976 111
 | 16.03.2015 | 01.06.2015 | § 86 Abs. 2 | geändert | G 2015 121 |
 | 16.03.2015 | 01.06.2015 | § 88 | geändert | G 2015 121 |
 | 16.03.2015 | 01.06.2015 | § 89a | eingefügt | G 2015 121 |
+| 24.01.2022 | 01.04.2022 | § 40a | eingefügt | G 2022-023 |
