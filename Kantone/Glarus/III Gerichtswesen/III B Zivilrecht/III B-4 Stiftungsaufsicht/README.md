@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [III B/4/1](III%20B-4-1%20Stiftungsverordnung.md) | Stiftungsverordnung | Stiftungsverordnung | 2002-07-01 | 2012-01-01 |
+| [III B/4/1](III%20B-4-1%20Stiftungsverordnung.md) | Stiftungsverordnung | Stiftungsverordnung | 2002-07-01 | 2022-04-01 ([GL SBE 2022 12](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/485/pdf_file)) |
 | [III B/4/2](III%20B-4-2%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Ostschweizer%20BVG-%20und%20Stiftungsaufsicht%20%28IVBSA%29.md) | Interkantonale Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht | IVBSA | 2002-07-01 | 2008-01-01 |
 | [III B/4/2/1](III%20B-4-2-1%20Geb%C3%BChrentarif%20der%20Ostschweizer%20BVG-%20und%20Stiftungsaufsicht%20%28GebR%20ATIOZ%29.md) | Gebührentarif der Ostschweizer BVG- und Stiftungsaufsicht | GebR ATIOZ | 2008-01-01 | 2020-01-01 ([GL SBE 2019 32](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/369/pdf_file)) |
 | [III B/4/2/2](III%20B-4-2-2%20Verfahrensrechtliche%20Bestimmungen%20der%20Ostschweizer%20BVG-%20und%20Stiftungsaufsicht.md) | Verfahrensrechtliche Bestimmungen der Ostschweizer BVG- und Stiftungsaufsicht |  | 2008-01-01 | 2015-11-17 ([GL SBE 2015 51](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/204/pdf_file)) |
