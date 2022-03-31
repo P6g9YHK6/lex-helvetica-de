@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -11,4 +11,5 @@
 | [912.12](912.12%20Verordnung%20%C3%BCber%20die%20Stellvertreterzulage%20der%20Chefarzt-Stellvertreter%20und%20-Stellvertreterinnen%E2%80%A6.md) | Verordnung über die Stellvertreterzulage der Chefarzt-Stellvertreter und -Stellvertreterinnen und der Leitenden Ärzte und Ärztinnen der kantonalen Krankenanstalten |  | 1991-01-01 | 1991-01-01 |
 | [913.11](913.11%20Verordnung%20%C3%BCber%20den%20Verkehr%20mit%20Arzneimitteln%20%28Arzneimittelverordnung%29.md) | Verordnung über den Verkehr mit Arzneimitteln | Arzneimittelverordnung | 1997-04-01 | 2013-07-01 |
 | [914.12](914.12%20Verordnung%20%C3%BCber%20die%20Berufe%20im%20Gesundheitswesen.md) | Verordnung über die Berufe im Gesundheitswesen |  | 2009-04-01 | 2018-11-01 ([BL 2018.066](https://bl.clex.ch/api/de/change_documents/file_dictionaries/512/pdf_file)) |
-| [915.11](915.11%20Verordnung%20%C3%BCber%20die%20Zulassung%20von%20Leistungserbringern%20im%20ambulanten%20Bereich%20%28Zulassungsverordnung%29.md) | Verordnung über die Zulassung von Leistungserbringern im ambulanten Bereich | Zulassungsverordnung | 2022-04-01 | 2022-04-01 |
+| [915.11](915.11%20Verordnung%20%C3%BCber%20die%20Zulassung%20von%20Leistungserbringern%20im%20ambulanten%20Bereich%20%28Zulassungsverordnung%29%20%282022%29.md) | Verordnung über die Zulassung von Leistungserbringern im ambulanten Bereich | Zulassungsverordnung | 2022-04-01 | - |
+| [915.11](915.11%20Verordnung%20%C3%BCber%20die%20Zulassung%20von%20Leistungserbringern%20im%20ambulanten%20Bereich%20%28Zulassungsverordnung%29.md) | Verordnung über die Zulassung von Leistungserbringern im ambulanten Bereich | Zulassungsverordnung | 2022-04-01 | 2022-04-01 ([BL 2022.041](https://bl.clex.ch/api/de/change_documents/file_dictionaries/904/pdf_file)) |
