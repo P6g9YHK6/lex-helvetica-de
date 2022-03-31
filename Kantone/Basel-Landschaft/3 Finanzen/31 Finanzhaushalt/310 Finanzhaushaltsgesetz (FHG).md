@@ -4,7 +4,7 @@ nr: "310"
 title: "Finanzhaushaltsgesetz"
 short: "FHG"
 link: "https://bl.clex.ch/app/de/texts_of_law/310"
-version_date: "2020-01-01"
+version_date: "2022-04-01"
 type: "Gesetz"
 adopted: "2017-06-01"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FHG)
 
-Vom 01.06.2017 (Stand 01.01.2020)
+Vom 01.06.2017 (Stand 01.04.2022)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -42,7 +42,7 @@ beschliesst:
 - c. Direktionen;
 - d. Landeskanzlei;
 - e. Gerichte;
-- f. Ombudsman;
+- f. Ombudsperson;
 - g. Finanzkontrolle;
 - h. Aufsichtsstelle Datenschutz.
 
@@ -646,7 +646,7 @@ Fundstelle: GS 2017.063
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/5636)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/12369)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -658,3 +658,5 @@ Fundstelle: GS 2017.063
 | 27.06.2019 | 01.01.2020 | § 61 | aufgehoben | GS 2019.079 |
 | 27.06.2019 | 01.01.2020 | § 62 | aufgehoben | GS 2019.079 |
 | 27.06.2019 | 01.01.2020 | Anhang 1 | Inhalt geändert | GS 2019.079 |
+| 13.01.2022 | 01.04.2022 | § 2 Abs. 2, Bst. f. | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | Anhang 1 | Inhalt geändert | GS 2022.043 |

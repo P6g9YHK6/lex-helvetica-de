@@ -4,7 +4,7 @@ nr: "150"
 title: "Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons"
 short: "Personalgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/150"
-version_date: "2018-01-01"
+version_date: "2022-04-01"
 type: "Gesetz"
 adopted: "1997-09-25"
 in_force_since: "2005-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalgesetz)
 
-Vom 25.09.1997 (Stand 01.01.2018)
+Vom 25.09.1997 (Stand 01.04.2022)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -396,9 +396,9 @@ beschliesst:[^preamble-2]
 
 #### § 38a Meldung von Missständen <a id="art-38a"></a>
 
-<sup>1</sup> Mitarbeitende sind berechtigt, dem kantonalen Ombudsman Missstände zu melden.
+<sup>1</sup> Mitarbeitende sind berechtigt, der kantonalen Ombudsperson Missstände zu melden.
 
-<sup>2</sup> Eine Meldung an die Öffentlichkeit ist nur zulässig, wenn der Ombudsman nach Eingang einer Meldung nicht tätig wird und sie in gutem Glauben sowie im öffentlichen Interesse erfolgt.
+<sup>2</sup> Eine Meldung an die Öffentlichkeit ist nur zulässig, wenn die Ombudsperson nach Eingang einer Meldung nicht tätig wird und sie in gutem Glauben sowie im öffentlichen Interesse erfolgt.
 
 <sup>3</sup> Zulässige Meldungen verstossen nicht gegen die Verschwiegenheitspflicht gemäss § 38 und stellen keine Amtsgeheimnisverletzung im Sinne von Art. 320 Strafgesetzbuch dar.
 
@@ -669,7 +669,7 @@ beschliesst:[^preamble-2]
 
 - a. beim Regierungsrat gegen Verfügungen der verwaltungsinternen Anstellungsbehörde, unter Vorbehalt von Abs. 2;
 - a.<sup>bis</sup> beim Schulrat gegen Verfügungen der Schulleitung als Anstellungsbehörde;
-- b. beim Kantonsgericht gegen Verfügungen der gerichtlichen Anstellungsbehörde, der Aufsichtsstelle Datenschutz, der Finanzkontrolle sowie des Ombudsman.
+- b. beim Kantonsgericht gegen Verfügungen der gerichtlichen Anstellungsbehörde, der Aufsichtsstelle Datenschutz, der Finanzkontrolle und der Ombudsperson.
 
 <sup>2</sup> Die Anfechtbarkeit von Verfügungen des Regierungsrates als Anstellungsbehörde richtet sich nach der Verwaltungsprozessordnung (VPO)[^art_71-1].
 
@@ -766,7 +766,7 @@ Fundstelle: GS 32.1008
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/10218)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/12366)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -839,3 +839,7 @@ Fundstelle: GS 32.1008
 | 09.02.2017 | 01.01.2018 | § 71 Abs. 1, Bst. a.<sup>bis</sup> | eingefügt | GS 2017.075 |
 | 09.02.2017 | 01.01.2018 | § 71 Abs. 1, Bst. b. | geändert | GS 2017.075 |
 | 09.02.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2017.075 |
+| 13.01.2022 | 01.04.2022 | § 38a Abs. 1 | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 38a Abs. 2 | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 71 Abs. 1, Bst. b. | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | Anhang 1 | Inhalt geändert | GS 2022.043 |
