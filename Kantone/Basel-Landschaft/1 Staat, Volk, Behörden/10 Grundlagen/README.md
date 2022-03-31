@@ -16,7 +16,7 @@
 | [103](103%20Gesetz%20%C3%BCber%20die%20Aufnahme%20des%20Bezirks%20Laufen.md) | Gesetz über die Aufnahme des Bezirks Laufen |  | 1994-01-01 | 1994-01-01 |
 | [104](104%20Gesetz%20%C3%BCber%20die%20Gewaltentrennung.md) | Gesetz über die Gewaltentrennung |  | 2003-07-01 | 2018-01-01 ([BL 2017.077](https://bl.clex.ch/api/de/change_documents/file_dictionaries/414/pdf_file)) |
 | [104.1](104.1%20Dekret%20zum%20Gesetz%20%C3%BCber%20die%20Gewaltentrennung.md) | Dekret zum Gesetz über die Gewaltentrennung |  | 2003-07-01 | 2015-01-01 |
-| [105](105%20Gesetz%20%C3%BCber%20die%20Haftung%20des%20Kantons%20und%20der%20Gemeinden%20%28Haftungsgesetz%29.md) | Gesetz über die Haftung des Kantons und der Gemeinden | Haftungsgesetz | 1995-01-01 | 2017-02-01 ([BL 2016.075](https://bl.clex.ch/api/de/change_documents/file_dictionaries/318/pdf_file)) |
+| [105](105%20Gesetz%20%C3%BCber%20die%20Haftung%20des%20Kantons%20und%20der%20Gemeinden%20%28Haftungsgesetz%29.md) | Gesetz über die Haftung des Kantons und der Gemeinden | Haftungsgesetz | 1995-01-01 | 2022-04-01 ([BL 2022.043](https://bl.clex.ch/api/de/change_documents/file_dictionaries/905/pdf_file)) |
 | [106.11](106.11%20Verordnung%20%C3%BCber%20das%20Amtsblatt%20%28Vo%20PublG%29.md) | Verordnung über das Amtsblatt | Vo PublG | 2001-05-01 | 2016-01-01 ([BL 2015.083](https://bl.clex.ch/api/de/change_documents/file_dictionaries/223/pdf_file)) |
 | [106.12](106.12%20Verordnung%20%C3%BCber%20das%20Internet-Amtsblatt.md) | Verordnung über das Internet-Amtsblatt |  | 2007-08-01 | 2007-08-01 |
 | [106.51](106.51%20Regierungsratsverordnung%20%C3%BCber%20die%20Information.md) | Regierungsratsverordnung über die Information |  | 1978-03-01 | 1978-03-01 |

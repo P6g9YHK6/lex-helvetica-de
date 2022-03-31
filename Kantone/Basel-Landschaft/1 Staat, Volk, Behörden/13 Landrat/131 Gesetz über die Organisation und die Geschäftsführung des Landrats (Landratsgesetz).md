@@ -4,7 +4,7 @@ nr: "131"
 title: "Gesetz über die Organisation und die Geschäftsführung des Landrats"
 short: "Landratsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/131"
-version_date: "2021-07-23"
+version_date: "2022-04-01"
 type: "Gesetz"
 adopted: "1994-11-21"
 in_force_since: "2002-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Landratsgesetz)
 
-Vom 21.11.1994 (Stand 23.07.2021)
+Vom 21.11.1994 (Stand 01.04.2022)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -242,7 +242,7 @@ beschliesst[^preamble-2]:
 
 <sup>1</sup> Die Kommissionen können ferner:
 
-- a. die Mitglieder des Kantonsgerichts, den Ombudsman sowie die oder den Datenschutzbeauftragte/n zu ihren Sitzungen einladen;
+- a. die Mitglieder des Kantonsgerichts, die Ombudsperson sowie die oder den Datenschutzbeauftragte/n zu ihren Sitzungen einladen;
 - b. unter Mitteilung an den Direktionsvorsteher oder die Direktionsvorsteherin weitere Mitarbeiter und Mitarbeiterinnen aus der Verwaltung zu ihren Sitzungen einladen;
 - c. unter Mitteilung an das Präsidium des Kantonsgerichts weitere Mitarbeiterinnen und Mitarbeiter der Gerichte zu ihren Sitzungen einladen.
 
@@ -453,7 +453,7 @@ beschliesst[^preamble-2]:
 
 #### § 46 Jahresberichte <a id="art-46"></a>
 
-<sup>1</sup> Der Regierungsrat, die Gerichte und der Ombudsman berichten dem Landrat jährlich über ihre Tätigkeit.
+<sup>1</sup> Der Regierungsrat, die Gerichte und die Ombudsperson berichten dem Landrat jährlich über ihre Tätigkeit.
 
 <sup>2</sup> Der Landrat genehmigt die Jahresberichte.
 
@@ -486,7 +486,7 @@ beschliesst[^preamble-2]:
 
 <sup>3</sup> Die Kommission oder die Geschäftsleitung kann Petitionen mit offensichtlich abwegigem Inhalt abschliessend beantworten.
 
-<sup>4</sup> Die Kommission oder die Geschäftsleitung kann bestimmte Petitionen unter Benachrichtigung des Petenten oder der Petentin unmittelbar dem Ombudsman unterbreiten.
+<sup>4</sup> Die Kommission oder die Geschäftsleitung kann bestimmte Petitionen unter Benachrichtigung des Petenten oder der Petentin unmittelbar der Ombudsperson unterbreiten.
 
 <sup>5</sup> Die Kommission oder die Geschäftsleitung gibt dem Landrat von Fällen gemäss Abs. 1, 3 und 4 Kenntnis.
 
@@ -541,13 +541,13 @@ beschliesst[^preamble-2]:
 
 <sup>3</sup> Die Gerichtspräsidien haben beratende Stimme und das Recht, Anträge zu stellen.
 
-#### § 54a Teilnahme von Ombudsman, Finanzkontrolle und Aufsichtsstelle Datenschutz <a id="art-54a"></a>
+#### § 54a Teilnahme der Ombudsperson, Finanzkontrolle und Aufsichtsstelle Datenschutz <a id="art-54a"></a>
 
-<sup>1</sup> Der Ombudsman, die Leitung der Finanzkontrolle und die Leitung der Aufsichtsstelle Datenschutz können an den Sitzungen des Landrats zum Aufgaben- und Finanzplan und zur Jahresrechnung teilnehmen. Sie haben beratende Stimme.
+<sup>1</sup> Die Ombudsperson, die Leitung der Finanzkontrolle und die Leitung der Aufsichtsstelle Datenschutz können an den Sitzungen des Landrats zum Aufgaben- und Finanzplan und zur Jahresrechnung teilnehmen. Sie haben beratende Stimme.
 
-<sup>2</sup> Der Ombudsman kann an den Sitzungen des Landrats zum Jahresbericht des Ombudsman teilnehmen.
+<sup>2</sup> Die Ombudsperson kann an den Sitzungen des Landrats zu ihrem Jahresbericht teilnehmen.
 
-<sup>3</sup> Die Geschäftsleitung kann den Ombudsman, die Leitung der Finanzkontrolle und die Leitung der Aufsichtsstelle Datenschutz zur Sitzungsteilnahme verpflichten.
+<sup>3</sup> Die Geschäftsleitung des Landrats kann die Ombudsperson, die Leitung der Finanzkontrolle und die Leitung der Aufsichtsstelle Datenschutz zur Sitzungsteilnahme verpflichten.
 
 #### § 55 Öffentlichkeit <a id="art-55"></a>
 
@@ -644,14 +644,14 @@ beschliesst[^preamble-2]:
 
 <sup>1</sup> Der Geschäftsprüfungskommission obliegen folgende Aufgaben:
 
-- a. Sie kontrolliert die kantonale Verwaltung, die Gerichte unter Vorbehalt der Rechtsprechung, die selbständigen kantonalen und interkantonalen Verwaltungsbetriebe sowie den Ombudsman und die Aufsichtsstelle Datenschutz im Rahmen der parlamentarischen Oberaufsicht.
-- b. Sie prüft die Jahresberichte des Regierungsrats, der Gerichte und des Ombudsman.
+- a. Sie kontrolliert die kantonale Verwaltung, die Gerichte unter Vorbehalt der Rechtsprechung, die selbständigen kantonalen und interkantonalen Verwaltungsbetriebe sowie die Ombudsperson und die Aufsichtsstelle Datenschutz im Rahmen der parlamentarischen Oberaufsicht;
+- b. sie prüft die Jahresberichte des Regierungsrats, der Gerichte und der Ombudsperson;
 - c. Sie führt Untersuchungen durch und berichtet dem Landrat über ihre Feststellungen.
 - d. Sie übt, in Absprache und Zusammenarbeit mit den ständigen Kommissionen, die Oberaufsicht über die Wirkungskontrolle im Bereich der kantonalen Gesetzgebung aus.
 
 <sup>2</sup> Der Landrat kann der Geschäftsprüfungskommission weitere Aufgaben übertragen.
 
-<sup>3</sup> Die Geschäftsprüfungskommission kann vom Regierungsrat, vom Kantonsgericht, vom Ombudsman und von der Aufsichtsstelle Datenschutz besondere Berichte anfordern.
+<sup>3</sup> Die Geschäftsprüfungskommission kann vom Regierungsrat, vom Kantonsgericht, von der Ombudsperson und von der Aufsichtsstelle Datenschutz besondere Berichte anfordern.
 
 <sup>4</sup> Die Geschäftsprüfungskommission kann jederzeit von allen Behörden und Amtsstellen Auskünfte und Einsicht in die Akten verlangen.
 
@@ -712,14 +712,14 @@ beschliesst[^preamble-2]:
 <sup>2</sup> Die PUK kann:
 
 - a. mündliche oder schriftliche Auskünfte von den Behörden, den Behördemitgliedern, den Mitarbeitern und Mitarbeiterinnen der kantonalen Verwaltung und der Gerichte sowie von Privatpersonen einholen;
-- b. vom Regierungsrat, vom Kantonsgericht, vom Ombudsman sowie von der Aufsichtsstelle Datenschutz die Herausgabe sämtlicher Akten verlangen;
+- b. vom Regierungsrat, vom Kantonsgericht, von der Ombudsperson und von der Aufsichtsstelle Datenschutz die Herausgabe sämtlicher Akten verlangen;
 - c. Zeugen und Zeuginnen einvernehmen;
 - d. Sachverständige beiziehen;
 - e. Augenscheine durchführen.
 
 <sup>3</sup> Die befragten Personen sind verpflichtet, der PUK über Wahrnehmungen, die sie kraft ihres Amts oder in Ausübung ihres Dienstes gemacht haben, vollständig Auskunft zu erteilen und ihr alle Akten zu nennen, die den Gegenstand der Untersuchung betreffen.
 
-#### § 65 Die Stellung der unmittelbar betroffenen Personen, des Regierungsrats, des Kantonsgerichts, des Ombudsman sowie der oder des Datenschutzbeauftragten <a id="art-65"></a>
+#### § 65 Die Stellung der unmittelbar betroffenen Personen, des Regierungsrats, des Kantonsgerichts, der Ombudsperson und der Aufsichtsstelle Datenschutz <a id="art-65"></a>
 
 <sup>1</sup> Die unmittelbar betroffenen Personen haben das Recht, den Befragungen beizuwohnen, Ergänzungsfragen zu stellen sowie in die Akten der PUK Einsicht zu nehmen und weitere Abklärungen zu verlangen.
 
@@ -727,7 +727,7 @@ beschliesst[^preamble-2]:
 
 - a. den Mitgliedern des Regierungsrats zu, sofern es um Vorkommnisse innerhalb der kantonalen Verwaltung geht;
 - b. den Präsidien des Kantonsgerichts zu, sofern es um Vorkommnisse innerhalb jener Bereiche der Justizverwaltung geht, die ihrer Aufsicht zugeordnet sind;
-- c. dem Ombudsman zu, sofern es um Vorkommnisse innerhalb seines Sekretariats geht;
+- c. der Ombudsperson zu, sofern es um Vorkommnisse innerhalb der Ombudsstelle geht;
 - d. der oder dem Datenschutzbeauftragten zu, sofern es um Vorkommnisse innerhalb der Aufsichtsstelle geht.
 
 <sup>3</sup> Die PUK kann die Anwesenheit bei Befragungen und die Akteneinsicht insoweit verweigern, als es zur Durchführung der Untersuchung sowie zur Wahrung überwiegender öffentlicher oder privater Interessen unerlässlich ist.
@@ -809,7 +809,7 @@ Fundstelle: GS 32.58
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/9698)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/12424)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -964,3 +964,17 @@ Fundstelle: GS 32.58
 | 20.05.2021 | 23.07.2021 | § 50 Abs. 2 | eingefügt | GS 2021.067 |
 | 20.05.2021 | 23.07.2021 | § 57a | eingefügt | GS 2021.067 |
 | 20.05.2021 | 23.07.2021 | Anhang 1 | Inhalt geändert | GS 2021.067 |
+| 13.01.2022 | 01.04.2022 | § 20 Abs. 1, Bst. a. | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 46 Abs. 1 | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 48 Abs. 4 | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 54a | Titel geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 54a Abs. 1 | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 54a Abs. 2 | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 54a Abs. 3 | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 61 Abs. 1, Bst. a. | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 61 Abs. 1, Bst. b. | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 61 Abs. 3 | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 64 Abs. 2, Bst. b. | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 65 | Titel geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 65 Abs. 2, Bst. c. | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | Anhang 1 | Inhalt geändert | GS 2022.043 |
