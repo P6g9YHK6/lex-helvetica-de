@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -13,7 +13,6 @@
 | [818.101.126](818.101.126%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Meldung%20von%20Beobachtungen%20%C3%BCbertragbarer%20Krankheiten%20des%20Menschen%20%28VM%C3%BCK%29.md) | Verordnung des EDI vom 1. Dezember 2015 über die Meldung von Beobachtungen übertragbarer Krankheiten des Menschen (VMüK) |  | 2016-01-01 | 2022-04-01 ([AS 2022 205](https://fedlex.data.admin.ch/eli/oc/2022/205)) |
 | [818.101.24](818.101.24%20Verordnung%203%20%C3%BCber%20Massnahmen%20zur%20Bek%C3%A4mpfung%20des%20Coronavirus%20%28Covid-19%29%20%28Covid-19-Verordnung%203%29.md) | Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3) |  | 2020-06-22 | 2022-04-01 ([AS 2022 182](https://fedlex.data.admin.ch/eli/oc/2022/182)) |
 | [818.101.25](818.101.25%20Verordnung%20%C3%BCber%20die%20Einstellung%20des%20Proximity-Tracing-Systems%20f%C3%BCr%20das%20Coronavirus%20Sars-CoV-2%E2%80%A6.md) | Verordnung vom 30. März 2022 über die Einstellung des Proximity-Tracing-Systems für das Coronavirus Sars-CoV-2 und des Systems zur Benachrichtigung über eine mögliche Ansteckung mit dem Coronavirus Sars-CoV-2 an Veranstaltungen |  | 2022-04-01 | 2022-04-01 ([AS 2022 207](https://fedlex.data.admin.ch/eli/oc/2022/207)) |
-| [818.101.26](818.101.26%20Verordnung%20%C3%BCber%20Massnahmen%20in%20der%20besonderen%20Lage%20zur%20Bek%C3%A4mpfung%E2%80%A6%20%28Covid-19-Verordnung%20besondere%20Lage%29.md) | Verordnung vom 16. Februar 2022 über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage) |  | 2022-02-17 | 2022-02-17 ([AS 2022 97](https://fedlex.data.admin.ch/eli/oc/2022/97)) |
 | [818.101.27](818.101.27%20Verordnung%20%C3%BCber%20Massnahmen%20zur%20Bek%C3%A4mpfung%20der%20Covid-19-Epidemie%20im%20Bereich%20des%20internationalen%E2%80%A6.md) | Verordnung vom 23. Juni 2021 über Massnahmen zur Bekämpfung der Covid-19-Epidemie im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung internationaler Personenverkehr) |  | 2021-06-26 | 2022-03-21 ([AS 2022 182](https://fedlex.data.admin.ch/eli/oc/2022/182)) |
 | [818.101.28](818.101.28%20Verordnung%20%C3%BCber%20Massnahmen%20f%C3%BCr%20Publikumsanl%C3%A4sse%E2%80%A6%20%28Covid-19-Verordnung%20Publikumsanl%C3%A4sse%29.md) | Verordnung vom 26. Mai 2021 über Massnahmen für Publikumsanlässe von überkantonaler Bedeutung im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Verordnung Publikumsanlässe) |  | 2021-05-27 | 2021-06-26 ([AS 2021 379](https://fedlex.data.admin.ch/eli/oc/2021/379)) |
 | [818.101.32](818.101.32%20Verordnung%20%C3%BCber%20mikrobiologische%20Laboratorien.md) | Verordnung vom 29. April 2015 über mikrobiologische Laboratorien |  | 2016-01-01 | 2022-02-17 ([AS 2022 96](https://fedlex.data.admin.ch/eli/oc/2022/96)) |
