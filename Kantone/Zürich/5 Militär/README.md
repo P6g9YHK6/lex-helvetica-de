@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
+![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
 
 ## Bereiche
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [51](51%20Milit%C3%A4r/) | Militär | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="51%20Milit%C3%A4r/511%20Milit%C3%A4rkontrollwesen/">511</a> Militärkontrollwesen (1)<br>📂 <a href="51%20Milit%C3%A4r/514%20Waffenpl%C3%A4tze/">514</a> Waffenplätze (1)</details> |
 | [52](52%20Bev%C3%B6lkerungsschutz/) | Bevölkerungsschutz | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📄 <a href="52%20Bev%C3%B6lkerungsschutz/520%20Bev%C3%B6lkerungsschutzgesetz%20%28BSG%29.md">520</a> Bevölkerungsschutzgesetz<br>📄 <a href="52%20Bev%C3%B6lkerungsschutz/522%20Zivilschutzgesetz%20%28ZSG%29.md">522</a> Zivilschutzgesetz<br>📄 <a href="52%20Bev%C3%B6lkerungsschutz/522.1%20Kantonale%20Zivilschutzverordnung%20%28KZV%29.md">522.1</a> Kantonale Zivilschutzverordnung<br>📄 <a href="52%20Bev%C3%B6lkerungsschutz/523%20Verordnung%20%C3%BCber%20gesch%C3%BCtzte%20zivile%20sanit%C3%A4tsdienstliche%20Anlagen%20%28Basisspit%C3%A4ler%29.md">523</a> Verordnung über geschützte zivile sanitätsdienstliche Anlagen (Basisspitäler)<br>📄 <a href="52%20Bev%C3%B6lkerungsschutz/528.1%20Verordnung%20%C3%BCber%20den%20ABC-Schutz%20%28ABCV%29.md">528.1</a> Verordnung über den ABC-Schutz</details> |
-| [55](55%20Polizei/) | Polizei | <details><summary>37 Erlasse, Inhalt anzeigen</summary>📂 <a href="55%20Polizei/550%20Polizeiarbeit/">550</a> Polizeiarbeit (3)<br>📂 <a href="55%20Polizei/551%20Polizeiorganisation/">551</a> Polizeiorganisation (25)<br>📂 <a href="55%20Polizei/552%20Waffen/">552</a> Waffen (2)<br>📂 <a href="55%20Polizei/553%20Lotterien/">553</a> Lotterien (3)<br>📂 <a href="55%20Polizei/554%20Tierschutz/">554</a> Tierschutz. Hunde (4)</details> |
+| [55](55%20Polizei/) | Polizei | <details><summary>36 Erlasse, Inhalt anzeigen</summary>📂 <a href="55%20Polizei/550%20Polizeiarbeit/">550</a> Polizeiarbeit (3)<br>📂 <a href="55%20Polizei/551%20Polizeiorganisation/">551</a> Polizeiorganisation (24)<br>📂 <a href="55%20Polizei/552%20Waffen/">552</a> Waffen (2)<br>📂 <a href="55%20Polizei/553%20Lotterien/">553</a> Lotterien (3)<br>📂 <a href="55%20Polizei/554%20Tierschutz/">554</a> Tierschutz. Hunde (4)</details> |
