@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [720.100](720.100%20Gesetz%20%C3%BCber%20die%20Denkmalpflege%20und%20Arch%C3%A4ologie%20%28Denkmalschutzgesetz%2C%20DSG%29.md) | Gesetz über die Denkmalpflege und Archäologie | Denkmalschutzgesetz, DSG | 2020-01-01 | 2020-01-01 |
 | [720.111](720.111%20Verordnung%20%C3%BCber%20die%20Denkmalpflege%20und%20Arch%C3%A4ologie%20%28Denkmalschutzverordnung%2C%20DSV%29.md) | Verordnung über die Denkmalpflege und Archäologie | Denkmalschutzverordnung, DSV | 2020-01-01 | 2020-01-01 |
-| [721.110](721.110%20Gesetz%20%C3%BCber%20den%20Landschafts-%20und%20Naturschutz%20%28Landschafts-%20und%20Naturschutzgesetz%2C%20LSG%29.md) | Gesetz über den Landschafts- und Naturschutz | Landschafts- und Naturschutzgesetz, LSG | 2002-01-01 | 2020-01-01 |
+| [721.110](721.110%20Gesetz%20%C3%BCber%20den%20Landschafts-%20und%20Naturschutz%20%28Landschafts-%20und%20Naturschutzgesetz%2C%20LSG%29.md) | Gesetz über den Landschafts- und Naturschutz | Landschafts- und Naturschutzgesetz, LSG | 2002-01-01 | 2022-04-01 |
 | [721.111](721.111%20Verordnung%20%C3%BCber%20Abgeltungen%20und%20Bewirtschaftungsbeitr%C3%A4ge%20%28Abgeltungsverordnung%29.md) | Verordnung über Abgeltungen und Bewirtschaftungsbeiträge | Abgeltungsverordnung | 2002-01-01 | 2014-06-01 |
 | [722.111](722.111%20Verordnung%20zum%20Schutze%20des%20Frauenwinkels.md) | Verordnung zum Schutze des Frauenwinkels |  | 2002-09-27 | 2008-07-01 |
 | [722.112](722.112%20Verordnung%20zum%20Schutze%20des%20Aahorns.md) | Verordnung zum Schutze des Aahorns |  | 1980-05-16 | 2010-06-04 |
