@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 235](https://img.shields.io/badge/Erlasse-235-A3261F)
+![Erlasse: 236](https://img.shields.io/badge/Erlasse-236-A3261F)
 
 ## Erlasse
 
@@ -233,6 +233,7 @@
 | [412.103.12](412.103.12%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20eidgen%C3%B6ssische%20Berufsmaturit%C3%A4tspr%C3%BCfung%202022%20im%20Zusammenhang%E2%80%A6.md) | Verordnung des SBFI vom 18. März 2022 über die eidgenössische Berufsmaturitätsprüfung 2022 im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Verordnung eidgenössische Berufsmaturitätsprüfung 2022) |  | 2022-04-01 | 2022-04-01 ([AS 2022 192](https://fedlex.data.admin.ch/eli/oc/2022/192)) |
 | [412.103.12](412.103.12%20Verordnung%20%C3%BCber%20die%20eidgen%C3%B6ssische%20Berufsmaturit%C3%A4tspr%C3%BCfung%202021%20im%20Zusammenhang%E2%80%A6.md) | Verordnung vom 12. März 2021 über die eidgenössische Berufsmaturitätsprüfung 2021 im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Verordnung eidgenössische Berufsmaturitätsprüfung 2021) |  | 2021-04-01 | 2021-04-01 ([AS 2021 173](https://fedlex.data.admin.ch/eli/oc/2021/173)) |
 | [412.103.2](412.103.2%20Verordnung%20%C3%BCber%20die%20kantonalen%20Pr%C3%BCfungen%202021%20der%20eidgen%C3%B6ssischen%20Berufsmaturit%C3%A4t%E2%80%A6.md) | Verordnung vom 12. März 2021 über die kantonalen Prüfungen 2021 der eidgenössischen Berufsmaturität und über die Promotion im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Verordnung kantonale Berufsmaturitätsprüfungen 2021) |  | 2021-04-01 | 2021-04-01 ([AS 2021 162](https://fedlex.data.admin.ch/eli/oc/2021/162)) |
+| [412.103.2](412.103.2%20Verordnung%20%C3%BCber%20die%20kantonalen%20Pr%C3%BCfungen%202022%20der%20eidgen%C3%B6ssischen%20Berufsmaturit%C3%A4t%E2%80%A6.md) | Verordnung vom 18. März 2022 über die kantonalen Prüfungen 2022 der eidgenössischen Berufsmaturität und über die Promotion im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Verordnung kantonale Berufsmaturitätsprüfungen 2022) |  | 2022-04-01 | 2022-04-01 ([AS 2022 193](https://fedlex.data.admin.ch/eli/oc/2022/193)) |
 | [412.105.1](412.105.1%20Verordnung%20%C3%BCber%20den%20nationalen%20Qualifikationsrahmen%20f%C3%BCr%20Abschl%C3%BCsse%20der%20Berufsbildung%20%28V-NQR-BB%29.md) | Verordnung vom 27. August 2014 über den nationalen Qualifikationsrahmen für Abschlüsse der Berufsbildung (V-NQR-BB) | V-NQR-BB | 2014-10-01 | 2014-10-01 ([AS 2014 2819](https://fedlex.data.admin.ch/eli/oc/2014/488)) |
 | [412.105.12](412.105.12%20Verordnung%20des%20SBFI%20%C3%BCber%20das%20Verzeichnis%20der%20gem%C3%A4ss%20dem%20nationalen%20Qualifikationsrahmen%E2%80%A6.md) | Verordnung des SBFI vom 11. Mai 2015 über das Verzeichnis der gemäss dem nationalen Qualifikationsrahmen für Abschlüsse der Berufsbildung eingestuften Berufsbildungsabschlüsse |  | 2015-06-01 | 2022-02-01 ([AS 2021 869](https://fedlex.data.admin.ch/eli/oc/2021/869)) |
 | [412.106](412.106%20Bundesgesetz%20%C3%BCber%20die%20Eidgen%C3%B6ssische%20Hochschule%20f%C3%BCr%20Berufsbildung%20%28EHB-Gesetz%29.md) | Bundesgesetz vom 25. September 2020 über die Eidgenössische Hochschule für Berufsbildung (EHB-Gesetz) |  | 2021-08-01 | 2022-01-01 ([AS 2021 414](https://fedlex.data.admin.ch/eli/oc/2021/414)) |
