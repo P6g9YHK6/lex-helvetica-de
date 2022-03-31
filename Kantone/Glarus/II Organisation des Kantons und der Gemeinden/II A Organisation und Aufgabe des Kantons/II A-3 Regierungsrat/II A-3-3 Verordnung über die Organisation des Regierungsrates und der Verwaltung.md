@@ -4,7 +4,7 @@ nr: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 short: "Regierungs- und Verwaltungsorganisationsverordnung; RVOV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.3.3"
-version_date: "2022-01-01"
+version_date: "2022-04-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.01.2022)
+Vom 21.03.2006 (Stand 01.04.2022)
 
 Der Regierungsrat,
 
@@ -594,14 +594,14 @@ verordnet:
 
 - a. Departementssekretariat
   - 0.1. Beschwerdewesen
-  - 0.2. Stiftungsaufsicht
+  - 0.2. …
   - 0.3. Gemeindefragen
   - 0.4. Entschädigungsbehörde Opferhilfegesetz
-  - 0.5. Schlichtungsbehörde für Mietverhältnisse (administrativ zugewiesen)
+  - 0.5. …
   - 0.6. Einigungsstelle (administrativ zugewiesen)
 - b. Hauptabteilung Wirtschaft und Arbeit
   - 0.1. Kontaktstelle für Wirtschaft
-  - 0.2. Handelsregister
+  - 0.2. Handelsregister mit Stiftungsaufsicht
   - 0.3. Kantonale Zentralstelle für wirtschaftliche Landesversorgung
   - 1. Abteilung Arbeit
   - 1.1. Kantonale Amtsstelle Arbeit
