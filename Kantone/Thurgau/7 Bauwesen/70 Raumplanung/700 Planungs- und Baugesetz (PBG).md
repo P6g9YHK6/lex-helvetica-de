@@ -4,7 +4,7 @@ nr: "700"
 title: "Planungs- und Baugesetz"
 short: "PBG"
 link: "https://www.rechtsbuch.tg.ch/app/de/texts_of_law/700"
-version_date: "2018-01-01"
+version_date: "2022-04-01"
 type: "Gesetz"
 adopted: "2011-12-21"
 in_force_since: "2002-04-01"
@@ -17,7 +17,7 @@ PBG
 
 (PBG)
 
-vom 21.12.2011 (Stand 01.01.2018)
+vom 21.12.2011 (Stand 01.04.2022)
 
 ## 1. Teil: Allgemeine Bestimmungen
 
@@ -843,7 +843,7 @@ vom 21.12.2011 (Stand 01.01.2018)
 - 8. Aussenantennen für den Empfang;
 - 9. unbeleuchtete Eigenreklameanlagen mit einer Fläche bis zu 1.00 m²;
 - 10. geringfügige Änderungen an Fassaden und im Innern bestehender Gebäude;
-- 11. Festhütten und Zelte bis zu einer Standdauer von 14 Tagen;
+- 11. Fahrnisbauten bis zu einer Standdauer von insgesamt 90 Tagen pro Kalenderjahr und über den Jahreswechsel nicht länger als drei Monate am Stück. Bei einer Standdauer von mehr als 14 Tagen ist das Vorhaben bis spätestens 14 Tage vor Errichtung der Gemeindebehörde anzuzeigen;
 - 12. das Abstellen von einzelnen Wohnwagen und Booten bis zu einer Dauer von sechs Monaten, sofern die Nachbarschaft nicht übermässig beeinträchtigt wird.
 
 <sup>2</sup> Bestehen Anzeichen dafür, dass keine baubewilligungsfreie Baute gemäss Abs. 1 erstellt wird, verlangt die Gemeindebehörde die Einreichung eines Baugesuchs.
