@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -16,5 +16,6 @@
 | [413.141](413.141%20Verordnung%20%C3%BCber%20die%20Erg%C3%A4nzungspr%C3%BCfung%202022%20f%C3%BCr%20die%20Zulassung%20von%20Inhaberinnen%20und%20Inhabern%20eines%E2%80%A6.md) | Verordnung vom 18. März 2022 über die Ergänzungsprüfung 2022 für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Verordnung Passerellen-Ergänzungsprüfung 2022) |  | 2022-04-01 | 2022-04-01 ([AS 2022 194](https://fedlex.data.admin.ch/eli/oc/2022/194)) |
 | [413.16](413.16%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20kantonalen%20gymnasialen%20Maturit%C3%A4tspr%C3%BCfungen%202020%20angesichts%E2%80%A6.md) | Verordnung vom 29. April 2020 über die Durchführung der kantonalen gymnasialen Maturitätsprüfungen 2020 angesichts der Pandemie des Coronavirus (COVID-19-Verordnung gymnasiale Maturitätsprüfungen) |  | 2020-04-30 | 2020-04-30 ([AS 2020 1399](https://fedlex.data.admin.ch/eli/oc/2020/274)) |
 | [413.16](413.16%20Verordnung%20%C3%BCber%20die%20kantonalen%20gymnasialen%20Maturit%C3%A4tspr%C3%BCfungen%202021%20im%20Zusammenhang%E2%80%A6.md) | Verordnung vom 12. März 2021 über die kantonalen gymnasialen Maturitätsprüfungen 2021 im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Verordnung gymnasiale Maturitätsprüfungen 2021) |  | 2021-04-01 | 2021-04-01 ([AS 2021 159](https://fedlex.data.admin.ch/eli/oc/2021/159)) |
+| [413.16](413.16%20Verordnung%20%C3%BCber%20die%20kantonalen%20gymnasialen%20Maturit%C3%A4tspr%C3%BCfungen%202022%20im%20Zusammenhang%E2%80%A6.md) | Verordnung vom 18. März 2022 über die kantonalen gymnasialen Maturitätsprüfungen 2022 im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Verordnung gymnasiale Maturitätsprüfungen 2022) |  | 2022-04-01 | 2022-04-01 ([AS 2022 195](https://fedlex.data.admin.ch/eli/oc/2022/195)) |
 | [413.17](413.17%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20schweizerischen%20Maturit%C3%A4tspr%C3%BCfung%202020%20angesichts%20der%20Pandemie%E2%80%A6.md) | Verordnung vom 13. Mai 2020 über die Durchführung der schweizerischen Maturitätsprüfung 2020 angesichts der Pandemie des Coronavirus (Covid-19-Verordnung schweizerische Maturitätsprüfung) |  | 2020-05-14 | 2020-05-14 ([AS 2020 1581](https://fedlex.data.admin.ch/eli/oc/2020/321)) |
 | [413.17](413.17%20Verordnung%20%C3%BCber%20die%20schweizerische%20Maturit%C3%A4tspr%C3%BCfung%202021%20im%20Zusammenhang%20mit%20der%20Covid-19-Epidemie%E2%80%A6.md) | Verordnung vom 12. März 2021 über die schweizerische Maturitätsprüfung 2021 im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Verordnung schweizerische Maturitätsprüfung 2021) |  | 2021-04-01 | 2021-04-01 ([AS 2021 160](https://fedlex.data.admin.ch/eli/oc/2021/160)) |
