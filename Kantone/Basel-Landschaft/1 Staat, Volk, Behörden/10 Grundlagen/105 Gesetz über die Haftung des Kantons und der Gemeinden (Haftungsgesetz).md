@@ -4,7 +4,7 @@ nr: "105"
 title: "Gesetz über die Haftung des Kantons und der Gemeinden"
 short: "Haftungsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/105"
-version_date: "2017-02-01"
+version_date: "2022-04-01"
 type: "Gesetz"
 adopted: "2008-04-24"
 in_force_since: "1995-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Haftungsgesetz)
 
-Vom 24.04.2008 (Stand 01.02.2017)
+Vom 24.04.2008 (Stand 01.04.2022)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -39,7 +39,7 @@ beschliesst:[^preamble-2]
 - c. Inhaberin oder Inhaber eines anderen Nebenamtes ist;
 - c<sup>bis</sup>. Angehörige oder Angehöriger der Feuerwehr ist;
 - d. Mitglied des Regierungsrates oder von exekutiven Organen und Behörden gemäss Gemeindegesetz ist;
-- e. Ombudsman ist.
+- e. Ombudsperson ist.
 
 ### § 2 Anzuwendendes Recht <a id="art-2"></a>
 
@@ -104,7 +104,7 @@ beschliesst:[^preamble-2]
 - a. die sachlich zuständige Direktion für die Kantonsverwaltung;
 - b. …
 - c. die Geschäftsleitung des Kantonsgerichts für die Gerichte;
-- d. der Ombudsman für die Ombudsstelle;
+- d. die Ombudsperson für die Ombudsstelle;
 - e. die jeweilige Gemeindeverwaltung für kommunale Angelegenheiten;
 - f. die jeweilige juristische Person des öffentlichen Rechts für ihre Angelegenheiten.
 
@@ -175,7 +175,7 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Abweichend von Abs. 1 ist zuständig:
 
-- a. der Landrat bei Forderungen gegen Mitglieder des Regierungsrats oder gegen den Ombudsman;
+- a. der Landrat bei Forderungen gegen Mitglieder des Regierungsrats oder gegen die Ombudsperson;
 - b. die Geschäftsleitung des Kantonsgerichts bei Forderungen gegen Mitglieder der Gerichte der unteren Instanzen
 - c. der Gemeinderat bei Forderungen gegen Mitarbeitende der Gemeinden und Mitglieder von Behörden der Gemeinden;
 - d. der Regierungsrat bei Forderungen gegen Mitglieder des Gemeinderats.
@@ -243,7 +243,7 @@ Fundstelle: GS 36.0732
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/9911)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/12362)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -256,3 +256,7 @@ Fundstelle: GS 36.0732
 | 22.09.2016 | 01.02.2017 | § 7 Abs. 1<sup>bis</sup> | eingefügt | GS 2016.075 |
 | 22.09.2016 | 01.02.2017 | § 7 Abs. 3, Bst. b. | aufgehoben | GS 2016.075 |
 | 22.09.2016 | 01.02.2017 | Anhang 1 | Name und Inhalt geändert | GS 2016.075 |
+| 13.01.2022 | 01.04.2022 | § 1 Abs. 2, Bst. e. | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 7 Abs. 3, Bst. d. | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | § 19 Abs. 2, Bst. a. | geändert | GS 2022.043 |
+| 13.01.2022 | 01.04.2022 | Anhang 1 | Inhalt geändert | GS 2022.043 |
