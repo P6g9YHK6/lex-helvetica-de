@@ -3,7 +3,7 @@ canton: "BL"
 nr: "311"
 title: "Finanzkontrollgesetz Basel-Landschaft"
 link: "https://bl.clex.ch/app/de/texts_of_law/311"
-version_date: "2018-01-01"
+version_date: "2022-04-01"
 type: "Gesetz"
 adopted: "2008-12-10"
 in_force_since: "2009-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Finanzkontrollgesetz Basel-Landschaft
 
-Vom 10.12.2008 (Stand 01.01.2018)
+Vom 10.12.2008 (Stand 01.04.2022)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -37,7 +37,7 @@ beschliesst[^preamble-2]
 
 <sup>2</sup> Die Finanzkontrolle ist fachlich unabhängig und selbstständig.
 
-<sup>3</sup> Der Landrat, der Regierungsrat, die Landeskanzlei, der Ombudsman, die Datenschutz-Aufsichtsstelle, das Kantonsgericht, die verwaltungsexternen Organisationen und die Finanzkontrolle sorgen dafür, dass alles unterlassen wird, was die Unabhängigkeit der Finanzkontrolle gefährden könnte.
+<sup>3</sup> Der Landrat, der Regierungsrat, die Landeskanzlei, die Ombudsperson, die Datenschutz-Aufsichtsstelle, das Kantonsgericht, die verwaltungsexternen Organisationen und die Finanzkontrolle sorgen dafür, dass alles unterlassen wird, was die Unabhängigkeit der Finanzkontrolle gefährden könnte.
 
 <sup>4</sup> Niemand ist befugt, der Finanzkontrolle in ihrem Aufsichtsbereich Revisionen zu untersagen.
 
@@ -154,7 +154,7 @@ beschliesst[^preamble-2]
 <sup>1</sup> Der Finanzaufsicht durch die Finanzkontrolle unterliegen vorbehältlich Spezialbestimmungen in anderen Gesetzen:
 
 - a. das Rechnungswesen des Landrates;
-- b. der Ombudsman;
+- b. die Ombudsperson;
 - c. die Datenschutz-Aufsichtsstelle;
 - d. die Landeskanzlei;
 - e. die Direktionen und deren Dienststellen;
@@ -251,7 +251,7 @@ beschliesst[^preamble-2]
 
 ### § 25 Dokumentation <a id="art-25"></a>
 
-<sup>1</sup> Beschlüsse und Verfügungen des Landrates, der Regierung, der Direktionen, der Landeskanzlei, des Ombudsmans und der Datenschutz-Aufsichtsstelle, die den Finanzhaushalt des Kantons betreffen, sind der Finanzkontrolle und der Finanz- und Kirchendirektion unaufgefordert und ohne Verzug zuzustellen. Die Finanzkontrolle kann Ausnahmen zulassen.
+<sup>1</sup> Beschlüsse und Verfügungen des Landrats, des Regierungsrats, der Direktionen, der Landeskanzlei, der Ombudsperson und der Datenschutz-Aufsichtsstelle, die den Finanzhaushalt des Kantons betreffen, sind der Finanzkontrolle und der Finanz- und Kirchendirektion unaufgefordert und ohne Verzug zuzustellen. Die Finanzkontrolle kann Ausnahmen zulassen.
 
 <sup>2</sup> Die Landeskanzlei stellt alle Beschlüsse des Regierungsrates und des Landrates, die den Finanzhaushalt betreffen, der Finanzkontrolle und der Finanz- und Kirchendirektion zu.
 
@@ -307,4 +307,4 @@ GS 36.1117
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2715)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/12370)
