@@ -4,7 +4,7 @@ nr: "161"
 title: "Verordnung zum Gesetz über den Finanzhaushalt der Gemeinden"
 short: "FHGV"
 link: "https://srl.lu.ch/app/de/texts_of_law/161"
-version_date: "2018-01-01"
+version_date: "2022-04-01"
 type: "Verordnung"
 adopted: "2017-01-10"
 in_force_since: "2018-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FHGV)
 
-vom 10.01.2017 (Stand 01.01.2018)
+vom 10.01.2017 (Stand 01.04.2022)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -63,11 +63,11 @@ beschliesst:
 <sup>1</sup> Für die Finanzkennzahlen gelten die folgenden Bandbreiten:
 
 - a. Der Nettoverschuldungsquotient soll 150 Prozent nicht übersteigen.
-- b. Der Selbstfinanzierungsgrad soll im Durchschnitt von fünf Jahren mindestens 80 Prozent erreichen, wenn die Nettoschuld pro Einwohner und Einwohnerin mehr als das kantonale Mittel beträgt.
+- b. Der Selbstfinanzierungsgrad in der Jahresrechnung soll im Durchschnitt von fünf Jahren (Rechnungsjahr und vier Vorjahre) mindestens 80 Prozent erreichen, wenn die Nettoschuld pro Einwohner und Einwohnerin mehr als 1500 Franken beträgt. Im Aufgaben- und Finanzplan soll der Selbstfinanzierungsgrad im Durchschnitt des Budgetjahres und der drei Planjahre mindestens 80 Prozent erreichen, wenn die Nettoschuld pro Einwohner und Einwohnerin mehr als 1500 Franken beträgt.
 - c. Der Zinsbelastungsanteil soll 4 Prozent nicht übersteigen.
-- d. Die Nettoschuld in Franken pro Einwohner und Einwohnerin soll das Zweifache des kantonalen Mittels nicht übersteigen.
-- e. Die Nettoschuld ohne Spezialfinanzierungen in Franken pro Einwohner und Einwohnerin soll das Zweifache des kantonalen Mittels nicht übersteigen.
-- f. Der Selbstfinanzierungsanteil soll sich auf mindestens 10 Prozent belaufen, wenn die Nettoschuld pro Einwohner und Einwohnerin mehr als das kantonale Mittel beträgt.
+- d. Die Nettoschuld pro Einwohner und Einwohnerin soll 2500 Franken nicht übersteigen.
+- e. Die Nettoschuld ohne Spezialfinanzierungen pro Einwohner und Einwohnerin soll 3000 Franken nicht übersteigen.
+- f. Der Selbstfinanzierungsanteil soll sich auf mindestens 10 Prozent belaufen, wenn die Nettoschuld pro Einwohner und Einwohnerin mehr als 1500 Franken beträgt.
 - g. Der Kapitaldienstanteil soll 15 Prozent nicht übersteigen.
 - h. Der Bruttoverschuldungsanteil soll 200 Prozent nicht übersteigen.
 
@@ -454,10 +454,14 @@ G 2017-006
 
 ## Anhänge
 
-- [Anhang 1: Anlagekategorien und Nutzungsdauern der Anlagebuchhaltung (§§ 37 und 38)](https://srl.lu.ch/api/annex_document_dictionaries/709)
+- [Anhang 1: Anlagekategorien und Nutzungsdauern der Anlagebuchhaltung (§§ 37 und 38)](https://srl.lu.ch/api/annex_document_dictionaries/3472)
 
 ## Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 10.01.2017 | 01.01.2018 | Erlass | Erstfassung | G 2017-006 |
+| 08.03.2022 | 01.04.2022 | § 3 Abs. 1, b. | geändert | G 2022-013 |
+| 08.03.2022 | 01.04.2022 | § 3 Abs. 1, d. | geändert | G 2022-013 |
+| 08.03.2022 | 01.04.2022 | § 3 Abs. 1, e. | geändert | G 2022-013 |
+| 08.03.2022 | 01.04.2022 | § 3 Abs. 1, f. | geändert | G 2022-013 |
