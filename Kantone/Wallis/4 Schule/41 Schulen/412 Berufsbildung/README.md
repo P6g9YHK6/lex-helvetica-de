@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [412.1](412.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Berufsbildung%20%28EGBBG%29.md) | Einführungsgesetz zum Bundesgesetz über die Berufsbildung | EGBBG | 1996-05-01 | 2012-01-01 |
+| [412.1](412.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Berufsbildung%20%28EGBBG%29.md) | Einführungsgesetz zum Bundesgesetz über die Berufsbildung | EGBBG | 1996-05-01 | 2022-04-22 ([VS 2022-057](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1822/pdf_file)) |
 | [412.100](412.100%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20des%20Bundesgesetzes%20%C3%BCber%20die%20Berufsbildung%20%28VOEGBBG%29.md) | Verordnung zum Einführungsgesetz des Bundesgesetzes über die Berufsbildung | VOEGBBG | 1996-07-01 | 2012-09-01 |
 | [412.101](412.101%20Verordnung%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20und%20die%20Besoldung%20der%20Berufsschullehrer%20der%20%C3%BCberbetrieblichen%E2%80%A6.md) | Verordnung über das Dienstverhältnis und die Besoldung der Berufsschullehrer der überbetrieblichen Kurse, die in den kantonalen Berufsfachschulen organisiert werden |  | 2005-08-01 | 2013-09-01 |
 | [412.102](412.102%20Beschluss%20betreffend%20die%20Entsch%C3%A4digung%20der%20Branchenkommiss%C3%A4re%20und%20der%20Experten%20im%20Rahmen%E2%80%A6.md) | Beschluss betreffend die Entschädigung der Branchenkommissäre und der Experten im Rahmen der Qualifikationsverfahren |  | 2011-09-01 | 2011-09-01 |
