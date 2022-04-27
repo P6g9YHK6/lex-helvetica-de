@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 62](https://img.shields.io/badge/Erlasse-62-A3261F)
+![Erlasse: 63](https://img.shields.io/badge/Erlasse-63-A3261F)
 
 ## Bereiche
 
@@ -53,6 +53,7 @@
 | [0.974.247.2](0.974.247.2%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Republik%20Kenia%20%281970%29.md) | Abkommen vom 5. Mai 1970 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Kenia |  | 1970-05-05 | 1970-05-05 ([AS 1970 927](https://fedlex.data.admin.ch/eli/oc/1970/927_927_927)) |
 | [0.974.247.4](0.974.247.4%20Abkommen%20mit%20der%20Regierung%20der%20Kirgisischen%20Republik%20%C3%BCber%20technische%20und%20finanzielle%E2%80%A6%20%282002%29.md) | Abkommen vom 23. Oktober 2002 zwischen dem Schweizerischen Bundesrat und der Regierung der Kirgisischen Republik über technische und finanzielle Zusammenarbeit sowie humanitäre Hilfe |  | 2003-08-05 | 2003-08-05 ([AS 2004 1349](https://fedlex.data.admin.ch/eli/oc/2004/160)) |
 | [0.974.247.5](0.974.247.5%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Kosovo%20%C3%BCber%20technische%20und%20finanzielle%20Zusammenarbeit%E2%80%A6%20%282010%29.md) | Abkommen vom 6. Oktober 2010 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Kosovo über technische und finanzielle Zusammenarbeit sowie humanitäre Hilfe |  | 2010-12-16 | 2010-12-16 ([AS 2011 625](https://fedlex.data.admin.ch/eli/oc/2011/95)) |
+| [0.974.248.1](0.974.248.1%20Rahmenabkommen%20mit%20der%20Regierung%20der%20Demokratischen%20Volksrepublik%20Laos%20betreffend%20technische%E2%80%A6%20%282021%29.md) | Rahmenabkommen vom 4. August 2021 zwischen dem Schweizerischen Bundesrat und der Regierung der Demokratischen Volksrepublik Laos betreffend technische, kulturelle, finanzielle und wirtschaftliche Zusammenarbeit und humanitäre Hilfe |  | 2022-04-28 | 2022-04-28 ([AS 2022 351](https://fedlex.data.admin.ch/eli/oc/2022/351)) |
 | [0.974.254.12](0.974.254.12%20Abkommen%20%C3%BCber%20die%20technische%20Zusammenarbeit%20mit%20der%20Republik%20Mali%20%28mit%20Briefwechsel%29.md) | Abkommen vom 6. Oktober 1977 über die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Mali (mit Briefwechsel) |  | 1977-10-06 | 1977-10-06 ([AS 1978 477](https://fedlex.data.admin.ch/eli/oc/1978/477_477_477)) |
 | [0.974.254.9](0.974.254.9%20Rahmenabkommen%20mit%20der%20Regierung%20des%20K%C3%B6nigreichs%20Marokko%20betreffend%20die%20technische%2C%20finanzielle%E2%80%A6%20%282013%29.md) | Rahmenabkommen vom 6. September 2013 zwischen dem Schweizerischen Bundesrat und der Regierung des Königreichs Marokko betreffend die technische, finanzielle und humanitäre Zusammenarbeit |  | 2013-09-06 | 2013-09-06 ([AS 2013 3617](https://fedlex.data.admin.ch/eli/oc/2013/679)) |
 | [0.974.256.5](0.974.256.5%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Moldau%20%C3%BCber%20die%20humanit%C3%A4re%20Hilfe%20und%20die%20technische%E2%80%A6%20%282001%29.md) | Abkommen vom 20. September 2001 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Republik Moldau über die humanitäre Hilfe und die technische Zusammenarbeit |  | 2002-01-30 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
