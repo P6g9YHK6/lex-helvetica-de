@@ -2,12 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [862.61](862.61%20Verordnung%20%C3%BCber%20die%20kantonalen%20p%C3%A4dagogischen%20und%20sozialp%C3%A4dagogischen%20Institutionen%E2%80%A6%20%28PSIV%29.md) | Verordnung über die kantonalen pädagogischen und sozialpädagogischen Institutionen der Gesundheits- und Fürsorgedirektion | PSIV | 2006-04-01 | 2021-08-01 |
 | [862.71](862.71%20Regierungsratsbeschluss%20betreffend%20den%20Beitritt%20des%20Kantons%20Bern%20zur%20Interkantonalen%E2%80%A6%20%28IVSE%29.md) | Regierungsratsbeschluss betreffend den Beitritt des Kantons Bern zur Interkantonalen Vereinbarung für Soziale Einrichtungen (IVSE) |  | 2006-01-01 | 2021-08-01 ([BE 21-057](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3923/pdf_file)) |
 | [862.71-1](862.71-1%20Interkantonale%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%20%28IVSE%29.md) | Interkantonale Vereinbarung für soziale Einrichtungen | IVSE | 2008-01-01 | 2020-06-01 |
