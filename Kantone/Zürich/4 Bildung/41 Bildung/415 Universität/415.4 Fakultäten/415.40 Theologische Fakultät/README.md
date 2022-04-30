@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [415.405.1](415.405.1%20Rahmenverordnung%20%C3%BCber%20die%20Bachelor-%20und%20Masterstudieng%C3%A4nge%20an%20der%20Theologischen%E2%80%A6%20%28RVO%20TRF%29.md) | Rahmenverordnung über die Bachelor- und Masterstudiengänge an der Theologischen und Religionswissenschaftlichen Fakultät der Universität Zürich | RVO TRF | 2006-09-01 | 2019-08-01 |
 | [415.405.6](415.405.6%20Rahmenverordnung%20f%C3%BCr%20die%20Joint%20Degree%20Master-Studieng%C3%A4nge%20der%20Theologischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%E2%80%A6.md) | Rahmenverordnung für die Joint Degree Master-Studiengänge der Theologischen Fakultät der Universität Zürich und in- und ausländischen Partnerfakultäten |  | 2010-06-01 | 2010-06-01 |
 | [415.408](415.408%20Habilitationsordnung%20der%20Theologischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28HabilO%20ThF%29.md) | Habilitationsordnung der Theologischen Fakultät der Universität Zürich | HabilO ThF | 2003-01-01 | 2003-01-01 |
+| [415.409](415.409%20Verordnung%20%C3%BCber%20die%20Titularprofessur%20an%20der%20Theologischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28TPV%20ThF%29.md) | Verordnung über die Titularprofessur an der Theologischen Fakultät der Universität Zürich | TPV ThF | 2022-05-01 | 2022-05-01 |
