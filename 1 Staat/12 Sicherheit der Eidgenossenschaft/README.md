@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -27,3 +27,4 @@
 | [122](122%20Bundesgesetz%20%C3%BCber%20das%20Verbot%20der%20Gruppierungen%20%C2%ABAl-Qa%C3%AFda%C2%BB%20und%20%C2%ABIslamischer%20Staat%C2%BB%20sowie%20verwandter%E2%80%A6.md) | Bundesgesetz vom 12. Dezember 2014 über das Verbot der Gruppierungen «Al-Qaïda» und «Islamischer Staat» sowie verwandter Organisationen |  | 2015-01-01 | 2019-01-01 ([AS 2018 3345](https://fedlex.data.admin.ch/eli/oc/2018/542)) |
 | [124](124%20Verordnung%20%C3%BCber%20den%20Einsatz%20von%20privaten%20Sicherheitsunternehmen%20f%C3%BCr%20Schutzaufgaben%20durch%E2%80%A6.md) | Verordnung vom 24. Juni 2015 über den Einsatz von privaten Sicherheitsunternehmen für Schutzaufgaben durch Bundesbehörden (Verordnung über den Einsatz von Sicherheitsunternehmen, VES) | VES | 2015-09-01 | 2015-10-20 ([AS 2015 3975](https://fedlex.data.admin.ch/eli/oc/2015/668)) |
 | [125](125%20Verordnung%20%C3%BCber%20das%20Tragen%20ausl%C3%A4ndischer%20Uniformen%20in%20der%20Schweiz%20und%20schweizerischer%E2%80%A6.md) | Verordnung vom 4. November 1970 über das Tragen ausländischer Uniformen in der Schweiz und schweizerischer Militäruniformen im Ausland |  | 1971-01-01 | 2001-10-01 ([AS 2001 2323](https://fedlex.data.admin.ch/eli/oc/2001/338)) |
+| [128](128%20Bundesgesetz%20%C3%BCber%20die%20Informationssicherheit%20beim%20Bund%20%28Informationssicherheitsgesetz%2C%20ISG%29.md) | Bundesgesetz über die Informationssicherheit beim Bund (Informationssicherheitsgesetz, ISG) | ISG | 2022-05-01 | 2022-05-01 ([AS 2022 232](https://fedlex.data.admin.ch/eli/oc/2022/232)) |
