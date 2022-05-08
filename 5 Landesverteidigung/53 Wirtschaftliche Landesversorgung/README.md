@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Bereiche
 
@@ -12,7 +12,7 @@
 | [531.2](531.2%20Vorratshaltung/) | Vorratshaltung | <details><summary>15 Erlasse, Inhalt anzeigen</summary>📂 <a href="531.2%20Vorratshaltung/531.21%20Pflichtlagerhaltung/">531.21</a> Pflichtlagerhaltung (15)</details> |
 | [531.3](531.3%20Nutzung%20einheimischer%20Ressourcen/) | Nutzung einheimischer Ressourcen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="531.3%20Nutzung%20einheimischer%20Ressourcen/531.32%20Verordnung%20%C3%BCber%20die%20Sicherstellung%20der%20Trinkwasserversorgung%20in%20schweren%20Mangellagen%20%28VTM%29.md">531.32</a> Verordnung vom 19. August 2020 über die Sicherstellung der Trinkwasserversorgung in schweren Mangellagen (VTM)<br>📄 <a href="531.3%20Nutzung%20einheimischer%20Ressourcen/531.35%20Verordnung%20%C3%BCber%20die%20Organisation%20zur%20Sicherstellung%20der%20wirtschaftlichen%20Landesversorgung%E2%80%A6%20%28VOEW%29.md">531.35</a> Verordnung vom 10. Mai 2017 über die Organisation zur Sicherstellung der wirtschaftlichen Landesversorgung im Bereich der Elektrizitätswirtschaft (VOEW)</details> |
 | [531.4](531.4%20Transporte/) | Transporte | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="531.4%20Transporte/531.40%20Verordnung%20%C3%BCber%20vorrangige%20Transporte%20in%20Ausnahmesituationen%20%28VVTA%29.md">531.40</a> Verordnung vom 28. August 2019 über vorrangige Transporte in Ausnahmesituationen (VVTA)<br>📄 <a href="531.4%20Transporte/531.44%20Verordnung%20%C3%BCber%20die%20Verb%C3%BCrgung%20von%20Darlehen%20zur%20Finanzierung%20schweizerischer%20Hochseeschiffe.md">531.44</a> Verordnung vom 14. Juni 2002 über die Verbürgung von Darlehen zur Finanzierung schweizerischer Hochseeschiffe</details> |
-| [531.8](531.8%20Vorbereitungsmassnahmen/) | Vorbereitungsmassnahmen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="531.8%20Vorbereitungsmassnahmen/531.215.32%20Verordnung%20%C3%BCber%20die%20Meldestelle%20f%C3%BCr%20lebenswichtige%20Humanarzneimittel.md">531.215.32</a> Verordnung vom 12. August 2015 über die Meldestelle für lebenswichtige Humanarzneimittel</details> |
+| [531.8](531.8%20Vorbereitungsmassnahmen/) | Vorbereitungsmassnahmen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="531.8%20Vorbereitungsmassnahmen/531.215.32%20Verordnung%20%C3%BCber%20die%20Meldestelle%20f%C3%BCr%20lebenswichtige%20Humanarzneimittel.md">531.215.32</a> Verordnung vom 12. August 2015 über die Meldestelle für lebenswichtige Humanarzneimittel<br>📄 <a href="531.8%20Vorbereitungsmassnahmen/531.81%20Verordnung%20%C3%BCber%20die%20Organisation%20zur%20Sicherstellung%20der%20wirtschaftlichen%20Landesversorgung%E2%80%A6%20%28VOGW%29.md">531.81</a> Verordnung vom 4. Mai 2022 über die Organisation zur Sicherstellung der wirtschaftlichen Landesversorgung im Bereich der Gaswirtschaft (VOGW)</details> |
 
 ## Erlasse
 
