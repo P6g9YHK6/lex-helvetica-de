@@ -4,7 +4,7 @@ nr: "400"
 title: "Raumplanungs- und Baugesetz"
 short: "RBG"
 link: "https://bl.clex.ch/app/de/texts_of_law/400"
-version_date: "2020-04-01"
+version_date: "2022-05-15"
 type: "Gesetz"
 adopted: "1998-01-08"
 in_force_since: "2006-09-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (RBG)
 
-Vom 08.01.1998 (Stand 01.04.2020)
+Vom 08.01.1998 (Stand 15.05.2022)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -997,7 +997,7 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Ohne schriftliche Zustimmung der Nachbarschaft müssen höhere Stützmauern und Einfriedigungen um das doppelte Mass ihrer Überhöhung von der Grenze zurückgestellt werden.
 
-<sup>3</sup> Für Stützmauern und Einfriedigungen, die keinen Durchblick gewähren und die Höhe von 2,5 m überschreiten, gelten die Abstandsvorschriften zwischen Nachbargundstücken.
+<sup>3</sup> Für Stützmauern und Einfriedigungen, die keinen Durchblick gewähren und die Höhe von 2,5 m überschreiten, gelten die Abstandsvorschriften zwischen Nachbargrundstücken.
 
 <sup>4</sup> Die Höhe der Stützmauern und Einfriedigungen wird vom tiefer liegenden Terrain gemessen.
 
@@ -1223,6 +1223,13 @@ beschliesst:[^preamble-2]
 #### § 109 Bestehende zonenfremde Bauten und Anlagen <a id="art-109"></a>
 
 <sup>1</sup> Bestehende, rechtmässig erstellte, aber zonenfremd gewordene Bauten und Anlagen, namentlich für Dienstleistungen, Industrie und Gewerbe, dürfen erhalten, angemessen erweitert, umgebaut oder in ihrem Zweck teilweise geändert werden, wenn ihre Einwirkungen auf die Nachbarschaft gleich bleiben oder reduziert werden.
+
+#### § 109a Bestehende Bauten und Anlagen im Gewässerraum <a id="art-109a"></a>
+
+<sup>1</sup> Bestehende, rechtmässig erstellte Bauten und Anlagen im Gewässerraum dürfen:
+
+- a. erhalten werden;
+- b. angemessen erweitert, umgebaut oder in ihrem Zweck geändert werden, wenn dadurch die Funktionen des Gewässerraums nicht zusätzlich beeinträchtigt und im Übrigen die Bedingungen von § 109 eingehalten werden.
 
 #### § 110 Bestehende bauvorschriftswidrige Bauten und Anlagen <a id="art-110"></a>
 
@@ -1676,8 +1683,8 @@ Fundstelle: GS 33.0289
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/17154)
-- [Anhang 2: Skizzen IVHB-RBG](https://bl.clex.ch/api/annex_document_dictionaries/17155)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/17176)
+- [Anhang 2: Skizzen IVHB-RBG](https://bl.clex.ch/api/annex_document_dictionaries/17177)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1766,3 +1773,6 @@ Fundstelle: GS 33.0289
 | 12.12.2019 | 01.04.2020 | § 13f | eingefügt | GS 2020.018 |
 | 12.12.2019 | 01.04.2020 | Anhang 1 | Inhalt geändert | GS 2020.018 |
 | 12.12.2019 | 01.04.2020 | Anhang 2 | Inhalt geändert | GS 2020.018 |
+| 15.12.2021 | 15.05.2022 | § 109a | eingefügt | GS 2022.049 |
+| 15.12.2021 | 15.05.2022 | Anhang 1 | Inhalt geändert | GS 2022.049 |
+| 15.12.2021 | 15.05.2022 | Anhang 2 | Inhalt geändert | GS 2022.049 |
