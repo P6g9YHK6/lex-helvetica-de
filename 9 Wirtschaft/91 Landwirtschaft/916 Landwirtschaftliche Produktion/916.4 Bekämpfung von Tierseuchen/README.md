@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -20,7 +20,6 @@
 | [916.441.22](916.441.22%20Verordnung%20%C3%BCber%20tierische%20Nebenprodukte%20%28VTNP%29.md) | Verordnung vom 25. Mai 2011 über tierische Nebenprodukte (VTNP) | VTNP | 2011-07-01 | 2022-01-01 ([AS 2021 751](https://fedlex.data.admin.ch/eli/oc/2021/751)) |
 | [916.443.10](916.443.10%20Verordnung%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Tieren%20und%20Tierprodukten%20im%20Verkehr%E2%80%A6%20%28EDAV-DS%29.md) | Verordnung vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS) | EDAV-DS | 2016-01-01 | 2022-01-01 ([AS 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [916.443.102.1](916.443.102.1%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Avi%C3%A4ren%20Influenza%20aus%E2%80%A6.md) | Verordnung des BLV vom 15. Oktober 2021 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union sowie Nordirland |  | 2021-10-19 | 2022-05-07 ([AS 2022 279](https://fedlex.data.admin.ch/eli/oc/2022/279)) |
-| [916.443.105](916.443.105%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Verschleppung%20der%20Equinen%20Infekti%C3%B6sen%20An%C3%A4mie%E2%80%A6.md) | Verordnung des BLV vom 15. Juni 2020 über Massnahmen zur Verhinderung der Verschleppung der Equinen Infektiösen Anämie aus Rumänien |  | 2020-07-15 | 2020-07-15 ([AS 2020 2617](https://fedlex.data.admin.ch/eli/oc/2020/482)) |
 | [916.443.105.3](916.443.105.3%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20des%20Kleinen%20Beutenk%C3%A4fers%20aus%E2%80%A6.md) | Verordnung des BLV vom 15. Januar 2015 über Massnahmen zur Verhinderung der Einschleppung des Kleinen Beutenkäfers aus Italien |  | 2015-01-16 | 2019-09-18 ([AS 2019 2947](https://fedlex.data.admin.ch/eli/oc/2019/537)) |
 | [916.443.106](916.443.106%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Tieren%20und%20Tierprodukten%E2%80%A6%20%28EDAV-DS-EDI%29.md) | Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI) | EDAV-DS-EDI | 2016-01-01 | 2022-05-14 ([AS 2022 287](https://fedlex.data.admin.ch/eli/oc/2022/287)) |
 | [916.443.107](916.443.107%20Verordnung%20des%20BLV%20%C3%BCber%20Massnahmen%20gegen%20die%20Verschleppung%20der%20Afrikanischen%20Schweinepest%20im%20Verkehr%E2%80%A6.md) | Verordnung des BLV vom 6. August 2021 über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen |  | 2021-08-10 | 2022-04-27 ([AS 2022 255](https://fedlex.data.admin.ch/eli/oc/2022/255)) |
