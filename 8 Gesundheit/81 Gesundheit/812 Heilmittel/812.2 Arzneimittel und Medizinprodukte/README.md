@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -25,3 +25,4 @@
 | [812.214.6](812.214.6%20Verordnung%20%C3%BCber%20die%20Aufsichtsabgabe%20an%20das%20Schweizerische%E2%80%A6%20%28Heilmittel-Aufsichtsabgabeverordnung%29.md) | Verordnung vom 21. September 2018 über die Aufsichtsabgabe an das Schweizerische Heilmittelinstitut (Heilmittel-Aufsichtsabgabeverordnung) |  | 2019-01-01 | 2022-01-01 ([AS 2021 598](https://fedlex.data.admin.ch/eli/oc/2021/598)) |
 | [812.215.4](812.215.4%20Verordnung%20des%20Schweizerischen%20Heilmittelinstituts%20%C3%BCber%20sein%20Personal%20%28Swissmedic-Personalverordnung%29.md) | Verordnung vom 4. Mai 2018 des Schweizerischen Heilmittelinstituts über sein Personal (Swissmedic-Personalverordnung) |  | 2019-01-01 | 2019-01-01 ([AS 2018 3733](https://fedlex.data.admin.ch/eli/oc/2018/595)) |
 | [812.216.2](812.216.2%20Verordnung%20des%20Schweizerischen%20Heilmittelinstituts%20%C3%BCber%20die%20vereinfachte%E2%80%A6%20%28Allergenverordnung%2C%20AllergV%29.md) | Verordnung vom 11. Dezember 2009 des Schweizerischen Heilmittelinstituts über die vereinfachte Zulassung von Allergenpräparaten (Allergenverordnung, AllergV) | AllergV | 2010-03-01 | 2019-01-01 ([AS 2018 3657](https://fedlex.data.admin.ch/eli/oc/2018/590)) |
+| [812.219](812.219%20Verordnung%20%C3%BCber%20In-vitro-Diagnostika%20%28IvDV%29.md) | Verordnung vom 4. Mai 2022 über In-vitro-Diagnostika (IvDV) | IvDV | 2022-05-26 | 2022-05-26 ([AS 2022 291](https://fedlex.data.admin.ch/eli/oc/2022/291)) |
