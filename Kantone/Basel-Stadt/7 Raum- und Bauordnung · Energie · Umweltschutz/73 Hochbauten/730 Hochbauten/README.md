@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,5 +16,4 @@
 | [730.210](730.210%20Kantonale%20Verordnung%20%C3%BCber%20Fuss-%20und%20Wanderwege%20%28KFWV%29.md) | Kantonale Verordnung über Fuss- und Wanderwege | KFWV | 2019-07-11 | 2019-07-11 ([BS RS-BS45-0000000083](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/712/pdf_file)) |
 | [730.310](730.310%20Verordnung%20%C3%BCber%20die%20Erstellung%20von%20Parkpl%C3%A4tzen%20f%C3%BCr%20Personenwagen%20%28Parkplatzverordnung%2C%20PPV%29.md) | Verordnung über die Erstellung von Parkplätzen für Personenwagen | Parkplatzverordnung, PPV | 2003-10-26 | 2013-01-20 |
 | [730.320](730.320%20Verordnung%20%C3%BCber%20die%20Erstellung%20von%20Abstellpl%C3%A4tzen%20f%C3%BCr%20Velos%E2%80%A6%20%28Veloparkplatzverordnung%2C%20VeloPPV%29.md) | Verordnung über die Erstellung von Abstellplätzen für Velos und Mofas | Veloparkplatzverordnung, VeloPPV | 2017-01-29 | 2017-01-29 ([BS 2017-021](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/305/pdf_file)) |
-| [730.400](730.400%20Verordnung%20%C3%BCber%20den%20Abbruch%20und%20die%20Zweckentfremdung%20von%20Wohnraum%20%28VAZW%29.md) | Verordnung über den Abbruch und die Zweckentfremdung von Wohnraum | VAZW | 2014-07-01 | 2018-03-08 |
 | [730.700](730.700%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Kosten%20der%20Beseitigung%20von%20Sprayereien%20an%20privaten%20Liegenschaften.md) | Verordnung über Beiträge an die Kosten der Beseitigung von Sprayereien an privaten Liegenschaften |  | 1996-05-12 | 2017-01-01 ([BS 2017-020](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/306/pdf_file)) |
