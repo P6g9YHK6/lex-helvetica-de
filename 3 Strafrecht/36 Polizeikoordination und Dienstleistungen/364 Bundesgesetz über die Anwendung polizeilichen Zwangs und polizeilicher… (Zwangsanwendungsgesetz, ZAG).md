@@ -3,8 +3,8 @@ sr: "364"
 title: "Bundesgesetz vom 20. März 2008 über die Anwendung polizeilichen Zwangs und polizeilicher Massnahmen im Zuständigkeitsbereich des Bundes (Zwangsanwendungsgesetz, ZAG)"
 short: "ZAG"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/759"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/759/20180101/de"
-version_date: "2018-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/759/20220601/de"
+version_date: "2022-06-01"
 type: "Bundesgesetz"
 adopted: "2008-03-20"
 in_force_since: "2009-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Zwangsanwendungsgesetz, ZAG)
 
-vom 20. März 2008 (Stand am 1. Januar 2018)
+vom 20. März 2008 (Stand am 1. Juni 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -70,9 +70,13 @@ Als polizeilicher Zwang gilt der gegen Personen gerichtete Einsatz von:
 Als polizeiliche Massnahmen gelten:
 
 - a. das kurzfristige Festhalten von Personen;
+- a<sup>bis</sup>.[^art_6-1] die Wegweisung und das Fernhalten von Personen;
 - b. die Durchsuchung von Personen und ihrer persönlichen Effekten;
-- c. die Durchsuchung von Räumen und Fahrzeugen;
+- c.[^art_6-2] die Durchsuchung von Räumen, Gegenständen und Fahrzeugen;
 - d. die Beschlagnahme von Gegenständen.
+
+[^art_6-1]: Eingefügt durch Ziff. I 10 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 ([AS **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [BBl **2019** 4751](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
+[^art_6-2]: Fassung gemäss Ziff. I 10 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 ([AS **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [BBl **2019** 4751](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
 
 ### Art. 7 Zur Anwendung polizeilichen Zwangs und polizeilicher Massnahmen berechtigte Behörden <a id="art-7"></a>
 
@@ -176,6 +180,12 @@ Der Bundesrat hört die Kantone an, bevor er:
 
 <sup>2</sup> Eine Person darf nur solange festgehalten werden, als die Umstände dies erfordern, höchstens aber 24 Stunden.
 
+### Art. 19*a*[^art_19a-1] Wegweisung und Fernhaltung <a id="art-19a"></a>
+
+Personen können von einem Ort vorübergehend weggewiesen oder ferngehalten werden, wenn dies für den Vollzug einer polizeilichen Massnahme erforderlich ist.
+
+[^art_19a-1]: Eingefügt durch Ziff. I 10 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 ([AS **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [BBl **2019** 4751](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
+
 ### Art. 20 Durchsuchen und Abtasten von Personen sowie Untersuchungen im Intimbereich <a id="art-20"></a>
 
 <sup>1</sup> Eine Durchsuchung, die mit Körperkontakten verbunden ist, darf nur von Personen vorgenommen werden, die das gleiche Geschlecht wie die durchsuchte Person haben.
@@ -185,6 +195,16 @@ Der Bundesrat hört die Kantone an, bevor er:
 <sup>3</sup> Die Absätze 1 und 2 gelten nicht für das Abtasten von Personen, bei denen der Verdacht besteht, dass sie Waffen oder gefährliche Gegenstände mit sich führen.
 
 <sup>4</sup> Untersuchungen im Intimbereich von Personen dürfen nur von einem Arzt oder einer Ärztin vorgenommen werden.
+
+### Art. 20*a*[^art_20a-1] Durchsuchung von Räumen, Gegenständen und Fahrzeugen <a id="art-20a"></a>
+
+<sup>1</sup> Räume, Gegenstände und Fahrzeuge können durchsucht werden, wenn sie von einer Person genutzt werden, die die Voraussetzungen einer Durchsuchung erfüllt.
+
+<sup>2</sup> Die Durchsuchung erfolgt nach Möglichkeit in Gegenwart der Person, welche die Sachherrschaft innehat.
+
+<sup>3</sup> Erfolgt sie in Abwesenheit dieser Person, so wird die Durchsuchung dokumentiert.
+
+[^art_20a-1]: Eingefügt durch Ziff. I 10 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 ([AS **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [BBl **2019** 4751](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
 
 ### Art. 21 Beschlagnahme von Gegenständen <a id="art-21"></a>
 
@@ -245,7 +265,7 @@ Eine festgehaltene oder transportierte Person muss durch eine medizinisch geschu
 
 <sup>2</sup> Während des Fluges unterstehen die rückzuführenden Personen und die Begleitpersonen der Bordgewalt des Kommandanten oder der Kommandantin des Luftfahrzeugs.
 
-## 7. Abschnitt: Aus- und Weiterbildung**[^7_abschnitt_aus_und_weiterbildung-1]**
+## 7. Abschnitt: Aus- und Weiterbildung[^7_abschnitt_aus_und_weiterbildung-1]
 
 [^7_abschnitt_aus_und_weiterbildung-1]: Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017, betrifft nur den italienischen Text ([AS **2016** 689](https://fedlex.data.admin.ch/eli/oc/2016/132); [BBl **2013** 3729](https://fedlex.data.admin.ch/eli/fga/2013/823)).
 
