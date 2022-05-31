@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [613.160](613.160%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit.md) | Interkantonale Vereinbarung über die polizeiliche Zusammenarbeit |  | 1977-12-01 | 1977-12-01 |
 | [613.170](613.170%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zum%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%E2%80%A6.md) | Beitritt des Kantons Graubünden zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2015-05-21 |
 | [613.180](613.180%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2015-05-21 |
+| [613.190](613.190%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20Massnahmen%20zur%20Wahrung%20der%20inneren%20Sicherheit%20%28RVzBWIS%29.md) | Verordnung zum Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit | RVzBWIS | 2022-06-01 | 2022-06-01 ([GR 2022-023](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37025/pdf_file)) |
