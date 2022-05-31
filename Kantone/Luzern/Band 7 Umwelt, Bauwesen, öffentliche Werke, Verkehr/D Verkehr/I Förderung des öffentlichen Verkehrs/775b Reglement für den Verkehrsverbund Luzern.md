@@ -3,7 +3,7 @@ canton: "LU"
 nr: "775b"
 title: "Reglement für den Verkehrsverbund Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/775b"
-version_date: "2022-01-01"
+version_date: "2022-06-01"
 type: "Reglement"
 adopted: "2010-01-08"
 in_force_since: "2004-04-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Reglement für den Verkehrsverbund Luzern
 
-vom 08.01.2010 (Stand 01.01.2022)
+vom 08.01.2010 (Stand 01.06.2022)
 
 Der Verbundrat des Verkehrsverbundes Luzern,
 
@@ -142,7 +142,9 @@ beschliesst:
 
 ### § 9 Zeichnungsberechtigung <a id="art-9"></a>
 
-<sup>1</sup> Der Geschäftsleiter oder die Geschäftsleiterin, im Verhinderungsfall der Stellvertreter oder die Stellvertreterin, zeichnet im Rahmen seiner oder ihrer Kompetenzen allein.
+<sup>1</sup> Für den Abschluss von Rechtsgeschäften gilt Kollektivunterschrift zu zweien. Der Verbundrat legt die zeichnungsberechtigten Personen und deren finanzielle Kompetenzen fest.
+
+<sup>2</sup> Für Entscheide, Weisungen, Korrespondenz und Ähnliches im Zusammenhang mit der Führung und Organisation des Verkehrsverbundes besitzt der Geschäftsleiter oder die Geschäftsleiterin im Rahmen der Kompetenzen die Einzelzeichnungsbefugnis.
 
 ## 3 Steuerung
 
@@ -251,3 +253,5 @@ G 2010 7
 | 04.02.2022 | 01.01.2022 | § 8 Abs. 1, 19. | aufgehoben | G 2022-017 |
 | 04.02.2022 | 01.01.2022 | § 18 Abs. 1<sup>bis</sup> | eingefügt | G 2022-017 |
 | 04.02.2022 | 01.01.2022 | § 18 Abs. 2 | geändert | G 2022-017 |
+| 17.05.2022 | 01.06.2022 | § 9 Abs. 1 | geändert | G 2022-035 |
+| 17.05.2022 | 01.06.2022 | § 9 Abs. 2 | eingefügt | G 2022-035 |
