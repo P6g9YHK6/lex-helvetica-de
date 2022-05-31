@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Erlasse
 
@@ -34,4 +34,3 @@
 | [415.647](415.647%20Verordnung%20%C3%BCber%20den%20Weiterbildungsstudiengang%20CAS%20in%20Applied%20Economic%20History%20an%20der%20Philosophischen%E2%80%A6.md) | Verordnung über den Weiterbildungsstudiengang CAS in Applied Economic History an der Philosophischen Fakultät der Universität Zürich |  | 2017-03-01 | 2017-03-01 |
 | [415.648](415.648%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%20in%20Oraler%20Implantologie%20sowie%20DAS%20und%20MAS%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS in Oraler Implantologie sowie DAS und MAS in Oraler Implantologie an der Medizinischen Fakultät der Universität Zürich |  | 2017-06-01 | 2018-10-01 |
 | [415.649](415.649%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%20in%20Clinical%20Data%20Management%2C%20CAS%20in%20Clinical%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS in Clinical Data Management, CAS in Clinical Monitoring, CAS in Clinical Trial Management sowie DAS in Clinical Research an der Medizinischen Fakultät der Universität Zürich |  | 2018-08-01 | 2018-08-01 |
-| [415.651](415.651%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%20in%20Schweizer%20Literatur%2C%20CAS%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS in Schweizer Literatur, CAS in Literaturvermittlung sowie DAS in Schweizer Literatur und ihrer Vermittlung an der Philosophischen Fakultät der Universität Zürich |  | 2019-04-01 | 2019-04-01 |
