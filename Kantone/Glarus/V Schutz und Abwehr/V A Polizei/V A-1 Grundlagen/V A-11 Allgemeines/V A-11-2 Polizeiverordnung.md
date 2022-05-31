@@ -3,7 +3,7 @@ canton: "GL"
 nr: "V A/11/2"
 title: "Polizeiverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-A.11.2"
-version_date: "2019-01-01"
+version_date: "2022-06-01"
 type: "Verordnung"
 adopted: "2008-04-29"
 in_force_since: "2002-10-29"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Polizeiverordnung
 
-Vom 29.04.2008 (Stand 01.01.2019)
+Vom 29.04.2008 (Stand 01.06.2022)
 
 Der Regierungsrat,
 
@@ -233,7 +233,9 @@ verordnet:
 
 ### Art. 29 Massnahmen zur Wahrung der inneren Sicherheit <a id="art-29"></a>
 
-<sup>1</sup> Zuständig für polizeiliche Massnahmen gemäss Artikel 24b (Rayonverbot), 24d (Meldeauflage) und 24e (Polizeigewahrsam) des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit ist die Kantonspolizei.
+<sup>1</sup> Die Kantonspolizei ist vorbehältlich anderweitiger gesetzlicher Regelung zuständig für den Vollzug des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit[^art_29-1].
+
+[^art_29-1]: SR 120
 
 ### Art. 30 Überwachung des Fernmeldeverkehrs bei einer Notsuche <a id="art-30"></a>
 
