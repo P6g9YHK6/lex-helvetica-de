@@ -12,4 +12,4 @@
 | [171.11](171.11%20Kantonsratsreglement%20%28KRR%29.md) | Kantonsratsreglement | KRR | 2004-08-01 | 2020-05-01 |
 | [171.21](171.21%20Entsch%C3%A4digungsverordnung%20des%20Kantonsrates%20%28EVKR%29.md) | Entschädigungsverordnung des Kantonsrates | EVKR | 2020-05-01 | 2020-05-01 |
 | [171.3](171.3%20Verordnung%20%C3%BCber%20die%20Parlamentsdienste%20%28VoPD%29.md) | Verordnung über die Parlamentsdienste | VoPD | 1996-05-01 | 2020-05-01 |
-| [171.41](171.41%20Verordnung%20%C3%BCber%20das%20kantonale%20Jugendparlament%20%28VJP%29.md) | Verordnung über das kantonale Jugendparlament | VJP | 2017-05-01 | 2019-04-01 |
+| [171.41](171.41%20Verordnung%20%C3%BCber%20das%20kantonale%20Jugendparlament%20%28VJP%29.md) | Verordnung über das kantonale Jugendparlament | VJP | 2017-05-01 | 2022-06-01 |
