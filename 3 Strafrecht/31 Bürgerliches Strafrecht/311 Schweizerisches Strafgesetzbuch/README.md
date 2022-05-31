@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [311.0](311.0%20Schweizerisches%20Strafgesetzbuch%20%28StGB%29.md) | Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 | StGB | 1942-01-01 | 2022-01-01 ([AS 2020 2743](https://fedlex.data.admin.ch/eli/oc/2020/498)) |
+| [311.0](311.0%20Schweizerisches%20Strafgesetzbuch%20%28StGB%29.md) | Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 | StGB | 1942-01-01 | 2022-06-01 ([AS 2021 565](https://fedlex.data.admin.ch/eli/oc/2021/565)) |
 | [311.01](311.01%20Verordnung%20zum%20Strafgesetzbuch%20und%20zum%20Milit%C3%A4rstrafgesetz%20%28V-StGB-MStG%29.md) | Verordnung zum Strafgesetzbuch und zum Militärstrafgesetz (V-StGB-MStG) | V-StGB-MStG | 2007-01-01 | 2019-01-01 |
 | [311.039.1](311.039.1%20Verordnung%20%C3%BCber%20Massnahmen%20zum%20Schutz%20von%20Kindern%20und%20Jugendlichen%20sowie%20zur%20St%C3%A4rkung%E2%80%A6.md) | Verordnung vom 11. Juni 2010 über Massnahmen zum Schutz von Kindern und Jugendlichen sowie zur Stärkung der Kinderrechte |  | 2010-08-01 | 2010-08-01 ([AS 2010 2947](https://fedlex.data.admin.ch/eli/oc/2010/390)) |
 | [311.039.2](311.039.2%20Verordnung%20%C3%BCber%20die%20Eidgen%C3%B6ssische%20Fachkommission%20zur%20Beurteilung%20der%20Behandelbarkeit%20lebensl%C3%A4nglich%E2%80%A6.md) | Verordnung vom 26. Juni 2013 über die Eidgenössische Fachkommission zur Beurteilung der Behandelbarkeit lebenslänglich verwahrter Straftäter |  | 2014-01-01 | 2014-01-01 ([AS 2013 2109](https://fedlex.data.admin.ch/eli/oc/2013/447)) |
