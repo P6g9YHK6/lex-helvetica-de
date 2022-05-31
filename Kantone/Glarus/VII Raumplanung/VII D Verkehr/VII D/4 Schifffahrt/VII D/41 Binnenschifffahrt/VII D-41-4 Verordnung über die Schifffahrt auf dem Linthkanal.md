@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII D/41/4"
 title: "Verordnung über die Schifffahrt auf dem Linthkanal"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-D.41.4"
-version_date: "2016-05-27"
+version_date: "2022-06-01"
 type: "Interkantonale Vereinbarung"
 adopted: "2003-11-20"
 in_force_since: "2004-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Schifffahrt auf dem Linthkanal
 
-Vom 20.11.2003 (Stand 27.05.2016)
+Vom 20.11.2003 (Stand 01.06.2022)
 
 Die Linthkommission,
 
@@ -52,7 +52,7 @@ verordnet:
 
 <sup>1</sup> Der Linthingenieur erteilt die Bewilligung.
 
-<sup>2</sup> Bewilligungen werden nur für die Monate März, April, Juli, August und September erteilt, wenn Gewähr besteht, dass die Anlagen des Linthwerkes durch die Fahrten nicht beeinträchtigt werden.
+<sup>2</sup> Bewilligungen für Motorschiffe werden nur für die Monate März, April, Juli, August und September erteilt, wenn Gewähr besteht, dass die Anlagen des Linthwerkes durch die Fahrten nicht beeinträchtigt werden.
 
 <sup>3</sup> Für einen bestimmten Tag werden höchstens zehn Bewilligungen erteilt.
 
@@ -71,9 +71,11 @@ verordnet:
 - a. für Fahrten bergwärts: 15 Kilometer/Stunde;
 - b. für Fahrten talwärts: 22 Kilometer/Stunde.
 
-### Art. 7 Nachtfahrverbot <a id="art-7"></a>
+### Art. 7 Nachtfahrverbot und Fahrzeiteinschränkungen <a id="art-7"></a>
 
 <sup>1</sup> Zwischen 21 Uhr und 6 Uhr darf der Linthkanal nicht befahren werden.
+
+<sup>1a</sup> Zusätzlich darf der Linthkanal in den Monaten Juli und August zwischen 9 und 18 Uhr nicht befahren werden.
 
 <sup>2</sup> Der Linthingenieur kann Ausnahmen erlauben.
 
