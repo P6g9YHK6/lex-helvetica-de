@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [143.1](143.1%20Bundesgesetz%20%C3%BCber%20die%20Ausweise%20f%C3%BCr%20Schweizer%20Staatsangeh%C3%B6rige%20%28Ausweisgesetz%2C%20AwG%29.md) | Bundesgesetz vom 22. Juni 2001 über die Ausweise für Schweizer Staatsangehörige (Ausweisgesetz, AwG) | AwG | 2002-10-01 | 2018-01-01 ([AS 2016 2561](https://fedlex.data.admin.ch/eli/oc/2016/404)) |
+| [143.1](143.1%20Bundesgesetz%20%C3%BCber%20die%20Ausweise%20f%C3%BCr%20Schweizer%20Staatsangeh%C3%B6rige%20%28Ausweisgesetz%2C%20AwG%29.md) | Bundesgesetz vom 22. Juni 2001 über die Ausweise für Schweizer Staatsangehörige (Ausweisgesetz, AwG) | AwG | 2002-10-01 | 2022-06-01 ([AS 2021 565](https://fedlex.data.admin.ch/eli/oc/2021/565)) |
 | [143.11](143.11%20Verordnung%20%C3%BCber%20die%20Ausweise%20f%C3%BCr%20Schweizer%20Staatsangeh%C3%B6rige%20%28Ausweisverordnung%2C%20VAwG%29.md) | Verordnung vom 20. September 2002 über die Ausweise für Schweizer Staatsangehörige (Ausweisverordnung, VAwG) | VAwG | 2002-10-01 | 2022-01-01 ([AS 2021 800](https://fedlex.data.admin.ch/eli/oc/2021/800)) |
 | [143.111](143.111%20Verordnung%20des%20EJPD%20%C3%BCber%20die%20Ausweise%20f%C3%BCr%20Schweizer%20Staatsangeh%C3%B6rige.md) | Verordnung des EJPD vom 16. Februar 2010 über die Ausweise für Schweizer Staatsangehörige |  | 2010-03-01 | 2019-01-01 ([AS 2018 4711](https://fedlex.data.admin.ch/eli/oc/2018/749)) |
 | [143.116](143.116%20Verordnung%20des%20EDA%20zur%20Ausweisverordnung%20%28VVAwG%29.md) | Verordnung des EDA vom 13. November 2002 zur Ausweisverordnung (VVAwG) | VVAwG | 2003-01-01 | 2022-05-01 ([AS 2022 199](https://fedlex.data.admin.ch/eli/oc/2022/199)) |
