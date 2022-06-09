@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 87](https://img.shields.io/badge/Erlasse-87-A3261F)
+![Erlasse: 88](https://img.shields.io/badge/Erlasse-88-A3261F)
 
 ## Erlasse
 
@@ -95,3 +95,4 @@
 | [0.362.381.004](0.362.381.004%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Durchf%C3%BChrungsverordnung%E2%80%A6%20%282021%29.md) | Notenaustausch vom 24. August 2021 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Durchführungsverordnung (EU) 2021/1224 über die detaillierten Bestimmungen für die Voraussetzungen für den Betrieb des Web-Dienstes und die für den Web-Dienst geltenden Datenschutz- und Sicherheitsvorschriften sowie über die Massnahmen für die Entwicklung und technische Umsetzung des Web-Dienstes gemäss der Verordnung (EU) 2017/2226 und zur Aufhebung des Durchführungsbeschlusses C(2019) 1230 (Weiterentwicklung des Schengen-Besitzstands) |  | 2021-08-24 | 2021-08-24 ([AS 2021 518](https://fedlex.data.admin.ch/eli/oc/2021/518)) |
 | [0.362.381.005](0.362.381.005%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%202019-1896%E2%80%A6%20%282019%29.md) | Notenaustausch vom 13. Dezember 2019 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) 2019/1896 über die Europäische Grenz- und Küstenwache und zur Aufhebung der Verordnungen (EU) Nr. 1052/2013 und (EU) 2016/1624 (Weiterentwicklung des Schengen-Besitzstands) |  | 2022-05-25 | 2022-05-25 ([AS 2022 462](https://fedlex.data.admin.ch/eli/oc/2022/462)) |
 | [0.362.381.006](0.362.381.006%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%202022-585%E2%80%A6%20%282022%29.md) | Notenaustausch vom 19. Mai 2022 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) 2022/585 zur Änderung der Verordnung (EU) Nr. 514/2014 (Weiterentwicklung des Schengen-Besitzstands) |  | 2022-05-19 | 2022-05-19 ([AS 2022 375](https://fedlex.data.admin.ch/eli/oc/2022/375)) |
+| [0.362.381.007](0.362.381.007%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Durchf%C3%BChrungsverordnung%E2%80%A6%20%282022%29.md) | Notenaustausch vom 10. Juni 2022 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Durchführungsverordnung (EU) 2022/693 über die vorübergehende Aussetzung der Befreiung von der Visumpflicht für Staatsangehörige Vanuatus (Weiterentwicklung des Schengen-Besitzstands) |  | 2022-06-10 | 2022-06-10 ([AS 2022 376](https://fedlex.data.admin.ch/eli/oc/2022/376)) |
