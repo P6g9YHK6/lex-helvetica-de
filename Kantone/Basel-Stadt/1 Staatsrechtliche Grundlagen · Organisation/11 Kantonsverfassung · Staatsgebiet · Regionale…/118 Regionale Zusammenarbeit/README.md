@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [118.430](118.430%20Vereinbarung%20%C3%BCber%20die%20Interparlamentarische%20Konferenz%20der%20Nordwestschweiz.md) | Vereinbarung über die Interparlamentarische Konferenz der Nordwestschweiz |  | 1978-12-07 | 2022-01-01 ([BS RS-BS40-0000000367](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1218/pdf_file)) |
 | [118.600](118.600%20Vereinbarung%20%C3%BCber%20die%20Organisation%20und%20die%20F%C3%BChrung%20der%20Regionalplanung%20beider%20Basel.md) | Vereinbarung über die Organisation und die Führung der Regionalplanung beider Basel |  | 1994-02-18 | 2004-07-01 |
 | [118.700](118.700%20Vereinbarung%20%C3%BCber%20die%20Organisation%20der%20Gesch%C3%A4ftsstelle%20der%20Tr%C3%A4gerschaft%E2%80%A6.md) | Vereinbarung über die Organisation der Geschäftsstelle der Trägerschaft für das Agglomerationsprogramm der Agglomeration Basel |  | 2010-10-22 | 2010-10-22 |
+| [118.750](118.750%20Vereinbarung%20%C3%BCber%20die%20Bikantonale%20Gesch%C3%A4ftsstelle%20Eventverkehr%20St.%20Jakob.md) | Vereinbarung über die Bikantonale Geschäftsstelle Eventverkehr St. Jakob |  | 2022-06-14 | 2022-06-14 ([BS RS-BS40-0000000576](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/1684/pdf_file)) |
