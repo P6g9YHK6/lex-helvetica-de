@@ -3,7 +3,7 @@ canton: "LU"
 nr: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 link: "https://srl.lu.ch/app/de/texts_of_law/736a"
-version_date: "2022-05-31"
+version_date: "2022-06-17"
 type: "Anderes"
 adopted: "2017-07-04"
 in_force_since: "2017-07-04"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht
 
-vom 04.07.2017 (Stand 31.05.2022)
+vom 04.07.2017 (Stand 17.06.2022)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -46,6 +46,7 @@ beschliesst:
 | Römerswil | 13. Juni 2021 | 14. Dezember 2021 |
 | Ettiswil | 12. Oktober 2021 | 8. Februar 2022 |
 | Buttisholz | 13. Juni 2021 | 31. Mai 2022 |
+| Dierikon | 13. Dezember 2021 | 17. Juni 2022 |
 
 [^ziff_1-1]: SRL Nr. [735](https://srl.lu.ch/data/735/de)
 [^ziff_1-2]: SRL Nr. [736](https://srl.lu.ch/data/736/de)
