@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2022-01-01"
+version_date: "2022-07-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalverordnung, PVO)
 
-vom 24.09.2002 (Stand 01.01.2022)
+vom 24.09.2002 (Stand 01.07.2022)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -431,13 +431,13 @@ beschliesst:
 
 <sup>1</sup> Die Angestellten haben bei folgenden Ereignissen Anspruch auf einen besoldeten Urlaub:
 
-- a. eigene zivile und kirchliche Trauung oder Eintragung der Partnerschaft insgesamt · 3 Arbeitstage
+- a. eigene zivile und kirchliche Trauung insgesamt · 3 Arbeitstage
 - b. Todesfall im eigenen Haushalt und in der Familie · 3 Arbeitstage
 - c. Wohnungswechsel · 1 Arbeitstag
 
 <sup>2</sup> Im Weiteren besteht bei folgenden Ereignissen, wenn diese in die Arbeitszeit fallen, Anspruch auf einen besoldeten Urlaub:
 
-- a. Trauung oder Eintragung einer Partnerschaft in der Familie oder bei naher Verwandtschaft · 1 Arbeitstag
+- a. Trauung in der Familie oder bei naher Verwandtschaft · 1 Arbeitstag
 - b. Tod von nahen Verwandten · 1 Arbeitstag
 - c. Tod von nahe stehenden Berufskolleginnen und –kollegen sowie von befreundeten Personen · ½ Arbeitstag
 - d. gerichtliche Vorladung als Partei oder Zeugin oder Zeuge · Teilnahme
@@ -496,9 +496,17 @@ beschliesst:
 
 <sup>3</sup> Der Zeitpunkt des Bezugs ist mit der zuständigen Behörde frühzeitig festzulegen.
 
-### § 46 Urlaub bei Begründung eines Pflegekind-Verhältnisses <a id="art-46"></a>
+### § 45a Urlaub der gleichgeschlechtlichen Partnerin und des gleichgeschlechtlichen Partners <a id="art-45a"></a>
 
-<sup>1</sup> Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine spätere Adoption für ein nicht schulpflichtiges Kind kann die zuständige Behörde der oder dem Angestellten einen besoldeten Urlaub von maximal acht Wochen ab dem Zeitpunkt der Aufnahme des Kindes gewähren. Arbeiten beide Elternteile beim Kanton, kann ihnen für das gleiche Kind insgesamt nur ein Urlaub von maximal acht Wochen gewährt werden.
+<sup>1</sup> Die oder der Angestellte hat Anspruch auf die Urlaube im Sinn von § 45, sofern sie oder er im Zeitpunkt der Geburt des Kindes mit der leiblichen Mutter beziehungsweise dem leiblichen Vater verheiratet ist oder in einer eheähnlichen Lebensgemeinschaft lebt.
+
+### § 46 Adoptionsurlaub <a id="art-46"></a>
+
+<sup>1</sup> Die oder der Angestellte hat bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine spätere Adoption für ein weniger als vier Jahre altes Kind Anspruch auf einen besoldeten Adoptionsurlaub von zehn Arbeitstagen.
+
+<sup>2</sup> Sie oder er hat im ersten Jahr seit der Begründung eines Pflegekind-Verhältnisses Anspruch auf vier Wochen unbesoldeten Adoptionsurlaub. Der Bezug ist mit der zuständigen Behörde frühzeitig festzulegen.
+
+<sup>3</sup> Die Ansprüche gemäss den Absätzen 1 und 2 stehen beiden Elternteilen unabhängig voneinander zu. Der Bezug eines Urlaubs gemäss § 45a schliesst den Bezug eines Adoptionsurlaubes aus.
 
 ### § 46a Urlaub für die Betreuung eines wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigten Kindes <a id="art-46a"></a>
 
@@ -516,7 +524,7 @@ beschliesst:
 
 ### § 46b Anrechnung und Abtretung der Entschädigungen gemäss Erwerbsersatzgesetz <a id="art-46b"></a>
 
-<sup>1</sup> Soweit nichts Abweichendes geregelt ist, gilt für die Anrechnung und Abtretung der Mutterschafts-, der Vaterschafts- und der Betreuungsentschädigung gemäss Erwerbsersatzgesetz[^art_46b-1] § 33 dieser Verordnung.
+<sup>1</sup> Soweit nichts Abweichendes geregelt ist, gilt für die Anrechnung und Abtretung der zugesprochenen Entschädigung gemäss Erwerbsersatzgesetz[^art_46b-1] § 33 dieser Verordnung.
 
 [^art_46b-1]: SR [834.1](https://db.clex.ch/link/Bund/834.1/de)
 
@@ -992,8 +1000,8 @@ G 2002 342
 
 ## Anhänge
 
-- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 4)](https://srl.lu.ch/api/annex_document_dictionaries/3305)
-- [Anhang 2: Entlastungen und Berechnung Schulleitungspensen](https://srl.lu.ch/api/annex_document_dictionaries/3306)
+- [Anhang 1: Unterrichtsverpflichtungen (§ 77 Absatz 4)](https://srl.lu.ch/api/annex_document_dictionaries/3491)
+- [Anhang 2: Entlastungen und Berechnung Schulleitungspensen](https://srl.lu.ch/api/annex_document_dictionaries/3492)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -1140,3 +1148,11 @@ G 2002 342
 | 23.08.2021 | 01.09.2021 | Ingress | geändert | G 2021-055 |
 | 23.08.2021 | 01.09.2021 | § 61c Abs. 1 | geändert | G 2021-055 |
 | 23.08.2021 | 01.09.2021 | § 61c Abs. 2 | geändert | G 2021-055 |
+| 12.04.2022 | 01.07.2022 | § 41 Abs. 1, a. | geändert | G 2022-024 |
+| 12.04.2022 | 01.07.2022 | § 41 Abs. 2, a. | geändert | G 2022-024 |
+| 12.04.2022 | 01.07.2022 | § 45a | eingefügt | G 2022-024 |
+| 12.04.2022 | 01.07.2022 | § 46 | Titel geändert | G 2022-024 |
+| 12.04.2022 | 01.07.2022 | § 46 Abs. 1 | geändert | G 2022-024 |
+| 12.04.2022 | 01.07.2022 | § 46 Abs. 2 | eingefügt | G 2022-024 |
+| 12.04.2022 | 01.07.2022 | § 46 Abs. 3 | eingefügt | G 2022-024 |
+| 12.04.2022 | 01.07.2022 | § 46b Abs. 1 | geändert | G 2022-024 |
