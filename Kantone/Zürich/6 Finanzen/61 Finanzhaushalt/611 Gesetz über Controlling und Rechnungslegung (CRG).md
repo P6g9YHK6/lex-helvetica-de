@@ -4,7 +4,7 @@ nr: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 short: "CRG"
 link: "https://www.lexfind.ch/fe/de/tol/22892"
-version_date: "2022-01-01"
+version_date: "2022-07-01"
 type: "Gesetz"
 in_force_since: "2001-07-01"
 source_format: "pdf"
@@ -268,7 +268,7 @@ a. bei Budgetkrediten mit einem ursprünglich budgetierten Aufwand bis 20 Millio
 
 b. in den übrigen Fällen: mindestens 1 Million Franken.
 
-Bei Nachträgen für Investitionsausgaben gilt Abs. 2 sinngemäss.
+<sup>3</sup> Bei Nachträgen für Investitionsausgaben gilt Abs. 2 sinngemäss.
 
 [^art_18-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
@@ -322,7 +322,7 @@ c. gestützt auf einen rechtskräftigen Entscheid eines Gerichts, d. für durchl
 
 <sup>2</sup> Kreditüberschreitungen sind nur zulässig, falls die Kompensation innerhalb des bewilligten Budgetkredits unverhältnismässige Folgen hätte.
 
-<sup>3</sup> Die vom Regierungsrat bewilligten Kreditüberschreitungen werden dem Kantonsrat in den Zwischenberichten und im Geschäftsbericht zur Kenntnis gebracht.
+<sup>3</sup> Die vom Regierungsrat bewilligten Kreditüberschreitungen werden dem Kantonsrat im Geschäftsbericht zur Kenntnis gebracht.<sup>29</sup>
 
 [^art_22-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 
@@ -370,13 +370,11 @@ c. gestützt auf einen rechtskräftigen Entscheid eines Gerichts, d. für durchl
 
 ### Zwischenbericht
 
-#### § 26.[^art_26-1] <a id="art-26"></a>
+#### § 26.<sup>29</sup> <a id="art-26"></a>
 
-<sup>1</sup> Der Regierungsrat erstellt zweimal jährlich einen Zwischenbericht über die finanzielle Entwicklung des Kantons, bedeutende Veränderungen in der Leistungsentwicklung sowie über Kreditüberschreitungen und Nachtragskredite.
+<sup>1</sup> Der Regierungsrat erstellt einen Zwischenbericht über die finanzielle Entwicklung des Kantons, bedeutende Veränderungen in der Leistungsentwicklung und Nachtragskredite.
 
-<sup>2</sup> Er leitet die Zwischenberichte dem Kantonsrat zur Kenntnisnahme zu und unterbreitet diesem Vorschläge zur nachhaltigen Senkung des Aufwands.
-
-[^art_26-1]: Inkrafttreten: 1. April 2008 (OS 63, 134).
+<sup>2</sup> Er leitet den Zwischenbericht dem Kantonsrat zur Kenntnisnahme zu.
 
 ### Geschäftsbericht
 
@@ -924,3 +922,5 @@ Entscheidet der Kantonsrat über ein Gesuch vor dem Inkrafttreten der Änderung 
 <sup>27</sup> Aufgehoben durch Lotteriefondsgesetz vom 2. November 2020 (OS 75, 663; ABl 2019-02-15). In Kraft seit 1. Januar 2021.
 
 <sup>28</sup> Fassung gemäss G vom 17. August 2020 (OS 76, 373; ABl 2019-05-03). In Kraft seit 1. Januar 2022.
+
+<sup>29</sup> Fassung gemäss G vom 15. November 2021 (OS 77, 230; ABl 2020-05-08). In Kraft seit 1. Juli 2022.
