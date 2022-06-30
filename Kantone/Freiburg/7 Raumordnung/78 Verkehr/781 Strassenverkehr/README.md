@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [781.1](781.1%20Gesetz%20zur%20Ausf%C3%BChrung%20der%20Bundesgesetzgebung%20%C3%BCber%20den%20Strassenverkehr%20%28AGSVG%29.md) | Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr | AGSVG | 1982-09-01 | 2022-07-01 ([FR 2022_037](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7371/pdf_file)) |
 | [781.11](781.11%20Ausf%C3%BChrungsbeschluss%20zum%20Gesetz%20zur%20Ausf%C3%BChrung%20der%20Bundesgesetzgebung%20%C3%BCber%20den%20Strassenverkehr.md) | Ausführungsbeschluss zum Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr |  | 1999-09-01 | 2022-07-01 ([FR 2022_049](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7779/pdf_file)) |
-| [781.12](781.12%20Reglement%20betreffend%20die%20Kommission%20f%C3%BCr%20Administrativmassnahmen%20im%20Strassenverkehr.md) | Reglement betreffend die Kommission für Administrativmassnahmen im Strassenverkehr |  | 2003-01-01 | 2016-01-01 |
 | [781.16](781.16%20Beschluss%20%C3%BCber%20die%20Strassenverkehrsgeb%C3%BChren.md) | Beschluss über die Strassenverkehrsgebühren |  | 1991-10-01 | 2022-07-01 ([FR 2022_049](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7779/pdf_file)) |
 | [781.31](781.31%20Beschluss%20%C3%BCber%20die%20Ben%C3%BCtzung%20von%20Motorfahrzeugen%20ausserhalb%20der%20Strassen.md) | Beschluss über die Benützung von Motorfahrzeugen ausserhalb der Strassen |  | 1988-10-01 | 2019-04-01 ([FR 2019_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5439/pdf_file)) |
 | [781.51](781.51%20Verordnung%20%C3%BCber%20die%20Haftpflichtversicherung%20f%C3%BCr%20Motorfahrr%C3%A4der.md) | Verordnung über die Haftpflichtversicherung für Motorfahrräder |  | 2000-01-01 | 2013-01-01 ([FR 2012_108](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3561/pdf_file)) |
