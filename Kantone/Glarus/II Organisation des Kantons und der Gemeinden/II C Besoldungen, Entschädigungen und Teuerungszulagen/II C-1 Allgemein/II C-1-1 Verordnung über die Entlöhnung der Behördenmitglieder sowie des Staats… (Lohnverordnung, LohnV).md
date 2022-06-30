@@ -4,7 +4,7 @@ nr: "II C/1/1"
 title: "Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals"
 short: "Lohnverordnung, LohnV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-C.1.1"
-version_date: "2018-07-01"
+version_date: "2022-07-01"
 type: "Dekret"
 adopted: "2017-06-28"
 in_force_since: "2001-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Lohnverordnung, LohnV)
 
-Vom 28.06.2017 (Stand 01.07.2018)
+Vom 28.06.2017 (Stand 01.07.2022)
 
 Der Landrat,
 
@@ -266,21 +266,35 @@ erlässt:
 
 ### 3.2. Gerichte
 
-#### Art. 22 Gerichtspräsidium <a id="art-22"></a>
+#### Art. 22 Präsidium <a id="art-22"></a>
 
-<sup>1</sup> Der Jahreslohn für ein vollamtliches Gerichtspräsidium beträgt 206 000 Franken.
+<sup>1</sup> Der Jahreslohn für die vollamtlichen Präsidien beträgt 206 000 Franken.
 
-<sup>2</sup> Das Pensum des Obergerichtspräsidiums ist auf 50 Prozent beschränkt.
+<sup>2</sup> Das Pensum des Obergerichtspräsidiums umfasst mindestens 50 Prozent.
+
+#### Art. 22a Teilamtliches Vizepräsidium <a id="art-22a"></a>
+
+<sup>1</sup> Der Jahreslohn für die teilamtlichen Vizepräsidien beträgt im Rahmen ihres Pensums 90 Prozent desjenigen der vollamtlichen Präsidien.
+
+<sup>2</sup> Das Pensum des teilamtlichen Obergerichtsvizepräsidiums umfasst mindestens 50 Prozent.
+
+<sup>3</sup> Das Pensum des teilamtlichen Kantonsgerichtsvizepräsidiums umfasst mindestens 80 Prozent.
 
 #### Art. 23 Richterinnen und Richter <a id="art-23"></a>
 
-<sup>1</sup> Richterinnen und Richter haben Anspruch auf ein Sitzungsgeld von 200 Franken, die nicht vollamtlichen Präsidien auf ein solches von 250 Franken.
+<sup>1</sup> Nebenamtliche Richterinnen und Richter haben Anspruch auf ein Sitzungsgeld von 200 Franken, präsidierende nebenamtliche Richterinnen und Richter auf ein solches von 250 Franken.
 
-<sup>2</sup> Für das Studium umfangreicher Akten oder Rechtsschriften kann ein zusätzliches Sitzungsgeld und in besonders aufwändigen Streitsachen ein doppeltes Sitzungsgeld ausgerichtet werden.
+<sup>2</sup> In besonders aufwändigen Streitsachen können zusätzliche Sitzungsgelder ausgerichtet werden.
 
 <sup>3</sup> Werden Richterinnen oder Richter durch eine Aufgabe ungewöhnlich stark beansprucht, kann die Verwaltungskommission der Gerichte ihnen eine ausserordentliche Vergütung ausrichten.
 
-<sup>4</sup> Die Ansätze für Auslagenersatz richten sich nach den personalrechtlichen Vorgaben.
+<sup>4</sup> …
+
+#### Art. 23a Auslagenersatz <a id="art-23a"></a>
+
+<sup>1</sup> Die Reiseentschädigung richtet sich nach Artikel 28.
+
+<sup>2</sup> Der Ersatz weiterer Auslagen und deren Ansätze richten sich nach den personalrechtlichen Vorgaben.
 
 #### Art. 24 Leistungen bei Nichtwiederwahl oder Tod <a id="art-24"></a>
 
@@ -440,3 +454,11 @@ SBE 2018 14
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 28.06.2017 | 01.07.2018 | Erlass | Erstfassung | SBE 2018 14 |
+| 29.06.2022 | 01.07.2022 | Art. 22 | Sachüberschrift geänd. | SBE 2022 34 |
+| 29.06.2022 | 01.07.2022 | Art. 22 Abs. 1 | geändert | SBE 2022 34 |
+| 29.06.2022 | 01.07.2022 | Art. 22 Abs. 2 | geändert | SBE 2022 34 |
+| 29.06.2022 | 01.07.2022 | Art. 22a | eingefügt | SBE 2022 34 |
+| 29.06.2022 | 01.07.2022 | Art. 23 Abs. 1 | geändert | SBE 2022 34 |
+| 29.06.2022 | 01.07.2022 | Art. 23 Abs. 2 | geändert | SBE 2022 34 |
+| 29.06.2022 | 01.07.2022 | Art. 23 Abs. 4 | aufgehoben | SBE 2022 34 |
+| 29.06.2022 | 01.07.2022 | Art. 23a | eingefügt | SBE 2022 34 |
