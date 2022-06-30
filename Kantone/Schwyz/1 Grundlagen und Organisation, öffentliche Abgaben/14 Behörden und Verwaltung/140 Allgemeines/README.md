@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [140.600](140.600%20Gesetz%20%C3%BCber%20das%20E-Government.md) | Gesetz über das E-Government |  | 2010-01-01 | 2014-01-01 |
 | [140.610](140.610%20Archivgesetz%20%28ArchG%29.md) | Archivgesetz | ArchG | 2016-04-01 | 2016-04-01 |
 | [140.611](140.611%20Archivverordnung%20%28ArchV%29.md) | Archivverordnung | ArchV | 1994-07-01 | 2016-04-01 |
+| [140.700](140.700%20Transparenzgesetz%20%28TPG%29.md) | Transparenzgesetz | TPG | 2022-07-01 | 2022-07-01 |

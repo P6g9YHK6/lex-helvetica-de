@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [400.100](400.100%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 2000-01-01 | 2020-03-01 |
+| [400.100](400.100%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 2000-01-01 | 2022-07-01 |
 | [400.111](400.111%20Vollzugsverordnung%20zum%20Planungs-%20und%20Baugesetz%20%28PBV%29.md) | Vollzugsverordnung zum Planungs- und Baugesetz | PBV | 1998-01-01 | 2021-07-01 |
 | [400.210](400.210%20Gesetz%20%C3%BCber%20die%20Landumlegung%20und%20die%20Grenzbereinigung.md) | Gesetz über die Landumlegung und die Grenzbereinigung |  | 1990-03-01 | 2014-01-01 |
 | [400.220](400.220%20Gesetz%20%C3%BCber%20die%20Grundeigent%C3%BCmerbeitr%C3%A4ge%20an%20Verkehrsanlagen.md) | Gesetz über die Grundeigentümerbeiträge an Verkehrsanlagen |  | 1990-06-01 | 2014-01-01 |
