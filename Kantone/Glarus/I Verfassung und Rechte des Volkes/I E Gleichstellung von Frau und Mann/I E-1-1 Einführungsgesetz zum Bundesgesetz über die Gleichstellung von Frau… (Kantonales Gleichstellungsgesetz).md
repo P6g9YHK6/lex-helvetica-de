@@ -4,7 +4,7 @@ nr: "I E/1/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Gleichstellung von Frau und Mann"
 short: "Kantonales Gleichstellungsgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/I-E.1.1"
-version_date: "2018-07-01"
+version_date: "2022-07-01"
 type: "Gesetz"
 adopted: "1996-05-05"
 in_force_since: "2002-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonales Gleichstellungsgesetz)
 
-Vom 05.05.1996 (Stand 01.07.2018)
+Vom 05.05.1996 (Stand 01.07.2022)
 
 (Erlassen von der Landsgemeinde am 5. Mai 1996)
 
@@ -41,7 +41,7 @@ Vom 05.05.1996 (Stand 01.07.2018)
 
 <sup>3</sup> Der Landrat kann die Tätigkeit der Kommission befristen.
 
-[^art_3-1]: Das Sekretariat ist der Staatskanzlei angegliedert (Regierungs- und Verwaltungsorganisationsverordnung, GS [II A/3/3](https://gesetze.gl.ch/data/II-A.3.3/de), Anhang I Ziff. 1 Bst. k)
+[^art_3-1]: Das Sekretariat ist dem Departement Bildung und Kultur angegliedert (Regierungs- und Verwaltungsorganisationsverordnung, GS [II A/3/3](https://gesetze.gl.ch/data/II-A.3.3/de), Anhang I Art. A1-3 Bst. r)
 
 ### Art. 4 Vertretung in Kommissionen <a id="art-4"></a>
 
@@ -55,7 +55,7 @@ Vom 05.05.1996 (Stand 01.07.2018)
 
 ### Art. 6 Streitigkeiten über privatrechtliche Arbeitsverhältnisse <a id="art-6"></a>
 
-<sup>1</sup> Schlichtungsbehörde für Streitigkeiten nach dem eidgenössischen Gleichstellungsgesetz ist die Kantonale Schlichtungsbehörde.
+<sup>1</sup> Die Schlichtungsbehörde schlichtet Streitigkeiten nach dem eidgenössischen Gleichstellungsgesetz.
 
 <sup>2</sup> …
 
@@ -75,7 +75,7 @@ Vom 05.05.1996 (Stand 01.07.2018)
 
 <sup>1</sup> Der Landrat erlässt die Ausführungsbestimmungen[^art_8-1].
 
-<sup>2</sup> Er regelt namentlich die Befugnisse der Gleichstellungskommission gegenüber der kantonalen Verwaltung, die allfällige Befristung der Tätigkeit der Gleichstellungskommission sowie die Entschädigung der Gleichstellungskommission und der Schlichtungsbehörde.
+<sup>2</sup> Er regelt insbesondere die Befugnisse der Gleichstellungskommission gegenüber der kantonalen Verwaltung, die allfällige Befristung der Tätigkeit der Gleichstellungskommission sowie die Entschädigung der Gleichstellungskommission.
 
 [^art_8-1]: GS [I E/1/2](https://gesetze.gl.ch/data/I-E.1.2/de)
 
@@ -109,3 +109,5 @@ SBE VI/3 248
 | 04.05.2014 | 01.09.2014 | Art. 6 Abs. 2 | aufgehoben | SBE 2014 36 |
 | 04.05.2014 | 01.09.2014 | Art. 8 Abs. 2 | geändert | SBE 2014 36 |
 | 07.05.2017 | 01.07.2018 | Art. 6 Abs. 1 | geändert | SBE 2017 16 |
+| 05.09.2021 | 01.07.2022 | Art. 6 Abs. 1 | geändert | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 8 Abs. 2 | geändert | SBE 2022 10 |
