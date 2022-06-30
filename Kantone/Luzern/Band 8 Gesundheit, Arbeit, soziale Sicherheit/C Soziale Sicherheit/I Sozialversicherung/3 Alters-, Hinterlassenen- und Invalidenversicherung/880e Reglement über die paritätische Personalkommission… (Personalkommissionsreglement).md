@@ -4,7 +4,7 @@ nr: "880e"
 title: "Reglement über die paritätische Personalkommission des Sozialversicherungszentrums WAS"
 short: "Personalkommissionsreglement"
 link: "https://srl.lu.ch/app/de/texts_of_law/880e"
-version_date: "2020-01-01"
+version_date: "2022-07-01"
 type: "Reglement"
 adopted: "2019-12-12"
 in_force_since: "2020-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalkommissionsreglement)
 
-vom 12.12.2019 (Stand 01.01.2020)
+vom 12.12.2019 (Stand 01.07.2022)
 
 Der Verwaltungsrat des Sozialversicherungszentrums des Kantons Luzern,
 
@@ -49,7 +49,7 @@ beschliesst:
 - a. Die Mitgestaltung und die Mitverantwortung der Mitarbeitenden werden gestärkt.
 - b. Das Erfahrungswissen und die Anliegen der Mitarbeitenden bei personalrelevanten Entscheidprozessen werden einbezogen.
 - c. Im Interesse der Mitarbeitenden und der Versicherten wird die Leistungsfähigkeit des Unternehmens gefördert.
-- d. Das WAS-Zielbild mit Wissen, Wertschätzung und Weitblick wird im Sinne der Unternehmenskultur gelebt.
+- d. Die WAS-Kernwerte und -Handlungsgrundsätze werden im Sinne der Unternehmenskultur gelebt.
 
 ### § 4 Ziele <a id="art-4"></a>
 
@@ -144,6 +144,8 @@ beschliesst:
 - i. informiert die Geschäftsleitung bzw. die zuständigen Stellen vorgängig bei Umfragen, Versammlungen, Aktionen,
 - j. schlägt dem Verwaltungsrat gemäss § 16 Absatz 1 Personalreglement des Sozialversicherungszentrums[^art_10-1] drei Mitglieder zur Wahl für die Schlichtungsstelle vor.
 
+<sup>2</sup> Die Präsidentin oder der Präsident der PeKo tauscht sich quartalsweise mit der Bereichsleitung Personal aus.
+
 [^art_10-1]: SRL Nr. [880c](https://srl.lu.ch/data/880c/de)
 
 ### § 11 Geschäftsleitung <a id="art-11"></a>
@@ -160,13 +162,15 @@ beschliesst:
 
 <sup>2</sup> Bei Erlass oder Änderung der mitwirkungsrelevanten Angelegenheiten ist die PeKo frühzeitig einzubeziehen, zu konsultieren und anzuhören.
 
-<sup>3</sup> Die PeKo-Leitung (Präsidentin/Präsident und Stellvertretung) wird zu Kader-Anlässen eingeladen.
+<sup>3</sup> …
 
-<sup>4</sup> Den PeKo-Mitgliedern ist die Teilnahme an Kader-Informationsveranstaltungen zu ermöglichen, zudem die Teilnahme an internen Kaderschulungen, soweit dies die Arbeit in der PeKo fördert.
+<sup>4</sup> Den PeKo-Mitgliedern ist die Teilnahme an Kader-Informationsveranstaltungen zu ermöglichen.
+
+<sup>5</sup> Die PeKo-Leitung (Präsidentin/Präsident) wird über den Zeitpunkt und das Programm von Kaderschulungen und Kaderworkshops im Vorfeld orientiert, und nach den Veranstaltungen erfolgt eine kurze Information über den Inhalt der Veranstaltung.
 
 ## 4 Zusammensetzung der Personalkommission
 
-### § 12 <a id="art-12"></a>
+### § 12 Zusammensetzung <a id="art-12"></a>
 
 <sup>1</sup> Die PeKo besteht aus 10 gewählten Mitgliedern.
 
@@ -202,7 +206,7 @@ beschliesst:
 
 ### § 16 Wählbarkeit (passives Wahlrecht) <a id="art-16"></a>
 
-<sup>1</sup> Wählbar sind alle Mitarbeitenden, die in einem ungekündigten Arbeitsverhältnis stehen und einen Beschäftigungsgrad von mindestens 50 Prozent der Normalarbeitszeit wahrnehmen.
+<sup>1</sup> Wählbar sind alle Mitarbeitenden, die in einem ungekündigten Arbeitsverhältnis stehen.
 
 <sup>2</sup> Von der Wahl ausgenommen sind die Mitglieder der Geschäftsleitung, der Bereichsleitung Personal sowie Auszubildende.
 
@@ -323,7 +327,7 @@ beschliesst:
 <sup>3</sup> Zum Ausscheiden aus der PeKo führen
 
 - a. Wechsel des Geschäftsfeldes,
-- b. Reduktion des Arbeitspensums unter 50 Prozent,
+- b. …
 - c. Beendigung des Arbeitsverhältnisses.
 
 <sup>4</sup> Mitglieder der PeKo können ihr Mandat aus persönlichen Gründen niederlegen. Sie müssen dies der PeKo und der Bereichsleitung Personal schriftlich mitteilen.
@@ -338,7 +342,7 @@ beschliesst:
 
 <sup>2</sup> Pro Kalenderjahr wird von einem maximalen Aufwand von 5 Arbeitstagen ausgegangen.
 
-<sup>3</sup> Für das Präsidium wird als Richtwert von einem Pensum von 5 Prozent ausgegangen.
+<sup>3</sup> Für das Präsidium wird als Richtwert von einem Pensum von maximal 10 Prozent ausgegangen.
 
 <sup>4</sup> Grundsätzlich gilt die Weisung über die Arbeitszeit.
 
@@ -407,3 +411,12 @@ G 2020-003
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 12.12.2019 | 01.01.2020 | Erlass | Erstfassung | G 2020-003 |
+| 22.08.2022 | 01.07.2022 | § 3 Abs. 1, d. | geändert | G 2022-049 |
+| 22.08.2022 | 01.07.2022 | § 10 Abs. 2 | eingefügt | G 2022-049 |
+| 22.08.2022 | 01.07.2022 | § 11 Abs. 3 | aufgehoben | G 2022-049 |
+| 22.08.2022 | 01.07.2022 | § 11 Abs. 4 | geändert | G 2022-049 |
+| 22.08.2022 | 01.07.2022 | § 11 Abs. 5 | eingefügt | G 2022-049 |
+| 22.08.2022 | 01.07.2022 | § 12 | Titel geändert | G 2022-049 |
+| 22.08.2022 | 01.07.2022 | § 16 Abs. 1 | geändert | G 2022-049 |
+| 22.08.2022 | 01.07.2022 | § 29 Abs. 3, b. | aufgehoben | G 2022-049 |
+| 22.08.2022 | 01.07.2022 | § 30 Abs. 3 | geändert | G 2022-049 |
