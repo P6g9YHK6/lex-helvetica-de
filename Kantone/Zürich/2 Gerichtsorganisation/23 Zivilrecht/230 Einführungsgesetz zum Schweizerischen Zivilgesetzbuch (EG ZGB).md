@@ -4,7 +4,7 @@ nr: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 short: "EG ZGB"
 link: "https://www.lexfind.ch/fe/de/tol/22160"
-version_date: "2022-01-01"
+version_date: "2022-07-01"
 type: "Gesetz"
 in_force_since: "2005-06-01"
 source_format: "pdf"
@@ -84,11 +84,11 @@ Der Präsident des Gemeindevorstands<sup>78</sup> oder die durch Gemeindebeschlu
 
 <sup>1</sup> Der Gemeindevorstand<sup>78</sup> ist die zuständige Behörde:
 
-1.<sup>53</sup> 2.<sup>69</sup> für die Aufsicht über Stiftungen, die nach ihrer Bestimmung der Gemeinde angehören (Art. 84 ZGB<sup>21</sup>); §§ 13 und 14 des Gesetzes über die BVG- und Stiftungsaufsicht (BVSG) vom 11. Juli 2011<sup>15</sup> gelten sinngemäss,
+1.<sup>53</sup> 2.<sup>83</sup> für die Aufsicht über Stiftungen, die nach ihrer Bestimmung der Gemeinde angehören (Art. 84 ZGB<sup>21</sup>), wenn der Gemeindevorstand gemäss § 2 a des Gesetzes über die BVG- und Stiftungsaufsicht vom 11. Juli 2011 (BVSG<sup>15</sup>) beschliesst, die Aufsicht selber wahrzunehmen, und ist in diesem Fall Kantonsbehörde gemäss Art. 88 ZGB; §§ 13 und 14 BVSG gelten in diesem Fall sinngemäss. 3.<sup>53</sup>
 
-3.<sup>53</sup>
+4.<sup>53</sup>
 
-4.<sup>53</sup> 5. für die Anfechtung des Kindesverhältnisses (Art. 259 Abs. 2 Ziff. 3, Art. 260 a Abs. 1 und Art. 269 a Abs. 1 ZGB<sup>21</sup>),
+5\. für die Anfechtung des Kindesverhältnisses (Art. 259 Abs. 2 Ziff. 3, Art. 260 a Abs. 1 und Art. 269 a Abs. 1 ZGB<sup>21</sup>),
 
 6\. für Begehren von Amtes wegen um Verschollenerklärung (Art. 550 ZGB<sup>21</sup>),
 
@@ -106,9 +106,9 @@ Im Fall von § 34 Ziff. 5 ist sowohl der Gemeindevorstand<sup>78</sup> des Wohn
 
 ### III. Bezirksrat
 
-#### § 37.<sup>52</sup> <a id="art-37"></a>
+#### § 37. <a id="art-37"></a>
 
-<sup>1</sup> Stiftungen, die nach ihrer Bestimmung dem Bezirk oder mehreren Gemeinden desselben angehören, stehen unter Aufsicht des Bezirksrates (Art. 84 ZGB<sup>21</sup>).
+<sup>1</sup> Stiftungen, die nach ihrer Bestimmung dem Bezirk oder mehreren Gemeinden desselben angehören, stehen unter Aufsicht des Bezirksrates (Art. 84 ZGB). Dieser ist Kantonsbehörde gemäss Art. 88 ZGB.<sup>83</sup>
 
 <sup>2</sup> §§ 13 und 14 des Gesetzes über die BVG- und Stiftungsaufsicht (BVSG) vom 11. Juli 2011<sup>15</sup> gelten sinngemäss.<sup>68</sup>
 
@@ -126,7 +126,7 @@ Der Bezirksrat ist zuständig für das Begehren um Vollziehung einer vom Schenkg
 
 #### § 42.<sup>39</sup> <a id="art-42"></a>
 
-<sup>1</sup> Das Handelsregisteramt führt das Handelsregister und das Verzeichnis der Beibehaltungs- und Unterstellungserklärungen (Art. 9 e und 10 b Schlusstitel ZGB<sup>21</sup>).
+<sup>1</sup> Das Handelsregisteramt führt das Handelsregister und das Verzeichnis der Beibehaltungs- und Unterstellungserklärungen (Art. 9 e und 10b Schlusstitel ZGB<sup>21</sup>).
 
 <sup>2</sup> Es verwahrt das geschlossene Güterrechtsregister.
 
@@ -170,7 +170,9 @@ Die Oberstaatsanwaltschaft ist die zuständige Behörde: 1.<sup>52</sup> für Kl
 
 8\.
 
-<sup>2</sup> Die vom Regierungsrat bezeichnete Direktion ist zuständig: 9.<sup>73</sup> für die Aufsicht über die Kindes- und Erwachsenenschutzbehörde (KESB) gemäss Art. 441 ZGB<sup>21</sup>, 10.<sup>53</sup>
+<sup>2</sup> Die vom Regierungsrat bezeichnete Direktion ist zuständig: 9.<sup>73</sup> für die Aufsicht über die Kindes- und Erwachsenenschutzbehörde (KESB) gemäss Art. 441 ZGB<sup>21</sup>,
+
+10.<sup>53</sup>
 
 11.<sup>38</sup>
 
@@ -318,9 +320,7 @@ Bei der Auflösung wird das Vermögen der Korporation an die Mitglieder verteilt
 
 §§ 102–107.<sup>74</sup>
 
-§§ 108–116.<sup>74</sup>
-
-§ 117.<sup>74</sup>
+§§ 108–116.<sup>74</sup> § 117.<sup>74</sup>
 
 §§ 117 a–117 m.<sup>74</sup>
 
@@ -1301,3 +1301,5 @@ Sind in der Schirmlade einer Vormundschaftsbehörde Wertpapiere hinterlegt, die 
 <sup>81</sup> Eingefügt durch Mehrwertausgleichsgesetz vom 28. Oktober 2019 (OS 75, 626; ABl 2018-02-16). In Kraft seit 1. Januar 2021.
 
 <sup>82</sup> Eingefügt durch G vom 4. Oktober 2021 (OS 76, 663; ABl 2021-01-29). In Kraft seit 1. Januar 2022.
+
+<sup>83</sup> Fassung gemäss G vom 7. Februar 2022 (OS 77, 311; ABl 2020-09-04). In Kraft seit 1. Juli 2022.
