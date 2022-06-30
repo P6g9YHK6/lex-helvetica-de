@@ -4,7 +4,7 @@ nr: "865c"
 title: "Verordnung über die Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung"
 short: "Kantonale Zulassungsverordnung, VZL"
 link: "https://srl.lu.ch/app/de/texts_of_law/865c"
-version_date: "2022-01-01"
+version_date: "2022-07-01"
 type: "Verordnung"
 adopted: "2021-11-30"
 in_force_since: "2007-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonale Zulassungsverordnung, VZL)
 
-vom 30.11.2021 (Stand 01.01.2022)
+vom 30.11.2021 (Stand 01.07.2022)
 
 Der Regierunsrat des Kantons Luzern,
 
@@ -33,11 +33,12 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung regelt die Zulassung von ambulanten Leistungserbringern gemäss Artikel 35 Absatz 2a–g, m und n des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^art_1-1] zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung.
 
-<sup>2</sup> Die Einzelheiten über die Berufsausübungs- und die Betriebsbewilligung der Leistungserbringer sind in der Medizinalberufeverordnung vom 28. April 2009[^art_1-2] und der Gesundheitsberufeverordnung vom 28. April 2009[^art_1-3] geregelt.
+<sup>2</sup> Die Einzelheiten über die Berufsausübungs- und die Betriebsbewilligung der Leistungserbringer sind in der Medizinalberufeverordnung vom 28. April 2009[^art_1-2], in der Gesundheitsberufeverordnung vom 28. April 2009[^art_1-3] und in der Psychotherapeutenverordnung vom 16. April 2013[^art_1-4] geregelt.
 
 [^art_1-1]: SR [832.10](https://db.clex.ch/link/Bund/832.10/de)
 [^art_1-2]: SRL Nr. [805](https://srl.lu.ch/data/805/de)
 [^art_1-3]: SRL Nr. [806](https://srl.lu.ch/data/806/de)
+[^art_1-4]: SRL Nr. [806a](https://srl.lu.ch/data/806a/de)
 
 ### § 2 Dienststelle Gesundheit und Sport <a id="art-2"></a>
 
@@ -78,3 +79,4 @@ G 2021-084
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 30.11.2021 | 01.01.2022 | Erlass | Erstfassung | G 2021-084 |
+| 15.03.2022 | 01.07.2022 | § 1 Abs. 2 | geändert | G 2022-016 |
