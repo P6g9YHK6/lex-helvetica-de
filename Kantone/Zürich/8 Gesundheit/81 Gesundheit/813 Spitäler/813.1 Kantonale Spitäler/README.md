@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -32,3 +32,4 @@
 | [813.175](813.175%20Taxordnung%20der%20Psychiatrischen%20Universit%C3%A4tsklinik%20Z%C3%BCrich%20%28TO%20PUK%29.md) | Taxordnung der Psychiatrischen Universitätsklinik Zürich | TO PUK | 2021-01-01 | 2021-01-01 |
 | [813.18](813.18%20Gesetz%20%C3%BCber%20die%20Integrierte%20Psychiatrie%20Winterthur%20%E2%80%93%20Z%C3%BCrcher%20Unterland%20%28ipwG%29.md) | Gesetz über die Integrierte Psychiatrie Winterthur – Zürcher Unterland | ipwG | 2019-01-01 | 2019-01-01 |
 | [813.181](813.181%20Statut%20der%20Integrierten%20Psychiatrie%20Winterthur%20%E2%80%93%20Z%C3%BCrcher%20Unterland.md) | Statut der Integrierten Psychiatrie Winterthur – Zürcher Unterland |  | 2020-01-01 | 2020-01-01 |
+| [813.182](813.182%20Personalreglement%20der%20Integrierten%20Psychiatrie%20Winterthur%20%E2%80%93%20Z%C3%BCrcher%20Unterland%20%28PR-ipw%29.md) | Personalreglement der Integrierten Psychiatrie Winterthur – Zürcher Unterland | PR-ipw | 2022-07-01 | 2022-07-01 |
