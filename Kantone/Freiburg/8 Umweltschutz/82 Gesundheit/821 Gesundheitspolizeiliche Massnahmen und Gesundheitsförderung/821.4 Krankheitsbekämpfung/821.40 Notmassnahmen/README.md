@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
@@ -28,7 +28,6 @@
 | [821.40.69](821.40.69%20Verordnung%20%C3%BCber%20wirtschaftliche%20Massnahmen%20zur%20Abfederung%20der%20Auswirkungen%E2%80%A6%20%28WMHV-COVID-19%2022%29.md) | Verordnung über wirtschaftliche Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge für Härtefälle im Jahr 2022 | WMHV-COVID-19 22 | 2022-05-16 | 2022-05-16 |
 | [821.40.72](821.40.72%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20zur%20Abfederung%20der%20Auswirkungen%E2%80%A6%20%28WMPA-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Unterstützung von Personen, die erstmals von Prekarität betroffen und armutsgefährdet sind | WMPA-COVID-19 | 2020-06-01 | 2020-12-14 |
 | [821.40.73](821.40.73%20Verordnung%20%C3%BCber%20kantonale%20Massnahmen%20zur%20Eind%C3%A4mmung%20der%20Ausbreitung%20des%20Coronavirus.md) | Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus |  | 2020-07-20 | 2022-02-22 |
-| [821.40.74](821.40.74%20Verordnung%20%C3%BCber%20die%20Massnahmen%20f%C3%BCr%20die%20Wahrung%20der%20Kapazit%C3%A4ten%20im%20Gesundheitsbereich%20im%20Rahmen%E2%80%A6%20%28VMWKG%29.md) | Verordnung über die Massnahmen für die Wahrung der Kapazitäten im Gesundheitsbereich im Rahmen der Bekämpfung des Coronavirus | VMWKG | 2020-10-29 | 2021-12-14 |
 | [821.40.75](821.40.75%20Verordnung%20zu%20den%20Konsumgutscheinen%20f%C3%BCr%20Beg%C3%BCnstigte%20von%20Verbilligungen%20der%20Krankenkassenpr%C3%A4mien%E2%80%A6.md) | Verordnung zu den Konsumgutscheinen für Begünstigte von Verbilligungen der Krankenkassenprämien des kantonalen Wiederankurbelungsplans zur Bewältigung der Coronaviruskrise |  | 2020-12-01 | 2020-12-01 |
 | [821.40.92](821.40.92%20Verordnung%20%C3%BCber%20die%20Begleitmassnahmen%20f%C3%BCr%20Angestellte%20der%20Einrichtungen%2C%20deren%E2%80%A6%20%28BMAV-COVID-19%29.md) | Verordnung über die Begleitmassnahmen für Angestellte der Einrichtungen, deren Schliessung infolge der zweiten Coronavirus-Welle angeordnet wurde | BMAV-COVID-19 | 2020-11-16 | 2020-12-01 |
 | [821.40.93](821.40.93%20Verordnung%20%C3%BCber%20die%20vor%C3%BCbergehende%20Anhebung%20der%20F%C3%B6rderbeitr%C3%A4ge%20f%C3%BCr%20Massnahmen%20im%20Energiebereich.md) | Verordnung über die vorübergehende Anhebung der Förderbeiträge für Massnahmen im Energiebereich |  | 2020-12-01 | 2020-12-01 |
