@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV G/1/1"
 title: "Gesetz über den Natur- und Heimatschutz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-G.1.1"
-version_date: "2014-09-01"
+version_date: "2022-07-01"
 type: "Gesetz"
 adopted: "1971-05-02"
 in_force_since: "2006-05-07"
@@ -12,15 +12,15 @@ source_format: "lexwork"
 
 # Gesetz über den Natur- und Heimatschutz
 
-Vom 02.05.1971 (Stand 01.09.2014)
+Vom 02.05.1971 (Stand 01.07.2022)
 
 (Erlassen von der Landsgemeinde am 2. Mai 1971)
 
 ## 1. Allgemeines
 
-### Art. 1 Grundsatz <a id="art-1"></a>
+### Art. 1 Zweck <a id="art-1"></a>
 
-<sup>1</sup> Im Sinne des Umweltschutzes sind die Landschaft des Kantons Glarus, die Ortsbilder, geschichtlichen Stätten, Natur- und Kulturdenkmäler und Erholungsgebiete sowie die freilebenden Tiere und wildwachsenden Pflanzen zu schützen. Zur Erhaltung des ökologischen Gleichgewichtes ist dem gemeinsamen Lebensraum von Mensch, Tier und Pflanze Sorge zu tragen.
+<sup>1</sup> Dieses Gesetz hat zum Zweck, die Landschaft des Kantons Glarus, die Ortsbilder, geschichtlichen Stätten, Natur- und Kulturdenkmäler und Erholungsgebiete sowie die einheimischen Lebewesen und ihre Lebensräume zu schützen. Die Biodiversität ist zu schützen, zu erhalten und zu fördern. Zur Erhaltung des ökologischen Gleichgewichtes ist dem gemeinsamen Lebensraum von Mensch, Tier und Pflanze Sorge zu tragen.
 
 ### Art. 2 … <a id="art-2"></a>
 
@@ -63,6 +63,10 @@ Vom 02.05.1971 (Stand 01.09.2014)
 <sup>3</sup> Der Landrat erlässt die erforderlichen Bestimmungen.[^art_8-1] Er kann diese Kompetenz ganz oder teilweise an den Regierungsrat delegieren.
 
 [^art_8-1]: Bestimmungen über den Arten- und Biotopschutz (GS [IV G/3](https://gesetze.gl.ch/data/IV-G.3/de))
+
+### Art. 8a Biodiversitätsstrategie <a id="art-8a"></a>
+
+<sup>1</sup> Der Regierungsrat beschliesst nach Anhörung der Gemeinden und der Interessenverbände eine Strategie zum Schutz, zur Erhaltung und zur Förderung der Biodiversität mit den notwendigen Massnahmen.
 
 ### Art. 9 Inventare und Verzeichnisse <a id="art-9"></a>
 
@@ -242,3 +246,6 @@ N 35 2504
 | 04.05.2014 | 01.09.2014 | Art. 25a | aufgehoben | SBE 2014 38 |
 | 04.05.2014 | 01.09.2014 | Art. 2 | aufgehoben | SBE 2014 39 |
 | 04.05.2014 | 01.09.2014 | Art. 16 Abs. 1, a. | geändert | SBE 2014 39 |
+| 01.05.2022 | 01.07.2022 | Art. 1 | Sachüberschrift geänd. | SBE 2022 32 |
+| 01.05.2022 | 01.07.2022 | Art. 1 Abs. 1 | geändert | SBE 2022 32 |
+| 01.05.2022 | 01.07.2022 | Art. 8a | eingefügt | SBE 2022 32 |
