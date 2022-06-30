@@ -3,7 +3,7 @@ canton: "LU"
 nr: "800b"
 title: "Verordnung zum Spitalgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/800b"
-version_date: "2021-07-01"
+version_date: "2022-07-01"
 type: "Verordnung"
 adopted: "2011-11-22"
 in_force_since: "2007-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung zum Spitalgesetz
 
-vom 22.11.2011 (Stand 01.07.2021)
+vom 22.11.2011 (Stand 01.07.2022)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -28,7 +28,9 @@ beschliesst:
 
 ### § 1 Dienststelle Gesundheit und Sport[^1_behörden-1] <a id="art-1"></a>
 
-<sup>1</sup> Die Dienststelle Gesundheit und Sport erteilt die Bewilligung zur medizinisch begründeten Inanspruchnahme eines Spitals oder Geburtshauses gemäss Artikel 41 Absatz 3 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^art_1-1].
+<sup>1</sup> Die Dienststelle Gesundheit und Sport entscheidet über die Abgeltung der stationären Leistungen von Spitälern und Geburtshäusern durch den Kanton gemäss Artikel 49a Absatz 1 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^art_1-1].
+
+<sup>2</sup> Sie erteilt die Bewilligung zur medizinisch begründeten Inanspruchnahme eines Spitals oder Geburtshauses gemäss Artikel 41 Absatz 3 KVG.
 
 [^1_behörden-1]: Gemäss Änderung der SRL Nr. 37 vom 28. Oktober 2014, in Kraft seit dem 1. Januar 2015 (G 2014 369), wurde in den §§ 1, 6 und 12 die Bezeichnung «Dienststelle Gesundheit» durch «Dienststelle Gesundheit und Sport» ersetzt.
 [^art_1-1]: SR [832.10](https://db.clex.ch/link/Bund/832.10/de)
@@ -124,33 +126,13 @@ beschliesst:
 
 ## 3 Kantonale Spitäler
 
-### 3.1 Spitalrat der Luzerner Psychiatrie
+### 3.1
 
-#### § 13 Wahl und Abberufung <a id="art-13"></a>
+#### § 13 … <a id="art-13"></a>
 
-<sup>1</sup> Der Regierungsrat wählt für die Luzerner Psychiatrie einen Spitalrat und aus dessen Mitte den Präsidenten oder die Präsidentin. Im Übrigen konstituiert sich der Spitalrat selbst.
+#### § 14 … <a id="art-14"></a>
 
-<sup>2</sup> Aus wichtigen Gründen kann der Regierungsrat einzelne Mitglieder oder den ganzen Spitalrat vorzeitig abberufen.
-
-#### § 14 Amtsdauer <a id="art-14"></a>
-
-<sup>1</sup> Die Amtsdauer beträgt zwei Jahre. Die Wiederwahl ist möglich.
-
-<sup>2</sup> Die Amtsdauer endet mit deren Ablauf, mit dem Rücktritt, der Abberufung, dem Verlust der Handlungsfähigkeit oder mit dem Tod.
-
-#### § 15 Entschädigung <a id="art-15"></a>
-
-<sup>1</sup> Die jährliche Grundentschädigung beträgt:
-
-- a. für Mitglieder 8500 bis 20 000 Franken;
-- b. für den Präsidenten oder die Präsidentin 20 000 bis 50 000 Franken zuzüglich einer pauschalen Entschädigung für Reisespesen bis maximal 3000 Franken.
-- c. …
-
-<sup>2</sup> Den Mitgliedern des Spitalrates werden zusätzlich ausgerichtet:
-
-- a. ein Sitzungsgeld von 600 Franken für Sitzungen des Spitalrates;
-- b. eine Entschädigung von 100 bis 200 Franken pro Stunde für Sitzungen der Ausschüsse oder für Zusatzleistungen;
-- c. eine Entschädigung der Spesen nach Aufwand oder maximal 150 Franken als Pauschale pro Tag.
+#### § 15 … <a id="art-15"></a>
 
 ### 3.2 Investitionsplanung
 
@@ -206,3 +188,9 @@ G 2011 340
 | 15.06.2021 | 01.07.2021 | § 13 Abs. 1 | geändert | G 2021-041 |
 | 15.06.2021 | 01.07.2021 | § 15 Abs. 1, b. | geändert | G 2021-041 |
 | 15.06.2021 | 01.07.2021 | § 15 Abs. 1, c. | aufgehoben | G 2021-041 |
+| 05.07.2022 | 01.07.2022 | § 1 Abs. 1 | geändert | G 2022-039 |
+| 05.07.2022 | 01.07.2022 | § 1 Abs. 2 | eingefügt | G 2022-039 |
+| 05.07.2022 | 01.07.2022 | Titel 3.1 | aufgehoben | G 2022-039 |
+| 05.07.2022 | 01.07.2022 | § 13 | aufgehoben | G 2022-039 |
+| 05.07.2022 | 01.07.2022 | § 14 | aufgehoben | G 2022-039 |
+| 05.07.2022 | 01.07.2022 | § 15 | aufgehoben | G 2022-039 |
