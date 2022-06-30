@@ -4,7 +4,7 @@ nr: "V A/11/1"
 title: "Polizeigesetz"
 short: "PolG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-A.11.1"
-version_date: "2022-01-01"
+version_date: "2022-07-01"
 type: "Gesetz"
 adopted: "2007-05-06"
 in_force_since: "1988-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PolG)
 
-Vom 06.05.2007 (Stand 01.01.2022)
+Vom 06.05.2007 (Stand 01.07.2022)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -174,6 +174,8 @@ Vom 06.05.2007 (Stand 01.01.2022)
 <sup>2</sup> Das Zwangsmassnahmengericht erlässt unter Hinweis auf die Straffolgen nach Artikel 292 StGB einen schriftlich begründeten Entscheid und informiert die weggewiesene Person über geeignete Beratungs- und Therapieangebote. Erscheint diese nicht zur Einvernahme, ist aufgrund der Aktenlage zu entscheiden. Fallen Kindes- oder Erwachsenenschutzmassnahmen in Betracht, bringt das Zwangsmassnahmengericht die Wegweisung der zuständigen KESB unverzüglich zur Kenntnis.
 
 <sup>3</sup> Das Zwangsmassnahmengericht informiert die gefährdete Person und die Kantonspolizei umgehend über den Inhalt und die Dauer der Wegweisungsverfügung, über die Folgen von deren Missachtung durch die weggewiesene Person, über geeignete Beratungsstellen und über die rechtlichen Möglichkeiten, insbesondere über die Möglichkeit der Anrufung des Zivilrichters.
+
+<sup>3a</sup> Das Verfahren und der Entscheid sind nicht öffentlich.
 
 <sup>4</sup> Einer allfälligen Beschwerde gegen die Entscheidung des Zwangsmassnahmengerichts betreffend die Wegweisungsmassnahmen kommt keine aufschiebende Wirkung zu.
 
@@ -661,3 +663,4 @@ SBE X/5 279
 | 01.05.2016 | 01.01.2017 | Art. 34a | eingefügt | SBE 2016 14 |
 | 05.09.2021 | 01.01.2022 | Art. 32c | eingefügt | SBE 2021 31 |
 | 05.09.2021 | 01.01.2022 | Art. 33 Abs. 1 | geändert | SBE 2021 31 |
+| 05.09.2021 | 01.07.2022 | Art. 16a Abs. 3a | eingefügt | SBE 2022 10 |
