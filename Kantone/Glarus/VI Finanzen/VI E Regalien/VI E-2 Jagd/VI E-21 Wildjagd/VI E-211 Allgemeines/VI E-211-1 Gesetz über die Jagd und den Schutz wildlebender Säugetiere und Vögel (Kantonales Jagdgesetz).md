@@ -4,7 +4,7 @@ nr: "VI E/211/1"
 title: "Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 short: "Kantonales Jagdgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.211.1"
-version_date: "2016-01-01"
+version_date: "2022-07-01"
 type: "Gesetz"
 adopted: "1979-05-06"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonales Jagdgesetz)
 
-Vom 06.05.1979 (Stand 01.01.2016)
+Vom 06.05.1979 (Stand 01.07.2022)
 
 (Erlassen von der Landsgemeinde am 6. Mai 1979)[^preamble-1]
 
@@ -35,11 +35,13 @@ Vom 06.05.1979 (Stand 01.01.2016)
 
 <sup>1</sup> Dem Kanton obliegen insbesondere folgende Aufgaben:
 
-- a. Regelung und Planung der Jagd gemäss Artikel 3 Absatz 1 des Bundesgesetzes sowie Überwachung des Jagdwesens;
+- a. Regelung und Planung der Jagd gemäss Artikel 3 Absatz 1 des Bundesgesetzes[^art_3-1] sowie Überwachung des Jagdwesens;
 - b. die Jagdverwaltung, die Jagdpolizei und die Organisation der Wildhut;
 - c. die Erhaltung eines gesunden Wildbestandes;
 - d. die Erhaltung geschützter Wild- und Vogelarten;
 - e. die Erhaltung, der Schutz und die Verbesserung des Lebensraumes der freilebenden Tiere.
+
+[^art_3-1]: SR 922.0
 
 ## Art. 4 Verhütung von Wildschäden <a id="art-4"></a>
 
@@ -100,7 +102,7 @@ Vom 06.05.1979 (Stand 01.01.2016)
 
 <sup>3</sup> Dem Regierungsrat steht das Recht zu, im Interesse der Jagd, des Naturschutzes, der Land- und Forstwirtschaft und der Gesundheit von Mensch und Tier einschränkende Verfügungen zu erlassen.
 
-<sup>4</sup> Zum Schutze bestimmter Wildarten oder zur allgemeinen Wildhege kann der Regierungsrat, nach Anhören der betroffenen Gemeinden, Schongebiete, Schutzzonen und Vogelschutzgebiete schaffen.
+<sup>4</sup> Zum Schutze bestimmter Wildarten oder zur allgemeinen Wildhege kann der Regierungsrat, nach Anhören der betroffenen Gemeinden, der Bevölkerung und der Interessenverbände, Schongebiete, Schutzzonen, Vogelschutzgebiete und Wildruhezonen schaffen. Die Gesamtfläche der Wildruhezonen orientiert sich an vergleichbaren Kantonen und Regionen.
 
 ## Art. 8 Jagdkommission <a id="art-8"></a>
 
@@ -181,3 +183,4 @@ SBE I/8 258
 | 07.05.2006 | 07.05.2006 | Art. 10a | totalrevidiert | SBE X/1 50 |
 | 04.05.2008 | 01.01.2009 | Art. 10a | totalrevidiert | SBE X/7 518 |
 | 03.05.2015 | 01.01.2016 | Art. 9a | eingefügt | SBE 2015 34 |
+| 05.09.2021 | 01.07.2022 | Art. 7 Abs. 4 | geändert | SBE 2022 24 |
