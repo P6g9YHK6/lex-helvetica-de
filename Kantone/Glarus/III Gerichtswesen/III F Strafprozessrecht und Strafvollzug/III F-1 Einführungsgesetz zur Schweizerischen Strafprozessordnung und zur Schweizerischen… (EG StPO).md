@@ -4,7 +4,7 @@ nr: "III F/1"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung"
 short: "EG StPO"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-F.1"
-version_date: "2022-01-01"
+version_date: "2022-07-01"
 type: "Gesetz"
 adopted: "2010-05-02"
 in_force_since: "2003-05-04"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EG StPO)
 
-Vom 02.05.2010 (Stand 01.01.2022)
+Vom 02.05.2010 (Stand 01.07.2022)
 
 (Erlassen von der Landsgemeinde am 2. Mai 2010)
 
@@ -46,7 +46,13 @@ Vom 02.05.2010 (Stand 01.01.2022)
 
 ### Art. 4 Amtliche Verteidigung (Art. 132 StPO) <a id="art-4"></a>
 
-<sup>1</sup> Drei im Anwaltsregister eingetragene Personen nehmen die Aufgaben der amtlichen Verteidigung wahr.
+<sup>1</sup> Die Aufgaben der amtlichen Verteidigung nehmen im Anwaltsregister eingetragene Personen wahr.
+
+<sup>2</sup> Die Verwaltungskommission der Gerichte schlägt dem Landrat die nötige Anzahl Personen zur Wahl auf Amtsdauer vor.
+
+<sup>3</sup> Vorbehalten bleibt Artikel 12 Buchstabe g des Anwaltsgesetzes[^art_4-1].
+
+[^art_4-1]: SR 935.61
 
 ## 2. Kantonspolizei
 
@@ -78,9 +84,7 @@ Vom 02.05.2010 (Stand 01.01.2022)
 
 <sup>4</sup> Der Regierungsrat kann der Staats- und Jugendanwaltschaft weitere Aufgaben, die mit ihrer Tätigkeit oder ihren besonderen Sachkenntnissen in Verbindung stehen, übertragen.
 
-### Art. 8 Übertretungsstrafbehörde (Art. 17 StPO) <a id="art-8"></a>
-
-<sup>1</sup> Die Staats- und Jugendanwaltschaft ist zuständig für die Verfolgung und Beurteilung von Übertretungen.
+### Art. 8 … <a id="art-8"></a>
 
 ### Art. 9 Stellung <a id="art-9"></a>
 
@@ -100,7 +104,7 @@ Vom 02.05.2010 (Stand 01.01.2022)
 
 ### Art. 11 Erster Staatsanwalt <a id="art-11"></a>
 
-<sup>1</sup> Der Erste Staatsanwalt
+<sup>1</sup> Der Erste Staatsanwalt:
 
 - a. führt die Staats- und Jugendanwaltschaft und vertritt diese nach aussen;
 - b. sorgt für eine fachgerechte, einheitliche und gleichmässige Strafverfolgung;
@@ -109,7 +113,8 @@ Vom 02.05.2010 (Stand 01.01.2022)
 - e. vertritt die Staats- und Jugendanwaltschaft in eidgenössischen Verfahren, wobei die Vertretung delegiert werden kann;
 - f. teilt die Fälle zu und beaufsichtigt deren Bearbeitung, wobei zu einzelnen Verfahren konkrete Anweisungen erteilt werden können, insbesondere über die Einleitung, den Abschluss sowie über die Ergreifung von Rechtsmitteln;
 - g. kann jederzeit Verfahren an sich ziehen oder umteilen;
-- h. regelt die Orientierung der Öffentlichkeit zu hängigen Verfahren.
+- h. regelt die Orientierung der Öffentlichkeit zu hängigen Verfahren;
+- i. kann für bestimmte Gebiete dauernd bestellte oder amtliche Sachverständige im Strafuntersuchungsverfahren bezeichnen.
 
 <sup>1a</sup> Er bezeichnet innerhalb der Staats- und Jugendanwaltschaft eine für die Datenschutzberatung zuständige Person mit folgenden Aufgaben:
 
@@ -182,9 +187,19 @@ Vom 02.05.2010 (Stand 01.01.2022)
 - a. im Vorverfahren: die Staatsanwaltschaft oder die Jugendanwaltschaft;
 - b. im Hauptverfahren: die Verfahrensleitung des Gerichts.
 
+#### Art. 21a Entschädigungen <a id="art-21a"></a>
+
+<sup>1</sup> Die Entschädigungen im Strafverfahren bemessen sich nach dem notwendigen Zeitaufwand, dem Streit- oder Interessenwert und der Schwierigkeit des Falls.
+
+<sup>2</sup> Das Obergericht erlässt einen Tarif über die Kosten der berufsmässigen Vertretung durch Anwältinnen und Anwälte im Strafverfahren. Dieser bedarf der Genehmigung durch den Landrat.
+
 #### Art. 22 Vollstreckung finanzieller Leistungen (Art. 442 StPO) <a id="art-22"></a>
 
 <sup>1</sup> Der Regierungsrat bestimmt die zuständigen Behörden für das Inkasso der im Zusammenhang mit der Tätigkeit der Strafverfolgungsbehörden aufzuerlegenden Kosten.
+
+#### Art. 22a Rückzahlung (Art. 135 Abs. 4 StPO) <a id="art-22a"></a>
+
+<sup>1</sup> Das Kantonsgericht entscheidet als Einzelgericht über die Rückzahlung von Verfahrenskosten im Sinne von Artikel 135 Absatz 4 StPO sowie von Entschädigungen im Sinne von Artikel 138 StPO und Artikel 25 Absatz 2 JStPO.
 
 #### Art. 23 Verwendung von Bussen <a id="art-23"></a>
 
@@ -210,7 +225,7 @@ Vom 02.05.2010 (Stand 01.01.2022)
 
 #### Art. 27 Ermächtigung (Art. 7 Abs. 2 Bst. b StPO) <a id="art-27"></a>
 
-<sup>1</sup> Die Strafverfolgung gegen Mitglieder des Regierungsrates, der vom Landrat gewählten Kommissionen und der Gerichte sowie der Staatsanwälte und Jugendanwälte wegen im Amt begangener Verbrechen oder Vergehen kann nur eingeleitet werden, wenn der Landrat in geheimer Abstimmung mit absoluter Mehrheit der anwesenden Mitglieder die Ermächtigung dazu erteilt.
+<sup>1</sup> Die Strafverfolgung gegen Mitglieder des Regierungsrates, der vom Landrat gewählten Kommissionen, der Gerichte und der Schlichtungsbehörde sowie gegen Staatsanwälte und Jugendanwälte wegen im Amt begangener Verbrechen oder Vergehen kann nur eingeleitet werden, wenn der Landrat in geheimer Abstimmung mit absoluter Mehrheit der anwesenden Mitglieder die Ermächtigung dazu erteilt.
 
 #### Art. 28 Kaution und Ordnungsbussen <a id="art-28"></a>
 
@@ -220,15 +235,15 @@ Vom 02.05.2010 (Stand 01.01.2022)
 
 <sup>3</sup> Der Regierungsrat erlässt zu den Übertretungen des kantonalen Rechts, die durch Ordnungsbussen zu ahnden sind, eine Verordnung, bestimmt darin den Bussenbetrag und regelt das Verfahren.
 
+<sup>4</sup> Der Regierungsrat übt die Befugnisse aus, welche die Bundesgesetzgebung bei durch Ordnungsbussen zu ahndenden Delikten den Kantonen zuweist. Für die Bussenerhebung im Bereich des ruhenden Verkehrs richten sich die Zuständigkeiten nach Artikel 4 EG SVG.
+
 #### Art. 28a Register über Datenbearbeitungstätigkeiten <a id="art-28a"></a>
 
 <sup>1</sup> Die Staats- und Jugendanwaltschaft führt ein Register über die Datenbearbeitungstätigkeiten in ihrem Zuständigkeitsbereich.
 
 ### 4.2. Verfahren bei Jugendlichen im Besonderen
 
-#### Art. 29 Ausschluss und Orientierung der Öffentlichkeit (Art. 14 JStPO) <a id="art-29"></a>
-
-<sup>1</sup> Die Jugendstrafverfahren finden in der Regel unter Ausschluss der Öffentlichkeit statt. Es besteht keine Orientierungspflicht der Öffentlichkeit.
+#### Art. 29 … <a id="art-29"></a>
 
 #### Art. 30 Beizug von Fachpersonen <a id="art-30"></a>
 
@@ -247,9 +262,7 @@ Vom 02.05.2010 (Stand 01.01.2022)
 
 <sup>1</sup> Stellen Behörden, insbesondere die Polizei im Laufe eines Verfahrens fest, dass eine Tat von einem Kind unter zehn Jahren begangen worden ist, so benachrichtigen sie die gesetzlichen Vertreter des Kindes. Liegen Anzeichen dafür vor, dass das Kind besondere Hilfe benötigt, so ist auch die KESB oder die für die Jugendhilfe zuständige Verwaltungsbehörde zu benachrichtigen.
 
-#### Art. 33 Zivilforderungen <a id="art-33"></a>
-
-<sup>1</sup> Die Zivilforderungen können gestützt auf die Artikel 32 Absatz 3 und 34 Absatz 6 JStPO auf den Zivilweg verwiesen werden.
+#### Art. 33 … <a id="art-33"></a>
 
 #### Art. 34 Mediationsverfahren <a id="art-34"></a>
 
@@ -298,3 +311,16 @@ SBE XI/6 387
 | 07.05.2017 | 01.07.2018 | Art. 18 Abs. 2 | geändert | SBE 2018 05 |
 | 05.09.2021 | 01.01.2022 | Art. 11 Abs. 1a | eingefügt | SBE 2021 30 |
 | 05.09.2021 | 01.01.2022 | Art. 28a | eingefügt | SBE 2021 30 |
+| 05.09.2021 | 01.07.2022 | Art. 4 Abs. 1 | geändert | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 4 Abs. 2 | eingefügt | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 4 Abs. 3 | eingefügt | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 8 | aufgehoben | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 11 Abs. 1 | geändert | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 11 Abs. 1, h. | geändert | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 11 Abs. 1, i. | eingefügt | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 21a | eingefügt | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 22a | eingefügt | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 27 Abs. 1 | geändert | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 28 Abs. 4 | eingefügt | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 29 | aufgehoben | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 33 | aufgehoben | SBE 2022 10 |
