@@ -4,7 +4,7 @@ nr: "I A/1/1"
 title: "Verfassung des Kantons Glarus"
 short: "Kantonsverfassung, KV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/I-A.1.1"
-version_date: "2020-01-01"
+version_date: "2022-07-01"
 type: "Verfassung"
 adopted: "1988-05-01"
 in_force_since: "2003-07-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Verfassung des Kantons Glarus
 
-Vom 01.05.1988 (Stand 01.01.2020)
+Vom 01.05.1988 (Stand 01.07.2022)
 
 Das Volk des Landes Glarus, eingedenk seiner Verantwortung vor Gott, den Menschen und der Schweizerischen Eidgenossenschaft, gibt sich folgende
 
@@ -157,7 +157,7 @@ Verfassung:
 
 ## 2. Öffentliche Aufgaben und Finanzordnung
 
-### 2.1. Umweltschutz und Raumordnung
+### 2.1. Umweltschutz, Klimaschutz und Raumordnung
 
 #### Art. 22 Schutz der Umwelt <a id="art-22"></a>
 
@@ -166,6 +166,14 @@ Verfassung:
 <sup>2</sup> Der Kanton und die Gemeinden erlassen im Rahmen des Bundesrechts Vorschriften und treffen Massnahmen zum Schutz des Menschen und seiner Umwelt.
 
 <sup>3</sup> Sie bewahren die Schönheit und Eigenart der Landschaft und der Ortsbilder sowie der Natur- und Kulturdenkmäler.
+
+#### Art. 22a Klimaschutz <a id="art-22a"></a>
+
+<sup>1</sup> Kanton und Gemeinden setzen sich für die Begrenzung der Klimaveränderung und deren nachteiligen Auswirkungen ein. Sie leisten den erforderlichen Beitrag zur Erreichung der Klimaziele des Kantons, des Bundes und der für die Schweiz verbindlichen internationalen Abkommen.
+
+<sup>2</sup> Sie sorgen dafür, dass dazu geeignete Massnahmen umgesetzt werden. Die Massnahmen zum Klimaschutz sind umwelt-, sozial- und wirtschaftsverträglich auszugestalten.
+
+<sup>3</sup> Sie setzen finanzielle Anreize zur Erreichung der Klimaziele.
 
 #### Art. 23 Raumplanung <a id="art-23"></a>
 
@@ -476,7 +484,7 @@ Verfassung:
 
 <sup>2</sup> Die vom Landrat unerheblich erklärten Memorialsanträge werden ohne Stellungnahme gesondert aufgeführt.
 
-<sup>3</sup> Mit dem Memorial werden der Landsgemeinde die Jahresrechnung, der Finanzbericht sowie das Budget zur Kenntnis gebracht.
+<sup>3</sup> …
 
 <sup>4</sup> Das Landsgemeindememorial wird in einer ausreichenden Anzahl spätestens vier Wochen vor der Landsgemeinde an die Stimmberechtigten verteilt.
 
@@ -533,7 +541,7 @@ Verfassung:
 <sup>1</sup> Die Landsgemeinde ist zuständig für:
 
 - a. die Wahl des Landammanns und des Landesstatthalters;
-- b. die Wahl der Gerichtspräsidenten und der weiteren Richter.
+- b. die Wahl der Gerichtspräsidien, der teilamtlichen Vizepräsidien und der weiteren Richterinnen und Richter.
 
 #### Art. 69 Gesetzgebung und Sachbefugnisse <a id="art-69"></a>
 
@@ -574,6 +582,8 @@ Verfassung:
 ### Art. 74 Wählbarkeit <a id="art-74"></a>
 
 <sup>1</sup> Alle Stimmberechtigten ab zurückgelegtem 18. Altersjahr sind wählbar als Landrat, Regierungsrat oder Richter, als Ständerat oder als Mitglied der weiteren Behörden des Kantons und der Gemeinden.
+
+<sup>1a</sup> Für die Gerichtspräsidien und die teilamtlichen Vizepräsidien ist zudem ein an einer Schweizer Hochschule mit einem Lizentiat oder Master abgeschlossenes Studium der Rechtswissenschaften Wählbarkeitsvoraussetzung.
 
 <sup>2</sup> Das Gesetz kann für bestimmte Behörden zusätzliche Wählbarkeitsvoraussetzungen vorsehen.
 
@@ -706,7 +716,7 @@ Verfassung:
 
 <sup>1</sup> Dem Landrat stehen zu:
 
-- a. die Festsetzung des Budgets, die Prüfung und Abnahme der Jahresrechnung und die Genehmigung des Finanzplans;
+- a. die Festsetzung des Budgets, die Prüfung und Abnahme der Jahresrechnung und die Kenntnisnahme des Integrierten Aufgaben- und Finanzplans;
 - b. Beschlüsse über alle frei bestimmbaren einmaligen Ausgaben für den gleichen Zweck, die 1 Million Franken, und über alle frei bestimmbaren wiederkehrenden Ausgaben für den gleichen Zweck, die 200 000 Franken im Jahr nicht übersteigen;
 - c. der freie Erwerb von Grundstücken als Anlage oder zur Vorsorge im Betrag von mehr als 600 000 Franken bis zu 5 Millionen Franken;
 - d. Beschlüsse über die Aufnahme und Erneuerung langfristiger Anleihen.
@@ -842,27 +852,25 @@ Verfassung:
 
 ### 5.3 Rechtspflege
 
-#### Art. 106 Richterliche Unabhängigkeit <a id="art-106"></a>
-
-<sup>1</sup> Die Gerichte sind unabhängig und nur an Recht und Gesetz gebunden.
-
-<sup>2</sup> Sie dürfen Erlasse nicht anwenden, die Bundesrecht oder kantonalem Verfassungs- und Gesetzesrecht widersprechen.
-
-#### Art. 107 … <a id="art-107"></a>
+#### Art. 106–107 … <a id="art-106"></a> <a id="art-107"></a>
 
 #### 5.3.1. Gerichte
 
+##### Art. 107a Richterliche Unabhängigkeit <a id="art-107a"></a>
+
+<sup>1</sup> Die Gerichte sind unabhängig und nur an Recht und Gesetz gebunden.
+
+<sup>2</sup> Sie verwalten sich selbst. Das Gesetz sieht hierzu ein gemeinsames Organ vor.
+
+<sup>3</sup> Die Gerichte dürfen Erlasse nicht anwenden, die Bundesrecht oder kantonalem Verfassungs- und Gesetzesrecht widersprechen.
+
 ##### Art. 108 Kantonsgericht <a id="art-108"></a>
 
-<sup>1</sup> Das Kantonsgericht urteilt in Zivil-, Straf- und Jugendstrafsachen als erste Instanz durch:
+<sup>1</sup> Das Kantonsgericht urteilt in Zivil-, Straf- und Jugendstrafsachen als erste kantonale Instanz.
 
-- a. zwei Zivilkammern, bestehend aus je einem Präsidenten und vier Mitgliedern;
-- b. die Strafkammer, bestehend aus dem Präsidenten und vier Mitgliedern;
-- c. die Strafgerichtskommission, bestehend aus dem Präsidenten sowie zwei Mitgliedern der Strafkammer.
+<sup>2</sup> Es besteht aus zwei Präsidien und einer durch Gesetz bestimmten Anzahl von Mitgliedern.
 
-<sup>2</sup> Das Kantonsgericht hat zwei vollamtliche Präsidenten, die als Vorsitzende der Kammern und der Strafgerichtskommission sowie als Einzelrichter amten.
-
-<sup>3</sup> Die Präsidenten und die Mitglieder des Kantonsgerichts amten in den vom Gesetz vorgesehenen Fällen als Einzelrichter.
+<sup>3</sup> …
 
 ##### Art. 109 … <a id="art-109"></a>
 
@@ -870,37 +878,39 @@ Verfassung:
 
 <sup>1</sup> Das Obergericht urteilt in Zivil-, Straf- und Jugendstrafsachen als letzte oder einzige kantonale Instanz.
 
-<sup>2</sup> Das Obergericht besteht aus dem Präsidenten und sieben Mitgliedern; das Gesetz regelt die Zusammensetzung der Spruchkörper.
+<sup>2</sup> Es besteht aus dem Präsidium und einer durch Gesetz bestimmten Anzahl von Mitgliedern.
 
-<sup>3</sup> Der Obergerichtspräsident entscheidet in den vom Gesetz vorgesehenen Fällen als Einzelrichter.
+<sup>3</sup> …
+
+<sup>3a</sup> Das Obergericht übt die Aufsicht über die Geschäftsführung des Kantonsgerichts aus.
 
 ##### Art. 111 Verwaltungsgericht <a id="art-111"></a>
 
-<sup>1</sup> Das Verwaltungsgericht beurteilt verwaltungs- und andere öffentlich-rechtliche Streitigkeiten als erste oder als Beschwerdeinstanz. Es besteht aus dem Präsidenten sowie acht Richtern und bildet aus diesen zwei Kammern.
+<sup>1</sup> Das Verwaltungsgericht urteilt in verwaltungs- und anderen öffentlich-rechtlichen Streitigkeiten als erste oder als Beschwerdeinstanz.
 
-<sup>2</sup> Für besondere Verwaltungsstreitigkeiten können durch Gesetz verwaltungsunabhängige Rekurskommissionen eingesetzt werden.
+<sup>1a</sup> Es besteht aus dem Präsidium und einer durch Gesetz bestimmten Anzahl von Mitgliedern.
 
-##### Art. 112 Organisation und Verwaltung <a id="art-112"></a>
+<sup>2</sup> …
+
+<sup>2a</sup> Das Verwaltungsgericht übt die Aufsicht über die Geschäftsführung der verwaltungsunabhängigen Kommissionen aus.
+
+##### Art. 112 Organisation <a id="art-112"></a>
 
 <sup>1</sup> Das Gesetz regelt die Organisation und die Zuständigkeiten der Gerichte sowie das Verfahren vor Gericht.
 
-<sup>2</sup> Es ordnet die Geschäftsverteilung, die Stellvertretung der Präsidenten und die Gerichtsergänzung in Ausstands- und Verhinderungsfällen.
+<sup>2–4</sup> …
 
-<sup>3</sup> Das Obergericht hat die Aufsicht über die Geschäftsführung des Kantonsgerichtes, das Verwaltungsgericht über die der Rekurskommissionen.
+#### 5.3.2. Strafverfolgungsbehörden
 
-<sup>4</sup> Die Verwaltungskommission der Gerichte besteht aus den Präsidenten des Ober-, des Verwaltungs- und des Kantonsgerichtes. Sie wählt und beaufsichtigt nach Gesetz die Angestellten der Gerichte.
+##### Art. 113 … <a id="art-113"></a>
 
-#### 5.3.2. Strafverfolgung
+##### Art. 114 Organisation <a id="art-114"></a>
 
-##### Art. 113 Staats- und Jugendanwaltschaft <a id="art-113"></a>
+<sup>1</sup> Das Gesetz regelt die Organisation und die Zuständigkeiten der Strafverfolgungsbehörden sowie die Aufsicht über diese.
 
-<sup>1</sup> Der Staats- und Jugendanwaltschaft obliegt die Strafverfolgung gegen Erwachsene sowie Jugendliche.
+<sup>2</sup> …
 
-##### Art. 114 Organisation und Aufsicht <a id="art-114"></a>
-
-<sup>1</sup> Das Gesetz regelt die Organisation und die Zuständigkeiten der Staats- und Jugendanwaltschaft sowie die Befugnis von Verwaltungsstellen und Gemeindebehörden, Bussen auszusprechen.
-
-<sup>2</sup> Der Regierungsrat hat die Aufsicht über die Strafverfolgung, wobei konkrete Weisungen zu einzelnen Verfahren ausgeschlossen sind.
+<sup>2a</sup> Die Strafverfolgungsbehörden sind in der Rechtsanwendung unabhängig und alleine dem Recht verpflichtet.
 
 ## 6. Gemeinden, Zweckverbände und Korporationen
 
@@ -1411,3 +1421,34 @@ SBE III/5 372
 | 07.05.2017 | 01.01.2018 | Art. 76 Abs. 2 | geändert | SBE 2017 25 |
 | 07.05.2017 | 01.01.2018 | Art. 92 Abs. 1, c. | aufgehoben | SBE 2017 25 |
 | 05.05.2019 | 01.01.2020 | Art. 52 Abs. 1 | geändert | SBE 2019 19 |
+| 05.09.2021 | 01.07.2022 | Art. 68 Abs. 1, b. | geändert | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 74 Abs. 1a | eingefügt | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 106 | aufgehoben | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 107a | eingefügt | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 108 Abs. 1 | geändert | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 108 Abs. 1, a. | aufgehoben | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 108 Abs. 1, b. | aufgehoben | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 108 Abs. 1, c. | aufgehoben | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 108 Abs. 2 | geändert | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 108 Abs. 3 | aufgehoben | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 110 Abs. 2 | geändert | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 110 Abs. 3 | aufgehoben | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 110 Abs. 3a | eingefügt | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 111 Abs. 1 | geändert | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 111 Abs. 1a | eingefügt | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 111 Abs. 2 | aufgehoben | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 111 Abs. 2a | eingefügt | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 112 | Sachüberschrift geänd. | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 112 Abs. 2 | aufgehoben | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 112 Abs. 3 | aufgehoben | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 112 Abs. 4 | aufgehoben | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Titel 5.3.2. | geändert | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 113 | aufgehoben | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 114 | Sachüberschrift geänd. | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 114 Abs. 1 | geändert | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 114 Abs. 2 | aufgehoben | SBE 2022 09 |
+| 05.09.2021 | 01.07.2022 | Art. 114 Abs. 2a | eingefügt | SBE 2022 09 |
+| 01.05.2022 | 01.07.2022 | Art. 62 Abs. 3 | aufgehoben | SBE 2022 29 |
+| 01.05.2022 | 01.07.2022 | Art. 90 Abs. 1, a. | geändert | SBE 2022 29 |
+| 01.05.2022 | 01.07.2022 | Titel 2.1. | geändert | SBE 2022 31 |
+| 01.05.2022 | 01.07.2022 | Art. 22a | eingefügt | SBE 2022 31 |
