@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -25,3 +25,4 @@
 | [211.613](211.613%20Beschluss%20betreffend%20das%20Stockwerkeigentum.md) | Beschluss betreffend das Stockwerkeigentum |  | 1966-11-01 | 1966-11-01 |
 | [211.7](211.7%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Geoinformation%20%28kGeoIG%29.md) | Ausführungsgesetz zum Bundesgesetz über Geoinformation | kGeoIG | 2016-07-01 | 2016-07-01 |
 | [211.700](211.700%20Verordnung%20%C3%BCber%20Geoinformation%20%28kGeoIV%29.md) | Verordnung über Geoinformation | kGeoIV | 2022-07-01 | 2022-07-01 ([VS 2022-014](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1736/pdf_file)) |
+| [211.705](211.705%20Verordnung%20%C3%BCber%20den%20Kataster%20der%20%C3%B6ffentlich-rechtlichen%20Eigentumsbeschr%C3%A4nkungen%20%28k%C3%96REBKV%29.md) | Verordnung über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen | kÖREBKV | 2022-07-01 | 2022-07-01 ([VS 2022-015](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1738/pdf_file)) |
