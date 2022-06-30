@@ -3,8 +3,8 @@ sr: "272"
 title: "Schweizerische Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)"
 short: "ZPO"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20220101/de"
-version_date: "2022-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20220701/de"
+version_date: "2022-07-01"
 type: "Bundesgesetz"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Zivilprozessordnung, ZPO)
 
-vom 19. Dezember 2008 (Stand am 1. Januar 2022)
+vom 19. Dezember 2008 (Stand am 1. Juli 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -3064,11 +3064,12 @@ Die Rechtsmittelinstanz kann die Vorinstanz um eine Stellungnahme ersuchen.
 
 <sup>2</sup> Die Revision wegen Verletzung der Europäischen Menschenrechtskonvention vom 4. November 1950[^art_328-1] (EMRK) kann verlangt werden, wenn:
 
-- a. der Europäische Gerichtshof für Menschenrechte in einem endgültigen Urteil festgestellt hat, dass die EMRK oder die Protokolle dazu verletzt worden sind;
+- a.[^art_328-2] der Europäische Gerichtshof für Menschenrechte in einem endgültigen Urteil (Art. 44 EMRK) festgestellt hat, dass die EMRK oder die Protokolle dazu verletzt worden sind, oder den Fall durch eine gütliche Einigung (Art. 39 EMRK) abgeschlossen hat;
 - b. eine Entschädigung nicht geeignet ist, die Folgen der Verletzung auszugleichen; und
 - c. die Revision notwendig ist, um die Verletzung zu beseitigen.
 
 [^art_328-1]: [SR **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
+[^art_328-2]: Fassung gemäss Anhang Ziff. 2 des BG vom 1. Okt. 2021, in Kraft seit 1. Juli 2022 ([AS **2022** 289](https://fedlex.data.admin.ch/eli/oc/2022/289); [BBl **2021** 300](https://fedlex.data.admin.ch/eli/fga/2021/300), [889](https://fedlex.data.admin.ch/eli/fga/2021/889)).
 
 ##### Art. 329 Revisionsgesuch und Revisionsfristen <a id="art-329"></a>
 
@@ -3665,12 +3666,13 @@ Die Rechtsmittelinstanz kann den Schiedsspruch nach Anhörung der Parteien an da
 
 <sup>2</sup> Die Revision wegen Verletzung der EMRK[^art_396-2] kann verlangt werden, wenn:
 
-- a. der Europäische Gerichtshof für Menschenrechte in einem endgültigen Urteil festgestellt hat, dass die EMRK oder die Protokolle dazu verletzt worden sind;
+- a.[^art_396-3] der Europäische Gerichtshof für Menschenrechte in einem endgültigen Urteil (Art. 44 EMRK) festgestellt hat, dass die EMRK oder die Protokolle dazu verletzt worden sind, oder den Fall durch eine gütliche Einigung (Art. 39 EMRK) abgeschlossen hat;
 - b. eine Entschädigung nicht geeignet ist, die Folgen der Verletzung auszugleichen; und
 - c. die Revision notwendig ist, um die Verletzung zu beseitigen.
 
 [^art_396-1]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 ([AS **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [BBl **2018** 7163](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 [^art_396-2]: [SR **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
+[^art_396-3]: Fassung gemäss Anhang Ziff. 2 des BG vom 1. Okt. 2021, in Kraft seit 1. Juli 2022 ([AS **2022** 289](https://fedlex.data.admin.ch/eli/oc/2022/289); [BBl **2021** 300](https://fedlex.data.admin.ch/eli/fga/2021/300), [889](https://fedlex.data.admin.ch/eli/fga/2021/889)).
 
 ##### Art. 397 Fristen <a id="art-397"></a>
 
@@ -3806,7 +3808,7 @@ Datum des Inkrafttreten: 1. Januar 2011[^art_408-1]
 
 Das Gerichtsstandsgesetz vom 24. März 2000[^i_aufhebung_bisherigen_rechts-1] wird aufgehoben.
 
-[^i_aufhebung_bisherigen_rechts-1]: [[AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374), [**2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320)Anhang Ziff. 3, [**2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782)Anhang Ziff. 14, [**2006** 5379](https://fedlex.data.admin.ch/eli/oc/2006/822)Anhang Ziff. II 2]
+[^i_aufhebung_bisherigen_rechts-1]: [[AS **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); [**2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320)Anhang Ziff. 3; [**2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782)Anhang Ziff. 14; [**2006** 5379](https://fedlex.data.admin.ch/eli/oc/2006/822)Anhang Ziff. II 2]
 
 #### II. Änderung bisherigen Rechts
 
