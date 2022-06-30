@@ -4,7 +4,7 @@ nr: "II A/3/2"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 short: "Regierungs- und Verwaltungsorganisationsgesetz; RVOG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.3.2"
-version_date: "2014-09-01"
+version_date: "2022-07-01"
 type: "Gesetz"
 adopted: "2004-05-02"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Regierungs- und Verwaltungsorganisationsgesetz; RVOG)
 
-Vom 02.05.2004 (Stand 01.09.2014)
+Vom 02.05.2004 (Stand 01.07.2022)
 
 (Erlassen von der Landsgemeinde am 2. Mai 2004)
 
@@ -37,7 +37,7 @@ Vom 02.05.2004 (Stand 01.09.2014)
 
 <sup>1</sup> Der Regierungsrat, die Departemente und die Staatskanzlei führen aufeinander abgestimmte Planungen ihrer Tätigkeiten. Diese dienen der Festlegung der strategischen und der operativen Vorgaben sowie der Steuerung und Kontrolle bei der Umsetzung.
 
-<sup>2</sup> Die Planungen nennen die Ziele und deren Prioritäten. Der Regierungsrat sorgt für die Abstimmung mit der Finanzplanung gemäss dem Finanzhaushaltgesetz.[^art_3-1]
+<sup>2</sup> Die Planungen nennen die Ziele und deren Prioritäten. Der Regierungsrat sorgt für die Abstimmung mit der Integrierten Aufgaben- und Finanzplanung gemäss dem Finanzhaushaltgesetz[^art_3-1].
 
 <sup>3</sup> Der Regierungsrat legt dem Landrat spätestens bis zur ordentlichen Beratung des Budgets sein Legislaturprogramm, welches auf den Planungen gemäss dieser Bestimmung beruht, zur Genehmigung vor; er erstattet zugleich Bericht über die Verwirklichung des für die vorangehende Legislatur erstellten Programmes.
 
