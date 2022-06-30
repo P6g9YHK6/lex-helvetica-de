@@ -4,7 +4,7 @@ nr: "VII E/1/1"
 title: "Energiegesetz"
 short: "EnG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-E.1.1"
-version_date: "2016-07-01"
+version_date: "2022-07-01"
 type: "Gesetz"
 adopted: "2000-05-07"
 in_force_since: "2001-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EnG)
 
-Vom 07.05.2000 (Stand 01.07.2016)
+Vom 07.05.2000 (Stand 01.07.2022)
 
 (Erlassen von der Landsgemeinde am 7. Mai 2000)
 
@@ -323,9 +323,11 @@ Vom 07.05.2000 (Stand 01.07.2016)
 
 <sup>1</sup> Der Energiefonds wird als Spezialfinanzierung gemäss der Gesetzgebung über den Finanzhaushalt[^art_36-1] geführt.
 
-<sup>2</sup> Der Energiefonds wird mit einer Entnahme aus den Steuerreserven von 9 Millionen Franken dotiert.
+<sup>2</sup> Der Energiefonds wird 2023 mit 12 Millionen Franken und in den Jahren 2024–2035 jährlich mit 1 Million Franken dotiert.
 
-<sup>3</sup> Der Landrat dotiert den Fonds jährlich mit einem Beitrag.
+<sup>2a</sup> Der Regierungsrat kann Ertragsüberschüsse in der Jahresrechnung für die Einlage in den Energiefonds verwenden. Wird durch solche Einlagen das Gesamttotal von 24 Millionen Franken früher erreicht, entfällt die jährliche Einlage.
+
+<sup>3</sup> …
 
 <sup>4</sup> Sämtliche in diesem Zusammenhang stehenden Einnahmen und Ausgaben werden über die Erfolgsrechnung abgewickelt. Der Energiefonds gleicht den Nettoaufwand aus.
 
@@ -563,3 +565,6 @@ SBE VII/5 161
 | 01.05.2016 | 01.07.2016 | Art. 6 Abs. 1a | eingefügt | SBE 2016 13 |
 | 01.05.2016 | 01.07.2016 | Art. 7 Abs. 4a | eingefügt | SBE 2016 13 |
 | 01.05.2016 | 01.07.2016 | Art. 62a | eingefügt | SBE 2016 13 |
+| 01.05.2022 | 01.07.2022 | Art. 36 Abs. 2 | geändert | SBE 2022 33 |
+| 01.05.2022 | 01.07.2022 | Art. 36 Abs. 2a | eingefügt | SBE 2022 33 |
+| 01.05.2022 | 01.07.2022 | Art. 36 Abs. 3 | aufgehoben | SBE 2022 33 |
