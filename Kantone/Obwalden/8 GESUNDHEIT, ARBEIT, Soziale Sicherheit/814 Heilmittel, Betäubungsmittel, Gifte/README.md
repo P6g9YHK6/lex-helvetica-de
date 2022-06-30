@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [814.211](814.211%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Arzneimittel%20und%20die%20Medizinprodukte.md) | Ausführungsbestimmungen über die Arzneimittel und die Medizinprodukte |  | 2016-02-01 | 2019-05-01 ([OW OGS 2019, 022 - ABl 2019, 425](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4265/pdf_file)) |
+| [814.211](814.211%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Heilmittel%20und%20die%20Bet%C3%A4ubungsmittel.md) | Ausführungsbestimmungen über die Heilmittel und die Betäubungsmittel |  | 2016-02-01 | 2022-07-01 ([OW OGS 2022, 012 - ABl 2022, 841](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4434/pdf_file)) |
 | [814.411](814.411%20Ausf%C3%BChrungsbestimmungen%20zur%20Chemikaliengesetzgebung.md) | Ausführungsbestimmungen zur Chemikaliengesetzgebung |  | 1973-11-19 | 2017-02-01 ([OW OGS 2017, 001 - ABl 2017, 2](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4114/pdf_file)) |
