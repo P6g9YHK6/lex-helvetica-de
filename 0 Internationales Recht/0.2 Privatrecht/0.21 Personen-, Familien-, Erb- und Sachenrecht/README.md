@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
+![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.211.112.112](0.211.112.112%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Ausstellung%20mehrsprachiger%20Ausz%C3%BCge%20aus%20Zivilstandsregistern%20%281976%29.md) | Übereinkommen vom 8. September 1976 über die Ausstellung mehrsprachiger Auszüge aus Zivilstandsregistern |  | 1990-04-18 | 2016-02-23 ([AS 2016 729](https://fedlex.data.admin.ch/eli/oc/2016/137)) |
+| [0.211.112.113](0.211.112.113%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Ausstellung%20mehrsprachiger%2C%20codierter%20Ausz%C3%BCge%E2%80%A6%20%28%C3%9Cbereinkommen%20Nr.%2034%20der%20CIEC%29.md) | Übereinkommen vom 14. März 2014 über die Ausstellung mehrsprachiger, codierter Auszüge und Bescheinigungen aus Zivilstandsregistern (Übereinkommen Nr. 34 der CIEC) |  | 2022-07-01 | 2022-07-01 ([AS 2022 354](https://fedlex.data.admin.ch/eli/oc/2022/354)) |
 | [0.211.112.12](0.211.112.12%20Abkommen%20%C3%BCber%20die%20kostenfreie%20Abgabe%20und%20Wegfall%20der%20Beglaubigung%20von%20Zivilstandsurkunden%20%281957%29.md) | Abkommen vom 26. September 1957 über die kostenfreie Abgabe und Wegfall der Beglaubigung von Zivilstandsurkunden (mit Anhang) |  | 1960-12-01 | 2013-04-04 ([AS 2013 1073](https://fedlex.data.admin.ch/eli/oc/2013/236)) |
 | [0.211.112.13](0.211.112.13%20%C3%9Cbereinkommen%20betreffend%20die%20Erweiterung%20der%20Zust%C3%A4ndigkeit%20der%20Beh%C3%B6rden%2C%20die%20zur%20Entgegennahme%E2%80%A6%20%281961%29.md) | Übereinkommen vom 14. September 1961 betreffend die Erweiterung der Zuständigkeit der Behörden, die zur Entgegennahme von Anerkennungen ausserehelicher Kinder befugt sind |  | 1964-05-29 | 1990-04-01 ([AS 1990 603](https://fedlex.data.admin.ch/eli/oc/1990/603_603_603)) |
 | [0.211.112.14](0.211.112.14%20%C3%9Cbereinkommen%20betreffend%20die%20Entscheidungen%20%C3%BCber%20die%20Berichtigung%20von%20Eintr%C3%A4gen%E2%80%A6%20%28Zivilstandsregistern%29.md) | Übereinkommen vom 10. September 1964 betreffend die Entscheidungen über die Berichtigung von Einträgen in Personenstandsbüchern (Zivilstandsregistern) (mit Anhängen) |  | 1966-04-06 | 2013-04-05 ([AS 2013 1075](https://fedlex.data.admin.ch/eli/oc/2013/237)) |
