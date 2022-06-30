@@ -4,7 +4,7 @@ nr: "II A/6/1"
 title: "Gesetz über das Personalwesen"
 short: "Personalgesetz, PG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.6.1"
-version_date: "2018-07-01"
+version_date: "2022-07-01"
 type: "Gesetz"
 adopted: "2002-05-05"
 in_force_since: "2002-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalgesetz, PG)
 
-Vom 05.05.2002 (Stand 01.07.2018)
+Vom 05.05.2002 (Stand 01.07.2022)
 
 (Erlassen von der Landsgemeinde am 5. Mai 2002)
 
@@ -129,7 +129,7 @@ Vom 05.05.2002 (Stand 01.07.2018)
 
 <sup>1</sup> Die Anstellung erfolgt unter dem Vorbehalt einer abweichenden Regelung unbefristet.
 
-<sup>2</sup> Die Staatsanwälte oder Staatsanwältinnen, die Jugendanwälte oder Jugendanwältinnen, die Gerichtsschreiber oder Gerichtsschreiberinnen sowie der Leiter oder die Leiterin der Finanzkontrolle werden auf die Amtsdauer angestellt.
+<sup>2</sup> Die Staatsanwälte oder Staatsanwältinnen, die Jugendanwälte oder Jugendanwältinnen sowie der Leiter oder die Leiterin der Finanzkontrolle werden auf die Amtsdauer angestellt.
 
 ## 3. Rechte des Personals
 
@@ -168,17 +168,31 @@ Vom 05.05.2002 (Stand 01.07.2018)
 
 <sup>1</sup> Bei Mutterschaft hat die Angestellte Anspruch auf 16 Wochen bezahlten Urlaub.
 
-<sup>2</sup> Der Lohnfortzahlungsanspruch richtet sich nach dem Beschäftigungsumfang bei Antritt des Mutterschaftsurlaubs.
+<sup>2</sup> Die Lohnfortzahlung richtet sich nach dem Erwerbseinkommen bei Beginn des Anspruchs.
 
 <sup>3</sup> Die Mutterschaftsentschädigung gemäss dem eidgenössischen Erwerbsersatzgesetz[^art_19-1] geht an den Kanton, soweit er die volle Gehaltszahlung erbringt.
 
 [^art_19-1]: SR 834.1
 
-### Art. 19a Vaterschaftsurlaub <a id="art-19a"></a>
+### Art. 19a Lohnfortzahlung bei Vaterschaft <a id="art-19a"></a>
 
-<sup>1</sup> Bei Geburt eigener Kinder hat der Angestellte Anspruch auf fünf Tage bezahlten Urlaub.
+<sup>1</sup> Bei Geburt eigener Kinder hat der Angestellte Anspruch auf zwei Wochen bezahlten Urlaub.
 
-<sup>2</sup> Der Regierungsrat regelt dessen Bezug. Er kann weitere Formen des Vaterschaftsurlaubs vorsehen wie insbesondere einen Anspruch auf Bezug eines unbezahlten Urlaubs oder den Bezug des 13. Monatslohns in Form von bezahltem Urlaub.
+<sup>2</sup> …
+
+<sup>3</sup> Die Lohnfortzahlung richtet sich nach dem Erwerbseinkommen bei Beginn des Anspruchs.
+
+<sup>4</sup> Die Erwerbsausfallentschädigung gemäss dem eidgenössischen Erwerbsersatzgesetz geht an den Kanton, soweit er die volle Gehaltszahlung erbringt.
+
+### Art. 19b Lohnfortzahlung bei Betreuung kranker und verunfallter Kinder <a id="art-19b"></a>
+
+<sup>1</sup> Für die Betreuung eines minderjährigen Kindes, das gemäss dem eidgenössischen Erwerbsersatzgesetz wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigt ist, hat die angestellte Person einen Anspruch auf höchstens 14 Wochen Betreuungsurlaub.
+
+<sup>2</sup> Sind beide Eltern erwerbstätig, so hat die angestellte Person Anspruch auf einen Betreuungsurlaub von höchstens sieben Wochen. Sie kann eine abweichende Aufteilung des Urlaubs beantragen.
+
+<sup>3</sup> Die Lohnfortzahlung richtet sich nach dem Erwerbseinkommen bei Beginn des Anspruchs.
+
+<sup>4</sup> Die Erwerbsausfallentschädigung gemäss dem eidgenössischen Erwerbsersatzgesetz geht an den Kanton, soweit er die volle Gehaltszahlung erbringt.
 
 ### Art. 20 Lohnfortzahlung bei Militär-, Zivilschutz- und zivilem Ersatzdienst <a id="art-20"></a>
 
@@ -248,7 +262,7 @@ Vom 05.05.2002 (Stand 01.07.2018)
 - g. die ordentlichen Staats- und Jugendanwältinnen und -anwälte;
 - h. die ordentlichen Gerichtsschreiberinnen und -schreiber;
 - i. die ständigen Mitglieder der Kindes- und Erwachsenenschutzbehörde;
-- j. der Präsident bzw. die Präsidentin sowie der Vizepräsident bzw. die Vizepräsidentin der Kantonalen Schlichtungsbehörde.
+- j. der Präsident bzw. die Präsidentin sowie der Vizepräsident bzw. die Vizepräsidentin der Schlichtungsbehörde.
 
 ### Art. 29 Arbeitszeit <a id="art-29"></a>
 
@@ -500,6 +514,14 @@ Vom 05.05.2002 (Stand 01.07.2018)
 
 <sup>2</sup> Im Übrigen gelten die Änderungen für alle bestehenden Anstellungsverhältnisse ab Inkrafttreten.
 
+### Art. 58b Übergangsbestimmung zu den Änderungen vom 1. Mai 2022 <a id="art-58b"></a>
+
+<sup>1</sup> Angestellten, die seit dem 1. Januar 2021 einen Vaterschaftsurlaub von zwei Wochen bezogen haben, wird die volle Lohnfortzahlung gemäss Artikel 19a ausgerichtet.
+
+<sup>2</sup> Angestellten, die seit dem 1. Juli 2021 einen Betreuungsurlaub bezogen haben, wird die volle Lohnfortzahlung gemäss Artikel 19b ausgerichtet.
+
+<sup>3</sup> Die volle Lohnfortzahlung setzt voraus, dass sich die angestellte Person im Zeitpunkt des Inkrafttretens der Änderungen vom 1. Mai 2022 in einem ungekündigten Arbeitsverhältnis zum Kanton befindet.
+
 ### Art. 59 Vollzug <a id="art-59"></a>
 
 <sup>1</sup> Der Regierungsrat bzw. die Verwaltungskommission der Gerichte ist mit dem Vollzug beauftragt.
@@ -641,3 +663,13 @@ SBE VIII/4 238
 | 01.05.2016 | 01.08.2017 | Art. 57 | aufgehoben | SBE 2017 11 |
 | 01.05.2016 | 01.08.2017 | Art. 58a | eingefügt | SBE 2017 11 |
 | 07.05.2017 | 01.07.2018 | Art. 28 Abs. 1, j. | eingefügt | SBE 2017 16 |
+| 05.09.2021 | 01.07.2022 | Art. 14 Abs. 2 | geändert | SBE 2022 10 |
+| 05.09.2021 | 01.07.2022 | Art. 28 Abs. 1, j. | geändert | SBE 2022 10 |
+| 01.05.2022 | 01.07.2022 | Art. 19 Abs. 2 | geändert | SBE 2022 27 |
+| 01.05.2022 | 01.07.2022 | Art. 19a | Sachüberschrift geänd. | SBE 2022 27 |
+| 01.05.2022 | 01.07.2022 | Art. 19a Abs. 1 | geändert | SBE 2022 27 |
+| 01.05.2022 | 01.07.2022 | Art. 19a Abs. 2 | aufgehoben | SBE 2022 27 |
+| 01.05.2022 | 01.07.2022 | Art. 19a Abs. 3 | eingefügt | SBE 2022 27 |
+| 01.05.2022 | 01.07.2022 | Art. 19a Abs. 4 | eingefügt | SBE 2022 27 |
+| 01.05.2022 | 01.07.2022 | Art. 19b | eingefügt | SBE 2022 27 |
+| 01.05.2022 | 01.07.2022 | Art. 58b | eingefügt | SBE 2022 27 |
