@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII B/6/1"
 title: "Verordnung über die Öl-, Chemie- und Strahlenwehr"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-B.6.1"
-version_date: "2019-04-01"
+version_date: "2022-07-01"
 type: "Verordnung"
 adopted: "2001-10-09"
 in_force_since: "2002-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Öl-, Chemie- und Strahlenwehr
 
-Vom 09.10.2001 (Stand 01.04.2019)
+Vom 09.10.2001 (Stand 01.07.2022)
 
 Der Regierungsrat,
 
@@ -38,7 +38,7 @@ beschliesst:
 
 <sup>1</sup> Die Organisation der kantonalen Öl-, Chemie- und Strahlenwehr obliegt dem Departement für Bau und Umwelt (Departement).
 
-<sup>2</sup> Das Departement unterbreitet dem Regierungsrat Vereinbarungen mit anderen Kantonen über die Zusammenarbeit in diesen Bereichen.
+<sup>2</sup> Das Departement unterbreitet dem Regierungsrat Vereinbarungen über die Zusammenarbeit im institutionellen Rahmen im Bereich der Öl-, Chemie- und Strahlenwehr.
 
 <sup>3</sup> Ausführende Stelle ist die Abteilung Umweltschutz und Energie (Abteilung).
 
@@ -56,15 +56,15 @@ beschliesst:
 
 ### Art. 5 Organisation der kantonalen Öl-, Chemie- und Strahlenwehr <a id="art-5"></a>
 
-<sup>1</sup> Das Departement kann mit Dritten Vereinbarungen über eine Zusammenarbeit im Bereich der Strahlenwehr abschliessen.
+<sup>1</sup> Das Departement kann mit Dritten Vereinbarungen über eine Zusammenarbeit im operativen Bereich abschliessen.
 
-<sup>2</sup> Die Aufgaben der kantonalen Öl- und Chemiewehr werden von der Freiwilligen Feuerwehr der Gemeinde Glarus wahrgenommen. In administrativer und personeller Hinsicht bleiben für sie die Vorschriften des Brandschutzgesetzes[^art_5-1] anwendbar.
+<sup>2</sup> Die Aufgaben der kantonalen Öl- und Chemiewehr werden von der Feuerwehr der Gemeinde Glarus wahrgenommen. In administrativer und personeller Hinsicht bleiben für sie die Vorschriften des Brandschutzgesetzes[^art_5-1] anwendbar.
 
 [^art_5-1]: GS [V C/1/1](https://gesetze.gl.ch/data/V-C.1.1/de)
 
 ### Art. 6 Chemiefachberater <a id="art-6"></a>
 
-<sup>1</sup> Die Abteilung beauftragt Chemiefachberater mit der Unterstützung des Einsatzleiters der Schadenwehr. Für sie gilt ein Reglement des Regierungsrates über die Ausbildung und den Einsatz der Chemiefachberater.
+<sup>1</sup> Die Abteilung beauftragt Chemiefachberater mit der Unterstützung des Einsatzleiters der Schadenwehr. Das Departement regelt die Ausbildung, die Übungen und den Einsatz der Chemiefachberater in einem Reglement.
 
 ### Art. 7 Aufträge an Dritte <a id="art-7"></a>
 
@@ -92,11 +92,11 @@ beschliesst:
 
 ### Art. 11 Ausrüstung <a id="art-11"></a>
 
-<sup>1</sup> Die Öl- und Chemiewehr wird vom Kanton ausgerüstet. Lagerung und Wartung des Materials erfolgen nach Absprache mit der Abteilung durch die Freiwillige Feuerwehr Glarus auf Kosten des Kantons.
+<sup>1</sup> Die Öl- und Chemiewehr wird vom Kanton ausgerüstet. Lagerung und Wartung des Materials erfolgen nach Absprache mit der Abteilung durch die Feuerwehr Glarus auf Kosten des Kantons.
 
 ### Art. 12 Übungen <a id="art-12"></a>
 
-<sup>1</sup> Innerhalb des jährlichen Übungsprogrammes der Freiwilligen Feuerwehr Glarus ist die Aus- und Weiterbildung der in der Öl- und Chemiewehr Eingeteilten durchzuführen.
+<sup>1</sup> Innerhalb des jährlichen Übungsprogramms der Feuerwehr Glarus ist die Aus- und Weiterbildung der in der Öl- und Chemiewehr Eingeteilten durchzuführen.
 
 <sup>2</sup> Die Übungen und Rottenfahrten sind gemäss einem vom Departement erlassenen Tarif zu entschädigen. Die Kosten werden vom Kanton getragen.
 
@@ -159,7 +159,8 @@ beschliesst:
 
 - 1. Chemiewehr Glarus
 - 2. Kantonsarzt/Abteilung Umweltschutz und Energie
-- 3. Chemiefachberater
+- 3. …
+- 4. Bioberater im Rahmen der Zusammenarbeit der Ostschweizer Kantone
 
 SBE VIII/3 138
 
@@ -181,3 +182,14 @@ SBE VIII/3 138
 | 21.03.2006 | 07.05.2006 | Art. 14 Abs. 2 | geändert | SBE IX/7 390 |
 | 21.03.2006 | 21.03.2006 | Art. A1-1 | totalrevidiert | SBE IX/7 390 |
 | 18.12.2018 | 01.04.2019 | Art. 4 Abs. 4 | aufgehoben | SBE 2018 52 |
+| 28.06.2022 | 01.07.2022 | Art. 3 Abs. 2 | geändert | SBE 2022 35 |
+| 28.06.2022 | 01.07.2022 | Art. 5 Abs. 1 | geändert | SBE 2022 35 |
+| 28.06.2022 | 01.07.2022 | Art. 5 Abs. 2 | geändert | SBE 2022 35 |
+| 28.06.2022 | 01.07.2022 | Art. 6 Abs. 1 | geändert | SBE 2022 35 |
+| 28.06.2022 | 01.07.2022 | Art. 11 Abs. 1 | geändert | SBE 2022 35 |
+| 28.06.2022 | 01.07.2022 | Art. 12 Abs. 1 | geändert | SBE 2022 35 |
+| 28.06.2022 | 01.07.2022 | Art. A1-1 Abs. 2 | geändert | SBE 2022 35 |
+| 28.06.2022 | 01.07.2022 | Art. A1-1 Abs. 3 | geändert | SBE 2022 35 |
+| 28.06.2022 | 01.07.2022 | Art. A1-1 Abs. 4 | geändert | SBE 2022 35 |
+| 28.06.2022 | 01.07.2022 | Art. A1-1 Abs. 4, 3. | aufgehoben | SBE 2022 35 |
+| 28.06.2022 | 01.07.2022 | Art. A1-1 Abs. 4, 4. | eingefügt | SBE 2022 35 |
