@@ -4,7 +4,7 @@ nr: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 short: "EG ZGB"
 link: "https://www.lexfind.ch/fe/de/tol/22160"
-version_date: "2022-01-01"
+version_date: "2022-07-01"
 type: "Gesetz"
 in_force_since: "2005-06-01"
 source_format: "pdf"
@@ -82,11 +82,11 @@ Der Präsident des Gemeindevorstands[^n78] oder die durch Gemeindebeschluss beze
 
 <sup>1</sup> Der Gemeindevorstand[^n78] ist die zuständige Behörde:
 
-1.[^n53] 2.[^n69] für die Aufsicht über Stiftungen, die nach ihrer Bestimmung der Gemeinde angehören (Art. 84 ZGB[^n21]; §§ 13 und 14 des Gesetzes über die BVG- und Stiftungsaufsicht (BVSG) vom 11. Juli 2011[^n15] gelten sinngemäss,
+1.[^n53] 2.[^n83] für die Aufsicht über Stiftungen, die nach ihrer Bestimmung der Gemeinde angehören (Art. 84 ZGB[^n21], wenn der Gemeindevorstand gemäss § 2 a des Gesetzes über die BVG- und Stiftungsaufsicht vom 11. Juli 2011 (BVSG[^n15] beschliesst, die Aufsicht selber wahrzunehmen, und ist in diesem Fall Kantonsbehörde gemäss Art. 88 ZGB; §§ 13 und 14 BVSG gelten in diesem Fall sinngemäss. 3.[^n53]
 
-3.[^n53]
+4.[^n53]
 
-4.[^n53] 5. für die Anfechtung des Kindesverhältnisses (Art. 259 Abs. 2 Ziff. 3, Art. 260 a Abs. 1 und Art. 269 a Abs. 1 ZGB[^n21],
+5\. für die Anfechtung des Kindesverhältnisses (Art. 259 Abs. 2 Ziff. 3, Art. 260 a Abs. 1 und Art. 269 a Abs. 1 ZGB[^n21],
 
 6\. für Begehren von Amtes wegen um Verschollenerklärung (Art. 550 ZGB[^n21],
 
@@ -104,9 +104,9 @@ Im Fall von § 34 Ziff. 5 ist sowohl der Gemeindevorstand[^n78] des Wohnsitzes 
 
 ### III. Bezirksrat
 
-#### § 37.[^n52] <a id="art-37"></a>
+#### § 37. <a id="art-37"></a>
 
-<sup>1</sup> Stiftungen, die nach ihrer Bestimmung dem Bezirk oder mehreren Gemeinden desselben angehören, stehen unter Aufsicht des Bezirksrates (Art. 84 ZGB[^n21].
+<sup>1</sup> Stiftungen, die nach ihrer Bestimmung dem Bezirk oder mehreren Gemeinden desselben angehören, stehen unter Aufsicht des Bezirksrates (Art. 84 ZGB). Dieser ist Kantonsbehörde gemäss Art. 88 ZGB.[^n83]
 
 <sup>2</sup> §§ 13 und 14 des Gesetzes über die BVG- und Stiftungsaufsicht (BVSG) vom 11. Juli 2011[^n15] gelten sinngemäss.[^n68]
 
@@ -124,7 +124,7 @@ Der Bezirksrat ist zuständig für das Begehren um Vollziehung einer vom Schenkg
 
 #### § 42.[^n39] <a id="art-42"></a>
 
-<sup>1</sup> Das Handelsregisteramt führt das Handelsregister und das Verzeichnis der Beibehaltungs- und Unterstellungserklärungen (Art. 9 e und 10 b Schlusstitel ZGB[^n21].
+<sup>1</sup> Das Handelsregisteramt führt das Handelsregister und das Verzeichnis der Beibehaltungs- und Unterstellungserklärungen (Art. 9 e und 10b Schlusstitel ZGB[^n21].
 
 <sup>2</sup> Es verwahrt das geschlossene Güterrechtsregister.
 
@@ -166,7 +166,9 @@ Die Oberstaatsanwaltschaft ist die zuständige Behörde: 1.[^n52] für Klagen au
 
 8\.
 
-<sup>2</sup> Die vom Regierungsrat bezeichnete Direktion ist zuständig: 9.[^n73] für die Aufsicht über die Kindes- und Erwachsenenschutzbehörde (KESB) gemäss Art. 441 ZGB[^n21], 10.[^n53]
+<sup>2</sup> Die vom Regierungsrat bezeichnete Direktion ist zuständig: 9.[^n73] für die Aufsicht über die Kindes- und Erwachsenenschutzbehörde (KESB) gemäss Art. 441 ZGB[^n21],
+
+10.[^n53]
 
 11.[^n38]
 
@@ -1282,3 +1284,5 @@ Sind in der Schirmlade einer Vormundschaftsbehörde Wertpapiere hinterlegt, die 
 [^n81]: Eingefügt durch Mehrwertausgleichsgesetz vom 28. Oktober 2019 (OS 75, 626; ABl 2018-02-16). In Kraft seit 1. Januar 2021.
 
 [^n82]: Eingefügt durch G vom 4. Oktober 2021 (OS 76, 663; ABl 2021-01-29). In Kraft seit 1. Januar 2022.
+
+[^n83]: Fassung gemäss G vom 7. Februar 2022 (OS 77, 311; ABl 2020-09-04). In Kraft seit 1. Juli 2022.
