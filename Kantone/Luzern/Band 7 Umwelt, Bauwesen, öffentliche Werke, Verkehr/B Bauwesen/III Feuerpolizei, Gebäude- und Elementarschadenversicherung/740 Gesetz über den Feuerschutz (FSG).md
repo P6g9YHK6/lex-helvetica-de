@@ -4,7 +4,7 @@ nr: "740"
 title: "Gesetz über den Feuerschutz"
 short: "FSG"
 link: "https://srl.lu.ch/app/de/texts_of_law/740"
-version_date: "2019-07-01"
+version_date: "2022-07-01"
 type: "Gesetz"
 adopted: "1957-11-05"
 in_force_since: "2006-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FSG)
 
-vom 05.11.1957 (Stand 01.07.2019)
+vom 05.11.1957 (Stand 01.07.2022)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -465,9 +465,13 @@ beschliesst:
 
 #### § 95 Organisation <a id="art-95"></a>
 
-<sup>1</sup> Die Gemeinde hat dafür zu sorgen, dass die Gebäude nach Möglichkeit entweder durch eine leistungsfähige Hydrantenanlage oder durch Motorspritzen mit den erforderlichen Wasserbezugsorten geschützt werden.
+<sup>1</sup> Die Gemeinde hat dafür zu sorgen, dass die Gebäude nach Möglichkeit mit leistungsfähigen Hydrantenanlagen oder anderen geeigneten Wasserbezugsorten geschützt werden.
+
+<sup>1a</sup> Sie kann diese Aufgabe selber erfüllen oder einem Wasserversorgungsträger übertragen. Für die Aufgabenübertragung gilt § 40 des Wassernutzungs- und Wasserversorgungsgesetzes[^art_95-1] sinngemäss.
 
 <sup>2</sup> Eigentümer von besonders feuergefährlichen Betrieben und von grösseren Bauten wie Fabriken, Hotels, Anstalten können durch die Gemeinde oder die Gebäudeversicherung verpflichtet werden, auf eigene Kosten für die zur ersten Bekämpfung eines Brandes nötigen Rettungs- und Löscheinrichtungen zu sorgen.
+
+[^art_95-1]: SRL Nr. [770](https://srl.lu.ch/data/770/de)
 
 #### § 96 Hydrantenanlagen <a id="art-96"></a>
 
@@ -476,17 +480,31 @@ beschliesst:
 - a. dass sich die Hydranten und deren Zubehör in gutem, leistungsfähigem Zustand befinden;
 - b. dass die Löschreserve der Reservoire jederzeit zur Verfügung steht.
 
-#### § 97 Perimeter <a id="art-97"></a>
+#### § 97 … <a id="art-97"></a>
 
-<sup>1</sup> An die Kosten der Neuerstellung und Erweiterung von Hydrantenanlagen können von den Eigentümern der im Hydrantenbereich (100 m) liegenden Gebäude Beiträge verlangt werden.
+#### § 98 Andere Wasserbezugsorte <a id="art-98"></a>
 
-#### § 98 Wasserbezugsorte <a id="art-98"></a>
+<sup>1</sup> Wo die Erstellung von Hydrantenanlagen nicht zweckmässig ist, sind nach Möglichkeit geeignete andere Wasserbezugsorte anzulegen und zweckmässig zu unterhalten.
 
-<sup>1</sup> Eigentümer von Wasserbezugsorten wie Weiher, Brunnen, Wasserbehälter sind verpflichtet, diese im Übungs- und Brandfalle unentgeltlich zur Verfügung zu stellen. Im Brandfalle dürfen auch Jauchebehälter ohne Entschädigung benutzt werden.
+<sup>2</sup> Wasserbezugsorte zu Löschzwecken sind neben Hydrantenanlagen insbesondere Löschweiher, Löschwasserbehälter, fixe Stauvorrichtungen an Fliessgewässern und bauliche Massnahmen an natürlichen stehenden Gewässern.
 
-<sup>2</sup> In abgelegenen Gebieten und wo die Erstellung von Hydrantenanlagen nicht möglich ist, sind besondere Feuerweiher oder Stauvorrichtungen anzulegen und zweckentsprechend zu unterhalten.
+<sup>3</sup> Eigentümer von Wasserbezugsorten sind verpflichtet, diese im Übungs- und Brandfall unentgeltlich zur Verfügung zu stellen. Im Brandfall dürfen zusätzlich auch Wasserbehälter wie Retentionsbecken und Schwimmbecken ohne Entschädigung benutzt werden.
 
-<sup>3</sup> Die Feuerwehr hat das Zugangsrecht zu den Übungs- und Brandplätzen sowie zu den Wasserbezugsorten.
+<sup>4</sup> Der Feuerwehr ist jederzeit der freie Zugang zu den Übungs- und Brandplätzen sowie zu den Wasserbezugsorten zu gewähren.
+
+#### § 98a Beiträge von Gebäudeeigentümern <a id="art-98a"></a>
+
+<sup>1</sup> An die Kosten der Neuerstellung und Erweiterung sowie an den betrieblichen Unterhalt von Hydrantenanlagen und anderen Wasserbezugsorten können von den Eigentümern der im Schutzbereich (Radius von 400 m) liegenden Gebäude Beiträge verlangt werden. Der Schutzbereich kann sich auch über mehrere Gemeinden hinweg erstrecken.
+
+<sup>2</sup> Der von den Eigentümern zu tragende Kostenanteil wird nach Massgabe der einzelnen Gebäudeversicherungswerte aufgeteilt, wobei nur die Gebäude berücksichtigt werden, die durch den entsprechenden Wasserbezugsort zweckmässig mit Löschwasser versorgt werden können.
+
+<sup>3</sup> Der Beitrag des einzelnen Eigentümers beträgt höchstens ein Prozent des Gebäudeversicherungswertes.
+
+#### § 98b Rechtsmittel <a id="art-98b"></a>
+
+<sup>1</sup> Gegen die Verfügung von Beiträgen nach § 98a dieses Gesetzes kann der Beitragspflichtige innert 30 Tagen seit Zustellung beim Gemeinderat Einsprache erheben.
+
+<sup>2</sup> Gegen den Einspracheentscheid des Gemeinderates ist innert 30 Tagen seit Zustellung des Entscheids die Verwaltungsgerichtsbeschwerde an das Kantonsgericht zulässig. Dem Kantonsgericht steht auch die Ermessenskontrolle zu.
 
 #### § 99 Feuerwehrlokale <a id="art-99"></a>
 
@@ -903,3 +921,13 @@ G XV 328
 | 10.09.2018 | 01.01.2019 | § 105a | eingefügt | G 2018-062 |
 | 10.09.2018 | 01.01.2019 | § 106 Abs. 1 | geändert | G 2018-062 |
 | 10.09.2018 | 01.07.2019 | § 124 Abs. 1 | geändert | G 2018-061 |
+| 25.10.2021 | 01.07.2022 | § 95 Abs. 1 | geändert | G 2022-005 |
+| 25.10.2021 | 01.07.2022 | § 95 Abs. 1a | eingefügt | G 2022-005 |
+| 25.10.2021 | 01.07.2022 | § 97 | aufgehoben | G 2022-005 |
+| 25.10.2021 | 01.07.2022 | § 98 | Titel geändert | G 2022-005 |
+| 25.10.2021 | 01.07.2022 | § 98 Abs. 1 | geändert | G 2022-005 |
+| 25.10.2021 | 01.07.2022 | § 98 Abs. 2 | geändert | G 2022-005 |
+| 25.10.2021 | 01.07.2022 | § 98 Abs. 3 | geändert | G 2022-005 |
+| 25.10.2021 | 01.07.2022 | § 98 Abs. 4 | eingefügt | G 2022-005 |
+| 25.10.2021 | 01.07.2022 | § 98a | eingefügt | G 2022-005 |
+| 25.10.2021 | 01.07.2022 | § 98b | eingefügt | G 2022-005 |
