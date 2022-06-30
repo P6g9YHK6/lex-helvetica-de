@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
@@ -10,9 +10,3 @@
 |---|---|---|---|---|
 | [645](645%20Gesetz%20%C3%BCber%20die%20Hand%C3%A4nderungssteuer%20%28HStG%29.md) | Gesetz über die Handänderungssteuer | HStG | 2005-01-01 | 2020-01-01 ([LU 2019-017](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2359/pdf_file)) |
 | [647](647%20Gesetz%20%C3%BCber%20die%20Grundst%C3%BCckgewinnsteuer%20%28GGStG%29.md) | Gesetz über die Grundstückgewinnsteuer | GGStG | 2005-01-01 | 2020-01-01 ([LU 2019-017](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2359/pdf_file)) |
-| [822](822%20Reglement%20%C3%BCber%20die%20Organisation%20der%20Luzerner%20Psychiatrie.md) | Reglement über die Organisation der Luzerner Psychiatrie |  | 2008-01-01 | 2020-06-01 |
-| [820a](820a%20Personalreglement%20f%C3%BCr%20das%20Luzerner%20Kantonsspital%20%28Personalreglement%20LUKS%29.md) | Personalreglement für das Luzerner Kantonsspital | Personalreglement LUKS | 2005-01-01 | 2017-07-01 |
-| [822a](822a%20Personalreglement%20f%C3%BCr%20die%20Luzerner%20Psychiatrie.md) | Personalreglement für die Luzerner Psychiatrie |  | 2008-01-01 | 2017-07-01 |
-| [822b](822b%20Patientenreglement%20f%C3%BCr%20die%20Luzerner%20Psychiatrie.md) | Patientenreglement für die Luzerner Psychiatrie |  | 2008-02-01 | 2021-01-01 |
-| [822c](822c%20Finanzreglement%20der%20Luzerner%20Psychiatrie.md) | Finanzreglement der Luzerner Psychiatrie |  | 2008-02-01 | 2020-06-01 |
-| [822d](822d%20Tarifreglement%20f%C3%BCr%20die%20Luzerner%20Psychiatrie.md) | Tarifreglement für die Luzerner Psychiatrie |  | 2008-02-01 | 2020-08-01 |
