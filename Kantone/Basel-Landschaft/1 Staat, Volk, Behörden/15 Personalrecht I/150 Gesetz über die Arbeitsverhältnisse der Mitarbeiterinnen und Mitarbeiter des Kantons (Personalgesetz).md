@@ -4,7 +4,7 @@ nr: "150"
 title: "Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons"
 short: "Personalgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/150"
-version_date: "2022-04-01"
+version_date: "2022-07-01"
 type: "Gesetz"
 adopted: "1997-09-25"
 in_force_since: "2005-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Personalgesetz)
 
-Vom 25.09.1997 (Stand 01.04.2022)
+Vom 25.09.1997 (Stand 01.07.2022)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -108,7 +108,11 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Die Direktionen, die Gerichte und die Besonderen Behörden vollziehen die Personalpolitik.
 
+<sup>1<sup>bis</sup></sup> Die HR-Beratungen der Direktionen und der Besonderen Behörden sind dem Personalamt zugeordnet. Die HR-Beratung der Gerichte ist der Gerichtsverwaltung zugeordnet.
+
 <sup>2</sup> Das Personalamt erarbeitet die Grundlagen für die Personalpolitik und sorgt mit entsprechenden Weisungen für die einheitliche Anwendung der personalrechtlichen Bestimmungen.
+
+<sup>3</sup> Die fachliche und organisatorische Führung der Mitarbeitenden der HR-Beratungen der Direktionen und der Besonderen Behörden, des Dienstleistungszentrums Personal sowie des Kompetenzzentrums Personal liegt in der Verantwortung der Leitung des Personalamts.
 
 #### § 9 Führung der Mitarbeitenden <a id="art-9"></a>
 
@@ -766,4 +770,4 @@ GS 32.1008
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/12366)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/13299)
