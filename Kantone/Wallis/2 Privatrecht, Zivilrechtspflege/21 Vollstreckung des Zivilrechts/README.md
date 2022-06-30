@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -18,7 +18,6 @@
 | [211.412](211.412%20Gesetz%20betreffend%20die%20Anwendung%20des%20b%C3%A4uerlichen%20Bodenrechts%20%28GABGBB%29.md) | Gesetz betreffend die Anwendung des bäuerlichen Bodenrechts | GABGBB | 1996-01-01 | 1996-01-01 |
 | [211.6](211.6%20Gesetz%20%C3%BCber%20die%20amtliche%20Vermessung.md) | Gesetz über die amtliche Vermessung |  | 1996-05-01 | 2016-07-01 |
 | [211.600](211.600%20Verordnung%20%C3%BCber%20die%20amtliche%20Vermessung%20%28kVaV%29.md) | Verordnung über die amtliche Vermessung | kVaV | 2006-07-01 | 2018-04-01 ([VS 2018-018](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/408/pdf_file)) |
-| [211.605](211.605%20Verordnung%20%C3%BCber%20Geoinformation.md) | Verordnung über Geoinformation |  | 2006-07-01 | 2006-07-01 |
 | [211.610](211.610%20Verordnung%20betreffend%20die%20Grundbucheinf%C3%BChrung%20im%20Kanton%20Wallis.md) | Verordnung betreffend die Grundbucheinführung im Kanton Wallis |  | 1966-11-01 | 2012-02-03 |
 | [211.611](211.611%20Kantonale%20Grundbuchverordnung%20%28kGBV%29.md) | Kantonale Grundbuchverordnung | kGBV | 2006-01-01 | 2021-03-01 ([VS 2020-130](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1040/pdf_file)) |
 | [211.612](211.612%20Verordnung%20%C3%BCber%20die%20F%C3%BChrung%20des%20informatisierten%20Grundbuchs.md) | Verordnung über die Führung des informatisierten Grundbuchs |  | 2013-02-01 | 2021-03-01 ([VS 2020-134](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1046/pdf_file)) |
