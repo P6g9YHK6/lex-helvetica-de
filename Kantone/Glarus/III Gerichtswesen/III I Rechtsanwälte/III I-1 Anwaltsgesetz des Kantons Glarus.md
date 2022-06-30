@@ -3,7 +3,7 @@ canton: "GL"
 nr: "III I/1"
 title: "Anwaltsgesetz des Kantons Glarus"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-I.1"
-version_date: "2011-01-01"
+version_date: "2022-07-01"
 type: "Gesetz"
 adopted: "2002-05-05"
 in_force_since: "2002-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Anwaltsgesetz des Kantons Glarus
 
-Vom 05.05.2002 (Stand 01.01.2011)
+Vom 05.05.2002 (Stand 01.07.2022)
 
 Die Landsgemeinde,
 
@@ -73,7 +73,7 @@ beschliesst:
 - g. führt die Eignungsprüfung oder das Gespräch zur Prüfung der beruflichen Fähigkeiten durch (Art. 30 BGFA);
 - h. entbindet Anwältinnen und Anwälte vom Berufsgeheimnis;
 - i. entscheidet darüber, ob eine Bewerberin oder ein Bewerber zur Anwaltsprüfung zugelassen wird;
-- k. legt den Tarif für die Entschädigungen im Rahmen der amtlichen Pflichtverteidigungen und unentgeltlichen Rechtspflege (Art. 12 BGFA) fest, welcher der Genehmigung durch den Landrat unterliegt.
+- k. …
 
 ### Art. 8 Kompetenzdelegation <a id="art-8"></a>
 
@@ -239,3 +239,4 @@ SBE VIII/4 227
 | 01.05.2005 | 01.05.2005 | Art. 6 Abs. 4 | eingefügt | SBE IX/4 216 |
 | 02.05.2010 | 01.01.2011 | Art. 3 Abs. 1 | geändert | SBE XI/6 404 |
 | 02.05.2010 | 01.01.2011 | Art. 18 | aufgehoben | SBE XI/6 421 |
+| 05.09.2021 | 01.07.2022 | Art. 7 Abs. 1, k. | aufgehoben | SBE 2022 10 |
