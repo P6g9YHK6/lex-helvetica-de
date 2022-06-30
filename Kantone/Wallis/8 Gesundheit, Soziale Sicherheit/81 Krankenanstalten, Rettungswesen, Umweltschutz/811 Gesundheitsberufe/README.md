@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -15,4 +15,5 @@
 | [811.200](811.200%20Verordnung%20%C3%BCber%20die%20vom%20Staat%20delegierten%20T%C3%A4tigkeiten%20im%20Gesundheitswesen.md) | Verordnung über die vom Staat delegierten Tätigkeiten im Gesundheitswesen |  | 2009-07-01 | 2022-03-01 ([VS 2022-004](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1714/pdf_file)) |
 | [811.3](811.3%20Gesetz%20%C3%BCber%20die%20Bereitstellung%20von%20Praktikums-%20und%20Ausbildungspl%C3%A4tzen%20f%C3%BCr%20nichtuniversit%C3%A4re%E2%80%A6.md) | Gesetz über die Bereitstellung von Praktikums- und Ausbildungsplätzen für nichtuniversitäre Gesundheitsberufe |  | 2021-04-01 | 2021-04-01 ([VS 2021-036](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1118/pdf_file)) |
 | [811.300](811.300%20Verordnung%20%C3%BCber%20die%20Bereitstellung%20von%20Praktikums-%20und%20Ausbildungspl%C3%A4tzen%20f%C3%BCr%20nichtuniversit%C3%A4re%E2%80%A6.md) | Verordnung über die Bereitstellung von Praktikums- und Ausbildungsplätzen für nichtuniversitäre Gesundheitsberufe |  | 2021-08-01 | 2021-08-01 ([VS 2021-080](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1506/pdf_file)) |
+| [811.5](811.5%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20kantonalen%20Beitr%C3%A4ge%20an%20die%20Spit%C3%A4ler%20zur%20Finanzierung%E2%80%A6.md) | Interkantonale Vereinbarung über die kantonalen Beiträge an die Spitäler zur Finanzierung der ärztlichen Weiterbildung und deren Ausgleich unter den Kantonen | Weiterbildungsfinanzierungsvereinbarung, WFV | 2022-07-01 | 2022-07-01 ([VS 2022-049](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1806/pdf_file)) |
 | [811.900](811.900%20Reglement%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Gesundheitsdirektorinnen%20und%20-direktoren%E2%80%A6.md) | Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) über die Gebühren für die interkantonale Prüfung der Osteopathinnen und Osteopathen |  | 2014-04-10 | 2014-04-10 |
