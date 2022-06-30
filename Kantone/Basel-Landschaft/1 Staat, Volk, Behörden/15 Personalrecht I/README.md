@@ -16,7 +16,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [150](150%20Gesetz%20%C3%BCber%20die%20Arbeitsverh%C3%A4ltnisse%20der%20Mitarbeiterinnen%20und%20Mitarbeiter%20des%20Kantons%20%28Personalgesetz%29.md) | Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons | Personalgesetz | 2005-07-01 | 2022-04-01 ([BL 2022.043](https://bl.clex.ch/api/de/change_documents/file_dictionaries/905/pdf_file)) |
+| [150](150%20Gesetz%20%C3%BCber%20die%20Arbeitsverh%C3%A4ltnisse%20der%20Mitarbeiterinnen%20und%20Mitarbeiter%20des%20Kantons%20%28Personalgesetz%29.md) | Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons | Personalgesetz | 2005-07-01 | 2022-07-01 ([BL 2022.064](https://bl.clex.ch/api/de/change_documents/file_dictionaries/927/pdf_file)) |
 | [150.1](150.1%20Dekret%20zum%20Personalgesetz%20%28Personaldekret%29.md) | Dekret zum Personalgesetz | Personaldekret | 2005-08-01 | 2022-04-01 ([BL 2022.010](https://bl.clex.ch/api/de/change_documents/file_dictionaries/874/pdf_file)) |
 | [150.11](150.11%20Verordnung%20zum%20Personalgesetz%20%28Personalverordnung%29.md) | Verordnung zum Personalgesetz | Personalverordnung | 2005-07-01 | 2022-01-01 ([BL 2021.080](https://bl.clex.ch/api/de/change_documents/file_dictionaries/823/pdf_file)) |
 | [150.21](150.21%20Verordnung%20%C3%BCber%20den%20Umgang%20mit%20Personaldaten.md) | Verordnung über den Umgang mit Personaldaten |  | 2013-05-01 | 2015-11-16 ([BL 2015.065](https://bl.clex.ch/api/de/change_documents/file_dictionaries/208/pdf_file)) |
