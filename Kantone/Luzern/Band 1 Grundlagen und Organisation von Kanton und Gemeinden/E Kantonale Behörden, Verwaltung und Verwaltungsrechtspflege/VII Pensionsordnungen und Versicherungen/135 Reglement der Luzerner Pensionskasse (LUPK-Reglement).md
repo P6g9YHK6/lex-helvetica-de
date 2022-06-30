@@ -4,7 +4,7 @@ nr: "135"
 title: "Reglement der Luzerner Pensionskasse"
 short: "LUPK-Reglement"
 link: "https://srl.lu.ch/app/de/texts_of_law/135"
-version_date: "2022-01-01"
+version_date: "2022-07-01"
 type: "Reglement"
 adopted: "2013-12-12"
 in_force_since: "2014-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (LUPK-Reglement)
 
-vom 12.12.2013 (Stand 01.01.2022)
+vom 12.12.2013 (Stand 01.07.2022)
 
 ## 1 Allgemeine Bestimmungen
 
@@ -715,13 +715,11 @@ vom 12.12.2013 (Stand 01.01.2022)
 
 <sup>1</sup> Der Vorstand besteht aus zwölf Personen.
 
-<sup>2</sup> Sechs Mitglieder sowie ein erstes und zweites Ersatzmitglied werden unter Beachtung der folgenden Vorschriften an der Versammlung der Versicherten von den aktiv Versicherten als Arbeitnehmervertretung für eine Amtsdauer von vier Jahren gewählt:
+<sup>2</sup> Sechs Mitglieder werden nach Massgabe des Wahlreglements als Arbeitnehmervertretung gewählt.
 
-- a. Die verschiedenen Berufsgruppen sollen angemessen vertreten sein.
-- b. Mindestens fünf Mitglieder müssen bei der LUPK aktive Versicherte sein. Pensionierte Versicherte der LUPK sind nicht wählbar.
-- c. Tritt ein Mitglied während der Amtsdauer zurück oder kann es sein Mandat nicht mehr wahrnehmen, tritt an seine Stelle für den Rest der Amtsperiode das Ersatzmitglied, entsprechend der bei der Wahl durch die Versammlung bestimmten Reihenfolge.
-  - 1. …
-  - 2. …
+- a. …
+- b. …
+- c. …
 - d. …
 
 <sup>3</sup> Sechs Personen werden vom Regierungsrat als Arbeitgebervertretung bestimmt. Die Gemeinden und die angeschlossenen Arbeitgeber sollen im Vorstand angemessen vertreten sein.
@@ -734,11 +732,11 @@ vom 12.12.2013 (Stand 01.01.2022)
 
 <sup>2</sup> Bei Stimmengleichheit hat der oder die Vorsitzende den Stichentscheid.
 
-#### Art. 57 Ausschuss <a id="art-57"></a>
+#### Art. 57 Vorstandsausschuss <a id="art-57"></a>
 
-<sup>1</sup> Die Präsidentin oder der Präsident, die Vizepräsidentin oder der Vizepräsident und zwei weitere Mitglieder bilden den Vorstandsausschuss.
+<sup>1</sup> Die Präsidentin oder der Präsident, die Vizepräsidentin oder der Vizepräsident und zwei weitere Mitglieder, die vom Vorstand gewählt werden, bilden den paritätisch besetzten Vorstandsausschuss.
 
-<sup>2</sup> Der Vorstand umschreibt die Aufgaben des Ausschusses in einem Reglement oder weist sie im Einzelfall zu.
+<sup>2</sup> Der Vorstand umschreibt die Aufgaben des Vorstandsausschusses in einem Reglement oder weist sie im Einzelfall zu.
 
 ### 4.2 Verwaltung
 
@@ -754,7 +752,7 @@ vom 12.12.2013 (Stand 01.01.2022)
 
 <sup>1</sup> Die Versammlung der Versicherten hat folgende Aufgaben:
 
-- a. Wahl von sechs Vorstandsmitgliedern und zwei Ersatzmitgliedern für eine Amtsdauer von vier Jahren,
+- a. Wahl von sechs Vorstandsmitgliedern als Arbeitnehmervertretung, vorbehältlich einer stillen Wahl gemäss Wahlreglement,
 - b. Stellungnahmen zu Änderungen dieses Reglements, welche wesentliche Auswirkungen auf die Rechte und Pflichten der Versicherten haben,
 - c. Antragstellung zuhanden des Vorstandes.
 
@@ -770,7 +768,7 @@ vom 12.12.2013 (Stand 01.01.2022)
 
 <sup>2</sup> Die Präsidentin oder der Präsident des Vorstandes leitet in der Regel die Versammlung.
 
-<sup>3</sup> Wahlen und Beschlüsse bedürfen des absoluten Mehrs der Stimmen. Bei Wahlen gemäss Art. 55.2 sind ausschliesslich die aktiv Versicherten stimmberechtigt.
+<sup>3</sup> Beschlüsse bedürfen des absoluten Mehrs der Stimmen. Bei Wahlen gemäss Art. 55.2 gelten die Bestimmungen des Wahlreglements.
 
 ### 4.4 Organisationsrechtliche Stellung, Aufsicht, Kontrolle
 
@@ -920,12 +918,12 @@ G 2013 648
 
 ## Anhänge
 
-- [Anhang 1: Versicherungsplan Plus2 und Plus3 (Art. 9)](https://srl.lu.ch/api/annex_document_dictionaries/3913)
-- [Anhang 2: Tabelle für freiwillige Eintrittsleistungen (Art. 51.2a)](https://srl.lu.ch/api/annex_document_dictionaries/3914)
-- [Anhang 3: Weiter geltende Bestimmungen der Verordnung über die Luzerner Pensionskasse (Art. 70)](https://srl.lu.ch/api/annex_document_dictionaries/3915)
-- [Anhang 4: Umwandlungssätze für die Altersrente gemäss Übergangsbestimmung in § 72c Absätze 1 und 2](https://srl.lu.ch/api/annex_document_dictionaries/3916)
-- [Anhang 5: Definition der gelegentlich anfallenden Lohnbestandteile (Art. 8.1)](https://srl.lu.ch/api/annex_document_dictionaries/3917)
-- [Anhang 6: Bestimmungen zum Vorsorgeausgleich bei Scheidung (Art. 45.4)](https://srl.lu.ch/api/annex_document_dictionaries/3918)
+- [Anhang 1: Versicherungsplan Plus2 und Plus3 (Art. 9)](https://srl.lu.ch/api/annex_document_dictionaries/4491)
+- [Anhang 2: Tabelle für freiwillige Eintrittsleistungen (Art. 51.2a)](https://srl.lu.ch/api/annex_document_dictionaries/4492)
+- [Anhang 3: Weiter geltende Bestimmungen der Verordnung über die Luzerner Pensionskasse (Art. 70)](https://srl.lu.ch/api/annex_document_dictionaries/4493)
+- [Anhang 4: Umwandlungssätze für die Altersrente gemäss Übergangsbestimmung in § 72c Absätze 1 und 2](https://srl.lu.ch/api/annex_document_dictionaries/4494)
+- [Anhang 5: Definition der gelegentlich anfallenden Lohnbestandteile (Art. 8.1)](https://srl.lu.ch/api/annex_document_dictionaries/4495)
+- [Anhang 6: Bestimmungen zum Vorsorgeausgleich bei Scheidung (Art. 45.4)](https://srl.lu.ch/api/annex_document_dictionaries/4496)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -1145,4 +1143,13 @@ G 2013 648
 | 11.11.2021 | 01.01.2022 | Art. 48 Abs. 3 | geändert | G 2021-083 |
 | 11.11.2021 | 01.01.2022 | Art. 70d | eingefügt | G 2021-083 |
 | 11.11.2021 | 01.01.2022 | Anhang 5 | Inhalt geändert | G 2021-083 |
+| 22.06.2022 | 01.07.2022 | Art. 55 Abs. 2 | geändert | G 2022-045 |
+| 22.06.2022 | 01.07.2022 | Art. 55 Abs. 2, a. | aufgehoben | G 2022-045 |
+| 22.06.2022 | 01.07.2022 | Art. 55 Abs. 2, b. | aufgehoben | G 2022-045 |
+| 22.06.2022 | 01.07.2022 | Art. 55 Abs. 2, c. | aufgehoben | G 2022-045 |
+| 22.06.2022 | 01.07.2022 | Art. 57 | Titel geändert | G 2022-045 |
+| 22.06.2022 | 01.07.2022 | Art. 57 Abs. 1 | geändert | G 2022-045 |
+| 22.06.2022 | 01.07.2022 | Art. 57 Abs. 2 | geändert | G 2022-045 |
+| 22.06.2022 | 01.07.2022 | Art. 59 Abs. 1, a. | geändert | G 2022-045 |
+| 22.06.2022 | 01.07.2022 | Art. 61 Abs. 3 | geändert | G 2022-045 |
 | 06.09.2022 | 01.01.2022 | Anhang 5 | Inhalt geändert | G 2022-057 |
