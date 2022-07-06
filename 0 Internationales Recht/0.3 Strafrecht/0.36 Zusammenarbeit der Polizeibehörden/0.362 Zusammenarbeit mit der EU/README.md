@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 88](https://img.shields.io/badge/Erlasse-88-A3261F)
+![Erlasse: 89](https://img.shields.io/badge/Erlasse-89-A3261F)
 
 ## Erlasse
 
@@ -96,3 +96,4 @@
 | [0.362.381.005](0.362.381.005%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%202019-1896%E2%80%A6%20%282019%29.md) | Notenaustausch vom 13. Dezember 2019 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) 2019/1896 über die Europäische Grenz- und Küstenwache und zur Aufhebung der Verordnungen (EU) Nr. 1052/2013 und (EU) 2016/1624 (Weiterentwicklung des Schengen-Besitzstands) |  | 2022-05-25 | 2022-05-25 ([AS 2022 462](https://fedlex.data.admin.ch/eli/oc/2022/462)) |
 | [0.362.381.006](0.362.381.006%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%202022-585%E2%80%A6%20%282022%29.md) | Notenaustausch vom 19. Mai 2022 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) 2022/585 zur Änderung der Verordnung (EU) Nr. 514/2014 (Weiterentwicklung des Schengen-Besitzstands) |  | 2022-05-19 | 2022-05-19 ([AS 2022 375](https://fedlex.data.admin.ch/eli/oc/2022/375)) |
 | [0.362.381.007](0.362.381.007%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Durchf%C3%BChrungsverordnung%E2%80%A6%20%282022%29.md) | Notenaustausch vom 10. Juni 2022 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Durchführungsverordnung (EU) 2022/693 über die vorübergehende Aussetzung der Befreiung von der Visumpflicht für Staatsangehörige Vanuatus (Weiterentwicklung des Schengen-Besitzstands) |  | 2022-06-10 | 2022-06-10 ([AS 2022 376](https://fedlex.data.admin.ch/eli/oc/2022/376)) |
+| [0.362.381.008](0.362.381.008%20Notenaustausch%20mit%20der%20Europ%C3%A4ischen%20Union%20betreffend%20die%20%C3%9Cbernahme%20der%20Verordnung%20%28EU%29%202022-1034%E2%80%A6%20%282022%29.md) | Notenaustausch vom 7. Juli 2022 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) 2022/1034 zur Änderung der Verordnung (EU) 2021/953 über einen Rahmen für die Ausstellung, Überprüfung und Anerkennung interoperabler Zertifikate zur Bescheinigung von COVID-19-Impfungen und -Tests sowie der Genesung von einer COVID-19-Infektion (digitales COVID-Zertifikat der EU) mit der Zielsetzung der Erleichterung der Freizügigkeit während der COVID-19-Pandemie (Weiterentwicklung des Schengen-Besitzstands) |  | 2022-07-07 | 2022-07-07 ([AS 2022 409](https://fedlex.data.admin.ch/eli/oc/2022/409)) |
