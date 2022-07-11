@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
+![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
 
 ## Erlasse
 
@@ -43,5 +43,6 @@
 | [414.361.1-A1](414.361.1-A1%20Kantonsratsbeschluss%20%C3%BCber%20die%20Aufhebung%20des%20PHZ-Konkordats%20per%2031.%20Juli%202013%20%28Anhang%201%20%E2%80%A6.md) | Kantonsratsbeschluss über die Aufhebung des PHZ-Konkordats per 31. Juli 2013 (Anhang 1: Vereinbarung der Kantone Uri, Schwyz, Obwalden, Nidwalden und Zug über die Aufhebung des Konkordats über die Pädagogische Hochschule Zentralschweiz) |  | 2013-08-01 | 2013-08-01 ([ZG 31/66](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/766/pdf_file)) |
 | [414.361.1-A2](414.361.1-A2%20Kantonsratsbeschluss%20%C3%BCber%20die%20Aufhebung%20des%20PHZ-Konkordats%20per%2031.%20Juli%202013%20%28Anhang%202%20%E2%80%A6.md) | Kantonsratsbeschluss über die Aufhebung des PHZ-Konkordats per 31. Juli 2013 (Anhang 2: Vereinbarung über den Vollzug der Aufhebung des Konkordats über die Pädagogische Hochschule Zentralschweiz |  | 2013-08-01 | 2013-08-01 ([ZG 31/66](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/766/pdf_file)) |
 | [414.362-A1](414.362-A1%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Hochschule%E2%80%A6.md) | Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik, Zürich |  | 2001-08-11 | 2001-08-11 ([ZG 27/38](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1030/pdf_file)) |
+| [414.362-A2](414.362-A2%20Kantonsratsbeschluss%20betreffend%20Austritt%20des%20Kantons%20Zug%20aus%20der%20Interkantonalen%20Vereinbarung%E2%80%A6.md) | Kantonsratsbeschluss betreffend Austritt des Kantons Zug aus der Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich vom 21. September 1999 |  | 2022-07-12 | 2022-07-12 ([ZG 2022/040](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2941/pdf_file)) |
 | [414.50-A1](414.50-A1%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20schweizerischen%20Hochschulbereich%20%28Anhang%2C%20Hochschulkonkordat%29.md) | Interkantonale Vereinbarung über den schweizerischen Hochschulbereich (Anhang) | Hochschulkonkordat | 2015-01-01 | 2015-01-01 ([ZG 2015/052](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2397/pdf_file)) |
 | [414.50-A2](414.50-A2%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28Hochschulkonkordat%29.md) | Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über den schweizerischen Hochschulbereich | Hochschulkonkordat | 2015-10-01 | 2015-10-01 ([ZG 2015/052](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2397/pdf_file)) |
