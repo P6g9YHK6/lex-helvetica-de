@@ -12,7 +12,7 @@
 | [922.010](922.010%20Verordnung%20zum%20Jagdgesetz%20%28JaV%29.md) | Verordnung zum Jagdgesetz | JaV | 2004-10-25 | 2020-11-01 |
 | [922.011](922.011%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Hege%20des%20Wildes%20%28Hegereglement%29.md) | Standeskommissionsbeschluss über die Hege des Wildes | Hegereglement | 2004-08-16 | 2004-08-16 |
 | [922.101](922.101%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Jagdpr%C3%BCfung.md) | Standeskommissionsbeschluss über die Jagdprüfung |  | 2004-08-16 | 2020-01-01 |
-| [922.102](922.102%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Jagd%20%28StKB%20Jagd%29.md) | Standeskommissionsbeschluss über die Jagd | StKB Jagd | 2021-07-15 | 2021-07-15 |
+| [922.102](922.102%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Jagd%20%28StKB%20Jagd%29.md) | Standeskommissionsbeschluss über die Jagd | StKB Jagd | 2021-07-15 | 2022-07-15 |
 | [922.103](922.103%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Steinwildjagd%20%28StKB%20Steinwild%29.md) | Standeskommissionsbeschluss über die Steinwildjagd | StKB Steinwild | 2022-02-08 | 2022-02-08 |
 | [922.201](922.201%20Standeskommissionsbeschluss%20%C3%BCber%20den%20Treffsicherheitsnachweis.md) | Standeskommissionsbeschluss über den Treffsicherheitsnachweis |  | 2015-06-30 | 2015-06-30 |
 | [922.301](922.301%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Verh%C3%BCtung%20und%20Verg%C3%BCtung%20von%20Wildschaden%20%28Wildschadenreglement%29.md) | Standeskommissionsbeschluss über die Verhütung und Vergütung von Wildschaden | Wildschadenreglement | 2004-08-16 | 2011-10-18 |
