@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
+![Erlasse: 39](https://img.shields.io/badge/Erlasse-39-A3261F)
 
 ## Erlasse
 
@@ -21,6 +21,7 @@
 | [817.022.151](817.022.151%20Verordnung%20des%20BLV%20%C3%BCber%20die%20Einfuhr%20und%20das%20Inverkehrbringen%E2%80%A6%20%28Tschernobyl-Verordnung%29.md) | Verordnung des BLV vom 21. Dezember 2020 über die Einfuhr und das Inverkehrbringen von Lebensmitteln, die aufgrund des Unfalls im Kernkraftwerk Tschernobyl mit Cäsium 137 kontaminiert sind (Tschernobyl-Verordnung) |  | 2021-02-01 | 2021-02-01 ([AS 2021 41](https://fedlex.data.admin.ch/eli/oc/2021/41)) |
 | [817.022.16](817.022.16%20Verordnung%20des%20EDI%20betreffend%20die%20Information%20%C3%BCber%20Lebensmittel%20%28LIV%29.md) | Verordnung des EDI vom 16. Dezember 2016 betreffend die Information über Lebensmittel (LIV) | LIV | 2017-05-01 | 2020-07-01 ([AS 2020 2337](https://fedlex.data.admin.ch/eli/oc/2020/450)) |
 | [817.022.17](817.022.17%20Verordnung%20des%20EDI%20%C3%BCber%20Lebensmittel%20pflanzlicher%20Herkunft%2C%20Pilze%20und%20Speisesalz%20%28VLpH%29.md) | Verordnung des EDI vom 16. Dezember 2016 über Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz (VLpH) | VLpH | 2017-05-01 | 2020-07-01 ([AS 2020 2353](https://fedlex.data.admin.ch/eli/oc/2020/451)) |
+| [817.022.18](817.022.18%20Verordnung%20des%20EDI%20%C3%BCber%20Abweichungen%20von%20den%20Anforderungen%20an%20die%20Information%20%C3%BCber%20Lebensmittel%E2%80%A6.md) | Verordnung des EDI vom 29. Juni 2022 über Abweichungen von den Anforderungen an die Information über Lebensmittel wegen der Situation in der Ukraine |  | 2022-07-15 | 2022-07-15 ([AS 2022 397](https://fedlex.data.admin.ch/eli/oc/2022/397)) |
 | [817.022.2](817.022.2%20Verordnung%20des%20EDI%20%C3%BCber%20neuartige%20Lebensmittel.md) | Verordnung des EDI vom 16. Dezember 2016 über neuartige Lebensmittel |  | 2017-05-01 | 2020-07-01 ([AS 2020 2361](https://fedlex.data.admin.ch/eli/oc/2020/452)) |
 | [817.022.31](817.022.31%20Verordnung%20des%20EDI%20%C3%BCber%20die%20zul%C3%A4ssigen%20Zusatzstoffe%20in%20Lebensmitteln%20%28Zusatzstoffverordnung%2C%20ZuV%29.md) | Verordnung des EDI vom 25. November 2013 über die zulässigen Zusatzstoffe in Lebensmitteln (Zusatzstoffverordnung, ZuV) | ZuV | 2014-01-01 | 2022-03-15 ([AS 2022 124](https://fedlex.data.admin.ch/eli/oc/2022/124)) |
 | [817.022.32](817.022.32%20Verordnung%20des%20EDI%20%C3%BCber%20den%20Zusatz%20von%20Vitaminen%2C%20Mineralstoffen%20und%20sonstigen%20Stoffen%E2%80%A6%20%28VZVM%29.md) | Verordnung des EDI vom 16. Dezember 2016 über den Zusatz von Vitaminen, Mineralstoffen und sonstigen Stoffen in Lebensmitteln (VZVM) | VZVM | 2017-05-01 | 2022-07-01 ([AS 2022 337](https://fedlex.data.admin.ch/eli/oc/2022/337)) |
