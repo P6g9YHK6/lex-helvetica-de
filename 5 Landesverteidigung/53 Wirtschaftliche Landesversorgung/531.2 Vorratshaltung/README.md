@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [531.21](531.21%20Pflichtlagerhaltung/) | Pflichtlagerhaltung | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="531.21%20Pflichtlagerhaltung/531.215%20Obligatorische%20Pflichtlagerhaltung/">531.215</a> Obligatorische Pflichtlagerhaltung (10)<br>📄 <a href="531.21%20Pflichtlagerhaltung/531.211.31%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Pflichtlagerfreigabe%20von%20Antiinfektiva.md">531.211.31</a> Verordnung des WBF vom 7. Oktober 2019 über die Pflichtlagerfreigabe von Antiinfektiva<br>📄 <a href="531.21%20Pflichtlagerhaltung/531.211.32%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Pflichtlagerfreigabe%20von%20D%C3%BCnger.md">531.211.32</a> Verordnung des WBF vom 20. Dezember 2021 über die Pflichtlagerfreigabe von Dünger<br>📄 <a href="531.21%20Pflichtlagerhaltung/531.211.36%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Pflichtlagerfreigabe%20von%20Tollwut-Impfstoffen.md">531.211.36</a> Verordnung des WBF vom 3. September 2019 über die Pflichtlagerfreigabe von Tollwut-Impfstoffen<br>📄 <a href="531.21%20Pflichtlagerhaltung/531.211.37%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Pflichtlagerfreigabe%20von%20Opioiden.md">531.211.37</a> Verordnung des WBF vom 14. Februar 2022 über die Pflichtlagerfreigabe von Opioiden</details> |
+| [531.21](531.21%20Pflichtlagerhaltung/) | Pflichtlagerhaltung | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="531.21%20Pflichtlagerhaltung/531.215%20Obligatorische%20Pflichtlagerhaltung/">531.215</a> Obligatorische Pflichtlagerhaltung (10)<br>📄 <a href="531.21%20Pflichtlagerhaltung/531.211.31%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Pflichtlagerfreigabe%20von%20Antiinfektiva.md">531.211.31</a> Verordnung des WBF vom 7. Oktober 2019 über die Pflichtlagerfreigabe von Antiinfektiva<br>📄 <a href="531.21%20Pflichtlagerhaltung/531.211.32%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Pflichtlagerfreigabe%20von%20D%C3%BCnger.md">531.211.32</a> Verordnung des WBF vom 20. Dezember 2021 über die Pflichtlagerfreigabe von Dünger<br>📄 <a href="531.21%20Pflichtlagerhaltung/531.211.37%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Pflichtlagerfreigabe%20von%20Opioiden.md">531.211.37</a> Verordnung des WBF vom 14. Februar 2022 über die Pflichtlagerfreigabe von Opioiden</details> |
