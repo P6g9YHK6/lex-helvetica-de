@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,7 +19,4 @@
 | [425.140](425.140%20Verordnung%20%C3%BCber%20die%20Fachmittelschule%20%28FMSV%29.md) | Verordnung über die Fachmittelschule | FMSV | 2005-08-01 | 2021-09-01 ([GR 2021-029](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36884/pdf_file)) |
 | [425.170](425.170%20Verordnung%20%C3%BCber%20die%20Wohnheime%20im%20Mittelschulwesen%20%28VWM%29.md) | Verordnung über die Wohnheime im Mittelschulwesen | VWM | 2019-08-01 | 2019-08-01 ([GR 2019-014](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/3550/pdf_file)) |
 | [425.185](425.185%20Anerkennung%20der%20F%C3%A4higkeitspr%C3%BCfungen%20f%C3%BCr%20Sekundarlehrer%20und%20Fachlehrer%20auf%20Sekundarschulstufe%E2%80%A6.md) | Anerkennung der Fähigkeitsprüfungen für Sekundarlehrer und Fachlehrer auf Sekundarschulstufe an der Universität Zürich |  | 1983-02-07 | 1983-02-07 |
-| [425.400](425.400%20Romanischkurse%20f%C3%BCr%20die%20Nichtromanen%20an%20der%20B%C3%BCndner%20Kantonsschule.md) | Romanischkurse für die Nichtromanen an der Bündner Kantonsschule |  | 1947-09-01 | 1947-09-01 |
-| [425.450](425.450%20Reglement%20f%C3%BCr%20die%20Kadettenmusik%20der%20Kantonsschule.md) | Reglement für die Kadettenmusik der Kantonsschule |  | 2005-09-01 | 2005-09-01 |
 | [425.500](425.500%20Ben%C3%BCtzungs-%20und%20Geb%C3%BChrenverordnung%20f%C3%BCr%20die%20Mittelschulen%20mit%20kantonaler%E2%80%A6%20%28BGV%20kantonale%20Mittelschulen%29.md) | Benützungs- und Gebührenverordnung für die Mittelschulen mit kantonaler Trägerschaft | BGV kantonale Mittelschulen | 1998-08-01 | 2022-08-01 ([GR 2022-008](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/36980/pdf_file)) |
-| [425.550](425.550%20Verordnung%20%C3%BCber%20die%20Lehrmittelsammlungen%20und%20die%20Schulbibliotheken%20an%20der%20B%C3%BCndner%20Kantonsschule.md) | Verordnung über die Lehrmittelsammlungen und die Schulbibliotheken an der Bündner Kantonsschule |  | 2005-09-01 | 2012-12-01 |
