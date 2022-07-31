@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Bereiche
 
@@ -21,4 +21,3 @@
 | [313.113](313.113%20Vollzugsverordnung%20%C3%BCber%20die%20pr%C3%BCfungsfreie%20Aufnahme%20in%20lehrbegleitende%20Berufsmittelschulen%20sowie%E2%80%A6.md) | Vollzugsverordnung über die prüfungsfreie Aufnahme in lehrbegleitende Berufsmittelschulen sowie in Fach-, Handels- und Wirtschaftsmittelschulen | Aufnahmeverordnung Berufsmittelschulen, AVBMS | 2008-01-01 | 2016-01-01 |
 | [313.12](313.12%20Vollzugsverordnung%20%C3%BCber%20die%20Br%C3%BCckenangebote%20f%C3%BCr%20schulentlassene%E2%80%A6%20%28Br%C3%BCckenangebotsverordnung%2C%20BrAV%29.md) | Vollzugsverordnung über die Brückenangebote für schulentlassene Jugendliche | Brückenangebotsverordnung, BrAV | 2009-01-01 | 2018-08-01 |
 | [313.13](313.13%20Vollzugsverordnung%20%C3%BCber%20die%20Berufsmaturit%C3%A4t.md) | Vollzugsverordnung über die Berufsmaturität | Kantonale Berufsmaturitätsverordnung, kBMV | 2015-01-01 | 2018-03-01 |
-| [313.21](313.21%20Vereinbarung%20zwischen%20den%20Kantonen%20Obwalden%20und%20Nidwalden%20%C3%BCber%20den%20Austausch%20von%20Sch%C3%BClern%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Obwalden und Nidwalden über den Austausch von Schülern an den kantonalen Berufsschulen in Sarnen und Stans |  | 1971-01-22 | 1971-01-22 |
