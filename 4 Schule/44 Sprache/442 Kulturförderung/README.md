@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
+![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
 
 ## Erlasse
 
@@ -40,5 +40,6 @@
 | [442.132.1](442.132.1%20Gesch%C3%A4ftsordnung%20der%20Stiftung%20Pro%20Helvetia.md) | Geschäftsordnung vom 22. Oktober 2020 der Stiftung Pro Helvetia |  | 2020-12-01 | 2020-12-01 ([AS 2020 4751](https://fedlex.data.admin.ch/eli/oc/2020/858)) |
 | [442.132.2](442.132.2%20Verordnung%20des%20Stiftungsrates%20der%20Stiftung%20Pro%20Helvetia%20%C3%BCber%20deren%E2%80%A6%20%28Beitragsverordnung%20Pro%20Helvetia%29.md) | Verordnung des Stiftungsrates der Stiftung Pro Helvetia vom 22. Oktober 2020 über deren Beiträge (Beitragsverordnung Pro Helvetia) |  | 2020-12-01 | 2020-12-01 ([AS 2020 4759](https://fedlex.data.admin.ch/eli/oc/2020/859)) |
 | [442.132.3](442.132.3%20Verordnung%20des%20Stiftungsrates%20der%20Stiftung%20Pro%20Helvetia%E2%80%A6%20%28Personalverordnung%20Pro%20Helvetia%29.md) | Verordnung vom 27. Oktober 2011 des Stiftungsrates der Stiftung Pro Helvetia für das Personal der Stiftung Pro Helvetia (Personalverordnung Pro Helvetia) |  | 2012-01-01 | 2020-12-01 ([AS 2020 4585](https://fedlex.data.admin.ch/eli/oc/2020/815)) |
+| [442.133](442.133%20Verordnung%20des%20EDI%20%C3%BCber%20das%20F%C3%B6rderungskonzept%20zum%20Programm%20%C2%ABJunge%20Talente%20Musik%C2%BB.md) | Verordnung des EDI vom 15. Juni 2022 über das Förderungskonzept zum Programm «Junge Talente Musik» |  | 2022-08-01 | 2022-08-01 ([AS 2022 411](https://fedlex.data.admin.ch/eli/oc/2022/411)) |
 | [442.15](442.15%20Verordnung%20%C3%BCber%20die%20Abfederung%20der%20wirtschaftlichen%20Auswirkungen%E2%80%A6%20%28COVID-Verordnung%20Kultur%29%20%282020-162%29.md) | Verordnung vom 20. März 2020 über die Abfederung der wirtschaftlichen Auswirkungen des Coronavirus (COVID-19) im Kultursektor (COVID-Verordnung Kultur) |  | 2020-03-21 | 2020-05-21 ([AS 2020 1583](https://fedlex.data.admin.ch/eli/oc/2020/322)) |
 | [442.15](442.15%20Verordnung%20%C3%BCber%20die%20Massnahmen%20im%20Kulturbereich%20gem%C3%A4ss%20Covid-19-Gesetz%20%28Covid-19-Kulturverordnung%29.md) | Verordnung vom 14. Oktober 2020 über die Massnahmen im Kulturbereich gemäss Covid-19-Gesetz (Covid-19-Kulturverordnung) |  | 2020-09-26 | 2022-05-01 ([AS 2022 245](https://fedlex.data.admin.ch/eli/oc/2022/245)) |
