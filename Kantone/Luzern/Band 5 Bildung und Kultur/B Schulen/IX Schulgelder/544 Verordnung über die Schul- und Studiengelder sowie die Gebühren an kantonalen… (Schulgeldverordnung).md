@@ -4,7 +4,7 @@ nr: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 short: "Schulgeldverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/544"
-version_date: "2021-08-01"
+version_date: "2022-08-01"
 type: "Verordnung"
 adopted: "2015-03-03"
 in_force_since: "2006-10-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Schulgeldverordnung)
 
-vom 03.03.2015 (Stand 01.08.2021)
+vom 03.03.2015 (Stand 01.08.2022)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -75,14 +75,14 @@ beschliesst:
 
 <sup>3</sup> Es werden pro Semester folgende Studiengebühren erhoben:
 
-- a. Studierende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton (Studierende, welche nur noch eine Bachelor- oder Masterarbeit abgeben oder Abschlussprüfungen wiederholen müssen, ohne Module zu besuchen: Fr. 340.–). · Fr. 695.–
+- a. Studierende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton (Studierende, welche nur noch eine Projektarbeit Fachdidaktik oder eine Bachelor- oder Masterarbeit abgeben oder Abschlussprüfungen wiederholen müssen, ohne Module zu besuchen: Fr. 340.–). · Fr. 695.–
 - a.<sup>bis</sup> Gaststudierenden, die den Unterricht ausserhalb eines Austauschprogramms besuchen, wird nebst der allgemeinen Anmeldegebühr eine Gebühr von 150 Franken pro ECTS-Punkt auferlegt.
 - b. Den übrigen Studierenden oder solchen, welche ein Drittstudium absolvieren, wird nebst der allgemeinen Studiengebühr eine Gebühr auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
 - c. Instrumental- oder Gesangsunterricht pro Lektion von 45 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete):
   - 1. obligatorischer Instrumental- oder Gesangsunterricht · unentgeltlich
   - 2. freiwilliger Instrumental- oder Gesangsunterricht im Einzelunterricht (in begründeten Ausnahmefällen) · Fr. 900.–
   - 3. freiwilliger Instrumental- oder Gesangsunterricht im Gruppenunterricht · Fr. 450.–
-- c.<sup>bis</sup> Freiwilliger Sprachkurs Niveau B2 · Fr. 250.–
+- c.<sup>bis</sup> Freiwilliger Sprachkurs Niveau B2 · Fr. 200.–
 - d. Gebühren für Diplomerweiterungsstudien:
   - 1. Studierende der Primar- oder der Sekundarstufe mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton · Fr. 650.–
   - 2. Den übrigen Studierenden der Primar- oder der Sekundarstufe wird nebst der allgemeinen Studiengebühr eine Gebühr auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
@@ -427,3 +427,5 @@ G 2015 94
 | 18.05.2021 | 01.08.2021 | § 6 Abs. 1, b., 3. | geändert | G 2021-036 |
 | 18.05.2021 | 01.08.2021 | § 6 Abs. 1, b., 4. | geändert | G 2021-036 |
 | 18.05.2021 | 01.08.2021 | § 22a | aufgehoben | G 2021-036 |
+| 29.03.2022 | 01.08.2022 | § 2 Abs. 3, a. | geändert | G 2022-019 |
+| 29.03.2022 | 01.08.2022 | § 2 Abs. 3, c.<sup>bis</sup> | geändert | G 2022-019 |
