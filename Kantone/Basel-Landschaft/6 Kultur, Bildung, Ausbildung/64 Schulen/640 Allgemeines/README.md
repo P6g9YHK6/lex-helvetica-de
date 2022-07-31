@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [640](640%20Bildungsgesetz.md) | Bildungsgesetz |  | 2005-01-01 | 2021-08-01 ([BL 2021.057](https://bl.clex.ch/api/de/change_documents/file_dictionaries/801/pdf_file)) |
 | [640.111](640.111%20Lehrpl%C3%A4ne%20der%20Schulen%20des%20Kantons%20Basel-Landschaft.md) | Lehrpläne der Schulen des Kantons Basel-Landschaft |  | 2002-09-18 | 2002-09-18 |
 | [640.21](640.21%20Verordnung%20%C3%BCber%20die%20schulische%20Laufbahn%20%28Laufbahnverordnung%29.md) | Verordnung über die schulische Laufbahn | Laufbahnverordnung | 2005-08-01 | 2022-08-01 ([BL 2022.070](https://bl.clex.ch/api/de/change_documents/file_dictionaries/933/pdf_file)) |
+| [640.211](640.211%20Reglement%20%C3%BCber%20die%20Leistungsbeurteilung%20an%20der%20Volksschule%20des%20Kantons%20Basel-Landschaft.md) | Reglement über die Leistungsbeurteilung an der Volksschule des Kantons Basel-Landschaft |  | 2022-08-01 | 2022-08-01 ([BL 2022.072](https://bl.clex.ch/api/de/change_documents/file_dictionaries/935/pdf_file)) |
 | [640.213](640.213%20Reglement%20%C3%BCber%20die%20Notengebung%20an%20den%20basellandschaftlichen%20Gymnasien.md) | Reglement über die Notengebung an den basellandschaftlichen Gymnasien |  | 2005-08-15 | 2021-03-01 ([BL 2021.018](https://bl.clex.ch/api/de/change_documents/file_dictionaries/761/pdf_file)) |
 | [640.214](640.214%20Reglement%20%C3%BCber%20die%20Notengebung%20an%20den%20berufsbildenden%20Schulen%20des%20Kantons%20Basel-Landschaft.md) | Reglement über die Notengebung an den berufsbildenden Schulen des Kantons Basel-Landschaft |  | 2007-08-01 | 2021-03-01 ([BL 2021.019](https://bl.clex.ch/api/de/change_documents/file_dictionaries/762/pdf_file)) |
 | [640.22](640.22%20Reglement%20%C3%BCber%20Aufnahmen%20und%20%C3%9Cbertritte.md) | Reglement über Aufnahmen und Übertritte |  | 2005-08-15 | 2021-03-01 |
