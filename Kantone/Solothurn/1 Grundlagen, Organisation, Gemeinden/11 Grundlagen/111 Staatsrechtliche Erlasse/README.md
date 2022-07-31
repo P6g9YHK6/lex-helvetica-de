@@ -17,4 +17,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [111.1](111.1%20Verfassung%20des%20Kantons%20Solothurn%20%28KV%29.md) | Verfassung des Kantons Solothurn | KV | 1996-01-01 | 2016-07-01 ([SO GS 2015, 62](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1113/pdf_file)) |
+| [111.1](111.1%20Verfassung%20des%20Kantons%20Solothurn%20%28KV%29.md) | Verfassung des Kantons Solothurn | KV | 1996-01-01 | 2022-08-01 ([SO GS 2022, 14](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1495/pdf_file)) |
