@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 131](https://img.shields.io/badge/Erlasse-131-A3261F)
+![Erlasse: 132](https://img.shields.io/badge/Erlasse-132-A3261F)
 
 ## Bereiche
 
@@ -10,7 +10,7 @@
 |---|---|---|
 | [430](430%20Allgemeines/) | Allgemeines | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="430%20Allgemeines/430.1%20Organisation%20des%20Schulwesens/">430.1</a> Organisation des Schulwesens (1)<br>📂 <a href="430%20Allgemeines/430.2%20Lehrer--innen/">430.2</a> Lehrer/-innen (7)<br>📂 <a href="430%20Allgemeines/430.4%20Schul%C3%A4rztlicher%20Dienst/">430.4</a> Schulärztlicher Dienst (1)</details> |
 | [431](431%20Erziehungsberatung/) | Erziehungsberatung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="431%20Erziehungsberatung/431.51%20Verordnung%20%C3%BCber%20die%20Ausbildung%20und%20die%20Diplomierung%20in%20Erziehungsberatung-Schulpsychologie%20%28EBAV%29.md">431.51</a> Verordnung über die Ausbildung und die Diplomierung in Erziehungsberatung-Schulpsychologie<br>📄 <a href="431%20Erziehungsberatung/431.511%20Pr%C3%BCfungsreglement%20f%C3%BCr%20den%20Erwerb%20des%20Diploms%20in%20Erziehungsberatung-Schulpsychologie.md">431.511</a> Prüfungsreglement für den Erwerb des Diploms in Erziehungsberatung-Schulpsychologie</details> |
-| [432](432%20Volksschule/) | Volksschule | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="432%20Volksschule/432.2%20Volksschule/">432.2</a> Volksschule (11)<br>📂 <a href="432%20Volksschule/432.3%20Musikschulen/">432.3</a> Musikschulen (2)</details> |
+| [432](432%20Volksschule/) | Volksschule | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="432%20Volksschule/432.2%20Volksschule/">432.2</a> Volksschule (12)<br>📂 <a href="432%20Volksschule/432.3%20Musikschulen/">432.3</a> Musikschulen (2)</details> |
 | [433](433%20Mittelschulen%2C%20Fachmittelschulen%2C%20Diplommittelschulen/) | Mittelschulen, Fachmittelschulen, Diplommittelschulen | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="433%20Mittelschulen%2C%20Fachmittelschulen%2C%20Diplommittelschulen/433.1%20Mittelschulen/">433.1</a> Mittelschulen (10)</details> |
 | [435](435%20Berufsbildung%2C%20Weiterbildung%2C%20Berufsberatung/) | Berufsbildung, Weiterbildung, Berufsberatung | <details><summary>15 Erlasse, Inhalt anzeigen</summary>📂 <a href="435%20Berufsbildung%2C%20Weiterbildung%2C%20Berufsberatung/435.1%20Allgemeines/">435.1</a> Allgemeines (13)<br>📂 <a href="435%20Berufsbildung%2C%20Weiterbildung%2C%20Berufsberatung/435.3%20Berufliche%20Fortbildung/">435.3</a> Berufliche Fortbildung (1)<br>📂 <a href="435%20Berufsbildung%2C%20Weiterbildung%2C%20Berufsberatung/435.4%20Fachhochschulen/">435.4</a> Fachhochschulen (1)</details> |
 | [436](436%20Universit%C3%A4t/) | Universität | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="436%20Universit%C3%A4t/436.1%20Allgemeines/">436.1</a> Allgemeines (6)<br>📂 <a href="436%20Universit%C3%A4t/436.7%20Eintritt/">436.7</a> Eintritt (1)<br>📂 <a href="436%20Universit%C3%A4t/436.8%20Fachhochschulen/">436.8</a> Fachhochschulen (3)<br>📂 <a href="436%20Universit%C3%A4t/436.9%20P%C3%A4dagogische%20Hochschulen/">436.9</a> Pädagogische Hochschulen (3)</details> |
