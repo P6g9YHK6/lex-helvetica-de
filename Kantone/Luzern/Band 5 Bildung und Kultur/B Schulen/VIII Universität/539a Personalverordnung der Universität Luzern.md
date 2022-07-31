@@ -3,7 +3,7 @@ canton: "LU"
 nr: "539a"
 title: "Personalverordnung der Universität Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/539a"
-version_date: "2020-08-01"
+version_date: "2022-08-01"
 type: "Verordnung"
 adopted: "2005-10-25"
 in_force_since: "2006-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Personalverordnung der Universität Luzern
 
-vom 25.10.2005 (Stand 01.08.2020)
+vom 25.10.2005 (Stand 01.08.2022)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -102,11 +102,15 @@ beschliesst:
 
 #### § 11a Einreihung der Professorinnen und Professoren, der Dozierenden und der Lehrbeauftragten <a id="art-11a"></a>
 
-<sup>1</sup> Die Professorinnen und Professoren, die Dozierenden und die Lehrbeauftragten werden bei der erstmaligen Einreihung in eine im Anhang in der Funktionsumschreibung angegebene Lohnklasse und in eine Lohnstufe eingereiht.
+<sup>1</sup> Die Professorinnen und Professoren, die Dozierenden und die unbefristet angestellten Lehrbeauftragten werden bei der erstmaligen Einreihung in eine im Anhang 1 in der Funktionsumschreibung angegebene Lohnklasse und in eine Lohnstufe eingereiht.
 
 <sup>2</sup> Sind in der Funktionsumschreibung mehrere Lohnklassen angegeben, erfolgt die Einreihung in eine Lohnklasse aufgrund des Fachgebietes und des internen und externen Quervergleichs.
 
 <sup>3</sup> Bei der Einreihung in eine Lohnstufe werden die berufliche Qualifikation und die berufliche Stellung sowie die wissenschaftliche Reputation und die Wettbewerbssituation berücksichtigt.
+
+#### § 11a<sup>bis</sup> Entschädigung der Lehrbeauftragten im Nebenamt <a id="art-11abis"></a>
+
+<sup>1</sup> Befristet im Nebenamt angestellte Lehrbeauftragte werden pauschal pro Semesterwochenstunde nach dem mit der Lehrveranstaltung verbundenen Aufwand entschädigt. Die Pauschalentschädigung wird durch den Universitätsrat in den im Anhang 1 in der Funktionsumschreibung angegebenen Lohnklassen festgesetzt.
 
 #### § 11b Funktionszulagen <a id="art-11b"></a>
 
@@ -213,7 +217,7 @@ G 2005 368
 
 ## Anhänge
 
-- [Anhang 1: Umschreibung der Funktionen](https://srl.lu.ch/api/annex_document_dictionaries/2506)
+- [Anhang 1: Umschreibung der Funktionen](https://srl.lu.ch/api/annex_document_dictionaries/3526)
 
 ## Änderungstabelle - nach Beschlussdatum
 
@@ -238,3 +242,6 @@ G 2005 368
 | 16.06.2020 | 01.08.2020 | § 15 Abs. 3<sup>bis</sup> | eingefügt | G 2020-046 |
 | 16.06.2020 | 01.08.2020 | Titel 3.7 | aufgehoben | G 2020-046 |
 | 16.06.2020 | 01.08.2020 | § 17a | aufgehoben | G 2020-046 |
+| 10.05.2022 | 01.08.2022 | § 11a Abs. 1 | geändert | G 2022-026 |
+| 10.05.2022 | 01.08.2022 | § 11a<sup>bis</sup> | eingefügt | G 2022-026 |
+| 10.05.2022 | 01.08.2022 | Anhang 1 | Inhalt geändert | G 2022-026 |
