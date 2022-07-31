@@ -4,7 +4,7 @@ nr: "405"
 title: "Verordnung zum Gesetz über die Volksschulbildung"
 short: "Volksschulbildungsverordnung, VBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/405"
-version_date: "2020-08-01"
+version_date: "2022-08-01"
 type: "Verordnung"
 adopted: "2008-12-16"
 in_force_since: "2005-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Volksschulbildungsverordnung, VBV)
 
-vom 16.12.2008 (Stand 01.08.2020)
+vom 16.12.2008 (Stand 01.08.2022)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -240,11 +240,11 @@ beschliesst:
 
 ### § 14a Frühe Sprachförderung <a id="art-14a"></a>
 
-<sup>1</sup> In Gemeinden mit Angeboten der frühen Sprachförderung kann die Schulleitung für Kinder mit unzureichenden Deutschkenntnissen im Hinblick auf den obligatorischen Kindergarteneintritt den Besuch eines Angebots der frühen Sprachförderung verfügen.
+<sup>1</sup> Die Schulleitung kann für Kinder mit unzureichenden Deutschkenntnissen im Hinblick auf den obligatorischen Kindergarteneintritt den Besuch eines Angebots der frühen Sprachförderung verfügen.
 
 <sup>2</sup> Die Dienststelle Volksschulbildung stellt ein Instrument zur Sprachstandserhebung zur Verfügung.
 
-<sup>3</sup> Die Gemeinden können von den Erziehungsberechtigten einen einkommensabhängigen Beitrag verlangen, der höchstens die Hälfte der Kosten deckt.
+<sup>3</sup> Die Gemeinde kann von den Erziehungsberechtigten einen einkommensabhängigen Beitrag verlangen, der höchstens die Hälfte der Kosten deckt.
 
 ## 3 Private Anbieterinnen
 
@@ -349,19 +349,19 @@ beschliesst:
 
 ## 6 Qualitätsmanagement
 
-### § 23a Elemente des Qualitätsmanagements <a id="art-23a"></a>
+### § 23a Qualitätskonzept <a id="art-23a"></a>
 
-<sup>1</sup> Das Qualitätskonzept umfasst die Elemente Qualitätsgruppen, Selbstbeurteilung, Beurteilungs- und Fördergespräch, Leistungsmessungen, interne Evaluation sowie Weiterbildung.
+<sup>1</sup> Die Schule erstellt unter Berücksichtigung der kommunalen Rahmenbedingungen ein Qualitätskonzept auf der Grundlage des Qualitätskreislaufs und des kantonalen Orientierungsrahmens Schulqualität.
 
-<sup>2</sup> Die Dienststelle Volksschulbildung kann für die einzelnen Elemente Mindeststandards festlegen.
+<sup>2</sup> Die Dienststelle Volksschulbildung bestimmt die einzelnen Methoden und Instrumente und kann für diese Mindeststandards festlegen.
 
 ### § 24 Interne Evaluation <a id="art-24"></a>
 
-<sup>1</sup> Die zuständige Schulleitung führt die interne Evaluation im Rahmen der von der Bildungskommission genehmigten mehrjährigen Planung durch.
+<sup>1</sup> Die Schulleitung verantwortet die interne Evaluation im Rahmen des vom Gemeinderat genehmigten Leistungsauftrags.
 
 <sup>2</sup> Sie berücksichtigt dabei die verschiedenen Bereiche der Schule und bezieht sowohl die an der Schule beteiligten als auch aussenstehende Personen mit ein.
 
-<sup>3</sup> Die Ergebnisse der internen Evaluation werden zusammen mit einem daraus abgeleiteten Massnahmenplan in einem Bericht an die Bildungskommission festgehalten.
+<sup>3</sup> Die Ergebnisse der internen Evaluation werden in einem Bericht an die Bildungskommission festgehalten. Die Schulleitung setzt die Massnahmen aus der internen Evaluation um.
 
 ### § 25 Externe Evaluation <a id="art-25"></a>
 
@@ -476,13 +476,11 @@ beschliesst:
 
 [^art_32-1]: SRL Nr. [40](https://srl.lu.ch/data/40/de)
 
-### § 33 Übergangsbestimmungen <a id="art-33"></a>
+### § 33 … <a id="art-33"></a>
 
-<sup>1</sup> § 28 findet Anwendung, sobald die Gemeinden die schul- und familienergänzenden Tagesstrukturen gemäss den §§ 36 und 67 Absatz 4 des Volksschulbildungsgesetzes eingeführt haben.
+### § 33a Übergangsbestimmung zur Änderung vom 4. Januar 2022 <a id="art-33a"></a>
 
-<sup>2</sup> Die Vorgaben gemäss den §§ 3c, 3d und 3e gelten ab Sekundarschuljahrgang 2012/2013.
-
-<sup>3</sup> Der halbjährliche Eintritt nach § 3a Absatz 3 ist möglich, sobald die Gemeinde den zweijährigen Kindergarten eingeführt hat.
+<sup>1</sup> § 14a dieser Verordnung bleibt für eine Gemeinde so lange in der Fassung vom 1. August 2020 anwendbar, als sie die frühe Sprachförderung nicht eingeführt hat, längstens jedoch bis zum 31. Juli 2024.
 
 ### § 34 Aufhebung eines Erlasses <a id="art-34"></a>
 
@@ -588,3 +586,12 @@ G 2008 478
 | 07.04.2020 | 01.08.2020 | § 3d Abs. 2 | geändert | G 2020-029 |
 | 07.04.2020 | 01.08.2020 | § 3d Abs. 2<sup>bis</sup> | geändert | G 2020-029 |
 | 07.04.2020 | 01.08.2020 | § 3d Abs. 3 | aufgehoben | G 2020-029 |
+| 04.01.2022 | 01.08.2022 | § 14a Abs. 1 | geändert | G 2022-003 |
+| 04.01.2022 | 01.08.2022 | § 14a Abs. 3 | geändert | G 2022-003 |
+| 04.01.2022 | 01.08.2022 | § 23a | Titel geändert | G 2022-003 |
+| 04.01.2022 | 01.08.2022 | § 23a Abs. 1 | geändert | G 2022-003 |
+| 04.01.2022 | 01.08.2022 | § 23a Abs. 2 | geändert | G 2022-003 |
+| 04.01.2022 | 01.08.2022 | § 24 Abs. 1 | geändert | G 2022-003 |
+| 04.01.2022 | 01.08.2022 | § 24 Abs. 3 | geändert | G 2022-003 |
+| 04.01.2022 | 01.08.2022 | § 33 | aufgehoben | G 2022-003 |
+| 04.01.2022 | 01.08.2022 | § 33a | eingefügt | G 2022-003 |
