@@ -3,7 +3,7 @@ canton: "LU"
 nr: "409"
 title: "Verordnung über die Sonderschulung"
 link: "https://srl.lu.ch/app/de/texts_of_law/409"
-version_date: "2021-02-01"
+version_date: "2022-08-01"
 type: "Verordnung"
 adopted: "2007-12-11"
 in_force_since: "2005-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Sonderschulung
 
-vom 11.12.2007 (Stand 01.02.2021)
+vom 11.12.2007 (Stand 01.08.2022)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -30,7 +30,7 @@ beschliesst:
 
 <sup>1</sup> Als Sonderschulung gelten
 
-- a. heilpädagogische Früherziehung,
+- a. heilpädagogische Früherziehung sowie Betreuung und Förderung von Kindern mit Behinderung in familienergänzenden Betreuungsangeboten (KITAplus),
 - b. Unterricht und pädagogisch-therapeutische Massnahmen in Sonderschulen,
 - c. integrative Sonderschulung und pädagogisch-therapeutische Massnahmen in Regelklassen,
 - d. sonderpädagogischer Einzelunterricht und psychotherapeutische Massnahmen.
@@ -116,6 +116,8 @@ beschliesst:
 ### § 15 Heilpädagogische Früherziehung <a id="art-15"></a>
 
 <sup>1</sup> Heilpädagogische Früherziehung dient der Frühförderung von Kindern mit einer bestehenden oder drohenden Behinderung von Geburt bis zum Eintritt in den Kindergarten beziehungsweise in die Basisstufe. Die heilpädagogische Früherziehung sowie die Förderung und Unterstützung von Kindern mit Behinderung in den Bereichen Hören und Sehen werden von der Fachstelle für Früherziehung und Integrative Sonderschulung angeboten.
+
+<sup>1<sup>bis</sup></sup> Die Fachstelle berät Fachpersonen bei der Betreuung und Förderung von Kindern mit Behinderung in familienergänzenden Betreuungsangeboten (KITAplus).
 
 <sup>2</sup> …
 
@@ -232,7 +234,7 @@ beschliesst:
 
 <sup>4<sup>bis</sup></sup> Beim nachobligatorischen Überbrückungsangebot werden 10 Prozent der zur Verfügung stehenden Lektionen abgezogen.
 
-<sup>5</sup> Die Dienststelle Volksschulbildung kann für betreuungsintensive Lernende im Einzelfall zusätzliche Pensen bewilligen.
+<sup>5</sup> Die Dienststelle Volksschulbildung kann für betreuungsintensive Lernende pauschal zusätzliche Pensen bewilligen. Im Bereich Körper, Motorik, Gesundheit sowie im Bereich Sprachentwicklung kann sie im Einzelfall zusätzliche Pensen bewilligen.
 
 ## 6 Rahmenbedingungen bei integrativer Sonderschulung
 
@@ -289,6 +291,10 @@ beschliesst:
 <sup>2</sup> Sind für die Einhaltung der maximalen Klassengrösse besondere Massnahmen notwendig, wird eine zusätzliche Pauschale bis zur Höhe von zwei Lektionen ausgerichtet.
 
 <sup>3</sup> Wird die maximale Klassengrösse überschritten, wird pro Kind eine zusätzliche Lektion abgegolten. Es werden maximal 4 Lektionen entschädigt.
+
+### § 30b Beiträge für die familienergänzenden Betreuungsangebote <a id="art-30b"></a>
+
+<sup>1</sup> Kanton und Gemeinden bezahlen je hälftig die behinderungsbedingten Mehrkosten für die Betreuung von Kindern in familienergänzenden Betreuungsangeboten (KITAplus) sowie die Kosten der Beratung der Fachpersonen in solchen Betreuungsangeboten. Die Aufteilung des Gemeindebeitrages richtet sich nach § 29.
 
 ### § 31 Abgeltung für die Sonderschulung in Privatschulen <a id="art-31"></a>
 
@@ -445,3 +451,7 @@ G 2007 506
 | 15.12.2020 | 01.02.2021 | § 24 Abs. 1 | geändert | G 2020-102 |
 | 15.12.2020 | 01.02.2021 | § 25 Abs. 1 | geändert | G 2020-102 |
 | 15.12.2020 | 01.02.2021 | § 32 Abs. 1 | geändert | G 2020-102 |
+| 04.01.2022 | 01.08.2022 | § 1 Abs. 1, a. | geändert | G 2022-003 |
+| 04.01.2022 | 01.08.2022 | § 15 Abs. 1<sup>bis</sup> | eingefügt | G 2022-003 |
+| 04.01.2022 | 01.08.2022 | § 23 Abs. 5 | geändert | G 2022-003 |
+| 04.01.2022 | 01.08.2022 | § 30b | eingefügt | G 2022-003 |
