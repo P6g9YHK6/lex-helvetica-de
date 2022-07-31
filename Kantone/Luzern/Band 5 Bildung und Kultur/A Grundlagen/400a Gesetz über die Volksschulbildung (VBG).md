@@ -4,7 +4,7 @@ nr: "400a"
 title: "Gesetz über die Volksschulbildung"
 short: "VBG"
 link: "https://srl.lu.ch/app/de/texts_of_law/400a"
-version_date: "2020-08-01"
+version_date: "2022-08-01"
 type: "Gesetz"
 adopted: "1999-03-22"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (VBG)
 
-vom 22.03.1999 (Stand 01.08.2020)
+vom 22.03.1999 (Stand 01.08.2022)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -92,6 +92,8 @@ beschliesst:
 
 <sup>3</sup> Die Sonderschulung gewährleistet die individuelle Bildung, Förderung, Erziehung und Pflege von Kindern und Jugendlichen mit Behinderung.
 
+<sup>3<sup>bis</sup></sup> Sie umfasst auch die heilpädagogische Frühförderung sowie die Betreuung und Förderung von Kindern mit Behinderung in familienergänzenden Betreuungsangeboten.
+
 <sup>4</sup> Der Regierungsrat regelt die Sonderschulung in einer Verordnung.
 
 ### § 8 Förderangebote <a id="art-8"></a>
@@ -114,9 +116,10 @@ beschliesst:
 - a. schul- und kinderpsychologische Dienste,
 - b. schulärztliche und schulzahnärztliche Dienste (mit Prophylaxe),
 - c. pädagogisch-therapeutische Dienste,
-- d. Berufsberatung.
+- d. Berufsberatung,
+- e. Schulsozialarbeit.
 
-<sup>1<sup>bis</sup></sup> Den Lernenden kann bei Bedarf Schulsozialarbeit zur Verfügung gestellt werden.
+<sup>1<sup>bis</sup></sup> …
 
 <sup>2</sup> Für die schulärztlichen und die schulzahnärztlichen Dienste gelten die Bestimmungen des Gesundheitsgesetzes vom 13. September 2005[^art_9-1]. Der Regierungsrat regelt die anderen schulischen Dienste in einer Verordnung, insbesondere die Möglichkeit ihrer Inanspruchnahme durch Kinder im Vorschulalter und die Möglichkeit der Durchführung von Untersuchungen, Behandlungen und vorbeugenden Massnahmen.
 
@@ -532,6 +535,7 @@ beschliesst:
 - f. sorgt für die Sicherung und Weiterentwicklung der Schul- und Unterrichtsqualität,
 - g. informiert innerhalb der Schule und betreibt Öffentlichkeitsarbeit,
 - h. vertritt die Schule gegen aussen und sucht die Zusammenarbeit mit Institutionen ausserhalb der Schule und mit den Erziehungsberechtigten,
+- h<sup>bis</sup>. unterstützt und organisiert in Zusammenarbeit mit der Pädagogischen Hochschule Luzern die berufspraktische Ausbildung der Studierenden, indem sie an ihrer Schule Ausbildungsplätze mit qualifizierten Praxislehrpersonen zur Verfügung stellt,
 - i. bildet sich aus und weiter,
 - j. nimmt weitere vom Gemeinderat oder von der Bildungskommission übertragene Aufgaben wahr.
 
@@ -611,7 +615,7 @@ beschliesst:
 
 <sup>2</sup> Soweit angezeigt, klären die Gemeinden im Jahr vor dem freiwilligen Kindergartenjahr den Stand der Deutschkenntnisse der Kinder ab.
 
-<sup>3</sup> Die frühe Sprachförderung kann von den Gemeinden im Rahmen des ersten freiwilligen Kindergartenjahres, der bestehenden Strukturen der vorschulischen Angebote (z.B. Spielgruppe) oder in separat dafür errichteten Formen angeboten werden.
+<sup>3</sup> Die frühe Sprachförderung wird von den Gemeinden im Rahmen des ersten freiwilligen Kindergartenjahres, im Rahmen der bestehenden Strukturen der vorschulischen Angebote (z.B. Spielgruppe) oder in separat dafür errichteten Formen angeboten.
 
 <sup>4</sup> Die Gemeinden können von den Erziehungsberechtigten angemessene finanzielle Beiträge verlangen.
 
@@ -763,6 +767,10 @@ beschliesst:
 
 <sup>2</sup> Die Gemeinden haben die Sprachstandserhebung gemäss § 55a Absatz 2 spätestens ab 1. August 2018 durchzuführen.
 
+### § 67c Übergangsbestimmung der Änderung vom 10. Mai 2021 <a id="art-67c"></a>
+
+<sup>1</sup> Die Gemeinden haben die Schulsozialarbeit gemäss § 9 Absatz 1e und die frühe Sprachförderung gemäss § 55a Absatz 3 bis zum 1. August 2024 einzuführen.
+
 ### § 68 Inkrafttreten <a id="art-68"></a>
 
 <sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^art_68-1]
@@ -911,3 +919,10 @@ K 1999 745 | G 1999 429
 | 18.02.2019 | 01.01.2020 | § 61 Abs. 4 | aufgehoben | G 2019-017 |
 | 18.02.2019 | 01.01.2020 | § 61a | eingefügt | G 2019-017 |
 | 18.02.2019 | 01.01.2020 | § 62 Abs. 1 | geändert | G 2019-017 |
+| 10.05.2021 | 01.08.2022 | § 7 Abs. 3<sup>bis</sup> | eingefügt | G 2022-002 |
+| 10.05.2021 | 01.08.2022 | § 9 Abs. 1, d. | geändert | G 2022-002 |
+| 10.05.2021 | 01.08.2022 | § 9 Abs. 1, e. | eingefügt | G 2022-002 |
+| 10.05.2021 | 01.08.2022 | § 9 Abs. 1<sup>bis</sup> | aufgehoben | G 2022-002 |
+| 10.05.2021 | 01.08.2022 | § 48 Abs. 2, h<sup>bis</sup>. | eingefügt | G 2022-002 |
+| 10.05.2021 | 01.08.2022 | § 55a Abs. 3 | geändert | G 2022-002 |
+| 10.05.2021 | 01.08.2022 | § 67c | eingefügt | G 2022-002 |
