@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [IV B/51/5](IV%20B-51-5%20Schulordnung%20der%20Kaufm%C3%A4nnischen%20Berufsfachschule%20Glarus%20%28Schulordnung%20KBS%20Glarus%29.md) | Schulordnung der Kaufmännischen Berufsfachschule Glarus | Schulordnung KBS Glarus | 2002-08-01 | 2013-08-01 ([GL 2013 25](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/49/pdf_file)) |
 | [IV B/51/6](IV%20B-51-6%20Reglement%20%C3%BCber%20die%20Qualifikationsverfahren%20in%20der%20beruflichen%20Grundbildung.md) | Reglement über die Qualifikationsverfahren in der beruflichen Grundbildung |  | 1989-03-28 | 2009-03-01 |
 | [IV B/51/8](IV%20B-51-8%20Reglement%20%C3%BCber%20die%20Berufsmaturit%C3%A4t.md) | Reglement über die Berufsmaturität |  | 2000-08-01 | 2020-01-01 ([GL SBE 2019 41](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/378/pdf_file)) |
+| [IV B/51/9](IV%20B-51-9%20Schulordnung%20Bildungszentrum%20Gesundheit%20und%20Soziales%20%28Schulordnung%20BZGS%2C%20SOBZGS%29.md) | Schulordnung Bildungszentrum Gesundheit und Soziales | Schulordnung BZGS, SOBZGS | 2022-08-01 | 2022-08-01 ([GL SBE 2022 22](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/495/pdf_file)) |
 | [IV B/51/9/1](IV%20B-51-9-1%20Schulordnung%20der%20Pflegeschule%20Glarus.md) | Schulordnung der Pflegeschule Glarus |  | 2008-06-16 | 2008-06-16 |
 | [IV B/51/9/2](IV%20B-51-9-2%20Promotionsordnung%20f%C3%BCr%20die%20Ausbildung%20zur%20dipl.%20Pflegefachfrau%20HF%20oder%20zum%20dipl.%20Pflegefachmann%20HF%E2%80%A6.md) | Promotionsordnung für die Ausbildung zur dipl. Pflegefachfrau HF oder zum dipl. Pflegefachmann HF an der Pflegeschule Glarus |  | 2008-09-01 | 2020-09-01 |
 | [IV B/51/9/3](IV%20B-51-9-3%20Promotionsordnung%20der%20Pflegeschule%20Glarus%20f%C3%BCr%20den%20Ausbildungsgang%20zur%20Fachangestellten%20Gesundheit%E2%80%A6.md) | Promotionsordnung der Pflegeschule Glarus für den Ausbildungsgang zur Fachangestellten Gesundheit FAGE |  | 2006-05-07 | 2006-05-07 |
