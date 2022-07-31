@@ -3,7 +3,7 @@ canton: "BL"
 nr: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 link: "https://bl.clex.ch/app/de/texts_of_law/100"
-version_date: "2022-02-14"
+version_date: "2022-08-01"
 type: "Verfassung"
 adopted: "1984-05-17"
 in_force_since: "2005-06-06"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verfassung des Kantons Basel-Landschaft
 
-Vom 17.05.1984 (Stand 14.02.2022)
+Vom 17.05.1984 (Stand 01.08.2022)
 
 Das Baselbieter Volk,
 
@@ -117,9 +117,9 @@ gibt sich folgende Verfassung:[^preamble-1]
 
 #### § 10 Eingaben an Behörden <a id="art-10"></a>
 
-<sup>1</sup> Jeder kann ohne Nachteil Petitionen und andere Eingaben an die Behörden richten. Diese antworten innert angemessener Frist.
+<sup>1</sup> Jede Person kann ohne Nachteil Petitionen und andere Eingaben an die Behörden richten. Diese antworten innert angemessener Frist.
 
-<sup>2</sup> Jeder kann an den Ombudsman gelangen.
+<sup>2</sup> Jede Person kann an die Ombudsperson gelangen.
 
 #### § 11 Rückwirkungsverbot <a id="art-11"></a>
 
@@ -512,7 +512,7 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 #### § 51 Unvereinbarkeit <a id="art-51"></a>
 
-<sup>1</sup> Die Mitglieder des Landrates und des Regierungsrates, der Ombudsman, die Richterinnen und Richter sowie Gerichtsschreiberinnen und Gerichtsschreiber des Kantonsgerichts können nur einer dieser Behörden angehören.
+<sup>1</sup> Die Mitglieder des Landrats und des Regierungsrats, die Ombudsperson, die Richterinnen und Richter sowie Gerichtsschreiberinnen und Gerichtsschreiber des Kantonsgerichts können nur einer dieser Behörden angehören.
 
 <sup>2</sup> Richterinnen und Richter sowie Gerichtsschreiberinnen und Gerichtsschreiber der erstinstanzlichen Gerichte, Mitglieder von Behörden selbständiger kantonaler Betriebe sowie höhere Mitarbeiterinnen und Mitarbeiter der Staatsverwaltung können dem Landrat nicht angehören.
 
@@ -636,7 +636,7 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 - b. übt die Mitwirkungsrechte aus, die den Kantonen in der Bundesverfassung eingeräumt werden,
 - c. entscheidet Kompetenzkonflikte, soweit nicht ein Gericht dafür zuständig ist,
 - d. regelt die vom Kanton ausgerichteten Besoldungen, Pensionen und Ruhegehälter,
-- e. wählt den Regierungspräsidenten und den Vizepräsidenten für ein Jahr sowie die Präsidenten, Vizepräsidenten und die übrigen Mitglieder der kantonalen Gerichte, den Landschreiber, den Ombudsman und die eidgenössischen Geschworenen für eine Amtsperiode,
+- e. wählt das Regierungspräsidium und das Vizepräsidium für ein Jahr sowie die Präsidien, Vizepräsidien und übrigen Mitglieder der kantonalen Gerichte, die Landschreiberin oder den Landschreiber sowie die Ombudsperson für eine Amtsperiode,
 - f. verleiht das Kantonsbürgerrecht an Ausländer,
 - g. übt das Recht der Begnadigung und der Amnestieerteilung aus.
 
@@ -840,25 +840,25 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 <sup>4</sup> Das Gesetz regelt Voraussetzungen und Zuständigkeit für die Wahl von ausserordentlichen Mitgliedern der Gerichte.
 
-### 5.5 Ombudsman
+### 5.5 Ombudsperson
 
-#### § 88 Stellung und Unabhängigkeit <a id="art-88"></a>
+#### § 88 Stellung, Unabhängigkeit und Unvereinbarkeit <a id="art-88"></a>
 
-<sup>1</sup> Der Ombudsman wacht über die Rechtmässigkeit, Korrektheit und Zweckmässigkeit der Verwaltung in Kanton und Gemeinden sowie der Justizverfahren.
+<sup>1</sup> Die Ombudsperson wacht über die Rechtmässigkeit und Zweckmässigkeit der Verwaltungshandlungen in Kanton und Gemeinden sowie der Justizverfahren.
 
-<sup>2</sup> Er ist nicht an Weisungen anderer Behörden gebunden.
+<sup>2</sup> Die Ombudsperson nimmt ihre Aufgaben unabhängig wahr. Sie ist nicht an Weisungen anderer Behörden gebunden.
 
-<sup>3</sup> Sein Amt ist nicht vereinbar mit der Ausübung eines anderen Berufes oder Gewerbes oder einer leitenden Stellung in einer politischen Partei.
+<sup>3</sup> Unvereinbarkeiten regelt das Gesetz.
 
 #### § 89 Aufgaben <a id="art-89"></a>
 
-<sup>1</sup> Der Ombudsman gibt seine Ansicht über die von ihm untersuchten Angelegenheiten in geeigneter Weise bekannt und wirkt in erster Linie auf ein gütliches Einvernehmen hin.
+<sup>1</sup> Die Ombudsperson gibt ihre Ansicht über die untersuchten Angelegenheiten in geeigneter Weise bekannt und wirkt in erster Linie auf ein gütliches Einvernehmen hin.
 
-<sup>2</sup> Er kann Beanstandungen anbringen, auf Mängel des geltenden Rechts hinweisen und Empfehlungen abgeben. Rechtsakte kann er weder ändern noch aufheben.
+<sup>2</sup> Die Ombudsperson kann Beanstandungen anbringen, auf Mängel des geltenden Rechts hinweisen und Empfehlungen abgeben. Rechtsakte kann sie weder ändern noch aufheben.
 
-<sup>3</sup> Er ist befugt, Akten einzusehen und alle erforderlichen Auskünfte zu verlangen. Er unterliegt der gleichen Geheimhaltungspflicht wie die entsprechenden Behörden oder Mitarbeiterinnen und Mitarbeiter.
+<sup>3</sup> Die Ombudsperson ist befugt, Akten einzusehen und alle erforderlichen Auskünfte zu verlangen. Sie unterliegt der gleichen Geheimhaltungspflicht wie die entsprechenden Behörden oder Mitarbeiterinnen und Mitarbeiter.
 
-<sup>4</sup> Er erstattet dem Landrat mindestens jährlich Bericht.
+<sup>4</sup> Die Ombudsperson erstattet dem Landrat mindestens jährlich Bericht.
 
 ## 6 Öffentliche Aufgaben
 
@@ -1424,7 +1424,7 @@ Fundstelle: GS 29.276
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/10649)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/15837)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
@@ -1552,3 +1552,17 @@ Fundstelle: GS 29.276
 | 13.02.2022 | 14.02.2022 | § 30 Abs. 1, Bst. d. | geändert | GS 2022.029 |
 | 13.02.2022 | 14.02.2022 | § 31 Abs. 1, Bst. c. | geändert | GS 2022.029 |
 | 13.02.2022 | 14.02.2022 | Anhang 1 | Inhalt geändert | GS 2022.029 |
+| 15.05.2022 | 01.08.2022 | § 10 Abs. 1 | geändert | GS 2022.063 |
+| 15.05.2022 | 01.08.2022 | § 10 Abs. 2 | geändert | GS 2022.063 |
+| 15.05.2022 | 01.08.2022 | § 51 Abs. 1 | geändert | GS 2022.063 |
+| 15.05.2022 | 01.08.2022 | § 67 Abs. 1, Bst. e. | geändert | GS 2022.063 |
+| 15.05.2022 | 01.08.2022 | Titel 5.5 | geändert | GS 2022.063 |
+| 15.05.2022 | 01.08.2022 | § 88 | Titel geändert | GS 2022.063 |
+| 15.05.2022 | 01.08.2022 | § 88 Abs. 1 | geändert | GS 2022.063 |
+| 15.05.2022 | 01.08.2022 | § 88 Abs. 2 | geändert | GS 2022.063 |
+| 15.05.2022 | 01.08.2022 | § 88 Abs. 3 | geändert | GS 2022.063 |
+| 15.05.2022 | 01.08.2022 | § 89 Abs. 1 | geändert | GS 2022.063 |
+| 15.05.2022 | 01.08.2022 | § 89 Abs. 2 | geändert | GS 2022.063 |
+| 15.05.2022 | 01.08.2022 | § 89 Abs. 3 | geändert | GS 2022.063 |
+| 15.05.2022 | 01.08.2022 | § 89 Abs. 4 | geändert | GS 2022.063 |
+| 15.05.2022 | 01.08.2022 | Anhang 1 | Inhalt geändert | GS 2022.063 |
