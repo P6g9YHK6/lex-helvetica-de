@@ -4,7 +4,7 @@ nr: "74"
 title: "Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 short: "BOL"
 link: "https://srl.lu.ch/app/de/texts_of_law/74"
-version_date: "2020-08-01"
+version_date: "2022-08-01"
 type: "Anderes"
 adopted: "2005-05-02"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (BOL)
 
-vom 02.05.2005 (Stand 01.08.2020)
+vom 02.05.2005 (Stand 01.08.2022)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -78,7 +78,7 @@ beschliesst:
 
 ### § 2 Funktionsgruppen <a id="art-2"></a>
 
-<sup>1</sup> Die Lohnklassen, die Funktionen und Schulstufen und die Funktionsgruppen werden einander unter Vorbehalt von Absatz 2 wie folgt zugeordnet:
+<sup>1</sup> Die Lohnklassen, die Funktionen und Schulstufen und die Funktionsgruppen werden einander unter Vorbehalt der Absätze 2 und 3 wie folgt zugeordnet:
 
 | Funktionsgruppe | Funktionen und Schulstufen | Lohnklassen |
 |---|---|---|
@@ -89,6 +89,8 @@ beschliesst:
 | E | Musikschullehrpersonen kommunale Musikschulen | 18–20 |
 
 <sup>2</sup> An der Universität sind der Rektor oder die Rektorin, die Dekaninnen und Dekane, die Professorinnen und Professoren und die weiteren Dozierenden den Lohnklassen 26–35 zugeordnet. Der Regierungsrat regelt auf Antrag des Universitätsrates das Nähere.
+
+<sup>3</sup> An der Pädagogischen Hochschule Luzern sind der Rektor oder die Rektorin, die Prorektorinnen oder Prorektoren, die Dozierenden mit und ohne Führungsaufgaben, die Lehrpersonen im Hochschuldienst sowie die Instrumentallehrpersonen den Lohnklassen 22–35 zugeordnet. Der Regierungsrat regelt auf Antrag des Rates der Pädagogischen Hochschule Luzern das Nähere.
 
 ### § 3 … <a id="art-3"></a>
 
@@ -125,3 +127,5 @@ K 2005 1122 | G 2005 117
 | 12.09.2011 | 01.01.2012 | § 2 | geändert | G 2011 287 |
 | 12.09.2011 | 01.01.2012 | § 3 | aufgehoben | G 2011 287 |
 | 18.02.2019 | 01.08.2020 | § 2 Abs. 1, Tabelle, "E" | eingefügt | G 2019-018 |
+| 16.05.2022 | 01.08.2022 | § 2 Abs. 1 | geändert | G 2022-028 |
+| 16.05.2022 | 01.08.2022 | § 2 Abs. 3 | eingefügt | G 2022-028 |
