@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [BeE 730.150](BeE%20730.150%20Spezielle%20Bauvorschriften-Bebauungspl%C3%A4ne.md) | Spezielle Bauvorschriften / Bebauungspläne |  | 2010-01-15 | 2010-01-15 |
+| [BeE 730.150](BeE%20730.150%20Spezielle%20Bauvorschriften-Bebauungspl%C3%A4ne.md) | Spezielle Bauvorschriften / Bebauungspläne |  | 2010-01-15 | 2022-08-08 |
 | [BeE 730.500](BeE%20730.500%20Reglement%20betreffend%20die%20Verwendung%20des%20Ertrages%20aus%20Mehrwertabgaben%20%28Fondsreglement%20Mehrwertabgabe%29.md) | Reglement betreffend die Verwendung des Ertrages aus Mehrwertabgaben | Fondsreglement Mehrwertabgabe | 2006-04-25 | 2006-04-25 |
 | [BeE 731.150.188](BeE%20731.150.188%20Bebauungsplan%20188%20-%20Bettingen%20Bebauungsplan%20Dorf%20%28Gebiet%2C%20BP%20188%29.md) | Bebauungsplan 188: Bettingen Bebauungsplan Dorf (Gebiet) | BP 188 | 2010-01-15 | 2010-01-15 |
 | [BeE 731.150.189](BeE%20731.150.189%20Bebauungsplan%20189%20-%20Bettingen%20Bebauungsplan%20Chrischona%20%28Gebiet%2C%20BP%20189%29.md) | Bebauungsplan 189: Bettingen Bebauungsplan Chrischona (Gebiet) | BP 189 | 2010-01-15 | 2010-01-15 |
