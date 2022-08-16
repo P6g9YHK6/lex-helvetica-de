@@ -3,81 +3,109 @@ canton: "GL"
 nr: "VII A/1/4"
 title: "Kantonaler Richtplan Glarus 2018 - Plan"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-A.1.4"
-version_date: "2012-10-24"
-stale: true
-current_version_date: "2016-06-01"
+version_date: "2022-08-17"
 type: "Anderes"
 adopted: "2018-10-30"
 in_force_since: "2007-12-18"
 source_format: "pdf"
 ---
 
-# Kanton Glarus
+## Bau und Umwelt Raumentwicklung und Geoinformation
 
-## /
+## Kantonaler Richtplan 2018
 
-## Kantonaler Kantonaler
+## Stand: 17. August 2022
 
-## "
+## Legende
 
-## Richtplan Richtplan Teilbereich Energie Teilbereich Energie
+## S) Siedlung
 
-## 1: 50`000
+| Ausgangslage | Richtplaninhalt | Kapitel |
+|---|---|---|
+| Siedlungsgebiet | S3 |
+| Hauptzentrum | S1 |
+| Gemeindezentrum | S1 |
+| Langfristige Siedlungsgrenze | S3 |
+| Strategischer Entwicklungsschwerpunkt Arbeiten | S4 |
+| Entwicklungsschwerpunkt Arbeiten | S4 |
+| Publikumsintensive Einrichtung | S5 |
+| Ortsbild von nationaler und kantonaler Bedeutung | S6 |
+| Ortsbild von kommunaler Bedeutung | S6 |
 
-## "
+## V) Verkehr
 
-Genehmigungsexemplar
+| Ausgangslage | Richtplaninhalt | Kapitel |
+|---|---|---|
 
-Vom Regierungsrat erlassen: 16.11.2010 und 4.9.2012
+Nationalstrasse
 
-## "
+Anpassung Nationalstrasse V3
 
-Vom Landrat genehmigt und in Kraft gesetzt: 24.08.2011 und 24.10.2012
+Kantonsstrasse
 
-Vom Bundesrat genehmigt:  31.10.2013
+Ergänzung Kantonsstrasse V3
 
-## "
+Schienennetz, Bahnhof/Haltestelle
 
-Plan Nr.: 4385 - d Format: 89/84 Gez.: KOB Gepr.: AP Datum: 05.08.2009 Revision: d). 15.08.2012
+Ergänzung Schienennetz V2
 
-## "
+Bergbahn/Touristische Transportanlage
 
-## Legende:
+Bergbahn/Touristische Transportanlage geplant V2, T2, T3
 
-## Positivgebiet Wärmenutzung aus Grundwasser (Grundwasser erhärtet) (E2-4/4) Positivgebiet Wärmenutzung aus Grundwasser (Grundwasser vermutet) (E2-4/4) Grundwasserschutzzone keine Wärmenutzung aus Untergrund zulässig (E2-4/4)
+Hauptanschlusspunkt Strasse V1
 
-## "
+Hauptanschlusspunkt öffentlicher Verkehr V1
 
-## Ausschlussgebiet für neue Wasserkraftanlagen (E2-5/1)
+Flugplatz/Gebirgslandeplatz V5
 
-## "
+Bootshafen V6
 
-## Vorranggebiet Natur- und Landschaftsschutz
+## N) Natur und Landschaft
 
-## "
+| Ausgangslage | Richtplaninhalt | Kapitel |
+|---|---|---|
+| Biotop von nationaler Bedeutung | N2 |
+| UNESCO-Weltnaturerbe | N2 |
+| Bundesinventar der Landschaften und Naturdenkmäler (BLN) | N2 |
+| Landschaft von regionaler Bedeutung | N2 |
+| Vorranggebiet Landwirtschaft | N3 |
+| Fruchtfolgefläche | N3 |
+| Eidgenössisches Jagdbanngebiet | N4 |
+| Wildruhezone | N4 |
 
-## Einschränkung für neue Wasserkraftanlagen (E2-5/1) Wasserkraftnutzung Linth und Sernf gem. spezieller Regelung (E2-5/2) Intressengebiet Windenergienutzung, Zwischenergebnis (E2-4/3)
+N4 Wildtierkorridor
 
-## Erdgastransportleitung (E2.3)
+N5 Gewässerrevitalisierung
 
-## Elektrische Übertragungsleitung, bestehend (E2.2)
+## T) Tourismus
 
-## Elektrische Übertragungsleitung, geplant (E2.2)
+| Ausgangslage | Richtplaninhalt | Kapitel |
+|---|---|---|
+| Touristisches Intensiverholungsgebiet | T2 |
+| Erweiterung touristisches Intensiverholungsgebiet | T2 |
+| Golfplatz | T4 |
 
-## KVA (E2.4)
+## E) Übrige Raumnutzungen
 
-## ARA (E2.4)
+| Ausgangslage | Richtplaninhalt | Kapitel |
+|---|---|---|
+| Grundwasserschutzzone/Grundwasserschutzareal | E1 |
+| Wasserkraftwerk über 10MW Leistung | E2 |
+| Elektrische Übertragungsleitung | E2 |
+| Erdgastransportleitung | E2 |
+| Positivgebiet Wärmenutzung aus Grundwasser | E2 |
+| Standort Windenergieanlage | E2 |
+| Deponie | E4 |
+| Abbaugebiet | E5 |
+| Militärischer Schiessplatz | E6 |
 
-## Abwärmequellen (Industrie, Kraftwerke) (E2.4)
+Zivile Schiessanlage E6
 
-## "
+## Orientierender Planinhalt
 
-## Wasserkraftwerk > 10 MW, bestehend (E2.5)
+Gemeindegrenzen
 
-## X
+Hintergrundkarte: Swiss Map Raster 50 © Bundesamt für Landestopografie swisstopo
 
-## Wasserkraftwerk > 10 MW, geplant/in Bau (E2.5)
-
-## Y
-
-## Kantonsgrenze
+Geodaten: Kanton Glarus
