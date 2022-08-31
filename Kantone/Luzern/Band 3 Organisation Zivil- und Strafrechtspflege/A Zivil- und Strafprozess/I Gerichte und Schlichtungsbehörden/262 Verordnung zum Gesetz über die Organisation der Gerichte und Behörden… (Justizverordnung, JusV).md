@@ -4,7 +4,7 @@ nr: "262"
 title: "Verordnung zum Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 short: "Justizverordnung, JusV"
 link: "https://srl.lu.ch/app/de/texts_of_law/262"
-version_date: "2021-09-01"
+version_date: "2022-09-01"
 type: "Verordnung"
 adopted: "2013-03-26"
 in_force_since: "2004-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Justizverordnung, JusV)
 
-vom 26.03.2013 (Stand 01.09.2021)
+vom 26.03.2013 (Stand 01.09.2022)
 
 Das Kantonsgericht des Kantons Luzern,
 
@@ -618,7 +618,7 @@ beschliesst:
 
 ###### § 62 Verhältnis Richterinnen und Richter–Gerichtsschreiberinnen und Gerichtsschreiber <a id="art-62"></a>
 
-<sup>1</sup> Das Verhältnis der Stellenprozente zwischen Richterstellen (ohne Einrechnung der Abteilungspräsidentinnen und -präsidenten) und Gerichtsschreiberstellen soll an den Bezirksgerichten grundsätzlich 1:1 betragen.
+<sup>1</sup> An den Bezirksgerichten wird ein Verhältnis der Stellenprozente zwischen Richterstellen und Gerichtsschreiberstellen von 1:1 angestrebt.
 
 <sup>2</sup> Die Gruppe erstinstanzliche Gerichte kann Abweichungen von bis zu 50 Stellenprozenten pro Gericht selbständig vornehmen. Sie hat dabei die Budgetlimiten zu beachten.
 
