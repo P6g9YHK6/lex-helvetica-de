@@ -2,17 +2,16 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [700.1](700.1%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 2006-01-01 | 2021-11-01 |
+| [700.1](700.1%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 2006-01-01 | 2022-09-01 |
 | [700.2](700.2%20Allgemeine%20Bauverordnung%20%28ABV%29.md) | Allgemeine Bauverordnung | ABV | 2004-01-01 | 2021-08-01 |
-| [700.21](700.21%20Besondere%20Bauverordnung%20I%20%28BBV%20I%29.md) | Besondere Bauverordnung I | BBV I | 2005-07-01 | 2020-11-01 |
-| [700.211](700.211%20Befreiung%20von%20l%C3%BCftungstechnischen%20Anlagen%20von%20der%20Pflicht%20zur%20Nachr%C3%BCstung%E2%80%A6%20%28WDV%29.md) | Befreiung von lüftungstechnischen Anlagen von der Pflicht zur Nachrüstung mit Wärmerückgewinnungseinrichtungen | WDV | 1997-07-22 | 1997-07-22 |
-| [700.212](700.212%20Verordnung%20der%20Baudirektion%20%C3%BCber%20energetische%20Anforderungen%20bei%20Klima-%2C%20Bel%C3%BCftungs%E2%80%A6.md) | Verordnung der Baudirektion über energetische Anforderungen bei Klima-, Belüftungs- und Beleuchtungsanlagen |  | 2013-06-01 | 2013-06-01 |
+| [700.21](700.21%20Besondere%20Bauverordnung%20I%20%28BBV%20I%29.md) | Besondere Bauverordnung I | BBV I | 2005-07-01 | 2022-09-01 |
+| [700.211](700.211%20W%C3%A4rmed%C3%A4mmvorschriften%20%28WDV%29.md) | Wärmedämmvorschriften | WDV | 1997-07-22 | 2022-09-01 |
 | [700.22](700.22%20Besondere%20Bauverordnung%20II%20%28BBV%20II%29.md) | Besondere Bauverordnung II | BBV II | 1997-10-01 | 2017-03-01 |
 | [700.3](700.3%20Sondergebrauchsverordnung%20%28SGV%29.md) | Sondergebrauchsverordnung | SGV | 1996-06-01 | 2019-04-01 |
 | [700.4](700.4%20Verkehrserschliessungsverordnung%20%28VErV%29.md) | Verkehrserschliessungsverordnung | VErV | 1987-01-01 | 2020-06-01 |
