@@ -3,7 +3,7 @@ canton: "LU"
 nr: "444"
 title: "Reglement über die Berufsmaturität"
 link: "https://srl.lu.ch/app/de/texts_of_law/444"
-version_date: "2021-01-01"
+version_date: "2022-09-01"
 type: "Reglement"
 adopted: "2013-07-02"
 in_force_since: "2006-08-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Reglement über die Berufsmaturität
 
-vom 02.07.2013 (Stand 01.01.2021)
+vom 02.07.2013 (Stand 01.09.2022)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -143,11 +143,17 @@ beschliesst:
 
 ### § 13 Aufnahme in Angebote nach Abschluss der beruflichen Grundbildung <a id="art-13"></a>
 
-<sup>1</sup> Die Aufnahme in ein Angebot nach Abschluss der beruflichen Grundbildung setzt das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik voraus.
+<sup>1</sup> Die Aufnahme in ein Angebot nach Abschluss der beruflichen Grundbildung setzt ein bestandenes Aufnahmeverfahren voraus.
 
-<sup>2</sup> Die Aufnahme in ein Angebot mit der Ausrichtung Wirtschaft und Dienstleistungen setzt ein bestandenes Aufnahmeverfahren voraus. Die Dienststelle Berufs- und Weiterbildung legt die Voraussetzungen für die prüfungsfreie Aufnahme fest. Ist eine Aufnahmeprüfung zu absolvieren, setzt sich diese aus den Fächern Deutsch, Französisch, Englisch, Mathematik, Finanz- und Rechnungswesen sowie Wirtschaft und Recht zusammen.
+<sup>1<sup>bis</sup></sup> Voraussetzung für die Aufnahme ist, unter Vorbehalt der Absätze 2 und 3,
 
-<sup>3</sup> Die Aufnahme in ein Angebot mit der Ausrichtung Gestaltung und Kunst setzt das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik sowie einer gestalterischen Eignungsprüfung voraus.
+- a. das Erlangen eines eidgenössischen Fähigkeitszeugnisses (EFZ) im letzten Kalenderjahr vor dem Eintritt mit einer Gesamtnote von mindestens 5,0,
+- b. sofern im Zeitpunkt des Aufnahmeentscheids das EFZ noch nicht vorliegt, das Erzielen einer Zulassungsnote von 5,0, die sich analog zum Qualifikationsverfahren aus den Noten der beruflichen Grundbildung bis zum Ende des ersten Semesters des letzten Schuljahres errechnet, oder
+- c. das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik.
+
+<sup>2</sup> Für die Aufnahme in ein Angebot mit der Ausrichtung Wirtschaft und Dienstleistungen legt die Dienststelle Berufs- und Weiterbildung die Voraussetzungen für die prüfungsfreie Aufnahme fest. Ist eine Aufnahmeprüfung zu absolvieren, setzt sich diese aus den Fächern Deutsch, Französisch, Englisch, Mathematik, Finanz- und Rechnungswesen sowie Wirtschaft und Recht zusammen.
+
+<sup>3</sup> Die Aufnahme in ein Angebot mit der Ausrichtung Gestaltung und Kunst setzt zudem eine bestandene gestalterische Eignungsprüfung voraus.
 
 <sup>4</sup> Die ausserordentliche Aufnahme ist probeweise möglich. Im Übrigen gelten die Voraussetzungen und das Verfahren für die ordentliche Aufnahme sinngemäss.
 
@@ -339,3 +345,7 @@ G 2013 296
 | 12.11.2019 | 01.01.2020 | § 22a | eingefügt | G 2019-050 |
 | 25.08.2020 | 01.01.2021 | § 2 Abs. 3 | geändert | G 2020-070 |
 | 25.08.2020 | 01.01.2021 | § 12 Abs. 6 | eingefügt | G 2020-070 |
+| 05.07.2022 | 01.09.2022 | § 13 Abs. 1 | geändert | G 2022-038 |
+| 05.07.2022 | 01.09.2022 | § 13 Abs. 1<sup>bis</sup> | eingefügt | G 2022-038 |
+| 05.07.2022 | 01.09.2022 | § 13 Abs. 2 | geändert | G 2022-038 |
+| 05.07.2022 | 01.09.2022 | § 13 Abs. 3 | geändert | G 2022-038 |
