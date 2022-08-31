@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [930.1](930.1%20Gesetz%20%C3%BCber%20die%20Gewerbepolizei.md) | Gesetz über die Gewerbepolizei |  | 2002-11-01 | 2019-01-01 ([VS 2018-068](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/522/pdf_file)) |
+| [930.1](930.1%20Gesetz%20%C3%BCber%20die%20Gewerbepolizei.md) | Gesetz über die Gewerbepolizei |  | 2002-11-01 | 2022-09-01 ([VS 2022-032](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1770/pdf_file)) |
 | [930.100](930.100%20Verordnung%20betreffend%20das%20Gesetz%20%C3%BCber%20die%20Gewerbepolizei.md) | Verordnung betreffend das Gesetz über die Gewerbepolizei |  | 1986-01-01 | 2016-01-01 |
 | [931.1](931.1%20Gesetz%20%C3%BCber%20die%20Bergwerke%20und%20Steinbr%C3%BCche.md) | Gesetz über die Bergwerke und Steinbrüche |  | 1997-01-01 | 1997-01-01 |
 | [932.1](932.1%20Gesetz%20%C3%BCber%20die%20Prostitution%20%28GPr%29.md) | Gesetz über die Prostitution | GPr | 2016-01-01 | 2016-01-01 |
