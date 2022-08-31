@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -27,3 +27,4 @@
 | [614.159.20](614.159.20%20Steuerverordnung%20Nr.%2020%20-%20Anpassung%20von%20Tarifstufen%2C%20allgemeinen%20Abz%C3%BCgen%20und%20Sozialabz%C3%BCgen%E2%80%A6.md) | Steuerverordnung Nr. 20: Anpassung von Tarifstufen, allgemeinen Abzügen und Sozialabzügen an die Teuerung |  | 1997-01-01 | 2009-01-01 |
 | [614.159.21](614.159.21%20Steuerverordnung%20Nr.%2021%20-%20Elektronisches%20Einreichen%20der%20Steuererkl%C3%A4rung.md) | Steuerverordnung Nr. 21: Elektronisches Einreichen der Steuererklärung |  | 2020-01-01 | 2020-01-01 ([SO GS 2019, 42](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1296/pdf_file)) |
 | [614.159.22](614.159.22%20Steuerverordnung%20Nr.%2022%20-%20Elektronische%20Zustellung%20von%20Verf%C3%BCgungen%20und%20Rechnungen.md) | Steuerverordnung Nr. 22: Elektronische Zustellung von Verfügungen und Rechnungen |  | 2021-08-01 | 2021-08-01 ([SO GS 2021, 20](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1432/pdf_file)) |
+| [614.159.23](614.159.23%20Steuerverordnung%20Nr.%2023%20-%20Einheitsbezug.md) | Steuerverordnung Nr. 23: Einheitsbezug |  | 2022-09-01 | 2022-09-01 ([SO GS 2022, 26](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1505/pdf_file)) |
