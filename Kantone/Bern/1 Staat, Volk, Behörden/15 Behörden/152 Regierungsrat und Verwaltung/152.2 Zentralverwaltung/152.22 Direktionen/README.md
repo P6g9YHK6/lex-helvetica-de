@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -15,8 +15,9 @@
 | [152.221.121.1](152.221.121.1%20Verordnung%20%C3%BCber%20die%20Fachkommissionen%20%28Fachkommissionenverordnung%2C%20FKV%29.md) | Verordnung über die Fachkommissionen | Fachkommissionenverordnung, FKV | 2002-01-01 | 2021-08-01 |
 | [152.221.121.2](152.221.121.2%20Direktionsverordnung%20%C3%BCber%20die%20Delegation%20von%20Befugnissen%20der%20Gesundheits-%2C%20Sozial%E2%80%A6%20%28DelDV%20GSI%29.md) | Direktionsverordnung über die Delegation von Befugnissen der Gesundheits-, Sozial- und Integrationsdirektion | DelDV GSI | 2006-05-01 | 2021-08-01 ([BE 21-058](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3919/pdf_file)) |
 | [152.221.121.5](152.221.121.5%20Verordnung%20%C3%BCber%20das%20Sanit%C3%A4tskollegium.md) | Verordnung über das Sanitätskollegium |  | 2006-01-01 | 2021-03-01 |
-| [152.221.131](152.221.131%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20die%20Aufgaben%20der%20Direktion%E2%80%A6%20%28Organisationsverordnung%20DIJ%2C%20OrV%20DIJ%29.md) | Verordnung über die Organisation und die Aufgaben der Direktion für Inneres und Justiz | Organisationsverordnung DIJ, OrV DIJ | 2005-08-01 | 2022-05-01 ([BE 22-037](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4135/pdf_file)) |
+| [152.221.131](152.221.131%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20die%20Aufgaben%20der%20Direktion%E2%80%A6%20%28Organisationsverordnung%20DIJ%2C%20OrV%20DIJ%29.md) | Verordnung über die Organisation und die Aufgaben der Direktion für Inneres und Justiz | Organisationsverordnung DIJ, OrV DIJ | 2005-08-01 | 2022-09-01 ([BE 22-067](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4229/pdf_file)) |
 | [152.221.131.1](152.221.131.1%20Direktionsverordnung%20%C3%BCber%20die%20Delegation%20von%20Befugnissen%20der%20Direktion%20f%C3%BCr%20Inneres%E2%80%A6%20%28DelDV%20DIJ%29.md) | Direktionsverordnung über die Delegation von Befugnissen der Direktion für Inneres und Justiz | DelDV DIJ | 2006-07-01 | 2022-01-01 ([BE 21-120](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4049/pdf_file)) |
+| [152.221.131.2](152.221.131.2%20Verordnung%20%C3%BCber%20die%20station%C3%A4ren%20und%20p%C3%A4dagogischen%20Einrichtungen%20der%20Direktion%20f%C3%BCr%20Inneres%E2%80%A6%20%28SPEV%29.md) | Verordnung über die stationären und pädagogischen Einrichtungen der Direktion für Inneres und Justiz | SPEV | 2022-09-01 | 2022-09-01 ([BE 22-067](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4229/pdf_file)) |
 | [152.221.141](152.221.141%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20die%20Aufgaben%E2%80%A6%20%28Organisationsverordnung%20SID%3B%20OrV%20SID%29.md) | Verordnung über die Organisation und die Aufgaben der Sicherheitsdirektion | Organisationsverordnung SID; OrV SID | 2005-01-01 | 2020-01-01 ([BE 19-061](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3453/pdf_file)) |
 | [152.221.141.1](152.221.141.1%20Direktionsverordnung%20%C3%BCber%20die%20Delegation%20von%20Befugnissen%20der%20Sicherheitsdirektion%20%28DelDV%20SID%29.md) | Direktionsverordnung über die Delegation von Befugnissen der Sicherheitsdirektion | DelDV SID | 2011-05-01 | 2021-07-01 ([BE 21-042](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3889/pdf_file)) |
 | [152.221.171](152.221.171%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20die%20Aufgaben%E2%80%A6%20%28Organisationsverordnung%20FIN%3B%20OrV%20FIN%29.md) | Verordnung über die Organisation und die Aufgaben der Finanzdirektion | Organisationsverordnung FIN; OrV FIN | 2005-07-01 | 2021-05-01 ([BE 21-026](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3849/pdf_file)) |
