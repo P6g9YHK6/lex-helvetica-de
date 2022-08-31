@@ -2,8 +2,8 @@
 sr: "362"
 title: "Bundesbeschluss vom 17. Dezember 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/112"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/112/20081212/de"
-version_date: "2008-12-12"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/112/20220901/de"
+version_date: "2022-09-01"
 type: "Bundesbeschluss der dem fakultativen Referendum untersteht (Verträge)"
 adopted: "2004-12-17"
 in_force_since: "2008-03-01"
@@ -12,7 +12,7 @@ source_format: "xml"
 
 # Bundesbeschluss über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin
 
-vom 17. Dezember 2004 (Stand am 12. Dezember 2008)
+vom 17. Dezember 2004 (Stand am 1. September 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -36,6 +36,8 @@ beschliesst:
 
 <sup>3</sup> Das Grenzwachtkorps erfüllt Sicherheitsaufgaben in Zusammenarbeit mit der Polizei der Kantone und des Bundes. Die kantonale Polizeihoheit bleibt dabei gewahrt. Das Grenzwachtkorps behält mindestens den Bestand vom 31. Dezember 2003.
 
+<sup>3bis</sup> Die von der Schweiz an die Agentur für die Europäische Grenz- und Küstenwache zur Verfügung gestellten personellen Ressourcen dürfen nicht zu Lasten des nationalen Grenzschutzes gehen.[^art_1-6]
+
 <sup>4</sup> Der Bundesrat wird ermächtigt, die in Absatz 1 genannten Abkommen zu ratifizieren.
 
 [^art_1-1]: [SR **0.362.31**](https://fedlex.data.admin.ch/eli/cc/2008/113)
@@ -43,6 +45,7 @@ beschliesst:
 [^art_1-3]: [SR **0.362.32**](https://fedlex.data.admin.ch/eli/cc/2008/116)
 [^art_1-4]: [SR **0.362.1**](https://fedlex.data.admin.ch/eli/cc/2008/117)
 [^art_1-5]: [SR **138.1**](https://fedlex.data.admin.ch/eli/cc/2000/229)
+[^art_1-6]: Eingefügt durch Anhang Ziff. 2 des BB vom 1. Okt. 2021 betreffend die Übernahme der Verordnung (EU) 2019/1896 über die Europäische Grenz- und Küstenwache, in Kraft seit 1. Sept. 2022 ([AS **2022** 462](https://fedlex.data.admin.ch/eli/oc/2022/462); [BBl **2020** 7105](https://fedlex.data.admin.ch/eli/fga/2020/1902)).
 
 ## Art. 2 <a id="art-2"></a>
 
@@ -65,7 +68,7 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten der in Artikel 3 aufgeführten Bundesgesetze.
 
-Datum des Inkrafttretens: <br>Art. 3 Ziff. 7 und 8: 1. März 2008[^art_4-1] <br>Art. 3 Ziff. 4 (Art. 355*c*-355*e*): 1. Juni 2008[^art_4-2]<br>Übrige Bestimmungen: 12. Dezember 2008[^art_4-3]
+Datum des Inkrafttretens: <br>Art. 3 Ziff. 7 und 8: 1. März 2008[^art_4-1] <br>Art. 3 Ziff. 4 (Art. 355*c*–355*e*): 1. Juni 2008[^art_4-2]<br>Übrige Bestimmungen: 12. Dezember 2008[^art_4-3]
 
 [^art_4-1]: BRB vom 13. Febr. 2008 (AS **2008** 479)
 [^art_4-2]: V vom 7. Mai 2008 ([AS **2008** 2227](https://fedlex.data.admin.ch/eli/oc/2008/324))
