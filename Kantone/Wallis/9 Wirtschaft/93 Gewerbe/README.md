@@ -13,7 +13,7 @@
 | [931.1](931.1%20Gesetz%20%C3%BCber%20die%20Bergwerke%20und%20Steinbr%C3%BCche.md) | Gesetz über die Bergwerke und Steinbrüche |  | 1997-01-01 | 1997-01-01 |
 | [932.1](932.1%20Gesetz%20%C3%BCber%20die%20Prostitution%20%28GPr%29.md) | Gesetz über die Prostitution | GPr | 2016-01-01 | 2016-01-01 |
 | [932.100](932.100%20Verordnung%20%C3%BCber%20die%20Prostitution%20%28VPr%29.md) | Verordnung über die Prostitution | VPr | 2016-01-01 | 2016-01-01 |
-| [935.1](935.1%20Gesetz%20%C3%BCber%20den%20Tourismus.md) | Gesetz über den Tourismus |  | 1996-11-01 | 2015-01-01 |
+| [935.1](935.1%20Gesetz%20%C3%BCber%20den%20Tourismus.md) | Gesetz über den Tourismus |  | 1996-11-01 | 2022-09-01 ([VS 2022-032](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1770/pdf_file)) |
 | [935.100](935.100%20Verordnung%20zum%20Gesetz%20%C3%BCber%20den%20Tourismus.md) | Verordnung zum Gesetz über den Tourismus |  | 1996-11-01 | 2015-01-01 |
 | [935.101](935.101%20Verordnung%20betreffend%20eine%20Befreiung%20von%20der%20Kurtaxe.md) | Verordnung betreffend eine Befreiung von der Kurtaxe |  | 1996-11-01 | 1996-11-01 |
 | [935.102](935.102%20Reglement%20%C3%BCber%20den%20kantonalen%20Tourismusfonds.md) | Reglement über den kantonalen Tourismusfonds |  | 2016-01-01 | 2016-01-01 |
