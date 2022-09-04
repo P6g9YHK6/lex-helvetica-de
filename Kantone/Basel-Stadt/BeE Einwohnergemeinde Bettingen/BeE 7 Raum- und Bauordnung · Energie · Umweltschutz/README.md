@@ -2,14 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [BeE 730.150](BeE%20730.150%20Spezielle%20Bauvorschriften-Bebauungspl%C3%A4ne.md) | Spezielle Bauvorschriften / Bebauungspläne |  | 2010-01-15 | 2022-08-08 |
+| [BeE 730.150](BeE%20730.150%20Verzeichnis%20der%20Bebauungspl%C3%A4ne%20der%20Gemeinde%20Bettingen.md) | Verzeichnis der Bebauungspläne der Gemeinde Bettingen |  | 2010-01-15 | 2022-09-05 |
 | [BeE 730.500](BeE%20730.500%20Reglement%20betreffend%20die%20Verwendung%20des%20Ertrages%20aus%20Mehrwertabgaben%20%28Fondsreglement%20Mehrwertabgabe%29.md) | Reglement betreffend die Verwendung des Ertrages aus Mehrwertabgaben | Fondsreglement Mehrwertabgabe | 2006-04-25 | 2006-04-25 |
+| [BeE 731.150](BeE%20731.150%20Verzeichnis%20der%20Bebauungspl%C3%A4ne%20der%20Gemeinde%20Bettingen.md) | Verzeichnis der Bebauungspläne der Gemeinde Bettingen |  | 2022-09-05 | 2022-09-05 |
 | [BeE 731.150.188](BeE%20731.150.188%20Bebauungsplan%20188%20-%20Bettingen%20Bebauungsplan%20Dorf%20%28Gebiet%2C%20BP%20188%29.md) | Bebauungsplan 188: Bettingen Bebauungsplan Dorf (Gebiet) | BP 188 | 2010-01-15 | 2010-01-15 |
 | [BeE 731.150.189](BeE%20731.150.189%20Bebauungsplan%20189%20-%20Bettingen%20Bebauungsplan%20Chrischona%20%28Gebiet%2C%20BP%20189%29.md) | Bebauungsplan 189: Bettingen Bebauungsplan Chrischona (Gebiet) | BP 189 | 2010-01-15 | 2010-01-15 |
 | [BeE 750.100](BeE%20750.100%20Ordnung%20betreffend%20Strassen-%20und%20Kanalisationsbeitr%C3%A4ge%20sowie%E2%80%A6%20%28Strassen-%20und%20Kanalisationsordnung%29.md) | Ordnung betreffend Strassen- und Kanalisationsbeiträge sowie Gebühren für die Ableitung von Abwasser | Strassen- und Kanalisationsordnung | 2015-01-01 | 2018-02-08 ([BS 2018-010](https://www.gesetzessammlung.bs.ch/api/de/change_documents/file_dictionaries/489/pdf_file)) |
