@@ -3,7 +3,7 @@ canton: "LU"
 nr: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 link: "https://srl.lu.ch/app/de/texts_of_law/736a"
-version_date: "2022-06-17"
+version_date: "2022-09-20"
 type: "Anderes"
 adopted: "2017-07-04"
 in_force_since: "2017-07-04"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht
 
-vom 04.07.2017 (Stand 17.06.2022)
+vom 04.07.2017 (Stand 20.09.2022)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -47,6 +47,7 @@ beschliesst:
 | Ettiswil | 12. Oktober 2021 | 8. Februar 2022 |
 | Buttisholz | 13. Juni 2021 | 31. Mai 2022 |
 | Dierikon | 13. Dezember 2021 | 17. Juni 2022 |
+| Roggliswil | 15. Februar 2022 | 20. September 2022 |
 
 [^ziff_1-1]: SRL Nr. [735](https://srl.lu.ch/data/735/de)
 [^ziff_1-2]: SRL Nr. [736](https://srl.lu.ch/data/736/de)
@@ -77,3 +78,4 @@ K 2017 1947 | G 2017-084
 | 08.02.2022 | 08.02.2022 | Ziff. 1 Abs. 1, Tabelle, "Ettiswil" | eingefügt | G 2022-010 |
 | 31.05.2022 | 31.05.2022 | Ziff. 1 Abs. 1, Tabelle, "Buttisholz" | eingefügt | G 2022-033 |
 | 17.06.2022 | 17.06.2022 | Ziff. 1 Abs. 1, Tabelle, "Dierikon" | eingefügt | G 2022-036 |
+| 20.09.2022 | 20.09.2022 | Ziff. 1 Abs. 1, Tabelle, "Roggliswil" | eingefügt | G 2022-050 |
