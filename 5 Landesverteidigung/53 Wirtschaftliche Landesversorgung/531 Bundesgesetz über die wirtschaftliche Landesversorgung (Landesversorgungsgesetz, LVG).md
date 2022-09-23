@@ -3,8 +3,8 @@ sr: "531"
 title: "Bundesgesetz vom 17. Juni 2016 über die wirtschaftliche Landesversorgung (Landesversorgungsgesetz, LVG)"
 short: "LVG"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/308/20220101/de"
-version_date: "2022-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/308/20220924/de"
+version_date: "2022-09-24"
 type: "Bundesgesetz"
 adopted: "2016-06-17"
 in_force_since: "2017-06-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Landesversorgungsgesetz, LVG)
 
-vom 17. Juni 2016 (Stand am 1. Januar 2022)
+vom 17. Juni 2016 (Stand am 24. September 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -624,15 +624,29 @@ Datum des Inkrafttretens: 1. Juni 2017[^art_66-1]
 
 ## Anhang 1
 
+[^annex-278-1]
+
+[^annex-278-1]: Bereinigt gemäss Ziff. I der V vom 23. Sept. 2022, in Kraft vom 24. Sept. 2022 bis zum 31. Mai 2023 ([AS **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528)).
+
 (Art. 34 Abs. 1 und 4)
 
 ### Vorübergehende Nichtanwendbarkeit von Bestimmungen anderer Erlasse
 
 Der Bundesrat kann folgende Bestimmungen vorübergehend für nicht anwendbar erklären:
 
-- 1. Artikel 2 Absatz 2 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^vorübergehende_nichtanwendbarkeit_von_be-1].
+- 1. Artikel 2 Absatz 2 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^vorübergehende_nichtanwendbarkeit_von_be-1];
+- 2. die Artikel 2, 8 Absatz 2 und 22 des Raumplanungsgesetzes vom 22. Juni 1979[^vorübergehende_nichtanwendbarkeit_von_be-2];
+- 3. Artikel 10*a* des Umweltschutzgesetzes vom 7. Oktober 1983[^vorübergehende_nichtanwendbarkeit_von_be-3];
+- 4. Artikel 16 Absatz 1 des Elektrizitätsgesetzes vom 24. Juni 1902[^vorübergehende_nichtanwendbarkeit_von_be-4];
+- 5. die Artikel 7 und 8 des Arbeitsgesetzes vom 13. März 1964[^vorübergehende_nichtanwendbarkeit_von_be-5];
+- 6. Artikel 2 Absatz 1 des Rohrleitungsgesetzes vom 4. Oktober 1963[^vorübergehende_nichtanwendbarkeit_von_be-6].
 
 [^vorübergehende_nichtanwendbarkeit_von_be-1]: [SR **741.01**](https://fedlex.data.admin.ch/eli/cc/1959/679_705_685)
+[^vorübergehende_nichtanwendbarkeit_von_be-2]: [SR **700**](https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573)
+[^vorübergehende_nichtanwendbarkeit_von_be-3]: [SR **814.01**](https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122)
+[^vorübergehende_nichtanwendbarkeit_von_be-4]: [SR **734.0**](https://fedlex.data.admin.ch/eli/cc/19/259_252_257)
+[^vorübergehende_nichtanwendbarkeit_von_be-5]: [SR **822.11**](https://fedlex.data.admin.ch/eli/cc/1966/57_57_57)
+[^vorübergehende_nichtanwendbarkeit_von_be-6]: [SR **746.1**](https://fedlex.data.admin.ch/eli/cc/1964/99_95_95)
 
 ## Anhang 2
 
@@ -644,7 +658,7 @@ I
 
 Das Landesversorgungsgesetz vom 8. Oktober 1982[^aufhebung_und_änderung_anderer_erlasse-1] wird aufgehoben.
 
-[^aufhebung_und_änderung_anderer_erlasse-1]: [[AS **1983** 931](https://fedlex.data.admin.ch/eli/oc/1983/931_931_931), [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)Anhang Ziff. 24, [**1995** 1018](https://fedlex.data.admin.ch/eli/oc/1995/1018_1018_1018)[1794](https://fedlex.data.admin.ch/eli/oc/1995/1794_1794_1794), [**1996** 3371](https://fedlex.data.admin.ch/eli/oc/1996/3371_3371_3371)Anhang 2 Ziff. 1, [**2001** 1439](https://fedlex.data.admin.ch/eli/oc/2001/205), [**2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)Anhang Ziff. 48, [**2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267)Anhang 1 Ziff. II 18, [**2012** 3655](https://fedlex.data.admin.ch/eli/oc/2012/419)Ziff. I 15]
+[^aufhebung_und_änderung_anderer_erlasse-1]: [[AS **1983** 931](https://fedlex.data.admin.ch/eli/oc/1983/931_931_931); [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)Anhang Ziff. 24; [**1995** 1018](https://fedlex.data.admin.ch/eli/oc/1995/1018_1018_1018), [1794](https://fedlex.data.admin.ch/eli/oc/1995/1794_1794_1794); [**1996** 3371](https://fedlex.data.admin.ch/eli/oc/1996/3371_3371_3371)Anhang 2 Ziff. 1; [**2001** 1439](https://fedlex.data.admin.ch/eli/oc/2001/205); [**2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)Anhang Ziff. 48; [**2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267)Anhang 1 Ziff. II 18; [**2012** 3655](https://fedlex.data.admin.ch/eli/oc/2012/419)Ziff. I 15]
 
 II
 
