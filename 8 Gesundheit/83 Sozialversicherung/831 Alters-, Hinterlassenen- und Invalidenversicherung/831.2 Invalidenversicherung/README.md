@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -14,7 +14,6 @@
 | [831.201.26](831.201.26%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Zulassung%20von%20P%C3%A4dakustikern%20und%20P%C3%A4dakustikerinnen.md) | Verordnung des EDI vom 25. Mai 2011 über die Zulassung von Pädakustikern und Pädakustikerinnen |  | 2011-07-01 | 2011-07-01 ([AS 2011 2661](https://fedlex.data.admin.ch/eli/oc/2011/368)) |
 | [831.201.7](831.201.7%20Verordnung%20des%20BSV%20%C3%BCber%20Pilotversuche%20nach%20dem%20Bundesgesetz%20%C3%BCber%20die%20Invalidenversicherung.md) | Verordnung des BSV vom 9. Juni 2008 über Pilotversuche nach dem Bundesgesetz über die Invalidenversicherung |  | 2008-07-01 | 2008-07-01 ([AS 2008 2905](https://fedlex.data.admin.ch/eli/oc/2008/399)) |
 | [831.201.72](831.201.72%20Verordnung%20des%20BSV%20%C3%BCber%20den%20Pilotversuch%20%C2%ABPforte%20Arbeitsmarkt%C2%BB.md) | Verordnung des BSV vom 9. Februar 2012 über den Pilotversuch «Pforte Arbeitsmarkt» |  | 2012-04-01 | 2015-04-01 ([AS 2015 785](https://fedlex.data.admin.ch/eli/oc/2015/144)) |
-| [831.201.73](831.201.73%20Verordnung%20des%20BSV%20%C3%BCber%20den%20Pilotversuch%20%C2%ABOptima%C2%BB.md) | Verordnung des BSV vom 7. August 2018 über den Pilotversuch «Optima» |  | 2018-10-01 | 2018-10-01 ([AS 2018 3147](https://fedlex.data.admin.ch/eli/oc/2018/501)) |
 | [831.201.74](831.201.74%20Verordnung%20des%20BSV%20%C3%BCber%20den%20Pilotversuch%20%C2%ABIntensive%20Fr%C3%BChintervention%20bei%20Kindern%20mit%20fr%C3%BChkindlichem%E2%80%A6.md) | Verordnung des BSV vom 17. Oktober 2018 über den Pilotversuch «Intensive Frühintervention bei Kindern mit frühkindlichem Autismus» |  | 2019-01-01 | 2019-01-01 ([AS 2018 3885](https://fedlex.data.admin.ch/eli/oc/2018/615)) |
 | [831.232.211](831.232.211%20Verordnung%20des%20EDI%20%C3%BCber%20Geburtsgebrechen%20%28GgV-EDI%29.md) | Verordnung des EDI vom 3. November 2021 über Geburtsgebrechen (GgV-EDI) | GgV-EDI | 2022-01-01 | 2022-01-01 ([AS 2021 708](https://fedlex.data.admin.ch/eli/oc/2021/708)) |
 | [831.232.51](831.232.51%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Abgabe%20von%20Hilfsmitteln%20durch%20die%20Invalidenversicherung%20%28HVI%29.md) | Verordnung des EDI vom 29. November 1976 über die Abgabe von Hilfsmitteln durch die Invalidenversicherung (HVI) | HVI | 1977-01-01 | 2020-07-01 ([AS 1996 2448](https://fedlex.data.admin.ch/eli/oc/1996/2448_2448_2448)) |
