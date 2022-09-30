@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -25,6 +25,7 @@
 | [551.18](551.18%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20interkantonalen%E2%80%A6%20%28IKAPOL%29.md) | Beschluss des Regierungsrates über den Beitritt zur Vereinbarung über die interkantonalen Polizeieinsätze (IKAPOL) | IKAPOL | 2006-11-09 | 2006-11-09 |
 | [551.19](551.19%20Gesetz%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%E2%80%A6.md) | Gesetz über den Beitritt zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2007-06-01 | 2014-01-07 |
 | [551.191](551.191%20Verordnung%20zum%20Vollzug%20der%20Massnahmen%20gegen%20Gewalt%20anl%C3%A4sslich%20von%20Sportveranstaltungen.md) | Verordnung zum Vollzug der Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen |  | 2010-01-01 | 2013-08-01 |
+| [551.2](551.2%20Kantonale%20Verordnung%20%C3%BCber%20Massnahmen%20zur%20Unterst%C3%BCtzung%20der%20Sicherheit%20von%20Minderheiten%E2%80%A6%20%28KVSMS%29.md) | Kantonale Verordnung über Massnahmen zur Unterstützung der Sicherheit von Minderheiten mit besonderen Schutzbedürfnissen | KVSMS | 2022-10-01 | 2022-10-01 |
 | [551.4](551.4%20Gesetz%20f%C3%BCr%20ein%20Polizei-%20und%20Justizzentrum%20Z%C3%BCrich.md) | Gesetz für ein Polizei- und Justizzentrum Zürich |  | 2004-04-01 | 2019-04-01 |
 | [551.60](551.60%20Beschluss%20des%20Kantonsrates%20%C3%BCber%20die%20Genehmigung%20der%20Vereinbarung%20zwischen%20dem%20Kanton%20Z%C3%BCrich%E2%80%A6.md) | Beschluss des Kantonsrates über die Genehmigung der Vereinbarung zwischen dem Kanton Zürich und der Stadt Zürich über Errichtung und Betrieb des Forensischen Instituts Zürich |  | 2022-01-01 | 2022-01-01 |
 | [551.61](551.61%20Organisationsreglement%20des%20Forensischen%20Instituts%20Z%C3%BCrich.md) | Organisationsreglement des Forensischen Instituts Zürich |  | 2022-01-01 | 2022-01-01 |
