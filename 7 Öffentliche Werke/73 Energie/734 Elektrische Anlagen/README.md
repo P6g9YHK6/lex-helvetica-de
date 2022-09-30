@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -25,3 +25,4 @@
 | [734.713.3](734.713.3%20Verordnung%20des%20UVEK%20%C3%BCber%20Ausnahmen%20beim%20Netzzugang%20und%20bei%20den%20anrechenbaren%20Netzkosten%E2%80%A6%20%28VAN%29.md) | Verordnung des UVEK vom 3. Dezember 2008 über Ausnahmen beim Netzzugang und bei den anrechenbaren Netzkosten im grenzüberschreitenden Übertragungsnetz (VAN) | VAN | 2008-12-15 | 2019-06-01 ([AS 2019 1391](https://fedlex.data.admin.ch/eli/oc/2019/271)) |
 | [734.722](734.722%20Verordnung%20%C3%BCber%20die%20Errichtung%20einer%20Wasserkraftreserve%20%28WResV%29.md) | Verordnung vom 7. September 2022 über die Errichtung einer Wasserkraftreserve (WResV) | WResV | 2022-10-01 | 2022-10-01 ([AS 2022 514](https://fedlex.data.admin.ch/eli/oc/2022/514)) |
 | [734.74](734.74%20Gesch%C3%A4ftsreglement%20der%20Elektrizit%C3%A4tskommission.md) | Geschäftsreglement vom 12. September 2007 der Elektrizitätskommission |  | 2008-01-01 | 2012-01-01 ([AS 2011 6227](https://fedlex.data.admin.ch/eli/oc/2011/872)) |
+| [734.91](734.91%20Bundesgesetz%20%C3%BCber%20subsidi%C3%A4re%20Finanzhilfen%20zur%20Rettung%20systemkritischer%20Unternehmen%E2%80%A6%20%28FiREG%29.md) | Bundesgesetz vom 30. September 2022 über subsidiäre Finanzhilfen zur Rettung systemkritischer Unternehmen der Elektrizitätswirtschaft (FiREG) | FiREG | 2022-10-01 | 2022-10-01 ([AS 2022 544](https://fedlex.data.admin.ch/eli/oc/2022/544)) |
