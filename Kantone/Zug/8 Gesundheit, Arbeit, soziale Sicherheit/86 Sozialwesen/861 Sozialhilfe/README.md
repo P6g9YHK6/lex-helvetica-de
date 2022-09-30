@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [861.41](861.41%20Verordnung%20zum%20Sozialhilfegesetz%20%28Sozialhilfeverordnung%29.md) | Verordnung zum Sozialhilfegesetz | Sozialhilfeverordnung | 2005-03-01 | 2016-01-01 ([ZG 2015/066](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2411/pdf_file)) |
 | [861.42](861.42%20Verordnung%20betreffend%20Sozialhilfe%20f%C3%BCr%20Personen%20aus%20dem%20Asylbereich.md) | Verordnung betreffend Sozialhilfe für Personen aus dem Asylbereich |  | 2009-07-01 | 2021-01-01 ([ZG 2020/084](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2807/pdf_file)) |
 | [861.421](861.421%20Minimalstandards%20f%C3%BCr%20die%20Ausgestaltung%20der%20R%C3%A4umlichkeiten%20in%20Asylunterk%C3%BCnften.md) | Minimalstandards für die Ausgestaltung der Räumlichkeiten in Asylunterkünften |  | 2017-10-01 | 2017-10-01 ([ZG 2019/009](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2639/pdf_file)) |
+| [861.422](861.422%20Richtlinie%20betreffend%20Unterst%C3%BCtzungsleistungen%20f%C3%BCr%20Personen%20aus%E2%80%A6%20%28Unterst%C3%BCtzungsrichtlinie%29.md) | Richtlinie betreffend Unterstützungsleistungen für Personen aus dem Asylbereich ohne Aufenthaltsbewilligung | Unterstützungsrichtlinie | 2022-10-01 | 2022-10-01 ([ZG 2022/049](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2954/pdf_file)) |
 | [861.5](861.5%20Gesetz%20%C3%BCber%20soziale%20Einrichtungen%20%28SEG%29.md) | Gesetz über soziale Einrichtungen | SEG | 2011-01-01 | 2011-01-01 ([ZG 30/163](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/632/pdf_file)) |
 | [861.51](861.51%20Regierungsratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20f%C3%BCr%20soziale%E2%80%A6.md) | Regierungsratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) und die redaktionelle Anpassung des Schulgesetzes vom 27. September 1990 |  | 2007-01-01 | 2011-01-01 ([ZG 30/191](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/660/pdf_file)) |
 | [861.512](861.512%20Verordnung%20zum%20Gesetz%20%C3%BCber%20soziale%20Einrichtungen%20%28SEV%29.md) | Verordnung zum Gesetz über soziale Einrichtungen | SEV | 2011-01-01 | 2016-01-01 ([ZG 2015/055](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2400/pdf_file)) |
