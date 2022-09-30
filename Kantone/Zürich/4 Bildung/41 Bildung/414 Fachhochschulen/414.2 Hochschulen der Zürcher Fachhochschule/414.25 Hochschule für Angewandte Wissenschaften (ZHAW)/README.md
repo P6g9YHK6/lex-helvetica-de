@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Erlasse
 
@@ -13,7 +13,7 @@
 | [414.253.111](414.253.111%20Studienordnung%20f%C3%BCr%20die%20Bachelorstudieng%C3%A4nge%20Architektur%20und%20Bauingenieurwesen%20an%20der%20Z%C3%BCrcher%E2%80%A6.md) | Studienordnung für die Bachelorstudiengänge Architektur und Bauingenieurwesen an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2010-04-01 | 2020-04-01 |
 | [414.253.115](414.253.115%20Studienordnung%20f%C3%BCr%20den%20Masterstudiengang%20Architektur%20an%20der%20Z%C3%BCrcher%20Hochschule%20f%C3%BCr%20Angewandte%E2%80%A6.md) | Studienordnung für den Masterstudiengang Architektur an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2010-04-01 | 2010-04-01 |
 | [414.253.211](414.253.211%20Studienordnung%20f%C3%BCr%20die%20Bachelorstudieng%C3%A4nge%20Ergotherapie%2C%20Gesundheitsf%C3%B6rderung%20und%20Pr%C3%A4vention%E2%80%A6.md) | Studienordnung für die Bachelorstudiengänge Ergotherapie, Gesundheitsförderung und Prävention, Hebamme, Pflege sowie Physiotherapie an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2008-10-01 | 2020-04-01 |
-| [414.253.215](414.253.215%20Studienordnung%20f%C3%BCr%20den%20Europ%C3%A4ischen%20Masterstudiengang%20in%20Ergotherapie%20an%20der%20Z%C3%BCrcher%20Hochschule%E2%80%A6.md) | Studienordnung für den Europäischen Masterstudiengang in Ergotherapie an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2014-01-01 | 2018-01-01 |
+| [414.253.215](414.253.215%20Studienordnung%20f%C3%BCr%20den%20Europ%C3%A4ischen%20Masterstudiengang%20in%20Ergotherapie%20an%20der%20Z%C3%BCrcher%20Hochschule%E2%80%A6.md) | Studienordnung für den Europäischen Masterstudiengang in Ergotherapie an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2014-01-01 | 2022-10-01 |
 | [414.253.225](414.253.225%20Studienordnung%20f%C3%BCr%20den%20Masterstudiengang%20in%20Physiotherapie%20an%20der%20Z%C3%BCrcher%20Hochschule%20f%C3%BCr%20Angewandte%E2%80%A6.md) | Studienordnung für den Masterstudiengang in Physiotherapie an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2010-06-01 | 2019-02-01 |
 | [414.253.235](414.253.235%20Studienordnung%20f%C3%BCr%20den%20Masterstudiengang%20Hebamme%20an%20der%20Z%C3%BCrcher%20Hochschule%20f%C3%BCr%20Angewandte%E2%80%A6.md) | Studienordnung für den Masterstudiengang Hebamme an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2017-04-01 | 2019-02-01 |
 | [414.253.245](414.253.245%20Studienordnung%20f%C3%BCr%20den%20Masterstudiengang%20in%20Pflege%20an%20der%20Z%C3%BCrcher%20Hochschule%20f%C3%BCr%20Angewandte%E2%80%A6.md) | Studienordnung für den Masterstudiengang in Pflege an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2010-06-01 | 2019-02-01 |
@@ -37,3 +37,4 @@
 | [414.253.845](414.253.845%20Studienordnung%20f%C3%BCr%20den%20Masterstudiengang%20Management%20and%20Law%20an%20der%20Z%C3%BCrcher%20Hochschule%20f%C3%BCr%20Angewandte%E2%80%A6.md) | Studienordnung für den Masterstudiengang Management and Law an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2014-03-01 | 2020-04-01 |
 | [414.253.855](414.253.855%20Studienordnung%20f%C3%BCr%20den%20Masterstudiengang%20International%20Business%20an%20der%20Z%C3%BCrcher%20Hochschule%E2%80%A6.md) | Studienordnung für den Masterstudiengang International Business an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2016-05-01 | 2022-02-01 |
 | [414.253.865](414.253.865%20Studienordnung%20f%C3%BCr%20den%20Masterstudiengang%20Accounting%20and%20Controlling%20an%20der%20Z%C3%BCrcher%20Hochschule%E2%80%A6.md) | Studienordnung für den Masterstudiengang Accounting and Controlling an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2016-05-01 | 2020-04-01 |
+| [414.253.875](414.253.875%20Studienordnung%20f%C3%BCr%20den%20Masterstudiengang%20Circular%20Economy%20Management%20an%20der%20Z%C3%BCrcher%20Hochschule%E2%80%A6.md) | Studienordnung für den Masterstudiengang Circular Economy Management an der Zürcher Hochschule für Angewandte Wissenschaften |  | 2022-10-01 | 2022-10-01 |
