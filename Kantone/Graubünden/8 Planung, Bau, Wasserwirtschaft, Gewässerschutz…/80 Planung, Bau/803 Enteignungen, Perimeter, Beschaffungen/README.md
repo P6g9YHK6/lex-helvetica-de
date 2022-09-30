@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [803.510](803.510%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28IV%C3%B6B%29.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen | IVöB | 2004-05-25 | 2004-05-25 |
 | [803.600](803.600%20Einf%C3%BChrungsgesetz%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28EGzIV%C3%B6B%29.md) | Einführungsgesetz zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen | EGzIVöB | 2022-10-01 | 2022-10-01 ([GR 2022-029](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37043/pdf_file)) |
 | [803.610](803.610%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%E2%80%A6%20%28RVzEGzIV%C3%B6B%29.md) | Verordnung zum Einführungsgesetz zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen | RVzEGzIVöB | 2022-10-01 | 2022-10-01 ([GR 2022-030](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/37046/pdf_file)) |
+| [803.700](803.700%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%E2%80%A6.md) | Beitritt des Kantons Graubünden zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. November 2019 |  | 2022-10-01 | 2022-10-01 |
