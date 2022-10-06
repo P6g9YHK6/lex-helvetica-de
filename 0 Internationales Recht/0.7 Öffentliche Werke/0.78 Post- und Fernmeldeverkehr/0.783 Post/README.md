@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.783.51](0.783.51%20Satzung%20des%20Weltpostvereins%20%281964%29.md) | Satzung des Weltpostvereins vom 10. Juli 1964 |  | 1966-01-01 | 2022-10-07 ([AS 2022 659](https://fedlex.data.admin.ch/eli/oc/2022/659)) |
-| [0.783.511](0.783.511%20Allgemeine%20Verfahrensordnung%20des%20Weltpostvereins%20%282012%29.md) | Allgemeine Verfahrensordnung vom 11. Oktober 2012 des Weltpostvereins |  | 2014-01-01 | 2019-07-01 ([AS 2019 2099](https://fedlex.data.admin.ch/eli/oc/2019/385)) |
+| [0.783.511](0.783.511%20Allgemeine%20Verfahrensordnung%20des%20Weltpostvereins%20%282012%29.md) | Allgemeine Verfahrensordnung vom 11. Oktober 2012 des Weltpostvereins |  | 2014-01-01 | 2022-10-07 ([AS 2022 666](https://fedlex.data.admin.ch/eli/oc/2022/666)) |
 | [0.783.52](0.783.52%20Weltpostvertrag%20%282019%29.md) | Weltpostvertrag vom 26. September 2019 |  | 2020-01-01 | 2020-01-01 ([AS 2020 619](https://fedlex.data.admin.ch/eli/oc/2020/116)) |
 | [0.783.523](0.783.523%20Postzahlungsdienste-%C3%9Cbereinkommen%20%282016%29.md) | Postzahlungsdienste-Übereinkommen vom 6. Oktober 2016 |  | 2018-01-01 | 2018-01-01 ([AS 2018 5417](https://fedlex.data.admin.ch/eli/oc/2018/818)) |
 | [0.783.53](0.783.53%20%C3%9Cbereinkommen%20zwischen%20den%20Vereinten%20Nationen%20und%20dem%20Weltpostverein%20%281947%29.md) | Übereinkommen vom 4. Juli 1947 zwischen den Vereinten Nationen und dem Weltpostverein |  | 1948-07-01 | 1948-07-01 ([AS 1948 630](https://fedlex.data.admin.ch/eli/oc/1948/630_613_573)) |
