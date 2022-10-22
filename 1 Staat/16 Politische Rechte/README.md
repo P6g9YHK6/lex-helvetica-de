@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [161.15](161.15%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20das%20Parteienregister.md) | Verordnung der Bundesversammlung vom 13. Dezember 2002 über das Parteienregister |  | 2003-01-01 | 2003-01-01 ([AS 2002 4143](https://fedlex.data.admin.ch/eli/oc/2002/665)) |
 | [161.16](161.16%20Verordnung%20%C3%BCber%20den%20Fristenstillstand%20bei%20eidgen%C3%B6ssischen%20Volksbegehren.md) | Verordnung vom 20. März 2020 über den Fristenstillstand bei eidgenössischen Volksbegehren |  | 2020-03-21 | 2020-03-21 ([AS 2020 847](https://fedlex.data.admin.ch/eli/oc/2020/159)) |
 | [161.17](161.17%20Verordnung%20%C3%BCber%20die%20Stimmrechtsbescheinigung%20bei%20eidgen%C3%B6ssischen%20Volksreferenden%E2%80%A6.md) | Verordnung vom 12. Mai 2021 über die Stimmrechtsbescheinigung bei eidgenössischen Volksreferenden und Volksinitiativen in Zeiten der Covid-19-Epidemie (Covid-19-Verordnung Stimmrechtsbescheinigung) |  | 2021-05-13 | 2021-12-18 ([AS 2021 879](https://fedlex.data.admin.ch/eli/oc/2021/879)) |
+| [161.18](161.18%20Verordnung%20%C3%BCber%20die%20Transparenz%20bei%20der%20Politikfinanzierung%20%28VPofi%29.md) | Verordnung vom 24. August 2022 über die Transparenz bei der Politikfinanzierung (VPofi) | VPofi | 2022-10-23 | 2022-10-23 ([AS 2022 490](https://fedlex.data.admin.ch/eli/oc/2022/490)) |
