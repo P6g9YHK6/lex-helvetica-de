@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [161.12](161.12%20Verordnung%20%C3%BCber%20die%20Sitzverteilung%20bei%20der%20Gesamterneuerung%20des%20Nationalrates.md) | Verordnung vom 30. August 2017 über die Sitzverteilung bei der Gesamterneuerung des Nationalrates |  | 2018-01-01 | 2018-01-01 ([AS 2017 4259](https://fedlex.data.admin.ch/eli/oc/2017/501)) |
 | [161.13](161.13%20Verordnung%20%C3%BCber%20die%20Sitzverteilung%20bei%20der%20Gesamterneuerung%20des%20Nationalrates.md) | Verordnung vom 1. September 2021 über die Sitzverteilung bei der Gesamterneuerung des Nationalrates |  | 2022-01-01 | 2022-01-01 ([AS 2021 533](https://fedlex.data.admin.ch/eli/oc/2021/533)) |
 | [161.15](161.15%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20das%20Parteienregister.md) | Verordnung der Bundesversammlung vom 13. Dezember 2002 über das Parteienregister |  | 2003-01-01 | 2003-01-01 ([AS 2002 4143](https://fedlex.data.admin.ch/eli/oc/2002/665)) |
+| [161.18](161.18%20Verordnung%20%C3%BCber%20die%20Transparenz%20bei%20der%20Politikfinanzierung%20%28VPofi%29.md) | Verordnung vom 24. August 2022 über die Transparenz bei der Politikfinanzierung (VPofi) | VPofi | 2022-10-23 | 2022-10-23 ([AS 2022 490](https://fedlex.data.admin.ch/eli/oc/2022/490)) |
