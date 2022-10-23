@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -14,5 +14,6 @@
 | [814.300](814.300%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Schutz%20der%20Gew%C3%A4sser%20%28EG%20GSchG%29.md) | Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer | EG GSchG | 2004-04-25 | 2015-04-26 |
 | [814.310](814.310%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Schutz%20der%20Gew%C3%A4sser%20%28VEG%20GSchG%29.md) | Verordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer | VEG GSchG | 2004-10-25 | 2013-01-01 |
 | [814.311](814.311%20Standeskommissionsbeschluss%20%C3%BCber%20Abwasserbehandlung%20und%20Geb%C3%BChrenbezug%20%28StKB%20Abwasser%29.md) | Standeskommissionsbeschluss über Abwasserbehandlung und Gebührenbezug | StKB Abwasser | 2004-08-16 | 2012-01-01 |
+| [814.710](814.710%20Einf%C3%BChrungsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20den%20Schutz%20vor%20Gef%C3%A4hrdungen%20durch%E2%80%A6.md) | Einführungsverordnung zur Bundesgesetzgebung über den Schutz vor Gefährdungen durch nichtionisierende Strahlung und Schall |  | 2022-10-24 | 2022-10-24 ([AI 2022-36](https://ai.clex.ch/api/de/change_documents/file_dictionaries/217/pdf_file)) |
 | [814.801](814.801%20Standeskommissionsbeschluss%20%C3%BCber%20den%20Vollzug%20der%20Chemikaliengesetzgebung.md) | Standeskommissionsbeschluss über den Vollzug der Chemikaliengesetzgebung |  | 1984-10-09 | 2008-09-09 |
 | [814.911](814.911%20Vereinbarung%20zwischen%20den%20Kantonen%20Appenzell%20A.Rh.%20und%20Appenzell%20I.Rh.%20%C3%BCber%20Bau%20und%20Betrieb%20einer%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Appenzell A.Rh. und Appenzell I.Rh. über Bau und Betrieb einer regionalen Multikomponentendeponie |  | 1997-01-01 | 1997-01-01 |
