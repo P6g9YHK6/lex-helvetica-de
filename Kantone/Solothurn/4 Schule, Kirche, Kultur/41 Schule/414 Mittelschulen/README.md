@@ -2,14 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [414.4](414.4%20Sch%C3%BCler/) | Schüler | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="414.4%20Sch%C3%BCler/414.44%20Aufnahme%2C%20Promotion%2C%20Entlassung/">414.44</a> Aufnahme, Promotion, Entlassung (1)<br>📂 <a href="414.4%20Sch%C3%BCler/414.47%20Schlusspr%C3%BCfungen/">414.47</a> Schlussprüfungen (2)<br>📂 <a href="414.4%20Sch%C3%BCler/414.48%20Absenzen-%20und%20Disziplinarwesen/">414.48</a> Absenzen- und Disziplinarwesen (1)</details> |
-| [414.6](414.6%20Unterricht/) | Unterricht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="414.6%20Unterricht/414.651%20Verordnung%20%C3%BCber%20den%20Religionsunterricht%20an%20den%20Kantonsschulen.md">414.651</a> Verordnung über den Religionsunterricht an den Kantonsschulen</details> |
 | [414.7](414.7%20Schulanlagen/) | Schulanlagen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="414.7%20Schulanlagen/414.71%20Verordnung%20%C3%BCber%20die%20Ben%C3%BCtzung%20von%20Schulr%C3%A4umen%20und%20Schulanlagen%20der%20Kantons-%20und%20Berufsschulen.md">414.71</a> Verordnung über die Benützung von Schulräumen und Schulanlagen der Kantons- und Berufsschulen</details> |
 
 ## Erlasse
