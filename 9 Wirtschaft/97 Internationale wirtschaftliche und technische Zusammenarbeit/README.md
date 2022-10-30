@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [971.119](971.119%20Bundesbeschluss%20betreffend%20den%20Beitritt%20der%20Schweiz%20zum%20Internationalen%20konsultativen%E2%80%A6.md) | Bundesbeschluss vom 26. April 1951 betreffend den Beitritt der Schweiz zum Internationalen konsultativen Baumwollkomitee |  | 1951-04-26 | 1951-04-26 ([AS 1952 204](https://fedlex.data.admin.ch/eli/oc/1952/204_205_210)) |
 | [973.20](973.20%20Bundesgesetz%20%C3%BCber%20den%20Abschluss%20von%20Schuldenkonsolidierungsabkommen.md) | Bundesgesetz vom 24. März 2000 über den Abschluss von Schuldenkonsolidierungsabkommen |  | 2000-08-01 | 2007-06-01 ([AS 2007 2387](https://fedlex.data.admin.ch/eli/oc/2007/332)) |
 | [974.0](974.0%20Bundesgesetz%20%C3%BCber%20die%20internationale%20Entwicklungszusammenarbeit%20und%20humanit%C3%A4re%20Hilfe.md) | Bundesgesetz vom 19. März 1976 über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe |  | 1977-07-01 | 2022-01-01 ([AS 2021 662](https://fedlex.data.admin.ch/eli/oc/2021/662)) |
 | [974.01](974.01%20Verordnung%20%C3%BCber%20die%20internationale%20Entwicklungszusammenarbeit%20und%20humanit%C3%A4re%20Hilfe.md) | Verordnung vom 12. Dezember 1977 über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe |  | 1978-01-01 | 2022-01-01 ([AS 2021 807](https://fedlex.data.admin.ch/eli/oc/2021/807)) |
