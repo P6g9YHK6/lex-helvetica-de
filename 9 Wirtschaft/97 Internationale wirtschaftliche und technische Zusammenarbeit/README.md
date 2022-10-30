@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [971.119](971.119%20Bundesbeschluss%20betreffend%20den%20Beitritt%20der%20Schweiz%20zum%20Internationalen%20konsultativen%E2%80%A6.md) | Bundesbeschluss vom 26. April 1951 betreffend den Beitritt der Schweiz zum Internationalen konsultativen Baumwollkomitee |  | 1951-04-26 | 1951-04-26 ([AS 1952 204](https://fedlex.data.admin.ch/eli/oc/1952/204_205_210)) |
 | [974.0](974.0%20Bundesgesetz%20%C3%BCber%20die%20internationale%20Entwicklungszusammenarbeit%20und%20humanit%C3%A4re%20Hilfe.md) | Bundesgesetz vom 19. März 1976 über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe |  | 1977-07-01 | 2022-01-01 ([AS 2021 662](https://fedlex.data.admin.ch/eli/oc/2021/662)) |
 | [974.01](974.01%20Verordnung%20%C3%BCber%20die%20internationale%20Entwicklungszusammenarbeit%20und%20humanit%C3%A4re%20Hilfe.md) | Verordnung vom 12. Dezember 1977 über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe |  | 1978-01-01 | 2022-01-01 ([AS 2021 807](https://fedlex.data.admin.ch/eli/oc/2021/807)) |
 | [974.03](974.03%20Verordnung%20%C3%BCber%20die%20Katastrophenhilfe%20im%20Ausland%20%28VKA%29.md) | Verordnung vom 24. Oktober 2001 über die Katastrophenhilfe im Ausland (VKA) | VKA | 2001-11-01 | 2018-11-01 ([AS 2018 3379](https://fedlex.data.admin.ch/eli/oc/2018/549)) |
