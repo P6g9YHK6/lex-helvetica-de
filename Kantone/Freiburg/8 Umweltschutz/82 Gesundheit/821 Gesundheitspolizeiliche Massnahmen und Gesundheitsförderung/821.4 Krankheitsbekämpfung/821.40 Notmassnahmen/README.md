@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -24,7 +24,6 @@
 | [821.40.65](821.40.65%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20zur%20Abfederung%20der%20Auswirkungen%E2%80%A6%20%28WMME-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus im Bereich der Medien | WMME-COVID-19 | 2020-05-08 | 2022-02-01 |
 | [821.40.66](821.40.66%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20zur%20Abfederung%20der%20Auswirkungen%E2%80%A6%20%28WMV-Bildung-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch die Unterstützung der Berufsberatung und der Berufsbildung | WMV-Bildung-COVID-19 | 2020-06-03 | 2022-01-01 |
 | [821.40.68](821.40.68%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20zur%20Abfederung%20der%20Auswirkungen%E2%80%A6%20%28MUSV-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus auf Unternehmerinnen und Unternehmer sowie Selbstständigerwerbende | MUSV-COVID-19 | 2020-11-06 | 2020-11-06 |
-| [821.40.69](821.40.69%20Verordnung%20%C3%BCber%20wirtschaftliche%20Massnahmen%20zur%20Abfederung%20der%20Auswirkungen%E2%80%A6%20%28WMHV-COVID-19%2022%29.md) | Verordnung über wirtschaftliche Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge für Härtefälle im Jahr 2022 | WMHV-COVID-19 22 | 2022-05-16 | 2022-05-16 |
 | [821.40.72](821.40.72%20Verordnung%20%C3%BCber%20die%20wirtschaftlichen%20Massnahmen%20zur%20Abfederung%20der%20Auswirkungen%E2%80%A6%20%28WMPA-COVID-19%29.md) | Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Unterstützung von Personen, die erstmals von Prekarität betroffen und armutsgefährdet sind | WMPA-COVID-19 | 2020-06-01 | 2020-12-14 |
 | [821.40.73](821.40.73%20Verordnung%20%C3%BCber%20kantonale%20Massnahmen%20zur%20Eind%C3%A4mmung%20der%20Ausbreitung%20des%20Coronavirus.md) | Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus |  | 2020-07-20 | 2022-02-22 |
 | [821.40.75](821.40.75%20Verordnung%20zu%20den%20Konsumgutscheinen%20f%C3%BCr%20Beg%C3%BCnstigte%20von%20Verbilligungen%20der%20Krankenkassenpr%C3%A4mien%E2%80%A6.md) | Verordnung zu den Konsumgutscheinen für Begünstigte von Verbilligungen der Krankenkassenprämien des kantonalen Wiederankurbelungsplans zur Bewältigung der Coronaviruskrise |  | 2020-12-01 | 2020-12-01 |
