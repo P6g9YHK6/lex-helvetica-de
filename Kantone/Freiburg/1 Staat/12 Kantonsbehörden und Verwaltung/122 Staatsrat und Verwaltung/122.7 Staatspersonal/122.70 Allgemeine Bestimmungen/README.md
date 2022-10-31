@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [122.70.19](122.70.19%20Verordnung%20%C3%BCber%20das%20Schlichtungs-%20und%20Schiedsorgan%20bei%20kollektiven%20Streitigkeiten%E2%80%A6%20%28SSOV%29.md) | Verordnung über das Schlichtungs- und Schiedsorgan bei kollektiven Streitigkeiten mit dem Staatspersonal | SSOV | 2019-07-01 | 2019-07-01 ([FR 2019_050](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5513/pdf_file)) |
 | [122.70.21](122.70.21%20Verordnung%20%C3%BCber%20das%20F%C3%BChren%20mit%20Zielen%2C%20Entwicklung%20und%20Beurteilung%20des%20Personals%20beim%20Staat%E2%80%A6%20%28VZEB%29.md) | Verordnung über das Führen mit Zielen, Entwicklung und Beurteilung des Personals beim Staat Freiburg | VZEB | 2022-01-01 | 2022-01-01 ([FR 2021_115](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6851/pdf_file)) |
 | [122.70.22](122.70.22%20Reglement%20%C3%BCber%20die%20Rechtsmittel%20im%20Bereiche%20der%20periodischen%20Qualifikation%20des%20Staatspersonals.md) | Reglement über die Rechtsmittel im Bereiche der periodischen Qualifikation des Staatspersonals |  | 2003-01-01 | 2003-01-01 |
+| [122.70.23](122.70.23%20Verordnung%20%C3%BCber%20das%20F%C3%BChren%20mit%20Zielen%2C%20Entwicklung%20und%20Beurteilung%20des%20Lehrpersonals%20der%20BKAD%20%28VZEB-LP%29.md) | Verordnung über das Führen mit Zielen, Entwicklung und Beurteilung des Lehrpersonals der BKAD | VZEB-LP | 2022-11-01 | 2022-11-01 ([FR 2022_111](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8825/pdf_file)) |
 | [122.70.31](122.70.31%20Verordnung%20%C3%BCber%20die%20mobile%20Arbeit%20des%20Staatspersonals.md) | Verordnung über die mobile Arbeit des Staatspersonals |  | 2017-07-01 | 2020-11-01 ([FR 2020_134](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6229/pdf_file)) |
 | [122.70.43](122.70.43%20Beschluss%20%C3%BCber%20die%20Anstellung%20invalider%20Personen%20%28WEV%29.md) | Beschluss über die Anstellung invalider Personen | WEV | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [122.70.51](122.70.51%20Richtlinie%20zum%20Telefonverzeichnis%20der%20Mitarbeiterinnen%20und%20Mitarbeiter%20des%20Staates.md) | Richtlinie zum Telefonverzeichnis der Mitarbeiterinnen und Mitarbeiter des Staates |  | 2016-11-01 | 2016-11-01 ([FR 2016_130](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4723/pdf_file)) |
