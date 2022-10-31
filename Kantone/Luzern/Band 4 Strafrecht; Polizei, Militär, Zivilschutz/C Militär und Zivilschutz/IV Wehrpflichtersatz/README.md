@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [385](385%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Wehrpflichtersatzabgabe.md) | Vollzugsverordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe |  | 2003-07-01 | 2013-06-01 ([LU 2013-32](https://srl.lu.ch/api/de/change_documents/file_dictionaries/130/pdf_file)) |
+| [385](385%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Wehrpflichtersatzabgabe.md) | Vollzugsverordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe |  | 2003-07-01 | 2022-11-01 ([LU 2022-053](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2671/pdf_file)) |
