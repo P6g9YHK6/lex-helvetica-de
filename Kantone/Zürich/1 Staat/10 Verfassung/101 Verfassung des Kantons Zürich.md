@@ -3,7 +3,7 @@ canton: "ZH"
 nr: "101"
 title: "Verfassung des Kantons Zürich"
 link: "https://www.lexfind.ch/fe/de/tol/21736"
-version_date: "2022-01-01"
+version_date: "2022-11-01"
 type: "Verfassung"
 in_force_since: "2006-01-01"
 source_format: "pdf"
@@ -353,9 +353,9 @@ b. interkantonale und internationale Verträge, deren Inhalt Gesetzesrang hat;
 
 c. Beschlüsse des Kantonsrates, die durch Gesetz dem Referendum unterstellt sind;
 
-d. Beschlüsse des Kantonsrates über: 1.<sup>8</sup> neue einmalige Ausgaben von mehr als 4 Millionen Franken,
+d. Beschlüsse des Kantonsrates über: 1.[^art_33-1] neue einmalige Ausgaben von mehr als 4 Millionen Franken,
 
-- 2.<sup>8</sup> neue wiederkehrende Ausgaben von jährlich mehr als 400 000 Franken;
+- 2.[^art_33-2] neue wiederkehrende Ausgaben von jährlich mehr als 400 000 Franken;
 
 e. Beschlüsse des Kantonsrates von grundlegender Bedeutung, die langfristige Auswirkungen auf die allgemeinen Lebensgrundlagen haben;
 
@@ -373,6 +373,9 @@ c. 45 Mitglieder des Kantonsrates (Kantonsratsreferendum).
 
 <sup>4</sup> Die Gemeinden bestimmen, welches Organ das Gemeindereferendum ergreifen kann. Die Stadt Zürich und die Stadt Winterthur können nur mit Beschluss ihres Parlaments das Referendum alleine ergreifen.
 
+[^art_33-1]: Fassung gemäss Änderung vom 17. August 2020 (OS 76, 371; ABl 2019-05-03). In Kraft seit 1. Januar 2022. Vom Bund gewährleistet durch Bundesbeschluss vom 16. März 2022 (BBl 2022, 780).
+[^art_33-2]: Fassung gemäss Änderung vom 17. August 2020 (OS 76, 371; ABl 2019-05-03). In Kraft seit 1. Januar 2022. Vom Bund gewährleistet durch Bundesbeschluss vom 16. März 2022 (BBl 2022, 780).
+
 #### Teil- und Variantenabstimmung
 
 ##### Art. 34 <a id="art-34"></a>
@@ -385,7 +388,9 @@ b. zusätzlich zur ganzen Vorlage auch über einzelne Bestimmungen abstimmen zu 
 
 <sup>2</sup> Findet keine Volksabstimmung statt, so gilt die vom Kantonsrat verabschiedete Hauptvorlage.
 
-##### Art. 35<sup>6</sup> <a id="art-356"></a>
+##### Art. 35[^art_35-1] <a id="art-35"></a>
+
+[^art_35-1]: Aufgehoben durch Änderung vom 23. April 2012 (OS 68, 131; ABl 2011, 3157). In Kraft seit 1. Mai 2013. Vom Bund gewährleistet durch Bundesbeschluss vom 24. September 2014 (BBl 2014, 7859).
 
 #### Konkurrierende Vorlagen
 
@@ -581,7 +586,7 @@ c. interkantonale und internationale Verträge, soweit nicht der Regierungsrat z
 
 #### Finanzbefugnisse
 
-##### Art. 56<sup>8</sup> <a id="art-568"></a>
+##### Art. 56[^art_56-1] <a id="art-56"></a>
 
 <sup>1</sup> Der Kantonsrat beschliesst mit einfachem Mehr über:
 
@@ -604,6 +609,8 @@ c. Beschlüsse im Rahmen der Budgetberatung, die zu einer höheren Belastung des
 d. Bestimmungen, die Staatsbeiträge oder Finanzausgleichsbeträge betreffen und Mehrausgaben nach sich ziehen können.
 
 <sup>3</sup> Der Kantonsrat beschliesst innert sechs Monaten über Anträge des Regierungsrates, die dem mittelfristigen Ausgleich der laufenden Rechnung des Staatshaushaltes dienen. Er ist an den Gesamtbetrag der mit den Anträgen erzielbaren Saldoverbesserung gebunden.
+
+[^art_56-1]: Fassung gemäss Änderung vom 17. August 2020 (OS 76, 371; ABl 2019-05-03). In Kraft seit 1. Januar 2022. Vom Bund gewährleistet durch Bundesbeschluss vom 16. März 2022 (BBl 2022, 780).
 
 #### Parlamentarische Kontrolle
 
@@ -713,7 +720,7 @@ Die Mitglieder des Regierungsrates haben in den Verhandlungen des Kantonsrates u
 
 #### Finanzbefugnisse
 
-##### Art. 68<sup>8</sup> <a id="art-688"></a>
+##### Art. 68[^art_68-1] <a id="art-68"></a>
 
 <sup>1</sup> Der Regierungsrat erarbeitet den Budgetentwurf und die Staatsrechnung.
 
@@ -726,6 +733,8 @@ b. neue wiederkehrende Ausgaben bis jährlich 400 000 Franken;
 c. gebundene Ausgaben.
 
 <sup>3</sup> Er beschliesst über die Veräusserung von Vermögenswerten bis 4 Millionen Franken, die öffentlichen Zwecken dienen.
+
+[^art_68-1]: Fassung gemäss Änderung vom 17. August 2020 (OS 76, 371; ABl 2019-05-03). In Kraft seit 1. Januar 2022. Vom Bund gewährleistet durch Bundesbeschluss vom 16. März 2022 (BBl 2022, 780).
 
 #### Interkantonale und internationale Zusammenarbeit
 
@@ -1099,6 +1108,18 @@ Kanton und Gemeinden sorgen für eine geordnete Besiedlung, die zweckmässige un
 
 <sup>3</sup> Kanton und Gemeinden können die Anwendung nachhaltiger Technologien fördern.
 
+#### Klima
+
+##### Art. 102a[^art_102a-1] <a id="art-102a"></a>
+
+<sup>1</sup> Kanton und Gemeinden setzen sich für die Begrenzung des Klimawandels und dessen Auswirkungen ein. Sie berücksichtigen dabei die Ziele des Bundes und der für die Schweiz verbindlichen internationalen Abkommen. Insbesondere richten sie ihre Massnahmen darauf aus, die Treibhausgasemissionen bis zur Treibhausgasneutralität zu vermindern.
+
+<sup>2</sup> Sie sorgen dafür, dass dazu geeignete Massnahmen, namentlich in den Bereichen Siedlungsentwicklung, Gebäude, Verkehr, Land- und Forstwirtschaft sowie Industrie und Gewerbe, umgesetzt werden.
+
+<sup>3</sup> Sie können die Entwicklung und Anwendung von Technologien, Materialien und Prozessen fördern, die zum Klimaschutz und zur Anpassung an den Klimawandel beitragen.
+
+[^art_102a-1]: Eingefügt durch Änderung vom 25. Oktober 2021 (OS 77, 457; ABl 2021-04-30). In Kraft seit 1. November 2022.
+
 #### Natur- und Heimatschutz
 
 ##### Art. 103 <a id="art-103"></a>
@@ -1115,9 +1136,11 @@ Kanton und Gemeinden sorgen für eine geordnete Besiedlung, die zweckmässige un
 
 <sup>2</sup> Der Kanton übt die Hoheit über die Staatsstrassen aus.
 
-<sup>2bis</sup> Der Kanton sorgt für ein leistungsfähiges Staatsstrassennetz für den motorisierten Privatverkehr. Eine Verminderung der Leistungsfähigkeit einzelner Abschnitte ist im umliegenden Strassennetz mindestens auszugleichen.<sup>7</sup>
+<sup>2bis</sup> Der Kanton sorgt für ein leistungsfähiges Staatsstrassennetz für den motorisierten Privatverkehr. Eine Verminderung der Leistungsfähigkeit einzelner Abschnitte ist im umliegenden Strassennetz mindestens auszugleichen.[^art_104-1]
 
 <sup>3</sup> Kanton und Gemeinden fördern den öffentlichen Personenverkehr im ganzen Kantonsgebiet.
+
+[^art_104-1]: Eingefügt durch Änderung vom 13. März 2017 (OS 73, 5; ABl 2016-02-05). In Kraft seit 1. Februar 2018. Vom Bund gewährleistet durch Bundesbeschluss vom 17. September 2018 (BBl 2018, 6287).
 
 #### Wasser
 
@@ -1323,6 +1346,8 @@ b. die Grundsätze der Bemessung;
 
 c. den Kreis der abgabepflichtigen Personen.
 
+### Finanzausgleich
+
 #### Art. 127 <a id="art-127"></a>
 
 <sup>1</sup> Der Kanton stellt den Finanzausgleich sicher.
@@ -1371,7 +1396,9 @@ c. die christkatholische Kirchgemeinde.
 
 <sup>2</sup> Die evangelisch-reformierte Landeskirche, die römisch-katholische Körperschaft und die christkatholische Kirchgemeinde sind im Rahmen des kantonalen Rechts autonom. Sie regeln:
 
-a. das Stimm- und Wahlrecht in ihren eigenen Angelegenheiten nach rechtsstaatlichen und demokratischen Grundsätzen in einem Erlass, welcher dem obligatorischen Referendum untersteht; b. die Zuständigkeit für die Neubildung, den Zusammenschluss und die Auflösung von Kirchgemeinden.
+a. das Stimm- und Wahlrecht in ihren eigenen Angelegenheiten nach rechtsstaatlichen und demokratischen Grundsätzen in einem Erlass, welcher dem obligatorischen Referendum untersteht;
+
+b. die Zuständigkeit für die Neubildung, den Zusammenschluss und die Auflösung von Kirchgemeinden.
 
 <sup>3</sup> Das Gesetz regelt:
 
@@ -1518,9 +1545,3 @@ Die Zweckverbände regeln innert vier Jahren nach Inkrafttreten dieser Verfassun
 ### Übergangsbestimmung zur Änderung vom 23. April 2012 (OS 68, 131)
 
 Hat der Kantonsrat vor Inkraftsetzung dieser Verfassungsänderung eine Vorlage beschlossen, so gilt für das Referendum das bisherige Recht.
-
-<sup>6</sup> Aufgehoben durch Änderung vom 23. April 2012 (OS 68, 131; ABl 2011, 3157). In Kraft seit 1. Mai 2013. Vom Bund gewährleistet durch Bundesbeschluss vom 24. September 2014 (BBl 2014, 7859).
-
-<sup>7</sup> Eingefügt durch Änderung vom 13. März 2017 (OS 73, 5; ABl 2016-02-05). In Kraft seit 1. Februar 2018. Vom Bund gewährleistet durch Bundesbeschluss vom 17. September 2018 (BBl 2018, 6287).
-
-<sup>8</sup> Fassung gemäss Änderung vom 17. August 2020 (OS 76, 371; ABl 2019-05-03). In Kraft seit 1. Januar 2022. Vom Bund gewährleistet durch Bundesbeschluss vom 16. März 2022 (BBl 2022, 780).
