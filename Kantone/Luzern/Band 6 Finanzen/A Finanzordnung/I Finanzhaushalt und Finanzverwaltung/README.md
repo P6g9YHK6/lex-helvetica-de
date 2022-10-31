@@ -10,4 +10,4 @@
 |---|---|---|---|---|
 | [600](600%20Gesetz%20%C3%BCber%20die%20Steuerung%20der%20Finanzen%20und%20Leistungen%20%28FLG%29.md) | Gesetz über die Steuerung der Finanzen und Leistungen | FLG | 2006-01-01 | 2017-12-01 ([LU 2017-100](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2213/pdf_file)) |
 | [601](601%20Staatsbeitragsgesetz.md) | Staatsbeitragsgesetz |  | 1997-01-01 | 2013-01-01 ([LU 2012-79](https://srl.lu.ch/api/de/change_documents/file_dictionaries/251/pdf_file)) |
-| [600a](600a%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Steuerung%20der%20Finanzen%20und%20Leistungen%20%28FLV%29.md) | Verordnung zum Gesetz über die Steuerung der Finanzen und Leistungen | FLV | 2011-01-01 | 2021-01-01 ([LU 2020-021](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2441/pdf_file)) |
+| [600a](600a%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Steuerung%20der%20Finanzen%20und%20Leistungen%20%28FLV%29.md) | Verordnung zum Gesetz über die Steuerung der Finanzen und Leistungen | FLV | 2011-01-01 | 2022-11-01 ([LU 2022-054](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2672/pdf_file)) |
