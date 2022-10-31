@@ -4,7 +4,7 @@ nr: "993"
 title: "Kantonale Geldspielverordnung"
 short: "KGSV"
 link: "https://srl.lu.ch/app/de/texts_of_law/993"
-version_date: "2020-07-01"
+version_date: "2022-11-01"
 type: "Verordnung"
 adopted: "2020-05-19"
 in_force_since: "2004-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (KGSV)
 
-vom 19.05.2020 (Stand 01.07.2020)
+vom 19.05.2020 (Stand 01.11.2022)
 
 Der Regierungsrat des Kantons Luzern
 
@@ -88,7 +88,7 @@ beschliesst:
 
 <sup>2</sup> Von der Bewilligungspflicht ausgenommen sind Tombolas, bei denen zur Ermittlung eines Gewinns eine einzige einfache Zufallsziehung oder eine ähnliche Prozedur notwendig ist (z. B. Losverkauf, Glücksrad). Die maximale Plansumme von 50 000 Franken pro Veranstaltung darf nicht überschritten werden.
 
-<sup>3</sup> Sämtliche Kleinspiele dürfen nur von einer juristischen Person nach schweizerischem Recht, die sich keiner wirtschaftlichen Aufgabe widmet, durchgeführt werden. Werden Dritte mit der Organisation oder Durchführung von Kleinspielen beauftragt, so gelten für diese dieselben Voraussetzungen.
+<sup>3</sup> Kleinlotterien und lokale Sportwetten dürfen nur von einer juristischen Person nach schweizerischem Recht, die sich keiner wirtschaftlichen Aufgabe widmet, durchgeführt werden. Werden Dritte mit der Organisation oder Durchführung von Kleinspielen beauftragt, so gelten für diese dieselben Voraussetzungen.
 
 ### § 9 Lottos <a id="art-9"></a>
 
@@ -130,7 +130,7 @@ beschliesst:
 
 ### § 13 Kleinlotterien <a id="art-13"></a>
 
-<sup>1</sup> Kleinlotterien werden nur zum Verkauf von gedruckten vorgezogenen Losen zur Unterstützung von lokalen Anlässen mit regionaler oder überregionaler Bedeutung bewilligt. Vorbehalten bleiben Kleinlotterien gemäss § 9 Absatz 4.
+<sup>1</sup> Kleinlotterien werden zur Unterstützung von lokalen Anlässen und von gemeinnützigen Organisationen mit regionaler oder überregionaler Bedeutung bewilligt. Vorbehalten bleiben Kleinlotterien gemäss § 9 Absatz 4.
 
 <sup>2</sup> Das Gesuch für Kleinlotterien ist spätestens bis 31. August des Vorjahres des gewünschten Durchführungsjahres einzureichen. Im Bewilligungsgesuch ist die für die Durchführung der Veranstaltung verantwortliche Person zu bezeichnen.
 
@@ -185,3 +185,5 @@ G 2020-039
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 19.05.2020 | 01.07.2020 | Erlass | Erstfassung | G 2020-039 |
+| 20.09.2022 | 01.11.2022 | § 8 Abs. 3 | geändert | G 2022-052 |
+| 20.09.2022 | 01.11.2022 | § 13 Abs. 1 | geändert | G 2022-052 |
