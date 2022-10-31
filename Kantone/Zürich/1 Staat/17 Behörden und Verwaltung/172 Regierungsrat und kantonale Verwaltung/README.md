@@ -19,7 +19,7 @@
 | [172.110.6](172.110.6%20Organisationsverordnung%20der%20Bildungsdirektion%20%28OV%20BI%29.md) | Organisationsverordnung der Bildungsdirektion | OV BI | 2017-01-25 | 2017-01-25 |
 | [172.110.7](172.110.7%20Organisationsverordnung%20der%20Baudirektion%20%28BDOV%29.md) | Organisationsverordnung der Baudirektion | BDOV | 2012-10-01 | 2021-01-01 |
 | [172.15](172.15%20Verordnung%20%C3%BCber%20das%20Rekursverfahren%20vor%20dem%20Regierungsrat.md) | Verordnung über das Rekursverfahren vor dem Regierungsrat |  | 1999-10-01 | 2007-09-01 |
-| [172.16](172.16%20Rechtsetzungsverordnung%20%28RSV%29.md) | Rechtsetzungsverordnung | RSV | 2001-01-01 | 2001-01-01 |
+| [172.16](172.16%20Rechtsetzungsverordnung%20%28RSV%29.md) | Rechtsetzungsverordnung | RSV | 2001-01-01 | 2022-11-01 |
 | [172.18](172.18%20Beschluss%20des%20Kantonsrates%20%C3%BCber%20die%20Festsetzung%20der%20Entsch%C3%A4digung%20f%C3%BCr%20die%20Mitglieder%E2%80%A6.md) | Beschluss des Kantonsrates über die Festsetzung der Entschädigung für die Mitglieder des Regierungsrates |  | 1997-01-01 | 2022-01-01 |
 | [172.181](172.181%20Vollzugsregelung%20zum%20Beschluss%20des%20Kantonsrates%20%C3%BCber%20die%20Festsetzung%20der%20Entsch%C3%A4digung%E2%80%A6.md) | Vollzugsregelung zum Beschluss des Kantonsrates über die Festsetzung der Entschädigung für die Mitglieder des Regierungsrates vom 31. August 2015 |  | 2019-05-06 | 2019-05-06 |
 | [172.311](172.311%20Verordnung%20%C3%BCber%20die%20Kantonale%20Drucksachen-%20und%20Materialzentrale%20%28KDMZ%29.md) | Verordnung über die Kantonale Drucksachen- und Materialzentrale (KDMZ) |  | 1997-01-01 | 1997-01-01 |
