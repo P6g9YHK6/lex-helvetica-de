@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [725.1](725.1%20Strassengesetz%20%28StrG%29.md) | Strassengesetz | StrG | 2006-05-01 | 2018-01-01 ([VS 2017-003](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/236/pdf_file)) |
-| [725.100](725.100%20Beschluss%20betreffend%20die%20Deklassierung%20und%20Klassierung%20von%20Strassen.md) | Beschluss betreffend die Deklassierung und Klassierung von Strassen |  | 1999-07-02 | 1999-07-02 |
+| [725.100](725.100%20Beschluss%20%C3%BCber%20die%20Deklassierung%20und%20Klassierung%20von%20Strassen.md) | Beschluss über die Deklassierung und Klassierung von Strassen |  | 1999-07-02 | 2022-11-16 |
 | [725.101](725.101%20Beschluss%20betreffend%20die%20Kriterien%20zur%20Festlegung%20der%20Priorit%C3%A4ten%20f%C3%BCr%20den%20Bau%2C%20die%20Korrektion%E2%80%A6.md) | Beschluss betreffend die Kriterien zur Festlegung der Prioritäten für den Bau, die Korrektion und Wiederinstandstellung der Strassen und öffentlichen Verkehrswege |  | 1994-04-01 | 1994-04-01 |
 | [725.105](725.105%20Reglement%20%C3%BCber%20die%20Wintersperre%20von%20kantonalen%20Strassen%20und%20Wegen.md) | Reglement über die Wintersperre von kantonalen Strassen und Wegen |  | 2010-10-15 | 2010-10-15 |
 | [725.109](725.109%20Reglement%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20den%20Sondergebrauch%20des%20%C3%B6ffentlichen%20Eigentums%20auf%20kantonalen%E2%80%A6.md) | Reglement über die Gebühren für den Sondergebrauch des öffentlichen Eigentums auf kantonalen Verkehrswegen und am Genfersee |  | 2017-04-14 | 2017-04-14 |
