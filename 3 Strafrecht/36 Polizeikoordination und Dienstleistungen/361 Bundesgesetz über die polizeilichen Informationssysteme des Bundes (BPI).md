@@ -3,8 +3,8 @@ sr: "361"
 title: "Bundesgesetz vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes (BPI)"
 short: "BPI"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/698"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/698/20220601/de"
-version_date: "2022-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/698/20221122/de"
+version_date: "2022-11-22"
 type: "Bundesgesetz"
 adopted: "2008-06-13"
 in_force_since: "2008-12-05"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (BPI)
 
-vom 13. Juni 2008 (Stand am 1. Juni 2022)
+vom 13. Juni 2008 (Stand am 22. November 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -62,6 +62,18 @@ Dieses Gesetz gilt für die Bearbeitung von Daten durch Behörden des Bundes und
 
 - a. dies zur Erfüllung ihrer Wartungs- und Programmierungsarbeiten unbedingt erforderlich ist; und
 - b. die Datensicherheit gewährleistet ist.
+
+### Art. 5*a*[^art_5a-1] Zweckwidriges Bearbeiten von Daten im N-SIS <a id="art-5a"></a>
+
+Mit Busse wird bestraft, wer Daten des N-SIS für andere als in Artikel 16 vorgesehene Zwecke bearbeitet.
+
+[^art_5a-1]: Eingefügt durch Anhang 1 Ziff. 5 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 22. Nov. 2022 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [**2022** 637](https://fedlex.data.admin.ch/eli/oc/2022/637); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
+
+### Art. 5*b*[^art_5b-1] Strafverfolgung <a id="art-5b"></a>
+
+Die Verfolgung und Beurteilung der Widerhandlungen nach Artikel 5*a* obliegt den Kantonen.
+
+[^art_5b-1]: Eingefügt durch Anhang 1 Ziff. 5 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 22. Nov. 2022 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [**2022** 637](https://fedlex.data.admin.ch/eli/oc/2022/637); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
 
 ### Art. 6 Aufbewahrungsdauer, Löschung, Archivierung und Vernichtung der Daten <a id="art-6"></a>
 
@@ -133,6 +145,16 @@ Dieses Gesetz gilt für die Bearbeitung von Daten durch Behörden des Bundes und
 
 [^art_8a-1]: Eingefügt durch Ziff. II 8 des BG vom 28. Sept. 2018 über die Umsetzung der Richtlinie (EU) 2016/680 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung, in Kraft seit 1. März 2019 ([AS **2019** 625](https://fedlex.data.admin.ch/eli/oc/2019/111); [BBl **2017** 6941](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 [^art_8a-2]: [SR **235.3**](https://fedlex.data.admin.ch/eli/cc/2019/112)
+
+### Art. 8*b*[^art_8b-1] Aufsicht über die Datenbearbeitung im Rahmen der Zusammenarbeit von Schengen <a id="art-8b"></a>
+
+<sup>1</sup> Die kantonalen Datenschutzbehörden und der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte (EDÖB) arbeiten im Rahmen ihrer jeweiligen Zuständigkeiten zusammen.
+
+<sup>2</sup> Der EDÖB übt die Aufsicht über die Bearbeitung von Personendaten im Rahmen der Zusammenarbeit von Schengen aus. Er koordiniert die Aufsichtstätigkeit mit den kantonalen Datenschutzbehörden.
+
+<sup>3</sup> Er arbeitet bei der Wahrnehmung seiner Aufgaben mit dem Europäischen Datenschutzbeauftragten zusammen; für diesen ist er nationale Aufsichtsbehörde.
+
+[^art_8b-1]: Eingefügt durch Anhang 1 Ziff. 5 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 22. Nov. 2022 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [**2022** 637](https://fedlex.data.admin.ch/eli/oc/2022/637); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
 
 ## 2. Abschnitt: Polizeilicher Informationssystem-Verbund
 
@@ -262,113 +284,128 @@ Dieses Gesetz gilt für die Bearbeitung von Daten durch Behörden des Bundes und
 
 <sup>1</sup> Fedpol betreibt das Informationssystem zur Personenidentifikation im Rahmen der Strafverfolgung und der Suche nach vermissten Personen. Das System enthält Daten zu Personen, die erkennungsdienstlich behandelt worden sind (Identität, Grund der erkennungsdienstlichen Behandlung, Informationen zur Straftat), und Daten über Spuren, die an einem Tatort gesichert worden sind.
 
-<sup>2</sup> Die DNA-Profile und die anderen erkennungsdienstlichen Daten (Finger- und Handballenabdrücke, Spuren, die an einem Tatort gesichert worden sind, Fotografien und Personenbeschreibungen) werden in voneinander getrennten Informationssystemen gemäss den Bestimmungen des DNA-Profil-Gesetzes vom 20. Juni 2003[^art_14-1] beziehungsweise gemäss Artikel 354 des Strafgesetzbuches[^art_14-2] bearbeitet. Die DNA-Profile und die erkennungsdienstlichen Daten sind mit den übrigen Daten nach Absatz 1 mittels einer Prozesskontrollnummer verknüpft. Nur fedpol ist befugt, die Verbindung zwischen der Prozesskontrollnummer und den weiteren Daten nach Absatz 1 herzustellen.
+<sup>2</sup> Die DNA-Profile und die anderen erkennungsdienstlichen Daten (Finger- und Handballenabdrücke, Spuren, die an einem Tatort gesichert worden sind, Fotografien und Personenbeschreibungen) werden in voneinander getrennten Informationssystemen gemäss den Bestimmungen des DNA-Profil-Gesetzes vom 20. Juni 2003[^art_14-1] beziehungsweise gemäss Artikel 354 des Strafgesetzbuches (StGB)[^art_14-2] bearbeitet.[^art_14-3] Die DNA-Profile und die erkennungsdienstlichen Daten sind mit den übrigen Daten nach Absatz 1 mittels einer Prozesskontrollnummer verknüpft. Nur fedpol ist befugt, die Verbindung zwischen der Prozesskontrollnummer und den weiteren Daten nach Absatz 1 herzustellen.
 
 <sup>3</sup> Die Bearbeitung der Daten im Informationssystem ist nur den auf erkennungsdienstliche Aufgaben spezialisierten Personen bei fedpol gestattet. Zugriff auf diese Daten mittels eines automatisierten Abrufverfahrens haben:
 
-- a.[^art_14-3] die BKP, die Abteilungen Einsatz und Fahndung sowie Operative Polizeizusammenarbeit bei der Hauptabteilung Internationale Polizeikooperation und die Sektion Polizeisysteme der Hauptabteilung Dienste;
-- b. das BJ zur Erfüllung der ihm aus dem Rechtshilfegesetz vom 20. März 1981[^art_14-4] übertragenen Aufgaben;
+- a.[^art_14-4] die BKP, die Abteilungen Einsatz und Fahndung sowie Operative Polizeizusammenarbeit bei der Hauptabteilung Internationale Polizeikooperation und die Sektion Polizeisysteme der Hauptabteilung Dienste;
+- b. das BJ zur Erfüllung der ihm aus dem Rechtshilfegesetz vom 20. März 1981[^art_14-5] übertragenen Aufgaben;
 - c. der mit der Führung des automatisierten Polizeifahndungssystems betraute Dienst zur Identitätsabklärung der zu ausschreibenden Personen.
 
 [^art_14-1]: [SR **363**](https://fedlex.data.admin.ch/eli/cc/2004/811)
 [^art_14-2]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_14-3]: Fassung gemäss Ziff. I der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 ([AS **2008** 6261](https://fedlex.data.admin.ch/eli/oc/2008/853)).
-[^art_14-4]: [SR **351.1**](https://fedlex.data.admin.ch/eli/cc/1982/846_846_846)
+[^art_14-3]: Fassung gemäss Anhang 1 Ziff. 5 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 22. Nov. 2022 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [**2022** 637](https://fedlex.data.admin.ch/eli/oc/2022/637); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
+[^art_14-4]: Fassung gemäss Ziff. I der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 ([AS **2008** 6261](https://fedlex.data.admin.ch/eli/oc/2008/853)).
+[^art_14-5]: [SR **351.1**](https://fedlex.data.admin.ch/eli/cc/1982/846_846_846)
 
 ## 3. Abschnitt: Andere polizeiliche Informationssysteme
 
-### Art. 15 Automatisiertes Polizeifahndungssystem <a id="art-15"></a>
+### Art. 15[^art_15-1] Automatisiertes Polizeifahndungssystem <a id="art-15"></a>
 
 <sup>1</sup> Fedpol betreibt in Zusammenarbeit mit den Kantonen ein automatisiertes Personen- und Sachfahndungssystem. Dieses dient den zuständigen Behörden des Bundes und der Kantone bei der Erfüllung folgender Aufgaben:
 
 - a. Verhaftung von Personen oder Ermittlung ihres Aufenthaltes im Rahmen einer Strafuntersuchung oder eines Straf- und Massnahmenvollzuges;
-- b.[^art_15-1] Anhaltung bei Kindes- oder Erwachsenenschutzmassnahmen oder fürsorgerischer Unterbringung;
-- c. Ermittlung des Aufenthaltes vermisster Personen;
-- d.[^art_15-2] Durchführung von Fernhalte- und Zwangsmassnahmen gegenüber Ausländerinnen und Ausländern nach Artikel 121 Absatz 2 der Bundesverfassung, nach Artikel 66*a* oder 66*a*<sup>bis</sup> des Strafgesetzbuchs[^art_15-3] oder Artikel 49*a* oder 49*a*<sup>bis</sup> des Militärstrafgesetzes vom 13. Juni 1927[^art_15-4], nach dem AIG[^art_15-5] oder nach dem Asylgesetz vom 26. Juni 1998[^art_15-6];
-- d<sup>bis</sup>.[^art_15-7] systematischer Abgleich der Daten des Passagier-Informationssystems mit dem automatisierten Polizeifahndungssystem nach Artikel 104*a* Absatz 4 AIG;
-- e. Bekanntgabe von Aberkennungen ausländischer, in der Schweiz ungültiger Führerausweise;
-- f. Ermittlung des Aufenthaltsortes von Führerinnen und Führern von Motorfahrzeugen ohne Versicherungsschutz;
-- g. Fahndung nach abhandengekommenen oder gestohlenen Fahrzeugen und Gegenständen;
-- g<sup>bis</sup>.[^art_15-8] Vollzug polizeilicher Massnahmen zur Verhinderung terroristischer Aktivitäten nach dem 5. Abschnitt des Bundesgesetzes vom 21. März 1997[^art_15-9] über Massnahmen zur Wahrung der inneren Sicherheit (BWIS);
-- h.[^art_15-10] Meldungen von Personen, gegen die eine Ausreisebeschränkung nach Artikel 24*c* BWIS verfügt wurde;
-- i.[^art_15-11] Verhinderung von internationaler Kindesentführung, auf Anordnung einer richterlichen Behörde oder der Kindesschutzbehörde;
-- j.[^art_15-12] verdeckte Registrierung oder gezielte Kontrolle von Personen, Fahrzeugen, Wasserfahrzeugen, Luftfahrzeugen und Containern gestützt auf Artikel 3*b* des Bundesgesetzes vom 7. Oktober 1994[^art_15-13] über die kriminalpolizeilichen Zentralstellen des Bundes und gemeinsame Zentren für Polizei- und Zollzusammenarbeit mit anderen Staaten oder auf Bestimmungen des kantonalen Rechts zur Strafverfolgung oder zur Abwehr von Gefahren für die öffentliche Sicherheit oder für die innere oder äussere Sicherheit;
-- k. Überprüfung von Personen in einem Straf- oder Massnahmenvollzug, die eine Straftat im Sinne von Artikel 64 Absatz 1 des Strafgesetzbuches[^art_15-14] begangen haben.
+- b. Suche nach tatverdächtigen Personen, deren Identität unbekannt ist;
+  Durchführung von Massnahmen zum Schutz von Personen:
+  - 1. Anhaltung oder Gewahrsamnahme bei Kindes- oder Erwachsenenschutzmassnahmen oder fürsorgerischer Unterbringung,
+  - 2. Verhinderung von internationaler Kindesentführung, auf Anordnung einer richterlichen Behörde oder der Kindes- und Erwachsenenschutzbehörde,
+  - 3. Anhaltung von erwachsenen urteilsfähigen Personen im Interesse ihres eigenen Schutzes, mit Einwilligung der betroffenen Person oder auf Anordnung der kantonalen Polizeibehörden;
+- c.
+- d. Ermittlung des Aufenthaltes vermisster Personen sowie deren Anhaltung 
+  oder Gewahrsamnahme;
+- e. Durchführung von Fernhalte- und Zwangsmassnahmen gegenüber Ausländerinnen und Ausländern nach Artikel 121 Absatz 2 der Bundesverfassung (BV), nach Artikel 66*a* oder 66*a*<sup>bis</sup> StGB[^art_15-2] oder Artikel 49*a* oder 49*a*<sup>bis</sup> des Militärstrafgesetzes vom 13. Juni 1927[^art_15-3] (MStG), nach dem AIG[^art_15-4] oder nach dem Asylgesetz vom 26. Juni 1998[^art_15-5] (AsylG);
+- f. systematischer Abgleich der Daten des Passagier-Informationssystems mit dem automatisierten Polizeifahndungssystem nach Artikel 104*a* Absatz 4 AIG;
+- g. Bekanntgabe von Aberkennungen ausländischer, in der Schweiz ungültiger Führerausweise;
+- g<sup>bis</sup>. Vollzug polizeilicher Massnahmen zur Verhinderung terroristischer Aktivitäten nach dem 5. Abschnitt des Bundesgesetzes vom 21. März 1997[^art_15-6] über Massnahmen zur Wahrung der inneren Sicherheit (BWIS);
+- h. Ermittlung des Aufenthaltsortes von Führerinnen und Führern von Motorfahrzeugen ohne Haftpflichtversicherung;
+- i. Fahndung nach Fahrzeugen, Luftfahrzeugen und Wasserfahrzeugen, einschliesslich Motoren und anderer identifizierbarer Teile, sowie Containern, amtlichen Dokumenten, Nummernschildern oder anderen Gegenständen;
+- j. Meldungen von Personen, gegen die eine Ausreisebeschränkung nach Artikel 24*c* BWIS verfügt wurde;
+- j<sup>bis</sup>. verdeckte Registrierung oder gezielte Kontrolle von Personen, Fahrzeugen, Wasserfahrzeugen, Luftfahrzeugen und Containern gestützt auf Artikel 3*b* des Bundesgesetzes vom 7. Oktober 1994[^art_15-7] über die kriminalpolizeilichen Zentralstellen des Bundes und gemeinsame Zentren für Polizei- und Zollzusammenarbeit mit anderen Staaten oder auf Bestimmungen des kantonalen Rechts zur Strafverfolgung oder zur Abwehr von Gefahren für die öffentliche Sicherheit oder für die innere oder äussere Sicherheit;
+- k. Informationsgewinnung und -austausch mittels verdeckter Registrierung, Ermittlungsanfrage oder gezielter Kontrolle von Personen, Fahrzeugen oder anderen Gegenständen zum Zweck der Strafverfolgung, der Strafvollstreckung, der Abwehr von Gefahren für die öffentliche Sicherheit oder der Wahrung der inneren oder äusseren Sicherheit;
+- l. Überprüfung von Personen in einem Straf- oder Massnahmenvollzug, die eine Straftat im Sinne von Artikel 64 Absatz 1 StGB begangen haben;
+- m. Ermittlung des Aufenthaltes von zivildienst- und von arbeitspflichtigen Personen nach Artikel 80*b* Absatz 1 Buchstabe g des Bundesgesetzes über den zivilen Ersatzdienst vom 6. Oktober 1995[^art_15-8].
 
-<sup>2</sup> Das System enthält die der Identifikation gesuchter Personen und Sachen dienenden Daten sowie die Daten zu den Fahndungsmerkmalen, zu den zu treffenden Massnahmen bei deren Auffindung, zu den zuständigen Behörden, zu den betroffenen Drittpersonen (Zeugen, Geschädigte, gesetzliche Vertreterinnen oder Vertreter, Inhaberinnen oder Inhaber, Finderinnen oder Finder) und zu den ungeklärten Straftaten.
+<sup>2</sup> Das System enthält die der Identifikation gesuchter Personen und Sachen dienenden Daten, erkennungsdienstliche Daten sowie die Daten zu den Fahndungsmerkmalen, zu den zu treffenden Massnahmen bei deren Auffindung, zu den zuständigen Behörden, zu den betroffenen Drittpersonen (Zeuginnen und Zeugen, Geschädigte, gesetzliche Vertreterinnen oder Vertreter, Inhaberinnen oder Inhaber, Finderinnen oder Finder) und zu den ungeklärten Straftaten.
 
 <sup>3</sup> Die folgenden Behörden können Ausschreibungen über das Informationssystem verbreiten:
 
-- a. fedpol zur Erfüllung der Aufgaben nach Absatz 1;
-- b. die Eidgenössische Spielbankenkommission zur Erfüllung der Aufgaben nach Absatz 1 Buchstaben a und g;
+- a. fedpol, zur Erfüllung der Aufgaben nach Absatz 1;
+- b. die Eidgenössische Spielbankenkommission, zur Erfüllung der Aufgaben nach Absatz 1 Buchstaben a und i;
 - c. die Bundesanwaltschaft, zur Erfüllung der Aufgaben nach Absatz 1 Buchstabe a;
-- d. die Zentralbehörde zur Behandlung internationaler Kindesentführungen nach dem Übereinkommen vom 25. Oktober 1980[^art_15-15] über die zivilrechtlichen Aspekte internationaler Kindesentführung, zur Erfüllung der Aufgaben nach Absatz 1 Buchstaben c und i;
-- e. das BJ, im Rahmen der Anwendung des Rechtshilfegesetzes vom 20. März 1981[^art_15-16], zur Erfüllung der Aufgaben nach Absatz 1 Buchstaben a und g;
-- f.[^art_15-17] das SEM, zur Erfüllung der Aufgaben nach Absatz 1 Buchstaben d und d<sup>bis</sup>;
-- g. die Oberzolldirektion, zur Erfüllung der Aufgaben nach Absatz 1 Buchstaben a und g;
-- h. die Militärjustizbehörden, zur Erfüllung der Aufgaben nach Absatz 1 Buchstabe a;
-- i. die kantonalen Polizeibehörden, zur Erfüllung der Aufgaben nach Absatz 1;
-- j. weitere vom Bundesrat durch Verordnung bezeichnete kantonale Zivilbehörden, zur Erfüllung der Aufgaben nach Absatz 1 Buchstaben b, c, e, f, g und i;
-- k.[^art_15-18] der NDB zur Erfüllung der Aufgaben nach Absatz 1 Buchstabe j.
+- d. die Zentralbehörde zur Behandlung internationaler Kindesentführungen nach dem Übereinkommen vom 25. Oktober 1980[^art_15-9] über die zivilrechtlichen Aspekte internationaler Kindesentführung, zur Erfüllung der Aufgaben nach Absatz 1 Buchstabe d;
+- e die für den Vollzug der Landesverweisung nach Artikel 66*a* oder 66*a*<sup>bis</sup> StGB oder Artikel 49*a* oder 49*a*<sup>bis</sup> MStG zuständigen Behörden zur Erfüllung der Aufgaben nach Absatz 1 Bst. e;
+- f. das BJ, im Rahmen der Anwendung des Rechtshilfegesetzes vom 20. März 1981[^art_15-10], zur Erfüllung der Aufgaben nach Absatz 1 Buchstaben a und i;
+- g. das SEM, zur Erfüllung der Aufgaben nach Absatz 1 Buchstaben e und f;
+- h. die Oberzolldirektion, zur Erfüllung der Aufgaben nach Absatz 1 Buchstaben a und i;
+- i. die Militärjustizbehörden, zur Erfüllung der Aufgaben nach Absatz 1 Buchstabe a;
+- j. die kantonalen Polizeibehörden, zur Erfüllung der Aufgaben nach Absatz 1;
+- k. weitere vom Bundesrat durch Verordnung bezeichnete kantonale Zivilbehörden, zur Erfüllung der Aufgaben nach Absatz 1 Buchstaben c, d, g, h und i;
+- l. der NDB zur Erfüllung der Aufgaben nach Absatz 1 Buchstabe k.
 
-<sup>4</sup> Folgende Behörden und Stellen dürfen zur Erfüllung ihrer Aufgaben mittels Abrufverfahren Daten aus dem Informationssystem abrufen:[^art_15-19]
+<sup>4</sup> Folgende Behörden und Stellen dürfen zur Erfüllung ihrer Aufgaben mittels Abrufverfahren Daten aus dem Informationssystem abrufen:
 
 - a. die in Absatz 3 aufgeführten Behörden;
 - b. das Grenzwachtkorps und die Zollbüros;
-- c. die schweizerischen Vertretungen im Ausland und der Dienst für konsularischen Schutz des Eidgenössischen Departements für auswärtige Angelegenheiten;
-- d. das Interpol-Generalsekretariat und die ausländischen nationalen Interpol-Zentralbüros, soweit es um abhandengekommene Fahrzeuge und Gegenstände geht, mit Ausnahme personenbezogener Daten;
-- e. die Strassenverkehrsämter, soweit es um Fahrzeuge geht;
-- f. die Behörde, die nach Artikel 21 Absatz 1 BWIS mit der Durchführung von persönlichen Sicherheitsprüfungen betraut ist;
+- c. die schweizerischen Vertretungen im Ausland und der Dienst für konsularischen Schutz des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA);
+- d. das Interpol-Generalsekretariat und die ausländischen nationalen Interpol-Zentralbüros, soweit es um abhandengekommene Fahrzeuge und Gegen‑ 
+  stände geht, mit Ausnahme von Personendaten;
+- e. die Strassenverkehrs- und Schifffahrtsämter, soweit es um Strassen- oder Wasserfahrzeuge sowie zugehörige Dokumente oder Nummernschilder geht;
+- f. die Behörde, die nach Artikel 21 Absatz 1 BWIS mit der Durchführung von Personensicherheitsprüfungen betraut ist;
 - g. das Staatssekretariat für Wirtschaft und die kantonalen sowie kommunalen Migrations- und Arbeitsmarktbehörden, zwecks Abklärung, ob eine ausländische Staatsangehörige oder ein ausländischer Staatsangehöriger im Informationssystem verzeichnet ist;
-- h. die Behörden gemäss Artikel 4 des Ausweisgesetzes vom 22. Juni 2001[^art_15-20], zwecks Abklärung des Vorliegens allfälliger Gründe für die Verweigerung der Ausstellung eines Ausweises;
-- i.[^art_15-21] der NDB zur Feststellung des Aufenthaltsortes von Personen und des Standortes von Fahrzeugen nach Massgabe des Nachrichtendienstgesetzes vom 25. September 2015[^art_15-22] (NDG);
-- j. weitere vom Bundesrat durch Verordnung bezeichnete Justiz- und Verwaltungsbehörden;
-- k.[^art_15-23] die Transportpolizei.
+- h. die Behörden gemäss Artikel 4 des Ausweisgesetzes vom 22. Juni 2001[^art_15-11], zwecks Abklärung des Vorliegens allfälliger Gründe für die Verweigerung der Ausstellung eines Ausweises;
+- i. der NDB zur Feststellung des Aufenthaltsortes von Personen und des Standortes von Fahrzeugen nach Massgabe des Nachrichtendienstgesetzes vom 25. September 2015[^art_15-12] (NDG);
+- j. das Bundesamt für Zivilluftfahrt, soweit es um Luftfahrzeuge einschliesslich zugehöriger Dokumente, Motoren und anderer identifizierbarer Teile geht;
+  das SEM, die kantonalen und kommunalen Migrationsbehörden:
+  - 1. zur Prüfung der Voraussetzungen für die Einreise und den Aufenthalt in der Schweiz,
+  - 2. für Verfahren über Erwerb oder Verlust des Bürgerrechts im Rahmen des Bürgerrechtsgesetzes vom 20. Juni 2014[^art_15-13] (BüG);
+- k.
+- l.[^art_15-14] die Transportpolizei;
+- m.[^art_15-15] weitere vom Bundesrat durch Verordnung bezeichnete Justiz- und Verwaltungsbehörden.
 
 <sup>5</sup> Das automatisierte Personen- und Sachfahndungssystem kann mit anderen Informationssystemen so verbunden werden, dass die Benutzenden des Systems nach Absatz 4 mit einer einzigen Abfrage andere Informationssysteme konsultieren können, sofern sie über die notwendigen Zugriffsberechtigungen verfügen.
 
-[^art_15-1]: Fassung gemäss BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 ([AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114), [**2012** 7501](https://fedlex.data.admin.ch/eli/oc/2012/901); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
-[^art_15-2]: Fassung gemäss Anhang Ziff. 8 des BG vom 20. März 2015 (Umsetzung von Art. 121 Abs. 3–6 BV über die Ausschaffung krimineller Ausländerinnen und Ausländer), in Kraft seit 1. Okt. 2016 ([AS **2016** 2329](https://fedlex.data.admin.ch/eli/oc/2016/380); [BBl **2013** 5975](https://fedlex.data.admin.ch/eli/fga/2013/1078)).
-[^art_15-3]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_15-4]: [SR **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
-[^art_15-5]: [SR **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)
-[^art_15-6]: [SR **142.31**](https://fedlex.data.admin.ch/eli/cc/1999/358)
-[^art_15-7]: Eingefügt durch Anhang Ziff. 3 des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), in Kraft seit 1. Okt. 2015 ([AS **2015** 3023](https://fedlex.data.admin.ch/eli/oc/2015/570); [BBl **2013** 2561](https://fedlex.data.admin.ch/eli/fga/2013/451)).
-[^art_15-8]: Eingefügt durch Ziff. I 9 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 ([AS **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [BBl **2019** 4751](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
-[^art_15-9]: [SR **120**](https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546)
-[^art_15-10]: Fassung gemäss Ziff. I 9 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 ([AS **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [BBl **2019** 4751](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
-[^art_15-11]: Fassung gemäss BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 ([AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114), [**2012** 7501](https://fedlex.data.admin.ch/eli/oc/2012/901); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
-[^art_15-12]: Fassung gemäss Ziff. I 9 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 ([AS **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [BBl **2019** 4751](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
-[^art_15-13]: [SR **360**](https://fedlex.data.admin.ch/eli/cc/1995/875_875_875)
-[^art_15-14]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_15-15]: [SR **0.211.230.02**](https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694)
-[^art_15-16]: [SR **351.1**](https://fedlex.data.admin.ch/eli/cc/1982/846_846_846)
-[^art_15-17]: Fassung gemäss Anhang Ziff. 3 des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), in Kraft seit 1. Okt. 2015 ([AS **2015** 3023](https://fedlex.data.admin.ch/eli/oc/2015/570); [BBl **2013** 2561](https://fedlex.data.admin.ch/eli/fga/2013/451)).
-[^art_15-18]: Eingefügt durch Anhang Ziff. II 7 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 ([AS **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494); [BBl **2014** 2105](https://fedlex.data.admin.ch/eli/fga/2014/407)).
-[^art_15-19]: Fassung gemäss Ziff. I 9 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 ([AS **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [BBl **2019** 4751](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
-[^art_15-20]: [SR **143.1**](https://fedlex.data.admin.ch/eli/cc/2002/441)
-[^art_15-21]: Fassung gemäss Anhang Ziff. II 7 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 ([AS **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494); [BBl **2014** 2105](https://fedlex.data.admin.ch/eli/fga/2014/407)).
-[^art_15-22]: [SR **121**](https://fedlex.data.admin.ch/eli/cc/2017/494)
-[^art_15-23]: Eingefügt durch Ziff. I 9 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 ([AS **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [BBl **2019** 4751](https://fedlex.data.admin.ch/eli/fga/2019/1718)). Mit Inkrafttreten des Vorläuferstoffgesetzes vom 25. Sept. 2020 ([BBl **2020** 7741](https://fedlex.data.admin.ch/eli/fga/2020/2004)) wird Buchstabe k des vorliegenden Gesetzes zu Buchstabe l.
+[^art_15-1]: Fassung gemäss Anhang 1 Ziff. 5 und 2 Ziff. 2 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 22. Nov. 2022 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [**2022** 637](https://fedlex.data.admin.ch/eli/oc/2022/637); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
+[^art_15-2]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_15-3]: [SR **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
+[^art_15-4]: [SR **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)
+[^art_15-5]: [SR **142.31**](https://fedlex.data.admin.ch/eli/cc/1999/358)
+[^art_15-6]: [SR **120**](https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546)
+[^art_15-7]: [SR **360**](https://fedlex.data.admin.ch/eli/cc/1995/875_875_875)
+[^art_15-8]: [SR **824.0**](https://fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445)
+[^art_15-9]: [SR **0.211.230.02**](https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694)
+[^art_15-10]: [SR **351.1**](https://fedlex.data.admin.ch/eli/cc/1982/846_846_846)
+[^art_15-11]: [SR **143.1**](https://fedlex.data.admin.ch/eli/cc/2002/441)
+[^art_15-12]: [SR **121**](https://fedlex.data.admin.ch/eli/cc/2017/494)
+[^art_15-13]: [SR **141.0**](https://fedlex.data.admin.ch/eli/cc/2016/404)
+[^art_15-14]: Ursprünglich: Bst. k. Eingefügt durch Ziff. I 9 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 ([AS **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [BBl **2019** 4751](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
+[^art_15-15]: Ursprünglich: Bst. l.
 
-### Art. 16 Nationaler Teil des Schengener Informationssystems <a id="art-16"></a>
+### Art. 16[^art_16-1] Nationaler Teil des Schengener Informationssystems <a id="art-16"></a>
 
-<sup>1</sup> Fedpol betreibt unter Mitwirkung anderer Behörden des Bundes und der Kantone den nationalen Teil des Schengener Informationssystems (N-SIS). Das N-SIS ist ein automatisiertes Datenverarbeitungssystem zur Speicherung internationaler Ausschreibungen.
+<sup>1</sup> Fedpol betreibt unter Mitwirkung anderer Behörden des Bundes und der Kantone das N-SIS. Das N-SIS ist ein automatisiertes Datenverarbeitungssystem zur Speicherung internationaler Ausschreibungen.
 
-<sup>2</sup> Das N-SIS dient der Unterstützung von Stellen des Bunds und der Kantone bei der Erfüllung folgender Aufgaben:
+<sup>2</sup> Das N-SIS dient der Unterstützung von Stellen des Bundes und der Kantone bei der Erfüllung folgender Aufgaben:
 
 - a. Verhaftung von Personen, oder, wenn eine Verhaftung nicht möglich ist, Ermittlung ihres Aufenthaltes zu Zwecken der Strafuntersuchung, des Straf- oder Massnahmenvollzugs oder zwecks Auslieferung;
-- b.[^art_16-1] Anordnung und Überprüfung von Einreiseverboten gegenüber Personen, die nicht Angehörige eines Staates sind, der durch eines der Schengen-Assoziierungsabkommen[^art_16-2] gebunden ist;
-- c. Ermittlung des Aufenthaltes vermisster Personen;
-- d.[^art_16-3] Anhaltung und Gewahrsamnahme von Personen im Interesse ihres eigenen Schutzes oder zwecks Kindes- oder Erwachsenenschutzmassnahmen, fürsorgerischer Unterbringung sowie zur Gefahrenabwehr;
-- e. Ermittlung des Wohnsitzes oder Aufenthaltes von Zeugen sowie von Angeklagten, Beschuldigten oder Verurteilten im Rahmen eines Strafverfahrens oder im Anschluss an ein solches;
-- f. verdeckte Registrierung oder gezielte Kontrolle von Personen und Fahrzeugen zur Strafverfolgung oder zur Abwehr von Gefahren für die öffentliche Sicherheit;
-- g. Fahndung nach abhandengekommenen oder gestohlenen Fahrzeugen und Gegenständen;
-- g<sup>bis</sup>.[^art_16-4] Fahndung nach gestohlenen, unterschlagenen, sonst wie abhandengekommenen oder für ungültig erklärten ausgefüllten Identitätsdokumenten wie Pässen, Personalausweisen, Führerausweisen, Aufenthaltstiteln und Reisedokumenten;
-- h. Prüfung, ob vorgeführte Fahrzeuge zugelassen werden können;
-- i.[^art_16-5] systematischer Abgleich der Daten des Passagier-Informationssystems mit dem N-SIS nach Artikel 104*a* Absatz 4 AIG[^art_16-6].
+- b. Suche nach tatverdächtigen Personen, deren Identität unbekannt ist;
+- c. Anordnung, Vollzug und Überprüfung von Entfernungs- und Fernhaltemassnahmen nach Artikel 121 Absatz 2 BV, nach Artikel 66*a* oder 66*a*<sup>bis</sup> StGB[^art_16-2] oder Artikel 49*a* oder 49*a*<sup>bis</sup> MStG[^art_16-3], nach dem AIG[^art_16-4] oder nach dem AsylG[^art_16-5] gegenüber Personen, die nicht Angehörige eines Staates sind, der durch eines der Schengen-Assoziierungsabkommen nach Anhang 3 gebunden ist;
+- d. Ermittlung des Aufenthaltes vermisster Personen;
+- e. Anhaltung und Gewahrsamnahme von Personen im Interesse ihres eigenen Schutzes oder zwecks Kindes- oder Erwachsenenschutzmassnahmen, fürsorgerischer Unterbringung sowie zur Gefahrenabwehr;
+- f. Ermittlung des Wohnsitzes oder Aufenthaltes von Zeuginnen und Zeugen sowie von angeklagten, beschuldigten oder verurteilten Personen im Rahmen eines Strafverfahrens oder im Anschluss an ein solches;
+- g. Informationsgewinnung und -austausch mittels verdeckter Registrierung, Ermittlungsanfrage oder gezielter Kontrolle von Personen, Fahrzeugen oder anderen Gegenständen zum Zweck der Strafverfolgung, der Strafvollstreckung, der Abwehr von Gefahren für die öffentliche Sicherheit oder der Wahrung der inneren oder äusseren Sicherheit;
+- h. Fahndung nach Fahrzeugen, Luftfahrzeugen und Wasserfahrzeugen, einschliesslich Motoren und anderer identifizierbarer Teile, sowie Containern, amtlichen Dokumenten, Nummernschildern oder anderen Gegenständen;
+- i. Prüfung, ob vorgeführte oder der Anmeldung unterliegende Fahrzeuge, Luftfahrzeuge und Wasserfahrzeuge, einschliesslich Motoren, zugelassen werden können;
+- j. Prüfung, ob sich Anhaltspunkte ergeben, die im Rahmen der Bewilligungserteilung von Feuerwaffen nach dem Waffengesetz vom 20. Juni 1997[^art_16-6] (WG) und dem Kriegsmaterialgesetz vom 13. Dezember 1996[^art_16-7] (KMG) zu berücksichtigen sind;
+- k. systematischer Abgleich der Daten des Passagier-Informationssystems mit dem N-SIS nach Artikel 104*a* Absatz 4 AIG;
+- l. Prüfung der Voraussetzungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen in der Schweiz und Fällen der entsprechenden Entscheide;
+- m. Identifikation von Drittstaatsangehörigen, die illegal eingereist sind oder die sich illegal in der Schweiz aufhalten;
+- n. Identifikation von Asylsuchenden;
+- o. Grenzkontrolle gemäss der Verordnung (EU) 2016/399 (Schengener Grenzkodex)[^art_16-8];
+- p. Prüfung von Visumanträgen und Fällen der entsprechenden Entscheide gemäss der Verordnung (EG) Nr. 810/2009 (Visakodex)[^art_16-9];
+- q. Verfahren über Erwerb oder Verlust des Bürgerrechts im Rahmen des BüG[^art_16-10];
+- r. zollrechtliche Überprüfung auf dem Hoheitsgebiet der Schweiz.
 
-<sup>3</sup> Das System enthält erkennungsdienstliche Daten über Personen, Fahrzeuge und gesuchte Gegenstände.
+<sup>3</sup> Das System enthält die Daten nach Artikel 15 Absatz 2. Es kann zudem DNA-Profile von vermissten Personen zu Identifikationszwecken enthalten.
 
 <sup>4</sup> Die folgenden Stellen können zur Erfüllung der Aufgaben nach Absatz 2 Ausschreibungen für die Eingabe in das N-SIS melden:
 
@@ -376,26 +413,38 @@ Dieses Gesetz gilt für die Bearbeitung von Daten durch Behörden des Bundes und
 - b. die Bundesanwaltschaft;
 - c. das BJ;
 - d. die Polizei- und Strafverfolgungsbehörden der Kantone;
-- e. die Strafvollzugsbehörden;
-- f.[^art_16-7] die Militärjustizbehörden und der NDB;
-- g. das SEM;
-- h. schweizerische Vertretungen im Ausland;
-- i. Migrationsbehörden der Kantone und der Gemeinden;
-- j. die Strassenverkehrsämter der Kantone;
-- k. andere vom Bundesrat durch Verordnung bezeichnete kantonale Behörden, die Aufgaben nach Absatz 2 Buchstaben c und d wahrnehmen.
+- e. der NDB;
+- f. das SEM, die zuständigen Behörden der Kantone und der Gemeinden und die Grenzkontrollbehörden für die in Absatz 2 Buchstabe c aufgeführten Aufgaben;
+- g. die für die Visumerteilung zuständigen Behörden im In- und Ausland für die in Absatz 2 Buchstabe l aufgeführten Aufgaben;
+- h. die Strafvollzugsbehörden;
+- i. die Militärjustizbehörden;
+- j. andere vom Bundesrat durch Verordnung bezeichnete kantonale Behörden, die Aufgaben nach Absatz 2 Buchstaben d und e wahrnehmen.
 
-<sup>5</sup> Die folgenden Stellen haben zur Erfüllung der Aufgaben nach Absatz 2 mittels Abrufverfahren Zugriff auf Daten im N-SIS:
+<sup>5</sup> Die folgenden Stellen haben zur Erfüllung der Aufgaben nach Absatz 2 Zugriff mittels Abrufverfahren auf Daten im N-SIS:
 
-- a.[^art_16-8] fedpol, der NDB, die Bundesanwaltschaft, das BJ, die Polizei- und Strafverfolgungsbehörden der Kantone und die Zoll- und Grenzbehörden;
-- b. das SEM, die schweizerischen diplomatischen Vertretungen im Ausland und die Migrationsbehörden der Kantone und Gemeinden, soweit diese Behörden die Daten zur Kontrolle der Ausschreibungen nach Absatz 2 Buchstabe b benötigen;
-- b<sup>bis</sup>.[^art_16-9] das SEM zur Erfüllung der Aufgaben nach Absatz 2 Buchstabe i;
-- c. die Strassenverkehrsämter der Kantone.
+- a. die in Absatz 4 Buchstaben a–d aufgeführten Behörden;
+- b. der NDB, ausschliesslich zum Zwecke der Verhütung oder Aufdeckung terroristischer oder sonstiger schwerer Straftaten;
+  die Zoll- und Grenzbehörden, zur:
+  - 1. Grenzkontrolle gemäss Schengener Grenzkodex,
+  - 2. zollrechtlichen Überprüfung auf dem Hoheitsgebiet der Schweiz;
+- c.
+- d. das SEM, nach dem systematischen Abgleich der Daten des Passagier-Informationssystems mit dem N-SIS nach Artikel 104*a* Absatz 4 AIG;
+- e. das SEM, die schweizerischen Vertretungen im In- und Ausland und die Missionen, die für die Visa zuständigen kantonalen Migrationsbehörden und die Gemeindebehörden, auf welche die Kantone diese Kompetenzen übertragen haben, das Staatssekretariat und die Politische Direktion des EDA, zur Prüfung von Visumanträgen und Fällen der entsprechenden Entscheide im Sinne des Visakodex;
+  das SEM sowie die kantonalen und kommunalen Migrationsbehörden:
+  - 1. zur Prüfung der Voraussetzungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen in der Schweiz und das Fällen der entsprechenden Entscheide,
+  - 2. für Verfahren über Erwerb oder Verlust des Bürgerrechts im Rahmen des BüG;
+- f.
+- g. das SEM und die kantonalen Migrations- und Polizeibehörden, zur Identifikation von Asylsuchenden und von Drittstaatsangehörigen, die illegal eingereist sind oder die sich illegal in der Schweiz aufhalten;
+- h. die Behörden, die Entfernungs- und Fernhaltemassnahmen nach Artikel 121 Absatz 2 BV, nach Artikel 66*a* oder 66*a*<sup>bis</sup> StGB oder Artikel 49*a* oder 49*a*<sup>bis</sup> MStG, nach dem AIG oder nach dem AsylG anordnen und vollziehen;
+- i. fedpol, das SECO und die Stellen der Kantone, die für die Erteilung von Bewilligungen von Feuerwaffen nach dem WG und dem KMG zuständig sind;
+- j. das Bundesamt für Zivilluftfahrt;
+- k. die Strassenverkehrs- und Schifffahrtsämter.
 
-<sup>6</sup> Soweit der NDB N-SIS-Daten bearbeitet, findet das Schengen-Datenschutzgesetz vom 28. September 2018[^art_16-10] Anwendung.[^art_16-11]
+<sup>6</sup> Soweit der NDB N-SIS-Daten bearbeitet, findet das Schengen-Datenschutzgesetz vom 28. September 2018[^art_16-11] Anwendung.
 
-<sup>7</sup> Der Zugriff auf Daten des N-SIS kann über eine gemeinsame Schnittstelle von anderen Informationssystemen aus erfolgen, soweit die Benutzenden die entsprechenden Berechtigungen haben.[^art_16-12]
+<sup>7</sup> Der Zugriff auf Daten des N-SIS kann über eine gemeinsame Schnittstelle von anderen Informationssystemen aus erfolgen, soweit die Benutzenden die entsprechenden Berechtigungen haben.
 
-<sup>8</sup> Daten aus dem automatisierten Polizeifahndungssystem, aus dem automatisierten Fingerabdruck-Identifikationssystem nach Artikel 354 StGB und aus dem zentralen Migrationsinformationssystem nach Artikel 1 des Bundesgesetzes vom 20. Juni 2003[^art_16-13] über das Informationssystem für den Ausländer- und den Asylbereich dürfen, soweit erforderlich, in einem automatisierten Verfahren in das N-SIS überführt werden.[^art_16-14]
+<sup>8</sup> Daten aus dem automatisierten Polizeifahndungssystem, aus dem automatisierten Fingerabdruck-Identifikationssystem nach Artikel 354 StGB und aus dem zentralen Migrationsinformationssystem nach Artikel 1 des Bundesgesetzes vom 20. Juni 2003[^art_16-12] über das Informationssystem für den Ausländer- und den Asylbereich dürfen, soweit erforderlich, in einem automatisierten Verfahren in das N-SIS überführt werden.
 
 <sup>9</sup> Der Bundesrat regelt, gestützt auf die Schengen-Assoziierungsabkommen:
 
@@ -409,27 +458,23 @@ Dieses Gesetz gilt für die Bearbeitung von Daten durch Behörden des Bundes und
   - 2. nicht überwiegende Interessen der Strafverfolgung oder Dritter entgegenstehen, und
   - 3. die nachträgliche Mitteilung nicht mit einem unverhältnismässigen Aufwand verbunden ist;
 - f.
-- g. die Verantwortung der Organe des Bundes und der Kantone für den Datenschutz.[^art_16-15]
+- g. die Verantwortung der Organe des Bundes und der Kantone für den Datenschutz.
 
-<sup>10</sup> Hinsichtlich der Rechte nach Absatz 9 Buchstaben e und f bleiben Artikel 8 dieses Gesetzes und die Artikel 63–66 NDG[^art_16-16] vorbehalten.[^art_16-17]
+<sup>10</sup> Hinsichtlich der Rechte nach Absatz 9 Buchstaben e und f bleiben Artikel 8 dieses Gesetzes und die Artikel 63–66 NDG[^art_16-13] vorbehalten.
 
-[^art_16-1]: Fassung gemäss Anhang Ziff. 3 des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), in Kraft seit 1. Okt. 2015 ([AS **2015** 3023](https://fedlex.data.admin.ch/eli/oc/2015/570); [BBl **2013** 2561](https://fedlex.data.admin.ch/eli/fga/2013/451)).
-[^art_16-2]: Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands ([SR **0.362.31**](https://fedlex.data.admin.ch/eli/cc/2008/113)); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren ([SR **0.362.33**](https://fedlex.data.admin.ch/eli/cc/2008/114)); Abk. vom 17. Dez. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstandes und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags ([SR **0.362.32**](https://fedlex.data.admin.ch/eli/cc/2008/116)); Prot. vom 28. Febr. 2008 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands ([SR **0.362.311**](https://fedlex.data.admin.ch/eli/cc/2011/205)).
-[^art_16-3]: Fassung gemäss BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 ([AS **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114), [**2012** 7501](https://fedlex.data.admin.ch/eli/oc/2012/901); [BBl **2006** 7001](https://fedlex.data.admin.ch/eli/fga/2006/899)).
-[^art_16-4]: Eingefügt durch Ziff. I 9 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 ([AS **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [BBl **2019** 4751](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
-[^art_16-5]: Eingefügt durch Anhang Ziff. 3 des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), in Kraft seit 1. Okt. 2015 ([AS **2015** 3023](https://fedlex.data.admin.ch/eli/oc/2015/570); [BBl **2013** 2561](https://fedlex.data.admin.ch/eli/fga/2013/451)).
-[^art_16-6]: [SR **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)
-[^art_16-7]: Fassung gemäss Ziff. I der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 ([AS **2008** 6261](https://fedlex.data.admin.ch/eli/oc/2008/853)).
-[^art_16-8]: Fassung gemäss Ziff. I der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 ([AS **2008** 6261](https://fedlex.data.admin.ch/eli/oc/2008/853)).
-[^art_16-9]: Eingefügt durch Anhang Ziff. 3 des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), in Kraft seit 1. Okt. 2015 ([AS **2015** 3023](https://fedlex.data.admin.ch/eli/oc/2015/570); [BBl **2013** 2561](https://fedlex.data.admin.ch/eli/fga/2013/451)).
-[^art_16-10]: [SR **235.3**](https://fedlex.data.admin.ch/eli/cc/2019/112)
-[^art_16-11]: Fassung gemäss Anhang 1 Ziff. 5 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 1. Juli 2021 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
-[^art_16-12]: Fassung gemäss Anhang 1 Ziff. 5 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 1. Juli 2021 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
-[^art_16-13]: [SR **142.51**](https://fedlex.data.admin.ch/eli/cc/2006/301)
-[^art_16-14]: Fassung gemäss Anhang 1 Ziff. 5 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 1. Juli 2021 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
-[^art_16-15]: Fassung gemäss Anhang 1 Ziff. 5 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 1. Juli 2021 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
-[^art_16-16]: [SR **121**](https://fedlex.data.admin.ch/eli/cc/2017/494)
-[^art_16-17]: Eingefügt durch Anhang 1 Ziff. 5 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 1. Juli 2021 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
+[^art_16-1]: Fassung gemäss Anhang 1 Ziff. 5 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), Abs. 6–10 in Kraft seit 1. Juni 2021, die übrigen Bestimmungen in Kraft seit 22. Nov. 2022 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [**2022** 637](https://fedlex.data.admin.ch/eli/oc/2022/637); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
+[^art_16-2]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_16-3]: [SR **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
+[^art_16-4]: [SR **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)
+[^art_16-5]: [SR **142.31**](https://fedlex.data.admin.ch/eli/cc/1999/358)
+[^art_16-6]: [SR **514.54**](https://fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535)
+[^art_16-7]: [SR **514.51**](https://fedlex.data.admin.ch/eli/cc/1998/794_794_794)
+[^art_16-8]: Verordnung (EU) 2016/399 des Europäischen Parlaments und des Rates vom 9. März 2016 über einen Gemeinschaftskodex für das Überschreiten der Grenze durch Personen (Schengener Grenzkodex), ABl. L 77 vom 23.3.2016, S. 1; zuletzt geändert durch Verordnung (EU) 2018/1240, ABl. L 236 vom 19.9.2018, S. 1.
+[^art_16-9]: Verordnung (EG) Nr. 810/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über einen Visakodex der Gemeinschaft (Visakodex), ABl. L 243 vom 15.9.2009, S. 1; zuletzt geändert durch Verordnung (EU) 2019/1155, ABl. L 77 vom 12.7.2019, S. 25.
+[^art_16-10]: [SR **141.0**](https://fedlex.data.admin.ch/eli/cc/2016/404)
+[^art_16-11]: [SR **235.3**](https://fedlex.data.admin.ch/eli/cc/2019/112)
+[^art_16-12]: [SR **142.51**](https://fedlex.data.admin.ch/eli/cc/2006/301)
+[^art_16-13]: [SR **121**](https://fedlex.data.admin.ch/eli/cc/2017/494)
 
 ### Art. 17 Nationaler Polizeiindex <a id="art-17"></a>
 
@@ -479,7 +524,7 @@ Dieses Gesetz gilt für die Bearbeitung von Daten durch Behörden des Bundes und
 
 [^art_17-1]: [SR **351.1**](https://fedlex.data.admin.ch/eli/cc/1982/846_846_846)
 [^art_17-2]: [SR **120**](https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546)
-[^art_17-3]: Eingefügt durch Ziff. I 9 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 ([AS **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [BBl **2019** 4751](https://fedlex.data.admin.ch/eli/fga/2019/1718)). Mit Inkrafttreten des Vorläuferstoffgesetzes vom 25. Sept. 2020 ([BBl **2020** 7741](https://fedlex.data.admin.ch/eli/fga/2020/2004)) wird Buchstabe m des vorliegenden Gesetzes zu Buchstabe n.
+[^art_17-3]: Eingefügt durch Ziff. I 9 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 ([AS **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [BBl **2019** 4751](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
 [^art_17-4]: [SR **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)
 [^art_17-5]: [SR **142.31**](https://fedlex.data.admin.ch/eli/cc/1999/358)
 
@@ -591,6 +636,32 @@ Datum des Inkrafttretens: 5. Dezember 2008[^art_22-1]
 
 (Art. 21)
 
-…[^annex-181-1]
+…[^annex-192-1]
 
-[^annex-181-1]: Die Koordinationsbestimmungen können unter [AS **2008** 4989](https://fedlex.data.admin.ch/eli/oc/2008/698)konsultiert werden.
+[^annex-192-1]: Die Koordinationsbestimmungen können unter [AS **2008** 4989](https://fedlex.data.admin.ch/eli/oc/2008/698)konsultiert werden.
+
+## Anhang 3
+
+[^annex-196-1]
+
+[^annex-196-1]: Eingefügt durch Anhang 1 Ziff. 5 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 22. Nov. 2022 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [**2022** 637](https://fedlex.data.admin.ch/eli/oc/2022/637); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
+
+(Art. 16 Abs. 2 Bst. c)
+
+### Schengen-Assoziierungsabkommen
+
+Die Schengen-Assoziierungsabkommen umfassen:
+
+- a. Abkommen vom 26. Oktober 2004[^schengen_assoziierungsabkommen-1] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
+- b. Abkommen vom 26. Oktober 2004[^schengen_assoziierungsabkommen-2] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
+- c. Vereinbarung vom 22. September 2011[^schengen_assoziierungsabkommen-3] zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
+- d. Übereinkommen vom 17. Dezember 2004[^schengen_assoziierungsabkommen-4] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- e. Abkommen vom 28. April 2005[^schengen_assoziierungsabkommen-5] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
+- f. Protokoll vom 28. Februar 2008[^schengen_assoziierungsabkommen-6] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+
+[^schengen_assoziierungsabkommen-1]: [SR **0.362.31**](https://fedlex.data.admin.ch/eli/cc/2008/113)
+[^schengen_assoziierungsabkommen-2]: [SR **0.362.1**](https://fedlex.data.admin.ch/eli/cc/2008/117)
+[^schengen_assoziierungsabkommen-3]: [SR **0.362.11**](https://fedlex.data.admin.ch/eli/cc/2012/283)
+[^schengen_assoziierungsabkommen-4]: [SR **0.362.32**](https://fedlex.data.admin.ch/eli/cc/2008/116)
+[^schengen_assoziierungsabkommen-5]: [SR **0.362.33**](https://fedlex.data.admin.ch/eli/cc/2008/114)
+[^schengen_assoziierungsabkommen-6]: [SR **0.362.311**](https://fedlex.data.admin.ch/eli/cc/2011/205)
