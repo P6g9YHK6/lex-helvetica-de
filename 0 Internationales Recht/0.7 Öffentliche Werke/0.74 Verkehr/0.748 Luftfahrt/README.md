@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 194](https://img.shields.io/badge/Erlasse-194-A3261F)
+![Erlasse: 195](https://img.shields.io/badge/Erlasse-195-A3261F)
 
 ## Erlasse
 
@@ -58,6 +58,7 @@
 | [0.748.127.192.73](0.748.127.192.73%20Abkommen%20mit%20der%20Demokratischen%20Republik%20des%20Kongo%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281970%29.md) | Abkommen vom 21. Januar 1970 zwischen der Schweiz und der Demokratischen Republik des Kongo über den regelmässigen Luftverkehr |  | 1971-09-13 | 1975-02-03 ([AS 1975 549](https://fedlex.data.admin.ch/eli/oc/1975/549_549_549)) |
 | [0.748.127.192.76](0.748.127.192.76%20Abkommen%20mit%20der%20Demokratischen%20Volksrepublik%20Korea%20%C3%BCber%20den%20Luftlinienverkehr%20%281995%29.md) | Abkommen vom 16. Juni 1995 zwischen der Schweizerischen Eidgenossenschaft und der Demokratischen Volksrepublik Korea über den Luftlinienverkehr (mit Anhang) |  | 1997-03-20 | 2003-10-30 ([AS 2004 1301](https://fedlex.data.admin.ch/eli/oc/2004/155)) |
 | [0.748.127.192.81](0.748.127.192.81%20Abkommen%20mit%20der%20Republik%20Korea%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281975%29.md) | Abkommen vom 15. Dezember 1975 zwischen der Schweizerischen Eidgenossenschaft und der Republik Korea über den regelmässigen Luftverkehr |  | 1976-11-20 | 1990-08-20 ([AS 1976 2745](https://fedlex.data.admin.ch/eli/oc/1976/2745_2745_2745)) |
+| [0.748.127.192.85](0.748.127.192.85%20Luftverkehrsabkommen%20mit%20der%20Regierung%20der%20Republik%20Costa%20Rica%20%282019%29.md) | Luftverkehrsabkommen vom 27. Februar 2019 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Costa Rica |  | 2022-11-23 | 2022-11-23 ([AS 2023 90](https://fedlex.data.admin.ch/eli/oc/2023/90)) |
 | [0.748.127.192.89](0.748.127.192.89%20Abkommen%20mit%20der%20Republik%20C%C3%B4te%20d%27Ivoire%20%C3%BCber%20den%20Luftlinienverkehr%20%282017%29.md) | Abkommen vom 24. Februar 2017 zwischen der Schweizerischen Eidgenossenschaft und der Republik Côte d'Ivoire über den Luftlinienverkehr (mit Anhang) |  | 2018-10-08 | 2018-10-08 ([AS 2018 3777](https://fedlex.data.admin.ch/eli/oc/2018/598)) |
 | [0.748.127.192.91](0.748.127.192.91%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Kroatien%20%C3%BCber%20den%20Luftlinienverkehr%20%282010%29.md) | Abkommen vom 21. Januar 2010 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Kroatien über den Luftlinienverkehr (mit Anhang) |  | 2010-05-25 | 2010-05-25 ([AS 2010 3151](https://fedlex.data.admin.ch/eli/oc/2010/422)) |
 | [0.748.127.192.94](0.748.127.192.94%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Kuba%20%C3%BCber%20den%20Luftlinienverkehr%20%282000%29.md) | Abkommen vom 19. Oktober 2000 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Kuba über den Luftlinienverkehr (mit Anhang) |  | 2005-11-14 | 2005-11-14 ([AS 2006 2139](https://fedlex.data.admin.ch/eli/oc/2006/346)) |
