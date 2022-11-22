@@ -4,7 +4,7 @@ nr: "VII C/11/3"
 title: "Verordnung über das Plakat- und Reklamewesen an öffentlichen Strassen"
 short: "Reklameverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-C.11.3"
-version_date: "2014-09-01"
+version_date: "2022-11-23"
 type: "Dekret"
 adopted: "1981-04-22"
 in_force_since: "2003-07-01"
@@ -15,15 +15,16 @@ source_format: "lexwork"
 
 (Reklameverordnung)
 
-Vom 22.04.1981 (Stand 01.09.2014)
+Vom 22.04.1981 (Stand 23.11.2022)
 
 Der Landrat,
 
-gestützt auf Artikel 100 der Verordnung vom 5. September 1979 über die Strassensignalisation (Signalisationsverordnung) und Artikel 40 Absatz 6 des Baugesetzes vom 4. Mai 1952,[^preamble-1]
+gestützt auf Artikel 99 der Signalisationsverordnung[^preamble-1] und Artikel 67 Absatz 3 des Raumentwicklungs- und Baugesetzes[^preamble-2],
 
-verordnet:
+erlässt:
 
-[^preamble-1]: GS [VII B/1/1](https://gesetze.gl.ch/data/VII-B.1.1/de). Heute gilt das Raumplanungs- und Baugesetz vom 1. Mai 1988, welches keine separate Bestimmungen über das Plakat- und Reklamewesen an öffentlichen Strassen mehr enthält.
+[^preamble-1]: SR 741.21
+[^preamble-2]: GS [VII B/1/1](https://gesetze.gl.ch/data/VII-B.1.1/de)
 
 ## Art. 1 Ausführung der Strassenreklamen <a id="art-1"></a>
 
@@ -43,15 +44,22 @@ verordnet:
 
 ## Art. 4 Bewilligungen <a id="art-4"></a>
 
-<sup>1</sup> Die zulässigen Reklamen sind bewilligungspflichtig. Die Bewilligung erteilt der zuständige Gemeinderat; von jeder erteilten Bewilligung ist der zuständigen kantonalen Verwaltungsbehörde Kenntnis zu geben.
+<sup>1</sup> Reklamen sind bewilligungspflichtig. Die Bewilligung erteilt die zuständige Gemeinde; von jeder erteilten Bewilligung ist der zuständigen kantonalen Verwaltungsbehörde Kenntnis zu geben.
 
 <sup>2</sup> Für Reklamen an Kantonsstrassen ist zusätzlich eine Bewilligung der zuständigen kantonalen Verwaltungsbehörde und für Reklamen in oder an geschützten und schützenswerten Objekten bzw. in deren Umgebung die Bewilligung einer mit dem Heimatschutz befassten kantonalen Verwaltungsbehörde erforderlich.
+
+<sup>2a</sup> Keiner Bewilligung bedürfen unbeleuchtete temporäre Strassenreklamen zu Wahlen, Abstimmungen oder Veranstaltungen im Kanton Glarus in Form von Plakaten mit einer Fläche bis 3,50 Quadratmeter, die innerorts und ausserorts in von der Kantonspolizei bezeichneten Bereichen aufgestellt werden[^art_4-1].
+
+<sup>2b</sup> Sie müssen sämtliche Anforderungen an Gestaltung, Platzierung und Verkehrssicherheit gemäss der «Weisung für temporäre Strassenreklamen» der Kantonspolizei erfüllen und dürfen maximal sechs Wochen vor dem Wahl- oder Abstimmungstag bzw. dem Beginn der Veranstaltung aufgestellt werden und sind spätestens sieben Tage danach wieder zu entfernen[^art_4-2].
 
 <sup>3</sup> Bewilligungen für Reklamen an Motorfahrzeugen und Anhängern erteilt die zuständige kantonale Verwaltungsbehörde; sie sind nur gültig, solange das Fahrzeug für den Verkehr zugelassen und gelöst ist.
 
 <sup>4</sup> Für die Ausstellung von Bewilligungen können Gebühren bis höchstens 500 Franken erhoben werden.
 
-<sup>5</sup> Verstösst eine vom zuständigen Gemeinderat erteilte Bewilligung gegen diese Verordnung oder das Bundesrecht, so ist sie durch das zuständige Departement aufzuheben.
+<sup>5</sup> Verstösst eine von der Gemeinde erteilte Bewilligung gegen diese Verordnung oder das Bundesrecht, so ist sie durch das zuständige Departement aufzuheben.
+
+[^art_4-1]: Gilt befristet bis am 31. Dezember 2027
+[^art_4-2]: Gilt befristet bis am 31. Dezember 2027
 
 ## Art. 5 … <a id="art-5"></a>
 
@@ -100,3 +108,8 @@ SBE II/1 27
 | 15.02.2006 | 07.05.2006 | Art. 7 | totalrevidiert | SBE IX/6 304 |
 | 15.02.2006 | 07.05.2006 | Art. 9 | totalrevidiert | SBE IX/6 304 |
 | 25.06.2014 | 01.09.2014 | Art. 4 Abs. 3 | geändert | SBE 2014 53 |
+| 23.11.2022 | 23.11.2022 | Ingress | geändert | SBE 2022 50 |
+| 23.11.2022 | 23.11.2022 | Art. 4 Abs. 1 | geändert | SBE 2022 50 |
+| 23.11.2022 | 23.11.2022 | Art. 4 Abs. 2a | eingefügt | SBE 2022 50 |
+| 23.11.2022 | 23.11.2022 | Art. 4 Abs. 2b | eingefügt | SBE 2022 50 |
+| 23.11.2022 | 23.11.2022 | Art. 4 Abs. 5 | geändert | SBE 2022 50 |
