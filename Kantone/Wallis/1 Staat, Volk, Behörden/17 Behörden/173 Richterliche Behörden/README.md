@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [173.1](173.1%20Gesetz%20%C3%BCber%20die%20Rechtspflege%20%28RPflG%29.md) | Gesetz über die Rechtspflege | RPflG | 2001-01-01 | 2021-08-01 ([VS 2020-074](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/914/pdf_file)) |
 | [173.100](173.100%20Organisationsreglement%20der%20Walliser%20Gerichte.md) | Organisationsreglement der Walliser Gerichte | ORG | 2003-06-01 | 2017-08-01 |
-| [173.101](173.101%20Reglement%20der%20Staatsanwaltschaft%20des%20Kantons%20Wallis.md) | Reglement der Staatsanwaltschaft des Kantons Wallis |  | 2011-01-03 | 2021-09-01 ([VS 2021-154](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1646/pdf_file)) |
+| [173.101](173.101%20Reglement%20der%20Staatsanwaltschaft%20des%20Kantons%20Wallis.md) | Reglement der Staatsanwaltschaft des Kantons Wallis |  | 2011-01-03 | 2022-12-01 ([VS 2022-096](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1929/pdf_file)) |
 | [173.102](173.102%20Reglement%20%C3%BCber%20die%20Archivierung%20der%20Gerichtsakten.md) | Reglement über die Archivierung der Gerichtsakten |  | 2002-02-01 | 2002-02-01 |
 | [173.104](173.104%20Reglement%20%C3%BCber%20die%20Akkreditierung%20von%20Journalisten%20an%20den%20Walliser%20Gerichten.md) | Reglement über die Akkreditierung von Journalisten an den Walliser Gerichten |  | 2011-01-01 | 2011-01-01 |
 | [173.105](173.105%20Reglement%20betreffend%20den%20Beitrag%20der%20Gemeinden%20f%C3%BCr%20die%20Einrichtungs-%20und%20Betriebskosten%E2%80%A6%20%28ReBG%29.md) | Reglement betreffend den Beitrag der Gemeinden für die Einrichtungs- und Betriebskosten der Gerichte und der Ämter der Staatsanwaltschaft | ReBG | 1980-09-05 | 2012-01-01 |
