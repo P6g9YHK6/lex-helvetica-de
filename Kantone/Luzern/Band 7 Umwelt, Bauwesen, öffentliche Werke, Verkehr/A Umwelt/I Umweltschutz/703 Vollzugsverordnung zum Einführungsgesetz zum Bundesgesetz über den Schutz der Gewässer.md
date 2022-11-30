@@ -4,7 +4,7 @@ nr: "703"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 short: "Kantonale Gewässerschutzverordnung, KGSchV"
 link: "https://srl.lu.ch/app/de/texts_of_law/703"
-version_date: "2020-01-01"
+version_date: "2022-12-01"
 type: "Verordnung"
 adopted: "1997-09-23"
 in_force_since: "2006-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Kantonale Gewässerschutzverordnung, KGSchV)
 
-vom 23.09.1997 (Stand 01.01.2020)
+vom 23.09.1997 (Stand 01.12.2022)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -137,11 +137,16 @@ beschliesst:
 
 [^art_11b-1]: SR [700](https://db.clex.ch/link/Bund/700/de)
 
-### § 11b<sup>bis</sup> Gewässerraum bei grossen Fliessgewässern <a id="art-11bbis"></a>
+### § 11b<sup>bis</sup> Gewässerraum und Baulinien bei grossen Fliessgewässern <a id="art-11bbis"></a>
 
 <sup>1</sup> Ausserhalb der Bauzone kann der Gewässerraum bei Fliessgewässern mit einer natürlichen Gerinnesohlenbreite von über 15 m zur Differenzierung der zulässigen Bewirtschaftung gemäss § 11e aufgeteilt werden in einen inneren Korridor, in dem das Gewässer verläuft, und beidseitig je einen äusseren Korridor.
 
 <sup>2</sup> Die Breite des inneren Korridors hat mindestens die aktuelle Gerinnesohlenbreite zuzüglich 30 m (beidseitiger Uferstreifen von je 15 m ab Uferlinie) zu betragen. Bei Vorliegen wichtiger Gründe ist der innere Korridor angemessen zu verbreitern.
+
+<sup>3</sup> Statt mittels Nutzungszone kann der äussere Korridor zur Sicherung des für eine Revitalisierung erforderlichen Raums auch durch eine Baulinie festgelegt werden. Zwischen dieser Baulinie und dem inneren Korridor sind nur Bauten und Anlagen gemäss Artikel 41c Absätze 1 und 2 GSchV[^art_11bbis-1] zulässig. Die Nutzungseinschränkungen von Artikel 41c Absätze 3 und 4 GSchV sowie von § 30 Absatz 4 des Planungs- und Baugesetzes vom 7. März 1989[^art_11bbis-2] kommen nicht zur Anwendung. Im Rahmen einer Revitalisierung des Gewässers ist der Gewässerraum bei Bedarf dem Projekt entsprechend auszuweiten und die Baulinie aufzuheben.
+
+[^art_11bbis-1]: SR [814.201](https://db.clex.ch/link/Bund/814.201/de)
+[^art_11bbis-2]: SRL Nr. [735](https://srl.lu.ch/data/735/de)
 
 ### § 11c Verzicht auf Festlegung des Gewässerraums <a id="art-11c"></a>
 
@@ -525,3 +530,5 @@ G 1997 311
 | 15.10.2019 | 01.01.2020 | § 11c Abs. 2 | geändert | G 2019-044 |
 | 15.10.2019 | 01.01.2020 | § 11d | aufgehoben | G 2019-044 |
 | 15.10.2019 | 01.01.2020 | § 31 Abs. 4 | geändert | G 2019-044 |
+| 18.10.2022 | 01.12.2022 | § 11b<sup>bis</sup> | Titel geändert | G 2022-058 |
+| 18.10.2022 | 01.12.2022 | § 11b<sup>bis</sup> Abs. 3 | eingefügt | G 2022-058 |
