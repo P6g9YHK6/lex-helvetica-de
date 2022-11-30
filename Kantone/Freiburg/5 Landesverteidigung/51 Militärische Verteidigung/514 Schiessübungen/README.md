@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [514.2](514.2%20Gesetz%20zur%20Subventionierung%20der%20Schiess%C3%BCbungen.md) | Gesetz zur Subventionierung der Schiessübungen |  | 1914-01-16 | 1914-01-16 ([FR BL/AGS 1913 f 152 / d 146](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11393/pdf_file)) |
-| [514.21](514.21%20Beschluss%20%C3%BCber%20eine%20Finanzhilfe%20an%20Sch%C3%BCtzengesellschaften.md) | Beschluss über eine Finanzhilfe an Schützengesellschaften |  | 2002-01-01 | 2010-07-01 ([FR 2010_075](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/341/pdf_file)) |
+| [514.21](514.21%20Beschluss%20%C3%BCber%20eine%20Finanzhilfe%20an%20Sch%C3%BCtzengesellschaften.md) | Beschluss über eine Finanzhilfe an Schützengesellschaften |  | 2002-01-01 | 2022-12-01 ([FR 2022_113](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8831/pdf_file)) |
