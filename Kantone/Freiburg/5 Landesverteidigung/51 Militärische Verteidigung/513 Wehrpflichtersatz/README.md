@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [513.11](513.11%20Verordnung%20%C3%BCber%20die%20Wehrpflichtersatzabgabe.md) | Verordnung über die Wehrpflichtersatzabgabe |  | 2009-01-01 | 2010-07-01 ([FR 2010_075](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/341/pdf_file)) |
+| [513.11](513.11%20Verordnung%20%C3%BCber%20die%20Wehrpflichtersatzabgabe.md) | Verordnung über die Wehrpflichtersatzabgabe |  | 2009-01-01 | 2022-12-01 ([FR 2022_113](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8831/pdf_file)) |
