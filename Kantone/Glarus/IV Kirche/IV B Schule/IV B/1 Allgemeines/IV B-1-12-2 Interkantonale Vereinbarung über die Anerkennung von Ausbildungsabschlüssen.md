@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV B/1/12/2"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.1.12.2"
-version_date: "2022-02-01"
+version_date: "2022-12-01"
 type: "Interkantonale Vereinbarung"
 adopted: "1993-02-18"
 in_force_since: "1995-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen
 
-Vom 18.02.1993 (Stand 01.02.2022)
+Vom 18.02.1993 (Stand 01.12.2022)
 
 (Beschlossen von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren)
 
@@ -192,6 +192,7 @@ Vom 18.02.1993 (Stand 01.02.2022)
 - b. Diplomierte Logopädin und diplomierter Logopäde (EDK)
 - c. …
 - d. Master of Science FH in Ergotherapie
+- d1. Master of Science FH in Ernährung und Diätetik
 - e. Master of Science FH in Hebamme
 - f. Master of Science FH in Physiotherapie
 - g. …
