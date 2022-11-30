@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -26,7 +26,6 @@
 | [121.1](121.1%20Verordnung%20%C3%BCber%20den%20Nachrichtendienst%20%28Nachrichtendienstverordnung%2C%20NDV%29.md) | Verordnung vom 16. August 2017 über den Nachrichtendienst (Nachrichtendienstverordnung, NDV) | NDV | 2017-09-01 | 2022-06-01 ([AS 2022 301](https://fedlex.data.admin.ch/eli/oc/2022/301)) |
 | [121.2](121.2%20Verordnung%20%C3%BCber%20die%20Informations-%20und%20Speichersysteme%20des%20Nachrichtendienstes%20des%20Bundes%20%28VIS-NDB%29.md) | Verordnung vom 16. August 2017 über die Informations- und Speichersysteme des Nachrichtendienstes des Bundes (VIS-NDB) | VIS-NDB | 2017-09-01 | 2021-04-01 ([AS 2021 132](https://fedlex.data.admin.ch/eli/oc/2021/132)) |
 | [121.3](121.3%20Verordnung%20%C3%BCber%20die%20Aufsicht%20%C3%BCber%20die%20nachrichtendienstlichen%20T%C3%A4tigkeiten%20%28VAND%29.md) | Verordnung vom 16. August 2017 über die Aufsicht über die nachrichtendienstlichen Tätigkeiten (VAND) | VAND | 2017-09-01 | 2021-12-01 ([AS 2021 670](https://fedlex.data.admin.ch/eli/oc/2021/670)) |
-| [122](122%20Bundesgesetz%20%C3%BCber%20das%20Verbot%20der%20Gruppierungen%20%C2%ABAl-Qa%C3%AFda%C2%BB%20und%20%C2%ABIslamischer%20Staat%C2%BB%20sowie%20verwandter%E2%80%A6.md) | Bundesgesetz vom 12. Dezember 2014 über das Verbot der Gruppierungen «Al-Qaïda» und «Islamischer Staat» sowie verwandter Organisationen |  | 2015-01-01 | 2019-01-01 ([AS 2018 3345](https://fedlex.data.admin.ch/eli/oc/2018/542)) |
 | [122](122%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20das%20Verbot%20der%20Gruppierung%20Al-Qa%C3%AFda%20und%20verwandter%E2%80%A6%20%282011%29.md) | Verordnung der Bundesversammlung vom 23. Dezember 2011 über das Verbot der Gruppierung Al-Qaïda und verwandter Organisationen |  | 2012-01-01 | 2012-01-01 ([AS 2012 1](https://fedlex.data.admin.ch/eli/oc/2012/1)) |
 | [122](122%20Verordnung%20%C3%BCber%20das%20Verbot%20der%20Gruppierung%20%C2%ABAl-Qa%C3%AFda%C2%BB%20und%20verwandter%20Organisationen%20%282001%29.md) | Verordnung vom 7. November 2001 über das Verbot der Gruppierung «Al-Qaïda» und verwandter Organisationen |  | 2001-11-08 | 2010-01-01 ([AS 2009 6937](https://fedlex.data.admin.ch/eli/oc/2009/848)) |
 | [122.2](122.2%20Verordnung%20%C3%BCber%20das%20Verbot%20der%20Gruppierung%20%C2%ABIslamischer%20Staat%C2%BB%20und%20verwandter%20Organisationen.md) | Verordnung vom 8. Oktober 2014 über das Verbot der Gruppierung «Islamischer Staat» und verwandter Organisationen |  | 2014-10-09 | 2014-10-09 ([AS 2014 3255](https://fedlex.data.admin.ch/eli/oc/2014/555)) |
