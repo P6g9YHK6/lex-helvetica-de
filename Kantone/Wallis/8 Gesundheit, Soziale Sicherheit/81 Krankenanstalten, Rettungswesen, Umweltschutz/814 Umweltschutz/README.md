@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -21,3 +21,4 @@
 | [814.201](814.201%20Beschluss%20betreffend%20die%20Grundwasserschutzareale.md) | Beschluss betreffend die Grundwasserschutzareale |  | 1981-01-30 | 1981-01-30 |
 | [814.206](814.206%20Beschluss%20betreffend%20die%20Kies-%20und%20Sandausbeutung.md) | Beschluss betreffend die Kies- und Sandausbeutung |  | 1964-05-08 | 1964-05-08 |
 | [814.3](814.3%20Kantonales%20Gew%C3%A4sserschutzgesetz%20%28kGSchG%29.md) | Kantonales Gewässerschutzgesetz | kGSchG | 2014-01-01 | 2014-01-01 |
+| [814.7](814.7%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Schutz%20vor%20Gef%C3%A4hrdungen%20durch%20nichtionisierende%E2%80%A6%20%28AGNISSG%29.md) | Ausführungsgesetz zum Bundesgesetz über den Schutz vor Gefährdungen durch nichtionisierende Strahlung und Schall | AGNISSG | 2022-12-01 | 2022-12-01 ([VS 2022-094](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1923/pdf_file)) |
