@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [914.10.11](914.10.11%20Tierseuchenverordnung%20%28TiersV%29.md) | Tierseuchenverordnung | TiersV | 1971-01-01 | 2022-01-01 ([FR 2021_186](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7135/pdf_file)) |
+| [914.10.11](914.10.11%20Tierseuchenverordnung%20%28TiersV%29.md) | Tierseuchenverordnung | TiersV | 1971-01-01 | 2022-12-01 ([FR 2022_113](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8831/pdf_file)) |
 | [914.10.112](914.10.112%20Verordnung%20ILFD%20%C3%BCber%20den%20Status%20der%20Mitglieder%20der%20Einsatzgruppe%20im%20Tierseuchenfall.md) | Verordnung ILFD über den Status der Mitglieder der Einsatzgruppe im Tierseuchenfall |  | 2015-03-01 | 2015-03-01 ([FR 2015_002](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4129/pdf_file)) |
 | [914.10.17](914.10.17%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digungen%20der%20Tier%C3%A4rzte%20f%C3%BCr%20die%20Bek%C3%A4mpfung%20von%20Tierseuchen%E2%80%A6.md) | Verordnung über die Entschädigungen der Tierärzte für die Bekämpfung von Tierseuchen und die amtlichen Verrichtungen für die Sanima |  | 2003-01-01 | 2014-05-01 ([FR 2014_039](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3967/pdf_file)) |
 | [914.10.411](914.10.411%20Verordnung%20ILFD%20%C3%BCber%20die%20S%C3%B6mmerungsbedingungen.md) | Verordnung ILFD über die Sömmerungsbedingungen |  | 2016-04-01 | 2019-07-01 ([FR 2019_051](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5515/pdf_file)) |
