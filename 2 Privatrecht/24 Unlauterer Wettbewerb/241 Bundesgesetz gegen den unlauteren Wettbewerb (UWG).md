@@ -3,8 +3,8 @@ sr: "241"
 title: "Bundesgesetz vom 19. Dezember 1986 gegen den unlauteren Wettbewerb (UWG)"
 short: "UWG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20220101/de"
-version_date: "2022-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20221201/de"
+version_date: "2022-12-01"
 type: "Bundesgesetz"
 adopted: "1986-12-19"
 in_force_since: "1988-03-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (UWG)
 
-vom 19. Dezember 1986 (Stand am 1. Januar 2022)
+vom 19. Dezember 1986 (Stand am 1. Dezember 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -83,10 +83,10 @@ Unlauter und widerrechtlich ist jedes täuschende oder in anderer Weise gegen de
 <sup>2</sup> Absatz 1 Buchstabe s findet keine Anwendung auf die Sprachtelefonie und auf Verträge, die ausschliesslich durch den Austausch von elektronischer Post oder durch vergleichbare individuelle Kommunikation geschlossen werden.[^art_3-15]
 
 [^art_3-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Nov. 1995 ([AS **1995** 4086](https://fedlex.data.admin.ch/eli/oc/1995/4086_4086_4086); [BBl **1994** III 442](https://fedlex.data.admin.ch/eli/fga/1994/3_442_449_403)).
-[^art_3-2]: Fassung gemäss Anhang 2 Ziff. II 2 des BG vom 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 ([AS **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); BBl **1999** 3155).
-[^art_3-3]: Fassung gemäss Anhang 2 Ziff. II 2 des BG vom 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 ([AS **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); BBl **1999** 3155).
+[^art_3-2]: Fassung gemäss Anhang 2 Ziff. II 2 des BG vom 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 ([AS **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); [BBl **1999** III 3155](https://fedlex.data.admin.ch/eli/fga/1999/1_3155_2879_2697)).
+[^art_3-3]: Fassung gemäss Anhang 2 Ziff. II 2 des BG vom 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 ([AS **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); [BBl **1999** III 3155](https://fedlex.data.admin.ch/eli/fga/1999/1_3155_2879_2697)).
 [^art_3-4]: Fassung gemäss Ziff. II des BG vom 13. Dez. 2013 (Aufhebung der Bestimmungen zum Vorauszahlungsvertrag), in Kraft seit 1. Juli 2014 ([AS **2014** 869](https://fedlex.data.admin.ch/eli/oc/2014/184); [BBl **2013** 4631](https://fedlex.data.admin.ch/eli/fga/2013/864)[5793](https://fedlex.data.admin.ch/eli/fga/2013/1039)).
-[^art_3-5]: Eingefügt durch Anhang 2 Ziff. II 2 des BG vom 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 ([AS **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); BBl **1999** 3155).
+[^art_3-5]: Eingefügt durch Anhang 2 Ziff. II 2 des BG vom 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 ([AS **2002** 3846](https://fedlex.data.admin.ch/eli/oc/2002/593); [BBl **1999** III 3155](https://fedlex.data.admin.ch/eli/fga/1999/1_3155_2879_2697)).
 [^art_3-6]: Eingefügt durch Anhang Ziff. 1 des BG vom 24. März 2006, in Kraft seit 1. April 2007 ([AS **2007** 921](https://fedlex.data.admin.ch/eli/oc/2007/165); [BBl **2003** 7951](https://fedlex.data.admin.ch/eli/fga/2003/1351)).
 [^art_3-7]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 ([AS **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [BBl **2009** 6151](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
 [^art_3-8]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 ([AS **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [BBl **2009** 6151](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
@@ -115,7 +115,7 @@ Unlauter und widerrechtlich ist jedes täuschende oder in anderer Weise gegen de
 Unlauter handelt insbesondere, wer:
 
 - a. Abnehmer zum Vertragsbruch verleitet, um selber mit ihnen einen Vertrag abschliessen zu können;
-- b.[^art_4-1] ...
+- b.[^art_4-1] …
 - c. Arbeitnehmer, Beauftragte oder andere Hilfspersonen zum Verrat oder zur Auskundschaftung von Fabrikations- oder Geschäftsgeheimnissen ihres Arbeitgebers oder Auftraggebers verleitet;
 - d.[^art_4-2] einen Konsumenten, der einen Konsumkreditvertrag abgeschlossen hat, veranlasst, den Vertrag zu widerrufen, um selber mit ihm einen solchen Vertrag abzuschliessen.
 
@@ -156,7 +156,13 @@ Unlauter handelt insbesondere, wer allgemeine Geschäftsbedingungen verwendet, d
 
 [^art_8-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. Juli 2012 ([AS **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [BBl **2009** 6151](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
 
-### 2. Abschnitt: Prozessrechtliche Bestimmungen**[^2_abschnitt_prozessrechtliche_bestimmung-1]**
+#### Art. 8*a*[^art_8a-1] Verwendung von Paritätsklauseln gegenüber Beherbergungsbetrieben <a id="art-8a"></a>
+
+Unlauter handelt insbesondere, wer als Betreiber einer Online-Plattform zur Buchung von Beherbergungsdienstleistungen allgemeine Geschäftsbedingungen verwendet, welche die Preis- und Angebotssetzung von Beherbergungsbetrieben durch Paritätsklauseln, namentlich bezüglich Preis, Verfügbarkeit oder Konditionen, direkt oder indirekt einschränken.
+
+[^art_8a-1]: Eingefügt durch Ziff. I des BG vom 17. Juni 2022, in Kraft seit 1. Dez. 2022 ([AS **2022** 690](https://fedlex.data.admin.ch/eli/oc/2022/690); [BBl **2021** 2858](https://fedlex.data.admin.ch/eli/fga/2021/2858)).
+
+### 2. Abschnitt: Prozessrechtliche Bestimmungen[^2_abschnitt_prozessrechtliche_bestimmung-1]
 
 [^2_abschnitt_prozessrechtliche_bestimmung-1]: Fassung gemäss Anhang 1 Ziff. II 15 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
@@ -183,7 +189,7 @@ Unlauter handelt insbesondere, wer allgemeine Geschäftsbedingungen verwendet, d
 
 - a. Berufs- und Wirtschaftsverbände, die nach den Statuten zur Wahrung der wirtschaftlichen Interessen ihrer Mitglieder befugt sind;
 - b. Organisationen von gesamtschweizerischer oder regionaler Bedeutung, die sich statutengemäss dem Konsumentenschutz widmen;
-- c.[^art_10-2] ...
+- c.[^art_10-2] …
 
 <sup>3</sup> Nach Artikel 9 Absätze 1 und 2 kann auch der Bund klagen, wenn er es zum Schutz des öffentlichen Interesses als nötig erachtet, namentlich wenn:
 
@@ -222,7 +228,7 @@ Ist der unlautere Wettbewerb von Arbeitnehmern oder anderen Hilfspersonen bei di
 
 [^art_14-1]: Aufgehoben durch Anhang 1 Ziff. II 15 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 ([AS **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [BBl **2006** 7221](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
-## 3. Kapitel: Verwaltungsrechtliche Bestimmungen**[^3_kapitel_verwaltungsrechtliche_bestimmu-1]**
+## 3. Kapitel: Verwaltungsrechtliche Bestimmungen[^3_kapitel_verwaltungsrechtliche_bestimmu-1]
 
 [^3_kapitel_verwaltungsrechtliche_bestimmu-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 ([AS **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [BBl **2009** 6151](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
 
@@ -281,7 +287,7 @@ Es ist unzulässig, in irreführender Weise:
 
 <sup>2</sup> Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-## 3*a*. Kapitel:**[^3a_kapitel_zusammenarbeit_mit_ausländisc-1]** Zusammenarbeit mit ausländischen Aufsichtsbehörden
+## 3*a*. Kapitel:[^3a_kapitel_zusammenarbeit_mit_ausländisc-1] Zusammenarbeit mit ausländischen Aufsichtsbehörden
 
 [^3a_kapitel_zusammenarbeit_mit_ausländisc-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 ([AS **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [BBl **2009** 6151](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
 
@@ -339,7 +345,7 @@ wird mit Busse bis zu 20 000 Franken bestraft.[^art_24-3]
 
 [^art_24-1]: Fassung gemäss Art. 26 des Messgesetzes vom 17. Juni 2011, in Kraft seit 1. Jan. 2013 ([AS **2012** 6235](https://fedlex.data.admin.ch/eli/oc/2012/734); [BBl **2010** 8013](https://fedlex.data.admin.ch/eli/fga/2010/1470)).
 [^art_24-2]: Fassung gemäss Art. 26 des Messgesetzes vom 17. Juni 2011, in Kraft seit 1. Jan. 2013 ([AS **2012** 6235](https://fedlex.data.admin.ch/eli/oc/2012/734); [BBl **2010** 8013](https://fedlex.data.admin.ch/eli/fga/2010/1470)).
-[^art_24-3]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 ([AS **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); BBl **1999** 1979).
+[^art_24-3]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 ([AS **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); [BBl **1999** II 1979](https://fedlex.data.admin.ch/eli/fga/1999/1_1979_1787_1669)).
 
 ### Art. 25[^art_25-1] <a id="art-25"></a>
 
@@ -377,7 +383,7 @@ Für Widerhandlungen in Geschäftsbetrieben, durch Beauftragte und dergleichen s
 
 Das Bundesgesetz vom 30. September 1943[^art_28-1] über den unlauteren Wettbewerb wird aufgehoben.
 
-[^art_28-1]: [BS **2** 951; [AS **1962** 1047](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085)Art. 2, [**1978** 2057](https://fedlex.data.admin.ch/eli/oc/1978/2057_2057_2057)]
+[^art_28-1]: [BS **2** 951; [AS **1962** 1047](https://fedlex.data.admin.ch/eli/oc/1962/1047_1082_1085)Art. 2; [**1978** 2057](https://fedlex.data.admin.ch/eli/oc/1978/2057_2057_2057)]
 
 ### Art. 29 Referendum und Inkrafttreten <a id="art-29"></a>
 
