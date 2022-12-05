@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -15,4 +15,3 @@
 | [IV B/51/6](IV%20B-51-6%20Reglement%20%C3%BCber%20die%20Qualifikationsverfahren%20in%20der%20beruflichen%20Grundbildung.md) | Reglement über die Qualifikationsverfahren in der beruflichen Grundbildung |  | 1989-03-28 | 2009-03-01 |
 | [IV B/51/8](IV%20B-51-8%20Reglement%20%C3%BCber%20die%20Berufsmaturit%C3%A4t.md) | Reglement über die Berufsmaturität |  | 2000-08-01 | 2020-01-01 ([GL SBE 2019 41](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/378/pdf_file)) |
 | [IV B/51/9](IV%20B-51-9%20Schulordnung%20Bildungszentrum%20Gesundheit%20und%20Soziales%20%28Schulordnung%20BZGS%2C%20SOBZGS%29.md) | Schulordnung Bildungszentrum Gesundheit und Soziales | Schulordnung BZGS, SOBZGS | 2022-08-01 | 2022-08-01 ([GL SBE 2022 22](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/495/pdf_file)) |
-| [IV B/51/9/3](IV%20B-51-9-3%20Promotionsordnung%20der%20Pflegeschule%20Glarus%20f%C3%BCr%20den%20Ausbildungsgang%20zur%20Fachangestellten%20Gesundheit%E2%80%A6.md) | Promotionsordnung der Pflegeschule Glarus für den Ausbildungsgang zur Fachangestellten Gesundheit FAGE |  | 2006-05-07 | 2006-05-07 |
