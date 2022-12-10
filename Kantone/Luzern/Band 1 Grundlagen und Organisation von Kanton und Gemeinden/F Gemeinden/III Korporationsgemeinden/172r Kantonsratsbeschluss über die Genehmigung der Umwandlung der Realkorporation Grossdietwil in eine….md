@@ -1,0 +1,42 @@
+---
+canton: "LU"
+nr: "172r"
+title: "Kantonsratsbeschluss über die Genehmigung der Umwandlung der Realkorporation Grossdietwil in eine öffentlich-rechtliche Genossenschaft"
+link: "https://srl.lu.ch/app/de/texts_of_law/172r"
+version_date: "2022-12-11"
+type: "Anderes"
+adopted: "2022-11-29"
+in_force_since: "2022-12-11"
+source_format: "lexwork"
+---
+
+# Kantonsratsbeschluss über die Genehmigung der Umwandlung der Realkorporation Grossdietwil in eine öffentlich-rechtliche Genossenschaft
+
+vom 29.11.2022 (Stand 11.12.2022)
+
+Der Kantonsrat des Kantons Luzern,
+
+gestützt auf § 44 Absatz 2 des Gesetzes über die Korporationen vom 9. Dezember 2013[^preamble-1],
+
+nach Einsicht in die Botschaft des Regierungsrates vom 6. September 2022[^preamble-2],
+
+beschliesst:
+
+[^preamble-1]: SRL Nr. [170](https://srl.lu.ch/data/170/de)
+[^preamble-2]: B 137-2022
+
+## Ziff. 1
+
+<sup>1</sup> Die Umwandlung der Realkorporation Grossdietwil in eine öffentlich-rechtliche Genossenschaft wird genehmigt.
+
+## Ziff. 2
+
+<sup>1</sup> Die Statuten der Realkorporation Grossdietwil Genossenschaft vom 17. August 2022 werden genehmigt.
+
+G 2022-078
+
+## Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 29.11.2022 | 11.12.2022 | Erlass | Erstfassung | G 2022-078 |
