@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [133.12](133.12%20Vollzugsverordnung%20%C3%BCber%20Urnenabstimmungen%20in%20kommunalen%E2%80%A6%20%28Urnenabstimmungsverordnung%2C%20UAV%29.md) | Vollzugsverordnung über Urnenabstimmungen in kommunalen Angelegenheiten | Urnenabstimmungsverordnung, UAV | 2010-01-01 | 2017-08-01 |
-| [133.211](133.211%20Regierungsratsbeschluss%20%C3%BCber%20die%20Festlegung%20der%20Quorumszahlen%20f%C3%BCr%20das%20Jahr%202022.md) | Regierungsratsbeschluss über die Festlegung der Quorumszahlen für das Jahr 2022 |  | 2006-05-16 | 2021-12-15 |
+| [133.211](133.211%20Regierungsratsbeschluss%20%C3%BCber%20die%20Festlegung%20der%20Quorumszahlen%20f%C3%BCr%20das%20Jahr%202023.md) | Regierungsratsbeschluss über die Festlegung der Quorumszahlen für das Jahr 2023 |  | 2006-05-16 | 2022-12-14 ([NW 2022-035](https://gesetze.nw.ch/api/de/change_documents/file_dictionaries/38/pdf_file)) |
