@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 151](https://img.shields.io/badge/Erlasse-151-A3261F)
+![Erlasse: 152](https://img.shields.io/badge/Erlasse-152-A3261F)
 
 ## Erlasse
 
@@ -158,4 +158,5 @@
 | [790.544](790.544%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABR%C3%B6serental%C2%BB%2C%20Liestal.md) | Verordnung über das Naturschutzgebiet «Röserental», Liestal |  | 2021-12-18 | 2021-12-18 ([BL 2022.008](https://bl.clex.ch/api/de/change_documents/file_dictionaries/871/pdf_file)) |
 | [790.545](790.545%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSunnenrain%C2%BB%2C%20Zwingen.md) | Verordnung über das Naturschutzgebiet «Sunnenrain», Zwingen |  | 2022-12-01 | 2022-12-01 ([BL 2022.095](https://bl.clex.ch/api/de/change_documents/file_dictionaries/958/pdf_file)) |
 | [790.546](790.546%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABChlus%C2%BB%2C%20Blauen.md) | Verordnung über das Naturschutzgebiet «Chlus», Blauen |  | 2022-12-22 | 2022-12-22 ([BL 2022.111](https://bl.clex.ch/api/de/change_documents/file_dictionaries/974/pdf_file)) |
+| [790.547](790.547%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABRadme-Hanslifels-Ch%C3%A4llengraben%C2%BB%2C%20Blauen.md) | Verordnung über das Naturschutzgebiet «Radme-Hanslifels-Chällengraben», Blauen |  | 2022-12-22 | 2022-12-22 ([BL 2022.114](https://bl.clex.ch/api/de/change_documents/file_dictionaries/977/pdf_file)) |
 | [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 1995-11-01 ([BL 2025.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1221/pdf_file)) |
