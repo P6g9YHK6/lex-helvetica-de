@@ -4,7 +4,7 @@ nr: "520b"
 title: "Statut der Hochschule Luzern, FH Zentralschweiz"
 short: "FHZ-Statut"
 link: "https://srl.lu.ch/app/de/texts_of_law/520b"
-version_date: "2021-09-01"
+version_date: "2022-12-31"
 type: "Anderes"
 adopted: "2021-08-26"
 in_force_since: "2001-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FHZ-Statut)
 
-vom 26.08.2021 (Stand 01.09.2021)
+vom 26.08.2021 (Stand 31.12.2022)
 
 Der Fachhochschulrat,
 
@@ -322,9 +322,10 @@ beschliesst:
 
 <sup>1</sup> Die Tätigkeit Mitarbeitender in den Mitwirkungsorganen kann wie folgt an die jährliche Arbeitszeit angerechnet werden:
 
-- a. das Präsidium des Mitwirkungsrates mit pauschal 50 Stunden,
+- a. das Präsidium des Mitwirkungsrates mit pauschal 50 Stunden bzw. die Mitglieder des Co-Präsidiums mit pauschal je 40 Stunden,
 - b. das Präsidium einer Mitwirkungskommission mit pauschal 50 Stunden,
-- c. bei allen übrigen Mitgliedern des Mitwirkungsrates oder einer Mitwirkungskommission mit pauschal 30 Stunden.
+- c. bei allen übrigen Mitgliedern des Mitwirkungsrates oder einer Mitwirkungskommission mit pauschal 30 Stunden,
+- d. die Stellvertretungen der Mitglieder des Mitwirkungsrates mit pauschal 10 Stunden.
 
 #### Art. 36 Sozialpartner <a id="art-36"></a>
 
@@ -380,11 +381,14 @@ G 2021-070
 
 ## Anhänge
 
-- [Anhang 1: Kompetenzenregelung der Führungsorgane und ‑personen der Hochschule Luzern](https://srl.lu.ch/api/annex_document_dictionaries/3711)
-- [Anhang 2: Kompetenzenmatrix sowie Formen der Mitwirkung der Angehörigen der HSLU](https://srl.lu.ch/api/annex_document_dictionaries/3710)
+- [Anhang 1: Kompetenzenregelung der Führungsorgane und ‑personen der Hochschule Luzern](https://srl.lu.ch/api/annex_document_dictionaries/4286)
+- [Anhang 2: Kompetenzenmatrix sowie Formen der Mitwirkung der Angehörigen der HSLU](https://srl.lu.ch/api/annex_document_dictionaries/4287)
 
 ## Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 26.08.2021 | 01.09.2021 | Erlass | Erstfassung | G 2021-070 |
+| 13.06.2023 | 31.12.2022 | Art. 35 Abs. 1, a. | geändert | G 2023-074 |
+| 13.06.2023 | 31.12.2022 | Art. 35 Abs. 1, c. | geändert | G 2023-074 |
+| 13.06.2023 | 31.12.2022 | Art. 35 Abs. 1, d. | eingefügt | G 2023-074 |
