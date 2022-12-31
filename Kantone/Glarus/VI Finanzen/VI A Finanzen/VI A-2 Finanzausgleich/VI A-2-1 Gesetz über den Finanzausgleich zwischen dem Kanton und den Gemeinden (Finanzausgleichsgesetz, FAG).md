@@ -4,7 +4,7 @@ nr: "VI A/2/1"
 title: "Gesetz über den Finanzausgleich zwischen dem Kanton und den Gemeinden"
 short: "Finanzausgleichsgesetz, FAG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-A.2.1"
-version_date: "2020-01-01"
+version_date: "2023-01-01"
 type: "Gesetz"
 adopted: "2010-05-02"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Finanzausgleichsgesetz, FAG)
 
-Vom 02.05.2010 (Stand 01.01.2020)
+Vom 02.05.2010 (Stand 01.01.2023)
 
 Die Landsgemeinde,
 
@@ -36,7 +36,7 @@ erlässt:
 - c. eine Stärkung der finanziellen Autonomie und Selbstverantwortung der Gemeinden;
 - d. eine Verringerung der Unterschiede der Steuerbelastung unter den Gemeinden.
 
-<sup>2</sup> Der Regierungsrat legt dem Landrat im Rahmen des Amtsberichts Rechenschaft über die Wirkungen und die Zweckerreichung des Finanzausgleichs ab.
+<sup>2</sup> Der Regierungsrat legt dem Landrat im Rahmen des Tätigkeitsberichts Rechenschaft über die Wirkungen und die Zweckerreichung des Finanzausgleichs ab.
 
 ### Art. 2 Elemente <a id="art-2"></a>
 
@@ -189,3 +189,4 @@ SBE XI/5 333
 | 06.05.2018 | 01.01.2019 | Art. 12 Abs. 1 | geändert | SBE 2018 24 |
 | 06.05.2018 | 01.01.2019 | Art. 12 Abs. 3 | eingefügt | SBE 2018 24 |
 | 05.05.2019 | 01.01.2020 | Art. 13a | eingefügt | SBE 2019 23 |
+| 05.09.2021 | 01.01.2023 | Art. 1 Abs. 2 | geändert | SBE 2022 47 |

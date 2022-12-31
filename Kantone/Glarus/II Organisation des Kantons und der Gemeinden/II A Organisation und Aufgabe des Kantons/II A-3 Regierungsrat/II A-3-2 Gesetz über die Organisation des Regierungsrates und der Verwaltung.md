@@ -4,7 +4,7 @@ nr: "II A/3/2"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 short: "Regierungs- und Verwaltungsorganisationsgesetz; RVOG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.3.2"
-version_date: "2022-07-01"
+version_date: "2023-01-01"
 type: "Gesetz"
 adopted: "2004-05-02"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Regierungs- und Verwaltungsorganisationsgesetz; RVOG)
 
-Vom 02.05.2004 (Stand 01.07.2022)
+Vom 02.05.2004 (Stand 01.01.2023)
 
 (Erlassen von der Landsgemeinde am 2. Mai 2004)
 
@@ -43,9 +43,7 @@ Vom 02.05.2004 (Stand 01.07.2022)
 
 [^art_3-1]: GS [VI A/1/2](https://gesetze.gl.ch/data/VI-A.1.2/de)
 
-### Art. 4 Information der Öffentlichkeit <a id="art-4"></a>
-
-<sup>1</sup> Regierungsrat und Verwaltung sorgen für die sach- und zeitgerechte Information der Öffentlichkeit über laufende Sachgeschäfte, Probleme und Vorhaben von allgemeinem Interesse. Vorbehalten bleibt das Amtsgeheimnis (Art. 27).
+### Art. 4 … <a id="art-4"></a>
 
 ## 2. Organisation des Regierungsrates
 
@@ -212,17 +210,32 @@ Vom 02.05.2004 (Stand 01.07.2022)
 
 <sup>4</sup> Die finanz-, personal- und stellenplanrechtlichen Rahmenbedingungen für Leistungsaufträge gemäss dieser Bestimmung werden durch die betreffenden Spezialvorschriften geregelt.
 
+### Art. 26a Geschäftsverwaltungssysteme <a id="art-26a"></a>
+
+<sup>1</sup> Die Einheiten der Zentralverwaltung können für ihre Geschäftsprozesse sowie für die Verwaltung von amtlichen Dokumenten elektronische Geschäftsverwaltungssysteme führen.
+
+<sup>2</sup> Personendaten sowie Daten juristischer Personen einschliesslich besonders schützenswerter Daten dürfen in den Geschäftsverwaltungssystemen bearbeitet werden, wenn sie dazu dienen:
+
+- a. Geschäfte zu bearbeiten;
+- b. Arbeitsabläufe zu organisieren;
+- c. festzustellen, ob Daten über eine bestimmte Person bearbeitet werden;
+- d. den Zugang zu amtlichen Dokumenten zu erleichtern.
+
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten, insbesondere zur Organisation und zum Betrieb der Geschäftsverwaltungssysteme sowie zum Schutz der darin erfassten Personendaten und Daten juristischer Personen.
+
 ## 4. Rechtsstellung der Regierungsmitglieder und der Mitglieder der übrigen Verwaltungsbehörden
 
 ### Art. 27 Amtsgeheimnis <a id="art-27"></a>
 
-<sup>1</sup> Die Regierungsmitglieder und die Mitglieder der übrigen Verwaltungsbehörden sowie die mit Verwaltungsaufgaben betrauten privaten Personen sind zur Verschwiegenheit über amtliche Angelegenheiten verpflichtet, die ihrer Natur nach oder gemäss besonderer Vorschrift geheim zu halten sind.
+<sup>1</sup> Die Regierungsmitglieder und die Mitglieder der übrigen Verwaltungsbehörden sowie die mit Verwaltungsaufgaben betrauten privaten Personen sind zur Verschwiegenheit über amtliche Angelegenheiten verpflichtet, soweit an der Geheimhaltung ein überwiegendes öffentliches oder privates Interesse gemäss Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen[^art_27-1] besteht oder wenn eine besondere gesetzliche Bestimmung dies vorsieht.
 
-<sup>2</sup> Ihrer Natur nach geheim zu halten sind insbesondere Angaben über das Privatleben von Personen, über Geschäftsgeheimnisse von Unternehmen, über Angelegenheiten der Sozialhilfe und der Gesundheitspflege sowie über administrative oder strafrechtliche Verfolgungen und Sanktionen.
+<sup>2</sup> …
 
 <sup>3</sup> Die Pflicht zur Amtsverschwiegenheit bleibt auch nach dem Ausscheiden aus der Behörde bestehen.
 
-<sup>4</sup> Vorbehalten bleiben die Bestimmungen in der Kantonsverfassung, in den gesetzlichen Verfahrensordnungen und in der Landratsverordnung über die Entbindung vom Amtsgeheimnis und die Verpflichtung zur Offenbarung. Im Übrigen sind die Behörden ausnahmsweise nicht an das Amtsgeheimnis gebunden, wenn wichtige öffentliche Interessen für die Offenbarung sprechen und dieser keine überwiegenden öffentlichen oder privaten Interessen entgegen stehen.
+<sup>4</sup> Vorbehalten bleiben die Bestimmungen in der Kantonsverfassung, in den gesetzlichen Verfahrensordnungen und in der Landratsverordnung über die Entbindung vom Amtsgeheimnis und die Verpflichtung zur Offenbarung.
+
+[^art_27-1]: GS [I F/1](https://gesetze.gl.ch/data/I-F.1/de)
 
 ### Art. 28 Zuwendungen und andere Vorteile <a id="art-28"></a>
 
@@ -236,7 +249,7 @@ Vom 02.05.2004 (Stand 01.07.2022)
 
 <sup>3</sup> Sie dürfen im Übrigen ihnen von der Kantonsverfassung erlaubte öffentliche Ämter sowie Tätigkeiten in politischen, gemeinnützigen oder kulturellen Organisationen nur ausüben, wenn diese mit ihrem Vollamt und mit ihrer Unabhängigkeit vereinbar sind.
 
-<sup>4</sup> Der Regierungsrat orientiert den Landrat im Rahmen des Amtsberichtes über alle Nebenbeschäftigungen seiner Mitglieder, die im Lichte der vorstehenden Absätze von Interesse sind.
+<sup>4</sup> Der Regierungsrat legt alle Nebenbeschäftigungen seiner Mitglieder, die im Lichte der vorstehenden Absätze von Interesse sind, offen und macht die Informationen der Öffentlichkeit zugänglich.
 
 ## 5. Schlussbestimmungen
 
@@ -294,4 +307,10 @@ SBE IX/2 113
 | 04.05.2014 | 01.09.2014 | Art. 4 Abs. 1 | geändert | SBE 2014 36 |
 | 04.05.2014 | 01.09.2014 | Art. 27 Abs. 2 | geändert | SBE 2014 36 |
 | 04.05.2014 | 01.09.2014 | Art. 29 Abs. 2 | geändert | SBE 2014 36 |
+| 05.09.2021 | 01.01.2023 | Art. 4 | aufgehoben | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 26a | eingefügt | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 27 Abs. 1 | geändert | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 27 Abs. 2 | aufgehoben | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 27 Abs. 4 | geändert | SBE 2022 47 |
+| 05.09.2021 | 01.01.2023 | Art. 29 Abs. 4 | geändert | SBE 2022 47 |
 | 01.05.2022 | 01.07.2022 | Art. 3 Abs. 2 | geändert | SBE 2022 30 |
