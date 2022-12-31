@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [832.12](832.12%20Verordnung%20%C3%BCber%20die%20Einschr%C3%A4nkung%20der%20Zulassung%20von%20Leistungserbringern%E2%80%A6%20%28VEZL%29.md) | Verordnung über die Einschränkung der Zulassung von Leistungserbringern und Leistungserbringerinnen zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung | VEZL | 2005-07-04 | 2014-06-01 |
 | [832.20](832.20%20Verordnung%20des%20Regierungsrates%20zum%20Bundesgesetz%20%C3%BCber%20die%20Unfallversicherung%20%5B1%5D.md) | Verordnung des Regierungsrates zum Bundesgesetz vom 20. März 1981 über die Unfallversicherung [1] |  | 1997-11-18 | 1997-11-18 |
 | [832.40](832.40%20Ostschweizer%20Spitalvereinbarung.md) | Ostschweizer Spitalvereinbarung |  | 1996-01-01 | 2019-01-01 |
+| [832.60](832.60%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20kantonalen%20Beitr%C3%A4ge%E2%80%A6%20%28Weiterbildungsfinanzierungsvereinbarung%2C%20WFV%29.md) | Interkantonale Vereinbarung über die kantonalen Beiträge an die Spitäler zur Finanzierung der ärztlichen Weiterbildung und deren Ausgleich unter den Kantonen | Weiterbildungsfinanzierungsvereinbarung, WFV | 2023-01-01 | 2023-01-01 |
