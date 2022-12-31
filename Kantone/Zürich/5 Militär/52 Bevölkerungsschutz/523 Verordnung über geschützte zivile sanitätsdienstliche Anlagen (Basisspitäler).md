@@ -3,7 +3,7 @@ canton: "ZH"
 nr: "523"
 title: "Verordnung über geschützte zivile sanitätsdienstliche Anlagen (Basisspitäler)"
 link: "https://www.lexfind.ch/fe/de/tol/22552"
-version_date: "2019-01-01"
+version_date: "2023-01-01"
 type: "Verordnung"
 in_force_since: "2006-05-01"
 source_format: "pdf"
@@ -88,7 +88,7 @@ Andelfingen Rüti Bauma Wald Dietikon Wädenswil Dübendorf Wiesendangen Hausen 
 
 ### § 6.[^n5] <a id="art-6"></a>
 
-Die Gemeinden[^n8][^n9][^n10][^n11][^n12][^n13][^n14] müssen sich an den Kosten für die geschützten Operationsstellen mit Pflegeräumen und für die Notspitäler gemäss nachstehender Tabelle beteiligen:
+Die Gemeinden[^n8][^n9][^n10][^n11][^n12][^n13][^n14][^n15] müssen sich an den Kosten für die geschützten Operationsstellen mit Pflegeräumen und für die Notspitäler gemäss nachstehender Tabelle beteiligen:
 
 | Geschützte Operationsstellen | Gemeinden | Notspital |
 |---|---|---|
@@ -140,10 +140,7 @@ Egg Fällanden
 
 Mettmenstetten Obfelden Ottenbach Rifferswil Rüschlikon Stallikon Wettswil
 
-| – | Adlikon | Andelfingen |
-|---|---|---|
-
-Andelfingen Benken Berg a. I. Buch a. I. Dachsen Dorf Feuerthalen Flaach Flurlingen Henggart Humlikon Kleinandelfingen Laufen-Uhwiesen Marthalen Ossingen Rheinau Stammheim Thalheim Trüllikon Truttikon Volken
+Andelfingen Andelfingen Benken Berg a. I. Buch a. I. Dachsen Dorf Feuerthalen Flaach Flurlingen Henggart Kleinandelfingen Laufen-Uhwiesen Marthalen Ossingen Rheinau Stammheim Thalheim Trüllikon Truttikon Volken
 
 ### § 7. <a id="art-7"></a>
 
@@ -218,3 +215,5 @@ Diese Verordnung tritt am Tage nach ihrer Veröffentlichung im Amtsblatt[^n2] in
 [^n13]: Die Gemeinden Oberstammheim, Unterstammheim und Waltalingen wurden nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar 2019 aus der Liste entfernt.
 
 [^n14]: Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
+
+[^n15]: Die Gemeinden Humlikon und Adlikon wurden nach dem Zusammenschluss mit der Gemeinde Andelfingen auf 1. Januar 2023 aus der Liste entfernt.
