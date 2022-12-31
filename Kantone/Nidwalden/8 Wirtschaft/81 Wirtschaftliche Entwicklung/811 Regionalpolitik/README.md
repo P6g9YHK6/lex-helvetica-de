@@ -2,12 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [811.1](811.1%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Wirtschaft%20%28Wirtschaftsf%C3%B6rderungsgesetz%2C%20WFG%29.md) | Gesetz über die Förderung der Wirtschaft | Wirtschaftsförderungsgesetz, WFG | 2002-01-01 | 2016-01-01 |
-| [811.2](811.2%20Gesetz%20zur%20Finanzierung%20von%20H%C3%A4rtefallmassnahmen%20f%C3%BCr%20Unternehmen%20%28Kantonales%20Covid-19-H%C3%A4rtefallgesetz%29.md) | Gesetz zur Finanzierung von Härtefallmassnahmen für Unternehmen | Kantonales Covid-19-Härtefallgesetz | 2021-02-23 | 2022-04-20 |
-| [811.21](811.21%20Verordnung%20zum%20Gesetz%20zur%20Finanzierung%E2%80%A6%20%28Kantonale%20Covid-19-H%C3%A4rtefallverordnung%202022%29.md) | Verordnung zum Gesetz zur Finanzierung von Härtefallmassnahmen für Unternehmen | Kantonale Covid-19-Härtefallverordnung 2022 | 2021-01-01 | 2022-04-18 |
