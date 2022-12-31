@@ -4,7 +4,7 @@ nr: "IX E/1/1"
 title: "Einführungsgesetz zum Bundesgesetz über den Wald"
 short: "Kantonales Waldgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-E.1.1"
-version_date: "2018-01-01"
+version_date: "2023-01-01"
 type: "Gesetz"
 adopted: "1995-05-07"
 in_force_since: "1995-07-01"
@@ -13,7 +13,7 @@ source_format: "lexwork"
 
 # Einführungsgesetz zum Bundesgesetz über den Wald
 
-Vom 07.05.1995 (Stand 01.01.2018)
+Vom 07.05.1995 (Stand 01.01.2023)
 
 Die Landsgemeinde,
 
