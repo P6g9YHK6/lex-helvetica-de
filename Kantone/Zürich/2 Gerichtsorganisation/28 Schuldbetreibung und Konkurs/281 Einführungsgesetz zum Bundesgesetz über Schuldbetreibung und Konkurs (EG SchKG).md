@@ -4,7 +4,7 @@ nr: "281"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 short: "EG SchKG"
 link: "https://www.lexfind.ch/fe/de/tol/22220"
-version_date: "2020-04-01"
+version_date: "2023-01-01"
 type: "Gesetz"
 in_force_since: "1999-07-01"
 source_format: "pdf"
@@ -373,6 +373,8 @@ Dieses Gesetz tritt nach seiner Genehmigung durch den Bund[^art_28-2] auf den vo
 
 <sup>24</sup> Eingefügt durch G vom 9. September 2019 (OS 75, 107; ABl 2017-12-15). In Kraft seit 1. April 2020.
 
+<sup>25</sup> Die Gemeinden Humlikon und Adlikon wurden nach dem Zusammenschluss mit der Gemeinde Andelfingen auf 1. Januar 2023 aus der Liste entfernt.
+
 [^art_28-1]: Inkrafttreten: 1. Juli 2010.
 [^art_28-2]: SR 281.1.
 
@@ -436,9 +438,9 @@ Im Bezirk Zürich bildet jeder der zwölf Verwaltungskreise gemäss Art. 3 der G
 - Stadtkreise Winterthur-Stadt, Mattenbach, Seen und Töss sowie die Gemeinde Brütten
 - Turbenthal, Zell
 
-### Bezirk Andelfingen<sup>22</sup>
+### Bezirk Andelfingen<sup>22</sup><sup>,</sup><sup>25</sup>
 
-- Adlikon, Andelfingen, Berg a. I., Buch a. I., Dorf, Flaach, Henggart, Humlikon, Kleinandelfingen, Ossingen, Stammheim, Thalheim a. d. Th., Truttikon und Volken
+- Andelfingen, Berg a. I., Buch a. I., Dorf, Flaach, Henggart, Kleinandelfingen, Ossingen, Stammheim, Thalheim a. d. Th., Truttikon und Volken
 - Benken, Dachsen, Feuerthalen, Flurlingen, Laufen-Uhwiesen, Marthalen, Rheinau, Trüllikon
 
 ### Bezirk Bülach
