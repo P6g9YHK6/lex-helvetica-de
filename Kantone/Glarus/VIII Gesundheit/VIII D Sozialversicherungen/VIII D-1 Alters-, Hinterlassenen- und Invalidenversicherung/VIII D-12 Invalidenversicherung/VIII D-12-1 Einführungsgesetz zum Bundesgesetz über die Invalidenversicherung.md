@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII D/12/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.12.1"
-version_date: "2012-01-01"
+version_date: "2023-01-01"
 type: "Gesetz"
 adopted: "2011-05-01"
 in_force_since: "2002-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung
 
-Vom 01.05.2011 (Stand 01.01.2012)
+Vom 01.05.2011 (Stand 01.01.2023)
 
 ## 1. Invalidenversicherungs-Stelle (IV-Stelle)
 
@@ -36,7 +36,7 @@ Vom 01.05.2011 (Stand 01.01.2012)
 
 <sup>2</sup> Die kantonale Aufsicht obliegt der Aufsichtskommission, die Oberaufsicht dem Regierungsrat.
 
-<sup>3</sup> Die IV-Stelle Glarus ist nach Massgabe von Artikel 2 Absatz 3 des Gesetzes über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden von dessen Geltungsbereich ausgenommen.
+<sup>3</sup> Die Rechnungslegung richtet sich nach den Bundesvorschriften. Die Bestimmungen des Finanzhaushaltsrechts sind nicht anwendbar.
 
 ### Art. 4 Aufsichtskommission <a id="art-4"></a>
 
@@ -115,3 +115,4 @@ SBE XII/2 113
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 01.05.2011 | 01.01.2012 | Erlass | Erstfassung | SBE XII/2 113 |
+| 01.05.2022 | 01.01.2023 | Art. 3 Abs. 3 | geändert | SBE 2022 30 |
