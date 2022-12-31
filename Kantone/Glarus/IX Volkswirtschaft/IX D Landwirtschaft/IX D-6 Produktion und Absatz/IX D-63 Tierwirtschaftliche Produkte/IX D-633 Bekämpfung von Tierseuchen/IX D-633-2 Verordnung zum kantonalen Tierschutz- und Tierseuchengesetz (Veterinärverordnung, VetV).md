@@ -4,7 +4,7 @@ nr: "IX D/633/2"
 title: "Verordnung zum kantonalen Tierschutz- und Tierseuchengesetz"
 short: "Veterinärverordnung, VetV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-D.633.2"
-version_date: "2018-07-01"
+version_date: "2023-01-01"
 type: "Verordnung"
 adopted: "2013-09-17"
 in_force_since: "1997-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Veterinärverordnung, VetV)
 
-Vom 17.09.2013 (Stand 01.07.2018)
+Vom 17.09.2013 (Stand 01.01.2023)
 
 Der Regierungsrat,
 
@@ -121,8 +121,8 @@ verordnet:
 
 <sup>1</sup> Die von den Schlachtbetrieben zu entrichtenden Gebühren für die Entsorgung tierischer Abfälle errechnen sich aus den Halte- und den Transportkosten sowie den Entsorgungsgebühren des Extraktionswerkes. Sie betragen pro Stück:
 
-- a. Grossvieh · 11.00 Franken;
-- b. Kalb (jünger als sechs Wochen) · 6.00 Franken;
+- a. Rindvieh · 11.00 Franken;
+- b. …
 - c. Schwein · 3.00 Franken;
 - d. Schaf und Ziege · 2.00 Franken;
 - e. Zicklein, Milchlamm · 1.00 Franken;
@@ -467,3 +467,5 @@ SBE 2013 35
 | 26.06.2018 | 01.07.2018 | Art. 23a Abs. 2 | geändert | SBE 2018 17 |
 | 26.06.2018 | 01.07.2018 | Art. 23a Abs. 4 | eingefügt | SBE 2018 17 |
 | 26.06.2018 | 01.07.2018 | Art. A1-1 Abs. 1, 1. | geändert | SBE 2018 17 |
+| 24.01.2023 | 01.01.2023 | Art. 13 Abs. 1, a. | geändert | SBE 2023 06 |
+| 24.01.2023 | 01.01.2023 | Art. 13 Abs. 1, b. | aufgehoben | SBE 2023 06 |
