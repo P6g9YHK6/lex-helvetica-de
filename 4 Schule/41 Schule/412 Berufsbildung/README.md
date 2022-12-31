@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 258](https://img.shields.io/badge/Erlasse-258-A3261F)
+![Erlasse: 259](https://img.shields.io/badge/Erlasse-259-A3261F)
 
 ## Erlasse
 
@@ -178,6 +178,7 @@
 | [412.101.221.70](412.101.221.70%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Fahrradmechanikerin-Fahrradmechaniker%E2%80%A6%20%28EFZ%29%20%282011%29.md) | Verordnung des SBFI vom 5. September 2011 über die berufliche Grundbildung Fahrradmechanikerin/Fahrradmechaniker mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2012-01-01 | 2018-01-01 ([AS 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.221.71](412.101.221.71%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Kleinmotorrad%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 5. September 2011 über die berufliche Grundbildung Kleinmotorrad- und Fahrradmechanikerin/Kleinmotorrad- und Fahrradmechaniker mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2012-01-01 | 2018-01-01 ([AS 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.221.72](412.101.221.72%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Theatermalerin-Theatermaler%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 20. September 2011 über die berufliche Grundbildung Theatermalerin/Theatermaler mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2012-01-01 | 2013-01-01 ([AS 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
+| [412.101.221.73](412.101.221.73%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Kauffrau-Kaufmann%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 16. August 2021 über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2023-01-01 | 2023-01-01 ([AS 2021 495](https://fedlex.data.admin.ch/eli/oc/2021/495)) |
 | [412.101.221.74](412.101.221.74%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20K%C3%A4ltesystem-Planerin-K%C3%A4ltesystem-Planer%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 15. April 2020 über die berufliche Grundbildung Kältesystem-Planerin/Kältesystem-Planer mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2021-01-01 | 2021-01-01 ([AS 2020 1613](https://fedlex.data.admin.ch/eli/oc/2020/330)) |
 | [412.101.221.75](412.101.221.75%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 15. April 2020 über die berufliche Grundbildung Kältemontage-Praktikerin/Kältemontage-Praktiker mit eidgenössischem Berufsattest (EBA) |  | 2021-01-01 | 2021-01-01 ([AS 2020 1625](https://fedlex.data.admin.ch/eli/oc/2020/331)) |
 | [412.101.221.76](412.101.221.76%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20G%C3%A4rtnerin-G%C3%A4rtner%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29%20%282011%29.md) | Verordnung des SBFI vom 31. Oktober 2011 über die berufliche Grundbildung Gärtnerin/Gärtner mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2012-01-01 | 2018-08-01 ([AS 2018 2759](https://fedlex.data.admin.ch/eli/oc/2018/408)) |
