@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Bereiche
 
@@ -17,6 +17,7 @@
 | [IV B/1/12/1](IV%20B-1-12-1%20Beschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Glarus%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Beschluss über den Beitritt des Kantons Glarus zur Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1994-05-01 | 2007-05-06 |
 | [IV B/1/12/2](IV%20B-1-12-2%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1995-01-01 | 2022-12-01 ([GL SBE 2025 26](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/671/pdf_file)) |
 | [IV B/1/13](IV%20B-1-13%20Kinderbetreuungsgesetz%20%28KiBG%29.md) | Kinderbetreuungsgesetz | KiBG | 2023-01-01 | 2023-01-01 ([GL SBE 2022 61](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/534/pdf_file)) |
+| [IV B/1/14](IV%20B-1-14%20Verordnung%20%C3%BCber%20die%20Festsetzung%20der%20Pauschalbeitr%C3%A4ge%E2%80%A6%20%28Pauschalbeitragsverordnung%2C%20PauBV%29.md) | Verordnung über die Festsetzung der Pauschalbeiträge für die Kinderbetreuung | Pauschalbeitragsverordnung, PauBV | 2023-01-01 | 2023-01-01 ([GL SBE 2022 62](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/535/pdf_file)) |
 | [IV B/1/3](IV%20B-1-3%20Gesetz%20%C3%BCber%20Schule%20und%20Bildung%20%28Bildungsgesetz%2C%20BiG%29.md) | Gesetz über Schule und Bildung | Bildungsgesetz, BiG | 2004-08-01 | 2023-01-01 ([GL SBE 2022 61](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/534/pdf_file)) |
 | [IV B/1/4](IV%20B-1-4%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20Schulhausbauten%20%282006%29.md) | Verordnung über Beiträge an Schulhausbauten |  | 2006-05-07 | 2006-05-07 |
 | [IV B/1/4](IV%20B-1-4%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20kantonalen%20Schulen%20%28Schulorganisationsverordnung%2C%20SOV%29.md) | Verordnung über die Organisation der kantonalen Schulen | Schulorganisationsverordnung, SOV | 2019-08-01 | 2019-08-01 ([GL SBE 2019 26](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/363/pdf_file)) |
