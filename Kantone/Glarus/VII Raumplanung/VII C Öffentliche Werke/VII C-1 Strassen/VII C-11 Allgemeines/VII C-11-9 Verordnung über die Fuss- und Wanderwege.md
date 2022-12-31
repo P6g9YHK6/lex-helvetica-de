@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII C/11/9"
 title: "Verordnung über die Fuss- und Wanderwege"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-C.11.9"
-version_date: "2006-05-07"
+version_date: "2023-01-01"
 type: "Dekret"
 adopted: "2006-02-15"
 in_force_since: "1989-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Fuss- und Wanderwege
 
-Vom 15.02.2006 (Stand 07.05.2006)
+Vom 15.02.2006 (Stand 01.01.2023)
 
 Der Landrat,
 
@@ -66,9 +66,7 @@ verordnet:
 
 <sup>2</sup> Er kann Beiträge an private Fachorganisationen ausrichten, sofern diesen Aufgaben gemäss Artikel 1 Absatz 2 übertragen werden.
 
-<sup>3</sup> Die Zuständigkeit für die Zusprechung von Beiträgen richtet sich nach dem Finanzhaushaltgesetz[^art_6-1].
-
-[^art_6-1]: GS [VI A/1/2](https://gesetze.gl.ch/data/VI-A.1.2/de)
+<sup>3</sup> Über die Zusprechung von Beiträgen entscheidet bis 25 000 Franken das zuständige Departement, über höhere Beiträge beschliesst der Regierungsrat.
 
 ## Art. 7 Beschwerderecht <a id="art-7"></a>
 
@@ -89,3 +87,4 @@ SBE IX/6 305
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 15.02.2006 | 07.05.2006 | Erlass | Erstfassung | SBE IX/6 305 |
+| 31.08.2022 | 01.01.2023 | Art. 6 Abs. 3 | geändert | SBE 2022 39 |
