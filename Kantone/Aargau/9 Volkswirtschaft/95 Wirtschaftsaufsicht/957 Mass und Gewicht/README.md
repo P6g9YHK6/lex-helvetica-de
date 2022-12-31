@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [957.111](957.111%20Verordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20das%20Messwesen.md) | Verordnung zur Bundesgesetzgebung über das Messwesen |  | 2014-01-01 | 2014-01-01 ([AG 2013/7-20](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/548/pdf_file)) |
+| [957.111](957.111%20Verordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20das%20Messwesen.md) | Verordnung zur Bundesgesetzgebung über das Messwesen |  | 2014-01-01 | 2023-01-01 ([AG 2022/18-14](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1670/pdf_file)) |
