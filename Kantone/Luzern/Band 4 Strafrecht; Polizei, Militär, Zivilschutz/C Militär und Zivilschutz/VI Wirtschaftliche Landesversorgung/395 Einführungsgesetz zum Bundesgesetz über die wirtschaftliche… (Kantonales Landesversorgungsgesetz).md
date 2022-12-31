@@ -4,7 +4,7 @@ nr: "395"
 title: "Einführungsgesetz zum Bundesgesetz über die wirtschaftliche Landesversorgung"
 short: "Kantonales Landesversorgungsgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/395"
-version_date: "2005-11-01"
+version_date: "2023-01-01"
 type: "Gesetz"
 adopted: "2005-06-20"
 in_force_since: "2005-11-01"
@@ -15,11 +15,11 @@ source_format: "lexwork"
 
 (Kantonales Landesversorgungsgesetz)
 
-vom 20.06.2005 (Stand 01.11.2005)
+vom 20.06.2005 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf Artikel 54 Absatz 1 des Bundesgesetzes über die wirtschaftliche Landesversorgung vom 8. Oktober 1982[^preamble-1],
+gestützt auf Artikel 59 Absatz 1 des Bundesgesetzes über die wirtschaftliche Landesversorgung vom 17. Juni 2016[^preamble-1],
 
 nach Einsicht in die Botschaft des Regierungsrates vom 26. November 2004[^preamble-2],
 
@@ -67,7 +67,7 @@ beschliesst:
 
 ## § 5 Rechtsschutz <a id="art-5"></a>
 
-<sup>1</sup> Gegen Entscheide gemäss den Artikeln 23–28 des Bundesgesetzes über die wirtschaftliche Landesversorgung vom 8. Oktober 1982 kann innert fünf Tagen Einsprache erhoben werden. Die Einsprache hat keine aufschiebende Wirkung.
+<sup>1</sup> Gegen Entscheide gemäss den Artikeln 31–33 des Bundesgesetzes über die wirtschaftliche Landesversorgung kann innert fünf Tagen Einsprache erhoben werden. Die Einsprache hat keine aufschiebende Wirkung.
 
 <sup>2</sup> Einspracheentscheide können nach den Bestimmungen des Bundesrechts angefochten werden.
 
