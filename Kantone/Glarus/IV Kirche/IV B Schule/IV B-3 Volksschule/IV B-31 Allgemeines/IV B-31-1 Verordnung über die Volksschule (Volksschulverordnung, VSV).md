@@ -4,7 +4,7 @@ nr: "IV B/31/1"
 title: "Verordnung über die Volksschule"
 short: "Volksschulverordnung, VSV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.31.1"
-version_date: "2017-08-01"
+version_date: "2023-01-01"
 type: "Dekret"
 adopted: "2009-12-23"
 in_force_since: "2004-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Volksschulverordnung, VSV)
 
-Vom 23.12.2009 (Stand 01.08.2017)
+Vom 23.12.2009 (Stand 01.01.2023)
 
 Der Landrat,
 
@@ -202,17 +202,7 @@ verordnet:
 
 ## 3. Finanzielle Bestimmungen
 
-### Art. 22 Bemessung der Beiträge an die Tagesstrukturen für Schulpflichtige und an die Betreuung vorschulpflichtiger Kinder <a id="art-22"></a>
-
-<sup>1</sup> Der Kanton richtet jährlich für jedes betreute Kind einen pauschalen Beitrag an die Betreuungskosten aus.
-
-<sup>2</sup> Die Beitragshöhe richtet sich nach dem Umfang der täglich in Anspruch genommenen Betreuung und nach der wirtschaftlichen Leistungsfähigkeit der Erziehungsberechtigten gemäss Sozialtarif.
-
-<sup>3</sup> Der Landrat bestimmt auf Antrag des Regierungsrates jährlich mit dem Budget den Höchstwert einer Beitragspauschale mit Wirkung auf Beginn des folgenden Schuljahres.
-
-<sup>4</sup> Der Regierungsrat legt die Abstufung der Sozialtarife fest.
-
-<sup>5</sup> Von den Gesamtkosten der Tagesstrukturen für Schulpflichtige trägt jede Gemeinde einen Anteil in der Höhe von mindestens 10 Prozent.
+### Art. 22 … <a id="art-22"></a>
 
 ### Art. 23 Kosten der integrativen Sonderschulung <a id="art-23"></a>
 
@@ -269,3 +259,4 @@ SBE XI/4 290
 | 24.02.2016 | 01.08.2017 | Art. 2 Abs. 1 | geändert | SBE 2016 06 |
 | 24.02.2016 | 01.08.2017 | Art. 2 Abs. 2 | aufgehoben | SBE 2016 06 |
 | 24.02.2016 | 01.08.2017 | Art. 10 Abs. 1 | geändert | SBE 2016 06 |
+| 07.12.2022 | 01.01.2023 | Art. 22 | aufgehoben | SBE 2022 62 |
