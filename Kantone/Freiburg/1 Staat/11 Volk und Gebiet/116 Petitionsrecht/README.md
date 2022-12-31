@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [116.1](116.1%20Gesetz%20%C3%BCber%20das%20Petitionsrecht.md) | Gesetz über das Petitionsrecht |  | 1988-01-01 | 2007-01-01 ([FR 2006_091](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1659/pdf_file)) |
+| [116.1](116.1%20Gesetz%20%C3%BCber%20das%20Petitionsrecht.md) | Gesetz über das Petitionsrecht |  | 1988-01-01 | 2023-01-01 ([FR 2022_110](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8517/pdf_file)) |
