@@ -4,7 +4,7 @@ nr: "314"
 title: "Kantonale Ordnungsbussenverordnung"
 short: "KOBV"
 link: "https://srl.lu.ch/app/de/texts_of_law/314"
-version_date: "2020-09-01"
+version_date: "2023-01-01"
 type: "Verordnung"
 adopted: "2019-11-26"
 in_force_since: "2004-05-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (KOBV)
 
-vom 26.11.2019 (Stand 01.09.2020)
+vom 26.11.2019 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -145,9 +145,9 @@ beschliesst:
 
 | Ziffer | Übertretung | Busse in Fr. |
 |---|---|---|
-| 50 | Missachtung des Verbotes des Mitführens oder Laufenlassens von Hunden in Friedhöfen, Badeanstalten, Spitalanlagen, auf Kinderspielplätzen, Pausenplätzen von Schulhausanlagen und Spiel- und Sportfeldern (§ 2 Verordnung über das Halten von Hunden vom 10. Dezember 1973[^a5_1-1]) | 100 |
-| 51a | Missachtung des Leinenzwangs in öffentlich zugänglichen Lokalen, wie namentlich in Wirtschaften und Verkaufsläden, in Parkanlagen, in öffentlichen Verkehrsmitteln und auf verkehrsreichen Strassen (§ 3 Verordnung über das Halten von Hunden) | 100 |
-| 51b | Missachtung des Leinenzwangs in Naturschutzgebieten (§ 3 Verordnung über das Halten von Hunden) | 150 |
+| 50 | Missachtung des Verbotes des Mitführens oder Laufenlassens von Hunden in Friedhöfen, Badeanstalten, Spitalanlagen, auf Kinderspielplätzen, Pausenplätzen von Schulhausanlagen und Spiel- und Sportfeldern (§ 2 Absatz 1 Verordnung über das Halten von Hunden vom 10. Dezember 1973[^a5_1-1]) | 100 |
+| 51a | Missachtung des Leinenzwangs in öffentlich zugänglichen Lokalen, wie namentlich in Wirtschaften und Verkaufsläden, in Parkanlagen, in öffentlichen Verkehrsmitteln und auf verkehrsreichen Strassen (§ 3 Absatz 1 Verordnung über das Halten von Hunden) | 100 |
+| 51b | Missachtung des Leinenzwangs in Naturschutzgebieten (§ 3 Absatz 1 Verordnung über das Halten von Hunden) | 150 |
 
 [^a5_1-1]: SRL Nr. [849](https://srl.lu.ch/data/849/de)
 
