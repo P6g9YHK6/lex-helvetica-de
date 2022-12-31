@@ -3,7 +3,7 @@ canton: "ZH"
 nr: "523"
 title: "Verordnung über geschützte zivile sanitätsdienstliche Anlagen (Basisspitäler)"
 link: "https://www.lexfind.ch/fe/de/tol/22552"
-version_date: "2019-01-01"
+version_date: "2023-01-01"
 type: "Verordnung"
 in_force_since: "2006-05-01"
 source_format: "pdf"
@@ -83,7 +83,7 @@ mit den Notspitälern Dietikon Küsnacht Oetwil a. S. Wiesendangen Zürich (3 La
 
 ### § 6.<sup>5</sup> <a id="art-6"></a>
 
-Die Gemeinden<sup>8</sup><sup>,</sup><sup>9</sup><sup>,</sup><sup>10</sup><sup>,</sup><sup>11</sup><sup>,</sup><sup>12</sup><sup>,</sup><sup>13</sup><sup>,</sup><sup>14</sup> müssen sich an den Kosten für die geschützten Operationsstellen mit Pflegeräumen und für die Notspitäler gemäss nachstehender Tabelle beteiligen:
+Die Gemeinden<sup>8</sup><sup>,</sup><sup>9</sup><sup>,</sup><sup>10</sup><sup>,</sup><sup>11</sup><sup>,</sup><sup>12</sup><sup>,</sup><sup>13</sup><sup>,</sup><sup>14</sup><sup>,</sup><sup>15</sup> müssen sich an den Kosten für die geschützten Operationsstellen mit Pflegeräumen und für die Notspitäler gemäss nachstehender Tabelle beteiligen:
 
 | Geschützte Operationsstellen | Gemeinden | Notspital |
 |---|---|---|
@@ -194,10 +194,7 @@ Aeugst Bonstetten Hausen a. A. Hedingen Kappel Knonau Langnau a. A. Maschwanden 
 
 Mettmenstetten Obfelden Ottenbach Rifferswil Rüschlikon Stallikon Wettswil
 
-| – | Adlikon | Andelfingen |
-|---|---|---|
-
-Andelfingen Benken Berg a. I. Buch a. I. Dachsen Dorf Feuerthalen Flaach Flurlingen Henggart Humlikon Kleinandelfingen Laufen-Uhwiesen Marthalen Ossingen Rheinau Stammheim Thalheim Trüllikon Truttikon Volken
+Andelfingen Andelfingen Benken Berg a. I. Buch a. I. Dachsen Dorf Feuerthalen Flaach Flurlingen Henggart Kleinandelfingen Laufen-Uhwiesen Marthalen Ossingen Rheinau Stammheim Thalheim Trüllikon Truttikon Volken
 
 ### § 7. <a id="art-7"></a>
 
@@ -272,3 +269,5 @@ Diese Verordnung tritt am Tage nach ihrer Veröffentlichung im Amtsblatt<sup>2</
 <sup>13</sup> Die Gemeinden Oberstammheim, Unterstammheim und Waltalingen wurden nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar 2019 aus der Liste entfernt.
 
 <sup>14</sup> Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
+
+<sup>15</sup> Die Gemeinden Humlikon und Adlikon wurden nach dem Zusammenschluss mit der Gemeinde Andelfingen auf 1. Januar 2023 aus der Liste entfernt.
