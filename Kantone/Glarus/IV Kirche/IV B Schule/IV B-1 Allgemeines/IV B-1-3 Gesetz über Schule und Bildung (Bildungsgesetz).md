@@ -4,7 +4,7 @@ nr: "IV B/1/3"
 title: "Gesetz über Schule und Bildung"
 short: "Bildungsgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.1.3"
-version_date: "2017-08-01"
+version_date: "2023-01-01"
 type: "Gesetz"
 adopted: "2001-05-06"
 in_force_since: "2004-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Bildungsgesetz)
 
-Vom 06.05.2001 (Stand 01.08.2017)
+Vom 06.05.2001 (Stand 01.01.2023)
 
 Erlassen von der Landsgemeinde am 6. Mai 2001
 
@@ -344,7 +344,7 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 
 <sup>3</sup> Sie erheben von den Erziehungsberechtigten für die Nutzung der Tagesstrukturen einen angemessenen Kostenbeitrag.
 
-<sup>4</sup> Die Aufsicht richtet sich nach den Bestimmungen des Bundes (Pflegekinderverordnung). Der Regierungsrat regelt die Übertragung der Aufsicht.
+<sup>4</sup> …
 
 ## 4. Erziehungsberechtigte
 
@@ -638,13 +638,9 @@ Erlassen von der Landsgemeinde am 6. Mai 2001
 
 <sup>2</sup> Der Kanton trägt die Kosten der Sonderschulung gemäss Artikel 25 sowie die Kosten der kantonalen Schulen, soweit das Gesetz nichts Abweichendes vorsieht.
 
-<sup>3</sup> Der Kanton leistet für die Tagesstrukturen gemäss Artikel 54 Absatz 2 pauschale Beiträge. Der Landrat regelt die Bemessung der Beiträge durch Verordnung und befindet über deren Höhe mit dem Budget.
+<sup>3</sup> …
 
-### Art. 105a Beiträge an die Betreuung vorschulpflichtiger Kinder <a id="art-105a"></a>
-
-<sup>1</sup> Der Kanton richtet Institutionen für die Betreuung von vorschulpflichtigen Kindern Beiträge gemäss Artikel 105 Absatz 3 aus.
-
-### Art. 106–112 … <a id="art-106"></a> <a id="art-107"></a> <a id="art-108"></a> <a id="art-109"></a> <a id="art-110"></a> <a id="art-111"></a> <a id="art-112"></a>
+### Art. 105a–112 … <a id="art-105a"></a>
 
 ## 10. Rechtsschutz-, Übergangs- und Schlussbestimmungen
 
@@ -858,3 +854,6 @@ SBE VII/9 448
 | 01.05.2016 | 01.08.2017 | Art. 75 Abs. 1 | aufgehoben | SBE 2017 11 |
 | 01.05.2016 | 01.08.2017 | Art. 75 Abs. 2 | aufgehoben | SBE 2017 11 |
 | 01.05.2016 | 01.08.2017 | Art. 75 Abs. 3 | aufgehoben | SBE 2017 11 |
+| 01.05.2022 | 01.01.2023 | Art. 54 Abs. 4 | aufgehoben | SBE 2022 61 |
+| 01.05.2022 | 01.01.2023 | Art. 105 Abs. 3 | aufgehoben | SBE 2022 61 |
+| 01.05.2022 | 01.01.2023 | Art. 105a | aufgehoben | SBE 2022 61 |
