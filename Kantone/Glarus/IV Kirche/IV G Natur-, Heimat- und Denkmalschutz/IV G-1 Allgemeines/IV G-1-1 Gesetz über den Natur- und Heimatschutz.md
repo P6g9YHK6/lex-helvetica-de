@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV G/1/1"
 title: "Gesetz über den Natur- und Heimatschutz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-G.1.1"
-version_date: "2022-07-01"
+version_date: "2023-01-01"
 type: "Gesetz"
 adopted: "1971-05-02"
 in_force_since: "2006-05-07"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Gesetz über den Natur- und Heimatschutz
 
-Vom 02.05.1971 (Stand 01.07.2022)
+Vom 02.05.1971 (Stand 01.01.2023)
 
 (Erlassen von der Landsgemeinde am 2. Mai 1971)
 
@@ -122,11 +122,9 @@ Vom 02.05.1971 (Stand 01.07.2022)
 
 <sup>2</sup> Zu Unrecht bezogene Beiträge müssen zurückgefordert werden. Ebenso können Beiträge ganz oder teilweise zurückgefordert werden für Objekte, die dem Zweck der Subvention entfremdet werden oder deren Schutzwürdigkeit dahingefallen ist.
 
-<sup>3</sup> Die nach dem Finanzhaushaltgesetz[^art_15-1] zuständige Behörde entscheidet über Beitragsgewährungen im Einzelfall; über Beitragsrückforderungen entscheidet die zuständige kantonale Verwaltungsbehörde.
+<sup>3</sup> Das zuständige Departement entscheidet über Beitragsgewährungen im Einzelfall bis 25 000 Franken, über höhere Beiträge beschliesst der Regierungsrat; über Beitragsrückforderungen entscheidet die zuständige kantonale Verwaltungsbehörde.
 
 <sup>4</sup> Der Landrat erlässt in der Verordnung die für die Festsetzung der Beiträge notwendigen Bestimmungen.
-
-[^art_15-1]: GS [VI A/1/2](https://gesetze.gl.ch/data/VI-A.1.2/de)
 
 ### Art. 16 Fonds <a id="art-16"></a>
 
@@ -142,7 +140,9 @@ Vom 02.05.1971 (Stand 01.07.2022)
 
 ### Art. 17 Beiträge an Vereinigungen für Natur- und Heimatschutz <a id="art-17"></a>
 
-<sup>1</sup> Die nach dem Finanzhaushaltsgesetz zuständige Behörde kann den Vereinigungen von kantonaler Bedeutung, die sich vorwiegend dem Natur- und Heimatschutz widmen, an die Kosten ihrer im öffentlichen Interesse liegenden Tätigkeit Beiträge gewähren.
+<sup>1</sup> Der Regierungsrat kann den Vereinigungen von kantonaler Bedeutung, die sich vorwiegend dem Natur- und Heimatschutz widmen, an die Kosten ihrer im öffentlichen Interesse liegenden Tätigkeit Beiträge gewähren. Vorbehalten bleibt Absatz 2.
+
+<sup>2</sup> Über Beiträge gemäss Absatz 1 bis 25 000 Franken entscheidet das zuständige Departement.
 
 ### Art. 18 Verwaltung bzw. Beaufsichtigung geschützter Objekte <a id="art-18"></a>
 
@@ -246,6 +246,9 @@ N 35 2504
 | 04.05.2014 | 01.09.2014 | Art. 25a | aufgehoben | SBE 2014 38 |
 | 04.05.2014 | 01.09.2014 | Art. 2 | aufgehoben | SBE 2014 39 |
 | 04.05.2014 | 01.09.2014 | Art. 16 Abs. 1, a. | geändert | SBE 2014 39 |
+| 01.05.2022 | 01.01.2023 | Art. 15 Abs. 3 | geändert | SBE 2022 30 |
+| 01.05.2022 | 01.01.2023 | Art. 17 Abs. 1 | geändert | SBE 2022 30 |
+| 01.05.2022 | 01.01.2023 | Art. 17 Abs. 2 | eingefügt | SBE 2022 30 |
 | 01.05.2022 | 01.07.2022 | Art. 1 | Sachüberschrift geänd. | SBE 2022 32 |
 | 01.05.2022 | 01.07.2022 | Art. 1 Abs. 1 | geändert | SBE 2022 32 |
 | 01.05.2022 | 01.07.2022 | Art. 8a | eingefügt | SBE 2022 32 |
