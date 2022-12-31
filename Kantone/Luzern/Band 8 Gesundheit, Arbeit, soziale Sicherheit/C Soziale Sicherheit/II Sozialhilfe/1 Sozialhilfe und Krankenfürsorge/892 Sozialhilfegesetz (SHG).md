@@ -4,7 +4,7 @@ nr: "892"
 title: "Sozialhilfegesetz"
 short: "SHG"
 link: "https://srl.lu.ch/app/de/texts_of_law/892"
-version_date: "2021-09-01"
+version_date: "2023-01-01"
 type: "Gesetz"
 adopted: "2015-03-16"
 in_force_since: "2005-02-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (SHG)
 
-vom 16.03.2015 (Stand 01.09.2021)
+vom 16.03.2015 (Stand 01.01.2023)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -67,7 +67,7 @@ beschliesst:
 
 ### § 6 Grundsätze der Leistungserbringung <a id="art-6"></a>
 
-<sup>1</sup> Die Leistungen der Sozialhilfe sind bedarfsgerecht, rechtzeitig und durch fachlich geeignete Personen zu erbringen.
+<sup>1</sup> Die Leistungen der Sozialhilfe sind bedarfsgerecht, rechtzeitig und durch fachlich geeignete Personen zu erbringen. Die fachlichen Anforderungen an die Leistungserbringer regelt der Regierungsrat durch Verordnung.
 
 <sup>2</sup> Die Organe der Sozialhilfe unterstützen sich gegenseitig bei der Erfüllung ihrer Aufgaben. Soweit nötig erteilen sie einander Auskünfte und gewähren einander auf Verlangen Akteneinsicht.
 
@@ -77,13 +77,16 @@ beschliesst:
 
 ### § 7 Mitwirkungspflichten <a id="art-7"></a>
 
-<sup>1</sup> Die hilfebedürftige Person hat bei der wirtschaftlichen Sozialhilfe, der Nothilfe und den Alimentenhilfen über ihre Verhältnisse vollständig und wahrheitsgetreu Auskunft zu geben und die zur Abklärung erforderlichen Unterlagen beizubringen. Sie hat Änderungen ihrer Verhältnisse umgehend und unaufgefordert zu melden.
+<sup>1</sup> Die hilfebedürftige Person hat bei der wirtschaftlichen Sozialhilfe, der Nothilfe und der Bevorschussung von Unterhaltsbeiträgen über ihre Verhältnisse vollständig und wahrheitsgetreu Auskunft zu geben und die zur Abklärung erforderlichen Unterlagen beizubringen. Sie hat Änderungen ihrer Verhältnisse umgehend und unaufgefordert zu melden.
 
-<sup>2</sup> Die hilfebedürftige Person ist verpflichtet, alle Personen und Stellen, insbesondere Arbeitgeber, Ärztinnen und Ärzte, Versicherungen und Behörden, im Einzelfall zu ermächtigen, die Auskünfte zu erteilen, die für die Abklärung des Anspruchs auf wirtschaftliche Sozialhilfe, Nothilfe und Alimentenhilfen erforderlich sind.
+<sup>2</sup> Die hilfebedürftige Person ist verpflichtet, alle Personen und Stellen, insbesondere Arbeitgeber, Ärztinnen und Ärzte, Versicherungen und Behörden, im Einzelfall zu ermächtigen, die Auskünfte zu erteilen, die für die Abklärung des Anspruchs auf wirtschaftliche Sozialhilfe, Nothilfe und Bevorschussung von Unterhaltsbeiträgen erforderlich sind.
 
-<sup>3</sup> Im Übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_7-1] über die Mitwirkung der Parteien.
+<sup>2<sup>bis</sup></sup> Die Mitwirkungspflichten bei der Inkassohilfe richten sich nach der eidgenössischen Verordnung über die Inkassohilfe bei familienrechtlichen Unterhaltsansprüchen vom 6. Dezember 2019[^art_7-1].
 
-[^art_7-1]: SRL Nr. [40](https://srl.lu.ch/data/40/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+<sup>3</sup> Im Übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^art_7-2] über die Mitwirkung der Parteien.
+
+[^art_7-1]: SR [211.214.32](https://db.clex.ch/link/Bund/211.214.32/de)
+[^art_7-2]: SRL Nr. [40](https://srl.lu.ch/data/40/de). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ### § 8 Einholung von Auskünften <a id="art-8"></a>
 
@@ -139,27 +142,33 @@ beschliesst:
 
 <sup>1</sup> Zuständig für die Sozialhilfe ist die Einwohnergemeinde, in der die hilfebedürftige Person ihren Unterstützungswohnsitz hat. Der Unterstützungswohnsitz richtet sich nach den Bestimmungen des eidgenössischen Zuständigkeitsgesetzes.
 
+<sup>1<sup>bis</sup></sup> Bei einem Wechsel des Unterstützungswohnsitzes innerhalb des Kantons bleibt während des ersten Monats nach dem Wegzug die bisherige Einwohnergemeinde für die wirtschaftliche Sozialhilfe zuständig.
+
 <sup>2</sup> Hat die hilfebedürftige Person keinen Unterstützungswohnsitz oder ist sie ausserhalb ihres Unterstützungswohnsitzes auf sofortige Hilfe angewiesen, ist die Einwohnergemeinde zuständig, in der sie sich aufhält (Aufenthaltsgemeinde). Als Aufenthalt gilt die tatsächliche Anwesenheit in einer Gemeinde.
 
 <sup>3</sup> Ist eine offensichtlich hilfebedürftige Person, insbesondere wegen einer Erkrankung oder eines Unfalls, auf ärztliche oder behördliche Anordnung in eine andere Einwohnergemeinde verbracht worden, gilt diejenige Gemeinde als Aufenthaltsgemeinde, von der aus die Zuweisung erfolgte.
 
 <sup>4</sup> Ist die örtliche Zuständigkeit streitig, hat diejenige Einwohnergemeinde, bei der die hilfebedürftige Person das Gesuch um Unterstützung zuerst gestellt hat, die wirtschaftliche Sozialhilfe bis zur Klärung der Zuständigkeit als Vorleistung zu gewähren.
 
-<sup>5</sup> Vorbehalten bleiben die §§ 43 und 44 Absatz 1 über die Zuständigkeit bei den Alimentenhilfen.
+<sup>5</sup> Vorbehalten bleiben § 43 sowie Artikel 5 und Artikel 21 der eidgenössischen Inkassohilfeverordnung[^art_16-1] über die Zuständigkeit bei der Inkassohilfe und § 44 über die Zuständigkeit bei der Bevorschussung.
+
+[^art_16-1]: SR [211.214.32](https://db.clex.ch/link/Bund/211.214.32/de)
 
 ### § 17 Organisation der Gemeinden <a id="art-17"></a>
 
 <sup>1</sup> In der Einwohnergemeinde entscheidet der Gemeinderat über die Sozialhilfe. Er kann die Befugnis zum Entscheid ganz oder teilweise an den Sozialdienst gemäss Absatz 2 oder an Dritte delegieren.
 
-<sup>2</sup> Jede Einwohnergemeinde führt einen Sozialdienst. Er erfüllt sämtliche Aufgaben der Sozialhilfe, für die die Einwohnergemeinden zuständig sind. Er ist insbesondere Anlauf-, Abklärungs- und Beratungsstelle für hilfebedürftige Personen. Der Sozialdienst steht unter der Aufsicht des Gemeinderates.
+<sup>2</sup> Jede Einwohnergemeinde führt einen Sozialdienst. Er erfüllt sämtliche Aufgaben der Sozialhilfe, für die die Einwohnergemeinde zuständig ist, und ist die Fachstelle gemäss Artikel 2 Absatz 2 der eidgenössischen Inkassohilfeverordnung[^art_17-1]. Er ist insbesondere Anlauf-, Abklärungs- und Beratungsstelle für hilfebedürftige Personen. Er steht unter der Aufsicht des Gemeinderates.
 
-<sup>3</sup> Die Einwohnergemeinde kann die Erfüllung von Aufgaben des Sozialdienstes ganz oder teilweise einem Gemeindeverband oder Dritten übertragen. Der beauftragte Gemeindeverband oder Dritte sind verpflichtet, dem Gemeinderat alle Daten zur Verfügung zu stellen, die erforderlich sind, um die richtige Erfüllung des Auftrags zu kontrollieren.
+<sup>3</sup> Die Einwohnergemeinde kann die Erfüllung von Aufgaben des Sozialdienstes ganz oder teilweise einem Gemeindeverband oder Dritten übertragen. Die Inkassohilfe und die Alimentenbevorschussung können nur zusammen übertragen werden, mit Ausnahme von grenzüberschreitenden Fällen. Der beauftragte Gemeindeverband oder Dritte sind verpflichtet, dem Gemeinderat alle Daten zur Verfügung zu stellen, die erforderlich sind, um die richtige Erfüllung des Auftrags zu kontrollieren.
+
+[^art_17-1]: SR [211.214.32](https://db.clex.ch/link/Bund/211.214.32/de)
 
 ### § 18 Organisation des Kantons <a id="art-18"></a>
 
-<sup>1</sup> Das Gesundheits- und Sozialdepartement setzt die kantonale Sozialpolitik um und übt die Aufsicht über die Sozialhilfe des Kantons aus.
+<sup>1</sup> Das Gesundheits- und Sozialdepartement setzt die kantonale Sozialpolitik um und übt die Aufsicht über die Sozialhilfe im Kanton aus.
 
-<sup>2</sup> Die vom Regierungsrat als zuständig bezeichnete Dienststelle vollzieht die Sozialhilfe, die dem Kanton übertragen ist, und sie koordiniert die Sozialhilfe.
+<sup>2</sup> Der Regierungsrat bezeichnet die Dienststellen, die für den Vollzug der Sozialhilfe, die dem Kanton übertragen ist, und für die Koordination der Sozialhilfe zuständig sind. Er regelt die Einzelheiten der Koordination durch Verordnung.
 
 ## 4 Generelle Sozialhilfe
 
@@ -361,13 +370,41 @@ beschliesst:
 
 ## 7 Alimentenhilfen
 
-### § 43 Anspruch auf Inkassohilfe <a id="art-43"></a>
+### 7.1 Inkassohilfe
 
-<sup>1</sup> Das unterhaltsberechtigte Kind hat gegenüber der Einwohnergemeinde des zivilrechtlichen Wohnsitzes Anspruch auf unentgeltliche Hilfe bei der Vollstreckung von Unterhaltsbeiträgen der Eltern.
+#### § 43 Anspruch auf Inkassohilfe <a id="art-43"></a>
 
-<sup>2</sup> Der unterhaltsberechtigte Ehegatte, der eingetragene Partner oder die eingetragene Partnerin hat gegenüber der Einwohnergemeinde des zivilrechtlichen Wohnsitzes Anspruch auf unentgeltliche Hilfe bei der Vollstreckung von Unterhaltsbeiträgen des anderen Ehegatten, des eingetragenen Partners oder der eingetragenen Partnerin.
+<sup>1</sup> Das unterhaltsberechtigte Kind, der unterhaltsberechtigte Ehegatte oder die unterhaltsberechtigte Ehegattin, der unterhaltsberechtigte eingetragene Partner oder die unterhaltsberechtigte eingetragene Partnerin hat gegenüber der Einwohnergemeinde des zivilrechtlichen Wohnsitzes Anspruch auf Inkassohilfe für Unterhaltsansprüche, die in einem Unterhaltstitel festgelegt sind.
 
-### § 44 Anspruch auf Bevorschussung <a id="art-44"></a>
+<sup>2</sup> …
+
+<sup>5</sup> Im Übrigen richtet sich die Inkassohilfe nach den Vorschriften der eidgenössischen Inkassohilfeverordnung[^art_43-1].
+
+[^art_43-1]: SR [211.214.32](https://db.clex.ch/link/Bund/211.214.32/de)
+
+#### § 43a Kostenpflicht <a id="art-43a"></a>
+
+<sup>1</sup> Die Einwohnergemeinde am Wohnsitz der berechtigten Person trägt die Kosten ihrer Inkassohilfe.
+
+<sup>3</sup> Vorbehalten bleibt die Kostenbeteiligung berechtigter Personen gemäss § 43b.
+
+#### § 43b Kostenbeteiligung berechtigte Person <a id="art-43b"></a>
+
+<sup>1</sup> Leistungen der Fachstelle zur Inkassohilfe für Unterhaltsbeiträge für Kinder sind unentgeltlich.
+
+<sup>2</sup> Leistungen der Fachstelle zur Inkassohilfe für Unterhaltsbeiträge für andere berechtigte Personen sind in der Regel unentgeltlich. Verfügt die berechtigte Person über die erforderlichen Mittel, hat sie sich an den Kosten für die Leistungen der Fachstelle zu beteiligen.
+
+<sup>3</sup> Kosten für Leistungen Dritter, namentlich Betreibungs-, Verfahrens- und Übersetzungskosten, werden vom Gemeinwesen bevorschusst. Können die Kosten nicht von der verpflichteten Person erhältlich gemacht werden, werden diese der berechtigten Person vom Gemeinwesen auferlegt, wenn diese über die erforderlichen Mittel verfügt.
+
+<sup>4</sup> Der Regierungsrat bestimmt das massgebende Einkommen, bei welchem die berechtigte Person über die erforderlichen Mittel verfügt, und den Umfang der Kostenbeteiligung durch Verordnung.
+
+#### § 43c Kostenersatzpflicht bei Verstoss gegen das Verbot der Abschiebung <a id="art-43c"></a>
+
+<sup>1</sup> Bei Verstoss gegen das Verbot der Abschiebung im Sinn von § 13 bleibt die Einwohnergemeinde der fehlbaren Organe für die Kosten der gewährten Inkassohilfe der kostenpflichtigen Einwohnergemeinde so lange ersatzpflichtig, als das unterhaltsberechtigte Kind, der unterhaltsberechtigte Ehegatte oder die unterhaltsberechtigte Ehegattin, der unterhaltsberechtigte eingetragene Partner oder die unterhaltsberechtigte eingetragene Partnerin den Wohnsitz ohne behördliche Beeinflussung nicht gewechselt hätte, längstens aber während fünf Jahren.
+
+### 7.2 Bevorschussung
+
+#### § 44 Anspruch auf Bevorschussung <a id="art-44"></a>
 
 <sup>1</sup> Das unterhaltsberechtigte Kind hat gegenüber der Einwohnergemeinde des zivilrechtlichen Wohnsitzes Anspruch auf Bevorschussung, wenn die Eltern ihrer Unterhaltspflicht nicht, nur teilweise oder nicht rechtzeitig nachkommen.
 
@@ -377,7 +414,7 @@ beschliesst:
 
 <sup>4</sup> Soweit die Einwohnergemeinde durch Bevorschussung für den Unterhalt eines Kindes aufkommt, geht gemäss Artikel 289 Absatz 2 ZGB der Unterhaltsanspruch mit allen Rechten auf sie über.
 
-### § 45 Ausschluss der Bevorschussung <a id="art-45"></a>
+#### § 45 Ausschluss der Bevorschussung <a id="art-45"></a>
 
 <sup>1</sup> Kein Anspruch auf Bevorschussung besteht, wenn
 
@@ -387,7 +424,7 @@ beschliesst:
 - d. …
 - e. das Kind oder die gesetzliche Vertretung, welche die Bevorschussung geltend macht, die erforderlichen Auskünfte oder Unterlagen vorenthält.
 
-### § 46 Umfang der Bevorschussung <a id="art-46"></a>
+#### § 46 Umfang der Bevorschussung <a id="art-46"></a>
 
 <sup>1</sup> Der Umfang der Bevorschussung richtet sich nach dem im Rechtstitel genannten und nicht geleisteten Unterhaltsbeitrag.
 
@@ -401,7 +438,7 @@ beschliesst:
 
 [^art_46-1]: SR [831.10](https://db.clex.ch/link/Bund/831.10/de)
 
-### § 46a Massgebendes Einkommen <a id="art-46a"></a>
+#### § 46a Massgebendes Einkommen <a id="art-46a"></a>
 
 <sup>1</sup> Das für die Bevorschussung massgebende Einkommen errechnet sich nach den Bestimmungen des Gesetzes über die Verbilligung von Prämien der Krankenversicherung vom 24. Januar 1995[^art_46a-1] sowie der Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung vom 12. Dezember 1995[^art_46a-2]. Dies gilt auch für Personen, die an der Quelle besteuert werden.
 
@@ -410,19 +447,19 @@ beschliesst:
 [^art_46a-1]: SRL Nr. [866](https://srl.lu.ch/data/866/de)
 [^art_46a-2]: SRL Nr. [866a](https://srl.lu.ch/data/866a/de)
 
-### § 47 Kostenpflicht <a id="art-47"></a>
+#### § 47 Kostenpflicht <a id="art-47"></a>
 
-<sup>1</sup> Die Einwohnergemeinde trägt die Kosten der Inkassohilfe.
+<sup>1</sup> …
 
-<sup>2</sup> Sie trägt die Kosten der Bevorschussung, soweit diese vom unterhaltspflichtigen Elternteil nicht zurückgefordert werden können.
+<sup>2</sup> Die Einwohnergemeinde trägt die Kosten der Bevorschussung, soweit diese vom unterhaltspflichtigen Elternteil nicht zurückgefordert werden können.
 
-<sup>3</sup> Die Einwohnergemeinden können eine abweichende Regelung treffen.
+<sup>3</sup> …
 
-### § 48 Kostenersatzpflicht bei Verstoss gegen das Verbot der Abschiebung <a id="art-48"></a>
+#### § 48 Kostenersatzpflicht bei Verstoss gegen das Verbot der Abschiebung <a id="art-48"></a>
 
-<sup>1</sup> Bei Verstoss gegen das Verbot der Abschiebung im Sinn von § 13 bleibt die Einwohnergemeinde der fehlbaren Organe für die Kosten der gewährten Alimentenhilfen der kostenpflichtigen Einwohnergemeinde so lange ersatzpflichtig, als das unterhaltsberechtigte Kind den Wohnsitz ohne behördliche Beeinflussung nicht gewechselt hätte, längstens aber während fünf Jahren.
+<sup>1</sup> Bei Verstoss gegen das Verbot der Abschiebung im Sinn von § 13 bleibt die Einwohnergemeinde der fehlbaren Organe für die Kosten der gewährten Bevorschussung der kostenpflichtigen Einwohnergemeinde so lange ersatzpflichtig, als das unterhaltsberechtigte Kind den Wohnsitz ohne behördliche Beeinflussung nicht gewechselt hätte, längstens aber während fünf Jahren.
 
-### § 49 Rückerstattung der Bevorschussung <a id="art-49"></a>
+#### § 49 Rückerstattung der Bevorschussung <a id="art-49"></a>
 
 <sup>1</sup> Ein Kind, das Vorschüsse bezieht, ist der kostenpflichtigen und im Fall des § 48 der kostenersatzpflichtigen Gemeinde so weit zur Rückerstattung verpflichtet, als ihm der unterhaltspflichtige Elternteil die bevorschussten Unterhaltsbeiträge direkt bezahlt.
 
@@ -432,25 +469,25 @@ beschliesst:
 
 <sup>4</sup> Bevorschussungen, die im Hinblick auf Leistungen einer Sozialversicherung, einer Privatversicherung, haftpflichtiger Dritter oder anderer Dritter während einer Zeitspanne gewährt werden und für die rückwirkende Leistungen entrichtet werden, sind zurückzuerstatten. Das vorschussleistende Gemeinwesen kann beim Dritten die direkte Auszahlung der rückwirkenden Leistungen in die eigene Kasse verlangen.
 
-### § 50 Unverzinslichkeit <a id="art-50"></a>
+#### § 50 Unverzinslichkeit <a id="art-50"></a>
 
 <sup>1</sup> Die Rückerstattungsforderung ist unverzinslich, sofern die Bevorschussung rechtmässig bezogen wurde. Andernfalls ist sie ab Bezug mit fünf Prozent pro Jahr zu verzinsen.
 
-### § 51 Verwirkung <a id="art-51"></a>
+#### § 51 Verwirkung <a id="art-51"></a>
 
 <sup>1</sup> Der Anspruch auf Rückerstattung der bevorschussten Unterhaltsbeiträge erlischt, wenn er nicht innert drei Jahren seit Kenntnis von der anspruchsberechtigten Einwohnergemeinde geltend gemacht wird, jedoch spätestens zehn Jahre nachdem der Unterhaltsbeitrag letztmals bevorschusst wurde. Wird der Rückerstattungsanspruch aus einer strafbaren Handlung hergeleitet, für welche das Strafrecht eine längere Verjährungsfrist vorsieht, gilt diese als absolute Verwirkungsfrist.
 
 <sup>2</sup> Die anspruchsberechtigte Einwohnergemeinde hat Kenntnis vom Rückerstattungsanspruch, sobald ein Mitarbeiter oder eine Mitarbeiterin des Sozialdienstes oder ein Mitglied der Sozialbehörde in Ausübung amtlicher Verrichtungen von den Voraussetzungen des Rückerstattungsanspruchs Kenntnis erhalten hat.
 
-### § 52 Strafanzeige <a id="art-52"></a>
+#### § 52 Strafantrag <a id="art-52"></a>
 
-<sup>1</sup> Der Gemeinderat ist berechtigt, bei Vernachlässigung von Unterhaltspflichten gemäss Artikel 217 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^art_52-1] Strafanzeige einzureichen.
+<sup>1</sup> Der Gemeinderat ist berechtigt, bei Vernachlässigung von Unterhaltspflichten gemäss Artikel 217 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^art_52-1] Strafantrag einzureichen.
 
-<sup>2</sup> Hat der Gemeinderat die Befugnis zum Entscheid über die Ansprüche auf Alimentenhilfen an den Sozialdienst, an einen Gemeindeverband oder an einen Dritten delegiert, sind diese anzeigeberechtigt.
+<sup>2</sup> Hat der Gemeinderat die Befugnis zum Entscheid über die Ansprüche auf Alimentenhilfen an den Sozialdienst, an einen Gemeindeverband oder an einen Dritten delegiert, sind diese antragsberechtigt.
 
 [^art_52-1]: SR [311.0](https://db.clex.ch/link/Bund/311.0/de)
 
-### § 52a Prüfung und Ergänzung der Anmeldung <a id="art-52a"></a>
+#### § 52a Prüfung und Ergänzung der Anmeldung <a id="art-52a"></a>
 
 <sup>1</sup> Die Einwohnergemeinde prüft das Gesuch um Bevorschussung auf Vollständigkeit. Sie kontrolliert und ergänzt die Personalien und trägt die zur Berechnung des Anspruchs notwendigen Steuerdaten ein. Zu diesem Zweck kann sie die erforderlichen Daten des Elternteils, in dessen Haushalt das minderjährige Kind lebt, oder die erforderlichen Daten des volljährigen Kindes von der kantonalen Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 2009[^art_52a-1] und von der Steuerdatenbank gemäss § 135 des Steuergesetzes vom 22. November 1999[^art_52a-2] beschaffen, sofern die betroffene Person schriftlich in die Datenbeschaffung einwilligt.
 
@@ -476,6 +513,8 @@ beschliesst:
 
 <sup>6</sup> Halten sich vorläufig aufgenommene Personen mehr als zehn Jahre in der Schweiz auf, ist für die persönliche und wirtschaftliche Sozialhilfe die Einwohnergemeinde zuständig.
 
+<sup>7</sup> Bei einer Änderung des ausländerrechtlichen Status der hilfebedürftigen Person, mit welcher die Zuständigkeit für die persönliche und wirtschaftliche Sozialhilfe auf die Einwohnergemeinde übergeht, erfolgt der Wechsel der Zuständigkeit am Ende des Folgemonats.
+
 ### § 54 Sozialhilfe für Flüchtlinge <a id="art-54"></a>
 
 <sup>1</sup> Der Kanton gewährt Flüchtlingen, die sich im Kanton aufhalten, persönliche und wirtschaftliche Sozialhilfe. Zur wirtschaftlichen Sozialhilfe gehört insbesondere die Unterbringung in Unterkünften.
@@ -490,9 +529,11 @@ beschliesst:
 
 <sup>6</sup> Halten sich Flüchtlinge mehr als zehn Jahre in der Schweiz auf, ist für die persönliche und wirtschaftliche Sozialhilfe die Einwohnergemeinde zuständig.
 
+<sup>7</sup> Bei einer Änderung des ausländerrechtlichen Status der hilfebedürftigen Person, mit welcher die Zuständigkeit für die persönliche und wirtschaftliche Sozialhilfe auf die Einwohnergemeinde übergeht, erfolgt der Wechsel der Zuständigkeit am Ende des Folgemonats.
+
 ### § 55 Nothilfe <a id="art-55"></a>
 
-<sup>1</sup> Personen aus dem Asylbereich, die nach Bundesrecht von der Sozialhilfe ausgeschlossen sind, erhalten Nothilfe.
+<sup>1</sup> Der Kanton gewährt Personen aus dem Asylbereich, die nach Bundesrecht von der Sozialhilfe ausgeschlossen sind, Nothilfe.
 
 <sup>2</sup> Der Regierungsrat regelt das Nähere, insbesondere Art und Umfang der Nothilfe, durch Verordnung.
 
