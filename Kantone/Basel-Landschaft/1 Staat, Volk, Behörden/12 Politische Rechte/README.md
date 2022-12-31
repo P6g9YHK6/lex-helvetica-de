@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [120](120%20Gesetz%20%C3%BCber%20die%20politischen%20Rechte%20%28GpR%29.md) | Gesetz über die politischen Rechte | GpR | 2006-08-01 | 2022-02-14 ([BL 2022.030](https://bl.clex.ch/api/de/change_documents/file_dictionaries/890/pdf_file)) |
+| [120](120%20Gesetz%20%C3%BCber%20die%20politischen%20Rechte%20%28GpR%29.md) | Gesetz über die politischen Rechte | GpR | 2006-08-01 | 2023-01-01 ([BL 2022.096](https://bl.clex.ch/api/de/change_documents/file_dictionaries/959/pdf_file)) |
 | [120.11](120.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20politischen%20Rechte%20%28Vo%20GpR%29.md) | Verordnung zum Gesetz über die politischen Rechte | Vo GpR | 2006-08-01 | 2022-04-01 ([BL 2022.039](https://bl.clex.ch/api/de/change_documents/file_dictionaries/901/pdf_file)) |
