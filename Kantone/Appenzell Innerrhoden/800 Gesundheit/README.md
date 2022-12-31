@@ -32,4 +32,4 @@
 |---|---|---|---|---|
 | [800.000](800.000%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 2005-04-25 | 2018-06-01 |
 | [800.010](800.010%20Verordnung%20zum%20Gesundheitsgesetz%20%28V%20GesG%29.md) | Verordnung zum Gesundheitsgesetz | V GesG | 2004-10-25 | 2018-06-01 |
-| [800.011](800.011%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Pflegefinanzierung%20%28StKB%20Pflegefinanzierung%29.md) | Standeskommissionsbeschluss über die Pflegefinanzierung | StKB Pflegefinanzierung | 2011-01-01 | 2022-01-02 |
+| [800.011](800.011%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Pflegefinanzierung%20%28StKB%20Pflegefinanzierung%29.md) | Standeskommissionsbeschluss über die Pflegefinanzierung | StKB Pflegefinanzierung | 2011-01-01 | 2023-01-01 ([AI 2022-40](https://ai.clex.ch/api/de/change_documents/file_dictionaries/221/pdf_file)) |
