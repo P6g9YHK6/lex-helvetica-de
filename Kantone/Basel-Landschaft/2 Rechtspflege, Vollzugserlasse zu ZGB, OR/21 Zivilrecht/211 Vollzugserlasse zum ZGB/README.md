@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [211](211%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Zivilgesetzbuches%20%28EG%20ZGB%29.md) | Gesetz über die Einführung des Zivilgesetzbuches | EG ZGB | 2005-01-01 | 2019-05-01 ([BL 2019.019](https://bl.clex.ch/api/de/change_documents/file_dictionaries/539/pdf_file)) |
+| [211](211%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Zivilgesetzbuches%20%28EG%20ZGB%29.md) | Gesetz über die Einführung des Zivilgesetzbuches | EG ZGB | 2005-01-01 | 2023-01-01 ([BL 2022.106](https://bl.clex.ch/api/de/change_documents/file_dictionaries/969/pdf_file)) |
 | [211.1](211.1%20Dekret%20%C3%BCber%20das%20Zivilstandswesen.md) | Dekret über das Zivilstandswesen |  | 1995-04-01 | 2018-07-01 ([BL 2018.047](https://bl.clex.ch/api/de/change_documents/file_dictionaries/476/pdf_file)) |
 | [211.12](211.12%20Verordnung%20betreffend%20Kontrolle%20der%20Buchhaltung%20der%20Berufsbeistandschaften.md) | Verordnung betreffend Kontrolle der Buchhaltung der Berufsbeistandschaften |  | 2013-01-01 | 2013-01-01 |
 | [211.19](211.19%20Verordnung%20%C3%BCber%20die%20kantonalen%20Aufgaben%20bei%20der%20Aufsicht%E2%80%A6%20%28kantonale%20Stiftungsaufsichtsverordnung%29.md) | Verordnung über die kantonalen Aufgaben bei der Aufsicht über die Stiftungen der Gemeinden | kantonale Stiftungsaufsichtsverordnung | 2022-04-01 | 2022-04-01 ([BL 2021.039](https://bl.clex.ch/api/de/change_documents/file_dictionaries/782/pdf_file)) |
