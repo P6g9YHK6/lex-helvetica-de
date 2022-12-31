@@ -4,7 +4,7 @@ nr: "IX D/633/8"
 title: "Weisung über die Entsorgungsbeiträge für Nutztierhalter"
 short: "Entsorgungsbeitragsweisung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-D.633.8"
-version_date: "2014-01-01"
+version_date: "2023-01-01"
 type: "Anderes"
 adopted: "2014-04-24"
 in_force_since: "2014-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Entsorgungsbeitragsweisung)
 
-Vom 24.04.2014 (Stand 01.01.2014)
+Vom 24.04.2014 (Stand 01.01.2023)
 
 Der Kantonstierarzt,
 
@@ -31,9 +31,9 @@ bestimmt:
 
 - a. Pferd, Maulesel, Maultier · 5.00 Franken;
 - b. Pony, Kleinpferd, Esel · 2.50 Franken;
-- c. Rindvieh älter als 120 Tage · 1.70 Franken;
+- c. Rindvieh · 1.70 Franken;
 - d. Schwein (ohne Saugferkel) · 1.00 Franken;
-- e. Schaf oder Ziege älter als sechs Monate · 0.40 Franken;
+- e. Schaf oder Ziege · 0.40 Franken;
 - f. Hirsch, Lama, Alpaka · 1.50 Franken;
 - g. Kaninchen (jeden Alters) für Bestände mit mehr als 50 Zuchttieren · 0.10 Franken;
 - h. Geflügel für Bestände mit mehr als 250 Lege- oder Zuchttieren · 0.05 Franken.
