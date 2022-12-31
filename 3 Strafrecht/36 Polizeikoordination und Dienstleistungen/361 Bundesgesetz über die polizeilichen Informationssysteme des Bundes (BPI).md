@@ -3,8 +3,8 @@ sr: "361"
 title: "Bundesgesetz vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes (BPI)"
 short: "BPI"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/698"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/698/20221122/de"
-version_date: "2022-11-22"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/698/20230101/de"
+version_date: "2023-01-01"
 type: "Bundesgesetz"
 adopted: "2008-06-13"
 in_force_since: "2008-12-05"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (BPI)
 
-vom 13. Juni 2008 (Stand am 22. November 2022)
+vom 13. Juni 2008 (Stand am 1. Januar 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -184,7 +184,8 @@ Die Verfolgung und Beurteilung der Widerhandlungen nach Artikel 5*a* obliegt den
 - b. die Bundesanwaltschaft;
 - c. die Polizei- und Strafverfolgungsbehörden der Kantone;
 - d.[^art_10-5] fedpol und der Nachrichtendienst des Bundes (NDB)[^art_10-6] zur Erstellung von Analysen und für die Verhängung und Aufhebung von Fernhaltemassnahmen gegenüber Ausländerinnen und Ausländern, welche die innere oder äussere Sicherheit der Schweiz gefährden;
-- e.[^art_10-7] das Bundesamt für Zoll und Grenzsicherheit (BAZG) im Rahmen ihrer zollrechtlichen und nichtzollrechtlichen Aufgaben zur Wahrnehmung von Sicherheitsaufgaben im Grenzraum zum Schutz der Bevölkerung und zur Wahrung der inneren Sicherheit.
+- e.[^art_10-7] fedpol zur Bearbeitung von Gesuchen um Bewilligungen, zur Überprüfung von Bewilligungen und zur Bearbeitung von Verdachtsmeldungen nach dem Vorläuferstoffgesetz vom 25. September 2020[^art_10-8] (VSG);
+- f.[^art_10-9] das Bundesamt für Zoll und Grenzsicherheit (BAZG) im Rahmen ihrer zollrechtlichen und nichtzollrechtlichen Aufgaben zur Wahrnehmung von Sicherheitsaufgaben im Grenzraum zum Schutz der Bevölkerung und zur Wahrung der inneren Sicherheit.
 
 <sup>5</sup> Der Zugriff auf Daten aus einem bestimmten Strafverfahren kann mit Entscheid der Bundesanwaltschaft eingeschränkt werden.
 
@@ -194,7 +195,9 @@ Die Verfolgung und Beurteilung der Widerhandlungen nach Artikel 5*a* obliegt den
 [^art_10-4]: Fassung gemäss Ziff. I der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 ([AS **2008** 6261](https://fedlex.data.admin.ch/eli/oc/2008/853)).
 [^art_10-5]: Fassung gemäss Ziff. I der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 ([AS **2008** 6261](https://fedlex.data.admin.ch/eli/oc/2008/853)).
 [^art_10-6]: Ausdruck gemäss Ziff. I 5 der V vom 4. Dez. 2009 über die Anpassung gesetzlicher Bestimmungen infolge infolge der Schaffung des Nachrichtendienstes des Bundes, in Kraft seit 1. Jan. 2010 ([AS **2009** 6921](https://fedlex.data.admin.ch/eli/oc/2009/846)). Diese Änd. wurde im ganzen Text vorgenommen.
-[^art_10-7]: Eingefügt durch Ziff. I 9 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 ([AS **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [BBl **2019** 4751](https://fedlex.data.admin.ch/eli/fga/2019/1718)). Mit Inkrafttreten des Vorläuferstoffgesetzes vom 25. Sept. 2020 ([BBl **2020** 7741](https://fedlex.data.admin.ch/eli/fga/2020/2004)) wird Buchstabe e des vorliegenden Gesetzes zu Buchstabe f.
+[^art_10-7]: Eingefügt durch Anhang Ziff. 3 des Vorläuferstoffgesetzes vom 25. Sept. 2020, in Kraft seit 1. Jan. 2023 ([AS **2022** 352](https://fedlex.data.admin.ch/eli/oc/2022/352); [BBl **2020** 161](https://fedlex.data.admin.ch/eli/fga/2020/14)).
+[^art_10-8]: [SR **941.42**](https://fedlex.data.admin.ch/eli/cc/2022/352)
+[^art_10-9]: Ursprünglich: Bst. e. Eingefügt durch Ziff. I 9 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 ([AS **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [BBl **2019** 4751](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
 
 ### Art. 11 System Bundesdelikte <a id="art-11"></a>
 
@@ -217,7 +220,8 @@ Die Verfolgung und Beurteilung der Widerhandlungen nach Artikel 5*a* obliegt den
 - b. das Nationale Zentralbüro Interpol Bern, das SIRENE-Büro, die nationale Europol-Kontaktstelle und das Bundesamt für Justiz (BJ) zur Erfüllung der ihm gemäss Rechtshilfegesetz vom 20. März 1981[^art_11-3] übertragenen Aufgaben;
 - c. die Polizeidienste der Kantone und die vom Bundesrat bestimmten Bundesbehörden, die im Rahmen ihrer gesetzlichen Aufgaben mit der BKP zusammenarbeiten;
 - d.[^art_11-4] fedpol und der NDB zur Erstellung von Analysen und für die Verhängung und Aufhebung von Fernhaltemassnahmen gegenüber Ausländerinnen und Ausländern, welche die innere oder äussere Sicherheit der Schweiz gefährden;
-- e.[^art_11-5] das BAZG im Rahmen ihrer zollrechtlichen und nichtzollrechtlichen Aufgaben zur Wahrnehmung von Sicherheitsaufgaben im Grenzraum zum Schutz der Bevölkerung und zur Wahrung der inneren Sicherheit.
+- e.[^art_11-5] fedpol zur Bearbeitung von Gesuchen um Bewilligungen, zur Überprüfung von Bewilligungen und zur Bearbeitung von Verdachtsmeldungen nach dem VSG[^art_11-6];
+- f.[^art_11-7] das BAZG im Rahmen ihrer zollrechtlichen und nichtzollrechtlichen Aufgaben zur Wahrnehmung von Sicherheitsaufgaben im Grenzraum zum Schutz der Bevölkerung und zur Wahrung der inneren Sicherheit.
 
 <sup>6</sup> Personendaten können ohne das Wissen der betroffenen Person gesammelt werden, sofern es wichtige Interessen der Strafverfolgung erfordern. Ist die Beschaffung der Daten durch die BKP für die betroffene Person nicht erkennbar, so muss diese informiert werden, sobald der Grund für die Geheimhaltung entfallen ist und diese Information nicht mit einem unverhältnismässigen Aufwand verbunden ist. Die Mitteilung kann aufgeschoben oder es kann von ihr abgesehen werden, wenn:
 
@@ -229,7 +233,9 @@ Die Verfolgung und Beurteilung der Widerhandlungen nach Artikel 5*a* obliegt den
 [^art_11-2]: Fassung gemäss Ziff. I der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 ([AS **2008** 6261](https://fedlex.data.admin.ch/eli/oc/2008/853)).
 [^art_11-3]: [SR **351.1**](https://fedlex.data.admin.ch/eli/cc/1982/846_846_846)
 [^art_11-4]: Fassung gemäss Ziff. I der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 ([AS **2008** 6261](https://fedlex.data.admin.ch/eli/oc/2008/853)).
-[^art_11-5]: Eingefügt durch Ziff. I 9 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 ([AS **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [BBl **2019** 4751](https://fedlex.data.admin.ch/eli/fga/2019/1718)). Mit Inkrafttreten des Vorläuferstoffgesetzes vom 25. Sept. 2020 ([BBl **2020** 7741](https://fedlex.data.admin.ch/eli/fga/2020/2004)) wird Buchstabe e des vorliegenden Gesetzes zu Buchstabe f.
+[^art_11-5]: Eingefügt durch Anhang Ziff. 3 des Vorläuferstoffgesetzes vom 25. Sept. 2020, in Kraft seit 1. Jan. 2023 ([AS **2022** 352](https://fedlex.data.admin.ch/eli/oc/2022/352); [BBl **2020** 161](https://fedlex.data.admin.ch/eli/fga/2020/14)).
+[^art_11-6]: [SR **941.42**](https://fedlex.data.admin.ch/eli/cc/2022/352)
+[^art_11-7]: Ursprünglich: Bst. e. Eingefügt durch Ziff. I 9 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 ([AS **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [BBl **2019** 4751](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
 
 ### Art. 12 System internationale und interkantonale Polizeikooperation <a id="art-12"></a>
 
@@ -263,12 +269,15 @@ Die Verfolgung und Beurteilung der Widerhandlungen nach Artikel 5*a* obliegt den
 - a.[^art_12-2] die BKP, die Abteilungen Einsatz und Fahndung sowie Operative Polizeizusammenarbeit bei der Hauptabteilung Internationale Polizeikooperation und die Sektion Polizeisysteme der Hauptabteilung Dienste;
 - b. das Nationale Zentralbüro Interpol Bern, das SIRENE-Büro, die nationale Europol-Kontaktstelle und das BJ zur Erfüllung der ihm gemäss Rechtshilfegesetz vom 20. März 1981[^art_12-3] übertragenen Aufgaben;
 - c. die Polizeidienste der Kantone und die vom Bundesrat bestimmten Bundesbehörden, die im Rahmen ihrer Aufgaben mit der BKP zusammenarbeiten;
-- d.[^art_12-4] das BAZG im Rahmen ihrer zollrechtlichen und nichtzollrechtlichen Aufgaben zur Wahrnehmung von Sicherheitsaufgaben im Grenzraum zum Schutz der Bevölkerung und zur Wahrung der inneren Sicherheit.
+- d.[^art_12-4] fedpol zur Bearbeitung von Gesuchen um Bewilligungen, zur Überprüfung von Bewilligungen und zur Bearbeitung von Verdachtsmeldungen nach dem VSG[^art_12-5];
+- e.[^art_12-6] das BAZG im Rahmen ihrer zollrechtlichen und nichtzollrechtlichen Aufgaben zur Wahrnehmung von Sicherheitsaufgaben im Grenzraum zum Schutz der Bevölkerung und zur Wahrung der inneren Sicherheit.
 
 [^art_12-1]: [SR **360**](https://fedlex.data.admin.ch/eli/cc/1995/875_875_875)
 [^art_12-2]: Fassung gemäss Ziff. I der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 ([AS **2008** 6261](https://fedlex.data.admin.ch/eli/oc/2008/853)).
 [^art_12-3]: [SR **351.1**](https://fedlex.data.admin.ch/eli/cc/1982/846_846_846)
-[^art_12-4]: Eingefügt durch Ziff. I 9 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 ([AS **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [BBl **2019** 4751](https://fedlex.data.admin.ch/eli/fga/2019/1718)). Mit Inkrafttreten des Vorläuferstoffgesetzes vom 25. Sept. 2020 ([BBl **2020** 7741](https://fedlex.data.admin.ch/eli/fga/2020/2004)) wird Buchstabe d des vorliegenden Gesetzes zu Buchstabe e.
+[^art_12-4]: Eingefügt durch Anhang Ziff. 3 des Vorläuferstoffgesetzes vom 25. Sept. 2020, in Kraft seit 1. Jan. 2023 ([AS **2022** 352](https://fedlex.data.admin.ch/eli/oc/2022/352); [BBl **2020** 161](https://fedlex.data.admin.ch/eli/fga/2020/14)).
+[^art_12-5]: [SR **941.42**](https://fedlex.data.admin.ch/eli/cc/2022/352)
+[^art_12-6]: Ursprünglich: Bst. d. Eingefügt durch Ziff. I 9 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 ([AS **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [BBl **2019** 4751](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
 
 ### Art. 13 System zur Unterstützung der Ermittlungen der Kantone im Bereich ihrer Strafverfolgungskompetenzen <a id="art-13"></a>
 
@@ -340,7 +349,8 @@ Die Verfolgung und Beurteilung der Widerhandlungen nach Artikel 5*a* obliegt den
 - i. die Militärjustizbehörden, zur Erfüllung der Aufgaben nach Absatz 1 Buchstabe a;
 - j. die kantonalen Polizeibehörden, zur Erfüllung der Aufgaben nach Absatz 1;
 - k. weitere vom Bundesrat durch Verordnung bezeichnete kantonale Zivilbehörden, zur Erfüllung der Aufgaben nach Absatz 1 Buchstaben c, d, g, h und i;
-- l. der NDB zur Erfüllung der Aufgaben nach Absatz 1 Buchstabe k.
+- l.[^art_15-11] fedpol als Verwaltungsstrafbehörde zur Erfüllung der Aufgaben nach Absatz 1 Buchstaben a und g;
+- m.[^art_15-12] der NDB zur Erfüllung der Aufgaben nach Absatz 1 Buchstabe k.
 
 <sup>4</sup> Folgende Behörden und Stellen dürfen zur Erfüllung ihrer Aufgaben mittels Abrufverfahren Daten aus dem Informationssystem abrufen:
 
@@ -352,15 +362,16 @@ Die Verfolgung und Beurteilung der Widerhandlungen nach Artikel 5*a* obliegt den
 - e. die Strassenverkehrs- und Schifffahrtsämter, soweit es um Strassen- oder Wasserfahrzeuge sowie zugehörige Dokumente oder Nummernschilder geht;
 - f. die Behörde, die nach Artikel 21 Absatz 1 BWIS mit der Durchführung von Personensicherheitsprüfungen betraut ist;
 - g. das Staatssekretariat für Wirtschaft und die kantonalen sowie kommunalen Migrations- und Arbeitsmarktbehörden, zwecks Abklärung, ob eine ausländische Staatsangehörige oder ein ausländischer Staatsangehöriger im Informationssystem verzeichnet ist;
-- h. die Behörden gemäss Artikel 4 des Ausweisgesetzes vom 22. Juni 2001[^art_15-11], zwecks Abklärung des Vorliegens allfälliger Gründe für die Verweigerung der Ausstellung eines Ausweises;
-- i. der NDB zur Feststellung des Aufenthaltsortes von Personen und des Standortes von Fahrzeugen nach Massgabe des Nachrichtendienstgesetzes vom 25. September 2015[^art_15-12] (NDG);
+- h. die Behörden gemäss Artikel 4 des Ausweisgesetzes vom 22. Juni 2001[^art_15-13], zwecks Abklärung des Vorliegens allfälliger Gründe für die Verweigerung der Ausstellung eines Ausweises;
+- i. der NDB zur Feststellung des Aufenthaltsortes von Personen und des Standortes von Fahrzeugen nach Massgabe des Nachrichtendienstgesetzes vom 25. September 2015[^art_15-14] (NDG);
 - j. das Bundesamt für Zivilluftfahrt, soweit es um Luftfahrzeuge einschliesslich zugehöriger Dokumente, Motoren und anderer identifizierbarer Teile geht;
+- k.[^art_15-15] fedpol zur Bearbeitung von Gesuchen um Bewilligungen, zur Überprüfung von Bewilligungen und zur Bearbeitung von Verdachtsmeldungen nach dem VSG[^art_15-16];
   das SEM, die kantonalen und kommunalen Migrationsbehörden:
   - 1. zur Prüfung der Voraussetzungen für die Einreise und den Aufenthalt in der Schweiz,
-  - 2. für Verfahren über Erwerb oder Verlust des Bürgerrechts im Rahmen des Bürgerrechtsgesetzes vom 20. Juni 2014[^art_15-13] (BüG);
-- k.
-- l.[^art_15-14] die Transportpolizei;
-- m.[^art_15-15] weitere vom Bundesrat durch Verordnung bezeichnete Justiz- und Verwaltungsbehörden.
+  - 2. für Verfahren über Erwerb oder Verlust des Bürgerrechts im Rahmen des Bürgerrechtsgesetzes vom 20. Juni 2014[^art_15-18] (BüG);
+- k<sup>bis</sup>.[^art_15-17]
+- l.[^art_15-19] die Transportpolizei;
+- m.[^art_15-20] weitere vom Bundesrat durch Verordnung bezeichnete Justiz- und Verwaltungsbehörden.
 
 <sup>5</sup> Das automatisierte Personen- und Sachfahndungssystem kann mit anderen Informationssystemen so verbunden werden, dass die Benutzenden des Systems nach Absatz 4 mit einer einzigen Abfrage andere Informationssysteme konsultieren können, sofern sie über die notwendigen Zugriffsberechtigungen verfügen.
 
@@ -374,11 +385,16 @@ Die Verfolgung und Beurteilung der Widerhandlungen nach Artikel 5*a* obliegt den
 [^art_15-8]: [SR **824.0**](https://fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445)
 [^art_15-9]: [SR **0.211.230.02**](https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694)
 [^art_15-10]: [SR **351.1**](https://fedlex.data.admin.ch/eli/cc/1982/846_846_846)
-[^art_15-11]: [SR **143.1**](https://fedlex.data.admin.ch/eli/cc/2002/441)
-[^art_15-12]: [SR **121**](https://fedlex.data.admin.ch/eli/cc/2017/494)
-[^art_15-13]: [SR **141.0**](https://fedlex.data.admin.ch/eli/cc/2016/404)
-[^art_15-14]: Ursprünglich: Bst. k. Eingefügt durch Ziff. I 9 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 ([AS **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [BBl **2019** 4751](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
-[^art_15-15]: Ursprünglich: Bst. l.
+[^art_15-11]: Eingefügt durch Anhang Ziff. 3 des Vorläuferstoffgesetzes vom 25. Sept. 2020, in Kraft seit 1. Jan. 2023 ([AS **2022** 352](https://fedlex.data.admin.ch/eli/oc/2022/352); [BBl **2020** 161](https://fedlex.data.admin.ch/eli/fga/2020/14)).
+[^art_15-12]: Ursprünglich: Bst. l.
+[^art_15-13]: [SR **143.1**](https://fedlex.data.admin.ch/eli/cc/2002/441)
+[^art_15-14]: [SR **121**](https://fedlex.data.admin.ch/eli/cc/2017/494)
+[^art_15-15]: Eingefügt durch Anhang Ziff. 3 des Vorläuferstoffgesetzes vom 25. Sept. 2020, in Kraft seit 1. Jan. 2023 ([AS **2022** 352](https://fedlex.data.admin.ch/eli/oc/2022/352); [BBl **2020** 161](https://fedlex.data.admin.ch/eli/fga/2020/14)).
+[^art_15-16]: [SR **941.42**](https://fedlex.data.admin.ch/eli/cc/2022/352)
+[^art_15-17]: Ursprünglich: Bst. k.
+[^art_15-18]: [SR **141.0**](https://fedlex.data.admin.ch/eli/cc/2016/404)
+[^art_15-19]: Ursprünglich: Bst. k. Eingefügt durch Ziff. I 9 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 ([AS **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [BBl **2019** 4751](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
+[^art_15-20]: Ursprünglich: Bst. l.
 
 ### Art. 16[^art_16-1] Nationaler Teil des Schengener Informationssystems <a id="art-16"></a>
 
@@ -395,14 +411,15 @@ Die Verfolgung und Beurteilung der Widerhandlungen nach Artikel 5*a* obliegt den
 - g. Informationsgewinnung und -austausch mittels verdeckter Registrierung, Ermittlungsanfrage oder gezielter Kontrolle von Personen, Fahrzeugen oder anderen Gegenständen zum Zweck der Strafverfolgung, der Strafvollstreckung, der Abwehr von Gefahren für die öffentliche Sicherheit oder der Wahrung der inneren oder äusseren Sicherheit;
 - h. Fahndung nach Fahrzeugen, Luftfahrzeugen und Wasserfahrzeugen, einschliesslich Motoren und anderer identifizierbarer Teile, sowie Containern, amtlichen Dokumenten, Nummernschildern oder anderen Gegenständen;
 - i. Prüfung, ob vorgeführte oder der Anmeldung unterliegende Fahrzeuge, Luftfahrzeuge und Wasserfahrzeuge, einschliesslich Motoren, zugelassen werden können;
-- j. Prüfung, ob sich Anhaltspunkte ergeben, die im Rahmen der Bewilligungserteilung von Feuerwaffen nach dem Waffengesetz vom 20. Juni 1997[^art_16-6] (WG) und dem Kriegsmaterialgesetz vom 13. Dezember 1996[^art_16-7] (KMG) zu berücksichtigen sind;
+- j.[^art_16-6] Verhinderung des Missbrauchs von Stoffen, die zur Herstellung von explosionsfähigen Stoffen verwendet werden können.
+- j<sup>bis</sup>.[^art_16-7] Prüfung, ob sich Anhaltspunkte ergeben, die im Rahmen der Bewilligungserteilung von Feuerwaffen nach dem Waffengesetz vom 20. Juni 1997[^art_16-8] (WG) und dem Kriegsmaterialgesetz vom 13. Dezember 1996[^art_16-9] (KMG) zu berücksichtigen sind;
 - k. systematischer Abgleich der Daten des Passagier-Informationssystems mit dem N-SIS nach Artikel 104*a* Absatz 4 AIG;
 - l. Prüfung der Voraussetzungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen in der Schweiz und Fällen der entsprechenden Entscheide;
 - m. Identifikation von Drittstaatsangehörigen, die illegal eingereist sind oder die sich illegal in der Schweiz aufhalten;
 - n. Identifikation von Asylsuchenden;
-- o. Grenzkontrolle gemäss der Verordnung (EU) 2016/399 (Schengener Grenzkodex)[^art_16-8];
-- p. Prüfung von Visumanträgen und Fällen der entsprechenden Entscheide gemäss der Verordnung (EG) Nr. 810/2009 (Visakodex)[^art_16-9];
-- q. Verfahren über Erwerb oder Verlust des Bürgerrechts im Rahmen des BüG[^art_16-10];
+- o. Grenzkontrolle gemäss der Verordnung (EU) 2016/399 (Schengener Grenzkodex)[^art_16-10];
+- p. Prüfung von Visumanträgen und Fällen der entsprechenden Entscheide gemäss der Verordnung (EG) Nr. 810/2009 (Visakodex)[^art_16-11];
+- q. Verfahren über Erwerb oder Verlust des Bürgerrechts im Rahmen des BüG[^art_16-12];
 - r. zollrechtliche Überprüfung auf dem Hoheitsgebiet der Schweiz.
 
 <sup>3</sup> Das System enthält die Daten nach Artikel 15 Absatz 2. Es kann zudem DNA-Profile von vermissten Personen zu Identifikationszwecken enthalten.
@@ -440,11 +457,11 @@ Die Verfolgung und Beurteilung der Widerhandlungen nach Artikel 5*a* obliegt den
 - j. das Bundesamt für Zivilluftfahrt;
 - k. die Strassenverkehrs- und Schifffahrtsämter.
 
-<sup>6</sup> Soweit der NDB N-SIS-Daten bearbeitet, findet das Schengen-Datenschutzgesetz vom 28. September 2018[^art_16-11] Anwendung.
+<sup>6</sup> Soweit der NDB N-SIS-Daten bearbeitet, findet das Schengen-Datenschutzgesetz vom 28. September 2018[^art_16-13] Anwendung.
 
 <sup>7</sup> Der Zugriff auf Daten des N-SIS kann über eine gemeinsame Schnittstelle von anderen Informationssystemen aus erfolgen, soweit die Benutzenden die entsprechenden Berechtigungen haben.
 
-<sup>8</sup> Daten aus dem automatisierten Polizeifahndungssystem, aus dem automatisierten Fingerabdruck-Identifikationssystem nach Artikel 354 StGB und aus dem zentralen Migrationsinformationssystem nach Artikel 1 des Bundesgesetzes vom 20. Juni 2003[^art_16-12] über das Informationssystem für den Ausländer- und den Asylbereich dürfen, soweit erforderlich, in einem automatisierten Verfahren in das N-SIS überführt werden.
+<sup>8</sup> Daten aus dem automatisierten Polizeifahndungssystem, aus dem automatisierten Fingerabdruck-Identifikationssystem nach Artikel 354 StGB und aus dem zentralen Migrationsinformationssystem nach Artikel 1 des Bundesgesetzes vom 20. Juni 2003[^art_16-14] über das Informationssystem für den Ausländer- und den Asylbereich dürfen, soweit erforderlich, in einem automatisierten Verfahren in das N-SIS überführt werden.
 
 <sup>9</sup> Der Bundesrat regelt, gestützt auf die Schengen-Assoziierungsabkommen:
 
@@ -460,21 +477,23 @@ Die Verfolgung und Beurteilung der Widerhandlungen nach Artikel 5*a* obliegt den
 - f.
 - g. die Verantwortung der Organe des Bundes und der Kantone für den Datenschutz.
 
-<sup>10</sup> Hinsichtlich der Rechte nach Absatz 9 Buchstaben e und f bleiben Artikel 8 dieses Gesetzes und die Artikel 63–66 NDG[^art_16-13] vorbehalten.
+<sup>10</sup> Hinsichtlich der Rechte nach Absatz 9 Buchstaben e und f bleiben Artikel 8 dieses Gesetzes und die Artikel 63–66 NDG[^art_16-15] vorbehalten.
 
 [^art_16-1]: Fassung gemäss Anhang 1 Ziff. 5 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), Abs. 6–10 in Kraft seit 1. Juni 2021, die übrigen Bestimmungen in Kraft seit 22. Nov. 2022 ([AS **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [**2022** 637](https://fedlex.data.admin.ch/eli/oc/2022/637); [BBl **2020** 3465](https://fedlex.data.admin.ch/eli/fga/2020/794)).
 [^art_16-2]: [SR **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 [^art_16-3]: [SR **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
 [^art_16-4]: [SR **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)
 [^art_16-5]: [SR **142.31**](https://fedlex.data.admin.ch/eli/cc/1999/358)
-[^art_16-6]: [SR **514.54**](https://fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535)
-[^art_16-7]: [SR **514.51**](https://fedlex.data.admin.ch/eli/cc/1998/794_794_794)
-[^art_16-8]: Verordnung (EU) 2016/399 des Europäischen Parlaments und des Rates vom 9. März 2016 über einen Gemeinschaftskodex für das Überschreiten der Grenze durch Personen (Schengener Grenzkodex), ABl. L 77 vom 23.3.2016, S. 1; zuletzt geändert durch Verordnung (EU) 2018/1240, ABl. L 236 vom 19.9.2018, S. 1.
-[^art_16-9]: Verordnung (EG) Nr. 810/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über einen Visakodex der Gemeinschaft (Visakodex), ABl. L 243 vom 15.9.2009, S. 1; zuletzt geändert durch Verordnung (EU) 2019/1155, ABl. L 77 vom 12.7.2019, S. 25.
-[^art_16-10]: [SR **141.0**](https://fedlex.data.admin.ch/eli/cc/2016/404)
-[^art_16-11]: [SR **235.3**](https://fedlex.data.admin.ch/eli/cc/2019/112)
-[^art_16-12]: [SR **142.51**](https://fedlex.data.admin.ch/eli/cc/2006/301)
-[^art_16-13]: [SR **121**](https://fedlex.data.admin.ch/eli/cc/2017/494)
+[^art_16-6]: Eingefügt durch Anhang Ziff. 3 des Vorläuferstoffgesetzes vom 25. Sept. 2020, in Kraft seit 1. Jan. 2023 ([AS **2022** 352](https://fedlex.data.admin.ch/eli/oc/2022/352); [BBl **2020** 161](https://fedlex.data.admin.ch/eli/fga/2020/14)).
+[^art_16-7]: Ursprünglich: Bst. j.
+[^art_16-8]: [SR **514.54**](https://fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535)
+[^art_16-9]: [SR **514.51**](https://fedlex.data.admin.ch/eli/cc/1998/794_794_794)
+[^art_16-10]: Verordnung (EU) 2016/399 des Europäischen Parlaments und des Rates vom 9. März 2016 über einen Gemeinschaftskodex für das Überschreiten der Grenze durch Personen (Schengener Grenzkodex), ABl. L 77 vom 23.3.2016, S. 1; zuletzt geändert durch Verordnung (EU) 2018/1240, ABl. L 236 vom 19.9.2018, S. 1.
+[^art_16-11]: Verordnung (EG) Nr. 810/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über einen Visakodex der Gemeinschaft (Visakodex), ABl. L 243 vom 15.9.2009, S. 1; zuletzt geändert durch Verordnung (EU) 2019/1155, ABl. L 77 vom 12.7.2019, S. 25.
+[^art_16-12]: [SR **141.0**](https://fedlex.data.admin.ch/eli/cc/2016/404)
+[^art_16-13]: [SR **235.3**](https://fedlex.data.admin.ch/eli/cc/2019/112)
+[^art_16-14]: [SR **142.51**](https://fedlex.data.admin.ch/eli/cc/2006/301)
+[^art_16-15]: [SR **121**](https://fedlex.data.admin.ch/eli/cc/2017/494)
 
 ### Art. 17 Nationaler Polizeiindex <a id="art-17"></a>
 
@@ -509,7 +528,8 @@ Die Verfolgung und Beurteilung der Widerhandlungen nach Artikel 5*a* obliegt den
 - j die militärische Sicherheit;
 - k. die Militärjustizbehörden;
 - l. die Behörde, die nach Artikel 21 Absatz 1 BWIS[^art_17-2] mit der Durchführung von Personensicherheitsprüfungen betraut ist;
-- m.[^art_17-3] das SEM zur Wahrnehmung seiner Aufgaben nach den Artikeln 5 Absatz 1 Buchstabe c, 98*c* und 99 AIG[^art_17-4] sowie nach den Artikeln 5*a*, 26 Absatz 2 und 53 Buchstabe b des Asylgesetzes vom 26. Juni 1998[^art_17-5].
+- m.[^art_17-3] fedpol zur Bearbeitung von Gesuchen um Bewilligungen, zur Überprüfung von Bewilligungen und zur Bearbeitung von Verdachtsmeldungen nach dem VSG[^art_17-4];
+- n.[^art_17-5] das SEM zur Wahrnehmung seiner Aufgaben nach den Artikeln 5 Absatz 1 Buchstabe c, 98*c* und 99 AIG[^art_17-6] sowie nach den Artikeln 5*a*, 26 Absatz 2 und 53 Buchstabe b des Asylgesetzes vom 26. Juni 1998[^art_17-7].
 
 <sup>5</sup> Der Bundesrat ist ermächtigt, den Umfang des Zugriffs im Index für die Benutzenden nach Absatz 4 einzuschränken. Diese Einschränkung kann sowohl den Umfang der in Absatz 3 aufgeführten Daten wie auch die Systeme nach Absatz 1 betreffen.
 
@@ -524,9 +544,11 @@ Die Verfolgung und Beurteilung der Widerhandlungen nach Artikel 5*a* obliegt den
 
 [^art_17-1]: [SR **351.1**](https://fedlex.data.admin.ch/eli/cc/1982/846_846_846)
 [^art_17-2]: [SR **120**](https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546)
-[^art_17-3]: Eingefügt durch Ziff. I 9 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 ([AS **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [BBl **2019** 4751](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
-[^art_17-4]: [SR **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)
-[^art_17-5]: [SR **142.31**](https://fedlex.data.admin.ch/eli/cc/1999/358)
+[^art_17-3]: Eingefügt durch Anhang Ziff. 3 des Vorläuferstoffgesetzes vom 25. Sept. 2020, in Kraft seit 1. Jan. 2023 ([AS **2022** 352](https://fedlex.data.admin.ch/eli/oc/2022/352); [BBl **2020** 161](https://fedlex.data.admin.ch/eli/fga/2020/14)).
+[^art_17-4]: [SR **941.42**](https://fedlex.data.admin.ch/eli/cc/2022/352)
+[^art_17-5]: Ursprünglich: Bst. m. Eingefügt durch Ziff. I 9 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 ([AS **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [BBl **2019** 4751](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
+[^art_17-6]: [SR **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)
+[^art_17-7]: [SR **142.31**](https://fedlex.data.admin.ch/eli/cc/1999/358)
 
 ### Art. 17*a*[^art_17a-1] Datenindex Terrorismus <a id="art-17a"></a>
 
@@ -620,7 +642,7 @@ Die Koordination von Bestimmungen anderer Erlasse mit diesem Gesetz wird in Anha
 
 Datum des Inkrafttretens: 5. Dezember 2008[^art_22-1]
 
-[^art_22-1]: BRB vom 15. Okt. 2008 (AS **2008** 5005).
+[^art_22-1]: BRB vom 15. Okt. 2008
 
 ## Anhang 1
 
