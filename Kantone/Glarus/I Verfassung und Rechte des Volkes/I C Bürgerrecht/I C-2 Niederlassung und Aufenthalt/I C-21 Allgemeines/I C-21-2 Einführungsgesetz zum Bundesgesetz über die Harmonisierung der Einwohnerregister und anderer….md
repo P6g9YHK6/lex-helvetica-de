@@ -4,7 +4,7 @@ nr: "I C/21/2"
 title: "Einführungsgesetz zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister"
 short: "Einführungsgesetz zum Registerharmonisierungsgesetz, EG RHG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/I-C.21.2"
-version_date: "2014-09-01"
+version_date: "2023-01-01"
 type: "Gesetz"
 adopted: "2009-05-03"
 in_force_since: "1994-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Einführungsgesetz zum Registerharmonisierungsgesetz, EG RHG)
 
-Vom 03.05.2009 (Stand 01.09.2014)
+Vom 03.05.2009 (Stand 01.01.2023)
 
 Die Landsgemeinde
 
@@ -45,7 +45,7 @@ beschliesst:
 
 <sup>1</sup> Das Einwohnerregister beinhaltet von jeder Person, die sich in der Gemeinde niedergelassen hat oder sich in ihr aufhält, die Daten gemäss Artikel 6 RHG.
 
-<sup>2</sup> Der Regierungsrat kann nach Anhörung der Gemeinden und unter Einbezug des Datenschutzbeauftragten des Kantons die Erfassung weiterer Daten im Einwohnerregister vorsehen, wenn dies für amtliche bzw. statistische Zwecke erforderlich ist. Er legt die Identifikatoren und Merkmale fest, soweit diese nicht durch das Bundesamt für Statistik vorgegeben sind.
+<sup>2</sup> Der Regierungsrat kann nach Anhörung der Gemeinden und unter Einbezug der Fachstelle Datenschutz die Erfassung weiterer Daten im Einwohnerregister vorsehen, wenn dies für amtliche bzw. statistische Zwecke erforderlich ist. Er legt die Identifikatoren und Merkmale fest, soweit diese nicht durch das Bundesamt für Statistik vorgegeben sind.
 
 ## 2. Meldepflichten
 
@@ -195,3 +195,4 @@ SBE XI/2 159
 | 04.05.2014 | 01.09.2014 | Art. 14 Abs. 3 | geändert | SBE 2014 41 |
 | 04.05.2014 | 01.09.2014 | Art. 20 Abs. 1 | geändert | SBE 2014 41 |
 | 04.05.2014 | 01.09.2014 | Art. 21 | aufgehoben | SBE 2014 41 |
+| 05.09.2021 | 01.01.2023 | Art. 3 Abs. 2 | geändert | SBE 2022 47 |
