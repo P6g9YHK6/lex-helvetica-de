@@ -8,8 +8,8 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [181.40](181.40%20Personalverordnung%20der%20Evangelisch-reformierten%20Landeskirche%20des%20Kantons%20Z%C3%BCrich.md) | Personalverordnung der Evangelisch-reformierten Landeskirche des Kantons Zürich |  | 2012-01-01 | 2019-01-01 |
-| [181.401](181.401%20Vollzugsverordnung%20zur%20Personalverordnung.md) | Vollzugsverordnung zur Personalverordnung |  | 2012-01-01 | 2022-01-01 |
+| [181.40](181.40%20Personalverordnung%20der%20Evangelisch-reformierten%20Landeskirche%20des%20Kantons%20Z%C3%BCrich.md) | Personalverordnung der Evangelisch-reformierten Landeskirche des Kantons Zürich |  | 2012-01-01 | 2023-01-01 |
+| [181.401](181.401%20Vollzugsverordnung%20zur%20Personalverordnung.md) | Vollzugsverordnung zur Personalverordnung |  | 2012-01-01 | 2023-01-01 |
 | [181.402](181.402%20Verordnung%20%C3%BCber%20das%20Pfarramt%20in%20der%20Landeskirche.md) | Verordnung über das Pfarramt in der Landeskirche |  | 2015-01-01 | 2022-01-01 |
 | [181.404](181.404%20Mitwirkungsstatut%20der%20Mitarbeiterinnen%20und%20Mitarbeiter%20der%20Gesamtkirchlichen%20Dienste.md) | Mitwirkungsstatut der Mitarbeiterinnen und Mitarbeiter der Gesamtkirchlichen Dienste |  | 2020-04-01 | 2020-04-01 |
 | [181.405](181.405%20Richtlinien%20zur%20Freiwilligenarbeit.md) | Richtlinien zur Freiwilligenarbeit |  | 2014-04-01 | 2022-01-01 |
