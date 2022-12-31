@@ -4,7 +4,7 @@ nr: "750a"
 title: "Gebäudeversicherungsverordnung"
 short: "GVV"
 link: "https://srl.lu.ch/app/de/texts_of_law/750a"
-version_date: "2019-01-01"
+version_date: "2023-01-01"
 type: "Verordnung"
 adopted: "1976-09-10"
 in_force_since: "1998-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (GVV)
 
-vom 10.09.1976 (Stand 01.01.2019)
+vom 10.09.1976 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -145,15 +145,15 @@ beschliesst:
 
 ## 4 Finanzierung
 
-### § 17 Prämien und Prämienrückerstattung <a id="art-17"></a>
+### § 17 Prämien <a id="art-17"></a>
 
-<sup>1</sup> Die Gebäude werden nach der Bauart eingeteilt in massive und nichtmassive.
+<sup>1</sup> …
 
-<sup>2</sup> Als massiv gelten Gebäude, deren Umfassungswände, Bedachung und Decken als Ganzes zu 80 % aus nichtbrennbaren Bauelementen bestehen. Alle andern Gebäude gelten als nichtmassiv.
+<sup>2</sup> …
 
-<sup>3</sup> Die Prämie beträgt für massive Gebäude 0,55 ‰ des Versicherungswertes, für nicht-massive 0,68 ‰.
+<sup>3</sup> Die Prämie für Gebäude beträgt 0,55 ‰ des Versicherungswertes.
 
-<sup>4</sup> Wenn die finanzielle Lage der Gebäudeversicherung und das Jahresergebnis es erlauben, kann die Verwaltungskommission Prämienrückerstattungen anordnen.
+<sup>4</sup> …
 
 ### § 18 Erhöhte Schadengefahr – Prämienzuschläge <a id="art-18"></a>
 
@@ -192,9 +192,9 @@ beschliesst:
 
 <sup>1</sup> Der Reservefonds bildet zusammen mit den Rückstellungen das risikotragende Kapital der Gebäudeversicherung.
 
-<sup>2</sup> Die Verwaltungskommission berechnet das Risikomass, die Mindesthöhe und die angestrebte Höhe des risikotragenden Kapitals nach der in Anhang 1 festgelegten Methode und publiziert diese Werte im Geschäftsbericht.
+<sup>2</sup> Die Verwaltungskommission berechnet das Risikomass, die Mindesthöhe und die maximale Höhe des risikotragenden Kapitals nach der in Anhang 1 festgelegten Methode und publiziert diese Werte im Geschäftsbericht.
 
-<sup>3</sup> Unterschreitet das risikotragende Kapital die festgelegte Mindesthöhe, sind Massnahmen zur Erhöhung des Kapitals zu ergreifen. Wird die angestrebte Höhe überschritten, sind Prämienrabatte oder Prämiensenkungen zu prüfen.
+<sup>3</sup> Unterschreitet das risikotragende Kapital die festgelegte Mindesthöhe, sind Massnahmen zur Sicherung und zur Erhöhung des Kapitals zu ergreifen. Liegt das risikotragende Kapital zwischen der Mindesthöhe und der maximalen Höhe, kann die Verwaltungskommission, unter dem Vorbehalt der Genehmigung durch den Regierungsrat, je nach zu erwartendem Jahresergebnis einen Prämienrabatt gewähren. Wird die maximale Höhe überschritten, hat die Verwaltungskommission dem Regierungsrat eine Prämiensenkung zu beantragen oder ihm ist darzulegen, inwiefern andere Massnahmen, wie beispielsweise die Gewährung eines Prämienrabatts, angezeigt sind.
 
 <sup>4</sup> Die Berechnungsmethode und die Werte des risikotragenden Kapitals sind regelmässig durch eine externe Stelle überprüfen zu lassen.
 
@@ -297,4 +297,4 @@ G 1976 179
 
 ## Anhänge
 
-- [Anhang 1: Risikotragendes Kapital](https://srl.lu.ch/api/annex_document_dictionaries/1539)
+- [Anhang 1: Risikotragendes Kapital](https://srl.lu.ch/api/annex_document_dictionaries/3844)
