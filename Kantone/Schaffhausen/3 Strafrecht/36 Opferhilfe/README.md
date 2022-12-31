@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [360.101](360.101%20Kantonale%20Verordnung%20%C3%BCber%20die%20Opferhilfe%20%28KOHV%29.md) | Kantonale Verordnung über die Opferhilfe | KOHV | 2002-04-01 | 2020-01-01 |
+| [360.101](360.101%20Kantonale%20Verordnung%20%C3%BCber%20die%20Opferhilfe%20%28KOHV%29.md) | Kantonale Verordnung über die Opferhilfe | KOHV | 2002-04-01 | 2023-01-01 |
