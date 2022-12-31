@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [760](760%20Gesetz%20%C3%BCber%20die%20Feuerwehr%20%28FWG%29.md) | Gesetz über die Feuerwehr | FWG | 2014-01-01 | 2023-01-01 ([BL 2022.106](https://bl.clex.ch/api/de/change_documents/file_dictionaries/969/pdf_file)) |
-| [760.11](760.11%20Verordnung%20%C3%BCber%20die%20Feuerwehr%20%28FWV%29.md) | Verordnung über die Feuerwehr | FWV | 2014-01-01 | 2014-01-01 |
+| [760.11](760.11%20Verordnung%20%C3%BCber%20die%20Feuerwehr%20%28FWV%29.md) | Verordnung über die Feuerwehr | FWV | 2014-01-01 | 2023-01-01 ([BL 2023.003](https://bl.clex.ch/api/de/change_documents/file_dictionaries/983/pdf_file)) |
 | [761](761%20Gesetz%20%C3%BCber%20die%20Pr%C3%A4vention%20vor%20Sch%C3%A4den%20durch%20Brand-%20und%20gravitative%20Naturgefahren.md) | Gesetz über die Prävention vor Schäden durch Brand- und gravitative Naturgefahren | Brand- und Naturgefahrenpräventionsgesetz, BNPG | 2001-01-01 | 2023-01-01 ([BL 2022.106](https://bl.clex.ch/api/de/change_documents/file_dictionaries/969/pdf_file)) |
 | [761.1](761.1%20Dekret%20%C3%BCber%20die%20Sorgfaltspflicht%20bei%20Feuerungsanlagen.md) | Dekret über die Sorgfaltspflicht bei Feuerungsanlagen |  | 2018-01-01 | 2018-01-01 ([BL 2017.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/376/pdf_file)) |
 | [761.11](761.11%20Verordnung%20%C3%BCber%20die%20Pr%C3%A4vention%20vor%20Sch%C3%A4den%20durch%20Brand-%20und%20gravitative%20Naturgefahren.md) | Verordnung über die Prävention vor Schäden durch Brand- und gravitative Naturgefahren | Brand- und Naturgefahrenpräventionsverordnung, BNPV | 2005-01-01 | 2018-01-01 ([BL 2017.045](https://bl.clex.ch/api/de/change_documents/file_dictionaries/377/pdf_file)) |
