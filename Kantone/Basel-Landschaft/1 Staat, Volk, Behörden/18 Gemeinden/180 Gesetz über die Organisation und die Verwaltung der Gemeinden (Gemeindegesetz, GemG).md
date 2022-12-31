@@ -4,7 +4,7 @@ nr: "180"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 short: "Gemeindegesetz, GemG"
 link: "https://bl.clex.ch/app/de/texts_of_law/180"
-version_date: "2021-07-01"
+version_date: "2023-01-01"
 type: "Gesetz"
 adopted: "1970-05-28"
 in_force_since: "2006-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Gemeindegesetz)
 
-Vom 28.05.1970 (Stand 01.07.2021)
+Vom 28.05.1970 (Stand 01.01.2023)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -679,7 +679,7 @@ beschliesst:[^preamble-2]
 
 #### § 46b Publikation <a id="art-46b"></a>
 
-<sup>1</sup> Die Gemeinden führen oder bezeichnen ein amtliches Publikationsorgan in Papierform. Sie publizieren darin:
+<sup>1</sup> Die Gemeinden führen oder bezeichnen ein amtliches Publikationsorgan. Sie publizieren darin:
 
 - a. die Einladungen zu den Gemeindeversammlungen oder zu den Einwohnerratssitzungen;
 - b. die Beschlüsse der Gemeindeversammlung oder des Einwohnerrats oder den Hinweis, wo die Beschlüsse eingesehen werden können;
@@ -689,6 +689,10 @@ beschliesst:[^preamble-2]
 
 - a. die Gemeindeerlasse;
 - b. die Verträge mit reglementswesentlichem Inhalt.
+
+<sup>3</sup> Die Gemeinden stellen den Bezug der Publikationen gemäss Abs. 1 in gedruckter Form sicher, wenn das amtliche Publikationsorgan ausschliesslich elektronisch veröffentlicht wird.
+
+<sup>4</sup> Der Gemeinderat kann Gebühren für den Bezug eines amtlichen Publikationsorgans der Gemeinde in gedruckter Form festlegen.
 
 ### 3.3 Die Organisation der Einwohnergemeinde
 
@@ -2289,4 +2293,4 @@ GS 24.293
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/9024)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/13519)
