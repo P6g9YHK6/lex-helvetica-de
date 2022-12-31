@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [VIII A](VIII%20A/) | Erlasse ohne SR-Nummer | <details><summary>20 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20A/1%20Allgemeines/">VIII A/1</a> Allgemeines (4)<br>📂 <a href="VIII%20A/2%20Heilanstalten/">VIII A/2</a> Heilanstalten (2)<br>📂 <a href="VIII%20A/3%20Gesundheitsberufe/">VIII A/3</a> Gesundheitsberufe – Gesundheitseinrichtungen (9)<br>📂 <a href="VIII%20A/4%20Heil-%20und%20Bet%C3%A4ubungsmittel/">VIII A/4</a> Heil- und Betäubungsmittel (1)<br>📂 <a href="VIII%20A/5%20Lebensmittelpolizei/">VIII A/5</a> Lebensmittelpolizei – Verkehr mit Gebrauchsgegenständen (1)<br>📂 <a href="VIII%20A/6%20Krankheitsbek%C3%A4mpfung/">VIII A/6</a> Krankheitsbekämpfung (3)</details> |
+| [VIII A](VIII%20A/) | Erlasse ohne SR-Nummer | <details><summary>21 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20A/1%20Allgemeines/">VIII A/1</a> Allgemeines (5)<br>📂 <a href="VIII%20A/2%20Heilanstalten/">VIII A/2</a> Heilanstalten (2)<br>📂 <a href="VIII%20A/3%20Gesundheitsberufe/">VIII A/3</a> Gesundheitsberufe – Gesundheitseinrichtungen (9)<br>📂 <a href="VIII%20A/4%20Heil-%20und%20Bet%C3%A4ubungsmittel/">VIII A/4</a> Heil- und Betäubungsmittel (1)<br>📂 <a href="VIII%20A/5%20Lebensmittelpolizei/">VIII A/5</a> Lebensmittelpolizei – Verkehr mit Gebrauchsgegenständen (1)<br>📂 <a href="VIII%20A/6%20Krankheitsbek%C3%A4mpfung/">VIII A/6</a> Krankheitsbekämpfung (3)</details> |

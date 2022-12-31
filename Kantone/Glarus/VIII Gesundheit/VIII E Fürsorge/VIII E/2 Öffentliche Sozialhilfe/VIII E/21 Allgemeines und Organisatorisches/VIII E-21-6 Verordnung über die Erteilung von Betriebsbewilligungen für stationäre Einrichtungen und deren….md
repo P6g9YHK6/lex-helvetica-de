@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII E/21/6"
 title: "Verordnung über die Erteilung von Betriebsbewilligungen für stationäre Einrichtungen und deren Haftung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.21.6"
-version_date: "2015-07-01"
+version_date: "2023-01-01"
 type: "Verordnung"
 adopted: "2002-05-07"
 in_force_since: "2002-05-07"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Erteilung von Betriebsbewilligungen für stationäre Einrichtungen und deren Haftung
 
-Vom 07.05.2002 (Stand 01.07.2015)
+Vom 07.05.2002 (Stand 01.01.2023)
 
 Der Regierungsrat,
 
@@ -28,7 +28,7 @@ verordnet:
 
 <sup>1</sup> …
 
-<sup>2</sup> Die Voraussetzungen für die Erteilung von Betriebsbewilligungen, namentlich für Behinderten-, Alters- und Pflege- sowie Kinderheime werden vom zuständigen Departement in Richtlinien festgelegt.
+<sup>2</sup> Die Voraussetzungen für die Erteilung von Betriebsbewilligungen, namentlich für Behinderten- sowie Kinderheime werden vom zuständigen Departement in Richtlinien festgelegt.
 
 ### Art. 2 … <a id="art-2"></a>
 
@@ -42,7 +42,7 @@ verordnet:
 
 ### Art. 4 Rechenschaftsbericht <a id="art-4"></a>
 
-<sup>1</sup> Die Einrichtungen haben der Hauptabteilung Soziales jährlich innerhalb von fünf Monaten nach Ablauf des Geschäftsjahrs den Jahresbericht mit revidierter Rechnung, die Personalliste und die Belegungsstatistik einzureichen.
+<sup>1</sup> Die Einrichtungen haben der Hauptabteilung Soziales jährlich bis Ende April des Folgejahres den Jahresbericht mit revidierter Rechnung, die Personalliste und die Belegungsstatistik einzureichen.
 
 ### Art. 5 Gesuch um Erteilung einer Bewilligung <a id="art-5"></a>
 
@@ -83,9 +83,13 @@ verordnet:
 
 ### Art. 8a Haftungsbegehren gegen privatrechtliche Organisationen <a id="art-8a"></a>
 
-<sup>1</sup> Haftungsbegehren gegen Organisationen des Privatrechts, die mit stationärer Betagten- oder Behindertenhilfe beauftragt sind, werden beim Departement geltend gemacht. Dieses entscheidet durch Verfügung.
+<sup>1</sup> Die Geltendmachung von Haftungsbegehren im Sinne von Artikel 11 Absatz 1 des Staatshaftungsgesetzes[^art_8a-1] gegen öffentlich beauftragte Organisationen des Privatrechts erfolgt bei dessen leitendem Organ.
 
-<sup>2</sup> Den privatrechtlichen Organisationen steht das Beschwerderecht an das Verwaltungsgericht zu.
+<sup>1a</sup> Das leitende Organ entscheidet binnen sechs Monaten durch Verfügung über die Begehren der geschädigten Person. Diese Frist kann im Einverständnis mit der geschädigten Person verlängert werden.
+
+<sup>2</sup> Die geschädigte Person kann innert 30 Tagen beim Departement Beschwerde führen, namentlich wenn das leitende Organ seinen Anspruch ganz oder teilweise bestritten oder nicht innert Frist entschieden hat.
+
+[^art_8a-1]: GS [II F/2](https://gesetze.gl.ch/data/II-F.2/de)
 
 ### Art. 9 Übergangsbestimmungen <a id="art-9"></a>
 
