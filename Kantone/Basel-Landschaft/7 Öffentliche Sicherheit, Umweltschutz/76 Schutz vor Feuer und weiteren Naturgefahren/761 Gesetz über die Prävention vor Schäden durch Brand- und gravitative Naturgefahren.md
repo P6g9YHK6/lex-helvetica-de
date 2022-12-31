@@ -4,7 +4,7 @@ nr: "761"
 title: "Gesetz über die Prävention vor Schäden durch Brand- und gravitative Naturgefahren"
 short: "Brand- und Naturgefahrenpräventionsgesetz, BNPG"
 link: "https://bl.clex.ch/app/de/texts_of_law/761"
-version_date: "2018-01-01"
+version_date: "2023-01-01"
 type: "Gesetz"
 adopted: "2017-01-12"
 in_force_since: "2001-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Brand- und Naturgefahrenpräventionsgesetz, BNPG)
 
-Vom 12.01.2017 (Stand 01.01.2018)
+Vom 12.01.2017 (Stand 01.01.2023)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -146,9 +146,9 @@ beschliesst:[^preamble-2]
 
 #### § 17 Vollzug <a id="art-17"></a>
 
-<sup>1</sup> Der Vollzug angeordneter, nicht umgesetzter Schutzmassnahmen richtet sich nach der Gesetzgebung über das Verwaltungsverfahren. Die Direktion der BGV bzw. der Gemeinderat gelten als sachlich zuständige Direktion.
+<sup>1</sup> Der Vollzug angeordneter, nicht umgesetzter Schutzmassnahmen richtet sich nach der Gesetzgebung über das Verwaltungsverfahren. Die Geschäftsleitung der BGV bzw. der Gemeinderat gelten als sachlich zuständige Direktion.
 
-<sup>2</sup> Die Direktion der BGV kann auf den Vollzug angeordneter, nicht umgesetzter Schutzmassnahmen verzichten und die Baute oder Anlage von deren Versicherung ausschliessen. Die Einzelheiten richten sich nach der Sachversicherungsgesetzgebung.
+<sup>2</sup> Die Geschäftsleitung der BGV kann auf den Vollzug angeordneter, nicht umgesetzter Schutzmassnahmen verzichten und die Baute oder Anlage von deren Versicherung ausschliessen. Die Einzelheiten richten sich nach der Gebäudeversicherungsgesetzgebung.
 
 #### § 18 Beiträge <a id="art-18"></a>
 
@@ -156,7 +156,7 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Sie kann auch Beiträge an Schutzmassnahmen gegen Schäden durch andere als gravitative Naturgefahren leisten.
 
-<sup>3</sup> Die Verwaltungskommission der BGV (Verwaltungskommission) regelt die Beiträge im Reglement.
+<sup>3</sup> Der Verwaltungsrat der BGV («Verwaltungsrat») regelt die Beiträge.
 
 ## 3 Schlussbestimmungen
 
@@ -166,7 +166,7 @@ beschliesst:[^preamble-2]
 
 <sup>2</sup> Gegen Schutzmassnahmeverfügungen der BGV kann innert 10 Tagen beim Regierungsrat Beschwerde erhoben werden. Die Beschwerde ist innert weiteren 30 Tagen zu begründen.
 
-<sup>3</sup> Gegen Beitragsverfügungen der BGV kann innert 10 Tagen bei der Verwaltungskommission Beschwerde erhoben werden. Gegen ihre Beschwerdeentscheide kann innert 10 Tagen beim Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) Beschwerde erhoben werden.
+<sup>3</sup> Gegen Beitragsverfügungen der BGV kann innert 10 Tagen beim Verwaltungsrat Beschwerde erhoben werden. Gegen seine Beschwerdeentscheide kann innert 10 Tagen beim Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) Beschwerde erhoben werden.
 
 ### § 20 Strafbestimmung <a id="art-20"></a>
 
@@ -178,10 +178,15 @@ Fundstelle: GS 2017.043
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2366)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/12445)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 12.01.2017 | 01.01.2018 | Erlass | Erstfassung | GS 2017.043 |
+| 24.03.2022 | 01.01.2023 | § 17 Abs. 1 | geändert | GS 2022.106 |
+| 24.03.2022 | 01.01.2023 | § 17 Abs. 2 | geändert | GS 2022.106 |
+| 24.03.2022 | 01.01.2023 | § 18 Abs. 3 | geändert | GS 2022.106 |
+| 24.03.2022 | 01.01.2023 | § 19 Abs. 3 | geändert | GS 2022.106 |
+| 24.03.2022 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2022.106 |
