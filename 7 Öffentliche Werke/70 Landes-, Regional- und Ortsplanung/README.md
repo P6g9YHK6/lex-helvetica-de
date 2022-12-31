@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -14,7 +14,8 @@
 | [702](702%20Bundesgesetz%20%C3%BCber%20Zweitwohnungen%20%28Zweitwohnungsgesetz%2C%20ZWG%29.md) | Bundesgesetz vom 20. März 2015 über Zweitwohnungen (Zweitwohnungsgesetz, ZWG) | ZWG | 2016-01-01 | 2016-01-01 ([AS 2015 5657](https://fedlex.data.admin.ch/eli/oc/2015/886)) |
 | [702](702%20Verordnung%20%C3%BCber%20Zweitwohnungen%20%282012%29.md) | Verordnung vom 22. August 2012 über Zweitwohnungen |  | 2013-01-01 | 2015-12-01 ([AS 2015 4143](https://fedlex.data.admin.ch/eli/oc/2015/696)) |
 | [702.1](702.1%20Zweitwohnungsverordnung%20%28ZWV%29.md) | Zweitwohnungsverordnung vom 4. Dezember 2015 (ZWV) | ZWV | 2016-01-01 | 2018-01-01 ([AS 2017 6331](https://fedlex.data.admin.ch/eli/oc/2017/699)) |
-| [704](704%20Bundesgesetz%20%C3%BCber%20Fuss-%20und%20Wanderwege%20%28FWG%29.md) | Bundesgesetz vom 4. Oktober 1985 über Fuss- und Wanderwege (FWG) | FWG | 1987-01-01 | 1996-02-01 ([AS 1996 214](https://fedlex.data.admin.ch/eli/oc/1996/214_214_214)) |
+| [704](704%20Bundesgesetz%20%C3%BCber%20Fuss-%20und%20Wanderwege%20%28FWG%29.md) | Bundesgesetz vom 4. Oktober 1985 über Fuss- und Wanderwege (FWG) | FWG | 1987-01-01 | 2023-01-01 ([AS 2022 790](https://fedlex.data.admin.ch/eli/oc/2022/790)) |
 | [704.1](704.1%20Verordnung%20%C3%BCber%20Fuss-%20und%20Wanderwege%20%28FWV%29.md) | Verordnung vom 26. November 1986 über Fuss- und Wanderwege (FWV) | FWV | 1987-01-01 | 2008-07-01 |
 | [704.5](704.5%20Verordnung%20%C3%BCber%20die%20Bezeichnung%20der%20beschwerdeberechtigten%20Fachorganisationen%20f%C3%BCr%20Fuss%E2%80%A6.md) | Verordnung vom 16. April 1993 über die Bezeichnung der beschwerdeberechtigten Fachorganisationen für Fuss- und Wanderwege |  | 1993-07-01 | 1993-07-01 ([AS 1993 1702](https://fedlex.data.admin.ch/eli/oc/1993/1702_1702_1702)) |
+| [705](705%20Bundesgesetz%20%C3%BCber%20Velowege%20%28Veloweggesetz%29.md) | Bundesgesetz vom 18. März 2022 über Velowege (Veloweggesetz) |  | 2023-01-01 | 2023-01-01 ([AS 2022 790](https://fedlex.data.admin.ch/eli/oc/2022/790)) |
 | [709.17](709.17%20Verordnung%20%C3%BCber%20die%20Koordination%20und%20Kooperation%20bei%20raumrelevanten%20Bundesaufgaben%20%28KoVo%29.md) | Verordnung vom 7. September 2016 über die Koordination und Kooperation bei raumrelevanten Bundesaufgaben (KoVo) | KoVo | 2016-11-01 | 2016-11-01 ([AS 2016 3179](https://fedlex.data.admin.ch/eli/oc/2016/536)) |
