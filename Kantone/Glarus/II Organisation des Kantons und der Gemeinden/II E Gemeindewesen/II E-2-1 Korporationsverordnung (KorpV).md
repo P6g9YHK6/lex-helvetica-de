@@ -4,7 +4,7 @@ nr: "II E/2/1"
 title: "Korporationsverordnung"
 short: "KorpV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-E.2.1"
-version_date: "2019-01-01"
+version_date: "2023-01-01"
 type: "Verordnung"
 adopted: "2017-05-23"
 in_force_since: "2017-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (KorpV)
 
-Vom 23.05.2017 (Stand 01.01.2019)
+Vom 23.05.2017 (Stand 01.01.2023)
 
 Der Regierungsrat,
 
@@ -30,13 +30,12 @@ erlässt:
 
 ### Art. 1 Geltungsbereich <a id="art-1"></a>
 
-<sup>1</sup> Diese Verordnung gilt für die privatrechtlichen und öffentlich-rechtlichen Korporationen des kantonalen Rechts im Sinne der Artikel 59 und 703 des Schweizerischen Zivilgesetzbuches[^art_1-1] bzw. der Artikel 34 ff. und 161 ff. des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch[^art_1-2]. Für diese gilt das Gesetz über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden[^art_1-3] nicht.
+<sup>1</sup> Diese Verordnung gilt für die privatrechtlichen und öffentlich-rechtlichen Korporationen des kantonalen Rechts im Sinne der Artikel 59 und 703 des Schweizerischen Zivilgesetzbuches[^art_1-1] bzw. der Artikel 34 ff. und 161 ff. des Einführungsgesetzes zum Zivilgesetzbuch[^art_1-2].
 
 <sup>2</sup> Sie regelt das Aufsichts- und das Genehmigungsverfahren.
 
 [^art_1-1]: SR 210
-[^art_1-2]: GS III B/1/1
-[^art_1-3]: GS VI A/1/2
+[^art_1-2]: GS [III B/1/1](https://gesetze.gl.ch/data/III-B.1.1/de)
 
 ### Art. 2 Zuständigkeiten <a id="art-2"></a>
 
@@ -122,8 +121,8 @@ erlässt:
 <sup>4</sup> Ausserordentliche Aufwendungen werden wie folgt verrechnet:
 
 - a. Mahnungen einfach: · je 100 Franken;
-- b. Bekanntgabe von Daten (Art. 8 Abs. 2), pro Datensatz: · 10 Franken;
-- c. Erstellen von Fotokopien (je Kopie): · 10 Rappen;
+- b. Bekanntgabe von Daten (Art. 8 Abs. 2), je Datensatz: · 10 Franken;
+- c. Erstellen von Fotokopien, je Kopie: · 10 Rappen;
 - d. Spesen und Barauslagen: · nach Aufwand.
 
 SBE 2017 07
@@ -137,3 +136,6 @@ SBE 2017 07
 | 04.12.2018 | 01.01.2019 | Art. 4 Abs. 3 | eingefügt | SBE 2018 47 |
 | 04.12.2018 | 01.01.2019 | Art. 8 | Sachüberschrift geänd. | SBE 2018 47 |
 | 04.12.2018 | 01.01.2019 | Art. 8 Abs. 1 | geändert | SBE 2018 47 |
+| 06.12.2022 | 01.01.2023 | Art. 1 Abs. 1 | geändert | SBE 2022 57 |
+| 06.12.2022 | 01.01.2023 | Art. 10 Abs. 4, b. | geändert | SBE 2022 57 |
+| 06.12.2022 | 01.01.2023 | Art. 10 Abs. 4, c. | geändert | SBE 2022 57 |
