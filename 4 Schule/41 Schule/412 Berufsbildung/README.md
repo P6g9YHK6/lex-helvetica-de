@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 235](https://img.shields.io/badge/Erlasse-235-A3261F)
+![Erlasse: 234](https://img.shields.io/badge/Erlasse-234-A3261F)
 
 ## Erlasse
 
@@ -214,7 +214,6 @@
 | [412.101.222.24](412.101.222.24%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Geigenbauerin-Geigenbauer%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 25. Oktober 2016 über die berufliche Grundbildung Geigenbauerin/Geigenbauer mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2017-01-01 | 2018-08-01 ([AS 2018 2557](https://fedlex.data.admin.ch/eli/oc/2018/378)) |
 | [412.101.222.25](412.101.222.25%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20der%20Berufe%20im%20Berufsfeld%20Geb%C3%A4udeh%C3%BClle%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 21. Oktober 2016 über die berufliche Grundbildung der Berufe im Berufsfeld Gebäudehülle mit eidgenössischem Berufsattest (EBA) |  | 2017-01-01 | 2019-01-01 ([AS 2016 3765](https://fedlex.data.admin.ch/eli/oc/2016/631)) |
 | [412.101.222.26](412.101.222.26%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20der%20Berufe%20im%20Berufsfeld%20Geb%C3%A4udeh%C3%BClle%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 21. Oktober 2016 über die berufliche Grundbildung der Berufe im Berufsfeld Gebäudehülle mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2017-01-01 | 2020-01-01 ([AS 2016 3781](https://fedlex.data.admin.ch/eli/oc/2016/632)) |
-| [412.101.222.28](412.101.222.28%20Verordnung%20%C3%BCber%20die%20Aufhebung%20der%20Reglemente%20%C3%BCber%20die%20Lehrlingsausbildung%E2%80%A6.md) | Verordnung vom 12. Dezember 2016 über die Aufhebung der Reglemente über die Lehrlingsausbildung und die Mindestanforderungen der Lehrabschlussprüfung im Bogenmacher-Gewerbe |  | 2017-01-01 | 2017-01-01 ([AS 2016 5123](https://fedlex.data.admin.ch/eli/oc/2016/814)) |
 | [412.101.222.29](412.101.222.29%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 27. Juli 2016 über die berufliche Grundbildung Architekturmodellbauerin/Architekturmodellbauer mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2017-01-01 | 2021-01-01 ([AS 2016 4241](https://fedlex.data.admin.ch/eli/oc/2016/710)) |
 | [412.101.222.30](412.101.222.30%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung.%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 3. Oktober 2017 über die berufliche Grundbildung. Medizinproduktetechnologin/Medizinproduktetechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2018-01-01 | 2018-01-01 ([AS 2017 5891](https://fedlex.data.admin.ch/eli/oc/2017/643)) |
 | [412.101.222.31](412.101.222.31%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Chemie-%20und%20Pharmapraktikerin-Chemie%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 27. April 2018 über die berufliche Grundbildung Chemie- und Pharmapraktikerin/Chemie- und Pharmapraktiker mit eidgenössischem Berufsattest (EBA) |  | 2018-06-01 | 2020-01-01 ([AS 2018 1799](https://fedlex.data.admin.ch/eli/oc/2018/270)) |
