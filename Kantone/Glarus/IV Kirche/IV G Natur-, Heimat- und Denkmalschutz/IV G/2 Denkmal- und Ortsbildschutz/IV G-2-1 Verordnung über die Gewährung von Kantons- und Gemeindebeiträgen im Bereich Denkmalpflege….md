@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV G/2/1"
 title: "Verordnung über die Gewährung von Kantons- und Gemeindebeiträgen im Bereich Denkmalpflege und Ortsbildschutz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-G.2.1"
-version_date: "2006-05-07"
+version_date: "2023-01-01"
 type: "Verordnung"
 adopted: "1991-12-09"
 in_force_since: "2006-05-07"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Gewährung von Kantons- und Gemeindebeiträgen im Bereich Denkmalpflege und Ortsbildschutz
 
-Vom 09.12.1991 (Stand 07.05.2006)
+Vom 09.12.1991 (Stand 01.01.2023)
 
 Der Regierungsrat,
 
@@ -55,11 +55,9 @@ beschliesst:
 
 ## Art. 5 Beitragszusicherung <a id="art-5"></a>
 
-<sup>1</sup> Die Zuständigkeiten zur Zusicherung von Beiträgen richten sich nach dem kantonalen Finanzhaushaltgesetz[^art_5-1].
+<sup>1</sup> Über Beiträge entscheidet bis 25 000 Franken das zuständige Departement, über höhere Beiträge beschliesst der Regierungsrat.
 
 <sup>2</sup> Bei Objekten, für welche Bundesbeiträge geleistet werden, erfolgt die Zusicherung, sobald die Höhe des zu erwartenden Bundesbeitrages bekannt ist.
-
-[^art_5-1]: GS [VI A/1/2](https://gesetze.gl.ch/data/VI-A.1.2/de)
 
 ## Art. 6 Beginn der Arbeiten <a id="art-6"></a>
 
