@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [121.1](121.1%20Kantonsratsgesetz.md) | Kantonsratsgesetz |  | 1995-12-01 | 2022-09-01 ([SO GS 2022, 23](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1504/pdf_file)) |
-| [121.2](121.2%20Gesch%C3%A4ftsreglement%20des%20Kantonsrates%20von%20Solothurn.md) | Geschäftsreglement des Kantonsrates von Solothurn |  | 1995-12-01 | 2022-01-01 ([SO GS 2021, 67](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1480/pdf_file)) |
+| [121.2](121.2%20Gesch%C3%A4ftsreglement%20des%20Kantonsrates%20von%20Solothurn.md) | Geschäftsreglement des Kantonsrates von Solothurn |  | 1995-12-01 | 2023-01-01 ([SO GS 2021, 67](https://bgs.so.ch/api/de/change_documents/file_dictionaries/1480/pdf_file)) |
 | [121.211](121.211%20Pflichtenheft%20f%C3%BCr%20die%20Sachkommissionen%20des%20Kantonsrates%20von%20Solothurn.md) | Pflichtenheft für die Sachkommissionen des Kantonsrates von Solothurn |  | 1992-01-01 | 2001-12-18 |
 | [121.212](121.212%20Pflichtenheft%20f%C3%BCr%20die%20Gesch%C3%A4ftspr%C3%BCfungskommission%20%28GPK%29%20des%20Kantonsrates%20von%20Solothurn.md) | Pflichtenheft für die Geschäftsprüfungskommission (GPK) des Kantonsrates von Solothurn |  | 1992-01-01 | 2001-01-01 |
 | [121.213](121.213%20Pflichtenheft%20f%C3%BCr%20die%20Finanzkommission%20%28FIKO%29%20des%20Kantonsrates%20von%20Solothurn.md) | Pflichtenheft für die Finanzkommission (FIKO) des Kantonsrates von Solothurn |  | 1992-01-01 | 2001-12-18 |
