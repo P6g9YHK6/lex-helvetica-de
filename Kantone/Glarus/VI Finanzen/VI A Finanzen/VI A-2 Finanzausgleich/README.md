@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [VI A/2/1](VI%20A-2-1%20Gesetz%20%C3%BCber%20den%20Finanzausgleich%20zwischen%20dem%20Kanton%20und%20den%20Gemeinden%20%28Finanzausgleichsgesetz%2C%20FAG%29.md) | Gesetz über den Finanzausgleich zwischen dem Kanton und den Gemeinden | Finanzausgleichsgesetz, FAG | 2011-01-01 | 2020-01-01 ([GL SBE 2019 23](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/360/pdf_file)) |
+| [VI A/2/1](VI%20A-2-1%20Gesetz%20%C3%BCber%20den%20Finanzausgleich%20zwischen%20dem%20Kanton%20und%20den%20Gemeinden%20%28Finanzausgleichsgesetz%2C%20FAG%29.md) | Gesetz über den Finanzausgleich zwischen dem Kanton und den Gemeinden | Finanzausgleichsgesetz, FAG | 2011-01-01 | 2023-01-01 ([GL SBE 2022 47](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/520/pdf_file)) |
