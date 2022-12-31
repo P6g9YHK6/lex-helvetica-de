@@ -4,7 +4,7 @@ nr: "780"
 title: "Umweltschutzgesetz Basel-Landschaft"
 short: "USG BL"
 link: "https://bl.clex.ch/app/de/texts_of_law/780"
-version_date: "2015-01-01"
+version_date: "2023-01-01"
 type: "Gesetz"
 adopted: "1991-02-27"
 in_force_since: "2004-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (USG BL)
 
-Vom 27.02.1991 (Stand 01.01.2015)
+Vom 27.02.1991 (Stand 01.01.2023)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -44,6 +44,8 @@ beschliesst:[^preamble-2]
 <sup>1</sup> Wer Massnahmen nach diesem Gesetz verursacht, trägt die Kosten dafür.
 
 <sup>2</sup> Vorbehalten bleiben die abweichenden Vorschriften in kantonalen Spezialgesetzen.
+
+<sup>3</sup> Die Feuerwehren des Kantons, der Gemeinden und der Betriebe gelten in Ausübung ihres gesetzlichen Auftrags nicht als Verursacherinnen gemäss diesem Gesetz.
 
 ### § 3 Zusammenarbeit <a id="art-3"></a>
 
@@ -600,4 +602,4 @@ GS 30.787
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/637)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/12446)
