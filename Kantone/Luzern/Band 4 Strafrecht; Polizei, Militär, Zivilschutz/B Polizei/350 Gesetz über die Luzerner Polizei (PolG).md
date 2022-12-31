@@ -4,7 +4,7 @@ nr: "350"
 title: "Gesetz über die Luzerner Polizei"
 short: "PolG"
 link: "https://srl.lu.ch/app/de/texts_of_law/350"
-version_date: "2021-09-01"
+version_date: "2023-01-01"
 type: "Gesetz"
 adopted: "1998-01-27"
 in_force_since: "2005-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (PolG)
 
-vom 27.01.1998 (Stand 01.09.2021)
+vom 27.01.1998 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -116,7 +116,73 @@ beschliesst:
 
 [^art_4quater-1]: SRL Nr. [354](https://srl.lu.ch/data/354/de)
 
-### § 4a Abrufverfahren <a id="art-4a"></a>
+### § 4<sup>quinquies</sup> Automatische Fahrzeugfahndung und Verkehrsüberwachung <a id="art-4quinquies"></a>
+
+<sup>1</sup> Die Luzerner Polizei kann Kontrollschilder von Fahrzeugen, deren Insassinnen und Insassen sowie die Fahrzeuge selbst automatisiert optisch erfassen. Die Erfassung dient ausschliesslich zur Fahndung nach Personen oder Sachen sowie zur Verfolgung von Verbrechen und Vergehen. Die Standorte von stationären Erfassungsgeräten sind auf einer öffentlichen Liste aufzuführen.
+
+<sup>2</sup> Die Luzerner Polizei kann die nach Absatz 1 erhobenen Daten mit Datenbanken automatisiert abgleichen, analysieren und zur Erstellung von Bewegungsprofilen nutzen. Der automatisierte Abgleich ist zulässig
+
+- a. mit polizeilichen Personen- und Sachfahndungsregistern,
+- b. mit konkreten Fahndungsaufträgen.
+
+<sup>3</sup> Sie kann die Sach- und Personendaten der automatischen Fahrzeugfahndung und Verkehrsüberwachung im Abrufverfahren mit den Polizei-, Strassenverkehrs- und Zollbehörden des Bundes sowie den Polizeibehörden anderer Kantone und des Fürstentums Liechtenstein austauschen. Der Datenaustausch ist zu protokollieren.
+
+<sup>4</sup> Die Luzerner Polizei darf die automatisiert erfassten Personendaten während 100 Tagen verwenden zur
+
+- a. Verfolgung von Verbrechen und Vergehen, die in Artikel 269 Absatz 2 StPO[^art_4quinquies-1] aufgeführt sind, sowie von schweren Strassenverkehrsdelikten im Sinn von Artikel 90 Absatz 3 des Strassenverkehrsgesetzes (SVG)[^art_4quinquies-2],
+- b. Fahndung nach vermissten oder entwichenen Personen.
+
+<sup>5</sup> Die Vernichtung der automatisiert erfassten Personendaten erfolgt
+
+- a. bei fehlender Übereinstimmung mit einer Datenbank spätestens nach 100 Tagen,
+- b. bei Übereinstimmung mit einer Datenbank nach den jeweiligen Bestimmungen des Straf- oder Verwaltungsverfahrens, für welches die Daten beigezogen werden.
+
+[^art_4quinquies-1]: SR [312.0](https://db.clex.ch/link/Bund/312.0/de)
+[^art_4quinquies-2]: SR [741.01](https://db.clex.ch/link/Bund/741.01/de)
+
+### § 4<sup>sexies</sup> Betrieb von Analysesystemen im Bereich der seriellen Kriminalität <a id="art-4sexies"></a>
+
+<sup>1</sup> Die Luzerner Polizei kann zur Verhinderung und Aufklärung von Verbrechen und Vergehen, die wiederholt und häufig durch gleiche Täterschaften oder -gruppierungen verübt werden, Analysesysteme betreiben oder sich an solchen Systemen beteiligen.
+
+<sup>2</sup> Sie kann die dafür notwendigen Daten, einschliesslich besonders schützenswerter Personendaten, automatisiert auswerten und sie mit Polizeibehörden des Bundes und anderer Kantone im Abrufverfahren austauschen. Der Datenaustausch ist zu protokollieren.
+
+<sup>3</sup> Die Vernichtung der in den Analysesystemen erfassten und darin erzeugten Personendaten erfolgt
+
+- a. umgehend, sobald sie für die Bearbeitung nicht mehr benötigt werden,
+- b. spätestens nach fünf Jahren, wobei anonymisierte Erzeugnisse der Analysesysteme auch länger verwendet werden dürfen.
+
+<sup>4</sup> Die Luzerner Polizei bearbeitet in den Analysesystemen ausschliesslich Personendaten, die von Polizei- und Zollbehörden des Bundes und Polizeibehörden der Kantone erhoben und weitergeleitet wurden. Der Regierungsrat regelt das Nähere, insbesondere zu den eingesetzten Systemen, zur Zugriffsberechtigung und zu den Kategorien von Personendaten, die in den Analysesystemen bearbeitet werden können.
+
+### § 4<sup>septies</sup> Gemeinsamer Betrieb von Einsatzleitzentralen <a id="art-4septies"></a>
+
+<sup>1</sup> Die Luzerner Polizei kann zur Sicherstellung der Versorgungssicherheit und zur Verbesserung der Notrufabwicklung und Einsatzleitung mit den Polizeikorps anderer Kantone zusammenarbeiten, um
+
+- a. Einsatzleitzentralen dauerhaft gemeinsam zu betreiben oder durch andere Polizeikorps betreiben zu lassen,
+- b. Einsatzleitzentralen zur Unterstützung in besonderen Situationen zu verbinden oder sich bei einem Ausfall am Betrieb von anderen Einsatzleitzentralen zu beteiligen.
+
+<sup>2</sup> Die Luzerner Polizei kann zu diesem Zweck die dafür notwendigen Daten, einschliesslich besonders schützenswerter Personendaten, sowie die weiteren Einsatz- und Falldaten mit den Polizeikorps anderer Kantone im Abrufverfahren austauschen sowie gegenseitig bearbeiten, mit deren Schutz- und Rettungsorganisationen austauschen und bei Dritten erheben. Der elektronische Datenaustausch ist zu protokollieren.
+
+<sup>3</sup> Zugriffsrechte unterstehen den kantonalen Bestimmungen zum Datenschutz und zur Informatiksicherheit, soweit übergeordnetes Recht nichts Abweichendes vorsieht.
+
+<sup>4</sup> Der Regierungsrat legt die Datenbearbeitungssysteme fest, deren Personendaten gemäss Absatz 2 ausgetauscht und bearbeitet werden dürfen. Die Einzelheiten der Datenbearbeitung, des Datenaustausches und der Informationssicherheit sind in interkantonalen Zusammenarbeitsvereinbarungen zu regeln.
+
+### § 4<sup>octies</sup> Polizeilicher Informationssystem-Verbund des Bundes und der Kantone <a id="art-4octies"></a>
+
+<sup>1</sup> Die Luzerner Polizei kann sich zur Aufrechterhaltung der öffentlichen Sicherheit und Ordnung sowie zur Kriminalitätsbekämpfung an Systemen des Bundes und der Kantone beteiligen, um Daten über Personen, Fahrzeuge, Sachen und deren Vorgänge sowie über Vorermittlungen und Ermittlungen innerhalb von Strafverfahren auszutauschen.
+
+<sup>2</sup> Sie kann die Daten gemäss Absatz 1, einschliesslich besonders schützenswerter Personendaten, mit anderen Behörden des Bundes und der Kantone im Abrufverfahren austauschen. Der Datenaustausch ist zu protokollieren.
+
+<sup>3</sup> Der Regierungsrat regelt das Nähere, insbesondere zu den eingesetzten Systemen, zur Zugriffsberechtigung und zu den Kategorien von Personendaten, die ausgetauscht werden können.
+
+### § 4<sup>novies</sup> Systeme zur Darstellung von Lagebildern <a id="art-4novies"></a>
+
+<sup>1</sup> Die Luzerner Polizei kann sich zur Darstellung von Lagebildern an Systemen des Bundes und der Kantone beteiligen.
+
+<sup>2</sup> Sie kann die dafür notwendigen Personendaten, einschliesslich besonders schützenswerter Personendaten, mit anderen Behörden des Bundes und der Kantone im Abrufverfahren austauschen. Der Datenaustausch ist zu protokollieren.
+
+<sup>3</sup> Der Regierungsrat regelt das Nähere, insbesondere zu den eingesetzten Systemen, zur Zugriffsberechtigung und zu den Kategorien von Personendaten, die in den Systemen bearbeitet werden können.
+
+### § 4a Abrufverfahren mit Gemeinden <a id="art-4a"></a>
 
 <sup>1</sup> Die Gemeinden können der Luzerner Polizei mit öffentlich-rechtlichem Vertrag das Recht einräumen, die für die Erfüllung ihrer Aufgaben erforderlichen Daten bei der Einwohnerkontrolle elektronisch abzurufen.
 
@@ -199,13 +265,13 @@ beschliesst:
 
 <sup>3</sup> Leistet eine Person einer Vorladung ohne hinreichenden Grund nicht Folge und wurde sie schriftlich auf die Möglichkeit der Vorführung hingewiesen, kann die Luzerner Polizei sie vorführen.
 
-### § 10a Vermisstensuche <a id="art-10a"></a>
+### § 10a Notsuche nach vermissten Personen und Fahndung nach verurteilten Personen <a id="art-10a"></a>
 
-<sup>1</sup> Das Polizeikommando kann die Überwachung des Fernmeldeverkehrs anordnen, um eine vermisste Person zu finden (Art. 35 und 37 Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 18. März 2016[^art_10a-1]; bis zu dessen Inkrafttreten Art. 3 in der Fassung vom 16. Juli 2012).
+<sup>1</sup> Das Polizeikommando kann die Überwachung des Post- und Fernmeldeverkehrs anordnen, um eine vermisste oder eine verurteilte Person zu finden (Art. 35, 36 und 37 Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 18. März 2016[^art_10a-1]).
 
 <sup>2</sup> Die Anordnung bedarf der Genehmigung des Zwangsmassnahmengerichtes.
 
-[^art_10a-1]: BBl 2016 1991 und SR [780.1](https://db.clex.ch/link/Bund/780.1/de)
+[^art_10a-1]: SR [780.1](https://db.clex.ch/link/Bund/780.1/de)
 
 ### § 11 Ausschreibung <a id="art-11"></a>
 
@@ -386,7 +452,8 @@ beschliesst:
 
 - a. sie sich oder andere ernsthaft und unmittelbar gefährden,
 - b. dies zur Verhinderung der unmittelbar bevorstehenden Begehung einer Straftat oder zur Verhinderung der Fortsetzung einer erheblichen Straftat erforderlich ist,
-- c. dies zur Sicherstellung des Vollzuges einer durch die zuständige Instanz angeordneten Wegweisung, Ausweisung oder Auslieferung erforderlich ist.
+- c. dies zur Sicherstellung des Vollzuges einer durch die zuständige Instanz angeordneten Wegweisung, Ausweisung oder Auslieferung erforderlich ist,
+- d. dies zur Sicherstellung einer Vor- oder Zuführung notwendig ist.
 
 <sup>2</sup> Die in Gewahrsam genommene Person ist über den Grund dieser Massnahme in Kenntnis zu setzen, sobald sie ansprechbar ist.
 
