@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [811.111](811.111%20Verordnung%20%C3%BCber%20die%20beruflichen%20T%C3%A4tigkeiten%20im%20Gesundheitswesen%20%28Gesundheitsverordnung%2C%20GesV%29.md) | Verordnung über die beruflichen Tätigkeiten im Gesundheitswesen | Gesundheitsverordnung, GesV | 2006-01-01 | 2022-01-01 ([BE 21-122](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4071/pdf_file)) |
+| [811.111](811.111%20Verordnung%20%C3%BCber%20die%20beruflichen%20T%C3%A4tigkeiten%20im%20Gesundheitswesen%20%28Gesundheitsverordnung%2C%20GesV%29.md) | Verordnung über die beruflichen Tätigkeiten im Gesundheitswesen | Gesundheitsverordnung, GesV | 2006-01-01 | 2023-01-01 ([BE 22-105](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4299/pdf_file)) |
