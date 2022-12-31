@@ -3,7 +3,7 @@ canton: "LU"
 nr: "402"
 title: "Kulturförderungsgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/402"
-version_date: "2022-12-01"
+version_date: "2023-01-01"
 type: "Gesetz"
 adopted: "1994-09-13"
 in_force_since: "2003-07-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Kulturförderungsgesetz
 
-vom 13.09.1994 (Stand 01.12.2022)
+vom 13.09.1994 (Stand 01.01.2023)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -101,8 +101,8 @@ beschliesst:
 
 <sup>2</sup> Verbandsmitglieder sind
 
-- a. der Kanton Luzern mit einer Beteiligung von 70 Prozent,
-- b. die Stadt Luzern mit einer Beteiligung von 30 Prozent.
+- a. der Kanton Luzern mit einer Beteiligung von 60 Prozent,
+- b. die Stadt Luzern mit einer Beteiligung von 40 Prozent.
 
 <sup>3</sup> Der Zweckverband bestimmt die grossen Kulturbetriebe des Kantons Luzern, denen er Beiträge ausrichtet, und schliesst mit ihnen Leistungsvereinbarungen ab. Der Beschluss des Zweckverbandes, dass einem Kulturbetrieb Beiträge ausgerichtet werden, bedarf der Genehmigung des Kantonsrates und der Stadt Luzern.
 
@@ -119,13 +119,16 @@ beschliesst:
 
 <sup>1</sup> Mit Ausnahme der Leistungen nach § 7a besteht kein Rechtsanspruch auf Leistungen des Kantons und der Gemeinden.
 
-## § 9 Übergangsbestimmung zur Änderung vom 10. September 2007 <a id="art-9"></a>
+## § 9 … <a id="art-9"></a>
 
-<sup>1</sup> Der Zweckverband beschliesst über die Beiträge ab 2009. Die Finanzierungsanteile von Kanton und Stadt Luzern gemäss § 7a kommen ab 2012 zur Anwendung.
+## § 9a Übergangsbestimmung zur Änderung vom 25. Oktober 2021 <a id="art-9a"></a>
 
-<sup>2</sup> Bei der Finanzierung des Kunstmuseums Luzern kommen für die Jahre 2009 bis 2011 die heutigen Finanzierungsanteile von Kanton und Stadt zur Anwendung.
+<sup>1</sup> Die Finanzierungsanteile von Kanton und Stadt Luzern gemäss § 7a Absatz 2 kommen ab 2025 zur Anwendung.
 
-<sup>3</sup> Bei der Finanzierung des Luzerner Sinfonieorchesters und des Luzerner Theaters werden die Beitragssätze für die Jahre 2009 bis 2011, ausgehend von einer hälftigen Kostentragung von Kanton und Stadt im Jahre 2008, schrittweise den Beitragssätzen gemäss § 7a Absatz 2 angepasst.
+<sup>2</sup> Sie werden schrittweise wie folgt angepasst:
+
+- a. 2023: Beteiligung des Kantons Luzern von 66,67 Prozent und der Stadt Luzern von 33,33 Prozent;
+- b. 2024: Beteiligung des Kantons Luzern von 63,33 Prozent und der Stadt Luzern von 36,67 Prozent.
 
 ## § 10 Inkrafttreten <a id="art-10"></a>
 
@@ -151,4 +154,8 @@ K 1994 2591 | G 1994 405
 | 16.03.2015 | 01.01.2015 | § 7 Abs. 1, a.<sup>bis</sup> | eingefügt | G 2015 163 |
 | 16.03.2015 | 01.01.2015 | § 7 Abs. 3 | eingefügt | G 2015 163 |
 | 16.03.2015 | 01.01.2015 | § 7a Abs. 3 | geändert | G 2015 163 |
+| 25.10.2021 | 01.01.2023 | § 7a Abs. 2, a. | geändert | G 2022-004 |
+| 25.10.2021 | 01.01.2023 | § 7a Abs. 2, b. | geändert | G 2022-004 |
+| 25.10.2021 | 01.01.2023 | § 9 | aufgehoben | G 2022-004 |
+| 25.10.2021 | 01.01.2023 | § 9a | eingefügt | G 2022-004 |
 | 12.09.2022 | 01.12.2022 | § 3 Abs. 2 | geändert | G 2022-066 |
