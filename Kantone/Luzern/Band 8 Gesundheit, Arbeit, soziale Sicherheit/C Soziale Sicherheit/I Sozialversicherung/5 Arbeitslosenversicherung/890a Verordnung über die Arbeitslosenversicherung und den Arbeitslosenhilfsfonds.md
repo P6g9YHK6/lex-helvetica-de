@@ -3,7 +3,7 @@ canton: "LU"
 nr: "890a"
 title: "Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds"
 link: "https://srl.lu.ch/app/de/texts_of_law/890a"
-version_date: "2021-01-01"
+version_date: "2023-01-01"
 type: "Verordnung"
 adopted: "2002-11-05"
 in_force_since: "2006-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds
 
-vom 05.11.2002 (Stand 01.01.2021)
+vom 05.11.2002 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -32,7 +32,7 @@ beschliesst:
 
 <sup>2</sup> Neben der Erfüllung der ihm durch das Bundesgesetz übertragenen Aufgaben ist das Geschäftsfeld Wirtschaft und Arbeit zuständig für
 
-- a. die Aufsicht über die Gemeindearbeitsämter,
+- a. …
 - b. die vertragliche Regelung der Zusammenarbeit zwischen den privaten Stellenvermittlungen und den regionalen Arbeitsvermittlungszentren,
 - c. die Lösungssuche bei Massenentlassungen nach Artikel 335g OR[^art_1-2],
 - d. die Koordination der Tätigkeiten der tripartiten Kommission.
@@ -44,13 +44,13 @@ beschliesst:
 
 ### § 2 Arbeitsvermittlungsregionen <a id="art-2"></a>
 
-<sup>1</sup> Der Kanton ist in fünf Arbeitsvermittlungsregionen eingeteilt:
+<sup>1</sup> Der Kanton ist in vier Arbeitsvermittlungsregionen eingeteilt:
 
 - a. Arbeitsvermittlungsregion I: bestehend aus der Gemeinde Luzern (exkl. Ortsteil Littau)
-- b. Arbeitsvermittlungsregion II a: bestehend aus den Gemeinden Aesch, Ballwil, Emmen, Ermensee, Eschenbach, Hitzkirch, Hochdorf, Hohenrain, Inwil, Ortsteil Littau der Gemeinde Luzern, Rain, Römerswil, Rothenburg, Schongau
-- c. Arbeitsvermittlungsregion II b: bestehend aus den Gemeinden Adligenswil, Buchrain, Dierikon, Ebikon, Gisikon, Greppen, Honau, Horw, Kriens, Meggen, Meierskappel, Root, Udligenswil, Vitznau, Weggis
+- b. Arbeitsvermittlungsregion II: bestehend aus den Gemeinden Adligenswil, Aesch, Ballwil, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gisikon, Greppen, Hitzkirch, Hochdorf, Hohenrain, Honau, Horw, Inwil, Kriens, Ortsteil Littau der Gemeinde Luzern, Meggen, Meierskappel, Rain, Römerswil, Root, Rothenburg, Schongau, Udligenswil, Vitznau, Weggis
+- c. …
 - d. Arbeitsvermittlungsregion III: bestehend aus den Gemeinden Altishofen, Beromünster, Büron, Dagmersellen, Egolzwil, Eich, Ettiswil, Geuensee, Hildisrieden, Knutwil, Mauensee, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden, Rickenbach, Roggliswil, Schenkon, Schlierbach, Schötz, Sempach, Sursee, Triengen, Wauwil, Wikon
-- e. Arbeitsvermittlungsregion IV: bestehend aus den Gemeinden Alberswil, Altbüron, Buttisholz, Doppleschwand, Entlebuch, Escholzmatt-Marbach, Fischbach, Flühli, Grossdietwil, Grosswangen, Hasle, Hergiswil, Luthern, Malters, Menznau, Romoos, Ruswil, Schüpfheim, Schwarzenberg, Ufhusen, Werthenstein, Wolhusen, Willisau, Zell
+- e. Arbeitsvermittlungsregion IV: bestehend aus den Gemeinden Alberswil, Altbüron, Buttisholz, Doppleschwand, Entlebuch, Escholzmatt-Marbach, Fischbach, Flühli, Grossdietwil, Grosswangen, Hasle, Hergiswil, Luthern, Malters, Menznau, Romoos, Ruswil, Schüpfheim, Schwarzenberg, Ufhusen, Werthenstein, Willisau, Wolhusen, Zell
 
 ### § 3 Regionale Arbeitsvermittlungszentren <a id="art-3"></a>
 
@@ -63,19 +63,17 @@ beschliesst:
   - 2. wenn sie die Kontrollvorschriften oder Weisungen der Arbeitsmarktbehörden nicht befolgen oder einen Kurs, zu dessen Besuch sie angewiesen worden sind, ohne entschuldbaren Grund nicht antreten oder diesen abbrechen (Art. 30 Abs. 1d AVIG); davon ausgenommen ist die Einstellung bei Ablehnung einer zugewiesenen zumutbaren Arbeit.
 - b. Sie können Versicherte zum Besuch von Kursen zur Umschulung, Weiterbildung oder Eingliederung anhalten (Art. 59 ff. AVIG).
 - c. Sie entscheiden über Gesuche
-  - 1. für den Besuch eines Kurses (Art. 60 Abs. 2 AVIG),
-  - 2. für den Besuch eines Kurses von Personen, die weder die Beitragszeit erfüllen noch von der Erfüllung der Beitragszeit befreit sind (Art. 60 Abs. 4 AVIG), nur mit Zustimmung des Geschäftsfeldes Wirtschaft und Arbeit,
-  - 3. um Einarbeitungs- und Ausbildungszuschüsse (Art. 67 Abs. 1 AVIG),
-  - 4. um Pendlerkostenbeiträge und Beiträge an Wochenaufenthalter (Art. 68 Abs. 1 AVIG),
-  - 5. um vorübergehende Beschäftigung und Berufspraktika (Art. 72a AVIG).
+  - 1. für den Besuch eines Kurses (Art. 60 Abs. 3 AVIG),
+  - 2. für den Besuch eines Kurses von Personen, die weder die Beitragszeit erfüllen noch von der Erfüllung der Beitragszeit befreit sind (Art. 59d AVIG), nur mit Zustimmung des Geschäftsfeldes Wirtschaft und Arbeit,
+  - 3. um Einarbeitungs- und Ausbildungszuschüsse (Art. 65-66c AVIG),
+  - 4. um Pendlerkostenbeiträge und Beiträge an Wochenaufenthalter (Art. 68-70 AVIG),
+  - 5. um vorübergehende Beschäftigung, Berufspraktika und Motivationssemester (Art. 64a AVIG).
 - d. Sie treffen Anordnungen zur Erleichterung der Beratung und Kontrolle (Art. 25 der Verordnung über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 31. August 1983[^art_3-1] [AVIV]).
 - e. Sie sind zuständig für die monatliche Erhebung der Kontrolldaten gemäss Artikel 23 Absatz 1 AVIV und die Abmeldung der Versicherten von der Arbeitsvermittlung.
 
 [^art_3-1]: SR [837.02](https://db.clex.ch/link/Bund/837.02/de). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
-### § 4 Arbeitsämter der Gemeinden <a id="art-4"></a>
-
-<sup>1</sup> Die Arbeitsämter der Gemeinden weisen die gemeldeten Arbeitslosen zur Durchführung einer Standortbestimmung an das zuständige regionale Arbeitsvermittlungszentrum.
+### § 4 … <a id="art-4"></a>
 
 ### § 5 Tripartite Kommission <a id="art-5"></a>
 
@@ -144,3 +142,14 @@ G 2002 548
 | 20.08.2019 | 01.01.2020 | § 2 Abs. 1, d. | geändert | G 2019-036 |
 | 09.12.2020 | 01.01.2021 | § 2 Abs. 1, b. | geändert | G 2020-099 |
 | 09.12.2020 | 01.01.2021 | § 2 Abs. 1, e. | geändert | G 2020-099 |
+| 28.02.2023 | 01.01.2023 | § 1 Abs. 2, a. | aufgehoben | G 2023-027 |
+| 28.02.2023 | 01.01.2023 | § 2 Abs. 1 | geändert | G 2023-027 |
+| 28.02.2023 | 01.01.2023 | § 2 Abs. 1, b. | geändert | G 2023-027 |
+| 28.02.2023 | 01.01.2023 | § 2 Abs. 1, c. | aufgehoben | G 2023-027 |
+| 28.02.2023 | 01.01.2023 | § 2 Abs. 1, e. | geändert | G 2023-027 |
+| 28.02.2023 | 01.01.2023 | § 3 Abs. 2, c., 1. | geändert | G 2023-027 |
+| 28.02.2023 | 01.01.2023 | § 3 Abs. 2, c., 2. | geändert | G 2023-027 |
+| 28.02.2023 | 01.01.2023 | § 3 Abs. 2, c., 3. | geändert | G 2023-027 |
+| 28.02.2023 | 01.01.2023 | § 3 Abs. 2, c., 4. | geändert | G 2023-027 |
+| 28.02.2023 | 01.01.2023 | § 3 Abs. 2, c., 5. | geändert | G 2023-027 |
+| 28.02.2023 | 01.01.2023 | § 4 | aufgehoben | G 2023-027 |
