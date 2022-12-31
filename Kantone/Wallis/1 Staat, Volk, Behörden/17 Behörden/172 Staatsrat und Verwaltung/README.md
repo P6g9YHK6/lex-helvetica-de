@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
+![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
 
 ## Erlasse
 
@@ -42,3 +42,4 @@
 | [172.810](172.810%20Allgemeine%20Ausf%C3%BChrungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Referenzdatenbanken%E2%80%A6%20%28AVGRDB%29.md) | Allgemeine Ausführungsverordnung zum Gesetz über die Referenzdatenbanken und die Harmonisierung der Register | AVGRDB | 2021-01-01 | 2022-06-01 ([VS 2022-036](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1780/pdf_file)) |
 | [172.820](172.820%20Verordnung%20%C3%BCber%20die%20Referenzdatenbank%20der%20nat%C3%BCrlichen%20Personen%20%28VRDB-NP%29.md) | Verordnung über die Referenzdatenbank der natürlichen Personen | VRDB-NP | 2021-01-01 | 2022-06-01 ([VS 2022-036](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1780/pdf_file)) |
 | [172.830](172.830%20Verordnung%20%C3%BCber%20die%20Referenzdatenbank%20der%20Betriebe%20und%20Unternehmen%20%28VRDB-BU%29.md) | Verordnung über die Referenzdatenbank der Betriebe und Unternehmen | VRDB-BU | 2021-01-01 | 2021-01-01 ([VS 2021-014](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1072/pdf_file)) |
+| [172.840](172.840%20Verordnung%20%C3%BCber%20die%20Referenzdatenbank%20der%20Geb%C3%A4ude%20und%20der%20Wohnungen%20%28VRDB-GW%29.md) | Verordnung über die Referenzdatenbank der Gebäude und der Wohnungen | VRDB-GW | 2023-01-01 | 2023-01-01 ([VS RO/AGS 2023-020](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2025/pdf_file)) |
