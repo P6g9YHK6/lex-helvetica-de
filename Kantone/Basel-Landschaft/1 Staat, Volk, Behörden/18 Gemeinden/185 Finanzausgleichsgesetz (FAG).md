@@ -4,7 +4,7 @@ nr: "185"
 title: "Finanzausgleichsgesetz"
 short: "FAG"
 link: "https://bl.clex.ch/app/de/texts_of_law/185"
-version_date: "2022-01-01"
+version_date: "2023-01-01"
 type: "Gesetz"
 adopted: "2009-06-25"
 in_force_since: "2003-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FAG)
 
-Vom 25.06.2009 (Stand 01.01.2022)
+Vom 25.06.2009 (Stand 01.01.2023)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -67,11 +67,11 @@ beschliesst:[^preamble-2]
 
 ### § 5 Horizontaler Ausgleich <a id="art-5"></a>
 
-<sup>1</sup> Einwohnergemeinden, deren Steuerkraft über einem bestimmten Ausgleichsniveau liegt (kurz: Gebergemeinden), leisten Beiträge in den horizontalen Ausgleich an Einwohnergemeinden, deren Steuerkraft darunter liegt (kurz: Empfängergemeinden).
+<sup>1</sup> Einwohnergemeinden, deren Steuerkraft über dem Ausgleichsniveau liegt («Gebergemeinden»), leisten Beiträge an Einwohnergemeinden, deren Steuerkraft darunterliegt («Empfängergemeinden»).
 
-<sup>2</sup> Der Regierungsrat legt in der Verordnung die Höhe des Ausgleichsniveaus fest. Er berücksichtigt dabei die Empfehlung der Konsultativkommission.
+<sup>2</sup> Der Regierungsrat legt das Ausgleichsniveau für das Folgejahr mittels Verfügung («Finanzausgleichsverfügung») fest. Er berücksichtigt dabei die Empfehlung der Konsultativkommission.
 
-<sup>3</sup> Das Ausgleichsniveau gilt jeweils für 3 Jahre, erstmals für die Jahre 2016–2018.
+<sup>3</sup> …
 
 ### § 6 Gebergemeinden <a id="art-6"></a>
 
@@ -83,15 +83,17 @@ beschliesst:[^preamble-2]
 
 ### § 6a Empfängergemeinden <a id="art-6a"></a>
 
-<sup>1</sup> Die Empfängergemeinden erhalten die Summe der Beiträge gemäss § 6. Vorbehalten bleibt Abs. 2.
+<sup>1</sup> Die Empfängergemeinden erhalten die Differenz zwischen ihrer Steuerkraft und dem Ausgleichsniveau multipliziert mit ihrer Einwohnerzahl.
 
-<sup>2</sup> Ist die Summe kleiner oder grösser als die Differenz der Steuerkraft der Empfängergemeinden zum Ausgleichsniveau multipliziert mit ihrer Einwohnerzahl, erhalten die Empfängergemeinden einen zusätzlichen bzw. einen reduzierten Beitrag.
+<sup>2</sup> …
 
-### § 6b Zusatz, Reduktion, Ausgleichsfonds <a id="art-6b"></a>
+### § 6b Ausgleichsfonds und Anpassung des Ausgleichsniveaus <a id="art-6b"></a>
 
-<sup>1</sup> Der zusätzliche Beitrag beträgt pro Einwohner höchstens die Differenz bis zum Ausgleichsniveau und ist zudem bei demjenigen Wert begrenzt, der einem Abschöpfungssatz von 17 % entsprechen würde. Er wird einem Fonds («Ausgleichsfonds») entnommen.
+<sup>1</sup> Leisten die Gebergemeinden höhere Beiträge als dass die Empfängergemeinden erhalten, wird die Differenz in den Ausgleichsfonds eingelegt.
 
-<sup>2</sup> Die Reduktion des Beitrags pro Einwohner entspricht der Differenz bis zum Ausgleichsniveau. Sie wird in den Ausgleichsfonds eingelegt.
+<sup>2</sup> Leisten die Gebergemeinden geringere Beiträge als dass die Empfängergemeinden erhalten, wird die Differenz dem Ausgleichsfonds entnommen.
+
+<sup>3</sup> Das Ausgleichsniveau wird im Finanzausgleichsjahr angepasst, wenn der Ausgleichsfonds ansonsten eine gewisse Grenze unter- oder überschreiten würde. Der Regierungsrat regelt die Einzelheiten in der Verordnung.
 
 ### § 7 … <a id="art-7"></a>
 
@@ -172,15 +174,25 @@ beschliesst:[^preamble-2]
 
 ## 4 Kompensationsleistungen
 
-### § 15a Leistung der Einwohnergemeinden <a id="art-15a"></a>
+### § 15a Leistung der Einwohnergemeinden, vergangene Aufgabenverschiebungen <a id="art-15a"></a>
 
-<sup>1</sup> Zur Kompensation der Aufgabenverschiebungen «Realschulbautenübernahme», «Kindes- und Erwachsenenschutzbehörde» und «Ambulante Kinder- und Jugendhilfe» leisten die Einwohnergemeinden dem Kanton jährlich CHF 8'550'000.–.
+<sup>1</sup> Zur Kompensation vergangener Aufgabenverschiebungen leisten die Einwohnergemeinden dem Kanton:
 
 - a. …
 - b. …
 - c. …
+- d. im Jahr 2023 CHF 6'650'000.–,
+- e. im Jahr 2024 CHF 4'750'000.–,
+- f. im Jahr 2025 CHF 2'850'000.–,
+- g. im Jahr 2026 CHF 950'000.–.
 
 <sup>1<sup>bis</sup></sup> …
+
+<sup>2</sup> Der einzelne Gemeindeanteil richtet sich nach der Einwohnerzahl.
+
+### § 15a<sup>bis</sup> Leistung des Kantons, vergangene Aufgabenverschiebungen <a id="art-15abis"></a>
+
+<sup>1</sup> Zur Kompensation vergangener Aufgabenverschiebungen leistet der Kanton den Einwohnergemeinden ab dem Jahr 2027 jährlich CHF 950'000.–.
 
 <sup>2</sup> Der einzelne Gemeindeanteil richtet sich nach der Einwohnerzahl.
 
@@ -234,6 +246,8 @@ beschliesst:[^preamble-2]
 
 <sup>1</sup> Dieses Gesetz tritt am 1. Januar 2010 in Kraft.
 
+## 6 Übergangsbestimmungen
+
 ### § 21 Übergangsbeiträge <a id="art-21"></a>
 
 <sup>1</sup> Zur Abfederung des Übergangs zum neuen Recht erhalten Einwohnergemeinden, die durch die neuen Regelungen schlechter gestellt sind als durch die vormaligen, abgestufte Beiträge aus dem Ausgleichsfonds (kurz: Übergangsbeiträge).
@@ -247,12 +261,27 @@ beschliesst:[^preamble-2]
 
 <sup>4</sup> In der Verordnung werden die Differenzbeträge gemäss Abs. 2 für die betroffenen Einwohnergemeinden festgeschrieben.
 
+### § 21a Übergangsregelung Vermögenssteuerreform I <a id="art-21a"></a>
+
+<sup>1</sup> Zur Abfederung der Auswirkungen der Vermögenssteuerreform I leistet der Kanton den Einwohnergemeinden in Ergänzung zur reduzierten Kompensationsleistung gemäss § 15a und § 15a<sup>bis</sup>:
+
+- a. im Jahr 2023 CHF 7'600'000.–,
+- b. im Jahr 2024 CHF 5'700'000.–,
+- c. im Jahr 2025 CHF 3'800'000.–,
+- d. im Jahr 2026 CHF 1'900'000.–.
+
+<sup>2</sup> Der einzelne Gemeindeanteil richtet sich nach den Vermögenssteuererträgen von natürlichen Personen der Rechnungsjahre 2018–2020.
+
 ### § 22 Übertragung Fondsvermögen <a id="art-22"></a>
 
 <sup>1</sup> Auf den 1. Januar 2019 hin werden aus dem Ausgleichsfonds CHF 4 Mio. in den Härtefonds übertragen.
+
+### § 23 Übergangsbestimmungen zur Teilrevision vom 30. Juni 2022 <a id="art-23"></a>
+
+<sup>1</sup> Der Regierungsrat legt das Ausgleichsniveau für das Jahr 2023 in der Finanzausgleichsverfügung 2023 fest.
 
 GS 36.1176
 
 ## Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/10581)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/14730)
