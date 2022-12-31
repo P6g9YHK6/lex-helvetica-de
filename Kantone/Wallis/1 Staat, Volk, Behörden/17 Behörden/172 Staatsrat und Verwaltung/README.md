@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
+![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [172.010](172.010%20Verordnung%20%C3%BCber%20die%20Befugnisse%20des%20Pr%C3%A4sidiums%20und%20der%20Departemente.md) | Verordnung über die Befugnisse des Präsidiums und der Departemente |  | 2006-04-01 | 2021-05-01 ([VS 2021-098](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1510/pdf_file)) |
 | [172.011](172.011%20Reglement%20des%20Staatsrates.md) | Reglement des Staatsrates |  | 1997-05-01 | 2016-09-09 |
 | [172.050](172.050%20Reglement%20%C3%BCber%20die%20Organisation%20der%20Kantonsverwaltung.md) | Reglement über die Organisation der Kantonsverwaltung |  | 2004-01-01 | 2018-08-01 ([VS 2018-039](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/460/pdf_file)) |
+| [172.10](172.10%20Gesetz%20%C3%BCber%20die%20kantonale%20%C3%B6ffentliche%20Statistik%20%28GStat%29.md) | Gesetz über die kantonale öffentliche Statistik | GStat | 2023-01-01 | 2023-01-01 ([VS RO/AGS 2022-065](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1846/pdf_file)) |
 | [172.12](172.12%20Gesetz%20betreffend%20die%20Bez%C3%BCge%20der%20Magistraten%20der%20vollziehenden%20Beh%C3%B6rde.md) | Gesetz betreffend die Bezüge der Magistraten der vollziehenden Behörde |  | 1996-01-01 | 2020-07-01 ([VS 2021-082](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1468/pdf_file)) |
 | [172.13](172.13%20Gesetz%20%C3%BCber%20die%20berufliche%20Vorsorge%20der%20Magistraten.md) | Gesetz über die berufliche Vorsorge der Magistraten |  | 2000-01-01 | 2020-01-01 ([VS 2019-105](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/750/pdf_file)) |
 | [172.130](172.130%20Verordnung%20%C3%BCber%20die%20berufliche%20Vorsorge%20der%20Magistraten.md) | Verordnung über die berufliche Vorsorge der Magistraten |  | 2000-01-01 | 2015-01-01 |
