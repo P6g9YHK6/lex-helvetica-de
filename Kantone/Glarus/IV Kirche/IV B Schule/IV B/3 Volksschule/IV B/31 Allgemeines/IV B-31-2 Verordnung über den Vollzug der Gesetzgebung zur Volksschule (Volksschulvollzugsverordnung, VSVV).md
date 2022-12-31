@@ -4,7 +4,7 @@ nr: "IV B/31/2"
 title: "Verordnung über den Vollzug der Gesetzgebung zur Volksschule"
 short: "Volksschulvollzugsverordnung, VSVV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.31.2"
-version_date: "2017-08-01"
+version_date: "2023-01-01"
 type: "Verordnung"
 adopted: "2010-02-09"
 in_force_since: "2011-08-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Volksschulvollzugsverordnung, VSVV)
 
-Vom 09.02.2010 (Stand 01.08.2017)
+Vom 09.02.2010 (Stand 01.01.2023)
 
 Der Regierungsrat,
 
@@ -112,51 +112,9 @@ verordnet:
 
 <sup>1</sup> Der besondere Förderbedarf und die Zweckmässigkeit der angeordneten Massnahmen sind im Rahmen von Standortgesprächen periodisch zu überprüfen und der Schulleitung entsprechend Antrag zu stellen.
 
-## 3. Tagesstrukturen und Betreuung vorschulpflichtiger Kinder
+## 3.
 
-### Art. 13 Trägerschaft <a id="art-13"></a>
-
-<sup>1</sup> Die Gemeinden können Angebote für Tagesstrukturen selber führen oder Dritte damit beauftragen.
-
-### Art. 14 … <a id="art-14"></a>
-
-### Art. 14a Betriebsbewilligung, Zuständigkeit <a id="art-14a"></a>
-
-<sup>1</sup> Die Ausrichtung von Beiträgen nach Artikel 22 der Volksschulverordnung an Einrichtungen, die tagsüber vorschul- und schulpflichtige Kinder betreuen, setzt die Erteilung einer Betriebsbewilligung voraus.
-
-<sup>2</sup> Die Voraussetzungen für die Erteilung einer Betriebsbewilligung richten sich nach den Bestimmungen der eidgenössischen Pflegekinderverordnung.
-
-<sup>3</sup> Gesuche sind bei der Fachstelle Familie einzureichen.
-
-<sup>4</sup> Das Departement Bildung und Kultur entscheidet auf Antrag der Fachstelle.
-
-### Art. 14b Aufsicht <a id="art-14b"></a>
-
-<sup>1</sup> Die Fachstelle übt die Aufsicht über die Einrichtungen aus.
-
-<sup>2</sup> Stellt sie Mängel fest, beantragt sie beim Departement die notwendigen Massnahmen.
-
-### Art. 14c Bekanntmachung <a id="art-14c"></a>
-
-<sup>1</sup> Die Fachstelle führt ein kantonales Verzeichnis über die Angebote im Familienbereich.
-
-<sup>2</sup> Das Verzeichnis enthält sämtliche Betriebsbewilligungen und ist öffentlich zugänglich.
-
-### Art. 14d Sozialtarif <a id="art-14d"></a>
-
-<sup>1</sup> Bemessungsbasis für die Abstufung des Sozialtarifes gemäss Artikel 22 Absatz 3 der Volksschulverordnung bildet das anrechenbare Einkommen, welches der Summe des steuerbaren Einkommens zuzüglich zehn Prozent des steuerbaren Vermögens der Erziehungsberechtigten entspricht.
-
-<sup>2</sup> Bis zu einem anrechenbaren jährlichen Einkommen von 30'000 Franken wird eine volle Pauschale ausgerichtet.
-
-<sup>3</sup> Bei einem anrechenbaren jährlichen Einkommen von mehr als 30'000 Franken wird die Pauschale pro 10'000 Franken um jeweils zehn Prozent gekürzt.
-
-<sup>4</sup> Übertrifft das Einkommen 90'000 Franken, wird keine Pauschale mehr ausgerichtet.
-
-### Art. 15 Benutzungsordnung <a id="art-15"></a>
-
-<sup>1</sup> Die Gemeinden erlassen für ihre Tagesstrukturen gemäss Artikel 54 Absatz 2 des Bildungsgesetzes eine Benutzungsordnung.
-
-<sup>2</sup> Die Benutzungsordnung regelt insbesondere den Umfang, die Betriebszeiten sowie den Benutzungstarif des Angebots.
+### Art. 13–15 … <a id="art-13"></a>
 
 ## 4. Absenzen, Dispensation und Urlaub der Lernenden
 
