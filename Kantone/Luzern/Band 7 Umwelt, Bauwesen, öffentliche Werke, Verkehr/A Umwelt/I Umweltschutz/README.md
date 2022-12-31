@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -15,7 +15,6 @@
 | [703](703%20Vollzugsverordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%E2%80%A6%20%28Kantonale%20Gew%C3%A4sserschutzverordnung%2C%20KGSchV%29.md) | Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer | Kantonale Gewässerschutzverordnung, KGSchV | 2006-01-01 | 2022-12-01 ([LU 2022-058](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2676/pdf_file)) |
 | [704](704%20Vereinbarung%20%C3%BCber%20gemeinsame%20Gew%C3%A4sserschutzvorkehren%20f%C3%BCr%20den%20Vierwaldst%C3%A4ttersee.md) | Vereinbarung über gemeinsame Gewässerschutzvorkehren für den Vierwaldstättersee |  | 1987-02-10 | 1987-02-10 |
 | [705](705%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Bereich%20des%20Umweltschutzes%20und%20des%20Gew%C3%A4sserschutzes.md) | Verordnung über die Gebühren im Bereich des Umweltschutzes und des Gewässerschutzes |  | 2004-01-01 | 2018-02-01 ([LU 2018-006](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2241/pdf_file)) |
-| [733](733%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Beschaffungen%20%28%C3%B6BG%29.md) | Gesetz über die öffentlichen Beschaffungen | öBG | 2005-08-01 | 2013-06-01 |
 | [700a](700a%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Gr%C3%BCndung%20einer%20interkantonalen%20Umweltagentur.md) | Interkantonale Vereinbarung über die Gründung einer interkantonalen Umweltagentur |  | 2003-11-27 | 2003-11-27 ([LU 2004-49](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1151/pdf_file)) |
 | [701a](701a%20Smog-Verordnung.md) | Smog-Verordnung |  | 2007-01-01 | 2010-01-01 |
 | [703a](703a%20Verordnung%20%C3%BCber%20die%20Verminderung%20der%20Phosphorbelastung%20der%20Mittellandseen%20durch%20die%20Landwirtschaft.md) | Verordnung über die Verminderung der Phosphorbelastung der Mittellandseen durch die Landwirtschaft |  | 2004-04-01 | 2021-01-01 ([LU 2020-047](https://srl.lu.ch/api/de/change_documents/file_dictionaries/2467/pdf_file)) |
