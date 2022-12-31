@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [651.111](651.111%20Verordnung%20zum%20Steuergesetz%20%28StGV%29.md) | Verordnung zum Steuergesetz | StGV | 2005-09-01 | 2022-01-01 ([AG 2021/12-24](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1564/pdf_file)) |
 | [651.131](651.131%20Verordnung%20%C3%BCber%20die%20Anpassung%20des%20Steuergesetzes%20an%20die%20Teuerung%20%28Progressionsverordnung%202019%29.md) | Verordnung über die Anpassung des Steuergesetzes an die Teuerung | Progressionsverordnung 2019 | 2019-01-01 | 2019-01-01 ([AG 2018/7-20](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1218/pdf_file)) |
 | [651.132](651.132%20Verordnung%20%C3%BCber%20die%20Anpassung%20des%20Steuergesetzes%20an%20die%20Teuerung%20%28Progressionsverordnung%202020%29.md) | Verordnung über die Anpassung des Steuergesetzes an die Teuerung | Progressionsverordnung 2020 | 2020-01-01 | 2020-01-01 ([AG 2019/7-15](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1403/pdf_file)) |
+| [651.133](651.133%20Verordnung%20%C3%BCber%20die%20Anpassung%20des%20Steuergesetzes%20an%20die%20Teuerung%20%28Progressionsverordnung%202023%29.md) | Verordnung über die Anpassung des Steuergesetzes an die Teuerung | Progressionsverordnung 2023 | 2023-01-01 | 2023-01-01 |
 | [651.140](651.140%20Dekret%20%C3%BCber%20die%20Anpassung%20der%20Eigenmietwerte%20per%201.%20Januar%202016.md) | Dekret über die Anpassung der Eigenmietwerte per 1. Januar 2016 |  | 2016-01-01 | 2016-01-01 |
 | [651.212](651.212%20Verordnung%20%C3%BCber%20die%20Bewertung%20der%20Grundst%C3%BCcke%20%28VBG%29.md) | Verordnung über die Bewertung der Grundstücke | VBG | 2003-01-01 | 2017-01-01 |
 | [651.271](651.271%20Verordnung%20%C3%BCber%20das%20Nachlassinventar.md) | Verordnung über das Nachlassinventar |  | 2005-09-01 | 2018-01-01 |
