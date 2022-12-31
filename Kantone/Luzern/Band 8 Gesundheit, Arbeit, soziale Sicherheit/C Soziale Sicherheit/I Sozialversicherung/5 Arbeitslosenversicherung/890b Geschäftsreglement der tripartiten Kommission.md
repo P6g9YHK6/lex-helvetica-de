@@ -3,7 +3,7 @@ canton: "LU"
 nr: "890b"
 title: "Geschäftsreglement der tripartiten Kommission"
 link: "https://srl.lu.ch/app/de/texts_of_law/890b"
-version_date: "2019-01-01"
+version_date: "2023-01-01"
 type: "Reglement"
 adopted: "2002-11-05"
 in_force_since: "2002-12-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Geschäftsreglement der tripartiten Kommission
 
-vom 05.11.2002 (Stand 01.01.2019)
+vom 05.11.2002 (Stand 01.01.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -26,7 +26,7 @@ beschliesst:
 
 ## § 1 Vorschlagsrecht <a id="art-1"></a>
 
-<sup>1</sup> Die Vertreterinnen und Vertreter der Arbeitsmarktbehörde und der Arbeitslosenkasse des Kantons Luzern werden auf Vorschlag des Geschäftsfeldes Wirtschaft und Arbeit des Sozialversicherungszentrums, die übrigen Mitglieder auf Vorschlag der Arbeitgeber- und der Arbeitnehmerorganisationen gewählt.
+<sup>1</sup> Die Vertreterinnen und Vertreter der kantonalen Arbeitsmarktbehörde und der Arbeitslosenkasse des Kantons Luzern werden auf Vorschlag des Geschäftsfeldes Wirtschaft und Arbeit des Sozialversicherungszentrums gewählt. Die Vertreterinnen und Vertreter der Gemeinden werden auf Vorschlag des Verbandes Luzerner Gemeinden, die übrigen Mitglieder auf Vorschlag der Arbeitgeber- und der Arbeitnehmerorganisationen gewählt.
 
 ## § 2 Beratung der regionalen Arbeitsvermittlungszentren <a id="art-2"></a>
 
@@ -124,3 +124,4 @@ G 2002 512
 | 20.11.2018 | 01.01.2019 | § 6 Abs. 1 | geändert | G 2018-092 |
 | 20.11.2018 | 01.01.2019 | § 10 Abs. 1 | geändert | G 2018-092 |
 | 20.11.2018 | 01.01.2019 | § 14 Abs. 2 | geändert | G 2018-092 |
+| 28.02.2023 | 01.01.2023 | § 1 Abs. 1 | geändert | G 2023-028 |
