@@ -4,7 +4,7 @@ nr: "760"
 title: "Gesetz über die Feuerwehr"
 short: "FWG"
 link: "https://bl.clex.ch/app/de/texts_of_law/760"
-version_date: "2014-01-01"
+version_date: "2023-01-01"
 type: "Gesetz"
 adopted: "2013-02-07"
 in_force_since: "2014-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (FWG)
 
-Vom 07.02.2013 (Stand 01.01.2014)
+Vom 07.02.2013 (Stand 01.01.2023)
 
 Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1 der Kantonsverfassung vom 17. Mai 1984[^preamble-1], beschliesst:[^preamble-2]
 
@@ -149,6 +149,8 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1 der Kanto
 <sup>2</sup> Sie retten Menschen und Tiere und begrenzen den Schaden. Dabei richten sie sich nach den schweizerisch anerkannten Grundsätzen.
 
 <sup>3</sup> Sie können andere Feuerwehren zur notwendigen Hilfe bei der Ereignisbewältigung anfordern.
+
+<sup>4</sup> Die BGV kann die Feuerwehren zur Begrenzung eingetretener Schäden an Gebäuden und Grundstücken sowie zur Abwehr potentiell drohender Gefahren für Gebäude und Grundstücke einsetzen.
 
 #### § 16 Befugnisse <a id="art-16"></a>
 
@@ -340,7 +342,7 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1 der Kanto
 
 ### § 39 Beschwerde <a id="art-39"></a>
 
-<sup>1</sup> Gegen Beitragsverfügungen kann innert 10 Tagen bei der Verwaltungskommission der BGV Beschwerde erhoben werden.
+<sup>1</sup> Gegen Beitragsverfügungen kann innert 10 Tagen beim Verwaltungsrat der BGV Beschwerde erhoben werden.
 
 <sup>2</sup> Gegen die übrigen Verfügungen kann innert 10 Tagen Beschwerde beim Regierungrat erhoben werden.
 
@@ -400,10 +402,13 @@ Fundstelle: GS 38.0237
 
 ## Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/194)
+- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/12444)
 
 ## Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 07.02.2013 | 01.01.2014 | Erlass | Erstfassung | GS 38.0237 |
+| 24.03.2022 | 01.01.2023 | § 15 Abs. 4 | eingefügt | GS 2022.106 |
+| 24.03.2022 | 01.01.2023 | § 39 Abs. 1 | geändert | GS 2022.106 |
+| 24.03.2022 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2022.106 |
