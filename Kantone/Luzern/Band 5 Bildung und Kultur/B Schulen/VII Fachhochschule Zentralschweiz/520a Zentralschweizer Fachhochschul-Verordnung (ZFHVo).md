@@ -4,7 +4,7 @@ nr: "520a"
 title: "Zentralschweizer Fachhochschul-Verordnung"
 short: "ZFHVo"
 link: "https://srl.lu.ch/app/de/texts_of_law/520a"
-version_date: "2021-01-01"
+version_date: "2023-01-01"
 type: "Interkantonale Vereinbarung"
 adopted: "2012-12-14"
 in_force_since: "2001-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (ZFHVo)
 
-vom 14.12.2012 (Stand 01.01.2021)
+vom 14.12.2012 (Stand 01.01.2023)
 
 Der Konkordatsrat der Fachhochschule Zentralschweiz,
 
@@ -97,6 +97,8 @@ beschliesst:
 ### Art. 10 Kompetenzen für den Abschluss von Mietverträgen <a id="art-10"></a>
 
 <sup>1</sup> Mietverträge mit einer Mietzinssumme von über 200 000 Franken pro Jahr bedürfen der einstimmigen Genehmigung durch den Konkordatsrat.
+
+<sup>2</sup> Davon ausgenommen sind Mietverträge für Studierendenwohnungen, welche die Fachhochschule ohne Genehmigung durch den Konkordatsrat abschliessen kann.
 
 ### Art. 11 Infrastrukturplanung und Liegenschaftenbewirtschaftung durch die Standortkantone <a id="art-11"></a>
 
