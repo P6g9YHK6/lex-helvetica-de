@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [730.0](730.0%20Energiegesetz%20%28EnG%29.md) | Energiegesetz vom 30. September 2016 (EnG) | EnG | 2018-01-01 | 2022-10-01 ([AS 2022 543](https://fedlex.data.admin.ch/eli/oc/2022/543)) |
+| [730.0](730.0%20Energiegesetz%20%28EnG%29.md) | Energiegesetz vom 30. September 2016 (EnG) | EnG | 2018-01-01 | 2023-01-01 ([AS 2022 729](https://fedlex.data.admin.ch/eli/oc/2022/729)) |
 | [730.01](730.01%20Energieverordnung%20%28EnV%29.md) | Energieverordnung vom 1. November 2017 (EnV) | EnV | 2018-01-01 | 2022-01-01 ([AS 2021 828](https://fedlex.data.admin.ch/eli/oc/2021/828)) |
 | [730.010.1](730.010.1%20Verordnung%20des%20UVEK%20%C3%BCber%20den%20Herkunftsnachweis%20und%20die%20Stromkennzeichnung%20%28HKSV%29.md) | Verordnung des UVEK vom 1. November 2017 über den Herkunftsnachweis und die Stromkennzeichnung (HKSV) | HKSV | 2018-01-01 | 2022-01-01 ([AS 2021 829](https://fedlex.data.admin.ch/eli/oc/2021/829)) |
 | [730.014.1](730.014.1%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Berechnung%20der%20anrechenbaren%20Kosten%20von%20betrieblichen%E2%80%A6%20%28VKSWk%29.md) | Verordnung des UVEK vom 11. März 2016 über die Berechnung der anrechenbaren Kosten von betrieblichen Sanierungsmassnahmen bei Wasserkraftwerken (VKSWk) | VKSWk | 2016-04-01 | 2018-01-01 ([AS 2017 6939](https://fedlex.data.admin.ch/eli/oc/2017/764)) |
